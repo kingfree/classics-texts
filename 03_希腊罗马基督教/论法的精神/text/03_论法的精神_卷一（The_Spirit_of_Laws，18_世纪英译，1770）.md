@@ -64,18 +64,25 @@ c we 3 —_— ” :
 - * 8
 *
 6 * he i# 4 8 — i * - : PRO ;
-8 Fore * ” L n $ e 7 * Ne 41 I © « 4 we b 0 4 , 4 . <7 F £4 4 — oh : ew 4 ” x4 1
+8 Fore * ” L n $ e 7 *
+Ne 41 I © « 4 we b 0 4 , 4 .
+<7 F £4 4 — oh :
+ew 4 ” x4 1
 :
 5 8 2 * . 2 PI * A,
 * I :
-1 » * ET 1 * * 13 7 o F 4 :
-23 * ” q W 7 — ws 4 25%: "Bs 4%; 1 3 "22% n * F — 4 V. 4 * 2 th <0 1 e 0 . d * r * * * 4 F 2 ' 4 ; — Z * F t, ** = : NY ö
+1 » *
+ET 1 * * 13 7 o F 4 :
+23 * ” q W 7 — ws 4 25%: "Bs 4%; 1 3 "22% n * F — 4 V. 4 * 2 th <0 1 e 0 . d * r * * *
+4 F 2 ' 4 ;
+— Z * F t, ** = : NY ö
 * A * * v . * + - * 8 5 77 *
 * EF
 
 IS oe Ts 1
 | bogs 8
-1 . - * 4 = - COT J YO On es T5 y . 0 813 4 2 RS IE,
+1 . - * 4 = -
+COT J YO On es T5 y . 0 813 4 2 RS IE,
 
 YES
 
@@ -123,7 +130,8 @@ by?
 
 f 99,
 
-THE FIFTH EDITION, Carefully reviſed and improved with conkiderable
+THE FIFTH EDITION,
+Carefully reviſed and improved with conkiderable
 - Additions by the Author.
 
 B ©hR WICK:
@@ -195,7 +203,8 @@ sf
 - * - 1 * ors on * r = 4 . > * 7 P"Y -
 1 LE ICT ETD CORES £24 of FE S257 wo Eo 197 . T7 2 -£1
 * * WEE
-— * * * — ww — 2 — e 4 0 a i... tt av io. at. * IR bs A 854 1 * Io * * „ 9 3 — ey — 3 CW —_ -
+— * * * — ww — 2 — e 4 0 a i... tt av io. at. * IR bs
+A 854 1 * Io * * „ 9 3 — ey — 3 CW —_ -
 4
 1 ; r 4 4
 e
@@ -210,7 +219,8 @@ E » £ * * * by 1 bas # 888 5 ;
 : X * 2 . * ; . — . ey 5 Ge %% 14  0 44s „ 0 = j *
 4
 _ :
-" (5 7 J =
+" (5
+7 J =
 *
 ' +, Q -,1 2 5 re 9 A 2 '3” - 7. 0 1 1 * 4 = * — 7 v4 as ks 4 ©
 -
@@ -259,7 +269,8 @@ Vol. I. | a
 
 1
 
-n A R enn wy N 7
+n A
+R enn wy N 7
 
 —
 
@@ -290,12 +301,16 @@ able than dangerous, and ee was +
 
 | mitted. | \ I
 
-Wu he left France, he accompanied bis; lagi mate friend, Lord Waldgrave, in his embaſſy to Vienna; and, after ſceing alſo Hungary, Italy, Switzerland, and Holland, he. ended bis tour in Great Britain; Where, meditating upon the ſpring of chat government, in which, fays M. Maupertuis, ſo many ſeemingly incongruous advantages are uny ited, he found all the materials that were wanting to-complete the ar works which * e aber
+Wu he left France, he accompanied bis; lagi mate friend, Lord Waldgrave, in his embaſſy to
+Vienna; and, after ſceing alſo Hungary, Italy,
+Switzerland, and Holland, he. ended bis tour in
+Great Britain; Where, meditating upon the ſpring of chat government, in which, fays M. Maupertuis, ſo many ſeemingly incongruous advantages are uny ited, he found all the materials that were wanting to-complete the ar works which * e aber
 * oh
 
 * x
 * y * * , * -
-— * E # F * F 1
+— * E # F *
+F 1
 
 22
 
@@ -337,7 +352,8 @@ was the fame man, viewed in all 1 He * 90 a 2 ene
 
 iy rn 40 ywens LIFE.
 
-pears even, if poſſible, more extraordinary, when we conſider him as a member of ſociety, than as an author. Profound, ſublime, in his ſimplicity, he charmed, inſtructed, and never offended: © I myſelf, ſays M. Maupertuis, having had the happineſs to frequent thoſe ſocieties of which he was a member, have been frequent witneſs of the im-Patience with which he was always expected, and the univerdal joy chat. appeared on his arrival. The modeſty and openneſs of his mien bore great re-ſemblance to his converſation. - He was well proportioned; and though he had almoſt entirely loſt the ſight of one eyes yer that 0 was OY obſervable. _
+pears even, if poſſible, more extraordinary, when we conſider him as a member of ſociety, than as an author. Profound, ſublime, in his ſimplicity, he charmed, inſtructed, and never offended: © I myſelf, ſays M. Maupertuis, having had the happineſs to frequent thoſe ſocieties of which he was a member, have been frequent witneſs of the im-
+Patience with which he was always expected, and the univerdal joy chat. appeared on his arrival. The modeſty and openneſs of his mien bore great re-ſemblance to his converſation. - He was well proportioned; and though he had almoſt entirely loſt the ſight of one eyes yer that 0 was OY obſervable. _
 
 HRE was ks done! of his and MR ſpiſing every thing that went beyond being decent. His cloaths were always. of the. plaineſt kind, without any ornament of gold or filver.
 
@@ -349,9 +365,11 @@ nor diminiſhed. On the 10th of February 1755,
 
 he died, as he had lived, without either oſtentation or puſillanimity, acquitting himſelf of every
 - duty with the greateſt decency. During his in-
-diſpoſition his houſe was inceſſantly crouded with people of the firſt giſtinction in France, and-ſuch . as were molt deſerving of his friendſhip. The Ducheſs d' Aiguillon, who will permit me to mention her name upon this occaſion, (M. MonTEs-
+diſpoſition his houſe was inceſſantly crouded with people of the firſt giſtinction in France, and-ſuch . as were molt deſerving of his friendſhip. The
+Ducheſs d' Aiguillon, who will permit me to mention her name upon this occaſion, (M. MonTEs-
 
- QVIiEV's memory would loſe too much were I not to name her), ſcarce ever left him a moment; ſhe received his laſt fighs. It was in her. houſe That I firſt ſaw him, and there began the friend-
+ QVIiEV's memory would loſe too much were I not to name her), ſcarce ever left him a moment; ſhe received his laſt fighs. It was in her. houſe
+That I firſt ſaw him, and there began the friend-
 
 ſhip that hath afforded-me ſo much delight. To
 
@@ -359,13 +377,17 @@ diſpoſition his houſe was inceſſantly crouded with people of the firſt gi�
 
 K as wy N be et; we nd . : * 25 * ** . n . 0 * e 0 2 7 WW TRY I 7 hy * * N 9 9 * -
 
-[OSV * r adit 22 N 4 N F 4 RRR N —
+[OSV * r adit 22
+N 4 N
+F 4 RRR
+N —
 ”
 
 Fux (AUTHOR'S LIBE, = *
 
 this lady I am alſo indebted for the circumſtances of his death. The ſweetneſs. of his diſpoſition, ſhe tells me, continued to his: very laſt moment.
-Not a ſingle complaint eſcaped his lips, nor even the leaſt ſign of impatience. Theſe were his words to thoſe that ſtood around him: I akvays paid great reſpect to religion: The morality: of the 'goſ- pel'is a moſt excellent thing, and the moſt valuable preſent that could poſſibly have been received by man from his Creatar. The Jeſuits, who were near him, preſſing him to deliver up his correCtions of the Lettres Perſannes, be gave to me,” adds the Ducheſs, „and to Madame du Pre, his manu-
+Not a ſingle complaint eſcaped his lips, nor even the leaſt ſign of impatience. Theſe were his words to thoſe that ſtood around him: I akvays paid great reſpect to religion: The morality: of the 'goſ- pel'is a moſt excellent thing, and the moſt valuable preſent that could poſſibly have been received by man from his Creatar. The Jeſuits, who were near him, preſſing him to deliver up his correCtions of the Lettres Perſannes, be gave to me,” adds the
+Ducheſs, „and to Madame du Pre, his manu-
 * ſcript, with theſe words. I will ſacrifice eve-
 « ry thing te reafon and religion; conſult with my
 * friends, and decide whether this ought to appear.
@@ -387,12 +409,16 @@ e cians. He died the thirteenth. day of his ill -
 
 * neſs, of an inflammatory fever, which had ſeiz-.
 
-« ed every part of him.“ M. MonTEsQUIEU was married in 1715, to Jeanne de Lartigue, daughter to Pierre de Eara. 3
+« ed every part of him.“
+M. MonTEsQUIEU was married in 1715, to
+Jeanne de Lartigue, daughter to Pierre de Ear-
+a. 3
 
 *%.
 
 vi THE 'AUTHOR's LIFE:
-tigne, Lieutenant Colonel of the regiment de Maulevrier. By this lady he had a ſon and two daughters. His ſon M. de Secondat, diſtinguiſhed for his phyſical and mathematical knowledge, was named to fill his father's: place in the academy of Berlin, of which the father bad * . rt a n in 1 *
+tigne, Lieutenant Colonel of the regiment de
+Maulevrier. By this lady he had a ſon and two daughters. His ſon M. de Secondat, diſtinguiſhed for his phyſical and mathematical knowledge, was named to fill his father's: place in the academy of Berlin, of which the father bad * . rt a n in 1 *
 
 —
 *
@@ -428,7 +454,8 @@ Ws ah „
 * 4. 3
 *, > » os
 > * F * Js} * SF 7 # *
-— 5 11 q of 4 9 Koen 2 _— TIF HAIG 20+ 381 23 f _ :
+— 5 11 q of 4 9
+Koen 2 _— TIF HAIG 20+ 381 23 f _ :
 * * 5 g * 2 *
 *'% . 4 a 1
 =
@@ -446,7 +473,8 @@ Y
 *
 3
 
-4 W Ben Trio 205; 267 00003). poten
+4 W
+Ben Trio 205; 267 00003). poten
 
 A. T 01 1 s 's Advertiſement, |
 
@@ -455,7 +483,8 @@ A. T 01 1 s 's Advertiſement, |
 'O TIT the fri 1 books: of this work |
 ' de better underſtood, it is to be obſeryeck 4 that what I diſtinguiſh by the name of virtue, in a republic, is the love of one's country, that is, rhe love of equality. It i is not 2. moral, nor achri-
 
-lan, buf æ political virtue; Land i it is the ſpring Which ſets the republican government, in motion, as- Konour' is the ſpring which gives motion to monarchy. Hence it is that I have diſtinguiſhed the love of one's country, and of equality, by the appellation of political virtue. My ideas are new, and therefore I Have been obliged to find out newwords, or to give new acceptations to old terms, in order to convey my meaning. They who are unacquainted with this particular, have made me fay 1 molt ſtrange abſurdities, ſuch as would be ſhocking in any part of the world, becauſe in all coun-
+lan, buf æ political virtue; Land i it is the ſpring
+Which ſets the republican government, in motion, as- Konour' is the ſpring which gives motion to monarchy. Hence it is that I have diſtinguiſhed the love of one's country, and of equality, by the appellation of political virtue. My ideas are new, and therefore I Have been obliged to find out newwords, or to give new acceptations to old terms, in order to convey my meaning. They who are unacquainted with this particular, have made me fay 1 molt ſtrange abſurdities, ſuch as would be ſhocking in any part of the world, becauſe in all coun-
 tries-and governments morality is requiſite. |
 29. THE reader is likewiſe to take notice, that
 there is a great difference between faying, that a
@@ -491,11 +520,13 @@ excluded from monarchy, that even politicaf virtue is not excluded. In ſhort, h
 
 and political virtue is found in a monarchical go-
 
-vernment, though it be actuated by honour. _ To conclude, the honeſt man of whom we treat
+vernment, though it be actuated by honour. _
+To conclude, the honeſt man of whom we treat
 
 in the third book, chap. v. is not the chriſtian, but -
 
-the political honeſt man, who is poſſeſſed of the political virtue there mentioned. He is the man who loves the laws of his country, and who is actuated by the love of thoſe laws. In this edition T have ſet theſe matters in a clearer light, by, giving a more preciſe meaning to my expreſſion : : and
+the political honeſt man, who is poſſeſſed of the political virtue there mentioned. He is the man who loves the laws of his country, and who is actuated by the love of thoſe laws. In this edition
+T have ſet theſe matters in a clearer light, by, giving a more preciſe meaning to my expreſſion : : and
 
 'in moſt places, where I have made uſe of the word
 
@@ -507,7 +538,8 @@ virtue, T have taken care to add the term political. 2644) It 3 0
 "of Þ 238 2 RES ©
 
 * 5 7 >. " ” ; 8 2
-: a? e 1 ; 1% : > 2 : 5 N Y — 3 N Fe. 4 3 3 * + . * 5 5 * * a / x 6 4 — 5
+: a? e 1 ; 1% : > 2 : 5 N Y — 3
+N Fe. 4 3 3 * + . * 5 5 * * a / x 6 4 — 5
 
 n 1 . 2 * ed . % 2 ;
 
@@ -515,7 +547,8 @@ AUTHORS PREFACE.
 
 F . is any thing aid the prodigious: num-
 
-ber of ſubjects contained in this book, which, contrary to my expectation, may poſſibly offend, I can at leaſt aſſure the public, that it was not inſerted with an ill intention: for I am not naturally of a captious temper. Plato thanked the Gods, that he was born in the ſame age with Socrates: and for my part I give thanks to the Almighty, that 1 was born a ſubject of that government under which Ilire; and that it is his pleaſure I ſhould poly! thee: whom he has made me love. BEE
+ber of ſubjects contained in this book, which, contrary to my expectation, may poſſibly offend, I can at leaſt aſſure the public, that it was not inſerted with an ill intention: for I am not naturally of a captious temper. Plato thanked the Gods, that he was born in the ſame age with Socrates: and for my part I give thanks to the Almighty, that 1 was born a ſubject of that government under which
+Ilire; and that it is his pleaſure I ſhould poly! thee: whom he has made me love. BEE
 
 . I BEG one favour of my readers, which I: am afuk will not be granted me; this is, that they will not judge by a few hours reading, of the labour of twenty years; that they will approve or condemn. . the book entire, and not a few particular phraſes.
 If they would ſearch into the deſign of the author, they can do it no other way ſo completely, as 10 ſearching into the deſign of the work.
@@ -568,7 +601,8 @@ a:tims:of ignorance. they haue committed even the greateſt evils without the le
 
 enligbtned age they even, tremble, while conferring the greateſt bleſings. Fhey perceive the aneient abuſes; they ſee how they muſt be reformed; but they are likewiſe ſenſible of the abuſes of a re · formation. They let the evil continue, if theß fear a worſe they are ſarisfied with a leſſer good, if they doubt of a greater. They examine into the parts, to judge of them in connection; and they examine all 158 cauſes to diſcover __ ine 26-55" effects... EATON COLT ATE 2 335 4
 
-"Me LD of but ſucceed 3 new reaſonsto ever man to love his ſovereign, his cou y his. laws; new reaſons toi render him more ſen in every nation and: government of tho bleſſings he en-Joys, I ſhould think myſelf the happieſt of men.
+"Me LD of but ſucceed 3 new reaſonsto ever man to love his ſovereign, his cou y his. laws; new reaſons toi render him more ſen in every nation and: government of tho bleſſings he en-
+Joys, I ſhould think myſelf the happieſt of men.
 
 Couun E but facceed ſo as to: perſuade thoſeee ta increaſe: their knowledge in what theyought ta preſerihe; and thoſe whS0 obeyꝭ to find a new pleaſure reſulting from obedience; 1 ſhould think myſelf the moſt happy of mortals.
 
@@ -591,10 +625,13 @@ IF N aa * ** n GY 8 0 rn n 8 n .
 , S a of x 2 — I « ”T 4
 
 a . THE: AUTHOR'S PREFACE.
-view; and of loſing the very ſenſe of i, when this ll dea is baniſhed from his mind. 55 I Have often begun, ee have Lida. nde this undertaking. E have feveral times given the leaves I have written to the * winds: I every = . day felt my paternal hands fall +. - I have follow-= ed my object without any fixed plan: I have known f neither rules nor exceptions; I have found the truth, only to loſe it again. But when I had once diſcovered my firſt-principles, every thing I ſought for appeared; and in the courſe of twenty years, I
+view; and of loſing the very ſenſe of i, when this ll dea is baniſhed from his mind. 55
+I Have often begun, ee have Lida.
+nde this undertaking. E have feveral times given the leaves I have written to the * winds: I every = . day felt my paternal hands fall +. - I have follow-= ed my object without any fixed plan: I have known f neither rules nor exceptions; I have found the truth, only to loſe it again. But when I had once diſcovered my firſt-principles, every thing I ſought for appeared; and in the courſe of twenty years, I
 - have ſeen my work begun, growing up, e
 | 1 maturity, and completed. +
-III this work meets with e 1 ſhall owe it 1 iefly-t0 the grandeur and majeſty of the ſubject. = However, I do no think that I have been totally deficient in point of genius. When I have ſeen what fo.many great mem both in France, England, and Hermany, have ſaid before me, J have been loſt in admiration; but I have not loſt my courage: I have _ - Gid with witch e en 124790
+III this work meets with e 1 ſhall owe it 1 iefly-t0 the grandeur and majeſty of the ſubject. = However, I do no think that I have been totally deficient in point of genius. When I have ſeen what fo.many great mem both in France, England, and
+Hermany, have ſaid before me, J have been loſt in admiration; but I have not loſt my courage: I have _ - Gid with witch e en 124790
 
 7 8 8 1
 W ä _ > Sat ths er
@@ -617,8 +654,11 @@ IF Chap. III. x Fs . e
 
 ot laws A e e of be.
 
-Chap. I. G the nature of, the für. diferent * vern ments, 9 Chap. II. Of the republican government, and the laws relative to democracy, ibid.
-Chap. HI. Of me laws relative 10 the nature of a Chap. IV: Of the relation of laws to.the nature of monarebical government, ² 22 Chap. v. 0f the laws relative'to the m of 4 = EN Ir ny" HERES LY 15 AYE * e i een. „ i ee ee NS oa
+Chap. I. G the nature of, the für. diferent * vern ments, 9
+Chap. II. Of the republican government, and the laws relative to democracy, ibid.
+Chap. HI. Of me laws relative 10 the nature of a
+Chap. IV: Of the relation of laws to.the nature of monarebical government, ² 22
+Chap. v. 0f the laws relative'to the m of 4 = EN Ir ny" HERES LY 15 AYE * e i een. „ i ee ee NS oa
 
 | C hap. I. Diferenc ce between the. natuxe' and prin--
 
@@ -628,13 +668,15 @@ e e O. . A Ws
 
 of thi principles of the FIR: ſorts of govern-- ment. ?
 
-__ Ciþle of government, Page 27 Chap..-H:-0f the principle of different governments, . ibid.
+__ Ciþle of government, Page 27
+Chap..-H:-0f the principle of different governments, . ibid.
 
 - Chap. III. Of the orineiple of demecracy,: N
 
 Chap. IV. Of the principle of ariſtocracy, 31. ws V. Yat virtue is not the n Ha mo-
 
-. narcincat gyuermment, anita; EASE J. ak Chop. VI. How virtue is n in n a monarehical
+. narcincat gyuermment, anita; EASE J. ak
+Chop. VI. How virtue is n in n a monarehical
 
 Chap. VII. Of the 5 of eb zübick.
 Chap. VIII. That honour is not the principle 2 5 10
@@ -655,11 +697,14 @@ nh gen 0 O0 K IO
 
 Lid: 7 > 3' v1
 - Thaz the lawe of education ought to be relative to
-Th the r of eng e g N jt wat v8 3% 24272, N . wy I. Of the 1 R a” Chap. H. tf eitucarion. in . Mick.
+Th the r of eng e g N jt wat v8 3% 24272, N . wy I. Of the 1 R a”
+Chap. H. tf eitucarion. in . Mick.
 
-Chap. III. M education in eee Chap. IV. Difference between the effefts of ancient
+Chap. III. M education in eee
+Chap. IV. Difference between the effefts of ancient
 
-and modern education, : 48 Chap. bs Of * in a republican government,
+and modern education, : 48
+Chap. bs Of * in a republican government,
 
 1 3 5 _
 
@@ -673,7 +718,8 @@ and modern education, : 48 Chap. bs Of * in a republican government,
 | Chap. vt oF Janis Snftirations . the 6
 Chap. vill. ** what coſe 1255 22 ee
 
-may be & ſervice, 33 Chap. VIII. Explication of a paradox of th the —
+may be & ſervice, 33
+Chap. VIII. Explication of a paradox of th the —
 * nnn
 
 .
@@ -698,15 +744,24 @@ lic in a democracy,
 
 Chap. IV. ts hut manner the ef ger and
 
-Frugality is inſpired, 5 Chap: V. Haw the laws efeblifs equality i ins — 5 cracy, \ 62 Chap. VI. How the ber Nu maintain bet. ty in a democracy, © © 66
+Frugality is inſpired, 5
+Chap: V. Haw the laws efeblifs equality i ins — 5 cracy, \ 62
+Chap. VI. How the ber Nu maintain bet.
+ty in a democracy, © © 66
 
 | Chap. VII. Other og ffevearing the principle
 
-of democracy, N Chap. VIII. How A To " the principle of government in an ariflocreey,” 72
+of democracy, N
+Chap. VIII. How A To
+" the principle of government in an ariflocreey,” 72
 Chap. IX. en hp gory ge relative |
-fo their principles in monarchies, © 78 1 X. Of the expedition ce re the executive power in monarchies, + 4D Clip. XI. / the 3 7 4 3 go-
+fo their principles in monarchies, © 78
+1 X. Of the expedition ce re the executive
+power in monarchies, + 4D
+Clip. XI. / the 3 7 4 3 go-
 - vernment, mY 41h FAS NO 2 {1.1 5
-Chap. XII. The Kondo ſubject continatd;r of Chap. XIII. An idea"of Ueſpetic power,” * ibid)
+Chap. XII. The Kondo ſubject continatd;r of
+Chap. XIII. An idea"of Ueſpetic power,” * ibid)
 
 f * k #7 * \ *
 
@@ -723,7 +778,8 @@ the principles of deſpotic government, baba 83
 Chap. XV. The ſame ſubje& continued, 91
 Chap. XVI. Of the communication of power, 93
 
-Chap. XVII. Of preſents, 95 Chap. XVIII. Of rewards conferred by the fſove-
+Chap. XVII. Of preſents, 95
+Chap. XVIII. Of rewards conferred by the fſove-
 
 reign, 96
 
@@ -746,9 +802,12 @@ governments, 8 103
 by Chap. II. of be bleity of criminal. laws in dif-
 
 + Ferent governments, 107
-Chap. III. In what governments, and in whet caſes the judges ought to determine according to the ex-.. preſs letter of the lau. 109 Chap. IV. Of the manner of paſſing judgment, 110 Chap. V. In tet: panel ee
+Chap. III. In what governments, and in whet caſes the judges ought to determine according to the ex-.. preſs letter of the lau. 109
+Chap. IV. Of the manner of paſſing judgment, 110
+Chap. V. In tet: panel ee
 
-Judge, ; : 111 Chap: VI. That in monarchies the. minifers gw not to fit as judges, © 115
+Judge, ; : 111
+Chap: VI. That in monarchies the. minifers gw not to fit as judges, © 115
 
 | Chap. VII. Of a ſingle magiſtrate, EX Me 116
 Chap. VIII. of CS nefiforent gourmet,
@@ -780,12 +839,14 @@ Chap. XIV. Of the ſpirit the Roman ſenate, 127
 Chap. XV. of the Reman e. in n reſpec t0-puniſh-
 | meant, i 128
 | Chap. XVI. Of .the 0 proportion deten rat.
-ments and crims. 1231 4 Chap. XVII. Of the rack, 193
+ments and crims. 1231
+4 Chap. XVII. Of the rack, 193
 
 | Chap. XVIII. n and Aeg puniſh
 ments, a eee, 134
 | Chap.. XIX. en Jams-of ovtoliation, bil.
-Chap. XX. M the — for che . children's crimes, 135 Chap. XXI. . . of the prince, 136
+Chap. XX. M the — for che . children's crimes, 135
+Chap. XXI. . . of the prince, 136
 
 | Conſbavencerol hs different principles of thethree to 5 | :
 
@@ -793,14 +854,18 @@ governments with. regard to en 12 71 . and b e
 
 : Chap. L Of luxury; ae gd:
 
-Chap. I. M. ſumptuary laue in 3 140 Chap. III. Of ſumptuary laws in an ariſtocracy, 142.
+Chap. I. M. ſumptuary laue in 3 140
+Chap. III. Of ſumptuary laws in an ariſtocracy, 142.
 
-Chap. IV. Cf /umptugry: laws.in a monarchy, .:143 Chap. V. In what * nee laws are uſeful
+Chap. IV. Cf /umptugry: laws.in a monarchy, .:143
+Chap. V. In what * nee laws are uſeful
 - ina. monarchy. 13 INS 1435
-9 VI. Of the 3 146 . rd Fecai nne an W
+9 VI. Of the 3 146
+. rd Fecai nne an W
 241 V 1 1 218 14 5 4
 Chap. vn. of, public continencys" = LoW49 ,-;
-Chap. IX. Of the fate of: women in atem, gox .. Vernments, LY 150
+Chap. IX. Of the fate of: women in atem, gox
+.. Vernments, LY 150
 
 ** *
 
@@ -811,9 +876,12 @@ Chap. IX. Of the fate of: women in atem, gox .. Vernments, LY 150
 __ aviii "CON TEN Tis
 
 — "Of inne "tribunal tends the Ro.
-mne, Page 151 Chap. XL: Hi what dad inflitutions changed da Rome, together with the government, 1 52 Chap. XII \ Of the pea a women among the
+mne, Page 151
+Chap. XL: Hi what dad inflitutions changed da Rome, together with the government, 1 52
+Chap. XII \ Of the pea a women among the
 | .A mk * S 154
-Chap. XIII. of the Sa oe Get by the em-Freren againſt the incontineuty of women, ibid.
+Chap. XIII. of the Sa oe Get by the em-
+Freren againſt the incontineuty of women, ibid.
 * XIV. Sumptuary ron —_ _ Romans,
 9
 | Chap.) XV. 6 . in
@@ -826,14 +894,24 @@ Chap. XVI. An'excetlent cu tom ——— 158 _Ebap.\XVIE\ wg AIR GH 6&4 rc
 Of the corruption of the principles, of the three
 
 governments.
-md 501 Jo eien 1574.4 201 le eee Chap. 2 St, 161 Chap. II. Of the corruption . prineipls of de mocracy, ibid.
+md 501 Jo eien 1574.4 201 le eee
+Chap. 2 St, 161
+Chap. II. Of the corruption . prineipls of de
+mocracy, ibid.
 Chap. I Of tis pee o& eee ee, ala.
 Ehap. IV: rere Eye ror
 | e een nie 4165
-Ekap. W. Of there ruptian of the rivcijl Habs er * 166 N Ebap. VI: 11 . eee of the principle of mo-© narchy, . N — Chap. WIE Contingation of ths bee, Chap. VIII. Danger of the corruption of the grim 0: b&ple of monarchicat government, I haps IX. How ready the nobility arc todd 1 © * throne, : © Ee...
+Ekap. W. Of there ruptian of the rivcijl Habs er * 166
+N Ebap. VI: 11 . eee of the principle of mo-© narchy, . N —
+Chap. WIE Contingation of ths bee,
+Chap. VIII. Danger of the corruption of the grim 0: b&ple of monarchicat government, I haps IX. How ready the nobility arc todd 1 © * throne, : © Ee...
 
 | CONTENT $ |
-Phap. X. af the carruptions the principleo bb, government, Page 171 Chap. XI. Natural effects of the goodneſs and corruption of the principles of government, 172 hap. XII. Continuut ian of the ſame ſubjef, 174 Chap. XIII. SOOT 2 among virtuous-People, 3 Fhap. XIV. How the ſmallef 1 of the conſtituti-= on is attended with-the ruin of its principles, 177 ap. XV. Serve mevhod of preſerving the three prin-
+Phap. X. af the carruptions the principleo bb, government, Page 171
+Chap. XI. Natural effects of the goodneſs and corruption of the principles of government, 172 hap. XII. Continuut ian of the ſame ſubjef, 174
+Chap. XIII. SOOT 2 among virtuous-
+People, 3
+Fhap. XIV. How the ſmallef 1 of the conſtituti-= on is attended with-the ruin of its principles, 177 ap. XV. Serve mevhod of preſerving the three prin-
 2 Wo 178: |
 hap. XVI. Diflinive properties of @ republic, ibid.
 Chap. XVII. Difindtive properties of a monarchy.
@@ -847,7 +925,8 @@ RE $4 a 2 —_ of lows in the relation chey bear to deſenlie force.
 
 | Chap: I. bs what manner e drodids or thi?
 | ſafety, . 186
-II. That a confederate government ought to. be compoſed of ftates of the fame nature, parricularly of the republican W 188 Oe EI. eber reguiſites in æ confederate repub ·
+II. That a confederate government ought to. be compoſed of ftates of the fame nature, parricularly of the republican W 188
+Oe EI. eber reguiſites in æ confederate repub ·
 1
 
 a IV. In what manner deſpotic governments rde ON their An, 1
@@ -859,7 +938,9 @@ a IV. In what manner deſpotic governments rde ON their An, 1
 
 *
 
-r * "ts R * COS, <- * N 7 ; IRS -
+r *
+"ts
+R * COS, <- * N 7 ; IRS -
 ; . 8
 f * Foes. 2
 | . *
@@ -875,7 +956,8 @@ Bs . Ls * E * *
 
 3, 960 CHI £56k, eee . "A ++ a 1 n
 
-5 "So '% R
+5 "So
+'% R
 
 re
 _ R
@@ -901,7 +983,8 @@ N [ 0 WY OT 3 2 * * 8 A * * fp "IT - 25
 CON TE NV 8.
 Aba. V. In hed manner a monarchical' govern
 
-ment provides for its ſecurity, Page 191 Chap. VI. Of the defenſi mile Ld fates in genes
+ment provides for its ſecurity, Page 191
+Chap. VI. Of the defenſi mile Ld fates in genes
 ral, ; ibid. |
 Chap. VII. Refleftions, | 193
 
@@ -909,14 +992,18 @@ Chap. VIII. 4 particular caſe; in which the defen+
 8 er of a 2 is Ceca te the efenſive, |
 194
 
-Chap. IX. of the . Auen * ae 195 Chap. X. the weakneſs of neighbouring 2
+Chap. IX. of the . Auen * ae 195
+Chap. X. the weakneſs of neighbouring 2
 
 Ot 3 e they bear to offenſive me
 
-Chap. 1 1 Of of enſive farce, 8 196 Chap „II. Of war, a © id.
+Chap. 1 1 Of of enſive farce, 8 196
+Chap „II. Of war, a © id.
 
 Ch: . IV. Some * of a — Og:
-Chap: V. Wale; ling ff recs... 2 20 2 Chap. VI. . 7 congueſts made by a repullis, 203 _ Chap. VII. Continuation of the ſame ſubjeft, 20;
+Chap: V. Wale; ling ff recs... 2 20 2
+Chap. VI. . 7 congueſts made by a repullis, 203
+_ Chap. VII. Continuation of the ſame ſubjeft, 20;
 Chap. VIII. Continuation of the fame ſubjeF, ibid.
 Chap. IX. Of conqueſts made by a monarchy, 206
 ups X. Of one: monarchy wammg |
@@ -925,7 +1012,9 @@ ups X. Of one: monarchy wammg |
 Su. XI. the manners of 4 vangqui |
 
 | Gp: An of « low of Gras 1
-Chap. XIII. CnaRL ES XII. 1 209 Chap. XIV. ALEXANDER, 21 W of preſerving « conqueſt,
+Chap. XIII. CnaRL ES XII. 1 209
+Chap. XIV. ALEXANDER, 21
+W of preſerving « conqueſt,
 —_
 2f conqu ; made by a deſpatic prince 3 <QI7
 
@@ -944,16 +1033,22 @@ hap. III. 1 what liberty * hs, - +." 430
 
 Chap. IV. Continuation of the ſame ſubjetr, 221 hap. V. Of the end or view of different govern-=
 | ments, ibid.
-Chap. VI. Of the conflitution of England, 222 Chap. VII. of She amanda -we are e
+Chap. VI. Of the conflitution of England, 222
+Chap. VII. of She amanda -we are e
 with, | 238
 hap. VHI. Why the « ancients 104 not a bes iden
 F monarchy, | e
-Chap. IX. Ariftotle's manner of thinking, 240 Chap. X. What other politicians thought, ibid.
+Chap. IX. Ariftotle's manner of thinking, 240
+Chap. X. What other politicians thought, ibid.
 8 9 XI. of ns kings of the heroic times of Greece, |
 e
 Chap. XI. 1 of the kings of Rome,
 
-=; ifributell, 243 Chap. XIII. General reſlections on the ate f Rome F after the expulſion of its Rings, 245 Chap. XIV. In what manner the diftribution of the three powers 1.5 to N af ter the expulſion the king, e Chap. XV. In what manner "AIRY in the flouriſhing ſlate 7 that republic, ſuddenly boft its liberty,
+=; ifributell, 243
+Chap. XIII. General reſlections on the ate f Rome
+F after the expulſion of its Rings, 245
+Chap. XIV. In what manner the diftribution of the three powers 1.5 to N af ter the expulſion the king, e
+Chap. XV. In what manner "AIRY in the flouriſhing ſlate 7 that republic, ſuddenly boft its liberty,
 250
 Chap. XVI. of the legiflotive you of the Roman pelle, e 5 2 -
 
@@ -1020,7 +1115,8 @@ p Ak
 
 FO © Co »* 2 x —õÜ 2 — SS —
 * 25 3 * * n
-3 * e y N ö
+3 * e y
+N ö
 * oo
 * 5 = +
 2
@@ -1055,7 +1151,8 @@ Chap. IV. That liberty is favaured by the naturt =.
 and proportion of puniſhments, 271
 | Chap. V. of certain regulations that require par-
 
-_, ticular 8 and prudence, 274 Chap. VI. / the crime againſt nature, 276
+_, ticular 8 and prudence, 274
+Chap. VI. / the crime againſt nature, 276
 
 "2h Chap. VII. Of the crime of high-treaſon, --—  "_F$6
 
@@ -1108,7 +1205,9 @@ ture narchies, 1 300
 271 4 | Chap. XXVI. That i, in a @ monarchy the prince ought
 par- ] to be eaſy of acceſs, r ibid.
 
-274 Chap. XXVII. Of he Manners of a wa 301 27688 Chap. XXVIII. Of the regard _ menarchs owe 278 b their fubjefts, 303 ne of Chap. XXIX. OV the civil By as for mixing TH e Portion. of diderty. in a deſpotic wann
+274 Chap. XXVII. Of he Manners of a wa 301
+27688 Chap. XXVIII. Of the regard _ menarchs owe 278 b their fubjefts, 303 ne of Chap. XXIX. OV the civil By as for mixing
+TH e Portion. of diderty. in a deſpotic wann
 281 303
 2 8 28 Chap, XXX. Continuation of the ſame ſujen, 394 283 _.- 2 ibid. 13 0 0 K XII.
 
@@ -1122,22 +1221,33 @@ Chap. II. That it is bad reafoning to ſay that the
 
 597
 
-R 4 9 is * 0 „ - the a 14 ä RR c . rss W N RRR E A Eb ts Aer de 7 * 3 8 inn 15 ST er 2 * a * Dr * * 5 s 7 n 8
+R 4 9 is * 0 „ - the a 14 ä RR c . rss
+W N RRR E A Eb ts Aer de 7 * 3 8 inn 15 ST er 2 * a * Dr * * 5 s 7 n 8
 
 e o . * „ * „ wik
 
 xxiv co r E W rs.
 
-Chap. III. MH taxes. in countries where part of the people are villains or bondmen, 8 308 Chap. IV. Of a republic in the like caſe, ibid.
+Chap. III. MH taxes. in countries where part of the
+people are villains or bondmen, 8 308
+Chap. IV. Of a republic in the like caſe, ibid.
 Chap. V. Of a monarchy in the like caſe, "> Ivy
 | GP VI. of a * eee in the 5 caſe,
 ibid.
 
 Chap. vn. of faxes in countries where bondage is
 
-nat eftabliſbed, rk 310 Chap. VIII. In. what manner the deception is Pre. ferved, 313 Chap. IX. 07a bad lind of ipet, bs e 314 Clap: X. That the greatneſs of taxes Ae on "the nature of the government: ibid.
+nat eftabliſbed, rk 310
+Chap. VIII. In. what manner the deception is Pre.
+ ferved, 313
+Chap. IX. 07a bad lind of ipet, bs e 314
+Clap: X. That the greatneſs of taxes Ae on
+"the nature of the government: ibid.
 Chap. XI. Of confiſcations, Wh. | * +
-Chap: XII. Relation between the weight of faxes and liberty, © 316 hap. XII. In what eee faxes are capable oof mereaſe, 3
+Chap: XII. Relation between the weight of faxes
+and liberty, © 316
+hap. XII. In what eee faxes are capable
+oof mereaſe, 3
 Chap. XIV. That the nature of | the Taxes is rela-
 tive to the government," _ ibid.
 Chap. XV. Abuſe likerey, 27
@@ -1145,7 +1255,9 @@ Chap. XV. Abuſe likerey, 27
 321
 
 * xv U. Of the augmentation of troops, ibid.
-Chap. XVIII. OF an exemption from taxes, 322 Chap. XIX. Which is moſt ſuitable tothe prince and to the people, the farming the revenues or the managing them' by commiſion 3324 Chap. XX. O the farmers of the revenues, 326
+Chap. XVIII. OF an exemption from taxes, 322
+Chap. XIX. Which is moſt ſuitable tothe prince and to the people, the farming the revenues or the managing them' by commiſion 3324
+Chap. XX. O the farmers of the revenues, 326
 
 #7 þ 183
 * * Ex; 3 7
@@ -1164,7 +1276,8 @@ N 8A
 
 *
 
-N * „ X 0 * 2
+N * „
+X 0 * 2
 
 SEX
 
@@ -1189,7 +1302,8 @@ the neceſſary relations ariſing, from
 
 nature of things. In this ſenſe all be-
 
-ings have their laws, lis Jaws; thermaterial world its laws, the intelligenices oh ſuperfor: toimanithcirlaws, man in dee the beafts 85
+ings have their laws, lis
+Jaws; thermaterial world its laws, the intelligenices oh ſuperfor: toimanithcirlaws, man in dee the beafts 85
 
 their lays, * 15 ar „ f N 1 pt 6 2 i, * if FO Y Wir WW.
 
@@ -1229,7 +1343,8 @@ Fn i wi 1, 7
 
 EN 0 r wie * ſome alſo which they never made. Before there 1 were intelligent beings, they were poſſible; they had therefore poſſible relations, and conſequently poſſible laws. Before laws were made, there were relations of poffible juſtice. To ſay that there is nothing juſt or- unjuſt but what is commanded orforbidden by poſitive laws, is the ſame as ſaying, ..
 that before the deferibing of a circle all the radii |
-were not equal; by: — i Wx muſt therefore acknowledge relations of j ju- Le. ſtice antecedent to the poſitive law by which they - _ are eſtabliſhed: as for example, that if human ſocieties exiſted, it would be right to conform to th laws; if there were intelligent beings that had received a benefit of another being, they ought to ſhew their gratitude; if one intelligent being had created another intelligent being, the latter out to continue in its original ſtate of dependance; if one intelligent being i injures mother, it deſerves a retaliation; and ſo forth.
+were not equal; by: — i
+Wx muſt therefore acknowledge relations of j ju- Le. ſtice antecedent to the poſitive law by which they - _ are eſtabliſhed: as for example, that if human ſocieties exiſted, it would be right to conform to th laws; if there were intelligent beings that had received a benefit of another being, they ought to ſhew their gratitude; if one intelligent being had created another intelligent being, the latter out to continue in its original ſtate of dependance; if one intelligent being i injures mother, it deſerves a retaliation; and ſo forth.
 Bo r the intelligent world is not near 0 well governed as the phyſical. For though the former has alſo its laws, which of their own nature are invariable, it does not conform to them ſo exactly as the ' phyſical world. This is becauſe, on the one band, particular intelligent beings are of a finite nature, and conſequently liable to error; and on the other, their nature requires them to be free agents. Hence they do not ſteadily conform to their primitive laws; and they even frequently infringe thoſe nen ved 1 have made themſelves. - 3 . WHETHER brutes be governed by de had}. * laws of motion, or by a particular movement, we know not. Be that as it may, they have not a more - intimate relation to God than the reſt of the make: *
 | A 2 | Om
 
@@ -1251,7 +1366,8 @@ attentive than we to ſelf· preſervation, and do not make ſo bad a uſe af th
 Max, as a phyſical being, is like other bodies,
 | governed by invariable laws. As an intelligent
 being, he continually violates the laws eſtabliſhed by God, and changes thoſe of his own inſtituting.
-Though left to his own private direction, he is, 'nevertheleſs, a limited being, and ſubjeR, like all finite intelligences, to ignorance and error: even his imperfe& knowledge he loſeth; and as a ſenble creature, he is ſubject to numberleſs impetuous paſſions. Such a being might every inſtant forget his Maker; God has therefore reminded
+Though left to his own private direction, he is,
+'nevertheleſs, a limited being, and ſubjeR, like all finite intelligences, to ignorance and error: even his imperfe& knowledge he loſeth; and as a ſenble creature, he is ſubject to numberleſs impetuous paſſions. Such a being might every inſtant forget his Maker; God has therefore reminded
 | him of his duty by the laws of religion. Such a
 
 1 being is liable every moment to forget himſelf;
@@ -1282,12 +1398,16 @@ aws. In order to have a perfect knowledge of
 a bliſnment of ſociety: the laws received i in ſuch A A
 nich ſtate would be thoſe of nature. |
 
-Tux law which imprints on our minds the idea of a Creator, and inclines us towards him, is the Art in importance, though not in order, of mant al laws. Man in a ſtate of nature would have the” > F faculty of . knowing, before he had acquired any pnowledge. It is very evident that his, firſt ideas bg vould not be of a ſpeculative nature; he would \ a [think of the preſervation of .his being, before he ould enquire into. its origin. Such a man would feel nothing in himſelf at ſitſt but impotency and 5 weakneſs; his timidity and apprehenſions would ! all "be exceſſive; as appears from inſtances (were there any neceſſity of proving it) of ſavages found in
+Tux law which imprints on our minds the idea of a Creator, and inclines us towards him, is the
+Art in importance, though not in order, of mant al laws. Man in a ſtate of nature would have the” >
+F faculty of . knowing, before he had acquired any pnowledge. It is very evident that his, firſt ideas bg vould not be of a ſpeculative nature; he would \ a
+[think of the preſervation of .his being, before he ould enquire into. its origin. Such a man would feel nothing in himſelf at ſitſt but impotency and 5 weakneſs; his timidity and apprehenſions would ! all "be exceſſive; as appears from inſtances (were there any neceſſity of proving it) of ſavages found in
 * woods , trembling at the motion of leafs and fly-
 ing from every ſhadow. .
 Ix this condition every man, instead = being * led ſenſible of bits: equality, would i imagine: himſelf i in-5 ferior- There would therefore be no danger of their attacking one another; the firſt law of nature
 
-mk would be peace. x 55 Fux natural deſire which Hobbes attributes to
+mk would be peace. x
+55 Fux natural deſire which Hobbes attributes to
 ore | For inſtance, the ſavage found in the woods of Hanover: 1 N
 
 ical vun taken over to England i in the reign of George L |
@@ -1306,7 +1426,8 @@ Honnks enquires, Why men go PITT; 5 *
 * tecks and keys ta faſten their doors, if they be not natu-·
 rally in a flate of war 7 But is it not plain that he at-
 
-7 n Io wo!
+7 n
+Io wo!
 
 { ' tributes to mankind before the eſtabliſhment of ſociety, what can happen but in conſequence of this
 eftabliſhment, which furniſhes them with moti ves |
@@ -1343,18 +1464,22 @@ We. * . #2 £3 15
 F . n A 7. n. 5 of petve Lows.
 
 | 0 aner do mankind enter into a ſtate of
-IV ſociety; than they loſe a fenſe of their weak-W neſs; e equality ceaſes, and then n ſtate of war
+IV ſociety; than they loſe a fenſe of their weak-
+W neſs; e equality ceaſes, and then n ſtate of war
 1 |  commerices. | hoo 1.90
 Excn particular ſociety beginsto kerlits ſtrengrli, © whence ariſes a ſtate of war betwixt different nations. The individuals likewiſe of each ſociety be-
 | eome ſenſible of their ſtrengths hence the princi-
-pal advantages of this ſociety they endeavour to turn to their own emolument;. which: conſtitutes 2 +" ſtate of war betwixt them. 5 Tuxxss two different kinds of ſtates give riſe to 6 e laws. Conſidered as inhabitants of ſo great n the 2 planet, which neceſfarihy contains x vaſt number h of of nations, they 1 Have laws relative to their mutual tion WF intercourſe; which is what is called by us the law nent WF of nations. As members of a ſociety that muſt be have properly ſupported, they have laws relative to the IWF governors and tlie governed; and this we call poktic law. They have alſo another kind of laws, as they tand in relation to each other; "which is
+pal advantages of this ſociety they endeavour to turn to their own emolument;. which: conſtitutes 2 +" ſtate of war betwixt them. 5
+Tuxxss two different kinds of ſtates give riſe to 6 e laws. Conſidered as inhabitants of ſo great n the 2 planet, which neceſfarihy contains x vaſt number h of of nations, they 1 Have laws relative to their mutual tion WF intercourſe; which is what is called by us the law nent WF of nations. As members of a ſociety that muſt be have properly ſupported, they have laws relative to the
+IWF governors and tlie governed; and this we call poktic law. They have alſo another kind of laws, as they tand in relation to each other; "which is
 
 the ciui lau bs 3 — |
 Tat law of nations is ' naturally founded on this
 
 principle, that different nations ought in time of peace to do one another all the good in their pow-
 | er, and in time of war as little injury as poEble, |
-without hurting their real intereſts. 6 Vic rok v is the object of war; that of victo-
+without hurting their real intereſts. 6
+Vic rok v is the object of war; that of victo-
 
 35 is vhs * that of een Er <0
 
@@ -1368,18 +1493,26 @@ n
 
 1 * — REF
 
-» R u rr ITE) From this and the preceding ule all thoſe rules are derived which form the ha of nations.
+» R u rr ITE)
+From this and the preceding ule all thoſe rules are derived which form the ha of nations.
 
-AL countries have a law of nations, even the ' Troquois themſelves, though: they eat their priſoners: for they ſend and receive ambaſſadors, and un-
+AL countries have a law of nations, even the
+' Troquois themſelves, though: they eat their priſoners: for they ſend and receive ambaſſadors, and un-
 - derſtand the rights of war and peace. The mi
-fortune is, that their law of nations. i is not fgu ed on true principles. 1555 BuasipEs the law of nations relating.to, all i- 8 eties, there is a polity or civil conſtitution for each 9 Farticularly conſidered. No ſociety can ſubſiſt Wl without a form of government. The wnitedfirength of individuals, as Gravina very juſtly obſerves, con-Atitutes what ue call the body Folitie. 1 Tux general power may be in the hands af; a
+fortune is, that their law of nations. i is not fgu ed on true principles. 1555
+BuasipEs the law of nations relating.to, all i- 8 eties, there is a polity or civil conſtitution for each 9
+Farticularly conſidered. No ſociety can ſubſiſt Wl without a form of government. The wnitedfirength of individuals, as Gravina very juſtly obſerves, con-
+Atitutes what ue call the body Folitie. 1
+Tux general power may be in the hands af; a
 | fingle perſon, or of many. Some imagine that
-nature having eſtabliſhed paternal , authority, "the moſt natural. government was that of a ſingle perfon... But the example of paternal authority proves nothing. For if the power of a father be relative to a fingle. government, that of brothers after the deceaſe of a father, and that of couſin- germans after the death of brothers, refer to a government of many. The political power neceſſarily comprehends the union of many families. _ I is better, to ſay, that the government moſt
+nature having eſtabliſhed paternal , authority, "the moſt natural. government was that of a ſingle perfon... But the example of paternal authority proves nothing. For if the power of a father be relative to a fingle. government, that of brothers after the deceaſe of a father, and that of couſin- germans after the death of brothers, refer to a government of many. The political power neceſſarily comprehends the union of many families. _
+I is better, to ſay, that the government moſt
 
 ceonformable to nature is that which beſt agrees with the humour and diſpoſition of the dende in
 
 whoſe favour it is eſtabliſhed, |
-Tux ftrength. of individuals cannot 1 ed without a conjunction of all their wills. Tze conjunction of thoſe wills, as Gravina again well ob-ſerves, i what we call the CIVIL STATE. :\/ Law in general 1 is human reaſon, ' inaſmuch as it governs all the nations of the univerſe; the poli-
+Tux ftrength. of individuals cannot 1 ed without a conjunction of all their wills. Tze conjunction of thoſe wills, as Gravina again well ob-ſerves, i what we call the CIVIL STATE. :\/
+Law in general 1 is human reaſon, ' inaſmuch as it governs all the nations of the univerſe; the poli-
 
 N Emer. 217: r A W has
 | tical and:civil-laws of each nation ought to be on
@@ -1388,8 +1521,11 @@ applied.
 Prey EY to Weeds ſuah mmer. 65 the people for whom they are made, that it is a great chance if thoſe of one nation ſuit mother.
 TER ought to be relative to the nature and $ principle of each government: whether they form ti, as may be faid of politic laws; or whether they
 ſupport it, as in the: caſe of civil inſtitutions. |
-TRE x ought. to be relative to the climate of each Feountry, to the quality of its ſoil, to its ſituation and extent, to the chief occupation of the natives, W whether huſbandmen, huntſmen, or ſhepherds :
-"W chey ſhould have a relation to the degree of liber - ty which the eonſtitution will bear; to the religion of the inhabitants, to their inclinations, riches, numbers, commerce, manners, and cuſtoms. In mort, they have relations to each other, as alſo to their origin, to the intent of the legiſlator, and to the order of things on Which they are eſtabliſhed; in all which different views they ſhould be eonſi-Pere.
+TRE x ought. to be relative to the climate of each
+Feountry, to the quality of its ſoil, to its ſituation and extent, to the chief occupation of the natives,
+W whether huſbandmen, huntſmen, or ſhepherds :
+"W chey ſhould have a relation to the degree of liber - ty which the eonſtitution will bear; to the religion of the inhabitants, to their inclinations, riches, numbers, commerce, manners, and cuſtoms. In mort, they have relations to each other, as alſo to their origin, to the intent of the legiſlator, and to the order of things on Which they are eſtabliſhed; in all which different views they ſhould be eonſi-
+Pere.
 
 Furs is what I have undertaken to do in the following work. I ſhall examine all theſe together,
 | lince they conſtitute what 1 _ the SPFRLT OF
@@ -1460,7 +1596,9 @@ EREN the body of the people in 2 1 lie. is poſſeſſed of the ſupreme power, 
 
 202. | - THE, SP I;R(F T 200x127,
 is called a democracy. When the ſovereign power = lodged in the bands. of a part of ho ren is then an ariftacracy.
-In a demottacy the people ate i ſome reſpets the ſovereign, and in others the ſuhjecr. 8 'TarRE can be no exerciſe of ſovereignty but Fo their ſuffrages, which are their own will; now the ſovereign's will is the ſovereign himſelf. --The
+In a demottacy the people ate i ſome reſpets the ſovereign, and in others the ſuhjecr. 8
+'TarRE can be no exerciſe of ſovereignty but
+Fo their ſuffrages, which are their own will; now the ſovereign's will is the ſovereign himſelf. --The
 * laws therefore which eſtabliſh the right of ſuffrage
 8 fundamental to this government. And indeed it is as important to regulate in a republie, in what mannet, by whom, to whom, and concerning what, frages are to be given, as - it is in a monarehy to know who is the Princes and in wa manner ws
 ſhould govern. |
@@ -1485,11 +1623,16 @@ Romans and their decline, "Op * |
 
 "4
 
-, -- th <a; tit of ” * F "IO IR WE ADC N „ eh. by N * 7 v4 A. * ä 1. 5 : - * * * R Y * * rr * We rs, : : 7 7 : : : 1 RES. LS * * ö A - e 1 * + .
+, -- th <a; tit of ” * F "IO IR WE ADC N „ eh. by N * 7 v4 A. * ä 1. 5 : - * * * R Y * *
+rr * We rs, : : 7 7 : : :
+1 RES. LS * * ö
+A - e 1 * + .
 
-aner . E iA „„ 13 Tux people, in- whom the ſovereigu over re-
+aner . E iA „„ 13
+Tux people, in- whom the ſovereigu over re-
 
-des, ought to have the management of c Very thing E withio their reach; what exceeds: their ue
+des, ought to have the management of c Very thing
+E withio their reach; what exceeds: their ue
 
 muſt be tranfacted by cheir miniſters. | £
 ©: Tu miniſters cannot properly des 4
@@ -1500,7 +1643,9 @@ ing them: it is therefore a fundamental maxim in
 
 chis government, that the people ſhould . W miniſters, hat is, their magiſtrats.
 Tux, as welbas ſovereigus, and e |
-; have occaſion to be directed by a council ri ſenate, But to have a proper confidence in theſe, they ſhould have the chuſing of the members; whether the election be made by themſelves, as at Athens 3 Por by ſame magiſtrate appointed for that purpoſe, as was cuſtomary at Rome on certain occaſions.
+; have occaſion to be directed by a council ri ſenate,
+But to have a proper confidence in theſe, they ſhould have the chuſing of the members; whether the election be made by themſelves, as at Athens 3
+Por by ſame magiſtrate appointed for that purpoſe, as was cuſtomary at Rome on certain occaſions.
 
 ITE people are very well qualified for chuſing
 
@@ -1525,7 +1670,8 @@ No; this is beyond the R of their abilities.
 1 THE S IRNIr voor re.
 Snob we doubt of the people's natural ca. pacity, in reſpect to the diſcernment of merit, we need only caſt an eye on the continual ſucceſſion Wi of aſtoniſhing elecxions made by the Athenians and
 Romans; which no one _ will attribute to | 3
-W n 0 Ws know, that An che en of Hover aſ-
+W n 0
+Ws know, that An che en of Hover aſ-
 
 fumed to themſelves the right of raiſing plebeians Wl to public offices, yet they never would exert this
 
@@ -1544,7 +1690,8 @@ Zut the people have always too much or too little motion. Sometimes with a hundr
 
 I a popular ſtate the people are divided into certain elaſſes. It is in the manner of making this
 
-diviſion that great legiſlators have ſignalized themfelves; and it is on this the duration and n of democracy have always depended. 11 S xERVIUsS Tullius followed the ſpirit of ariſtocracy in the diſtribution of his claſſes. We find
+diviſion that great legiſlators have ſignalized themfelves; and it is on this the duration and n of democracy have always depended. 11
+S xERVIUsS Tullius followed the ſpirit of ariſtocracy in the diſtribution of his claſſes. We find
 
 Page 691 and 692. Wechel. edit. ann. 1396.
 
@@ -1557,7 +1704,8 @@ choſen only ans Gf RS TORO GR of peo
 
 Po N. 0 F L A W . *. 95
 
-in Livy *, and in Dionyſius Hallicarnaſſeus , in what manner he lodged the right of ſuffrage in the hands of the principal citizens. He had divided 1 he people of Rome into a Lande and ninety- _ WT three centuries, which formed fix claſſes; and ranks
+in Livy *, and in Dionyſius Hallicarnaſſeus , in what manner he lodged the right of ſuffrage in the hands of the principal citizens. He had divided 1 he people of Rome into a Lande and ninety- _
+WT three centuries, which formed fix claſſes; and ranks
 
 ing the rich, who were in-ſmaller numbers, in the firſt centuries, and. thoſe in middling circumſtan= ces, who were more numerous, in the next, hethrew che indigent multitude into the laſt; and as each
 
@@ -1565,7 +1713,8 @@ century had but one vote, it was property rather
 
 h than numbers which decided the elections.
 
-Son on divided the people of Athens into four In this he was directed by the ſpirit of
+Son on divided the people of Athens into four
+In this he was directed by the ſpirit of
 
 ple of eaſy fortunes...
 As the diviſion of thoſe who have a right of
@@ -1640,7 +1789,8 @@ nagi-
 
 d within bounds by the gravity of eminentrperſo-
 
-lot, nages. Hence, by rendering the ſuffrages feeret in hoſe che Roman republic, all was ruined; it was no long-Qed er poſſible to ditect a papulace:that ſought its own. one deſtruction. But when the body of the nobles are un- bub 0 vote in ancariſtocracy+3;- or in democracy the ame ſenate $3, as the buſineſs is then only to — indice. N Prigues, the ſaffrages.cann@t-de-too fecret.
+lot, nages. Hence, by rendering the ſuffrages feeret in hoſe che Roman republic, all was ruined; it was no long-
+Qed er poſſible to ditect a papulace:that ſought its own. one deſtruction. But when the body of the nobles are un- bub 0 vote in ancariſtocracy+3;- or in democracy the ame ſenate $3, as the buſineſs is then only to — indice. N Prigues, the ſaffrages.cann@t-de-too fecret.
 
 hed, x a ſenate intriguing. is- dangerous; as it is al.
 
@@ -1650,7 +1800,8 @@ ve often ſee them as much inflamed en the aeeaunt ſuf . of an/ actor, as ever 
 
 | longing: to it, they peaceably wait for theit hire.
 
-hich "Ih Ii al fundamental law in democracies, tha
+hich
+"Ih Ii al fundamental law in democracies, tha
 * 5 38 0
 | . Ax Atens th pogl nbd u ln up thei und. 8
 ted I As at Venice. |
@@ -1662,7 +1813,8 @@ you WH 222 agites to be public, in order to manage them as 1 3
 
 -
 
-ol , 2 K . - 1 : Y : : n 9 - * a ' ) 9 1 7 A p x . ©. "I RY : Me 0" * a " \ o * . Re ? 5. — * 4 3» * 7 * wn * ? 4 IS 2 1 * - x * 8 * * 4+ 8 5 1 "Whos > =. * a , I. 3 . , j * —
+ol , 2 K . - 1 : Y : : n 9 - * a ' ) 9 1 7 A p x . ©. "I RY : Me 0" * a " \ o * . Re ? 5. — * 4 3» * 7 * wn * ? 4 IS 2 1 * - x * 8 * * 4+ 8 5
+1 "Whos > =. * a , I. 3 . , j * —
 # < * I 4
 
 ena 47. a F * 4 WS. ip
@@ -1701,7 +1853,8 @@ and executive authority; and the reſt of the people are, in reſpect to them, t
 
 a monarchy: in reſpect to the ſovereign,
 
-Tr do not vote here by lot, for this would be productive of inconveniencies only- And in-' deed, im a. government where the moſt mortifying diſtinctions are already eſtabliſhed, though they were to be: choſen by lot, ſtill they would not ceaſe to be odious; it is the 2 1 they cuvys and not the magiſtrate. .
+Tr do not vote here by lot, for this would be productive of inconveniencies only- And in-
+' deed, im a. government where the moſt mortifying diſtinctions are already eſtabliſhed, though they were to be: choſen by lot, ſtill they would not ceaſe to be odious; it is the 2 1 they cuvys and not the magiſtrate. .
 
 WHew the nobility are e HD muſt be'a ſenate to- regulate the affairs which-the body of the nobles are incapableof deciding, and to prepare others for their deciſion. In this cafe it may be wk; that. the eee is in ſome. MARI. 2 In
 
@@ -1727,7 +1880,8 @@ of de. I x would be a very happy thing in an
 
 > ſome cy, if the people, in ſome meaſure, could be raif-
 
-nit. WE cd from their ſtate of annihilation. Thus at Ge-Tk: noa the bank of St. George being adminiſtered by
+nit. WE cd from their ſtate of annihilation. Thus at Ge-
+Tk: noa the bank of St. George being adminiſtered by
 
 for the the people h, gives them a certain influence in the
 
@@ -1742,7 +1896,8 @@ if Zen to exorbitant power produces monarchy, or
 
 lative 1 == ſomething more than monarchy. In the latter the © 2s of laws have provided for, or in ſome meaſure adapt
 
-W cd themſelves to, the conftitutionz and the prin-W ciple of government checks the ſovereign: but i in a
+W cd themſelves to, the conftitutionz and the prin-
+W ciple of government checks the ſovereign: but i in a
 
 ould
 
@@ -1813,7 +1968,8 @@ cn. rAI. Wr 1 A Wi” 222
 For who is it that in the management even of his
 
 | domeſtic affairs would be thus confined? At Ra-
-guſa the chief magiſtrate of the republic i is chang-Let monthly, the other officers « every week, and the governor of the caſtle every day: But this can take place only in a ſmall republic ſurrounded + by
+guſa the chief magiſtrate of the republic i is chang-
+Let monthly, the other officers « every week, and the governor of the caſtle every day: But this can take place only in a ſmall republic ſurrounded + by
 | formidable powers, who might eaſily corrupt fugh
 
 petty and inſigniſicant magiſtrates. |
@@ -1859,12 +2015,14 @@ of the Relation of Laws te the 3 of monarchical Government.
 
 H E 1 ſubordinate and 8 powers, conſtitute the nature of monarchi-
 
-cal government; I mean of that in which a ſingle perſon governs by fundamental laws. I faid, the intermediate, ſubordinate and dependent powers. And indeed, in monarchies the prince is the ſource of all political and civil power. Theſe fundamental laws neceſſarily ſuppoſe the intermediate channels through which the power flows: for if there be only the momentary and capricious will of a ſingle _ perſon to govern the ſtate, nothing can be fixed, and conſequently there is no fundamental law. 1 ITE moſt natural, intermediate and ſubordinate power is that of the nobility. This in ſome manner ſeems to be eſſential to a monarchy, whoſe
+cal government; I mean of that in which a ſingle perſon governs by fundamental laws. I faid, the intermediate, ſubordinate and dependent powers. And indeed, in monarchies the prince is the ſource of all political and civil power. Theſe fundamental laws neceſſarily ſuppoſe the intermediate channels through which the power flows: for if there be only the momentary and capricious will of a ſingle _ perſon to govern the ſtate, nothing can be fixed, and conſequently there is no fundamental law. 1
+ITE moſt natural, intermediate and ſubordinate power is that of the nobility. This in ſome manner ſeems to be eſſential to a monarchy, whoſe
 
 fundamental maxim is, no monarch, no nobility ; no
 
 nobility, no monarch ; but there may be a 8 : prince. . :
-THERE are men hs have e in ſome countries in Europe to aboliſh the juriſdiction of the nobility; not perceiving that they were driving at the very thing that was done by the parliament of England. Aboliſh the privileges of the lords, the
+THERE are men hs have e in ſome countries in Europe to aboliſh the juriſdiction of the nobility; not perceiving that they were driving at the very thing that was done by the parliament of
+England. Aboliſh the privileges of the lords, the
 
 clergy, and cities in a monarchy, and you will ſoon
 
@@ -1907,7 +2065,8 @@ iſhed all the intermediate powers, of which their monarchy was compoſed. _ The
 
 narf. Ar. o r 1 4 0 . 23dw
 
-gueſtion is not, whether their juriſdiction was juſt-K conſtitutes a part of the laws of the country, and between two powers acknowledged independent, the
+gueſtion is not, whether their juriſdiction was juſt-
+K conſtitutes a part of the laws of the country, and between two powers acknowledged independent, the
 
 conditions ought not to be reciprocal; and whe- _ her it be not equally the duty of a good ſubject to
 
@@ -1926,7 +2085,8 @@ TRE Engliſh, to favour their liberty, have abo-
 
 — — JCI —
 
-— — ————_—_— * 0 PER SEN I n v : 9 Sy 1 by . 1 - \ #2 a "= a p * —
+— — ————_—_— * 0 PER SEN I n v : 9 Sy 1 by . 1 - \ #2 a
+"= a p * —
 
 = THE SPIT RAT ο in of reaſon to be jealous of this liberty; were they eveto be ſo unhappy as to loſe it, they would: be the moſt ſervile people in the world.
 
@@ -1935,7 +2095,8 @@ Iican an nionarchical conſtitution, was one of the |
 greateſt- promoters of deſpotiſm ever known in Europe: 'Befides the violent and extraordinary chang-. es owing to his direction, he would fain ſuppreſs all \ 0 tlie intermediate ranks, and ab6liſh 'the: political MY communities. He was difſolying4 the monarchy Wi by his-chimerical reimburſements, ani ſeemed as
 | BEA was deſirous of TY the eqnfticu-
 b tis L |
-Ir is not- ET? to hive imermedinne powers in a monarchy; there muſt be alſo a depoſitary of the Jaws. This depoſitary can only be the judges of che ſupreme courts of juſtice, who promulge the
+Ir is not- ET? to hive imermedinne powers in a monarchy; there muſt be alſo a depoſitary of the
+Jaws. This depoſitary can only be the judges of che ſupreme courts of juſtice, who promulge the
 new laws, and” reviye the obſolete. | The natural
 ignorance of the nobility, their indolence, and contempt of civil government, require there ſnould be a body inveſted with a power of reviving and exe-
 
@@ -1972,7 +2133,8 @@ re vaſt number of difficulties againſt his election, from it a thorough convic
 
 aid, I hu never have thought that theſe ana '®
 
-$ The oriental kings Were! have viairs, bs Sir Jobs Chardin, Vor.T be - Abt
+$ The oriental kings Were! have viairs, bs Sir Jobs Chardin,
+Vor.T be - Abt
 
 rere 3 ———
 
@@ -1989,11 +2151,13 @@ Tux more extenſive the kingdom, the larger the Y ſeraglioz and conſequently t
 5
 B.
 
-— ö ; — —— Cs 5 „ FO 4} by X Of . FX” T6 3 * ; * 3 Ars e 8 ; as : - *
+— ö ; — —— Cs 5 „
+FO 4} by X Of . FX” T6 3 * ; * 3 Ars e 8 ; as : - *
 — 1 1
 — — **
 
-1 5 ar. e * Sin 27 Eaſ- ITE 5 00. O · O o·o·
+1 5 ar. e * Sin 27
+Eaſ- ITE 5 00. O · O o·o·
 
 un- . Op
 
@@ -2017,7 +2181,8 @@ Te E THERE is this difference between * thenature
 
 and principle of government; that the former is that by which it is conſtituted, the latter that by which it is made to aft. One is its particular ſtructure, and the other the human paſſions which ſet it in motion,
 
-Now laws ought to be no leſs relative to the principle than to the nature of each governi We muſt therefore examine this principle, w
+Now laws ought to be no leſs relative to the principle than to the nature of each governi
+We muſt therefore examine this principle, w
 
 | ſhall be the ſubject of this third book. , 7 2
 
@@ -2062,7 +2227,8 @@ ce
 .
 
 enAp. it.
-only from. tho corruption of the repu xls ſtare nt nenn 1. 36 84 11 2 10 0 Nao! 165 83: Fes Ir was-a'veryidroll ſpectacle in the laſt century
+only from. tho corruption of the repu xls ſtare nt nenn 1. 36 84 11 2 10 0 Nao! 165 83: Fes
+Ir was-a'veryidroll ſpectacle in the laſt century
 
 che eſtabliſnment of demoeracy. As they who had 2 thare in the direction of public affairs were void of virtue; as their ambition was' inflamed by the
 fucceſs of the | moſt daring of their members; as
@@ -2073,11 +2239,13 @@ tions, attempted to erect a commonwealth, but invain. At length, when the countr
 had ſo wantonly proſeribed
 
 | 1 this unhappy city was incapable of that bleſ-
-fing. She had only the feeble remains of virtue, WM which were always diminiſhing : inſtead of being
+fing. She had only the feeble remains of virtue,
+WM which were always diminiſhing : inſtead of being
 
 Caius Claudius, Nero, and Domitian, ſhe riveted
 
-aim was at the tytant, but not at the uſurpation-Tux politic Greeks, who lived under a popular
+aim was at the tytant, but not at the uſurpation-
+Tux politic Greeks, who lived under a popular
 
 government, knew no other ſupport than virtue.
 
@@ -2122,7 +2290,8 @@ WF jects of their deſires are changed; what they were.
 free, while under the; reſtraint; of laws, but they would fain now be free to act againſt law z and as each citizen is like a ſlave who has run away from his maſter, what was a maxim of equity he names
 > wig what was a rule of action he ſtiles con-
 = nt; and to precaution hegives the name. of fear, |
-rugality, and not the thirſt of gain, now paſſes for E Formerly the wealth of individuals con-ſtituted the publie treaſure; but now this is become rde patrimony of private perſons. The members of the commonwealth riot on the public ſpoils, and its ſtrength is only the power of a few, and the li-.
+rugality, and not the thirſt of gain, now paſſes for
+E Formerly the wealth of individuals con-ſtituted the publie treaſure; but now this is become rde patrimony of private perſons. The members of the commonwealth riot on the public ſpoils, and its ſtrength is only the power of a few, and the li-.
 centiouſneſs of many. |
 _ ATHENS was poſſeſſed of the 6 8 of
 farons, when ſhe triumphed fo ghorioufly, and when |
@@ -2159,7 +2328,8 @@ IX"
 
 e -L'A * *
 
-as often riſen out of her ruins, was overthrown at Chæeronea, and at one blow deprived of all kopes of
+as often riſen out of her ruins, was overthrown at
+Chæeronea, and at one blow deprived of all kopes of
 
 | | reſource. What does it avail her, that Philip ſends _
 dack her priſoners, if he does not return her men ?
@@ -2175,7 +2345,8 @@ would. fuin be citizens without a city, and beholden for cheir riches to eit ver
 
 | principal citizens as hoſtages ; ſhe forced them
 
-next to ſurrender their arms and ſhips; and then From the deſperate efforts of this defenceleſs city, one ma; judge of what*ſhe might n. in 1 full mono) and N ;
+next to ſurrender their arms and ſhips; and then
+From the deſperate efforts of this defenceleſs city, one ma; judge of what*ſhe might n. in 1 full mono) and N ;
 
 virtue. 8 Þ cet ii 24
 
@@ -2190,11 +2361,13 @@ cy. True it is, that i in the latter it is not fo _ lutely requiſite.
 
 © Taz people, who in reſpect to the nob
 
-the ſame as the ſubjects with regard to a rergiſn, are reſtrained by their laws. They have, there-4 This laſted three years,
+the ſame as the ſubjects with regard to a rergiſn, are reſtrained by their laws. They have, there-
+4 This laſted three years,
 
 B 4 Fx
 
-tothe power re ec and: N. gs err time ro R them. hs
+tothe power re ec and: N. gs err time ro
+R them. hs
 
 AK. ES = 0 El USC — I TIE
 
@@ -2251,7 +2424,8 @@ y 4 "
 50 a 3
 
 * * 2 , «* & 4 — +] 10 F x4 : | ö ; #4
-1 th sf 7 1 £ 7 214 5 . i * "a4 „ . 3 20 PEI ICE LF LL ii - 3% * 1 WY
+1 th sf 7 1 £ 7 214 5 . i * "a4 „ . 3
+20 PEI ICE LF LL ii - 3% * 1 WY
 
 c HA P. „ v. ine
 
@@ -2261,7 +2435,8 @@ an. tüte 10 not. the bub mnarchial 220238 54 * nn 712
 
 9 47 hs. 5 * 3 92 FS * Fw
 
-, * 7. 1 D040 40 47 # 197 2110 91 280 1 12 5 7
+, * 7. 1
+D040 40 47 # 197 2110 91 280 1 12 5 7
 
 „oller does great things in- ente with as little virtue as poſſible. Thus in the
 
@@ -2289,7 +2464,8 @@ Thou all erimes be in their: ownmaturepublic, yet there is a diſtinction betwee
 
 public, and thoſe that are private, which are ſo cal
 
-led, ; becauſe they are more hurtful to :individuals; than to the community. iilog sii al Now in republics eser be are more pub lic, that is, they attack the conſtitution more than! they, do, individuals; and in monarchies, public: crimesare more private, that is; they are mors prejudicial to private people than to the conſtitution.
+led, ; becauſe they are more hurtful to :individuals; than to the community. iilog sii al
+Now in republics eser be are more pub lic, that is, they attack the conſtitution more than! they, do, individuals; and in monarchies, public: crimesare more private, that is; they are mors prejudicial to private people than to the conſtitution.
 
 I mort that no one will be offended with what:
 Thave been ſaying; my obſervations are faunded! e
@@ -2311,7 +2487,8 @@ let us recollect the converſations: and ſentiments of |
 people of all countries in reſpect to the wretched |
 character of courtiers; and we ſhall find, thattheſe are not airy ſpeculations, but eee by a
 
-. melancholy experience. * Auslrie in idleneſs, 3 mined wich 7 pride; a deſire of riches without induſtry; averſi- b 1 on to truth; flattery, perfidy, violation of engage- 1
+. melancholy experience. *
+Auslrie in idleneſs, 3 mined wich 7 pride; a deſire of riches without induſtry; averſi- b 1 on to truth; flattery, perfidy, violation of engage- 1
 ments, contempt of civil duties, fear of the prince's |
 virtue, hope from his weakneſs, but above all, a continual ridicule caſt upon virtue, are, I think, the 1 characteriſtics by which moſt courtiers in all ages and countrięs have. been conſtantly di ſtinguiſhed.
 Now it is exceeding difficult for the leading men of
@@ -2359,7 +2536,8 @@ it is provided with another. Honour, that is, the
 
 prejudice of every perſon and rank, ſupplieth the
 
-place of the political virtue, of which I have been ſpeaking, and is every where hes repreſentative: here it is capable of inſpiring. the nobleſt actions, and, joined with the force of laws, may lead us 40 the end of government as well as virtue itſelf, HENCE, in well regulated monarchies, —
+place of the political virtue, of which I have been ſpeaking, and is every where hes repreſentative: here it is capable of inſpiring. the nobleſt actions, and, joined with the force of laws, may lead us 40 the end of government as well as virtue itſelf,
+HENCE, in well regulated monarchies, —
 
 .almoſt all good ſubjects, and very few good men;
 
@@ -2395,11 +2573,14 @@ r So any
 *
 —
 
-20 THE SPIRET - BOOK Bey, AwB3TION is hurtful in a republic. But in a monarchy it has ſome'good effects; it gives life to the government, and is attended with this advantage, that it is no way dangerous, beruuſe it * be continually reſtrained;
+20 THE SPIRET - BOOK Bey,
+AwB3TION is hurtful in a republic. But in a monarchy it has ſome'good effects; it gives life to the government, and is attended with this advantage, that it is no way dangerous, beruuſe it * be continually reſtrained;
 Ir is with this kind of government as with the fyſtem df the world, in which there is a power _ -that' conſtantly repels all bodies from the center,
 - #hd"a' power of gravitation that attracts them to it.
-«Honour ſets all the parts of the body politic in motion, and by its very action connects them; thus each individual advances the public good, while he Fu thinks of promoting his own intereſt.
-Tuvx it is, that, philoſophically ſpeaking, i it iva Falſe -honour which moves alf the parts of the government; but. even this falſe honour is as-uſeful to the public, as true enten could polibly = to 1 people.
+«Honour ſets all the parts of the body politic in motion, and by its very action connects them; thus each individual advances the public good, while he
+Fu thinks of promoting his own intereſt.
+Tuvx it is, that, philoſophically ſpeaking, i it iva
+Falſe -honour which moves alf the parts of the government; but. even this falſe honour is as-uſeful to the public, as true enten could polibly = to 1 people.
 Fs it not a very great Sola; to oblige men to perform the moſt difficult actions, ſuch as require an extraordinary exertion of valour and reſolution, without any other- reward, than that glory _ 4.4
 — :
 
@@ -2448,7 +2629,8 @@ pleaſes, and without the: leaſt danger, relax its ſprings. It ſupports itſe
 ger ſubſiſts, the people are left without a protẽctor.
 Ir.r is probably in this ſenſe the Cadis maintain- Bl oft that the Grand Seignior was not obliged to keep his word or oath, when he limited wy his au- al
 
-—_ T. 1 Ir is neceſſary 42 the neaple ſhould be judged 1 IR
+—_ T. 1
+Ir is neceſſary 42 the neaple ſhould be judged 1 IR
 
 by laws, and the great men by the caprice of the ſo- YN vereign; that the lives of the loweſt ſubject ſhould % be fafe, and the baſhaw's head always in danger.
 
@@ -2456,7 +2638,9 @@ We cannot mention theſe monſtrous governments
 without horror. The Sophi of Perſia, dethroned |
 in our days by Mahomet the fon of Miriveis, beheld the conſtitution ſubrerted before this revolution, becauſe he had been too ſparing of blood +.
 
-' "HisTORY informs us, that the horrid eruelties ef Domitian terrified the governors ſo, that the people recovered themſelves alittle under his reign.* Thus a torrent lays wafle one fide of a country, and on the otherleaves fields untouched, where the " is refreſhed v7 the fight of fine IEEE:
+' "HisTORY informs us, that the horrid eruelties ef Domitian terrified the governors ſo, that the people recovered themſelves alittle under his reign.*
+Thus a torrent lays wafle one fide of a country, and on the otherleaves fields untouched, where the
+" is refreſhed v7 the fight of fine IEEE:
 
 * Asit often drive in a n ilitary-riſteeracy. -
 
@@ -2483,10 +2667,14 @@ IN dclpotic ſtates, 12 DOE of . requires the moſt paſſive obedience; and whe
 tain- no mediums, terms, equivalents, or remonſtrances; keep no change to propoſe; man is a creature that blind -
 
 ly ſubmits to the abſolute will of the priace..
-I a country like this they are no more allowed = torepreſent their dread of a future danges, than to WW impute their miſcarriage to the capriciouſneſs of fortune. Man's portion here, like that of n is inſtinct, compliance and puniſnment.
+I a country like this they are no more allowed = torepreſent their dread of a future danges, than to
+WW impute their miſcarriage to the capriciouſneſs of fortune. Man's portion here, like that of n is inſtinct, compliance and puniſnment.
 LrirTLE does it then avail to plead the gan
 
-wed ments of nature, filial reſpect, conjugal or parental „be- tenderneſs, the laws of honour, or want of nes luti- the order i 13 given, and that is ſuſſicient. : . In Perſia, when the king has conderanet: a [ties perſon, it is no longer lawful to mention his name, . or to intercede in his fſavour. Even if the prince I. were intoxicated, or out of his ſenſes, the decree utry, muſt be executed i; otherwiſe he would contradict che himſelf, and the law admits of no contradiQtion. 8 This has been the way of thinking in that country in all ages; as the order whieh Ahaſuerus gave, to exterminate the Jews, could not be revoked, they were allowed the liberty of defending theraſelves, Ed Our thing however may be nn oppoſed
+wed ments of nature, filial reſpect, conjugal or parental „be- tenderneſs, the laws of honour, or want of nes luti- the order i 13 given, and that is ſuſſicient. : . In Perſia, when the king has conderanet: a
+[ties perſon, it is no longer lawful to mention his name, . or to intercede in his fſavour. Even if the prince
+I. were intoxicated, or out of his ſenſes, the decree utry, muſt be executed i; otherwiſe he would contradict che himſelf, and the law admits of no contradiQtion. 8 This has been the way of thinking in that country in all ages; as the order whieh Ahaſuerus gave, to exterminate the Jews, could not be revoked, they were allowed the liberty of defending theraſelves,
+Ed Our thing however may be nn oppoſed
 
 1 Fee sir Jobe . 4
 
@@ -2531,9 +2719,11 @@ A £ T . 141 4 "I be 7 4 IF >
 5 . +
 7 ,
 * 1 i * 5
-a x 1 , 22 i i : F * — 8 6 ＋ 7 * a WE 5% 4 $6 7 7
+a x 1 , 22 i i : F * — 8 6 ＋ 7 * a
+WE 5% 4 $6 7 7
 * | A 0 * 72 if 31 10 : 12
-5.1 v dennen : 3 5 3 2 * 2 OY 1 e 3.3 3-0 is Þ © F 33 4 * 2 £58 — 11 * 2 * 5 * * « * - »
+5.1 v dennen : 3 5 3 2 * 2
+OY 1 e 3.3 3-0 is Þ © F 33 4 * 2 £58 — 11 * 2 * 5 * * « * - »
 * * WF
 44
 *
@@ -2569,7 +2759,8 @@ eee ehe. e
 
 BOOK Tv.
 
-That the Laws of Education ought to be relative to 1 Principles of 2 overnment. 1
+That the Laws of Education ought to be relative to
+1 Principles of 2 overnment. 1
 
 S
 Of the Laws of Education.
@@ -2580,7 +2771,8 @@ ons we receive; and as they prepare us for civil life, every private family ough
 
 Ir the people in general have a principle, their conſtituent parts, that is, the ſeveral families, will 13 have one alſo. The laws of education will be therefore different in each kind of gevernment; they will have honour for their object i in monarchies; virtue in republics; and fear in deſpetic governments.
 
-C H A P. II. 2 = / Of Educatian in Monarchies.
+C H A P. II. 2 = /
+Of Educatian in Monarchies.
 
 N monarchies the chief branch of education is not taught i in colleges or aeademies. It commences, in ſome meaſure, at our ſetting out in the world; for this is the ſchool of what we call honour, that univerſal preceptor which ought to be our
 guide every where, |
@@ -2596,7 +2788,8 @@ h * K * : hobo * * q A * 9 n "IT RR
 9 a "0 n ee odd ee ER. un $4.1 |
 * 4
 
-ane z er TE Rs 43 111 8 it is that we conſtantiy hear ihrer rules or maxims, viz. that we ſhould haus a certuin nobleneſs in aur virtues; a hind of freedom: in aur morals, and a particular palitenefs in our behaviaure-Tas virtues we are here taught, are leſs what we owe to others, than to ourſelves; they are not ſo - much what draws us towards; fociety,' as ata
+ane z er TE Rs 43 111 8 it is that we conſtantiy hear ihrer rules or maxims, viz. that we ſhould haus a certuin nobleneſs in aur virtues; a hind of freedom: in aur morals, and a particular palitenefs in our behaviaure-
+Tas virtues we are here taught, are leſs what we owe to others, than to ourſelves; they are not ſo - much what draws us towards; fociety,' as ata
 ſtinguiſhes, us from our fellow citiaens. |
 Hz xz the actions of men 2 W vir»
 
@@ -2627,7 +2820,8 @@ certain frankneſs and open carriage. Truth there - fore in converſation 4s her
 
 is it for the ſake of truth? By no means. Truth is requiſite. only. becauſe x perſon habituated to ve -
 
-racity has an air of boldneſs and freedom. And Hus eee
+racity has an air of boldneſs and freedom. And
+Hus eee
 
 53111 JP +1 5+ 77 O 54
 
@@ -2646,7 +2840,8 @@ Bou r polisenelb, FE WR ſpeakive, does not
 
 _ derive its original from ſo pure a. ſouree. It riſes trom a deſire of diſtinguiſhing ourſelves. It is pride that makes us polite: we are flattered with being taken notice of for a behaviour that ſhews we are not of a mean condition, and that we have, not been bred 3 1 bdered as the ſeum of the people.
 
-_ PoLITENEss, in monarchies, is n at . One man exceſſively great renders every body elſe little. Hence that regard, which is paid to our fellow ſubjects; hence that politeneſs, equally pleaſing to thoſe by whom, as to thoſe towards whom, it is practiſed; becauſe it gives people to underſtand, that a perſon ane. or at _ IC whe cqurty1s s 7d 1,7,
+_ PoLITENEss, in monarchies, is n at . One man exceſſively great renders every body elſe little. Hence that regard, which is paid to our fellow ſubjects; hence that politeneſs, equally pleaſing to thoſe by whom, as to thoſe towards whom, it is practiſed; becauſe it gives people to underſtand, that a perſon ane. or at _
+IC whe cqurty1s s 7d 1,7,
 
 A coun air confiſts in quitting a real for a borrowed. greatneſs. The latter pleaſes the courtier more than the former. It inſpires him with a cer-- tain diſdainful modeſty, which ſhews itſelf externally, but whoſe pride infenfibly/diminifhes in pioportion to its diſtance from the ſource of this greatneſs.
 
@@ -2685,7 +2880,8 @@ Criliion refuſed 40 murder the duke of Guiſe, |
 but offered to fight him. After the maſſacre of St.
 Bartholomew, Charles IX. having. ſent orders to
 the governors in the ſeveral provinces for the Hu- |
-goncts to be ſlaughtered, viſcount Derte, who commanded at Bayonne, wrote as follows to the king, 128 Sire, among the inhabitants of this town, and your 1
+goncts to be ſlaughtered, viſcount Derte, who commanded at Bayonne, wrote as follows to the king, 128
+Sire, among the inhabitants of this town, and your 1
 majeſty's Troops, 1 could not find 2 much a 45 ene cx. |
 
 v Sce * s hiſtory.
@@ -2693,7 +2889,8 @@ v Sce * s hiſtory.
 8
 Ge
 
-THE SPIRIT BOOK 19, ' ecutioner ; they are honeſt citizens and brave ſoldi-
+THE SPIRIT BOOK 19,
+' ecutioner ; they are honeſt citizens and brave ſoldi-
 
 | ers. Vie jointly therefore intreat your majeſty to
 = command aur arms and lives in things that are prac · uf ticable, This great and generous bene ons _ bt x baſe action as a thing impoſſible
@@ -2735,7 +2932,8 @@ her i doubt, to reaſon; he has only to will. 8 a = In deſpotic ſtates, each h
 | notion of a few principles of religion. Learning
 "EN | here proves dangerous, emulation fatalz and as to
 oſt virtue, Ariſtotle cannot think there is any one vir- |
-= tue belonging to ſlaves *; if ſo, education in deou fpotic countries is confined within _ narrow E” bounds,
+= tue belonging to ſlaves *; if ſo, education in deou fpotic countries is confined within _ narrow
+E” bounds,
 ood | Herz therefore education is in Condi meds
 he | needleſs: to give ſomething, one muſt take away
 1 | every thing : and begin with making a bad ſubject,
@@ -2744,7 +2942,8 @@ Fon why ſhould edrcation take pains in form-
 4 | ing a good citizen, only to make him ſhare in the
 _ public miſery? If he loves his country, he will
 
-ftrive to relax the ſprings of government; if he W he will be undone; if he TY he
+ftrive to relax the ſprings of government; if he
+W he will be undone; if he TY he
 * 3 Polit, lib. "AI,
 
 %g
@@ -2752,7 +2951,8 @@ ftrive to relax the ſprings of government; if he W he will be undone; if he TY 
 —
 — — — 2 — . — — 1 — — =
 — — -
-« - — Ä—Ä2—— — * — — = 2— = by —— — 4 1 _— ro” — — — — — — _ — as > 82 — — — — — — - — —— Pr . ³ V . — a — ” — - — - : —
+« - — Ä—Ä2—— — * — — = 2— = by —— — 4 1 _— ro” — — — — — — _ — as > 82 — — — — — — - — ——
+Pr . ³ V . — a — ” — - — - : —
 
 — mm — — — — — — — — ay - ———_—_EESCCRERIPCICR_AMYTIBG IEICE... = —— = — io —— — — — RN — - Fs — — — — — — - * — — —— — —
 
@@ -2829,13 +3029,15 @@ TV.
 
 K — 6 2 E ak 2 * *
 * e %
-. 5 Tx * — -4 - = * * 5 . * Y n
+. 5 Tx * — -4 - = * * 5 . *
+Y n
 *
 
 a =
 c
 
-8 BL Up W 47 7 49 Mo HOT oP Garbo Io
+8 BL Up W 47 7 49
+Mo HOT oP Garbo Io
 
 Tuts vittue may be defined, the love vf the laws
 
@@ -2873,7 +3075,8 @@ Ir it happens otherwiſe, it is decküſe the in 11
 
 | preſſions made at home are elfacec 79 thoſe” they
 
-have received abroad. Tf * Ix is not the young People that A ebase they are ny
+have received abroad. Tf *
+Ix is not the young People that A ebase they are ny
 
 11 ?
 
@@ -2896,7 +3099,8 @@ Eiſlater gave to the Lacedeæmoniana, I imagine I am reading the hiſtory ef ch
 
 dawg of Crete were the model of thoſe af Sparta.z
 
-and thoſe, of Plato reformed. em ol LE T us reflect here a little on e uius with which thoſe legillatora have been endoed, to perceive; chat hy ſtriking at received cuſtama, and by conſoumding all ſorts of virtues, they ſhould
+and thoſe, of Plato reformed. em ol
+LE T us reflect here a little on e uius with which thoſe legillatora have been endoed, to perceive; chat hy ſtriking at received cuſtama, and by conſoumding all ſorts of virtues, they ſhould
 
 diſplay their wiſdom to the world. Lycutgus; by:
 
@@ -2906,7 +3110,8 @@ blending; theft with the ſpirit of juſtice, the hardeſt
 
 timents with the greateſt moderation, gave ſtability.
 
-ces, ſuch as arts, trade, money, walls: ambition Prevailed among che citizens without hopes of im ·
+ces, ſuch as arts, trade, money, walls: ambition
+Prevailed among che citizens without hopes of im ·
 
 Proving their fortune; they bad natural ſentiments
 
@@ -2965,7 +3170,8 @@ far a religion which is far more humbling in 16.
 
 ſpect to thoſe bo receive, . to aa who |
 
-0 n 107 A
+0 n
+107 A
 
 1 Florus, lib. i,
 
@@ -3053,15 +3259,19 @@ I this ſort of inſtitutions, money, as ie before remarked, muſt be baniſhed;
 
 a common: meaſure; In order to extend or ſup-
 
-port our power, we muſt be paſſeſſed of the means to which, by the a conſent of nnen 1 15 D is e
+port our power, we muſt be paſſeſſed of the means to which, by the a conſent of nnen 1 15
+D is e
 
-1 1 # b Such as were the cities of Greece. ot „ „ ; 2 A. 5 . M$: EY 17 0 , 7 6 &. 4 "1 15 : 7 5 "OW
+1 1 # b
+Such as were the cities of Greece.
+ot „ „ ; 2 A. 5 . M$: EY 17 0 , 7 6 &. 4 "1 15 : 7 5 "OW
 
 THE SPIN T BOOK Iv.
 
 —
 
-n 9 : \ ak PS f
+n 9 : \ ak
+PS f
 * -
 .
 :
@@ -3074,7 +3284,8 @@ Explicatian 2 a Paradox of the Ancients, with regard to Manners.
 
 JLYBIUS, that judicious writer, informs
 
-PE us, that muſic was neceſſary to ſoften che manners of the Arcadians, who inhabit a cold gloomy :country; that the inhabitants of Cynete, who lighted muſic, were the moſt cruel of all the Greeks,” and that no other town was ſo immerſed in debauchery and luxury. Plato is not afraid to affirm, that there is no poſſibility of making a change in muſic, without altering the frame of government. Ariſtotle, who'feems to have written dis politics only in order to contradiQ Plato, agrees with him, Hhotwithſtanding, i in regard tothe power and influence ef muſic over the manners of the people. This wus likewiſe che opinion of Theophraſtus, of Plutarch 5, and of all che 1 an opinion grounded en mature reffecxĩon; — one of the principles of their polity J. Thus it they enacted laws, and Shes nh required hut cities ſhould be governed. 15 nem
+PE us, that muſic was neceſſary to ſoften che manners of the Arcadians, who inhabit a cold gloomy :country; that the inhabitants of Cynete, who lighted muſic, were the moſt cruel of all the
+Greeks,” and that no other town was ſo immerſed in debauchery and luxury. Plato is not afraid to affirm, that there is no poſſibility of making a change in muſic, without altering the frame of government. Ariſtotle, who'feems to have written dis politics only in order to contradiQ Plato, agrees with him, Hhotwithſtanding, i in regard tothe power and influence ef muſic over the manners of the people. This wus likewiſe che opinion of Theophraſtus, of Plutarch 5, and of all che 1 an opinion grounded en mature reffecxĩon; — one of the principles of their polity J. Thus it they enacted laws, and Shes nh required hut cities ſhould be governed. 15 nem
 
 --] 1MAGINE this may be explained: In the fol- ] rde manner. It is obſervable, that in the cities of Greece, eſpecially thoſe whoſe principal object was war, all lucrative arts and profeſſions were cona as unworthy of a freeman. Ong arts, fays
 
@@ -3092,7 +3303,8 @@ W
 
 eee eee
 
-re r- 0 „ 1 4 1 Fs Xenophon », corrapt and enervate the: dedies of
+re r- 0 „ 1 4 1 Fs
+Xenophon », corrapt and enervate the: dedies of
 
 theſe thatvemerciſe them; they eblige them toqit un
 
@@ -3105,11 +3317,14 @@ forms us 2, who maintains, that a well tegulat
 ed republic will never SE . the. right and free · dom of the city 9. . 219101 et
 
 9 was. ae fervile- probeſlion;.
-and generally practiſed by the inhabitants of van» quiſhed countries. Such ag the Helotes among the Lacedzmonians, the Periecians among the Crerans;,
+and generally practiſed by the inhabitants of van» quiſhed countries. Such ag the Helotes among the
+Lacedzmonians, the Periecians among the Crerans;,
 
 the Peneftes among the Theffalians, and other con-
 
-re eee eee G, 23% I ſhort, erery kind of low commerce þ ale 83 among the Greeks; as it obliged a citiaen to ſerve and<wait on a flave, or on à lodger, or 4 This was à notion that claſhed with the ſpirit of Greek liberty; hence Plato in his lawsorders a citizen to be puniſhed if yo EPA to concern himſelf with traleeeee.
+re eee eee G, 23%
+I ſhort, erery kind of low commerce þ ale 83 among the Greeks; as it obliged a citiaen to ſerve and<wait on a flave, or on à lodger, or 4
+This was à notion that claſhed with the ſpirit of Greek liberty; hence Plato in his lawsorders a citizen to be puniſhed if yo EPA to concern himſelf with traleeeee.
 
 Tus in the Greek republics: ah magiſtrates |
 
@@ -3121,7 +3336,8 @@ were greatly embarrafſed. : My" and age * Rane
 
 $ Diophantes, ſays Ariſtotle, Polit. ch. 9th, * at Athens, hat artiſans ſhould be ſlaves to the republic,
 
-1 Plato and Arifcotle alfo require ſlaves to till the land, I FR v. Polit. Bock VII. ch. 10. True it gee E every where exerciſed by ſiaves: on the contrary, Ariſtotle obſerves, the beſt republics were thoſe in which the cititerrs themfelpes tilled the land: but this was brought about by the corraption of the ancient governments, which were become Uemoeratical * tot in eatliex eines the cities of Greere were Fubjett © an ariſtotraife 80% Weipwest.
+1 Plato and Arifcotle alfo require ſlaves to till the land, I
+FR v. Polit. Bock VII. ch. 10. True it gee E every where exerciſed by ſiaves: on the contrary, Ariſtotle obſerves, the beſt republics were thoſe in which the cititerrs themfelpes tilled the land: but this was brought about by the corraption of the ancient governments, which were become Uemoeratical * tot in eatliex eines the cities of Greere were Fubjett © an ariſtotraife 80% Weipwest.
 
 + Canponatio. c H u deut nage!
 * Book 24, 8 ON io "vis; #1 . ehen bas 715 20131 4 1
@@ -3132,7 +3348,8 @@ C4 :
 
 86 | THE ST IAI "BOOK Iv:
 
-we citizens a themſelves to trade, to agriculture, or to the arts; and yet they would: not have 2 idle l. They found therefore 47 cer for them in gymnic and military exereiſea ; and none elſe were allowed by their inſtitution + Hence the Greeks muſt be conſidered as a ſociety of. vteſtlers and baxers. - Now theſe exerciſes having a natural tendency to make people bardy and fierce, there was a neceſſity for tempering them wath) others that might ſoften their manners 9.
+we citizens a themſelves to trade, to agriculture, or to the arts; and yet they would: not have 2 idle l. They found therefore 47 cer for them in gymnic and military exereiſea ; and none elſe were allowed by their inſtitution +
+Hence the Greeks muſt be conſidered as a ſociety of. vteſtlers and baxers. - Now theſe exerciſes having a natural tendency to make people bardy and fierce, there was a neceſſity for tempering them wath) others that might ſoften their manners 9.
 For this purpoſe, muſic, which influences the mind by means. of the corporeal organs, was very proper. It is a kind of medium between manly. exerciſes which. harden the body, and ſpeculative fciences, which are apt to render us unſociable and ſour. It cannot be ſaid that muſic} inſpited virtue, for: this would be inconceivable: but it pre · vented the effects of a ſavage inſtitution, and en ·
 
 abled the ſoul to have ſuch a ſhare in the education, as it could never . had nden 18 aid of har-
@@ -3185,7 +3402,8 @@ K R Ga 7 ?
 
 Pe” oe ©: * & * o 4 * . >
 
-HAP. VIII. Oo r L. 4 W S. N 57 of paſſions, viz. fierceneſs, indignation and cruelty. a But muſic excites all theſe; and is alſo able to in - ſpire the ſoul with a ſenſe of pity, lenity, tenderneſs, and love. Our moral. writers, ho declaim fo: vehemently againſt the ſtage, ſuificiently _—_
+HAP. VIII. Oo r L. 4 W S. N 57 of paſſions, viz. fierceneſs, indignation and cruelty. a
+But muſic excites all theſe; and is alſo able to in - ſpire the ſoul with a ſenſe of pity, lenity, tenderneſs, and love. Our moral. writers, ho declaim fo: vehemently againſt the ſtage, ſuificiently _—_
 
 ſtrate the power of-mulic over the mind.
 
@@ -3200,7 +3418,8 @@ Bur ſome will ee ver ſhould muſic bepitched upon preferable to anyother enter
 
 It is becauſe of all ſenſible pleaſures, there is none
 
-that leſs corrupts the foul. We. bluſh to read in Plutarch I that the Thebans, in order to render the manners of the youth more. mild, authoriſed by law a paſſion, which ought to be proſcribed by all coun-
+that leſs corrupts the foul. We. bluſh to read in
+Plutarch I that the Thebans, in order to render the manners of the youth more. mild, authoriſed by law a paſſion, which ought to be proſcribed by all coun-
 
 tries.
 1. Life of Pelopidas, |
@@ -3213,7 +3432,8 @@ That the "Us gives by the debe, foul be re-_ lative to the Pris CS et.
 
 4.4
 
-R 748 2 r e Les BY this Bool.
+R 748 2 r e
+Les BY this Bool.
 
 %
 
@@ -3295,7 +3515,8 @@ ing teater ſerrices to our country than the 'reſt of our fellow citizens. They
 equal alacrity. At our birth, we contract an im-
 
 menſe debt to our W which we can * |
-charge. Nik PALIT een I” * H Ner Aiſtinctions here ariſe from * princi-
+charge. Nik PALIT een I” *
+H Ner Aiſtinctions here ariſe from * princi-
 
 ple of equality, even when it ſeems to be removed uy: ſignal ſervices, or ſuperior abilities.
 
@@ -3330,9 +3551,11 @@ GA r. w. 8
 
 be what manner the Love of Eruality und Fug. : l is inſpired. my
 
-. 18 44 "143 VL 2 * 1618 21 2010 102 27; ? MG c HE love of key, ani3of a frugal cdu
+. 18 44 "143 VL 2 * 1618 21 2010 102 27; ? MG c
+HE love of key, ani3of a frugal cdu
 
-W 1 Fug is greatly excited by equality and fruga · lity themfelves;i in I Shes. boch theſe * tues are eſtabliſhed by lac 0h be Ix monarchies ee ee eee bo-
+W 1 Fug is greatly excited by equality and fruga · lity themfelves;i in I Shes. boch theſe * tues are eſtabliſhed by lac 0h be
+Ix monarchies ee ee eee bo-
 
 dy aims at equality; this they do not ſo much; as think of; they all aſpire to ſuperiority. People. of
 
@@ -3358,20 +3581,24 @@ TCC
 *
 
 * . 0 , . * .
-1 . A. * .# CCE lane n Ni
+1 . A. * .#
+CCE lane n Ni
 
 e s FP IR Ir
 
-0 H 4 7. v. i Hew:the Laws «fablift Equality in a Demectaey...
+0 H 4 7. v. i
+Hew:the Laws «fablift Equality in a Demectaey...
 
 43 AT N. + 1
 
-1OME 4 3 e as Lycurgus and Romulus, made an equal diviſion of lands.
+1OME 4 3 e as Lycurgus and
+Romulus, made an equal diviſion of lands.
 A — like this can never tabe place but upon the foundation of a new republic; or when the old one is ſo corrupt, and the minds of the people are fo; diſpoſed, that the poor think themſelves obliged to demand, and the dich obliged to conlont to, -4-remedy of this nature.
 
 Ix the legiſlator, in ating ©: divicenlike this, dove not enact laws at the ſame time to ſupport it, he fornis only a temporary conſtitution; inequality will break in where the laws have not n
 
-edit, and the republic will be ruined. ut Hexe, ſor the preſervation of this equality. it
+edit, and the republic will be ruined. ut
+Hexe, ſor the preſervation of this equality. it
 
 is abſolutely neceſſary there ſhould be ſome regula-
 
@@ -3462,7 +3689,8 @@ and that tie poor n dhucetics-
 
 CHAP; D n LA Wer 6
 
-daugbters, iniſtead of giuing them fortunes. But Ido not remamberithat a regulation of this kind &» .
+daugbters, iniſtead of giuing them fortunes. But
+Ido not remamberithat a regulation of this kind &» .
 
 ver took place in any republic. It bays the :citi-
 
@@ -3490,7 +3718,8 @@ lit ® in-ademocracy' may be ſupptefletl; far the good af the. ſtate. Bui this
 ing yl 47:
 ae 0 EWA r. I a
 4 "7.3.16 2543 | Ts 123099
-How » the Las ſoould maintain amen in a De ONES. 20155 E Milet! rar. e. hens 4112
+How » the Las ſoould maintain amen in a De
+ONES. 20155 E Milet! rar. e. hens 4112
 
 > 8 91 65
 
@@ -3536,7 +3765,8 @@ that the inconveniencies of inequality felt. *
 
 Ix order to ſupport this wirt, trade fhould be carried on by the principal citizens; this ſhould be their ſole aim and ſtudy; this the chief object of the laws: and theſe very laws, by dividing the e-ſtates of individuals i in proportion to the increaſe of commerce, ſhould ſet every pobr citizen ſo far at his caſe, as to be able to work like the reſt; and every wealthy citizen in ſuch a mediocrity, as to
 
-DEE in to be I on
+DEE in to be
+I on
 
 | be obliged to take ſome pains either in Preſerv-
 ing or acquiring a fortune. 6 2 %% ot e
@@ -3570,9 +3800,11 @@ i » £ * - * ' — 1 b 6 1 8 1 f 3 hs
 
 N 0 divigon of larids' ane be effablifis ed in all democracies. Phere are ſome — im which ſuch a regulation as this would be impracticable, dangerous, and even ſubverſiye of the conſtitution. We are not always
 - obliged to proceed to extremes. If it appears that
-his: diviſion” of lands, whieh was deſigned to preferve the people's morals, does not ſuit with the c eee recourſe muſt. be had to other methods. f Ir a permanent body be eſtabliſhed to ferve as a 5 and pattern of manners; a ſenate, to which years, virtue, gravity, and eminent fervices-procure- iſ © admittance; the ſenators, by being expoſed to pub: iſ ” lic view like the ſtatues of the Gods, muſt natural- iſ l ly inſpire every family with virtuous ſentiments.
+his: diviſion” of lands, whieh was deſigned to preferve the people's morals, does not ſuit with the c eee recourſe muſt. be had to other methods. f
+Ir a permanent body be eſtabliſhed to ferve as a 5 and pattern of manners; a ſenate, to which years, virtue, gravity, and eminent fervices-procure- iſ © admittance; the ſenators, by being expoſed to pub: iſ ” lic view like the ſtatues of the Gods, muſt natural- iſ l ly inſpire every family with virtuous ſentiments.
 
-Aso vx all, this ſenate muſt ſteadily adhere to * the ancient inſtitutions, and mind that the people pF = the magiſtrates never-ſwerve from them. e Wir regard to manners, the preſervation of the 1 rin is a very conſiderable point. Since _ corrupt people ſeldom perform any memorable actions, ſeldom eſtabliſh ſocieties, build cities, or enact laws; on the contrary, ſince moſt inſtitutions are derived from people. whoſe manners are plain.
+Aso vx all, this ſenate muſt ſteadily adhere to * the ancient inſtitutions, and mind that the people pF = the magiſtrates never-ſwerve from them. e
+Wir regard to manners, the preſervation of the 1 rin is a very conſiderable point. Since _ corrupt people ſeldom perform any memorable actions, ſeldom eſtabliſh ſocieties, build cities, or enact laws; on the contrary, ſince moſt inſtitutions are derived from people. whoſe manners are plain.
 
 —
 
@@ -3594,7 +3826,8 @@ Hence it is, that ancient inſtitutions for the moſt part. tend to reform the p
 
 of modern date to corrupt them. In the courſe of 2a long adminiſtration, the deſcent to vice is inſenfiblez but there is no re - aſcending to virtue, without making the moſt generous efforts.
 
-Ir has been doubted, whether the 1 of the ſenate in queſtion ought to be for life, or only, choſen for a time. Undoubtedly they ought to be for life, as was the cuſtom at Rome “, at Sparta 9, and even at Athens. For we muſt _ confound the ſenate-at Athens, which was a body that changed every three months, with the Aleopagus, whoſe members, as fading patterns, W for Ihe.
+Ir has been doubted, whether the 1 of the ſenate in queſtion ought to be for life, or only, choſen for a time. Undoubtedly they ought to be for life, as was the cuſtom at Rome “, at Sparta 9, and even at Athens. For we muſt _ confound the ſenate-at Athens, which was a body that changed every three months, with the Aleopagus, whoſe members, as fading patterns, W for
+Ihe.
 
 Lx x this be 3 a general maxim; chat i in a ſenate deſigned to be a rule, and the depoſitary, as it were, of manners, the members ought to be choſen for life: in a ſenate intended for the adminiſtration of affairs, the members may be changed.
 
@@ -3663,7 +3896,8 @@ purity of morals is not required, they are controul -
 
 ed by no other n than that of the e
 
-ſtrates. 8 Tux Roman laws, which action young people todependance, eftabliſhed a long minority. Perhaps we are miſtaken in conforming to this cuſtom z there is no REY for ſo much CORE mo-
+ſtrates. 8
+Tux Roman laws, which action young people todependance, eftabliſhed a long minority. Perhaps we are miſtaken in conforming to this cuſtom z there is no REY for ſo much CORE mo-
 narchies. |
 Tus very a ina Pen ty might make it neceſſary for the father to continue in the poſſeſſion of his children's fortune during life, as was cuſtomary at Rome. But this is not 1
 we to the _ of. AS T1, F |
@@ -3683,13 +3917,15 @@ e. H A P. VIII. NIN .
 
 * 9217323 ein 3 WAA, is Nine: EE aH Ar i
 
-eme Larws ought to he relative Sethe; n C2 Pr bn: Ar
+eme Larws ought to he relative Sethe; n
+C2 Pr bn: Ar
 
 Fthe . are b virtuous in an ee they enjoy almoſt the ſame.happineſs as in a popular 3 and the ſtate grows powerful. But as a great ſhare of virtue is very rare where men's
 
 fortunes are ſo unequal, the laws muſt tend as much
 
-as poſſible to infuſe a ſpirit of moderation, and endeavour to re-eſtabliſh that equality which was neorflarily removed by the conſtitution. {1 Tus ſpirit of moderation is what we call virtue in an ariſtocracy; it ſupplies the place of the ſpirit
+as poſſible to infuſe a ſpirit of moderation, and endeavour to re-eſtabliſh that equality which was neorflarily removed by the conſtitution. {1
+Tus ſpirit of moderation is what we call virtue in an ariſtocracy; it ſupplies the place of the ſpirit
 
 of equality in a popular ſtate,
 
@@ -3785,7 +4021,8 @@ there would be no ſuch thing as ſuperior tribunal to check their poter. The me
 nobles would be like che prinees of deſpotic governments, * r en oſtates wo
 pleaſe. © |
 
-Soo would = 3 3 arriüng be conbleed: as a patrimony, which avarice- would en-The farms weuld be lowered, and the public revenues reduced to nothing. This is the reaſon that ſome. governments, without having ever received any remarkableſhock, have dwindled away to ſuch a degree, as not only their neighdours, but even a cheit nnn. have been amazed;at it. 5: 247 1.
+Soo would = 3 3 arriüng be conbleed: as a patrimony, which avarice- would en-
+The farms weuld be lowered, and the public revenues reduced to nothing. This is the reaſon that ſome. governments, without having ever received any remarkableſhock, have dwindled away to ſuch a degree, as not only their neighdours, but even a cheit nnn. have been amazed;at it. 5: 247 1.
 
 Tux laws: ſhould alſo forbid/ the riobles all kind if commerce: merchants of fuch unbounded credit would monopolize all to themſelves. Commerce is. a profeſſion of people who are upon an equality; hence among deſpetie ſtates the moſt mi-ſerable are thaſe in wich the RE N e 'bim-ſelf to trade.
 
@@ -3811,7 +4048,8 @@ THEY ought always: to es luſt; of Me
 
 | minion. There ſhauld be either a temporary or
 
-perpetual magiſtrate to keep the nobles in awe, as the Ephori at Sparta, and the State Inquiſitors at Venice, magiſtrates ſubject to no formalities. This ſpecies of government ſtands in need of the ftrongeſt ſprings: thus a mouth of ſtone #:is open to e-
+perpetual magiſtrate to keep the nobles in awe, as the Ephori at Sparta, and the State Inquiſitors at
+Venice, magiſtrates ſubject to no formalities. This ſpecies of government ſtands in need of the ftrongeſt ſprings: thus a mouth of ſtone #:is open to e-
 
 very informer at Venice, a mouth to which one
 
@@ -3850,7 +4088,9 @@ es ew. HH ma was wc
 
 2 2z v2 + a oo -
 
-„cke. vir. r IA W 77＋ 8 ing of debts; ; theſe are productive” of great rang Ps; ties, "© £20, no THE laws St to aboliſh the right of primo-4 — Bb geniture among the nobles ts, ſo that by a continu-EY al diviſion of the inheritances, their unn may
+„cke. vir. r IA W 77＋ 8 ing of debts; ; theſe are productive” of great rang
+Ps; ties, "© £20, no THE laws St to aboliſh the right of primo-4 — Bb geniture among the nobles ts, ſo that by a continu-
+EY al diviſion of the inheritances, their unn may
 a be always upon a level. |
 
 * Tk RE ſhould! be no küblibütiole, no powers
@@ -3862,7 +4102,8 @@ Tube contrivances for perpetuating the grandeur of 4a families in monarchieal go
 
 Wren the laws have conpaſſetthe' Ne of |
 families, the next thing is to preferve A proper |
-harmony and union amongſt them. The quarrels of che nobility ought to be quickly decided other wiſe the conteſts of individuals become thoſe of families. Arbiters:may terminate, or even prevent be riſe of diſputess en bhliet int poi ant Ix a word, the laws muſt not favour the diſtinetions raiſed by vanity, among families; under pretence that they are more noble or ancient than others; pretences of this kind ought to be ranked among the weakneſſes of private perſons.
+harmony and union amongſt them. The quarrels of che nobility ought to be quickly decided other wiſe the conteſts of individuals become thoſe of families. Arbiters:may terminate, or even prevent be riſe of diſputess en bhliet int poi ant
+Ix a word, the laws muſt not favour the diſtinetions raiſed by vanity, among families; under pretence that they are more noble or ancient than others; pretences of this kind ought to be ranked among the weakneſſes of private perſons.
 Ws have only to caſt an eye on Sparta; there ve may ſee how the Ephori contrived to check the foibles of the kings, as welt: as math of the an —4
 15 ann d cre 82 120 | | I
 
@@ -3892,7 +4133,8 @@ I what 1 manner the Mahan are. e mY thee
 ONO UR being the- principle of s: 2 monarchical en ans the laws-ought to be 56. lati ve to this prineiple.
 Tur ſhould — ſupport the nobility, in reſpeCt to whom honour} may be, in ys: mea”
 | * deemed both child and parent.
-Tux v ſhould render the nobility hereditary; nag as a boundary between the power of tlie prince and the weakneſs of the nen but as the — —_ connects them beth. 1 SUS TITUrio ns e i he tin mies undivided are very uſeful in this govern ment, though not ſo proper in theres.
+Tux v ſhould render the nobility hereditary; nag as a boundary between the power of tlie prince and the weakneſs of the nen but as the — —_ connects them beth. 1
+SUS TITUrio ns e i he tin mies undivided are very uſeful in this govern ment, though not ſo proper in theres.
 Hx xx the power of redemption is of ſervice, as it reſtores to noble families the lands that had been ö alienated by the prodigalixy of a parent. 970 -; 212011
 Tux lands of the | nobility ought! to have privi-
 leges as wellas their perſons.” The ſoveraigr's dignity is inſeparable from that of his kingdom 3 720 the dignity of the nobleman from that of his fief.
@@ -3900,7 +4142,9 @@ Ar I theſe privileges muſt be particular to tes nobility, and incommunicableto
 
 we intend to act contrary to the princ iple of go-
 
-vernment, and to lefſen the 9 8 of the nobles together with that of the people. ad; 05 SUBSTITUTIONS are a cine to commerce; the power of redemption produces a vaſt number of proceſſes; every eſtate in land that is ſold throughout the kingdom, is in ſome meaſure without an
+vernment, and to lefſen the 9 8 of the nobles together with that of the people. ad; 05
+SUBSTITUTIONS are a cine to commerce;
+the power of redemption produces a vaſt number of proceſſes; every eſtate in land that is ſold throughout the kingdom, is in ſome meaſure without an
 
 E v.
 
@@ -3934,7 +4178,8 @@ tze Expedition peculiar to the executive Power in n a
 
 THE advange which a W government has over a republic is very great: as liſts is conducted by a fingle perſon, the exe+
 
-cutive' power is thereby enabled to act with greater But as this expedition may degene-
+cutive' power is thereby enabled to act with greater
+But as this expedition may degene-
 
 'F. It is $olerazcd ply. in PN rele- :
 Cod. de Comm, & * of ART *
@@ -3951,7 +4196,9 @@ vance to flacken it. They ought not only to favour the naturc of each conſtitut
 very nature. © | ati m6 vo ©
 CanDiINAYL Richelicu 4 adviſes ſovereigns to
 
-permit no ſuch. thing as ſocieties or communities that raiſe difficulties upon every trifle. If this man's heart had not been bewitched with the love of deſpotic power, ſtill theſe ne nnen have filled his head. 5 . ri Tut bodies intruſted with the 0 of the laws are never more obedient than when they proceed flowly, and ufe that reflexion in the monarch's affairs, which can hardly be expected from the ignorance of a ee or Ger the precipitation of its councils 94. ists gots ran WIAT 10 kits 1 of the Encf-amonarchy that ever was, if the magiſtrates, by their delays, their complaints, and entreaties, had not checked the rapidity even of their princes virtues, when theſe princes, conſulting only the generous impulſe of their minds, would fain have given a boundleſs reward to ſervices performed with an unlimited courage and n
+permit no ſuch. thing as ſocieties or communities that raiſe difficulties upon every trifle. If this man's heart had not been bewitched with the love of deſpotic power, ſtill theſe ne nnen have filled his head. 5 . ri
+Tut bodies intruſted with the 0 of the laws are never more obedient than when they proceed flowly, and ufe that reflexion in the monarch's affairs, which can hardly be expected from the ignorance of a ee or Ger the precipitation of its councils 94. ists gots ran
+WIAT 10 kits 1 of the Encf-amonarchy that ever was, if the magiſtrates, by their delays, their complaints, and entreaties, had not checked the rapidity even of their princes virtues, when theſe princes, conſulting only the generous impulſe of their minds, would fain have given a boundleſs reward to ſervices performed with an unlimited courage and n
 
 *
 *
@@ -4001,7 +4248,8 @@ vil wars. dane .
 
 TRR writers of the hiſtory of the tivit wats of ſome countries, even thoſe who fomented them, ſufficiently ſhew the little foundation princes have to ſuſpect the authority with which they inveſt
 
-particular bodies of men; fince, even under the unhappy circumſtance of their errors, they ſighed only after the laws and their duty; and reftrained, more than they were capable of ET the im-OY of the revolted *. 8 _ .  CarDiNAL Richelieu, refleQing dean that he had too much reduced the ſtates of the kingdom, has recourſe to the virtue of the prince and of his miniſters for the ſupport $ of government: but he requires ſo many things, that indeed there is none but an angel capable of fuch attention, ſuch reſolution, and knowledge; and ſcaree can we flatter ourſelves ever to ſee ſuch a prince and miniſters, no not while monarchy, ſubſiſts.
+particular bodies of men; fince, even under the unhappy circumſtance of their errors, they ſighed only after the laws and their duty; and reftrained, more than they were capable of ET the im-
+OY of the revolted *. 8 _ .  CarDiNAL Richelieu, refleQing dean that he had too much reduced the ſtates of the kingdom, has recourſe to the virtue of the prince and of his miniſters for the ſupport $ of government: but he requires ſo many things, that indeed there is none but an angel capable of fuch attention, ſuch reſolution, and knowledge; and ſcaree can we flatter ourſelves ever to ſee ſuch a prince and miniſters, no not while monarchy, ſubſiſts.
 
 As people, who live under a good government, are happier than thoſe, who without rule or leaders wander about the foreſts; fo ſovereigns, who live under the fundamental laws of their country, are far happier than deſpotie princes, who have nothing to regulate either their own e or thoſe of their ſubjects. .
 
@@ -4023,11 +4271,14 @@ Ag e ee 1 -
 ET, us not look for magnanimity i in deſpotic
 
 | en the prince cannot impart *
-greqtnels $ ſs which he „ n not himſelf: with him there Is no ſuch. ching as glory.
+greqtnels $ ſs which he „ n not himſelf: with him there
+Is no ſuch. ching as glory.
 
-IT is in monarchies we ſee the ſubjects encirling che throne, and cheered by the irradiancy of the Ware 155 it is that each perſon. filling, as it were, a larg e f pace, 3s. ca ca able of exereiſin thoſe virtues whic
+IT is in monarchies we ſee the ſubjects encirling che throne, and cheered by the irradiancy of the
+Ware 155 it is that each perſon. filling, as it were, a larg e f pace, 3s. ca ca able of exereiſin thoſe virtues whic
 
-7 the ſou, not with indepen-W but with real dignity a and greatneſs.
+7 the ſou, not with indepen-
+W but with real dignity a and greatneſs.
 
 CHA 79 XIII.
 As bg deſpotic Power. 1 65
@@ -4038,7 +4289,8 @@ and * the fruit . This is an emblem of de-_ TIE A ra £1 IT . Tr
 
 h onA XIV.
 
-1 eee. he en 8 3 fa the vn Lab cite of, deſpotic Gaverument..
+1 eee. he en 8 3 fa the vn
+Lab cite of, deſpotic Gaverument..
 
 E Wie of n government is 3 3 but a timid, ignorant, and faint-ſpirited people — need for a great number of la we.
 EvkRy thing ought to depend here on two or three ideas: hence there is no e any new
@@ -4046,7 +4298,8 @@ EvkRy thing ought to depend here on two or three ideas: hence there is no e any 
 6. |
 
 84 THE SPIRIT ook v.
-notions ſhould be added. When we want to break a horſe, we take care not to let him change his maſter, his leſſon, or his pace. Thus an impreſſion is made on his brain by two or three motions, and no more. * Ixð a prince is ſhut up in a \ feraglio, he cannot leave his voluptuous abode without alarming thoſe who keep him confined. They will bear that his perſon and power ſhould _ paſs into other hands.
+notions ſhould be added. When we want to break a horſe, we take care not to let him change his maſter, his leſſon, or his pace. Thus an impreſſion is made on his brain by two or three motions, and no more. *
+Ixð a prince is ſhut up in a \ feraglio, he cannot leave his voluptuous abode without alarming thoſe who keep him confined. They will bear that his perſon and power ſhould _ paſs into other hands.
 He ſeldom therefore wages war in perſon, and hardly ventures to intruſt the command to his generals.
 A PRINCE like this, unaccuſt ped. to reſiſtance in bis palace, is enraged to Tee his will oppofed by armed force; hence he is generally governed by wrath or vengeance. Beſides, he can have no notion of real glory. War therefore is carried on under ſuch a government in its full natural fury, and leſs extent is given to the os of nations than in other ſtates.
 
@@ -4058,7 +4311,8 @@ WHEN Charles XII. was at Bender, he met with ſome op poſition from the ſenate
 
 would have governed like a defpotic prince.
 
-Ir the prince is a priſoner, he is ſuppoſed to be dead, and another aſcends the throne. 'The treaties made by the priſoner are void, his faccefſor will not Tatify them: and indeed, as he is the law, the ſtate,
+Ir the prince is a priſoner, he is ſuppoſed to be dead, and another aſcends the throne. 'The treaties made by the priſoner are void, his faccefſor will not
+Tatify them: and indeed, as he is the law, the ſtate,
 
 and the prince; when he is no longer a prince, he
 
@@ -4077,13 +4331,16 @@ A *
 
 Snare nv. d Loeamwuies, oÞ is nothing: * eee eee be
 
-deceaſed; the ſtate would be ſubverted )) ONE thing which chiefly eee Vet
+deceaſed; the ſtate would be ſubverted ))
+ONE thing which chiefly eee Vet
 
 to conclude a ſeparate peace with Peter I. was the
 
 Muſcovites telling the Vizir, that in Sweden aiwther prince had been ſet upon the throne. ...
 ITE preſervation of the ſtate is only the:prefervation of the prince, or rather: oß the lpalace here he is confined. Whatever does not directly menace this palace or the capital, makes no impreſſion on ignorant, proud, and prejudieed minds; and as for the concatenation of events; they art unable to trace, to foreſee,; ot even to conceive it! Poli. ties, with its ſeveral ſpr ings and laws, muſt i here be very much limited; the en ene as ſimple as the civil .
-Tur whole is reduced to nes political and civil adminiſtration: to the domeſtic government, the officers: n to thoſe of the ſeraghto. 1 194 ert 1 16% en Sven a fates happieſt, ads look upon itſelf as the only one in the world, when it is ſurrounded with deſerts, and ſeparated from thoſe people whom they call Barbarians. Since it cannot depend on the 3 it is 0 it ſhould amn part of itſelf. 5: 279g) 5) i 40 As fear is the: dah e government, cannot ; be called a peace; no, it is only the ſilence of thoſe towns which the enemy is ready to invade.
+Tur whole is reduced to nes political and civil adminiſtration: to the domeſtic government, the officers: n to thoſe of the ſeraghto. 1 194 ert 1 16% en
+Sven a fates happieſt, ads look upon itſelf as the only one in the world, when it is ſurrounded with deſerts, and ſeparated from thoſe people whom they call Barbarians. Since it cannot depend on the 3 it is 0 it ſhould amn part of itſelf. 5: 279g) 5) i 40
+As fear is the: dah e government, cannot ; be called a peace; no, it is only the ſilence of thoſe towns which the enemy is ready to invade.
 - SINCE che ſtrength does x not lie in * bras, bur
 
 +, 2
@@ -4096,12 +4353,14 @@ Perſia, 45 2 * » 921 $4 1 2 2 20. is ** ”
 
 85 _EWwEASPIARAET . ;nB0ok:y. WM iu che army that /fourided it; in order to defent
 - the ſtate, the army muſt be preferved, how formi-
-dable ſoever the prince. How then can we reconeile the ſecurity of the ne nen he princes perſon f: /[: oY 1 ' OB$sxmvE nin nnn cheRuſbon; n ment endeatours to temper its arbitrary power, rhich it finds more hurtirenſome thaw the people themſelyes. They have broke their numerous guards,” mitigated criminal puniſſiments, erected tribunals, entered into a knowledge: of the laws, and inſtructeu the people. But there are particular tauſes tliat will probably once more involye
+dable ſoever the prince. How then can we reconeile the ſecurity of the ne nen he princes perſon f: /[: oY 1
+' OB$sxmvE nin nnn cheRuſbon; n ment endeatours to temper its arbitrary power, rhich it finds more hurtirenſome thaw the people themſelyes. They have broke their numerous guards,” mitigated criminal puniſſiments, erected tribunals, entered into a knowledge: of the laws, and inſtructeu the people. But there are particular tauſes tliat will probably once more involye
 them in e eee en eng now m—_ |
 xour 0 nun. |
 In thoſe ſtates, religion has more baden them any where elſe; it is fear added to fear. In Mahometan countries, it is partly from their religion that the people derive the amaxing veneration 08
 have for their monarch. |
-.: 1x is religion that amends in e Turkiſh conſtitution. The ſubjecta, who have no attachment of honcur to the glory and grandeur of the ſtate, are connected with i it jy Cad principle of religion.
+.: 1x is religion that amends in e
+Turkiſh conſtitution. The ſubjecta, who have no attachment of honcur to the glory and grandeur of the ſtate, are connected with i it jy Cad principle of religion.
 Or all deſpotic governments, ahare: is EARS YA hbours more under its own: weight, than that wherein the prince declares himfelf proprietor of all the lands, and heir to all his ſubjefts. Hence the neglect of agriculture ariſes; and if the prince mtcrmeddles likewiſe in trade, all kind of * ſtry is. ruined.
 "UNDER this ſpecies 'of government, othiny' is
 repaired or improved *. | Houſes are built only for
@@ -4181,7 +4440,8 @@ people to know, the beſt is that which moſt ſenfibly ſtrikes them, ſuch as 
 
 CHAP, Xiv. o F
 
-r 39 A ſettlement like this puts a ſtop to intrigues, and ſtifles ambition; the mind of a weak prince is no longer enſlaved, nor is he 277 ng ſpeak mac will as he is juſt expirings' © 1697 off read
+r 39
+A ſettlement like this puts a ſtop to intrigues, and ſtifles ambition; the mind of a weak prince is no longer enſlaved, nor is he 277 ng ſpeak mac will as he is juſt expirings' © 1697 off read
 
 Wu the ſucceſſion is eſtabliſhed by a Fama) mental law; only one prince is the ſueceſſor, and his brothers have neither a real nor- apparent right to diſpute the crown with him. They can neither
 
@@ -4189,7 +4449,8 @@ pretend to, nor take any advantage of the will of al
 
 father. There is then no more occaſion to confine or n the Ling" 's . than any other ſubject.” M16. SI" Y e 3
 
-1 in a defpotic e cher ib brothers are equally his ſlaves and his rivals, prudence requires that their perſons be ſecured ; particularly in Mahometan countries, where religion conſiders victory or ſuereſs as a divine decifion in; their favour; fo that they have no ſuch thing as a monarch di jurs, but only de facf aa TukE RE is a far greater incentive to ambition in countries, where the princes of the blood are ſenfble, that if they do not aſcend the throne, they muſt be either impriſoned or put to death, than amongſt us, where they ate placed in ſuch a ſtation,
+1 in a defpotic e cher ib brothers are equally his ſlaves and his rivals, prudence requires that their perſons be ſecured ; particularly in Mahometan countries, where religion conſiders victory or ſuereſs as a divine decifion in; their favour; fo that they have no ſuch thing as a monarch di jurs, but only de facf aa
+TukE RE is a far greater incentive to ambition in countries, where the princes of the blood are ſenfble, that if they do not aſcend the throne, they muſt be either impriſoned or put to death, than amongſt us, where they ate placed in ſuch a ſtation,
 as may ſatisfy, if not their Ane at e 2 |
 moderate defire. nannt
 
@@ -4199,11 +4460,13 @@ Tas reigning family reſembles the ſtare; it is
 
 Þ ah RE SPIE vook v.
 
-too weak itſelf, and its head too powerful; it ſeems very. numerqus and extenſiva, and yet is ſuddenly ettinct. '4riaxrrxes + killed all bis children for confpiring againſt him. It is not at all probable that-fifty children ſhould: con ire againſt their father, and much leſs that tkis conſpiraey ſhould be owing to his having reſuſed to reſign his concubine to his eldeſt ſan. It is more natural to be-Bere, that the whole was an intent of thoſe: orienta}
+too weak itſelf, and its head too powerful; it ſeems very. numerqus and extenſiva, and yet is ſuddenly ettinct. '4riaxrrxes + killed all bis children for confpiring againſt him. It is not at all probable that-fifty children ſhould: con ire againſt their father, and much leſs that tkis conſpiraey ſhould be owing to his having reſuſed to reſign his concubine to his eldeſt ſan. It is more natural to be-
+Bere, that the whole was an intent of thoſe: orienta}
 
 _ © feraglios, where frauds treachery and deceit reign
 
-in filence and darkneſs; and where an old prince, grown every day more coed is the firſt priſoner „ p08 ne ' AETER what has been aid, one would i imagine that human nature ſhould perpetually riſe up againſt _ deſpotiſm. But nat withſtanding the love of liderty, ſo natural to men, natwithſtanding their innate deteſtation of force and violence, moſt nations: are; ſubjeCt to this very government. This is eaßily accounted for. To form a moderate government, it is neceffary to combine the fereisl powers to t̃e⸗ gulate, temper, and ſet them in motion; to give, as it were; ballaſt to one, in order to enahle it to e nas the other. This ia a maſter · piece of legiſlation, ſeldom produced by hazard, and rarely attained by prudence. On the contrary, a deſpotie government offers itſelf,” as it were, at firſt ſight; it is uniform throughout; and as paſſions only are requiſite to e it, this n VIE expert may reach. 55 e lien $1 19 " Neg 3 n 1 Py e 13214 509
+in filence and darkneſs; and where an old prince, grown every day more coed is the firſt priſoner „ p08 ne
+' AETER what has been aid, one would i imagine that human nature ſhould perpetually riſe up againſt _ deſpotiſm. But nat withſtanding the love of liderty, ſo natural to men, natwithſtanding their innate deteſtation of force and violence, moſt nations: are; ſubjeCt to this very government. This is eaßily accounted for. To form a moderate government, it is neceffary to combine the fereisl powers to t̃e⸗ gulate, temper, and ſet them in motion; to give, as it were; ballaſt to one, in order to enahle it to e nas the other. This ia a maſter · piece of legiſlation, ſeldom produced by hazard, and rarely attained by prudence. On the contrary, a deſpotie government offers itſelf,” as it were, at firſt ſight; it is uniform throughout; and as paſſions only are requiſite to e it, this n VIE expert may reach. 55 e lien $1 19 " Neg 3 n 1 Py e 13214 509
 
 „ C ̃ ! 7—N»M ²˙— am
 
@@ -4235,7 +4498,8 @@ Hap the legiſlators of the Roman republic eſtas ner the ceſſion of goods J. 
 * Laquiletiere, ancient and modern Sparta, p. 463,"
 
 t The fame may be bald of compoliiont is regard to fer banks |
-rupts. * There was no mach eftablihoent made al the Julun kw, Do ceſſione banonum > which preſerved them r apd from. e dominious divifian of their goods, *
+rupts. *
+There was no mach eftablihoent made al the Julun kw, Do ceſſione banonum > which preſerved them r apd from. e dominious divifian of their goods, *
 
 In 1 1 * are _
 
@@ -4283,7 +4547,8 @@ ment, confiſcations are very uſeful. By theſe the people are eaſed; the mone
 
 is there in thoſe countries any one family which the prince would he glad to preſerve.
 
-IT is quite different in moderate governments Confiſcations would render property uncertain, would ſtrip innocent children, would. deſtroy a
+IT is quite different in moderate governments
+Confiſcations would render property uncertain, would ſtrip innocent children, would. deſtroy a
 
 cu A. XVI. 0 F L A W $8. a 93
 
@@ -4292,7 +4557,8 @@ cu A. XVI. 0 F L A W $8. a 93
 nal. In republics they would be attended with the miſchief of ſubverting equality, which i is the very ſoul of this government, by ane a citi-
 zen of his neceflary ſubſiſtence . |
 
-THERE is a Roman law * againſt WP VCR except in the caſe of high treaſon of the moſt heinous nature. It would be a prudent thing to follow the ſpirit of this law, and to limit confiſcations to particular crimes. In countries where a local cuftom has rendered real eſtates alienable, Bodin very juſtly remarks, that confiſcations ſhould extend enly to two as are ue or acquired 6. 7. 11
+THERE is a Roman law * againſt WP VCR except in the caſe of high treaſon of the moſt heinous nature. It would be a prudent thing to follow the ſpirit of this law, and to limit confiſcations to particular crimes. In countries where a local cuftom has rendered real eſtates alienable,
+Bodin very juſtly remarks, that confiſcations ſhould extend enly to two as are ue or acquired 6. 7. 11
 
 e XVI.
 of * Gontard nication of Power.
@@ -4360,7 +4626,8 @@ light that a ſuperior i is under no obligation to an inferi-
 
 other tie than the chaſtiſements inflicted by one party over another; in a word, where there is very little to do, and where the people have feldoman occaſion of preſenting themſelves before the great,
 
-plaints. ' 4 IN a republic, 8 are 3 bene vir-
+plaints. ' 4
+IN a republic, 8 are 3 bene vir-
 
 nour is a much ſtronger incentive than preſents.
 But in a deſpotic government, where there is nei-
@@ -4394,7 +4661,8 @@ ther honour nor virtue, people cannot be determi: |
 
 -
 
-ones) air through hapcopbrthecepn reniei life. 1124} 94340: bent 0334-204 iin fen ot 3ios Ir is in conformity to republican ideas, that Pla to commanded thoſe who received preſents for doing their duty to be puniſhed. with death. They muſt not take preſents, 10 he, neither for good nor
+ones) air through hapcopbrthecepn reniei life. 1124} 94340: bent 0334-204 iin fen ot 3ios
+Ir is in conformity to republican ideas, that Pla to commanded thoſe who received preſents for doing their duty to be puniſhed. with death. They muſt not take preſents, 10 he, neither for good nor
 
 for evil actions.
 
@@ -4425,13 +4693,16 @@ rmi-
 
 Pla
 
-r do-They
+r do-
+They
 
 d nor
 
-ns Ty ſmall hunceive ittle, ell to ier to o acome-Dught cuſes, duct.
+ns Ty ſmall hunceive ittle, ell to ier to o acome-
+Dught cuſes, duct.
 
-en al-Ction rIince y but e pret only bliſh-
+en al-
+Ction rIince y but e pret only bliſh-
 
 | CHAP: KIN.
 ed by honour were not attended with luxury, which
@@ -4451,14 +4722,19 @@ Ir is a general rule, that great rewards 15 monarchies and republics are a ſign
 
 . tizen the ſame weight in a republic. | |
 
-Tux very worſt Roman emperors werethoſe who were moſt profuſe in their largeſſes; for inſtance, Caligula, Claudius, Nero, Otho, Vitellius, Commedus, © Helicgabalus, and Curacalla. The beſt, as Juguſtus, Veſpaſian, Antoninus Pius, Marcus Aurelius, and Pertinax, were œconomiſts. Under good emperors the ſtate reſumed its principles; all othertrea-
+Tux very worſt Roman emperors werethoſe who were moſt profuſe in their largeſſes; for inſtance,
+Caligula, Claudius, Nero, Otho, Vitellius, Commedus, ©
+Helicgabalus, and Curacalla. The beſt, as Juguſtus,
+Veſpaſian, Antoninus Pius, Marcus Aurelius, and
+Pertinax, were œconomiſts. Under good emperors the ſtate reſumed its principles; all othertrea-
 ſures were r by that * honour. |
 
 CHAP. Ak.
 
 Ne Con nenen of the Principles of the three Co-_ vernments.
 
-CANNOT as this book without mak-J ing ſome applications of my three principles.
+CANNOT as this book without mak-
+J ing ſome applications of my three principles.
 
 QuesT10N I. It is aqueſtion, whether the laws ought to oblige a ſubject to accept of a public employment? My opinion is, that they ought in a republic, but not in a monarchical government. In the former, public employments are atteſtations of virtue, depoiitums- with which a citizen is intruſted
 
@@ -4474,13 +4750,15 @@ governing in other reſpects he proves An this was not his intention.
 
 Quxs rie II. Secondly, it is queſtioned whether a ſubje& ſhould: be obliged to accept of a poſt in the army inferior to that which he held before?
 Among the Romans it was cuſtomary to ſee a captain ſerve the next year under his lieutenant “.
-This is becauſe. virtue in republics requires a continual facrifice of our perſons and of our repugnancies for the good of the ſtate. - But in monarchies, Honour, true or falſe, will never bear with what it calls degrading itſelf. ;
+This is becauſe. virtue in republics requires a continual facrifice of our perſons and of our repugnancies for the good of the ſtate. - But in monarchies,
+Honour, true or falſe, will never bear with what it calls degrading itſelf. ;
 
 In deſpotic governments, where honour, poſts and ranks are equally abuſed, they indiſcriminately
 
 + Plato, in his Republic, book viii, ranks the refuſals among the
 - marks. of the corruption of a republic. In his Laws, book vi. he or-
-ders them to be puniſhe i by a fine; at Venice they are Bones with baniſhment, f Some centurions having appealed to the a for the em.
+ders them to be puniſhe i by a fine; at Venice they are Bones with baniſhment, f
+Some centurions having appealed to the a for the em.
 | Yloyments which they had before enjoyed, © It is juſt, my comrades,”
 laid a centurion, that you ſhould look upon every poſt as honoura-
 * ble in which you have an opportuaity of N the republic.”
@@ -4514,7 +4792,9 @@ conferred on the ſame perſon In republics, Ithink,
 
 they ſhould be joined, but in monarchies ſepara-
 
-ted. In the former, it would be very dangerous to make the profeſſion of arms a particular ſtate, di-ſtinct from that of civil functions; and in the latter, no leſs dangerous would it be to confer cheſe two employments on the ſame perſon. 8 Ix republics, a perſon takes up arms only with a view to defend his country and its laws.; it is becauſe he is à citizen he makes himſelf for a while Were theſe two diſtinct ſtates, the per-ſon who under arms thinks himſelfa citizen would
+ted. In the former, it would be very dangerous to make the profeſſion of arms a particular ſtate, di-ſtinct from that of civil functions; and in the latter, no leſs dangerous would it be to confer cheſe two employments on the ſame perſon. 8
+Ix republics, a perſon takes up arms only with a view to defend his country and its laws.; it is becauſe he is à citizen he makes himſelf for a while
+Were theſe two diſtinct ſtates, the per-ſon who under arms thinks himſelfa citizen would
 ſoon be made ſenſible he is only a ſoldier. |
 Ix monarchies, they whoſe condition engages them in the profeſſion of arms have nothing but glory, or at leaſt honour or fortune, in view. To men therefore like theſe the prince ſhould never give any civil employments; on the contrary, they ought to be checked by the civil magiſtrate, that the ſame perſons may not have at the fame timethe confidence of the people and the power to abuſe its.
 Wr have 2 to caſt an eye on a nation that may be juſtly led a republic diſguiſed under the form of monärchy, and we ſhall ſee how jealous they are of making a ſeparate order of the profeſſion of arms, and how the military ſtate is always
@@ -4563,7 +4843,8 @@ Frety one to his duty, and renders «the erte or-
 + Conſtantine, See Zorimus, lib „ ii 1
 * Ammianus een 26. Ver auen baue.
 
-N 9 r * * OO 1 6 £45
+N 9 r * *
+OO 1 6 £45
 RR
 7 * WJ 2 PS
 
@@ -4686,7 +4967,8 @@ of goods is ſubject to particular rules, which muſt {nt
 the laws. | | | Fi:
 Is our governments, the fiefs are become here- T ditary. It was neceſſary that the nobility ſhould nt have a fixt property, that is, the fief ſhould have
 
-a certain conſiſtency, in order that the proprietor ci might be always in a capacity of ſerving the prince. of This muſt have been productive of great varieties; Ni
+a certain conſiſtency, in order that the proprietor ci might be always in a capacity of ſerving the prince. of
+This muſt have been productive of great varieties; Ni
 
 for example, there are countries where fiefs could de not be divided among the brothers; in others, the
 
@@ -4699,7 +4981,8 @@ general meaſures, and govern by a rigid and inſlex- *|
 
 - ible will, which throughout his whole kingdom n
 
-©. produces the ſame effect; i in fine, wy 1 bends 2 WM NE. 6a his feet. © — C
+©. produces the ſame effect; i in fine, wy 1 bends 2
+WM NE. 6a his feet. © — C
 
 ny -
 WE
@@ -4755,7 +5038,8 @@ monopolies eſtabliſhed by the ſovereign. for him
 
 ſelf in ſome countries, render all kinds of commer- -
 
-cial laws quite uſeleſs. The marriages which they E 5
+cial laws quite uſeleſs. The marriages which they
+E 5
 
 2 1 N een 8 A ! *7 4 2 . WE ww 8
 * z 7 PT *
@@ -4813,7 +5097,8 @@ n.
 
 E hear it 8 ſaid, that juſtice ougl t to be adminiſtered with us as in Turky. Is , _ it 1 poſſible then that the moſt ignorant of all nations 1
 
-ſhould be the moſt clear-ſghted in a point SHS 9 it moſt behoves mankind to know ? 1 Ix we examine the ſet forms of juſtice with re-
+ſhould be the moſt clear-ſghted in a point SHS 9 it moſt behoves mankind to know ? 1
+Ix we examine the ſet forms of juſtice with re-
 
 ard to the trouble the ſubject undergoes in reco;
 m vering | his property, or in obtaining ſatisſaction for
@@ -4822,7 +5107,8 @@ If. an injury or affront, we fhall undoubtedly find them _ m. too numerous: but 
 | and be convinced that the trouble, expence, delays,
 - and even the very dangers of our judiciary pro-
 
-18 ceedings, are the e That each en pays for Ire his hberty. . op
+18 ceedings, are the e That each en pays for
+Ire his hberty. . op
 le- - In Turky, 1500 the en life, or eſtate. of |
 ed the ſubject are little regarded, all cauſes are ſpeeis dily decided. The method of determining them
 
@@ -4861,7 +5147,8 @@ Bo r in moderate governments, whats the life
 
 18> ſtript of his honour or property but after a long enquiry; and no man is bereft of life, till his very
 
-country has attacked him; an attack that is never made without leaving him. all W means of Ong his defence.
+country has attacked him; an attack that is never made without leaving him. all W means of
+Ong his defence.
 
 Hxxcx it is, that when a perſon a bam 4 : ſelf abſolute “, he immediately thinks of reducing
 
@@ -4913,13 +5200,15 @@ CHAP.
 
 In 9 Governments. and i an what Caſes the Judge
 
-es ought to. determine according to the extra Letter of the Lau. The
+es ought to. determine according to the extra
+Letter of the Lau. The
 
 -
 
 *
 
-"H E nearer a a government ET towards a republic, the more the manner of judging Nt ſettled and fixt; hence it was a fault in the republic of Lacedæmon, for the Ephori to paſs ſuch arbitrary judgments, without having any laws to direct them. The firſt conſuls at Rome pronounced ſentence in the ſame manner as the Epho-—- ri; but the inconveniency of this proceeding was ſoon felt, and they were obliged to have as tra 0 expreſs. and determinate laws.
+"H E nearer a a government ET towards a republic, the more the manner of judging
+Nt ſettled and fixt; hence it was a fault in the republic of Lacedæmon, for the Ephori to paſs ſuch arbitrary judgments, without having any laws to direct them. The firſt conſuls at Rome pronounced ſentence in the ſame manner as the Epho-—- ri; but the inconveniency of this proceeding was ſoon felt, and they were obliged to have as tra 0 expreſs. and determinate laws.
 THERE-are no laws in eee eee the judge himſelf is his own rule. There are laws in monarchies; and where theſe. are explicit, the judge conforms to them: where they are otherwiſe, he endeavours to inveſtigate their ſpirit. In re-
 
 publics, the very nature of the conſtitution requires .
@@ -5049,7 +5338,8 @@ ma THE S TIA 1 14 BOOK vr.
 themſelves * before ſentence was pronounced q; and they ordained, that the goods of thoſe 'who were.
 
 Boe condemned ſhould be ſacred, to prevent their be- |
-ing confiſcated to the people. We ſhall fee in the At book, the other limitations that were ſet to
+ing confiſcated to the people. We ſhall fee in the
+At book, the other limitations that were ſet to
 
 the judicatory power reſiding in the people.
 
@@ -5092,7 +5382,8 @@ Fg
 
 by -
 
-a ä 9 F 2
+a ä
+9 F 2
 
 N n 0 Tr p < 4 7 - : F - 4 : 4 -— 7 88 tae 3
 
@@ -5107,7 +5398,8 @@ this point. In monarchies, the prince is the party that proſecutes the perſon 
 
 to fit upon the ney 155 ne be boch Judge and |
 
-ry. e 4 Ix this government as ne has frequently
+ry. e 4
+Ix this government as ne has frequently
 
 the benefit of confiſcation; ſo that here again, by determining criminal cauſes, he would be both judge
 
@@ -5204,7 +5496,8 @@ ec alone removed eccleſiaſtic cenſures; and that ſub- |
 
 . - © jeQts ought not to go away diſſatisfied from the
 
-£ C ſovereign. When ſentence was paſſed, the ſame SR declared, © This is an unprecedented
+£ C ſovereign. When ſentence was paſſed, the ſame
+SR declared, © This is an unprecedented
 
 judgment, to ſee, contrary to the example of W 7
 
@@ -5221,7 +5514,8 @@ Claudius, ſays Tacitus , having appropriated
 
 1 himſelf the determination of law-ſuits, and the function of magiſtrates, gave gceaſe on to all manner
 
-of rapine. But Nero, upon coming to the empire after Claudius, endeavoured to conciliate the minds 'of the people, by declaring, © That he would take & care not to be judge himſelf in private cauſes, that the parties might not be expoſed within the
+of rapine. But Nero, upon coming to the empire after Claudius, endeavoured to conciliate the minds
+'of the people, by declaring, © That he would take & care not to be judge himſelf in private cauſes, that the parties might not be expoſed within the
 
 3 walls of a palace to the iniquitous d N of a
 
@@ -5233,7 +5527,9 @@ of rapine. But Nero, upon coming to the empire after Claudius, endeavoured to co
 ＋ Annal. lib. 22.
 $ Ibid, lib. 232. CEL
 
-n ve q p * " q * 2 - 4 "FY * 1 n mp _ ET TER _—_— N * 2 1 * , F Fabry 4. 3 * * FOE”. as 4 * N R T4 of 14 R * FX % 4 * * 8 9 9 * of, BE * SIP * Pg 44; a” } VOPR RE & ©3+BE » RT "AER LL * # 5 *
+n ve q p * " q * 2 - 4
+"FY * 1 n mp _ ET TER _—_— N * 2 1 * , F
+Fabry 4. 3 * * FOE”. as 4 * N R T4 of 14 R * FX % 4 * * 8 9 9 * of, BE * SIP * Pg 44; a” } VOPR RE & ©3+BE » RT "AER LL * # 5 *
 * + > Re Ee 2 abi.” * N K — f K ob * 7 1
 * — & * * * 2 - - =
 3 . . c - 1907 * 1 * ” 1 ” : * . L „
@@ -5319,7 +5615,8 @@ cent 28 ft A W S. 7 5 *
 
 ſuppoſed to hold all the rights of his country in his
 
-. * 8 % n Fa: * — 2 *
+. * 8 % n
+Fa: * — 2 *
 
 Io | 7 x 7 * bo
 4/9 Anda Grand othercitis,. „
@@ -5340,7 +5637,8 @@ ginius was abſent, no nia could be made of it to the ets many. 0 50
 
 0 H A P. VIII. r
 
-of aa, in di diferent Governments. 4 6 T Rolle J it was lawful for one citizen to accuſe another; this was agreeable to the ſpirit of a republic, where each citizen ought to have an unlimited zeal for. the public good, and is
+of aa, in di diferent Governments. 4 6
+T Rolle J it was lawful for one citizen to accuſe another; this was agreeable to the ſpirit of a republic, where each citizen ought to have an unlimited zeal for. the public good, and is
 
 own hand. Under the emperors; che republican. maxims were ſtill-purſued; and inſtantly appeared a pernicious tribe, a ſwarm of informers. Cun. ning, wicked men, who could ſtoop to any indig- - nity, to ſerve the purpoſes of their ambition, were ſure to buſy themſelves in the ſearch of criminals, whoſe condemnation might be agreeable to the ſo-
 
@@ -5364,7 +5662,8 @@ ee is e we e de 6 1: 8080 * 885 10 IO
 
 1
 
-= * 7 * 1 * 2 EA « _— * 2 - *
+= * 7 * 1 * 2
+EA « _— * 2 - *
 *
 ks .
 
@@ -5515,7 +5814,9 @@ PA 13
 
 : 7 E cho ancient ek; laws v we find the true
 
-ſpirit of monarchy. In caſes reſpecting pecuniary fines, the common people are not ſo ſeverely puniſhed as the nobility *. But in crimival +-caſes it is quite the reverſe; the nobleman "is: his honour and his voice in court, while the Peaant, who hay wo honour” to nen ee a
+ſpirit of monarchy. In caſes reſpecting pecuniary fines, the common people are not ſo ſeverely puniſhed as the nobility *. But in crimival +-caſes it is quite the reverſe; the nobleman
+"is: his honour and his voice in court, while the
+Peaant, who hay wo honour” to nen ee a
 N | N $6404 27
 
 1 1 Ng 89 0 AM A ON x1.
@@ -5561,7 +5862,9 @@ Wenn XII.
 
 *
 
-follow it; one would 1 imagine, that inſtead of precepts, it was ſufficient to give them counſels. - Tas puniſhments of the regal laws, and thoſe of the twelve tables, were almoſt all aboliſhed in the time of the republic, in conſequence either of the Valerian , or of the Porcian law $. It was never
+follow it; one would 1 imagine, that inſtead of precepts, it was ſufficient to give them counſels. -
+Tas puniſhments of the regal laws, and thoſe of the twelve tables, were almoſt all aboliſhed in the time of the republic, in conſequence either of the
+Valerian , or of the Porcian law $. It was never
 
 obſerved that this ſtep prejudiced the civil atmi-
 
@@ -5615,7 +5918,8 @@ ded him with infamy for life: the penalty was ti pretended to be increaſed, whi
 Maxxrx p muſt not be governed with too much
 
 | ſeverity; we ought to make a prudent uſe of the i
-means which nature has given us to conduct them. L If we enquire into the occaſion of all human cor- £
+means which nature has given us to conduct them. L
+If we enquire into the occaſion of all human cor- £
 
 ruptions, we ſhall find that they proceed from the 15
 
@@ -5627,14 +5931,17 @@ LET us follow nature, who 1 giren na ac
 
 man for his ſcourge; and let the heavieſt part of I «
 
-che puniſhment be the ſhame attending i it. 6 Bor if there be ſome countries where ſhame i is
+che puniſhment be the ſhame attending i it. 6
+Bor if there be ſome countries where ſhame i is
 
-9 "Is They flit his noſe, or cut off his cars, F
+9 "Is
+They flit his noſe, or cut off his cars, F
 
 8 .
 p _— "al
 
-CHAP. III. 0% r L 4 WS. 123 not a conſequence of puniſhment, this muſt be ow-'ing to tyranny, which has inflicted the ſame penalties on villains and honeſt men.
+CHAP. III. 0% r L 4 WS. 123 not a conſequence of puniſhment, this muſt be ow-
+'ing to tyranny, which has inflicted the ſame penalties on villains and honeſt men.
 
 Ay if there are others where men are deterred only by cruel puniſhments, we may be certain that this muſt, in agreat meaſure, ariſe from the violence of the government, which has uſed ſuch. penalties
 for light tranſgreſſions. |
@@ -5647,7 +5954,8 @@ eyes are open only to this object, and ſhut to its inconveniencies. When the ab
 
 you ſee only the ſeverity of the legiſlator z yet there_remains an evil in the ſtate that has ſprung from this ſeverity; the minds of the people are corrupted, and become habituated to deſpotiſm.
 
-' LYSANDER * having obtained a victory over the Athenians, orders were given for the priſoners to be tried, in conſequence of an accuſation brought againſt that nation of having thrown all the captives of two galleys down a precipice, and of having reſolved in full aſſembly to cut off the hands of thoſe whom they ſhould chance to make priſoners. The Athenians were therefore all maſſacred,
+' LYSANDER * having obtained a victory over the
+Athenians, orders were given for the priſoners to be tried, in conſequence of an accuſation brought againſt that nation of having thrown all the captives of two galleys down a precipice, and of having reſolved in full aſſembly to cut off the hands of thoſe whom they ſhould chance to make priſoners. The Athenians were therefore all maſſacred,
 
 except Adymantes, who had oppoſed this decree.
 Lyſander reproached Philecles, before he was put to
@@ -5672,7 +5980,8 @@ Inſufficiency of the Laws of Japan.
 
 XCESSIVE e ene may even corrupt
 
-deſpotic government; (1 this we.have an in-KS ; in Japan.
+deſpotic government; (1 this we.have an in-
+KS ; in Japan.
 
 HERE almoſt all crimes are puniſhed with
 
@@ -5759,10 +6068,12 @@ As the minds of the people grew wild and in-
 
 tractable, they were obliged to have recqurte. to the moſt cruel ſeverity.
 
-TEIs is the origin, this the fpirit of the laws of Japan. They had more fury however than force.
+TEIs is the origin, this the fpirit of the laws of
+Japan. They had more fury however than force.
 They ſucceeded in the extirpation of Chriſtianity; but ſuch unaccountable efforts are a proof of their inſufficiency. They wanted to eſtabliſh a good polity, and they have ſhewn greater marks of cheir weakneſs.
 
-Wes have only to read the e of the i interview between the Emperor and the Deyro at MMeaco *. The number of thoſe who were ſuffo-
+Wes have only to read the e of the i interview between the Emperor and the Deyro at
+MMeaco *. The number of thoſe who were ſuffo-
 
 cated or murdered in that city by ruffians, is incredible; young maids and boys were carried off by force, and found afterwards expoſed in public places, at unſeaſonable hours, quite naked, and fown in linen bags, to prevent their knowing which way they had paſſed; robberies were committed in all parts; the bellies of horſes were ripped open, to bring their riders to the ground; 'and coaches were overturned, in order to rob the ladies.
 The Dutch, who were told they could not paſs the night on the ſcaffolds, without expoſing them-ſelves to the 1 wot of being eee came down, &c. 5
@@ -5816,7 +6127,8 @@ The guilty were condemned to a fine ; they could not be ad-
 
 mitted into the rank of ſenators, r nor nominated to 2 public office.
 Dio, book. 36.
-$ Book 36, e 6 lira ee Ft * F 4
+$ Book 36, e 6 lira ee Ft *
+F 4
 
 N DER the confilate of a Glabrio and |
 
@@ -5831,7 +6143,8 @@ of the Reman Laws in reſpet? to Puniſt : ente. |
 
 AM ſtrongly brad in my opinion, upon finding the Romans upon my fide; and 1 think that puniſhments are connected with the nature of government, when I behold this great people changing in this reſpeQ their civil laws, in proportion as they altered their form of government.
 Tx x regal laws made for fugitives, flaves, and vagabonds, were very ſevere. - The ſpirit of a republic would have required that the decemvirs ſhould not have inſerted thoſe laws in their twelve tables; but men who aimed at 1 were far from conforming to a republican ſpirit.
-Livy ſays *, with reſpect to the an of Metius Sufferius, dictator of Alba, who was condemned by Tullius Hoſtilius to be faſtened to two chariots drawn by horſes, and to be drawn aſunder; that this was the firſt and laſt puniſhment, in which che remembrance of humanity ſeemed to have been loſt. He is miſtaken; __ TROP tables are full of very cruel laws *.
+Livy ſays *, with reſpect to the an of
+Metius Sufferius, dictator of Alba, who was condemned by Tullius Hoſtilius to be faſtened to two chariots drawn by horſes, and to be drawn aſunder; that this was the firſt and laſt puniſhment, in which che remembrance of humanity ſeemed to have been loſt. He is miſtaken; __ TROP tables are full of very cruel laws *.
 TE deſign of the decemvirs appears: 8 ſpicuous in the capital puniſhment pronounced againſt libellers and poets. This is not agreeable to the m—_ * a AD" where the people like
 
 1 » Lib. 1.
@@ -5916,7 +6229,8 @@ or rank |, and were more ſevere; and, in ſhort,
 
 rank $, which were the moſt rigorous.
 
-Max1MI1NUs, that fierce and ſtupid prince, in-' creaſed the rigour of the military government which he ought to have ſoftened. The ſenate were informed, ſays Capitolinus , that ſome had been crucified, others expoſed to wild beaſts, or ſewed up in the ſkins of beaſts lately killed, without any manner of regard to their dignity. It ſeemed as if he wanted to exerciſe the military difcipline, on the model of which he enn to 2 the civil adminiſtration.
+Max1MI1NUs, that fierce and ſtupid prince, in-
+' creaſed the rigour of the military government which he ought to have ſoftened. The ſenate were informed, ſays Capitolinus , that ſome had been crucified, others expoſed to wild beaſts, or ſewed up in the ſkins of beaſts lately killed, without any manner of regard to their dignity. It ſeemed as if he wanted to exerciſe the military difcipline, on the model of which he enn to 2 the civil adminiſtration.
 
 In the conſiderations on the riſe of the Hanes
 
@@ -5927,7 +6241,8 @@ Conſtantine changed the 1 deſpotiſm into a
 + See the 3d law, ſe, legis ad leg. Cornel, de Sicariis, . u-
 finite number of others in tte Digeſt, and in the Codex.
 * Sublimiores, 75s
-j Medjos. X 6 Infimos leg 3. ſect. legis ad leg. Cornel, de Scar
+j Medjos. X
+6 Infimos leg 3. ſect. legis ad leg. Cornel, de Scar
 + Jul. C:p. Meximini duo, eo, =
 
 |. £
@@ -5959,11 +6274,13 @@ I is an efſential. point, that there ſhould be a certain proportion in puniſh
 
 « perſons of diſtinction, he was ſentenced to be e burnt as a calumniator. I is very ſurpriſ-- ing, that they ſhould thus proportion the puniſh» ments betwixt. the crimes of high-treaſon and that of calumny. .
 
-Tais puts me in a mind of a ſaying of Charles II. king of Great Britain. He faw a man one day ſtanding in the pillory ; upon which he aſked what crime that man had been guilty of. He was an-ſwered, Pleaſe your majeſty,. be has wrote a libel againſt your miniſters. The fool! replied the king, why did he not write againſt me? then Wonka age done nothing to him.
+Tais puts me in a mind of a ſaying of Charles
+II. king of Great Britain. He faw a man one day ſtanding in the pillory ; upon which he aſked what crime that man had been guilty of. He was an-ſwered, Pleaſe your majeſty,. be has wrote a libel againſt your miniſters. The fool! replied the king, why did he not write againſt me? then Wonka age done nothing to him.
 
 «© SEVENTY perſons having conſpired againſt
 
-5 an of Nieephorus, patriarch of Conſtantinople, F 6
+5 an of Nieephorus, patriarch of Conſtantinople,
+F 6
 
 *
 
@@ -6007,13 +6324,15 @@ LETTERS of grace are of excellent ufe in mo-
 
 dierate governments. The power which the monarch has of pardoning, exerciſed with prudence, is capable of producing admirable effects. The
 
-8 * 10 Nicephorus's hiſtory. 7 6-3 by 1 Dubalde, tom. 1. p. 6. 4
+8 * 10 Nicephorus's hiſtory. 7 6-3 by
+1 Dubalde, tom. 1. p. 6. 4
 
 2 Preſent (late of Ruſſia, by Perm.
 
 —
 
-2 1 ds o LE AS Ac 6tww& _—
+2 1 ds o LE
+AS Ac 6tww& _—
 
 he i —_ .
 
@@ -6042,10 +6361,14 @@ to they really are. Hence the depoſition of two wit-
 
 the neſſes is ſufficient in the puniſhment' of all crimes. __ ire · The law believes them, as if they ſpoke by the utd MW mouth of truth. Thus we judge that every child
 
-5 conceived in wedlock is legitimate; the law hayare ing a confidence in the mother, as if ſhe were chadif- W tity irſelf. But the uſe of the rack againſt crithat WY minals cannot be en on _ bike: A. of __ <7 ceſliny.; 4 . and Wx, have bofine us the . a eller blef-The fed with an excellent civil government ; where
+5 conceived in wedlock is legitimate; the law hayare ing a confidence in the mother, as if ſhe were chadif- W tity irſelf. But the uſe of the rack againſt crithat WY minals cannot be en on _ bike: A. of __ <7 ceſliny.; 4 . and Wx, have bofine us the . a eller blef-
+The fed with an excellent civil government ; where
 
 | without any inconveniency the practice of racking
-lty, eriminals is rejected. Ir is n in" its « ow Dar- nature neceflary *. gh- S8o many men 5. e 2 . Fe wh POr- ten againſt the practice of torturing criminals, that zwofe after them I durſt not . n with the
+lty, eriminals is rejected. Ir is n in" its « ow
+Dar- nature neceflary *.
+gh- S8o many men 5. e 2 . Fe wh
+POr- ten againſt the practice of torturing criminals, that zwofe after them I durſt not . n with the
 
 mo- * The Eg | ''F
 | * The citizens of Athens conld not be put to the rack (Zyſias, 6.
@@ -6076,7 +6399,8 @@ tunes? and, in ſhort, might not ny be added to thoſe puniſhments?
 
 A 600D. legiſlator takes a juſt aten he ordains neither always men nor _ e
 
-ee e CHAP. XI.
+ee e
+CHAP. XI.
 _ Of the Laws of Retaliation.
 
 ' N deſpotic countries, where they are fond of ſimple laws, the uſe of the lau of retaliati-
@@ -6143,7 +6467,9 @@ niſhed by ſhame, as they would * in China by the loſs of their lives.
 CHA P. XXI.
 Of the Clemency of the Privce.
 
-HE characteriſtie of ſorercigns is. Elemency, In republics, whoſe principle is virtue, it is not ſo neceſſary. In defpotic governments, where fear predominates, it is leſs cuſtomary, becauſe the . great men are to be reſtrained by examples of ſe · Verity. It is more neceſſary in monarchies, where they are governed by honour, which often requires what. the very law forbids. Diſgrace is here equi: valent to chaſtiſement; and even the forms of jutice are puniſhments. This is becauſe particular
+HE characteriſtie of ſorercigns is. Elemency,
+In republics, whoſe principle is virtue, it is not ſo neceſſary. In defpotic governments, where fear predominates, it is leſs cuſtomary, becauſe the . great men are to be reſtrained by examples of ſe ·
+Verity. It is more neceſſary in monarchies, where they are governed by honour, which often requires what. the very law forbids. Diſgrace is here equi: valent to chaſtiſement; and even the forms of jutice are puniſhments. This is becauſe particular
 | kinds of penalties are formed by ſhame, which 0 on
 every ſide invades the delinquent.
 
@@ -6167,7 +6493,8 @@ of the world. 5
 
 VI,
 
-char. XII. o Fo 1 2 . 38. 1437 SOME 8 perhaps of their authority, but never hardly the whole, will be diſputec: and if they ſometimes fight for their crown; they do not fight for their life. _-
+char. XII. o Fo 1 2 . 38. 1437
+SOME 8 perhaps of their authority, but never hardly the whole, will be diſputec: and if they ſometimes fight for their crown; they do not fight for their life. _-
 
 Bu T ſome may afk, hq it is 1 to puniſh, and when to pardon ? This is a point eaſier felt than preſcribed. When there is danger in the exerciſe of clemency, it is viſible; nothing ſo eaſy as to di-ſtinguiſh it from that imbecillity, which expoſes princes to W th WE to the very incapacity of
 puniſhing. |
@@ -6383,7 +6710,8 @@ Greece were admirable in this reſpect. The rich ton
 emploped their money in feſtivals, muſical cho 1 rus's, chariots, horſe - races, and chargeable offices.
 Wealth was therefore ag burthenſome there 3s
 
-poverty. IT a „ 4 Cum maximus amninm impetus ad Iurariam aſſet., Ibid. time
+poverty. IT a „
+4 Cum maximus amninm impetus ad Iurariam aſſet., Ibid. time
 
 1 4A . 8.
 
@@ -6409,9 +6737,11 @@ this prince cluded the importunate ſolicitations of MW ” _ thoſe ſenators. 
 «monarchy, and diſſolving a republic. |
 _ UnDERr Tiberius, the Adiles propoſed in the t : iv the re-eſtabliſhment of the ancient ſump. M_
 tuary laws +. This prince, who did not want ſenſe, |
-oppoſed ; it. The tate, ſaid he, could not poſſibly ſubff in the preſent ſituation of things. How could Rome, how could the provinces, live? We were fru gal while we were only maſters of one city; now
+oppoſed ; it. The tate, ſaid he, could not poſſibly ſubff in the preſent ſituation of things. How could
+Rome, how could the provinces, live? We were fru gal while we were only maſters of one city; now
 - we conſume the riches of the whole world, and em-
-play beth the maſters and the ſlaves in our ſervice, k He plainly ſaw, that ſumptuary laws would not ſuit 1 the preſent form of government. 4
+play beth the maſters and the ſlaves in our ſervice, k
+He plainly ſaw, that ſumptuary laws would not ſuit 1 the preſent form of government. 4
 P | Wren a propoſal was made under the na,
 £ emperor to the ſenate, to prohibit the governors from carrying their wives. with them into the provinces, becauſe of the diffoluteneſs and irregularity which followed thoſe ladies, the propoſal was rejected It was faid, that the examples of ancient aufterity had been changed into a more agreeable merod of living * . They found there was a een 1 for different manners.
 Luxvxx is cherefore very neceſſary. in monar:
@@ -6435,8 +6765,10 @@ HENCE ariſes a very 1 le | 158
 
 publics end with luxury; monarchies with pover-
 
-iy *, CHAN:
-5 what Caſes ſumptuary Laws are uſeful in 4 Monar egy
+iy *,
+CHAN:
+5 what Caſes ſumptuary Laws are uſeful in 4
+Monar egy
 
 UMPTUARY laws were made i in So in the thirteenth century, either from a republican ſpirit, or from ſome other particular Cir-
 
@@ -6460,7 +6792,8 @@ SUMPTUARY laws may Alſo be eſtabliſhed with when a goyernment perceiving that
 
 being at too high a price, will. require ſuch an exportation of home manufactures, as to deprive
 
-them of more advantages by the loſs of the latter, 4 Opulentis paritura max egeſiatem, Florus, lib. tg.
+them of more advantages by the loſs of the latter,
+4 Opulentis paritura max egeſiatem, Florus, lib. tg.
 
 ** ® Continuation of James L in the year 1234» article 6. in Marce |
 Hiſpanica, p. 1429. 8
@@ -6495,7 +6828,8 @@ A
 
 IUMPTU ARY 3 may, in n fome govern-
 
-ments, be  neceflary for particular reaſons, The people, by the influence of the climate, may
+ments, be  neceflary for particular reaſons,
+The people, by the influence of the climate, may
 
 grow ſo numerous, and the means of ſubſiſting may de ſo uncertain, as to render an univerſal applica-
 
@@ -6521,13 +6855,15 @@ and of thoſe who are employed in the woollen manufactures. This country may be 
 
 CHAP» VI.
 
-rer. Befides, a foreign trade may bring in ſo many neceſſaries in return for toys, that e is no langer to be apprehended from luxury. 12 Om the other hand, in China the women are fo prolific, and the human ſpecies multiplies ſo faſt,
+rer. Befides, a foreign trade may bring in ſo many neceſſaries in return for toys, that e is no langer to be apprehended from luxury. 12
+Om the other hand, in China the women are fo prolific, and the human ſpecies multiplies ſo faſt,
 
 that the lands, tho*. never ſo much cultivated, are |
 
 hardly ſufficient to ſupport the inhabitants. Here therefore luxury is pernicious, and the ſpirit of induſtry and ceconomy is as requiſite, as in any republic . They are obliged to purſue the neceſſary arts, and to ſhun thoſe'of luxury and pleaſure.
 
-Tunis is the ſpirit of the excellent decrees ofthe Chineſe emperors. Our anceflors, ſaysan emperor of the family of the Tangs 5, held it as a maxim, that if there was a' man who did not work, or a wo-
+Tunis is the ſpirit of the excellent decrees ofthe
+Chineſe emperors. Our anceflors, ſaysan emperor of the family of the Tangs 5, held it as a maxim, that if there was a' man who did not work, or a wo-
 nan that was. idle, Jemebody muſt ſuffer | cold or hun-
 ger in the empire, And on this principle he com-
 manded ſereral of the monaſteries of Bonzes to be |
@@ -6563,7 +6899,8 @@ A 2 >.
 
 mily immerſed in pleaſure, ſhould adhere to virtue, which they had found ſo advantageous, and be afraidſſi nat cf voluptuouſneſs, which they knew had proved fi
 
-ö - * * - 1 BOOK yh,
+ö - * * - 1
+BOOK yh,
 
 So great is our luxury, f ſays Kiayventi J, ty.
 Feople adorn with embtdidery the ſhoes of boys and girls, whom they are upliged to ſell. Is employing od 1o many people in making cloaths for one perſon the way to prevent a great many from wanting cloaths? There are ten men who eat the fruits of ust the earth to one employed in agriculture; and is N, rhis the means to Ae number from Wanting
@@ -6579,7 +6916,8 @@ two ſucceſſive Dynaſties, that is, it has experienced twenty-two general, wi
 are neceſſary 1 in -China; theſe prevailed | in the be- 2
 ginning of the Dynaſties, and failed in the end. only
 
-It was natural, that emperors trained up in milita- have Ty toil, who had compaſſed the dethroning of a fa-
+It was natural, that emperors trained up in milita- have
+Ty toil, who had compaſſed the dethroning of a fa-
 
 Fatal to the family dethroned. But after the three wi or four firſt princes, corruption, luxury, indolence, and pleaſure, poſſeſſed their ſucceſſors; they ſhut themſelves up in a palace; their underſtanding was
 
@@ -6622,7 +6960,8 @@ U » [1 T_T G 3.
 q
 „ —— —
 
-: = Ms = —_— — 3 N 82 wenn * TO * 9 3 * WT 1 72 : * * 9 To bon
+: = Ms = —_— — 3
+N 82 wenn * TO * 9 3 * WT 1 72 : * * 9 To bon
 * * d $
 
 130 THE Ss PIN Ir ook vin
@@ -6636,11 +6975,13 @@ Of the State of Momen in different Governments, 4
 
 FT. OMEN are ſubject to very little reſtraint in monarchies, becauſe as the diſtinction of ranks calls them to court, there they aſſume a ſpirit of liberty, which is almoſt the only one tolerated in that place. Each courtier avails himſelf of their charms and paſſions, in order to advance
 - his fortune : and as their weakneſs admits not of
-pride, but of vanity, luxury conſtantly attends them, Id deſpotic governments women do not introduce, but are themſelves an object of, luxury.
+pride, but of vanity, luxury conſtantly attends them,
+Id deſpotic governments women do not introduce, but are themſelves an object of, luxury.
 They muſt he in a ſtate of the moſt rigorous ſervitude. Every one follows. the ſpirit of the govern» ment, and adopts in his own-family the cuſtoms he beholds eſtabliſhed elſewhere. As the laws ar̃e very ſevere, and executed on the ſpot, they are afraid left the liberty of women ſhould expoſe them ta danger. Their quarrels, indiſcretions; repugnances, jealouſies, piques, and that art, in ſhort, which little ſouls have of intereſting great ones, would be attended there with fatal conſequences.
 BzxsIDESõ, as princes in thoſe: countries make a ſport of human nature, they-allow themſelves a vaſt
 
-number ef women, and a thouſand conſiderations RRC. theſe women in cloſe conſine ·
+number ef women, and a thouſand conſiderations
+RRC. theſe women in cloſe conſine ·
 
 ment.
 
@@ -6727,7 +7068,8 @@ dultery; whether that in a republic ſo great a depravation of manners intereſt
 In what manner the Inflitutions hay at Rome
 | together —_ 17 Government. N
 
-48 manners were ſuppoſed by the domeſtic J tribunal, e were alle ſuppoſed by the pub-
+48 manners were ſuppoſed by the domeſtic
+J tribunal, e were alle ſuppoſed by the pub-
 
 F Hence Ulpian tit. 6. Seft, 9, 12, & 13, diſtinguiſhes in reſpect to the different judgments of manvers, between thoſe which be calls important, and thaſe which are
 | lefs fo, graviores, Ieviores. |
@@ -6798,7 +7140,8 @@ d T
 ä .
 rr
 
-5, * „ V7 O * g ;
+5, * „ V7
+O * g ;
 hs S * w
 .
 
@@ -6851,7 +7194,8 @@ Se ieee eee
 — 0»; ba 88.
 Tus whole political ſyſtem with regard to wo ·
 
-men received a change in the monarchical - + The queſtion. was no longer to oblige them to a regularity: of manners, hut to pupiſh their crimes.
+men received a change in the monarchical - +
+The queſtion. was no longer to oblige them to a regularity: of manners, hut to pupiſh their crimes.
 
 ; That new laws were made to puniſh their crimes, n- WW was owing; ta their leaving thoſe tranſgreſſions unler IF puniſhed, which were not of fo criminal:a; nature.
 * Tas: frightful diſſolution of manners obliged in-
@@ -6891,7 +7235,8 @@ rr
 
 which they deſired bim to tell them how he behaved to bis wife? (A
 
-queſtioe, E think, which RE a FOR 1346 Pres F 9 6 5
+queſtioe, E think, which RE a FOR 1346 Pres
+F 9 6 5
 
 the cauſe of very great evils, let us forget tbem. Dio, book 54. The
 
@@ -6938,15 +7283,18 @@ theſe firſt emperors; and whoever doubts of it mer we 1 Tacitus, dae ers denne
 CH A r. XIV.
 eee Laws among. the e 5 b
 
-17 E have ſpoken of 1 e bes VV cauſe it is the inſeparable companion of jurury. If we leave the motions. of the heart at
+17 E have ſpoken of 1 e bes
+VV cauſe it is the inſeparable companion of jurury. If we leave the motions. of the heart at
 
 liberty, how ſhall we be able to reſtrain, the weak-.
 
-neſſes of the mind? 11 „ Ani Ar Rome, beſides the cane] 1 the
+neſſes of the mind? 11 „ Ani
+Ar Rome, beſides the cane] 1 the
 
 cenſors prevailed on the magiſtrates to enact ſexe
 
-ral particular laws for maintaining the frugality of women. This was the deſign of the Fannian, Licinian, and Oppian laws. We may ſee in Livythe great ferment the ſenate was in, when the women inſiſted upon the revocation of the Oppian law. The abrogation of this law is fixed upon by-Valerius Maximus as the period from * we
+ral particular laws for maintaining the frugality of women. This was the deſign of the Fannian, Licinian, and Oppian laws. We may ſee in Livythe great ferment the ſenate was in, when the women inſiſted upon the revocation of the Oppian law. The abrogation of this law is fixed upon by-
+Valerius Maximus as the period from * we
 
 may date the luxury of the wane. | 132
 
@@ -7052,7 +7400,8 @@ dæmonians: and Plato, whoſe inſtitutes are only an eee thoſe of Lycurgus, en
 .
 *
 
-nA r. XvIL Of Female Adminiſtration.
+nA r. XvIL
+Of Female Adminiſtration.
 
 T is contrary to reaſon and nature that women ſhould reign in families, as was cuſtomary among the Egyptians; but not, that they ſhould go - vern an empire. In the former caſe the ſtate of their natural weakneſs does not allow them to have. the pre· eminence; in the latter their very weakneſs commonly gives them more lenity and mode-
 
@@ -7169,7 +7518,8 @@ be alſo thrown off, and ſubmiſſion to maſters. This.
 
 icentiouſneſs will preſently become general; and the trouble of command be as fatiguing as that of obedience. Wives, children, ſlaves, will ſhake off all ſubjection. No longer will there be any ſuch thing as manners, order, ox virtue,
 
-Wes find in the Banquet of Xenophon, a very live-Jy deſcriptian-of.a repuhlie in which the people a-
+Wes find in the Banquet of Xenophon, a very live-
+Jy deſcriptian-of.a repuhlie in which the people a-
 
 buſed their equality. Each gueſt gives in his turn
 
@@ -7194,7 +7544,8 @@ ly of the grandeur of the ſtate; to conceal their
 
 Tn corruption will increaſe. among the corrupt;
 
-CE apd alſo among thoſe who are already corrupt-PO will divide On money a-
+CE apd alſo among thoſe who are already corrupt-
+PO will divide On money a-
 
 —
 —
@@ -7207,13 +7558,15 @@ gen 3 . 8 Fa. gte
 
 3
 
-ng themſelves, and having added the: admini-F tion of affairs to their indolenee, will be for
+ng themſelves, and having added the: admini-
+F tion of affairs to their indolenee, will be for
 
 But with their indolence and luxury, no-
 
 ? 5 ching but the public ONE wall: be n W
 
-. e 1 We muſt not be aſtoniſhed Se dei
+. e 1
+We muſt not be aſtoniſhed Se dei
 
 given for money, It is impoſſible to make great largeſſes to the people without great extortion: and
 
@@ -7301,7 +7654,9 @@ commanded, but that we obey or command our
 I equals. - It endeavours not to ſhake off the autho-1 rity of a maſter, but that! its en ſhould be none
 
 eee 3 EG id cho?
-Ses Plutarch, rr 8 { Wo tht beer bee of whow mene by Diodorus.
+Ses Plutarch, rr 8
+{ Wo tht beer bee of whow mene by
+Diodorus.
 
 J bps the expulion of the tyrants, they made dhe. of frigers and mercenary troops, which gave riſe to civil wars. Ariſtot.
 Polit. lib. g. cap. 3. the people having been ihe occalion of the vi o-
@@ -7338,7 +7693,8 @@ CHAP. Tv. . 55 85
 Particular Cauſe * the Corruption Up the Poph.
 
 | RE AT fucceſs, eſpecially hos chiefly ow-
-ing to the people, ſo greatly intoxicates them, . that it is impoſſible to contain them within bounds, Jealous of their magiſtrates, they ſoon became jealous alſo of the magiſtracy; enemies to thoſe who
+ing to the people, ſo greatly intoxicates them, . that it is impoſſible to contain them within bounds,
+Jealous of their magiſtrates, they ſoon became jealous alſo of the magiſtracy; enemies to thoſe who
 
 : govern, they ſoon prove enemies alſo to the conſti-
 
@@ -7448,7 +7804,8 @@ oi democracies are ſubrerted when FUN deſpoilthe ſenate, the magiſtrates, an
 
 ed by a ſingle perſon.
 
-Fenice is . that has nit th bell fr For correQting the inconvenicncies of an hereditary ariftpcracy. .
+Fenice is . that has nit th bell fr
+For correQting the inconvenicncies of an hereditary ariftpcracy. .
 
 + Juſtin attributes the extinction of Athenian virtue to the death
 of Epaminondas. Having no. farther emulation, they ſpent their tevenues in feaſts, frequentius cena, quam caſtra uiſcentes. Then it
@@ -7464,7 +7821,8 @@ Was that the Macedovians emerged from obſcurity. L 6. |
 
 Book: VIII.
 
-8 voy THE SPIRIT The deſtructian of the Dynafties. Vin and Soui, lic
+8 voy THE SPIRIT
+The deſtructian of the Dynafties. Vin and Soui, lic
 | favs a Chineſe author, was owing to this ; the prin- po
 res, inſtead of confining themſelves like their anceſ. i tors to a general inſpection, the only one worthy up = a monarch, wanted to * every r * ca]
 
@@ -7509,7 +7867,8 @@ Ir is ſtill more e cortupted, when hanonr.. 1s s ſct up in contradiction to ho
 capable of being loaded at the very ſame t me with
 
 oy; and with, dignities. | 2
-Ir is corrupted when the e changes his juſtice into ſeverity; when he puts, like the Roman emperors, z Mequfa's head on his breaſt 13 and when he aſſumes that threatning and tercible air which ee ordered to ah 1 to 15 22 Tues 9.
+Ir is corrupted when the e changes his juſtice into ſeverity; when he puts, like the Roman emperors, z Mequfa's head on his breaſt 13 and when he aſſumes that threatning and tercible air which ee ordered to ah 1 to 15 22
+Tues 9.
 | FR IN, it is rim; beck mean al abject
 ſouls grow vain of the pomp attending their ſervi tude; and 1 imagine that the motive which induces them to be entirely devoted to their prince frees them from all duty to their country. 5 g Bo r if it be true, (and indeed the experience ef all ages has ſhewn it) that in preportion as the power of the monarch become boundleſs and immenſe, his ſecurity diminiſhes; is the corrupting of this rower, and the altering of its very nature, a leſs crime than, that of high: treaſon iog. the * vereign ? „
 
@@ -7608,7 +7967,8 @@ narch, and ſorgetting the injuries done to them-
 146 CHAP. BY 1 N
 7 fre ene. an the 5 Principle 40 a Ge: |
 
-«#23 „ 24 Nene {61 00410
+«#23 „
+24 Nene {61 00410
 
 NN
 TIN 512: 3: 30;
@@ -7652,7 +8012,9 @@ we.
 
 OH ar. .
 
-Fatural E Efe8s of " the Goodneſs. * tt drohe, if 5 Abe, Erich gf. PURA. 5710 Ant 590 393 at Hes. ©
+Fatural E Efe8s of " the Goodneſs. * tt drohe, if
+5 Abe, Erich gf. PURA. 5710
+Ant 590 393 at Hes. ©
 
 HEN once hs prindipliniadi eee
 
@@ -7666,11 +8028,14 @@ Tu 2 ads very ge cadihed; to keep the principal magiſtrates dependent on the la
 Citizens roſe up in arms f, routed the magiſtrates, and obliged them 0 return to a private life. This was ſuppoſed to be done in conſequence of the law.
 One would have imagined that an inſtitution of
 
-this kind; which eſtabliſhed ſedition, to hinder the abuſe of -power, would have ſubverted ary republic whatſoever; and yer it did not en that of Crete. The reaſon is this ?.
+this kind; which eſtabliſhed ſedition, to hinder the abuſe of -power, would have ſubverted ary republic whatſoever; and yer it did not en that of
+Crete. The reaſon is this ?.
 WE the ancients would ee a peoplethat had the ſtrongeſt affection for their country, they i . _ were ſure to mention the inhabitants of Crete:
-Our country, faid Plato g; a name fo dear to the Cre- 1 tant. They called it bya name which ſignifies the love of a mother for her children . Now the love of our country ſets every thing to right. eee 1 Aide, Polit. book a chap; en enn
+Our country, faid Plato g; a name fo dear to the Cre- 1 tant. They called it bya name which ſignifies the love of a mother for her children . Now the love of our country ſets every thing to right. eee
+1 Aide, Polit. book a chap; en enn
 
-They always 3 nr 1 Hneretiſm. . B+ >. TOS EPELL . $Repub. lib. 9.
+They always 3 nr
+1 Hneretiſm. . B+ >. TOS EPELL . $Repub. lib. 9.
 - 4 Plutarch's morals, treatiſe whether a man advanced in year gf
 10 neddle with Pali OT ER
 
@@ -7694,7 +8059,8 @@ But the ingonvenjengiesthence ariſing plainlyſhew that the people of Crete alo
 
 ſing ſuch a remedy with ſucceſs.
 
-Tux gymnic exerciſes eſtabliſhed. amongſt the Greeks bad the ſame dependance on the goodneſs of the principle of government. - Nas the Lace-
+Tux gymnic exerciſes eſtabliſhed. amongſt the
+Greeks bad the ſame dependance on the goodneſs of the principle of government. - Nas the Lace-
 
 demenjans and Cretans, ſaid, Plato , Wat opened
 
@@ -7703,9 +8069,11 @@ a rank in the world, Modeſty at fiſt uas alarmed ; but it yielded to the publi
 
 military art. But when virtue fled'fiom Greece,
 
-the military art was deſtroyed by theſe inſtitutions; F people appeared tken on the mr notfor i Ms a - "PP but for debauch®. tnt.
+the military art was deſtroyed by theſe inſtitutions; F people appeared tken on the mr notfor i Ms a -
+"PP but for debauch®. tnt.
 
-Pl v TARCH informs usF that wh Rims id time were ef opinion, that thoſe games had been the principal cauſe of the ſlavery i into which the Greeks were fallen. On the contrary, it was the
+Pl v TARCH informs usF that wh Rims id time were ef opinion, that thoſe games had been the principal cauſe of the ſlavery i into which the
+Greeks were fallen. On the contrary, it was the
 
 flavery of the Greeks that corrupted thoſe exerciſes;
 
@@ -7795,14 +8163,16 @@ AFTER the 3 citizens | ig 1 ths
 
 ans, it was natural to think thati their flatterers would immediately become arbiters of the government. But no ſuch thing ever happened. It was
 obſervable that the very people wlio had rendered |
-the plebeians capable of public offices, always fixed their choice upon the patricians. Becauſe: they were virtuous, they were magnanimous; and he-_ they were free, they had a contempt of pow-But when their morals were corrupted, the prin they were poſſeſſed of, the leſsprudentwas their conduct; till at length upon: becoming their own tyrants and Ry HOT of liberty, to ſall into FS weakneſs and 1 ee
+the plebeians capable of public offices, always fixed their choice upon the patricians. Becauſe: they were virtuous, they were magnanimous; and he-_ they were free, they had a contempt of pow-
+But when their morals were corrupted, the prin they were poſſeſſed of, the leſsprudentwas their conduct; till at length upon: becoming their own tyrants and Ry HOT of liberty, to ſall into FS weakneſs and 1 ee
 of licentiouſneſs. | 50:3 exert (£580) IC 10171
 | . ; 2
 In nw as! en P. ont” N A |
 It inen 1 } 020% ge I,
 The Ef8 of an, 'Oach nong vintugun People.
 | HERE Seas a „ nations: fays boat Py chat tou 8
-been longer uncorrupted than the Romans no mation where moderation and nne hare beep. longer reſpected. cs: 80110 AN Oath had ſuch influence wong thoſe people, that nothing bound them ſtronger to the laws.
+been longer uncorrupted than the Romans no mation where moderation and nne hare beep. longer reſpected. cs: 80110
+AN Oath had ſuch influence wong thoſe people, that nothing bound them ſtronger to the laws.
 They often did more for the obſervance of an cath,
 
 than they would ever have performed for the thirſt „ 5 3
@@ -7828,7 +8198,8 @@ Quintus was but a private perſon: the people were more religious than thoſe Wh
 
 Wund the ſame people thought of retiring to thei Sacred Monmt, they felt ſome remorſe fromthe oath they had taken to the Conſuls, that they would follow them into the field f. They entered then intola deſign of murdering the Confuls; but drop - pedi ity hen they were given to underſtand that their oath would ſtill be binding. Now it is eaſy; to judge of the notion they entertained of the violation of an oath, . the crime they: intended to commit.
 
--AFTER the ede of Om; the people were ſeized with ſuch a panic, that they would fain haye retired to Sicily. But Scipio having prevail - ed upon; them to ſwear they would not ſtir from ' Rome," the fear of violating this oath ſurpaſſed all other apprehenſionz. Rome was a ſhip held by tro anchors,” religion and D hh in "the wont of a
+-AFTER the ede of Om; the people were ſeized with ſuch a panic, that they would fain haye retired to Sicily. But Scipio having prevail - ed upon; them to ſwear they would not ſtir from
+' Rome," the fear of violating this oath ſurpaſſed all other apprehenſionz. Rome was a ſhip held by tro anchors,” religion and D hh in "the wont of a
 
 ” x3” furious tempeſt. T6 rg fr
 * 7 £ - 2 MW 3 4 . * 9 5 n \ = 8.
@@ -7872,7 +8243,9 @@ N
 
 owing to the ſame caufe.
 
-No one is ignorant of the fargeigng cifeia of a 'Fhere was a time when it grew burthenſome; but ſtill it was ſupported, becauſe there way more luxury than cor-Claudius + weakened its authority, by which means the corruption became greater than the irn and the cenſorſhip dwindled away f
+No one is ignorant of the fargeigng cifeia of a
+'Fhere was a time when it grew burthenſome; but ſtill it was ſupported, becauſe there way more luxury than cor-
+Claudius + weakened its authority, by which means the corruption became greater than the irn and the cenſorſhip dwindled away f
 - After various interruptions and reſump- .
 tions, it was intirely laid afide till it became quite _ uſeleſs, that is, till . reigns of e and
 
@@ -7951,8 +8324,10 @@ nder.
 3 rs E n
 * * 6
 
-cu. XVI. „ 1 \ un 25% Ir was the ſpirit of the, Greek republics to be as contented with their ter riteries as with their laws. Athens was firſt fired with ambition and gare it to Sparta; but it was an ambition rather of commandinga free people, than of governingſlaves; rather of directing than of breaking the union.
-All was loſt upon the ſtarting up of monarchy, a government whoſe. nn is more turned to nen ; ef dominion, - 'ExcEP TING ni ng ee it ied ficult for any other than a republican government to ſubſiſt long in a ſingle town. A prince of ſo
+cu. XVI. „ 1 \ un 25%
+Ir was the ſpirit of the, Greek republics to be as contented with their ter riteries as with their laws. Athens was firſt fired with ambition and gare it to Sparta; but it was an ambition rather of commandinga free people, than of governingſlaves; rather of directing than of breaking the union.
+All was loſt upon the ſtarting up of monarchy, a government whoſe. nn is more turned to nen ; ef dominion, -
+'ExcEP TING ni ng ee it ied ficult for any other than a republican government to ſubſiſt long in a ſingle town. A prince of ſo
 
 petty a ſtate would naturally endeavour to oppreſs.
 
@@ -7963,7 +8338,8 @@ people might every inſtant unite and riſe; up againſt him Now as ſoon as the
 
 85 en it N N
 
-Nn CHAP. XVII. e Diſindlive a Yf a Monarchy.
+Nn CHAP. XVII. e
+Diſindlive a Yf a Monarchy.
 
 ace ſtate 3 tobe of a 2
 
@@ -8112,7 +8488,8 @@ tinually OO”. a ſtate in e to its extent.
 „ H A F. X. 491771
 | Conſequence of the prockding Chapters. Y
 
-F it be Weeds the natural property af ſmall ' ſtates to be governed as a republic, of mid. dling ones to be ſubject to a monarch, and of large empires to be ſwayed bya deſpoticprince; thecon-ſequence is, that in order to preferve the principles of the'eſtabliſhed government, the ſtate mult be
+F it be Weeds the natural property af ſmall
+' ſtates to be governed as a republic, of mid. dling ones to be ſubject to a monarch, and of large empires to be ſwayed bya deſpoticprince; thecon-ſequence is, that in order to preferve the principles of the'eſtabliſhed government, the ſtate mult be
 
 fupported in the extent it has acquired, and that the ſpirit of this ſtate will alter in nen as it
 contracts or extends its linits. |
@@ -8177,12 +8554,15 @@ See in Father Du Halde how the miſſionarĩes availed them ſelves of the autho
 
 \
 
-in errors themſelves. It may be owing to particular, and perhaps very ſurpriſing circumſtances, that the Chineſe government is not ſo corrupt as one might
+in errors themſelves. It may be owing to particular, and perhaps very ſurpriſing circumſtances, that the
+Chineſe government is not ſo corrupt as one might
 
-ſical caſes may, in that country, have had ſo ſtrong an influence on their morals, as inſome meaſure to produce wonders. 48 Tux climate of China is — i to the propagation of the human ſpecies. The women are the moſt prolific in the whole world.
+ſical caſes may, in that country, have had ſo ſtrong an influence on their morals, as inſome meaſure to produce wonders. 48
+Tux climate of China is — i to the propagation of the human ſpecies. The women are the moſt prolific in the whole world.
 The moſt barbarous tyranny can put no ſtop to the progreſs of propagation. The prince cannot ſay there like Pharoah, Let us deal wiſely with them
 
-to Nero's wiſh, that mankind had all but.one head, In ſpite of tyranny, China, by the force of its climate, will be always populous, and ts overthe .tyrannical oppreſſor.
+to Nero's wiſh, that mankind had all but.one head,
+In ſpite of tyranny, China, by the force of its climate, will be always populous, and ts overthe .tyrannical oppreſſor.
 
 China, like all other countries, that live chiefly upon rice, is ſubject to frequent famines. When the people are ready to ſtarve, they diſperſe in order to ſeek for nouriſhment z in conſequence of which, gangs of robbers are formed on every ſide. Moſt .of them ate extirpated intheir very infancy; others
 | ſwell, and are alſo ſuppreſſed. And yet in ſo great
@@ -8204,7 +8584,9 @@ other may happen to meet with ſucceſs. In that
 | ARE, L 0 F
 
 1 1 ws | 165
-_ is, becauſe their effects are not immediate ly 7 ; the/ prince is not informed in ſo fudden and Paw a manner as in. China. E464 3 THE emperor of China is not taught like our princes, that if he governs ill, he will: not be ſo happy in the other life, nor ſo powerful and wealthy in this. He knows that if his government be
+_ is, becauſe their effects are not immediate ly 7 ; the/ prince is not informed in ſo fudden and
+Paw a manner as in. China. E464 3
+THE emperor of China is not taught like our princes, that if he governs ill, he will: not be ſo happy in the other life, nor ſo powerful and wealthy in this. He knows that if his government be
 
 not juſt, he will be ſtript both of empire and life.
 
@@ -8248,7 +8630,8 @@ or "Tee: in Fhe relation they. bear to a defnf ve
 
 YOu: I.
 
-Force. Wh © nr * BY x ;
+Force. Wh © nr *
+BY x ;
 *. 4 £ * 6 * * 2 * FO > SES P44 1 ieee Poo” SOT TT ID EIT VE TOO ICT oe.
 * -
 * 17
@@ -8259,11 +8642,14 @@ Force. Wh © nr * BY x ;
 * Fr 1
 F. a Wee be ſmall, it is ruined by a foreign force; if it be large it is een by: an inr ee 150 ente; %o
 
-\DEMoOcRAcIEs and Ariiocraties) are e able to this twofold 1 inconveniencyy whether they be good or bad. The evil is in the "_y Gigi it-Ow? and no form can redreſs ct.
+\DEMoOcRAcIEs and Ariiocraties) are e able to this twofold 1 inconveniencyy whether they be good or bad. The evil is in the "_y Gigi it-
+Ow? and no form can redreſs ct.
 
 Ir is therefore veryprobable that miinkind W l been, at length, obliged to live continually under the government of a ſingle perſon, had they not contrived a kind of conſtitution that has all the internal advantages of a republican, together with the external force of a monarchical, ee F
 
-mean a confederate republic Tus form of government is a convention by which ſeveral petty ſtates agree to become members of a-larger one, which they intend to eſtabliſh.” It s a ſort of aſſemblage of ſocieties, chat conſtitute a new one, capable of increaſing by means of farther - aſſociations, till they arrive to ſuch a degree of power, as to be able to provide for the ſecurity of the whole body. 3 Ir was theſe aſſociations that ſo long contributed
+mean a confederate republic
+Tus form of government is a convention by which ſeveral petty ſtates agree to become members of a-larger one, which they intend to eſtabliſh.” It s a ſort of aſſemblage of ſocieties, chat conſtitute a new one, capable of increaſing by means of farther - aſſociations, till they arrive to ſuch a degree of power, as to be able to provide for the ſecurity of the whole body. 3
+Ir was theſe aſſociations that ſo long contributed
 
 Va,
 
@@ -8307,7 +8693,8 @@ fates. Were he to "Have tco'great an in uence over one, this would alarm the re�
 
 he had ufurped, and overpower him before he <pyld A
 
-de ſettled in his ufurpation.'* Se Snob a popular infürrection Perg ty one
+de ſettled in his ufurpation.'* Se
+Snob a popular infürrection Perg ty one
 
 of the confedetate ſtates, the others are able to quel
 
@@ -8339,7 +8726,9 @@ the republican lind. 4 |
 n dn '
 a Dur Cinauvites were deere, becauſe they | þ
 | were petty- monarchies, that had no union
-nor confederacy for their common defence: And indeed a confederaty is Bt agreeable 1 to the nature of petty. monarchies. 5 rf Sri As the confederate republic. of” Germany, confiſts of free, cities, and of . petty ſtates ſubject to different. Princes, experience ſhews üs, that it is much more imperfect * chat of h and Swiſſerland. * "IN
+nor confederacy for their common defence: And indeed a confederaty is Bt agreeable 1 to the nature of petty. monarchies. 5 rf Sri
+As the confederate republic. of” Germany, confiſts of free, cities, and of . petty ſtates ſubject to different. Princes, experience ſhews üs, that it is much more imperfect * chat of h and
+Swiſſerland. * "IN
 
 Tx ſpirit of ieee 3 he:
 
@@ -8372,7 +8761,8 @@ and TY % 4259 Luc) ] 240199"! a 5 |
 
 ns of :: 13 0 ES Reva Lite | 1
 es of | :
-8 Other Requiſttes in à can Yerate Republic. ; 1 f N che republie of Hôlland one province cannot THR conclude an alliance withouti the conſent of the 1
+8 Other Requiſttes in à can Yerate Republic. ; 1 f N che republie of Hôlland one province cannot
+THR conclude an alliance withouti the conſent of the 1
 2 others. This law, which is an excellent one, and |
 y of even neceſſary in a confederate republic, is wanting |
 
@@ -8388,7 +8778,8 @@ ure * has nothing more to reſigngg.
 
 It is difficult for the united hoe to be as of
 | equal power and extent. The Lycian g republic
-Vas an aſſociation of twenty three towns; the large ones had three votes in the common council, the middling ones two, and the ſmall towns one. The Dutch iepublic eonſiſts of ſeven provinces. 'of diffcrent extent of territory, which have each one voice.
+Vas an aſſociation of twenty three towns; the large ones had three votes in the common council, the middling ones two, and the ſmall towns one. The
+Dutch iepublic eonſiſts of ſeven provinces. 'of diffcrent extent of territory, which have each one voice.
 Tux cities of Lycia + contributed to the expen- _ ces of the ſtate, according to the proportion of ſuf- - 1 frages.” Thel provinces of the united Netherlands
 
 W ; + at cannot follow this e MY muſt be A re”; ere __ that of kai ene 125 b
@@ -8396,7 +8787,8 @@ W ; + at cannot follow this e MY muſt be A re”; ere __ that of kai ene 125 b
 RE | 3 * kb. 14. | 17 1 2
 Ie 1 . + Ibid. * * . gab . 2 ; 5 0
 
-1 - FO” a COIN _— of * 5 £ q "IP bei Woe OY: — f 7 Nr * a R * 1 N
+1 - FO” a COIN _— of * 5 £ q "IP bei Woe OY: — f 7 Nr * a R *
+1 N
 * ; +
 
 SA .
@@ -8408,7 +8800,8 @@ Sy
 —
 —
 
-G rn SPIRIT POR IX, In Lycia 9 the judges and town magiſtrates
+G rn SPIRIT POR IX,
+In Lycia 9 the judges and town magiſtrates
 
 were electæd by the common council, and accord -
 
@@ -8416,7 +8809,8 @@ iug to the proportion already mentioned. In the republic of Holland they are not
 
 common coungil, but each town names its magi-ſtrates. Were I to give a model of an excellent confederate e, I ſhould en upon chat of
 
-8100 5 5 e n N r. .
+8100 5 5 e n
+N r. .
 
 Bi what; manner deſpotic We e s provide far |
 
@@ -8474,7 +8868,10 @@ In what Manner a Montrchical n Pre-
 Moldavians, the Walachians, and formerly the
 Tranſilvanians, ene themſelves and e =
 
-M ONARCH Y never Ae itſelf like a deſpotic! government. But-a: kingdom of 2 moderate extent is liable to ſudden invaſions: ĩt muſt therefore have fortreſſes to defend: its frontis ers; and troops to garriſon thoſe fortreſſes. The leaſt ſpot of ground is diſputed with "military ſkill and reſolution. - - Deſpotic ſtates make incurſions againſt one another; it is monarehies W Wage. war. r Sc. on FoRTRESSES are proper. for 1 hade 8 45 Fotze governments are afraid of them. They dare not intruſt their officers with ſuch a command, as none of them have any affeQtion. 11 the EY
+M ONARCH Y never Ae itſelf like a deſpotic! government. But-a: kingdom of 2 moderate extent is liable to ſudden invaſions: ĩt muſt therefore have fortreſſes to defend: its frontis ers; and troops to garriſon thoſe fortreſſes. The leaſt ſpot of ground is diſputed with "military ſkill and reſolution. - - Deſpotic ſtates make incurſions againſt one another; it is monarehies W
+Wage. war. r Sc. on
+FoRTRESSES are proper. for 1 hade 8 45
+Fotze governments are afraid of them. They dare not intruſt their officers with ſuch a command, as none of them have any affeQtion. 11 the EY
 or his of orange |
 
 : 5 __ *= 5 "Ow
@@ -8560,7 +8957,8 @@ nger t be-
 
 inte |
 
-ken, [InNCes
+ken,
+[InNCes
 
 £43 &
 
@@ -8626,7 +9024,8 @@ A 8 Caſe, in which the defenk Toe Power of
 
 'T was a ſaying of the lord of Coney to king |
 
-Charles V. that the Engliſh are never weaker, nor eaſier ſubdued than in their own country. The fame was obſerved of the Romans; the ſame of the Carthaginians; and the ſame will happen to every
+Charles V. that the Engliſh are never weaker, nor eaſier ſubdued than in their own country. The fame was obſerved of the Romans; the ſame of the
+Carthaginians; and the ſame will happen to every
 
 power that. fends armies to diſtant countries, in order to Teunite, by diſcipline and military power, -thoſe who are divided among themſelves by political or civil intereſts. The ſtate finds itſelf weaken-
 
@@ -8650,11 +9049,14 @@ nr IM.
 
 ca · ves M Of the relative Power of States, ex · . for LL dong * and power are relative. ral; Care therefore muſt be taken that in endea-
 
-dity Waring to increaſe the real grandeur, the relative ch if be not diminiſhed. il e- UNDER the reign of Lewis XIV. France was at ould its higheſt pitch of relative grandeur, Germany ad not yet produced ſuch mighty princes as have ſince appeared in that country. Italy was in the fame caſe, England and Scotland were not yet bormed into one united kingdom. Arragon was 'r of not joined to Caſtile; the diſtant branches of the Inf Spaniſh monarchy were weakened by it, and wea-
+dity Waring to increaſe the real grandeur, the relative ch if be not diminiſhed. il e- UNDER the reign of Lewis XIV. France was at ould its higheſt pitch of relative grandeur, Germany ad not yet produced ſuch mighty princes as have ſince appeared in that country. Italy was in the fame caſe, England and Scotland were not yet bormed into one united kingdom. Arragon was
+'r of not joined to Caſtile; the diſtant branches of the
+Inf Spaniſh monarchy were weakened by it, and wea-
 I ened it in their turn; and Muſcovy was as little |
 king WW known in * as Crim Tartary.
 
-C H A P. - Ko 15 Of the Weakneſs of neighbouring States.
+C H A P. - Ko 15
+Of the Weakneſs of neighbouring States.
 
 T HENSOEVER a ſtate lies contiguous to another that happens to be in its decine, the former ought to take particular care not to precipitate the deſtruction of the latter, becauſe this is the happieſt ſituation imaginable; nothing being ſo convenient 26 for one prince to be near a-& di- rother, who receives for him all the rebuffs and in-ſults of fortune. And it ſeldom happens, that by ſpect conquering ſuch a ſtate, the real power of the con-
 
@@ -8666,9 +9068,11 @@ miniſhed.
 
 112
 
-CROWD IR e ve TG ol . on " f 5 = X Laws in the Relation f:
+CROWD IR e ve TG ol . on " f 5 =
+X Laws in the Relation f:
 
-©: ©" FOE»! 7 OO GIA B SE 81: Of > las ive Force.
+©: ©" FOE»! 7
+OO GIA B SE 81: Of > las ive Force.
 
 FEENSIVE force is ; regulited by the ld of 1 is the political law of each country 2 in its relation to every other.
 
@@ -8695,14 +9099,18 @@ y Gaby to Menſive
 f
 
 * * * * r * n * 3 R * 5 4
-. „„ 9 7 E es N. AN
+. „„ 9
+7 E es N. AN
 
 , = *
 
 CHAP. III. * &F L 4A SQ. 1 aſſiſtance of the law. But with ſtates the right of natural defence carries along with it ſometimes the neceſſity of attacking;. as for inſtance, when one nation ſees that a continuance of peace will enable another to deſtroy her, and that to attack that naive tion inſtantly is the only way to prevent: her own ruin.
-MM From thence it follows, that petty ſtates ns — Wſ oftener a right to declare war than great ones, be-W cauſe they are oftener in the caſe of being afraid of 3
+MM From thence it follows, that petty ſtates ns — Wſ oftener a right to declare war than great ones, be-
+W cauſe they are oftener in the caſe of being afraid of 3
 deſtruction. | +# "0
-4 THz right therefore of war is driived from ne- * 21409 eeſſit/ and ſtrict juſtice. If thoſe who direct tze e lar conſcience or councils of princes do not abide by 9 feach this maxim, the conſequence is fatal: when. they heh? proceed on arbitrary principles of glory, conveni - ency, and utility; torrents of es muſt overipread che earth. ib Bo r above al, 1 let them not "ek ſack af idle IJ pretext as the glory of the ſovereign: tis glory ia nothing but pride; it is a paſo. and not a * F na. mate right. 4 $1 : IT is true the came of his power tide nciiaſ me ſtrength of his government; but it might be
+4 THz right therefore of war is driived from ne- * 21409 eeſſit/ and ſtrict juſtice. If thoſe who direct tze e lar conſcience or councils of princes do not abide by 9 feach this maxim, the conſequence is fatal: when. they heh? proceed on arbitrary principles of glory, conveni - ency, and utility; torrents of es muſt overipread che earth. ib
+Bo r above al, 1 let them not "ek ſack af idle IJ pretext as the glory of the ſovereign: tis glory ia nothing but pride; it is a paſo. and not a *
+F na. mate right. 4 $1 : IT is true the came of his power tide nciiaſ me ſtrength of his government; but it might be
 equally increaſed 1 the reputation of his jultice. |
 
 ok x.
@@ -8719,7 +9127,8 @@ at the 3 |
 like 75 of the Right cbt. |
 
 > "ROM the right of war comes N of Gat
-ad 0 - which is the conſequence of that right, and FOPET ought therefore to follow its ſpirit. .
+ad 0 - which is the conſequence of that right, and
+FOPET ought therefore to follow its ſpirit. .
 
 right Tarr right the conqueror has over a eee
 
@@ -8734,7 +9143,8 @@ A I 3 33 fun;
 198 THE SPIRIT Book x.
 nature, which makes every thing tend to the pre-ſervation of the ſpecies; the law of natural reaſon, which teaches us to do to others what we would have done to ourſelves; the law that forms political ſocieties, whoſe duration nature has not limit ed, and, in ſhort, the law derived from the nature of the thing itſelf. Conqueſt is an acquiſition, and carries with it the ſpirit of preſervation and uſe, not of deſtruction.
 
-THE inhabitants of a vanquiſhed country ae treated by the conqueror one of the four following Ways. Either he continues to rule them according to their own laws, and aſſumes to himſelf only the exerciſe of the political and civil government;
+THE inhabitants of a vanquiſhed country ae treated by the conqueror one of the four following
+Ways. Either he continues to rule them according to their own laws, and aſſumes to himſelf only the exerciſe of the political and civil government;
 
 or he gives them new political and civil govern-
 
@@ -8804,7 +9214,8 @@ the inſolence of victory, were gradually ſoftened;
 
 thoſe laws were at firſt ſevere, but were afterwards
 
-rendered impartial.” The Burgundians, Goths, and Lombards, would have the Romans continue a van-
+rendered impartial.” The Burgundians, Goths, and
+Lombards, would have the Romans continue a van-
 
 quiſhed people; but the laws of _Euric, Gundebald,
 
@@ -8828,7 +9239,8 @@ in AE 8 3 tom. 2. p. wy |
 re,
 
 * 4 PST TOY We OL n TY 7
-oo "an. > % A A
+oo "an. > %
+A A
 
 "OO EB ili 4 W. 9.
 
@@ -8984,7 +9396,8 @@ HanNno's party aſides that Hannibal ſhould be delivered up to the Romans v. Th
 that time be apprehenſive of the me ey |
 
 op therefore afraid of Hannibal.
-_ ©  I'F was impoſſible, ſome will ſay, for them to imagine that Hannibal had been ſo ſucceſsful. But how was it poſſible for them to doubt of it? Could the Carthaginians, a pecple ſpread over all the earth, be ignorant of what was tranſacting in Italy? No: they ' were ſufficiently acquainted with it, and for that iea-ſon they did not care to ſend ſupplies to .
+_ ©  I'F was impoſſible, ſome will ſay, for them to imagine that Hannibal had been ſo ſucceſsful. But how was it poſſible for them to doubt of it? Could the Carthaginians, a pecple ſpread over all the earth, be ignorant of what was tranſacting in Italy? No: they
+' were ſufficiently acquainted with it, and for that iea-ſon they did not care to ſend ſupplies to .
 
 "+ He was ar. che heukof'a' e
 
@@ -9083,7 +9496,8 @@ a oe”  . „ „ ot we.” . ms. can
 
 8 4 & pay», * * * an „ *
 > i 2 OT" ey nne ** nnn WW a K * 9
-Y 9 n R * r ² . ant ine Bu ck * FS, 4 * en %'$ 5 7 2 25 AER. IIS FRA . / 8 f & 9 g * ry : { =} by 7 "Px 2
+Y 9 n R * r ² . ant ine Bu ck *
+FS, 4 * en %'$ 5 7 2 25 AER. IIS FRA . / 8 f & 9 g * ry : { =} by 7 "Px 2
 
 conqueſts, the provinces of its ancient demeſne are generally ill-uſed. They are obliged to ſubmit both to the new and to the ancient abuſes; and to be depopulated by a large metropolis, that ſwallows up the whole. Now if after having made conqueſts round its demeſne, the vanquiſhed people were treated like the ancient ſubjects, the ſtate would be undone; the taxes ſent by the conquered provinces to the capital would never, return; the inhabitants of the frontiers would be ruined, and of
 
@@ -9168,21 +9582,26 @@ defigns that could never be executed but by a long
 
 war, 4 thing which bis kingdom was unable to
 
-: ſupport. ha 4 Ir vas nct adecliving ſtate he undertook to fub-It vert, but a riſing empire. The Ruſhans made uſe of of the war he waged againſt them, as of a military . porn Every defeat brought them nearer to yic-11 and lofing abrcad, they learnt to defend
+: ſupport. ha
+4 Ir vas nct adecliving ſtate he undertook to fub-
+It vert, but a riſing empire. The Ruſhans made uſe of of the war he waged againſt them, as of a military . porn Every defeat brought them nearer to yic-11 and lofing abrcad, they learnt to defend
 *. theraſeres at home. |
-h Crart ks, in the deſerts of Poland, tt ( himſelf maſter of the whole world: here he. wan-
+h Crart ks, in the deſerts of Poland, tt
+( himſelf maſter of the whole world: here he. wan-
 f dered, and with bim in ſome meaſure wandered |
 
 . * * * : 3
 * * -& & x +
-Fans ee *- I Dionyſ. Halicar, I. wo Alen
+Fans ee *-
+I Dionyſ. Halicar, I. wo Alen
 * *
 
 * * * A EF" ; * 2 *
 * * 2 W eq ; =,
 1 $61. F 3 *
 
-CHAP+ XIII. 0 F - L 42 W . K Aklsropk uus, tyrant of Cumect, uſed all his
+CHAP+ XIII. 0 F - L 42 W . K
+Aklsropk uus, tyrant of Cumect, uſed all his
 
 endeavours to baniſh courage, and to enervate the 1 minds of youth. He ordered that boys ſhould let
 
@@ -9204,15 +9623,18 @@ amn “ 3 Gag CO ORE I "17 7 8 * 5 F
 vonia. | | | er
 SweDen was like a river, whoſe waters are cut fi al off at the fountain head, in e to OY its 1
 courſe. | w
-Ir was not the affair of Pultawa that W ſe Charles. Had he not been deſtroyed at that place, MW fo he would at another. The caſualties of fortune MW te are eaſily repaired; but who can be guarded again W 4 events that continually ariſe from the nature of things ?
+Ir was not the affair of Pultawa that W ſe
+Charles. Had he not been deſtroyed at that place, MW fo he would at another. The caſualties of fortune MW te are eaſily repaired; but who can be guarded again W 4 events that continually ariſe from the nature of things ?
 Bur neither nature nor imine" were ever fo 3 againſt him, as he himſelf.
-HE was not directed by the preſent fituation of ' things, but by a kind of plan of his own forming; and even this he very badly followed. He was not an Alexander; but he would have made an _ lent ſoldier under that prince.
+HE was not directed by the preſent fituation of
+' things, but by a kind of plan of his own forming; and even this he very badly followed. He was not an Alexander; but he would have made an _ lent ſoldier under that prince.
 
 ALEXANDER's project ſucceeded hecanſes it was prudently concerted. The bad ſucceſs of the Perfians in their ſeveral invaſions, of Greece, the conqueſts of Ageſilaus, and the retreat of the ten thou-
 
 ſand, had ſhewn to demonſtration the ſuperiority of the Greeks in their manner of fighting and in their arms; andit was well known that the Perſians were too proud to be corrected.
 
-. Ir was no longer poſſible for them to 8 Greece by diviſions: Greece was then united under one head, who could not pitch upon a better method of rendering her inſenſible of her ſlavery, «than by flattering her vanity with the deſtruction of her hereditary enemy, and with the hopes of the conqueſt of Aſia.
+. Ir was no longer poſſible for them to 8
+Greece by diviſions: Greece was then united under one head, who could not pitch upon a better method of rendering her inſenſible of her ſlavery, «than by flattering her vanity with the deſtruction of her hereditary enemy, and with the hopes of the conqueſt of Aſia.
 
 Ax ä cultivated by the moſt 3
 
@@ -9253,7 +9675,8 @@ manner as Cæſar aſterwards conducted that againſt
 
 * * — * * * = * 2
 * v — - 1 ae pos * 4 = ith q Wer 4 ax as Oe 4 FF
-: OT. 2 — * SET. *, . n * ** hd eas N 8 C * * 1 hu n Rc * — * . * 9 . Fan => 2 * N Ker
+: OT. 2 — * SET. *, . n * ** hd eas N
+8 C * * 1 hu n Rc * — * . * 9 . Fan => 2 * N Ker
 
 win  * TRE SPIRIT .. BOOK x,
 
@@ -9285,10 +9708,14 @@ $ DI. | OE 1%
 N —
 —
 
-enAP. XIV. 0 r L 4 $.% 23 © ArTER the battle of Iſſus, he ſuffered Darius to ere and employed his time in ſecuring and regulating his conqueſts; after the battle of Arabela he purfued him fo cloſe , as to leave him no place of ſhelter in his empire. "Darius enters his towns, his provinces, to quit them the next moment; and Alexander marches with ſuch rapidity, that the em--pire of the' world ſeems to be rather the prize of an Olympian race, than * fruit of a om ViCtory. 17 Nos he carried « on his conqueſts; let us now ſee how he preſerved thñem.
+enAP. XIV. 0 r L 4 $.% 23 © ArTER the battle of Iſſus, he ſuffered Darius to ere and employed his time in ſecuring and regulating his conqueſts; after the battle of Arabela he purfued him fo cloſe , as to leave him no place of ſhelter in his empire. "Darius enters his towns, his provinces, to quit them the next moment; and
+Alexander marches with ſuch rapidity, that the em--pire of the' world ſeems to be rather the prize of an Olympian race, than * fruit of a om ViCtory. 17
+Nos he carried « on his conqueſts; let us now ſee how he preſerved thñem.
 
 HE oppoſed thoſe who would have had s treat the Greeks as maſters , and the Perſians as ſlaves.
-He thought only of uniting the two nations, and N, of aboliſhing the diſtinctions of a conquering and ck a conquered people. After he had compleated his his victories, he relinquiſhed all thoſe prejudices that' Fu had helped him to obtain them. He aſſumed the
+He thought only of uniting the two nations, and
+N, of aboliſhing the diſtinctions of a conquering and ck a conquered people. After he had compleated his his victories, he relinquiſhed all thoſe prejudices that'
+Fu had helped him to obtain them. He aſſumed the
 
 ay manners of the Perſians, that he might not chagrine
 G, them too much by obliging them to conform to
@@ -9303,7 +9730,8 @@ le tinent. What a conqueror! he is lamented by all
 „ tte nations he has vanquiſhed! What an uſurper! 4 At his death the very family he has caſt from the
 | throne are all in tears. Theſe were the moſt glo-
 
-. rious paſſages in his life, and ſuch as hiſtory cannot K produce an inſtance in any other conqueror. l NoTrminG ſtrengthens a conqueſt more than the
+. rious paſſages in his life, and ſuch as hiſtory cannot
+K produce an inſtance in any other conqueror. l NoTrminG ſtrengthens a conqueſt more than the
 
 union formed between the two nations IN marriages.
 
@@ -9315,7 +9743,8 @@ and yirews of Alcxander,
 
 7
 
-"Sik e N E 8 2 I RIT _ BOOK x. g Alexander choſe his wives from the nation he had
+"Sik e N E 8 2 I RIT _ BOOK x. g
+Alexander choſe his wives from the nation he had
 
 ſuhdued; he inſiſted on his courtiers doing the
 
@@ -9326,7 +9755,8 @@ thoſe marriages *; the Viſigoths forbad them in
 
 Spain, and afterwards allowed them f. By the
 
-Lombards they were not only allowed but encouraged F. When the Romans wanted to weaken Macedonia, they commanded. that there ſhould be no intermarriages between the PIES of different _ provinces. _
+Lombards they were not only allowed but encouraged F. When the Romans wanted to weaken
+Macedonia, they commanded. that there ſhould be no intermarriages between the PIES of different _ provinces. _
 
 ALEXANDER, Whole aim was to unite the two nations, thought proper to eſtabliſh in Perſia a great number of Greek colonies. He built therefore a vaſt number of towns; and ſo ſtrongly were all the parts of this new empire cemented, that after his deceaſe, amidſt the diſturbances and confuſion of
 
@@ -9390,14 +9820,16 @@ $65... * 4 Yr 7 TIP * ) * 5
 * *
 = , 20% : 7
 
-he oi * 2 9 WF 99 Foy
+he oi * 2 9
+WF 99 Foy
 
 rn 3s iR 1 FL ' BOOK x.
 rendered them famous by his e Hence it is that his crimes are forgotten, while his regard
 
 for virtue was recorded: they were conſidered n. ther as unlucky accidents, than as his own delibe. rate acts. Poſterity, ſtruck with the beauty of his mind, even in the midſt of his irregular paſſion, can view him only with MI Wes args but never with an eye of hatred. 5 n
 
-LE r us yore a abit ili Wee him and Cxſar. The Roman general, by attempting to imitate the Aſiatic monarch, threw his fellow-citi-
+LE r us yore a abit ili Wee him and
+Cxſar. The Roman general, by attempting to imitate the Aſiatic monarch, threw his fellow-citi-
 
 zens into a' ſtate of [deſpair for a matter of mere o-
 
@@ -9441,7 +9873,9 @@ They both preſerve the civil and military power, and one is not deſtroyed by t
 
 CHAP. XVI.
 
-90 of Gengugfs made by a dopatic Prince. tid 02 ,,, EP "HEN a cit 8 to Wr _ it fuppoſes a defpotic power: and then 2 _ diſperſed in the provinces is not ſuffici-There ſhould continually be a body of faith- .- ful We near the prince, ready to fall immediately upon any part of the empire that may chance to waver. This military corps ought to awe che reſt, and to ſtrike terror into thoſe who through
+90 of Gengugfs made by a dopatic Prince. tid 02 ,,, EP
+"HEN a cit 8 to Wr _ it fuppoſes a defpotic power: and then 2 _ diſperſed in the provinces is not ſuffici-
+There ſhould continually be a body of faith- .- ful We near the prince, ready to fall immediately upon any part of the empire that may chance to waver. This military corps ought to awe che reſt, and to ſtrike terror into thoſe who through
 
 "neceſſity have been intruſted with any authority in
 
@@ -9463,17 +9897,20 @@ _ Continuation of the ſame Subject.
 
 E have obſerved, that the countries fub-
 
-dued by a deſpotic prince ought to be held by a vaſſal. Hiſtorians are very laviſh of their Praiſes on the generoſity of thoſe conquerors, who reſtored the princes to the throne whom they had vanquiſhed. The Romans then were vaſtly generous, who made ſuch a number of kings, in order
+dued by a deſpotic prince ought to be held by a vaſſal. Hiſtorians are very laviſh of their
+Praiſes on the generoſity of thoſe conquerors, who reſtored the princes to the throne whom they had vanquiſhed. The Romans then were vaſtly generous, who made ſuch a number of kings, in order
 
 to have inſtruments of flavery*. A proceeding of
 
 that kind is abſolutely neceſſary. If the con-
 
-queror intends to preſerve the country which he has ſubdued, neither the governors he ſends will be able to contain the ſubjects within duty, nor he himſelf the governors. He will be obliged to ſtrip bis ancient patrimony of troops, in order to ſecure his new dominions. The miſeries of each nation will be common to both; civil broils will ſpread themſelves from one to the other. On the other hand, if the conqueror reſtores the legitimate prince to the throne, he will of courſe have an ally; by the junction of whoſe forces his own power will be increaſed. We have a recent inſtance of this in Shah Nadir, who overcame the Mogul, ſeized his treaſures, and left him in poſſeſſion of Indoſtan.
+queror intends to preſerve the country which he has ſubdued, neither the governors he ſends will be able to contain the ſubjects within duty, nor he himſelf the governors. He will be obliged to ſtrip bis ancient patrimony of troops, in order to ſecure his new dominions. The miſeries of each nation will be common to both; civil broils will ſpread themſelves from one to the other. On the other hand, if the conqueror reſtores the legitimate prince to the throne, he will of courſe have an ally; by the junction of whoſe forces his own power will be increaſed. We have a recent inſtance of this in
+Shah Nadir, who overcame the Mogul, ſeized his treaſures, and left him in poſſeſſion of Indoſtan.
 
 Ut baberent inſtrumenta ſervitutis & reges.
 
-c * K — . a * " 5 # 8
+c * K — . a *
+" 5 # 8
 * ;
 7
 
@@ -9494,7 +9931,8 @@ MAKE a diſtinction between the laws that e-ſtabliſh political liberty, as it 
 
 the next.
 
-CHAP. IL Various Signifcation of. the word Liberry
+CHAP. IL
+Various Signifcation of. the word Liberry
 
 HERE is no word that admits of more various ſignifications, and has made more different impreſſions on the human mind, than that of Liberty.
 Some have taken it for a facility of depoſing a perſon on whom they had conferreda tyrannical authority; others for the power of chuſing a ſuperior whom they
@@ -9546,7 +9984,8 @@ difference between independence and liberty. Liberty is a right of doing whateve
 
 — zv. , % „ M W „
 
-en A, avs Continuation of the fame pe...
+en A, avs
+Continuation of the fame pe...
 
 EMO CRATI c and Adee ſtates are not in their own nature free. Political li-
 
@@ -9554,17 +9993,20 @@ berty is to be found only in moderate governments: and even not always in theſe
 
 far as it will go. Is it not ſtrange, though true,
 to ſay, that virtue itſelf has need of bounds ? |
-To prevent this abuſe, it is neceſſary from the very nature of things, power ſhould be a check to A government may be fo conſtituted, as no mary ſhall be compelled to. do things to which the law does not oblige him, nor forced to abſtain from things which is allowed by the law. 8
+To prevent this abuſe, it is neceſſary from the very nature of things, power ſhould be a check to
+A government may be fo conſtituted, as no mary ſhall be compelled to. do things to which the law does not oblige him, nor forced to abſtain from things which is allowed by the law. 8
 
 CHAP. V.
 x the End ar View of ren Governments.
 
-HOUG H every government has the ſame general end, which is that of preſervation, yer each has another particular object. Increaſe of dominion was the object of Rome; war, that of Spatta; . that of the Jewiſh laws 3 cm-
+HOUG H every government has the ſame general end, which is that of preſervation, yer each has another particular object. Increaſe of dominion was the object of Rome; war, that of
+Spatta; . that of the Jewiſh laws 3 cm-
 — 3
 
 222 THE iir ook 17
 
-merce, that of Marſeilles; public tranquillity, that of the laws of China *; navigation, that of the Jaw of Rhodes; natural liberty, that of the policy of the Savages; in general, the pleaſures of the ſovereign,
+merce, that of Marſeilles; public tranquillity, that of the laws of China *; navigation, that of the Jaw of Rhodes; natural liberty, that of the policy of the
+Savages; in general, the pleaſures of the ſovereign,
 
 that of deſpotic ſtates; that of monarchies, the prin.
 
@@ -9624,7 +10066,8 @@ oppreſſion. |
 
 THERE would be an end of every thts, were the ſame man, or the ſame body, whether of the nobles or of the people, to exerciſe thoſe three powers, that of enacting laws, that of executing the public AL ca and of trying the cauſes of individuals. ;
 
-Mos r W in Europe enjoy a moderate government, becauſe the monarch who is inveſted with the two firſt powers leaves the third to his "Oe In a. where theſe three powers are
+Mos r W in Europe enjoy a moderate government, becauſe the monarch who is inveſted with the two firſt powers leaves the third to his
+"Oe In a. where theſe three powers are
 
 K 4
 
@@ -9633,11 +10076,14 @@ e 8 RIG
 
 22% . THE Air Bootixr,
 united in the Sultan's perſon, the Tobjefta groan un. |
-der the moſt. cruel oppreſſion. _ 4 Ix the republics of Italy where theſe tree pov. ers are united, there is leſs liberty than in our monarchies. Hence their government is obliged to have recourſe to as violent methods for its ſup: port, as even that of the Turks, witneſs the ſtate inquiſitors.*, and the lion's mouth into which every a may at all hours throw his written accuſations.
+der the moſt. cruel oppreſſion. _ 4
+Ix the republics of Italy where theſe tree pov. ers are united, there is leſs liberty than in our monarchies. Hence their government is obliged to have recourſe to as violent methods for its ſup: port, as even that of the Turks, witneſs the ſtate inquiſitors.*, and the lion's mouth into which every a may at all hours throw his written accuſations.
 In what a-miſerablecondition Fay the poor Cubs ject be, under thoſe. republics! The ſame body of magiſtrates are poſſeſſed, as executors of the laws, . of the whole power they. have given themſelves in quality of legiſlators. They may plunder the ſtate by their general determinations; and as they have alſo the judiciary Ae in their hands, every private citizen warde . BY: a ES: des 9 eifions.. 1 n 5 ve -
 £
 
-Tux whole power: is 0 here anded.; in one in and though there is no external pomp that indicates a a deſpotic ſway, yet che n feel the effects of. i it i every moment. 1 HENCE it is that many 4 the cou ene of Eve . rope, whoſe aim has been levelled at arbitrary, power, have always ſet out with uniting in their own perſons all the branches of e and all the great offices of ſtate. —* + I 1NDEED. confeſs, that the 1 mere 1 * riſtocracy of the Italian republics does not exactly anſwer to the deſpotic power of the Eaſtern princes.
+Tux whole power: is 0 here anded.; in one in and though there is no external pomp that indicates a a deſpotic ſway, yet che n feel the effects of. i it i every moment. 1
+HENCE it is that many 4 the cou ene of Eve . rope, whoſe aim has been levelled at arbitrary, power, have always ſet out with uniting in their own perſons all the branches of e and all the great offices of ſtate. —* +
+I 1NDEED. confeſs, that the 1 mere 1 * riſtocracy of the Italian republics does not exactly anſwer to the deſpotic power of the Eaſtern princes.
 The number of magiſtrates ſometimes moderate the power of the magiſtracy; the whole body of the nobles do not always concur in the ſame deſigns;
 At Venice.
 
@@ -9685,7 +10131,8 @@ the Judgments ought; | and to ſuch a e as 60 be
 
 N
 
-ever conformable to the letter of the law. Were they to be the private opi nion of the judge, people would then live in ſociety, without exactly know. ing the nature of their obligations. 3 Tux judges ought alſo to be of the ane uk as the accuſed, or in other words, his peers; to the end that he may not imagine he is. fallen into the hands of perſons inclined to treat him rigorouſly.
+ever conformable to the letter of the law. Were they to be the private opi nion of the judge, people would then live in ſociety, without exactly know. ing the nature of their obligations. 3
+Tux judges ought alſo to be of the ane uk as the accuſed, or in other words, his peers; to the end that he may not imagine he is. fallen into the hands of perſons inclined to treat him rigorouſly.
 Ir the legiſlature leaves the executive power in poſſeſſion of a right to impriſon thoſe ſubjects, who can give ſecurity for their good behaviour, there is an end of liberty; unleſs they are taken up, in order to anſwer without delay to a capital crime; in which caſe they are really free, bong ſubjea only to the power of the lay.
 Bor ſhould the legiſlature think itſelf in danger by ſome ſecret conſpiracy againſt the ſtate, or by a correſpondence with a foreign enemy, it might authorize the executive power, for a ſhort and limited time, to impriſon ſuſpected perſons, who in that caſe would loſe their n only for a carr to preſerve it for ever. ;
 Ay this is the only reaſonable en that can be ſubſtituted to the tyrannical magiſtracy of the
@@ -9731,7 +10178,8 @@ they are deputed by boroughs.
 
 Al l the inhabitants of theſeveral diſtricts ou ght to have a right of voting at the election of a repre-ſentative, except ſuch as are in ſo mean a ſituation, as to be deemed to have no will of their own.
 
-Ons great fault there was in moſt of the ancient republics, that the people had a right to active K 6
+Ons great fault there was in moſt of the ancient republics, that the people had a right to active
+K 6
 
 they chuſe is better qualified than moſt al eas
 
@@ -9793,12 +10241,15 @@ of a regulating power to moderate them, the part
 
 of the legiſlative body compoſed of the in is
 
-extremely proper for this purpoſe... _ Tux body of the nobility ought to- be Bega ry. In the firſt place it is ſo in its own. nature; and in the next there muſt be a conſiderable intereſt to preſerve i its privileges; privileges that in them - ſelves are obnoxious to popular envy, and conſe - quently in a free ſtate are always in danger.
-Bur as an hereditary power might be tempted to purſue its own particular intereſts, and forget thoſe of the people; it is proper that where a ſingular advantage may be gained by corrupting the nobility, as in the laws relating to the ſupplies, they - ſhould have no other ſhare in the legiſlation, than the power of rejecting, and not that of reſolving, -- - Br the pawer of reſolving, I mean the right of ordaining by their own authority, or of amending what has been ordained by others. By the power of rejefting, I would be underſtood to mean the right of annulling a reſolution taken by another; which was the power of the tribunes at Rome. And though the perſon poſſeſſed of the privilege of rejecting may alſo have the right of approving; yet this approbation paſſes for no more than a declaration, that he intends to make no uſe of his privilege of nen and is derived mow thas very privileges. ut,
+extremely proper for this purpoſe... _
+Tux body of the nobility ought to- be Bega ry. In the firſt place it is ſo in its own. nature; and in the next there muſt be a conſiderable intereſt to preſerve i its privileges; privileges that in them - ſelves are obnoxious to popular envy, and conſe - quently in a free ſtate are always in danger.
+Bur as an hereditary power might be tempted to purſue its own particular intereſts, and forget thoſe of the people; it is proper that where a ſingular advantage may be gained by corrupting the nobility, as in the laws relating to the ſupplies, they - ſhould have no other ſhare in the legiſlation, than the power of rejecting, and not that of reſolving, -- -
+Br the pawer of reſolving, I mean the right of ordaining by their own authority, or of amending what has been ordained by others. By the power of rejefting, I would be underſtood to mean the right of annulling a reſolution taken by another; which was the power of the tribunes at Rome. And though the perſon poſſeſſed of the privilege of rejecting may alſo have the right of approving; yet this approbation paſſes for no more than a declaration, that he intends to make no uſe of his privilege of nen and is derived mow thas very privileges. ut,
 Tas executive power pers 10; be in be banks |
 of a ſovereign, becauſe this branch of. government, having need of diſpatch, is better adminiſtered by one than by many: on the contrary, whatever depends on the legiſlative power, is frequently better regulated by many than by a ſingle * ES
 
-130 THE SPIRIT BOOK x1, Bor ifthere were no ſovereign, and the execu-
+130 THE SPIRIT BOOK x1,
+Bor ifthere were no ſovereign, and the execu-
 - tive power ſhould be committed to a certain num-
 ber of perſons ſelected from the legiſlative body, there would be an end then of liberty; by reaſon the two powers would be united, as the ſame per. ſons would ſometimes poſſeſs, and would be al. ways able to poſſeſs, a ſhare in both.
 
@@ -9830,7 +10281,8 @@ they would either become deſperate 6 or fall into a
 
 ſtate of indolence.
 
-THE legiſlative body ſhould not meet of itſelf, For a body is ſuppoſed to have no will but when it is met; and beſides, were it not to meet unanimouſly, it would be impoſſible to determine which was really the legiſlative body; the part aſſembled, or the other. And if it had a right to prorogue
+THE legiſlative body ſhould not meet of itſelf,
+For a body is ſuppoſed to have no will but when it is met; and beſides, were it not to meet unanimouſly, it would be impoſſible to determine which was really the legiſlative body; the part aſſembled, or the other. And if it had a right to prorogue
 
 | itſelf, it might happen never to be prorogued; which
 
@@ -9843,11 +10295,13 @@ manner its laws have been executed; an adrantege
 
 2322 THE SPIRIT POOR x5,
 
--which this government has over that of Crete and Sparta, where the Coſmi and the Ephori gave no account of their adminiſtration.
+-which this government has over that of Crete and
+Sparta, where the Coſmi and the Ephori gave no account of their adminiſtration.
 
 Bur whatever may be the iſſue of that examination, the legiſlative body ought not to have 2 power of arraigning the perſon, nor of courſe the conduct of him who is intruſted with the executire power. His perſon ſhould be ſacred, beeauſe as it is neceflary for the good of the ſtate to prevent the legiſlative body from rendering themſelves arbitrary, the moment "RE is accuſed or tried, there 1 is an end of liberty.
 
-Ix this caſe, the ſtate would be no longer a mo-F but a ſort of a republic, though not 2 free government. But as the perſon intruſted with the executive power cannot abuſe it without bad counſellors, and ſuch as hate the laws as mini-ſters, though the laws protect them as ſubjects i theſe men may be examined and puniſhed. An
+Ix this caſe, the ſtate would be no longer a mo-
+F but a ſort of a republic, though not 2 free government. But as the perſon intruſted with the executive power cannot abuſe it without bad counſellors, and ſuch as hate the laws as mini-ſters, though the laws protect them as ſubjects i theſe men may be examined and puniſhed. An
 
 advantage which this government has over that of
 
@@ -9857,7 +10311,8 @@ Tove in general the judiciary power e not to be united with any part of the legi
 
 "TRY OO are ever obnoxious to | ara envy;
 
-= Theſe were neee choſen nn ub. See Stephen of Byrantium.
+= Theſe were neee choſen nn ub. See
+Stephen of Byrantium.
 
 + It was lawful to accuſe the Roman magiſtrates after the expira-
 tion of their ſeveral offices, Sce i in heme e I. 9» the aſſar of Genulius the tribune, 4
@@ -9883,7 +10338,8 @@ dy remarked, the national. judges are no more than the mouth that pronounces the
 
 its ſupreme authority to moderate the law in favour”
 
-of the law itſelf, by mitigating the ſentence, IT might likewiſe happen, that a ſubject. intruſted with the adminiſtration of public affairs may
+of the law itſelf, by mitigating the ſentence,
+IT might likewiſe happen, that a ſubject. intruſted with the adminiſtration of public affairs may
 
 infringe the rights of the people, and be guilty of crunes; which the ordinary magiſtrates either could not, or would not puniſh. But, in general, the
 
@@ -9896,7 +10352,8 @@ legiſlative power cannot try cauſes; and much leſs can it try this particular
 234 THE SPTR3LT 'BOOK tr dignity of the people, and the ſecurity of the ſub. ject, the legiſlative part, which repreſents the people, muſt bring in its charge before the legiſlative part, which repreſents the nobility, who have nei. ther the ſame intereſts, nor the ſame paſſions.
 
 Here is an advantage which this government has over moſt of the ancient republics, where this abuſe prevailed, that the people were at once both judge and accuſer.
-Tx executive power, purſuant ne has been already faid, ought to have a ſhare in the legiſlature by the power of rejecting, otherwiſe it would ſoon be ſtripped of its prerogative. But ſhould the le. giſlati ve power uſurp a ſhare of the executive, the Jatter would be equally undone. _ +
+Tx executive power, purſuant ne has been already faid, ought to have a ſhare in the legiſlature by the power of rejecting, otherwiſe it would ſoon be ſtripped of its prerogative. But ſhould the le. giſlati ve power uſurp a ſhare of the executive, the
+Jatter would be equally undone. _ +
 
 Ir the ſovereign were to have a part in the le-
 
@@ -9904,7 +10361,8 @@ giſlature by the power of reſolving, liberty would be loſt. But as jt is nece
 
 in the legiſlature for the ſupport of his own pre-
 
-rogative, this ſhare muſt conſiſt in the en Fe.
+rogative, this ſhare muſt conſiſt in the en
+Fe.
 
 Tart change of government at Rome was ow.
 
@@ -10077,7 +10535,8 @@ ad the ancients had not a clear idea of Ef
 
 HE ancients had no notion of a coveniment founded on a body of nobles, and much leſs
 
-on a legiſlative body compoſed of the repreſentatives of the people. The republics of Greece and Italy were cities that had each their own form of
+on a legiſlative body compoſed of the repreſentatives of the people. The republics of Greece and
+Italy were cities that had each their own form of
 
 government, and convened their ſubjects within
 
@@ -10088,7 +10547,8 @@ It a
 By-
 
 239
-found any . no, not in EE Gaul, Spain, or Germany; they were all petty ſtates, or republics.
+found any . no, not in EE Gaul, Spain, or
+Germany; they were all petty ſtates, or republics.
 Even Africa itſelf was ſubject to a great commonwealth: and Afſia-minor was occupied by Greek colonics. There was therefore no inſtance of deputies of towns or aſſemblies of the ſtates; one muſt have gone as far as Perſia to find a monar-
 ch
 
@@ -10098,10 +10558,14 @@ Tae firſt plan therefore of the monarchies we are acquainted with, was thus for
 
 the Germans. The conquerors ſpread themſelves E
 
-over all the country; living moſtly in the fields, and very little in towns. When they were in Germany, the whole nation was able to afſemble.
+over all the country; living moſtly in the fields, and very little in towns. When they were in
+Germany, the whole nation was able to afſemble.
 This they could no longer do, when diſperſed through the conquered provinces. And yet as it was neceſſary that the nation ſhould deliberate on public affairs, according to their uſual method before the conqueſt; they had recourſe to repreſentatives. Such is the origin of the Gothic government amongſt us. At firſt it was mixt with ari-ſtocracy and monarchy; a mixture attended with this inconveniency, that the common people were bond men. The cuſtom afterwards ſucceeded of granting letters of infranchiſement, and was ſoon followed by ſo perfect a harmony between the civil liberty of the people, the privilege of the nobility and clergy, and the prince's. prerogative,
 
-4 88 ä A GD VESTS os Rs p * ; * ** a
+4 88 ä A
+GD VESTS os
+Rs p *
+; * ** a
 
 240 TAE SPIRIT Book N. <
 
@@ -10169,7 +10633,8 @@ chat the people were the legiſlature +, and the ſo-
 tive powers, or at leaſt with part of the legiſlative,
 
 * * a ; ( Es
-— „ Fe. bers 9 9 . I * N oe as Þy- e 8 * _— 4 NH he * £7% 5 * mo ae ob 1 * ; ö 8 * k 1 *
+— „ Fe. bers 9 9 . I *
+N oe as Þy- e 8 * _— 4 NH he * £7% 5 * mo ae ob 1 * ; ö 8 * k 1 *
 
 '0 FL A W 8. 241 4 preroga - tive; they Mn rivals, — they i enemies.
 
@@ -10179,7 +10644,8 @@ ta; here they did not * dut were e a part
 
 —
 
-1 e A p. XI. 9 8 N E the Kings of the heroic 77 imes of Greece. 5
+1 e A p. XI. 9 8 N
+E the Kings of the heroic 77 imes of Greece. 5
 
 N the heroic times. of Greece a ſpecies of mo-
 
@@ -10212,7 +10678,8 @@ WE OR OT
 * Kr 3 14
 I the government of the kings of the heroie
 
-4 & * 1 — 9 4 * 0 3 Way, =_ Oo enn n TT r —
+4 & * 1 — 9 4 * 0 3
+Way, =_ Oo enn n TT r —
 * P kr th wth * F r <
 7 * * *
 
@@ -10238,7 +10705,8 @@ fence againſt it; thus his power was in one ſenſe
 
 Too large, in another too ſmall.
 
-Tur Er had mot as yet diſcovered that che true ſunchion of a prince was to appoint judges, and not to fit as judge himſelf. The oppoſite policy ren - dered the government of a ſingle perſon inſupport Able. Hence all cheſe kings were baniſhed. The
+Tur Er had mot as yet diſcovered that che true ſunchion of a prince was to appoint judges, and not to fit as judge himſelf. The oppoſite policy ren - dered the government of a ſingle perſon inſupport
+Able. Hence all cheſe kings were baniſhed. The
 
 Greeks had no notion of the proper diſtribution of
 
@@ -10257,7 +10725,8 @@ CHAP.” XII. 0 95
 
 Jebing.
 
-'L 1 dro 243 "44 Ir pats 91 18 TA 80 Pr n + ' 177% In wie nr. x0. FOOL
+'L 1 dro 243
+"44 Ir pats 91 18 TA 80 Pr n + ' 177% In wie nr. x0. FOOL
 
 wot 216:
 of the. 8 of the Kings EN Ranks, 517"
@@ -10278,7 +10747,9 @@ of government. If they thought ;proper:tb-conti-
 
 nue it, they named a magiſtrate { taken from their
 
-own body, who choſe u king; the ſenate were to approve of the kleckion, the people to confirm it, and the augurs to declare the approbation of the Gods. If any of theſe three conditions was want - ing, they were Sth to RTE: to another e-Taz e 2 was a, mixture of ey, ee and democracy; and ſuch was the harmony of power, that there was no inſtance of jealouſy or diſpute in the firſt reigns. "The king com-
+own body, who choſe u king; the ſenate were to approve of the kleckion, the people to confirm it, and the augurs to declare the approbation of the
+Gods. If any of theſe three conditions was want - ing, they were Sth to RTE: to another e-
+Taz e 2 was a, mixture of ey, ee and democracy; and ſuch was the harmony of power, that there was no inſtance of jealouſy or diſpute in the firſt reigns. "The king com-
 
 5 Dionyf. Halicarn, bock 2. p. 120. and book 4. PAN 08 » 1
 
@@ -10301,7 +10772,8 @@ But they had not the. judicial power. When Tul. lius Hoſtilius referred the tri
 people, he had his particular reaſons, which wy |
 be ſeen in Dionyſus Halicarnafſeus +.
 
-THe conſtitution altered under ( . Tul-Ilius. Phe ſenate had no ſhare in his election; he cauſed himſelf to be proclaimed by the people; he n of hearing Uril cauſes *, reſer-
+THe conſtitution altered under ( . Tul-
+Ilius. Phe ſenate had no ſhare in his election; he cauſed himſelf to be proclaimed by the people; he n of hearing Uril cauſes *, reſer-
 
 * See Tegel Atto Dey ab 9 I, and the 'regu-
 ' ations of Servius Tullius in Dionyſ. Halicarn. book 4. p. 229. 1 See Dionyſ. Halirarn. book 2. p. 128. and book 3. p. 19r.
@@ -10319,7 +10791,9 @@ I Dienyſ. Halicarn. book 4.
 + He diveſted himſelf of balf the regal power, fays Dionyf, Hali-
 earn. book 4. P. 425.
 
-1 < Die P R 4 * * * a - 5 E 4 IF" 7 OE 5 2 1 2 * T * 12 F n 5 W 7 : "PF" 0 * . * ( 7 * 4 1 7 > Ls ” - *
+1 < Die P R 4 * * * a - 5
+E 4 IF" 7 OE 5 2 1 2 * T * 12
+F n 5 W 7 : "PF" 0 * . * ( 7 * 4 1 7 > Ls ” - *
 
 + CHAP. — 0 F L A w 8. 5 i 245
 he ring none but thoſe of a criminal nature to him- 4 vil ſelf; he laid all affairs directly before the people, ea - 5 8 .
@@ -10394,7 +10868,8 @@ Ln
 1446 THE S IAT Wan r. | |
 of flowery meads, ed with Ms wild: aha |
 
-of rocks and mountains. 27 TRE patrician families were at 1 times poſſeſ. ſed. of great privileges. Theſe diſtractions, which
+of rocks and mountains. 27
+TRE patrician families were at 1 times poſſeſ. ſed. of great privileges. Theſe diſtractions, which
 
 were conſiderable under the kings, became much
 
@@ -10443,7 +10918,8 @@ who are nene in eee che un, "conſli-
 
 CHAP. Fg | ; is
 
-2 1 manner the 6 of. 155 3 Dank ers began to change after the E en bon out the Kings. "=
+2 1 manner the 6 of. 155 3 Dank ers began to change after the E en bon out the
+Kings. "=
 
 HERE were four things · that greatly hurt the
 
@@ -10467,7 +10943,8 @@ in ſhort, they had ſcarce any influence at all left in the public ſuffrages. 
 | dune by the people. x
 FrrST, Itwas regulated that the plebeians might
 * pire to ſome magiſtracies; and by degrees they
-were rendered of them all, n Ny that of Inter- rex.
+were rendered of them all, n Ny that of
+Inter- rex.
 - SECONDLY, The neal was diffolved. into
 ſeveral other magiſtracies 5; prætors were created, on whom the power was conferred of trying private ni cauſes; quæſtors ® were nominated for determin- CC ing thoſe of a criminal nature; ædiled were eſta. di bliſhed for the civil adminiſtration; treaſurers + ſu
 were: made for the management of the public mo- |
@@ -10485,7 +10962,8 @@ in the general aſſemblies. The people of Rome were divided in three different 
 
 n ä n 1 R ot Le 9 ITY 9 "th" d „ * F by * „ GO. ee ns ae; RK n Fra Fm ITT y 0 $ at CES dtd , 5 4 1 * TY * 8 . # N wn em Ly
 c RT ET: / f I — , 3 | : 7. 2
-, g v 8 9 0 4 WH .
+, g v 8 9 0
+4 WH .
 
 6
 nA. XI IVW. OF LAW S. 249 gave their votes, Eo: were aſſembled one of thoſe
@@ -10493,7 +10971,8 @@ three ways. |
 
 I the firſt the patricians, 5 Wee the
 
-zich, and the ſenate; which was very near the ſame thing, had almoſt the whole authority; in the ſecond they had leſs; and leſs ſtill in the third,  * Tux diviſion into centunies was a diviſion rather of eſtates and fortunes, than of perſons. The whole people were diſtributed into a hundred and ninetythree centuries „, which had each a ſingle vcte.
+zich, and the ſenate; which was very near the ſame thing, had almoſt the whole authority; in the ſecond they had leſs; and leſs ſtill in the third,  *
+Tux diviſion into centunies was a diviſion rather of eſtates and fortunes, than of perſons. The whole people were diſtributed into a hundred and ninetythree centuries „, which had each a ſingle vcte.
 The patricians and leading men compoſed the firſt ninety- eight centuries; and the other ninety-five conſiſted of the remainder of the citizens. In this divifion therefore the contre were e maſters of tie ſuffrages.
 
 Ix the diviſion into curiæ 95, the patricians had not the ſame advantages: ſome however they had, for it was neceſſary to conſult the augurs,who were under the direction of the patrieians; and no pro-
@@ -10552,7 +11031,8 @@ carn. book 5. p 3300 |
 q Dionyſ. Haicre. book 6. p. 4 3 8 a
 + Sce Lionyſ. Ilalicarn. book 9. p. 650
 
-9 Cd , Ws OE gd 8
+9 Cd ,
+Ws OE gd 8
 
 3 ESPE. rr g ag srl sar „
 
@@ -10567,15 +11047,18 @@ EY”
 li-
 
 * 8
-4 7 = * g EFT * A e > 7 ö 3
+4 7 = * g EFT *
+A e > 7 ö 3
 
 enn v. 0 1 1B &. IS bunitian power. ee had the priv ilege of
 
-aſſembling the ſenate, hy the other. trat of on vening the people, but they aſſembled neither ſenate nor people. Ten men only of the republic had the whole legiſlative, the whole executive, and the whole judiciary power. Rome ſaw herſelf inſlarel by as cruel a tyranny as that of Tarquin. When Tarquin trampled on the liberty of that city, ſhe
+aſſembling the ſenate, hy the other. trat of on vening the people, but they aſſembled neither ſenate nor people. Ten men only of the republic had the whole legiſlative, the whole executive, and the whole judiciary power. Rome ſaw herſelf inſlarel by as cruel a tyranny as that of Tarquin. When
+Tarquin trampled on the liberty of that city, ſhe
 
 vas ſeized with indignation at the power he had _ uſurped;; when: the decemvirs exerciſed every act
 
-of oppreſſion; the Way the OE 8 ſhe had granted. £6. 44-1 War an. odd fyſtem of: mn A ny batied on by men, who had obtained the political and military power, merely from their knowledge in eivil affairs; and who at that very juncture: ſtood in need of the courage of thoſe citizens to
+of oppreſſion; the Way the OE 8 ſhe had granted. £6. 44-1
+War an. odd fyſtem of: mn A ny batied on by men, who had obtained the political and military power, merely from their knowledge in eivil affairs; and who at that very juncture: ſtood in need of the courage of thoſe citizens to
 
 protect them abroad, who fo- tamely ei 2H to
 
@@ -10586,7 +11069,8 @@ the power of the decemvirs. Every man became
 
 free, becauſe. every man had been (injured; each ſhewed himſelf a citizen, becauſe each had the tye of a parent. The ſenate and the people reſumed a liberty which had been committed to ridiculous tyrants.
 
-No people were ſo eaſily moved: with ppblic ſpectacles as the Romans. That of the body of Lucretia covered with blood, put an end to the regal government. The debtor who appeared in the forum covered with wounds, cauſed an alteration in the republic. The decemvirs owed their expulſion to the tragedy of Virginia. To condemn
+No people were ſo eaſily moved: with ppblic ſpectacles as the Romans. That of the body of
+Lucretia covered with blood, put an end to the regal government. The debtor who appeared in the forum covered with wounds, cauſed an alteration in the republic. The decemvirs owed their expulſion to the tragedy of Virginia. To condemn
 
 _ Manlivs, it was neceſſary to keep the peop!e from |
 
@@ -10604,7 +11088,9 @@ a TT ag MICE ES es „„ PEE a od 2 = "I. 3 . 5 , N — „ . N * % * N Y.
 
 8 fl »
 
-P D & * 4 & $8 fs 4 1 Fs TOE 5 * N — m7 — y + 5 *
+P D & * 4 & $8 fs 4 1 Fs
+TOE 5 *
+N — m7 — y + 5 *
 .
 
 * * . "_ ek aac ? 25
@@ -10651,7 +11137,8 @@ _ THE SPIRIT -ABOOR x1,"
 
 88 © Gawd
 
-WE N — PT OG 0 0 = * = K 1 4 R * „ Nn —_— N ö ? - — Lon oY BU OL I I Y ad Sale 25 Vs 7 9 4 2 IP — . v
+WE N — PT OG 0 0 = * = K 1
+4 R * „ Nn —_— N ö ? - — Lon oY BU OL I I Y ad Sale 25 Vs 7 9 4 2 IP — . v
 
 Han. VII. o r L. 4 W-. 233
 
@@ -10744,25 +11231,30 @@ cy. The ſenate diſpoſed of the publie money, and farmed out the revenue; they
 
 embaſſies; they nominated, rewarded, : punithed, and were judges of kings, declared them allies of
 
-ny Roman people, or ſtripped them of that title, 1 Book 6, c
+ny Roman people, or ſtripped them of that title,
+1 Book 6, c
 
 * F E . f * * 7 N - - 4 G 4 r 5 4 F< *
 4 , > N . * * 9 1 15 7 *
 —
 * *
 
-CHAP: VIE, 7 O0 Fi Le AA 4. 255 TRE conſuls levied the troops which they were to carry into the Beldz. Nad ch command of the forces by ſea and land; diſpoſed. of the forces of the allies; were inveſted with the whole power of ns ee e LO LA Rs d e conquered nations, impoſed conditions en or referred them to the ſehate i Ix the earlieſt times, When tlie people had fome ſhare in the affairs relating to war ot peace, they exerciſed rather their legiſlative than their execu-
+CHAP: VIE, 7 O0 Fi Le AA 4. 255
+TRE conſuls levied the troops which they were to carry into the Beldz. Nad ch command of the forces by ſea and land; diſpoſed. of the forces of the allies; were inveſted with the whole power of ns ee e LO LA Rs d e conquered nations, impoſed conditions en or referred them to the ſehate i
+Ix the earlieſt times, When tlie people had fome ſhare in the affairs relating to war ot peace, they exerciſed rather their legiſlative than their execu-
 
 | tive power. They ſcarce did any thing eſſe but
 
 confirm the acts of the kings, and after their expulſion, thoſe of the conſuls or ſenate. So fai were they from being the arbiters of war, that we have inſtances of its having been frequently declared notwithſtanding the oppoſition of the tribunes. But growing wanton in their proſperity, they increaſed their executive power. Thus they * created the military tribunes, the nomination of whom till then had belonged to the generals; and ſometime before the firſt Punic war, they decreed, that only their own body ſhould have the right + of declaring war.
 
 * In the year of Rome 444. Livy, 1 Decad. book 9. As the war
-againſt Perſeus appeared ſomewhat dangerous, it was ordained'by a ſenatus-conſultum, that this law ſhould be ſuſpended, and the people aprecd tot. . Livy, Dee. 5. took . i ＋ They extorted it from the ſenate, ſays Freinſhemius, Dec, 2» Book 6, 4 ; i ; f Pa,
+againſt Perſeus appeared ſomewhat dangerous, it was ordained'by a ſenatus-conſultum, that this law ſhould be ſuſpended, and the people aprecd tot. . Livy, Dee. 5. took . i ＋ They extorted it from the ſenate, ſays Freinſhemius, Dec, 2»
+Book 6, 4 ; i ; f Pa,
 
 256 THE SPIRIT
 
-; 611 DME RR N "ef 911 W Fs FE} 216, FI Y *
+; 611 DME RR
+N "ef 911 W Fs FE} 216, FI Y *
 
 5 the judiciary Power in the Roman e
 
@@ -10785,7 +11277,8 @@ Ss There is no manner of doubt but the conſuls had the power of trying civil ca
 1. book 2. p. 19. Dionyſ. Halicarn, book 10. p. 627. andthe ſame
 book, p. 645.
 
-1 The tribunes frequently tried cauſes by themſelves only, but nothing rendered them more odious. Dionyſ. Halicarn, book 2, P- 705.
+1 The tribunes frequently tried cauſes by themſelves only, but nothing rendered them more odious. Dionyſ. Halicarn, book 2,
+P- 705.
 
 + ae. See the inſtitutes. book 4.
 
@@ -10797,10 +11290,16 @@ BOOK XI.
 
 x1,
 
-S R ö ae” « " 1 N
+S R
+ö ae” «
+" 1 N
 1 X
 
-” 9 eee A 7 * 7 3 N SE YH 7 N * , 4 Abt N G
+” 9 eee A
+7 * 7 3 N
+SE YH 7
+N * , 4
+Abt N G
 *
 
 CHAP, XVII. OF LAW S. 257 tremely favourable to liberty, was the prætor's _— ing the judges with the F conſent of the parties.
@@ -10826,9 +11325,11 @@ See Quintilian, lib. 4. p. 54+ in fol. 1 ö
 
 4 Lg. 2. ff. de Orig. Jur. Magiſtrates who u ere called A prelided in court, OE ge * ;
 
-238 THE SPIRIT oon xr ry deciſion of the conſuls that endangered the life of a eitizen. The conſuls had no longer a power of pronouncing ſentence in capital caſas againſt a Roman citizen, without the people's conſent .
+238 THE SPIRIT oon xr ry deciſion of the conſuls that endangered the life of a eitizen. The conſuls had no longer a power of pronouncing ſentence in capital caſas againſt a
+Roman citizen, without the people's conſent .
 
-We ſee in the firſt conſpiracy for the reſtoration of the Tarquins, that the criminals were tried by Brutus the conful; in the ſecond, ane and comitia were aſſembled to try them .
+We ſee in the firſt conſpiracy for the reſtoration of the Tarquins, that the criminals were tried by
+Brutus the conful; in the ſecond, ane and comitia were aſſembled to try them .
 
 Tn laws: diſtinguiſhed by the name of Saered,
 
@@ -10853,7 +11354,8 @@ ibes, had no longer any power of hearing crimial cauſes, except ſuch as were p
 
 o inflict a capital puniſhment, a lau was neceſſa -
 
-; but to condemn to a! pecuniary non] a Piles items om: was neeeſfary⸗ r 10 f TuIsS regulation of the law of the twelve tables as extremely prudent. It produced an admirable alance between the body of the plebeians and the nate. For as the full judiciary power of both cpended on the- greatneſs: of the puniſhment and
+; but to condemn to a! pecuniary non] a Piles items om: was neeeſfary⸗ r 10 f
+TuIsS regulation of the law of the twelve tables as extremely prudent. It produced an admirable alance between the body of the plebeians and the nate. For as the full judiciary power of both cpended on the- greatneſs: of the puniſhment and
 
 he nature of the ny it was gert enn
 
@@ -10875,7 +11377,9 @@ dy the people was frequently one of the magiſtrates, ometimes a private man. He
 * The Conkle pra 8 Thus Manlius cue was
 ned in theſe Comitia. Livy, Dec. 1. book 6. p. % 2
 
-2 * —_— = ? — (# 2 * 7 — * * 7 * * 9 1 Op PET AY 5 rags” +
+2 * —_— = ? —
+(# 2 * 7 — * * 7 * * 9 1
+Op PET AY 5 rags” +
 
 260 THE $P FR T-' BOOK'x7, fer of Parricide, and ener, the 6 oi the twelve tables. 8
 „ Tn eee eee wail |
@@ -10888,16 +11392,22 @@ millions were rendered permanent $. All criminal cauſes were gradually divided 
 
 3 e eee pow.
 + + +; See a fragment of Ulpian, who gives another of the CornelinWin th
-"aw: it is to be met with in the Calatio of he Mejeic and Roman low to be tit. x; deficariis & homicidiis, 7 '$ This took place eſpecially in regard to the crimes committed i exec Italy, which were ſubject chiefly to the inſpection of the ſenate. Se but Livy, 1 Dec, book g. concerning the conſpiracies of Capua. 5 1 This was the caſe in the proſecution for the murder of Poſthv q*
+"aw: it is to be met with in the Calatio of he Mejeic and Roman low to be tit. x; deficariis & homicidiis,
+7 '$ This took place eſpecially in regard to the crimes committed i exec Italy, which were ſubject chiefly to the inſpection of the ſenate. Se but Livy, 1 Dec, book g. concerning the conſpiracies of Capua. 5
+1 This was the caſe in the proſecution for the murder of Poſthv q*
 
-0 r $67. * 4 Book 8. g ; 5 thoug
+0 r $67. *
+4 Book 8. g ; 5 thoug
 
 5 Cicero in Brato, |
 
-aA xy. 0 r LAWS. 261 They had a power confetred upon them for the rm of a year, of trying ſuch criminal: cauſes as vete any way telative-to-thoſe: queſtions, . me ey were fent to govern their province.
+aA xy. 0 r LAWS. 261
+They had a power confetred upon them for the rm of a year, of trying ſuch criminal: cauſes as vete any way telative-to-thoſe: queſtions, . me ey were fent to govern their province.
 Ar Carthage the ſenate of the ee was ompoſed of judges who enjoyed that dignity for ife J. But at Rome the prætors were annual; and e judges were not even for ſo long a term, but ere nominated for each cauſe. It has been alady ſhewn in the ſixth chapter of this book, how avourable this regulation was to liberty i in Ie
 xr governments. |
-TRE judges were .choſen "Ws the * of ſena⸗ tors, till the time of the Gracchi. Tiberius Gracbus cauſed a law to paſs, that they ſhould be taken :om the Equeſtrian order; a change ſo very con-ſiderable, that the tribune boaſted of having cut, one hr only;- the ines on the PAINE Ir is 6 neoefiny to remark, that abs * powers may be very well diſtributed in regard to the liberty of the conſtitution, though not ſo well in re-ſpect to the liberty of the ſubject. At Rome the ned. people had the greateſt ſhare of the legiſlative, a part of the executive, and part of the judiciary power; by which means they had ſo great a weight elinWin the government, as required ſome other power Wto balance it. The ſenate indeed had part of the
+TRE judges were .choſen "Ws the * of ſena⸗ tors, till the time of the Gracchi. Tiberius Gracbus cauſed a law to paſs, that they ſhould be taken :om the Equeſtrian order; a change ſo very con-ſiderable, that the tribune boaſted of having cut, one hr only;- the ines on the PAINE
+Ir is 6 neoefiny to remark, that abs * powers may be very well diſtributed in regard to the liberty of the conſtitution, though not ſo well in re-ſpect to the liberty of the ſubject. At Rome the ned. people had the greateſt ſhare of the legiſlative, a part of the executive, and part of the judiciary power; by which means they had ſo great a weight elinWin the government, as required ſome other power
+Wto balance it. The ſenate indeed had part of the
 ted in] executive power, and ſame ſhare of the legiſlative *; |
 Se but this was not 2 to counterbalance.the
 
@@ -10937,7 +11447,8 @@ muſt ſay in commendation of the ancient French lawss that they have acted towa
 there was then an end of all enn , N |
 and government.
 
-Or this we find a very Za vdnſcaipeion d in ſome fragments of Diodorus Siculus and Dio. Mutins Scevola, ſays Diodorus +, wanted to revive the ancient manners and the laudible cuſtom of ſober and frugal living. For his predeceſſors having entered into a contract with the farmers of the revenue, who - at thut time were poſſeſſed of the judiciary power at Rome, had infected the province with all manner of corruption. But Scevola made an example -of the publicans, and dhe thoſe by eden others had been-confined.
+Or this we find a very Za vdnſcaipeion d in ſome fragments of Diodorus Siculus and Dio. Mutins Scevola, ſays Diodorus +, wanted to revive the ancient manners and the laudible cuſtom of ſober and frugal living. For his predeceſſors having entered into a contract with the farmers of the revenue, who - at thut time were poſſeſſed of the judiciary power at
+Rome, had infected the province with all manner of corruption. But Scevola made an example -of the publicans, and dhe thoſe by eden others had been-confined.
 
 Dro, ee us 65 thay Publius Rutilius bis lieutenant was equally obnoxious to the equeſtrian order, and that upon his return they accuſed him of having received ſome preſents, and condemned him to a fine; upon which he immediately pade a ceſſion of his goods. His innocence appeared in
 
@@ -11002,13 +11513,18 @@ IT has been already ena; that i in a common- wealth the ſame magiſtrate ought 
 
 Ir is more eaſy for a EFRON to communicate its government, becauſe the officers it ſends have, ſome the civil executive, and others the milita executive power; which does .not. Ot, imply a deſpotic authority. 4
 
-They made their edicts POIs” 2275 Vor. * M
+They made their edicts POIs” 2275
+Vor. * M
 
 266 THE SPIRIT OO 41
 
 IT was a privilege of the utmoſt:conſequence ty their a Roman citizen, to have none but the people for about his judges. Were it not for this, he would har 4. been ſubject in the provinces to the arbitrary pow ¶ deliv. er of a proconſul or of a proprætor. The city ne None
 - ver felt the tyranny, which was e on 75
-u nations. vils Un vs an a as at Sparta, the the R g 4 enjoyed the higheſt degree of liberty, while _ hoſe-who were Haves laboured under che Meer id r af ſervitude. 45 of th WII the Gtizenspithtaxes, they were raiſed {Wiber with great juſtice and equality. The regulation d Servius Tullius was obſerved, who had Uiſtributed the people into fix claſſes, according to their dif-Ain of property, and fixed the ſeveral ſhares ol the public taxes in proportion to that which each perſon had in the government. Henee they bore with the greatneſs of thetax, becauſe of their proportionable greatneſs of credit, and -confoled themliel ves for the fmallneſs of their .
+u nations. vils
+Un vs an a as at Sparta, the the R g 4 enjoyed the higheſt degree of liberty, while _ hoſe-who were Haves laboured under che Meer id r af ſervitude. 45 of th
+WII the Gtizenspithtaxes, they were raiſed {Wiber with great juſtice and equality. The regulation d
+Servius Tullius was obſerved, who had Uiſtributed the people into fix claſſes, according to their dif-
+Ain of property, and fixed the ſeveral ſhares ol the public taxes in proportion to that which each perſon had in the government. Henee they bore with the greatneſs of thetax, becauſe of their proportionable greatneſs of credit, and -confoled themliel ves for the fmallneſs of their .
 _ theiſmallneſs of the tax. |
 'TreERE is likewiſe another thing wordy: of ad aniration, which is, that as Servius Tullius's diviion into claſſes was in ſome meaſure the fundamen- iſ cal principle of the conſtitution, it thence followed, chat an equal levying of the taxes was ſo connect þ ed with this fundamental principle, that the one cok
 could not be aboliſhed without the other. |
@@ -11018,7 +11534,8 @@ Burr while the city paid the taxes as ſhe pleaſ. ed or paid none at all *, the
 
 —
 
-their oppreſſive hin with FURY all Hiſtory dounds. N 2 Aſia, 70 Mithridates 1. bee me as her ow Mdeliverer; /o great is the hatreg\which the rapacine · N ou/nανν of the proconſuls F, the confiſcations made on Wy the vfficers of he revenue, and the quirks and ca-% of judicial proceedings on have excited againſt the the Romans.
+their oppreſſive hin with FURY all Hiſtory dounds. N
+2 Aſia, 70 Mithridates 1. bee me as her ow Mdeliverer; /o great is the hatreg\which the rapacine · N ou/nανν of the proconſuls F, the confiſcations made on Wy the vfficers of he revenue, and the quirks and ca-% of judicial proceedings on have excited againſt the the Romans.
 
 "HENCE it was that the ſtrength of the provinces lid not increaſe, hut rather weakened the ſtrength of the republic. Hence it was that the loſs of the
 
@@ -11053,7 +11570,8 @@ D 48 f 4 + 13 1 , _—
 eaſ. It ell known what Gt ofa tual wa thi «ors, . lun- ”
 
 raked he ermans to revolt.
-41 1H. he Gern ns s ' & 73 3 ' j ” ; Firth + * "> * 1 5 - 1 , ; Ta 1 þ an , 7 ,
+41 1H. he Gern ns s ' & 73 3 ' j ” ; Firth + *
+"> * 1 5 - 1 , ; Ta 1 þ an , 7 ,
 
 a
 a
@@ -11115,7 +11633,8 @@ free exerciſe of the will; or at leaſt, if we 8 ;
 chat we have the free exerciſe of our will. Politi-
 tici cal liberty, conſiſts | in ſecurity, or at leaſt in the o-
 mult pinion that we enjoy ſecurit . OF:
-ſub Tr1s ſecurity is never more Pl Gee attacked than in public or private accuſations. It is there-ſore on the goodneſs of criminal laws that the lihre ¶ berty of the'ſubje&chiefly depends. Pp CRIMINAL laws did not receive their full perfectiom all at once. Even in places where liberty 0 has been moſt-ſought after, it has not been always and found. We are informed by Ariſtotle &, that at not! Cumz, the parents of the accuſer; might be wit tion neſſes. 80 imperfect was the law under the kings jed of Rome, that Servius Tullius pronounced ſentence ga gainſt the children of Ancus Martius, who were ven charged with having ablaſſinated the king his father - erty in-law f. Under the firſt kings of France Clotard [us made a law 9, that no body ſhould be condemnmed without being heard; which ſhews that a conaws trary cuſtom e in fore: eee caſe
+ſub Tr1s ſecurity is never more Pl Gee attacked than in public or private accuſations. It is there-ſore on the goodneſs of criminal laws that the lihre ¶ berty of the'ſubje&chiefly depends. Pp
+CRIMINAL laws did not receive their full perfectiom all at once. Even in places where liberty 0 has been moſt-ſought after, it has not been always and found. We are informed by Ariſtotle &, that at not! Cumz, the parents of the accuſer; might be wit tion neſſes. 80 imperfect was the law under the kings jed of Rome, that Servius Tullius pronounced ſentence ga gainſt the children of Ancus Martius, who were ven charged with having ablaſſinated the king his father - erty in-law f. Under the firſt kings of France Clotard [us made a law 9, that no body ſhould be condemnmed without being heard; which ſhews that a conaws trary cuſtom e in fore: eee caſe
 
 ol. ® Politics, book 2. |
 ore + Tarquinius Priſcus. See Diongſius Halicarn, book. 4. re- = 3 the year "264. Ln,
@@ -11240,7 +11759,8 @@ M4 -
 
 preſence, i in n nn and conjurations.
 
-IN things that e e che tranquillity or ſe. curity of the ſtate, ſecret actions are ſubject to human juriſdiction. ' But in thoſe which offend the Deity, where there is no public act, there can be no criminal matter; the whole paſſes betwixt man and God, who knows the meaſure. and time of his vengeance, Now if magiſtrates confounding things, mould inquire alfo into hidden ſacrileges, this inquiſition would be directed to a kind of action that does not at all require it; the liberty of the ſubject would be ſubverted by arming the zeal of ti. morous, as well as of en W e a» gainſt him. ,
+IN things that e e che tranquillity or ſe. curity of the ſtate, ſecret actions are ſubject to human juriſdiction. ' But in thoſe which offend the
+Deity, where there is no public act, there can be no criminal matter; the whole paſſes betwixt man and God, who knows the meaſure. and time of his vengeance, Now if magiſtrates confounding things, mould inquire alfo into hidden ſacrileges, this inquiſition would be directed to a kind of action that does not at all require it; the liberty of the ſubject would be ſubverted by arming the zeal of ti. morous, as well as of en W e a» gainſt him. ,
 
 Tus miſchief i rake a notion which. fra
 
@@ -11252,7 +11772,9 @@ weakneſs, ignorance, and caprice of man.
 
 AN hiſtorian * of Provence relates a fact, which |
 
-furniſhes us with an excellent deſcription of the conſequences that may ariſe in weak capacities from the notion of avenging the cauſe of the Deity. A Jew was accuſed of having blaſphemed againſt the Virgin Mary; and upon couviction, was condemned to be flead alive. An odd ſpeQacle was then
+furniſhes us with an excellent deſcription of the conſequences that may ariſe in weak capacities from the notion of avenging the cauſe of the Deity. A
+Jew was accuſed of having blaſphemed againſt the
+Virgin Mary; and upon couviction, was condemned to be flead alive. An odd ſpeQacle was then
 
 exhibited; gentlemen maſked, with knives in their |
 
@@ -11320,7 +11842,8 @@ ty of their own are commonly the readreft to attack that of cthers, it has been 
 
 ſtead of a argon to ſubſtitute a corporal TIS ment.
 
-nature, and Our favourable W the are of me OP: 5
+nature, and Our favourable W the are of me
+OP: 5
 
 CHAP. 0
 
@@ -11329,7 +11852,8 @@ of certdin begue, that require particular} Me
 
 4.
 
-TT is an ba poem marin thi ve oval to be I very cireumſpect i in 17 proſeration * witch-
+TT is an ba poem marin thi ve oval to be
+I very cireumſpect i in 17 proſeration * witch-
 
 ALL that T have dere advanced is founded in
 
@@ -11410,7 +11934,10 @@ of a eddie which religion, morality, and civil government equally condemn. It ou
 cen. vi.
 
 levelled only: againſt # Gi RANGER that may abuſe the very horror we ought to have againſt the vice.
-As a natural circumſtance of the crime is ſecrecy, there are frequent inſtances of its having been puniſhed by legiſlators upon the depoſition. of a child. This was opening a very: wide door to calumny. - Fuſtinian, ſays Procopius *, publiſbed a law againft this crime: he ordered an enquiry to be made not only againſt thoſe who were guilty eir of it, after the enafting that law, but even behe fore. The depoſition of a ſingle witneſs, ſometimes 10» of a child, ſometemes of a flave; WwAas ſufficient, particularly againſt ſuch as Were 8 42 againſt theſe WS of the green C An Gl Ve © IT is very odd that theſe Aer crimes, n 0 craft, hereſy, and that againſt nature; of Which of the firſt might eaſily be proved not to exiſt; the ſecond to be ſuſceptible of a vaſt number of dit ſtinctions, interpretations, and limitations; the y third to be often obfeure and uncertain; it is very odd, I fay, that theſe three crimes en enen us be puniſhed with fire. 8 I May venture to affirm that he crime expat nature will never make any great progrefs in ſociety, unleſs people are prompted to it by ſome particular cuftom, as among the Greeks, - where the youths of 'that country performed all their exereiſ- es naked; as amongſt us, where domeſtic education is diſuſed; as amongſt the Aſtaties, where 5
+As a natural circumſtance of the crime is ſecrecy, there are frequent inſtances of its having been puniſhed by legiſlators upon the depoſition. of a child. This was opening a very: wide door to calumny. - Fuſtinian, ſays Procopius *, publiſbed a law againft this crime: he ordered an enquiry to be made not only againſt thoſe who were guilty eir of it, after the enafting that law, but even behe fore. The depoſition of a ſingle witneſs, ſometimes 10» of a child, ſometemes of a flave; WwAas ſufficient, particularly againſt ſuch as Were 8 42 againſt theſe
+WS of the green C An Gl
+Ve © IT is very odd that theſe Aer crimes, n 0 craft, hereſy, and that againſt nature; of Which of the firſt might eaſily be proved not to exiſt; the ſecond to be ſuſceptible of a vaſt number of dit ſtinctions, interpretations, and limitations; the y third to be often obfeure and uncertain; it is very odd, I fay, that theſe three crimes en enen us be puniſhed with fire. 8
+I May venture to affirm that he crime expat nature will never make any great progrefs in ſociety, unleſs people are prompted to it by ſome particular cuftom, as among the Greeks, - where the youths of 'that country performed all their exereiſ- es naked; as amongſt us, where domeſtic education is diſuſed; as amongſt the Aſtaties, where 5
 
 Secret biſtory,
 
@@ -11430,7 +11957,8 @@ TT; is 1 by the laws of China, that who-
 
 ſoever ſhews any diſreſpect to the emperor is to be puniſhed: with death. As they. mention not in
 
-TWO perſons of that country, who v were em-Saved. to write the court gazette, having inſerted
+TWO perſons of that country, who v were em-
+Saved. to write the court gazette, having inſerted
 
 fome circumſtances. relating to a certain fact that
 
@@ -11438,7 +11966,8 @@ were not true, it was pretended that to tell a lie in the court gazette was a di
 
 - Father Du Halde, Tom. 1. p. FER
 
-what this. diſreſpect conſiſts, every thing may fur-_- Bith a pretext to take r I hr family whatſoever.
+what this. diſreſpect conſiſts, every thing may fur-_- Bith a pretext to take r
+I hr family whatſoever.
 
 —
 
@@ -11482,7 +12011,10 @@ AND yet this is the very law which the judge of
 
 Monſieur de Cinq-Mars built upon $, when, endeavouring to prove that the latter was guilty of
 
-the crime of high-treaſon, for attempting to remove Cardinal Richelieu from the miniſtry, he ſays, Crimes that aim at the perſons & minifters, are d'eemed, hy the Imperial conflitutions, of equal conſe-
+the crime of high-treaſon, for attempting to remove
+Cardinal Richelieu from the miniſtry, he ſays,
+Crimes that aim at the perſons & minifters, are
+d'eemed, hy the Imperial conflitutions, of equal conſe-
 
 uence auith thoſe which are levelled againſt the em-
 
@@ -11506,9 +12038,11 @@ CHAP» IX. "0:75 A wW " 4847 ideas of things? Is not the very horror of high. tr
 
 crime? +.
 
-0 WA P, IX. 855 Continuation . the ſame Subj. ; ape
+0 WA P, IX. 855
+Continuation . the ſame Subj. ; ape
 
-AULIN US 3 written to tha emperor Alexander, that he was preparing to pro-« ſecute for high-treaſon a judge who had decided © contrary to his edict;” the emperor anſwered, « that under his reign there was no Truch OE! as 6 indirect high · tteaſon g. 5
+AULIN US 3 written to tha emperor
+Alexander, that he was preparing to pro-« ſecute for high-treaſon a judge who had decided © contrary to his edict;” the emperor anſwered, « that under his reign there was no Truch OE! as 6 indirect high · tteaſon g. 5
 
 FausrixIAx wrote to the rd ere ast as he had ſworn by the prince's, life never to par-
 
@@ -11541,7 +12075,8 @@ like action ®, which made it an arbitrary crime.
 
 only upon thoſe who melted down the emperor's ſtatues, but alſo on thoſe WHO committed any ſuch:
 
-When a number of crimes of high - treaſon had been eſtabliſhed, they were obliged to diſtinguiſſi the feveral ſoxts. Hence Uſpian the civilian, after ſaying that the accuſation of high-treaſon did not die with the criminal, adds, that this does not re late to $ all the treaſonable acts eſtabfiſhed by the Julian law, but only to that which implies an at-
+When a number of crimes of high - treaſon had been eſtabliſhed, they were obliged to diſtinguiſſi the feveral ſoxts. Hence Uſpian the civilian, after ſaying that the accuſation of high-treaſon did not die with the criminal, adds, that this does not re late to $ all the treaſonable acts eſtabfiſhed by the
+Julian law, but only to that which implies an at-
 
 wc orig e life of the
 
@@ -11575,7 +12110,8 @@ euar. n. D LA 2.
 
 : 13 * M61 31 1% wy 14 £5 tig SAY 123 7h 12 14 * 11
 
-6 te 1 9 2 e K 4 F. *. ne 6 * Y ; 4 FOR
+6 te 1 9 2 e K 4 F. *. ne 6 *
+Y ; 4 FOR
 
 ty ft. itt 7559 #1 est .I: A 143305:
 
@@ -11585,7 +12121,8 @@ ty ft. itt 7559 #1 est .I: A 143305:
 
 , "I
 
-NR „ he bal cl 7 Dionyfiue's' throat . Dionyfius put. him to death, pretending chat he would never have dreamt of fuch à ching by night, if he had not thought of it by day. This was a moſt tyrannical action; for though it had been tire ſubjett of his thoughts, yet he had made no attempt towards it. "The laws did not take Au „„
+NR „ he bal cl
+7 Dionyfiue's' throat . Dionyfius put. him to death, pretending chat he would never have dreamt of fuch à ching by night, if he had not thought of it by day. This was a moſt tyrannical action; for though it had been tire ſubjett of his thoughts, yet he had made no attempt towards it. "The laws did not take Au „„
 
 15
 4 L |
@@ -11593,8 +12130,11 @@ t
 
 ea-
 
-1N Tut nde arbitriry than declar guilty of it fbr indiſereert ſpeeches. ' * Sptork "YI r ſubject to interpretation; there is fo great à differ 1 ence between indifcretion and maliee; and there C is often fo little of the latter in the freedom of er-I preflion, that the law' can hardly ſubject people ts r a capital puniſhment for e unleſs it "OT es ebe worde tber ae © :
-Won ps do not otitis" an overt aa? they 3 A remain bv in ides. Wben . by _ AI
+1N Tut nde arbitriry than declar guilty of it fbr indiſereert ſpeeches. ' * Sptork "YI r ſubject to interpretation; there is fo great à differ 1 ence between indifcretion and maliee; and there
+C is often fo little of the latter in the freedom of er-
+I preflion, that the law' can hardly ſubject people ts r a capital puniſhment for e unleſs it "OT es ebe worde tber ae © :
+Won ps do not otitis" an overt aa? they 3
+A remain bv in ides. Wben . by _ AI
 
 l vv
 
@@ -11611,9 +12151,11 @@ N A 54 r 3113
 
 cation; for this depends on the tone in which they ſe are uttered. It frequently happens, that in repeat- 44 ing the ſame words, they have not the fame ſigni- Jo 1 fication; this depends on their connection with o- ny ther things; and ſometimes more: is meant by f6i- WW _ lence than by any expreſſion whatever. Since there 3 can be nothing ſo equivocal and ambiguous as all i this, how is it poſſible to convert ĩt into a crime of 4 high · treaſon?;̃ Wherever this law is eſtabliſhed, ; chere is an end not only of liberty, but eren of its 1
 
-rery ſhadow: - In the manifeſto of the late Carta againſt the 2 family of the .d'Mlgarucky's Ii, one of theſe princes ; is condemned to death for having ſpoken indiſ- ereetly concerning-her perſon ; ; another for having maliciouſſy interpreted ber imperial laws, and for having offended her facred. perian by difreſpeAtiul fo
+rery ſhadow: -
+In the manifeſto of the late Carta againſt the 2 family of the .d'Mlgarucky's Ii, one of theſe princes ; is condemned to death for having ſpoken indiſ- ereetly concerning-her perſon ; ; another for having maliciouſſy interpreted ber imperial laws, and for having offended her facred. perian by difreſpeAtiul fo
 expreſſions. | 0
-Nor that I pretend to leflen the: juſt 4 5 of -the public againſt thoſe who preſume. to * W the glory of their ſovereign; what. I mean ze, chat if deſpotic princes are willing to moderate their power, 2 milder chaſtiſement would be more proper on theſe occaſions, than the charge of high-
+Nor that I pretend to leflen the: juſt 4 5 of -the public againſt thoſe who preſume. to *
+W the glory of their ſovereign; what. I mean ze, chat if deſpotic princes are willing to moderate their power, 2 milder chaſtiſement would be more proper on theſe occaſions, than the charge of high-
 treaſon, a thing n, terrible even to innocence |
 ſelf #. |
 Overr acts . not erery a they. are 8 expoſed to the eye of the public; and a falſe charge 1 with regard to matters of ſact may be eaſily deteCted. Words carried into action aſſume the nature
@@ -11653,11 +12195,14 @@ accordingly, that ue may be able to judge of words by perſons,. and that wwe ma
 l en v. Xin.
 e Writings.
 
-177 E 7 it . A. Ain [ERE is 2 more radon in "writings than in words; but when they are
+177 E 7 it . A. Ain
+[ERE is 2 more radon in
+"writings than in words; but when they are
 
 nn way preparative to high-trealon, e cannot
 
-amount to that charge Ap yet Auguſtus" ab Tiberius tubjeed hath tical writers to the ſame puniſhment as for *
+amount to that charge
+Ap yet Auguſtus" ab Tiberius tubjeed hath tical writers to the ſame puniſhment as for *
 
 er len profit; conteninendam eſt; It er ſonia, FYY patione MM Mmum- I i inf. rr e gf ”
 
@@ -11689,7 +12234,8 @@ power and authority, they flatter the malignancy ot of che people, ho ure the go
 
 monarchies they are forbidden, but rather as a fub- not
 
-je& of civil ani madverſion, than as a capital crime. for They may amuſe the general malevolence, pleaſe of
+je& of civil ani madverſion, than as a capital crime. for
+They may amuſe the general malevolence, pleaſe of
 
 dhe malecontents, diminiſh the envy againſt pub- | be
 
@@ -11830,10 +12376,13 @@ VorL. I. +
 
 2 8 4 wh -4Y
 * * 4 bug. * og <2 +4
-2 : Ge 5 —— £x * he 4 =! 2 4 _—
+2 : Ge 5 ——
+£x * he 4 =! 2 4 _—
 by
 " .
-"IE 3 Om ( H»2 — ñ—— — — — e DN = 5 .
+"IE 3
+Om ( H»2 — ñ—— — — — e
+DN = 5 .
 
 290 |
 much as concerned. When ſuch a law is eſtabli-ſhed in a monarchical government, it is very proper it ſhould be under ſome reſtrictions. 5
@@ -11851,11 +12400,14 @@ a love intrigue, and the other for not diſcover-
 ing it.
 CHAT. XVIII.
 
-How 3 it is in Republics to be Fog Ebel f in SY Suniſbing the Crime of STII:
+How 3 it is in Republics to be Fog Ebel f in
+SY Suniſbing the Crime of STII:
 
-8 Won 6 -a republic has dn 4 de-ſtruction of thoſe who wanted to overthrow It, there ſhould be an end of e puriiifonerits, and even rewards.
+8 Won 6 -a republic has dn 4 de-ſtruction of thoſe who wanted to overthrow
+It, there ſhould be an end of e puriiifonerits, and even rewards.
 
-GREAT puniſhments, and of es great Changes, cannot take place without inveſting ſome citizens with an exorbitant power. It is therefore more adviſeable in this caſe to exceed in lenity, than i in ſeverity; to baniſh but few, rather than many; and to leave them their eſtates, inſtead af making an infinite number of confiſcations,. Under e e of ens the republic's cauſe, the
+GREAT puniſhments, and of es great
+Changes, cannot take place without inveſting ſome citizens with an exorbitant power. It is therefore more adviſeable in this caſe to exceed in lenity, than i in ſeverity; to baniſh but few, rather than many; and to leave them their eſtates, inſtead af making an infinite number of confiſcations,. Under e e of ens the republic's cauſe, the
 
 4 collecuon of yojugee that contributed to the eſtabliſhment of «thetEaſt-India company, p. 423. book 5, part 1d.
 
@@ -11881,7 +12433,8 @@ ought to return as quick as poſſible into the uſual track of government, in w
 6d by the laws, and no one injured.
 | Taz Greeks ſet no bounds to the vengeance
 
-they took of tyrants, or of thoſe they ſuſpected of tyranny; they put their children to death *, nay ſometimes five of their neareſt relations ; and they profcribed a vaſt number of families. By ſuch means their republics ſuffered the moſt violent ſhocks; baniſhments, or the return of thoſe that were baniſhed, were always epochas that indicated Aa bets of the conſtitution.
+they took of tyrants, or of thoſe they ſuſpected of tyranny; they put their children to death *, nay ſometimes five of their neareſt relations ; and they profcribed a vaſt number of families. By ſuch means their republics ſuffered the moſt violent ſhocks; baniſhments, or the return of thoſe that were baniſhed, were always epochas that indicated
+Aa bets of the conſtitution.
 
 Tux Romans had more ſenſe. When Caſſius was put to death for having aimed at tyranny, the queſtion was propoſed whether his children ſhould undergo the ſame ſate: but they were preſerved.
 They, ſays Dionyſius Halicarnaſſeus *, who wanted to change this lau at the end of the Marſian and civil wars, and to exclude from. public offices the chil-
@@ -11955,7 +12508,8 @@ AN uod felix fauſtumgue fit.
 
 formula of the proſcriptions. One would ima-
 
-themſelves; ſueh advantages do they point out to To apprehenſive do they, ſeem of. endangering the
+themſelves; ſueh advantages do they point out to
+To apprehenſive do they, ſeem of. endangering the
 
 Ro MR .was drenched in hood, 1 8 |
 
@@ -11993,7 +12547,8 @@ otherwiſe it is not a. bill; that is, a ſentence of the legiſlature-- - The
 
 perſon accuſed may plead againſt the bi: l by council, en n,
 
-of the houſe may ſpeak in defence of the bill. Cas! me + 1 Lem de ſingulari aliguo ne rogato, niſi ſex millidus ita viſum.
+of the houſe may ſpeak in defence of the bill. Cas! me +
+1 Lem de ſingulari aliguo ne rogato, niſi ſex millidus ita viſum.
 Andocide de Myſteriis. This is what they called Oſtraciſm, , ©
 + De privis hominibus late, Cicero de Leg. lib. 3. ä
 
@@ -12102,7 +12657,8 @@ civil. |
 
 such was the fate of this city, that new crimes
 
-confirmed the liberty, which thoſe of à more ancient date had procured it. Appius's attempt upon Virginia threw the people again into that horror againſt tyrants, with which the misfartune of Lucretia had firſt inſpired them. 'Thirty-ſeven years after { the crime of the infamous Papirius, an action of the like criminal nature I was the cauſe of the people's retiring to the Janiculum *, and of gi-
+confirmed the liberty, which thoſe of à more ancient date had procured it. Appius's attempt upon
+Virginia threw the people again into that horror againſt tyrants, with which the misfartune of Lucretia had firſt inſpired them. 'Thirty-ſeven years after { the crime of the infamous Papirius, an action of the like criminal nature I was the cauſe of the people's retiring to the Janiculum *, and of gi-
 | r to the law _ for the os
 debtors. ._ | |
 
@@ -12147,11 +12703,13 @@ VIII. it was cuſtomary to try him by a committee. of the houſe of lords: by wh
 
 *
 
-cn A P. XXIII 06 Spies i in. Monarchies
+cn A P. XXIII
+06 Spies i in. Monarchies
 
 $ | -
 
-\HOULD I be aſked whether there is any ne-I ceſlity for ſpies in monarchies; my anſwor would be that the uſual practice of good princes
+\HOULD I be aſked whether there is any ne-
+I ceſlity for ſpies in monarchies; my anſwor would be that the uſual practice of good princes
 
 is not to employ them. When a man obe ys the:
 
@@ -12170,7 +12728,8 @@ j
 
 298 T HE SY IRT BOOK XH.
 
-laws, he has diſcharged his duty to his prince. He ought at leaſt to-have his own houſe for an aſylum, and the reſt of his conduct ſhould be exempt from inquiry. The trade of a ſpy might perhaps be tolerable, were it practiſed by honeſt men; but the neceſſary infamy of the perſon is ſufficient to make us judge of the infamy of the thing. A prince ' ought to act towards his ſubjects with candour, frankneſs, and confidence. He that has ſo much diſquiet, ſuſpicion, and fear, is an actor perplexed in playing his part. When he finds that the laws are generally obſerved and reſpected, he may judge himſelf ſafe. The behaviour of the public anſwers for that of every individual. Let him not be afraid: he cannot imagine how natural it is for his people to love him. And how ſhould they do otherwiſe than love him? fince he is the ſource of almoſt every bounty and favour; puniſhments being generally charged to the account of the laws.
+laws, he has diſcharged his duty to his prince. He ought at leaſt to-have his own houſe for an aſylum, and the reſt of his conduct ſhould be exempt from inquiry. The trade of a ſpy might perhaps be tolerable, were it practiſed by honeſt men; but the neceſſary infamy of the perſon is ſufficient to make us judge of the infamy of the thing. A prince
+' ought to act towards his ſubjects with candour, frankneſs, and confidence. He that has ſo much diſquiet, ſuſpicion, and fear, is an actor perplexed in playing his part. When he finds that the laws are generally obſerved and reſpected, he may judge himſelf ſafe. The behaviour of the public anſwers for that of every individual. Let him not be afraid: he cannot imagine how natural it is for his people to love him. And how ſhould they do otherwiſe than love him? fince he is the ſource of almoſt every bounty and favour; puniſhments being generally charged to the account of the laws.
 
 He never ſhews himſelf to his people but with a
 
@@ -12217,7 +12776,8 @@ be. ad, it is a preſumption they have reaſon to be a-
 
 ul fraid of them; and the leaſt puniſhment they: 1 ought to ſuffer, is not to be credited. No notice
 
-his therefore ſhould ever be taken of thoſe letters, e-A ceept in caſes that admit not of the delays of the
+his therefore ſhould ever be taken of thoſe letters, e-
+A ceept in caſes that admit not of the delays of the
 
 ea ordinar courſe of juſtice, and in which the
 
@@ -12233,7 +12793,8 @@ ee cannot ſilſpect a perſon who has wanted an accuſer,
 
 10 whilft he did not want an ONS." .
 
-FI + Ment cent of fome German and Gree bite ries, tom. 3. p. 487. 5 Leg. VI. Cod. Theod, de Famis Libellis.
+FI + Ment cent of fome German and Gree bite ries, tom. 3. p. 487. 5
+Leg. VI. Cod. Theod, de Famis Libellis.
 
 *
 
@@ -12315,7 +12876,8 @@ of thoſe rivals who are called men of merit; he is their equal when once he lov
 
 302 THE S IAI enn r
 
-reſolute againſt demands; in ſhort, let him be ſen-Gble that his people have his . while cour-
+reſolute againſt demands; in ſhort, let him be ſen-
+Gble that his people have his . while cour-
 tiers enjoy his favours. |
 
 *
@@ -12328,7 +12890,8 @@ RINCES opght to be tb eircumſpect with regard to raillery. It pleaſes with mod
 
 Moc leſs ſhould they offer a public affront toany of their ſubjects; kings were inſtituted to pardon and to puniſh, but never to inſult. A _ 'Wrex they affront their fubjects, their treat-
 
-ment is more cruel than that of the Turk or the Muſcovite. The inſults of theſe are a humiliation,
+ment is more cruel than that of the Turk or the
+Muſcovite. The inſults of theſe are a humiliation,
 
 not a diſgrace; but both muſt follow from the info-
 
@@ -12341,7 +12904,8 @@ ver being able to wipe off the diſgrace. n
 * PRINCES ought to rejoice in having ſubjects to
 whom honour i is dearer than life, an incitement to fidelity as well as to courage.
 
-Trtr ſhould remember the misfortunes that have happened to ſovereigns for infulting their ſubjeQs, the revenge of Chærea, of the eunuch Narſes, of count Julian, and, in ſhort, of the
+Trtr ſhould remember the misfortunes that have happened to ſovereigns for infulting their ſubjeQs, the revenge of Chærea, of the eunuch
+Narſes, of count Julian, and, in ſhort, of the
 
 =
 
@@ -12359,13 +12923,15 @@ TOY We
 
 ducheſs of Mont penſier, who being enraged: againſt Henry III. for having publiſhed ſome of her private failings, tormented him during his
 
-whole life, 2 CH A P. XXIX.
+whole life, 2
+CH A P. XXIX.
 
 of the civil Laws proper for mixing /ome portion of Liberty in a . Government.
 
 HOUGH Aappetie governments are e of their |
 
-own nature every where the ſame; yet from Kb ir from a religious, opinion, from prejudice, from received examples, from a particular turn of mind, from manners or morals, it is poſſi -
+own nature every where the ſame; yet from
+Kb ir from a religious, opinion, from prejudice, from received examples, from a particular turn of mind, from manners or morals, it is poſſi -
 
 ble they may admit of a conſiderable difference.
 
@@ -12373,7 +12939,9 @@ Ir is uſeful that ſome particular notions ſhould
 
 be eſtabliſhed in thoſe governments: thus in China
 
-the ſovereign is conſidered as the father of the peo - ple; und at the commencement of the empire of the Arabs, the ſovereign was their preacher - IT is proper there ſhould be ſome ſacred book to ſerve for a rule, as the Koran among the Arabs, the books of . Zoroaſter among . the Perſians, and Vedam among the Indians, and the clafſic Books among the Chineſe, _ The religious code ſupplies
+the ſovereign is conſidered as the father of the peo - ple; und at the commencement of the empire of the Arabs, the ſovereign was their preacher -
+IT is proper there ſhould be ſome ſacred book to ſerve for a rule, as the Koran among the Arabs, the books of . Zoroaſter among . the Perſians, and
+Vedam among the Indians, and the clafſic Books among the Chineſe, _ The religious code ſupplies
 the civil, and fixes the extent of arbitrary ſway. |
 IT is not at all amiſs that in dubious caſes the judges ſhould conſult the miniſters of religion +.
 Thus in Turky the Cadis conſult the Mollachs.
@@ -12382,7 +12950,8 @@ But if it is a capital crime, it may be proper for the particular judge, if ſuc
 + The Caliphs, |
 + Hiſtory of the Tartars, 1 8 88 277. — |
 
-354 ” Wi r Air vor XII cleſiaſtic power _ be tempered alſo 2 the poli-Nee el
+354 ” Wi r Air vor XII cleſiaſtic power _ be tempered alſo 2 the poli-
+Nee el
 
 b CHAP. XXX.
 Gee ef the ſome e.
@@ -12418,7 +12987,8 @@ deſpotic power, which has always conſidered. the
 try as fugitives, yet the Perſian practice is uſeful even to a deſpotic government, becauſe tlie apprehenſion of people's withdrawing for debt, re-ſtrains or moderates the O__ of baſhaws-and:
 
 iS 1 extortioners.
-n ME 7 Frederic copie# this law in dbe confitutions of Naples, book fo
+n ME
+7 Frederic copie# this law in dbe confitutions of Naples, book fo
 
 5 In monarchies there is commonly a law which forbids thoſe
 5. who are inveſted with public employments to go out of the kingdom,
@@ -12501,7 +13071,8 @@ Tas effect of wealth in a 8 is to inſpire every beart with ambition: that of po
 it
 
 * 8 * * 1
-8 I "RY * > he of «ah 6 4065 ” "Pd © $i 2 nne, RY "POR "OO * * * e «= * "> * 2 * » :
+8 I "RY * > he of «ah 6 4065 ” "Pd © $i 2 nne, RY "POR "OO * * * e «= *
+"> * 2 * » :
 
 308 THE SPIRI T BOOK x11,
 
@@ -12516,13 +13087,15 @@ deten. muſt. be their ſole _
 cn A P. II:
 
 s to of Taxe axes in Cluntrics ee of the Peep butt are. Villains or Bondmen. „be!
-If tary HE fate of bondage is ſometimes er vaſſ after a. conqueſt. In that caſe; the wy ſtri: man that tills the land ought to have a kip obli
+If tary
+HE fate of bondage is ſometimes er vaſſ after a. conqueſt. In that caſe; the wy ſtri: man that tills the land ought to have a kip obli
 
 partnerſhip with his maſter. Nothing but a com». ter
 | munication of loſs or profit can reeoncile thoſe ¶ the
 who are doomed to labour to f uch as are e alte with a ſtate of affluence. _ wit
 
-0 . 4 P. IV. y Of @ republic in the like Caſe.
+0 . 4 P. IV. y
+Of @ republic in the like Caſe.
 
 "HEN a republic has reduced a nation to N ih the drudgery of cultivating her lands, ſhe
 
@@ -12584,7 +13157,8 @@ Pollux, book 8, chap, 1 0. art. 19.
 Dr L414 mh MH  iozs
 
 CBAP. vII.
-ought not to be taxed.; that to this ſucceeded the uſeful; which ought to be taxed, but lefs than the ſuperfluous ;\ and that the Jargeneſsof the taxes on what was ſuperfluous prevented ſuperfluity./- > It the taxing of lands, it is cuſtomary to nn liſts/or regiſters, in which are ranged the different
+ought not to be taxed.; that to this ſucceeded the uſeful; which ought to be taxed, but lefs than the ſuperfluous ;\ and that the Jargeneſsof the taxes on what was ſuperfluous prevented ſuperfluity./- >
+It the taxing of lands, it is cuſtomary to nn liſts/or regiſters, in which are ranged the different
 
 claſſes of eſtates. But it is very difficult to know theſe differences, and ſtill more ſo, to ſind people that are not intereſted in miſtaking them. Here therefore are two kinds of injuſtice, that of the man and that of the thing. But if in general the tax be not exorbitant, and the people continue to have plenty of neceſſaries, theſe particular acts af injuſtice will do no harm. On the contrary, if the people are allowed to enjoy only. juſt what is neceſſary for ſubſiſtence, the leaſt d e will
 be of the greateſt conſequence. |
@@ -12642,7 +13216,8 @@ Jero | |
 ieth N order to as ls purchaſer | confound the
 had price of the commodity with the impoſt, there
 
-ler Þ muſt be ſome proportion between the impoſt and ich che value of the commodity; for which reaſon there up- ought not to be an exceſſive duty upon merchandies of little value. There are countries in which ax. the duty exceeds ſeventeen or eighteen times the vaew. lue of the commodity. - In this caſe the ſovereign in- temoves the diſguiſe: his ſubjects plainly ſee they Grit are dealt with in an unreaſonable manner; which ond renders them moſt Catia übe of * ſer⸗
+ler Þ muſt be ſome proportion between the impoſt and ich che value of the commodity; for which reaſon there up- ought not to be an exceſſive duty upon merchandies of little value. There are countries in which ax. the duty exceeds ſeventeen or eighteen times the vaew. lue of the commodity. - In this caſe the ſovereign in- temoves the diſguiſe: his ſubjects plainly ſee they
+Grit are dealt with in an unreaſonable manner; which ond renders them moſt Catia übe of * ſer⸗
 ner vile condition. | |
 of Bx$1DEs8, the prince, to be able: to Rh tiny ity ſo diſproportioned to the value of the commodity,
 | ' muſt be himſelf the vender, and the people muſt
@@ -12651,7 +13226,8 @@ ary | | SMUGGLING being in this caſe very*lucrative,
 eſe hs natural and moſt reaſonable penalty, namely, the
 2: |} confiſcation of themerchandize, becomes incapable :
 re- ef putting a ſtop to itz eſpecially as this very merchandize is intrinſically of an inconſiderable value.
-I Kecourſe muſt therefore be had to extravagant pube. I niſhments, ſuch as thoſe inflicted for capital crimes. «ii All proportion then af penalties is at an end. Per-I ſons that cannot really be confidered as vicious, are puniſhed like the moſt infamous criminals; which of all things in the world is the moſt oppoſite to the ſpirit of a moderate government.
+I Kecourſe muſt therefore be had to extravagant pube. I niſhments, ſuch as thoſe inflicted for capital crimes. «ii All proportion then af penalties is at an end. Per-
+I ſons that cannot really be confidered as vicious, are puniſhed like the moſt infamous criminals; which of all things in the world is the moſt oppoſite to the ſpirit of a moderate government.
 Asa, in Wer e as N are e at ;
 Vor. I. 0 -
 
@@ -12682,7 +13258,8 @@ EY. - | 5 „ e
 
 E mal bere, by the way, take notice of an
 
-makes no manner V Ou different eontributioris of the ſubject? 5 eee The 708 Tux exorbitant power of os Perz tie
+makes no manner V Ou different eontributioris of the ſubject? 5 eee The 708
+Tux exorbitant power of os Perz tie
 
 cr. Xr. e H E A W. % 1 ſhould not be even a poſſibility of the leaſt miſtake between them. The taxes ought to be ſo caly to collect, and ſo clearly ſettled, as to leave no opportunity for the collectors to augment or leſſen them. A portion ; of the fruits of the earth, a capitation, a duty of ſo much per cent. on merchandizes, are Tn only taxes ſuitable to "that *
 . |
@@ -12693,7 +13270,8 @@ diſpute with the N officers. :
 * 9
 s
 
-Ee H AP. 5 6X Fd C e e 5
+Ee H AP. 5 6X
+Fd C e e 5
 
 T-; is one ching very area with-regard to confiſcations, that, contrary to the general cuſtom, theyare more ſevere in Europe than in Aſia. In- Europe not only the merchandizes, but even ſometimes the ſhips and carriages, are canfiſcated; which is never practiſed in Aſia. This is becauſe in Europe the merchant can have recourſe to magiſtrates who. are able to ſhelter him from oppreſſion; in Afia the magiſtrates themſelves would be the greateſt oppreſſors. What remedy could. a. merchant have againſt a baſhaw,. who was determined to confiſcate his goods?
 Tae prince. therefore checks his own power, finding himſelf under a neceſſity of acting with ſome kind of lenity. In Turky they raiſe only a lingle duty for the importation of goods, and af-
@@ -12738,10 +13316,13 @@ munication with them, they have pitched upon two. nations for that purpoſe, the
 
 rr.
 in.
-nine De-Mo.
+nine
+De-
+Mo.
 vith who
 | on
-Ja-Ital rea.
+Ja-
+Ital rea.
 foen-
 
 So-
@@ -12753,7 +13334,8 @@ So-
 — v ou ain a4 3» . '
 
 CHAP» XI. ;Q@ FF; E:& Wh 5. 317 the chief reaſon * that exemption is well known, and even confirms what I have advanced. In thoſc barren mountains proviſions are ſo dear, and the country is ſo populous, that a Swiſs pays four times more to nature, than a Turk does to the Sultan.
-A vicrokrous people, ſuch as were formerly FE Athenians and the Romans, may rid themſelves of all taxes, as they reign over conquered nations.
+A vicrokrous people, ſuch as were formerly
+FE Athenians and the Romans, may rid themſelves of all taxes, as they reign over conquered nations.
 Then indeed they do not pay in proportion to their liberty, becauſe in this REY os. are no longer
 
 a people, but a monarch.
@@ -12776,7 +13358,8 @@ In Ruſſia the taxes are but ſma ll; they have been increaſed ſince the deſ
 z
 
 | THE SPIRIT
-IDs, es a Ts 0 H A b. XIII.
+IDs, es a Ts
+0 H A b. XIII.
 
 The what Government Taxes are capable of Increaſe
 
@@ -12816,12 +13399,15 @@ very few taxes. But if the prince gives money, the moſt natural tax he can rai�
 which can never be confiderable. For as it is im-2 to make different clafſes of the contribu-
 
 * 1 —_
-yo "PRE R N « * F N Ex ren . e 9 . i y 2 n 2 ; : ' 2
+yo "PRE R N « * F N
+Ex ren . e 9 . i y 2 n 2 ;
+: ' 2
 
 ook 211.
 
 15. Ar 0 'F, * 4 w., 8. 2 34989
-tors, becauſe of the abuſes that wo aid from: thence, . OY che injyſtice and violence of the government, t they are under an abſolute neceſ- fity of regulating themſelves: by the ratè of what even the en and moſt miſerable are able to contribute. e ß n i ” Tu 8 tax of moderate governments is the duty laid on merchandizes. As this is really paid by the conſumer, though advanced by the merchant, it ig a loan which the latter has already made to the former. Hence the merchantmuſt be con-ſidered on the one ſide as the general debtor of the ſtate, and on the other as the creditor of every individual. He advances to the ſtate the duty, which the conſumer will ſome time or other refund; and he has paid for the conſumer the duty which he has advanced for the merchandize. It is evident therefore, that in proportion to the moderation of the government, to the prevalence of the ſpirit of liberty, and to the ſecurity of private fortunes, a merchant has it in his power to advance money to the ſtate, and to pay conſiderable duties for individuals. In England a merchant lends really to the government fifty or ſixty pounds ſterling for every tun of wine he imports. Where is the merchant that would dare do any ſuch thing in a country like Turky? And were he ſo preſumptuous, n _ do it with a "INE? or . 0 tered Se? Hes NET 14555
+tors, becauſe of the abuſes that wo aid from: thence, . OY che injyſtice and violence of the government, t they are under an abſolute neceſ- fity of regulating themſelves: by the ratè of what even the en and moſt miſerable are able to contribute. e ß n i ”
+Tu 8 tax of moderate governments is the duty laid on merchandizes. As this is really paid by the conſumer, though advanced by the merchant, it ig a loan which the latter has already made to the former. Hence the merchantmuſt be con-ſidered on the one ſide as the general debtor of the ſtate, and on the other as the creditor of every individual. He advances to the ſtate the duty, which the conſumer will ſome time or other refund; and he has paid for the conſumer the duty which he has advanced for the merchandize. It is evident therefore, that in proportion to the moderation of the government, to the prevalence of the ſpirit of liberty, and to the ſecurity of private fortunes, a merchant has it in his power to advance money to the ſtate, and to pay conſiderable duties for individuals. In England a merchant lends really to the government fifty or ſixty pounds ſterling for every tun of wine he imports. Where is the merchant that would dare do any ſuch thing in a country like Turky? And were he ſo preſumptuous, n _ do it with a "INE? or . 0 tered Se? Hes NET 14555
 
 ' of ft F >= & F | 4 54 ; 3.4 1
 
@@ -12865,7 +13451,8 @@ hut not a word of ours.
 
 Fon an . Adden in os mini-
 | ſters of thoſe countries, owing to the nature of the
-government, and often to the climate, the people derive this advantage, that they are not inceſſant-Iy plagued with new demands. The public expence does not inereaſe, becauſe the miniſters do
+government, and often to the climate, the people derive this advantage, that they are not inceſſant-
+Iy plagued with new demands. The public expence does not inereaſe, becauſe the miniſters do
 
 not form new projects; and if ſome by chance are
 
@@ -12946,7 +13533,8 @@ LY
 * *
 
 5 . = 9 ;
-4 6. * oy 4 WE - 6 a. . *
+4 6. * oy
+4 WE - 6 a. . *
 * - S, 2 N
 * 2 * "3
 - - & 5 q
@@ -12968,7 +13556,8 @@ ry ſubſiſtence. We are poor with the riches and commerce of the whole. world;
 
 Ws to throw away their money.
 
-Tat conſequence of ſuch a fituation Wen er petual 'augmentation. of taxes; and the miſchief which prevents all future remedy, is that they reckon no more upon their revenues, but in waging war engage their whole capital. It is no uncommon thing to ſee governments mortgage their funds even in time of peace, and to imploy what they call extraordinary means to ruin themſelves; means fg extraordinary indeed, that ſuchare hardly thought on by the. * ee young Tn A VF"
+Tat conſequence of ſuch a fituation Wen er petual 'augmentation. of taxes; and the miſchief which prevents all future remedy, is that they reckon no more upon their revenues, but in waging war engage their whole capital. It is no uncommon thing to ſee governments mortgage their funds even in time of peace, and to imploy what they call extraordinary means to ruin themſelves; means fg extraordinary indeed, that ſuchare hardly thought on by the. * ee young Tn
+A VF"
 
 1
 
@@ -12979,7 +13568,8 @@ Tat conſequence of ſuch a fituation Wen er petual 'augmentation. of taxes; and
 | Tr tai eee
 
 1 5 becauſe it checks the great pow rst. |
-3 S Al chat is waning for this 4s, ee tha mew! 3 1 A
+3 S Al chat is waning for this 4s, ee tha mew! 3
+1 A
 
 I er as t yoo — .
 A 285 74 |
@@ -13012,14 +13602,16 @@ ruinous 46 the ſtate? ? | bs Ko nt bac nds
 
 s T 749 3
 
-25 N SZ F ; "408 2 - N r "4,"
+25 N SZ
+F ; "408 2 - N r "4,"
 F.
 
 324 r . „ r ON ny
 
 CHAP. XX.
 
-N Wh; is moſt ſuitable to the Prince and vo the Peo-0 the eee the mene or . _ "oy OT" 1 p11
+N Wh; is moſt ſuitable to the Prince and vo the Peo-0 the eee the mene or . _
+"oy OT" 1 p11
 
 HE hint of the revenues by e |
 is like the conduct of a good father of a fa-
@@ -13040,7 +13632,8 @@ quicker return to the people. By this the prince
 
 avoids an infinite number of bad laws extorted from
 
-kim by the importunate avarice of the farmers, who pretend to offer a preſent Wenne, for regulations 1 et 3 As the moneyed man is always the moſt powerful, the farmer renders himſelf arbitrary even over the prince himſelf; he is not the legiſſator, but he
+kim by the importunate avarice of the farmers, who pretend to offer a preſent Wenne, for regulations 1 et 3
+As the moneyed man is always the moſt powerful, the farmer renders himſelf arbitrary even over the prince himſelf; he is not the legiſſator, but he
 * the legiſlator to give laws. 6
 
 I own'that it is ſometimes of uſe to fs out a new duty, for there is an art in preventing frauds, -
@@ -13061,11 +13654,14 @@ endP.XIX. o r Laws ' 325
 
 of the farmers of the revenue.
 
-In republics, the revenues of the ſtate are commonly managed by commiſhon. The contrary practice was a great defect in the Roman goverment In deſpotic governments, the people are infinitely happier where this management is eſtabliſhed; Per-6a and China for inſtance +, The unhappieſt of all are thoſe where the prince farms out his ſeaports and trading cities. The hiſtory of monarchies abounds with miſchieſs done by the farmers 10 of the revenue.
+In republics, the revenues of the ſtate are commonly managed by commiſhon. The contrary practice was a great defect in the Roman goverment
+In deſpotic governments, the people are infinitely happier where this management is eſtabliſhed; Per-6a and China for inſtance +, The unhappieſt of all are thoſe where the prince farms out his ſeaports and trading cities. The hiſtory of monarchies abounds with miſchieſs done by the farmers 10 of the revenue.
 
 Nx Ro, incenſed at the oppreſſive extortions of
 
-oi the publicans, formed a magnanimous but i imprac-MI ticable ſcheme of aboliſhing all ſorts of taxes. He 10 did not think of managing the revenues by com-T miſſioners: but he made Tour edicts; that the laws „ enacted againſt publicans, which bad hitherto been 4 kept ſecret, ſhould be promulged; that they ſhould 3 exact no claims for above a year backward: that 5 there ſhould be a prætor eſtabliſhed to determine 9 their pretenſions without any formality; and that ; the merchants ſhould pay no duty for their veſ-
+oi the publicans, formed a magnanimous but i imprac-
+MI ticable ſcheme of aboliſhing all ſorts of taxes. He 10 did not think of managing the revenues by com-
+T miſſioners: but he made Tour edicts; that the laws „ enacted againſt publicans, which bad hitherto been 4 kept ſecret, ſhould be promulged; that they ſhould 3 exact no claims for above a year backward: that 5 there ſhould be a prætor eſtabliſhed to determine 9 their pretenſions without any formality; and that ; the merchants ſhould pay no duty for their veſ-
 
 F fels. Theſe * the bleſſed days of that ups;
 IF; OT, |
@@ -13080,7 +13676,8 @@ Qdquently governed purſuant to the ancient plan. obtained to be of the number o
 
 Vor. I. P
 
-commiſſion. In England the management of the Exciſeand of the Poſt - oſſice wasborrowed from that
+commiſſion. In England the management of the
+Exciſeand of the Poſt - oſſice wasborrowed from that
 
 : a * rar ers eBlgedts rewore the publicans from the province of
 
@@ -13098,16 +13695,19 @@ CHAP. XX.
 Of the Farmers A the Revenues.
 
 : "HEN the lucrative profeſſion of a farmer |
-V of che revenue becomes alſo a poſt of honour, the ſtate is ruined. It may do well enough in deſpotic governments, where this employment is frequently exerciſed by the governors themſelves, But it is by no means proper in a republic; ſince
+V of che revenue becomes alſo a poſt of honour, the ſtate is ruined. It may do well enough in deſpotic governments, where this employment is frequently exerciſed by the governors themſelves,
+But it is by no means proper in a republic; ſince
 | a cuſtom of the like nature deſtroyed that of Rome.
 Nor is it better in monarchies; nothing being more contrary to the ſpirit of thts government. All the other orders of the ſtate are diſſatisfied : honour loſes its whole value; the gradual and natural means of diſtinction are no longer reſpected; and the very principle of the government is ſubverted.
-Ir is true indeed that ſcandalous fortunes were raiſed in former times; but this was one of the misfortunes of the fifty years war. Theſe riches were then conſidered as ridiculous; now we admire ExRx profeſſion has its particular lot. That of the tax-gatherers is wealth; and wealth is its own reward. Glory and honour fall to the ſhare of that nobility, who are ſenſible of no other bleſ- ſing. Reſpect and eſteem are for thoſe miniſters and magiſtrates, whoſe whole life is a continued ſeries of labour, and who make the welfare of the be, 9+ ſole delight. \ 4 3h
+Ir is true indeed that ſcandalous fortunes were raiſed in former times; but this was one of the misfortunes of the fifty years war. Theſe riches were then conſidered as ridiculous; now we admire
+ExRx profeſſion has its particular lot. That of the tax-gatherers is wealth; and wealth is its own reward. Glory and honour fall to the ſhare of that nobility, who are ſenſible of no other bleſ- ſing. Reſpect and eſteem are for thoſe miniſters and magiſtrates, whoſe whole life is a continued ſeries of labour, and who make the welfare of the be, 9+ ſole delight. \ 4 3h
 
 —
 
 | END OF VOLUME FIRST.
 
-YO, 5 111 '-
+YO, 5
+111 '-
 
 A / i 4
 4

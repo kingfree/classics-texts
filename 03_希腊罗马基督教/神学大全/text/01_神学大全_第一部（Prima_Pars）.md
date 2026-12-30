@@ -23,24 +23,31 @@ SUMMA THEOLOGICA
 
 PART I ("Prima Pars")
 
-Translated by Fathers of the English Dominican Province
+Translated by
+Fathers of the English Dominican Province
 
-BENZIGER BROTHERS NEW YORK _______________________
+BENZIGER BROTHERS
+NEW YORK _______________________
 
 DEDICATION
 
-To the Blessed Virgin Mary Immaculate Seat of Wisdom _______________________
+To the Blessed Virgin
+Mary Immaculate
+Seat of Wisdom
+_______________________
 
 NOTE TO THIS ELECTRONIC EDITION
 
-The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents, Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
+The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents,
+Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
 Each article is now designated by part, question number, and article number in brackets, like this:
 
 > SECOND ARTICLE [I, Q. 49, Art. 2]
 
 > Whether the Supreme Good, God, Is the Cause of Evil?
 
-In a few places, where obvious errors appeared in the Benziger Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
+In a few places, where obvious errors appeared in the Benziger
+Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
 
 This electronic edition also differs from the Benziger Brothers edition in the following details (as well as the obvious lack of the original page numbers and headers):
 
@@ -233,11 +240,13 @@ Endeavoring to avoid these and other like faults, we shall try, by God's help, t
 
 SUMMA THEOLOGICA
 
-FIRST PART ["I," "Prima Pars"] _______________________
+FIRST PART
+["I," "Prima Pars"] _______________________
 
 QUESTION 1
 
-THE NATURE AND EXTENT OF SACRED DOCTRINE (in Ten Articles)
+THE NATURE AND EXTENT OF SACRED DOCTRINE
+(in Ten Articles)
 
 To place our purpose within proper limits, we first endeavor to investigate the nature and extent of this sacred doctrine. Concerning this there are ten points of inquiry:
 
@@ -265,7 +274,8 @@ FIRST ARTICLE [I, Q. 1, Art. 1]
 
 Whether, besides Philosophy, any Further Doctrine Is Required?
 
-Objection 1: It seems that, besides philosophical science, we have no need of any further knowledge. For man should not seek to know what is above reason: "Seek not the things that are too high for thee" (Ecclus. 3:22). But whatever is not above reason is fully treated of in philosophical science. Therefore any other knowledge besides philosophical science is superfluous.
+Objection 1: It seems that, besides philosophical science, we have no need of any further knowledge. For man should not seek to know what is above reason: "Seek not the things that are too high for thee"
+(Ecclus. 3:22). But whatever is not above reason is fully treated of in philosophical science. Therefore any other knowledge besides philosophical science is superfluous.
 
 Obj. 2: Further, knowledge can be concerned only with being, for nothing can be known, save what is true; and all that is, is true. But everything that is, is treated of in philosophical science--even God Himself; so that there is a part of philosophy called theology, or the divine science, as Aristotle has proved (Metaph. vi). Therefore, besides philosophical science, there is no need of any further knowledge.
 
@@ -430,7 +440,8 @@ Whether in Holy Scripture a Word may have Several Senses?
 
 Objection 1: It seems that in Holy Writ a word cannot have several senses, historical or literal, allegorical, tropological or moral, and anagogical. For many different senses in one text produce confusion and deception and destroy all force of argument. Hence no argument, but only fallacies, can be deduced from a multiplicity of propositions. But Holy Writ ought to be able to state the truth without any fallacy. Therefore in it there cannot be several senses to a word.
 
-Obj. 2: Further, Augustine says (De util. cred. iii) that "the Old Testament has a fourfold division as to history, etiology, analogy and allegory." Now these four seem altogether different from the four divisions mentioned in the first objection. Therefore it does not seem fitting to explain the same word of Holy Writ according to the four different senses mentioned above.
+Obj. 2: Further, Augustine says (De util. cred. iii) that "the
+Old Testament has a fourfold division as to history, etiology, analogy and allegory." Now these four seem altogether different from the four divisions mentioned in the first objection. Therefore it does not seem fitting to explain the same word of Holy Writ according to the four different senses mentioned above.
 
 Obj. 3: Further, besides these senses, there is the parabolical, which is not one of these four.
 
@@ -440,14 +451,16 @@ _I answer that,_ The author of Holy Writ is God, in whose power it is to signify
 
 Reply Obj. 1: The multiplicity of these senses does not produce equivocation or any other kind of multiplicity, seeing that these senses are not multiplied because one word signifies several things, but because the things signified by the words can be themselves types of other things. Thus in Holy Writ no confusion results, for all the senses are founded on one--the literal--from which alone can any argument be drawn, and not from those intended in allegory, as Augustine says (Epis. 48). Nevertheless, nothing of Holy Scripture perishes on account of this, since nothing necessary to faith is contained under the spiritual sense which is not elsewhere put forward by the Scripture in its literal sense.
 
-Reply Obj. 2: These three--history, etiology, analogy--are grouped under the literal sense. For it is called history, as Augustine expounds (Epis. 48), whenever anything is simply related; it is called etiology when its cause is assigned, as when Our Lord gave the reason why Moses allowed the putting away of wives--namely, on account of the hardness of men's hearts; it is called analogy whenever the truth of one text of Scripture is shown not to contradict the truth of another. Of these four, allegory alone stands for the three spiritual senses. Thus Hugh of St. Victor (Sacram. iv, 4 Prolog.) includes the anagogical under the allegorical sense, laying down three senses only--the historical, the allegorical, and the tropological.
+Reply Obj. 2: These three--history, etiology, analogy--are grouped under the literal sense. For it is called history, as
+Augustine expounds (Epis. 48), whenever anything is simply related; it is called etiology when its cause is assigned, as when Our Lord gave the reason why Moses allowed the putting away of wives--namely, on account of the hardness of men's hearts; it is called analogy whenever the truth of one text of Scripture is shown not to contradict the truth of another. Of these four, allegory alone stands for the three spiritual senses. Thus Hugh of St. Victor (Sacram. iv, 4 Prolog.) includes the anagogical under the allegorical sense, laying down three senses only--the historical, the allegorical, and the tropological.
 
 Reply Obj. 3: The parabolical sense is contained in the literal, for by words things are signified properly and figuratively.
 Nor is the figure itself, but that which is figured, the literal sense. When Scripture speaks of God's arm, the literal sense is not that God has such a member, but only what is signified by this member, namely operative power. Hence it is plain that nothing false can ever underlie the literal sense of Holy Writ. _______________________
 
 QUESTION 2
 
-THE EXISTENCE OF GOD (In Three Articles)
+THE EXISTENCE OF GOD
+(In Three Articles)
 
 Because the chief aim of sacred doctrine is to teach the knowledge of God, not only as He is in Himself, but also as He is the beginning of things and their last end, and especially of rational creatures, as is clear from what has been already said, therefore, in our endeavor to expound this science, we shall treat:
 
@@ -519,7 +532,8 @@ _On the contrary,_ The Apostle says: "The invisible things of Him are clearly se
 
 _I answer that,_ Demonstration can be made in two ways: One is through the cause, and is called _a priori,_ and this is to argue from what is prior absolutely. The other is through the effect, and is called a demonstration _a posteriori_; this is to argue from what is prior relatively only to us. When an effect is better known to us than its cause, from the effect we proceed to the knowledge of the cause. And from every effect the existence of its proper cause can be demonstrated, so long as its effects are better known to us; because since every effect depends upon its cause, if the effect exists, the cause must pre-exist. Hence the existence of God, in so far as it is not self-evident to us, can be demonstrated from those of His effects which are known to us.
 
-Reply Obj. 1: The existence of God and other like truths about God, which can be known by natural reason, are not articles of faith, but are preambles to the articles; for faith presupposes natural knowledge, even as grace presupposes nature, and perfection supposes something that can be perfected. Nevertheless, there is nothing to prevent a man, who cannot grasp a proof, accepting, as a matter of faith, something which in itself is capable of being scientifically known and demonstrated.
+Reply Obj. 1: The existence of God and other like truths about
+God, which can be known by natural reason, are not articles of faith, but are preambles to the articles; for faith presupposes natural knowledge, even as grace presupposes nature, and perfection supposes something that can be perfected. Nevertheless, there is nothing to prevent a man, who cannot grasp a proof, accepting, as a matter of faith, something which in itself is capable of being scientifically known and demonstrated.
 
 Reply Obj. 2: When the existence of a cause is demonstrated from an effect, this effect takes the place of the definition of the cause in proof of the cause's existence. This is especially the case in regard to God, because, in order to prove the existence of anything, it is necessary to accept as a middle term the meaning of the word, and not its essence, for the question of its essence follows on the question of its existence. Now the names given to God are derived from His effects; consequently, in demonstrating the existence of God from His effects, we may take for the middle term the meaning of the word "God".
 
@@ -561,7 +575,8 @@ Reply Obj. 2: Since nature works for a determinate end under the direction of a 
 
 QUESTION 3
 
-OF THE SIMPLICITY OF GOD (In Eight Articles)
+OF THE SIMPLICITY OF GOD
+(In Eight Articles)
 
 When the existence of a thing has been ascertained there remains the further question of the manner of its existence, in order that we may know its essence. Now, because we cannot know what God is, but rather what He is not, we have no means for considering how God is, but rather how He is not.
 
@@ -605,7 +620,8 @@ Objection 1: It seems that God is a body. For a body is that which has the three
 Obj. 2: Further, everything that has figure is a body, since figure is a quality of quantity. But God seems to have figure, for it is written: "Let us make man to our image and likeness" (Gen. 1:26).
 Now a figure is called an image, according to the text: "Who being the brightness of His glory and the figure," i.e. the image, "of His substance" (Heb. 1:3). Therefore God is a body.
 
-Obj. 3: Further, whatever has corporeal parts is a body. Now Scripture attributes corporeal parts to God. "Hast thou an arm like God?" (Job 40:4); and "The eyes of the Lord are upon the just" (Ps. 33:16); and "The right hand of the Lord hath wrought strength" (Ps. 117:16). Therefore God is a body.
+Obj. 3: Further, whatever has corporeal parts is a body. Now
+Scripture attributes corporeal parts to God. "Hast thou an arm like God?" (Job 40:4); and "The eyes of the Lord are upon the just" (Ps. 33:16); and "The right hand of the Lord hath wrought strength" (Ps. 117:16). Therefore God is a body.
 
 Obj. 4: Further, posture belongs only to bodies. But something which supposes posture is said of God in the Scriptures: "I saw the Lord sitting" (Isa. 6:1), and "He standeth up to judge" (Isa. 3:13).
 Therefore God is a body.
@@ -625,11 +641,13 @@ Reply Obj. 1: As we have said above (Q. 1, A. 9), Holy Writ puts before us spiri
 Reply Obj. 2: Man is said to be after the image of God, not as regards his body, but as regards that whereby he excels other animals.
 Hence, when it is said, "Let us make man to our image and likeness", it is added, "And let him have dominion over the fishes of the sea" (Gen. 1:26). Now man excels all animals by his reason and intelligence; hence it is according to his intelligence and reason, which are incorporeal, that man is said to be according to the image of God.
 
-Reply Obj. 3: Corporeal parts are attributed to God in Scripture on account of His actions, and this is owing to a certain parallel. For instance the act of the eye is to see; hence the eye attributed to God signifies His power of seeing intellectually, not sensibly; and so on with the other parts.
+Reply Obj. 3: Corporeal parts are attributed to God in
+Scripture on account of His actions, and this is owing to a certain parallel. For instance the act of the eye is to see; hence the eye attributed to God signifies His power of seeing intellectually, not sensibly; and so on with the other parts.
 
 Reply Obj. 4: Whatever pertains to posture, also, is only attributed to God by some sort of parallel. He is spoken of as sitting, on account of His unchangeableness and dominion; and as standing, on account of His power of overcoming whatever withstands Him.
 
-Reply Obj. 5: We draw near to God by no corporeal steps, since He is everywhere, but by the affections of our soul, and by the actions of that same soul do we withdraw from Him; thus, to draw near to or to withdraw signifies merely spiritual actions based on the metaphor of local motion. _______________________
+Reply Obj. 5: We draw near to God by no corporeal steps, since
+He is everywhere, but by the affections of our soul, and by the actions of that same soul do we withdraw from Him; thus, to draw near to or to withdraw signifies merely spiritual actions based on the metaphor of local motion. _______________________
 
 SECOND ARTICLE [I, Q. 3, Art. 2]
 
@@ -698,7 +716,8 @@ Whether God Is Contained in a Genus?
 
 Objection 1: It seems that God is contained in a genus. For a substance is a being that subsists of itself. But this is especially true of God. Therefore God is in a genus of substance.
 
-Obj. 2: Further, nothing can be measured save by something of its own genus; as length is measured by length and numbers by number. But God is the measure of all substances, as the Commentator shows (Metaph. x). Therefore God is in the genus of substance.
+Obj. 2: Further, nothing can be measured save by something of its own genus; as length is measured by length and numbers by number. But God is the measure of all substances, as the Commentator shows
+(Metaph. x). Therefore God is in the genus of substance.
 
 _On the contrary,_ In the mind, genus is prior to what it contains. But nothing is prior to God either really or mentally. Therefore God is not in any genus.
 
@@ -766,12 +785,14 @@ Reply Obj. 1: The Godhead is called the being of all things, as their efficient 
 
 Reply Obj. 2: The Word is an exemplar form; but not a form that is part of a compound.
 
-Reply Obj. 3: Simple things do not differ by added differences--for this is the property of compounds. Thus man and horse differ by their differences, rational and irrational; which differences, however, do not differ from each other by other differences. Hence, to be quite accurate, it is better to say that they are, not different, but diverse. Hence, according to the Philosopher (Metaph. x), "things which are diverse are absolutely distinct, but things which are different differ by something."
+Reply Obj. 3: Simple things do not differ by added differences--for this is the property of compounds. Thus man and horse differ by their differences, rational and irrational; which differences, however, do not differ from each other by other differences. Hence, to be quite accurate, it is better to say that they are, not different, but diverse. Hence, according to the
+Philosopher (Metaph. x), "things which are diverse are absolutely distinct, but things which are different differ by something."
 Therefore, strictly speaking, primary matter and God do not differ, but are by their very being, diverse. Hence it does not follow they are the same. _______________________
 
 QUESTION 4
 
-THE PERFECTION OF GOD (In Three Articles)
+THE PERFECTION OF GOD
+(In Three Articles)
 
 Having considered the divine simplicity, we treat next of God's perfection. Now because everything in so far as it is perfect is called good, we shall speak first of the divine perfection; secondly of the divine goodness.
 
@@ -851,7 +872,8 @@ Reply Obj. 4: Although it may be admitted that creatures are in some sort like G
 
 QUESTION 5
 
-OF GOODNESS IN GENERAL (In Six Articles)
+OF GOODNESS IN GENERAL
+(In Six Articles)
 
 We next consider goodness: First, goodness in general. Secondly, the goodness of God.
 
@@ -955,7 +977,8 @@ Nom. iv), "Goodness is praised as beauty." But beauty has the aspect of a formal
 Obj. 2: Further, goodness is self-diffusive; for Dionysius says (Div. Nom. iv) that goodness is that whereby all things subsist, and are. But to be self-giving implies the aspect of an efficient cause.
 Therefore goodness has the aspect of an efficient cause.
 
-Obj. 3: Further, Augustine says (De Doctr. Christ. i, 31) that "we exist because God is good." But we owe our existence to God as the efficient cause. Therefore goodness implies the aspect of an efficient cause.
+Obj. 3: Further, Augustine says (De Doctr. Christ. i, 31) that
+"we exist because God is good." But we owe our existence to God as the efficient cause. Therefore goodness implies the aspect of an efficient cause.
 
 _On the contrary,_ The Philosopher says (Phys. ii) that "that is to be considered as the end and the good of other things, for the sake of which something is." Therefore goodness has the aspect of a final cause.
 
@@ -1019,7 +1042,8 @@ Reply Obj. 3: Goodness is not divided into these three as something univocal to 
 
 QUESTION 6
 
-THE GOODNESS OF GOD (In Four Articles)
+THE GOODNESS OF GOD
+(In Four Articles)
 
 We next consider the goodness of God; under which head there are four points of inquiry:
 
@@ -1113,7 +1137,8 @@ _______________________
 
 QUESTION 7
 
-THE INFINITY OF GOD (In Four Articles)
+THE INFINITY OF GOD
+(In Four Articles)
 
 After considering the divine perfection we must consider the divine infinity, and God's existence in things: for God is everywhere, and in all things, inasmuch as He is boundless and infinite.
 
@@ -1232,7 +1257,8 @@ Reply Obj. 3: Although the supposition of some things does not preclude the supp
 
 QUESTION 8
 
-THE EXISTENCE OF GOD IN THINGS (In Four Articles)
+THE EXISTENCE OF GOD IN THINGS
+(In Four Articles)
 
 Since it evidently belongs to the infinite to be present everywhere, and in all things, we now consider whether this belongs to God; and concerning this there arise four points of inquiry:
 
@@ -1252,7 +1278,8 @@ Whether God Is in All Things?
 Objection 1: It seems that God is not in all things. For what is above all things is not in all things. But God is above all, according to the Psalm (Ps. 112:4), "The Lord is high above all nations," etc.
 Therefore God is not in all things.
 
-Obj. 2: Further, what is in anything is thereby contained. Now God is not contained by things, but rather does He contain them.
+Obj. 2: Further, what is in anything is thereby contained. Now
+God is not contained by things, but rather does He contain them.
 Therefore God is not in things but things are rather in Him. Hence Augustine says (Octog. Tri. Quaest. qu. 20), that "in Him things are, rather than He is in any place."
 
 Obj. 3: Further, the more powerful an agent is, the more extended is its action. But God is the most powerful of all agents. Therefore His action can extend to things which are far removed from Him; nor is it necessary that He should be in all things.
@@ -1278,7 +1305,8 @@ SECOND ARTICLE [I, Q. 8, Art. 2]
 
 Whether God Is Everywhere?
 
-Objection 1: It seems that God is not everywhere. For to be everywhere means to be in every place. But to be in every place does not belong to God, to Whom it does not belong to be in place at all; for "incorporeal things," as Boethius says (De Hebdom.), "are not in a place." Therefore God is not everywhere.
+Objection 1: It seems that God is not everywhere. For to be everywhere means to be in every place. But to be in every place does not belong to God, to Whom it does not belong to be in place at all; for
+"incorporeal things," as Boethius says (De Hebdom.), "are not in a place." Therefore God is not everywhere.
 
 Obj. 2: Further, the relation of time to succession is the same as the relation of place to permanence. But one indivisible part of action or movement cannot exist in different times; therefore neither can one indivisible part in the genus of permanent things be in every place. Now the divine being is not successive but permanent. Therefore God is not in many places; and thus He is not everywhere.
 
@@ -1313,7 +1341,8 @@ _On the contrary,_ A gloss on the Canticle of Canticles (5) says that, "God by a
 _I answer that,_ God is said to be in a thing in two ways; in one way after the manner of an efficient cause; and thus He is in all things created by Him; in another way he is in things as the object of operation is in the operator; and this is proper to the operations of the soul, according as the thing known is in the one who knows; and the thing desired in the one desiring. In this second way God is especially in the rational creature which knows and loves Him actually or habitually. And because the rational creature possesses this prerogative by grace, as will be shown later (Q. 12). He is said to be thus in the saints by grace.
 
 But how He is in other things created by Him, may be considered from human affairs. A king, for example, is said to be in the whole kingdom by his power, although he is not everywhere present. Again a thing is said to be by its presence in other things which are subject to its inspection; as things in a house are said to be present to anyone, who nevertheless may not be in substance in every part of the house.
-Lastly, a thing is said to be by way of substance or essence in that place in which its substance may be. Now there were some (the Manichees) who said that spiritual and incorporeal things were subject to the divine power; but that visible and corporeal things were subject to the power of a contrary principle. Therefore against these it is necessary to say that God is in all things by His power.
+Lastly, a thing is said to be by way of substance or essence in that place in which its substance may be. Now there were some (the
+Manichees) who said that spiritual and incorporeal things were subject to the divine power; but that visible and corporeal things were subject to the power of a contrary principle. Therefore against these it is necessary to say that God is in all things by His power.
 
 But others, though they believed that all things were subject to the divine power, still did not allow that divine providence extended to these inferior bodies, and in the person of these it is said, "He walketh about the poles of the heavens; and He doth not consider our things [*Vulg.: 'He doth not consider . . . and He walketh,' etc.]"
 (Job 22:14). Against these it is necessary to say that God is in all things by His presence.
@@ -1365,7 +1394,8 @@ Reply Obj. 6: When it is said that the soul sees anywhere, this can be taken in 
 
 QUESTION 9
 
-THE IMMUTABILITY OF GOD (In Two Articles)
+THE IMMUTABILITY OF GOD
+(In Two Articles)
 
 We next consider God's immutability, and His eternity following on His immutability. On the immutability of God there are two points of inquiry:
 
@@ -1390,7 +1420,8 @@ _I answer that,_ From what precedes, it is shown that God is altogether immutabl
 Secondly, because everything which is moved, remains as it was in part, and passes away in part; as what is moved from whiteness to blackness, remains the same as to substance; thus in everything which is moved, there is some kind of composition to be found. But it has been shown above (Q. 3, A. 7) that in God there is no composition, for He is altogether simple. Hence it is manifest that God cannot be moved. Thirdly, because everything which is moved acquires something by its movement, and attains to what it had not attained previously.
 But since God is infinite, comprehending in Himself all the plenitude of perfection of all being, He cannot acquire anything new, nor extend Himself to anything whereto He was not extended previously. Hence movement in no way belongs to Him. So, some of the ancients, constrained, as it were, by the truth, decided that the first principle was immovable.
 
-Reply Obj. 1: Augustine there speaks in a similar way to Plato, who said that the first mover moves Himself; calling every operation a movement, even as the acts of understanding, and willing, and loving, are called movements. Therefore because God understands and loves Himself, in that respect they said that God moves Himself, not, however, as movement and change belong to a thing existing in potentiality, as we now speak of change and movement.
+Reply Obj. 1: Augustine there speaks in a similar way to
+Plato, who said that the first mover moves Himself; calling every operation a movement, even as the acts of understanding, and willing, and loving, are called movements. Therefore because God understands and loves Himself, in that respect they said that God moves Himself, not, however, as movement and change belong to a thing existing in potentiality, as we now speak of change and movement.
 
 Reply Obj. 2: Wisdom is called mobile by way of similitude, according as it diffuses its likeness even to the outermost of things; for nothing can exist which does not proceed from the divine wisdom by way of some kind of imitation, as from the first effective and formal principle; as also works of art proceed from the wisdom of the artist.
 And so in the same way, inasmuch as the similitude of the divine wisdom proceeds in degrees from the highest things, which participate more fully of its likeness, to the lowest things which participate of it in a lesser degree, there is said to be a kind of procession and movement of the divine wisdom to things; as when we say that the sun proceeds to the earth, inasmuch as the ray of light touches the earth.
@@ -1410,10 +1441,12 @@ Obj. 3: Further, everything which is mutable is variable. But forms are invariab
 
 _On the contrary,_ Augustine says (De Nat. Boni. i), "God alone is immutable; and whatever things He has made, being from nothing, are mutable."
 
-_I answer that,_ God alone is altogether immutable; whereas every creature is in some way mutable. Be it known therefore that a mutable thing can be called so in two ways: by a power in itself; and by a power possessed by another. For all creatures before they existed, were possible, not by any created power, since no creature is eternal, but by the divine power alone, inasmuch as God could produce them into existence. Thus, as the production of a thing into existence depends on the will of God, so likewise it depends on His will that things should be preserved; for He does not preserve them otherwise than by ever giving them existence; hence if He took away His action from them, all things would be reduced to nothing, as appears from Augustine (Gen. ad lit. iv, 12). Therefore as it was in the Creator's power to produce them before they existed in themselves, so likewise it is in the Creator's power when they exist in themselves to bring them to nothing. In this way therefore, by the power of another--namely, of God--they are mutable, inasmuch as they are producible from nothing by Him, and are by Him reducible from existence to non-existence.
+_I answer that,_ God alone is altogether immutable; whereas every creature is in some way mutable. Be it known therefore that a mutable thing can be called so in two ways: by a power in itself; and by a power possessed by another. For all creatures before they existed, were possible, not by any created power, since no creature is eternal, but by the divine power alone, inasmuch as God could produce them into existence. Thus, as the production of a thing into existence depends on the will of God, so likewise it depends on His will that things should be preserved; for He does not preserve them otherwise than by ever giving them existence; hence if He took away His action from them, all things would be reduced to nothing, as appears from
+Augustine (Gen. ad lit. iv, 12). Therefore as it was in the Creator's power to produce them before they existed in themselves, so likewise it is in the Creator's power when they exist in themselves to bring them to nothing. In this way therefore, by the power of another--namely, of God--they are mutable, inasmuch as they are producible from nothing by Him, and are by Him reducible from existence to non-existence.
 
 If, however, a thing is called mutable by a power in itself, thus also in some manner every creature is mutable. For every creature has a twofold power, active and passive; and I call that power passive which enables anything to attain its perfection either in being, or in attaining to its end. Now if the mutability of a thing be considered according to its power for being, in that way all creatures are not mutable, but those only in which what is potential in them is consistent with non-being. Hence, in the inferior bodies there is mutability both as regards substantial being, inasmuch as their matter can exist with privation of their substantial form, and also as regards their accidental being, supposing the subject to coexist with privation of accident; as, for example, this subject _man_ can exist with _not-whiteness_ and can therefore be changed from white to not-white. But supposing the accident to be such as to follow on the essential principles of the subject, then the privation of such an accident cannot coexist with the subject. Hence the subject cannot be changed as regards that kind of accident; as, for example, snow cannot be made black. Now in the celestial bodies matter is not consistent with privation of form, because the form perfects the whole potentiality of the matter; therefore these bodies are not mutable as to substantial being, but only as to locality, because the subject is consistent with privation of this or that place. On the other hand incorporeal substances, being subsistent forms which, although with respect to their own existence are as potentiality to act, are not consistent with the privation of this act; forasmuch as existence is consequent upon form, and nothing corrupts except it lose its form.
-Hence in the form itself there is no power to non-existence; and so these kinds of substances are immutable and invariable as regards their existence. Wherefore Dionysius says (Div. Nom. iv) that "intellectual created substances are pure from generation and from every variation, as also are incorporeal and immaterial substances."
+Hence in the form itself there is no power to non-existence; and so these kinds of substances are immutable and invariable as regards their existence. Wherefore Dionysius says (Div. Nom. iv) that
+"intellectual created substances are pure from generation and from every variation, as also are incorporeal and immaterial substances."
 Still, there remains in them a twofold mutability: one as regards their potentiality to their end; and in that way there is in them a mutability according to choice from good to evil, as Damascene says (De Fide ii, 3,4); the other as regards place, inasmuch as by their finite power they attain to certain fresh places--which cannot be said of God, who by His infinity fills all places, as was shown above (Q. 8, A. 2).
 
 Thus in every creature there is a potentiality to change either as regards substantial being as in the case of things corruptible; or as regards locality only, as in the case of the celestial bodies; or as regards the order to their end, and the application of their powers to divers objects, as in the case with the angels; and universally all creatures generally are mutable by the power of the Creator, in Whose power is their existence and non-existence. Hence since God is in none of these ways mutable, it belongs to Him alone to be altogether immutable.
@@ -1426,7 +1459,8 @@ Reply Obj. 3: Forms are called invariable, forasmuch as they cannot be subjects 
 
 QUESTION 10
 
-THE ETERNITY OF GOD (In Six Articles)
+THE ETERNITY OF GOD
+(In Six Articles)
 
 We must now consider the eternity of God, concerning which arise six points of inquiry:
 
@@ -1446,7 +1480,8 @@ FIRST ARTICLE [I, Q. 10, Art. 1]
 
 Whether This Is a Good Definition of Eternity, "The Simultaneously-Whole and Perfect Possession of Interminable Life"?
 
-Objection 1: It seems that the definition of eternity given by Boethius (De Consol. v) is not a good one: "Eternity is the simultaneously-whole and perfect possession of interminable life." For the word "interminable" is a negative one. But negation only belongs to what is defective, and this does not belong to eternity. Therefore in the definition of eternity the word "interminable" ought not to be found.
+Objection 1: It seems that the definition of eternity given by
+Boethius (De Consol. v) is not a good one: "Eternity is the simultaneously-whole and perfect possession of interminable life." For the word "interminable" is a negative one. But negation only belongs to what is defective, and this does not belong to eternity. Therefore in the definition of eternity the word "interminable" ought not to be found.
 
 Obj. 2: Further, eternity signifies a certain kind of duration.
 But duration regards existence rather than life. Therefore the word "life" ought not to come into the definition of eternity; but rather the word "existence."
@@ -1512,7 +1547,8 @@ Whether to Be Eternal Belongs to God Alone?
 
 Objection 1: It seems that it does not belong to God alone to be eternal. For it is written that "those who instruct many to justice," shall be "as stars unto perpetual eternities [*Douay: 'for all eternity']" (Dan. 12:3). Now if God alone were eternal, there could not be many eternities. Therefore God alone is not the only eternal.
 
-Obj. 2: Further, it is written "Depart, ye cursed into eternal [Douay: 'everlasting'] fire" (Matt. 25:41). Therefore God is not the only eternal.
+Obj. 2: Further, it is written "Depart, ye cursed into eternal
+[Douay: 'everlasting'] fire" (Matt. 25:41). Therefore God is not the only eternal.
 
 Obj. 3: Further, every necessary thing is eternal. But there are many necessary things; as, for instance, all principles of demonstration and all demonstrative propositions. Therefore God is not the only eternal.
 
@@ -1557,7 +1593,8 @@ The Difference of Aeviternity and Time
 
 Objection 1: It seems that aeviternity is the same as time. For Augustine says (Gen. ad lit. viii, 20, 22, 23), that "God moves the spiritual through time." But aeviternity is said to be the measure of spiritual substances. Therefore time is the same as aeviternity.
 
-Obj. 2: Further, it is essential to time to have "before" and "after"; but it is essential to eternity to be simultaneously whole, as was shown above in the first article. Now aeviternity is not eternity; for it is written (Ecclus. 1:1) that eternal "Wisdom is before age." Therefore it is not simultaneously whole but has "before" and "after"; and thus it is the same as time.
+Obj. 2: Further, it is essential to time to have "before" and
+"after"; but it is essential to eternity to be simultaneously whole, as was shown above in the first article. Now aeviternity is not eternity; for it is written (Ecclus. 1:1) that eternal "Wisdom is before age." Therefore it is not simultaneously whole but has "before" and "after"; and thus it is the same as time.
 
 Obj. 3: Further, if there is no "before" and "after" in aeviternity, it follows that in aeviternal things there is no difference between being, having been, or going to be. Since then it is impossible for aeviternal things not to have been, it follows that it is impossible for them not to be in the future; which is false, since God can reduce them to nothing.
 
@@ -1568,8 +1605,10 @@ _On the contrary,_ Boethius says (De Consol. iii) "Who commandest time to be sep
 _I answer that,_ Aeviternity differs from time, and from eternity, as the mean between them both. This difference is explained by some to consist in the fact that eternity has neither beginning nor end, aeviternity, a beginning but no end, and time both beginning and end.
 This difference, however, is but an accidental one, as was shown above, in the preceding article; because even if aeviternal things had always been, and would always be, as some think, and even if they might sometimes fail to be, which is possible to God to allow; even granted this, aeviternity would still be distinguished from eternity, and from time.
 
-Others assign the difference between these three to consist in the fact that eternity has no "before" and "after"; but that time has both, together with innovation and veteration; and that aeviternity has "before" and "after" without innovation and veteration. This theory, however, involves a contradiction; which manifestly appears if innovation and veteration be referred to the measure itself. For since "before" and "after" of duration cannot exist together, if aeviternity has "before" and "after," it must follow that with the receding of the first part of aeviternity, the after part of aeviternity must newly appear; and thus innovation would occur in aeviternity itself, as it does in time. And if they be referred to the things measured, even then an incongruity would follow. For a thing which exists in time grows old with time, because it has a changeable existence, and from the changeableness of a thing measured, there follows "before" and "after" in the measure, as is clear from _Physic._ iv. Therefore the fact that an aeviternal thing is neither inveterate, nor subject to innovation, comes from its changelessness; and consequently its measure does not contain "before" and "after." We say then that since eternity is the measure of a permanent being, in so far as anything recedes from permanence of being, it recedes from eternity. Now some things recede from permanence of being, so that their being is subject to change, or consists in change; and these things are measured by time, as are all movements, and also the being of all things corruptible. But others recede less from permanence of being, forasmuch as their being neither consists in change, nor is the subject of change; nevertheless they have change annexed to them either actually or potentially. This appears in the heavenly bodies, the substantial being of which is unchangeable; and yet with unchangeable being they have changeableness of place. The same applies to the angels, who have an unchangeable being as regards their nature with changeableness as regards choice; moreover they have changeableness of intelligence, of affections and of places in their own degree.
-Therefore these are measured by aeviternity which is a mean between eternity and time. But the being that is measured by eternity is not changeable, nor is it annexed to change. In this way time has "before" and "after"; aeviternity in itself has no "before" and "after," which can, however, be annexed to it; while eternity has neither "before" nor "after," nor is it compatible with such at all.
+Others assign the difference between these three to consist in the fact that eternity has no "before" and "after"; but that time has both, together with innovation and veteration; and that aeviternity has "before" and "after" without innovation and veteration. This theory, however, involves a contradiction; which manifestly appears if innovation and veteration be referred to the measure itself. For since "before" and "after" of duration cannot exist together, if aeviternity has "before" and "after," it must follow that with the receding of the first part of aeviternity, the after part of aeviternity must newly appear; and thus innovation would occur in aeviternity itself, as it does in time. And if they be referred to the things measured, even then an incongruity would follow. For a thing which exists in time grows old with time, because it has a changeable existence, and from the changeableness of a thing measured, there follows "before" and "after" in the measure, as is clear from _Physic._ iv. Therefore the fact that an aeviternal thing is neither inveterate, nor subject to innovation, comes from its changelessness; and consequently its measure does not contain
+"before" and "after." We say then that since eternity is the measure of a permanent being, in so far as anything recedes from permanence of being, it recedes from eternity. Now some things recede from permanence of being, so that their being is subject to change, or consists in change; and these things are measured by time, as are all movements, and also the being of all things corruptible. But others recede less from permanence of being, forasmuch as their being neither consists in change, nor is the subject of change; nevertheless they have change annexed to them either actually or potentially. This appears in the heavenly bodies, the substantial being of which is unchangeable; and yet with unchangeable being they have changeableness of place. The same applies to the angels, who have an unchangeable being as regards their nature with changeableness as regards choice; moreover they have changeableness of intelligence, of affections and of places in their own degree.
+Therefore these are measured by aeviternity which is a mean between eternity and time. But the being that is measured by eternity is not changeable, nor is it annexed to change. In this way time has
+"before" and "after"; aeviternity in itself has no "before" and "after," which can, however, be annexed to it; while eternity has neither "before" nor "after," nor is it compatible with such at all.
 
 Reply Obj. 1: Spiritual creatures as regards successive affections and intelligences are measured by time. Hence also Augustine says (Gen. ad lit. viii, 20, 22, 23) that to be moved through time, is to be moved by affections. But as regards their nature they are measured by aeviternity; whereas as regards the vision of glory, they have a share of eternity.
 
@@ -1600,7 +1639,8 @@ _I answer that,_ A twofold opinion exists on this subject. Some say there is onl
 Now some say that there is only one time for temporal things, forasmuch as one number exists for all things numbered; as time is a number, according to the Philosopher (Physic. iv). This, however, is not a sufficient reason; because time is not a number abstracted from the thing numbered, but existing in the thing numbered; otherwise it would not be continuous; for ten ells of cloth are continuous not by reason of the number, but by reason of the thing numbered. Now number as it exists in the thing numbered, is not the same for all; but it is different for different things. Hence, others assert that the unity of eternity as the principle of all duration is the cause of the unity of time. Thus all durations are one in that view, in the light of their principle, but are many in the light of the diversity of things receiving duration from the influx of the first principle. On the other hand others assign primary matter as the cause why time is one; as it is the first subject of movement, the measure of which is time. Neither of these reasons, however, is sufficient; forasmuch as things which are one in principle, or in subject, especially if distant, are not one absolutely, but accidentally. Therefore the true reason why time is one, is to be found in the oneness of the first movement by which, since it is most simple, all other movements are measured. Therefore time is referred to that movement, not only as a measure is to the thing measured, but also as accident is to subject; and thus receives unity from it.
 Whereas to other movements it is compared only as the measure is to the thing measured. Hence it is not multiplied by their multitude, because by one separate measure many things can be measured.
 
-This being established, we must observe that a twofold opinion existed concerning spiritual substances. Some said that all proceeded from God in a certain equality, as Origen said (Peri Archon. i); or at least many of them, as some others thought. Others said that all spiritual substances proceeded from God in a certain degree and order; and Dionysius (Coel. Hier. x) seems to have thought so, when he said that among spiritual substances there are the first, the middle and the last; even in one order of angels. Now according to the first opinion, it must be said that there are many aeviternities as there are many aeviternal things of first degree. But according to the second opinion, it would be necessary to say that there is one aeviternity only; because since each thing is measured by the most simple element of its genus, it must be that the existence of all aeviternal things should be measured by the existence of the first aeviternal thing, which is all the more simple the nearer it is to the first. Wherefore because the second opinion is truer, as will be shown later (Q. 47, A. 2); we concede at present that there is only one aeviternity.
+This being established, we must observe that a twofold opinion existed concerning spiritual substances. Some said that all proceeded from God in a certain equality, as Origen said (Peri Archon. i); or at least many of them, as some others thought. Others said that all spiritual substances proceeded from God in a certain degree and order; and Dionysius (Coel. Hier. x) seems to have thought so, when he said that among spiritual substances there are the first, the middle and the last; even in one order of angels. Now according to the first opinion, it must be said that there are many aeviternities as there are many aeviternal things of first degree. But according to the second opinion, it would be necessary to say that there is one aeviternity only; because since each thing is measured by the most simple element of its genus, it must be that the existence of all aeviternal things should be measured by the existence of the first aeviternal thing, which is all the more simple the nearer it is to the first. Wherefore because the second opinion is truer, as will be shown later
+(Q. 47, A. 2); we concede at present that there is only one aeviternity.
 
 Reply Obj. 1: Aeviternity is sometimes taken for age, that is, a space of a thing's duration; and thus we say many aeviternities when we mean ages.
 
@@ -1612,7 +1652,8 @@ Reply Obj. 4: For things to be measured by one, it is not necessary that the one
 
 QUESTION 11
 
-THE UNITY OF GOD (In Four Articles)
+THE UNITY OF GOD
+(In Four Articles)
 
 After the foregoing, we consider the divine unity; concerning which there are four points of inquiry:
 
@@ -1641,13 +1682,15 @@ _On the contrary,_ Dionysius says (Div. Nom. 5, ult.): "Nothing which exists is 
 _I answer that,_ "One" does not add any reality to "being"; but is only a negation of division; for "one" means undivided "being." This is the very reason why "one" is the same as "being." Now every being is either simple or compound. But what is simple is undivided, both actually and potentially. Whereas what is compound, has not being whilst its parts are divided, but after they make up and compose it.
 Hence it is manifest that the being of anything consists in undivision; and hence it is that everything guards its unity as it guards its being.
 
-Reply Obj. 1: Some, thinking that the "one" convertible with "being" is the same as the "one" which is the principle of number, were divided into contrary opinions. Pythagoras and Plato, seeing that the "one" convertible with "being" did not add any reality to "being," but signified the substance of "being" as undivided, thought that the same applied to the "one" which is the principle of number. And because number is composed of unities, they thought that numbers were the substances of all things. Avicenna, however, on the contrary, considering that "one" which is the principle of number, added a reality to the substance of "being" (otherwise number made of unities would not be a species of quantity), thought that the "one" convertible with "being" added a reality to the substance of beings; as "white" to "man." This, however, is manifestly false, inasmuch as each thing is "one" by its substance. For if a thing were "one" by anything else but by its substance, since this again would be "one," supposing it were again "one" by another thing, we should be driven on to infinity. Hence we must adhere to the former statement; therefore we must say that the "one" which is convertible with "being," does not add a reality to being; but that the "one" which is the principle of number, does add a reality to "being," belonging to the genus of quantity.
+Reply Obj. 1: Some, thinking that the "one" convertible with "being" is the same as the "one" which is the principle of number, were divided into contrary opinions. Pythagoras and Plato, seeing that the "one" convertible with "being" did not add any reality to "being," but signified the substance of "being" as undivided, thought that the same applied to the "one" which is the principle of number. And because number is composed of unities, they thought that numbers were the substances of all things. Avicenna, however, on the contrary, considering that "one" which is the principle of number, added a reality to the substance of "being" (otherwise number made of unities would not be a species of quantity), thought that the "one" convertible with "being" added a reality to the substance of beings; as "white" to "man." This, however, is manifestly false, inasmuch as each thing is "one" by its substance. For if a thing were "one" by anything else but by its substance, since this again would be "one," supposing it were again "one" by another thing, we should be driven on to infinity. Hence we must adhere to the former statement; therefore we must say that the "one" which is convertible with
+"being," does not add a reality to being; but that the "one" which is the principle of number, does add a reality to "being," belonging to the genus of quantity.
 
 Reply Obj. 2: There is nothing to prevent a thing which in one way is divided, from being another way undivided; as what is divided in number, may be undivided in species; thus it may be that a thing is in one way "one," and in another way "many." Still, if it is absolutely undivided, either because it is so according to what belongs to its essence, though it may be divided as regards what is outside its essence, as what is one in subject may have many accidents; or because it is undivided actually, and divided potentially, as what is "one" in the whole, and is "many" in parts; in such a case a thing will be "one" absolutely and "many" accidentally. On the other hand, if it be undivided accidentally, and divided absolutely, as if it were divided in essence and undivided in idea or in principle or cause, it will be "many" absolutely and "one" accidentally; as what are "many" in number and "one" in species or "one" in principle. Hence in that way, being is divided by "one" and by "many"; as it were by "one" absolutely and by "many" accidentally.
 For multitude itself would not be contained under "being," unless it were in some way contained under "one." Thus Dionysius says (Div.
 Nom., cap. ult.) that "there is no kind of multitude that is not in a way one. But what are many in their parts, are one in their whole; and what are many in accidents, are one in subject; and what are many in number, are one in species; and what are many in species, are one in genus; and what are many in processions, are one in principle."
 
-Reply Obj. 3: It does not follow that it is nugatory to say "being" is "one"; forasmuch as "one" adds an idea to "being." _______________________
+Reply Obj. 3: It does not follow that it is nugatory to say
+"being" is "one"; forasmuch as "one" adds an idea to "being." _______________________
 
 SECOND ARTICLE [I, Q. 11, Art. 2]
 
@@ -1687,7 +1730,8 @@ Obj. 2: Further, "One," as the principle of number, cannot be predicated of God,
 
 _On the contrary,_ It is written "Hear, O Israel, the Lord our God is one Lord" (Deut. 6:4).
 
-_I answer that,_ It can be shown from these three sources that God is one. First from His simplicity. For it is manifest that the reason why any singular thing is "this particular thing" is because it cannot be communicated to many: since that whereby Socrates is a man, can be communicated to many; whereas, what makes him this particular man, is only communicable to one. Therefore, if Socrates were a man by what makes him to be this particular man, as there cannot be many Socrates, so there could not in that way be many men. Now this belongs to God alone; for God Himself is His own nature, as was shown above (Q. 3, A. 3). Therefore, in the very same way God is God, and He is this God. Impossible is it therefore that many Gods should exist.
+_I answer that,_ It can be shown from these three sources that God is one. First from His simplicity. For it is manifest that the reason why any singular thing is "this particular thing" is because it cannot be communicated to many: since that whereby Socrates is a man, can be communicated to many; whereas, what makes him this particular man, is only communicable to one. Therefore, if Socrates were a man by what makes him to be this particular man, as there cannot be many Socrates, so there could not in that way be many men. Now this belongs to God alone; for God Himself is His own nature, as was shown above
+(Q. 3, A. 3). Therefore, in the very same way God is God, and He is this God. Impossible is it therefore that many Gods should exist.
 
 Secondly, this is proved from the infinity of His perfection. For it was shown above (Q. 4, A. 2) that God comprehends in Himself the whole perfection of being. If then many gods existed, they would necessarily differ from each other. Something therefore would belong to one which did not belong to another. And if this were a privation, one of them would not be absolutely perfect; but if a perfection, one of them would be without it. So it is impossible for many gods to exist. Hence also the ancient philosophers, constrained as it were by truth, when they asserted an infinite principle, asserted likewise that there was only one such principle.
 
@@ -1725,7 +1769,8 @@ Reply Obj. 3: Although every being is _one_ by its substance, still every such s
 
 QUESTION 12
 
-HOW GOD IS KNOWN BY US (In Thirteen Articles)
+HOW GOD IS KNOWN BY US
+(In Thirteen Articles)
 
 As hitherto we have considered God as He is in Himself, we now go on to consider in what manner He is in the knowledge of creatures; concerning which there are thirteen points of inquiry:
 
@@ -1925,7 +1970,8 @@ But no created intellect can attain to that perfect mode of the knowledge of the
 Which thus appears--Everything is knowable according to its actuality. But God, whose being is infinite, as was shown above (Q. 7), is infinitely knowable. Now no created intellect can know God infinitely. For the created intellect knows the Divine essence more or less perfectly in proportion as it receives a greater or lesser light of glory. Since therefore the created light of glory received into any created intellect cannot be infinite, it is clearly impossible for any created intellect to know God in an infinite degree. Hence it is impossible that it should comprehend God.
 
 Reply Obj. 1: "Comprehension" is twofold: in one sense it is taken strictly and properly, according as something is included in the one comprehending; and thus in no way is God comprehended either by intellect, or in any other way; forasmuch as He is infinite and cannot be included in any finite being; so that no finite being can contain Him infinitely, in the degree of His own infinity. In this sense we now take comprehension. But in another sense "comprehension" is taken more largely as opposed to "non-attainment"; for he who attains to anyone is said to comprehend him when he attains to him.
-And in this sense God is comprehended by the blessed, according to the words, "I held him, and I will not let him go" (Cant. 3:4); in this sense also are to be understood the words quoted from the Apostle concerning comprehension. And in this way "comprehension" is one of the three prerogatives of the soul, responding to hope, as vision responds to faith, and fruition responds to charity. For even among ourselves not everything seen is held or possessed, forasmuch as things either appear sometimes afar off, or they are not in our power of attainment. Neither, again, do we always enjoy what we possess; either because we find no pleasure in them, or because such things are not the ultimate end of our desire, so as to satisfy and quell it. But the blessed possess these three things in God; because they see Him, and in seeing Him, possess Him as present, having the power to see Him always; and possessing Him, they enjoy Him as the ultimate fulfilment of desire.
+And in this sense God is comprehended by the blessed, according to the words, "I held him, and I will not let him go" (Cant. 3:4); in this sense also are to be understood the words quoted from the
+Apostle concerning comprehension. And in this way "comprehension" is one of the three prerogatives of the soul, responding to hope, as vision responds to faith, and fruition responds to charity. For even among ourselves not everything seen is held or possessed, forasmuch as things either appear sometimes afar off, or they are not in our power of attainment. Neither, again, do we always enjoy what we possess; either because we find no pleasure in them, or because such things are not the ultimate end of our desire, so as to satisfy and quell it. But the blessed possess these three things in God; because they see Him, and in seeing Him, possess Him as present, having the power to see Him always; and possessing Him, they enjoy Him as the ultimate fulfilment of desire.
 
 Reply Obj. 2: God is called incomprehensible not because anything of Him is not seen; but because He is not seen as perfectly as He is capable of being seen; thus when any demonstrable proposition is known by probable reason only, it does not follow that any part of it is unknown, either the subject, or the predicate, or the composition; but that it is not as perfectly known as it is capable of being known. Hence Augustine, in his definition of comprehension, says the whole is comprehended when it is seen in such a way that nothing of it is hidden from the seer, or when its boundaries can be completely viewed or traced; for the boundaries of a thing are said to be completely surveyed when the end of the knowledge of it is attained.
 
@@ -1946,7 +1992,8 @@ Obj. 4: Further, the rational creature naturally desires to know all things. The
 _On the contrary,_ The angels see the essence of God; and yet do not know all things. For as Dionysius says (Coel. Hier. vii), "the inferior angels are cleansed from ignorance by the superior angels."
 Also they are ignorant of future contingent things, and of secret thoughts; for this knowledge belongs to God alone. Therefore whosoever sees the essence of God, does not know all things.
 
-_I answer that,_ The created intellect, in seeing the divine essence, does not see in it all that God does or can do. For it is manifest that things are seen in God as they are in Him. But all other things are in God as effects are in the power of their cause. Therefore all things are seen in God as an effect is seen in its cause. Now it is clear that the more perfectly a cause is seen, the more of its effects can be seen in it. For whoever has a lofty understanding, as soon as one demonstrative principle is put before him can gather the knowledge of many conclusions; but this is beyond one of a weaker intellect, for he needs things to be explained to him separately. And so an intellect can know all the effects of a cause and the reasons for those effects in the cause itself, if it comprehends the cause wholly. Now no created intellect can comprehend God wholly, as shown above (A. 7). Therefore no created intellect in seeing God can know all that God does or can do, for this would be to comprehend His power; but of what God does or can do any intellect can know the more, the more perfectly it sees God.
+_I answer that,_ The created intellect, in seeing the divine essence, does not see in it all that God does or can do. For it is manifest that things are seen in God as they are in Him. But all other things are in God as effects are in the power of their cause. Therefore all things are seen in God as an effect is seen in its cause. Now it is clear that the more perfectly a cause is seen, the more of its effects can be seen in it. For whoever has a lofty understanding, as soon as one demonstrative principle is put before him can gather the knowledge of many conclusions; but this is beyond one of a weaker intellect, for he needs things to be explained to him separately. And so an intellect can know all the effects of a cause and the reasons for those effects in the cause itself, if it comprehends the cause wholly. Now no created intellect can comprehend God wholly, as shown above
+(A. 7). Therefore no created intellect in seeing God can know all that God does or can do, for this would be to comprehend His power; but of what God does or can do any intellect can know the more, the more perfectly it sees God.
 
 Reply Obj. 1: Gregory speaks as regards the object being sufficient, namely, God, who in Himself sufficiently contains and shows forth all things; but it does not follow that whoever sees God knows all things, for he does not perfectly comprehend Him.
 
@@ -2005,7 +2052,8 @@ Obj. 4: Further, according to Augustine (Gen. ad lit. xii, 24, 25), those things
 
 _On the contrary,_ It is written, "Man shall not see Me, and live" (Ex. 32:20), and a gloss upon this says, "In this mortal life God can be seen by certain images, but not by the likeness itself of His own nature."
 
-_I answer that,_ God cannot be seen in His essence by a mere human being, except he be separated from this mortal life. The reason is because, as was said above (A. 4), the mode of knowledge follows the mode of the nature of the knower. But our soul, as long as we live in this life, has its being in corporeal matter; hence naturally it knows only what has a form in matter, or what can be known by such a form. Now it is evident that the Divine essence cannot be known through the nature of material things. For it was shown above (AA. 2, 9) that the knowledge of God by means of any created similitude is not the vision of His essence. Hence it is impossible for the soul of man in this life to see the essence of God. This can be seen in the fact that the more our soul is abstracted from corporeal things, the more it is capable of receiving abstract intelligible things. Hence in dreams and alienations of the bodily senses divine revelations and foresight of future events are perceived the more clearly. It is not possible, therefore, that the soul in this mortal life should be raised up to the supreme of intelligible objects, i.e. to the divine essence.
+_I answer that,_ God cannot be seen in His essence by a mere human being, except he be separated from this mortal life. The reason is because, as was said above (A. 4), the mode of knowledge follows the mode of the nature of the knower. But our soul, as long as we live in this life, has its being in corporeal matter; hence naturally it knows only what has a form in matter, or what can be known by such a form. Now it is evident that the Divine essence cannot be known through the nature of material things. For it was shown above
+(AA. 2, 9) that the knowledge of God by means of any created similitude is not the vision of His essence. Hence it is impossible for the soul of man in this life to see the essence of God. This can be seen in the fact that the more our soul is abstracted from corporeal things, the more it is capable of receiving abstract intelligible things. Hence in dreams and alienations of the bodily senses divine revelations and foresight of future events are perceived the more clearly. It is not possible, therefore, that the soul in this mortal life should be raised up to the supreme of intelligible objects, i.e. to the divine essence.
 
 Reply Obj. 1: According to Dionysius (Coel. Hier. iv) a man is said in the Scriptures to see God in the sense that certain figures are formed in the senses or imagination, according to some similitude representing in part the divinity. So when Jacob says, "I have seen God face to face," this does not mean the Divine essence, but some figure representing God. And this is to be referred to some high mode of prophecy, so that God seems to speak, though in an imaginary vision; as will later be explained (II-II, Q. 174) in treating of the degrees of prophecy. We may also say that Jacob spoke thus to designate some exalted intellectual contemplation, above the ordinary state.
 
@@ -2066,7 +2114,8 @@ Reply Obj. 3: Faith is a kind of knowledge, inasmuch as the intellect is determi
 
 QUESTION 13
 
-THE NAMES OF GOD (In Twelve Articles)
+THE NAMES OF GOD
+(In Twelve Articles)
 
 After the consideration of those things which belong to the divine knowledge, we now proceed to the consideration of the divine names.
 For everything is named by us according to our knowledge of it.
@@ -2140,7 +2189,8 @@ Others say that these names applied to God signify His relationship towards crea
 Both of these opinions, however, seem to be untrue for three reasons.
 First because in neither of them can a reason be assigned why some names more than others are applied to God. For He is assuredly the cause of bodies in the same way as He is the cause of good things; therefore if the words "God is good," signified no more than, "God is the cause of good things," it might in like manner be said that God is a body, inasmuch as He is the cause of bodies. So also to say that He is a body implies that He is not a mere potentiality, as is primary matter. Secondly, because it would follow that all names applied to God would be said of Him by way of being taken in a secondary sense, as healthy is secondarily said of medicine, forasmuch as it signifies only the cause of the health in the animal which primarily is called healthy. Thirdly, because this is against the intention of those who speak of God. For in saying that God lives, they assuredly mean more than to say the He is the cause of our life, or that He differs from inanimate bodies.
 
-Therefore we must hold a different doctrine--viz. that these names signify the divine substance, and are predicated substantially of God, although they fall short of a full representation of Him. Which is proved thus. For these names express God, so far as our intellects know Him. Now since our intellect knows God from creatures, it knows Him as far as creatures represent Him. Now it is shown above (Q. 4, A. 2) that God prepossesses in Himself all the perfections of creatures, being Himself simply and universally perfect. Hence every creature represents Him, and is like Him so far as it possesses some perfection; yet it represents Him not as something of the same species or genus, but as the excelling principle of whose form the effects fall short, although they derive some kind of likeness thereto, even as the forms of inferior bodies represent the power of the sun. This was explained above (Q. 4, A. 3), in treating of the divine perfection. Therefore the aforesaid names signify the divine substance, but in an imperfect manner, even as creatures represent it imperfectly. So when we say, "God is good," the meaning is not, "God is the cause of goodness," or "God is not evil"; but the meaning is, "Whatever good we attribute to creatures, pre-exists in God," and in a more excellent and higher way. Hence it does not follow that God is good, because He causes goodness; but rather, on the contrary, He causes goodness in things because He is good; according to what Augustine says (De Doctr. Christ. i, 32), "Because He is good, we are."
+Therefore we must hold a different doctrine--viz. that these names signify the divine substance, and are predicated substantially of God, although they fall short of a full representation of Him. Which is proved thus. For these names express God, so far as our intellects know Him. Now since our intellect knows God from creatures, it knows Him as far as creatures represent Him. Now it is shown above
+(Q. 4, A. 2) that God prepossesses in Himself all the perfections of creatures, being Himself simply and universally perfect. Hence every creature represents Him, and is like Him so far as it possesses some perfection; yet it represents Him not as something of the same species or genus, but as the excelling principle of whose form the effects fall short, although they derive some kind of likeness thereto, even as the forms of inferior bodies represent the power of the sun. This was explained above (Q. 4, A. 3), in treating of the divine perfection. Therefore the aforesaid names signify the divine substance, but in an imperfect manner, even as creatures represent it imperfectly. So when we say, "God is good," the meaning is not, "God is the cause of goodness," or "God is not evil"; but the meaning is, "Whatever good we attribute to creatures, pre-exists in God," and in a more excellent and higher way. Hence it does not follow that God is good, because He causes goodness; but rather, on the contrary, He causes goodness in things because He is good; according to what Augustine says (De Doctr. Christ. i, 32), "Because He is good, we are."
 
 Reply Obj. 1: Damascene says that these names do not signify what God is, forasmuch as by none of these names is perfectly expressed what He is; but each one signifies Him in an imperfect manner, even as creatures represent Him imperfectly.
 
@@ -2235,7 +2285,8 @@ Obj. 3: Further, all names equally applied to God and creatures, are applied to 
 
 _On the contrary,_ It is written, "I bow my knees to the Father, of our Lord Jesus Christ, of Whom all paternity in heaven and earth is named" (Eph. 3:14,15); and the same applies to the other names applied to God and creatures. Therefore these names are applied primarily to God rather than to creatures.
 
-_I answer that,_ In names predicated of many in an analogical sense, all are predicated because they have reference to some one thing; and this one thing must be placed in the definition of them all. And since that expressed by the name is the definition, as the Philosopher says (Metaph. iv), such a name must be applied primarily to that which is put in the definition of such other things, and secondarily to these others according as they approach more or less to that first. Thus, for instance, "healthy" applied to animals comes into the definition of "healthy" applied to medicine, which is called healthy as being the cause of health in the animal; and also into the definition of "healthy" which is applied to urine, which is called healthy in so far as it is the sign of the animal's health. Thus all names applied metaphorically to God, are applied to creatures primarily rather than to God, because when said of God they mean only similitudes to such creatures. For as "smiling" applied to a field means only that the field in the beauty of its flowering is like the beauty of the human smile by proportionate likeness, so the name of "lion" applied to God means only that God manifests strength in His works, as a lion in his. Thus it is clear that applied to God the signification of names can be defined only from what is said of creatures. But to other names not applied to God in a metaphorical sense, the same rule would apply if they were spoken of God as the cause only, as some have supposed. For when it is said, "God is good," it would then only mean "God is the cause of the creature's goodness"; thus the term good applied to God would included in its meaning the creature's goodness. Hence "good" would apply primarily to creatures rather than to God. But as was shown above (A. 2), these names are applied to God not as the cause only, but also essentially.
+_I answer that,_ In names predicated of many in an analogical sense, all are predicated because they have reference to some one thing; and this one thing must be placed in the definition of them all. And since that expressed by the name is the definition, as the
+Philosopher says (Metaph. iv), such a name must be applied primarily to that which is put in the definition of such other things, and secondarily to these others according as they approach more or less to that first. Thus, for instance, "healthy" applied to animals comes into the definition of "healthy" applied to medicine, which is called healthy as being the cause of health in the animal; and also into the definition of "healthy" which is applied to urine, which is called healthy in so far as it is the sign of the animal's health. Thus all names applied metaphorically to God, are applied to creatures primarily rather than to God, because when said of God they mean only similitudes to such creatures. For as "smiling" applied to a field means only that the field in the beauty of its flowering is like the beauty of the human smile by proportionate likeness, so the name of "lion" applied to God means only that God manifests strength in His works, as a lion in his. Thus it is clear that applied to God the signification of names can be defined only from what is said of creatures. But to other names not applied to God in a metaphorical sense, the same rule would apply if they were spoken of God as the cause only, as some have supposed. For when it is said, "God is good," it would then only mean "God is the cause of the creature's goodness"; thus the term good applied to God would included in its meaning the creature's goodness. Hence "good" would apply primarily to creatures rather than to God. But as was shown above (A. 2), these names are applied to God not as the cause only, but also essentially.
 For the words, "God is good," or "wise," signify not only that He is the cause of wisdom or goodness, but that these exist in Him in a more excellent way. Hence as regards what the name signifies, these names are applied primarily to God rather than to creatures, because these perfections flow from God to creatures; but as regards the imposition of the names, they are primarily applied by us to creatures which we know first. Hence they have a mode of signification which belongs to creatures, as said above (A. 3).
 
 Reply Obj. 1: This objection refers to the imposition of the name.
@@ -2281,7 +2332,8 @@ Reply Obj. 2: As relations applied to God temporally are only in God in our idea
 
 Reply Obj. 3: The operation of the intellect and the will is in the operator, therefore names signifying relations following upon the action of the intellect or will, are applied to God from eternity; whereas those following upon the actions proceeding according to our mode of thinking to external effects are applied to God temporally, as "Saviour," "Creator," and the like.
 
-Reply Obj. 4: Relations signified by these names which are applied to God temporally, are in God only in idea; but the opposite relations in creatures are real. Nor is it incongruous that God should be denominated from relations really existing in the thing, yet so that the opposite relations in God should also be understood by us at the same time; in the sense that God is spoken of relatively to the creature, inasmuch as the creature is related to Him: thus the Philosopher says (Metaph. v) that the object is said to be knowable relatively because knowledge relates to it.
+Reply Obj. 4: Relations signified by these names which are applied to God temporally, are in God only in idea; but the opposite relations in creatures are real. Nor is it incongruous that God should be denominated from relations really existing in the thing, yet so that the opposite relations in God should also be understood by us at the same time; in the sense that God is spoken of relatively to the creature, inasmuch as the creature is related to Him: thus the
+Philosopher says (Metaph. v) that the object is said to be knowable relatively because knowledge relates to it.
 
 Reply Obj. 5: Since God is related to the creature for the reason that the creature is related to Him: and since the relation of subjection is real in the creature, it follows that God is Lord not in idea only, but in reality; for He is called Lord according to the manner in which the creature is subject to Him.
 
@@ -2355,7 +2407,8 @@ For urine is the sign of health in the animal, and medicine is the cause of heal
 
 The same applies to the question at issue. For this name "God," as signifying the true God, includes the idea of God when it is used to denote God in opinion, or participation. For when we name anyone god by participation, we understand by the name of god some likeness of the true God. Likewise, when we call an idol god, by this name god we understand and signify something which men think is God; thus it is manifest that the name has different meanings, but that one of them is comprised in the other significations. Hence it is manifestly said analogically.
 
-Reply Obj. 1: The multiplication of names does not depend on the predication of the name, but on the signification: for this name "man," of whomsoever it is predicated, whether truly or falsely, is predicated in one sense. But it would be multiplied if by the name "man" we meant to signify different things; for instance, if one meant to signify by this name "man" what man really is, and another meant to signify by the same name a stone, or something else. Hence it is evident that a Catholic saying that an idol is not God contradicts the pagan asserting that it is God; because each of them uses this name "God" to signify the true God. For when the pagan says an idol is God, he does not use this name as meaning God in opinion, for he would then speak the truth, as also Catholics sometimes use the name in that sense, as in the Psalm, "All the gods of the Gentiles are demons" (Ps. 95:5).
+Reply Obj. 1: The multiplication of names does not depend on the predication of the name, but on the signification: for this name "man," of whomsoever it is predicated, whether truly or falsely, is predicated in one sense. But it would be multiplied if by the name "man" we meant to signify different things; for instance, if one meant to signify by this name "man" what man really is, and another meant to signify by the same name a stone, or something else. Hence it is evident that a Catholic saying that an idol is not God contradicts the pagan asserting that it is God; because each of them uses this name "God" to signify the true God. For when the pagan says an idol is God, he does not use this name as meaning God in opinion, for he would then speak the truth, as also Catholics sometimes use the name in that sense, as in the Psalm, "All the gods of the
+Gentiles are demons" (Ps. 95:5).
 
 The same remark applies to the Second and Third Objections. For these reasons proceed from the different predication of the name, and not from its various significations.
 
@@ -2412,11 +2465,13 @@ Reply Obj. 1: Dionysius says that the affirmations about God are vague or, accor
 
 Reply Obj. 2: Our intellect cannot comprehend simple subsisting forms, as they really are in themselves; but it apprehends them as compound things in which there is something taken as subject and something that is inherent. Therefore it apprehends the simple form as a subject, and attributes something else to it.
 
-Reply Obj. 3: This proposition, "The intellect understanding anything otherwise than it is, is false," can be taken in two senses, accordingly as this adverb "otherwise" determines the word "understanding" on the part of the thing understood, or on the part of the one who understands. Taken as referring to the thing understood, the proposition is true, and the meaning is: Any intellect which understands that the thing is otherwise than it is, is false. But this does not hold in the present case; because our intellect, when forming a proposition about God, does not affirm that He is composite, but that He is simple. But taken as referring to the one who understands, the proposition is false. For the mode of the intellect in understanding is different from the mode of the thing in its essence. Since it is clear that our intellect understands material things below itself in an immaterial manner; not that it understands them to be immaterial things; but its manner of understanding is immaterial. Likewise, when it understands simple things above itself, it understands them according to its own mode, which is in a composite manner; yet not so as to understand them to be composite things. And thus our intellect is not false in forming composition in its ideas concerning God. _______________________
+Reply Obj. 3: This proposition, "The intellect understanding anything otherwise than it is, is false," can be taken in two senses, accordingly as this adverb "otherwise" determines the word
+"understanding" on the part of the thing understood, or on the part of the one who understands. Taken as referring to the thing understood, the proposition is true, and the meaning is: Any intellect which understands that the thing is otherwise than it is, is false. But this does not hold in the present case; because our intellect, when forming a proposition about God, does not affirm that He is composite, but that He is simple. But taken as referring to the one who understands, the proposition is false. For the mode of the intellect in understanding is different from the mode of the thing in its essence. Since it is clear that our intellect understands material things below itself in an immaterial manner; not that it understands them to be immaterial things; but its manner of understanding is immaterial. Likewise, when it understands simple things above itself, it understands them according to its own mode, which is in a composite manner; yet not so as to understand them to be composite things. And thus our intellect is not false in forming composition in its ideas concerning God. _______________________
 
 QUESTION 14
 
-OF GOD'S KNOWLEDGE (In Sixteen Articles)
+OF GOD'S KNOWLEDGE
+(In Sixteen Articles)
 
 Having considered what belongs to the divine substance, we have now to treat of God's operation. And since one kind of operation is immanent, and another kind of operation proceeds to the exterior effect, we treat first of knowledge and of will (for understanding abides in the intelligent agent, and will is in the one who wills); and afterwards of the power of God, the principle of the divine operation as proceeding to the exterior effect. Now because to understand is a kind of life, after treating of the divine knowledge, we consider the divine life. And as knowledge concerns truth, we consider truth and falsehood. Further, as everything known is in the knower, and the types of things as existing in the knowledge of God are called ideas, to the consideration of knowledge will be added the treatment of ideas.
 
@@ -2569,7 +2624,8 @@ SIXTH ARTICLE [I, Q. 14, Art. 6]
 
 Whether God Knows Things Other Than Himself by Proper Knowledge?
 
-Objection 1: It seems that God does not know things other than Himself by proper knowledge. For, as was shown (A. 5), God knows things other than Himself, according as they are in Himself. But other things are in Him as in their common and universal cause, and are known by God as in their first and universal cause. This is to know them by general, and not by proper knowledge. Therefore God knows things besides Himself by general, and not by proper knowledge.
+Objection 1: It seems that God does not know things other than
+Himself by proper knowledge. For, as was shown (A. 5), God knows things other than Himself, according as they are in Himself. But other things are in Him as in their common and universal cause, and are known by God as in their first and universal cause. This is to know them by general, and not by proper knowledge. Therefore God knows things besides Himself by general, and not by proper knowledge.
 
 Obj. 2: Further, the created essence is as distant from the divine essence, as the divine essence is distant from the created essence.
 But the divine essence cannot be known by the created essence, as said above (Q. 12, A. 2). Therefore neither can the created essence be known by the divine essence. Thus as God knows only by His essence, it follows that He does not know what the creature is in its essence, so as to know "what it is," which is to have proper knowledge of it.
@@ -2705,7 +2761,8 @@ Now some, wishing to show how this can be, said that God knows singular things b
 
 On the other hand, others have said that God knows singular things by the application of universal causes to particular effects. But this will not hold; forasmuch as no one can apply a thing to another unless he first knows that thing; hence the said application cannot be the reason of knowing the particular, for it presupposes the knowledge of singular things.
 
-Therefore it must be said otherwise, that, since God is the cause of things by His knowledge, as stated above (A. 8), His knowledge extends as far as His causality extends. Hence as the active power of God extends not only to forms, which are the source of universality, but also to matter, as we shall prove further on (Q. 44, A. 2), the knowledge of God must extend to singular things, which are individualized by matter. For since He knows things other than Himself by His essence, as being the likeness of things, or as their active principle, His essence must be the sufficing principle of knowing all things made by Him, not only in the universal, but also in the singular. The same would apply to the knowledge of the artificer, if it were productive of the whole thing, and not only of the form.
+Therefore it must be said otherwise, that, since God is the cause of things by His knowledge, as stated above (A. 8), His knowledge extends as far as His causality extends. Hence as the active power of God extends not only to forms, which are the source of universality, but also to matter, as we shall prove further on (Q. 44, A. 2), the knowledge of God must extend to singular things, which are individualized by matter. For since He knows things other than
+Himself by His essence, as being the likeness of things, or as their active principle, His essence must be the sufficing principle of knowing all things made by Him, not only in the universal, but also in the singular. The same would apply to the knowledge of the artificer, if it were productive of the whole thing, and not only of the form.
 
 Reply Obj. 1: Our intellect abstracts the intelligible species from the individualizing principles; hence the intelligible species in our intellect cannot be the likeness of the individual principles; and on that account our intellect does not know the singular. But the intelligible species in the divine intellect, which is the essence of God, is immaterial not by abstraction, but of itself, being the principle of all the principles which enter into the composition of things, whether principles of the species or principles of the individual; hence by it God knows not only universal, but also singular things.
 
@@ -2828,7 +2885,8 @@ But of all other things He has both speculative and practical knowledge. He has 
 
 Now of things which He can make, but does not make at any time, He has not a practical knowledge, according as knowledge is called practical from the end. But He has a practical knowledge of what He makes in some period of time. And, as regards evil things, although they are not operable by Him, yet they fall under His practical knowledge, like good things, inasmuch as He permits, or impedes, or directs them; as also sicknesses fall under the practical knowledge of the physician, inasmuch as he cures them by his art.
 
-Reply Obj. 1: The knowledge of God is the cause, not indeed of Himself, but of other things. He is actually the cause of some, that is, of things that come to be in some period of time; and He is virtually the cause of others, that is, of things which He can make, and which nevertheless are never made.
+Reply Obj. 1: The knowledge of God is the cause, not indeed of
+Himself, but of other things. He is actually the cause of some, that is, of things that come to be in some period of time; and He is virtually the cause of others, that is, of things which He can make, and which nevertheless are never made.
 
 Reply Obj. 2: The fact that knowledge is derived from things known does not essentially belong to speculative knowledge, but only accidentally in so far as it is human.
 
@@ -2837,7 +2895,8 @@ Nevertheless this does not impair the nobility of His speculative knowledge, for
 
 QUESTION 15
 
-OF IDEAS (In Three Articles)
+OF IDEAS
+(In Three Articles)
 
 After considering the knowledge of God, it remains to consider ideas.
 And about this there are three points of inquiry:
@@ -2927,7 +2986,8 @@ Reply Obj. 4: Genus can have no idea apart from the idea of species, in so far a
 
 QUESTION 16
 
-OF TRUTH (In Eight Articles)
+OF TRUTH
+(In Eight Articles)
 
 Since knowledge is of things that are true, after the consideration of the knowledge of God, we must inquire concerning truth. About this there are eight points of inquiry:
 
@@ -3047,7 +3107,8 @@ _I answer that,_ As said above (A. 1), truth is found in the intellect according
 Reply Obj. 1: Although in the divine intellect there is neither composition nor division, yet in His simple act of intelligence He judges of all things and knows all things complex; and thus there is truth in His intellect.
 
 Reply Obj. 2: The truth of our intellect is according to its conformity with its principle, that is to say, to the things from which it receives knowledge. The truth also of things is according to their conformity with their principle, namely, the divine intellect.
-Now this cannot be said, properly speaking, of divine truth; unless perhaps in so far as truth is appropriated to the Son, Who has a principle. But if we speak of divine truth in its essence, we cannot understand this unless the affirmative must be resolved into the negative, as when one says: "the Father is of Himself, because He is not from another." Similarly, the divine truth can be called a "likeness to the principle," inasmuch as His existence is not dissimilar to His intellect.
+Now this cannot be said, properly speaking, of divine truth; unless perhaps in so far as truth is appropriated to the Son, Who has a principle. But if we speak of divine truth in its essence, we cannot understand this unless the affirmative must be resolved into the negative, as when one says: "the Father is of Himself, because He is not from another." Similarly, the divine truth can be called a
+"likeness to the principle," inasmuch as His existence is not dissimilar to His intellect.
 
 Reply Obj. 3: Not-being and privation have no truth of themselves, but only in the apprehension of the intellect. Now all apprehension of the intellect is from God. Hence all the truth that exists in the statement--"that a person commits fornication is true"--is entirely from God. But to argue, "Therefore that this person fornicates is from God", is a fallacy of Accident. _______________________
 
@@ -3082,7 +3143,8 @@ Obj. 3: Further, it was always true that what is true in the present was to be i
 Obj. 4: Further, all that is without beginning and end is eternal.
 But the truth of enunciables is without beginning and end; for if their truth had a beginning, since it was not before, it was true that truth was not, and true, of course, by reason of truth; so that truth was before it began to be. Similarly, if it be asserted that truth has an end, it follows that it is after it has ceased to be, for it will still be true that truth is not. Therefore truth is eternal.
 
-_On the contrary,_ God alone is eternal, as laid down before (Q. 10, Art. 3).
+_On the contrary,_ God alone is eternal, as laid down before
+(Q. 10, Art. 3).
 
 _I answer that,_ The truth of enunciations is no other than the truth of the intellect. For an enunciation resides in the intellect, and in speech. Now according as it is in the intellect it has truth of itself: but according as it is in speech, it is called enunciable truth, according as it signifies some truth of the intellect, not on account of any truth residing in the enunciation, as though in a subject. Thus urine is called healthy, not from any health within it but from the health of an animal which it indicates. In like manner it has been already said that things are called true from the truth of the intellect. Hence, if no intellect were eternal, no truth would be eternal. Now because only the divine intellect is eternal, in it alone truth has eternity. Nor does it follow from this that anything else but God is eternal; since the truth of the divine intellect is God Himself, as shown already (A. 5).
 
@@ -3126,7 +3188,8 @@ Reply Obj. 4: The sitting of Socrates, which is the cause of the truth of the pr
 
 QUESTION 17
 
-CONCERNING FALSITY (In Four Articles)
+CONCERNING FALSITY
+(In Four Articles)
 
 We next consider falsity. About this four points of inquiry arise:
 
@@ -3208,7 +3271,8 @@ Hence, as natural things cannot fall short of the being that belongs to them by 
 
 But because falsity of the intellect is concerned essentially only with the composition of the intellect, falsity occurs also accidentally in that operation of the intellect whereby it knows the essence of a thing, in so far as composition of the intellect is mixed up in it. This can take place in two ways. In one way, by the intellect applying to one thing the definition proper to another; as that of a circle to a man. Wherefore the definition of one thing is false of another. In another way, by composing a definition of parts which are mutually exclusive. For thus the definition is not only false of the thing, but false in itself. A definition such as "a reasonable four-footed animal" would be of this kind, and the intellect false in making it; for such a statement as "some reasonable animals are four-footed" is false in itself. For this reason the intellect cannot be false in its knowledge of simple essences; but it is either true, or it understands nothing at all.
 
-Reply Obj. 1: Because the essence of a thing is the proper object of the intellect, we are properly said to understand a thing when we reduce it to its essence, and judge of it thereby; as takes place in demonstrations, in which there is no falsity. In this sense Augustine's words must be understood, "that he who is deceived, understands not that wherein he is deceived;" and not in the sense that no one is ever deceived in any operation of the intellect.
+Reply Obj. 1: Because the essence of a thing is the proper object of the intellect, we are properly said to understand a thing when we reduce it to its essence, and judge of it thereby; as takes place in demonstrations, in which there is no falsity. In this sense
+Augustine's words must be understood, "that he who is deceived, understands not that wherein he is deceived;" and not in the sense that no one is ever deceived in any operation of the intellect.
 
 Reply Obj. 2: The intellect is always right as regards first principles; since it is not deceived about them for the same reason that it is not deceived about what a thing is. For self-known principles are such as are known as soon as the terms are understood, from the fact that the predicate is contained in the definition of the subject. _______________________
 
@@ -3225,7 +3289,8 @@ Obj. 3: Further, in God there is no contrariety, for "nothing is contrary to the
 
 _On the contrary,_ The Philosopher says (Peri Herm. ii), that a false opinion is contrary to a true one.
 
-_I answer that,_ True and false are opposed as contraries, and not, as some have said, as affirmation and negation. In proof of which it must be considered that negation neither asserts anything nor determines any subject, and can therefore be said of being as of not-being, for instance not-seeing or not-sitting. But privation asserts nothing, whereas it determines its subject, for it is "negation in a subject," as stated in _Metaph._ iv, 4: v. 27; for blindness is not said except of one whose nature it is to see. Contraries, however, both assert something and determine the subject, for blackness is a species of color. Falsity asserts something, for a thing is false, as the Philosopher says (Metaph. iv, 27), inasmuch as something is said or seems to be something that it is not, or not to be what it really is.
+_I answer that,_ True and false are opposed as contraries, and not, as some have said, as affirmation and negation. In proof of which it must be considered that negation neither asserts anything nor determines any subject, and can therefore be said of being as of not-being, for instance not-seeing or not-sitting. But privation asserts nothing, whereas it determines its subject, for it is "negation in a subject," as stated in _Metaph._ iv, 4: v. 27; for blindness is not said except of one whose nature it is to see. Contraries, however, both assert something and determine the subject, for blackness is a species of color. Falsity asserts something, for a thing is false, as the
+Philosopher says (Metaph. iv, 27), inasmuch as something is said or seems to be something that it is not, or not to be what it really is.
 For as truth implies an adequate apprehension of a thing, so falsity implies the contrary. Hence it is clear that true and false are contraries.
 
 Reply Obj. 1: What is in things is the truth of the thing; but what is apprehended, is the truth of the intellect, wherein truth primarily resides. Hence the false is that which is not as apprehended. To apprehend being, and not-being, implies contrariety; for, as the Philosopher proves (Peri Herm. ii), the contrary of this statement "God is good," is, "God is not good."
@@ -3237,7 +3302,8 @@ Reply Obj. 3: Because contraries, and opposites by way of privation, are by natu
 
 QUESTION 18
 
-THE LIFE OF GOD (In Four Articles)
+THE LIFE OF GOD
+(In Four Articles)
 
 Since to understand belongs to living beings, after considering the divine knowledge and intellect, we must consider the divine life.
 About this, four points of inquiry arise:
@@ -3267,7 +3333,8 @@ _On the contrary,_ Dionysius says (Div. Nom. vi, 1) that "The last echo of life 
 _I answer that,_ We can gather to what things life belongs, and to what it does not, from such things as manifestly possess life. Now life manifestly belongs to animals, for it said in _De Vegetab._ i [*De Plantis i, 1] that in animals life is manifest. We must, therefore, distinguish living from lifeless things, by comparing them to that by reason of which animals are said to live: and this it is in which life is manifested first and remains last. We say then that an animal begins to live when it begins to move of itself: and as long as such movement appears in it, so long as it is considered to be alive. When it no longer has any movement of itself, but is only moved by another power, then its life is said to fail, and the animal to be dead.
 Whereby it is clear that those things are properly called living that move themselves by some kind of movement, whether it be movement properly so called, as the act of an imperfect being, i.e. of a thing in potentiality, is called movement; or movement in a more general sense, as when said of the act of a perfect thing, as understanding and feeling are called movement. Accordingly all things are said to be alive that determine themselves to movement or operation of any kind: whereas those things that cannot by their nature do so, cannot be called living, unless by a similitude.
 
-Reply Obj. 1: These words of the Philosopher may be understood either of the first movement, namely, that of the celestial bodies, or of the movement in its general sense. In either way is movement called the life, as it were, of natural bodies, speaking by a similitude, and not attributing it to them as their property. The movement of the heavens is in the universe of corporeal natures as the movement of the heart, whereby life is preserved, is in animals. Similarly also every natural movement in respect to natural things has a certain similitude to the operations of life. Hence, if the whole corporeal universe were one animal, so that its movement came from an "intrinsic moving force," as some in fact have held, in that case movement would really be the life of all natural bodies.
+Reply Obj. 1: These words of the Philosopher may be understood either of the first movement, namely, that of the celestial bodies, or of the movement in its general sense. In either way is movement called the life, as it were, of natural bodies, speaking by a similitude, and not attributing it to them as their property. The movement of the heavens is in the universe of corporeal natures as the movement of the heart, whereby life is preserved, is in animals. Similarly also every natural movement in respect to natural things has a certain similitude to the operations of life. Hence, if the whole corporeal universe were one animal, so that its movement came from an
+"intrinsic moving force," as some in fact have held, in that case movement would really be the life of all natural bodies.
 
 Reply Obj. 2: To bodies, whether heavy or light, movement does not belong, except in so far as they are displaced from their natural conditions, and are out of their proper place; for when they are in the place that is proper and natural to them, then they are at rest.
 Plants and other living things move with vital movement, in accordance with the disposition of their nature, but not by approaching thereto, or by receding from it, for in so far as they recede from such movement, so far do they recede from their natural disposition. Heavy and light bodies are moved by an extrinsic force, either generating them and giving them form, or removing obstacles from their way. They do not therefore move themselves, as do living bodies.
@@ -3356,7 +3423,8 @@ Reply Obj. 4: Although bad things are in God's knowledge, as being comprised und
 
 QUESTION 19
 
-THE WILL OF GOD (In Twelve Articles)
+THE WILL OF GOD
+(In Twelve Articles)
 
 After considering the things belonging to the divine knowledge, we consider what belongs to the divine will. The first consideration is about the divine will itself; the second about what belongs strictly to His will; the third about what belongs to the intellect in relation to His will. About His will itself there are twelve points of inquiry:
 
@@ -3410,7 +3478,8 @@ SECOND ARTICLE [I, Q. 19, Art. 2]
 
 Whether God Wills Things Apart from Himself?
 
-Objection 1: It seems that God does not will things apart from Himself. For the divine will is the divine existence. But God is not other than Himself. Therefore He does not will things other than Himself.
+Objection 1: It seems that God does not will things apart from
+Himself. For the divine will is the divine existence. But God is not other than Himself. Therefore He does not will things other than Himself.
 
 Obj. 2: Further, the willed moves the willer, as the appetible the appetite, as stated in _De Anima_ iii, 54. If, therefore, God wills anything apart from Himself, His will must be moved by another; which is impossible.
 
@@ -3641,7 +3710,8 @@ Obj. 2: Further, every expression that is not in agreement with the mind of him 
 
 _On the contrary,_ The will of God is one, since it is the very essence of God. Yet sometimes it is spoken of as many, as in the words of Ps. 110:2: "Great are the works of the Lord, sought out according to all His wills." Therefore sometimes the sign must be taken for the will.
 
-_I answer that,_ Some things are said of God in their strict sense; others by metaphor, as appears from what has been said before (Q. 13, A. 3). When certain human passions are predicated of the Godhead metaphorically, this is done because of a likeness in the effect. Hence a thing that is in us a sign of some passion, is signified metaphorically in God under the name of that passion. Thus with us it is usual for an angry man to punish, so that punishment becomes an expression of anger. Therefore punishment itself is signified by the word anger, when anger is attributed to God. In the same way, what is usually with us an expression of will, is sometimes metaphorically called will in God; just as when anyone lays down a precept, it is a sign that he wishes that precept obeyed. Hence a divine precept is sometimes called by metaphor the will of God, as in the words: "Thy will be done on earth, as it is in heaven" (Matt. 6:10). There is, however, this difference between will and anger, that anger is never attributed to God properly, since in its primary meaning it includes passion; whereas will is attributed to Him properly. Therefore in God there are distinguished will in its proper sense, and will as attributed to Him by metaphor. Will in its proper sense is called the will of good pleasure; and will metaphorically taken is the will of expression, inasmuch as the sign itself of will is called will.
+_I answer that,_ Some things are said of God in their strict sense; others by metaphor, as appears from what has been said before
+(Q. 13, A. 3). When certain human passions are predicated of the Godhead metaphorically, this is done because of a likeness in the effect. Hence a thing that is in us a sign of some passion, is signified metaphorically in God under the name of that passion. Thus with us it is usual for an angry man to punish, so that punishment becomes an expression of anger. Therefore punishment itself is signified by the word anger, when anger is attributed to God. In the same way, what is usually with us an expression of will, is sometimes metaphorically called will in God; just as when anyone lays down a precept, it is a sign that he wishes that precept obeyed. Hence a divine precept is sometimes called by metaphor the will of God, as in the words: "Thy will be done on earth, as it is in heaven" (Matt. 6:10). There is, however, this difference between will and anger, that anger is never attributed to God properly, since in its primary meaning it includes passion; whereas will is attributed to Him properly. Therefore in God there are distinguished will in its proper sense, and will as attributed to Him by metaphor. Will in its proper sense is called the will of good pleasure; and will metaphorically taken is the will of expression, inasmuch as the sign itself of will is called will.
 
 Reply Obj. 1: Knowledge is not the cause of a thing being done, unless through the will. For we do not put into act what we know, unless we will to do so. Accordingly expression is not attributed to knowledge, but to will.
 
@@ -3653,7 +3723,8 @@ Whether Five Expressions of Will Are Rightly Assigned to the Divine Will?
 
 Objection 1: It seems that five expressions of will--namely, prohibition, precept, counsel, operation, and permission--are not rightly assigned to the divine will. For the same things that God bids us do by His precept or counsel, these He sometimes operates in us, and the same things that He prohibits, these He sometimes permits. They ought not therefore to be enumerated as distinct.
 
-Obj. 2: Further, God works nothing unless He wills it, as the Scripture says (Wis. 11:26). But the will of expression is distinct from the will of good pleasure. Therefore operation ought not to be comprehended in the will of expression.
+Obj. 2: Further, God works nothing unless He wills it, as the
+Scripture says (Wis. 11:26). But the will of expression is distinct from the will of good pleasure. Therefore operation ought not to be comprehended in the will of expression.
 
 Obj. 3: Further, operation and permission appertain to all creatures in common, since God works in them all, and permits some action in them all. But precept, counsel, and prohibition belong to rational creatures only. Therefore they do not come rightly under one division, not being of one order.
 
@@ -3674,7 +3745,8 @@ Reply Obj. 4: All evil of sin, though happening in many ways, agrees in being ou
 
 QUESTION 20
 
-GOD'S LOVE (In Four Articles)
+GOD'S LOVE
+(In Four Articles)
 
 We next consider those things that pertain absolutely to the will of God. In the appetitive part of the soul there are found in ourselves both the passions of the soul, as joy, love, and the like; and the habits of the moral virtues, as justice, fortitude and the like.
 Hence we shall first consider the love of God, and secondly His justice and mercy. About the first there are four points of inquiry:
@@ -3796,7 +3868,8 @@ According therefore to the time, when there is to be given by the divine will to
 
 QUESTION 21
 
-THE JUSTICE AND MERCY OF GOD (In Four Articles)
+THE JUSTICE AND MERCY OF GOD
+(In Four Articles)
 
 After considering the divine love, we must treat of God's justice and mercy. Under this head there are four points of inquiry:
 
@@ -3817,7 +3890,8 @@ Objection 1: It seems that there is not justice in God. For justice is divided a
 Obj. 2: Further, he who does whatsoever he wills and pleases does not work according to justice. But, as the Apostle says: "God worketh all things according to the counsel of His will" (Eph. 1:11).
 Therefore justice cannot be attributed to Him.
 
-Obj. 3: Further, the act of justice is to pay what is due. But God is no man's debtor. Therefore justice does not belong to God.
+Obj. 3: Further, the act of justice is to pay what is due. But
+God is no man's debtor. Therefore justice does not belong to God.
 
 Obj. 4: Further, whatever is in God, is His essence. But justice cannot belong to this. For Boethius says (De Hebdom.): "Good regards the essence; justice the act." Therefore justice does not belong to God.
 
@@ -3868,7 +3942,8 @@ But He would deny Himself, as a gloss says, if He should deny His words. Therefo
 
 _On the contrary,_ it is said (Ps. 110:4): "He is a merciful and gracious Lord."
 
-_I answer that,_ Mercy is especially to be attributed to God, as seen in its effect, but not as an affection of passion. In proof of which it must be considered that a person is said to be merciful [misericors], as being, so to speak, sorrowful at heart [miserum cor]; being affected with sorrow at the misery of another as though it were his own. Hence it follows that he endeavors to dispel the misery of this other, as if it were his; and this is the effect of mercy. To sorrow, therefore, over the misery of others belongs not to God; but it does most properly belong to Him to dispel that misery, whatever be the defect we call by that name. Now defects are not removed, except by the perfection of some kind of goodness; and the primary source of goodness is God, as shown above (Q. 6, A. 4). It must, however, be considered that to bestow perfections appertains not only to the divine goodness, but also to His justice, liberality, and mercy; yet under different aspects. The communicating of perfections, absolutely considered, appertains to goodness, as shown above (Q. 6, AA. 1, 4); in so far as perfections are given to things in proportion, the bestowal of them belongs to justice, as has been already said (A. 1); in so far as God does not bestow them for His own use, but only on account of His goodness, it belongs to liberality; in so far as perfections given to things by God expel defects, it belongs to mercy.
+_I answer that,_ Mercy is especially to be attributed to God, as seen in its effect, but not as an affection of passion. In proof of which it must be considered that a person is said to be merciful
+[misericors], as being, so to speak, sorrowful at heart [miserum cor]; being affected with sorrow at the misery of another as though it were his own. Hence it follows that he endeavors to dispel the misery of this other, as if it were his; and this is the effect of mercy. To sorrow, therefore, over the misery of others belongs not to God; but it does most properly belong to Him to dispel that misery, whatever be the defect we call by that name. Now defects are not removed, except by the perfection of some kind of goodness; and the primary source of goodness is God, as shown above (Q. 6, A. 4). It must, however, be considered that to bestow perfections appertains not only to the divine goodness, but also to His justice, liberality, and mercy; yet under different aspects. The communicating of perfections, absolutely considered, appertains to goodness, as shown above (Q. 6, AA. 1, 4); in so far as perfections are given to things in proportion, the bestowal of them belongs to justice, as has been already said (A. 1); in so far as God does not bestow them for His own use, but only on account of His goodness, it belongs to liberality; in so far as perfections given to things by God expel defects, it belongs to mercy.
 
 Reply Obj. 1: This argument is based on mercy, regarded as an affection of passion.
 
@@ -3907,7 +3982,8 @@ Reply Obj. 4: Although creation presupposes nothing in the universe; yet it does
 
 QUESTION 22
 
-THE PROVIDENCE OF GOD (In Four Articles)
+THE PROVIDENCE OF GOD
+(In Four Articles)
 
 Having considered all that relates to the will absolutely, we must now proceed to those things which have relation to both the intellect and the will, namely providence, in respect to all created things; predestination and reprobation and all that is connected with these acts in respect especially of man as regards his eternal salvation.
 For in the science of morals, after the moral virtues themselves, comes the consideration of prudence, to which providence would seem to belong. Concerning God's providence there are four points of inquiry:
@@ -3935,7 +4011,8 @@ _On the contrary,_ It is said (Wis. 14:3): "But Thou, Father, governest all thin
 
 _I answer that,_ It is necessary to attribute providence to God. For all the good that is in created things has been created by God, as was shown above (Q. 6, A. 4). In created things good is found not only as regards their substance, but also as regards their order towards an end and especially their last end, which, as was said above, is the divine goodness (Q. 21, A. 4). This good of order existing in things created, is itself created by God. Since, however, God is the cause of things by His intellect, and thus it behooves that the type of every effect should pre-exist in Him, as is clear from what has gone before (Q. 19, A. 4), it is necessary that the type of the order of things towards their end should pre-exist in the divine mind: and the type of things ordered towards an end is, properly speaking, providence. For it is the chief part of prudence, to which two other parts are directed--namely, remembrance of the past, and understanding of the present; inasmuch as from the remembrance of what is past and the understanding of what is present, we gather how to provide for the future. Now it belongs to prudence, according to the Philosopher (Ethic. vi, 12), to direct other things towards an end whether in regard to oneself--as for instance, a man is said to be prudent, who orders well his acts towards the end of life--or in regard to others subject to him, in a family, city or kingdom; in which sense it is said (Matt. 24:45), "a faithful and wise servant, whom his lord hath appointed over his family." In this way prudence or providence may suitably be attributed to God. For in God Himself there can be nothing ordered towards an end, since He is the last end. This type of order in things towards an end is therefore in God called providence. Whence Boethius says (De Consol. iv, 6) that "Providence is the divine type itself, seated in the Supreme Ruler; which disposeth all things": which disposition may refer either to the type of the order of things towards an end, or to the type of the order of parts in the whole.
 
-Reply Obj. 1: According to the Philosopher (Ethic. vi, 9, 10), "Prudence is what, strictly speaking, commands all that 'ebulia' has rightly counselled and 'synesis' rightly judged" [*Cf. I-II, Q. 57, A. 6]. Whence, though to take counsel may not be fitting to God, from the fact that counsel is an inquiry into matters that are doubtful, nevertheless to give a command as to the ordering of things towards an end, the right reason of which He possesses, does belong to God, according to Ps. 148:6: "He hath made a decree, and it shall not pass away." In this manner both prudence and providence belong to God.
+Reply Obj. 1: According to the Philosopher (Ethic. vi, 9, 10),
+"Prudence is what, strictly speaking, commands all that 'ebulia' has rightly counselled and 'synesis' rightly judged" [*Cf. I-II, Q. 57, A. 6]. Whence, though to take counsel may not be fitting to God, from the fact that counsel is an inquiry into matters that are doubtful, nevertheless to give a command as to the ordering of things towards an end, the right reason of which He possesses, does belong to God, according to Ps. 148:6: "He hath made a decree, and it shall not pass away." In this manner both prudence and providence belong to God.
 Although at the same time it may be said that the very reason of things to be done is called counsel in God; not because of any inquiry necessitated, but from the certitude of the knowledge, to which those who take counsel come by inquiry. Whence it is said: "Who worketh all things according to the counsel of His will" (Eph. 1:11).
 
 Reply Obj. 2: Two things pertain to the care of providence--namely, the "reason of order," which is called providence and disposition; and the execution of order, which is termed government. Of these, the first is eternal, and the second is temporal.
@@ -4018,7 +4095,8 @@ Reply Obj. 3: That indissolubility and unchangeableness of which Boethius speaks
 
 QUESTION 23
 
-OF PREDESTINATION (In Eight Articles)
+OF PREDESTINATION
+(In Eight Articles)
 
 After consideration of divine providence, we must treat of predestination and the book of life. Concerning predestination there are eight points of inquiry:
 
@@ -4042,12 +4120,14 @@ FIRST ARTICLE [I, Q. 23, Art. 1]
 
 Whether Men Are Predestined by God?
 
-Objection 1: It seems that men are not predestined by God, for Damascene says (De Fide Orth. ii, 30): "It must be borne in mind that God foreknows but does not predetermine everything, since He foreknows all that is in us, but does not predetermine it all." But human merit and demerit are in us, forasmuch as we are the masters of our own acts by free will. All that pertains therefore to merit or demerit is not predestined by God; and thus man's predestination is done away.
+Objection 1: It seems that men are not predestined by God, for
+Damascene says (De Fide Orth. ii, 30): "It must be borne in mind that God foreknows but does not predetermine everything, since He foreknows all that is in us, but does not predetermine it all." But human merit and demerit are in us, forasmuch as we are the masters of our own acts by free will. All that pertains therefore to merit or demerit is not predestined by God; and thus man's predestination is done away.
 
 Obj. 2: Further, all creatures are directed to their end by divine providence, as was said above (Q. 22, AA. 1, 2). But other creatures are not said to be predestined by God. Therefore neither are men.
 
 Obj. 3: Further, the angels are capable of beatitude, as well as men.
-But predestination is not suitable to angels, since in them there never was any unhappiness (miseria); for predestination, as Augustine says (De praedest. sanct. 17), is the "purpose to take pity [miserendi]" [*See Q. 22, A. 3]. Therefore men are not predestined.
+But predestination is not suitable to angels, since in them there never was any unhappiness (miseria); for predestination, as Augustine says (De praedest. sanct. 17), is the "purpose to take pity
+[miserendi]" [*See Q. 22, A. 3]. Therefore men are not predestined.
 
 Obj. 4: Further, the benefits God confers upon men are revealed by the Holy Ghost to holy men according to the saying of the Apostle (1 Cor. 2:12): "Now we have received not the spirit of this world, but the Spirit that is of God: that we may know the things that are given us from God." Therefore if man were predestined by God, since predestination is a benefit from God, his predestination would be made known to each predestined; which is clearly false.
 
@@ -4243,7 +4323,8 @@ Reply Obj. 3: Secondary causes cannot escape the order of the first universal ca
 
 QUESTION 24
 
-THE BOOK OF LIFE (In Three Articles)
+THE BOOK OF LIFE
+(In Three Articles)
 
 We now consider the book of life; concerning which there are three points of inquiry:
 
@@ -4279,7 +4360,8 @@ Reply Obj. 4: Predestination and the book of life are different aspects of the s
 
 SECOND ARTICLE [I, Q. 24, Art. 2]
 
-Whether the Book of Life Regards Only the Life of Glory of the Predestined?
+Whether the Book of Life Regards Only the Life of Glory of the
+Predestined?
 
 Objection 1: It seems that the book of life does not only regard the life of glory of the predestined. For the book of life is the knowledge of life. But God, through His own life, knows all other life. Therefore the book of life is so called in regard to divine life; and not only in regard to the life of the predestined.
 
@@ -4320,7 +4402,8 @@ Reply Obj. 3: The way in which one is said to be blotted out of the book of life
 
 QUESTION 25
 
-THE POWER OF GOD (In Six Articles)
+THE POWER OF GOD
+(In Six Articles)
 
 After considering the divine foreknowledge and will, and other things pertaining thereto, it remains for us to consider the power of God.
 About this are six points of inquiry:
@@ -4344,7 +4427,8 @@ Whether There Is Power in God?
 
 Objection 1: It seems that power is not in God. For as primary matter is to power, so God, who is the first agent, is to act. But primary matter, considered in itself, is devoid of all act. Therefore, the first agent--namely, God--is devoid of power.
 
-Obj. 2: Further, according to the Philosopher (Metaph. vi, 19), better than every power is its act. For form is better than matter; and action than active power, since it is its end. But nothing is better than what is in God; because whatsoever is in God, is God, as was shown above (Q. 3, A. 3). Therefore, there is no power in God.
+Obj. 2: Further, according to the Philosopher (Metaph. vi, 19), better than every power is its act. For form is better than matter; and action than active power, since it is its end. But nothing is better than what is in God; because whatsoever is in God, is God, as was shown above (Q. 3, A. 3). Therefore, there is no power in
+God.
 
 Obj. 3: Further, Power is the principle of operation. But the divine power is God's essence, since there is nothing accidental in God: and of the essence of God there is no principle. Therefore there is no power in God.
 
@@ -4410,7 +4494,8 @@ For whatever implies a contradiction cannot be a word, because no intellect can 
 
 Reply Obj. 1: God is said to be omnipotent in respect to His active power, not to passive power, as was shown above (A. 1). Whence the fact that He is immovable or impassible is not repugnant to His omnipotence.
 
-Reply Obj. 2: To sin is to fall short of a perfect action; hence to be able to sin is to be able to fall short in action, which is repugnant to omnipotence. Therefore it is that God cannot sin, because of His omnipotence. Nevertheless, the Philosopher says (Topic. iv, 3) that God can deliberately do what is evil. But this must be understood either on a condition, the antecedent of which is impossible--as, for instance, if we were to say that God can do evil things if He will. For there is no reason why a conditional proposition should not be true, though both the antecedent and consequent are impossible: as if one were to say: "If man is a donkey, he has four feet." Or he may be understood to mean that God can do some things which now seem to be evil: which, however, if He did them, would then be good. Or he is, perhaps, speaking after the common manner of the heathen, who thought that men became gods, like Jupiter or Mercury.
+Reply Obj. 2: To sin is to fall short of a perfect action; hence to be able to sin is to be able to fall short in action, which is repugnant to omnipotence. Therefore it is that God cannot sin, because of His omnipotence. Nevertheless, the Philosopher says
+(Topic. iv, 3) that God can deliberately do what is evil. But this must be understood either on a condition, the antecedent of which is impossible--as, for instance, if we were to say that God can do evil things if He will. For there is no reason why a conditional proposition should not be true, though both the antecedent and consequent are impossible: as if one were to say: "If man is a donkey, he has four feet." Or he may be understood to mean that God can do some things which now seem to be evil: which, however, if He did them, would then be good. Or he is, perhaps, speaking after the common manner of the heathen, who thought that men became gods, like Jupiter or Mercury.
 
 Reply Obj. 3: God's omnipotence is particularly shown in sparing and having mercy, because in this is it made manifest that God has supreme power, that He freely forgives sins. For it is not for one who is bound by laws of a superior to forgive sins of his own free will. Or, because by sparing and having mercy upon men, He leads them on to the participation of an infinite good; which is the ultimate effect of the divine power. Or because, as was said above (Q. 21, A. 4), the effect of the divine mercy is the foundation of all the divine works. For nothing is due to anyone, except on account of something already given him gratuitously by God. In this way the divine omnipotence is particularly made manifest, because to it pertains the first foundation of all good things.
 
@@ -4489,7 +4574,8 @@ Reply Obj. 4: The humanity of Christ, from the fact that it is united to the God
 
 QUESTION 26
 
-OF THE DIVINE BEATITUDE (In Four Articles)
+OF THE DIVINE BEATITUDE
+(In Four Articles)
 
 After considering all that pertains to the unity of the divine essence, we come to treat of the divine beatitude. Concerning this, there are four points of inquiry:
 
@@ -4522,7 +4608,8 @@ SECOND ARTICLE [I, Q. 26, Art. 2]
 
 Whether God Is Called Blessed in Respect of His Intellect?
 
-Objection 1: It seems that God is not called blessed in respect to His intellect. For beatitude is the highest good. But good is said to be in God in regard to His essence, because good has reference to being which is according to essence, according to Boethius (De Hebdom.). Therefore beatitude also is said to be in God in regard to His essence, and not to His intellect.
+Objection 1: It seems that God is not called blessed in respect to His intellect. For beatitude is the highest good. But good is said to be in God in regard to His essence, because good has reference to being which is according to essence, according to Boethius (De
+Hebdom.). Therefore beatitude also is said to be in God in regard to His essence, and not to His intellect.
 
 Obj. 2: Further, Beatitude implies the notion of end. Now the end is the object of the will, as also is the good. Therefore beatitude is said to be in God with reference to His will, and not with reference to His intellect.
 
@@ -4561,7 +4648,8 @@ Objection 1: It seems that the divine beatitude does not embrace all other beati
 
 Obj. 2: Further, a certain beatitude, according to some, consists in things corporeal; as in pleasure, riches, and such like. Now none of these have to do with God, since He is incorporeal. Therefore His beatitude does not embrace all other beatitudes.
 
-_On the contrary,_ Beatitude is a certain perfection. But the divine perfection embraces all other perfection, as was shown above (Q. 4, A. 2). Therefore the divine beatitude embraces all other beatitudes.
+_On the contrary,_ Beatitude is a certain perfection. But the divine perfection embraces all other perfection, as was shown above
+(Q. 4, A. 2). Therefore the divine beatitude embraces all other beatitudes.
 
 _I answer that,_ Whatever is desirable in whatsoever beatitude, whether true or false, pre-exists wholly and in a more eminent degree in the divine beatitude. As to contemplative happiness, God possesses a continual and most certain contemplation of Himself and of all things else; and as to that which is active, He has the governance of the whole universe. As to earthly happiness, which consists in delight, riches, power, dignity, and fame, according to Boethius (De Consol. iii, 10), He possesses joy in Himself and all things else for His delight; instead of riches He has that complete self-sufficiency, which is promised by riches; in place of power, He has omnipotence; for dignities, the government of all things; and in place of fame, He possesses the admiration of all creatures.
 
@@ -4576,7 +4664,8 @@ TREATISE ON THE MOST HOLY TRINITY (QQ. 27-43) _______________________
 
 QUESTION 27
 
-THE PROCESSION OF THE DIVINE PERSONS (In Five Articles)
+THE PROCESSION OF THE DIVINE PERSONS
+(In Five Articles)
 
 Having considered what belongs to the unity of the divine essence, it remains to treat of what belongs to the Trinity of the persons in God.
 And because the divine Persons are distinguished from each other according to the relations of origin, the order of the doctrine leads us to consider firstly, the question of origin or procession; secondly, the relations of origin; thirdly, the persons.
@@ -4712,7 +4801,8 @@ Reply Obj. 3: As above explained (Q. 14, A. 5; Q. 19, A. 5), God understands all
 
 QUESTION 28
 
-THE DIVINE RELATIONS (In Four Articles)
+THE DIVINE RELATIONS
+(In Four Articles)
 
 The divine relations are next to be considered, in four points of inquiry:
 
@@ -4777,7 +4867,8 @@ Reply Obj. 1: These words of Augustine do not imply that paternity or any other 
 
 Reply Obj. 2: As the relation which exists in creatures involves not only a regard to another, but also something absolute, so the same applies to God, yet not in the same way. What is contained in the creature above and beyond what is contained in the meaning of relation, is something else besides that relation; whereas in God there is no distinction, but both are one and the same; and this is not perfectly expressed by the word "relation," as if it were comprehended in the ordinary meaning of that term. For it was above explained (Q. 13, A. 2), in treating of the divine names, that more is contained in the perfection of the divine essence than can be signified by any name. Hence it does not follow that there exists in God anything besides relation in reality; but only in the various names imposed by us.
 
-Reply Obj. 3: If the divine perfection contained only what is signified by relative names, it would follow that it is imperfect, being thus related to something else; as in the same way, if nothing more were contained in it than what is signified by the word "wisdom," it would not in that case be a subsistence. But as the perfection of the divine essence is greater than can be included in any name, it does not follow, if a relative term or any other name applied to God signify something imperfect, that the divine essence is in any way imperfect; for the divine essence comprehends within itself the perfection of every genus (Q. 4, A. 2). _______________________
+Reply Obj. 3: If the divine perfection contained only what is signified by relative names, it would follow that it is imperfect, being thus related to something else; as in the same way, if nothing more were contained in it than what is signified by the word
+"wisdom," it would not in that case be a subsistence. But as the perfection of the divine essence is greater than can be included in any name, it does not follow, if a relative term or any other name applied to God signify something imperfect, that the divine essence is in any way imperfect; for the divine essence comprehends within itself the perfection of every genus (Q. 4, A. 2). _______________________
 
 THIRD ARTICLE [I, Q. 28, Art. 3]
 
@@ -4803,7 +4894,8 @@ Reply Obj. 3: Although relations, properly speaking, do not arise or proceed fro
 
 FOURTH ARTICLE [I, Q. 28, Art. 3]
 
-Whether in God There Are Only Four Real Relations--Paternity, Filiation, Spiration, and Procession?
+Whether in God There Are Only Four Real Relations--Paternity,
+Filiation, Spiration, and Procession?
 
 Objection 1: It would seem that in God there are not only four real relations--paternity, filiation, spiration and procession. For it must be observed that in God there exist the relations of the intelligent agent to the object understood; and of the one willing to the object willed; which are real relations not comprised under those above specified. Therefore there are not only four real relations in God.
 
@@ -4829,7 +4921,8 @@ Reply Obj. 5: The way from one term to another and conversely is the same; never
 
 QUESTION 29
 
-THE DIVINE PERSONS (In Four Articles)
+THE DIVINE PERSONS
+(In Four Articles)
 
 Having premised what have appeared necessary notions concerning the processions and the relations, we must now approach the subject of the persons.
 
@@ -4881,7 +4974,8 @@ Reply Obj. 1: Although this or that singular may not be definable, yet what belo
 
 Reply Obj. 2: In the opinion of some, the term "substance" in the definition of person stands for first substance, which is the hypostasis; nor is the term "individual" superfluously added, forasmuch as by the name of hypostasis or first substance the idea of universality and of part is excluded. For we do not say that man in general is an hypostasis, nor that the hand is since it is only a part. But where "individual" is added, the idea of assumptibility is excluded from person; for the human nature in Christ is not a person, since it is assumed by a greater--that is, by the Word of God. It is, however, better to say that substance is here taken in a general sense, as divided into first and second, and when "individual" is added, it is restricted to first substance.
 
-Reply Obj. 3: Substantial differences being unknown to us, or at least unnamed by us, it is sometimes necessary to use accidental differences in the place of substantial; as, for example, we may say that fire is a simple, hot, and dry body: for proper accidents are the effects of substantial forms, and make them known. Likewise, terms expressive of intention can be used in defining realities if used to signify things which are unnamed. And so the term "individual" is placed in the definition of person to signify the mode of subsistence which belongs to particular substances.
+Reply Obj. 3: Substantial differences being unknown to us, or at least unnamed by us, it is sometimes necessary to use accidental differences in the place of substantial; as, for example, we may say that fire is a simple, hot, and dry body: for proper accidents are the effects of substantial forms, and make them known. Likewise, terms expressive of intention can be used in defining realities if used to signify things which are unnamed. And so the term
+"individual" is placed in the definition of person to signify the mode of subsistence which belongs to particular substances.
 
 Reply Obj. 4: According to the Philosopher (Metaph. v, 5), the word "nature" was first used to signify the generation of living things, which is called nativity. And because this kind of generation comes from an intrinsic principle, this term is extended to signify the intrinsic principle of any kind of movement. In this sense he defines "nature" (Phys. ii, 3). And since this kind of principle is either formal or material, both matter and form are commonly called nature.
 And as the essence of anything is completed by the form; so the essence of anything, signified by the definition, is commonly called nature. And here nature is taken in that sense. Hence Boethius says (De Duab. Nat.) that, "nature is the specific difference giving its form to each thing," for the specific difference completes the definition, and is derived from the special form of a thing. So in the definition of "person," which means the singular in a determined genus, it is more correct to use the term "nature" than "essence," because the latter is taken from being, which is most common.
@@ -4894,7 +4988,8 @@ Whether "Person" Is the Same As Hypostasis, Subsistence, and Essence?
 
 Objection 1: It would seem that "person" is the same as "hypostasis," "subsistence," and "essence." For Boethius says (De Duab. Nat.) that "the Greeks called the individual substance of the rational nature by the name hypostasis." But this with us signifies "person." Therefore "person" is altogether the same as "hypostasis."
 
-Obj. 2: Further, as we say there are three persons in God, so we say there are three subsistences in God; which implies that "person" and "subsistence" have the same meaning. Therefore "person" and "subsistence" mean the same.
+Obj. 2: Further, as we say there are three persons in God, so we say there are three subsistences in God; which implies that "person" and "subsistence" have the same meaning. Therefore "person" and
+"subsistence" mean the same.
 
 Obj. 3: Further, Boethius says (Com. Praed.) that the Greek _ousia,_ which means essence, signifies a being composed of matter and form.
 Now that which is composed of matter and form is the individual substance called "hypostasis" and "person." Therefore all the aforesaid names seem to have the same meaning.
@@ -4904,11 +4999,13 @@ Therefore, since genera and species are not hypostases or persons, these are not
 
 Obj. 5: Further, Boethius says (Com. Praed.) that matter is called hypostasis, and form is called _ousiosis_--that is, subsistence. But neither form nor matter can be called person. Therefore person differs from the others.
 
-_I answer that,_ According to the Philosopher (Metaph. v), substance is twofold. In one sense it means the quiddity of a thing, signified by its definition, and thus we say that the definition means the substance of a thing; in which sense substance is called by the Greeks _ousia,_ what we may call "essence." In another sense substance means a subject or _suppositum,_ which subsists in the genus of substance. To this, taken in a general sense, can be applied a name expressive of an intention; and thus it is called _suppositum._ It is also called by three names signifying a reality--that is, "a thing of nature," "subsistence," and "hypostasis," according to a threefold consideration of the substance thus named. For, as it exists in itself and not in another, it is called "subsistence"; as we say that those things subsist which exist in themselves, and not in another. As it underlies some common nature, it is called "a thing of nature"; as, for instance, this particular man is a human natural thing. As it underlies the accidents, it is called "hypostasis," or "substance." What these three names signify in common to the whole genus of substances, this name "person" signifies in the genus of rational substances.
+_I answer that,_ According to the Philosopher (Metaph. v), substance is twofold. In one sense it means the quiddity of a thing, signified by its definition, and thus we say that the definition means the substance of a thing; in which sense substance is called by the Greeks _ousia,_ what we may call "essence." In another sense substance means a subject or _suppositum,_ which subsists in the genus of substance. To this, taken in a general sense, can be applied a name expressive of an intention; and thus it is called _suppositum._ It is also called by three names signifying a reality--that is, "a thing of nature," "subsistence," and
+"hypostasis," according to a threefold consideration of the substance thus named. For, as it exists in itself and not in another, it is called "subsistence"; as we say that those things subsist which exist in themselves, and not in another. As it underlies some common nature, it is called "a thing of nature"; as, for instance, this particular man is a human natural thing. As it underlies the accidents, it is called "hypostasis," or "substance." What these three names signify in common to the whole genus of substances, this name "person" signifies in the genus of rational substances.
 
 Reply Obj. 1: Among the Greeks the term "hypostasis," taken in the strict interpretation of the word, signifies any individual of the genus substance; but in the usual way of speaking, it means the individual of the rational nature, by reason of the excellence of that nature.
 
-Reply Obj. 2: As we say "three persons" plurally in God, and "three subsistences," so the Greeks say "three hypostases." But because the word "substance," which, properly speaking, corresponds in meaning to "hypostasis," is used among us in an equivocal sense, since it sometimes means essence, and sometimes means hypostasis, in order to avoid any occasion of error, it was thought preferable to use "subsistence" for hypostasis, rather than "substance."
+Reply Obj. 2: As we say "three persons" plurally in God, and "three subsistences," so the Greeks say "three hypostases." But because the word "substance," which, properly speaking, corresponds in meaning to "hypostasis," is used among us in an equivocal sense, since it sometimes means essence, and sometimes means hypostasis, in order to avoid any occasion of error, it was thought preferable to use
+"subsistence" for hypostasis, rather than "substance."
 
 Reply Obj. 3: Strictly speaking, the essence is what is expressed by the definition. Now, the definition comprises the principles of the species, but not the individual principles. Hence in things composed of matter and form, the essence signifies not only the form, nor only the matter, but what is composed of matter and the common form, as the principles of the species. But what is composed of this matter and this form has the nature of hypostasis and person. For soul, flesh, and bone belong to the nature of man; whereas this soul, this flesh and this bone belong to the nature of this man. Therefore hypostasis and person add the individual principles to the idea of essence; nor are these identified with the essence in things composed of matter and form, as we said above when treating of divine simplicity (Q. 3, A. 3).
 
@@ -4927,7 +5024,8 @@ Obj. 2: Further, Boethius says (De Duab. Nat.): "The word person seems to be tak
 This, however, can apply to God only in a metaphorical sense.
 Therefore the word "person" is only applied to God metaphorically.
 
-Obj. 3: Further, every person is a hypostasis. But the word "hypostasis" does not apply to God, since, as Boethius says (De Duab.
+Obj. 3: Further, every person is a hypostasis. But the word
+"hypostasis" does not apply to God, since, as Boethius says (De Duab.
 Nat.), it signifies what is the subject of accidents, which do not exist in God. Jerome also says (Ep. ad Damas.) that, "in this word hypostasis, poison lurks in honey." Therefore the word "person" should not be said of God.
 
 Obj. 4: Further, if a definition is denied of anything, the thing defined is also denied of it. But the definition of "person," as given above, does not apply to God. Both because reason implies a discursive knowledge, which does not apply to God, as we proved above (Q. 14, A. 12); and thus God cannot be said to have "a rational nature." And also because God cannot be called an individual substance, since the principle of individuation is matter; while God is immaterial: nor is He the subject of accidents, so as to be called a substance. Therefore the word "person" ought not to be attributed to God.
@@ -4938,11 +5036,13 @@ _I answer that,_ "Person" signifies what is most perfect in all nature--that is,
 
 Reply Obj. 1: Although the word "person" is not found applied to God in Scripture, either in the Old or New Testament, nevertheless what the word signifies is found to be affirmed of God in many places of Scripture; as that He is the supreme self-subsisting being, and the most perfectly intelligent being. If we could speak of God only in the very terms themselves of Scripture, it would follow that no one could speak about God in any but the original language of the Old or New Testament. The urgency of confuting heretics made it necessary to find new words to express the ancient faith about God. Nor is such a kind of novelty to be shunned; since it is by no means profane, for it does not lead us astray from the sense of Scripture. The Apostle warns us to avoid "profane novelties of words" (1 Tim. 6:20).
 
-Reply Obj. 2: Although this name "person" may not belong to God as regards the origin of the term, nevertheless it excellently belongs to God in its objective meaning. For as famous men were represented in comedies and tragedies, the name "person" was given to signify those who held high dignity. Hence, those who held high rank in the Church came to be called "persons." Thence by some the definition of person is given as "hypostasis distinct by reason of dignity." And because subsistence in a rational nature is of high dignity, therefore every individual of the rational nature is called a "person." Now the dignity of the divine nature excels every other dignity; and thus the name "person" pre-eminently belongs to God.
+Reply Obj. 2: Although this name "person" may not belong to God as regards the origin of the term, nevertheless it excellently belongs to God in its objective meaning. For as famous men were represented in comedies and tragedies, the name "person" was given to signify those who held high dignity. Hence, those who held high rank in the Church came to be called "persons." Thence by some the definition of person is given as "hypostasis distinct by reason of dignity." And because subsistence in a rational nature is of high dignity, therefore every individual of the rational nature is called a
+"person." Now the dignity of the divine nature excels every other dignity; and thus the name "person" pre-eminently belongs to God.
 
 Reply Obj. 3: The word "hypostasis" does not apply to God as regards its source of origin, since He does not underlie accidents; but it applies to Him in its objective sense, for it is imposed to signify the subsistence. Jerome said that "poison lurks in this word," forasmuch as before it was fully understood by the Latins, the heretics used this term to deceive the simple, to make people profess many essences as they profess several hypostases, inasmuch as the word "substance," which corresponds to hypostasis in Greek, is commonly taken amongst us to mean essence.
 
-Reply Obj. 4: It may be said that God has a rational _nature,_ if reason be taken to mean, not discursive thought, but in a general sense, an intelligent nature. But God cannot be called an "individual" in the sense that His individuality comes from matter; but only in the sense which implies incommunicability. "Substance" can be applied to God in the sense of signifying self-subsistence.
+Reply Obj. 4: It may be said that God has a rational _nature,_ if reason be taken to mean, not discursive thought, but in a general sense, an intelligent nature. But God cannot be called an
+"individual" in the sense that His individuality comes from matter; but only in the sense which implies incommunicability. "Substance" can be applied to God in the sense of signifying self-subsistence.
 There are some, however, who say that the definition of Boethius, quoted above (A. 1), is not a definition of person in the sense we use when speaking of persons in God. Therefore Richard of St. Victor amends this definition by adding that "Person" in God is "the incommunicable existence of the divine nature." _______________________
 
 FOURTH ARTICLE [I, Q. 29, Art. 4]
@@ -4981,7 +5081,8 @@ So it does not follow that, although relation is contained in the signification 
 
 QUESTION 30
 
-THE PLURALITY OF PERSONS IN GOD (In Four Articles)
+THE PLURALITY OF PERSONS IN GOD
+(In Four Articles)
 
 We are now led to consider the plurality of the persons: about which there are four points of inquiry:
 
@@ -5100,7 +5201,8 @@ _I answer that,_ The very mode of expression itself shows that this term "person
 Now it is clear that this is not community of a real thing, as if one essence were common to the three; otherwise there would be only one person of the three, as also one essence.
 
 What is meant by such a community has been variously determined by those who have examined the subject. Some have called it a community of exclusion, forasmuch as the definition of "person" contains the word "incommunicable." Others thought it to be a community of intention, as the definition of person contains the word "individual"; as we say that to be a species is common to horse and ox. Both of these explanations, however, are excluded by the fact that "person" is not a name of exclusion nor of intention, but the name of a reality.
-We must therefore resolve that even in human affairs this name "person" is common by a community of idea, not as genus or species, but as a vague individual thing. The names of genera and species, as man or animal, are given to signify the common natures themselves, but not the intentions of those common natures, signified by the terms genus or species. The vague individual thing, as "some man," signifies the common nature with the determinate mode of existence of singular things--that is, something self-subsisting, as distinct from others. But the name of a designated singular thing signifies that which distinguishes the determinate thing; as the name Socrates signifies this flesh and this bone. But there is this difference--that the term "some man" signifies the nature, or the individual on the part of its nature, with the mode of existence of singular things; while this name "person" is not given to signify the individual on the part of the nature, but the subsistent reality in that nature. Now this is common in idea to the divine persons, that each of them subsists distinctly from the others in the divine nature.
+We must therefore resolve that even in human affairs this name
+"person" is common by a community of idea, not as genus or species, but as a vague individual thing. The names of genera and species, as man or animal, are given to signify the common natures themselves, but not the intentions of those common natures, signified by the terms genus or species. The vague individual thing, as "some man," signifies the common nature with the determinate mode of existence of singular things--that is, something self-subsisting, as distinct from others. But the name of a designated singular thing signifies that which distinguishes the determinate thing; as the name Socrates signifies this flesh and this bone. But there is this difference--that the term "some man" signifies the nature, or the individual on the part of its nature, with the mode of existence of singular things; while this name "person" is not given to signify the individual on the part of the nature, but the subsistent reality in that nature. Now this is common in idea to the divine persons, that each of them subsists distinctly from the others in the divine nature.
 Thus this name "person" is common in idea to the three divine persons.
 
 Reply Obj. 1: This argument is founded on a real community.
@@ -5111,7 +5213,8 @@ Reply Obj. 3: Although this community is logical and not real, yet it does not f
 
 QUESTION 31
 
-OF WHAT BELONGS TO THE UNITY OR PLURALITY IN GOD (In Four Articles)
+OF WHAT BELONGS TO THE UNITY OR PLURALITY IN GOD
+(In Four Articles)
 
 We now consider what belongs to the unity or plurality in God; which gives rise to four points of inquiry:
 
@@ -5130,7 +5233,8 @@ Whether There Is Trinity in God?
 
 Objection 1: It would seem there is not trinity in God. For every name in God signifies substance or relation. But this name "Trinity" does not signify the substance; otherwise it would be predicated of each one of the persons: nor does it signify relation; for it does not express a name that refers to another. Therefore the word "Trinity" is not to be applied to God.
 
-Obj. 2: Further, this word "trinity" is a collective term, since it signifies multitude. But such a word does not apply to God; as the unity of a collective name is the least of unities, whereas in God there exists the greatest possible unity. Therefore this word "trinity" does not apply to God.
+Obj. 2: Further, this word "trinity" is a collective term, since it signifies multitude. But such a word does not apply to God; as the unity of a collective name is the least of unities, whereas in God there exists the greatest possible unity. Therefore this word
+"trinity" does not apply to God.
 
 Obj. 3: Further, every trine is threefold. But in God there is not triplicity; since triplicity is a kind of inequality. Therefore neither is there trinity in God.
 
@@ -5142,7 +5246,8 @@ _On the contrary,_ Athanasius says: "Unity in Trinity; and Trinity in Unity is t
 
 _I answer that,_ The name "Trinity" in God signifies the determinate number of persons. And so the plurality of persons in God requires that we should use the word trinity; because what is indeterminately signified by plurality, is signified by trinity in a determinate manner.
 
-Reply Obj. 1: In its etymological sense, this word "Trinity" seems to signify the one essence of the three persons, according as trinity may mean trine-unity. But in the strict meaning of the term it rather signifies the number of persons of one essence; and on this account we cannot say that the Father is the Trinity, as He is not three persons. Yet it does not mean the relations themselves of the Persons, but rather the number of persons related to each other; and hence it is that the word in itself does not express regard to another.
+Reply Obj. 1: In its etymological sense, this word "Trinity" seems to signify the one essence of the three persons, according as trinity may mean trine-unity. But in the strict meaning of the term it rather signifies the number of persons of one essence; and on this account we cannot say that the Father is the Trinity, as He is not three persons. Yet it does not mean the relations themselves of the
+Persons, but rather the number of persons related to each other; and hence it is that the word in itself does not express regard to another.
 
 Reply Obj. 2: Two things are implied in a collective term, plurality of the _supposita,_ and a unity of some kind of order. For "people" is a multitude of men comprehended under a certain order. In the first sense, this word "trinity" is like other collective words; but in the second sense it differs from them, because in the divine Trinity not only is there unity of order, but also with this there is unity of essence.
 
@@ -5169,7 +5274,8 @@ Obj. 4: Further, the terms "other person" and "other thing" [alius et aliud] hav
 _On the contrary,_ Augustine [*Fulgentius, De Fide ad Petrum i.] says:
 "There is one essence of the Father and Son and Holy Ghost, in which the Father is not one thing, the Son another, and the Holy Ghost another; although the Father is one person, the Son another, and the Holy Ghost another."
 
-_I answer that,_ Since as Jerome remarks [*In substance, Ep. lvii.], a heresy arises from words wrongly used, when we speak of the Trinity we must proceed with care and with befitting modesty; because, as Augustine says (De Trin. i, 3), "nowhere is error more harmful, the quest more toilsome, the finding more fruitful." Now, in treating of the Trinity, we must beware of two opposite errors, and proceed cautiously between them--namely, the error of Arius, who placed a Trinity of substance with the Trinity of persons; and the error of Sabellius, who placed unity of person with the unity of essence.
+_I answer that,_ Since as Jerome remarks [*In substance, Ep. lvii.], a heresy arises from words wrongly used, when we speak of the Trinity we must proceed with care and with befitting modesty; because, as
+Augustine says (De Trin. i, 3), "nowhere is error more harmful, the quest more toilsome, the finding more fruitful." Now, in treating of the Trinity, we must beware of two opposite errors, and proceed cautiously between them--namely, the error of Arius, who placed a Trinity of substance with the Trinity of persons; and the error of Sabellius, who placed unity of person with the unity of essence.
 
 Thus, to avoid the error of Arius we must shun the use of the terms diversity and difference in God, lest we take away the unity of essence: we may, however, use the term "distinction" on account of the relative opposition. Hence whenever we find terms of "diversity" or "difference" of Persons used in an authentic work, these terms of "diversity" or "difference" are taken to mean "distinction." But lest the simplicity and singleness of the divine essence be taken away, the terms "separation" and "division," which belong to the parts of a whole, are to be avoided: and lest quality be taken away, we avoid the use of the term "disparity": and lest we remove similitude, we avoid the terms "alien" and "discrepant." For Ambrose says (De Fide i) that "in the Father and the Son there is no discrepancy, but one Godhead": and according to Hilary, as quoted above, "in God there is nothing alien, nothing separable."
 
@@ -5192,7 +5298,8 @@ Whether the Exclusive Word "Alone" Should Be Added to the Essential Term in God?
 Objection 1: It would seem that the exclusive word "alone" [solus] is not to be added to an essential term in God. For, according to the Philosopher (Elench. ii, 3), "He is alone who is not with another."
 But God is with the angels and the souls of the saints. Therefore we cannot say that God is alone.
 
-Obj. 2: Further, whatever is joined to the essential term in God can be predicated of every person _per se,_ and of all the persons together; for, as we can properly say that God is wise, we can say the Father is a wise God; and the Trinity is a wise God. But Augustine says (De Trin. vi, 9): "We must consider the opinion that the Father is not true God alone." Therefore God cannot be said to be alone.
+Obj. 2: Further, whatever is joined to the essential term in God can be predicated of every person _per se,_ and of all the persons together; for, as we can properly say that God is wise, we can say the Father is a wise God; and the Trinity is a wise God. But
+Augustine says (De Trin. vi, 9): "We must consider the opinion that the Father is not true God alone." Therefore God cannot be said to be alone.
 
 Obj. 3: Further if this expression "alone" is joined to an essential term, it would be so joined as regards either the personal predicate or the essential predicate. But it cannot be the former, as it is false to say, "God alone is Father," since man also is a father; nor, again, can it be applied as regards the latter, for, if this saying were true, "God alone creates," it would follow that the "Father alone creates," as whatever is said of God can be said of the Father; and it would be false, as the Son also creates. Therefore this expression "alone" cannot be joined to an essential term in God.
 
@@ -5233,7 +5340,8 @@ Reply Obj. 4: We do not say absolutely that the Son alone is Most High; but that
 
 QUESTION 32
 
-THE KNOWLEDGE OF THE DIVINE PERSONS (In Four Articles)
+THE KNOWLEDGE OF THE DIVINE PERSONS
+(In Four Articles)
 
 We proceed to inquire concerning the knowledge of the divine persons; and this involves four points of inquiry:
 
@@ -5258,7 +5366,8 @@ Obj. 3: Further, it seems to be superfluous to teach what cannot be known by nat
 
 _On the contrary,_ Hilary says (De Trin. i), "Let no man think to reach the sacred mystery of generation by his own mind." And Ambrose says (De Fide ii, 5), "It is impossible to know the secret of generation. The mind fails, the voice is silent." But the trinity of the divine persons is distinguished by origin of generation and procession (Q. 30, A. 2). Since, therefore, man cannot know, and with his understanding grasp that for which no necessary reason can be given, it follows that the trinity of persons cannot be known by reason.
 
-_I answer that,_ It is impossible to attain to the knowledge of the Trinity by natural reason. For, as above explained (Q. 12, AA. 4, 12), man cannot obtain the knowledge of God by natural reason except from creatures. Now creatures lead us to the knowledge of God, as effects do to their cause. Accordingly, by natural reason we can know of God that only which of necessity belongs to Him as the principle of things, and we have cited this fundamental principle in treating of God as above (Q. 12, A. 12). Now, the creative power of God is common to the whole Trinity; and hence it belongs to the unity of the essence, and not to the distinction of the persons. Therefore, by natural reason we can know what belongs to the unity of the essence, but not what belongs to the distinction of the persons. Whoever, then, tries to prove the trinity of persons by natural reason, derogates from faith in two ways. Firstly, as regards the dignity of faith itself, which consists in its being concerned with invisible things, that exceed human reason; wherefore the Apostle says that "faith is of things that appear not" (Heb. 11:1), and the same Apostle says also, "We speak wisdom among the perfect, but not the wisdom of this world, nor of the princes of this world; but we speak the wisdom of God in a mystery which is hidden" (1 Cor. 2:6, 7).
+_I answer that,_ It is impossible to attain to the knowledge of the Trinity by natural reason. For, as above explained (Q. 12, AA. 4, 12), man cannot obtain the knowledge of God by natural reason except from creatures. Now creatures lead us to the knowledge of God, as effects do to their cause. Accordingly, by natural reason we can know of God that only which of necessity belongs to Him as the principle of things, and we have cited this fundamental principle in treating of God as above (Q. 12, A. 12). Now, the creative power of God is common to the whole Trinity; and hence it belongs to the unity of the essence, and not to the distinction of the persons. Therefore, by natural reason we can know what belongs to the unity of the essence, but not what belongs to the distinction of the persons. Whoever, then, tries to prove the trinity of persons by natural reason, derogates from faith in two ways. Firstly, as regards the dignity of faith itself, which consists in its being concerned with invisible things, that exceed human reason; wherefore the Apostle says that "faith is of things that appear not" (Heb. 11:1), and the same
+Apostle says also, "We speak wisdom among the perfect, but not the wisdom of this world, nor of the princes of this world; but we speak the wisdom of God in a mystery which is hidden" (1 Cor. 2:6, 7).
 Secondly, as regards the utility of drawing others to the faith. For when anyone in the endeavor to prove the faith brings forward reasons which are not cogent, he falls under the ridicule of the unbelievers: since they suppose that we stand upon such reasons, and that we believe on such grounds.
 
 Therefore, we must not attempt to prove what is of faith, except by authority alone, to those who receive the authority; while as regards others it suffices to prove that what faith teaches is not impossible.
@@ -5301,7 +5410,8 @@ For, since the very specific idea of a relation is that it refers to another, it
 
 Further, in God there is no need to admit any real relation to the creature (Q. 28, A. 1, 3); while there is no reason against our admitting in God, many logical relations. But in the Father there must be a real relation to the Son and to the Holy Ghost. Hence, corresponding to the two relations of the Son and of the Holy Ghost, whereby they are related to the Father, we must understand two relations in the Father, whereby He is related to the Son and to the Holy Ghost. Hence, since there is only one Person of the Father, it is necessary that the relations should be separately signified in the abstract; and these are what we mean by properties and notions.
 
-Reply Obj. 1: Although the notions are not mentioned in Holy Scripture, yet the persons are mentioned, comprising the idea of notions, as the abstract is contained in the concrete.
+Reply Obj. 1: Although the notions are not mentioned in Holy
+Scripture, yet the persons are mentioned, comprising the idea of notions, as the abstract is contained in the concrete.
 
 Reply Obj. 2: In God the notions have their significance not after the manner of realities, but by way of certain ideas whereby the persons are known; although in God these notions or relations are real, as stated above (Q. 28, A. 1). Therefore whatever has order to any essential or personal act, cannot be applied to the notions; forasmuch as this is against their mode of signification. Hence we cannot say that paternity begets, or creates, or is wise, or is intelligent. The essentials, however, which are not ordered to any act, but simply remove created conditions from God, can be predicated of the notions; for we can say that paternity is eternal, or immense, or such like. So also on account of the real identity, substantive terms, whether personal or essential, can be predicated of the notions; for we can say that paternity is God, and that paternity is the Father.
 
@@ -5321,9 +5431,11 @@ Obj. 4: _On the contrary,_ It seems that there are more; because as the Father i
 
 Obj. 5: Further, as the Father and the Son are the common origin of the Holy Ghost, so it is common to the Son and the Holy Ghost to proceed from the Father. Therefore, as one notion is common to the Father and the Son, so there ought to be one notion common to the Son and to the Holy Ghost.
 
-_I answer that,_ A notion is the proper idea whereby we know a divine Person. Now the divine persons are multiplied by reason of their origin: and origin includes the idea of someone from whom another comes, and of someone that comes from another, and by these two modes a person can be known. Therefore the Person of the Father cannot be known by the fact that He is from another; but by the fact that He is from no one; and thus the notion that belongs to Him is called "innascibility." As the source of another, He can be known in two ways, because as the Son is from Him, the Father is known by the notion of "paternity"; and as the Holy Ghost is from Him, He is known by the notion of "common spiration." The Son can be known as begotten by another, and thus He is known by "filiation"; and also by another person proceeding from Him, the Holy Ghost, and thus He is known in the same way as the Father is known, by "common spiration." The Holy Ghost can be known by the fact that He is from another, or from others; thus He is known by "procession"; but not by the fact that another is from Him, as no divine person proceeds from Him.
+_I answer that,_ A notion is the proper idea whereby we know a divine Person. Now the divine persons are multiplied by reason of their origin: and origin includes the idea of someone from whom another comes, and of someone that comes from another, and by these two modes a person can be known. Therefore the Person of the Father cannot be known by the fact that He is from another; but by the fact that He is from no one; and thus the notion that belongs to Him is called
+"innascibility." As the source of another, He can be known in two ways, because as the Son is from Him, the Father is known by the notion of "paternity"; and as the Holy Ghost is from Him, He is known by the notion of "common spiration." The Son can be known as begotten by another, and thus He is known by "filiation"; and also by another person proceeding from Him, the Holy Ghost, and thus He is known in the same way as the Father is known, by "common spiration." The Holy Ghost can be known by the fact that He is from another, or from others; thus He is known by "procession"; but not by the fact that another is from Him, as no divine person proceeds from Him.
 
-Therefore, there are Five notions in God: "innascibility," "paternity," "filiation," "common spiration," and "procession." Of these only four are relations, for "innascibility" is not a relation, except by reduction, as will appear later (Q. 33, A. 4, ad 3).
+Therefore, there are Five notions in God: "innascibility,"
+"paternity," "filiation," "common spiration," and "procession." Of these only four are relations, for "innascibility" is not a relation, except by reduction, as will appear later (Q. 33, A. 4, ad 3).
 Four only are properties. For "common spiration" is not a property; because it belongs to two persons. Three are personal notions--i.e. constituting persons, "paternity," "filiation," and "procession."
 "Common spiration" and "innascibility" are called notions of Persons, but not personal notions, as we shall explain further on (Q. 40, A. 1, ad 1).
 
@@ -5357,7 +5469,8 @@ _______________________
 
 QUESTION 33
 
-OF THE PERSON OF THE FATHER (In Four Articles)
+OF THE PERSON OF THE FATHER
+(In Four Articles)
 
 We now consider the persons singly; and first, the Person of the Father, concerning Whom there are four points of inquiry:
 
@@ -5464,9 +5577,11 @@ Now in things created a first principle is known in two ways; in one way as the 
 
 Reply Obj. 1: Some there are who say that innascibility, signified by the word "unbegotten," as a property of the Father, is not a negative term only, but either that it means both these things together--namely, that the Father is from no one, and that He is the principle of others; or that it imports universal authority, or also His plenitude as the source of all. This, however, does not seem true, because thus innascibility would not be a property distinct from paternity and spiration; but would include them as the proper is included in the common. For source and authority signify in God nothing but the principle of origin. We must therefore say with Augustine (De Trin. v, 7) that "unbegotten" imports the negation of passive generation. For he says that "unbegotten" has the same meaning as "not a son." Nor does it follow that "unbegotten" is not the proper notion of the Father; for primary and simple things are notified by negations; as, for instance, a point is defined as what has no part.
 
-Reply Obj. 2: "Unbegotten" is taken sometimes in a negative sense only, and in that sense Jerome says that "the Holy Ghost is unbegotten," that is, He is not begotten. Otherwise "unbegotten" may be taken in a kind of privative sense, but not as implying any imperfection. For privation can be taken in many ways; in one way when a thing has not what is naturally belongs to another, even though it is not of its own nature to have it; as, for instance, if a stone be called a dead thing, as wanting life, which naturally belongs to some other things. In another sense, privation is so called when something has not what naturally belongs to some members of its genus; as for instance when a mole is called blind. In a third sense privation means the absence of what something ought to have; in which sense, privation imports an imperfection. In this sense, "unbegotten" is not attributed to the Father as a privation, but it may be so attributed in the second sense, meaning that a certain person of the divine nature is not begotten, while some person of the same nature is begotten. In this sense the term "unbegotten" can be applied also to the Holy Ghost. Hence to consider it as a term proper to the Father alone, it must be further understood that the name "unbegotten" belongs to a divine person as the principle of another person; so that it be understood to imply negation in the genus of principle taken personally in God. Or that there be understood in the term "unbegotten" that He is not in any way derived from another; and not only that He is not from another by way only of generation. In this sense the term "unbegotten" does not belong at all to the Holy Ghost, Who is from another by procession, as a subsisting person; nor does it belong to the divine essence, of which it may be said that it is in the Son or in the Holy Ghost from another--namely, from the Father.
+Reply Obj. 2: "Unbegotten" is taken sometimes in a negative sense only, and in that sense Jerome says that "the Holy Ghost is unbegotten," that is, He is not begotten. Otherwise "unbegotten" may be taken in a kind of privative sense, but not as implying any imperfection. For privation can be taken in many ways; in one way when a thing has not what is naturally belongs to another, even though it is not of its own nature to have it; as, for instance, if a stone be called a dead thing, as wanting life, which naturally belongs to some other things. In another sense, privation is so called when something has not what naturally belongs to some members of its genus; as for instance when a mole is called blind. In a third sense privation means the absence of what something ought to have; in which sense, privation imports an imperfection. In this sense,
+"unbegotten" is not attributed to the Father as a privation, but it may be so attributed in the second sense, meaning that a certain person of the divine nature is not begotten, while some person of the same nature is begotten. In this sense the term "unbegotten" can be applied also to the Holy Ghost. Hence to consider it as a term proper to the Father alone, it must be further understood that the name "unbegotten" belongs to a divine person as the principle of another person; so that it be understood to imply negation in the genus of principle taken personally in God. Or that there be understood in the term "unbegotten" that He is not in any way derived from another; and not only that He is not from another by way only of generation. In this sense the term "unbegotten" does not belong at all to the Holy Ghost, Who is from another by procession, as a subsisting person; nor does it belong to the divine essence, of which it may be said that it is in the Son or in the Holy Ghost from another--namely, from the Father.
 
-Reply Obj. 3: According to Damascene (De Fide Orth. ii, 9), "unbegotten" in one sense signifies the same as "uncreated"; and thus it applies to the substance, for thereby does the created substance differ from the uncreated. In another sense it signifies what is not begotten, and in this sense it is a relative term; just as negation is reduced to the genus of affirmation, as "not man" is reduced to the genus of substance, and "not white" to the genus of quality.
+Reply Obj. 3: According to Damascene (De Fide Orth. ii, 9),
+"unbegotten" in one sense signifies the same as "uncreated"; and thus it applies to the substance, for thereby does the created substance differ from the uncreated. In another sense it signifies what is not begotten, and in this sense it is a relative term; just as negation is reduced to the genus of affirmation, as "not man" is reduced to the genus of substance, and "not white" to the genus of quality.
 Hence, since "begotten" implies relation in God, "unbegotten" belongs also to relation. Thus it does not follow that the Father unbegotten is substantially distinguished from the Son begotten; but only by relation; that is, as the relation of Son is denied of the Father.
 
 Reply Obj. 4: In every genus there must be something first; so in the divine nature there must be some one principle which is not from another, and which we call "unbegotten." To admit two innascibles is to suppose the existence of two Gods, and two divine natures. Hence Hilary says (De Synod.): "As there is one God, so there cannot be two innascibles." And this especially because, did two innascibles exist, one would not be from the other, and they would not be distinguished by relative opposition: therefore they would be distinguished from each other by diversity of nature.
@@ -5475,7 +5590,8 @@ Reply Obj. 5: The property of the Father, whereby He is not from another, is mor
 
 QUESTION 34
 
-OF THE PERSON OF THE SON (In Three Articles)
+OF THE PERSON OF THE SON
+(In Three Articles)
 
 We next consider the person of the Son. Three names are attributed to the Son--namely, "Son," "Word," and "Image." The idea of Son is gathered from the idea of Father. Hence it remains for us to consider Word and Image.
 
@@ -5512,11 +5628,14 @@ Now word is taken strictly in God, as signifying the concept of the intellect. H
 
 Reply Obj. 1: The Arians, who sprang from Origen, declared that the Son differed in substance from the Father. Hence, they endeavored to maintain that when the Son of God is called the Word, this is not to be understood in a strict sense; lest the idea of the Word proceeding should compel them to confess that the Son of God is of the same substance as the Father. For the interior word proceeds in such a manner from the one who pronounces it, as to remain within him. But supposing Word to be said metaphorically of God, we must still admit Word in its strict sense. For if a thing be called a word metaphorically, this can only be by reason of some manifestation; either it makes something manifest as a word, or it is manifested by a word. If manifested by a word, there must exist a word whereby it is manifested. If it is called a word because it exteriorly manifests, what it exteriorly manifests cannot be called word except in as far as it signifies the interior concept of the mind, which anyone may also manifest by exterior signs. Therefore, although Word may be sometimes said of God metaphorically, nevertheless we must also admit Word in the proper sense, and which is said personally.
 
-Reply Obj. 2: Nothing belonging to the intellect can be applied to God personally, except word alone; for word alone signifies that which emanates from another. For what the intellect forms in its conception is the word. Now, the intellect itself, according as it is made actual by the intelligible species, is considered absolutely; likewise the act of understanding which is to the actual intellect what existence is to actual being; since the act of understanding does not signify an act going out from the intelligent agent, but an act remaining in the agent. Therefore when we say that word is knowledge, the term knowledge does not mean the act of a knowing intellect, or any one of its habits, but stands for what the intellect conceives by knowing. Hence also Augustine says (De Trin. vii, 1) that the Word is "begotten wisdom;" for it is nothing but the concept of the Wise One; and in the same way It can be called "begotten knowledge." Thus can also be explained how "to speak" is in God "to see by thought," forasmuch as the Word is conceived by the gaze of the divine thought. Still the term "thought" does not properly apply to the Word of God. For Augustine says (De Trin. xv, 16): "Therefore do we speak of the Word of God, and not of the Thought of God, lest we believe that in God there is something unstable, now assuming the form of Word, now putting off that form and remaining latent and as it were formless." For thought consists properly in the search after the truth, and this has no place in God.
+Reply Obj. 2: Nothing belonging to the intellect can be applied to God personally, except word alone; for word alone signifies that which emanates from another. For what the intellect forms in its conception is the word. Now, the intellect itself, according as it is made actual by the intelligible species, is considered absolutely; likewise the act of understanding which is to the actual intellect what existence is to actual being; since the act of understanding does not signify an act going out from the intelligent agent, but an act remaining in the agent. Therefore when we say that word is knowledge, the term knowledge does not mean the act of a knowing intellect, or any one of its habits, but stands for what the intellect conceives by knowing. Hence also Augustine says (De Trin. vii, 1) that the Word is "begotten wisdom;" for it is nothing but the concept of the Wise One; and in the same way It can be called
+"begotten knowledge." Thus can also be explained how "to speak" is in God "to see by thought," forasmuch as the Word is conceived by the gaze of the divine thought. Still the term "thought" does not properly apply to the Word of God. For Augustine says (De Trin. xv, 16): "Therefore do we speak of the Word of God, and not of the
+Thought of God, lest we believe that in God there is something unstable, now assuming the form of Word, now putting off that form and remaining latent and as it were formless." For thought consists properly in the search after the truth, and this has no place in God.
 But when the intellect attains to the form of truth, it does not think, but perfectly contemplates the truth. Hence Anselm (Monol. lx) takes "thought" in an improper sense for "contemplation."
 
 Reply Obj. 3: As, properly speaking, Word in God is said personally, and not essentially, so likewise is to "speak." Hence, as the Word is not common to the Father, Son and Holy Ghost, so it is not true that the Father, Son, and Holy Ghost are one speaker. So Augustine says (De Trin. vii, 1): "He who speaks in that co-eternal Word is understood as not alone in God, but as being with that very Word, without which, forsooth, He would not be speaking." On the other hand, "to be spoken" belongs to each Person, for not only is the word spoken, but also the thing understood or signified by the word.
-Therefore in this manner to one person alone in God does it belong to be spoken in the same way as a word is spoken; whereas in the way whereby a thing is spoken as being understood in the word, it belongs to each Person to be spoken. For the Father, by understanding Himself, the Son and the Holy Ghost, and all other things comprised in this knowledge, conceives the Word; so that thus the whole Trinity is "spoken" in the Word; and likewise also all creatures: as the intellect of a man by the word he conceives in the act of understanding a stone, speaks a stone. Anselm took the term "speak" improperly for the act of understanding; whereas they really differ from each other; for "to understand" means only the habitude of the intelligent agent to the thing understood, in which habitude no trace of origin is conveyed, but only a certain information of our intellect; forasmuch as our intellect is made actual by the form of the thing understood. In God, however, it means complete identity, because in God the intellect and the thing understood are altogether the same, as was proved above (Q. 14, AA. 4, 5). Whereas to "speak" means chiefly the habitude to the word conceived; for "to speak" is nothing but to utter a word. But by means of the word it imports a habitude to the thing understood which in the word uttered is manifested to the one who understands. Thus, only the Person who utters the Word is "speaker" in God, although each Person understands and is understood, and consequently is spoken by the Word.
+Therefore in this manner to one person alone in God does it belong to be spoken in the same way as a word is spoken; whereas in the way whereby a thing is spoken as being understood in the word, it belongs to each Person to be spoken. For the Father, by understanding
+Himself, the Son and the Holy Ghost, and all other things comprised in this knowledge, conceives the Word; so that thus the whole Trinity is "spoken" in the Word; and likewise also all creatures: as the intellect of a man by the word he conceives in the act of understanding a stone, speaks a stone. Anselm took the term "speak" improperly for the act of understanding; whereas they really differ from each other; for "to understand" means only the habitude of the intelligent agent to the thing understood, in which habitude no trace of origin is conveyed, but only a certain information of our intellect; forasmuch as our intellect is made actual by the form of the thing understood. In God, however, it means complete identity, because in God the intellect and the thing understood are altogether the same, as was proved above (Q. 14, AA. 4, 5). Whereas to "speak" means chiefly the habitude to the word conceived; for "to speak" is nothing but to utter a word. But by means of the word it imports a habitude to the thing understood which in the word uttered is manifested to the one who understands. Thus, only the Person who utters the Word is "speaker" in God, although each Person understands and is understood, and consequently is spoken by the Word.
 
 Reply Obj. 4: The term "word" is there taken figuratively, as the thing signified or effected by word is called word. For thus creatures are said to do the word of God, as executing any effect, whereto they are ordained from the word conceived of the divine wisdom; as anyone is said to do the word of the king when he does the work to which he is appointed by the king's word. _______________________
 
@@ -5584,7 +5703,8 @@ Nevertheless the Word is expressive and operative of beings, but is expressive a
 
 QUESTION 35
 
-OF THE IMAGE (In Two Articles)
+OF THE IMAGE
+(In Two Articles)
 
 We next inquire concerning the image: about which there are two points of inquiry:
 
@@ -5644,7 +5764,8 @@ Reply Obj. 3: The image of a thing may be found in something in two ways. In one
 
 QUESTION 36
 
-OF THE PERSON OF THE HOLY GHOST (In Four Articles)
+OF THE PERSON OF THE HOLY GHOST
+(In Four Articles)
 
 We proceed to treat of what belongs to the person of the Holy Ghost, Who is called not only the Holy Ghost, but also the Love and Gift of God. Concerning the name "Holy Ghost" there are four points of inquiry:
 
@@ -5660,7 +5781,8 @@ FIRST ARTICLE [I, Q. 36, Art. 1]
 
 Whether This Name "Holy Ghost" Is the Proper Name of One Divine Person?
 
-Objection 1: It would seem that this name, "Holy Ghost," is not the proper name of one divine person. For no name which is common to the three persons is the proper name of any one person. But this name of 'Holy Ghost' [*It should be borne in mind that the word "ghost" is the old English equivalent for the Latin "spiritus,"] whether in the sense of "breath" or "blast," or in the sense of "spirit," as an immaterial substance. Thus, we read in the former sense (Hampole, Psalter x, 7), "The Gost of Storms" [spiritus procellarum], and in the latter "Trubled gost is sacrifice of God" (Prose Psalter, A.D. 1325), and "Oure wrestlynge is . . . against the spiritual wicked gostes of the ayre" (More, "Comfort against Tribulation"); and in our modern expression of "giving up the ghost." As applied to God, and not specially to the third Holy Person, we have an example from Maunder, "Jhesu Criste was the worde and the goste of Good." (See Oxford Dictionary).) is common to the three persons; for Hilary (De Trin. viii) shows that the "Spirit of God" sometimes means the Father, as in the words of Isa. 61:1: "The Spirit of the Lord is upon me;" and sometimes the Son, as when the Son says: "In the Spirit of God I cast out devils" (Matt. 12:28), showing that He cast out devils by His own natural power; and that sometimes it means the Holy Ghost, as in the words of Joel 2:28: "I will pour out of My Spirit over all flesh."
+Objection 1: It would seem that this name, "Holy Ghost," is not the proper name of one divine person. For no name which is common to the three persons is the proper name of any one person. But this name of 'Holy Ghost' [*It should be borne in mind that the word "ghost" is the old English equivalent for the Latin "spiritus,"] whether in the sense of "breath" or "blast," or in the sense of "spirit," as an immaterial substance. Thus, we read in the former sense (Hampole, Psalter x, 7), "The Gost of Storms" [spiritus procellarum], and in the latter
+"Trubled gost is sacrifice of God" (Prose Psalter, A.D. 1325), and "Oure wrestlynge is . . . against the spiritual wicked gostes of the ayre" (More, "Comfort against Tribulation"); and in our modern expression of "giving up the ghost." As applied to God, and not specially to the third Holy Person, we have an example from Maunder, "Jhesu Criste was the worde and the goste of Good." (See Oxford Dictionary).) is common to the three persons; for Hilary (De Trin. viii) shows that the "Spirit of God" sometimes means the Father, as in the words of Isa. 61:1: "The Spirit of the Lord is upon me;" and sometimes the Son, as when the Son says: "In the Spirit of God I cast out devils" (Matt. 12:28), showing that He cast out devils by His own natural power; and that sometimes it means the Holy Ghost, as in the words of Joel 2:28: "I will pour out of My Spirit over all flesh."
 Therefore this name 'Holy Ghost' is not the proper name of a divine person.
 
 Obj. 2: Further, the names of the divine persons are relative terms, as Boethius says (De Trin.). But this name "Holy Ghost" is not a relative term. Therefore this name is not the proper name of a divine Person.
@@ -5674,7 +5796,8 @@ _I answer that,_ While there are two processions in God, one of these, the proce
 
 Reply Obj. 1: The expression Holy Spirit, if taken as two words, is applicable to the whole Trinity: because by 'spirit' the immateriality of the divine substance is signified; for corporeal spirit is invisible, and has but little matter; hence we apply this term to all immaterial and invisible substances. And by adding the word "holy" we signify the purity of divine goodness. But if Holy Spirit be taken as one word, it is thus that the expression, in the usage of the Church, is accommodated to signify one of the three persons, the one who proceeds by way of love, for the reason above explained.
 
-Reply Obj. 2: Although this name "Holy Ghost" does not indicate a relation, still it takes the place of a relative term, inasmuch as it is accommodated to signify a Person distinct from the others by relation only. Yet this name may be understood as including a relation, if we understand the Holy Spirit as being breathed [spiratus].
+Reply Obj. 2: Although this name "Holy Ghost" does not indicate a relation, still it takes the place of a relative term, inasmuch as it is accommodated to signify a Person distinct from the others by relation only. Yet this name may be understood as including a relation, if we understand the Holy Spirit as being breathed
+[spiratus].
 
 Reply Obj. 3: In the name Son we understand that relation only which is of something from a principle, in regard to that principle: but in the name "Father" we understand the relation of principle; and likewise in the name of Spirit inasmuch as it implies a moving power.
 But to no creature does it belong to be a principle as regards a divine person; but rather the reverse. Therefore we can say "our Father," and "our Spirit"; but we cannot say "our Son." _______________________
@@ -5697,7 +5820,8 @@ Father, and in His only Son our Lord Jesus Christ, and in the one
 Holy Ghost proceeding from the Father, and abiding in the Son."
 Therefore the Holy Ghost does not proceed from the Son.
 
-Obj. 5: Further, the Son proceeds as the Word. But our breath [spiritus] does not seem to proceed in ourselves from our word.
+Obj. 5: Further, the Son proceeds as the Word. But our breath
+[spiritus] does not seem to proceed in ourselves from our word.
 Therefore the Holy Ghost does not proceed from the Son.
 
 Obj. 6: Further, the Holy Ghost proceeds perfectly from the Father.
@@ -5709,7 +5833,8 @@ Sancti, ii): "The Son and the Holy Ghost have their Being from the Father; but e
 _On the contrary,_ Athanasius says: "The Holy Ghost is from the Father and the Son; not made, nor created, nor begotten, but proceeding."
 
 _I answer that,_ It must be said that the Holy Ghost is from the Son.
-For if He were not from Him, He could in no wise be personally distinguished from Him; as appears from what has been said above (Q. 28, A. 3; Q. 30, A. 2). For it cannot be said that the divine Persons are distinguished from each other in any absolute sense; for it would follow that there would not be one essence of the three persons: since everything that is spoken of God in an absolute sense, belongs to the unity of essence. Therefore it must be said that the divine persons are distinguished from each other only by the relations. Now the relations cannot distinguish the persons except forasmuch as they are opposite relations; which appears from the fact that the Father has two relations, by one of which He is related to the Son, and by the other to the Holy Ghost; but these are not opposite relations, and therefore they do not make two persons, but belong only to the one person of the Father. If therefore in the Son and the Holy Ghost there were two relations only, whereby each of them were related to the Father, these relations would not be opposite to each other, as neither would be the two relations whereby the Father is related to them. Hence, as the person of the Father is one, it would follow that the person of the Son and of the Holy Ghost would be one, having two relations opposed to the two relations of the Father. But this is heretical since it destroys the Faith in the Trinity. Therefore the Son and the Holy Ghost must be related to each other by opposite relations. Now there cannot be in God any relations opposed to each other, except relations of origin, as proved above (Q. 28, A. 4). And opposite relations of origin are to be understood as of a "principle," and of what is "from the principle." Therefore we must conclude that it is necessary to say that either the Son is from the Holy Ghost; which no one says; or that the Holy Ghost is from the Son, as we confess.
+For if He were not from Him, He could in no wise be personally distinguished from Him; as appears from what has been said above (Q. 28, A. 3; Q. 30, A. 2). For it cannot be said that the divine Persons are distinguished from each other in any absolute sense; for it would follow that there would not be one essence of the three persons: since everything that is spoken of God in an absolute sense, belongs to the unity of essence. Therefore it must be said that the divine persons are distinguished from each other only by the relations. Now the relations cannot distinguish the persons except forasmuch as they are opposite relations; which appears from the fact that the Father has two relations, by one of which He is related to the Son, and by the other to the Holy Ghost; but these are not opposite relations, and therefore they do not make two persons, but belong only to the one person of the Father. If therefore in the Son and the Holy Ghost there were two relations only, whereby each of them were related to the Father, these relations would not be opposite to each other, as neither would be the two relations whereby the Father is related to them. Hence, as the person of the Father is one, it would follow that the person of the Son and of the Holy Ghost would be one, having two relations opposed to the two relations of the Father. But this is heretical since it destroys the Faith in the Trinity. Therefore the Son and the Holy Ghost must be related to each other by opposite relations. Now there cannot be in God any relations opposed to each other, except relations of origin, as proved above (Q. 28, A. 4). And opposite relations of origin are to be understood as of a
+"principle," and of what is "from the principle." Therefore we must conclude that it is necessary to say that either the Son is from the Holy Ghost; which no one says; or that the Holy Ghost is from the Son, as we confess.
 
 Furthermore, the order of the procession of each one agrees with this conclusion. For it was said above (Q. 27, AA. 2, 4; Q. 28, A. 4), that the Son proceeds by the way of the intellect as Word, and the Holy Ghost by way of the will as Love. Now love must proceed from a word. For we do not love anything unless we apprehend it by a mental conception. Hence also in this way it is manifest that the Holy Ghost proceeds from the Son.
 
@@ -5747,7 +5872,8 @@ Obj. 3: Further, the Son has His being by generation. Therefore if the Holy Ghos
 
 Obj. 4: Further, when anyone acts through another, the same may be said conversely. For as we say that the king acts through the bailiff, so it can be said conversely that the bailiff acts through the king. But we can never say that the Son spirates the Holy Ghost through the Father. Therefore it can never be said that the Father spirates the Holy Ghost through the Son.
 
-_On the contrary,_ Hilary says (De Trin. xii): "Keep me, I pray, in this expression of my faith, that I may ever possess the Father--namely Thyself: that I may adore Thy Son together with Thee: and that I may deserve Thy Holy Spirit, who is through Thy Only Begotten."
+_On the contrary,_ Hilary says (De Trin. xii): "Keep me, I pray, in this expression of my faith, that I may ever possess the
+Father--namely Thyself: that I may adore Thy Son together with Thee: and that I may deserve Thy Holy Spirit, who is through Thy Only Begotten."
 
 _I answer that,_ Whenever one is said to act through another, this preposition "through" points out, in what is covered by it, some cause or principle of that act. But since action is a mean between the agent and the thing done, sometimes that which is covered by the preposition "through" is the cause of the action, as proceeding from the agent; and in that case it is the cause of why the agent acts, whether it be a final cause or a formal cause, whether it be effective or motive. It is a final cause when we say, for instance, that the artisan works through love of gain. It is a formal cause when we say that he works through his art. It is a motive cause when we say that he works through the command of another. Sometimes, however, that which is covered by this preposition "through" is the cause of the action regarded as terminated in the thing done; as, for instance, when we say, the artisan acts through the mallet, for this does not mean that the mallet is the cause why the artisan acts, but that it is the cause why the thing made proceeds from the artisan, and that it has even this effect from the artisan. This is why it is sometimes said that this preposition "through" sometimes denotes direct authority, as when we say, the king works through the bailiff; and sometimes indirect authority, as when we say, the bailiff works through the king.
 
@@ -5783,7 +5909,8 @@ Obj. 5: Further, if the Father and the Son are one principle of the Holy Ghost, 
 
 Obj. 6: Further, unity in substance makes identity. So if the Father and the Son are the one principle of the Holy Ghost, it follows that they are the same principle; which is denied by many. Therefore we cannot grant that the Father and the Son are one principle of the Holy Ghost.
 
-Obj. 7: Further, the Father, Son and Holy Ghost are called one Creator, because they are the one principle of the creature. But the Father and the Son are not one, but two Spirators, as many assert; and this agrees also with what Hilary says (De Trin. ii) that "the Holy Ghost is to be confessed as proceeding from Father and Son as authors." Therefore the Father and the Son are not one principle of the Holy Ghost.
+Obj. 7: Further, the Father, Son and Holy Ghost are called one
+Creator, because they are the one principle of the creature. But the Father and the Son are not one, but two Spirators, as many assert; and this agrees also with what Hilary says (De Trin. ii) that "the Holy Ghost is to be confessed as proceeding from Father and Son as authors." Therefore the Father and the Son are not one principle of the Holy Ghost.
 
 _On the contrary,_ Augustine says (De Trin. v, 14) that the Father and the Son are not two principles, but one principle of the Holy Ghost.
 
@@ -5800,7 +5927,8 @@ Reply Obj. 3: It is not by reason of relative properties that we speak of simili
 
 Reply Obj. 4: These two propositions, "The Father and the Son are one principle which is the Father," or, "one principle which is not the Father," are not mutually contradictory; and hence it is not necessary to assert one or other of them. For when we say the Father and the Son are one principle, this word "principle" has not determinate supposition but rather it stands indeterminately for two persons together. Hence there is a fallacy of "figure of speech" as the argument concludes from the indeterminate to the determinate.
 
-Reply Obj. 5: This proposition is also true:--The one principle of the Holy Ghost is the Father and the Son; because the word "principle" does not stand for one person only, but indistinctly for the two persons as above explained.
+Reply Obj. 5: This proposition is also true:--The one principle of the Holy Ghost is the Father and the Son; because the word
+"principle" does not stand for one person only, but indistinctly for the two persons as above explained.
 
 Reply Obj. 6: There is no reason against saying that the Father and the Son are the same principle, because the word "principle" stands confusedly and indistinctly for the two Persons together.
 
@@ -5808,7 +5936,8 @@ Reply Obj. 7: Some say that although the Father and the Son are one principle of
 
 QUESTION 37
 
-OF THE NAME OF THE HOLY GHOST--LOVE (In Two Articles)
+OF THE NAME OF THE HOLY GHOST--LOVE
+(In Two Articles)
 
 We now inquire concerning the name "Love," on which arise two points of inquiry:
 
@@ -5833,7 +5962,8 @@ _On the contrary,_ Gregory says (Hom. xxx, in Pentecost.): "The Holy Ghost Himse
 
 _I answer that,_ The name Love in God can be taken essentially and personally. If taken personally it is the proper name of the Holy Ghost; as Word is the proper name of the Son.
 
-To see this we must know that since as shown above (Q. 27, AA. 2, 3, 4, 5), there are two processions in God, one by way of the intellect, which is the procession of the Word, and another by way of the will, which is the procession of Love; forasmuch as the former is the more known to us, we have been able to apply more suitable names to express our various considerations as regards that procession, but not as regards the procession of the will. Hence, we are obliged to employ circumlocution as regards the person Who proceeds, and the relations following from this procession which are called "procession" and "spiration," as stated above (Q. 27, A. 4, ad 3), and yet express the origin rather than the relation in the strict sense of the term. Nevertheless we must consider them in respect of each procession simply. For as when a thing is understood by anyone, there results in the one who understands a conception of the object understood, which conception we call word; so when anyone loves an object, a certain impression results, so to speak, of the thing loved in the affection of the lover; by reason of which the object loved is said to be in the lover; as also the thing understood is in the one who understands; so that when anyone understands and loves himself he is in himself, not only by real identity, but also as the object understood is in the one who understands, and the thing loved is in the lover. As regards the intellect, however, words have been found to describe the mutual relation of the one who understands the object understood, as appears in the word "to understand"; and other words are used to express the procession of the intellectual conception--namely, "to speak," and "word." Hence in God, "to understand" is applied only to the essence; because it does not import relation to the Word that proceeds; whereas "Word" is said personally, because it signifies what proceeds; and the term "to speak" is a notional term as importing the relation of the principle of the Word to the Word Himself. On the other hand, on the part of the will, with the exception of the words "dilection" and "love," which express the relation of the lover to the object loved, there are no other terms in use, which express the relation of the impression or affection of the object loved, produced in the lover by fact that he loves--to the principle of that impression, or "vice versa." And therefore, on account of the poverty of our vocabulary, we express these relations by the words "love" and "dilection": just as if we were to call the Word "intelligence conceived," or "wisdom begotten."
+To see this we must know that since as shown above (Q. 27, AA. 2, 3, 4, 5), there are two processions in God, one by way of the intellect, which is the procession of the Word, and another by way of the will, which is the procession of Love; forasmuch as the former is the more known to us, we have been able to apply more suitable names to express our various considerations as regards that procession, but not as regards the procession of the will. Hence, we are obliged to employ circumlocution as regards the person Who proceeds, and the relations following from this procession which are called
+"procession" and "spiration," as stated above (Q. 27, A. 4, ad 3), and yet express the origin rather than the relation in the strict sense of the term. Nevertheless we must consider them in respect of each procession simply. For as when a thing is understood by anyone, there results in the one who understands a conception of the object understood, which conception we call word; so when anyone loves an object, a certain impression results, so to speak, of the thing loved in the affection of the lover; by reason of which the object loved is said to be in the lover; as also the thing understood is in the one who understands; so that when anyone understands and loves himself he is in himself, not only by real identity, but also as the object understood is in the one who understands, and the thing loved is in the lover. As regards the intellect, however, words have been found to describe the mutual relation of the one who understands the object understood, as appears in the word "to understand"; and other words are used to express the procession of the intellectual conception--namely, "to speak," and "word." Hence in God, "to understand" is applied only to the essence; because it does not import relation to the Word that proceeds; whereas "Word" is said personally, because it signifies what proceeds; and the term "to speak" is a notional term as importing the relation of the principle of the Word to the Word Himself. On the other hand, on the part of the will, with the exception of the words "dilection" and "love," which express the relation of the lover to the object loved, there are no other terms in use, which express the relation of the impression or affection of the object loved, produced in the lover by fact that he loves--to the principle of that impression, or "vice versa." And therefore, on account of the poverty of our vocabulary, we express these relations by the words "love" and "dilection": just as if we were to call the Word "intelligence conceived," or "wisdom begotten."
 
 It follows that so far as love means only the relation of the lover to the object loved, "love" and "to love" are said of the essence, as "understanding" and "to understand"; but, on the other hand, so far as these words are used to express the relation to its principle, of what proceeds by way of love, and "vice versa," so that by "love" is understood the "love proceeding," and by "to love" is understood "the spiration of the love proceeding," in that sense "love" is the name of the person and "to love" is a notional term, as "to speak" and "to beget."
 
@@ -5874,7 +6004,8 @@ Reply Obj. 3: The Father loves not only the Son, but also Himself and us, by the
 
 QUESTION 38
 
-OF THE NAME OF THE HOLY GHOST, AS GIFT (In Two Articles)
+OF THE NAME OF THE HOLY GHOST, AS GIFT
+(In Two Articles)
 
 There now follows the consideration of the Gift; concerning which there are two points of inquiry:
 
@@ -5929,7 +6060,8 @@ _On the contrary,_ Augustine says (De Trin. iv, 20): "As 'to be born' is, for th
 
 _I answer that,_ Gift, taken personally in God, is the proper name of the Holy Ghost.
 
-In proof of this we must know that a gift is properly an unreturnable giving, as Aristotle says (Topic. iv, 4)--i.e. a thing which is not given with the intention of a return--and it thus contains the idea of a gratuitous donation. Now, the reason of donation being gratuitous is love; since therefore do we give something to anyone gratuitously forasmuch as we wish him well. So what we first give him is the love whereby we wish him well. Hence it is manifest that love has the nature of a first gift, through which all free gifts are given. So since the Holy Ghost proceeds as love, as stated above (Q. 27, A. 4; Q. 37, A. 1), He proceeds as the first gift. Hence Augustine says (De Trin. xv, 24): "By the gift, which is the Holy Ghost, many particular gifts are portioned out to the members of Christ."
+In proof of this we must know that a gift is properly an unreturnable giving, as Aristotle says (Topic. iv, 4)--i.e. a thing which is not given with the intention of a return--and it thus contains the idea of a gratuitous donation. Now, the reason of donation being gratuitous is love; since therefore do we give something to anyone gratuitously forasmuch as we wish him well. So what we first give him is the love whereby we wish him well. Hence it is manifest that love has the nature of a first gift, through which all free gifts are given. So since the Holy Ghost proceeds as love, as stated above (Q. 27, A. 4; Q. 37, A. 1), He proceeds as the first gift. Hence
+Augustine says (De Trin. xv, 24): "By the gift, which is the Holy Ghost, many particular gifts are portioned out to the members of Christ."
 
 Reply Obj. 1: As the Son is properly called the Image because He proceeds by way of a word, whose nature it is to be the similitude of its principle, although the Holy Ghost also is like to the Father; so also, because the Holy Ghost proceeds from the Father as love, He is properly called Gift, although the Son, too, is given. For that the Son is given is from the Father's love, according to the words, "God so loved the world, as to give His only begotten Son" (John 3:16).
 
@@ -5939,7 +6071,8 @@ Reply Obj. 3: Before a gift is given, it belongs only to the giver; but when it 
 
 QUESTION 39
 
-OF THE PERSONS IN RELATION TO THE ESSENCE (In Eight Articles)
+OF THE PERSONS IN RELATION TO THE ESSENCE
+(In Eight Articles)
 
 Those things considered which belong to the divine persons absolutely, we next treat of what concerns the person in reference to the essence, to the properties, and to the notional acts; and of the comparison of these with each other.
 
@@ -5981,7 +6114,8 @@ Reply Obj. 1: There cannot be a distinction of _suppositum_ in creatures by mean
 
 Reply Obj. 2: As essence and person in God differ in our way of thinking, it follows that something can be denied of the one and affirmed of the other; and therefore, when we suppose the one, we need not suppose the other.
 
-Reply Obj. 3: Divine things are named by us after the way of created things, as above explained (Q. 13, AA. 1, 3). And since created natures are individualized by matter which is the subject of the specific nature, it follows that individuals are called "subjects," _supposita,_ or "hypostases." So the divine persons are named _supposita_ or "hypostases," but not as if there really existed any real "supposition" or "subjection." _______________________
+Reply Obj. 3: Divine things are named by us after the way of created things, as above explained (Q. 13, AA. 1, 3). And since created natures are individualized by matter which is the subject of the specific nature, it follows that individuals are called
+"subjects," _supposita,_ or "hypostases." So the divine persons are named _supposita_ or "hypostases," but not as if there really existed any real "supposition" or "subjection." _______________________
 
 SECOND ARTICLE [I, Q. 39, Art. 2]
 
@@ -6028,7 +6162,8 @@ Obj. 2: Further, Gen. 1:1, where it is said, "In the beginning God created heave
 Obj. 3: Further, this word "thing" when it is said absolutely, seems to belong to substance. But it is predicated of the three persons in the plural. For Augustine says (De Doctr. Christ. i, 5):
 "The things that are the objects of our future glory are the Father, Son and Holy Ghost." Therefore other essential names can be predicated in the plural of the three persons.
 
-Obj. 4: Further, as this word "God" signifies "a being who has Deity," so also this word "person" signifies a being subsisting in an intellectual nature. But we say there are three persons. So for the same reason we can say there are "three Gods."
+Obj. 4: Further, as this word "God" signifies "a being who has
+Deity," so also this word "person" signifies a being subsisting in an intellectual nature. But we say there are three persons. So for the same reason we can say there are "three Gods."
 
 _On the contrary,_ It is said (Deut. 6:4): "Hear, O Israel, the Lord thy God is one God."
 
@@ -6160,10 +6295,12 @@ This he does apparently without reason. For "eternity" imports duration of exist
 
 Obj. 2: Further, Augustine says (De Doctr. Christ. i, 5): "Unity is in the Father, equality in the Son, and in the Holy Ghost is the concord of equality and unity." This does not, however, seem fitting; because one person does not receive formal denomination from what is appropriated to another. For the Father is not wise by the wisdom begotten, as above explained (Q. 37, A. 2, ad 1). But, as he subjoins, "All these three are one by the Father; all are equal by the Son, and all united by the Holy Ghost." The above, therefore, are not fittingly appropriated to the Persons.
 
-Obj. 3: Further, according to Augustine, to the Father is attributed "power," to the Son "wisdom," to the Holy Ghost "goodness." Nor does this seem fitting; for "strength" is part of power, whereas strength is found to be appropriated to the Son, according to the text, "Christ the strength [*Douay: power] of God" (1 Cor. 1:24). So it is likewise appropriated to the Holy Ghost, according to the words, "strength [*Douay: virtue] came out from Him and healed all" (Luke 6:19). Therefore power should not be appropriated to the Father.
+Obj. 3: Further, according to Augustine, to the Father is attributed "power," to the Son "wisdom," to the Holy Ghost "goodness." Nor does this seem fitting; for "strength" is part of power, whereas strength is found to be appropriated to the Son, according to the text,
+"Christ the strength [*Douay: power] of God" (1 Cor. 1:24). So it is likewise appropriated to the Holy Ghost, according to the words, "strength [*Douay: virtue] came out from Him and healed all" (Luke 6:19). Therefore power should not be appropriated to the Father.
 
 Obj. 4: Likewise Augustine says (De Trin. vi, 10): "What the Apostle says, "From Him, and by Him, and in Him," is not to be taken in a confused sense." And (Contra Maxim. ii) "'from Him' refers to the Father, 'by Him' to the Son, 'in Him' to the Holy Ghost." This, however, seems to be incorrectly said; for the words "in Him" seem to imply the relation of final cause, which is first among the causes.
-Therefore this relation of cause should be appropriated to the Father, Who is "the principle from no principle."
+Therefore this relation of cause should be appropriated to the
+Father, Who is "the principle from no principle."
 
 Obj. 5: Likewise, Truth is appropriated to the Son, according to John 14:6, "I am the Way, the Truth, and the Life"; and likewise "the book of life," according to Ps. 39:9, "In the beginning of the book it is written of Me," where a gloss observes, "that is, with the Father Who is My head," also this word "Who is"; because on the text of Isaias, "Behold I go to the Gentiles" (65:1), a gloss adds, "The Son speaks Who said to Moses, I am Who am." These appear to belong to the Son, and are not appropriated. For "truth," according to Augustine (De Vera Relig. 36), "is the supreme similitude of the principle without any dissimilitude." So it seems that it properly belongs to the Son, Who has a principle. Also the "book of life" seems proper to the Son, as signifying "a thing from another"; for every book is written by someone. This also, "Who is," appears to be proper to the Son; because if when it was said to Moses, "I am Who am," the Trinity spoke, then Moses could have said, "He Who is Father, Son, and Holy Ghost, and the Holy Ghost sent me to you," so also he could have said further, "He Who is the Father, and the Son, and the Holy Ghost sent me to you," pointing out a certain person. This, however, is false; because no person is Father, Son and Holy Ghost. Therefore it cannot be common to the Trinity, but is proper to the Son.
 
@@ -6177,7 +6314,8 @@ The second agrees with the Son's property, inasmuch as He is the express Image o
 
 The third agrees with the property of the Son, as the Word, which is the light and splendor of the intellect, as Damascene says (De Fide Orth. iii, 3). Augustine alludes to the same when he says (De Trin. vi, 10): "As the perfect Word, not wanting in anything, and, so to speak, the art of the omnipotent God," etc.
 
-"Use" has a likeness to the property of the Holy Ghost; provided the "use" be taken in a wide sense, as including also the sense of "to enjoy"; according as "to use" is to employ something at the beck of the will, and "to enjoy" means to use joyfully, as Augustine says (De Trin. x, 11). So "use," whereby the Father and the Son enjoy each other, agrees with the property of the Holy Ghost, as Love. This is what Augustine says (De Trin. vi, 10): "That love, that delectation, that felicity or beatitude, is called use by him" (Hilary). But the "use" by which we enjoy God, is likened to the property of the Holy Ghost as the Gift; and Augustine points to this when he says (De Trin. vi, 10): "In the Trinity, the Holy Ghost, the sweetness of the Begettor and the Begotten, pours out upon us mere creatures His immense bounty and wealth." Thus it is clear how "eternity," species, and "use" are attributed or appropriated to the persons, but not essence or operation; because, being common, there is nothing in their concept to liken them to the properties of the Persons.
+"Use" has a likeness to the property of the Holy Ghost; provided the "use" be taken in a wide sense, as including also the sense of "to enjoy"; according as "to use" is to employ something at the beck of the will, and "to enjoy" means to use joyfully, as Augustine says (De Trin. x, 11). So "use," whereby the Father and the Son enjoy each other, agrees with the property of the Holy Ghost, as Love. This is what Augustine says (De Trin. vi, 10): "That love, that delectation, that felicity or beatitude, is called use by him" (Hilary). But the "use" by which we enjoy God, is likened to the property of the Holy Ghost as the Gift; and Augustine points to this when he says (De Trin. vi, 10): "In the Trinity, the Holy Ghost, the sweetness of the
+Begettor and the Begotten, pours out upon us mere creatures His immense bounty and wealth." Thus it is clear how "eternity," species, and "use" are attributed or appropriated to the persons, but not essence or operation; because, being common, there is nothing in their concept to liken them to the properties of the Persons.
 
 The second consideration of God regards Him as "one." In that view Augustine (De Doctr. Christ. i, 5) appropriates "unity" to the Father, "equality" to the Son, "concord" or "union" to the Holy Ghost. It is manifest that these three imply unity, but in different ways. For "unity" is said absolutely, as it does not presuppose anything else; and for this reason it is appropriated to the Father, to Whom any other person is not presupposed since He is the "principle without principle." "Equality" implies unity as regards another; for that is equal which has the same quantity as another. So equality is appropriated to the Son, Who is the "principle from a principle."
 "Union" implies the unity of two; and is therefore appropriated to the Holy Ghost, inasmuch as He proceeds from two. And from this we can understand what Augustine means when he says (De Doctr. Christ. i, 5) that "The Three are one, by reason of the Father; They are equal by reason of the Son; and are united by reason of the Holy Ghost." For it is clear that we trace a thing back to that in which we find it first: just as in this lower world we attribute life to the vegetative soul, because therein we find the first trace of life. Now "unity" is perceived at once in the person of the Father, even if by an impossible hypothesis, the other persons were removed. So the other persons derive their unity from the Father. But if the other persons be removed, we do not find equality in the Father, but we find it as soon as we suppose the Son. So, all are equal by reason of the Son, not as if the Son were the principle of equality in the Father, but that, without the Son equal to the Father, the Father could not be called equal; because His equality is considered firstly in regard to the Son: for that the Holy Ghost is equal to the Father, is also from the Son. Likewise, if the Holy Ghost, Who is the union of the two, be excluded, we cannot understand the oneness of the union between the Father and the Son. So all are connected by reason of the Holy Ghost; because given the Holy Ghost, we find whence the Father and the Son are said to be united.
@@ -6192,7 +6330,8 @@ For truth can be considered as existing in the thought or in the thing itself. H
 
 QUESTION 40
 
-OF THE PERSONS AS COMPARED TO THE RELATIONS OR PROPERTIES (In Four Articles)
+OF THE PERSONS AS COMPARED TO THE RELATIONS OR PROPERTIES
+(In Four Articles)
 
 We now consider the persons in connection with the relations, or properties; and there are four points of inquiry:
 
@@ -6246,12 +6385,14 @@ Obj. 4: Further, whatever presupposes distinction cannot be the first principle 
 
 _On the contrary,_ Boethius says (De Trin.): "Relation alone multiplies the Trinity of the divine persons."
 
-_I answer that,_ In whatever multitude of things is to be found something common to all, it is necessary to seek out the principle of distinction. So, as the three persons agree in the unity of essence, we must seek to know the principle of distinction whereby they are several. Now, there are two principles of difference between the divine persons, and these are "origin" and "relation." Although these do not really differ, yet they differ in the mode of signification; for "origin" is signified by way of act, as "generation"; and "relation" by way of the form, as "paternity."
+_I answer that,_ In whatever multitude of things is to be found something common to all, it is necessary to seek out the principle of distinction. So, as the three persons agree in the unity of essence, we must seek to know the principle of distinction whereby they are several. Now, there are two principles of difference between the divine persons, and these are "origin" and "relation." Although these do not really differ, yet they differ in the mode of signification; for "origin" is signified by way of act, as "generation"; and
+"relation" by way of the form, as "paternity."
 
 Some, then, considering that relation follows upon act, have said that the divine hypostases are distinguished by origin, so that we may say that the Father is distinguished from the Son, inasmuch as the former begets and the latter is begotten. Further, that the relations, or the properties, make known the distinctions of the hypostases or persons as resulting therefrom; as also in creatures the properties manifest the distinctions of individuals, which distinctions are caused by the material principles.
 
 This opinion, however, cannot stand--for two reasons. Firstly, because, in order that two things be understood as distinct, their distinction must be understood as resulting from something intrinsic to both; thus in things created it results from their matter or their form. Now origin of a thing does not designate anything intrinsic, but means the way from something, or to something; as generation signifies the way to a thing generated, and as proceeding from the generator.
-Hence it is not possible that what is generated and the generator should be distinguished by generation alone; but in the generator and in the thing generated we must presuppose whatever makes them to be distinguished from each other. In a divine person there is nothing to presuppose but essence, and relation or property. Whence, since the persons agree in essence, it only remains to be said that the persons are distinguished from each other by the relations. Secondly: because the distinction of the divine persons is not to be so understood as if what is common to them all is divided, because the common essence remains undivided; but the distinguishing principles themselves must constitute the things which are distinct. Now the relations or the properties distinguish or constitute the hypostases or persons, inasmuch as they are themselves the subsisting persons; as paternity is the Father, and filiation is the Son, because in God the abstract and the concrete do not differ. But it is against the nature of origin that it should constitute hypostasis or person. For origin taken in an active sense signifies proceeding from a subsisting person, so that it presupposes the latter; while in a passive sense origin, as "nativity," signifies the way to a subsisting person, and as not yet constituting the person.
+Hence it is not possible that what is generated and the generator should be distinguished by generation alone; but in the generator and in the thing generated we must presuppose whatever makes them to be distinguished from each other. In a divine person there is nothing to presuppose but essence, and relation or property. Whence, since the persons agree in essence, it only remains to be said that the persons are distinguished from each other by the relations. Secondly: because the distinction of the divine persons is not to be so understood as if what is common to them all is divided, because the common essence remains undivided; but the distinguishing principles themselves must constitute the things which are distinct. Now the relations or the properties distinguish or constitute the hypostases or persons, inasmuch as they are themselves the subsisting persons; as paternity is the Father, and filiation is the Son, because in God the abstract and the concrete do not differ. But it is against the nature of origin that it should constitute hypostasis or person. For origin taken in an active sense signifies proceeding from a subsisting person, so that it presupposes the latter; while in a passive sense origin, as
+"nativity," signifies the way to a subsisting person, and as not yet constituting the person.
 
 It is therefore better to say that the persons or hypostases are distinguished rather by relations than by origin. For, although in both ways they are distinguished, nevertheless in our mode of understanding they are distinguished chiefly and firstly by relations; whence this name "Father" signifies not only a property, but also the hypostasis; whereas this term "Begetter" or "Begetting" signifies property only; forasmuch as this name "Father" signifies the relation which is distinctive and constitutive of the hypostasis; and this term "Begetter" or "Begotten" signifies the origin which is not distinctive and constitutive of the hypostasis.
 
@@ -6313,7 +6454,8 @@ Reply Obj. 3: Nativity is the way to the person of the Son; and so, in the order
 
 QUESTION 41
 
-OF THE PERSONS IN REFERENCE TO THE NOTIONAL ACTS (In Six Articles)
+OF THE PERSONS IN REFERENCE TO THE NOTIONAL ACTS
+(In Six Articles)
 
 We now consider the persons in reference to the notional acts, concerning which six points of inquiry arise:
 
@@ -6485,7 +6627,8 @@ Wherefore there can be but one subsistent filiation in God: just as there could 
 
 The second reason is taken from the manner of the processions. For God understands and wills all things by one simple act. Wherefore there can be but one person proceeding after the manner of word, which person is the Son; and but one person proceeding after the manner of love, which person is the Holy Ghost.
 
-The third reason is taken from the manner in which the persons proceed. For the persons proceed naturally, as we have said (A. 2), and nature is determined to one.
+The third reason is taken from the manner in which the persons proceed. For the persons proceed naturally, as we have said
+(A. 2), and nature is determined to one.
 
 The fourth reason is taken from the perfection of the divine persons.
 For this reason is the Son perfect, that the entire divine filiation is contained in Him, and that there is but one Son. The argument is similar in regard to the other persons.
@@ -6498,7 +6641,8 @@ Reply Obj. 3: Divine perfection and the total absence of matter in God require t
 
 QUESTION 42
 
-OF EQUALITY AND LIKENESS AMONG THE DIVINE PERSONS (In Six Articles)
+OF EQUALITY AND LIKENESS AMONG THE DIVINE PERSONS
+(In Six Articles)
 
 We now have to consider the persons as compared to one another: firstly, with regard to equality and likeness; secondly, with regard to mission. Concerning the first there are six points of inquiry.
 
@@ -6533,7 +6677,8 @@ _On the contrary,_ Athanasius says that "the three persons are co-eternal and co
 _I answer that,_ We must needs admit equality among the divine persons.
 For, according to the Philosopher (Metaph. x, text 15, 16, 17), equality signifies the negation of greater or less. Now we cannot admit anything greater or less in the divine persons; for as Boethius says (De Trin. i): "They must needs admit a difference [namely, of Godhead] who speak of either increase or decrease, as the Arians do, who sunder the Trinity by distinguishing degrees as of numbers, thus involving a plurality." Now the reason of this is that unequal things cannot have the same quantity. But quantity, in God, is nothing else than His essence. Wherefore it follows, that if there were any inequality in the divine persons, they would not have the same essence; and thus the three persons would not be one God; which is impossible. We must therefore admit equality among the divine persons.
 
-Reply Obj. 1: Quantity is twofold. There is quantity of "bulk" or dimensive quantity, which is to be found only in corporeal things, and has, therefore, no place in God. There is also quantity of "virtue," which is measured according to the perfection of some nature or form: to this sort of quantity we allude when we speak of something as being more, or less, hot; forasmuch as it is more or less, perfect in heat. Now this virtual quantity is measured firstly by its source--that is, by the perfection of that form or nature: such is the greatness of spiritual things, just as we speak of great heat on account of its intensity and perfection. And so Augustine says (De Trin. vi, 18) that "in things which are great, but not in bulk, to be greater is to be better," for the more perfect a thing is the better it is. Secondly, virtual quantity is measured by the effects of the form. Now the first effect of form is being, for everything has being by reason of its form. The second effect is operation, for every agent acts through its form. Consequently virtual quantity is measured both in regard to being and in regard to action: in regard to being, forasmuch as things of a more perfect nature are of longer duration; and in regard to action, forasmuch as things of a more perfect nature are more powerful to act. And so as Augustine (Fulgentius, De Fide ad Petrum i) says: "We understand equality to be in the Father, Son and Holy Ghost, inasmuch as no one of them either precedes in eternity, or excels in greatness, or surpasses in power."
+Reply Obj. 1: Quantity is twofold. There is quantity of "bulk" or dimensive quantity, which is to be found only in corporeal things, and has, therefore, no place in God. There is also quantity of
+"virtue," which is measured according to the perfection of some nature or form: to this sort of quantity we allude when we speak of something as being more, or less, hot; forasmuch as it is more or less, perfect in heat. Now this virtual quantity is measured firstly by its source--that is, by the perfection of that form or nature: such is the greatness of spiritual things, just as we speak of great heat on account of its intensity and perfection. And so Augustine says (De Trin. vi, 18) that "in things which are great, but not in bulk, to be greater is to be better," for the more perfect a thing is the better it is. Secondly, virtual quantity is measured by the effects of the form. Now the first effect of form is being, for everything has being by reason of its form. The second effect is operation, for every agent acts through its form. Consequently virtual quantity is measured both in regard to being and in regard to action: in regard to being, forasmuch as things of a more perfect nature are of longer duration; and in regard to action, forasmuch as things of a more perfect nature are more powerful to act. And so as Augustine (Fulgentius, De Fide ad Petrum i) says: "We understand equality to be in the Father, Son and Holy Ghost, inasmuch as no one of them either precedes in eternity, or excels in greatness, or surpasses in power."
 
 Reply Obj. 2: Where we have equality in respect of virtual quantity, equality includes likeness and something besides, because it excludes excess. For whatever things have a common form may be said to be alike, even if they do not participate in that form equally, just as the air may be said to be like fire in heat; but they cannot be said to be equal if one participates in the form more perfectly than another. And because not only is the same nature in both Father and Son, but also is it in both in perfect equality, therefore we say not only that the Son is like to the Father, in order to exclude the error of Eunomius, but also that He is equal to the Father to exclude the error of Arius.
 
@@ -6666,7 +6811,8 @@ Reply Obj. 3: As the same essence is paternity in the Father, and filiation in t
 
 QUESTION 43
 
-THE MISSION OF THE DIVINE PERSONS (In Eight Articles)
+THE MISSION OF THE DIVINE PERSONS
+(In Eight Articles)
 
 We next consider the mission of the divine persons, concerning which there are eight points of inquiry:
 
@@ -6720,7 +6866,8 @@ Obj. 3: Further, mission implies procession. But the procession of the divine pe
 _On the contrary,_ It is said (Gal. 4:4): "When the fullness of the time was come, God sent His Son."
 
 _I answer that,_ A certain difference is to be observed in all the words that express the origin of the divine persons. For some express only relation to the principle, as "procession" and "going forth."
-Others express the term of procession together with the relation to the principle. Of these some express the eternal term, as "generation" and "spiration"; for generation is the procession of the divine person into the divine nature, and passive spiration is the procession of the subsisting love. Others express the temporal term with the relation to the principle, as "mission" and "giving." For a thing is sent that it may be in something else, and is given that it may be possessed; but that a divine person be possessed by any creature, or exist in it in a new mode, is temporal.
+Others express the term of procession together with the relation to the principle. Of these some express the eternal term, as
+"generation" and "spiration"; for generation is the procession of the divine person into the divine nature, and passive spiration is the procession of the subsisting love. Others express the temporal term with the relation to the principle, as "mission" and "giving." For a thing is sent that it may be in something else, and is given that it may be possessed; but that a divine person be possessed by any creature, or exist in it in a new mode, is temporal.
 
 Hence "mission" and "giving" have only a temporal significance in God; but "generation" and "spiration" are exclusively eternal; whereas "procession" and "giving," in God, have both an eternal and a temporal signification: for the Son may proceed eternally as God; but temporally, by becoming man, according to His visible mission, or likewise by dwelling in man according to His invisible mission.
 
@@ -6765,7 +6912,8 @@ FOURTH ARTICLE [I, Q. 43, Art. 4]
 Whether the Father Can Be Fittingly Sent?
 
 Objection 1: It would seem that it is fitting also that the Father should be sent. For being sent means that the divine person is given.
-But the Father gives Himself since He can only be possessed by His giving Himself. Therefore it can be said that the Father sends Himself.
+But the Father gives Himself since He can only be possessed by His giving Himself. Therefore it can be said that the Father sends
+Himself.
 
 Obj. 2: Further, the divine person is sent according to the indwelling of grace. But by grace the whole Trinity dwells in us according to John 14:23: "We will come to him and make Our abode with him." Therefore each one of the divine persons is sent.
 
@@ -6889,7 +7037,8 @@ TREATISE ON THE CREATION (QQ. 44-49) _______________________
 
 QUESTION 44
 
-THE PROCESSION OF CREATURES FROM GOD, AND OF THE FIRST CAUSE OF ALL THINGS (In Four Articles)
+THE PROCESSION OF CREATURES FROM GOD, AND OF THE FIRST CAUSE OF ALL THINGS
+(In Four Articles)
 
 After treating of the procession of the divine persons, we must consider the procession of creatures from God. This consideration will be threefold:
 
@@ -6955,7 +7104,8 @@ Obj. 3: Further, every agent produces its like, and thus, since every agent acts
 _On the contrary,_ Augustine says (Confess. xii, 7), Two "things hast Thou made, O Lord; one nigh unto Thyself"--viz. angels--"the other nigh unto nothing"--viz. primary matter.
 
 _I answer that,_ The ancient philosophers gradually, and as it were step by step, advanced to the knowledge of truth. At first being of grosser mind, they failed to realize that any beings existed except sensible bodies. And those among them who admitted movement, did not consider it except as regards certain accidents, for instance, in relation to rarefaction and condensation, by union and separation.
-And supposing as they did that corporeal substance itself was uncreated, they assigned certain causes for these accidental changes, as for instance, affinity, discord, intellect, or something of that kind. An advance was made when they understood that there was a distinction between the substantial form and matter, which latter they imagined to be uncreated, and when they perceived transmutation to take place in bodies in regard to essential forms. Such transmutations they attributed to certain universal causes, such as the oblique circle [*The zodiac, according to Aristotle (De Gener. ii)], or ideas, according to Plato. But we must take into consideration that matter is contracted by its form to a determinate species, as a substance, belonging to a certain species, is contracted by a supervening accident to a determinate mode of being; for instance, man by whiteness. Each of these opinions, therefore, considered "being" under some particular aspect, either as "this" or as "such"; and so they assigned particular efficient causes to things. Then others there were who arose to the consideration of "being," as being, and who assigned a cause to things, not as "these," or as "such," but as "beings."
+And supposing as they did that corporeal substance itself was uncreated, they assigned certain causes for these accidental changes, as for instance, affinity, discord, intellect, or something of that kind. An advance was made when they understood that there was a distinction between the substantial form and matter, which latter they imagined to be uncreated, and when they perceived transmutation to take place in bodies in regard to essential forms. Such transmutations they attributed to certain universal causes, such as the oblique circle [*The zodiac, according to Aristotle (De Gener. ii)], or ideas, according to Plato. But we must take into consideration that matter is contracted by its form to a determinate species, as a substance, belonging to a certain species, is contracted by a supervening accident to a determinate mode of being; for instance, man by whiteness. Each of these opinions, therefore, considered "being" under some particular aspect, either as "this" or as "such"; and so they assigned particular efficient causes to things. Then others there were who arose to the consideration of "being," as being, and who assigned a cause to things, not as
+"these," or as "such," but as "beings."
 
 Therefore whatever is the cause of things considered as beings, must be the cause of things, not only according as they are "such" by accidental forms, nor according as they are "these" by substantial forms, but also according to all that belongs to their being at all in any way. And thus it is necessary to say that also primary matter is created by the universal cause of things.
 
@@ -7019,7 +7169,8 @@ Reply Obj. 4: Since God is the efficient, the exemplar and the final cause of al
 
 QUESTION 45
 
-THE MODE OF EMANATION OF THINGS FROM THE FIRST PRINCIPLE (In Eight Articles)
+THE MODE OF EMANATION OF THINGS FROM THE FIRST PRINCIPLE
+(In Eight Articles)
 
 The next question concerns the mode of the emanation of things from the First Principle, and this is called creation, and includes eight points of inquiry:
 
@@ -7052,7 +7203,8 @@ Obj. 3: Further, the preposition "from" [ex] imports relation of some cause, and
 
 _On the contrary,_ On the text of Gen. 1, "In the beginning God created," etc., the gloss has, "To create is to make something from nothing."
 
-_I answer that,_ As said above (Q. 44, A. 2), we must consider not only the emanation of a particular being from a particular agent, but also the emanation of all being from the universal cause, which is God; and this emanation we designate by the name of creation. Now what proceeds by particular emanation, is not presupposed to that emanation; as when a man is generated, he was not before, but man is made from "not-man," and white from "not-white." Hence if the emanation of the whole universal being from the first principle be considered, it is impossible that any being should be presupposed before this emanation. For nothing is the same as no being. Therefore as the generation of a man is from the "not-being" which is "not-man," so creation, which is the emanation of all being, is from the "not-being" which is "nothing."
+_I answer that,_ As said above (Q. 44, A. 2), we must consider not only the emanation of a particular being from a particular agent, but also the emanation of all being from the universal cause, which is God; and this emanation we designate by the name of creation. Now what proceeds by particular emanation, is not presupposed to that emanation; as when a man is generated, he was not before, but man is made from "not-man," and white from "not-white." Hence if the emanation of the whole universal being from the first principle be considered, it is impossible that any being should be presupposed before this emanation. For nothing is the same as no being. Therefore as the generation of a man is from the "not-being" which is
+"not-man," so creation, which is the emanation of all being, is from the "not-being" which is "nothing."
 
 Reply Obj. 1: Augustine uses the word creation in an equivocal sense, according as to be created signifies improvement in things; as when we say that a bishop is created. We do not, however, speak of creation in that way here, but as it is described above.
 
@@ -7189,7 +7341,8 @@ Whether in Creatures Is Necessarily Found a Trace of the Trinity?
 
 Objection 1: It would seem that in creatures there is not necessarily found a trace of the Trinity. For anything can be traced through its traces. But the trinity of persons cannot be traced from the creatures, as was above stated (Q. 32, A. 1). Therefore there is no trace of the Trinity in creatures.
 
-Obj. 2: Further, whatever is in creatures is created. Therefore if the trace of the Trinity is found in creatures according to some of their properties, and if everything created has a trace of the Trinity, it follows that we can find a trace of the Trinity in each of these (properties): and so on to infinitude.
+Obj. 2: Further, whatever is in creatures is created. Therefore if the trace of the Trinity is found in creatures according to some of their properties, and if everything created has a trace of the
+Trinity, it follows that we can find a trace of the Trinity in each of these (properties): and so on to infinitude.
 
 Obj. 3: Further, the effect represents only its own cause. But the causality of creatures belongs to the common nature, and not to the relations whereby the Persons are distinguished and numbered.
 Therefore in the creature is to be found a trace not of the Trinity but of the unity of essence.
@@ -7235,7 +7388,8 @@ Reply Obj. 4: The operation of nature takes place only on the presupposition of 
 
 QUESTION 46
 
-OF THE BEGINNING OF THE DURATION OF CREATURES (In Three Articles)
+OF THE BEGINNING OF THE DURATION OF CREATURES
+(In Three Articles)
 
 Next must be considered the beginning of the duration of creatures, about which there are three points for treatment:
 
@@ -7254,7 +7408,8 @@ Objection 1: It would seem that the universe of creatures, called the world, had
 Obj. 2: Further, nothing which has power to be always, sometimes is and sometimes is not; because so far as the power of a thing extends so long it exists. But every incorruptible thing has power to be always; for its power does not extend to any determinate time.
 Therefore no incorruptible thing sometimes is, and sometimes is not: but everything which has a beginning at some time is, and at some time is not; therefore no incorruptible thing begins to exist. But there are many incorruptible things in the world, as the celestial bodies and all intellectual substances. Therefore the world did not begin to exist.
 
-Obj. 3: Further, what is unbegotten has no beginning. But the Philosopher (Phys. i, text 82) proves that matter is unbegotten, and also (De Coelo et Mundo i, text 20) that the heaven is unbegotten.
+Obj. 3: Further, what is unbegotten has no beginning. But the
+Philosopher (Phys. i, text 82) proves that matter is unbegotten, and also (De Coelo et Mundo i, text 20) that the heaven is unbegotten.
 Therefore the universe did not begin to exist.
 
 Obj. 4: Further, a vacuum is where there is not a body, but there might be. But if the world began to exist, there was first no body where the body of the world now is; and yet it could be there, otherwise it would not be there now. Therefore before the world there was a vacuum; which is impossible.
@@ -7372,7 +7527,8 @@ Reply Obj. 3: Nothing is made except as it exists. But nothing exists of time ex
 
 QUESTION 47
 
-OF THE DISTINCTION OF THINGS IN GENERAL (In Three Articles)
+OF THE DISTINCTION OF THINGS IN GENERAL
+(In Three Articles)
 
 After considering the production of creatures, we come to the consideration of the distinction of things. This consideration will be threefold--first, of the distinction of things in general; secondly, of the distinction of good and evil; thirdly, of the distinction of the spiritual and corporeal creature.
 
@@ -7468,7 +7624,8 @@ Reply Obj. 3: The world is composed of the whole of its matter. For it is not po
 
 QUESTION 48
 
-THE DISTINCTION OF THINGS IN PARTICULAR (In Six Articles)
+THE DISTINCTION OF THINGS IN PARTICULAR
+(In Six Articles)
 
 We must now consider the distinction of things in particular; and firstly the distinction of good and evil; and then the distinction of the spiritual and corporeal creatures.
 
@@ -7508,7 +7665,8 @@ _On the contrary,_ Dionysius says (Div. Nom. iv), "Evil is neither a being nor a
 _I answer that,_ One opposite is known through the other, as darkness is known through light. Hence also what evil is must be known from the nature of good. Now, we have said above that good is everything appetible; and thus, since every nature desires its own being and its own perfection, it must be said also that the being and the perfection of any nature is good. Hence it cannot be that evil signifies being, or any form or nature. Therefore it must be that by the name of evil is signified the absence of good. And this is what is meant by saying that "evil is neither a being nor a good." For since being, as such, is good, the absence of one implies the absence of the other.
 
 Reply Obj. 1: Aristotle speaks there according to the opinion of Pythagoreans, who thought that evil was a kind of nature; and therefore they asserted the existence of the genus of good and evil.
-For Aristotle, especially in his logical works, brings forward examples that in his time were probable in the opinion of some philosophers. Or, it may be said that, as the Philosopher says (Metaph. iv, text 6), "the first kind of contrariety is habit and privation," as being verified in all contraries; since one contrary is always imperfect in relation to another, as black in relation to white, and bitter in relation to sweet. And in this way good and evil are said to be genera not simply, but in regard to contraries; because, as every form has the nature of good, so every privation, as such, has the nature of evil.
+For Aristotle, especially in his logical works, brings forward examples that in his time were probable in the opinion of some philosophers. Or, it may be said that, as the Philosopher says
+(Metaph. iv, text 6), "the first kind of contrariety is habit and privation," as being verified in all contraries; since one contrary is always imperfect in relation to another, as black in relation to white, and bitter in relation to sweet. And in this way good and evil are said to be genera not simply, but in regard to contraries; because, as every form has the nature of good, so every privation, as such, has the nature of evil.
 
 Reply Obj. 2: Good and evil are not constitutive differences except in morals, which receive their species from the end, which is the object of the will, the source of all morality. And because good has the nature of an end, therefore good and evil are specific differences in moral things; good in itself, but evil as the absence of the due end. Yet neither does the absence of the due end by itself constitute a moral species, except as it is joined to the undue end; just as we do not find the privation of the substantial form in natural things, unless it is joined to another form. Thus, therefore, the evil which is a constitutive difference in morals is a certain good joined to the privation of another good; as the end proposed by the intemperate man is not the privation of the good of reason, but the delight of sense without the order of reason. Hence evil is not a constitutive difference as such, but by reason of the good that is annexed.
 
@@ -7540,7 +7698,8 @@ Reply Obj. 1: Evil is distant both from simple being and from simple "not-being,
 
 Reply Obj. 2: As the Philosopher says (Metaph. v, text 14), being is twofold. In one way it is considered as signifying the entity of a thing, as divisible by the ten "predicaments"; and in that sense it is convertible with thing, and thus no privation is a being, and neither therefore is evil a being. In another sense being conveys the truth of a proposition which unites together subject and attribute by a copula, notified by this word "is"; and in this sense being is what answers to the question, "Does it exist?" and thus we speak of blindness as being in the eye; or of any other privation. In this way even evil can be called a being. Through ignorance of this distinction some, considering that things may be evil, or that evil is said to be in things, believed that evil was a positive thing in itself.
 
-Reply Obj. 3: God and nature and any other agent make what is best in the whole, but not what is best in every single part, except in order to the whole, as was said above (Q. 47, A. 2). And the whole itself, which is the universe of creatures, is all the better and more perfect if some things in it can fail in goodness, and do sometimes fail, God not preventing this. This happens, firstly, because "it belongs to Providence not to destroy, but to save nature," as Dionysius says (Div. Nom. iv); but it belongs to nature that what may fail should sometimes fail; secondly, because, as Augustine says (Enchir. 11), "God is so powerful that He can even make good out of evil." Hence many good things would be taken away if God permitted no evil to exist; for fire would not be generated if air was not corrupted, nor would the life of a lion be preserved unless the ass were killed. Neither would avenging justice nor the patience of a sufferer be praised if there were no injustice. _______________________
+Reply Obj. 3: God and nature and any other agent make what is best in the whole, but not what is best in every single part, except in order to the whole, as was said above (Q. 47, A. 2). And the whole itself, which is the universe of creatures, is all the better and more perfect if some things in it can fail in goodness, and do sometimes fail, God not preventing this. This happens, firstly, because "it belongs to Providence not to destroy, but to save nature," as
+Dionysius says (Div. Nom. iv); but it belongs to nature that what may fail should sometimes fail; secondly, because, as Augustine says (Enchir. 11), "God is so powerful that He can even make good out of evil." Hence many good things would be taken away if God permitted no evil to exist; for fire would not be generated if air was not corrupted, nor would the life of a lion be preserved unless the ass were killed. Neither would avenging justice nor the patience of a sufferer be praised if there were no injustice. _______________________
 
 THIRD ARTICLE [I, Q. 48, Art. 3]
 
@@ -7568,7 +7727,8 @@ Reply Obj. 1: Dionysius means that evil is not in existing things as a part, or 
 
 Reply Obj. 2: "Not-being," understood negatively, does not require a subject; but privation is negation in a subject, as the Philosopher says (Metaph. iv, text 4), and such "not-being" is an evil.
 
-Reply Obj. 3: Evil is not in the good opposed to it as in its subject, but in some other good, for the subject of blindness is not "sight," but "animal." Yet, it appears, as Augustine says (Enchiridion 13), that the rule of dialectics here fails, where it is laid down that contraries cannot exist together. But this is to be taken as referring to good and evil in general, but not in reference to any particular good and evil. For white and black, sweet and bitter, and the like contraries, are only considered as contraries in a special sense, because they exist in some determinate genus; whereas good enters into every genus. Hence one good can coexist with the privation of another good.
+Reply Obj. 3: Evil is not in the good opposed to it as in its subject, but in some other good, for the subject of blindness is not "sight," but "animal." Yet, it appears, as Augustine says
+(Enchiridion 13), that the rule of dialectics here fails, where it is laid down that contraries cannot exist together. But this is to be taken as referring to good and evil in general, but not in reference to any particular good and evil. For white and black, sweet and bitter, and the like contraries, are only considered as contraries in a special sense, because they exist in some determinate genus; whereas good enters into every genus. Hence one good can coexist with the privation of another good.
 
 Reply Obj. 4: The prophet invokes woe to those who say that good as such is evil. But this does not follow from what is said above, as is clear from the explanation given. _______________________
 
@@ -7651,7 +7811,8 @@ Reply Obj. 3: Pain and fault are not to be compared as end and order to the end;
 
 QUESTION 49
 
-THE CAUSE OF EVIL (In Three Articles)
+THE CAUSE OF EVIL
+(In Three Articles)
 
 We next inquire into the cause of evil. Concerning this there are three points of inquiry:
 
@@ -7763,7 +7924,8 @@ TREATISE ON THE ANGELS (QQ. 50-64) _______________________
 
 QUESTION 50
 
-OF THE SUBSTANCE OF THE ANGELS ABSOLUTELY CONSIDERED (In Five Articles)
+OF THE SUBSTANCE OF THE ANGELS ABSOLUTELY CONSIDERED
+(In Five Articles)
 
 Now we consider the distinction of corporeal and spiritual creatures: firstly, the purely spiritual creature which in Holy Scripture is called angel; secondly, the creature wholly corporeal; thirdly, the composite creature, corporeal and spiritual, which is man.
 
@@ -7834,7 +7996,8 @@ It is, further, impossible for an intellectual substance to have any kind of mat
 
 But things distinguished by the intellect are not necessarily distinguished in reality; because the intellect does not apprehend things according to their mode, but according to its own mode. Hence material things which are below our intellect exist in our intellect in a simpler mode than they exist in themselves. Angelic substances, on the other hand, are above our intellect; and hence our intellect cannot attain to apprehend them, as they are in themselves, but by its own mode, according as it apprehends composite things; and in this way also it apprehends God (Q. 3).
 
-Reply Obj. 1: It is difference which constitutes the species. Now everything is constituted in a species according as it is determined to some special grade of being because "the species of things are like numbers," which differ by addition and subtraction of unity, as the Philosopher says (Metaph. viii, text 10). But in material things there is one thing which determines to a special grade, and that is the form; and another thing which is determined, and this is the matter; and hence from the latter the genus is derived, and from the former the "difference." Whereas in immaterial things there is no separate determinator and thing determined; each thing by its own self holds a determinate grade in being; and therefore in them genus and "difference" are not derived from different things, but from one and the same. Nevertheless, this differs in our mode of conception; for, inasmuch as our intellect considers it as indeterminate, it derives the idea of their genus; and inasmuch as it considers it determinately, it derives the idea of their "difference."
+Reply Obj. 1: It is difference which constitutes the species. Now everything is constituted in a species according as it is determined to some special grade of being because "the species of things are like numbers," which differ by addition and subtraction of unity, as the Philosopher says (Metaph. viii, text 10). But in material things there is one thing which determines to a special grade, and that is the form; and another thing which is determined, and this is the matter; and hence from the latter the genus is derived, and from the former the "difference." Whereas in immaterial things there is no separate determinator and thing determined; each thing by its own self holds a determinate grade in being; and therefore in them genus and "difference" are not derived from different things, but from one and the same. Nevertheless, this differs in our mode of conception; for, inasmuch as our intellect considers it as indeterminate, it derives the idea of their genus; and inasmuch as it considers it determinately, it derives the idea of their
+"difference."
 
 Reply Obj. 2: This reason is given in the book on the _Fount of Life,_ and it would be cogent, supposing that the receptive mode of the intellect and of matter were the same. But this is clearly false.
 For matter receives the form, that thereby it may be constituted in some species, either of air, or of fire, or of something else. But the intellect does not receive the form in the same way; otherwise the opinion of Empedocles (De Anima i, 5, text 26) would be true, to the effect that we know earth by earth, and fire by fire. But the intelligible form is in the intellect according to the very nature of a form; for as such is it so known by the intellect. Hence such a way of receiving is not that of matter, but of an immaterial substance.
@@ -7844,7 +8007,9 @@ But in God "existence" and "what is" are not different as was explained above (Q
 
 Reply Obj. 4: Every creature is simply finite, inasmuch as its existence is not absolutely subsisting, but is limited to some nature to which it belongs. But there is nothing against a creature being considered relatively infinite. Material creatures are infinite on the part of matter, but finite in their form, which is limited by the matter which receives it. But immaterial created substances are finite in their being; whereas they are infinite in the sense that their forms are not received in anything else; as if we were to say, for example, that whiteness existing separate is infinite as regards the nature of whiteness, forasmuch as it is not contracted to any one subject; while its "being" is finite as determined to some one special nature.
 
-Whence it is said (De Causis, prop. 16) that "intelligence is finite from above," as receiving its being from above itself, and is "infinite from below," as not received in any matter. _______________________
+Whence it is said (De Causis, prop. 16) that "intelligence is finite from above," as receiving its being from above itself, and is
+"infinite from below," as not received in any matter.
+_______________________
 
 THIRD ARTICLE [I, Q. 50, Art. 3]
 
@@ -7872,7 +8037,8 @@ The reason whereof is this, because, since it is the perfection of the universe 
 
 Reply Obj. 1: In the angels number is not that of discrete quantity, brought about by division of what is continuous, but that which is caused by distinction of forms; according as multitude is reckoned among the transcendentals, as was said above (Q. 30, A. 3; Q. 11).
 
-Reply Obj. 2: From the angelic nature being the nighest unto God, it must needs have least of multitude in its composition, but not so as to be found in few subjects.
+Reply Obj. 2: From the angelic nature being the nighest unto
+God, it must needs have least of multitude in its composition, but not so as to be found in few subjects.
 
 Reply Obj. 3: This is Aristotle's argument (Metaph. xii, text 44), and it would conclude necessarily if the separate substances were made for corporeal substances. For thus the immaterial substances would exist to no purpose, unless some movement from them were to appear in corporeal things. But it is not true that the immaterial substances exist on account of the corporeal, because the end is nobler than the means to the end. Hence Aristotle says (Metaph. xii, text 44) that this is not a necessary argument, but a probable one. He was forced to make use of this argument, since only through sensible things can we come to know intelligible ones.
 
@@ -7932,7 +8098,8 @@ Reply Obj. 3: As was observed above (Q. 44, A. 1) there is a kind of necessary t
 
 QUESTION 51
 
-OF THE ANGELS IN COMPARISON WITH BODIES (In Three Articles)
+OF THE ANGELS IN COMPARISON WITH BODIES
+(In Three Articles)
 
 We next inquire about the angels in comparison with corporeal things; and in the first place about their comparison with bodies; secondly, of the angels in comparison with corporeal places; and, thirdly, of their comparison with local movement.
 
@@ -7961,7 +8128,8 @@ _On the contrary,_ Dionysius says (Div. Nom. iv) that "the angels are understood
 
 _I answer that,_ The angels have not bodies naturally united to them. For whatever belongs to any nature as an accident is not found universally in that nature; thus, for instance, to have wings, because it is not of the essence of an animal, does not belong to every animal. Now since to understand is not the act of a body, nor of any corporeal energy, as will be shown later (Q. 75, A. 2), it follows that to have a body united to it is not of the nature of an intellectual substance, as such; but it is accidental to some intellectual substance on account of something else. Even so it belongs to the human soul to be united to a body, because it is imperfect and exists potentially in the genus of intellectual substances, not having the fulness of knowledge in its own nature, but acquiring it from sensible things through the bodily senses, as will be explained later on (Q. 84, A. 6; Q. 89, A. 1). Now whenever we find something imperfect in any genus we must presuppose something perfect in that genus. Therefore in the intellectual nature there are some perfectly intellectual substances, which do not need to acquire knowledge from sensible things. Consequently not all intellectual substances are united to bodies; but some are quite separated from bodies, and these we call angels.
 
-Reply Obj. 1: As was said above (Q. 50, A. 1) it was the opinion of some that every being is a body; and consequently some seem to have thought that there were no incorporeal substances existing except as united to bodies; so much so that some even held that God was the soul of the world, as Augustine tells us (De Civ. Dei vii). As this is contrary to Catholic Faith, which asserts that God is exalted above all things, according to Ps. 8:2: "Thy magnificence is exalted beyond the heavens"; Origen, while refusing to say such a thing of God, followed the above opinion of others regarding the other substances; being deceived here as he was also in many other points, by following the opinions of the ancient philosophers. Bernard's expression can be explained, that the created spirit needs some bodily instrument, which is not naturally united to it, but assumed for some purpose, as will be explained (A. 2). Augustine speaks, not as asserting the fact, but merely using the opinion of the Platonists, who maintained that there are some aerial animals, which they termed demons.
+Reply Obj. 1: As was said above (Q. 50, A. 1) it was the opinion of some that every being is a body; and consequently some seem to have thought that there were no incorporeal substances existing except as united to bodies; so much so that some even held that God was the soul of the world, as Augustine tells us (De Civ. Dei vii). As this is contrary to Catholic Faith, which asserts that God is exalted above all things, according to Ps. 8:2: "Thy magnificence is exalted beyond the heavens"; Origen, while refusing to say such a thing of God, followed the above opinion of others regarding the other substances; being deceived here as he was also in many other points, by following the opinions of the ancient philosophers. Bernard's expression can be explained, that the created spirit needs some bodily instrument, which is not naturally united to it, but assumed for some purpose, as will be explained (A. 2). Augustine speaks, not as asserting the fact, but merely using the opinion of the
+Platonists, who maintained that there are some aerial animals, which they termed demons.
 
 Reply Obj. 2: Gregory calls the angel a rational animal metaphorically, on account of the likeness to the rational nature.
 
@@ -7998,7 +8166,8 @@ Obj. 2: Further, in the works of the angels there is nothing without a purpose. 
 
 Obj. 3: Further, to move hither and thither is one of the functions of life, as the Philosopher says (De Anima ii). But the angels are manifestly seen to move in their assumed bodies. For it was said (Gen. 18:16) that "Abraham walked with" the angels, who had appeared to him, "bringing them on the way"; and when Tobias said to the angel (Tob. 5:7, 8): "Knowest thou the way that leadeth to the city of Medes?" he answered: "I know it; and I have often walked through all the ways thereof." Therefore the angels often exercise functions of life in assumed bodies.
 
-Obj. 4: Further, speech is the function of a living subject, for it is produced by the voice, while the voice itself is a sound conveyed from the mouth. But it is evident from many passages of Sacred Scripture that angels spoke in assumed bodies. Therefore in their assumed bodies they exercise functions of life.
+Obj. 4: Further, speech is the function of a living subject, for it is produced by the voice, while the voice itself is a sound conveyed from the mouth. But it is evident from many passages of Sacred
+Scripture that angels spoke in assumed bodies. Therefore in their assumed bodies they exercise functions of life.
 
 Obj. 5: Further, eating is a purely animal function. Hence the Lord after His Resurrection ate with His disciples in proof of having resumed life (Luke 24). Now when angels appeared in their assumed bodies they ate, and Abraham offered them food, after having previously adored them as God (Gen. 18). Therefore the angels exercise functions of life in assumed bodies.
 
@@ -8028,7 +8197,8 @@ Still if some are occasionally begotten from demons, it is not from the seed of 
 
 QUESTION 52
 
-OF THE ANGELS IN RELATION TO PLACE (In Three Articles)
+OF THE ANGELS IN RELATION TO PLACE
+(In Three Articles)
 
 We now inquire into the place of the angels. Touching this there are three subjects of inquiry:
 
@@ -8109,7 +8279,8 @@ Reply Obj. 3: Not even a demon and a soul are compared to a body according to th
 
 QUESTION 53
 
-OF THE LOCAL MOVEMENT OF THE ANGELS (In Three Articles)
+OF THE LOCAL MOVEMENT OF THE ANGELS
+(In Three Articles)
 
 We must next consider the local movement of the angels; under which heading there are three points of inquiry:
 
@@ -8200,7 +8371,8 @@ Reply Obj. 3: This objection is based on continuous time. But the same time of a
 
 QUESTION 54
 
-OF THE KNOWLEDGE OF THE ANGELS (In Five Articles)
+OF THE KNOWLEDGE OF THE ANGELS
+(In Five Articles)
 
 After considering what belongs to the angel's substance, we now proceed to his knowledge. This investigation will be fourfold. In the first place inquiry must be made into his power of knowledge: secondly, into his medium of knowledge: thirdly, into the objects known: and fourthly, into the manner whereby he knows them.
 
@@ -8239,7 +8411,8 @@ Also, if the angel were his own act of understanding, there could then be no deg
 
 Reply Obj. 1: When the active intellect is said to be its own action, such predication is not essential, but concomitant, because, since its very nature consists in act, instantly, so far as lies in itself, action accompanies it: which cannot be said of the passive intellect, for this has no actions until after it has been reduced to act.
 
-Reply Obj. 2: The relation between "life" and "to live" is not the same as that between "essence" and "to be"; but rather as that between "a race" and "to run," one of which signifies the act in the abstract, and the other in the concrete. Hence it does not follow, if "to live" is "to be," that "life" is "essence." Although life is sometimes put for the essence, as Augustine says (De Trin. x), "Memory and understanding and will are one essence, one life": yet it is not taken in this sense by the Philosopher, when he says that "the act of the intellect is life."
+Reply Obj. 2: The relation between "life" and "to live" is not the same as that between "essence" and "to be"; but rather as that between "a race" and "to run," one of which signifies the act in the abstract, and the other in the concrete. Hence it does not follow, if "to live" is "to be," that "life" is "essence." Although life is sometimes put for the essence, as Augustine says (De Trin. x),
+"Memory and understanding and will are one essence, one life": yet it is not taken in this sense by the Philosopher, when he says that "the act of the intellect is life."
 
 Reply Obj. 3: The action which is transient, passing to some extrinsic object, is really a medium between the agent and the subject receiving the action. The action which remains within the agent, is not really a medium between the agent and the object, but only according to the manner of expression; for it really follows the union of the object with the agent. For the act of understanding is brought about by the union of the object understood with the one who understands it, as an effect which differs from both. _______________________
 
@@ -8323,7 +8496,8 @@ Experience can be attributed to the angels according to the likeness of the thin
 
 QUESTION 55
 
-OF THE MEDIUM OF THE ANGELIC KNOWLEDGE (In Three Articles)
+OF THE MEDIUM OF THE ANGELIC KNOWLEDGE
+(In Three Articles)
 
 Next in order, the question arises as to the medium of the angelic knowledge. Under this heading there are three points of inquiry:
 
@@ -8406,7 +8580,8 @@ Reply Obj. 3: The same cannot be the proper and adequate type of several things.
 
 QUESTION 56
 
-OF THE ANGEL'S KNOWLEDGE OF IMMATERIAL THINGS (In Three Articles)
+OF THE ANGEL'S KNOWLEDGE OF IMMATERIAL THINGS
+(In Three Articles)
 
 We now inquire into the knowledge of the angels with regard to the objects known by them. We shall treat of their knowledge, first, of immaterial things, secondly of things material. Under the first heading there are three points of inquiry:
 
@@ -8482,7 +8657,8 @@ _On the contrary,_ The angels are mightier in knowledge than men. Yet men can kn
 
 _I answer that,_ The angels can have some knowledge of God by their own principles. In evidence whereof it must be borne in mind that a thing is known in three ways: first, by the presence of its essence in the knower, as light can be seen in the eye; and so we have said that an angel knows himself--secondly, by the presence of its similitude in the power which knows it, as a stone is seen by the eye from its image being in the eye--thirdly, when the image of the object known is not drawn directly from the object itself, but from something else in which it is made to appear, as when we behold a man in a mirror.
 
-To the first-named class that knowledge of God is likened by which He is seen through His essence; and knowledge such as this cannot accrue to any creature from its natural principles, as was said above (Q. 12, A. 4). The third class comprises the knowledge whereby we know God while we are on earth, by His likeness reflected in creatures, according to Rom. 1:20: "The invisible things of God are clearly seen, being understood by the things that are made." Hence, too, we are said to see God in a mirror. But the knowledge, whereby according to his natural principles the angel knows God, stands midway between these two; and is likened to that knowledge whereby a thing is seen through the species abstracted from it. For since God's image is impressed on the very nature of the angel in his essence, the angel knows God in as much as he is the image of God. Yet he does not behold God's essence; because no created likeness is sufficient to represent the Divine essence. Such knowledge then approaches rather to the specular kind; because the angelic nature is itself a kind of mirror representing the Divine image.
+To the first-named class that knowledge of God is likened by which He is seen through His essence; and knowledge such as this cannot accrue to any creature from its natural principles, as was said above
+(Q. 12, A. 4). The third class comprises the knowledge whereby we know God while we are on earth, by His likeness reflected in creatures, according to Rom. 1:20: "The invisible things of God are clearly seen, being understood by the things that are made." Hence, too, we are said to see God in a mirror. But the knowledge, whereby according to his natural principles the angel knows God, stands midway between these two; and is likened to that knowledge whereby a thing is seen through the species abstracted from it. For since God's image is impressed on the very nature of the angel in his essence, the angel knows God in as much as he is the image of God. Yet he does not behold God's essence; because no created likeness is sufficient to represent the Divine essence. Such knowledge then approaches rather to the specular kind; because the angelic nature is itself a kind of mirror representing the Divine image.
 
 Reply Obj. 1: Dionysius is speaking of the knowledge of comprehension, as his words expressly state. In this way God is not known by any created intellect.
 
@@ -8492,7 +8668,8 @@ Reply Obj. 3: The knowledge which an angel has of God is midway between these tw
 
 QUESTION 57
 
-OF THE ANGEL'S KNOWLEDGE OF MATERIAL THINGS (In Five Articles)
+OF THE ANGEL'S KNOWLEDGE OF MATERIAL THINGS
+(In Five Articles)
 
 We next investigate the material objects which are known by the angels. Under this heading there are five points of inquiry:
 
@@ -8632,7 +8809,8 @@ _I answer that,_ There is a twofold knowledge in the angel. The first is his nat
 
 There is another knowledge of the angels, which renders them happy; it is the knowledge whereby they see the Word, and things in the Word. By such vision they know mysteries of grace, but not all mysteries: nor do they all know them equally; but just as God wills them to learn by revelation; as the Apostle says (1 Cor. 2:10): "But to us God hath revealed them through His Spirit"; yet so that the higher angels beholding the Divine wisdom more clearly, learn more and deeper mysteries in the vision of God, which mysteries they communicate to the lower angels by enlightening them. Some of these mysteries they knew from the very beginning of their creation; others they are taught afterwards, as befits their ministrations.
 
-Reply Obj. 1: One can speak in two ways of the mystery of the Incarnation. First of all, in general; and in this way it was revealed to all from the commencement of their beatitude. The reason of this is, that this is a kind of general principle to which all their duties are ordered. For "all are [*Vulg.: 'Are they not all.'] ministering spirits, sent to minister for them who shall receive the inheritance of salvation" (Heb. 1:14); and this is brought about by the mystery of the Incarnation. Hence it was necessary for all of them to be instructed in this mystery from the very beginning.
+Reply Obj. 1: One can speak in two ways of the mystery of the
+Incarnation. First of all, in general; and in this way it was revealed to all from the commencement of their beatitude. The reason of this is, that this is a kind of general principle to which all their duties are ordered. For "all are [*Vulg.: 'Are they not all.'] ministering spirits, sent to minister for them who shall receive the inheritance of salvation" (Heb. 1:14); and this is brought about by the mystery of the Incarnation. Hence it was necessary for all of them to be instructed in this mystery from the very beginning.
 
 We can speak of the mystery of the Incarnation in another way, as to its special conditions. Thus not all the angels were instructed on all points from the beginning; even the higher angels learned these afterwards, as appears from the passage of Dionysius already quoted.
 
@@ -8642,7 +8820,8 @@ Reply Obj. 3: Whatever the prophets knew by revelation of the mysteries of grace
 
 QUESTION 58
 
-OF THE MODE OF ANGELIC KNOWLEDGE (In Seven Articles)
+OF THE MODE OF ANGELIC KNOWLEDGE
+(In Seven Articles)
 
 After the foregoing we have now to treat of the mode of the angelic knowledge, concerning which there are seven points of inquiry:
 
@@ -8746,7 +8925,8 @@ Obj. 3: Further, speech is a sign of the intellect. But in speaking to men, ange
 
 _On the contrary,_ Dionysius says (Div. Nom. vii) that "the intellectual power of the angel shines forth with the clear simplicity of divine concepts." But a simple intelligence is without composition and division. Therefore the angel understands without composition or division.
 
-_I answer that,_ As in the intellect, when reasoning, the conclusion is compared with the principle, so in the intellect composing and dividing, the predicate is compared with the subject. For if our intellect were to see at once the truth of the conclusion in the principle, it would never understand by discursion and reasoning. In like manner, if the intellect in apprehending the quiddity of the subject were at once to have knowledge of all that can be attributed to, or removed from, the subject, it would never understand by composing and dividing, but only by understanding the essence. Thus it is evident that for the self-same reason our intellect understands by discursion, and by composing and dividing, namely, that in the first apprehension of anything newly apprehended it does not at once grasp all that is virtually contained in it. And this comes from the weakness of the intellectual light within us, as has been said (A. 3). Hence, since the intellectual light is perfect in the angel, for he is a pure and most clear mirror, as Dionysius says (Div. Nom. iv), it follows that as the angel does not understand by reasoning, so neither does he by composing and dividing.
+_I answer that,_ As in the intellect, when reasoning, the conclusion is compared with the principle, so in the intellect composing and dividing, the predicate is compared with the subject. For if our intellect were to see at once the truth of the conclusion in the principle, it would never understand by discursion and reasoning. In like manner, if the intellect in apprehending the quiddity of the subject were at once to have knowledge of all that can be attributed to, or removed from, the subject, it would never understand by composing and dividing, but only by understanding the essence. Thus it is evident that for the self-same reason our intellect understands by discursion, and by composing and dividing, namely, that in the first apprehension of anything newly apprehended it does not at once grasp all that is virtually contained in it. And this comes from the weakness of the intellectual light within us, as has been said
+(A. 3). Hence, since the intellectual light is perfect in the angel, for he is a pure and most clear mirror, as Dionysius says (Div. Nom. iv), it follows that as the angel does not understand by reasoning, so neither does he by composing and dividing.
 
 Nevertheless, he understands the composition and the division of enunciations, just as he apprehends the reasoning of syllogisms: for he understands simply, such things as are composite, things movable immovably, and material things immaterially.
 
@@ -8781,7 +8961,8 @@ It is, furthermore, evident that their understanding of what a thing is, is alwa
 
 SIXTH ARTICLE [I, Q. 58, A. 6]
 
-Whether There Is a "Morning" and an "Evening" Knowledge in the Angels?
+Whether There Is a "Morning" and an "Evening" Knowledge in the
+Angels?
 
 Objection 1: It would seem that there is neither an evening nor a morning knowledge in the angels; because evening and morning have an admixture of darkness. But there is no darkness in the knowledge of an angel; since there is no error nor falsehood. Therefore the angelic knowledge ought not to be termed morning and evening knowledge.
 
@@ -8935,7 +9116,8 @@ For the same reason it must be said that hope does not exist in the irascible ap
 
 QUESTION 60
 
-OF THE LOVE OR DILECTION OF THE ANGELS (In Five Articles)
+OF THE LOVE OR DILECTION OF THE ANGELS
+(In Five Articles)
 
 The next subject for our consideration is that act of the will which is love or dilection; because every act of the appetitive faculty comes of love.
 
@@ -9018,7 +9200,8 @@ Now it is manifest that in things devoid of knowledge, everything naturally seek
 
 Reply Obj. 1: It is not under the same but under quite different aspects that an angel or a man loves self with natural and with elective love, as was observed above.
 
-Reply Obj. 2: As to be one is better than to be united, so there is more oneness in love which is directed to self than in love which unites one to others. Dionysius used the terms "uniting" and "binding" in order to show the derivation of love from self to things outside self; as uniting is derived from unity.
+Reply Obj. 2: As to be one is better than to be united, so there is more oneness in love which is directed to self than in love which unites one to others. Dionysius used the terms "uniting" and
+"binding" in order to show the derivation of love from self to things outside self; as uniting is derived from unity.
 
 Reply Obj. 3: As love is an action which remains within the agent, so also is it a movement which abides within the lover, but does not of necessity tend towards something else; yet it can be reflected back upon the lover so that he loves himself; just as knowledge is reflected back upon the knower, in such a way that he knows himself. _______________________
 
@@ -9084,7 +9267,8 @@ But such as do not behold His essence, know Him by some particular effects, whic
 
 QUESTION 61
 
-OF THE PRODUCTION OF THE ANGELS IN THE ORDER OF NATURAL BEING (In Four Articles)
+OF THE PRODUCTION OF THE ANGELS IN THE ORDER OF NATURAL BEING
+(In Four Articles)
 
 After dealing with the nature of the angels, their knowledge and will, it now remains for us to treat of their creation, or, speaking in a general way, of their origin. Such consideration is threefold. In the first place we must see how they were brought into natural existence; secondly, how they were made perfect in grace or glory; and thirdly, how some of them became wicked.
 
@@ -9244,7 +9428,8 @@ Obj. 3: Further, to turn oneself to God is to dispose oneself for grace; hence i
 
 _On the contrary,_ It was by turning to God that the angel reached to beatitude. If, then, he had needed no grace in order to turn to God, it would follow that he did not require grace in order to possess everlasting life. But this is contrary to the saying of the Apostle (Rom. 6:23): "The grace of God is life everlasting."
 
-_I answer that,_ The angels stood in need of grace in order to turn to God, as the object of beatitude. For, as was observed above (Q. 60, A. 2) the natural movement of the will is the principle of all things that we will. But the will's natural inclination is directed towards what is in keeping with its nature. Therefore, if there is anything which is above nature, the will cannot be inclined towards it, unless helped by some other supernatural principle. Thus it is clear that fire has a natural tendency to give forth heat, and to generate fire; whereas to generate flesh is beyond the natural power of fire; consequently, fire has no tendency thereto, except in so far as it is moved instrumentally by the nutritive soul.
+_I answer that,_ The angels stood in need of grace in order to turn to God, as the object of beatitude. For, as was observed above
+(Q. 60, A. 2) the natural movement of the will is the principle of all things that we will. But the will's natural inclination is directed towards what is in keeping with its nature. Therefore, if there is anything which is above nature, the will cannot be inclined towards it, unless helped by some other supernatural principle. Thus it is clear that fire has a natural tendency to give forth heat, and to generate fire; whereas to generate flesh is beyond the natural power of fire; consequently, fire has no tendency thereto, except in so far as it is moved instrumentally by the nutritive soul.
 
 Now it was shown above (Q. 12, AA. 4, 5), when we were treating of God's knowledge, that to see God in His essence, wherein the ultimate beatitude of the rational creature consists, is beyond the nature of every created intellect. Consequently no rational creature can have the movement of the will directed towards such beatitude, except it be moved thereto by a supernatural agent. This is what we call the help of grace. Therefore it must be said that an angel could not of his own will be turned to such beatitude, except by the help of grace.
 
@@ -9422,7 +9607,8 @@ Reply Obj. 3: Although a beatified angel is not absolutely in the highest degree
 
 QUESTION 63
 
-THE MALICE OF THE ANGELS WITH REGARD TO SIN (In Nine Articles)
+THE MALICE OF THE ANGELS WITH REGARD TO SIN
+(In Nine Articles)
 
 In the next place we must consider how angels became evil: first of all with regard to the evil of fault; and secondly, as to the evil of punishment. Under the first heading there are nine points for consideration:
 
@@ -9512,13 +9698,15 @@ But to be likened unto God is the end to which every creature naturally tends. I
 Obj. 3: Further, the angel was created with greater fulness of wisdom than man. But no man, save a fool, ever makes choice of being the equal of an angel, still less of God; because choice regards only things which are possible, regarding which one takes deliberation.
 Therefore much less did the angel sin by desiring to be as God.
 
-_On the contrary,_ It is said, in the person of the devil (Isa. 14:13, 14), "I will ascend into heaven . . . I will be like the Most High." And Augustine (De Qu. Vet. Test. cxiii) says that being "inflated with pride, he wished to be called God."
+_On the contrary,_ It is said, in the person of the devil (Isa. 14:13, 14), "I will ascend into heaven . . . I will be like the Most High." And Augustine (De Qu. Vet. Test. cxiii) says that being
+"inflated with pride, he wished to be called God."
 
 _I answer that,_ Without doubt the angel sinned by seeking to be as God. But this can be understood in two ways: first, by equality; secondly, by likeness. He could not seek to be as God in the first way; because by natural knowledge he knew that this was impossible: and there was no habit preceding his first sinful act, nor any passion fettering his mind, so as to lead him to choose what was impossible by failing in some particular; as sometimes happens in ourselves. And even supposing it were possible, it would be against the natural desire; because there exists in everything the natural desire of preserving its own nature; which would not be preserved were it to be changed into another nature. Consequently, no creature of a lower order can ever covet the grade of a higher nature; just as an ass does not desire to be a horse: for were it to be so upraised, it would cease to be itself. But herein the imagination plays us false; for one is liable to think that, because a man seeks to occupy a higher grade as to accidentals, which can increase without the destruction of the subject, he can also seek a higher grade of nature, to which he could not attain without ceasing to exist. Now it is quite evident that God surpasses the angels, not merely in accidentals, but also in degree of nature; and one angel, another.
 Consequently it is impossible for one angel of lower degree to desire equality with a higher; and still more to covet equality with God.
 
 To desire to be as God according to likeness can happen in two ways.
-In one way, as to that likeness whereby everything is made to be likened unto God. And so, if anyone desire in this way to be Godlike, he commits no sin; provided that he desires such likeness in proper order, that is to say, that he may obtain it of God. But he would sin were he to desire to be like unto God even in the right way, as of his own, and not of God's power. In another way one may desire to be like unto God in some respect which is not natural to one; as if one were to desire to create heaven and earth, which is proper to God; in which desire there would be sin. It was in this way that the devil desired to be as God. Not that he desired to resemble God by being subject to no one else absolutely; for so he would be desiring his own 'not-being'; since no creature can exist except by holding its existence under God. But he desired resemblance with God in this respect--by desiring, as his last end of beatitude, something which he could attain by the virtue of his own nature, turning his appetite away from supernatural beatitude, which is attained by God's grace.
+In one way, as to that likeness whereby everything is made to be likened unto God. And so, if anyone desire in this way to be Godlike, he commits no sin; provided that he desires such likeness in proper order, that is to say, that he may obtain it of God. But he would sin were he to desire to be like unto God even in the right way, as of his own, and not of God's power. In another way one may desire to be like unto God in some respect which is not natural to one; as if one were to desire to create heaven and earth, which is proper to God; in which desire there would be sin. It was in this way that the devil desired to be as God. Not that he desired to resemble God by being subject to no one else absolutely; for so he would be desiring his own
+'not-being'; since no creature can exist except by holding its existence under God. But he desired resemblance with God in this respect--by desiring, as his last end of beatitude, something which he could attain by the virtue of his own nature, turning his appetite away from supernatural beatitude, which is attained by God's grace.
 Or, if he desired as his last end that likeness of God which is bestowed by grace, he sought to have it by the power of his own nature; and not from Divine assistance according to God's ordering.
 This harmonizes with Anselm's opinion, who says [*De casu diaboli, iv.] that "he sought that to which he would have come had he stood fast." These two views in a manner coincide; because according to both, he sought to have final beatitude of his own power, whereas this is proper to God alone.
 
@@ -9683,7 +9871,8 @@ Reply Obj. 3: According to those who hold that the chief devil belonged to the l
 
 QUESTION 64
 
-THE PUNISHMENT OF THE DEMONS (In Four Articles)
+THE PUNISHMENT OF THE DEMONS
+(In Four Articles)
 
 It now remains as a sequel to deal with the punishment of the demons; under which heading there are four points of inquiry:
 
@@ -9698,13 +9887,15 @@ _______________________
 
 FIRST ARTICLE [I, Q. 64, Art. 1]
 
-Whether the Demons' Intellect Is Darkened by Privation of the Knowledge of All Truth?
+Whether the Demons' Intellect Is Darkened by Privation of the
+Knowledge of All Truth?
 
 Objection 1: It would seem that the demons' intellect is darkened by being deprived of the knowledge of all truth. For if they knew any truth at all, they would most of all know themselves; which is to know separated substances. But this is not in keeping with their unhappiness: for this seems to belong to great happiness, insomuch as that some writers have assigned as man's last happiness the knowledge of the separated substances. Therefore the demons are deprived of all knowledge of truth.
 
 Obj. 2: Further, what is most manifest in its nature, seems to be specially manifest to the angels, whether good or bad. That the same is not manifest with regard to ourselves, comes from the weakness of our intellect which draws its knowledge from phantasms; as it comes from the weakness of its eye that the owl cannot behold the light of the sun. But the demons cannot know God, Who is most manifest of Himself, because He is the sovereign truth; and this is because they are not clean of heart, whereby alone can God be seen. Therefore neither can they know other things.
 
-Obj. 3: Further, according to Augustine (Gen. ad lit. iv, 22), the proper knowledge of the angels is twofold; namely, morning and evening. But the demons have no morning knowledge, because they do not see things in the Word; nor have they the evening knowledge, because this evening knowledge refers the things known to the Creator's praise (hence, after "evening" comes "morning" [Gen. 1]).
+Obj. 3: Further, according to Augustine (Gen. ad lit. iv, 22), the proper knowledge of the angels is twofold; namely, morning and evening. But the demons have no morning knowledge, because they do not see things in the Word; nor have they the evening knowledge, because this evening knowledge refers the things known to the
+Creator's praise (hence, after "evening" comes "morning" [Gen. 1]).
 Therefore the demons can have no knowledge of things.
 
 Obj. 4: Further, the angels at their creation knew the mystery of the kingdom of God, as Augustine says (Gen. ad lit. v, 19; De Civ. Dei xi). But the demons are deprived of such knowledge: "for if they had known it, they would never have crucified the Lord of glory," as is said 1 Cor. 2:8. Therefore, for the same reason, they are deprived of all other knowledge of truth.
@@ -9723,7 +9914,8 @@ Reply Obj. 1: Happiness consists in self-application to something higher. The se
 Reply Obj. 2: What is most manifest in its nature is hidden from us by its surpassing the bounds of our intellect; and not merely because our intellect draws knowledge from phantasms. Now the Divine substance surpasses the proportion not only of the human intellect, but even of the angelic. Consequently, not even an angel can of his own nature know God's substance. Yet on account of the perfection of his intellect he can of his nature have a higher knowledge of God than man can have. Such knowledge of God remains also in the demons.
 Although they do not possess the purity which comes with grace, nevertheless they have purity of nature; and this suffices for the knowledge of God which belongs to them from their nature.
 
-Reply Obj. 3: The creature is darkness in comparison with the excellence of the Divine light; and therefore the creature's knowledge in its own nature is called "evening" knowledge. For the evening is akin to darkness, yet it possesses some light: but when the light fails utterly, then it is night. So then the knowledge of things in their own nature, when referred to the praise of the Creator, as it is in the good angels, has something of the Divine light, and can be called evening knowledge; but if it be not referred to God, as is the case with the demons, it is not called evening, but "nocturnal" knowledge. Accordingly we read in Gen. 1:5 that the darkness, which God separated from the light, "He called night."
+Reply Obj. 3: The creature is darkness in comparison with the excellence of the Divine light; and therefore the creature's knowledge in its own nature is called "evening" knowledge. For the evening is akin to darkness, yet it possesses some light: but when the light fails utterly, then it is night. So then the knowledge of things in their own nature, when referred to the praise of the
+Creator, as it is in the good angels, has something of the Divine light, and can be called evening knowledge; but if it be not referred to God, as is the case with the demons, it is not called evening, but "nocturnal" knowledge. Accordingly we read in Gen. 1:5 that the darkness, which God separated from the light, "He called night."
 
 Reply Obj. 4: All the angels had some knowledge from the very beginning respecting the mystery of God's kingdom, which found its completion in Christ; and most of all from the moment when they were beatified by the vision of the Word, which vision the demons never had. Yet all the angels did not fully and equally apprehend it; hence the demons much less fully understood the mystery of the Incarnation, when Christ was in the world. For, as Augustine observes (De Civ. Dei ix, 21), "It was not manifested to them as it was to the holy angels, who enjoy a participated eternity of the Word; but it was made known by some temporal effects, so as to strike terror into them." For had they fully and certainly known that He was the Son of God and the effect of His passion, they would never have procured the crucifixion of the Lord of glory.
 
@@ -9751,7 +9943,8 @@ _On the contrary,_ It is said (Ps. 73:23): "The pride of them that hate Thee, as
 
 _I answer that,_ It was Origen's opinion [*Peri Archon i. 6] that every will of the creature can by reason of free-will be inclined to good and evil; with the exception of the soul of Christ on account of the union of the Word. Such a statement deprives angels and saints of true beatitude, because everlasting stability is of the very nature of true beatitude; hence it is termed "life everlasting." It is also contrary to the authority of Sacred Scripture, which declares that demons and wicked men shall be sent "into everlasting punishment," and the good brought "into everlasting life." Consequently such an opinion must be considered erroneous; while according to Catholic Faith, it must be held firmly both that the will of the good angels is confirmed in good, and that the will of the demons is obstinate in evil.
 
-We must seek for the cause of this obstinacy, not in the gravity of the sin, but in the condition of their nature or state. For as Damascene says (De Fide Orth. ii), "death is to men, what the fall is to the angels." Now it is clear that all the mortal sins of men, grave or less grave, are pardonable before death; whereas after death they are without remission and endure for ever.
+We must seek for the cause of this obstinacy, not in the gravity of the sin, but in the condition of their nature or state. For as
+Damascene says (De Fide Orth. ii), "death is to men, what the fall is to the angels." Now it is clear that all the mortal sins of men, grave or less grave, are pardonable before death; whereas after death they are without remission and endure for ever.
 
 To find the cause, then, of this obstinacy, it must be borne in mind that the appetitive power is in all things proportioned to the apprehensive, whereby it is moved, as the movable by its mover. For the sensitive appetite seeks a particular good; while the will seeks the universal good, as was said above (Q. 59, A. 1); as also the sense apprehends particular objects, while the intellect considers universals. Now the angel's apprehension differs from man's in this respect, that the angel by his intellect apprehends immovably, as we apprehend immovably first principles which are the object of the habit of "intelligence"; whereas man by his reason apprehends movably, passing from one consideration to another; and having the way open by which he may proceed to either of two opposites. Consequently man's will adheres to a thing movably, and with the power of forsaking it and of clinging to the opposite; whereas the angel's will adheres fixedly and immovably. Therefore, if his will be considered before its adhesion, it can freely adhere either to this or to its opposite (namely, in such things as he does not will naturally); but after he has once adhered, he clings immovably. So it is customary to say that man's free-will is flexible to the opposite both before and after choice; but the angel's free-will is flexible either opposite before the choice, but not after. Therefore the good angels who adhered to justice, were confirmed therein; whereas the wicked ones, sinning, are obstinate in sin. Later on we shall treat of the obstinacy of men who are damned (Suppl., Q. 98, AA. 1, 2).
 
@@ -9815,7 +10008,8 @@ TREATISE ON THE WORK OF THE SIX DAYS (QQ. 65-74) _______________________
 
 QUESTION 65
 
-THE WORK OF CREATION OF CORPOREAL CREATURES (In Four Articles)
+THE WORK OF CREATION OF CORPOREAL CREATURES
+(In Four Articles)
 
 From the consideration of spiritual creatures we proceed to that of corporeal creatures, in the production of which, as Holy Scripture makes mention, three works are found, namely, the work of creation, as given in the words, "In the beginning God created heaven and earth"; the work of distinction as given in the words, "He divided the light from the darkness, and the waters that are above the firmament from the waters that are under the firmament"; and the work of adornment, expressed thus, "Let there be lights in the firmament."
 
@@ -9928,7 +10122,8 @@ Reply Obj. 3: The heavenly bodies inform earthly ones by movement, not by emanat
 
 QUESTION 66
 
-ON THE ORDER OF CREATION TOWARDS DISTINCTION (In Four Articles)
+ON THE ORDER OF CREATION TOWARDS DISTINCTION
+(In Four Articles)
 
 We must next consider the work of distinction; first, the ordering of creation towards distinction; secondly, the distinction itself.
 Under the first head there are four points of inquiry:
@@ -9954,7 +10149,8 @@ _On the contrary,_ An imperfect effect proves imperfection in the agent. But God
 
 _I answer that,_ On this point holy men differ in opinion. Augustine for instance (Gen. ad lit. i, 15), believes that the formlessness of matter was not prior in time to its formation, but only in origin or the order of nature, whereas others, as Basil (Hom. ii In Hexaem.), Ambrose (In Hexaem. i), and Chrysostom (Hom. ii In Gen.), hold that formlessness of matter preceded in time its formation. And although these opinions seem mutually contradictory, in reality they differ but little; for Augustine takes the formlessness of matter in a different sense from the others. In his sense it means the absence of all form, and if we thus understand it we cannot say that the formlessness of matter was prior in time either to its formation or to its distinction. As to formation, the argument is clear. For if formless matter preceded in duration, it already existed; for this is implied by duration, since the end of creation is being in act: and act itself is a form. To say, then, that matter preceded, but without form, is to say that being existed actually, yet without act, which is a contradiction in terms. Nor can it be said that it possessed some common form, on which afterwards supervened the different forms that distinguish it. For this would be to hold the opinion of the ancient natural philosophers, who maintained that primary matter was some corporeal thing in act, as fire, air, water, or some intermediate substance. Hence, it followed that to be made means merely to be changed; for since that preceding form bestowed actual substantial being, and made some particular thing to be, it would result that the supervening form would not simply make an actual being, but 'this' actual being; which is the proper effect of an accidental form. Thus the consequent forms would be merely accidents, implying not generation, but alteration. Hence we must assert that primary matter was not created altogether formless, nor under any one common form, but under distinct forms. And so, if the formlessness of matter be taken as referring to the condition of primary matter, which in itself is formless, this formlessness did not precede in time its formation or distinction, but only in origin and nature, as Augustine says; in the same way as potentiality is prior to act, and the part to the whole. But the other holy writers understand by formlessness, not the exclusion of all form, but the absence of that beauty and comeliness which are now apparent in the corporeal creation. Accordingly they say that the formlessness of corporeal matter preceded its form in duration. And so, when this is considered, it appears that Augustine agrees with them in some respects, and in others disagrees, as will be shown later (Q. 69, A. 1; Q. 74, A. 2).
 
-As far as may be gathered from the text of Genesis a threefold beauty was wanting to corporeal creatures, for which reason they are said to be without form. For the beauty of light was wanting to all that transparent body which we call the heavens, whence it is said that "darkness was upon the fact of the deep." And the earth lacked beauty in two ways: first, that beauty which it acquired when its watery veil was withdrawn, and so we read that "the earth was void," or "invisible," inasmuch as the waters covered and concealed it from view; secondly, that which it derives from being adorned by herbs and plants, for which reason it is called "empty," or, according to another reading [*Septuagint], "shapeless"--that is, unadorned. Thus after mention of two created natures, the heaven and the earth, the formlessness of the heaven is indicated by the words, "darkness was upon the face of the deep," since the air is included under heaven; and the formlessness of the earth, by the words, "the earth was void and empty."
+As far as may be gathered from the text of Genesis a threefold beauty was wanting to corporeal creatures, for which reason they are said to be without form. For the beauty of light was wanting to all that transparent body which we call the heavens, whence it is said that "darkness was upon the fact of the deep." And the earth lacked beauty in two ways: first, that beauty which it acquired when its watery veil was withdrawn, and so we read that "the earth was void," or
+"invisible," inasmuch as the waters covered and concealed it from view; secondly, that which it derives from being adorned by herbs and plants, for which reason it is called "empty," or, according to another reading [*Septuagint], "shapeless"--that is, unadorned. Thus after mention of two created natures, the heaven and the earth, the formlessness of the heaven is indicated by the words, "darkness was upon the face of the deep," since the air is included under heaven; and the formlessness of the earth, by the words, "the earth was void and empty."
 
 Reply Obj. 1: The word earth is taken differently in this passage by Augustine, and by other writers. Augustine holds that by the words "earth" and "water," in this passage, primary matter itself is signified on account of its being impossible for Moses to make the idea of such matter intelligible to an ignorant people, except under the similitude of well-known objects. Hence he uses a variety of figures in speaking of it, calling it not water only, nor earth only, lest they should think it to be in very truth water or earth. At the same time it has so far a likeness to earth, in that it is susceptible of form, and to water in its adaptability to a variety of forms. In this respect, then, the earth is said to be "void and empty," or "invisible and shapeless," that matter is known by means of form. Hence, considered in itself, it is called "invisible" or "void," and its potentiality is completed by form; thus Plato says that matter is "place" [*Timaeus, quoted by Aristotle, Phys. iv, text. 15]. But other holy writers understand by earth the element of earth, and we have said (A. 1) how, in this sense, the earth was, according to them, without form.
 
@@ -10057,7 +10253,8 @@ Reply Obj. 5: Place is implied as existing in the empyrean heaven, this being th
 
 QUESTION 67
 
-ON THE WORK OF DISTINCTION IN ITSELF (In Four Articles)
+ON THE WORK OF DISTINCTION IN ITSELF
+(In Four Articles)
 
 We must consider next the work of distinction in itself. First, the work of the first day; secondly, the work of the second day; thirdly the work of the third day.
 
@@ -10181,7 +10378,8 @@ But if all created things received their form at the same time, the darkness mus
 
 QUESTION 68
 
-ON THE WORK OF THE SECOND DAY (In Four Articles)
+ON THE WORK OF THE SECOND DAY
+(In Four Articles)
 
 We must next consider the work of the second day. Under this head there are four points of inquiry:
 
@@ -10321,7 +10519,8 @@ Reply Obj. 3: All the heavens have in common sublimity and some degree of lumino
 
 QUESTION 69
 
-ON THE WORK OF THE THIRD DAY (In Two Articles)
+ON THE WORK OF THE THIRD DAY
+(In Two Articles)
 
 We next consider the work of the third day. Under this head there are two points of inquiry:
 
@@ -10348,7 +10547,8 @@ Obj. 5: Further, the earth is given its name at its first creation by the words,
 
 _On the contrary,_ The authority of Scripture suffices.
 
-_I answer that,_ It is necessary to reply differently to this question according to the different interpretations given by Augustine and other holy writers. In all these works, according to Augustine (Gen. ad lit. i, 15; iv, 22, 34; De Gen. Contr. Manich. i, 5, 7), there is no order of duration, but only of origin and nature.
+_I answer that,_ It is necessary to reply differently to this question according to the different interpretations given by
+Augustine and other holy writers. In all these works, according to Augustine (Gen. ad lit. i, 15; iv, 22, 34; De Gen. Contr. Manich. i, 5, 7), there is no order of duration, but only of origin and nature.
 He says that the formless spiritual and formless corporeal natures were created first of all, and that the latter are at first indicated by the words "earth" and "water." Not that this formlessness preceded formation, in time, but only in origin; nor yet that one formation preceded another in duration, but merely in the order of nature.
 Agreeably, then, to this order, the formation of the highest or spiritual nature is recorded in the first place, where it is said that light was made on the first day. For as the spiritual nature is higher than the corporeal, so the higher bodies are nobler than the lower. Hence the formation of the higher bodies is indicated in the second place, by the words, "Let there be made a firmament," by which is to be understood the impression of celestial forms on formless matter, that preceded with priority not of time, but of origin only.
 But in the third place the impression of elemental forms on formless matter is recorded, also with a priority of origin only. Therefore the words, "Let the waters be gathered together, and the dry land appear," mean that corporeal matter was impressed with the substantial form of water, so as to have such movement, and with the substantial form of earth, so as to have such an appearance.
@@ -10358,7 +10558,8 @@ And since time results from the movement of the heaven, and is the numerical mea
 
 Reply Obj. 1: According to Augustine [*Gen. ad lit. ii, 7, 8; iii, 20], Scripture does not say of the work of the third day, that it was made, as it says of those that precede, in order to show that higher and spiritual forms, such as the angels and the heavenly bodies, are perfect and stable in being, whereas inferior forms are imperfect and mutable. Hence the impression of such forms is signified by the gathering of the waters, and the appearing of the land. For "water," to use Augustine's words, "glides and flows away, the earth abides" (Gen. ad lit. ii, 11). Others, again, hold that the work of the third day was perfected on that day only as regards movement from place to place, and that for this reason Scripture had no reason to speak of it as made.
 
-Reply Obj. 2: This argument is easily solved, according to Augustine's opinion (De Gen. Contr. Manich. i), because we need not suppose that the earth was first covered by the waters, and that these were afterwards gathered together, but that they were produced in this very gathering together. But according to the other writers there are three solutions, which Augustine gives (Gen. ad lit. i, 12). The first supposes that the waters are heaped up to a greater height at the place where they were gathered together, for it has been proved in regard to the Red Sea, that the sea is higher than the land, as Basil remarks (Hom. iv in Hexaem.). The second explains the water that covered the earth as being rarefied or nebulous, which was afterwards condensed when the waters were gathered together. The third suggests the existence of hollows in the earth, to receive the confluence of waters. Of the above the first seems the most probable.
+Reply Obj. 2: This argument is easily solved, according to
+Augustine's opinion (De Gen. Contr. Manich. i), because we need not suppose that the earth was first covered by the waters, and that these were afterwards gathered together, but that they were produced in this very gathering together. But according to the other writers there are three solutions, which Augustine gives (Gen. ad lit. i, 12). The first supposes that the waters are heaped up to a greater height at the place where they were gathered together, for it has been proved in regard to the Red Sea, that the sea is higher than the land, as Basil remarks (Hom. iv in Hexaem.). The second explains the water that covered the earth as being rarefied or nebulous, which was afterwards condensed when the waters were gathered together. The third suggests the existence of hollows in the earth, to receive the confluence of waters. Of the above the first seems the most probable.
 
 Reply Obj. 3: All the waters have the sea as their goal, into which they flow by channels hidden or apparent, and this may be the reason why they are said to be gathered together into one place. Or, "one place" is to be understood not simply, but as contrasted with the place of the dry land, so that the sense would be, "Let the waters be gathered together in one place," that is, apart from the dry land.
 That the waters occupied more places than one seems to be implied by the words that follow, "The gathering together of the waters He called Seas."
@@ -10395,7 +10596,8 @@ But minerals are generated in hidden ways within the bowels of the earth. Moreov
 
 QUESTION 70
 
-OF THE WORK OF ADORNMENT, AS REGARDS THE FOURTH DAY (In Three Articles)
+OF THE WORK OF ADORNMENT, AS REGARDS THE FOURTH DAY
+(In Three Articles)
 
 We must next consider the work of adornment, first as to each day by itself, secondly as to all seven days in general.
 
@@ -10429,7 +10631,8 @@ Obj. 5: Further, as astronomers say, there are many stars larger than the moon. 
 _On the contrary,_ Suffices the authority of Scripture.
 
 _I answer that,_ In recapitulating the Divine works, Scripture says (Gen. 2:1): "So the heavens and the earth were finished and all the furniture of them," thereby indicating that the work was threefold.
-In the first work, that of "creation," the heaven and the earth were produced, but as yet without form. In the second, or work of "distinction," the heaven and the earth were perfected, either by adding substantial form to formless matter, as Augustine holds (Gen. ad lit. ii, 11), or by giving them the order and beauty due to them, as other holy writers suppose. To these two works is added the work of adornment, which is distinct from perfect[ion]. For the perfection of the heaven and the earth regards, seemingly, those things that belong to them intrinsically, but the adornment, those that are extrinsic, just as the perfection of a man lies in his proper parts and forms, and his adornment, in clothing or such like. Now just as distinction of certain things is made most evident by their local movement, as separating one from another; so the work of adornment is set forth by the production of things having movement in the heavens, and upon the earth. But it has been stated above (Q. 69, A. 1), that three things are recorded as created, namely, the heaven, the water, and the earth; and these three received their form from the three days' work of distinction, so that heaven was formed on the first day; on the second day the waters were separated; and on the third day, the earth was divided into sea and dry land. So also is it in the work of adornment; on the first day of this work, which is the fourth of creation, are produced the lights, to adorn the heaven by their movements; on the second day, which is the fifth, birds and fishes are called into being, to make beautiful the intermediate element, for they move in air and water, which are here taken as one; while on the third day, which is the sixth, animals are brought forth, to move upon the earth and adorn it. It must also here be noted that Augustine's opinion (Gen. ad lit. v, 5) on the production of lights is not at variance with that of other holy writers, since he says that they were made actually, and not merely virtually, for the firmament has not the power of producing lights, as the earth has of producing plants. Wherefore Scripture does not say: "Let the firmament produce lights," though it says: "Let the earth bring forth the green herb."
+In the first work, that of "creation," the heaven and the earth were produced, but as yet without form. In the second, or work of
+"distinction," the heaven and the earth were perfected, either by adding substantial form to formless matter, as Augustine holds (Gen. ad lit. ii, 11), or by giving them the order and beauty due to them, as other holy writers suppose. To these two works is added the work of adornment, which is distinct from perfect[ion]. For the perfection of the heaven and the earth regards, seemingly, those things that belong to them intrinsically, but the adornment, those that are extrinsic, just as the perfection of a man lies in his proper parts and forms, and his adornment, in clothing or such like. Now just as distinction of certain things is made most evident by their local movement, as separating one from another; so the work of adornment is set forth by the production of things having movement in the heavens, and upon the earth. But it has been stated above (Q. 69, A. 1), that three things are recorded as created, namely, the heaven, the water, and the earth; and these three received their form from the three days' work of distinction, so that heaven was formed on the first day; on the second day the waters were separated; and on the third day, the earth was divided into sea and dry land. So also is it in the work of adornment; on the first day of this work, which is the fourth of creation, are produced the lights, to adorn the heaven by their movements; on the second day, which is the fifth, birds and fishes are called into being, to make beautiful the intermediate element, for they move in air and water, which are here taken as one; while on the third day, which is the sixth, animals are brought forth, to move upon the earth and adorn it. It must also here be noted that Augustine's opinion (Gen. ad lit. v, 5) on the production of lights is not at variance with that of other holy writers, since he says that they were made actually, and not merely virtually, for the firmament has not the power of producing lights, as the earth has of producing plants. Wherefore Scripture does not say: "Let the firmament produce lights," though it says: "Let the earth bring forth the green herb."
 
 Reply Obj. 1: In Augustine's opinion there is no difficulty here; for he does not hold a succession of time in these works, and so there was no need for the matter of the lights to exist under another form.
 Nor is there any difficulty in the opinion of those who hold the heavenly bodies to be of the nature of the four elements, for it may be said that they were formed out of matter already existing, as animals and plants were formed. For those, however, who hold the heavenly bodies to be of another nature from the elements, and naturally incorruptible, the answer must be that the lights were substantially created at the beginning, but that their substance, at first formless, is formed on this day, by receiving not its substantial form, but a determination of power. As to the fact that the lights are not mentioned as existing from the beginning, but only as made on the fourth day, Chrysostom (Hom. vi in Gen.) explains this by the need of guarding the people from the danger of idolatry: since the lights are proved not to be gods, by the fact that they were not from the beginning.
@@ -10444,7 +10647,8 @@ Reply Obj. 5: As Chrysostom says, the two lights are called great, not so much w
 
 SECOND ARTICLE [I, Q. 70, Art. 2]
 
-Whether the Cause Assigned for the Production of the Lights Is Reasonable?
+Whether the Cause Assigned for the Production of the Lights Is
+Reasonable?
 
 Objection 1: It would seem that the cause assigned for the production of the lights is not reasonable. For it is said (Jer. 10:2): "Be not afraid of the signs of heaven, which the heathens fear." Therefore the heavenly lights were not made to be signs.
 
@@ -10479,7 +10683,8 @@ Objection 1: It would seem that the lights of heaven are living beings. For the 
 But a body less noble than the heaven, is adorned with living beings, with fish, birds, and the beasts of the field. Therefore the lights of heaven, as pertaining to its adornment, should be living beings also.
 
 Obj. 2: Further, the nobler a body is, the nobler must be its form.
-But the sun, moon, and stars are nobler bodies than plants or animals, and must therefore have nobler forms. Now the noblest of all forms is the soul, as being the first principle of life. Hence Augustine (De Vera Relig. xxix) says: "Every living substance stands higher in the order of nature than one that has not life." The lights of heaven, therefore, are living beings.
+But the sun, moon, and stars are nobler bodies than plants or animals, and must therefore have nobler forms. Now the noblest of all forms is the soul, as being the first principle of life. Hence
+Augustine (De Vera Relig. xxix) says: "Every living substance stands higher in the order of nature than one that has not life." The lights of heaven, therefore, are living beings.
 
 Obj. 3: Further, a cause is nobler than its effect. But the sun, moon, and stars are a cause of life, as is especially evidenced in the case of animals generated from putrefaction, which receive life from the power of the sun and stars. Much more, therefore, have the heavenly bodies a living soul.
 
@@ -10511,7 +10716,8 @@ Reply Obj. 5: The heaven is said to move itself in as far as it is compounded of
 
 QUESTION 71
 
-ON THE WORK OF THE FIFTH DAY (In One Article)
+ON THE WORK OF THE FIFTH DAY
+(In One Article)
 
 We must next consider the work of the fifth day.
 
@@ -10544,7 +10750,8 @@ Moreover, in generation also the more perfect is reached through the less perfec
 
 QUESTION 72
 
-ON THE WORK OF THE SIXTH DAY (In One Article)
+ON THE WORK OF THE SIXTH DAY
+(In One Article)
 
 We must now consider the work of the sixth day.
 
@@ -10583,7 +10790,8 @@ Moreover, should he carelessly fall into the fire, or wound himself with a sharp
 
 QUESTION 73
 
-ON THE THINGS THAT BELONG TO THE SEVENTH DAY (In Three Articles)
+ON THE THINGS THAT BELONG TO THE SEVENTH DAY
+(In Three Articles)
 
 We must next consider the things that belong to the seventh day.
 Under this head there are three points of inquiry:
@@ -10663,7 +10871,8 @@ Reply Obj. 3: The good mentioned in the works of each day belongs to the first i
 
 QUESTION 74
 
-ON ALL THE SEVEN DAYS IN COMMON (In Three Articles)
+ON ALL THE SEVEN DAYS IN COMMON
+(In Three Articles)
 
 We next consider all the seven days in common: and there are three points of inquiry:
 
@@ -10689,7 +10898,8 @@ Obj. 5: Further, these days are devoted to the first instituting of the world. B
 
 _I answer that,_ The reason of the distinction of these days is made clear by what has been said above (Q. 70, A. 1), namely, that the parts of the world had first to be distinguished, and then each part adorned and filled, as it were, by the beings that inhabit it. Now the parts into which the corporeal creation is divided are three, according to some holy writers, these parts being the heaven, or highest part, the water, or middle part, and the earth, or the lowest part. Thus the Pythagoreans teach that perfection consists in three things, the beginning, the middle, and the end. The first part, then, is distinguished on the first day, and adorned on the fourth, the middle part distinguished on the middle day, and adorned on the fifth, and the third part distinguished on the third day, and adorned on the sixth. But Augustine, while agreeing with the above writers as to the last three days, differs as to the first three, for, according to him, spiritual creatures are formed on the first day, and corporeal on the two others, the higher bodies being formed on the first these two days, and the lower on the second. Thus, then, the perfection of the Divine works corresponds to the perfection of the number six, which is the sum of its aliquot parts, one, two, three; since one day is assigned to the forming of spiritual creatures, two to that of corporeal creatures, and three to the work of adornment.
 
-Reply Obj. 1: According to Augustine, the work of creation belongs to the production of formless matter, and of the formless spiritual nature, both of which are outside of time, as he himself says (Confess. xii, 12). Thus, then, the creation of either is set down before there was any day. But it may also be said, following other holy writers, that the works of distinction and adornment imply certain changes in the creature which are measurable by time; whereas the work of creation lies only in the Divine act producing the substance of beings instantaneously. For this reason, therefore, every work of distinction and adornment is said to take place "in a day," but creation "in the beginning" which denotes something indivisible.
+Reply Obj. 1: According to Augustine, the work of creation belongs to the production of formless matter, and of the formless spiritual nature, both of which are outside of time, as he himself says
+(Confess. xii, 12). Thus, then, the creation of either is set down before there was any day. But it may also be said, following other holy writers, that the works of distinction and adornment imply certain changes in the creature which are measurable by time; whereas the work of creation lies only in the Divine act producing the substance of beings instantaneously. For this reason, therefore, every work of distinction and adornment is said to take place "in a day," but creation "in the beginning" which denotes something indivisible.
 
 Reply Obj. 2: Fire and air, as not distinctly known by the unlettered, are not expressly named by Moses among the parts of the world, but reckoned with the intermediate part, or water, especially as regards the lowest part of the air; or with the heaven, to which the higher region of air approaches, as Augustine says (Gen. ad lit. ii, 13).
 
@@ -10765,7 +10975,8 @@ Reply Obj. 4: Rabbi Moses (Perplex. ii) understands by the "Spirit of the Lord,"
 
 Reply Obj. 5: According to Augustine (Gen. ad lit. i, 8), these three phrases denote the threefold being of creatures; first, their being in the Word, denoted by the command "Let . . . be made"; secondly, their being in the angelic mind, signified by the words, "It was . . . done"; thirdly, their being in their proper nature, by the words, "He made." And because the formation of the angels is recorded on the first day, it was not necessary there to add, "He made." It may also be said, following other writers, that the words, "He said," and "Let . . . be made," denote God's command, and the words, "It was done," the fulfilment of that command. But as it was necessary, for the sake of those especially who have asserted that all visible things were made by the angels, to mention how things were made, it is added, in order to remove that error, that God Himself made them. Hence, in each work, after the words, "It was done," some act of God is expressed by some such words as, "He made," or, "He divided," or, "He called."
 
-Reply Obj. 6: According to Augustine (Gen. ad lit. iv, 22, 30), by the "evening" and the "morning" are understood the evening and the morning knowledge of the angels, which has been explained (Q. 58, A. 6, 7). But, according to Basil (Hom. ii in Hexaem.), the entire period takes its name, as is customary, from its more important part, the day. An instance of this is found in the words of Jacob, "The days of my pilgrimage," where night is not mentioned at all. But the evening and the morning are mentioned as being the ends of the day, since day begins with morning and ends with evening, or because evening denotes the beginning of night, and morning the beginning of day. It seems fitting, also, that where the first distinction of creatures is described, divisions of time should be denoted only by what marks their beginning. And the reason for mentioning the evening first is that as the evening ends the day, which begins with the light, the termination of the light at evening precedes the termination of the darkness, which ends with the morning. But Chrysostom's explanation is that thereby it is intended to show that the natural day does not end with the evening, but with the morning (Hom. v in Gen.).
+Reply Obj. 6: According to Augustine (Gen. ad lit. iv, 22, 30), by the "evening" and the "morning" are understood the evening and the morning knowledge of the angels, which has been explained (Q. 58, A. 6, 7). But, according to Basil (Hom. ii in Hexaem.), the entire period takes its name, as is customary, from its more important part, the day. An instance of this is found in the words of Jacob, "The days of my pilgrimage," where night is not mentioned at all. But the evening and the morning are mentioned as being the ends of the day, since day begins with morning and ends with evening, or because evening denotes the beginning of night, and morning the beginning of day. It seems fitting, also, that where the first distinction of creatures is described, divisions of time should be denoted only by what marks their beginning. And the reason for mentioning the evening first is that as the evening ends the day, which begins with the light, the termination of the light at evening precedes the termination of the darkness, which ends with the morning. But
+Chrysostom's explanation is that thereby it is intended to show that the natural day does not end with the evening, but with the morning (Hom. v in Gen.).
 
 Reply Obj. 7: The words "one day" are used when day is first instituted, to denote that one day is made up of twenty-four hours.
 Hence, by mentioning "one," the measure of a natural day is fixed.
@@ -10883,7 +11094,8 @@ Therefore the soul is man; for a human person is a man.
 
 _On the contrary,_ Augustine (De Civ. Dei xix, 3) commends Varro as holding "that man is not a mere soul, nor a mere body; but both soul and body."
 
-_I answer that,_ The assertion "the soul is man," can be taken in two senses. First, that man is a soul; though this particular man, Socrates, for instance, is not a soul, but composed of soul and body.
+_I answer that,_ The assertion "the soul is man," can be taken in two senses. First, that man is a soul; though this particular man,
+Socrates, for instance, is not a soul, but composed of soul and body.
 I say this, forasmuch as some held that the form alone belongs to the species; while matter is part of the individual, and not the species.
 This cannot be true; for to the nature of the species belongs what the definition signifies; and in natural things the definition does not signify the form only, but the form and the matter. Hence in natural things the matter is part of the species; not, indeed, signate matter, which is the principle of individuality; but the common matter. For as it belongs to the notion of this particular man to be composed of this soul, of this flesh, and of these bones; so it belongs to the notion of man to be composed of soul, flesh, and bones; for whatever belongs in common to the substance of all the individuals contained under a given species, must belong to the substance of the species.
 
@@ -10920,7 +11132,8 @@ Hence the existence of such a potentiality in the intellectual soul does not pro
 
 Reply Obj. 2: To be a subject and to be changed belong to matter by reason of its being in potentiality. As, therefore, the potentiality of the intelligence is one thing and the potentiality of primary matter another, so in each is there a different reason of subjection and change. For the intelligence is subject to knowledge, and is changed from ignorance to knowledge, by reason of its being in potentiality with regard to the intelligible species.
 
-Reply Obj. 3: The form causes matter to be, and so does the agent; wherefore the agent causes matter to be, so far as it actualizes it by transmuting it to the act of a form. A subsistent form, however, does not owe its existence to some formal principle, nor has it a cause transmuting it from potentiality to act. So after the words quoted above, the Philosopher concludes, that in things composed of matter and form "there is no other cause but that which moves from potentiality to act; while whatsoever things have no matter are simply beings at once." [*The Leonine edition has, "simpliciter sunt quod vere entia aliquid." The Parma edition of St. Thomas's Commentary on Aristotle has, "statim per se unum quiddam est . . . et ens quiddam."]
+Reply Obj. 3: The form causes matter to be, and so does the agent; wherefore the agent causes matter to be, so far as it actualizes it by transmuting it to the act of a form. A subsistent form, however, does not owe its existence to some formal principle, nor has it a cause transmuting it from potentiality to act. So after the words quoted above, the Philosopher concludes, that in things composed of matter and form "there is no other cause but that which moves from potentiality to act; while whatsoever things have no matter are simply beings at once." [*The Leonine edition has, "simpliciter sunt quod vere entia aliquid." The Parma edition of St. Thomas's
+Commentary on Aristotle has, "statim per se unum quiddam est . . . et ens quiddam."]
 
 Reply Obj. 4: Everything participated is compared to the participator as its act. But whatever created form be supposed to subsist "per se," must have existence by participation; for "even life," or anything of that sort, "is a participator of existence," as Dionysius says (Div. Nom. v). Now participated existence is limited by the capacity of the participator; so that God alone, Who is His own existence, is pure act and infinite. But in intellectual substances there is composition of actuality and potentiality, not, indeed, of matter and form, but of form and participated existence. Wherefore some say that they are composed of that "whereby they are" and that "which they are"; for existence itself is that by which a thing is. _______________________
 
@@ -10972,7 +11185,8 @@ Reply Obj. 3: The body is not of the essence of the soul; but the soul by the na
 
 QUESTION 76
 
-OF THE UNION OF BODY AND SOUL (In Eight Articles)
+OF THE UNION OF BODY AND SOUL
+(In Eight Articles)
 
 We now consider the union of the soul with the body; and concerning this there are eight points of inquiry:
 
@@ -11069,12 +11283,14 @@ Therefore there is one intellect of all men.
 _On the contrary,_ The Philosopher says (Phys. ii, 3) that the relation of universal causes to universals is like the relation of particular causes to individuals. But it is impossible that a soul, one in species, should belong to animals of different species.
 Therefore it is impossible that one individual intellectual soul should belong to several individuals.
 
-_I answer that,_ It is absolutely impossible for one intellect to belong to all men. This is clear if, as Plato maintained, man is the intellect itself. For it would follow that Socrates and Plato are one man; and that they are not distinct from each other, except by something outside the essence of each. The distinction between Socrates and Plato would be no other than that of one man with a tunic and another with a cloak; which is quite absurd.
+_I answer that,_ It is absolutely impossible for one intellect to belong to all men. This is clear if, as Plato maintained, man is the intellect itself. For it would follow that Socrates and Plato are one man; and that they are not distinct from each other, except by something outside the essence of each. The distinction between
+Socrates and Plato would be no other than that of one man with a tunic and another with a cloak; which is quite absurd.
 
 It is likewise clear that this is impossible if, according to the opinion of Aristotle (De Anima ii, 2), it is supposed that the intellect is a part or a power of the soul which is the form of man.
 For it is impossible for many distinct individuals to have one form, as it is impossible for them to have one existence, for the form is the principle of existence.
 
-Again, this is clearly impossible, whatever one may hold as to the manner of the union of the intellect to this or that man. For it is manifest that, supposing there is one principal agent, and two instruments, we can say that there is one agent absolutely, but several actions; as when one man touches several things with his two hands, there will be one who touches, but two contacts. If, on the contrary, we suppose one instrument and several principal agents, we might say that there are several agents, but one act; for example, if there be many drawing a ship by means of a rope; there will be many drawing, but one pull. If, however, there is one principal agent, and one instrument, we say that there is one agent and one action, as when the smith strikes with one hammer, there is one striker and one stroke. Now it is clear that no matter how the intellect is united or coupled to this or that man, the intellect has the precedence of all the other things which appertain to man; for the sensitive powers obey the intellect, and are at its service. Therefore, if we suppose two men to have several intellects and one sense--for instance, if two men had one eye--there would be several seers, but one sight. But if there is one intellect, no matter how diverse may be all those things of which the intellect makes use as instruments, in no way is it possible to say that Socrates and Plato are otherwise than one understanding man. And if to this we add that to understand, which is the act of the intellect, is not affected by any organ other than the intellect itself; it will further follow that there is but one agent and one action: that is to say that all men are but one "understander," and have but one act of understanding, in regard, that is, of one intelligible object.
+Again, this is clearly impossible, whatever one may hold as to the manner of the union of the intellect to this or that man. For it is manifest that, supposing there is one principal agent, and two instruments, we can say that there is one agent absolutely, but several actions; as when one man touches several things with his two hands, there will be one who touches, but two contacts. If, on the contrary, we suppose one instrument and several principal agents, we might say that there are several agents, but one act; for example, if there be many drawing a ship by means of a rope; there will be many drawing, but one pull. If, however, there is one principal agent, and one instrument, we say that there is one agent and one action, as when the smith strikes with one hammer, there is one striker and one stroke. Now it is clear that no matter how the intellect is united or coupled to this or that man, the intellect has the precedence of all the other things which appertain to man; for the sensitive powers obey the intellect, and are at its service. Therefore, if we suppose two men to have several intellects and one sense--for instance, if two men had one eye--there would be several seers, but one sight. But if there is one intellect, no matter how diverse may be all those things of which the intellect makes use as instruments, in no way is it possible to say that Socrates and Plato are otherwise than one understanding man. And if to this we add that to understand, which is the act of the intellect, is not affected by any organ other than the intellect itself; it will further follow that there is but one agent and one action: that is to say that all men are but one
+"understander," and have but one act of understanding, in regard, that is, of one intelligible object.
 
 However, it would be possible to distinguish my intellectual action from yours by the distinction of the phantasms--that is to say, were there one phantasm of a stone in me, and another in you--if the phantasm itself, as it is one thing in me and another in you, were a form of the possible intellect; since the same agent according to divers forms produces divers actions; as, according to divers forms of things with regard to the same eye, there are divers visions. But the phantasm itself is not a form of the possible intellect; it is the intelligible species abstracted from the phantasm that is a form. Now in one intellect, from different phantasms of the same species, only one intelligible species is abstracted; as appears in one man, in whom there may be different phantasms of a stone; yet from all of them only one intelligible species of a stone is abstracted; by which the intellect of that one man, by one operation, understands the nature of a stone, notwithstanding the diversity of phantasms. Therefore, if there were one intellect for all men, the diversity of phantasms which are in this one and that one would not cause a diversity of intellectual operation in this man and that man. It follows, therefore, that it is altogether impossible and unreasonable to maintain that there exists one intellect for all men.
 
@@ -11104,7 +11320,8 @@ Obj. 2: Further, if it be said that the sensitive soul in man is incorruptible; 
 
 Obj. 3: Further, the Philosopher says, _Metaph._ viii (Did. vii, 2), that the genus is taken from the matter, and difference from the form. But "rational," which is the difference constituting man, is taken from the intellectual soul; while he is called "animal" by reason of his having a body animated by a sensitive soul. Therefore the intellectual soul may be compared to the body animated by a sensitive soul, as form to matter. Therefore in man the intellectual soul is not essentially the same as the sensitive soul, but presupposes it as a material subject.
 
-_On the contrary,_ It is said in the book _De Ecclesiasticis Dogmatibus_ xv: "Nor do we say that there are two souls in one man, as James and other Syrians write; one, animal, by which the body is animated, and which is mingled with the blood; the other, spiritual, which obeys the reason; but we say that it is one and the same soul in man, that both gives life to the body by being united to it, and orders itself by its own reasoning."
+_On the contrary,_ It is said in the book _De Ecclesiasticis
+Dogmatibus_ xv: "Nor do we say that there are two souls in one man, as James and other Syrians write; one, animal, by which the body is animated, and which is mingled with the blood; the other, spiritual, which obeys the reason; but we say that it is one and the same soul in man, that both gives life to the body by being united to it, and orders itself by its own reasoning."
 
 _I answer that,_ Plato held that there were several souls in one body, distinct even as to organs, to which souls he referred the different vital actions, saying that the nutritive power is in the liver, the concupiscible in the heart, and the power of knowledge in the brain.
 Which opinion is rejected by Aristotle (De Anima ii, 2), with regard to those parts of the soul which use corporeal organs; for this reason, that in those animals which continue to live when they have been divided in each part are observed the operations of the soul, as sense and appetite. Now this would not be the case if the various principles of the soul's operations were essentially different, and distributed in the various parts of the body. But with regard to the intellectual part, he seems to leave it in doubt whether it be "only logically" distinct from the other parts of the soul, "or also locally."
@@ -11147,7 +11364,8 @@ Obj. 4: Further, the human body is a mixed body. Now mingling does not result fr
 _On the contrary,_ Of one thing there is but one substantial being.
 But the substantial form gives substantial being. Therefore of one thing there is but one substantial form. But the soul is the substantial form of man. Therefore it is impossible for there to be in man another substantial form besides the intellectual soul.
 
-_I answer that,_ If we suppose that the intellectual soul is not united to the body as its form, but only as its motor, as the Platonists maintain, it would necessarily follow that in man there is another substantial form, by which the body is established in its being as movable by the soul. If, however, the intellectual soul be united to the body as its substantial form, as we have said above (A. 1), it is impossible for another substantial form besides the intellectual soul to be found in man.
+_I answer that,_ If we suppose that the intellectual soul is not united to the body as its form, but only as its motor, as the
+Platonists maintain, it would necessarily follow that in man there is another substantial form, by which the body is established in its being as movable by the soul. If, however, the intellectual soul be united to the body as its substantial form, as we have said above (A. 1), it is impossible for another substantial form besides the intellectual soul to be found in man.
 
 In order to make this evident, we must consider that the substantial form differs from the accidental form in this, that the accidental form does not make a thing to be "simply," but to be "such," as heat does not make a thing to be simply, but only to be hot. Therefore by the coming of the accidental form a thing is not said to be made or generated simply, but to be made such, or to be in some particular condition; and in like manner, when an accidental form is removed, a thing is said to be corrupted, not simply, but relatively. Now the substantial form gives being simply; therefore by its coming a thing is said to be generated simply; and by its removal to be corrupted simply. For this reason, the old natural philosophers, who held that primary matter was some actual being--for instance, fire or air, or something of that sort--maintained that nothing is generated simply, or corrupted simply; and stated that "every becoming is nothing but an alteration," as we read, _Phys._ i, 4. Therefore, if besides the intellectual soul there pre-existed in matter another substantial form by which the subject of the soul were made an actual being, it would follow that the soul does not give being simply; and consequently that it is not the substantial form: and so at the advent of the soul there would not be simple generation; nor at its removal simple corruption, all of which is clearly false.
 
@@ -11424,7 +11642,8 @@ Whether All the Powers of the Soul Are in the Soul As Their Subject?
 
 Objection 1: It would seem that all the powers of the soul are in the soul as their subject. For as the powers of the body are to the body; so are the powers of the soul to the soul. But the body is the subject of the corporeal powers. Therefore the soul is the subject of the powers of the soul.
 
-Obj. 2: Further, the operations of the powers of the soul are attributed to the body by reason of the soul; because, as the Philosopher says (De Anima ii, 2), "The soul is that by which we sense and understand primarily." But the natural principles of the operations of the soul are the powers. Therefore the powers are primarily in the soul.
+Obj. 2: Further, the operations of the powers of the soul are attributed to the body by reason of the soul; because, as the
+Philosopher says (De Anima ii, 2), "The soul is that by which we sense and understand primarily." But the natural principles of the operations of the soul are the powers. Therefore the powers are primarily in the soul.
 
 Obj. 3: Further, Augustine says (Gen. ad lit. xii, 7,24) that the soul senses certain things, not through the body, in fact, without the body, as fear and such like; and some things through the body.
 But if the sensitive powers were not in the soul alone as their subject, the soul could not sense anything without the body.
@@ -11527,7 +11746,8 @@ Reply Obj. 6: Augustine in that passage is speaking as inquiring, not as asserti
 
 QUESTION 78
 
-OF THE SPECIFIC POWERS OF THE SOUL (In Four Articles)
+OF THE SPECIFIC POWERS OF THE SOUL
+(In Four Articles)
 
 We next treat of the powers of the soul specifically. The theologian, however, has only to inquire specifically concerning the intellectual and appetitive powers, in which the virtues reside. And since the knowledge of these powers depends to a certain extent on the other powers, our consideration of the powers of the soul taken specifically will be divided into three parts: first, we shall consider those powers which are a preamble to the intellect; secondly, the intellectual powers; thirdly, the appetitive powers.
 
@@ -11631,7 +11851,8 @@ Movement and rest are sensed according as the subject is affected in one or more
 
 Reply Obj. 3: As the Philosopher seems to say (De Anima ii, 11), the sense of touch is generically one, but is divided into several specific senses, and for this reason it extends to various contrarieties; which senses, however, are not separate from one another in their organ, but are spread throughout the whole body, so that their distinction is not evident. But taste, which perceives the sweet and the bitter, accompanies touch in the tongue, but not in the whole body; so it is easily distinguished from touch. We might also say that all those contrarieties agree, each in some proximate genus, and all in a common genus, which is the common and formal object of touch. Such common genus is, however, unnamed, just as the proximate genus of hot and cold is unnamed.
 
-Reply Obj. 4: The sense of taste, according to a saying of the Philosopher (De Anima ii, 9), is a kind of touch existing in the tongue only. It is not distinct from touch in general, but only from the species of touch distributed in the body. But if touch is one sense only, on account of the common formality of its object: we must say that taste is distinguished from touch by reason of a different formality of immutation. For touch involves a natural, and not only a spiritual, immutation in its organ, by reason of the quality which is its proper object. But the organ of taste is not necessarily immuted by a natural immutation by reason of the quality which is its proper object, so that the tongue itself becomes sweet and bitter: but by reason of a quality which is a preamble to, and on which is based, the flavor, which quality is moisture, the object of touch. _______________________
+Reply Obj. 4: The sense of taste, according to a saying of the
+Philosopher (De Anima ii, 9), is a kind of touch existing in the tongue only. It is not distinct from touch in general, but only from the species of touch distributed in the body. But if touch is one sense only, on account of the common formality of its object: we must say that taste is distinguished from touch by reason of a different formality of immutation. For touch involves a natural, and not only a spiritual, immutation in its organ, by reason of the quality which is its proper object. But the organ of taste is not necessarily immuted by a natural immutation by reason of the quality which is its proper object, so that the tongue itself becomes sweet and bitter: but by reason of a quality which is a preamble to, and on which is based, the flavor, which quality is moisture, the object of touch. _______________________
 
 FOURTH ARTICLE [I, Q. 78, Art. 4]
 
@@ -11680,7 +11901,8 @@ Reply Obj. 6: Augustine calls that vision spiritual which is effected by the ima
 
 QUESTION 79
 
-OF THE INTELLECTUAL POWERS (In Thirteen Articles)
+OF THE INTELLECTUAL POWERS
+(In Thirteen Articles)
 
 The next question concerns the intellectual powers, under which head there are thirteen points of inquiry:
 
@@ -11754,7 +11976,8 @@ Now, potentiality has a double relation to act. There is a potentiality which is
 
 Reply Obj. 1: This objection is verified of passion in the first and second senses, which belong to primary matter. But in the third sense passion is in anything which is reduced from potentiality to act.
 
-Reply Obj. 2: "Passive intellect" is the name given by some to the sensitive appetite, in which are the passions of the soul; which appetite is also called "rational by participation," because it "obeys the reason" (Ethic. i, 13). Others give the name of passive intellect to the cogitative power, which is called the "particular reason." And in each case "passive" may be taken in the two first senses; forasmuch as this so-called intellect is the act of a corporeal organ. But the intellect which is in potentiality to things intelligible, and which for this reason Aristotle calls the "possible" intellect (De Anima iii, 4) is not passive except in the third sense: for it is not an act of a corporeal organ. Hence it is incorruptible.
+Reply Obj. 2: "Passive intellect" is the name given by some to the sensitive appetite, in which are the passions of the soul; which appetite is also called "rational by participation," because it "obeys the reason" (Ethic. i, 13). Others give the name of passive intellect to the cogitative power, which is called the "particular reason." And in each case "passive" may be taken in the two first senses; forasmuch as this so-called intellect is the act of a corporeal organ. But the intellect which is in potentiality to things intelligible, and which for this reason Aristotle calls the
+"possible" intellect (De Anima iii, 4) is not passive except in the third sense: for it is not an act of a corporeal organ. Hence it is incorruptible.
 
 Reply Obj. 3: The agent is nobler than the patient, if the action and the passion are referred to the same thing: but not always, if they refer to different things. Now the intellect is a passive power in regard to the whole universal being: while the vegetative power is active in regard to some particular thing, namely, the body as united to the soul. Wherefore nothing prevents such a passive force being nobler than such an active one. _______________________
 
@@ -11837,7 +12060,8 @@ SIXTH ARTICLE [I, Q. 79, Art. 6]
 
 Whether Memory Is in the Intellectual Part of the Soul?
 
-Objection 1: It would seem that memory is not in the intellectual part of the soul. For Augustine says (De Trin. xii, 2,3,8) that to the higher part of the soul belongs those things which are not "common to man and beast." But memory is common to man and beast, for he says (De Trin. xii, 2, 3, 8) that "beasts can sense corporeal things through the senses of the body, and commit them to memory."
+Objection 1: It would seem that memory is not in the intellectual part of the soul. For Augustine says (De Trin. xii, 2,3,8) that to the higher part of the soul belongs those things which are not
+"common to man and beast." But memory is common to man and beast, for he says (De Trin. xii, 2, 3, 8) that "beasts can sense corporeal things through the senses of the body, and commit them to memory."
 Therefore memory does not belong to the intellectual part of the soul.
 
 Obj. 2: Further, memory is of the past. But the past is said of something with regard to a fixed time. Memory, therefore, knows a thing under a condition of a fixed time; which involves knowledge under the conditions of "here" and "now." But this is not the province of the intellect, but of the sense. Therefore memory is not in the intellectual part, but only in the sensitive.
@@ -11901,7 +12125,8 @@ _I answer that,_ Reason and intellect in man cannot be distinct powers. We shall
 
 Reply Obj. 1: That enumeration is made according to the order of actions, not according to the distinction of powers. Moreover, that book is not of great authority.
 
-Reply Obj. 2: The answer is clear from what we have said. For eternity is compared to time as immovable to movable. And thus Boethius compared the intellect to eternity, and reason to time.
+Reply Obj. 2: The answer is clear from what we have said. For eternity is compared to time as immovable to movable. And thus
+Boethius compared the intellect to eternity, and reason to time.
 
 Reply Obj. 3: Other animals are so much lower than man that they cannot attain to the knowledge of truth, which reason seeks. But man attains, although imperfectly, to the knowledge of intelligible truth, which angels know. Therefore in the angels the power of knowledge is not of a different genus from that which is in the human reason, but is compared to it as the perfect to the imperfect. _______________________
 
@@ -11913,7 +12138,8 @@ Objection 1: It would seem that the higher and lower reason are distinct powers.
 
 Obj. 2: Further, nothing flows from itself. Now, the lower reason flows from the higher, and is ruled and directed by it. Therefore the higher reason is another power from the lower.
 
-Obj. 3: Further, the Philosopher says (Ethic. vi, 1) that "the scientific part" of the soul, by which the soul knows necessary things, is another principle, and another part from the "opinionative" and "reasoning" part by which it knows contingent things. And he proves this from the principle that for those things which are "generically different, generically different parts of the soul are ordained." Now contingent and necessary are generically different, as corruptible and incorruptible. Since, therefore, necessary is the same as eternal, and temporal the same as contingent, it seems that what the Philosopher calls the "scientific" part must be the same as the higher reason, which, according to Augustine (De Trin. xii, 7) "is intent on the consideration and consultation of things eternal"; and that what the Philosopher calls the "reasoning" or "opinionative" part is the same as the lower reason, which, according to Augustine, "is intent on the disposal of temporal things." Therefore the higher reason is another power than the lower.
+Obj. 3: Further, the Philosopher says (Ethic. vi, 1) that "the scientific part" of the soul, by which the soul knows necessary things, is another principle, and another part from the "opinionative" and "reasoning" part by which it knows contingent things. And he proves this from the principle that for those things which are
+"generically different, generically different parts of the soul are ordained." Now contingent and necessary are generically different, as corruptible and incorruptible. Since, therefore, necessary is the same as eternal, and temporal the same as contingent, it seems that what the Philosopher calls the "scientific" part must be the same as the higher reason, which, according to Augustine (De Trin. xii, 7) "is intent on the consideration and consultation of things eternal"; and that what the Philosopher calls the "reasoning" or "opinionative" part is the same as the lower reason, which, according to Augustine, "is intent on the disposal of temporal things." Therefore the higher reason is another power than the lower.
 
 Obj. 4: Further, Damascene says (De Fide Orth. ii) that "opinion rises from the imagination: then the mind by judging of the truth or error of the opinion discovers the truth: whence _mens_ (mind) is derived from _metiendo_ (measuring). And therefore the intellect regards those things which are already subject to judgment and true decision." Therefore the opinionative power, which is the lower reason, is distinct from the mind and the intellect, by which we may understand the higher reason.
 
@@ -11948,7 +12174,8 @@ Therefore, seemingly, intelligence is a distinct power from intellect, as reason
 
 Obj. 3: Further, "actions came before powers," as the Philosopher says (De Anima ii, 4). But intelligence is an act separate from others attributed to the intellect. For Damascene says (De Fide Orth. ii) that "the first movement is called intelligence; but that intelligence which is about a certain thing is called intention; that which remains and conforms the soul to that which is understood is called invention, and invention when it remains in the same man, examining and judging of itself, is called phronesis (that is, wisdom), and phronesis if dilated makes thought, that is, orderly internal speech; from which, they say, comes speech expressed by the tongue." Therefore it seems that intelligence is some special power.
 
-_On the contrary,_ The Philosopher says (De Anima iii, 6) that "intelligence is of indivisible things in which there is nothing false." But the knowledge of these things belongs to the intellect.
+_On the contrary,_ The Philosopher says (De Anima iii, 6) that
+"intelligence is of indivisible things in which there is nothing false." But the knowledge of these things belongs to the intellect.
 Therefore intelligence is not another power than the intellect.
 
 _I answer that,_ This word "intelligence" properly signifies the intellect's very act, which is to understand. However, in some works translated from the Arabic, the separate substances which we call angels are called "intelligences," and perhaps for this reason, that such substances are always actually understanding. But in works translated from the Greek, they are called "intellects" or "minds."
@@ -11986,9 +12213,12 @@ TWELFTH ARTICLE [I, Q. 79, Art. 12]
 
 Whether Synderesis Is a Special Power of the Soul Distinct from the Others?
 
-Objection 1: It would seem that "synderesis" is a special power, distinct from the others. For those things which fall under one division, seem to be of the same genus. But in the gloss of Jerome on Ezech. 1:6, "synderesis" is divided against the irascible, the concupiscible, and the rational, which are powers. Therefore "synderesis" is a power.
+Objection 1: It would seem that "synderesis" is a special power, distinct from the others. For those things which fall under one division, seem to be of the same genus. But in the gloss of Jerome on Ezech. 1:6, "synderesis" is divided against the irascible, the concupiscible, and the rational, which are powers. Therefore
+"synderesis" is a power.
 
-Obj. 2: Further, opposite things are of the same genus. But "synderesis" and sensuality seem to be opposed to one another because "synderesis" always incites to good; while sensuality always incites to evil: whence it is signified by the serpent, as is clear from Augustine (De Trin. xii, 12,13). It seems, therefore, that "synderesis" is a power just as sensuality is.
+Obj. 2: Further, opposite things are of the same genus. But
+"synderesis" and sensuality seem to be opposed to one another because "synderesis" always incites to good; while sensuality always incites to evil: whence it is signified by the serpent, as is clear from Augustine (De Trin. xii, 12,13). It seems, therefore, that
+"synderesis" is a power just as sensuality is.
 
 Obj. 3: Further, Augustine says (De Lib. Arb. ii, 10) that in the natural power of judgment there are certain "rules and seeds of virtue, both true and unchangeable." And this is what we call synderesis. Since, therefore, the unchangeable rules which guide our judgment belong to the reason as to its higher part, as Augustine says (De Trin. xii, 2), it seems that "synderesis" is the same as reason: and thus it is a power.
 
@@ -11999,7 +12229,8 @@ Alexander of Hales, Sum. Theol. II, Q. 73] said that it is reason itself, not as
 
 Reply Obj. 1: The division given by Jerome is taken from the variety of acts, and not from the variety of powers; and various acts can belong to one power.
 
-Reply Obj. 2: In like manner, the opposition of sensuality to "syneresis" is an opposition of acts, and not of the different species of one genus.
+Reply Obj. 2: In like manner, the opposition of sensuality to
+"syneresis" is an opposition of acts, and not of the different species of one genus.
 
 Reply Obj. 3: Those unchangeable notions are the first practical principles, concerning which no one errs; and they are attributed to reason as to a power, and to "synderesis" as to a habit. Wherefore we judge naturally both by our reason and by "synderesis." _______________________
 
@@ -12027,7 +12258,8 @@ Reply Obj. 3: Although an act does not always remain in itself, yet it always re
 
 QUESTION 80
 
-OF THE APPETITIVE POWERS IN GENERAL (In Two Articles)
+OF THE APPETITIVE POWERS IN GENERAL
+(In Two Articles)
 
 Next we consider the appetitive powers, concerning which there are four heads of consideration: first, the appetitive powers in general; second, sensuality; third, the will; fourth, the free-will. Under the first there are two points of inquiry:
 
@@ -12079,7 +12311,8 @@ Reply Obj. 2: The intellectual appetite, though it tends to individual things wh
 
 QUESTION 81
 
-OF THE POWER OF SENSUALITY (In Three Articles)
+OF THE POWER OF SENSUALITY
+(In Three Articles)
 
 Next we have to consider the power of sensuality, concerning which there are three points of inquiry:
 
@@ -12159,7 +12392,8 @@ Reply Obj. 3: The exterior senses require for action exterior sensible things, w
 
 QUESTION 82
 
-OF THE WILL (In Five Articles)
+OF THE WILL
+(In Five Articles)
 
 We next consider the will. Under this head there are five points of inquiry:
 
@@ -12296,7 +12530,8 @@ _______________________
 
 QUESTION 83
 
-OF FREE-WILL (In Four Articles)
+OF FREE-WILL
+(In Four Articles)
 
 We now inquire concerning free-will. Under this head there are four points of inquiry:
 
@@ -12316,7 +12551,8 @@ Objection 1: It would seem that man has not free-will. For whoever has free-will
 
 Obj. 2: Further, whoever has free-will has in his power to will or not to will, to do or not to do. But this is not in man's power: for it is written (Rom. 9:16): "It is not of him that willeth"--namely, to will--"nor of him that runneth"--namely, to run. Therefore man has not free-will.
 
-Obj. 3: Further, what is "free is cause of itself," as the Philosopher says (Metaph. i, 2). Therefore what is moved by another is not free. But God moves the will, for it is written (Prov. 21:1):
+Obj. 3: Further, what is "free is cause of itself," as the
+Philosopher says (Metaph. i, 2). Therefore what is moved by another is not free. But God moves the will, for it is written (Prov. 21:1):
 "The heart of the king is in the hand of the Lord; whithersoever He will He shall turn it" and (Phil. 2:13): "It is God Who worketh in you both to will and to accomplish." Therefore man has not free-will.
 
 Obj. 4: Further, whoever has free-will is master of his own actions.
@@ -12411,7 +12647,8 @@ Reply Obj. 3: The intellect is compared to the will as moving the will. And ther
 
 QUESTION 84
 
-HOW THE SOUL WHILE UNITED TO THE BODY UNDERSTANDS CORPOREAL THINGS BENEATH IT (In Eight Articles)
+HOW THE SOUL WHILE UNITED TO THE BODY UNDERSTANDS CORPOREAL THINGS BENEATH IT
+(In Eight Articles)
 
 We now have to consider the acts of the soul in regard to the intellectual and the appetitive powers: for the other powers of the soul do not come directly under the consideration of the theologian.
 Furthermore, the acts of the appetitive part of the soul come under the consideration of the science of morals; wherefore we shall treat of them in the second part of this work, to which the consideration of moral matters belongs. But of the acts of the intellectual part we shall treat now.
@@ -12470,7 +12707,8 @@ _On the contrary,_ Science is in the intellect. If, therefore, the intellect doe
 
 _I answer that,_ It should be said in order to elucidate this question, that the early philosophers, who inquired into the natures of things, thought there was nothing in the world save bodies. And because they observed that all bodies are mobile, and considered them to be ever in a state of flux, they were of opinion that we can have no certain knowledge of the true nature of things. For what is in a continual state of flux, cannot be grasped with any degree of certitude, for it passes away ere the mind can form a judgment thereon: according to the saying of Heraclitus, that "it is not possible twice to touch a drop of water in a passing torrent," as the Philosopher relates (Metaph. iv, Did. iii, 5).
 
-After these came Plato, who, wishing to save the certitude of our knowledge of truth through the intellect, maintained that, besides these things corporeal, there is another genus of beings, separate from matter and movement, which beings he called species or "ideas," by participation of which each one of these singular and sensible things is said to be either a man, or a horse, or the like.
+After these came Plato, who, wishing to save the certitude of our knowledge of truth through the intellect, maintained that, besides these things corporeal, there is another genus of beings, separate from matter and movement, which beings he called species or
+"ideas," by participation of which each one of these singular and sensible things is said to be either a man, or a horse, or the like.
 Wherefore he said that sciences and definitions, and whatever appertains to the act of the intellect, are not referred to these sensible bodies, but to those beings immaterial and separate: so that according to this the soul does not understand these corporeal things, but the separate species thereof.
 
 Now this may be shown to be false for two reasons. First, because, since those species are immaterial and immovable, knowledge of movement and matter would be excluded from science (which knowledge is proper to natural science), and likewise all demonstration through moving and material causes. Secondly, because it seems ridiculous, when we seek for knowledge of things which are to us manifest, to introduce other beings, which cannot be the substance of those others, since they differ from them essentially: so that granted that we have a knowledge of those separate substances, we cannot for that reason claim to form a judgment concerning these sensible things.
@@ -12505,7 +12743,8 @@ Consequently, since they held that things exist in the soul materially, they mai
 
 But this opinion will not hold. First, because in the material principle of which they spoke, the various results do not exist save in potentiality. But a thing is not known according as it is in potentiality, but only according as it is in act, as is shown _Metaph._ ix (Did. viii, 9): wherefore neither is a power known except through its act. It is therefore insufficient to ascribe to the soul the nature of the principles in order to explain the fact that it knows all, unless we further admit in the soul natures and forms of each individual result, for instance, of bone, flesh, and the like; thus does Aristotle argue against Empedocles (De Anima i, 5). Secondly, because if it were necessary for the thing known to exist materially in the knower, there would be no reason why things which have a material existence outside the soul should be devoid of knowledge; why, for instance, if by fire the soul knows fire, that fire also which is outside the soul should not have knowledge of fire.
 
-We must conclude, therefore, that material things known must needs exist in the knower, not materially, but immaterially. The reason of this is, because the act of knowledge extends to things outside the knower: for we know things even that are external to us. Now by matter the form of a thing is determined to some one thing. Wherefore it is clear that knowledge is in inverse ratio of materiality. And consequently things that are not receptive of forms save materially, have no power of knowledge whatever--such as plants, as the Philosopher says (De Anima ii, 12). But the more immaterially a thing receives the form of the thing known, the more perfect is its knowledge. Therefore the intellect which abstracts the species not only from matter, but also from the individuating conditions of matter, has more perfect knowledge than the senses, which receive the form of the thing known, without matter indeed, but subject to material conditions. Moreover, among the senses, sight has the most perfect knowledge, because it is the least material, as we have remarked above (Q. 78, A. 3): while among intellects the more perfect is the more immaterial.
+We must conclude, therefore, that material things known must needs exist in the knower, not materially, but immaterially. The reason of this is, because the act of knowledge extends to things outside the knower: for we know things even that are external to us. Now by matter the form of a thing is determined to some one thing. Wherefore it is clear that knowledge is in inverse ratio of materiality. And consequently things that are not receptive of forms save materially, have no power of knowledge whatever--such as plants, as the
+Philosopher says (De Anima ii, 12). But the more immaterially a thing receives the form of the thing known, the more perfect is its knowledge. Therefore the intellect which abstracts the species not only from matter, but also from the individuating conditions of matter, has more perfect knowledge than the senses, which receive the form of the thing known, without matter indeed, but subject to material conditions. Moreover, among the senses, sight has the most perfect knowledge, because it is the least material, as we have remarked above (Q. 78, A. 3): while among intellects the more perfect is the more immaterial.
 
 It is therefore clear from the foregoing, that if there be an intellect which knows all things by its essence, then its essence must needs have all things in itself immaterially; thus the early philosophers held that the essence of the soul, that it may know all things, must be actually composed of the principles of all material things. Now this is proper to God, that His Essence comprise all things immaterially as effects pre-exist virtually in their cause.
 God alone, therefore, understands all things through His Essence: but neither the human soul nor the angels can do so.
@@ -12522,7 +12761,8 @@ THIRD ARTICLE [I, Q. 84, Art. 3]
 
 Whether the Soul Understands All Things Through Innate Species?
 
-Objection 1: It would seem that the soul understands all things through innate species. For Gregory says, in a homily for the Ascension (xxix in Ev.), that "man has understanding in common with the angels." But angels understand all things through innate species: wherefore in the book _De Causis_ it is said that "every intelligence is full of forms." Therefore the soul also has innate species of things, by means of which it understands corporeal things.
+Objection 1: It would seem that the soul understands all things through innate species. For Gregory says, in a homily for the
+Ascension (xxix in Ev.), that "man has understanding in common with the angels." But angels understand all things through innate species: wherefore in the book _De Causis_ it is said that "every intelligence is full of forms." Therefore the soul also has innate species of things, by means of which it understands corporeal things.
 
 Obj. 2: Further, the intellectual soul is more excellent than corporeal primary matter. But primary matter was created by God under the forms to which it has potentiality. Therefore much more is the intellectual soul created by God under intelligible species. And so the soul understands corporeal things through innate species.
 
@@ -12534,7 +12774,8 @@ _I answer that,_ Since form is the principle of action, a thing must be related 
 
 But since that which has a form actually, is sometimes unable to act according to that form on account of some hindrance, as a light thing may be hindered from moving upwards; for this reason did Plato hold that naturally man's intellect is filled with all intelligible species, but that, by being united to the body, it is hindered from the realization of its act. But this seems to be unreasonable. First, because, if the soul has a natural knowledge of all things, it seems impossible for the soul so far to forget the existence of such knowledge as not to know itself to be possessed thereof: for no man forgets what he knows naturally; that, for instance, the whole is larger than the part, and such like. And especially unreasonable does this seem if we suppose that it is natural to the soul to be united to the body, as we have established above ([Q. 76] , A. 1): for it is unreasonable that the natural operation of a thing be totally hindered by that which belongs to it naturally. Secondly, the falseness of this opinion is clearly proved from the fact that if a sense be wanting, the knowledge of what is apprehended through that sense is wanting also: for instance, a man who is born blind can have no knowledge of colors. This would not be the case if the soul had innate images of all intelligible things. We must therefore conclude that the soul does not know corporeal things through innate species.
 
-Reply Obj. 1: Man indeed has intelligence in common with the angels, but not in the same degree of perfection: just as the lower grades of bodies, which merely exist, according to Gregory (Homily on Ascension, xxix In Ev.), have not the same degree of perfection as the higher bodies. For the matter of the lower bodies is not totally completed by its form, but is in potentiality to forms which it has not: whereas the matter of heavenly bodies is totally completed by its form, so that it is not in potentiality to any other form, as we have said above (Q. 66, A. 2). In the same way the angelic intellect is perfected by intelligible species, in accordance with its nature; whereas the human intellect is in potentiality to such species.
+Reply Obj. 1: Man indeed has intelligence in common with the angels, but not in the same degree of perfection: just as the lower grades of bodies, which merely exist, according to Gregory (Homily on
+Ascension, xxix In Ev.), have not the same degree of perfection as the higher bodies. For the matter of the lower bodies is not totally completed by its form, but is in potentiality to forms which it has not: whereas the matter of heavenly bodies is totally completed by its form, so that it is not in potentiality to any other form, as we have said above (Q. 66, A. 2). In the same way the angelic intellect is perfected by intelligible species, in accordance with its nature; whereas the human intellect is in potentiality to such species.
 
 Reply Obj. 2: Primary matter has substantial being through its form, consequently it had need to be created under some form: else it would not be in act. But when once it exists under one form it is in potentiality to others. On the other hand, the intellect does not receive substantial being through the intelligible species; and therefore there is no comparison.
 
@@ -12587,7 +12828,8 @@ _On the contrary,_ Augustine says (Confess. xii, 25): "If we both see that what 
 _I answer that,_ As Augustine says (De Doctr. Christ. ii, 11): "If those who are called philosophers said by chance anything that was true and consistent with our faith, we must claim it from them as from unjust possessors. For some of the doctrines of the heathens are spurious imitations or superstitious inventions, which we must be careful to avoid when we renounce the society of the heathens."
 Consequently whenever Augustine, who was imbued with the doctrines of the Platonists, found in their teaching anything consistent with faith, he adopted it: and those thing which he found contrary to faith he amended. Now Plato held, as we have said above (A. 4), that the forms of things subsist of themselves apart from matter; and these he called ideas, by participation of which he said that our intellect knows all things: so that just as corporeal matter by participating the idea of a stone becomes a stone, so our intellect, by participating the same idea, has knowledge of a stone. But since it seems contrary to faith that forms of things themselves, outside the things themselves and apart from matter, as the Platonists held, asserting that _per se_ life or _per se_ wisdom are creative substances, as Dionysius relates (Div. Nom. xi); therefore Augustine (QQ. 83, qu. 46), for the ideas defended by Plato, substituted the types of all creatures existing in the Divine mind, according to which types all things are made in themselves, and are known to the human soul.
 
-When, therefore, the question is asked: Does the human soul know all things in the eternal types? we must reply that one thing is said to be known in another in two ways. First, as in an object itself known; as one may see in a mirror the images of things reflected therein. In this way the soul, in the present state of life, cannot see all things in the eternal types; but the blessed who see God, and all things in Him, thus know all things in the eternal types. Secondly, one thing is said to be known in another as in a principle of knowledge: thus we might say that we see in the sun what we see by the sun. And thus we must needs say that the human soul knows all things in the eternal types, since by participation of these types we know all things. For the intellectual light itself which is in us, is nothing else than a participated likeness of the uncreated light, in which are contained the eternal types. Whence it is written (Ps. 4:6, 7), "Many say: Who showeth us good things?" which question the Psalmist answers, "The light of Thy countenance, O Lord, is signed upon us," as though he were to say: By the seal of the Divine light in us, all things are made known to us.
+When, therefore, the question is asked: Does the human soul know all things in the eternal types? we must reply that one thing is said to be known in another in two ways. First, as in an object itself known; as one may see in a mirror the images of things reflected therein. In this way the soul, in the present state of life, cannot see all things in the eternal types; but the blessed who see God, and all things in Him, thus know all things in the eternal types. Secondly, one thing is said to be known in another as in a principle of knowledge: thus we might say that we see in the sun what we see by the sun. And thus we must needs say that the human soul knows all things in the eternal types, since by participation of these types we know all things. For the intellectual light itself which is in us, is nothing else than a participated likeness of the uncreated light, in which are contained the eternal types. Whence it is written (Ps. 4:6, 7), "Many say: Who showeth us good things?" which question the
+Psalmist answers, "The light of Thy countenance, O Lord, is signed upon us," as though he were to say: By the seal of the Divine light in us, all things are made known to us.
 
 But since besides the intellectual light which is in us, intelligible species, which are derived from things, are required in order for us to have knowledge of material things; therefore this same knowledge is not due merely to a participation of the eternal types, as the Platonists held, maintaining that the mere participation of ideas sufficed for knowledge. Wherefore Augustine says (De Trin. iv, 16):
 "Although the philosophers prove by convincing arguments that all things occur in time according to the eternal types, were they able to see in the eternal types, or to find out from them how many kinds of animals there are and the origin of each? Did they not seek for this information from the story of times and places?"
@@ -12613,13 +12855,15 @@ _On the contrary,_ The Philosopher says (Metaph. i, 1; Poster. ii,
 15) that the principle of knowledge is in the senses.
 
 _I answer that,_ On this point the philosophers held three opinions.
-For Democritus held that "all knowledge is caused by images issuing from the bodies we think of and entering into our souls," as Augustine says in his letter to Dioscorus (cxviii, 4). And Aristotle says (De Somn. et Vigil.) that Democritus held that knowledge is caused by a "discharge of images." And the reason for this opinion was that both Democritus and the other early philosophers did not distinguish between intellect and sense, as Aristotle relates (De Anima iii, 3). Consequently, since the sense is affected by the sensible, they thought that all our knowledge is affected by this mere impression brought about by sensible things. Which impression Democritus held to be caused by a discharge of images.
+For Democritus held that "all knowledge is caused by images issuing from the bodies we think of and entering into our souls," as
+Augustine says in his letter to Dioscorus (cxviii, 4). And Aristotle says (De Somn. et Vigil.) that Democritus held that knowledge is caused by a "discharge of images." And the reason for this opinion was that both Democritus and the other early philosophers did not distinguish between intellect and sense, as Aristotle relates (De Anima iii, 3). Consequently, since the sense is affected by the sensible, they thought that all our knowledge is affected by this mere impression brought about by sensible things. Which impression Democritus held to be caused by a discharge of images.
 
 Plato, on the other hand, held that the intellect is distinct from the senses: and that it is an immaterial power not making use of a corporeal organ for its action. And since the incorporeal cannot be affected by the corporeal, he held that intellectual knowledge is not brought about by sensible things affecting the intellect, but by separate intelligible forms being participated by the intellect, as we have said above (AA. 4 ,5). Moreover he held that sense is a power operating of itself. Consequently neither is sense, since it is a spiritual power, affected by the sensible: but the sensible organs are affected by the sensible, the result being that the soul is in a way roused to form within itself the species of the sensible.
 Augustine seems to touch on this opinion (Gen. ad lit. xii, 24) where he says that the "body feels not, but the soul through the body, which it makes use of as a kind of messenger, for reproducing within itself what is announced from without." Thus according to Plato, neither does intellectual knowledge proceed from sensible knowledge, nor sensible knowledge exclusively from sensible things; but these rouse the sensible soul to the sentient act, while the senses rouse the intellect to the act of understanding.
 
 Aristotle chose a middle course. For with Plato he agreed that intellect and sense are different. But he held that the sense has not its proper operation without the cooperation of the body; so that to feel is not an act of the soul alone, but of the "composite." And he held the same in regard to all the operations of the sensitive part.
-Since, therefore, it is not unreasonable that the sensible objects which are outside the soul should produce some effect in the "composite," Aristotle agreed with Democritus in this, that the operations of the sensitive part are caused by the impression of the sensible on the sense: not by a discharge, as Democritus said, but by some kind of operation. For Democritus maintained that every operation is by way of a discharge of atoms, as we gather from _De Gener._ i, 8. But Aristotle held that the intellect has an operation which is independent of the body's cooperation. Now nothing corporeal can make an impression on the incorporeal. And therefore in order to cause the intellectual operation according to Aristotle, the impression caused by the sensible does not suffice, but something more noble is required, for "the agent is more noble than the patient," as he says (De Gener. i, 5). Not, indeed, in the sense that the intellectual operation is effected in us by the mere impression of some superior beings, as Plato held; but that the higher and more noble agent which he calls the active intellect, of which we have spoken above (Q. 79, AA. 3, 4) causes the phantasms received from the senses to be actually intelligible, by a process of abstraction.
+Since, therefore, it is not unreasonable that the sensible objects which are outside the soul should produce some effect in the
+"composite," Aristotle agreed with Democritus in this, that the operations of the sensitive part are caused by the impression of the sensible on the sense: not by a discharge, as Democritus said, but by some kind of operation. For Democritus maintained that every operation is by way of a discharge of atoms, as we gather from _De Gener._ i, 8. But Aristotle held that the intellect has an operation which is independent of the body's cooperation. Now nothing corporeal can make an impression on the incorporeal. And therefore in order to cause the intellectual operation according to Aristotle, the impression caused by the sensible does not suffice, but something more noble is required, for "the agent is more noble than the patient," as he says (De Gener. i, 5). Not, indeed, in the sense that the intellectual operation is effected in us by the mere impression of some superior beings, as Plato held; but that the higher and more noble agent which he calls the active intellect, of which we have spoken above (Q. 79, AA. 3, 4) causes the phantasms received from the senses to be actually intelligible, by a process of abstraction.
 
 According to this opinion, then, on the part of the phantasms, intellectual knowledge is caused by the senses. But since the phantasms cannot of themselves affect the passive intellect, and require to be made actually intelligible by the active intellect, it cannot be said that sensible knowledge is the total and perfect cause of intellectual knowledge, but rather that it is in a way the material cause.
 
@@ -12632,7 +12876,8 @@ Reply Obj. 3: Sensitive knowledge is not the entire cause of intellectual knowle
 
 SEVENTH ARTICLE [I, Q. 84, Art. 7]
 
-Whether the Intellect Can Actually Understand Through the Intelligible Species of Which It Is Possessed, Without Turning to the Phantasms?
+Whether the Intellect Can Actually Understand Through the
+Intelligible Species of Which It Is Possessed, Without Turning to the Phantasms?
 
 Objection 1: It would seem that the intellect can actually understand through the intelligible species of which it is possessed, without turning to the phantasms. For the intellect is made actual by the intelligible species by which it is informed. But if the intellect is in act, it understands. Therefore the intelligible species suffices for the intellect to understand actually, without turning to the phantasms.
 
@@ -12674,7 +12919,8 @@ Consequently, if a man syllogizes while asleep, when he wakes up he invariably r
 
 QUESTION 85
 
-OF THE MODE AND ORDER OF UNDERSTANDING (In Eight Articles)
+OF THE MODE AND ORDER OF UNDERSTANDING
+(In Eight Articles)
 
 We come now to consider the mode and order of understanding. Under this head there are eight points of inquiry:
 
@@ -12745,7 +12991,8 @@ Therefore the intelligible species is not what is actually understood, but that 
 
 _I answer that,_ Some have asserted that our intellectual faculties know only the impression made on them; as, for example, that sense is cognizant only of the impression made on its own organ. According to this theory, the intellect understands only its own impression, namely, the intelligible species which it has received, so that this species is what is understood.
 
-This is, however, manifestly false for two reasons. First, because the things we understand are the objects of science; therefore if what we understand is merely the intelligible species in the soul, it would follow that every science would not be concerned with objects outside the soul, but only with the intelligible species within the soul; thus, according to the teaching of the Platonists all science is about ideas, which they held to be actually understood [*Q. 84, A. 1]]. Secondly, it is untrue, because it would lead to the opinion of the ancients who maintained that "whatever seems, is true" [*Aristotle, _Metaph._ iii. 5, and that consequently contradictories are true simultaneously. For if the faculty knows its own impression only, it can judge of that only. Now a thing seems according to the impression made on the cognitive faculty. Consequently the cognitive faculty will always judge of its own impression as such; and so every judgment will be true: for instance, if taste perceived only its own impression, when anyone with a healthy taste perceives that honey is sweet, he would judge truly; and if anyone with a corrupt taste perceives that honey is bitter, this would be equally true; for each would judge according to the impression on his taste. Thus every opinion would be equally true; in fact, every sort of apprehension.
+This is, however, manifestly false for two reasons. First, because the things we understand are the objects of science; therefore if what we understand is merely the intelligible species in the soul, it would follow that every science would not be concerned with objects outside the soul, but only with the intelligible species within the soul; thus, according to the teaching of the Platonists all science is about ideas, which they held to be actually understood [*Q. 84, A. 1]]. Secondly, it is untrue, because it would lead to the opinion of the ancients who maintained that "whatever seems, is true"
+[*Aristotle, _Metaph._ iii. 5, and that consequently contradictories are true simultaneously. For if the faculty knows its own impression only, it can judge of that only. Now a thing seems according to the impression made on the cognitive faculty. Consequently the cognitive faculty will always judge of its own impression as such; and so every judgment will be true: for instance, if taste perceived only its own impression, when anyone with a healthy taste perceives that honey is sweet, he would judge truly; and if anyone with a corrupt taste perceives that honey is bitter, this would be equally true; for each would judge according to the impression on his taste. Thus every opinion would be equally true; in fact, every sort of apprehension.
 
 Therefore it must be said that the intelligible species is related to the intellect as that by which it understands: which is proved thus.
 There is a twofold action (Metaph. ix, Did. viii, 8), one which remains in the agent; for instance, to see and to understand; and another which passes into an external object; for instance, to heat and to cut; and each of these actions proceeds in virtue of some form. And as the form from which proceeds an act tending to something external is the likeness of the object of the action, as heat in the heater is a likeness of the thing heated; so the form from which proceeds an action remaining in the agent is the likeness of the object. Hence that by which the sight sees is the likeness of the visible thing; and the likeness of the thing understood, that is, the intelligible species, is the form by which the intellect understands.
@@ -12762,7 +13009,8 @@ THIRD ARTICLE [I, Q. 85, Art. 3]
 Whether the More Universal Is First in Our Intellectual Cognition?
 
 Objection 1: It would seem that the more universal is not first in our intellectual cognition. For what is first and more known in its own nature, is secondarily and less known in relation to ourselves.
-But universals come first as regards their nature, because "that is first which does not involve the existence of its correlative" (Categor. ix). Therefore the universals are secondarily known as regards our intellect.
+But universals come first as regards their nature, because "that is first which does not involve the existence of its correlative"
+(Categor. ix). Therefore the universals are secondarily known as regards our intellect.
 
 Obj. 2: Further, the composition precedes the simple in relation to us. But universals are the more simple. Therefore they are known secondarily by us.
 
@@ -12775,7 +13023,8 @@ _On the contrary,_ "We must proceed from the universal to the singular and indiv
 
 _I answer that,_ In our knowledge there are two things to be considered. First, that intellectual knowledge in some degree arises from sensible knowledge: and, because sense has singular and individual things for its object, and intellect has the universal for its object, it follows that our knowledge of the former comes before our knowledge of the latter. Secondly, we must consider that our intellect proceeds from a state of potentiality to a state of actuality; and every power thus proceeding from potentiality to actuality comes first to an incomplete act, which is the medium between potentiality and actuality, before accomplishing the perfect act. The perfect act of the intellect is complete knowledge, when the object is distinctly and determinately known; whereas the incomplete act is imperfect knowledge, when the object is known indistinctly, and as it were confusedly. A thing thus imperfectly known, is known partly in act and partly in potentiality, and hence the Philosopher says (Phys. i, 1), that "what is manifest and certain is known to us at first confusedly; afterwards we know it by distinguishing its principles and elements." Now it is evident that to know an object that comprises many things, without proper knowledge of each thing contained in it, is to know that thing confusedly. In this way we can have knowledge not only of the universal whole, which contains parts potentially, but also of the integral whole; for each whole can be known confusedly, without its parts being known. But to know distinctly what is contained in the universal whole is to know the less common, as to "animal" indistinctly is to know it as "animal"; whereas to know "animal" distinctly is know it as "rational" or "irrational animal," that is, to know a man or a lion: therefore our intellect knows "animal" before it knows man; and the same reason holds in comparing any more universal idea with the less universal.
 
-Moreover, as sense, like the intellect, proceeds from potentiality to act, the same order of knowledge appears in the senses. For by sense we judge of the more common before the less common, in reference both to place and time; in reference to place, when a thing is seen afar off it is seen to be a body before it is seen to be an animal; and to be an animal before it is seen to be a man, and to be a man before it seen to be Socrates or Plato; and the same is true as regards time, for a child can distinguish man from not man before he distinguishes this man from that, and therefore "children at first call men fathers, and later on distinguish each one from the others" (Phys. i, 1). The reason of this is clear: because he who knows a thing indistinctly is in a state of potentiality as regards its principle of distinction; as he who knows genus is in a state of potentiality as regards "difference." Thus it is evident that indistinct knowledge is midway between potentiality and act.
+Moreover, as sense, like the intellect, proceeds from potentiality to act, the same order of knowledge appears in the senses. For by sense we judge of the more common before the less common, in reference both to place and time; in reference to place, when a thing is seen afar off it is seen to be a body before it is seen to be an animal; and to be an animal before it is seen to be a man, and to be a man before it seen to be Socrates or Plato; and the same is true as regards time, for a child can distinguish man from not man before he distinguishes this man from that, and therefore "children at first call men fathers, and later on distinguish each one from the others" (Phys. i, 1). The reason of this is clear: because he who knows a thing indistinctly is in a state of potentiality as regards its principle of distinction; as he who knows genus is in a state of potentiality as regards
+"difference." Thus it is evident that indistinct knowledge is midway between potentiality and act.
 
 We must therefore conclude that knowledge of the singular and individual is prior, as regards us, to the knowledge of the universal; as sensible knowledge is prior to intellectual knowledge. But in both sense and intellect the knowledge of the more common precedes the knowledge of the less common.
 
@@ -12881,7 +13130,8 @@ Reply Obj. 3: The difference of form which is due only to the different disposit
 
 EIGHTH ARTICLE [I, Q. 85, Art. 8]
 
-Whether the Intellect Understands the Indivisible Before the Divisible?
+Whether the Intellect Understands the Indivisible Before the
+Divisible?
 
 Objection 1: It would seem that the intellect understands the indivisible before the divisible. For the Philosopher says (Phys. i,
 1) that "we understand and know from the knowledge of principles and
@@ -12907,7 +13157,8 @@ Reply Obj. 3: The likeness through which we understand is the species of the kno
 
 QUESTION 86
 
-WHAT OUR INTELLECT KNOWS IN MATERIAL THINGS (In Four Articles)
+WHAT OUR INTELLECT KNOWS IN MATERIAL THINGS
+(In Four Articles)
 
 We now have to consider what our intellect knows in material things.
 Under this head there are four points of inquiry:
@@ -12935,7 +13186,8 @@ Obj. 4: Further, a superior power can do whatever is done by an inferior power. 
 
 _On the contrary,_ The Philosopher says (Phys. i, 5), that "the universal is known by reason; and the singular is known by sense."
 
-_I answer that,_ Our intellect cannot know the singular in material things directly and primarily. The reason of this is that the principle of singularity in material things is individual matter, whereas our intellect, as have said above (Q. 85, A. 1), understands by abstracting the intelligible species from such matter. Now what is abstracted from individual matter is the universal. Hence our intellect knows directly the universal only. But indirectly, and as it were by a kind of reflection, it can know the singular, because, as we have said above (Q. 85, A. 7), even after abstracting the intelligible species, the intellect, in order to understand, needs to turn to the phantasms in which it understands the species, as is said _De Anima_ iii, 7. Therefore it understands the universal directly through the intelligible species, and indirectly the singular represented by the phantasm. And thus it forms the proposition "Socrates is a man." Wherefore the reply to the first objection is clear.
+_I answer that,_ Our intellect cannot know the singular in material things directly and primarily. The reason of this is that the principle of singularity in material things is individual matter, whereas our intellect, as have said above (Q. 85, A. 1), understands by abstracting the intelligible species from such matter. Now what is abstracted from individual matter is the universal. Hence our intellect knows directly the universal only. But indirectly, and as it were by a kind of reflection, it can know the singular, because, as we have said above (Q. 85, A. 7), even after abstracting the intelligible species, the intellect, in order to understand, needs to turn to the phantasms in which it understands the species, as is said _De Anima_ iii, 7. Therefore it understands the universal directly through the intelligible species, and indirectly the singular represented by the phantasm. And thus it forms the proposition
+"Socrates is a man." Wherefore the reply to the first objection is clear.
 
 Reply Obj. 2: The choice of a particular thing to be done is as the conclusion of a syllogism formed by the practical intellect, as is said _Ethic._ vii, 3. But a singular proposition cannot be directly concluded from a universal proposition, except through the medium of a singular proposition. Therefore the universal principle of the practical intellect does not move save through the medium of the particular apprehension of the sensitive part, as is said _De Anima_ iii, 11.
 
@@ -13018,7 +13270,8 @@ Thus from such animals' movements some future things, such as rain and the like,
 
 QUESTION 87
 
-HOW THE INTELLECTUAL SOUL KNOWS ITSELF AND ALL WITHIN ITSELF (In Four Articles)
+HOW THE INTELLECTUAL SOUL KNOWS ITSELF AND ALL WITHIN ITSELF
+(In Four Articles)
 
 We have now to consider how the intellectual soul knows itself and all within itself. Under this head there are four points of inquiry:
 
@@ -13124,7 +13377,8 @@ Reply Obj. 3: The affections of the soul are in the intellect not by similitude 
 
 QUESTION 88
 
-HOW THE HUMAN SOUL KNOWS WHAT IS ABOVE ITSELF (In Three Articles)
+HOW THE HUMAN SOUL KNOWS WHAT IS ABOVE ITSELF
+(In Three Articles)
 
 We must now consider how the human soul knows what is above itself, viz. immaterial substances. Under this head there are three points of inquiry:
 
@@ -13241,7 +13495,8 @@ Reply Obj. 3: If there existed in our souls a perfect image of God, as the Son i
 
 QUESTION 89
 
-OF THE KNOWLEDGE OF THE SEPARATED SOUL (In Eight Articles)
+OF THE KNOWLEDGE OF THE SEPARATED SOUL
+(In Eight Articles)
 
 We must now consider the knowledge of the separated soul. Under this head there are eight points of inquiry:
 
@@ -13370,7 +13625,8 @@ _I answer that,_ Some say that the habit of knowledge resides not in the intelle
 But, since knowledge resides in the intellect, which is "the abode of species," as the Philosopher says (De Anima iii, 4), the habit of knowledge here acquired must be partly in the aforesaid sensitive powers and partly in the intellect. This can be seen by considering the very actions from which knowledge arises. For "habits are like the actions whereby they are acquired" (Ethic. ii, 1). Now the actions of the intellect, by which knowledge is here acquired, are performed by the mind turning to the phantasms in the aforesaid sensitive powers.
 Hence through such acts the passive intellect acquires a certain facility in considering the species received: and the aforesaid sensitive powers acquire a certain aptitude in seconding the action of the intellect when it turns to them to consider the intelligible object. But as the intellectual act resides chiefly and formally in the intellect itself, whilst it resides materially and dispositively in the inferior powers, the same distinction is to be applied to habit.
 
-Knowledge, therefore, acquired in the present life does not remain in the separated soul, as regards what belongs to the sensitive powers; but as regards what belongs to the intellect itself, it must remain; because, as the Philosopher says (De Long. et Brev. Vitae ii), a form may be corrupted in two ways; first, directly, when corrupted by its contrary, as heat, by cold; and secondly, indirectly, when its subject is corrupted. Now it is evident that human knowledge is not corrupted through corruption of the subject, for the intellect is an incorruptible faculty, as above stated (Q. 79, A. 2, ad 2). Neither can the intelligible species in the passive intellect be corrupted by their contrary; for there is no contrary to intelligible "intentions," above all as regards simple intelligence of "what a thing is." But contrariety may exist in the intellect as regards mental composition and division, or also reasoning; so far as what is false in statement or argument is contrary to truth. And thus knowledge may be corrupted by its contrary when a false argument seduces anyone from the knowledge of truth. For this reason the Philosopher in the above work mentions two ways in which knowledge is corrupted directly: namely, "forgetfulness" on the part of the memorative power, and "deception" on the part of a false argument.
+Knowledge, therefore, acquired in the present life does not remain in the separated soul, as regards what belongs to the sensitive powers; but as regards what belongs to the intellect itself, it must remain; because, as the Philosopher says (De Long. et Brev. Vitae ii), a form may be corrupted in two ways; first, directly, when corrupted by its contrary, as heat, by cold; and secondly, indirectly, when its subject is corrupted. Now it is evident that human knowledge is not corrupted through corruption of the subject, for the intellect is an incorruptible faculty, as above stated (Q. 79, A. 2, ad 2). Neither can the intelligible species in the passive intellect be corrupted by their contrary; for there is no contrary to intelligible
+"intentions," above all as regards simple intelligence of "what a thing is." But contrariety may exist in the intellect as regards mental composition and division, or also reasoning; so far as what is false in statement or argument is contrary to truth. And thus knowledge may be corrupted by its contrary when a false argument seduces anyone from the knowledge of truth. For this reason the Philosopher in the above work mentions two ways in which knowledge is corrupted directly: namely, "forgetfulness" on the part of the memorative power, and "deception" on the part of a false argument.
 But these have no place in the separated soul. Therefore we must conclude that the habit of knowledge, so far as it is in the intellect, remains in the separated soul.
 
 Reply Obj. 1: The Apostle is not speaking of knowledge as a habit, but as to the act of knowing; and hence he says, in proof of the assertion quoted, "Now, I know in part."
@@ -13450,7 +13706,8 @@ Reply Obj. 3: This kind of ignorance does not proceed from the obstacle of local
 
 QUESTION 90
 
-OF THE FIRST PRODUCTION OF MAN'S SOUL (In Four Articles)
+OF THE FIRST PRODUCTION OF MAN'S SOUL
+(In Four Articles)
 
 After the foregoing we must consider the first production of man, concerning which there are four subjects of treatment:
 
@@ -13539,7 +13796,8 @@ Obj. 2: Further, the end corresponds to the beginning of things; for God is the 
 
 Obj. 3: Further, "perfect is that which can produce its like," as is stated _Metaph._ v. But spiritual substances are much more perfect than corporeal. Therefore, since bodies produce their like in their own species, much more are angels able to produce something specifically inferior to themselves; and such is the rational soul.
 
-_On the contrary,_ It is written (Gen. 2:7) that God Himself "breathed into the face of man the breath of life."
+_On the contrary,_ It is written (Gen. 2:7) that God Himself
+"breathed into the face of man the breath of life."
 
 _I answer that,_ Some have held that angels, acting by the power of God, produce rational souls. But this is quite impossible, and is against faith. For it has been proved that the rational soul cannot be produced except by creation. Now, God alone can create; for the first agent alone can act without presupposing the existence of anything; while the second cause always presupposes something derived from the first cause, as above explained (Q. 75, A. 3): and every agent, that presupposes something to its act, acts by making a change therein. Therefore everything else acts by producing a change, whereas God alone acts by creation. Since, therefore, the rational soul cannot be produced by a change in matter, it cannot be produced, save immediately by God.
 
@@ -13698,7 +13956,8 @@ Reply Obj. 5: According to Augustine (Gen. ad lit. iv, 34), the works of the six
 
 QUESTION 92
 
-THE PRODUCTION OF THE WOMAN (In Four Articles)
+THE PRODUCTION OF THE WOMAN
+(In Four Articles)
 
 We must next consider the production of the woman. Under this head there are four points of inquiry:
 
@@ -13723,7 +13982,8 @@ Obj. 3: Further, occasions of sin should be cut off. But God foresaw that the wo
 
 _On the contrary,_ It is written (Gen. 2:18): "It is not good for man to be alone; let us make him a helper like to himself."
 
-_I answer that,_ It was necessary for woman to be made, as the Scripture says, as a _helper_ to man; not, indeed, as a helpmate in other works, as some say, since man can be more efficiently helped by another man in other works; but as a helper in the work of generation. This can be made clear if we observe the mode of generation carried out in various living things. Some living things do not possess in themselves the power of generation, but are generated by some other specific agent, such as some plants and animals by the influence of the heavenly bodies, from some fitting matter and not from seed: others possess the active and passive generative power together; as we see in plants which are generated from seed; for the noblest vital function in plants is generation.
+_I answer that,_ It was necessary for woman to be made, as the
+Scripture says, as a _helper_ to man; not, indeed, as a helpmate in other works, as some say, since man can be more efficiently helped by another man in other works; but as a helper in the work of generation. This can be made clear if we observe the mode of generation carried out in various living things. Some living things do not possess in themselves the power of generation, but are generated by some other specific agent, such as some plants and animals by the influence of the heavenly bodies, from some fitting matter and not from seed: others possess the active and passive generative power together; as we see in plants which are generated from seed; for the noblest vital function in plants is generation.
 Wherefore we observe that in these the active power of generation invariably accompanies the passive power. Among perfect animals the active power of generation belongs to the male sex, and the passive power to the female. And as among animals there is a vital operation nobler than generation, to which their life is principally directed; therefore the male sex is not found in continual union with the female in perfect animals, but only at the time of coition; so that we may consider that by this means the male and female are one, as in plants they are always united; although in some cases one of them preponderates, and in some the other. But man is yet further ordered to a still nobler vital action, and that is intellectual operation.
 Therefore there was greater reason for the distinction of these two forces in man; so that the female should be produced separately from the male; although they are carnally united for generation. Therefore directly after the formation of woman, it was said: "And they shall be two in one flesh" (Gen. 2:24).
 
@@ -13804,7 +14064,8 @@ Reply Obj. 3: As Augustine says (Gen. ad lit. ix, 18): "The first creation of th
 
 QUESTION 93
 
-THE END OR TERM OF THE PRODUCTION OF MAN (In Nine Articles)
+THE END OR TERM OF THE PRODUCTION OF MAN
+(In Nine Articles)
 
 We now treat of the end or term of man's production, inasmuch as he is said to be made "to the image and likeness of God." There are under this head nine points of inquiry:
 
@@ -13833,7 +14094,8 @@ Whether the Image of God Is in Man?
 
 Objection 1: It would seem that the image of God is not in man. For it is written (Isa. 40:18): "To whom have you likened God? or what image will you make for Him?"
 
-Obj. 2: Further, to be the image of God is the property of the First-Begotten, of Whom the Apostle says (Col. 1:15): "Who is the image of the invisible God, the First-Born of every creature."
+Obj. 2: Further, to be the image of God is the property of the
+First-Begotten, of Whom the Apostle says (Col. 1:15): "Who is the image of the invisible God, the First-Born of every creature."
 Therefore the image of God is not to be found in man.
 
 Obj. 3: Further, Hilary says (De Synod [*Super i can]. Synod.
@@ -13850,7 +14112,8 @@ Reply Obj. 1: The Prophet speaks of bodily images made by man.
 Therefore he says pointedly: "What image will you make for Him?" But
 God made a spiritual image to Himself in man.
 
-Reply Obj. 2: The First-Born of creatures is the perfect Image of God, reflecting perfectly that of which He is the Image, and so He is said to be the "Image," and never "to the image." But man is said to be both "image" by reason of the likeness; and "to the image" by reason of the imperfect likeness. And since the perfect likeness to God cannot be except in an identical nature, the Image of God exists in His first-born Son; as the image of the king is in his son, who is of the same nature as himself: whereas it exists in man as in an alien nature, as the image of the king is in a silver coin, as Augustine says explains in _De decem Chordis_ (Serm. ix, al, xcvi, De Tempore).
+Reply Obj. 2: The First-Born of creatures is the perfect Image of God, reflecting perfectly that of which He is the Image, and so He is said to be the "Image," and never "to the image." But man is said to be both "image" by reason of the likeness; and "to the image" by reason of the imperfect likeness. And since the perfect likeness to God cannot be except in an identical nature, the Image of God exists in His first-born Son; as the image of the king is in his son, who is of the same nature as himself: whereas it exists in man as in an alien nature, as the image of the king is in a silver coin, as
+Augustine says explains in _De decem Chordis_ (Serm. ix, al, xcvi, De Tempore).
 
 Reply Obj. 3: As unity means absence of division, a species is said to be the same as far as it is one. Now a thing is said to be one not only numerically, specifically, or generically, but also according to a certain analogy or proportion. In this sense a creature is one with God, or like to Him; but when Hilary says "of a thing which adequately represents another," this is to be understood of a perfect image. _______________________
 
@@ -13923,7 +14186,8 @@ Reply Obj. 2 and 3: These reasons refer to the image consisting in the conformit
 
 FIFTH ARTICLE [I, Q. 93, Art. 5]
 
-Whether the Image of God Is in Man According to the Trinity of Persons?
+Whether the Image of God Is in Man According to the Trinity of
+Persons?
 
 Objection 1: It would seem that the image of God does not exist in man as to the Trinity of Persons. For Augustine says (Fulgentius De Fide ad Petrum i): "One in essence is the Godhead of the Holy Trinity; and one is the image to which man was made." And Hilary (De Trin. v) says:
 "Man is made to the image of that which is common in the Trinity."
@@ -13962,7 +14226,8 @@ Obj. 4: Further, according to Augustine (Gen. ad lit. xii, 7,24) there is a thre
 
 _On the contrary,_ The Apostle says (Eph. 4:23,24): "Be renewed in the spirit of your mind, and put on the new man." Whence we are given to understand that our renewal which consists in putting on the new man, belongs to the mind. Now, he says (Col. 3:10): "Putting on the new" man; "him who is renewed unto knowledge" of God, "according to the image of Him that created him," where the renewal which consists in putting on the new man is ascribed to the image of God. Therefore to be to the image of God belongs to the mind only.
 
-_I answer that,_ While in all creatures there is some kind of likeness to God, in the rational creature alone we find a likeness of "image" as we have explained above (AA. 1,2); whereas in other creatures we find a likeness by way of a "trace." Now the intellect or mind is that whereby the rational creature excels other creatures; wherefore this image of God is not found even in the rational creature except in the mind; while in the other parts, which the rational creature may happen to possess, we find the likeness of a "trace," as in other creatures to which, in reference to such parts, the rational creature can be likened. We may easily understand the reason of this if we consider the way in which a "trace," and the way in which an "image," represents anything. An "image" represents something by likeness in species, as we have said; while a "trace" represents something by way of an effect, which represents the cause in such a way as not to attain to the likeness of species. For imprints which are left by the movements of animals are called "traces": so also ashes are a trace of fire, and desolation of the land a trace of a hostile army.
+_I answer that,_ While in all creatures there is some kind of likeness to God, in the rational creature alone we find a likeness of "image" as we have explained above (AA. 1,2); whereas in other creatures we find a likeness by way of a "trace." Now the intellect or mind is that whereby the rational creature excels other creatures; wherefore this image of God is not found even in the rational creature except in the mind; while in the other parts, which the rational creature may happen to possess, we find the likeness of a "trace," as in other creatures to which, in reference to such parts, the rational creature can be likened. We may easily understand the reason of this if we consider the way in which a "trace," and the way in which an "image," represents anything. An "image" represents something by likeness in species, as we have said; while a "trace" represents something by way of an effect, which represents the cause in such a way as not to attain to the likeness of species. For imprints which are left by the movements of animals are called
+"traces": so also ashes are a trace of fire, and desolation of the land a trace of a hostile army.
 
 Therefore we may observe this difference between rational creatures and others, both as to the representation of the likeness of the Divine Nature in creatures, and as to the representation in them of the uncreated Trinity. For as to the likeness of the Divine Nature, rational creatures seem to attain, after a fashion, to the representation of the species, inasmuch as they imitate God, not only in being and life, but also in intelligence, as above explained (A. 2); whereas other creatures do not understand, although we observe in them a certain trace of the Intellect that created them, if we consider their disposition. Likewise as the uncreated Trinity is distinguished by the procession of the Word from the Speaker, and of Love from both of these, as we have seen (Q. 28, A. 3); so we may say that in rational creatures wherein we find a procession of the word in the intellect, and a procession of the love in the will, there exists an image of the uncreated Trinity, by a certain representation of the species. In other creatures, however, we do not find the principle of the word, and the word and love; but we do see in them a certain trace of the existence of these in the Cause that produced them. For in the fact that a creature has a modified and finite nature, proves that it proceeds from a principle; while its species points to the (mental) word of the maker, just as the shape of a house points to the idea of the architect; and order points to the maker's love by reason of which he directs the effect to a good end; as also the use of the house points to the will of the architect. So we find in man a likeness to God by way of an "image" in his mind; but in the other parts of his being by way of a "trace."
 
@@ -13987,7 +14252,8 @@ Objection 1: It would seem that the image of God is not found in the acts of the
 
 Obj. 2: Further, Augustine (De Trin. ix, 4) assigns God's image in the soul to these three things--mind, knowledge, and love. But mind does not signify an act, but rather the power or the essence of the intellectual soul. Therefore the image of God does not extend to the acts of the soul.
 
-Obj. 3: Further, Augustine (De Trin. x, 11) assigns the image of the Trinity in the soul to "memory, understanding, and will." But these three are "natural powers of the soul," as the Master of the Sentences says (1 Sent. D iii). Therefore the image of God is in the powers, and does not extend to the acts of the soul.
+Obj. 3: Further, Augustine (De Trin. x, 11) assigns the image of the Trinity in the soul to "memory, understanding, and will." But these three are "natural powers of the soul," as the Master of the
+Sentences says (1 Sent. D iii). Therefore the image of God is in the powers, and does not extend to the acts of the soul.
 
 Obj. 4: Further, the image of the Trinity always remains in the soul.
 But an act does not always remain. Therefore the image of God does not extend to the acts.
@@ -14002,11 +14268,13 @@ Reply Obj. 2: Augustine observed this trinity, first, as existing in the mind. B
 
 Reply Obj. 3: As Augustine proves (De Trin. xiv, 7), we may be said to understand, will, and to love certain things, both when we actually consider them, and when we do not think of them. When they are not under our actual consideration, they are objects of our memory only, which, in his opinion, is nothing else than habitual retention of knowledge and love [*Cf. Q. 79, A. 7, ad 1]. "But since," as he says, "a word cannot be there without actual thought (for we think everything that we say, even if we speak with that interior word belonging to no nation's tongue), this image chiefly consists in these three things, memory, understanding, and will. And by understanding I mean here that whereby we understand with actual thought; and by will, love, or dilection I mean that which unites this child with its parent." From which it is clear that he places the image of the Divine Trinity more in actual understanding and will, than in these as existing in the habitual retention of the memory; although even thus the image of the Trinity exists in the soul in a certain degree, as he says in the same place. Thus it is clear that memory, understanding, and will are not three powers as stated in the Sentences.
 
-Reply Obj. 4: Someone might answer by referring to Augustine's statement (De Trin. xiv, 6), that "the mind ever remembers itself, ever understands itself, ever loves itself"; which some take to mean that the soul ever actually understands, and loves itself. But he excludes this interpretation by adding that "it does not always think of itself as actually distinct from other things." Thus it is clear that the soul always understands and loves itself, not actually but habitually; though we might say that by perceiving its own act, it understands itself whenever it understands anything. But since it is not always actually understanding, as in the case of sleep, we must say that these acts, although not always actually existing, yet ever exist in their principles, the habits and powers. Wherefore, Augustine says (De Trin. xiv, 4): "If the rational soul is made to the image of God in the sense that it can make use of reason and intellect to understand and consider God, then the image of God was in the soul from the beginning of its existence." _______________________
+Reply Obj. 4: Someone might answer by referring to Augustine's statement (De Trin. xiv, 6), that "the mind ever remembers itself, ever understands itself, ever loves itself"; which some take to mean that the soul ever actually understands, and loves itself. But he excludes this interpretation by adding that "it does not always think of itself as actually distinct from other things." Thus it is clear that the soul always understands and loves itself, not actually but habitually; though we might say that by perceiving its own act, it understands itself whenever it understands anything. But since it is not always actually understanding, as in the case of sleep, we must say that these acts, although not always actually existing, yet ever exist in their principles, the habits and powers. Wherefore,
+Augustine says (De Trin. xiv, 4): "If the rational soul is made to the image of God in the sense that it can make use of reason and intellect to understand and consider God, then the image of God was in the soul from the beginning of its existence." _______________________
 
 EIGHTH ARTICLE [I, Q. 93, Art. 8]
 
-Whether the Image of the Divine Trinity Is in the Soul Only by Comparison with God As Its Object?
+Whether the Image of the Divine Trinity Is in the Soul Only by
+Comparison with God As Its Object?
 
 Objection 1: It would seem that the image of the Divine Trinity is in the soul not only by comparison with God as its object. For the image of the Divine Trinity is to be found in the soul, as shown above (A. 7), according as the word in us proceeds from the speaker; and love from both. But this is to be found in us as regards any object.
 Therefore the image of the Divine Trinity is in our mind as regards any object.
@@ -14055,7 +14323,8 @@ Reply Obj. 1: "Likeness" is not distinct from "image" in the general notion of "
 
 Reply Obj. 2: The soul's essence belongs to the "image," as representing the Divine Essence in those things which belong to the intellectual nature; but not in those conditions subsequent to general notions of being, such as simplicity and indissolubility.
 
-Reply Obj. 3: Even certain virtues are natural to the soul, at least, in their seeds, by reason of which we may say that a natural "likeness" exists in the soul. Nor it is unfitting to us the term "image" from one point of view and from another the term "likeness."
+Reply Obj. 3: Even certain virtues are natural to the soul, at least, in their seeds, by reason of which we may say that a natural
+"likeness" exists in the soul. Nor it is unfitting to us the term "image" from one point of view and from another the term "likeness."
 
 Reply Obj. 4: Love of the word, which is knowledge loved, belongs to the nature of "image"; but love of virtue belongs to "likeness," as virtue itself belongs to likeness. _______________________
 
@@ -14135,7 +14404,8 @@ THIRD ARTICLE [I, Q. 94, Art. 3]
 
 Whether the First Man Knew All Things?
 
-Objection 1: It would seem that the first man did not know all things. For if he had such knowledge it would be either by acquired species, or by connatural species, or by infused species. Not, however, by acquired species; for this kind of knowledge is acquired by experience, as stated in _Metaph._ i, 1; and the first man had not then gained experience of all things. Nor through connatural species, because he was of the same nature as we are; and our soul, as Aristotle says (De Anima iii, 4), is "like a clean tablet on which nothing is written." And if his knowledge came by infused species, it would have been of a different kind from ours, which we acquire from things themselves.
+Objection 1: It would seem that the first man did not know all things. For if he had such knowledge it would be either by acquired species, or by connatural species, or by infused species. Not, however, by acquired species; for this kind of knowledge is acquired by experience, as stated in _Metaph._ i, 1; and the first man had not then gained experience of all things. Nor through connatural species, because he was of the same nature as we are; and our soul, as
+Aristotle says (De Anima iii, 4), is "like a clean tablet on which nothing is written." And if his knowledge came by infused species, it would have been of a different kind from ours, which we acquire from things themselves.
 
 Obj. 2: Further, individuals of the same species have the same way of arriving at perfection. Now other men have not, from the beginning, knowledge of all things, but they acquire it in the course of time according to their capacity. Therefore neither did Adam know all things when he was first created.
 
@@ -14194,7 +14464,8 @@ If any object, as some do, that he was not guided, when tempted, though he was t
 
 QUESTION 95
 
-OF THINGS PERTAINING TO THE FIRST MAN'S WILL--NAMELY, GRACE AND RIGHTEOUSNESS (In Four Articles)
+OF THINGS PERTAINING TO THE FIRST MAN'S WILL--NAMELY, GRACE AND RIGHTEOUSNESS
+(In Four Articles)
 
 We next consider what belongs to the will of the first man; concerning which there are two points of treatment:
 
@@ -14265,7 +14536,8 @@ Obj. 3: Further, the passions of the soul are restrained by the moral virtues. B
 
 _On the contrary,_ Augustine says (De Civ. Dei xiv, 10) that "in our first parents there was undisturbed love of God," and other passions of the soul.
 
-_I answer that,_ The passions of the soul are in the sensual appetite, the object of which is good and evil. Wherefore some passions of the soul are directed to what is good, as love and joy; others to what is evil, as fear and sorrow. And since in the primitive state, evil was neither present nor imminent, nor was any good wanting which a good-will could desire to have then, as Augustine says (De Civ. Dei xiv, 10), therefore Adam had no passion with evil as its object; such as fear, sorrow, and the like; neither had he passions in respect of good not possessed, but to be possessed then, as burning concupiscence. But those passions which regard present good, as joy and love; or which regard future good to be had at the proper time, as desire and hope that casteth not down, existed in the state of innocence; otherwise, however, than as they exist in ourselves. For our sensual appetite, wherein the passions reside, is not entirely subject to reason; hence at times our passions forestall and hinder reason's judgment; at other times they follow reason's judgment, accordingly as the sensual appetite obeys reason to some extent. But in the state of innocence the inferior appetite was wholly subject to reason: so that in that state the passions of the soul existed only as consequent upon the judgment of reason.
+_I answer that,_ The passions of the soul are in the sensual appetite, the object of which is good and evil. Wherefore some passions of the soul are directed to what is good, as love and joy; others to what is evil, as fear and sorrow. And since in the primitive state, evil was neither present nor imminent, nor was any good wanting which a good-will could desire to have then, as
+Augustine says (De Civ. Dei xiv, 10), therefore Adam had no passion with evil as its object; such as fear, sorrow, and the like; neither had he passions in respect of good not possessed, but to be possessed then, as burning concupiscence. But those passions which regard present good, as joy and love; or which regard future good to be had at the proper time, as desire and hope that casteth not down, existed in the state of innocence; otherwise, however, than as they exist in ourselves. For our sensual appetite, wherein the passions reside, is not entirely subject to reason; hence at times our passions forestall and hinder reason's judgment; at other times they follow reason's judgment, accordingly as the sensual appetite obeys reason to some extent. But in the state of innocence the inferior appetite was wholly subject to reason: so that in that state the passions of the soul existed only as consequent upon the judgment of reason.
 
 Reply Obj. 1: The flesh lusts against the spirit by the rebellion of the passions against reason; which could not occur in the state of innocence.
 
@@ -14288,7 +14560,8 @@ Obj. 4: Further, perseverance is a virtue. But Adam possessed it not; as proved 
 
 Obj. 5: Further, faith is a virtue. But it did not exist in the state of innocence; for it implies an obscurity of knowledge which seems to be incompatible with the perfection of the primitive state.
 
-_On the contrary,_ Augustine says, in a homily (Serm. contra Judaeos): "The prince of sin overcame Adam who was made from the slime of the earth to the image of God, adorned with modesty, restrained by temperance, refulgent with brightness."
+_On the contrary,_ Augustine says, in a homily (Serm. contra
+Judaeos): "The prince of sin overcame Adam who was made from the slime of the earth to the image of God, adorned with modesty, restrained by temperance, refulgent with brightness."
 
 _I answer that,_ in the state of innocence man in a certain sense possessed all the virtues; and this can be proved from what precedes.
 For it was shown above (A. 1) that such was the rectitude of the primitive state, that reason was subject to God, and the lower powers to reason. Now the virtues are nothing but those perfections whereby reason is directed to God, and the inferior powers regulated according to the dictate of reason, as will be explained in the Treatise on the Virtues (I-II, Q. 63, A. 2). Wherefore the rectitude of the primitive state required that man should in a sense possess every virtue.
@@ -14333,7 +14606,8 @@ Reply Obj. 3: The first man would not have gained merit in resisting temptation,
 
 QUESTION 96
 
-OF THE MASTERSHIP BELONGING TO MAN IN THE STATE OF INNOCENCE (In Four Articles)
+OF THE MASTERSHIP BELONGING TO MAN IN THE STATE OF INNOCENCE
+(In Four Articles)
 
 We next consider the mastership which belonged to man in the state of innocence. Under this head there are four points of inquiry:
 
@@ -14347,7 +14621,8 @@ We next consider the mastership which belonged to man in the state of innocence.
 
 FIRST ARTICLE [I, Q. 96, Art. 1]
 
-Whether Adam in the State of Innocence Had Mastership Over the Animals?
+Whether Adam in the State of Innocence Had Mastership Over the
+Animals?
 
 Objection 1: It would seem that in the state of innocence Adam had no mastership over the animals. For Augustine says (Gen. ad lit. ix, 14), that the animals were brought to Adam, under the direction of the angels, to receive their names from him. But the angels need not have intervened thus, if man himself were master over the animals.
 Therefore in the state of innocence man had no mastership of the animals.
@@ -14437,7 +14712,8 @@ From this appear the replies to the objections which are founded on the first-me
 
 QUESTION 97
 
-OF THE PRESERVATION OF THE INDIVIDUAL IN THE PRIMITIVE STATE (In Four Articles)
+OF THE PRESERVATION OF THE INDIVIDUAL IN THE PRIMITIVE STATE
+(In Four Articles)
 
 We next consider what belongs to the bodily state of the first man: first, as regards the preservation of the individual; secondly, as regards the preservation of the species.
 
@@ -14491,7 +14767,8 @@ Obj. 4: Further, man's body was soft. But a soft body is naturally passible as r
 
 _On the contrary,_ Had man been passible, he would have been also corruptible, because, as the Philosopher says (Top. vi, 3): "Excessive suffering wastes the very substance."
 
-_I answer that,_ "Passion" may be taken in two senses. First, in its proper sense, and thus a thing is said to suffer when changed from its natural disposition. For passion is the effect of action; and in nature contraries are mutually active or passive, according as one thing changes another from its natural disposition. Secondly, "passion" can be taken in a general sense for any kind of change, even if belonging to the perfecting process of nature. Thus understanding and sensation are said to be passions. In this second sense, man was passible in the state of innocence, and was passive both in soul and body. In the first sense, man was impassible, both in soul and body, as he was likewise immortal; for he could curb his passion, as he could avoid death, so long as he refrained from sin.
+_I answer that,_ "Passion" may be taken in two senses. First, in its proper sense, and thus a thing is said to suffer when changed from its natural disposition. For passion is the effect of action; and in nature contraries are mutually active or passive, according as one thing changes another from its natural disposition. Secondly,
+"passion" can be taken in a general sense for any kind of change, even if belonging to the perfecting process of nature. Thus understanding and sensation are said to be passions. In this second sense, man was passible in the state of innocence, and was passive both in soul and body. In the first sense, man was impassible, both in soul and body, as he was likewise immortal; for he could curb his passion, as he could avoid death, so long as he refrained from sin.
 
 Thus it is clear how to reply to the first two objections; since sensation and sleep do not remove from man his natural disposition, but are ordered to his natural welfare.
 
@@ -14519,7 +14796,8 @@ But the soul is called a spirit according to what properly belongs to itself, an
 
 Thus in the primitive state, the rational soul communicated to the body what belonged to itself as a soul; and so the body was called "animal" [*From 'anima', a soul; Cf. 1 Cor. 15:44 seqq.], through having its life from the soul. Now the first principle of life in these inferior creatures as the Philosopher says (De Anima ii, 4) is the vegetative soul: the operations of which are the use of food, generation, and growth. Wherefore such operations befitted man in the state of innocence. But in the final state, after the resurrection, the soul will, to a certain extent, communicate to the body what properly belongs to itself as a spirit; immortality to everyone, impassibility, glory, and power to the good, whose bodies will be called "spiritual." So, after the resurrection, man will not require food; whereas he required it in the state of innocence.
 
-Reply Obj. 1: As Augustine says (QQ. Vet. et Nov. Test. qu. 19 [*Works of an anonymous author], among the supposititious works of St.
+Reply Obj. 1: As Augustine says (QQ. Vet. et Nov. Test. qu. 19
+[*Works of an anonymous author], among the supposititious works of St.
 Augustine): "How could man have an immortal body, which was sustained by food? Since an immortal being needs neither food nor drink." For we have explained (A. 1) that the immortality of the primitive state was based on a supernatural force in the soul, and not on any intrinsic disposition of the body: so that by the action of heat, the body might lose part of its humid qualities; and to prevent the entire consumption of the humor, man was obliged to take food.
 
 Reply Obj. 2: A certain passion and alteration attends nutriment, on the part of the food changed into the substance of the thing nourished. So we cannot thence conclude that man's body was passible, but that the food taken was passible; although this kind of passion conduced to the perfection of the nature.
@@ -14549,7 +14827,8 @@ From this the replies to the objections clearly appear. For the first proves tha
 
 QUESTION 98
 
-OF THE PRESERVATION OF THE SPECIES (In Two Articles)
+OF THE PRESERVATION OF THE SPECIES
+(In Two Articles)
 
 We next consider what belongs to the preservation of the species; and, first, of generation; secondly, of the state of the offspring. Under the first head there are two points of inquiry:
 
@@ -14619,7 +14898,8 @@ Reply Obj. 4: As Augustine says (De Civ. Dei xiv, 26): In that state "intercours
 
 QUESTION 99
 
-OF THE CONDITION OF THE OFFSPRING AS TO THE BODY (In Two Articles)
+OF THE CONDITION OF THE OFFSPRING AS TO THE BODY
+(In Two Articles)
 
 We must now consider the condition of the offspring--first, as regards the body; secondly, as regards virtue; thirdly, in knowledge.
 Under the first head there are two points of inquiry:
@@ -14681,7 +14961,8 @@ Reply Obj. 3: The offspring would have been begotten to an animal life, as to th
 
 QUESTION 100
 
-OF THE CONDITION OF THE OFFSPRING AS REGARDS RIGHTEOUSNESS (In Two Articles)
+OF THE CONDITION OF THE OFFSPRING AS REGARDS RIGHTEOUSNESS
+(In Two Articles)
 
 We now have to consider the condition of the offspring as to righteousness. Under this head there are two points of inquiry:
 
@@ -14718,7 +14999,8 @@ SECOND ARTICLE [I, Q. 100, Art. 2]
 
 Whether in the State of Innocence Children Would Have Been Born Confirmed in Righteousness?
 
-Objection 1: It would seem that in the state of innocence children would have been born confirmed in righteousness. For Gregory says (Moral. iv) on the words of Job 3:13: "For now I should have been asleep, etc.": "If no sinful corruption had infected our first parent, he would not have begotten 'children of hell'; no children would have been born of him but such as were destined to be saved by the Redeemer." Therefore all would have been born confirmed in righteousness.
+Objection 1: It would seem that in the state of innocence children would have been born confirmed in righteousness. For Gregory says (Moral. iv) on the words of Job 3:13: "For now I should have been asleep, etc.": "If no sinful corruption had infected our first parent, he would not have begotten 'children of hell'; no children would have been born of him but such as were destined to be saved by the
+Redeemer." Therefore all would have been born confirmed in righteousness.
 
 Obj. 2: Further, Anselm says (Cur Deus Homo i, 18): "If our first parents had lived so as not to yield to temptation, they would have been confirmed in grace, so that with their offspring they would have been unable to sin any more." Therefore the children would have been born confirmed in righteousness.
 
@@ -14746,7 +15028,8 @@ Reply Obj. 4: There is no comparison between man and the angels; for man's free-
 
 QUESTION 101
 
-OF THE CONDITION OF THE OFFSPRING AS REGARDS KNOWLEDGE (In Two Articles)
+OF THE CONDITION OF THE OFFSPRING AS REGARDS KNOWLEDGE
+(In Two Articles)
 
 We next consider the condition of the offspring as to knowledge.
 Under this head there are two points of inquiry:
@@ -14798,7 +15081,8 @@ _______________________
 
 QUESTION 102
 
-OF MAN'S ABODE, WHICH IS PARADISE (In Four Articles)
+OF MAN'S ABODE, WHICH IS PARADISE
+(In Four Articles)
 
 We next consider man's abode, which is paradise. Under this head there are four points of inquiry:
 
@@ -14836,7 +15120,8 @@ Reply Obj. 2: Augustine says (Gen. ad lit. viii, 7): "It is probable that man ha
 
 Reply Obj. 3: The situation of paradise is shut off from the habitable world by mountains, or seas, or some torrid region, which cannot be crossed; and so people who have written about topography make no mention of it.
 
-Reply Obj. 4: The tree of life is a material tree, and so called because its fruit was endowed with a life-preserving power as above stated (Q. 97, A. 4). Yet it had a spiritual signification; as the rock in the desert was of a material nature, and yet signified Christ. In like manner the tree of the knowledge of good and evil was a material tree, so called in view of future events; because, after eating of it, man was to learn, by experience of the consequent punishment, the difference between the good of obedience and the evil of rebellion. It may also be said to signify spiritually the free-will as some say.
+Reply Obj. 4: The tree of life is a material tree, and so called because its fruit was endowed with a life-preserving power as above stated (Q. 97, A. 4). Yet it had a spiritual signification; as the rock in the desert was of a material nature, and yet signified
+Christ. In like manner the tree of the knowledge of good and evil was a material tree, so called in view of future events; because, after eating of it, man was to learn, by experience of the consequent punishment, the difference between the good of obedience and the evil of rebellion. It may also be said to signify spiritually the free-will as some say.
 
 Reply Obj. 5: According to Augustine (Gen. ad lit. v, 5, viii, 3), the plants were not actually produced on the third day, but in their seminal virtues; whereas, after the work of the six days, the plants, both of paradise and others, were actually produced. According to other holy writers, we ought to say that all the plants were actually produced on the third day, including the trees of paradise; and what is said of the trees of paradise being planted after the work of the six days is to be understood, they say, by way of recapitulation.
 Whence our text reads: "The Lord God had planted a paradise of pleasure from the beginning" (Gen. 2:8). _______________________
@@ -14912,7 +15197,8 @@ TREATISE ON THE CONSERVATION AND GOVERNMENT OF CREATURES (QQ. 103-119) _________
 
 QUESTION 103
 
-OF THE GOVERNMENT OF THINGS IN GENERAL (In Eight Articles)
+OF THE GOVERNMENT OF THINGS IN GENERAL
+(In Eight Articles)
 
 Having considered the creation of things and their distinction, we now consider in the third place the government thereof, and (1) the government of things in general; (2) in particular, the effects of this government. Under the first head there are eight points of inquiry:
 
@@ -14943,7 +15229,8 @@ Obj. 2: Further, those things are governed which are moved towards an object. Bu
 
 Obj. 3: Further, what is necessarily determined by its own nature to one particular thing, does not require any external principle of government. But the principal parts of the world are by a certain necessity determined to something particular in their actions and movements. Therefore the world does not require to be governed.
 
-_On the contrary,_ It is written (Wis. 14:3): "But Thou, O Father, governest all things by Thy Providence." And Boethius says (De Consol. iii): "Thou Who governest this universe by mandate eternal."
+_On the contrary,_ It is written (Wis. 14:3): "But Thou, O Father, governest all things by Thy Providence." And Boethius says (De
+Consol. iii): "Thou Who governest this universe by mandate eternal."
 
 _I answer that,_ Certain ancient philosophers denied the government of the world, saying that all things happened by chance. But such an opinion can be refuted as impossible in two ways. First, by observation of things themselves: for we observe that in nature things happen always or nearly always for the best; which would not be the case unless some sort of providence directed nature towards good as an end; which is to govern. Wherefore the unfailing order we observe in things is a sign of their being governed; for instance, if we enter a well-ordered house we gather therefrom the intention of him that put it in order, as Tullius says (De Nat. Deorum ii), quoting Aristotle [*Cleanthes]. Secondly, this is clear from a consideration of Divine goodness, which, as we have said above (Q. 44, A. 4; Q. 65, A. 2), was the cause of the production of things in existence. For as "it belongs to the best to produce the best," it is not fitting that the supreme goodness of God should produce things without giving them their perfection. Now a thing's ultimate perfection consists in the attainment of its end. Therefore it belongs to the Divine goodness, as it brought things into existence, so to lead them to their end: and this is to govern.
 
@@ -14986,10 +15273,12 @@ Therefore the world is not governed by one.
 Obj. 2: Further, things which are governed by one do not act against each other, except by the incapacity or unskillfulness of the ruler; which cannot apply to God. But created things agree not together, and act against each other; as is evident in the case of contraries.
 Therefore the world is not governed by one.
 
-Obj. 3: Further, in nature we always find what is the better. But it "is better that two should be together than one" (Eccles. 4:9).
+Obj. 3: Further, in nature we always find what is the better. But it
+"is better that two should be together than one" (Eccles. 4:9).
 Therefore the world is not governed by one, but by many.
 
-_On the contrary,_ We confess our belief in one God and one Lord, according to the words of the Apostle (1 Cor. 8:6): "To us there is but one God, the Father . . . and one Lord": and both of these pertain to government. For to the Lord belongs dominion over subjects; and the name of God is taken from Providence as stated above (Q. 13, A. 8). Therefore the world is governed by one.
+_On the contrary,_ We confess our belief in one God and one Lord, according to the words of the Apostle (1 Cor. 8:6): "To us there is but one God, the Father . . . and one Lord": and both of these pertain to government. For to the Lord belongs dominion over subjects; and the name of God is taken from Providence as stated above (Q. 13,
+A. 8). Therefore the world is governed by one.
 
 _I answer that,_ We must of necessity say that the world is governed by one. For since the end of the government of the world is that which is essentially good, which is the greatest good; the government of the world must be the best kind of government. Now the best government is the government by one. The reason of this is that government is nothing but the directing of the things governed to the end; which consists in some good. But unity belongs to the idea of goodness, as Boethius proves (De Consol. iii, 11) from this, that, as all things desire good, so do they desire unity; without which they would cease to exist. For a thing so far exists as it is one. Whence we observe that things resist division, as far as they can; and the dissolution of a thing arises from defect therein. Therefore the intention of a ruler over a multitude is unity, or peace. Now the proper cause of unity is one. For it is clear that several cannot be the cause of unity or concord, except so far as they are united.
 Furthermore, what is one in itself is a more apt and a better cause of unity than several things united. Therefore a multitude is better governed by one than by several. From this it follows that the government of the world, being the best form of government, must be by one. This is expressed by the Philosopher (Metaph. xii, Did. xi, 10): "Things refuse to be ill governed; and multiplicity of authorities is a bad thing, therefore there should be one ruler."
@@ -15041,7 +15330,8 @@ Foolish therefore was the opinion of those who said that the corruptible lower w
 
 Reply Obj. 1: These things are said to be under the sun which are generated and corrupted according to the sun's movement. In all such things we find chance: not that everything is casual which occurs in such things; but that in each one there is an element of chance. And the very fact that an element of chance is found in those things proves that they are subject to government of some kind. For unless corruptible things were governed by a higher being, they would tend to nothing definite, especially those which possess no kind of knowledge. So nothing would happen unintentionally; which constitutes the nature of chance. Wherefore to show how things happen by chance and yet according to the ordering of a higher cause, he does not say absolutely that he observes chance in all things, but "time and chance," that is to say, that defects may be found in these things according to some order of time.
 
-Reply Obj. 2: Government implies a certain change effected by the governor in the things governed. Now every movement is the act of a movable thing, caused by the moving principle, as is laid down _Phys._ iii, 3. And every act is proportionate to that of which it is an act. Consequently, various movable things must be moved variously, even as regards movement by one and the same mover. Thus by the one art of the Divine governor, various things are variously governed according to their variety. Some, according to their nature, act of themselves, having dominion over their actions; and these are governed by God, not only in this, that they are moved by God Himself, Who works in them interiorly; but also in this, that they are induced by Him to do good and to fly from evil, by precepts and prohibitions, rewards and punishments. But irrational creatures which do not act but are acted upon, are not thus governed by God. Hence, when the Apostle says that "God hath no care for oxen," he does not wholly withdraw them from the Divine government, but only as regards the way in which rational creatures are governed.
+Reply Obj. 2: Government implies a certain change effected by the governor in the things governed. Now every movement is the act of a movable thing, caused by the moving principle, as is laid down _Phys._ iii, 3. And every act is proportionate to that of which it is an act. Consequently, various movable things must be moved variously, even as regards movement by one and the same mover. Thus by the one art of the Divine governor, various things are variously governed according to their variety. Some, according to their nature, act of themselves, having dominion over their actions; and these are governed by God, not only in this, that they are moved by God
+Himself, Who works in them interiorly; but also in this, that they are induced by Him to do good and to fly from evil, by precepts and prohibitions, rewards and punishments. But irrational creatures which do not act but are acted upon, are not thus governed by God. Hence, when the Apostle says that "God hath no care for oxen," he does not wholly withdraw them from the Divine government, but only as regards the way in which rational creatures are governed.
 
 Reply Obj. 3: The rational creature governs itself by its intellect and will, both of which require to be governed and perfected by the Divine intellect and will. Therefore above the government whereby the rational creature governs itself as master of its own act, it requires to be governed by God. _______________________
 
@@ -15075,7 +15365,8 @@ Reply Obj. 3: That an earthly king should have ministers to execute his laws is 
 
 SEVENTH ARTICLE [I, Q. 103, Art. 7]
 
-Whether Anything Can Happen Outside the Order of the Divine Government?
+Whether Anything Can Happen Outside the Order of the Divine
+Government?
 
 Objection 1: It would seem possible that something may occur outside the order of the Divine government. For Boethius says (De Consol. iii) that "God disposes all for good." Therefore, if nothing happens outside the order of the Divine government, it would follow that no evil exists.
 
@@ -15112,7 +15403,8 @@ _I answer that,_ We may consider the order of Divine providence in two ways: in 
 Considered in the first way, nothing can resist the order of the Divine government. This can be proved in two ways: firstly from the fact that the order of the Divine government is wholly directed to good, and everything by its own operation and effort tends to good only, "for no one acts intending evil," as Dionysius says (Div. Nom. iv): secondly from the fact that, as we have said above (A. 1, ad 3;
 A. 5, ad 2), every inclination of anything, whether natural or voluntary, is nothing but a kind of impression from the first mover; as the inclination of the arrow towards a fixed point is nothing but an impulse received from the archer. Wherefore every agent, whether natural or free, attains to its divinely appointed end, as though of its own accord. For this reason God is said "to order all things sweetly."
 
-Reply Obj. 1: Some are said to think or speak, or act against God: not that they entirely resist the order of the Divine government; for even the sinner intends the attainment of a certain good: but because they resist some particular good, which belongs to their nature or state. Therefore they are justly punished by God.
+Reply Obj. 1: Some are said to think or speak, or act against
+God: not that they entirely resist the order of the Divine government; for even the sinner intends the attainment of a certain good: but because they resist some particular good, which belongs to their nature or state. Therefore they are justly punished by God.
 
 Reply Obj. 2 is clear from the above.
 
@@ -15120,7 +15412,8 @@ Reply Obj. 3: From the fact that one thing opposes another, it follows that some
 
 QUESTION 104
 
-THE SPECIAL EFFECTS OF THE DIVINE GOVERNMENT (In Four Articles)
+THE SPECIAL EFFECTS OF THE DIVINE GOVERNMENT
+(In Four Articles)
 
 We next consider the effects of the Divine government in particular; concerning which four points of inquiry arise:
 
@@ -15241,7 +15534,8 @@ Reply Obj. 3: Forms and accidents are not complete beings, since they do not sub
 
 QUESTION 105
 
-OF THE CHANGE OF CREATURES BY GOD (In Eight Articles)
+OF THE CHANGE OF CREATURES BY GOD
+(In Eight Articles)
 
 We now consider the second effect of the Divine government, i.e. the change of creatures; and first, the change of creatures by God; secondly, the change of one creature by another.
 
@@ -15312,7 +15606,8 @@ Whether God Moves the Created Intellect Immediately?
 Objection 1: It would seem that God does not immediately move the created intellect. For the action of the intellect is governed by its own subject; since it does not pass into external matter; as stated in _Metaph._ ix, Did. viii, 8. But the action of what is moved by another does not proceed from that wherein it is; but from the mover.
 Therefore the intellect is not moved by another; and so apparently God cannot move the created intellect.
 
-Obj. 2: Further, anything which in itself is a sufficient principle of movement, is not moved by another. But the movement of the intellect is its act of understanding; in the sense in which we say that to understand or to feel is a kind of movement, as the Philosopher says (De Anima iii, 7). But the intellectual light which is natural to the soul, is a sufficient principle of understanding.
+Obj. 2: Further, anything which in itself is a sufficient principle of movement, is not moved by another. But the movement of the intellect is its act of understanding; in the sense in which we say that to understand or to feel is a kind of movement, as the
+Philosopher says (De Anima iii, 7). But the intellectual light which is natural to the soul, is a sufficient principle of understanding.
 Therefore it is not moved by another.
 
 Obj. 3: Further, as the senses are moved by the sensible, so the intellect is moved by the intelligible. But God is not intelligible to us, and exceeds the capacity of our intellect. Therefore God cannot move our intellect.
@@ -15416,7 +15711,8 @@ Obj. 3: Further, the word miracle is derived from admiration. Now admiration con
 
 _On the contrary,_ Augustine says (Contra Faust. xxvi, 3): "Where God does anything against that order of nature which we know and are accustomed to observe, we call it a miracle."
 
-_I answer that,_ The word miracle is derived from admiration, which arises when an effect is manifest, whereas its cause is hidden; as when a man sees an eclipse without knowing its cause, as the Philosopher says in the beginning of his _Metaphysics._ Now the cause of a manifest effect may be known to one, but unknown to others.
+_I answer that,_ The word miracle is derived from admiration, which arises when an effect is manifest, whereas its cause is hidden; as when a man sees an eclipse without knowing its cause, as the
+Philosopher says in the beginning of his _Metaphysics._ Now the cause of a manifest effect may be known to one, but unknown to others.
 Wherefore a thing is wonderful to one man, and not at all to others: as an eclipse is to a rustic, but not to an astronomer. Now a miracle is so called as being full of wonder; as having a cause absolutely hidden from all: and this cause is God. Wherefore those things which God does outside those causes which we know, are called miracles.
 
 Reply Obj. 1: Creation, and the justification of the unrighteous, though done by God alone, are not, properly speaking, miracles, because they are not of a nature to proceed from any other cause; so they do not occur outside the order of nature, since they do not belong to that order.
@@ -15443,7 +15739,8 @@ From this is clear how to reply to the objections, arguing as they do from the D
 
 QUESTION 106
 
-HOW ONE CREATURE MOVES ANOTHER (In Four Articles)
+HOW ONE CREATURE MOVES ANOTHER
+(In Four Articles)
 
 We next consider how one creature moves another. This consideration will be threefold:
 
@@ -15564,13 +15861,15 @@ Nevertheless this gift is not received so excellently by the inferior as by the 
 
 Reply Obj. 1: The knowledge of the superior angels is said to be more universal as regards the more eminent mode of knowledge.
 
-Reply Obj. 2: The Master's words are not to be understood as if the inferior angels were entirely ignorant of the Mystery of the Incarnation but that they did not know it as fully as the superior angels; and that they progressed in the knowledge of it afterwards when the Mystery was accomplished.
+Reply Obj. 2: The Master's words are not to be understood as if the inferior angels were entirely ignorant of the Mystery of the
+Incarnation but that they did not know it as fully as the superior angels; and that they progressed in the knowledge of it afterwards when the Mystery was accomplished.
 
 Reply Obj. 3: Till the Judgment Day some new things are always being revealed by God to the highest angels, concerning the course of the world, and especially the salvation of the elect. Hence there is always something for the superior angels to make known to the inferior. _______________________
 
 QUESTION 107
 
-THE SPEECH OF THE ANGELS (In Five Articles)
+THE SPEECH OF THE ANGELS
+(In Five Articles)
 
 We next consider the speech of the angels. Here there are five points of inquiry:
 
@@ -15688,7 +15987,8 @@ Reply Obj. 3: Enlightenment is of those truths that emanate from the first rule 
 
 QUESTION 108
 
-OF THE ANGELIC DEGREES OF HIERARCHIES AND ORDERS (In Eight Articles)
+OF THE ANGELIC DEGREES OF HIERARCHIES AND ORDERS
+(In Eight Articles)
 
 We next consider the degrees of the angels in their hierarchies and orders; for it was said above (Q. 106, A. 3), that the superior angels enlighten the inferior angels; and not conversely.
 
@@ -15715,7 +16015,8 @@ FIRST ARTICLE [I, Q. 108, Art. 1]
 
 Whether All the Angels Are of One Hierarchy?
 
-Objection 1: It would seem that all the angels belong to one hierarchy. For since the angels are supreme among creatures, it is evident that they are ordered for the best. But the best ordering of a multitude is for it to be governed by one authority, as the Philosopher shows (Metaph. xii, Did. xi, 10; Polit. iii, 4).
+Objection 1: It would seem that all the angels belong to one hierarchy. For since the angels are supreme among creatures, it is evident that they are ordered for the best. But the best ordering of a multitude is for it to be governed by one authority, as the
+Philosopher shows (Metaph. xii, Did. xi, 10; Polit. iii, 4).
 Therefore as a hierarchy is nothing but a sacred principality, it seems that all the angels belong to one hierarchy.
 
 Obj. 2: Further, Dionysius says (Coel. Hier. iii) that "hierarchy is order, knowledge, and action." But all the angels agree in one order towards God, Whom they know, and by Whom in their actions they are ruled. Therefore all the angels belong to one hierarchy.
@@ -15744,7 +16045,9 @@ Hier. iii). Therefore, if there are many orders, there is not one hierarchy only
 
 Obj. 2: Further, different orders are different grades, and grades among spirits are constituted by different spiritual gifts. But among the angels all the spiritual gifts are common to all, for "nothing is possessed individually" (Sent. ii, D, ix). Therefore there are not different orders of angels.
 
-Obj. 3: Further, in the ecclesiastical hierarchy the orders are distinguished according to the actions of "cleansing," "enlightening," and "perfecting." For the order of deacons is "cleansing," the order of priests, is "enlightening," and of bishops "perfecting," as Dionysius says (Eccl. Hier. v). But each of the angels cleanses, enlightens, and perfects. Therefore there is no distinction of orders among the angels.
+Obj. 3: Further, in the ecclesiastical hierarchy the orders are distinguished according to the actions of "cleansing,"
+"enlightening," and "perfecting." For the order of deacons is
+"cleansing," the order of priests, is "enlightening," and of bishops "perfecting," as Dionysius says (Eccl. Hier. v). But each of the angels cleanses, enlightens, and perfects. Therefore there is no distinction of orders among the angels.
 
 _On the contrary,_ The Apostle says (Eph. 1:20,21) that "God has set the Man Christ above all principality and power, and virtue, and dominion": which are the various orders of the angels, and some of them belong to one hierarchy, as will be explained (A. 6).
 
@@ -15813,7 +16116,8 @@ Obj. 2: Further, it belongs to God alone to be Lord, according to the words, "Kn
 
 Obj. 3: Further, the name "Domination" seems to imply government and likewise the names "Principalities" and "Powers." Therefore these three names do not seem to be properly applied to three orders.
 
-Obj. 4: Further, archangels are as it were angel princes. Therefore this name ought not to be given to any other order than to the "Principalities."
+Obj. 4: Further, archangels are as it were angel princes. Therefore this name ought not to be given to any other order than to the
+"Principalities."
 
 Obj. 5: Further, the name "Seraphim" is derived from ardor, which pertains to charity; and the name "Cherubim" from knowledge. But charity and knowledge are gifts common to all the angels. Therefore they ought not to be names of any particular orders.
 
@@ -15837,8 +16141,10 @@ Reply Obj. 2: As Dionysius says (Div. Nom. xii): "Dominion is attributed to God 
 Secondly, it signifies "a certain rigid and inflexible supremacy which does not bend to any servile act, or to the act of those who are subject to or oppressed by tyrants." Thirdly, it signifies "the desire and participation of the true dominion which belongs to God."
 Likewise the name of each order signifies the participation of what belongs to God; as the name "Virtues" signifies the participation of the Divine virtue; and the same principle applies to the rest.
 
-Reply Obj. 3: The names "Domination," "Power," and "Principality" belong to government in different ways. The place of a lord is only to prescribe what is to be done. So Gregory says (Hom. xxiv in Evang.), that "some companies of the angels, because others are subject to obedience to them, are called dominations." The name "Power" points out a kind of order, according to what the Apostle says, "He that resisteth the power, resisteth the ordination of God" (Rom. 13:2). And so Dionysius says (Coel. Hier. viii) that the name "Power" signifies a kind of ordination both as regards the reception of Divine things, and as regards the Divine actions performed by superiors towards inferiors by leading them to things above.
-Therefore, to the order of "Powers" it belongs to regulate what is to be done by those who are subject to them. To preside [principari] as Gregory says (Hom. xxiv in Ev.) is "to be first among others," as being first in carrying out what is ordered to be done. And so Dionysius says (Coel. Hier. ix) that the name of "Principalities" signifies "one who leads in a sacred order." For those who lead others, being first among them, are properly called "princes," according to the words, "Princes went before joined with singers" (Ps. 67:26).
+Reply Obj. 3: The names "Domination," "Power," and "Principality" belong to government in different ways. The place of a lord is only to prescribe what is to be done. So Gregory says (Hom. xxiv in
+Evang.), that "some companies of the angels, because others are subject to obedience to them, are called dominations." The name "Power" points out a kind of order, according to what the Apostle says, "He that resisteth the power, resisteth the ordination of God" (Rom. 13:2). And so Dionysius says (Coel. Hier. viii) that the name "Power" signifies a kind of ordination both as regards the reception of Divine things, and as regards the Divine actions performed by superiors towards inferiors by leading them to things above.
+Therefore, to the order of "Powers" it belongs to regulate what is to be done by those who are subject to them. To preside [principari] as Gregory says (Hom. xxiv in Ev.) is "to be first among others," as being first in carrying out what is ordered to be done. And so
+Dionysius says (Coel. Hier. ix) that the name of "Principalities" signifies "one who leads in a sacred order." For those who lead others, being first among them, are properly called "princes," according to the words, "Princes went before joined with singers" (Ps. 67:26).
 
 Reply Obj. 4: The "Archangels," according to Dionysius (Coel. Hier. ix), are between the "Principalities" and the "Angels." A medium compared to one extreme seems like the other, as participating in the nature of both extremes; thus tepid seems cold compared to hot, and hot compared to cold. So the "Archangels" are called the "angel princes"; forasmuch as they are princes as regards the "Angels," and angels as regards the Principalities. But according to Gregory (Hom. xxiv in Ev.) they are called "Archangels," because they preside over the one order of the "Angels"; as it were, announcing greater things: and the "Principalities" are so called as presiding over all the heavenly "Virtues" who fulfil the Divine commands.
 
@@ -15849,7 +16155,8 @@ Now in fire we may consider three things. First, the movement which is upwards a
 In the same way the name "Cherubim" comes from a certain excess of knowledge; hence it is interpreted "fulness of knowledge," which Dionysius (Coel. Hier. vii) expounds in regard to four things: the perfect vision of God; the full reception of the Divine Light; their contemplation in God of the beauty of the Divine order; and in regard to the fact that possessing this knowledge fully, they pour it forth copiously upon others.
 
 Reply Obj. 6: The order of the "Thrones" excels the inferior orders as having an immediate knowledge of the types of the Divine works; whereas the "Cherubim" have the excellence of knowledge and the "Seraphim" the excellence of ardor. And although these two excellent attributes include the third, yet the gift belonging to the "Thrones" does not include the other two; and so the order of the "Thrones" is distinguished from the orders of the "Cherubim" and the "Seraphim."
-For it is a common rule in all things that the excellence of the inferior is contained in the superior, but not conversely. But Dionysius (Coel. Hier. vii) explains the name "Thrones" by its relation to material seats, in which we may consider four things.
+For it is a common rule in all things that the excellence of the inferior is contained in the superior, but not conversely. But
+Dionysius (Coel. Hier. vii) explains the name "Thrones" by its relation to material seats, in which we may consider four things.
 First, the site; because seats are raised above the earth, and to the angels who are called "Thrones" are raised up to the immediate knowledge of the types of things in God. Secondly, because in material seats is displayed strength, forasmuch as a person sits firmly on them. But here the reverse is the case; for the angels themselves are made firm by God. Thirdly, because the seat receives him who sits thereon, and he can be carried thereupon; and so the angels receive God in themselves, and in a certain way bear Him to the inferior creatures. Fourthly, because in its shape, a seat is open on one side to receive the sitter; and thus are the angels promptly open to receive God and to serve Him. _______________________
 
 SIXTH ARTICLE [I, Q. 108, Art. 6]
@@ -15862,13 +16169,18 @@ Obj. 2: Further, the nearer an order is to God, the higher it is. But the order 
 
 Obj. 3: Further, knowledge comes before love, and intellect is higher than will. Therefore the order of "Cherubim" seems to be higher than the "Seraphim."
 
-Obj. 4: Further, Gregory (Hom. xxiv in Evang.) places the "Principalities" above the "Powers." These therefore are not placed immediately above the Archangels, as Dionysius says (Coel. Hier. ix).
+Obj. 4: Further, Gregory (Hom. xxiv in Evang.) places the
+"Principalities" above the "Powers." These therefore are not placed immediately above the Archangels, as Dionysius says (Coel. Hier. ix).
 
-_On the contrary,_ Dionysius (Coel. Hier. vii), places in the highest hierarchy the "Seraphim" as the first, the "Cherubim" as the middle, the "Thrones" as the last; in the middle hierarchy he places the "Dominations," as the first, the "Virtues" in the middle, the "Powers" last; in the lowest hierarchy the "Principalities" first, then the "Archangels," and lastly the "Angels."
+_On the contrary,_ Dionysius (Coel. Hier. vii), places in the highest hierarchy the "Seraphim" as the first, the "Cherubim" as the middle, the "Thrones" as the last; in the middle hierarchy he places the "Dominations," as the first, the "Virtues" in the middle, the
+"Powers" last; in the lowest hierarchy the "Principalities" first, then the "Archangels," and lastly the "Angels."
 
-_I answer that,_ The grades of the angelic orders are assigned by Gregory (Hom. xxiv in Ev.) and Dionysius (Coel. Hier. vii), who agree as regards all except the "Principalities" and "Virtues." For Dionysius places the "Virtues" beneath the "Dominations," and above the "Powers"; the "Principalities" beneath the "Powers" and above the "Archangels." Gregory, however, places the "Principalities" between the "Dominations" and the "Powers"; and the "Virtues" between the "Powers" and the "Archangels." Each of these placings may claim authority from the words of the Apostle, who (Eph. 1:20,21) enumerates the middle orders, beginning from the lowest saying that "God set Him," i.e. Christ, "on His right hand in the heavenly places above all Principality and Power, and Virtue, and Dominion." Here he places "Virtues" between "Powers" and "Dominations," according to the placing of Dionysius. Writing however to the Colossians (1:16), numbering the same orders from the highest, he says: "Whether Thrones, or Dominations, or Principalities, or Powers, all things were created by Him and in Him." Here he places the "Principalities" between "Dominations" and "Powers," as does also Gregory.
+_I answer that,_ The grades of the angelic orders are assigned by Gregory (Hom. xxiv in Ev.) and Dionysius (Coel. Hier. vii), who agree as regards all except the "Principalities" and "Virtues." For
+Dionysius places the "Virtues" beneath the "Dominations," and above the "Powers"; the "Principalities" beneath the "Powers" and above the "Archangels." Gregory, however, places the "Principalities" between the "Dominations" and the "Powers"; and the "Virtues" between the "Powers" and the "Archangels." Each of these placings may claim authority from the words of the Apostle, who (Eph. 1:20,21) enumerates the middle orders, beginning from the lowest saying that "God set Him," i.e. Christ, "on His right hand in the heavenly places above all Principality and Power, and Virtue, and Dominion." Here he places "Virtues" between "Powers" and "Dominations," according to the placing of Dionysius. Writing however to the Colossians (1:16), numbering the same orders from the highest, he says: "Whether
+Thrones, or Dominations, or Principalities, or Powers, all things were created by Him and in Him." Here he places the "Principalities" between "Dominations" and "Powers," as does also Gregory.
 
-Let us then first examine the reason for the ordering of Dionysius, in which we see, that, as said above (A. 1), the highest hierarchy contemplates the ideas of things in God Himself; the second in the universal causes; and third in their application to particular effects. And because God is the end not only of the angelic ministrations, but also of the whole creation, it belongs to the first hierarchy to consider the end; to the middle one belongs the universal disposition of what is to be done; and to the last belongs the application of this disposition to the effect, which is the carrying out of the work; for it is clear that these three things exist in every kind of operation. So Dionysius, considering the properties of the orders as derived from their names, places in the first hierarchy those orders the names of which are taken from their relation to God, the "Seraphim," "Cherubim," and "Thrones"; and he places in the middle hierarchy those orders whose names denote a certain kind of common government or disposition--the "Dominations," "Virtues," and "Powers"; and he places in the third hierarchy the orders whose names denote the execution of the work, the "Principalities," "Angels," and "Archangels."
+Let us then first examine the reason for the ordering of Dionysius, in which we see, that, as said above (A. 1), the highest hierarchy contemplates the ideas of things in God Himself; the second in the universal causes; and third in their application to particular effects. And because God is the end not only of the angelic ministrations, but also of the whole creation, it belongs to the first hierarchy to consider the end; to the middle one belongs the universal disposition of what is to be done; and to the last belongs the application of this disposition to the effect, which is the carrying out of the work; for it is clear that these three things exist in every kind of operation. So Dionysius, considering the properties of the orders as derived from their names, places in the first hierarchy those orders the names of which are taken from their relation to God, the "Seraphim," "Cherubim," and "Thrones"; and he places in the middle hierarchy those orders whose names denote a certain kind of common government or disposition--the "Dominations," "Virtues," and
+"Powers"; and he places in the third hierarchy the orders whose names denote the execution of the work, the "Principalities," "Angels," and "Archangels."
 
 As regards the end, three things may be considered. For firstly we consider the end; then we acquire perfect knowledge of the end; thirdly, we fix our intention on the end; of which the second is an addition to the first, and the third an addition to both. And because God is the end of creatures, as the leader is the end of an army, as the Philosopher says (Metaph. xii, Did. xi, 10); so a somewhat similar order may be seen in human affairs. For there are some who enjoy the dignity of being able with familiarity to approach the king or leader; others in addition are privileged to know his secrets; and others above these ever abide with him, in a close union. According to this similitude, we can understand the disposition in the orders of the first hierarchy; for the "Thrones" are raised up so as to be the familiar recipients of God in themselves, in the sense of knowing immediately the types of things in Himself; and this is proper to the whole of the first hierarchy. The "Cherubim" know the Divine secrets supereminently; and the "Seraphim" excel in what is the supreme excellence of all, in being united to God Himself; and all this in such a manner that the whole of this hierarchy can be called the "Thrones"; as, from what is common to all the heavenly spirits together, they are all called "Angels."
 
@@ -15876,7 +16188,8 @@ As regards government, three things are comprised therein, the first of which is
 
 The execution of the angelic ministrations consists in announcing Divine things. Now in the execution of any action there are beginners and leaders; as in singing, the precentors; and in war, generals and officers; this belongs to the "Principalities." There are others who simply execute what is to be done; and these are the "Angels." Others hold a middle place; and these are the "Archangels," as above explained.
 
-This explanation of the orders is quite a reasonable one. For the highest in an inferior order always has affinity to the lowest in the higher order; as the lowest animals are near to the plants. Now the first order is that of the Divine Persons, which terminates in the Holy Ghost, Who is Love proceeding, with Whom the highest order of the first hierarchy has affinity, denominated as it is from the fire of love. The lowest order of the first hierarchy is that of the "Thrones," who in their own order are akin to the "Dominations"; for the "Thrones," according to Gregory (Hom. xxiv in Ev.), are so called "because through them God accomplishes His judgments," since they are enlightened by Him in a manner adapted to the immediate enlightening of the second hierarchy, to which belongs the disposition of the Divine ministrations. The order of the "Powers" is akin to the order of the "Principalities"; for as it belongs to the "Powers" to impose order on those subject to them, this ordering is plainly shown at once in the name of "Principalities," who, as presiding over the government of peoples and kingdoms (which occupies the first and principal place in the Divine ministrations), are the first in the execution thereof;
+This explanation of the orders is quite a reasonable one. For the highest in an inferior order always has affinity to the lowest in the higher order; as the lowest animals are near to the plants. Now the first order is that of the Divine Persons, which terminates in the Holy Ghost, Who is Love proceeding, with Whom the highest order of the first hierarchy has affinity, denominated as it is from the fire of love. The lowest order of the first hierarchy is that of the
+"Thrones," who in their own order are akin to the "Dominations"; for the "Thrones," according to Gregory (Hom. xxiv in Ev.), are so called "because through them God accomplishes His judgments," since they are enlightened by Him in a manner adapted to the immediate enlightening of the second hierarchy, to which belongs the disposition of the Divine ministrations. The order of the "Powers" is akin to the order of the "Principalities"; for as it belongs to the "Powers" to impose order on those subject to them, this ordering is plainly shown at once in the name of "Principalities," who, as presiding over the government of peoples and kingdoms (which occupies the first and principal place in the Divine ministrations), are the first in the execution thereof;
 "for the good of a nation is more divine than the good of one man" (Ethic. i, 2); and hence it is written, "The prince of the kingdom of the Persians resisted me" (Dan. 10:13).
 
 The disposition of the orders which is mentioned by Gregory is also reasonable. For since the "Dominations" appoint and order what belongs to the Divine ministrations, the orders subject to them are arranged according to the disposition of those things in which the Divine ministrations are effected. Still, as Augustine says (De Trin. iii), "bodies are ruled in a certain order; the inferior by the superior; and all of them by the spiritual creature, and the bad spirit by the good spirit." So the first order after the "Dominations" is called that of "Principalities," who rule even over good spirits; then the "Powers," who coerce the evil spirits; even as evil-doers are coerced by earthly powers, as it is written (Rom. 13:3,4). After these come the "Virtues," which have power over corporeal nature in the working of miracles; after these are the "Angels" and the "Archangels," who announce to men either great things above reason, or small things within the purview of reason.
@@ -15934,7 +16247,8 @@ Reply Obj. 3: It is not erroneous to say that men are transferred to the penalty
 
 QUESTION 109
 
-THE ORDERING OF THE BAD ANGELS (In Four Articles)
+THE ORDERING OF THE BAD ANGELS
+(In Four Articles)
 
 We now consider the ordering of the bad angels; concerning which there are four points of inquiry:
 
@@ -15956,7 +16270,8 @@ For order belongs to good, as also mode, and species, as Augustine says (De Nat.
 Obj. 2: Further, the angelic orders are contained under a hierarchy.
 But the demons are not in a hierarchy, which is defined as a holy principality; for they are void of all holiness. Therefore among the demons there are no orders.
 
-Obj. 3: Further, the demons fell from every one of the angelic orders; as is commonly supposed. Therefore, if some demons are said to belong to an order, as falling from that order, it would seem necessary to give them the names of each of those orders. But we never find that they are called "Seraphim," or "Thrones," or "Dominations." Therefore on the same ground they are not to be placed in any other order.
+Obj. 3: Further, the demons fell from every one of the angelic orders; as is commonly supposed. Therefore, if some demons are said to belong to an order, as falling from that order, it would seem necessary to give them the names of each of those orders. But we never find that they are called "Seraphim," or "Thrones," or
+"Dominations." Therefore on the same ground they are not to be placed in any other order.
 
 _On the contrary,_ The Apostle says (Eph. 6:12): "Our wrestling . . . is against principalities and powers, against the rulers of the world of this darkness."
 
@@ -15984,7 +16299,8 @@ Therefore there is no precedence among the demons.
 
 _On the contrary,_ On 1 Cor. 15:24 the gloss says: "While the world lasts, angels will preside over angels, men over men, and demons over demons."
 
-_I answer that,_ Since action follows the nature of a thing, where natures are subordinate, actions also must be subordinate to each other. Thus it is in corporeal things, for as the inferior bodies by natural order are below the heavenly bodies, their actions and movements are subject to the actions and movements of the heavenly bodies. Now it is plain from what we have said (A. 1), that the demons are by natural order subject to others; and hence their actions are subject to the action of those above them, and this is what we mean by precedence--that the action of the subject should be under the action of the prelate. So the very natural disposition of the demons requires that there should be authority among them. This agrees too with Divine wisdom, which leaves nothing inordinate, which "reacheth from end to end mightily, and ordereth all things sweetly" (Wis. 8:1).
+_I answer that,_ Since action follows the nature of a thing, where natures are subordinate, actions also must be subordinate to each other. Thus it is in corporeal things, for as the inferior bodies by natural order are below the heavenly bodies, their actions and movements are subject to the actions and movements of the heavenly bodies. Now it is plain from what we have said (A. 1), that the demons are by natural order subject to others; and hence their actions are subject to the action of those above them, and this is what we mean by precedence--that the action of the subject should be under the action of the prelate. So the very natural disposition of the demons requires that there should be authority among them. This agrees too with Divine wisdom, which leaves nothing inordinate, which
+"reacheth from end to end mightily, and ordereth all things sweetly" (Wis. 8:1).
 
 Reply Obj. 1: The authority of the demons is not founded on their justice, but on the justice of God ordering all things.
 
@@ -16033,7 +16349,8 @@ Reply Obj. 3: An angel who is inferior in the natural order presides over demons
 
 QUESTION 110
 
-HOW ANGELS ACT ON BODIES (In Four Articles)
+HOW ANGELS ACT ON BODIES
+(In Four Articles)
 
 We now consider how the angels preside over the corporeal creatures.
 Under this head there are four points of inquiry:
@@ -16079,7 +16396,8 @@ But corporeal matter obeys a conception of the soul; for the body of man is chan
 
 Obj. 2: Further, whatever can be done by an inferior power, can be done by a superior power. Now the power of an angel is superior to corporeal power. But a body by its power is able to transform corporeal matter; as appears when fire begets fire. Therefore much more efficaciously can an angel by his power transform corporeal matter.
 
-Obj. 3: Further, all corporeal nature is under angelic administration, as appears above (A. 1), and thus it appears that bodies are as instruments to the angels, for an instrument is essentially a mover moved. Now in effects there is something that is due to the power of their principal agents, and which cannot be due to the power of the instrument; and this it is that takes the principal place in the effect. For example, digestion is due to the force of natural heat, which is the instrument of the nutritive soul: but that living flesh is thus generated is due to the power of the soul. Again the cutting of the wood is from the saw; but that it assumes the length the form of a bed is from the design of the [joiner's] art. Therefore the substantial form which takes the principal place in the corporeal effects, is due to the angelic power. Therefore matter obeys the angels in receiving its form.
+Obj. 3: Further, all corporeal nature is under angelic administration, as appears above (A. 1), and thus it appears that bodies are as instruments to the angels, for an instrument is essentially a mover moved. Now in effects there is something that is due to the power of their principal agents, and which cannot be due to the power of the instrument; and this it is that takes the principal place in the effect. For example, digestion is due to the force of natural heat, which is the instrument of the nutritive soul: but that living flesh is thus generated is due to the power of the soul. Again the cutting of the wood is from the saw; but that it assumes the length the form of a bed is from the design of the
+[joiner's] art. Therefore the substantial form which takes the principal place in the corporeal effects, is due to the angelic power. Therefore matter obeys the angels in receiving its form.
 
 _On the contrary,_ Augustine says "It is not to be thought, that this visible matter obeys these rebel angels; for it obeys God alone."
 
@@ -16145,7 +16463,8 @@ Reply Obj. 4: Although the angels can do something which is outside the order of
 
 QUESTION 111
 
-THE ACTION OF THE ANGELS ON MAN (In Four Articles)
+THE ACTION OF THE ANGELS ON MAN
+(In Four Articles)
 
 We now consider the action of the angels on man, and inquire:
 
@@ -16266,7 +16585,8 @@ Reply Obj. 3: An angel can do nothing outside the entire order of creatures; but
 
 QUESTION 112
 
-THE MISSION OF THE ANGELS (In Four Articles)
+THE MISSION OF THE ANGELS
+(In Four Articles)
 
 We next consider the mission of the angels. Under this head arise four points of inquiry:
 
@@ -16315,7 +16635,8 @@ Whether All the Angels Are Sent in Ministry?
 Objection 1: It would seem that all the angels are sent in ministry.
 For the Apostle says (Heb. 1:14): "All are ministering spirits, sent to minister" [Vulg. 'Are they not all . . . ?'].
 
-Obj. 2: Further, among the orders, the highest is that of the Seraphim, as stated above (Q. 108, A. 6). But a Seraph was sent to purify the lips of the prophet (Isa. 6:6, 7). Therefore much more are the inferior orders sent.
+Obj. 2: Further, among the orders, the highest is that of the
+Seraphim, as stated above (Q. 108, A. 6). But a Seraph was sent to purify the lips of the prophet (Isa. 6:6, 7). Therefore much more are the inferior orders sent.
 
 Obj. 3: Further, the Divine Persons infinitely excel all the angelic orders. But the Divine Persons are sent. Therefore much more are even the highest angels sent.
 
@@ -16353,7 +16674,8 @@ Therefore only the highest angel would assist; which is contrary to the text of 
 
 _On the contrary,_ Gregory says, on Job 25:3: "Is there any numbering of His soldiers?" (Moral. xvii): "Those powers assist, who do not go forth as messengers to men." Therefore those who are sent in ministry do not assist.
 
-_I answer that,_ The angels are spoken of as "assisting" and "administering," after the likeness of those who attend upon a king; some of whom ever wait upon him, and hear his commands immediately; while others there are to whom the royal commands are conveyed by those who are in attendance--for instance, those who are placed at the head of the administration of various cities; these are said to administer, not to assist.
+_I answer that,_ The angels are spoken of as "assisting" and
+"administering," after the likeness of those who attend upon a king; some of whom ever wait upon him, and hear his commands immediately; while others there are to whom the royal commands are conveyed by those who are in attendance--for instance, those who are placed at the head of the administration of various cities; these are said to administer, not to assist.
 
 We must therefore observe that all the angels gaze upon the Divine Essence immediately; in regard to which all, even those who minister, are said to assist. Hence Gregory says (Moral. ii) that "those who are sent on the external ministry of our salvation can always assist and see the face of the Father." Yet not all the angels can perceive the secrets of the Divine mysteries in the clearness itself of the Divine Essence; but only the superior angels who announce them to the inferior: and in that respect only the superior angels belonging to the highest hierarchy are said to assist, whose special prerogative it is to be enlightened immediately by God.
 
@@ -16371,9 +16693,11 @@ Objection 1: It would seem that all the angels of the second hierarchy are sent.
 
 Obj. 2: Further, Gregory says (Moral. xvii) that "there are more who minister than who assist." This would not be the case if the angels of the second hierarchy were not sent in ministry. Therefore all the angels of the second hierarchy are sent to minister.
 
-_On the contrary,_ Dionysius says (Coel. Hier. viii) that the "Dominations are above all subjection." But to be sent implies subjection. Therefore the dominations are not sent to minister.
+_On the contrary,_ Dionysius says (Coel. Hier. viii) that the
+"Dominations are above all subjection." But to be sent implies subjection. Therefore the dominations are not sent to minister.
 
-_I answer that,_ As above stated (A. 1), to be sent to external ministry properly belongs to an angel according as he acts by Divine command in respect of any corporeal creature; which is part of the execution of the Divine ministry. Now the angelic properties are manifested by their names, as Dionysius says (Coel. Hier. vii); and therefore the angels of those orders are sent to external ministry whose names signify some kind of administration. But the name "dominations" does not signify any such administration, but only disposition and command in administering. On the other hand, the names of the inferior orders imply administration, for the "Angels" and "Archangels" are so called from "announcing"; the "Virtues" and "Powers" are so called in respect of some act; and it is right that the "Prince," according to what Gregory says (Hom. xxxiv in Evang.), "be first among the workers." Hence it belongs to these five orders to be sent to external ministry; not to the four superior orders.
+_I answer that,_ As above stated (A. 1), to be sent to external ministry properly belongs to an angel according as he acts by Divine command in respect of any corporeal creature; which is part of the execution of the Divine ministry. Now the angelic properties are manifested by their names, as Dionysius says (Coel. Hier. vii); and therefore the angels of those orders are sent to external ministry whose names signify some kind of administration. But the name
+"dominations" does not signify any such administration, but only disposition and command in administering. On the other hand, the names of the inferior orders imply administration, for the "Angels" and "Archangels" are so called from "announcing"; the "Virtues" and "Powers" are so called in respect of some act; and it is right that the "Prince," according to what Gregory says (Hom. xxxiv in Evang.), "be first among the workers." Hence it belongs to these five orders to be sent to external ministry; not to the four superior orders.
 
 Reply Obj. 1: The Dominations are reckoned among the ministering angels, not as exercising but as disposing and commanding what is to be done by others; thus an architect does not put his hands to the production of his art, but only disposes and orders what others are to do.
 
@@ -16383,7 +16707,8 @@ Dionysius, however, (Coel. Hier. xiv) declares that the multitude of angels surp
 
 QUESTION 113
 
-OF THE GUARDIANSHIP OF THE GOOD ANGELS (In Eight Articles)
+OF THE GUARDIANSHIP OF THE GOOD ANGELS
+(In Eight Articles)
 
 We next consider the guardianship exercised by the good angels; and their warfare against the bad angels. Under the first head eight points of inquiry arise:
 
@@ -16421,7 +16746,8 @@ _I answer that,_ According to the plan of Divine Providence, we find that in all
 Reply Obj. 1: By free-will man can avoid evil to a certain degree, but not in any sufficient degree; forasmuch as he is weak in affection towards good on account of the manifold passions of the soul. Likewise universal natural knowledge of the law, which by nature belongs to man, to a certain degree directs man to good, but not in a sufficient degree; because in the application of the universal principles of law to particular actions man happens to be deficient in many ways. Hence it is written (Wis. 9:14): "The thoughts of mortal men are fearful, and our counsels uncertain."
 Thus man needs to be guarded by the angels.
 
-Reply Obj. 2: Two things are required for a good action; first, that the affection be inclined to good, which is effected in us by the habit of mortal virtue. Secondly, that reason should discover the proper methods to make perfect the good of virtue; this the Philosopher (Ethic. vi) attributes to prudence. As regards the first, God guards man immediately by infusing into him grace and virtues; as regards the second, God guards man as his universal instructor, Whose precepts reach man by the medium of the angels, as above stated (Q. 111, A. 1).
+Reply Obj. 2: Two things are required for a good action; first, that the affection be inclined to good, which is effected in us by the habit of mortal virtue. Secondly, that reason should discover the proper methods to make perfect the good of virtue; this the
+Philosopher (Ethic. vi) attributes to prudence. As regards the first, God guards man immediately by infusing into him grace and virtues; as regards the second, God guards man as his universal instructor, Whose precepts reach man by the medium of the angels, as above stated (Q. 111, A. 1).
 
 Reply Obj. 3: As men depart from the natural instinct of good by reason of a sinful passion, so also do they depart from the instigation of the good angels, which takes place invisibly when they enlighten man that he may do what is right. Hence that men perish is not to be imputed to the negligence of the angels but to the malice of men. That they sometimes appear to men visibly outside the ordinary course of nature comes from a special grace of God, as likewise that miracles occur outside the order of nature. _______________________
 
@@ -16461,7 +16787,8 @@ Obj. 3: Further, for the guardianship of men it seems especially necessary to co
 
 _On the contrary,_ In the Psalm (90) the guardianship of men is attributed to the angels; who belong to the lowest order, according to Dionysius (Coel. Hier. v, ix).
 
-_I answer that,_ As above stated (A. 2), man is guarded in two ways; in one way by particular guardianship, according as to each man an angel is appointed to guard him; and such guardianship belongs to the lowest order of the angels, whose place it is, according to Gregory, to announce the "lesser things"; for it seems to be the least of the angelic offices to procure what concerns the salvation of only one man. The other kind of guardianship is universal, multiplied according to the different orders. For the more universal an agent is, the higher it is. Thus the guardianship of the human race belongs to the order of "Principalities," or perhaps to the "Archangels," whom we call the angel princes. Hence, Michael, whom we call an archangel, is also styled "one of the princes" (Dan. 10:13). Moreover all corporeal creatures are guarded by the "Virtues"; and likewise the demons by the "Powers," and the good spirits by the "Principalities," according to Gregory's opinion (Hom. xxxiv in Ev.).
+_I answer that,_ As above stated (A. 2), man is guarded in two ways; in one way by particular guardianship, according as to each man an angel is appointed to guard him; and such guardianship belongs to the lowest order of the angels, whose place it is, according to Gregory, to announce the "lesser things"; for it seems to be the least of the angelic offices to procure what concerns the salvation of only one man. The other kind of guardianship is universal, multiplied according to the different orders. For the more universal an agent is, the higher it is. Thus the guardianship of the human race belongs to the order of "Principalities," or perhaps to the "Archangels," whom we call the angel princes. Hence, Michael, whom we call an archangel, is also styled "one of the princes" (Dan. 10:13). Moreover all corporeal creatures are guarded by the "Virtues"; and likewise the demons by the "Powers," and the good spirits by the
+"Principalities," according to Gregory's opinion (Hom. xxxiv in Ev.).
 
 Reply Obj. 1: Chrysostom can be taken to mean the highest in the lowest order of angels; for, as Dionysius says (Coel. Hier. x) in each order there are first, middle, and last. It is, however, probable that the greater angels are deputed to keep those chosen by God for the higher degree of glory.
 
@@ -16487,7 +16814,8 @@ Reply Obj. 1: Christ as man was guided immediately by the Word of God: wherefore
 
 Reply Obj. 2: In the state of innocence man was not threatened by any peril from within: because within him all was well ordered, as we have said above (Q. 95, AA. 1, 3). But peril threatened from without on account of the snares of the demons; as was proved by the event. For this reason he needed a guardian angel.
 
-Reply Obj. 3: Just as the foreknown, the infidels, and even Antichrist, are not deprived of the interior help of natural reason; so neither are they deprived of that exterior help granted by God to the whole human race--namely the guardianship of the angels. And although the help which they receive therefrom does not result in their deserving eternal life by good works, it does nevertheless conduce to their being protected from certain evils which would hurt both themselves and others. For even the demons are held off by the good angels, lest they hurt as much as they would. In like manner Antichrist will not do as much harm as he would wish. _______________________
+Reply Obj. 3: Just as the foreknown, the infidels, and even
+Antichrist, are not deprived of the interior help of natural reason; so neither are they deprived of that exterior help granted by God to the whole human race--namely the guardianship of the angels. And although the help which they receive therefrom does not result in their deserving eternal life by good works, it does nevertheless conduce to their being protected from certain evils which would hurt both themselves and others. For even the demons are held off by the good angels, lest they hurt as much as they would. In like manner Antichrist will not do as much harm as he would wish. _______________________
 
 FIFTH ARTICLE [I, Q. 113, Art. 5]
 
@@ -16534,7 +16862,8 @@ Whether Angels Grieve for the Ills of Those Whom They Guard?
 Objection 1: It would seem that angels grieve for the ills of those whom they guard. For it is written (Isa. 33:7): "The angels of peace shall weep bitterly." But weeping is a sign of grief and sorrow.
 Therefore angels grieve for the ills of those whom they guard.
 
-Obj. 2: Further, according to Augustine (De Civ. Dei xiv, 15), "sorrow is for those things that happen against our will." But the loss of the man whom he has guarded is against the guardian angel's will. Therefore angels grieve for the loss of men.
+Obj. 2: Further, according to Augustine (De Civ. Dei xiv, 15),
+"sorrow is for those things that happen against our will." But the loss of the man whom he has guarded is against the guardian angel's will. Therefore angels grieve for the loss of men.
 
 Obj. 3: Further, as sorrow is contrary to joy, so penance is contrary to sin. But angels rejoice about one sinner doing penance, as we are told, Luke 15:7. Therefore they grieve for the just man who falls into sin.
 
@@ -16575,7 +16904,8 @@ _______________________
 
 QUESTION 114
 
-OF THE ASSAULTS OF THE DEMONS (In Five Articles)
+OF THE ASSAULTS OF THE DEMONS
+(In Five Articles)
 
 We now consider the assaults of the demons. Under this head there are five points of inquiry:
 
@@ -16617,7 +16947,8 @@ SECOND ARTICLE [I, Q. 114, Art. 2]
 Whether to Tempt Is Proper to the Devil?
 
 Objection 1: It would seem that to tempt is not proper to the devil.
-For God is said to tempt, according to Gen. 22:1, "God tempted Abraham." Moreover man is tempted by the flesh and the world. Again, man is said to tempt God, and to tempt man. Therefore it is not proper to the devil to tempt.
+For God is said to tempt, according to Gen. 22:1, "God tempted
+Abraham." Moreover man is tempted by the flesh and the world. Again, man is said to tempt God, and to tempt man. Therefore it is not proper to the devil to tempt.
 
 Obj. 2: Further, to tempt is a sign of ignorance. But the demons know what happens among men. Therefore the demons do not tempt.
 
@@ -16700,13 +17031,15 @@ _On the contrary,_ It is written (Matt. 4:11): "Then the devil left Him," i.e. C
 
 _I answer that,_ Some say that when once a demon has been overcome he can no more tempt any man at all, neither to the same nor to any other sin. And others say that he can tempt others, but not the same man. This seems more probable as long as we understand it to be so for a certain definite time: wherefore (Luke 4:13) it is written:
 "All temptation being ended, the devil departed from Him for a time."
-There are two reasons for this. One is on the part of God's clemency; for as Chrysostom says (Super Matt. Hom. v) [*In the Opus Imperfectum, among his supposititious works], "the devil does not tempt man for just as long as he likes, but for as long as God allows; for although He allows him to tempt for a short time, He orders him off on account of our weakness." The other reason is taken from the astuteness of the devil. As to this, Ambrose says on Luke 4:13: "The devil is afraid of persisting, because he shrinks from frequent defeat." That the devil does nevertheless sometimes return to the assault, is apparent from Matt. 12:44: "I will return into my house from whence I came out."
+There are two reasons for this. One is on the part of God's clemency; for as Chrysostom says (Super Matt. Hom. v) [*In the Opus
+Imperfectum, among his supposititious works], "the devil does not tempt man for just as long as he likes, but for as long as God allows; for although He allows him to tempt for a short time, He orders him off on account of our weakness." The other reason is taken from the astuteness of the devil. As to this, Ambrose says on Luke 4:13: "The devil is afraid of persisting, because he shrinks from frequent defeat." That the devil does nevertheless sometimes return to the assault, is apparent from Matt. 12:44: "I will return into my house from whence I came out."
 
 From what has been said, the objections can easily be solved. _______________________
 
 QUESTION 115
 
-OF THE ACTION OF THE CORPOREAL CREATURE (In Six Articles)
+OF THE ACTION OF THE CORPOREAL CREATURE
+(In Six Articles)
 
 We have now to consider the action of the corporeal creature; and fate, which is ascribed to certain bodies. Concerning corporeal actions there are six points of inquiry:
 
@@ -16756,7 +17089,8 @@ Nevertheless one body is inferior to another, forasmuch as it is in potentiality
 From this follows the solution of the second objection. But it must be observed, when Avicebron argues thus, "There is a mover who is not moved, to wit, the first maker of all; therefore, on the other hand, there exists something moved which is purely passive," that this is to be conceded. But this latter is primary matter, which is a pure potentiality, just as God is pure act. Now a body is composed of potentiality and act; and therefore it is both active and passive.
 
 Reply Obj. 3: Quantity does not entirely hinder the corporeal form from action, as stated above; but from being a universal agent, forasmuch as a form is individualized through being in matter subject to quantity. The proof taken from the weight of bodies is not to the purpose. First, because addition of quantity does not cause weight; as is proved (De Coelo et Mundo iv, 2). Secondly, it is false that weight retards movement; on the contrary, the heavier a thing, the greater its movement, if we consider the movement proper thereto.
-Thirdly, because action is not effected by local movement, as Democritus held: but by something being reduced from potentiality to act.
+Thirdly, because action is not effected by local movement, as
+Democritus held: but by something being reduced from potentiality to act.
 
 Reply Obj. 4: A body is not that which is most distant from God; for it participates something of a likeness to the Divine Being, forasmuch as it has a form. That which is most distant from God is primary matter; which is in no way active, since it is a pure potentiality.
 
@@ -16773,11 +17107,13 @@ Obj. 2: Further, Augustine (De Trin. iii, 8, 9) says that demons produce certain
 
 Obj. 3: Further, seeds are active principles. But there are no active principles in corporeal matter; since, as we have said above, matter is not competent to act (A. 1, ad 2, 4). Therefore there are no seminal virtues in corporeal matter.
 
-Obj. 4: Further, there are said to be certain "causal virtues" (Augustine, De Gen. ad lit. v, 4) which seem to suffice for the production of things. But seminal virtues are not causal virtues: for miracles are outside the scope of seminal virtues, but not of causal virtues. Therefore it is unreasonable to say that there are seminal virtues in corporeal matter.
+Obj. 4: Further, there are said to be certain "causal virtues"
+(Augustine, De Gen. ad lit. v, 4) which seem to suffice for the production of things. But seminal virtues are not causal virtues: for miracles are outside the scope of seminal virtues, but not of causal virtues. Therefore it is unreasonable to say that there are seminal virtues in corporeal matter.
 
 _On the contrary,_ Augustine says (De Trin. iii, 8): "Of all the things which are generated in a corporeal and visible fashion, certain seeds lie hidden in the corporeal things of this world."
 
-_I answer that,_ It is customary to name things after what is more perfect, as the Philosopher says (De Anima ii, 4). Now in the whole corporeal nature, living bodies are the most perfect: wherefore the word "nature" has been transferred from living things to all natural things. For the word itself, "nature," as the Philosopher says (Metaph. v, Did. iv, 4), was first applied to signify the generation of living things, which is called "nativity": and because living things are generated from a principle united to them, as fruit from a tree, and the offspring from the mother, to whom it is united, consequently the word "nature" has been applied to every principle of movement existing in that which is moved. Now it is manifest that the active and passive principles of the generation of living things are the seeds from which living things are generated. Therefore Augustine fittingly gave the name of "seminal virtues" [seminales rationes] to all those active and passive virtues which are the principles of natural generation and movement.
+_I answer that,_ It is customary to name things after what is more perfect, as the Philosopher says (De Anima ii, 4). Now in the whole corporeal nature, living bodies are the most perfect: wherefore the word "nature" has been transferred from living things to all natural things. For the word itself, "nature," as the Philosopher says
+(Metaph. v, Did. iv, 4), was first applied to signify the generation of living things, which is called "nativity": and because living things are generated from a principle united to them, as fruit from a tree, and the offspring from the mother, to whom it is united, consequently the word "nature" has been applied to every principle of movement existing in that which is moved. Now it is manifest that the active and passive principles of the generation of living things are the seeds from which living things are generated. Therefore Augustine fittingly gave the name of "seminal virtues" [seminales rationes] to all those active and passive virtues which are the principles of natural generation and movement.
 
 These active and passive virtues may be considered in several orders.
 For in the first place, as Augustine says (Gen. ad lit. vi, 10), they are principally and originally in the Word of God, as _typal ideas._ Secondly, they are in the elements of the world, where they were produced altogether at the beginning, as in _universal causes._ Thirdly, they are in those things which, in the succession of time, are produced by universal causes, for instance in this plant, and in that animal, as in _particular causes._ Fourthly, they are in the _seeds_ produced from animals and plants. And these again are compared to further particular effects, as the primordial universal causes to the first effects produced.
@@ -16847,7 +17183,8 @@ Reply Obj. 1: The spiritual substances, that move the heavenly bodies, do indeed
 
 Reply Obj. 2: Just as the multiformity of corporeal movements is reducible to the uniformity of the heavenly movement as to its cause: so the multiformity of actions proceeding from the intellect and the will is reduced to a uniform principle which is the Divine intellect and will.
 
-Reply Obj. 3: The majority of men follow their passions, which are movements of the sensitive appetite, in which movements of the heavenly bodies can cooperate: but few are wise enough to resist these passions. Consequently astrologers are able to foretell the truth in the majority of cases, especially in a general way. But not in particular cases; for nothing prevents man resisting his passions by his free-will. Wherefore the astrologers themselves are wont to say that "the wise man is stronger than the stars" [*Ptolemy, Centiloquium, prop. 5], forasmuch as, to wit, he conquers his passions. _______________________
+Reply Obj. 3: The majority of men follow their passions, which are movements of the sensitive appetite, in which movements of the heavenly bodies can cooperate: but few are wise enough to resist these passions. Consequently astrologers are able to foretell the truth in the majority of cases, especially in a general way. But not in particular cases; for nothing prevents man resisting his passions by his free-will. Wherefore the astrologers themselves are wont to say that "the wise man is stronger than the stars" [*Ptolemy,
+Centiloquium, prop. 5], forasmuch as, to wit, he conquers his passions. _______________________
 
 FIFTH ARTICLE [I, Q. 115, Art. 5]
 
@@ -16903,11 +17240,13 @@ Consequently what results from this clashing of causes is not to be reduced to a
 Reply Obj. 1: The heavenly bodies are causes of effects that take place here below, through the means of particular inferior causes, which can fail in their effects in the minority of cases.
 
 Reply Obj. 2: The power of a heavenly body is not infinite. Wherefore it requires a determinate disposition in matter, both as to local distance and as to other conditions, in order to produce its effect.
-Therefore as local distance hinders the effect of a heavenly body (for the sun has not the same effect in heat in Dacia as in Ethiopia); so the grossness of matter, its low or high temperature or other such disposition, can hinder the effect of a heavenly body.
+Therefore as local distance hinders the effect of a heavenly body (for the sun has not the same effect in heat in Dacia as in
+Ethiopia); so the grossness of matter, its low or high temperature or other such disposition, can hinder the effect of a heavenly body.
 
 Reply Obj. 3: Although the cause that hinders the effect of another cause can be reduced to a heavenly body as its cause; nevertheless the clashing of two causes, being accidental, is not reduced to the causality of a heavenly body, as stated above. _______________________
 
-ON FATE (In Four Articles)
+ON FATE
+(In Four Articles)
 
 We come now to the consideration of fate. Under this head there are four points of inquiry:
 
@@ -16942,7 +17281,8 @@ Secondly, as to all things that happen accidentally: for it has been said (Q. 11
 
 We must therefore say that what happens here by accident, both in natural things and in human affairs, is reduced to a preordaining cause, which is Divine Providence. For nothing hinders that which happens by accident being considered as one by an intellect: otherwise the intellect could not form this proposition: "The digger of a grave found a treasure." And just as an intellect can apprehend this so can it effect it; for instance, someone who knows a place where a treasure is hidden, might instigate a rustic, ignorant of this, to dig a grave there. Consequently, nothing hinders what happens here by accident, by luck or by chance, being reduced to some ordering cause which acts by the intellect, especially the Divine intellect. For God alone can change the will, as shown above (Q. 105, A. 4). Consequently the ordering of human actions, the principle of which is the will, must be ascribed to God alone.
 
-So therefore inasmuch as all that happens here below is subject to Divine Providence, as being pre-ordained, and as it were "fore-spoken," we can admit the existence of fate: although the holy doctors avoided the use of this word, on account of those who twisted its application to a certain force in the position of the stars.
+So therefore inasmuch as all that happens here below is subject to Divine Providence, as being pre-ordained, and as it were
+"fore-spoken," we can admit the existence of fate: although the holy doctors avoided the use of this word, on account of those who twisted its application to a certain force in the position of the stars.
 Hence Augustine says (De Civ. Dei v, 1): "If anyone ascribes human affairs to fate, meaning thereby the will or power of God, let him keep to his opinion, but hold his tongue." For this reason Gregory denies the existence of fate: wherefore the first objection's solution is manifest.
 
 Reply Obj. 2: Nothing hinders certain things happening by luck or by chance, if compared to their proximate causes: but not if compared to Divine Providence, whereby "nothing happens at random in the world," as Augustine says (QQ. 83, qu. 24). _______________________
@@ -16959,7 +17299,9 @@ Obj. 3: Further, if fate is in creatures, it is either a substance or an acciden
 
 _On the contrary,_ Boethius says (De Consol. iv): "Fate is a disposition inherent to changeable things."
 
-_I answer that,_ As is clear from what has been stated above (Q. 22, A. 3; Q. 103, A. 6), Divine Providence produces effects through mediate causes. We can therefore consider the ordering of the effects in two ways. Firstly, as being in God Himself: and thus the ordering of the effects is called Providence. But if we consider this ordering as being in the mediate causes ordered by God to the production of certain effects, thus it has the nature of fate. This is what Boethius says (De Consol. iv): "Fate is worked out when Divine Providence is served by certain spirits; whether by the soul, or by all nature itself which obeys Him, whether by the heavenly movements of the stars, whether by the angelic power, or by the ingenuity of the demons, whether by some of these, or by all, the chain of fate is forged." Of each of these things we have spoken above (A. 1; Q. 104, A. 2; Q. 110, A. 1; Q. 113; Q. 114). It is therefore manifest that fate is in the created causes themselves, as ordered by God to the production of their effects.
+_I answer that,_ As is clear from what has been stated above (Q. 22, A. 3; Q. 103, A. 6), Divine Providence produces effects through mediate causes. We can therefore consider the ordering of the effects in two ways. Firstly, as being in God Himself: and thus the ordering of the effects is called Providence. But if we consider this ordering as being in the mediate causes ordered by God to the production of certain effects, thus it has the nature of fate. This is what
+Boethius says (De Consol. iv): "Fate is worked out when Divine
+Providence is served by certain spirits; whether by the soul, or by all nature itself which obeys Him, whether by the heavenly movements of the stars, whether by the angelic power, or by the ingenuity of the demons, whether by some of these, or by all, the chain of fate is forged." Of each of these things we have spoken above (A. 1; Q. 104, A. 2; Q. 110, A. 1; Q. 113; Q. 114). It is therefore manifest that fate is in the created causes themselves, as ordered by God to the production of their effects.
 
 Reply Obj. 1: The ordering itself of second causes, which Augustine (De Civ. Dei v, 8) calls the "series of causes," has not the nature of fate, except as dependent on God. Wherefore the Divine power or will can be called fate, as being the cause of fate. But essentially fate is the very disposition or "series," i.e. order, of second causes.
 
@@ -16973,7 +17315,8 @@ THIRD ARTICLE [I, Q. 116, Art. 3]
 
 Whether Fate Is Unchangeable?
 
-Objection 1: It seems that fate is not unchangeable. For Boethius says (De Consol. iv): "As reasoning is to the intellect, as the begotten is to that which is, as time to eternity, as the circle to its centre; so is the fickle chain of fate to the unwavering simplicity of Providence."
+Objection 1: It seems that fate is not unchangeable. For Boethius says (De Consol. iv): "As reasoning is to the intellect, as the begotten is to that which is, as time to eternity, as the circle to its centre; so is the fickle chain of fate to the unwavering simplicity of
+Providence."
 
 Obj. 2: Further, the Philosopher says (Topic. ii, 7): "If we be moved, what is in us is moved." But fate is a "disposition inherent to changeable things," as Boethius says (De Consol. iv). Therefore fate is changeable.
 
@@ -16994,7 +17337,8 @@ FOURTH ARTICLE [I, Q. 116, Art. 4]
 
 Whether All Things Are Subject to Fate?
 
-Objection 1: It seems that all things are subject to fate. For Boethius says (De Consol. iv): "The chain of fate moves the heaven and the stars, tempers the elements to one another, and models them by a reciprocal transformation. By fate all things that are born into the world and perish are renewed in a uniform progression of offspring and seed." Nothing therefore seems to be excluded from the domain of fate.
+Objection 1: It seems that all things are subject to fate. For
+Boethius says (De Consol. iv): "The chain of fate moves the heaven and the stars, tempers the elements to one another, and models them by a reciprocal transformation. By fate all things that are born into the world and perish are renewed in a uniform progression of offspring and seed." Nothing therefore seems to be excluded from the domain of fate.
 
 Obj. 2: Further, Augustine says (De Civ. Dei v, 1) that fate is something real, as referred to the Divine will and power. But the Divine will is cause of all things that happen, as Augustine says (De Trin. iii, 1 seqq.). Therefore all things are subject to fate.
 
@@ -17012,7 +17356,8 @@ Reply Obj. 3: Although all creatures are in some way changeable, yet some of the
 
 QUESTION 117
 
-OF THINGS PERTAINING TO THE ACTION OF MAN (In Four Articles)
+OF THINGS PERTAINING TO THE ACTION OF MAN
+(In Four Articles)
 
 We have next to consider those things which pertain to the action of man, who is composed of a created corporeal and spiritual nature. In the first place we shall consider that action (in general) and secondly in regard to the propagation of man from man. As to the first, there are four points of inquiry:
 
@@ -17049,7 +17394,8 @@ Besides this, there is the opinion of the Platonists, who held that our souls ar
 We must therefore decide the question differently, by saying that the teacher causes knowledge in the learner, by reducing him from potentiality to act, as the Philosopher says (Phys. viii, 4). In order to make this clear, we must observe that of effects proceeding from an exterior principle, some proceed from the exterior principle alone; as the form of a house is caused to be in matter by art alone: whereas other effects proceed sometimes from an exterior principle, sometimes from an interior principle: thus health is caused in a sick man, sometimes by an exterior principle, namely by the medical art, sometimes by an interior principle as when a man is healed by the force of nature. In these latter effects two things must be noticed.
 First, that art in its work imitates nature for just as nature heals a man by alteration, digestion, rejection of the matter that caused the sickness, so does art. Secondly, we must remark that the exterior principle, art, acts, not as principal agent, but as helping the principal agent, but as helping the principal agent, which is the interior principle, by strengthening it, and by furnishing it with instruments and assistance, of which the interior principle makes use in producing the effect. Thus the physician strengthens nature, and employs food and medicine, of which nature makes use for the intended end.
 
-Now knowledge is acquired in man, both from an interior principle, as is clear in one who procures knowledge by his own research; and from an exterior principle, as is clear in one who learns (by instruction). For in every man there is a certain principle of knowledge, namely the light of the active intellect, through which certain universal principles of all the sciences are naturally understood as soon as proposed to the intellect. Now when anyone applies these universal principles to certain particular things, the memory or experience of which he acquires through the senses; then by his own research advancing from the known to the unknown, he obtains knowledge of what he knew not before. Wherefore anyone who teaches, leads the disciple from things known by the latter, to the knowledge of things previously unknown to him; according to what the Philosopher says (Poster. i, 1): "All teaching and all learning proceed from previous knowledge."
+Now knowledge is acquired in man, both from an interior principle, as is clear in one who procures knowledge by his own research; and from an exterior principle, as is clear in one who learns (by instruction). For in every man there is a certain principle of knowledge, namely the light of the active intellect, through which certain universal principles of all the sciences are naturally understood as soon as proposed to the intellect. Now when anyone applies these universal principles to certain particular things, the memory or experience of which he acquires through the senses; then by his own research advancing from the known to the unknown, he obtains knowledge of what he knew not before. Wherefore anyone who teaches, leads the disciple from things known by the latter, to the knowledge of things previously unknown to him; according to what the
+Philosopher says (Poster. i, 1): "All teaching and all learning proceed from previous knowledge."
 
 Now the master leads the disciple from things known to knowledge of the unknown, in a twofold manner. Firstly, by proposing to him certain helps or means of instruction, which his intellect can use for the acquisition of science: for instance, he may put before him certain less universal propositions, of which nevertheless the disciple is able to judge from previous knowledge: or he may propose to him some sensible examples, either by way of likeness or of opposition, or something of the sort, from which the intellect of the learner is led to the knowledge of truth previously unknown.
 Secondly, by strengthening the intellect of the learner; not, indeed, by some active power as of a higher nature, as explained above (Q. 106, A. 1; Q. 111, A. 1) of the angelic enlightenment, because all human intellects are of one grade in the natural order; but inasmuch as he proposes to the disciple the order of principles to conclusions, by reason of his not having sufficient collating power to be able to draw the conclusions from the principles. Hence the Philosopher says (Poster. i, 2) that "a demonstration is a syllogism that causes knowledge." In this way a demonstrator causes his hearer to know.
@@ -17082,7 +17428,8 @@ _I answer that,_ As stated above (Q. 107, A. 2), the inferior angels can indeed 
 
 Reply Obj. 1: Augustine (Gen. ad lit. v, 19) thus explains this passage of the Apostle, who in the preceding verses says: "To me, the least of all the saints, is given this grace . . . to enlighten all men, that they may see what is the dispensation of the mystery which hath been hidden from eternity in God. Hidden, yet so that the multiform wisdom of God was made known to the principalities and powers in the heavenly places--that is, through the Church." As though he were to say: This mystery was hidden from men, but not from the Church in heaven, which is contained in the principalities and powers who knew it "from all ages, but not before all ages: because the Church was at first there, where after the resurrection this Church composed of men will be gathered together."
 
-It can also be explained otherwise that "what is hidden, is known by the angels, not only in God, but also here where when it takes place and is made public," as Augustine says further on (Gen. ad lit. v, 19). Thus when the mysteries of Christ and the Church were fulfilled by the apostles, some things concerning these mysteries became apparent to the angels, which were hidden from them before. In this way we can understand what Jerome says (Comment. in Ep. ad Eph.)--that from the preaching of the apostles the angels learned certain mysteries; that is to say, through the preaching of the apostles, the mysteries were realized in the things themselves: thus by the preaching of Paul the Gentiles were converted, of which mystery the Apostle is speaking in the passage quoted.
+It can also be explained otherwise that "what is hidden, is known by the angels, not only in God, but also here where when it takes place and is made public," as Augustine says further on (Gen. ad lit. v, 19). Thus when the mysteries of Christ and the Church were fulfilled by the apostles, some things concerning these mysteries became apparent to the angels, which were hidden from them before. In this way we can understand what Jerome says (Comment. in Ep. ad
+Eph.)--that from the preaching of the apostles the angels learned certain mysteries; that is to say, through the preaching of the apostles, the mysteries were realized in the things themselves: thus by the preaching of Paul the Gentiles were converted, of which mystery the Apostle is speaking in the passage quoted.
 
 Reply Obj. 2: The apostles were instructed immediately by the Word of God, not according to His Divinity, but according as He spoke in His human nature. Hence the argument does not prove.
 
@@ -17136,7 +17483,8 @@ Reply Obj. 2: As Augustine (De Civ. Dei x, 11) and Chrysostom (Hom. xxviii in Ma
 
 QUESTION 118
 
-OF THE PRODUCTION OF MAN FROM MAN AS TO THE SOUL (In Three Articles)
+OF THE PRODUCTION OF MAN FROM MAN AS TO THE SOUL
+(In Three Articles)
 
 We next consider the production of man from man: first, as to the soul; secondly, as to the body.
 
@@ -17213,7 +17561,8 @@ Reply Obj. 1: In the passage quoted, the part is put instead of the whole, the s
 
 Reply Obj. 2: Some say that the vital functions observed in the embryo are not from its soul, but from the soul of the mother; or from the formative power of the semen. Both of these explanations are false; for vital functions such as feeling, nourishment, and growth cannot be from an extrinsic principle. Consequently it must be said that the soul is in the embryo; the nutritive soul from the beginning, then the sensitive, lastly the intellectual soul.
 
-Therefore some say that in addition to the vegetative soul which existed first, another, namely the sensitive, soul supervenes; and in addition to this, again another, namely the intellectual soul. Thus there would be in man three souls of which one would be in potentiality to another. This has been disproved above (Q. 76, A. 3).
+Therefore some say that in addition to the vegetative soul which existed first, another, namely the sensitive, soul supervenes; and in addition to this, again another, namely the intellectual soul. Thus there would be in man three souls of which one would be in potentiality to another. This has been disproved above (Q. 76,
+A. 3).
 
 Therefore others say that the same soul which was at first merely vegetative, afterwards through the action of the seminal power, becomes a sensitive soul; and finally this same soul becomes intellectual, not indeed through the active seminal power, but by the power of a higher agent, namely God enlightening (the soul) from without. For this reason the Philosopher says that the intellect comes from without. But this will not hold. First, because no substantial form is susceptible of more or less; but addition of greater perfection constitutes another species, just as the addition of unity constitutes another species of number. Now it is not possible for the same identical form to belong to different species.
 Secondly, because it would follow that the generation of an animal would be a continuous movement, proceeding gradually from the imperfect to the perfect, as happens in alteration. Thirdly, because it would follow that the generation of a man or an animal is not generation simply, because the subject thereof would be a being in act. For if the vegetative soul is from the beginning in the matter of offspring, and is subsequently gradually brought to perfection; this will imply addition of further perfection without corruption of the preceding perfection. And this is contrary to the nature of generation properly so called. Fourthly, because either that which is caused by the action of God is something subsistent: and thus it must needs be essentially distinct from the pre-existing form, which was non-subsistent; and we shall then come back to the opinion of those who held the existence of several souls in the body--or else it is not subsistent, but a perfection of the pre-existing soul: and from this it follows of necessity that the intellectual soul perishes with the body, which cannot be admitted.
@@ -17254,7 +17603,8 @@ Reply Obj. 3: That the soul remains without the body is due to the corruption of
 
 QUESTION 119
 
-OF THE PROPAGATION OF MAN AS TO THE BODY (In Two Articles)
+OF THE PROPAGATION OF MAN AS TO THE BODY
+(In Two Articles)
 
 We now consider the propagation of man, as to the body. Concerning this there are two points of inquiry:
 
@@ -17308,7 +17658,8 @@ Again, since what is generated from food is united to, by mixing with, the body 
 
 It must therefore be said that this distinction of the Philosopher is not of different kinds of flesh, but of the same flesh considered from different points of view. For if we consider the flesh according to the species, that is, according to that which is formed therein, thus it remains always: because the nature of flesh always remains together with its natural disposition. But if we consider flesh according to matter, then it does not remain, but is gradually destroyed and renewed: thus in the fire of a furnace, the form of fire remains, but the matter is gradually consumed, and other matter is substituted in its place.
 
-Reply Obj. 3: The "radical humor" is said to comprise whatever the virtue of the species is founded on. If this be taken away it cannot be renewed; as when a man's hand or foot is amputated. But the "nutritive humor" is that which has not yet received perfectly the specific nature, but is on the way thereto; such is the blood, and the like. Wherefore if such be taken away, the virtue of the species remains in its root, which is not destroyed.
+Reply Obj. 3: The "radical humor" is said to comprise whatever the virtue of the species is founded on. If this be taken away it cannot be renewed; as when a man's hand or foot is amputated. But the
+"nutritive humor" is that which has not yet received perfectly the specific nature, but is on the way thereto; such is the blood, and the like. Wherefore if such be taken away, the virtue of the species remains in its root, which is not destroyed.
 
 Reply Obj. 4: Every virtue of a passible body is weakened by continuous action, because such agents are also patient. Therefore the transforming virtue is strong at first so as to be able to transform not only enough for the renewal of what is lost, but also for growth. Later on it can only transform enough for the renewal of what is lost, and then growth ceases. At last it cannot even do this; and then begins decline. In fine, when this virtue fails altogether, the animal dies. Thus the virtue of wine that transforms the water added to it, is weakened by further additions of water, so as to become at length watery, as the Philosopher says by way of example (De Gener. i, 5).
 

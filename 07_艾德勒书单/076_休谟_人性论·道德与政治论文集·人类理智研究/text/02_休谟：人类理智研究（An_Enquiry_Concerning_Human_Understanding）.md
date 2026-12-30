@@ -15,7 +15,8 @@ src_sha256: "9a163b72e531024fdd827d55492d9c1d12a6bd824c0a29e183cebb1611581167"
 
 # 休谟：人类理智研究（An Enquiry Concerning Human Understanding）
 
-Produced by Jonathan Ingram and Project Gutenberg Distributed Proofreaders
+Produced by Jonathan Ingram and Project Gutenberg
+Distributed Proofreaders
 
 AN ENQUIRY CONCERNING HUMAN UNDERSTANDING.
 
@@ -25,7 +26,8 @@ Extracted from:
 Enquiries Concerning the Human Understanding, and Concerning the
 Principles of Morals, By David Hume.
 
-Reprinted from The Posthumous Edition of 1777, and Edited with Introduction, Comparative Tables of Contents, and Analytical Index by L.A. Selby-Bigge, M.A., Late Fellow of University College, Oxford.
+Reprinted from The Posthumous Edition of 1777, and Edited with
+Introduction, Comparative Tables of Contents, and Analytical Index by L.A. Selby-Bigge, M.A., Late Fellow of University College, Oxford.
 
 Second Edition, 1902
 

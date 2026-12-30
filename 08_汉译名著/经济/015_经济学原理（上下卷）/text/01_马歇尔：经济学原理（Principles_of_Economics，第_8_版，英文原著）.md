@@ -39,7 +39,8 @@ THE MACMILLAN COMPANY
 
 1920
 
-PREFACE TO THE EIGHTH EDITION*
+PREFACE TO
+THE EIGHTH EDITION*
 
 This edition is a reprint of the seventh, which was almost a reprint of the sixth, the only changes being in small matters of detail: the Preface is almost the same as in the seventh edition.
 
@@ -47,7 +48,8 @@ It is now thirty years since the first edition of this volume implied a promise 
 
 Industry and Trade , published in 1919, is in effect a continuation of the present volume. b A third (on Trade, Finance and the Industrial Future) is far advanced. The three volumes are designed to deal with all the chief problems of economics, so far as the writer’s power extends.
 
-The present volume therefore remains as a general introduction to the study of economic science; similar in some respects, though not in all, to that of volumes on Foundations (1 Grundlagen ), which Roscher and some other economists have put in the forefront of groups of semi-independent volumes on economics. It avoids such special topics as currency and the organization of markets ; and, in regard to such matters as the
+The present volume therefore remains as a general introduction to the study of economic science; similar in some respects, though not in all, to that of volumes on Foundations
+(1 Grundlagen ), which Roscher and some other economists have put in the forefront of groups of semi-independent volumes on economics. It avoids such special topics as currency and the organization of markets ; and, in regard to such matters as the
 
 xii
 
@@ -74,12 +76,14 @@ xiv
 
 PREFACE TO THE EIGHTH EDITION
 
-In the second stage more forces are released from the hypothetical slumber that had been imposed on them : changes in the conditions of demand for and supply of particular groups of commodities come into play; and their complex mutual interactions begin to be observed. Gradually the area of the dynamical problem becomes larger ; the area covered by provisional statical assumptions becomes smaller; and at last is reached the great central problem of the Distribution of the National Dividend among a vast number of different agents of production. Meanwhile the dynamical principle of “ Substitution” is seen ever at work, causing the demand for, and the supply of, any one set of agents of production to be influenced through indirect channels by the movements of demand and supply in relation to other agents, even though situated in far remote fields of industry.
+In the second stage more forces are released from the hypothetical slumber that had been imposed on them : changes in the conditions of demand for and supply of particular groups of commodities come into play; and their complex mutual interactions begin to be observed. Gradually the area of the dynamical problem becomes larger ; the area covered by provisional statical assumptions becomes smaller; and at last is reached the great central problem of the Distribution of the
+National Dividend among a vast number of different agents of production. Meanwhile the dynamical principle of “ Substitution” is seen ever at work, causing the demand for, and the supply of, any one set of agents of production to be influenced through indirect channels by the movements of demand and supply in relation to other agents, even though situated in far remote fields of industry.
 
 The main concern of economics is thus with human beings who are impelled, for good and evil, to change and progress.
 Fragmentary statical hypotheses are used as temporary auxiliaries to dynamical — or rather biological — conceptions: but the central idea of economics, even when its Foundations alone are under discussion, must be that of living force and movement.
 
-There have been stages in social history in which the special features of the income yielded by the ownership of land have dominated human relations: and perhaps they may again assert a pre-eminence. But in the present age, the opening out of new countries, aided by low transport charges on land and sea, has almost suspended the tendency to Diminishing Return, in that sense in which the term was used by Malthus and Ricardo, when the English labourers’ weekly wages were often less than the price of half a bushel of good wheat. And yet, if the growth of population should continue for very long even at a quarter of its present rate, the aggregate rental values of land for all its uses (assumed to be as free as now from restraint
+There have been stages in social history in which the special features of the income yielded by the ownership of land have dominated human relations: and perhaps they may again assert a pre-eminence. But in the present age, the opening out of new countries, aided by low transport charges on land and sea, has almost suspended the tendency to Diminishing
+Return, in that sense in which the term was used by Malthus and Ricardo, when the English labourers’ weekly wages were often less than the price of half a bushel of good wheat. And yet, if the growth of population should continue for very long even at a quarter of its present rate, the aggregate rental values of land for all its uses (assumed to be as free as now from restraint
 
 xv
 
@@ -101,11 +105,13 @@ PREFACE TO THE EIGHTH EDITION
 
 nature of the material will allow, those methods of the science of small increments (commonly called the differential calculus) to which man owes directly or indirectly the greater part of the control that he has obtained in recent times over physical nature. It is still in its infancy; it has no dogmas, and no standard of orthodoxy. It has not yet had time to obtain a perfectly settled terminology; and some differences as to the best use of terms and other subordinate matters are but a sign of healthy life. In fact however there is a remarkable harmony and agreement on essentials among those who are working constructively by the new method ; and especially among such of them as have served an apprenticeship in the simpler and more definite, and therefore more advanced, problems of physics. Ere another generation has passed, its dominion over that limited but important field of economic inquiry to which it is appropriate will probably be no longer in dispute.
 
-My wife has aided and advised me at every stage of successive editions of this volume. Each one of them owes a great deal to her suggestions, her care, and her judgment. Dr Keynes and Mr L. L. Price read through the proofs of the first edition and helped me greatly ;and Mr A. W. Flux also has done much for me. Among the many who have helped me on special points, in some cases in regard to more than one edition, I would specially mention Professors Ashley, Cannan, Edgeworth, Haverfield, Pigou and Taussig; Dr Berry, Mr C. R. Fay, and the late Professor Sidgwick.
+My wife has aided and advised me at every stage of successive editions of this volume. Each one of them owes a great deal to her suggestions, her care, and her judgment. Dr Keynes and Mr L. L. Price read through the proofs of the first edition and helped me greatly ;and Mr A. W. Flux also has done much for me. Among the many who have helped me on special points, in some cases in regard to more than one edition, I would specially mention Professors Ashley, Cannan, Edgeworth,
+Haverfield, Pigou and Taussig; Dr Berry, Mr C. R. Fay, and the late Professor Sidgwick.
 
 Balliol Croft
 
-6 Madinglet Road, Cambridge October 1 Q20
+6 Madinglet Road, Cambridge
+October 1 Q20
 
 XVII
 
@@ -458,7 +464,8 @@ Overworked and undertaught, weary and careworn, without quiet and without leisur
 
 Although then some of the evils which_commonly go with May we not poverty are not its necessary consequences; yet, broadly °he wief speaking, “the destruction of the poor is their poverty,” and that the study of the causes of poverty is the study of the causes ^oMsary* of the degradation of a large part of mankind.
 
-§2. Slavery was regarded by Aristotle as an ordinance of nature, and so probably was it by the slaves themselves in olden time. The dignity of man was proclaimed by the Christian religion: it has been asserted with increasing vehemence during the last hundred years : but, only through the spread of education during quite recent times, are we beginning to feel the full import of the phrase. Now at last we are setting ourselves seriously to inquire whether it is necessary that there should be any so-called “lower classes” at all: that is, whether there need be large numbers of people doomed from their birth to hard work in order to provide for others the requisites of a refined and cultured life; while they themselves are prevented by their poverty and toil from having any share or part in that life.
+§2. Slavery was regarded by Aristotle as an ordinance of nature, and so probably was it by the slaves themselves in olden time. The dignity of man was proclaimed by the
+Christian religion: it has been asserted with increasing vehemence during the last hundred years : but, only through the spread of education during quite recent times, are we beginning to feel the full import of the phrase. Now at last we are setting ourselves seriously to inquire whether it is necessary that there should be any so-called “lower classes” at all: that is, whether there need be large numbers of people doomed from their birth to hard work in order to provide for others the requisites of a refined and cultured life; while they themselves are prevented by their poverty and toil from having any share or part in that life.
 
 The hope that poverty and ignorance may gradually be extinguished, derives indeed much support from the steady progress of the working classes during the a nineteenth century.
 
@@ -492,7 +499,8 @@ ECONOMICS IS A MODERN SCIENCE
 
 adapted to the conditions of backward races. But unity in substance, underlying many varieties of form, is not easy to detect; and changes in form have had the effect of making writers in all ages profit less than they otherwise might have done by the work of their predecessors.
 
-The economic conditions of modern, life, though more complex, are in many ways more definite than those of earlier times. Business is more clearly marked off from other concerns; the rights of individuals as against others and as against the community are more sharply defined; and above all the emancipation from custom, and the growth of free activity, of constant forethought and restless enterprise, have given a new precision and a new prominence to the “causes that govern the relative values of different things and different kinds of labour.
+The economic conditions of modern, life, though more complex, are in many ways more definite than those of earlier times. Business is more clearly marked off from other concerns; the rights of individuals as against others and as against the community are more sharply defined; and above all the emancipation from custom, and the growth of free activity, of constant forethought and restless enterprise, have given a new precision and a new prominence to the
+“causes that govern the relative values of different things and different kinds of labour.
 
 §4. It is often said that the modern forms of industrial life are distinguished from the earlier by being more competitive. But this account is not quite satisfactory. The strict meaning of competition seems to be the racing of one person against another, with special reference to bidding for the sale or purchase of anything. This kind of racing b is no doubt both more intense and more widely extended than it used to be : but it is only a secondary, and one might almost say, an accidental consequence from the fundamental characteristics of modern industrial life.
 
@@ -572,7 +580,9 @@ Economic
 
 Freedom.
 
-Rough sketches of the growth of economic freedom and of economic science are transferred from this Book to Appendices A and B.
+Rough sketches of the growth of economic freedom and of economic science are transferred from this
+Book to Appendices
+A and B.
 
 The
 
@@ -582,7 +592,8 @@ economic
 
 freedom.
 
-which indicates the undisputed fact that modern business and industry are characterized by more self-reliant habits, more forethought, more deliberate and free choice. There is not any one term adequate for this purpose: but Freedom of Industry and Enterprise , or more shortly, Economic Freedom , points in the right direction ; and it may be used in the absence of a better. 8 Of course this deliberate and free choice may lead to a certain departure from individual freedom when co-operation or combination seems to offer the best route to the desired end. The questions how far these deliberate forms of association are likely to destroy the freedom in which they had their origin and how far they are likely to be conducive to the public weal, b lie beyond the scope of the present volume 1 .
+which indicates the undisputed fact that modern business and industry are characterized by more self-reliant habits, more forethought, more deliberate and free choice. There is not any one term adequate for this purpose: but Freedom of Industry and Enterprise , or more shortly, Economic
+Freedom , points in the right direction ; and it may be used in the absence of a better. 8 Of course this deliberate and free choice may lead to a certain departure from individual freedom when co-operation or combination seems to offer the best route to the desired end. The questions how far these deliberate forms of association are likely to destroy the freedom in which they had their origin and how far they are likely to be conducive to the public weal, b lie beyond the scope of the present volume 1 .
 
 § c 5. d This introductory chapter was followed in earlier editions by two short sketches : the one related to the growth of free enterprise and generally of economic freedom, and the other to the growth of economic science. They have no claim to be systematic histories, however compressed; they aim only at indicating some landmarks on the routes by which economic structure and economic thought have travelled to their present position. They are now transferred to Appendices A and B at the end of this volume, partly because their full drift can best be seen after some acquaintance has been made with the subject-matter of economics; and partly because in the twenty years, which have elapsed since they were first written, public opinion as to the position which the study of economic and social science should hold in a liberal education has greatly developed. There is less need now than formerly to insist that the economic problems of the present generation derive much of their subject-matter from technical and social changes that are of recent date, and that their form as well as their urgency assume throughout the effective economic freedom of the mass of the people.
 
@@ -600,7 +611,8 @@ And yet the time at which free enterprise was showing itself in an unnaturally h
 
 h Si
 
-The early roughness of economic free dom in England.
+The early roughness of economic free dom in
+England.
 
 The
 
@@ -615,9 +627,11 @@ INTRODUCTION
 I, i, 5 s which economists were most lavish in their praises of it.
 This was partly because they saw clearly, what we of this generation have in a great measure forgotten, the cruelty of the yoke of custom and rigid ordinance which it had displaced ; and partly because the general tendency of Englishmen at the time was to hold that freedom in all matters, political and social, was worth having at every cost except the loss of security. But partly also it was that the productive forces which free enterprise was giving o the nation were the only means by which “it could offer a successful resistance to Napoleon. Economists therefore treated free enterprise not indeed as an unmixed good, but as a less evil than such regulation as was practicable at the time.
 
-Adhering to the lines of thought that had been started chiefly by mediaeval traders, and continued by French and English philosophers in the latter half of the eighteenth century, Ricardo and his followers developed a theory of the action of free enterprise (or, as they said, free competition), which contained many truths, that will be probably important so long as the world exists. Their work was wonderfully complete within the narrow area which it covered. But much of the best of it consists of problems relating to rent and the value of corn : — problems on the solution of which the fate of England just then seemed to depend; but many of which, in the particular form in which they were worked out by Ricardo, have very little direct bearing on the present state of things.
+Adhering to the lines of thought that had been started chiefly by mediaeval traders, and continued by French and
+English philosophers in the latter half of the eighteenth century, Ricardo and his followers developed a theory of the action of free enterprise (or, as they said, free competition), which contained many truths, that will be probably important so long as the world exists. Their work was wonderfully complete within the narrow area which it covered. But much of the best of it consists of problems relating to rent and the value of corn : — problems on the solution of which the fate of England just then seemed to depend; but many of which, in the particular form in which they were worked out by Ricardo, have very little direct bearing on the present state of things.
 
-A good deal of the rest of their work was narrowed by its regarding too exclusively the peculiar condition of England at that time; and this narrowness has caused a reaction. So that now, when more experience, more leisure, and greater material resources have enabled us to bring free enterprise somewhat under control, to diminish its power of doing evil and increase its power of doing good, there is growing up among many economists a sort of spite against it. b Some even incline to exaggerate its evils, and attribute to it the ignorance and suffering, which are the results either of tyranny and oppression in past ages, or of the misunderstanding and mismanagement of economic freedom.
+A good deal of the rest of their work was narrowed by its regarding too exclusively the peculiar condition of
+England at that time; and this narrowness has caused a reaction. So that now, when more experience, more leisure, and greater material resources have enabled us to bring free enterprise somewhat under control, to diminish its power of doing evil and increase its power of doing good, there is growing up among many economists a sort of spite against it. b Some even incline to exaggerate its evils, and attribute to it the ignorance and suffering, which are the results either of tyranny and oppression in past ages, or of the misunderstanding and mismanagement of economic freedom.
 
 12
 
@@ -775,7 +789,8 @@ however some special difficulties, the study of which must be postponed.
 
 §4. "Here, as elsewhere, we must bear in mind that the desire to make money does not itself necessarily proceed from motives of a low order, even when it is to be spent on oneself. Money is a means towards ends, and if the ends are noble, the desire for the means is not ignoble. The lad who works hard and saves all he can, in order to be able to pay his way afterwards at a University, is eager for money; but his eagerness is not ignoble. In short, money is general purchasing power, and is sought as a means to all kinds of ends, high as well as low, spiritual as well as material 1 .
 
-b Thus though it is true that “money” or “general purchasing power” or “command over material wealth”, is the centre around which economic science clusters; this is so, not because money or material wealth is regarded as the main aim of human effort, nor even as affording the main subjectmatter for the study of the economist, but because in this world of ours it is the one convenient means of measuring human motive on a large scale. If the older economists had made this clear, they would have escaped many grievous misrepresentations ; and the splendid teachingsof Carlyleand Ruskin as to the right aims of human endeavour and the right uses of wealth, would not then have been marred by bitter attacks on economics, based on the mistaken belief that that science had no concern with any motive except the selfish desire for wealth, or even that it inculcated a policy of sordid selfishness 2 .'
+b Thus though it is true that “money” or “general purchasing power” or “command over material wealth”, is the centre around which economic science clusters; this is so, not because money or material wealth is regarded as the main aim of human effort, nor even as affording the main subjectmatter for the study of the economist, but because in this world of ours it is the one convenient means of measuring human motive on a large scale. If the older economists had made this clear, they would have escaped many grievous misrepresentations ; and the splendid teachingsof Carlyleand
+Ruskin as to the right aims of human endeavour and the right uses of wealth, would not then have been marred by bitter attacks on economics, based on the mistaken belief that that science had no concern with any motive except the selfish desire for wealth, or even that it inculcated a policy of sordid selfishness 2 .'
 
 The desire d Again, when the motive to a man’s action is spoken of as
 
@@ -883,7 +898,8 @@ l» n, §7 brought to the test of exact and well-ascertained knowledge; if it is
 
 CHAPTER III'
 
-ECONOMIC GENERALIZATIONS OR LAWS b
+ECONOMIC GENERALIZATIONS
+OR LAWS b
 
 §i. c It is the business of economics, as of almost every other science, to collect facts, to arrange and interpret them, and to draw inferences from them. “Observation and description, definition and classification are the preparatory activities. But what we desire to reach thereby is a knowledge of the interdependence of economic phenomena.. . . Induction and deduction are both needed for scientific thought as the right and left foot are both needed for walking 1 .” d The methods required for this twofold work are not peculiar to economics; they are the common property of all sciences.
 All the devices for the discovery of the relations between cause and effect, which are described in treatises on scientific method, have to be used in their turn by the economist: there is not any one method of investigation which can properly be called the method of economics; but every method must be made serviceable in its proper place,® f either singly or in combination with others. And as the number of combinations that can be made on the chess-board, is so great that probably no two games exactly alike were ever played; so no two games which the student plays with nature to wrest from her her hidden truths, which were worth playing at all, ever made use of quite the same methods in quite the same way.
@@ -966,7 +982,8 @@ number of narrower laws, which have been shown to be
 
 special instances of it.
 
-In so far as this is done by any science, a student of it can in certain cases say with authority greater than his own (greater perhaps than that of any thinker, however able, who
+In so far as this is done by any science, a student of it can in certain cases say with authority greater than his own
+(greater perhaps than that of any thinker, however able, who
 
 LAWS OF PHYSICAL SCIENCE VARY IN PRECISION
 
@@ -1024,7 +1041,9 @@ d Economic laws, or statements of economic tendencies, are those social laws whi
 
 'There is thus no hard and sharp line of division between those social laws which are, and those which are not, to be regarded also as economic laws. For there is a continuous gradation from social laws concerned almost exclusively with motives that can be measured by price, to social laws in which such motives have little place; and which are therefore generally as much less precise and exact than economic laws, as those are than the laws of the more exact physical sciences.
 
-Corresponding to the substantive “law” is the adjective/ “legal”. But this term is used only in connection with “law” in the sense of an ordinance of government; not in
+Corresponding to the substantive “law” is the adjective/
+“legal”. But this term is used only in connection with
+“law” in the sense of an ordinance of government; not in
 
 1 f The relation of “natural and economic laws’*, is exhaustively discussed by Neumann {Zeitsckrift fiir die gesamte Staatsnvissenschaft, 1892) who concludes (p. 464) that there is no other word than Law ( Gesetz ) to express those statements of tendency, which play so important a part in natural as well as economic science.
 See also Wagner (Grundlegung, §§86-91).
@@ -1065,7 +1084,8 @@ ECONOMIC GENERALIZATIONS OR LAWS
 
 connection with “law” the sense of a statement of relation between cause and effect. The adjective used for this purpose is derived from “norma”, a term which is nearly equivalent to “law”, and might perhaps with advantage be substituted for it in scientific discussions. And following our definition of an economic law, we may say that the course of action which may be expected under certain conditions from the members of an industrial group is the normal action of the members of that group “relatively to those conditions.
 
-b This use of the term Normal has been misunderstood; and it may be well to say something as to the unity in difference which underlies various uses of the term. When we talk of a Good man or a Strong man, we refer to excellence or strength of those particular physical mental or moral qualities which are indicated in the context. A strong judge has seldom the same qualities as a strong rower ; a good jockey is not always of exceptional virtue. In the same way every use of the term normal implies the predominance of certain tendencies which appear likely to be more or less steadfast and persistent in their action over those which are relatively exceptional and intermittent. Illness is an abnormal condition of man: but a long life passed without any illness is abnormal.
+b This use of the term Normal has been misunderstood; and it may be well to say something as to the unity in difference which underlies various uses of the term. When we talk of a
+Good man or a Strong man, we refer to excellence or strength of those particular physical mental or moral qualities which are indicated in the context. A strong judge has seldom the same qualities as a strong rower ; a good jockey is not always of exceptional virtue. In the same way every use of the term normal implies the predominance of certain tendencies which appear likely to be more or less steadfast and persistent in their action over those which are relatively exceptional and intermittent. Illness is an abnormal condition of man: but a long life passed without any illness is abnormal.
 During the melting of the snows, the Rhine rises above its normal level: but in a cold dry spring when it is less than usual above that normal level, it may be said to be abnormally low (for that time of year). In all these cases normal results are those which may be expected as the outcome of those tendencies which the context suggests; or, in other words, which are in accordance with those “ statements of tendency ”, those Laws or Norms, which are appropriate to the context.
 
 This is the point of view from which it is said that normal economic action is that which may be expected in the long run under certain conditions (provided those conditions are persistent) from the members of an industrial group. It is normal that bricklayers in most parts of England are willing to work for 10 d. an hour, but refuse to work for 7 d. In Johannesburg it may be normal that a bricklayer should refuse work at much less than ,£1 a day. The
@@ -1074,14 +1094,16 @@ This is the point of view from which it is said that normal economic action is t
 
 RELATIVITV OF THE TERM NORMAt
 
-normal price of bona fide fresh laid eggs may be taken to be a penny when nothing is said as to the time of the year: and yet threepence may be the normal price in town during January; and twopence may be an abnormally low price then, caused by “unseasonable” warmth.
+normal price of bona fide fresh laid eggs may be taken to be a penny when nothing is said as to the time of the year: and yet threepence may be the normal price in town during
+January; and twopence may be an abnormally low price then, caused by “unseasonable” warmth.
 
 “Another misunderstanding to be guarded against arises from the notion that only those economic results are normal, which are due to the undisturbed action of b free competition.
 But the term has often to be applied to conditions in which perfectly free competition does not exist, and can hardly even be supposed to exist; and even where free competition is most dominant, the normal conditions of every facet and tendency will include vital elements that are not a part of competition nor even akin to it. Thus, for instance, the normal arrangement of many transactions in retail and wholesale trade, and on Stock and Cotton Exchanges, rests on the asumption that verbal contracts, made without witnesses, will be honourably discharged; and in countries in which this assumption cannot legitimately be made, some parts of the Western doctrine of normal value are inapplicable.
 Again, the prices of various Stock Exchange securities are affected “normally” by the patriotic feelings not only of the ordinary purchasers, but of the brokers themselves : and so on.
 
 'Lastly it is sometimes erroneously supposed that normal action in economics is that which is right morally. But that is to be understood only when the context implies that the action is being judged from the ethical point of view.
-When we are considering the facts of the world, as they are, and not as they ought to be, we shall have to regard as “ normal ” to the circumstances in view, much action which we should use our utmost efforts to stop. For instance, the normal condition of many of the very poorest inhabitants of a large town is to be devoid of enterprise, and unwilling tQ avail themselves of the opportunities that may offer for a healthier and less squalid life elsewhere; they have not the strength, physical, mental and moral, required for working their way out of their miserable surroundings. The existence of a considerable supply of labour ready to make match-boxes at a very low rate is normal in the same way that a contortion
+When we are considering the facts of the world, as they are, and not as they ought to be, we shall have to regard as
+“ normal ” to the circumstances in view, much action which we should use our utmost efforts to stop. For instance, the normal condition of many of the very poorest inhabitants of a large town is to be devoid of enterprise, and unwilling tQ avail themselves of the opportunities that may offer for a healthier and less squalid life elsewhere; they have not the strength, physical, mental and moral, required for working their way out of their miserable surroundings. The existence of a considerable supply of labour ready to make match-boxes at a very low rate is normal in the same way that a contortion
 
 35
 
@@ -1108,7 +1130,8 @@ For instance, economics may suggest practical means of substituting capable work
 d Again when “ normar’prices are contrasted with temporary or market prices, the term refers to the dominance in the long run of certain tendencies under given conditions.
 But this raises some difficult questions which may be postponed*.
 
-§5. “It is sometimes said that the laws of economics are “ hypothetical.” Of course, like every other science, it undertakes to study the effects which will be produced by certain causes, not absolutely, but subject to the condition that other things are equal , and that the causes are able to work out their effects undisturbed/ Almost every scientific doctrine, when carefully and formally stated, will be found to contain some proviso to the effect that other things are equal: the action of the causes in question is supposed to be isolated; certain effects are attributed to them, but only on the hypothesis that no cause is permitted to enter except those distinctly allowed for. B It is true however that the condition that time must be allowed for causes to produce their effects is a source of great difficulty in economics. For meanwhile the material on which they work, and perhaps even the causes themselves, may have changed; and the tendencies which are being described will not have a sufficiently “long run” in which to work themselves out fully. This difficulty will occupy our attention later on.
+§5. “It is sometimes said that the laws of economics are
+“ hypothetical.” Of course, like every other science, it undertakes to study the effects which will be produced by certain causes, not absolutely, but subject to the condition that other things are equal , and that the causes are able to work out their effects undisturbed/ Almost every scientific doctrine, when carefully and formally stated, will be found to contain some proviso to the effect that other things are equal: the action of the causes in question is supposed to be isolated; certain effects are attributed to them, but only on the hypothesis that no cause is permitted to enter except those distinctly allowed for. B It is true however that the condition that time must be allowed for causes to produce their effects is a source of great difficulty in economics. For meanwhile the material on which they work, and perhaps even the causes themselves, may have changed; and the tendencies which are being described will not have a sufficiently “long run” in which to work themselves out fully. This difficulty will occupy our attention later on.
 
 1 They are discussed in Book V, especially chapters III and V.
 
@@ -1132,7 +1155,8 @@ But in economics the implied conditions must be emphasized.
 
 CHAPTER IV a
 
-THE ORDER AND AIMS OF ECONOMIC STUDIES'*
+THE ORDER AND AIMS OF
+ECONOMIC STUDIES'*
 
 I, iv, §i § c I. d W e have seen that the economist must be greedy
 
@@ -1206,7 +1230,8 @@ stimulate
 
 the
 
-inquiries of the English economist at the present time, though they do not lie wholly within the range of his science.
+inquiries of the
+English economist at the present time, though they do not lie wholly within the range of his science.
 
 1* »V, §4
 
@@ -1263,7 +1288,8 @@ But his main reliance must be on disciplined imagination;
 through way can be fought out by resolute work. The scientific student of history is hampered by his inability to experiment and even more by the absence of any objective standard to which his estimates of relative proportion can be referred. Such estimates are latent in almost every stage of his argument: he cannot conclude that one cause or group of causes has been overridden by another without making some implicit estimate of their relative weights. And yet it is only by a great effort that he perceives how dependent he is on his own subjective impressions. The economist also is hampered by this difficulty, but in a less degree than other students of man’s action; for indeed he has some share in those advantages which give precision and objectivity to the work of the physicist. So long, at all events, as he is concerned with current and recent events, many of his facts group themselves under classes as to which statements can be made that are definite, and often were approximately accurate numerically: and thus he is at some advantage in seeking for causes and for results which lie below the surface, and are not easily seen ; and in analyzing complex conditions into their elements and in reconstructing a whole out of many elements.
 
 In smaller matters, indeed, simple experience will suggest the unseen. It will, for instance, put people in the way of looking for the harm to strength of character and to family life that comes from ill-considered aid to the thriftless ; even though what is seen on the surface is almost sheer gain.
-But greater effort, a larger range of view, a more powerful exercise of the imagination are needed in tracking the true results of, for instance, many plausible schemes for increasing steadiness of employment. For that purpose it is necessary to have learnt how closely connected are changes in credit, in domestic trade, in foreign trade ^competition, in harvests, in prices; and how all of these affect steadiness of employment for good and for evil. It is necessary to watch how almost every considerable economic event in any part of the Western world affects employment in some trades at least in almost every other part. If we deal only with those causes of unemployment which are near at hand, we are likely to
+But greater effort, a larger range of view, a more powerful exercise of the imagination are needed in tracking the true results of, for instance, many plausible schemes for increasing steadiness of employment. For that purpose it is necessary to have learnt how closely connected are changes in credit, in domestic trade, in foreign trade ^competition, in harvests, in prices; and how all of these affect steadiness of employment for good and for evil. It is necessary to watch how almost every considerable economic event in any part of the
+Western world affects employment in some trades at least in almost every other part. If we deal only with those causes of unemployment which are near at hand, we are likely to
 
 THE NEED FOR PERCEPTION, IMAGINATION AND REASON
 
@@ -1271,7 +1297,8 @@ make no good cure of the evils we see; and we are likely I .nr.&s to cause evils
 
 Again, when by a “standard rule” or any other device wages are kept specially high in any trade, imagination set agoing will try to track the lives of those who are prevented by the standard rule from doing work, of which they are capable, at a price that people are willing to pay for it. Are they pushed up, or are they pushed down? If some are pushed up and some pushed down, as commonly happens, is it the many that are pushed up and the few that are pushed down, or the other way about ? If we look at surface results, we may suppose that it is the many who are pushed up.
 
-But if, by the scientific use of the imagination, we think out all the ways in which prohibitions, whether on Trade Union authority or any other, prevent people from doing their best and earning their best, we shall often conclude that it is the many who have been pushed down, and the few who have been pushed up. Partly under English influence, some Australasian colonies are making bold ventures, which hold out specious promise of greater immediate comfort and ease to the workers. Australasia has indeed a great reserve of borrowing power in her vast landed property : and should the proposed short cuts issue in some industrial decadence, the fall may be slight and temporary. But it is already being urged that England should move on similar lines: and a fall for her would be more serious. What is needed, and what we may hope is coming in the near future, is a larger study of such schemes of the same kind and by the same order of minds as are applied to judging a new design for a battleship with reference to her stability in bad weather. /
+But if, by the scientific use of the imagination, we think out all the ways in which prohibitions, whether on Trade Union authority or any other, prevent people from doing their best and earning their best, we shall often conclude that it is the many who have been pushed down, and the few who have been pushed up. Partly under English influence, some
+Australasian colonies are making bold ventures, which hold out specious promise of greater immediate comfort and ease to the workers. Australasia has indeed a great reserve of borrowing power in her vast landed property : and should the proposed short cuts issue in some industrial decadence, the fall may be slight and temporary. But it is already being urged that England should move on similar lines: and a fall for her would be more serious. What is needed, and what we may hope is coming in the near future, is a larger study of such schemes of the same kind and by the same order of minds as are applied to judging a new design for a battleship with reference to her stability in bad weather. /
 
 In such problems as this it is the purely intellectual, and and he sometimes even the critical faculties, which are most in nfi f. ds demand. But economic studies call for and develop the sympathy, faculty of sympathy, and especially that rare sympathy which enables people to put themselves in the place, not only of their comrades, but also of other classes. This class sympathy
 
@@ -1329,22 +1356,27 @@ and note that the tendency of careful economic study is to tentative, base the r
 
 BOOK II
 
-SOME FUNDAMENTAL NOTIONS*
+SOME FUNDAMENTAL
+NOTIONS*
 
 CHAPTER I b
 
 INTRODUCTORY'
 
-§ d i. We have seen that economics is, on the one side, a Science of Wealth; and, on the other, that part of the Social Science of man’s action in society, which deals with his Efforts to satisfy his Wants, in so far as the efforts and wants are capable of being measured in terms of wealth, or its general representative, i.e. money. We shall be occupied during the greater part of this volume with these wants and efforts ; and with the causes by which the prices that measure the wants are brought into equilibrium with those that measure the efforts. For this purpose we shall have to study in Book III wealth in relation to the diversity of man’s wants, which it has to satisfy; and in Book IV wealth in relation to the diversity of man’s efforts by which it is produced.
+§ d i. We have seen that economics is, on the one side, a Science of Wealth; and, on the other, that part of the
+Social Science of man’s action in society, which deals with his Efforts to satisfy his Wants, in so far as the efforts and wants are capable of being measured in terms of wealth, or its general representative, i.e. money. We shall be occupied during the greater part of this volume with these wants and efforts ; and with the causes by which the prices that measure the wants are brought into equilibrium with those that measure the efforts. For this purpose we shall have to study in Book III wealth in relation to the diversity of man’s wants, which it has to satisfy; and in Book IV wealth in relation to the diversity of man’s efforts by which it is produced.
 
-But in the present Book, we have to inquire which of all the things that are the result of man’s efforts, and are capable of satisfying man’s wants, are to be counted as Wealth; and into what groups or classes these are to be divided. For there is a compact group of terms connected with Wealth itself, and with Capital, the study of each of which throws light on the others; while the study of the whole together is a direct continuation, and in some respects a completion, of that inquiry as to the scope and methods of economics on which we have just been engaged. And, therefore, instead of taking what may seem the more natural
+But in the present Book, we have to inquire which of all the things that are the result of man’s efforts, and are capable of satisfying man’s wants, are to be counted as
+Wealth; and into what groups or classes these are to be divided. For there is a compact group of terms connected with Wealth itself, and with Capital, the study of each of which throws light on the others; while the study of the whole together is a direct continuation, and in some respects a completion, of that inquiry as to the scope and methods of economics on which we have just been engaged. And, therefore, instead of taking what may seem the more natural
 
 4 49 mi
 
 II, tit
 
 Economics regards wealth as .
-satisfying Wants and as the result of Efforts.
+satisfying
+Wants and as the result of
+Efforts.
 
 But it is best to make a preliminary study of wealth itself.
 
@@ -1419,7 +1451,8 @@ CHAPTER II*
 
 II, n, §i
 
-Wealth consists of desirable things or Goods,
+Wealth consists of desirable things or
+Goods,
 
 Material
 
@@ -1439,7 +1472,8 @@ WEALTH*
 
 d In the absence of any short term in common use to represent all desirable things, or things that satisfy human wants, we may use the term Goods for that purpose.'
 
-Desirable things or goods are Material, or Personal and Immaterial. { Material goods consist of useful material things, and of all rights to hold, or use, or derive benefits from material things, or to receive them at a future time.
+Desirable things or goods are Material, or Personal and
+Immaterial. { Material goods consist of useful material things, and of all rights to hold, or use, or derive benefits from material things, or to receive them at a future time.
 Thus they include the physical gifts of nature, land and water, air and climate; the products of agriculture, mining, fishing, and manufacture; buildings, machinery, and implements; mortgages and other bonds; shares in public and private companies, all kinds of monopolies, patent-rights, copyrights; also rights of way and Other rights of usage.
 Lastly, opportunities of travel, access to good scenery, museums, etc. 8 are the embodiment of material facilities} external to a man ; though the faculty of appreciating them is internal and personal.
 
@@ -1567,7 +1601,8 @@ economists, we may define personal wealth so as to include all those energies, f
 
 “The question whether it is ever worth while to speak of them as wealth is merely one of convenience, though it has been much discussed as if it were one of principle.
 
-Confusion would certainly be caused by using the term “wealth” by itself when we desire to include a person’s industrial qualities. “Wealth” simply should always mean external wealth only. But little harm, and some good seems likely to arise from the occasional use of the phrase “material and personal wealth.”
+Confusion would certainly be caused by using the term
+“wealth” by itself when we desire to include a person’s industrial qualities. “Wealth” simply should always mean external wealth only. But little harm, and some good seems likely to arise from the occasional use of the phrase “material and personal wealth.”
 
 §4. b But we still have to take account of those material goods which are common to him with his neighbours; and which therefore it would be a needless trouble to mention when comparing his wealth with theirs; though they may be important for some purposes, and especially for comparisons between the economic conditions of distant places or distant times.
 
@@ -1613,7 +1648,8 @@ Debts from one member of a nation to another may be omitted.
 
 State is to be regarded for some purposes as an important element of national wealth.
 
-But national wealth includes the individual as well as the collective property of its members. And in estimating the aggregate sum of their individual wealth, we may save some trouble by omitting all debts and other obligations due to one member of a nation from another. For instance, so far as the English national debt and the bonds of an English railway are owned within the nation, we can adopt the simple plan of counting the railway itself as part of the national wealth, and neglecting railway and government bonds altogether. But we still have to deduct for those bonds etc. issued by the English Government or by private Englishmen, and held by foreigners; and to add for those foreign bonds etc. held by Englishmen 1 .
+But national wealth includes the individual as well as the collective property of its members. And in estimating the aggregate sum of their individual wealth, we may save some trouble by omitting all debts and other obligations due to one member of a nation from another. For instance, so far as the English national debt and the bonds of an English railway are owned within the nation, we can adopt the simple plan of counting the railway itself as part of the national wealth, and neglecting railway and government bonds altogether. But we still have to deduct for those bonds etc. issued by the English Government or by private
+Englishmen, and held by foreigners; and to add for those foreign bonds etc. held by Englishmen 1 .
 
 1 The value of a business may be to some extent due to its having a monopoly, either a complete monopoly, secured perhaps by a patent; or a partial monopoly, owing to its wares being better known than others which are really equally good; and in so far as this is the case the business does not add to the real wealth of the nation. If the monopoly were broken down, the diminution of national wealth due to the disappearance of its value would generally be more than made up, partly by the increased value of rival businesses, and partly by the increased purchasing power of the money representing the wealth of other members of the community. (It should, however, be added that in some exceptional cases, the price of a commodity may be lowered in consequence of its production being monopolized: but such cases are very rare, and may be neglected for the present.)
 
@@ -1705,7 +1741,8 @@ waste. But there is also waste if there are two men to a plough which can be wel
 
 'Consumption may be regarded as negative production.
 Just as man can produce only utilities, so he can consume nothing more. He can produce services and other immaterial products, and he can consume them. But as his production of material products is really nothing more than a rearrangement of matter which gives it new utilities; so his consumption of them is nothing more than a disarrangement of matter, which diminishes or destroys its utilities.
-Often indeed when he is said to consume things, he does nothing more than to hold them for his use, while, as Senior says, they “are destroyed by those numerous gradual agents which we call collectively time 2 ." As the “producer” of wheat is he who puts seed where nature will make it grow, so the “ consumer' ’ of pictures, of curtains, and even of a house or a yacht does little to wear them out himself; but he uses them while time wastes them.
+Often indeed when he is said to consume things, he does nothing more than to hold them for his use, while, as
+Senior says, they “are destroyed by those numerous gradual agents which we call collectively time 2 ." As the “producer” of wheat is he who puts seed where nature will make it grow, so the “ consumer' ’ of pictures, of curtains, and even of a house or a yacht does little to wear them out himself; but he uses them while time wastes them.
 
 b Another distinction to which some prominence has been given, but which is vague and perhaps not of much practical use, is that between consumers' goods (called also consumption goods , or again goods of the first order), such as food, clothes, etc., which satisfy wants directly on the one hand; and, on the other hand, producers' goods (called also production goods , or again instrumental , or again intermediate goods), such as ploughs and looms and raw cotton, which satisfy wants indirectly by contributing towards the production of the first class of goods 3 .
 
@@ -1905,7 +1942,8 @@ INCOME. CAPITAL*
 
 §1. c In a primitive community d each family is nearly selfsufficing, and provides most of its own food and clothing and even household furniture. Only a very small part of the income, or comings in, of the family is in the form of money; when one thinks of their income at all, one reckons in the benefits which they get from their cooking utensils, just as much as those which they get from their plough: one draws no distinction between their capital and the rest of their accumulated stock, to which the cooking utensils and the plough alike belong 1 .
 
-But with the growth of a money economy there has been a strong tendency to confine the notion of income to those incomings which are in the form of money; including “payments in kind” (such as the free use of a house, free coals, gas, water), which are given as part of an employee’s remuneration, and in lieu of money payments.
+But with the growth of a money economy there has been a strong tendency to confine the notion of income to those incomings which are in the form of money; including
+“payments in kind” (such as the free use of a house, free coals, gas, water), which are given as part of an employee’s remuneration, and in lieu of money payments.
 
 In harmony with this meaning of Income, the language of the market-place commonly regards a man’s capital as that part of his wealth which he devotes to acquiring an income in the form of money; or, more generally, to acquisition ( Erwerbung ) by means of trade. It may be convenient sometimes to speak of this as his trade capital ;
 
@@ -1961,7 +1999,8 @@ income; just as would the dressmaker, gardener or carpenter n, iv, §» who migh
 
 c The payment made by a borrower for the use of a loan Interest of for, say, a year is expressed as the ratio which that payment capita1 ' bears to the loan, and is called interest. And this term is also used more broadly to represent the money equivalent of the whole income which is derived from capital. It is commonly expressed as a certain percentage on the “capital” sum of the loan. Whenever this is done the capital must not be regarded as a stock of things in general. It must be regarded as a stock of one particular thing, money, which is taken to represent them. Thus £100 may be lent at four per cent., that is for an interest of yearly. And, if a man employs in business a capital stock of goods of various kinds which are estimated as worth j£i 0,000 in all; then ^400 a year may be said to represent interest at the rate of four per cent, on that capital, on the supposition that the aggregate money value of the things which constitute it has remained unchanged. He would not, however, be willing to continue the business unless he expected his total net gains from it to exceed interest on his capital at the Profits. current rate. These gains are called -profits .
 
-d The command over goods to a given money value, which Tree or can be applied to any purpose, is often described as “free” or “floating” capital 1 .
+d The command over goods to a given money value, which Tree or can be applied to any purpose, is often described as “free” or
+“floating” capital 1 .
 
 1 e Professor Clark has made the suggestion to distinguish between Pure Capital and Capital Goods: the former is to correspond to a waterfall which remains stationary 5 while Capital Goods are the particular things which enter and leave the business, as particular drops pass through the waterfall. He would of course connect interest with pure capital, not with capital goods.
 
@@ -1981,7 +2020,8 @@ rents.
 
 “When a man is engaged in business, his profits for the year are the excess of his receipts from his business during the year over his outlay for his business. The difference between the value of his stock of plant, material, etc. at the end and at the beginning of the year is taken as part of his receipts or as part of his outlay, according as there has been an increase or decrease of value. What remains of his profits after deducting interest on his capital at the current rate b (allowing, where necessary, for insurance) is generally called his earnings of undertaking or management. The ratio in which his profits for the year stand to his capital is spoken of as his rate of profits. But this phrase, like the corresponding phrase with regard to interest, assumes that the money value of the things which constitute his capital has been estimated: and such an estimate is often found to involve great difficulties.
 
-'When any particular thing, as a house, a piano, or a sewing machine is lent out, the payment for it is often called Rent. And economists may follow this practice without inconvenience when they are regarding the income from the point of view of the individual trader. But, as will be argued presently, the balance of advantage seems to lie in favour of reserving the term Rent for the income derived from the free gifts of nature, whenever the discussion of business affairs passes from the point of view of the individual to that of society at large. And for that reason, the term £>jfasirent will be used in the present volume for the income derived from machines and other appliances for production made by man. That is to say, any particular machine may yield an income which is of the nature of a rent, and which is sometimes called a Rent; though on the whole, there seems to be some advantage in calling it a Quasi-rent. But we cannot properly speak of the interest yielded by a machine.
+'When any particular thing, as a house, a piano, or a sewing machine is lent out, the payment for it is often called
+Rent. And economists may follow this practice without inconvenience when they are regarding the income from the point of view of the individual trader. But, as will be argued presently, the balance of advantage seems to lie in favour of reserving the term Rent for the income derived from the free gifts of nature, whenever the discussion of business affairs passes from the point of view of the individual to that of society at large. And for that reason, the term £>jfasirent will be used in the present volume for the income derived from machines and other appliances for production made by man. That is to say, any particular machine may yield an income which is of the nature of a rent, and which is sometimes called a Rent; though on the whole, there seems to be some advantage in calling it a Quasi-rent. But we cannot properly speak of the interest yielded by a machine.
 If we use the term “interest” at all, it must be in relation not to the machine itself, but to its money value. For instance if the work done by a machine which cost ^ioo is worth ,£4 a year net, that machine is yielding a quasi-rent of ,£4 which is equivalent to interest at four per cent, on its original cost: but if the machine is worth only ^80 now, it
 
 74
@@ -1992,7 +2032,8 @@ is yielding five per cent, on its present value. This however II, rv, raises som
 
 $3- “Next to consider some details relating to capital.
 
-It has been classed as Consumption capital, and Auxiliary or Instrumental capital: and though no clear distinction can be drawn between the two classes, it may sometimes be convenient to use the terms, with the understanding that they are vague. Where definiteness is necessary, the terms should be avoided; and explicit enumerations should be given. The general notion of the distinction which the terms are designed to suggest, can be gathered from the following approximate definitions.
+It has been classed as Consumption capital, and Auxiliary or
+Instrumental capital: and though no clear distinction can be drawn between the two classes, it may sometimes be convenient to use the terms, with the understanding that they are vague. Where definiteness is necessary, the terms should be avoided; and explicit enumerations should be given. The general notion of the distinction which the terms are designed to suggest, can be gathered from the following approximate definitions.
 
 b Consumption capital consists of goods in a form to satisfy Conwants directly; that is, goods which afford a direct sustenance to the workers, such as food, clothes, house-room, etc.
 
@@ -2058,11 +2099,13 @@ c This usage of the term is in harmony with the common practice of economists of
 
 CAPITAL AND INCOME FROM THE SOCIAL POINT OF VIEW
 
-outline to start with, and reserving minor details for later consideration: "it is in harmony also with their common practice of taking Labour to include those activities, and those only, which are regarded as the source of income in this broader use of the term. b Labour together with capital and land thus defined are the sources of all that income of which account is commonly taken in reckoning up the National Income 1 .
+outline to start with, and reserving minor details for later consideration: "it is in harmony also with their common practice of taking Labour to include those activities, and those only, which are regarded as the source of income in this broader use of the term. b Labour together with capital and land thus defined are the sources of all that income of which account is commonly taken in reckoning up the National
+Income 1 .
 
 §6. c Social income may be estimated by adding together the incomes of the individuals in the society in question, whether it be a nation or any other group of persons. d W must however not count the same thing twice. If we have counted a carpet at its full value, we have already counted the values of the yarn and the labour that were used in making it; and these must not be counted again. ‘And further, if the carpet was made of wool that was in stock at the beginning of the year, the value of that wool must be deducted from the value of the carpet before the net income of the year is reached ; while similar deduction must be made for the wear and tear of machinery and other plant used in making it. This is required by the general rule, with which we started, that true or net income is found by deducting from gross income the outgoings that belong to its production.
 
-f But if the carpet is cleaned by domestic servants or at steam scouring works, the value of the labour spent in cleaning it must be counted in separately; for otherwise the results of this labour would be altogether omitted from the inventory of those newly-produced commodities and conveniences which constitute the real income of the country. 6 The work of domestic servants is always classed as “labour” in the technical sense; and since it can be assessed en bloc at the value of their remuneration in money and in kind without being enumerated in detail, its inclusion raises no great
+f But if the carpet is cleaned by domestic servants or at steam scouring works, the value of the labour spent in cleaning it must be counted in separately; for otherwise the results of this labour would be altogether omitted from the inventory of those newly-produced commodities and conveniences which constitute the real income of the country. 6 The work of domestic servants is always classed as
+“labour” in the technical sense; and since it can be assessed en bloc at the value of their remuneration in money and in kind without being enumerated in detail, its inclusion raises no great
 
 * hjust as for practical purposes it is better not to encumber ourselves with
 specifying the M income’* of benefit which a man derives from the labour of brushing his hat in the morning, so it is better to ignore the element of capital vested in his brush. But no such consideration arises in a merely abstract discussion: and therefore the logical simplicity of Jevons’ dictum that commodities in the hands of consumers are capital has some advantages and no disadvantages for mathematical versions of economic doctrines.
@@ -2125,7 +2168,8 @@ Some of the chief incidents in the history of the definitions of Capital are giv
 
 BOOK III
 
-ON WANTS AND THEIR SATISFACTION 8
+ON WANTS AND THEIR
+SATISFACTION 8
 
 CHAPTER I b
 
@@ -2139,9 +2183,12 @@ d But first comes the present Book III, a study of Wants and their satisfaction,
 
 83
 
-hi, 1 , § 1 The
+hi, 1 , § 1
+The
 
-relation in which the present Book stands to the remainder of the Volume.
+relation in which the present
+Book stands to the remainder of the
+Volume.
 
 6-2
 
@@ -2186,13 +2233,15 @@ We will begin with a study of wants in relation to efforts.
 
 CHAPTER II 1
 
-III, n, § i The
+III, n, § i
+The
 
 wants of the savage are few;
 
 but civilization brings with it a desire for variety for its own sake.
 
-WANTS IN RELATION TO ACTIVITIES 11
+WANTS IN RELATION TO
+ACTIVITIES 11
 
 §i. 'Human wants and desires are countless in number and very various in kind : but they are generally limited and capable of being satisfied. The uncivilized man indeed has not many more than the brute animal ; but every step in his progress upwards increases the variety of his needs together with the variety in his methods of satisfying them. d He desires not merely larger quantities of the things he has been accustomed to consume, but better qualities of those things; he desires a greater choice of things, and things that will satisfy new wants growing up in him.
 
@@ -2259,7 +2308,8 @@ NEW ACTIVITIES GIVE RISE TO NEW WANTS
 art for their own sake, but to the rapidly increasing demand for the work of those who pursue them as professions. “Leisure is used less and less as an opportunity for mere stagnation; and there is a growing desire for those amusements, such as athletic games and travelling, which develop activities rather than indulge any sensuous craving 1 .
 
 For indeed the desire for excellence for its own sake, is almost as wide in its range as the lower desire for distinction.
-Just as the desire for distinction graduates down from the ambition of those who may hope that their names will be in men’s mouths in distant lands and in distant times, to the hope of the country lass that the new ribbon she puts on for Easter may not pass unnoticed by her neighbours; so the desire for excellence for its own sake graduates down from that of a Newton, or a Stradivarius, to that of the fisherman who, even when no one is looking and he is not in a hurry, delights in handling his craft well, and in the fact that she is well built and responds promptly to his guidance. Desires of this kind exert a great influence on the supply of the highest faculties and the greatest inventions; and they are not unimportant on the side of demand. For a large part of the demand for the most highly skilled professional services and the best work of the mechanical artisan, arises from the delight that people have in the training of their own faculties, and in exercising them by aid of the most delicately adjusted and responsive implements.
+Just as the desire for distinction graduates down from the ambition of those who may hope that their names will be in men’s mouths in distant lands and in distant times, to the hope of the country lass that the new ribbon she puts on for
+Easter may not pass unnoticed by her neighbours; so the desire for excellence for its own sake graduates down from that of a Newton, or a Stradivarius, to that of the fisherman who, even when no one is looking and he is not in a hurry, delights in handling his craft well, and in the fact that she is well built and responds promptly to his guidance. Desires of this kind exert a great influence on the supply of the highest faculties and the greatest inventions; and they are not unimportant on the side of demand. For a large part of the demand for the most highly skilled professional services and the best work of the mechanical artisan, arises from the delight that people have in the training of their own faculties, and in exercising them by aid of the most delicately adjusted and responsive implements.
 
 Speaking broadly therefore, although it is man’s wants in the earliest stages of his development that give rise to his activities, yet afterwards each new step upwards is to be regarded as the development of new activities giving rise to new wants, rather than of new wants giving rise to new activities. ,
 
@@ -2313,7 +2363,8 @@ Hearn’s Plutology or Theory of the Efforts to satisfy Human Wants is at once s
 
 CHAPTER III 8
 
-GRADATIONS OF CONSUMERS’ DEMAND 1 *
+GRADATIONS OF
+CONSUMERS’ DEMAND 1 *
 
 Ill.ni, § i §i. ‘When a trader or a manufacturer buys anything to The be used in production, or be sold again, his demand is based demand*” on anticipations of the profits which he can derive from it. governs These profits depend at any time on speculative risks and on demand. °th er causes, which will need to be considered later on. But
 
@@ -2728,7 +2779,8 @@ III, iv, $4 part of the rich and on the part of the working class is much less e
 
 The current prices of such things as rare wines, fruit out of season, highly skilled medical and legal assistance, are so high that there is but little demand for them except from the rich: but what demand there is, often has considerable elasticity. "Part of the demand for the more expensive kinds of food is really a demand for the means of obtaining social distinction, and is almost insatiable 1 .
 
-Thede- §4- The case of necessaries is exceptional. When the price of wheat is very high, and again when it is very low, saries. the demand has very little elasticity: at all events if we assume that wheat, even when scarce, is the cheapest food for man; and that, even when most plentiful, it is not consumed in any other way. We know that a fall in the price of the quartern loaf from 6 d. to 4 d. has scarcely any effect in increasing the consumption of bread. With regard to the other end of the scale it is more difficult to speak with certainty, because there has been no approach to a scarcity in England since the repeal of the corn laws. But, availing ourselves of the experience of a less happy time, we may suppose that deficits in the supply of 1,2, 3, 4, or 5 tenths would cause a rise in price of 3, 8, 16, 28, or 45 tenths respectively 2 . Much greater variations in prices indeed than this have not been uncommon. Thus wheat sold in London
+Thede- §4- The case of necessaries is exceptional. When the price of wheat is very high, and again when it is very low, saries. the demand has very little elasticity: at all events if we assume that wheat, even when scarce, is the cheapest food for man; and that, even when most plentiful, it is not consumed in any other way. We know that a fall in the price of the quartern loaf from 6 d. to 4 d. has scarcely any effect in increasing the consumption of bread. With regard to the other end of the scale it is more difficult to speak with certainty, because there has been no approach to a scarcity in
+England since the repeal of the corn laws. But, availing ourselves of the experience of a less happy time, we may suppose that deficits in the supply of 1,2, 3, 4, or 5 tenths would cause a rise in price of 3, 8, 16, 28, or 45 tenths respectively 2 . Much greater variations in prices indeed than this have not been uncommon. Thus wheat sold in London
 
 1 b$ee above ch. II, §i. In April 1894, for instance, six plovers’ eggs, the first
 
@@ -2798,7 +2850,8 @@ Inelastic
 
 demand.
 
-Difficulties of the statistical study; The element of Time.
+Difficulties of the statistical study; The element of
+Time.
 
 Changes in the purchasing power of money,
 
@@ -2827,7 +2880,8 @@ no
 
 DIFFICULTIES OF THE STATISTICAL STUDY
 
-For instance when wood and charcoal became dear in England, familiarity with coal as a fuel grew slowly, fireplaces were but slowly adapted to its use, and an organized traffic in it did not spring up quickly even to places to which it could be easily carried by water: the invention of processes by which it could be used as a substitute for charcoal in manufacture went even more slowly, and is indeed hardly yet complete. Again, when in recent years the price of coal became very high, a great stimulus was given to the invention of economies in its use, especially in the production of iron and steam; but few of these inventions bore much practical fruit till after the high price had passed away. Again, when a new tramway or suburban railway is opened, even those who live near the line do not get into the habit of making the most of its assistance at once; and a good deal more time elapses before many of those whose places of business are near one end of the line change their homes so as to live near the other end. Again, when petroleum first became plentiful few people were ready to use it freely; gradually petroleum and petroleum lamps have become familiar to all classes of society: too much influence would therefore be attributed to the fall in price which has occurred since then, if it were credited with all the increase of consumption.
+For instance when wood and charcoal became dear in
+England, familiarity with coal as a fuel grew slowly, fireplaces were but slowly adapted to its use, and an organized traffic in it did not spring up quickly even to places to which it could be easily carried by water: the invention of processes by which it could be used as a substitute for charcoal in manufacture went even more slowly, and is indeed hardly yet complete. Again, when in recent years the price of coal became very high, a great stimulus was given to the invention of economies in its use, especially in the production of iron and steam; but few of these inventions bore much practical fruit till after the high price had passed away. Again, when a new tramway or suburban railway is opened, even those who live near the line do not get into the habit of making the most of its assistance at once; and a good deal more time elapses before many of those whose places of business are near one end of the line change their homes so as to live near the other end. Again, when petroleum first became plentiful few people were ready to use it freely; gradually petroleum and petroleum lamps have become familiar to all classes of society: too much influence would therefore be attributed to the fall in price which has occurred since then, if it were credited with all the increase of consumption.
 
 Another difficulty of the same kind arises from the fact that there are many purchases which can easily be put off for a short time, but not for a long time. This is often the case with regard to clothes and other things which are worn out gradually, and which can be made to serve a little longer than usual under the pressure of high prices. For instance, at the beginning of the cotton famine the recorded consumption of cotton in England was very small. This was partly because retail dealers reduced their stock, but chiefly because people generally made shift to do as long as they could without buying new cotton goods. In 1864 however many found themselves unable to wait longer; and a good deal more cotton was entered for home consumption in that year, though the price was then much higher, than in either of the preceding years. For commodities of this kind then a sudden scarcity does not immediately raise the price fully
 
@@ -2881,7 +2935,8 @@ It is possible to make allowance for this, particularly now that dry Californian
 
 Note on Statistics of Consumption*
 
-§8. b General Statistics of consumption are published by many Governments with regard to certain classes of commodities. 0 But partly for the reasons just indicated they are of very little service in helping us to trace either a causal connection between variations in prices and variations in the amounts which people will buy, or in the distribution of different kinds of consumption among the different classes of the community.
+§8. b General Statistics of consumption are published by many
+Governments with regard to certain classes of commodities. 0 But partly for the reasons just indicated they are of very little service in helping us to trace either a causal connection between variations in prices and variations in the amounts which people will buy, or in the distribution of different kinds of consumption among the different classes of the community.
 
 d As regards the first of these objects, viz. the discovery of the laws connecting variations in consumption consequent on variations in price, there seems much to be gained by working out a hint given by Jevons (Theory , pp. 1 1, 12 ) with regard to shopkeepers’ books. A shopkeeper, e or the manager of a co-operative store, in the working man’s quarter of a manufacturing town has often the means of ascertaining with tolerable accuracy the financial position of the great body of his customers. He can find out how many factories are at work, and for how many hours in the week, and he can hear about all the important changes in the rate of wages: in fact he makes it his business to do so. And as a rule his customers are quick in finding out changes in the price of things which they commonly use. He will therefore often find cases in which an increased consumption of a commodity is brought about by a fall in its price, the cause acting quickly, and acting alone without any admixture of disturbing causes. Even where
 
@@ -2926,11 +2981,13 @@ Proportions of the Expenditure of the Family of —
 
 1.
 
-Workman with an Income of 45/. to 60/. a Year.
+Workman with an
+Income of 45/. to 60/. a Year.
 
 2.
 
-Workman with an Income of 90/. to 120/.
+Workman with an
+Income of 90/. to 120/.
 
 3 *
 
@@ -3031,7 +3088,8 @@ bit may be noted that the method of le Play’s monumental Les Ouvriers Europien
 
 CHAPTER V a
 
-CHOICE BETWEEN DIFFERENT USES OF THE SAME THING.
+CHOICE BETWEEN DIFFERENT USES
+OF THE SAME THING.
 
 IMMEDIATE AND DEFERRED USES*
 
@@ -3080,7 +3138,8 @@ PRESENT AND FUTURE BENEFITS
 
 at his lunch, is weighing against one another the (marginal) utilities of two different modes of spending his money. And when an experienced housekeeper urges on a young couple the importance of keeping accounts carefully; a chief motive of the advice is that they may avoid spending impulsively a great deal of money on furniture and otherthings ; for, though some quantity of these is really needful, yet when bought lavishly they do not give high (marginal) utilities in proportion to their cost. And when the young pair look over their year’s budget at the end of the year, and find perhaps that it is necessary to curtail their expenditure somewhere, they compare the (marginal) utilities of different items, weighing the loss of utility that would result from taking away a pound’s expenditure here, with that which they would lose by taking it away there: they strive to adjust their parings down so that the aggregate loss of utility may be a minimum, and the aggregate of utility that remains to them may be a maximum 1 .
 
-§3. The different uses between which a commodity is distributed need not all be present uses; some may be present and some future. A prudent person will endeavour to distribute his means between all their several uses, present and future, in such a way that they will have in each the same marginal utility. But in estimating the present marginal utility of a distant source of pleasure a twofold allowance must be made; firstly, for its uncertainty (this is an objective property which all well-informed persons would estimate in the same way) ; and secondly, for the difference in the value to them of a distant as compared with a present pleasure (this is a subjective property which different people would
+§3. The different uses between which a commodity is distributed need not all be present uses; some may be present and some future. A prudent person will endeavour to distribute his means between all their several uses, present and future, in such a way that they will have in each the same marginal utility. But in estimating the present marginal utility of a distant source of pleasure a twofold allowance must be made; firstly, for its uncertainty (this is an objective property which all well-informed persons would estimate in the same way) ; and secondly, for the difference in the value to them of a distant as compared with a present pleasure
+(this is a subjective property which different people would
 
 1 The working-class budgets which were mentioned in Ch. iv, §8 may render most important services in helping people to distribute their resources wisely between different uses, so that the marginal utility for each purpose shall be th£ same. But the vital problems of domestic economy relate as much to wise action as to wise spending. The English and the American housewife make limited means go a less way towards satisfying wants than the French housewife does, not because they do not know how to buy, but because they cannot produce as good finished commodities out of the raw material of inexpensive joints, vegetables etc., as she can. Domestic economy is often spoken of as belonging to the science of consumption: but that is only half true. The greatest faults in domestic economy, among the sober portion of the Anglo-Saxon working-classes at all events, are faults of production rather than of consumption.
 
@@ -3100,7 +3159,8 @@ Future If people regarded future “benefits as equally desirable
 
 are'“dis- b similar benefits at the present time, they would pro-
 
-counted,’* bably endeavour to distribute their pleasures c and other ratcs. fferent satisfactions evenly throughout their lives. They would therefore generally be willing to give up a present pleasure for the sake of an equal pleasure in the future, provided they could be certain of having it. But in fact human nature is so constituted that in estimating the “present value” of a future benefit most people generally make a second deduction from its future value, in the form of what we may call a “discount,” that increases with the period for which the benefit is deferred. d One will reckon a distant benefit at nearly the same value which it would have for him if it were present; while another who has less power of realizing the future, less patience and self-control, will care comparatively little for any benefit that is not near at hand. And the same person will vary in his mood, being at one time impatient, and greedy for present enjoyment; while at another his mind dwells on the future, and he is willing to postpone all enjoyments that can conveniently be made to wait. Sometimes he is in a mood to care little for anything else: sometimes he is like the children who pick the plums out of their pudding to eat them at once, sometimes like those who put them aside to be eaten last. And, in any case, when calculating the rate at which a future benefit is discounted, we must be careful to make allowance for the pleasures of expectation.
+counted,’* bably endeavour to distribute their pleasures c and other ratcs. fferent satisfactions evenly throughout their lives. They would therefore generally be willing to give up a present pleasure for the sake of an equal pleasure in the future, provided they could be certain of having it. But in fact human nature is so constituted that in estimating the “present value” of a future benefit most people generally make a second deduction from its future value, in the form of what we may call a
+“discount,” that increases with the period for which the benefit is deferred. d One will reckon a distant benefit at nearly the same value which it would have for him if it were present; while another who has less power of realizing the future, less patience and self-control, will care comparatively little for any benefit that is not near at hand. And the same person will vary in his mood, being at one time impatient, and greedy for present enjoyment; while at another his mind dwells on the future, and he is willing to postpone all enjoyments that can conveniently be made to wait. Sometimes he is in a mood to care little for anything else: sometimes he is like the children who pick the plums out of their pudding to eat them at once, sometimes like those who put them aside to be eaten last. And, in any case, when calculating the rate at which a future benefit is discounted, we must be careful to make allowance for the pleasures of expectation.
 
 Desire for ‘The rates at which different people discount the future sources of a ^ ect not on ty their tendency to save, as the term is ordienjoyment narily understood, but also their tendency to buy things ownerahip. w hich will be a lasting source of pleasure rather than those which give a stronger but more transient enjoyment; to buy a new coat rather than to indulge in a drinking bout, or to choose simple furniture that will wear well, rather than showy furniture that will soon fall to pieces.
 
@@ -3166,7 +3226,8 @@ Compare the Introductory chapter of Jevons’ Theory of Practical Economy.
 
 Ill, VI, § I
 
-Price and Utility.
+Price and
+Utility.
 
 Consumer's
 
@@ -3241,7 +3302,8 @@ Demand of moment the fact that the same sum of money represents a market, differ
 
 1 Let us then consider the demand curve DD' for tea in any large market.
 
-Let OH be the amount which is sold there at the price HA annually, a year being taken as our unit of time. Taking any point M in OH let us draw MP vertically upwards to meet the curve in P and cut a horizontal line through A in R. We will suppose the several lb. numbered in the order of the eagerness of the several purchasers: the eagerness of the purchaser of any lb. being measured by the price he is just willing to pay for that lb. The figure informs us that OM can be sold at the price PM ; but that at any higher price not quite so many lbs. can be sold. There must be then some individual who will buy more at the price PM , than he will at any higher price; and we are to regard the OMth lb. as sold to this individual. Suppose for instance that PM represents 4«r., and that OM represents a million lbs. The purchaser described in the text is just willing to buy his fifth lb. of tea at the price 4.S., and the OMth or millionth lb. may be said to be sold to him. If AH and therefore RM represent 2s., the consumers' surplus derived from the OMth lb. is the excess of PM or 4s. which the purchaser of that lb. would have been willing to pay for it over RM the 2 s. which he actually does pay for it. Let us suppose that a very thin vertical parallelogram is drawn of which the height is PM and of which the base is the distance along Ox that measures the single unit or lb. of tea. It will be convenient henceforward to regard price as measured not by a mathematical straight line without thickness, as PM] but by a very thin parallelogram, or as it may be called a thick straight line, of which the breadth is in every case equal to the distance along Ox which measures a unit or lb. of tea. Thus we should say that the total satisfaction derived from the OMth lb. of tea is represented (or, on the assumption made in the last paragraph of the text is measured) by the thick straight line MP ; that the price paid for this lb. is represented by the thick straight line MR and the consumers’ surplus derived from this lb. by the thick straight line RP.
+Let OH be the amount which is sold there at the price HA annually, a year being taken as our unit of time. Taking any point M in OH let us draw
+MP vertically upwards to meet the curve in P and cut a horizontal line through A in R. We will suppose the several lb. numbered in the order of the eagerness of the several purchasers: the eagerness of the purchaser of any lb. being measured by the price he is just willing to pay for that lb. The figure informs us that OM can be sold at the price PM ; but that at any higher price not quite so many lbs. can be sold. There must be then some individual who will buy more at the price PM , than he will at any higher price; and we are to regard the OMth lb. as sold to this individual. Suppose for instance that PM represents 4«r., and that OM represents a million lbs. The purchaser described in the text is just willing to buy his fifth lb. of tea at the price 4.S., and the OMth or millionth lb. may be said to be sold to him. If AH and therefore RM represent 2s., the consumers' surplus derived from the OMth lb. is the excess of PM or 4s. which the purchaser of that lb. would have been willing to pay for it over RM the 2 s. which he actually does pay for it. Let us suppose that a very thin vertical parallelogram is drawn of which the height is PM and of which the base is the distance along Ox that measures the single unit or lb. of tea. It will be convenient henceforward to regard price as measured not by a mathematical straight line without thickness, as PM] but by a very thin parallelogram, or as it may be called a thick straight line, of which the breadth is in every case equal to the distance along Ox which measures a unit or lb. of tea. Thus we should say that the total satisfaction derived from the OMth lb. of tea is represented (or, on the assumption made in the last paragraph of the text is measured) by the thick straight line MP ; that the price paid for this lb. is represented by the thick straight line MR and the consumers’ surplus derived from this lb. by the thick straight line RP.
 Now let us suppose that such thin parallelograms, or thick straight lines, are drawn from all positions of M between O and H , one for each lb. of tea. The thick straight lines thus drawn, as MP is, from Ox up to the demand curve will each represent the aggregate of the satisfaction derived from a lb. of tea; and taken together thus occupy and exactly fill up the whole area DOHA.
 Therefore we may say that the area DOHA represents the aggregate of the satisfaction derived from the consumption of tea. Again, each of the straight lines drawn, as MR is, from Ox upwards as far as AC represents the price that actually is paid for a lb. of tea. These straight lines together make up the area COHA ; and therefore this area represents the total price paid for tea. Finally each of the straight lines drawn as RP is from AC upwards as far as the demand curve, represents the consumers’ surplus derived from the corresponding lb. of tea.
 These straight lines together make up the area DCA\ and therefore this area represents the total consumers* surplus that is derived from tea when the price is
@@ -3310,7 +3372,8 @@ It is seldom necessary to take account of changes in the purchaser^ command of m
 
 §4.“ The substance of our argument would not be affected if we took account of the fact that, the more a person spends on anything the less power he retains of purchasing more of it or of other things, and the greater is the value of money to him (in the technical language every fresh expenditure increases the marginal .value of money to him). But though its substance would not be altered, its form would be made more intricate without any corresponding gain; for there are very few practical problems, in which the corrections to be made under this head would be of any importance 1 .
 
-There are however some exceptions. For instance, as Sir R. Giffen has pointed out, a rise in the price of bread makes so large a drain on the resources of the poorer labouring families and raises so much the marginal utility of money to them, that they are forced to curtail their consumption of meat and the more expensive farinaceous foods: and, bread being still the cheapest food which they can get and will take, they consume more, and not less of it. But such cases are rare; when they are met with, each must be treated on its own merits.
+There are however some exceptions. For instance, as
+Sir R. Giffen has pointed out, a rise in the price of bread makes so large a drain on the resources of the poorer labouring families and raises so much the marginal utility of money to them, that they are forced to curtail their consumption of meat and the more expensive farinaceous foods: and, bread being still the cheapest food which they can get and will take, they consume more, and not less of it. But such cases are rare; when they are met with, each must be treated on its own merits.
 
 supposition that people can have recourse to coffee, and that of coffee calculated on a like supposition as to tea. This difficulty can be theoretically evaded by grouping the two “rival” commodities together under a common demand schedule.
 On the other hand, if we have calculated the total utility of fuel with reference to the fact that without it we could not obtain hot water to obtain the beverage tea from tea leaves, we should count something twice over if we added to that utility the total utility of tea leaves, reckoned on a similar plan. b Again the total utility of agricultural produce includes that of ploughs} and the two may not be added together; though the total utility of ploughs may be discussed in connection with one problem, and that of wheat in connection with another. Other aspects of these two difficulties are examined in V, vi.
@@ -3415,7 +3478,8 @@ all sorts of display of individual wealth. There are indeed true and worthy plea
 
 When the necessaries of life are once provided, everyone should seek to increase the beauty of things in his possession rather than their number or their magnificence. An improvement in the artistic character of furniture and clothing trains the higher faculties of those who make them, and is a source of growing happiness to those who use them. But if instead of seeking for a higher standard of beauty, we spend our growing resources on increasing the complexity and intricacy of our domestic goods, we gain thereby no true benefit, no lasting happiness. The world would go much better if everyone would buy fewer and simpler things, and would take trouble in selecting them for their real beauty; being careful of course to get good value in return for his outlay, but preferring to buy a few things made well by highly paid labour rather than many made badly by low paid labour.
 
-But we are exceeding the proper scope of the present Book; the discussion of the influence on general wellbeing which is exerted by the mode in which each individual spends his income is one of the more important of thos6 applications of economic science to the art of living.“» b
+But we are exceeding the proper scope of the present
+Book; the discussion of the influence on general wellbeing which is exerted by the mode in which each individual spends his income is one of the more important of thos6 applications of economic science to the art of living.“» b
 
 III, VI, §6
 
@@ -3435,15 +3499,18 @@ The
 
 agents of production may be classed under three heads,
 
-THE AGENTS OF PRODUCTION*
+THE AGENTS OF
+PRODUCTION*
 
-LAND, LABOUR, CAPITAL AND ORGANIZATION*
+LAND, LABOUR, CAPITAL
+AND ORGANIZATION*
 
 CHAPTER I b
 
 INTRODUCTORY'
 
-§1. The agents of production are commonly classed as Land, Labour and Capital. By Land is meant the material and the forces which Nature gives freely for man’s aid, in land and water, in air and light and heat. By Labour is meant the economic work of man, whether with the hand or the head 1 . By Capital is meant all stored-up provision for the production of material goods, and for the attainment of those benefits which are commonly reckoned as part of income. d It is the main stock of wealth regarded as an agent of production rather than as a direct source of gratification.
+§1. The agents of production are commonly classed as
+Land, Labour and Capital. By Land is meant the material and the forces which Nature gives freely for man’s aid, in land and water, in air and light and heat. By Labour is meant the economic work of man, whether with the hand or the head 1 . By Capital is meant all stored-up provision for the production of material goods, and for the attainment of those benefits which are commonly reckoned as part of income. d It is the main stock of wealth regarded as an agent of production rather than as a direct source of gratification.
 
 Capital consists in a great part of knowledge and organization: and of this some part is private property and other part is not. 'Knowledge is our most powerful engine of production; it enables us to subdue Nature and force her to satisfy our wants. Organization aids knowledge; it has
 
@@ -3511,7 +3578,8 @@ supplwi- broadly true that the exertions which any set of workers wmfngwss W '^ 
 
 price to be the demand price for that amount during a year or any got for it. ot }j er given t j me . s0 the price re q U ; rec i to call f orth the
 
-exertion necessary for producing any given amount of a Supply commodity, may be called the supply price for that amount prtu, during the same time. And if for the moment we assumed that production depended solely upon the exertions of a certain number of workers, b already in existence and trained for their work, we should get a list of supply prices corresponding to the list of demand prices which we have already considered. This list would set forth theoretically in one column of figures various amounts of exertion and therefore of production; and in a parallel column the prices which must be paid to induce the 'available workers to put forth these amounts of exertion 1 .
+exertion necessary for producing any given amount of a
+Supply commodity, may be called the supply price for that amount prtu, during the same time. And if for the moment we assumed that production depended solely upon the exertions of a certain number of workers, b already in existence and trained for their work, we should get a list of supply prices corresponding to the list of demand prices which we have already considered. This list would set forth theoretically in one column of figures various amounts of exertion and therefore of production; and in a parallel column the prices which must be paid to induce the 'available workers to put forth these amounts of exertion 1 .
 
 d But this simple method of treating the supply of “work of any kind, and consequently the supply of goods made by
 
@@ -3596,7 +3664,8 @@ The original qualities count for more and the artificial for less in some cases 
 
 In any case the extra
 
-§4. "But the question how far the fertility of any soil is due to the original properties given to it by nature, and how far to the changes in it made by man, cannot be fully discussed without taking account of the kind of produce raised from it. Human agency can do much more to promote the growth of some crops than of others. At one end of the scale are forest trees; an oak well planted and with plenty of room has very little to gain from man’s aid: there is no way of applying labour to it so as to obtain any considerable return. Nearly the same may be said of the grass on some rich river bottoms which are endowed with a rich soil and good natural drainage; wild animals feeding off this grass without man’s care will farm it nearly as well as he does; and much of the richest farm land in England (paying a rent of £ 6 an acre and upwards) would give to unaided nature almost as great a return as is got from it now. b Next comes land which, though not quite so rich, is still kept in permanent pasture; and after this comes arable land on which man does not trust to nature’s sowing, but prepares for each crop a seed bed to suit its special wants, sows the seed himself and weeds away the rivals to it. The seeds which he sows are selected for their habit of quickly maturing and fully developing just those parts which are most useful to him; and though the habit of making this selection carefully is only quite modern, and is even now far from general, yet the continued work of thousands of years has given him plants that have but little resemblance to their wild ancestors. 0 Lastly, the kinds of produce which owe most to man’s labour and care are the choicer kinds of fruits, flowers and vegetables, and of animals, particularly those which are used for improving their own breeds. For while nature left to herself would select those that are best able to take care of themselves and their offspring, man selects those which will provide him most quickly with the largest supplies of the things he most wants; and many of the choicest products could not hold their own at all without his care.
+§4. "But the question how far the fertility of any soil is due to the original properties given to it by nature, and how far to the changes in it made by man, cannot be fully discussed without taking account of the kind of produce raised from it. Human agency can do much more to promote the growth of some crops than of others. At one end of the scale are forest trees; an oak well planted and with plenty of room has very little to gain from man’s aid: there is no way of applying labour to it so as to obtain any considerable return. Nearly the same may be said of the grass on some rich river bottoms which are endowed with a rich soil and good natural drainage; wild animals feeding off this grass without man’s care will farm it nearly as well as he does; and much of the richest farm land in England (paying a rent of £ 6 an acre and upwards) would give to unaided nature almost as great a return as is got from it now. b
+Next comes land which, though not quite so rich, is still kept in permanent pasture; and after this comes arable land on which man does not trust to nature’s sowing, but prepares for each crop a seed bed to suit its special wants, sows the seed himself and weeds away the rivals to it. The seeds which he sows are selected for their habit of quickly maturing and fully developing just those parts which are most useful to him; and though the habit of making this selection carefully is only quite modern, and is even now far from general, yet the continued work of thousands of years has given him plants that have but little resemblance to their wild ancestors. 0 Lastly, the kinds of produce which owe most to man’s labour and care are the choicer kinds of fruits, flowers and vegetables, and of animals, particularly those which are used for improving their own breeds. For while nature left to herself would select those that are best able to take care of themselves and their offspring, man selects those which will provide him most quickly with the largest supplies of the things he most wants; and many of the choicest products could not hold their own at all without his care.
 
 Thus various then are the parts which man plays in aiding nature to raise the different kinds of agricultural
 
@@ -3637,7 +3706,8 @@ Improved methods may enable more
 
 capital and labour to be profitably applied.
 
-leads them to take more land than they can properly manage : and indeed almost every great authority on agriculture from Arthur Young downwards, has inveighed against this mistake. But when they tell a farmer that he would gain by applying his capital and labour to a smaller area, they do not necessarily mean that he would get a larger gross produce.
+leads them to take more land than they can properly manage : and indeed almost every great authority on agriculture from
+Arthur Young downwards, has inveighed against this mistake. But when they tell a farmer that he would gain by applying his capital and labour to a smaller area, they do not necessarily mean that he would get a larger gross produce.
 It is sufficient for their argument that the saving in rent would more than counterbalance any probable diminution of the total returns that he got from the land. If a farmer pays a fourth of his produce as rent, he would gain by concentrating his capital and labour on less land, “provided the extra capital and labour applied to each acre gave anything more than three-fourths as good a return in proportion, as he got from his earlier expenditure.
 
 Again, it may be granted that much land, even in a country as advanced as England, is so unskilfully cultivated that it could be made to give more than double its present gross produce if twice the present capital and labour were applied to it skilfully. Very likely those are right who maintain that if all English farmers were as able, wise and energetic as the best are, they might profitably apply twice the capital and labour that is now applied. Assuming rent to be one-fourth of the present produce, they might get seven hundredweight of produce for every four that they now get : it is conceivable that with still more improved methods they might get eight hundredweight, or even more. But this does not prove that, as things are, further capital and labour could obtain from land an increasing return. The fact remains that, taking farmers as they are with the skill and energy which they actually have, we find as the result of universal observation that there is not open to them a short road to riches by giving up a great part of their land, by concentrating all their capital and labour on the remainder, and saving for their own pockets the rent of all but that remainder. The reason why they cannot do this is told in the law of diminishing return; b that return being measured, as has already been said by its quantity, not its exchange value.
@@ -3765,7 +3835,8 @@ for them: her return to any dose is her demand price for that dose, and the list
 
 7
 
-IV, m, The
+IV, m,
+The
 
 elasticity of nature's return to capital and labour varies with soil and crops.
 
@@ -3852,7 +3923,8 @@ Other causes of change in the relative values of different pieces of land.
 THE FERTILITY OF LAND
 
 IV, m, 1 4 fuel, and of iron for wood as a material for ship-building, and lastly by England’s special facilities for importing wood.
-Again, the cultivation of rice and jute often gives a very high value to lands that are too much covered with water to bear most other crops. And again, since the repeal of the Corn Laws the prices of meat and dairy produce have risen in England relatively to that of corn. Those arable soils that would grow rich forage crops in rotation with corn, rose relatively to the cold clay soils; and permanent pasture recovered part of that great fall in value relatively to arable land, which had resulted from the growth of population 1 .
+Again, the cultivation of rice and jute often gives a very high value to lands that are too much covered with water to bear most other crops. And again, since the repeal of the
+Corn Laws the prices of meat and dairy produce have risen in England relatively to that of corn. Those arable soils that would grow rich forage crops in rotation with corn, rose relatively to the cold clay soils; and permanent pasture recovered part of that great fall in value relatively to arable land, which had resulted from the growth of population 1 .
 Poorer Independently of any change in the suitability of the
 
 In'rektfve prevailing crops and methods of cultivation for special soils, value there is a constant tendency towards equality in the value
@@ -3881,9 +3953,12 @@ Leroy Beaulieu (Repartition des Richesses , chap. 11) has collected several fact
 
 GOOD CULTIVATION A RELATIVE TERM
 
-As there is no absolute standard for fertility, so there is none of good cultivation. The best cultivation in the richest parts of the Channel Islands, for instance, involves a lavish expenditure of capital and labour on each acre: for they are near good markets and have a monopoly of an equable and early climate. If left to nature the land would not be very fertile, for though it has many virtues, it has two weak links (being deficient in phosphoric acid and potash). But, partly by the aid of the abundant seaweed on its shores, these links can be strengthened, and the chain thus becomes exceptionally strong. Intense, or as it is ordinarily called in England “good” cultivation, will thus raise £100 worth of early potatoes from a single acre. But an equal expenditure per acre by the farmer in Western America would ruin him; relatively to his circumstances it would not be good, but bad cultivation.
+As there is no absolute standard for fertility, so there is none of good cultivation. The best cultivation in the richest parts of the Channel Islands, for instance, involves a lavish expenditure of capital and labour on each acre: for they are near good markets and have a monopoly of an equable and early climate. If left to nature the land would not be very fertile, for though it has many virtues, it has two weak links
+(being deficient in phosphoric acid and potash). But, partly by the aid of the abundant seaweed on its shores, these links can be strengthened, and the chain thus becomes exceptionally strong. Intense, or as it is ordinarily called in England
+“good” cultivation, will thus raise £100 worth of early potatoes from a single acre. But an equal expenditure per acre by the farmer in Western America would ruin him; relatively to his circumstances it would not be good, but bad cultivation.
 
-§5. Ricardo’s wording of the law of diminishing return was inexact. It is however probable that the inaccuracy was due not to careless thinking but only to careless writing.* In any case he would have been justified in thinking that these conditions were not of great importance in the peculiar circumstances of England at the time at which he wrote, and for the special purposes of the particular practical problems he had in view. Of course he could not anticipate the great series of inventions which were about to open up new sources of supply, and, with the aid of free trade, to revolutionize English agriculture; but the agricultural history of England and other countries might have led him to lay greater stress on the probability of a change 1 .
+§5. Ricardo’s wording of the law of diminishing return was inexact. It is however probable that the inaccuracy was due not to careless thinking but only to careless writing.*
+In any case he would have been justified in thinking that these conditions were not of great importance in the peculiar circumstances of England at the time at which he wrote, and for the special purposes of the particular practical problems he had in view. Of course he could not anticipate the great series of inventions which were about to open up new sources of supply, and, with the aid of free trade, to revolutionize English agriculture; but the agricultural history of England and other countries might have led him to lay greater stress on the probability of a change 1 .
 
 illustrating this tendency of poor lands to rise in value relatively to rich. He quotes the following figures, showing the rental in francs per hectare (2-J- acres) of five classes of land in several communes of the D6partements de l’Eure et de 1’Oise in 1829 and 1852 respectively: — /
 
@@ -3910,7 +3985,8 @@ IV, m, is
 
 Ricardo said that the richest lands were cultivated first; this is true in the sense in which he meant it:
 
-but it is apt to be misunderstood, as it was by Carey.
+but it is apt to be misunderstood, as it was by
+Carey.
 
 He stated that the first settlers in a new country invariably chose the richest lands, and that as population increased, poorer and poorer soils were gradually brought under cultivation, speaking carelessly as though there were an absolute standard of fertility. But as we have already seen, where land is free, everyone chooses that which is best adapted for his own purpose, and that which will give him, all things considered, the best return for his capital and labour. He looks out, therefore, for land that can be cultivated at once, and passes by land that has any weak links in the chain of its elements of fertility, however strong it may be in some other links. But besides having to avoid malaria, he must think of his communication with his markets and the base of his resources; and in some cases the need for security against the attacks of enemies and wild beasts outweighs all other considerations. It is therefore not to be expected that the lands which were first chosen, should turn out always to be those which ultimately come to be regarded as the most fertile. Ricardo did not consider this point, and thus laid himself open to attacks by Carey and others, which, though for the greater part based on a misinterpretation of his position, have yet some solid substance in them.
 
@@ -3936,7 +4012,8 @@ IV, m, |6
 
 But Carey has shown that
 
-Ricardo Underrated the indirect advantages which a dense
+Ricardo
+Underrated the indirect advantages which a dense
 
 population offers to agriculture.
 
@@ -3969,7 +4046,8 @@ It is true that we find continually increasing difficulty in IV, 111,47 obtainin
 
 But this yield is not a net yield, like the return of which we speak in the law of diminishing return. That return is part of a constantly recurring income, while the produce of mines is merely a giving up of their stored-up treasures. The produce of the field is something other than the soil; for the field, properly cultivated, retains its fertility. But the produce of the mine is part of the mine itself.*
 
-To put the same thing in another way, the supply of agricultural produce and of fish is a perennial stream; mines are as it were nature’s reservoir. The more nearly a reservoir is exhausted, the greater is the labour of pumping from it; but if one man could pump it out in ten days, ten men could pump it out in one day: and when once empty, it would yield no more. So the mines that are being opened this year might just as easily have been opened many years ago: if the plans had been properly laid in advance, and the requisite specialized capital and skill got ready for the work, ten years’ supply of coal might have been raised in one year without any increased difficulty; and when a vein had once given up its treasure, it could produce no more. This difference is illustrated by the fact that the rent of a mine is calculated on a different principle from that of a farm. The farmer contracts to give back the land as rich as he found it: a mining company cannot do this; and while the farmer’s rent is reckoned by the year, mining rent consists chiefly of “royalties” which are levied in proportion to the stores thaf are taken out of nature’s storehouse 1 .
+To put the same thing in another way, the supply of agricultural produce and of fish is a perennial stream; mines are as it were nature’s reservoir. The more nearly a reservoir is exhausted, the greater is the labour of pumping from it; but if one man could pump it out in ten days, ten men could pump it out in one day: and when once empty, it would yield no more. So the mines that are being opened this year might just as easily have been opened many years ago: if the plans had been properly laid in advance, and the requisite specialized capital and skill got ready for the work, ten years’ supply of coal might have been raised in one year without any increased difficulty; and when a vein had once given up its treasure, it could produce no more. This difference is illustrated by the fact that the rent of a mine is calculated on a different principle from that of a farm. The farmer contracts to give back the land as rich as he found it: a mining company cannot do this; and while the farmer’s rent is reckoned by the year, mining rent consists chiefly of
+“royalties” which are levied in proportion to the stores thaf are taken out of nature’s storehouse 1 .
 
 1 As Ricardo says ( Principles , chap. Ii) “The compensation given (by the lessee) for the mine or quarry is paid for the value of the coal or stone which can be removed from them, and has no connection with the original or indestructible powers of the land.'* But both he and others seem sometimes to lose sight of these distinctions in discussing the law of diminishing return in its application to mines. Especially is this the case in Ricardo’s criticism of Adam Smith’s theory of rent (Principles, chap. xxiv).
 
@@ -3977,7 +4055,8 @@ To put the same thing in another way, the supply of agricultural produce and of 
 
 THE FERTILITY OF LAND
 
-IV, HI, $7 But
+IV, HI, $7
+But
 
 building land does give a diminishing return of convenience as increased capital is spent on it.
 
@@ -4013,7 +4092,8 @@ Even the individual farmer may not always be able to get an additional ten or fi
 
 169
 
-IV, m, S8 Adi- „ minishing return results generally from an inappropriate apportionment of appliances for production.
+IV, m, S8
+Adi- „ minishing return results generally from an inappropriate apportionment of appliances for production.
 
 But the national agriculture of a densely peopled country is dominated by the fixity of the total stock of one of the chief appliances.
 
@@ -4023,7 +4103,8 @@ In every phase of any branch of production there is some distribution of resourc
 
 If his business extends he will extend his uses of each requisite of production in due proportion; but not, as has sometimes been said, proportionately; for instance the proportion of manual work to machine Work, which would be appropriate in a small furniture factory would not be appropriate in a large one. If he makes the best possible apportionment of his resources, he gets the greatest (marginal) return from each appliance of production of which his business is capable. If he uses too much of any one he gets a diminishing return from it; because the others are not able to back it up properly. And this diminishing return is analogous to that which a farmer obtains, when he cultivates land so intensively that he obtains a diminishing return from it. If the farmer can get more land at the same rent as he has paid for the old, he will take more land, or else lie open to the imputation of being a bad business man: and this illustrates the fact that land from the point of view of the individual cultivator is simply one form of capital.
 
-But when the older economists spoke of the Law of Diminishing Return they were looking at the problems of agriculture not only from the point of view of the individual cultivator but also from that of the nation as a whole. Now if the nation as a whole finds its stock of planing machines or ploughs inappropriately large or inappropriately small, it can redistribute its resources. It can obtain more of that in which it is deficient, while gradually lessening its stock of such things as are superabundant: but it cannot do that in regard to land\ it can cultivate its land more intensively, but it cannot get any more. And for that reason the older economists rightly insisted that, from the social point of view, land is not on exactly the same footing as those implements of production which man can increase without limit.
+But when the older economists spoke of the Law of Diminishing
+Return they were looking at the problems of agriculture not only from the point of view of the individual cultivator but also from that of the nation as a whole. Now if the nation as a whole finds its stock of planing machines or ploughs inappropriately large or inappropriately small, it can redistribute its resources. It can obtain more of that in which it is deficient, while gradually lessening its stock of such things as are superabundant: but it cannot do that in regard to land\ it can cultivate its land more intensively, but it cannot get any more. And for that reason the older economists rightly insisted that, from the social point of view, land is not on exactly the same footing as those implements of production which man can increase without limit.
 
 No doubt in a new country where there is an abundance of rich land not yet brought under cultivation, this fixedness of the total stock of land is not operative. American economists often speak of the value,
 
@@ -4117,8 +4198,10 @@ GROWTH OF POPULATION
 
 IV, iv, 5* §2. But during all this time there had been a growing
 
-The feeling among those who thought most seriously on social ofrMent problems, that an inordinate increase of numbers, whether econo- it strengthened the State or not, must necessarily cause ThTphy- g reat misery: and that the rulers of the State had no right siocrats. to subordinate individual happiness to the aggrandizement of the State. In France in particular a reaction was caused, as we have seen, by the cynical selfishness with which the Court and its adherents sacrificed the wellbeing of the people for the sake of their own luxury and military glory.
-If the humane sympathies of the Physiocrats had been able to overcome the frivolity and harshness of the privileged classes of France, the eighteenth century would probably not have ended in tumult and bloodshed, the march of freedom in England would not have been arrested, and the dial of progress would have been more forward than it is by the space of at least a generation. As it was, but little attention was paid to Quesnay’s guarded but forcible protest: — “one should aim less at augmenting the population than at increasing the national income, for the condition of greater comfort which is derived from a good income, is preferable to that in which a population exceeds its income and is ever in urgent need of the means of subsistence 1 .”
+The feeling among those who thought most seriously on social ofrMent problems, that an inordinate increase of numbers, whether econo- it strengthened the State or not, must necessarily cause ThTphy- g reat misery: and that the rulers of the State had no right siocrats. to subordinate individual happiness to the aggrandizement of the State. In France in particular a reaction was caused, as we have seen, by the cynical selfishness with which the
+Court and its adherents sacrificed the wellbeing of the people for the sake of their own luxury and military glory.
+If the humane sympathies of the Physiocrats had been able to overcome the frivolity and harshness of the privileged classes of France, the eighteenth century would probably not have ended in tumult and bloodshed, the march of freedom in
+England would not have been arrested, and the dial of progress would have been more forward than it is by the space of at least a generation. As it was, but little attention was paid to Quesnay’s guarded but forcible protest: — “one should aim less at augmenting the population than at increasing the national income, for the condition of greater comfort which is derived from a good income, is preferable to that in which a population exceeds its income and is ever in urgent need of the means of subsistence 1 .”
 
 passed giving bounties under certain conditions to parents of large families. The British Budget Bill of 1909 allowed a small abatement of income tax for fathers of families.
 
@@ -4130,9 +4213,11 @@ Similarly Sir James Steuart says (Inquiry, Bk. 1, ch. hi), “The generative fac
 
 HISTORY OF THE DOCTRINE OF POPULATION
 
-Adam Smith said but little on the question of population, for indeed he wrote at one of the culminating points of the prosperity of the English working classes; but what he does say is wise and well balanced and modern in tone. Accepting the Physiocratic doctrine as his basis, he corrected it by insisting that the necessaries of life are. not a fixed and determined quantity, but have varied much from place to place and time to time; and may vary more 1 . But he did not work out this hint fully. And there was nothing to lead him to anticipate the second great limitation of the Physiocratic doctrine, which has been made prominent in our time by the carriage of wheat from the centre of America to Liverpool for less than what had been the cost of its carriage across England.
+Adam Smith said but little on the question of population, for indeed he wrote at one of the culminating points of the prosperity of the English working classes; but what he does say is wise and well balanced and modern in tone. Accepting the Physiocratic doctrine as his basis, he corrected it by insisting that the necessaries of life are. not a fixed and determined quantity, but have varied much from place to place and time to time; and may vary more 1 . But he did not work out this hint fully. And there was nothing to lead him to anticipate the second great limitation of the
+Physiocratic doctrine, which has been made prominent in our time by the carriage of wheat from the centre of America to Liverpool for less than what had been the cost of its carriage across England.
 
-The eighteenth century wore on to its close and the next century began; year by year the condition of the working classes in England became more gloomy. An astonishing series of bad harvests 2 , a most exhausting war 3 , and a change in the methods of industry that dislocated old ties, combined with an injudicious poor law to bring the working classes into the greatest misery they have ever suffered, at all events since the beginning of trustworthy records of English social history 4 . And to crown all, well-meaning enthusiasts, chiefly under French influence, were proposing communistic schemes which would enable people to throw on society the whole responsibility for rearing their children 5 .
+The eighteenth century wore on to its close and the next century began; year by year the condition of the working classes in England became more gloomy. An astonishing series of bad harvests 2 , a most exhausting war 3 , and a change in the methods of industry that dislocated old ties, combined with an injudicious poor law to bring the working classes into the greatest misery they have ever suffered, at all events since the beginning of trustworthy records of
+English social history 4 . And to crown all, well-meaning enthusiasts, chiefly under French influence, were proposing communistic schemes which would enable people to throw on society the whole responsibility for rearing their children 5 .
 
 with Continental rather than English notions of government: and his artificial schemes for regulating population seem very far off from us now. See his Inquiry , Bk. i, ch. XII, “ Of the great advantage of combining a well- digested Theory and a perfect Knowledge of Facts with the Practical Part of Government in order to make a People multiply .”
 
@@ -4189,12 +4274,14 @@ third.
 
 GROWTH OF POPULATION
 
-Thus while the recruiting sergeant and the employer of labour were calling for measures tending to increase the growth of population, more far-seeing men began to inquire whether the race could escape degradation if the numbers continued long to increase as they were then doing. Of these inquirers the chief was Malthus, and his Essay on the Principle of Population is the starting-point of all modern speculations on the subject.
+Thus while the recruiting sergeant and the employer of labour were calling for measures tending to increase the growth of population, more far-seeing men began to inquire whether the race could escape degradation if the numbers continued long to increase as they were then doing. Of these inquirers the chief was Malthus, and his Essay on the
+Principle of Population is the starting-point of all modern speculations on the subject.
 
 §3. Malthus’ reasoning consists of three parts, which must be kept distinct. The first relates to the supply of labour. By a careful study of facts he proves that every people, of whose history we have a trustworthy record, has been so prolific that the growth of its numbers would have been rapid and continuous if it had not been checked either by a scarcity of the necessaries of life, or some other cause, that is, by disease, by war, by infanticide, or lastly by voluntary restraint. 0
 
 His second position relates to the demand for labour.
-Like the first it is supported by facts, but by a different set of facts. He shows that up to the time at which he wrote no country (as distinguished from a city, such as Rome or Venice) had been able to obtain an abundant supply of the necessaries of life after its territory had become very thickly peopled. The produce which Nature returns to the work of man is her effective demand for population : and he shows that up to this time a rapid increase in population when already thick had not led to a proportionate increase in this demand 1 .
+Like the first it is supported by facts, but by a different set of facts. He shows that up to the time at which he wrote no country (as distinguished from a city, such as Rome or
+Venice) had been able to obtain an abundant supply of the necessaries of life after its territory had become very thickly peopled. The produce which Nature returns to the work of man is her effective demand for population : and he shows that up to this time a rapid increase in population when already thick had not led to a proportionate increase in this demand 1 .
 
 Thirdly, he draws the conclusion that what had been in the past, was likely to be in the future ; and that the growth
 
@@ -4284,9 +4371,11 @@ MARRIAGE-RATE
 by the power of migration; but in the Middle Ages the free movement of the people was hindered by stern regulations.
 The free towns indeed often encouraged immigration from the country: but the rules of the gilds were in some respects almost as cruel to people who tried to escape from their old homes as were those enforced by the feudal lords themselves 1 .
 
-§5. In this respect the position of the hired agricultural labourer has changed very much. The towns are now always open to him and his children ; and if he betakes himself to the New World he is likely to succeed better than any other class of emigrants. But on the other hand the gradual rise in the value of land and its growing scarcity is tending to check the increase of population in some districts in which the system of peasant properties prevails, in which there is not much enterprise for opening out new trades or for emigration, and parents feel that the social position of their children will depend on the amount of their land. They incline to limit artificially the size of their families and to treat marriage very much as a business contract, seeking always to marry their sons to heiresses. Francis Galton pointed out that, though the families of English peers are generally large, the habits of marrying the eldest son to an heiress who is presumably not of fertile stock, and sometimes dissuading younger sons from marriage, have led to the extinction of many peerages. Similar habits among French peasants, combined with their preference for small families, keep their numbers almost stationary.
+§5. In this respect the position of the hired agricultural labourer has changed very much. The towns are now always open to him and his children ; and if he betakes himself to the New World he is likely to succeed better than any other class of emigrants. But on the other hand the gradual rise in the value of land and its growing scarcity is tending to check the increase of population in some districts in which the system of peasant properties prevails, in which there is not much enterprise for opening out new trades or for emigration, and parents feel that the social position of their children will depend on the amount of their land. They incline to limit artificially the size of their families and to treat marriage very much as a business contract, seeking always to marry their sons to heiresses. Francis Galton pointed out that, though the families of English peers are generally large, the habits of marrying the eldest son to an heiress who is presumably not of fertile stock, and sometimes dissuading younger sons from marriage, have led to the extinction of many peerages. Similar habits among
+French peasants, combined with their preference for small families, keep their numbers almost stationary.
 
-On the other hand there seem to be no conditions more favourable to the rapid growth of numbers than those of the agricultural districts of new countries. Land is to be had in abundance, railways and steamships carry away the produce of the land and bring back in exchange implements of advanced types, and many of the comforts and luxuries of life. The “farmer,” as the peasant proprietor is called in America, finds therefore that a large family is not a burden, but an assistance to him. He and they live healthy out-ofdoor lives; there is nothing to check but everything to
+On the other hand there seem to be no conditions more favourable to the rapid growth of numbers than those of the agricultural districts of new countries. Land is to be had in abundance, railways and steamships carry away the produce of the land and bring back in exchange implements of advanced types, and many of the comforts and luxuries of life. The “farmer,” as the peasant proprietor is called in
+America, finds therefore that a large family is not a burden, but an assistance to him. He and they live healthy out-ofdoor lives; there is nothing to check but everything to
 
 1 See e.g. Rogers, Six Centuries , pp. 106-7.
 
@@ -4298,7 +4387,8 @@ The
 
 birth-rate is often low among peasant proprietors,
 
-but not among American farmers.
+but not among
+American farmers.
 
 GROWTH OF POPULATION
 
@@ -4431,7 +4521,10 @@ Probably it is also diminished by severe mental strain; that is to say, given th
 
 §6. The growth of population in England has a more clearly defined history than that in the United Kingdom, and we shall find some interest in noticing its chief movements.
 
-The restraints on the increase of numbers during the Middle Ages were the same in England as elsewhere. In England as elsewhere the religious orders were a refuge to those for whom no establishment in marriage could be
+The restraints on the increase of numbers during the
+Middle Ages were the same in England as elsewhere. In
+England as elsewhere the religious orders were a refuge
+to those for whom no establishment in marriage could be
 
 bThe movements of the population of France have been studied with exceptional care: and the great work on the subject by Levasseur, La Population Frangatse, is a mine of valuable information as regards other nations besides France.
 Montesquieu, reasoning perhaps rather a prion , accused the law of primogeniture which ruled in his time in France of reducing the number of children in a family: and le Play brought the same charge against the law of compulsory division.
@@ -4445,7 +4538,8 @@ General
 
 conclusion.
 
-Population in England.
+Population in
+England.
 
 The
 
@@ -4709,7 +4803,8 @@ GROWTH OF POPULATION
 
 iv, iv, §7 earn his living elsewhere. In the United Kingdom and America there is no compulsory service, and men marry early. In France, contrary to general opinion, early marriages on the part of men are not rare; while on the part of women they are more common than in any country for which we have statistics, except the Slavonic countries, where they are much the highest.
 
-The marriage-rate, the birth-rate and the death-rate are diminishing in almost every country. But the general mortality is high where the birth-rate is high. a For instance, both are high in Slavonic countries, and both are low in the North of Europe. b The death-rates are low in Australasia, and the “natural” increase there is fairly high, though the birth-rate is low and falling very fast. In fact its fall in the various States ranged from 23 to 30 per cent, in the period
+The marriage-rate, the birth-rate and the death-rate are diminishing in almost every country. But the general mortality is high where the birth-rate is high. a For instance, both are high in Slavonic countries, and both are low in the
+North of Europe. b The death-rates are low in Australasia, and the “natural” increase there is fairly high, though the birth-rate is low and falling very fast. In fact its fall in the various States ranged from 23 to 30 per cent, in the period
 1881-1901 1 .
 
 1 c Much instructive and suggestive matter connected with the subject of this chapter is contained in the Statistical Memoranda and Charts relating to Public Health and Social Conditions published by the Local Government Board in 1909 [Cd. 4671].
@@ -4718,9 +4813,11 @@ The marriage-rate, the birth-rate and the death-rate are diminishing in almost e
 
 CHAPTER V*
 
-THE HEALTH AND STRENGTH OF THE POPULATION 1 *
+THE HEALTH AND STRENGTH
+OF THE POPULATION 1 *
 
-§i. We have next to consider the conditions on which iv, v, § i depend health and strength, physical, mental and moral. The They are the basis of industrial efficiency, on which the ^ production of material wealth depends; while conversely the efficiency, chief importance of material wealth lies in the fact that, when wisely used, it increases the health and strength, physical, mental and moral of the human race.
+§i. We have next to consider the conditions on which iv, v, § i depend health and strength, physical, mental and moral. The
+They are the basis of industrial efficiency, on which the ^ production of material wealth depends; while conversely the efficiency, chief importance of material wealth lies in the fact that, when wisely used, it increases the health and strength, physical, mental and moral of the human race.
 
 In many occupations industrial efficiency requires little Physical else than physical vigour; that is, muscular strength, a good exertlon ' constitution and energetic habits. In estimating muscular, or indeed any other kind of strength for industrial purposes, we must take account of the number of hours in the day, of the number of days in the year, and the number of years in the lifetime, during which it can be exerted. But with this precaution we can measure a man’s muscular exertion by the number of feet through which his work would raise a pound weight, if it were applied directly to this use; or in other words by the number of “foot pounds” of work that he does 1 .
 
@@ -4736,7 +4833,8 @@ IV, v, 5 1 Although the power of sustaining great muscular exertion
 
 requires seems to rest on constitutional strength and other physical wwelfas conditions, yet even it depends also on force of will, and muscular strength of character. Energy of this kind, which may strength. p er k a p S b e taken to be the strength of the man, as distinguished from that of his body, is moral rather than physical ; but yet it depends on the physical condition of nervous strength. This strength of the man himself, this resolution, energy and self-mastery, or in short this “vigour” is the source of all progress: it shows itself in great deeds, in great thoughts and in the capacity for true religious feeling 1 .
 
-Vigour works itself out in so many forms, that no simple measure of it is possible. But we are all of us constantly estimating vigour, and thinking of one person as having more “backbone,” more “stuff in him,” or as being “a stronger man” than another. Business men even in different trades, and University men even when engaged in different studies, get to estimate one another’s strength very closely. It soon
+Vigour works itself out in so many forms, that no simple measure of it is possible. But we are all of us constantly estimating vigour, and thinking of one person as having more
+“backbone,” more “stuff in him,” or as being “a stronger man” than another. Business men even in different trades, and University men even when engaged in different studies, get to estimate one another’s strength very closely. It soon
 
 widely. Thus nearly all comparisons between mediaeval and modern work and wages based on the wages of reaping, mowing, etc. are valueless until we have found means to allow for the effects of changes in the methods of agriculture. It costs for instance less labour than it did to reap by hand a crop that yields a hundred bushels of corn; l)ecause the implements used are better than they were: but it may not cost less labour to reap an acre of corn; because the crops are heavier than they were.
 
@@ -4792,7 +4890,9 @@ HEALTH AND STRENGTH
 
 to this want of motherly care often grow up with enfeebled constitutions.
 
-In all ages of the world except the present, want of food has caused wholesale destruction of the people. Even in London in the seventeenth and eighteenth centuries the mortality was eight per cent, greater in years of dear corn than in years of cheap corn 1 . But gradually the effects of increased wealth and improved means of communication are making themselves felt nearly all over the world; the severity of famines is mitigated even in such a country as India; and they are unknown in Europe and in the New World. In England now want of food is scarcely ever the direct cause of death: but it is a frequent cause of that general weakening of the system which renders it unable to resist disease; and it is a chief cause of industrial inefficiency.
+In all ages of the world except the present, want of food has caused wholesale destruction of the people. Even in
+London in the seventeenth and eighteenth centuries the mortality was eight per cent, greater in years of dear corn than in years of cheap corn 1 . But gradually the effects of increased wealth and improved means of communication are making themselves felt nearly all over the world; the severity of famines is mitigated even in such a country as India; and they are unknown in Europe and in the
+New World. In England now want of food is scarcely ever the direct cause of death: but it is a frequent cause of that general weakening of the system which renders it unable to resist disease; and it is a chief cause of industrial inefficiency.
 
 We have already seen that the necessaries for efficiency vary with the nature of the work to be done, but we must now examine this subject a little more closely.
 
@@ -4841,9 +4941,11 @@ IV, v, §5
 
 Influence of occupation.
 
-Freedom so far has been regarded as freedom from external bonds. But that higher freedom, which comes of “self-mastery, is an even more important condition for the highest work. The elevation of the ideals of life on which this depends, is due on the one side to political and economic causes, and on the other to personal and religious influences; among which the influence of the mother in early childhood is supreme.
+Freedom so far has been regarded as freedom from external bonds. But that higher freedom, which comes of
+“self-mastery, is an even more important condition for the highest work. The elevation of the ideals of life on which this depends, is due on the one side to political and economic causes, and on the other to personal and religious influences; among which the influence of the mother in early childhood is supreme.
 
-§5. Bodily and mental health and strength are much influenced by occupation 1 . At the beginning of this century the conditions of factory work were needlessly unhealthy and oppressive for all, and especially for young children. But Factory and Education Acts have removed the worst of these evils from factories; though many of them still linger about domestic industries and the smaller workshops. b
+§5. Bodily and mental health and strength are much influenced by occupation 1 . At the beginning of this century the conditions of factory work were needlessly unhealthy and oppressive for all, and especially for young children. But
+Factory and Education Acts have removed the worst of these evils from factories; though many of them still linger about domestic industries and the smaller workshops. b
 
 The higher wages, the greater intelligence, and the better medical facilities of townspeople should cause infant mortality to be much lower among them than in the country. c But it is generally higher, especially where there are many mothers who neglect their family duties in order to earn money wages.
 
@@ -4895,7 +4997,8 @@ But phthisis does not kill all its victims; there is some net gain in a diminuti
 
 NATURAL AND ARTIFICIAL SELECTION
 
-§7. “And there are yet other causes for anxiety. For iv, v, § 7 there is some partial arrest of that selective influence of Nature left struggle and competition which in the earlier stages of Jendsto^ civilization caused those who were strongest and most weed out vigorous to leave the largest progeny behind them; and but man’ to which, more than any other single cause, the progress of {^j nter ~ the human race is due. In the later stages of civilization the rule has indeed long been that the upper classes marry late, and in consequence have fewer children than the working classes: but this has been compensated for by the fact that among the working classes themselves the old rule was held ; and the vigour of the nation that is tending to be damped out among the upper classes is thus replenished by the fresh stream of strength that is constantly welling up from below. But in France for a long time, and recently in America, and England, some of the abler and more intelligent of the working class population have shown signs of a disinclination to have large families; and this is a source of b danger r .
+§7. “And there are yet other causes for anxiety. For iv, v, § 7 there is some partial arrest of that selective influence of Nature left struggle and competition which in the earlier stages of Jendsto^ civilization caused those who were strongest and most weed out vigorous to leave the largest progeny behind them; and but man’ to which, more than any other single cause, the progress of {^j nter ~ the human race is due. In the later stages of civilization the rule has indeed long been that the upper classes marry late, and in consequence have fewer children than the working classes: but this has been compensated for by the fact that among the working classes themselves the old rule was held ; and the vigour of the nation that is tending to be damped out among the upper classes is thus replenished by the fresh stream of strength that is constantly welling up from below. But in France for a long time, and recently in
+America, and England, some of the abler and more intelligent of the working class population have shown signs of a disinclination to have large families; and this is a source of b danger r .
 
 Thus there are increasing reasons for fearing, that while the progress of medical science and sanitation is saving from death a continually increasing number of the children of those who are feeble physically and mentally; many of those who are most thoughtful and best endowed with energy, enterprise and self-control are tending to defer their marriages and in other ways to limit the number of children whom they leave behind them. c The motive is sometimes selfish, and perhaps it is best that hard and frivolous people should leave but few descendants of their own type. But more often it is a desire to secure a good social position for their children. This desire contains many elements that fall short of the highest ideals of human aims, and in some cases, a few that are distinctly base; but after
 
@@ -4932,7 +5035,8 @@ PRACTICAL CONCLUSION
 
 these principles of action, combined with an adequate provision of fresh air and of healthy play for our town populations, could hardly fail to cause the strength and vigour of the race to improve. And we shall presently find reasons for believing that if the strength and vigour of the race improves, the increase of numbers will not for a long time to come cause a diminution of the average real income of the people.
 
-Thus then the progress of knowledge, and in particular of medical science, the ever-growing activity and wisdom of Government in all matters relating to health, and the increase of material wealth, all tend to lessen mortality and to increase health and strength, and to lengthen life. On the other hand, vitality is lowered and the death-rate raised by the rapid increase of town life, and by the tendency of the higher strains of the population to marry later and to have fewer children than the lower. If the former set of causes were alone in action, but so regulated as to avoid the danger of over-population, it is probable that man would quickly rise to a physical and mental excellence superior to any that the world has yet known; while if the latter set acted unchecked, he would speedily degenerate.
+Thus then the progress of knowledge, and in particular of medical science, the ever-growing activity and wisdom of
+Government in all matters relating to health, and the increase of material wealth, all tend to lessen mortality and to increase health and strength, and to lengthen life. On the other hand, vitality is lowered and the death-rate raised by the rapid increase of town life, and by the tendency of the higher strains of the population to marry later and to have fewer children than the lower. If the former set of causes were alone in action, but so regulated as to avoid the danger of over-population, it is probable that man would quickly rise to a physical and mental excellence superior to any that the world has yet known; while if the latter set acted unchecked, he would speedily degenerate.
 
 As it is, the two sets hold one another very nearly in balance, the former slightly preponderating. While the population of England is growing nearly as fast as ever, those who are out of health in body or mind are certainly not an increasing part of the whole : “the rest are much better fed and clothed, and, except in over-crowded industrial districts, are generally growing in strength. The average duration of life both for men and women has been increasing steadily for many years.
 
@@ -5061,7 +5165,8 @@ The home.
 
 INDUSTRIAL TRAINING
 
-IV, VI, §4 School.
+IV, VI, §4
+School.
 
 Technical
 
@@ -5212,7 +5317,8 @@ INDUSTRIAL TRAINING
 
 iv, vi, $7 §7. We may then conclude that the wisdom of ex-
 
-Education pending public and private funds on education is not to be invest-"* 1 measured by its direct fruits alone. It will be profitable as •new. a mere investment, to give the masses of the people much greater opportunities than they can generally avail themselves of. For by this means many, who would have died unknown, are enabled to get the start needed for bringing out their latent abilities. And the economic value of one great industrial genius is sufficient to cover the expenses of the education of a whole town; for one new idea, such as Bessemer’s chief invention, adds as much to England’s productive power as the labour of a hundred thousand men.
+Education pending public and private funds on education is not to be invest-"* 1 measured by its direct fruits alone. It will be profitable as •new. a mere investment, to give the masses of the people much greater opportunities than they can generally avail themselves of. For by this means many, who would have died unknown, are enabled to get the start needed for bringing out their latent abilities. And the economic value of one great industrial genius is sufficient to cover the expenses of the education of a whole town; for one new idea, such as
+Bessemer’s chief invention, adds as much to England’s productive power as the labour of a hundred thousand men.
 Less direct, but not less in importance, is the aid given to production by medical discoveries such as those of Jenner or Pasteur, which increase our health and working power; and again by scientific work such as that of mathematics or biology, even though many generations may pass away before it bears visible fruit in greater material wellbeing.
 All that is spent during many years in opening the means of higher education to the masses would be well paid for if it called out one more Newton or Darwin, Shakespeare or Beethoven.
 
@@ -5297,7 +5403,9 @@ GROWTH OF WEALTH
 iv, vh, $ i they are the means of locomotion in general ; — railways and tramways, canals, docks and ships, telegraph and telephone systems and water-works : even gas-works might almost come under this head, on the ground that a great part of their plant is devoted to distributing the gas. After these come mines and iron and chemical works, ship-building yards, printing-presses, and other large factories full of expensive machinery.
 
 On whichever side we look we find that the progress and diffusion of knowledge are constantly leading to the adoption of new processes and new machinery which economize human effort on condition that some of the effort is spent a good while before the attainment of the ultimate ends to which it is directed. It is not easy to measure this progress exactly, because many modern industries had no counterpart in ancient times. But let us compare the past and present conditions of the four great industries the products of which have not changed their general character : viz. agriculture, the building, the cloth-making, and the carrying trades. In the first two of these hand work still retains an important place: but even in them there is a great development of expensive machinery.
-Compare for instance the rude implements of an Indian Ryot even of to-day with the equipment of a progressive Lowland farmer 1 ; and consider the brick-making, mortarmaking, sawing, planing, moulding and slotting machines of a modern builder, his steam cranes and his electric light.
+Compare for instance the rude implements of an Indian
+Ryot even of to-day with the equipment of a progressive
+Lowland farmer 1 ; and consider the brick-making, mortarmaking, sawing, planing, moulding and slotting machines of a modern builder, his steam cranes and his electric light.
 And if we turn to the textile trades, or at least to those of them which make the simpler products, we find each
 
 1 The farm implements for a first class Ryot family, including six or seven adult males, are a few light ploughs and hoes chiefly of wood, of the total value of about 13 rupees (Sir G. Phear, Aryan Village, p. 233) or the equivalent of their work for about a month; while the value of the machinery alone on a well equipped large modern arable farm amounts to £3 an acre (Equipment of the Farm , edited by J. C. Morton) or say a year’s work for each person employed.
@@ -5309,7 +5417,8 @@ MODERN FORMS OF WEALTH
 
 operative in early times content with implements the cost of iv, vn, §2 which was equivalent to but a few months of his labour; while in modern times it is estimated that for each man, woman and child employed there is a capital in plant alone of more than £ 100 , or say the equivalent of five years’ labour.
 
-Again the cost of a steam-ship is perhaps equivalent to the labour for a fifteen years or more of those who work her ; b while a capital of about £ 1000 , 000,000 invested in railways in England and Wales is equivalent to the work for more than twenty years of the 300,000 wage-earners employed on them.®
+Again the cost of a steam-ship is perhaps equivalent to the labour for a fifteen years or more of those who work her ; b while a capital of about £ 1000 , 000,000 invested in railways in
+England and Wales is equivalent to the work for more than twenty years of the 300,000 wage-earners employed on them.®
 
 §2. As civilization has progressed, man has always been And they developing new wants, and new and more expensive ways 316 llke f y of gratifying them. The rate of progress has sometimes been to increase, slow, and occasionally there has even been a great retrograde movement; but now we are moving on at a rapid pace that grows quicker every year; and we cannot guess where it will stop. On every side further openings are sure to offer themselves, all of which will tend to change the character of our social and industrial life, and to enable us to turn to account vast stores of capital in providing new gratifications and new ways of economizing effort by expending it in anticipation of distant wants. There seems to be no good reason for believing that we are anywhere near a stationary state in which there will be no new important wants to be satisfied; in which there will be no more room for profitably investing present effort in providing for the future, and in which the accumulation of wealth will cease to have any reward. The whole history of man shows that his wants expand with the growth of his wealth and knowledge 1 .
 
@@ -5319,7 +5428,8 @@ Again the cost of a steam-ship is perhaps equivalent to the labour for a fifteen
 
 GROWTH OF WEALTH
 
-IV, vil, §3 And
+IV, vil, §3
+And
 
 meanwhile there has been and probably will be a parallel increase in the power to accumulate.
 
@@ -5360,9 +5470,11 @@ MI
 
 GROWTH OF WEALTH
 
-iv, vn, u §4. The thriftlessness of early times was in a great Security as measure due to the want of security that those who made ofwring 011 P rov i s i° n for the future would enjoy it : only those who were already wealthy were strong enough to hold what they had saved ; the laborious and self-denying peasant who had heaped up a little store of wealth only to see it taken from him by a stronger hand, was a constant warning to his neighbours to enjoy their pleasure arid their rest when they could. The border country between England and Scotland made little progress so long as it was liable to incessant forays; there was very little saving by the French peasants in the eighteenth century when they could escape the plunder of the taxgatherer only by appearing to be poor, or by Irish cottiers, who, on many estates, even forty years ago, were compelled to follow the same course in order to avoid the landlords’ claims of exorbitant rents.
+iv, vn, u §4. The thriftlessness of early times was in a great
+Security as measure due to the want of security that those who made ofwring 011 P rov i s i° n for the future would enjoy it : only those who were already wealthy were strong enough to hold what they had saved ; the laborious and self-denying peasant who had heaped up a little store of wealth only to see it taken from him by a stronger hand, was a constant warning to his neighbours to enjoy their pleasure arid their rest when they could. The border country between England and Scotland made little progress so long as it was liable to incessant forays; there was very little saving by the French peasants in the eighteenth century when they could escape the plunder of the taxgatherer only by appearing to be poor, or by Irish cottiers, who, on many estates, even forty years ago, were compelled to follow the same course in order to avoid the landlords’ claims of exorbitant rents.
 
-Insecurity of this kind has nearly passed away from the civilized world. But we are still suffering in England from the effects of the Poor-law which ruled at the beginning of “last century, and which introduced a new form of insecurity for the working classes. For it arranged that part of their wages should, in effect, be given in the form of poor relief; and that this should be distributed among them in inverse proportion to their industry and thrift and forethought, so that many thought it foolish to make provision for the future.
+Insecurity of this kind has nearly passed away from the civilized world. But we are still suffering in England from the effects of the Poor-law which ruled at the beginning of
+“last century, and which introduced a new form of insecurity for the working classes. For it arranged that part of their wages should, in effect, be given in the form of poor relief; and that this should be distributed among them in inverse proportion to their industry and thrift and forethought, so that many thought it foolish to make provision for the future.
 The traditions and instincts which were fostered by that evil experience are even now a great hindrance to the progress of the working classes; b and the principle which nominally at least underlies the present Poor-law, that the State should take account only of destitution and not at all of merit, acts in the same direction, though with less force.
 
 Insecurity of this kind also is being diminished: the growth of enlightened views as to the duties of the State and of private persons towards the poor, is tending to make it every day more true that those who have helped themselves and endeavoured to provide for their own future will be cared for by society better than the idle and the thoughtless. But the progress in this direction is still slow, and there remains much to be done yet.
@@ -5411,9 +5523,11 @@ SOURCES OF SAVING
 
 into as great extravagance as could have been induced by an iv, vn, §7 improvident and self-indulgent temperament.
 
-The greatest savings are made by those who have been brought up on narrow means to stern hard work, who have retained their simple habits, in spite of success in business, and who nourish a contempt for showy expenditure and a desire to be found at their death richer than they had been thought to be. This type of character is frequent in the quieter parts of old but vigorous countries, and it was very common among the middle classes in the rural districts of England for more than a generation after the pressure of the great French war and the heavy taxes that lingered in its wake.
+The greatest savings are made by those who have been brought up on narrow means to stern hard work, who have retained their simple habits, in spite of success in business, and who nourish a contempt for showy expenditure and a desire to be found at their death richer than they had been thought to be. This type of character is frequent in the quieter parts of old but vigorous countries, and it was very common among the middle classes in the rural districts of
+England for more than a generation after the pressure of the great French war and the heavy taxes that lingered in its wake.
 
-§7. Next, as to the sources of accumulation. The power The source to save depends on an excess of income over necessary expenditure; and this is greatest among the wealthy. In surplus this country most of the larger incomes, but only a few of whether the smaller, are chiefly derived from capital. And, early in that the present century, the commercial classes in England had f rom much more saving habits than either the country gentlemen ca P ital > or the working classes. These causes combined to make English economists of the last generation regard savings as made almost exclusively from the profits of capital.
+§7. Next, as to the sources of accumulation. The power The source to save depends on an excess of income over necessary expenditure; and this is greatest among the wealthy. In surplus this country most of the larger incomes, but only a few of whether the smaller, are chiefly derived from capital. And, early in that the present century, the commercial classes in England had f rom much more saving habits than either the country gentlemen ca P ital > or the working classes. These causes combined to make
+English economists of the last generation regard savings as made almost exclusively from the profits of capital.
 
 But even in modern England rent and the earnings of or rent, the professional men and hired workers are an important source ^pro- 8 of accumulation: and they have been the chief source of it fessional in all the earlier stages of civilization 1 . Moreover, the middle and especially the professional classes have always denied workers, themselves much in order to invest capital in the education of their children; while a great part of the wages of the working classes is invested in the physical health and strength of their children. The older economists took too little account of the fact that the human faculties are as important a means of production as any other kind of capital ; and we may conclude, in opposition to them, that any change in the distribution of wealth which gives more to the wage receivers and less to the capitalists is likely, other things being equal, to hasten the increase of material production, and that it will not
 
@@ -5518,7 +5632,8 @@ GROWTH OF WEALTH
 
 by exchange or by inheritance, by legitimate trade or by unscrupulous forms of speculation, by spoliation or by fraud: the only points with which we are just now concerned are that the growth of wealth involves in general a deliberate waiting for a pleasure which a person has (rightly or wrongly) the power of commanding in the immediate present, and that his willingness so to wait depends on his habit of vividly realizing the future and providing for it.
 
-§9. But let us look more closely at the statement that, as human nature is constituted, an increase in the future pleasure which can be secured by a present given sacrifice will in general increase the amount of present sacrifice that people will make. Suppose, for instance, that villagers have to get timber for building their cottages from the forests; the more distant these are, the smaller will be the return of future comfort got by each day’s work in fetching the wood, “the less will be their future gain from the wealth accumulated probably by each day’s work : and this smallness of the return of future pleasure, to be got at a given present sacrifice, will tend to prevent them from increasing the size of their cottages; and will perhaps diminish on the whole the amount of labour they spend in getting timber. But this rule is not without exception. For, if custom has made them familiar with cottages of only one fashion, the further they are from the woods, and the smaller the usance to be got from the produce of one day’s work, the more days’ work will they give.
+§9. But let us look more closely at the statement that, as human nature is constituted, an increase in the future pleasure which can be secured by a present given sacrifice will in general increase the amount of present sacrifice that people will make. Suppose, for instance, that villagers have to get timber for building their cottages from the forests; the more distant these are, the smaller will be the return of future comfort got by each day’s work in fetching the wood,
+“the less will be their future gain from the wealth accumulated probably by each day’s work : and this smallness of the return of future pleasure, to be got at a given present sacrifice, will tend to prevent them from increasing the size of their cottages; and will perhaps diminish on the whole the amount of labour they spend in getting timber. But this rule is not without exception. For, if custom has made them familiar with cottages of only one fashion, the further they are from the woods, and the smaller the usance to be got from the produce of one day’s work, the more days’ work will they give.
 
 b And similarly if a person expects, not to use his wealth himself, but to let it out on interest, the higher the rate of interest the higher his reward for saving. If the rate of interest on sound investments is 4 per cent., and he gives up £100 worth of enjoyment now, he may expect an annuity of £4 worth of enjoyment: but he can expect only £2 worth, if the rate is 3 per cent. And a fall in the rate of interest will generally lower the margin at which a person finds it just not worth while to give up present pleasures for the sake of those future pleasures that are to be secured by saving some of his means. It will therefore generally cause people to consume a little more now, and to make less provision for future enjoyment. But this rule is not without exception.
 
@@ -5846,7 +5961,8 @@ Australasia ...
 
 India
 
-South Africa Remainder of Empire
+South Africa
+Remainder of Empire
 
 £m. 15,000
 
@@ -5878,7 +5994,8 @@ Biologists and economists have studied the influence which the struggle for surv
 
 §i. Writers on social science from the time of Plato downwards have delighted to dwell on the increased efficiency which labour derives from organization. But in this, as in other cases, Adam Smith gave a new and larger significance to an old doctrine by the philosophic thoroughness with which he explained it, and the practical knowledge with which he illustrated it. After insisting on the advantages of the division of labour, and pointing out how they render it possible for increased numbers to live in comfort on a limited territory, he argued that the pressure of population on the means of subsistence tends to weed out those races who through want of organization or for any other cause are unable to turn to the best account the advantages of the place in which they live.
 
-Before Adam Smith’s book had yet found many readers, biologists were already beginning to make great advances towards understanding the real nature of the differences in organization which separate the higher from the lower animals; and before two more generations had elapsed, Malthus’ historical account of man’s struggle for existence started Darwin on that inquiry as to the effects of the struggle for existence in the animal c and vegetable world, which issued in his discovery of the selective influence constantly played by it. Since that time biology has more than repaid her debt; and economists have in their turn owed much to the many profound analogies which have been discovered between social and especially industrial
+Before Adam Smith’s book had yet found many readers, biologists were already beginning to make great advances towards understanding the real nature of the differences in organization which separate the higher from the lower animals; and before two more generations had elapsed,
+Malthus’ historical account of man’s struggle for existence started Darwin on that inquiry as to the effects of the struggle for existence in the animal c and vegetable world, which issued in his discovery of the selective influence constantly played by it. Since that time biology has more than repaid her debt; and economists have in their turn owed much to the many profound analogies which have been discovered between social and especially industrial
 
 240
 
@@ -5945,7 +6062,8 @@ The caste system was useful at the time, but not free from drawbacks.
 
 INDUSTRIAL ORGANIZATION
 
-capacity for great things, and ultimately perhaps have done more good than harm. But there is no such qualification to the statement that a race does not establish its claim to deserve well of the world by the mere fact that it flourishes in the midst or on the surface of another race. “For, though biology and social science alike show that parasites sometimes benefit in unexpected ways the race on which they thrive; yet in many cases they turn the peculiarities of that race to good account for their own purposes without giving any good return. The fact that there is an economic demand for the services of Jewish and Armenian money-dealers in Eastern Europe and Asia, or for Chinese labour in California, is not by itself a proof, nor even a very strong ground for believing, that such arrangements tend to raise the quality of human life as a whole. For, though a race entirely dependent on its own resources can scarcely prosper unless it is fairly endowed with the most important social virtues ; yet a race, which has not these virtues and which is not capable of independent greatness, may be able to thrive on its relations with another race. b But on the whole, and subject to grave exceptions, those races survive and predominate in which the best qualities are most strongly developed.
+capacity for great things, and ultimately perhaps have done more good than harm. But there is no such qualification to the statement that a race does not establish its claim to deserve well of the world by the mere fact that it flourishes in the midst or on the surface of another race. “For, though biology and social science alike show that parasites sometimes benefit in unexpected ways the race on which they thrive; yet in many cases they turn the peculiarities of that race to good account for their own purposes without giving any good return. The fact that there is an economic demand for the services of Jewish and Armenian money-dealers in Eastern
+Europe and Asia, or for Chinese labour in California, is not by itself a proof, nor even a very strong ground for believing, that such arrangements tend to raise the quality of human life as a whole. For, though a race entirely dependent on its own resources can scarcely prosper unless it is fairly endowed with the most important social virtues ; yet a race, which has not these virtues and which is not capable of independent greatness, may be able to thrive on its relations with another race. b But on the whole, and subject to grave exceptions, those races survive and predominate in which the best qualities are most strongly developed.
 
 §3. This influence of heredity shows itself nowhere more markedly than in social organization. For that must necessarily be a slow growth, the product of many generations : it must be based on those customs and aptitudes of the great mass of the people which are incapable of quick change.
 In early times when religious, ceremonial, political, military and industrial organization were intimately connected, and were indeed but different sides of the same thing, nearly all those nations which were leading, the van of the world’s progress were found to agree in having adopted a more or less strict system of caste: and this fact by itself proved that the distinction of castes was well suited to its environment, and that on the whole it strengthened the races or nations which adopted it. For since it was a controlling factor of life, the nations which adopted it could not have generally prevailed over others, if the influence exerted by it had not been in the main beneficial. Their pre-eminence
@@ -5990,7 +6108,8 @@ INDUSTRIAL ORGANIZATION
 
 IV, VIII, §4
 
-Adam Smith’s moderation, the extravagance of some of his followers.
+Adam
+Smith’s moderation, the extravagance of some of his followers.
 
 caste. For the division of labour between the different ranks of industry and between different individuals in the same rank is so thorough and uncompromising, that the real interests of the producer are sometimes in danger of being sacrificed for the sake of increasing the addition which his work makes to the aggregate production of material wealth.
 
@@ -6060,7 +6179,8 @@ Physio ■ logical explanation.
 
 CHAPTER IX a
 
-INDUSTRIAL ORGANIZATION, CONTINUED.
+INDUSTRIAL ORGANIZATION,
+CONTINUED.
 
 DIVISION OF LABOUR.
 
@@ -6122,7 +6242,8 @@ Again, in a clothing or a boot factory, a person who sews, whether by hand or ma
 
 DIVISION OF LABOUR
 
-IV, IX, §2 The
+IV, IX, §2
+The
 
 uniformity of many processes in the wood and metal trades.
 
@@ -6166,14 +6287,16 @@ Machine-
 
 made
 
-machinery is introducing the new era of Interchangeable Parts.
+machinery is introducing the new era of Interchangeable
+Parts.
 
 DIVISION OF LABOUR
 
 There were no slide-lathes, planing machines or boring tools, such as now render mechanical accuracy of construction almost a matter of certainty. Everything depended on the individual mechanic’s accuracy of hand and eye; yet mechanics generally were much less skilled then than they are now. The way in which Boulton and Watt contrived partially to get over the difficulty was to confine their workmen to special classes of work, and make them as expert in them as possible. By continued practice in handling the same tools and fabricating the same articles, they thus acquired great individual proficiency 1 .” Thus machinery constantly supplants and renders unnecessary that purely manual skill, the attainment of which was, even up to Adam Smith’s time, the chief advantage of division of labour. But this influence is more than countervailed by its tendency to increase the scale of manufactures and to make them more complex; and therefore to increase the opportunities for division of labour of all kinds, and especially in the matter of business management.
 
 §4. The powers of machinery to do work that requires too much accuracy to be done by hand are perhaps best seen in some branches of the metal industries in which the system of Interchangeable Parts is being rapidly developed.
-It is only after long training and with much care and labour that the hand can make one piece of metal accurately to resemble or to fit into another: and after all the accuracy is not perfect. But this is just the work which a well made machine can do most easily and most perfectly. For instance, if sowing and reaping machines had to be made by hand, their first cost would be very high; and when any part of them was broken, it could be replaced only at a great cost by sending the machine back to the manufacturer or by bringing a highly skilled mechanic to the machine. But as it is, the manufacturer keeps in a store many facsimiles of the broken part, which were made by the same machinery, and are therefore interchangeable with it. A farmer in the North-West of America, perhaps a hundred miles away from any good mechanic’s shop, can yet use complicated machinery
+It is only after long training and with much care and labour that the hand can make one piece of metal accurately to resemble or to fit into another: and after all the accuracy is not perfect. But this is just the work which a well made machine can do most easily and most perfectly. For instance, if sowing and reaping machines had to be made by hand, their first cost would be very high; and when any part of them was broken, it could be replaced only at a great cost by sending the machine back to the manufacturer or by bringing a highly skilled mechanic to the machine. But as it is, the manufacturer keeps in a store many facsimiles of the broken part, which were made by the same machinery, and are therefore interchangeable with it. A farmer in the North-
+West of America, perhaps a hundred miles away from any good mechanic’s shop, can yet use complicated machinery
 
 1 Smiles, Boulton and Watt , pp. 170-1.
 
@@ -6311,7 +6434,9 @@ economic use of specialized skill and machinery requires that they should be ful
 
 occupied.
 
-It is true that the American agriculturist is an able man, and that his children rise rapidly in the world. a But partly because land is plentiful, and he generally owns the farm that he cultivates, he has better social conditions than the English; he has always had to think for himself, and has long had to use and to repair complex machines. 1 * The English agricultural labourer has had many great disadvantages to contend with. Till recently he had little education; and he was in a great measure under a semi-feudal rule, which was not without its advantages, but which repressed enterprise and even in some degree self-respect. These narrowing causes are removed. He is now fairly well educated in youth. He learns to handle various machinery; he is less dependent on the good-will of any particular squire or group of farmers; and, since his work is more various, and educates intelligence more than the lowest grades of town work do, he is tending to rise both absolutely and relatively.
+It is true that the American agriculturist is an able man, and that his children rise rapidly in the world. a But partly because land is plentiful, and he generally owns the farm that he cultivates, he has better social conditions than the
+English; he has always had to think for himself, and has long had to use and to repair complex machines. 1 * The
+English agricultural labourer has had many great disadvantages to contend with. Till recently he had little education; and he was in a great measure under a semi-feudal rule, which was not without its advantages, but which repressed enterprise and even in some degree self-respect. These narrowing causes are removed. He is now fairly well educated in youth. He learns to handle various machinery; he is less dependent on the good-will of any particular squire or group of farmers; and, since his work is more various, and educates intelligence more than the lowest grades of town work do, he is tending to rise both absolutely and relatively.
 
 §7. We must now proceed to consider what are the conditions under which the economies in production arising from division of labour can best be secured. It is obvious that the efficiency of specialized machinery or specialized skill is but one condition of its economic use; the other is that sufficient work should be found to keep it well employed. As Babbage pointed out, in a large factory
 
@@ -6349,7 +6474,8 @@ while others again, especially those connected with the growth of knowledge and 
 
 CHAPTER X
 
-INDUSTRIAL ORGANIZATION, CONTINUED.
+INDUSTRIAL ORGANIZATION,
+CONTINUED.
 
 THE CONCENTRATION OF
 SPECIALIZED INDUSTRIES IN
@@ -6385,7 +6511,8 @@ conditions;
 
 businesses ; they enabled the production of certain classes of goods to be kept on the right track for satisfying the needs of purchasers far away; and they created new wants among consumers, by showing them at fairs or at their own houses new goods from distant lands. “An industry concentrated in certain localities is commonly, though perhaps not quite accurately, described as a localized industry 1 .
 
-This elementary localization of industry gradually prepared the way for many of the modern developments of division of labour in the mechanical arts and in the task of business management. Even now we find industries of a primitive fashion localized in retired villages of central Europe, and sending their simple wares even to the busiest haunts of modern industry. In Russia the expansion of a family group into a village has often been the cause of a localized industry; and there are an immense number of villages each of which carries on only one branch of production, or even only a part of one 2 .
+This elementary localization of industry gradually prepared the way for many of the modern developments of division of labour in the mechanical arts and in the task of business management. Even now we find industries of a primitive fashion localized in retired villages of central
+Europe, and sending their simple wares even to the busiest haunts of modern industry. In Russia the expansion of a family group into a village has often been the cause of a localized industry; and there are an immense number of villages each of which carries on only one branch of production, or even only a part of one 2 .
 
 §2. Many various causes have led to the localization of industries; but the chief causes have been physical conditions; such as the character of the climate and the soil, the existence of mines and quarries in the neighbourhood, or within easy access by land or water. Thus metallic industries have generally been either near mines or in places where fuel was cheap. The iron industries in England first sought those districts in which charcoal was plentiful, and
 
@@ -6401,10 +6528,13 @@ THEIR VARIOUS ORIGINS
 
 afterwards they went to the neighbourhood of collieries 1 .
 Staffordshire makes many kinds of pottery, all the materials of which are imported from a long distance; but she has cheap coal and excellent clay for making the heavy “ saggars ” or boxes in which the pottery is placed while being fired.
-Straw plaiting has its chief home in Bedfordshire, where straw has just the right proportion of silex to give strength without brittleness; and Buckinghamshire beeches have afforded the material for the Wycombe chairmaking.® The Sheffield cutlery trade is due chiefly to the excellent grit of which its grindstones are made.
+Straw plaiting has its chief home in Bedfordshire, where straw has just the right proportion of silex to give strength without brittleness; and Buckinghamshire beeches have afforded the material for the Wycombe chairmaking.® The
+Sheffield cutlery trade is due chiefly to the excellent grit of which its grindstones are made.
 
 Another chief cause has been the patronage of a court.
-The rich folk there assembled make a demand for goods of specially high quality, and this attracts skilled workmen from a distance, and educates those on the spot. When an Eastern potentate changed his residence — and, partly for sanitary reasons, this was constantly done — the deserted town was apt to take refuge in the development of a specialized industry, which had owed its origin to the presence of the court. But very often the rulers deliberately invited artisans from a distance and settled them in a group together. Thus the mechanical faculty of Lancashire is said to be due to the influence of Norman smiths who were settled at Warrington by Hugo de Lupus in William the Conqueror’s time. b And the greater part of England's manufacturing industry before the era of cotton and steam had its course directed by settlements of Flemish and other artisans; many of which were made under the immediate direction of Plantagenet and Tudor kings. These immigrants taught us how to weave woollen and worsted stuffs, though for a long time we sent our cloths to the Netherlands to be fulled and dyed. They taught us how to cure herrings, how to manufacture silk, how to make lace, glass, and paper, and to provide for many other of our wants 2 .
+The rich folk there assembled make a demand for goods of specially high quality, and this attracts skilled workmen from a distance, and educates those on the spot. When an
+Eastern potentate changed his residence — and, partly for sanitary reasons, this was constantly done — the deserted town was apt to take refuge in the development of a specialized industry, which had owed its origin to the presence of the court. But very often the rulers deliberately invited artisans from a distance and settled them in a group together. Thus the mechanical faculty of Lancashire is said to be due to the influence of Norman smiths who were settled at Warrington by Hugo de Lupus in William the
+Conqueror’s time. b And the greater part of England's manufacturing industry before the era of cotton and steam had its course directed by settlements of Flemish and other artisans; many of which were made under the immediate direction of Plantagenet and Tudor kings. These immigrants taught us how to weave woollen and worsted stuffs, though for a long time we sent our cloths to the Netherlands to be fulled and dyed. They taught us how to cure herrings, how to manufacture silk, how to make lace, glass, and paper, and to provide for many other of our wants 2 .
 
 1 The later wanderings of the iron industry from Wales, Staffordshire and Shropshire to Scotland and the North of England are well shown in the tables submitted by Sir Lowthian Bell to the recent Commission on the Depression of Trade and Industry. See their Second Report, Part I, p. 320.
 
@@ -6474,7 +6604,8 @@ Sometimes however a localized industry makes too extensive demands for one kind 
 
 a plentiful supply of general labour, is often put to great shifts for want of some special skilled labour; and a skilled workman, when thrown out of employment in it, has no easy refuge. Social forces here co-operate with economic: there are often strong friendships between employers and employed : but neither side likes to feel that in case of any disagreeable incident happening between them, they must go on rubbing against one another: both sides like to be able easily to break off old associations should they become irksome. a These difficulties are still a great obstacle to the success of any business in which special skill is needed, but which is not in the neighbourhood of others like it : they are however being diminished by the railway, the printing-press and the telegraph.
 
-On the other hand a localized industry has some disadvantages as a market for labour if the work done in it is chiefly of one kind, such for instance as can be done only by strong men. In those iron districts in which there are no textile or other factories to give employment to women and children, wages are high and the cost of labour dear to the employer, while the average money earnings of each family are low. But the remedy for this evil is obvious, and is found in the growth in the same neighbourhood of industries of a supplementary character. Thus textile industries are constantly found congregated in the neighbourhood of mining and engineering industries, i n some cases having been attracted by almost imperceptible steps; in others, as for instance at Barrow, having been started deliberately on a large scale in order to give variety of employment in a place where previously there had been but little demand for the work of women and children.
+On the other hand a localized industry has some disadvantages as a market for labour if the work done in it is chiefly of one kind, such for instance as can be done only by strong men. In those iron districts in which there are no textile or other factories to give employment to women and children, wages are high and the cost of labour dear to the employer, while the average money earnings of each family are low. But the remedy for this evil is obvious, and is found in the growth in the same neighbourhood of industries of a supplementary character. Thus textile industries are constantly found congregated in the neighbourhood of mining and engineering industries, i n some cases having been attracted by almost imperceptible steps; in others, as for instance at
+Barrow, having been started deliberately on a large scale in order to give variety of employment in a place where previously there had been but little demand for the work of women and children.
 
 The advantages of variety of employment are combined with those of localized industries in some of our manufacturing towns, and this is a chief cause of their continued growth.
 But on the other hand the value which the central sites of a large town have for trading purposes, enables them to command much higher ground-rents than the situations are worth for factories, even when account is taken of this combination of advantages: and there is a similar competition for dwelling space between the employees of the trading
@@ -6509,7 +6640,8 @@ The influence of improved means of communication on the geographical distributio
 
 IV, M4
 
-Illustration from the recent history of England.
+Illustration from the recent history of
+England.
 
 The
 
@@ -6519,7 +6651,8 @@ LOCALIZED INDUSTRIES
 
 their crafts near to the consumers who will purchase their wares* These two opposing tendencies are well illustrated by the recent history of the English people.
 
-On the one hand the steady cheapening of freights, the opening of railways from the agricultural districts of America and India to the sea-board, and the adoption by England of a free-trade policy, have led to a great increase in her importation of raw produce. But on the other hand the growing cheapness, rapidity and comfort of foreign travel, are inducing her trained business men and her skilled artisans to pioneer the way for new industries in other lands, and to help them to manufacture for themselves goods which they have been wont to buy from England. English mechanics have taught people in almost every part of the world how to use English machinery, and even how to make similar machinery; and English miners have opened out mines of ore which have diminished the foreign demand for many of England’s products.®
+On the one hand the steady cheapening of freights, the opening of railways from the agricultural districts of America and India to the sea-board, and the adoption by England of a free-trade policy, have led to a great increase in her importation of raw produce. But on the other hand the growing cheapness, rapidity and comfort of foreign travel, are inducing her trained business men and her skilled artisans to pioneer the way for new industries in other lands, and to help them to manufacture for themselves goods which they have been wont to buy from England. English mechanics have taught people in almost every part of the world how to use English machinery, and even how to make similar machinery; and
+English miners have opened out mines of ore which have diminished the foreign demand for many of England’s products.®
 
 One of the most striking movements towards the specialization of a country’s industries, which history records, is the rapid increase of the non-agricultural population of England in recent times. The exact nature of this change is however liable to be misunderstood; and its interest is so great, both for its own sake, and on account of the illustrations it affords of the general principles which we have been discussing in the preceding chapter and in this, that we may with advantage pause here to consider it a little.
 
@@ -6531,7 +6664,8 @@ These self-sufficing habits died slowly; but most of them had nearly disappeared
 
 CHANGES IN VOLUME OF ENGLISH INDUSTRIES
 
-it is probable that the labour spent on the land at this time was not a much less part of the whole industry of the country than in the Middle Ages : for, in spite of her ceasing to export wool and wheat, there was so great an increase in the produce forced from her soil, that the rapid improvement in the arts of her agriculturists scarcely availed to hold in check the action of the law of diminishing return. But gradually a great deal of labour has been diverted from the fields to making expensive machinery for agricultural purposes. This change did not exert its full influence upon the numbers of those who were reckoned as agriculturists so long as the machinery was drawn by horses: for the work of tending them and supplying them with food was regarded as agricultural. But in recent years a rapid growth of the use of steam power in the fields has coincided with the increased importation of farm produce. The coal-miners who supply these steam-engines with fuel, and the mechanics who make them and manage them in the fields are not reckoned as occupied on the land, though the ultimate aim of their labour is to promote its cultivation. The real diminution then of England’s agriculture is not so great as at first sight appears; but there has been a change in its distribution.® b Many tasks which used once to be performed by agricultural labourers are now done by specialized workers who are classed as in the building, or road-making industries, as carriers and so on.
+it is probable that the labour spent on the land at this time was not a much less part of the whole industry of the country than in the Middle Ages : for, in spite of her ceasing to export wool and wheat, there was so great an increase in the produce forced from her soil, that the rapid improvement in the arts of her agriculturists scarcely availed to hold in check the action of the law of diminishing return. But gradually a great deal of labour has been diverted from the fields to making expensive machinery for agricultural purposes. This change did not exert its full influence upon the numbers of those who were reckoned as agriculturists so long as the machinery was drawn by horses: for the work of tending them and supplying them with food was regarded as agricultural. But in recent years a rapid growth of the use of steam power in the fields has coincided with the increased importation of farm produce. The coal-miners who supply these steam-engines with fuel, and the mechanics who make them and manage them in the fields are not reckoned as occupied on the land, though the ultimate aim of their labour is to promote its cultivation. The real diminution then of
+England’s agriculture is not so great as at first sight appears; but there has been a change in its distribution.® b Many tasks which used once to be performed by agricultural labourers are now done by specialized workers who are classed as in the building, or road-making industries, as carriers and so on.
 And, partly for this reason the number of people who reside in purely agricultural districts has seldom diminished fast; and has often increased, even though the number of those engaged in agriculture has been diminishing rapidly.
 
 Attention has already been called to the influence which the importation of agricultural produce exerts in altering the relative values of different soils: those falling most in value which depended chiefly on their wheat crops, and which were not naturally fertile, though they were capable of being made to yield fairly good crops by expensive methods of cultivation.
@@ -6551,7 +6685,8 @@ Those set free from agriculture have gone not to manufactures
 
 but chiefly to industries in which there has been no great increase in the efficiency of labour.
 
-been still further altered. A striking instance of the influence of the new means of transport is seen in those pastoral districts in the remoter parts of the United Kingdom, which send dairy products by special express trains to London and other large towns, meanwhile drawing their own supplies of wheat from the further shores of the Atlantic or even the Pacific Ocean.
+been still further altered. A striking instance of the influence of the new means of transport is seen in those pastoral districts in the remoter parts of the United Kingdom, which send dairy products by special express trains to
+London and other large towns, meanwhile drawing their own supplies of wheat from the further shores of the Atlantic or even the Pacific Ocean.
 
 But next, the changes of recent years have not, as would at first sight appear probable, increased the proportion of the English people who are occupied in manufactures. The output of England’s manufactures is certainly many times as great now as it was at the middle of the last century; but those occupied in manufacture of every kind were as large a percentage of the population in 1851 as in 1901 ;* although those who make the machinery and implements which do a great part of the work of English agriculture, swell the numbers of the manufacturers.
 
@@ -6578,7 +6713,8 @@ Transition of the subject of the next chapter.
 
 CHAPTER XI'
 
-INDUSTRIAL ORGANIZATION, CONTINUED.
+INDUSTRIAL ORGANIZATION,
+CONTINUED.
 
 PRODUCTION ON A LARGE SCALE b
 
@@ -6760,7 +6896,8 @@ PRODUCTION ON A LARGE SCALE
 
 iv, xi, §6 time in using their judgment. Until lately these advantages have been generally outweighed by the greater facilities which the small shopkeeper has for bringing his goods to the door of his customers; for humouring their several tastes; and for knowing enough of them individually to be able safely to lend them capital, in the form of selling them goods on credit.
 
-owing to But within recent years there have been many changes S’*"-* telling on the side of large establishments. The habit of payments buying on credit is passing away; and the personal relations between shopkeeper and customer are becoming more distant.
+owing to But within recent years there have been many changes
+S’*"-* telling on the side of large establishments. The habit of payments buying on credit is passing away; and the personal relations between shopkeeper and customer are becoming more distant.
 The first change is a great step forwards: the second is on some accounts to be regretted, but not on all ; for it is partly due to the fact that the increase of true self-respect among the wealthier classes is making them no longer care for the subservient personal attentions they used to require. Again, the growing value of time makes people less willing than they were to spend several hours in shopping; they now often prefer to spend a few minutes in writing out a long list of orders from a varied and detailed price-list; and this they are enabled to do easily by the growing facilities for ordering and receiving parcels by post and in other ways.
 “And when they do go shopping, tramcars and local trains are often at hand to take them easily and cheaply to the large central shops of a neighbouring town. All these changes render it more difficult than it was for the small shopkeeper to hold his own even in the provision trade, and others in which no great variety of stock is required, and the But in many trades the ever-growing variety of commovariety'o? ^ties, a °d those rapid changes of fashion which now extend the good* their baneful influence through almost every rank of society, demand" 011 we ight the balance even more heavily against the small dealer, for he cannot keep a sufficient stock to offer much variety of choice, and if he tries to follow any movement of fashion closely, a larger proportion of his stock will be left stranded by the receding tide than -in the case of a large shopkeeper. Again, in some branches of the clothing and furniture and other trades the increasing cheapness of machine-made goods is leading people to buy ready-made
 
@@ -6799,9 +6936,12 @@ The case of agriculture is deferred.
 
 themselves time is on the side of large ships, especially in the passenger trade 1 . As a consequence the arguments in favour of the State's undertaking business are stronger in some branches of the carrying trade than in any other, except the allied undertakings of carrying away refuse, and bringing in water, gas, etc. 2
 
-The contest between large and small mines and quarries has not so clearly marked a tendency. The history of the State management of mines is full of very dark shadows; for the business of mining depends too much on the probity of its managers and their energy and judgment in matters of detail as well as of general principle, to be well managed by State officials: and for the same reason the small mine or quarry may fairly be expected, other things being equal, to hold its own against the large one. But in some cases the cost of deep shafts, of machinery and of establishing means of communication, are too great to be borne by any but a very large business.®
+The contest between large and small mines and quarries has not so clearly marked a tendency. The history of the
+State management of mines is full of very dark shadows; for the business of mining depends too much on the probity of its managers and their energy and judgment in matters of detail as well as of general principle, to be well managed by
+State officials: and for the same reason the small mine or quarry may fairly be expected, other things being equal, to hold its own against the large one. But in some cases the cost of deep shafts, of machinery and of establishing means of communication, are too great to be borne by any but a very large business.®
 
-In agriculture there is not much division of labour, and there is no production on a very large scale; for a so-called “large farm” does not employ a tenth part of the labour which is collected in a factory of moderate dimensions. This is partly due to natural causes, to the changes of the seasons and to the difficulty of concentrating a great deal of labour in any one place; b but it is partly also due to causes connected with varieties of land tenure. And it will be best to postpone discussion of all of them till we come to study demand and supply in relation to land in the sixth Book. c
+In agriculture there is not much division of labour, and there is no production on a very large scale; for a so-called
+“large farm” does not employ a tenth part of the labour which is collected in a factory of moderate dimensions. This is partly due to natural causes, to the changes of the seasons and to the difficulty of concentrating a great deal of labour in any one place; b but it is partly also due to causes connected with varieties of land tenure. And it will be best to postpone discussion of all of them till we come to study demand and supply in relation to land in the sixth Book. c
 
 1 A ship’s carrying power varies as the cube of her dimensions, while the resistance offered by the water increases only a little faster than the square of her dimensions; so that a large ship requires less coal in proportion to its tonnage than a small one. It also requires less labour, especially that of navigation: while to passengers it offers greater safety and comfort, more choice of company and better professional attendance. In short, the small ship has no chance of competing with the large ship between ports which large ships can easily enter, and between which the traffic is sufficient to enable them to fill up quickly.
 
@@ -6811,7 +6951,8 @@ In agriculture there is not much division of labour, and there is no production 
 
 CHAPTER XII*
 
-INDUSTRIAL ORGANIZATION, CONTINUED.
+INDUSTRIAL ORGANIZATION,
+CONTINUED.
 
 BUSINESS MANAGEMENT*
 
@@ -6882,7 +7023,8 @@ THE UNDERTAKER WHO IS NOT AN EMPLOYER
 
 Manchester warehousemen give themselves to studying the rv, hi, $ 4 movements o,f fashion, the markets for raW^materials, the general state of trade, of the money market and of politics, and all other causes that are likely to influence the prices of different kinds of goods during the coming season ; and after employing, if necessary, skilled designers to carry out their ideas (just as the building speculator in the previous case employed architects), they give out to manufacturers in different parts of the world contracts for making the goods on which they have determined to risk their capital.
 
-In the clothing trades especially we see a revival of what in house has been called the “house industry,” which prevailed long ,ndustn “* ago in the textile industries; that is, the system in which large undertakers give out work to be done in cottages and very small workshops to persons who work alone or with the aid of some members of their family, or who perhaps employ two or three hired assistants 1 . In remote villages in almost every county of England agents of large undertakers come round to give out to the cottagers partially prepared materials for goods of all sorts, but especially clothes such as shirts and collars and gloves; and take back with them the finished goods. It is however in the great capital cities of the world, and in other large towns, especially old towns, where there is a great deal of unskilled and unorganized labour, with a somewhat low physique and morale, that the system is most fully developed, especially in the clothing trades, which employ two hundred thousand people in London alone, and in the cheap furniture trades. There is a continual contest between the factory and the domestic system, now one gaining ground and now the other: for
+In the clothing trades especially we see a revival of what in house has been called the “house industry,” which prevailed long ,ndustn “* ago in the textile industries; that is, the system in which large undertakers give out work to be done in cottages and very small workshops to persons who work alone or with the aid of some members of their family, or who perhaps employ two or three hired assistants 1 . In remote villages in almost every county of England agents of large undertakers come round to give out to the cottagers partially prepared materials for goods of all sorts, but especially clothes such as shirts and collars and gloves; and take back with them the finished goods. It is however in the great capital cities of the world, and in other large towns, especially old towns, where there is a great deal of unskilled and unorganized labour, with a somewhat low physique and morale, that the system is most fully developed, especially in the clothing trades, which employ two hundred thousand people in
+London alone, and in the cheap furniture trades. There is a continual contest between the factory and the domestic system, now one gaining ground and now the other: for
 
 1 German economists call this “factory like” (fabrikmiissig) house industry, as distinguished from the “national” house industry, which uses the intervals of other work (especially the winter interruptions of agriculture) for subsidiary work in making textile and other goods. (See Schonberg on Gewerbe in his' Handbuch.) Domestic workers of this last class were common all over Europe in the Middle Ages but are now becoming rare except in the mountains and in eastern Europe. They are not always well advised in their choice of work; and much of what they make could be made better with far less labour in factories, so that it cannot be sold profitably in the open market: but for the most part they make for their own or their neighbours’ use, and thus save the profits of a series of middlemen. * Compare Survival of Domestic Industries by Gonner in the Economic Journal , Vol. II.
 
@@ -6925,7 +7067,8 @@ For while the success of a factory depends in a great measure on its having a se
 
 §5. When the profits of business are under discussion they are generally connected in people’s minds with the employer of labour: “the employer” is often taken as a term practically coextensive with the receiver of business profits. But the instances which we have just considered are sufficient to illustrate the truth that the superintendence of labour is but one side, and often not the most important side of business work; and that the employer who undertakes the whole risks of his business really performs two entirely distinct services on behalf of the community, and requires a twofold ability.
 
-*To return to a class of considerations already noticed (IV, xi, §§4 and 5), the manufacturer who makes goods not to meet special orders but for the general market, must, in his first r6le as merchant and organizer of production, have a thorough knowledge of things in his own trade. He must have the power of forecasting the broad movements of production and consumption, of seeing where there is an opportunity for supplying a new commodity that will meet a real want or improving the plan of producing an old commodity.
+*To return to a class of considerations already noticed
+(IV, xi, §§4 and 5), the manufacturer who makes goods not to meet special orders but for the general market, must, in his first r6le as merchant and organizer of production, have a thorough knowledge of things in his own trade. He must have the power of forecasting the broad movements of production and consumption, of seeing where there is an opportunity for supplying a new commodity that will meet a real want or improving the plan of producing an old commodity.
 He must be able to judge cautiously and undertake risks boldly; and he must of course understand the materials and machinery used in his trade.
 
 But secondly in this rdle of employer he must be a natural leader of men. He must have a power of first choosing his assistants rightly and then trusting them fully; of interesting them in the business and of getting them to trust him, so as to bring out whatever enterprise and power of origination
@@ -7060,7 +7203,8 @@ many directions in which they have hitherto failed, and may far exceed the great
 The same may be said of the undertakings of Governments imperial and local : they also may have a great future before them, but up to the present time the tax-payer who undertakes the ultimate risks has not generally succeeded in exercising an efficient control over the businesses, and in securing officers who will do their work with as much energy and enterprise as is shown in private establishments.
 
 a The problems of largejoint-stock company administration, as well as of Governmental business, involve however many complex issues into which we cannot enter here. They are urgent, because very large businesses have recently increased fast, though perhaps not quite so fast as is commonly supposed.
-The change has been brought about chiefly by the development of processes and methods in manufacture and mining, in transport and banking, which are beyond the reach of any but very large capitals; and by the increase in the scope and functions of markets, and in the technical facilities for handling large masses of goods. The democratic element in Governmental enterprise was at first almost wholly vivifying: but experience shows creative ideas and experiments in business technique, and in business organization, to be very rare in Governmental undertakings, and not very common in private enterprises which have drifted towards bureaucratic methods as the result of their great age and large size. A new danger is thus threatened by the narrowing of the field of industry which is open to the vigorous initiative of smaller businesses.
+The change has been brought about chiefly by the development of processes and methods in manufacture and mining, in transport and banking, which are beyond the reach of any but very large capitals; and by the increase in the scope and functions of markets, and in the technical facilities for handling large masses of goods. The democratic element in
+Governmental enterprise was at first almost wholly vivifying: but experience shows creative ideas and experiments in business technique, and in business organization, to be very rare in Governmental undertakings, and not very common in private enterprises which have drifted towards bureaucratic methods as the result of their great age and large size. A new danger is thus threatened by the narrowing of the field of industry which is open to the vigorous initiative of smaller businesses.
 
 Production on the largest scale of all is to be seen chiefly in the United States, where giant businesses, with some touch of monopoly, are commonly called “trusts.” Some of these trusts have grown from a single root. But most of them have been developed by the amalgamation of many independent businesses; and a first step towards this combination was generally an association, or “cartel” to use a German term, of a rather loose kind. b
 
@@ -7075,7 +7219,8 @@ b But unfortunately the system has very great difficulties of its own. For human
 
 jo 305 «I
 
-IV, xh, § 10 Co-
+IV, xh, § 10
+Co-
 
 operative association in its ideal form
 
@@ -7106,7 +7251,9 @@ CO-OPERATIVE SOCIETIES
 
 or Piece-work, and agrees in addition to divide among them a certain share of any profits that may be made above a fixed minimum; it being hoped that the firm will find a material as well as a moral reward in the diminution of friction, in the increased willingness of its employees to go out of their way to do little things that may be of great benefit comparatively to the firm, and lastly in attracting to itself workers of more than average ability and industry 1 .“
 
-b Another partially co-operative scheme is that of some Oldham cotton-mills: they are really joint-stock companies; but among their shareholders are many working men who have a special knowledge of the trade, though they often prefer not to be employed in the mills of which they are part owners. c And another is that of the Productive establishments, owned by the main body of co-operative stores, through their agents, the Co-operative Wholesale Societies. In the Scotch Wholesale, but not in the English, the workers, as such, have some share in the management and in the profits of the works.
+b Another partially co-operative scheme is that of some
+Oldham cotton-mills: they are really joint-stock companies; but among their shareholders are many working men who have a special knowledge of the trade, though they often prefer not to be employed in the mills of which they are part owners. c And another is that of the Productive establishments, owned by the main body of co-operative stores, through their agents, the Co-operative Wholesale Societies. In the
+Scotch Wholesale, but not in the English, the workers, as such, have some share in the management and in the profits of the works.
 
 d At a later stage we shall have to study all those various co-operative and semi-co-operative forms of business more in detail, and to inquire into the causes of their success or failure in different classes of business, wholesale and retail, agricultural, manufacturing and trading. But we must not pursue this inquiry further now. Enough has been said to show that the world is only just beginning to be ready for the higher work of the co-operative movement ; and that its many different forms may therefore be reasonably expected to attain a larger success in the future than in the past; and to offer excellent opportunities for working men to practise themselves in the work of business management, to grow into the trust and confidence of others, and gradually rise to posts in which their business abilities will find scope.
 
@@ -7230,7 +7377,8 @@ For as a rule a large business can be kept going only by transactions which, aft
 But in those large manufacturing and trading businesses in which there is a quick return and a straightforward routine, the whole profits on the turn-over are often so very small that a person who falls behind his rivals by even a small percentage loses a large sum at every turn-over; while in those large businesses which are difficult and do not rely on routine, and which afford high profits on the turn-over to really able management, there are no profits at all to be got by anyone who attempts the task with only ordinary ability.
 
 These two sets of forces, the one increasing the capital at the command of able men, and the other destroying the capital that is in the hands of weaker men, bring about the result that there is a far more close correspondence between the ability of business men and the size of the businesses which they own than at first sight would appear probable.
-And when to this fact we add all the many routes, which we have already discussed, by which a man of great natural business ability can work his way up high in some private firm or public company, we may conclude that wherever there is work on a large scale to be done in such a country as England, the ability and the capital required for it are pretty sure to be speedily forthcoming.
+And when to this fact we add all the many routes, which we have already discussed, by which a man of great natural business ability can work his way up high in some private firm or public company, we may conclude that wherever there is work on a large scale to be done in such a country as
+England, the ability and the capital required for it are pretty sure to be speedily forthcoming.
 
 Further, just as industrial skill and ability are getting every day to depend more and more on the broad faculties of judgment, promptness, resource, carefulness and steadfastness of purpose — faculties which are not specialized to any one trade, but which are more or less useful in all — so it is
 
@@ -7557,7 +7705,8 @@ The theory of buying and selling becomes therefore much more complex when we tak
 
 CHAPTER 111“
 
-EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY 1 *
+EQUILIBRIUM OF
+NORMAL DEMAND AND SUPPLY 1 *
 
 §l. c We have next to inquire what causes govern supply prices, that is prices which dealers are willing to accept for different amounts. In the last chapter we looked at the affairs of only a single day; and supposed the stocks offered for sale to be already in existence. But of course these stocks are dependent on the amount of wheat sown in the preceding year; and that, in its turn, was largely influenced by the farmers’ guesses as to the price which they would get for it in this year. This is the point at which we have to work in the present chapter.
 
@@ -7603,7 +7752,8 @@ We may revert to the analogy between the supply price and the demand price of a 
 
 REAL COST OF PRODUCTION. FACTORS OF PRODUCTION
 
-kinds of labour that are directly or indirectly involved in v, m, making it; together with the abstinences or rather the waitings required for saving the capital used in making it: all these efforts and sacrifices together will be called the 'real cost of production of the commodity. The b sums of Real and money that have to be paid for these efforts and sacrifices will be called either its money cost of production, or, for production. shortness, its expenses of production ; they are the prices Expenses which have to be paid in order to call forth an adequate supply of the efforts and waitings that are required for making it; or, in other words, they are its supply price 1 .
+kinds of labour that are directly or indirectly involved in v, m, making it; together with the abstinences or rather the waitings required for saving the capital used in making it: all these efforts and sacrifices together will be called the
+'real cost of production of the commodity. The b sums of Real and money that have to be paid for these efforts and sacrifices will be called either its money cost of production, or, for production. shortness, its expenses of production ; they are the prices Expenses which have to be paid in order to call forth an adequate supply of the efforts and waitings that are required for making it; or, in other words, they are its supply price 1 .
 
 The analysis of the expenses of production of a commodity might be carried backward to any length; but it is seldom worth while to go back very far. It is for instance often sufficient to take the supply prices of the different kinds of raw materials used in any manufacture as ultimate facts, without analysing these supply prices into the several elements of which they are composed ; otherwise indeed the analysis would never end. We may then arrange the things that are required for making a commodity into whatever groups are convenient, and call them its factors of production. Factors of Its expenses of production when any given amount of it is P roduct,on - produced are thus the supply prices of the corresponding quantities of its factors of production. And the sum of these is the supply price of that amount of the commodity.
 
@@ -7701,7 +7851,8 @@ EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY
 
 v, hi, §5 written against that amount 1 . As the “flow, or (annual) amount of the commodity increases, the supply price may either increase or diminish; or it may even alternately increase and diminish 2 . For if nature is offering a sturdy resistance to man’s efforts to wring from her a larger supply of raw material, while at that particular stage there is no great room for introducing important new economies into the manufacture, the supply price will rise; b but if the volume of production were greater, it would perhaps be profitable to substitute largely machine work for hand work and steam power for muscular force; and the increase in the volume of production would have diminished the expenses of production of the commodity of our representative
 
-1 Measuring, as in the case of the demand curve, amounts of the commodity along Ox and prices parallel to Oy, we get for each point M along Ox a line MP drawn at right angles to it measuring the supply price for the amount OM, the extremity of which, P, may be called a supply point ; this pi ice MP being made up of the supply prices of the several factors of production for the amount OM. The locus of P may be called the supply curve.
+1 Measuring, as in the case of the demand curve, amounts of the commodity along Ox and prices parallel to Oy, we get for each point M along Ox a line MP drawn at right angles to it measuring the supply price for the amount OM, the extremity of which, P, may be called a supply point ; this pi ice MP being made up of the supply prices of the several factors of production for the amount
+OM. The locus of P may be called the supply curve.
 
 Suppose, for instance, that we classify the expenses of production of our representative firm, when an amount OM of cloth is being produced under the heads of (i) Mp l9 the supply price of the wool and other circulating capital which would be consumed in making it, (ii) p x px the corresponding wearand-tear and depreciation on buildings, machinery and other fixed capital; (iii) p 2 p$ the interest and insurance on all the capital, (iv) /> 3 /> 4 the wages of those who work in the factory, and (v) p^P the gross earnings of management, etc. of those who undertake the risks and direct the work. Thus as M moves from O towards the right pxy p 2 y p 3 , pi will each trace out a curve, and the ultimate supply curve traced out by P will be thus shown as obtained by superimposing the supply curves for the several factors of production of the cloth.
 
@@ -7780,7 +7931,9 @@ These considerations point to the great importance of the element of time in rel
 
 v, ill, 56
 
-Loose connection between supply price and real cost of production; significance of the phrases Normal equilibrium and In the long run.
+Loose connection between supply price and real cost of production; significance of the phrases
+Normal equilibrium and
+In the long run.
 
 EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY
 
@@ -7792,7 +7945,9 @@ The former preponderates in market values:
 
 and some on a physical ; of which some are competitive and some are not. It is to the persistence of the influences considered, and the time allowed for them to work out their effects that we refer when contrasting Market and Normal price, and again when contrasting the narrower and the broader use of the term Normal price 1 .
 
-§7. “The remainder of the present volume will be chiefly occupied with interpreting and limiting this doctrine that the value of a thing tends in the long run to correspond to its cost of production. b In particular the notion of equilibrium, which has been treated rather slightly in this chapter, will be studied more carefully in chapters v and xn of this Book: and some account of the controversy whether “cost of production” or “utility” governs value will be given in Appendix I. But it may be well to say a word or two here on this last point.
+§7. “The remainder of the present volume will be chiefly occupied with interpreting and limiting this doctrine that the value of a thing tends in the long run to correspond to its cost of production. b In particular the notion of equilibrium, which has been treated rather slightly in this chapter, will be studied more carefully in chapters v and xn of this
+Book: and some account of the controversy whether “cost of production” or “utility” governs value will be given in
+Appendix I. But it may be well to say a word or two here on this last point.
 
 c We might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production. It is true that when one blade is held still, and the cutting is effected by moving the other, we may say with careless brevity that the cutting is done by the second; but the statement is not strictly accurate, and is to be excused only so long as it claims to be merely a popular and not a strictly scientific account of what happens.
 
@@ -7835,7 +7990,8 @@ These considerations will generally suffice for the interpretation of the term C
 
 CHAPTER IV*
 
-THE INVESTMENT AND DISTRIBUTION OF RESOURCES’*
+THE INVESTMENT AND
+DISTRIBUTION OF RESOURCES’*
 
 §i. c The first difficulty to be cleared up in our study of v, iv, § i normal values, is the nature of the motives which govern the The investment of resources for a distant return. It will be p ol,cyof
 
@@ -7861,7 +8017,8 @@ V, IV, §2
 
 Transition to the investment of capital by the modern undertaker of business enterprises.
 
-If the two motives, one deterring, the other impelling, seemed equally balanced, he would be on the margin of doubt. •Probably the gain would much more than outweigh the “real” cost with regard to some part of the house. But as he turned over more and more ambitious plans, he would at last find the advantages of any further extension balanced by the efforts and waitings required for making it; and that extension of the building would be on the outer limit, or margin of profitableness of the investment of his capital b .
+If the two motives, one deterring, the other impelling, seemed equally balanced, he would be on the margin of doubt. •Probably the gain would much more than outweigh the
+“real” cost with regard to some part of the house. But as he turned over more and more ambitious plans, he would at last find the advantages of any further extension balanced by the efforts and waitings required for making it; and that extension of the building would be on the outer limit, or margin of profitableness of the investment of his capital b .
 
 There would probably be several ways of building parts of the house; some parts for instance might almost equally well be built of wood or of rough stones: the investment of capital on each plan for each part of the accommodation would be compared with the advantages offered thereby, and each would be pushed forward till the outer limit or margin of profitableness had been reached. Thus there would be a great many margins of profitableness: one corresponding to each kind of plan on which each kind of accommodation might be provided. 0
 
@@ -7920,13 +8077,15 @@ Another group of difficulties arises from changes in the general purchasing powe
 
 355
 
-V, iv, $ 3 The
+V, iv, $ 3
+The
 
 principle of substitution.
 
 23-2
 
-v, IV, §4 The
+v, IV, §4
+The
 
 margin of profitableness is not a mere point on any one route, but a line intersecting all routes.
 
@@ -7949,7 +8108,8 @@ MARGINAL UTILITIES AND COSTS
 
 consumers’ purchases between different classes of commodities 1 .
 
-Let us revert to the primitive housewife, who having “ a limited number of hanks of yarn from the year’s shearing, considers all the domestic wants for clothing and tries to distribute the yarn between them in such a way as to contribute as much as possible to the family wellbeing. She will think she has failed if, when it is done, she has reason to regret that she did not apply more to making, say, socks, and less to vests. But if, on the other hand, she hit on the right points to stop at, then she made just so many socks and vests that she got an equal amount of good out of the last bundle of yarn that she applied to socks, and the last she applied to vests 2 .” If it happened that two ways of making a vest were open to her, which were equally satisfactory as regards results, but of which one, while using up a little more yarn, involved a little less trouble than the other; then her problems would be typical of those of the larger business world. They would include first decisions as to the relative urgency of various ends; secondly, decisions as to the relative advantages of various means of attaining each end; thirdly, decisions, based on these two sets of decisions, as to the margin up to which she could most profitably carry the application of each means towards each end.
+Let us revert to the primitive housewife, who having
+“ a limited number of hanks of yarn from the year’s shearing, considers all the domestic wants for clothing and tries to distribute the yarn between them in such a way as to contribute as much as possible to the family wellbeing. She will think she has failed if, when it is done, she has reason to regret that she did not apply more to making, say, socks, and less to vests. But if, on the other hand, she hit on the right points to stop at, then she made just so many socks and vests that she got an equal amount of good out of the last bundle of yarn that she applied to socks, and the last she applied to vests 2 .” If it happened that two ways of making a vest were open to her, which were equally satisfactory as regards results, but of which one, while using up a little more yarn, involved a little less trouble than the other; then her problems would be typical of those of the larger business world. They would include first decisions as to the relative urgency of various ends; secondly, decisions as to the relative advantages of various means of attaining each end; thirdly, decisions, based on these two sets of decisions, as to the margin up to which she could most profitably carry the application of each means towards each end.
 
 These three classes of decisions have to be taken on a larger scale by the business man, who has more complex balancings and adjustments to make before reaching each decision 3 . Let us take an illustration from the building trade. Let us watch the operations of a “speculative builder” in the honourable sense of the term: that is, a man who sets out to erect honest buildings in anticipation of general demand; who bears the penalty of any error in his judgment; and who, if his judgment is
 
@@ -8032,7 +8192,8 @@ V, iv, §6
 
 Illustration from outlay on plant.
 
-This influence of the element of time is further developed in Chs. V and VII i-x
+This influence of the element of time is further developed in Chs. V and
+VII i-x
 
 THE INVESTMENT AND DISTRIBUTION OF RESOURCES
 
@@ -8078,7 +8239,8 @@ v, v, §i *When a new textile fabric is first introduced into favour, and there 
 
 illustra- c We have noticed 1 how a cloth manufacturer would need the^loth 1 to calculate the expenses of producing all the different things trade. required for making cloth with reference to the amounts of each of them that would be wanted; and on the supposition in the first instance that the conditions of supply would be normal. But we have yet to take account of the fact that he must give to this term a wider or narrower range, according as he was looking more or less far ahead.
 
-Thus in estimating the wages required to call forth an adequate supply of labour to work a certain class of looms, he might take the current wages of similar work in the neighbourhood : or he might argue that there was a scarcity of that particular class of labour in the neighbourhood, that its current wages there were higher than in other parts of England, and that looking forward over several years so as to allow for immigration, he might take the normal rate of wages at a rather lower rate than that prevailing there at the time. Or lastly, he might think that the wages of weavers all over the country were abnormally low relatively to others of the same grade, in consequence of a too sanguine view having been taken of the prospects of the trade half a generation ago. He might argue that this branch of work
+Thus in estimating the wages required to call forth an adequate supply of labour to work a certain class of looms, he might take the current wages of similar work in the neighbourhood : or he might argue that there was a scarcity of that particular class of labour in the neighbourhood, that its current wages there were higher than in other parts of
+England, and that looking forward over several years so as to allow for immigration, he might take the normal rate of wages at a rather lower rate than that prevailing there at the time. Or lastly, he might think that the wages of weavers all over the country were abnormally low relatively to others of the same grade, in consequence of a too sanguine view having been taken of the prospects of the trade half a generation ago. He might argue that this branch of work
 
 * <*V, III, §5.
 
@@ -8112,7 +8274,8 @@ EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY, CONTINUED
 
 into his calculations. All that he would want to know about them would be whether they acted with sufficient regularity for him to be able to make a reasonably good allowance for their influence in interrupting work and raising the normal supply price of the goods 1 .
 
-§ *2. The element of time is a chief cause of those difficulties in economic investigations which make it necessary for man with bis limited powers to go step by step ; breaking up a complex question, studying one bit at a time, and at last combining his partial solutions into a more or less complete solution of the whole riddle. In breaking it up, he segregates those disturbing causes, whose wanderings happen to be inconvenient, for the time in a pound called Cateris Paribus. The study of some group of tendencies is isolated by the assumption other things being equal : the existence of other tendencies is not denied, but their disturbing effect is neglected for a time. The more the issue is thus narrowed, the more exactly can it be handled: but also the less closely does it correspond to real life. Each exact and firm handling of a narrow issue, however, helps towards treating broader issues, in which that narrow issue is contained, more exactly than would otherwise have been possible. With each step more things can be let out of the pound ; exact discussions can be made less abstract, realistic discussions can be made less inexact than was possible at an earlier stage 2 .
+§ *2. The element of time is a chief cause of those difficulties in economic investigations which make it necessary for man with bis limited powers to go step by step ; breaking up a complex question, studying one bit at a time, and at last combining his partial solutions into a more or less complete solution of the whole riddle. In breaking it up, he segregates those disturbing causes, whose wanderings happen to be inconvenient, for the time in a pound called Cateris
+Paribus. The study of some group of tendencies is isolated by the assumption other things being equal : the existence of other tendencies is not denied, but their disturbing effect is neglected for a time. The more the issue is thus narrowed, the more exactly can it be handled: but also the less closely does it correspond to real life. Each exact and firm handling of a narrow issue, however, helps towards treating broader issues, in which that narrow issue is contained, more exactly than would otherwise have been possible. With each step more things can be let out of the pound ; exact discussions can be made less abstract, realistic discussions can be made less inexact than was possible at an earlier stage 2 .
 
 b Our first step towards studying the influences exerted by the element of time on the relations between cost of production and value may well be to consider the famous fiction of the “Stationary state” in which those influences would be but little felt; and to contrast the results which would be found there with those in the modern world.
 
@@ -8131,7 +8294,8 @@ general conditions of production and consumption, of distri- v, v, §» bution a
 
 “Of course we might assume that in our stationary state every business remained always of the same size, and with the same trade connection. But we need not go so far as that; it will suffice to suppose that firms rise and fall, but that the “representative” firm remains always of about the same size, as does the representative tree of a virgin forest, and that therefore the economies resulting from its own resources are constant: and since the aggregate volume of production is constant, so also are those economies resulting from subsidiary industries in the neighbourhood, etc. [That is, its internal and external economies are both constant. The price, the expectation of which just induced persons to enter the trade, must be sufficient to cover in the long run the cost of building up a trade connection; and a proportionate share of it must be added in to make up the total cost of production.]
 
-In a stationary state then the plain rule would be that in a cost of production governs value. Each effect would be attributable mainly to one cause; there would not be much doctrine complex action and reaction between cause and effect, ^j^he Each element of cost would be governed by “ natural ” laws, simple, subject to some control from fixed custom. There would be no reflex influence of demand; no fundamental difference between the immediate and the later effects of economic causes. There would be no distinction between long-period and short-period normal value, at all events if we supposed that in that monotonous world the harvests themselves were uniform: for the representative firm being always of the same size, and always doing the same class of business to the
+In a stationary state then the plain rule would be that in a cost of production governs value. Each effect would be attributable mainly to one cause; there would not be much doctrine complex action and reaction between cause and effect, ^j^he
+Each element of cost would be governed by “ natural ” laws, simple, subject to some control from fixed custom. There would be no reflex influence of demand; no fundamental difference between the immediate and the later effects of economic causes. There would be no distinction between long-period and short-period normal value, at all events if we supposed that in that monotonous world the harvests themselves were uniform: for the representative firm being always of the same size, and always doing the same class of business to the
 
 367
 
@@ -8257,7 +8421,8 @@ production.
 
 “Thus we may emphasize the distinction already made between average price and normal price. An average may be taken of the prices of any set of sales extending over a day or a week or a year or any other time: or it may be the average of sales at any time in many markets; or it may be the average of many such averages. But the conditions which are normal to any one set of sales are not likely to be exactly those which are normal to the others: and therefore it is only by accident that an average price will be a normal price ; that is, the price which any one set of conditions tends to produce. In a stationary state alone, as we have just seen, the term normal always means the same thing: there, but only there, “average price” and “normal price” are convertible terms 1 .
 
-§5. b To go over the ground in another way. Market values are governed by the relation of demand to stocks actually in the market; with more or less reference to “future” supplies, and not without some influence of trade combinations.
+§5. b To go over the ground in another way. Market values are governed by the relation of demand to stocks actually in the market; with more or less reference to
+“future” supplies, and not without some influence of trade combinations.
 
 But the current supply is in itself partly due to the action of producers in the past; and this action has been determined on as the result of a comparison of the prices which they expect to get for their goods with the expenses to which they will be put in producing them. The range of expenses of which they take account depends on whether they are merely considering the extra expenses of certain extra production with their existing plant, or are considering whether to lay down new plant for the purpose. c In the case, for instance, of an order for a single locomotive, which was discussed a little while ago 2 , the question of readjusting the plant to demand would hardly arise : the main question would be whether more work could conveniently be got out of the existing plant. But in view of an order for a large number of locomotives to be delivered gradually over a series of years, some extension of plant “specially” made for the
 
@@ -8487,7 +8652,8 @@ DERIVED DEMAND PRICE
 
 got for an ale which differs from others only in containing V, vi, $3 more hops; and this excess price represents the demand for hops 1 .
 
-“The relations between plasterers, bricklayers, etc., are representative of much that is both instructive and romantic in the history of alliances and conflicts between trades-unions in allied trades. But the most numerous instances of joint demand are those of the demand for a raw material and the operatives who work it up; as for instance cotton or jute or iron or copper, and those who work up these several materials. Again, the relative prices of different articles of food vary a good deal with the supply of skilled cooks* labour: thus for instance many kinds of meat and many parts of vegetables which are almost valueless in America, where skilled cooks are rare and expensive, have a good value in France, where the art of cooking is widely diffused.
+“The relations between plasterers, bricklayers, etc., are representative of much that is both instructive and romantic in the history of alliances and conflicts between trades-unions in allied trades. But the most numerous instances of joint demand are those of the demand for a raw material and the operatives who work it up; as for instance cotton or jute or iron or copper, and those who work up these several materials. Again, the relative prices of different articles of food vary a good deal with the supply of skilled cooks* labour: thus for instance many kinds of meat and many parts of vegetables which are almost valueless in America, where skilled cooks are rare and expensive, have a good value in
+France, where the art of cooking is widely diffused.
 
 § b 3. c We have already 2 discussed the way in which the Composite aggregate demand for any commodity is compounded of the °* a £ ssre ~ demands of the different groups of people who may need it. demand.
 But we now may extend this notion of composite demand to requisites of production which are needed by several groups of producers.
@@ -8514,9 +8680,12 @@ JOINT AND COMPOSITE DEMAND AND SUPPLY
 
 commodity are aggregated, or compounded together into the total demand for it 1 .
 
-§4. “We may now pass to consider the case oi joint products'. i.e. of things which cannot easily be produced separately; but are joined in a common origin, and may therefore be said to have a joint supply , such as beef and hides, or wheat and straw 2 . This case corresponds to that of things which have a joint demand, and it may be discussed almost in the same words, by merely substituting “demand” for “supply,” and vice versa. As there is a joint demand for things joined in a common destination: so there is a joint supply of things which have a common origin. The single supply of the common origin is split up into so many derived supplies of the things that proceed from it 3 .
+§4. “We may now pass to consider the case oi joint products'. i.e. of things which cannot easily be produced separately; but are joined in a common origin, and may therefore be said to have a joint supply , such as beef and hides, or wheat and straw 2 . This case corresponds to that of things which have a joint demand, and it may be discussed almost in the same words, by merely substituting “demand” for
+“supply,” and vice versa. As there is a joint demand for things joined in a common destination: so there is a joint supply of things which have a common origin. The single supply of the common origin is split up into so many derived supplies of the things that proceed from it 3 .
 
-1 Thus, let a factor of production have three uses. Let didf be the demand curve for it in its first use. From N any point on Oy draw Np y horizontally to cut djd/ in p x \ then Np z is the amount that is demanded for the first use at price ON. Produce Npi to p 2 , and further on to P making p x p 2 and piP of such lengths as to represent the amounts of the factor demanded at price ON for the second and third uses respectively. As N moves along Oy let p 2 trace out the curve d 2 di and let P trace out the curve DD'. Thus didi would be the demand curve for the factor if it had only its first and second uses. DD' is its demand curve for all three uses. It is immaterial in what order we take the several uses. In the case represented, the demand for the second use begins at a lower price and that for the third use begins at a higher price than does the demand for the first use. (See Mathematical Note
+1 Thus, let a factor of production have three uses. Let didf be the demand curve for it in its first use. From N any point on Oy draw Np y horizontally to cut djd/ in p x \ then Np z is the amount that is demanded for the first use at price ON. Produce
+Npi to p 2 , and further on to P making p x p 2 and piP of such lengths as to represent the amounts of the factor demanded at price ON for the second and third uses respectively. As
+N moves along Oy let p 2 trace out the curve d 2 di and let P trace out the curve DD'. Thus didi would be the demand curve for the factor if it had only its first and second uses. DD' is its demand curve for all three uses. It is immaterial in what order we take the several uses. In the case represented, the demand for the second use begins at a lower price and that for the third use begins at a higher price than does the demand for the first use. (See Mathematical Note
 XVII.)
 
 2 b Professor Dewsnup ( American Economic Review, Supplement 1914, p. 89) suggests that things should be described as joint products, when their “total costs of production by a single plant are less than the sum of the costs of their production by separate plants.*’ This definition is less general tH.an that reached at the end of this section j but it is convenient for some special uses.
@@ -8536,7 +8705,8 @@ b There are very few cases of joint products the cost of production of both of w
 Again, the importation of foreign wool has caused English
 
 relative amounts of the two joint products are unalterable. Let SS ' be the supply curve for bullocks which yield meat and leather in fixed quantities} dd' the demand curve for their carcases, that is, for the meat derived from them.
-M being any point on Ox draw Mp vertically to cut dd' in p, and produce it to P so that pP represents the demand price for OM hides. Then MP is the demand price for OM bullocks, and DD' the locus of P is the demand curve for bullocks: it may be called the total demand curve. Let DD' cut SS' in A; and draw AaB as in the figure. Then in equilibrium OB bullocks are produced and sold at the price BA of which Ba goes for the carcase and a A for the hide.
+M being any point on Ox draw Mp vertically to cut dd' in p, and produce it to P so that pP represents the demand price for OM hides. Then MP is the demand price for OM bullocks, and DD' the locus of P is the demand curve for bullocks: it may be called the total demand curve. Let DD' cut SS' in A; and draw
+AaB as in the figure. Then in equilibrium OB bullocks are produced and sold at the price BA of which Ba goes for the carcase and a A for the hide.
 
 Let MP cut SS' in Q. From QM cut off Qq equal to Pp ; then q is a point on the derived supply curve for carcases. For if we assume that the selling price of OM hides is always equal to the corresponding demand price Pp , it follows that since it costs QM to
 
@@ -8556,7 +8726,8 @@ supply.
 
 JOINT AND COMPOSITE DEMAND AND SUPPLY
 
-sheep to be adapted by judicious crossing and selection so as to develop heavy weights of good meat at an early age, even at the expense of some deterioration of their wool. It is only when one of two things produced by the same process is valueless, unsaleable, and yet does not involve any expense for its removal, that there is no inducement to attempt to “alter its amount; and, it is only in these exceptional cases that we have no means of assigning its separate supply price to each of the joint products. For when it is possible to modify the proportions of these products, we can ascertain what part of the whole expense of the process of production would be saved, by so modifying these proportions as slightly to diminish the amount of one of the joint products without affecting the amounts of the others. That part of the expense is the expense of production of the marginal element of that product; it is the supply price of which we are in search 1 .
+sheep to be adapted by judicious crossing and selection so as to develop heavy weights of good meat at an early age, even at the expense of some deterioration of their wool. It is only when one of two things produced by the same process is valueless, unsaleable, and yet does not involve any expense for its removal, that there is no inducement to attempt to
+“alter its amount; and, it is only in these exceptional cases that we have no means of assigning its separate supply price to each of the joint products. For when it is possible to modify the proportions of these products, we can ascertain what part of the whole expense of the process of production would be saved, by so modifying these proportions as slightly to diminish the amount of one of the joint products without affecting the amounts of the others. That part of the expense is the expense of production of the marginal element of that product; it is the supply price of which we are in search 1 .
 
 b But these are exceptional cases. It more frequently happens that a business, or even an industry finds its advantage in using a good deal of the same plant, technical skill, and business organization for several classes of products.
 In such cases the cost of anything used for several purposes has to be defrayed by its fruits in all of them: but there is seldom any rule of nature to determine either the relative importance of these uses, or the proportions in which the total cost should be distributed among them: much depends on the changing features of markets 2 .
@@ -8582,7 +8753,8 @@ brilliant Mathematical Investigations in the Theory of Value and Prices , which 
 
 2 The want which all the rivals tend to satisfy is met by a composite supply, the total supply at any price being the sum of the partial supplies at that price.
 
-Thus, for instance, N being any point on Oy draw Nq^Q parallel to Ox such that Nq t , q 2 q 3 and q 2 Q are respectively the amounts of the first, second and third of those rivals which can be supplied at the price ON. Then NQ is the total composite supply at that price, and the locus of Q is the total supply curve of the means of satisfying the want in question. Of course the units of the several things which are rivals must be so taken that each of them satisfies the same amount of the want. In the case represented in the figure small quantities of the first rival can be put on the market at a price too low to call forth any supply of the other two, and small quantities of the second at a price too low to call forth any of the third. (See Mathematical Note XX.)
+Thus, for instance, N being any point on Oy draw Nq^Q parallel to Ox such that Nq t , q 2 q 3 and q 2 Q are respectively the amounts of the first, second and third of those rivals which can be supplied at the price
+ON. Then NQ is the total composite supply at that price, and the locus of Q is the total supply curve of the means of satisfying the want in question. Of course the units of the several things which are rivals must be so taken that each of them satisfies the same amount of the want. In the case represented in the figure small quantities of the first rival can be put on the market at a price too low to call forth any supply of the other two, and small quantities of the second at a price too low to call forth any of the third. (See Mathematical Note XX.)
 
 Continued rivalry is as a rule possible only when none of the rivals has its supply governed by the law of increasing return. The equilibrium is stable only when none of them is able to drive the others out; and this is the case when all of them conform to the law of diminishing return; because then if one did obtain a temporary advantage and its use increased, its supply price would rise, and then the others would begin to undersell it. But if one of them conformed to the law of increasing return, the rivalry would soon cease; for whenever it happened to gain a temporary advantage over its rivals its increased use would lower its supply price and therefore increase its sale — its supply price would then be further lowered, and so on: thus its advantage over its rivals would be continually increased until it had driven them out of the field. It is true that there are apparent exceptions to this rule; and things which conform to the law of increasing return do sometimes seem to remain for a long time in the field as
 
@@ -8600,7 +8772,8 @@ JOINT AND COMPOSITE DEMAND AND SUPPLY
 
 § 6 . 8 All the four chief problems which have been discussed in this chapter have some bearing on the causes that govern the value of almost every commodity: and many of the most important cross connections between the values of different commodities are not obvious at first sight.
 
-Thus when charcoal was generally used in making iron, the price of leather depended in some measure on that of iron; and the tanners petitioned for the exclusion of foreign iron in order that the demand on the part of English iron smelters for oak charcoal might cause the production of English oak to be kept up, and thus prevent oak bark from becoming dear 1 . b This instance may serve to remind us of the way in which an excessive demand for a thing may cause its sources of supply to be destroyed, and thus render scarce any joint products that it may have: for the demand for wood on the part of the ironmakers led to a relentless destruction of many forests in England. Again, an excessive demand for lamb was assigned as a cause of the prevailing scarcity of sheep some years ago; while some argued on the contrary that the better the price to be got for spring lamb sold to the rich, the more profitable would be the production of sheep, and the cheaper would mutton be for the people.
+Thus when charcoal was generally used in making iron, the price of leather depended in some measure on that of iron; and the tanners petitioned for the exclusion of foreign iron in order that the demand on the part of English iron smelters for oak charcoal might cause the production of
+English oak to be kept up, and thus prevent oak bark from becoming dear 1 . b This instance may serve to remind us of the way in which an excessive demand for a thing may cause its sources of supply to be destroyed, and thus render scarce any joint products that it may have: for the demand for wood on the part of the ironmakers led to a relentless destruction of many forests in England. Again, an excessive demand for lamb was assigned as a cause of the prevailing scarcity of sheep some years ago; while some argued on the contrary that the better the price to be got for spring lamb sold to the rich, the more profitable would be the production of sheep, and the cheaper would mutton be for the people.
 The fact is that an increase of demand may have opposite effects according as it does or does not act so suddenly as to prevent producers from adapting their action to it.
 
 Again, the development of railways and other means of communication for the benefit of one trade, as for instance wheat growing in some parts of America and silver mining in others, greatly lowers some of the chief expenses of .production of nearly every other product of those districts.
@@ -8760,13 +8933,15 @@ v, vn, Ss it some time hence. Cost of reproduction exerts little direct influenc
 
 Again, there is no connection between cost of reproduction and price in the cases of food in a beleaguered city, of quinine the supply of which has run short in a fever-stricken island, of a picture by Raphael, of a book that nobody cares to read, of an armour-clad ship of obsolete pattern, of fish when the market is glutted, of fish when the market is nearly empty, of a cracked bell, of a dress material that has gone out of fashion, or of a house in a deserted mining village.
 
-“The reader, unless already experienced in economic analysis, is recommended to omit the next seven chapters, and pass at once to Chapter xv, which contains a brief summary of this Book. It is true that the four chapters on marginal costs in relation to values, and especially Chapters vm and ix, bear upon some difficulties which are latent in the phrase “the net product of labour”; and that this phrase is used in Book VI. b But the broad explanation of it given there will suffice provisionally for most purposes; and the intricacies connected with it may be best appreciated at a somewhat advanced stage of economic studies.
+“The reader, unless already experienced in economic analysis, is recommended to omit the next seven chapters, and pass at once to Chapter xv, which contains a brief summary of this Book. It is true that the four chapters on marginal costs in relation to values, and especially
+Chapters vm and ix, bear upon some difficulties which are latent in the phrase “the net product of labour”; and that this phrase is used in Book VI. b But the broad explanation of it given there will suffice provisionally for most purposes; and the intricacies connected with it may be best appreciated at a somewhat advanced stage of economic studies.
 
 402
 
 CHAPTER VIII*
 
-MARGINAL COSTS IN RELATION TO VALUES. GENERAL PRINCIPLES ’ 1
+MARGINAL COSTS IN RELATION TO
+VALUES. GENERAL PRINCIPLES ’ 1
 
 §i. c This Chapter and the three following are given to v, vm, $ i a study of the marginal costs of products in relation to the This and
 values of those products on the one hand, and on the other |j^ ext
@@ -8847,7 +9022,8 @@ V, vhi, $4
 
 Illustration of the way in which the net product of an agent of production may be estimated.
 
-bThe diminishing return from disproportionate use of any agent of production, is akin to, but distinct from, Diminishing Return of land in general to more intensive cultivation, however
+bThe diminishing return from disproportionate use of any agent of production, is akin to, but distinct from, Diminishing
+Return of land in general to more intensive cultivation, however
 
 appro-
 
@@ -8865,7 +9041,8 @@ MARGINAL COSTS IN RELATION TO VALUES
 
 v, vm, 1 4 one devoted a disproportionate care and expense to the selection of materials for the less important uses, it might truly be said that that expenditure was yielding a rapidly diminishing return; and that he would have done better to give some of it to making his machines work smoothly, or even to producing more machines: and the case might be even worse if he devoted an excessive expenditure to mere brilliancy of finish, and put low grade metal to work for which a higher grade was needed.
 
-This consideration seems at first to simplify economic problems ; but on the contrary it is a chief source of difficulty and confusion. For though there is some analogy between all these various tendencies to diminishing return, they yet are not identical. Thus the diminishing return which arises from an ill-proportioned application of the various agents of production into a particular task has little in common with that broad tendency to the pressure of a crowded and growing population on the means of subsistence. The great classical Law of Diminishing Return has its chief application, not to any one particular crop, but to all the chief food crops. It takes for granted that farmers raise, as a rule, those crops for which their land and other resources are best adapted, account being taken of the relative demands for the several crops; and that they distribute their resources appropriately between different routes. It does not attribute to them unlimited intelligence and wisdom, but it assumes that, taking one with another, they have shown a reasonable amount of care and discretion in the distribution of these resources. It refers to a country the whole land of which is already in the hands of active business men, who can supplement their own capital by loans from banks wherever they can show it is likely to be well applied; and asserts that ah increase in the total amount of capital applied to agriculture in that country will yield diminishing returns of produce in general. This statement is akin to, but yet quite distinct from, the statement that if any farmer makes a bad distribution of his resources between different plans of cultivation, he will get a markedly diminishing return from those elements of expenditure which he has driven to excess.
+This consideration seems at first to simplify economic problems ; but on the contrary it is a chief source of difficulty and confusion. For though there is some analogy between all these various tendencies to diminishing return, they yet are not identical. Thus the diminishing return which arises from an ill-proportioned application of the various agents of production into a particular task has little in common with that broad tendency to the pressure of a crowded and growing population on the means of subsistence. The great classical
+Law of Diminishing Return has its chief application, not to any one particular crop, but to all the chief food crops. It takes for granted that farmers raise, as a rule, those crops for which their land and other resources are best adapted, account being taken of the relative demands for the several crops; and that they distribute their resources appropriately between different routes. It does not attribute to them unlimited intelligence and wisdom, but it assumes that, taking one with another, they have shown a reasonable amount of care and discretion in the distribution of these resources. It refers to a country the whole land of which is already in the hands of active business men, who can supplement their own capital by loans from banks wherever they can show it is likely to be well applied; and asserts that ah increase in the total amount of capital applied to agriculture in that country will yield diminishing returns of produce in general. This statement is akin to, but yet quite distinct from, the statement that if any farmer makes a bad distribution of his resources between different plans of cultivation, he will get a markedly diminishing return from those elements of expenditure which he has driven to excess.
 
 408
 
@@ -8884,7 +9061,8 @@ V, vin, § 5
 
 c Marginal uses and costs do not govern value, but are governed together with value by the general relations of demand and supply.
 
-§*5. b The part played by the net product at the margin of production in the modern doctrine of Distribution is apt to be misunderstood. In particular many able writers have supposed that it represents the marginal use of a thing as governing the value of the whole. It is not so; the doctrine says we must go to the margin to study the action of those forces which govern the value of the whole: and that is a very different affair. Of course the withdrawal of (say) iron from any of its necessary uses would have just the same influence on its value as its withdrawal from its marginal uses; in the same way as the pressure in a boiler for cooking under high pressure would be affected by the escape of any other steam just as it would by the escape of the steam in one of the safety valves: but in fact the steam does not escape except through the safety valves. In like manner iron, or any other agent of production, is not (under ordinary circumstances) thrown out of use except at points at which its use yields no clear surplus of profit; that is, it is thrown out from its marginal uses only.
+§*5. b The part played by the net product at the margin of production in the modern doctrine of Distribution is apt to be misunderstood. In particular many able writers have supposed that it represents the marginal use of a thing as governing the value of the whole. It is not so; the doctrine says we must go to the margin to study the action of those forces which govern the value of the whole: and that is a very different affair. Of course the withdrawal of (say) iron from any of its necessary uses would have just the same influence on its value as its withdrawal from its marginal uses; in the same way as the pressure in a boiler for cooking under high pressure would be affected by the escape of any other steam just as it would by the escape of the steam in one of the safety valves: but in fact the steam does not escape except through the safety valves. In like manner iron, or any other agent of production, is not
+(under ordinary circumstances) thrown out of use except at points at which its use yields no clear surplus of profit; that is, it is thrown out from its marginal uses only.
 
 Again, the finger of an automatic weighing machine determines, in the sense of indicating , the weight sought for.
 So the escape of steam from a safety valve, governed by a spring representing a pressure of a hundred pounds to the square inch, determines the pressure of steam in the boiler, in the sense of indicating that it has reached a hundred pounds to the inch. The pressure is caused by the heat; the spring in the valve governs the pressure by yielding and letting out some of the steam when its amount is so great, at the existing heat, as to overbear the resistance of the spring.
@@ -8906,7 +9084,8 @@ But in regard to production in general, a dominant difference between the two li
 
 v, viii, §6
 
-The terms Interest and Profits are directly applicable to fluid capital ;
+The terms
+Interest and Profits are directly applicable to fluid capital ;
 
 but only indirectly and on certain definite assumptions to particular embodiments of capital.
 
@@ -9022,7 +9201,8 @@ The above string of hypotheses begins with rents proper,
 
 Next let us suppose that the stones were not all found at once but were scattered over the surface of the earth on public ground, and that a laborious search might expect to be rewarded by finding one here and there. Then people would hunt for the stones only up to that point, or margin, at which the probable gain of so doing would in the long run just reward the outlay of labour and capital involved; and in the long run, the normal value of the stones would be such as to maintain equilibrium between demand and supply, the number of the stones gathered annually being in the long run just that for which the normal demand price was equal to the normal supply price.
 
-Finally, let us bring the case of the stones into accord with that of the lighter machinery and other plant ordinarily used in manufacture, by supposing that the stones were brittle, and were soon destroyed; and that an inexhaustible store existed from which additional supplies could be obtained quickly and certainly at a nearly uniform cost. In this case the value of the stones would always correspond closely to that cost: variations in demand would have but little influence on their price, because even a slight change in price would quickly effect a great change in the stock of them in the market. In this case the income derived from a stone (allowance being made for wear-and-tear) would always adhere closely to interest on its cost of production.
+Finally, let us bring the case of the stones into accord with that of the lighter machinery and other plant ordinarily used in manufacture, by supposing that the stones were brittle, and were soon destroyed; and that an inexhaustible store existed from which additional supplies could be obtained quickly and certainly at a nearly uniform cost. In this case the value of the stones would always correspond closely to that cost: variations in demand would have but little influence on their price, because even a slight change in price would quickly effect a great change in the stock of them in the market. In this case the income derived from a stone
+(allowance being made for wear-and-tear) would always adhere closely to interest on its cost of production.
 
 § 3 . This series of hypotheses stretches continuously from the one extreme in which the income derived from the stones is a rent in the strictest sense of the term, to the other extreme in which it is to be classed rather with interest on free or floating capital. In the first extreme case the stones cannot be worn out or destroyed, and no more can be found. They of course tend to be distributed among the various uses to which they are applicable in such a way that there is no use to which an increased supply of them could be applied, without taking them away from some other use in which they were rendering net services at least as valuable. These margins of application of the several uses are thus governed by the relation in which the fixed stock of stones stands to the aggregate of demands for them in
 
@@ -9125,7 +9305,8 @@ Again a quasi-rent has been described as a sort of “conjuncture” or “oppor
 
 CHAPTER X a
 
-MARGINAL COSTS IN RELATION TO AGRICULTURAL VALUES 1 *
+MARGINAL COSTS IN RELATION TO
+AGRICULTURAL VALUES 1 *
 
 §i. c We now pass from general considerations to those v, x, § i relating to land; and we begin with those specially applicable Agriculto agricultural land in an old country. ' ura ! prc l‘
 
@@ -9141,7 +9322,8 @@ MARGINAL COSTS IN RELATION TO AGRICULTURAL VALUES
 v, x, §i individual owner is so reckoned as not to include any benefit which would have been conferred on the land by the general progress of society independently of his efforts and sacrifices; then, as a rule, the whole of it is required to remunerate him for those efforts and sacrifices. He may have underestimated the gains which will result from them; but he is about equally likely to have made an overestimate.
 If he has estimated them rightly, his interest has urged him to make the investment as soon as it showed signs of being profitable: and in the absence of any special reason to the contrary we may suppose him to have done this. In the long run, then, the net returns to the investment of capital in the land, taking successful and unsuccessful returns together, do not afford more than an adequate motive to such investment. If poorer returns had been expected than those on which people actually based their calculations, fewer improvements would have been made.
 
-That is to say: — for periods which are long in comparison with the time needed to make improvements of any kind, and bring them into full operation, the net incomes derived from them are but the price required to be paid for the efforts and sacrifices of those who make them: the expenses of making them thus directly enter into marginal expenses of production, and take a direct part in governing long-period supply price. But in short periods, that is, in periods short relatively to the time required to make and bring into full bearing improvements of the class in question, “no such direct influence on supply price is exercised by the necessity that such improvements should in the long run yield net incomes sufficient to give normal profits on their cost. And therefore when we are dealing with such periods, these incomes may be regarded as quasi-rents which depend on the price of the produce 1 .
+That is to say: — for periods which are long in comparison with the time needed to make improvements of any kind, and bring them into full operation, the net incomes derived from them are but the price required to be paid for the efforts and sacrifices of those who make them: the expenses of making them thus directly enter into marginal expenses of production, and take a direct part in governing long-period supply price. But in short periods, that is, in periods short relatively to the time required to make and bring into full bearing improvements of the class in question,
+“no such direct influence on supply price is exercised by the necessity that such improvements should in the long run yield net incomes sufficient to give normal profits on their cost. And therefore when we are dealing with such periods, these incomes may be regarded as quasi-rents which depend on the price of the produce 1 .
 
 1 bof course the character and extent of the improvements depends partly on the conditions of land tenure, and the enterprise and ability and command over capital on the part of landlords and tenants which existed at the time and place in question. In this connection we shall find, when we come to study land tenure, that there are large allowances to be made for the special conditions of different places.
 
@@ -9182,7 +9364,8 @@ EMERGENCE OF RENT IN A NEW COUNTRY
 
 The denser population becomes, the more numerous will be the occasions on which such charges can be made (it being supposed that no new wells are developed): and at last every owner of a well may find in it a permanent source of revenue.
 
-“In the same way the scarcity value of land in a new country gradually emerges. The early settler exercises no exclusive privilege, for he only does what anyone else is at liberty to do. He undergoes many hardships, if not personal dangers ; and perhaps he runs some risks that the land may turn out badly, and that he may have to abandon his improvements. On the other hand, his venture may turn out well; the flow of population may trend his way, and the value of his land may soon give as large a surplus over the normal remuneration of his outlay on it as the fishermen's haul does when they come home with their boat full. But in this there is no surplus above the rewards needed for his venture. He has engaged in a risky business which was open to all, and his energy and good fortune have given him an exceptionally high reward : anyone else might have taken the same chance as he did. Thus the income which he expects the land to afford in the future enters into the calculations of the settler, and adds to the motives which determine his action when in doubt as to how far to carry his enterprise. He regards its “ discounted value 1 ” as profits on his capital, and as earnings of his own labour, in so far as his improvements are made with his own hands.
+“In the same way the scarcity value of land in a new country gradually emerges. The early settler exercises no exclusive privilege, for he only does what anyone else is at liberty to do. He undergoes many hardships, if not personal dangers ; and perhaps he runs some risks that the land may turn out badly, and that he may have to abandon his improvements. On the other hand, his venture may turn out well; the flow of population may trend his way, and the value of his land may soon give as large a surplus over the normal remuneration of his outlay on it as the fishermen's haul does when they come home with their boat full. But in this there is no surplus above the rewards needed for his venture. He has engaged in a risky business which was open to all, and his energy and good fortune have given him an exceptionally high reward : anyone else might have taken the same chance as he did. Thus the income which he expects the land to afford in the future enters into the calculations of the settler, and adds to the motives which determine his action when in doubt as to how far to carry his enterprise. He regards its
+“ discounted value 1 ” as profits on his capital, and as earnings of his own labour, in so far as his improvements are made with his own hands.
 
 A settler often takes up land with the expectation that the produce which it affords while in his possession, will fall short of an adequate reward for his hardships, his labour and his expenditure. He looks for part of his reward to the value of the land itself, which he may perhaps after a while sell to some new-comer who has no turn for the life of a pioneer. Sometimes even, as the British farmer learns to his cost, the new settler regards his wheat almost as a by-product; the main product for which he works is a farm, the title-deeds to which he will earn by improving the land: he reckons that its value will steadily rise, not through his
 
@@ -9261,7 +9444,9 @@ If, on the other hand, a great deal of corn had been raised near the margin of c
 
 Thus, on the one hand, a tax which is so levied as to discourage the cultivation of land or the erection of farm buildings on it, tends to be shifted forward on to the consumers of the produce of land. But, on the other hand, a tax on that part of the (annual) value of land, which arises from its position, its extension, its yearly income of sunlight and heat and rain and air, cannot settle anywhere except on the landlord; a lessee being, of course, landlord for the time.
 
-This (annual) value of the land is commonly called its “original value" or its “inherent value"; but much of that value is the result of the action of men, though not of its individual holders. For instance, barren heath land may suddenly acquire a high value from the growth of an industrial population near it; though its owners have left it Th t public untouched as it was made by nature. It is, therefore, of perhaps more correct to call this part of the annual value of land its “ 'public value" \ while that part which can be traced to the work and outlay of its individual holders may be called its “private value." The old terms “inherent value" and “original value" may however be retained for general use,
+This (annual) value of the land is commonly called its
+“original value" or its “inherent value"; but much of that value is the result of the action of men, though not of its individual holders. For instance, barren heath land may suddenly acquire a high value from the growth of an industrial population near it; though its owners have left it Th t public untouched as it was made by nature. It is, therefore, of perhaps more correct to call this part of the annual value of land its “ 'public value" \ while that part which can be traced to the work and outlay of its individual holders may be called its “private value." The old terms “inherent value" and
+“original value" may however be retained for general use,
 
 1 Of course the adjustments of rent to the true economic surplus from the land are in practice slow and irregular. These matters are discussed in VI, §§rx and x, and the incidence of a tax on grain under certain rather arbitrary assumptions is studied in some detail in Appendix K.
 
@@ -9380,7 +9565,8 @@ v, xi, § i
 
 Influence of situation on the value of agricultural land.
 
-MARGINAL COSTS IN RELATION TO URBAN VALUES 1 *
+MARGINAL COSTS IN RELATION TO
+URBAN VALUES 1 *
 
 § c i. d THE last three chapters examined the relation in which cost of production stands to the income derived from the ownership of the “original powers” of land and other free gifts of nature, and also to that which is directly due to the investment of private capital. There is a third class, holding an intermediate position between these two, which consists of those incomes, or rather those parts of incomes which are the indirect result of the general progress of society, rather than the direct result of the investment of capital and labour by individuals for the sake of gain. e This class has to be studied now, with special reference to the value of urban sites.
 
@@ -9416,7 +9602,8 @@ V, XI, §2
 
 Exceptional cases in which the income derived from advantageous situation is earned by individual effort and outlay.
 
-Illustrations from Saltaire and Pullman City.
+Illustrations from
+Saltaire and Pullman City.
 
 special situation value, merely by agricultural value; which is often an almost negligible quantity in comparison 1 .
 
@@ -9430,7 +9617,9 @@ INDIVIDUAL ENTERPRISE CREATING SITUATION VALUE
 
 large sums in developing its resources: they have been willing to wait long for any net income from their investment in the hope that ultimately their land would derive a high situation value from the concourse of people attracted to it 1 .
 
-In all such cases the yearly income derived from the land (or at all events that part of it which is in excess of the agricultural rent) is for many purposes to be regarded as profits rather than rent. And this is equally true, whether the land is that on which the factory itself at Saltaire or Pullman City is built, or that which affords a high “ groundrent* 9 as the site of a shop or store, whose situation will enable it to do a brisk trade with those who work in the factory. For in such cases great risks have to be run; and in all undertakings in which there are risks of great losses, there must also be hopes of great gains. The normal expenses of production of a commodity must include payment for the ventures required for producing it, sufficient to cause those who are on the margin of doubt whether to venture or not, to regard the probable net amount of their gains — net, that is, after deducting the probable amount of their losses — as compensating them for their trouble and their outlay.
+In all such cases the yearly income derived from the land
+(or at all events that part of it which is in excess of the agricultural rent) is for many purposes to be regarded as profits rather than rent. And this is equally true, whether the land is that on which the factory itself at Saltaire or
+Pullman City is built, or that which affords a high “ groundrent* 9 as the site of a shop or store, whose situation will enable it to do a brisk trade with those who work in the factory. For in such cases great risks have to be run; and in all undertakings in which there are risks of great losses, there must also be hopes of great gains. The normal expenses of production of a commodity must include payment for the ventures required for producing it, sufficient to cause those who are on the margin of doubt whether to venture or not, to regard the probable net amount of their gains — net, that is, after deducting the probable amount of their losses — as compensating them for their trouble and their outlay.
 And that the gains resulting from such ventures are not much more than sufficient for this purpose is shown by the fact that they are not as yet very common. They are however likely to be more frequent in those industries which are in the hands of very powerful corporations. A large railway company, for instance, can found a Crewe or a New Swindon for manufacturing railway plant without running any great risk 2 * * * * * * .
 
 1 Cases of this kind are of course most frequent in new countries. But they are not very rare in old countries: Saltburn is a conspicuous instance; a while a more recent instance of exceptional interest is furnished by Letchworth Garden City.
@@ -9473,8 +9662,10 @@ c The discounted value of a very distant rise in the value of land is much less 
 
 DIMINISHING RETURN IN RELATION TO BUILDING LAND
 
-Among the estimated outgoings on account of any building, which have to be deducted from its estimated gross yield before deciding what is the value of the privilege of erecting it on any given plot of land, are the taxes (central and local) which may be expected to be levied on the property, and to be paid by the owner of the property.
-But this raises difficult side-issues, which are postponed to Appendix G.
+Among the estimated outgoings on account of any building, which have to be deducted from its estimated gross yield before deciding what is the value of the privilege of erecting it on any given plot of land, are the taxes
+(central and local) which may be expected to be levied on the property, and to be paid by the owner of the property.
+But this raises difficult side-issues, which are postponed to
+Appendix G.
 
 §4. a Let us revert to the fact that the law of diminishing return applies to the use of land for the purposes of living and working on it in all trades 1 . Of course in the trade of building, as in agriculture, it is possible to apply capital too thinly. Just as a b homesteader may find that he can raise more produce by cultivating only a half of the 160 acres allotted to him than by spreading his labour over the whole, so even when ground has scarcely any value, a very low house may be dear in proportion to its accommodation. But, as in agriculture, there is a certain application of capital and labour to the acre which gives the highest return, and further applications after this give a less return, so it is in building.
 The amount of capital per acre which gives the maximum return varies in agriculture with the nature of the crops, with the state of the arts of production, and with the character of the markets to be supplied; and similarly in building, the capital per square foot which would give the maximum return, if the site had no scarcity value, varies with the purpose for which the building is wanted. But when the site has a scarcity value, it is worth while to go on applying capital beyond this maximum rather than pay the extra cost of land required for extending the site. In places where the value of land is high, each square foot is made to yield perhaps twice the accommodation, at more than twice the cost, that it would be made to give, if used for similar purposes where the value of land is low.
@@ -9633,7 +9824,8 @@ In the more fundamental questions which relate to long periods, the matter is ev
 
 INCIDENTS OF THE TENDENCY TO INCREASING RETURN
 
-current prices would be theoretically infinite; and therefore the elasticity of supply of a commodity which conforms to the law of Increasing Return, or even to that of Constant Return, is theoretically infinite for long periods 1 .
+current prices would be theoretically infinite; and therefore the elasticity of supply of a commodity which conforms to the law of Increasing Return, or even to that of Constant
+Return, is theoretically infinite for long periods 1 .
 
 § tt 2. The next point to be observed is that this tendency to a fall in the price of a commodity as a result of a gradual development of the industry by which it is made, is quite a different thing from the tendency to the rapid introduction of new economies by an individual firm that is increasing its business.
 
@@ -9723,7 +9915,8 @@ EQUILIBRIUM WITH REFERENCE TO INCREASING RETURN
 time a firm that has its fair share of those internal and external economies, which appertain to the aggregate scale of production in the industry to which it belongs. We recognize that the size of such a firm, while partly dependent on changes in technique and in the costs of transport, is governed, other things being equal, by the general expansion of the industry. We regard the manager of it as reckoning up whether it would be worth his while to add a certain new line to his undertakings; whether he should introduce a certain new machine and so on. We regard him as treating the output which would result from that change more or less as a unit, and weighing in his mind the cost against the gain 1 .
 
 This then is the marginal cost on which we fix our eyes.
-We do not expect it to fall immediately in consequence of a sudden increase of demand. On the contrary we expect the short-period supply price to increase with increasing output But we also expect a gradual increase in demand to increase gradually the size and the efficiency of this representative firm; and to increase the economies both internal and external which are at its disposal.
+We do not expect it to fall immediately in consequence of a sudden increase of demand. On the contrary we expect the short-period supply price to increase with increasing output
+But we also expect a gradual increase in demand to increase gradually the size and the efficiency of this representative firm; and to increase the economies both internal and external which are at its disposal.
 
 That is to say, when making lists of supply prices (supply schedules) for long periods in these industries, we set down a diminished supply price against an increased amount of the flow of the goods; meaning thereby that a flow of that increased amount will in the course of time be supplied profitably at that lower price, to meet a fairly steady corresponding demand. We exclude from view any economies that may result from substantive new inventions; but we include those which may be expected to arise naturally out of adaptations of existing ideas; and we look towards a position of balance or equilibrium between the forces of progress and decay, which would be attained if the conditions under view were supposed to act uniformly for a long time.
 But such notions must be taken broadly. The attempt to make them precise over-reaches our strength. If we include in our account nearly all the conditions of real life, the problem is too heavy to be handled; if we select a few, then
@@ -9811,7 +10004,9 @@ The effect of a falling-off of normal demand can be traced with the same diagram
 
 INCREASE OF NORMAL SUPPLY
 
-writers to lend support to the claim that a Protective duty on manufactured imports in general increases the home market for those imports; and, by calling into play the Law of Increasing Return, ultimately lowers their price to the home consumer. Such a result may indeed ultimately be reached by a wisely chosen system of “Protection to nascent industries” in a new country; where manufactures, like young children, have a power of rapid growth. But even there the policy is apt to be wrenched from its proper uses, to the enrichment of particular interests: for those industries which can send the greatest number of votes to the poll, are those which are already on so large a scale, that a further increase would bring very few new economies. And of course the industries in a country so long familiar with machinery as England is, have generally passed the stage at which they can derive much real help from such Protection: while Protection to any one industry nearly always tends to narrow the markets, especially the foreign markets, for other industries. These few remarks show that the question is complex: they do not pretend to reach further than that.
+writers to lend support to the claim that a Protective duty on manufactured imports in general increases the home market for those imports; and, by calling into play the Law of
+Increasing Return, ultimately lowers their price to the home consumer. Such a result may indeed ultimately be reached by a wisely chosen system of “Protection to nascent industries” in a new country; where manufactures, like young children, have a power of rapid growth. But even there the policy is apt to be wrenched from its proper uses, to the enrichment of particular interests: for those industries which can send the greatest number of votes to the poll, are those which are already on so large a scale, that a further increase would bring very few new economies. And of course the industries in a country so long familiar with machinery as England is, have generally passed the stage at which they can derive much real help from such Protection: while
+Protection to any one industry nearly always tends to narrow the markets, especially the foreign markets, for other industries. These few remarks show that the question is complex: they do not pretend to reach further than that.
 
 §3. We have seen that an increase in normal demand, while leading in every case to an increased production, will in some cases raise and in others lower prices. But now we are to see that increased facilities for supply (causing the supply schedule to be lowered) will always lower the normal price at the same time that it leads to an increase in the amount produced. For so long as the normal demand remains unchanged an increased supply can be sold only at a diminished price; but the fall of price consequent on a given increase of supply will be much greater in some cases than in others. It will be small if the commodity obeys the law of diminishing return; because then the difficulties attendant on an increased production will tend to counteract the new facilities of supply. On the other hand, if the commodity obeys the law of increasing return, the increased production will bring with it increased facilities, which will co-operate with those arising from the change in the general conditions of supply; and the two together will enable a great increase in production and consequent fall in
 
@@ -9849,7 +10044,8 @@ If we take account of the circumstances of composite and joint supply and demand
 
 §4. We may now consider the effects which a change in the conditions of supply may exert on* consumers’ surplus or rent. For brevity of language a tax may be taken as representative of those changes which may cause a general increase, and a bounty as representative of those which may cause a general diminution in the normal supply price for each several amount of the commodity.
 
-Firstly, if the commodity is one, the production of which obeys the law of constant return, so that the supply price is the same for all amounts of the commodity, consumers’ surplus will be diminished by more than the increased payments to the producer; and therefore, in the special case of a tax, by more than the gross receipts of the State. For on that part of the consumption of the commodity, which is maintained, the consumer loses what the State receives: and on that part of the consumption which is destroyed by the rise in price, the consumers’ surplus is destroyed; and of course there is no payment for it to the producer or to the State 1 . Conversely, the gain of consumers’ surplus caused
+Firstly, if the commodity is one, the production of which obeys the law of constant return, so that the supply price is the same for all amounts of the commodity, consumers’ surplus will be diminished by more than the increased payments to the producer; and therefore, in the special case of a tax, by more than the gross receipts of the State. For on that part of the consumption of the commodity, which is maintained, the consumer loses what the State receives: and on that part of the consumption which is destroyed by the rise in price, the consumers’ surplus is destroyed; and of course there is no payment for it to the producer or to the
+State 1 . Conversely, the gain of consumers’ surplus caused
 
 and it is not applicable to a general tax on all commodities: for in neither of these cases can it be assumed that the marginal value of money to the individual remains approximately the same after the tax has been levied as it was before.
 
@@ -10034,7 +10230,8 @@ CHAPTER XIV"
 
 THE THEORY OF MONOPOLIES'*
 
-§i. It has never been supposed that the monopolist in seeking his own advantage is naturally guided in that course which is most conducive to the wellbeing of society regarded as a whole, he himself being reckoned as of no more importance than any other member of it. The doctrine of Maximum Satisfaction has never been applied to the demand for and supply of monopolized commodities. But there is much to be learnt from a study of the relations in which the interests of the monopolist stand to those of the rest of society, and of the general conditions under which it might be possible to make arrangements more beneficial to society as a whole than those which he would adopt if he consulted only his own interests : and with this end in view we are now to seek for a scheme for comparing the relative quantities of the benefits which may accrue to the public and to the monopolist from the adoption of different courses of action by him.
+§i. It has never been supposed that the monopolist in seeking his own advantage is naturally guided in that course which is most conducive to the wellbeing of society regarded as a whole, he himself being reckoned as of no more importance than any other member of it. The doctrine of
+Maximum Satisfaction has never been applied to the demand for and supply of monopolized commodities. But there is much to be learnt from a study of the relations in which the interests of the monopolist stand to those of the rest of society, and of the general conditions under which it might be possible to make arrangements more beneficial to society as a whole than those which he would adopt if he consulted only his own interests : and with this end in view we are now to seek for a scheme for comparing the relative quantities of the benefits which may accrue to the public and to the monopolist from the adoption of different courses of action by him.
 
 c In a later volume a study will be made of the Protean shapes of modern trade combinations and monopolies, some of the most important of which, as for example “Trusts,” are of very recent growth. At present we consider only those general causes determining monopoly values, that can be traced with more or less distinctness in every case in which a single person or association of persons has the power of fixing either the amount of a commodity that is offered for sale or the price at which it is offered.
 
@@ -10048,7 +10245,8 @@ We are now to compare the monopolist’s gains from a high price with the benefi
 
 Net
 
-Monopoly Revenue .
+Monopoly
+Revenue .
 
 THEORY OP MONOPOLIES
 
@@ -10256,7 +10454,8 @@ Suppose then that the monopolist makes a compromise, and reckons £i of consumer
 105. of monopoly revenue. Let him calculate the monopoly
 revenue to be got from selling his commodity at any given price, and to it let him add one half the corresponding consumers’ surplus: the sum of the two may be called the compromise benefit\ and his aim will be to fix on that price which will make the compromise benefit as large as possible 1 .
 
-The following general results are capable of exact proof; but on a little consideration they will appear so manifestly true as hardly to require proof. Firstly, the amount which the monopolist will offer for sale will be greater (and the price at which he will sell it will be less) if he is to any extent desirous to promote the interests of consumers than if his sole aim is to obtain the greatest possible monopoly revenue; and secondly, the amount produced will be greater (and the selling price will be less) the greater be the desire of the monopolist to promote the interests of consumers; /.<?. the larger be the percentage of its actual value at which he counts in consumers’ surplus with his own revenue 2 .
+The following general results are capable of exact proof; but on a little consideration they will appear so manifestly true as hardly to require proof. Firstly, the amount which the monopolist will offer for sale will be greater (and the price at which he will sell it will be less) if he is to any extent desirous to promote the interests of consumers than if his sole aim is to obtain the greatest possible monopoly revenue; and secondly, the amount produced will be greater
+(and the selling price will be less) the greater be the desire of the monopolist to promote the interests of consumers; /.<?. the larger be the percentage of its actual value at which he counts in consumers’ surplus with his own revenue 2 .
 
 §8. Not many years ago it was commonly argued that:
 “An English ruler, who looks upon himself as the minister of the race he rules, is bound to take care that he impresses their energies in no work that is not worth the labour that is spent upon it, or — to translate the sentiment into plainer language — that he engages in nothing that will not produce an income sufficient to defray the interest on its cost 3 .”
@@ -10310,7 +10509,8 @@ THEORY OF MONOPOLIES
 
 v, xiv, §8 are at present, if they can be based on statistical measures of the relative quantities of the benefits and the injuries which different courses of public action are likely to cause to the several classes of the community. Much of the failure and much of the injustice, in which the economic policies of governments have resulted, have been due to the want of statistical measurement. A few people who have been strongly interested on one side have raised their voices loudly, persistently and all together; while little has been heard from the great mass of people whose interests have lain in the opposite direction ; for, even if their attention has been fairly called to the matter, few have cared to exert themselves much for a cause in which no one of them has more than a small stake. The few therefore get their way, although if statistical measures of the interests involved were available, it might prove that the aggregate of the interests of the few was only a tenth or a hundredth part of the aggregate of the interests of the silent many.
 
-Statistical No doubt statistics can be easily misinterpreted; and are ar^ often tS °f ten very misleading when first applied to new problems, misleading But many of the worst fallacies involved in the misbut free applications of statistics are definite and can be definitely discussion exposed, till at last no one ventures to repeat them even when away addressing an uninstructed audience: and on the whole faUades 81 ar g uments which can be reduced to statistical forms, though still in a backward condition, are making more sure and more rapid advances than any others towards obtaining the general acceptance of all who have studied the subjects to which they refer. The rapid growth of collective interests, and the increasing tendency towards collective action in economic affairs, make it every day more important that we should know what quantitative measures of public interests are most needed and what statistics are required for them, and that Hopes for we should set ourselves to obtain these statistics, from the It is perhaps not unreasonable to hope that as time goes statistical Q n, the statistics of consumption will be so organized as to demand^ afford demand schedules sufficiently trustworthy, to show in sumers* 1 ” diagrams that will appeal to the eye, the quantities of consurplus. sumers’ surplus that will result from different courses of
+Statistical No doubt statistics can be easily misinterpreted; and are ar^ often tS °f ten very misleading when first applied to new problems, misleading But many of the worst fallacies involved in the misbut free applications of statistics are definite and can be definitely discussion exposed, till at last no one ventures to repeat them even when away addressing an uninstructed audience: and on the whole faUades 81 ar g uments which can be reduced to statistical forms, though still in a backward condition, are making more sure and more rapid advances than any others towards obtaining the general acceptance of all who have studied the subjects to which they refer. The rapid growth of collective interests, and the increasing tendency towards collective action in economic affairs, make it every day more important that we should know what quantitative measures of public interests are most needed and what statistics are required for them, and that
+Hopes for we should set ourselves to obtain these statistics, from the It is perhaps not unreasonable to hope that as time goes statistical Q n, the statistics of consumption will be so organized as to demand^ afford demand schedules sufficiently trustworthy, to show in sumers* 1 ” diagrams that will appeal to the eye, the quantities of consurplus. sumers’ surplus that will result from different courses of
 
 IMPORTANCE OF WELL-ORGANIZED PUBLIC STATISTICS
 
@@ -10438,7 +10638,8 @@ The composite demand for a thing, resulting from its being used for several diff
 
 EQUILIBRIUM OF DEMAND AND SUPPLY
 
-of a thing, that has several sources of production, present no great difficulty; for the several amounts demanded for the different purposes, or supplied from different sources, can be added together, on the same plan as was adopted in Book III, for combining the demands of the rich, the middle classes and the poor for the same commodity.
+of a thing, that has several sources of production, present no great difficulty; for the several amounts demanded for the different purposes, or supplied from different sources, can be added together, on the same plan as was adopted in
+Book III, for combining the demands of the rich, the middle classes and the poor for the same commodity.
 
 “Next we made some study of the division of the supplementary costs of a business, — and especially those connected with building up a trade connection, with marketing, and with insurance — among the various products of that business.
 
@@ -10454,7 +10655,8 @@ If land which had been used for growing hops, is found capable of yielding a hig
 
 V,xv ,* 3
 
-Ch. VII Distribution of supplementary costs.
+Ch. VII
+Distribution of supplementary costs.
 
 Chs. VIII
 —XI.
@@ -10492,7 +10694,9 @@ V,xv,$5
 Ch. XIII.
 Changes in normal demand and
 
-supply, with some reference to the doctrine of Maximum Satisfaction.
+supply, with some reference to the doctrine of
+Maximum
+Satisfaction.
 
 Ch. XIV.
 Theory of monopolies.
@@ -10501,7 +10705,8 @@ SUMMARY OF THE GENERAL THEORY OF
 
 whole expenses (including insurance, and gross earnings of management) of a marginal increment in the aggregate process of production and marketing.*
 
-§5. b Some study of the effects of a tax, regarded as a special case of a change in the general conditions of demand and supply suggests that, when proper allowance is made for the interests of consumers, there is on abstract grounds rather less prima facie cause than the earlier economists supposed, for the general doctrine of so-called “ Maximum Satisfaction ” ; i.e. for the doctrine that the free pursuit by each individual of his own immediate interest, will lead producers to turn their capital and labour, and consumers to turn their expenditure into such courses as are most conducive to the general interests. c We have nothing to do at this stage of our inquiry, limited as it is to analysis of the most general character, with the important question how far, human nature being constituted as it is at present, collective action is likely to be inferior to individualistic action in energy and elasticity, in inventiveness and directness of purpose; and whether it is not therefore likely to waste through practical inefficiency more than it could save by taking account of all the interests affected by any course of action. But even without taking account of the evils arising from the unequal distribution of wealth, there is prima facie reason for believing that the aggregate satisfaction, so far from being already a maximum, could be much increased by collective action in promoting the production and consumption of things in regard to which the law of increasing return acts with especial force.
+§5. b Some study of the effects of a tax, regarded as a special case of a change in the general conditions of demand and supply suggests that, when proper allowance is made for the interests of consumers, there is on abstract grounds rather less prima facie cause than the earlier economists supposed, for the general doctrine of so-called
+“ Maximum Satisfaction ” ; i.e. for the doctrine that the free pursuit by each individual of his own immediate interest, will lead producers to turn their capital and labour, and consumers to turn their expenditure into such courses as are most conducive to the general interests. c We have nothing to do at this stage of our inquiry, limited as it is to analysis of the most general character, with the important question how far, human nature being constituted as it is at present, collective action is likely to be inferior to individualistic action in energy and elasticity, in inventiveness and directness of purpose; and whether it is not therefore likely to waste through practical inefficiency more than it could save by taking account of all the interests affected by any course of action. But even without taking account of the evils arising from the unequal distribution of wealth, there is prima facie reason for believing that the aggregate satisfaction, so far from being already a maximum, could be much increased by collective action in promoting the production and consumption of things in regard to which the law of increasing return acts with especial force.
 
 This position is confirmed by the study of the theory of monopolies. It is the immediate interest of the monopolist so to adjust the production and sale of his wares as to obtain for himself the maximum net revenue, and the course which he thus adopts is unlikely to be that which affords the aggregate maximum satisfaction. The divergence between individual and collective interests is prima facie less important with regard to those things which obey the law of diminishing return, than with regard to those which obey the law of increasing return: but, in the case of the latter, there
 
@@ -10511,7 +10716,8 @@ EQUILIBRIUM OF DEMAND AND SUPPLY
 
 is strong primd facie reason for believing that it might often be to the interest of the community directly or indirectly to intervene, because a largely increased production would add much more to consumers’ surplus than to the aggregate expenses of production of the goods. More exact notions on the relations of demand and supply, particularly when expressed in the form of diagrams, may help us to see what statistics should be collected, and how they should be applied in the attempt to estimate the relative magnitudes of various conflicting economic interests, public and private.
 
-•Ricardo’s theory of cost of production in relation to value occupies so important a place in the history of economics that any misunderstanding as to its real character must necessarily be very mischievous; and unfortunately it is so expressed as almost to invite misunderstanding. In consequence there is a widely spread belief that it has needed to be reconstructed by the present generation of economists. Cause is shown in Appendix I for not accepting this opinion ; and for holding on the contrary that the foundations of the theory as they were left by Ricardo remain intact; that much has been added to them, and that very much has been built upon them, but that little has been taken from them. It is there argued that he knew that demand played an essential part in governing value, but that he regarded its action as less obscure than that of cost of production, and therefore passed it lightly over in the notes which he made for the use of his friends, and himself; for he never essayed to write a formal treatise: also that he regarded cost of production as dependent — not as Marx asserted him to have done on the mere quantity of labour used up in production, but — on the quality as well as quantity of that labour ; together with the amount of stored up capital needed to aid labour, and the length of time during which such aid was invoked.
+•Ricardo’s theory of cost of production in relation to value occupies so important a place in the history of economics that any misunderstanding as to its real character must necessarily be very mischievous; and unfortunately it is so expressed as almost to invite misunderstanding. In consequence there is a widely spread belief that it has needed to be reconstructed by the present generation of economists. Cause is shown in
+Appendix I for not accepting this opinion ; and for holding on the contrary that the foundations of the theory as they were left by Ricardo remain intact; that much has been added to them, and that very much has been built upon them, but that little has been taken from them. It is there argued that he knew that demand played an essential part in governing value, but that he regarded its action as less obscure than that of cost of production, and therefore passed it lightly over in the notes which he made for the use of his friends, and himself; for he never essayed to write a formal treatise: also that he regarded cost of production as dependent — not as Marx asserted him to have done on the mere quantity of labour used up in production, but — on the quality as well as quantity of that labour ; together with the amount of stored up capital needed to aid labour, and the length of time during which such aid was invoked.
 
 5°3
 
@@ -10523,15 +10729,19 @@ BOOK VI 1
 
 VI, I,§I
 
-The drift of Book VI as a whole.
+The drift of
+Book VI as a whole.
 
-THE DISTRIBUTION OF THE NATIONAL I N C O M E b
+THE DISTRIBUTION OF THE
+NATIONAL I N C O M E b
 
 CHAPTER I c
 
-PRELIMINARY SURVEY OF DISTRIBUTION * 1
+PRELIMINARY SURVEY
+OF DISTRIBUTION * 1
 
-§1. 'The keynote of this Book is in the fact that free human beings are not brought up to their work on the same principles as a machine, a horse, or a slave. If they were, there would be very little difference between the distribution and the exchange side of value; for every agent of production would reap a return adequate to cover its own expenses of production with wear-and-tear, etc.; at all events after allowance had been made for casual failures to adjust supply to demand. But as it is, our growing power over nature makes her yield an ever larger surplus above necessaries; and this is not absorbed by an unlimited increase of the population. There remain therefore the questions: — What are the general causes which govern the distribution of this surplus among the people? What part is played by conventional necessaries, i.e. the Standard of Comfort? What by the influence which methods of consumption and of living generally exert on efficiency; by wants and activities, i.e. by the Standard of Life? What by the many-sided action of the principle of substitution, and by the struggle for survival between hand-workers and brain-workers of different classes and grades? What by the power which the use of capital gives to those in whose hands it is? What share of the general flow is turned to remunerate those who work (including here the undertaking
+§1. 'The keynote of this Book is in the fact that free human beings are not brought up to their work on the same principles as a machine, a horse, or a slave. If they were, there would be very little difference between the distribution and the exchange side of value; for every agent of production would reap a return adequate to cover its own expenses of production with wear-and-tear, etc.; at all events after allowance had been made for casual failures to adjust supply to demand. But as it is, our growing power over nature makes her yield an ever larger surplus above necessaries; and this is not absorbed by an unlimited increase of the population. There remain therefore the questions: — What are the general causes which govern the distribution of this surplus among the people? What part is played by conventional necessaries, i.e. the Standard of
+Comfort? What by the influence which methods of consumption and of living generally exert on efficiency; by wants and activities, i.e. by the Standard of Life? What by the many-sided action of the principle of substitution, and by the struggle for survival between hand-workers and brain-workers of different classes and grades? What by the power which the use of capital gives to those in whose hands it is? What share of the general flow is turned to remunerate those who work (including here the undertaking
 
 5°4
 
@@ -10567,7 +10777,8 @@ PRELIMINARY SURVEY OF DISTRIBUTION
 
 VI, I, §2
 
-and that much the same was true of the interest on Capital.
+and that much the same was true of the interest on
+Capital.
 
 that this was true of the whole working population, but the exceptions were so few, that they thought that the general impression given by their assumption was true : somewhat in the same way as it is well to begin an account of the shape of the earth, by saying that it is an oblate spheroid, although a few mountains do project as much as a thousandth part of its radius beyond the general level.
 
@@ -10580,7 +10791,8 @@ replied (March, 1767) to the effect that his iron law was not supposed to be ful
 
 THE PH YSIOCRATIC DOCTRINE OF WAGES. ADAM SMITH
 
-Adam Smith worked out this conclusion more fully than the Physiocrats did; though it was left for Ricardo to make clear that the labour and capital needed for production must be estimated at the margin of cultivation, so as to avoid the element of rent. But Adam Smith saw also that labour and capital were not at the verge of starvation in England, as they were in France. In England the wages of a great part of the working classes were sufficient to allow much more than the mere necessaries of existence; and capital had too rich and safe a field of employment there to be likely to go out of existence, or to emigrate. So when he is carefully weighing his words, his use of the terms “the natural rate of wages,” and “the natural rate of profit,” has not that sharp definition and fixedness which it had in the mouths of the Physiocrats ; and he goes a good way towards explaining how they are determined by the ever-fluctuating conditions of demand and supply. He even insists that the liberal reward of labour “increases the industry of the common people”; that “a plentiful subsistence increases the bodily strength of the labourer; and the comfortable hope of bettering his condition, and of ending his days perhaps in ease and plenty, animates him to exert that strength to the utmost. Where wages are high, accordingly, we shall always find the workman more active, diligent and expeditious, than where they are low; in England, for example, than in Scotland; in the neighbourhood of great towns than in remote country places 1 .” And yet he sometimes falls back into the old way of speaking, and thus makes careless readers suppose that he believes the mean level of the wages of labour to be fixed by an iron law at the bare necessaries of life.
+Adam Smith worked out this conclusion more fully than the Physiocrats did; though it was left for Ricardo to make clear that the labour and capital needed for production must be estimated at the margin of cultivation, so as to avoid the element of rent. But Adam Smith saw also that labour and capital were not at the verge of starvation in England, as they were in France. In England the wages of a great part of the working classes were sufficient to allow much more than the mere necessaries of existence; and capital had too rich and safe a field of employment there to be likely to go out of existence, or to emigrate. So when he is carefully weighing his words, his use of the terms “the natural rate of wages,” and “the natural rate of profit,” has not that sharp definition and fixedness which it had in the mouths of the
+Physiocrats ; and he goes a good way towards explaining how they are determined by the ever-fluctuating conditions of demand and supply. He even insists that the liberal reward of labour “increases the industry of the common people”; that “a plentiful subsistence increases the bodily strength of the labourer; and the comfortable hope of bettering his condition, and of ending his days perhaps in ease and plenty, animates him to exert that strength to the utmost. Where wages are high, accordingly, we shall always find the workman more active, diligent and expeditious, than where they are low; in England, for example, than in Scotland; in the neighbourhood of great towns than in remote country places 1 .” And yet he sometimes falls back into the old way of speaking, and thus makes careless readers suppose that he believes the mean level of the wages of labour to be fixed by an iron law at the bare necessaries of life.
 
 Malthus again, in his admirable survey of the course of wages in England from the thirteenth to the eighteenth centuries, shows how their mean level oscillated from century to century, falling sometimes down to about half a peck of corn a day, and rising sometimes up to a peclc and a half or even, in the fifteenth century, to about two pecks. But although he observes that “an inferior mode of living may be a cause as well as a consequence of poverty,” he traces
 
@@ -10590,18 +10802,25 @@ Malthus again, in his admirable survey of the course of wages in England from th
 
 VI, I, Si
 
-These rigid assumptions were partially relaxed by Adam Smith,
+These rigid assumptions were partially relaxed by
+Adam
+Smith,
 
-and by Malthus.
+and by
+Malthus.
 
 PRELIMINARY SURVEY OF DISTRIBUTION
 
 vi, 1,5* this effect almost exclusively to the consequent increase of numbers; he does not anticipate the stress which economists of our own generation lay on the influence which habits of living exercise on the efficiency, and therefore on the earning power of the labourer 1 .
 
-Ricardo Ricardo’s language is even more unguarded than that of Si Adam Smith and Malthus. It is true, indeed, that he says so-called distinctly 2 : — “It is not to be understood that the natural
+Ricardo Ricardo’s language is even more unguarded than that of
+Si Adam Smith and Malthus. It is true, indeed, that he says so-called distinctly 2 : — “It is not to be understood that the natural
 
-of wages'"; price of labour estimated in food and necessaries is absolutely fixed and constant... It essentially depends on the habits and customs of the people.’’ But, having said this once, he does not take the trouble to repeat it constantly ; and most of his readers forget that he says it. In the course of his argument he frequently adopts a mode of speaking similar to that of “Turgot and the Physiocrats 3 ; and seems to imply that the tendency of population to increase rapidly as soon as wages rise above the bare necessaries of life, causes wages to be fixed by “ a natural law” to the level of these bare necessaries.
-This law has been called, especially in Germany, Ricardo’s “iron” or “brazen” law: many German socialists believe that this law is in operation now even in the western world; and that it will continue to be so, as long as the plan on which production is organized remains “capitalistic” or “individualistic”; and they claim Ricardo as an authority on their side. 4
+of wages'"; price of labour estimated in food and necessaries is absolutely fixed and constant... It essentially depends on the habits and customs of the people.’’ But, having said this once, he does not take the trouble to repeat it constantly ; and most of his readers forget that he says it. In the course of his argument he frequently adopts a mode of speaking similar to that of
+“Turgot and the Physiocrats 3 ; and seems to imply that the tendency of population to increase rapidly as soon as wages rise above the bare necessaries of life, causes wages to be fixed by “ a natural law” to the level of these bare necessaries.
+This law has been called, especially in Germany, Ricardo’s
+“iron” or “brazen” law: many German socialists believe that this law is in operation now even in the western world; and that it will continue to be so, as long as the plan on which production is organized remains “capitalistic” or
+“individualistic”; and they claim Ricardo as an authority on their side. 4
 
 In fact, however, Ricardo was not only aware that the necessary or natural limit of wages was fixed by no iron law, but is determined by the local conditions and habits of each place and time: he was further keenly sensitive to the importance of a higher “standard of living,” and called on the friends of humanity to exert themselves to encourage the growth of a resolve among the working classes not to allow
 
@@ -10992,7 +11211,8 @@ PRELIMINARY SURVEY OF DISTRIBUTION
 
 VI, I, §9
 
-Explicit applications of this law to distribution were first made by von Th linen.
+Explicit applications of this law to distribution were first made by von
+Th linen.
 
 other hand, by the available stocks of it. And equality is maintained between its values for each use by the constant tendency to shift it from uses, in which its services are of less value to others in which they are of greater value, in accordance with the principle of substitution.
 
@@ -11043,7 +11263,8 @@ d Some part of production goes to increase the stock of raw material, machinery,
 
 CHAPTER II 1
 
-PRELIMINARY SURVEY OF DISTRIBUTION, CONTINUED 1 *
+PRELIMINARY SURVEY
+OF DISTRIBUTION, CONTINUED 1 *
 
 §i. c As was indicated at the beginning of last chapter, we are now to supplement the study of the influence of demand on distribution, by a study of the reflex influence of remuneration on the supply of different agents of production. We have to combine the two in a preliminary general view of the parts played by cost of production and by utility or desirability in governing the distribution of the national dividend between different kinds of labour and the owners of capital and land.
 
@@ -11081,7 +11302,8 @@ physics.
 
 Influence of his remuneration on the individual’s willingness to work.
 
-factor; for if the supply is increased, the thing will be Applied to uses for which it is less needed, and in which it is less efficient. And the ultimate solution requires a knowledge also of the causes that determine that supply. “The normal value of everything, whether it be a particular kind of labour or capital or anything else, rests, like the keystone of an arch, balanced in equilibrium between the contending pressures of its two opposing sides; the forces of demand press on the one side, and those of supply on the other.
+factor; for if the supply is increased, the thing will be
+Applied to uses for which it is less needed, and in which it is less efficient. And the ultimate solution requires a knowledge also of the causes that determine that supply. “The normal value of everything, whether it be a particular kind of labour or capital or anything else, rests, like the keystone of an arch, balanced in equilibrium between the contending pressures of its two opposing sides; the forces of demand press on the one side, and those of supply on the other.
 
 b The production of everything, whether an agent of production or a commodity ready for immediate consumption, is carried forward up to that limit or margin at which there is equilibrium between the forces of demand and supply. The amount of the thing and its price, the amounts of the several factors or agents of production used in making it, and their prices — all these elements mutually govern one another, and if an external cause should alter any one of them the effect of the disturbance extends to all the others.
 
@@ -11250,7 +11472,8 @@ But if the increase is in their efficiency; then, though they will probably earn
 
 a It is true that land is but a particular form of capital from the point of view of the individual manufacturer or cultivator. And land shares the influences of the laws of demand and of substitution which were discussed in the last chapter, because the existing stock of it, like the existing stock of capital or of labour of any kind, tends to be shifted from one use to another till nothing could be gained for production by any further shifting. And, so far as the discussions of the last chapter are concerned, the income that is derived from a factory, a warehouse, or a plough (allowance being made for wear-and-tear, etc.) is governed in the same way as is the income from land. In each case the income tends to equal the value of the marginal net product of the agent: in each case this is governed for the time by the total stock of the agent and the need that other agents have of its aid.
 
-That is one side of the question. The other is that land (in an old country) does not share the reflex influences, discussed in this chapter, which a high rate of earnings exerts on the supply of other agents of production, and consequently on their contributions to the national dividend, and consequently on the real cost at which their services are purchased by other agents of production. 15 The building an additional floor on one factory or putting an extra plough on one farm, does not generally take a floor from another factory
+That is one side of the question. The other is that land
+(in an old country) does not share the reflex influences, discussed in this chapter, which a high rate of earnings exerts on the supply of other agents of production, and consequently on their contributions to the national dividend, and consequently on the real cost at which their services are purchased by other agents of production. 15 The building an additional floor on one factory or putting an extra plough on one farm, does not generally take a floor from another factory
 
 535
 
@@ -11444,7 +11667,8 @@ The broad theory of distribution already given covers the general relations of c
 
 though the r61e of the undertaker is of growing importance.
 
-Appendices J and K.
+Appendices
+J and K.
 
 given by Mill in the third chapter of his fourth book; the only place in which he collects together all the various elements of the problem.
 
@@ -11545,7 +11769,8 @@ Payment by piecework.
 
 Cliffe Leslie and some other writers have naively laid stress on local variations of wages as tending to prove that there is very little mobility among the working-classes, and that the competition among them for employment is ineffective. But most of the facts which they quote relate only to wages reckoned by the day or week: they are only half-facts, and when the missing halves are supplied, they generally support the opposite inference to that on behalf of which they are quoted. For it is found that local variations of weekly wages and of efficiency generally correspond: and thus the facts tend to prove the effectiveness of competition, so far as they bear on the question at all. We shall however presently find that the full interpretation of such facts as these is a task of great difficulty and complexity.
 
-The earnings, or wages, which a person gets in any given time, such as a day, a week, or a year, may be called his time-earnings , or time-wages : “and we may then say that Cliffe Leslie’s instances of unequal time-wages tend on the whole to support, and not to weaken, the presumption that competition adjusts earnings in occupations of equal difficulty and in neighbouring places to the efficiency of the workers.
+The earnings, or wages, which a person gets in any given time, such as a day, a week, or a year, may be called his time-earnings , or time-wages : “and we may then say that
+Cliffe Leslie’s instances of unequal time-wages tend on the whole to support, and not to weaken, the presumption that competition adjusts earnings in occupations of equal difficulty and in neighbouring places to the efficiency of the workers.
 
 But the ambiguity of the phrase, “the efficiency of the workers,” has not yet been completely cleared away. When the payment for work of any kind is apportioned to the quantity and quality of the work turned out, it is said that uniform rates of 'piece-work wages are being paid; and if two persons work under the same conditions and with equally good appliances, they are paid in proportion to their efficiencies when they receive piece-work wages calculated by the same lists of prices for each several kind of work.
 If however the appliances are not equally good, a uniform rate of piece-work', wages gives results disproportionate to the efficiency of the workers. If, for instance, the same lists of piece-work wages were used in b cotton mills supplied with old-fashioned machinery, as in those which have the latest improvements, the apparent equality would represent a real inequality. The more effective competition is, and the more perfectly economic freedom and enterprise are developed, the more surely will the lists be higher in the mills that have old-fashioned machinery than in the others.
@@ -11554,7 +11779,8 @@ COMPETITION TENDS TO APPORTION WAGES TO EFFICIENCY
 
 In order therefore to give its right meaning to the statement that economic freedom and enterprise tend to equalize wages in occupations of the same difficulty and in the same neighbourhood, we require the use of a new term. “We may find it in efficiency-wages , or more broadly efficiencyearnings \ that is, earnings measured, not as time-earnings are with reference to the time spent in earning them; and not as piece-work earnings are with reference to the amount of output resulting from the work by which they are earned ; b but with reference to the exertion of ability and efficiency required of the worker®.
 
-The tendency then of economic freedom and enterprise (or, in more common phrase, of competition), to cause every one’s earnings to find their own level, is a tendency to equality of efficiency-earnings in the same district. This tendency will be the stronger, the greater is the mobility of labour, the less strictly specialized it is, the more keenly parents are on the look-out for the most advantageous occupations for their children, the more rapidly they are able to adapt themselves to changes in economic conditions, and lastly the slower and the less violent these changes are.
+The tendency then of economic freedom and enterprise
+(or, in more common phrase, of competition), to cause every one’s earnings to find their own level, is a tendency to equality of efficiency-earnings in the same district. This tendency will be the stronger, the greater is the mobility of labour, the less strictly specialized it is, the more keenly parents are on the look-out for the most advantageous occupations for their children, the more rapidly they are able to adapt themselves to changes in economic conditions, and lastly the slower and the less violent these changes are.
 
 This statement of the tendency is, however, still subject to a slight correction. For we have hitherto supposed that it is a matter of indifference to the employer whether he employs few or many people to do a piece of work, provided his total wages-bill for the work is the same. But that is not the case. Those workers who earn most in a week when paid at a given rate for their work, are those who are cheapest to their employers; and they are the cheapest also to the community, unless indeed they overstrain themselves, and work themselves out prematurely. For they use only the same amount of fixed capital as their slower fellow-workers; and, since they turn out more work, each part of it has to bear a less charge on this account. The prime costs are equal in the two cases ; but the total cost of that done by those who are more efficient, and get the higher time-wages, is lower than the total cost of that done by those who get the lower time-wages at the same rate of piece-work payment 1 .
 
@@ -11726,7 +11952,8 @@ Of course individual character will always assert itself in subject to estimatin
 
 Some persons, for instance, are so fond of having a cottage dividuals, to themselves that they prefer living on low wages in the country to getting much higher wages in the town; while others are indifferent as to the amount of houseroom they get, and are willing to go without the comforts of life provided they can procure what they regard as its luxuries.
 
-This was the case, for example, with a family of whom the Royal Commission on the Housing of the Working Classes in 1884 were told: their joint earnings were £7 a week, but they chose to live in one room, so as to be able to spend money freely on excursions and amusements.
+This was the case, for example, with a family of whom the
+Royal Commission on the Housing of the Working Classes in 1884 were told: their joint earnings were £7 a week, but they chose to live in one room, so as to be able to spend money freely on excursions and amusements.
 
 Personal peculiarities, such as these, prevent us from predicting with certainty the conduct of particular individuals. But if each advantage and disadvantage is reckoned at the average of the money values it has for the class of people who would be likely to enter an occupation, or to bring up their children to it, we shall have the means of estimating roughly the relative strengths of the forces that tend to increase or diminish the supply of labour in that occupation at the time and place which we are considering.
 
@@ -11753,7 +11980,8 @@ grades.
 An evil paradox.
 
 Thus in America we see Swedes and Norwegians drift to agriculture in the North-west, while the Irish, if they go on the land at all, choose farms in the older Eastern States.
-The preponderance of Germans in the furniture and the brewing industries; of Italians in railway building; of Slavs in meat packing and in some groups of mines, and of Irish and French Canadians in some of the textile industries of the United States; and the preference of the Jewish immigrants in London for the clothing industries and for retail trade — all these are due partly to differences in national aptitudes, but partly also to differences in the estimates that people of different races form of the incidental advantages and disadvantages of different trades.
+The preponderance of Germans in the furniture and the brewing industries; of Italians in railway building; of Slavs in meat packing and in some groups of mines, and of Irish and French Canadians in some of the textile industries of the
+United States; and the preference of the Jewish immigrants in London for the clothing industries and for retail trade — all these are due partly to differences in national aptitudes, but partly also to differences in the estimates that people of different races form of the incidental advantages and disadvantages of different trades.
 
 Lastly, the disagreeableness of work seems to have very little effect in raising wages, if it is of such a kind that it can be done by those whose industrial abilities are of a very low order. For the progress of a science has kept alive many people who are unfit for any but the lowest grade of work.
 They compete eagerly for the comparatively small quantity of work for which they are fitted, and in their urgent need they think almost exclusively of the wages they can earn: they cannot afford to pay much attention to incidental discomforts, and indeed the influence of their surroundings has prepared many of them to regard the dirtiness of an occupation as an evil of but minor importance.
@@ -11764,7 +11992,8 @@ Hence arises the paradoxical result that the dirtiness of some occupations is a 
 
 CHAPTER IV s
 
-EARNINGS OF LABOUR, CONTINUED 11
+EARNINGS OF LABOUR,
+CONTINUED 11
 
 §l. The action of demand and supply with regard to VI, iv, labour was discussed in the last chapter with reference to Manypethe difficulties of ascertaining the real as opposed to the “‘ 1 t ‘^ lties nominal price of labour. But some peculiarities in this action action of remain to be studied, which are of a more vital character. a „d supply For they affect not merely the form, but also the substance ^ it j h ,^ sard of the action of the forces of demand and supply; and to arccumusome extent they limit and hamper the free action of those lat,ve > forces. We shall find that the influence of many of them is not at all to be measured by their first and most obvious effects: and that those effects which are cumulative are generally far more important in the long run than those which are not, however prominent the latter may appear.
 
@@ -11982,7 +12211,8 @@ worker.
 
 CHAPTER V a
 
-EARNINGS OF LABOUR, CONTINUED 11
+EARNINGS OF LABOUR,
+CONTINUED 11
 
 §l. The next peculiarity in the action of demand and supply with regard to labour, which we have to consider, is closely connected with some of those we have already discussed. It consists in the length of time that is required to prepare and train labour for its work, and in the slowness of the returns which result from this training.
 
@@ -12032,7 +12262,8 @@ It must, however, be remembered that the birth-rate in every grade of society is
 
 DIFFICULTY OF FORECASTING THE FUTURE
 
-opening out of a new country, or such an event as the American war, will raise from the lower ranks of labour many men who bear themselves well in difficult and responsible posts.
+opening out of a new country, or such an event as the
+American war, will raise from the lower ranks of labour many men who bear themselves well in difficult and responsible posts.
 
 But the movements of adult labour from trade to trade and from place to place can in some cases be so large and so rapid as to reduce within a very short compass the period which is required to enable the supply of labour to adjust itself to the demand. That general ability which is easily transferable from one trade to another, is every year rising in importance relatively to that manual skill and technical knowledge which are specialized to one branch of industry.
 And thus economic progress brings with it on the one hand a constantly increasing changefulness in the methods of industry, and therefore a constantly increasing difficulty in predicting the demand for labour of any kind a generation ahead; but on the other hand it brings also an increasing power of remedying such errors of adjustment as have been made 1 .
@@ -12049,7 +12280,8 @@ VI, v, §4
 
 which are of growing importance in consequence of the increasing demand for general ability.
 
-We pass to differences between causes that are most powerful in Jong and in short periods.
+We pass to differences between causes that are most powerful in
+Jong and in short periods.
 
 A “long period *’ with regard to the supply of labour must generally lx; very long.
 
@@ -12266,7 +12498,8 @@ MEDIAEVAL THEORIES OF INTEREST
 
 such contracts, taken one with another, do not on the whole diminish rather than increase the sum total of human happiness.
 
-But unfortunately attempts were made to solve this difficult and important practical question by a philosophical distinction between the interest for the loan of money and the rental of material wealth. Aristotle had said that money was barren, and that to derive interest from lending it out was to put it to an unnatural use a . And following his lead Scholastic writers argued with much labour and ingenuity that he who lent out a house or a horse might charge for its use, because he gave up the enjoyment of a thing that was directly productive of benefit. But they found no similar excuse for the interest on money: that, they said, was wrong? because it was a charge for a service which did not cost the lender anything 1 .
+But unfortunately attempts were made to solve this difficult and important practical question by a philosophical distinction between the interest for the loan of money and the rental of material wealth. Aristotle had said that money was barren, and that to derive interest from lending it out was to put it to an unnatural use a . And following his lead
+Scholastic writers argued with much labour and ingenuity that he who lent out a house or a horse might charge for its use, because he gave up the enjoyment of a thing that was directly productive of benefit. But they found no similar excuse for the interest on money: that, they said, was wrong? because it was a charge for a service which did not cost the lender anything 1 .
 
 If the loan really cost him nothing, if he could have made no use of the money himself, if he was rich and the borrower poor and needy, then it might no doubt be b argued that he was morally bound to lend his money gratis: but on the same grounds he would have been bound to lend without charge to a poor neighbour a house which he would not himself inhabit, or a horse for a day’s work of which he had himself no need. The doctrine of these writers therefore really implied, and in fact it did convey to people’s minds the mischievous fallacy that — independently of the special circumstances of the borrower and the lender — the loan of money, i.e. of command over things in general, is not a sacrifice on the part of the lender and a benefit to the borrower, of the same kind as the loan of a particular commodity: they obscured the fact that he who borrows money can buy, for instance, a young horse, whose services he can use, and which he can sell, when the loan has to be returned, at as good a price as he paid for him. The lender gives up the power of doing this, the borrower acquires it: there is no
 
@@ -12286,7 +12519,9 @@ VI, vr, § 3
 
 In the modern world similar causes have promoted the spread of erroneous analysis.
 
-Connection between the practical proposals of Rodbertus and Karl Marx and
+Connection between the practical proposals of
+Rodbertus and Karl
+Marx and
 
 substantial difference between the loan of the purchase price of a horse and the loan of a horse 1 .
 
@@ -12345,7 +12580,8 @@ against
 
 risk.
 
-and also Earnings of Management,
+and also
+Earnings of Management,
 
 and
 
@@ -12353,7 +12589,8 @@ therefore varies with the circumstances of each loan.
 
 INTEREST OF CAPITAL
 
-sympathies with suffering must always claim our respect: but what they regarded as the scientific foundation of their practical proposals appears to be little more than a series of arguments in a circle to the effect that there is no economic justification for interest, while that result has been all along latent in their premisses; “though, in the case of Marx, it was shrouded by mysterious Hegelian phrases, with which he “coquetted,” as he tells us in his Preface.
+sympathies with suffering must always claim our respect: but what they regarded as the scientific foundation of their practical proposals appears to be little more than a series of arguments in a circle to the effect that there is no economic justification for interest, while that result has been all along latent in their premisses; “though, in the case of Marx, it was shrouded by mysterious Hegelian phrases, with which he
+“coquetted,” as he tells us in his Preface.
 
 §4. b We may now proceed with our analysis. The interest of which we speak when we say that interest is the earnings of capital simply, or the reward of waiting simply, is Net interest; but what commonly passes by the name of Interest, includes other elements besides this, and may be called Gross interest.
 
@@ -12370,7 +12607,8 @@ GROSS AND NET INTEREST
 
 without appreciable trouble or expense on his part. And when we find capable business men borrowing on perfectly secure mortgages, at (say) four per cent., we may regard that gross interest of four per cent, as consisting of net interest, or interest proper, to the extent of a little under three per cent., and of earnings of management by the lenders to the extent of rather more than one per cent. 1
 
-Again, a pawnbroker’s business involves next to no risk ; but his loans are generally made at the rate of 25 per cent, per annum, or more; the greater part of which is really earnings of management of a troublesome business. Or to take a more extreme case, there are men in London, and Paris, and probably elsewhere, who make a living by lending money to costermongers. The money is often lent at the beginning of the day for the purchase of fruit, etc., and returned at the end of the day, when the sales are over, at a profit of ten per cent.: there is little risk in the trade, and the money is seldom lost 2 . Now a farthing invested at ten per cent, a day would amount to a billion pounds at the end of a year. But no one can become rich by lending to costermongers; because no one can lend much in this way.
+Again, a pawnbroker’s business involves next to no risk ; but his loans are generally made at the rate of 25 per cent, per annum, or more; the greater part of which is really earnings of management of a troublesome business. Or to take a more extreme case, there are men in London, and
+Paris, and probably elsewhere, who make a living by lending money to costermongers. The money is often lent at the beginning of the day for the purchase of fruit, etc., and returned at the end of the day, when the sales are over, at a profit of ten per cent.: there is little risk in the trade, and the money is seldom lost 2 . Now a farthing invested at ten per cent, a day would amount to a billion pounds at the end of a year. But no one can become rich by lending to costermongers; because no one can lend much in this way.
 The so-called interest on the loans really consists almost entirely of earnings of a kind of work for which few capitalists have a taste.
 
 §5. It is then necessary to analyse a little more carefully the extra risks which are introduced into business when much of the capital used in it has been borrowed. Let us
@@ -12463,7 +12701,8 @@ CHAPTER VII 1
 
 VI, vii, § i
 
-This chapter and the following continue the analyses of IV, xii,
+This chapter and the following continue the analyses of
+IV, xii,
 
 XIII.
 
@@ -12471,7 +12710,8 @@ The
 
 success of any form of business management
 
-PROFITS OF CAPITAL AND BUSINESS POWER b
+PROFITS OF CAPITAL
+AND BUSINESS POWER b
 
 §i. c In the concluding chapters of Book IV we made some study of the various forms of business management, and the faculties required for them; and we saw how the supply of business power in command of capital may be regarded as consisting of three elements, the supply of capital, the supply of the business power to manage it, and the supply of the organization by which the two are brought together and made effective for production. d In the last chapter we were concerned mainly with interest, the earnings of the first of these elements. In the earlier part of this chapter we shall be occupied with the earnings of the second and third taken together, which we have called gross earnings of management; and afterwards we shall pass to the relation in which this stands to the earnings of the second taken by itself which we have called net earnings of management 1 . We have to inquire more closely into the nature of the services which are rendered to society by those who undertake and manage business enterprises, and the rewards of their work; and we shall find that the causes by which these ar.e governed are less arbitrary, and present closer analogies to those which govern other kinds of earnings, than is commonly supposed.
 
@@ -12512,7 +12752,8 @@ PROFITS OF CAPITAL AND BUSINESS POWER
 
 vi, vn, §2 output by things which can be sold for £ 2000 net. So long, therefore, as he can sell his wares at the old price, his earnings of management will be £2000 a year above the average; and he will earn the full reward of his services to society. a His neighbours however will copy his plan, and probably make more than average profits for a time. But soon competition will increase the supply, and lower the price of their wares, until their profits fall to about their old level ; for no one could get extra high wages for making eggs stand on their ends after Columbus's plan had become public property.
 
-b Many business men whose i n ventions have in the long run been of almost priceless value to the world, have earned even less by their discoveries than Milton by his Paradise Lost or Millet by his Angelus\ and while many men have amassed great wealth by good fortune, rather than by exceptional ability in the performance of public services of high importance, it is probable that those business men who have pioneered new paths have often conferred on society benefits out of all proportion to their own gains, even though they have died millionaires. Although then we shall find that the rewards of every business undertaker tend to be proportionate to the direct services he renders to the community, this will by itself go but a small way towards proving that the existing industrial organization of society is the best conceivable, or even the best attainable; and it must not be forgotten that the scope of our present inquiry is limited to a study of the action of causes that determine the earnings of business undertaking and management under existing social institutions.
+b Many business men whose i n ventions have in the long run been of almost priceless value to the world, have earned even less by their discoveries than Milton by his Paradise Lost or
+Millet by his Angelus\ and while many men have amassed great wealth by good fortune, rather than by exceptional ability in the performance of public services of high importance, it is probable that those business men who have pioneered new paths have often conferred on society benefits out of all proportion to their own gains, even though they have died millionaires. Although then we shall find that the rewards of every business undertaker tend to be proportionate to the direct services he renders to the community, this will by itself go but a small way towards proving that the existing industrial organization of society is the best conceivable, or even the best attainable; and it must not be forgotten that the scope of our present inquiry is limited to a study of the action of causes that determine the earnings of business undertaking and management under existing social institutions.
 
 c We will begin by tracing the adjustment of the rewards of the services rendered to society by ordinary workmen, by foremen, and by employers of different grades : d we shall find the principle of substitution everywhere at work.
 
@@ -12616,7 +12857,8 @@ vi, vii, $6 found their way made smooth for retiring from active work.
 Thus Bagehot, writing about that time 1 , argued that the growth of new men was making English business increasingly democratic: and, though admitting that “the propensity to variation in the social as in the animal kingdom is the principle of progress,” he pointed out regretfully how much the country might have gained by the long duration of families of merchant princes. But in recent years there has been some reaction, due partly to social causes, and partly to the influence of a continued fall in prices. The sons of business men are rather more inclined than they were a generation ago to take pride in their fathers’ callings; and they find it harder to satisfy the demands of an ever-increasing luxury on the income which would be theirs if they withdrew from business.
 Joint-stock § a 6. bfiut the weighing in the balance of the services and companies t k ere f ore earn j n g S G f employees against the earnings of
 
-management of business men is in some ways best illustrated by reference to Joint-stock companies. For in them most of the work of management is divided between salaried directors (who indeed hold a few shares themselves) and salaried managers and other subordinate officials, most of whom have little or no capital of any kind; and their earnings, being almost the pure earnings of labour, are governed in the long run by those general causes which rule the earnings of labour of equal difficulty and disagreeableness in ordinary occupations.
+management of business men is in some ways best illustrated by reference to Joint-stock companies. For in them most of the work of management is divided between salaried directors
+(who indeed hold a few shares themselves) and salaried managers and other subordinate officials, most of whom have little or no capital of any kind; and their earnings, being almost the pure earnings of labour, are governed in the long run by those general causes which rule the earnings of labour of equal difficulty and disagreeableness in ordinary occupations.
 
 As has already been observed 2 , joint-stock companies are hampered by internal frictions, and conflicts of interest between shareholders and debenture holders, between ordinary and preferred shareholders, and between all these and the directors; and by the need for an elaborate system of checks and counterchecks. They seldom have the enterprise, the energy, the unity of purpose and the quickness of action of a private business. But these disadvantages are of relatively small importance in some trades. That publicity, which is one of the chief drawbacks of public companies in many branches of manufacture and of speculative commerce, is a positive advantage in ordinary banking and insurance and kindred businesses; while in these, as well as in most
 
@@ -12688,7 +12930,8 @@ On the whole then we may conclude that the rarity of the natural abilities and t
 
 CHAPTER VIII 1
 
-PROFITS OF CAPITAL AND BUSINESS POWER, CONTINUED*
+PROFITS OF CAPITAL AND
+BUSINESS POWER, CONTINUED*
 
 §l. 'The causes that govern Earnings of Management have not been studied with any great care till within the last fifty years. The earlier economists did not do much good work in this direction because they did not adequately distinguish the component elements of profits, but searched for a simple general law governing the average rate of profits — a law which, from the nature of the case, cannot exist.
 
@@ -12859,7 +13102,8 @@ Many of them fail sometimes to make it clear whether the customary rate of profi
 
 FLUCTUATIONS OF PROFITS AND WAGES CONTRASTED
 
-or not, they may be taken as true representatives of the (marginal) normal expenses of production of the services in question. Thus the whole of the normal profits enter into true or long-period supply price.*
+or not, they may be taken as true representatives of the
+(marginal) normal expenses of production of the services in question. Thus the whole of the normal profits enter into true or long-period supply price.*
 
 The motives which induce a man and his father to invest capital and labour in preparing him for his work as an artisan, as a professional man, or as a business man, b are similar to those which lead to the investment of capital and labour in building up the material plant and the organization of a business. In each case the investment (so far as man’s action is governed by deliberate motive at all) is carried up to that margin at which any further investment appears to offer no balance of gain, no excess or surplus of utility over “ dis-utility ” ; and the price, that is expected as a reward for all this investment, is therefore a part of the normal expenses of production of the services rendered by it.
 
@@ -12907,7 +13151,8 @@ profits of individuals differ more widely
 
 temporary fluctuations and individual incidents. Questions relating to market fluctuations cannot indeed be properly handled till the theories of money, credit and foreign trade have been discussed : but even at this stage we may note the following contrast between the ways in which disturbing causes such as we have just described affect profits and ordinary earnings.
 
-§6. In the first place the undertaker’s profits bear the first brunt of any change in the price of those things which are the product of his capital (including his business organization), of his labour and of the labour of his employees; and as a result fluctuations of his profits generally precede fluctuations of their wages, and are much more extensive. For, other things being equal, a comparatively small rise in the price for which he can sell his product is not unlikely to increase his profit manyfold, or perhaps to substitute a profit for a loss. That rise will make him eager to reap the harvest of good prices while he can; and he will be in fear that his employees will leave him or refuse to a work. b He will therefore be more able and more willing to pay the high wages; and wages will tend upwards. But experience shows that (whether they are governed by sliding scales or not) they seldom rise as much in proportion as prices; and therefore they do not rise nearly as much in proportion as profits.
+§6. In the first place the undertaker’s profits bear the first brunt of any change in the price of those things which are the product of his capital (including his business organization), of his labour and of the labour of his employees; and as a result fluctuations of his profits generally precede fluctuations of their wages, and are much more extensive. For, other things being equal, a comparatively small rise in the price for which he can sell his product is not unlikely to increase his profit manyfold, or perhaps to substitute a profit for a loss. That rise will make him eager to reap the harvest of good prices while he can; and he will be in fear that his employees will leave him or refuse to a work. b He will therefore be more able and more willing to pay the high wages; and wages will tend upwards. But experience shows that
+(whether they are governed by sliding scales or not) they seldom rise as much in proportion as prices; and therefore they do not rise nearly as much in proportion as profits.
 
 Another aspect of the same fact is that when trade is bad, the employee at worst is earning nothing towards the support of himself and his family; but the employer’s outgoings are likely to exceed his incomings, particularly if he is using much borrowed capital. In that case c even his gross earnings of management are a negative quantity: that is, he is losing his capital. In very bad times this happens to a great number, perhaps the majority of undertakers; and it happens almost constantly to those who are less fortunate, or less able, or less well fitted for their special trade than others.
 
@@ -12969,7 +13214,8 @@ Changes in the industrial environment affect the profits of individual businesse
 
 occupations on the prospects of brilliant success which they hold out to aspiring youth.
 
-“The income of a particular business is often very much affected by changes in its industrial environment and opportunity or conjuncture. But similar influences affect the special income derived from the skill of many classes of workers. The discovery of rich copper-mines in America and Australia lowered the earning power of the skill of Cornish miners, so long as they stayed at home: and every new discovery of rich mines in the new districts raised the earning power of the skill of those miners who had already gone there. And again, the growth of a taste for theatrical amusements while raising the normal earnings of actors, and inducing an increased supply of their skill, raises the earning power of the skill of those already in the profession, a great part of which is, from the point of view of the individual, a b producer’s surplus due to rare natural qualities 1 .'
+“The income of a particular business is often very much affected by changes in its industrial environment and opportunity or conjuncture. But similar influences affect the special income derived from the skill of many classes of workers. The discovery of rich copper-mines in America and Australia lowered the earning power of the skill of
+Cornish miners, so long as they stayed at home: and every new discovery of rich mines in the new districts raised the earning power of the skill of those miners who had already gone there. And again, the growth of a taste for theatrical amusements while raising the normal earnings of actors, and inducing an increased supply of their skill, raises the earning power of the skill of those already in the profession, a great part of which is, from the point of view of the individual, a b producer’s surplus due to rare natural qualities 1 .'
 
 1 d The late General Walker rendered excellent service in explaining the causes that govern wages on the one hand and earnings of management on the other.
 But he maintained {Political Economy , §311) that profits do not form a part of the price of manufactured products j and he docs not limit that doctrine to short periods, for which, as we have seen, the income derived from all skill, whether exceptional or not, whether that of an employer or a workman, may be regarded as a quasi-rent. He uses indeed the word “profits” in an artificial sense} for, having excluded interest altogether from profits, he assumes that the “No-profits employer” earns “on the whole or in the long run the amount which he could have expected to receive as wages if employed by others” {First Lessons , 1889, §190): that is to say, the “No-profits employer” obtains, in addition to interest on his capital, normal net earnings of management of men of his ability whatever that may be. Thus profits in Walker’s sense exclude four-fifths of what are ordinarily classed as profits in England (the proportion would be rather less in America, and rather more on the Continent than in England). So that his doctrine would appear to mean only that that part of the employer’s income, which is due to exceptional abilities or good fortune, does not enter into price.
@@ -12981,10 +13227,12 @@ SHARES IN THE GAINS OF A BUSINESS
 
 § a 9* Next let us consider in relation to one another the interests of different industrial classes engaged in the same trade.
 
-This solidarity is a special case of the general fact that the demand for the several factors of production of any commodity is a joint demand, and we may refer back to the illustration of this general fact which is given in Book V, chapter vi. We there saw how a change in the supply of (say) plasterers’ labour would affect the interests of all other branches of the building trades in the same way, but much more intensely than it would the general public. The fact is that the incomes derived from the specialized capital and the specialized skill belonging to all the various industrial classes engaged in producing houses, or calico, or anything else, depend very much on the general prosperity of the trade.
+This solidarity is a special case of the general fact that the demand for the several factors of production of any commodity is a joint demand, and we may refer back to the illustration of this general fact which is given in Book V, chapter vi. We there saw how a change in the supply of
+(say) plasterers’ labour would affect the interests of all other branches of the building trades in the same way, but much more intensely than it would the general public. The fact is that the incomes derived from the specialized capital and the specialized skill belonging to all the various industrial classes engaged in producing houses, or calico, or anything else, depend very much on the general prosperity of the trade.
 And in so far as this is the case they may be regarded for short periods as shares of a composite or joint income of the whole trade. The share of each class tends to rise when this aggregate income is increased by an increase in their own efficiency or by any external cause. But when the aggregate income is stationary, and any one class gets a better share than before, it must be at the expense of the others. This is true of the whole body of those engaged in any trade; and it is true in a special sense of those whoffiave spent a great part of their lives in working together in the same business establishment.
 
-§ b io. c The earnings of a successful business, looked at from the point of view of the business man himself, are the aggregate of the earnings, firstly, of his own ability, secondly, of his plant and other material capital, and thirdly, of his good-will, or business organization and connection. But really it is more than the sum of these: for his efficiency depends partly on his being in that particular business; and if he were to sell it at a fair price, and then engage himself in another business, his income would probably be much d diminished. ®The whole value of his business connection to him when working it is a notable instance of Conjuncture or Opportunity value . It is mainly a product of ability and labour, though good fortune may have contributed to it.
+§ b io. c The earnings of a successful business, looked at from the point of view of the business man himself, are the aggregate of the earnings, firstly, of his own ability, secondly, of his plant and other material capital, and thirdly, of his good-will, or business organization and connection. But really it is more than the sum of these: for his efficiency depends partly on his being in that particular business; and if he were to sell it at a fair price, and then engage himself in another business, his income would probably be much d diminished. ®The whole value of his business connection to him when working it is a notable instance of Conjuncture or
+Opportunity value . It is mainly a product of ability and labour, though good fortune may have contributed to it.
 
 40 625 MI
 
@@ -13076,7 +13324,8 @@ VI, IX, §2
 
 The income derived from permanent improvements.
 
-R£sum£ and application of the discussion in Book IV as to the tendency to diminishing return.
+R£sum£ and application of the discussion in
+Book IV as to the tendency to diminishing return.
 
 a On the other hand those chemical or mechanical properties of the soil, on which its fertility largely depends, can be modified, and in extreme cases entirely changed by man’s action. But a tax on the income derived from improvements which, though capable of general application are yet slowly made and slowly exhausted, would not appreciably affect the supply of them during a short period, nor therefore the supply of produce due to them. It would consequently fall in the main on the owner; a leaseholder being regarded for the time as owner, subject to a mortgage. In a long period, however, it would diminish the supply of them, would raise the normal supply price of produce and fall on the consumer . b
 
@@ -13170,7 +13419,8 @@ and
 
 acquired properties of land.
 
-It is quite consistent with this proposition to admit that an improvement in the arts of cultivation of the land of England now would raise the aggregate surplus from her land, because it would increase the produce without materially lowering its price, unless it were accompanied by a similar improvement in those countries from which she imports raw produce; or, which comes to the same thing for this purpose, by an improvement in the means of communication with them. And as Ricardo himself says, improvements that apply equally to all the land supplying the same market, “as they give a great stimulus to population, and at the same time enable us to cultivate poorer lands with less labour, are ultimately of immense advantage to the landlords 1 /’
+It is quite consistent with this proposition to admit that an improvement in the arts of cultivation of the land of
+England now would raise the aggregate surplus from her land, because it would increase the produce without materially lowering its price, unless it were accompanied by a similar improvement in those countries from which she imports raw produce; or, which comes to the same thing for this purpose, by an improvement in the means of communication with them. And as Ricardo himself says, improvements that apply equally to all the land supplying the same market, “as they give a great stimulus to population, and at the same time enable us to cultivate poorer lands with less labour, are ultimately of immense advantage to the landlords 1 /’
 
 “There is some interest in the attempt to distinguish that part of the value of land which is the result of man’s labour, from that which is due to the original bounty of nature.
 Part of its value is caused by highways and other improvements that were made for the general purposes of the country, and are not a special charge on its agriculture. Counting these in, List, Carey, Bastiat and others contend that the expense of bringing land from its original to its present condition would exceed the whole value it has now; and hence they argue that all of its value is due to man’s labour.
@@ -13202,7 +13452,8 @@ between
 
 the
 
-landlord’s and the farmer’s share in the English system is the most important for science.
+landlord’s and the farmer’s share in the
+English system is the most important for science.
 
 1 Petty’s memorable statement of the law of rent ( Taxes and Contributions , IV, 13) is so worded as to apply to all forms of tenure and to all stages of civilization: — “Suppose a man could with his own hands plant a certain scope of Land with Corn, that is, could Digg, or Plough} Harrow, Weed, Reap, Carry home, Thresh, and Winnow, so much as the Husbandry of this Land requires; and had withal Seed wherewith to sow the same. I say, / that w r hen this man hath subducted his seed out of the proceed of his Harvest, and also what himself hath both eaten and given to others in exchange for Clothes, and other Natural necessaries; that the Remainder of Corn, is the natural and true Rent of the Land for that year; and the medium of seven years, or rather of so many years as make up the Cycle, within which Dearths and Plenties make their revolution, doth give the ordinary Rent of the Land in Corn.”
 
@@ -13212,9 +13463,11 @@ RENT OF LAND
 
 VI, ix, § 5 the benefit; and if he falls below it will himself bear the loss, and perhaps ultimately leave the farm. a In other words, that part of the income derived from the land which the landlord obtains, is governed, for all periods of moderate length, mainly by the market for the produce, with but little reference to the cost of providing the various agents employed in raising it; and it therefore is of the nature of a rent. And that part which the tenant retains, is to be regarded, even for short periods, as profits entering directly into the normal price of the produce; because the produce would not be raised unless it were expected to yield those profits.
 
-The more fully therefore the distinctively English features of land tenure are developed, the more nearly is it true that the line of division between the tenant’s and the landlord’s share coincides with the deepest and most important line of cleavage in economic theory 1 . This fact perhaps more than any other was the cause of the ascendancy of English economic theory early in this century; it helped English economists to pioneer the way so far ahead, that even in our own generation, when as much intellectual activity has been devoted to economic studies in other countries as in England, nearly all the new constructive ideas are found to be but developments of others which were latent in the older English work.
+The more fully therefore the distinctively English features of land tenure are developed, the more nearly is it true that the line of division between the tenant’s and the landlord’s share coincides with the deepest and most important line of cleavage in economic theory 1 . This fact perhaps more than any other was the cause of the ascendancy of English economic theory early in this century; it helped English economists to pioneer the way so far ahead, that even in our own generation, when as much intellectual activity has been devoted to economic studies in other countries as in
+England, nearly all the new constructive ideas are found to be but developments of others which were latent in the older English work.
 
-The fact itself appears accidental: but perhaps it was not. For this particular line of cleavage involves less friction, less waste of time and trouble in checks and counter checks than any other. It may be doubted whether the so-called English system will endure. It has great disadvantages, and it may not be found the best in a future stage of civilization.
+The fact itself appears accidental: but perhaps it was not. For this particular line of cleavage involves less friction, less waste of time and trouble in checks and counter checks than any other. It may be doubted whether the so-called
+English system will endure. It has great disadvantages, and it may not be found the best in a future stage of civilization.
 But when we come to compare it with other systems, we shall see that it afforded great advantages to a country, which pioneered the way for the world in the development of free enterprise; and which therefore was impelled early to adopt all such changes as give freedom and vigour, elasticity and strength^
 
 1 c In technical language it is the distinction between the quasi-rents which do not, and the profits which do, directly enter into the normal supply prices of produce for periods of moderate length.
@@ -13269,13 +13522,15 @@ first
 
 appears,
 
-as is shown even by recent English history.
+as is shown even by recent
+English history.
 
 The sleeping partner, or one of them, is generally called the proprietor, or landholder or landlord, or even the landowner. But this is an incorrect way of speaking, when he is restrained by law, or by custom which has nearly the force of law, from turning the cultivator out of the holding by an arbitrary increase of the payments exacted from him or by any other means. In that case the property in the land vests not in him alone, but in the whole of the firm of which he is only the sleeping partner, the payment made by the working partner is not a rent at all, but is that fixed sum, or that part of the gross proceeds, as the case may be, which the constitution of the firm binds him to pay; and, in so far as the custom or law which regulates these payments is fixed and unalterable, the theory of rent has but little direct application.
 
 §2. But in fact the payments and dues, which custom is supposed to stereotype, nearly always contain elements which are incapable of precise definition ; while the accounts of them handed down by tradition are embodied in loose and vague impressions, or at best are expressed in words that make no attempt at scientific exactness 1 .
 
-We can watch the influence of this vagueness in the agreements between landlord and tenant even in modern England; for they have always been interpreted by the aid of customs, which have ever been imperceptibly growing and dwindling again, to meet the changing exigencies of successive generations. a We change our customs more quickly than our forefathers did, and we are more conscious of our changes and more willing to convert our customs into legal enactments, and to make them uniform 2 .
+We can watch the influence of this vagueness in the agreements between landlord and tenant even in modern
+England; for they have always been interpreted by the aid of customs, which have ever been imperceptibly growing and dwindling again, to meet the changing exigencies of successive generations. a We change our customs more quickly than our forefathers did, and we are more conscious of our changes and more willing to convert our customs into legal enactments, and to make them uniform 2 .
 
 contracted to collect the payments. He is a partner in the firm, having rights in the land as real as those of the head partner, though, it may be, of inferior value.
 The case may be even more complex than this. There may be many intermediate holders between the actual cultivators and the person who holds direct from the State. The actual cultivators also vary greatly in the character of their interests; some having a right to sit at fixed rents and to be altogether exempt from enhancement, some to sit at rents which are enhanceable only under certain prescribed conditions, some being mere tenants from year to year.
@@ -13308,7 +13563,8 @@ applying
 
 the
 
-Ricardian analysis to modern English land
+Ricardian analysis to modern
+English land
 
 problems;
 as well as to earlier systems.
@@ -13320,7 +13576,8 @@ The difference is only one of degree.
 
 §3. But the difference of degree is very great. This is partly because in primitive times and backward countries the sway of custom is more undisputed; partly because, in the absence of scientific history, shortlived man has little better means of ascertaining whether custom is quietly changing, than the fly, born to-day and dead to-morrow, has of watching the growth of the plant on which it rests. But the chief reason is that the conditions of partnership were expressed in terms which were seldom capable of exact definition and measurement.
 
-For the share of the senior partner in the firm, or the landlord as we may for shortness call him, generally included (either with or without a right to a certain share of the produce) the right to claim certain labour services and dues, tolls and presents; and the amount which he obtained under each of those heads varied from time to time, from place to place, and from one landlord to another. Whenever payments of all kinds made by the cultivator left him a margin beyond the necessaries of life for him and his family, together with those comforts and luxuries which were established by custom, the landlord was likely to use his superior strength to raise the payments in some form or other. If the chief payments were a certain share of the produce, he might increase that share: but, as that could seldom be done without an appearance of violence, he would be more likely to 'increase the number and weight of his minor imposts, or to insist that the land be more intensively cultivated, and a larger part of it be given to crops that cost much labour and are of great value. Thus changes went on, smoothly for the most part, silently and almost imperceptibly, like the hour-hand of a clock; but in the long run they were very thorough 1 .
+For the share of the senior partner in the firm, or the landlord as we may for shortness call him, generally included
+(either with or without a right to a certain share of the produce) the right to claim certain labour services and dues, tolls and presents; and the amount which he obtained under each of those heads varied from time to time, from place to place, and from one landlord to another. Whenever payments of all kinds made by the cultivator left him a margin beyond the necessaries of life for him and his family, together with those comforts and luxuries which were established by custom, the landlord was likely to use his superior strength to raise the payments in some form or other. If the chief payments were a certain share of the produce, he might increase that share: but, as that could seldom be done without an appearance of violence, he would be more likely to 'increase the number and weight of his minor imposts, or to insist that the land be more intensively cultivated, and a larger part of it be given to crops that cost much labour and are of great value. Thus changes went on, smoothly for the most part, silently and almost imperceptibly, like the hour-hand of a clock; but in the long run they were very thorough 1 .
 
 1 Thus the value of a service of a certain number of days* work would depend
 
@@ -13337,7 +13594,8 @@ The British Government has not levied them itself; but it has not been able, in 
 
 64I
 
-VI, X ,§ 3 The
+VI, X ,§ 3
+The
 
 protective force of custom.
 
@@ -13363,7 +13621,8 @@ PLASTICITY OF EARLY LAND TENURES. METAYAGE
 
 money or in produce is of growing interest with reference to both India and England. But we may pass it by for the present and consider the more fundamental distinction between the “English” system of rental and that of holding land on “shares,” as it is called in the New World, or the “ Metayer 1 ” system as it is called in the Old.
 
-In a great part of Latin Europe the land is divided into holdings, which the tenant cultivates by the labour of himself and his family, and sometimes, though rarely, that of a few hired labourers, and for which the landlord supplies buildings, cattle and, sometimes even, farm implements. In America there are few agricultural tenancies of any kind, but fwo-thirds of those few are small holdings let out to white men of the poorer class, or to freed negroes, on some plan by which labour and capital share in the produce 2 .
+In a great part of Latin Europe the land is divided into holdings, which the tenant cultivates by the labour of himself and his family, and sometimes, though rarely, that of a few hired labourers, and for which the landlord supplies buildings, cattle and, sometimes even, farm implements. In
+America there are few agricultural tenancies of any kind, but fwo-thirds of those few are small holdings let out to white men of the poorer class, or to freed negroes, on some plan by which labour and capital share in the produce 2 .
 
 sanction of antiquity. Change can move faster without being recognized as change.
 
@@ -13379,7 +13638,8 @@ VI, x,H
 
 Metayage or rental by shares
 
-has many forms in Europe and
+has many forms in
+Europe and
 
 America.
 
@@ -13442,11 +13702,14 @@ sources of happiness;
 
 but he is wastefully penurious, and is an industrious but inefficient worker.
 
-There are some well-to-do French and German peasants, but against them must be set the many rich
+There are some well-to-do
+French and
+German peasants, but against them must be set the many rich
 
 His feeling of ownership gives him self-respect, and stability of character, and makes him provident and temperate in his habits. He is scarcely ever idle, and seldom regards his work as mere drudgery; it is all for the land that he loves so well.
 
-“The magic of property turns sand into gold,” said Arthur Young. It undoubtedly has done so in many cases in which the proprietors have been men of exceptional energy. But such men might perhaps have done as well or better if their horizon had not been limited to the narrow hopes of a peasant proprietor. For indeed there is another side to the picture. “Land,” we are told, “is the best savings-bank for the working man.” Sometimes it is the second best. But the very best is the energy of himself and his children; and the peasant proprietors are so intent on their land that they often care for little else. Many even of the richest of them stint the food of themselves and their families: they pride themselves on the respectability of their houses and furniture; but they live in their kitchens for economy, and are practically worse housed and far worse fed than the better class of English cottagers. And the poorest of them work hard during very long hours; but they do not get through much work, because they feed themselves worse than the poorest English labourers. They do not understand that wealth is useful only as the means towards a real income of happiness; they sacrifice the end to the means 1 .
+“The magic of property turns sand into gold,” said
+Arthur Young. It undoubtedly has done so in many cases in which the proprietors have been men of exceptional energy. But such men might perhaps have done as well or better if their horizon had not been limited to the narrow hopes of a peasant proprietor. For indeed there is another side to the picture. “Land,” we are told, “is the best savings-bank for the working man.” Sometimes it is the second best. But the very best is the energy of himself and his children; and the peasant proprietors are so intent on their land that they often care for little else. Many even of the richest of them stint the food of themselves and their families: they pride themselves on the respectability of their houses and furniture; but they live in their kitchens for economy, and are practically worse housed and far worse fed than the better class of English cottagers. And the poorest of them work hard during very long hours; but they do not get through much work, because they feed themselves worse than the poorest English labourers. They do not understand that wealth is useful only as the means towards a real income of happiness; they sacrifice the end to the means 1 .
 
 And it must be recollected that the English labourers represent the failure rather than the success of the English system. They are the descendants of those who for many successive generations have not availed themselves of the opportunities by which their abler and more adventurous neighbours were rising to leading posts at home, and, what
 
@@ -13460,11 +13723,14 @@ is far more important, were acquiring the fee simple of a great part of the surf
 
 It is partly in consequence of the absence of these temptations that the “farmers” of America, though they are men of the working class cultivating their own land with their own hands, do not resemble “peasant proprietors.” They invest their income freely and wisely in developing the energies of themselves and their children; and these energies constitute the chief part of their capital, for their land generally is as yet of but little value. Their minds are always active, and though many of them have little technical knowledge of agriculture, their acuteness and versatility enable them to find out almost unerringly the best solution of the problem immediately before them.
 
-That problem is generally to obtain a produce large in proportion to the labour spent on it, though small in proportion to the abundant land at their disposal. In some parts of America, however, in which land is beginning to get a scarcity value, and in which the immediate neighbourhood of good markets is making an intensive cultivation profitable, the methods of farming and of tenure are rearranging themselves on the English model. And within the last few years there have been signs of a tendency on the part of native Americans to hand over to persons of recent European origin the farms of the West, as they have already done the farms of the East, and as they did long ago the textile industries.
+That problem is generally to obtain a produce large in proportion to the labour spent on it, though small in proportion to the abundant land at their disposal. In some parts of America, however, in which land is beginning to get a scarcity value, and in which the immediate neighbourhood of good markets is making an intensive cultivation profitable, the methods of farming and of tenure are rearranging themselves on the English model. And within the last few years there have been signs of a tendency on the part of native
+Americans to hand over to persons of recent European origin the farms of the West, as they have already done the farms of the East, and as they did long ago the textile industries.
 
 VI, x,
 
-men in the Old World and the New who are
+men in the
+Old World and the
+New who are
 
 descended
 
@@ -13509,7 +13775,9 @@ power.
 For it enables the landlord to supply that part of the capital for which he can be easily and effectively responsible}
 
 § 6 . a Let us then turn to that English system of tenure.
-It is faulty and harsh in many respects; but it stimulated and economized the enterprise and energy, which, aided by England’s geographical advantages and freedom from devastating wars, gave her the leadership of the world in the arts of manufacture and colonization and, though in a less marked degree, in agriculture. England has learnt lessons in agriculture from many countries and especially the Netherlands; but on the whole she has taught far more than she has learnt. And there is now no country except the Netherlands which can compare with her in the amount of produce per acre of fertile land; and no country in Europe which obtains nearly so high returns in proportion to the labour expended in getting them 1 .
+It is faulty and harsh in many respects; but it stimulated and economized the enterprise and energy, which, aided by
+England’s geographical advantages and freedom from devastating wars, gave her the leadership of the world in the arts of manufacture and colonization and, though in a less marked degree, in agriculture. England has learnt lessons in agriculture from many countries and especially the
+Netherlands; but on the whole she has taught far more than she has learnt. And there is now no country except the Netherlands which can compare with her in the amount of produce per acre of fertile land; and no country in Europe which obtains nearly so high returns in proportion to the labour expended in getting them 1 .
 
 The chief merit of the system is that it enables the landlord to keep in his own hands the responsibility for that part and only that part of the property which he can look after with but little trouble to himself, and little vexation to his tenant; and the investment of which, though requiring both enterprise and judgment, does not demand constant supervision of minor details. His part consists of land, buildings and permanent improvements, and averages in England five times that which the farmer has to supply himself; and he is willing to supply his part in the enterprise with this great capital at a net rent which seldom gives interest at as much as three per cent, on its cost. There is no other business in which a man can borrow what capital he wants at so low a rate, or can often borrow so large a part of his capital at any rate at all. The metayer indeed may be said
 
@@ -13522,7 +13790,8 @@ ENGLISH SYSTEM OF LAND TENURE
 
 to borrow an even larger share, but at a much higher rate 1 .
 
-The second merit of the English system, which partly follows from the first, is that it gives the landlord considerable freedom in the selection of an able and responsible tenant. So far as the management of land, as opposed to its ownership, goes, the accident of birth counts for less in England than in any other country of Europe. But we have already seen that even in modern England the accident of birth counts for a good deal in the access to posts of command in all kinds of businesses, to the learned professions and even to skilled manual trades. And it counts for somewhat more in English agriculture : for the good and bad qualities of landlords combine to prevent their selecting tenants on strictly commercial principles, “and they do not very often go far afield for a new tenant 2 .
+The second merit of the English system, which partly follows from the first, is that it gives the landlord considerable freedom in the selection of an able and responsible tenant. So far as the management of land, as opposed to its ownership, goes, the accident of birth counts for less in
+England than in any other country of Europe. But we have already seen that even in modern England the accident of birth counts for a good deal in the access to posts of command in all kinds of businesses, to the learned professions and even to skilled manual trades. And it counts for somewhat more in English agriculture : for the good and bad qualities of landlords combine to prevent their selecting tenants on strictly commercial principles, “and they do not very often go far afield for a new tenant 2 .
 
 §7. The number of people who have the opportunity of making a step forward in the arts of agriculture is very great. And since the different branches of agriculture differ from one another in general character less than do those of manufacture, it might have been expected that new ideas in it would have followed one another quickly and have been speedily diffused. But on the contrary progress has been slow. For the most enterprising agriculturists drift towards the town; those who stay behind live more or less isolated lives; and, as a result of natural selection and education, their minds have always been more staid than those of townsmen, and less ready to suggest or even to follow new paths. And further, though a manufacturer is nearly always safe in copying a plan that has worked well with his neighbour in the same trade, a farmer is not: for every farm has slight peculiarities
 
@@ -13675,7 +13944,8 @@ LAND TENURE
 
 VI, X, §10
 
-The English system of tenure is competitive, but competition does not act easily in agriculture.
+The
+English system of tenure is competitive, but competition does not act easily in agriculture.
 
 Difficulty of deciding what are normal prices and harvests.
 
@@ -13726,7 +13996,8 @@ VI, X, § io
 
 latent partnership between tenant and landlord.
 
-disadvantages of their own.* b And as has been often observed, “the English tenant has always something of a lease even when he has no lease”: and again, “there are traces of metayage even in tenures which are thoroughly English.”
+disadvantages of their own.* b And as has been often observed,
+“the English tenant has always something of a lease even when he has no lease”: and again, “there are traces of metayage even in tenures which are thoroughly English.”
 When seasons and markets are favourable to the farmer, he pays his full rent and avoids making demands on the landlord that might set him thinking whether the rent ought not to be raised. When things go badly, the landlord, partly from sympathy and partly as a matter of business, makes temporary remissions of rent, and bears the expense of repairs, etc., which he would otherwise have left for the farmer. There may thus be much give and take between landlord and tenant without any change of nominal rent 1 .
 
 c Custom has always given to the English tenant some partial security for compensation for improvements made by him; and legislation has recently caught up custom, and even passed it. The tenant is now practically secure against the raising of his rent on account of increased yield of the soil due to improvements of a reasonable nature made by himself: and on leaving he can claim compensation for the unexhausted value of them, to be fixed by arbitration 2 . d Finally a word may be said as to private and public
@@ -13758,7 +14029,8 @@ CHAPTER XI*
 
 VI, xi, § i
 
-A provisional summary, supplementing that in V, xv, and tracing a thread of continuity transverse to the earlier one.
+A provisional summary, supplementing that in
+V, xv, and tracing a thread of continuity transverse to the earlier one.
 
 GENERAL VIEW OF DISTRIBUTION 1 *
 
@@ -13923,7 +14195,8 @@ is not
 
 always rich in new countries which have no good access to the markets of the old world.
 
-GENERAL INFLUENCES OF ECONOMIC PROGRESS b
+GENERAL INFLUENCES OF
+ECONOMIC PROGRESS b
 
 §l. The field of employment which any place offers for labour and capital depends, firstly, on its natural resources; secondly, on the power of turning them to good account, derived from its progress of knowledge and of social and industrial organization ; and thirdly, on the access that it has to markets in which it can sell those things of which it has a superfluity. The importance of this last condition is often underrated; but it stands out prominently when we look at the history of new countries.
 
@@ -14014,7 +14287,8 @@ Then England had something approaching to a monopoly of the new methods of manuf
 
 ENGLAND S GAINS FROM CHEAP TRANSPORT
 
-of foreign countries. But, partly because the time was not yet ripe for carrying bulky goods great distances, her imports from the far-east and the far-west consisted chiefly of comforts and luxuries for the well-to-do; they had but little direct effect in lowering the labour-cost of necessaries to the English workman. Indirectly indeed her new trade lowered the cost of hardware, clothing and such other English manufactures as he consumed; because the production on a large scale of these things for consumers beyond the sea cheapened them for him. But it had very little effect on the cost of his food; and that was left to rise under the tendency to diminishing return, which was called into action by the rapid increase of population in new manufacturing districts where the old customary restraints of a narrow village life did not exist. A little later the great French war, and a series of bad harvests, raised that cost to much the highest point it has ever reached in Europe.®
+of foreign countries. But, partly because the time was not yet ripe for carrying bulky goods great distances, her imports from the far-east and the far-west consisted chiefly of comforts and luxuries for the well-to-do; they had but little direct effect in lowering the labour-cost of necessaries to the English workman. Indirectly indeed her new trade lowered the cost of hardware, clothing and such other
+English manufactures as he consumed; because the production on a large scale of these things for consumers beyond the sea cheapened them for him. But it had very little effect on the cost of his food; and that was left to rise under the tendency to diminishing return, which was called into action by the rapid increase of population in new manufacturing districts where the old customary restraints of a narrow village life did not exist. A little later the great French war, and a series of bad harvests, raised that cost to much the highest point it has ever reached in Europe.®
 
 But gradually the influence of foreign trade began to tell on the cost of production of our staple food. As the population of America spread westward from the Atlantic, richer and still richer wheat soils have come under cultivation; and the economies of transport have increased so much, especially in recent years, that the total cost of importing a quarter of wheat from the farms on the outskirts of cultivation has diminished rapidly, though the distance of that margin has been increasing. And thus England has been saved from the need of more and more intensive cultivation. The bleak hill-sides, up which the wheat-fields were laboriously climbing in Ricardo’s time, have returned to pasture; and the ploughman works now only where land will yield plentiful returns to his labour: whereas if England had been limited to her own resources, he must have plodded over ever poorer and poorer soils, and must have gone on continually reploughing land that had already been well ploughed, in the hope of adding by this heavy toil an extra bushel or two to the produce of each acre. Perhaps in an average year now, the ploughing which only just pays its expenses, the ploughing “on the margin of cultivation,” gives twice as much produce as it gave in Ricardo’s time, and fully five times
 
@@ -14024,7 +14298,8 @@ VI, Xii, §3 and
 
 luxuries.
 
-But now it gives England an immense command over necessaries.
+But now it gives
+England an immense command over necessaries.
 
 43
 
@@ -14035,9 +14310,11 @@ vi, xn, §4 as much as it would have given now if with her present population En
 England §4. Every improvement in the manufacturing arts inlewfhan^ creasec ^ England’s power of meeting the various wants of at first backward countries; so that it answered their purpose to
 
 fronTthe divert their energies from making things by hand for their recent own use, to growing raw material with which to buy manuments^n factures from her. In this way the progress of invention manufac- opened a wider field for the sale of her special products, and enabled her more and more to confine her own production of food to conditions under which the law of diminishing return did not make itself much felt. b But this good fortune has been short-lived. Her improvements have been followed, and latterly often anticipated, by America and Germany and other countries: and her special products have lost nearly all their monopoly value. Thus the amount of food and other raw material which can be bought in America with a ton of steel cannot be more than the produce of as much capital and labour as would make a ton of steel there by the new processes; and therefore it has fallen as the efficiency of English and American labour in making steel has increased.
-It is for this reason, as well as because of the heavy tariffs levied on her goods by many countries, that in spite of England’s large trade, the progress of invention in the manufacturing arts has added less than might have been otherwise expected to her real national dividend.
+It is for this reason, as well as because of the heavy tariffs levied on her goods by many countries, that in spite of
+England’s large trade, the progress of invention in the manufacturing arts has added less than might have been otherwise expected to her real national dividend.
 
-It is no slight gain that she can make cheaply clothes and furniture and other commodities for her own use: but those improvements in the arts of manufacture which she has shared with other nations, have not directly increased the amount of raw 'produce which she can obtain from other countries with the product of a given quantity 0 of her own capital and labour. Probably more than three-fourths of the whole benefit she has derived from the progress of manufactures during the nineteenth century has been Her through its indirect influences in lowering the cost of gafns have trans P ort °f men and goods, of water and light, of electricity come from and news : for the dominant economic fact of our own age is
+It is no slight gain that she can make cheaply clothes and furniture and other commodities for her own use: but those improvements in the arts of manufacture which she has shared with other nations, have not directly increased the amount of raw 'produce which she can obtain from other countries with the product of a given quantity 0 of her own capital and labour. Probably more than three-fourths of the whole benefit she has derived from the progress of manufactures during the nineteenth century has been
+Her through its indirect influences in lowering the cost of gafns have trans P ort °f men and goods, of water and light, of electricity come from and news : for the dominant economic fact of our own age is
 
 LABOUR VALUES OP SOME LEADING COMMODITIES
 
@@ -14323,7 +14600,8 @@ This is for instance the general rule in many of those trades connected with tra
 
 CHAPTER XIII 1 *
 
-PROGRESS IN RELATION TO STANDARDS OF LIFE b
+PROGRESS IN RELATION TO
+STANDARDS OF LIFE b
 
 § C I. ^Let us begin by pursuing a little further the line vi, xm,§i of thought on which we started in Book III, when considering Activities wants in relation to activities. We there saw reasons for andwaMS - thinking that the true key-note of economic progress is the development of new activities rather than of new wants; and we may now make some study of a question that is of special urgency in our own generation; viz. — what is the connection between changes in the manner of living and the rate of earnings; how far is either to be regarded as the cause of the other, and how far as the effect ?
 
@@ -14354,7 +14632,8 @@ But in fact the check to the rapid growth of population would probably come earl
 Three necessaries for full efficiency — hope, freedom and change 1 — cannot easily be brought within the slave’s reach.
 But as a rule the shrewd slave-owner goes to some trouble and expense to promote rough musical and other entertainments, on the same principle that he provides medicines: for experience shows that melancholy in a slave is as wasteful as disease, or as cinders that clog the furnace of a boiler. Now if the standard of comfort of the slaves were to rise in such a way that neither punishment nor the fear of death would make them work unless provided with expensive comforts and even luxuries, they would get those comforts and luxuries; or else they would disappear, in the same way as would a breed of horses that did not earn their keep. And if it were true that the real wages of labour were forced down chiefly by the difficulty of obtaining food, as was in fact the case in England a hundred years ago; then indeed the working classes might relieve themselves from the pressure of Diminishing Return by reducing their numbers.
 
-But they cannot do so now, because there is no such pressure. Theopeningof England’s ports, in 1 846, wasone among many causes of the development of railways connecting the vast agricultural lands of North and South America and Australia with the sea. Wheat grown under the most advantageous circumstances is brought to the English working man in sufficient quantities for his family at a
+But they cannot do so now, because there is no such pressure. Theopeningof England’s ports, in 1 846, wasone among many causes of the development of railways connecting the vast agricultural lands of North and South America and
+Australia with the sea. Wheat grown under the most advantageous circumstances is brought to the English working man in sufficient quantities for his family at a
 
 1 See IV, v, §4.
 
@@ -14364,7 +14643,8 @@ VI, XIJI, §a
 
 Conditions under which a rise in the standard of comfort would raise wages a little, have not been very rare in the history of the world.
 
-But in England now wages are not kept down by extreme pressure of numbers on the resources of agriculture,
+But in
+England now wages are not kept down by extreme pressure of numbers on the resources of agriculture,
 
 VI, XIII, § 2
 
@@ -14388,9 +14668,11 @@ PROGRESS IN RELATION TO STANDARDS OF LIFE
 
 total cost equal to but a small part of his wages. An increase in numbers gives many new opportunities for increased efficiency of labour and capital working together to meet men’s wants; and thus may raise wages in one direction as much as it lowers them in another; provided only the stock of capital required for the new developments increases fast enough. Of course the Englishman is not unaffected by the law of diminishing return: he cannot earn his food with as little labour as if he were near spacious virgin prairies. But its cost to him, being now governed mainly by the supplies which come from new countries, would not be greatly affected either by an increase or by a diminution in the population of this country. If he can make his labour more efficient in producing things which can be exchanged for imported food, then he will get his food at less real cost to himself, whether the population of England grows fast or not.
 
-When the wheat-fields of the world are worked at their full power (or even earlier, if the free entry of food into England’s ports should ever be obstructed), then indeed an increase of her population may lower wages, or at all events check the rise that would otherwise have come from the continued improvement in the arts of production: and, in such a case a rise in the standard of comfort may raise wages merely by stinting the growth of numbers.
+When the wheat-fields of the world are worked at their full power (or even earlier, if the free entry of food into
+England’s ports should ever be obstructed), then indeed an increase of her population may lower wages, or at all events check the rise that would otherwise have come from the continued improvement in the arts of production: and, in such a case a rise in the standard of comfort may raise wages merely by stinting the growth of numbers.
 
-But, while the present good fortune of abundant imported food attends on the English people, a rise in their standard of comfort could not increase their wages, merely by its action on their numbers. And further if it were obtained by measures which forced down the rate of profits on capital even further below the level, which can be got in countries which have a greater power of absorbing capital than England has, it might both check accumulation in England, and hasten the exportation of capital: and in that case wages in England would fall both absolutely, and relatively to the rest of the world. If on the other hand a rise in the standard of comfort went together with a great increase in efficiency; then — whether it were accompanied by an increase in numbers or not — it would enlarge the national
+But, while the present good fortune of abundant imported food attends on the English people, a rise in their standard of comfort could not increase their wages, merely by its action on their numbers. And further if it were obtained by measures which forced down the rate of profits on capital even further below the level, which can be got in countries which have a greater power of absorbing capital than England has, it might both check accumulation in
+England, and hasten the exportation of capital: and in that case wages in England would fall both absolutely, and relatively to the rest of the world. If on the other hand a rise in the standard of comfort went together with a great increase in efficiency; then — whether it were accompanied by an increase in numbers or not — it would enlarge the national
 
 WAGES NOW LITTLE AFFECTED BY GROWTH OF NUMBERS
 
@@ -14500,7 +14782,8 @@ The limited extent to which capitalists can be made to bear the loss resulting f
 
 movements of demand and of price, and to adjust their actions accordingly. But this would not be better done with a short day’s work than with a long one; and indeed the adoption of a short day, not accompanied by double shifts, would discourage the use of that expensive plant, the presence of which makes employers very unwilling to close their works.* Almost every artificial stinting of work involves friction, and therefore tends, not to lessen, but to increase the inconstancy of employment.
 
-b It is true that, if plasterers or shoemakers could exclude external competition, they would have a fair chance of raising their wages by a mere diminution of the amount of work done by each, whether by shortening the hours of labour or in any other way ; but these gains can be got only at the cost of a greater aggregate loss to other sharers in the national dividend ; which is the source of wages and profits in all industries in the country. This conclusion is emphasized by the fact, to which experience testifies and which analysis explains, that the strongest instances of a rise in wages attained by trade union strategy are found in branches of industry, the demand for whose labour is not direct, but “derived” from the demand for a product in making which many branches of industry co-operate: for any one branch, which is strong in strategy, can absorb to itself some share of the price of the ultimate product, which might have gone to other branches'.
+b It is true that, if plasterers or shoemakers could exclude external competition, they would have a fair chance of raising their wages by a mere diminution of the amount of work done by each, whether by shortening the hours of labour or in any other way ; but these gains can be got only at the cost of a greater aggregate loss to other sharers in the national dividend ; which is the source of wages and profits in all industries in the country. This conclusion is emphasized by the fact, to which experience testifies and which analysis explains, that the strongest instances of a rise in wages attained by trade union strategy are found in branches of industry, the demand for whose labour is not direct, but
+“derived” from the demand for a product in making which many branches of industry co-operate: for any one branch, which is strong in strategy, can absorb to itself some share of the price of the ultimate product, which might have gone to other branches'.
 
 § c 5- We now come to a second cause of the vitality of the belief that wages can be raised generally and permanently by checking the supply of labour. This cause is an underestimate of the effects of such a change on the supply of capital.
 
@@ -14621,7 +14904,8 @@ Noblesse oblige : and they are bound to look with suspicion on those who exagger
 
 The
 
-Common Rule is the chief instrument of trade unions for good and for evil.
+Common
+Rule is the chief instrument of trade unions for good and for evil.
 
 which are without reproach : some destructive influence lurks in nearly every great and good effort. But the evil should be stripped of all gloss, and carefully examined, so that it may be kept down.
 
@@ -14649,7 +14933,9 @@ it does not adjust wages generally to the net product of inefficient labour.
 
 True standardization is socially beneficial.
 
-Danger that the Common Rule may work for false standardization.
+Danger that the
+Common
+Rule may work for false standardization.
 
 PROGRESS IN RELATION TO STANDARDS OF LIFE
 
@@ -14658,7 +14944,8 @@ If A will do twice as much work as B, an employer on the margin of doubt as to w
 
 §“9. Speaking broadly then it may be said that trade unions have benefited the nation as well as themselves by such uses of the Common Rule as make for a true standardization of work and wages ; especially when combined with a frank endeavour to make the resources of the country go as far as they will, and thus to promote the growth of the national dividend. Any rise of wages or improvement in the conditions of life, and employment, which they may obtain by these reasonable methods, is likely to make for social wellbeing. It is not likely to worry and dishearten business enterprise, nor to throw out of their stride those whose efforts are making most for national leadership: nor will it drive capital abroad to any great extent.
 
-The case is different with applications of the Common Rule which make for a false standardization ; which tend to force employers to put relatively inefficient workers in the same class for payment as more efficient workers ; or which
+The case is different with applications of the Common
+Rule which make for a false standardization ; which tend to force employers to put relatively inefficient workers in the same class for payment as more efficient workers ; or which
 
 1 It is really an understatement to say that competition tends to make the employer willing to pay twice as high wages to A as to B under these conditions. For an efficient worker who will make the same factory space and plant and supervision 9erve for twice as much production as an inefficient worker, is worth more than twice as much wages to the employer: he may really be worth three times as much. (See above, VI, in, § 2 .) Of course the employer may be afraid to offer to the more efficient worker wages proportionate to his true net product, lest inefficient workers, supported by their unions, should over-estimate his rate of profits, and claim a rise in wages. But in this case the cause which makes the employer pay attention to the net product of the less efficient worker, when considering how much it is worth his while to offer to the more efficient, is not free competition, but that resistance to free competition which is offered by the misapplication of the common rule. Some modern schemes for “gain sharing'* aim at raising the wages of efficient workers nearly in proportion to their true net product; that is, more than in proportion to the “piece-work** rate: but trade unions do not always favour such schemes.
 
@@ -14723,7 +15010,8 @@ The demand for commodities, of which the ultimate goal is consumption, comes fro
 
 may be kept within narrower limits.
 
-This matter cannot be argued here: but a few words may be said in further explanation. a Mill well observed that “ What constitutes the means of payment for commodities is simply commodities. Each person’s means of paying for the productions of other people consist of those which he himself possesses. All sellers are inevitably, and by the meaning of the word, buyers. Could we suddenly double the productive powers of the country, we should double the supply of commodities in every market; but we should, by the same stroke, double the purchasing power. Everybody would bring a double demand as well as supply; everybody would be able to buy twice as much, because everyone would have twice as much to offer in exchange.”
+This matter cannot be argued here: but a few words may be said in further explanation. a Mill well observed that
+“ What constitutes the means of payment for commodities is simply commodities. Each person’s means of paying for the productions of other people consist of those which he himself possesses. All sellers are inevitably, and by the meaning of the word, buyers. Could we suddenly double the productive powers of the country, we should double the supply of commodities in every market; but we should, by the same stroke, double the purchasing power. Everybody would bring a double demand as well as supply; everybody would be able to buy twice as much, because everyone would have twice as much to offer in exchange.”
 
 But though men have the power to purchase they may not choose to use it. For when confidence has been shaken
 
@@ -14794,12 +15082,14 @@ and
 
 tolerance of them may be excessive.
 
-The exceptional case of the Residuum
+The exceptional case of the
+Residuum
 
 therefore no moral justification for extreme poverty side by side with great wealth. The inequalities of wealth though less than they are often represented to be, are a serious flaw in our economic organization. Any diminution of them which can be attained by means that would not sap the springs of free initiative and strength of character, and would not therefore materially check the growth of the national dividend, would seem to be a clear social gain.
 Though arithmetic warns us that it is impossible to raise all earnings beyond the level already reached by specially well-to-do artisan families, it is certainly desirable that those who are below that level should be raised, even at the expense of lowering in some degree those who are above it.
 
-§ a i2. Prompt action is needed in regard to the large, though it may be hoped, now steadily diminishing, b “ Residuum” of persons who are physically, mentally, or morally incapable of doing a good day’s work with which to earn a good day’s wage. This class perhaps includes some others besides those who are absolutely “ unemployable. ” But it is a class that needs exceptional treatment. The system of economic freedom is probably the best from both a moral and material point of view for those who are in fairly good health of mind and body. But the Residuum cannot turn it to good account: and if they are allowed to bring up children in their own pattern, then Anglo-Saxon freedom must work badly through them on the coming generation. It would be better for them and much better for the nation that they should come under a paternal discipline something like that which prevails in Germany 1 .
+§ a i2. Prompt action is needed in regard to the large, though it may be hoped, now steadily diminishing, b “ Residuum” of persons who are physically, mentally, or morally incapable of doing a good day’s work with which to earn a good day’s wage. This class perhaps includes some others besides those who are absolutely “ unemployable. ”
+But it is a class that needs exceptional treatment. The system of economic freedom is probably the best from both a moral and material point of view for those who are in fairly good health of mind and body. But the Residuum cannot turn it to good account: and if they are allowed to bring up children in their own pattern, then Anglo-Saxon freedom must work badly through them on the coming generation. It would be better for them and much better for the nation that they should come under a paternal discipline something like that which prevails in Germany 1 .
 
 1 A beginning might be made with a broader, more educative and more generous administration* of public aid to the helpless. The difficulty of discrimination would need to be faced: and in facing it local and central authorities would obtain much of the information needed for guiding, and in extreme cases for controlling, those who are weak and especially those whose weakness is a source of grave danger to the coming generation. Elderly people might be helped with a chief regard to economy and to their personal inclinations.
 But the case of those, who are responsible for young children, would call for a greater expenditure of public funds, and a more strict subordination of personal freedom to public necessity. The most urgent among the first steps towards causing the Residuum to cease from the land, is to insist on regular school attendance in decent clothing, and with bodies clean and fairly well fed. In case of failure the parents should be warned and advised: as a last resource the homes
@@ -14812,9 +15102,12 @@ The evil to be dealt with is so urgent that strong vi, nn, measures against it a
 
 D . minimum
 
-its benefits would be so great that it might be gladly wage, accepted, in spite of the fear that it would lead to malingering and some other abuses; and that it would be used as a leverage for pressing for a rigid artificial standard of wages, in cases in which there was no exceptional justification for it. But, though great improvements in the details of the scheme have been made recently, and especially in the last two or three years, its central difficulties do not appear to have been fairly faced. There is scarcely any experience to guide us except that of Australasia, where every inhabitant is part owner of a vast landed property; and which has been recently peopled by men and women in full strength and health. And such experience is of but little use in regard to a people whose vitality has been impaired by the old Poor Law, and the old Corn Laws; and by the misuses of the Factory system, when its dangers were not yet understood.
+its benefits would be so great that it might be gladly wage, accepted, in spite of the fear that it would lead to malingering and some other abuses; and that it would be used as a leverage for pressing for a rigid artificial standard of wages, in cases in which there was no exceptional justification for it. But, though great improvements in the details of the scheme have been made recently, and especially in the last two or three years, its central difficulties do not appear to have been fairly faced. There is scarcely any experience to guide us except that of Australasia, where every inhabitant is part owner of a vast landed property; and which has been recently peopled by men and women in full strength and health. And such experience is of but little use in regard to a people whose vitality has been impaired by the old Poor
+Law, and the old Corn Laws; and by the misuses of the
+Factory system, when its dangers were not yet understood.
 
-A scheme, that has any claim to be ready for practical adoption, must be based on statistical estimates of the numbers of those who under it would be forced to seek the aid of the State, because their work was not worth the minimum wage; with special reference to the question how many of these might have supported life fairly well if it had been possible to work with nature, and to adjust in many cases the minimum wage to the family, instead of to the individual .
+A scheme, that has any claim to be ready for practical adoption, must be based on statistical estimates of the numbers of those who under it would be forced to seek the aid of the
+State, because their work was not worth the minimum wage; with special reference to the question how many of these might have supported life fairly well if it had been possible to work with nature, and to adjust in many cases the minimum wage to the family, instead of to the individual .
 
 mieht be closed or regulated with some limitation of the freedom of the parents.
 The expense would be great: but there is no other so urgent need for bold expire It would remove the great canker that infects the M body of th^ nation: and when the work was done the resources that had been absorbed by it would be free for some more pleasant but less pressing social d «y-
@@ -14942,7 +15235,9 @@ human nature, would become harmless at the same time that it became unnecessary.
 
 b There is then need to guard against the temptation to overstate the economic evils of our own age, and to ignore the existence of similar and worse evils in earlier ages; even though some exaggeration may for the time stimulate others, as well as ourselves, to a more intense resolve that the present evils shall no longer be allowed to exist. But it is not less wrong, and generally it is much more foolish, to palter with truth for a good than for a selfish cause. And the pessimist descriptions of our own age, combined with romantic exaggerations of the happiness of past ages, must tend to the setting aside of methods of progress, the work of which if slow is yet solid; and to the hasty adoption of others of greater promise, but which resemble the potent medicines of a charlatan, and while quickly effecting a little good, sow the seeds of widespread and lasting decay. This impatient insincerity is an evil only less great than that moral torpor which can endure that we, with our modern resources and knowledge, should look on contentedly at the continued destruction of all that is worth having in multitudes of human lives, and solace ourselves with the reflection that anyhow the evils of our own age are less than those of the past.
 
-c And now we must conclude this part of our study .* 1 We have reached very few practical conclusions; because it is generally necessary to look at the whole of the economic, to say nothing of the moral and other aspects of a practical problem before attempting to deal with it at all : and in real life nearly every economic issue depends, more or less directly, on some complex actions and reactions of credit, of foreign trade, and of modern developments of combination and monopoly. 'But the ground which we have traversed in Books V and VI is, in some respects, the most difficult of the whole province of economics ; and it commands, and gives access to, the remainder.
+c And now we must conclude this part of our study .* 1
+We have reached very few practical conclusions; because it is generally necessary to look at the whole of the economic, to say nothing of the moral and other aspects of a practical problem before attempting to deal with it at all : and in real life nearly every economic issue depends, more or less directly, on some complex actions and reactions of credit, of foreign trade, and of modern developments of combination and monopoly. 'But the ground which we have traversed in
+Books V and VI is, in some respects, the most difficult of the whole province of economics ; and it commands, and gives access to, the remainder.
 
 722
 
@@ -15086,7 +15381,8 @@ influence of cuBtom on the methods of industry is cumula-
 
 The older civilizations had been chiefly inland.
 
-The sea gave the Greeks knowledge, freedom, and the power of variation.
+The sea gave the
+Greeks knowledge, freedom, and the power of variation.
 
 Their
 
@@ -15105,7 +15401,8 @@ But however great was the influence of custom in early civilization the spirit o
 
 §3. b The homes of most of the earlier civilizations had been in great river-basins, whose well-watered plains were seldom visited by famine; for in a climate in which heat is never lacking, the fertility of the soil varies almost directly with its moisture: the rivers also offered means of easy communication that were favourable to simple forms of trade and division of labour, and did not hinder the movements of the large armies by which the despotic force of the central government was maintained. It is true that the Phoenicians lived on the sea. This great Semitic race did good service by preparing the way for free intercourse among many peoples, and by spreading the knowledge of writing, of arithmetic, and of weights and measures: but they gave their chief energies to commerce and manufacture.
 
-It was left for the genial sympathies and the fresh spirit of the Greeks to breathe in the full breath of freedom over the sea: and to absorb into their own free lives the best thoughts and the highest art of the Old World. Their numberless settlements in Asia Minor, Graecia, c and in Hellas proper, developed freely their own ideals under the influence of the new thoughts that burst upon them; having constant intercourse with one another, as well as with those who held the keys of the older learning; sharing one another’s experiences, but fettered by no authority. Energy and enterprise, instead of being repressed by the weight of traditional usage, were encouraged to found a new colony and work out new ideas without restraint.
+It was left for the genial sympathies and the fresh spirit of the Greeks to breathe in the full breath of freedom over the sea: and to absorb into their own free lives the best thoughts and the highest art of the Old World. Their numberless settlements in Asia Minor,
+Graecia, c and in Hellas proper, developed freely their own ideals under the influence of the new thoughts that burst upon them; having constant intercourse with one another, as well as with those who held the keys of the older learning; sharing one another’s experiences, but fettered by no authority. Energy and enterprise, instead of being repressed by the weight of traditional usage, were encouraged to found a new colony and work out new ideas without restraint.
 
 Their climate absolved them from the need of exhausting work; they left to their slaves what drudgery had to be done, and gave themselves up to the free play of their fancy. House-room, clothing and
 
@@ -15139,7 +15436,8 @@ respects modern in form;
 
 They had all the quickness of perception and readiness for new suggestions which are elements of business enterprise; but they had not its fixity of purpose and patient endurance. A genial climate slowly relaxed their physical energies; they were without that safeguard to strength of character which comes from resolute and steadfast persistence in hard work; and a at last they sank into frivolity.
 
-§4. Civilization still moving westwards had its next centre in Rome. The Romans were a great army, rather than a great nation.
+§4. Civilization still moving westwards had its next centre in
+Rome. The Romans were a great army, rather than a great nation.
 They resembled the Greeks in leaving business as much as possible to slaves: but in most other respects were a contrast to them. In opposition to the fresh fulness of the life of the Athenians, to the youthful joy with which they gave free play to all their faculties and developed their own idiosyncrasy, the Romans showed the firm will, the iron resolution, the absorption in definite serious aims of the mature man 1 ;
 
 c Singularly free from the restraints of custom, they shaped their own lives for themselves with a deliberate choice that had never been known before. They were strong and daring, steady of purpose and abundant in resource, orderly in habit, and clearsighted in judgment; and thus, though they preferred war and politics, they had in constant use all the faculties required for business enterprise.
@@ -15172,7 +15470,8 @@ THE GROWTH OF FREE INDUSTRY AND ENTERPRISE
 APP. A, §4
 
 But they founded the modern law of property.
-The Stoic philosophy and the cosmopolitan experience of the later Roman lawyers
+The Stoic philosophy and the cosmopolitan experience of the later
+Roman lawyers
 
 led them gradually to enlarge the sphere of contract.
 
@@ -15201,13 +15500,15 @@ APP. A, $5
 
 bBut a new spirit was needed.
 
-The Teuton slow to learn from those whom he had conquered
+The
+Teuton slow to learn from those whom he had conquered
 
 733
 
 APP. A, §6
 
-Our debt to the Saracens.
+Our debt to the
+Saracens.
 
 Later on civilization moved northwards and westwards,
 
@@ -15289,7 +15590,8 @@ of past times as it really was. To be more than just to our ancestors is to be l
 
 AP*\ A, f 8
 
-The Church helped the growth of economic freedom in some ways,
+The
+Church helped the growth of economic freedom in some ways,
 
 47
 
@@ -15303,7 +15605,8 @@ hindered it in others.
 
 Overthrow of the cities.
 
-•The invention of printing, the Reformation, and the discovery of the New World.
+•The invention of printing, the Reformation, and the discovery of the New
+World.
 
 THE GROWTH OF FREE INDUSTRY AND ENTERPRISE
 
@@ -15332,9 +15635,13 @@ But she squandered in perpetual wars her wealth, and the blood of the best of th
 
 From revolutionary America came the chief impulse towards a rising of the oppressed French people against their rulers. But the French were strikingly wanting in that self-controlling freedom which had distinguished the American colonists. Their energy and courage was manifested again in the great Napoleonic wars. But their ambition
 
-****** $9 The first benefit of the maritime discoveries went to the Spanish Peninsula.
+****** $9
+The first benefit of the maritime discoveries went to the
+Spanish
+Peninsula.
 
-But soon moved further on, to Holland;
+But soon moved further on, to
+Holland;
 
 to France;
 
@@ -15344,7 +15651,8 @@ to France;
 
 APP. A, $1 1)
 
-and to England.
+and to
+England.
 
 The
 
@@ -15399,7 +15707,8 @@ England’s industry was much influenced by the spirit that underlay the Reforma
 
 remained. The movement was further extended by the growth of the royal power in the hands of the Tudors, which put an end to private war, and rendered useless the bands of retainers which the barons and landed gentry had kept together. The habit of leaving real property to the eldest son, and distributing personal property among ail the members of the family, on the one hand increased the size of landed properties, and on the other narrowed the capital which the owners of land had at their own command for working it 1 .
 
-These causes tended to establish the relation of landlord and tenant in England: while the foreign demand for English work and the English demand for foreign luxuries led, especially in the sixteenth century, to the concentration of many holdings into large sheep-runs worked by capitalist farmers. That is, there was a great increase in the number of farmers who undertook the management and the risks of agriculture, supplying some capital of their own, but borrowing the land for a definite yearly payment, and hiring labour for wages: in like manner as, later on, the new order of English business men undertook the management and the risks of manufacture, supplying some capital of their own, but borrowing the rest on interest, and hiring labour for wages. “Free enterprise grew fast and fiercely, it was one-sided in its action and cruel to the poor. But it remains true that the English large farm, arable and pastoral, worked with borrowed capital, was the forerunner of the English factory, in the same way as English archery was the forerunner of the skill of the English artisan 2 .
+These causes tended to establish the relation of landlord and tenant in England: while the foreign demand for English work and the
+English demand for foreign luxuries led, especially in the sixteenth century, to the concentration of many holdings into large sheep-runs worked by capitalist farmers. That is, there was a great increase in the number of farmers who undertook the management and the risks of agriculture, supplying some capital of their own, but borrowing the land for a definite yearly payment, and hiring labour for wages: in like manner as, later on, the new order of English business men undertook the management and the risks of manufacture, supplying some capital of their own, but borrowing the rest on interest, and hiring labour for wages. “Free enterprise grew fast and fiercely, it was one-sided in its action and cruel to the poor. But it remains true that the English large farm, arable and pastoral, worked with borrowed capital, was the forerunner of the English factory, in the same way as English archery was the forerunner of the skill of the English artisan 2 .
 
 §11. Meanwhile the English character was deepening. The natural gravity and intrepidity of the stern races that had settled on the shores of England inclined them to embrace the doctrines of the Reformation; and these reacted on their habits of life, and gave a tone to their industry. Man was, as it were, ushered straight into the presence of his Creator, with no human intermediary b ; and now for the first time large numbers of rude and uncultured people yearned towards the mysteries of absolute spiritual freedom. The isolation of each person’s religious responsibility from that of his fellows, rightly understood, was a necessary condition for the highest spiritual progress 3 . But the notion was new to the world, it was bare and naked,
 
@@ -15427,7 +15736,8 @@ Part iv, section iii, ch. 2.
 
 743
 
-APP. A, §13 people was intensified through her attracting refugee artisans from the Continent.
+APP. A, §13 people was intensified through her attracting refugee artisans from the
+Continent.
 
 English
 
@@ -15567,7 +15877,8 @@ induced unhealthy and excessive work, which lowered the wageearning power.
 
 THE GROWTH OF FREE INDUSTRY AND ENTERPRISE
 
-app. A, § 1 6 But
+app. A, § 1 6
+But
 
 the new
 
@@ -15589,7 +15900,9 @@ workmen
 
 accepted it.
 
-Change in the policy of Trades-Unions.
+Change in the policy of
+Trades-
+Unions.
 
 People could not see, as we can, how great are the evils of economic freedom when it degenerates into licence.
 
@@ -15606,7 +15919,8 @@ b And even trades-unions, which were then beginning that brilliant though cheque
 
 PROGRESS DURING THE NINETEENTH CENTURY
 
-We must judge ourselves by a severer standard. •For, though England has recently been called on to struggle once more for national existence, her powers of production have been immensely increased j free trade and the growth of steam communication have enabled a largely increased population to obtain sufficient supplies of food on easy terms. The average money income of the people has more than doubled; while the price of almost all important commodities except animal food and house-room has fallen by one-half or even further.
+We must judge ourselves by a severer standard. •For, though
+England has recently been called on to struggle once more for national existence, her powers of production have been immensely increased j free trade and the growth of steam communication have enabled a largely increased population to obtain sufficient supplies of food on easy terms. The average money income of the people has more than doubled; while the price of almost all important commodities except animal food and house-room has fallen by one-half or even further.
 It is true that even now, if wealth were distributed equally, the total production of the country would only suffice to provide necessaries and the more urgent comforts for the people* 9 , and that as things are, many have barely the necessaries of life. But the nation has grown in wealth, in health, in education and in morality; and we are no longer compelled to subordinate almost every other consideration to the need of increasing the total produce of industry.
 
 In particular this increased prosperity has made us rich and strong enough to impose new restraints on free enterprise; some temporary material loss being submitted to for the sake of a higher and ultimate greater gain. But these new restraints are different from the old.
@@ -15655,7 +15969,8 @@ ECONOMIC MOVEMENTS IN THE OLD WORLD AND THE NEW
 
 the methods adopted by each of them; particularly in relation to the sphere of governmental action. In this matter Germany is taking the lead. It has been a great gain to her that her manufacturing industries developed later than those of England; and she has been able to profit by England’s experience and to avoid many of her mistakes 1 .
 
-In Germany an exceptionally large part of the best intellect in the nation seeks for employment under Government, and there is probably no other Government which contains within itself so much trained ability of the highest order. On the other hand the energy, the originality and the daring which make the best men of business in England and America have but recently been fully developed in Germany; while the German people have a great faculty of obedience.
+In Germany an exceptionally large part of the best intellect in the nation seeks for employment under Government, and there is probably no other Government which contains within itself so much trained ability of the highest order. On the other hand the energy, the originality and the daring which make the best men of business in England and America have but recently been fully developed in
+Germany; while the German people have a great faculty of obedience.
 They thus “differ from the English ; whose strength of will makes them capable of thorough discipline when strong occasion arises but who are not naturally docile. The control of industry by Government is seen in its best and most attractive forms in Germany; and at the same time the special virtues of private industry, its vigour, its elasticity and its resource are beginning to be seen in full development there. In consequence the problems of the economic functions of Government have been studied in Germany with great care, and with results that may be very instructive to English-speaking people; provided they recollect that the arrangements best suited for the German character are perhaps not quite the best for them; since they could not, if they would, rival the Germans in their steadfast docility, and in their easy contentment with inexpensive kinds of food, clothing, house-room and amusements.
 
 And Germany contains a larger number than any other country of the most cultivated members of that wonderful race who have been leaders of the world in intensity of religious feeling and in keenness of business speculation. In every country, but especially in Germany, much of what is most brilliant and suggestive in economic practice and in economic thought is of Jewish origin. And in particular to German Jews we owe many daring speculations as to the conflict of interests between the individual and society, and as to their ultimate economic causes and their possible socialistic remedies.
@@ -15668,7 +15983,8 @@ But we are trenching on the subject of b Appendix B. Here we have seen how recen
 
 AFP. A, § 17
 
-Germany has special facilities for experimenting in the management of business by the Government for the people.
+Germany has special facilities for experimenting in the management of business by the
+Government for the people.
 
 7 S3
 
@@ -15680,9 +15996,12 @@ APP B,
 
 Modern economic science owes much to ancient thought indirectly, but little directly.
 
-^Influence of trade with the New World.
+^Influence of trade with the
+New
+World.
 
-THE GROWTH OF ECONOMIC SCIENCE
+THE GROWTH OF
+ECONOMIC SCIENCE
 
 §1. We have seen how economic freedom has its roots in the past, but is in the main a product of quite recent times; we have next to trace the parallel growth of economic science. The social conditions of the present day have been developed from early Aryan and Semitic institutions by the aid of Greek thought and Roman law; but modern economic speculations have been very little under the direct influence of the theories of the ancients. 5
 
@@ -15698,7 +16017,8 @@ EARLY ECONOMIC THOUGHT
 
 importance of the precious metals, and the best means of obtaining afp. b, $ x supplies of them, became in some measure the arbiters of public policy, dictating peace and war, and determining alliances that issued in the rise and fell of nations: and at times they largely influenced the migration of peoples over the fece of the globe.
 
-Regulations as to trade in the precious metals were but one group The early of a vast body of ordinances, which undertook, with varying degrees regulation of minuteness and severity, to arrange for each individual what he of trade ' should produce and how he should produce it, what he should earn and how he should spend his earnings. The natural adhesiveness of the Teutons had given custom an exceptional strength in the early middle ages. And this strength told on the side of trade gilds, of local authorities and of national Governments when they set themselves to cope with the restless tendency to change that sprang directly or indirectly from the trade with the New World, In France this Teutonic bias was directed by the Roman genius for system, and paternal government reached its zenith; the trade regulations of Colbert have become a proverb. It was just at this time that economic theory first took shape, the so-called Mercantile system became prominent; and regulation was pursued with a masterful rigour that had not been known before.
+Regulations as to trade in the precious metals were but one group The early of a vast body of ordinances, which undertook, with varying degrees regulation of minuteness and severity, to arrange for each individual what he of trade ' should produce and how he should produce it, what he should earn and how he should spend his earnings. The natural adhesiveness of the Teutons had given custom an exceptional strength in the early middle ages. And this strength told on the side of trade gilds, of local authorities and of national Governments when they set themselves to cope with the restless tendency to change that sprang directly or indirectly from the trade with the New World, In France this
+Teutonic bias was directed by the Roman genius for system, and paternal government reached its zenith; the trade regulations of Colbert have become a proverb. It was just at this time that economic theory first took shape, the so-called Mercantile system became prominent; and regulation was pursued with a masterful rigour that had not been known before.
 
 As years went on there set in a tendency towards economic free- The dom, and those who were opposed to the new ideas claimed on their mercantile side the authority of the Mercantilists of a past generation. “But the spirit of regulation and restriction which is found in their systems loosen the belonged to the age; many of the changes which they set themselves fetters of to bring about were in the direction of the freedom of enterprise. In trade ‘ particular they argued, in opposition to those who wished to prohibit absolutely the exportation of the precious metals, that it should be permitted in all cases in which the trade would in the long run bring more gold and silver into the country than it took out. b c By thus raising the question whether the State would not benefit by allowing the trader to manage his business as he liked in one particular case, they had started a new tendency of thought; and this moved on by imperceptible steps in the direction of economic freedom, being assisted on its way by the circumstances of the time, no less than by the tone and temper of men’s minds in Western Europe. The broadening movement did go on till, in the latter half of the eighteenth century, the time was ripe for the doctrine that the wellbeing of the community almost always suffers when the State attempts to oppose its own artificial regulations to the “natural” liberty of every man to manage his own affairs in his own way 1 .
 
@@ -15744,7 +16064,8 @@ They thus gave to economics its modern aim of seeking after such knowledge as ma
 
 But Adam Smith’s breadth was sufficient to include all that was best in all his contemporaries, French and English; and, though he undoubtedly borrowed much from others, yet the more one compares him with those who went before and those who came after him, ®the finer does his genius appear, the broader his knowledge and the more well-balanced his judgment.
 
-He resided a long time in France in personal converse with the Physiocrats; he made a careful study of the English and French philosophy of his time, and he got to know the world practically by wide travel and by intimate association with Scotch men of business.
+He resided a long time in France in personal converse with the
+Physiocrats; he made a careful study of the English and French philosophy of his time, and he got to know the world practically by wide travel and by intimate association with Scotch men of business.
 
 To these advantages he added unsurpassed powers of observation, judgment and reasoning. The result is that wherever he differs from his predecessors, he is more nearly right than they; while there is scarcely any economic truth now known of which he did not get some glimpse. b And since he was the first to write a treatise on wealth in all its chief social respects, he might on this ground alone have a claim to be regarded as the founder of modern economics 2 .
 
@@ -15798,7 +16119,8 @@ c The study of facts.
 
 APP. B, *4
 
-Bentham’s opposition to customary restrictions on trade for which no valid reason could be given, greatly influenced English economists early in last century.
+Bentham’s opposition to customary restrictions on trade for which no valid reason could be given, greatly influenced
+English economists early in last century.
 
 THE GROWTH OF ECONOMIC SCIENCE
 
@@ -15834,7 +16156,8 @@ and
 
 inquiries into the condition of the working classes.
 
-But they lacked a knowledge of the Com* parative Method.
+But they lacked a knowledge of the Com* parative
+Method.
 
 Their desire for simplicity led them sometimes to argue as though all mankind had the same habits of mind as city men.
 
@@ -15909,7 +16232,8 @@ THE INFLUENCE OF BIOLOGY
 
 Mill’s followers have continued his movement away from the position taken up by the immediate followers of Ricardo; and the human as distinguished from the mechanical element is taking a more and more prominent place in economics. a Not to mention writers yet living, the new temper is shown in Cliffe Leslie’s historical inquiries, and in the many-sided work of Bagehot, Cairnes, Toynbee and others; but above all in that of Jevons, which has secured a permanent and notable place in economic history by its rare combination of many various qualities of the highest order.
 
-b A higher notion of social duty is spreading everywhere. In Parliament, in the press and in the pulpit, the spirit of humanity speaks more distinctly and more earnestly. Mill and the economists who have followed him have helped onwards this general movement, and they in their turn have been helped onwards by it. Partly for this reason, partly in consequence of the modern growth of historical science, their study of facts has been broader and more philosophic.
+b A higher notion of social duty is spreading everywhere. In
+Parliament, in the press and in the pulpit, the spirit of humanity speaks more distinctly and more earnestly. Mill and the economists who have followed him have helped onwards this general movement, and they in their turn have been helped onwards by it. Partly for this reason, partly in consequence of the modern growth of historical science, their study of facts has been broader and more philosophic.
 It is true that the historical and statistical work of some of the earlier economists has seldom if ever been surpassed. But much information, which was beyond their reach, is now accessible to everyone; and economists who have neither M c Culloch’s familiarity with practical business, nor his vast historical learning, are enabled to get a view of the relations of economic doctrine to the true facts of life which is both broader and clearer than his. In this they have been helped by the general improvement which has taken place in the methods of all sciences, including that of history.
 
 Thus in every way economic reasoning is now more exact than it was: the premisses assumed in any inquiry are stated with more rigid precision than formerly. But this greater exactness of thought is partly destructive in its action; it is showing that many of the older applications of general reasoning were invalid, because no care had been taken to think out all the assumptions that were implied and to see whether they could fairly be made in the special cases under discussion.
@@ -15925,7 +16249,8 @@ econo-
 
 mists.
 
-Characteristics of modern English work.
+Characteristics of modern
+English work.
 
 c The abandonment of dogma, the development of analysis.
 
@@ -15965,7 +16290,8 @@ Economic science is showing signs of renewed vigour in two of its old homes, Hol
 MODERN TENDENCIES OF ECONOMICS
 
 But on the whole the most important economic work that has been done on the Continent in recent times is that of Germany, While recognizing the leadership of Adam Smith, the German economists have been irritated more than any others by what they have regarded as the insular narrowness and self-confidence of the Ricardian school.
-In particular they resented the way in which the English advocates of free trade tacitly assumed that a proposition which had been established with regard to a manufacturing country, such as England was, could be carried over without modification to agricultural countries. The brilliant genius and national enthusiasm of List overthrew this presumption; and showed that the Ricardians had taken but little account of the indirect effects of free trade. No great harm might be done in neglecting them so far as England was concerned; because there they were in the main beneficial and thus added to the strength of its direct effects. But he showed that in Germany, and still more in America, many of its indirect effects were evil; and he contended that these evils outweighed' its direct benefits. Many of his arguments were invalid, but some of them were not; and as the English economists scornfully refused them a patient discussion, able and public-spirited men, impressed by the force of those which were sound, acquiesced in the use for the purposes of popular agitation of other arguments which were unscientific, but which appealed with greater force to the working classes.
+In particular they resented the way in which the English advocates of free trade tacitly assumed that a proposition which had been established with regard to a manufacturing country, such as England was, could be carried over without modification to agricultural countries. The brilliant genius and national enthusiasm of List overthrew this presumption; and showed that the Ricardians had taken but little account of the indirect effects of free trade. No great harm might be done in neglecting them so far as England was concerned; because there they were in the main beneficial and thus added to the strength of its direct effects. But he showed that in Germany, and still more in America, many of its indirect effects were evil; and he contended that these evils outweighed' its direct benefits. Many of his arguments were invalid, but some of them were not; and as the
+English economists scornfully refused them a patient discussion, able and public-spirited men, impressed by the force of those which were sound, acquiesced in the use for the purposes of popular agitation of other arguments which were unscientific, but which appealed with greater force to the working classes.
 
 American manufacturers adopted List as their advocate: and the beginning of his fame, as well as of the systematic advocacy of protectionist doctrines in America, was in the wide circulation by them of a popular treatise which he wrote for them 1 .
 
@@ -16041,17 +16367,22 @@ APPENDIX C 1 *
 
 APP. C, § I
 
-A unified Social Science, however desirable, is unattainable,
+A unified
+Social
+Science, however desirable, is unattainable,
 
 as is
 
 shown by experience,
 
-and as may be inferred from the history of Physical Science.
+and as may be inferred from the history of
+Physical
+Science.
 
 Comte showed well the evils of extreme specialization,
 
-THE SCOPE AND METHOD OF ECONOMICS'*
+THE SCOPE AND METHOD OF
+ECONOMICS'*
 
 §1. 'There are some who hold, with Comte, that the scope of any profitable study of man’s action in society must be coextensive with the whole of social science. They argue that all the aspects of social life are so closely connected, that a special study of any one of them must be futile; and they urge on economists to abandon their distinctive role and to devote themselves to the general advancement of a unified and all embracing social science. But the whole range of man’s actions in society is too wide and too various to be analysed and explained by a single intellectual effort. Comte himself and Herbert Spencer have brought to the task unsurpassed knowledge and great genius; they have made epochs in thought by their broad surveys and their suggestive hints; but they can hardly be said even to have made a commencement with the construction of a unified social science.* 1 'The physical sciences made slow progress so long as the brilliant but impatient Greek genius insisted on searching after a single basis for the explanation of all physical phenomena; and their rapid progress in the modern age is due to a breaking up of broad problems into their component parts. Doubtless there is a unity underlying all the forces of nature; but whatever progress has been made towards discovering it, has depended on knowledge obtained by persistent specialized study, no less than on occasional broad surveys of the field of nature as a whole. And similar patient detailed work is required to supply the materials which may enable future ages to understand better than we can the forces that govern the development of the social organism.
 
@@ -16268,7 +16599,8 @@ There is a large debateable ground in which economic considerations are of consi
 
 APPENDIX Di a
 
-USES OF ABSTRACT REASONING IN ECONOMICS b
+USES OF ABSTRACT REASONING
+IN ECONOMICS b
 
 § c l. Induction, aided by analysis and deduction, brings together app. d,
 
@@ -16319,7 +16651,8 @@ measurement of motives which is prominent in economic science, and an exclusive 
 
 e Thus prominence has been given to Mill's statement, that “ Political Economy considers man as occupied solely in acquiring and consuming wealth” {Essays, p. 138, and again, Logic , Bk. vi, ch. ix, §3). f But it is forgotten that he is there referring to an abstract treatment of economic questions, which he once indeed contemplated; but which he never executed, preferring to write on “ Political Economy, with some of its applications to Social Philosophy.” 8 It is forgotten also that he goes on to say, “There is, perhaps, no action of a man’s life in which he is neither under the immediate nor under the remote influence of any impulse but the mere desire of wealth”; and it is forgotten that his treatment of economic questions took constant account of many motives besides the desire for wealth (see above. Appendix B, §7). His discussions of economic motives are, however, inferior both in substance and in method to those of his German contemporaries, and notably Hermann. An instructive argument that non-purchasable, nonmeasurable pleasures vary at different times and tend to increase with the progress of civilization is to be found in Knies’ Politische (Ekonomie, 111, 3; and the English reader may be referred to Syme’s Outlines of an Industrial Science .
 
-*It may be well to give here the chief heads of the analysis of economic motives {Motive im wirtschaftlichen Handelri) in the third edition of Wagner’s monumental treatise. He divides them into Egoistic and Altruistic. The former are four in number. The first and least intermittent in its action is the striving for one’s own economic advantage, and the fear of one’s own economic need. Next comes the fear of punishment, and the hope of reward. The third group consists of the feeling of honour, and the striving for recognition {Geltungsstreben ), including the desire for the moral approbation of others, and
+*It may be well to give here the chief heads of the analysis of economic motives {Motive im wirtschaftlichen Handelri) in the third edition of Wagner’s monumental treatise. He divides them into
+Egoistic and Altruistic. The former are four in number. The first and least intermittent in its action is the striving for one’s own economic advantage, and the fear of one’s own economic need. Next comes the fear of punishment, and the hope of reward. The third group consists of the feeling of honour, and the striving for recognition {Geltungsstreben ), including the desire for the moral approbation of others, and
 
 783
 
@@ -16369,7 +16702,8 @@ One of these causes is that the relations between private employers and their em
 
 APP. E, § I
 
-Note has already been made of difficulties in the use of the term Tradecapital.
+Note has already been made of difficulties in the use of the term
+Tradecapital.
 
 It does not include all wealth that promotes the employment of labour.
 
@@ -16428,7 +16762,8 @@ Social capital regarded as a means of production, and first as both supporting a
 
 position is incontestable. But he seems to take too little account of the necessity for keeping realistic discussions in touch with the language of the market-place; and to ignore Bagehot’s caution against trying “to express various meanings on complex things with a scanty vocabulary of fastened uses 1 .”®
 
-§3. Most of the attempts to define capital rigidly, whether in England or other countries, have turned mainly on its productivity, b to the comparative neglect of its prospectivity. They have regarded Social capital as a means for acquisition (Erwerbskapital) or as a stock of the requisites of production (Produktions-mittel Vorrat ). But this general notion has been treated in different ways.
+§3. Most of the attempts to define capital rigidly, whether in
+England or other countries, have turned mainly on its productivity, b to the comparative neglect of its prospectivity. They have regarded Social capital as a means for acquisition (Erwerbskapital) or as a stock of the requisites of production (Produktions-mittel Vorrat ). But this general notion has been treated in different ways.
 
 c According to the older English traditions capital consists of those things which aid or support labour in production: or, as has been said more recently, it consists of those things without which production could not be carried on with equal efficiency, but which are not free gifts of nature. It is from this point of view that the distinction already noticed between consumption capital and auxiliary capital, has been made.
 
@@ -16536,7 +16871,8 @@ THE INCIDENCE OF LOCAL RATES,
 WITH SOME SUGGESTIONS
 AS TO POLICY
 
-APP. G, § I The
+APP. G, § I
+The
 
 incidence of all local taxes is influenced by the migration of the population, and by the manner in which the rates are expended.
 
@@ -16775,7 +17111,8 @@ INCIDENCE OF LOCAL RATES
 
 APP. G, §9
 
-Urban land might be charged with a general site rate and a special “fresh air rate/’
+Urban land might be charged with a general site rate and a special
+“fresh air rate/’
 
 Rates should be graduated but no one whollyexempted.
 
@@ -16999,7 +17336,8 @@ had
 
 practical experience, but was abstract and unsystematic as a writer.
 
-APP, I, $2 He took utility for granted, because its influence is relatively simple ;
+APP, I, $2
+He took utility for granted, because its influence is relatively simple ;
 
 and he analysed cost of production because its influence is less obvious.
 
@@ -17039,7 +17377,9 @@ AFF. r, §2
 
 He
 
-corrects Malthus* anticipation of Marx’s misunderstanding.
+corrects
+Malthus* anticipation of
+Marx’s misunderstanding.
 
 But he was too spare of words.
 
@@ -17071,7 +17411,9 @@ the question whether Ricardo is to be supposed to have meant nothing by the firs
 
 817
 
-APE. I, i* The brilliant one-sidedness of Jevons.
+APE. I, i*
+The brilliant one-sidedness of
+Jevons.
 
 Jevons*
 
@@ -17097,7 +17439,8 @@ But in fact there is no such series.
 A preliminary objection might be taken to the ambiguity of the terms “cost of production” and “supply”; which Jevons ought to have avoided, by the aid of that technical apparatus of semi-mathematical phrases, which was at his disposal, but not at Ricardo's.
 A graver objection lies against his third statement. For the price which the various purchasers in a market will pay for a thing, is determined not solely by the final degrees of its utility to them, but by these in conjunction with the amounts of purchasing power severally at their disposal. The exchange value of a thing is the same all over a market; but the final degrees of utility to which it corresponds are not equal at any two parts. Jevons supposed himself to be getting nearer the foundations of exchange value when in his account of the causes which determine it, he substituted the phrase “final degree of utility,” for “the price which consumers are only just willing to pay,” — the phrase which in the present treatise is condensed into “marginal demand price.” When for instance describing (Second Edition, p. 105) the settlement of exchange between “one trading body possessing only corn, and another possessing only beef,” he makes his diagram represent “a person” as gaining a “utility” measured along one line and losing a “utility” measured along another. But that is not what really happens; a trading body is not “a person,” it gives up things which represent equal purchasing power to all of its members, but very different utilities. It is true that Jevons was himself aware of this; and that his account can be made consistent with the facts of life by a series of interpretations, which in effect substitute “demandprice” and “supply-price” for “utility” and “disutility”: but, when so amended, they lose much of their aggressive force against the older doctrines, and if both are to be held severely to a strictly literal interpretation, then the older method of speaking, though not perfectly accurate, appears to be nearer the truth than that which Jevons and some of his followers have endeavoured to substitute for it.
 
-But the greatest objection of all to his formal statement of his central doctrine is that it does not represent supply price, demand price and amount produced as mutually determining one another (subject to certain other conditions), but as determined one by another in a series. It is as though when three balls A, B , and C rest against one another in a bowl, instead of saying that the position of the three mutually determines one another under the action of gravity, he had said that A determines B , and B determines C. Someone else however with equal justice might say that C determines B and B determines A.
+But the greatest objection of all to his formal statement of his central doctrine is that it does not represent supply price, demand price and amount produced as mutually determining one another
+(subject to certain other conditions), but as determined one by another in a series. It is as though when three balls A, B , and C rest against one another in a bowl, instead of saying that the position of the three mutually determines one another under the action of gravity, he had said that A determines B , and B determines C. Someone else however with equal justice might say that C determines B and B determines A.
 And in reply to Jevons a catena rather less untrue than his can be made by inverting his order and saying: —
 
 818
@@ -17165,13 +17508,15 @@ Other
 
 critics
 
-have imitated Ricardo's carelessness in exposition as to the element of time, and have failed to subvert his central doctrine.
+have imitated
+Ricardo's carelessness in exposition as to the element of time, and have failed to subvert his central doctrine.
 
 821
 
 APPENDIX p 1
 
-THE DOCTRINE OF THE WAGES-FUND
+THE DOCTRINE OF THE
+WAGES-FUND
 
 APP. j, § I
 
@@ -17216,7 +17561,8 @@ the theory of value.
 He
 
 was thus drawn on to an incomplete statement ;
-and the correction of it in his fourth Book has not been generally noticed ;
+and the correction of it in his fourth
+Book has not been generally noticed ;
 
 exerted on human conduct by custom and usage, by the ever-shifting arrangements of society, and by the constant changes in human nature; the pliability of which he agreed with Comte in thinking that the earlier economists had underrated. It was this desire which gave the chief impulse to his economic work in the latter half of his life, as distinguished from that in which he wrote his Essays on Unsettled Questions* and which induced him to separate distribution from exchange, and to argue that the laws of distribution are dependent on “particular human institutions,” and liable to be perpetually modified as man’s habits of feeling, and thought, and action pass from one phase to another. He thus contrasted the laws of distribution with those of production, which he regarded as resting on the immutable basis of physical nature; and again with the laws of exchange, to which he attributed something very much like the universality of mathematics.
 It is true that he sometimes spoke as though tt economic science consisted chiefly of discussion of the production and distribution of wealth, and thus seemed to imply that he regarded the theory of exchange as a part of the theory of distribution. But yet he kept the two separate from one another; he treated of distribution in his second and fourth Books, and gave his third Book to the “Machinery of Exchange” (compare his Principles of Political Economy , Book n, ch. i, §i, and ch. xvi, § 6 ).
@@ -17229,7 +17575,8 @@ The fact is that the theories of Distribution and Exchange are so intimately con
 
 MILL AND CAIRNES
 
-As it was, when his friend Thornton, following in the wake of Longe, Cliffe Leslie, Jevons and others, convinced him that the phrases in his second Book were untenable, he yielded too much; and overstated the extent of his own past error and of the concessions which he was bound to make to his assailants. He said ( Dissertations , Vol. iv, p. 46) :
+As it was, when his friend Thornton, following in the wake of
+Longe, Cliffe Leslie, Jevons and others, convinced him that the phrases in his second Book were untenable, he yielded too much; and overstated the extent of his own past error and of the concessions which he was bound to make to his assailants. He said ( Dissertations , Vol. iv, p. 46) :
 “There is no law of nature making it inherently impossible for wages to rise to the point of absorbing not only the funds which he (the employer) had intended to devote to carrying on his business, but the whole of what he allows for his private expenses beyond the necessaries of life. The real limit to the rise is the practical consideration how much would ruin him, or drive him to abandon the business, not the inexorable limits of the Wages-fund.” He did not make it clear whether this statement refers to immediate or ultimate effects, to short periods or long: but in either case it appears untenable.
 
 a As regards long periods the limit is put too high: for wages could not rise permanently so as to absorb nearly as large a share of the national dividend as is here indicated. And for short periods, it is not put high enough: for a well-organized strike at a critical juncture may force from the employer for a short time more than the whole value of his output, after paying for raw material during that time; and thus make his gross profits for the time a negative quantity. And indeed the theory of wages whether in its older or newer form has no direct bearing on the issue of any particular struggle in the labour market: that depends on the relative strength of the competing parties.
@@ -17241,7 +17588,8 @@ After a while Cairnes, in his Leading Principles, endeavoured to resuscitate the
 
 APP. J, §2
 
-partly because he took a less scientific position in his answers to Thornton,
+partly because he took a less scientific position in his answers to
+Thornton,
 
 The
 
@@ -17308,7 +17656,8 @@ and to say that the resources of producers come from consumers is but to say tha
 
 THE DOCTRINE OF THE WAGES-FUND
 
-APP. J, §4 Demand for commodities is generally demand for labour.
+APP. J, §4
+Demand for commodities is generally demand for labour.
 
 The benefits which wageearners derive from the increase of wealth not owned by them and not in the form of trade capital.
 
@@ -17418,7 +17767,9 @@ Nevertheless, in Ricardo’s time it was of great practical importance to insist
 
 Let us first suppose that the “Corn” raised in a country is absolutely necessary; i.e. that the demand for it has no elasticity, and
 
-APP. L Malthus justly complains of Ricardo’s inconsistency in paying more attention to proximate than ultimate results as regards rent and improvements in agriculture.
+APP. L
+Malthus justly complains of
+Ricardo’s inconsistency in paying more attention to proximate than ultimate results as regards rent and improvements in agriculture.
 
 53
 
@@ -17428,7 +17779,8 @@ i Compare VI, IX, §4*
 
 APP. L
 
-But let us follow Ricardo and assume the demand for Corn to be fixed; then a tax on it would not affect rents.
+But let us follow
+Ricardo and assume the demand for Corn to be fixed; then a tax on it would not affect rents.
 
 On the same assumption improve -
 
@@ -17456,9 +17808,11 @@ the surplus measured in Corn, the Corn surplus — as we may say
 
 obtained by applications of capital under the most favourable circumstances, will be a surplus relatively to lands not so poor as those which were on the margin of cultivation before; and the differential productiveness of any two applications of capital remaining, by hypothesis, unchanged, the Corn surplus must necessarily fall, and of course the real value and the labour value of the surplus will fall much more than in proportion.
 
-This may be made clear by the adjoining figure; in which curve AC represents the return which the land of the whole country, regarded as one farm, makes to doses of capital and labour applied to it, these doses being arranged not in the order of their application, but in that of their productiveness. In equilibrium OD doses are applied, the price of the Corn being such that a return DC is just sufficient to remunerate a dose; the whole amount of Corn raised 0 w d
+This may be made clear by the adjoining figure; in which curve AC represents the return which the land of the whole country, regarded as one farm, makes to doses of capital and labour applied to it, these doses being arranged not in the order of their application, but in that of their productiveness. In equilibrium
+OD doses are applied, the price of the Corn being such that a return DC is just sufficient to remunerate a dose; the whole amount of Corn raised 0 w d
 
-being represented by the area AODC, of which AHC represents the aggregate Corn surplus. [We may pause to notice that the only change in the interpretation of this diagram which is required by our making it refer to the whole country instead of a single farm, arises from our not being able now, as we could then, to suppose that all the several doses of capital are applied in the same neighbourhood, and that therefore the values of equal portions (of the same kind) of produce are equal. We may however get over this difficulty by reckoning the expenses of transporting the produce to a common market as part of its expenses of production; a certain part of every dose of capital and labour being assigned to the expenses of transport.]
+being represented by the area AODC, of which
+AHC represents the aggregate Corn surplus. [We may pause to notice that the only change in the interpretation of this diagram which is required by our making it refer to the whole country instead of a single farm, arises from our not being able now, as we could then, to suppose that all the several doses of capital are applied in the same neighbourhood, and that therefore the values of equal portions (of the same kind) of produce are equal. We may however get over this difficulty by reckoning the expenses of transporting the produce to a common market as part of its expenses of production; a certain part of every dose of capital and labour being assigned to the expenses of transport.]
 
 Now an improvement of Ricardo’s first class will increase the return to the dose applied under the most favourable conditions from OA to OA\ and the returns to other doses, not in like proportion , but by equal amounts . The result is that the new produce curve A'G will be a repetition of the old produce curve AC , but raised higher than it
 
@@ -17485,7 +17839,9 @@ Mill characteristically observed that it is much more probable that an improveme
 
 The adjoining figure tends to show that there is a class of economic problems which cannot be safely
 
-treated by anyone of less genius than Ricardo without the aid of some apparatus, either of mathematics or of diagrams, that present as a continuous whole the schedules of economic forces, whether with regard to the Law of Diminishing Return or to those of Demand and Supply. The curve AC has the same interpretation in this figure as in the last; but the improvement has the effect of increasing the re-
+treated by anyone of less genius than Ricardo without the aid of some apparatus, either of mathematics or of diagrams, that present as a continuous whole the schedules of economic forces, whether with regard to the Law of Diminishing
+Return or to those of Demand and
+Supply. The curve AC has the same interpretation in this figure as in the last; but the improvement has the effect of increasing the re-
 
 A
 
@@ -17579,11 +17935,13 @@ corresponds to a diminution PR in the price per unit of the commodity.
 
 Then the elasticity of demand at P is measured by
 
-. P'R PM OM ' PM ’ *'*' by PR X OM ;
+. P'R PM
+OM ' PM ’ *'*' by PR X OM ;
 
 i.e. by
 
-TM PM PM X OM’
+TM PM
+PM X OM’
 
 ■ . TM
 
@@ -17824,7 +18182,8 @@ which B gets the advantage at starting. /
 
 QP , the locus on which c and d r must
 
-both necessarily lie, is called by Prof. u p Edgeworth the Contract Curve.
+both necessarily lie, is called by Prof. u p
+Edgeworth the Contract Curve.
 
 Following a method adopted in his Mathematical Psychics (1881), he takes U to represent the total utility to A of apples and nuts when he has given up x apples and received y nuts, V the total utility to B of apples and nuts when he has received x apples and given up y nuts. If an additional
 
@@ -17976,7 +18335,8 @@ dH dp
 
 ' dp" dy~i
 
-dH dp_ ' dp' ‘ dy A
+dH dp_
+' dp' ‘ dy A
 
 dJ^jiH dp^dH dp’ _
 

@@ -31,7 +31,8 @@ VOL XLVI.-PART II
 
 1918
 
-THE ASIATIC SOCIETY OF JAPAN, KEIOGUIKU, MITA, TOKYO
+THE ASIATIC SOCIETY OF JAPAN,
+KEIOGUIKU, MITA, TOKYO
 
 AGENTS
 
@@ -49,7 +50,8 @@ VOL XLVI.-PART II
 
 1918
 
-THE ASIATIC SOCIETY OF JAPAN, KEIOGUIKU, MITA, TOKYO
+THE ASIATIC SOCIETY OF JAPAN,
+KEIOGUIKU, MITA, TOKYO
 
 AGENTS
 
@@ -109,7 +111,8 @@ As the Heike Monogatari was intended for recitation to the accompaniment of the 
 
 school of Ichikata from its originator Akashi Kenko Kyoichi, and the other as the Yasaka school from its founder Yasaka Kenko Kigen. The characteristic difference between them is that the former combines the incidents of the entry of Kenrei-mon-in into Ohara and the visit of the Emperor to the same place into a separate volume called the Kanjin Maki, whereas the other does not.
 
-One of the best MSS of the Heike Monogatari belongs to [p.vil
+One of the best MSS of the Heike Monogatari belongs to
+[p.vil
 
 the school of Kyoichi and is a National Treasure kept at Koryo Jinja, a shrine in the province of Chikugo. It is dated O-an (1368) and is the oldest MS of the Ichihata school : it is taken as the basis of the edition of Yamada and Takagi. It does not contain the story of Giyo and Ginyo or the Saisho Minage.
 
@@ -157,7 +160,8 @@ Nairi Yakiage no koto. Seisuiki Vol. 4.) ; The Great Typhoon, (Heike Vol. 3.) ; 
 
 Style of the Heike Monogatari.---A critic has said of the three works that have always been regarded as the finest representatives of the War Chronicle (Senki-bun) literature, namely, the Heike Monogatari, the Gempei Seisuiki, and the Taiheiki, that 'the style of the Heike is elegant and that of the Seisuiki is grand, but as that of the Taiheiki combines both qualities, it must be regarded as the perfect War Chronicle.’ Mr. Utsumi, however, does not agree with this pronouncement, and considers that though it may be conceded that the Taiheiki 1s perhaps the most perfect type of this kind of literature, it certainly does not contain the characteristics of the other two. It may be true to some extent that elegance is a feature of the Heike, but this aspect has been rather over-emphasized by the critics, and he considers that it is more to be admired for
 
-the [p. x] soberness and restraint of the writing combined with the skilful construction of the narrative.
+the
+[p. x] soberness and restraint of the writing combined with the skilful construction of the narrative.
 
 He would consider the Heike as surpassing the other two works, first in its general construction and dramatic plan, secondly in the handling of the material, and again in the skill in word-painting, but especially so in its narrative style, in which the Taiheiki is its closest rival. This difference between them is rather to be explained as follows. The Gempei Seisuiki has many shortcomings in its narrative, but at the same time it occasionally rises to heights of eloquence that are unequalled by the other two. It may be compared to a .landscape composed of a dreary plain through which one plods on till one is suddenly confronted with a lofty mountain soaring up to the heavens or a vast extent of sea stretching out to the horizon, whereas the impression made by the Taiheiki and the Heike is rather that of a well watered and wooded series of hills and valleys, relieved by flowers and foliage of varied hues, from any point of which a pleasing outlook may be
 
@@ -178,7 +182,10 @@ Okayama.
 
 GENEALOGY OF THE HEIKE.
 
-Kwammu Tenno wateiabaks Shinno Takarni-no-O Takamochi
+Kwammu Tenno
+wateiabaks Shinno
+Takarni-no-O
+Takamochi
 
 Kunik
 
@@ -211,31 +218,61 @@ Yorimori....
 
 Tadanori
 
-Koremori Sukemar!
-Kiyotsune { Arimori Shigemori ...4 Tadafusa Moromori Munezane
+Koremori
+Sukemar!
+Kiyotsune
+{ Arimori
+Shigemori ...4 Tadafusa
+Moromori
+Munezane
 | Shigsesne
 Motomoarct | {ivomun
-.YOmuUne Munemori ...' Yoshimine ieee omotada
+.YOmuUne
+Munemori ...' Yoshimine ieee omotada
 | Tomomori “*) Tomomune
 Shigenaoa
 | Shigehira
-Tomonori Kiyofusa Koretoshi Kiyosada Kiyokuni Yoshihira [Toku-ko (Kenreimon- in) ‘Tsunemasa Tsunetoshi Atsumori Michimori Noritsune -Narimori Naomori {Tamemor Mitsumori
+Tomonori
+Kiyofusa
+Koretoshi
+Kiyosada
+Kiyokuni
+Yoshihira
+[Toku-ko (Kenreimon- in)
+‘Tsunemasa
+Tsunetoshi
+Atsumori
+Michimori
+Noritsune
+-Narimori
+Naomori
+{Tamemor
+Mitsumori
 
 ee
 
 GENEALOGY OF THE
 
-Seiwa Tenno if Yoshihira Tomonaga Sadazumi ae:
+Seiwa Tenno if Yoshihira
+Tomonaga
+Sadazumi ae:
 j VYoritome ...
 bas ie |
-Yoshitoma . eae Misa ( Mareyoshi Noriyori Yor ob Zenjo Gren
+Yoshitoma . eae
+Misa ( Mareyoshi
+Noriyori
+Yor ob Zenjo
+Gren
 Yoriosh | Yoshitsune
 Youbli Yoshikata J Nekaie ......
 f Voshinaka
 Woshihik | Woshihita
-¥Yortkata Pawieyeukl \ Yorinaka
+¥Yortkata
+Pawieyeukl \ Yorinaka
 —_——/ | Tamemune
-Tametoma Tamenaka Yukie
+Tametoma
+Tamenaka
+Yukie
 
 SEIWA GENJL
 
@@ -252,7 +289,9 @@ THE COURT AND GOVERNMENT.
 
 The Emperor (Tenno).
 
-The Cloistered Emperor The Retired Emperor (Ho-o}. (In or Shin-in), Sessho ... .. Regent.
+The Cloistered Emperor The Retired Emperor
+(Ho-o}. (In or Shin-in),
+Sessho ... .. Regent.
 Kwampaku ... Chief Minister.
 
 a.
@@ -283,26 +322,35 @@ Okura. Tibu.
 
 Kunai. Mimbu,
 
-In each department were Kyo i. Suke #ff. Jo FR. Sakwan #2.
+In each department were
+Kyo i. Suke #ff. Jo FR. Sakwan #2.
 
 MILITARY OFFICIALS.
 
 (Udaishao). (Sadaisho}.
-Konoec-fu. Ukon-e-no-Taisho. Generals Sakon-e-no-Taisho, Generals The lmperial Chusho. © of the _ Chusho, of the Bodyguer.i. ' Shosho. Right. Shosho. Left.
+Konoec-fu. Ukon-e-no-Taisho. Generals Sakon-e-no-Taisho, Generals
+The lmperial Chusho. © of the _ Chusho, of the
+Bodyguer.i. ' Shosho. Right. Shosho. Left.
 Ema... Uemon-no-Taisho. Saemon-no-Taisho.
-The Lives fi Crusho. Chusho, Gateguai:.. Shosko. Shosho.
-«ow whom were Emon or Efu-no-Kami +, -Suke 48.
+The Lives fi Crusho. Chusho,
+Gateguai:.. Shosko. Shosho.
+«ow whom were Emon or Efu-no-Kami +,
+-Suke 48.
 -Jo By.
 
 -Sakwan Fk.
 
 xIV THE COURT AND GOVERNMENT.
 
-Umazryo., Uma-no-Kami fq Right Master ofthe Horse. Sama-no-kami Left -Suke Ji, do. -lo 9t. -Sakwan KB.
+Umazryo.,
+Uma-no-Kami fq Right Master ofthe Horse. Sama-no-kami Left -Suke Ji, do.
+-lo 9t.
+-Sakwan KB.
 Dazaifu. Dazai-no-Sotsu fh. Gon-no-Sotsu.
 -Ni mM.
 -Jo &.
--Sakwan Chinjutu. Shogun.
+-Sakwan
+Chinjutu. Shogun.
 Fuku-Shogun.
 Gunkan.
 Gunsa,.
@@ -343,7 +391,8 @@ Hogen fF
 Hokkyo JE ;
 Kwasho (Tendai) sat Titles of Honour.
 
-Washo (Hosso) Pe Osho (other sects) ,,
+Washo (Hosso) Pe
+Osho (other sects) ,,
 
 Floshl sy. ce i md ee 6 Priest,
 
@@ -424,7 +473,8 @@ Nami bakari koso,
 
 Yoru to mieshi ka.
 
-"When the morning breaks o'er the wind swept sand of Akashi, Only the moon on high casts its faint beams on the waves.
+"When the morning breaks o'er the wind swept sand of Akashi,
+Only the moon on high casts its faint beams on the waves.
 
 The ex Mikado was pleased to admire this verse and ordered it to be preserved in the collection entitled " Kinyo-shu."[2]
 
@@ -436,7 +486,8 @@ Oboroge nite wa
 
 Iwaji to zo omou.
 
-If the moon indeed has drifted down from the heavens, Surely then the sky must be a little obscure.
+If the moon indeed has drifted down from the heavens,
+Surely then the sky must be a little obscure.
 
 Thus showing that her wit was not at all shallow, This was the mother of Satsuma-no-kami Tadanori ; as people are drawn to each other by similar dispositions, Tadamori's taste was matched by her elegance. Then Tademori becoming Gyo-bu-kyo [3] afterwards died at the age of
 
@@ -458,7 +509,8 @@ KAMURO ; OR BOY ATTENDANTS.
 Now Prince Kiyomori, being overtaken by illness on the eleventh day of the eleventh month of Ninan, at the age of fifty one, retired from the world and took monk's vows to save his life, assuming the religious name of Jokai. As the result of this, his sickness departed and he was cured, fulfilling the decree of destiny. Yet after his retirement from the world he did not put an end to his luxurious living. People obeyed him as grass before the wind, and depended on him as the earth does on the rain that moistens it. If one speaks of the Princes of the house of Rokuhara dono, they were most noble and illustrious, and none might be considered equal to them.
 Moreover as for the brother of the Nyudo's wife, Taira Dainagon Tokitada Kyo, --all those who did not belong to his house were to be considered people of no position, so that everyone was wishing to make alliance with him. From the manner of wearing the " eboshi " to the style of the crest on clothes, everything must be in the fashion of Rokuhara ; so that everyone from one end of the land to the other studied it.
 
-Now however wisely a king or ruler may govern or in the [p.10]
+Now however wisely a king or ruler may govern or in the
+[p.10]
 
 case of the political actions of Regent or Prime Minister, (Sessho Kwampaku) it is a usual thing that certain worthless fellows will gather together to speak ill of him ; but against this lay-priest in his prosperity there was not even a casual breath of reviling. And for what reason? Even because, by the device of this monk-regent, about three hundred youths of from fourteen to sixteen years old, having purified themselves and polled their heads, wearing red robes, were everywhere patrolling the streets of the Capital. And if there was anyone who spoke evil against the Taira house, and one of these chanced to hear it, straightway summoning to him his fellows, they would violently enter that man's house, seize his treasures and household goods and bring him bound to Rokuhara. So that none were found to open their mouth about the things they saw or knew. At the very name of the Kamuro of Rokuhara everyone, both pedestrians and those who rode in carriages, made wide room and passed by on the other side. Even when entering or leaving the forbidden gate of the Palace, it was not necessary to declare their name, for the officials of the city looked with averted eyes where they were concerned.
 
@@ -524,7 +576,8 @@ Even those who meet under the shade of the same tree, or who greet each other by
 
 space of three years. So in regret and grief she shed unavailing tears. Thus as it was a thing that must be, Gio went forth, but ere she went she wrote on the shoji this verse, thinking to bring perchance to remembrance the forgotten image of one who was gone.
 
-“The fresh or fading flowers of the same moor, In autumn meet with the same hapless fate.”
+“The fresh or fading flowers of the same moor,
+In autumn meet with the same hapless fate.”
 
 Then riding in a carriage to the place where she lived, she cast hers if down within the shoji and wept unceasingly. Her mother and her younger sister, seeing these things, asked many questions, but Gio would by no means give any answer, and only by enquiring of her maid did they come to know what had happened. Moreover the hundred koku and hundred kwan of monthly allowance ceased ; it was now the turn of the relations of Hotoke Gozen to taste the enjoyment of this prosperity. Soon all the people of the capital heard of these matters, and wondered if it were true that Gio had been dismissed from the Nishi-hachijo palace. There were some who went to see her, some who sent letters, and some who sent their servants, but Gio, since she had no inclination to amuse anyone now, did not even receive their letters, neither did she treat in any way with the messengers. She became more and more melancholy and only shed unavailing tears.
 Thus the year ended and the next spring came.
@@ -591,7 +644,9 @@ So pressing her sleeve to her face she entreated them. Gio answered her, scarce 
 
 felt resentment at your conduct in spite of myself, thus suffering loss in this life and the next. But as now you have changed your condition, your former faults have passed away like the dew of morning. Now do I feel extreme happiness knowing that you will without doubt attain your desire and be reborn in bliss. If people may say that my having become a nun was a difficult thing, shall I too so consider it ? It was because I hated this world and wished to put an end to my life that I did this. But that you, having no resentment or sorrow, and being now but seventeen years old, should thus despise this world and so earnestly set your mind on the Pure Land, thinking only
 
-of the Noble [p. 24] Path, what a happy state of virtuous enlightenment is this indeed !
+of the Noble
+[p. 24]
+Path, what a happy state of virtuous enlightenment is this indeed !
 
 So the four of them retired from the world together, morning and evening offering flowers and incense before Buddha's shrine, and with one mind fervently pouring out their petitions; each one sooner or later obtaining her desire for rebirth in bliss. And in the register of the temple Cho-kodo built by the Ho-o Go-Shirakawa the Honourable spirits of the four are found enshrined.
 Indeed it is a very marvellous thing.
@@ -617,7 +672,8 @@ Edict, the Retired Emperor could do nothing more. When the lady heard it she was
 
 Somehow or other in the course of her writing practise she had written this verse:
 
-" Better by far it had been to have died when in my bereavement ; _ Than to live on and hand down a name unexampled
+" Better by far it had been to have died when in my bereavement ; _
+Than to live on and hand down a name unexampled
 
 like this."
 
@@ -632,7 +688,8 @@ at there is to be seen one by Kanaoka of the moon at down on the distant hills? 
 
 memory and made this verse:
 
-"Ah! to think of the sorrows that note have fallen zip, oil me When I look at the moon, lining again I'll the Court."
+"Ah! to think of the sorrows that note have fallen zip, oil me
+When I look at the moon, lining again I'll the Court."
 
 And during this second intimacy with the Emperor her unspeakable sadness affected her so much
 
@@ -660,9 +717,11 @@ corded with black silk, and held a white hilted naga-maki or short halberd, gras
 Sei-shi-bo was in armour laced with green thread and carried a huge tachi in a black lacquered scabbard. Both of these ran up, and cutting down the tablet of En-ryaku-ji, broke it in pieces and threw them hither and thither. ,
 
 Then, shouting out the words of a song, which run thus:
-" How gaily flows the water Hark to the sound of the waterfall,
+" How gaily flows the water
+Hark to the sound of the waterfall,
 
-Even the sun in shining , By no means departs its rule."
+Even the sun in shining ,
+By no means departs its rule."
 
 they disappeared again among the monks of the South Capital.
 
@@ -1354,11 +1413,13 @@ Shosho, in spite of this refused to be comforted, but night and day called on th
 
 Now the Shin Dainagon Narichika-no-Kyo was yet in Kojima of Bizen, but as this was considered to be an unsuitable place, being near to a port, he was removed to the village of Niwase on the confines of Bizen and Bitchu and lodged in a mountain temple named Ariki-no-Bessho in Kibino-Nakayama, so that he was not more than fifty cho distant from Seno in Bitchu where the Shosho was, and the Shosho yearned toward that quarter for tidings of his father. Calling Kaneyasu therefore, he enquired of him how far it was to Ariki-no-Bessho, but Kaneyasu, thinking it was not wise to inform him, told him that it was twelve or thirteen days journey. The Shosho weeping replied; " Of old Nippon had thirty three provinces and now it is divided into sixty six, so that what is now called Bizen, Bingo and Bitchu were formerly all one country: Dewa and Mutsu in the eastern quarter also formed one province consisting of sixty six districts, but now twelve districts of it have been separated and called Dewa. When Sanekata Chujo was banished to Mutsu and wished to see the famous pine of Akoya, he went round the whole province, but was returning again without having found it, when he met on the road an old man whom he addressed as follows; "I see you are an old man, so can you tell me where the pine of Akoya in this province may be ?" "It is not in this province " replied the old man," but in the province of Dewa."""Then you do not know where it is either;" replied the Chujo ; " in this evil age people even forget the famous places in their own province; " and he was making to pass on, when the old man caught his sleeve and said ; "When you asked for the pine of Akoya in this province, you were thinking of the verse:
 
-" Hid by the Akoya pine t'zat stands in the province of Mutsu ;
+" Hid by the Akoya pine t'zat stands in the province of
+Mutsu ;
 
 “though the moon would rise, yet its beams cannot appear."
 
-But those lines were written when the two provinces together [p. 90]
+But those lines were written when the two provinces together
+[p. 90]
 
 were known by the one name; when the twelve districts were divided from it they were given the name of Dewa." So Sanekata Chujo went to the province of Dewa and saw the pine of Akoya.
 "From Dazaifu to Tsukushi," continued the Shosho, " is only a fifteen days' journey for the courier who carries fish to the Emperor, so that fifteen days' journey from here will take one as far as Kyushu, will it not ? Even at the farthest the distance between two places in Bizen, Bitchu, and Bingo cannot be more than a three days' journey, and that you thus call near far is only because you will not tell me where my father the Dainagon is lodged." After this, though still longing to see him, he asked about him no more.
@@ -1852,7 +1913,8 @@ The mansion still stood, but the entrance was broken in and the shutters and doo
 
 which he used to enter ; that is the tree that he himself planted." It was the sixth day of the third month, and some flowers were still remaining in bloom; the willow, the plum, the peach, and the apricot, recognizing the season by their flowering twig: " Though their former master was gone, yet the flowers forget not the spring." The Shosho, standing beneath the blossom.; murmured to himself the ancient verses:
 
-" Peach and apricot cannot record the seasons that vanish There is no smoke to be seen; was it lined here of old. "
+" Peach and apricot cannot record the seasons that vanish
+There is no smoke to be seen; was it lined here of old. "
 
 " Ah, if the flowers could speak that grow in the home childhood ;
 
@@ -2109,7 +2171,8 @@ trustworthy priest he might go ; whereupon Joken was exceedingly delighted and i
 The Emperor was much grieved at the exile of his Kwampaku and the loss of so many of his high officials, but when he heard of the banishment of the Ho-o to the Toba Palace, he would take no food, and becoming sick, he entered his august sleeping apartment and would not come forth.
 The ladies in waiting and the Imperial Consorts were at their wits' end to know what to do. After the Ho-o had gone to the Toba Palace special worship was held in the Imperial Palace; a dais of
 
-mor-[46] [p. 158]
+mor-[46]
+[p. 158]
 
 tar was made in the Seiryoden where the Emperor worshipped Ise-no-Daijingu every night. These prayers were offered for the Ho-o. The Retired Emperor Nijo was a wise ruler, but since in his opinion an Emperor[47] has neither father nor mother, he was always opposing the Ho-o and did not carry on the Imperial Line successfully. Therefore his son the Retired Emperor Rokujo, after having ascended the Throne, unfortunately died on the fourteenth day of the seventh month of the third year of Angen at the age of thirteen.
 
@@ -2224,7 +2287,8 @@ At the beginning of the New Year of Jisho, since Kiyomori would not give his per
 
 On the twentieth day were held the ceremonies of the first investiture of the Crown Prince with the 'hakama' and the first serving of fish to him; it was a very auspicious occasion but the Ho-o only heard about it by rumour in the Toba Palace. On the twenty-first day of the second month the Emperor, spite of his not having any particular illness, was removed from the Throne and the Crown Prince suceeded him. This also showed how the Nyudo did as he pleased in everything, and everyone excitedly chorussed: "Now are the palmy days of the Heike." The Imperial Gem and the Sacred Sword were taken to the Naijidokoro and the Court Nobles all assembled at the camp of the Imperial Guard, everything being done according to ancient precedent, while the Sadaijin also went out to the camp. On hearing of the resignation of the Emperor, all those who understood the circumstances could not refrain from weeping. When an Emperor in the Retired Palace meditates on having resigned the Throne to the Heir of his own accord, the future seems dark and wretched, but when as now his wishes are not consulted, but he is forced to resign, his state of mind must be truly pitiable.
 
-The Sacred Treasures were handed over and taken to the [p. 163]
+The Sacred Treasures were handed over and taken to the
+[p. 163]
 
 Gosho Palace, where the New Emperor was to reside. When the call of the watchman who gave the fire alarm was heard no more in the Kan in Palace of Takakura Tenno, and Palace Guards no longer kept watch and ward, but all was silent and still, melancholy fell upon the older Courtiers even amidst the rejoicings at the Imperial Accession, and they were affected even to tears. The New Emperor was but three years old this year, and people whispered to each other: "Ah, he too will retire sometime;" but as Taira Dainagon Tokitada-no-Kyo was the husband of the Imperial wetnurse, Sotsu no suke, who was there who could depose this one ?
 
@@ -2341,7 +2405,8 @@ Now on the fifteenth evening of the fifth month, as Prince Takakura was gazing a
 
 Munenobu went with him to carry his umbrella, and a youth named Tsuru Maru accompanied them, carrying some articles in a bag on his head. Thus imitating the appearance of a young retainer escorting his mistress, they slipped out of the Palace toward the north. Coming to a rather wide ditch, the Prince leaped across it so lightly that some passers by remarked to one another: "How strange to see a woman jump a ditch like that." This made the fugitives quicken their pace and hurry on quickly, fearing to attract more notice. They left Chohyoye-no-Jo Hasebe Nobutsura behind as warden of the Palace, and he at once proceeded to hide the few women of the establishment who remained, and to put away everything unseemly that there might be, when he happened to notice his master's much prized flute called 'Koeda,' that the Prince had forgotten in his hurry and left it by his pillow in his own apartment, a treasure that he would wish to recover even if he had to come back for it. "Ah," exclaimed Nobutsura, "what a pity! It is my master's favourite flute." And running after them, he came up with them within five cho. The Prince, overjoyed at having it again, exclaimed: "When I die, see that you put this flute in my coffin." And then added: "Pray come along with us now." But Nobutsura replied: "When the officials come to the Palace they must not find it abandoned. Moreover everyone knows that I am in the Palace, and if they did not find me there to-night they would know that you had just now escaped, and that must not be. A samurai must live up to his reputation even in the smallest matters. So I will go back and deceive the officials; then I will eat my way out through them and rejoin my master." So he returned alone. That night be girded on under a light blue 'kariginu' a body armour, or 'Haramaki' of bright green colour that grew fainter towards the bottom, and an 'Efu tachi,' and then, opening the great gate of the Palace that fronted on Sanjo and the smaller one that fronted on Takakura, he awaited the Heike officers. As he expected, about the hour of
 
-the Rat (12 p.m.). Gendaiyu-no-Hangwan [p. 176]
+the Rat (12 p.m.). Gendaiyu-no-Hangwan
+[p. 176]
 
 Kanetsuna and Deiva-no-Hangwan Mitsunaga, with about three hundred men, came riding up to the gate. Gendaiyuno Hangwan, knowing the circumstances, stayed outside the gate, but Dewano Hangwan rode through the gate and stopped in the courtyard, crying out with aloud voice: "The Prince's plot is already known; by order of the Betto of the Kebiishi we have now come to send him into exile to Tosa. I pray you come forth!" Then Nobutsura, standing above on the floor of the Palace, replied: "His Highness is not here: he has gone to visit some shrine. What is all this?
 Pray give a fuller explanation." "Why is he not here?" replied Dewa-no-Hangwan, "and where has he gone? Here, men, enter and search the Palace!" "Hol" returned Nobutsuna, "what rudeness is this of an insolent official? To enter the gate on horseback is strange conduct indeed, but to order your men to search the Palace as well, what do you call such behaviour? I am Chohyoye-no-jo Hasebe Nobutsura. Come on at your peril!" Then a strong and brave man named Kanetake, unsheathing his sword, glared at Nobutsuna and sprang up on to the floor of the Palace, seeing which fourteen or fifteen of his companions followed him. Then Nobutsura, stripping off his ‘kariginu,’ drew his sword, which, though but a light Eifu-tachi[3], was a blade of fine make and temper, and flourished it. His opponent carried a huge blade and a great halberd, but Nobutsura at once cut him down with his slender weapon so that he fell suddenly back into the courtyard as a leaf is blown down by a puff of wind. It was the fifteenth evening of the fifth month, and the moon shone out brightly in the rifts of the clouds. The Palace buildings were quite unknown to the Heike soldiers, whereas Nobutsura knew every inch of them, so he struck them down at his pleasure, now springing out on to the verandah to cleave one through, now driving another into a recess to cut him down, punctuating his blows with the fierce
@@ -2436,15 +2501,19 @@ THE LETTER TO THE SOUTH CAPITAL.
 
 When the priests of Hieizan read the letter of Miidera they were astonished and said: "How is this? A temple that is tributary to us writes that we are as tho two wings of a bird or the two wheels of a cart! This is strange indeed." And the made no reply. Moreover the Lay priest Chancellor asked the Tendai Zasshu Mei-un Dai-Sojo to calm the priests of Hieizan, and he hastened to the monastery and succeeded in keeping them quiet. Thus he also intimated to the Prince that his fate was yet uncertain. Beside this, by the order of the Nyudo, twenty thousand koku of Omi rice and three thousand bolts of silk of extra length from the North Country were given to Hieizan for the right of passing over its highways. This was distributed among the monks of the various peaks and valleys, but as it was done hastily, there were some priests who received too much, while others went empty-handed. Whose doing it was I know not, but someone scrawled up this lampoon:
 
-"The Yamahoshi's gown is short, He cannot cover what he ought;
+"The Yamahoshi's gown is short,
+He cannot cover what he ought;
 
-The shame he feels his friends to bilk For Nyudo Jokai's scanty silk."
+The shame he feels his friends to bilk
+For Nyudo Jokai's scanty silk."
 
 While some who had got none at all wrote,
 
-"The shame on us may lightly sit, For we have not received a bit.”
+"The shame on us may lightly sit,
+For we have not received a bit.”
 
-[p. 186] The letter that Miidera sent to Nara ran as follows:
+[p. 186]
+The letter that Miidera sent to Nara ran as follows:
 
 "A petition from Onjoji to Kofukuji to beg assistance that this monastery may not be destroyed.
 Know that the supreme excellence of Buddhism is to uphold the Monarchy; and the duration of the Throne therefore depends on the Law of Buddha. Now the Nyudo, the former Dajo Daijin, Taira-no-Ason Kiyomori Ko, whose priestly name is Jokai, does his will with the authority of the country and turns the government upside down, so that there is everywhere resentment and lamentation. And on the evening of the fifteenth day of this month the second son of the Ho-o hurriedly fled to our monastery to escape persecution, and though they have demanded repeatedly that we give him up, our priests unanimously refuse to do so, Therefore this Lay priest is collecting an army to enter our monastery, wishing to destroy at one time both Buddhism and the Monarchy. In ancient times in China, when the Emperor Bu-so in the era of Eisho attempted to destroy Buddhism by force of arms, the monks of Joryusen joined battle and repulsed him; if they thus upheld their rights against the monarch, how much more shall we not chastise this great rebel, this transgressor of the first of the Eight Disobediences[8]. Nara was the place where in unprecedented fashion the guiltless Kwampaku was banished. If we do not act now, at what
@@ -2559,7 +2628,8 @@ Then Gensammi Nyudo, turning to the West, put his hands together
 
 and repeated the Nembutsu ten times in a loud voice, after which he composed this sad stanza;
 
-"Like a fossil tree from which we gather-no-flowers Sad has been my life, fated-no-fruit to produce."
+"Like a fossil tree from which we gather-no-flowers
+Sad has been my life, fated-no-fruit to produce."
 
 And with these last words he thrust the point of his sword into his belly, and bowing his face to the ground pierced himself through and died. It was not a time when people usually make poems, but as he' had been extremely fond of this pastime from his youth up, so even at the hour of death he did not forget it. Choshichi Tonau took his head, and fastening stones to it sunk it in a deep part of the Ujigawa. Now though the Heike samurai had been strictly ordered to take the Takiguchi Kiou alive, yet he, after fighting with great bravery, being very severely wounded, at last cut himself open and died. Enman-in-no-Taiyu Genkaku, thinking that the Prince had by this time got far away, gripping his sword in one hand and his halberd in the other, cleft his way through the midst of the foe and leaping into the river, without relinquishing any of his arms, dived beneath the water and emerged safely on the other side. Then ascending to a high place he shouted with a loud voice: "Ho! how now, my lords of the Heike, see I have got thus far!" after which he returned to Miidera. Now Hida-no-kami Kageie, a veteran soldier, suspecting that the Prince would certainly attempt to flee to Nara under cover of the fighting, rode hard on his track with four or five hundred men in full armour, and as he expected, overtook him in front of the torii of Komyozan with his escort of about thirty horsemen. As the arrows flew like rain-no-one
 
@@ -2603,7 +2673,8 @@ NUE.
 
 Now this Gensammi Nyudo Yorimasa was the fifth generation from Settsu-no-kami Raiko, the grandson of Mikawanokami Yoritsuna and son of Hyogo-no-kami Nakamasa. At the time of the fight of Hogen he was on the side of the Imperial Army, but received-no-reward: also in the rebellion of Heiji he forsook all his kinsmen and fought on the same side, but his recompense was small. For long he only held the title of Daida Shugo or Guard of the Palace, and had not the privilege of entry to Court, but after he was old, he obtained the privilege by composing the following verse:
 
-"Standing far off outside as guard to the Holy of Holies How can I see the moon, hid in the shade of the trees?"
+"Standing far off outside as guard to the Holy of Holies
+How can I see the moon, hid in the shade of the trees?"
 
 For this he was granted the lower grade of the Upper Fourth rank, and so he remained for some time until, wishing to proceed to the Third Rank, he made another stanza, thus:
 
@@ -2745,7 +2816,8 @@ the left, Byakko on the right, Shujaku in front and Gembu behind." Therefore, ha
 peaceful security on the Imperial Domains. But now few wagons plough their way over the deserted roads, and but an occasional passer-by is to be seen in some lowly equipage. The houses of the city that formerly jostled each other for room are now daily becoming fewer and more ruinous; broken up and made into rafts they float down the Kamo and Katsuragawa, and the furniture and possessions of their owners are piled up on boats and brought down to Fukuhara.
 Ah ! how sad to see the Flower Capital thus turn into an expanse of rice fields. Who wrote them I know not, but these two stanzas were found affixed to a pillar of the deserted Palace.
 
-"Here for four hundred years has stood our loved city unchanging, When we regard it now-- Ah! what a desolate waste."
+"Here for four hundred years has stood our loved city unchanging,
+When we regard it now-- Ah! what a desolate waste."
 "Leaving Miyako behind, the city where flowers ever blossom,
 Now, on this wind swept shore[8|, what are the perils we face?"
 
@@ -2818,11 +2890,14 @@ Mono-ka-wa-no-kurando, after the first words of his poem.
 
 The three couplets of the lady and the Kurando run thus:
 
-Matsuyoi no fukeyuku kane no koe kikeba, Kaeru ashita no tori was mono ka wa.
+Matsuyoi no fukeyuku kane no koe kikeba,
+Kaeru ashita no tori was mono ka wa.
 
-Mono ka wa to kiki ga iikemu tori no ne no, Kesa shimo nado ka kanashikarurammu.
+Mono ka wa to kiki ga iikemu tori no ne no,
+Kesa shimo nado ka kanashikarurammu.
 
-Mataba koso fuke yuku kane no tsurakaramme Kaeru ashita no tori no ne zo uki.
+Mataba koso fuke yuku kane no tsurakaramme
+Kaeru ashita no tori no ne zo uki.
 
 CHAPTER IV.
 
@@ -2933,7 +3008,8 @@ These words passed unnoticed by Kei-ka, but the Emperor heard and understood, an
 CHAPTER VIII.
 THE AUSTERITIES OF MONGAKU.
 
-Now this Yoritomo had been spared and banished to Hiru-[p. 232]
+Now this Yoritomo had been spared and banished to Hiru-
+[p. 232]
 
 ga-kojima in Izu in the domain of Hojo on the twentieth day of the third month of the first year of Eiryaku only through the urgent pleading of the late Ike-no-zenni, when his father Sama-nokami Yoshitomo was executed in the twelfth month of the first year of Heiji for the rebellion that he made. He was at that time fourteen years of age, and having spent some twenty autumns in exile was now of mature years; and if one should wonder why he stirred up a revolt in this year, it was because of the exhortation of Mongaku Shonin of Takao.
 
@@ -3050,7 +3126,8 @@ This Satsuma-no-kami Tadanori was accustomed to pay visits to a certain lady, th
 
 To which Satsuma-no-kami replied:
 
-"Surely it is not meet to show such regret at our parting, Is not the road that I take that which my ancestor trod?"
+"Surely it is not meet to show such regret at our parting,
+Is not the road that I take that which my ancestor trod?"
 
 Thus referring no doubt to the expedition of his ancestor Taira Sadamori, who went down with Tawara Toda Hidesato to subdue the rebel Masakado. Formerly, when a General went forth to subdue an enemy of the Throne, he was received in audience and received a Sword of Commission. The Emperor used to proceed to the Shishinden, the Bodyguards taking up their position at the foot of the Throne, while the Courtiers of the Inner and Outer Council ranged themself in order as for a Festival of the second grade. Then the Commander-in-Chief and the Second in Command, according to the prescribed ceremony, would approach and receive the Sword. But as it was now difficult to follow the precedents of Shohei and Tenkyo by reason of their antiquity, in this case they followed the procedure of the time when Sanuki-no-kami Taira Masamori set out for the land of Izumo against the former Tsushima-no-kami Minamoto Yoshichika, and a Courtier's Bell only was given. This was put in a leather bag and carried after the General, hung round the neck of a retainer. In ancient times when a General went forth from the Capital to subdue the enemies of the Emperor, there were three things he had to forget: his family on the day when he received the Sword of Commission; his wife and children when he departed from the Capital; and himself when he engaged the enemy on the field of battle. So now doubtless the two Generals Koremori and Tadanori must have borne these three things in mind, ill fated as they were.
 
@@ -3098,9 +3175,11 @@ Then the provinces that were captured were assigned, Suruga to Ichijo-no-Jiro Ta
 
 written on the Heike leaders, Munemori the Commander in the Capital, and Gon-no-suke who lead their armies in the field, Heike being read 'Hiraya':
 
-"Hiraya naru Munemori ika ni sawagurammu Hashira to tanomu suke wo otoshite."
+"Hiraya naru Munemori ika ni sawagurammu
+Hashira to tanomu suke wo otoshite."
 
-"How will Munemori, the roof of the structure, be shaker, Now Gon-no-suke falls, pillar on whom he relied."
+"How will Munemori, the roof of the structure, be shaker,
+Now Gon-no-suke falls, pillar on whom he relied."
 
 and also:
 
@@ -3109,13 +3188,16 @@ Swifter the Ise Heishi scamper away in their flight."
 
 These two also deride Kazusa-no-kami Tadakiyo for leaving his armour behind him at the Fujikawa:
 
-"Fujikawa ni yoroi wa sutetsu sumisome no Koromo tada kiyo nochi no yo no tame."
-"Leaving his armour behind by the banks of the river of Fuji, Only remains the black gown meet for a happier re-birth."
+"Fujikawa ni yoroi wa sutetsu sumisome no
+Koromo tada kiyo nochi no yo no tame."
+"Leaving his armour behind by the banks of the river of Fuji,
+Only remains the black gown meet for a happier re-birth."
 "Tadakiyo wa nige no uma ni zo norite keru,
 
 Kazusa no shirigai kakete kai nashi.
 
-"Tadakiyo's grey steed has fled like the wind with his master, Nought in the hour of need Kazusa's crupper avails.
+"Tadakiyo's grey steed has fled like the wind with his master,
+Nought in the hour of need Kazusa's crupper avails.
 
 Note the wordplays on the different meanings of Heike */ 3% read “4 a one-storied house, and Munemori ”<##t, reading # roof. Suke means assistant or help, hence as a title, adjutant, Gon-nosuke=Assistant adjutant. In the third stanza Tadakiyo KAvif suggests { tada only and kiyo # + ‘only wearing.’ The reference is to the black robe of a priest, for Tadakiyo will have no more use for the
 
@@ -3507,7 +3589,8 @@ He was sixty-four years old this year. He cannot be said to have died of old age
 
 And so, as it must be, on the seventh day his funeral pyre was lighted at Otaki, and Enjitsu Hogen took his bones and brought them down to the province of Settsu, where they were deposited at Kyogashima. Thus though he wielded such great authority that his name was feared through the whole Empire, his body rose up in smoke to the sky of Kyoto, and his bones mingled with the sand of the shore.
 
-TRANSACTIONS OF THE
+TRANSACTIONS
+OF THE
 
 ASIATIC SOCIETY OF JAPAN
 
@@ -3515,7 +3598,8 @@ VOL XLIX.-PART I
 
 1921
 
-THE ASIATIC SOCIETY OF JAPAN, KEIOGUIKU, MITA, TOKYO
+THE ASIATIC SOCIETY OF JAPAN,
+KEIOGUIKU, MITA, TOKYO
 
 THE HEIKE MONOGATARI
 
@@ -3536,7 +3620,8 @@ The Book of Swords is another appendix found only in some MSS of the book, and i
 
 The stories of the origin of the name Nippon, and of the Sacred Seal, are interesting examples of that combination called Rydbu Shinto. Another object was to show that the sword that was lost in the sea at the drowning of the Emperor Antoku was not the real Sacred Sword, but a copy, which deceived the Dragon King of the waters as well as the Heike. The Sea Deity, who has usually distinct Buddhist characteristics, is here identified with the Orochi in whose tail the Sacred Sword was found. The derivation of place-names from various mythological incidents found in this book is curiously reminiscent of Old Testament methods. The author seems to regard the Sacred Treasures as the Urim and Thummim or Tablets of Destiny of his country.
 
-The list of Sanskrit and Chinese words is added as a further [p.]]
+The list of Sanskrit and Chinese words is added as a further
+[p.]]
 explanation of the Japanese equivalents used in the text, and to show the direction in which the
 
 literature of the Kamakura age borrowed from these sources. Eitel's Chin. Sansk. Dictionary and g ry
@@ -3642,7 +3727,8 @@ Immediately His Majesty, understanding the reference, added the second line of t
 
 So he brought him up as his own child. The Emperor happening to hear that the baby cried very much at night made another stanza, and sent it to Tadamori.
 
-"If he cries at night you have only to get up and nurse him, In the future age, pure and successful he'll shine."
+"If he cries at night you have only to get up and nurse him,
+In the future age, pure and successful he'll shine."
 
 Whereupon they gave him the name Kiyomori or Pure Success.
 
@@ -3712,7 +3798,8 @@ When it was reported at Hieizan that their temples were in danger of being attac
 
 On the twentieth day an Imperial Envoy was sent to the twenty-two shrines round the Capital; this was on account of the famine and pestilence. On the twenty-fourth day of the fifth month the era was changed to Ju-ei, and on the same, day an investiture of officials was held, at which Jo-no-Shiro Sukemochi of Echigo was made Echigo-no-kami. After the death of his elder brother Sukenaga he rather wished to avoid the ill-omened honour, but as it was the Imperial Order there as nothing to be done. He then changed his name to Nagamochi.
 
-So on the second day of the ninth month Jo-no-Shiro [p.17]
+So on the second day of the ninth month Jo-no-Shiro
+[p.17]
 
 Nagaimochi assembled the men of Echigo, Dewa and Aizu, about forty thousand horsemen, and went forth to the province of Shinano to attack Kiso. On the ninth day he pitched his camp at Yokotagawara in that Province, and Kiso, who had been lying in the fortress of Yoda, issued out with three thousand horse and rode to meet him. Now the Genji of Shinano, by the stratagem of Inoue-no-Kuro Mitsumori, divided two thousand of their men into seven parties, each bearing a red flag, the colour of the Heike, and when the warriors of Echigo saw these emerging over the rocks and winding out of the defiles they set up a shout of joy, thinking that many were for their side in this province also. But as the different bands approached, at a given signal the whole seven drew together into one, and, throwing away their red banners, suddenly replaced them with white ones and advanced to the onset. When the men of Echigo saw this manoeuvre panic seized them and they cried out; " Ah ! we have been deceived! The enemy swarms everywhere! We shall be surrounded!" And thus thrown into confusion they were driven into the river and stampeded into deep gorges, so that most of them perished, and but few survived. Jo-no-Shiro, when his most redoubtable champions Yama-no-Taro of Echigo and Jotanbo of Aizu, on whom he especially relied, had been slain, and himself badly wounded, escaped with his bare life and fled back to his province by way of the river. When he reached Echigo he at once sent messengers to Kyoto to inform the Heike of his. mishap, but they carelessly paid no heed. On the sixteenth day Munemori-no-Kyo was again appointed Dai-nagon, and on the third day of the tenth month he became Nai-daijin. On the seventh day of the same month he proceeded to the Palace to offer thanks attended by a brilliant train, including twelve Court Nobles headed by Kwazan-in Chunagon, and sixteen of lesser rank led by Kurando-no-To Chikamune. Among them there were four of the rank of Chunagon and three of that of Sammi Chujo. So, though the Genji of the north and west
 
@@ -3723,7 +3810,8 @@ There was a precedent for this, for the Emperor Toba made a like visit at the ag
 
 NOTES: VOLUME VI.
 
-[1] Hatsune. Kiku tabi ni mezurashikereba hototogisu Itsumo hatsune no kokochi koso tsure.
+[1] Hatsune. Kiku tabi ni mezurashikereba hototogisu
+Itsumo hatsune no kokochi koso tsure.
 
 [2] Mu. First syllable of #€[4] mugen, without intermission.
 
@@ -3762,7 +3850,8 @@ and maidens, and Butei of Kan despatched a magician, if happly they might find i
 
 Then Tsunemasa, respectfully approaching the Myojin, the deity of the place, prayed thus; "O thou goddess Benzaiten, who wert known of old under the title of Nyorai, and dost deign to manifest thyself here in a spiritual body as a saviour; for though we may address thee by the names of Myo-on-ten and Benzai-ten, yet in this place thou art united in one body to save mankind; grant, we beseech thee, the petitions and desires that we offer before thee." And as he was still kneeling before the shrine the dusk fell over the lake, and the waiting moon rose over the water so that it turned into silver, and the white beams bathed the steps of the shrine with light. Then the priest who lived there, knowing Tsunemasa's skill in music, brought him a biwa, and he played and sang the melodies called Jogen and Sekijo, so that the liquid notes rang clear through the silent shrine. So exquisite it was that the Myojin could not restrain her emotion, but. appeared over the shoulder of Tsunemasa as he played, in the form of a white dragon. Tsunemasa, overcome by reverential awe, laid aside his biwa and composed the stanza;
 
-"Lo ! a manifest sign that my humble prayer will be answered, Since from tire depth of the waves, awful the goddess appears."
+"Lo ! a manifest sign that my humble prayer will be answered,
+Since from tire depth of the waves, awful the goddess appears."
 
 And so, not doubting that the enemies of the Throne would soon be subdued and the insurgents put to flight, he embarked in the boat and returned to the mainland in great joy
 
@@ -3934,7 +4023,8 @@ Then, as Onjoji could not protect him, he sought to gain the South Capital, and 
 
 There with but three thousand men behind me I routed and destroyed that mighty host, and the fame of my victory spread everywhere in the land. At this the Heike sent a great army of a hundred thousand horsemen into the North Country, and in Echizen and Kaga, at Tonami, Kurosaka, Shiozaka and Shinohara many battles were fought. "Wrapping up my plans in a curtain I won my victories in a stone's throw" as it is said. Whenever I struck the foe gave way, and whenever I attacked he was always defeated. As the blasts of autumn level the reeds, and as the winter hoar-frosts wither the grasses, so they gave way before my onset. Such victories were not gained by my power, but were due to the aid of the gods and Buddhas. Now that the Heike armies have been thus defeated, I intend to advance upon the Capital, and in order to enter into its streets I must pass beneath the foot of your Holy Mountain; but as yet I am in doubt which side you favour, whether you incline to the Heike or will help the Genji. If you are in league with that evil faction then surely I must do battle with your temples, and in that case the destruction of Hieizan will follow without delay. Ah, the pity of it! Because the Heike leave caused great grief to the heart of the Emperor, and have made the Law of Buddha of no account, I have raised up a loyal army to subdue their evil ways, and now how painful will it be if I must fight an unlooked for battle with the three thousand priests of Hieizan. If, from respect to Yakushi Nyorai and to the god of Hiyoshi I should hesitate to advance, I shall be culpable as a negligent subject of the Emperor and a disgrace to the warrior caste. Thus in this state of uncertainty I await your esteemed communication, O most reverend brethren of the Tendai sect; and I beseech you, for the sake of the gods and Buddhas, of the Throne and of the Country, that you make cause with the Genji and punish these rebels, that we may all rejoice in the beneficent rule of our Sovereign, and the abundance of his gracious favour.
 
-I thus address you in all respect. The tenth day of the [p.43]
+I thus address you in all respect. The tenth day of the
+[p.43]
 
 sixth month of the second year of Ju-ei. Minamoto Yoshinaka, to the Venerable E kobo Risshi.
 
@@ -3981,7 +4071,8 @@ When the Zasshi of Hieizan received this latter he was deeply grieved, and did n
 
 Gongen, after which he showed it to them. On his opening the petition, this verse, which he had not noticed before, fell out of it:
 
-Tairaka ni hana saku yado mo toshi fureba, Nishi ye katamuku tsuki to koso mire.
+Tairaka ni hana saku yado mo toshi fureba,
+Nishi ye katamuku tsuki to koso mire.
 
 "Peaceful the years we have passed in this spot where tire flowers ever blossom,
 
@@ -4033,7 +4124,8 @@ such was the flurry and excitement that many of them were left behind. His Majes
 
 Thus the dawn began to break on the twenty fifth day of the seventh month; the light of the stars faded out, and the clouds spread shelving over the eastern hills as the cocks crowed clamourously. Of such a departure from the Capital as this they had never even dreamed, though, when they thought of it, the rash and has y change of the capital the year before seemed like a precedent. The Sessho also followed the Imperial train, and when they came to Shichijs Omiya a beautiful youth with bound up hair was seen to speed along in front of the Imperial Car. On the left sleeve of his dress were the characters 'Haru-no-hi ' or ‘Spring day’; and as these two characters are also read 'Kasuga', it seemed to them that Kasuga Daimyojin, the Divine Guardian of the Hosso Sect had come to protect the descendant 9f Fujiwara Kamatari the great founder of his shrine. As they were giving thanks for this supernatural aid, it seemed that the divine youth spoke the following verse:
 
-"Ika ni sen Fuji no Uraha no kare yuku wo, Tada haru no hi ni makasetara nan,"
+"Ika ni sen Fuji no Uraha no kare yuku wo,
+Tada haru no hi ni makasetara nan,"
 
 "Though we cannot prevent the leaves of the Fuji from fading,
 Let then fade at any will, in the bright sunshine
@@ -4103,7 +4195,8 @@ Overcome by his melancholy thoughts, Shunsei controlled his feelings with diffic
 
 In after days, when the Empire was once more at peace, an Imperial Order was issued to make an Anthology called the Senzai-shti and Shunsei remembered the request of Tadanori and his conversation, but though there were many verses worthy of immortality in the scroll that he had written, as at that time he and all the Heike had been declared to be rebels against the Throne, all that he could do for the memory of his unhappy disciple was to include one of them under the title of "A flower of my native land," by "An unknown author." The stanza runs thus:
 
-"Though desolation has stricken the City of rippling wavelets, Still does the cherry tree put forth its blossoms of yore."
+"Though desolation has stricken the City of rippling wavelets,
+Still does the cherry tree put forth its blossoms of yore."
 
 CHAPTER XVI.
 DEPARTURE OF TSUNEMASA FROM KYOTO.
@@ -4133,7 +4226,8 @@ was so loath to part with him that he went to see him off as far as the banks of
 
 To which Tsunemasa made reply:
 
-"In this passing world, each night that we lie down to slumber Is as a traveller goes farther and farther away."
+"In this passing world, each night that we lie down to slumber
+Is as a traveller goes farther and farther away."
 
 Then his samurai, who had been waiting in groups here and there, unfurled their red banners and formed into a company of about a hundred horsemen in all, and as he took his place at their head they all whipped up their horses and galloped on after the Imperial Procession.
 
@@ -4224,7 +4318,8 @@ myriads of horsemen; to-day they weigh anchor on the western sea with but seven 
 
 has become as it were beyond the clouds. Even thoughts of their far off home did but cause fresh tears, the one thing that seemed to have no end. When they saw a flock of white seabirds swooping over the waves, they remembered the question of Arihara-no-Narihira that he asked at the Sumida river, and the beloved name Miyako-dori, or Bird of Miyako, held a melancholy interest for them. It was on the twenty fifth day of the seventh month of the second year of Ju-ei that the Heike fled from the Capital.
 
-VOLUME VIII CHAPTER I.
+VOLUME VIII
+CHAPTER I.
 
 On the twenty fourth day of the seventh month of the second year of Ju ei at midnight, the H6-6, accompanied only by Uma no kami Suketoki, the son of Azechi no Dainagon Sukekata no Kyé, fled secretly from the Palace and escaped to Kurama; but as the priests of the temple thought it was rather too near to the Capital to be safe, he again removed, and, after braving the hard and dangerous path over the mountains by Shino no mine and Yaku6 saka, he arrived at the small temple of Jakujo bo at Gedatsu dani at Yokogawa. When the priests of Hieizan heard of this, they pressed him to proceed to the Hall of the Eastern Pagoda of Enryakuji, so His Majesty took up his abode at Minamidani Enyi-bé, which was forthwith designated the Imperial Palace, and strictly guarded by their monks and samurai. Thus the H6-6 fled from his Palace and went to Hieizan, and the Emperor left the Palace of the Phoenix Gate for the Western Ocean, while the Sessh6 took refuge in the recesses of Yoshino, and the Imperial Ladies concealed themselves at Hachiman, Kamo, Saga, and Uzumasa, and other remote places in the hills to the east and west of the city. As the Heike had fled and the Genji had not yet entered, the Capital was thus without a Lord, a thing that had never been known from the beginning of time. In the book of the Prophecies of Shotoku Taishi, wonderful to relate, these things are written.
 
@@ -4278,7 +4373,8 @@ On the tenth day Kiso Yoshinaka was appointed Sama-on-kami, and was presented wi
 
 On the seventeenth day the Heike reached Dazaifu in the district of Mikasa of the province of Chikuzen. Kikuchi-no-Jiro Takanao, who had gone down with them from the Capital, now, under the pretext of going on in front to open the barrier at Otsuyama, crossed over the province of Higo and retired into his own stronghold, from which he did not come forth in space of repeated injunctions. Beside this, of all the men of the two. islands of Kyishti who were bidden to join the Heike, not one appeared with the exception of Okura Tanenao of Iwado. On the eighteenth day the Heike arrived at Anrakuji, where the Courtiers spent the whole night in composing poems and Renga. On this occasion Hon-sammi Chujé Shigehira made a verse that brought tears to the eyes of all:
 
-" One of the gods* once knew the longing we feel for Miyako, Parted like us from the land where for so long lie had dwell."
+" One of the gods* once knew the longing we feel for Miyako,
+Parted like us from the land where for so long lie had dwell."
 
 On the twentieth day, by an Imperial Edict of the H6-6, the Fourth Prince was proclaimed Emperor in the Kan-in Palace. The Sessh6 remained as before, for Motomichi continued in office, and the Chiefs of Departments and Kurando also returned to their posts. The milk nurse of the Third Prince shed tears of regret, but it was of no avail.
 
@@ -4336,7 +4432,9 @@ sleeves were wet with tears, so hard to endure was this rough journey in the dre
 
 " Those with whom last year we viewed the moon at Miyako
 - . ig ‘, "
-On this self-same night, fondly are thinking of us, " This is the moon that last year we gazed at together, beloved Recollections of you hover about me to-night."
+On this self-same night, fondly are thinking of us,
+" This is the moon that last year we gazed at together, beloved
+Recollections of you hover about me to-night."
 " Here the dew never dries on these sad fields of our exile.
 On what undreamed of shore come we to gaze on the moon."
 
@@ -4787,7 +4885,8 @@ Being surrounded by a band of two hundred men under Heihachi hydye Tamehisa, one
 
 prisoner Nuta-no-Jiro.
 
-Ama no Rokuré Tadahisa of the province of Awa also [p.131]
+Ama no Rokuré Tadahisa of the province of Awa also
+[p.131]
 
 rebelled and went over to the Genji, setting sail for the Capital with two large warships fully loaded with men and provisions. As soon as this came to the ears of Noto-no-kami in Fukuhara he set off in pursuit with many small and swift ships, and overtook Tadahisa off Nishinomiya.
 Ordering his men to let none escape, he attacked them fiercely, but Tadahisa, fearing destruction, fled to Fukehi in Izumi. Then Sonobe-no-Hydye Tadayasu, who was not well disposed to the Heike, when he heard that Ama-no-Rokuré had been thus roughly handled by Noritsune and was in Fukehi, went thither and joined him with a hundred horsemen, and the two allies built a fortress there to resist attacks. Noritsune soon assaulted it, however, so seeing no chance of stemming his vehement onset, they made their escape to Miyako, leaving a hundred and thirty of their followers behind, whose heads were duly taken and sent to Fukuhara
@@ -4940,7 +5039,8 @@ Pp. 147
 
 hold and had died within it." That the two brothers Kawara have fallen is indeed a dire loss for the Kisaichi clan ", said Kajiwara, " but the time is now ripe for the attack, so let us advance," So the five hundred men under Kajiwara swept forward to the defences to fight their way into the stronghold. Then Kajiwara Heizo, seeing that his second son Heiji had already far outstripped his men, sent a retainer after him saying :" Those who ride on so that their men cannot follow will be held culpable. It is the order of the Commander." When this was communicated to Heiji he drew in his horse a space while he made the following verse
 
-"If the warrior's bow be once well bent for the arrow, Who is the foolish wight who will unbend it again? "
+"If the warrior's bow be once well bent for the arrow,
+Who is the foolish wight who will unbend it again? "
 
 After which he rode on again, shouting loudly. '" See that Heiji is not killed ! After him, all of you!
 "cried his father, as, with his eldest son Genda and his third son Saburo, he led his force in a charge into the Heike ranks, where, cutting and slashing in all directions they bowed a way for themselves, and then turned and as quickly withdrew. His son Genda, however, did not emerge with the rest, and in answer to his father's question the retainers declared that they had not seen him for some time, and imagined him to have penetrated too deeply, so that he had been surrounded and slain." Ah!" exclaimed Heiz6, bursting into tears, " it was to save my son that I made this charge, and now to think that Genda is dead and I, his father, am still alive! Back again!
@@ -5009,7 +5109,8 @@ scattered and fled in all directions, leaving their leader to his fate. But Sats
 
 Not doubting that he had taken the head of a noble foe, but quite unaware who he might be, he was searching his armour when he came across a piece of paper fastened to his quiver, on which was written a verse with this title; " The Traveller's Host, a Flower."
 
-" Seeking where I may lodge a on my weary way, in the evening Under a tree I lie; now is any host but a flower."
+" Seeking where I may lodge a on my weary way, in the evening
+Under a tree I lie; now is any host but a flower."
 
 Wherefore he knew that it could be none but Satsuma-no-kami.
 
@@ -5141,11 +5242,13 @@ hard-hearted, I am very delighted....... "it began, and when she had read it thr
 
 " Like is my love to a bridge that is built of the
 
-slippery pine-logs, If you trample it down, surely my sleeves will be wet."
+slippery pine-logs,
+If you trample it down, surely my sleeves will be wet."
 
 " This is a very strong letter", said the Princess, " and I fear, if, you are too hard-hearted, this love may turn into hate. Ono-no-Komachi was famous for her beauty, but she did not know what pity was, and so in time everyone came to hate her. So, though loved by many, her stony heart in the end brought her to such a sorry plight that she had not even the wherewithal to keep off the wind and rain, and was driven to live like a vagrant in the open fields with nothing but the moon and stars to gaze at through her tear-dimmed eyes. At any rate an answer must be sent to this letter." And the Princess called for her ink-stone and wrote a reply with her own august hand.
 
-" If the bridge of logs on which he relies be down-trodden, Will nod size who breaks it certainly fall in the stream? "
+" If the bridge of logs on which he relies be down-trodden,
+Will nod size who breaks it certainly fall in the stream? "
 
 Love smoulders in the bosom like the smoke of Fuji, and the tears that moisten the sleeve are like the waves of Kiyomigaseki ; so in the end Michimori obtained this lovely lady,
 
@@ -5187,7 +5290,8 @@ Sammi-no-Chij6 too was equally tormented by anxious' thoughts: " Alas" he mused,
 
 children to look after must be a greater trial still. How much would I wish to have you all here together with me, but, though I can endure it, it would be a cruel place for you." in this wise he wrote, and among many other things was this verse
 
-" These sad thoughts I indite-like sea-weed gathered together, As a memento of me, should we meet never again."
+" These sad thoughts I indite-like sea-weed gathered together,
+As a memento of me, should we meet never again."
 
 "] fear you must find your days very tedious at present ", he wrote to his children," but I
 
@@ -5225,7 +5329,8 @@ Presently, however, they began to talk of past and present affairs, and then the
 with her own hands, and immediately tearing it open, read all that he had written to her of how he had been captured in the West, and was now living in uncertainty of his life from day to day.
 In the letter he had inserted these lines:
 
-" Though in a river of tears my name is sunk and dishonoured, Happy yet should I be, if I could meet you again."
+" Though in a river of tears my name is sunk and dishonoured,
+Happy yet should I be, if I could meet you again."
 
 When she read this the lady could bear no more, but folded her face in her robe and sank down weeping. After a while, however, as time was pressing, Tomotoki requested that she give him an answer to take back, and so, weeping bitterly, she wrote how lonely and sad she had been for the last two years while she had heard nothing from him, and with the letter she sent this verse:
 
@@ -5237,11 +5342,13 @@ Tomotoki took it and returned, and as before he was stopped by the guard, who de
 
 mansion he ran out to her, and exclaiming; " Do not alight or the guards will see you!" he drew the curtains of the car, and the two continued sitting there for a long time, hand in hand and with their faces pressed together, speaking no word and doing nought but weep. After a while Shigehira restrained his emotion and said: "When I went down to the Western Provinces I wished to see you again, but owing to the confusion of those days I had no one to send, and after that I greatly wished to send you a letter and to hear from you in return, but the hardships of our homeless life, and the perils of war both by night and day left me no leisure; and that I have suffered myself to be captured alive and brought up to the Capital - it was only that I might be able to see you once more." And he covered his face again and wept. How melancholy to think of their mutual sorrow! Thus the time passed and it began to grow late, whereupon the warders appeared again and urged the return of the lady, as the streets might be perilous after dark, so the Chijo was fain to let her go, but as her car was about to depart he caught her by the sleeve and extemporized these lines:
 
-" Now, let try fleeting life like this our -meeting be ended, Never more shall we meet, this is the last time on earth."
+" Now, let try fleeting life like this our -meeting be ended,
+Never more shall we meet, this is the last time on earth."
 
 To which the lady immediately responded :
 
-" Though it we bid adieu ere long to this fleeting existence, I may have gone before, ere my beloved expires."
+" Though it we bid adieu ere long to this fleeting existence,
+I may have gone before, ere my beloved expires."
 
 So she returned to the Palace and afterwards, as the warders did not allow them to meet again, they exchanged letters from time to time. Now this lady was the daughter of Mimbu-no-Ky6 Nyiado Shinhan, and was extremely beautiful, beside being of a most loving disposition, and when she heard that the Chijé had been handed over to Nara and executed, she straightway became a nun, cutting off her hair and putting on black robes, to pray for his happy rebirth in the after life.
 
@@ -5345,7 +5452,8 @@ Since I can call it he me never again in this life."
 
 After a while the Chijo summoned Kajiwara and enquired of him: " Who is the author of that verse? It must be a person of some elegance."" Perhaps your lordship does not know ", replied Kagetoki, " but this lady is one who was greatly beloved by the Daijin Munemori when he was Governor of this province, and was summoned to Miyake, by him, but as she had left an old mother in this place, she was always asking permission of him to return, which he would not grant; and in the early part of the third month she made this well-known stanza and sent it to him:
 
-"Sad though I feel to miss the beauties of spring in Miyako, In my loved Eastern land haply the flowers may fall."
+"Sad though I feel to miss the beauties of spring in Miyako,
+In my loved Eastern land haply the flowers may fall."
 
 [p. 189]
 
@@ -5356,7 +5464,8 @@ Verily the only abiding thing was tears! His mother the Nii Dono and his wife Da
 
 When they came to Sayo-no-Nakayama and thought that they had to pass over it, they felt the more grieved, and again their sleeves were wet. Utsu-no-Yamabe, with its ivied Path, though it depresses them is passed too, and they go on throgh Tegoshi, when afar off to the north a snowclad peak appears, and on asking, the Chijo is told it is called Kai-no-Shirane, the white peak of the province of Kai. Repressing his tears he makes this verse:
 
-" Little reck I of life indeed, but to-day for the first time Clear before my eyes looms the White Peak of Reward."*
+" Little reck I of life indeed, but to-day for the first time
+Clear before my eyes looms the White Peak of Reward."*
 
 Passing by Kiyomi-ga-seki they entered the plain at the foot of Mount Fuji: on the north lay the steep green slope of the mountain with its pine-trees rustling in the breeze, and on the south lay the wide expanse of blue sea with its waves for ever rolling up on the shore. They then passed over Ashigara-Yama, the Mydjin of which place is recorded to have made this verse concerning his wife: " If you love, your body
 
@@ -5580,7 +5689,8 @@ children joined the voices of their lamentation to hers. Then the lady who was m
 
 Now after the Heike had crossed over to Yashima, they heard that a force of many tens of thousands of horsemen had arrived at the Capital from the East Country to advance against them, and moreover that the parties of Usuki, Hetsuki and Matsuura had banded together and were about to cross front Kyiishi to attack them. And as these various rumours cache to their ears they could not help being dispirited and discouraged ; and all the Court Ladies, from the Consort of the late Emperor, Kenreimon-in, the Mother of the late Emperor, and the Nii Dono downwards mourned and lamented together, wondering what fresh evil tidings they would have to hear, or what new adversities they would have to meet, And seeing that so many of the Nobles
 
-had been killed [p. 215]
+had been killed
+[p. 215]
 
 and more than half of the best of the retainers also lost at Ichi-no-tani, Awa-no-Mimbu Shigeyoshi and his brother and the other men of Shikoku remarked how their strength had lessened, but still they thought they would be safe trusting to the mountains and the sea. On the
 
@@ -5814,7 +5924,8 @@ to this country to destroy the Heike, and the day before yesterday he arrived at
 life. As for the others, some have committed suicide and some have thrown themselves into the waves. This morning at the bay of Shido all who remained were killed or taken, and among them your father Awa-no-Mimbu Dono was taken prisoner. He was entrusted to my charge, and all last night he was lamenting and saying "Alas, my son Dennai Saemon Noriyoshi never dreams of this, and to-morrow he will give battle and be killed; " and so I took pity on him and have come thus far to bring you tidings. Why need you then fight with us and die ? For if you will lay down your arms and surrender, you will be able to see your father once again. The matter is in your power to decide." When he heard this, Dennai Saemon said "What you have told me is just what I have already heard." And so he laid down his arms and surrendered. And as their commander thus yielded, his three thousand soldiers also gave up their arms and surrendered without more ado to Yoshimori and his sixteen men. So Yoshimori brought Dennai Saemon to Yoshitsune and told him all that he had done. "Your plan is not a new one," said the Hogwan, "but it is most admirable." and he bade them give Dennai Saemon his weapons and hand him over to Ise Saburo.
 He then asked the soldiers what their intentions might be, whereupon they replied: "We are men of distant provinces, and do not care for anyone in particular, but are ready to follow any master who will pacify the country and rule it." So the Hégwan, thinking these sentiments very proper, added the whole three thousand to his own force.
 
-Now on the same day, the twenty second, at the Hour [p. 242]
+Now on the same day, the twenty second, at the Hour
+[p. 242]
 
 of the Dragon (8 a.m.), the other two hundred ships that had remained behind at Watanabe and Fukushirna arrived at the shore of Yashima under the command of Kajiwara, only to find that the whole of Shikoku had been conquered by Kurd Hégwan, and that there was nothing left for them to do. "We are like “iris on the sixth day, or flowers after a service, or an agreement after a battle; " they said laughing.
 
@@ -6056,7 +6167,8 @@ KOSHIGOE.
 
 On the seventh day of the fifth month of the second year of Gen-ryaku Kuré Taiyi-no-Hodgwan Yoshitsune set out from the Capital with the Daijin Munemori and his son. When they came to Awata-guchi, the Palace was far away among the clouds, and when he beheld the clear streams of the barrier at Ausaka, the Daijin, weeping bitterly, composed this verse:
 
-" Here today by this spring .T look any last on Miyako, Grant that once more any face mirror itself in its wave."
+" Here today by this spring .T look any last on Miyako,
+Grant that once more any face mirror itself in its wave."
 
 Yoshitsune, noticing how sad and despondent was Munemori, with his accustomed kindness tried to cheer him." I pray you, if it be possible, save my life." entreated the Daijin. " Anyhow I do not consider your life in any danger," replied the Hogwan, " but if it were, I would claim it as a reward of my merit in this campaign. Perchance however, you will be banish-
 
@@ -6153,7 +6265,8 @@ nothing more that I have to live for. I had thought to shave my head here and le
 state. Only in the hope of seeing you have I lived so long, and now this is to be last time." And as they spoke of things both past and present tears were the only thing that seemed to have no end.
 " As you look so languid, will you not change your garments," she said, producing a wadded silk under garment and a white kariginu. So the Chij6 put them on, and giving her those that he had just taken off, said: "Keep these too as a memento of me." "" Not only that," replied the lady, but I pray you write me at least a line, that I may treasure it till the end of my life; and she brought him an inkstone. So the Chij6, weeping bitterly, took a brush and wrote these lines:
 
-" Laying aside this robe I leave it here as a keepsake, Wet as it is with my tears, pent in my bosom till now."
+" Laying aside this robe I leave it here as a keepsake,
+Wet as it is with my tears, pent in my bosom till now."
 
 And the lady also wrote this verse:
 
@@ -6241,7 +6354,8 @@ tionship, did all he could for him, but it was of no avail, and so he was banish
 
 start out from the Capital he knew so well, looking back longingly at the Court as he began his journey to the Northern Provinces, of which as yet he knew but the name. And so he went on past Shiga and Karasaki, the bay of Mano and the beach of Katada ; and here the Dainagon with tears in his eyes composed these lines ;
 
-" Hardly again shall I see them casting the nets at Katata, Dripping with shining drops, like to the tears in my eyes."
+" Hardly again shall I see them casting the nets at Katata,
+Dripping with shining drops, like to the tears in my eyes."
 
 Yesterday tossing in a small boat on the waves of the Western Sea with his load of anguish and resentment, today, buried under the snows of the North Country, his sorrow at parting piling up high as the clouds of his native Capital.
 
@@ -6479,7 +6593,8 @@ remind her of the beloved past, this orange tree in blossom by the eaves, that t
 
 again to her ears, this ancient verse came into her mind, and she wrote it on the lid of her inkstone :
 
-" Hark ! the cuckoo seeks the fragrant scent of the orange, Where are those that I loved P Whither, departed?
+" Hark ! the cuckoo seeks the fragrant scent of the orange,
+Where are those that I loved P Whither, departed?
 
 he cries."
 
@@ -6622,7 +6737,8 @@ page 323
 
 Moreover Tokudaiji-no-Sadaisho Sanesada Ko, one of the Courtiers who accompanied the Ho-o, also wrote these lines on one of the posts of the cell :
 
-" Once our Sovereign's face shone forth as clear as the moon-beams, But in the mountain vale, hid is the light of the moon."
+" Once our Sovereign's face shone forth as clear as the moon-beams,
+But in the mountain vale, hid is the light of the moon."
 
 And while the former Empress was weeping and meditating on the past and the future with pain mixed with pleasure, the cry of the mountain cuckoo sounded twice or thrice as the bird flew by, and suggested to her these lines :
 
@@ -6791,7 +6907,8 @@ Therefore was a messenger sent from the Court to Kamakura to complain of all the
 
 thousand horsemen under the command of his two brothers Kaba-no-Kwanja Noriyori and Kurono-Kwanja Yoshitsune. On the twentieth day of the first month of the first year of Gen-ryaku they entered the Capital, when Kiso Sama-no-kami was defeated and driven out, and his head was taken at Awazu in Otsu. Then, when they were about to press on to Ichi-no-ani in Settsu to destroy the Heike, Tanso the Bett6 of Kumano came to the Capital. Now concerning him, it had come to pass that the five sons that the Betts Kydshin had were appointed each to one of the shrines of Kumano, to Hongi, Shingi, Nachi, Wakada and Tanabe, and the one who was the most distinguished was to succed him as Bett6 according to his command which he left behind; and since Tanso of Tanabe was the greatest of them all he was chosen to become Bett6 after his father. And Tanso spoke saying; " The Genji are my maternal relations, and I am rejoiced to see them gain the supremacy, moreover with Yoritomo I am on terms of friendship, and I hear that he has sent down his brother as his representative to smite Kiso and to overthrow the Heike ; therefore will I bring forth the ancestral sword of the Genji, that was first called Hiza-maru and then Kumo-kiri, and which is now known as Hoe-maru, which Kydshin received from Minamoto Tameyoshi and laid up before the Gongen, and restore it to the Genji that they may with it subdue the Heike." So he received the sword from the Gongen and went up to the Capital and presented it to Kurd Yoshitsune, who rejoiced beyond measure and gave it the name of Usu-midori or Light-green. And this was because it came forth from the spring mountains of Kumano ; for in summer the hills of that place are of a deep-green colour, but in spring they are light green: And from the time that he possessed this sword the men of the San-in and San-y6 districts and the warriors of the Nankai-do and Sankai-do, who had up till this time been on the side of the Heike, renounced their allegiance and came over to the Genji.
 
-Then on the third day of the second month the Genji went [p. 342]
+Then on the third day of the second month the Genji went
+[p. 342]
 
 forth from the Capital and marched to Ichi-no-tani, and there the army was divided into two parts, and Noriyori with fifty thousand horsemen advanced into Settsu, while the reserve under Yoshitsune set out from Mikusayama. From the hour of the Hare (6 p.m.) until the hour of the Snake (10 a.m.) of the seventh day both armies fought fiercely with one accord, and victory rested with the Genji, the Heike fleeing as best they might. Their Commander Echizen-no-Sammi Michimori and eight others of their nobles were slain, and on the thirteenth day their heads were carried through the streets of the Capital and fixed on the gibbet. As a reward for their success in this battle, on the sixth day of the eighth month Kurd Onzéshi became Saemon-no-kami, and soon afterwards by a special Edict of the H6-6 he was promoted to Go-i-no-J6, being known as Taiyu Hogwan, while Kaba no-Onzoéshi was made Mikawa-no-kami. On the eleventh day of the
 
@@ -6829,7 +6946,8 @@ With regard to the Sacred sword, it appears that there were two Divine Blades ha
 Ame-no-haha- kiri-no-tsurugi was formerly called Totsuka-no-tsurugi, or the Ten-handbreadth sword, but after the slaying of the great serpent it was re named Ame-no-haha- kiri-no-tsurugi.
 This was because the serpent's tail was called ‘haha.' It was also called 'orochi.' And this sword was afterwards deposited in the shrine of Iso-no-kami-furu in the province of Yamato. In ancient days, when Susa-no-o-no-Mikoto resided in the province of Izumo, a great serpent lived in the mountains about the upper waters of the River Hi in that province, and it had eight heads and tails, and its eight tails filled eight valleys. Its eyes were like the sun and moon, and on its back
 
-moss grew, and all [p. 346]
+moss grew, and all
+[p. 346]
 
 manner of trees and herbs sprouted. Year by year it swallowed up men, so that children mourned their swallowed parents and parents lamented for their swallowed children, and from the villages on the south and north the sound of wailing went up continually. So the whole population of the land was destroyed, and two Mountain Deities, Te-nazu-chi and his wife Ashi-nazu-chi alone were left. They had an only daughter named Inada-hime, aged eight, and placing her between them they mourned and wept without ceasing. Susa-no-o-no-Mikoto felt compassion for them and asked what the matter was, whereupon the Deity Te nazu-chi answered and said: We weep for our dearly loved only daughter Inada-hime, who will be devoured this night by the eight forked serpent." Will you give the maiden to me if I slay the serpent ?" answered he, taking pity on them. Then Te-nazu- chi and Ashi-na-zuchi rejoiced greatly and replied; " If you will kill the great serpent we will gladly give you our daughter." Then the Deity made a plan to slay the great serpent. Making up a lofty bed, he dressed Inada-hime in splendid attire and sticking a Yuzutsuma comb in her hair, stood her thereon. On all four sides he kindled fires around it, and beyond the fires he placed jars full of sake on eight sides. At midnight came the eight forked serpent to devour Inada-hime, and saw her on top of the bed, but as the fires were burning all round her he could not approach. Then, as he stood gazing at her, he saw her reflexion cast into the jars of sake, and in great jubilation he thrust all his eight heads into the eight jars and drank hard and long, after which, overcome by his load of liquor, he sank down prostrate and oblivious of all about him. Then the Deity drew his sword and hewed him to pieces, but when he came to the tails his sword was stopped by something. Looking in surprise he saw that the edge of the sword was turned, and when he tore the tail open, behold! there was another sword within it. As it was a very excellent blade lie presented it to Ten-sh6-daijin. It was called Ame-no-murakurnono-tsurugi, and the reason for this name was that when it
 
@@ -6880,7 +6998,8 @@ obtained the later one, with which he sank down to the bottom of the waters of t
 
 Now Kuré Hogwan Yoshitsune proceeded to the Eastern Provinces with the Heike captives, but owing to the slanders of Kajiwara he was not allowed to enter Kamakura, but stayed outside at Koshigoe. Greatly regretting this estrangement, he wrote a letter vowing his good faith, but though he sent it many times it was of no avail, and so, as there was nothing more to be done he started back towards the Capital, but on the way he went to the shrine of the Hakone Gongen and offered the sword Usumidori, entreating the Deity to bring about a reconciliation with his brother. Then Tosa-b6 Shoshun came up to the Capital and plotted to take his life, but the Hodgwan discovered it, and Tosa-bé fled into the recesses of Mount Kurama to Soj6-go-dani. But the monks of Kurama remembered their ancient friendship, and seized him and handed him over to Yoshitsune, who gave orders to Nakatsukasa-no-j6 Tomokuni that he be put to death at Rokujé to the west of Shujaku. Then, hearing that another force was coming up against him from the East, Yoshitsune put out in a ship with five hundred horsemen on the Western Sea, but meeting with a great storm he was carried to the shore of Naniwa, and accompanied only by a Shirabydshi named Shizuka he fled to the mountains of Yoshino. Afterwards, making for the north, he escaped as far as Mutsu, and spent three or four years there under the protection of Hidehira Nyud6, but on the twenty ninth day of the fourth month of the fourth year of Bun-ji, Yasuhira came against him with five hundred horsemen, when, after fighting to the last, he, then aged thirty one, with his wife aged twenty two, and a little son and daughter both four years of age, put an end to their lives and died. Thus by his giving the sword to the shrine of the Gongen, even though he had not been reconciled with his brother we might know that his fate was sealed.
 
-Now on the night of the twenty eighth day of the fifth [p. 354]
+Now on the night of the twenty eighth day of the fifth
+[p. 354]
 
 month of the fourth year of the Kenkyi era, the two brothers Soga-no-Jird-Sukenari and Sogano-Gord Tokimune of Sagami received from Yukizane, the Bettd of the Hakone shrine, a sword called Hyogo-kusari-no-tachi, that they might take vengeance on the enemy of their father, and were enabled thus to carry out their plan as they intended. And this sword was none other than the blade Usu-midori which Yoshitsune had presented, and which was originally known as Hizamaru. And that they were able to accomplish their vengeance on their father’s foe, and thus win a great name and renown through the whole Empire, was solely through the virtue of this sword.
 After this Hiza-maru was given to Yoritomo, so that the two blades Hige-kiri and Hiza-maru, the hereditary treasures of the Genji family, which Tada-no-Mutsunaka had received from Hachiman Dai-bosatsu, though for a while separated from each other, at last came together again, as a most auspicious omen, in the possession of the Lord of Kamakura.
@@ -6944,17 +7063,24 @@ e
 iii Muzu
 FOUUMARA gf TEMPLE
 
-MATSED SHRINE
+MATSED
+SHRINE
 
-KATSURA, gue = PLan oF i FUSHIMI
+KATSURA, gue =
+PLan oF i FUSHIMI
 MIvARO | kyoTs) My SH :
 \ i ‘ 1p “SS iy Toha muah
 
 ENVIRONS,
 
-APPENDIX SANSKRIT KEFERENCES
+APPENDIX
+SANSKRIT KEFERENCES
 
-Ahorasctsu, GPP REA ow. -. Raksha 2. ove Agari, PUREE cc. cee cee eee Af tee nee ee filea, PME ee eek tt ae AE ee ee ae Alma, Fw. vee cee eee eee Thi chuni ase Ano kudara miyaku sambodaing Anuttara  Sumyak
+Ahorasctsu, GPP REA ow. -. Raksha 2. ove
+Agari, PUREE cc. cee cee eee Af tee nee ee
+filea, PME ee eek tt ae AE ee ee ae
+Alma, Fw. vee cee eee eee Thi chuni ase
+Ano kudara miyaku sambodaing Anuttara  Sumyak
 
 hotoke, EMH HYPE fambodhi.. ...
 Anyo, Acraku-koku ‘dp,
@@ -6983,7 +7109,8 @@ Vaigen, AE ae a filavaka 9 eee eee
 Dar-lanyakya, AAG a. Maha-paramihvsutra
 Daijo, AR han, aak w+ Mahayana
 
-Tai wyokwan, FECA eee Mahierorava sas Dabnichi-kyo, 3¢ (Fe . Vairochana Sutra...
+Tai wyokwan, FECA eee Mahierorava sas
+Dabnichi-kyo, 3¢ (Fe . Vairochana Sutra...
 
 BOM = if
 
@@ -7013,7 +7140,12 @@ Chachi, JP cee wee cae
 | oe er
 Cocdatsu, Ripe ‘ae iT
 
-Can Straja CERURI AP tt (its: Kodokuen, yi. Pope Opt Hy... err ae tee Coote, Eee eee ate fiokal, Hg Gea, she Go paramiteu, JL Rw e e liaghi, 7¢ . te ase {ilarance- bali: esi
+Can Straja CERURI AP tt
+(its: Kodokuen, yi. Pope
+Opt Hy... err ae tee
+Coote, Eee eee ate fiokal, Hg
+Gea, she
+Go paramiteu, JL Rw e e liaghi, 7¢ . te ase {ilarance- bali: esi
 
 Iisan, 225
 
@@ -7033,7 +7165,8 @@ woe DY ckiMi o0. ee aoe a Dintaloekagint
 
 . Diambudvipa
 
-ee Prattkya Lupa, Enma ¢} yee, iW)ee ware
+ee Prattkya
+Lupa, Enma ¢} yee, iW)ee ware
 
 é eee Potala
 
@@ -7141,9 +7274,12 @@ Ce
 
 oe Mara ee eee » Dawbhumi .. ee vow Marabetcee en oee ew Obtitarachtra =...
 « Baddhakehetra 4...
-Per] Maitreya oe ee we Vaidurya oe. oe « Kachaya oe oss ove Wirmalabrttl wu. ann woe Mantra... ne ene Gridrakuta ... s+ « Dvadasa Nidana ...
+Per] Maitreya oe ee we Vaidurya oe. oe « Kachaya oe oss ove Wirmalabrttl wu. ann woe Mantra... ne ene
+Gridrakuta ... s+ « Dvadasa Nidana ...
 
-ex Absagsitha ee Kumbhira 2 as » Kanthaka . Keongara oon VOR cae wee ote wee Dukha wo. see ane Mayura Sutra sae oe Tirailokeye oc. tee ws Avalokites’ vara ... vee Upadhyaya i. oss es HKaurava Wee: eee a. Mahakas'yapa vee Mawl ogae tees ow Mandara 4. see a ee LE Sumeru... oe as
+ex Absagsitha ee
+Kumbhira 2 as » Kanthaka . Keongara oon VOR cae wee ote wee Dukha wo. see ane Mayura Sutra sae oe Tirailokeye oc. tee ws Avalokites’ vara ... vee Upadhyaya i. oss es HKaurava Wee: eee a. Mahakas'yapa vee Mawl ogae tees ow Mandara 4. see a ee
+LE Sumeru... oe as
 
 Pion
 
@@ -7214,12 +7350,24 @@ er
 
 now
 
-AFPENMEIN 5 sanghin, =O sue one vee Tethinyaess cee ae BEE
+AFPENMEIN 5
+sanghin, =O sue one vee Tethinyaess cee ae BEE
 So | vee Teailghy a nee nee FTG
 Saar, = es | ee a aa.
-Sutta, PRB... oo eee i ere aed Secisbi, MARE wee nee cee cee Mahauthoma... .2. 1 13 Steitakee, SRM. ce wee ee Seite, ne OB sondan, BAT ooo oe TERNAL PG
+Sutta, PRB... oo eee i ere aed
+Secisbi, MARE wee nee cee cee Mahauthoma... .2. 1 13
+Steitakee, SRM. ce wee ee Seite, ne OB
+sondan, BAT ooo oe TERNAL PG
 ee | | er et eT ee oe 7
-Shaba, BEBE nee nee wee ee Shale t § Shoe, SPH eee cue nee es Sravanth(Rowla).. 2.13 Shaken, FRU vee ae eee SKY re ues 11g Shvbaraura, HERE ce ane cee SAYER cee cee ee Be te Shani, ops wa SUEMMANGTO "2. 14 Shana, 2 vay cee cee Maipaghom vee ase Je dE Shanoku taner, IER A... Telanclako . ane BO ES Sharatoju, PBEREH. 2. Bale ee Shichibuteryakushi-ho, —: 88 Sapte tathagate parca
+Shaba, BEBE nee nee wee ee Shale t §
+Shoe, SPH eee cue nee es Sravanth(Rowla).. 2.13
+Shaken, FRU vee ae eee SKY re ues 11g
+Shvbaraura, HERE ce ane cee SAYER cee cee ee Be te
+Shani, ops wa SUEMMANGTO "2. 14
+Shana, 2 vay cee cee Maipaghom vee ase Je dE
+Shanoku taner, IER A... Telanclako . ane BO ES
+Sharatoju, PBEREH. 2. Bale ee
+Shichibuteryakushi-ho, —: 88 Sapte tathagate parca
 
 BO wee en ene nee ee pation vis'echo
 wilara a «6 OF
@@ -7280,11 +7428,13 @@ Gicho, BM...
 
 Go, ME...
 
-Godaisen FLge ill ¥ Gu-ko, Bias Fe
+Godaisen FLge ill ¥
+Gu-ko, Bias Fe
 
 Gu-sei-nan, MRR Rg i
 
-Gueshi, BRI wen Gye, a
+Gueshi, BRI wen
+Gye, a
 
 Gyoleus “serLqi, eat a
 
@@ -7306,7 +7456,8 @@ Mei Fuh) ...
 Wu Wang ...
 Wen Wang ...
 
-. Pai-Hu .., on Chao Ts'o ...
+. Pai-Hu .., on
+Chao Ts'o ...
 
 Tien Chia...
 Ying Ch'uanses
@@ -7319,7 +7470,8 @@ oe Ven wis ~ eRe . Yen Yuan...
 - Huan Wu
 - Ev-ho ...
 
-Viton Hsien os Huan “Tseng a.
+Viton Hsien os
+Huan “Tseng a.
 
 eee
 
@@ -7373,8 +7525,14 @@ Haon-yo-ki, SERA...
 Hen jaku, GW) -. os
 Hees, HR .. |...
 ee
-Taiji, BSF ee fa-ran, Apa aes Ichigyo, —f7 «.
-hin, (HJR. eo Iku zan, {PCE {ll Ineo, Fag , Tito, FY HB cee nee Jhko, iM... ==
+Taiji, BSF ee
+fa-ran, Apa aes
+Ichigyo, —f7 «.
+hin, (HJR. eo
+Iku zan, {PCE {ll
+Ineo, Fag ,
+Tito, FY HB cee nee
+Jhko, iM... ==
 
 Jive, FER =i
 
@@ -7395,7 +7553,8 @@ a io | eee ee
 ws Yu Wang Shan...
 ves Vie Toute wes vee eee Wie Tarp vee eee oe Eri Vite aaa one vee Hatin Wang vee cee ws Shang Lin Vaan... a Shang Yang Rung
 
-eve Hala Tal nee aes Chine Ta sae wee FO Riese cee fe 0E ~ Han Wang Mang...
+eve Hala Tal nee aes
+Chine Ta sae wee FO Riese cee fe 0E ~ Han Wang Mang...
 «. Kan Chuan Tica ...
 ae Han Hain on.) «+ ss Hien Yang Kung...
 
@@ -7439,7 +7598,8 @@ ee
 
 CHIN: SE
 
-Kea, SURE ee ae Kerso-ai, {Rae Se
+Kea, SURE ee ae
+Kerso-ai, {Rae Se
 
 Kew, FA. akc; jane
 Kwara, RRB oo.
@@ -7487,8 +7647,11 @@ ww. Yo Ch'ang Chas...
 a Wang Mang...
 woe EYAL eee we Wang Cho Chin...
 ver Lal Mit yen uae wes vee Lien Chieng Wu.
-ew Li Fajen aoe Li Kuany eo Sha} Shaw .,.
-es Li Sang Kung ope a Tae eee, cee ones eo Li Chiang Chit .., Li Shao Heang, Li Ling HRP. 2.1
+ew Li Fajen aoe
+Li Kuany eo Sha} Shaw .,.
+es Li Sang Kung ope a Tae eee, cee ones eo Li Chiang Chit ..,
+Li Shao Heang, Li
+Ling HRP. 2.1
 
 as Li Tat How... ..-
 ws Liang Chow |
@@ -7531,9 +7694,19 @@ ane
 She tei, (Kan) (ae (RR) oe
 
 Shoryerclen, OYA...
-She 11h, fe IE ate 8a Shu-baiahin, Se RIK...
-Shu-Bu-O, FQGRAE ass Shiu Gi, PBA oes Shu-jaku, AE vee Shan, FE owe au Shu Si O, WE Sharyerzan, PT Dll eee Shu Yoo, SME +.
-Shsecet sy ah ays eee ee Serbo, $ERE .c. tee eat
+She 11h, fe IE ate 8a
+Shu-baiahin, Se RIK...
+Shu-Bu-O, FQGRAE ass
+Shiu Gi, PBA oes
+Shu-jaku, AE vee
+Shan, FE owe au
+Shu Si O, WE
+Sharyerzan, PT Dll eee
+Shu Yoo, SME +.
+Shsecet sy ah ays
+eee ee
+Serbo, $ERE .c. tee
+eat
 
 Soku ten Rope, WR a
 
@@ -7575,7 +7748,8 @@ Youki bi, AURA uu cae VangeRued fet we ty
 
 CHINESE REFERES CES
 
-Yo-koku-chu, #5) fq i Yoshu, 4
+Yo-koku-chu, #5) fq i
+Yoshu, 4
 
 Yorn, (So) 3th (28)
 

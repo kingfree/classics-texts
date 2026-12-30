@@ -209,7 +209,8 @@ Je contredis un Américain à tout propos, afin de lui faire sentir que ses disc
 
 Ce qui surprend au premier abord, c'est que ce même homme transporté en Europe y devient tout à coup d'un commerce méticuleux et difficile, à ce point que souvent je rencontre autant de difficulté à ne point l'offenser que j'en trouvais à lui déplaire. Ces deux effets si différents sont produits par la même cause.
 
-Les institutions démocratiques donnent en général aux hommes une vaste idée de leur patrie et d'eux-mêmes. L'Américain sort de son pays le coeur gonflé d'orgueil. Il arrive en Europe, et s'aperçoit d'abord qu'on ne s'y préoccupe point autant qu'il se l'imaginait des États-Unis et du grand peuple qui les habite. Ceci commence à l'émouvoir.
+Les institutions démocratiques donnent en général aux hommes une vaste idée de leur patrie et d'eux-mêmes. L'Américain sort de son pays le coeur gonflé d'orgueil. Il arrive en Europe, et s'aperçoit d'abord qu'on ne s'y préoccupe point autant qu'il se l'imaginait des
+États-Unis et du grand peuple qui les habite. Ceci commence à l'émouvoir.
 
 Il a entendu dire que les conditions ne sont point égales dans notre hémisphère. Il s'aperçoit en effet que parmi les nations de l'Europe la trace des rangs n'est pas entièrement effacée; que la richesse et la naissance y conservent des priviléges incertains qu'il lui est aussi difficile de méconnaître que de définir. Ce spectacle le surprend et l'inquiète, parce qu'il est entièrement nouveau pour lui; rien de ce qu'il a vu dans son pays ne l'aide à le comprendre. Il ignore donc profondément quelle place il convient d'occuper dans cette hiérarchie à moitié détruite, parmi ces classes qui sont assez distinctes pour se haïr et se mépriser, et assez rapprochées pour qu'il soit toujours prêt à les confondre. Il craint de se poser trop haut, et surtout d'être rangé trop bas: ce double péril tient constamment son esprit à la gêne, et embarrasse sans cesse ses actions comme ses discours.
 
@@ -1057,7 +1058,8 @@ On retrouve donc d'ordinaire l'amour des richesses, comme principal ou accessoir
 
 Ce retour perpétuel de la même passion est monotone; les procédés particuliers que cette passion emploie pour se satisfaire le sont également.
 
-Dans une démocratie constituée et paisible, comme celle des États-Unis, où l'on ne peut s'enrichir ni par la guerre, ni par les emplois publics, ni par les confiscations politiques, l'amour des richesses dirige principalement les hommes vers l'industrie. Or, l'industrie, qui amène souvent de si grands désordres et de si grands désastres, ne saurait cependant prospérer qu'à l'aide d'habitudes très-régulières et par une longue succession de petits actes très-uniformes. Les habitudes sont d'autant plus régulières et les actes plus uniformes que la passion est plus vive. On peut dire que c'est la violence même de leurs désirs qui rend les Américains si méthodiques. Elle trouble leur âme, mais elle range leur vie.
+Dans une démocratie constituée et paisible, comme celle des
+États-Unis, où l'on ne peut s'enrichir ni par la guerre, ni par les emplois publics, ni par les confiscations politiques, l'amour des richesses dirige principalement les hommes vers l'industrie. Or, l'industrie, qui amène souvent de si grands désordres et de si grands désastres, ne saurait cependant prospérer qu'à l'aide d'habitudes très-régulières et par une longue succession de petits actes très-uniformes. Les habitudes sont d'autant plus régulières et les actes plus uniformes que la passion est plus vive. On peut dire que c'est la violence même de leurs désirs qui rend les Américains si méthodiques. Elle trouble leur âme, mais elle range leur vie.
 
 Ce que je dis de l'Amérique s'applique du reste à presque tous les hommes de nos jours. La variété disparaît du sein de l'espèce humaine; les mêmes manières d'agir, de penser et de sentir se retrouvent dans tous les coins du monde. Cela ne vient pas seulement de ce que tous les peuples se pratiquent davantage et se copient plus fidèlement, mais de ce qu'en chaque pays les hommes s'écartant de plus en plus des idées et des sentiments particuliers à une caste, à une profession, à une famille, arrivent simultanément à ce qui tient de plus près à la constitution de l'homme, qui est partout la même. Ils deviennent ainsi semblables, quoiqu'ils ne se soient pas imités. Ils sont comme des voyageurs répandus dans une grande forêt dont tous les chemins aboutissent à un même point. Si tous aperçoivent à la fois le point central et dirigent de ce côté leurs pas, ils se rapprochent insensiblement les uns des autres, sans se chercher, sans s'apercevoir et sans se connaître, et ils seront enfin surpris en se voyant réunis dans le même lieu. Tous les peuples qui prennent pour objet de leurs études et de leur imitation, non tel homme, mais l'homme lui-même, finiront par se rencontrer dans les mêmes moeurs, comme ces voyageurs au rond-point.
 
@@ -1153,7 +1155,8 @@ Quoique nous connaissions moins bien les Romains que nos ancêtres, nous savons 
 
 Chaque nation prêtera à des observations analogues; car, ainsi que je l'ai dit plus haut, toutes les fois que les hommes se rassemblent en société particulière, il s'établit aussitôt parmi eux un honneur, c'est-à-dire un ensemble d'opinions qui leur est propre sur ce qu'on doit louer ou blâmer; et ces règles particulières ont toujours leur source dans les habitudes spéciales et les intérêts spéciaux de l'association.
 
-Cela s'applique dans une certaine mesure, aux sociétés démocratiques comme aux autres. Nous allons en retrouver la preuve chez les Américains[7].
+Cela s'applique dans une certaine mesure, aux sociétés démocratiques comme aux autres. Nous allons en retrouver la preuve chez les
+Américains[7].
 
          [Note 7: Je parle ici des Américains qui habitent les pays où
          l'esclavage n'existe pas. Ce sont les seuls qui puissent
@@ -1857,7 +1860,8 @@ La même cause qui fait naître ce nouveau besoin fournit aussi les moyens de le
 
 Dans les mêmes siècles, la manière de faire la guerre change aussi par les mêmes causes.
 
-Machiavel dit dans son livre du Prince «qu'il est bien plus difficile de subjuguer un peuple qui a pour chefs un prince et des barons, qu'une nation qui est conduite par un prince et des esclaves.» Mettons, pour n'offenser personne, des fonctionnaires publics au lieu d'esclaves, et nous aurons une grande vérité, fort applicable à notre sujet.
+Machiavel dit dans son livre du Prince «qu'il est bien plus difficile de subjuguer un peuple qui a pour chefs un prince et des barons, qu'une nation qui est conduite par un prince et des esclaves.»
+Mettons, pour n'offenser personne, des fonctionnaires publics au lieu d'esclaves, et nous aurons une grande vérité, fort applicable à notre sujet.
 
 Il est très-difficile à un grand peuple aristocratique de conquérir ses voisins et d'être conquis par eux. Il ne saurait les conquérir, parce qu'il ne peut jamais réunir toutes ses forces et les tenir longtemps ensemble; et il ne peut être conquis, parce que l'ennemi trouve partout de petits foyers de résistance qui l'arrêtent. Je comparerai la guerre dans un pays aristocratique à la guerre dans un pays des montagnes: les vaincus trouvent à chaque instant l'occasion de se rallier dans de nouvelles positions et d'y tenir ferme.
 
@@ -2805,7 +2809,8 @@ La plupart des législateurs des confédérations se sont efforcés, à l'aide d
 
 Il y a bien d'autres causes encore qui, indépendamment des vices inhérents à toutes constitutions fédérales, expliquent l'impuissance habituelle du gouvernement de la Confédération suisse.
 
-Non-seulement la Confédération a un gouvernement débile, mais on peut dire qu'elle n'a pas de gouvernement qui lui soit propre. Sa constitution, sous ce rapport, est unique dans le monde. La Confédération met à sa tête des chefs qui ne la représentent pas. Le directoire, qui forme le pouvoir exécutif de la Suisse, est choisi non par la diète, encore moins par le peuple helvétique; c'est un gouvernement de hasard que la Confédération emprunte tous les deux ans à Berne, à Zurich ou à Lucerne. Ce pouvoir élu par les habitants d'un canton pour diriger les affaires d'un canton, devient ainsi accessoirement la tête et le bras de tout le pays. Ceci peut assurément passer pour une des plus grandes curiosités politiques que l'histoire des lois humaines présente. Les effets d'un pareil état de choses sont toujours déplorables et souvent très-extraordinaires.
+Non-seulement la Confédération a un gouvernement débile, mais on peut dire qu'elle n'a pas de gouvernement qui lui soit propre. Sa constitution, sous ce rapport, est unique dans le monde. La
+Confédération met à sa tête des chefs qui ne la représentent pas. Le directoire, qui forme le pouvoir exécutif de la Suisse, est choisi non par la diète, encore moins par le peuple helvétique; c'est un gouvernement de hasard que la Confédération emprunte tous les deux ans à Berne, à Zurich ou à Lucerne. Ce pouvoir élu par les habitants d'un canton pour diriger les affaires d'un canton, devient ainsi accessoirement la tête et le bras de tout le pays. Ceci peut assurément passer pour une des plus grandes curiosités politiques que l'histoire des lois humaines présente. Les effets d'un pareil état de choses sont toujours déplorables et souvent très-extraordinaires.
 Rien de plus bizarre, par exemple, que ce qui est arrivé en 1839.
 Cette année-là la diète siégeait à Zurich, et la Confédération avait pour gouvernement le directoire de l'État de Zurich. Survient à Zurich une révolution cantonale. Une insurrection populaire renverse les autorités constituées. La Diète se trouve aussitôt sans président, et la vie fédérale demeure suspendue jusqu'à ce qu'il plaise au canton de se donner d'autres lois et d'autres chefs. Le peuple de Zurich, en changeant son administration locale, avait sans le vouloir décapité la Suisse.
 
@@ -2849,7 +2854,8 @@ Les circonstances le serviront plus que les lois. Il n'accroîtra peut-être pas
 
 On peut prévoir également que ceux mêmes qui jusqu'à présent se sont le plus opposés à son extension régulière, ne tarderont pas à la désirer, soit pour échapper à la pression intermittente d'un pouvoir si mal constitué, soit pour se garantir de la tyrannie plus prochaine et plus pesante des gouvernements locaux.
 
-Ce qu'il y a de certain, c'est que désormais, quelles que soient les modifications apportées à la lettre du pacte, la constitution fédérale de la Suisse est profondément et irrévocablement altérée. La Confédération a changé de nature. Elle est devenue en Europe une chose nouvelle; une politique d'action a succédé pour elle à une politique d'inertie et de neutralité; de purement municipale son existence est devenue nationale; existence plus laborieuse, plus troublée, plus précaire et plus grande.
+Ce qu'il y a de certain, c'est que désormais, quelles que soient les modifications apportées à la lettre du pacte, la constitution fédérale de la Suisse est profondément et irrévocablement altérée. La
+Confédération a changé de nature. Elle est devenue en Europe une chose nouvelle; une politique d'action a succédé pour elle à une politique d'inertie et de neutralité; de purement municipale son existence est devenue nationale; existence plus laborieuse, plus troublée, plus précaire et plus grande.
 
   A. DE TOCQUEVILLE,
       Membre de l'Institut.

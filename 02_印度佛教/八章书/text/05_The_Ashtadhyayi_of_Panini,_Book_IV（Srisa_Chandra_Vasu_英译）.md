@@ -15,7 +15,8 @@ src_sha256: "ef3a9cca362a6f7a27ae7e7236f41436922fa2cba7bcac6728b9e1c28b9b37e6"
 
 # The Ashtadhyayi of Panini, Book IV（Srisa Chandra Vasu 英译）
 
-The Ramakrishna Mission Institute of Culture Library
+The Ramakrishna Mission
+Institute of Culture Library
 
 Presented by
 
@@ -342,7 +343,8 @@ II II 'l^ll%?TW:ll
 3. When feminine nature is to be indicated, the
 affixes which we shall treat of hereinafter must be employed.
 
-This is an adhik^ra sutra pure and simple. The phrase ‘when feminine nature is to be indicated must be read in all the following aphorisms upto 81 inclusive. The anuvptti of the word ‘ prAtipadika ’ should be read into this sAtra, from the first sfitra, not so, however, the anuvfitti of the words ; for we are now going to form words by the application of and BTr;t affixes.
+This is an adhik^ra sutra pure and simple. The phrase ‘when feminine nature is to be indicated must be read in all the following aphorisms upto 81 inclusive. The anuvptti of the word ‘ prAtipadika ’ should be read into this sAtra, from the first sfitra, not so, however, the anuvfitti of the words ; for we are now going to form words by the application of and
+BTr;t affixes.
 
 6o8
 
@@ -709,7 +711,8 @@ The affixes and are separately enumerated in this sOtra, in order to exclude the
 
 II
 
-: — In addition to the foregoing, there should have been the enumeration of the affixes and (IV. i. 87) and (IV. 4. 59) and (HI. 2. 56) and of the words and fTg^T ‘a youth’. Thus ‘a female ‘ a male ^[rr#=5ffl- ‘ a female spear bearer ‘enriching ;
+: — In addition to the foregoing, there should have been the enumeration of the affixes and (IV. i. 87) and (IV. 4. 59) and
+(HI. 2. 56) and of the words and fTg^T ‘a youth’. Thus ‘a female ‘ a male ^[rr#=5ffl- ‘ a female spear bearer ‘enriching ;
 
 or ‘ a young woman ’.
 
@@ -836,7 +839,8 @@ II II II ) II
 
 II nrfir'rRfWfi ipaw wait ii
 
-21 . The affix comes in the feminine after a Nominal-stem ending in short sr, which is a ‘Dvigu’ compound.
+21 . The affix comes in the feminine after a
+Nominal-stem ending in short sr, which is a ‘Dvigu’ compound.
 
 Thus ?^i^, II But we find 'the three myrobalans’, because
 
@@ -852,7 +856,8 @@ f^-3TI^-*?n3?5^W., *T, ) II
 
 ff^: H a rq llt nijp^r? nt»fh^n5^ wtiw #1^ «rwi^ Mntir it
 
-22, The affix ^fpi is not employed, when a Taddhita affix is elideif, after a Dvigu compound ending in a word not denoting a mass or measure ; or in ‘bista*, ‘^chita’, and ‘kambalya’.
+22, The affix ^fpi is not employed, when a Taddhita affix is elideif, after a Dvigu compound ending in a word not denoting a mass or measure ; or in ‘bista*, ‘^chita’, and
+‘kambalya’.
 
 This debars ‘hip’ which otherwise would have presented itself by virtue of the last shtra. The words ‘a weight of gold equal to 8o Raktikas’, ‘a measure of lO cart-loads or 80,000 tolahs’; and ‘a mea-
 
@@ -868,7 +873,8 @@ So also ffTOr ‘a female purchased for two hundreds’, similarly f^TOTt II So 
 
 sirf^r, and &c.
 
-Why do we say ‘not ending in a word denoting a Parimana or a ‘measure’?’ Observe “ a female purchased for two or three
+Why do we say ‘not ending in a word denoting a Parimana or a
+‘measure’?’ Observe “ a female purchased for two or three
 
 fi^haka”. Here Adhaka means a measure equal to 7 lb. 1 1 oz. avoir.
 
@@ -1625,7 +1631,8 @@ with *, of the last sCltra governs this also. The participle in must be pre* ced
 
 slightly with clouds qnft * a dish slightly covered with soup *.
 
-Why do we say when the sense is that of ‘ little * ? Observe “ a Br&hmani lady covered with sandal essence ?”
+Why do we say when the sense is that of ‘ little * ? Observe
+“ a Br&hmani lady covered with sandal essence ?”
 
 II It II 515^:,
 
@@ -1872,7 +1879,8 @@ II q# sTftptft vtrirraf fsrrr^W ii
 
 62. The forms and arc irregular forms
 
-ending in found in secular (or vernacular as opposed to (Vedic) Sanskrit.
+ending in found in secular (or vernacular as opposed to
+(Vedic) Sanskrit.
 
 Thus qeflq'Stmiloft, and qrW! ll Why do we say
 
@@ -1928,7 +1936,8 @@ II qrqrrf^ q^irrqranl^qtf^: jrrfq'rftqqq flwf ^ ipq% qqfq n
 [ Bk. IV. Cil I. §. 66
 
 64. And the feminine affix comes after the
-Nominal-stem expressive of jM, followed by the following, qrB ‘ cooked ^ ‘ ear ‘ leaf’, yai ‘ flower ’, ‘ fruit ’, ^
+Nominal-stem expressive of jM, followed by the following, qrB
+‘ cooked ^ ‘ ear ‘ leaf’, yai ‘ flower ’, ‘ fruit ’, ^
 
 ‘ root ’, and ‘ youth
 
@@ -1951,7 +1960,9 @@ G5. The feminine affix comes after a Nominalstem ending in short % denoting clas
 Thus ‘women of Avanti’, ‘women of Kunti’, ft# ‘D^-
 kshi’. Thur ir^ + 35 i|f (IV. i. 171) *men of Avanti’. In the fe-
 
-minine this affix by IV. i, 176 is elided, c?^ “the female descendants of Plak.sha”. Why do we say “ending in short ? Witness ‘Vaishya’, ‘Darat’, Why do we say “of men” ? Witness ‘partridge’. Though
+minine this affix by IV. i, 176 is elided, c?^ “the female descendants of
+Plak.sha”. Why do we say “ending in short ? Witness ‘Vaishya’,
+‘Darat’, Why do we say “of men” ? Witness ‘partridge’. Though
 
 the anuvritti of the word could have been read into this aphorism from IV. I, 63, its repetition here indicates that iij to be applied even when the penultimate letter is ^ Thus H
 
@@ -2001,7 +2012,8 @@ Vdrl : — The affix comes under similar conditions after words
 
 denoting non-animate j^ti, except the words &c. Thus STf’H’J : ‘the bottlegourd’ ; ‘the jujube tree.’ Why do we say “non-animate”? Witness
 
-‘ a kind of lizard.’ Why do we say “except the word rajju &c” Witness rfj : ‘rope’ ; ‘ cheek’ &c.
+‘ a kind of lizard.’ Why do we say “except the word rajju &c”
+Witness rfj : ‘rope’ ; ‘ cheek’ &c.
 
 II ^'9 II II 3 ;^ ) 11
 
@@ -2063,7 +2075,8 @@ II ^ ?«wti^: snfipifwiprmril Hm"?! 11
 
 ‘ a hoof, ‘ a mark,’ and gm ‘ handsome’ precede it.
 
-This aphorism applies, when no comparison is intended. As ‘a female whose thighs are joined (e. g. from obesity).’ ‘whose thighs
+This aphorism applies, when no comparison is intended. As
+‘a female whose thighs are joined (e. g. from obesity).’ ‘whose thighs
 
 are put together like the two hoofs on a cow's foot,’ 'whose thighs are marked,’ ‘ with handsome thighs.’
 
@@ -2671,7 +2684,8 @@ snwrffT ^ II
 90. There is Ink elision of the Yuvan Patronymic
 brming affix (IV. 1. 1(53) when a pragtlivyatiya affix begin-11 if with a vowel is to be added.
 
-The elision of the Yuvan affix must take place mentally ; having done ffiich, we should then look out for the proper Pr.'lgdivyatiya affix to be added 0 the word-form thus remaining. Thus the Patronymic (Gotra) of 5 (IV. I. 95) formed by adding fTjt 11 The Yuvan form of the latter ,
+The elision of the Yuvan affix must take place mentally ; having done ffiich, we should then look out for the proper Pr.'lgdivyatiya affix to be added 0 the word-form thus remaining. Thus the Patronymic (Gotra) of
+5 (IV. I. 95) formed by adding fTjt 11 The Yuvan form of the latter ,
 
 by SCitra IV. i. 150) will be 40 ^ 5 ^= » When we intend to add a Pr.'igdivya- , iya affix to this la.st word, (e. g. an affix having the scii.se of “the pupils of” ;) re should first mentally elide the Yuv.an affix -n (IV. i. 150) from this wool JinjICT II Having done which we get the form -KPJTSft ; and it is with regard 0 this form that we should search out what is the proper pupil-denot-
 
@@ -2918,7 +2932,8 @@ is ; the affix being elided by II. 5. 62, in the plural, it being an
 
 affix of the ?r3rnT class (IV. r. 174). Similarly H
 
-Why do we say “ when a Gotra descendant is to be denoted ? ” Observe “the son of Kuftja”. Here fn is added by IV. i. 95 in denoting immediate descendant. There is difference in the accent of these words, in the different numbers. Thus in the singular and dual, the accent will be regulated by the latter w of the affix which is added in those numbers.
+Why do we say “ when a Gotra descendant is to be denoted ? ”
+Observe “the son of Kuftja”. Here fn is added by IV. i. 95 in denoting immediate descendant. There is difference in the accent of these words, in the different numbers. Thus in the singular and dual, the accent will be regulated by the latter w of the affix which is added in those numbers.
 But this affix being elided in the plural, the accent there will be regulated by the letter ^ of II That is to say, in the singular and dual, the ud^tta will fall on the first syllable (VI. J. 197) I the plural> it will fall on the la.st syllable (VI. i. 164).
 
 The word of this sutr.a governs the succeeding sfltras up t.") aphorism IV. i. 112; so that all the affixes taught in these fifteen sfltras denote grandsons or descendants lower than that.
@@ -3025,7 +3040,8 @@ gc, (t;?: ) ll
 
 descendant after the words ‘saradvat ‘ '> ‘darbha’,
 
-when they denote the descendants of Bhngn, Vatsa and Agrayana respectively.
+when they denote the descendants of Bhngn, Vatsa and
+Agrayana respectively.
 
 Thus ■■= Hm: otherwise ^trawGfooned by STJj;) lat’RRTSH:
 
@@ -3229,7 +3245,9 @@ Thus + ‘ the grand-son or a still lower descendant of
 
 ‘ Kapi ’ of the family of Angiras.' So also
 
-Why do we say of the family of Angiras ? Observe (IV. l. 122) “ the gotra-descendant of Kapi so also formed by because it is a Non-Rishi word or because it belongs to BAhv^di (IV. i. 96) class.
+Why do we say of the family of Angiras ? Observe (IV. l. 122)
+“ the gotra-descendant of Kapi so also formed by because it is a
+Non-Rishi word or because it belongs to BAhv^di (IV. i. 96) class.
 
 The word occurs in Garg^di class. The present sOtra declares a restriction i. e. the ‘yafi’ is to be applied only when Angirasa descendant is meant. It is included in the GargAdt class also for the purpose of applying IV. I, 18. Thus “grand-daughter or a still lower descendant
 
@@ -3322,7 +3340,8 @@ II ??? II
 f(%: II Vm nra ii
 
 111. Tlic ailix ‘<u 5 ^’ ooines in the sense of a
-Gotra descendant, after the word when the meaning is a Traigarta.-
+Gotra descendant, after the word when the meaning is a
+Traigarta.-
 
 Thu.s ^irhr^J -~%iTSr5 ; Othenvi.se (IV. I. 95).
 
@@ -3518,7 +3537,8 @@ IV. I. 1 13 ; but this would have been prohibited by IV. i. 121 as it is a dissy
 ff^: II 11
 
 119. The affix ^ comes optionally in the sense
-of a descendant after the word inf ^ as well as the affix II Thus we get three forms, ; *T-
+of a descendant after the word inf ^ as well as the affix II
+Thus we get three forms, ; *T-
 
 o^+r 5 T=:.qri^: II
 
@@ -3632,7 +3652,8 @@ Patronymic u
 
 [Bk. IV. Cii . 1 . §. 12;
 
-» 124. The affix comes after the words ^VikaiTia^ and ‘Kiisliita’, when they mean the descendants of Ka-syapa.
+» 124. The affix comes after the words ^VikaiTia^ and ‘Kiisliita’, when they mean the descendants of
+Ka-syapa.
 
 Thus and ; otherwise we have %^f 3 T: and
 
@@ -3729,7 +3750,8 @@ fffi: II sritai ^^'srntmJtT'ni iot H^ftr n
 
 130. The affix ‘ comes in the sense of a
 
-descendant after the word ‘*fNr,’ according to the opinion of Northern Gramrnari ans.
+descendant after the word ‘*fNr,’ according to the opinion of
+Northern Gramrnari ans.
 
 Thus II It might be objected that the contains the letter str unnecessarily, for would have served the purpose as well, because if^r ends in long 3^ already. The objection is valid in the case of JT^r, but the very fact that P^nini uses this affix 3 tr^, shows by implication, that there other words also which take this affix, and in whose ca.se the affix ^ would not suffice. Thus the words and also take this affix, as 'TF^rc; II The mention of the name of Northern Grammarians is for Ike sake of showing respect only.
 
@@ -3859,7 +3881,8 @@ Patronymic n
 
 140. The affixes and come optionally
 
-after the word ‘ kiila / when it is not preceded by any other Avord which gets the designation of pada (L 4. 14).
+after the word ‘ kiila / when it is not preceded by any other
+Avord which gets the designation of pada (L 4. 14).
 
 The word means when the word ‘ kula ’ is not the last member
 
@@ -4080,7 +4103,8 @@ the present sdtra retains its affix in the plural. As k The word
 Mcurs in the Tik4di class (IV. i. 154), and it takes as such the affix fttw. As
 II
 
-The word occurs in this class and it means the caste known as Rathakira. Rathakftra is a caste a little lower than the twice-born. See Yajflyavalkya Smriti, V. 95- Rut when the word means a person who makes chariots, that is an artisan, it will take the affix ojj not by this Sfltra, but by the succeeding sCltra.
+The word occurs in this class and it means the caste known as
+Rathakira. Rathakftra is a caste a little lower than the twice-born. See Yajflyavalkya Smriti, V. 95- Rut when the word means a person who makes chariots, that is an artisan, it will take the affix ojj not by this Sfltra, but by the succeeding sCltra.
 
 The word occurs in this class. Its derivative will be Iftnn: 11 There wdl not be punvadbhSva as required by VI 3. 34 &c. For had there
 
@@ -4223,7 +4247,8 @@ Thus erorai^: o'" or " > A^'l il
 
 ^ ‘Cd-e say ..ce»ding to .be opinion of .-^-'d-n Gran^-;i
 
-™Li, Whv do we say ‘ after a word having a Vpddhi in the hrst Observe wtBlRfi. Why do we say ^
+™Li, Whv do we say ‘ after a word having a Vpddhi in the hrst
+Observe wtBlRfi. Why do we say ^
 
 Siyllable’? Observe «nTRf%: so" ^ '^*'5'
 
@@ -4287,7 +4312,8 @@ K4rik« srr^ ^ I
 fliiHW ^ RTBfil >IPIT II
 
 161. The affixes an? ,«ra[ come after the word
-‘Manu’, and the augment 5^ is added when these affixes follow, provided that, the whole word so formed denotes a class name (jati).
+‘Manu’, and the augment 5^ is added when these affixes follow, provided that, the whole word so formed denotes a class name
+(jati).
 
 Thus »!3+^ + *nT=*iTr5^: “a man or man-kind”. So also formed with n These affixes here have not the force of Patronymics hence they are not dropped in the plural, as irr^^IT: “men”. When the descendant is to be expressed, we have the affix srw as + = ‘son of Manu’,
 
@@ -4353,7 +4379,8 @@ nH: (dead nrfit: (dead)
 
 «TF^: (dead)
 
-The word is confined to ancestors like father &c, so a brother Can never be a vah^ya, because he is not the source from which the other brother arises. This sOtra applies to cases when Varisya is not meant. Thus G^rgy^yna ia the name of the younger brother with reference to the elder brother, G&rgya; similarly V^tsyAyana, DAkhsAyana, and PlAkshAyana.
+The word is confined to ancestors like father &c, so a brother
+Can never be a vah^ya, because he is not the source from which the other brother arises. This sOtra applies to cases when Varisya is not meant. Thus G^rgy^yna ia the name of the younger brother with reference to the elder brother, G&rgya; similarly V^tsyAyana, DAkhsAyana, and PlAkshAyana.
 
 II II II qr, sr^qi^n:,
 
@@ -4462,7 +4489,8 @@ II
 |f%.' II sHt »i»ni ii
 
 107. The affix comes, in the sense of a des-
-cendant, after dissyllabic words, and the words ‘ Magadha ', ‘Kalinga’ and ‘Suramasa’, when they are the names of countries as well as of Kshatriyas.
+cendant, after dissyllabic words, and the words ‘ Magadha ',
+‘Kalinga’ and ‘Suramasa’, when they are the names of countries as well as of Kshatriyas.
 
 This debars «3i (I Thus snu;, ; nmh and ‘ the
 
@@ -4522,7 +4550,8 @@ Karikd »i!r^ i
 
 .?%r: <HIHI44ITOf3ffr: II
 
-173 . The aflix fST comes in the sense of a descendant, after a word which denotes any subdivision of the country of Salva ; and after the words ‘ Pratyagratha ’, ‘Kalakuta’, and ‘ Asmaka ’, when these are names of countries and of Kshatriya tribes.
+173 . The aflix fST comes in the sense of a descendant, after a word which denotes any subdivision of the country of Salva ; and after the words ‘ Pratyagratha ’, ‘Kalakuta’, and ‘ Asmaka ’, when these are names of countries and of
+Kshatriya tribes.
 
 The word ietf'IT >s the name of a Kshatriyft woman, her .son will be sar^: (IV. I. 121) formed by 3* ; also formed by 3T^ II The dwelling place of will be also which is the name of a country.
 
@@ -4626,7 +4655,8 @@ comes after the name of a colour in the sense of “colored thereby”.
 The verb ^5^ means to change white into another color. That by which a thing is coloured is called tjt \: ‘color’. ‘by which’, i. e. after a word in the instrumental case in construction, being the name of a particular colour.
 Thus TO ‘a cloth coloured of a dull red’. So also
 
-Why do wc say “after the name of a color”? Observe Iri; here the affix will not come after the word ‘Devadattena’, for though it is in construction in the instrumental case, yet it is not the name of a colour.
+Why do wc say “after the name of a color”? Observe
+Iri; here the affix will not come after the word ‘Devadattena’, for though it is in construction in the instrumental case, yet it is not the name of a colour.
 
 In the sentence >the words
 
@@ -4802,7 +4832,8 @@ K4rik4 fiRT *
 [BK. IV. Cn, II § n.
 
 9. The affixes and ^ come in the sense of
-the Sama-Veda seen, after the word Vamadeva, being in the Instrumental ease in construction.
+the Sama-Veda seen, after the word Vamadeva, being in the
+Instrumental ease in construction.
 
 This debars bt'H << Thus or H The
 
@@ -4844,7 +4875,8 @@ Miii44>wg T f^ II ?? II II n
 II 'rftftr w fSraftjisjrtf ti% ii
 
 11. The affix comes after the word
-being in the third case in construction, in the sense of ‘ surrounded ’, the thing so surrounded being ‘a chariot
+being in the third case in construction, in the sense of
+‘ surrounded ’, the thing so surrounded being ‘a chariot
 
 BK. IV. Ch.il § 14]
 
@@ -5066,7 +5098,8 @@ II This optionally ordains 3^ instead of
 
 II II II ^qcIT II
 
-II qi% iniwiwfffqr^ <req3^ qarRiM Jimr jjujnmmqS Iqqr ^ Hqfir II
+II qi% iniwiwfffqr^ <req3^ qarRiM Jimr jjujnmmqS Iqqr ^
+Hqfir II
 
 BK. IV. Ch. II. § 27, ]
 
@@ -5169,7 +5202,8 @@ This debars II The ^ of causes Vriddhi. The t causes the affixing of in the femi
 
 5 rr?T?gf^fW 11 ?? ll 11 ll
 
-31.' The affix comes iifter the names ‘Vayu’, ‘ Ritu’ ‘ Pitn’ and ‘ IJslias’, in the sense of “ this its deity”.
+31.' The affix comes iifter the names ‘Vayu’,
+‘ Ritu’ ‘ Pitn’ and ‘ IJslias’, in the sense of “ this its deity”.
 
 This debars srn II As, and 31?^ II The form
 
@@ -5250,7 +5284,8 @@ qTfWi.li sfqfr^ ii
 
 qifWi. II fir^5m'riii'^<i*3Tq:^ir qttralr qrr^ ii qifWi ii fWt*5iqfiT ^ ii
 
-3G. Tlie words ‘pitrivya, a father’s brother’, ‘ matula, a mother’s brother ’, ‘ mata,maha , a mother’s father’ and ‘pitamaha, a father’s father’ are irregularly formed.
+3G. Tlie words ‘pitrivya, a father’s brother’,
+‘ matula, a mother’s brother ’, ‘ mata,maha , a mother’s father’ and ‘pitamaha, a father’s father’ are irregularly formed.
 
 We can infer from these forms, what were the affixes, having what indicatory letters, employed in what sense and coming after what cases of the base. Thus if any rules need be formed, we may ennunciate the following rules : — “ the affixes and come respectively after the words pitri and mfitri in the sense of his brother'. Similarly the second rule will be ‘ and the affix ^amahach comes, in
 
@@ -5355,7 +5390,8 @@ II II II ^ II
 ffirf: II ch ^ R <^l Si I IT?zr 4 r II
 
 41. The affix ^ comes, in the sense of ^collection
-thereof’, after the word ‘Kedara’, and also after the word ‘Kavacliin’.
+thereof’, after the word ‘Kedara’, and also after the word
+‘Kavacliin’.
 
 Thus ( VI. 4. 144 ) ; and%pR^. We read the anuvptti of
 
@@ -5678,7 +5714,8 @@ This ^ “A battle fought for BhadrA”, So also
 
 “ a battle fought to gain SubhadrA Similarly bt%bt = 3Trf^»Tn^'. ‘battle led by AhimAlA warriors’ So also f qy w pFf P ??? HTO: 11
 
-Why do we say “in the sense of a battle ?” Observe ‘SubhadrA is the object of this gift’. Here no affix is added. Why do we say ‘after a word denoting an object or a warrior’? Observe, I
+Why do we say “in the sense of a battle ?” Observe
+‘SubhadrA is the object of this gift’. Here no affix is added. Why do we say ‘after a word denoting an object or a warrior’? Observe, I
 
 qJtmr nr: II II II ag ^ cum ,
 
@@ -6364,7 +6401,8 @@ Bflrqr^ir ^ lO
 83. Optionally after the word 51^, the quadruply
 significant affix is lup-elided.
 
-Why do we say “Optionally”? The word occurs in the classes jg-(2) and ( 14 ) (IV.2.80 classes 4 and 16), and must necessarily take the
+Why do we say “Optionally”? The word occurs in the classes jg-
+(2) and ( 14 ) (IV.2.80 classes 4 and 16), and must necessarily take the
 
 affixes and taught therein; for had itnot taken those affixes absolutely, their would have been no necessity of inserting this .word in those^ cl asses. The present rule, therefore, teaches by implication, that the word si<*U takes the
 
@@ -6541,7 +6579,8 @@ II n n
 
 93 . The affixes gha and hha arc respectively added after the words tv^ and II
 
-The affix is sub.stitutc(J for and for i^(VII. i. 2). Thus ‘born &c. in a country’, ‘who or what goes or extends to both
+The affix is sub.stitutc(J for and for i^(VII. i. 2). Thus
+‘born &c. in a country’, ‘who or what goes or extends to both
 
 banks
 
@@ -6732,7 +6771,8 @@ Fit;'/.'— The is added to f?(, in the sense of “ fixed ” as,
 
 ,?TOII
 
-7^j^/;__The is added to in the sense of Agoing’’, As “ Chan^alas &c who have ^one out of the caste ”,
+7^j^/;__The is added to in the sense of Agoing’’, As
+“ Chan^alas &c who have ^one out of the caste ”,
 
 RT,is added to the word in the Vedas : As,
 
@@ -7026,7 +7066,8 @@ qft r ^ inr^ytnq' ii ii Il qr^Nr-in^; (ssr f^) |
 ffq: II 9rtt9iqm9ifq‘qr ^wraq^Mt sraw n
 
 117. The affi.xcs 3?r juul ftf^^como, in tlie remain^
-ing senses, after the VrkUlha words denoting the villages of Vahika.
+ing senses, after the VrkUlha words denoting the villages of
+Vahika.
 
 The word pfTfi; is to be read into this sOtra. This debars the affix P (IV. 2. 1 14). Thus su 3 il ^q< t or 'tRTf^ or mrtrfTW II
 
@@ -7174,7 +7215,8 @@ ii ii ii ^^- 3 n%-qw-»T^-^ 5 TjTq'
 
 II qrssT^qTim? "
 
-12G. The affix 55 T comes in tlic remaining' senses after a ■word, whether Vriddha or not, denoting a locality and having as its second term the words ‘ kachchha ‘ agni ‘ vaktra ’ and ‘ garta
+12G. The affix 55 T comes in tlic remaining' senses after a ■word, whether Vriddha or not, denoting a locality and having as its second term the words ‘ kachchha ‘ agni
+‘ vaktra ’ and ‘ garta
 
 This debars bt and As
 
@@ -7336,7 +7378,8 @@ fftr; II »ig«w ^ wtrif snw 11
 
 This debars Thus ‘ a man born in Kutch
 
-II ‘ His joke or talk is of Kutch or a Kutch-laughter II Similarly l»
+II ‘ His joke or talk is of Kutch or a Kutch-laughter
+II Similarly l»
 
 Why do we say “ when meaning man or what exists in man ? ” Ob serve ‘ The cow of Kutch ii
 
@@ -7407,7 +7450,8 @@ dwell in the East, three in the West, and three in the Middle”. The words and 
 
 affix or the ^ of is elided. Thus and il
 
-The augment 3?^ is added to and before the affix ^ \\ As iR-II The same augment is added to the word also as, 11
+The augment 3?^ is added to and before the affix ^ \\ As iR-
+II The same augment is added to the word also as, 11
 
 The affix QiOt comes after the words &c. No list of .such words is g^ven. It is an 5 (TTffit«TOT; il Thus &c.
 
@@ -7439,7 +7483,8 @@ ITT^ ^rrr^: ll ^5'*. Il ii I
 1^3^: II !TPtwf^’f= Jrrf^<Tft^-23' %f«R?: II
 
 139. The affix g comes in tlie remaining senses,
-after the words beginning with denoting the places of the Ilast'folk.
+after the words beginning with denoting the places of the
+Ilast'folk.
 
 The word ^ is understood here also. The word of the sCitra qualifies ll This debars ST^ii Thus Ij
 
@@ -7462,9 +7507,11 @@ fP^i: II ??if f?«fR5?Tr!i w^rrfr'RR jnfii’TfRn^S' ii
 
 or having ^ as its penultiniate.
 
-The word njust be road into the shtra. This debars the «« of Satra 13? anU: as well as the affixes ordained by SOtras n; and 123.
+The word njust be road into the shtra. This debars the «« of
+Satra 13? anU: as well as the affixes ordained by SOtras n; and 123.
 
-ThussRj:— Tmnr.^i, fRiRff?in II rn— » WT srralBrjfti,^ II
+ThussRj:— Tmnr.^i, fRiRff?in II rn— »
+WT srralBrjfti,^ II
 
 [ Bk. IV. Cn. II. §. 145-
 
@@ -7789,7 +7836,8 @@ II
 
 757
 
-after the words ‘ saiidhi-vcla ’ &c, and the words ex])ressing ‘ season ’ and ‘asterism.’
+after the words ‘ saiidhi-vcla ’ &c, and the words ex])ressing
+‘ season ’ and ‘asterism.’
 
 The word is to be read into the sutra. All the words must be expressive of time. This debars S’*! II The repetition of stot debars 57 also in the case of those words, which are Vriddha in this list (IV. 2. 114). Thus (i)?frfN%?ni,HTRsw.(2jVni,%?[r»l(3)%«nr, are examples of sandhiveU season and asterisms respectively.
 
@@ -7862,7 +7910,8 @@ ing of two separate Sutras of 20 ami 2 1, is for the sake of the subsequent siit
 ^wrin; -et transar lU^ ii » ll I!
 
 22. The affix comes always after tlie word dio-
-mauta/ and (l)eforc this atfix) the letter ^ of ‘ hemanta’ is (dided.
+mauta/ and (l)eforc this atfix) the letter ^ of ‘ hemanta’ is
+(dided.
 
 Thus ‘ wintcry residence.’ l|
 
@@ -7949,7 +7998,8 @@ I!
 II 5 it?rar: f^RA 4 * 5 ( «
 
 25. The affi.Kcs ordained above or here after, come
-after a word in the 7tli case in constrnction, in the sense ot ‘ born or grown or originated there or then ’.
+after a word in the 7tli case in constrnction, in the sense ot
+‘ born or grown or originated there or then ’.
 
 The affixes st^ &c. ^ &c. have been taught, but no particular sense . was assigned to them.' See IV. 2. 92. This sutra gives one of the senses, and also declares the particular case in whicli the stem must be, to which the sffix is to be added. Thus iHHnrfj: = gS + ®T'>i = stir' ‘born in Srughna . So also iinp;i ‘born in Mathura’, Wftm: ‘born in Uclapana’.
 
@@ -8277,7 +8327,8 @@ II wnffq»n#N>mrPrT: wrRrfIri Jmrat
 ^ii;fri*r^ii
 
 47. After a nominal stem being in the 7th case in
-constniction, denoting time, an affix comes in the sense of ‘ being then due provided that the thing due be ‘ debt ’.
+constniction, denoting time, an affix comes in the sense of
+‘ being then due provided that the thing due be ‘ debt ’.
 
 Thus “a debt due in a month ’.
 
@@ -8302,7 +8353,8 @@ The words &c are words which indirectly denote time. Thus the time in which the 
 
 which barley is thrashed out is called ‘barley-chaff? Thus
 
-‘a debt to be paid when the peacocks make noise (i. e. mating or rainy season) tails.’ and II
+‘a debt to be paid when the peacocks make noise
+(i. e. mating or rainy season) tails.’ and II
 
 II lUfNr-am-^mni;, ^ii
 
@@ -8578,7 +8630,8 @@ II II II ^frprrnj;-^ ( s )
 fW: II si?w ?r«r w«r sT<^mr?: 11
 
 63. After a word ending with ‘ varga the affix
-® is employed in the sense of ‘ what occurs there This debars srn^li As ^r^irpnw, il .
+® is employed in the sense of ‘ what occurs there
+This debars srn^li As ^r^irpnw, il .
 
 qi?<5rrawiri<^iH II II q^rf^ il 3T5r3%-?nj;-^-'^wj d i<:q ih ll II I q«?r? 5 qft»pjmiura 11
 
@@ -8671,7 +8724,8 @@ II 5211^1
 68. The affix ^ comes, iu the senses of ‘occurring^
 and ‘a commentary’, after the name of a work to be explained, provided that such work relates to a kratu or a yajna.
 
-This debars sq^ir ll Kratu : — ‘a commentary on a work on Aginshtoma sacrifices? u yajflai— q r ^q rjr q Ro II
+This debars sq^ir ll Kratu : — ‘a commentary on a work on
+Aginshtoma sacrifices? u yajflai— q r ^q rjr q Ro II
 
 This sOtra refers to words which are not antod^tta. The words ‘v^ljapeya’ and ‘r^jasOya’ are acute in the middle.
 
@@ -8720,7 +8774,8 @@ Puro^^ia, and not to the sacrifice.
 n \S? II II ll
 
 71. The affixes «ni: and gnu, come in the senses
-of ‘ occurring therein’ and ‘ a commentary thereon’, after the Word Chhandas.
+of ‘ occurring therein’ and ‘ a commentary thereon’, after the
+Word Chhandas.
 
 This debars ^ of the following s(ltra. As or ll
 
@@ -8883,7 +8938,8 @@ II
 ?Rr: II »ig^*qwT»Rrr?qr inq# qqi% qq amiq ii
 
 81. The affix denotes that which from some-
-thing has originated, when it is added to a word denoting ‘ cause,’ or to the name of a man viewed as a cause.
+thing has originated, when it is added to a word denoting
+‘ cause,’ or to the name of a man viewed as a cause.
 
 The word is used meaning ‘ men as causes.’ ^ means cause or instrument. Thus == or by ^ of IV. 2. 138 meaning
 
@@ -8908,7 +8964,8 @@ In denoting 'Irj, there is employed the Instrumental case as taught in II. 3. 23
 ff^r: II iT3^‘w »ra?;sTnrar ?nT smrff ii
 
 82. After a word denoting a cause or a man
-viewed as a cause, there is the affix ‘mayat’ in the sense of ‘ come thence
+viewed as a cause, there is the affix ‘mayat’ in the sense of
+‘ come thence
 
 Thus n
 
@@ -8983,7 +9040,8 @@ in construction, in the sense of ‘ a door which looks towards
 
 that ’.
 
-Thus ‘a gate which looks towards Srughna’, — as a gate of K^nyakubja. So also II
+Thus ‘a gate which looks towards Srughna’, — as a gate of
+K^nyakubja. So also II
 
 Objection. The sQtra would have 'stood better as fit,
 
@@ -9017,7 +9075,8 @@ construction, in the sense of ‘ made in relation to any subject,* when the thi
 
 The word means ‘ aiming at ’ ‘ alluding to, referring to.‘ Thus
 
-fi<imw: = ^wy= ‘Saubhadra or a book relating to the history of Subhadra.’ So also , ^imrr#fNw II
+fi<imw: = ^wy= ‘Saubhadra or a book relating to the history of
+Subhadra.’ So also , ^imrr#fNw II
 
 Why do we say qi^ ‘ when meaning a book ’? Observe, qnrr?: ‘ a palace built in memory of Subhadra’; where there is no affix.
 
@@ -9226,7 +9285,8 @@ ffir: II qif?r<Tt^‘qr ifi fq,
 
 •lit I w’iit’Tqnfi II
 
-99 The affix conies diversely, in the sense of ‘this is his object of veneration, ’after a word denoting Gotra or a Kshatriya.
+99 The affix conies diversely, in the sense of
+‘this is his object of veneration, ’after a word denoting Gotra or a Kshatriya.
 
 This debars ST" and Thus; ‘ who loves or serves &c
 
@@ -9346,7 +9406,8 @@ Wm: II
 103. . The affix fon% comes in the .sense of ‘enounc-
 ed by him’, after the words ‘ K^yapa ’ and ‘ Kausika ’ when denoting Vedic Seers.
 
-This debars The of of forPf is for the sake of Vfiddhi (useful in the subsequent sQtra). This is confined, like the last, to the Vedic works. Thus ‘those who study (IV. 2. 64) the Kalpa enounced by K^^yapa', II Why do we say “ Vedic Sages ” ? Observe
+This debars The of of forPf is for the sake of Vfiddhi (useful in the subsequent sQtra). This is confined, like the last, to the Vedic works. Thus ‘those who study (IV. 2. 64) the Kalpa enounced by K^^yapa',
+II Why do we say “ Vedic Sages ” ? Observe
 
 “a work enounced by a modern K^syapa, — one belonging to the Gotra K^l^yapa ; not a Rishi
 
@@ -9469,7 +9530,8 @@ ed by him 'after the Avord Kalapi.
 
 This debars of IV. 3. 104. Thus qrw- ‘who study the work enounced by Kalapi
 
-The word ^frTPTT: is thus formed : — Here comes in force Siitra VI. 4. 144 which declares that of should be elided before the
+The word ^frTPTT: is thus formed : — Here comes in force
+Siitra VI. 4. 144 which declares that of should be elided before the
 
 taddhita affix. This elision is, however, debarred by sCltra VI. 4. 164 which declares that words ending in the affix retain their form when arw not denoting a progeny follows. Therefore would have retained its but
 
@@ -9520,7 +9582,8 @@ II ??? II II ii
 ffn: II 1 1 sr'jit’TOT it
 
 111. The affix comes, ill the sense of ‘enounc-
-ed by him’, the thing enounced being Bhikshu Sutra and Na^a-Sdtra, after the words ^ Karmanda ’ and ‘ Krhfuwa
+ed by him’, the thing enounced being Bhikshu Sutra and
+Na^a-Sdtra, after the words ^ Karmanda ’ and ‘ Krhfuwa
 
 Thus ‘ the mendicants who study the Bhikshu-sOtm
 
@@ -9595,7 +9658,8 @@ ffif: in
 II II
 
 116. An affix comes after a word in the 3rd case
-in construction, in the sense of ‘ made the thing made being ‘ a book ’,
+in construction, in the sense of ‘ made the thing made being
+‘ a book ’,
 
 BK. IV. Ch. III. § 1 19 ]
 
@@ -9652,7 +9716,8 @@ II %»T d ji w r Pifr i i s3t iintir d
 wm nnwntrtr? i ii
 
 119. The affix 3 Tst comes after the words ‘ kshu-
-drS.’, ‘bhramara’, ‘vafara’, and ‘pddapa’ in the sense of ‘ made by him the whole word being a Name.
+drS.’, ‘bhramara’, ‘vafara’, and ‘pddapa’ in the sense of
+‘ made by him the whole word being a Name.
 
 This debars STw, there being difference in accent between ,sr« and «ni,ll Thus honey ’ lit ‘made’ by a sma/l bee’. So also
 
@@ -9776,7 +9841,8 @@ il ll ll ii ^ ^
 II jirf?pTP!%‘ 5 r 2 *”i *1*1^1 (wP 4 *i fl, S'<'iH 4 i^:ii
 
 126. The affix 5 ^ comes, in the sense of ‘ this is
-his’, after the words denoting Family-names or names of Vedic Schools.
+his’, after the words denoting Family-names or names of
+Vedic Schools.
 
 This debas am; as well ll Thus gotra; — *ni-3<fli«ni**l . sJW’TWl H According to Patanjali, the word which ordinarly means Vedlc School,
 
@@ -9900,7 +9966,8 @@ I n
 133. The affix anir comes, in the sense of ‘this is his’,
 after the word ‘atharvaaika’, and the penultimate ‘ika’ is elided.
 
-This debars fw( IV. 3; 126). Thus 8TWfn^«iriWt=»n«T^’nt STTRI-“the Atharvana i. e. the Law or the Tradition of the Atharvanikas”. The phrase is understood here. This sCitra is also a v^rtika.
+This debars fw( IV. 3; 126). Thus 8TWfn^«iriWt=»n«T^’nt STTRI-
+“the Atharvana i. e. the Law or the Tradition of the Atharvanikas”. The phrase is understood here. This sCitra is also a v^rtika.
 
 3^ II II II 3^, fsTCT?:: II
 
@@ -9982,7 +10049,8 @@ This debars srw (I V. 3. 1 39 )- As, ^v-nr 14 ^: = 3 im^ " modi ■
 
 fication of tin and lac.’ In these words denoting non-organic beings, the sense of swpr is not denoted by the aflfi.x.
 
-afttsr II \\<K II ’TSfrfH II 3Tt:-3r5i: II II >t?rrer h
+afttsr II \\<K II ’TSfrfH II 3Tt:-3r5i: II
+II >t?rrer h
 
 139. Tlie affix gisj; comes after a word ending in
 short in tlie sense of ‘ modification or part,’ (provided that the word has not grave accent on the fir.st syllable).
@@ -10408,7 +10476,8 @@ Spit ^ II
 
 IG8. The affixes qw, and ar^ come respectively in the sense of ‘its product’, after the words ‘kansiya’ and ‘parasavya’, and there is luk-elisiou (of the g and ^ affixes of those words).
 
-The word is formed by ^ (V. 1. 1), and is formed by adding (V. I. 2). These affixes gr and are elided when the affiixes ^ni^and ST^ are added. Thus + = ^ + so also from thus
+The word is formed by ^ (V. 1. 1), and is formed by adding
+(V. I. 2). These affixes gr and are elided when the affiixes ^ni^and ST^ are added. Thus + = ^ + so also from thus
 
 + ST5T = II
 
@@ -10460,7 +10529,8 @@ Vdrt: — After the words &c, the affix ‘ thak ’ comes in the sense
 
 II This is the case of an affix added to a sentence.
 
-Vdrl .-—So also after JTfrT &c in the sense ‘he said’: as II These are examples of affixes added to an adverb.
+Vdrl .-—So also after JTfrT &c in the sense ‘he said’: as
+II These are examples of affixes added to an adverb.
 
 Vdrl : — So also after &c in the sense ‘he asks,’ as, jrFTTir
 
@@ -10523,7 +10593,8 @@ II H N I 511 srrRTTff^nr^ 1
 II
 
 4. Ofter the word ‘kulattha’, and after words hav-
-ing a penultimate i^, the affix sm is added in the sense of ‘ refined or prepared therewith
+ing a penultimate i^, the affix sm is added in the sense of
+‘ refined or prepared therewith
 
 This debars ll Thus the two latter be-
 
@@ -10576,7 +10647,8 @@ The «i in ffq in the shtra is not part of the affix, but comes through sandhi r
 8. After a word in the third case in construction,
 comes the affix in the sense of ‘ he goes on by means thereof
 
-The word means both to go on and to eat. Thus fVT ^TRr”fTfiW' ‘ who gets on, with being fed on curd, ‘ who travels by an eliphant
+The word means both to go on and to eat. Thus fVT ^TRr”fTfiW'
+‘ who gets on, with being fed on curd, ‘ who travels by an eliphant
 
 qira^! II
 
@@ -10725,7 +10797,8 @@ finffm II ?v 9 II u 11
 
 •ftf! II I Pwirth^ra*?p«ir f#rsira»wNf ssiimrar 11
 
-l7. The affix gqj comes optionally in the sense of ‘ he conveys after the words ‘ vivadha and ' vivadha being in the third case in construction.
+l7. The affix gqj comes optionally in the sense of
+‘ he conveys after the words ‘ vivadha and ' vivadha being in the third case in construction.
 
 In the alternative, the general affix will apply. Thus
 
@@ -10786,7 +10859,8 @@ fftr: II f^f ^rfm, i wi sniwt u
 ending in the affix |%, the in sense of ‘completed thereby \
 The Rr here refers to the affix * ktri ' (III. 3. 88). Thus the root takes Rr and forms <rf^, which is not a complete word, but must take the augment wx, to form a full word. Thus + what is
 
-completed by being cooked’. So from we Have ifV + ftar -f (VI. I. 15) : from we have
+completed by being cooked’. So from we Have ifV + ftar -f
+(VI. I. 15) : from we have
 
 The word in the s6tra indicates that the affix never comes singly by itself, all words ending in ‘ Ktri ’ are invariably followed by ifv also.
 In fact way be regarded as an invariable augment of the affix ‘ Ktri *.
@@ -10825,7 +10899,8 @@ II
 
 815
 
-II II »rsfTl% II Tl%: II II ^ '^ <i«»f^ fH= ir*wr 1 »
+II II »rsfTl% II Tl%: II
+II ^ '^ <i«»f^ fH= ir*wr 1 »
 
 23. The affix comes after the word ‘chhrna’
 when the sense is ‘mixed therewith.’
@@ -11316,7 +11391,8 @@ ii ii ii *rfp:, ?r#a5(,, stf^Tcr-
 ffe; II q^ qqfe qqw ftrwftferRqfeq^ 1 5 #qqrf : ii
 
 66. The affix gni!^ comes optionally in the sense
-of ‘ this is whose Art ’, after the words ‘ madduka ’, and ‘ jharjhara ’.
+of ‘ this is whose Art ’, after the words ‘ madduka ’, and
+‘ jharjhara ’.
 
 This debars which comes in the alternative. Thus *l^'Jnqi 4 ’i few or qrflfeq?:, so and pr^feR; II
 
@@ -11641,7 +11717,8 @@ i . • u’j. ’ /V 1 the affix bears rule.
 
 ‘tasmai hitam (V, i. o), tut am.v
 
-a - . T ^jfsrsi rauuUTtrSPI we must read the atnx ?t!l Thus in the next sutra
+a - . T ^jfsrsi rauuUTtrSPI we must read the atnx ?t!l
+Thus in the next sutra
 
 im: .1
 
@@ -11654,7 +11731,8 @@ im: .1
 76. The affix comes in the sense of ‘what
 bears it’, after the words ‘ratha’, ‘yuga’, and ‘pr^sanga', being in the second case in eoustriictian.
 
-= ‘what bears a car’ a carriage-horse. Similarly ‘ a yoke-bearing ox’, ‘ being trained in a break JTRTJf is a piece of
+= ‘what bears a car’ a carriage-horse. Similarly
+‘ a yoke-bearing ox’, ‘ being trained in a break JTRTJf is a piece of
 
 wood placed on the neck of colts, at the time of breaking. This rule applies to compounds ending with ratha, as, II See IV. 3. 121, 123 also. That
 
@@ -11861,9 +11939,11 @@ thin^^ relating to a II The Fire in which husband (gfihapati), together with or 
 sp^; II JTTww s?m: ssm tui stsi% n
 
 91. The uftix conies after tlie words ^ ‘a boat’,
-‘age’, ‘merit’, ‘poison’, g;?? ‘a root’, ^ ‘ capital ’, ‘ a furrow ’, and 35rf ‘ a balance ’, in the senses
+‘age’, ‘merit’, ‘poison’, g;?? ‘a root’, ^
+‘ capital ’, ‘ a furrow ’, and 35rf ‘ a balance ’, in the senses
 
-respectively, of “ to be crossed ”, “ like ”, “ attainable ”, “ to be put to death”, “to be bent down”, “ equivalent to ”, “ united with ” and “ equally measured
+respectively, of “ to be crossed ”, “ like ”, “ attainable ”, “ to be put to death”, “to be bent down”, “ equivalent to ”,
+“ united with ” and “ equally measured
 
 The words in the above must be all in the Instrumental case in construction, for the sense of the affix shows that it should be so. Thus.
 
@@ -11986,7 +12066,8 @@ q?r3r«n[5!Pt q»<«i^5qq;^^ ll «.\9 ii q^ n wOT-srcii
 II qwr^ qn qqwt qqRi ii
 
 97. The affix q?^, comes after words ‘mata’,
-‘jana’, and ‘hala’, in the senses respectively of ‘means’, ‘ gossip ’, and ‘ drawing ’, the words being in the sixth case in construction.
+‘jana’, and ‘hala’, in the senses respectively of ‘means’,
+‘ gossip ’, and ‘ drawing ’, the words being in the sixth case in construction.
 
 [ Bk. IV. Ch. IV. §. loi
 
@@ -12093,7 +12174,8 @@ This debars ii Thus (rftr ?irw: = qT&TO (VII. i. 2) 'provision for journey’, g
 
 ‘ wealth, property ’.
 
-5r: ii ?o'a ii ii ^nrar:, «Tt 11 II ?wra«?rai: sr?w m 11
+5r: ii ?o'a ii ii ^nrar:, «Tt 11
+II ?wra«?rai: sr?w m 11
 
 105. The affix comes after the word ‘sabha’
 when the sense is ‘excellent with regard thereto.’
@@ -12171,7 +12253,8 @@ ft Word in the locative case in construction, in the sense of
 
 [Bk. IV. Cii. IV. §. 1 14
 
-This debars ^ (IV. 3, 53). Those affixes also are employed in the alternative, there being much latitude of grammatical rules in the Vedas. Thus the words and in the following hymn of the Yajur Veda (16. V. 38) : H All the sOtras henceforward up
+This debars ^ (IV. 3, 53). Those affixes also are employed in the alternative, there being much latitude of grammatical rules in the Vedas. Thus the words and in the following hymn of the Yajur
+Veda (16. V. 38) : H All the sOtras henceforward up
 
 to the end of the chapter, are Vedic sdtras, the word being understood
 
@@ -12191,7 +12274,8 @@ II \\\ II ll snii; n
 ffir: II q^RRi 5 ?if^T® 8 sq^r 5 smrar qq i ii
 
 112. The affix snir comes in the Chhandas in the
-sense of ‘what stays there’ after the words ‘vesanta’ and ‘ himavat.’
+sense of ‘what stays there’ after the words ‘vesanta’ and
+‘ himavat.’
 
 This debars atH ll Thus II
 
@@ -12219,7 +12303,8 @@ BK. IV. Cil. IV. § ii8]
 
 841
 
-This debafs the difference being in accent (VI. l. 197). Thus STWfTr ‘a younger brother ’. ‘ a younger friend So also
+This debafs the difference being in accent (VI. l. 197). Thus
+STWfTr ‘a younger brother ’. ‘ a younger friend So also
 
 ^ thief lit. ‘who stays in a concealed place’, sanuta meaning
 
@@ -12255,7 +12340,8 @@ come after by the general rule IV. 4. 1 10 ? The repetition is to show that is n
 |f*r! II i
 
 117. The affixes ‘ ghach ’and ‘ chha ’ come in the
-Chhandas in the sense of ‘ what stays there ’, after the word ‘ agra.’
+Chhandas in the sense of ‘ what stays there ’, after the word
+‘ agra.’
 
 Thus ( by an), STBffan (by ff) and (by a‘a). And
 
@@ -12294,7 +12380,8 @@ ff%: II i ftrwn ^r6r qariaw ii
 120. Tlie affix qtj comes in the Chhandas after
 the word ‘ duta ’ in the genitive case in construction, in the sense of ‘ its share ’ or ‘ its duty.’
 
-Thus ‘ the share of a messenger or the work of a messenger As 3^ 1^11 According to VI. i. 213, the accent will be the
+Thus ‘ the share of a messenger or the work of a messenger
+As 3^ 1^11 According to VI. i. 213, the accent will be the
 
 accented Text reads |<^ll
 
@@ -12312,7 +12399,8 @@ jrar^ II
 fffi: II Jitirwrar «
 
 122. The affix comes in the Chhandas in the
-sense of ‘praising’ after the words ‘revati’, ‘jagati’ and ‘ havishya ’ in the 6th case in construction.
+sense of ‘praising’ after the words ‘revati’, ‘jagati’ and
+‘ havishya ’ in the 6th case in construction.
 
 The word iTOfq means iRRpr ‘praising, extolling’, formed by adding the
 
@@ -12386,7 +12474,8 @@ II
 
 Why do we say ? The affix is not to be added to the whole Mantra. Why do we say, ttvipt ‘ putting up ’ ? The affix is not to be added to other Mantras such as those used in praying etc. e. g. T^r5«T^^R
 
-here there will be no affix. Why do we say Mantra ? Observe ‘these bricks are collected with hand having fingers’, here there will be no affix. Why do we say ? Observe ^
+here there will be no affix. Why do we say Mantra ? Observe
+‘these bricks are collected with hand having fingers’, here there will be no affix. Why do we say ? Observe ^
 
 TO here there will be no affix, the thing collected being potsherds
 
@@ -12449,7 +12538,8 @@ This debars the affix and those having the sense of J157 h Thus ’WRr »T^=!nws
 being the names of the months Fausha (Nov-Dcc), Phalguna (Feb-March) and VaisSkha (April-May). The word is thu.s (ormcd.--- (VI. 4. i 46 ) = ip} 5 n: (VI. F. 79) ‘the month of honey’.
 Similarly wnraR?!! ‘ the bodies full of vigour ’.
 
-Why do we say “ in denoting a month or a body ” ? Observe 'TKft, here «^is used.
+Why do we say “ in denoting a month or a body ” ? Observe
+'TKft, here «^is used.
 
 Vdrf /—The affix is optionally employed when the sense is ‘ immediately after ’. As ^ = or JTTW JTRTJ H
 
@@ -12482,7 +12572,8 @@ II ?^?ii II ii
 Its »raRr II
 
 131. The afifix ?i;® comes in the Chhandas, with
-the force of matup, after the word bhaga, having the words ‘ vesas ’ or ‘ yasas ’ in the beginning.
+the force of matup, after the word bhaga, having the words
+‘ vesas ’ or ‘ yasas ’ in the beginning.
 
 The of shows that the accent falls on the vowel preceding the affix (VI, I. 193). Thus ^rjfpTiTir Rpciw ‘ strong-fortune ' so also
 
@@ -12587,7 +12678,8 @@ II I int w«Tf I 1 sit-
 138. The affix ^ comes in the Chhandas, after
 the word ‘ Soma with the force of the affix mayai.
 
-The force of the affix is that of srnTrit (IV. 3. 74 and 82), (IV. 3. 134 and 143) and Jr^rT (V. 4. 21). The case in construction will vary according to the sense. Thus = II
+The force of the affix is that of srnTrit (IV. 3. 74 and 82),
+(IV. 3. 134 and 143) and Jr^rT (V. 4. 21). The case in construction will vary according to the sense. Thus = II
 
 TOT! II \V< II II TOt: (to:) II
 
@@ -12755,7 +12847,8 @@ t Bk. V. Ch. I. § 4
 
 8SI
 
-in spite of V. i. 1$ which applies especially to leathers, and V. i. 4 and iu vftrtika which applies especially to ‘offerings’ and ‘food modifications . This is an example where a subsequent sfttra does not debar a prior sfitra (I. 4. 2). Thus ‘leather fit for making Sanangu’, -^ + ■JRssiT ‘rice fit for making charu', ^ ‘barley’ fit for making Saktu’.
+in spite of V. i. 1$ which applies especially to leathers, and V. i. 4 and iu vftrtika which applies especially to ‘offerings’ and ‘food modifications . This is an example where a subsequent sfttra does not debar a prior sfitra (I. 4. 2). Thus ‘leather fit for making Sanangu’, -^ + ■JRssiT
+‘rice fit for making charu', ^ ‘barley’ fit for making Saktu’.
 
 In the list of *T^ given hereunder, occurs ’Pt % which means that snm is replaced by ;t«t when the affix is added. Thus mean-
 
@@ -12949,7 +13042,8 @@ Wat >nqqr *raftr 11
 
 the above-mentioned affix comes, to denote a thing which is the primitive that is serviceable for that.
 
-The word means ‘primitive or the material The word means ‘the product ’or ‘
+The word means ‘primitive or the material
+The word means ‘the product ’or ‘
 
 init ‘serviceable for that’ i. e. ‘the primitive °
 
@@ -13048,7 +13142,8 @@ q r w i ^ I aiVKUiRwr^ 1 tfiROTRfr^flwr 11
 16. The above mentioned affixes come after a
 word in the first case in construction, with the force of a geni-
 
-tive or a locative, when the word in the first case is agent of the verb ‘syat’;— in other words-— the above-mentioned affixes have also the senses of ‘very well sufficient there to and ‘very well sufficient to be made therein’.
+tive or a locative, when the word in the first case is agent of the verb ‘syat’;— in other words-— the above-mentioned affixes have also the senses of ‘very well sufficient there to and
+‘very well sufficient to be made therein’.
 
 The word nf, shows that the word in construction must be in the 1st case, the words awtt ‘of it’ and 3 Tft>nt ‘in it’ show the senses of the affix, the word wrU ‘it can be' qualifies the primitive, the wo rd ?R is for the sake of distinctness. Thus sjRtR ?2llrl=uraithir ‘the bricks
 
@@ -13321,7 +13416,8 @@ II II <11^ II 3T^, sTHRRFmi^ 11
 
 f 3TI^«^^5 ' S^rni?! II <T% §JTT >T^ I
 
-26, The affix siw (+'— ^t) comes optionally in the senses taught upto VI. 1. 63, after the word ‘gftrpa This debars y? which comes in the alternative. As,
+26, The affix siw (+'— ^t) comes optionally in the senses taught upto VI. 1. 63, after the word ‘gftrpa
+This debars y? which comes in the alternative. As,
 
 or ?rfWl.ll
 
@@ -13643,7 +13739,8 @@ yy n ii ^ it
 
 II jrsj. JfHW I
 
-44 The affix than {+’—V^) comes in the sense of ‘known therein’, after the words loka and sarvaloka, in the 7th case in construction.
+44 The affix than {+’—V^) comes in the sense of
+‘known therein’, after the words loka and sarvaloka, in the 7th case in construction.
 
 Thus ^ = II The irregular Vriddhi of both,
 
@@ -13746,7 +13843,8 @@ I TO, 2 3 TOTO, 4 5 ?!, 5 (?^), 6 sro. 7 3 SW, 9 TO»r»,
 
 II »!i|r II
 
-II II ii q^r-jfsqr^qnt, sn, qj’ft ii II «r«fTOiq*^T*Rr JtwnsR vrRRr Rveir i
+II II ii q^r-jfsqr^qnt, sn, qj’ft ii
+II «r«fTOiq*^T*Rr JtwnsR vrRRr Rveir i
 
 51. The affixes than (- — l[^) and kan (1 —
 come respectively after the words vasna and dravya, in the second case in construction, in the same sense of ‘ who carries &c.’
@@ -13886,7 +13984,8 @@ to which the affix is to be added should be in the nominative case. When it is a
 
 of the primitive is changed when it means a ^ ' a multitude or flock * ; as II So also when it means a ' a Book as, BnfTWTqTJ
 
-‘The Ashtaka of P^nini viz, a Book comprising Eight Adhy^iyas So also ^ ^UlfW^ ll Is not a collection of
+‘The Ashtaka of P^nini viz, a Book comprising Eight
+Adhy^iyas So also ^ ^UlfW^ ll Is not a collection of
 
 AdhySlyas the same as ? No, the word is confined to a collection of living beings only.
 
@@ -13948,14 +14047,17 @@ Here the sense has no relation to its etymology.
 ^ WTil ^0 II 'TTTi^ II II
 
 60. The words pafichat and dafiat in combination
-with varga, may be anomalously so formed, in the sense of ‘ this is its measure
+with varga, may be anomalously so formed, in the sense of
+‘ this is its measure
 
 This ordains Tfit instead of ^ V. i. 22, which also comes in the alternative. As or H
 
-’TOHlw 3?^ II II ’ITTf^ II 38!:, 353[ftT II II I «rR>nw^ 1 1
+’TOHlw 3?^ II II ’ITTf^ II 38!:, 353[ftT II
+II I «rR>nw^ 1 1
 
 61. The affix an (t'— *3 t) comes after the word
-saptan, in the Chhandas, when the meaning is that of a Varga.
+saptan, in the Chhandas, when the meaning is that of a
+Varga.
 
 As ?nt tTTHWf^Pt II The phrase 'tRsir’l is understood here.
 
@@ -13987,7 +14089,8 @@ II II qtfriSi II
 
 G3. The aflfixes V. 1. 18. &c, have also the sense of ‘ who deserves that
 
-The case in construction here is accusative. Thus “who deserves the White Umbrella” So also
+The case in construction here is accusative. Thus
+“who deserves the White Umbrella” So also
 
 fTTf^* II
 
@@ -13996,7 +14099,8 @@ fTTf^* II
 5131^ II
 
 64. After the words ^ &c in the second case in
-construction, the above-mentioned affixes have the sense of "who deserves that under all circumstances’’.
+construction, the above-mentioned affixes have the sense of
+"who deserves that under all circumstances’’.
 
 Thus so also vi^: ii
 
@@ -14167,7 +14271,8 @@ II
 76. The affix na ( i si ) eomcs after the word
 pantha, which becomes the substitute of pathiu,[tlie sense of the affix being “who always goes”.
 
-The word qualifies the sense of the affix. Thus Tsmsf Rr=-1P«I! as Ijinit Prei 11 why ? See n
+The word qualifies the sense of the affix. Thus Tsmsf
+Rr=-1P«I! as Ijinit Prei 11 why ? See n
 
 ^ II II
 
@@ -14325,7 +14430,8 @@ senses (V. 1. 79, 82), after the words rtltri, ahan, and sam-
 
 I '’atsara, oecasioning a Dvigii.
 
-In the alternative will also come. Thus tfriwr^h VI. 145 orVtf^^b VIl. 3 ' JS-
+In the alternative will also come. Thus tfriwr^h
+VI. 145 orVtf^^b VIl. 3 ' JS-
 
 88 1
 
@@ -14476,7 +14582,8 @@ words as ?mi?. which are time-denoting
 
 i, V I. 20 would apply to ^mit? &c. Some texts do not read ^ in jhe^
 
-9G. The affixes having the sense of (IV. 3. 63 IV. 3- 11) come after a time-denoting word, in the sense O:
+9G. The affixes having the sense of (IV. 3.
+63 IV. 3- 11) come after a time-denoting word, in the sense O:
 “ what is given in that, and what is done in that .
 
 As (IV. 3- n). This word also means ^ aw
@@ -14648,7 +14755,8 @@ tfiT! II ■q i UTRr^i^RirT’ri ^iTir^n^iRr'-vq-
 
 qssrq ra qjw i
 
-108- The affix til an — 5 ^) comes after tlie word Kdla in the first case in construction, in tlie sense of ‘‘ longstanding
+108- The affix til an — 5 ^) comes after tlie word
+Kdla in the first case in construction, in tlie sense of ‘‘ longstanding
 
 As qrr^sw = citrf^iqfHirg; “ long-staiuling debt ”. “ long-
 
@@ -14786,7 +14894,8 @@ similarity is in ‘quality’. As f?’?* “as big as the son”, 3%‘Jf 3^^ 
 
 [ BK. V. ClI. I. § 120
 
-IIG. Tlie affix vati comes also iu the sense of “ like what is therein or tliereof
+IIG. Tlie affix vati comes also iu the sense of
+“ like what is therein or tliereof
 
 As ‘like that in Mathura’, as iigtRUf^T JITifiTT:, qiitf%-
 
@@ -14984,7 +15093,8 @@ p'g: II p5r^fr?«rei^»TVT^^^>mra5T?!rar >T-4ffi; »
 125. The affix yat (^) eonios in the sense of “ na-
 ture thereof or action thereof ”, after tlic word stena, in the genitive, and «t is elided before this affix.
 
-As^^Jtvrr^: gr 4 ^='W?IVII Some divide the sfttra into two (2) <T^ ?Isf as and firp 11
+As^^Jtvrr^: gr 4 ^='W?IVII Some divide the sfttra into two
+(2) <T^ ?Isf as and firp 11
 
 II \\%. II II II
 
@@ -15145,7 +15255,8 @@ II II II (3^) •'
 II sp5a9%*at »Rnirr?*a*r aafa <i
 
 133. The affix vun comes iu the sense of ‘nature
-or action there of, after a dvandva compound and after the Words manojna &c.
+or action there of, after a dvandva compound and after the
+Words manojna &c.
 
 [BK. v. cn. I. §67
 
@@ -15176,7 +15287,8 @@ II >Ttw^vc®tm^nrasnni'if?3iig:i*i.sR3#3iTi 3r33>4'%3%= ’"'irar'
 II
 
 134. The affix vufl comes in the sense of ‘ natuve
-or action thereof’ after a family-name (Gotra), and after the Name of a Vedic School, when one boasts thereby, or manifests his contempt thereby, or when it means one who has attained tliat (or has come for an inspection or inquiring thereof).
+or action thereof’ after a family-name (Gotra), and after the
+Name of a Vedic School, when one boasts thereby, or manifests his contempt thereby, or when it means one who has attained tliat (or has come for an inspection or inquiring thereof).
 
 The word means boa.sting; means ‘contempt’, ^ b^:
 
@@ -15188,7 +15300,8 @@ To take first as or “boasts of belong-
 
 ing to the family of Garga, or the school of Katha”. To take 3 T??tT^:, as, irn^t-“he manifests contempt upon another, because of his belonging to the clan of Garga or School of Katha”. To take as, mifT* 5 ?ir»m:- =• STTHJ or BT^TTrTfTJt »
 
-Why do we say “when it means boasting &c” Observe The of is elided in the above examples by VI. 4 - ^ 4 *
+Why do we say “when it means boasting &c” Observe
+The of is elided in the above examples by VI. 4 - ^ 4 *
 
 II n II II
 
@@ -15477,7 +15590,8 @@ the sense of ‘ who is fit to follow’.
 
 902
 
-Thus the word means ifr: twtt n Thus 3 T 5 !I qzrfit ‘who is suited or able to follow after the cows ’ i. c. a cowherd.
+Thus the word means ifr: twtt n Thus 3 T 5 !I qzrfit
+‘who is suited or able to follow after the cows ’ i. c. a cowherd.
 
 II II II arv-qq:, 11
 
@@ -15670,7 +15784,8 @@ II ft 5 TSI Ht sTHtTftiff HtiT: I !lfftft$W>t*[ I
 «fft T ^ T T ^ mqf ft 5 fS^ HPtrqt >Ut 5 Ti II
 
 27. The affixes ^Tt and JiTSi, come respectively after
-the words 1 % and qsr, in the sense of ‘ not being together \ Thus ft + !iT=fiRT ‘without’; sisj+sn 31 =’JW Several
+the words 1 % and qsr, in the sense of ‘ not being together \
+Thus ft + !iT=fiRT ‘without’; sisj+sn 31 =’JW Several
 
 ll ll .
 
@@ -15794,13 +15909,15 @@ nrf%^ 11 srnt^ ii
 
 ThusH + fJfw=f^ + fH^=Pl%i:; + ||
 
-Vdrl; — So also comes and replacing f%, as f!i+qi=f%^+5f “N*: II
+Vdrl; — So also comes and replacing f%, as f!i+qi=f%^+5f
+“N*: II
 
 Vdrt : — The affix s comes after the word in the sense of ‘ its eyes’; and f%i^ and are substitutes of^: as, ^ sir pts:
 
 ‘ blear-eyed ’
 
-Vdr^ :—^ is also the substitute. As, ii These words apply to ' eye ’ also, as f^s, ftB, IW “ -sore-eyes.” They apply to person also.
+Vdr^ :—^ is also the substitute. As, ii These words apply to
+' eye ’ also, as f^s, ftB, IW “ -sore-eyes.” They apply to person also.
 
 II n II 9 iq>q:,
 
@@ -15821,7 +15938,8 @@ Thus lowland, a land at the foot of the mountain’,
 ffw: II qHqm^:i4<n<M«ni'«H*ii«*«Tr?:'R'f%rRii7r^sj^ff?it^>T»ii^ii
 
 35. The affix athach (sto) comes after the word
-karma in the seventh case in construction, in the sense of ‘ employing oneself zealously in it ’.
+karma in the seventh case in construction, in the sense of
+‘ employing oneself zealously in it ’.
 
 The word tjr: means zealous work. Thus jjr^Rr q%=W!p5r:‘a clever, proficient person \
 
@@ -15836,7 +15954,8 @@ The word tjr: means zealous work. Thus jjr^Rr q%=W!p5r:‘a clever, proficient p
 irff^ft^wowLi
 
 36. The affix itach ( 3 [?r) comes after the words
-tilrakd &c. in the first case in construction, in the sense of ‘ that whereof this is observed
+tilrakd &c. in the first case in construction, in the sense of
+‘ that whereof this is observed
 
 Thus ?rn^; ^irmr sm 5nT?r:='im^ ^nr: ‘a starry sky’ i. e. a night in which stars are visible. ‘ a tree in which flowers have grown ’.
 
@@ -15901,7 +16020,8 @@ Vdrt : — The elision is invariable after a Dvigu. As ^
 
 II Why do we say “invariable”? The elision will take place even where there is doubt, f ^ II
 
-— The affix ^ comes after a word, when it denotes a stoma; as, II The ? causes l. 15).
+— The affix ^ comes after a word, when it denotes a stoma; as,
+II The ? causes l. 15).
 
 : — The affix feR comes after words ending in ^n^or as ^%^»TRTr:, RRRF II
 
@@ -16133,7 +16253,8 @@ Bk. V. Ch. II. §48.']
 
 914
 
-“two parts of Yava !s the price of one part Uda^vit . S.mdarly ^4,^, 1;^. ‘two-tiraeS’
+“two parts of Yava !s the price of one part
+Uda^vit . S.mdarly ^4,^, 1;^. ‘two-tiraeS’
 
 the value of yava
 
@@ -16165,7 +16286,9 @@ In short has the meaning of ‘ time or fold ’. As “ two time ”, the word 
 ^ II II II II
 
 48. The affix dat (^, causing the elision of tlic
-last vowel with the consonant following it) comes after a Numeral in the sixth case in construction, when the sense is ‘‘making full this number ’h
+last vowel with the consonant following it) comes after a
+Numeral in the sixth case in construction, when the sense is
+‘‘making full this number ’h
 
 That by which a thing is completed is called gqtjf n Thus qcfjTf^TRr the “eleventh” (i. e. the one which, added to ten, completes the eleven). Similarly ll By this affix, ordinals are formed. The rule
 
@@ -16304,7 +16427,8 @@ cannot possibly be anything but a Pratipadika, does, contrary to I. i. 72 ; not 
 
 qfe &c, the present rule applies to other words, as, &c.
 
-Bdhtlingk takes , if? and as separate affixes and not as augment. He says The commentators take hcie and in the following SAtras as an Augment of ^ (V. 2 . 48), because &c with the affix
+Bdhtlingk takes , if? and as separate affixes and not as augment. He says The commentators take hcie and in the following
+SAtras as an Augment of ^ (V. 2 . 48), because &c with the affix
 
 would yield by III. 1.3, whilst otherwise it would be accented as
 
@@ -16406,7 +16530,8 @@ ti »^qfqr5^Riqn?i^ ’T i asusrar wq^rnw^f swir-
 
 2ir5^r5FpSt‘ n
 
-C2. After the nominal stems goshada &c, there is the affix vnn (i— sHF), in the sense of matnp, when an Adhydya or an Anuvdka is to he expressed.
+C2. After the nominal stems goshada &c, there is the affix vnn (i— sHF), in the sense of matnp, when an
+Adhydya or an Anuvdka is to he expressed.
 
 * Tlui3iTTq^hsfOTiRq=>Tm^‘-mqTSfqr^ qrii qmRvraf: &c.
 
@@ -16423,7 +16548,8 @@ tTsr 5:515^. »T?T. II II ’T^rf^r II >w., ( 5^ ), II
 II 5fqm I q%fq ^nrift ?t*niT?qnTqt gfqRqsnf i^q^q* HqRr 11
 
 63. The affix vnn comes, after 'the word pathin,
-being in the seventh casein construction, when the senseis “versed therein or skilled therein’’'.
+being in the seventh casein construction, when the senseis
+“versed therein or skilled therein’’'.
 
 Thus qfrr ^?B: = qqq7! (qflpj+f;g=q? 5 +f;g'VI. 4 .i 44 =q^+»T^ VII.i.i ).
 
@@ -16433,7 +16559,8 @@ Thus qfrr ^?B: = qqq7! (qflpj+f;g=q? 5 +f;g'VI. 4 .i 44 =q^+»T^ VII.i.i ).
 
 5q?T^ II
 
-G4-. The affix kan (I — comes in the sense of ‘versed therein, skillet} therein’, after the nominal stems akarsha &c,, being in the seventh case in construction.
+G4-. The affix kan (I — comes in the sense of
+‘versed therein, skillet} therein’, after the nominal stems akarsha &c,, being in the seventh case in construction.
 
 Thus 3u^fTO: = 9TR!^hWW=- Another reading Iws »rrq!q (Bohtlingk)
 
@@ -16490,7 +16617,8 @@ fRuii ?»I^, !T I RiNaRf I W*l?IStr^ffl«iltitMi<H-
 
 68. The affix kan comes after the word
 
-®^sya, being in the third case in construction, when the sense ‘‘ to supply richly with it
+®^sya, being in the third case in construction, when the sense
+‘‘ to supply richly with it
 
 921
 
@@ -16509,7 +16637,8 @@ perfect in form’.
 wrft II VK W II ) II
 
 69. The affix kan comes after the word ah§a ‘a
-share ’ in the second-case in construction, the sense being ‘ who must take that
+share ’ in the second-case in construction, the sense being
+‘ who must take that
 
 The word is used in the accusative in the aphorism, showing that the construction must be accusative. The word nom. is formed by adding to the root 5, the force of the affix being that of “ must, or necessity”. See III. 3. 170. The word will govern accusative and not genitive II. 3. 70.
 
@@ -16526,7 +16655,8 @@ The word must be in the fifth case in constiuction, by the very fact of its bein
 
 time, not long’ means “taken off”. Thus
 
-cloth just taken off the loom ’ i. e. an unbleached cloth. As ‘a new mantle ’ = or ti
+cloth just taken off the loom ’ i. e. an unbleached cloth. As
+‘a new mantle ’ = or ti
 
 11 vs? II II
 
@@ -16642,7 +16772,8 @@ case in construction, with the force of a genitive pese, when the sense is ‘ h
 
 The word iiisuft means ‘ head-man, leader, spokes-mat) ’. Thus
 
-Why do we say ‘when meaning a leader’? Witness Here there is no affixing.
+Why do we say ‘when meaning a leader’? Witness
+Here there is no affixing.
 
 siisqqq qwPT II II II aiqq, q;^ '
 
@@ -16930,7 +17061,8 @@ word ill first case in construction in the sense of ‘ whose it is/ or ‘ in w
 
 Thus irnirsRF ?iP?r=*TN!t nom. ‘having cows’, as
 
-be'fg substituted for h by VIII. 2. 9), as fifwri W " Similarly {Wraff H The word ffir shows that the use of and cog-
+be'fg substituted for h by VIII. 2. 9), as fifwri W "
+Similarly {Wraff H The word ffir shows that the use of and cog-
 
 nate affixes are restricted in their application. For example, a person who has three barley grains only will not be called II This affix comes
 
@@ -17224,7 +17356,8 @@ here rRr ‘there is salt In this pot’, we cannot say 5^ rj?;, nor
 
 •tl^r for H
 
-The affix C comes after and fiTiTs as ‘an ass, lit. having a wide throat'.
+The affix C comes after and fiTiTs as
+‘an ass, lit. having a wide throat'.
 
 ‘talkative’, fjnrnRit f!T: = ‘an elephant having tusks’. The word jsif
 
@@ -17336,7 +17469,8 @@ fW?ll .
 
 Bk. V. Cn. II. 5 n;]
 
-is added to > and then the affix and ^<T«r ; as R?Rt; II tTr+fHm-nrPRt; »B+rni:='#Hy »B+i>ra^=»iifl»ra: ii
+is added to > and then the affix and ^<T«r ; as
+R?Rt; II tTr+fHm-nrPRt; »B+rni:='#Hy »B+i>ra^=»iifl»ra: ii
 
 «T?T II \\\ II ^-3^ “
 
@@ -17490,7 +17624,9 @@ ft* II SttfNtffl^ ffffwiSf : II
 122. In the Chhandas, the affix vini is added
 diversely in the sense of matup.
 
-As st^^ftfWf. II Sometimes it is not added, as 5 ^ fs^fftft H Vdrt : — In the Chhandas, the final ST of ff, Tff and fff is lengthened optionally before ftif ; and it comes after 8 T^, n«aHl and fflt also : a^ fWl4I, ffrtV, ffflift, fftrtt, II Vdrt : — So also after f4, as fiit^ ll
+As st^^ftfWf. II Sometimes it is not added, as 5 ^ fs^fftft H
+Vdrt : — In the Chhandas, the final ST of ff, Tff and fff is lengthened optionally before ftif ; and it comes after 8 T^, n«aHl and fflt also : a^ fWl4I, ffrtV, ffflift, fftrtt, II
+Vdrt : — So also after f4, as fiit^ ll
 
 Vdrl : — Always after sttff, in the sacred as well as secular literature.
 As fttffrtl II
@@ -17503,7 +17639,8 @@ BTR and U
 
 VArt .-—The affix STRSffst comes after iqf and as II
 
-yArt .’—The affix comes after and as and II VArt So also after 5^??; the affix comes optionally; as,
+yArt .’—The affix comes after and as and II
+VArt So also after 5^??; the affix comes optionally; as,
 
 3 - 7 -
 
@@ -17517,7 +17654,8 @@ YAr ^ : — The affix in the same sense after as ar?^ ?T iEt^=*9r^:il
 
 VArL'—So also after as ^Rpri or ^ ?r II
 
-yArt:—rj:hQ affix comes after and As UrT*. and II VArt :— The affix ?h comes after srv in the sense of ‘not having that’, as ^ 'a beggar, who has not artha or wealth'. Otherwise sr^qr^ ‘rich’. All these are obtained by li
+yArt:—rj:hQ affix comes after and As UrT*. and II
+VArt :— The affix ?h comes after srv in the sense of ‘not having that’, as ^ 'a beggar, who has not artha or wealth'. Otherwise sr^qr^ ‘rich’. All these are obtained by li
 
 3 ^ II II II 3^ ii
 
@@ -17567,7 +17705,8 @@ II II II II
 
 1 ^'TRErfT »f«WR I srr ft^w^ i i
 
-12G. The irregularly formec] wor4 syamin denotes 'Sir or LorcV.
+12G. The irregularly formec] wor4 syamin denotes
+'Sir or LorcV.
 
 The affix arrf^ comes in the sense of lordship after the word \\ Thus = = Why do we say when meaning ‘Sir’,
 
@@ -17595,7 +17734,8 @@ sr?Ttr 1 ^To II !Tr'«off5f ii
 128. The af^x ini (f^) comes, in the sengo of matup,
 after a dvandva compound, after the name of 4 disease, and after anything denoting fault, when the thing found in a living being.
 
-Thus Dvandva: — 'a woman having a bracelet and a zone', ‘a woman having sankha and nOpur ornaments’, go after diseases :— ‘a leper’, ‘a white leper’. So aft?r names of faults:—
+Thus Dvandva: — 'a woman having a bracelet and a zone',
+‘a woman having sankha and nOpur ornaments’, go after diseases :— ‘a leper’, ‘a white leper’. So aft?r names of faults:—
 a
 
 Why do we say ‘ when found in a living being ?’ Observe •
@@ -17675,7 +17815,8 @@ II
 
 t Bk. V. Cn. II. § 135
 
-132 . The affix ini comes in the sense of matup, (to tlie exclusion of others), after nominal steps ending in dluirma, §lla. and varna.
+132 . The affix ini comes in the sense of matup,
+(to tlie exclusion of others), after nominal steps ending in dluirma, §lla. and varna.
 
 Thuswrjmrrt 11 ■m '» nnPin , ■nm*
 
@@ -17695,7 +17836,8 @@ srrfir ‘ a genus ’ ? Observe li
 
 II sr?rat ?i 54 i^ 11
 
-134 . The affix ini comes in the sense of matup, after the word varna, when the word so formed means a Brahmachdrin.
+134 . The affix ini comes in the sense of matup, after the word varna, when the word so formed means a
+Brahmachdrin.
 
 Thus ‘ a Brahmach^ri The first three or castes, who are entitled to the investiture with sacred thread, and lead the life of a Brahma-Student are so called, When the meaning is notofBrahmachari wehave
 
@@ -17797,7 +17939,8 @@ II II It 3^^ 11
 II ipiPt«js«ra irwiht* a^ q mif r ii
 
 140. The affix yua ( 3 ) comes in the sense of
-matup, after the word aham ‘T, and the indeclinable gubham ‘ good
+matup, after the word aham ‘T, and the indeclinable gubham
+‘ good
 
 Thus gn^! = inj<t> r wK , ‘selfish haughty’, ii45!=*wiiijh(K H ‘auspicious’, The ^ of g?i, makes the words St?«( and Padas ; and »i is changed into
 
@@ -17918,7 +18061,8 @@ II >?t??rrq?!r?Ji=ir wS 1
 7. The affix ( — comes after the word kiiii, a
 sarv’aiiS.ma, and bahu, when ending in the ablative case.
 
-As f^+qflr^=^+?rq(VII. 2. 104)=^^:, qfth frq, n II <; 11 q^TH ii q#:, ^ ii
+As f^+qflr^=^+?rq(VII. 2. 104)=^^:, qfth frq, n
+II <; 11 q^TH ii q#:, ^ ii
 
 ffir: II <T 3 ?q»qretTl%-, 1 fRt fl% qr^q
 
@@ -17935,7 +18079,8 @@ This affix comes when qft means ‘all ’ ; and srpr means ' both ’. Thus
 
 = qqq: ; • all round ’; srnrqh qv^RT: ‘on both sides ’.
 
-^qrqr^ ll ?o il q^ ii ^tTPir:, il II wqqqpwf^q: qtnqf%»qi qw grqqr Wff 1
+^qrqr^ ll ?o il q^ ii ^tTPir:, il
+II wqqqpwf^q: qtnqf%»qi qw grqqr Wff 1
 
 10. The affix tral (— -^) comes after kim, a sar-
 vanAma, and bahu, when ending in a locative.
@@ -17993,7 +18138,8 @@ Nora. ffiTf or ?! II
 
 Acfi. tT’r or it h
 
-Ins. .f5r>Twor?rwr»TTiTr=%sT>rwni Hat. or II
+Ins. .f5r>Twor?rwr»TTiTr=%sT>rwni
+Hat. or II
 
 Aht. iT??T! or ffn ||
 
@@ -18087,7 +18233,8 @@ I
 20. After these two (nominal stems iclam and tad),
 come respectively the affixes dd and rlul, in the Chhandas, and also the other affixes.
 
-The affix ft comes after ffqancl ff after n Thus fft (V. 3. 3), ttR (VII. 2. 102). So also npfw. and ttfr^ffilli As (Rig Veda VIII. 27. 1 1).
+The affix ft comes after ffqancl ff after n Thus fft (V. 3. 3), ttR (VII. 2. 102). So also npfw. and ttfr^ffilli As
+(Rig Veda VIII. 27. 1 1).
 
 3TJT?ra% ff?yf?TrTr'5<nH II II II 3T5r?m^, fk^r, ii
 
@@ -18095,13 +18242,15 @@ ffw= 1 5j?ftfrrf I tTT'tnqq fturprq 1 ^TTPifCsiiq
 
 21. The affix rhil ( — Lfs;) comes optionally,
 
-in denotin " time not of the current day, after the words ‘ kim, the .sarvandma, and balm &c.’ in the 7th case.
+in denotin " time not of the current day, after the words
+‘ kim, the .sarvandma, and balm &c.’ in the 7th case.
 
 The anuvritti of is not read into this sfttra. This is a general rule. Thus qtff or qtft (VI I. 2. 103), or ?tfr, or ttft II
 
 xltf. II II II titnra, SRl! 3T?tl^:,
 
-SHTTf., 3rqT^?T:,^?T.,;5fr^: II I fnrntr; q[H?i% qwtf 1 qf ftqm srffft: qimfmifli
+SHTTf., 3rqT^?T:,^?T.,;5fr^: II
+I fnrntr; q[H?i% qwtf 1 qf ftqm srffft: qimfmifli
 
 ffqq?rrqqiqqre'T‘qfr 1 q(f%q««ll ^!?nrarffEsq: II
 
@@ -18191,7 +18340,8 @@ II II II
 fm; I ff5fi w: «mp^-
 
 27. After words of ‘direction’, oiulitig in the loca-
-tive, abhative and nominative, and referring to ‘direction’, ‘locality’ or ‘time’, comes the affix astati (sTW^), without change of sen.se.
+tive, abhative and nominative, and referring to ‘direction’,
+‘locality’ or ‘time’, comes the affix astati (sTW^), without change of sen.se.
 
 The word i^ntTT* rncans ‘words denoting directions'. Thus has all these three significations in the following sentences, die lives
 
@@ -18276,7 +18426,8 @@ II f^5in^ fT'Tf'f "TWiRtr 11
 
 of astath
 
-The word is formed by changing siTT into and adding the affix II As ST'RW ftftr &c.
+The word is formed by changing siTT into and adding the affix
+II As ST'RW ftftr &c.
 
 V^rt: — So also when 3T7r is preceded by another word denoting direction, it is changed into pascha and ftti is added. As 4Rr*rT^4[> 11
 
@@ -18436,7 +18587,8 @@ ffw: II ^nnirar > ^ruT^en sr^, ft«i i q*«iHc(?i*eriHH*?<<
 43. The affix dlid comes after a nutnera], wlien
 the sense is a change in the apjwrrtionment OT distribution of substances.
 
-The word ^tiraii 's understood here. The word srfgcRT^ means ‘ matter, stuff, substance'. ‘change in numbers’. Thus to make one
+The word ^tiraii 's understood here. The word srfgcRT^ means
+‘ matter, stuff, substance'. ‘change in numbers’. Thus to make one
 
 into many, or to make many into one. Thus "isngr.t^ ‘divide one
 
@@ -18509,7 +18661,9 @@ This sfltra is made only to teach accent, for the word to which srq is sdded und
 
 54 ) lias udAtta on fft (III. i. 3 ) but when SfiJ is added, the accent falls '"i ^ (VI. I. t97). Thus fit 4 W qpT! = ‘the moiety’. Similarly ‘ the
 
-one-third’. Why do we say when ‘part’ is meant? Otherwise, there is no change 'n accent. The affix always comes in forming ordinal numbers and for no Ollier purpose, for the in words like gtgqfq is not significant as it is not an
+one-third’. Why do we say when ‘part’ is meant? Otherwise, there is no change
+'n accent. The affix always comes in forming ordinal numbers and for no
+Ollier purpose, for the in words like gtgqfq is not significant as it is not an
 
 959
 
@@ -18532,7 +18686,8 @@ This is for accent also. Thus Utmp Iw- » Why
 
 we sav ‘before eleven’? Observe no change of
 
-m riw Why < 1 . -ve »y 'no. i,. tl.c Cl.lmnd..'? Ob,.„e, (Wri ha. acatc o„ the linal bci«c formed by w precedd
+m riw Why < 1 . -ve »y 'no. i,. tl.c Cl.lmnd..'? Ob,.„e,
+(Wri ha. acatc o„ the linal bci«c formed by w precedd
 
 by 4^’ 4^.^’
 
@@ -18548,7 +18703,8 @@ is included. Thus ^g: or ^=. or fell „ ^ -r ,,
 
 51 After tlie words shashtha and ashUima thcic cme' respectively -if, and 5? elision of tte
 
-affix when the n.eaning is a division of a nieasnre called raanr „y giain, or the p.art of the body of a beast respecUve y The word ,R mean, a gr.ain wdeh! (« wna ffw); Th.> .. „cemc.,f.cr„..hcna di.idon ”7":.';
+affix when the n.eaning is a division of a nieasnre called raanr „y giain, or the p.art of the body of a beast respecUve y
+The word ,R mean, a gr.ain wdeh! (« wna ffw); Th.> .. „cemc.,f.cr„..hcna di.idon ”7":.';
 
 ” es after when a P»'t Tie
 
@@ -19034,7 +19190,8 @@ In the alternative we have gpri^ahso. As 3 T 55 R’r»Ttft =
 
 base, as ll Similarly qfi^; or ll
 
-Why do we say ‘ after a polysyllable?” Observe q^t, ^qqr: II Why do we say * being a Man-name ’ ? Observe , >Tqqr^q»: which arc
+Why do we say ‘ after a polysyllable?” Observe q^t, ^qqr: II
+Why do we say * being a Man-name ’ ? Observe , >Tqqr^q»: which arc
 
 epithets and not Proper Nouns or these are names of quadrupeds.
 
@@ -19043,7 +19200,8 @@ II vy*.!! ll ^ II
 II arpjxqrarPiRiTrft i Jfm ^r^Rqi
 
 79. Also the affixes ghan (i_?pqr) and ilach
-(?^) come after a word of more than two syllables, being the name of a human being, when compassion or courtesy joined With compassion is expressed.
+(?^) come after a word of more than two syllables, being the name of a human being, when compassion or courtesy joined
+With compassion is expressed.
 
 The force of *q‘ is that the other affix qrq also comes, as well as 5 ^ ll ^Thus from qqqqf we have: 'tftq.', qf^i H from
 
@@ -19100,7 +19258,8 @@ II II II s,
 
 ffri: II rirt i ngt sinf^w ^
 
-II 1 BfTTirT^ ^ H I STHTTPnr^^ ^ ll
+II 1 BfTTirT^ ^ H
+I STHTTPnr^^ ^ ll
 
 mo 1 ftHi sfy urnmt miisii « ^ "
 
@@ -19303,7 +19462,8 @@ WITT ‘which of you. Sirs, is a Katha Brfihmana?’ ittt% *T^ ^
 
 ‘that one of you, Sirs, who is a Katha, let him come’. The word ‘optionally’ indicates that the affix wrr^(V. 3. 71) also comes, as ijafr >TW 5 i^''
 
-II This idea may be expressed by a sentence also, owing to the HfTfipTO(IV. I. 82): as,
+II This idea may be expressed by a sentence also, owing to the
+HfTfipTO(IV. I. 82): as,
 
 Why do we say ‘when question is that of caste’? Observe, it
 Here the question is about a Name: and not jAti. The word |
@@ -19323,7 +19483,8 @@ may be inferred from the stttra (II. 1.63)
 MMIH, II Vi II II «13iTq(, UT^IH 5?nT^) II
 
 94. After the word according to the opinion
-of Eastern grammarians, may be added the affixes datarach and (lataniach in tlie above senses.
+of Eastern grammarians, may be added the affixes datarach and
+(lataniach in tlie above senses.
 
 The ^ draws in That is TfTT^ comes when one out of two
 
@@ -19633,7 +19794,8 @@ gflf^TOf, srcTf di^i» 5 , sRti^nJt-Tra^qni il
 II i»u'i4>ffi'44r trq; 31134 i qajT+'fVy'M i qrijliti q snsq^iftftqwjr-
 
 114. To a name expressing a multitude living by
-the trade of arms, is added the affix ftyat (+'—q' with the fem. ill ?), when it is the name among the Valiika, but not when it is the name of a Brdhmana, nor when the word is Edjanya.
+the trade of arms, is added the affix ftyat (+'—q' with the fem. ill ?), when it is the name among the Valiika, but not when it is the name of a Brdhmana, nor when the word is
+Edjanya.
 
 The anuvritti of srf^pmi 'l^’cs not govern this sfltra. Thus
 
@@ -19641,7 +19803,8 @@ pl. ^Wtf^rr:, fem. wm-, pl. gj^ir: fem. wriit.
 
 pl. »IB4T: fem. iinwt II
 
-Why do we say ‘ living by the profession of arms ’ ? Observe H Why do we say ‘ a multitude ’? Observe otHT H Why do we say
+Why do we say ‘ living by the profession of arms ’ ? Observe
+H Why do we say ‘ a multitude ’? Observe otHT H Why do we say
 * amongst the V^hika?’ Observe (I Why do we say “not a BrAk'
 
 mana or the word-form RAjanya ” ? Observe ifPTRTT STTIW*, CHFIT' ••
@@ -19730,7 +19893,8 @@ The srn here is Patronymic. Otherwi.se srrpTR^ 5?^^: and anwf^: the affix here i
 
 respectively.
 
-mK<H:ds;N i: il II «t^ II srn^pr:, ?nrnTT: II I ^Tr3% ^ n a sTsi uu i i
+mK<H:ds;N i: il II «t^ II srn^pr:, ?nrnTT: II
+I ^Tr3% ^ n a sTsi uu i i
 
 119. Tlie affixes nya &c, (V. 3. 112 &c) are call-
 ed tadrdja.
@@ -19814,7 +19978,8 @@ II ♦ti'<iR*«i! ip^ Hifir I ii
 3. The affix kan ( i— «) comes in the sense of
 “ like tliat or specialty ”, after the words sthhla &c.
 
-This debars the affix 5 tnftiR.(V. 3. 69). Thus So also 11^55: II
+This debars the affix 5 tnftiR.(V. 3. 69). Thus
+So also 11^55: II
 
 BK. V. Ch. IV. § 5 ]
 
@@ -20201,7 +20366,8 @@ ant)”, w'e have 3T5fH^ "abundance of grain”. But in the second ca'^e, (takin
 
 ^ II II 11 11
 
-22 . AVIrmi tliiit, wlioruof something is made or subsists in, is a multitude, then tlie affixes expressing a great qiiaiititv (IV. 2 . 37 &c) may al.so be employed to denote “made thereof, siilisisting tlierein ”.
+22 . AVIrmi tliiit, wlioruof something is made or subsists in, is a multitude, then tlie affixes expressing a great qiiaiititv (IV. 2 . 37 &c) may al.so be employed to denote
+“made thereof, siilisisting tlierein ”.
 
 The "sf shows that tmz also comes in the same sense. Thus ^TfW' sjfnr: n^TffT: = (IV. 2 . 47 ) or ; .so also or
 
@@ -20219,7 +20385,8 @@ Bk. V. CiT. IV. §. 25 ]
 
 . , comes, without chan o'-
 
-mg the sense, after the words ananta, dvasatha, itiha and I ) lies h cl) a.
+mg the sense, after the words ananta, dvasatha, itiha and
+I ) lies h cl) a.
 
 Thus 3 TTWt?m:= ‘ a cl welling place, a sanctuary
 
@@ -20263,7 +20430,8 @@ The word qrft^ is understood here also. Thus = TICIH “ water,
 
 meant for washing the feet ’’. So alsosT^iqil The accent of these words is governed by VI. i. 213, the udfttta being on the first syllable.
 
-The q’ in the siltra iinplies the inclusion of words other than and not mentioned here. The affi.'c applies toother words also, ns JrstrrnT: 1 So also
+The q’ in the siltra iinplies the inclusion of words other than and not mentioned here. The affi.'c applies toother words also, ns
+JrstrrnT: 1 So also
 
 3PT, T#, qq, me, iR, qm H These words take qn in the Vedas. Thus
 
@@ -20381,7 +20549,8 @@ Why do we say ‘hiot permanent.” Observe r?fR#r “a red cow”.
 
 F^fr/:--The derivative of ?gf^ may not take the gender of the primitive, as ^f ^ch i or r^lRfd^I ? 3 nHd H
 
-n II q^ II (qiq;) n II r% qr qqfq i
+n II q^ II (qiq;) n
+II r% qr qqfq i
 
 32. The affix ^ comes after the word ®Ht?r mean-
 ing a substance dyed red.
@@ -20461,7 +20630,8 @@ Bk V. Ch. IV. §, 40 ]
 
 srij It
 
-Trfi;^;^) 3Trwt=, 9Tmr?T*m=, ?rp?rR: 11 II II ^ q;^ II 11
+Trfi;^;^) 3Trwt=, 9Tmr?T*m=, ?rp?rR: 11
+II II ^ q;^ II 11
 
 ff^! H w^ProwTstr^f ^flHMi«i^rif soi_jn?i% vi^ n
 
@@ -20469,7 +20639,8 @@ ff^! H w^ProwTstr^f ^flHMi«i^rif soi_jn?i% vi^ n
 not mean a species.
 
 Thus sqqq “he drinks medicine", ^tqvi “he gives medicines”.
-Why do we say "when not meaning a ^nfft or species”. Observe, ^iqqjf ‘the herbs are growing in the field.’
+Why do we say "when not meaning a ^nfft or species”. Observe, ^iqqjf
+‘the herbs are growing in the field.’
 
 swrfrww II \<: II II srirTf^?:q;, g, (stw) 11
 
@@ -20586,7 +20757,8 @@ each”. So also ll Similarly after words in the singular number as, qoT# “he 
 
 by which the sense of unit is expressed is called eka-vachana. The words kArsh^pana &c denote quantity, but their function in the sentence is to denote one-ness i. e. one to each, though in fact many are given.
 
-Why de we say “after Numerals and units of coin”? Observe ^ “he gives a pot to each”. Why do we say “when a distributive sense is
+Why de we say “after Numerals and units of coin”? Observe ^
+“he gives a pot to each”. Why do we say “when a distributive sense is
 meant”? Observe ||r “He gives two”. ^5Tqh^?r^“he gives a k^rsh-
 ^pana”.
 
@@ -20647,7 +20819,8 @@ ffir: 1 3tRr*w? w sRniv: 1 1 ^4t Rts^r 1 stRrsviRftqq nwnn
 
 nftr: iTcq% qr ^ ^ i
 
-4d. d’hc affi.x tasi conics aftt'r tliat Instrumental case which docs not denote an aginit, and is governed by a verb having the sense of ‘‘to excel”, "not to give way”, and “to blame”,
+4d. d’hc affi.x tasi conics aftt'r tliat Instrumental case which docs not denote an aginit, and is governed by a verb having the sense of ‘‘to excel”, "not to give way”, and
+“to blame”,
 
 Thus or or 11 This
 
@@ -20658,7 +20831,8 @@ Similarly or or •^rft^nT: fim- “blamed owing to his bad
 
 conduct".
 
-Why do we say “when not denoting an agent”? Observe “blamed by Devadatta”.
+Why do we say “when not denoting an agent”? Observe
+“blamed by Devadatta”.
 
 ^Fnrmqrqqmm ii «\9 ii ll qrq, qr, ll
 
@@ -20698,7 +20872,8 @@ ending in the sixth case, when the sense is tljat of a partyname or fixction.
 
 Taking sides with one faction or another is called H Thus^f
 
-II ‘The Devas became Arjunite.s'. So also “The Adityas became Karnaites”.
+II ‘The Devas became Arjunite.s'. So also
+“The Adityas became Karnaites”.
 
 Why do we say “when it denotes a Party-name ? ” Observe,
 
@@ -20726,7 +20901,8 @@ II fT^r^Rr »fmt sg^rTTR' i 5 irw i ^rro-
 «T«qr>tr% Pr^igr^n r?: irsiqr i
 
 50. The affix clivi comes after a word, wlicn the
-agent lias attained to the new state expressed hy the word, what the thing previously was not, and when tlic verbs kpi ‘ to make ’, ^ ‘ to be ’, and ‘ to he ’ are conjoined with it.
+agent lias attained to the new state expressed hy the word, what the thing previously was not, and when tlic verbs kpi
+‘ to make ’, ^ ‘ to be ’, and ‘ to he ’ are conjoined with it.
 
 The words 3T^dd4tR s'"® words of Pfinini, but of the VArtika-K 5 ra, and read into the sfitra by the author of KASika. When something or somebody has become that which is c.xpresscd b}' the stem, then this affix (% 5 r
 
@@ -21289,7 +21465,8 @@ imtPT “whose four are gone”. ‘whose
 
 four are good
 
-The next eleven words are Dvandva compounds. They are clear Thus ^ ‘the man and woman’ but not here f^g[T«
+The next eleven words are Dvandva compounds. They are clear
+Thus ^ ‘the man and woman’ but not here f^g[T«
 
 Jifir 3»*r^ towards women only ”. ?T5t|r5» =
 
@@ -21805,7 +21982,8 @@ fTJtn
 
 Y023
 
-Why do we say when forming an AvyaylbhAva compound ? Observe Those words of class which end in a consonant add in-
+Why do we say when forming an AvyaylbhAva compound ? Observe
+Those words of class which end in a consonant add in-
 
 variably ( ) the affix tach in spite of V. 4. 1 1 1. The anuvptti of avayaylbhAva extends iipto V. 4. 1 13.
 
@@ -21869,7 +22047,8 @@ II \ II II fn^-, ( 2 *?) II
 
 II P i Raim w rf5»i 4 Nr?rr^ >nit4r %n5R?Jtmratat ii
 
-112 . The affix tach comes after an Avyayibh^lva compound ending in ‘ giri ’, according to the opinion of the Grrammarian Senaka.
+112 . The affix tach comes after an Avyayibh^lva compound ending in ‘ giri ’, according to the opinion of the
+Grrammarian Senaka.
 
 Thus or sTJafnft. tTPrmor sqfirR il The name of Senaka
 
@@ -22429,7 +22608,8 @@ I iTf j#^Wt >T^f^ ?T«iranTfr iiwwr n^iTHnimm 1
 
 ^ w:iw% ssr?VT "
 
-14G. The filial letter of kakuda is dropped in a Balmvrihi, wlien it denotes age or condition of animals.
+14G. The filial letter of kakuda is dropped in a
+Balmvrihi, wlien it denotes age or condition of animals.
 
 The word means the changes which things undergo by lapse
 
@@ -22481,7 +22661,8 @@ formed Bahuvrihi compounds, denoting “a friend” a foe ” respectively.
 
 The word 55^ is derived from 5 f the am of 5^ being the Bahuvrihi. ft means one whose heart is favourably disposed another. So also is derived from he whose Iieart is evil.
 
-Why do we say “ whin meaning a friend and a foe respec Observe ‘ the kind-hearted, merciful 5lfJl»irr: " the c
+Why do we say “ whin meaning a friend and a foe respec
+Observe ‘ the kind-hearted, merciful 5lfJl»irr: " the c
 
 ed thief”.
 

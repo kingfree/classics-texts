@@ -69,7 +69,8 @@ Stendhal's three prefaces to this work on Love are not an encouraging opening. T
 
 A glance at the headings of the chapters gives an idea of the breadth of Stendhal's treatment of love. He touches on every side of the social relationship between man and woman; and while considering the disposition of individual nations towards love, gives us a brilliant, if one-sided, general criticism of these nations, conscious throughout of the intimate connexion in any given age between its conceptions of love and the status of woman.
 
-Stendhal's ideal of love has various names: it is generally "passion-love," but more particularly "love
+Stendhal's ideal of love has various names: it is generally
+"passion-love," but more particularly "love
 
 [Pg vi] _à l'italienne._"[1] The thing in itself is always the same--it is the love of a man and a woman, not as husband and wife, not as mistress and lover, but as two human beings, who find the highest possible pleasure, not in passing so many hours of the day or night together, but in living one life. Still more, it is the attachment of two free fellow-creatures--not of master and slave.
 
@@ -93,7 +94,8 @@ Stendhal was beset with a horror of being artistic. Was it not he who said of an
 
 The translation makes no attempt to hide these peculiarities or even to make too definite a sense from a necessarily doubtful passage.[4] Its whole aim is to reproduce
 
-[Pg ix] Stendhal's essay in English, just as it stands in French. No other English translation of the whole work exists: only a selection of its maxims translated piece-meal.[5] Had a translation existed, we should certainly not have undertaken another. As it is, we have relied upon a great sympathy with the author, and a studied adhesion to what he said, in order to reconstruct this essay--encouraged by the conviction that the one is as necessary as the other in order to obtain a satisfactory result. Charles Cotton's _Montaigne_ seems to us the pattern of all good translations.
+[Pg ix]
+Stendhal's essay in English, just as it stands in French. No other English translation of the whole work exists: only a selection of its maxims translated piece-meal.[5] Had a translation existed, we should certainly not have undertaken another. As it is, we have relied upon a great sympathy with the author, and a studied adhesion to what he said, in order to reconstruct this essay--encouraged by the conviction that the one is as necessary as the other in order to obtain a satisfactory result. Charles Cotton's _Montaigne_ seems to us the pattern of all good translations.
 
                    *       *       *       *       *
 
@@ -125,7 +127,8 @@ Here it is interesting to observe that Stendhal, in gathering his evidence, make
 The books mentioned by Stendhal are of two distinct kinds. There are those, from which he draws evidence and support for his own theories, and in which the connexion with love is only incidental (Shakespeare's Plays, for example, _Don Juan_ or the _Nouvelle Héloïse_), and others whose authors are really his forerunners, such as André le Chapelain.[9] Stendhal gives some account of this curious writer, who perhaps comes nearer his own analytical method than any later writer.
 In fact, we have called Stendhal unique perhaps too rashly--there are others he does not mention, who, in a less sustained and intentional way, have attempted an analytical, and still imaginative, study of love. Stendhal makes no mention of a short essay on Love by Pascal, which certainly falls in the same category as his own. It is less illuminating than one might expect, but to read it is to appreciate still more the restraint, which Stendhal has consciously forced upon himself. Others also since
 
-[Pg xiii] Stendhal--Baudelaire, for instance--have made casual and valuable investigations in the Stendhalian method. Baudelaire has here and there a maxim which, in brilliance and exactitude, equals almost anything in this volume.[10]
+[Pg xiii]
+Stendhal--Baudelaire, for instance--have made casual and valuable investigations in the Stendhalian method. Baudelaire has here and there a maxim which, in brilliance and exactitude, equals almost anything in this volume.[10]
 
 And then--though this is no place for a bibliography of love--there is Hazlitt's _Liber Amoris_. Stendhal would have loved that patient, impartial chronicle of love's ravages: instead of Parisian _salons_ and Duchesses it is all servant-girls and Bloomsbury lodging-houses; but the _Liber Amoris_ is no less pitiful and, if possible, more real than the diary of Salviati.
 
@@ -149,11 +152,14 @@ In number CLXV of "Scattered Fragments" (below, p. 328) Stendhal gives the list 
       Bezenval, Roland, Duclos, Horace Walpole, Evelyn, Hutchinson.
   Letters of Mademoiselle Lespinasse.
 
-[Pg xiv] All these are more or less famous works, with which, at least by name, the general reader is familiar. Brantôme's witty and entertaining writings, the _Letters of a Portuguese Nun_ and those of Mademoiselle de Lespinasse, perhaps the sublimest letters that have ever been written, are far less read than they deserve. The rest--excepting perhaps Scarron, Carlo Gozzi, Auguste La Fontaine, and one or two of the less-known Memoirs--are the common reading of a very large public.
+[Pg xiv]
+All these are more or less famous works, with which, at least by name, the general reader is familiar. Brantôme's witty and entertaining writings, the _Letters of a Portuguese Nun_ and those of Mademoiselle de Lespinasse, perhaps the sublimest letters that have ever been written, are far less read than they deserve. The rest--excepting perhaps Scarron, Carlo Gozzi, Auguste La Fontaine, and one or two of the less-known Memoirs--are the common reading of a very large public.
 
-This list of books is mentioned as the select library of Lisio Visconti, who "was anything but a great reader." Lisio Visconti is one of the many imaginary figures, behind which hides Stendhal himself; we have already suggested one reason for this curious trait. Besides Lisio Visconti and Salviati, we meet Del Rosso, Scotti, Delfante, Pignatelli, Zilietti, Baron de Bottmer, etc. etc. Often these phantom people are mentioned side by side with a character from a book or a play or with someone Stendhal had actually met in life. General Teulié[11] is a real person--Stendhal's superior officer on his first expedition in Italy: Schiassetti is a fiction. In the same way the dates, which the reader will often find appended to a story or a note, sometimes give the date of a real event in Stendhal's life, while at other times it can be proved that, at the particular time given, the event mentioned could not have taken place. This falsification of names and dates was a mania with Stendhal. To most of his friends he gave a name completely different from their real one, and adopted with each of them a special pseudonym for himself. The list of Stendhal's pseudonyms is extensive and amusing.[12] But he was not always thorough in his system of disguise: he is even known to have written from Italy a letter in cypher, enclosing at the same time the key to the cypher!
+This list of books is mentioned as the select library of Lisio
+Visconti, who "was anything but a great reader." Lisio Visconti is one of the many imaginary figures, behind which hides Stendhal himself; we have already suggested one reason for this curious trait. Besides Lisio Visconti and Salviati, we meet Del Rosso, Scotti, Delfante, Pignatelli, Zilietti, Baron de Bottmer, etc. etc. Often these phantom people are mentioned side by side with a character from a book or a play or with someone Stendhal had actually met in life. General Teulié[11] is a real person--Stendhal's superior officer on his first expedition in Italy: Schiassetti is a fiction. In the same way the dates, which the reader will often find appended to a story or a note, sometimes give the date of a real event in Stendhal's life, while at other times it can be proved that, at the particular time given, the event mentioned could not have taken place. This falsification of names and dates was a mania with Stendhal. To most of his friends he gave a name completely different from their real one, and adopted with each of them a special pseudonym for himself. The list of Stendhal's pseudonyms is extensive and amusing.[12] But he was not always thorough in his system of disguise: he is even known to have written from Italy a letter in cypher, enclosing at the same time the key to the cypher!
 
-[Pg xv] We have only to make a few additions to Lisio Visconti's list of books already mentioned, in order to have a pretty fair account of the main sources of reference and suggestion, to which Stendhal turned in writing his _De l'Amour_.[13] There are Rousseau's _Nouvelle Héloïse_ and _Émile_. Stendhal holds that, except for very green youth, the _Nouvelle Héloïse_ is unreadable. Yet in spite of its affectation, it remained for him one of the most important works for the study of genuine passion. Then we must add the _Liaisons Dangereuses_--a work which bears certain resemblances to Stendhal's _De l'Amour_. Both are the work of a soldier and both have a soldierly directness; for perfect balance and strength of construction few books have come near the _Liaisons Dangereuses_--none have ever surpassed it. There is the _Princesse de Clèves_ of Madame de Lafayette and _Corinne_ by Madame de Staël, whose typically German and extravagant admiration for Italy touched a weak spot in Stendhal. After Chateaubriand's _Génie du Christianisme_, which Stendhal also refers to more than once, the works of Madame de Staël were, perhaps, the greatest working influence in the rise of Romanticism. What wonder, then, that Stendhal was interested?
+[Pg xv]
+We have only to make a few additions to Lisio Visconti's list of books already mentioned, in order to have a pretty fair account of the main sources of reference and suggestion, to which Stendhal turned in writing his _De l'Amour_.[13] There are Rousseau's _Nouvelle Héloïse_ and _Émile_. Stendhal holds that, except for very green youth, the _Nouvelle Héloïse_ is unreadable. Yet in spite of its affectation, it remained for him one of the most important works for the study of genuine passion. Then we must add the _Liaisons Dangereuses_--a work which bears certain resemblances to Stendhal's _De l'Amour_. Both are the work of a soldier and both have a soldierly directness; for perfect balance and strength of construction few books have come near the _Liaisons Dangereuses_--none have ever surpassed it. There is the _Princesse de Clèves_ of Madame de Lafayette and _Corinne_ by Madame de Staël, whose typically German and extravagant admiration for Italy touched a weak spot in Stendhal. After Chateaubriand's _Génie du Christianisme_, which Stendhal also refers to more than once, the works of Madame de Staël were, perhaps, the greatest working influence in the rise of Romanticism. What wonder, then, that Stendhal was interested?
 To the letters of Mlle. de Lespinasse and of the Portuguese Nun we must add the letters of Mirabeau, written during his imprisonment at Vincennes, to Sophie de Monnier. Further, we must add the writings of certain moral teachers whose names occur frequently in the following pages: Helvétius, whom Clarétie[14] amusingly calls the _enfant terrible_ of the philosophers; de Tracy[15]; Volney, author of the once celebrated _Ruines_, traveller and philosopher. These names are only the most important. Stendhal's reading was
 
 [Pg xvi] extensive, and we might swell the list with the names of Montesquieu, Condillac, Condorcet, Chamfort, Diderot--to name only the moralists.
@@ -214,7 +220,8 @@ But _De l'Amour_, Stendhal himself considered his most important work; it was wr
 
 Within the last year have appeared the first volumes of a new French edition of Stendhal's works, published by Messrs. Honoré and Edouard Champion of Paris.
 
-[Pg xxii] It will be the most complete edition of Stendhal's works yet published and is the surest evidence that Stendhal's position in French literature is now assured. The volume containing _De l'Amour_ has not yet appeared.
+[Pg xxii]
+It will be the most complete edition of Stendhal's works yet published and is the surest evidence that Stendhal's position in French literature is now assured. The volume containing _De l'Amour_ has not yet appeared.
 
 The basis of this translation is the first edition, to which we have only added three prefaces, written by Stendhal at various, subsequent dates and all well worth perusal. Apart from these, we have preferred to leave the book just as it appeared in the two editions, which were published in Stendhal's own lifetime.
 
@@ -259,7 +266,8 @@ P. and C. N. S. W.
 
 [17] See Chap. XLI, p. 160, n. 4, below.
 
-[18] "Like the passion of Love that lends Beauties and Graces to the Person it does embrace; and that makes those who are caught with it, with a depraved and corrupt Judgment, consider the thing they love other and more perfect than it is."--Montaigne's _Essays_, Bk. II, Chapter XVII (Cotton's translation.) This is "crystallisation"--Stendhal could not explain it better.
+[18] "Like the passion of Love that lends Beauties and Graces to the Person it does embrace; and that makes those who are caught with it, with a depraved and corrupt Judgment, consider the thing they love other and more perfect than it is."--Montaigne's _Essays_, Bk. II, Chapter XVII (Cotton's translation.) This is
+"crystallisation"--Stendhal could not explain it better.
 
 We cannot here forgo quoting one more passage from Montaigne, which bears distinctly upon other important views of Stendhal. "I say that Males and Females are cast in the same Mould and that, Education and Usage excepted, the Difference is not great.... It is much more easy to accuse one Sex than to excuse the other. 'Tis according to the Proverb--'Ill may Vice correct Sin.'" (Bk. Ill, Chap. V).
 
@@ -387,7 +395,8 @@ Although it deals with Love, this little book is no novel, and still less is it 
 
 I know one or two Secretaries of Legation who will, at their return, be able to tender me their services. Till then what can I say to the people who deny the facts of my narration? Beg them not to listen to it.
 
-[Pg 3] The form I have adopted may be reproached with egoism. A traveller is allowed to say: "_I_ was at New York, thence _I_ embarked for South America, _I_ made my way back as far as Santa-Fé-de-Bogota. The gnats and mosquitoes made _my_ life a misery during the journey, and for three days _I_ couldn't use _my_ right eye."
+[Pg 3]
+The form I have adopted may be reproached with egoism. A traveller is allowed to say: "_I_ was at New York, thence _I_ embarked for South America, _I_ made my way back as far as Santa-Fé-de-Bogota. The gnats and mosquitoes made _my_ life a misery during the journey, and for three days _I_ couldn't use _my_ right eye."
 
 The traveller is not accused of loving to talk of himself: all his _me's_ and _my's_ are forgiven; for that is the clearest and most interesting manner of telling what he has seen.
 
@@ -422,7 +431,8 @@ Imagine a fairly complicated geometrical figure, drawn with white chalk on a lar
 
 This is a cause of obscurity that I shall never be able to eliminate.
 
-[Pg 7] Love resembles what we call the Milky Way in heaven, a gleaming mass formed by thousands of little stars, each of which may be a nebula.
+[Pg 7]
+Love resembles what we call the Milky Way in heaven, a gleaming mass formed by thousands of little stars, each of which may be a nebula.
 Books have noted four or five hundred of the little feelings hanging together and so hard to recognise, which compose this passion. But even in these, the least refined, they have often blundered and taken the accessory for the principal. The best of these books, such as the _Nouvelle Héloïse_, the novels of Madame Cottin, the Letters of Mademoiselle de Lespinasse and _Manon Lescaut_, have been written in France, where the plant called Love is always in fear of ridicule, is overgrown by the demands of vanity, the national passion, and reaches its full height scarcely ever.
 
 What is a knowledge of Love got from novels? After seeing it described--without ever feeling it--in hundreds of celebrated volumes, what is to be said of seeking in mine the explanation of this madness?
@@ -492,7 +502,8 @@ The Essay on Love had no claim to merit except the number of the fine shades of 
 It had never even crossed my mind to solicit articles in the papers: such a thing would have seemed to me an ignominy. And yet no work was in more pressing need of recommendation to the patience of the reader.
 Under the menace of becoming unintelligible at the very outset, it was necessary to bring the public to accept the new word "crystallisation," suggested as a lively expression for that collection of strange fancies, which we weave round our idea of the loved one, as true and even indubitable realities.
 
-[Pg 14] At that time wholly absorbed in my love for the least details, which I had lately observed in the Italy of my dreams, I avoided with care every concession, every amenity of style, which might have rendered the Essay on Love less peculiarly fantastic in the eyes of men of letters.
+[Pg 14]
+At that time wholly absorbed in my love for the least details, which I had lately observed in the Italy of my dreams, I avoided with care every concession, every amenity of style, which might have rendered the Essay on Love less peculiarly fantastic in the eyes of men of letters.
 
 Further, I was not flattering to the public. Literature at that time, all defaced by our great and recent misfortunes, seemed to have no other interest than the consolation of our unhappy pride: it used to rhyme "_gloire_" with "_victoire_," "_guerriers_" with "_lauriers_,"[3] etc. The true circumstances of the situations, which it pretends to treat, seem never to have any attraction for the tedious literature of that period: it looks for nothing but an opportunity of complimenting that people, enslaved to fashion, whom a great man had called a great nation, forgetting that they were only great on condition that their leader was himself.
 
@@ -500,13 +511,15 @@ As the result of my ignorance of the exigencies of the humblest success, I found
 
 Now and now only, after half a century of revolutions, engrossing one after another our whole attention, now and now only after five complete changes in the form and the tendencies of our government, does the revolution just begin to show itself in our way of living. Love, or that which commonly appropriates Love's name and fills its place, was all-powerful in the France of
 
-[Pg 15] Lewis XV. Colonels were created by the ladies of the court; and that court was nothing less than the fairest place in the kingdom. Fifty years after, the court is no more; and the gift of a licence to sell tobacco in the meanest provincial town is beyond the power of the most surely established ladies of the reigning _bourgeoisie_ or of the pouting nobility.
+[Pg 15]
+Lewis XV. Colonels were created by the ladies of the court; and that court was nothing less than the fairest place in the kingdom. Fifty years after, the court is no more; and the gift of a licence to sell tobacco in the meanest provincial town is beyond the power of the most surely established ladies of the reigning _bourgeoisie_ or of the pouting nobility.
 
 It must be owned, women are out of fashion. In our brilliant _salons_ the young men of twenty affect not to address them; they much prefer to stand round the noisy talker dealing, in a provincial accent, with the question of the right to vote, and to try and slip in their own little word. The rich youths, who, to keep up a show of the good-fellowship of past times, take a pride in seeming frivolous, prefer to talk horses and play high in the circles where women are excluded. The deadly indifference which seems to preside over the relations of young men and the women of five-and-twenty, for whose presence society has to thank the boredom of marriage, will bring, perhaps, a few wise spirits to accept this scrupulously exact description of the successive phases of the malady called Love.
 
 Seeing the terrible change which has plunged us into the stagnation of to-day, and makes unintelligible to us the society of 1778, such as we find it in the letters of Diderot to Mlle. Voland, his mistress, or in the Memoirs of Madame d'Épinay, a man might ask the question, which of our successive governments has killed in us the faculty of enjoying ourselves, and drawn us nearer to the gloomiest people on the face of the earth? The only passable thing which that people have invented--parliament and the honesty of their parties--we are unable even to copy. In return, the stupidest of their gloomy conceptions, the spirit of dignity, has come among us to take the place of our French gaiety, which is to be found now only in the five hundred balls in the outskirts of Paris or in the south of France, beyond Bordeaux.
 
-[Pg 16] But which of our successive governments has cost us the fearful misfortune of anglicisation? Must we accuse that energetic government of 1793, which prevented the foreigners from coming to pitch their camp in Montmartre--that government which in a few years will seem heroic in our eyes and forms a worthy prelude to that, which under Napoleon, went forth to carry our name into all the capitals of Europe?
+[Pg 16]
+But which of our successive governments has cost us the fearful misfortune of anglicisation? Must we accuse that energetic government of 1793, which prevented the foreigners from coming to pitch their camp in Montmartre--that government which in a few years will seem heroic in our eyes and forms a worthy prelude to that, which under Napoleon, went forth to carry our name into all the capitals of Europe?
 
 We shall pass over the well-meaning stupidity of the _Directoire_, illustrated by the talents of Carnot and the immortal campaign of 1796-1797 in Italy.
 
@@ -525,7 +538,8 @@ Unnecessary to carry my investigation further: the reader will reflect and be qu
 [Pg 17]
                                 BOOK I
 
-[Pg 18] [Pg 19]
+[Pg 18]
+[Pg 19]
 
                                 ON LOVE
 
@@ -557,7 +571,8 @@ The happiest case of this uninspiring relationship is that in which to physical 
 
 Sometimes, in vanity-love habit or despair of finding better produces a kind of friendship, of all kinds the least pleasant: it prides itself on its security, etc.[1]
 
-[Pg 21] Physical pleasure, being of our nature, is known to everybody, but it takes no more than a subordinate position in the eyes of tender and passionate souls. If they raise a laugh in the salons, if often they are made unhappy in the intrigues of society, in return the pleasure which they feel must remain always inaccessible to those hearts, whose beat only vanity and gold can quicken.
+[Pg 21]
+Physical pleasure, being of our nature, is known to everybody, but it takes no more than a subordinate position in the eyes of tender and passionate souls. If they raise a laugh in the salons, if often they are made unhappy in the intrigues of society, in return the pleasure which they feel must remain always inaccessible to those hearts, whose beat only vanity and gold can quicken.
 
 A few virtuous and sensitive women have scarcely a conception of physical pleasures: they have so rarely risked them, if one may use the expression, and even then the transports of passion-love caused bodily pleasure almost to be forgotten.
 
@@ -624,7 +639,8 @@ He is parried with indifference,[3] coldness, even anger, if he show too much as
 
 A woman behaves in this way, either because she wakes up from a moment of intoxication, and obeys the word of modesty, which she trembles to have infringed, or simply through prudence or coquetry.
 
-[Pg 25] The lover comes to doubt of the happiness, to which he looked forward: he scans more narrowly the reasons that he fancied he had for hope.
+[Pg 25]
+The lover comes to doubt of the happiness, to which he looked forward: he scans more narrowly the reasons that he fancied he had for hope.
 
 He would like to fall back upon the other pleasures of life, and finds them annihilated. He is seized with the fear of a terrible disaster, and at the same time with a profound preoccupation.
 
@@ -765,7 +781,8 @@ Are you deserted?--Crystallisation begins again; and every glance of admiration,
 "That happiness, that charm, I shall meet it no more. It is lost and the fault is mine!" You may look for happiness in sensations of another kind. Your heart refuses to feel them. Imagination depicts for you well enough the physical situation, mounts you well enough on a fast hunter
 in
 
-[Pg 32] Devonshire woods.[2] But you feel quite certain that there you would find no pleasure. It is the optical illusion produced by a pistol shot.
+[Pg 32]
+Devonshire woods.[2] But you feel quite certain that there you would find no pleasure. It is the optical illusion produced by a pistol shot.
 
 Gaming has also its crystallisation, provoked by the use of the sum of money to be won.
 
@@ -844,7 +861,8 @@ The woman: "When he says he loves me, isn't it for sport? Is his a solid charact
 
 On the man's side, hope depends simply on the actions of that which he loves--nothing easier to interpret. On the side of woman, hope must rest on moral considerations--very difficult rightly to appreciate.
 
-[Pg 37] Most men demand such a proof of love, as to their mind dissipates all doubts; women are not so fortunate as to be able to find such a proof. And there is in life this trouble for lovers--that what makes the security and happiness of one, makes the danger and almost the humiliation of the other.
+[Pg 37]
+Most men demand such a proof of love, as to their mind dissipates all doubts; women are not so fortunate as to be able to find such a proof. And there is in life this trouble for lovers--that what makes the security and happiness of one, makes the danger and almost the humiliation of the other.
 
 In love, men run the risk of the secret torture of the soul--women expose themselves to the scoffs of the public; they are more timid, and, besides, for them public opinion means much more.--"Sois considérée, il le faut."[2]
 
@@ -856,7 +874,8 @@ A woman, seeing her lover, reflects with rapidity, or yields to the happiness of
 
 The lover's part is simpler--he looks in the eyes of the woman he loves; a single smile can raise him to the zenith of happiness, and he looks continually for it.[3]
 
-[Pg 38] The length of the siege humiliates a man; on the contrary it makes a woman's glory.
+[Pg 38]
+The length of the siege humiliates a man; on the contrary it makes a woman's glory.
 
 A woman is capable of loving and, for an entire year, not saying more than ten or twelve words to the man whom she loves. At the bottom of her heart she keeps note how often she has seen him--twice she went with him to the theatre, twice she sat near him at dinner, three times he bowed to her out walking.
 
@@ -909,7 +928,8 @@ In gallant-love, and perhaps in passion-love during the first five minutes, a wo
 
 Hence the success of princes and officers.[1] The pretty women of the Court of old king Lewis XIV were in love with that sovereign.
 
-[Pg 42] Great care should be taken not to offer facilities to hope, before it is certain that admiration is there. It might give rise to dullness, which makes love for ever impossible, and which, at any rate, is only to be cured by the sting of wounded pride.
+[Pg 42]
+Great care should be taken not to offer facilities to hope, before it is certain that admiration is there. It might give rise to dullness, which makes love for ever impossible, and which, at any rate, is only to be cured by the sting of wounded pride.
 
 No one feels sympathy for the simpleton, nor for a smile which is always there; hence the necessity in society of a veneer of rakishness--that is, the privileged manner. From too debased a plant we scorn to gather even a smile. In love, our vanity disdains a victory which is too easy; and in all matters man is not given to magnifying the value of an offering.
 
@@ -932,7 +952,8 @@ Apparently, by love Del Rosso understands physical love, and Lisio passion-love.
 
 The beauty then, discovered by you, being the appearance of an aptitude for giving you pleasure, and pleasure being different from pleasure as man from man, the crystallisation formed in the head of each individual must bear the colour of that individual's pleasures.
 
-[Pg 44] A man's crystallisation of his mistress, or her _beauty_, is no other thing than the collection of all the satisfactions of all the desires, which he can have felt successively at her instance.
+[Pg 44]
+A man's crystallisation of his mistress, or her _beauty_, is no other thing than the collection of all the satisfactions of all the desires, which he can have felt successively at her instance.
 
 [1] _My Beauty_, promise of a character useful to _my_ soul, is above the attraction of the senses; that attraction is only one particular kind of attraction(7). 1815.
 
@@ -989,7 +1010,8 @@ Thus nothing is more favourable to the birth of love than a life of irksome soli
 
 The real fashionable world, such as was found at the
 
-[Pg 48] Court of France,[3] and which since 1780,[4] I think, exists no more, was unfavourable to love, because it made the solitude and the leisure, indispensable to the work of crystallisation, almost impossible.
+[Pg 48]
+Court of France,[3] and which since 1780,[4] I think, exists no more, was unfavourable to love, because it made the solitude and the leisure, indispensable to the work of crystallisation, almost impossible.
 
 Court life gives the habit of observing and making a great number of subtle distinctions, and the subtlest distinction may be the beginning of an admiration and of a passion.[5]
 
@@ -1143,9 +1165,11 @@ It is really on the same principle that you care next to nothing for the degree 
 
 My friend, brave Captain Trab, described to me this evening his feelings on seeing Mirabeau once upon a time. No one looking upon that great man felt a disagreeable sensation in the eyes--that is to say, found him ugly. People were carried away by his thundering words; they fixed their attention, they delighted in fixing their attention, only on what was beautiful in his face. As he had practically no beautiful features (in the sense of sculpturesque or picturesque beauty) they minded only what beauty he had of another kind, the beauty of expression.[1]
 
-[Pg 60] While attention was blind to all traces of ugliness, picturesquely speaking, it fastened on the smallest passable details with fervour--for example, the beauty of his vast head of hair. If he had had horns, people would have thought them lovely.[2]
+[Pg 60]
+While attention was blind to all traces of ugliness, picturesquely speaking, it fastened on the smallest passable details with fervour--for example, the beauty of his vast head of hair. If he had had horns, people would have thought them lovely.[2]
 
-[Pg 61] The appearance every evening of a pretty dancer forces a little interest from those poor souls, blasé or bereft of imagination, who adorn the balcony of the opera. By her graceful movements, daring and strange, she awakens their physical love and procures them perhaps the only crystallisation of which they are still capable. This is the way by which a young scarecrow, who in the street would not have been honoured with a glance, least of all from people the worse for wear, has only to appear frequently on the stage, and she manages to get herself handsomely supported. Geoffroy used to say that the theatre is the pedestal of woman. The more notorious and the more dilapidated a dancer, the more she is worth; hence the green-room proverb: "Some get sold at a price who wouldn't be taken as a gift." These women steal part of their passions from their lovers, and are very susceptible of love from pique.
+[Pg 61]
+The appearance every evening of a pretty dancer forces a little interest from those poor souls, blasé or bereft of imagination, who adorn the balcony of the opera. By her graceful movements, daring and strange, she awakens their physical love and procures them perhaps the only crystallisation of which they are still capable. This is the way by which a young scarecrow, who in the street would not have been honoured with a glance, least of all from people the worse for wear, has only to appear frequently on the stage, and she manages to get herself handsomely supported. Geoffroy used to say that the theatre is the pedestal of woman. The more notorious and the more dilapidated a dancer, the more she is worth; hence the green-room proverb: "Some get sold at a price who wouldn't be taken as a gift." These women steal part of their passions from their lovers, and are very susceptible of love from pique.
 
 How manage not to connect generous or lovable sentiments with the face of an actress, in whose features there is nothing repugnant, whom for two hours every evening we see expressing the most noble feelings, and whom otherwise we do not know? When at last you succeed in being received by her, her features recall such pleasing feelings, that the entire reality which surrounds her, however little nobility it may sometimes possess, is instantly invested with romantic and touching colours.
 
@@ -1215,7 +1239,8 @@ Love goes out at first sight towards a face, which reveals in a man at once some
 
 [1] _The Bride of Lammermoor_, Miss Ashton.
 
-A man who has lived finds in his memory numberless examples of "affairs," and his only trouble is to make his choice. But if he wishes to write, he no longer knows where to look for support. The anecdotes of the particular circles he has lived in are unknown to the public, and it would require an immense number of pages to recount them with the necessary circumstantiality. I quote for that reason from generally-known novels, but the ideas which I submit to the reader I do not ground upon such empty fictions, calculated for the most part with an eye to the picturesque rather than the true effect.
+A man who has lived finds in his memory numberless examples of
+"affairs," and his only trouble is to make his choice. But if he wishes to write, he no longer knows where to look for support. The anecdotes of the particular circles he has lived in are unknown to the public, and it would require an immense number of pages to recount them with the necessary circumstantiality. I quote for that reason from generally-known novels, but the ideas which I submit to the reader I do not ground upon such empty fictions, calculated for the most part with an eye to the picturesque rather than the true effect.
 
 [2] [Translation of Henri van Laun.--Tr.]
 
@@ -1250,7 +1275,8 @@ I have seen the amiable and noble Wilhelmina, the despair of the beaux of Berlin
 
 The preceding lines are the exact story of an event which was the topic of the day; for after a month or two poor Wilhelmina was unfortunate enough for people to take notice of her feelings. Such was the origin of that long series of troubles by which she perished so young and so tragically--poisoned by herself or her lover. All that we could see in this young Captain was that he was an excellent dancer; he had plenty of gaiety and still more assurance, a general air of good nature and spent his time with prostitutes; for the rest, scarcely a nobleman, quite poor and not seen at Court.
 
-[Pg 69] In these cases it is not enough to have no misgivings--one must be sick of misgivings--have, so to speak, the impatience of courage to face life's chances.
+[Pg 69]
+In these cases it is not enough to have no misgivings--one must be sick of misgivings--have, so to speak, the impatience of courage to face life's chances.
 
 The soul of a woman, grown tired, without noticing it, of living without loving, convinced in spite of herself by the example of other women--all the fears of life surmounted and the sorry happiness of pride found wanting--ends in creating unconsciously a model, an ideal.
 One day she meets this model: crystallisation recognises its object by the commotion it inspires and consecrates for ever to the master of its fortunes the fruit of all its previous dreams.[2]
@@ -1319,7 +1345,8 @@ In these decisive moments the one gains as much as the other loses: the prosaic 
 
 When at last, after an hour's trouble, this extremely painful effort has resulted in getting away from the enchanted gardens of the imagination, in order to enjoy quite simply the presence of what you love, it often happens--that you've got to take your leave.
 
-[Pg 75] All this looks like extravagance, but I have seen better still. A woman, whom one of my friends loved to idolatry, pretending to take offence at some or other want of delicacy, which I was never allowed to learn, condemned him all of a sudden to see her only twice a month.
+[Pg 75]
+All this looks like extravagance, but I have seen better still. A woman, whom one of my friends loved to idolatry, pretending to take offence at some or other want of delicacy, which I was never allowed to learn, condemned him all of a sudden to see her only twice a month.
 These visits, so rare and so intensely desired, meant an attack of madness, and it wanted all Salviati's strength of character to keep it from being seen by outward signs.
 
 From the very first, the idea of the visit's end is too insistent for one to be able to take pleasure in the visit. One speaks a great deal, deaf to one's own thoughts, saying often the contrary of what one thinks. One embarks upon discourses which have got suddenly to be cut short, because of their absurdity--if one manage to rouse oneself and listen to one's thoughts within. The effort we make is so violent that we seem chilly. Love hides itself in its excess.
@@ -1329,7 +1356,8 @@ And thus for ten days or so you think you have the courage to speak; but two day
 
 Just as you come into her _salon_, in order not to do or say some incredible piece of nonsense, you clutch in despair at the resolution of keeping your mouth shut and your eyes on her--in order at least to be able to remember her face. Scarcely before her, something like a kind of drunkenness comes over your eyes; you feel driven like a maniac to do strange actions; it is as if you had two souls--one to act and the other to blame your actions. You feel, in a confused way, that to turn your strained attention to folly would temporarily refresh the blood, and make you lose from sight the end of the visit and the misery of parting for a fortnight.
 
-[Pg 76] If some bore be there, who tells a pointless story, the poor lover, in his inexplicable madness, as if he were nervous of losing moments so rare, becomes all attention. That hour, of which he drew himself so sweet a picture, passes like a flash of lightning and yet he feels, with unspeakable bitterness, all the little circumstances which show how much a stranger he has become to her whom he loves. There he is in the midst of indifferent visitors and sees himself the only one who does not know her life of these past days, in all its details. At last he goes: and as he coldly says good-bye, he has the agonising feeling of two whole weeks before another meeting. Without a doubt he would suffer less never to see the object of his love again. It is in the style, only far blacker, of the Duc de Policastro, who every six months travelled a hundred leagues to see for a quarter of an hour at Lecce a beloved mistress guarded by a jealous husband.
+[Pg 76]
+If some bore be there, who tells a pointless story, the poor lover, in his inexplicable madness, as if he were nervous of losing moments so rare, becomes all attention. That hour, of which he drew himself so sweet a picture, passes like a flash of lightning and yet he feels, with unspeakable bitterness, all the little circumstances which show how much a stranger he has become to her whom he loves. There he is in the midst of indifferent visitors and sees himself the only one who does not know her life of these past days, in all its details. At last he goes: and as he coldly says good-bye, he has the agonising feeling of two whole weeks before another meeting. Without a doubt he would suffer less never to see the object of his love again. It is in the style, only far blacker, of the Duc de Policastro, who every six months travelled a hundred leagues to see for a quarter of an hour at Lecce a beloved mistress guarded by a jealous husband.
 
 Here you can see clearly Will without influence upon Love.
 
@@ -1341,7 +1369,8 @@ I saw that evening how badly novelists have drawn the moment of suicide. Salviat
 
 Seeing the obscurity which envelops the discourse of lovers, it would not be prudent to push too far conclusions drawn from an isolated detail of their conversation.
 
-[Pg 77] They give a fair glimpse of their feelings only in sudden expressions--then it is the cry of the heart. Otherwise it is from the complexion of the bulk of what is said that inductions are to be drawn.
+[Pg 77]
+They give a fair glimpse of their feelings only in sudden expressions--then it is the cry of the heart. Otherwise it is from the complexion of the bulk of what is said that inductions are to be drawn.
 And we must remember that quite often a man, who is very moved, has no time to notice the emotion of the person who is the cause of his own.
 
 [1] The word was one of Léonore's.
@@ -1358,7 +1387,8 @@ Attentive to one merit in a man and absorbed by one detail, women feel it deeply
 
 I have seen the most remarkable men introduced to very clever women; it was always a particle of bias which decided the effect of the first inspection.
 
-If I may be allowed a familiar detail, I shall tell the story how charming Colonel L. B---- was to be introduced to Madame de Struve of Koenigsberg--she a most distinguished woman. "_Farà colpo?_"[1]--we asked each other; and a wager was made as a result. I go up to Madame de Struve, and tell her the Colonel wears his ties two days running--the second he turns them--she could notice on his tie the creases downwards. Nothing more palpably untrue!
+If I may be allowed a familiar detail, I shall tell the story how charming Colonel L. B---- was to be introduced to Madame de Struve of Koenigsberg--she a most distinguished woman. "_Farà colpo?_"[1]--we asked each other; and a wager was made as a result. I go up to
+Madame de Struve, and tell her the Colonel wears his ties two days running--the second he turns them--she could notice on his tie the creases downwards. Nothing more palpably untrue!
 
 As I finish, the dear fellow is announced. The silliest little Parisian would have made more effect. Observe that Madame de Struve was one who could love. She is
 
@@ -1590,7 +1620,8 @@ I can picture to myself future generations saying: "So that's what Monarchy[3] w
 
 And yet I find an admirable example of this delicacy even in the republics of the Middle Ages; which seems to destroy my system of the influence of governments on the passions, but which I shall cite in good faith.
 
-[Pg 93] The reference is to those very touching verses of Dante:
+[Pg 93]
+The reference is to those very touching verses of Dante:
 
     Deh! quando tu sarai tomato al mondo
 
@@ -1694,7 +1725,8 @@ Perhaps women are chiefly supported by their pride in making a fine defence, and
 
 I should think that Madame de Clèves would have repented, had she come to old age,--to the period at which one judges life and when the joys of pride appear in all their meanness. She would have wished to have lived like Madame de la Fayette.[2]
 
-[Pg 100] I have just re-read a hundred pages of this essay: and a pretty poor idea I have given of true love, of love which occupies the entire soul, fills it with fancies, now the happiest, now heart-breaking--but always sublime--and makes it completely insensible to all the rest of creation. I am at a loss to express what I see so well; I have never felt more painfully the want of talent. How bring into relief the simplicity of action and of character, the high seriousness, the glance that reflects so truly and so ingenuously the passing shade of feeling, and above all, to return to it again, that inexpressible _What care I?_ for all that is not the woman we love? A yes or a no spoken by a man in love has an _unction_ which is not to be found elsewhere, and is not found in that very man at other times. This morning (August 3rd) I passed on horseback about nine o'clock in front of the lovely English garden of Marchese Zampieri, situated on the last crests of those tree-capped hills, on which Bologna rests, and from which so fine a view is enjoyed over Lombardy rich and green--the fairest country in the world. In a copse of laurels, belonging to the Giardino Zampieri, which dominates the path I was taking, leading to the cascade of the Reno at Casa Lecchio, I saw Count Delfante. He was absorbed in thought and scarcely returned my greeting, though we had passed the night together till two o'clock in the morning. I went to the cascade, I crossed the Reno; after which, passing again, at least three hours later, under the copse of the Giardino Zampieri, I saw him still there. He was precisely in the same position, leaning against a great pine, which rises above the copse of laurels--but this detail I am afraid will be found too simple and pointless. He came up to me with tears in his eyes, asking me not to go telling people of his trance.
+[Pg 100]
+I have just re-read a hundred pages of this essay: and a pretty poor idea I have given of true love, of love which occupies the entire soul, fills it with fancies, now the happiest, now heart-breaking--but always sublime--and makes it completely insensible to all the rest of creation. I am at a loss to express what I see so well; I have never felt more painfully the want of talent. How bring into relief the simplicity of action and of character, the high seriousness, the glance that reflects so truly and so ingenuously the passing shade of feeling, and above all, to return to it again, that inexpressible _What care I?_ for all that is not the woman we love? A yes or a no spoken by a man in love has an _unction_ which is not to be found elsewhere, and is not found in that very man at other times. This morning (August 3rd) I passed on horseback about nine o'clock in front of the lovely English garden of Marchese Zampieri, situated on the last crests of those tree-capped hills, on which Bologna rests, and from which so fine a view is enjoyed over Lombardy rich and green--the fairest country in the world. In a copse of laurels, belonging to the Giardino Zampieri, which dominates the path I was taking, leading to the cascade of the Reno at Casa Lecchio, I saw Count Delfante. He was absorbed in thought and scarcely returned my greeting, though we had passed the night together till two o'clock in the morning. I went to the cascade, I crossed the Reno; after which, passing again, at least three hours later, under the copse of the Giardino Zampieri, I saw him still there. He was precisely in the same position, leaning against a great pine, which rises above the copse of laurels--but this detail I am afraid will be found too simple and pointless. He came up to me with tears in his eyes, asking me not to go telling people of his trance.
 I was touched, and suggested retracing my steps and going with him to spend the day in the country. At the end of two hours he had told me everything. His is a fine soul,
 
 [Pg 101] but oh! the coldness of these pages, compared to his story.
@@ -1783,7 +1815,8 @@ He would add: "Just as Luther's Reformation at the end of the Middle Ages, shaki
 
 "Although I behaved well, I was a child at the Court of Napoleon and at Moscow. I did my duty, but I knew nothing of that heroic simplicity, the fruit of entire and whole-hearted sacrifice. For example, it is only this last year, that my heart takes in the simplicity of the Romans in Livy. Once upon a time, I thought them cold compared to our brilliant colonels. What they did for their Rome, I find in my heart for Léonore. If I had the luck to be able to do anything for her, my first desire would be to hide it. The conduct of a Regulus or a Decius was something confirmed beforehand, which had no claim to surprise them. Before I loved, I was small, precisely because I was tempted sometimes to think myself great; I felt a certain effort, for which I applauded myself.
 
-[Pg 108] "And, on the side of affection, what do we not owe to love? After the hazards of early youth, the heart is closed to sympathy. Death and absence remove our early companions, and we are reduced to passing our life with lukewarm partners, measure in hand, for ever calculating ideas of interest and vanity. Little by little all the sensitive and generous region of the soul becomes waste, for want of cultivation, and at less than thirty a man finds his heart steeled to all sweet and gentle sensations. In the midst of this arid desert, love causes a well of feelings to spring up, fresher and more abundant even than that of earliest youth. In those days it was a vague hope, irresponsible and incessantly distracted[4]--no devotion to one thing, no deep and constant desire; the soul, at all times light, was athirst for novelty and forgot to-day its adoration of the day before. But, than the crystallisation of love nothing is more concentrated, more mysterious, more eternally single in its object. In those days only agreeable things claimed to please and to please for an instant: now we are deeply touched by everything which is connected with the loved one--even by objects the most indifferent. Arriving at a great town, a hundred miles from that which Léonore lives in, I was in a state of fear and trembling; at each street corner I shuddered to meet Alviza, the intimate friend of Madame ----, although I did not know her. For me everything took a mysterious and sacred tint. My heart beat fast, while talking to an old scholar; for I could not hear without blushing the name of the city gate, near which the friend of Léonore lives.
+[Pg 108]
+"And, on the side of affection, what do we not owe to love? After the hazards of early youth, the heart is closed to sympathy. Death and absence remove our early companions, and we are reduced to passing our life with lukewarm partners, measure in hand, for ever calculating ideas of interest and vanity. Little by little all the sensitive and generous region of the soul becomes waste, for want of cultivation, and at less than thirty a man finds his heart steeled to all sweet and gentle sensations. In the midst of this arid desert, love causes a well of feelings to spring up, fresher and more abundant even than that of earliest youth. In those days it was a vague hope, irresponsible and incessantly distracted[4]--no devotion to one thing, no deep and constant desire; the soul, at all times light, was athirst for novelty and forgot to-day its adoration of the day before. But, than the crystallisation of love nothing is more concentrated, more mysterious, more eternally single in its object. In those days only agreeable things claimed to please and to please for an instant: now we are deeply touched by everything which is connected with the loved one--even by objects the most indifferent. Arriving at a great town, a hundred miles from that which Léonore lives in, I was in a state of fear and trembling; at each street corner I shuddered to meet Alviza, the intimate friend of Madame ----, although I did not know her. For me everything took a mysterious and sacred tint. My heart beat fast, while talking to an old scholar; for I could not hear without blushing the name of the city gate, near which the friend of Léonore lives.
 
 "Even the severities of the woman we love have an infinite grace, which the most flattering moments in the company of other women cannot offer.
 It is like the great shadows in Correggio's pictures, which far from being, as in other painters, passages less pleasant, but necessary in order to give effect to the lights and relief to the figures,
@@ -1904,7 +1937,8 @@ Let him relapse for an instant into affectation--a minute later comes a moment o
 
 The whole art of love, as it seems to me, reduces itself to saying exactly as much as the degree of intoxication at the moment allows of, that is to say in other terms, to listen to one's heart. It must not be thought, that this is so easy; a man, who truly loves, has no longer strength to speak, when his mistress says anything to make him happy.
 
-[Pg 114] Thus he loses the deeds which his words[4] would have given birth to.
+[Pg 114]
+Thus he loses the deeds which his words[4] would have given birth to.
 It is better to be silent than say things too tender at the wrong time, and what was in point ten seconds ago, is now no longer--in fact at this moment it makes a mess of things. Every time that I used to infringe this rule[5] and say something, which had come into my head three minutes earlier and which I thought pretty, Léonore never failed to punish me. And later I would say to myself, as I went away--"She is right." This is the sort of thing to upset women of delicacy extremely; it is indecency of sentiment. Like tasteless rhetoricians, they are readier to admit a certain degree of weakness and coldness. There being nothing in the world to alarm them but the falsity of their lover, the least little insincerity of detail, be it the most innocent in the world, robs them instantly of all delight and puts mistrust into their heart.
 
 Respectable women have a repugnance to what is vehement and unlooked for--those being none the less characteristics of passion--and, furthermore, that vehemence alarms their modesty; they are on the defensive against it.
@@ -1981,7 +2015,8 @@ Crystallisation, not being subjected to the desire of the thing to be won, helps
 
 A woman may find an unfaithful friend, she also may find one with nothing to do.
 
-[Pg 120] A princess of thirty-five,[1] with nothing to do and dogged by the need of action, of intrigue, etc. etc., discontented with a lukewarm lover and yet unable to hope to sow the seeds of another love, with no use to make of the energy which is consuming her, with no other distraction than fits of black humour, can very well find an occupation, that is to say a pleasure, and a life's work, in accomplishing the misfortune of a true passion--passion which someone has the insolence to feel for another than herself, while her own lover falls to sleep at her side.
+[Pg 120]
+A princess of thirty-five,[1] with nothing to do and dogged by the need of action, of intrigue, etc. etc., discontented with a lukewarm lover and yet unable to hope to sow the seeds of another love, with no use to make of the energy which is consuming her, with no other distraction than fits of black humour, can very well find an occupation, that is to say a pleasure, and a life's work, in accomplishing the misfortune of a true passion--passion which someone has the insolence to feel for another than herself, while her own lover falls to sleep at her side.
 
 It is the only case in which hate produces happiness; the reason being that it procures occupation and work.
 
@@ -2038,7 +2073,8 @@ Even the objects which strike you, without producing this effect, instead of sho
 
 You meet a pretty woman galloping in the park[2]; your rival is famous for his fine horses which can do ten miles in fifty minutes.
 
-[Pg 124] In this state, rage is easily fanned into life; you no longer remember that in love possession is nothing, enjoyment everything.
+[Pg 124]
+In this state, rage is easily fanned into life; you no longer remember that in love possession is nothing, enjoyment everything.
 You exaggerate the happiness of your rival, exaggerate the insolence happiness produces in him, and you come at last to the limit of tortures, that is to say to the extremest unhappiness, poisoned still further by a lingering hope.
 
 The only remedy is, perhaps, to observe your rival's happiness at close quarters. Often you will see him fall peacefully asleep in the same _salon_ as the woman, for whom your heart stops beating, at the mere sight of a hat like hers some way off in the street.
@@ -2145,7 +2181,8 @@ If the jealous one is liked, but has no real claims, his jealousy may offend tha
 
 Jealousy can please as a new way of giving proof of love. It can also offend the modesty of a woman who is over-refined.
 
-[Pg 131] It can please as a sign of the lover's hot blood--_ferrum est quod amant_. But note that it is hot blood they love, and not courage _à la_ Turenne, which is quite compatible with a cold heart.
+[Pg 131]
+It can please as a sign of the lover's hot blood--_ferrum est quod amant_. But note that it is hot blood they love, and not courage _à la_ Turenne, which is quite compatible with a cold heart.
 
 One of the consequences of crystallisation is that a woman can never say "yes" to the lover, to whom she has been unfaithful, if she ever means to make anything of him.
 
@@ -2255,7 +2292,8 @@ I have this useful maxim from dear General Lassale. This is the most dangerous w
 
 Piqued self-esteem is the bond which ties the happiest marriages, after those formed by love. Many husbands make sure of their wives' love for many years, by taking up with some little woman a couple of months after their marriage.[6] In this way the habit is engendered of thinking only of one man, and family ties succeed in making the habit invincible.
 
-[Pg 139] If in the past century at the Court of Louis XV a great lady (Madame de Choiseul) was seen to worship her husband,[7] the reason is that he seemed to take a keen interest in her sister, the Duchesse de Grammont.
+[Pg 139]
+If in the past century at the Court of Louis XV a great lady (Madame de Choiseul) was seen to worship her husband,[7] the reason is that he seemed to take a keen interest in her sister, the Duchesse de Grammont.
 
 The most neglected mistress, once she makes us see that she prefers another man, robs us of our peace and afflicts our heart with all the semblance of passion.
 
@@ -2434,11 +2472,13 @@ The only thing, then, is a swift, prompt and vigorous distraction.
 
 Just so, a little roughness and "slap-dash" in the first encounter, is an almost infallible means of winning the respect of a clever woman, if only the drug be administered in a natural and simple manner.
 
-[Pg 152] [Pg 153]
+[Pg 152]
+[Pg 153]
 
                                 BOOK II
 
-[Pg 154] [Pg 155]
+[Pg 154]
+[Pg 155]
                               CHAPTER XL
 
 Every kind of love and every kind of imagination, in the individual, takes its colour from one of these six temperaments:--
@@ -2467,7 +2507,8 @@ Vanity-love--"a duchess is never more than thirty for a bourgeois."
 
 We must submit these four kinds of love to the six different characters, with which habits, dependent upon the six kinds of temperament, stamp the imagination. Tiberius did not have the wild imagination of Henry VIII.
 
-[Pg 156] Then let us submit all these combinations, thus obtained, to the differences of habit which depend upon government or national character:--
+[Pg 156]
+Then let us submit all these combinations, thus obtained, to the differences of habit which depend upon government or national character:--
 
 1. Asiatic despotism, such as may be seen at Constantinople;
 
@@ -2522,7 +2563,8 @@ In Paris a young man sees in his mistress a kind of slave, whose destiny it is, 
 
 A Frenchman, who knew his own country well (Meilhan), said: "In France, great passions are as rare as great men."
 
-[Pg 159] No language has words to express how impossible it is for a Frenchman to play the role of a deserted and desperate lover, in full view of a whole town--yet no sight is commoner at Venice or Bologna.
+[Pg 159]
+No language has words to express how impossible it is for a Frenchman to play the role of a deserted and desperate lover, in full view of a whole town--yet no sight is commoner at Venice or Bologna.
 
 To find love at Paris, we must descend to those classes, in which the absence of education and of vanity, and the struggle against real want, have left more energy.
 
@@ -2531,7 +2573,8 @@ It means exposing oneself to all kinds of sneers--hence come the exaggerated pra
 
 In the Middle Ages hearts were tempered by the presence of danger, and therein, unless I am mistaken, lies another cause of the astonishing superiority of the men of the sixteenth century. Originality, which among us is rare, comical, dangerous and often affected, was then of everyday and unadorned. Countries where even to-day danger often shows its iron hand, such as Corsica,[2]
 
-[Pg 160] Spain or Italy, can still produce great men. In those climates, where men's gall cooks for three months under the burning heat, it is activity's direction that is to seek; at Paris, I fear, it is activity itself.[3]
+[Pg 160]
+Spain or Italy, can still produce great men. In those climates, where men's gall cooks for three months under the burning heat, it is activity's direction that is to seek; at Paris, I fear, it is activity itself.[3]
 
 Many young men, fine enough to be sure at Montmirail or the Bois de Boulogne, are afraid of love; and when you see them, at the age of twenty, fly the sight of a young girl who has struck them as pretty, you may know that cowardice is the real cause. When they remember what they have read in novels is expected of a lover, their blood runs cold.
 These chilly spirits cannot conceive how the storm of passion, which lashes the sea to waves, also fills the sails of the ship and gives her the power of riding over them.
@@ -2540,7 +2583,8 @@ Love is a delicious flower, but one must have the courage to go and pick it on t
 
 Civilisation would be perfect, if it could continue the delicate pleasures of the nineteenth century with a more frequent presence of danger.[4]
 
-[Pg 161] It ought to be possible to augment a thousandfold the pleasures of private life by exposing it frequently to danger. I do not speak only of military danger. I would have this danger present at every instant, in every shape, and threatening all the interests of existence, such as formed the essence of life in the Middle Ages. Such danger as our civilisation has trained and refined, goes hand in hand quite naturally with the most insipid feebleness of character.
+[Pg 161]
+It ought to be possible to augment a thousandfold the pleasures of private life by exposing it frequently to danger. I do not speak only of military danger. I would have this danger present at every instant, in every shape, and threatening all the interests of existence, such as formed the essence of life in the Middle Ages. Such danger as our civilisation has trained and refined, goes hand in hand quite naturally with the most insipid feebleness of character.
 
 I hear the words of a great man in _A Voice from St Helena_ by Mr.
 O'Meara:--
@@ -2608,7 +2652,8 @@ In France, the passionate man, merely as such, and in no other light, is the obj
 
 [3] _Voyage en Espagne_, by M. Semple; he gives a true picture, and the reader will find a description of the Battle of Trafalgar, heard in the distance which sticks in the memory.
 
-[4] _Correspondance_ of Grimm, January, 1783. "Comte de N----, Captain commanding the guards of the Duke of Orleans, being piqued at finding no place left in the balcony, the day of the opening of the new hall, was so ill-advised as to dispute his place with an honest Procureur; the latter, one Maître Pernot, was by no means willing to give it up.--'You've taken my place.'--'I'm in my own.'--'Who are you?'--'I'm Mr. Six Francs'... (that is to say, the price of these places). Then, angrier words, insults, jostling. Comte de N---- pushed his indiscretion so far as to treat the poor joker as a thief, and finally took it upon himself to order the sergeant on duty to arrest the person of the Procureur, and to conduct him to the guard-room.
+[4] _Correspondance_ of Grimm, January, 1783. "Comte de N----,
+Captain commanding the guards of the Duke of Orleans, being piqued at finding no place left in the balcony, the day of the opening of the new hall, was so ill-advised as to dispute his place with an honest Procureur; the latter, one Maître Pernot, was by no means willing to give it up.--'You've taken my place.'--'I'm in my own.'--'Who are you?'--'I'm Mr. Six Francs'... (that is to say, the price of these places). Then, angrier words, insults, jostling. Comte de N---- pushed his indiscretion so far as to treat the poor joker as a thief, and finally took it upon himself to order the sergeant on duty to arrest the person of the Procureur, and to conduct him to the guard-room.
 Maître Pernot surrendered with great dignity, and went out, only to go and depose his complaint before a Commissary. The redoubtable body, of which he had the honour to be a member, had no intention of letting the matter drop. The affair came up before the Parlement. M. de N---- was condemned to pay all the expenses, to make reparation to the Procureur, to pay him two thousand crowns damages and interest, which were to be applied, with the Procureur's consent, to the poor prisoners of the Conciergerie; further, the said Count was very expressly enjoined never again, under pretext of the king's orders, to interfere with a performance, etc. This adventure made a lot of noise, and great interests were mixed up in it: the whole Robe has considered itself insulted by an outrage done to a man who wears its livery, etc. M. de N----, that his affair may be forgotten, has gone to seek his laurels at the Camp of St. Roch. He couldn't do better, people say, for no one can doubt of his talent for carrying places by sheer force. Now suppose an obscure philosopher in the place of Maître Pernot. Use of the Duel.
 (Grimm, Part III, Vol. II, p. 102.)
 
@@ -2641,7 +2686,8 @@ Besides, since 1789, everything tends to favour utility or individual sensibilit
 As a Frenchman, I ought to say that it is not a small number of colossal fortunes, but the multiplicity of middling ones, that makes up the riches of a country. In every country passion is rare, and gallantry is more graceful and refined: in France, as a consequence, it has better fortune. This great nation, the first in the world,[6] has the same kind of aptitude for love as for intellectual achievements.
 In 1822 we have, to be sure, no Moore, no Walter Scott, no Crabbe, no Byron, no Monti, no Pellico; but we have among us more men of intellect, clear-sighted, agreeable and up to the level of the lights of this century, than England has, or Italy. It is for this reason that the debates in our Chamber of Deputies in 1822, are so superior to those in the English Parliament, and that when a Liberal from England comes to France, we are quite surprised to find in him several opinions which are distinctly feudal.
 
-[Pg 169] A Roman artist wrote from Paris:--
+[Pg 169]
+A Roman artist wrote from Paris:--
 
  I am exceedingly uncomfortable here; I suppose it's because I have no leisure for falling in love at my ease. Here, sensibility is spent drop by drop, just as it forms, in such a way, at least so I find it, as to be a drain on the source. At Rome, owing to the little interest created by the events of every day and the somnolence of the outside world, sensibility accumulates to the profit of passion.
 
@@ -2671,7 +2717,8 @@ He will find Frenchwomen, perfectly charming, with their little graces,[2] seduc
 
 [Pg 171] rote, are eternally the same, every day and for every lover.
 
-He will see German women, on the contrary, so very natural, and giving themselves up with so much ardour to their imagination, but often with nothing to show in the end, for all their naturalness, but barrenness, insipidity, and blue-stocking tenderness. The phrase of Count Almaviva(30) seems made for Germany: "And one is quite astonished, one fine evening, to find satiety, where one went to look for happiness."
+He will see German women, on the contrary, so very natural, and giving themselves up with so much ardour to their imagination, but often with nothing to show in the end, for all their naturalness, but barrenness, insipidity, and blue-stocking tenderness. The phrase of Count
+Almaviva(30) seems made for Germany: "And one is quite astonished, one fine evening, to find satiety, where one went to look for happiness."
 
 At Rome, the foreigner must not forget that, if nothing is tedious in countries where everything is natural, the bad is there still more bad than elsewhere. To speak only of the men,[3] we can see appearing here in society a kind of monster, who elsewhere lies low--a man passionate, clear-sighted and base, all in an equal degree. Suppose evil chance has set him near a woman in some capacity or other: madly in love with her, suppose, he will drink to the very dregs the misery of seeing her prefer a rival. There he is to oppose her happier lover.
 Nothing escapes him, and everyone sees that nothing escapes him; but he continues none the less, in despite of every honourable sentiment, to trouble the woman, her lover and himself. No one blames him--"That's his way of getting pleasure."--"He is doing what gives him pleasure."
@@ -2690,7 +2737,8 @@ Two brothers X----, fine young fellows, always hunting and on horseback, are jea
 [3] Heu! male nunc artes miseras haec secula tractant;
       Jam tener assuevit munera velle puer. (Tibull., I, iv.)
 
-[4] See in the manners of the age of Lewis XV how Honour and Aristocracy load with profusion such ladies as Duthé, La Guerre and others. Eighty or a hundred thousand francs a year was nothing extraordinary; with less, a man of fashion would have lowered himself.
+[4] See in the manners of the age of Lewis XV how Honour and
+Aristocracy load with profusion such ladies as Duthé, La Guerre and others. Eighty or a hundred thousand francs a year was nothing extraordinary; with less, a man of fashion would have lowered himself.
 
 [Pg 173]
                               CHAPTER XLV
@@ -2871,7 +2919,8 @@ This latter pushed her love to the verge of what we, in our land of vanity, woul
 
 "Life at Court, ordinarily so favourable to love, in Germany deadens it. You have no idea of the mass of incomprehensible _minutiæ_ and the pettinesses that constitute what is called a German Court,[1]--even the Court of the best princes. (Munich, 1820).
 
-[Pg 188] "When we used to arrive with the staff in a German town, at the end of the first fortnight the ladies of the district had made their choice. But that choice was constant; and I have heard it said that the French were a shoal, on which foundered many a virtue till then irreproachable."
+[Pg 188]
+"When we used to arrive with the staff in a German town, at the end of the first fortnight the ladies of the district had made their choice. But that choice was constant; and I have heard it said that the French were a shoal, on which foundered many a virtue till then irreproachable."
 
        *       *       *       *       *
 
@@ -2954,7 +3003,8 @@ In order not to laugh in the face of these fine patriots one must remember that,
 
 This patriotism of the antechamber is the greatest moral sore in Italy, a corrupting germ that will still show its disastrous effects long after Italy has thrown off the yoke of its ridiculous little priests.[5] The form of this patriotism is an inexorable hatred for everything foreign.
 
-[Pg 194] Thus they look on the Germans as fools, and get angry when someone says: "What has Italy in the eighteenth century produced the equal of Catherine II or Frederick the Great? Where have you an English garden comparable to the smallest German garden, you who, with your climate, have a real need of shade?"
+[Pg 194]
+Thus they look on the Germans as fools, and get angry when someone says: "What has Italy in the eighteenth century produced the equal of Catherine II or Frederick the Great? Where have you an English garden comparable to the smallest German garden, you who, with your climate, have a real need of shade?"
 
 7. Unlike the English or French, the Italians have no political
 prejudices; they all know by heart the line of La Fontaine:--
@@ -3023,7 +3073,8 @@ One is inclined to say that the source of sensibility is dried up in this people
 
 Is the Bible, that is to say, the ridiculous consequences and rules of conduct which certain fantastic wits deduce from that collection of poems and songs, sufficient to cause all this unhappiness? To me it seems a very considerable effect for such a cause.
 
-[Pg 198] M. de Volney related that, being at table in the country at the house of an honest American, a man in easy circumstances, and surrounded by children already grown up, there entered into the dining-room a young man. "Good day, William," said the father of the family; "sit down."
+[Pg 198]
+M. de Volney related that, being at table in the country at the house of an honest American, a man in easy circumstances, and surrounded by children already grown up, there entered into the dining-room a young man. "Good day, William," said the father of the family; "sit down."
 The traveller enquired who this young man was. "He's my second son."
 "Where does he come from?"--"From Canton."
 
@@ -3041,7 +3092,8 @@ They have the physical gaiety of youth, which soon passes away with the warmth o
 
 I admire such happiness, but I do not envy it; it is like the happiness of human beings of a different and lower species. I augur much better things from Florida and Southern America.[1]
 
-[Pg 199] What strengthens my conjecture about the North is the absolute lack of artists and writers. The United States have not yet(42) sent us over one scene of a tragedy, one picture, or one life of Washington.
+[Pg 199]
+What strengthens my conjecture about the North is the absolute lack of artists and writers. The United States have not yet(42) sent us over one scene of a tragedy, one picture, or one life of Washington.
 
 [1] See the manners of the Azores: there, love of God and the other sort of love occupy every moment. The Christian religion, as interpreted by the Jesuits, is much less of an enemy to man, in this sense, than English protestantism; it permits him at least to dance on Sunday; and one day of pleasure in the seven is a great thing for the agricultural labourer, who works hard for the other six.
 
@@ -3164,7 +3216,8 @@ And the lady sent for her sister and from her she learnt that William had done n
 
 "And when Raymond of Roussillon heard the song that William had made for his wife, he made him come to speak with him some way from the castle, and cut off his head, which he put in a bag; he drew out the heart from the body and put it with the head. He went back to the castle; he had the heart roasted and brought to his wife at table and made her eat it without her knowing. When she had eaten it, Raymond rose up and told his wife that what she had just eaten was the heart of Lord William of Cabstaing, and showed her his head and asked her if the heart had been good to eat. And she heard what he said, and saw and recognised the head of Lord William. She answered him and said that the heart had been so good and savoury, that never other meat or other drink could take away from her mouth the taste that the heart of Lord William had left there. And
 
-[Pg 212] Raymond ran at her with a sword. She took to flight, threw herself down from a balcony and broke her head.
+[Pg 212]
+Raymond ran at her with a sword. She took to flight, threw herself down from a balcony and broke her head.
 
 "This became known through all Catalonia and through all the lands of the King of Aragon. King Alphonse and all the barons of these countries had great grief and sorrow for the death of Lord William and of the woman whom Raymond had so basely done to death. They made war on him with fire and sword. King Alphonse of Aragon having taken Raymond's castle, had William and his lady laid in a monument before the door of a church in a borough named Perpignac. All perfect lovers of either sex prayed God for their souls. The King of Aragon took Raymond and let him die in prison, and gave all his goods to the relatives of William and to the relatives of the woman who died for him."
 
@@ -3239,7 +3292,8 @@ Compiled by Ebn-Abi-Hadglat. (Manuscripts of the King's Library, Nos. 1461 and 1
 Mohammed, son of Djaafar Elahouazadi, relates that Djamil being sick of the illness of which he died, Elabas, son of Sohail, visited him and found him ready to give up the ghost. "O son of Sohail," said Djamil to him, "what do you think of a man who has never drunk wine, who has never made illicit gain, who has never unrighteously given death to any living creature that God has forbidden us to kill, and who confesses that there is no other God but Allah and that Mohammed is his prophet?"
 "I think," answered Ben Sohail, "that such a man will be saved and will gain Paradise; but who is he, this man of whom you talk?" "'Tis I," answered Djamil. "I did not think that you professed the faith," returned Ben Sohail, "and moreover, for twenty years now you have been making love to Bothaina, and celebrating her in your verses." "Here I am," answered Djamil, "at my first day in the other world and at my last in this, and I pray that the mercy of our Master Mohammed may not be extended to me at the day of judgment, if ever I have laid hands on Bothaina for anything reprehensible."
 
-This Djamil and Bothaina, his mistress, both belonged to the Benou-Azra, who are a tribe famous in love among all the tribes of the Arabs. Also their manner of loving has passed into a proverb, and God has made no other creatures as tender in love as they.
+This Djamil and Bothaina, his mistress, both belonged to the
+Benou-Azra, who are a tribe famous in love among all the tribes of the Arabs. Also their manner of loving has passed into a proverb, and God has made no other creatures as tender in love as they.
 
 Sahid, son of Agba, one day asked an Arab: "Of what people are you?" "I am of the people that die when they love," replied the Arab. "Then you are of the
 
@@ -3253,13 +3307,15 @@ An Arab of the Benou-Fazarat said one day to an Arab of the Benou-Azra:
 Abou-el-Hassan, Ali, son of Abdalla, Elzagouni, relates the following story: A Mussulman loved to distraction the daughter of a Christian. He was obliged to make a journey to a foreign country with a friend, to whom he had confided his love. His business prolonged his stay in this country, and being attacked there by a mortal sickness, he said to his friend: "Behold, my time approaches; no more in the world shall I meet her whom I love, and I fear, if I die a Mussulman, that I shall not meet her again in the other life." He turned Christian and died. His friend betook himself to the young Christian woman, whom he found sick.
 She said to him:
 
-[Pg 219] "I shall not see my friend any more in this world, but I want to be with him in the other; therefore I confess that there is no other God but Allah, and that Mohammed is the prophet of God." Thereupon she died, and may God's mercy be upon her.*
+[Pg 219]
+"I shall not see my friend any more in this world, but I want to be with him in the other; therefore I confess that there is no other God but Allah, and that Mohammed is the prophet of God." Thereupon she died, and may God's mercy be upon her.*
 
 Eltemimi relates that there was in the tribe of the Arabs of Tagleb a Christian girl of great riches who was in love with a young Mussulman.
 She offered him her fortune and all her treasures without succeeding in making him love her. When she had lost all hope she gave an artist a hundred dinars, to make her a statue of the young man she loved. The artist made the statue, and when the girl got it, she placed it in a certain spot where she went every day. There she would begin by kissing this statue, and then sat down beside it and spent the rest of the day in weeping. When the evening came she would bow to the statue and retire. This she did for a long time. The young man chanced to die; she desired to see him and to embrace him dead, after which she returned to her statue, bowed to it, kissed it as usual, and lay down beside it.
 When day came, they found her dead, stretching out her hand towards some lines of writing, which she had written before she died.*
 
-Oueddah, of the land of Yamen, was renowned among the Arabs for his beauty. He and Om-el-Bonain, daughter of Abd-el-Aziz, son of Merouan, while still only children, were even then so much in love that they could not bear to be parted from each other for a moment. When Om-el-Bonain became the wife of Oualid-Ben-Abd-el-Malek, Oueddah became mad for grief. After remaining a long time in a state of distraction and suffering, he betook himself to Syria and began every day to prowl around the house of Oualid, son of Malek, without at first finding the means to attain his desire. In the end, he made the acquaintance of a girl, whom he succeeded in attaching to himself by dint of his perseverance and his pains. When he thought he could rely on her, he
+Oueddah, of the land of Yamen, was renowned among the Arabs for his beauty. He and Om-el-Bonain, daughter of Abd-el-Aziz, son of Merouan, while still only children, were even then so much in love that they could not bear to be parted from each other for a moment. When
+Om-el-Bonain became the wife of Oualid-Ben-Abd-el-Malek, Oueddah became mad for grief. After remaining a long time in a state of distraction and suffering, he betook himself to Syria and began every day to prowl around the house of Oualid, son of Malek, without at first finding the means to attain his desire. In the end, he made the acquaintance of a girl, whom he succeeded in attaching to himself by dint of his perseverance and his pains. When he thought he could rely on her, he
 
 [Pg 220] asked her if she knew Om-el-Bonain. "To be sure I do," answered the girl, "seeing she is my mistress." "Listen," continued Oueddah, "your mistress is my cousin, and if you care to tell her about me, you will certainly give her pleasure." "I'll tell her willingly," answered the girl. And thereupon she ran straight to Om-el-Bonain to tell her about Oueddah. "Take care what you say," cried Om-el-Bonain. "What?
 Oueddah is alive?" "Certainly he is," said the girl. "Go and tell him," Om-el-Bonain went on, "on no account to depart until a messenger comes to him from me." Then she took measures to get Oueddah brought to her, where she kept him hidden in a coffer. She let him come out to be with her when she thought it safe; but if someone arrived who might have seen him, she made him get inside the coffer again.
@@ -3327,7 +3383,8 @@ If a revolution of this kind needs several centuries, it is because, by a most u
 
 Plant a young tree in the midst of a dense forest, deprived of air and sun by the closeness of the neighbouring trees: its leaves will be blighted, and it will get an overgrown and ridiculous shape--_not_ its natural shape. We ought to plant the whole forest at once. What woman is there who is proud of knowing how to read?
 
-[Pg 225] Pedants have repeated to us for two thousand years that women were more quick and men more judicious, women more remarkable for delicacy of expression and men for stronger powers of concentration. A Parisian simpleton, who used once upon a time to take his walk in the gardens of Versailles, similarly concluded from all he saw that trees grow ready clipped.
+[Pg 225]
+Pedants have repeated to us for two thousand years that women were more quick and men more judicious, women more remarkable for delicacy of expression and men for stronger powers of concentration. A Parisian simpleton, who used once upon a time to take his walk in the gardens of Versailles, similarly concluded from all he saw that trees grow ready clipped.
 
 I will allow that little girls have less physical strength than little boys: this must be conclusive as regards intellect; for everyone knows that Voltaire and d'Alembert were the first boxers of their age!
 Everyone agrees, that a little girl of ten is twenty times as refined as a little boy of the same age. Why, at twenty, is she a great idiot, awkward, timid, and afraid of a spider, while the little boy is a man of intellect?
@@ -3483,13 +3540,15 @@ A mother who excels in the fine arts can communicate her talent to her son only 
 
 The men who invented gunpowder, printing, the art of weaving, contribute every day to our happiness, and the same is true of the Montesquieus, the Racines and the La Fontaines. Now the number of geniuses produced by a nation is in proportion to the number of men receiving sufficient culture,[3] and there is nothing to prove to me that my bootmaker has not the soul to write like
 
-[Pg 238] Corneille. He wants the education necessary to develop his feelings and teach him to communicate them to the public.[4]
+[Pg 238]
+Corneille. He wants the education necessary to develop his feelings and teach him to communicate them to the public.[4]
 
 Owing to the present system of girls' education, all geniuses who are born women are lost to the public good. So soon as chance gives them the means of displaying themselves, you see them attain to talents the most difficult to acquire. In our own days you see a Catherine II, who had no other education but danger and ...; a Madame Roland; an Alessandra Mari, who raised a regiment in Arezzo and sent it against the French; a Caroline, Queen of Naples, who knew how to put a stop to the contagion of liberalism better than all our Castlereaghs and our Pitts. As for what stands in the way of women's superiority in works of art, see the chapter on Modesty, article 9. What might Miss Edgeworth not have done, if the circumspection necessary to a young English girl had not forced her at the outset of her career to carry the pulpit into her novel?
 
 What man is there, in love or in marriage, who has the good fortune to be able to communicate his thoughts, just as they occur to him, to the woman with whom he passes his life? He may find a good heart that will share his sorrows, but he is always obliged to turn his thoughts into small change if he wishes to be understood, and it would be ridiculous to expect reasonable counsel from an intellect that has need of such a method in order to seize the facts. The most perfect woman, according to the ideas of present-day education, leaves her partner isolated amid the dangers of life and soon runs the risk of wearying him.
 
-[Pg 239] What an excellent counsellor would a man not find in a wife, if only she could think--a counsellor, after all, whose interests, apart from one single object, and one which does not last beyond the morning of life, are exactly identical with his own!
+[Pg 239]
+What an excellent counsellor would a man not find in a wife, if only she could think--a counsellor, after all, whose interests, apart from one single object, and one which does not last beyond the morning of life, are exactly identical with his own!
 
 One of the finest prerogatives of the mind is that it provides old age with consideration. See how the arrival of Voltaire in Paris makes the Royal majesty pale. But poor women! so soon as they have no longer the brilliance of youth, their one sad happiness is to be able to delude themselves on the part they take in society.
 
@@ -3541,7 +3600,8 @@ Men have attempted to obtain this unnatural result by the fear of hell and senti
 
 In France they have attempted to obtain it by public opinion--the one dyke capable of resistance, yet it has been badly built. It is absurd to tell a young girl: "You must be faithful to the husband of your choice," and then to marry her by force to a boring old dotard.[2]
 
-[Pg 242] "But girls are pleased to get married." Because, under the narrow system of present-day education, the slavery that they undergo in their mother's house is intolerably tedious; further, they lack enlightenment; and, lastly, there are the demands of nature. There is but one way to obtain more fidelity among married women: it is to give freedom to girls and divorce to married people.
+[Pg 242]
+"But girls are pleased to get married." Because, under the narrow system of present-day education, the slavery that they undergo in their mother's house is intolerably tedious; further, they lack enlightenment; and, lastly, there are the demands of nature. There is but one way to obtain more fidelity among married women: it is to give freedom to girls and divorce to married people.
 
 A woman always loses the fairest days of her youth in her first marriage, and by divorce she gives fools the chance of talking against her.
 
@@ -3603,7 +3663,8 @@ For five years M. de Bülow has been paying court in this way to Mina, whom he h
 
 "Mermann, his brother George, M. de Voigt, M. de
 
-[Pg 246] Lazing, etc. He has just given me the names of a dozen of them.
+[Pg 246]
+Lazing, etc. He has just given me the names of a dozen of them.
 
 "The open and passionate way in which these lovers pay their court to their mistresses would be the height of indecency, absurdity and shame in France.
 
@@ -3617,7 +3678,8 @@ Allowing that he is wrong about half of them, it is still a singular country.
 "During a journey to the Brocken with this really beautiful woman, she reclined on his shoulder while asleep or pretending to sleep; a jolt threw her somewhat on to the top of him, and he put his arm round her waist; she threw herself into the other corner of the carriage.
 He doesn't think that she is incorruptible, but he believes that she would kill herself the day after her mistake. What is certain is that he loved her passionately and that he was similarly loved by her, that they saw each other continually and that she is without reproach. But the sun is very pale at Halberstadt, the Government very meddling, and these two persons very cold. In their most passionate interviews Kant and Klopstock were always of the party.
 
-[Pg 247] "Mermann told me that a married man, convicted of adultery, could be condemned by the courts of Brunswick to ten years' imprisonment; the law has fallen into disuse, but at least ensures that people do not joke about this sort of affair. The distinction of being a man with a past is very far from being such an advantage here as it is in France, where you can scarcely refuse it a married man in his presence without insulting him.
+[Pg 247]
+"Mermann told me that a married man, convicted of adultery, could be condemned by the courts of Brunswick to ten years' imprisonment; the law has fallen into disuse, but at least ensures that people do not joke about this sort of affair. The distinction of being a man with a past is very far from being such an advantage here as it is in France, where you can scarcely refuse it a married man in his presence without insulting him.
 
 "Anyone who told my Colonel or Ch... that they no longer have women since their marriage would get a very poor reception.
 
@@ -3666,7 +3728,8 @@ A woman could be indicted for adultery before a jury. The jury should first decl
 
 A woman, if convicted, could be condemned to imprisonment for life. If the husband had been absent more than two years, the woman could not be condemned to more than some years' imprisonment. Public morals would soon model themselves on these laws and would perfect them.[4]
 
-[Pg 252] And then the nobles and the priests, still regretting bitterly the proper times of Madame de Montespan or Madame du Barry, would be forced to allow divorce.[5]
+[Pg 252]
+And then the nobles and the priests, still regretting bitterly the proper times of Madame de Montespan or Madame du Barry, would be forced to allow divorce.[5]
 
 There would be in a village within sight of Paris an asylum for unfortunate women, a house of refuge into which, under pain of the galleys, no man besides the doctor and the almoner should enter. A woman who wished to get a divorce would be bound, first of all, to go and place herself as prisoner in this asylum; there she would spend two years without going out once. She could write, but never receive an answer.
 
@@ -3791,7 +3854,8 @@ Besides the fact that they can neither see nor feel this state, it gives too gre
 
 Passion-love in the eyes of a Don Juan may be compared to a strange road, steep and toilsome, that begins, 'tis true, amidst delicious copses, but is soon lost among sheer rocks, whose aspect is anything but inviting to the eyes of the vulgar. Little by little the road penetrates into the mountain-heights, in the midst of a dark forest, where the huge trees, intercepting the daylight with their shaggy tops that seem to touch the sky, throw a kind of horror into souls untempered by dangers.
 
-[Pg 263] After wandering with difficulty, as in an endless maze, whose multiple turnings try the patience of our self-love, on a sudden we turn a corner and find ourselves in a new world, in the delicious valley of Cashmire of Lalla Rookh. How can the Don Juans, who never venture along this road, or at most take but a few steps along it, judge of the views that it offers at the end of the journey?...
+[Pg 263]
+After wandering with difficulty, as in an endless maze, whose multiple turnings try the patience of our self-love, on a sudden we turn a corner and find ourselves in a new world, in the delicious valley of Cashmire of Lalla Rookh. How can the Don Juans, who never venture along this road, or at most take but a few steps along it, judge of the views that it offers at the end of the journey?...
 
                    *       *       *       *       *
 
@@ -3854,7 +3918,8 @@ Why, at the moment that an assassin kills a man, does he not fall dead at his vi
 
                                BOOK III
 
-[Pg 266] [Pg 267]
+[Pg 266]
+[Pg 267]
                           SCATTERED FRAGMENTS
 
 Under this title, which I would willingly have made still more modest, I have brought together, without excessive severity, a selection made from three or four hundred playing cards, on which I found a few lines scrawled in pencil. That which, I suppose, must be called the original manuscript, for want of a simpler name, was in many places made up of pieces of paper of all sizes, written on in pencil, and joined together by Lisio with sealing-wax, to save him the trouble of copying them afresh. He told me once that nothing he ever noted down seemed to him worth the trouble of recopying an hour later. I have entered so fully into all this in the hope that it may serve as an excuse for repetitions.
@@ -4371,7 +4436,8 @@ For love at Rome, apart from Virgil's story of Dido[1] and his second Eclogue, w
 
 Now, Parny's _Elegies_ or Colardeau's _Letter of Héloïse to Abelard_ are pictures of a very imperfect and vague kind, if you compare them to some of the letters in the _Nouvelle Héloïse_, to those of the Portuguese Nun, of Mademoiselle de Lespinasse, of Mirabeau's Sophie, of Werther, etc., etc.
 
-[Pg 291] Poetry, with its obligatory comparisons, its mythology in which the poet doesn't believe, its dignity of style _à la_ Louis XIV, and all its superfluous stock of ornaments called poetical, is very inferior to prose when it comes to a question of giving a clear and precise idea of the working of the heart. And, in this class of writing, clearness alone is effective.
+[Pg 291]
+Poetry, with its obligatory comparisons, its mythology in which the poet doesn't believe, its dignity of style _à la_ Louis XIV, and all its superfluous stock of ornaments called poetical, is very inferior to prose when it comes to a question of giving a clear and precise idea of the working of the heart. And, in this class of writing, clearness alone is effective.
 
 Tibullus, Ovid and Propertius had better taste than our poets; they have painted love such as it was to be found among the proud citizens of Rome: moreover, they lived under Augustus, who, having shut the temple of Janus, sought to debase these citizens to the condition of the loyal subjects of a monarchy.
 
@@ -4389,7 +4455,8 @@ I borrow the following passage from a distinguished man of letters,[3] and one w
 
  Cynthia is the first love of Propertius, and she will be his last.
 
-[Pg 293] No sooner is he happy, but he is jealous. Cynthia is too fond of dress; he begs her to shun luxury and to love simplicity. He himself is given up to more than one kind of debauch. Cynthia expects him; he only comes to her at dawn, leaving a banquet in his cups. He finds her asleep; it is a long time before she wakes, in spite of the noise he makes and even of his kisses; at last she opens her eyes and reproaches him as he deserves. A friend tries to detach him from Cynthia; he gives his friend a eulogy of her beauty and talents. He is threatened with losing her; she goes off with a soldier; she means to follow the army; she will expose herself to every danger in order to follow her soldier. Propertius does not storm; he weeps and prays heaven for her happiness. He will never leave the house she has deserted; he will look out for strangers who have seen her, and will never leave off asking them for news of Cynthia. She is touched by love so great. She deserts the soldier and stays with the poet. He gives thanks to Apollo and the Muses; he is drunk with his happiness. This happiness is soon troubled by a new access of jealousy, interrupted by separation and by absence. Far from Cynthia, he can only think of her. Her past infidelities make him fear for news. Death does not frighten him, he only fears to lose Cynthia; let him be but certain that she will be faithful and he will go down without regret to the grave.
+[Pg 293]
+ No sooner is he happy, but he is jealous. Cynthia is too fond of dress; he begs her to shun luxury and to love simplicity. He himself is given up to more than one kind of debauch. Cynthia expects him; he only comes to her at dawn, leaving a banquet in his cups. He finds her asleep; it is a long time before she wakes, in spite of the noise he makes and even of his kisses; at last she opens her eyes and reproaches him as he deserves. A friend tries to detach him from Cynthia; he gives his friend a eulogy of her beauty and talents. He is threatened with losing her; she goes off with a soldier; she means to follow the army; she will expose herself to every danger in order to follow her soldier. Propertius does not storm; he weeps and prays heaven for her happiness. He will never leave the house she has deserted; he will look out for strangers who have seen her, and will never leave off asking them for news of Cynthia. She is touched by love so great. She deserts the soldier and stays with the poet. He gives thanks to Apollo and the Muses; he is drunk with his happiness. This happiness is soon troubled by a new access of jealousy, interrupted by separation and by absence. Far from Cynthia, he can only think of her. Her past infidelities make him fear for news. Death does not frighten him, he only fears to lose Cynthia; let him be but certain that she will be faithful and he will go down without regret to the grave.
 
  After more treachery, he fancies he is delivered from his love; but soon he is again in its bonds. He paints the most ravishing portrait of his mistress, her beauty, the elegance of her dress, her talents in singing, poetry and dancing; everything redoubles and justifies his love. But Cynthia, as perverse as she is captivating, dishonours herself before the whole town by such scandalous adventures that Propertius can no longer love her without shame. He blushes, but he cannot shake her off. He will be her lover, her husband; he will never love any but Cynthia. They part and come together again. Cynthia is jealous, he reassures her. He will never love any other woman. But in fact it is never one woman he loves--it is all women. He never has enough of them, he is insatiable of pleasure. To recall him to himself, Cynthia has to desert him yet again. Then his complaints are as vigorous as if he had never been faithless himself. He tries to escape. He seeks distraction in debauch.--Is he drunk as usual? He pretends that a troupe of loves meets him and brings him back to Cynthia's feet. Reconciliation is followed by more storms. Cynthia, at one
 
@@ -4409,7 +4476,8 @@ I borrow the following passage from a distinguished man of letters,[3] and one w
 
 These great poets are apparently to be numbered among the most tender and refined souls of their century--well! this is how they loved and whom. We must here put literary considerations on one side. I only ask of them evidence concerning their century; and in two thousand years a novel by Ducray-Duminil(59) will be evidence concerning the annals of ours.
 
-[1] Mark Dido's look in the superb sketch by M. Guerin at the Luxembourg.
+[1] Mark Dido's look in the superb sketch by M. Guerin at the
+Luxembourg.
 
 [2] Everything that is beautiful in the world having become a part of the beauty of the woman you love, you find yourself inclined to do everything in the world that is beautiful.
 
@@ -4427,7 +4495,8 @@ If in the place of the want of personal security you put the natural fear of eco
 
 In speaking of the more or less imperfect sketches of passion-love which the ancients have left us, I see that I have forgotten the Loves of Medea in the _Argonautica_(60).
 
-[Pg 297] Virgil copied them in his picture of Dido. Compare that with love as seen in a modern novel--_Le Doyen de Killerine_, for example.
+[Pg 297]
+Virgil copied them in his picture of Dido. Compare that with love as seen in a modern novel--_Le Doyen de Killerine_, for example.
 
                                   XCV
 
@@ -4447,7 +4516,8 @@ A very sensible man, who arrived yesterday from Madras, told me in a two hours' 
 
 At present there is more liberty in England than in Prussia. The climate is the same as that of Koenigsberg, Berlin or Warsaw, cities which are far from being famous for their gloom. The working classes in these towns have less security and drink quite as little wine as in England; and they are much worse clothed.
 
-[Pg 298] The aristocracies of Venice and Vienna are not gloomy.
+[Pg 298]
+The aristocracies of Venice and Vienna are not gloomy.
 
 I can see only one point of difference: in gay countries the Bible is little read, and there is gallantry. I am sorry to have to come back so often to a demonstration with which I am unsatisfied. I suppress a score of facts pointing in the same direction.
 
@@ -4463,7 +4533,8 @@ The prettiest woman in Narbonne is a young Spaniard, scarcely twenty years old, 
 
 "No, indeed, it's shocking! How could you tell your wife about it? You see, she has come to prevent us fighting!" "I have come to bury you," she answered.
 
-[Pg 299] Happy the husband who can tell his wife everything! The result did not belie this woman's haughty words. Her action would have been considered hardly the thing in England. Thus does false decency diminish the little happiness that exists here below.
+[Pg 299]
+Happy the husband who can tell his wife everything! The result did not belie this woman's haughty words. Her action would have been considered hardly the thing in England. Thus does false decency diminish the little happiness that exists here below.
 
                                  XCIX
 
@@ -4481,7 +4552,8 @@ Cold, brave, calculating, suspicious, contentious, for ever afraid of being attr
 
 All systems of education, whether given expressly or by chance, form men for a certain period in their life.
 
-[Pg 300] The education of the age of Louis XV made twenty-five the finest moment in the lives of its pupils.[1]
+[Pg 300]
+The education of the age of Louis XV made twenty-five the finest moment in the lives of its pupils.[1]
 
 It is at forty that the young men of this period will be at their best; they will have lost their suspiciousness and pretensions, and have gained ease and gaiety.
 
@@ -4694,7 +4766,8 @@ Moreover, an hereditary and bitter feud separates his family from that of the wo
 
 "'There's a lot of crying and moaning over nothing!' say the chilly folk who plume themselves on being philosophers. 'Somebody with an enterprising and violent nature abuses a woman's weakness for him--that is nothing to tear our hair over, or at least there is nothing in Calista's troubles to concern us. She must console herself with having satisfied her lover, and she will not be the first woman of merit who has made the best of her misfortune in that way.'"[5]
 
-[Pg 313] Richard Cromwell, the King of Prussia and Calista, with the souls given them by Heaven, could only find peace and happiness by acting as they did. The conduct of the two last is eminently unreasonable and yet it is those two that we admire. (Sagan, 1813.)
+[Pg 313]
+Richard Cromwell, the King of Prussia and Calista, with the souls given them by Heaven, could only find peace and happiness by acting as they did. The conduct of the two last is eminently unreasonable and yet it is those two that we admire. (Sagan, 1813.)
 
 [1] See the Spanish and Danish romances of the thirteenth century.
 French taste would find them dull and coarse.
@@ -4746,7 +4819,8 @@ The main principle is that you try to form a kind of crystallisation as remote a
 
 In order to discover an unknown principle, we must bravely face a little anatomy.
 
-[Pg 315] If the reader will consult Chapter II of M. Villermé's work on prisons (Paris, 1820), he will see that the prisoners "si maritano fra di loro" (it is the expression in the prisoners' language). The women also "si maritano fra di loro," and in these unions, generally speaking, much fidelity is shown. That is an outcome of the principle of modesty, and is not observed among the men.
+[Pg 315]
+If the reader will consult Chapter II of M. Villermé's work on prisons (Paris, 1820), he will see that the prisoners "si maritano fra di loro" (it is the expression in the prisoners' language). The women also "si maritano fra di loro," and in these unions, generally speaking, much fidelity is shown. That is an outcome of the principle of modesty, and is not observed among the men.
 
 "At Saint-Lazare," says M. Villermé, page 96, "a woman, seeing a new-comer preferred to her, gave herself several wounds with a knife.
 (_October_, 1818.)
@@ -4806,7 +4880,8 @@ Time weakens pleasures of the body and aggravates its pains.
 
 As for spiritual pleasures--they grow weaker or stronger according to the passion. For example, after six months passed in the study of astronomy you like astronomy all the more, and after a year of avarice money is still sweeter.
 
-Spiritual pains are softened by time--how many widows, really inconsolable, console themselves with time!--_Vide_ Lady Waldegrave--Horace Walpole.
+Spiritual pains are softened by time--how many widows, really inconsolable, console themselves with time!--_Vide_ Lady
+Waldegrave--Horace Walpole.
 
 Given a man in a state of indifference--now let him have a pleasure;
 
@@ -4816,7 +4891,8 @@ Now is the pleasure this man feels of the same nature as that of the other? M. V
 
 Not all pleasures come from cessation of pain.
 
-[Pg 318] A man had lived for a long time on an income of six thousand francs--he wins five hundred thousand in the lottery. He had got out of the way of having desires which wealth alone can satisfy.--And that, by the bye, is one of my objections to Paris--it is so easy to lose this habit there.
+[Pg 318]
+A man had lived for a long time on an income of six thousand francs--he wins five hundred thousand in the lottery. He had got out of the way of having desires which wealth alone can satisfy.--And that, by the bye, is one of my objections to Paris--it is so easy to lose this habit there.
 
 The latest invention is a machine for cutting quills. I bought one this morning and it's a great joy to me, as I cannot stand cutting them myself. But yesterday I was certainly not unhappy for not knowing of this machine. Or was Petrarch unhappy for not taking coffee?
 
@@ -4895,7 +4971,8 @@ Loretto, _September 11th_, 1811.
 
 I have just seen a very fine battalion composed of natives of this country--the remains, in fact, of four thousand who left for Vienna in 1809. I passed along the ranks with the Colonel, and asked several of the soldiers to tell me their story. Theirs is the virtue of the republics of the Middle Age, though more or less debased by the
 
-[Pg 322] Spaniards,[1] the Roman Church,[2] and two centuries of the cruel, treacherous governments, which, one after another, have spoiled the country.
+[Pg 322]
+Spaniards,[1] the Roman Church,[2] and two centuries of the cruel, treacherous governments, which, one after another, have spoiled the country.
 
 Flashing, chivalrous honour, sublime but senseless, is an exotic plant introduced here only a very few years back.
 
@@ -5047,14 +5124,16 @@ Lisio Visconti was anything but a great reader. Not to mention what he may have 
 [Pg 329]
                                  CLXVI
 
-One of the most important persons of our age, one of the most prominent men in the Church and in the State, related to us this evening (January, 1822), at Madame de M----'s, the very real dangers he had gone through under the Terror.
+One of the most important persons of our age, one of the most prominent men in the Church and in the State, related to us this evening
+(January, 1822), at Madame de M----'s, the very real dangers he had gone through under the Terror.
 
 "I had the misfortune to be one of the most prominent members of the Constituent Assembly. I stayed in Paris, trying to hide myself as best I could, so long as there was any hope of success there for the good cause. At last, as the danger grew greater and greater, while the foreigner made no energetic move in our favour, I decided to leave--only I had to leave without a passport. Everyone was going off to Coblentz, so I determined to make for Calais. But my portrait had been so widely circulated eighteen months before, that I was recognised at the last post. However, I was allowed to pass and arrived at an inn at Calais, where, you can imagine, I did not sleep a wink--and very lucky it was, since at four o'clock in the morning I heard someone pronounce my name quite distinctly. While I got up and was dressing in all haste I could clearly distinguish, in spite of the darkness, the National Guards with their rifles; the people had opened the main door for them and they were entering the courtyard of the inn.
 Fortunately it was raining in torrents--a winter morning, very dark and with a high wind. The darkness and the noise of the wind enabled me to escape by the back courtyard and stables. There I stood in the street at seven o'clock in the morning, utterly resourceless! i I imagined they were following me from my inn. Hardly knowing what I was doing, I went down to the port, on to the jetty. I own I had rather lost my head--everywhere the vision of the guillotine floated before my eyes.
 
 A packet-boat was leaving the port in a very rough sea--it was already a hundred yards from the jetty. Suddenly
 
-[Pg 330] I heard a shout from out at sea, as if I were being called. I saw a small boat approaching. "Hi! sir, come on! We're waiting for you!"
+[Pg 330]
+I heard a shout from out at sea, as if I were being called. I saw a small boat approaching. "Hi! sir, come on! We're waiting for you!"
 Mechanically I got into the boat. A man was in it. "I saw you walking on the jetty with a scared look," he whispered, "I thought you might be some poor fugitive. I've told them you are a friend I was expecting; pretend to be sea-sick and go and hide below in a dark corner of the cabin."
 
 "Oh, what a fine touch!" cried our hostess. She was almost speechless and had been moved to tears by the Abbé's long and excellently told story of his perils. "How you must have thanked your unknown benefactor! What was his name?"
@@ -5167,7 +5246,8 @@ In another judgment is found:--
 
  "The Countess, having summoned around her sixty ladies, gave this judgment, etc."
 
-[Pg 335] André le Chapelain, from whom we derive this information, relates that the Code of Love had been published by a Court composed of a large number of ladies and knights.
+[Pg 335]
+André le Chapelain, from whom we derive this information, relates that the Code of Love had been published by a Court composed of a large number of ladies and knights.
 
 André has preserved for us the petition, which was addressed to the Countess of Champagne, when she decided the following question in the negative: "Can real love exist between husband and wife?"
 
@@ -5213,7 +5293,8 @@ This Code of Love is found complete in the work of André le Chapelain.
 
 [3] Nostradamus, p. 131.
 
-[Pg 336] There are thirty-one articles and here they are:--
+[Pg 336]
+There are thirty-one articles and here they are:--
 
                   CODE OF LOVE OF THE TWELFTH CENTURY
 
@@ -5290,7 +5371,8 @@ XXVIII. The slightest presumption causes the lover to suspect the
   XXXI. Nothing prevents a woman from being loved by two men, nor a man
           by two women.[1]
 
-[Pg 338] Here is the preamble of a judgment given by a Court of Love.
+[Pg 338]
+Here is the preamble of a judgment given by a Court of Love.
 
 _Question:_ Can true love exist between married people?
 
@@ -5403,7 +5485,8 @@ A second edition of 1610 bears the following title:--
 
 A third edition reads: "Tremoniae, typis Westhovianis, anno 1614.".
 
-[Pg 340] André divides thus methodically the subjects which he proposes to discuss:--
+[Pg 340]
+André divides thus methodically the subjects which he proposes to discuss:--
 
 1. Quid sit amor et unde dicatur.[1]
 
@@ -5508,12 +5591,14 @@ rags" of memory.
 11. Cf. Baudelaire, _Choix de maximes consolantes sur l'amour_ in _Le
 Corsaire Satan_ (March 3, 1846) and reprinted in _Œuvres Posthumes_, Paris, 1908.
 
-"Sans nier les coups de foudre, ce qui est impossible--voyez Stendhal...--il faut que la fatalité jouit d'une certaine élasticité qui s'appelle liberté humaine.... En amour la liberté consiste à éviter les catégories de femmes dangereuses, c'est-à-dire dangereuses pour vous."
+"Sans nier les coups de foudre, ce qui est impossible--voyez
+Stendhal...--il faut que la fatalité jouit d'une certaine élasticité qui s'appelle liberté humaine.... En amour la liberté consiste à éviter les catégories de femmes dangereuses, c'est-à-dire dangereuses pour vous."
 
 ["Without denying the possibility of 'thunderbolts,' for that is impossible (see Stendhal)--one may yet believe that fatality enjoys a certain elasticity, called human liberty.... In love human liberty consists in avoiding the categories of dangerous women--that is, women dangerous for you."]
 
 12. Paul Louis Courier (1772-1825) served with distinction as an
-officer in Napoleon's army. He resigned his commission in 1809, in order to devote himself to literature, and especially to the study of Greek. His translation of _Daphnis and Chloe_, from the Greek of Longus, is well known, and was the cause of his long controversy with Del Furia, the under-librarian of the Laurentian Library at Florence, to which Stendhal here refers. Courier had discovered a complete manuscript of this romance in the famous Florentine Library. By mistake, he soiled with a blot of ink the page of the manuscript containing the all-important passage, which was wanting in all previously known manuscripts. Del Furia, jealous of Courier's discovery, accused him of having blotted the passage on purpose, in order to monopolise the discovery. A lively controversy followed, in which the authorities entered. Courier was guilty of nothing worse than carelessness, and, needless to say, got the better of his adversaries, when it came to a trial with the pen.
+officer in Napoleon's army. He resigned his commission in 1809, in order to devote himself to literature, and especially to the study of Greek. His translation of _Daphnis and Chloe_, from the Greek of Longus, is well known, and was the cause of his long controversy with Del Furia, the under-librarian of the Laurentian Library at Florence, to which Stendhal here refers. Courier had discovered a complete manuscript of this romance in the famous Florentine
+Library. By mistake, he soiled with a blot of ink the page of the manuscript containing the all-important passage, which was wanting in all previously known manuscripts. Del Furia, jealous of Courier's discovery, accused him of having blotted the passage on purpose, in order to monopolise the discovery. A lively controversy followed, in which the authorities entered. Courier was guilty of nothing worse than carelessness, and, needless to say, got the better of his adversaries, when it came to a trial with the pen.
 
 [Pg 344]
 13. The Viscomte de Valmont and the Présidente de Tourvel are the two
@@ -5650,7 +5735,8 @@ extent their language too, is taken straight from an article in the _Edinburgh R
 
 Stendhal has not only adapted the ideas--he has to a great extent translated the words of Thomas Broadbent. He has changed the order of ideas here and there--not the ideas themselves--and in some cases he has enlarged their application. Where he has translated the English word for word, it has often been possible in this translation to restore the original English, which Stendhal borrowed and turned into French. Where we have done this, we have printed the words, which belong to Thomas Broadbent, in italics.
 
-[Pg 351] However, as Stendhal often introduced slight, but important, changes of language, we also give below, as an example of his methods, longer passages chosen from the article in the _Edinburgh Review_, to compare with the corresponding passages literally translated by us from Stendhal.
+[Pg 351]
+However, as Stendhal often introduced slight, but important, changes of language, we also give below, as an example of his methods, longer passages chosen from the article in the _Edinburgh Review_, to compare with the corresponding passages literally translated by us from Stendhal.
 
 These are the passages:--
 
@@ -5684,7 +5770,8 @@ P. 237, l. 27:
 
  "Mankind are much happier for the discovery of barometers, thermometers, steam-engines and all the innumerable inventions in the arts and the sciences.... The same observation is true of such works as those of Dryden, Pope, Milton and Shakespeare."
 
-[Pg 352] Stendhal's habit of quoting without acknowledgment from all kinds of writings is so curious, that it demands a word to itself. His wholesale method of plagiarism has been established in other works beside the present one; almost the whole of his first work--_La Vie de Haydn_ (1814)--is stolen property. See above, note 18. Goethe was amused to find his own experiences transferred to the credit of the author of _Rome, Naples et Florence!_
+[Pg 352]
+Stendhal's habit of quoting without acknowledgment from all kinds of writings is so curious, that it demands a word to itself. His wholesale method of plagiarism has been established in other works beside the present one; almost the whole of his first work--_La Vie de Haydn_ (1814)--is stolen property. See above, note 18. Goethe was amused to find his own experiences transferred to the credit of the author of _Rome, Naples et Florence!_
 
 If there is any commentary necessary on this literary piracy--it is to be found in a note by Stendhal (_vide_ above, Chapter XXXVII, p. 132) on a passage where, for once, he actually acknowledges a thought from La Rochefoucauld:--
 
@@ -5740,7 +5827,8 @@ scientist.
 58. Hazlitt, in a note to his essay on _Self-Love and Benevolence_,
 remarked on Stendhal's absurdly exaggerated praise of Helvétius. After quoting this passage, he adds: "My friend Mr. Beyle here lays too much stress on a borrowed verbal fallacy."
 
-[Pg 355] Hobbes and Mandeville, he says, had long before stated, and Butler answered, this fallacy, which not unfrequently vitiates Stendhal's psychological views.
+[Pg 355]
+Hobbes and Mandeville, he says, had long before stated, and Butler answered, this fallacy, which not unfrequently vitiates Stendhal's psychological views.
 
 59. Francois Guillaume Ducray-Duminil (1761-1819), the author of
 numerous sentimental and popular novels.

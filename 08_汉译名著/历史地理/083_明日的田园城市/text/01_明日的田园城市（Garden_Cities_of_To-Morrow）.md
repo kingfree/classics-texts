@@ -52,7 +52,8 @@ EBENEZER HOWARD
 
 [Illustration]
 
-LONDON SWAN SONNENSCHEIN & CO., LTD.
+LONDON
+SWAN SONNENSCHEIN & CO., LTD.
 PATERNOSTER SQUARE
 1902
 
@@ -170,7 +171,8 @@ The issue one constantly finds presented in a form very similar to that. The sub
   N^o. 1
 ]
 
-The Town magnet, it will be seen, offers, as compared with the Country magnet, the advantages of high wages, opportunities for employment, tempting prospects of advancement, but these are largely counterbalanced by high rents and prices. Its social opportunities and its places of amusement are very alluring, but excessive hours of toil, distance from work, and the “isolation of crowds” tend greatly to reduce the value of these good things. The well-lit streets are a great attraction, especially in winter, but the sunlight is being more and more shut out, while the air is so vitiated that the fine public buildings, like the sparrows, rapidly become covered with soot, and the very statues are in despair. Palatial edifices and fearful slums are the strange, complementary features of modern cities.
+The Town magnet, it will be seen, offers, as compared with the
+Country magnet, the advantages of high wages, opportunities for employment, tempting prospects of advancement, but these are largely counterbalanced by high rents and prices. Its social opportunities and its places of amusement are very alluring, but excessive hours of toil, distance from work, and the “isolation of crowds” tend greatly to reduce the value of these good things. The well-lit streets are a great attraction, especially in winter, but the sunlight is being more and more shut out, while the air is so vitiated that the fine public buildings, like the sparrows, rapidly become covered with soot, and the very statues are in despair. Palatial edifices and fearful slums are the strange, complementary features of modern cities.
 
 The Country magnet declares herself to be the source of all beauty and wealth; but the Town magnet mockingly reminds her that she is very dull for lack of society, and very sparing of her gifts for lack of capital.
 There are in the country beautiful vistas, lordly parks, violet-scented woods, fresh air, sounds of rippling water; but too often one sees those threatening words, “Trespassers will be prosecuted.” Rents, if estimated by the acre, are certainly low, but such low rents are the natural fruit of low wages rather than a cause of substantial comfort; while long hours and lack of amusements forbid the bright sunshine and the pure air to gladden the hearts of the people. The one industry, agriculture, suffers frequently from excessive rainfalls; but this wondrous harvest of the clouds is seldom properly ingathered, so that, in times of drought, there is frequently, even for drinking purposes, a most insufficient supply.[1] Even the natural healthfulness of the country is largely lost for lack of proper drainage and other sanitary conditions, while, in parts almost deserted by the people, the few who remain are yet frequently huddled together as if in rivalry with the slums of our cities.
@@ -305,7 +307,9 @@ FOOTNOTES:
 
 [6] The electric light, with cheap motive power for its generation, with glass-houses, may make even some of these things possible.
 
-[7] _See_ “Fields, Farms, and Workshops,” by Prince Krapotkin, 1/-, and “The Coming Revolution,” by Capt. Petavel, 1/-, both published by Swan Sonnenschein & Co.
+[7] _See_ “Fields, Farms, and Workshops,” by Prince Krapotkin, 1/-, and
+“The Coming Revolution,” by Capt. Petavel, 1/-, both published by Swan
+Sonnenschein & Co.
 
 CHAPTER III.
 
@@ -672,7 +676,8 @@ In the last chapter we saw that no line could be sharply drawn between municipal
 
 Among the most reliable sources of revenue possessed by many of our existing municipalities are their so-called “public markets.” But it is important to notice that these markets are by no means public in the same full sense as are our public parks, libraries, water undertakings, or those numerous other branches of municipal work which are carried on upon public property, by public officials, at the public expense, and solely with a view to the public advantage. On the contrary, our so-called “public markets” are, for the most part, carried on by private individuals, who pay tolls for the parts of the buildings which they occupy, but who are not, except on a few points, controlled by the municipality, and whose profits are personally enjoyed by the various dealers. Markets may, therefore, be fitly termed _semi-municipal_ enterprises.
 
-It would, however, have been scarcely necessary to touch on this question, but that it naturally leads up to the consideration of a form of semi-municipal enterprise which is one of the characteristic features of Garden City. This is to be found in the Crystal Palace, which, it will be remembered, is a wide arcade, skirting the Central Park, in which the most attractive wares on sale in Garden City are exhibited, and, this being a winter garden as well as the great shopping centre, is one of the most favourite resorts of the townspeople. The business at the shops is carried on, not by the municipality, but by various individuals and societies, the number of traders being, however, limited by the principle of local option.
+It would, however, have been scarcely necessary to touch on this question, but that it naturally leads up to the consideration of a form of semi-municipal enterprise which is one of the characteristic features of Garden City. This is to be found in the Crystal Palace, which, it will be remembered, is a wide arcade, skirting the
+Central Park, in which the most attractive wares on sale in Garden City are exhibited, and, this being a winter garden as well as the great shopping centre, is one of the most favourite resorts of the townspeople. The business at the shops is carried on, not by the municipality, but by various individuals and societies, the number of traders being, however, limited by the principle of local option.
 
 The considerations which have led to this system arise out of the distinction between the cases on the one hand of the manufacturers, and on the other of the distributive societies and shopkeepers who are invited to the town. Thus, for example:--In the case of the manufacturer, say, of boots, though he may be glad of the custom of the people of the town, he is by no means dependent on it; his products go all over the world; and he would scarcely wish that the number of boot manufacturers within the area should be specially limited. He would, in fact, lose more than he would gain by restrictions of this kind. A manufacturer frequently prefers to have others carrying on the same trade in his vicinity; for this gives him a larger choice of skilled workmen or workwomen, who themselves desire it also, because it gives them a larger range of employers.
 
@@ -707,7 +712,8 @@ But the community would certainly take care to prevent the undue multiplication 
 
 FOOTNOTES:
 
-[15] “It has been calculated by Mr. Neale” (“Economics of Co-operation”) “that there are 41,735 separate establishments for 22 of the principal retail trades in London. If for each of these trades there were 648 shops--that is 9 to the square mile, no one would have to go more than a quarter of a mile to the nearest shop. There would be 14,256 shops in all. Assuming that this supply would be sufficient, there are in London 251 shops for every hundred that are really wanted.
+[15] “It has been calculated by Mr. Neale” (“Economics of
+Co-operation”) “that there are 41,735 separate establishments for 22 of the principal retail trades in London. If for each of these trades there were 648 shops--that is 9 to the square mile, no one would have to go more than a quarter of a mile to the nearest shop. There would be 14,256 shops in all. Assuming that this supply would be sufficient, there are in London 251 shops for every hundred that are really wanted.
 The general prosperity of the country will be much increased when the capital and labour that are now wastefully employed in the retail trade are set free for other work.”--“Economics of Industry,” A. and M. P.
 Marshall, Chap. ix., sec. 10.
 
@@ -791,7 +797,8 @@ In the last chapter, I pointed out the great differences of principle between th
 
 It is my present purpose to show that though the scheme taken as a whole is a new one, and is, perhaps, entitled to some consideration on that account, its chief claim upon the attention of the public lies in the fact that it combines the important features of several schemes which have been advocated at various times, and so combines them as to secure the best results of each, without the dangers and difficulties which sometimes, even in the minds of their authors, were clearly and distinctly seen.
 
-Shortly stated, my scheme is a combination of three distinct projects which have, I think, never been united before. These are--(1) The proposals for an organised migratory movement of population of Wakefield and of Professor Marshall; (2) the system of land tenure first proposed by Thos. Spence and afterwards (though with an important modification) by Mr. Herbert Spencer; and (3) the model city of Jas. S.
+Shortly stated, my scheme is a combination of three distinct projects which have, I think, never been united before. These are--(1) The proposals for an organised migratory movement of population of
+Wakefield and of Professor Marshall; (2) the system of land tenure first proposed by Thos. Spence and afterwards (though with an important modification) by Mr. Herbert Spencer; and (3) the model city of Jas. S.
 Buckingham.[22]
 
 Let us take these proposals in the order named. Wakefield, in his “Art of Colonisation” (London: J. W. Parker, 1849), urged that colonies when formed--he was not thinking of home colonies--should be based on scientific principles. He said (page 109): “We send out colonies of the limbs, without the belly and the head, of needy persons, many of them mere paupers, or even criminals; colonies made up of _a single class of persons_ in the community, and that the most helpless and the most unfit to perpetuate our national character, and to become the fathers of a race whose habits of thinking and feeling shall correspond to those which, in the meantime, we are cherishing at home. The ancients, on the contrary, sent out _a representation of the parent State--colonists from all ranks_. We stock the farm with creeping and climbing plants, without any trees of firmer growth for them to entwine round. A hop-ground without poles, the plants matted confusedly together, and scrambling on the ground in tangled heaps, with here and there some clinging to rank thistles and hemlock, would be an apt emblem of a modern colony. The ancients began by nominating to the honourable office of captain or leader of the colony one of the chief men, if not the chief man of the State, like the queen bee leading the workers. Monarchies provided a prince of the royal blood; an aristocracy its choicest nobleman; a democracy its most influential citizen. These naturally carried along with them some of their own station in life--their companions and friends; some of their immediate dependents also--of those between themselves and the lowest class; and were encouraged in various ways to do so. The lowest class again followed with alacrity, because they found themselves moving _with_ and not _away from_ the state of society in which they had been living. It was the same social and political union under which they had been born and bred; and to prevent any contrary impression being made, the utmost solemnity was observed in transferring the rites of pagan superstition.
@@ -959,7 +966,8 @@ FOOTNOTES:
 
 [27] Clifford’s “History of Private Bill Legislation” (Butterworth, 1883), Introduction, p. 88.
 
-[28] See, for instance, the opening chapter of “The Heart of Midlothian” (Sir Walter Scott).
+[28] See, for instance, the opening chapter of “The Heart of
+Midlothian” (Sir Walter Scott).
 
 [29] The chief reason for this is that agricultural land as compared with city land is of vastly larger quantity.
 
@@ -1845,16 +1853,19 @@ To promote the discussion of the project suggested by Mr. Ebenezer Howard in “
 
 Membership.
 
-Payment of an Annual Subscription of not less than 1s. confers Membership. A Subscription of 2s. 6d., or more, entitles the Subscriber to all literature published by the Association. More funds are required for the immediate purpose of bringing our proposals prominently before the public, and an average subscription of 5s. per member is necessary to meet current expenditure. The income for the first half year 1901-02 was ten times that of the same period of the previous year.
+Payment of an Annual Subscription of not less than 1s. confers
+Membership. A Subscription of 2s. 6d., or more, entitles the Subscriber to all literature published by the Association. More funds are required for the immediate purpose of bringing our proposals prominently before the public, and an average subscription of 5s. per member is necessary to meet current expenditure. The income for the first half year 1901-02 was ten times that of the same period of the previous year.
 The Membership is over 1,300, being an increase of 700 since January 1st, 1902. It is hoped that all who are desirous of improving, by constitutional means, the present physical, social, and industrial conditions of life in town and country, will help to immediately increase this number.
 
 Sectional Committees.
 
-Committees have been or are being appointed to consider questions of detail, such as Land Tenure, Manufactures and Trade, Co-operative Societies, Labour, Housing and Public Health, Liquor Traffic, Education, Smoke Abatement, Art, etc. Members desirous of taking part in the work of any section are requested to communicate with the General Secretary.
+Committees have been or are being appointed to consider questions of detail, such as Land Tenure, Manufactures and Trade, Co-operative Societies, Labour, Housing and Public Health, Liquor Traffic,
+Education, Smoke Abatement, Art, etc. Members desirous of taking part in the work of any section are requested to communicate with the General Secretary.
 
 Publications.
 
-The Association publishes a number of tracts which are forwarded to members on joining. A list of publications and some explanatory literature will be sent free on application. A few reports of the Bournville Conference may still be had, price 6d., post free. These reports consist of 80 pages, and contain reports of speeches by--Earl Grey, Mr. Ralph Neville, K.C.; Mr. George Cadbury, Mr. Aneurin Williams, the Mayor of Camberwell, Sir M. M. Bhownaggree, M.P.; Mr.
+The Association publishes a number of tracts which are forwarded to members on joining. A list of publications and some explanatory literature will be sent free on application. A few reports of the Bournville Conference may still be had, price 6d., post free. These reports consist of 80 pages, and contain reports of speeches by--Earl Grey, Mr. Ralph Neville, K.C.; Mr. George Cadbury, Mr. Aneurin
+Williams, the Mayor of Camberwell, Sir M. M. Bhownaggree, M.P.; Mr.
 R. B. Martin, M.P.; Mr. Ebenezer Howard, Dr. Mansfield Robinson, and others.
 
 All communications should be addressed to the Secretary, Garden City Association, 77 Chancery Lane, London, W.C. Cheques and postal orders should be crossed London City and Midland Bank, Fore Street.

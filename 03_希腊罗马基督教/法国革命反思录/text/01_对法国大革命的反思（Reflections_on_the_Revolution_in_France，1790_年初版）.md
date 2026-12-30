@@ -50,7 +50,8 @@ Oe 8
 
 YOUVON
 
-tr > prthemte ts Cats ii Sigh fe Fam we
+tr > prthemte ts
+Cats ii Sigh fe Fam we
 
 figsavonou ft
 
@@ -103,18 +104,24 @@ B rational
 
 rational liberty, and that I think you bound, in all honeft policy, to provide a permanent body, in which that fpirit may refide, and an effectual organ, by which it may aét, it is my misfortune to entertain great doubts concerning feveral material points in your late eee
 
-You imagined, when you wrote laft, that I might poffibly be reckoned among the approvers of certain proceedings in France, from the folemn public feal of fanétion they have received from two clubs of gentlemen in London, called the Conftitutional Society, and the Revolution Society.
+You imagined, when you wrote laft, that I might poffibly be reckoned among the approvers of certain proceedings in France, from the folemn public feal of fanétion they have received from two clubs of gentlemen in London, called the Conftitutional Society, and the Revolution
+Society.
 
-I certainly have the honour to belong to more clubs than one, in which the conftitution of this kingdom, and the principles of the glorious Revolution, are held in ‘high reverence ;+ and I reckon myfelf among the moft forward in my zeal for maintaining that conftitution and thofe ‘principles in their utmoft purity and vigour. It is becaufe I do fo, that I think it neceffary for me, that there fhould be no miftake. Thofe who cultivate the memory of our revolution, and thofe who are attached to the conftitution of this kingdom, will take good care how they are involved with perfons who, under the pretext of zeal towards the Revolution and contftitution, too frequently wander from their true principles; and are ready on every occafion to depart from the firm ‘but cautious and deliberate {fpirit which pro-_ duced the one, and which prefides in the other.
+I certainly have the honour to belong to more clubs than one, in which the conftitution of this kingdom, and the principles of the glorious Revolution, are held in ‘high reverence ;+ and I reckon myfelf among the moft forward in my zeal for maintaining that conftitution and thofe
+‘principles in their utmoft purity and vigour. It is becaufe I do fo, that I think it neceffary for me, that there fhould be no miftake. Thofe who cultivate the memory of our revolution, and thofe who are attached to the conftitution of this kingdom, will take good care how they are involved with perfons who, under the pretext of zeal towards the Revolution and contftitution, too frequently wander from their true principles; and are ready on every occafion to depart from the firm
+‘but cautious and deliberate {fpirit which pro-_ duced the one, and which prefides in the other.
 Before I proceed to anfwer the more material
 
 particulars
 
 Cop 4
 
-“particulars: in your letter, I fhall beg leave to give you fuch information as I have been able to obtain of the two clubs which have thought proper, as bodies, to interfere in the concerns of France; firft affuring you, that I am not, and that I have never been,’ a member of either of thofe focieties.
+“particulars: in your letter, I fhall beg leave to give you fuch information as I have been able to obtain of the two clubs which have thought proper, as bodies, to interfere in the concerns of
+France; firft affuring you, that I am not, and that I have never been,’ a member of either of thofe focieties.
 
-The firft, calling itfelf the Conftitutional So ciety, or Society for Conftitutional Information, or by fome fuch title, is, I believe, of feven or eight years ftanding. The inftitution of this fociety appears to be of a charitable, and fo far ‘of a laudable, nature: it was intended for the circulation, at the expence of the members, of many: books, which few others would be at the expence of buying; and which might lie on the hands of the bookfellers, to the ereat lofs of an ufeful body of men. Whether the boaks fo charitably circulated, were ever as charitably read, is more than I know. Poffibly feveral of them have been exported to France; and, like goods not in requeft here, may with you have found a market. I have heard much talk of the lights to be drawn’from books that are fent from hence. What improvements they have’ had in their paffage (as it is faid fome liquors are meliorated by croffing: the fea) I cannot tell: But I never heard a man of common judgment, or the ‘leaft degree of information, fpeak a word in praife of the greater part~of the publications circulated by that fociety; nor have their pro-
+The firft, calling itfelf the Conftitutional So ciety, or Society for Conftitutional Information, or by fome fuch title, is, I believe, of feven or eight years ftanding. The inftitution of this fociety appears to be of a charitable, and fo far
+‘of a laudable, nature: it was intended for the circulation, at the expence of the members, of many: books, which few others would be at the expence of buying; and which might lie on the hands of the bookfellers, to the ereat lofs of an ufeful body of men. Whether the boaks fo charitably circulated, were ever as charitably read, is more than I know. Poffibly feveral of them have been exported to France; and, like goods not in requeft here, may with you have found a market. I have heard much talk of the lights to be drawn’from books that are fent from hence. What improvements they have’ had in their paffage (as it is faid fome liquors are meliorated by croffing: the fea) I cannot tell: But I never heard a man of common judgment, or the
+‘leaft degree of information, fpeak a word in praife of the greater part~of the publications circulated by that fociety; nor have their pro-
 
 i ceedings
 
@@ -122,7 +129,9 @@ i ceedings
 
 ceedings been accounted, except by fome of themfelves, as of any ferious confequence.
 
-Your National Affembly feems to entertain much the fame opinion that I do of this poor charitable club. As a nation, you referved the whole ftock of your eloquent acknowledgments for the Revolution Society; when their fellows in the Conftitutional were, in equity, entitled to fome fhare. Since you have felected the Revojution Society as the great objet of your national thanks and praifes, you will think me excufeable in making its late conduét the fubject of my obfervations. The National Affembly of France has given importance to thefe gentlemen by adopting them; and they return the favour, by acting as a fort of fub-committee in England for extending the principles of the National Affembly. Henceforward we muft  confider them as a kind of privileged perfons; as no incenfiderable members in the diplomatic body.
+Your National Affembly feems to entertain much the fame opinion that I do of this poor charitable club. As a nation, you referved the whole ftock of your eloquent acknowledgments for the Revolution Society; when their fellows in the Conftitutional were, in equity, entitled to fome fhare. Since you have felected the Revojution Society as the great objet of your national thanks and praifes, you will think me excufeable in making its late conduét the fubject of my obfervations. The National Affembly of
+France has given importance to thefe gentlemen by adopting them; and they return the favour, by acting as a fort of fub-committee in England for extending the principles of the National
+Affembly. Henceforward we muft  confider them as a kind of privileged perfons; as no incenfiderable members in the diplomatic body.
 This is one among the revolutions which have given fplendour to obfcurity, and diftin@tion to undifcerned merit. Until very lately I do not recollect to have heard of this club. I am quite fure that it never occupied a moment of my thoughts; nor, I believe, thofe of any perfon out of their own fet. I find, upon — enquiry, that on the anniverfary of the Revolution in 1688, a club of diffenters, but of whar denomination I ‘know not, have long had the cuftom of hearing a fermon in one of their
 
 i churches ;
@@ -133,7 +142,8 @@ churches; and that afterwards they fpent the day cheerfully, as other clubs do, 
 
 In the antient principles and conduét of ‘the club, fo far at leaft as they were declared, I fee nothing to which I, or any fober man, could poffibly take exception. I think it very probable, that for fome purpofe, new members may have entered among them; and that fome truly chriftian politicians, who love to difpenfe benefits, but are careful to conceal the hand which diftributes the dole, may have made them the inftruments of their pious defigns. Whatever I may have reafon to fufpe€& concerning private management, I fhall fpeak of nothing as of a certainty, but what 1s public.
 
-For one, I fhould be forry to be thought, dire€tly or indirectly, concerned in their proceedings. I certainly take my full fhare, along with the reft of the world, in my individual and private capacity, in fpeculating on what has been done, or is doing, on the public ftage; in any place antient or modern; in the republic of Rome, or the republic of Paris; but having no
+For one, I fhould be forry to be thought, dire€tly or indirectly, concerned in their proceedings. I certainly take my full fhare, along with the reft of the world, in my individual and private capacity, in fpeculating on what has been done, or is doing, on the public ftage; in any place antient or modern; in the republic of
+Rome, or the republic of Paris; but having no
 
 B3 general
 
@@ -141,7 +151,8 @@ C59
 
 general apoftolical miffion, being a.citizen of a particular ftate, and being bound up, in a confiderable degree, by its public will, I fhould think it, at leaft improper and irregular, for me to open a formal public correfpondence with the actual government of a foreign nation, without the exprefs authority of the government under which I live.
 
-I fhould be ftill more unwilling to enter into that correfpondence, under any thing like an equivocal defcription, which to many, unacquainted with our ufages, might make the addrefs, in which I joined, appear as the aét of perfons in fome fort of corporate capacity, acknowledged by the laws of this kingdom, and authorized to fpeak the fenfe of fome part of it. . On account of the ambiguity and uncertainty of. unauthorized general defcriptions, and of the deceit which may be praétifed under them, and not from mere formality, the Houfe .of Commons would reject the moft fneaking petition for the moft trifling object, under . that mode of fignature to which you have thrown open the foldingdoors of your prefence chamber, and _ have ufhered into your National Affembly, with as much ceremony and parade, and with as great a buftle of applaufe, as if you had been vifited by the whole reprefentative majefty of the whole FEnglifh nation. ]f what this fociety has thought proper to fend forth had been a piece of argument, it would have fignified littl whofe argu-
+I fhould be ftill more unwilling to enter into that correfpondence, under any thing like an equivocal defcription, which to many, unacquainted with our ufages, might make the addrefs, in which I joined, appear as the aét of perfons in fome fort of corporate capacity, acknowledged by the laws of this kingdom, and authorized to fpeak the fenfe of fome part of it. . On account of the ambiguity and uncertainty of. unauthorized general defcriptions, and of the deceit which may be praétifed under them, and not from mere formality, the Houfe .of Commons would reject the moft fneaking petition for the moft trifling object, under . that mode of fignature to which you have thrown open the foldingdoors of your prefence chamber, and _ have ufhered into your National Affembly, with as much ceremony and parade, and with as great a buftle of applaufe, as if you had been vifited by the whole reprefentative majefty of the whole
+FEnglifh nation. ]f what this fociety has thought proper to fend forth had been a piece of argument, it would have fignified littl whofe argu-
 - gent it was.- It would be neither the more nor
 the
 
@@ -149,13 +160,15 @@ Cf 32
 
 the lefs convincing on account of the party it came from. But this is only a vote and refolution. It ftands folely on authority; and in this cafe it is the mere authority of individuals, few of whom appear. Their fignatures ought, in my opinion, to have been annexed to their inftrument. The world would then have the means of knowing how many they are; who they are; and of what value their opinions may be, from their perfonal abilities, from their knowledge, their experience, or their lead and authority in this ftate. Tome, who am but a plain man, the proceeding looks a little too refined, and too ingenious; it has too much the air of a political ftratagem, adopted for the fake of giving, under an high-founding name, an importance to _the public declarations of this club, which, when the matter came to be clofely infpected, they did not altogether fo well deferve. It is a policy that has very much the complexion of a fraud.
 
-I flatter myfelf that I love a manly, moral, regulated liberty as well as any gentleman of that fociety, be he who he will; and perhaps I have given as good proofs of my attachment to that caufe, in the whole courfe of my public conduct. I think I envy liberty as little as they do, to any other nation. But I cannot ftand forward, and give praife or blame to any thing which relates to human actions, and human concerns, on a fimple view of the object, as it {tands {tripped of every relation, in all the nakednefs and folitude of metaphyfical abftraétion. Circum-
+I flatter myfelf that I love a manly, moral, regulated liberty as well as any gentleman of that fociety, be he who he will; and perhaps
+I have given as good proofs of my attachment to that caufe, in the whole courfe of my public conduct. I think I envy liberty as little as they do, to any other nation. But I cannot ftand forward, and give praife or blame to any thing which relates to human actions, and human concerns, on a fimple view of the object, as it {tands {tripped of every relation, in all the nakednefs and folitude of metaphyfical abftraétion. Circum-
 
 , BAY ftances
 
 ( 8 )
 
-ftances (which with fome gentlemen pafs for nothing) give in reality to every political principle its diftinguifhing colour, and difcriminating effect. The circumftances are what render every civil and political fcheme beneficial or noxious to mankind. Abftractedly fpeaking, government, as well as liberty, is good; yet could I, in common fenfe, ten years ago, have felicitated France on her enjoyment of a government (for fhe then had a government) without enguiry what the nature of that sovernment was, or how it was adminiftered? Can I now congratulate the fame nation upon its freedom? Is it beeaufe liberty in the abftraét » may be claffed amongft the bleflings of mankind, that I am ferioufly to felicitate a madman, who has efcaped from the protecting reftraint and wholefome darknefs of his cell, on his reftoration to the enjoyment of light and liberty?
+ftances (which with fome gentlemen pafs for nothing) give in reality to every political principle its diftinguifhing colour, and difcriminating effect. The circumftances are what render every civil and political fcheme beneficial or noxious to mankind. Abftractedly fpeaking, government, as well as liberty, is good; yet could I, in common fenfe, ten years ago, have felicitated France on her enjoyment of a government (for fhe then had a government) without enguiry what the nature of that sovernment was, or how it was adminiftered? Can
+I now congratulate the fame nation upon its freedom? Is it beeaufe liberty in the abftraét » may be claffed amongft the bleflings of mankind, that I am ferioufly to felicitate a madman, who has efcaped from the protecting reftraint and wholefome darknefs of his cell, on his reftoration to the enjoyment of light and liberty?
 Am I to congratulate an highwayman and murderer, who has broke prifon, upon the recovery of his natural rights? This would be to a& over again the fcene of the criminals condemned to the gallies, and their heroic deliverer, the metaphyfic Knight of the Sorrowful Countenance.
 When I fee the fpirit of liberty in ation, I fee a ftrong principle at work; and this, for a while, is all I ean poffibly know of it. The wild gas, the fixed air is plainly broke loofe: but we ought to fufpend our judgment until the firft ef. fervefcence is a little fubfided, till the liquor ys cleared, and until we fee fomething deeper
 
@@ -163,7 +176,9 @@ than
 
 € 90)
 
-than the agitation of 2 troubled and frothy furface. I mutt be tolerably fure, before I venture publicly to congratulate men upon a bleffing, that they have really received one. Flatterv corrupts both the receiver and the giver; and adulation is not of more fervice to the people than to kings. I fhould therefore fufpend my congratulations on the new hiberty of France, until I was informed how it had been combined with government; with public force; with the difcipline and obedience of armies; with the col-Jeétion of an effective and well-diftributed renue; with morality and religion; with the folidity of property ; with peace and order; with civil and focial manners. All thefe (in their way) are good things too; and, without them, liberty is not a benefit whilft it lafts, and is not likely to continue long. The effect of liberty to individuals is, that they may do what they pleafe: We ought to fee what it will pleafe them to do, before we rifque congratulations, which may be foon turned into complaints. Prudence would dittate this in the cafe of feparate infulated private men; but liberty, when men att in bodies, is power. Confiderate people before they declare themfelves will obferve the ufe which is made of power; and particularly of fo trying a thing as new power in zew perfons, of whofe principles, tempers, and difpofitions, they have little or no ex-“perience, and in fituations where thofe who
+than the agitation of 2 troubled and frothy furface. I mutt be tolerably fure, before I venture publicly to congratulate men upon a bleffing, that they have really received one. Flatterv corrupts both the receiver and the giver; and adulation is not of more fervice to the people than to kings. I fhould therefore fufpend my congratulations on the new hiberty of France, until I was informed how it had been combined with government; with public force; with the difcipline and obedience of armies; with the col-
+Jeétion of an effective and well-diftributed renue; with morality and religion; with the folidity of property ; with peace and order; with civil and focial manners. All thefe (in their way) are good things too; and, without them, liberty is not a benefit whilft it lafts, and is not likely to continue long. The effect of liberty to individuals is, that they may do what they pleafe: We ought to fee what it will pleafe them to do, before we rifque congratulations, which may be foon turned into complaints. Prudence would dittate this in the cafe of feparate infulated private men; but liberty, when men att in bodies, is power. Confiderate people before they declare themfelves will obferve the ufe which is made of power; and particularly of fo trying a thing as new power in zew perfons, of whofe principles, tempers, and difpofitions, they have little or no ex-
+“perience, and in fituations where thofe who
 
 appear the moft ftirring in the fcene may poffibly not be the real movers,
 
@@ -171,14 +186,18 @@ All
 
 (C104)
 
-All thefe confiderations however were below the tranfcendental dignity of the Revolution Society. Whilft I continued in the country, from whence I had the honour of writing to you, I had but an imperfect idea of their tranfactions. On my coming to town, I fent for an account of their proceedings, which had been publifhed by their authority, containing a fermon of Dr. Price, with the Duke de Rochefaueault’s and the Archbifhop of Aix’s letter, and feveral other documents annexed. The whole of that publication, with the manifeft defien of connecting the affairs of France with thofe of England, by drawing us into an imitation of the condvéct of the National Affembly, gave me a confiderable degree of uneafinefs. The effect of that conduct upon the power, credit, profperity, and tranquillity of France, became every day more evident.’ The form of conftitution to be fettled, for its future polity, became more clear. We are now in acondition to difcern, with tolerable exactnefs, the true nature of the object held up ta our imitation. If the prudence of referve and decorum dictates filence in fome_ circumftances, in others prudence of an higher order may juttify us in fpeaking our thoughts. The beginnings of confufion with us in England are at prefent feeble enough; but with you, we have feen an _ynfancy ftill more feeble, growing by moments into a ftrength to heap mountains upon mountains, and to wage war with Heaven itfelf, Whenever our neighbour’s houfe is on ‘fire, it
+All thefe confiderations however were below the tranfcendental dignity of the Revolution
+Society. Whilft I continued in the country, from whence I had the honour of writing to you,
+I had but an imperfect idea of their tranfactions. On my coming to town, I fent for an account of their proceedings, which had been publifhed by their authority, containing a fermon of Dr. Price, with the Duke de Rochefaueault’s and the Archbifhop of Aix’s letter, and feveral other documents annexed. The whole of that publication, with the manifeft defien of connecting the affairs of France with thofe of England, by drawing us into an imitation of the condvéct of the National Affembly, gave me a confiderable degree of uneafinefs. The effect of that conduct upon the power, credit, profperity, and tranquillity of France, became every day more evident.’ The form of conftitution to be fettled, for its future polity, became more clear. We are now in acondition to difcern, with tolerable exactnefs, the true nature of the object held up ta our imitation. If the prudence of referve and decorum dictates filence in fome_ circumftances, in others prudence of an higher order may juttify us in fpeaking our thoughts. The beginnings of confufion with us in England are at prefent feeble enough; but with you, we have feen an _ynfancy ftill more feeble, growing by moments into a ftrength to heap mountains upon mountains, and to wage war with Heaven itfelf,
+Whenever our neighbour’s houfe is on ‘fire, it
 
 4 eannot
 
 ( Sb.)
 
 cannot be amifs for the engines to play a little on our own. Better to be defpifed for too anxious apprehenfions, than ruined by too confident a fecurity.
-Solicitous chiefly for the peace of my own country, but by no means unconcerned for your’s, I wifh to communicate more largely, what was at firft intended only for your  private fatisfaction. I fhall ftill keep your affairs in my eye, and continue to addrefs myfelf to you. Indulging myfelf in the freedom of epiftolary intercourfe, 1 beg leave to throw out my thoughts, and exprefs ‘my feelings, juft as they arife.in my mind, with very little attention to formal method, » I fet out with the proceedings of the Revolution Society ; but I fhall not confine myfelf to them. Is it poffible I fhouid? It looks to me’ as if I were in a great crifis, not of the affairs of France alone, but of all Europe, perhaps of more than Europe. Ail circumitances taken together, the French revo-Jution is the moft aftonifhing that has hitherto happened in the world. The moft wonderful things are brought about in many inftances by means the moft abfurd and ridiculous ; in the moft ridiculous modes; and, apparently, by the moft contemptible inftraments. Every thing feems out of nature in this ftrange chaos of levity and ferocity, and of all forts of crimes jumbled together with all forts of follies, In viewing this monftrous tragi-comic fcene, the moft oppofite paffions neceffarily fucceed, and fometimes mix
+Solicitous chiefly for the peace of my own country, but by no means unconcerned for your’s, I wifh to communicate more largely, what was at firft intended only for your  private fatisfaction. I fhall ftill keep your affairs in my eye, and continue to addrefs myfelf to you. Indulging myfelf in the freedom of epiftolary intercourfe, 1 beg leave to throw out my thoughts, and exprefs ‘my feelings, juft as they arife.in my mind, with very little attention to formal method, » I fet out with the proceedings of the Revolution Society ; but I fhall not confine myfelf to them. Is it poffible I fhouid? It looks to me’ as if I were in a great crifis, not of the affairs of France alone, but of all Europe, perhaps of more than Europe. Ail circumitances taken together, the French revo-
+Jution is the moft aftonifhing that has hitherto happened in the world. The moft wonderful things are brought about in many inftances by means the moft abfurd and ridiculous ; in the moft ridiculous modes; and, apparently, by the moft contemptible inftraments. Every thing feems out of nature in this ftrange chaos of levity and ferocity, and of all forts of crimes jumbled together with all forts of follies, In viewing this monftrous tragi-comic fcene, the moft oppofite paffions neceffarily fucceed, and fometimes mix
 
 with
 
@@ -187,20 +206,29 @@ with
 with each other in the mind; alternate contempt and indignation; alternate laughter and tears ; alternate fcorn and horror.
 
 It cannot however be denied, that to fome this flrange fcene appeared in quite another point of view. Into them it infpired no other fentiments than thofe of exultation and rapture.
-They faw nothing ia what has been done in France, but a firm and temperate exertion of freedom; fo confiftent, on the whole, with morals and with piety, as to make it deferving not only of the fecular applaufe of dafhing Machiavelian politicians, but to render it a fit theme for all the devout effufions of facred eloquence.
+They faw nothing ia what has been done in
+France, but a firm and temperate exertion of freedom; fo confiftent, on the whole, with morals and with piety, as to make it deferving not only of the fecular applaufe of dafhing Machiavelian politicians, but to render it a fit theme for all the devout effufions of facred eloquence.
 
-On the forenoon of the ath of November laft, Doétor Richard Price, a non-conforming minifter of eminence, preached at the diffenting meeting houfe of the Old Jewry, to his club or fociety, a very extraordinary mifcellaneous fermon, in which there are fome good moral and religious fentiments, and not. ill expreffed, mixed up ina fort of porridge of various political opinions and reflections: but the revolution in France is the grand ingredient in the cauldron. I confider the addrefs tranfmitted by the Reyolution Society to the National Affembly, through Earl Stanhope, as originating in the principles of the fermon, and as a corollary from them. It was moved by the preacher of: that difcourfe. It was paffed by thofe who came reeking from the effect of the fermon, without
+On the forenoon of the ath of November laft,
+Doétor Richard Price, a non-conforming minifter of eminence, preached at the diffenting meeting houfe of the Old Jewry, to his club or fociety, a very extraordinary mifcellaneous fermon, in which there are fome good moral and religious fentiments, and not. ill expreffed, mixed up ina fort of porridge of various political opinions and reflections: but the revolution in France is the grand ingredient in the cauldron. I confider the addrefs tranfmitted by the Reyolution Society to the National Affembly, through Earl Stanhope, as originating in the principles of the fermon, and as a corollary from them. It was moved by the preacher of: that difcourfe. It was paffed by thofe who came reeking from the effect of the fermon, without
 
 any cenfure or qualification, expreffed or implied.
 If,
 
-Cras 7) If, however, any of the gentlemen concerned fhall with to feparate the fermon from the refo-Jution, they know how to acknowledge the one, and to’ difavow the other. They may do it: I cannot.
+Cras 7)
+If, however, any of the gentlemen concerned fhall with to feparate the fermon from the refo-
+Jution, they know how to acknowledge the one, and to’ difavow the other. They may do it: I cannot.
 
 For my part, I looked on that fermon as the public declaration of a man much connected with literary caballers, and intriguing philofophers; with political theologians, and theological politicians, both at home and abroad.
 I know they fet him up as a fort of oracle; becaufe, with the beft intentions in the world, he naturally philippizes, and chaunts his prophetic fong in exact unifon with their defigns.
 
 That fermon is in a ftrain which I belfeve has not been heard in this kingdom, in any of the pulpits which are tolerated or encouraged in it, fince the year 1648, when a predeceffor of Dr.
-Price, the Reverend Hugh Peters, made the vault of the king’s own chapel at St. James’s ring with the honour and privilege of the Saints, who, with the “high praifes of God in their mouths, and a “ two-edged fword in their hands, were to execute “judgment on the heathen, and punifhments “upon the people; to bind their kimgs with chains, “and their zcbles with fetters of iron*.” Few ,harangues from the pulpit, except in the days of your league in France, or in the days of our fo-Jema league and covenant in England, have ever breathed lefs of the fpirit of moderation than
+Price, the Reverend Hugh Peters, made the vault of the king’s own chapel at St. James’s ring with the honour and privilege of the Saints, who, with the “high praifes of God in their mouths, and a
+“ two-edged fword in their hands, were to execute
+“judgment on the heathen, and punifhments
+“upon the people; to bind their kimgs with chains,
+“and their zcbles with fetters of iron*.” Few ,harangues from the pulpit, except in the days of your league in France, or in the days of our fo-
+Jema league and covenant in England, have ever breathed lefs of the fpirit of moderation than
 
 * Pfalm cxlix.
 
@@ -212,7 +240,8 @@ this le€ture in the Old Jewry. Suppofing, however, thac fornething like modera
 No found ought to be heard in the church but. the healing voice of Chriftian charity. The caufe of civil liberty and civil government gains as little as that of religion by this confufion of duties. Thofe who quit their proper character, to affume what does not belong to them, are, for the greater part, ignorant both of the character they leave, and of the character they affume.
 Wholly unacquainted with the world in which they are fo fond of meddling, and inexperienced in all its affairs, on which they pronounce with fo much confidence, they have nothing of politics but the paffions they excite. Surely the church is a place where one day’s truce ought to be allowed to the diffenfions and animofities of mankind.
 
-This pulpit ftyle, revived after fo long a difcontinuance, had to me the air of novelty, and of a novelty not‘wholly without danger. 1 do not charge this danger equally to évery part of the difcourfe. The hint given to a noble and reverend lay-divine, who is fuppofed high in office in one of our univerfities *, and to other lay-divines “ of “ yank and literature,” may be proper: and feafonable, though fomewhat new. If the noble Seekers fhould find nothing to fatisfy their pious fancies
+This pulpit ftyle, revived after fo long a difcontinuance, had to me the air of novelty, and of a novelty not‘wholly without danger. 1 do not charge this danger equally to évery part of the difcourfe. The hint given to a noble and reverend lay-divine, who is fuppofed high in office in one of our univerfities *, and to other lay-divines “ of
+“ yank and literature,” may be proper: and feafonable, though fomewhat new. If the noble Seekers fhould find nothing to fatisfy their pious fancies
 
 * Difcourfe on the Love of our Country, Nov. 4, 1789, by
 ‘Dy. Richard Price, 3d edition, p. 17 and 1&.
@@ -223,7 +252,9 @@ His zeal is of a curious character. It is not for the propagation of his own opi
 It would certainly be a valuable addition of nondefcripts to the ample collection of known claffes, genera and fpecies, which at prefent beautify the hortus ficcus of diffent. A fermon from a noble
 
 * << Thofe who diflike that mode of worfhip which is pre-
-«© fcribed by public authority ought, if they can find xo wor- ° ~ © hip owt of the church which they approve, to at up a “© feparate worfoip for themfelves; and by doing this, and ** giving an example of a rational and manly worfhip, men “© of weight from their ravk and literature may do the greateft ** fervice to fociety and the world.” P. 18, Dr, Price’s Ser-
+«© fcribed by public authority ought, if they can find xo wor- ° ~ © hip owt of the church which they approve, to at up a
+“© feparate worfoip for themfelves; and by doing this, and ** giving an example of a rational and manly worfhip, men
+“© of weight from their ravk and literature may do the greateft ** fervice to fociety and the world.” P. 18, Dr, Price’s Ser-
 
 mon, duke,
 
@@ -235,7 +266,8 @@ fort of bounds in the democratic and levelling principles which are. expected fr
 They will not become, literally as well as figuratively, polemic divines, nor be difpofed fo to drill their congregations that they may, as in former bleffed times, preach their doGtrines to regiments of dragoons, and corps of infantry and artillery.
 Such arrangements, however favourable to the caufe of compulfory freedom, civil and religious, may not be equally conducive to the national tranquillity.
 Thefe few reftrictions I hope are no great ftretches of intolerance, no very violent exertions of defpotifin.
-But [ may fay of our preacher, “ utinam nugis ** tota illa dediffet tempora fevitiae.”’ — All things in this his fulminating bull are not of fo innoxious a tendency. His doctrines affect our con{titution in its vital parts. He tells the Revolution Society, in this political fermon, that his majefty “is almoft the owly lawful king in the *‘ world, becaufe the oly one who owes his “crown to the choice of his people’ As to the kings of ¢he world, all of whom (except one) this archpontiff of the rights of men, with all the plenitude,
+But [ may fay of our preacher, “ utinam nugis ** tota illa dediffet tempora fevitiae.”’ — All things in this his fulminating bull are not of fo innoxious a tendency. His doctrines affect our con{titution in its vital parts. He tells the Revolution Society, in this political fermon, that his majefty “is almoft the owly lawful king in the *‘ world, becaufe the oly one who owes his
+“crown to the choice of his people’ As to the kings of ¢he world, all of whom (except one) this archpontiff of the rights of men, with all the plenitude,
 
 ( =
 
@@ -247,7 +279,8 @@ The
 
 ee
 
-The propagators of this political gofpel are in hopes their abftraét principle (their principle that a popular choice is neceffary to the legal exiftence of the fovereign miagiftracy) would be overlooked whilft the king of Great Britain was ‘not affected by it. In the mean time the ears of their congregations would be gradually habituated to it, as if it were a firft principle admitted without difpute. For the prefent it would only operate as a theory, pickled in the preferving juices of pulpit eloquence, and laid by for future ufe. Condo et compono que mox depromere pufim. By this policy, whilft our government is foothed with a refervation in its favour, to which it has no claim, the fecurity, which it has in common with all governments, fo far as opinion is fecurity, is taken away. .
+The propagators of this political gofpel are in hopes their abftraét principle (their principle that a popular choice is neceffary to the legal exiftence of the fovereign miagiftracy) would be overlooked whilft the king of Great Britain was
+‘not affected by it. In the mean time the ears of their congregations would be gradually habituated to it, as if it were a firft principle admitted without difpute. For the prefent it would only operate as a theory, pickled in the preferving juices of pulpit eloquence, and laid by for future ufe. Condo et compono que mox depromere pufim. By this policy, whilft our government is foothed with a refervation in its favour, to which it has no claim, the fecurity, which it has in common with all governments, fo far as opinion is fecurity, is taken away. .
 
 Thus thefe politicians proceed, whilft little notice is taken of their doctrines; but when they come to be examined upon the plain meaning of their words and the direct tendency of their doétrines, then equivocations and flippery con-{tructions come into. play. ‘When they fay the king owes his crown: to the choice of his people and is therefore the only lawful fovereign in the world, they will- perhaps tell us they mean to fay no. more than that fome of the king’s predeceffors: have been ‘called to the throne by fome fort of choice; and therefore he owes »his crown to the: choice of «his people.
 Thus, by a miferable fubterfuge, they hope to
@@ -260,13 +293,16 @@ ot a |
 fiugatoty. They are welcome to the afylum they feek for their offence ; fince they take refuge in their folly. For, if you admit this interpretation, how does their idea of election differ from our idea of inheritance? And how does the fettlement of the crown in the Brunfwick line derived from James the firft, come to legalize our monarchy, rather than that of any of the neighbouring countries? At fome time or other, to be fure, all the beginners of dynatties were chofen by thofe who called them to govern. ‘There is ground enough for the opinion that all the kingdoms of Europe were, at a remote period, elective, with more or fewer limitations in the objects of choice; but whatever kings might have been here or elfewhere, a thoufand years ago, or in whatever manner the ruling dynafties of England or France may have begun, the King of Great Britain is at this day king by a fixed rule of fucceffion, according to the laws of his country; and whilft the legal conditions of the compact of fovereignty are performed by him (as they are performed) he. holds his crown in contempt of the choiee of the Revolution Society, who have not a fingle vote for a king amongft them, either .individually or collectively ; though I make no doubt they would foon erect themfelves into an electoral college, if things were ripe to give effect to their claim.
 His majefty’s heirs and fucceffors, each in his
 
-time and order, will come to the crown with C 2 the.
+time and order, will come to the crown with
+C 2 the.
 
 ( 20 )
 the fame contempt of their choice with which his
 majefty has fucceeded to that he wears.
 
-Whatever may be the fuccefs of evafion in explaining away the grofs error of faé, which fuppofes that his majefty (though he holds it in concurrence with the wifhes) owes his crown to the choice of his people, yet nothing can evade their full explicit declaration, concerning the principle of a right in the people to choofe, which right is directly maintained, and tenacioufly adhered to. All the oblique infinuations concerning election bottom in this propofition, and are referable to it. Left the foundation of the king’s exclufive legal title fhould pafs for a mere rant of adulatory freedom, the political Divine proceeds dogmatically to affert*, that by the principles. of the Revolution the people of England have acquired three fundamental rights, all which, with him, compofe one fyftem, and lie together in one fhort fentence; namely, that we have acquired a right
+Whatever may be the fuccefs of evafion in explaining away the grofs error of faé, which fuppofes that his majefty (though he holds it in concurrence with the wifhes) owes his crown to the choice of his people, yet nothing can evade their full explicit declaration, concerning the principle of a right in the people to choofe, which right is directly maintained, and tenacioufly adhered to. All the oblique infinuations concerning election bottom in this propofition, and are referable to it. Left the foundation of the king’s exclufive legal title fhould pafs for a mere rant of adulatory freedom, the political
+Divine proceeds dogmatically to affert*, that by the principles. of the Revolution the people of
+England have acquired three fundamental rights, all which, with him, compofe one fyftem, and lie together in one fhort fentence; namely, that we have acquired a right
 
 1. “ To choofe our own governors.”
 
@@ -282,7 +318,8 @@ wo
 will refift the practical affertion of it with their lives and fortunes. They are bound to do fo by the laws of their country, made at the time of that very Revolution, which is appealed to in favour of the fictitious rights claimed by the fociety which abufes its name.
 
 Thefe gentlemen of the Old Jewry, in all their reafonings on the Revolution of 1688, have a revolution which happened in England about forty years before, and the late French revolution, fo much before their eyes, and in their hearts, that they are conftantly confounding all the three together, It is neceffary that we ‘fhould feparate what they confound. We ‘muft recall their erring fancies to the aés of the Revolution which we revere, for the difcovery of its true principles. If the principles of the Revolution of 1688 are any where to be found, it is in the ftatute called the Declaration of Right. In that moft wile, fober, and confiderate declaration, drawn up by great lawyers and great ftatefmen, and not by warm and inexperienced enthufiafts, not one word is faid, nor one fugeeftion made, of a. general right “ to choofe our own governors ;
-“to cafhier them for mifconduct; and to form “ a government for ourfelves.”
+“to cafhier them for mifconduct; and to form
+“ a government for ourfelves.”
 
 This Declaration of Right (the act of the ift of William and Mary, feff. 2. ch. 2.) is the cornerftone of our conftitution, as reinforced, explained, improved, and in its fundamental principles for ever fettled. It is called ‘ An act for declaring the rights and liberties of the fubje€t, and for
 
@@ -303,33 +340,47 @@ that the /uccefion in that line (the proteftant line drawn from James the Firft)
 
 a demonftration how totally adverfe the wifdom of the nation was from turning a cafe of ne-
 ceffity into a rule of law. |
--Ungueftionably there was at the Revolution, in the perfon of King William, a fmall and a temporary deviation from the ftrict order of a regu-Jar hereditary fucceffion; but it 1s againft all genuine principles of jurifprudence to draw a principle from a law made in a fpecial cafe, and regarding an individual perfon. Privilegium non tranfit in exemplum. If ever there was a time favourable for eftablifhing the principle, that a king of popular choice was the only legal king, without all doubt it was at the Revolution. Its not being done at that time is a proof that the nation was of opinion it ought not to be done at any time. There is no perfon fo completely ignorant of our hiftory, as not to know, that the majority in parliament of both parties were fo little difpofed to any thing refembling that principle, that at firft they were determined to place the vacant crown, not on the head of the prince of Orange, but on that of his wife Mary, daughter of King James, the eldeft born of the iffue of that king, which they acknowledged as undoubtedly his. It would be to repeat a very trite ftory, to recall to your memory all thofe circumftances which demonftrated that their accepting King William was not properly a choice ; but, to all thofe who did not wifh, in effe&t to recall King James, or to deluge their country in blood, and again to bring their religion, laws, . -©€4 and
+-Ungueftionably there was at the Revolution, in the perfon of King William, a fmall and a temporary deviation from the ftrict order of a regu-
+Jar hereditary fucceffion; but it 1s againft all genuine principles of jurifprudence to draw a principle from a law made in a fpecial cafe, and regarding an individual perfon. Privilegium non tranfit in exemplum. If ever there was a time favourable for eftablifhing the principle, that a king of popular choice was the only legal king, without all doubt it was at the Revolution. Its not being done at that time is a proof that the nation was of opinion it ought not to be done at any time. There is no perfon fo completely ignorant of our hiftory, as not to know, that the majority in parliament of both parties were fo little difpofed to any thing refembling that principle, that at firft they were determined to place the vacant crown, not on the head of the prince of Orange, but on that of his wife Mary, daughter of King James, the eldeft born of the iffue of that king, which they acknowledged as undoubtedly his. It would be to repeat a very trite ftory, to recall to your memory all thofe circumftances which demonftrated that their accepting King William was not properly a choice ; but, to all thofe who did not wifh, in effe&t to recall King James, or to deluge their country in blood, and again to bring their religion, laws, . -©€4 and
 
 ( 24 )
 
 and liberties into the peril they had juft efcaped, it was an act of necefity, in the ftricteft moral fenfe in which neceffity can be taken.
 
-In the very act, in which for a time, and in a fingle cafe, parliament departed from the ftrict order of inheritance, in favour of a prince, who, though not next, was however very near in the line of fucceffion, it is curious to obferve how Lord Somers, who drew the bill called the Declaration of Right, has comported himfelf on that delicate occafion. It is curious to obferve with what addrefs this temporary folution of continuity is kept from the eyes whilft all that could be found in this act of neceflity to countenance the idea of an hereditary fucceffion is brought forward, and foftered, and made the moft of, by this great man and by the legiflature who followed tim. Quitting the dry, imperative ftyle of an act of parliament, he makes the lords and commons fall to a pious, legiflative ejaculation, and declare, that they confider it ‘as a marvellous providence, ‘Cand merciful goodnefs of God to this nation,
+In the very act, in which for a time, and in a fingle cafe, parliament departed from the ftrict order of inheritance, in favour of a prince, who, though not next, was however very near in the line of fucceffion, it is curious to obferve how Lord Somers, who drew the bill called the Declaration of Right, has comported himfelf on that delicate occafion. It is curious to obferve with what addrefs this temporary folution of continuity is kept from the eyes whilft all that could be found in this act of neceflity to countenance the idea of an hereditary fucceffion is brought forward, and foftered, and made the moft of, by this great man and by the legiflature who followed tim. Quitting the dry, imperative ftyle of an act of parliament, he makes the lords and commons fall to a pious, legiflative ejaculation, and declare, that they confider it ‘as a marvellous providence,
+‘Cand merciful goodnefs of God to this nation,
 * to preferve their faid majefties royal perfons.
- moft happily to reign over us on the throne of “ their anceftors, for which, from the bottom of
+ moft happily to reign over us on the throne of
+“ their anceftors, for which, from the bottom of
 * their hearts, they return their humbleft thanks
-“and praifes.’”— The legiflature plainly had in view the act of recognition of the firft of Queen Elizabeth, Chap. 3d, and of that of James the Firft, Chap. 1ft, both acts ftrongly declaratory of the inheritable nature of the crown; and in many
+“and praifes.’”— The legiflature plainly had in view the act of recognition of the firft of Queen
+Elizabeth, Chap. 3d, and of that of James the
+Firft, Chap. 1ft, both acts ftrongly declaratory of the inheritable nature of the crown; and in many
 
 parts
 
 ( 35 )
 parts they follow, with a nearly literal precifion, the words and even the form: of thankf giving, which is found in thefe old declaratory itatutes. :
 
-The two hovwfes, in the act of king William, did not thank God that they had found a fair opportunity to affert a right to choofe their own governors, much lefs to make an election the ouly lawfyl utle to the crown. Their having been in a condition to avoid the very appearance of it, as much as poffible, was by them confidered as a providential efcape. They threw a poli tic, well-wrought veil over every circumftance tending to weaken the rights, which in the meliorated order of fucceffion they meant to perpetuate; or which might furnifh a precedent for any future departure from what they had then fettled for ever. Accordingly, that they might not relax the nerves of their monarchy, and that they might preferve a clofe conformity to the practice of their anceftors, as it appeared in the declaratory ftatutes of queen Mary* and queen Elizabeth, in the next claufe they veft, by recognition, in their majefties, a// the legal prerogatives of the crown, declaring, “ that in them they are moft “ fully, rightfully, and intirely invefted, incorpo-*‘ rated, united, and annexed.” In the claufe which follows, for preventing queftions, by reafon of any pretended titles to the crown, they declare (obferving alfo in this the traditionary
+The two hovwfes, in the act of king William, did not thank God that they had found a fair opportunity to affert a right to choofe their own governors, much lefs to make an election the ouly lawfyl utle to the crown. Their having been in a condition to avoid the very appearance of it, as much as poffible, was by them confidered as a providential efcape. They threw a poli tic, well-wrought veil over every circumftance tending to weaken the rights, which in the meliorated order of fucceffion they meant to perpetuate; or which might furnifh a precedent for any future departure from what they had then fettled for ever. Accordingly, that they might not relax the nerves of their monarchy, and that they might preferve a clofe conformity to the practice of their anceftors, as it appeared in the declaratory ftatutes of queen Mary* and queen Elizabeth, in the next claufe they veft, by recognition, in their majefties, a// the legal prerogatives of the crown, declaring, “ that in them they are moft
+“ fully, rightfully, and intirely invefted, incorpo-*‘ rated, united, and annexed.” In the claufe which follows, for preventing queftions, by reafon of any pretended titles to the crown, they declare (obferving alfo in this the traditionary
 
 *. Mary, Sef. 3. chy’ x.
 language,
 
 . 24
 
-Tanguage, along with the traditionary policy of the nation, and repeating as’ from a rubric the language of the preceding a&ts of Elizabeth and James) that on the preferving. “ a certainty ‘in the succession thereof, the unity, peace, «and tranquillity of this nation doth, under “God, wholly depend.” :
+Tanguage, along with the traditionary policy of the nation, and repeating as’ from a rubric the language of the preceding a&ts of Elizabeth and
+James) that on the preferving. “ a certainty
+‘in the succession thereof, the unity, peace, «and tranquillity of this nation doth, under
+“God, wholly depend.” :
 
-They knew that a doubtful title of fucceffion would but too much refemble an election; and that an election would be utterly deftru€tive of the “ unity, peace, and tranquillity of this na-“tion,” which they thought to be confiderations of fome moment. To provide for thefe objects, and therefore to exclude for ever the Old Jewry doctrine of “a right to choofe our own ** governors,” they follow with a claufe, containing a moft folemn pledge, taken from the preceding act of Queen Elizabeth, as folemn a pledge as ever was or can be given in favour of an hereditary fucceffion, and as folemn a renunciation as could be made of the principles by this fociety imputed to them. The lords “ fpiritual and temporal, and commons, do, ** in the name of all the people aforefaid, moft ** humbly and faithfully fubmit them/elves, their “< beirs and pofterities for ever; and do faith-*" fully promife, that they will ftand to, main-“© tain, and defend their faid majefties, and
+They knew that a doubtful title of fucceffion would but too much refemble an election; and that an election would be utterly deftru€tive of the “ unity, peace, and tranquillity of this na-
+“tion,” which they thought to be confiderations of fome moment. To provide for thefe objects, and therefore to exclude for ever the Old
+Jewry doctrine of “a right to choofe our own ** governors,” they follow with a claufe, containing a moft folemn pledge, taken from the preceding act of Queen Elizabeth, as folemn a pledge as ever was or can be given in favour of an hereditary fucceffion, and as folemn a renunciation as could be made of the principles by this fociety imputed to them. The lords
+“ fpiritual and temporal, and commons, do, ** in the name of all the people aforefaid, moft ** humbly and faithfully fubmit them/elves, their
+“< beirs and pofterities for ever; and do faith-*" fully promife, that they will ftand to, main-
+“© tain, and defend their faid majefties, and
 * alfo the /imitation of the crown, herein {pecified
 ** and contained, to the utmoft of their powers,”
 
@@ -360,7 +411,10 @@ binding on king, and people too, as long as the terms are obferved, and they con
 It is far from impoffible to reconcile, if we do not fuffer ourfelves to be entangled in the mazes of metaphyfic fophiftry, the ufe both of a fixed rule and an occafional deviation; the facrednefs of an hereditary principle of fucceffion in our government, with a power of change in its application in cafes of extreme emergency. Even in that extremity (if we take the meafure of our rights by our exercife of them at the Revolution) the change is to be confined to the peccant part only; to the part which produced the neceflary deviation; and even then it is to be effected without a decompofition of the whole civil and political mafs, for the purpofe of originating a new civil order out of the firft elements of
 - fociety.
 
-A ftate without the means of fome change is without the means of its confervation. : Without fuch means it might even rifque the lofs of that part of the conftitution which it wifhed the moft religioufly to preferve. The two principles of ‘confervation and correction operated -{trongly at the two critical periods of the Reftoration and Revolution, when England found itfelf without a king. At both thofe periods the nation had loft the bond of union in their ancient edifice; they did not, however, diffolve the whole fabric, On the contrary, in both cafes they regenerated the deficient part of the old conftitution through
+A ftate without the means of fome change is without the means of its confervation. : Without fuch means it might even rifque the lofs of that part of the conftitution which it wifhed the moft religioufly to preferve. The two principles of
+‘confervation and correction operated -{trongly at the two critical periods of the Reftoration and
+Revolution, when England found itfelf without a king. At both thofe periods the nation had loft the bond of union in their ancient edifice; they did not, however, diffolve the whole fabric,
+On the contrary, in both cafes they regenerated the deficient part of the old conftitution through
 
 the
 
@@ -369,8 +423,10 @@ c 2 PD
 the parts which were not impaired. They kept thefe old parts exactly as they were, that the part recovered might be fuited to them. They aéted by the ancient organized ftates in the fhape of their old organization, and not by the organic molecule of a difbanded people. At no time, perhaps, did the fovereign legiflature manifeft a more tender regard to that fundamental principle of Britifh conftitutional policy, than at the time of the Revolution, when it deviated from the direct line of hereditary fucceffion.
 The crown was carried fomewhat out of the line in which it had before moved; but the new line was derived from the fame ftock. It was ftill a line of hereditary defcent; ftiil an hereditary defcent in the fame blood, though an hereditary defcent qualified with proteftantifm. When the leciflature altered the direction, but kept the principle, they fhewed that they held it invio-
 
-lable. 3 On this principle, the law of inheritance had admitted fome amendment in the old time, and long before the «ra of the Revolution. Some time after the conqueft great queftions arofe upon the legal principles of hereditary defcent.
-It became a matter of doubt, whether the heir per capita or the heir per fiirpes: was to fucceed; but whether the heir per capita gave way when the heirdom per firpes took place, or the Catholic heir when the Proteftant was preferred, the inheritable principle furvived with a fort, of ~ immortality through all tranfmigrations—mul. te/que
+lable. 3
+On this principle, the law of inheritance had admitted fome amendment in the old time, and long before the «ra of the Revolution. Some time after the conqueft great queftions arofe upon the legal principles of hereditary defcent.
+It became a matter of doubt, whether the heir per capita or the heir per fiirpes: was to fucceed; but whether the heir per capita gave way when the heirdom per firpes took place, or the
+Catholic heir when the Proteftant was preferred, the inheritable principle furvived with a fort, of ~ immortality through all tranfmigrations—mul. te/que
 
 he &
 
@@ -385,21 +441,32 @@ When fuch an’ unwarrantable maxim is once eftablifhed, that no throne is lawfu
 (. a
 
 value at leat as any which have paffed at of fince the period of the Revolution? If kings, who did not owe their crown to the choice of their people, had no title to make laws, what will become of the ftatute de tallagie non concedendo ?—of the petition of right ?—of the act of habeas corpus? Do thefe new doctors of the rights of men prefume to affert; that King James the Second, who came to the crown as next of blood; according to the rules of a then unqualified fucceffion, was not to all intents and purpofes a lawful king {of England, before he had done any of thofe acts which were juftly conftrued into an abdication of his crown? If he was not, much trouble in parliament might have been faved at the period thefe gentlemen commemorate.
-But King James was a bad king with a good title, and not an ufurper. The} princes who fucceeded according to the act of parliament which fettled the crown on the electrefs Sophia and on her defcendants, being Proteftants, came in as much by a ttle of inheritance as King James did. He came in according to the law, as it {tood at his acceffion to the crown; and the princes of the Houfe of Brunfwick came to the inheritance of the crown, not by election, but by the law, as it ftood at their feveral-acceffions of Proteftant defcent and inheritance, as I hope J
+But King James was a bad king with a good title, and not an ufurper. The} princes who fucceeded according to the act of parliament which fettled the crown on the electrefs Sophia and on her defcendants, being Proteftants, came in as much by a ttle of inheritance as King James did. He came in according to the law, as it {tood at his acceffion to the crown; and the princes of the Houfe of Brunfwick came to the inheritance of the crown, not by election, but by the law, as it ftood at their feveral-acceffions of
+Proteftant defcent and inheritance, as I hope J
 
 have fhewn fufficiently.
 The law by which this royal family is fpecifically deftined to the fucceffion, is the at of the
 
 br age J
 
-the 12th and 13th of King William. The terms of this act bind “us and our JSeirs, and our “ pofterity, to them, their Aeirs, and. their po/te-*< rity,’ being Proteftants, to the end of time, in the fame words as the declaration of right had bound us to the heirs of .King William and Queen Mary. It therefore fecures both an hereditary crown and an hereditary allegiance.
+the 12th and 13th of King William. The terms of this act bind “us and our JSeirs, and our
+“ pofterity, to them, their Aeirs, and. their po/te-*< rity,’ being Proteftants, to the end of time, in the fame words as the declaration of right had bound us to the heirs of .King William and Queen Mary. It therefore fecures both an hereditary crown and an hereditary allegiance.
 On what ground, except the conftitutional policy of forming an eftablifhment to fecure that kind of fucceffion which is to preclude a choice of the people for, ever, could the legiflature have faftidioufly rejected the fair and abundant choice which our own country prefented to them, and fearched in ftrange lands for a foreign princefs, from whofe womb the line of our future rulers were to derive their title to govern millions of men through a feries of ages?
 
-The Princefs Sophia was named in the aé& of fettlement of the 12th and 13th of King William, for a /fock and root of inheritance to our kings, and not for her merits as a temporary adminiftratrix of a power, which fhe might nor, and in faét did not, herfelf ever exercife. She was adopted for one reafon, and for one only, Decale. Japs thes ach. the smo excellent © Princefs Sophia, Electrefs and Dutchefs Dow-“acer of Hanover, is daughter of the moft “excellent Princefs Elizabeth, late Queen of ‘© Bohemia, daughter of our late fovereign lord «« King James the Firft, of happy memory, and “Cis hereby declared to be the next in /ucceffion
+The Princefs Sophia was named in the aé& of fettlement of the 12th and 13th of King William, for a /fock and root of inheritance to our kings, and not for her merits as a temporary adminiftratrix of a power, which fhe might nor, and in faét did not, herfelf ever exercife. She was adopted for one reafon, and for one only,
+Decale. Japs thes ach. the smo excellent © Princefs Sophia, Electrefs and Dutchefs Dow-
+“acer of Hanover, is daughter of the moft
+“excellent Princefs Elizabeth, late Queen of
+‘© Bohemia, daughter of our late fovereign lord «« King James the Firft, of happy memory, and
+“Cis hereby declared to be the next in /ucceffion
 
 D pet
 
-¢ sy “in the Proteftant Jine,” &c. &c; ‘and the “crown fhall continue to the heirs of her body, “being Proteftants.” This limitation was made by parliament, that through the Princefs Sophia an inheritable line, not only was to be continued in future but (what they thought very material) that through her it was to be connected with the old ftock of inheritance in King James the Firft; in order that the monarchy might preferve an unbroken unity through all ages, and might be preferved (with fafety to our religion) in the old approved mode by defecent, in which, if our liberties had been once endangered, they had often, through all ftorms and ftruggles of prerogative and privilege, been preferved. They did well. No experience has taught us, that in any other courfe or method than that of an Lereditary crown; our liberties can be regularly perpetuated and preferved facred as our bereditary right. An irregular, convulfive moveinent may be neceflary to throw off an irrecular, convulfive difeafe. But the courfe of fucceffion is the healthy habit of the Britifh conftitution. Was it that the legif= lature wanted, at the act for the limitation of the crown in the Hanoverian line, drawn through the female defcendants of James the Firft, a due — fenfe of the inconveniencies of having two or three, or poffibly more, foreigners in fucceffion to the Britifh throne? No! —they had a due fenfe of the evils which might happen from fuch foreign rule, and more than a due fenfe of
+¢ sy
+“in the Proteftant Jine,” &c. &c; ‘and the
+“crown fhall continue to the heirs of her body,
+“being Proteftants.” This limitation was made by parliament, that through the Princefs Sophia an inheritable line, not only was to be continued in future but (what they thought very material) that through her it was to be connected with the old ftock of inheritance in King
+James the Firft; in order that the monarchy might preferve an unbroken unity through all ages, and might be preferved (with fafety to our religion) in the old approved mode by defecent, in which, if our liberties had been once endangered, they had often, through all ftorms and ftruggles of prerogative and privilege, been preferved. They did well. No experience has taught us, that in any other courfe or method than that of an Lereditary crown; our liberties can be regularly perpetuated and preferved facred as our bereditary right. An irregular, convulfive moveinent may be neceflary to throw off an irrecular, convulfive difeafe. But the courfe of fucceffion is the healthy habit of the Britifh conftitution. Was it that the legif= lature wanted, at the act for the limitation of the crown in the Hanoverian line, drawn through the female defcendants of James the Firft, a due — fenfe of the inconveniencies of having two or three, or poffibly more, foreigners in fucceffion to the Britifh throne? No! —they had a due fenfe of the evils which might happen from fuch foreign rule, and more than a due fenfe of
 
 them,
 
@@ -411,7 +478,8 @@ them. But a more decifive proof cannot be given of the full conviction of the Br
 
 A few years ago I fhould be afhamed to overload a matter, fo capable of fupporting itfelf, by the then unneceffary fupport of any argument; but this feditious, unconftitutional doctrine is now publicly taught, avowed, and printed. The diflike I feel to revolutions, the fignals for which have fo often been given from pulpits; the fpirit of change that is gone abroad; the total contempt which prevails with you, and may come to prevail with us, of all ancient inftitutions, when fet in oppofition to a prefent fenfe of convenience, or to the bent of a prefent inclination: all thefe confiderations make it not unadvifeable, in my opinion, to call back our attention to the true principles of our own domettic laws; that you, my French friend, fhould begin to know, and that we fhould continue to che-~ rifh them. We ought not, on either fide of the water, to fuffer ourfelves to be impofed upon by
 
-the counterfeit wares which fome perfons, by a Da double
+the counterfeit wares which fome perfons, by a
+Da double
 
 : ta F double fraud, export to you in illicit bottoms, as raw commodities of Britifh growth though wholly alien to our foil, in order afterwards to fmugele them back again into this country, manufactured after the neweft Paris fafhion of an improved liberty.
 
@@ -423,7 +491,8 @@ I fhall beg leave, before I go any further, to take notice of fome paltry artifi
 
 pow maintains, ‘‘ that the crown is held by di-<¢ vine, hereditary, and indefeafible right.”—T hefe old fanatics of fingle arbitrary power dogmatized as if hereditary royalty was the only lawful government in the world, juft as our new fanatics of popular arbitrary power, maintain that a popular election is the fole lawful fource of authority. The old prerogative enthufiafts, it is true, did fpeculate foolifhly, and perhaps impioufly too, as if monarchy had more of a divine fanétion than any other mode of government ; and as if a right to govern by inheritance were in ftrictnefs indefeafible in every perfon, and under every circumftance, which no civil or political right can be. But an abfurd opinion concerning the king’s hereditary right to the crown does not prejudice one that is rational, and bottomed upon folid principles of law and policy. If all the abfurd theories of lawyers and divines were to vitiate the objects in which they are converfant, we fhould have no Jaw, and no religion, left in the world. But an abfurd theory on one fide of a queftion forms no juftification for alledging a falfe fact, or promulgating mifchievous maxims on the other.
 
-The fecond claim of the Revolution Society is “a right of cafhiering their governors on “ mifconduc?.’ Perhaps the apprehenfions our anceftors entertained of forming fuch a precedent as that “ of cafhiering for mifcondué,” was the caufe that the declaration of the aét which implied the abdication of king James,
+The fecond claim of the Revolution Society is “a right of cafhiering their governors on
+“ mifconduc?.’ Perhaps the apprehenfions our anceftors entertained of forming fuch a precedent as that “ of cafhiering for mifcondué,” was the caufe that the declaration of the aét which implied the abdication of king James,
 
 D 3 Was
 
@@ -432,14 +501,24 @@ D 3 Was
 was, if it had. any fault, rather too guarded, and too circumftantial*. But all this guard, and all this accumulation of* circumftances, ferves to fhew the fpirit of caution which predominated in the national councils, in a fituation in which men irritated by oppreffion, and elevated by a triumph over it, are apt to abandon themfélves to violent and extreme courfes : it fhews the anxiety of the great men who influenced the conduct of affairs at that great event, to make the Revolution a parent of fettlement, and not a nurfery of future revolutions. i : ~ No government could ftand a mement, if it could be blown down with any thing fo loofe and indefinite as an opinion of “ mifcondud.” ‘They who led at the Revolution, grounded the virtual abdication of King James upon no fuch light and uncertain a principle.. They charged him with nothing lefs than a defign, confirmed by a multitude of illegal overt aéts, to /ubvert the Proteftant church and fate, and their fundamental, unqueftionable laws and liberties: they charged him with having broken the original contrat? between king and people. This was
 
 * « That King James the fecond, having endeavoured to
-<< fubvert the conftitution of the kingdom, by breaking the “* original contra between king and people, and by the «< advice of jefuits, and other wicked perfons, having violated “«« the fundamental laws, and having withdrawn himfelf out of “<“the kingdom, hath abdicated the government, and the throne
+<< fubvert the conftitution of the kingdom, by breaking the
+“* original contra between king and people, and by the
+«< advice of jefuits, and other wicked perfons, having violated
+“«« the fundamental laws, and having withdrawn himfelf out of
+“<“the kingdom, hath abdicated the government, and the throne
 6* is thereby vacant. |
 
 more
 
 (> aa 3
 
-more than mifcondugf.. A grave and over-ruling neceffity obliged them to take the ftep they took, and took with infinite reluctance, as under that moft rigorous of all laws. Their truft for the future prefervation of the conftitution was not in future revolutions. The grand policy of all their regulations was to render it almoft impracticable for any future fovereign to compel the ftates of the kingdom to have again recourfe to thofe violent remedies. They left the crown what, in the eye and eftimation of law, it had ever been, perfectly irrefponfible. In order to lighten the crown ftill further, they aggravated refponfibility on minifters of ftate. By the ftatute of the 1ft of King William, feff. 2d, called “* the af for declaring the rights and liberties of the “<fubjett, and for fettling the fucceffion of the “ crown,” they enacted, that the minifters fhould ferve the crown on the terms of that declaration. They fecured foon after the freguent meetzngs of parliament, by which the whole government ~would be under the conftant infpection and active .controul of the popular reprefentative and of the magnates of the kingdom. In the next great conftitutional act, that of the 12th and 13th of King William, for the further limitation of the crown, and éetter fecuring the rights and liberties of the fubjeét, they provided, “ that no “pardon under the great feal of England ** fhould be pleadable to an impeachment by the “commons in parliament.” The rule laid down for government in the Declaration of Right,
+more than mifcondugf.. A grave and over-ruling neceffity obliged them to take the ftep they took, and took with infinite reluctance, as under that moft rigorous of all laws. Their truft for the future prefervation of the conftitution was not in future revolutions. The grand policy of all their regulations was to render it almoft impracticable for any future fovereign to compel the ftates of the kingdom to have again recourfe to thofe violent remedies. They left the crown what, in the eye and eftimation of law, it had ever been, perfectly irrefponfible. In order to lighten the crown ftill further, they aggravated refponfibility on minifters of ftate. By the ftatute of the 1ft of King William, feff. 2d, called
+“* the af for declaring the rights and liberties of the
+“<fubjett, and for fettling the fucceffion of the
+“ crown,” they enacted, that the minifters fhould ferve the crown on the terms of that declaration. They fecured foon after the freguent meetzngs of parliament, by which the whole government ~would be under the conftant infpection and active .controul of the popular reprefentative and of the magnates of the kingdom. In the next great conftitutional act, that of the 12th and 13th of
+King William, for the further limitation of the crown, and éetter fecuring the rights and liberties of the fubjeét, they provided, “ that no
+“pardon under the great feal of England ** fhould be pleadable to an impeachment by the
+“commons in parliament.” The rule laid down for government in the Declaration of Right,
 
 D4 the
 
@@ -447,7 +526,10 @@ D4 the
 
 the conftant infpection of parliament, the practical claim of impeachment, they thought infinitely a better fecurity not only for their conftitutional liberty, but againft the vices of adminiftration, than the refervation of a right fo difficult in the practice, fo uncertain in the iffue, and often fo mifchievous in the confequences, as that of “ cafhiering their governors,”
 
-Dr. Price, in this fermon*, condemns very, properly the practice of grofs, adulatory addreffes to kings. Inftead of this fulfome ftyle, he propofes that his majefty fhould be told, on occafions of congratulation, that “ he is to confider “himfelf as more properly the fervant than “the foverejgn of his people.” For a compliment, this new form of addrefs does not feem to be very foothing. ‘Thofe who are fervants, in name, as well as in effect, do not like to be told of their fituation, their duty, and their obligations. ‘The flave, in the old play, tells his matter, “* Hee commemoratio et quafi exprobra-“zo.” Tt is not pleafant as compliment; it is not wholefome as inftruétion. After all, if the king were to bring himfelf to echo this new kind of addrefS, to adopt it in terms, and even — to take the appellation of Servant of the People as his royal ftyle, how either he or we fhould be much mended by it, [ cannot imagine. I have feen very affuming letters, figned, Your moft obedient, humble fervant. The proudeft dominasion that ever was endured on earth took a title of
+Dr. Price, in this fermon*, condemns very, properly the practice of grofs, adulatory addreffes to kings. Inftead of this fulfome ftyle, he propofes that his majefty fhould be told, on occafions of congratulation, that “ he is to confider
+“himfelf as more properly the fervant than
+“the foverejgn of his people.” For a compliment, this new form of addrefs does not feem to be very foothing. ‘Thofe who are fervants, in name, as well as in effect, do not like to be told of their fituation, their duty, and their obligations. ‘The flave, in the old play, tells his matter, “* Hee commemoratio et quafi exprobra-
+“zo.” Tt is not pleafant as compliment; it is not wholefome as inftruétion. After all, if the king were to bring himfelf to echo this new kind of addrefS, to adopt it in terms, and even — to take the appellation of Servant of the People as his royal ftyle, how either he or we fhould be much mended by it, [ cannot imagine. I have feen very affuming letters, figned, Your moft obedient, humble fervant. The proudeft dominasion that ever was endured on earth took a title of
 
 OF. 22s) 24.
 
@@ -460,8 +542,10 @@ were fealed with the fignet of “ the Fifherman.”
 
 I fhould have confidered all this as no more than a fort of flippant vain difcourfe, in which, as in an unfavoury fume, feveral perfons fuffer the fpirit of liberty to evaporate, if it were not plainly in fupport of the idea, anda part of the {fcheme of “ cafhiering kings for mifconduct.’ . {In that Jight it is worth fome di fereation:
 
-Kings,’ in one fenfe, are undoubtedly the fervants of the people, becaufe their power has no other rational end than that of the general advantage; but it is not true that they are, in the ordinary fenfe (by our conftitution, at leaft) any thing like fervants; the effence of whofe fituation is to obey the commands of fome other, and to be removeable at pleafure. But the king of Great Britain obeys no other perfon; all other perfons are individually, and collectively too, under him, and owe to him a legal obedience.
-The law, which knows neither to flatter nor to infult, calls this high magiftrate, not our fervant, as this humble Divine calls him, but “ our fove-SS veign Lord the King;” and we, on our parts, have learned to fpeak only the primitive language of the law, and not the confufed jargon of their Babylonian pulpits,
+Kings,’ in one fenfe, are undoubtedly the fervants of the people, becaufe their power has no other rational end than that of the general advantage; but it is not true that they are, in the ordinary fenfe (by our conftitution, at leaft) any thing like fervants; the effence of whofe fituation is to obey the commands of fome other, and to be removeable at pleafure. But the king of
+Great Britain obeys no other perfon; all other perfons are individually, and collectively too, under him, and owe to him a legal obedience.
+The law, which knows neither to flatter nor to infult, calls this high magiftrate, not our fervant, as this humble Divine calls him, but “ our fove-
+SS veign Lord the King;” and we, on our parts, have learned to fpeak only the primitive language of the law, and not the confufed jargon of their Babylonian pulpits,
 
 As he is not to obey us, but as we are to
 
@@ -469,7 +553,10 @@ As he is not to obey us, but as we are to
 
 ( 42 )
 
-obey the law in him, our conftitution has made no fort of provifion towards rendering him, as 4 fervant, in any degree refponfible. Our conftitution knows nothing of a magiftrate like the Fupicia of Arragon; nor of any court legally appointed, nor of any procefs legally fettled for fubmitting the king to the refponfibility belonging to all fervants. In this he is not diltinguifhed from the commons and the lords; who, in their feveral public capacities, can never be called to an account for their conduct; although the Revolution Society choofes-to affert, in direct oppofition to one of the wifeft and moft beautiful parts of our conftitution, that “a king is no « more than the firft fervant of the public, cre-“ ated by it, aud refponfible to it.
+obey the law in him, our conftitution has made no fort of provifion towards rendering him, as 4 fervant, in any degree refponfible. Our conftitution knows nothing of a magiftrate like the
+Fupicia of Arragon; nor of any court legally appointed, nor of any procefs legally fettled for fubmitting the king to the refponfibility belonging to all fervants. In this he is not diltinguifhed from the commons and the lords; who, in their feveral public capacities, can never be called to an account for their conduct; although the
+Revolution Society choofes-to affert, in direct oppofition to one of the wifeft and moft beautiful parts of our conftitution, that “a king is no « more than the firft fervant of the public, cre-
+“ ated by it, aud refponfible to it.
 
 Ill would our anceftors at the Revolution have deferved their fame. for wifdom, if they had found no fecurity for their freedom, but in rendering their government feeble in its operations, and precarious in its tenure; if they had
 
@@ -483,7 +570,8 @@ tution,
 
 ( = 4
 
-tution. Laws are commanded to hold their tongues amongft arms; and tribunals fall to the eround with the peace they are no longer able to uphold. The Revolution of 1688 was obtained by a juft war, in the only cafe in which any war, and much more a civil war, can be juft.  Jufta “bella quibus mecefaria.” The queftion of dethroning, or, if thefe gentlemen like the phrafe better, “ cafhiering kings, will always be, as it has always been, an extraordinary queftion of ftate, and wholly out of the law; a queftion (like all other queftions of ftate) of difpofitions, and — of means, and of probable confequences, rather
+tution. Laws are commanded to hold their tongues amongft arms; and tribunals fall to the eround with the peace they are no longer able to uphold. The Revolution of 1688 was obtained by a juft war, in the only cafe in which any war, and much more a civil war, can be juft.  Jufta
+“bella quibus mecefaria.” The queftion of dethroning, or, if thefe gentlemen like the phrafe better, “ cafhiering kings, will always be, as it has always been, an extraordinary queftion of ftate, and wholly out of the law; a queftion (like all other queftions of ftate) of difpofitions, and — of means, and of probable confequences, rather
 
 than of pofitive rights. As it was not made for common abufes, fo it is not to be agitated by common minds. The fpeculative line of demarcation, where obedience ought to end, and refiftance muft begin, is faint, obfcure, and not eafily definable. It is not a fingle att, or a finole event, which determines it. Governments muft be abufed and deranged indeed, before jt can be thought of; and the profpeé of the future muft be as bad as the experience of the paft.
 When things are in that lamentable condition, the nature of the difeafe is to indicate the remedy to thofe whom nature has qualified to adminifter in extremities this critical, ambiguous, bitter portion to a diftempered ftate. Times .and occafions, and provocations, will teach their own leffons. The wife will determine from the gravity of the cafe; the irritable from fenfibility £0 aa 3 the high-minded from difdain
@@ -495,7 +583,8 @@ and indignation at abufive power in unworthy hands; the brave and bold from the 
 
 The third head of right, afferted by the pulpit of the Old Jewry, namely, the “ right to form a
 * government for ourfelves,” has, at leaft, as
-little countenance from any thing done at the Revolution, either in precedent or principle, as the two firft of their claims. The Reyolution was made to preferve our antient indifputable laws and liberties, and that antient conftitution of government which is qur. only fecurity for law and liberty. If you are defirous of knowing the fpirit of our conftitution, and the policy which predominated in that great period which has fecured it to this hour, pray look for both in our hiftories, in our records, in our acts of parliament, and journals of parliament, and not in the fermons of the Old Jewry, and the after-dinner toafts of the Revolution Society.—In the former you will find other ideas and another language. Such a claim is as ill-fuited to our temper and wifhes as it is unfupported by any appearance of authority. The very idea of the fabrication of a new government, is enough to fill us with difguft and horror. We wifhed at the period of the Revolution, and do now wifh, to
+little countenance from any thing done at the
+Revolution, either in precedent or principle, as the two firft of their claims. The Reyolution was made to preferve our antient indifputable laws and liberties, and that antient conftitution of government which is qur. only fecurity for law and liberty. If you are defirous of knowing the fpirit of our conftitution, and the policy which predominated in that great period which has fecured it to this hour, pray look for both in our hiftories, in our records, in our acts of parliament, and journals of parliament, and not in the fermons of the Old Jewry, and the after-dinner toafts of the Revolution Society.—In the former you will find other ideas and another language. Such a claim is as ill-fuited to our temper and wifhes as it is unfupported by any appearance of authority. The very idea of the fabrication of a new government, is enough to fill us with difguft and horror. We wifhed at the period of the Revolution, and do now wifh, to
 
 derive all we poffefs as an inheritance from our : forefathers.
 
@@ -504,17 +593,23 @@ C  }
 forefathers. Upon that body and ftock of inheritance we have taken care not to inoculate any cyon alien to the nature of the original plant.
 All the reformations we have hitherto made, have proceeded upon the principle of reference to antiquity; and I hope, nay I am perfuaded, that all thofe which poffibly may be made hereafter, will be carefully formed upon analogical precedent, authority, and example.
 
-Our oldeft reformation is that of Magna Charta. You will fee that Sir Edward Coke, that great oracle of our Jaw, and indeed all the great men who follow him, to Blackftone*, are induftrious to prove the pedigree of our liberties.
-They endeavour to prove, that the antient charter, the Magna Charta of King John, was conneCted with another pofitive charter from Henry I. and that both the one and the other were nothing more than a re-affirmance of the ftill more antient ftanding law of the kingdom. In the matter of fact, for the greater part, thefe authors appear to be in the right; perhaps not always: but if the lawyers miftake in fome particulars, it proves my pofition ftill the more ftrongly; becaufe it demonftrates the powerful prepoffeffion towards antiquity, with which the minds of all our lawyers and legiflators, and of all the people whom they with to influence, have been always filled; and the ftationary policy of this kingdom in confidering their moft facred rights and franchifes as an inheritance.
+Our oldeft reformation is that of Magna
+Charta. You will fee that Sir Edward Coke, that great oracle of our Jaw, and indeed all the great men who follow him, to Blackftone*, are induftrious to prove the pedigree of our liberties.
+They endeavour to prove, that the antient charter, the Magna Charta of King John, was conneCted with another pofitive charter from Henry
+I. and that both the one and the other were nothing more than a re-affirmance of the ftill more antient ftanding law of the kingdom. In the matter of fact, for the greater part, thefe authors appear to be in the right; perhaps not always: but if the lawyers miftake in fome particulars, it proves my pofition ftill the more ftrongly; becaufe it demonftrates the powerful prepoffeffion towards antiquity, with which the minds of all our lawyers and legiflators, and of all the people whom they with to influence, have been always filled; and the ftationary policy of this kingdom in confidering their moft facred rights and franchifes as an inheritance.
 
 * See Blackftone’s Magna Charta, printed at Oxford, 1759.
 In
 
 ( 46 ) :
 
-In the famous Jaw of the 3d of Charles I. called the Petition of Right, the parliament fays to the king, “ Your fubjects have inherited this “freedom,” -claiming their franchifes not on abftraét principles “ as the rights of men,” but as the rights of Englifhmen, and as a patrimony derived from their forefathers. Selden, and the other profoundly learned men, who drew this petition of right, were as well acquainted, at leaft, with all the general theories concerning the ““ riohts of men,” as any of the difcourfers in our pulpits, or on your tribune; full as well as Dr. Price, or as the Abbé Seyes. But, for reafons worthy of that practical wifdem which fuperfeded their theoretic fcience, they preferred this pofitive, recorded, hereditary title to all which can be dear to the man and the citizen, to that vague {peculative right, which expofed their fure inheritance to be ferambled for and torn to pieces by every wild litigious fpirit.
+In the famous Jaw of the 3d of Charles I. called the Petition of Right, the parliament fays to the king, “ Your fubjects have inherited this
+“freedom,” -claiming their franchifes not on abftraét principles “ as the rights of men,” but as the rights of Englifhmen, and as a patrimony derived from their forefathers. Selden, and the other profoundly learned men, who drew this petition of right, were as well acquainted, at leaft, with all the general theories concerning the
+““ riohts of men,” as any of the difcourfers in our pulpits, or on your tribune; full as well as
+Dr. Price, or as the Abbé Seyes. But, for reafons worthy of that practical wifdem which fuperfeded their theoretic fcience, they preferred this pofitive, recorded, hereditary title to all which can be dear to the man and the citizen, to that vague {peculative right, which expofed their fure inheritance to be ferambled for and torn to pieces by every wild litigious fpirit.
 
-The fame policy pervades all the laws which have fince been made for the prefervation of our liberties. In the 1ft of William and Mary, in the famous ftatute, called the Declaration of Right, the two houfes utter not a fyllable of “a ** right to frame a government for themfelves.”
+The fame policy pervades all the laws which have fince been made for the prefervation of our liberties. In the 1ft of William and Mary, in the famous ftatute, called the Declaration of
+Right, the two houfes utter not a fyllable of “a ** right to frame a government for themfelves.”
 You will fee, that their whole care was to fecure the religion, Jaws, and liberties, that had been long poffefled, and had been lately endangered.
 * Taking * into their moft ferious confideration
 “* the Ze? means for making fuch an eftablifhment,
@@ -525,7 +620,17 @@ You will fee, that their whole care was to fecure the religion, Jaws, and libert
 Ce Y
 
 * that. their religion laws, and liberties, might
-“ not be in danger of being again fubverted,’’ they aufpicate all their proceedings, by ftating as fome of thofe deff means, “ in the firft place’’ to do “ as their anceftors in like cafes have ufually “ done for vindicating their entient rights and “ liberties, to declare;’—and then they pray the king and queen, “ that it may be declared and “ enafted, that all and fingular the rights and “ liberties afferted and declared are the true an-“ tient and indubitable rights and liberties of “* the people of this kingdom.”
+“ not be in danger of being again fubverted,’’
+they aufpicate all their proceedings, by ftating
+as fome of thofe deff means, “ in the firft place’’
+to do “ as their anceftors in like cafes have ufually
+“ done for vindicating their entient rights and
+“ liberties, to declare;’—and then they pray the
+king and queen, “ that it may be declared and
+“ enafted, that all and fingular the rights and
+“ liberties afferted and declared are the true an-
+“ tient and indubitable rights and liberties of
+“* the people of this kingdom.”
 
 You will obferve, that from Magna Charta to the Declaration of Right, it has been the uniform policy of our conftitution to claim and affert our liberties, as an entailed inberitance derived to us from our forefathers, and to be tranfmitted to our pofterity; as an eftate fpecially belonging to the people of this kingdom without any reference whatever to any other more general or prior right. By this means our conftitution — preferves an unity in fo great a diverfity of its parts. We have an inhericable crown; an. ins heritable peerage; and an houfe of commons and a people inheriting privileges, franchifes, and liberties, from a long line of anceftors.
 
@@ -577,7 +682,8 @@ E2 einations
 “52-9
 
 ginations would have realized in them a ftandard of virtue and wifdom, beyond the vulgar practice of the hour: and you would have rifen with the example to whofe imitation you afpired. Refpecting your forefathers, you would have been taught to refpect yourfelves. You would not have chofen to confider the French as a people of yefterday, as a nation of low-born fervile wretches until the emancipating year of 1789. In order to furnifh, at the-expence of your honour, an excufe to your apologifts here for feveral enormities of yours, you would not have been content to be reprefented as a gang of Maroon flaves, fuddenly broke loofe from the houfe of bondage, and therefore to be pardoned for your abufe of the liberty to which you were not accuftomed and ill fitted.
-Would it not, my worthy friend, have been wifer to have you thought, what I, for one, always thought you, agenerous and gallant nation, lone mifled to your difadvantage by your high and ‘romantic fentiments of fidelity, honour, and loyalry ; that events had been unfavourable to you, but that you were not enflaved: through any illiberal or fervile difpofition; that in your moft devoted fubmiffion, you were actuated by a prin- — ciple of public fpirit, and that it was your country you. worfhipped, in the perfon of your king?
+Would it not, my worthy friend, have been wifer to have you thought, what I, for one, always thought you, agenerous and gallant nation, lone mifled to your difadvantage by your high and
+‘romantic fentiments of fidelity, honour, and loyalry ; that events had been unfavourable to you, but that you were not enflaved: through any illiberal or fervile difpofition; that in your moft devoted fubmiffion, you were actuated by a prin- — ciple of public fpirit, and that it was your country you. worfhipped, in the perfon of your king?
 Had you made it to be underftood, that in the delufion of this ‘amiable error you had gone further than your wife anceftors; that you were refolved to refume your ancient privileges, whilft
 
 you preferved the fpirit of your ancient and your
@@ -589,7 +695,8 @@ recent
 recent loyalty and honour; or, if diffident of yourfelves, and not clearly difcerning the almoft obliterated conftitution of your anceftors, you had looked to your neighbours in this land, who had kept alive the ancient principles and models of the old common law of Europe meliorated and adapted to its prefent ftate—by following wife examples you would have given new examples of wifdom to the world. You would have rendered the caufe of liberty venerable in the eyes of every worthy mind in every nation. You would have fhamed defpotifm from the earth, by fhewing that freedom was not only reconcileable, but as, when well difciplined it is, auxiliary to law.
 You would have had an-unoppreffive but a productive revenue. You-would have had a flourifhing commerce to feed it. You would have had a free conftitution; a potent monarchy; a difciplined army; a _ reformed and venerated clergy; a mitigated but {pirited. nobility, to lead your virtue, not to overlay it; you would have had a liberal order of commons, to emulate and to recruit that nobility; you would have . had a protected, fatisfied, laborious, and obedient people, taught to feek and to recognize the happinefs that 1s to be found by virtue in all conditions; in which confifts the true moral equality of mankind, and not in that monftrous fiction, which, by infpiring falfe ideas and vain expectations into men deftined to travel in the obfcure walk of laborious life, ferves only to
 
-ageravate and imbitter that real inequality, E 3 which
+ageravate and imbitter that real inequality,
+E 3 which
 
 € 54 )
 
@@ -605,7 +712,8 @@ a
 oe
 tices; and has extended through all ranks of life, as if fhe were communicating fome privilege, or laying open fome fecluded benefit, all the unhappy corruptiens that ufually were the difeafe of wealth and power. This is one of the new principles of equality in France.
 
-France, by the perfidy of her leaders, has utterly difgraced the tone of lenient council in the cabinets of princes, and difarmed it of its moft potent topics. She has fanétified the dark fufpicious maxims of tyrannous diftruft; and taught kings to tremble at (what will hereafter be called) the delufive plaufibilities, of moral politicians. Sovereigns will confider thefe who advife them to . place an unlimited confidence in their people, as fubverters of their thrones; as traitors who aim at their deftru@ion, by leading their eafy good-nature, under {pecious pretences, to admit combinations of bold and faithlefs men into a participation of their power. This alone (if there were nothing elfe) is an irreparable calamity te you and to mankind. Remember that your parliament of Paris told your king, that in calling the ftates together, he had ceshian to fear but fy prodigal excefs of their zeal in providing for the fupport of the throne. It is right that thefe men fhould hide their heads. It is right that they fhould bear their part in the ruin which their counfel has brought on their fovereien and their country. Such Sait declarations ‘tend to Jull authority afleep; to encourage it rafhly to €ngage in perilous adventures of untried policy ;
+France, by the perfidy of her leaders, has utterly difgraced the tone of lenient council in the cabinets of princes, and difarmed it of its moft potent topics. She has fanétified the dark fufpicious maxims of tyrannous diftruft; and taught kings to tremble at (what will hereafter be called) the delufive plaufibilities, of moral politicians. Sovereigns will confider thefe who advife them to . place an unlimited confidence in their people, as fubverters of their thrones; as traitors who aim at their deftru@ion, by leading their eafy good-nature, under {pecious pretences, to admit combinations of bold and faithlefs men into a participation of their power. This alone (if there were nothing elfe) is an irreparable calamity te you and to mankind. Remember that your parliament of Paris told your king, that in calling the ftates together, he had ceshian to fear but fy prodigal excefs of their zeal in providing for the fupport of the throne. It is right that thefe men fhould hide their heads. It is right that they fhould bear their part in the ruin which their counfel has brought on their fovereien and their country. Such Sait declarations ‘tend to
+Jull authority afleep; to encourage it rafhly to €ngage in perilous adventures of untried policy ;
 
 E4 to
 
@@ -614,7 +722,8 @@ E4 to
 to neglect thofe provifions, preparations, and precautions, which diftinguifh benevolence from imbecillity ; and without which no man can anfwer for the falutary effect of any abftract plan of government or of freedom. For want of thefe, they have feen the medicine of the ftate corrupted into its poifon. They have feen the French rebel againft a mild and lawful monarch, with more fury, outrage, and infult, than ever any people has been known to rife again{ft the moft illegal ufurper, or the moft fanguinary tyrant. Their refiftance was made to conceffion; their revolt was from protection; their blow was aimed at an hand holding out graces, favours, and immu-
 
 nities. |
-This was-unnatural. ‘The »reft 1s « in vorder, They have found their punifhment in their fuccefs. Laws overturned; tribunals fubverted; induftry without vigour; commerce expiring; the revenue unpaid, yet the people impoverifhed; a church pillaged, and a ftate not relieved ; civil and military anarchy made the conftitution of the kingdom; every thing human and divine facrificed to the idol of -public credit, and national bankruptcy the confequence; and to crown all, the paper fecurities of new, precarious, tottering power, the difcredited paper fecurities of impoverifhed fraud, and beggared rapine, held out as a currency for the fupport of an empire, in lieu of the two great recognized fpecies that reprefent the lafting conventional credit of mankind, which difappeared and
+This was-unnatural. ‘The »reft 1s « in vorder,
+They have found their punifhment in their fuccefs. Laws overturned; tribunals fubverted; induftry without vigour; commerce expiring; the revenue unpaid, yet the people impoverifhed; a church pillaged, and a ftate not relieved ; civil and military anarchy made the conftitution of the kingdom; every thing human and divine facrificed to the idol of -public credit, and national bankruptcy the confequence; and to crown all, the paper fecurities of new, precarious, tottering power, the difcredited paper fecurities of impoverifhed fraud, and beggared rapine, held out as a currency for the fupport of an empire, in lieu of the two great recognized fpecies that reprefent the lafting conventional credit of mankind, which difappeared and
 
 € mm) and hid themfelves in the earth from whence they eame, when the principle of property, whofe creatures and reprefentatives they are, was fyitematically fubverted.
 
@@ -631,7 +740,9 @@ tears, and plunging in poverty and diftrefs, thou-
 ¢ruelty has not even been the bafe refult of fear.
 It has been the effect of their fenfe of perfect fafety, in authorizing treafons, robberies, rapes, affaffinations, flaughters, and burnings throughout their harraffed land. But the caufe of all was plain from the beginning,
 
-This unforced choice, this fond election of evil, would appear perfectly unaccountable, if we did not confider the compofition of the National Affernbly ; I do not mean its formal conftitution, which, as‘it now ftands, 1s exceptionable enough, but the materials of which in a great meafure it is compofed, which is of ten thoufand times greater confequence than all the formalities in the world, If we were to know nothing of this Affembly but by its title and function, no colours could paint to the imagination any thing more venerable. In that light thé wind ‘of an enquirer, fubdued by fuch an awful image as that of the virtue and wifdom of a whole people colle€ted into a focus, would paufe and hefitate in condemning things even of the very worft afpect. Inftead of telasacatite: they would appear only myfterious.
+This unforced choice, this fond election of evil, would appear perfectly unaccountable, if we did not confider the compofition of the National
+Affernbly ; I do not mean its formal conftitution, which, as‘it now ftands, 1s exceptionable enough, but the materials of which in a great meafure it is compofed, which is of ten thoufand times greater confequence than all the formalities in the world,
+If we were to know nothing of this Affembly but by its title and function, no colours could paint to the imagination any thing more venerable. In that light thé wind ‘of an enquirer, fubdued by fuch an awful image as that of the virtue and wifdom of a whole people colle€ted into a focus, would paufe and hefitate in condemning things even of the very worft afpect. Inftead of telasacatite: they would appear only myfterious.
 But no name, no power, no function, no artificial inftitution whatfoever, can make the men of whom any fyftem of authority is compofed, any — other than God, and nature, and education, and — their habits of life have made them. Capacities
 
 beyond
@@ -644,11 +755,13 @@ After I had read over che lift of the perfons and defcriptions elected into the 
 
 of meretricious glory, then the feeble part of the , Affembly,
 
-{940 }) Affembly, to whom at firft they conform, becomes in its turn the dupe and inftrument of their — defigns. In this political traffick the leaders will be obliged to bow to the ignorance of their followers, and the followers to become fubfervient to the worft defiens of their leaders.
+{940 })
+Affembly, to whom at firft they conform, becomes in its turn the dupe and inftrument of their — defigns. In this political traffick the leaders will be obliged to bow to the ignorance of their followers, and the followers to become fubfervient to the worft defiens of their leaders.
 
 To fecure any degree of fobriety in the propofitions made by the leaders in any public affembly, they ought to refpect, in fome degree perhaps to fear, thofe whom they conduét. To be led any otherwife than blindly, the followers muft be qualified, if not for. actors, at leaft for judges; they muft alfo be judges of natural weight and authority. Nothing can fecure a fteady and moderate condué in fuch affemblies, but that the body of them fhould be refpectably compofed, in point of condition in life, of permament property, of education, and of fuch habits as enlarge and liberalize the underftanding.
 
-In the calling of the ftates general of France, the firft thing which ftruck me, was a great departure from fhe antient courfe. 1 found the reprefentation for the Third Eftate compofed of fix hundred perfons. They were equal in number to the reprefentatives of both the other orders. If the orders were to act feparately, the number would not, beyond the confideration of the expence, be of much moment. But when it became apparent that the three orders wefe to be melted down into one, the policy and neceffary effect of this numerous reprefentation became obvious. A
+In the calling of the ftates general of
+France, the firft thing which ftruck me, was a great departure from fhe antient courfe. 1 found the reprefentation for the Third Eftate compofed of fix hundred perfons. They were equal in number to the reprefentatives of both the other orders. If the orders were to act feparately, the number would not, beyond the confideration of the expence, be of much moment. But when it became apparent that the three orders wefe to be melted down into one, the policy and neceffary effect of this numerous reprefentation became obvious. A
 
 very
 
@@ -672,12 +785,15 @@ expence
 Co}
 
 gxpence to the ftate, of which they underftood nothing, they muft purfue their private interefts, which they underftood but too well? It was not an event depending on chance or contingency.
-It was inevitable; it was neceflary; it was planted in the nature of things. They muft join (if their capacity did not permit them to Jead} in any project which could procure to them a /itigious conftitution; which could lay open to them thofe innumerable lucrative jobs which follow in the train of all great convulfions and revolutions in the ftate, and particularly in all great and violent permutations of property.
+It was inevitable; it was neceflary; it was planted in the nature of things. They muft join (if their capacity did not permit them to
+Jead} in any project which could procure to them a /itigious conftitution; which could lay open to them thofe innumerable lucrative jobs which follow in the train of all great convulfions and revolutions in the ftate, and particularly in all great and violent permutations of property.
 Was it to be expected that they would attend to the ftability of property, whofe exiftence had always depended upon whatever rendered property queftionable, ambiguous, and infecure ?
 Their objects would be enlarged with their elevation, but their difpofition and habits, and mode ef accomplifhing their defigns, muft remain the
 
-fame. his 5 Well! but thefe men were to be tempered and reftrained by other, defcriptions, of more fober’ minds, and more enlarged underftandings.
-Were thev then to be awed by the fuper-eminent authority and awful dignity ef an handful of country clowns who have feats in that Affembly, Yome of whom are faid not to be able to read and write? and by not a greater number of traders, who, though fomewhat more inftructed, and more confpicuous in the order of fociety, had never known any thing beyond their counting-houle ?
+fame. his 5
+Well! but thefe men were to be tempered and reftrained by other, defcriptions, of more fober’ minds, and more enlarged underftandings.
+Were thev then to be awed by the fuper-eminent authority and awful dignity ef an handful of country clowns who have feats in that Affembly,
+Yome of whom are faid not to be able to read and write? and by not a greater number of traders, who, though fomewhat more inftructed, and more confpicuous in the order of fociety, had never known any thing beyond their counting-houle ?
 
 ( 64 J
 
@@ -689,15 +805,19 @@ clafs, is, by the fure operation of adequate caufes, x 7 filled
 
 | Cig)
 
-filled with every thing illuftrious in rank, in defcent, in hereditary and in acquired opulence, in cultivated talents, in military, civil, naval, and politic diftinétion, that the country can afford. But fuppofing, what hardly can be fuppofed as a cafe, that the houfe of commons fhould be compofed in the fame manner with the Tiers Etat in France, would this dominion of chicane be borne with patience, or even conceived without horror? God forbid I fhould infinuate any thing derogatory to that profeffion, which is another priefthood, adminiftering the rites of facred juftice. But whilft I revere men in the, functions which belong to them, and would do, as much as one man can do, to prevent their exclufion from any, I cannot, to flatter them, give the lye to nature. They are good and ufeful in the compofition; they muft be mifchievous if they preponderate fo as virtually to become the whole. Their very excellence in their peculiar functions may be far from a qualification for others. It cannot efcape obfervation, that when men are too much confined to profeffional and faculty habits, and, as it were, inveterate in the recurrent employment of that narrow circle, they are rather difabled than qualified for whatever depends on the knowledge of mankind, on experience in mixed affairs, on a comprehenfive connected view of the various complicated external and internal interefts which go to the formation of that multifarious thing called a ftate ?
+filled with every thing illuftrious in rank, in defcent, in hereditary and in acquired opulence, in cultivated talents, in military, civil, naval, and politic diftinétion, that the country can afford. But fuppofing, what hardly can be fuppofed as a cafe, that the houfe of commons fhould be compofed in the fame manner with the
+Tiers Etat in France, would this dominion of chicane be borne with patience, or even conceived without horror? God forbid I fhould infinuate any thing derogatory to that profeffion, which is another priefthood, adminiftering the rites of facred juftice. But whilft I revere men in the, functions which belong to them, and would do, as much as one man can do, to prevent their exclufion from any, I cannot, to flatter them, give the lye to nature. They are good and ufeful in the compofition; they muft be mifchievous if they preponderate fo as virtually to become the whole. Their very excellence in their peculiar functions may be far from a qualification for others. It cannot efcape obfervation, that when men are too much confined to profeffional and faculty habits, and, as it were, inveterate in the recurrent employment of that narrow circle, they are rather difabled than qualified for whatever depends on the knowledge of mankind, on experience in mixed affairs, on a comprehenfive connected view of the various complicated external and internal interefts which go to the formation of that multifarious thing called a ftate ?
 
 F After
 
 ( 66)
 
-After all, if the houfe of commons were to have an wholly profeffional and faculty compofition, what is the power of the houfe of commons, circumfcribed and fhut in by the immoveable barriers of Jaws, ufages, pofitive rules of doétrine and praétice, counterpoized by the houfe of lords, and every moment of its exiftence at the difcretion of the crown to continue, prorogue, or diffolve us? The power of the houfe of commons, dirett .or indirect, is indeed great; and long may it be able to preferve its greatnefs, and the fpirit belonging to true greatnefs, at the full; and it will do fo, as long as it can keep the breakers of law in India from becoming the makers of law for England. The power, however, of the houfe of commons, when leaft diminifhed, is as a drop of water in the ocean, compared to that refiding in a fettled majority of your National Affembly. _That Affembly, fince the deftruction of the orders, has no fundamental Jaw, no {trict convention, no refpected ufage to reftrain it. Inftead of finding themfelves obliged to conform to a fixed conftitution, they have a power to make a conftitution which fhall conform to their defigns. Nothing in heaven or upon earth can ferve as a control on them, “What ought to be the heads, the hearts, the difpofitions, that are qualified, or that dare, not only to make laws under a fixed conftitution, but at one heat to ftrike out a totally new conftitution for a great kingdom, and in every part of it, from the monarch on the throne to the veftry of a paritfh ?
+After all, if the houfe of commons were to have an wholly profeffional and faculty compofition, what is the power of the houfe of commons, circumfcribed and fhut in by the immoveable barriers of Jaws, ufages, pofitive rules of doétrine and praétice, counterpoized by the houfe of lords, and every moment of its exiftence at the difcretion of the crown to continue, prorogue, or diffolve us? The power of the houfe of commons, dirett .or indirect, is indeed great; and long may it be able to preferve its greatnefs, and the fpirit belonging to true greatnefs, at the full; and it will do fo, as long as it can keep the breakers of law in India from becoming the makers of law for England. The power, however, of the houfe of commons, when leaft diminifhed, is as a drop of water in the ocean, compared to that refiding in a fettled majority of your National Affembly. _That Affembly, fince the deftruction of the orders, has no fundamental
+Jaw, no {trict convention, no refpected ufage to reftrain it. Inftead of finding themfelves obliged to conform to a fixed conftitution, they have a power to make a conftitution which fhall conform to their defigns. Nothing in heaven or upon earth can ferve as a control on them,
+“What ought to be the heads, the hearts, the difpofitions, that are qualified, or that dare, not only to make laws under a fixed conftitution, but at one heat to ftrike out a totally new conftitution for a great kingdom, and in every part of it, from the monarch on the throne to the veftry of a paritfh ?
 
-Cen 4) parifh? But—“ fools rufh in where angels fear to ‘© tread.” In fuch a ftate of unbounded power, for undefined and undefinable purpofes, the evil of a moral and almoft phyfical inaptitude of the man to the funétion muft be the greateft we can conceive to happen in the management of human affairs.
+Cen 4) parifh? But—“ fools rufh in where angels fear to
+‘© tread.” In fuch a ftate of unbounded power, for undefined and undefinable purpofes, the evil of a moral and almoft phyfical inaptitude of the man to the funétion muft be the greateft we can conceive to happen in the management of human affairs.
 
 Having confidered the compofition of the third eftate as it ftood in its original frame, I took a view of the reprefentatives of the clergy. There too. it appeared, that full as little regard was had to the general fecurity of property, or to the aptitude of the deputies for their public purpofes, in the principles of their election. ‘That election was fo contrived as to fend a very large proportion of mere country Curates to the great and arduous work of new-modelling a ftate; men who never had feen the ftate fo much as in a picture; men who knew nothing of the world beyond the bounds of an obfcure village; who, immerfed in hopelefs poverty, could regard all property, whether fecular or ecclefiaftical, with no other eye than that of envy; among whom mutt be many, who; for the fmalleft hope of the meaneft dividend in plunder, would readily join in any attempts upon a body of wealth, in which they could hardly look to have any fhare, except in a general fcramble. Inftead of balancing the power of the active chicaners in the other affembly, thefe curates muft neceffarily become the active coadjutors, or at beft the paffive inftruments of thofe with whom they had been habitually guided in their petty village con-
 
@@ -705,9 +825,11 @@ ae cerns.
 
 G; oh)
 
-cerns. They too could hardly be the moft confcientious of their kind, who, prefuming upon their incompetent underftanding, could intrigue for a truft which led them from their natural relation to their flocks, and their natural fpheres of action, to undertake the regeneration of kingdoms. This preponderating weight being added to the force of the body chicane in the Tiers Etat, compleated that momentum of ignorance, rafhnefs, prefumption, and luft of plunder, which nothing has been able to refift.
+cerns. They too could hardly be the moft confcientious of their kind, who, prefuming upon their incompetent underftanding, could intrigue for a truft which led them from their natural relation to their flocks, and their natural fpheres of action, to undertake the regeneration of kingdoms. This preponderating weight being added to the force of the body chicane in the Tiers
+Etat, compleated that momentum of ignorance, rafhnefs, prefumption, and luft of plunder, which nothing has been able to refift.
 
-To obferving men it muft have appeared from the beginning, that the majority of the Third Eftate, in conjunction with fuch.a deputation from the clergy as I have defcribed, whilf it purfued the deftruction of the nobility, would inevitably become fubfervient to the worft defiens of individuals in that clafs. In the {fpoil and humiliation of their. own order thefe individuals would poffefs a fure fund for the pay of their new followers. To fquander away the objects which made the happinefs of their fellows, would be to them no facrifice at all.
+To obferving men it muft have appeared from the beginning, that the majority of the Third
+Eftate, in conjunction with fuch.a deputation from the clergy as I have defcribed, whilf it purfued the deftruction of the nobility, would inevitably become fubfervient to the worft defiens of individuals in that clafs. In the {fpoil and humiliation of their. own order thefe individuals would poffefs a fure fund for the pay of their new followers. To fquander away the objects which made the happinefs of their fellows, would be to them no facrifice at all.
 Turbulent, difcontented men of quality, in proportion as they are puffed up with perfonal pride and arrogance, generally defpife their own order. One of the firft fymptoms they difcover of a felfifh and mifchievous ambition, is a profligate difregard of a dignity which they partake with others. ‘To be attached to the fubdivifion, to love the little platoon we belong to in fociety, is the firft principle (the germ as it were)
 
 of public affections. It is the firft link in the feries
@@ -726,7 +848,8 @@ appears without any limit.
 C7 7
 
 When men of rank facrifice all ideas of dignity to an ambition without a diftinét object, and work with low inftruments and for low ends, the whole compofition becomes low and bafe.
-Does not fomething like this now appear in France? Does it not produce fomething ignoble and inglorious? a kind of meannefs in all the prevalent policy ? a tendency in all that is done to lower along with individuals all the dignity and importance of ‘the ftate ? Other revolutions have been conducted by perfons, who whilft they attempted or effected changes in the commonwealth, fanétifed their ambition by advancing the Cignity of the people whofe peace they troubled. ‘They had long views.
+Does not fomething like this now appear in
+France? Does it not produce fomething ignoble and inglorious? a kind of meannefs in all the prevalent policy ? a tendency in all that is done to lower along with individuals all the dignity and importance of ‘the ftate ? Other revolutions have been conducted by perfons, who whilft they attempted or effected changes in the commonwealth, fanétifed their ambition by advancing the Cignity of the people whofe peace they troubled. ‘They had long views.
 They aimed at the rule, not at the deftruction of their country. They were men of great civil, and great military talents, and if the terror, the ornament of their age. They were not like Jew brokers contending with each other who could beft remedy with fraudulent circulation and depreciated paper the wretchednefs and ruin brought on their country by their degenerate councils. The compliment made to one of the great bad men of the old ftamp (Cromwell) by his kinfman, a favourite poet of that time, fhews what it was he propofed, and what indeed to a
 
 great degree he fp ste in the fuccefs of his TGA
@@ -742,7 +865,8 @@ Thefe
 
 Cm?
 
-Thefe difturbers were not fo much like men ufurping power, as afferting their natural place in fociety. Their rifing was to illuminate and beautify the world. Their conqueft over their competitors was by outfhining them. The hand that, like a deftroying angel, fmote the country, communicated to it the ae and energy under which 1¢ fuffered. I do not fay (God forbid) I do not fay, that the virtues of fuch men were to be taken as a balance to their crimes; but they were fome corrective to their effects. Such was, as I faid, our Cromwell. Such were your whole race of Guifes, Condés, and Colignis. Such the Richlieus, who in more quiet times acted in the {pirit of a civil war. Such, as better men, and in a lefs dubious caufe, were your Henry the 4th and your Sully, though nurfed in civil confufions, and not wholly without fome of their taint. It is a thing to be wondered at, to fee how very foon France, when fhe had a moment to refpire, recovered and emerged from the longeft and moft dreadful civil war that ever was known in any nation. Why? SBecaufe, among all their maffacres, they had not flain the mnd in their country. A confcious dignity, a noble pride, a generous fenfe of glory and emulation, was not extinguifhed. On the contrary, it was kindled and inflamed. The organs alfo of the ftate, however fhattered, exifted. All the prizes of honour and virtue, all the rewards, all the diftinétions, remained. But your prefent conshomeal like a palfy, has attacked the fountain
+Thefe difturbers were not fo much like men ufurping power, as afferting their natural place in fociety. Their rifing was to illuminate and beautify the world. Their conqueft over their competitors was by outfhining them. The hand that, like a deftroying angel, fmote the country, communicated to it the ae and energy under which 1¢ fuffered. I do not fay (God forbid) I do not fay, that the virtues of fuch men were to be taken as a balance to their crimes; but they were fome corrective to their effects. Such was, as I faid, our Cromwell. Such were your whole race of Guifes, Condés, and Colignis. Such the
+Richlieus, who in more quiet times acted in the {pirit of a civil war. Such, as better men, and in a lefs dubious caufe, were your Henry the 4th and your Sully, though nurfed in civil confufions, and not wholly without fome of their taint. It is a thing to be wondered at, to fee how very foon France, when fhe had a moment to refpire, recovered and emerged from the longeft and moft dreadful civil war that ever was known in any nation. Why? SBecaufe, among all their maffacres, they had not flain the mnd in their country. A confcious dignity, a noble pride, a generous fenfe of glory and emulation, was not extinguifhed. On the contrary, it was kindled and inflamed. The organs alfo of the ftate, however fhattered, exifted. All the prizes of honour and virtue, all the rewards, all the diftinétions, remained. But your prefent conshomeal like a palfy, has attacked the fountain
 
 F-4 of
 
@@ -767,11 +891,13 @@ No, Sir. There is no qualification for govern-
 
 Ver. 27. ** Soevery carpenter and work-mafter that labour-«< eth night and day.”’ &c.
 
-Ver: 33. ‘* They fhall not be fought for in public counfel, «© nor fit high in the congregation: They fhall nat fit on the «© judges feat, nor underftand the fentence of judgment: «© they cannot declare juftice and judgment, and they fhall “© not be found where parables are fpoken.”
+Ver: 33. ‘* They fhall not be fought for in public counfel, «© nor fit high in the congregation: They fhall nat fit on the «© judges feat, nor underftand the fentence of judgment: «© they cannot declare juftice and judgment, and they fhall
+“© not be found where parables are fpoken.”
 
 Ver. 34, “ But they will maintain the ftate of the world.”
 
-I do not determine whether this book be canonical, as the Gallican church (till lately) has confidered it, or apocryphal, as here it is taken. I am fure it contains a great deal of fenfe, and truth.
+I do not determine whether this book be canonical, as the
+Gallican church (till lately) has confidered it, or apocryphal, as here it is taken. I am fure it contains a great deal of fenfe, and truth.
 
 ment,
 
@@ -787,8 +913,10 @@ of a ftate, that does not reprefent its ability, as 4 well
 
 ¢ 383
 
-well as its property. But as ability is a vigorous and aétive principle, and as property is fluggith, inert, and timid, it never can be fafe from the invafions of ability, unlefs it be, out of all proportion, predominant in the reprefentation, Ic muft be reprefented too in great maffes of accumulation, or it is not rightly protected. The charatteriftic effence of property, formed out of the combined principles of its acquifition and confervation, is to be unequal, ‘The great mafies therefore which excite envy, and tempt rapacity, muft be put out of-the poffibility of danger.
-Then they form a natural rampart about the leffer properties in all their gradations. The fame quantity of property, which is by the natural courfe of things, divided among many, has not” the fame operation. Its defenfive power is weakened as it is diffufed. In this diffufion each man’s portion is lefs than what, in the eagernefs ‘of his defires, he may flatter himfelf to obtain by diffipating the accumulations of others. The plunder of the few would indeed give but a fhare inconceivably fmall in the diftribution to the many. But the many are not capable of making this calculation; and thofe who lead them to rapine, never intend this diftribution.
+well as its property. But as ability is a vigorous and aétive principle, and as property is fluggith, inert, and timid, it never can be fafe from the invafions of ability, unlefs it be, out of all proportion, predominant in the reprefentation,
+Ic muft be reprefented too in great maffes of accumulation, or it is not rightly protected. The charatteriftic effence of property, formed out of the combined principles of its acquifition and confervation, is to be unequal, ‘The great mafies therefore which excite envy, and tempt rapacity, muft be put out of-the poffibility of danger.
+Then they form a natural rampart about the leffer properties in all their gradations. The fame quantity of property, which is by the natural courfe of things, divided among many, has not” the fame operation. Its defenfive power is weakened as it is diffufed. In this diffufion each man’s portion is lefs than what, in the eagernefs
+‘of his defires, he may flatter himfelf to obtain by diffipating the accumulations of others. The plunder of the few would indeed give but a fhare inconceivably fmall in the diftribution to the many. But the many are not capable of making this calculation; and thofe who lead them to rapine, never intend this diftribution.
 
 The perpetuation of property in our families is the moft valuable and moft interefting circumftance attending it, that which demon-{trates moft of a benevolent difpofition in its owners, and that which tends moft to the perpetuation of fociety itfelf The poffeffors of family wealth, and of the diftinction which at-
 
@@ -797,7 +925,8 @@ The perpetuation of property in our families is the moft valuable and moft inter
 b.
 
 tends hereditary poffeflion (as moft concerned in it) are the natural fecurities for this tranfmiffion.
-With us, the houfe of peers is formed upon this principle. It 1s wholly compofed of hereditary property and hereditary diftin&tion; and made therefore the third of the legiflature; and in the Jaft event, the fole judge of all property in all its fubdivifions. The houfe of commons too, though not neceffarily, yet in faét, is always fo compofed in the far greater part. Let thofe large proprietors be what they will, and they have their chance of being amongft the beft, they are at the very worft, the ballaft in the veffel of the commonwealth. For though hereditary wealth, and the rank which goes with it, are too much idolizea by creeping fycophants, and the blind abject admirers of power, they are too rafhly flighted in fhallow fpeculations of _ the petulant, affuming, fhort-fighted coxcombs of philofophy. Some decent regulated pre-eminence, fome preference (not exclufive appropriation) given to birth, is neither unnatural, nor unjuft, nor impolitic.
+With us, the houfe of peers is formed upon this principle. It 1s wholly compofed of hereditary property and hereditary diftin&tion; and made therefore the third of the legiflature; and in the
+Jaft event, the fole judge of all property in all its fubdivifions. The houfe of commons too, though not neceffarily, yet in faét, is always fo compofed in the far greater part. Let thofe large proprietors be what they will, and they have their chance of being amongft the beft, they are at the very worft, the ballaft in the veffel of the commonwealth. For though hereditary wealth, and the rank which goes with it, are too much idolizea by creeping fycophants, and the blind abject admirers of power, they are too rafhly flighted in fhallow fpeculations of _ the petulant, affuming, fhort-fighted coxcombs of philofophy. Some decent regulated pre-eminence, fome preference (not exclufive appropriation) given to birth, is neither unnatural, nor unjuft, nor impolitic.
 
 It is faid, that twenty-four millions ought to |
 prevail over two hundred thoufand. True; if the conttitution of a kingdom be a problem of arithmetic. This fort of difcourfe does well enough with the Jamp-poft for its fecond: to men who may reafon calmly, it is  ridiculous. The will of the many, and their intereft, muft very often differ; and great will be the difference when they make an evil choice,
@@ -815,7 +944,8 @@ ce
 giance to their fovercion, as well as the antient conftitution of their country. There can be no capital city in fuch a conftitution as they have lately made. They have forgot, that when they framed democratic governments, they had virtually difmembered their country. The perfon whom they perfevere in calling king, has not power left to him by the hundredth part fuficient to hold together this collection of republics. The republic of Paris will endeavour indeed to compleat the debauchery of the army, and illegally to perpetuate the affembly, without refort to its conftituents, as the means of continuing its defpotifm. It will make efforts, by becoming the heart of a boundlefs paper circulation, to draw every thing to itfelf; but in vain. All this podlicy in the end will appear as feeble as it is now violent.
 
 If this be your actual fituation, compared to the fituation to which you were called, as it were by the voice of God and man, I cannot find it in my heart to congratulate you on the choice you have made, or the fuccefs which. has attended your endeavours. I can as little recommend to any other nation a cokhduct grounded on fuch principles, and produétive of fuch effects.
-That I muft leave to thofe who can fee further into your affairs than I am able to do, and who beft know how far your aétions are favourable to their defions. The gentlemen of the Revo-Jution Society, who were fo early in their congratulations, appear to be ftrongly of opinion that there is fome fcheme of politics relative to this
+That I muft leave to thofe who can fee further into your affairs than I am able to do, and who beft know how far your aétions are favourable to their defions. The gentlemen of the Revo-
+Jution Society, who were fo early in their congratulations, appear to be ftrongly of opinion that there is fome fcheme of politics relative to this
 
 country,
 
@@ -825,11 +955,14 @@ country, in which your proceedings may, in fome way, be ufeful. For your Dr. Pri
 * have been all along anticipating ; a confidera-
 € tion with which my mind is impreffed more than
 * I can exprefs. ¥ mean the confideration of the
-© favourablene/s of the prefent times to all exertions “ in the caufe of liberty.”
+© favourablene/s of the prefent times to all exertions
+“ in the caufe of liberty.”
 
-It is plain that the mind of this political Preacher was at the time big with fome extraordinary defign ; and it is very probable, that the thoughts of his audience, who underftood him better than I do, did all along run before him in his reflection, and in the whole train of confequences to which it led,
+It is plain that the mind of this political
+Preacher was at the time big with fome extraordinary defign ; and it is very probable, that the thoughts of his audience, who underftood him better than I do, did all along run before him in his reflection, and in the whole train of confequences to which it led,
 
-Before I read that fermon, I really thought [I had lived in a free country; and it was an error I cherifhed, becaufe it gave me a greater liking to the country I lived in. I was indeed aware, that a jealous, ever-waking vigilance, to guard the treafure of our liberty, not only from invafion, but from decay and corruption, was our beft wifdom and our firft duty. However, I confidered that treafure rather as a poffeffion to be fecured than as a prize to be contended for. I did not difcern how the prefent time came to be fo very favourable to all exertions in the caufe of freedom. The pre- >
+Before I read that fermon, I really thought [I had lived in a free country; and it was an error
+I cherifhed, becaufe it gave me a greater liking to the country I lived in. I was indeed aware, that a jealous, ever-waking vigilance, to guard the treafure of our liberty, not only from invafion, but from decay and corruption, was our beft wifdom and our firft duty. However, I confidered that treafure rather as a poffeffion to be fecured than as a prize to be contended for. I did not difcern how the prefent time came to be fo very favourable to all exertions in the caufe of freedom. The pre- >
 
 : feng
 
@@ -845,7 +978,8 @@ cy,
 
 ( 8m )
 
-cy, three or four thoufand democracies fhould be formed into eighty-three, and that they may all, by fome fort of unknown attractive power, be Organized into one? For this great end, is the army to be feduced from its difcipline and its fidelity, firft, by every kind of debauchery, and then by the terrible precedent of a donative in the encreafe of pay? Are the curates to be feduced from their bifhops, by holding out to them the delufive hope of a dole out of che {poils of their own order? Are the citizens of London to be drawn from their allegiance, by feeding them at the expence of their fellow-fubjects ?
+cy, three or four thoufand democracies fhould be formed into eighty-three, and that they may all, by fome fort of unknown attractive power, be
+Organized into one? For this great end, is the army to be feduced from its difcipline and its fidelity, firft, by every kind of debauchery, and then by the terrible precedent of a donative in the encreafe of pay? Are the curates to be feduced from their bifhops, by holding out to them the delufive hope of a dole out of che {poils of their own order? Are the citizens of London to be drawn from their allegiance, by feeding them at the expence of their fellow-fubjects ?
 Are all the public revenues levied in their city to be put under their adminiftration? Is what remains of the plundered ftock of public revenue to . be employed in the wild project of maintaining
 
 two armies to watch over and to fight with each
@@ -863,9 +997,20 @@ Your leaders in France began by affecting to adrire, almoft to adore, the Britif
 
 G opinion
 
-; te opinion of what was formerly thought the glory of their country. The Revolution Society has difcovered that the Englifh nation is not free. They are convinced that the inequality in our reprefen-- tation is a “ defect in our conftitution fo gro/s “* and palpable, as to make it excellent chiefly in “< form and theory*.” That a reprefentation in the legiflature of a kingdom is not only the bafis of all conftitutional liberty in it, but of “ all legi-“< timate government; that without it a government “is nothing but an u/urpation;’—that “ when “€ the reprefentation is partia/, the kingdom pof-“« feffes liberty only partially; and if extremely
+; te opinion of what was formerly thought the glory of their country. The Revolution Society has difcovered that the Englifh nation is not free. They are convinced that the inequality in our reprefen-- tation is a “ defect in our conftitution fo gro/s
+“* and palpable, as to make it excellent chiefly in
+“< form and theory*.” That a reprefentation in the legiflature of a kingdom is not only the bafis of all conftitutional liberty in it, but of “ all legi-
+“< timate government; that without it a government
+“is nothing but an u/urpation;’—that “ when
+“€ the reprefentation is partia/, the kingdom pof-
+“« feffes liberty only partially; and if extremely
 * partial it gives only a femblance; and if not
-« only extremely partial, but corruptly chofen, “it becomes a #uifance.” Dr. Price confiders this inadequacy of reprefentation as our fundamental grievance; and though, as to the corruption of this femblance of reprefentation, he hopes it is not yet atrived to its full perfection of depravity; he fears that “ nothing will be done ** towards gaining for us this efential bleffing, “until fome great abufe of power again provokes ** our refentment, or fome great calamity again ** alarms our.fears, or perhaps till the acquifition “ of a pure and equal reprefentation by other coun-“* dries, whilft we are mocked with the fhadow, ** Kindles, our fhame.” To this he fubjoins a note in thefe words. ‘ A-reprefentation, chofen “© chiefly by the Treafury, and a few thoufands
+« only extremely partial, but corruptly chofen,
+“it becomes a #uifance.” Dr. Price confiders this inadequacy of reprefentation as our fundamental grievance; and though, as to the corruption of this femblance of reprefentation, he hopes it is not yet atrived to its full perfection of depravity; he fears that “ nothing will be done ** towards gaining for us this efential bleffing,
+“until fome great abufe of power again provokes ** our refentment, or fome great calamity again ** alarms our.fears, or perhaps till the acquifition
+“ of a pure and equal reprefentation by other coun-
+“* dries, whilft we are mocked with the fhadow, ** Kindles, our fhame.” To this he fubjoins a note in thefe words. ‘ A-reprefentation, chofen
+“© chiefly by the Treafury, and a few thoufands
 
 * Difcourfe on the Love of our Country, 3d edit. Pp: 39-
 ; tc <u ug
@@ -875,16 +1020,20 @@ G opinion
 * of the dregs of the people, who are generally
 * paid for their votes.”
 
-You will fmile here at the confiftency of thofe democratifts, who, when they are not on their euard, treat the humbler part of the community » with the greateft contempt, whilft, at the fame time, they pretend to make them the depofitories of all power. It would require a long difcourfe to point out to you the many fallacies that lurk in the generality and equivocal nature of the terms “« inadequate reprefentation.” I fhall only fay here, in juftice to that old-fafhioned conftitution, under which we have long profpered, that our reprefentation has been found perfectly adequate to all the purpofes for which a reprefentation of the people can be defired or devifed. I defy the enemies of our conftitution to fhew the contrary.
+You will fmile here at the confiftency of thofe democratifts, who, when they are not on their euard, treat the humbler part of the community » with the greateft contempt, whilft, at the fame time, they pretend to make them the depofitories of all power. It would require a long difcourfe to point out to you the many fallacies that lurk in the generality and equivocal nature of the terms
+“« inadequate reprefentation.” I fhall only fay here, in juftice to that old-fafhioned conftitution, under which we have long profpered, that our reprefentation has been found perfectly adequate to all the purpofes for which a reprefentation of the people can be defired or devifed. I defy the enemies of our conftitution to fhew the contrary.
 To detail the particulars in which it is found fo well to promote its ends, would demand a treatife on our practical conftitution. I ftate here the doétrine of the Revolutionifts, only that you and others may fee, what an opinion thefe gentlemen entertain of the conftitution of their country, and why they feem to think that fome great _abufe of power, or fome great calamity, as giving a chance for the blefling of a conftitution according to their ideas, would be much palliated to their feelings ; you fee why they are fo much enamoured ‘of your fair and equal reprefentation, which being’ once obtained, the fame effects might follow. You fee they confider our houfe
 
-of commons as only ‘a femblance,” “ a form,” Py Gan 2 *° a the-
+of commons as only ‘a femblance,” “ a form,”
+Py Gan 2 *° a the-
 
 Psa} *f aieheory :: -' "4 ‘thadow,”, * a®mockery.. pet haps ** a nuifance.”
 
-Thefe gentlemen value themfelves on being fyftematic ; and not*without reafon, They muft therefore look on this grofs and palpable defect of reprefentation, this fundamental grievance (fo they cali it) as a thing not only vicious in itfelf, but as rendering our whole government abfolutely illegitimate, and not at all better than a downright ufurpation. Another revolution, to get rid of this illegitimate and ufurped government, would of courle be perfectly juftifiable, if not abfolutely neceflary. Indeed their principle, if you obferve it with any attention, goes much fur-‘ther than to an alteration in the eleétion of the houfe of commons; for, if popular reprefentation, or choice, is neceffary to the legitimacy of all government, the houfe of lords is, at one ftroke, baftardized and corrupted in_ blood.
+Thefe gentlemen value themfelves on being fyftematic ; and not*without reafon, They muft therefore look on this grofs and palpable defect of reprefentation, this fundamental grievance (fo they cali it) as a thing not only vicious in itfelf, but as rendering our whole government abfolutely illegitimate, and not at all better than a downright ufurpation. Another revolution, to get rid of this illegitimate and ufurped government, would of courle be perfectly juftifiable, if not abfolutely neceflary. Indeed their principle, if you obferve it with any attention, goes much fur-
+‘ther than to an alteration in the eleétion of the houfe of commons; for, if popular reprefentation, or choice, is neceffary to the legitimacy of all government, the houfe of lords is, at one ftroke, baftardized and corrupted in_ blood.
 That houfe is no reprefentative of the people atau even in ““feriblance.’or in form.” Phe cafe of the crown is altogether as bad. In vain the crown may endeavour to fcreen itfelf againft thefe gentlemen by the authority of the eftablifhment made on the Revolution.
-The Revolution which is reforted to for a title, on their fyftem, wants a title itfelf. The Revolution is built, according to their theory, upon a bafis not more folid than our prefent formalities, as it was made by an houfe of lords not reprefenting any one but themfelves ; and by an houfe of commons exactly fuch
+The Revolution which is reforted to for a title, on their fyftem, wants a title itfelf. The
+Revolution is built, according to their theory, upon a bafis not more folid than our prefent formalities, as it was made by an houfe of lords not reprefenting any one but themfelves ; and by an houfe of commons exactly fuch
 
 oo
 
@@ -894,24 +1043,29 @@ as
 
 as the prefent, that is, as they term. it, by a mere “ fhadow and mockery” of reprefentation.
 
-Some of them are fo heated with their particular religious theories, that they give more than hints that the fall of the civil powers, with all the dreadful confequences of that fall, provided they might be of fervice to their theories, would not be unacceptable to them, or very remote from their wifhes. A man amongft them of great authority, and certainly of great talents, fpeaking of a fuppofed alliance between church and ftate, fays, “perhaps we muft wait for the «fall of the civil powers before this moft un-“natural alliance be broken. Calamitous no ** doubt will that time be. But what cenvul-“© fion in the political world ought to be a fub-« ject of lamentation, if it be attended with fo ® deuauie au chet’ You fee with what a fteady eye thefe gentlemen are prepared to view the ereateft calamities which can befall their country !
+Some of them are fo heated with their particular religious theories, that they give more than hints that the fall of the civil powers, with all the dreadful confequences of that fall, provided they might be of fervice to their theories, would not be unacceptable to them, or very remote from their wifhes. A man amongft them of great authority, and certainly of great talents, fpeaking of a fuppofed alliance between church and ftate, fays, “perhaps we muft wait for the «fall of the civil powers before this moft un-
+“natural alliance be broken. Calamitous no ** doubt will that time be. But what cenvul-
+“© fion in the political world ought to be a fub-« ject of lamentation, if it be attended with fo ® deuauie au chet’ You fee with what a fteady eye thefe gentlemen are prepared to view the ereateft calamities which can befall their country !
 
 It is no wonder therefore, that with thefe ideas, of every thing in their conftitution and government at home, either in church or ftate, as illegitimate and ufurped, or, at beft as a vain mockery, they look abroad with an eager and paffionate enthufiafm. Whilft they are poffeffed by thefe notions, it is vain to talk to them of the practice of their anceftors, the fundamental laws of their country, the fixed form of a conftitution, whofe merits are confirmed by the folid teft of long experience, and an increafing public ftrength and national proa G3 {perity.
 
 & 26) } fperity. They defpife experience as the wifdom of unlettered men; and as for the reft, they have wrought under-ground a mine that will blow up at one grand explofion all examples of antiquity, all precedents, charters, and acts of parliament.
 They have “ the rights of men.” Againft thefe there can be no prefcription; againft thefe no aoreement is binding: thefe admit no temperament, and no compromife: any thing withheld from their full demand is fo much of fraud and injuftice. Againft thefe their rights of men let no government look for fecurity in the length of its continuance, or in the juftice and lenity of its adminiftration, ‘The objections of thefe fpeculatifts, if its forms do not quadrate with their theories,
 * are as valid againft fuch an old and_benefi-
-cent government as againft the moft violent tyranny, or the greeneft ufurpation. ‘They are always at iffue with governments, not on a queftion of abufe, but a queftion of competency, and a queftion of title. I have nothing to fay to the clumfy fubtilty of their political metaphyfics, Let them be their amufement in the fchools. —** Illa fe jaéet in aula— Eclus, et “* claufo ventcrum carcere regnet.”’—But let them not break prifon to burft like a Levanter, to fweep the earth with their hurricane, and to break up the fountains of the great deep to overwhelm us.
+cent government as againft the moft violent tyranny, or the greeneft ufurpation. ‘They are always at iffue with governments, not on a queftion of abufe, but a queftion of competency, and a queftion of title. I have nothing to fay to the clumfy fubtilty of their political metaphyfics, Let them be their amufement in the fchools. —** Illa fe jaéet in aula— Eclus, et
+“* claufo ventcrum carcere regnet.”’—But let them not break prifon to burft like a Levanter, to fweep the earth with their hurricane, and to break up the fountains of the great deep to overwhelm us.
 
 Far am I from denying in theory; full as far is my heart from withholding in practice (if I were of power to give or to withhold) the real rights of men. In denying their falfe claims
 of
 
 ( 7 7)
 
-of right, I do not méan to injure thofe which are real, and are fuch as their pretended rights would totally deftroy. If civil fociety be made for the advantage of man, all the advantages for which it is made become his right. It is an inftitution of beneficence; and law itfelf is only beneficence acting by a rule. Men have a right to live by that rule; they have a right to juftice ; as bétween their fellows, whether their fellows are in politic function or in ordinary occupation, They have a right to the fruits of their induftry; and to the means of making their induftry fruitful, They have a right to the acquifitions of their parents; to the nou: rifhment and improvement of their offspring; to inftruction in life, and to confolation in deathi Whatever each man can feparately do, without trefpaffing upon others, he has a right to do for himfelf; and he has a right to a fair portion of all which fociety, with all its combinations of {kill and force, can do in his favour. But as to the fhare of power, authority, and direction which each individual ought to have in the management of the ftate, that I muft deny to be amoneft the direct original rights of man in civil fociety ; for I have in my contemplation the civil focial man, and no other, It is a thing to be fettled by
+of right, I do not méan to injure thofe which are real, and are fuch as their pretended rights would totally deftroy. If civil fociety be made for the advantage of man, all the advantages for which it is made become his right. It is an inftitution of beneficence; and law itfelf is only beneficence acting by a rule. Men have a right to live by that rule; they have a right to juftice ; as bétween their fellows, whether their fellows are in politic function or in ordinary occupation, They have a right to the fruits of their induftry; and to the means of making their induftry fruitful, They have a right to the acquifitions of their parents; to the nou: rifhment and improvement of their offspring; to inftruction in life, and to confolation in deathi
+Whatever each man can feparately do, without trefpaffing upon others, he has a right to do for himfelf; and he has a right to a fair portion of all which fociety, with all its combinations of {kill and force, can do in his favour. But as to the fhare of power, authority, and direction which each individual ought to have in the management of the ftate, that I muft deny to be amoneft the direct original rights of man in civil fociety ; for I have in my contemplation the civil focial man, and no other, It is a thing to be fettled by
 
 convention.
-if civil fociety be the offspring of convention, that convention muft be its law. That convention mutt limit and modify all the defcriptions of conftitution which are formed under it. Every fort of legiflative, judicial, or executory power are its crea-G 4 tures,
+if civil fociety be the offspring of convention, that convention muft be its law. That convention mutt limit and modify all the defcriptions of conftitution which are formed under it. Every fort of legiflative, judicial, or executory power are its crea-
+G 4 tures,
 
 ( 88) 9)
 
@@ -940,7 +1094,8 @@ Ins
 
 all ad
 
-ing and adminiftering them. In that deliberation I fhall always advife to call in the aid of the farmer and the phyfician, rather than the profeffor of metaphyfics. The fcience of conftructing a commonwealth, or renovating it, or reforming it, is, like every other experimental f{cience, not to be taught @ priori. Wor ts it a fhort experience that can inftruéct us in that practical fcience ; becaufe the real effects of moral caufes are not always immediate ; but that which in the firft inftance is prejudicial may be excellent in its remoter operation; and its excellence may arife even from the ill effects it produces in the beginning, The reverfe alfo happens; and very plaufible fchemes, with very pleafing commencements, have often fhameful and lamentable conclufions. In {tates there are often fome obfcure and almoft latent caufes, things which appear at firft view of little moment, on which a very great part of its profperity or adverfity may moft effentially depend. The fcience of government being therefore fo practical in itfelf, and intended for fuch practical purpofes, a matter which requires experience, and even more experience than any perfon can gain in his whole life, however fagacious and obferving he may be, it is with infinite caution that any man ought to venture upon pulling down an edifice which has anfwered in any tolerable degree for ages the common purpofes of fociety, or of building it up again, without having models and patterns of approved utility be-
+ing and adminiftering them. In that deliberation I fhall always advife to call in the aid of the farmer and the phyfician, rather than the profeffor of metaphyfics. The fcience of conftructing a commonwealth, or renovating it, or reforming it, is, like every other experimental f{cience, not to be taught @ priori. Wor ts it a fhort experience that can inftruéct us in that practical fcience ; becaufe the real effects of moral caufes are not always immediate ; but that which in the firft inftance is prejudicial may be excellent in its remoter operation; and its excellence may arife even from the ill effects it produces in the beginning,
+The reverfe alfo happens; and very plaufible fchemes, with very pleafing commencements, have often fhameful and lamentable conclufions. In {tates there are often fome obfcure and almoft latent caufes, things which appear at firft view of little moment, on which a very great part of its profperity or adverfity may moft effentially depend. The fcience of government being therefore fo practical in itfelf, and intended for fuch practical purpofes, a matter which requires experience, and even more experience than any perfon can gain in his whole life, however fagacious and obferving he may be, it is with infinite caution that any man ought to venture upon pulling down an edifice which has anfwered in any tolerable degree for ages the common purpofes of fociety, or of building it up again, without having models and patterns of approved utility be-
 
 fore his eyes.
 Thefe metaphyfic rights entering into com-3 ; mon,
@@ -956,7 +1111,8 @@ The pretended rights of thefe theorifts are all extremes; and in proportion as t
 | falfe,
 
 | 7
-falfe.. The rights of men are in a fort of middle, incapable of definition, but not impoffible to be difcerned. The rights of men in govern-, ments are their advantages; and thefe are often in balances between differences of good; in compromifes fometimes between good and evil, and fometimes, between evil and evil. Political. reafon is a computing principle ; adding, fubtracting, multiplying, and dividing, morally and not metaphyfically or mathematically, true moral denominations, 7 By thefe theorifts the* right of the people 1s almoft always fophiftically confounded with their power. The body of the community, whenever it can come to act, can meet with no effectual refiftance; but tll power and right are the fame, the whole body of them has no right inconfiftent with virtue, and the firft of all virtues, prudence. Men have no right to what is not reafonable, and to what is not for their benefit; for though a pleafant writer faid, Liceet perire poetis, when one of them, in cold blood, is faid to have leaped into the flames of a volcanic revolution, Ardentem frigidus A:tnam infiluit, 1 confider fuch a frolic rather as an unjuftifiable poetic licence, than as one of the franchifes of Parnaffus ; and whether he were poet or divine, or politician that chofe to exercife this kind of right, I think that more wife, becaufe more charitable thoughts would urge me rather to fave the man, than to preferve his brazen flippers as the monuments
+falfe.. The rights of men are in a fort of middle, incapable of definition, but not impoffible to be difcerned. The rights of men in govern-, ments are their advantages; and thefe are often in balances between differences of good; in compromifes fometimes between good and evil, and fometimes, between evil and evil. Political. reafon is a computing principle ; adding, fubtracting, multiplying, and dividing, morally and not metaphyfically or mathematically, true moral denominations, 7
+By thefe theorifts the* right of the people 1s almoft always fophiftically confounded with their power. The body of the community, whenever it can come to act, can meet with no effectual refiftance; but tll power and right are the fame, the whole body of them has no right inconfiftent with virtue, and the firft of all virtues, prudence. Men have no right to what is not reafonable, and to what is not for their benefit; for though a pleafant writer faid, Liceet perire poetis, when one of them, in cold blood, is faid to have leaped into the flames of a volcanic revolution, Ardentem frigidus A:tnam infiluit, 1 confider fuch a frolic rather as an unjuftifiable poetic licence, than as one of the franchifes of Parnaffus ; and whether he were poet or divine, or politician that chofe to exercife this kind of right, I think that more wife, becaufe more charitable thoughts would urge me rather to fave the man, than to preferve his brazen flippers as the monuments
 of his folly. bs |
 4 . a hdahe Bs)
 
@@ -967,13 +1123,15 @@ of his folly. bs |
 The kind of anniverfary fermons, to which a great part of what I write refers, if men are not fhamed out of their prefent courfe, in commemorating the faét, will cheat many out of the principles, and deprive them of the benefits of the Revolution they commemorate. I confefs to you, Sir, I never liked this continual talk of refiftance and revolution, or the practice of making the extreme medicine of the conftitution. its daily bread. It renders the habit of fociety dangeroufly valetudinary : it is taking periodical dofes of mercury fublimate, and, {wallowing down repeated provocatives of cantharides to our love of
 liberty. |
 
-This diftemper of remedy, grown habitual, relaxés and wears out, by a vulgar and proftituted ufe, the {pring of. that fpirit which is to be exerted on great occafions. It was in the moft. patient period of Roman fervitude that. themes of tyrannicide made the ordinary exercife of boys at fchool—cum perimit fevos claffis numerofa tyrannos. In the ordinary ftate of things, it produces in a country like ours the worft effects, even on the caufe of that liberty which it abufes with the diffolutenefs of an extravagant fpeculation. Almoft all the high-bred republicans of my time have, after a fhort fpace, become the moft decided, thorough-paced courtiers; they foon left the bufinefs of a tedious, moderate, but practical refiftance to thofe of us whom, in the pride and intoxication of their theories, they have flighted, as not much’ better than “tories. Hypocrify, of courfe, delights in the
+This diftemper of remedy, grown habitual, relaxés and wears out, by a vulgar and proftituted ufe, the {pring of. that fpirit which is to be exerted on great occafions. It was in the moft. patient period of Roman fervitude that. themes of tyrannicide made the ordinary exercife of boys at fchool—cum perimit fevos claffis numerofa tyrannos. In the ordinary ftate of things, it produces in a country like ours the worft effects, even on the caufe of that liberty which it abufes with the diffolutenefs of an extravagant fpeculation. Almoft all the high-bred republicans of my time have, after a fhort fpace, become the moft decided, thorough-paced courtiers; they foon left the bufinefs of a tedious, moderate, but practical refiftance to thofe of us whom, in the pride and intoxication of their theories, they have flighted, as not much’ better than
+“tories. Hypocrify, of courfe, delights in the
 
 | : moft
 
 ( 94 )
 
-moft fublime fpeculations ; for, never intending to go beyond fpeculation, it cofts nothing to have it magnificent. But even in cafes where rather levity than fraud was to be fufpected in thefe ranting fpeculations, the iffue has been much the fame. Thefe profeffors, finding their extreme principles not applicable to cafes which call only for a qualified, or, as I may fay, civil and legal refiftance, in fuch cafes employ no refiftance at all. It is with them a war or a revolution, or it is nothing. Finding their fchemes of politics not adapted to the ftate of the world in which they live, they often come to think lightly of all public principle; and are ready, on their part, to abandon for a very trivial intereft what they find of very trivial value. Some indeed are of more fteady and perfevering natures; but thefe are eager politicians out of parliament, who have little to tempt them to abandon their favourite projects. They have fome change in the church or ftate, or both, conftancly in their view. When that is the cafe, they are always bad citizens, and perfectly’ unfure connexions. For, confidering their fpeculative defizns as of infinite value, and the actual arrangement of the ftate as of no eftimation, they are at beft indifferent about it. They fee no merit in the good, and no fault in the vicious management of public affairs; they rather rejoice in the latter, as more propitious to revolution, They fee no merit or demerit in any man, or any action, or any political principle, any further than as they may forward -or retard their defien
+moft fublime fpeculations ; for, never intending to go beyond fpeculation, it cofts nothing to have it magnificent. But even in cafes where rather levity than fraud was to be fufpected in thefe ranting fpeculations, the iffue has been much the fame. Thefe profeffors, finding their extreme principles not applicable to cafes which call only for a qualified, or, as I may fay, civil and legal refiftance, in fuch cafes employ no refiftance at all. It is with them a war or a revolution, or it is nothing. Finding their fchemes of politics not adapted to the ftate of the world in which they live, they often come to think lightly of all public principle; and are ready, on their part, to abandon for a very trivial intereft what they find of very trivial value. Some indeed are of more fteady and perfevering natures; but thefe are eager politicians out of parliament, who have little to tempt them to abandon their favourite projects. They have fome change in the church or ftate, or both, conftancly in their view. When that is the cafe, they are always bad citizens, and perfectly’ unfure connexions. For, confidering their fpeculative defizns as of infinite value, and the actual arrangement of the ftate as of no eftimation, they are at beft indifferent about it. They fee no merit in the good, and no fault in the vicious management of public affairs; they rather rejoice in the latter, as more propitious to revolution,
+They fee no merit or demerit in any man, or any action, or any political principle, any further than as they may forward -or retard their defien
 
 of
 
@@ -988,10 +1146,20 @@ verted
 
 , Lao verted in themfelves, and in thofe that attend to them, all the well-placed fympathies of the human breatt.
 
-This famous fermon of the Old Jewry breathes nothing but this fpirit through all the political part. Plots, maffacres, aflaffinations, feem to fome people a trivial price for obtaining a revolution. A cheap, bloodlefs reformation, a guiltlefs liberty, appear flat and vapid to their tafte. There muft be a great change of fcene; there muft be a magnificent ftage effect; there muft be a grand fpectacle to rouze the imagination, grown torpid with the lazy enjoyment of fixty years fecurity, and the ftill unanimating repofe of public profperity. The Preacher found them all in the French revolution.
+This famous fermon of the Old Jewry breathes nothing but this fpirit through all the political part. Plots, maffacres, aflaffinations, feem to fome people a trivial price for obtaining a revolution. A cheap, bloodlefs reformation, a guiltlefs liberty, appear flat and vapid to their tafte. There muft be a great change of fcene; there muft be a magnificent ftage effect; there muft be a grand fpectacle to rouze the imagination, grown torpid with the lazy enjoyment of fixty years fecurity, and the ftill unanimating repofe of public profperity. The
+Preacher found them all in the French revolution.
 This infpires a juvenile warmth through his whole frame. His enthufiafm kindles as he advances ; and when he arrives at his peroration, it is ina full blaze. Then viewing, from the Pifgah of his pulpit, the free, moral, happy, flourifhing, and glorious ftate of France, as in a bird-eye landfcape of a promifed land, he breaks out into the following rapture :
 
-“© What an eventful period is this! I am thankful that I have lived to it; I could al-“< moft fay, Lord, now letteft thou thy servant de-<< part in peace, for mine eyes have feen thy falva-“* tion.—I have lived to fee a diffufion of know-“© ledge, which has undermined fuperftition and “‘ error.—I have lived to fee the rights of men “ better underftood than ever ; and nations pant-“ ing for liberty which feemed to have loft the « idea of it.—I have lived to fee Thirty Millions
+“© What an eventful period is this! I am
+thankful that I have lived to it; I could al-
+“< moft fay, Lord, now letteft thou thy servant de-
+<< part in peace, for mine eyes have feen thy falva-
+“* tion.—I have lived to fee a diffufion of know-
+“© ledge, which has undermined fuperftition and
+“‘ error.—I have lived to fee the rights of men
+“ better underftood than ever ; and nations pant-
+“ ing for liberty which feemed to have loft the
+« idea of it.—I have lived to fee Thirty Millions
 
 “« of
 
@@ -1001,12 +1169,18 @@ ray
 
 C 97 ))
 
-of People, indignant and refolute, fpurning at «© flavery, and demanding jiberty with an irrefiftible voice. Their King led in triumph, and “ an arbitrary monarch furrendering bimfelf to bis TCLS :
+of People, indignant and refolute, fpurning at «© flavery, and demanding jiberty with an irrefiftible voice. Their King led in triumph, and
+“ an arbitrary monarch furrendering bimfelf to bis
+TCLS :
 Before I proceed further, I have to remark, that Dr. Price feems rather to over-value the ereat acquifitions of light which he has obtained and diffufed in this age. The laft century appears to me to have been quite as much enlightened. It had, though in a different place, a triumph as memorable as that of Dr. Price; and fome of the great preachers of that period partook of it as eagerly as he has done in the triumph of France. . On the trial of the Rev.
-Hugh Peters for high treafon, it was depofed, that when King Charles was brought to London for his trial, the Apoftle of Liberty in that day conducted the triumph. “ I faw,” fays the witnefs, ‘‘ his majefty in the coach with fix “ horfes, and Peters riding before the king “* triumpbing.” Dr. Price, when he talks as if he had made a difcovery, only follows a precedent ; for, after the commencement of the king’s trial, this precurfor, the fame Dr. Peters, concluding a long prayer at the royal chapel at Whitehall,
+Hugh Peters for high treafon, it was depofed, that when King Charles was brought to London for his trial, the Apoftle of Liberty in that day conducted the triumph. “ I faw,” fays the witnefs, ‘‘ his majefty in the coach with fix
+“ horfes, and Peters riding before the king
+“* triumpbing.” Dr. Price, when he talks as if he had made a difcovery, only follows a precedent ; for, after the commencement of the king’s trial, this precurfor, the fame Dr. Peters, concluding a long prayer at the royal chapel at Whitehall,
 
 * Another of thefe reverend gentlemen, who was witnefs
-to fome of the {pectacles which Paris has lately exhibited— expreffes himfelf thus, <* 4 king dragged in fubmiffive triumph <© by his conquering fubjeéts is one of thofe appearances of ‘© grandeur which feldom rife in the profpec&t of human af-«© fairs, and which, during the remainder of my life, I fhall ‘¢ think of with wonder and gratification.’? Thefe gentlemen agree marvelloufly in their feelings.
+to fome of the {pectacles which Paris has lately exhibited— expreffes himfelf thus, <* 4 king dragged in fubmiffive triumph <© by his conquering fubjeéts is one of thofe appearances of
+‘© grandeur which feldom rife in the profpec&t of human af-«© fairs, and which, during the remainder of my life, I fhall
+‘¢ think of with wonder and gratification.’? Thefe gentlemen agree marvelloufly in their feelings.
 
 H (he
 
@@ -1014,18 +1188,22 @@ i; oF, 7
 
 _ (he had very triumphantly chofen his place) faid,
 “‘ | have prayed and preached thefe twenty years;
-*“‘ and now I may fay with old Simeon, Lord, now “¢ Jetteft thou thy fervant depart in peace, for mine
+*“‘ and now I may fay with old Simeon, Lord, now
+“¢ Jetteft thou thy fervant depart in peace, for mine
 * eyes have feen thy falvation*.” Peters had not
-the fruits of his prayer; for he neither departed fo foon as he wifhed, nor in peace. He became (what I heartily hope none of his followers may be in this country) himfelf a facrifice to the triumph which he led as Pontiff. ‘They dealt at the Reftoration, perhaps, too hardly with this poor good man. But we owe it to his memory and his fuf-~ ferings, that he had as much illumination, and as much zeal, and had as effectually undermined all the fuperftition and error which might impede the ereat bufinefs he was engaged in, as any who fol-. low and repeat after him, in this age, which would affume to itfelf an exclufive title to the knowledge of the rights of men, and all the glorious confequences oF that knowledge.
+the fruits of his prayer; for he neither departed fo foon as he wifhed, nor in peace. He became (what
+I heartily hope none of his followers may be in this country) himfelf a facrifice to the triumph which he led as Pontiff. ‘They dealt at the Reftoration, perhaps, too hardly with this poor good man. But we owe it to his memory and his fuf-~ ferings, that he had as much illumination, and as much zeal, and had as effectually undermined all the fuperftition and error which might impede the ereat bufinefs he was engaged in, as any who fol-. low and repeat after him, in this age, which would affume to itfelf an exclufive title to the knowledge of the rights of men, and all the glorious confequences oF that knowledge.
 
-After this fally of the preacher of the Old Jewry, which differs only in place and time, but agrees perfectly with the fpirit and letter of the rapture of 1648, the Revolution Society, the fabricators of governments, the heroic band_of ca/bierers of monarchs, ele&tors of fovereigns, and leaders of kings in triumph, ftrutting with a proud confcioufnefs of the diffufion of dnowledge, of which every member had obtained fo large a fhare in the donative, were in hafte to make a generous diffufion of the know-
+After this fally of the preacher of the Old
+Jewry, which differs only in place and time, but agrees perfectly with the fpirit and letter of the rapture of 1648, the Revolution Society, the fabricators of governments, the heroic band_of ca/bierers of monarchs, ele&tors of fovereigns, and leaders of kings in triumph, ftrutting with a proud confcioufnefs of the diffufion of dnowledge, of which every member had obtained fo large a fhare in the donative, were in hafte to make a generous diffufion of the know-
 
 * State Trials, vol. ii. p. 360, p. 363.
 ine we eclee
 
 1 A ee?
 
-ledge they had thus gratuitoufly received. To make this bountiful communication, they ad-« journed from the church in the Old Jewry, to the London Tavern; where the fame Dr. Price, in whom the fumes of his oracular tripod were hot entirely evaporated, moved and carried the refolution, or addrefs of congratulation, tranfmitted by Lord Stanhope to the National Affembly of France.
+ledge they had thus gratuitoufly received. To make this bountiful communication, they ad-« journed from the church in the Old Jewry, to the London Tavern; where the fame Dr. Price, in whom the fumes of his oracular tripod were hot entirely evaporated, moved and carried the refolution, or addrefs of congratulation, tranfmitted by Lord Stanhope to the National Affembly of
+France.
 
 I find a preacher of the gofpel prophaning the beautiful and prophetic ejaculation, commonly called “* xunc dimiitis,” made on the firft prefentation of our Saviour in the Temple, and applying it, with an inhuman and unnatural rapture, to the mott horrid, atrocious, and afflicting {pectacle, that perhaps ever was exhibited to the pity and indignation of mankind, This “ leading in triumph,” a thing in its beft form unmanly and irreligious, which fills our Preacher with fuch unhallowed tranfports, mutt fhock, I believe, the moral tafte of every well-born mind. Several Englifh were the ftupified and indignant fpectators of that triumph. It was (unlefs we have been {trangely deceived) a fpectacle more refembling a proceffion of American favages, entering into Onondaga, after fome of their murders called victories, and leading into hovels hung round with {calps, their captives, overpowered with the fcoffs and buffets of women as ferocious as themfelves, much more than it refembled the triumphal pomip of a civilized martial nation ;— if a civilized nation, or any men who had a fenfe of generofity, were capable of a perfonal triumph over the fallen and afflicted.
 
@@ -1033,7 +1211,8 @@ oath 4 This,
 
 (. 168° J
 
-' This, my dear Sir, was not the triumph of France. J mutt believe that, as a nation, it over-. whelmed you with fhame and horror. I mutt believe that the National Affembly find themfelves in a ftate of the greateft humiliation, in not being able to punifh the authors of this triumph, or the actors in it; and that they are in a fituation in which any enquiry they may make upon the fubject, mult be deftitute even of the appearance of liberty or impartiality. The apology of that Affembly is found in their fituation; but when we approve what they muff bear, it is in us the degenerate choice of a vitiated mind.
+' This, my dear Sir, was not the triumph of
+France. J mutt believe that, as a nation, it over-. whelmed you with fhame and horror. I mutt believe that the National Affembly find themfelves in a ftate of the greateft humiliation, in not being able to punifh the authors of this triumph, or the actors in it; and that they are in a fituation in which any enquiry they may make upon the fubject, mult be deftitute even of the appearance of liberty or impartiality. The apology of that Affembly is found in their fituation; but when we approve what they muff bear, it is in us the degenerate choice of a vitiated mind.
 
 With a compelled appearance of deliberation, they vote under the dominion of a ftern neceffity.
 They fit in the heart, as it were, of a foreign republic: they have their refidence in a city whofe conftitution, has emanated neither from the charter of their king, nor from their legiflative power.
@@ -1057,7 +1236,9 @@ Who is it that admires, and from the heart is attached to national reprefentativ
 3 | —Miferable
 
 ( 103 )
-—Miferable king! miferable Affembly! How mutt that affembly be filently fcandalized with thofe of their members, who would call a day which feemed to blot the fun out of Heaven, “ un beau jour *!” How muft they be inwardly indignant at hearing others, who thought fit to declare to them, “© that the veffel of the ftate would fly forward “in her courfe towards regeneration with more ** fpeed than ever,” from the ftiff gale of treafon and murder, which preceded our Preacher’s triumph! What muft they have felt, whilft with outward patience and inward indignation they heard of the flaughter of innocent gentlemen in their houfes, that “ the blood fpilled was not the moft pure?” What muft they have felt, when they were befiezed by complaints of diforders which fhook their country to its foundations, at being compelled coolly to tell the complainants, that they were under the protection of the law, and that they would addrefs the king (the captive king) to caufe the laws to be enforced for their protection; when the enflaved minifters of that captive king had formally notified to them, that there were neither law, nor authority, nor power left to protect? What muft they have felt ar being obliged, as a felicitation on the prefent new year, to requeft their captive king to forget the ftormy period of the laft, on account of the great good which 4e was likely to produce to his people; to the complete attainment of which good they adjourned the practical demonftrations
+—Miferable king! miferable Affembly! How mutt that affembly be filently fcandalized with thofe of their members, who would call a day which feemed to blot the fun out of Heaven, “ un beau jour *!” How muft they be inwardly indignant at hearing others, who thought fit to declare to them,
+“© that the veffel of the ftate would fly forward
+“in her courfe towards regeneration with more ** fpeed than ever,” from the ftiff gale of treafon and murder, which preceded our Preacher’s triumph! What muft they have felt, whilft with outward patience and inward indignation they heard of the flaughter of innocent gentlemen in their houfes, that “ the blood fpilled was not the moft pure?” What muft they have felt, when they were befiezed by complaints of diforders which fhook their country to its foundations, at being compelled coolly to tell the complainants, that they were under the protection of the law, and that they would addrefs the king (the captive king) to caufe the laws to be enforced for their protection; when the enflaved minifters of that captive king had formally notified to them, that there were neither law, nor authority, nor power left to protect? What muft they have felt ar being obliged, as a felicitation on the prefent new year, to requeft their captive king to forget the ftormy period of the laft, on account of the great good which 4e was likely to produce to his people; to the complete attainment of which good they adjourned the practical demonftrations
 
 * 6th of Oktober, 1780.
 4 of
@@ -1066,7 +1247,8 @@ Who is it that admires, and from the heart is attached to national reprefentativ
 
 of their loyalty, affuring him of their obedience, when he fhould no longer poffefs any authority to command ?
 
-This addrefs was made with much good-nature and affection, to be fure. But among the revolutions in France, muft be reckoned a confiderable revolution in their ideas of politenefs. In England we are faid to learn manners at fecond-hand from your fide of the water, and that we drefs our behaviour in the frippery of France. If {o, we are ftill in the old cut; and have not fo far conformed to the new Parifian mode of goodbreeding, as to think it quite in the moit refined {train of delicate compliment (whether in condo~ lence or congratulation) to fay, to the moft humi-Jiated creature that crawls upon the earth, that ereat public benefits are derived from the murder of his fervants, the attempted affaffination of himfelf and of his wife, and the mortification, difgrace, and degradation, that he has perfonally fuffered, It is a topic of confolation which our ordinary of Newgate would be too humane to ufe to acriminal at the foot of the gallows. I fhould have thought that the hangman of Paris, now that he is liberalized by the vote of the.
+This addrefs was made with much good-nature and affection, to be fure. But among the revolutions in France, muft be reckoned a confiderable revolution in their ideas of politenefs. In England we are faid to learn manners at fecond-hand from your fide of the water, and that we drefs our behaviour in the frippery of France. If {o, we are ftill in the old cut; and have not fo far conformed to the new Parifian mode of goodbreeding, as to think it quite in the moit refined {train of delicate compliment (whether in condo~ lence or congratulation) to fay, to the moft humi-
+Jiated creature that crawls upon the earth, that ereat public benefits are derived from the murder of his fervants, the attempted affaffination of himfelf and of his wife, and the mortification, difgrace, and degradation, that he has perfonally fuffered, It is a topic of confolation which our ordinary of Newgate would be too humane to ufe to acriminal at the foot of the gallows. I fhould have thought that the hangman of Paris, now that he is liberalized by the vote of the.
 National Affembly, and is allowed his rank and arms in the Herald’s College of the rights of men, would be too generous, too gallant a man, too full of the fenfe of his new dignity, to employ that cutting coniolation to any of the perfons whom the Jeze nation might bring under the adminiftration of his executive powers.
 
 A man is fallen indeed, when he is thus flat-
@@ -1078,7 +1260,8 @@ tered,
 tered, The anodyne draught of oblivion, thus drugged, is well calculated to preferve a galling wakefulnefs, and to feed the living ulcer of a corroding memory. Thus to adminifter the opiate potion of amnefty, powdered with all the ingredienis of fcorn and contempt, is to hold to his lips, infteau of “ the balm of hurt minds,” the cup of human mifery full to the brim, and to force him to drink it to the dregs.
 
 Yielding to reafons, at leaft as forcible as thofe which were fo delicately urged in the compliment on the new year, the king of France will probably endeavour to forget thefe events, and that compliment. But hiftory, who keeps a durable record of all our acts, and exercifes her awful cenfure over the proceedings of all forts of fovereigns, will not forget, either thofe events, or the era of this liberal refinement in the intercourfe of mankind.
-Hiftory will record, that on the morning of the 6th of Odtober 1789, the king and queen of France, after a day of confufion, alarm, difmay, and flaughter, lay down, under the pledged fecurity of public faith, to indulge nature in a few hours of refpite, and troubled melancholy repofe. From this fleep the queen was firft {tartled by the voice of the centinel at her door, who cried out to her, to fave herfelf by flight— that this was the laft proof of fidelity he could give—that they were upon him, and he was dead. Inftantly he was cut down. A band of cruel ruffians and affaffins, reeking with his blood, rufhed into the chamber of the queen, and pierced
+Hiftory will record, that on the morning of the 6th of Odtober 1789, the king and queen of
+France, after a day of confufion, alarm, difmay, and flaughter, lay down, under the pledged fecurity of public faith, to indulge nature in a few hours of refpite, and troubled melancholy repofe. From this fleep the queen was firft {tartled by the voice of the centinel at her door, who cried out to her, to fave herfelf by flight— that this was the laft proof of fidelity he could give—that they were upon him, and he was dead. Inftantly he was cut down. A band of cruel ruffians and affaffins, reeking with his blood, rufhed into the chamber of the queen, and pierced
 
 with
 
@@ -1097,7 +1280,8 @@ miles,
 
 miles, protracted to fix hours, they were, under a guard, compofed of thofe very foldiers who had thus conducted them through this famous triumph, lodged in one of the old palaces of Paris, now converted into a Baftile for kings.
 
-Is this a triumph to be confecrated at altars ? to be commemorated with grateful thankfeiving? to be offered to the divine humanity with fervent prayer and enthufiaftick ejaculation ?—Thefe Theban and Thracian Orgies, acted in France, and applauded only in the Old Jewry, I affure you, kindle prophetic enthufiafm in the minds but of very few people in this kingdom; although a faint and apoftle, who may have revelations of his own, and who has fo completely vanquifhed all the mean fuperftitions of the heart, may incline to think it pious and decorous to compare it with the entrance into the world of the Prince of Peace, proclaimed in an holy temple by a venerable fage, and not long before not worfe announced by the voice of angels to the quiet innocence of fhepherds.
+Is this a triumph to be confecrated at altars ? to be commemorated with grateful thankfeiving? to be offered to the divine humanity with fervent prayer and enthufiaftick ejaculation ?—Thefe Theban and Thracian Orgies, acted in France, and applauded only in the Old Jewry, I affure you, kindle prophetic enthufiafm in the minds but of very few people in this kingdom; although a faint and apoftle, who may have revelations of his own, and who has fo completely vanquifhed all the mean fuperftitions of the heart, may incline to think it pious and decorous to compare it with the entrance into the world of the Prince of
+Peace, proclaimed in an holy temple by a venerable fage, and not long before not worfe announced by the voice of angels to the quiet innocence of fhepherds.
 
 At firft I was at a lofs to account for this fit of unguarded tranfport. I knew, indeed, that the fufferings of monarchs make a delicious repaft to fome fort of palates. There were reflexions which might ferve to keep this appetite within fome bounds of temperance. But when J took one circumftance into my confideration, I was obliged to confefs, that much allowance ought to be made for the Society, and that the temptation was too ftrong for common diferetion; I mean, the circumftance of the Io
 
@@ -1105,7 +1289,9 @@ Peean
 
 (vo)
 
-Peean of the triumph, the animating cry which called “ for ai] the BISHOPS to be hanged on “© the lamp-pofts*,” might well have brought forth a burft of enthufiafm on the forefeen confequences of this happy day. I allow to fo much enthufiafm fome little deviation from prudence. I allow this prophet to break forth into hymns of joy and thankfgiving on an event which appears like the precurfor of the Millenium, and the projected fifth monarchy, in the deftruction of all church eftablifhments. There was, however (as in all human affairs there is) in the midft of this joy fomething to exercife the patience of thefe worthy gentlemen, and to try the long-fuffering of their faith. The actual murder of the king and queen, and their child, was wanting to the other aufpicious circumitances of this “ beautiful day.”
+Peean of the triumph, the animating cry which called “ for ai] the BISHOPS to be hanged on
+“© the lamp-pofts*,” might well have brought forth a burft of enthufiafm on the forefeen confequences of this happy day. I allow to fo much enthufiafm fome little deviation from prudence. I allow this prophet to break forth into hymns of joy and thankfgiving on an event which appears like the precurfor of the Millenium, and the projected fifth monarchy, in the deftruction of all church eftablifhments. There was, however
+(as in all human affairs there is) in the midft of this joy fomething to exercife the patience of thefe worthy gentlemen, and to try the long-fuffering of their faith. The actual murder of the king and queen, and their child, was wanting to the other aufpicious circumitances of this “ beautiful day.”
 The actual murder of the bifhops, though called for by fo many holy ejaculations, was alfo wanting. A groupe of regicide and facrilegious. flaughter, was indeed boldly fketched, but it was only fketched. It unhappily was left unfinifhed, in this great hiftory-piece of the maffacre of innocents. What hardy pencil of a great mafter, from the fchool of the rights of men, will finifh it,-is to be feen hereafter. The age has not yet the compleat benefit of that diffufion of knowledge that has undermined fuperftition and error; and the king of France wants another object or two, to confign to ob-
 
 * Tous les Eveques a la lanterne.
@@ -1125,7 +1311,10 @@ EX TRACT of M.deLally Tollendal’s Second Letter to
 
 a Friend.
 
-Parlons du parti que j’ai pris; il eft bien juftifié dans ma confcience.—Ni cette ville coupable, ni cette affemblée plus coupable encore, ne meritoient que je me juftifie; mais j’ai a coeur que vous, et les perfonnes qui penfent comme vous, ne ‘me condamnent pas.—Ma fanté, je vous jure, me rendoit mes fonétions impoffibles ; mais meme en les mettant de cote il a eté au-deflus de mes forces de fupporter plus long-tems Phorreur que me caufoit ce fang,—ces tétes,—cette reine prefque egorgée—ce roi,—amené e/tlave,—entrant a Paris, au milieu de fes aflaffins, et precedé des tetes de fes malheureux gardes.—Ces perfides janniflaires, ces affaflins, ces femmes cannibales, ce cri de, TOUS LES EVEQUES A LA LANTERWE, dans le moment ou le roi entre fa capitale avee deux eveques de fon confeil dans fa voiture. Un ¢oup de fufl, que jai vu tirer dans un des caroffes de la reine.
+Parlons du parti que j’ai pris; il eft bien juftifié dans ma confcience.—Ni cette ville coupable, ni cette affemblée plus coupable encore, ne meritoient que je me juftifie; mais j’ai a coeur que vous, et les perfonnes qui penfent comme vous, ne
+‘me condamnent pas.—Ma fanté, je vous jure, me rendoit mes fonétions impoffibles ; mais meme en les mettant de cote il a eté au-deflus de mes forces de fupporter plus long-tems
+Phorreur que me caufoit ce fang,—ces tétes,—cette reine prefque egorgée—ce roi,—amené e/tlave,—entrant a Paris, au milieu de fes aflaffins, et precedé des tetes de fes malheureux gardes.—Ces perfides janniflaires, ces affaflins, ces femmes cannibales, ce cri de, TOUS LES EVEQUES A LA
+LANTERWE, dans le moment ou le roi entre fa capitale avee deux eveques de fon confeil dans fa voiture. Un ¢oup de fufl, que jai vu tirer dans un des caroffes de la reine.
 M. Bailley appellant cela un Geax jour. L’affemblée ayant declaré froidement le matin, gu’il n’étoit pas de fa dignité d’aller toute entiere environner Je roi. M. Mirabeau difant impunement dans cette affemblée, que le vaifleau de l’état, loins d’etre arrété dans fa courfe, s’élanteroit avec plus de rapidité que jamais vers fa régénération. M. Barnave, riant avec lui, quand des flots de fang couloient autour de nous.
 
 Le
@@ -1165,7 +1354,9 @@ even
 
 C yee)
 
-even a look that threatened her with infult.—But the age of chivalry is gone,—That of fophifters, ceconomifts, and calculators, has fucceeded ; and the glory of Europe is extinguifhed for ever, Never, never more, fhall we behold that generous loyalty to rank and fex, that proud fubmiffion, that dignified obedience, that fubordination .of the heart, which kept alive, even in fervitude itfelf, the fpirit of an exalted freedom, The unbought grace of life, the cheap defence of nations, the nurfe of manly fentiment and heroic enterprize is'gone! It is gone, that fenfibility of principle, that chaftity of honour, which felt-a ftain like a wound, which infpired courage whilft it mitigated ferocity, which ennobled whatever it touched, and under which vice itfelf loft half its evil, by lofing all its groffnefs.
+even a look that threatened her with infult.—But the age of chivalry is gone,—That of fophifters, ceconomifts, and calculators, has fucceeded ; and the glory of Europe is extinguifhed for ever,
+Never, never more, fhall we behold that generous loyalty to rank and fex, that proud fubmiffion, that dignified obedience, that fubordination .of the heart, which kept alive, even in fervitude itfelf, the fpirit of an exalted freedom,
+The unbought grace of life, the cheap defence of nations, the nurfe of manly fentiment and heroic enterprize is'gone! It is gone, that fenfibility of principle, that chaftity of honour, which felt-a ftain like a wound, which infpired courage whilft it mitigated ferocity, which ennobled whatever it touched, and under which vice itfelf loft half its evil, by lofing all its groffnefs.
 
 This mixed fyftem of opinion and fentiment had its origin in the antient chivalry ; and the principle, though varied in its appearance by the varying ftate of human affairs, fubfifted and influenced through a long fucceffion af generations, even to the time we live in. If it fhould ever be totally extinguifhed, the lofs I fear will be great. It is this which has given its charatter to modern Europe, It is this which has dittinguifhed it under all its forms of government, and diftinguifhed it to its advantage, from the ftates of Afia, and poffibly from thofe ftates which flourifhed in the moft brilliant periods of the antique world. It was this, which, without confounding ranks, had produced a noble equality,
 
@@ -1186,7 +1377,8 @@ ing
 
 ing its fimplicity. The murder of a king, ora queen, or a bifhop, or a father, are only common homicide; and if the people are by any chance, or in any way gainers by it, a fort of homicide much the moft pardonable, and into which we ought not to make too fevere a {crutiny.
 
-On the fcheme of this barbarous philofophy, which is the offspring of cold hearts and muddy underftandings, and which is as void of folid wifdom, as it is deftitute of all tafte and elegance, laws are to be fupported only by their own terrors, and by the concern, which each individual may find in them, from his own private fpeculations, or can {pare to them from his own private interefts, In the groves of their academy, at the end of every vifto, you fee nothing but the gallows. Nothing is left which engages the affections on the part of the commonwealth. On the principles of this mechanic philofophy, our inftitutions can never be embodied, if I may ufe the expreffion, in perfons; fo as to create in us love, veneration, admiration, or attachment. But that fort of reafon which banifhes the affections is incapable of filling their place, Thefe public affections, combined with manners, are required fometimes as fupplements, fometimes as correctives, always as aids to law.
+On the fcheme of this barbarous philofophy, which is the offspring of cold hearts and muddy underftandings, and which is as void of folid wifdom, as it is deftitute of all tafte and elegance, laws are to be fupported only by their own terrors, and by the concern, which each individual may find in them, from his own private fpeculations, or can {pare to them from his own private interefts, In the groves of their academy, at the end of every vifto, you fee nothing but the gallows. Nothing is left which engages the affections on the part of the commonwealth. On the principles of this mechanic philofophy, our inftitutions can never be embodied, if I may ufe the expreffion, in perfons; fo as to create in us love, veneration, admiration, or attachment. But that fort of reafon which banifhes the affections is incapable of filling their place,
+Thefe public affections, combined with manners, are required fometimes as fupplements, fometimes as correctives, always as aids to law.
 The precept given by a wife man, as well as a great critic, for the conftruction of poems, is equally true as to ftates. Nou fatis eff pulchra effe poemata, dulcia funto, ‘There ought to be a fyftem of manners in every nation which a well-
 
 ih formed
@@ -1196,9 +1388,11 @@ ei)
 formed mind would be difpofed to relifh. To
 - make us love our country, our country ought to
 be lovely.
-But power, of fome kind or other, will furvive the fhock in which manners and opinions perifh; and it will find other and worfe means for its f{upport. The ufurpation which, in order to fubvert antient inftitutions, has deftroyed antient principles, will hold power by arts fimilar ‘to thofe by which it has acquired it. When the old feudal and chivalrous fpirit of Fealty, which, by freeing kings from fear, freed both kings and fubjects from the precautions of tyranny, fhall be extinct in the minds of men, plots and affaffinations will be anticipated by preventive murder and preventive confifcation, and that long roll of grim and bloody maxims, which form the political code of all power, not ftanding on its own honour, and the honour of thofe who are to obey it. Kings will be tyrants from policy when fubjects are rebels from principle.
+But power, of fome kind or other, will furvive the fhock in which manners and opinions perifh; and it will find other and worfe means for its f{upport. The ufurpation which, in order to fubvert antient inftitutions, has deftroyed antient principles, will hold power by arts fimilar
+‘to thofe by which it has acquired it. When the old feudal and chivalrous fpirit of Fealty, which, by freeing kings from fear, freed both kings and fubjects from the precautions of tyranny, fhall be extinct in the minds of men, plots and affaffinations will be anticipated by preventive murder and preventive confifcation, and that long roll of grim and bloody maxims, which form the political code of all power, not ftanding on its own honour, and the honour of thofe who are to obey it. Kings will be tyrants from policy when fubjects are rebels from principle.
 
-When antient opinions and rules of life are taken away, the lofs cannot poffibly be eftimated. From that moment we have no compafs to govern us; nor can we know diftinctly to what ‘port we fteer. Europe undoubtedly, taken in a mafs, was in a flourifhing condition the day on which your Revolution was compleated. How much of that profperous ftate was owing to the fpirit of our old manners and opinions Is not eafy to fay; but as fuch caufes cannot be indifferent in their operation, we muft prefume, that, on the
+When antient opinions and rules of life are taken away, the lofs cannot poffibly be eftimated. From that moment we have no compafs to govern us; nor can we know diftinctly to what
+‘port we fteer. Europe undoubtedly, taken in a mafs, was in a flourifhing condition the day on which your Revolution was compleated. How much of that profperous ftate was owing to the fpirit of our old manners and opinions Is not eafy to fay; but as fuch caufes cannot be indifferent in their operation, we muft prefume, that, on the
 
 ‘whole, their operation was beneficial,
 We
@@ -1221,7 +1415,8 @@ Where trade and manufactures are wanting to a people, and the fpirit of nobility
 
 I wifh you may not be going faft, and by the fhorteft cut, to that horrible and difeuftful fituation. Already there appears a poverty of conception, a coarfenefs and vulgarity in all the proceedings of the affembly and of ali their inftructors. Their liberty is not liberal. Their fcience is prefumptuous ignorance. ‘Their humanity is favage and brutal.
 
-It is not clear, whether in England we learned thofe grand and decorous principles,and manners, of which confiderable traces yet remain, from you, or whether you took them from us. But to you, I think, we trace them beft. You feem to me to be—gentis incunabula nofire. France has always more or lefs influenced manners in England; and when your fountain is choaked up and polluted,
+It is not clear, whether in England we learned thofe grand and decorous principles,and manners, of which confiderable traces yet remain, from you, or whether you took them from us. But to you,
+I think, we trace them beft. You feem to me to be—gentis incunabula nofire. France has always more or lefs influenced manners in England; and when your fountain is choaked up and polluted,
 
 the
 
@@ -1232,13 +1427,15 @@ the ftream will not run long, or not run clear with us, or perhaps with any nati
 ~ which have arifen in my mind on occafion of the moft important of all revolutions, which may be dated from that day, I meana revolution in fentiments, manners, and moral opinions. As things now ftand, with every thing refpectable deftroyed without us, and an attempt to deftroy within us every principle of refpe€, one is almoft forced to apologize for harbouring the common feelings of
 men. | 7
 Why do I feel fo differently from the Reverend:
-Dr. Price, and thofe of his lay flock, who will choofe to adopt the fentiments of his difcourfe >— For this plain reafon—becaufe it is xatural I fhould ; becaufe we are fo made as to be affected at fuch fpetacles with melancholy fentiments upon the unftable condition of mortal profperity, and the tremendous uncertainty of human greatnefs; becaufe in thofe natural feelings we learn great leffons; becaufe in events like thefe our paffions inftruct our reafon; becaufe when kings are hurl’d from their thrones by the Supreme Director of this great drama, and: become the objects of infult to the bafe, and of pity to the good, we behold fuch difafters in the moral, as we fhould behold a miracle in the phyfical order of things. We are alarmed into
+Dr. Price, and thofe of his lay flock, who will choofe to adopt the fentiments of his difcourfe >—
+For this plain reafon—becaufe it is xatural I fhould ; becaufe we are fo made as to be affected at fuch fpetacles with melancholy fentiments upon the unftable condition of mortal profperity, and the tremendous uncertainty of human greatnefs; becaufe in thofe natural feelings we learn great leffons; becaufe in events like thefe our paffions inftruct our reafon; becaufe when kings are hurl’d from their thrones by the Supreme Director of this great drama, and: become the objects of infult to the bafe, and of pity to the good, we behold fuch difafters in the moral, as we fhould behold a miracle in the phyfical order of things. We are alarmed into
 
 Y4 reflexion ;
 
 €¢ wea, }
 
-reflexion ; our minds (as it has long fince been obferved) are purified by terror and pity; our weak unthinking pride is humbled, under the difpenfations of a myfterious wifdom.—Some tears might be drawn from me, if fuch a {fpectacle were exhibited on the ftage.. I fhould be truly afhamed of finding in myfelf that fuperficial, theatric fenfe of painted diftrefs, whilft I could exult over it in real life. With fuch a perverted mind, I could never venture to fhew my fate at a tragedy. People would think the tears that Garrick formerly, or that Siddons not long fince, have extorted from me, were the tears of hypocrify; I fhould know them to be the tears of folly.
+reflexion ; our minds (as it has long fince been obferved) are purified by terror and pity; our weak unthinking pride is humbled, under the difpenfations of a myfterious wifdom.—Some tears might be drawn from me, if fuch a {fpectacle were exhibited on the ftage.. I fhould be truly afhamed of finding in myfelf that fuperficial, theatric fenfe of painted diftrefs, whilft I could exult over it in real life. With fuch a perverted mind, I could never venture to fhew my fate at a tragedy. People would think the tears that
+Garrick formerly, or that Siddons not long fince, have extorted from me, were the tears of hypocrify; I fhould know them to be the tears of folly.
 
 Indeed the theatre is a better fchool of moral fentiments than churches, where the feelings of humanity are thus outraged. Poets, who. have to deal with an audience not yet graduated in the fchool of the rights of men, and who mutt apply themfelves to the moral conftitution of the heart, would not dare to produce fuch a triumph as a matter of exultation. There, where men: follow their natural impulfes, they would not bear the odious maxims of a Machiavelian policy, whether applied to the attamment of monarchical or democratic tyranny, ‘They would reject them on the modern, as they once did on the antient {ftage, where they could not bear even the hypothetical propofition of fuch wickednefs in the mouth of a perfonated tyrant, though fuitable to the character he fuftained. No theatric audience in Athens would bear what has been
 
@@ -1246,14 +1443,19 @@ Indeed the theatre is a better fchool of moral fentiments than churches, where t
 
 C cm )
 
-borne, in the midft of the real tragedy of this triumphal day ; a principal actor weighing, as it were in fcales hung in a fhop of horrors,—fo much actual crime againft fo much contingent advantage,—and after putting in and out weights, declaring that the balance was on the fide of the advantages. They would not bear to fee the crimes of new democracy pofted as in a Jedger againft the crimes of old defpotifm, and the book-keepers of politics finding democracy ftill in debt, but by no means unable or unwilling to pay the balance. In the theatre, the firft intuitive glance, without any elaborate procefs of reafoning, would fhew, that this method of poli-_ tical computation, would jultify every extent of crime. They would fee, that on thefe principles, even where the very worft aéts were not perpetrated, it was owing rather to the fortune of the confpirators than to their parfimony in the expenditure of treachery and blood. They would foon fee, that criminal means once tolerated are foon preferred. They prefent a fhorter cut to the object than through the highway of the morai virtues. jusipiae perfidy and murder for public benefit, public benefit would foon become the pretext, and per-_ fidy and murder the end; until rapacity, malice, Sevenge, and fear more dreadful than revenge, ‘could fatiate their infatiable appetites. Such muft be confequences of lofing in the fplen. dour of thefe triumphs of the rights of men, all natural fenfe of wrong and right.
+borne, in the midft of the real tragedy of this triumphal day ; a principal actor weighing, as it were in fcales hung in a fhop of horrors,—fo much actual crime againft fo much contingent advantage,—and after putting in and out weights, declaring that the balance was on the fide of the advantages. They would not bear to fee the crimes of new democracy pofted as in a Jedger againft the crimes of old defpotifm, and the book-keepers of politics finding democracy ftill in debt, but by no means unable or unwilling to pay the balance. In the theatre, the firft intuitive glance, without any elaborate procefs of reafoning, would fhew, that this method of poli-_ tical computation, would jultify every extent of crime. They would fee, that on thefe principles, even where the very worft aéts were not perpetrated, it was owing rather to the fortune of the confpirators than to their parfimony in the expenditure of treachery and blood. They would foon fee, that criminal means once tolerated are foon preferred. They prefent a fhorter cut to the object than through the highway of the morai virtues. jusipiae perfidy and murder for public benefit, public benefit would foon become the pretext, and per-_ fidy and murder the end; until rapacity, malice,
+Sevenge, and fear more dreadful than revenge,
+‘could fatiate their infatiable appetites. Such muft be confequences of lofing in the fplen. dour of thefe triumphs of the rights of men, all natural fenfe of wrong and right.
 
 But the Reverend Pafdr exults in this **leadce ing
 
 ( ia )
 
-‘ing in triumph,” becaufe truly Louis XVIth was ‘an arbitrary monarch ;” that is, in other words, neither more nor lefs, than becaufe he was Louis the XVIth, and becaufe he had the miffortune to be born king of France, with the prerogatives of which, a long line of anceftors, and a long acquiefcence of the people, without any act of his, had put him in poffeffion. A misfortune it has indeed turned out to him, that he was born king of France. But misfortune is not crime, nor is indifcretion always the createft guilt, J fhal) never think that a prince, the acts of whofe whole reign were a feries of conceffions to his fubjeéts, who was willing to relax his authority, to remit his prerogatives, to call his people to a fhare of freedom, not known, perhaps not defired by their anceftors; fuch a prince, though he fhould be fubjeét to the common frailties attached to men and to princes, though he fhould have once thought it neceffary to provide force againft the defperate defigns manifeftly carrying on againi{t his perfon, and the remnants of his authority; though all this fhould be taken into confideration, I fhall be led with great difficulty to think he deferves the cruel and infulting triumph of Paris, and of Dr. Price.
-I tremble for the caufe of liberty, from fuch ‘an example to kings. I tremble for the caufe of humanity, in the unpunifhed outrages of the moft wicked of mankind. But there are fome
+‘ing in triumph,” becaufe truly Louis XVIth was ‘an arbitrary monarch ;” that is, in other words, neither more nor lefs, than becaufe he was
+Louis the XVIth, and becaufe he had the miffortune to be born king of France, with the prerogatives of which, a long line of anceftors, and a long acquiefcence of the people, without any act of his, had put him in poffeffion. A misfortune it has indeed turned out to him, that he was born king of France. But misfortune is not crime, nor is indifcretion always the createft guilt,
+J fhal) never think that a prince, the acts of whofe whole reign were a feries of conceffions to his fubjeéts, who was willing to relax his authority, to remit his prerogatives, to call his people to a fhare of freedom, not known, perhaps not defired by their anceftors; fuch a prince, though he fhould be fubjeét to the common frailties attached to men and to princes, though he fhould have once thought it neceffary to provide force againft the defperate defigns manifeftly carrying on againi{t his perfon, and the remnants of his authority; though all this fhould be taken into confideration, I fhall be led with great difficulty to think he deferves the cruel and infulting triumph of Paris, and of Dr. Price.
+I tremble for the caufe of liberty, from fuch
+‘an example to kings. I tremble for the caufe of humanity, in the unpunifhed outrages of the moft wicked of mankind. But there are fome
 
 people of that low and degenerate fafhion of mind, that they look up with a fort of complacent awe and admiration to kings, who know
 
@@ -1261,17 +1463,20 @@ tO
 
 . ey)
 
-to keep firm in their feat, to hold a ftri& hand over their fubjects, to affert their prerogative, and by the awakened vigilance of a fevere defpotifm, to guard againft the very firft approaches of freedom. Againft fuch as thefe they never elevate their voice. Deferters from principle, Jifted with fortune, they never fee any good in fuffering virtue, nor any crime in profperous ufurpation.
+to keep firm in their feat, to hold a ftri& hand over their fubjects, to affert their prerogative, and by the awakened vigilance of a fevere defpotifm, to guard againft the very firft approaches of freedom. Againft fuch as thefe they never elevate their voice. Deferters from principle,
+Jifted with fortune, they never fee any good in fuffering virtue, nor any crime in profperous ufurpation.
 
 If it could have been made clear to me, that the king and queen of France (thofe I mean who were fuch before the triumph) were inexorable and cruel tyrants, that they had formed a deliberate fcheme for maffacring the National Af fembly (I think I have feen fomething like the
 latter infinuated in certain publications) | fhould
-think their captivity juft. If this be true, much more ought to have been done, but done, in my opinion, in another manner. The punifhment of real tyrants is a noble and awful act of jultice; and it has with truth been faid to be confolatory to the human mind. Butif I were to punifh a wicked king, [fhould regard the dignity in avenging the crime. Juftice is grave and decorous, and in its punifhments rather feems to fubmit to a neceffity, than to make a choice. Had Nero, or Agrippina, or Louis the eleventh, or Charles the ninth, been the fubject; if Charles the twelfth of Sweden, after the murder of Patkul, or his predeceffor Chriftina, after the murder of Monaldefchi, had fallen into your hands, Sir, or into mine, I am fure our conduct would have been different.
+think their captivity juft. If this be true, much more ought to have been done, but done, in my opinion, in another manner. The punifhment of real tyrants is a noble and awful act of jultice; and it has with truth been faid to be confolatory to the human mind. Butif I were to punifh a wicked king, [fhould regard the dignity in avenging the crime. Juftice is grave and decorous, and in its punifhments rather feems to fubmit to a neceffity, than to make a choice. Had Nero, or Agrippina, or Louis the eleventh, or Charles the ninth, been the fubject; if Charles the twelfth of Sweden, after the murder of Patkul, or his predeceffor Chriftina, after the murder of
+Monaldefchi, had fallen into your hands, Sir, or into mine, I am fure our conduct would have been different.
 
 4 if
 
 ( 124 )
 
-If the French King, or King of the French, (or by whatever name he is known ‘in the new vocabulary of your conftitution) has in his own perfon, and that of his queen, really deferved thefe unavowed but unavenged murderous attempts, and thofe fubfequent indignities more eruel than murder, fuch a perfon would ill deferve even that fubordinate executory truft, which I underftand is to be placed in him; nor is he fit to be called chief in a nation which he has outraged and oppreffed. A worfe choice for fuch an office in a new commonwealth, than that of a depofed tyrant, could not poffibly be made. But to degrade and infult a man as the worft of criminals, and afterwards to truft him in your higheft concerns, as a faithful, honeft, and zealous fervant, 1s. not confiftent in reafoning, nor prudent in policy, nor fafe in practice.
+If the French King, or King of the French,
+(or by whatever name he is known ‘in the new vocabulary of your conftitution) has in his own perfon, and that of his queen, really deferved thefe unavowed but unavenged murderous attempts, and thofe fubfequent indignities more eruel than murder, fuch a perfon would ill deferve even that fubordinate executory truft, which I underftand is to be placed in him; nor is he fit to be called chief in a nation which he has outraged and oppreffed. A worfe choice for fuch an office in a new commonwealth, than that of a depofed tyrant, could not poffibly be made. But to degrade and infult a man as the worft of criminals, and afterwards to truft him in your higheft concerns, as a faithful, honeft, and zealous fervant, 1s. not confiftent in reafoning, nor prudent in policy, nor fafe in practice.
 Thofe who could make fuch an appointment muft be guilty of a more flagrant breach of truft than any they have yet committed againit the people. As this is the only crime in which your leading politicians could have acted inconfiftently, I conclude that there is no fort of ground for thefe horrid infinuations. I think no better of all the other calumnies.
 
 In England, we give no credit to them. We are generous enemies: We are faithful allies. We fpurn from us with difguft and indignation the flanders of thofe who bring us their anecdotes with the atteftation of the flower-de—luce on their fhoulder. We have -Lord George Gordon fait in Newgate; and neither his being a public pro-
@@ -1280,7 +1485,8 @@ felyte
 
 C 125°)
 
-felyte to Judaifm, nor his having, in his zeal againft Catholick priefts and all fort of ecclefiaftics, raifed a mob (excufe the term, it is ftill in ufe here) which pulled down all our prifons, have preferved to hima liberty, of which he did not render himfelf worthy by a virtuous ufe of it. We have rebuilt Newgate, and tenanted the manfion. Wehave prifons almoft as ftrong as the Baftile, for thofe who dare to libel rhe queens of France. In this fpirirual retreat, let — the noble hbeller remain. Let him there meditate on his Thalmud, until he learns a conduét more becoming his birth and parts, and not fo difgraceful to the antient religion to which he has become a profelyte; or until fome perfons from your fide of the water, to pleafe your new Hebrew brethren, fhall ranfom him. He may then be enabled to purchafe, with the old hoards of the fynagogue, and a very {mall poundage, on the long compound intereft of the thirty pieces of filver (Dr. Price has fhewn us what miracles compound intereft will perform in 1790 years) the lands which are lately difcovered to have been ufurped by the Gallican church. Send us your popifh Archbifhop of Paris, and we will fend you our proteftant Rabbin. We fhall treat the perfon you fend us in exchange like a genfleman and an honeft man, as he is; but pray Jet him bring with him the fund of his hofpitality, bounty, and charity ; and, depend upon it, we fhall never confifcate a fhilling of that honourable and pious fund, nor think of enriching the treafury with the fpoils of the poor-box.
+felyte to Judaifm, nor his having, in his zeal againft Catholick priefts and all fort of ecclefiaftics, raifed a mob (excufe the term, it is ftill in ufe here) which pulled down all our prifons, have preferved to hima liberty, of which he did not render himfelf worthy by a virtuous ufe of it. We have rebuilt Newgate, and tenanted the manfion. Wehave prifons almoft as ftrong as the Baftile, for thofe who dare to libel rhe queens of France. In this fpirirual retreat, let — the noble hbeller remain. Let him there meditate on his Thalmud, until he learns a conduét more becoming his birth and parts, and not fo difgraceful to the antient religion to which he has become a profelyte; or until fome perfons from your fide of the water, to pleafe your new Hebrew brethren, fhall ranfom him. He may then be enabled to purchafe, with the old hoards of the fynagogue, and a very {mall poundage, on the long compound intereft of the thirty pieces of filver (Dr. Price has fhewn us what miracles compound intereft will perform in 1790 years) the lands which are lately difcovered to have been ufurped by the Gallican church. Send us your popifh Archbifhop of Paris, and we will fend you our proteftant Rabbin. We fhall treat the perfon you fend us in exchange like a genfleman and an honeft man, as he is; but pray
+Jet him bring with him the fund of his hofpitality, bounty, and charity ; and, depend upon it, we fhall never confifcate a fhilling of that honourable and pious fund, nor think of enriching the treafury with the fpoils of the poor-box.
 
 ‘To tell you the truth, my dear Sir, I think the
 
@@ -1288,7 +1494,10 @@ honour
 
 f gob 9
 
-honour of our nation to be fomewhat concerned in the difclaimer of the proceedings of this fociety of the Old Jewry and the London Tavern, Thave no man’s proxy. I fpeak only from myfelf; when I difclaim, as I do with all poffible earneftnefs, all communion with the actors in that triumph, or withtheadmirersof it. When] affertany thing elfe, as concerning the people of England, I fpeak from obfervation not from authority; but I {peak from the experience! have had in a pretty extenfive and mixed communication with the inhabitants of this kingdom, of all defcriptions and ranks, and after a courfe of attentive obfervation, began early in life, and continued for near forty years. I have often been aftonifhed, confidering that we are divided from you but by a flender dyke of about twenty-four miles, and that the mutual intercourfe between the two countries has lately been very great, to find how little you feem to know of us. JI fufpeét that this is owing to your forming a judgment.of this nation from certain publications, which do, very erroneoufly,if they do at all, reprefentthe opinionsand difpofitions generally prevalentin England. The vanity, reftleffnefs, petulance, and fprit of intrigue of feveral petty cabals, who attempt to hide their total want of confequence in buftle and noife, and puffing, and mutual quotation of each other, makes you imagine that our contemptuous neglect of their abilities is a mark of — general acquiefcence in their opinions. No fuch thing, 1 affure you. Becaufe half a dozen
+honour of our nation to be fomewhat concerned in the difclaimer of the proceedings of this fociety of the Old Jewry and the London Tavern,
+Thave no man’s proxy. I fpeak only from myfelf; when I difclaim, as I do with all poffible earneftnefs, all communion with the actors in that triumph, or withtheadmirersof it. When] affertany thing elfe, as concerning the people of England,
+I fpeak from obfervation not from authority; but
+I {peak from the experience! have had in a pretty extenfive and mixed communication with the inhabitants of this kingdom, of all defcriptions and ranks, and after a courfe of attentive obfervation, began early in life, and continued for near forty years. I have often been aftonifhed, confidering that we are divided from you but by a flender dyke of about twenty-four miles, and that the mutual intercourfe between the two countries has lately been very great, to find how little you feem to know of us. JI fufpeét that this is owing to your forming a judgment.of this nation from certain publications, which do, very erroneoufly,if they do at all, reprefentthe opinionsand difpofitions generally prevalentin England. The vanity, reftleffnefs, petulance, and fprit of intrigue of feveral petty cabals, who attempt to hide their total want of confequence in buftle and noife, and puffing, and mutual quotation of each other, makes you imagine that our contemptuous neglect of their abilities is a mark of — general acquiefcence in their opinions. No fuch thing, 1 affure you. Becaufe half a dozen
 
 orafhoppers under a fern make the field ring with
 
@@ -1296,7 +1505,8 @@ orafhoppers under a fern make the field ring with
 
 with their importunate chink, whuft thoufands of great cattle; repofed beneath the fhadow of the Britifh oak, chew the cud and-are filent, pray do not imagine, that thofe.who make the noife are the only inhabitants of the field; that, of courfe, they are many in number; or that, after all, they. are other than the little fhrivelled, meagre, hopping, though loud and troublefome infects of the hour.
 
-I almoft venture to affirm, that not one ina hundred amongft us participates in the * tri-“« umph” of the Revolution Society., If the king and queen of France, and their children, were to fall into our hands by the chance of war, in the moft acrimonious of all hoftilities (I deprecate fuch an event, I deprecate fuch hoftility) they would be treated with another fort of triumphal entry into London. We formerly have had a king of France in that fituation; you have read how he was treated by the victor in the field ; and in what manner he was afterwards received in England. Four hundred years have sone over us; but I believe we are not materially changed fince that period. Thanks to our fullen refiftance to innovation, thanks to the cold fluggifhnefs of our national character, we ftill bear the ftamp of our forefathers. We have not (as I conceive) loft the generofity and dignity of thinking of the fourteenth century; nor as yet have we fubtilized ourfelves into favages.. We are not the converts of Rouffeau; we are not the difciples of Voltaire; Helvetius has made no progrefs amongft us. Atheifts are not our preachers; madmen are not our lawgivers. We
+I almoft venture to affirm, that not one ina hundred amongft us participates in the * tri-
+“« umph” of the Revolution Society., If the king and queen of France, and their children, were to fall into our hands by the chance of war, in the moft acrimonious of all hoftilities (I deprecate fuch an event, I deprecate fuch hoftility) they would be treated with another fort of triumphal entry into London. We formerly have had a king of France in that fituation; you have read how he was treated by the victor in the field ; and in what manner he was afterwards received in England. Four hundred years have sone over us; but I believe we are not materially changed fince that period. Thanks to our fullen refiftance to innovation, thanks to the cold fluggifhnefs of our national character, we ftill bear the ftamp of our forefathers. We have not (as I conceive) loft the generofity and dignity of thinking of the fourteenth century; nor as yet have we fubtilized ourfelves into favages.. We are not the converts of Rouffeau; we are not the difciples of Voltaire; Helvetius has made no progrefs amongft us. Atheifts are not our preachers; madmen are not our lawgivers. We
 
 know
 
@@ -1346,15 +1556,18 @@ I hear it is fometimes given out in France, that what is doing among you is afte
 
 quence fhould ferioufly attempt any thing here in imitation of what has been done with you, the event, I dare venture to prophefy, will be, that, with fome trouble to their country, they will foon accomplifh their own deftruction. This people refufed to change their law in remote ages, from refpect to the infallibility of popes; and they will not now alter it from a pious implicit faith in the dogmatifm of philofophers; though the former was armed with the anathema and crufade, and though the latter Should aét with the libel and the lamp-_ iron.
 
-Formerly your affairs were your own concern only. We felt for them as men; but we kept aloof from them, becawie we were not citizens of France. But when we fee the model held up to ourfelves, we muft feel as Englifhmen, and feeling, we muft provide as Englifhmen. Your affairs, in fpite of us, are made a part of our intereft ; fo far at leaft as to keep at a diftance your panacea, or — your plague. If it be a panacea, we do not want it. We know the confequences of unneceflary phyfic. If it be a plague; it is fuch a plague, that , the precautions of the moft fevere quarantine ought to be eftablifhed againtt it.
+Formerly your affairs were your own concern only. We felt for them as men; but we kept aloof from them, becawie we were not citizens of
+France. But when we fee the model held up to ourfelves, we muft feel as Englifhmen, and feeling, we muft provide as Englifhmen. Your affairs, in fpite of us, are made a part of our intereft ; fo far at leaft as to keep at a diftance your panacea, or — your plague. If it be a panacea, we do not want it. We know the confequences of unneceflary phyfic. If it be a plague; it is fuch a plague, that , the precautions of the moft fevere quarantine ought to be eftablifhed againtt it.
 
-I hear on all hands that a cabal, calling itfelf philofophic, receives the glory of. many of the late proceedings; and that their opinions and Syftems are the true actuating {pirit of the whole of them. I have heard of no party in England, literary or political, at any time, known ee fuch a defcription. It is not with you compofed of chofe men, 1s it? whom the vulgar, in their blunt,
+I hear on all hands that a cabal, calling itfelf philofophic, receives the glory of. many of the late proceedings; and that their opinions and
+Syftems are the true actuating {pirit of the whole of them. I have heard of no party in England, literary or political, at any time, known ee fuch a defcription. It is not with you compofed of chofe men, 1s it? whom the vulgar, in their blunt,
 
 homely
 
 C. iaa i)
 
-homely ftyle, commonly call Atheifts and Infidels? If ic be, I admic that we too have had writers of that defcription, who made fome noite in their day. At prefent they repofe in Jafting oblivion. Who, born within the laft forty years, has read one word of Collins, and Toland, and Tindal, and Chubb, and Morgan, and that whole race who called themfelves Freethinkers ?
+homely ftyle, commonly call Atheifts and Infidels? If ic be, I admic that we too have had writers of that defcription, who made fome noite in their day. At prefent they repofe in Jafting oblivion. Who, born within the laft forty years, has read one word of Collins, and Toland, and
+Tindal, and Chubb, and Morgan, and that whole race who called themfelves Freethinkers ?
 Who now reads Bolingbroke? Who ever read him through? Aik the bookfellers of London what is become of all thefe lights of the world.
 In as few years their few fucceffors will go to the family vault of “all the Capulets.” But whatever they were, or are, with us, they were and are wholly unconnected individuals. With us they kept the common nature of their kind, and were not gregarious. ‘They never acted in corps, nor were known as a faction in the ftate, nor prefumed to influence, in that name or character, or for the purpofes of fuch a faction, on any of our public concerns. Whether they ought fo to exift, and fo be permitted to ad, is - another queftion. As fuch cabals have not ex~ ifted in.England, fo neither has the fpirit of them had any influence in eftablifhing the original frame of our conftitution, or in any one of the feveral reparations and improvements it has undergone. The whole has been done under the aufpices, and is confirmed by the fanétions of religion and pietv. The whole has emanated from the fimplicity of our national character, and from a fort of native plainnefs and diretne!s of underftanding, which for a long time charac-
 
@@ -1364,7 +1577,9 @@ t. 134 9
 
 terized thofe men who have fucceffively obtained authority amoneft us. This difpofition ftill remains, at leaft in the great body of the people.
 
-We know, and what is better we feel inwardly, that religion is the bafis of civil fociety, and the fource of all good and of all comfort*, In England we are fo convinced of this, that there is no ruft of fuperftition, with which the accumulated abfurdity of the human mind might have crufted it over in the:courfe of ages, that ninety-nine in an hundred of the people of Eng-Jand would not prefer to impiety. We hall never be fuch. fools as to call in an enemy to the fubftance of any fyftem to remove its corruptions, to fupply its defeéts, or to perfect its con-{truction, If our religious tenets fhould ever want a further elucidation, we fhall not call on atheifm to explainthem. We fhall not light up our temple from that unhallowed fire. It will be illuminated with other lights. It will be perfumed with other incenfe, than the infectious ftuff which
+We know, and what is better we feel inwardly, that religion is the bafis of civil fociety, and the fource of all good and of all comfort*,
+In England we are fo convinced of this, that there is no ruft of fuperftition, with which the accumulated abfurdity of the human mind might have crufted it over in the:courfe of ages, that ninety-nine in an hundred of the people of Eng-
+Jand would not prefer to impiety. We hall never be fuch. fools as to call in an enemy to the fubftance of any fyftem to remove its corruptions, to fupply its defeéts, or to perfect its con-{truction, If our religious tenets fhould ever want a further elucidation, we fhall not call on atheifm to explainthem. We fhall not light up our temple from that unhallowed fire. It will be illuminated with other lights. It will be perfumed with other incenfe, than the infectious ftuff which
 - 4s imported by the fmugglers of adulterated meta-
 phyfics. .If our ecclefiaftical eftablifhment fhould want a revifion, it Is mot avarice or rapacity, public or private, that we fhall employ for the audit, or receipt, or application of its confecrated revenue.—Violently condemning neither
 
@@ -1380,7 +1595,8 @@ We know, and it is our pride to know, that man is by his conftitution a religiou
 
 For that reafon, before we take from our eftablifhment the natural human means of eftimation, and give it up to contempt, as you have done, and in doing it have incurred the penalties you well deferve to fuffer, we defire that fome other may be prefented to us in the place of it. We fhall then form our judgment.
 
-_ On thetfe ideas, inftead _ of quarrelling with eftablifhments, as fome do, who have made a _ philofophy anda religion of their hoftility to fuch inftitutions, we cleave clofely to them. We are refolved to keep an eftablifhed church, an K 4 eftablifhed
+_ On thetfe ideas, inftead _ of quarrelling with eftablifhments, as fome do, who have made a _ philofophy anda religion of their hoftility to fuch inftitutions, we cleave clofely to them. We are refolved to keep an eftablifhed church, an
+K 4 eftablifhed
 
 ( rf 2
 
@@ -1414,7 +1630,8 @@ This principle ought even to be more ftrongly impreffed upon the minds of thofe 
 Such perfons, however elevated by flattery, arrogance, and felf-opinion, mutt be fenfible that, whether covered or not by pofitive law, in fome way or other they are accountable even here for the abufe of their truft. If they are not cut off by a rebellion of their people, they may be ftrangled by the very Janiffaries kept for their fecurity againft all other rebellion. Thus we have feen the king of France fold by his foldiers for an encreafe of pay. But where popular authority is abfolute and unreftrained, the people have an infinitely greater, becaufe a far better founded confidence in’ their own power. They are thenmfelves, in a great meafure,
 
 C “eg 2) fure, their own inftruments. They are nearer to their objects. Befides, they are lefs under refponfibility to one of the preateft controlling powers on earth, the fenfe of fame and eftimamation. The fhare of infamy that is likely to fall to the lot of each individual in public aéts, is fmall indeed; the operation of opinion being in the inverfe' ratio to the number of thofe who abufe power. Their own approbation of their own aéts has to them the appearance of a public judement in their favour. A perfect democracy is therefore the moft fhamelefs thing in the world.
-As it is the moft fhamelefs, it is alfo the moft fearlefs, No man apprehends in his perfon he can be made fubjeé&t to punifhment. Certainly the people at large never ought: for as all punifhments are for example towards the confervation of the people at large, the people at large can never become the fubject of punifhment by any human hand*. It is therefore of infinite ‘importance that they fhould not be fuffered to imagine that their will, any more than that of kings, is the ftandard of right and wrong.
+As it is the moft fhamelefs, it is alfo the moft fearlefs, No man apprehends in his perfon he can be made fubjeé&t to punifhment. Certainly the people at large never ought: for as all punifhments are for example towards the confervation of the people at large, the people at large can never become the fubject of punifhment by any human hand*. It is therefore of infinite
+‘importance that they fhould not be fuffered to imagine that their will, any more than that of kings, is the ftandard of right and wrong.
 “They ought to be perfuaded that they are full as little entitled, and far lefs qualified, with fafety to themfelves, to ufe any arbitrary power whatfoever ; that therefore they are not, under a falfe fhew of liberty, but, in truth, to exercife an unnatural inverted domination, tyrannically to exact, from thofe who officiate in the ftate, not an entire devotion to their intereft, which is their right,
 
 * Quicquid multis peccatur inultum.
@@ -1441,8 +1658,11 @@ And firft of all the fcience of jurifprudence, the pride of the human intelle&, 
 
 Perfonal
 
-GC, 4a? 9 Perfofial feif-fufficiency and arrogance (the certain attendants upon all thofe who have never experienced a wifdom greater than their own) would ufurp the tribunal. Of courfe, no certain laws, eftablifhing invariable grounds of hope and fear, would keep the actions of men in a certain courfe, or direct them to a certain end, Nothing ftable in the modes of holding property, or exercifing function, could form a folid ground on which any parent could {fpeculate in the education of his offspring, or in a_ choice for their future eftablifhment in the wotld. No principles would be early worked into the habits;
-As foon as the moft able inftruétor had completed his laborious courfe of inftitution, inftead of fending forth his pupil, accomplifhed in a virtuous difcipline, fitted to procure him atten- ’ tion and refpect, in his place in fociety, he would find every thing altered; and that he had turned out a poor creature to the contempt and derifion of the world, ignorant of the true grounds of eftimation. Who would infure a tender and delicate fenfe. of honour to beat almoft with the _firft pulfes of the heart, when no man could know -what would be the teft of honour in a Nation, continually varying the ftandard of its coin? No part of life would retain its aequifitions.
+GC, 4a? 9
+Perfofial feif-fufficiency and arrogance (the certain attendants upon all thofe who have never experienced a wifdom greater than their own) would ufurp the tribunal. Of courfe, no certain laws, eftablifhing invariable grounds of hope and fear, would keep the actions of men in a certain courfe, or direct them to a certain end,
+Nothing ftable in the modes of holding property, or exercifing function, could form a folid ground on which any parent could {fpeculate in the education of his offspring, or in a_ choice for their future eftablifhment in the wotld. No principles would be early worked into the habits;
+As foon as the moft able inftruétor had completed his laborious courfe of inftitution, inftead of fending forth his pupil, accomplifhed in a virtuous difcipline, fitted to procure him atten- ’ tion and refpect, in his place in fociety, he would find every thing altered; and that he had turned out a poor creature to the contempt and derifion of the world, ignorant of the true grounds of eftimation. Who would infure a tender and delicate fenfe. of honour to beat almoft with the _firft pulfes of the heart, when no man could know -what would be the teft of honour in a
+Nation, continually varying the ftandard of its coin? No part of life would retain its aequifitions.
 Barbarifm with regard to fcience and literature; unfkilfulnefs with regard to arts and manufactures, would infallibly fucceed to the want of @ fteady education and fettled principle ; and thus the commonwealth itfelf would, in a few gengratlons, crumble. away, be difeonneted into the 3 duft
 
 a)
@@ -1457,7 +1677,8 @@ ends
 
 ( 144 )
 
-ends of fuch a partnerfhip cannot be obtained in many generations, it becomes a partnerfhip not only between thofe who are living, but between thofe who are living, thofe who are dead, and thofe -who are to be born. Each ‘eontract of each particular ftate is but a claufe in the great primeval contract of eternal fociety, linking the lower with the higher natures, connecting the vifible and invifible world, according to a fixed compact fanctioned by the -Inviolable oath which holds all phyfical and all moral natures, each in their appointed place.
+ends of fuch a partnerfhip cannot be obtained in many generations, it becomes a partnerfhip not only between thofe who are living, but between thofe who are living, thofe who are dead, and thofe -who are to be born. Each
+‘eontract of each particular ftate is but a claufe in the great primeval contract of eternal fociety, linking the lower with the higher natures, connecting the vifible and invifible world, according to a fixed compact fanctioned by the -Inviolable oath which holds all phyfical and all moral natures, each in their appointed place.
 This law is not fubjeét to the will of thofe, who by an obligation above them, and infinitely fuperior, are bound to fubmit their will to that law. The municipal corporations of that univerfal kingdom are not morally at liberty at their pleafure, and on their fpeculations of a contingent improvement, wholly to feparate and tear afunder the bands of their fubordinate community, and to diffolve it into an unfocial, uncivil, unconnected chaos of elementary principles. It is the firft and fupreme neceffity only, a neceffity that is not chofen but choofes, a neceflity paramount to deliberation, that admits no difcuffion, and demands no evidence, which alone can juftify a refort to anarchy.
 This neceffity is no exception to the rule; becaufe this neceffity itfelf is a part too of that moral and phyfical difpofition of things to which man muft be obedient by confent or force ; -but if that which is only fubmiffion to neceffity
 
@@ -1465,8 +1686,12 @@ fhould be made the objeét of choice, the law is 5 broken,
 
 G. BHgty ) broken, nature is difobeyed, and the rebellious are outlawed, caft forth, and exiled, from this world of reafon, and order, and peace, and virtue, and fruitful penitence, into the antagonift world of madnefs, difcord, vice, confufion, and unavailing forrow.
 
-Thefe, my dear Sir, are, were, and I think long will be the fentiments of not the leaft learned and reflecting part of thiskingdom. They who are in-‘cluded in this defcription, form their opinions on fuch grounds as fuch perfons ought to form them.
-The lefs enquiring receive them from an authority which thofe whom Providence dooms to live on truft need not be afhamed to rely on. Theie two forts of men move in the fame direction, tho’ in a different place. They both move with the order of the univerfe. They all know or feel this great antient truth: © Quod illi principi et “‘ prepotentt Deo qui omnem hunc mundum “ reoit, nihil eorum que quidem fiant in “‘ terris acceptius quam concilia et cztus ho-«minum jure fociati qua civitates appellantur.”
+Thefe, my dear Sir, are, were, and I think long will be the fentiments of not the leaft learned and reflecting part of thiskingdom. They who are in-
+‘cluded in this defcription, form their opinions on fuch grounds as fuch perfons ought to form them.
+The lefs enquiring receive them from an authority which thofe whom Providence dooms to live on truft need not be afhamed to rely on. Theie two forts of men move in the fame direction, tho’ in a different place. They both move with the order of the univerfe. They all know or feel this great antient truth: © Quod illi principi et
+“‘ prepotentt Deo qui omnem hunc mundum
+“ reoit, nihil eorum que quidem fiant in
+“‘ terris acceptius quam concilia et cztus ho-«minum jure fociati qua civitates appellantur.”
 They take this tenet of the head and heart, not from the great name which it immediately bears, nor from the greater from whence it is derived ; but from that which alone can give true weight and fanétion to any learned opinion, the common nature and common relation of men. Perfuaded that all things ought to be done with reference, and referring all to the point of reference to which all fhould be directed, they think themfelves bound, not only as individuals in the fanctuary of the heart, or as congregated in that
 
 L perfonal
@@ -1490,7 +1715,8 @@ This principle runs through the whole fyftem of their polity. They do not confid
 
 is 2 commodation ;
 
-(148) } commodation ; what they may either keep up or lay afide, according to their temporary ideas of convenience. They confider it as the foundation ‘of their whole conftitution, with which, and with every part of which, it holds an indiffoluble union. Church and ftate are ideas infeparable in their minds, and fcarcely is the one ever mentioned without mentioning the other.
+(148) } commodation ; what they may either keep up or lay afide, according to their temporary ideas of convenience. They confider it as the foundation
+‘of their whole conftitution, with which, and with every part of which, it holds an indiffoluble union. Church and ftate are ideas infeparable in their minds, and fcarcely is the one ever mentioned without mentioning the other.
 
 Our education is fo formed as to confirm and fix this impreffion. Our education is in a manner wholly in the hands of ecclefiaftics, and in all ftages from infancy to manhood. Even when our youth, leaving fchools and univerfities, enter that moft important period of life which begins to link experience and ftudy together, and when with that view they vifit other countries, inftead of old domeftics whom we have feen as governors to principal men from other parts, threefourths of thofe who go abroad with our young nobility and gentlemen are ecclefiaftics ; not as auftere mafters, nor as mere followers; but as friends and companions of a graver character, and not feldom perfons as well born as themfelves.
 With them, as relations, they moft commonly keep up a clofe connexion through life. By this connexion we conceive that we attach our gentlemen to the church; and we liberalize the church by an intercourle with the leading characters of the
@@ -1521,7 +1747,8 @@ keep
 
 C 4?
 keep the vulgar in obedience, they apprehend that by fuch a conduct they would defeat the politic purpofe they have in view. They would find it difficult to make others to believe in a fyftem to which they manifeftly gave no credit themfelves. ‘The Chriftian ftatefmen of this land would indeed firft provide for the multitude; becaufe it is the multitude; and is therefore, as fuch, the firft obje€t in the ecclefiaftical inftitution, and in all inftitutions. They have been taught, that the circumftance of the gofpel’s being preached to the poor, was one of the great tefts of its true miffion, They think, therefore, that thofe do not believe it, who do not take care it fhould be preached to the poor.
-But as they know that charity is not confined to any one defcription, but ought to apply itfelf to all men who have wants, they are not deprived of a due and anxious {fenfation of pity to the diftreffes of the miferable great. They are not repelled through a faftidious delicacy, at the ftench of their arrogance and prefumption, from a medicinal attention to their mental blotches “and running fores. They are fenfible, that religious inftruétion is of more confequence to them than to any others; from the greatnefs of the temptation to which they are expofed; from the important confequences that attend their faults ; from the contagion of their ill example ; from the neceffity af bowing down the ftubbern neck of their pride and ambition to the yoke of moderation and virtue; from a confideration of the fat ftupidiry and grofs ignorance concerning
+But as they know that charity is not confined to any one defcription, but ought to apply itfelf to all men who have wants, they are not deprived of a due and anxious {fenfation of pity to the diftreffes of the miferable great. They are not repelled through a faftidious delicacy, at the ftench of their arrogance and prefumption, from a medicinal attention to their mental blotches
+“and running fores. They are fenfible, that religious inftruétion is of more confequence to them than to any others; from the greatnefs of the temptation to which they are expofed; from the important confequences that attend their faults ; from the contagion of their ill example ; from the neceffity af bowing down the ftubbern neck of their pride and ambition to the yoke of moderation and virtue; from a confideration of the fat ftupidiry and grofs ignorance concerning
 
 ti 4 what
 
@@ -1542,7 +1769,8 @@ The people of England will fhew to the haughty potentates
 
 ( age)
 
-potentates of the world, and to their taiking fophifters, that a free, a generous, an informed nation, honours the high magiftates of its church; that it will not fuffer the infolence of wealth and titles, or any other fpecies of proud pretenfion, to look down with feorn upon what they look up to with reverence; nor prefume to trample on that acquired perfonal nobility, which they intend always to be, and which often is the fruit, not the reward, (for what can be the reward?) of learning, piety, and virtue. They can fee, without pain or grudging, an Archbifhop precede a Duke. They can fee a Bifhop of Durham, or a Bifhop of Winchefter, in poffeffion of ten thoufand pounds a year; and cannot conceive why it is in worfe hands than eftates to the hike amount in the hands of this Earl, or that Squire; although it may be true, that fo many dogs and horfes are not kept by the former, and fed with the victuals which ought to nourifh the children of the people. It is true, the whole church revenue is not always employed, and to every fhilling, in charity; nor perhaps ought it; but fomething is generally fo employed. It is better to cherifh virtue and humanity, by leaving much to free will, even with fome lofs to the objec, than to attempt to make men mere machines and inftruments of a political benevolence. The world on_ the whole will gain by a liberty, without which virtue cannot exit.
+potentates of the world, and to their taiking fophifters, that a free, a generous, an informed nation, honours the high magiftates of its church; that it will not fuffer the infolence of wealth and titles, or any other fpecies of proud pretenfion, to look down with feorn upon what they look up to with reverence; nor prefume to trample on that acquired perfonal nobility, which they intend always to be, and which often is the fruit, not the reward, (for what can be the reward?) of learning, piety, and virtue. They can fee, without pain or grudging, an Archbifhop precede a Duke. They can fee a Bifhop of Durham, or a Bifhop of Winchefter, in poffeffion of ten thoufand pounds a year; and cannot conceive why it is in worfe hands than eftates to the hike amount in the hands of this Earl, or that
+Squire; although it may be true, that fo many dogs and horfes are not kept by the former, and fed with the victuals which ought to nourifh the children of the people. It is true, the whole church revenue is not always employed, and to every fhilling, in charity; nor perhaps ought it; but fomething is generally fo employed. It is better to cherifh virtue and humanity, by leaving much to free will, even with fome lofs to the objec, than to attempt to make men mere machines and inftruments of a political benevolence. The world on_ the whole will gain by a liberty, without which virtue cannot exit.
 When once the commonwealth has eftablifhed y the
 
 C &)
@@ -1560,7 +1788,8 @@ t. 1507 9
 cheats and deceivers, when we fee them throwing their own goods into common, and fubmitting their own perfons to the auftere difci-- pline of the early church, 7
 
 With thefe ideas rooted in their minds, the - commons of Great Britain, in the national emergencies, will never feek their refource from the confifcation of the eftates of the church and poor.
-Sacrilege and profcription are not among the ways and means in our committee of fupply. The Jews in Change Alley have not yet dared to: hint their hopes of a mortgage on the revenues beloneine tothe fee” of vCatterbury. "Tam Met afraid that I fhall be difavowed, when I affure you that there’ is’ not oe public man in this kingdom, whom you would wifh to quote; no not one of any party or defcription, who does / not reprobate the difhonett, perfidious, and cruel confifcation which the national affembly has been compelled to make of that property which it was their firft duty to protect.
+Sacrilege and profcription are not among the ways and means in our committee of fupply. The
+Jews in Change Alley have not yet dared to: hint their hopes of a mortgage on the revenues beloneine tothe fee” of vCatterbury. "Tam Met afraid that I fhall be difavowed, when I affure you that there’ is’ not oe public man in this kingdom, whom you would wifh to quote; no not one of any party or defcription, who does / not reprobate the difhonett, perfidious, and cruel confifcation which the national affembly has been compelled to make of that property which it was their firft duty to protect.
 
 It is with the exultation of a little natural pride I tell you, that thofe amongft us who have wifhed to pledge the focieties of Paris in the cup of their abominations, have been difappointed. The robbery of your church has proved a fecurity to the poffeffions of ours. Tt has roufed the people.’ They fee with horror and alarm that enormous and fhamelefs act of profeription. It has opened, and will more and more open their eyes upon the felfifth enlargement of mind, and the narrow liberality of fen-
 
@@ -1568,7 +1797,8 @@ It is with the exultation of a little natural pride I tell you, that thofe among
 
 ( #57) ~timent of infidious men, which commencing in clofe hypocrify and fraud have ended in open
 
-violence and rapine. At home we behold fimi-Jar beginnings. We are on our guard againft fimilar conclufions.
+violence and rapine. At home we behold fimi-
+Jar beginnings. We are on our guard againft fimilar conclufions.
 
 I hope we fhall never be fo totally loft to all fenfe of the duties impofed upon us by the law
 
@@ -1603,13 +1833,15 @@ You do not imagine, fir, that Iam going to compliment this miferable diftinétio
 under our eyes? fhall we not ufe the fame liberty that they do, when we can ufe it with the fame fafety? when to fpeak honeft truth only requires a contempt of the cpinions of thofe whofe actions we abhor =
 
 _ This outrage on all the rights of property was at firft covered with what, on the fyftem of their conduct, was the moft aftonifhing of all pretexts—a regard to national faith. ‘The enemies to property at firft pretended a moft tender, delicate, and fcrupulous anxiety for keeping the king’s engagements with the public creditor.
-Thefe profeffors of the rights of men are fo bufy in teaching others, that they have not Jeifure to learn any thing themifelves; otherwife they would have known that it is to the property of the citizen, and not to the demands of the creditor of the ftate, that the firft and original faith of civil fociety is pledged. The claim of the citizen is prior in time, paramount in title, fuperior in equity. The fortunes of individuals, whether poffeffed by acquifition, or by defcent, or in virtue of a participation in the goods of fome. community, were no part of the creditor’s fecuritys exprefled or implied. They never fo much as entered into his head when he made his bargain. He well knew that the public, whether reprefented by a monarch, or. by a fenate, can pledge nothing but the public eftate; and it can have no public eftate, except in what it derives from a juft and proportioned impofition upon the. citizens at large. ‘This was en-
+Thefe profeffors of the rights of men are fo bufy in teaching others, that they have not
+Jeifure to learn any thing themifelves; otherwife they would have known that it is to the property of the citizen, and not to the demands of the creditor of the ftate, that the firft and original faith of civil fociety is pledged. The claim of the citizen is prior in time, paramount in title, fuperior in equity. The fortunes of individuals, whether poffeffed by acquifition, or by defcent, or in virtue of a participation in the goods of fome. community, were no part of the creditor’s fecuritys exprefled or implied. They never fo much as entered into his head when he made his bargain. He well knew that the public, whether reprefented by a monarch, or. by a fenate, can pledge nothing but the public eftate; and it can have no public eftate, except in what it derives from a juft and proportioned impofition upon the. citizens at large. ‘This was en-
 
 gaged,
 
 [eo gaged, and nothing elfe could be engaged to the public creditor. No man can mortgage his injuftice as a pawn for his fidelity.
 
-It is impoflible to avoid fome obfervation on the contradictions caufed by the extreme rigour and the extreme laxity of the new public faith, which influenced in this tranfaction, and which influenced not according to the nature of the obligation, but to the defcription of the perfons to whom it was engaged. No atts of the old government of the kings of France are held valid in the National Affembly, except its pecuniary engagements; atts of all others of the moft ambiguous legality. The reft of the acts of that royal government are confidered in fo odious a light, that to have a claim under its authority is looked on as a fort of crime. A penfion, given as a reward for fervice to the {tate, is. furely as good a ground of property as any fecurity for money advanced tothe ftate. It is a better ; for money is paid, and well paid, to obtain that fervice. We have however feen multitudes of people under this defcription in France, who never had been deprived of their allowances by the moft arbitrary minifters, in the moft arbitrary times, by this affembly of the rights of men, robbed without mercy. They were told, in anfwer to their claim to the bread earned with their blood, that their fervices had not been rendered to the country that now -exifts.
+It is impoflible to avoid fome obfervation on the contradictions caufed by the extreme rigour and the extreme laxity of the new public faith, which influenced in this tranfaction, and which influenced not according to the nature of the obligation, but to the defcription of the perfons to whom it was engaged. No atts of the old government of the kings of France are held valid in the National Affembly, except its pecuniary engagements; atts of all others of the moft ambiguous legality. The reft of the acts of that royal government are confidered in fo odious a light, that to have a claim under its authority is looked on as a fort of crime. A penfion, given as a reward for fervice to the {tate, is. furely as good a ground of property as any fecurity for money advanced tothe ftate. It is a better ; for money is paid, and well paid, to obtain that fervice. We have however feen multitudes of people under this defcription in
+France, who never had been deprived of their allowances by the moft arbitrary minifters, in the moft arbitrary times, by this affembly of the rights of men, robbed without mercy. They were told, in anfwer to their claim to the bread earned with their blood, that their fervices had not been rendered to the country that now -exifts.
 
 This laxity of public faith is not confined to thofe unfortunate perfons. The aflembly, with
 
@@ -1622,7 +1854,8 @@ internal, |
 It is not eafy to conceive upon what rational principle the royal government fhould not, of the two, rather have pofieffed the power of rewarding fervice, and making treaties, in virtue of its prerogative, than that of pledging to creditors the revenue of .the ftate actual and poffible.
 The treafure of the nation, of all things, has been the leaft allowed to the prerogative of the.
 “king of France, or to the prerogative of any king in Europe. To mortgage the public revenue implies the fovereign dominion, in the fulleft fenfe, over the public purfe. It eces far beyond the truft even of a temporary and occafional taxation.
-The ats however of that dangerous power (the diftinctives mark of a boundlefs defpotifm) have: been alone held facred, Whence arofe this preference given by a democratic affembly to a body of property deriving its title from the moft critical and obnoxious of all the exertions of: monarchical authority ? Reafon can furnifh nothing. to reconcile inconfiftency ; nor can partial favour be accounted for upon equitable principles. But the contradiction and partiality’ ‘which admit no juftification, are not the lefs
+The ats however of that dangerous power (the diftinctives mark of a boundlefs defpotifm) have: been alone held facred, Whence arofe this preference given by a democratic affembly to a body of property deriving its title from the moft critical and obnoxious of all the exertions of: monarchical authority ? Reafon can furnifh nothing. to reconcile inconfiftency ; nor can partial favour be accounted for upon equitable principles. But the contradiction and partiality’
+‘which admit no juftification, are not the lefs
 | without
 
 oe)
@@ -1630,7 +1863,8 @@ oe)
 without an adequate caufe; and that caufe I do not think it difficult to difcover.
 
 By the vaft debt of France a great monied intereft had infenfibly grown up, and with it a great power. By the ancient ufages which prevailed in that kingdom, the general circulation of property, and in particular the mutual convertibility of land into money, and of money into land, had always been a matter of difficulty.
-Family fettlements, rather more genefal and more ftrict than they are in England, the jus retraéius, the great mafs of landed property held by the crown, and by a maxim of the French law held unalienably, the vaft eftates of the ecclefiaftic corporations,—all thefe had kept the landed and monied interefts more feparated in France, lefs mifcible, and the owners of the two diftin& fpecies of property not fo well difpofed to each other as they are in this country.
+Family fettlements, rather more genefal and more ftrict than they are in England, the jus retraéius, the great mafs of landed property held by the crown, and by a maxim of the French law held unalienably, the vaft eftates of the ecclefiaftic corporations,—all thefe had kept the landed and monied interefts more feparated in
+France, lefs mifcible, and the owners of the two diftin& fpecies of property not fo well difpofed to each other as they are in this country.
 
 The monied property was long looked on with rather an evil eye by the people. They faw it connected with their diftreffes, and aggravating them. Jt was no lefs envied by the old landed interefts, partly for the fame reafons that rendered it obnoxious to the people, but much more fo as it eclipfed, by the fpiendour of an oftentatious luxury, the unendowed pedigrees and naked titles of feveral among the nobility. Even when the nobility, which re-
 
@@ -1650,7 +1884,9 @@ Along
 Y Oe)
 
 Along with the monied intereft, a new defcription of men had grown up, with whom that interett foon formed a clofe and marked unton ;
-I mean the political Men of Letters. Men of Letters, fond of diftinguifhing themfelves, are rarely averfe to innovation. Since the decline of the life and greatnefs of Lewis the XIVth, they were not fo much cultivated either by him, or by the regent, or the fucceffors to the crown; nor were they engaged to the court by favours and emoluments fo fyftematically as during the f{plendid period of that oftentatious and not impolitic reign. What they loft in the old court protection they endeavoured to make up by joining in a fort of incorporation of their own; to which the two academies of France, and afterwards the vaft undertaking of the Encyclopedia, carried on bya fociety of thefe gentlemen, did not a Jittle contribute.
+I mean the political Men of Letters. Men of
+Letters, fond of diftinguifhing themfelves, are rarely averfe to innovation. Since the decline of the life and greatnefs of Lewis the XIVth, they were not fo much cultivated either by him, or by the regent, or the fucceffors to the crown; nor were they engaged to the court by favours and emoluments fo fyftematically as during the f{plendid period of that oftentatious and not impolitic reign. What they loft in the old court protection they endeavoured to make up by joining in a fort of incorporation of their own; to which the two academies of France, and afterwards the vaft undertaking of the Encyclopedia, carried on bya fociety of thefe gentlemen, did not a
+Jittle contribute.
 
 The literary cabal had fome years ago for:ned fomething like a regular plan for the deftruction of the Chriftian religion. This obje& they purfued with a degree of zeal which hitherto had been difcovered only in the propagators of fome fyitem of piety. They were poffeffed with a fpirit of profelytifm in the moft fanatical degree ; and from thence, by an eafy progrefs, with the fpirit of perfecution according to their means.
 What was not to be done towards their great end by any direct or immediate a&t, might be wrought by a longer procefs through the medium of opinion. To command that opinion, the firft ftep is to eftablifh a dominion over thofe who direct it. They contrived to poffefs themfelves,
@@ -1680,15 +1916,19 @@ the world, had taken an entire poffeffion of their minds, and. rendered their wh
 
 which otherwife would have been pleafing and in-
 
-ftructive, perfectly difgufting. A fpirit of cabal, intrigue, .and_profelytifm, pervaded al! their thoughts, words, and actions. And, as controverfial zeal foon turns its thoughts on force, they began to infinuate themfelves into a correfpondence with foreign princes; in hopes, through their authority, which at firft they flattered, they might bring about the changes they had in view. To them it was indifferent whether thefe changes were to be accomplifhed by the thunderbolt of ‘defpotifm, or by the earthquake of popular commotion. ‘The correfpondence between this cabal, and the late king of Pruffia, will throw no {mall light upon the fpirit of all their proceedings. For the fame purpofe for which they intrigued with princes, they cultivated, in a diftineulfhed manner, the monied intereft of France ; - and partly through the means furnifhed by thoite whofe peculiar offices gave them the moft extenfive and certain means of communication, they carefully occupied all the avenues to opinion, Writers, efpecially when they act in a body, and with one direction, have great influence on the public mind; the alliance therefore of thefe writers with the monied intereft had no fmall effect in removing the popular odium and envy which attended that fpecies of wealth. Thefe writers, like the propagators of all novelties, pretended to a great zeal for the poor, and the lower orders, whilft in their fatires they rendered
+ftructive, perfectly difgufting. A fpirit of cabal, intrigue, .and_profelytifm, pervaded al! their thoughts, words, and actions. And, as controverfial zeal foon turns its thoughts on force, they began to infinuate themfelves into a correfpondence with foreign princes; in hopes, through their authority, which at firft they flattered, they might bring about the changes they had in view. To them it was indifferent whether thefe changes were to be accomplifhed by the thunderbolt of
+‘defpotifm, or by the earthquake of popular commotion. ‘The correfpondence between this cabal, and the late king of Pruffia, will throw no {mall light upon the fpirit of all their proceedings. For the fame purpofe for which they intrigued with princes, they cultivated, in a diftineulfhed manner, the monied intereft of France ; - and partly through the means furnifhed by thoite whofe peculiar offices gave them the moft extenfive and certain means of communication, they carefully occupied all the avenues to opinion,
+Writers, efpecially when they act in a body, and with one direction, have great influence on the public mind; the alliance therefore of thefe writers with the monied intereft had no fmall effect in removing the popular odium and envy which attended that fpecies of wealth. Thefe writers, like the propagators of all novelties, pretended to a great zeal for the poor, and the lower orders, whilft in their fatires they rendered
 
-hateful, by every exagceration, the faults of courts, Wea" of
+hateful, by every exagceration, the faults of courts,
+Wea" of
 
 ( 163 9
 
 of nobility, and of priefthood. They became a fort of demagogues. They ferved as a link to unite, in favour of one object, obnoxious wealth to reftlefs and defperate poverty.
 
-As thefe two kinds of men appear principal leaders in aj] the late tranfaétions, their junéion and politics will ferve to account, not upon any principles of law or of policy, but as a cau/e, for the general fury with which all the landed property of ecclefiaftical corporations has been attacked ; and the great care which, contrary to their pretended principles, has been taken, of a monied intereft originating from the authority of the crown. All the envy againft wealth and power, was artificially directed againft other de-{criptions of riches. On what other principles than that which] have ftatedcan we account for anappearance fo extraordinary and unnatural as that ofthe ecclefiaftical poffeffions, which had f{tood fo many fucceffions of ages and fhocks of civil vio-Jences, and were guarded at once by juftice, and by prejudice, being applied to the payment of debts, comparatively recent, invidious, and contracted by a decried and fubverted government?
+As thefe two kinds of men appear principal leaders in aj] the late tranfaétions, their junéion and politics will ferve to account, not upon any principles of law or of policy, but as a cau/e, for the general fury with which all the landed property of ecclefiaftical corporations has been attacked ; and the great care which, contrary to their pretended principles, has been taken, of a monied intereft originating from the authority of the crown. All the envy againft wealth and power, was artificially directed againft other de-{criptions of riches. On what other principles than that which] have ftatedcan we account for anappearance fo extraordinary and unnatural as that ofthe ecclefiaftical poffeffions, which had f{tood fo many fucceffions of ages and fhocks of civil vio-
+Jences, and were guarded at once by juftice, and by prejudice, being applied to the payment of debts, comparatively recent, invidious, and contracted by a decried and fubverted government?
 
 Was the public eftate a fufficient ftake for the public debts? Affume that it was not, and that a lofs muft be incurred fomewhere—When the only eftatelawfully poffeffed, and which the contracting parties had in contemplation at the time in which their bargain was made, happens to fail, who, according to the principles of natural and legal equity, ought to be the fufferer ? Certainly it ought to be either the party who trufted; or
 
@@ -1708,14 +1948,18 @@ Why
 
 ( 170 3}
 
-Why not thofe of the long fucceffion of minifters, financiers, and bankers who have been enriched whilft the nation was impoverifhed by their dealings and their counfels? Why is not the eftate of Mr. Laborde declared forfeited rather than of the archbifhop of Paris, who has had nothing to do in the creation or in the jobbing of the public funds. Or, if you. muft confifcate old landed eftates in favour of the money-jobbers, why is the penalty confined to one defcription? I do not know whether the expences of the duke de Choifeul have left any thing of the infinite _ fums which he had derived from the bounty of his mafter, during the tranfactions of a reign which contributed largely, by every fpecies of prodigality in war and peace, to the prefent debt of France. If any fuch remains, why is not this confifcated? J remember to have been in Paris during the time of the old government. I was there jutt after the duke d’Aiguillon had been {natched (as it was generally thought) from the block by the hand of a protecting defpotifm. He was a minifter, and hadfomeconcernin the affairs of that prodigal period. Why do I not fee his eftate delivered up to che municipalities in which itis fituated? The nable family of Noailles have long been fervants, (meritorious fervants I admit) to the crown of France, and have had of courfe fome ‘fhare in its bounties. Why do [hear nothing of the application of their’ eftates to the public debt:
+Why not thofe of the long fucceffion of minifters, financiers, and bankers who have been enriched whilft the nation was impoverifhed by their dealings and their counfels? Why is not the eftate of Mr. Laborde declared forfeited rather than of the archbifhop of Paris, who has had nothing to do in the creation or in the jobbing of the public funds. Or, if you. muft confifcate old landed eftates in favour of the money-jobbers, why is the penalty confined to one defcription? I do not know whether the expences of the duke de Choifeul have left any thing of the infinite _ fums which he had derived from the bounty of his mafter, during the tranfactions of a reign which contributed largely, by every fpecies of prodigality in war and peace, to the prefent debt of France. If any fuch remains, why is not this confifcated? J remember to have been in Paris during the time of the old government. I was there jutt after the duke d’Aiguillon had been {natched
+(as it was generally thought) from the block by the hand of a protecting defpotifm. He was a minifter, and hadfomeconcernin the affairs of that prodigal period. Why do I not fee his eftate delivered up to che municipalities in which itis fituated? The nable family of Noailles have long been fervants,
+(meritorious fervants I admit) to the crown of
+France, and have had of courfe fome ‘fhare in its bounties. Why do [hear nothing of the application of their’ eftates to the public debt:
 Why is the eftate of the duke de Rochefoucault more facred than that of the cardinal de Rochefoucault ? The former is, I doubt not, a worthy
 
 Cae perfon 4
 
 C 4»)
 
-perfon; and (if it were not a fort of profanenefs — to talk of the ufe, as affecting the title to property) he makes a good ule of his revenues ; but it is. no difrefpect to him to fay, what authentic information well warrants me in faying, that the ufe made of a property equally valid, by his brother the cardinal archbifhop of Rouen, was far more laudable and far more public-fpirited. Can one hear of the profcription of fuch perfons, ~ and the confifcation of their effects, without indignation and horror? He is not a man who does not feel fuch emotions on fuch occafions, He does not deferve the name of a free man who will not exprefs them.
+perfon; and (if it were not a fort of profanenefs — to talk of the ufe, as affecting the title to property) he makes a good ule of his revenues ; but it is. no difrefpect to him to fay, what authentic information well warrants me in faying, that the ufe made of a property equally valid, by his brother the cardinal archbifhop of Rouen, was far more laudable and far more public-fpirited. Can one hear of the profcription of fuch perfons, ~ and the confifcation of their effects, without indignation and horror? He is not a man who does not feel fuch emotions on fuch occafions,
+He does not deferve the name of a free man who will not exprefs them.
 Few barbarous- conquerors have ever made fo terrible a revolution in property. None of the ~ heads of the Roman factions, when they eftablifhed <‘* crudelem illam Haftam” in all their auctions of rapine, have ever fet up to fale the goods of the conquered citizen to fuch an enormous amount. It mutt be allowed in favour of thofe tyrants of antiquity, that what was done by them could hardly be faid to be done in cold blood. Their paffions were inflamed, their tempers foured, their underftandings confufed, with the fpirit of revenge, with the innumerable reciprocated and recent inflictions and retaliations of blood and rapine. They were driven beyond all bounds of moderation by the apprehenfion of the return of power with the.return of property to the families of thofe they had injured beyond
 all hope of forgiveneis. |
 Thefe Roman confifcators, who were yet only 3 in
@@ -1784,7 +2028,8 @@ of
 
 * The reft of the paflage is this——
 
-Who having fpent the treafures of his crown, Condemns their luxury to feed his own.
+Who having fpent the treafures of his crown,
+Condemns their luxury to feed his own.
 
 And yet this a&t, to varnifh o’er the fhame
 
@@ -1804,7 +2049,8 @@ Then did religion in a lazy cell,
 
 In empty aéry contemplations dwell ;
 
-And, like the block, unmoved lay: but ours, As much too attive, like the ftork devours.
+And, like the block, unmoved lay: but ours,
+As much too attive, like the ftork devours.
 
 Is there no temp’rate region can be known,
 
@@ -1846,9 +2092,11 @@ par ordre da Roi a Verfailles. Mais, 1789.
 
 e oe}
 
-at $31,444,000 livres; the fixed revenue at 475,294,000, making the deficiency 56,150,000; or fhort of 2,200,000 fterling. But to balance it, he brought forward favings and improvements of revenue (confidered as entirely certain) to rather more than the amount of that deficiency ; and he concludes with thefe emphatical words (p.39) ‘* Quel pays, Meffieurs, que celui, “ou, fans impots et avec de fimples objets cs inappercs, on peut faire difparoitre un deficit «« quia fait tant de bruit en Europe.” As to the re-imburfement, the finking of debt, and the other great objects of public bedi and political arrangement indicated in Monf. Necker’s fpeech, no doubt could be entertained, but that a very moderate and proportioned affefiment on the citizens without diftinction would have provided for all of them to the fulleft extent of their demand. ,
+at $31,444,000 livres; the fixed revenue at 475,294,000, making the deficiency 56,150,000; or fhort of 2,200,000 fterling. But to balance it, he brought forward favings and improvements of revenue (confidered as entirely certain) to rather more than the amount of that deficiency ; and he concludes with thefe emphatical words (p.39) ‘* Quel pays, Meffieurs, que celui,
+“ou, fans impots et avec de fimples objets cs inappercs, on peut faire difparoitre un deficit «« quia fait tant de bruit en Europe.” As to the re-imburfement, the finking of debt, and the other great objects of public bedi and political arrangement indicated in Monf. Necker’s fpeech, no doubt could be entertained, but that a very moderate and proportioned affefiment on the citizens without diftinction would have provided for all of them to the fulleft extent of their demand. ,
 
-If this reprefentation of Monf. Necker was falfe, then the affembly are in the highetft degree culpable for having forced the king to accept as his minifter, and fince the king’s depofition, for having employed as ¢heir minifter, a man who had been capable of abufing fo notorioufly the confidence of his mafter and their own; in a matter too of the higheft moment, and directly ape pertaining to his particular office. But if the repreientation was exact (as, having always, along with you, conceived a high degree of refpect for Mr. Neckar, I make no doubt it was) then what can be faid in favour of thofe, who, 1nftead of moderate, reafonable, and general contribution, have in cold blood, and impelled by.
+If this reprefentation of Monf. Necker was falfe, then the affembly are in the highetft degree culpable for having forced the king to accept as his minifter, and fince the king’s depofition, for having employed as ¢heir minifter, a man who had been capable of abufing fo notorioufly the confidence of his mafter and their own; in a matter too of the higheft moment, and directly ape pertaining to his particular office. But if the repreientation was exact (as, having always, along with you, conceived a high degree of refpect for
+Mr. Neckar, I make no doubt it was) then what can be faid in favour of thofe, who, 1nftead of moderate, reafonable, and general contribution, have in cold blood, and impelled by.
 
 4. ny. no
 
@@ -1856,7 +2104,9 @@ a 7 no neceffity, had recourfe to a partial and cruel confifcation ?
 
 Was that contribution refufed on a pretext of privilege, either on the part of the clergy or on that of the nobility? Nocertainly. As to the clergy, they even ran before the wifhes of the third order. Previous to the meeting of the ftates, they had in all their inftructions exprefsly directed their deputies to renounce every immunity, which put them upon a footing diftiné from the condition of their fellow-fubjects. In this renunciation the clergy were even more explicit than the nobility.
 
-But let us fuppofe that the deficiency had remained at the 56 millions, (or £.2,200,000 fter-Jing) as at firft ftated by Mr. Necker. Let us allow that all the refources he oppofed to that deficiency were impudent and groundlefs fictions ; and that the affembly (or their lords of articles * at the Jacobins) were from thence juftified in lays ing the whole burthen of that deficiency on the ‘clergy,—yet allowing all this, a necefluy of £. 2,200,000 fterling will not fupport a confifcation to the amount of five millions. The impofition of £.2,200,000 on the clergy, as partial, would have been oppreffive and unjuft, but it would not have been altogether ruinous to thofe on . whom it wasimpofed; and therefore it would not have anfwered the real purpofe of the managers.
+But let us fuppofe that the deficiency had remained at the 56 millions, (or £.2,200,000 fter-
+Jing) as at firft ftated by Mr. Necker. Let us allow that all the refources he oppofed to that deficiency were impudent and groundlefs fictions ; and that the affembly (or their lords of articles * at the Jacobins) were from thence juftified in lays ing the whole burthen of that deficiency on the
+‘clergy,—yet allowing all this, a necefluy of £. 2,200,000 fterling will not fupport a confifcation to the amount of five millions. The impofition of £.2,200,000 on the clergy, as partial, would have been oppreffive and unjuft, but it would not have been altogether ruinous to thofe on . whom it wasimpofed; and therefore it would not have anfwered the real purpofe of the managers.
 
 = An. the conftitution of Scotland during the Stuart reigns, a committee fat for preparing bills; and none could pafs, but thofe previoufly approved by them, This committee was called lords of articles.
 
@@ -1875,7 +2125,8 @@ When the terrors of this tremendous profcription hung over the clergy, they made
 
 evidently and obvioufly more advantageous to the public creditor, than any thing which could rationally be promifed by the confifcation. Why was it not accepted ? The reafon is plain—There was no defire that the church fhould be brought to ferve the ftate. The fervice of the ftate was made a pretext to deftroy the church. One ereat end in the project would have been defeated, if the plan of extortion had been adopted in lieu of the fcheme of confifeation. The new landed intereft connected with the new republic, and connected with it for its very being, could not have béen created. This was the reafon why that extravagant ranfom was not accepted.
 
-The madnefs of the proje& of confifeation, on the plan that was firft pretended, foon becarne apparent. ‘To bring this unwieldy mafs of Janded property, enlarged by the confifcation of all the vaft landed’ domain of the crown, at once into market, was obvioufly to defeat the profits propofed by the confifcation, by depreciating the value of thofe lands, and indeed of all the landed eftates throughout France. Such a fudden diverfion of all its circulating money from trade to land, muft be an additional mifchief. What
+The madnefs of the proje& of confifeation, on the plan that was firft pretended, foon becarne apparent. ‘To bring this unwieldy mafs of
+Janded property, enlarged by the confifcation of all the vaft landed’ domain of the crown, at once into market, was obvioufly to defeat the profits propofed by the confifcation, by depreciating the value of thofe lands, and indeed of all the landed eftates throughout France. Such a fudden diverfion of all its circulating money from trade to land, muft be an additional mifchief. What
 
 NM 2 {tep
 
@@ -1885,7 +2136,9 @@ itep was taken? Did the affembly, on becoming fenfible of the inevitable ill eff
 Giving over all hopes from a general immediate fale, another project feems to have fucceeded.
 They propofed to take ftock in exchange for the church lands.’ In that project great difficulties arofe in equalizing the objects to be exchanged.
 Other obftacles alfo prefented themfelves, which threw them back again upon fome project of fale. The municipalities had taken an alarm.
-They would not hear of transferring the whole plunder of the kingdom to the ftock-holders in Paris. Many of thofe municipalities had been (upon fyftem) reduced to the moft deplorable indizence. Money was no where to be feen.
+They would not hear of transferring the whole plunder of the kingdom to the ftock-holders in
+Paris. Many of thofe municipalities had been
+(upon fyftem) reduced to the moft deplorable indizence. Money was no where to be feen.
 They were therefore led to the point that was fo ardently defired. They panted for a currency of any kind which might revive their perifhing
 induitry. The municipalities were then to be |
 admitted to a fhare in the {poil, which evidently rendered the firft {cheme (if ever it had been ferioufly entertained) altogether impracticable.
@@ -1907,7 +2160,8 @@ To cut off all appearance of connexion between the crown and public juftice, and
 ¢ 782 )
 
 duty they performed, they received but a very low return of intereft. Simple confifeation is a boon only for the clergy ;— to the lawyers fome appearances of equity are to be obierved; and they are to receive compenfation to an immenfe amount. Their compenfation becomes part of the national debt, for the liquidation of which there is the one exhauttlefs fund. The lawyers are to obtain their compenfation in the new church paper, which is to march with the new principles of judicature and legiflature.
-The difmiffed magiftrates are to take their fhare of martyrdom with the ecclefiaftics, or to receive their own property from fuch a fund and in fuch a manner, as all thofe, who have been feafoned with the antient principles of jurifprudence, and had been the {worn guardians of property, muft look upon with horror. Even the clergy are to receive their miferable allowance out of the depreciated paper which is ftamped with the indelible character of facrilege, and with the fymbols of their own ruin, or they muft ftarve. So violent an Outrage upon credit, property, and liberty, as this compulfory paper currency, has feldom been exhibited by the alliance of bankruptcy and tyranny, at any time, or in any nation,
+The difmiffed magiftrates are to take their fhare of martyrdom with the ecclefiaftics, or to receive their own property from fuch a fund and in fuch a manner, as all thofe, who have been feafoned with the antient principles of jurifprudence, and had been the {worn guardians of property, muft look upon with horror. Even the clergy are to receive their miferable allowance out of the depreciated paper which is ftamped with the indelible character of facrilege, and with the fymbols of their own ruin, or they muft ftarve. So violent an
+Outrage upon credit, property, and liberty, as this compulfory paper currency, has feldom been exhibited by the alliance of bankruptcy and tyranny, at any time, or in any nation,
 
 In the courfe of all thefe operations, at length comes out the grand arcanum ;—that in reality, and in a fair fenfe, the lands of the church (fo far as any thing certain can be gathered from their proceedings) are not to be foldat all. By the late refolutions of the national affembly, they are indeed to be delivered to the higheft bidder. But it is to be ob-
 
@@ -1938,7 +2192,9 @@ to fubjeét their country toa thoufand evils, in order to avoid it? Is it then a
 
 kind ? |
 I do not know under what defcription to clafs the prefent ruling authority in France. It affects to be a pure democracy, though I think it in a dire&t train of becoming fhortly a mifchievous and ignoble oligarchy. But for the prefent I admit it to be a contrivance of the nature and effect of what it pretends to. I reprobate no form of government merely upon abftract principles. There may be fituations in which the purely democratic form will become neceffary.
-There may be fome (very few, and very particularly circumftanced) where it would be clearly delipeable. . This ldo, not, take, to’ be..the ..cafe.of France, or of any other great country. Until now, we have feen no examples of confiderable democracies. ‘The antients were better acquainted with them. Not being wholly unread in the authors, who had feen the moft of thofe conttitutions, and who beft underftood them, I cannot help concurring with their opinion, that an abfo-~ Jute democracy, no more than abfolute monarchy, is to be reckoned among the legitimate forms of government. They think it rather the corruption and degeneracy, than the found conftitution of a republic. - If I recollect rightly, Ariftotle obferves, that
+There may be fome (very few, and very particularly circumftanced) where it would be clearly delipeable. . This ldo, not, take, to’ be..the ..cafe.of
+France, or of any other great country. Until now, we have feen no examples of confiderable democracies. ‘The antients were better acquainted with them. Not being wholly unread in the authors, who had feen the moft of thofe conttitutions, and who beft underftood them, I cannot help concurring with their opinion, that an abfo-~
+Jute democracy, no more than abfolute monarchy, is to be reckoned among the legitimate forms of government. They think it rather the corruption and degeneracy, than the found conftitution of a republic. - If I recollect rightly, Ariftotle obferves, that
 
 ( 3664)
 
@@ -1948,13 +2204,15 @@ that a democracy has many ftriking points of refemblance with a tyranny*. Of thi
 
 years had elapfed from my reading the paflage. A learned friend has found it, and it is as follows:
 
-To 18O- 70 aur, HO capa Ceramorince Tay Beariovay, cut Tat Lugiquaray, waraeg éuet To emurouynatlas* nak O Onucryay- wan a wana, of cuTo Mat av@Aayav" nat paisa EncuTERCL Tap EUarrEgaKG loxXUBTWy of me HOMAKES Tape, TUPCIVOIC, oF de Omjncrywmyal Taper ToIg Onsois Toig TOTOIS.
+To 18O- 70 aur, HO capa Ceramorince Tay Beariovay, cut Tat
+Lugiquaray, waraeg éuet To emurouynatlas* nak O Onucryay- wan a wana, of cuTo Mat av@Aayav" nat paisa EncuTERCL Tap EUarrEgaKG loxXUBTWy of me HOMAKES Tape, TUPCIVOIC, oF de Omjncrywmyal Taper ToIg Onsois Toig TOTOIS.
 
 « The ethical character is the fame; both exercife defpotifm over the better clafs of citizens; and decrees are in the one, « what ordinances and arréts are in the other: the demagogue
 * too, and the court favourite, are not unfrequently the fame
 « identical men, and always bear aclofe analogy ; and thefe « have the principal power, each in their refpective forms of
 * government, favourites with the abfolute monarch, and de-
-‘ magogues with a people fuch as I have defcribed.’ - Arift, Politic, lib. iv. cap. 4. ve
+‘ magogues with a people fuch as I have defcribed.’ - Arift,
+Politic, lib. iv. cap. 4. ve
 
 I tion.
 
@@ -1969,7 +2227,8 @@ But he has one obfervation, which, in my opinion, is not without depth and folid
 
 I know how eafy a topic it is to dwell on the faults of departed greatnefs. By a revolution in the ftate, the fawning fycophant of yefterday, is converted into the auftere critic of the prefent hour. But fteady independent minds, when they have am object of fo ferious a concern to mankind as government, under their contemplation, will difdain to affume the part of fatirifts and declaimers. They will judge of human inftitutions as they do of human characters. They will fort out the good from the evil, which is mixed in mortal infticutions as it is in mortal men.
 
-Your government in France, though ufually, and J think juftly, reputed the beft of the unqualified
+Your government in France, though ufually, and
+J think juftly, reputed the beft of the unqualified
 
 : or
 
@@ -1986,17 +2245,23 @@ C eg *)
 
 Whether thofe who would have reformed, or thofe who have deftroyed, are in the night?
 
-To hear fome men fpeak of the late monarchy of France, you would imagine that they were talking of Perfia bleeding under the ferocious fword of Tahmas Kouli Khan; or at leaft defcribing the barbarous anarchic defpotifm of Turkey,where the fineft countries in the moft genial climates in the world are wafted by peace more than any countries have been worried by war; where arts are unknown, where manufactures languifh, where fcience is extinguifhed, where agriculture decays, where the human race itfelf melts away and perifhes under the eye of the obferver. Was this the cafe of France? [ have no way of determining the queftion but by a reference to facts. Faéts do not fupport this refemblance. Along with much evil, there is fome good in monarchy itfelf; and fome corrective to its evil, from religion, from laws, from manners, from opinions, the French monarchy muft have received ; which rendered it (though by no means a free, and therefore by no means a good conftitution) a defpotifm rather in appearance than in reality.
+To hear fome men fpeak of the late monarchy of France, you would imagine that they were talking of Perfia bleeding under the ferocious fword of
+Tahmas Kouli Khan; or at leaft defcribing the barbarous anarchic defpotifm of Turkey,where the fineft countries in the moft genial climates in the world are wafted by peace more than any countries have been worried by war; where arts are unknown, where manufactures languifh, where fcience is extinguifhed, where agriculture decays, where the human race itfelf melts away and perifhes under the eye of the obferver. Was this the cafe of
+France? [ have no way of determining the queftion but by a reference to facts. Faéts do not fupport this refemblance. Along with much evil, there is fome good in monarchy itfelf; and fome corrective to its evil, from religion, from laws, from manners, from opinions, the French monarchy muft have received ; which rendered it (though by no means a free, and therefore by no means a good conftitution) a defpotifm rather in appearance than in reality.
 
-Among the ftandards upon which the effects of government on any country are to be eftimated, I mutt confider the ftate of its population as not the teaft certain, No country in which population flourifhes, and is in progreffive improvement, can be under a very mifchievous government. About fixty years ago, the Intendants of the generalities of France made, with other matters, a report of the population of their feveral diftricts. I have
+Among the ftandards upon which the effects of government on any country are to be eftimated,
+I mutt confider the ftate of its population as not the teaft certain, No country in which population flourifhes, and is in progreffive improvement, can be under a very mifchievous government. About fixty years ago, the Intendants of the generalities of France made, with other matters, a report of the population of their feveral diftricts. I have
 
 not
 
 C wo)
 
-not the books, which are very voluminous, by me, nor do J know where to procure them (I am obliged to fpeak by memory, and therefore the lefs pofitively) but I think the pepulation of France was by them, even at that period, eftimated at twenty-two millions of fouls. At the end of the Jaft century it had been generally calculated at eighteen. On either of thefe eftimations France was not ill-peopled. Mr. Necker, who is an authority for his own time at leaft equal to the Intendants for theirs, reckons, and upon apparently fure principles, the people of France, in the year 1780, at twenty-four millions fix hundred and feventy thoufand. But was this the probable ultimate term under the old eftablifhment? Dr.
+not the books, which are very voluminous, by me, nor do J know where to procure them (I am obliged to fpeak by memory, and therefore the lefs pofitively) but I think the pepulation of France was by them, even at that period, eftimated at twenty-two millions of fouls. At the end of the
+Jaft century it had been generally calculated at eighteen. On either of thefe eftimations France was not ill-peopled. Mr. Necker, who is an authority for his own time at leaft equal to the Intendants for theirs, reckons, and upon apparently fure principles, the people of France, in the year 1780, at twenty-four millions fix hundred and feventy thoufand. But was this the probable ultimate term under the old eftablifhment? Dr.
 Price is of opinion, that the growth of population in France was by no means at its acmé in that year.
-I certainly defer to Dr. Price’s authority a good deal more in thefe fpeculations, than I do in his general politics. This gentleman, taking ground on Mr. Necker’s data, is very confident, that fince the period of that minifter’s calculation, the French population has encreafed rapidly ; fo rapidly that in the year 1789 he will not confent to rate the people of that kingdom at a lower number than thirty millions. After abating much (and much I think ought to be abatéd) from the faneuine calculation of Dr. Price, I have no doubt that the population of France did encreafe confiderably during this later period: but fuppofing that it encreafed to nothing more than will be fufficient to compleat the 24,670,c00 to 25 millions, ftill a population of 25 millions, and that
+I certainly defer to Dr. Price’s authority a good deal more in thefe fpeculations, than I do in his general politics. This gentleman, taking ground on Mr. Necker’s data, is very confident, that fince the period of that minifter’s calculation, the
+French population has encreafed rapidly ; fo rapidly that in the year 1789 he will not confent to rate the people of that kingdom at a lower number than thirty millions. After abating much
+(and much I think ought to be abatéd) from the faneuine calculation of Dr. Price, I have no doubt that the population of France did encreafe confiderably during this later period: but fuppofing that it encreafed to nothing more than will be fufficient to compleat the 24,670,c00 to 25 millions, ftill a population of 25 millions, and that
 
 in
 
@@ -2005,7 +2270,9 @@ in
 in an increafing progrefs, on a fpace of about twenty-feven thoufand fquare leagues, is immente.
 It is, for inftance, a good deal more than the proportionable population of this ifland, or even than that of England, the beft-peopled part of the united kingdom.
 
-It is not univerfally true, that France is a fertile country. Confiderable traéts of it are barren, and labour under other natural difadvantages. In the portions of shat territory, where things are more favourable, as far as I am able to difcover, the numbers of the people correfpond to the indulgence of nature*. The Generality of Lifle (this I admit is the ftrongeft example) upon an extent of 404 4 leagues, about ten years ago, contained 734,600 fouls, which 1s 1772 inhabitants to each {quare league. The middle term for the reft of France is about goo inhabitants to the fame admeafurement.
+It is not univerfally true, that France is a fertile country. Confiderable traéts of it are barren, and labour under other natural difadvantages. In the portions of shat territory, where things are more favourable, as far as I am able to difcover, the numbers of the people correfpond to the indulgence of nature*. The Generality of Lifle (this
+I admit is the ftrongeft example) upon an extent of 404 4 leagues, about ten years ago, contained 734,600 fouls, which 1s 1772 inhabitants to each {quare league. The middle term for the reft of
+France is about goo inhabitants to the fame admeafurement.
 
 I do not attribute this population to the depofed eovernment ; becaufe I do not like to compliment the contrivances of men, with what is due in a great degree to the bounty of Providence.
 But that decried government could not have obftructed, moft probably it favoured, the operation of thofe caufes (whatever they were) whether of nature in the foil, or in habits of induftry among the people, which has produced fo large a number of the fpecies throughout that whole kingdom, and exhibited in fome particular places fuch
@@ -2019,8 +2286,10 @@ prodigies
 
 prodigies of population. I never will fuppole that fabrick of a ftate to be the worft of all political inftitutions, which, by experience, is found to contain a principle favourable (however latent it may be) to the encreafe of mankind.
 
-The wealth of a country is another, and no contemptible ftandard, by which we may judge whether, on the whole, a government be protecting or deftructive. . France far exceeds England in the multitude of her people; but I ap-: prehend that her comparative wealth 1s much inferior to ours; that it is not fo equal in the diftribution, nor fo ready in the circulation. I believe the difference in the form of the two governments to be amongtt the caufes of this advantage on the fide of England. I fpeak of England, not of the whole Britifh dominions; which, if compared with thofe of France, will, in fome degree, weaken the comparative rate of wealth upon our fide. But that wealth, which will not endure a comparifon with the riches of England, may conftitute a very refpectable degree of opulence. Mr. Necker’s book publifhed in 1785*, contains an accurate and interefting collection of faéts relative to public ceconomy and to political arithmetic ; and his fpecu-Jations on the fubject are generally wife and liberal.
-In that work he gives an idea of the’ ftate of France, very remote from the portrait of a country whofe government was a perfect grievance, an abfolute evil, admitting no cure but through the violent and uncertain remedy of a total revolution.
+The wealth of a country is another, and no contemptible ftandard, by which we may judge whether, on the whole, a government be protecting or deftructive. . France far exceeds England in the multitude of her people; but I ap-: prehend that her comparative wealth 1s much inferior to ours; that it is not fo equal in the diftribution, nor fo ready in the circulation. I believe the difference in the form of the two governments to be amongtt the caufes of this advantage on the fide of England. I fpeak of England, not of the whole Britifh dominions; which, if compared with thofe of France, will, in fome degree, weaken the comparative rate of wealth upon our fide. But that wealth, which will not endure a comparifon with the riches of England, may conftitute a very refpectable degree of opulence. Mr. Necker’s book publifhed in 1785*, contains an accurate and interefting collection of faéts relative to public ceconomy and to political arithmetic ; and his fpecu-
+Jations on the fubject are generally wife and liberal.
+In that work he gives an idea of the’ ftate of
+France, very remote from the portrait of a country whofe government was a perfect grievance, an abfolute evil, admitting no cure but through the violent and uncertain remedy of a total revolution.
 
 * De l’Adminiftration des Finances de la France, par
 M. Necker.
@@ -2047,20 +2316,25 @@ tians and antiquaries, her poets, and her orators
 
 L i)
 
-facred and profane, I behold in all this fomething which awes and commands the imagination, which checks the mind on the brink of precipitate and indifcriminate cenfure, and which demands, that we fhould very ferioufly examine, what and how ereat are the latent vices that could authorife us at once to level fo fpecious a fabric with the ground. I do not recognize, in this view of things, the defpotifm of Turkey. Nor do I difcern the character of a government that has been, on the whole, fo oppreffive, or fo corrupt, or fo negligent, as to be utterly unfit for all reformation. I mutt think fuch a government well deferved to have its excel-Jencies heightened ; its faults corrected ; and its ca-
+facred and profane, I behold in all this fomething which awes and commands the imagination, which checks the mind on the brink of precipitate and indifcriminate cenfure, and which demands, that we fhould very ferioufly examine, what and how ereat are the latent vices that could authorife us at once to level fo fpecious a fabric with the ground. I do not recognize, in this view of things, the defpotifm of Turkey. Nor do I difcern the character of a government that has been, on the whole, fo oppreffive, or fo corrupt, or fo negligent, as to be utterly unfit for all reformation. I mutt think fuch a government well deferved to have its excel-
+Jencies heightened ; its faults corrected ; and its ca-
 
-pacities improved into a Britith conftitution, Whoever has examined into the proceedings of that depofed government for feveral years back, cannot fail to have obferved, amidft the inconftancy and flu€tuation natural to courts, an earneft endeavour towards the profperity and improvement of the country; he muft admit, that it had long been employed, in fome inftances, wholly to remove, in many confiderably to correét, the abufive practices and ufages that had prevailed in the ftate; and that even the unlimited power of the fovereion over the perfons of his fubjects, inconfiftent, as undoubtedly it was, with law and liberty, had yet been every day growing more mitigated in the exercife. So far from refufing itfelf to reformation, that government was open, with a cenfurable degree of facility, to all forts of projects and projectors on the fubjec&t. Rather too much countenance was given to the {fpirit of innovation, : 2 which
+pacities improved into a Britith conftitution,
+Whoever has examined into the proceedings of that depofed government for feveral years back, cannot fail to have obferved, amidft the inconftancy and flu€tuation natural to courts, an earneft endeavour towards the profperity and improvement of the country; he muft admit, that it had long been employed, in fome inftances, wholly to remove, in many confiderably to correét, the abufive practices and ufages that had prevailed in the ftate; and that even the unlimited power of the fovereion over the perfons of his fubjects, inconfiftent, as undoubtedly it was, with law and liberty, had yet been every day growing more mitigated in the exercife. So far from refufing itfelf to reformation, that government was open, with a cenfurable degree of facility, to all forts of projects and projectors on the fubjec&t. Rather too much countenance was given to the {fpirit of innovation, : 2 which
 
 ( 196 )
 
-which foon was turned againft thofe who foftered it, and ended in their ruin. It is but cold, and no very flattering juftice to that fallen monarchy, to fay, that, for many years, it trefpaffed more by levity and want of judgment in feveral of its fchemes, than from any defect in diligence or in public fpirit. To compare the government of France for the laft fifteen or fixteen years with wife and well-conftituted eftablifhments, during that, or during any period, is not to act with fairnefs. But if in point of prodigality in the expenditure of money, or in point of rigour in the exercife of power, it be compared with any of the former reigns, I believe candid judges will give little credit to the good intentions of thofe who dwell perpetually on the donations to favourites, or on the expences of the court, or on the horrors of the Baftile in the reign of Louis the XVIth.
+which foon was turned againft thofe who foftered it, and ended in their ruin. It is but cold, and no very flattering juftice to that fallen monarchy, to fay, that, for many years, it trefpaffed more by levity and want of judgment in feveral of its fchemes, than from any defect in diligence or in public fpirit. To compare the government of
+France for the laft fifteen or fixteen years with wife and well-conftituted eftablifhments, during that, or during any period, is not to act with fairnefs. But if in point of prodigality in the expenditure of money, or in point of rigour in the exercife of power, it be compared with any of the former reigns, I believe candid judges will give little credit to the good intentions of thofe who dwell perpetually on the donations to favourites, or on the expences of the court, or on the horrors of the Baftile in the reign of Louis the XVIth.
 
 ’ ‘Whether the fyftem, if it deferves fuch a name, now built on the ruins of that antient monarchy, will be able to give a better account of the population and wealth of the country, which it has taken under its care, is a matter very doubtful. Inftead of improving by the change, I apprehend that a long feries of years muft be told before it can recover in any degree the effects of this philofophic revolution, and before the nation can be replaced on its former footing. If Dr. Price fhould think fit, a few years hence, to favour us with an eftimate of the population of France, he will hardly be able to make up his tale of thirty millions of fouls, as computed in 1789, or the aflembly’s computation of twenty-fix millions in that year; or even
 | Mr. Necker’s
 
 ey.
 
-Mr. Necker’s twenty-five millions ia 1780, I hear that there are confiderable emigrations from France; and that many quitting that voluptuous climate, and that feductive Circean liberty, have taken refuge in the frozen regions, and under the Britifh defpotifm, of Canada.
+Mr. Necker’s twenty-five millions ia 1780, I hear that there are confiderable emigrations from
+France; and that many quitting that voluptuous climate, and that feductive Circean liberty, have taken refuge in the frozen regions, and under the
+Britifh defpotifm, of Canada.
 
 In the prefent difappearance of coin, no perfon could think it the fame country, in which the prefent minifter of the finances has been able to difcover fourfcore millions fterling in fpecie.
 From its general afpect one would conclude that it had been for fome time paft under the fpecial direction of the learned academicians of Laputa and Balnibarbi*. Already the population of Paris has fo declined, that Mr. Necker ftated to the national affernbly the provifion to be made for its fubfiftence at a fifth lefs than what had formerly been found requifite. It is faid (and I have never heard it contradicted) that an hundred thoufand people are out of employment in that city, though it is become the feat of the imprifoned court and nationat affembly. Nothing, I am credibly informed, can exceed the fhocking and difgufting fpecta-¢le of mendicancy difplayed in that capital. Indeed, the votes of the national .affembly leave no doubt of the fact. They have lately appointed a ftanding committee of mendicancy. They are contriving at once a vigorous police on this fubject, and, for the firft sine the impofition of a tax to maintain the poor, for whofe prefent relief great fums appear on the face of the public accounts of the
@@ -2078,22 +2352,28 @@ A brave people will certainly prefer liberty, accompanied with a virtuous povert
 
 * Travaux de charité pour fubvenir au i
 
-manque de travail 4 Paris et dans les Liy. 2s Se provinces —- —_— — 3,866,920 StS 161,421 13 4 Deftrudtion de vagabondage et de la men-~ Gicité -~ ~ _ — 1,671,417 — 69,642 7 6 Primes pour Pimportation de grains = 5,671,907 —= 246,329 9 2
+manque de travail 4 Paris et dans les Liy. 2s Se provinces —- —_— — 3,866,920 StS 161,421 13 4
+Deftrudtion de vagabondage et de la men-~ Gicité -~ ~ _ — 1,671,417 — 69,642 7 6
+Primes pour Pimportation de grains = 5,671,907 —= 246,329 9 2
 
-Liv. ©11,210,244 St8 467,093 10 9 As Iam not quite fatisfied with the na- MC ce bape hee :
+Liv. ©11,210,244 St8 467,093 10 9
+As Iam not quite fatisfied with the na- MC ce bape hee :
 
 ture and extent of the annexed article in the public accounts, I do not infert itin the above reference 3 butif it be underftood of the purchafe of provifion for the poor, it is immenfe indeed, and {wells the total to a formidable bulk.
 
 Depentes relatives aux fubfiftances, deduc-
 
-jon faitdes récouvremens quionteulieu 49,871,790 = 1 Gerda 118 Total = Liv, 51,082,034 St® 2,128,418 © ré
+jon faitdes récouvremens quionteulieu 49,871,790 = 1 Gerda 118
+Total = Liv, 51,082,034 St® 2,128,418 © ré
 
 The
 
 ( 199 )
 
 The advocates for this revolution, not fatisfied with exaggerating the vices of their antient government, ftrike at the fame of their country itfelf, by painting almoft all that could have attraéted the attention of ftrangers, I mean their nobility and their clergy, as objects of horror.
-If this were only a libel, there had not been much in it. But it has practical confequences. Had your nobility and gentry, who formed the great body of your landed men, and the whole of your military officers, reflembled thofe of Germany, at the period when the Hanfe-towns were neceffitated to confederate againft the nobles in defence of their property—had they been like the Or/inz and Vitelli in Italy, who ufed to fally from their fortified dens to rob the trader and traveller—had they been fuch as the Mamalukes in Egypt, or the WNayres on the coaft of Malabar, I do admit, that too critical an enquiry might not be advifeable into the means of freeing the world from fuch a nuifance.
+If this were only a libel, there had not been much in it. But it has practical confequences. Had your nobility and gentry, who formed the great body of your landed men, and the whole of your military officers, reflembled thofe of Germany, at the period when the Hanfe-towns were neceffitated to confederate againft the nobles in defence of their property—had they been like the Or/inz and
+Vitelli in Italy, who ufed to fally from their fortified dens to rob the trader and traveller—had they been fuch as the Mamalukes in Egypt, or the
+WNayres on the coaft of Malabar, I do admit, that too critical an enquiry might not be advifeable into the means of freeing the world from fuch a nuifance.
 The ftatues of Equity and Mercy might be veiled fora moment. The tendereft minds, confounded with the dreadful exigence in which morality fubmits to the fufpenfion of its own rules in favour of its own principles, might turn afide whilft fraud and violence were accomplifhing the deftru¢ction of a pretended nobility which difgraced whiltt it perfecuted human nature. The perfons moft abhorrent from blood, and treafon, and arbitrary confi{cation, might remain filent fpectators of this civil war between the vices.
 
 But did the privileged nobility who met under the king’s precept at Verfailles, in 1789, or their
@@ -2127,7 +2407,8 @@ But
 
 ( 202 )
 
-But the nobility of France are degenerated fince -the days of Henry the Fourth.—This is poffible, But it is more than I can believe to be true in any ereat degree. Ido not pretend to know France as correctly as fome others ; but I have endeavoured through my whole life to make myfelf aequainted with human nature; otherwife I fhould be unfit to take even my humble part in the fervice of mankind. In that ftudy I could not pafs by a vaft portion of our nature, as it appeared modified in a country but twenty-four miles from the fhore of this ifland. On my beft obfervation, compared with my beft enquiries, I found your nobility for the greater part compofed of men of an high fpirit, and of a delicate fenfe of honour, both with regard to themfelves individually and with regard to their whole corps, over whom they kept, beyond what is common in other countries, a cenforial eye. They were tolerably well-bred; very officious, humane, and hofpitable; in their converfation frank and open; with a good military tone; and reafonably tinctured with hterature, particularly of the authors in their own language. Many had pretenfions far above this defcription. I fpeak of thofe who were generally met with.
+But the nobility of France are degenerated fince -the days of Henry the Fourth.—This is poffible,
+But it is more than I can believe to be true in any ereat degree. Ido not pretend to know France as correctly as fome others ; but I have endeavoured through my whole life to make myfelf aequainted with human nature; otherwife I fhould be unfit to take even my humble part in the fervice of mankind. In that ftudy I could not pafs by a vaft portion of our nature, as it appeared modified in a country but twenty-four miles from the fhore of this ifland. On my beft obfervation, compared with my beft enquiries, I found your nobility for the greater part compofed of men of an high fpirit, and of a delicate fenfe of honour, both with regard to themfelves individually and with regard to their whole corps, over whom they kept, beyond what is common in other countries, a cenforial eye. They were tolerably well-bred; very officious, humane, and hofpitable; in their converfation frank and open; with a good military tone; and reafonably tinctured with hterature, particularly of the authors in their own language. Many had pretenfions far above this defcription. I fpeak of thofe who were generally met with.
 - As to their behaviour to the inferior claffes,
 they appeared to me to comport themfelves to- — wards them with good-nature, and with fomething more nearly approaching to familiarity, than is generally practifed with us in the intercourfe between the higher and lower ranks of life. To ftrike any perfon, even in the moft abject condition, was a thing in a manner unknown, and would be highly
 
@@ -2141,22 +2422,26 @@ Where the letting of their land was by rent, I could not difcover that their agr
 The proportions feemed not inequitable. There might be exceptions; but certainly they were exceptions only. I have no reafon to believe that in thefe refpeéts the landed noblefie of France were worfe than the landed gentry of this country ; certainly in no refpect more vexatious than the landholders, not noble, of their own nation. In cities the nobjlity had mo manner of power; in the country very little. You know, Sir, that «much of the civil government, and the police in the moft eflential parts, was not in the hands of that nobility which prefents itfelf firft to our confideration. The revenue, the fyftem and collection of which were the moft grievous parts of the French government, was not adminiftered by the men of the {word ; nor were they anfwerable for the vices of its priaciple, or the vexations, where any fuch exifted, in its Management.
 
 ake, as | am well warranted to do, that the
-nobility had any confiderable fhare in the oppref-A fion
+nobility had any confiderable fhare in the oppref-
+A fion
 
 >
 
 ( 20m )j
 
-fion of the people, in cafes in which real oppreffion exifted, I am ready to admit that they were not without confiderable faults and errors. A foolifh imitation of the worft part of the manners of England, which impaired their natural chara¢ter without fubftituting in its place what perhaps they meant, has certainly rendered them worfe than formerly they were. Habitual diffolutenefs of manners continued beyond the pardonable period of life, was more common amoneft them than it is with ws; and it reigned with the lefs hope of remedy, though poffibly with fomething of lefs mifchief, by being covered with more exterior decorum. They countenanced too much that licentious philofophy which has helped to bring on their ruin. There was another error amoneft them more fatal. Thofe of the commons, who approached to or exceeded many of the nobility in point of wealth, were not fully admitted to the rank and eftimation which wealth, in reafon and good policy, ought to beftow in every country; though I think not equally with that of other nobility. The two kinds of ariftocracy were too punctilioufly kept afunder ; lefs fo, however, than in Germany and fome other nations, This feparation, as I have already taken the liberty of fuggefting to you, I conceive to be one principal caufe of the deftruction of the old nobility. The military, particularly, was too exclufively referved for men of family. But after all, this was an error of opi-” nion, which a conflicting epinion would have rectified. A permanent affembly, in which the commons had their fhare of power, would foon abolifh whatever was too invidious and infulting in thefe diftinc-
+fion of the people, in cafes in which real oppreffion exifted, I am ready to admit that they were not without confiderable faults and errors. A foolifh imitation of the worft part of the manners of England, which impaired their natural chara¢ter without fubftituting in its place what perhaps they meant, has certainly rendered them worfe than formerly they were. Habitual diffolutenefs of manners continued beyond the pardonable period of life, was more common amoneft them than it is with ws; and it reigned with the lefs hope of remedy, though poffibly with fomething of lefs mifchief, by being covered with more exterior decorum. They countenanced too much that licentious philofophy which has helped to bring on their ruin. There was another error amoneft them more fatal. Thofe of the commons, who approached to or exceeded many of the nobility in point of wealth, were not fully admitted to the rank and eftimation which wealth, in reafon and good policy, ought to beftow in every country; though I think not equally with that of other nobility. The two kinds of ariftocracy were too punctilioufly kept afunder ; lefs fo, however, than in Germany and fome other nations,
+This feparation, as I have already taken the liberty of fuggefting to you, I conceive to be one principal caufe of the deftruction of the old nobility. The military, particularly, was too exclufively referved for men of family. But after all, this was an error of opi-” nion, which a conflicting epinion would have rectified. A permanent affembly, in which the commons had their fhare of power, would foon abolifh whatever was too invidious and infulting in thefe diftinc-
 
-tions; and even the faults in the morals of the no-I bility
+tions; and even the faults in the morals of the no-
+I bility
 
 C 2h
 
 bility would have been probably corrected by the greater varieties of occupation and puriuit to which a conftitution by orders would have given rife,
 
 Allthis violent cry againft the nobility I take to be a mere work of art. To be honoured and even privileged by the laws, opinions, and inveterate ufages of our country, growing out of the prejudice of ages, has nothing to provoke horror and indignation in any man. Even to be too tenacious of thofe privileges, is not abfolutely a crime.
-The ftrong ftruggle in every individual to preferve poffeffion of what he has found to belong to him and to diftinguifh him, is one of the fecurities againft injuftice and defpotifm implanted in our nature, It operates as an inftinc&t to fecure property, and to preferve communities in a fetrled flate. What is there to fhock in this? Nobility is a graceful ornament to the civil order. It is the Corinthian capital of polifhed fociety. Ommnes boni nobilitati femper favemus, was the faying of a wife and good man. Itis indeed one fign of a liberal and benevolent mind to incline to it with fome fort of partial propenfity. He feels no ennobling principle in his own heart who wifhes to level all the artificial inftitutions which have been adopted for giving a body to opinion, and permanence to fugitive efteem. It is a four, malignant, envious difpofition, without tafte for the reality or for any image or reprefentation of virtue, that fees with joy the unmerited fall of what had long flourifhed in fplendour and in honour, I do not like to fee any thing deftroyed ; any void produced in fociety ; any ruin on the face of the land. It was therefore with no difappointment or diffatisfaction, that my
+The ftrong ftruggle in every individual to preferve poffeffion of what he has found to belong to him and to diftinguifh him, is one of the fecurities againft injuftice and defpotifm implanted in our nature, It operates as an inftinc&t to fecure property, and to preferve communities in a fetrled flate. What is there to fhock in this? Nobility is a graceful ornament to the civil order. It is the
+Corinthian capital of polifhed fociety. Ommnes boni nobilitati femper favemus, was the faying of a wife and good man. Itis indeed one fign of a liberal and benevolent mind to incline to it with fome fort of partial propenfity. He feels no ennobling principle in his own heart who wifhes to level all the artificial inftitutions which have been adopted for giving a body to opinion, and permanence to fugitive efteem. It is a four, malignant, envious difpofition, without tafte for the reality or for any image or reprefentation of virtue, that fees with joy the unmerited fall of what had long flourifhed in fplendour and in honour, I do not like to fee any thing deftroyed ; any void produced in fociety ; any ruin on the face of the land. It was therefore with no difappointment or diffatisfaction, that my
 
 enquiries
 
@@ -2166,14 +2451,17 @@ enquiries and obfervation did not prefent to me any incorrigible vices in the no
 
 It was with the fame fatisfaction I found that the refult of my enquiry concerning your clergy was not diffimilar. It is no foothing news to my ears, that great bodies of men are incurably corrupt. It is not with much credulity I liften to any, when they fpeak evil of thofe whom they are going to plunder. I rather fufpeét that vices are feigned or exageerated, when profit is looked for in their punifhment. An enemy is a bad witnefs: a robber is a worfe. Vices and abufes there were undoubtedly in that order, and muft be. It was an old eftablifhment, and not frequently revifed. But I faw no crimes in the individuals that merited confifcation of their fubftance, nor thofe cruel infults and degradations, and that unnatural perfecution which have been fubftituted in the place of meliorating regulation.
 
-If there had been any juft caufe for this new religious perfecution, the atheiftic libellers, who act as trumpeters to animate the populace to plunder, do not love any body fo much as not to dwell with complacence on the vices of the exifting clergy, This they have not done. They find themfelves obliged to rake into the hiftories of former ages {which they have ranfacked with a malignant and profligate induftry) for every inftance of oppreffion and perfecution which has been made by that body or in its favour, in order to juftify, upon very iniquitous, becaufe very illogical principles of retalia-
+If there had been any juft caufe for this new religious perfecution, the atheiftic libellers, who act as trumpeters to animate the populace to plunder, do not love any body fo much as not to dwell with complacence on the vices of the exifting clergy,
+This they have not done. They find themfelves obliged to rake into the hiftories of former ages {which they have ranfacked with a malignant and profligate induftry) for every inftance of oppreffion and perfecution which has been made by that body or in its favour, in order to juftify, upon very iniquitous, becaufe very illogical principles of retalia-
 
 § tion,
 
 ( 207 )
 
 tion, their own perfecutions, and their own cruelties. After deftroying all other genealogies and family diftinétions, they invent a fort of pedigree of crimes. It is not very juft to chaftife men for the offences of their natural anceftors; but to take the fiction of anceftry in a corporate fucceffion, as a ground for punifhing men who have no relation to guilty acts, except in names and general defcriptions, is a fort of refinement in injultice belonging to the philofophy of this enlightened age. The affembly punifhes men, many, if not moft, of whom abhor the violent conduct of ecclefiaftics in former times as much as their prefent perfecutors can do, and who would be as Joud and as {trong inthe expreffion of that fenfe, if they were not well aware of the purpofes for which all this declamation is employed.
-Corporate bodies are immortal for the good of the members, but not for their punifhment. Nations themfelves are fuch corporations. As well might we in England think of waging inexpiable war upon all Frenchmen for the evils which they have brought upon us in the feveral periods of our mutual hoftilities. You might, on your part, think yourfelves juftified’ in falling upon all Engtifhmen on account of the unparalleled calamities brought upon the people of France by the unjuft invafions of our Henries and our Edwards. Indeed we fhould be mutually juftified in this exterminatory war upon each other, full as much. as you are in the unprovoked perfecution of your prefent countrymen, on account of the conduct of men of the fame name in other times.
+Corporate bodies are immortal for the good of the members, but not for their punifhment. Nations themfelves are fuch corporations. As well might we in England think of waging inexpiable war upon all
+Frenchmen for the evils which they have brought upon us in the feveral periods of our mutual hoftilities. You might, on your part, think yourfelves juftified’ in falling upon all Engtifhmen on account of the unparalleled calamities brought upon the people of France by the unjuft invafions of our
+Henries and our Edwards. Indeed we fhould be mutually juftified in this exterminatory war upon each other, full as much. as you are in the unprovoked perfecution of your prefent countrymen, on account of the conduct of men of the fame name in other times.
 We do not draw the moral leffons we might from hiftory. On the contrary, without care it : may
 
 ( 208)
@@ -2182,7 +2470,8 @@ We do not draw the moral leffons we might from hiftory. On the contrary, without
 
 may be ufed to vitiate our minds and to deftray our happinefs. In hiftory a great volume is unrolled for our inftruétion, drawing the materials of future wifdom from the paft errors and infirmities of mankind. It may, in the perverfion, ferve for a magazine, furnifhing offenfive and defenfive weapons for parties in church and ftate, ahd fupplying the means of keeping alive, or reviving diffenfions and animofities, and adding fuel to civil fury. Hiftory confifts, for the greater part, of the mifertes brought upon the world by pride, ambition, avarice, revenge, luft, fedition, hypocrify, ungoverned zeal, and all the train of diforderly appetities, which fhake the public with the fame
 
-—~— “ troublous ftorms that tofs “¢ The private ftate, and render life unfweet.’’
+—~— “ troublous ftorms that tofs
+“¢ The private ftate, and render life unfweet.’’
 
 Thefe vices are the cau/es of thofe ftorms. Religion, morals, laws, prerogatives, privileges, liberties, rights of men, are the pretexts. ‘The pretexts are always found in fome fpecious appearance of a real good. You would not fecure men from tyranny and fedition, by rooting out of the mind the principles to which thefe fraudulent pretexts: apply? If you did, you would root out every thing that is valuable in the human breaft. As thefe are the pretexts, fo the ordinary actors and inftruments in great public evils are kings, priefts, magiftrates, fenates, parliaments, national affemblies, judges, and captains. You would not cure the evil by refolving, that there fhould be no
 
@@ -2199,14 +2488,17 @@ A certain quantum of power muft always exift in the community, in fome hands, an
 You are terrifying yourfelf with ghofts and apparitions, whilft your houfe is the haunt of robbers.
 Tt is thus with all thofe, who, attending only to the fhell and hufk of hiftory, think they are waging war with intolerance, pride, and cruelty, whilft, under cojour of abhorring the ill principles of antiquated parties, they are authorizing and feeding the fame odious vices in different factions, and perhaps in worfe.
 
-Your citizens of Paris formerly had Jent themfelves as the ready inftruments to flaughter the fol-Jowers of Calvin, at the infamous maffacre of St. Bartholomew. What fhould we fay to thofe who could think of retaliating on the Parifians of this day the abominations and horrors of that time? They are
+Your citizens of Paris formerly had Jent themfelves as the ready inftruments to flaughter the fol-
+Jowers of Calvin, at the infamous maffacre of St. Bartholomew. What fhould we fay to thofe who could think of retaliating on the Parifians of this day the abominations and horrors of that time? They are
 
 ne ek indeed
 
 { 230, 3
 
 indeed brought to abhor shat maffacre. Ferocious as they are, it is not difficult to make them diflike it; becaufe the politicians and fafhionable teachers. have no intereft in giving their paffions exactly the fame direction. Still however they find it their intereft to keep the fame favage difpofitions alive. It was but the other day that they caufed this very maflacre to be acted on the ftage for the diverfion of the defcendants of thofe who committed it.
-In this tragic farce they produced the cardinal of Lorraine in his robes of function, ordering general flaughter. Was this {pectacle intended to make the Parifians abhor perfecution, and loath the effufion of blood ?—No, it was to teach them to perfecute their own paftors; it was to excite them, by raifing a difguft and horror of their clergy, to an alacrity in hunting down to deftruction an order, which, if it ought to exift at all, ought to exift not only in fafety, but in reverence. It was to ftimu-Jate their cannibal appetites (which one would think had been gorged fufficiently) by variety and feafoning; and to quicken them to an alertnefs in new murders and maffacres, if it fhould fuit the purpofe of the Guifes of the day. An affembly, in which fat a multitude of priefts and prelates, was obliged to fuffer this indignity at its door. The author was not fent to the gallies, nor the players to the houfe of correction. Not long after this exhibition, thofe players came forward to the affembly to claim the rites of that very religion which they had dared to expofe, and to fhew their proftituted faces in the fenate, whilft the archbifhop of Paris, whofe function was known to his people only by
+In this tragic farce they produced the cardinal of
+Lorraine in his robes of function, ordering general flaughter. Was this {pectacle intended to make the Parifians abhor perfecution, and loath the effufion of blood ?—No, it was to teach them to perfecute their own paftors; it was to excite them, by raifing a difguft and horror of their clergy, to an alacrity in hunting down to deftruction an order, which, if it ought to exift at all, ought to exift not only in fafety, but in reverence. It was to ftimu-
+Jate their cannibal appetites (which one would think had been gorged fufficiently) by variety and feafoning; and to quicken them to an alertnefs in new murders and maffacres, if it fhould fuit the purpofe of the Guifes of the day. An affembly, in which fat a multitude of priefts and prelates, was obliged to fuffer this indignity at its door. The author was not fent to the gallies, nor the players to the houfe of correction. Not long after this exhibition, thofe players came forward to the affembly to claim the rites of that very religion which they had dared to expofe, and to fhew their proftituted faces in the fenate, whilft the archbifhop of Paris, whofe function was known to his people only by
 
 his
 
@@ -2235,7 +2527,8 @@ When not poffeffed of power, were they filled with the vices of thofe who envy i
 
 Thefe, or fome of thefe, were the vices objected, and not wholly without foundation, to feveral of
 
-the churchmen of former times, who belonged to PO 3 the
+the churchmen of former times, who belonged to
+PO 3 the
 
 : ( 2m 9
 
@@ -2243,37 +2536,46 @@ the two great parties which sia divided and diftracted Bnepe.
 
 If there was in France, as in other countries there vifibly is, a great abatement, rather than any increafe of thefe vices, inftead of loading the prefent clergy with the crimes of other men, and the odious character of other times, in common equity they ought to be praifed, encouraged, and fupported, in their departure from a fpirit which difgraced their predeceflors, and for having affumed a temper of mind and manners more fuitable to their facred function.
 
-When my occafions took me into France, towards the clofe of the late reign, the clergy, under all their forms, engaged a confiderable part of my curiofity, So far from finding (except from one fet of men, not then very numerous though very active) the complaints and difcontents againft that body, which fome publications had given me reafon to expect, I perceived little or no public or private uneafinefs on their account. On further examination, I found the clergy in general, perfons of moderate minds and decorous manners; I include the feculars, and the regulars of both fexes. I had not the good fortune to know a great many of the parochial clergy; but in general I received a perfetly good account of their morals, and of their attention to their duties, With fome of the higher clergy I had a perfonal acquaintance ; and of the reft in that clafs, very good means of information. They were, almoft all of them, perfons of noble birth. They refembled others of their own rank; and where there was
+When my occafions took me into France, towards the clofe of the late reign, the clergy, under all their forms, engaged a confiderable part of my curiofity, So far from finding (except from one fet of men, not then very numerous though very active) the complaints and difcontents againft that body, which fome publications had given me reafon to expect, I perceived little or no public or private uneafinefs on their account. On further examination, I found the clergy in general, perfons of moderate minds and decorous manners; I include the feculars, and the regulars of both fexes. I had not the good fortune to know a great many of the parochial clergy; but in general I received a perfetly good account of their morals, and of their attention to their duties,
+With fome of the higher clergy I had a perfonal acquaintance ; and of the reft in that clafs, very good means of information. They were, almoft all of them, perfons of noble birth. They refembled others of their own rank; and where there was
 
 any
 
 ( oa »)
 
 _any difference, it was in their favour. They were more fully educated than the military noblefle ; fo as by no means to difgrace their profeffion by ignorance, or by want of fitnefs for the exercife of their authority. They feemed to me, beyond the clerical character, liberal and open; with the hearts of gentlemen, and men of honour ; neither infolent nor fervile in their manners and conduct.
-They feemed to me rather a fuperior clafs; a fet of men, amongft whom you would not be furprifed to find a Baie I faw among the clergy in Paris (many of the defcription are not to be met with any where) men of great learning and candour; and I had reafon to believe, that this defcription was not confined to Paris. What I found in other places, 1 know was accidental; and therefore to be prefumed a fair fample. I {pent a few days in a provincial town, where, in the abfence of the bifhop, I paffed my evenings with three clergymen, his vicars general, perfons who would have done honour to any church, They were al] well informed; two of them of deep, general, and extenfive erudition, antient and modern, oriental and weftern; particularly in their own profeffion.
-They had 4 more extenfive knowledge of our Englifh divines than I expected; and they entered_into the genius of thofe writers with’a critical accuracy. One of thefe gentlemen is fince dead, the Abbé Morangis. I pay this tribute, without reluctance, to the memory of that noble, reverend, learned, and excellent perfon ; and I fhould do the fame, with equal cheerfulnefs, to the merits of the others, who I believe are {till living,
+They feemed to me rather a fuperior clafs; a fet of men, amongft whom you would not be furprifed to find a Baie I faw among the clergy in Paris
+(many of the defcription are not to be met with any where) men of great learning and candour; and
+I had reafon to believe, that this defcription was not confined to Paris. What I found in other places, 1 know was accidental; and therefore to be prefumed a fair fample. I {pent a few days in a provincial town, where, in the abfence of the bifhop,
+I paffed my evenings with three clergymen, his vicars general, perfons who would have done honour to any church, They were al] well informed; two of them of deep, general, and extenfive erudition, antient and modern, oriental and weftern; particularly in their own profeffion.
+They had 4 more extenfive knowledge of our
+Englifh divines than I expected; and they entered_into the genius of thofe writers with’a critical accuracy. One of thefe gentlemen is fince dead, the Abbé Morangis. I pay this tribute, without reluctance, to the memory of that noble, reverend, learned, and excellent perfon ; and I fhould do the fame, with equal cheerfulnefs, to the merits of the others, who I believe are {till living,
 
 P4 if
 
 fF 216 ) if I did not fear to hurt thofe whom I am unable to ferve.
 
-Some of thefe ecclefiaftics of rank, are, by all titles, perfons deferving of general refpect, They are deferving of gratitude from me, and from many Englifh. If this letter fhould ever come into their hands, I hope they will believe there are thofe of our nation who feel for their unmerited fall, and for the cruel confifcation of their fortunes, with no common fenfibility, What I fay of them is a teftimony, as far as one feeble voice can go, which I owe to truth. Whenever the queftion of this unnatural perfecution is concerned, I will pay it. No one fhall prevent me from being juft and grateful. The time is fitted for the duty; and it is particularly becoming to fhew our juftice and gratitude, when thofe who have deferved well of us and of mankind are labouring under popular obloquy and the perfecutions of oppreffive power.
+Some of thefe ecclefiaftics of rank, are, by all titles, perfons deferving of general refpect,
+They are deferving of gratitude from me, and from many Englifh. If this letter fhould ever come into their hands, I hope they will believe there are thofe of our nation who feel for their unmerited fall, and for the cruel confifcation of their fortunes, with no common fenfibility, What I fay of them is a teftimony, as far as one feeble voice can go, which I owe to truth. Whenever the queftion of this unnatural perfecution is concerned, I will pay it. No one fhall prevent me from being juft and grateful. The time is fitted for the duty; and it is particularly becoming to fhew our juftice and gratitude, when thofe who have deferved well of us and of mankind are labouring under popular obloquy and the perfecutions of oppreffive power.
 
 You had before your revolution about an hundred and twenty bifhops. A few of them were men of eminent fanétity, and charity without limit. When we talk of the heroic, of courfe we talk of rare, virtue. I believe the inftances of eminent depravity may be as rare amoneft them as thofe of tranfcendent goodnefs. Examples of avarice and of licentioufnefs may be picked out, I do not queftion it, by thofe who delight in the inveftigation which leads to fuch dif> coveries. Aman, as old as I am, will not be aftonifhed that feveral, in every defcription, do not lead that perfect life of felf-denial, with regard to wealth or to pleafure, which is wifhed for by all, by fome expected, but by none exacted with more rigour, than by
 
 ( oy )
 
-thofe who are the moft attentive to their own interefts, or the moft indulgent to their own paffions, ‘When I was in France, I am certain that the humber of vicious prelates was not great. Certain individuals among them not diftinguifhable for the regularity of their lives, made fome amends for their want of the fevere virtues, in their poffeffion of the liberal ; and were endowed with qualities which
+thofe who are the moft attentive to their own interefts, or the moft indulgent to their own paffions,
+‘When I was in France, I am certain that the humber of vicious prelates was not great. Certain individuals among them not diftinguifhable for the regularity of their lives, made fome amends for their want of the fevere virtues, in their poffeffion of the liberal ; and were endowed with qualities which
 
 _ made them ufeful in the church and ftate. I am
 
-told, that with few exceptions, Louis the Sixteenth had been more attentive to character, in his promotions to that rank, than his immediate predeceffor ; and I believe, (as fome fpirit of reform has prevailed through the whole reign) that it may be true. But the prefent ruling power has fhewn a difpofition only to plunder the church. It has punifhed a// prelates; which is to favour the vicious, at leaft in point of reputation. It has made a degrading penfionary eftablifhment, to which no man of liberal ideas or liberal condition will deftine his children. It muft fettle into the lowett claffes of the people. As with you the inferior clergy are not numerous enough for their duties; as thefe duties are, beyond meafure, minute and toilfome; as you have left no middle claffes of clergy at their eafe, in future nothing of fcience or erudition can exift in the Gallican church. Tq complete the project, without the leaft attention to the rights of patrons, the affembly has provided in future an eledtive clergy ; an arrangement which will drive out of the clerical} profeffion all men of fobriety’; all who can pretend to independence in their function or their conduét; and which will throw the whole dire¢tion of the public mind into the J ; hands
+told, that with few exceptions, Louis the Sixteenth had been more attentive to character, in his promotions to that rank, than his immediate predeceffor ; and I believe, (as fome fpirit of reform has prevailed through the whole reign) that it may be true. But the prefent ruling power has fhewn a difpofition only to plunder the church. It has punifhed a// prelates; which is to favour the vicious, at leaft in point of reputation. It has made a degrading penfionary eftablifhment, to which no man of liberal ideas or liberal condition will deftine his children. It muft fettle into the lowett claffes of the people. As with you the inferior clergy are not numerous enough for their duties; as thefe duties are, beyond meafure, minute and toilfome; as you have left no middle claffes of clergy at their eafe, in future nothing of fcience or erudition can exift in the Gallican church. Tq complete the project, without the leaft attention to the rights of patrons, the affembly has provided in future an eledtive clergy ; an arrangement which will drive out of the clerical} profeffion all men of fobriety’; all who can pretend to independence in their function or their conduét; and which will throw the whole dire¢tion of the public mind into the
+J ; hands
 
 ‘
 
 ( ot 9
 
-hands of a fet of licentious, bold, crafty, factious, flattering wretches, of fuch condition and fuch habits of life as will make their contemptible penfions (in comparifon of which the ftipend of an excifeman is lucrative and honourable) an object of low and illiberal intrigue. Thofe officers, ‘whom they ftill call bifhops, are to be elected to a provifion comparatively mean, through the fame arts, (that is, electioneering arts) by men of all religious tenets that are known or can be invented. ‘fhe new lawgivers have not afcertained any thing whatfoever concerning their qualifications, relative either to doctrine or to morals; no more than they have done with regard to the fubordinate clergy ; nor does it appear but that both the higher and the lower may, at their difcretion, practife or preach any mode of religion or irreligion that they pleafe. Ido not yet fee what the yurifdiction of bifhops over their fubordinates is to be; or whether they are to have any jurifdiction at all.
+hands of a fet of licentious, bold, crafty, factious, flattering wretches, of fuch condition and fuch habits of life as will make their contemptible penfions (in comparifon of which the ftipend of an excifeman is lucrative and honourable) an object of low and illiberal intrigue. Thofe officers,
+‘whom they ftill call bifhops, are to be elected to a provifion comparatively mean, through the fame arts, (that is, electioneering arts) by men of all religious tenets that are known or can be invented. ‘fhe new lawgivers have not afcertained any thing whatfoever concerning their qualifications, relative either to doctrine or to morals; no more than they have done with regard to the fubordinate clergy ; nor does it appear but that both the higher and the lower may, at their difcretion, practife or preach any mode of religion or irreligion that they pleafe. Ido not yet fee what the yurifdiction of bifhops over their fubordinates is to be; or whether they are to have any jurifdiction at all.
 
 In fhort, Sir, it feems to me, that this new ecclefiatical eftablifhment is intended only to be temporary, and preparatory to the utter abolition, under any of its forms, of the Chriftian religion, whenever the minds of men are prepared for this laft firoke againft it, by the accomplifhment of the plan for bringing its minifters into univerfal contempt. They who will not believe, that the philofophical fanatics who guide in thefe matters, have long entertained fuch a defign, are utterly ignorant of their character and proceedings. Thefe enthufiafts do not fcruple to avow their opinion, that a ftate can fubfift without any religion better than with one; and that they are able to fupply the place of any
 
@@ -2283,7 +2585,8 @@ t am ?)
 
 good which may be in it, by a project of their own —namely, by a fort of education they have imagined, founded in a knowledge of the phyfical wants of men; progreffively carried to an enlightened felf-intereft, which, when well underftood, they tell us will identify with an intereft: more enlarged and public. The fcheme of this education has been jong known. Of late they diftinguifh it (as they have got an entire new nomenclature of technical terms) by the name of a Civic Education.
 
-I hope their partizans in England, (to whom I rather attribute very inconfiderate condu& than the ultimate object in this deteftable defign) will fucceed neither in the pillage of the ecclefiaftics, nor in the introduction of a principle of popular election to our bifhoprics and parochial cures.
+I hope their partizans in England, (to whom
+I rather attribute very inconfiderate condu& than the ultimate object in this deteftable defign) will fucceed neither in the pillage of the ecclefiaftics, nor in the introduction of a principle of popular election to our bifhoprics and parochial cures.
 This, in the prefent condition of the world, would be the laft corruption of the church; the utter ruin of the clerical character ; the moft dangerous fhock that the ftate ever received through a mifunderftood arrangement of religion. I know well enough that the bifhoprics and cures, under kingly and feignoral patronage, as now they are in England, and as they have been Jately in France, are fometimes acquired by unworthy methods; but the other mode of ecclefiaftical canvas fubjects them infinitely more furely and more generally to all the evil arts of low ambition, which, operating on and through greater numbers, will produce mifchief in proportion.
 
 Thofe of you who have robbed the clergy, think that they fhall eafily reconcile their conduét to all proteftant nations ; becaufe the clergy, whom they have thus plundered, degraded, and
@@ -2292,10 +2595,14 @@ eiven
 
 :. ae J
 
-given over to mockery and fcorn, are of the Roman Catholic, that is, of their own pretended perfuafion. I have no doubt that fome miferable bigots will be found here as well as elfewhere, who hate feéts and parties different from their own, more than they love the fubftance of religion ; and who are more angry with thofe who differ from them in their particular plans and fyftems, than difpleafed with thofe who attack the foundation of our common hope. Thefe men will write and fpeak on the fubject in the manner that is to be expected from their temper and charaéter. Burnet fays, that when he was in France, in the year 1683, «© the method which carried over the men of the “* fineft parts to popery was this———they brought « themfelves to doubt of the whole Chriftian re-«¢ ligion. When that was once done, it feemed a “ more indifferent thing of what fide or form they <‘ continued outwardly.” If this was then the ecclefiaftic policy of France, it is what they have fince but too much reafon to repent of, They preferred atheifm to a form of religion not agreeable to their ideas. ‘They fucceeded in deftroying that form; and atheifm has fucceeded in deftroying them. I can readily give ‘credit to Burnet’s ftory; becaufe I have obferved too much of a fimi-Jar fpirit (for a little of it is “ much too much”) amoneft ourfelves. ‘The humour, however, is not
+given over to mockery and fcorn, are of the Roman Catholic, that is, of their own pretended perfuafion. I have no doubt that fome miferable bigots will be found here as well as elfewhere, who hate feéts and parties different from their own, more than they love the fubftance of religion ; and who are more angry with thofe who differ from them in their particular plans and fyftems, than difpleafed with thofe who attack the foundation of our common hope. Thefe men will write and fpeak on the fubject in the manner that is to be expected from their temper and charaéter. Burnet fays, that when he was in France, in the year 1683, «© the method which carried over the men of the
+“* fineft parts to popery was this———they brought « themfelves to doubt of the whole Chriftian re-«¢ ligion. When that was once done, it feemed a
+“ more indifferent thing of what fide or form they <‘ continued outwardly.” If this was then the ecclefiaftic policy of France, it is what they have fince but too much reafon to repent of, They preferred atheifm to a form of religion not agreeable to their ideas. ‘They fucceeded in deftroying that form; and atheifm has fucceeded in deftroying them. I can readily give ‘credit to Burnet’s ftory; becaufe I have obferved too much of a fimi-
+Jar fpirit (for a little of it is “ much too much”) amoneft ourfelves. ‘The humour, however, is not
 
 general. |
-The teachers who reformed our religion in England bore no fort of refemblance to your prefent reforming doétors in Paris. Perhaps they were (like thofe whom they oppofed) rather more than
+The teachers who reformed our religion in England bore no fort of refemblance to your prefent reforming doétors in Paris. Perhaps they were
+(like thofe whom they oppofed) rather more than
 | ; could
 
 ost) 5
@@ -2318,7 +2625,8 @@ You may fuppofe that we do not approve your confifcation of the revenues of bifh
 
 dependent eftates arifing from land, becaufe we have the fame fort of eftablifhment in England.
 That objeCtion, you will fay, cannot hold as to the confifcation of the goods of monks and nuns, and the abolition of their order. It is true, that. this particular part of your general confifcation does not affect England, as.a precedent in point: but the reafon applies; and it goes a great way. The long parliament confifcated the lands of deans and chap-_tersin England on the fame ideas upon which your affembly fet to fale the lands of the monaftic orders.
-But it is in the principle of injuftice that the danger lies, and not in the defcription of perfons on whom it is firft exercifed. I fee, in a country very near us, a courfe of policy purfued, which fets juftice, the common concern of mankind, at defiance. With the national affembly of France, poffeffion is nothing ; law and ufage are nothing. I fee the national affembly openly reprobate the doctrine of prefcription, which * one of the greateft of ‘their own lawyers tells us, with great truth, is a part of the law of nature. He tells us, that the pofitive afcertainment of its limits, and its fecurity from invafion, were among the caufes for which civil fociety itfelf has been iniftituted. If prefcription be once fhaken, no {pecies of property is fecure, when it once becomes an object large enough to tempt the cupidity of indigent power. I fee a practice perfe€tly correfpondent to their contempt of this great fundamental part of natural law. I fee the confifcators begin with bifhops, and chapters, and monatte-
+But it is in the principle of injuftice that the danger lies, and not in the defcription of perfons on whom it is firft exercifed. I fee, in a country very near us, a courfe of policy purfued, which fets juftice, the common concern of mankind, at defiance. With the national affembly of France, poffeffion is nothing ; law and ufage are nothing. I fee the national affembly openly reprobate the doctrine of prefcription, which * one of the greateft of
+‘their own lawyers tells us, with great truth, is a part of the law of nature. He tells us, that the pofitive afcertainment of its limits, and its fecurity from invafion, were among the caufes for which civil fociety itfelf has been iniftituted. If prefcription be once fhaken, no {pecies of property is fecure, when it once becomes an object large enough to tempt the cupidity of indigent power. I fee a practice perfe€tly correfpondent to their contempt of this great fundamental part of natural law. I fee the confifcators begin with bifhops, and chapters, and monatte-
 
 * Domat.
 
@@ -2326,7 +2634,8 @@ ries ;
 
 ( we)
 
-ries; but I do not fee them end there. I fee the princes of the blood, who, by the oldeft ufages of that kingdom, held Jarge landed eftates, (hardly with the compliment of a debate) deprived of their poffeffions, and in hu of their fable independent property, reduced to the hope of fome precarious, charitable penfion, at the pleafure of an affembly, which of courfe will pay little regard to the rights of penfioners at pleafure, when it defpifes thofe of legal proprietors. Flufhed with the infolence of their firft inglorious victories, and preffed by the diftreffes caufed by their luft of unhallowed lucre, difappointed but not difcouraged, they have at Jeneth ventured completely to fubvert all property of all defcriptions throughout the extent of a great kingdom. They have compelled all men, in all tranfaétions of commerce, in the difpofal of ~ lands, in civil dealing, and through the whole communion of life, to accept as perfect payment and good and lawful tender, the fymbols of their fpeculations on a projected fale of their plunder. What veftiges of liberty or property have they left? The tenant-right of a cabbage-garden, a year’s intereft ina hovel, the good-will of an alehoufe, or a baker’s fhop, the very fhadow of a conftructive property, are more ceremonioufly treated in our parliament than with you the oldeft and moft valuable landed poffeffions, in the hands of the moft refpectable perfonages, or than the whole body of the monied and commercial intereft of your country. We entertain an high opinion of the legiflative authority ; but we have never dreamt that parliaments had any right whatever to violate property, to
+ries; but I do not fee them end there. I fee the princes of the blood, who, by the oldeft ufages of that kingdom, held Jarge landed eftates, (hardly with the compliment of a debate) deprived of their poffeffions, and in hu of their fable independent property, reduced to the hope of fome precarious, charitable penfion, at the pleafure of an affembly, which of courfe will pay little regard to the rights of penfioners at pleafure, when it defpifes thofe of legal proprietors. Flufhed with the infolence of their firft inglorious victories, and preffed by the diftreffes caufed by their luft of unhallowed lucre, difappointed but not difcouraged, they have at
+Jeneth ventured completely to fubvert all property of all defcriptions throughout the extent of a great kingdom. They have compelled all men, in all tranfaétions of commerce, in the difpofal of ~ lands, in civil dealing, and through the whole communion of life, to accept as perfect payment and good and lawful tender, the fymbols of their fpeculations on a projected fale of their plunder. What veftiges of liberty or property have they left? The tenant-right of a cabbage-garden, a year’s intereft ina hovel, the good-will of an alehoufe, or a baker’s fhop, the very fhadow of a conftructive property, are more ceremonioufly treated in our parliament than with you the oldeft and moft valuable landed poffeffions, in the hands of the moft refpectable perfonages, or than the whole body of the monied and commercial intereft of your country. We entertain an high opinion of the legiflative authority ; but we have never dreamt that parliaments had any right whatever to violate property, to
 
 over-
 
@@ -2338,7 +2647,8 @@ own fiétion in the place of that which 1s real, and recognized by the law of na
 
 began with refufing to fubmit to the moft moderate reftraints, have ended by eftablifhing an unheard of defpotifm. I find the ground upon which your confifcators go is this; that indeed their proceedings could not be fupported in a court of juftice ; but that the rules of prefcription cannot bind a legiflative affembly *. So that this legiflative affembly of a free nation fits, not for the Jecurity, but for the deftruction of property, and not of property only, but of every rule and maxim which can give it ftability, and of thofe inftruments which can alone give it circulation.
 
-When the Anabaptifts of Munfter, in the fixteenth century, had filled Germany with confufion by their fyftem of levelling and their wild opinions concerning property, to what country in Europe did not the progrefs of their fury furnifh juft caufe of alarm? Of all things, wifdom 1s the. moft terrified with epidemical fanaticifm, becaufe. of all enemies it is that againit which fhe is the leaft able to furnifh any kind of refource. We cannot be ignorant of the {fpirit of atheiltical fana-. ticifm, that is infpired by a multitude of writings, difperfed with incredible affiduity and expence,; and by fermons delivered in all the ftreets and places of public refort in Paris. Thefe writings and fermons have filled the populace. with a
+When the Anabaptifts of Munfter, in the fixteenth century, had filled Germany with confufion by their fyftem of levelling and their wild opinions concerning property, to what country in
+Europe did not the progrefs of their fury furnifh juft caufe of alarm? Of all things, wifdom 1s the. moft terrified with epidemical fanaticifm, becaufe. of all enemies it is that againit which fhe is the leaft able to furnifh any kind of refource. We cannot be ignorant of the {fpirit of atheiltical fana-. ticifm, that is infpired by a multitude of writings, difperfed with incredible affiduity and expence,; and by fermons delivered in all the ftreets and places of public refort in Paris. Thefe writings and fermons have filled the populace. with a
 
 od Speech of Mr. Camus, publithed by order of the Na~» tional Afiembly. .
 
@@ -2350,9 +2660,11 @@ black and favage atrocity of mind, which fuperfedes in them the common feelings 
 The fpirit of profelytifm attends this fpirit of fanaticifm. They have focieties to cabal and correfpond at home and abroad for the propagation of their tenets. The republic of Berne, one of
 
 * Whether the following defcription is ftriétly true I know
-aot; but it is what the publifhers would have pafs for true, in order to animate others. Ina letter from Toul, given in one. ef their papers, is the following pafflage concerning the people of that diftrit: <* Dans la Révolution actuelle, ils - ** ont réfifté a toutes les /¢ductions du bigotifme, aux per-‘* fécutions et aux tracaffries des Ennemis de la Révolu-*© tion. Oxbdliant leurs plus grands intéréts pour rendre hom-
+aot; but it is what the publifhers would have pafs for true, in order to animate others. Ina letter from Toul, given in one. ef their papers, is the following pafflage concerning the people of that diftrit: <* Dans la Révolution actuelle, ils - ** ont réfifté a toutes les /¢ductions du bigotifme, aux per-
+‘* fécutions et aux tracaffries des Ennemis de la Révolu-*© tion. Oxbdliant leurs plus grands intéréts pour rendre hom-
 ** mage aux vues d’ordre général qui ont determiné |’ Af
-*s femblée Nationale, ils voient, /ans /e plaindre, fapprimer ** cette foule d’établiffemens eccléfiaftiques par lefquels Js "© /ubffoient ; et méme, en perdant leur fiege épifcopal, la feule «< de toutes ces reflources qui pouvoit, ou plutét gui devort, en se toute équité, leur étre confervée; condamnés 4 Ja plus effray-“© ante misére, fans avoir été ui pu étre entendus, ils ne murmurent
+*s femblée Nationale, ils voient, /ans /e plaindre, fapprimer ** cette foule d’établiffemens eccléfiaftiques par lefquels Js
+"© /ubffoient ; et méme, en perdant leur fiege épifcopal, la feule «< de toutes ces reflources qui pouvoit, ou plutét gui devort, en se toute équité, leur étre confervée; condamnés 4 Ja plus effray-“© ante misére, fans avoir été ui pu étre entendus, ils ne murmurent
 
 ~ © point, ils reftent fideles aux principes du plus pur patriotifme; ‘© q]s font encore préts a verfer leur fang pour le maintien de ‘© Ja Conftitution, qui va reduire leur Ville 2 /a plus déplorable «* nullité.’ Thefe people are not fuppofed to have endured thofe fufferings and injuftices in a ftruggle for liberty, for the fame account ftates truly that they had been always free ; their patience in beggary and ruin, and their fuffering, without remonftrance, the moft flagrant and confeffed injuftice, if ftridtly “rie, can be nothing but the effect of this dire fanaticifm.
 A great multitude all over France is in the fame condition and
@@ -2365,7 +2677,8 @@ the
 the happieft, the moft profperous, and the beft governed countries upon earth, is one of the great objects, at the deftruction of which they aim.
 I am told they have in fome meafure fucceeded in fowing ‘there the feeds of difcontent. They are bufy throughout Germany. Spain and Italy have not been untried. England is not left out of the comprehenfive fcheme of their malignant charity; and in England we find thofe who ftretch out their arms to them, who recommend their examples from more than one pulpit, and who choofe, in more than one periodical meeting, publicly to correfpond with them, to applaud them, and to hold them up as objects for imitation ; who receive from them tokens of confraternity, and ftandards confecrated amidft their rites and myfteries *; who fuggeft to them leagues of perpetual amity, at the very time when the power, to which our conftitution has exclufively delegated the federative capacity of this kingdom, may find it expedient to make war upon them.
 
-It is not my fear of the confifcation of our church property from this example in France that I dread, though I think this would be no trifling evil. The great fource of my folicitude is, leaft it fhould ever be confidered in England as the policy of a ftate, to feek a refource in confifcations of any kind; or that any one defcription of citizens fhould be brought to regard any of the others as
+It is not my fear of the confifcation of our church property from this example in France that
+I dread, though I think this would be no trifling evil. The great fource of my folicitude is, leaft it fhould ever be confidered in England as the policy of a ftate, to feek a refource in confifcations of any kind; or that any one defcription of citizens fhould be brought to regard any of the others as
 
 ® See the proceedings of the confederation at Nanrz.
 
@@ -2373,10 +2686,16 @@ Q2 their
 
 (* om8" *)
 
-their proper prey*. Nations are wading deeper _ and deeper into an ocean of boundlefs debt. Public debts, which at firft were a fecurity to governments, by interefting many in the public tranquillity, are likely in their excefs to become the means of their fubverfion. If governments provide for thefe debts by heavy impofitions, they perifh by becoming odious to the people. If they do not provide for them, they will be undone by the efforts of the moft dangerous of all parties ; I mean an extenfive difcontented monied intereft, injured and. not deftroyed. The men who compofe this interett Jook for their fecurity, in the firft inftance, to the fidelity of government; in the fecond, to its power. If they find the old governments effete, worn out, and
+their proper prey*. Nations are wading deeper _ and deeper into an ocean of boundlefs debt. Public debts, which at firft were a fecurity to governments, by interefting many in the public tranquillity, are likely in their excefs to become the means of their fubverfion. If governments provide for thefe debts by heavy impofitions, they perifh by becoming odious to the people. If they do not provide for them, they will be undone by the efforts of the moft dangerous of all parties ; I mean an extenfive difcontented monied intereft, injured and. not deftroyed. The men who compofe this interett
+Jook for their fecurity, in the firft inftance, to the fidelity of government; in the fecond, to its power. If they find the old governments effete, worn out, and
 
 * << §i plures funt ii quibus improbe datum eft, quam illi
-‘© quibus injufte ademptum eft, idcirco plus etiam valent? Non ** enim numero hee judicantur fed pondere. Quam autem «« hahet equitatem, ut agrum multis annis, aut etiam feculis “€ ante poffefflum, qui nullum habuit habeat ; qui autem ha-«« buit amittat. Ac, propter hoc injuriz genus, Lacedemonii ‘* Lyfandrum Ephorum expulerunt: Agin regem (quod nun-“€ quam antea apud eos acciderat) necaverunt : exque eo tem-‘© pore tante difcordie fecutz funt, ut et tyranni exfifterint, et ‘* optimates exterminarentur, et preclariflime conftituta ref-** publica dilaberetur. Nec vero folum ipfa cecicit, fed etiam ‘* reliquam Greciam evertit contagionibus malorum, quz a «© Lacedemoniis profecte manarunt latius.”—After {peaking of the conduct of the model of true patriots, Aratus of Sycion, which was in a very different fpirit, he fays, ‘« Sic pareft agere “© cum civibus; non ut:bis jam vidimus, haftam in foro ponere «© et bona civium voci fubjicere praconis. At ille Graecus (id «© quod fuit fapientis et preftantis viri) omnibus confulendum «© effe putavit : eaque eft {umma: ratio et farientia boni civis, “€ commoda civium non divellere, fed omnes eadem zquitate *"cantinere. 5. Cicy Off. Bigs
+‘© quibus injufte ademptum eft, idcirco plus etiam valent? Non ** enim numero hee judicantur fed pondere. Quam autem «« hahet equitatem, ut agrum multis annis, aut etiam feculis
+“€ ante poffefflum, qui nullum habuit habeat ; qui autem ha-«« buit amittat. Ac, propter hoc injuriz genus, Lacedemonii
+‘* Lyfandrum Ephorum expulerunt: Agin regem (quod nun-
+“€ quam antea apud eos acciderat) necaverunt : exque eo tem-
+‘© pore tante difcordie fecutz funt, ut et tyranni exfifterint, et ‘* optimates exterminarentur, et preclariflime conftituta ref-** publica dilaberetur. Nec vero folum ipfa cecicit, fed etiam
+‘* reliquam Greciam evertit contagionibus malorum, quz a «© Lacedemoniis profecte manarunt latius.”—After {peaking of the conduct of the model of true patriots, Aratus of Sycion, which was in a very different fpirit, he fays, ‘« Sic pareft agere “© cum civibus; non ut:bis jam vidimus, haftam in foro ponere «© et bona civium voci fubjicere praconis. At ille Graecus (id «© quod fuit fapientis et preftantis viri) omnibus confulendum «© effe putavit : eaque eft {umma: ratio et farientia boni civis, “€ commoda civium non divellere, fed omnes eadem zquitate *"cantinere. 5. Cicy Off. Bigs
 
 with
 
@@ -2388,7 +2707,8 @@ f esp)?
 
 with their fprings relaxed, fo as not to be of fufficient vigour for their purpofes, they may feek new ones that fhall be poffeffed of more energy ; and this energy will be derived, not from an acquilition of refources, but from a contempt of juftice. Revolutions are favourable to confifcation ; and it is impoffible to know under what obnoxious names the next confifcations will be authorifed. I am fure that the principles predominant in France extend to very many perfons and defcriptions of perfons in all countries who think their innoxious indolence their fecurity. This kind of innocence in proprietors may be argued into inutility; and inutility into an unfitnefs for their eftates. Many parts of Europe are in opendiforder. In many others there is a hollow murmuring under ground ; aconfufed movement is felr, that threatens a general earthquake in the political world. Already confederacies and correfpondences of the moft extraordinary nature are forming, in feveral countries*, In fuch a ftate of things we gucht to hold ourfelves upon our guard. In all mutations (if mutations mutt be) the circumftance which wiil ferve moft to blunt the edge of their mifchief,» and to promote what good may be in them, is, that they fhould find us with our minds tenacious of juftice, and tender of property.
 
-But it will be argued, that this confifcation in France ought not to alarm other nations. They fay it is not made from wanton rapacity; that it is a
+But it will be argued, that this confifcation in
+France ought not to alarm other nations. They fay it is not made from wanton rapacity; that it is a
 
 * See two books intitled, Enige Originalfchriften des Illu~
 
@@ -2439,7 +2759,9 @@ fpendthrift fale? If you were thus deftitute of mental funds, the proceeding is 
 Your politicians do not underftand their trade ; and therefore they fell their tools,
 
 But the inftitutions favour of fuperftition in their very principle ; and they nourith it by a permanent and ftanding influence. This 1 do not mean to difpute; but this ought not to hinder you from deriving from fuperftition itfelf any refources which may thence be furnifhed for the public advantage.
-You derive benefits from many difpofitions and many paffions of the human mind, which are of as doubtful a colour in the moral eye, as fuperftition itfelf. It was your bufinefs to correct and mitigate every thing which was noxious in this paflion, as in all the paffions. But is fuperftition the greateft of all poffible vices? In its poffible excefs I think it becomes a very great evil. It is, however, a moral fubject ; and of courfe admits of all degrees and all modifications. Superftition is the religion of feeble minds ; and they muft be tolerated in an intermixture of it, in fome trifling or fome enthufiaftic fhape or other, elfe you will deprive weak minds of a refource found necefflary to the ftrongeft, The body of all true religion confifts, to be fure, in obedience to the will of the fovereign of the world; in a confidence in his declarations ; and an imitation of his perfections. The reft is our own. It may be prejudicial to the great end; it may be auxiliary, Wife men, who as fuch, are not admirers (not admirers at leaft of the Munera Terre) are not
+You derive benefits from many difpofitions and many paffions of the human mind, which are of as doubtful a colour in the moral eye, as fuperftition itfelf. It was your bufinefs to correct and mitigate every thing which was noxious in this paflion, as in all the paffions. But is fuperftition the greateft of all poffible vices? In its poffible excefs I think it becomes a very great evil. It is, however, a moral fubject ; and of courfe admits of all degrees and all modifications. Superftition is the religion of feeble minds ; and they muft be tolerated in an intermixture of it, in fome trifling or fome enthufiaftic fhape or other, elfe you will deprive weak minds of a refource found necefflary to the ftrongeft,
+The body of all true religion confifts, to be fure, in obedience to the will of the fovereign of the world; in a confidence in his declarations ; and an imitation of his perfections. The reft is our own. It may be prejudicial to the great end; it may be auxiliary,
+Wife men, who as fuch, are not admirers (not admirers at leaft of the Munera Terre) are not
 
 violently attached to thefe things, nor do they violently
 
@@ -2447,7 +2769,8 @@ violently attached to thefe things, nor do they violently
 
 violently hate them. Wifdom is not the moft fevere corrector of folly. They are the rival fol. lies, which mutually wage fo unrelenting a war; and which make fo cruel a ufe of their advantages, as they can happen to engage the immoderate vulgar on the one fide or the other in their quarrels. Prudence would be neuter; but if, in the contention between fond attachment and fierce antipathy concerning things in their nature not made to produce fuch heats, a prudent man were obliged to make a choice of what errors and exceffes of enthufiafm he would condemn or bear, perhaps he would think, that which builds, ta be more tolerable than that which demolifhes— that which adorns a country, than that which deforms it—that which endows, than that which plunders—that which difpofes to miftaken beneficence, than that which ftimulates to real injuftice—that which leads a man to refufe to himfelf lawful pleafures, than that which {fnatches from others the fcanty fubfiftence of their felf-de. nial. Such, I think, is very nearly the ftate of the queftion between the ancient founders of monkith fuperftition, and the fuperftition of the pretended philofophers of the hour.
 
-For the prefent I poftpone all confideration of the fuppofed public profit of the fale, which however I conceive to be perfectly delufive. I fhall here only confider it as a transfer of property. On the policy of that transfer I fhall trouble you with a few thoughts,
+For the prefent I poftpone all confideration of the fuppofed public profit of the fale, which however
+I conceive to be perfectly delufive. I fhall here only confider it as a transfer of property. On the policy of that transfer I fhall trouble you with a few thoughts,
 
 In every profperous community fomething more is produced than goes to the immediate fupport of
 
@@ -2455,7 +2778,8 @@ the
 
 (. 6
 
-the producer. This furplus forms the income of the landed capitalift. Itwillbe {pent bya proprietor who does not labour. But this idlenefs is itfelf the fpring ‘of labour; this repofe the {pur to induftry. The only concern of the ftate is, that the capital taken in rent from the land, fhould be returned again:to the induftry from whence it came; and that its expenditure fhould be with the: leaft poffible detriment to the morals of thofe who expend it, and to thofe of the people to whom it is returned.
+the producer. This furplus forms the income of the landed capitalift. Itwillbe {pent bya proprietor who does not labour. But this idlenefs is itfelf the fpring
+‘of labour; this repofe the {pur to induftry. The only concern of the ftate is, that the capital taken in rent from the land, fhould be returned again:to the induftry from whence it came; and that its expenditure fhould be with the: leaft poffible detriment to the morals of thofe who expend it, and to thofe of the people to whom it is returned.
 
 In all the views of receipt, expenditure, and perfonal employment, a fober legiflator would carefully compare the poffeffor whom he was recommended to expel, with the ftranger who was propofed to fill his place. Before the inconveniences are incurred which mw attend all violent revolutions in property through extenfive confifcation, we ought to have fome rational affurance that the purchafers of the confifcated property will be in a confiderable degree more laborious, more virtuous, more jober, lefs difpofed to extort-an unreafonable proportion of the gains of the labourer, or to confume on themfelves a larger fhare than is fic for the meafure of an individual, or that they fhould be qualified to difpenfe the furplus in a more fteady and equal mode, fo as to anfwer the purpofes of a politic expenditure, than the old poffeffors, call thofe poffeffors, bifhops, or canons, or commendatory abbots, or monks, or what you pleafe. The monks are lazy. Be it fo. Suppofe them no otherwife employed than by finging in the choir. They are as -ulefully employed as thofe who neither fing nor fay.
 
@@ -2483,7 +2807,8 @@ houfes,
 
 € 239 )
 
-houfes, and club-houfes, and. obelifks in the Champ de Mars? Is the furplus product of the olive and the vine worfe employed in the frugal fuftenance of perfons, whom the fictions of a pious imagination raifes to dignity by conftruing in the fervice of God, than in pampering the innumerable multitude of thofe who are degraded by being made ufelefs domeftics fubfervient to the pride of man?
+houfes, and club-houfes, and. obelifks in the
+Champ de Mars? Is the furplus product of the olive and the vine worfe employed in the frugal fuftenance of perfons, whom the fictions of a pious imagination raifes to dignity by conftruing in the fervice of God, than in pampering the innumerable multitude of thofe who are degraded by being made ufelefs domeftics fubfervient to the pride of man?
 Are the decorations of temples an expenditure lefs worthy a wife man than ribbons, and laces, and national cockades, and petits maifons, and petit foupers, and all the innumerable fopperies and follies in which opulence fports away the burthen of its fuperfluity ©
 
 We tolerate even thefe; not from love of them, but for fear of worfe. We tolerate them, becaufe property and liberty, to a degree, require that toleration. But why profcribe the other, and furely, in every point of view, the more laudable ufe of eftates? Why, through the violation of all property, through an outrage upon every principle of liberty, forcibly carry them from the better to the worfe?
@@ -2503,7 +2828,8 @@ With regard to the eftates poffeffed by bifhops and canons, and commendatory abb
 
 tion point to virtues, than by thofe who have no rule
 
-( 243 ) tite rule and direction in the expenditure of their ef. a tates but their own will and appetite? Nor are thefe eftates held altocether in the character or with the evils fuppofed inherent in mortmain, They pafs from hand to hand with a more rapid circulation than any other. No excefs is good ; and therefore too great a proportion of landed property may be held officially for life; but it does. not feem to me of material injury to any commonwealth, that there fhould exift fome eftates that have a chance of being acquired by other means than the previous acquifition of money.
+( 243 ) tite rule and direction in the expenditure of their ef. a tates but their own will and appetite? Nor are thefe eftates held altocether in the character or with the evils fuppofed inherent in mortmain,
+They pafs from hand to hand with a more rapid circulation than any other. No excefs is good ; and therefore too great a proportion of landed property may be held officially for life; but it does. not feem to me of material injury to any commonwealth, that there fhould exift fome eftates that have a chance of being acquired by other means than the previous acquifition of money.
 
 This letter is grown to a great length, though it is indeed fhort with regard to the infinite extent of the fubjeét. Various avocations have from time to time called my mind from the fubjeét.. I was not forry to give myfelf leifure to obferve whether, in the proceedings of the national affembly, I -might not find reafons to change or to qualify fome of my firft fentiments. Every thing has _ confirmed me more ftrongly in my firft opinions.
 It was my original purpofe to take a view of the principles of the national affembly with regard to the great and fundamental eftablifhments; and to compare the whole of what you have fubftituted in the place of what you have deftroyed, with the feveral members of our Britifh conftitution, But this plan is of greater extent than at firft I computed, and I find that you have little defire to take the advantage of any examples. At prefent I muft content myfelf with fome remarks upon your eftablifhments ; referving for another time what I
@@ -2517,13 +2843,15 @@ propofed to fay concerning the fpirit of our Britifh monarchy, ariftocracy, and 
 I have taken a review of what has been done by the governing power in France. I have certainly fpoke of it with freedom. Thofe whofe principle it is to defpife the antient permanent fenfe of mankind, and to fet up a fcheme of fociety on new principles, muft naturally expect that fuch of us who think better of the judgment of the human race than of theirs, fhould confider both them and their devices, as men and fchemes upon their trial. They muft take it for granted that we attend much to their reafon, but not at all to their authority. They have not one of the ereat influencing prejudices of mankind in their favour.. They avow their hoftility to opinion.
 Of courfe they muft expect no fupport from that influence, which, with every other authority, they have depofed from the feat of its jurifdiction. ) 4
 
-I can never confider this affembly as any thing elfe than a voluntary affociation of men, who have availed themfelves of circumftances, to feize upon the power of the ftate. They have not the fanction and authority of the chara¢terunder which they firft met. They have affumed ‘another of a very different nature; and have completely altered and inverted all the relations in which they originally ftood. They do not hold the authority they exercife under any conftitutional law of the ftate. They have departed from the inftructions of the people by whomi
+I can never confider this affembly as any thing elfe than a voluntary affociation of men, who have availed themfelves of circumftances, to feize upon the power of the ftate. They have not the fanction and authority of the chara¢terunder which they firft met. They have affumed
+‘another of a very different nature; and have completely altered and inverted all the relations in which they originally ftood. They do not hold the authority they exercife under any conftitutional law of the ftate. They have departed from the inftructions of the people by whomi
 
 they
 
 ( 24%)
 
-they were fent ; which inftructions, as the afiembly did not aét in virtue of any antient ufage or {ettled Jaw, were the fole fource of their authority. The moft confiderable of their aéts have not been done by great majorities ; and in this fort of near divifions, which carry only the conftructive authority of the whole, ftrangers will confider reafons as well-as refolutions.
+they were fent ; which inftructions, as the afiembly did not aét in virtue of any antient ufage or {ettled
+Jaw, were the fole fource of their authority. The moft confiderable of their aéts have not been done by great majorities ; and in this fort of near divifions, which carry only the conftructive authority of the whole, ftrangers will confider reafons as well-as refolutions.
 
 If they had fet up this new experimental government as a neceffary fubftitute for an expelled tyranny, mankind would anticipate the time of pre-{cription, which, through long ufage, mellows into legality governments that were violent in their commencement. All thofe who have affections which lead them to the confervation of civil order would recognize, even in its cradle, the: child as legitimate, which has been produced from thofe principles of cogent expediency to which. alk juft governments owe their birth, and on which they juftify their continuance. But they -will be late and reluctant in giving any fort of countenance to the operations of a power, which has derived its
 
@@ -2557,12 +2885,16 @@ K 3 If
 
 ( 246 4
 
-it into an inftrument for new conquefts over new difficulties; thus to enable them to extend the ‘empire of their fcience; and even to push forward beyond the reach of their original thoughts, the Jand marks of the human underftanding itfelf. Difficulty is a fevere inftructor, fet over us by the fupreme ordinance of a parental guardian and legiflator, who knows us better than we know. ourfelves, as he loves us better too. Pater ipfe colends haud facilem effe viam voluit. He that wreftles with us ftrengthens our nerves, and fharpens our fill. Our antagonift is our helper. This amicable conflict with difficulty obliges us to an intimate acquaintance with our object, and compels us to confider it in all its relations. It will not fuffer us to be fuperficial. It is the want of nerves of underftanding for fuch a tafk; it is the degenerate fondnefs for tricking fhort-cuts, and little fallacious facilities, that has in fo many parts of the world created governments with arbitrary powers. They have created the late arbitrary monarchy of France. They have created the arbitrary. republic of Paris. With them defects in wifdom are to be fupplied by the plenitude of force. ‘They get nothing by it. Commencing their labours on a principle of floth, they have the common fortune of fothful men. The difficulties which they rather had eluded than efcaped, meet them again in their courfe; they multiply and thicken.on them; they are involved, through a labyrinth of confufed detail, in an induftry without limit, and without direction; and, in conclufion, the whole of their work becomes feeble, vitious, and infecure.
+it into an inftrument for new conquefts over new difficulties; thus to enable them to extend the
+‘empire of their fcience; and even to push forward beyond the reach of their original thoughts, the
+Jand marks of the human underftanding itfelf. Difficulty is a fevere inftructor, fet over us by the fupreme ordinance of a parental guardian and legiflator, who knows us better than we know. ourfelves, as he loves us better too. Pater ipfe colends haud facilem effe viam voluit. He that wreftles with us ftrengthens our nerves, and fharpens our fill. Our antagonift is our helper. This amicable conflict with difficulty obliges us to an intimate acquaintance with our object, and compels us to confider it in all its relations. It will not fuffer us to be fuperficial. It is the want of nerves of underftanding for fuch a tafk; it is the degenerate fondnefs for tricking fhort-cuts, and little fallacious facilities, that has in fo many parts of the world created governments with arbitrary powers. They have created the late arbitrary monarchy of
+France. They have created the arbitrary. republic of Paris. With them defects in wifdom are to be fupplied by the plenitude of force. ‘They get nothing by it. Commencing their labours on a principle of floth, they have the common fortune of fothful men. The difficulties which they rather had eluded than efcaped, meet them again in their courfe; they multiply and thicken.on them; they are involved, through a labyrinth of confufed detail, in an induftry without limit, and without direction; and, in conclufion, the whole of their work becomes feeble, vitious, and infecure.
 
 C 245 9
 
 It is this inability to wreftle with dificulty which has obliged the arbitrary. affembly of France to commence their fchemes of reform with abolition and total deftruction. But is it in deftroying and pulling down that fkill is difplayed? Your mob can -do this as well at leaft as your affemblies.
-The fhalloweft underftanding, the rudeft hand, is more than equal to that tafk. Rage and phrenzy , will pull down more in half an hour, than prudence, deliberation, and forefight can build up in an hundred years. The errors and defects of old eftablifhments are vifible and palpable. It calls for little ability to point them out; and where abfolute power is given, it requires but a word wholly to abolifh the vice and the eftablifhment together. The fame lazy but reftlefs difpofition, which loves floth and hates quiet, direéts thefe politicians, when they come to work, for fupplying the place of what they have deftroyed. To make “every thing the reverfe of what they have feen is quite as eafy as to deftroy. No difficulties occur in what has never been tried. Criticifm is almoft bafed in difcovering the defects of what has not exifted; and eager enthufiafm, and cheating hope, have all the wide field of imagination in which they may expatiate with little or no oppofition.
+The fhalloweft underftanding, the rudeft hand, is more than equal to that tafk. Rage and phrenzy , will pull down more in half an hour, than prudence, deliberation, and forefight can build up in an hundred years. The errors and defects of old eftablifhments are vifible and palpable. It calls for little ability to point them out; and where abfolute power is given, it requires but a word wholly to abolifh the vice and the eftablifhment together. The fame lazy but reftlefs difpofition, which loves floth and hates quiet, direéts thefe politicians, when they come to work, for fupplying the place of what they have deftroyed. To make
+“every thing the reverfe of what they have feen is quite as eafy as to deftroy. No difficulties occur in what has never been tried. Criticifm is almoft bafed in difcovering the defects of what has not exifted; and eager enthufiafm, and cheating hope, have all the wide field of imagination in which they may expatiate with little or no oppofition.
 
 At once to preferve and to reform is quite another thing. When the ufeful parts of an old eftablifhment are kept, and what is fuperadded is to be fitted to what is retained, a vigorous mind, fteady perfevering attention, various powers of comparifon and combination, and the refources
 
@@ -2570,7 +2902,11 @@ R 4 of
 
 C 74) )
 
-of an underftanding fruitful in expedients are to be exercifed; they are to be exercifed in a continued conflict with the combined force of oppofite vices; with the obftinacy that rejects all improvement, and the levity that is fatigued and difgufted with every thing of which it is in poffeffion. But you may obje&t—* A procefs of this “kind is flow. It is not fit for an affembly, which “ glories in performing in a few months the work “of ages. Such a mode of reforming, poffibly “might take up many years.” Without queftion it might; and it ought. It is one of the excellencies of a method in which time is amongft the affiftants, that its operation is flow, and in fome cafes almoft imperceptible. If circumfpection and caution are a part of wifdom, when we work only up-©n inanimate matter, furely they become a part of duty too, when the fubjeét of our demolition and conftruction is not brick and timber, but fentient beings, by the fudden alteration of whofe ftate, condition, and habits, multitudes may be rendered miferable, But it feems as if i were the prevalent opinion in Paris, that an unfeeling heart, and an undoubting confidence, are the fole qualifications for a perfect legiflator, Far different are my ideas of that high office. The true lawgiver ought to have an heart full of fenfibility. He ought to love and refpect his kind, and to fear himfelf. It may be allowed to his temperament to catch his ultimate object with an intuitive glance; but his movements towards it ought to be deliberate, Political arrangement, as it is a work for
+of an underftanding fruitful in expedients are to be exercifed; they are to be exercifed in a continued conflict with the combined force of oppofite vices; with the obftinacy that rejects all improvement, and the levity that is fatigued and difgufted with every thing of which it is in poffeffion. But you may obje&t—* A procefs of this
+“kind is flow. It is not fit for an affembly, which
+“ glories in performing in a few months the work
+“of ages. Such a mode of reforming, poffibly
+“might take up many years.” Without queftion it might; and it ought. It is one of the excellencies of a method in which time is amongft the affiftants, that its operation is flow, and in fome cafes almoft imperceptible. If circumfpection and caution are a part of wifdom, when we work only up-©n inanimate matter, furely they become a part of duty too, when the fubjeét of our demolition and conftruction is not brick and timber, but fentient beings, by the fudden alteration of whofe ftate, condition, and habits, multitudes may be rendered miferable, But it feems as if i were the prevalent opinion in Paris, that an unfeeling heart, and an undoubting confidence, are the fole qualifications for a perfect legiflator, Far different are my ideas of that high office. The true lawgiver ought to have an heart full of fenfibility. He ought to love and refpect his kind, and to fear himfelf. It may be allowed to his temperament to catch his ultimate object with an intuitive glance; but his movements towards it ought to be deliberate, Political arrangement, as it is a work for
 
 focial ends, is to be only wrought by focial means,
 | | There
@@ -2606,7 +2942,8 @@ It
 
 ( 253 )
 
-It is in the model of the fovereign and prefiding part of this new republic, that we fhould expect their grand difplay. Here they were to prove their title to their proud demands. For the plan itfelf at large, and for the reafons on which it is grounded, I refer to the journals of the aflembly of the 29th of September 1789, and to the fubfequent proceedings which have made any alterations in the plan. So far asin a matter fomewhat confufed I can fee light, the fyftem remains, fubftan-‘tially as it has been originally framed. My few remarks will be fuch as regard its fpirit, its tendency, and its fitnefs for framing a popular commonwealth, which they profefs theirs to be, fuited to the ends for which any commonwealth, and particularly fuch a commonwealth, is made. At the fame time, I mean to confider its confiftency with itfelf, and its own principles.
+It is in the model of the fovereign and prefiding part of this new republic, that we fhould expect their grand difplay. Here they were to prove their title to their proud demands. For the plan itfelf at large, and for the reafons on which it is grounded, I refer to the journals of the aflembly of the 29th of September 1789, and to the fubfequent proceedings which have made any alterations in the plan. So far asin a matter fomewhat confufed I can fee light, the fyftem remains, fubftan-
+‘tially as it has been originally framed. My few remarks will be fuch as regard its fpirit, its tendency, and its fitnefs for framing a popular commonwealth, which they profefs theirs to be, fuited to the ends for which any commonwealth, and particularly fuch a commonwealth, is made. At the fame time, I mean to confider its confiftency with itfelf, and its own principles.
 
 Old eftablifhments are tried by their effects. If the people are happy, united, wealthy, and powerful, we prefume the reft. We conclude that to be good from whence good is derived. In old eftablifhments various correctives have been found for their aberrations from theory. Indeed they are the refults of various neceffities and expediences. They are not often conftructed after any theory ; theories are rather drawn from them. In them we often fee the end beft obtained, where the means feem not perfectly reconcileable to what we may fancy was the original fcheme. The means taught by experience may be better fuited to political ends than thofe contrived in the original project. They again re-act upon the primitive conftitution, and
 
@@ -2616,7 +2953,8 @@ C the 3
 
 fometimes improve the defign itfelf from which they feem to have departed. I think all this might be curioufly exemplified in the Britifh bedi accion: At worft, the errors and deviations of every kind in reckoning are found and computed, and the fhip proceeds in her courfe. This 3s the cafe of old eftablifhments; but ina new and merely. theoretic fyitem, it is expected that every contrivance fhall appear, on the. face of it, to anfwer its) end; efpecially where the projectors are no way embarrafled with an endeavour to accommodate the new building to an old one, either in the walls or on the foundations.
 
-The French builders, clearing away as mere rubbifh whatever they found, and, like their ornamental gardeners, forming every thing into an exact level, propofe to reft the whole local and general legiflature on three bafes of three different ake : one geometrical, one arithmetical, and the third Ba mngaly the firft of which they call the dafis of territory ; the fecond, the da/is of population ; and the third, the dafts of contribution. For the accomplifhment of the firft of thefe purpofes they divide the area of their country into eighty-one pieces, regularly fquare, of eighteen leagues by eighteen. Thefe large divifions are called Departments. 'Thete they _ portion, proceeding by {quare meafurement, into feventeen hundred and twenty diftricts called Communes. ‘Lhefe again they fubdivide, {till proceeding by fquare meafurement, into {maller diftriéts called Cantons, making in all 6,400.
+The French builders, clearing away as mere rubbifh whatever they found, and, like their ornamental gardeners, forming every thing into an exact level, propofe to reft the whole local and general legiflature on three bafes of three different ake : one geometrical, one arithmetical, and the third
+Ba mngaly the firft of which they call the dafis of territory ; the fecond, the da/is of population ; and the third, the dafts of contribution. For the accomplifhment of the firft of thefe purpofes they divide the area of their country into eighty-one pieces, regularly fquare, of eighteen leagues by eighteen. Thefe large divifions are called Departments. 'Thete they _ portion, proceeding by {quare meafurement, into feventeen hundred and twenty diftricts called Communes. ‘Lhefe again they fubdivide, {till proceeding by fquare meafurement, into {maller diftriéts called Cantons, making in all 6,400.
 
 At firft view this geometrical bafis of theirs prefents not much to admire or to blame. It calls
 
@@ -2627,7 +2965,8 @@ C°. 25a)
 fdr no great legiflative talents. Nothing more than an accurate land furveyor, with his chain, fight, and theodolite, is requifite for fuch a plan as this. In the old divifions of the country various accidents at various times, and the ebb and flow of various properties and jurifdictions, fettled their bounds. Thefe bounds were not made upon any fixed fyftem undoubtedly. They were fubje&t to fome inconveniencies; but’ they were inconveniencies for’ which ufe had found remedies, and habit had fupplied accommodation -and patience.
 In this new pavement of fquare within {quare, and this organifation and femiorganifation made on the fyftem of Empedocles and Buffon, and not upon any politic principle, it is impoffible that innumerable local inconveniencies, to which men are not habituated, muft not arife. But thefe I pafs over, becaufe it requires an accurate knowtedee of the country, which I do not poffefs, to {pecify them.
 
-When thefe ftate furveyors came to take a view of their work of meafurement, they foon found, _ that in politics, the moft fallacious of all things was ceometrical demonftration. They had then recourfe to another bafis (or rather buttrefs) to fupport the building which tottered on that falfe foundation. It was evident, that the goodnefs of ‘the foil, the number of the people, their wealth, and the largenefs of their contribution, made fuch infinite variations between {quare and fquare as to render menfuration a ridiculous ftandard of power in the commonwealth, and equality in geometry the moft unequal of all meafures in the diftribution
+When thefe ftate furveyors came to take a view of their work of meafurement, they foon found, _ that in politics, the moft fallacious of all things was ceometrical demonftration. They had then recourfe to another bafis (or rather buttrefs) to fupport the building which tottered on that falfe foundation. It was evident, that the goodnefs of
+‘the foil, the number of the people, their wealth, and the largenefs of their contribution, made fuch infinite variations between {quare and fquare as to render menfuration a ridiculous ftandard of power in the commonwealth, and equality in geometry the moft unequal of all meafures in the diftribution
 
 of
 
@@ -2637,14 +2976,16 @@ of men. However, they could not give it up.
 But dividing their political and civil reprefentation into three parts, they allotted one of thofe parts to the fquare meafurement, without a fingle fact or calculation to afcertain whether this territorial proportion of reprefentation was fairly affigned, and ought upon any principle really to be a third. Having however given to geometry this portton (of a third for her dower) out of compliment I fuppofe to that fublime fcience, they left the other two to be fcuffled for between the other parts, of population and contribution.
 
 When they came to provide for population, they were not able to proceed quite fo fmoothly as they had done in the field of their geometry.
-Here their arithmetic came to bear upon their juridical metaphyfics. Had they ftuck to their metaphyfic principles, the arithmetical procefs would be fimple indeed. Men, with them, are ftridtly. equal, and are entitled to equal rights in their own government. Each head, on this fyftem, would have its vote, and every man would vote directly for the perfon who was to reprefent him in the legif-Jature. ‘ But foft—by regular degrees, not yet.”
+Here their arithmetic came to bear upon their juridical metaphyfics. Had they ftuck to their metaphyfic principles, the arithmetical procefs would be fimple indeed. Men, with them, are ftridtly. equal, and are entitled to equal rights in their own government. Each head, on this fyftem, would have its vote, and every man would vote directly for the perfon who was to reprefent him in the legif-
+Jature. ‘ But foft—by regular degrees, not yet.”
 This metaphyfic principle, to which law, cuftom, ufage, policy, reafon, were to yield, is to yield itfelf to their pleafure. There muft be many degrees, and fome ftages, before the reprefentative can come in contacét with his conitituent. Indeed, as we fhall foon fee, thefe two perfons are to have no fort of communion with each other. Firft, the voters in the Canton, who compofe what they call primary
 
 affemblies, are to have a qualification. What! a qualification
 
 C 257 )
 
-qualification on the indefeafible. nghts of men > Yes; but it fhall be a very {mall qualification. Our injuftice fhall be very little oppreffive; only the local valuation of three days labour paid to the public. Why, this is not much, I readily admit, for any thing but the utter fubverfion of your equalifing principle. As a qualification it might as well be let alone; for it anfwers no one purpofe for which qualifications are eftablifhed: and, on your ideas, it excludes from a vote, the man of all others whofe natural equality ftands the moft in need of proteétion and defence ; I mean the man who has nothing elfe but his natural equality to cuard him. ‘You order him to buy the right, which you before told him nature had given to him gratuitoufly at his birth, and of which no authority on earth could lawfully deprive him. With regard to the perfon who cannot come up to your market, a tyrannous ariftocracy, as againft him, is eftablifhed by you who pretend to be its {worn foe.
+qualification on the indefeafible. nghts of men >
+Yes; but it fhall be a very {mall qualification. Our injuftice fhall be very little oppreffive; only the local valuation of three days labour paid to the public. Why, this is not much, I readily admit, for any thing but the utter fubverfion of your equalifing principle. As a qualification it might as well be let alone; for it anfwers no one purpofe for which qualifications are eftablifhed: and, on your ideas, it excludes from a vote, the man of all others whofe natural equality ftands the moft in need of proteétion and defence ; I mean the man who has nothing elfe but his natural equality to cuard him. ‘You order him to buy the right, which you before told him nature had given to him gratuitoufly at his birth, and of which no authority on earth could lawfully deprive him. With regard to the perfon who cannot come up to your market, a tyrannous ariftocracy, as againft him, is eftablifhed by you who pretend to be its {worn foe.
 
 The gradation proceeds. Thefe primary affemblies of the Canton elect deputies to the Commune ; one for every two hundred qualified inhabitants.
 Here is the firft medium put between the primary elector and the reprefentative legiflator; and here a new turnpike is fixed for taxing the rights of men with a fecond qualification : for none can be elected into the Commune who does not pay the amount of ten days labour, Nor have we yet done. There
@@ -2653,7 +2994,8 @@ js ftill to be another gradation. Thefe Communes,
 
 chofen by the Canton, choofe to the Department ;
 
-aad the deputies of the Department choofe their S deputies
+aad the deputies of the Department choofe their
+S deputies
 
 ( 258 )
 
@@ -2661,7 +3003,8 @@ deputies to the National Afembly. Here is a third barrier of a fenfelefs qualifi
 
 In all this procefs, which in its fundamental elements affects to confider only population upon a principle of natural right, there is a manifeft attention to property ; which, however juft and reafonable on other fchemes, is on theirs perfectly unfupportable.
 
-When they come to their third bafis, that of Contribution, we find that they have more completely loft fight of their rights of men. This laft bafis refts entirely on property, A principle totally different from the equality of men, and utterly irreconcileable to it, is thereby admitted ; but no fooner is this principle, which is a principle regarding property, admitted, than (as ufual) it is fubverted ; and it is not fubverted, (as we fhall prefently fee,)} to approximate the inequality of riches to the level of nature. The additional fhare
+When they come to their third bafis, that of
+Contribution, we find that they have more completely loft fight of their rights of men. This laft bafis refts entirely on property, A principle totally different from the equality of men, and utterly irreconcileable to it, is thereby admitted ; but no fooner is this principle, which is a principle regarding property, admitted, than (as ufual) it is fubverted ; and it is not fubverted, (as we fhall prefently fee,)} to approximate the inequality of riches to the level of nature. The additional fhare
 
 in the third portion of reprefentation, (a portion ~~
 
@@ -2672,8 +3015,19 @@ Pe ae.
 
 ( 259 )
 
-«* The relation, with regard to the contributions, ‘© is without doubt xu// (fay they) when the “* queftion is on the balance of the political rights ** as between individual and individual; without ‘© which perfonal equality would be deffroyed, and “* an ariftocracy of the rich would be eftablifhed.
-“« But this inconvenience entirely difappears when ** the proportional relation of the contribution is “< only confidered in the great maffes, and is folely “* between province and province ; it ferves in that <* cafe only to form a juft reciprocal proportion be-“ tween the cities, without affecting the perfonal “© rights of the citizens.’’
+«* The relation, with regard to the contributions,
+‘© is without doubt xu// (fay they) when the
+“* queftion is on the balance of the political rights
+** as between individual and individual; without
+‘© which perfonal equality would be deffroyed, and
+“* an ariftocracy of the rich would be eftablifhed.
+“« But this inconvenience entirely difappears when
+** the proportional relation of the contribution is
+“< only confidered in the great maffes, and is folely
+“* between province and province ; it ferves in that
+<* cafe only to form a juft reciprocal proportion be-
+“ tween the cities, without affecting the perfonal
+“© rights of the citizens.’’
 
 Here the principle of contribution, as taken between man and man, is reprobated as zu//, and deftructive to equality; and as pernicious too ; becaufe it leads:'ta the eftablifhment of an ariftocracy of the rich. However, it muft not be abandoned. And the way of getting rid of the difficulty is to eftabith the -inequality as between department and department, leaving all the individuals in each de-
 
@@ -2733,7 +3087,8 @@ fuch as is {tated above. If the whole of the direct contributions paid by a grea
 
 ( 264 )
 
-the whole paid by the inhabitants of the latter— we may fairly affume one-third more. Then the 12,700 inhabitants, or 2,193 voters of the canton will pay as much as 19,050 inhabitants, or 3,289 voters of the other cantons, which are nearly the eftimated proportion of inhabitants and voters of five other cantons. Now the 2,193 voters will, as I before faid, fend only ten deputies to the affembly ; the 3,289 voters will fend fixteen. Thus, for an equal fhare in the contribution of the whole commune, there will be a difference of /ixteen voices to fen in voting for deputies to be chofen on the principle of reprefenting the general contribution of the whole commune.
+the whole paid by the inhabitants of the latter— we may fairly affume one-third more. Then the 12,700 inhabitants, or 2,193 voters of the canton will pay as much as 19,050 inhabitants, or 3,289 voters of the other cantons, which are nearly the eftimated proportion of inhabitants and voters of five other cantons. Now the 2,193 voters will, as
+I before faid, fend only ten deputies to the affembly ; the 3,289 voters will fend fixteen. Thus, for an equal fhare in the contribution of the whole commune, there will be a difference of /ixteen voices to fen in voting for deputies to be chofen on the principle of reprefenting the general contribution of the whole commune.
 
 By the fame mode of computation we fhall find 15,875 inhabitants, or 2,741 voters of the other cantons, who pay one-/ixth LEss to the contribution of the whole commune, will have three voices MORE than the 12,700 inhabitants, or 2,193 voters of the one canton.
 
@@ -2749,7 +3104,8 @@ claw and bite each other to their mutual deftruction. ,
 
 I am afraid I have gone too far into their way of confidering the formation of a conftitution.
 They have much, but bad, metaphyfics ; much, but bad, geometry; much, but falfe proportionate arithmetic ; but if it were all as exact as metaphylics, geometry, and arithmetic ought to be, and if their fchemes were perfectly confiftent in all their parts, it would make only a more fair and fightly vifion.
-It is remarkable, that in a great arrangement of mankind, not one reference whatfoever is to be found to any thing moral or any thing politic ; nothing that relates to the concerns, the actions, the paffions, the interefts of men. Hominem non JSapiunt,
+It is remarkable, that in a great arrangement of mankind, not one reference whatfoever is to be found to any thing moral or any thing politic ; nothing that relates to the concerns, the actions, the paffions, the interefts of men. Hominem non
+JSapiunt,
 
 You fee I only confider this conftitution as electoral, and leading by fteps to the National Affembly. Ido not enter into the internal government of the: Departments, and their genealogy through the Communes and Cantons. Thefe local governments are, in the original plan, to be as nearly as poffible compofed in the fame manner and on the fame principles with the elective affemblies.
 They are each of them bodies perfectly compact
@@ -2766,7 +3122,9 @@ the’ ambafladors from each independent republic.
 Such in reality isthe National Affembly, and -fuch governments I admit do exift in the world, though in forms infinitely more fuitable to the local and habitual circumftances of their people. But fuch affociations, rather than bodies politic, have generally been the effect of neceffity, not choice; and I believe the prefent French power is the very firft body of citizens, who, having obtained full authority to do with their country what they pleafed, have chofen to diffever it in this barbarous manber. ~ It is impoffible not to obferve, that in the fpirit of this. geometrical diftribution, and arithmetical arrangement, thefe pretended citizens treat France
 
 exactly like a country of conqueft. | Acting as
-conquerors, they have imitated the policy of the harfheft of that harfh race. The policy of fuch barbarous victors, who contemn a fubdued people, and iofult their feelings, has ever been, as much as in them lay, to deftroy all veftiges of the antient country, 1n religion, in polity, in laws, and in manners; to confound all territorial limits ; to produce a general poverty; to put up their properties to auction; to crufh their princes, nobles, and pontiffs ; to lay low every thing which had lifted its head above the level, or which. could ferve to ‘combine or rally, in: their diftreffes, the difbanded people, under the ftandard of old opinion. They have made France free in the manner in which thofe fincere friends to the rights of mankind, the Romans, freed Greece, Macedon, and other nations.
+conquerors, they have imitated the policy of the harfheft of that harfh race. The policy of fuch barbarous victors, who contemn a fubdued people, and iofult their feelings, has ever been, as much as in them lay, to deftroy all veftiges of the antient country, 1n religion, in polity, in laws, and in manners; to confound all territorial limits ; to produce a general poverty; to put up their properties to auction; to crufh their princes, nobles, and pontiffs ; to lay low every thing which had lifted its head above the level, or which. could ferve to
+‘combine or rally, in: their diftreffes, the difbanded people, under the ftandard of old opinion. They have made France free in the manner in which thofe fincere friends to the rights of mankind, the
+Romans, freed Greece, Macedon, and other nations.
 They deftroyed the bonds of their union, under colour
 
 ( 2% }
@@ -2774,7 +3132,8 @@ They deftroyed the bonds of their union, under colour
 colour of providing for the independence of each of their cities.
 
 When the members. who compof thefe new bodies of cantons, communes, and departments, arrangements purpofely produced through the medium of confufion, begin to aét, they will find themfelves, in a great meafure, {trangers to one another.
-The electors and elected throughout, efpecially in the rural cantons, will be frequently without any civil habitudes or connections, or any of that natural dif. cipline which is the foul of a true republic. Magiftrates and collectors of revenue are aow no longer acquainted with their diftricts, bifhops with their diocefes, or curates with their parifhes. Thefe new colonies of the rights of men bear a {trong refemblance to that fort of military colonies which Tacitus has obferved upon in the declining policy of Rome. In better and wiler days phate courfe they took with foreign nations) they were careful to make the elements of a methodical fubordination and fettlement to be coeval; and even to lay the foundations of civil difcipline in the military*. But, wien all the good arts had fallen into ruin, they proceeded, as your affembly does, upon the equality of men, and with as little judgment, and as little care for thofe things which make a republic toler-
+The electors and elected throughout, efpecially in the rural cantons, will be frequently without any civil habitudes or connections, or any of that natural dif. cipline which is the foul of a true republic. Magiftrates and collectors of revenue are aow no longer acquainted with their diftricts, bifhops with their diocefes, or curates with their parifhes. Thefe new colonies of the rights of men bear a {trong refemblance to that fort of military colonies which Tacitus has obferved upon in the declining policy of
+Rome. In better and wiler days phate courfe they took with foreign nations) they were careful to make the elements of a methodical fubordination and fettlement to be coeval; and even to lay the foundations of civil difcipline in the military*. But, wien all the good arts had fallen into ruin, they proceeded, as your affembly does, upon the equality of men, and with as little judgment, and as little care for thofe things which make a republic toler-
 
 * Non, ut olim, univerfe legiones deducebantur cum tri-
 bunis, et centurionibus, et {ui cujufque ordinis militibus, ut confenfu et caritate rempublicam afficerent; fed ignoti inter fe, diverfis manipulis, fine rectore, fine affe€tibus mutuis, --quafi ex alio genere mortalium, repente in unum collecti, numerus magis quam colonia. Tac. Annal, 1. 14. fect. 27. All this will be ftill more applicable to the unconneéted, rotatory, biennial national affemblies, in this abfurd and fenfelefs conttifution.
@@ -2800,7 +3159,9 @@ With you the elective aflembly is the fovereign, and the fole fovereign : all th
 
 -of our reprefentation. This is the center of our
 
-unity. ‘This government of reference is a truftee for the whole, and not for the parts. So is the other branch of our public council, I mean the houfe of Jords, Wiaith us the king and the lords are feveral and joint fecurities for the equality of each diftnct, each province, each city. When did you hear in Great Britain of any province fuffering from the inequality of its reprefentation ; what diftrict from having no reprefentation at all? Not only our monarchy and our peerage fecure the equality on
+unity. ‘This government of reference is a truftee for the whole, and not for the parts. So is the other branch of our public council, I mean the houfe of
+Jords, Wiaith us the king and the lords are feveral and joint fecurities for the equality of each diftnct, each province, each city. When did you hear in
+Great Britain of any province fuffering from the inequality of its reprefentation ; what diftrict from having no reprefentation at all? Not only our monarchy and our peerage fecure the equality on
 
 which our unity depends, but it is the fpirit of the
 
@@ -2815,7 +3176,8 @@ Your new conftitution is the very reverfe of ours in its principle ; and I am af
 There are three elections before he is chofen: two fets of magiftracy intervene between him and the primary affembly, fo as to render him, as I have faid, an ambaflador of a ftate, and not the reprefentative of the people’ within a ftate. By this the whole fpirit of the election is changed; nor can any corrective your conftitution-mongers have devifed render him any thing elfe than what he is. The very attempt to do it would inevitably introduce a confufion, if poffible, more horrid than the prefent.
 There is no way to make a connexion between the original conftituent and the reprefentative, but -by the circuitous means which may lead the candidate to apply in the firft inftance to the primary eleétors, in order that by their authoritative inftruc~ tions (and fomething more perhaps) thefe primary
 
-electors may force the two fucceeding bodies of ' electors
+electors may force the two fucceeding bodies of
+' electors
 
 ( 271 )
 
@@ -2829,9 +3191,11 @@ What is it we all feek for in an election? To an{wer its real purpofes, you muft
 C, ye 9
 
 equally with the worft into this Limbus Patrunt:
-Their bottoms are fuppofed foul, and they muft go into dock to be refitted. Every man who has ferved in an affembly is ineligible for two years after. Juft as thefe magiftrates begin to learn their trade, like chimney-{weepers, they are difqualified for exercifing it. Superficial, new, petu-Jant acquifition, and interrupted, dronifh, broken, ill recollection, is to be the deftined character of all your future governors. Your conftitution has too much of jealoufy to have much of fenfe in it. You confider the breach of truft in the reprefentative fo principally, that you do not at all regard the quef=
+Their bottoms are fuppofed foul, and they muft go into dock to be refitted. Every man who has ferved in an affembly is ineligible for two years after. Juft as thefe magiftrates begin to learn their trade, like chimney-{weepers, they are difqualified for exercifing it. Superficial, new, petu-
+Jant acquifition, and interrupted, dronifh, broken, ill recollection, is to be the deftined character of all your future governors. Your conftitution has too much of jealoufy to have much of fenfe in it. You confider the breach of truft in the reprefentative fo principally, that you do not at all regard the quef=
 tion of his fitnefs to execute it. |
-_. This purgatory interval is not unfavourable to 2 faithlefs reprefentative, who may be as good a canvaffer as he was abad governor. In this time he may cabal himfelf into a fuperiority over the wifeft and moft virtuous. As, in the end, all the members of this elective conftitution are equally fugitive, and exift only for the election, they may be no longer the fame perfons who had chofen him, to whom he is to be refponfible when he folicits for a renewal of his truft. To call all the fecondary electors of the Commune to account, is ridiculous, impracticable, and unjuft; they may themfelves have been deceived in their choice, as the third fet of eleCtors, thofe of the Department, may be in theirs. In your
+_. This purgatory interval is not unfavourable to 2 faithlefs reprefentative, who may be as good a canvaffer as he was abad governor. In this time he may cabal himfelf into a fuperiority over the wifeft and moft virtuous. As, in the end, all the members of this elective conftitution are equally fugitive, and exift only for the election, they may be no longer the fame perfons who had chofen him, to whom he is to be refponfible when he folicits for a renewal of his truft. To call all the fecondary electors of the
+Commune to account, is ridiculous, impracticable, and unjuft; they may themfelves have been deceived in their choice, as the third fet of eleCtors, thofe of the Department, may be in theirs. In your
 
 elections refponfibility cannot exift.
 The legiflators who framed the antient republics
@@ -2870,7 +3234,8 @@ C 263
 
 mere tricks ; but tracing their policy through their actions, I think I can diftinguifh the arrangements by which they propofe to hold thefe republics together. The firft, is the confi/cation, with the compulfory paper currency annexed to it; the fecond, is the fupreme power of the city of Paris ; the third, is the general army of the ftate. Of this laft I fhall referve what I have to fay, until I come to confider the army as an head by itfelf.
 
-As to the operation of the firft (the confifcation and paper currency) merely as a cement, I cannot deny that thefe, the one depending on the other, may for fome time compofe fome fort of cement, if their madnefs and folly in the management, and in the tempering of the parts together, does not produce a repulfion in the very outfet. But allowing to the fcheme fome coherence and fome duration, it appears to mie, that if, after a while, the confifcation fhould not be found fufficient to fupport the paper coinage (as } am morally certain it will not) then, inftead of cementing, it will add infinitely to the diffociation, diftraction, and confufion of thefe confederate republics, both with relation to each other, and to the feveral parts within themfelves. But if the confifcation fhould fo far fucceed as to fink the paper currency, the cement is gone with the circulation. Inthe mean time its binding force will be very uncertain, and it will ftraiten or relax with every variation in the credit of the paper.
+As to the operation of the firft (the confifcation and paper currency) merely as a cement,
+I cannot deny that thefe, the one depending on the other, may for fome time compofe fome fort of cement, if their madnefs and folly in the management, and in the tempering of the parts together, does not produce a repulfion in the very outfet. But allowing to the fcheme fome coherence and fome duration, it appears to mie, that if, after a while, the confifcation fhould not be found fufficient to fupport the paper coinage (as } am morally certain it will not) then, inftead of cementing, it will add infinitely to the diffociation, diftraction, and confufion of thefe confederate republics, both with relation to each other, and to the feveral parts within themfelves. But if the confifcation fhould fo far fucceed as to fink the paper currency, the cement is gone with the circulation. Inthe mean time its binding force will be very uncertain, and it will ftraiten or relax with every variation in the credit of the paper.
 
 One thing only is certain in this fcheme, which -is an effect feemingly collateral, but dire&t, I have no dowbt, in the minds of thofe who condu& this
 
@@ -2887,11 +3252,17 @@ But if we take into confideration the other part effentially connected with it (
 principal and fubordinate, Parifian and provincial, 4 all
 
 ( 278) ;
-all the reprefentacive of money, and perhaps a full tenth part of all the land in France, which has now acquired the worlt and moft pernicious part of the evil of a paper circulation, the greateft poffible uncertainty in its value. They have reverfed the Latonian kindnefs to the landed property of Delos. They have fent theirs to be blown about, like the light fragments of a wreck, oras et littora circum. The new dealers being all habitually adventurers, and without any fixed habits or local predilections, will purchafe to job out again, as the market of paper, or of money, or of iand fhall prefent an advantage. For though an holy bifhop thinks that agriculture. will derive great advantages from the “ enlightened” ulurers who are to purchafe the church confifcations, I, who am not a good, but an old farmer, with great humility beg leave to tell his late lordfhip, that ufury is not a tutor of agriculture ; and if the word *« enlightened” be underftood according to the new dictionary, as it always is in your new fchools, J cannot conceive how a man’s not believing in God can teach him to cultivate the earth with the leaft of any additional fkill or encouragement, “* Diis immortalibus fero,” faid an old Roman, when he held one handle of the plough, whilft Death held the other. Though you were to join in the commiffion all the directors of the two academies to the directors of the Cafe d’E/compte, one old experienced peafant is worth them all. I have got more information, upon one curious and interefting branch of hufbandry, in one fhort converfation with one Carthufian monk, than I have derived from all the Bank directors that I have ever con-
+all the reprefentacive of money, and perhaps a full tenth part of all the land in France, which has now acquired the worlt and moft pernicious part of the evil of a paper circulation, the greateft poffible uncertainty in its value. They have reverfed the Latonian kindnefs to the landed property of Delos. They have fent theirs to be blown about, like the light fragments of a wreck, oras et littora circum. The new dealers being all habitually adventurers, and without any fixed habits or local predilections, will purchafe to job out again, as the market of paper, or of money, or of iand fhall prefent an advantage. For though an holy bifhop thinks that agriculture. will derive great advantages from the “ enlightened” ulurers who are to purchafe the church confifcations,
+I, who am not a good, but an old farmer, with great humility beg leave to tell his late lordfhip, that ufury is not a tutor of agriculture ; and if the word *« enlightened” be underftood according to the new dictionary, as it always is in your new fchools,
+J cannot conceive how a man’s not believing in
+God can teach him to cultivate the earth with the leaft of any additional fkill or encouragement,
+“* Diis immortalibus fero,” faid an old Roman, when he held one handle of the plough, whilft
+Death held the other. Though you were to join in the commiffion all the directors of the two academies to the directors of the Cafe d’E/compte, one old experienced peafant is worth them all. I have got more information, upon one curious and interefting branch of hufbandry, in one fhort converfation with one Carthufian monk, than I have derived from all the Bank directors that I have ever con-
 
 yerfed
 
-€ 279 ) verfed with. However, there is no caufe for apprehenfion from the meddling of money-dealers with rural ceconomy. Thefe gentlemen are too wife in their generation. At firft, perhaps, their tender and fufceptible imaginations may be captivated with the innocent and unprofitable delights of a paftoral life; but in a little time they will find that agriculture is a trade much more laborious, and much lefs lucrative than that which they had left. After making its panegyric, they will turn their backs on it like their great precurfor and prototype.—They may, like him, begin by finging “ Beatus ille”—but what will be the end ?
+€ 279 ) verfed with. However, there is no caufe for apprehenfion from the meddling of money-dealers with rural ceconomy. Thefe gentlemen are too wife in their generation. At firft, perhaps, their tender and fufceptible imaginations may be captivated with the innocent and unprofitable delights of a paftoral life; but in a little time they will find that agriculture is a trade much more laborious, and much lefs lucrative than that which they had left. After making its panegyric, they will turn their backs on it like their great precurfor and prototype.—They may, like him, begin by finging
+“ Beatus ille”—but what will be the end ?
 Sic cum locutus fenerator Alphius,
 
 Fam jam futurus rufticus
@@ -2908,7 +3279,8 @@ and to divert the whole of the hopes and fears of rs the
 
 Gr 23e. )
 
-the people from their ufual channels, into the impulfes, paffions, and fuperftitions of thofe who live on chances. They loudly proclaim their opinion, that this their prefent fyftem of a republic cannot pofibly exift withour this kind of gaming fund ; and that the very thread of its life 1s ee out of the ftaple of thefe fpeculations. The old gaming in funds was mifchievous enough undoubtedly ; but it was fo only to individuals. Even when it had its greateft extent, in the Miffifipi and South Sea, it affected but few, comparatively; where it extends further, as in lotteries, the fpirit has but a fingle objeét, But by bringing the currency of gaming into the minuteft matters, and engaging every body in it, and in every thing, a more dreadful epidemic diftemper of that kind 1s fpread than yet has appeared in the world, With you a man can neither earn nor buy his dinner, without a fpeculation. What he receives in the morning will not have the fame value at night. What he 1s compelled to take as pay for an old debt, will not be received as the fame when he is to contract a new one; nor will it be the fame when by prompt payment he would avoid contracting any debt at all. Induftry muft wither away. C&conomy mutt be driven from your country. Careful provifion will have no exiftence. Who will labour without knowing the amount of his pay? Who will fudy to encreafe what none can eftimate? who.will accumulate, when he does not know the value of what he faves?
+the people from their ufual channels, into the impulfes, paffions, and fuperftitions of thofe who live on chances. They loudly proclaim their opinion, that this their prefent fyftem of a republic cannot pofibly exift withour this kind of gaming fund ; and that the very thread of its life 1s ee out of the ftaple of thefe fpeculations. The old gaming in funds was mifchievous enough undoubtedly ; but it was fo only to individuals. Even when it had its greateft extent, in the Miffifipi and South
+Sea, it affected but few, comparatively; where it extends further, as in lotteries, the fpirit has but a fingle objeét, But by bringing the currency of gaming into the minuteft matters, and engaging every body in it, and in every thing, a more dreadful epidemic diftemper of that kind 1s fpread than yet has appeared in the world, With you a man can neither earn nor buy his dinner, without a fpeculation. What he receives in the morning will not have the fame value at night. What he 1s compelled to take as pay for an old debt, will not be received as the fame when he is to contract a new one; nor will it be the fame when by prompt payment he would avoid contracting any debt at all. Induftry muft wither away. C&conomy mutt be driven from your country. Careful provifion will have no exiftence. Who will labour without knowing the amount of his pay? Who will fudy to encreafe what none can eftimate? who.will accumulate, when he does not know the value of what he faves?
 TF you abftrack ic from its ufes in gaming, to accumulate your paper wealth, would be not the providence of a man, but the diftempered inftinct of a jackdaw.
 
 The
@@ -2918,7 +3290,8 @@ The
 
 matically making a nation of gamefters is this; that tho’ all are forced to play, few can underftand the game; and fewer {till are in a condition to avail themfelves of the knowledge. The many mutt be the dupes of the few who conduét the machine of thefe fpeculations. What effeét it muft have on the country-people is vifible. When the peafant firft brings his corn to market, the magiftrate in the towns obliges him to take the affignat at par 3 when he goes to the fhop with this money, he finds it feven per cent the worle for croffing the way. This market he will not readily refort to again. The townfiman can calculate from day to day: not fo the inhabitant of the country. The towns-people will be inflamed ! they will force the country-people to bring their corn. Refiftance will begin, and the meted of Paris and St. Dennis Tap be renewed through all France.
 
-What fignifies the empty compliments paid to the country by giving it perhaps more than its fhare in the theory of your reprefentation?. Where have you placed the real power over monied and Janded circulation? Where have you placed the means of raifing and falling the value of every man’s freehold. ‘The whole of the power obtained by this revolution will fettle in the towns among the burghers, and the monied direétors who lead them. Che landed gentleman, the yeoman, and the peafant have, none of them, habits, or inclinations, or experience, which can lead them to any fhare in this the fole fource of power and influence powleft inFrance. The very nature of acountry life,
+What fignifies the empty compliments paid to the country by giving it perhaps more than its fhare in the theory of your reprefentation?. Where have you placed the real power over monied and
+Janded circulation? Where have you placed the means of raifing and falling the value of every man’s freehold. ‘The whole of the power obtained by this revolution will fettle in the towns among the burghers, and the monied direétors who lead them. Che landed gentleman, the yeoman, and the peafant have, none of them, habits, or inclinations, or experience, which can lead them to any fhare in this the fole fource of power and influence powleft inFrance. The very nature of acountry life,
 
 the
 
@@ -2938,7 +3311,8 @@ of the money manager and director. In towns combination is natural. The habits o
 All thefe confiderations leave no doubt on my mind, that if this monfter of a conftitution can — continue, France will be wholly governed by the agitators in corporations, by focieties in the towns formed of directors of affignats, and truftees for the fale of church lands, attornies, agents, money-jobbers, fpeculators, and adventurers, compofing an ignoble oligarchy founded on the deftruction of the crown, the church, the nobility, and the people.
 Here end all the deceitful dreams and vifions of the equality and rights of men. In “ the Serbonian bog” of this bafe oligarchy they are all abforbed, funk, and loft for ever.
 
-Though human eyes cannot trace them, one would be tempted to think fome great offences in France muft cry to heaven, which has thought fit to punifh it with a fubjection to a vile and inglorious domination, in which no comfort or compenfation is to be found in any, even of thofe falfe fplendours, which, playing about other tyrannies, preyent mankind from feeling themfelves
+Though human eyes cannot trace them, one would be tempted to think fome great offences in
+France muft cry to heaven, which has thought fit to punifh it with a fubjection to a vile and inglorious domination, in which no comfort or compenfation is to be found in any, even of thofe falfe fplendours, which, playing about other tyrannies, preyent mankind from feeling themfelves
 
 difhonoured
 
@@ -2984,7 +3358,8 @@ will leave to their fuccefiors apparently nothing popular todo. ‘They will be 
 
 the very effence of a republican government. It holds
 
-[ oe holds a fort of middle place between the fupreme power exercifed by the people, or immediately delegated from them, and the mere executive. Of this there are no traces in your conftitution ; and in providing nothing of this kind, your Solons and Numas have, as much as in any thing elfe, difcovered a fovereign incapacity. 7
+[ oe holds a fort of middle place between the fupreme power exercifed by the people, or immediately delegated from them, and the mere executive. Of this there are no traces in your conftitution ; and in providing nothing of this kind, your Solons and
+Numas have, as much as in any thing elfe, difcovered a fovereign incapacity. 7
 
 Let us now turn our eyes to what they have done towards the formation of an executive power.
 For this they have chofen a degraded king.
@@ -2995,11 +3370,14 @@ To confider the French fcheme of an executive officer in its two natural divifio
 
 pofes
 
-( 289 ») ‘pofes the candidates, nor has a negative on the choice. He is not even:the public profecutor. He ferves only as a notary to authenticate the choice made of the judges in the feveral diftricts. By his officers he is to execute their fentence. When we look into the true nature of his authority, he appears to be nothing more than a. chief of bumbailiffs, ferjeants at mace, catchpoles, jailers, and hangmen. It is impoffible to place any thing called royalty in a more degrading -point of view. A thoulfand times better it had been for the dignity of this unhappy prince, that he had nothing at all to do with the admini-- ftration of juftice, deprived as he is of all that is venerable, and all that is confolatory in that* function, without power of originating any
+( 289 »)
+‘pofes the candidates, nor has a negative on the choice. He is not even:the public profecutor. He ferves only as a notary to authenticate the choice made of the judges in the feveral diftricts. By his officers he is to execute their fentence. When we look into the true nature of his authority, he appears to be nothing more than a. chief of bumbailiffs, ferjeants at mace, catchpoles, jailers, and hangmen. It is impoffible to place any thing called royalty in a more degrading -point of view. A thoulfand times better it had been for the dignity of this unhappy prince, that he had nothing at all to do with the admini-- ftration of juftice, deprived as he is of all that is venerable, and all that is confolatory in that* function, without power of originating any
 
-' procefs; without a power of fufpenfion, mitiga~ tion, or pardon. Every thing in juitice that is vile and odious is thrown upon him. It was not for nothing that the affembly has been at fuch pains to remove the ftigma from certain offices, when they were refolved to place the perfon who Jately had been their king in a fituation but one degree above the executioner, and in an office nearly _ of the fame quality. It is not in nature, that fituated as the king of the French now is, he can refpect himéelf, or can be refpected by others.
+' procefs; without a power of fufpenfion, mitiga~ tion, or pardon. Every thing in juitice that is vile and odious is thrown upon him. It was not for nothing that the affembly has been at fuch pains to remove the ftigma from certain offices, when they were refolved to place the perfon who
+Jately had been their king in a fituation but one degree above the executioner, and in an office nearly _ of the fame quality. It is not in nature, that fituated as the king of the French now is, he can refpect himéelf, or can be refpected by others.
 View this new executive officer on the fide of his political capacity, as he a¢ts under the orders of the national affembly. To execute laws is a royal office; to execute orders is not to be a king.
-However, a political executive magiftracy, though merely fuch, is a great truft. Ic is a wuft indeed U . that
+However, a political executive magiftracy, though merely fuch, is a great truft. Ic is a wuft indeed
+U . that
 
 , (490 1)
 that has much depending upon its faithful and diligent performance, both in the perfon prefiding in it and in all his fubordinates, -Means of performing this duty ought to be given by regulation; and difpofitions towards it ought to be infufed by the ctrcumftances attendant on the truft. It ought to be environed with dignity, authority, and confideration, and it ought to lead to glory. The office of execution is an office of exertion. It is not from impotence we are to expect the tafks of power. What fort of perfor is a king to command executory fervice, who has no means whatfoever to reward it ? Not ina permanent office ; not in a grant of land; no, not in a penfion of fifty pounds a year ; not in the vaineft and moft trivial title. In France the king is no more the fountain of honour than he is the fountain of juftice.
@@ -3015,7 +3393,8 @@ Executive magiftracy ought to be conftituted in such a manner, that thofe who co
 Tn vain will the law attempt to anticipate or to follow fuch ftudied neglects and fraudulent attentions. ‘To make men act zealoufly is not in the competence of law. Kings, even fuch as are truly kings, may and ought to bear the freedom of fubjects that are obnoxious to them. They amay too, without derogating from themfelves, bear even the authority of fuch perfons if it promotes their fervice. Jouis the XIIIth mortally hated the cardinal de Richlieu; but his fupport of that minifter againft his rivals was the fource of all the glory of his reign, and the folid foundation of his throne itfelf. Louis the XI1Vth, when come to the throne, did not love the cardinal Mazarin; but for his interefts he preferved him in power.
 When old, he detefted Louvois; but for years, whilft he faithfully ferved his greatnefs, he endured his perfon. When George the IId took Mr. Pitt, who certainly was not agreeable to him, into his councils, he did nothing which could humble a wife fovereign. But thefe minifters, who were chofen by affairs, not by affections, acted in the name of, and in truft for, kings; and not as their avowed, conttitutional, and oftenfible mafters. I think it impoffible that any king, when he has recovered his firft terrors, can cordially infufe vi-
 
-vacity and vigour into meafures which he knows Sia to
+vacity and vigour into meafures which he knows
+Sia to
 
 { a9 J
 
@@ -3028,14 +3407,17 @@ received
 
 A king circumftanced as the prefent, if he is totally {tupified by his misfortunes, fo as to think it not the neceflity, but the premium and privilege of life, to eat and fleep, without any regard to glory, never can be fit for the office. If he feels as men commonly feel, he muft be fenfible, that an officé fo circumftanced is one in which he can obtain na fame or reputation. He has no generous intereft that can excite him to action. At beft, his conduct will be paffive and defenfive. To inferior people fuch an office might be matter of honour. But . to be raifed to it, and to defcend to it, are different things, and fuggeft different fentiments. Does he really name the minifters ?’ They will have a fympathy with him. Are they forced upon him: The whole bufinefs between them and the nominal king will be mutual counteraction. [n all other countries, the office of minifters of ftate is of thé higheft dignity. In France it is full of peril and incapable of glory. Rivals however they will have in their nothingnefs, whilft fhallow ambition exifts in the world, or the défire of a miferable falary is an incentive to fhort-fighted avarice. Thofe conrpetitors of the minifters are enabled by your conflitution to attack them in their vital parts, whilft they have not the means of repelling their chargés in any other than the degrading character of culprits. The minifters of ftate in France are the only perfons in that country who are incapable of a fhare in
 
-the national councils. What minifters! Whar Ws councils !
+the national councils. What minifters! Whar
+Ws councils !
 
 ( 294 )
 
 councils! What a nation !—But they are refponfible. It is a poor fervice that is to be had from refponfibility. The elevation of mind, to be derived from fear, will never make a nation glorious.
 Refponfibility prevents crimes. It’ makes all attempts againft the laws dangerous. But for a principle of active and zealous fervice, none but — idiots could think of it. Is the conduct of a war to be trufted to a man who may abhor its principle ; who, in every ftep he may take to render it fuccefsful, confirms the power of thofe by wham he is oppreffed? Will foreign ftates ferioufly treat with him who has no prerogative of peace or war; no, not fo much as in a fingle vote by himfelf or his minifters, or by any one whom he can poffibly influence. A ftate of contempt is not a ftate for a prince: better get rid of him at once.
 
-I know it will be faid, that thefe humours in the court and executive government will continue only through this generation; and that the king has been brought to declare the dauphin fhall be educated in a conformity to his fituation. If he is made to conform to his fituation, he will have ne education at all. His training muft be worfe even than that of an arbitrary manarch, If he reads,—whether he reads or not, fome good or evil genius will tell him his anceftors were kings, Thenceforward his obje& muft be to affert himfelf, and to avenge his parents. This you will fay js not his duty. That may be; but it is Nature; and whilft you pique Nature againft you, you do wnwifely to truft to Duty. In this futile fcheme
+I know it will be faid, that thefe humours in the court and executive government will continue only through this generation; and that the king has been brought to declare the dauphin fhall be educated in a conformity to his fituation. If he is made to conform to his fituation, he will have ne education at all. His training muft be worfe even than that of an arbitrary manarch,
+If he reads,—whether he reads or not, fome good or evil genius will tell him his anceftors were kings,
+Thenceforward his obje& muft be to affert himfelf, and to avenge his parents. This you will fay js not his duty. That may be; but it is Nature; and whilft you pique Nature againft you, you do wnwifely to truft to Duty. In this futile fcheme
 
 of
 
@@ -3054,13 +3436,17 @@ oe ee
 Fomoe D
 
 . your power to leave to your king the right of peace and war. What! to leave to the executive magiftrate the moft dangerous of all prerogatives ?
-I know none more dangerous; nor any one more neceflary to be fo trufted. Ido not fay that this prerogative ought to be trufted to your king, un-Jefs he enjoyed other auxiliary trufts along with it, which he does not now hold. But, if he did pofiefs them, hazardous as they are undoubtedly, advantages would arife from fuch conftitution, more than compenfating the rifque. There is no other way of keeping other potentates from intriguing diftinétly and perfonally with the members of your affembly, from intermeddling in all your concerns, and fomenting, in the heart of your country, the moft pernicious of all factions ; factions in the intereft and under the direction of foreign powers.
-From that worft of evils, thank God, we are ftill free. Your fkill, if you had any, would be well employed to find out indireét correctives and controls upon this perilous truft. If you did not like thofe which in England we have chofen, your leaders might have exerted their abilities in contriving better. ‘If it were neceffary to exemplify the confequences of fuch an executive government as yours, in the management of great affairs, I fhould refer you to the late reports of M. de Montmorin to the national affembly, and all the other proceedings relative to the differences between Great Britain and Spain. It would be treating your underftanding with difrefpeét to point them ‘out to you.
+I know none more dangerous; nor any one more neceflary to be fo trufted. Ido not fay that this prerogative ought to be trufted to your king, un-
+Jefs he enjoyed other auxiliary trufts along with it, which he does not now hold. But, if he did pofiefs them, hazardous as they are undoubtedly, advantages would arife from fuch conftitution, more than compenfating the rifque. There is no other way of keeping other potentates from intriguing diftinétly and perfonally with the members of your affembly, from intermeddling in all your concerns, and fomenting, in the heart of your country, the moft pernicious of all factions ; factions in the intereft and under the direction of foreign powers.
+From that worft of evils, thank God, we are ftill free. Your fkill, if you had any, would be well employed to find out indireét correctives and controls upon this perilous truft. If you did not like thofe which in England we have chofen, your leaders might have exerted their abilities in contriving better. ‘If it were neceffary to exemplify the confequences of fuch an executive government as yours, in the management of great affairs, I fhould refer you to the late reports of M. de Montmorin to the national affembly, and all the other proceedings relative to the differences between Great Britain and
+Spain. It would be treating your underftanding with difrefpeét to point them ‘out to you.
 I hear that the perfons who are called minifters have fignified an intention of refigning - their
 | places,
 
-€ 297 ) places. Iam rather aftonifhed that they have not refiened long fince. For the univerfe I would not have ftood in the fituation in which they have been for this laft twelvemonth. ‘They withed well, I take it for granted, to the Revolution. Let this fact be as it may, they could not, placed as they were upon an eminence, though an eminence of humiliation, but be the firft to fee collectively, and to feel each in his own department, the evils which have been produced by that revolution. In every ftep which they took, or forbore to take, they muft have felt the degraded fituation of their country, and their utter incapacity of ferving it.
-They are ina fpecies of fubordinate fervitude, in which no men before them were ever feen. Without confidence from their fovereign, on whom they were forced, or from the aflembly who ferced them upon him, all the noble functions of their office are executed by committees of the affembly, without any regard whatfoever to their perfonal, or their official authority. They are to execute, without power; they are to be refponfible, without difcretion; they are to deliberate, with-~ out choice. In their puzzled fituation, under two. fovereigns, over neither of whom they have any influence, they muft at in fuch a manner as (in effet, whatever they may intend) fometimes to betray the one, fometimes the other, and always to betray themfelves. Such has been their fituation; fuch muft be the fituation of thofe who fucceed them. I have much refpeét, and many good wifhes, for Mr. Necker. I-am obliged to him for attentions. I thought when his enemies Hi . had
+€ 297 ) places. Iam rather aftonifhed that they have not refiened long fince. For the univerfe I would not have ftood in the fituation in which they have been for this laft twelvemonth. ‘They withed well,
+I take it for granted, to the Revolution. Let this fact be as it may, they could not, placed as they were upon an eminence, though an eminence of humiliation, but be the firft to fee collectively, and to feel each in his own department, the evils which have been produced by that revolution. In every ftep which they took, or forbore to take, they muft have felt the degraded fituation of their country, and their utter incapacity of ferving it.
+They are ina fpecies of fubordinate fervitude, in which no men before them were ever feen. Without confidence from their fovereign, on whom they were forced, or from the aflembly who ferced them upon him, all the noble functions of their office are executed by committees of the affembly, without any regard whatfoever to their perfonal, or their official authority. They are to execute, without power; they are to be refponfible, without difcretion; they are to deliberate, with-~ out choice. In their puzzled fituation, under two. fovereigns, over neither of whom they have any influence, they muft at in fuch a manner as (in effet, whatever they may intend) fometimes to betray the one, fometimes the other, and always to betray themfelves. Such has been their fituation; fuch muft be the fituation of thofe who fucceed them. I have much refpeét, and many good wifhes, for Mr. Necker. I-am obliged to him for attentions. I thought when his enemies
+Hi . had
 
 Cag8oD had driven him from Verfailles, that his exile was a fubject of moft ferious congratulation—/ed multe urbes et publica vota vicerunt. We is now fitting on the ruins of the finances, and of the monarchy of France.
 
@@ -3072,7 +3458,8 @@ conftitution,
 
 ( 299 )
 
-conftitution, and from moft of their forms, they were well calculated to afford boch certainty and ftability to the laws, They had been a fafe ate lum to fecure thefe laws in all the revolutions of humour and opinion. They had faved that facred depofit of the country during the reigns of arbitrary princes, and the ftrugeles of arbitrary factions. They kept alive the memory and record of the conftitution, They were the great fecurity to private property ; which might be faid (when perfonal liberty had no exiftence) to be, in fact, as well guarded in France as in any other country. Whatever is fupreme in a ftate, ought to have, as much as poffible, its judicial authority fo conftituted as not only not te depend upon it, but in fome fort to balance it. It ought to give a fecurity to its juftice againit its power. It ought to make its judicature, as it were, fomething exterior to the ftate,
+conftitution, and from moft of their forms, they were well calculated to afford boch certainty and ftability to the laws, They had been a fafe ate lum to fecure thefe laws in all the revolutions of humour and opinion. They had faved that facred depofit of the country during the reigns of arbitrary princes, and the ftrugeles of arbitrary factions. They kept alive the memory and record of the conftitution,
+They were the great fecurity to private property ; which might be faid (when perfonal liberty had no exiftence) to be, in fact, as well guarded in France as in any other country. Whatever is fupreme in a ftate, ought to have, as much as poffible, its judicial authority fo conftituted as not only not te depend upon it, but in fome fort to balance it. It ought to give a fecurity to its juftice againit its power. It ought to make its judicature, as it were, fomething exterior to the ftate,
 
 Thefe parliaments had furnifhed, not the beft certainly, but fome confiderable corrective to the excef~ fes and vices of the monarchy. Such an independent. judicature was ten times more neceffary when a democracy became the abfolute power of the country.
 In that conftitution, elective, temporary, local judges, fuch as you have contrived, exercifing their dependent functions in a narrow fociety, muft be the worft of all tribunals, In them it will be vain to look for any appearance of juftice towards ftrangers, towards the obnoxious rich, towards the minority of routed parties, towards all thofe who jn the election have fupported unfuccefsful candidates. It will be impoffible to keep the new tribunals clear of the yore fpirit of faction. All
@@ -3102,7 +3489,9 @@ dies
 
 ( 302 )
 dies which they have made (if any they have made) are to be ufelefs to them. But to fupply thefe {tudies, they are to be fworn to obey all the rules, orders, and inftructions,; which from time to time they are to receive from the national affembly.
-Thefe if they fubmit to, they leave no ground of Jaw to the fubject. They become complete, and moft dangerous inftruments in the hands of the governing, power, which, in the midft of a caufe, or on the gee es of it, may wholly change the rule of decifion. If thefe orders of the National Affembly come to:be contrary to the will of the people who locally choofe thofe judges, fuch confufion mutt happen as is terrible to think of. For the judges owe their place to the local authority; and the commands they are {worn to obey come from thofe who have no fhare in their appointment. In the mean time they have the example of the court of Chatelet to encourage and guide them in the exercife of their functions. ‘That court is to try criminals fent to it by the National Affembly, or brought before it by other courfes of delaction. They fit under a guard, to fave their own lives. They know not by what law they judge, nor under what authority they act, nor by what tenure they hold.
+Thefe if they fubmit to, they leave no ground of
+Jaw to the fubject. They become complete, and moft dangerous inftruments in the hands of the governing, power, which, in the midft of a caufe, or on the gee es of it, may wholly change the rule of decifion. If thefe orders of the National Affembly come to:be contrary to the will of the people who locally choofe thofe judges, fuch confufion mutt happen as is terrible to think of. For the judges owe their place to the local authority; and the commands they are {worn to obey come from thofe who have no fhare in their appointment. In the mean time they have the example of the court of
+Chatelet to encourage and guide them in the exercife of their functions. ‘That court is to try criminals fent to it by the National Affembly, or brought before it by other courfes of delaction. They fit under a guard, to fave their own lives. They know not by what law they judge, nor under what authority they act, nor by what tenure they hold.
 It is thought that they are fometimes obliged to condemn at peril of their lives. This is not perhaps certain, nor can it be -afcertained; but when they acquit, we know, they have feen the perfons whom they difcharge, with perfect impunity to the actors, hanged at the door of their court.
 The affembly indeed promifes that they will form a bate of law, which fhall be fhort, fimple, clear, and
 
@@ -3125,12 +3514,19 @@ proceeds in the adminiftration of this critical object.
 
 Cit 308) object. It may enable us to form fome iudement how far it may be expedient in this country to imitate the martial policy of France.
 
-M. de la Tour du Pin, on the 4th of laft June, comes to give an account of the ftate of his department, as it exifts under the aufpices of the national affembly. No man knows it fo well; no man can exprefs it better. Addreffing himfelf to the National Affembly, he fays, “ His Majefty ‘has ¢his day fent me to apprize you of the multiplied diforders of which every day he receives “the moft diftreffing intelligence. The army
+M. de la Tour du Pin, on the 4th of laft June, comes to give an account of the ftate of his department, as it exifts under the aufpices of the national affembly. No man knows it fo well; no man can exprefs it better. Addreffing himfelf to the National Affembly, he fays, “ His Majefty
+‘has ¢his day fent me to apprize you of the multiplied diforders of which every day he receives
+“the moft diftreffing intelligence. The army
 “‘ (le corps militaire) threatens to fall into the moft |
-“‘ turbulent anarchy. Entire regiments have dared © to violate at once the refpect due to the laws, ‘¢to the King, to the order eftablifhed by your “¢ decrees, and to the oaths which they have taken ‘with the moft awful folemnity. Compelled by «my duty to give you information of thefe ex-< ceffes, my heart bleeds when I confider who they «are that have committed them. Thofe, againft «whom it is not in my power to withhold the « moft grievous complaints, are a part of that « very» foldiery which to this day have been fo < full of honour and loyalty, and with whom, for “« fifty years, I have lived the comrade and the
+“‘ turbulent anarchy. Entire regiments have dared © to violate at once the refpect due to the laws,
+‘¢to the King, to the order eftablifhed by your
+“¢ decrees, and to the oaths which they have taken
+‘with the moft awful folemnity. Compelled by «my duty to give you information of thefe ex-< ceffes, my heart bleeds when I confider who they «are that have committed them. Thofe, againft «whom it is not in my power to withhold the « moft grievous complaints, are a part of that « very» foldiery which to this day have been fo < full of honour and loyalty, and with whom, for
+“« fifty years, I have lived the comrade and the
 * friend. ,
 
-«© What incomprehenfible fpirit of delirium and « delufion has all at once led them aftray ? Whilft « you are indefatigable in eftablifhing uniformity in ‘* the empire, and moulding the whole into one co-« herent and confiftent body ; whilft the French are
+«© What incomprehenfible fpirit of delirium and « delufion has all at once led them aftray ? Whilft « you are indefatigable in eftablifhing uniformity in
+‘* the empire, and moulding the whole into one co-« herent and confiftent body ; whilft the French are
 
 “ taught by you, at once the refpeét which the x «° laws
 
@@ -3200,17 +3596,22 @@ C 3064)
 
 laws owe to the rights of man, and that whicli the citizens owe to the laws, the adminiftration of the army prefents nothing but difturbance and confufion. I fee in more than one corps the bonds of difcipline relaxed or broken; the moft unheard-of pretenfions avowed direétly and without any difguife ; the ordinances without force ; the chiefs without authority; the military cheft and the colours carried off; the authority of
 the King himfelf (vi/um teneatis|] proudly de-
-fied ; the officers defpifed, degraded, threatened, driven away, and fome of them prifoners in the tmidft of their corps, dragging on a precarious life © in the bofom of difguft and humiliation, To fill up the meafure of all thefe horrors, the commandants of places have. had their throats cut, under the eyes, and almoft in the arms of their own foldiers, “ Thefe evils are great; but they are not the worlt confequences which may be produced by fuch military infurrections. Sooner or later they may menace the nation itfelf. The nature of things requires, that the army fhould never ac but as an infirument. ‘The moment that, erect+ ing itfelf into a deliberative body, it fhall a& according to its own refolutions, the governs ment, be it what it may, will immediately degenerate into a military democracy , a {pecies of political monfter, which has always ended by dea vouring thofe who have produced it. «© After all this, who muft not be alarmed at the irregular confultations, and turbuleng committees, formed in fome regiments by the “ common
+fied ; the officers defpifed, degraded, threatened, driven away, and fome of them prifoners in the tmidft of their corps, dragging on a precarious life © in the bofom of difguft and humiliation, To fill up the meafure of all thefe horrors, the commandants of places have. had their throats cut, under the eyes, and almoft in the arms of their own foldiers,
+“ Thefe evils are great; but they are not the worlt confequences which may be produced by fuch military infurrections. Sooner or later they may menace the nation itfelf. The nature of things requires, that the army fhould never ac but as an infirument. ‘The moment that, erect+ ing itfelf into a deliberative body, it fhall a& according to its own refolutions, the governs ment, be it what it may, will immediately degenerate into a military democracy , a {pecies of political monfter, which has always ended by dea vouring thofe who have produced it. «© After all this, who muft not be alarmed at the irregular confultations, and turbuleng committees, formed in fome regiments by the
+“ common
 
 ¢ - 37.:)
-€‘common foldiers and. non-commiffioned of-“ ficers, without the knowledge, or even in “contempt of the authority of their fuperi-
+€‘common foldiers and. non-commiffioned of-
+“ ficers, without the knowledge, or even in
+“contempt of the authority of their fuperi-
 * ors ; although the prefence and concurrence of
 * thofe fuperiors could give no authority to fuch
 “¢ monftrous democratic aflemblies [comices.}’’
 
 It is not neceffary to add much to this finifhed picture: finifhed as far as its canvas admits; but, as I apprehend, not taking in the whole of the nature and complexity of the diforders of this military democracy, which, the minifter at war truly and wifely obferves, wherever it exifts, muft be the true conftitution of the ftate, by whatever formal appellation it may pafs. For, though he informs the affembly, that the more confiderable part of the army have not caft off their obedience, but are ftill attached to their duty, yet thofe travellers who have feen the corps whofe conduét is the beft, rather obferve in them the abfence of mutiny than the exiftence of difcipline.
 
-I cannot help paufing here for a moment, to reflect upon the expreffions of furprife which this Minifter has let fall, relative to the exceffes he relates. To him the departure of the troops from their antient principles of loyalty and honour feems quite inconceivable. Surely thofe to whom he addreffes himfelf know the caufes of it but too well. They know the doétrines which they have preached, the decrees which they have paffed, the practices which they have countenanced. The foldiers remember the 6th of October. They recollect the French guards. They have not forgot the taking of the King’s caftles in Paris, and
+I cannot help paufing here for a moment, to reflect upon the expreffions of furprife which this
+Minifter has let fall, relative to the exceffes he relates. To him the departure of the troops from their antient principles of loyalty and honour feems quite inconceivable. Surely thofe to whom he addreffes himfelf know the caufes of it but too well. They know the doétrines which they have preached, the decrees which they have paffed, the practices which they have countenanced. The foldiers remember the 6th of October. They recollect the French guards. They have not forgot the taking of the King’s caftles in Paris, and
 
 2 at
 
@@ -3222,7 +3623,8 @@ at Marfeilles. That they murdered, with impunity,> the governors in both places,
 
 9,
 
-to array itfelf in all its terrors, and to call forth all its majefty. He defires that the grave and fevere principles announced by them may give vigour to the King’s proclamation. After this we fhould have looked for courts civil and martial ; breaking of fome corps, decimating others, and all the terrible means which neceffity has employed in fuch cafes to arreft the progrefs of the moft terrible of all evils; particularly, one might expeét, that a ferious inquiry would be made into the murder of commandants in the view of their foldiers. Not one word of all this, or of any thing like it. After they had been told that the foldiery trampled upon the decrees of the affembly promulgated by the King, the affembly pafs new decrees; and they authorife the King to make new proclamations. After the Secretary at War had {tated that the regiments had paid no regard to oaths prétés avec la plus impofante folemnite—they propofe—what? More oaths.
+to array itfelf in all its terrors, and to call forth all its majefty. He defires that the grave and fevere principles announced by them may give vigour to the King’s proclamation. After this we fhould have looked for courts civil and martial ; breaking of fome corps, decimating others, and all the terrible means which neceffity has employed in fuch cafes to arreft the progrefs of the moft terrible of all evils; particularly, one might expeét, that a ferious inquiry would be made into the murder of commandants in the view of their foldiers. Not one word of all this, or of any thing like it. After they had been told that the foldiery trampled upon the decrees of the affembly promulgated by the King, the affembly pafs new decrees; and they authorife the King to make new proclamations. After the
+Secretary at War had {tated that the regiments had paid no regard to oaths prétés avec la plus impofante folemnite—they propofe—what? More oaths.
 
 ~ They renew decrees and proclamations as they ex-
 
@@ -3237,7 +3639,8 @@ To prevent the mifchiefs arifing from confpira~ cies, irregular confultations, f
 That this remedy would be pleafing to the foldiers, as they are defcribea by Mr. de la Tour du Pin, 1 ean readily believe; and that, however mutinous otherwife, they will dutifully fubmit themfelves to thefe royal proclamations. But I fhould queftion whether all this civic {wearing, clubbing, and feafting, would difpofe them more than at prefent they are difpofed, to an obedience to their off-
 
 * Comme fa Majefté y a reconnu, non une fyftéme d’affo-
-ciations particuliéres, mais une réunion de volontés de tous les Frangois pour la liberté et la profperité communes, ainfi pour Je maintien de l’ordre publique; il a penfé qu’il convenoit que chaque regiment prit part a ces fétes civiques pour multiplier les yapports, et referrer les liens d’union entre les citoyens et les troupes.-Left I fhould not be credited, I infert the words, authorifing the troops to feait with the popular confederacies.
+ciations particuliéres, mais une réunion de volontés de tous les Frangois pour la liberté et la profperité communes, ainfi pour
+Je maintien de l’ordre publique; il a penfé qu’il convenoit que chaque regiment prit part a ces fétes civiques pour multiplier les yapports, et referrer les liens d’union entre les citoyens et les troupes.-Left I fhould not be credited, I infert the words, authorifing the troops to feait with the popular confederacies.
 
 cers ;
 
@@ -3250,7 +3653,8 @@ doubt might well arife, whether the converfations
 
 at thefe good tables, would fir them a great deal the better for the character of mere inftruments, which this veteran officer and ftatefman juftly obferves, the nature ef things always requires an army to be.
 
-Concerning the likelihood of this improvement in difcipline, by the free converfation of the foldiers with the municipal feftive focieties, which is thus officially encouraged by royal authority and fanction, we may judge by the ftate of the municipalities themfelyes, furnifhed to us by the war minifter in this very fpeech, He conceives good hopes of the fuccefs of his endeavours towards re-{toring order for the prefent from the good difpofition of certain regiments; but he finds fomething cloudy with regatd to the future. As to preventing the return of confufion “ for this, the adminiftra-«tion (fays he) cannot be anfwerable to yoti, as “long as they fee the municipalities arrogate to *‘ themfelves an authority over the troops, which « your inftitutions have referved wholly to the mo-« narch. You have fixed the limits of the military «authority and the municipal authority. You «‘ have bounded the action, which you have per-«© mitred to the latter over the former, to the right
+Concerning the likelihood of this improvement in difcipline, by the free converfation of the foldiers with the municipal feftive focieties, which is thus officially encouraged by royal authority and fanction, we may judge by the ftate of the municipalities themfelyes, furnifhed to us by the war minifter in this very fpeech, He conceives good hopes of the fuccefs of his endeavours towards re-{toring order for the prefent from the good difpofition of certain regiments; but he finds fomething cloudy with regatd to the future. As to preventing the return of confufion “ for this, the adminiftra-«tion (fays he) cannot be anfwerable to yoti, as
+“long as they fee the municipalities arrogate to *‘ themfelves an authority over the troops, which « your inftitutions have referved wholly to the mo-« narch. You have fixed the limits of the military «authority and the municipal authority. You «‘ have bounded the action, which you have per-«© mitred to the latter over the former, to the right
 * of requifition; but never did the letter or the
 “ fpirit of your decrees authorife the commons in thefe municipahties to break the officers; to try
 
@@ -3258,7 +3662,12 @@ Concerning the likelihood of this improvement in difcipline, by the free converf
 
 ( 3842 9)
 
-“them, to. give orders to the foldiers, to drive ‘«« them from the pofts committed to their guard, to “< ftop them in their marches ordered by the King, << or, in a word, to enflave the troops to the caprice “of each of the cities or even market towns “ through which they are to pafs.”
+“them, to. give orders to the foldiers, to drive
+‘«« them from the pofts committed to their guard, to
+“< ftop them in their marches ordered by the King,
+<< or, in a word, to enflave the troops to the caprice
+“of each of the cities or even market towns
+“ through which they are to pafs.”
 
 Such is the character and difpofition of the municipal fociety which is.to reclaim the foldiery, to bring thern back to the true principles of military fubordination, and to render them machines in the hands of the fupreme power of the country! Such are the diftempers of the French troops! Such is their cure! As the army is, fo is the navy. The municipalities fuperfede the orders of the affembly, and the feamen in their turn fuperfede the orders of the municipalities, From my heart I pity the condition of a refpectable fervant of the public, like this war minifter, obliged in his old age to pledge the affembly in their civic cups, and to -enter with an hoary head into all the fantaftick vagaries of thefe juvenile politicians. Such fchemes are not like propofitions coming from a man of fifty years wear and tear among{ft mankind, They feem rather: fuch as ought to be expected from thofe grand compounders in politics, who fhorten the road to their degrees in the ftate ; and have a certain inward fanatical affurance and illumination upon all fubjects ; upon the credit of which one of their doctors has thought fir, with great applaufe, and greater fuccefs, to caution the affembly not to attend to old men, or to any perfons who valued themfelves upon their experience, I fuppofe all the minifters of ftate muft qua-
 
@@ -3297,7 +3706,8 @@ will
 
 (tare 2
 
-will command thofe troops which are neceffary for their protection. Indeed they muft command them or court them. The municipalities, by the necef-_fity of their fituation, and by the republican powers they have obtained, muft, with relation to the military, be the mafters, or the fervants, or the confederates, or each fucceffively ; or they muft make a jumble of all together, according to circumftances, What government is there to coerce the army but the municipality, or the municipality but the army? To preferve concord where authority is extinguifhed, at the hazard of all confequences, the affembly attempts to cure the diftempers by the diftempers themfelves; and they hope to preferve themfelves from a purely military democracy, by giving it a debauched intereft in the municipal.
+will command thofe troops which are neceffary for their protection. Indeed they muft command them or court them. The municipalities, by the necef-_fity of their fituation, and by the republican powers they have obtained, muft, with relation to the military, be the mafters, or the fervants, or the confederates, or each fucceffively ; or they muft make a jumble of all together, according to circumftances,
+What government is there to coerce the army but the municipality, or the municipality but the army? To preferve concord where authority is extinguifhed, at the hazard of all confequences, the affembly attempts to cure the diftempers by the diftempers themfelves; and they hope to preferve themfelves from a purely military democracy, by giving it a debauched intereft in the municipal.
 
 If the foldiers once come to mix for any time in the municipal clubs, cabals, and confederacies, an elective attraction will draw them to the loweft and moft defperate part. With them will be their habits, affections, and fympathies. The military con-{piracies, which are to be remedied by civic confeaeracies; the rebellious municipalities, which are to be rendered obedient by furnifhing them with the. means of feducing the very armies of the ftate that are to keep them in order; all thefe chimeras of a monftrous and portentous policy, muft aggravate the confufions from which they have arifen. There muft be blood. The want of common judgment manifefted in the conftruction of all their defcriptions of forces, and in all their kinds of civil and judicial authorities, will make it fow. Diforders
 
@@ -3350,7 +3760,8 @@ officers
 (. 439)
 
 officers are known at belt to be only permiffive, and on their good behaviour. In fact, there have been many inftances in which they have been cafhiered by their corps. Here is a fecond negative on the choice of the king ; a negative as effectual at leaft as the other of the affembly. The foldiers know already that it has been a queftion, not ill received in the national affembly, whether they ought nor to have the direc choice of their officers, or fome proportion of them? When fuch matters are ia deliberation, it is no extravagant fuppofition that they will incline to the opinion moft favourable to their pretenfions. They will not bear to be deemed the army of an imprifoned king, whilft another army in the fame country, with whom too they are to feaft and confederate, is to be confidered as the free army of a free conftirution.
-They will cait their eyes on the other and more permanent army; I mean the municipal. That corps, they well know, does actually elect its own officers. They may not be able to difcern the grounds of diftintion on which they are not to elect a Marquis de la Fayette (or what is his new name) of their own? If this election of a commander in chief be a part of the rights of men, why not of theirs ? They fee elective juftices of peace, elective ; judges, elective curates, elective bifhops, elective Municipalities, and elective commanders of the Parifian army.— Why fhould they alone be excluded ?
+They will cait their eyes on the other and more permanent army; I mean the municipal. That corps, they well know, does actually elect its own officers. They may not be able to difcern the grounds of diftintion on which they are not to elect a Marquis de la Fayette (or what is his new name) of their own? If this election of a commander in chief be a part of the rights of men, why not of theirs ? They fee elective juftices of peace, elective ; judges, elective curates, elective bifhops, elective
+Municipalities, and elective commanders of the Parifian army.— Why fhould they alone be excluded ?
 Are the brave troops of France the only men in that nation who are not the fit judges of military merit, and of the qualifications neceflary for a commander in chief? Are they paid by the ftate,
 
 3 and
@@ -3370,7 +3781,8 @@ s
 
 re
 The king is to call ott troops to act againft his people, when the world has been told, and the affertion is ftill ririging in our ears, that troops ought not to fire on citizens. The colonies affert to themfelves an independent conftitution and a free trade. They muft be conftrained by troops.
-In what chapter of your code of the rights of men are they able to read, that it is a part of the rights of men to have their commerce monopolized and reftrained for the benefit of others, As the co-Jonifts rife on you, the negroes rife on them.
+In what chapter of your code of the rights of men are they able to read, that it is a part of the rights of men to have their commerce monopolized and reftrained for the benefit of others, As the co-
+Jonifts rife on you, the negroes rife on them.
 Troops again—Maflacre, torture, hanging ! Thefe are your rights of men! Thefe are the fruits of metaphyfic declarations wantonly made, and fhamefully retracted! It was but the other day that the farmers of land in one of your provinces refufed to pay fome forts of rents
 
 _ to the lord of the foil. In confequence of this
@@ -3388,7 +3800,8 @@ principles, and follow the examples, which have been guarantied by their own app
 
 The leaders teach the people to abhor and reject all feodality as the barbarifm of tyranny, and they tell them afterwards how much of that barbarous tyranny they are to bear with patience. Ais they are prodigal of light with regard to grievances, fo the people find them fparing in the extreme with regard tg redrefs. They know that not only-certain quit-rentsand perfonal duties, which you have permitted them to redeem (but have. furnifhed no money for the redemption) areas nothing to thofe burthens fer which you have made no provifion at all. They know, that almoft the whole fyftem of landed property in its origin is feudal; that it 1s the diftribution of the poffeffions of the original proprietors, made by a barbarous conqueror to his barbarous inftruments; and that the moft grievous effects of the conqueft are the land rents of every kind, as without queftion they are..
 
-The peafants, in all probability, are the de. fcendants of thefe antient proprietors, Romans or Gauls. But if they fail, in any degree, in the titles which they make on the.principles of antiquaries and lawyers, they retreat into the citadel of the rights of men. There they find that men are equal; and the earth, the kind and equal. mother of all, ought not to be monopolized to fefter the. pride and luxury cf any men, who by nature are no better than ‘themfelves, and who, if they do not labour for their bread, are ‘worfe. ‘They ifind, - that by the laws of nature ‘the occupant and fubg@usr of the foil is the true proprietor; that there
+The peafants, in all probability, are the de. fcendants of thefe antient proprietors, Romans or
+Gauls. But if they fail, in any degree, in the titles which they make on the.principles of antiquaries and lawyers, they retreat into the citadel of the rights of men. There they find that men are equal; and the earth, the kind and equal. mother of all, ought not to be monopolized to fefter the. pride and luxury cf any men, who by nature are no better than ‘themfelves, and who, if they do not labour for their bread, are ‘worfe. ‘They ifind, - that by the laws of nature ‘the occupant and fubg@usr of the foil is the true proprietor; that there
 
 is
 
@@ -3443,7 +3856,8 @@ bee nine
 ( gag 7)
 
 the national affembly, to the public tribunals, er to the other army, or confidered in a view to any ccherence or conneétion between its parts, it feems a monfter, and can hardly fail to terminate its perplexed movements in fome great national calamity.
-It is a worfe prefervative of a general conftitution, than the fyftafis of Crete, or the confederation of Poland, or any other ill-devifed corrective which has yet been imagined, in the neceffities produced by an ill- conftruéted {yftem of government.
+It is a worfe prefervative of a general conftitution, than the fyftafis of Crete, or the confederation of
+Poland, or any other ill-devifed corrective which has yet been imagined, in the neceffities produced by an ill- conftruéted {yftem of government.
 
 Having concluded my few oak, on the con-{titution of the fupreme power, the executive, the judicature, the military, and on the reciprocal re-_ lation of all thefe eftablifhments, I fhall fay fomething of the ability fhewed by your legiflators with
 
@@ -3476,7 +3890,8 @@ by
 Co.)
 
 by the clearnefs and candour of his proceedings, the exactnefs of his calculations, and the folidity of his funds. On thefe heads we may take a fhort and diftinét view of the merits and abilities of thofe-in the national affembly, who have taken to themfelves the management of this arduous concern.
-Far from any encreafe of revenue in their hands, I find, by a report of M. Vernier, from the committee of finances, of the fecond of Auguft laft, that the amount of the national revenue, as compared with its produce before the revolution, was diminifhed by the fum of two hundred millions, or eight millions fterling of the annual income, confiderably more than one-third of the whole !
+Far from any encreafe of revenue in their hands,
+I find, by a report of M. Vernier, from the committee of finances, of the fecond of Auguft laft, that the amount of the national revenue, as compared with its produce before the revolution, was diminifhed by the fum of two hundred millions, or eight millions fterling of the annual income, confiderably more than one-third of the whole !
 
 If this be the refult of great ability, never furely was ability difplayed in a more dittinguifhed manner, or with fo powerful an, effect. No common folly, no vulgar incapacity, no ordinary official negligence, even no official crime, no corruption, no peculation, hardly any direct hoftility which we have feen in the modern world, could in fo fhort a time have made fo complete an overthrow of the finances, and with them, of the ftrength of a great kingdom.—Cedd qui veftram rempublicam tantam amififtis tam cito ? )
 
@@ -3495,8 +3910,10 @@ We
 
 ( $383 9)
 
-We are next to fee how they have conduéted themfelves in contriving equal impofitions, pro-‘portioned to the’ means of the citizens, and the leaft likely to lean heavy on the active capital employed in the generation of that private wealth, from whence the public fortune muft be derived.
-By fuffering the feveral diftri€s, and feveral of the ‘individuals in each diftrict, to judge of what part of the old revenue they might withhold, inftead of better principles of equality, a new inequality was introduced of the moft oppreffive kind. Payments were reculated by difpofitions. ‘The parts of the kingdom which were the moft fubmiffive, the moft orderly, or the moft affectionate to the commonwealth, bore the whole burthen of the ftate. Nothing turns out to be fo oppreflive and unjuft as a feeble government. To fill up all the deficiencies in the old impofitions, and the new deficiencies of every kind which were to be expected, what remained to a ftate without authority? The national affembly called for a voluntary benevolence; for a fourth part of the income of all the citizens, to be eftimated on the honour of thofe who were to pay. ‘They obtained fomething more than could be rationally calculated, but what was, far indeed, from anfwerable to their real neceffities, and much Jefs to their fond expectations. Rational people could have hoped for little from this their tax in the difeuife of a benevolence ; a tax, weak, ineffective, and unequal; a4 tax by -which luxury, avarice, and felfifhnefs were fcreened, and the load thrown upon productive capital, upon integrity, generofity, and public {pirit—a tax
+We are next to fee how they have conduéted themfelves in contriving equal impofitions, pro-
+‘portioned to the’ means of the citizens, and the leaft likely to lean heavy on the active capital employed in the generation of that private wealth, from whence the public fortune muft be derived.
+By fuffering the feveral diftri€s, and feveral of the
+‘individuals in each diftrict, to judge of what part of the old revenue they might withhold, inftead of better principles of equality, a new inequality was introduced of the moft oppreffive kind. Payments were reculated by difpofitions. ‘The parts of the kingdom which were the moft fubmiffive, the moft orderly, or the moft affectionate to the commonwealth, bore the whole burthen of the ftate. Nothing turns out to be fo oppreflive and unjuft as a feeble government. To fill up all the deficiencies in the old impofitions, and the new deficiencies of every kind which were to be expected, what remained to a ftate without authority? The national affembly called for a voluntary benevolence; for a fourth part of the income of all the citizens, to be eftimated on the honour of thofe who were to pay. ‘They obtained fomething more than could be rationally calculated, but what was, far indeed, from anfwerable to their real neceffities, and much Jefs to their fond expectations. Rational people could have hoped for little from this their tax in the difeuife of a benevolence ; a tax, weak, ineffective, and unequal; a4 tax by -which luxury, avarice, and felfifhnefs were fcreened, and the load thrown upon productive capital, upon integrity, generofity, and public {pirit—a tax
 
 of
 
@@ -3506,7 +3923,8 @@ of regulation upon virtue. At length the mafk is thrown off, and they are now tr
 
 This benevolence, the ricketty offspring of weaknefs, was to be fupported by another refource,. the twin brother of the fame prolific imbecility.
 The patriotic donations were to make good the failure of the patriotic contribution. John Doe was to become fecurity for Richard Roe. By this {cheme they took things of much price from the giver, comparatively aa {mall value to the receiver; they ruined feveral trades ; they pillaged the crown of its ornaments, the churches of their plate, and the -people of their perfonal decorations. The invention of thefe juvenile pretenders to liberty, was in reality nothing more than a fervile imitation of one of the pooreft refources of doting defpotifm. They took an old huge fullbottomed perriwig out of the wardrobe of the antiquated frippery of Louis XIV. to cover the premature baldnef$ of the national affembly.
-They produced this old-fafhioned formal folly, though it had been fo abundantly expofed in the Memoirs of the Duke de St. Simon, if to reafonable men it had wanted any arguments to difplay its mifchief and infufficiency. A device of the fame kind was tried in my memory by Louis XV. but it anfwered at no time.. However, the neceffities of ruinous wars were fome excufe for defperate projects. The deliberations of calamity, are rarely wife. But here was a feafon for difpofition and providence. It was in a time of pro-
+They produced this old-fafhioned formal folly, though it had been fo abundantly expofed in the Memoirs of the Duke de St. Simon, if to reafonable men it had wanted any arguments to difplay its mifchief and infufficiency. A device of the fame kind was tried in my memory by
+Louis XV. but it anfwered at no time.. However, the neceffities of ruinous wars were fome excufe for defperate projects. The deliberations of calamity, are rarely wife. But here was a feafon for difpofition and providence. It was in a time of pro-
 
 found
 
@@ -3529,7 +3947,9 @@ Astothet other fchemes of taxation, it is impoffible to fay any thing of them wi
 9 1s.
 
 ( 295 7]
-is fo fanguine as to imagine they will fill up ary’ » perceptible’ part of the wide gaping breach which their incapacity has made in their revenues. At prefent the ftate of their treafury finks every day more and more in cafh, and {wells more and more in fictitious reprefentation. When fo little within or without is now found but paper, the reprefentative not of opulence but of want, the creature not of credit but of power, they imagine that our flourifhing ftate in England is owing to that bank-paper, ‘and not the bank-paper to the flourifhing condition of our commerce, to the folidity of our credit, and to the total exclufion of all idea of power from any part of the tranfaction. They forget that, in England, not one fhilling of paper-money of any defcription is received but of choice; that the whole has had its origin in cafh actually depofited; and that it is convertible, at pleafure, in an inftant, and without the fmalleft lofs, into cafh again. Our paper is of value in commerce, becaufe in law it is of none. It is powerful on Chahge, becaufe in Wettminfter-hall it is impotent. In payment of a debt of twenty fhillings, a creditor may refufe all the pa-‘per of the bank of England. Nor is there amongft us a fingle public fecurity, of any quality or nature whatfoever, that is enforced by authority. In faé it might be eafily fhewn, that our paper wealth, inftead of leffening the real com, has a tendency to increafe it; inftead of being a fubftitute for money, it only facilitates its entry, its exit, and its circulation ; that it is the fymbol of profperity, and not the badge of diftrefs. Never was a fcarcity of cafh, and an exuberance of paper, a fubject of complaint in this nation,
+is fo fanguine as to imagine they will fill up ary’ » perceptible’ part of the wide gaping breach which their incapacity has made in their revenues. At prefent the ftate of their treafury finks every day more and more in cafh, and {wells more and more in fictitious reprefentation. When fo little within or without is now found but paper, the reprefentative not of opulence but of want, the creature not of credit but of power, they imagine that our flourifhing ftate in England is owing to that bank-paper,
+‘and not the bank-paper to the flourifhing condition of our commerce, to the folidity of our credit, and to the total exclufion of all idea of power from any part of the tranfaction. They forget that, in England, not one fhilling of paper-money of any defcription is received but of choice; that the whole has had its origin in cafh actually depofited; and that it is convertible, at pleafure, in an inftant, and without the fmalleft lofs, into cafh again. Our paper is of value in commerce, becaufe in law it is of none. It is powerful on Chahge, becaufe in Wettminfter-hall it is impotent. In payment of a debt of twenty fhillings, a creditor may refufe all the pa-
+‘per of the bank of England. Nor is there amongft us a fingle public fecurity, of any quality or nature whatfoever, that is enforced by authority. In faé it might be eafily fhewn, that our paper wealth, inftead of leffening the real com, has a tendency to increafe it; inftead of being a fubftitute for money, it only facilitates its entry, its exit, and its circulation ; that it is the fymbol of profperity, and not the badge of diftrefs. Never was a fcarcity of cafh, and an exuberance of paper, a fubject of complaint in this nation,
 
 Well!
 
@@ -3539,7 +3959,10 @@ Well! but a leffening of prodigal expences, and the ceconomy which has been intr
 In this at leaft they have fulfilled the duty of a financier. Have thofe, who fay fo, looked at the expences of the national affembly itfelf, of the municipalities, of the city of Paris, of the increafed pay of the two armies, of the new police, of the new judicatures ? Have they even carefully compared the prefent penfion-lift with the former? Thefe politicians have been cruel, not ceconomical.
 Comparing the expences of the former prodigal government and its relation to the then revenues with the expences of this new fyftem as oppofed to the ftate of its new treafury, I believe the prefent will be found beyond all comparifon more chargeable.
 
-It remains only to confider the proofs of financial . ability, furnifhed by the prefent French managers when they are to raife fupplies on credit. Here I am a little at a ftand; for credit, properly fpeaking, they have none. ‘The credit of the antient government was not indeed the beft: but they could a]ways, on fome terms, command money, not only at home, but from moft of the countries of Europe where a furplus capital was acecumu-Jated; and the credit of that government improving daily. The eftablifhment of a fyftem of li, berty would of courfe be fuppofed to give it new itreneth; and fo it would actually have done, if a fyftem of liberty had been eftablifhed. What offers has their government of pretended liberty had from Holland, from Hamburgh, from Switzerland, from
+It remains only to confider the proofs of financial . ability, furnifhed by the prefent French managers when they are to raife fupplies on credit. Here
+I am a little at a ftand; for credit, properly fpeaking, they have none. ‘The credit of the antient government was not indeed the beft: but they could a]ways, on fome terms, command money, not only at home, but from moft of the countries of Europe where a furplus capital was acecumu-
+Jated; and the credit of that government improving daily. The eftablifhment of a fyftem of li, berty would of courfe be fuppofed to give it new itreneth; and fo it would actually have done, if a fyftem of liberty had been eftablifhed. What offers has their government of pretended liberty had from
+Holland, from Hamburgh, from Switzerland, from
 
 Ft Genoa,
 
@@ -3553,12 +3976,14 @@ Is a fleet to be fitted out—Afignars. If fixteen millions fterling of thefe af
 of afignats to be impofed on the publick fufferance.
 They
 
-y 399.3 , They are all profeffors of affignats. Even thofe,
+y 399.3 ,
+They are all profeffors of affignats. Even thofe,
 
 whofe natural good fenfe and knowledge of commerce, not obliterated by philofophy, furnifh decifive arguments againft this delufion, conclude their arguments, by propofing the emiffion of afignats. I fuppofe they muft talk of affgnats, as no other lancuage would be underftood. All experience of their inefficacy does not in the leaft difcourage them. Are the old afégnats depreciated at market? What is the remedy? Iffue new affignats—Mais fi maladia, opiniatria, non vult fe garire, quid illi facere? affignare—poftea affignare ; enfuita affignare. The word is a trifle altered.
 The Latin of your prefent doctors may be better than that of your old comedy; their wifdom, and the variety of their refources, are the fame. They have not more notes in their fong than the cuckow ; though, far from the foftnefs of that harbinger of fummer and plenty, their voice i$ as harfh and as ominous as that of the raven.
 
-Who but the moft defperate adventurers in phi-Jofophy and finance could at all have thought of deftroying the fettled revenue of the ftate, the fole fecurity for the public credit, in the hope of rebuilding it with the materials of confifcated property? If, however, an exceffive zeal for the ftate fhould have led a pious and venerable prelate (by anticipation a father of the church*) to pillage his own order, and, for the good of the church and people, to take upon himfelf the place of grand financier of confifcation, and comptroller general of facrilege, he and his coadjutors were, in my opinion, bound to fhew,
+Who but the moft defperate adventurers in phi-
+Jofophy and finance could at all have thought of deftroying the fettled revenue of the ftate, the fole fecurity for the public credit, in the hope of rebuilding it with the materials of confifcated property? If, however, an exceffive zeal for the ftate fhould have led a pious and venerable prelate (by anticipation a father of the church*) to pillage his own order, and, for the good of the church and people, to take upon himfelf the place of grand financier of confifcation, and comptroller general of facrilege, he and his coadjutors were, in my opinion, bound to fhew,
 
 * La Bruyere of Bofluet.
 ; = 2 by
@@ -3567,7 +3992,9 @@ Who but the moft defperate adventurers in phi-Jofophy and finance could at all h
 
 by their fubfequent conduét, that they knew fomething of the office they affumed. When they had refolved to appropriate to the F7/c, a certain portion of the landed property of their conquered country, it was their bufinefs to render their bank a real fund of credit; as far as fuch a bank was capable of becoming fo. ‘
 
-To eftablith acurrent circulating credit upon any Land-bank, under any circumftances whatfoever, has hitherto proved difficult at the very leaft. The attempt has commonly ended in bankruptcy. But when the affembly were led, through a contempt of moral, to a defiance of ceconomical principles, it might at leaft have been expected, that nothing would be omitted on their part to leffen this difficulty, to prevent any aggravation of this. bankruptcy. It might be expected that to render your Land-bank tolerable, every means would be adopted that could difplay opennefs and candour in the ftatement of the fecurity ; every thing which could aid the recovery of the demand. ‘To take things in their moft favourable point of view, your condition was that of a man of a large landed eftate, which he withed to difpofe of for the difcharge of a debr, and the fupply of certain fervices. Not being able inftantly to fell, you wifhed to mortgage.
+To eftablith acurrent circulating credit upon any
+Land-bank, under any circumftances whatfoever, has hitherto proved difficult at the very leaft. The attempt has commonly ended in bankruptcy. But when the affembly were led, through a contempt of moral, to a defiance of ceconomical principles, it might at leaft have been expected, that nothing would be omitted on their part to leffen this difficulty, to prevent any aggravation of this. bankruptcy. It might be expected that to render your
+Land-bank tolerable, every means would be adopted that could difplay opennefs and candour in the ftatement of the fecurity ; every thing which could aid the recovery of the demand. ‘To take things in their moft favourable point of view, your condition was that of a man of a large landed eftate, which he withed to difpofe of for the difcharge of a debr, and the fupply of certain fervices. Not being able inftantly to fell, you wifhed to mortgage.
 What would a man of fair intentions, and a commonly clear underflanding, do in fuch circum-{tances ? Ought he not fir to afcertain the grofs value of the eftate ; the charges of its management and difpofition; the encumbrances perpetual and temporary of all kinds that affect it; then, ftriking a net furplus, to calculate the juft value of the fecurity? When that furplus (the only fecurity to
 
 the
@@ -3578,7 +4005,8 @@ the creditor) had been clearly afcertained, and properly vefted in the hands of 
 
 This would be to proceed like men of bufinefs, methodically and rationally; and on the only principles of public and private credit that have an exiftence. The dealer would then know exa¢tly what he purchafed; and the only doubt which could hang upon his mind would be, the dread of the refumption of the fpoil, which one day might be made (perhaps with an addition of punifhment) from the facrilegious gripe of thefe execrable wretches who could become purchalers at the auction of their innocent fellow-citizens.
 
-An open and exact ftatement of the clear value of the property, and of the time, the circumftances, and the place of fale, were all neceffary, to efface as much as poffible the ftigma that has hitherto been branded on every kind of Land-bank. It became neceffary on another principle, that is,on account of a pledge of faith previoufly given on that fubject, that their future fidelity in a flippery concern might be eftablifhed by their adherence to their firft engagement. When they had finally determined on a {tate refource from church booty, they came, on the 14th of April 1790, to a folemn refolution on the fubject; and pledged themfelves to their country, “that in the ftatement of the public “ charges for each year there fhould be brought to
+An open and exact ftatement of the clear value of the property, and of the time, the circumftances, and the place of fale, were all neceffary, to efface as much as poffible the ftigma that has hitherto been branded on every kind of Land-bank. It became neceffary on another principle, that is,on account of a pledge of faith previoufly given on that fubject, that their future fidelity in a flippery concern might be eftablifhed by their adherence to their firft engagement. When they had finally determined on a {tate refource from church booty, they came, on the 14th of April 1790, to a folemn refolution on the fubject; and pledged themfelves to their country, “that in the ftatement of the public
+“ charges for each year there fhould be brought to
 
 Zz 3 * account
 
@@ -3586,9 +4014,21 @@ ad
 
 C ae
 
-“account a fum fufficient for defraying the ex-“ pences of the R. C. A. religion, the fupport of “* the minifters at the altars, the relief of the poor, “‘ the penfions to the ecclefiaftics, fecular as well “as regular, of the one and of the other fex, iz “ order that the eftates and goods which are at the “ difpofal of the nation may be difengaged of all “* charges, and employed by the reprefentatives, or the “* Jegiflative body, to the great and moft preffing ex-““igencies of the fiate.” ‘They further engaged, on the fame day, that the fum neceffary for the year 1791 fhould be forthwith determined.
+“account a fum fufficient for defraying the ex-
+“ pences of the R. C. A. religion, the fupport of
+“* the minifters at the altars, the relief of the poor,
+“‘ the penfions to the ecclefiaftics, fecular as well
+“as regular, of the one and of the other fex, iz
+“ order that the eftates and goods which are at the
+“ difpofal of the nation may be difengaged of all
+“* charges, and employed by the reprefentatives, or the
+“* Jegiflative body, to the great and moft preffing ex-
+““igencies of the fiate.” ‘They further engaged, on
+the fame day, that the fum neceffary for the year
+1791 fhould be forthwith determined.
 
-In this refolution they admit it their duty to fhow diftinétly the expence of the above objects, which, by other refolutions, they had before engaged fhould be firft in the order of provifion. _ They admit that they ought to fhew the eftate clear and difengaged of all charges, and that they fhould fhew it immediately. Have they done this immediately, or at any time? Have they ever furnifhed a rent-roll of the immoveable eftates, or given in an inventory of the moveable effects which they confifcate to their aflignats ? In what manner they can fulfil their engagements of holding out to public fervice *‘ an eftate difengaged of all charges,” without authenticating the value of the eftate, or — the quantum of the charges, I leave it to their Englifh admirers to explain. Inftantly upon this affurance, and previoufly to any one ftep towards making it good, they iffue, on the credit of fo handfome a declaration, fixteen millions fterling of their paper. This was manly. Who, after this mafterly ftroke, can doubt of their abilities in finance? But then, before any other emiffion of
+In this refolution they admit it their duty to fhow diftinétly the expence of the above objects, which, by other refolutions, they had before engaged fhould be firft in the order of provifion. _ They admit that they ought to fhew the eftate clear and difengaged of all charges, and that they fhould fhew it immediately. Have they done this immediately, or at any time? Have they ever furnifhed a rent-roll of the immoveable eftates, or given in an inventory of the moveable effects which they confifcate to their aflignats ? In what manner they can fulfil their engagements of holding out to public fervice *‘ an eftate difengaged of all charges,” without authenticating the value of the eftate, or — the quantum of the charges, I leave it to their
+Englifh admirers to explain. Inftantly upon this affurance, and previoufly to any one ftep towards making it good, they iffue, on the credit of fo handfome a declaration, fixteen millions fterling of their paper. This was manly. Who, after this mafterly ftroke, can doubt of their abilities in finance? But then, before any other emiffion of
 
 thefe
 
@@ -3606,7 +4046,8 @@ Z 4 no
 (, 344. )
 
 no other prop than this confifcation to keep the whole ftate from tumbling to the ground. In this fituation they have purpofely covered all that they ought induitrioufly to have cleared, with a thick fog ; and then, blindfold themelves, like bulls that fhut their eyes when they pufh, they drive, by the point of the bayonets, their flaves, blindfolded indeed no worfe than their lords, to take their fictions for currencies, and to {wallow down paper pills by thirtyfour millions fterling at a dofe. Then they proudly lay in their claim to a future credit, on failure of all their paft engagements, and at a time when (if in fuch a matter any thing can be clear) it is clear that the furplus eftates will never anfwer even the firft of their mortgages, I mean that of the four hundred million (or fixteen millions fterling) of afignats.
-In all this procedure I can difcern neither the folid fenfe of plain-dealing, nor the fubtle dexterity of ingenious fraud, The objection within the affembly to pulling up the flood-gates for this inundation of fraud, are unanfwered ; but they are thoroughly refuted by an hundred thoufand financiers in the ftreet. Thefe are the numbers by which the metaphyfic arithmeticians compute. Thefe are the grand calculations on which a philofophical. public credit is founded in France. They cannot raife fupplies ; but they can raife mobs. Let them rejoice in the applaufes of the club at Dundee, for their wifdom and patrioti{m in having thus applied the plunder of the citizens to the fervice of the ftate. I hear of no addrefs upon this fubject from the directors of the Bank of England; though their approbation would be of a Jittle more weight in the fcale of credit than that of the club at Dundee. But, to do juftice to
+In all this procedure I can difcern neither the folid fenfe of plain-dealing, nor the fubtle dexterity of ingenious fraud, The objection within the affembly to pulling up the flood-gates for this inundation of fraud, are unanfwered ; but they are thoroughly refuted by an hundred thoufand financiers in the ftreet. Thefe are the numbers by which the metaphyfic arithmeticians compute. Thefe are the grand calculations on which a philofophical. public credit is founded in France. They cannot raife fupplies ; but they can raife mobs. Let them rejoice in the applaufes of the club at Dundee, for their wifdom and patrioti{m in having thus applied the plunder of the citizens to the fervice of the ftate. I hear of no addrefs upon this fubject from the directors of the
+Bank of England; though their approbation would be of a Jittle more weight in the fcale of credit than that of the club at Dundee. But, to do juftice to
 
 the
 
@@ -3616,13 +4057,16 @@ the club, I believe the gentlemen who compofe it to be wifer than they appear; t
 
 Early in. this year the alterithly iffued paper to the amount of fixteen millions fterling: What muft have been the ftate into which the affembly has brought your affairs, that the relief afforded by fo vaft a fupply has been hardly perceptible? This paper alfo felt an almoft immediate depreciation of five per cent. which in little time came to about feven. The effec of thefe affignats on the receipt of the revenue 1s remarkable. Mr.
 Necker found that the collectors of the revenue, who received in coin, paid the treafury in afignats.
-The collectors made feven per cent. by thus receiving in money, and accounting in depreciated paper. It was not very difficult to forefce, that this muft be inevitable. It was, however, not the lefs embarrafling. Mr. Necker was obliged (I believe, for a corfiderable part, in the market of London) to buy gold and filver for the mint, which amounted to about twelve thoufand pounds above the value of the commodity gained. That minifter was of opinion, that whatever their fecret nutritive virtue might be, the ftate could not live upon affignats a: ; that fome real filver was neian: particularly for the fatisfaction of thofe, who having iron in their hands, were not likely to diftincuifh themfelves for patience, when they fhould perceive that whilft an encreafe of pay was held out to them in real money, it was again to be fraudulently
+The collectors made feven per cent. by thus receiving in money, and accounting in depreciated paper. It was not very difficult to forefce, that this muft be inevitable. It was, however, not the lefs embarrafling. Mr. Necker was obliged (I believe, for a corfiderable part, in the market of
+London) to buy gold and filver for the mint, which amounted to about twelve thoufand pounds above the value of the commodity gained. That minifter was of opinion, that whatever their fecret nutritive virtue might be, the ftate could not live upon affignats a: ; that fome real filver was neian: particularly for the fatisfaction of thofe, who having iron in their hands, were not likely to diftincuifh themfelves for patience, when they fhould perceive that whilft an encreafe of pay was held out to them in real money, it was again to be fraudulently
 
 3 drawn
 
 (\ 346% }
 
-drawn back by depreciated paper. The minifter, in this very natural diftrefs, applied to the affembly, that they fhould order the collectors to pay in fpecie what in fpecie they had received. It could not efcape him, that if the treafury paid 3 per cent. for the ufe of a currency, which fhould be returned feven per cent. worfe than the minifter iffued it, fuch a dealing’ could not very greatly tend to enrich the public. The affembly took no notice of his recommendation. They were in this dilemma—lIf they continued to receive the afficnats, cafh 'muft become an alien to their treafury: If the treafury fhould refufe thofe paper amulets, or fhould difcountenance them in any degree, they mult deftroy the credit of their fole refource. They feem then to have made their option; and to have civen fome fort of credit to their paper by taking it’ themfelves ; at the fame time in their fpeeches they made a fort of fwaggering declaration, fomething, IT rather think, above legiflatrve competence ; that is, that there is no dieidrenes in value between metallic money and their affignats. This was a good ftout proof article of faith, pronounced under an anathema, by the venerable fathers of this philofophic fynod. Credat who will—certainly not Fudaeus Apella.
+drawn back by depreciated paper. The minifter, in this very natural diftrefs, applied to the affembly, that they fhould order the collectors to pay in fpecie what in fpecie they had received. It could not efcape him, that if the treafury paid 3 per cent. for the ufe of a currency, which fhould be returned feven per cent. worfe than the minifter iffued it, fuch a dealing’ could not very greatly tend to enrich the public. The affembly took no notice of his recommendation. They were in this dilemma—lIf they continued to receive the afficnats, cafh 'muft become an alien to their treafury: If the treafury fhould refufe thofe paper amulets, or fhould difcountenance them in any degree, they mult deftroy the credit of their fole refource. They feem then to have made their option; and to have civen fome fort of credit to their paper by taking it’ themfelves ; at the fame time in their fpeeches they made a fort of fwaggering declaration, fomething,
+IT rather think, above legiflatrve competence ; that is, that there is no dieidrenes in value between metallic money and their affignats. This was a good ftout proof article of faith, pronounced under an anathema, by the venerable fathers of this philofophic fynod. Credat who will—certainly not
+Fudaeus Apella.
 
 A noble indignation rifes in the minds of your” popular leaders, on hearing the magic lanthorn in their fhew of finance compared to the fraudulent exhibitions of Mr. Law. ‘They cannot bear ta hear the fands of his Miffiffippi compared with the rock of the church, on which they build their fyftem. Pray let them fupprefs this glorious {pirit,
 
@@ -3630,10 +4074,14 @@ until they fhew to the world what piece of folid eround
 
 Cer,
 
-ground there is for their affignats, which they have not pre-occupied by other charges. They do injuftice to that great, mother fraud, to compare it with their degenerate imitation. Ir is not true, that Law built folely on a fpeculation concerning the MiffifGppi. He added the Eaft India trade; he added the African trade; he added the farms of all the farmed revenue of France. All thefe together unqueftionably could not fupport the ftruéture which the public enthufiafm, not he, chofe to build upon thefe bafes. But thefe were, however, in comparifon, generous delufions. They fuppofed, and they aimed at an increafe of the commerce of France.
-They opened to it the whole range of the two hemifpheres. They did not think of feeding France from its own fubftance. A grand imagination found ‘in this flight of commerce fotriething to captivate.
+ground there is for their affignats, which they have not pre-occupied by other charges. They do injuftice to that great, mother fraud, to compare it with their degenerate imitation. Ir is not true, that
+Law built folely on a fpeculation concerning the
+MiffifGppi. He added the Eaft India trade; he added the African trade; he added the farms of all the farmed revenue of France. All thefe together unqueftionably could not fupport the ftruéture which the public enthufiafm, not he, chofe to build upon thefe bafes. But thefe were, however, in comparifon, generous delufions. They fuppofed, and they aimed at an increafe of the commerce of France.
+They opened to it the whole range of the two hemifpheres. They did not think of feeding France from its own fubftance. A grand imagination found
+‘in this flight of commerce fotriething to captivate.
 It was aaooEal to dazzle the eye of an eagle.
-It was not made to entice the fmell of a mole, nuzzling and burying himfelf in his mother earth, as yours is. . Men were not then quite fhrunk from their natural dimenfions by a degrading and fordid philofophy, and fitted for low and vulgar deceptions. Above all remember, that in impofing on the imagination, the then managers of the fyftem made acompliment to the freedom of men. In their fraud there was no mixture of force. This was referved to our time, to quench the litrle olim-‘ merings of reafon which might break in upon the folid darknefs of this enlightened age.
+It was not made to entice the fmell of a mole, nuzzling and burying himfelf in his mother earth, as yours is. . Men were not then quite fhrunk from their natural dimenfions by a degrading and fordid philofophy, and fitted for low and vulgar deceptions. Above all remember, that in impofing on the imagination, the then managers of the fyftem made acompliment to the freedom of men. In their fraud there was no mixture of force. This was referved to our time, to quench the litrle olim-
+‘ merings of reafon which might break in upon the folid darknefs of this enlightened age.
 
 On recollection, I Bae faid nothing of a fcheme of finance which may be urged in favour of the abilities of thefe gentlemen, and which has been introduced with great pomp, though not yet finally
 
@@ -3657,9 +4105,13 @@ there been, in effect, any relief to the people in any form? Mr. Bailly, one of 
 
 Fourth had been ftopping ‘up the avenues to their
 
-fupply, and Sully thundering with his ordnance at the gates of Paris; when in reality they are befieged by no other enemies than their own madnefs and folly, their own credulity and perverfenefs. But Mr. Bailly will fooner thaw the eternal ice of his atlantic regions, than reftore the central heat to Paris, whilft it remains “ {mitten with the cold, dry, petrifick mace” of a falfe and unfeeling philofophy. Some time after this fpeech, that is, on the thirteenth of laft Auguilt, the fame magiftrate, giving an account of his government at the bar of the fame affembly, expreffes himfelf as follows: “ In the month “ of July 1789,” [the period of everlafting com-
+fupply, and Sully thundering with his ordnance at the gates of Paris; when in reality they are befieged by no other enemies than their own madnefs and folly, their own credulity and perverfenefs. But Mr. Bailly will fooner thaw the eternal ice of his atlantic regions, than reftore the central heat to Paris, whilft it remains
+“ {mitten with the cold, dry, petrifick mace” of a falfe and unfeeling philofophy. Some time after this fpeech, that is, on the thirteenth of laft Auguilt, the fame magiftrate, giving an account of his government at the bar of the fame affembly, expreffes himfelf as follows: “ In the month
+“ of July 1789,” [the period of everlafting com-
 memoration| “ the finances of the city of Paris
-“* were yet in good order; the expenditure was ‘¢ counterbalanced by the receipt, and fhe had at “¢ that time a million [forty thoufand pounds fter-
+“* were yet in good order; the expenditure was
+‘¢ counterbalanced by the receipt, and fhe had at
+“¢ that time a million [forty thoufand pounds fter-
 © ling | in bank. The expences which fhe has been
 
 ** conftrained
@@ -3667,11 +4119,15 @@ memoration| “ the finances of the city of Paris
 t 3:0 4
 
 * conftrained to incur, /ubfequent to the revolution,
-** amount to 2,500,000 livres. From thefe ex-*€ pences, and the great falling off in the product “ of the free gifts, not only a momentary but a “© total want of money has taken place.” This is the Paris upon whofe nourifhment, in the courfe of the laft year, fuch immenfe fums, drawn from the vitals of all France, has been expended.
-As long as Paris :ftands in the place of antient Rome, fo long fhe will be maintained by the fubjeé&t provinces. It is an evil inevitably attendant on the dominion of fovereign democratic republics.
+** amount to 2,500,000 livres. From thefe ex-*€ pences, and the great falling off in the product
+“ of the free gifts, not only a momentary but a
+“© total want of money has taken place.” This is the Paris upon whofe nourifhment, in the courfe of the laft year, fuch immenfe fums, drawn from the vitals of all France, has been expended.
+As long as Paris :ftands in the place of antient
+Rome, fo long fhe will be maintained by the fubjeé&t provinces. It is an evil inevitably attendant on the dominion of fovereign democratic republics.
 As it happened in Rome, it may furvive that republican domination which gave rife to it. In that cafe defpotifm itfelf muft fubmit to the vices of popularity. Rome, under her emperors, united the evils of both fyftems ; and this unnatural combination was one great caufe of her ruin.
 
-To tell the people that they are relieved by the dilapidation of their public eftate, is a cruel and infolent impofition. Statefmen, before they valued themfelves on the relief given to the people, by the deftruction of their revenue, ought firft to have carefully attended to the {olution of this problem :— Whether it be more advantageous to the people to pay confiderably, and to gain in proportion ; or to gain little or nothing, and to be difburthened of all contribution? My mind is made up to decide in favour of the firft propofition, Experience is with me, and, I believe, the beft opinions alfo.
+To tell the people that they are relieved by the dilapidation of their public eftate, is a cruel and infolent impofition. Statefmen, before they valued themfelves on the relief given to the people, by the deftruction of their revenue, ought firft to have carefully attended to the {olution of this problem :—
+Whether it be more advantageous to the people to pay confiderably, and to gain in proportion ; or to gain little or nothing, and to be difburthened of all contribution? My mind is made up to decide in favour of the firft propofition, Experience is with me, and, I believe, the beft opinions alfo.
 To keep a balance between the power of acquifition on the part of the fubject, and the demands he is to anfwer on the part of the flate, is a
 
 fundamental part of the fkill of a true poliey tician,
@@ -3692,7 +4148,8 @@ foundations of public order, and from caufing or fuffering the principles of pro
 
 The effects of the incapacity fhewn by the popular in allthe great members of the commonwealth are to be covered with the “ all-atoning name” of liberty.
 In fome people I fee great liberty indeed; in many, if not in the moft, an oppreffive degrading fervitude.
-But what is liberty without wifdom, and without virtue ? It is the greateft of all poffible evils; for it is folly, vice, and madnets, without tuition or reftraint. Thofe who know what virtuous liberty is, cannot bear to fee it difgraced by incapable heads, on account of their having high-founding words in their mouths. Grand, {welling fentiments of liberty, I am fure I do not defpife. They warm the heart; they enlarge and liberalife our minds; they animate our courage in a time of confliét. Old as I am, I read the fine raptures of Lucan and Corneille with pleafure. Neither do I wholly condemn the little arts and devices of popularity. They facilitate the carrying of many points of moment; they keep the people together ; they refrefh the mind in its exertions; and they diffufe occafional gaiety over the fevere brow of moral freedom. Every politician ought to facrifice to the graces; and to join compliance with reafon. But in fuch an undertaking as that in France, all thefe fubfidiary fentiments and. artifices are of little avail. To make a government requires no great prudence. Settle the feat of
+But what is liberty without wifdom, and without virtue ? It is the greateft of all poffible evils; for it is folly, vice, and madnets, without tuition or reftraint. Thofe who know what virtuous liberty is, cannot bear to fee it difgraced by incapable heads, on account of their having high-founding words in their mouths. Grand, {welling fentiments of liberty,
+I am fure I do not defpife. They warm the heart; they enlarge and liberalife our minds; they animate our courage in a time of confliét. Old as I am, I read the fine raptures of Lucan and Corneille with pleafure. Neither do I wholly condemn the little arts and devices of popularity. They facilitate the carrying of many points of moment; they keep the people together ; they refrefh the mind in its exertions; and they diffufe occafional gaiety over the fevere brow of moral freedom. Every politician ought to facrifice to the graces; and to join compliance with reafon. But in fuch an undertaking as that in France, all thefe fubfidiary fentiments and. artifices are of little avail. To make a government requires no great prudence. Settle the feat of
 
 power; teach obedience: and the work is done.
 Ta
@@ -3728,7 +4185,8 @@ well as to what we have altered or fuperadded. Our
 
 3 3
 
-people will find employment enough for a truly patriotic, free, and independent fpirit, in guarding what they poffefs, from violation. I would not exclude alteration neither; but even when I changed, it fhould be to preferve. I fhould be led to my remedy by a great'grievance. In what I did, I fhould follow the example of our anceftors.
+people will find employment enough for a truly patriotic, free, and independent fpirit, in guarding what they poffefs, from violation. I would not exclude alteration neither; but even when I changed, it fhould be to preferve. I fhould be led to my remedy by a great'grievance. In what I did,
+I fhould follow the example of our anceftors.
 
 IT would make the reparation as nearly as poffible
 
@@ -3739,7 +4197,8 @@ rate flights the a€ronauts of France. |
 
 I have told you candidly my fentiments. J think they are not likely to alter yours. I do not know that they ought. You are young; you cannot guide, but muft follow the fortune of vour country. But hereafter they may be of fome ufe © to you, in fome future form which your commonwealth may take. In the prefent it can hardly remain; but before its final fettlement it may be
 
-obliged to pafs, as one of our poets fays, “ through Vi grGde
+obliged to pafs, as one of our poets fays, “ through
+Vi grGde
 
 C oe 9
 
@@ -3747,7 +4206,8 @@ C oe 9
 
 -tranfmigrations to be purified by fire and blood.
 
-~ [have little to recommend my opinions, but Tong obfervation and much impartiality. They come from one who has been no tool of power; no flatterer of ereatnefs; and who in his laft acts does not with to belye the tenour of his life. They come from one, almoft the whole of whofe public exertion has been a ftruggle for the liberty of others; from one in whofe breaft no anger durable or vehement has ever been kindled, but by what he confidered as tyranny ; and who {natches from his fhare in the endeavours which are ufed by good men to difcredit opulent oppreffion, the hours he has employed on your affairs; and who in fo doing perfuades himfelf he has not departed from his ufual office: they come from one who defires ho-
+~ [have little to recommend my opinions, but
+Tong obfervation and much impartiality. They come from one who has been no tool of power; no flatterer of ereatnefs; and who in his laft acts does not with to belye the tenour of his life. They come from one, almoft the whole of whofe public exertion has been a ftruggle for the liberty of others; from one in whofe breaft no anger durable or vehement has ever been kindled, but by what he confidered as tyranny ; and who {natches from his fhare in the endeavours which are ufed by good men to difcredit opulent oppreffion, the hours he has employed on your affairs; and who in fo doing perfuades himfelf he has not departed from his ufual office: they come from one who defires ho-
 
 -nours, diftinétions, and emoluments, but little;
 
@@ -3763,9 +4223,13 @@ when the equipoife of the,veffel in which he fails, may be endangered by overloa
 
 reafons to that which may preferve its equipoife. —
 
-La Bibliotheque Université d’Ottawa Echéance lui qui rapporte un volume aprés la
+La Bibliotheque
+Université d’Ottawa
+Echéance
+lui qui rapporte un volume aprés la
 
-’ ‘University ef Ottawa Date due
+’ ‘University ef Ottawa
+Date due
 
 fore the last date stamped below there will be a fine of five cents, and an extra charge of one cent for each additional day.
 

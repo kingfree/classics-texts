@@ -89,7 +89,8 @@ Thus Johnson’s _Rasselas_ is a book doubly typical.  We have in it the spirit 
 
                                                                      H. M.
 
-CHAPTER I DESCRIPTION OF A PALACE IN A VALLEY.
+CHAPTER I
+DESCRIPTION OF A PALACE IN A VALLEY.
 
 YE who listen with credulity to the whispers of fancy, and pursue with eagerness the phantoms of hope; who expect that age will perform the promises of youth, and that the deficiencies of the present day will be supplied by the morrow, attend to the history of Rasselas, Prince of Abyssinia.
 
@@ -110,7 +111,8 @@ The palace stood on an eminence, raised about thirty paces above the surface of 
 
 This house, which was so large as to be fully known to none but some ancient officers, who successively inherited the secrets of the place, was built as if Suspicion herself had dictated the plan.  To every room there was an open and secret passage; every square had a communication with the rest, either from the upper storeys by private galleries, or by subterraneous passages from the lower apartments.  Many of the columns had unsuspected cavities, in which a long race of monarchs had deposited their treasures.  They then closed up the opening with marble, which was never to be removed but in the utmost exigences of the kingdom, and recorded their accumulations in a book, which was itself concealed in a tower, not entered but by the Emperor, attended by the prince who stood next in succession.
 
-CHAPTER II THE DISCONTENT OF RASSELAS IN THE HAPPY VALLEY.
+CHAPTER II
+THE DISCONTENT OF RASSELAS IN THE HAPPY VALLEY.
 
 HERE the sons and daughters of Abyssinia lived only to know the soft vicissitudes of pleasure and repose, attended by all that were skilful to delight, and gratified with whatever the senses can enjoy.  They wandered in gardens of fragrance, and slept in the fortresses of security.  Every art was practised to make them pleased with their own condition.  The sages who instructed them told them of nothing but the miseries of public life, and described all beyond the mountains as regions of calamity, where discord was always racing, and where man preyed upon man.  To heighten their opinion of their own felicity, they were daily entertained with songs, the subject of which was the Happy Valley.  Their appetites were excited by frequent enumerations of different enjoyments, and revelry and merriment were the business of every hour, from the dawn of morning to the close of the evening.
 
@@ -124,7 +126,8 @@ After this he lifted up his head, and seeing the moon rising, walked towards the
 
 With observations like these the Prince amused himself as he returned, uttering them with a plaintive voice, yet with a look that discovered him to feel some complacence in his own perspicacity, and to receive some solace of the miseries of life from consciousness of the delicacy with which he felt and the eloquence with which he bewailed them.  He mingled cheerfully in the diversions of the evening, and all rejoiced to find that his heart was lightened.
 
-CHAPTER III THE WANTS OF HIM THAT WANTS NOTHING.
+CHAPTER III
+THE WANTS OF HIM THAT WANTS NOTHING.
 
 ON the next day, his old instructor, imagining that he had now made himself acquainted with his disease of mind, was in hope of curing it by counsel, and officiously sought an opportunity of conference, which the Prince, having long considered him as one whose intellects were exhausted, was not very willing to afford.  “Why,” said he, “does this man thus intrude upon me?  Shall I never be suffered to forget these lectures, which pleased only while they were new, and to become new again must be forgotten?”  He then walked into the wood, and composed himself to his usual meditations; when, before his thoughts had taken any settled form, he perceived his pursuer at his side, and was at first prompted by his impatience to go hastily away; but being unwilling to offend a man whom he had once reverenced and still loved, he invited him to sit down with him on the bank.
 
@@ -133,7 +136,8 @@ The old man, thus encouraged, began to lament the change which had been lately o
 “That I want nothing,” said the Prince, “or that I know not what I want, is the cause of my complaint: if I had any known want, I should have a certain wish; that wish would excite endeavour, and I should not then repine to see the sun move so slowly towards the western mountains, or to lament when the day breaks, and sleep will no longer hide me from myself.
 When I see the kids and the lambs chasing one another, I fancy that I should be happy if I had something to pursue.  But, possessing all that I can want, I find one day and one hour exactly like another, except that the latter is still more tedious than the former.  Let your experience inform me how the day may now seem as short as in my childhood, while nature was yet fresh, and every moment showed me what I never had observed before.  I have already enjoyed too much: give me something to desire.”  The old man was surprised at this new species of affliction, and knew not what to reply, yet was unwilling to be silent.  “Sir,” said he, “if you had seen the miseries of the world, you would know how to value your present state.”  “Now,” said the Prince, “you have given me something to desire.  I shall long to see the miseries of the world, since the sight of them is necessary to happiness.”
 
-CHAPTER IV THE PRINCE CONTINUES TO GRIEVE AND MUSE.
+CHAPTER IV
+THE PRINCE CONTINUES TO GRIEVE AND MUSE.
 
 AT this time the sound of music proclaimed the hour of repast, and the conversation was concluded.  The old man went away sufficiently discontented to find that his reasonings had produced the only conclusion which they were intended to prevent.  But in the decline of life, shame and grief are of short duration: whether it be that we bear easily what we have borne long; or that, finding ourselves in age less regarded, we less regard others; or that we look with slight regard upon afflictions to which we know that the hand of death is about to put an end.
 
@@ -154,7 +158,8 @@ These sorrowful meditations fastened upon his mind; he passed four months in res
 
 This was obvious; and Rasselas reproached himself that he had not discovered it—having not known, or not considered, how many useful hints are obtained by chance, and how often the mind, hurried by her own ardour to distant views, neglects the truths that lie open before her.  He for a few hours regretted his regret, and from that time bent his whole mind upon the means of escaping from the Valley of Happiness.
 
-CHAPTER V THE PRINCE MEDITATES HIS ESCAPE.
+CHAPTER V
+THE PRINCE MEDITATES HIS ESCAPE.
 
 HE now found that it would be very difficult to effect that which it was very easy to suppose effected.  When he looked round about him, he saw himself confined by the bars of nature, which had never yet been broken, and by the gate through which none that had once passed it were ever able to return.  He was now impatient as an eagle in a grate.  He passed week after week in clambering the mountains to see if there was any aperture which the bushes might conceal, but found all the summits inaccessible by their prominence.  The iron gate he despaired to open for it was not only secured with all the power of art, but was always watched by successive sentinels, and was, by its position, exposed to the perpetual observation of all the inhabitants.
 
@@ -162,7 +167,8 @@ He then examined the cavern through which the waters of the lake were discharged
 
 In these fruitless researches he spent ten months.  The time, however, passed cheerfully away—in the morning he rose with new hope; in the evening applauded his own diligence; and in the night slept soundly after his fatigue.  He met a thousand amusements, which beguiled his labour and diversified his thoughts.  He discerned the various instincts of animals and properties of plants, and found the place replete with wonders, of which he proposed to solace himself with the contemplation if he should never be able to accomplish his flight—rejoicing that his endeavours, though yet unsuccessful, had supplied him with a source of inexhaustible inquiry.  But his original curiosity was not yet abated; he resolved to obtain some knowledge of the ways of men.  His wish still continued, but his hope grew less.  He ceased to survey any longer the walls of his prison, and spared to search by new toils for interstices which he knew could not be found, yet determined to keep his design always in view, and lay hold on any expedient that time should offer.
 
-CHAPTER VI A DISSERTATION ON THE ART OF FLYING.
+CHAPTER VI
+A DISSERTATION ON THE ART OF FLYING.
 
 AMONG the artists that had been allured into the Happy Valley, to labour for the accommodation and pleasure of its inhabitants, was a man eminent for his knowledge of the mechanic powers, who had contrived many engines both of use and recreation.  By a wheel which the stream turned he forced the water into a tower, whence it was distributed to all the apartments of the palace.  He erected a pavilion in the garden, around which he kept the air always cool by artificial showers.  One of the groves, appropriated to the ladies, was ventilated by fans, to which the rivulets that ran through it gave a constant motion; and instruments of soft music were played at proper distances, of which some played by the impulse of the wind, and some by the power of the stream.
 
@@ -185,7 +191,8 @@ This hint rekindled the Prince’s desire of passing the mountains.  Having seen
 The Prince promised secrecy, and waited for the performance, not wholly hopeless of success.  He visited the work from time to time, observed its progress, and remarked many ingenious contrivances to facilitate motion and unite levity with strength.  The artist was every day more certain that he should leave vultures and eagles behind him, and the contagion of his confidence seized upon the Prince.  In a year the wings were finished; and on a morning appointed the maker appeared, furnished for flight, on a little promontory; he waved his pinions awhile to gather air, then leaped from his stand, and in an instant dropped into the lake.
 His wings, which were of no use in the air, sustained him in the water; and the Prince drew him to land half dead with terror and vexation.
 
-CHAPTER VII THE PRINCE FINDS A MAN OF LEARNING.
+CHAPTER VII
+THE PRINCE FINDS A MAN OF LEARNING.
 
 THE Prince was not much afflicted by this disaster, having suffered himself to hope for a happier event only because he had no other means of escape in view.  He still persisted in his design to leave the Happy Valley by the first opportunity.
 
@@ -197,7 +204,8 @@ This inundation confined all the princes to domestic amusements, and the attenti
 
 As they were sitting together, the Prince commanded Imlac to relate his history, and to tell by what accident he was forced, or by what motive induced, to close his life in the Happy Valley.  As he was going to begin his narrative, Rasselas was called to a concert, and obliged to restrain his curiosity till the evening.
 
-CHAPTER VIII THE HISTORY OF IMLAC.
+CHAPTER VIII
+THE HISTORY OF IMLAC.
 
 THE close of the day is, in the regions of the torrid zone, the only season of diversion and entertainment, and it was therefore midnight before the music ceased and the princesses retired.  Rasselas then called for his companion, and required him to begin the story of his life.
 
@@ -229,7 +237,8 @@ THE close of the day is, in the regions of the torrid zone, the only season of d
 
 “As I was supposed to trade without connection with my father, it was easy for me to become acquainted with the master of a ship, and procure a passage to some other country.  I had no motives of choice to regulate my voyage.  It was sufficient for me that, wherever I wandered, I should see a country which I had not seen before.  I therefore entered a ship bound for Surat, having left a letter for my father declaring my intention.”
 
-CHAPTER IX THE HISTORY OF IMLAC (_continued_).
+CHAPTER IX
+THE HISTORY OF IMLAC (_continued_).
 
 “WHEN I first entered upon the world of waters, and lost sight of land, I looked round about me in pleasing terror, and thinking my soul enlarged by the boundless prospect, imagined that I could gaze around me for ever without satiety; but in a short time I grew weary of looking on barren uniformity, where I could only see again what I had already seen.  I then descended into the ship, and doubted for awhile whether all my future pleasures would not end, like this, in disgust and disappointment.  ‘Yet surely,’ said I, ‘the ocean and the land are very different.  The only variety of water is rest and motion.  But the earth has mountains and valleys, deserts and cities; it is inhabited by men of different customs and contrary opinions; and I may hope to find variety in life, though I should miss it in nature.’
 
@@ -255,7 +264,8 @@ CHAPTER IX THE HISTORY OF IMLAC (_continued_).
 
 “From Persia I passed into Arabia, where I saw a nation pastoral and warlike, who lived without any settled habitation, whose wealth is their flocks and herds, and who have carried on through ages an hereditary war with mankind, though they neither covet nor envy their possessions.”
 
-CHAPTER X IMLAC’S HISTORY (_continued_)—A DISSERTATION UPON POETRY.
+CHAPTER X
+IMLAC’S HISTORY (_continued_)—A DISSERTATION UPON POETRY.
 
 “WHEREVER I went I found that poetry was considered as the highest learning, and regarded with a veneration somewhat approaching to that which man would pay to angelic nature.  And yet it fills me with wonder that in almost all countries the most ancient poets are considered as the best; whether it be that every other kind of knowledge is an acquisition greatly attained, and poetry is a gift conferred at once; or that the first poetry of every nation surprised them as a novelty, and retained the credit by consent which it received by accident at first; or whether, as the province of poetry is to describe nature and passion, which are always the same, the first writers took possession of the most striking objects for description and the most probable occurrences for fiction, and left nothing to those that followed them but transcription of the same events and new combinations of the same images.  Whatever be the reason, it is commonly observed that the early writers are in possession of nature, and their followers of art; that the first excel in strength and invention, and the latter in elegance and refinement.
 
@@ -273,7 +283,8 @@ CHAPTER X IMLAC’S HISTORY (_continued_)—A DISSERTATION UPON POETRY.
 
 “His labour is not yet at an end.  He must know many languages and many sciences, and, that his style may be worthy of his thoughts, must by incessant practice familiarise to himself every delicacy of speech and grace of harmony.”
 
-CHAPTER XI IMLAC’S NARRATIVE (_continued_)—A HINT OF PILGRIMAGE.
+CHAPTER XI
+IMLAC’S NARRATIVE (_continued_)—A HINT OF PILGRIMAGE.
 
 IMLAC now felt the enthusiastic fit, and was proceeding to aggrandise his own profession, when then Prince cried out: “Enough! thou hast convinced me that no human being can ever be a poet.  Proceed with thy narration.”
 
@@ -307,7 +318,8 @@ Are those nations happier than we?”
 
 “The Europeans,” answered Imlac, “are less unhappy than we, but they are not happy.  Human life is everywhere a state in which much is to be endured and little to be enjoyed.”
 
-CHAPTER XII THE STORY OF IMLAC (_continued_).
+CHAPTER XII
+THE STORY OF IMLAC (_continued_).
 
 “I AM not willing,” said the Prince, “to suppose that happiness is so parsimoniously distributed to mortals, nor can I believe but that, if I had the choice of life, I should be able to fill every day with pleasure.
 I would injure no man, and should provoke no resentments; I would relieve every distress, and should enjoy the benedictions of gratitude.  I would choose my friends among the wise and my wife among the virtuous, and therefore should be in no danger from treachery or unkindness.  My children should by my care be learned and pious, and would repay to my age what their childhood had received.  What would dare to molest him who might call on every side to thousands enriched by his bounty or assisted by his power?  And why should not life glide away in the soft reciprocation of protection and reverence?  All this may be done without the help of European refinements, which appear by their effects to be rather specious than useful.  Let us leave them and pursue our journey.”
@@ -344,7 +356,8 @@ Whatever be the consequence of my experiment, I am resolved to judge with mine o
 
 “I am afraid,” said Imlac, “you are hindered by stronger restraints than my persuasions; yet, if your determination is fixed, I do not counsel you to despair.  Few things are impossible to diligence and skill.”
 
-CHAPTER XIII RASSELAS DISCOVERS THE MEANS OF ESCAPE.
+CHAPTER XIII
+RASSELAS DISCOVERS THE MEANS OF ESCAPE.
 
 THE Prince now dismissed his favourite to rest; but the narrative of wonders and novelties filled his mind with perturbation.  He revolved all that he had heard, and prepared innumerable questions for the morning.
 
@@ -367,7 +380,8 @@ Imlac procured instruments proper to hew stone and remove earth, and they fell t
 
 They returned to their work day after day, and in a short time found a fissure in the rock, which enabled them to pass far with very little obstruction.  This Rasselas considered as a good omen.  “Do not disturb your mind,” said Imlac, “with other hopes or fears than reason may suggest; if you are pleased with the prognostics of good, you will be terrified likewise with tokens of evil, and your whole life will be a prey to superstition.  Whatever facilitates our work is more than an omen; it is a cause of success.  This is one of those pleasing surprises which often happen to active resolution.  Many things difficult to design prove easy to performance.”
 
-CHAPTER XIV RASSELAS AND IMLAC RECEIVE AN UNEXPECTED VISIT.
+CHAPTER XIV
+RASSELAS AND IMLAC RECEIVE AN UNEXPECTED VISIT.
 
 THEY had now wrought their way to the middle, and solaced their toil with the approach of liberty, when the Prince, coming down to refresh himself with air, found his sister Nekayah standing at the mouth of the cavity.
 He started, and stood confused, afraid to tell his design, and yet hopeless to conceal it.  A few moments determined him to repose on her fidelity, and secure her secrecy by a declaration without reserve.
@@ -384,7 +398,8 @@ The Prince looked round with rapture, anticipated all the pleasures of travel, a
 
 Rasselas was so much delighted with a wider horizon, that he could not soon be persuaded to return into the valley.  He informed his sister that the way was now open, and that nothing now remained but to prepare for their departure.
 
-CHAPTER XV THE PRINCE AND PRINCESS LEAVE THE VALLEY, AND SEE MANY WONDERS.
+CHAPTER XV
+THE PRINCE AND PRINCESS LEAVE THE VALLEY, AND SEE MANY WONDERS.
 
 THE Prince and Princess had jewels sufficient to make them rich whenever they came into a place of commerce, which, by Imlac’s direction, they hid in their clothes, and on the night of the next full moon all left the valley.  The Princess was followed only by a single favourite, who did not know whither she was going.
 
@@ -402,7 +417,8 @@ The Prince and his sister, to whom everything was new, were gratified equally at
 
 At last he began to fear lest they should be discovered, and proposed to fix a day for their departure.  They had no pretensions to judge for themselves, and referred the whole scheme to his direction.  He therefore took passage in a ship to Suez, and, when the time came, with great difficulty prevailed on the Princess to enter the vessel.  They had a quick and prosperous voyage, and from Suez travelled by land to Cairo.
 
-CHAPTER XVI THEY ENTER CAIRO, AND FIND EVERY MAN HAPPY.
+CHAPTER XVI
+THEY ENTER CAIRO, AND FIND EVERY MAN HAPPY.
 
 AS they approached the city, which filled the strangers with astonishment, “This,” said Imlac to the Prince, “is the place where travellers and merchants assemble from all corners of the earth.  You will here find men of every character and every occupation.  Commerce is here honourable.  I will act as a merchant, and you shall live as strangers who have no other end of travel than curiosity; it will soon be observed that we are rich.  Our reputation will procure us access to all whom we shall desire to know; you shall see all the conditions of humanity, and enable yourselves at leisure to make your _choice of life_.”
 
@@ -434,7 +450,8 @@ In the assembly where you passed the last night there appeared such sprightlines
 “I am pleased to think,” said the Prince, “that my birth has given me at least one advantage over others by enabling me to determine for myself.
 I have here the world before me.  I will review it at leisure: surely happiness is somewhere to be found.”
 
-CHAPTER XVII THE PRINCE ASSOCIATES WITH YOUNG MEN OF SPIRIT AND GAIETY.
+CHAPTER XVII
+THE PRINCE ASSOCIATES WITH YOUNG MEN OF SPIRIT AND GAIETY.
 
 RASSELAS rose next day, and resolved to begin his experiments upon life.
 “Youth,” cried he, “is the time of gladness: I will join myself to the young men whose only business is to gratify their desires, and whose time is all spent in a succession of enjoyments.”
@@ -452,7 +469,8 @@ They stared awhile in silence one upon another, and at last drove him away by a 
 The consciousness that his sentiments were just and his intention kind was scarcely sufficient to support him against the horror of derision.
 But he recovered his tranquillity and pursued his search.
 
-CHAPTER XVIII THE PRINCE FINDS A WISE AND HAPPY MAN.
+CHAPTER XVIII
+THE PRINCE FINDS A WISE AND HAPPY MAN.
 
 AS he was one day walking in the street he saw a spacious building which all were by the open doors invited to enter.  He followed the stream of people, and found it a hall or school of declamation, in which professors read lectures to their auditory.  He fixed his eye upon a sage raised above the rest, who discoursed with great energy on the government of the passions.  His look was venerable, his action graceful, his pronunciation clear, and his diction elegant.  He showed with great strength of sentiment and variety of illustration that human nature is degraded and debased when the lower faculties predominate over the higher; that when fancy, the parent of passion, usurps the dominion of the mind, nothing ensues but the natural effect of unlawful government, perturbation, and confusion; that she betrays the fortresses of the intellect to rebels, and excites her children to sedition against their lawful sovereign.  He compared reason to the sun, of which the light is constant, uniform, and lasting; and fancy to a meteor, of bright but transitory lustre, irregular in its motion and delusive in its direction.
 
@@ -473,7 +491,8 @@ Consider that external things are naturally variable, but truth and reason are a
 
 The Prince, whose humanity would not suffer him to insult misery with reproof, went away, convinced of the emptiness of rhetorical sounds, and the inefficacy of polished periods and studied sentences.
 
-CHAPTER XIX A GLIMPSE OF PASTORAL LIFE.
+CHAPTER XIX
+A GLIMPSE OF PASTORAL LIFE.
 
 HE was still eager upon the same inquiry; and having heard of a hermit that lived near the lowest cataract of the Nile, and filled the whole country with the fame of his sanctity, resolved to visit his retreat, and inquire whether that felicity which public life could not afford was to be found in solitude, and whether a man whose age and virtue made him venerable could teach any peculiar art of shunning evils or enduring them.
 
@@ -484,7 +503,8 @@ They were so rude and ignorant, so little able to compare the good with the evil
 
 The Princess pronounced with vehemence that she would never suffer these envious savages to be her companions, and that she should not soon be desirous of seeing any more specimens of rustic happiness; but could not believe that all the accounts of primeval pleasures were fabulous, and was in doubt whether life had anything that could be justly preferred to the placid gratification of fields and woods.  She hoped that the time would come when, with a few virtuous and elegant companions, she should gather flowers planted by her own hands, fondle the lambs of her own ewe, and listen without care, among brooks and breezes, to one of her maidens reading in the shade.
 
-CHAPTER XX THE DANGER OF PROSPERITY.
+CHAPTER XX
+THE DANGER OF PROSPERITY.
 
 ON the next day they continued their journey till the heat compelled them to look round for shelter.  At a small distance they saw a thick wood, which they no sooner entered than they perceived that they were approaching the habitations of men.  The shrubs were diligently cut away to open walks where the shades ware darkest; the boughs of opposite trees were artificially interwoven; seats of flowery turf were raised in vacant spaces; and a rivulet that wantoned along the side of a winding path had its banks sometimes opened into small basins, and its stream sometimes obstructed by little mounds of stone heaped together to increase its murmurs.
 
@@ -499,7 +519,8 @@ The Prince now saw all the domestics cheerful and all the face of nature smiling
 
 They all joined in lamenting his danger and deprecating his exile; and the Princess was so much disturbed with the tumult of grief and indignation that she retired to her apartment.  They continued with their kind inviter a few days longer, and then went to find the hermit.
 
-CHAPTER XXI THE HAPPINESS OF SOLITUDE—THE HERMIT’S HISTORY.
+CHAPTER XXI
+THE HAPPINESS OF SOLITUDE—THE HERMIT’S HISTORY.
 
 THEY came on the third day, by the direction of the peasants, to the hermit’s cell.  It was a cavern in the side of a mountain, overshadowed with palm trees, at such a distance from the cataract that nothing more was heard than a gentle uniform murmur, such as composes the mind to pensive meditation, especially when it was assisted by the wind whistling among the branches.  The first rude essay of Nature had been so much improved by human labour that the cave contained several apartments appropriated to different uses, and often afforded lodging to travellers whom darkness or tempests happened to overtake.
 
@@ -523,7 +544,8 @@ But that inquiry is now grown tasteless and irksome.  I have been for some time 
 
 They heard his resolution with surprise, but after a short pause offered to conduct him to Cairo.  He dug up a considerable treasure which he had hid among the rocks, and accompanied them to the city, on which, as he approached it, he gazed with rapture.
 
-CHAPTER XXII THE HAPPINESS OF A LIFE LED ACCORDING TO NATURE.
+CHAPTER XXII
+THE HAPPINESS OF A LIFE LED ACCORDING TO NATURE.
 
 RASSELAS went often to an assembly of learned men, who met at stated times to unbend their minds and compare their opinions.  Their manners were somewhat coarse, but their conversation was instructive, and their disputations acute, though sometimes too violent, and often continued till neither controvertist remembered upon what question he began.  Some faults were almost general among them: every one was pleased to hear the genius or knowledge of another depreciated.
 
@@ -542,13 +564,15 @@ To live according to Nature is to act always with due regard to the fitness aris
 
 The Prince soon found that this was one of the sages whom he should understand less as he heard him longer.  He therefore bowed and was silent; and the philosopher, supposing him satisfied and the rest vanquished, rose up and departed with the air of a man that had co-operated with the present system.
 
-CHAPTER XXIII THE PRINCE AND HIS SISTER DIVIDE BETWEEN THEM THE WORK OF OBSERVATION.
+CHAPTER XXIII
+THE PRINCE AND HIS SISTER DIVIDE BETWEEN THEM THE WORK OF OBSERVATION.
 
 RASSELAS returned home full of reflections, doubting how to direct his future steps.  Of the way to happiness he found the learned and simple equally ignorant; but as he was yet young, he flattered himself that he had time remaining for more experiments and further inquiries.  He communicated to Imlac his observations and his doubts, but was answered by him with new doubts and remarks that gave him no comfort.  He therefore discoursed more frequently and freely with his sister, who had yet the same hope with himself, and always assisted him to give some reason why, though he had been hitherto frustrated, he might succeed at last.
 
 “We have hitherto,” said she, “known but little of the world; we have never yet been either great or mean.  In our own country, though we had royalty, we had no power; and in this we have not yet seen the private recesses of domestic peace.  Imlac favours not our search, lest we should in time find him mistaken.  We will divide the task between us; you shall try what is to be found in the splendour of Courts, and I will range the shades of humbler life.  Perhaps command and authority may be the supreme blessings, as they afford the most opportunities of doing good; or perhaps what this world can give may be found in the modest habitations of middle fortune—too low for great designs, and too high for penury and distress.”
 
-CHAPTER XXIV THE PRINCE EXAMINES THE HAPPINESS OF HIGH STATIONS.
+CHAPTER XXIV
+THE PRINCE EXAMINES THE HAPPINESS OF HIGH STATIONS.
 
 RASSELAS applauded the design, and appeared next day with a splendid retinue at the Court of the Bassa.  He was soon distinguished for his magnificence, and admitted, as a Prince whose curiosity had brought him from distant countries, to an intimacy with the great officers and frequent conversation with the Bassa himself.
 
@@ -563,7 +587,8 @@ At last the letters of revocation arrived: the Bassa was carried in chains to Co
 
 In a short time the second Bassa was deposed.  The Sultan that had advanced him was murdered by the Janissaries, and his successor had other views or different favourites.
 
-CHAPTER XXV THE PRINCESS PURSUES HER INQUIRY WITH MORE DILIGENCE THAN SUCCESS.
+CHAPTER XXV
+THE PRINCESS PURSUES HER INQUIRY WITH MORE DILIGENCE THAN SUCCESS.
 
 THE Princess in the meantime insinuated herself into many families; for there are few doors through which liberality, joined with good humour, cannot find its way.  The daughters of many houses were airy and cheerful; but Nekayah had been too long accustomed to the conversation of Imlac and her brother to be much pleased with childish levity and prattle which had no meaning.  She found their thoughts narrow, their wishes low, and their merriment often artificial.  Their pleasures, poor as they were, could not be preserved pure, but were embittered by petty competitions and worthless emulation.  They were always jealous of the beauty of each other, of a quality to which solicitude can add nothing, and from which detraction can take nothing away.  Many were in love with triflers like themselves, and many fancied that they were in love when in truth they were only idle.  Their affection was not fixed on sense or virtue, and therefore seldom ended but in vexation.  Their grief, however, like their joy, was transient; everything floated in their mind unconnected with the past or future, so that one desire easily gave way to another, as a second stone, cast into the water, effaces and confounds the circles of the first.
 
@@ -580,7 +605,8 @@ The Princess and her brother commonly met in the evening in a private summerhous
 “This, however, was an evil which, though frequent, I saw with less pain, because I could relieve it.  Yet some have refused my bounties; more offended with my quickness to detect their wants than pleased with my readiness to succour them; and others, whose exigencies compelled them to admit my kindness, have never been able to forgive their benefactress.
 Many, however, have been sincerely grateful without the ostentation of gratitude or the hope of other favours.”
 
-CHAPTER XXVI THE PRINCESS CONTINUES HER REMARKS UPON PRIVATE LIFE.
+CHAPTER XXVI
+THE PRINCESS CONTINUES HER REMARKS UPON PRIVATE LIFE.
 
 NEKAYAH, perceiving her brother’s attention fixed, proceeded in her narrative.
 
@@ -606,7 +632,8 @@ Benefits are allowed by reproaches, and gratitude debased by envy.
 
 “What then is to be done?” said Rasselas.  “The more we inquire the less we can resolve.  Surely he is most likely to please himself that has no other inclination to regard.”
 
-CHAPTER XXVII DISQUISITION UPON GREATNESS.
+CHAPTER XXVII
+DISQUISITION UPON GREATNESS.
 
 THE conversation had a short pause.  The Prince, having considered his sister’s observation, told her that she had surveyed life with prejudice and supposed misery where she did not find it.  “Your narrative,” says he, “throws yet a darker gloom upon the prospects of futurity.  The predictions of Imlac were but faint sketches of the evils painted by Nekayah.  I have been lately convinced that quiet is not the daughter of grandeur or of power; that her presence is not to be bought by wealth nor enforced by conquest.  It is evident that as any man acts in a wider compass he must be more exposed to opposition from enmity or miscarriage from chance.  Whoever has many to please or to govern must use the ministry of many agents, some of whom will be wicked and some ignorant, by some he will be misled and by others betrayed.  If he gratifies one he will offend another; those that are not favoured will think themselves injured, and since favours can be conferred but upon few the greater number will be always discontented.”
 
@@ -620,7 +647,8 @@ THE conversation had a short pause.  The Prince, having considered his sister’
 
 “Whether perfect happiness would be procured by perfect goodness,” said Nekayah, “this world will never afford an opportunity of deciding.  But this, at least, may be maintained, that we do not always find visible happiness in proportion to visible virtue.  All natural and almost all political evils are incident alike to the bad and good; they are confounded in the misery of a famine, and not much distinguished in the fury of a faction; they sink together in a tempest and are driven together from their country by invaders.  All that virtue can afford is quietness of conscience and a steady prospect of a happier state; this may enable us to endure calamity with patience, but remember that patience must oppose pain.”
 
-CHAPTER XXVIII RASSELAS AND NEKAYAH CONTINUE THEIR CONVERSATION.
+CHAPTER XXVIII
+RASSELAS AND NEKAYAH CONTINUE THEIR CONVERSATION.
 
 “DEAR Princess,” said Rasselas, “you fall into the common errors of exaggeratory declamation, by producing in a familiar disquisition examples of national calamities and scenes of extensive misery which are found in books rather than in the world, and which, as they are horrid, are ordained to be rare.  Let us not imagine evils which we do not feel, nor injure life by misrepresentations.  I cannot bear that querulous eloquence which threatens every city with a siege like that of Jerusalem, that makes famine attend on every flight of locust, and suspends pestilence on the wing of every blast that issues from the south.
 
@@ -641,7 +669,8 @@ It is our business to consider what beings like us may perform, each labouring f
 
 “How the world is to be peopled,” returned Nekayah, “is not my care and need not be yours.  I see no danger that the present generation should omit to leave successors behind them; we are not now inquiring for the world, but for ourselves.”
 
-CHAPTER XXIX THE DEBATE ON MARRIAGE (_continued_).
+CHAPTER XXIX
+THE DEBATE ON MARRIAGE (_continued_).
 
 “THE good of the whole,” says Rasselas, “is the same with the good of all its parts.  If marriage be best for mankind, it must be evidently best for individuals; or a permanent and necessary duty must be the cause of evil, and some must be inevitably sacrificed to the convenience of others.  In the estimate which you have made of the two states, it appears that the incommodities of a single life are in a great measure necessary and certain, but those of the conjugal state accidental and avoidable.  I cannot forbear to flatter myself that prudence and benevolence will make marriage happy.  The general folly of mankind is the cause of general complaint.  What can be expected but disappointment and repentance from a choice made in the immaturity of youth, in the ardour of desire, without judgment, without foresight, without inquiry after conformity of opinions, similarity of manners, rectitude of judgment, or purity of sentiment?
 
@@ -670,7 +699,8 @@ CHAPTER XXIX THE DEBATE ON MARRIAGE (_continued_).
 “Every hour,” answered the Princess, “confirms my prejudice in favour of the position so often uttered by the mouth of Imlac, that ‘Nature sets her gifts on the right hand and on the left.’  Those conditions which flatter hope and attract desire are so constituted that as we approach one we recede from another.  There are goods so opposed that we cannot seize both, but by too much prudence may pass between them at too great a distance to reach either.  This is often the fate of long consideration; he does nothing who endeavours to do more than is allowed to humanity.
 Flatter not yourself with contrarieties of pleasure.  Of the blessings set before you make your choice, and be content.  No man can taste the fruits of autumn while he is delighting his scent with the flowers of the spring; no man can at the same time fill his cup from the source and from the mouth of the Nile.”
 
-CHAPTER XXX IMLAC ENTERS, AND CHANGES THE CONVERSATION.
+CHAPTER XXX
+IMLAC ENTERS, AND CHANGES THE CONVERSATION.
 
 HERE Imlac entered, and interrupted them.  “Imlac,” said Rasselas, “I have been taking from the Princess the dismal history of private life, and am almost discouraged from further search.”
 
@@ -701,7 +731,8 @@ The truth is that no mind is much employed upon the present; recollection and an
 
 “Let us visit them to-morrow,” said Nekayah.  “I have often heard of the Pyramids, and shall not rest till I have seen them, within and without, with my own eyes.”
 
-CHAPTER XXXI THEY VISIT THE PYRAMIDS.
+CHAPTER XXXI
+THEY VISIT THE PYRAMIDS.
 
 THE resolution being thus taken, they set out the next day.  They laid tents upon their camels, being resolved to stay among the Pyramids till their curiosity was fully satisfied.  They travelled gently, turned aside to everything remarkable, stopped from time to time and conversed with the inhabitants, and observed the various appearances of towns ruined and inhabited, of wild and cultivated nature.
 
@@ -729,7 +760,8 @@ Princess of Abyssinia.”
 
 The Princess saw that her fear was too strong for expostulation or reproof, and, embracing her, told her that she should stay in the tent till their return.  Pekuah was not yet satisfied, but entreated the Princess not to pursue so dreadful a purpose as that of entering the recesses of the Pyramids.  “Though I cannot teach courage,” said Nekayah, “I must not learn cowardice, nor leave at last undone what I came hither only to do.”
 
-CHAPTER XXXII THEY ENTER THE PYRAMID.
+CHAPTER XXXII
+THEY ENTER THE PYRAMID.
 
 PEKUAH descended to the tents, and the rest entered the Pyramid.  They passed through the galleries, surveyed the vaults of marble, and examined the chest in which the body of the founder is supposed to have been deposited.  They then sat down in one of the most spacious chambers to rest awhile before they attempted to return.
 
@@ -743,7 +775,8 @@ Those who have already all that they can enjoy must enlarge their desires.  He t
 
 “I consider this mighty structure as a monument of the insufficiency of human enjoyments.  A king whose power is unlimited, and whose treasures surmount all real and imaginary wants, is compelled to solace, by the erection of a pyramid, the satiety of dominion and tastelessness of pleasures, and to amuse the tediousness of declining life by seeing thousands labouring without end, and one stone, for no purpose, laid upon another.  Whoever thou art that, not content with a moderate condition, imaginest happiness in royal magnificence, and dreamest that command or riches can feed the appetite of novelty with perpetual gratifications, survey the Pyramids, and confess thy folly!”
 
-CHAPTER XXXIII THE PRINCESS MEETS WITH AN UNEXPECTED MISFORTUNE.
+CHAPTER XXXIII
+THE PRINCESS MEETS WITH AN UNEXPECTED MISFORTUNE.
 
 THEY rose up, and returned through the cavity at which they had entered; and the Princess prepared for her favourite a long narrative of dark labyrinths and costly rooms, and of the different impressions which the varieties of the way had made upon her.  But when they came to their train, they found every one silent and dejected: the men discovered shame and fear in their countenances, and the women were weeping in their tents.
 
@@ -754,7 +787,8 @@ By leaving our present station we may lose the Princess, but cannot hope to rega
 
 In a short time the Turks returned, having not been able to reach the enemy.  The Princess burst out into new lamentations, and Rasselas could scarcely forbear to reproach them with cowardice; but Imlac was of opinion that the escape of the Arabs was no addition to their misfortune, for perhaps they would have killed their captives rather than have resigned them.
 
-CHAPTER XXXIV THEY RETURN TO CAIRO WITHOUT PEKUAH.
+CHAPTER XXXIV
+THEY RETURN TO CAIRO WITHOUT PEKUAH.
 
 THERE was nothing to be hoped from longer stay.  They returned to Cairo, repenting of their curiosity, censuring the negligence of the government, lamenting their own rashness, which had neglected to procure a guard, imagining many expedients by which the loss of Pekuah might have been prevented, and resolving to do something for her recovery, though none could find anything proper to be done.
 
@@ -781,7 +815,8 @@ When we consult only our own policy, and attempt to find a nearer way to good by
 
 “This, at least,” said Imlac, “is the present reward of virtuous conduct, that no unlucky consequence can oblige us to repent it.”
 
-CHAPTER XXXV THE PRINCESS LANGUISHES FOR WANT OF PEKUAH.
+CHAPTER XXXV
+THE PRINCESS LANGUISHES FOR WANT OF PEKUAH.
 
 NEKAYAH, being thus reconciled to herself, found that no evil is insupportable but that which is accompanied with consciousness of wrong.
 She was from that time delivered from the violence of tempestuous sorrow, and sunk into silent pensiveness and gloomy tranquillity.  She sat from morning to evening recollecting all that had been done or said by her Pekuah, treasured up with care every trifle on which Pekuah had set an accidental value, and which might recall to mind any little incident or careless conversation.  The sentiments of her whom she now expected to see no more were treasured in her memory as rules of life, and she deliberated to no other end than to conjecture on any occasion what would have been the opinion and counsel of Pekuah.
@@ -813,7 +848,8 @@ Distance has the same effect on the mind as on the eye; and while we glide along
 
 Nekayah thought this a reasonable demand, and made the promise to her brother, who had been obliged by Imlac to require it.  Imlac had, indeed, no great hope of regaining Pekuah; but he supposed that if he could secure the interval of a year, the Princess would be then in no danger of a cloister.
 
-CHAPTER XXXVI PEKUAH IS STILL REMEMBERED.  THE PROGRESS OF SORROW.
+CHAPTER XXXVI
+PEKUAH IS STILL REMEMBERED.  THE PROGRESS OF SORROW.
 
 NEKAYAH, seeing that nothing was omitted for the recovery of her favourite, and having by her promise set her intention of retirement at a distance, began imperceptibly to return to common cares and common pleasures.  She rejoiced without her own consent at the suspension of her sorrows, and sometimes caught herself with indignation in the act of turning away her mind from the remembrance of her whom yet she resolved never to forget.
 
@@ -822,7 +858,8 @@ By degrees she grew less scrupulous, and suffered any important and pressing avo
 
 Her real love of Pekuah was not yet diminished.  A thousand occurrences brought her back to memory, and a thousand wants, which nothing but the confidence of friendship can supply, made her frequently regretted.  She therefore solicited Imlac never to desist from inquiry, and to leave no art of intelligence untried, that at least she might have the comfort of knowing that she did not suffer by negligence or sluggishness.  “Yet what,” said she, “is to be expected from our pursuit of happiness, when we find the state of life to be such that happiness itself is the cause of misery?  Why should we endeavour to attain that of which the possession cannot be secured?  I shall henceforward fear to yield my heart to excellence, however bright, or to fondness, however tender, lest I should lose again what I have lost in Pekuah.”
 
-CHAPTER XXXVII THE PRINCESS HEARS NEWS OF PEKUAH.
+CHAPTER XXXVII
+THE PRINCESS HEARS NEWS OF PEKUAH.
 
 IN seven mouths one of the messengers who had been sent away upon the day when the promise was drawn from the Princess, returned, after many unsuccessful rambles, from the borders of Nubia, with an account that Pekuah was in the hands of an Arab chief, who possessed a castle or fortress on the extremity of Egypt.  The Arab, whose revenue was plunder, was willing to restore her, with her two attendants, for two hundred ounces of gold.
 
@@ -836,7 +873,8 @@ That no time might be lost, as they expected that the proposal would not be refu
 The Princess and her favourite embraced each other with transport too violent to be expressed, and went out together to pour the tears of tenderness in secret, and exchange professions of kindness and gratitude.
 After a few hours they returned into the refectory of the convent, where, in the presence of the prior and his brethren, the Prince required of Pekuah the history of her adventures.
 
-CHAPTER XXXVIII THE ADVENTURES OF THE LADY PEKUAH.
+CHAPTER XXXVIII
+THE ADVENTURES OF THE LADY PEKUAH.
 
 “AT what time and in what manner I was forced away,” said Pekuah, “your servants have told you.  The suddenness of the event struck me with surprise, and I was at first rather stupefied than agitated with any passion of either fear or sorrow.  My confusion was increased by the speed and tumult of our flight, while we were followed by the Turks, who, as it seemed, soon despaired to overtake us, or were afraid of those whom they made a show of menacing.
 
@@ -862,7 +900,8 @@ The violence of war admits no distinction: the lance that is lifted at guilt and
 
 “The chief of the band was a man far from illiterate: he was able to travel by the stars or the compass, and had marked in his erratic expeditions such places as are most worthy the notice of a passenger.  He observed to me that buildings are always best preserved in places little frequented and difficult of access; for when once a country declines from its primitive splendour, the more inhabitants are left, the quicker ruin will be made.  Walls supply stones more easily than quarries; and palaces and temples will be demolished to make stables of granite and cottages of porphyry.’”
 
-CHAPTER XXXIX THE ADVENTURES OF PEKUAH (_continued_).
+CHAPTER XXXIX
+THE ADVENTURES OF PEKUAH (_continued_).
 
 “WE wandered about in this manner for some weeks, either, as our chief pretended, for my gratification, or, as I rather suspected, for some convenience of his own.  I endeavoured to appear contented where sullenness and resentment would have been of no use, and that endeavour conduced much to the calmness of my mind; but my heart was always with Nekayah, and the troubles of the night much overbalanced the amusements of the day.  My women, who threw all their cares upon their mistress, set their minds at ease from the time when they saw me treated with respect, and gave themselves up to the incidental alleviations of our fatigue without solicitude or sorrow.  I was pleased with their pleasure, and animated with their confidence.  My condition had lost much of its terror, since I found that the Arab ranged the country merely to get riches.  Avarice is a uniform and tractable vice: other intellectual distempers are different in different constitutions of mind; that which soothes the pride of one will offend the pride of another; but to the favour of the covetous there is a ready way—bring money, and nothing is denied.
 
@@ -898,7 +937,8 @@ Nekayah having heard her favourite’s relation, rose and embraced her, and
 Rasselas gave her a hundred ounces of gold, which she presented to the
 Arab for the fifty that were promised.
 
-CHAPTER XL THE HISTORY OF A MAN OF LEARNING.
+CHAPTER XL
+THE HISTORY OF A MAN OF LEARNING.
 
 THEY returned to Cairo, and were so well pleased at finding themselves together that none of them went much abroad.  The Prince began to love learning, and one day declared to Imlac that he intended to devote himself to science and pass the rest of his days in literary solitude.
 
@@ -914,7 +954,8 @@ THEY returned to Cairo, and were so well pleased at finding themselves together 
 
 “Amidst this willingness to be pleased and labour to please, I had quickly reason to imagine that some painful sentiment pressed upon his mind.  He often looked up earnestly towards the sun, and let his voice fall in the midst of his discourse.  He would sometimes, when we were alone, gaze upon me in silence with the air of a man who longed to speak what he was yet resolved to suppress.  He would often send for me with vehement injunction of haste, though when I came to him he had nothing extraordinary to say; and sometimes, when I was leaving him, would call me back, pause a few moments, and then dismiss me.”
 
-CHAPTER XLI THE ASTRONOMER DISCOVERS THE CAUSE OF HIS UNEASINESS.
+CHAPTER XLI
+THE ASTRONOMER DISCOVERS THE CAUSE OF HIS UNEASINESS.
 
 “AT last the time came when the secret burst his reserve.  We were sitting together last night in the turret of his house watching the immersion of a satellite of Jupiter.  A sudden tempest clouded the sky and disappointed our observation.  We sat awhile silent in the dark, and then he addressed himself to me in these words: ‘Imlac, I have long considered thy friendship as the greatest blessing of my life.  Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.  I have found in thee all the qualities requisite for trust—benevolence, experience, and fortitude.  I have long discharged an office which I must soon quit at the call of Nature, and shall rejoice in the hour of imbecility and pain to devolve it upon thee.’
 
@@ -922,7 +963,8 @@ CHAPTER XLI THE ASTRONOMER DISCOVERS THE CAUSE OF HIS UNEASINESS.
 
 “‘Hear, Imlac, what thou wilt not without difficulty credit.  I have possessed for five years the regulation of the weather and the distribution of the seasons.  The sun has listened to my dictates, and passed from tropic to tropic by my direction; the clouds at my call have poured their waters, and the Nile has overflowed at my command.  I have restrained the rage of the dog-star, and mitigated the fervours of the crab.  The winds alone, of all the elemental powers, have hitherto refused my authority, and multitudes have perished by equinoctial tempests which I found myself unable to prohibit or restrain.  I have administered this great office with exact justice, and made to the different nations of the earth an impartial dividend of rain and sunshine.  What must have been the misery of half the globe if I had limited the clouds to particular regions, or confined the sun to either side of the equator?’”
 
-CHAPTER XLII THE OPINION OF THE ASTRONOMER IS EXPLAINED AND JUSTIFIED.
+CHAPTER XLII
+THE OPINION OF THE ASTRONOMER IS EXPLAINED AND JUSTIFIED.
 
 “I SUPPOSE he discovered in me, through the obscurity of the room, some tokens of amazement and doubt, for after a short pause he proceeded thus:—
 
@@ -944,7 +986,8 @@ Since I have possessed it I have been far less happy than before, and nothing bu
 
 “‘Because,’ said he, ‘I cannot prove it by any external evidence; and I know too well the laws of demonstration to think that my conviction ought to influence another, who cannot, like me, be conscious of its force.  I therefore shall not attempt to gain credit by disputation.  It is sufficient that I feel this power that I have long possessed, and every day exerted it.  But the life of man is short; the infirmities of age increase upon me, and the time will soon come when the regulator of the year must mingle with the dust.  The care of appointing a successor has long disturbed me; the night and the day have been spent in comparisons of all the characters which have come to my knowledge, and I have yet found none so worthy as thyself.’”
 
-CHAPTER XLIII THE ASTRONOMER LEAVES IMLAC HIS DIRECTIONS.
+CHAPTER XLIII
+THE ASTRONOMER LEAVES IMLAC HIS DIRECTIONS.
 
 “‘HEAR, therefore, what I shall impart with attention, such as the welfare of a world requires.  If the task of a king be considered as difficult, who has the care only of a few millions, to whom he cannot do much good or harm, what must be the anxiety of him on whom depends the action of the elements and the great gifts of light and heat?  Hear me, therefore, with attention.
 
@@ -956,7 +999,8 @@ The Prince heard this narration with very serious regard; but the Princess smile
 
 The Princess was recollected, and the favourite was abashed.  Rasselas, more deeply affected, inquired of Imlac whether he thought such maladies of the mind frequent, and how they were contracted.
 
-CHAPTER XLIV THE DANGEROUS PREVALENCE OF IMAGINATION.
+CHAPTER XLIV
+THE DANGEROUS PREVALENCE OF IMAGINATION.
 
 “DISORDERS of intellect,” answered Imlac, “happen much more often than superficial observers will easily believe.  Perhaps if we speak with rigorous exactness, no human mind is in its right state.  There is no man whose imagination does not sometimes predominate over his reason who can regulate his attention wholly by his will, and whose ideas will come and go at his command.  No man will be found in whose mind airy notions do not sometimes tyrannise, and force him to hope or fear beyond the limits of sober probability.  All power of fancy over reason is a degree of insanity, but while this power is such as we can control and repress it is not visible to others, nor considered as any deprivation of the mental faculties; it is not pronounced madness but when it becomes ungovernable, and apparently influences speech or action.
 
@@ -978,7 +1022,8 @@ This has been the sport and sometimes the labour of my solitude, and I start whe
 
 “Such,” said Imlac, “are the effects of visionary schemes.  When we first form them, we know them to be absurd, but familiarise them by degrees, and in time lose sight of their folly.”
 
-CHAPTER XLV THEY DISCOURSE WITH AN OLD MAN.
+CHAPTER XLV
+THEY DISCOURSE WITH AN OLD MAN.
 
 THE evening was now far past, and they rose to return home.  As they walked along the banks of the Nile, delighted with the beams of the moon quivering on the water, they saw at a small distance an old man whom the Prince had often heard in the assembly of the sages.  “Yonder,” said he, “is one whose years have calmed his passions, but not clouded his reason.
 Let us close the disquisitions of the night by inquiring what are his sentiments of his own state, that we may know whether youth alone is to struggle with vexation, and whether any better hope remains for the latter part of life.”
@@ -1001,7 +1046,8 @@ Pekuah conjectured that the man was older than he appeared, and was willing to i
 
 Imlac, who had no desire to see them depressed, smiled at the comforts which they could so readily procure to themselves; and remembered that at the same age he was equally confident of unmingled prosperity, and equally fertile of consolatory expedients.  He forbore to force upon them unwelcome knowledge, which time itself would too soon impress.  The Princess and her lady retired; the madness of the astronomer hung upon their minds; and they desired Imlac to enter upon his office, and delay next morning the rising of the sun.
 
-CHAPTER XLVI THE PRINCESS AND PEKUAH VISIT THE ASTRONOMER.
+CHAPTER XLVI
+THE PRINCESS AND PEKUAH VISIT THE ASTRONOMER.
 
 THE Princess and Pekuah, having talked in private of Imlac’s astronomer, thought his character at once so amiable and so strange that they could not be satisfied without a nearer knowledge, and Imlac was requested to find the means of bringing them together.
 
@@ -1035,7 +1081,8 @@ But I am sometimes afraid, lest I indulge my quiet by criminal negligence, and v
 
 “But do not let the suggestions of timidity overpower your better reason; the danger of neglect can be but as the probability of the obligation, which, when you consider it with freedom, you find very little, and that little growing every day less.  Open your heart to the influence of the light, which from time to time breaks in upon you; when scruples importune you, which you in your lucid moments know to be vain, do not stand to parley, but fly to business or to Pekuah; and keep this thought always prevalent, that you are only one atom of the mass of humanity, and have neither such virtue nor vice as that you should be singled out for supernatural favours or afflictions.”
 
-CHAPTER XLVII THE PRINCE ENTERS, AND BRINGS A NEW TOPIC.
+CHAPTER XLVII
+THE PRINCE ENTERS, AND BRINGS A NEW TOPIC.
 
 “ALL this,” said the astronomer, “I have often thought; but my reason has been so long subjugated by an uncontrollable and overwhelming idea, that it durst not confide in its own decisions.  I now see how fatally I betrayed my quiet, by suffering chimeras to prey upon me in secret; but melancholy shrinks from communication, and I never found a man before to whom I could impart my troubles, though I had been certain of relief.  I rejoice to find my own sentiments confirmed by yours, who are not easily deceived, and can have no motive or purpose to deceive.  I hope that time and variety will dissipate the gloom that has so long surrounded me, and the latter part of my days will be spent in peace.”
 
@@ -1069,7 +1116,8 @@ When they were about to descend into the sepulchral caves, “Pekuah,” said th
 
 They then all descended, and roved with wonder through the labyrinth of subterraneous passages, where the bodies were laid in rows on either side.
 
-CHAPTER XLVIII IMLAC DISCOURSES ON THE NATURE OF THE SOUL.
+CHAPTER XLVIII
+IMLAC DISCOURSES ON THE NATURE OF THE SOUL.
 
 “WHAT reason,” said the Prince, “can be given why the Egyptians should thus expensively preserve those carcases which some nations consume with fire, others lay to mingle with the earth, and all agree to remove from their sight as soon as decent rites can be performed?”
 
@@ -1114,7 +1162,8 @@ I hope hereafter to think only on the choice of eternity.”
 
 They then hastened out of the caverns, and under the protection of their guard returned to Cairo.
 
-CHAPTER XLIX THE CONCLUSION, IN WHICH NOTHING IS CONCLUDED.
+CHAPTER XLIX
+THE CONCLUSION, IN WHICH NOTHING IS CONCLUDED.
 
 IT was now the time of the inundation of the Nile.  A few days after their visit to the catacombs the river began to rise.
 

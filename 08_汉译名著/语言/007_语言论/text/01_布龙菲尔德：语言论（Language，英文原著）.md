@@ -353,7 +353,8 @@ of  languages,  and  conclude,  with  Jones,  that  they  are  divergent forms  
 The  method  of  comparison,  too,  was  clear  from  the  start.  In general,  any  feature  that  is  common  to  all  or  to  several  of  the related  languages,  must  have  been  present  in  their  common  antecedent stage,  in  the  '^parent  language.^^  Thus,  from  the  above cited  forms  of  the  word  for  ^mother, ^ it  is  clear  that  in  Primitive Indo-European  this  word  must  have  begun  with  the  sound  which we  indicate  in  writing  by  means  of  the  letter  m.  Where  the  related languages  do  not  agree,  some  or  all  of  them  must  have  made  some change.  Thus,  it  is  clear  that  the  second  consonant  in  the  word for  'mother’  was  in  Primitive  Indo-European  a ^-sound,  and  that the  ^A-sound  in  English  (as  well  as  the  earlier  d-sound  in  the  Old English  form,  modor)  must  be  due  to  change.
 
 1.  7.  The  beginning  of  a systematic  comparison  of  the  Indo-
-European  languages  was  a treatise  on  the  inflectional  endings  of verbs  in  Sanskrit,  Greek,  Latin,  Persian,  and  Germanic,  published in  1816  by  Franz  Bopp  (1791-1867).  In  1818  Rasmus  Kristian Rask  (1787-1832)  showed  that  the  words  of  the  Germanic  languages bear  a regular  formal  relation  in  matters  of  sound,  to  the words  of  the  other  Indo-European  languages.  For  instance, where  the  others  have  p,  the  Germanic  languages  have  /,  as  in father:  Latin  pater,  foot:  Latin  pes,  five:  Greek  pente,  few:  Latin pauci.  In  1819  Jakob  Grimm  (1787-1863)  published  the  first volume  of  his  Deutsche  Grammatik,  which  was  not,  as  the  title  nowadays would  indicate,  a German  grammar,  but  a comparative grammar  of  the  Germanic  languages  (Gothic,  Scandinavian, English,  Frisian,  Dutch,  and  German).  In  the  second  edition, in  1822,  of  this  volume,  Grimm  presented  a systematic  exposition of  the  correspondences  of  consonants  between  Germanic  and the  other  Indo-European  languages;  since  then,  these  correspondences have  been  known  to  English-speaking  scholars  as  Grimm^s Law.  These  correspondences  are  a matter  of  historical  detail, but  their  significance  was  overwhelming,  since  they  showed that  human  action,  in  the  mass,  is  not  altogether  haphazard,  but may  proceed  with  regularity  even  in  so  unimportant  a matter  as the  manner  of  pronouncing  the  individual  sounds  within  the  flow of  speech.  Grimm’s  comparison  of  the  Germanic  languages  remains to  this  day  unrivaled;  three  more  volumes  appeared  in  1826,
+European  languages  was  a treatise  on  the  inflectional  endings  of verbs  in  Sanskrit,  Greek,  Latin,  Persian,  and  Germanic,  published in  1816  by  Franz  Bopp  (1791-1867).  In  1818  Rasmus  Kristian Rask  (1787-1832)  showed  that  the  words  of  the  Germanic  languages bear  a regular  formal  relation  in  matters  of  sound,  to  the words  of  the  other  Indo-European  languages.  For  instance, where  the  others  have  p,  the  Germanic  languages  have  /,  as  in father:  Latin  pater,  foot:  Latin  pes,  five:  Greek  pente,  few:  Latin pauci.  In  1819  Jakob  Grimm  (1787-1863)  published  the  first volume  of  his  Deutsche  Grammatik,  which  was  not,  as  the  title  nowadays would  indicate,  a German  grammar,  but  a comparative grammar  of  the  Germanic  languages  (Gothic,  Scandinavian,
+English,  Frisian,  Dutch,  and  German).  In  the  second  edition, in  1822,  of  this  volume,  Grimm  presented  a systematic  exposition of  the  correspondences  of  consonants  between  Germanic  and the  other  Indo-European  languages;  since  then,  these  correspondences have  been  known  to  English-speaking  scholars  as  Grimm^s Law.  These  correspondences  are  a matter  of  historical  detail, but  their  significance  was  overwhelming,  since  they  showed that  human  action,  in  the  mass,  is  not  altogether  haphazard,  but may  proceed  with  regularity  even  in  so  unimportant  a matter  as the  manner  of  pronouncing  the  individual  sounds  within  the  flow of  speech.  Grimm’s  comparison  of  the  Germanic  languages  remains to  this  day  unrivaled;  three  more  volumes  appeared  in  1826,
 
 THE  STUDY  OF  LANGUAGE
 
@@ -1615,7 +1616,8 @@ Secondary  phonemes
 
 [ z ] rouge  [ruw^]
 
-[ oj  ] hoy  [boj  ] [uw]  do  [duw]
+[ oj  ] hoy  [boj  ]
+[uw]  do  [duw]
 
 Compound  primary  phonemes
 
@@ -1941,7 +1943,8 @@ mid  e
 
 low  a
 
-Spanish  examples:  si  [si]  ‘yes,’  pesca  ['peska]  ‘fisl Hhou,’  porno  ['porno]  ‘apple,’  arm  ['ama]  ‘loves.’
+Spanish  examples:  si  [si]  ‘yes,’  pesca  ['peska]  ‘fisl
+Hhou,’  porno  ['porno]  ‘apple,’  arm  ['ama]  ‘loves.’
 
 Even  simpler  is  the  three-vowel  system  which  appears  in  some languages,  such  as  Tagalog:
 
@@ -2257,7 +2260,8 @@ nantly musical  sounds  shows  great  variety,  and  many  types  of transition 
 
 In  any  succession  of  sounds,  some  strike  the  ear  more  forcibly than  others : differences  of  sonority  play  a great  part  in  the  transition effects  of  vowels  and  vowel-like  sounds.  Thus,  other  things (especially,  the  stress)  being  equal,  a low  vowel,  such  as  [a],  is more  sonorous  than  a high  vowel,  such  as  [i] ; any  vowel  is  more sonorous  than  a consonant;  a nasal,  trill,  or  lateral  more  than  a stop  or  spirant;  a sibilant  [s,  z],  with  its  concentration  of  the  breathstream  into  a narrow  channel,  more  than  another  spirant ; a spirant more  than  a stop;  a voiced  sound  more  than  an  unvoiced.  In  any succession  of  phonemes  there  will  thus  be  an  up-and-down  of sonority.  In  a series  like  [tatatata],  the  [a]’s  will  be  more  sonorous than  the  [t]^s.  In  the  following  example  four  degrees  of  sonority jare  distinguished  by  means  of  numbers:
 
-Jack  caught  a red  bird [jek  kot  e red  brd]
+Jack  caught  a red  bird
+[jek  kot  e red  brd]
 
 314  414  1 213  323.
 
@@ -2291,7 +2295,8 @@ apron  ['ejprn]
 pickerel  [‘pik|’l]
 coral  [’karl] char  'em  [‘car  m] maintenance  [‘mejntnns]
 
-pattern  ['petrn] minstrel  ['minstr}] Carl  [karl] charm  [carm] penance  ['penns].
+pattern  ['petrn] minstrel  ['minstr}]
+Carl  [karl] charm  [carm] penance  ['penns].
 
 The  syllabic-stress  may  even  make  [r,  1,  m,  n]  syllabic  before  a more  open  phoneme:
 
@@ -3708,7 +3713,8 @@ Absolute  form not  ['natl
 
 and  [’end]
 
-Sandhi-foem [nt]  It  isn't.
+Sandhi-foem
+[nt]  It  isn't.
 
 [nt]  I won't.
 
@@ -3725,21 +3731,28 @@ In  languages  with  distinctions  of  pitch  in  the  word,  modifications of  
 
 Sandhi-modification  of  initial  phonemes  is  less  common  than that  of  the  end  of  a word;  it  occurs  in  the  Celtic  languages,  as,  in modern  Irish:
 
-Absolute  form ['bo:]  ‘cow’
+Absolute  form
+['bo:]  ‘cow’
 
 ['uvj  ‘e^’
 
-['ba.-n]  ‘white’ ['bog]  ‘soft’ [’bris]  ‘break’
+['ba.-n]  ‘white’
+['bog]  ‘soft’
+[’bris]  ‘break’
 
-Sandhi-form [an  ‘vo:]  ‘the  cow’
+Sandhi-form
+[an  ‘vo:]  ‘the  cow’
 
 [ar 'mo:]  ‘our  cow’
 
 [an  'tuv]  ‘the  egg’
 
-[na  ‘nuv]  ‘of  the  eggs’ [a  'huv]  ‘her  egg’
+[na  ‘nuv]  ‘of  the  eggs’
+[a  'huv]  ‘her  egg’
 
-['bo:  'va:n]  ‘white  cow’ ['ro:  'vog]  ‘very  soft’ [do  'vris]  ‘did  break.’
+['bo:  'va:n]  ‘white  cow’
+['ro:  'vog]  ‘very  soft’
+[do  'vris]  ‘did  break.’
 
 12.  5.  Our  examples  so  far  illustrate  special  or  irregular  cases
 of  sandhi,  peculiar  to  certain  forms  and  constructions.  General
@@ -3778,19 +3791,22 @@ C
 
 I can
 
-the  boy  can the  boys  can A = B = C
+the  boy  can the  boys  can
+A = B = C
 
 (2)
 
 I run
 
-the  hoy  runs the  hoys  run A - C
+the  hoy  runs the  hoys  run
+A - C
 
 (3)
 
 I was
 
-the  boy  was the  boys  were A = B
+the  boy  was the  boys  were
+A = B
 
 (4)
 
@@ -4223,7 +4239,9 @@ A zero-alternant  may  go  with  modification  of  the  accompanying form.  Thus
 
 [ e J drank,  sank,  shrank,  rang,  sang,  sprang,  began,  ran,  swam, sat,  spat
 
-[ e ] bled,  fed,  led,  read,  met,  held,  fell [ i ] bit,  lit,  kid,  slid [ D ] saw,  fought
+[ e ] bled,  fed,  led,  read,  met,  held,  fell
+[ i ] bit,  lit,  kid,  slid
+[ D ] saw,  fought
 
 [ o ] clu?ig,  flung,  hung,  slung,  swung,  spun,  won,  dug,  stuck, struck
 
@@ -4275,7 +4293,8 @@ may  be  a question  as  to  which  one  we  had  better  take  as  the  underly
 
 Undehlying  word
 
-Gras  [gra:s]  'grass’ Haus  [haws]  'house’
+Gras  [gra:s]  'grass’
+Haus  [haws]  'house’
 
 Spasz  [spa:s]  'jest’ aus  [aws]  'out’
 
@@ -4301,19 +4320,23 @@ Similarly,  some  languages  permit  no  final  clusters  and  yet  show include
 
 SlNGUIiAR  (suffix  ZEBO)
 
-[nen8:h]  'my  hand’ [meterh]  'a  heart’
+[nen8:h]  'my  hand’
+[meterh]  'a  heart’
 
 [wi:ki:h]  'birch-bark’
 
-'my  thumb’ [pe:hcekuna:h]  'medicinebundle  ’
+'my  thumb’
+[pe:hcekuna:h]  'medicinebundle  ’
 
 Plural  (suffix  [-an])
 
-[nene.'hkan]  'my  hands’ [meterhjan]  'hearts’
+[nene.'hkan]  'my  hands’
+[meterhjan]  'hearts’
 
 [wi:ki:hsan]  'pieces  of  birchbark’
 
-[nekeiPSenerhfijan] 'my  thumbs’ [pe:hcekuna:ht  jan]  ' medicine-
+[nekeiPSenerhfijan] 'my  thumbs’
+[pe:hcekuna:ht  jan]  ' medicine-
 
 bundles.’
 
@@ -4323,9 +4346,14 @@ Another  example  is  furnished  by  Samoan,  which  permits  no final  consonan
 
 Without  suffix
 
-[tani]  'weep’ [inu]  'drink’ [ulu]  'enter’
+[tani]  'weep’
+[inu]  'drink’
+[ulu]  'enter’
 
-With  suffix  [-ia] [tanisia]  'wept’ [inumia]  'drunk’ [ulufia]  'entered.’
+With  suffix  [-ia]
+[tanisia]  'wept’
+[inumia]  'drunk’
+[ulufia]  'entered.’
 
 It  is  clear  that  a useful  description  will  here  set  up  the  basic  forms in  theoretical  shape,  as  [tanis-,  inum-,  uluf-].
 
@@ -4984,7 +5012,8 @@ Veiy  commonly  the  personal-definite  substitutes  have  special syntactic  co
 
 The  personal-definite  pronouns  may  even  have  a fairly  systematic structure.  Thus,  in  the  Algonquian  languages,  an  initial element  [ke-]  appears  in  the  forms  that  include  the  hearer;  if the  hearer  is  not  included,  [ne-]  denotes  the  speaker;  if  neither is  included,  the  initial  is  [we-],  as,  in  Menomini:
 
-[kenah]  Thou’  [kenaf]  ‘we’  (inclusive)  [kenuaf]  ^ye’ [nenah]  T’  [nena?]  'we’  (exclusive)
+[kenah]  Thou’  [kenaf]  ‘we’  (inclusive)  [kenuaf]  ^ye’
+[nenah]  T’  [nena?]  'we’  (exclusive)
 
 [wenah] 'he’
 
@@ -5918,7 +5947,8 @@ Cl
 
 The  Latin  protot3^s  appear  in  the  first  three  of  these  words,  as well  as  in  a number  of  similar  cases,  with  a syllabic  o,  which  we interpret  as  [o:]:  florem,  nodum,  uotum.  In  our  fourth  word,  accordingly, we  infer  that  the  Latin  prototype  contained  this  same vow’el  and  had  the  form  *['ko:dam].  An  inference  of  this  kind  is  a reconstruction;  we  mark  the  reconstructed  form,  *['ko:dam]  or ^codam,  with  an  asterisk.  Now,  in  the  written  records  of  Latin, che  word  for  'taiP  appears  in  a different  shape,  namely  as  caudam (accusative  singular;  the  nominative  is  cauda).  This  disagrees with  our  reconstruction,  for  ordinarily  Latin  au  (presumably [aw])  is  reflected  in  the  Romance  languages  by  a different  t3^e  of vow’el-correspondence.  Thus,  Latin  aurum  ^gold’  and  causam ^ thing,  affair’  appear  as:
 
-Italian  Ladin  Feench  Spanish  Roumanian ‘gold’  ‘oro  o:r  ‘oro  aur
+Italian  Ladin  Feench  Spanish  Roumanian
+‘gold’  ‘oro  o:r  ‘oro  aur
 
 ‘thing’  ‘kosa  ^koze  so:z  'kosa
 
@@ -6086,7 +6116,8 @@ second  change:  [6]  after  unstressed  syllabic  becomes  [d],  presumably a v
 
 *[‘bra;6e:r]  *[fa'de:r]
 
-third  change:  the  accent  is  shifted  to  the  first  syllable  of  each word;  this  brings  us  to Primitive  Germanic  *[‘bro:6er]  *[‘fader].
+third  change:  the  accent  is  shifted  to  the  first  syllable  of  each word;  this  brings  us  to
+Primitive  Germanic  *[‘bro:6er]  *[‘fader].
 
 In  a similar  way,  the  correspondences  reveal  the  pre-history  of each  branch  of  the  Indo-European  family.  Thus,  in  the  case  of Latin  cauda  and  coda  Hail,^  the  Lithuanian  word  [''kuodas]  ^tuft^ probably  represents  the  same  form  of  the  parent  speech;  if  so,  then, in  the  light  of  other  correspondences,  in  which  Lithuanian  [uo] and  Latin  [o:]  appear  side  by  side,  we  may  take  coda  to  be  the older  of  the  two  Latin  forms,  and  cauda  to  be  a hyper-urban (over-elegant)  variant  (§  18.4).
 
@@ -6286,7 +6317,9 @@ Primitive  Indo-European
 
 English  (actual  records) pre-English  period
 
-Primitive  Anglo-F  Yisian pre-Anglo-Frisian  period Primitive  West  Germanic pre-West  Germanic  period Primitive  Germanic
+Primitive  Anglo-F  Yisian pre-Anglo-Frisian  period
+Primitive  West  Germanic pre-West  Germanic  period
+Primitive  Germanic
 
 pre-Germanic  period
 
@@ -6337,7 +6370,8 @@ Primitive  Indo-European  *[-bhos],  dative-ablative  plural:  Latin [’pedibus
 
 In  cases  like  these,  the  comparative  method  does  not  show  us the  form  of  the  parent  speech  (which  is  defined  as  a uniform  language), but  shows  us  irreconcilably  different  forms,  whose  relation, as  alternants  or  as  dialectal  variants,  it  does  not  reveal.  Yet  these cases  are  very  many.
 
-On  the  other  hand,  if,  like  the  older  scholars,  we  insist  that  the discrepancy  is  due  to  a common  change  in  the  history  of  Germanic and  Balto-Sla'vfic,  then,  imder  the  assumptions  of  the  comparative method,  we  must  say  that  these  two  branches  had  a period  of common  development:  we  must  postulate  a Primitive  Balto-Slavo-Germanic  speech-community,  which  split  off  from  Primitive Indo-European,  and  in  turn  split  into  Germanic  and  Balto-Slavic.
+On  the  other  hand,  if,  like  the  older  scholars,  we  insist  that  the discrepancy  is  due  to  a common  change  in  the  history  of  Germanic and  Balto-Sla'vfic,  then,  imder  the  assumptions  of  the  comparative method,  we  must  say  that  these  two  branches  had  a period  of common  development:  we  must  postulate  a Primitive  Balto-
+Slavo-Germanic  speech-community,  which  split  off  from  Primitive Indo-European,  and  in  turn  split  into  Germanic  and  Balto-Slavic.
 If  we  do  this,  however,  we  are  at  once  involved  in  contradictions, because  of  other,  discordant  but  overlapping,  resemblances.  Thus, Balto-Slavic  agrees  with  Indo-Iranian,  Armenian,  and  Albanese, in  showing  sibilants  in  certain  forms  where  the  other  languages have  velars,  as  in  the  word  for  'hundred':
 
 Sanskrit  [ga'tam],  Avestan  [satom],  Lithuanian  ['"simtas],  but Greek  [he-ka'ton],  Latin  ['kentum].  Old  Irish  [ke:b],  Primitive Indo-European  *[A:m'tom].  We  suppose  that  the  parent  language in  such  cases  had  palatalized  velar  stops.
@@ -7841,7 +7875,8 @@ Old  High  German  tag  'day’  > New  High  German  Tag  [ta:k], but,  plural,
 
 Old  High  German  had  'bath’  > New  High  German  Bad  [ba:t], but,  genitive  case,  hades  > Bodes  ['bardes];
 
-Old  High  German  gab  '(he)  gave’  >New  High  German  gab [garp],  but,  plural,  gahun'(they)  gave’  > gahen  [‘garbenj.
+Old  High  German  gab  '(he)  gave’  >New  High  German  gab
+[garp],  but,  plural,  gahun'(they)  gave’  > gahen  [‘garbenj.
 
 374  TYPES  OF  PHONETIC  CHANGE
 
@@ -8352,7 +8387,8 @@ doubtless  incapable  of  pronouncing  the  original  sounds,  just  as the  Eng
 
 The  English  sound-changes  that  are  known  under  the  name  of ‘^the  great  vowel-shift,”  are  of  a type  that  has  httle  effect  beyond altering  the  acoustic  shape  of  each  phoneme;  the  long  vowels were  progressively  shifted  upward  and  into  diphthongal  types:
 
-Middle  English  > Eaely  Modeen  > Present-Day [‘na:me]  [ne:m]  [nejm]  name
+Middle  English  > Eaely  Modeen  > Present-Day
+[‘na:me]  [ne:m]  [nejm]  name
 
 [de:d]  [di:d]  [dijd]  deed
 
@@ -8416,7 +8452,8 @@ When  a phoneme  or  group  of  phonemes  recurs  within  a word, one  occurrenc
 
 CHAPTER  22
 
-FLUCTUATION  IN  THE  FREQUENCY  OF FORMS
+FLUCTUATION  IN  THE  FREQUENCY  OF
+FORMS
 
 22.  1.  The  assumption  of  phonetic  change  divides  linguistic
 changes  into  two  principal  types.  Phonetic  change  affects  only  the phonemes,  and  alters  linguistic  forms  only  by  altering  their  phonetic shape.  The  English  form  wolf  is  the  modern  pronunciation  of Primitive  Germanic  nominative  *['wolfaz],  accusative  *['woffan], and  several  other  case-forms,  and  the  merging  of  these  (syncretism) is  merely  the  result  of  the  phonetic  change.  English  [mijd]  meed^ mead  is  the  modern  pronunciation  of  Old  English  [merd]  ^ meadow,^ [me:d]  'reward/  and  ['medu]  'honey-drink’;  the  homonymy  results simply  from  the  change  in  habits  of  articulation.  When  we  have listed  the  phonetic  correlations,  there  remain  a great  many  discrepancies. Thus,  ha\ing  found  that  Old  English  [a:]  appears  in modern  standard  English  as  [ow],  as  in  [ba:t]  > hoaty  and  so  on, we  see  a discrepancy  in  the  parallelism  of  Old  English  [ba:t]  'bait’ with  the  modem  bait.  Seeing  Old  English  initial  [f]  preserved  in father^  five,  foot,  and  so  on,  we  iSnd  a discrepancy  in  the  sets  Old English  [fet]  : modern  vat  and  Old  English  ['fyksen]  : modern  vixen.
@@ -8649,7 +8686,8 @@ An  obser\’er  who,  a few  years  ago,  heard  the  form  radios,  might susp
 
 It  may  be  worth  noticing  that  in  a case  like  this,  which  involves clear-cut  grammatical  categories,  our  inability  to  define  meanings need  give  us  no  pause.  A formula  like
 
-Singular  Plural 'piano  : pianos — radio  : x
+Singular  Plural
+'piano  : pianos — radio  : x
 
 wi]l  hold  good  even  if  our  definitions  of  the  meanings  of  these categories  (e.g.  'one’  and  'more  than  one’)  should  turn  out  to  be inexact.
 
@@ -8904,7 +8942,8 @@ ANALOGIC  CHANGE
 resulted  in  a modern  sandhi-form  aime-Hl  [emt  i]  ^does  he love?’
 
 In  the  later  Old  English  period,  final  [n]  after  an  unstressed  vowel was  lost,  except  in  sandhi  before  a vowel.  Thus,  eten  "to  eat^ became  ete,  an  hand  became  a hand,  but  an  arm  remained.  In the  case  of  the  article  a : an  the  resulting  alternation  has  survived; in  early  modern  English  one  still  said  my  friend  : mine  enemy.  One must  suppose  that  at  the  time  of  the  loss  of  -n,  the  language  did  not distinguish  word-boundaries  in  the  manner  of  present-day  English.
-The  sandhi  [n]  was  generalized  in  a few  cases  as  a word-initial.  Old English  efeta  [‘eveta]  "lizard’  appears  in  Middle  English  as  ewte  and newte,  whence  modern  newt.  A phrase  like  an  ewte  must  have  been pronounced  [a'newte]  and  (doubtless  under  some  special  conditions of  frequency  or  meaning)  subjected  to  the  new-formation [a‘na:me]  "a  name’  : [’narme]  "name’
+The  sandhi  [n]  was  generalized  in  a few  cases  as  a word-initial.  Old English  efeta  [‘eveta]  "lizard’  appears  in  Middle  English  as  ewte  and newte,  whence  modern  newt.  A phrase  like  an  ewte  must  have  been pronounced  [a'newte]  and  (doubtless  under  some  special  conditions of  frequency  or  meaning)  subjected  to  the  new-formation
+[a‘na:me]  "a  name’  : [’narme]  "name’
 
 = [a'newte]  "a  lizard’  : x,
 
@@ -9028,7 +9067,8 @@ Old  English  cnaja  ^boy,  servant’  > knave
 
 Elevation:
 
-Old  English  cniht  'boy,  servant’  (compare  German  Knecht 'servant’)  > knight.
+Old  English  cniht  'boy,  servant’  (compare  German  Knecht
+'servant’)  > knight.
 
 Collections  of  examples  arranged  in  classes  like  these  are  useful in  shoving  us  what  changes  are  likely  to  occur.  The  meanings 'jaw,’  'cheek,’  and  'chin,’  which  we  found  in  the  cognates  of  our word  chin,  are  found  to  fluctuate  in  other  cases,  such  as  that  of cheek  from  'jaw’  (Old  English  meaning)  to  the  present  meaning; jaw,  from  French  'cheek,’  has  changed  in  the  opposite  direction. Latin  maxilla  'jaw’  has  shifted  to  'cheek’  in  most  modern dialects,  as  in  Italian  mascella  [ma' sella]  'cheek.’  We  suspect that  the  word  chin  may  have  meant  'jaw’  before  it  meant  'cheek’ and  'chin.’  In  this  case  we  have  the  confirmation  of  a few  Old BQgh  German  glosses  which  translate  Latin  molae  and  maxillae (plural  forms  in  the  sense  'jaw’  or  'jaws’)  by  the  plural  kinne.
 Old  English  ['weorOan]  'to  become’  and  its  cognates  in  the  other Germanic  languages  (such  as  German  werden,  § 22.2)  agree  in form  with  Sanskrit  ['vartate:]  'he  turns,’  Latin  verto  'I  turn,’ Old  Bulgarian  [vrte:ti]  'to  turn,’  Lithuanian  [ver'cu]  'I  turn’; we  accept  this  etymology  because  the  Sanskrit  word  has  a marginal meaning  'to  become,’  and  because  English  turn  shows  a parallel  development,  as  in  turn  sour,  turn  traitor.
@@ -9135,7 +9175,8 @@ Old  English  cnafa  'boy,  servant’  > knave
 
 Elevation:
 
-Old  English  cniht  'boy,  servant’  (compare  German  Knecht 'servant’)  > knight.
+Old  English  cniht  'boy,  servant’  (compare  German  Knecht
+'servant’)  > knight.
 
 Collections  of  examples  arranged  in  classes  like  these  are  useful in  shoving  us  what  changes  are  likely  to  occur.  The  meanings 'jaw,’  'cheek,’  and  'chin,’  which  we  found  in  the  cognates  of  our word  chin,  are  found  to  fluctuate  in  other  cases,  such  as  that  of cheek  from  'jaw’  (Old  English  meaning)  to  the  present  meaning; jaw,  from  French  joue  'cheek,’  has  changed  in  the  opposite  direction. Latin  maxilla  'jaw’  has  shifted  to  'cheek’  in  most  modern dialects,  as  in  Italian  mascella  [ma' sella]  'cheek.’  We  suspect that  the  word  chin  may  have  meant  'jaw’  before  it  meant  'cheek’ and  'chin.’  In  this  case  we  have  the  confirmation  of  a few  Old BQgh  German  glosses  which  translate  Latin  molae  and  maxillae (plural  forms  in  the  sense  'jaw’  or  'jaws’)  by  the  plural  kinne.
 Old  English  ['weorOan]  'to  become’  and  its  cognates  in  the  other Germanic  languages  (such  as  German  werdm,  §22.2)  agree  in form  with  Sanskrit  ['vartate:]  'he  turns,’  Latin  verto  'I  turn,’ Old  Bulgarian  [vrte:ti]  'to  turn,’  Lithuanian  [ver'cu]  'I  turn’; we  accept  this  etymology  because  the  Sanskrit  word  has  a marginal meaning  'to  become,’  and  because  English  turn  shows  a parallel  development,  as  in  turn  sour,  turn  traitor.
@@ -9400,7 +9441,8 @@ SEMANTIC  CHANGE
 
 not  always  be  able  to  trace  its  origin.  It  may  have  arisen  under some  very  special  practical  circumstances  that  are  unknown  to  us, or,  what  comes  to  the  same  thing,  it  may  be  the  successful  coinage of  some  one  speaker  and  owe  its  shape  to  his  individual  circumstances. One  suspects  that  the  queer  slang  use,  a quarter  of  a century  ago,  of  twenty-three  for  'get  out  ^ arose  in  a chance  situation of  sportsmanship,  gambling,  crime,  or  some  other  rakish  environment; within  this  sphere,  it  may  have  started  as  some  one  person’s witticism.  Since  every  practical  situation  is  in  reality  unprecedented, the  apt  response  of  a good  speaker  may  always  border  on semantic  innovation.  Both  the  wit  and  the  poet  often  cross  this border,  and  their  innovations  may  become  popular.  To  a large extent,  however,  these  personal  innovations  are  modeled  on  current forms.  Poetic  metaphor  is  largely  an  outgrowth  of  the  transferred uses  of  ordinary  speech.  To  quote  a very  weU  chosen  example,  when Wordsworth  wrote
 
-The  gods  approve The  depth  and  not  the  tumult  of  the  soul,
+The  gods  approve
+The  depth  and  not  the  tumult  of  the  soul,
 
 he  was  only  continuing  the  metaphoric  use  current  in  such  expressions as  deep,  ruffled,  or  stormy  feelings.  By  making  a new transference  on  the  model  of  these  old  ones,  he  revived  the  "picture.” The  picturesque  saying  that  "language  is  a book  of  faded metaphors”  is  the  reverse  of  the  truth,  for  poetry  is  rather  a blazoned  book  of  language.
 
@@ -12348,7 +12390,8 @@ address  148,  152,  255f.,  401f.
 
 Adelung,  J.  C.,  7
 
-adjective  6,  165,  173,  188,  192,  198, 202-206,  231,  261,  271,  387f adult  language  55,  463,  485 adverb  175,  177,  197f.,  237,  258,  260, 262f.,  271,  433-435 affix  218,  414,  454,  509 affricate  120,  133,  214,  342,  378 Afghan  62
+adjective  6,  165,  173,  188,  192,  198, 202-206,  231,  261,  271,  387f adult  language  55,  463,  485 adverb  175,  177,  197f.,  237,  258,  260, 262f.,  271,  433-435 affix  218,  414,  454,  509 affricate  120,  133,  214,  342,  378
+Afghan  62
 
 Africa  7,  56,  67,  87,  94,  99,  117,  472
 
@@ -12365,10 +12408,12 @@ Ainu  70
 Albanese  13,  15,  62,  312,  315f.,  467,
 470
 
-Alfred,  King,  17,  47,  281,  295 Algonquian  72,  193,  198,  241,  256h, 271f.,  359f.,  371,  381f.,  396,  402 alliteration  296,  395 alphabet  79,  85f.,  128,  290-294,  500-
+Alfred,  King,  17,  47,  281,  295
+Algonquian  72,  193,  198,  241,  256h, 271f.,  359f.,  371,  381f.,  396,  402 alliteration  296,  395 alphabet  79,  85f.,  128,  290-294,  500-
 503
 
-Alsatian,  see  German Altaic  68f.
+Alsatian,  see  German
+Altaic  68f.
 
 alternation  164,  210-219,  370-376, 381f.,  410f.,  418f.
 alveolar  98
@@ -12377,22 +12422,35 @@ American  English  44,  47-52,  81,  98,
 
 551
 
-100,  102-106,  109f.,  112,  114,  117, 121f.,  124f.,  127,  129,  152, 187, 325, 361,  366f.,  374,  394,  396,  401,  444, 464,  471,  480,  484f.,  488,  498,  502 American  Indian  7,  19,  42f.,  71-73, 87,  97,  102,  127,  283,  404,  455f.,
+100,  102-106,  109f.,  112,  114,  117, 121f.,  124f.,  127,  129,  152, 187, 325, 361,  366f.,  374,  394,  396,  401,  444, 464,  471,  480,  484f.,  488,  498,  502
+American  Indian  7,  19,  42f.,  71-73, 87,  97,  102,  127,  283,  404,  455f.,
 458,  464,  469,  473
 Amharic  66 amredita  235 anacolouthon  186
 
 analogic  change  362-366,  376,  391 393,  404Ht24,  426,  436,  439,  509  ‘ analogy  275-277,  454,  501 analphabetic  notation  86 analytic  207 anaphora  249-266 anaptyxis  384
 
-Anglo-Frisian  58,  304,  31  If.,  452 Anglo-Saxon,  see  Old  English animal  27,  155 animate  193,  232,  262,  272 animated  156,  197 Annamite  44,  71 Annatom  257
+Anglo-Frisian  58,  304,  31  If.,  452
+Anglo-Saxon,  see  Old  English animal  27,  155 animate  193,  232,  262,  272 animated  156,  197
+Annamite  44,  71
+Annatom  257
 
 answer  91,  115,  159,  163,  176f.,  179,
 250
 
-antecedent  249-263 antepenult  182 anticipatory  254,  258 aorist  362-364,  456 Apache  72 aphasia  35f. aphoristic  152,  177,  438 apical  98,  100,  102 apocope  382 Apollonius  Dyscolus  5 aposiopesis  186 apposition  6,  186,  420 apraxia  36
+antecedent  249-263 antepenult  182 anticipatory  254,  258 aorist  362-364,  456
+Apache  72 aphasia  35f.
+aphoristic  152,  177,  438 apical  98,  100,  102 apocope  382
+Apollonius  Dyscolus  5 aposiopesis  186 apposition  6,  186,  420 apraxia  36
 
-Arabic  7,  10,  21,  44,  66f.,  89,  99, 101,  154,  243f.,  289,  458 Aramaic  66,  289,  294 Arapaho  72 Araucanian  73 ■Arawak  73
+Arabic  7,  10,  21,  44,  66f.,  89,  99,
+101,  154,  243f.,  289,  458
+Aramaic  66,  289,  294
+Arapaho  72
+Araucanian  73
+■Arawak  73
 
-archaic  152f.,  292,  331, 401-404, 487 Aristarchus  5
+archaic  152f.,  292,  331, 401-404, 487
+Aristarchus  5
 
 Armenian  13,  15,  62,  307,  312,  315f., 319f.,  470
 
@@ -12423,17 +12481,26 @@ atonic  187,  204,  244,  247,  250,  256,
 261,  266,  364,  376,  382,  418
 attraction  263,  423 attribute  188,  191,  191r-206,  230-235,
 251-263,266-269
-Australia  71 Austric  71 Austronesian  71 authority  3,  7f.,  496-500 auxiliarj^,  see  secondary  phoneme Avesta  15,  62,  295,  315,  389,  451 awa^ubhava  237 axis  192,  194,  199,  263,  265,  267 a.yin  101 Azerbaijan  68 Aztec  72f.,  241,  287
+Australia  71
+Austric  71
+Austronesian  71 authority  3,  7f.,  496-500 auxiliarj^,  see  secondary  phoneme
+Avesta  15,  62,  295,  315,  389,  451 awa^ubhava  237 axis  192,  194,  199,  263,  265,  267 a.yin  101
+Azerbaijan  68
+Aztec  72f.,  241,  287
 
 Babylonian  65,  288,  293 baby-talk  148,  472 back  formation  412-416,  432,  454 back  vowel  103-107,  117-119,  181,
 376-381
-bahuvrihi  235 Bali  71
+bahuvrihi  235
+Bali  71
 
-Baltic  13,  18,  60f.,  312-319,  400,  423 Baluchi  62
+Baltic  13,  18,  60f.,  312-319,  400,  423
+Baluchi  62
 
 Bantu  19,  67,  192,  272 basic  alternant  164,  209,  2111,  217-
 219,  222,  231,  242-244
-basis  127 Basque  64 Batak  310
+basis  127
+Basque  64
+Batak  310
 
 Bavarian,  see  German
 Beach  la  Mar  4721
@@ -12448,7 +12515,10 @@ bilabial  98,  101
 
 bihngual  56,  290,  293f.,  445,  4631,
 471,513
-Bisava  71 Blackfoot  72 blend  422-424 Bodo  70
+Bisava  71
+Blackfoot  72
+blend  422-424
+Bodo  70
 
 Bohemian  9f.,  44,  54,  61,  86f.,  89, 95,  lOOf.,  113,  182,  291,  385,  447
 466,  468,  483,  601
@@ -12459,20 +12529,29 @@ Bopp,  F.,  141
 borrowing  298,  3061,  320-345,  361- 367,  398,  412-416,  429,  444r-495 bounded  noun  205,  265 bound  form  160,  177-184,  207-246,
 257
 
-Brahmana  63 Brahui  70 brain  36f.
+Brahmana  63
+Brahui  70 brain  36f.
 
 Brant  295f.
 
 breath  27,  31,  80,  93-102,  110,  120,
 375
 
-Bremer,  0.,  87 Breton  13,  60,  325,  414 British  English  44,  47,  49-52,  81,  98,
+Bremer,  0.,  87
+Breton  13,  60,  325,  414
+British  English  44,  47,  49-52,  81,  98,
 100,  102-104,  112,  114,  118,  152,
-367,  396,  4841,  488,  497f.,  502 Broca,  P.,  36 Brugmann,  K.,  15
+367,  396,  4841,  488,  497f.,  502
+Broca,  P.,  36
+Brugmann,  K.,  15
 
-Bulgarian  15,  61,  154,  290f.,  306-308, 314f.,  363,  371,  373,  383,  423,  427,
+Bulgarian  15,  61,  154,  290f.,  306-308,
+314f.,  363,  371,  373,  383,  423,  427,
 437,  451,  453,  457,  459,  466,  470
-Burgess,  G.,  424 Burgundian  59 Burmese  70 Bushman  67,  2791
+Burgess,  G.,  424
+Burgundian  59
+Burmese  70
+Bushman  67,  2791
 
 caU  115,  164,  169,  177
 Cambogian  71
@@ -12487,7 +12566,8 @@ Carthage  66
 
 case  5,  165,  192,  256,  272,  297,  388,
 392,  457,  506
-Caspian  62 Catalan  61,  483
+Caspian  62
+Catalan  61,  483
 
 gory  204,  270-273,  388,  408
 Catharine,  Empress,  7
@@ -12497,7 +12577,8 @@ Cayuga  72
 Celtic  12f.,  16,  60f.,  188,  307f.,  312, 3151,  319,  386,  463f.,  489 center  174,  1951,  202,  265 central  meaning  149,  151,  402f.,  431-
 437
 
-centum  languages  316 Champollion,  J.  F.,  293 change  5,  13-20,  38,  158,  208,  277,
+centum  languages  316
+Champollion,  J.  F.,  293 change  5,  13-20,  38,  158,  208,  277,
 281-495,  509
 character  284-286,  294 character-substance  194,  202-206
 
@@ -12519,7 +12600,15 @@ child  28-31,  43,  46,  56f.,  84,  140L,
 148,  157,  386,  399,  403,  409,  432,
 444,  476,  485,  512
 
-Chinese  10,  44,  57,  69,  76f.,  80,  83L, 91,  100,  109,  111,  116,  176,  182f., 188,  199-201,  207f.,  243f,,  252, 269,  271,  278f.,  296,  388,  509 Chinese  writing  21,  69,  90,  284-288 Chinook  470,  473 Chinook  jargon  473 Chipewyan  72 Choctaw  72
+Chinese  10,  44,  57,  69,  76f.,  80,  83L,
+91,  100,  109,  111,  116,  176,  182f.,
+188,  199-201,  207f.,  243f,,  252,
+269,  271,  278f.,  296,  388,  509
+Chinese  writing  21,  69,  90,  284-288
+Chinook  470,  473
+Chinook  jargon  473
+Chipewyan  72
+Choctaw  72
 
 chronology  309,  340,  346,  368,  413,
 416,  451-453
@@ -12543,7 +12632,8 @@ closed  construction  196f.,  223,  268 closed  vowel  103 closure,  see  stop
 cluster  131-136,  183,  219,  228,  243,
 335,  367,  370-373,  383
 
-collective  221 colloquial  52,  153 color  140,  280 Comanche  72
+collective  221 colloquial  52,  153 color  140,  280
+Comanche  72
 
 command  164,  172,  174,  176 common  noun  205,  273,  470 comparative  215,  238f. comparative  method  11-20,  38,  64,
 297-321,346-364,466
@@ -12585,11 +12675,18 @@ Cornish  13,  60,  307,  464
 
 coronal  98
 
-correctness  3,  211,  48,  477,  496 Cossean  65 Cottian  70 counting  28f.
+correctness  3,  211,  48,  477,  496
+Cossean  65
+Cottian  70
+counting  28f.
 
-Cree  72,  136, 145,  147, 155,  176,  182, 193f.,  257-259,  288,  359f.,  371, 381f.,  396, 400,  508 Creek  72 creolized  4741 Cretan  65, 293 Croatian  61
+Cree  72,  136, 145,  147, 155,  176,  182, 193f.,  257-259,  288,  359f.,  371, 381f.,  396, 400,  508
+Creek  72 creolized  4741
+Cretan  65, 293
+Croatian  61
 
-cross-reference  1931,  197,  257,  439 Crow  72
+cross-reference  1931,  197,  257,  439
+Crow  72
 
 cuneiform  21,  64f.,  284,  2871,  2931,
 309
@@ -12603,7 +12700,9 @@ Dakota  72 )almatian  61
 
 )anish  8-10,  531,  59,  99-101,  106, 127,  279,  287,  299f.,  314,  325,  370,
 390, 455, 468,4831
-)ano-N’orwegian  59,4831 )arius  62 Lative  272,  437 )auzat,  A.,  398 [eaf-mute  39, 144 lecay  81,490
+)ano-N’orwegian  59,4831 )arius  62
+Lative  272,  437 )auzat,  A.,  398
+[eaf-mute  39, 144 lecay  81,490
 
 [ecipherment  64f.,  72,  2931 le-compound  210,  227 iefective  223
 
@@ -12615,7 +12714,8 @@ Dakota  72 )almatian  61
 
 INDEX
 
-Delaware  72 Delbrtick,  B.,  15, 18 demonstration  140 demonstrative  147,  248,  250,  258~
+Delaware  72
+Delbrtick,  B.,  15, 18 demonstration  140 demonstrative  147,  248,  250,  258~
 260,  470
 
 Dempwolff,  O.,  519 denotation  146
@@ -12635,9 +12735,13 @@ dialect  area  51,  477-481 dialect  atlas  51,  322-325 dialect  geography  51,
 
 dictionary  3,  87,  140,  142,  152,  178,
 293,  32V323,  486
-dictionary  meaning  142,  148 Diez,  F.j  16
+dictionary  meaning  142,  148
+Diez,  F.j  16
 
-digraph  79, 85f.,  89, 291, 451 diminutive  150, 157, 226, 400 Dinka  67 Dionysius  Thrax  5 diphthong  90,  124f.,  131f. displaced  speech  28,  30,  141-143, 149f.
+digraph  79, 85f.,  89, 291, 451 diminutive  150, 157, 226, 400
+Dinka  67
+Dionysius  Thrax  5 diphthong  90,  124f.,  131f.
+displaced  speech  28,  30,  141-143, 149f.
 
 dissimilation  349-351,  390,  450
 
@@ -12663,7 +12767,8 @@ dorsal  98,  101
 
 double  consonant  110,  119,  132-134,
 181,228,363,  368, 373
-Dravidian  44,  70,  470 dual  255,  257,  482 Du  Maurier,  G.,  513 duration,  see  quantity durative  272f.
+Dravidian  44,  70,  470 dual  255,  257,  482
+Du  Maurier,  G.,  513 duration,  see  quantity durative  272f.
 
 Dutch  44, 59, 328-331,  passim.
 
@@ -12701,9 +12806,15 @@ endocentric  194-196,  199,  202,  235f.,
 268
 
 English  43-45,  57f.,  passim.
-episememe  166-168,  172 equational  173-176,  201,  260 Eskimo  72,  207f.,  259 Esperanto  506 Esthonian  68,  306,  465 Ethiopian  66f.,  289 Etruscan  64,  290,  294 etymology  4,  6,  15,  346,  351-355,
+episememe  166-168,  172 equational  173-176,  201,  260
+Eskimo  72,  207f.,  259
+Esperanto  506
+Esthonian  68,  306,  465
+Ethiopian  66f.,  289
+Etruscan  64,  290,  294 etymology  4,  6,  15,  346,  351-355,
 427-430
-euphemism  401 euphony  395 Ewe  67
+euphemism  401 euphony  395
+Ewe  67
 
 exclamation  6,  92, 115, 147,  156,  164, 166-172,  176f.
 exclusive  232,  255-257 exocentric  194-196,  199,  235-237,
@@ -12715,12 +12826,14 @@ extinct  languages  13,  57,  59-61,  63- 66, 68, 70,72,463f.,513
 
 facetious  147f.,  151,  153f.,  394,  402f.,
 421,  443,  471
-false  palate  75 family-tree  311f.,  316,  318 Faroese  59
+false  palate  75 family-tree  311f.,  316,  318
+Faroese  59
 
 favorite  sentence-form  171-177,  199,
 254,  262
 
-female  146,  238,  248,  253,  270 feminine  192,  211,  217,  253,  410,  420 field  of  selection  204, 260 Fiji  71
+female  146,  238,  248,  253,  270 feminine  192,  211,  217,  253,  410,  420 field  of  selection  204, 260
+Fiji  71
 
 final  131-136,  181-183,  218f.,  245, 371-374, 381f.,  418f. final-pitch  114f.,  163-171,  185
 
@@ -12728,12 +12841,15 @@ INDEX
 
 555
 
-Finck,  F.  N.,  19,  467 finite  165-167,  172,  185,  190-197, 251f.,  256f.,  267, 270 Finnish  19,  68,  86,  89,  106,  109f., 175, 177,  255,  272,  291,  298f.,  306f., 465f.,  470,  501
+Finck,  F.  N.,  19,  467 finite  165-167,  172,  185,  190-197, 251f.,  256f.,  267, 270
+Finnish  19,  68,  86,  89,  106,  109f., 175, 177,  255,  272,  291,  298f.,  306f., 465f.,  470,  501
 
 Finno-Ugrian  19,  65,  67f.,  298,  306,
 319
 
-first  person  247f.;  255-258 Fischer,  H.,  325 Flemish,  see  Dutch foreign  form  131,  153f.,  423f.,  449,
+first  person  247f.;  255-258
+Fischer,  H.,  325
+Flemish,  see  Dutch foreign  form  131,  153f.,  423f.,  449,
 454
 
 foreign  language  45,  54-56,  80-84,
@@ -12747,14 +12863,16 @@ form-class  146,  164-167,  185,  190, 194-196,  199-204,  210f.,  247-251,
 265-276,  409
 Formosa  71 fortis  99f.,  386
 
-Fox  72,  136,  177,  181,  218,  232,  241, 288, 359f.,  371,  396, 400 Frankish  466f.,  see  German free  form  160, 178,  181-206,  209,  219,
+Fox  72,  136,  177,  181,  218,  232,  241, 288, 359f.,  371,  396, 400
+Frankish  466f.,  see  German free  form  160, 178,  181-206,  209,  219,
 243
 
 French  43f.,  61,  passim.
 frequency  of  forms  277,  354,  389, 392-403,  405,  408f.,  414,  420,  431,
 435,  445
 
-frequency  of  phonemes  136f.,  389 friction,  see  spirant Frisian  8,  14f.,  17,  58,  303-305,  311,
+frequency  of  phonemes  136f.,  389 friction,  see  spirant
+Frisian  8,  14f.,  17,  58,  303-305,  311,
 330,  380,  385,  452,  483
 front  vowel  103-107,  117-119,  125,
 181, 376-381, 410, 452
@@ -12765,16 +12883,22 @@ full  word  199f.
 
 function  185,  194-196,  265-274 fundamental  assumption  78,  144f., 158f.,  162 futhark  291 future  224,  272f.,  415
 
-von  der  Gabelentz,  G.,  18 Galla  67
+von  der  Gabelentz,  G.,  18
+Galla  67
 
-Gallic  13,  60,  375,  463 Ganodllscheg,  E.,  479 gender  5,  192,  211,  217,  236,  253f.,
+Gallic  13,  60,  375,  463
+Ganodllscheg,  E.,  479 gender  5,  192,  211,  217,  236,  253f.,
 271-273,  278, 280, 462
 general  grammar  6,  20,  233,  270f., 297,  508f.
 
-general  meaning  431 genitive  231,  375,  409,  420 Georgian  70,  174 German  43f.,  58f.,  passim.
+general  meaning  431
+genitive  231,  375,  409,  420
+Georgian  70,  174
+German  43f.,  58f.,  passim.
 
 Germanic  57-59,  298-301,  passim.
-gerund  269 Gessner,  K.,  51  If.
+gerund  269
+Gessner,  K.,  51  If.
 
 gesture  39f.,  Ill,  114f.,  144, 147, 176,
 250
@@ -12793,7 +12917,8 @@ Glarus  331
 glide  96f.,  118-120,  147 glosseme  264,  277f.,  503 glottal  80,  82,  99,  101,  113,  llSf.,
 147,  289,  299
 glottalized  99,  lOlf.
-glottis  94f.,  97,  101,  118 goal  165,  173,  192,  197f.,  229,  233, 241, 257f.,  265, 269,  272,  297,  457f. goal-action  173,  201,  316,  471 Goropius  9
+glottis  94f.,  97,  101,  118 goal  165,  173,  192,  197f.,  229,  233, 241, 257f.,  265, 269,  272,  297,  457f. goal-action  173,  201,  316,  471
+Goropius  9
 
 Gothic  8, 14, 17, 59, 453,  466,  passim.
 government  6,  192f.,  197,  273 grammar  3,  7,  135,  138,  183,  266, 274, 322f.,  365, 408, 506 grammatical  feature  35, 166-169,  209, 214,  216,  239,  264f.,  268,  275,  277, 394,  467f.
@@ -12822,24 +12947,39 @@ gums  96,  98,  100, 119
 
 guttural  98,  127
 
-Haag,  K.,  325 Hakka  69 Hamitic  65,  67 haplology  391 Haussa  67 Hawaiian  71
+Haag,  K.,  325
+Hakka  69
+Hamitic  65,  67
+haplology  391
+Haussa  67
+Hawaiian  71
 
-head  195f.,  199-202,235-237 Head,  H-,  35f*
+head  195f.,  199-202,235-237
+Head,  H-,  35f*
 
 Hebrew  9f.,  66,  89,  289,  455,  472,
 519
 
-Herero  67 Hermann,  G.,  6 Herodian  5 Herodotus  4,  318 Herskovits,  M.  J.,  475 hesitation  186
+Herero  67
+Hermann,  G.,  6
+Herodian  5
+Herodotus  4,  318
+Herskovits,  M.  J.,  475
+hesitation  186
 
 556
 
 INDEX
 
-Matus  134 Hiekes,  G.,  8
+Matus  134
+Hiekes,  G.,  8
 
-hieroglyphs,  see  picture  siting high  vowel  103-107,  120 Hincks,  E.,  293 hiss  100
+hieroglyphs,  see  picture  siting high  vowel  103-107,  120
+Hincks,  E.,  293 hiss  100
 
-historical  present  156,  272 Hittite  64f.,  293,  309 hoarse  h 101 home  language  56,  60 Homeric  poems  5,  62, 295,  319 homonym  145,  150,  161,  179,  183, 205,  “209,  214,  223-225,  232,  286, 354,  367,  369f.,  388,  392,  396-399, 410,  412,  416,  420,  433f.,  436,  439,
+historical  present  156,  272
+Hittite  64f.,  293,  309 hoarse  h 101 home  language  56,  60
+Homeric  poems  5,  62, 295,  319 homonym  145,  150,  161,  179,  183, 205,  “209,  214,  223-225,  232,  286, 354,  367,  369f.,  388,  392,  396-399, 410,  412,  416,  420,  433f.,  436,  439,
 502
 
 Hopi  72
@@ -12849,7 +12989,12 @@ Humboldt,  W.  v.,  18f.
 Hungarian  19,  44,  61,  68,  99,  313f.,
 389
 
-hunting  155,  400 Hupa  72 Huron  72 Hus,  J.,  483 hyperbole  426 Hyperborean  70
+hunting  155,  400
+Hupa  72
+Huron  72
+Hus,  J.,  483
+hyperbole  426
+Hyperborean  70
 
 hyper-forms  302,  309,  330,  449,  479,
 499
@@ -12860,13 +13005,17 @@ Iberian  64
 
 Icelandic  59,  182,  296,  314,  370, 380, 385,  see  Norse idea  142,  508
 
-identification  146f.,  203f.,  249-263 ideogram  285 Illinois  72 Illyrian  64
+identification  146f.,  203f.,  249-263
+ideogram  285
+Illinois  72
+Illyrian  64
 
 imitation  6,  30,  127, 148, 156f.,  365f.,
 403,  472,  476-478,  496-500
 immediate  constituents  161,  167, 209f.,  221f.
 
-immigrant  43,  55f.,  461-463,  467 imperative  331 imperfect  224,  273 impersonal  174,  254f.,  470,  516 implosion  97,  119 inanimate  241,  262,  272 included  170,  183,  186,  219,  262 inclusive  255-257 incorporation  241 indefinite  203-206,  260-262,  270 independent  249,255-266 India  42,  55,  98,  102,  154,  289,  458,
+immigrant  43,  55f.,  461-463,  467 imperative  331 imperfect  224,  273 impersonal  174,  254f.,  470,  516 implosion  97,  119 inanimate  241,  262,  272 included  170,  183,  186,  219,  262 inclusive  255-257 incorporation  241 indefinite  203-206,  260-262,  270 independent  249,255-266
+India  42,  55,  98,  102,  154,  289,  458,
 469,472,495
 
 Indie  62f.,  296,  312,  319,  374,  467-
@@ -12889,7 +13038,8 @@ Indo-Iranian  62,  307f.,  315-318,  351, 378f.
 Indonesian  71,  243f.,  271,  309f.
 infinitive  164-166,  172-175,  197,  210, 215f.,  252,  254,  265,  268f.,  273,  470 infix  218,  222 inflecting  languages  207f. inflection  5,  11,  222-232,  237f.,  256, 263,  270,  294,  387f.,  406,  410-412, 453,  470f.
 
-Ingrian  68 Ingweonic  58
+Ingrian  68
+Ingweonic  58
 
 initial  99,  131,  134-136,  147,  181-
 183,  188,  243-246,  296,  367,  370,
@@ -12900,12 +13050,14 @@ interjection  121,  156,  176f.,  181,  198,
 
 intermarriage  43,  343,  463,  469f.
 International  Phonetic  Alphabet  87- 92,  96,  101,  103f.
-interpretation  64f.,  293-296 interrogative  171,  204,  244,  248,  252, 260,  262,  265,  269,  315f. intimate  255f.,  401 intransitive  150,  241 invasion,  see  conquest inverse  spelling  294 inverted  98,  102f. inverted  order  174f. inverted  speech  156 Iowa  72
+interpretation  64f.,  293-296 interrogative  171,  204,  244,  248,  252, 260,  262,  265,  269,  315f. intimate  255f.,  401 intransitive  150,  241 invasion,  see  conquest inverse  spelling  294 inverted  98,  102f. inverted  order  174f. inverted  speech  156
+Iowa  72
 
 Iranian  13,  15,  62f.,  70,  312,  320,
 459  470
 
-Irish  13,  15,  60,  188,  291f.,  307,  315, 319,  374f.,  383,  418 Iroquoian  72
+Irish  13,  15,  60,  188,  291f.,  307,  315, 319,  374f.,  383,  418
+Iroquoian  72
 
 irregular  177,  188,  203,  207f.,  213-
 217,  223,  228,  231  f.,  238f.,  247,  256,
@@ -12928,9 +13080,14 @@ Jaberg,  K.,  325
 
 Japanese  10,  21,  44,  70,  101,  116,
 256,  288
-jargon  472—474 Javanese  44,  71,  310,  330 jaw  25,  97,  127 Jespersen,  O.,  43,  86 Jones,  D.,  87 Jones,  W.,  12f.
+jargon  472—474
+Javanese  44,  71,  310,  330 jaw  25,  97,  127
+Jespersen,  O.,  43,  86
+Jones,  D.,  87
+Jones,  W.,  12f.
 
-Jud,  J.,  325 Junius,  F.,  8
+Jud,  J.,  325
+Junius,  F.,  8
 
 Kabyle  67
 Kachin  70
@@ -12938,9 +13095,12 @@ Kaffir  67
 Kamchadal  70
 Kansa  72
 
-Karadjich,  V.  S.,  483,  511 karmadharaya  235 Kechua  73 kernel  225 Kickapoo  72
+Karadjich,  V.  S.,  483,  511 karmadharaya  235
+Kechua  73 kernel  225
+Kickapoo  72
 
-King  James  Bible  281,  425 Kirgiz  68
+King  James  Bible  281,  425
+Kirgiz  68
 
 Kloeke,  G.  G.,  325,  329
 Koine  62
@@ -12958,7 +13118,8 @@ labial  98,  339,  378 labialized  118,  315 labiodental  100 labiovelar  118,  
 Ladin  61,  300f.,  341,  467,  479f.
 Landsmaal  59,  484 language  boundary  53f.,  56,  314, 317f.,  464
 
-Lappish  19,  68,  306,  465 laryngal  99,  289 laryngoscope  75 larynx  25,  27,  36,  43,  94f.,  108 lateral  97,  lOlf.,  120,  446 Latin  43,  47,  61f.,  passim.
+Lappish  19,  68,  306,  465 laryngal  99,  289 laryngoscope  75 larynx  25,  27,  36,  43,  94f.,  108 lateral  97,  lOlf.,  120,  446
+Latin  43,  47,  61f.,  passim.
 
 Latin  alphabet  21,  86-90,  237,  288,
 290-292,  296,  300,  302
@@ -12966,7 +13127,10 @@ Latin  grammar  4-8,  237f.,  296,  458 law  354
 
 learned  153,  277,  400,  436,  442,  448, 459^472,491-495 ian  65
 
-length,  see  quantity lenis  99f-Lepsius,  C.  K.,  87 Le  Roux,  P.,  325 Leskien,  A.,  18,  353 letter  79,  284,  290-294,  300,  304,
+length,  see  quantity lenis  99f-
+Lepsius,  C.  K.,  87
+Le  Roux,  P.,  325
+Leskien,  A.,  18,  353 letter  79,  284,  290-294,  300,  304,
 487,  489,  501
 Lettish  13,  60 levels  47-50,  52
 
@@ -12975,7 +13139,9 @@ lexical  form  35,  166-168,  264-269,
 
 lexical  meaning  169,  174,  271,  425 lexicon  21,  39f.,  138,  162,  269,  274- 280,  297,  316,  319f.,  365,  407f.,
 431,  459,  465,  486
-liaison,  see  sandhi Libyan  67 Ligurian  64
+liaison,  see  sandhi
+Libyan  67
+Ligurian  64
 
 Hmiting  202-206,  250,  252,  258-262 lingua  franca  473
 
@@ -12985,13 +13151,15 @@ linguistic  meaning  141,  145,  158,  280
 Hps  31,  43,  80,  86,  97-107, 117f.,  123,
 373
 
-lisp,  see  stammering list  38,  203,  213,  219,  238,  269,  280 literacy  21 literary  52,  291f. literature  21f.,  286 Lithuanian  13,  15,  60,  117,  125,  307,
+lisp,  see  stammering list  38,  203,  213,  219,  238,  269,  280 literacy  21 literary  52,  291f. literature  21f.,  286
+Lithuanian  13,  15,  60,  117,  125,  307,
 309,  315,  319,  373,  422,  427,  483,
 509
 
 litotes  426
 
-living  analogy  413f.,  453 Livonian  68
+living  analogy  413f.,  453
+Livonian  68
 
 loan-translation  456-458,  460-462,
 
@@ -13001,7 +13169,8 @@ loan-word  449
 
 local  difference  47-52,  112,  114
 
-logogram  285-288,  293,  296 Lo-lo  70
+logogram  285-288,  293,  296
+Lo-lo  70
 
 Lombard  59,  466
 
@@ -13033,7 +13202,10 @@ Malay  45,  55,  71,  256,  297
 Malayalam  70
 Malayan  71
 
-Malay o-Polynesian  19,  71,  297 male  146,  238,  248,  251,  253,  270 Manchu  69 Mandan  72,  283f.
+Malay o-Polynesian  19,  71,  297
+male  146,  238,  248,  251,  253,  270
+Manchu  69
+Mandan  72,  283f.
 
 Mandarin  69
 Manx  60
@@ -13073,36 +13245,60 @@ mechanical  record  76,  85,  87,  93, 128,
 
 mechanistic  33,  38,  142-144 medial  131f.,  134,  136,  181f.,  189, 373f.,  382,  452
 
-medieval  use  of  Latin  6,  8,  13,  61, 301f.,  316,  346,  481,  489-494 Melanesian  71,  257 member  195,  209,  227-237 Mencken,  H.  L.,  M5 Menomini  72,  SO,  82-84,  111,  150,
+medieval  use  of  Latin  6,  8,  13,  61, 301f.,  316,  346,  481,  489-494
+Melanesian  71,  257 member  195,  209,  227-237
+Mencken,  H.  L.,  M5
+Menomini  72,  SO,  82-84,  111,  150,
 171,  175-177,  219,  244,  256,  260,
-262,  279,  359f.,  371,  381f.,  385, 395,  400,  446f.,  455f.,  458 mentalism  17,  32f.,  38,  142-144 Meringer,  R.,  428 Mesha  66
+262,  279,  359f.,  371,  381f.,  385, 395,  400,  446f.,  455f.,  458 mentalism  17,  32f.,  38,  142-144
+Meringer,  R.,  428
+Mesha  66
 
-Mesopotamia  21,  65,  284,  287 Messapian  64 metals  320
+Mesopotamia  21,  65,  284,  287
+Messapian  64 metals  320
 
-metaphor  149,  426,  443 metathesis  391 metonymy  426 Miami  72 Micmac  72 Micronesian  71 mid  vowel  103-109,  112 Middle  English  365,  368-371,  382, 3S4f.,  387,  404f.,  411f.,  419,  423,
+metaphor  149,  426,  443 metathesis  391 metonymy  426
+Miami  72
+Micmac  72
+Micronesian  71 mid  vowel  103-109,  112
+Middle  English  365,  368-371,  382, 3S4f.,  387,  404f.,  411f.,  419,  423,
 426,  437
 
 middle  voice  258,  456
 migration  12f.,  58,  60,  64,  69,  312f.,
 461-475
 
-Miklosich,  F.  v.,  16 Milton  277
+Miklosich,  F.  v.,  16
+Milton  277
 
 minor  sentence  171f.,  176f.
-minus  feature  217f.,  231 Missouri  72 Mitanni  65 Mithridates  7,  511 mixed  vowel  104 Moabite  66 mock  foreign  153 mock  learned  154,  421 mode  5,  193,  200,  224,  270,  273 modified  phoneme  117f. modifier,  see  attribute modulation  163,  166-171,  183-186, 207-210,  220f.,  239,  263,  290 Mohawk  72 Mohican  72 Mongol  69 Mon-Khmer  70f.
+minus  feature  217f.,  231
+Missouri  72
+Mitanni  65
+Mithridates  7,  511 mixed  vowel  104
+Moabite  66 mock  foreign  153 mock  learned  154,  421 mode  5,  193,  200,  224,  270,  273 modified  phoneme  117f. modifier,  see  attribute modulation  163,  166-171,  183-186, 207-210,  220f.,  239,  263,  290
+Mohawk  72
+Mohican  72
+Mongol  69
+Mon-Khmer  70f.
 
-Montagnais  72 mora  110 Mordvine  68
+Montagnais  72 mora  110
+Mordvine  68
 
 morpheme  161-168,  209,  244-246,
 264,  274-278,  412,  509
 morpheme  word  209, 218, 240,  412 morphology  183f.,  189,  207-246,  308,
 349,  352,  371,  380,  383,  391,  406,
 449,  454,  465,  506,  509
-mots  savants  491-495 mouth  97 muffled  102 Muller,  F.,  19 Munda  70f.
+mots  savants  491-495 mouth  97 muffled  102
+Muller,  F.,  19
+Munda  70f.
 
-murmur  95,  99,  lOlf.,  112 musical  97,  120-126,  375 Muskogean  72 mute  130,  218f.
+murmur  95,  99,  lOlf.,  112 musical  97,  120-126,  375
+Muskogean  72 mute  130,  218f.
 
-Naga  70 Nahuatl  72,  241
+Naga  70
+Nahuatl  72,  241
 
 name  57,  64,  131,  155,  157,  201,  205,
 288,  294,  413,  420,  429,  451,  465,
@@ -13118,7 +13314,8 @@ nasaHzed  96f.,  102,  106,  110,  117,
 217,  380,  384,  447
 Natick  72 native  43
 
-natural  syllable  122f.,  126 Navajo  72
+natural  syllable  122f.,  126
+Navajo  72
 
 negative  174-177,  197,  204,  248L, 262,  438f,,  486
 
@@ -13143,8 +13340,10 @@ non-personal  146,  236,  248,  253,  260f.,
 
 nonsense  form  153,  157 non-standard  48-52 non-syllabic  120-125,  131f.,  134,  182,
 238, 243,  287, 379,  384
-Norman  Conquest  291,  463-465,  493 Norse  15,  303-308,  passim.
-Northumbrian  burr  100,  390 Norwegian  54,  59,  100,  110,  116, 390, 468, 483f.,  see  Norse nose  80,  95f,
+Norman  Conquest  291,  463-465,  493
+Norse  15,  303-308,  passim.
+Northumbrian  burr  100,  390
+Norwegian  54,  59,  100,  110,  116, 390, 468, 483f.,  see  Norse nose  80,  95f,
 
 noun  166,  190,  192,  194,  198,  202-
 206,  210-216,  224f.,  228-231,  236f.,
@@ -13160,13 +13359,16 @@ nursery  form  157,  394,  424
 object  146,  165,  167,  173,  198,  202, 205,  216,  221,  232,  236,  250f.,  257f., 260,  267f.,  271f.,  278 object  expression  199-201, 244, 249 object  of  verb,  see  goal,  of  preposition, see  axis obscene  155,  396,  401 obsolescence  154,  241,  321,  331-340,
 365-368,  376,  393-403,  412,  415,
 423,  430-435,  437,  440,  487
-Ob-Ugrian  68 obviative  193f.,  257 occasional  meaning  431 occupation  50 Oglala  72
+Ob-Ugrian  68 obviative  193f.,  257 occasional  meaning  431 occupation  50
+Oglala  72
 
-Ojibwa  72, 283f.,  359f.,  381f.,  396 Old  English  8f.,  15,  17,  89,  303-308,
+Ojibwa  72, 283f.,  359f.,  381f.,  396
+Old  English  8f.,  15,  17,  89,  303-308,
 
 passim.
 
-Olonetsian  68 Omaha  72
+Olonetsian  68
+Omaha  72
 
 ominous  form  155,  400f.
 
@@ -13176,11 +13378,21 @@ onomatopoeia  156f.
 
 Onondaga  72
 
-onset  of  stress  113f.,  126,  182 open  syllable  369,  384 open  transition  119 open  vowel  103 Oppert,  J.,  293 oral  96f.
+onset  of  stress  113f.,  126,  182 open  syllable  369,  384 open  transition  119 open  vowel  103
+Oppert,  J.,  293 oral  96f.
 
-order  163,  167f.,  184f.,  197,  201,  207, 210, 213,  222,  227,  229f.,  234,  236f.
+order  163,  167f.,  184f.,  197,  201,  207,
+210, 213,  222,  227,  229f.,  234,  236f.
 247,  263,  285
-origin  of  language  6,  40 Oriya  44,  63 Orkhon  inscriptions  293 Osage  72 Oscan  61 Ossete  62,  70,  470 Osthoff,  H.,  417 Ostyak  68 outcry  6,  147
+origin  of  language  6,  40
+Oriya  44,  63
+Orkhon  inscriptions  293
+Osage  72
+Oscan  61
+Ossete  62,  70,  470
+Osthoff,  H.,  417
+Ostyak  68
+outcry  6,  147
 
 over-differentiation  223f.,  269,  399
 
@@ -13190,7 +13402,12 @@ Paiute  72
 
 palatal  99,  lOlf.,  385 palatahzed  117-120,  315,  376-379 palate  86,  95-103,  118 paleography  295
 
-Pallas,  P.  S.,  7 Pamir  62 Panini  11,  19,  63 Panjabi  44,  63 Papuan  71 papyrus  295
+Pallas,  P.  S.,  7
+Pamir  62
+Panini  11,  19,  63
+Panjabi  44,  63
+Papuan  71
+papyrus  295
 
 paradigm  223-226, 229-231,  237-239,
 257,  270,  349,  358f.,  399, 406,  410-
@@ -13201,7 +13418,8 @@ parataxis  171,  176f,,  185f.,  254,  259,
 
 parent  language  12,  14,  298-321,  350,
 352,360, 379, 509
-parenthesis  186 Parthian  63
+parenthesis  186
+Parthian  63
 
 participle  197,  225,  230,  233,  237,
 252,358, 399,415, 437,471
@@ -13210,7 +13428,8 @@ particle  171,  173,  176,  199-201,  232,
 
 parts  of  speech  5,  17,  20,  190,  196,
 198-202, 240, 249, 268-271, 274
-passive,  see  goal-action Passy,  P.,  87
+passive,  see  goal-action
+Passy,  P.,  87
 
 past  164,  174,210,212,214-216,224, 272f.,  316, 358
 
@@ -13226,14 +13445,17 @@ INDEX
 
 Peoria  72
 
-perfect  224,273,316,471,491 Permian  68
+perfect  224,273,316,471,491
+Permian  68
 
-permitted,  see  phonetic  pattern Persian  13f.,  62,  65, 154, 288, 293 person  5,  224,  297
+permitted,  see  phonetic  pattern
+Persian  13f.,  62,  65, 154, 288, 293 person  5,  224,  297
 
 personal  146,  164,  167,  236,  248,  251, 253,  258,  260f.,  263,  265,  270,  273 personal  substitute  255-258,  422,
 482
 
-pet-name  157 phememe  264 Philippine  7,  42,  71 philology  21,  512
+pet-name  157 phememe  264
+Philippine  7,  42,  71 philology  21,  512
 
 philosophy  6,  17,  172,  201,  270,  456,
 508
@@ -13261,7 +13483,8 @@ physiology’'  25,  32,  75f.,  78,  127,  130-
 133,  137,  296
 Pictish  513
 
-picture  writing  65,  73,  283-288,  293 Pidgin  English  472f.
+picture  writing  65,  73,  283-288,  293
+Pidgin  English  472f.
 
 Piman  72
 
@@ -13273,11 +13496,13 @@ place  173f.,201,221
 place-name  60,  64,  339f.,  453,  464,
 469
 
-place  of  stress  111 Plato  4
+place  of  stress  111
+Plato  4
 
 plural  190f.,  195,  205f.,  209-216,  219, 224,  226,  236,  255-261,  265f.,  270f.,
 358,  376,  392-394,  399,  401,  404-
-406,  408-^12,  453, 470,  482 Polabian  60
+406,  408-^12,  453, 470,  482
+Polabian  60
 
 PoHsh  9f.,  42,  44,  54,  61,  86,  96,  102,
 
@@ -13285,7 +13510,8 @@ PoHsh  9f.,  42,  44,  54,  61,  86,  96,  102,
 291,  385, 470
 
 Polynesian  71,  374,  473 polysynthetic  207f.
-popular  etymology  417, 423f .,  450 Port  Royal  6
+popular  etymology  417, 423f .,  450
+Port  Royal  6
 
 Portuguese  13,  44,  61,  96,  341,  472,
 474
@@ -13297,7 +13523,9 @@ possessioa  178,  193f.,  203,  212,  216,
 223f.,  226,  230,  236,  256f.,  267,
 297
 
-post  dental  98,  102,  446 Potawatomi  72 Pott,  A.  F.,  15 practical  event  23-27 practical  phonetics  78,  84f.,  93-127,
+post  dental  98,  102,  446
+Potawatomi  72
+Pott,  A.  F.,  15 practical  event  23-27 practical  phonetics  78,  84f.,  93-127,
 129,  137
 Prakrit  63 pre-  309,  31  If.
 

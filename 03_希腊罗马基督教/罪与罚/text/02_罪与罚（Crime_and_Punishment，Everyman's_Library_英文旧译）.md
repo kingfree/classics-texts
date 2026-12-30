@@ -15,7 +15,8 @@ src_sha256: "4460ae0cd6f309db94493c3735cbe13d7f97bdc30563710ea63a8227c74a5e3f"
 
 # 罪与罚（Crime and Punishment，Everyman's Library 英文旧译）
 
-First Issue of this Edition . xgoB Reprinted .... 1900, 191
+First Issue of this Edition . xgoB
+Reprinted .... 1900, 191
 
 PMJmCD IN GKW BNIYAXN
 
@@ -23,7 +24,8 @@ INTRODUCTION
 
 I
 
-For the deepest essence of tragedy, thoiigh it avoid the final catastrophe—for yie evocation, that is to say, ot the profoundcst feelings of pi^ and of terror which can purge the reader's heart—there is. J bcHeveT no work of literary fiction that can take its place by the ^de of Dostoleffsky^ Crtme and Punishment. By its sixle the stories of Poe seem stramfd; tlofTman sinks to the level o{ a highly self-* conscious ptoseur : Bulwer Idftton glitters with the glitter of a " skclt; " while Robert Louis StevensoCi becomes bftt as a n^ielting rush^ght in the fierceaglow of Dostolafifsky'a powers, in the«vast and dreadfctl flickers df his imagination.
+For the deepest essence of tragedy, thoiigh it avoid the final catastrophe—for yie evocation, that is to say, ot the profoundcst feelings of pi^ and of terror which can purge the reader's heart—there is. J bcHeveT no work of literary fiction that can take its place by the ^de of Dostoleffsky^
+Crtme and Punishment. By its sixle the stories of Poe seem stramfd; tlofTman sinks to the level o{ a highly self-* conscious ptoseur : Bulwer Idftton glitters with the glitter of a " skclt; " while Robert Louis StevensoCi becomes bftt as a n^ielting rush^ght in the fierceaglow of Dostolafifsky'a powers, in the«vast and dreadfctl flickers df his imagination.
 Nor is the reason for the p4ahng of afi these renowned but less effectual fires far to seek •
 
 • The briefest summary of the facta of Dostoieffsky's life* will show us whence, apart from any possibly inifhte difierence of gifts, his superiority ^as inevitably bound tb flow.
@@ -41,7 +43,8 @@ vii
 
 viii piIME'AND PUNISHMENT
 
-Here, as quoted in Sonia Kovalevski’s Reminiscences, is Doutoieflsky’s ,own detailed account of this stupendous ordeal.
+Here, as quoted in Sonia Kovalevski’s Reminiscences, is
+Doutoieflsky’s ,own detailed account of this stupendous ordeal.
 
 “ It was not till February 23rd. the following year, that my sentence was read to me in my cell. 1 was condemned to be shot!
 
@@ -73,7 +76,8 @@ any of the condemned wish to confess their sins. Only one
 
 “ Petroschevsky and two others, who were considered the most culpable, were already tied to the poles ^.nd had their heads covered vrith a kind of bag. and the soldiers stood rea’lfy to fire at the command * Fire! *
 
-I thought I might perhaps have five minutes more to live, and a^ful these moments were. I kept staring at a church with a gilt dome, which reflected the sunljeains, and I suddenly felt ^ if these beams came from the region where I was to be my%elf in a few moments!
+I thought I might perhaps have five minutes more to live, and a^ful these moments were. I kept staring at a church with a gilt dome, which reflected the sunljeains, and
+I suddenly felt ^ if these beams came from the region where I was to be my%elf in a few moments!
 
 Then^ere w’as a general stir. *1 was too short-sighted
 * to discern anything, but I felt that sonfething extraordinasy
@@ -105,11 +109,15 @@ X
 1866. Publication of Crime and Punishment, its pro¬
 digious success.,
 
-1866-1881. Despite his fame as an author, and the pro* duction of several other novels, he lives in a state of acute financial embarrassment, often almost starving, leaving Kussia‘lo escape his creditors, forced on one occasion to ' pawn his overcoat and his last shirt to obtain tf^ thalers; he dies in 18S1. and is followed to the grave by 40,000 of his countrymen.
+1866-1881. Despite his fame as an author, and the pro* duction of several other novels, he lives in a state of acute financial embarrassment, often almost starving, leaving
+Kussia‘lo escape his creditors, forced on one occasion to
+' pawn his overcoat and his last shirt to obtain tf^ thalers; he dies in 18S1. and is followed to the grave by 40,000 of his countrymen.
 
 «.
 
-And the dreadful scourgings of destiny were inflicted on a man who was epileptic by heredity. « Yet to the utter disgust of its opponent^, he never spoke a word against the Russian Government, which to most minds would seem to . ht»ve punished him so,vindictively. On the contrary, to Jhis punishment he attributed the building up of his moraf nature, even the preservation of his mental balance.
+And the dreadful scourgings of destiny were inflicted on a man who was epileptic by heredity. « Yet to the utter disgust of its opponent^, he never spoke a word against the
+Russian Government, which to most minds would seem to . ht»ve punished him so,vindictively. On the contrary, to
+Jhis punishment he attributed the building up of his moraf nature, even the preservation of his mental balance.
 Dpstoieffsky’s spiritual outl<^Bk upon his own* trials and upon his fellow-mcn is, I think, very truly summarised in the (wo following cfcations. On the rerge of his«departui;e to Siberia he said to a friend at parting: ” The con¬ victs are not wild beasts, but men probably better, and perhap^ much worthier, than myself. During these last nioytliS I have gone through a great deal, but i shall be' aj^le to write about what I shall see and experience in the future.” And later on he wrote: ” I'never c6uld under¬ stand the reason why one-tentk part 'df our people should be cultured, and the other nine-tenths must serve as I4ie material support of tli^e minority and themselves Vcmain in ignorance. I do* not want to think or to live with any other belief t^an that our ninety millions t«f people (and those who shaSl be born a^fter us) will all be some day cultured, humanised, and happy. T know and 1 firmly ^ believe that universal enlightenment will harm none of us.
 
 I also believe that the longdo^ of thought and^ligh,t is , possible of realisation our Rui^ia even sooner ^\Axi elsewhere, because with us, even now, no one defends the Idea of one part the population being enlisted against the q^her, as is found everywhere in tlse civilised countries of Europe.” • ^
@@ -122,7 +130,8 @@ XI
 
 shoulders that the temple of modem Russian literature
 ^rest|? Beautiful, masterly as the work pf Turgenicil is,
-he attempted to keep in touch with his countrymen \eliilst sojourning abroad: and he succeeded only partially- But fame could no more tempt Tolstoi from Yasnaya Polyana than Dostoieffsky breathe freely in any other country than his own.•'Finally, let us hear how the genius of Tolstoi* received the news of the extinction of the fellow-genius of Dostoiefisky. On hearing of his death he wrote: ** I never saw the mah, and never had any direct relations with him, yet suddenly when he died 1 understood that tfe was the nearest and deai%st and most necessary of men to me.
+he attempted to keep in touch with his countrymen \eliilst sojourning abroad: and he succeeded only partially- But fame could no more tempt Tolstoi from Yasnaya Polyana than Dostoieffsky breathe freely in any other country than his own.•'Finally, let us hear how the genius of Tolstoi* received the news of the extinction of the fellow-genius of
+Dostoiefisky. On hearing of his death he wrote: ** I never saw the mah, and never had any direct relations with him, yet suddenly when he died 1 understood that tfe was the nearest and deai%st and most necessary of men to me.
 Everything that he did was of the*kind that the more ho did of it tue better 1 felt itVas for men. All at once I regd ^that he is dead, and a prop has falldn from me«'
 
 II
@@ -133,7 +142,8 @@ When we remember the circumstances of his life we ean-
 «
 
 not wonder that t]^e land m which his characters travel should appear a rpgjpn of volcanic erufition, with vast tracts devastated by passiSn and overlaid with the^ scoruu ox vice; .tracts where the imagination is confronted sudden abySses, where men's feet ifevcr.may go securely for tfie quaking of the viscous soil beneath them. Yet even there, afiiwstft the mc»t stagnant plaees.'a light of some iSeavenly region will ho^er and for a moment rest.
-Throughout tJie bleakness and desolation there are ever springing up flowers of transcendent beauty sown in the« d^p-imi>edded Russian utstiucts pf humility, rejpentance. self-abnegation, and Self-sacriflce. During his years in Siberia no book was allowed to Dostoieffsky but the l^taments, and whenever the gloom\>f his tales is hfted it is from the Gospel that the ^ispelling beams ax€ sent. Here
+Throughout tJie bleakness and desolation there are ever springing up flowers of transcendent beauty sown in the« d^p-imi>edded Russian utstiucts pf humility, rejpentance. self-abnegation, and Self-sacriflce. During his years in
+Siberia no book was allowed to Dostoieffsky but the l^taments, and whenever the gloom\>f his tales is hfted it is from the Gospel that the ^ispelling beams ax€ sent. Here
 too the moujik and Dostoiefisky are at o|ie. Again in tiis
 chosen characters, in tliose weird dreams and trances into which they fall—^for the sleeping consciousaess seems as
 
@@ -146,16 +156,19 @@ open to this Russian seer as the waking—he seems ever on the‘verge of njakin
 Wlio shall describe the multitude of wonderful, heartsearching passages in wliich Crime and Punishment abounds ?
 In this book the piteous, the terrible, the hunfan and the sublime s£cm gathered into a vast compendium. The reading by that most hauntingly piteoils of ail feminine characters, Sonia — hei redacting to Raskolnikofi, the murderer, of the raising of LasfUrus from the dead: the genesis and the perpetration of Raskolnikoif’s philosophic* drime; the adhnYbration of the sardonic, enigmatic Svidrigailoff's turpitudes: the wh^c episode of Sofia’s abject father: her appearance—"decked out for the streets . . . her gau/ly attire, her cplourcd silk dress with its displaced train, the tight boots, the p^^rasol (quite unnecess&ry at night), her little rountl hat trimmed wath flaming scarlet feathers*”—at the bedside of her expiring father: and h’ow maify more passages are there not wliich might be named ? Consider in the last of Dostoiefisky's novels, left al his death unfinished, the immense cqpceptioq embodied in the chapter c^lcd ** The Grand Inquisitor,” which sets forth the reium to earth of Jesus Christ and'tite Inquisitpr sending him wittingly, in the interest of the very religion he had supposed HimSelf to have founded on again
 
-to his death. A stupendous vision! Yet l^must cSnless that there arc things in The Brothers Karamasoff from which I shrink. Next to Crime ^nd Punishment. amongA Dt*- toieffsky's works I would place The Possessed. In this novel •the writer has laid bare the springs from whicb flow tliose bursts of criminal frenzy—tkoseiacts of wholesale and expVopriation ”—that in the cl^cs of Europe have so ofcompromised the struggles of Russia towards greater liberty. WTiether these •" possessed ” men enlist them¬ selves with tile government or against it, nothing but evil calf flow from tligir activity, for there is not human salf^ in them, but the relentless desire for destruction based on the devouring arrogance of their self-esteem.
+to his death. A stupendous vision! Yet l^must cSnless that there arc things in The Brothers Karamasoff from which
+I shrink. Next to Crime ^nd Punishment. amongA Dt*- toieffsky's works I would place The Possessed. In this novel •the writer has laid bare the springs from whicb flow tliose bursts of criminal frenzy—tkoseiacts of wholesale and expVopriation ”—that in the cl^cs of Europe have so ofcompromised the struggles of Russia towards greater liberty. WTiether these •" possessed ” men enlist them¬ selves with tile government or against it, nothing but evil calf flow from tligir activity, for there is not human salf^ in them, but the relentless desire for destruction based on the devouring arrogance of their self-esteem.
 
 INTRODUCTION
 
-• » • Xlll
+• » •
+Xlll
 
 The defects of Dostoievsky need no critic to poii^; them
 out: they are as large and as unescapable as hisj|o^crs.
 His*style is cumbrous and loose; his plots*ate deviOu;! and spasmodic; and for their furtherance he is often charged with reverting to melodramatic expedients. True, no doubt.
-So did Shakespeare. What does this matter ^here the insight ie* so deep, the evocative power so unfailing, th^ flux of the emotion so sure, the analjrsis so keen, the propounded so daring and so subtle ? The whole, ttPo, is illumined ^ith a quality akin to humour, of which few Russian writers are wholly devoid and which none exhibits in so pronounced a^degree as Dostoleflsky—a gleam of something almost fantastic, almost grotesque, something wholly iTational. which i must leaye to a more skilled i, critic to characterise. • *
+So did Shakespeare. What does this matter ^here the insight ie* so deep, the evocative power so unfailing, th^ flux of the emotion so sure, the analjrsis so keen, the propounded so daring and so subtle ? The whole, ttPo, is illumined ^ith a quality akin to humour, of which few
+Russian writers are wholly devoid and which none exhibits in so pronounced a^degree as Dostoleflsky—a gleam of something almost fantastic, almost grotesque, something wholly iTational. which i must leaye to a more skilled i, critic to characterise. • *
 
 To conclude, the animating spirit of Dostoieffsky is peshaps best^pitomised in th^words he put into the mouth of Raskolnikov as the latter thredr hims^f at the feet of tlic girl Sonia, fallen tlirough her sclf-sacrifice:
 
@@ -166,7 +179,8 @@ LAURENCE IRyiNG.
 Translatidns of D<Mo><‘ffsky*s tiovelt have ^pp^ared as follows:
 Buried Alive; or, Teik ^Spars of Penal Servitude in Siberia, translated by Marie v. 'liiUo, xB8i. In Vifbtelly's One Volume Novels. Crime, and Imnhhiuent, vol. 13; Injury and Insult, translated by P. ^Vhishaw,
 vol. 17; The iTiend of the Family and |be Gambler, etc., vol. as.
-In Vizctelly’s Russian Novels: The Idiot, F. V^'hishlaw, 1887; l.WicIe's Dreaih; and, T^e Permanent Husband, etc., 1888. Prison Life iu Siberia, tran^aSed by H. S. £dwardl» 1888; Poor Folk, translated by L. Milman, 1894., • • *
+In Vizctelly’s Russian Novels: The Idiot, F. V^'hishlaw, 1887; l.WicIe's Dreaih; and, T^e Permanent Husband, etc., 1888. Prison Life iu
+Siberia, tran^aSed by H. S. £dwardl» 1888; Poor Folk, translated by L. Milman, 1894., • • *
 
 See D. S. Merezhkovsky, Tolstoi^as Man and Artist, with Hssav on Dostoievsky, translated from the Russian, 190.2; M. Baring, Land* marks in Russian Literature (chapter on Dostuieh'Aky), xgxo.
 
@@ -178,7 +192,8 @@ Elizabeth, and Sister of Motwy-lendcr.
 
 PULCHERIA Alex^ndrovna, Mother of Murderer,
 
-Euxodia Dounia Romanovna, Sisier of Murderer^ Nastasia* Servant.
+Euxodia Dounia Romanovna, Sisier of Murderer^
+Nastasia* Servant.
 
 *Marfa Petrovna, Wife of Svidrigailo^.
 
@@ -188,9 +203,11 @@ Sophia Ivanovna Semenovna (SoAia).
 
 Madame Lippevejhzel.
 
-Rodion Romanovitch RaskoInikofi^ Student and Murderer, Razoumikhin Dmitri Prokovitch, Fellow Student^
+Rodion Romanovitch RaskoInikofi^ Student and Murderer,
+Razoumikhin Dmitri Prokovitch, Fellow Student^
 
-I Peter Pjitrovitch Looshin, Dounia "s Fiance^ PoRPHYRius Petrovitch, Lawyer.
+I Peter Pjitrovitch Looshin, Dounia "s Fiance^
+PoRPHYRius Petrovitch, Lawyer.
 
 ARCADIUS IvANOVlfcH SviDRIGAILOFF,
 
@@ -231,7 +248,8 @@ In his heart of hearts he laughed scornfully at his landlady and the extremitiqp
 
 a strange smile. *‘Ah, well, man holds the remedy in his own hands, and lets,everything go its own way, simply ^irough cowardice—that is an axiom. I should like to know what people fear most;—whatever is contrary to their usual habits, I imagine. But I am talking too much. I talk and so I do nothing,'though 1 might just as well say, 1 do nothing and so ^ talk. I have acquired this habit of chattering during the last month, while 1 have been lying for days together in a corner, feeding my mind on trifles. Come, why am I taking this walk now? Am 1 capable of thail Qax^tkat really be serious? Not in the least. These are mere chimeras, idle fancies that flit across my brain !” • *
 
-The heat in the streets was stifling. The crowd, the sight ' of lime, bricks, scaffolding, and die peculiar odour so familiier, to 'the nostrilp of the inhabitant of St. Petersburg who has oo means of escaping to the country for the summer, all con¬ tributed to irritate the youn^j^ man's already e'^cited nerves.
+The heat in the streets was stifling. The crowd, the sight
+' of lime, bricks, scaffolding, and die peculiar odour so familiier, to 'the nostrilp of the inhabitant of St. Petersburg who has oo means of escaping to the country for the summer, all con¬ tributed to irritate the youn^j^ man's already e'^cited nerves.
 The reeking fumes of th'e dram-shops, so numerous in this part of the pty, and the t^psy men to be seen at every point, although it was no holiday, completed tHie repulsive'character of the scene. Our hero's refined features'betrayed, for a moment, an impression of bitter disgust. We may observe casually that he was not destitute of personal attractions; ^ was above middle height, with a slender and well-proportion^ figure, and he had dark auburn hair an^ fine da^k eyes. In a little while he saifk into a deep reveri^ pr rather into a sort of mental torpor. He walked on i^ithout noticing, or to
 
 notice, his surVoundings. Occasionally he mut^ipretf a few wdrds to himself; jis if^ as he himself had just perceived, this had become his habit. At this moment it dawned ufon him that his ideas witere becoming confused and fhat he was vefy feeble; he had eaten nothing worth mentioning (of the last two days.
@@ -251,7 +269,8 @@ CRIME AND PUNISHMENJ.
 
 would have felt differently bad he come across any one he knew, any of the old friends whom he usually avoided. Yot he s{opp<^ short on hearing the attention of passers-by diiected to him by the thick voice of a tipsy man shouting: ** Eh, look at the German hatter I" llie exclamation came from an individual who, for some unknown reason, was being jolted away in a great wagon. The young man snatched off his ha^ and began to examine it. It was a high-crowned hat that had been originally bought at Zimmermann’s, but had become worn and rusty, wa^ covered with dents and stains, slit and short of a brim, a frightful object in short Yet its owner, far from feeling his vanity ve>un(jed, was suffering rather from anxiety than humiliation. •
 
-• “I suspdbted thi^” muttared he, uneasily, “I foresaw it ' TJiat^s the worst of it 1 Some wretcbca trifle like this might
+• “I suspdbted thi^” muttared he, uneasily, “I foresaw it
+' TJiat^s the worst of it 1 Some wretcbca trifle like this might
 
 spoil it all. Yes, this hat is certainly too remaurkVble; it looks so ridiculous.* 1 must get a can to suit my rags; any old thing would be better th.an this hc^or. fiats like these are ^ot worn; this one would be noticeable a tferst off; it would be remembered; peoplo would think of fit ag^in some tifne after, and it might fufnish a clue. l*must astract as little attention as possible just now. Trifles become important, everything binges on them.’*
 
@@ -363,7 +382,8 @@ all is! Can^I, can 1 ever?—it is absurd, preposterous I” added he mentally. 
 Words and extlamations, however, ceuld not give full went to his agitn .ion. I he loathing sense of disgust w{)ich had bfgun to oppress him on his way to the old woman’s house ■ had now bt^ome so intense that he longed to find some v^ay of escape from the torture. He reeled ^long the pavement l^ke a tipsy man, taking nd notice of those who passed, but bump¬ ing against thoni. On looking round he saw a dram-shop near at hffmt; steps led down from the footpath to the basement, and Raskolnikoff saw two drunkardiS coming out at that momenf, leaning heavily on each other and exchanging abusive language. The young man barely papsed before he descended the step^. He had«never before entered such a place, but he felt dizzy and was also suffering from intense thirst. He l^d a craving for some beer, partly because h^ attri^utedyhis weakness to ai^ empty stcnnach. Seating himself in a dark and dirty coraer, in front*of a filthy little table, he, called for some beer, and eagerly drank off a glass.
 
 He felt insKintly relieved, and ^is brain began to *clear:
-“HowabsufU 1 have been 1” said he to himself, ** there was really nothing to make me \ineasy I It was simply phys^al t A glass of beer and a mouthful of biscuit were all that was necessary to restore my strength of mind and make my thoughts
+“HowabsufU 1 have been 1” said he to himself, ** there was really nothing to make me \ineasy I It was simply phys^al t
+A glass of beer and a mouthful of biscuit were all that was necessary to restore my strength of mind and make my thoughts
 
 13
 
@@ -411,7 +431,8 @@ At length he turned to Raskolnikoff and addressed him in a loud decided tone:
 
 ** Shall 1 be taking a liberty, sir, if I presume to enter into conversation with you? My experienced eye enables me, in apite of the simplicity of your, dress, to discern in you an eclu* cated man, and not a pillar of the dram-shop. I, myself, have always attached great importance to education, ^hen united to substantial qualities. 1 belong to the tchin. Allow me to introduce Vnyself as Marinel^doff, a titular councillor. May 1 ask whether you areTn the service?*^
 
-“No, 1 am studying?” replied the young i\jan, slightly ' surmised by this courteous langu&ge, and yet annoyed at (ina-« ing himself thus abruptly addressed by a stranger. Though hb had felt in d sociable vein for the last quarter of an hour, the vexation which he upally Mt when a stranges>attempted to ac(5ost him instaiqtly revived.
+“No, 1 am studying?” replied the young i\jan, slightly
+' surmised by this courteous langu&ge, and yet annoyed at (ina-« ing himself thus abruptly addressed by a stranger. Though hb had felt in d sociable vein for the last quarter of an hour, the vexation which he upally Mt when a stranges>attempted to ac(5ost him instaiqtly revived.
 
 “Theyi you are or hav^* been a student? ” returned the oflScial promptly. “ 1 thought as much 1 My instincts are unfailing, sir, Knd founded on lohg experience 1 ” He touched his fore¬ head with his finger, to indicate his own estimate of his capacity,
 
@@ -444,13 +465,16 @@ beat my wife with his own hsftids a month ago, and I witnessed the sedne, dead-d
 
 “Yes—that is?to say, what do you mean by.thettrm without hope?” • ' •
 
-“1 mean, knowing perfectly beforehand that you will get nothing. Fq( instance, you feel pertain that this man, this usefyl and well-meaning citiaen, will Jend you no money—for, pray, why should he? He knows it will never *be repaid.* Will pity lead him to doit? Mr. Lebeziatnikoff, who is^up to all the ideas df our day, explained lately that pity is now actually prol^ibited by science, an opinion current in England, the headquarters of political ^economy. Why should this ^an Jend you monev. 1 repeat? You are sure he will not. and vet you set o
+“1 mean, knowing perfectly beforehand that you will get nothing. Fq( instance, you feel pertain that this man, this usefyl and well-meaning citiaen, will Jend you no money—for, pray, why should he? He knows it will never *be repaid.*
+Will pity lead him to doit? Mr. Lebeziatnikoff, who is^up to all the ideas df our day, explained lately that pity is now actually prol^ibited by science, an opinion current in England, the headquarters of political ^economy. Why should this ^an
+Jend you monev. 1 repeat? You are sure he will not. and vet you set o
 
 iCRIKE AND PUNISHMENT.
 
 i6
 
-**Why go, then, under such circumstances?" broke in Raskolnikoff. , ,
+**Why go, then, under such circumstances?" broke in
+Raskolnikoff. , ,
 
 " Because you feci that you must go somewhere—you are at your wit’s end. The time comes when a man makes up his mind, willingly or unwillingly, to any step. When my only daughter went to have her name entered on the police register 4 was obliged to go too (for she has a yellow ticket),” added he, parenthetically, looking rather anxiously at the young man.
 
@@ -475,18 +499,21 @@ CRIME AND PUNISHMENT.
 
 before she ever married me, and thus her own property, not mine!,. We live in a cold room, and she hfs caught archill this winter, and begun to cough and spit blood. We > have three young children, and Catherine Ivanovna works from morning till night, washing clothes and keeping the little ones tidy, for she has always been accustomed to see overything clean. Unfortunately, she has a delicate chest and is consump* tive, and it grieves me. Don't 1 feel it! The more 1 drink, the more 1 feel it. 1 give myself up to drink on purpose to feel and sudef the more. 1 drink in order to redouble my sufferings!" And he laid his head on the tabfe with an expression of despai/. •
 
-** Young man," resumed he when ha again raised it, “ 1 think I can read trouble in your'countenance. As soon as •you’ entered, 1 received that impression; and that; was why 1 addressed you. If 1 tell you the story of mV Hfe, it is not sn order to inciif the ridicule of t^esc idlers, who have heard it all before, but because I seek the s>Mnpalhy, of an educated man. Let me tell you that my wit^ was brought up at an aristocratic boardin^school in 4he provinces, and tlfht when shedeft she danced about in her shawl before the govcrnoj»and other officials, so great was her delight at obtaining .the gold medal and a diploma. As to the medal, we sold it a long time since ;*but my wife still keeps the diploma in a box^ and she showed i( only t[ie other day to our landhidy. Though she is always at daggej^s ^rawn with the wom:fn, she was pleased to b^ able to show h^er lokensf of former good fortune to some one. i cannot wonder at it, for it is all over now, and her sole pleasure is to reoall bygone days! Ves, .she has a gradd, proud, mdomitable soul. She will scrub her own floor and eat black bread, bu! she insists on being treated with proper respect. *She would not stand Mr. I^ebeziatnikuifs rudeness, and so, when he beat her, in order to avenge himself for the set-down she gave him, she was forced to take to her bed, feeling the ainsuK to her dignity ftur more^ than the blows she had received. • * .
+** Young man," resumed he when ha again raised it, “ 1 think
+I can read trouble in your'countenance. As soon as •you’ entered, 1 received that impression; and that; was why 1 addressed you. If 1 tell you the story of mV Hfe, it is not sn order to inciif the ridicule of t^esc idlers, who have heard it all before, but because I seek the s>Mnpalhy, of an educated man. Let me tell you that my wit^ was brought up at an aristocratic boardin^school in 4he provinces, and tlfht when shedeft she danced about in her shawl before the govcrnoj»and other officials, so great was her delight at obtaining .the gold medal and a diploma. As to the medal, we sold it a long time since ;*but my wife still keeps the diploma in a box^ and she showed i( only t[ie other day to our landhidy. Though she is always at daggej^s ^rawn with the wom:fn, she was pleased to b^ able to show h^er lokensf of former good fortune to some one. i cannot wonder at it, for it is all over now, and her sole pleasure is to reoall bygone days! Ves, .she has a gradd, proud, mdomitable soul. She will scrub her own floor and eat black bread, bu! she insists on being treated with proper respect. *She would not stand Mr. I^ebeziatnikuifs rudeness, and so, when he beat her, in order to avenge himself for the set-down she gave him, she was forced to take to her bed, feeling the ainsuK to her dignity ftur more^ than the blows she had received. • * .
 
 **When I married her she was a widow with threp tiny children. Hef first husband was ail infantry officer, with whom $he had made a run-away match. She was greafiy attached to hitn, but he took to gambling, came into collision witf\ the authorities, and die<l He took to beating her at last. 1 have beard from a reliable source that they were not always on the
 
 t8 CRIME AND PUNISHMENT.
 
-best of terms, but that does oot prevent her from still bedew¬ ing bis memory, with tears, and constantly instituting comparisdns between him and myself, which I find by no means flattering. 1 am quite pleased, all the same, that she should imagine her former life to have been a happy one. After her husband’s death she found herself alone with three young children in a wild and remote part of the country. It was there that 1 met her. Such was her destitution that even I, who have seen so much, cannot attempt to describe it. None of her relations would have anything to do with her, nor would her pride have allowed her to appeal to their compassion. Then I, sir, 1, who had also been left a widower with a daughter ,of fourteen, offered my *hand to this poor creature out of com[>assion for her sufferings. ^
+best of terms, but that does oot prevent her from still bedew¬ ing bis memory, with tears, and constantly instituting comparisdns between him and myself, which I find by no means flattering. 1 am quite pleased, all the same, that she should imagine her former life to have been a happy one. After her husband’s death she found herself alone with three young children in a wild and remote part of the country. It was there that 1 met her. Such was her destitution that even I, who have seen so much, cannot attempt to describe it. None of her relations would have anything to do with her, nor would her pride have allowed her to appeal to their compassion. Then
+I, sir, 1, who had also been left a widower with a daughter ,of fourteen, offered my *hand to this poor creature out of com[>assion for her sufferings. ^
 
 Though she had conle of such a good family, and been «o vAill educated, l^he consented to marry me, and by that you may gauge her misery. She ref^ived my offer with tears and 8ob&, and wrung (her hands, but she accepted it, for she had nowhere to go ta Can ^ou understand, sir, what it means to have nowhere to gs to? You»don't? iion’t realize lhat yet?
 Wei?, I treated her properly for a whole year, never touching this (here he pointed to the half-bottle before him), for my feelings were honourable. Bui 1 earned nothing. I lud lost my situation meanwhile, without any fault of my own ; changes in »thc administration led to my office ,being abolished, and then 1 took to drink I ,, ,
 
-*' It Wvis after about eighteen mfonths of disappointments^and peregrinations that we settled down in this magniffoent capital, so* rich in monumentst Here 1 succeeded in finding fresh occupation, but again lost my place. It was my own fault this time, and brought about by my love of the boftle. We occupy a room now belonging to Amalia Fedorovna Lip{)evedize}, but how we live, or how we pay, is more than 1 can tell. There are many lodgers besides ourselves. The hous; is a perfect bear-garden. Meanwhile., my daflaghter by my firs^ oarage 'W’ls growing up. 1 prefer to pass ov<5' what she had to suffer at hei; stepmother’s hands. Catherine Ivanovna, though full of magnanimous sentiment^, is an irascible lady,\ii^able to con¬ trol her anger* Well, it is no go(^ talking of that I Sonia, as youenay suppose, has not been highly educated. Four years ago 1 endeavoured to instruct her in* geography and universal history, but as I never knew much about them myself and had
+*' It Wvis after about eighteen mfonths of disappointments^and peregrinations that we settled down in this magniffoent capital, so* rich in monumentst Here 1 succeeded in finding fresh occupation, but again lost my place. It was my own fault this time, and brought about by my love of the boftle. We occupy a room now belonging to Amalia Fedorovna Lip{)evedize}, but how we live, or how we pay, is more than 1 can tell. There are many lodgers besides ourselves. The hous; is a perfect bear-garden. Meanwhile., my daflaghter by my firs^ oarage
+'W’ls growing up. 1 prefer to pass ov<5' what she had to suffer at hei; stepmother’s hands. Catherine Ivanovna, though full of magnanimous sentiment^, is an irascible lady,\ii^able to con¬ trol her anger* Well, it is no go(^ talking of that I Sonia, as youenay suppose, has not been highly educated. Four years ago 1 endeavoured to instruct her in* geography and universal history, but as I never knew much about them myself and had
 
 *9
 
@@ -498,9 +525,12 @@ no good manual at my disposal, her studies did not go very far.
 We stopped at Cyrus, King of Persia. Lau;r on, when .she was grown up, she read a few novels. Mr. Lebesiatnikoff> lent her Ludwig's Physiology, not long ago—are you acquainted with the work ? She found it very interesting, and even read us a few passages aloud. This is all the intellectual culture she has had.
 
 "And now, sir, let me ask you frankly, how is a poor re¬ spectable girl to make a living? Unless she has any special t^ent, she can' but earn fifteen kopecks a day, and to do this she must not waste a single minute. What am 1 Talking of?
-Sonia made half-a-d«)ze4 linen shirts for a member oi the Council—Ivan Ivanovitch Klusstock-v-whom you may know ^by name; wdl, she has not only never been paid for them,«but was actually expelled from the house, with abusive language, under the pretext that she had made a wrong measurement of the neck.^ Meanwhile the ^children were starving, and Catherine Ivanovna walked up and down thq room wringing her hands, with hectic spots on her cheeks, as usual in those sufiering from her cori4plaint. * you idle thipg!' exclaiified she, 'are you not ash^ied to live here and do nothing? All you dois to eat, eat and drink, and keep yourself warm !' you may well ask what the poor girl could have had to eat and drink, when the cRildrcn even had not had a crust of bread. I, was lying down—1 may as well say—drupk. 1 heard rny Sonia’s sweet voice say gentiV (she is fair, and a>ways looks pale and delicate), .'But, Catheriae Ivanovna, how could 1 do that ,
+Sonia made half-a-d«)ze4 linen shirts for a member oi the
+Council—Ivan Ivanovitch Klusstock-v-whom you may know ^by name; wdl, she has not only never been paid for them,«but was actually expelled from the house, with abusive language, under the pretext that she had made a wrong measurement of the neck.^ Meanwhile the ^children were starving, and
+Catherine Ivanovna walked up and down thq room wringing her hands, with hectic spots on her cheeks, as usual in those sufiering from her cori4plaint. * you idle thipg!' exclaiified she, 'are you not ash^ied to live here and do nothing? All you dois to eat, eat and drink, and keep yourself warm !' you may well ask what the poor girl could have had to eat and drink, when the cRildrcn even had not had a crust of bread. I, was lying down—1 may as well say—drupk. 1 heard rny Sonia’s sweet voice say gentiV (she is fair, and a>ways looks pale and delicate), .'But, Catheriae Ivanovna, how could 1 do that ,
 
-" 1 must tell you that Daria Frantzoyna, a bad woman, well known to the police, had already made overtures to her thrice, through our landlady. 'What,' returned Catherine*Ivanovna ironically,-'you must have a fine t/reasure indeed to preserve it so jealously r Do not accuse her, sir, do not; sue did not know what shp was saying; she was ill and harassed, and saw, her <^hildr^n crying with hunger, and her wonis were meant rathe? to vex Sonia than.io drive her to evil ways. *Catheriae Ivanovna is always like that; as soon as she hears her children cry, she begins <o beat them, even when they are crying^ with hunger. It was then past five o'clock; I saw Sonetchka rise^ pus on her burnous, and leav^ the bouse. At eight o’clock ^he returned, and, goings straight up to Catherine Ivanovna, laid thirty roubles in silver upon the table before her without saying
+" 1 must tell you that Daria Frantzoyna, a bad woman, well known to the police, had already made overtures to her thrice, through our landlady. 'What,' returned Catherine*Ivanovna ironically,-'you must have a fine t/reasure indeed to preserve it so jealously r Do not accuse her, sir, do not; sue did not know what shp was saying; she was ill and harassed, and saw, her <^hildr^n crying with hunger, and her wonis were meant rathe? to vex Sonia than.io drive her to evil ways. *Catheriae
+Ivanovna is always like that; as soon as she hears her children cry, she begins <o beat them, even when they are crying^ with hunger. It was then past five o'clock; I saw Sonetchka rise^ pus on her burnous, and leav^ the bouse. At eight o’clock ^he returned, and, goings straight up to Catherine Ivanovna, laid thirty roubles in silver upon the table before her without saying
 
 ao
 
@@ -510,9 +540,11 @@ a word Then she took our large green woollen handkerchief
 which serves for,all the family, wrapped it round her he|id and
 lay down on her bed with her face to the wall, but her shoulders and whole frame kept quivering. 1 was still in the same con< dition. At that moment, young man, I saw Catherine Ivanovna move and kneel down in silence by Sonetchka*s little bed; 4there she knelt the whole night long, kissing my daughter's feet and refusing to stir. At last the two fell asleep in each other's arms; yes, the two of them, and there I still lay, stupefied."
 
-Marmeladofi* paused as if his voice would'serve him no longer; thbn he suddenly filled his glass again, emptied it, and after a while resumed:—Since theivsir,'owing to an unfortu¬ nate occurrence and a denunciation emanating from malicious persons, in which Dapa FranUoVna was principally concerned,« attempting tp avenge Irerself for some pretended want of^e* sped, my daughter, Sophia Semenovna, has been entered on the register, which obliged to shift our quarters. Our landlady, Amali^ Fedorovna, showed herself indexible on this point, forgetting that sh^ herself had first favoured the intngues of Darik Frantzovna. Mr. l^<ebeziatnikbff joined her—well, aheint—it w'as with reference to Sonia that Catherine Ivanovna and he b^^d the quarrel to which I have just referred. He paid Sonetchka great attentions at first, but his self-esteem soQn tookralarm. *How can an enlightened man like myself live in the same house with a crenture of that soit ?' said he. Catherine Ivanovna promptly took up the cudgels, in Sonia’s behalf, and the matter ended in actual blbws. My daughter generally comes to see us at nightfall now, and does all shexan to assist Catherine Ivanovqa. She lodges with Rapernasumod*, a lame, stuttering tailor.
+Marmeladofi* paused as if his voice would'serve him no longer; thbn he suddenly filled his glass again, emptied it, and after a while resumed:—Since theivsir,'owing to an unfortu¬ nate occurrence and a denunciation emanating from malicious persons, in which Dapa FranUoVna was principally concerned,« attempting tp avenge Irerself for some pretended want of^e* sped, my daughter, Sophia Semenovna, has been entered on the register, which obliged to shift our quarters. Our landlady, Amali^ Fedorovna, showed herself indexible on this point, forgetting that sh^ herself had first favoured the intngues of Darik Frantzovna. Mr. l^<ebeziatnikbff joined her—well, aheint—it w'as with reference to Sonia that Catherine Ivanovna and he b^^d the quarrel to which I have just referred. He paid
+Sonetchka great attentions at first, but his self-esteem soQn tookralarm. *How can an enlightened man like myself live in the same house with a crenture of that soit ?' said he. Catherine Ivanovna promptly took up the cudgels, in Sonia’s behalf, and the matter ended in actual blbws. My daughter generally comes to see us at nightfall now, and does all shexan to assist Catherine Ivanovqa. She lodges with Rapernasumod*, a lame, stuttering tailor.
 
-** He has a»large family, and they all stuUer like bimselt His wife, too, has an impediment in her speech. Tfatey uU live in one room, only Sonia has her own corner separated off by a partition. Well, ahem I they are very poor, aqd all afflicted with this stutter. Well tt\en, one morning I got up andir ^ned •I my tattered garments; 1 raised my hands to heaven, and*went to his, Excellency Ivan Afanasievitch. Do you know his Ex¬ cellency Ivan AfknasievitcK ? No ? Well, theil; ^u miss the acquaintance of a good man. I^e is worthy to stand in the pretence of the Lord. He deigned to listen to my story from beginning to end, and tears came intobis eyes. * Well, MarmeladofT,’ said he, * you have disappointed me once—1 will give
+** He has a»large family, and they all stuUer like bimselt
+His wife, too, has an impediment in her speech. Tfatey uU live in one room, only Sonia has her own corner separated off by a partition. Well, ahem I they are very poor, aqd all afflicted with this stutter. Well tt\en, one morning I got up andir ^ned •I my tattered garments; 1 raised my hands to heaven, and*went to his, Excellency Ivan Afanasievitch. Do you know his Ex¬ cellency Ivan AfknasievitcK ? No ? Well, theil; ^u miss the acquaintance of a good man. I^e is worthy to stand in the pretence of the Lord. He deigned to listen to my story from beginning to end, and tears came intobis eyes. * Well, MarmeladofT,’ said he, * you have disappointed me once—1 will give
 
 CRIME AND PUNISHMENT. ax
 
@@ -524,9 +556,11 @@ you another trial and take you on my own responsibility/— that was his very ex
 You may go nowl** 1 kissed the very dust on his feet-s-rocntally, of course, for he would not have allowed me to do it in reality; he is a man far too advanced in modern ideas to re¬ ceive any homage of that kind. But, good heavens i what a reception they gave me at home when 1 announced that I wps reinstated in the Service and about to receive a salary."
 
 Here Marmeladoff became again overpowered by emotion.
-The vault was at that moment invaded by a troop of half-tipsy men. A hurdy-gurdy was heard at the door, and the shrill voice of a child of seven, singing “The Little Farm." The scene became noisy; the master and* his assistants turned to 'attend to the fresh arrivals. ' Marmeladoff paid no heed, but went on with his story, becoming more and more communi¬ cative the deeper he drank. A beam of joy overspread his countenance, as he dwelt on hif »recent reinstatement. Raskolnikoff w^as listening attentively. . <'
+The vault was at that moment invaded by a troop of half-tipsy men. A hurdy-gurdy was heard at the door, and the shrill voice of a child of seven, singing “The Little Farm." The scene became noisy; the master and* his assistants turned to
+'attend to the fresh arrivals. ' Marmeladoff paid no heed, but went on with his story, becoming more and more communi¬ cative the deeper he drank. A beam of joy overspread his countenance, as he dwelt on hif »recent reinstatement. Raskolnikoff w^as listening attentively. . <'
 
-“That was five weeks ago, sir. Yes—and when Catherine Itanovna and Sonetchka heard the news, *vhy, bless fiie, 1 felt m the seventh Heaven. Once, it used tO be nothing but abuse: ‘ Go and lie down, you brute I ’ But now they walked on tiptoe and kept the children quiet: *Hush, Simon Zakharitch has returned from his office tired, he must have his rest 1 ’ •They gave me a cqp of coffee with cream in it before I left the house.
+“That was five weeks ago, sir. Yes—and when Catherine
+Itanovna and Sonetchka heard the news, *vhy, bless fiie, 1 felt m the seventh Heaven. Once, it used tO be nothing but abuse: ‘ Go and lie down, you brute I ’ But now they walked on tiptoe and kept the children quiet: *Hush, Simon Zakharitch has returned from his office tired, he must have his rest 1 ’ •They gave me a cqp of coffee with cream in it before I left the house.
 Real cream, just think of that! And how in the world they scraped together eleven roubles fifty kopecks to replenish my wardrobe, 1 can’t think. They fitted me out from top to toe, finding me boots, a uniform, and shirt-fronts made of good calico; everything w'as in splendid condition, and it cost them eleven roubles and a-half. Six days ago, 1 brought the whole ol my first earnings to my wife, twenty-three roubles and forty kopecks, and my wife pinched my cheek and called me a dear. / What a dear you are.! ’ said she (when wc were by ourselves, you understand). Bqt was not that pretty of her?” ^ '* •
 
 Marmeladoff stopped and tried to smile, but his chin quivered. He succeeded, howcver,*in suppressing his emotion.
@@ -541,16 +575,20 @@ CRIME AND PUNISHMENT.
 
 feel uncomfortable, and he was vexed with himself for having entered this place- *
 
-“ Oh, sir, sir I ” implored Marmeladoff,* ** may be, like the rest, you think all this ludicrous; may be I only weary you by relating all these foolish and wretched details of my domestic existence, but they are not amusing in my eyes, they stab me (o the heart. During the whole of that happy day, I was building castles in the air; 1 was dreaming how 1 might re¬ organize our life, find clothes for the children, enable my wife to get a little rest, and raise my only daughter out of the mire.
-How many plans 1 made 1 Well, sir ” (here Marmeladoif shuddered, raised his head and looked nis audience in the face), “ the very next morning, just five days ago,—after ch<^iishing all these dreams, 1 stoic, actually s/J/f Catherine Ivanovna's keys, and took from her box all the money that remained from what I had given her. How much was there left ? I cannot remember. I k‘ft home five days ^go, and they don’t know what has become of me; 1 have lost my situation, I left my uniform in a rjlr^tm-shop near the Egipetsky bridge, and received this cast-off suit in exchanger—it is all up with me now! ”
+“ Oh, sir, sir I ” implored Marmeladoff,* ** may be, like the rest, you think all this ludicrous; may be I only weary you by relating all these foolish and wretched details of my domestic existence, but they are not amusing in my eyes, they stab me
+(o the heart. During the whole of that happy day, I was building castles in the air; 1 was dreaming how 1 might re¬ organize our life, find clothes for the children, enable my wife to get a little rest, and raise my only daughter out of the mire.
+How many plans 1 made 1 Well, sir ” (here Marmeladoif shuddered, raised his head and looked nis audience in the face), “ the very next morning, just five days ago,—after ch<^iishing all these dreams, 1 stoic, actually s/J/f Catherine Ivanovna's keys, and took from her box all the money that remained from what I had given her. How much was there left ? I cannot remember. I k‘ft home five days ^go, and they don’t know what has become of me; 1 have lost my situation,
+I left my uniform in a rjlr^tm-shop near the Egipetsky bridge, and received this cast-off suit in exchanger—it is all up with me now! ”
 
 Here .Marmcladoff struck his forehead, set his teeth, and, closing his eyes, leaned on the table. In another minute, hoHi>’- ever, his expression suddenly changed, and looking at Raskol* nikoff with assumed cynicism, he said wjth a lapgh: went
 
-to Sonia to-day and asked her to givc.mp something to drink 1 Ha, ha, ha! " ^ r
+to Sonia to-day and asked her to givc.mp something to drink 1
+Ha, ha, ha! " ^ r
 
 “ And did she give it you ? ” cried one of the party tnat had just entered, with a hoarse laugh.
 
-“It w.is her money that paid for this half-bottle,'' replied Marmeladoff, Addressing himself exclusively to Kaskolnikoff.
+“It w.is her money that paid for this half-bottle,'' replied
+Marmeladoff, Addressing himself exclusively to Kaskolnikoff.
 “ She looked out thirty kopecks and gave them me' wah her own hands; it was all she had, I saw. She said nothing, but ■only gave me a look, a heavenly look, such angels have when they weep over the/aults of us men, but condepiqiv^not!
 It is worse' than being scolded! Thirty kopecks! And she must be wanting them herself. What do you say, dear sir?
 She is obliged to attend tO her appearance. 'That trimness which is indispensable to her cajjing, cannot be kept up for nothing. You understand me ? She must buy pomade, and starched petticoats, and pretty little ^ots to set ofi* her feet when she has to stride across a puddle. Do you understand
@@ -586,18 +624,23 @@ VVowcrfully argued^! ”
 
 '* “ The bureaucrat! ” and so on. ^
 
-“ Let us be going, sit," saiA Marmcladoff, abwjptly, raising his'hcad and addressing RaskolnikoH'. ^'I'ake me home to Kozcl’Sffin the court. »It is time I wet^t back to Catherine Ivanovna." • • ,
+“ Let us be going, sit," saiA Marmcladoff, abwjptly, raising
+his'hcad and addressing RaskolnikoH'. ^'I'ake me home to
+Kozcl’Sffin the court. »It is time I wet^t back to Catherine
+Ivanovna." • • ,
 
 llie young man had been wishing to move for some time, and had already thought of making hmiself useful to Marmeladoff. l‘he legs of the latter were far more unsteady than his voied, and he leaned heavily on his companion. They had three or four hundred paces to go. As the drunkard ap¬ proached his domicile, he seemed to grow more and more uneasy.
 
-“It is not Catherine Ivanovna that I am afraid of ryjw,” stjimmcred he, in his emotion. “1 know she will begin by plucking my hair; but ^-hat is my hair ? It does not^matter, nay, it is even better for me that she should do it; I don’t mind that, but*I feel so afraid of—of—hpr eyes, and the red patches on her cheeks. l*am afraid, too, of heiring her breathing. Have you ever noticed hew people with her com¬ plaint breathe when they are greatly agitated ? I am afi^id of hearing th^ children cry, too: for,*unle5s Sonia has fouiAl^em 'somethirig to eat, I don’t know how*they can have had any food, I ically don’t I But as to blows, 1 care nothing for //ttm.
+“It is not Catherine Ivanovna that I am afraid of ryjw,” stjimmcred he, in his emotion. “1 know she will begin by plucking my hair; but ^-hat is my hair ? It does not^matter, nay, it is even better for me that she should do it; I don’t mind that, but*I feel so afraid of—of—hpr eyes, and the red patches on her cheeks. l*am afraid, too, of heiring her breathing. Have you ever noticed hew people with her com¬ plaint breathe when they are greatly agitated ? I am afi^id of hearing th^ children cry, too: for,*unle5s Sonia has fouiAl^em
+'somethirig to eat, I don’t know how*they can have had any food, I ically don’t I But as to blows, 1 care nothing for //ttm.
 
 1 may tell >om sir, that, inVact, far from hurting ipe, I actually enjoy those blows; could not do«without them; they do me goofl. Let her beat me and case her mind. But here we ake at Kozel's. He is a wealthy German foclcsmith, and owus this house. Come with me! ’’
 
 CRIME AND PUNISHMEI^. 95
 
 They crossed the courtyard, and began to ascend to the fourth) floor. It was close on eleven, atyd though at that season there was, strictly speaking, no night at St. Peteisburg, yet the higher they ascended the darker the staircase became, till it ended in complete obscurity. The smoky little door which opened on to the landing stood open. A lighted candleend revealed a miserable room, about ten feet long. This was completely commanded by the corridor, and looked in the greatest disorder, children’s clothes lying about everywhere.
-A ragged piece of stuff was hung so as to curtain off one of the corners farthest from the door, and behind it prcfl^ably stood the bed. The rooVi contained nothing but two chairs and a wretched spfa covered with oilcloth, which .stood in front of an *old deal table, bare and tinvarnished- On the table was traced an iron candlestick, in which the candle had nearly burned dowijj. Marmeladoff had his own l!lir,*not in a corner, but the passage. The door l(^ding to the rooms occupied by Amalia Lippevcchzers other lodgers stood pvtly open. Some of these were noisy; they were probably playing cards and drinking tea. were heand, peals of Waughtcr, sflid some¬ times bad language> * •
+A ragged piece of stuff was hung so as to curtain off one of the corners farthest from the door, and behind it prcfl^ably stood the bed. The rooVi contained nothing but two chairs and a wretched spfa covered with oilcloth, which .stood in front of an *old deal table, bare and tinvarnished- On the table was traced an iron candlestick, in which the candle had nearly burned dowijj. Marmeladoff had his own l!lir,*not in a corner, but the passage. The door l(^ding to the rooms occupied by
+Amalia Lippevcchzers other lodgers stood pvtly open. Some of these were noisy; they were probably playing cards and drinking tea. were heand, peals of Waughtcr, sflid some¬ times bad language> * •
 
 Raskolnikoff recognized Catherine Ivanovna at once. She was of a ^air height, and had a slight and tolerably good figure, but looked very ill in the face. Her chestnut hair was still beautiful, but, Marmeladoff* had said, there were .red patches on her cheel^-bpnes. She was pacidg up and down her tin]^room wirii parched lips,*pressing her hands to her chest.
 Her breatlMng was short and very uneven. Her eyes sparkled with feverish brilliancy, but their gaze was hard and fufed.
@@ -621,7 +664,9 @@ MarmeladofT knelt down by the door« instead of entering the room, but signalled
 with .anger. “Villain! monster! But where is fne money?
 Le^ me see, what have ypu in your pocket ? These are not your own clothes I What have you done with them ? What has become of the money ? Speak^! ^ She ..proceeded to search his pockets. MarmeladofT, far from resisting, at bnce .stfetched out his arms*to facilitate her operations. He had not a single kopeck on him. “But where can the m6aey be gone?” cried she. “Good heavens, is it posiible that he can have drunk it all! There fwere twelve* roubles left in the box I”
 
-She seized her husband the hatr in a sudden fur}*, and dragged him into the room. MawieladofT's patience A^(,not (forsake him, he followed fiiis wife w'ith docility, crawling after her on his knees. “ I like it! It does not pain me, I enjoy it, sir*! ” cried be, as Catherine Ivanovna shook his head violently; he Mctually knocked it himself againit the floor ' onc^ The child who had fallen asleep there, woke and began to whimper. The little boy who wa» stailding in the corner could not bear the sight He began to shudder and scream,
+She seized her husband the hatr in a sudden fur}*, and dragged him into the room. MawieladofT's patience A^(,not
+(forsake him, he followed fiiis wife w'ith docility, crawling after her on his knees. “ I like it! It does not pain me, I enjoy it, sir*! ” cried be, as Catherine Ivanovna shook his head violently; he Mctually knocked it himself againit the floor
+' onc^ The child who had fallen asleep there, woke and began to whimper. The little boy who wa» stailding in the corner could not bear the sight He began to shudder and scream,
 
 CRIME AND PUNISHMEN7. *7
 
@@ -629,24 +674,28 @@ CRIME AND PUNISHMEN7. *7
 
 and darted to his sister. His terror was so great that he seemed almost convulsive. The eldest girl yas trembling like an aspen. •
 
-"It is all gone in drink, every kopeck!” vociferated Catherine Ivanovna in despair, "and he has even parted with his clothes! They are hungry, starving I ” said she, as she wrung her hands and pointed to the children. " And you, sir,” said she, turning suddenly upon Raskolnikoff, "are you not ashamed^ to come here straight from the dram-shop?
+"It is all gone in drink, every kopeck!” vociferated
+Catherine Ivanovna in despair, "and he has even parted with his clothes! They are hungry, starving I ” said she, as she wrung her hands and pointed to the children. " And you, sir,” said she, turning suddenly upon Raskolnikoff, "are you not ashamed^ to come here straight from the dram-shop?
 You have been drinking with him, have you not? Then begone! " *
 
 The young man fiid mot wait for a second command, but retired without uttering a word. The inner door flew wide bpen, and ’ in the doorwaf appeared, the brazen, scc^fing, carious faces of several of the lodgers. They w’qfe round c&ps, and smoked either pipes or cigarettes. Sdmfc of them wa-c clad in dreasing-gowns, other^ in airy costumes verging on indecency; some held their cards in tlieir han<.l- What amased and delighted them most was to hear ^armeladofl* scream when he was draggecj by*the hair. •The lodgers were alfbady be¬ ginning to crowd into the room, when* an irritated voice was suddenly raised; it proceeded from Amalia l.ippcvechzcl herself, wh^ forced her way through, to restore order after her own fasliion. She told the poor woman for the hundredth time that shc.would hjivc to clear out next morning. This notice was naturally given iq most insulting tcrfns. KaskolnikoiT had^ in his pocket the change out of the rouble he had put down in the dram-shop. Before leaving* he took out a handful of coppers, and laid them oi> the window-sill withCtut attracting notice. As soon as he was on the staircase, he repented his generosity, and felt half inclined t# turn back.
 
-“ absurd of me," thought he, " when they have Sonia and I have no one." But he told himself that be could not take back iht money, and would rv>t if he could. This reflec* tioi» decided him to go foA^ard. “ Sonia requires pomade," continued he to himself^ he walked along the street: "he» charms cannot be maintained without money—ahemj She does not se^nl to have had much hick to-day. Hunting man is like hunting game—you ^ust run your chatice of coming Hbme empty-handed. They would be in great straits to-morrow * without that money of*mine! Ah, well, Sonia, they have found you a good milch-cow, and they know how to turn you
+“ absurd of me," thought he, " when they have Sonia and I have no one." But he told himself that be could not take back iht money, and would rv>t if he could. This reflec* tioi» decided him to go foA^ard. “ Sonia requires pomade," continued he to himself^ he walked along the street: "he» charms cannot be maintained without money—ahemj She does not se^nl to have had much hick to-day. Hunting man is like hunting game—you ^ust run your chatice of coming
+Hbme empty-handed. They would be in great straits to-morrow * without that money of*mine! Ah, well, Sonia, they have found you a good milch-cow, and they know how to turn you
 
 28 CRIME AND PUNISHMENT.
 
 . ♦
 
-to profit. It does not trouble them now, they are used to it They<shed a few grocodiic tears at the first, and then up their winds to it. Man is a coward, and can get accustomed v to anything ! ”
+to profit. It does not trouble them now, they are used to it
+They<shed a few grocodiic tears at the first, and then up their winds to it. Man is a coward, and can get accustomed v to anything ! ”
 
 Here Raskolnikofl* began to muse. "VVell.l if I am wrong,” exclaimed*he presently, “ if man is not necessarily a coward, he should trample on every fear and prejudice that stand in his way 1 ”
 
 CHAPTER III.
 
-The next morning RasholnikofT awoke late, after disturbed and tinretreshing slumjbers. He *feU very cross and glanced* angrily round ]iis room. It was a tiny place, not more than six feet in length,*'and its dirty buff paper hung in shreds, giving it a most miserable asfm^t; besides which^ the ceiling was'SO low that, a tall Wii would have felt in danger of bumping his head, Th§ furniture was quite in harmony with the roorft, consisting of three old rickety chairs, a‘painted table'in one corner, on Svhich lay books and papers thick with dust (.showing how long it was since they had been touched), and, finally, a large and very ugly sofa with ragged covers, This cofa, which filled nearly half the room, served Raskolnikoff as a bed. He ofuen lay down on it in his clothes, without any sheets covering himself w^th his old student’s coat, and using instead of a pillow a little cushion, which he raised by keeping under it all his clean or dirty linep. Before the*'sofa stood a small table.
+The next morning RasholnikofT awoke late, after disturbed and tinretreshing slumjbers. He *feU very cross and glanced* angrily round ]iis room. It was a tiny place, not more than six feet in length,*'and its dirty buff paper hung in shreds, giving it a most miserable asfm^t; besides which^ the ceiling was'SO low that, a tall Wii would have felt in danger of bumping his head, Th§ furniture was quite in harmony with the roorft, consisting of three old rickety chairs, a‘painted table'in one corner, on Svhich lay books and papers thick with dust (.showing how long it was since they had been touched), and, finally, a large and very ugly sofa with ragged covers,
+This cofa, which filled nearly half the room, served Raskolnikoff as a bed. He ofuen lay down on it in his clothes, without any sheets covering himself w^th his old student’s coat, and using instead of a pillow a little cushion, which he raised by keeping under it all his clean or dirty linep. Before the*'sofa stood a small table.
 
 Raskolnikoff’s misanthropy did not take offence at dirty state of his den.« Human faces had grown so distasteful to him, that the very sight of the servant whose* business if was to clean the rooms produced a feeling of exasperation. To such a.condition may monoman'^fcs come by continuj^ly brooding over one idea. For the la^t fortnig(it, the landlady had^ ^ped to supply Her lodger with provisions^ and he had not yet though^ of demanding an explanation. Kastasia, who had to cook and clean for the whol€ house, was not sorfy^to see the lodger in this state of mind, as it diminished her labours; she 'had quite given up tidying and dusting his room; the utmost she did was to come up and sweep it once a wecL She it was who was arousing him at this moment.
 
@@ -654,7 +703,8 @@ Raskolnikoff’s misanthropy did not take offence at dirty state of his den.« H
 
 "Come, get up, why are you sleeping so Utc?** she exdaimei^. ** It is nine o'clock. I have brought up some^ tea, will you take a cup ? How pale you look !" «
 
-Raskolnikoflf opened his eyes, shook himself, and recognized Nastasia. " Has the landlady sent me this tea ? " asked he, making a paint ul effort to sit up. .
+Raskolnikoflf opened his eyes, shook himself, and recognized
+Nastasia. " Has the landlady sent me this tea ? " asked he, making a paint ul effort to sit up. .
 
 “ Not much chance of that! ’* And the servant placed before him her own teapot, in which there was still some tea left, and laid two small lumps of brownish sugar on the table.
 
@@ -711,7 +761,8 @@ He looked at her rather strange!^', aVid was silent for a moment. “Yes, my for
 
 “ Holv should L know ? X gave thret kopecks dut of my own’pocket to the postman. I suppose 1 diet right ? ”
 
-“ Bring it, for the love of Heaven, bring it at once 1” cried Kaskolnikoff, in the greatest agitation. “Good Lord!" Jn another minute the letter was put into his hands. *ft was as he thought; it came from his mother, and bore the R-post¬
+“ Bring it, for the love of Heaven, bring it at once 1” cried
+Kaskolnikoff, in the greatest agitation. “Good Lord!" Jn another minute the letter was put into his hands. *ft was as he thought; it came from his mother, and bore the R-post¬
 
 mark. As he received it he turned pale. He had received no tidings from home for a long*'while; but it 4 vas something
 else that smote'him so suddenly. “ And novr, N|istab1a,*pray
@@ -740,14 +791,17 @@ If I had told you all, you would have thrown up everything and come to us, even 
 
 32 GRIME AND. PUNISHMENT.
 
-sum. It was a falsehood; but now I may tell you the truth, lha^you may know what God has done for us, and howr loving and %rue*hearted Doutiia is. Mr. Svidrigailcff began by be¬ having very rudely to her, constantly making sarcastic and insulting remaiks at table. But why should 1 dilate on painful details ^ich can only vex you uselessly, since it is all over now? Dounetchka was kindly treated by Marfa Petrovna, Svitlrigaiolfs w'ifc, and by the rest of the family, but she had a great deal to bear, especially when Mr. Svidrig^ilofif, who had acquired habit of drinking in the army, w'as under the influence of Bacchus. Had that but been all! But under his a[>parent rudeness and contempt the wretch concealed a passion for Dounia I *’
+sum. It was a falsehood; but now I may tell you the truth, lha^you may know what God has done for us, and howr loving and %rue*hearted Doutiia is. Mr. Svidrigailcff began by be¬ having very rudely to her, constantly making sarcastic and insulting remaiks at table. But why should 1 dilate on painful details ^ich can only vex you uselessly, since it is all over now? Dounetchka was kindly treated by Marfa Petrovna,
+Svitlrigaiolfs w'ifc, and by the rest of the family, but she had a great deal to bear, especially when Mr. Svidrig^ilofif, who had acquired habit of drinking in the army, w'as under the influence of Bacchus. Had that but been all! But under his a[>parent rudeness and contempt the wretch concealed a passion for Dounia I *’
 
 ^**'*At length he threw off the mhsk by making dishonourable« proposals, tr^'ing, by various promises, to seduce her, tfnd declaring liim'!elrpre[)ared to leave his house a;id family and take her to live in othe^ village or even country. You
 
-maiy imagine Dounia’s distress. It w’as not merely the pecuniar^' part of the business, to which 1 have abeady re¬ ferred, which prevented her from resigning ,her situation on the 'spot; she feared ^est she should arouse Marfa Petrovna’s suspicions, and thus introduce an element of discord into the household. The dihiouement^ however, came unawares. Maifa IVtrevna happened to surprise her husband in the garden entreating Dounia to Ay with him, ai;)d, misconstruing all, accused her of being the cause of Qve»'ytiiing. There was a dreadful scene, Marfa Petrovna even struck Dounia and refused to hear a word, reproaching her for a full hour.
+maiy imagine Dounia’s distress. It w’as not merely the pecuniar^' part of the business, to which 1 have abeady re¬ ferred, which prevented her from resigning ,her situation on the 'spot; she feared ^est she should arouse Marfa Petrovna’s suspicions, and thus introduce an element of discord into the household. The dihiouement^ however, came unawares. Maifa
+IVtrevna happened to surprise her husband in the garden entreating Dounia to Ay with him, ai;)d, misconstruing all, accused her of being the cause of Qve»'ytiiing. There was a dreadful scene, Marfa Petrovna even struck Dounia and refused to hear a word, reproaching her for a full hour.
 Finally, she ordered T^ounia to be immediately sent^back to me in a common peasant’s cart, in which were fluqg all her things, not padked, but ail of a heap. T!,*en there came on a pouring rain, and Dounia, thus insulted and shameH, bad to ride with a peasant tim whole seventeen versts in an uncovered cart. • f
 
-“Think now, what could I hafe written to you in^’%>ly to ' your letter received two months ago? I was quite in despair.
+“Think now, what could I hafe written to you in^’%>ly to
+' your letter received two months ago? I was quite in despair.
 
 I dart'd not tell you the facts, because you would have felt all this so much, and what cobid you have done ? * V would only have nrought*misfortune to you ^nd have hurt Dounia. Nor coutd I Ail my letters with trifles when ipy heart was fulDof grief. For a whole month the matte?was the talk of the town, and it reached such a pitch that it was impossible for Dounia
 
@@ -759,13 +813,15 @@ and myself to go to church without finding ourselves the object of coi^emptuous 
 
 , • “But, through God’s mercy, our affliction came to an •end.
 Mr. Svidriga'ilofT came to his senses and rcpent|^d, and, prob¬
-ably pitying Dounia, laid before Marfa Petfovna positive and documcntai%^roofs of her inno<ience. in a letter which Dounia, before the surprise in the garden, hadVound l;crself obliged to write and give to Mr. Svidrigailoff, in jvhich she declined pers&nal explanations add assignatipns. For this letter, Which on her departure remained in his hands,* reproached him most indignantly with the baseness of his behaviour towards Marfa I^truvna, setting forth that he was the father of a family, and how abomfliable it was on his part to insult an unhappy, defenceless girl. • •
+ably pitying Dounia, laid before Marfa Petfovna positive and documcntai%^roofs of her inno<ience. in a letter which Dounia, before the surprise in the garden, hadVound l;crself obliged to write and give to Mr. Svidrigailoff, in jvhich she declined pers&nal explanations add assignatipns. For this letter, Which on her departure remained in his hands,* reproached him most indignantly with the baseness of his behaviour towards Marfa
+I^truvna, setting forth that he was the father of a family, and how abomfliable it was on his part to insult an unhappy, defenceless girl. • •
 
 “ One word, dear *Kodia. This letter was so nobly and affectingly written tiiat f sobbed on reading it, but now I can readT it* witl^out tears. Besides this, in Donn*ia*s justification appeared at last the testimony of the* servants, who had st&n and h€!!ird much more^thaii Mr. Svidrigailoff supposed, as, indeed, is alw'sfys the case, Marfa Petrovna was perfectly astounded and horror-stricken, as she herself avowed to me, but was entirely convinced of Dounia’s inn.icence. Next day it was a Sunc^y. She came to the. church, and on her knee^ wit)\ tears, prayed to the Haly Virgin to give her strength to endure her trial and ftilfil her duty, 'i'hen oif she came*
 straight to us and related all, and, with bitter tears |nd in*
 humble pe^itftnee^ embraced Doi^iia and implored her forgivenesi. ^ •
 
-• “That very same evening, without the least delay, shf set out for all the houses *10 the town and bore te.stimony to Dounia’s innoccncy, speaking in most flattering terms of the
+• “That very same evening, without the least delay, shf set out for all the houses *10 the town and bore te.stimony to
+Dounia’s innoccncy, speaking in most flattering terms of the
 
 34
 
@@ -790,7 +846,8 @@ CRIME AND FyNISHMEN**.
 
 Petersburg, which will come about very shortly, not to judge him in haste or heat, as you arc in the. habit of doing people, if on making his acquaintance you do not altogether . fancy him. 1 say this, although i am sure he will make a favourable impression upon you. Besides, to know a man thoroughly, one must deal with him gradually and with circum¬ spection, so as not to be influenced by prejudice, which it may be very difficult afterwards to correct or eflace. Peter Petrovitch is, to all appearance, a man of great honour. On his flrst visit, he told us he was very conservative, but shared in many things, as he himself put it, the convictions of the rising generation ; and at tlie sSme time he was an enemy to all pre¬ judices. Much more he said, so that %oine miglit have called •hull vain, and fond of hearing himself talk; but this is haVjjlly a ficc. •
 
-“Indeed, I ^understood but very little of whit he said, bift Dounia explained to me that he^vas a jman of little cultivation, but intelligent, and, it seemed, kind-hearted. • You know 6ur liqle Dounia—so full of character, so prudent, patient, and magnanimous, although high-siJiritcd, as i well knriw from experience. Of course, neither on his sicle nor on hers is there any particular alTcction; but Dounia, besides being a sensible gi«I, is a noljle being, almost an angel. She would feel it htfr duty to make her husband happy, if he cared for her weMarc.
+“Indeed, I ^understood but very little of whit he said, bift
+Dounia explained to me that he^vas a jman of little cultivation, but intelligent, and, it seemed, kind-hearted. • You know 6ur liqle Dounia—so full of character, so prudent, patient, and magnanimous, although high-siJiritcd, as i well knriw from experience. Of course, neither on his sicle nor on hers is there any particular alTcction; but Dounia, besides being a sensible gi«I, is a noljle being, almost an angel. She would feel it htfr duty to make her husband happy, if he cared for her weMarc.
 We have no reason to question his intentions, although all has been done quickly; ^s^des, he, too, is very sensible, and can see tf^at his happiness wifl be be.st secured by that of his wife. As foraome dissimilarity in character, habits, and thoughts (which occurs in the happiest iinions),*Dounia said there was no needf to be disquieted on that score, as she relied on her¬ self, and could eiTdur^j much, provided he were otily’honourable and just. * At flrst we thought him rather disagreeable, but this may have arisen from his being an outspoken man, and that he is indeed. Wiien he visited us the •second time, on receiving* our consent, he admitted thaf it had always been his intention to marry some honest gifl without dowry, one who* had been • tried in the Are, because, as he explained,fa husband slioyld in/ no way be in^lelated to his wife—it Is much better for her to* regard him as her benefactor.^ *
 
 **I must add that.he expressed himself in terms somevthat more delicate than thostf 1 lAe. I have forgotten the exact words, and recollect only the sense; besides, he did not say
@@ -802,9 +859,11 @@ crlme and .punishment.
 this intentionally, it evidently only came out in the course of conversation; he endeavoured to correct himself and soften his speech; still, 1 thought him rather rude. T told Dounia so afterwards, and she said angrily, * Words are not deeds,* and that is quite true. Dounia did not sleep at all the night before decidingand, fancying I was asleep, she got up and paced up and down the room all night. At last she threw herself on her knees and prayed long and fervently before the Holy Image.
 In the morning she told me she had decided. ^
 
-** I have /old you that Peter Petrovitch is now on his way to St. Petersburg. His journey is of great importance, as he intends to establish himself there as 1 lawyer. He has been for a long time occupieH with lawsuits, and only a few days sinve gained a very important case, and it is indispensable that he should appear [before the Senate at St. Petersburg. He mfiy b*e very useful to you there, and Dounia and 1 jare confident you can now commence/iefinitlrly your future career under his protection. Oh <hat this were realized ! Such a result could only be /ittributed to the goodness of Gpd. Dounia dreams about it. We ventbre^ on sa)^ng a few words, on your behalf to I^eter Petrovitch. He answered cautiously, and said he
+** I have /old you that Peter Petrovitch is now on his way to
+St. Petersburg. His journey is of great importance, as he intends to establish himself there as 1 lawyer. He has been for a long time occupieH with lawsuits, and only a few days sinve gained a very important case, and it is indispensable that he should appear [before the Senate at St. Petersburg. He mfiy b*e very useful to you there, and Dounia and 1 jare confident you can now commence/iefinitlrly your future career under his protection. Oh <hat this were realized ! Such a result could only be /ittributed to the goodness of Gpd. Dounia dreams about it. We ventbre^ on sa)^ng a few words, on your behalf to I^eter Petrovitch. He answered cautiously, and said he
 
-certainly could not do without a secretary, and of course it would be l>etter to pay a relation than an outsider^ if only the formftr s'tiould prove himself equal to his duties (as if you were noH sure to !); but he expressed the dou^t that your University course would interfere with your atterjtion to his office. The subject then dropped, but Doutua thinks of nothing else^and .shp has been in a state of great excitement ahouUit, Huifding up the project that ultimately you may become his colleague and even his ])artner; the more so because you are studying for the law, I*agree with her, Rodia, and.fuHy share her hopes and plans, and see in them rfiuch probability, notwithstanding Peter Petrovitch’s obvious evasiveness (which is because he does not know you). • «
+certainly could not do without a secretary, and of course it would be l>etter to pay a relation than an outsider^ if only the formftr s'tiould prove himself equal to his duties (as if you were noH sure to !); but he expressed the dou^t that your University course would interfere with your atterjtion to his office. The subject then dropped, but Doutua thinks of nothing else^and .shp has been in a state of great excitement ahouUit, Huifding up the project that ultimately you may become his colleague and even his ])artner; the more so because you are studying for the law, I*agree with her, Rodia, and.fuHy share her hopes and plans, and see in them rfiuch probability, notwithstanding
+Peter Petrovitch’s obvious evasiveness (which is because he does not know you). • «
 
 “Dounia is quite confident sheVill attain all by heriklbence over her future husband At present we cannot talk with
 
@@ -820,20 +879,25 @@ he refuse Dounia such a trifle ?)» the more so as you yourself might lie his ri
 * It is necessary to examine every man personally to judge o(
 him.' He reserved his opinion of you until he had seen you.
 
-"Do you kpow, dear Rodia, this has nothing to do with Peter Pelrovitch, but my own individual, and, it may be, oldwomanish caprice—but it appears to me that 1 ^;hould do better if 1 lived alofic after their marriage, as now, and not with then). 1 am fully convinced ho will be kind enough to •<^frer for me to remain with ^ly daughter, though he hns*not doUte so as yet; but 1 shall refuse. 1 notice, in life tha t mothers-in lanj l are not appreciated by the hufibands. I do not wishTo be thie slightest inconvenience to any one. I want to maintain the fullest liberty for mysel/*, as long as 1 have <n) pi;nsion and such children as you and,Dounia. If possible, ] will settle near you liolh, Kodk. I reserve for the ^lose of my letter the pleasa it news that we sffall very shortly b* all together and embre^ce one another again, after neaily three
+"Do you kpow, dear Rodia, this has nothing to do with
+Peter Pelrovitch, but my own individual, and, it may be, oldwomanish caprice—but it appears to me that 1 ^;hould do better if 1 lived alofic after their marriage, as now, and not with then). 1 am fully convinced ho will be kind enough to •<^frer for me to remain with ^ly daughter, though he hns*not doUte so as yet; but 1 shall refuse. 1 notice, in life tha t mothers-in lanj l are not appreciated by the hufibands. I do not wishTo be thie slightest inconvenience to any one. I want to maintain the fullest liberty for mysel/*, as long as 1 have <n) pi;nsion and such children as you and,Dounia. If possible, ] will settle near you liolh, Kodk. I reserve for the ^lose of my letter the pleasa it news that we sffall very shortly b* all together and embre^ce one another again, after neaily three
 ytars’ separ|tion. It is quite certain that Dounia and 1 ari:
-going to St. Petersburg; when, I don’t exactly know, but, to all appearances, shorijy, and very shortly. AH depends uppn Peter Petrovitch, who^v^icn he has looked round a little, will send^us word. • He wished td hasten the wedding for several reasons) and even, if possible, to have it before Lent; but, it that is impossible, then soon after the feast of the Assumptidb.
+going to St. Petersburg; when, I don’t exactly know, but, to all appearances, shorijy, and very shortly. AH depends uppn
+Peter Petrovitch, who^v^icn he has looked round a little, will send^us word. • He wished td hasten the wedding for several reasons) and even, if possible, to have it before Lent; but, it that is impossible, then soon after the feast of the Assumptidb.
 Oh, witfi what rapture shall I pre.ss you to my heart 1
 
 " Dounia is wild vjith joy at meeting you, and «hid once, in joke, that for that alone she would marry Peter Petrovitch.
 She is indeed an angel. She adds nothing i:? writing now, but bids me tell y£>u she has much to sgy to you, but cannot take up pen to write you a few liiffes without upsetting herself. She sends you her best lovc^ and a thousand kisses. *An(i now, although we shall soon be seeing each other in a few days, 1 will send yqp,*all the same, some bioncy, as much as 1 can.
-As everybody has got to knqw that Dounia is lb marry Peter Petrovitch, my credit has increased. 1 am sure Athanasius Ivanovitch will advance tne as much as seventy-five roubles on the security of my pension, so that 1 shall be able to send you
+As everybody has got to knqw that Dounia is lb marry Peter
+Petrovitch, my credit has increased. 1 am sure Athanasius
+Ivanovitch will advance tne as much as seventy-five roubles on the security of my pension, so that 1 shall be able to send you
 
 38
 
 CRIME AND PUNISHMENT.
 
-twenty-five or even thirty roubles. I w.)uld send more, but I have to consider.our travelling expenses, and, although. Peter Petro*'itch was kind enough to undertake on his ow'n account the transport of our luggage, it is, nevertheless, necessary to reserve enough to pay our fare to St. Petersburg, where it would be impossible to arrive without something in our purse, pounia and 1 have calculated it all out nicely. 1 don't think it will come very expensive. From here to the railway station is exactly ninety versts, and we have arranged about a coach with a pea.sant whom we know, and then we will travel on thirdcla.ss. In fiict, 1 shall manage to send you not twenty-five but thirty roubles.
+twenty-five or even thirty roubles. I w.)uld send more, but I have to consider.our travelling expenses, and, although. Peter
+Petro*'itch was kind enough to undertake on his ow'n account the transport of our luggage, it is, nevertheless, necessary to reserve enough to pay our fare to St. Petersburg, where it would be impossible to arrive without something in our purse, pounia and 1 have calculated it all out nicely. 1 don't think it will come very expensive. From here to the railway station is exactly ninety versts, and we have arranged about a coach with a pea.sant whom we know, and then we will travel on thirdcla.ss. In fiict, 1 shall manage to send you not twenty-five but thirty roubles.
 
 “ But I must close, my two sheets arc filled, I have no more room. This is our story, in truth, there has been much to teli you^; and nojir, my dearest Rodia, 1 embrace you and look forward to our meeting .soon. I send you a mother’s ble.ssing.
 Love your si.ster Dounia, dear Rodia, love her as she loves you, and believe that,, she loves you infinitely more than her own life. She is an angel, and you, Rodia, are everything to us, our hope' and our trust. Be ooly happy yourself, and we shall be hr.ppy too. Do you pray to (lod, Rodia, as "you used to do, and believe in the mercy of the Creator and our Redeemer? 1 almost fear in my heart tliat the new epidemic of unbelief has attacked you; if so, 1 prayTolTy^u, Kodia. Rec^lect, dear, how, in your infancy and. during the life of your father, you lisped your prayers on your knees to me] How happy we all were then ! Good-bye, or better still, au revoiri 1 embrace you a thousand limes and with kisses without epcL—^I *am, yolirs, while life lasts,
@@ -860,7 +924,8 @@ What to do Ite had decided at once. “This marriage shall never take place whil
 “ It is plain enough,” he muttered^smiling,.and ntuliciously , Celebrating in advance the •success of his decision. ^ No, mother, no, Dounia, you cannot deceive me: and still tliey excuse themselves for not asking my advice and coming to*a decision witjj)but me. What capital excuses, and what a man of business this Poier Petrovit^h is, ^ho woqes at post-horse, nay aimost at railway, speed! No, pounia, I see and know all you aVe preparinif to say to«me, many things. Yes, and 1 know, too, whatVere your thoughts as you paced that rooni all night, and why you prayed before the Holy Image of our Lady qf Kazan, in my mother’s room. This was your (lolgotha!
 Well, so it'stands decided, does it, that Kuxodia Romapovna is pleased to take this business-like ^pd rational man, toget]ier with his fortune, thfs substantial well-to-do individual who practises in tv%o places iTnd ‘ shares the latest convictions of the risir^ genejyition’ (.so she writes), .and n/'/J^arr'kind, as Duunia herself said. Oh, the force of a])])ea]^nces!—on the strength of theift Dounia is going to marry this fellow! Marvellous! marvellous! * • •
 
-** Again, how curious my mother should write to me about 'the rising generation.’ Is it simply to give me an idea of his character, or jwith the remote objeqt of predisposing me in Mr.
+** Again, how curious my mother should write to me about
+'the rising generation.’ Is it simply to give me an idea of his character, or jwith the remote objeqt of predisposing me in Mr.
 Loqshin’s favour ? Oh, thei crafty one ! It would be well to clear up one point. Iloiw far were they candid with each other^ on that day and chat night, and how has it been since? Were all their discussions mere recitations, did they keep bac& their real thoughfs and never divulge them? Very likely it was partly 'SO. Apparently, from the letter, he showed himself rude to my* mother, and she went •straight to Dounia with her remarks, provoking her to retort angrily. Who would not feel maddened
 
 40 CRIME AND PUNISHMENT.
@@ -869,7 +934,8 @@ Loqshin’s favour ? Oh, thei crafty one ! It would be well to clear up one poin
 
 to see the whole thing so unquestioned? And why should moUier write: * Love Dounia, Rodia, for she loves yo^ more ihan<-her life ’ ? Has she no tricks ot conscience to torture her for consenting to sacrifice her daughter for her son? ‘You are our hope, our all! ’ Oh! mother, mother ! ”
 
-His anger boiled more and more, and had he come across Mr. Loo'rhin at that moment he would have killed him.
+His anger boiled more and more, and had he come across
+Mr. Loo'rhin at that moment he would have killed him.
 
 **This is the fact,” he continued, following the whirlwind of thouglit in his head, ** * One must approach a man gradually and cautiously to know him,’ but it is not difficult to make out Mr. Looshin. *He is a man of business and appears kind.'
 What great things, too! The luggag** he attends too, pays for the larger boxes. Is not that kind? And they, the mother and' bride, engage a peasant’s tilted cart. I used to go that way. Nothing, only ninety versts, ‘and afterw-ards we will havcl third class u thousand versts,’ and prudently too. You must cut your coat accordir^ to your cloth, "^nd )OU, Mr.
@@ -887,9 +953,11 @@ CRIME AND PUNISHMENT. 4*
 Mr. Looshin: ‘ He himself will offer, he will entreat' No doubt V And so it is with these idealists—it is always the tase.
 Up to the last they adorn the man with peacock'feathdts, to . the last they hold to the good, and, although they have a foreboding of the reverse of the medal, they put away their thoughts, and will shut out the reality with both hatids, until in the end the idealized man mocks and laughs at them and shows himself as he really is. 1 should like to know whether he is decorate^ ? Yes, I’ll bet he has the Anna in his buttonhole, and wears it at commercial dinners. Ferhz^s he may wear it at the wedding. The devil take him 1
 
-“ As to my mother, Gbd be with her 1 but Dounia, Dounia darling, 1 know you. You were nineteen years of age when •last 1 saw you. I knew yiur character then. My mdtjier wiltes, ‘ Dounia can endure much.’ I knew tlait two and a half years .igo^ and, if she could stand Mr. Svidrigailoff and all the results, no doubt she can ^dur^ much indeed, and now they imagine slie can endure even Mr. I^DOshin and his thdbry oC the superiority of wives raised from f)overty and made happy subjects of benefaction, which he divulged at the hmt inter* view. He made a blunder certainly, aflhough so precise* but it may scarcely have been a blunder, and that he aimed to make it cleay’ as soon ns possible. Bui Dounia mu.stKee what he is. And lo live with such a man! She would cat black bread and drink wat^r, and never •flinch, sooner than sell herself for comfort inr,orppatible with her moral liberty. Not for ^11 Schleswig-Holstein, not for Mr. ^Ixoshin! No, Dounia never was that sort of girl, and surely she cannot have
+“ As to my mother, Gbd be with her 1 but Dounia, Dounia darling, 1 know you. You were nineteen years of age when •last 1 saw you. I knew yiur character then. My mdtjier wiltes, ‘ Dounia can endure much.’ I knew tlait two and a half years .igo^ and, if she could stand Mr. Svidrigailoff and all the results, no doubt she can ^dur^ much indeed, and now they imagine slie can endure even Mr. I^DOshin and his thdbry oC the superiority of wives raised from f)overty and made happy subjects of benefaction, which he divulged at the hmt inter* view. He made a blunder certainly, aflhough so precise* but it may scarcely have been a blunder, and that he aimed to make it cleay’ as soon ns possible. Bui Dounia mu.stKee what he is. And lo live with such a man! She would cat black bread and drink wat^r, and never •flinch, sooner than sell herself for comfort inr,orppatible with her moral liberty. Not for ^11 Schleswig-Holstein, not for Mr. ^Ixoshin! No,
+Dounia never was that sort of girl, and surely she cannot have
 change(|. True, it may be said, it isr hard to live with the
-Svidrigailoffs. It is hard to go from place to place as governess all one’s life for twp hundred roubles, but, ifll (he same, 1 know my*sister would sooner go as a planter’s slave or to a Livonian German than injure her soul and her moral feeling by a connection• with a roan*with whom she had nothing in common, and whom she couM not esteem. Never^ never, for her individual advantaged! Were Mr. Looshin made of pure * gold or diamonds, she would never consent to become bi^ legal' concubine. /Tben why does she cohsent?
+Svidrigailoffs. It is hard to go from place to place as governess all one’s life for twp hundred roubles, but, ifll (he same, 1 know my*sister would sooner go as a planter’s slave or to a
+Livonian German than injure her soul and her moral feeling by a connection• with a roan*with whom she had nothing in common, and whom she couM not esteem. Never^ never, for her individual advantaged! Were Mr. Looshin made of pure * gold or diamonds, she would never consent to become bi^ legal' concubine. /Tben why does she cohsent?
 
 *' What trickery is there ? , Where is the clucff The thing is*clear. For herself, for her comfort, even to save her 4ifc, she would never sell hferself but for another. Yes, for a beloved and adored one she would. This is the whole secret
 
@@ -897,7 +965,9 @@ Svidrigailoffs. It is hard to go from place to place as governess all one’s li
 
 ORIME AND.PUNISHMENT.
 
-For a brother, for a mother, she would sacrifice all. Oh, then we yield up moral feeling, liberty, peace of mind, and bring everything into the market; we can even give up life—if it only makes these beloved beings happy! But that is not all— we must even invent our own casuistry and borrow it from the Jesuits ifmecessary, and for a time persuade ourselves that it is necessary, really and absolutely needful, in a good cause ! So it is, and as clear as day 1 Clear as day that Kodia Komanovitch Raskolnikoff is the hidden spring and priu^p object in all this. And^why should I object to all that is arranged for me— to keep me at the University, then to become Looshin’s partner, and ultimately secure his busfnes^ and become at last a rich man, honoured fcsteemed. and even die a celebrated map? As to my mother; 'There is Rodia, precious Rodia", Rodia my first born ! Who would not sacrifice a daughter fbr sfich a first*borft ?
+For a brother, for a mother, she would sacrifice all. Oh, then we yield up moral feeling, liberty, peace of mind, and bring everything into the market; we can even give up life—if it only makes these beloved beings happy! But that is not all— we must even invent our own casuistry and borrow it from the
+Jesuits ifmecessary, and for a time persuade ourselves that it is necessary, really and absolutely needful, in a good cause ! So it is, and as clear as day 1 Clear as day that Kodia Komanovitch Raskolnikoff is the hidden spring and priu^p object in all this. And^why should I object to all that is arranged for me— to keep me at the University, then to become Looshin’s partner, and ultimately secure his busfnes^ and become at last a rich man, honoured fcsteemed. and even die a celebrated map? As to my mother; 'There is Rodia, precious Rodia",
+Rodia my first born ! Who would not sacrifice a daughter fbr sfich a first*borft ?
 
 “ Oh, dear and unjusf heai^s, who in such a plight would shilb even the* fate of a Sonia I Have you thoroughly mea'^iired the sacrifice?' Truly? Have you strength for it?
 Do you “know, Dor 4 nia, that Sonia’s fate is no, more degrading than” yours with Mr. l!ooshin ? ‘ Of course there can be no
@@ -917,7 +987,9 @@ must be done at once; don't you realize this ? What are you
 
 CRIME AND PUNISHMENT. 43
 
-going to do? All they can do i> to get an advance on their hundred-rouble pension, or frona the Svidrigailofis. How can I protect them from these Svidrigai'iofis, from Athanasius Ivanovitch Vakrouchin? Before 1 can do this, my mother will have had time to grow blind from knitting, and perhaps starve, and my sister—imagine what may becomeb of her!
+going to do? All they can do i> to get an advance on their hundred-rouble pension, or frona the Svidrigailofis. How can
+I protect them from these Svidrigai'iofis, from Athanasius
+Ivanovitch Vakrouchin? Before 1 can do this, my mother will have had time to grow blind from knitting, and perhaps starve, and my sister—imagine what may becomeb of her!
 Do you realize all this ? "
 
 So he excited and tormented himself, though with a certain sense of enjoyment These questions were not new or improvised, bift old and sore ones, and they had long worried him. All this present anguish had been engenddVed in him long ago, and it was*riptned and concentrated in the form of a terrible question which held his heart and reason, and cried • ifresistibly for solution, and rtow his mother’s letter came upon him like a ihunder-clap. It was plain, now was,not the trme to grieve, to be passive and reason on unanswerable questions, hut by all n^ans to do someth^g, and at once and quickly.
@@ -970,7 +1042,8 @@ What is this ? Who are you ? ” gruffly, turning to Raskolnikoff, and noticing 
 
 I am a student; Raskolnikoff is my name; you c\n easily ascertain tlwt,” and lufning to the gentleman, " and you too, sir, if you like. Come here, I will show*you.” And, catching tbe*officer by the hand, he dragged him to the bench,
 
-“See, there, quite drunk f Just come on the,boulevard^ Who knows what she is ? Yet she hardly edn “be what she * appears. It ia more likely she^^^ias been made drunk, or drugged, .and then turned out into the street. , lx)ok at her.
+“See, there, quite drunk f Just come on the,boulevard^
+Who knows what she is ? Yet she hardly edn “be what she * appears. It ia more likely she^^^ias been made drunk, or drugged, .and then turned out into the street. , lx)ok at her.
 
 It is plain:* and now look here. This coxcomb, whom 1 would have struck^ doiln, is unknown to me,«and it is tlfe first time I have seen him but he noticed hbr, followed her, the poor helpless one! He saw her condition, and would have seized her for Jiis owm purposes. This is certain, believe me.
 
@@ -1050,11 +1123,14 @@ I "
 
 him. His appearance arrested attention: he was ill-shaven and black-haired.
 
-Sometimes he was very turbulent«'and was reputed a perfect Hercules. He could drink to excess, but he could also abstain.
+Sometimes he was very turbulent«'and was reputed a perfect
+Hercules. He could drink to excess, but he could also abstain.
 It was noticed that no failure* affected him, nor did circOws'tances alter his joviality. He could have lodged on a roof or ‘‘endured protracted cold and hunger without losing his spirits.
 He was very poor and earned his own obtaining the
 
-necessary means by some sort of work; and he had a number of resources. Once during a whole winter he kept his roon. unhealed, and was fond of«decIaring faat he preferred it, as the cold made him* sleep better. At this present time he found himself obliged to discontinue his studies at the University for lack of means, though he hoped it would .not be.for long, and he was making every efibrl to improve his situation. Raskolnikoff had not been near him for four months, and Razoumikhin did not even know his friend’s *whcreahoiit.s. Some time ago, af)Out a couple of months since, they had met, but RaskolnikofT crossed, the stf-eet to 'avoid him; so RazoiMiiikhin also took no notice of him, as he saw his friend did not wish it. *
+necessary means by some sort of work; and he had a number of resources. Once during a whole winter he kept his roon. unhealed, and was fond of«decIaring faat he preferred it, as the cold made him* sleep better. At this present time he found himself obliged to discontinue his studies at the
+University for lack of means, though he hoped it would .not be.for long, and he was making every efibrl to improve his situation. Raskolnikoff had not been near him for four months, and Razoumikhin did not even know his friend’s *whcreahoiit.s. Some time ago, af)Out a couple of months since, they had met, but RaskolnikofT crossed, the stf-eet to
+'avoid him; so RazoiMiiikhin also took no notice of him, as he saw his friend did not wish it. *
 
 CHAPTER V.
 
@@ -1070,7 +1146,8 @@ The question why he thought of seeing Razoumikhin troubled him more than he admi
 
 “ What 1 is it possible that 1 am resting all my hopes on a Razoumikhin?*’ he asked himself in astonishrnem. He thought and rubl:>ed his forehead; then, after a time, a strange idea came into his head. “ Yes,” he said, suddenly and drmiy, and in a^tone of final resolution, “ I will go to him— that is certain—but not now. 1 will go to Razouirykhin the day after ikaf^ wiien that has become certain, and all com¬ mences anew.” He roused himself. “ After that^* he mutlere^ quitting the bench. **Ah! if it hajipens. Will it really ewSr?” ' * ,
 
-He left the place and thought of turning back, but the idea of going home^ was exceedingly repugnant to Kim—there, in* that den of his, where that haj^ had,its birth more than a month apo! He went heedlessly on. A shiver ran through him^ and he turned cold from these evil thoughts. He made a desperate ed'ort ^o interest himstsif in the si/rrounding !>bjects and find distraction in the passers-by, but he soon fell bdek upon himself, and when, again shuddering, he raised his head and looked aj^ound, he neither knew wliat he had been thinking of nor where he was. In s'Uch a btate he had gone all over Vassilevsky Ostroff, crowed the Little tNeva, and was now on the island. The vcrdut;e ^nd the freshness at first pleased his weary eyes, habituated to town*dust, lime, and m^assive houses.
+He left the place and thought of turning back, but the idea of going home^ was exceedingly repugnant to Kim—there, in* that den of his, where that haj^ had,its birth more than a month apo! He went heedlessly on. A shiver ran through him^ and he turned cold from these evil thoughts. He made a desperate ed'ort ^o interest himstsif in the si/rrounding !>bjects and find distraction in the passers-by, but he soon fell bdek upon himself, and when, again shuddering, he raised his head and looked aj^ound, he neither knew wliat he had been thinking of nor where he was. In s'Uch a btate he had gone all over
+Vassilevsky Ostroff, crowed the Little tNeva, and was now on the island. The vcrdut;e ^nd the freshness at first pleased his weary eyes, habituated to town*dust, lime, and m^assive houses.
 Here were naoffensive exhalations or drinking-shops, but thes<^ new and agreeable feelings soon passed'away and gave place to a morbid irritability. Now and then he would stop before something attractive jn the green villas, and look over the fences upoh the balconies and tersaces, and the gaily-dressed ladies and children running about the gardens. The flowers particularly interested him, and he looked at them long.
 Splendid carriages were also p&ssing, and ladies and gentlemen on horseback. He glandbd at these with curious eyes and forgot them before they were out of sight. ,
 
@@ -1081,7 +1158,10 @@ Once he stqjiped, and began to c5unt his money, which he found amounted to about
 money, and, a cook-shop at that moment catching his eye, he recollected that he was hungry. Entering the place, a«>kind of catidg-house, he drank a glass of brandy and took a cake, which latter he finished eating in the streets. As he had not. tasted brandy for a very long time, it soon began to have an etfecL u{fon him, although he had only taken one glass. His limbs grew heavy, and he commenced to fed very drowsy.
 He made for home, but, on reaching Petrovsky Island, he had to stop from sheer feebleness. He left the roqd, turned aside where thefe were some bushes, sank upon the grass, and was soon sound asleep.
 
-fDreams appear much more prominent and clear when' the I dreamer is in an unheafithy state—they have an extraordinary "semblance of reality.) Most 'monstrous pictures are put together, but all the circumstances are so subtly interwoven, the details so artistically harmonious in every pinute respect, yas to defy human imi/ationj^ be the artist a Pooshkin or a 'rdurgencir. Such morbid dreams are always recollected for very lopg, and produce- strong impressions on the jiisordered and already excited organs of'the dreamer. ,
+fDreams appear much more prominent and clear when' the
+I dreamer is in an unheafithy state—they have an extraordinary
+"semblance of reality.) Most 'monstrous pictures are put together, but all the circumstances are so subtly interwoven, the details so artistically harmonious in every pinute respect, yas to defy human imi/ationj^ be the artist a Pooshkin or a
+'rdurgencir. Such morbid dreams are always recollected for very lopg, and produce- strong impressions on the jiisordered and already excited organs of'the dreamer. ,
 
 Rriskolnikoff had a .strange dream. His childhood came back to him; he was once more in his native town. He was seven years of age, was walking with his father in^the suburbs.
 The'day was hot and stifling. The town stood revealed before hfm on a plain, whilst •beyond, far aw'^y against the horizon, appeared a dark wood. At some, paces Irom the nearest gardens of the .town there was a ^caback, or tavewi, a large place \vhich always produced a disagreeable impresisioii, and even dread, on him as he uA:d to go by with his father. A crowd of people seemed always gathered there; they used to bawl, cur.se, and sfng, and at times fight .amongst themselves; whilst, in the vicinity, drunken and suspicious ^characters abounded. On meeting any of these, he would run up to his father, seize his hand, and begin to tremble V 4 )lently, Near the cabackg a path, covered w'ith hlack dust, crossed th^£eld; and further on, about three hundred ^oes to the right of the town^ was the cemetery. In the middle of the latter stood the little stone church, wilh its green dome, viated
@@ -1107,7 +1187,8 @@ fully prepared *^to flog the mare| *
 
 5> fCRlME AND PUNISHMENT.
 
-They began to clamber into the wagon, amidst laughter and jests. Six got in, and there was room for more. .Amongst them was a stout red-faced woman, whom they placed in a corner. She was clad in red fust).ia, with a braided head¬ dress, and sat cracking nuts and laughing. All the crowd iuiigiied with relish at the idea of seeing the old mare trot under sui h a burden. Two fellows with whips stood ready to assist M'.kolka. I'hc mare drew with all her might, but, lar from a trot, she barely succeeded in moving her load one inch, and simply sjirawled her feet about. She snorted and winced under the blows from three w'hips, falling rapidly upon her.
+They began to clamber into the wagon, amidst laughter and jests. Six got in, and there was room for more. .Amongst them was a stout red-faced woman, whom they placed in a corner. She was clad in red fust).ia, with a braided head¬ dress, and sat cracking nuts and laughing. All the crowd iuiigiied with relish at the idea of seeing the old mare trot under sui h a burden. Two fellows with whips stood ready to assist
+M'.kolka. I'hc mare drew with all her might, but, lar from a trot, she barely succeeded in moving her load one inch, and simply sjirawled her feet about. She snorted and winced under the blows from three w'hips, falling rapidly upon her.
 The laughter in the wagon and from the crowd redoubled, and served to arouse Mik^iilka’s anger, and his whip rained blow upon blow on the back of the unfortunate beast. ' .
 
 “Keep cuiet, still, still! ” cried he, “I'll make her go,” and
@@ -1186,7 +1267,8 @@ The poor boy thought not of himself, and made his way through the crowd to the d
 
 “ They are drunk ; it is not opr affair. Let us go.” He took his fathers hand, but his throat began to choke, and he« •l/uggled for brpath. He shouted out and awoice.
 
-He was coveied with perspiration, and even ,his head was wet, and he arose breathless'*and in great terr<5r. “Thank Hod! it was only a dream,” he said, and he i-at down again under a ^ree to recover himself. “ J5ut w[iat is all thi^? I am in a fever. What an ugly dream !" His limbs lelt di.sjointed, and his mind was in daikness and confusion. He placed his elbows on his knees and held his head with his hands.
+He was coveied with perspiration, and even ,his head was wet, and he arose breathless'*and in great terr<5r. “Thank
+Hod! it was only a dream,” he said, and he i-at down again under a ^ree to recover himself. “ J5ut w[iat is all thi^? I am in a fever. What an ugly dream !" His limbs lelt di.sjointed, and his mind was in daikness and confusion. He placed his elbows on his knees and held his head with his hands.
 
 “ God! Am I to stand beating in her skull witl; a hatchet or something, wade in warm blood, break open the lock and ro6 and tremble, blood flowing all arou^:ld, and hide myself, with the hatchet? O God! is this indeed possible, and must it be?” He trembled like a leaf as he said tins.* ^
 
@@ -1229,9 +1311,11 @@ Vou o*ught to decide yourself, Elizabeth Ivanovna,” said the man. “Come to-m
 
 “'lo-morrow?” said Elizabeth slowly, as if undecided.
 
-“ She is frightened of Alena Ivanovna,” crie^ the wife, a brisk little«womun. “You are like a little child, Elizabeth Ivanovna, and she's not your own sister, but a step-sister. She has too much her own way.’’ • *
+“ She is frightened of Alena Ivanovna,” crie^ the wife, a brisk little«womun. “You are like a little child, Elizabeth
+Ivanovna, and she's not your own sister, but a step-sister. She has too much her own way.’’ • *
 
-“You say noihini^lo Alena Ivanovna,” interrupted the man, “and come without asking, thafs the way to do it, and yoift-< sister can manage Jierself. ’
+“You say noihini^lo Alena Ivanovna,” interrupted the man,
+“and come without asking, thafs the way to do it, and yoift-< sister can manage Jierself. ’
 
 “ When shall 1 come ? ” ^
 
@@ -1254,7 +1338,8 @@ They i»rere anxious, therefore, to meet with a dealer in (Ast-off clothes, and 
 She was a woman of few words and very shy ancf reserved.
 But Raskulnikoff was very superstitious, and traces of this remained in him long after. In all the wants of this period ot his life he w:\^ ever ready to detect something mysterious, and attribute every circumstance to the presence nf soqje j'articular influence upon his tjc.ainy.
 
-The previous winter, A fellow-student, I’okorefi’ by name, on leaving for Charkoff, had happened td communicate to him ?n •conversation the address of .\ler.a Ivanovitch, in case he sfiould ever require to pawn anything. For a lopg^tmic he did not use it, as he yas giving lessons, and managed somehow to get along, but she weeks before thi^ tim^ he had recollected the address. He had two things fit to pawn—art old silver watrli, formerly, his father’^; and a small gold ring with ^iree red Stones, a souvenir from his lister <jn R:aving home. He decided on geltiir'; lid of the latter, and went to the old woman’s. At the first glance, and knowing nothing ifihalever of her personally, she inspired him with an una< countable loathing He took her two notes, and on leaving went tnio a poor iniklir, or resigurant, and ordered some tea. He‘sat down musing, and sti^u^e th.oiights flitted across his mind and bec^e batched in his brain.* Close by, at another tabic, were seated a student, whom he did not know, and a young officer.
+The previous winter, A fellow-student, I’okorefi’ by name, on leaving for Charkoff, had happened td communicate to him ?n •conversation the address of .\ler.a Ivanovitch, in case he sfiould ever require to pawn anything. For a lopg^tmic he did not use it, as he yas giving lessons, and managed somehow to get along, but she weeks before thi^ tim^ he had recollected the address. He had two things fit to pawn—art old silver watrli, formerly, his father’^; and a small gold ring with ^iree red
+Stones, a souvenir from his lister <jn R:aving home. He decided on geltiir'; lid of the latter, and went to the old woman’s. At the first glance, and knowing nothing ifihalever of her personally, she inspired him with an una< countable loathing He took her two notes, and on leaving went tnio a poor iniklir, or resigurant, and ordered some tea. He‘sat down musing, and sti^u^e th.oiights flitted across his mind and bec^e batched in his brain.* Close by, at another tabic, were seated a student, whom he did not know, and a young officer.
 They l^d been [ilaying billiards, and tvere now diinking tea.
 Suddenly Kaskolnikolf heard the student give the oflicer the address of Alena Ivanovna, the widow of a pfofessor, as one who IenL*money on ftk<lges. This alone struck iiaskohiikoff as very peculiar. They were talking of the same person he had just been to*see. No doubt it was pure chance, l>ut, at the moment he was struggling against an impression hjj could not overcome, this stranger’sVords came and gave extra force to it."
 The student went on talking, and began to give his companion* some .'tccouQt of Alena Ivanovna.
@@ -1263,11 +1348,14 @@ The student went on talking, and began to give his companion* some .'tccouQt of 
 
 58 CRIWJE AND PUNISHMENT.
 
-fellows—but such an old hag! ” And he went on explaining that ^e was grasping, evil, and capricious, held articles«as forfeited*if one day behind the time; she advanced no more than a quarter of the value on anything, and charged 6ve and even six per cent, interest per month, and so on. She had a sister, Elizabeth* who lived with her, and Alena Ivanovna ill-treated her and kepi her in perfect subjugation like a child, although the latter was almost a giantess and the former considerably under-sized. ^
+fellows—but such an old hag! ” And he went on explaining that ^e was grasping, evil, and capricious, held articles«as forfeited*if one day behind the time; she advanced no more than a quarter of the value on anything, and charged 6ve and even six per cent, interest per month, and so on. She had a sister,
+Elizabeth* who lived with her, and Alena Ivanovna ill-treated her and kepi her in perfect subjugation like a child, although the latter was almost a giantess and the former considerably under-sized. ^
 
 “ It's quite phenomena!!" he exclaimed, and burst out laughing.
 
-The conver.sation then turned upon ^Elizabeth. The student spoke of her with evideht pleasure and still laughing. The officer listened to his friend with considerable interest, anb* begged him t<f send him Elizabeth to mend his clothes; and Raskolnikuff did not miss a word, and thus learned all. She was younger than Alena /vanuV^a, and only her half-sister, and w.as about thirty-five years of age. She worked day and night for the ojd woman—cooked, washed, and slaved for her, besides doing sewing for sai'e and goitiA out charing *, ^nd she gave up all her earnings to her sister. She durst not accept any work or take any order without /‘lena Ivanovna’s permi^'.sion. The latter, it was known, i)ad made a will, according to whicli Elizabeth got nothing beyond the sticks of furniture: her
+The conver.sation then turned upon ^Elizabeth. The student spoke of her with evideht pleasure and still laughing. The officer listened to his friend with considerable interest, anb* begged him t<f send him Elizabeth to mend his clothes; and
+Raskolnikuff did not miss a word, and thus learned all. She was younger than Alena /vanuV^a, and only her half-sister, and w.as about thirty-five years of age. She worked day and night for the ojd woman—cooked, washed, and slaved for her, besides doing sewing for sai'e and goitiA out charing *, ^nd she gave up all her earnings to her sister. She durst not accept any work or take any order without /‘lena Ivanovna’s permi^'.sion. The latter, it was known, i)ad made a will, according to whicli
+Elizabeth got nothing beyond the sticks of furniture: her
 
 mcxney was all left to a monastery in th^ Province of N-
 
@@ -1300,7 +1388,8 @@ of a flea, a lieetle, nay, not even that, for she is pernic iousi She preys on o
 
 “ Ccitainly •she does nof deserve to live,” observed the officer, “but nature-”
 
-“ Ahj my friend, nature has to be governed and guided, or we should be drowned in prejudices. Without it there would never be one great man. They say‘duty is con.science.' Now I have nothing to say against duty and conscience, hut let us see, how do w'e understand them ? Let me put another queslion to you. J_.isten.” •
+“ Ahj my friend, nature has to be governed and guided, or we should be drowned in prejudices. Without it there would never be one great man. They say‘duty is con.science.' Now
+I have nothing to say against duty and conscience, hut let us see, how do w'e understand them ? Let me put another queslion to you. J_.isten.” •
 
 “Stop a minute, I will giv^ you one."
 
@@ -1345,10 +1434,12 @@ CRIME AND ]eUNISHMEIfT. 6i
 
 “By-and-by,” answered he feebly. “Go away!” and he motioned her off. She remained a moment longei*, watching him with an air of pity, and then left the room.
 
-After a few minutes he raised his eyes, gave a long look at the tea ^d soup, and then began to eat. He swallowed three or four spoonfuls without the least appetite—almost mechanically. His head felt better. When he had finished his light repast, he agath lay down on the couch, but he could pot sleep and remained motionles.s,* flat on his stomach, his ’ face buried in the pillow. iTis reverie kept conjuring up strange scenes. At one time he was in Africa, in Egypt,on some oasis, where palms^were dotted about. The c.T,ravjins were at rdst, the camels*lay quietly, and J^ie travellers were eating their evening meal. 'I'hey drank water direct from the stream which ran mugiiuring clos^ by. How refreshing was the marvellously Blue water, and how beautifully clear it looked as it* ran over many-coloured stones and mingled witfi the golden spangles of the sandy bottom ! All at once he clearly heard the hour chiming. .He shuddered, raised his head, looked at the window to calculate the time, lie came to himself immediateJy, and jumped up, and, goipg on tiptoe, sikently opened the door«nd stood listening on th^ Ijinding. His heart beat violently. J3ul not^a sound •came from th^ staircase. It seemed as though the house was wrap])ed in sleep. He could not understand how hp had been aolc to sleep away the time as he had done, whilst nothing w'as prepared for the enterprise. And yet it was, perhaps^ six o'clock that had just struck. • •
+After a few minutes he raised his eyes, gave a long look at the tea ^d soup, and then began to eat. He swallowed three or four spoonfuls without the least appetite—almost mechanically. His head felt better. When he had finished his light repast, he agath lay down on the couch, but he could pot sleep and remained motionles.s,* flat on his stomach, his ’ face buried in the pillow. iTis reverie kept conjuring up strange scenes. At one time he was in Africa, in Egypt,on some oasis, where palms^were dotted about. The c.T,ravjins were at rdst, the camels*lay quietly, and J^ie travellers were eating their evening meal. 'I'hey drank water direct from the stream which ran mugiiuring clos^ by. How refreshing was the marvellously
+Blue water, and how beautifully clear it looked as it* ran over many-coloured stones and mingled witfi the golden spangles of the sandy bottom ! All at once he clearly heard the hour chiming. .He shuddered, raised his head, looked at the window to calculate the time, lie came to himself immediateJy, and jumped up, and, goipg on tiptoe, sikently opened the door«nd stood listening on th^ Ijinding. His heart beat violently. J3ul not^a sound •came from th^ staircase. It seemed as though the house was wrap])ed in sleep. He could not understand how hp had been aolc to sleep away the time as he had done, whilst nothing w'as prepared for the enterprise. And yet it was, perhaps^ six o'clock that had just struck. • •
 
 Then, he became excited as he felt what there was to be done, and he endeavoured with all his might to keep his thoughts from wandering and conoentrate his mind on his task.
-AH the time his heart thuri^ped and beat until he could hardly draw breath. In the first place it was necessary to make a loop and fasten to his coat. He went to his pillow agd took from amongst the linen he kept ^here an old and dirty shirt and tore part of it into stf ips. He then fastened a couple of "these together, and, taking off his coat—a stout cotton summer* one—began to sew thfi loop inside, under the left arm. His hands shook violently, but he accomplished his task satis
+AH the time his heart thuri^ped and beat until he could hardly draw breath. In the first place it was necessary to make a loop and fasten to his coat. He went to his pillow agd took from amongst the linen he kept ^here an old and dirty shirt and tore part of it into stf ips. He then fastened a couple of
+"these together, and, taking off his coat—a stout cotton summer* one—began to sew thfi loop inside, under the left arm. His hands shook violently, but he accomplished his task satis
 
 6a CRIME AND PUNISHMENT.
 
@@ -1367,14 +1458,16 @@ CRIME AND PUNISHMENir. 63
 
 • •
 
-probably have renounced his design on the instant, as some¬ thing absurd, monstrous, and impossible. But iliere were still a host of matters to arrange, of problems to solve, As to procuring the hatchet, this trifle did not trouble Raskolnikoft in the least, for nothing was easier. As a matter of fact Nastasia was scarcely ever at home, c.spccially ol an evening.
+probably have renounced his design on the instant, as some¬ thing absurd, monstrous, and impossible. But iliere were still a host of matters to arrange, of problems to solve, As to procuring the hatchet, this trifle did not trouble Raskolnikoft in the least, for nothing was easier. As a matter of fact
+Nastasia was scarcely ever at home, c.spccially ol an evening.
 She was constantly nut gossiping with frie nds or tradespeople, and that was the reason of her mistress’s constant complaints.
 When the tijgie came, all he would have to do would be to quietly enter the kitchen and take the hatchet, and then to replace it an liour afterwards -.vhen ail was o\ er. flat perhaps this would not be a^ea:^ as he fancied. “Suppo?e," said the young man to himself, **that wiien, m an hour’s time, 1 come •to replace the hatchet, NastJftia .should have come in. ^^ow,
 in that case, I could naturally not enter the kilc;|ien until she
 had gone oi^t .again. But supposing durtnyf tins time she notices the«!»scnce of the hatcliet, she will grumble, perhaps kick up a shindy, and that will serv*e to de/^o ince me, or at least might do so !”
 
 But these weje in^^re details, which he did not c.'ir<?to thiib,. about; U-sides, he had no time to do 1 ^. He iiao to come to a decision about the thing itself; when he had done so it would be quite lime enough to consider the accessory part of it.
-This last condition, the most essential of all, seemed tp him impossible to realize. For instanctf, he could not imagine that, at a given monn^n^ he would cease to think, would rise up gnd go straightway therft. Even in his recent rekearsfil (that is to say the visit he liad paid to the old woman’s in order to definitely feel hi.s ground), he had been far Irom rehearsfhg seriously. An actor without conviction, he had been unable to sustain his parl^ and had hastened away* indignant with himself. * Yet, from the moral point of view, Raskolnikoff had reason to consider the question solved, ills keen rasuistry had disposed^ of all objections, bnj when he no longer found them within, he sought itt them without. Impelled, ap¬ parently, by some blind, irresistible, supernatural force, he; groped for something to which he might cling. The un-v expected incidents of the preceding evening were vrorking upon him half mechanicaHy, just as a man wh# has allowed a flap of his coat to catch on the cog of a wheel soon find.s him- • self hopelessly entangled in the machinery. The first question on which he dw'elt was one that had often passed his mind
+This last condition, the most essential of all, seemed tp him impossible to realize. For instanctf, he could not imagine that, at a given monn^n^ he would cease to think, would rise up gnd go straightway therft. Even in his recent rekearsfil
+(that is to say the visit he liad paid to the old woman’s in order to definitely feel hi.s ground), he had been far Irom rehearsfhg seriously. An actor without conviction, he had been unable to sustain his parl^ and had hastened away* indignant with himself. * Yet, from the moral point of view, Raskolnikoff had reason to consider the question solved, ills keen rasuistry had disposed^ of all objections, bnj when he no longer found them within, he sought itt them without. Impelled, ap¬ parently, by some blind, irresistible, supernatural force, he; groped for something to which he might cling. The un-v expected incidents of the preceding evening were vrorking upon him half mechanicaHy, just as a man wh# has allowed a flap of his coat to catch on the cog of a wheel soon find.s him- • self hopelessly entangled in the machinery. The first question on which he dw'elt was one that had often passed his mind
 
 64 QIIME AND PUNISHMENT.
 
@@ -1388,7 +1481,8 @@ By,degrees, he arrived at several singular conclusions. He argued that this was 
 Still he did not«et to work. He believed less than ever i*: the ultimate persistence of his resolution, and when the * lock struck sc\cn lie started as if awaking fiom a dream.
 
 Before he had got to the, bottom or the stairr|ise, a trifling
-circumstance came and ujrset all his plans. On reach'^ his landlady’s landing, he found the kitdien-door wide open, as usual, and he peeped in, in order to make sure that, in the absence of N.istasia, her mkstress w'as not there, and that the doors of the other rooms were closed. But great was his 'annoyance to find Nastasia there Rerself, engaged in hanging clothes on a line. Perceiving the young man, she stopped and turned to him inquiringly. He averted his eyes arid went away
+circumstance came and ujrset all his plans. On reach'^ his landlady’s landing, he found the kitdien-door wide open, as usual, and he peeped in, in order to make sure that, in the absence of N.istasia, her mkstress w'as not there, and that the doors of the other rooms were closed. But great was his
+'annoyance to find Nastasia there Rerself, engaged in hanging clothes on a line. Perceiving the young man, she stopped and turned to him inquiringly. He averted his eyes arid went away
 
 CRIME AND PUNISHMENT. 65
 
@@ -1396,8 +1490,10 @@ without remark. But the affair was done for. There was no hatchft, he was frustr
 Suddenly he^tartcd—something in the dark room attracted his eye. He looked quietly around. No one was* near. He descended the lwo*steps on tiptoe, and called for the porter.
 There was no replv, and he riished*headlong to the hatchet • fit was a hatchet), secured it where it lay among some Wood, and hurriedly fastened it to the loop as he ma^e his way out into the street. No one saw him! “'merit’s more of the devil in thi%!han my desigr),” he said smiling to himself. The occurrence gave him fresh courage. *
 
-He went away quietly in order not to excite any suspicion, itiid walked along tfte .street with his eyes stiicliousljf fixed on the ground, avoiding the faces of the pissers-by. Suddenly he recollected his hat. “ Oood heavens ! Ihf; day before yester-(jay I had money, and not to have thought of that! I could so easily hdve boiiLdit a cap!” and he began cursing himself.
-Glancing casually in a .s'nop, he sa\^' it was ten minutes past seven. He had yet a*lotig way to go, as he was making a circuit, not wishing to walk cfir&t to the house. He kept off, as much as We was able, all thought ol his mission, and on the W'ay reilecied upon possible impro\ementsi of the public grouirtis, upon the desirability of fountains, and why people lived where there vrere neither parks nor fountains, but only mud, lime, and bricks, emitting* horrible exhalations and every conceivable foulness. This retsinded him of his own walks about the Cyennaza, and he came to himself.^
+He went away quietly in order not to excite any suspicion, itiid walked along tfte .street with his eyes stiicliousljf fixed on the ground, avoiding the faces of the pissers-by. Suddenly he recollected his hat. “ Oood heavens ! Ihf; day before yester-
+(jay I had money, and not to have thought of that! I could so easily hdve boiiLdit a cap!” and he began cursing himself.
+Glancing casually in a .s'nop, he sa\^' it was ten minutes past seven. He had yet a*lotig way to go, as he was making a circuit, not wishing to walk cfir&t to the house. He kept off, as much as We was able, all thought ol his mission, and on the W'ay reilecied upon possible impro\ementsi of the public grouirtis, upon the desirability of fountains, and why people lived where there vrere neither parks nor fountains, but only mud, lime, and bricks, emitting* horrible exhalations and every conceivable foulness. This retsinded him of his own walks about the
+Cyennaza, and he came to himself.^
 
 “ How true it is tiiat peraons being led to execution interest them.selves in anything *that strikes them on the* way 1” was; the thought that came into his head, but it passed away like> lightning to be succeeded by some other. “Here w^ are— there is thc*gate.” It struck half-past seven a» he stood near ihc house, *
 
@@ -1407,10 +1503,12 @@ To his delight, he paased in without observation. As if on purpose, at the very 
 
 . «
 
-io, and it completely screened him. On the other side of the load,, a dispute or brawl was evidently taking place, %nd he gained the old wv^man’s staircase in a second. Recovering his breath and pressing his hand to his beating heart, he com¬ menced the ascent, though first feeling for the hatchet and arrangingiit. Every minute he stop^Hsd to listen. The stairs were quite deseried, and every door was closed. No one met him. On the sjcond floor, indeed, the door of an empty lodging was wide open; some painters were working there, but they did not look up. He stopped a moment think, and then continued the ascent: “No doubt it would be better if they were not there, but fortunately there* are two more floors above them.” At last he reaclvd the fourth floor, and Alena Ivanovna's door; the lodging facing it was unoccupied. Thh« lodging on th^ third floor, just beneath the old woman’s, was also apparently embty. The card that used to be on the door had gone; the lodgers had, no doubt, moved. *Raskolnikoft' was stifling, ilq stood'hesita^^inq a moment: “Had 1 not liCtter go away?" But without answering the question, he waited artd listened. Not a sound issued ffom the old woman’s apartmcnl.s. 'i’he staiibase was filled with the same silence.
+io, and it completely screened him. On the other side of the load,, a dispute or brawl was evidently taking place, %nd he gained the old wv^man’s staircase in a second. Recovering his breath and pressing his hand to his beating heart, he com¬ menced the ascent, though first feeling for the hatchet and arrangingiit. Every minute he stop^Hsd to listen. The stairs were quite deseried, and every door was closed. No one met him. On the sjcond floor, indeed, the door of an empty lodging was wide open; some painters were working there, but they did not look up. He stopped a moment think, and then continued the ascent: “No doubt it would be better if they were not there, but fortunately there* are two more floors above them.” At last he reaclvd the fourth floor, and Alena
+Ivanovna's door; the lodging facing it was unoccupied. Thh« lodging on th^ third floor, just beneath the old woman’s, was also apparently embty. The card that used to be on the door had gone; the lodgers had, no doubt, moved. *Raskolnikoft' was stifling, ilq stood'hesita^^inq a moment: “Had 1 not liCtter go away?" But without answering the question, he waited artd listened. Not a sound issued ffom the old woman’s apartmcnl.s. 'i’he staiibase was filled with the same silence.
 After listening; for a long time, the young man cast a last glance around, and again felt his hatchet “ Do I not look top pale thought he. “ Do I not appear too agitate'd ? She 'is ini^rustful. 1 should dq well to wait a little, to give my emotion time to ralm down.” *
 
-But instead of becoming quieter, h*s ^oart throbbed more violently. He could stand it no longer, and, raising his ifand towards the bell-rope, ha pulled it towards him. After waiting half a minute, he rang again—this time a little loudeV. No answer. To ring like a deaf man w'ould have been useicss, stupid even. The old woman was cettamly at hotne; but, suspicious by nature, she was likely to be so all the more then, as she happened to b^ alone. Kaskolnikoff^ knew some¬ thing of Alena Ivanovna’s habitsf He therefore plac’i^ his par to the dt>or. Had the circumstances amid which he was placed strangely developed his power of hearing, which, in general, is difficult to admft, or was the sound pally easily perceptible ? Anyhow, he suddenly became aware that a hand ' was l^ing cautiously placed on the lock, and that a dress rustled against the door. Some one inside was going through exactly the same movements as he on the landing. Some one,
+But instead of becoming quieter, h*s ^oart throbbed more violently. He could stand it no longer, and, raising his ifand towards the bell-rope, ha pulled it towards him. After waiting half a minute, he rang again—this time a little loudeV. No answer. To ring like a deaf man w'ould have been useicss, stupid even. The old woman was cettamly at hotne; but, suspicious by nature, she was likely to be so all the more then, as she happened to b^ alone. Kaskolnikoff^ knew some¬ thing of Alena Ivanovna’s habitsf He therefore plac’i^ his par to the dt>or. Had the circumstances amid which he was placed strangely developed his power of hearing, which, in general, is difficult to admft, or was the sound pally easily perceptible ? Anyhow, he suddenly became aware that a hand
+' was l^ing cautiously placed on the lock, and that a dress rustled against the door. Some one inside was going through exactly the same movements as he on the landing. Some one,
 
 CKIME AND 67
 
@@ -1423,14 +1521,18 @@ RaskolnikofT never forgot this moment of his life. When, in arter-days, he thoug
 
 CHAPTER VII.
 
-The door, as before, w-as opeAed a *111110, and a,?ain the two eyes, with mistrustful glance, peeped out of the dark. Then RaskoIttlkolT lost hts presencc^of mind and madetfi serious mistake. Fearing that tlie old woms^i would take alarm at finding they were alone, and knowing that his appearance would not reassure her, he took lioM ot the door and pulled it towards hitn in order to prevent her shutting it again Jf she should be thus minded. Seeing tlii^ s!ie held on to tlie lock, 80 that he almost dA;w her together wi*h t'ne door on to the staircase. Sl^e recoifer^d herself, and stood to prevent his entrtince, speechless with fright.
+The door, as before, w-as opeAed a *111110, and a,?ain the two eyes, with mistrustful glance, peeped out of the dark. Then
+RaskoIttlkolT lost hts presencc^of mind and madetfi serious mistake. Fearing that tlie old woms^i would take alarm at finding they were alone, and knowing that his appearance would not reassure her, he took lioM ot the door and pulled it towards hitn in order to prevent her shutting it again Jf she should be thus minded. Seeing tlii^ s!ie held on to tlie lock, 80 that he almost dA;w her together wi*h t'ne door on to the staircase. Sl^e recoifer^d herself, and stood to prevent his entrtince, speechless with fright.
 
 “Good evening, Alena Ivanovna,” ^le commenced, tryin}? to speak with unconcern, but his voice did not obey him, and he faltered and trembled. “Good evening, I h^vc*brought you somethiag, but we had better go into the light.” He pushed past her and entered the room uninvited. The old woman followed and found her tongue,
 
 “What is It you want? Who are you?” she <:oinm»‘nced.
-“Pardon me, Alena Ivanovna, your old acquaintance^ RaskolnikofT. 1 have brought a pledge, as I promised the;^ other day,” and he held out the packet to her. •
+“Pardon me, Alena Ivanovna, your old acquaintance^
+RaskolnikofT. 1 have brought a pledge, as I promised the;^
+other day,” and he held out the packet to her. •
 
-The old Voman was about to examine it, vdieii she raised Jier eyes and looked straight into those of the visitor who had* entered so unceremonipusly. She examined him attentively, distrustfully, for a minute. RaskolnikofT fancied there wai:, a
+The old Voman was about to examine it, vdieii she raised
+Jier eyes and looked straight into those of the visitor who had* entered so unceremonipusly. She examined him attentively, distrustfully, for a minute. RaskolnikofT fancied there wai:, a
 
 68
 
@@ -1463,7 +1565,8 @@ Hft limbs were weak, ei^ch moment they grew ni'^^re numbed and stiff. He feared 
 
 “What is this you bring me?” cried Alena Iwarj'>vna, tinning to him in a rage.
 
-There was not a moment to lose now. He pulled out the hatchet, raised it with both* handst and let it descend ^l^hout Jlbrce, almoct mechanically, on the old woman's head. But . directly he had struck the blow his strength returned According to her usual Imbit, Alena Ivanovna was bare¬ headed. Her scanty grey locks, greasy with oil, wire gathered »in one thin plait, which was fixed Yo the back of her neck by means of a piece of horn comb. The.hatchet struck her just on the sinciput, and this was partly owing to her small stature.
+There was not a moment to lose now. He pulled out the hatchet, raised it with both* handst and let it descend ^l^hout Jlbrce, almoct mechanically, on the old woman's head. But . directly he had struck the blow his strength returned
+According to her usual Imbit, Alena Ivanovna was bare¬ headed. Her scanty grey locks, greasy with oil, wire gathered »in one thin plait, which was fixed Yo the back of her neck by means of a piece of horn comb. The.hatchet struck her just on the sinciput, and this was partly owing to her small stature.
 
 CRIME AND PUNISHMENT. 69
 
@@ -1474,7 +1577,8 @@ hhe scarcely uttered a faint cry and collapsed at once all in a heap on the floo
 'I’he murderer laid his hatchet down and at once began to ^tiarch the corpse, taking tiie greatest precaution not to get stained with the blood; he remembered seeing Alena Ivanovna, on the occasion of his la.st visit, take her keys from the right hand pocket^6f her dress. He was in full possession of his intellect; he felt neither giddy tior di^^ed, but his hands con¬ tinued to shake. ]..atcr on, he recollected that he had been very prudbnt, very atfcnlive, tha^ he had taken every care not to <;oil himself. 'It did not take him long to find the keys; the same as the other day, they were altogether on a steel ring. Having secured them, Raskolnikoff at once passed into the bedroom. It was a very smalt apartment; on one^side was a large glass case full of holy im^es, on the other a gr^t bed looking very clear? with its quilten^silk patcliwoik coverlet.
 I'lie third wall was occtipled by a chest of drawers. Strange to say, #he young man had no sooner attempted to open them, he had no sooner commenced to try the keys, than a kind shudder*ran through his frame. Again the idea came to him to give up his task and go away, but this vell^ity bnly lasted a second:*it was now too late to draw back.
 
-He was even smiling at having for a moment entertained such a thought, when he was suddenly seized with a terrible anxiety: supphse the old waman were still alive, suppose she recovered consciousness. Irving at once the keys and the drawers, he hastened to the corpse, seized the hatchet, and prepared to strike another blow at* his victim, but he found '.here was no* necessity to do so. Alena Ivanovna was dead bs;yond all doubt. Leaning* over her again to examine her closer, Raskolnikofl saw« that the skull was shattered. He was about to touch her with his Angers, but drew back, as it
+He was even smiling at having for a moment entertained such a thought, when he was suddenly seized with a terrible anxiety: supphse the old waman were still alive, suppose she recovered consciousness. Irving at once the keys and the drawers, he hastened to the corpse, seized the hatchet, and prepared to strike another blow at* his victim, but he found
+'.here was no* necessity to do so. Alena Ivanovna was dead bs;yond all doubt. Leaning* over her again to examine her closer, Raskolnikofl saw« that the skull was shattered. He was about to touch her with his Angers, but drew back, as it
 
 70
 
@@ -1493,7 +1597,9 @@ But scarcely had he touched these clothes than a gold watch rolled from uiider t
 
 packets; but h.* was soon interrupted in his work-
 
-• ^Footsteps resounded in ihef other room. He stopped short, frozen with terror. But the noise having ceased, he was already imagining he had been mistaken, whdn suddenly he distantly heard a faint cry, or^rather^a kind of feeble inter¬ rupted moan. At the end of a minute or two, everything was again as silent as de.ith. Kaskolnikoff had seated himself on the floor Tie ide the frunk and was waiting, scarcely thiring to breathe: suddenly he bounded up, cauglit up the hatchet,*and rushed from the bedroom. In the centre of the apartment, Elizabeth, a huge bundle in her hands, stood gazing in a terrorstricken way ai her dead sister; white as a sheet, she did not seem to have the strength to call out.# (.)n the sudden appearanc" of the murderer, ^shp began to quake in every limb, and nervous twitches passed over" her face: she tried to raise her arm, to open her mouth, but she was unable to utter the least cry, and, slowly retreating, her gaze still riveted on Raskdinikoff, she sought refuge in a corner. The poor woman drew back in perfect silence, as though she had no breath left in her body. The young man rushed upon her, brandishing the hatchet; the wretched creature’s lips assumed the doleful expression peqpliar to quite young cbildren when, beginning to feel frightened of sometiiini-* they gaze fixedly at the object which has raised their alarm, and are on the poinf of crying • out Terror had so completely stupefied this unfortunate Elizabeth, that, though threatened I9y the hatchet, she did not even think of protecting her Jacc by holding hei* hands before her head, with that mechanical gesture which the instinct of self-preservation prompts on such occasions. She scarcely rais^ her left arm, and extended it slowly in the direction of
+• ^Footsteps resounded in ihef other room. He stopped short, frozen with terror. But the noise having ceased, he was already imagining he had been mistaken, whdn suddenly he distantly heard a faint cry, or^rather^a kind of feeble inter¬ rupted moan. At the end of a minute or two, everything was again as silent as de.ith. Kaskolnikoff had seated himself on the floor Tie ide the frunk and was waiting, scarcely thiring to breathe: suddenly he bounded up, cauglit up the hatchet,*and rushed from the bedroom. In the centre of the apartment,
+Elizabeth, a huge bundle in her hands, stood gazing in a terrorstricken way ai her dead sister; white as a sheet, she did not seem to have the strength to call out.# (.)n the sudden appearanc" of the murderer, ^shp began to quake in every limb, and nervous twitches passed over" her face: she tried to raise her arm, to open her mouth, but she was unable to utter the least cry, and, slowly retreating, her gaze still riveted on Raskdinikoff, she sought refuge in a corner. The poor woman drew back in perfect silence, as though she had no breath left in her body. The young man rushed upon her, brandishing the hatchet; the wretched creature’s lips assumed the doleful expression peqpliar to quite young cbildren when, beginning to feel frightened of sometiiini-* they gaze fixedly at the object which has raised their alarm, and are on the poinf of crying • out Terror had so completely stupefied this unfortunate
+Elizabeth, that, though threatened I9y the hatchet, she did not even think of protecting her Jacc by holding hei* hands before her head, with that mechanical gesture which the instinct of self-preservation prompts on such occasions. She scarcely rais^ her left arm, and extended it slowly in the direction of
 
 12 GRIME AND. PUNISHMENT.
 
@@ -1542,7 +1648,9 @@ CRIME AND PUNISHMENT.
 75
 
 case. It was another person coming to the fourth floor.
-Raskolaikoft was not at first aware of the newcomer’s arrival “Is it possible that there’s no one at home?” said the latter in a loud and hearty tone of voice, addressing the first visitor, who was still tugging at the bell-pull. “Good day, Koch 1” “Judging by his voice, he must be quite a youdg man,” immediately thought Raskolnikoff.
+Raskolaikoft was not at first aware of the newcomer’s arrival
+“Is it possible that there’s no one at home?” said the latter in a loud and hearty tone of voice, addressing the first visitor, who was still tugging at the bell-pull. “Good day, Koch 1”
+“Judging by his voice, he must be quite a youdg man,” immediately thought Raskolnikoff.
 
 “The devil only knows) I've almost smashed the lock,” replied Koch^ “But how is it you know me?”
 
@@ -1647,14 +1755,17 @@ No one on tlie stairs! No one either at the street-door ! He stepped briskly out
 
 He knew very well, he knew without a doubtT^that they who w'ere seeiflng him were at that moment in the old wom.Tn’s lodging, and were amazed to find that the door, which a little w'nile before liad bi;eK shut so securely, was n*>w’ open.
 “ They’re examining the corpses,” thoiiglit lie ; “ it w’on’t t^k^ them a minijte to come to the conclusion that the murderer managed to hide himst-lf from them as they went up the stairs; perhaps they may even have a suspicion ‘ifiat he stowed himself away in the enfpty hedging on the second floor while they were hurrying to the upjier part of tlie house.” But, in spite oS these reflections, he ^id not daft; to increase his pace, though he still had a hundred steps or so to go before reaching, the fust turning. “Suppose I slipped into some doorway, in some out-of t!ie-way street, and waited there a few minutgs?
-No,.that would never do! I might throw my hatchet away sqmewhere? or take a ^ab? No good! no good!” At last he reached a narrow lane; he entered if more ‘U ad than alive, 'rherc, he was almost in safety, anb Ke knew ii; in such a place, suspicion could hardly be fixed upon him; wiiife, on ihe other hand, it was easier for him to avoid notice by mingling with the crowd. But all these agonizing ev^ents had so enfeebled thim that he could scarcely keep on his legs?.
+No,.that would never do! I might throw my hatchet away sqmewhere? or take a ^ab? No good! no good!” At last he reached a narrow lane; he entered if more ‘U ad than alive,
+'rherc, he was almost in safety, anb Ke knew ii; in such a place, suspicion could hardly be fixed upon him; wiiife, on ihe other hand, it was easier for him to avoid notice by mingling with the crowd. But all these agonizing ev^ents had so enfeebled thim that he could scarcely keep on his legs?.
 Great drops of perspiration streamed down his face*; his neck was quite wet. “ I think you’ve had your fill I ” shouted some one who took him for drunken man, as he reached the canal bank. « %
 
 He no tonger knew what he was doing; the farther he went, ihe more obscure became his ideas. However, when he found him^^lf on tlic quay, he became frightened at seeing so few people there^ and, fearing that he might be ifoticed on so deserted a spot, he returned to the lane. Though he had hardly the strength to put one leg before the other, he never¬ theless took the longest way to reach his home. He had
 
 CRIME AND PyNISHMENX 79
 
-srarccly recovered his presence of mind even when he crossed the threshold: at 1 ast the thought of the hatchet never came to him until he was on the stairs. Yet the question he had to S'lve was a most serious one: it consisted in returning the hatchet to the place he had taken it from, and in doing so Without attracting the least attention. Had he hetn more cnpihle of considering his position, he would certainly have understood that, instead of replacing the hatchet, it would be fur safer to get rid of it by throwing it inl(' the yard of some other house.
+srarccly recovered his presence of mind even when he crossed the threshold: at 1 ast the thought of the hatchet never came to him until he was on the stairs. Yet the question he had to
+S'lve was a most serious one: it consisted in returning the hatchet to the place he had taken it from, and in doing so
+Without attracting the least attention. Had he hetn more cnpihle of considering his position, he would certainly have understood that, instead of replacing the hatchet, it would be fur safer to get rid of it by throwing it inl(' the yard of some other house.
 
 Nevertheless he met with no mishap, 'Fhe d(^or of the porter's lodg' wa-: closed,»though not locked; lo rdl appearance, thereiore, the porter was at home. But Rnskolnikoif had so thoroughly lost all faculiy ot preparing any kind of plan,<that he walked strri '.ht to the door and opened it. Jf the porter
 had asked hiijn : “What do you want?” |Jcrhaj)s he would
@@ -1665,7 +1776,8 @@ PART II.
 
 CHAPTER I.
 
-Kakkolnikoff ]f\y on Ihf; c.jucii ri very long while. At t'rpcs he seemed to rouse from this h.ilf sleep, and then he notice*! that the nigtit .wa,s very far advanced, ljut still it never entered his head to rise. Soon it began to hrigiUen into day, and tiic dawn found liim in a state oft,slupe('action, lying‘motionless on his back. A desperaic clamour, and .sounds of brawls from I he streets below, rose to his ears. ,.'rhese awalrened him thoroughly, although, he heard them every morning early at tlie'saine hour. “ Ah ! two o'clock, drinking is over," and he started up as though some onr; had pulled him oiT the couch.
+Kakkolnikoff ]f\y on Ihf; c.jucii ri very long while. At t'rpcs he seemed to rouse from this h.ilf sleep, and then he notice*! that the nigtit .wa,s very far advanced, ljut still it never entered his head to rise. Soon it began to hrigiUen into day, and tiic dawn found liim in a state oft,slupe('action, lying‘motionless on his back. A desperaic clamour, and .sounds of brawls from
+I he streets below, rose to his ears. ,.'rhese awalrened him thoroughly, although, he heard them every morning early at tlie'saine hour. “ Ah ! two o'clock, drinking is over," and he started up as though some onr; had pulled him oiT the couch.
 “What! two o’clock already?” lie sat on the edge of the couch anil then recollected everything, in an insiant it all came back I At first he tliofight he was ga’ng out of his mind, a strange chill pervaded his frame, but the coid arose from the fever which had seized upon him during his sleep.* He ^livered until his teeth chattered, and ali iiis limbs fairly shook. He went to the door, opened it, and listened*; all was silent in the house, ^\'ilh astoiiishnicMit he turned and looked round the rodin. How could he have (*)me home the night before, not bolted the door, and thrown him.self on the couch jusi as he was, not only not undre‘'Sed, but with his hat on ? rhcie it lay in the middle of the floor whero it had rolled. •‘If any one came in, w’nat would he think? That ^ am ilrunk of course.”
 
 He went to the window—it was pretty light—and looked himself all over from head to foot, to see if there were any stains on his'clothes. But he could not rely upon that sort of in.spection ; so, still shivering, he undressed and examined His clothes ng«\in, looking everywhere with the greatest care. To make quite sure, he went over them three times. He dis-
@@ -1688,7 +1800,8 @@ He suffered cruelly from this conviction, that everything, even memory, even the
 “ Can this be the punishment already beginning ? Indeed! indeed ! it is I
 
 And indeed the frayed edges he had cut from the bottom of his trousers were lying on the floor, in the middle of the room, exposed to the view of the first comer. “Put what can I be thinking of?” exclaimed he in utter bewilderment. Then a strange idea came into his head; he thought that perhaps all his clothes were saturated in blood, and that he could not see this because his sen:>es were gone and his perception of things losj. Then he recollected that there would be traces on the j)ursc, and his pockets would be wet with blonti. It was so. “ I am bereft of my reasdn, T know not what I am doing. Bah! not at al*l!—it is only weakness, delirium. I shah soon be better.” He tore at the lining. At this moniSat the rays ofahe morning streamed in and shone on liis left boot. There were plain traces, and all the point was covered.
-“I must have stepped^^in that pool. What siiail 1 do now.^ Boot, lining, rags, wiiere shalf they go?” He rolled them up and stood tninking in the middle of the room. ,“Ah, the stove. ‘Yes, burn them. No 1 cannd^t, I have no match.
+“I must have stepped^^in that pool. What siiail 1 do now.^
+Boot, lining, rags, wiiere shalf they go?” He rolled them up and stood tninking in the middle of the room. ,“Ah, the stove. ‘Yes, burn them. No 1 cannd^t, I have no match.
 Better thiow them away. Yes, yes, tliat is the thing,” said he, .Tgain sitting on the couch. “ At once and without delay tuo, quick,” But, instead, his head fell back upon tlie jiillow, sjid chilly shiverings again came over him. He covered himself wkh his cloak and slept again. It apjieared hours to him, and many a time in his sleep he tried to nse to hasten to throw away his bundle, but he could not, he seemed chained to the lied. At last he awoke, as he hoard a loud knoc k at his*door.
 
 * “ Eh, open, will yoo ? ” cried N.istasia. “ Don't lie there
@@ -1738,7 +1851,8 @@ She went out after the porter. As soon as she had dis' appeared, he rushed to th
 But who would distinguish them? Nastnsia could know nothing, thank heavens 1 Then with trembling'hand* he tore open the notice, and began to read. At last be understood ; it was simply the usual notice to report himself at the office of t!ie district thaj day at half-jfa^t nine,o’clock.
 
 “ But why to-day?” cried hte. “ Lord, let it be over soon." lie was about 10 fall down on his knet;s to p''ay, whSn a fit of laughter seized him. “ I must trust to myself, not to [iray^ers.”
-He quickly dressed himself. “ .Shall I put the boot on ? ” h*- thought, “better throw it away, and hide all traces of it”' Nevertheless he put it on, only, however, to throw i; off again with an expression of honor. As, however, he recollected he had DO other, a smile came to his face, and he drew it on once
+He quickly dressed himself. “ .Shall I put the boot on ? ” h*- thought, “better throw it away, and hide all traces of it”'
+Nevertheless he put it on, only, however, to throw i; off again with an expression of honor. As, however, he recollected he had DO other, a smile came to his face, and he drew it on once
 
 84
 
@@ -1788,11 +1902,13 @@ which, however, betrayed ao particular character except perhaps annoyance. He lo
 I am here because I was summoned,” stammered Raskolnikeff. ^
 
 “It is f< 5 r the recovery of money lent,” said the head clerk.
-“ Here! ” and ho threw the paper to Raskolnikoff, “read ! ” “Money? What money? It cannot be that,” thought the young man, and he trembled with joy. Everything becaiTi^* clear, and th^' load tell off Ins shoulders.
+“ Here! ” and ho threw the paper to Raskolnikoff, “read ! ”
+“Money? What money? It cannot be that,” thought the young man, and he trembled with joy. Everything becaiTi^* clear, and th^' load tell off Ins shoulders.
 
 “At what hour did you receive this, sir?” cried the lieu¬ tenant ; “you were told to come at nine o’clock,* and now it is nearly twxlve! ” * *
 
-“I received it a quarter of an hour ago,” loudly replied Raskolnikufr, over hE shoulder, suddcnlf angered, ‘*^and ir is sufficient to say that I*am ill with a ftver.”
+“I received it a quarter of an hour ago,” loudly replied
+Raskolnikufr, over hE shoulder, suddcnlf angered, ‘*^and ir is sufficient to say that I*am ill with a ftver.”
 
 “ Please not to bawl! ”
 
@@ -1820,7 +1936,8 @@ But she is my landlady ! ”
 
 “ Well I what if sl^ is ? *’
 
-The chief clerk garedVith a pitying, but at the same time triumphant smile at this novice, who was about to become Acquainted at considerable expense, with the pioceedings usually taken against debtors. Hut what did Kaskolnikoff care for the note d hand now ? What mattered lo him his land¬
+The chief clerk garedVith a pitying, but at the same time triumphant smile at this novice, who was about to become
+Acquainted at considerable expense, with the pioceedings usually taken against debtors. Hut what did Kaskolnikoff care for the note d hand now ? What mattered lo him his land¬
 lady's complaints? Was it w'0|th his*while to trouble himself
 about it, or even to give it the least attention ? He stood there reading, listening, answering, questioning at times, but he did ail this mechanically. 'I'lie delight at feeling himselffafe, the satisfaction of having escaped an imminent danger—that was what, at that moment, filled his whole lx:ing. For the time being, all care for the luture, ail worry, was miles away from him. It was a moment of unalloy ed, joy, immediate and purely instinctive. But just,then quite a tempest broke out in the police office. The lit^ut^nant had not as yet recovert::d from the affront he had received, and his wounded pride was evidently seeking for revenge. So he suddenly began roughly addressJthe stylish lady, who, ever sinctf his entrance, had been looking at him and stupidly smiling.
 
@@ -1842,13 +1959,15 @@ already repeated-" '*
 
 “Elia Petrovitchl” again observed the chief clerk signifi¬ cantly. 'i'he lieutenant gave him a hurried glance, and saw him slightly shake his heai3. a
 
-“ Well, so * far as you are concerned, respectable Luisa Ivanovna, this is my last warning,” continued the lieutenant *' If, in the future, there occurs the least scandal in your worthy abode I'll havie you caged, as is said in polite society. Do you
+“ Well, so * far as you are concerned, respectable Luisa
+Ivanovna, this is my last warning,” continued the lieutenant *' If, in the future, there occurs the least scandal in your worthy abode I'll havie you caged, as is said in polite society. Do you
 
 CRIME AND PJJNISHMENT. 89
 
 hear ? Now you can go, but 1 shall keep my eye on you, so beware 1 ”
 
-Luisa Ivanovna at once began to bow pleasantly all round; but, as she withdrew backwards towards tiie door, curtseying the while, she came in collision with a handsome officer, will) a fresh and open countenance and superb fair bushy*whiskcrs This was Nicodenius Thomich, the ward officer, in person.
+Luisa Ivanovna at once began to bow pleasantly all round; but, as she withdrew backwards towards tiie door, curtseying the while, she came in collision with a handsome officer, will) a fresh and open countenance and superb fair bushy*whiskcrs
+This was Nicodenius Thomich, the ward officer, in person.
 Luis'a Ivanovna hastened to bow to the ground, and then gaily skipj)cd out of the t.ffice.
 
 What a fioise there is here ! ” said he to Elia Petrovitch,
@@ -1903,20 +2022,24 @@ Tlie clerk stood near and dictated to him the usual form of declaration; that he
 
 “Thai is all. Now sign it”
 
-Ra’^kolnikofT let Jail the .pen, and seemed as if about to rise and go, but, instead of doing so, he laid both eibow^^n the table and 'supported his head with his hands. A new idea formed in his mind: to rise immediate!), go straight to Nicodemus Thornich and trail him all that had occurred; then to accompany him to his room, and show him 411 the things hidden away in the wall behind the paper. His desire to do all this was of such strength that he got up from the table to carry his design into ezecutioa ** Reflect, reflect a
+Ra’^kolnikofT let Jail the .pen, and seemed as if about to rise and go, but, instead of doing so, he laid both eibow^^n the table and 'supported his head with his hands. A new idea formed in his mind: to rise immediate!), go straight to
+Nicodemus Thornich and trail him all that had occurred; then to accompany him to his room, and show him 411 the things hidden away in the wall behind the paper. His desire to do all this was of such strength that he got up from the table to carry his design into ezecutioa ** Reflect, reflect a
 
 9*
 
 CRIME AND PUNISHMENT.
 
-moment!** ran in his head. “No, belter not think, get it off my shoulders.” Suddenly he stood still as if shot. Nicodemus Thomich was at this moment holly discussing something with Elia Petrovitch, :>nd the words caught KaskolnikofTs anxious attention. He listened.
+moment!** ran in his head. “No, belter not think, get it off my shoulders.” Suddenly he stood still as if shot. Nicodemus
+Thomich was at this moment holly discussing something with
+Elia Petrovitch, :>nd the words caught KaskolnikofTs anxious attention. He listened.
 
 “ It cannot be, they will both be released. In • the first place, all is contradictory. Consider. Why did they call the porter if it were their work ? To denounce themselves? Or out of cunning? Not at all, that would be too much I Be¬ sides, did not the porter see the student Pestriakofl'^at the very gate just as he came in, and he stood there some time with three friersds who hafi atitompanied him. And Koch : was he not below in the silversmith’s for half%n hour before he went «p to the old won^an’s ? Now, consider.** • .
 
 “ But see what contr.idictions arise! 'I’hey say*they knocked and found th^ door closed; yet three minutes after, when they
 went back with the porter, it wa| oper\.’’
 
-“That’s true. The murderer was inside, and had bolted the door,,and certainly he would have been captured had not Koch foolishly run olf to the peWter. In the interval /le, no doubt, liad time to escape downstairs. Koch explains that, if he had remained, the man would have leaped out and killed him. He wanted to have a Te Dtum sung. Ha, ha 1 ’*
+“That’s true. The murderer was inside, and had bolted the door,,and certainly he would have been captured had not
+Koch foolishly run olf to the peWter. In the interval /le, no doubt, liad time to escape downstairs. Koch explains that, if he had remained, the man would have leaped out and killed him. He wanted to have a Te Dtum sung. Ha, ha 1 ’*
 
 “ Did nobody see the murderer ? ” •
 
@@ -1982,7 +2105,8 @@ again. All the time he had left the door wide open. He went away hurriedly, fear
 
 This had been long decided. - Throw the lot in the canal and the matter would be at an end! So he had resolved in that night uf delirium, when he cried out, Quick, quick I throw all away I ” * But this was not so easy. He wandered to the quays of the Catherine Canal, and lingered th&re for half an hour. Here a washing raft lay where he had thought of sinking his spoil, or there boats were •moored, and everywhere .[Jbople swarmed. Then, again, would the cases sink? Would they not rather float? No, this would not do. , He would*go to the Neva; there would be fewer people there and more room, and it Vould be more convenient. He recognized that he had been wandering about^for fully half an hour, and in dangerous places. Me must make haste. He made his way
 to the ri^er, but soon came to tviothcr standstill. V\|hy in the
-Neva? Why ill the water at all? Butter some solitary place in a wood, or under some bushes. Dig a hole and bury them I He felt he was not in a condition to deliberate clearly and soundly, but this idea appeared the best. ^
+Neva? Why ill the water at all? Butter some solitary place in a wood, or under some bushes. Dig a hole and bury them I
+He felt he was not in a condition to deliberate clearly and soundly, but this idea appeared the best. ^
 
 'I'his idea also, however, was not destined to be realized, ^nd
 
@@ -2010,7 +2134,8 @@ How tired 1 am ! ”
 
 He kept on walking, however, toying to divert his but
 
-knew not whai to do or undertake. His old repugnance came upon him stronger than ever—an obstinate, malicious hatred of everybody, his surroundings and everything; and he resolved simp'y to ignore any one who spoke lo him. He stopped when he came to the ban1u of the Little Neva, near the Vasstlevsky Ostroff. “ Why, he lives here, in that house 1 How strange! I said the other day that I would go to Raaou*
+knew not whai to do or undertake. His old repugnance came upon him stronger than ever—an obstinate, malicious hatred of everybody, his surroundings and everything; and he resolved simp'y to ignore any one who spoke lo him. He stopped when he came to the ban1u of the Little Neva, near the Vasstlevsky Ostroff. “ Why, he lives here, in that house 1
+How strange! I said the other day that I would go to Raaou*
 
 CRIME AND PUNISHMENT.
 
@@ -2023,7 +2148,8 @@ He seemed astonished.
 
 "Impossible!" he s;|id at last, scanning KaskolnikofT's rags.
 
-*‘ Why brother, my more than brother, come in, sit down," and he led RaskoinikofT to an old ri^ety couch, covered with " American-cloih, and worse than the latter's own. Razoumik¬ hin saw at once that ins visitor was unwell. *
+*‘ Why brother, my more than brother, come in, sit down," and he led RaskoinikofT to an old ri^ety couch, covered with
+" American-cloih, and worse than the latter's own. Razoumik¬ hin saw at once that ins visitor was unwell. *
 
 "You are seriously ill, man, are you not aware of that?"
 He tried to feel his pulse, iWt RaskoinikofT drew back his hand.
@@ -2064,9 +2190,11 @@ No answer.
 
 “Confound you then I be off! ”
 
-Raskol^iikoiT was already in the street.. On the Nicolacff Bridge he was lirouglu to his senses in a very extraordinary manner. He felt the lashes of a whip across his back, and heard cries from the driver of a carriage, who had called out to him three or lour times before proceeding to more vigorous measu'res. 'I’he blows exasperated him to such an extent that he leaped to the hand-rail‘(how he came to be in the middle of the street he knew not). The carrhg*? drove on, and he stood, amidst the smiles of the lookers-on, gazing malignantly aftttr it and rubbing his back. Suddenly he felt some money thrust into his hand. A 'trader’s wife, with headdress and skin shoes, was just passing, accompanied by a child carrying a yellow parasol) and evidently the womait s daughter. ^ “ f 'ake this, for Christ’s sake!” said the former as she went on. from his clothes and appearance, he might \ery well be taken for a
+Raskol^iikoiT was already in the street.. On the Nicolacff
+Bridge he was lirouglu to his senses in a very extraordinary manner. He felt the lashes of a whip across his back, and heard cries from the driver of a carriage, who had called out to him three or lour times before proceeding to more vigorous measu'res. 'I’he blows exasperated him to such an extent that he leaped to the hand-rail‘(how he came to be in the middle of the street he knew not). The carrhg*? drove on, and he stood, amidst the smiles of the lookers-on, gazing malignantly aftttr it and rubbing his back. Suddenly he felt some money thrust into his hand. A 'trader’s wife, with headdress and skin shoes, was just passing, accompanied by a child carrying a yellow parasol) and evidently the womait s daughter. ^ “ f 'ake this, for Christ’s sake!” said the former as she went on. from his clothes and appearance, he might \ery well be taken for a
 beggar, engaged in his occupation, jtnd no doubt tke bloyy|froni
-the whip brpught him the twenty kopecks. He kepi the money 'and went away, turning his face to the (Neva, in the direction
+the whip brpught him the twenty kopecks. He kepi the money
+'and went away, turning his face to the (Neva, in the direction
 of the J^alace. The heaven|i were without a cloud, whilst the
 water appeared almost blue, a rare occurrence with the Neva. ,The dome of tlEie Cathedral never stood out so plainly on the horizon, and through the clear air could be distinctly seen the tracery of its architecture. *
 
@@ -2079,7 +2207,8 @@ CRIME AND PUNISHMENT.
 • •
 
 blow>-one disturbing and indistinct idea engrossed him en¬ tirely instead. He stood and looked afar off, long and fixedly.
-This spot was particularly well known to him, and in his old University days it happened, hundreds of times, that he would linger here, at this very place, and really admire the beautiful panorama displayed to his eyes. An inexplicably soothing air appeared to blow upon him in this place, and the scene appealed to him mutely. He used to be astonished at the sombre and enigmatical questions which came to the surface of his mind; Init, mistrusting himself, the solutions were invariahly deferred to the future. He thought of stlnding there again and thinking %s he used to do, but he knew that that would be ridiculous, and that buried«[)elow him, far under foot,
+This spot was particularly well known to him, and in his old
+University days it happened, hundreds of times, that he would linger here, at this very place, and really admire the beautiful panorama displayed to his eyes. An inexplicably soothing air appeared to blow upon him in this place, and the scene appealed to him mutely. He used to be astonished at the sombre and enigmatical questions which came to the surface of his mind; Init, mistrusting himself, the solutions were invariahly deferred to the future. He thought of stlnding there again and thinking %s he used to do, but he knew that that would be ridiculous, and that buried«[)elow him, far under foot,
 
 • frere all the past problems and questions—the panoramoi even,
 and all besides. It a{>peared to him as if he h|d escaped up¬
@@ -2164,7 +2293,9 @@ these a]>artments indeed 1 Ah t brother, are you awake ? I heard so from Pashenk
 
 Please be seated, my friend. You have done well to wake,” he continuqfi, turning to Raskolnikoff. “For four days you have hardly touched anything. True, they gave you some tea with a spoon. I have brought Zosinlbff to you twice. You remember Zosimoff? Hd examined you carefully, and said yop had a lot of nonsense in your head, the result of bad diet* and beer. You will soon get over it. We need not detain you," he added to the workman, “please explain what your business is. There has been sopie one here before, Kodia, from their office, besides this man.”
 
-“ Yes, sir, that was Alexis Semenovitch, from our office, who came the day before yesterday. By order of Athanasius Ivanovitch Vakrouchin 1 have to give you from Simon Simonovitch the sum of thirty roubles, remitted from your mother as before. I presume you have heard of this ? ” *
+“ Yes, sir, that was Alexis Semenovitch, from our office, who came the day before yesterday. By order of Athanasius
+Ivanovitch Vakrouchin 1 have to give you from Simon
+Simonovitch the sum of thirty roubles, remitted from your mother as before. I presume you have heard of this ? ” *
 
 “Yes, 1 recollect, Vakrouchin,” said Raskolnikoff pensively.
 “‘'Whatl you know •Vakrouchin?” ,cried Razoumikhin.
@@ -2197,11 +2328,13 @@ and await events. **I am no longer delirious, this is reality.”
 
 In a few moments Nastasia returned with the soup, and «announced that some tea would soon follow, ^he further brought with her a couple of spoons and plates, and all the proper service—salt, pepper, etc., all in such order as nhver had been before. The cloth was spotless.
 
-** It would not be amiss, Nastasia, if Prascovia Paulovna got us in a couple of bottles of beer. We can manage them ! ” Raskolnilco'fT continued to look on stupidly, and ^ith some, edbrt Ra/.oumikhin now sat down near him as awkwardly as a bear, and, supporting*his*friend's head with his lef^ arm, bQg[axf' toj'eed him. Raskolnikoff took one Spoonful, then another, then a third, when his friend said he must wait till ZoshnoJT came. •
+** It would not be amiss, Nastasia, if Prascovia Paulovna got us in a couple of bottles of beer. We can manage them ! ”
+Raskolnilco'fT continued to look on stupidly, and ^ith some, edbrt Ra/.oumikhin now sat down near him as awkwardly as a bear, and, supporting*his*friend's head with his lef^ arm, bQg[axf' toj'eed him. Raskolnikoff took one Spoonful, then another, then a third, when his friend said he must wait till ZoshnoJT came. •
 
 “I have dinipd here, Rodia, for the last two or three days, and Pashenku, your landlady, h^s supplied my meals. 1 did not oliject. flere comes Nastasia with the tea.”
 
-Ra7.oun3ikhin poured out a cup of tea, then another, and sat down again on the couch. • He tt;ok hold willi^his lelt hand of the sick man’s head, and, blowing at the tea to cool It, fed the patient wit)i a spoon. Raskolnikoff accepted all tliose attentions in .silence, and made no resistance, not¬ withstanding that he felt quite capable of sitting up and help¬
+Ra7.oun3ikhin poured out a cup of tea, then another, and sat down again on the couch. • He tt;ok hold willi^his lelt hand of the sick man’s head, and, blowing at the tea to cool
+It, fed the patient wit)i a spoon. Raskolnikoff accepted all tliose attentions in .silence, and made no resistance, not¬ withstanding that he felt quite capable of sitting up and help¬
 ing himself w'iihout a|;^y assistance. <A low kind of cunning
 had come over him, aqd jt had come into Ins head to conceal his strength, to sham, to He and listen and observe. After •sipping about a dozen spoonfuls, he puslicd away tlie spoon and fell bacl^ upon his pillow. His head did rest upon a pillow now, a real feather one, in a proper case, a fact Raskolnikoff had already noticed and taken into consideration.
 
@@ -2212,7 +2345,8 @@ I tried to fin^ out your old quarters*and it made me still more angry to be unsu
 
 CRIl^E AND PUNISHMENT.
 
-“Yes, they would not find me there, though. No sooner did I arrive here than 1 was told all your aQ'air:>. I know all, all, my friend, and have made acquaintance with Nicodemus Thomich, Elia Petrovitch, the partner, and Mr. ZametofT, the chief clerk in the police-office; and, lastly, I got to know your affair witn Pashenka. I do not wish to tire you, and will not say anything superfluous. My last conquest was Pashenka herself; ask Naslasia-”
+“Yes, they would not find me there, though. No sooner did I arrive here than 1 was told all your aQ'air:>. I know all, all, my friend, and have made acquaintance with Nicodemus
+Thomich, Elia Petrovitch, the partner, and Mr. ZametofT, the chief clerk in the police-office; and, lastly, I got to know your affair witn Pashenka. I do not wish to tire you, and will not say anything superfluous. My last conquest was Pashenka herself; ask Naslasia-”
 
 “ You got round her,” murmured the servant, smiling shyly.
 Raskolnikoff did not reply, although at the moment he could not tear his eyes away from his comrade’s glance. Razoumikhin was cvidenlly a little disconcerted at his silence, but continued: “ It was a great pity, my dear fellow, you did i>ot be more careful with her. However did j ou come to sign the bill? I know everything—but pardon me, 1 see 1 am touching a very delicate string ! I am an ass! Ilut, apropos, it’s quite true she is not quite so stupid,,as she looks. Is she ? ”
@@ -2223,14 +2357,17 @@ Raskolnikoff did not reply, although at the moment he could not tear his eyes aw
 
 “ It was very mean of mo to sav so. She heraelf is^^almost dependent on charity, and 1 lieu in order to remaiti’^here,” declared Raskolnikoff vohemenily.
 
-“ You were prudent in that It was very unfortunate that that Mr. Tchebaroff should have turned up. Without Ijim Pashenka would not haVe thought of doing anything. She is too timid; not so the business man. His first question, I’ll be bound, was, *Can the bill be realized?’ ^What was the reply? *Ye8, his mother has only a pension of one hundred and
+“ You were prudent in that It was very unfortunate that that
+Mr. Tchebaroff should have turned up. Without Ijim Pashenka would not haVe thought of doing anything. She is too timid; not so the business man. His first question, I’ll be bound, was, *Can the bill be realized?’ ^What was the reply? *Ye8, his mother has only a pension of one hundred and
 
 CRIME AND PUNISHMENT^ 103
 
 * •
 
-twenty-iive roubles—nevertheless, she helps him; besides, his sister Dounia is such as would go into bondage for him.’ This was what they relied on. Do not be alarmed. I have learned your secret thoughts. You were right to confide in Pashenka when she looked upon you as a future son-in-law; but, you see, while the honest man tells his secrets, the Jjusiness man hoards them up and turns them to account. In short, he made your bill over to Tchebaroff, and he commenced these proceedings. Fortunately, I am on good terms with Pashenka, and partly through her influence I have managed to stop the affair, at the same time assuring them you vrould pay.
-You will oo so, I •am, sure. Do you hear ? I offered Tchebaroff ten roubles down for his e\penses, and here 1 have tbd honour to return you the bill! So that now they have^only your promise to rely upon.” •
+twenty-iive roubles—nevertheless, she helps him; besides, his sister Dounia is such as would go into bondage for him.’ This was what they relied on. Do not be alarmed. I have learned your secret thoughts. You were right to confide in Pashenka when she looked upon you as a future son-in-law; but, you see, while the honest man tells his secrets, the Jjusiness man hoards them up and turns them to account. In short, he made your bill over to Tchebaroff, and he commenced these proceedings. Fortunately, I am on good terms with
+Pashenka, and partly through her influence I have managed to stop the affair, at the same time assuring them you vrould pay.
+You will oo so, I •am, sure. Do you hear ? I offered
+Tchebaroff ten roubles down for his e\penses, and here 1 have tbd honour to return you the bill! So that now they have^only your promise to rely upon.” •
 
 Razuumikhin placed the bill on the table. Haskolnikoff looked at him,* and, without opening his mouth, again turned to the wall. •
 
@@ -2242,10 +2379,12 @@ distract you with my talk, but, instead, it seems 1 have simply succeeded in Mak
 
 “Yes, my presence seemed to excite you sometThies, especially when /ametoff once accompanied me,” *
 
-“ Zametoff ? The ftletk ? Why did you bring him here ? ” Raskolnikoff quickly turned and fixed his eyes on Razouniikhin. ^ «
+“ Zametoff ? The ftletk ? Why did you bring him here ? ”
+Raskolnikoff quickly turned and fixed his eyes on Razouniikhin. ^ «
 
 “Why? What alarms you? He wished to become ac¬ quainted with you, as I had spoken so much •about you.
-From wh<«m could 1 have beamed these particufars if not from him ? He is an excellent fellow, very extraordinary in his way as well. We are friends now and sec each other almost every day. I hav^ removed to ^is netghbourhood. You know Luisa, do you not—Luisa Ivanovna? ” ,
+From wh<«m could 1 have beamed these particufars if not from him ? He is an excellent fellow, very extraordinary in his way as well. We are friends now and sec each other almost every day. I hav^ removed to ^is netghbourhood. You know
+Luisa, do you not—Luisa Ivanovna? ” ,
 
 “ Did I rave much ? ”
 
@@ -2263,8 +2402,10 @@ CRIME AND PUNISHMENT.
 
 “ What did I rave about ? ”
 
-“ It is of no use repeating. Do you fear having disclosed your secrets ? Do not be alarmed. You never mentioned the Countess, but you talked a great deal about a bulldog, ear-, rings, watch-chains, Krestol'fsky Island. You spoke, also, of some porters, of Nicodernus Thomich and Elia Petrovitch, and said a deal about them. Another funny thing was, your hoot sec'mod to be an object of great interest to you, you kept asking for it. ZMametoff sought for it in every corner, and gave you this playtiiing, stained and wasiied out by your own hands as *lt was. Then, and then only, did you grow calm again, and the whole day you held itjn }Our l^ands, so tightly that it was impossible Ip take it from you. It must be about now. somewliere among the clothes. But now to business.
-H ere are your thirty-five roubles, out of which I arn going to take ten, and render you an account later on; at the same time I shall let Zosimoff know, although he should Ifave been here by now—it is twelve o’clock. I shall also give Pasheuka orders. Adieu, for the present.”
+“ It is of no use repeating. Do you fear having disclosed your secrets ? Do not be alarmed. You never mentioned the
+Countess, but you talked a great deal about a bulldog, ear-, rings, watch-chains, Krestol'fsky Island. You spoke, also, of some porters, of Nicodernus Thomich and Elia Petrovitch, and said a deal about them. Another funny thing was, your hoot sec'mod to be an object of great interest to you, you kept asking for it. ZMametoff sought for it in every corner, and gave you this playtiiing, stained and wasiied out by your own hands as *lt was. Then, and then only, did you grow calm again, and the whole day you held itjn }Our l^ands, so tightly that it was impossible Ip take it from you. It must be about now. somewliere among the clothes. But now to business.
+H ere are your thirty-five roubles, out of which I arn going to take ten, and render you an account later on; at the same time
+I shall let Zosimoff know, although he should Ifave been here by now—it is twelve o’clock. I shall also give Pasheuka orders. Adieu, for the present.”
 
 “ calls her Pashenka. jOh, the sly fellow! ** said Nasiasia to RaskolnikofT, as she left the looin; then on the stairs she stood listening, but, catching no words, she slipped .down farther. She seemed very eager to learn what Razouniikl)in was saying to the la;)dlady; it was apparent that site herself was‘completely bewitched by him.
 
@@ -2283,7 +2424,9 @@ CRIME AND PUNISHMENT.
 
 mikhin, and speedily discovered it under the clothes. It was so muddy that he felt sure Zametoff could have noticed nothing.
 
-“ Ah, Zamctonr—the office! Why am I called there ? Where is the summons ? Pshaw 1 I am getting confused. It was the other day I—the same day I examined the hoot; since then I’ve been ill. But why does Zametoff come here ? And why does Razoumikhin bring him ? ” he murmured, sinking down on the couch exhausted. “ What is this ? The fever is still on me or I would Yes, I must fly quick, quick, at once! at once! Ah! but where to ? Where are my clothes ? My boots ? They are gOQe. Ah ! iiiddcn away, I have no doubt, 'fhere is my coat, the m^ey, thank God! I will take it and gojaway to other apartments where t!ie^ will not find me. Yes, bht the Address Bureau, they will discover me; Kazoumi1(.hin will. Better fly faither, to America, and defy them. 1 will take the bill, too, that may be ot use. What else shall 1 take?
+“ Ah, Zamctonr—the office! Why am I called there ? Where is the summons ? Pshaw 1 I am getting confused. It was the other day I—the same day I examined the hoot; since then I’ve been ill. But why does Zametoff come here ? And why does
+Razoumikhin bring him ? ” he murmured, sinking down on the couch exhausted. “ What is this ? The fever is still on me or I would Yes, I must fly quick, quick, at once! at once! Ah! but where to ? Where are my clothes ? My boots ? They are gOQe. Ah ! iiiddcn away, I have no doubt,
+'fhere is my coat, the m^ey, thank God! I will take it and gojaway to other apartments where t!ie^ will not find me. Yes, bht the Address Bureau, they will discover me; Kazoumi1(.hin will. Better fly faither, to America, and defy them. 1 will take the bill, too, that may be ot use. What else shall 1 take?
 They think I am ill, and do not imagine I can get away. Ah! ah ! ah I 1 guessed from their eyes they knew all. If I can only get down the stairs. Perhaps they have placed a watch here, the police! What is this? 'I’ea? A bottle of beer, too, that will refresh me I ”
 
 lie seized the bottle, in wdiich w.as about a glassful, and drank the conleuts off if he had a jirfe m hia throat. Many moments had not elapsed before the liquor got into his Ifbad, and a light, but agreeable, shiver ran through his frame. He returned to his bed and iiiew the clothes over him, and, his thoughts becoming southed under the influence of the betir, he sank into a light and pleasing slumber, which was aided bjy the comfort of the nek’ pillow on vi’liichliis head rested. He awoke, later on, with a feeling on him that some .person was in the room, and opening his eyes, they fell npon'Razoumikhin, who was standing at tiic door, seeming und-.-cided whether to enter or. not. ,
@@ -2324,7 +2467,8 @@ There, that is the latest thing in caps. What do you think 1 gave for it?” Ras
 
 ““Twenty kopecks, 1 should think.”
 
-‘ "Twenty kopecks ! Fool!" cried he^offended. “ Why, one could not buy it to-day for eighty. Now then we approach the United States, as we call them at college,” and Razoumikhin ^read out before Raskolnikoff a pair of light summer trousers in pretty good condition, without stains, and then a waistcoat, ajipareiitly much too large for its purpose. “ Rather ’oose, I
+‘ "Twenty kopecks ! Fool!" cried he^offended. “ Why, one could not buy it to-day for eighty. Now then we approach the
+United States, as we call them at college,” and Razoumikhin ^read out before Raskolnikoff a pair of light summer trousers in pretty good condition, without stains, and then a waistcoat, ajipareiitly much too large for its purpose. “ Rather ’oose, I
 think, but tha\ will not matter, all the more comfort|Lble You
 see, Rodia, to be in fashion one must observe the seasons, and if asparagus is not customary in January one need not have it, and it saves money: so it Is with^respect to my purchr^. For it is summer, and 1 have bought accordingly. When the time comes for darker autumn suits you can abandon this if it does not abandon you. Now,/is to the price. What is your idea ?
 
@@ -2378,7 +2522,8 @@ He was told, and asked what^ihould be given the invalid.
 
 “Oh, anything—soup, tea. You need not give him mush¬ rooms i^or cucumbers, though, nor beef either. The mixture as before, and I will have a look at him to-morrow. That will do for to day, and-”
 
-“To-morrow evening I shall take him for a walk,” said Raspumikhin, “in the Yosupoff Oarden, and then we intend to g 9 to the Crystal Palace.”
+“To-morrow evening I shall take him for a walk,” said
+Raspumikhin, “in the Yosupoff Oarden, and then we intend to g 9 to the Crystal Palace.”
 
 “I do not think he will be able to'be moved. However, we shall see.” * **
 
@@ -2390,7 +2535,8 @@ He was told, and asked what^ihould be given the invalid.
 
 “Any one particular?”
 
-“Some young fellows, and my«ncle, who has^ust af'^ed in St. Petersburg on some trifling business. 1 have not seen him for five years.”
+“Some young fellows, and my«ncle, who has^ust af'^ed in
+St. Petersburg on some trifling business. 1 have not seen him for five years.”
 
 “Who is he?”
 
@@ -2402,7 +2548,8 @@ come. Then some students, teachers, a tchinovnik, a musician, and an officer—Z
 
 "Tell me, pray, what can there be in common between . either of you, and such as 2Lamctoflr?” asked Zosinioff.
 
-** Oh, those grumblers. They all take principles as motives and dare not follow their desires. He is a decent fellow, and I like him. Thai’s my principle, and 1 want no other reason.
+** Oh, those grumblers. They all take principles as motives and dare not follow their desires. He is a decent fellow, and
+I like him. Thai’s my principle, and 1 want no other reason.
 Zametoff is an extraordinary man, and we have a matter of interest in common- ”
 
 ** I should like to know what-” ,
@@ -2431,7 +2578,8 @@ Nastasia*sighed, and became silent.
 
 “What proofs are there?” •
 
-“ProofsI There are nonef what thc-y take to be proofs are not proofs. They were on a false scent, just as they were with Koch and Festryakoff. All is done stupidly and irratioivi^lly.
+“ProofsI There are nonef what thc-y take to be proofs are not proofs. They were on a false scent, just as they were with
+Koch and Festryakoff. All is done stupidly and irratioivi^lly.
 By the way, R^odia, you have heard something about this ? It happened just before your illoess; when you werd at the office and swooned, they were talking about it.”
 
 Zosimoff looked curiously at Raskolnikoff, who did not move. “1 roust keep an eye on you, Razounjiikliin. You
@@ -2451,7 +2599,8 @@ They tafk and talk, fancying that that leads to truth; and they worship their lo
 
 »
 
-—about their crazy, trivial .routine 1 ‘We have,’ they say, ‘facts before usl’ But facts are not everything; it is im¬ portant to know how to interpret them.”
+—about their crazy, trivial .routine 1 ‘We have,’ they say,
+‘facts before usl’ But facts are not everything; it is im¬ portant to know how to interpret them.”
 
 “ AnS do you understand how to go about that?”
 
@@ -2469,12 +2618,14 @@ CRIME AND PUNISHMENT.
 1X1
 
 * He at once changed the note, and drank off two glasses,
-took up his change and went away. Dmitri we did not see at all. The next chiy, having heard of the murder, it struck me at once that the earrings l^longed to the old woman, and that she had advanced money upon them. I immediately set about making inquiries, and went to their house, and, after preparing the way carefully, asked, “Where is Mikola?” Dmitri replied, “ He is out on the spree somewhere. He came home at day¬ break, drunk, and went out again after about ten minutes; but 1 did not see him at all, and went to work alone.** then re¬ turned home,* said Dooshkin, ‘ having learned all that could be learned. Next morning, rft about eight o’clock, Mikola appeared in my place, very unsteady, though flot very much in drink, and capable of conversation. He sat down in silence bn .a bench. At this time we had few people in-«-a stranger, another man gslecp, and my two boys. 1 asked, “ Have you seen Dmitri?” “No,” said he. , “Where have you passed the night?" “On a barge." “And where,” said I, “did you 6n<l the earrings ? ** “ In the street.” He said this in a very fidgety
+took up his change and went away. Dmitri we did not see at all. The next chiy, having heard of the murder, it struck me at once that the earrings l^longed to the old woman, and that she had advanced money upon them. I immediately set about making inquiries, and went to their house, and, after preparing the way carefully, asked, “Where is Mikola?” Dmitri replied,
+“ He is out on the spree somewhere. He came home at day¬ break, drunk, and went out again after about ten minutes; but 1 did not see him at all, and went to work alone.** then re¬ turned home,* said Dooshkin, ‘ having learned all that could be learned. Next morning, rft about eight o’clock, Mikola appeared in my place, very unsteady, though flot very much in drink, and capable of conversation. He sat down in silence bn .a bench. At this time we had few people in-«-a stranger, another man gslecp, and my two boys. 1 asked, “ Have you seen Dmitri?” “No,” said he. , “Where have you passed the night?" “On a barge." “And where,” said I, “did you 6n<l the earrings ? ** “ In the street.” He said this in a very fidgety
 
 manner. “Do you not know what has happened *in that house?” “No, but 1 have heard something," be replied, turn¬ ing the colour of copper. 1 looked straight at him, and he, taking hold of hib cap, stood up to go. I wished to detain him, and said “Stop a bit, Mikola, won’t you take a glass?^ I signed to the boy to sl\ut the door, and came forward—only in time, however, to see,hipi rush out, and when 1 got to the door he was out of sight. Of course, I supposed him guilty.’"
 “Naturally 1” cried Zosimoff. ,
 
-“ Listen to the finish. Search is ^made everywhere for Mikola, and they detain Dooshkin, Dmitri also, and the barges are visited and all—when suddenly they drop upon him
+“ Listen to the finish. Search is ^made everywhere for
+Mikola, and they detain Dooshkin, Dmitri also, and the barges are visited and all—when suddenly they drop upon him
 
 in a laverh near-Gate. He had come there, tal;en off
 
@@ -2489,11 +2640,14 @@ CRIME AND PUNISHMENT.
 
 usual ?’ * Nothing extraordinary I ’ * Was it not known to
 
-you the same day that at such a time a certain widow and her sister were murdered and robbed?’ ‘I heard it first from Anthanasius Paulitch two days afterwards in a beerhouse.’ •Where did you find the earrings?' ‘In the street.’ ‘Why, next day, did you not return to work with Dmitri?' ‘Because I took a holiday !’ ‘Where?’ ‘ Here and there.’ ‘Why did you run away from Dooshkin?' ‘I was frightened 1' ‘What of?* ‘The law.’ ‘How could )’ou be frightened if you felt you had done no wrong?' Now, l)elieve it or not, Zosimoff, but these questions were proposed in all^seriousncss. 1 know it for a fact. P^ancy such a thing !” *
+you the same day that at such a time a certain widow and her sister were murdered and robbed?’ ‘I heard it first from
+Anthanasius Paulitch two days afterwards in a beerhouse.’ •Where did you find the earrings?' ‘In the street.’ ‘Why, next day, did you not return to work with Dmitri?' ‘Because
+I took a holiday !’ ‘Where?’ ‘ Here and there.’ ‘Why did you run away from Dooshkin?' ‘I was frightened 1' ‘What of?* ‘The law.’ ‘How could )’ou be frightened if you felt you had done no wrong?' Now, l)elieve it or not, Zosimoff, but these questions were proposed in all^seriousncss. 1 know it for a fact. P^ancy such a thing !” *
 
 “ I suppose proofs e5dst.”
 
-o “ i do not speak now of proofs, but of such questions, and those who put them. Well, never mind! They pressed and badgered him until at last he confessed. ‘Not, in the street.’ he said, ‘but in the room where I was at work with Dmitri.’ ‘Under what circumstances?’ ‘We were together all day until cjght o’clock, and were prejiaring to go away, when Dmitri took hold of a brush and dab’tjcd in my face some rose-coloured wash, then ran away, and I went after him down¬ stairs into the court, and caught him near the gate. The porters were there with some gentlemen. 'I'hcy scolded us for 'creating an uproar, as well as did a gentleman who was pkssing with a lady. We were on the ground, and I had hold of Dmitri by the hair, and he was, w,»esiiing with me. \Vc were not in temper, but simply in fun. At last Dmitri got away and ran oii down the street. I tried to overtake him, but could not, and then returned back to the room where we had been working, in order to pack up our things and await Dmitri’s return. I stood waiting in the room, when suddenly I \iW the brush lying on the floor. I picked it up. It \^as on the door near the door.’”
+o “ i do not speak now of proofs, but of such questions, and those who put them. Well, never mind! They pressed and badgered him until at last he confessed. ‘Not, in the street.’ he said, ‘but in the room where I was at work with Dmitri.’ ‘Under what circumstances?’ ‘We were together all day until cjght o’clock, and were prejiaring to go away, when
+Dmitri took hold of a brush and dab’tjcd in my face some rose-coloured wash, then ran away, and I went after him down¬ stairs into the court, and caught him near the gate. The porters were there with some gentlemen. 'I'hcy scolded us for 'creating an uproar, as well as did a gentleman who was pkssing with a lady. We were on the ground, and I had hold of Dmitri by the hair, and he was, w,»esiiing with me. \Vc were not in temper, but simply in fun. At last Dmitri got away and ran oii down the street. I tried to overtake him, but could not, and then returned back to the room where we had been working, in order to pack up our things and await Dmitri’s return. I stood waiting in the room, when suddenly I \iW the brush lying on the floor. I picked it up. It \^as on the door near the door.’”
 
 “Near the door? Did he .say near the dqor?” suddenly
 exclaimed Raskolnikoff, with an a|;itated glance at Razo ^likhin,
@@ -2523,7 +2677,8 @@ marked interrogatively, glancing at Zosimoff, who returned a slight negative sha
 
 But he owns tliat he lied at first.”
 
-“Disten, listen carefully. I’he porter, Koch, Pestryakoff, the porter’s wife, the lady and gentleman, in all eight or nine person.s who were in the court, are all witnesses to the fact of Mikola’s struggle with Dmitri on the ground, and which they were all watching with interest and amusement. Do yrtu hear? If tl'.ey, or onl^’ I’^id murdered any one, and
+“Disten, listen carefully. I’he porter, Koch, Pestryakoff, the porter’s wife, the lady and gentleman, in all eight or nine person.s who were in the court, are all witnesses to the fact of
+Mikola’s struggle with Dmitri on the ground, and which they were all watching with interest and amusement. Do yrtu hear? If tl'.ey, or onl^’ I’^id murdered any one, and
 
 then rifled the place, then I ask you only one question: You know the bodies when discovered were warm, .so that ihs murders could not have been committed more than five or ten minutes before Mikola and Dmitri came running out into the streets; and I ask you, could they have come but' and com¬ menced their horseplay as they did, knowing that but a few moments would elapse belore the dei;d would Rediscovered?
 There they were, playing like children, and ten persons were witnesses I” ’*
@@ -2542,7 +2697,8 @@ I
 
 ** That was proved by Koch, who recognized the things, and said whom they belonged to; while the latter has established his claim to them."
 
-** And* did no one see Mikola at the time when Koch and Pestt vakod* ascended the stairs, and can't an alilfi be estab* lished?"
+** And* did no one see Mikola at the time when Koch and
+Pestt vakod* ascended the stairs, and can't an alilfi be estab* lished?"
 
 “No,” replied Razoumikhin rather sorrowfully, “even Koch and Pestiyakoff took no notice when they passed Mikola's room. They recollect that the door waj open, but could not xecollect whetlier any workmen werehbout or not.”
 
@@ -2584,13 +2740,15 @@ Peter Petrovitch Looshin. I have an idea that my name is not entirely unknown to
 
 But Raskoinikoff, who seemed to await something quite di/Terent, bluntly and vacantly looked at him, and gave him back no answer, as if he had just heard Looshin's name for the first time.
 
-“How? Is it possible j'ou have received no information about me?” asked Peter Petrovitch, a little put out. In reply, Raskolnikotr slowly let himself down on his pillow, placed his hands to^his head, and fixed his eyes on the ceiling. Looshin's anger became very visible, and it was not decreased by his feeling that Zosimoff and Razoumikhifi w'ere attentively watching him. “I supposed and reckoned,” he exclaimed, “that the iolter whicli was sent off at least ten days or a fortnight ago would-”
+“How? Is it possible j'ou have received no information about me?” asked Peter Petrovitch, a little put out. In reply,
+Raskolnikotr slowly let himself down on his pillow, placed his hands to^his head, and fixed his eyes on the ceiling. Looshin's anger became very visible, and it was not decreased by his feeling that Zosimoff and Razoumikhifi w'ere attentively watching him. “I supposed and reckoned,” he exclaimed, “that the iolter whicli was sent off at least ten days or a fortnight ago would-”
 
 “One moment. Why do you stand at the door?” suddenly broke in Razoumikhin. ‘‘I(,you have anything to communi¬ cate, sit down. Nastasia, stand aside. Over itcrei A tight fit. Here’s a chair.” ,,
 
 The guest managed to step over Razoumikhin’s legs, and, stumbling past, sat down upon a chair drawn Irom under the table.
 
-“Do not be put out,” chuckled Razoumikhin. “You see Rddia has been ill for the last five days, and three days he ^as delirious. He is now, however, better, and is picking up a bit, and even eats w'ith appetite^ .Tbis is the doctor who attends him, and I am Rodia’s friend and cotnpanion, who is fiiow nursing him. 1, too, am a student. And now, sir, will you in turn please say what is your business ?”
+“Do not be put out,” chuckled Razoumikhin. “You see
+Rddia has been ill for the last five days, and three days he ^as delirious. He is now, however, better, and is picking up a bit, and even eats w'ith appetite^ .Tbis is the doctor who attends him, and I am Rodia’s friend and cotnpanion, who is fiiow nursing him. 1, too, am a student. And now, sir, will you in turn please say what is your business ?”
 
 “ 1 thank you Am I not perhaps disturbing your patient by my pre.sence and conversation?” returned Peter I'clrovitch to Zosimoff.
 
@@ -2616,10 +2774,13 @@ Since my arrival in St. Petersburg 1 have purposely refrained from paying you a 
 ‘*I know, I know!” cried RaskoInikofT, in a'tone of irritation. “You are the bridegroom? Yes, I know all.
 That’s enough! ’*
 
-Peter Pciiovitch grew pale with auger, but kept silence, only turning as if for an explanation. During the silejnee which fv)l)owcd this outburst, Raskolnikofif rc'.unied his lutmer occupation of staring tus vi..iior in ihe face, this time very particularly, as if he lt.id not hud timc«U) do so before, or had discovered some entirely new feature in the man ; to obtain a letter view, he even rai‘ -'d himself up from the couch. Really there seemed something in the appearance and manner of Peter Petrovitch to justify the appellation of ‘‘hridegroom,” which had been so unceremoniously thrown at liini. 'riiere v.as no doubt, indeed it was very apparent, that I’eter Petro-V itch had’spent the last few days in “getting himself* up” in expectation of his bride’s arrival. His clothes were iresh from the tailor and very gnrjd, only they were too new, and there¬ fore prominent. His little elegant round hat, also new, furthered the impression; Peter Petrovitch nursed it jvery afiectionately, and carefully hold it in his hands. The gloves, too, weie a pair of ^ey kid of the vt ry best make, which, however, he si.uply cai’ri^d in his hand for appearance. The shades which Lo^oshin affected were all 1-ght, the cut youthful.
+Peter Pciiovitch grew pale with auger, but kept silence, only turning as if for an explanation. During the silejnee which fv)l)owcd this outburst, Raskolnikofif rc'.unied his lutmer occupation of staring tus vi..iior in ihe face, this time very particularly, as if he lt.id not hud timc«U) do so before, or had discovered some entirely new feature in the man ; to obtain a letter view, he even rai‘ -'d himself up from the couch. Really there seemed something in the appearance and manner of
+Peter Petrovitch to justify the appellation of ‘‘hridegroom,” which had been so unceremoniously thrown at liini. 'riiere v.as no doubt, indeed it was very apparent, that I’eter Petro-
+V itch had’spent the last few days in “getting himself* up” in expectation of his bride’s arrival. His clothes were iresh from the tailor and very gnrjd, only they were too new, and there¬ fore prominent. His little elegant round hat, also new, furthered the impression; Peter Petrovitch nursed it jvery afiectionately, and carefully hold it in his hands. The gloves, too, weie a pair of ^ey kid of the vt ry best make, which, however, he si.uply cai’ri^d in his hand for appearance. The shades which Lo^oshin affected were all 1-ght, the cut youthful.
 A very bright tie with pink stripes conqileted his attire. Hfs lace was very f.'ur and even good-looking, and he certainly seemed younger than his age, forty-five. Dark muttotvehop whiskers, very tastefully thickened towards his cleanly-shaven chin. His hair, scarcely flecked with grey, was curled, without giving him the comical or foolish appearance which very often liappens. Oft the contrary^ if tliere was really something unfavourable and rcpellant in his fair and grave face, ft was due to other circumstances. After having gazed with scant cere¬ mony into Looshin’s face, Kaskoinikofi gave a malicious smile, sank buck on his pillow, and turned hiv eyes to the ceiling as before. *
 
-Looshia apparently decided to take no further notice of his peculiarities, and spoke*thus;—1 am sorry, very sorry, that X E 50 * *
+Looshia apparently decided to take no further notice of his peculiarities, and spoke*thus;—1 am sorry, very sorry, that X
+E 50 * *
 
 CRIME AND PUNISHMENT.
 
@@ -2666,13 +2827,15 @@ glad—I may be mistaken, but it seems to me there is found among them a dearer 
 
 “ This is all very true,” Zosimoff hastened to say.
 
-’‘Is it not?” continued Peter Pctrovitch, with a favourable glance at Zosimoff. “And you agree with us”—(he was about to add "young man”)—"that that is progress.” This to Razoumikhin.
+’‘Is it not?” continued Peter Pctrovitch, with a favourable glance at Zosimoff. “And you agree with us”—(he was about to add "young man”)—"that that is progress.” This to
+Razoumikhin.
 
 " Very commonplace 1"
 
 “Not so, sir. If, for example, they said to me,•‘Love thy neighbour,’ and I di<J so, what would be the result? It would simply amount to this, that I tear uiy coat in halves, and give one to my neighbour; we should ifius be half-naked, and, rflccording to the Russian saying, ‘He who hunts several*liares at the same time returns with none.’ But scienefc says, ‘Love thyself above all, because everything in the world is founded on self-interest. Follow this, amd thou maintainest thy gar¬ ment intact.’ Economic truth adds that the more society is organized»on this theory—the theory of whole coats— the more solid and permanent are its foundations, and the more estab¬ lished are its person.! I affairs. By following this principle, 1 hud I attain everything; and, as for the naked, 1 sec that they ultimately receive more than the half-coat, not as the outcome of charity and exceptional liberality, but of the effects of common progress.” •
 
-" Pardon me, I am*very stupid,” said Razoumikhin warmly, “and there 1 leave you. 1 had some aim in my remarks, but all this chatter of self diversion and interminable commonplaciss I blush to listen to. You have hastened to place yourself before us with all your knowledge; it is pardonable, and 1 will not condemn it. I only wished to become acquainted with one thing:—what you were 1 Enough !”
+" Pardon me, I am*very stupid,” said Razoumikhin warmly,
+“and there 1 leave you. 1 had some aim in my remarks, but all this chatter of self diversion and interminable commonplaciss I blush to listen to. You have hastened to place yourself before us with all your knowledge; it is pardonable, and 1 will not condemn it. I only wished to become acquainted with one thing:—what you were 1 Enough !”
 
 “.My dear sir,” commenced Mr. Looshin, bending with fearful dignity^ “you do not mean so unceremoniously that
 
@@ -2702,9 +2865,11 @@ She must have been killed by one of her debtors,” Zosimoff was saying.
 
 “ Koch gave some names, others were written on the wrap¬ pings of pledges, and others came afteV their things.”
 
-“ How cunning and experienced the rascal must have been 1 Such'ooldness 1 Such resolution !” *
+“ How cunning and experienced the rascal must have been 1
+Such'ooldness 1 Such resolution !” *
 
-“That is jtist what he was not,” cried Razoumikhin. “This is what you all say 1 I believe, on the contrary, that it was neither a bold nor a daring deed, but decidedly a first step. If you consider, you will see how improbable is your id(^ Chance alone brought him out of the scrape, and what does not chance do? He seems to have foreseen no obstacles, and how did he manage all? He obtains some ten or twenty rouble articles, fills his pockets with them; whilst hidden .away everywhere—in old rags, drawers, trunks, and such-like— were* afterwards found fifteen hundred roubles in hard cash, besides bank-notes. 'J'hc man knew how to murder, but not to rob!”
+“That is jtist what he was not,” cried Razoumikhin. “This is what you all say 1 I believe, on the contrary, that it was neither a bold nor a daring deed, but decidedly a first step. If you consider, you will see how improbable is your id(^
+Chance alone brought him out of the scrape, and what does not chance do? He seems to have foreseen no obstacles, and how did he manage all? He obtains some ten or twenty rouble articles, fills his pockets with them; whilst hidden .away everywhere—in old rags, drawers, trunks, and such-like— were* afterwards found fifteen hundred roubles in hard cash, besides bank-notes. 'J'hc man knew how to murder, but not to rob!”
 
 “ You are no doubt referring to the case of the murder of tlvs two women,” joined in Peter Petrovitch, who was still standing there, wiih his hat and gloves in his hands, ar.d desirous, before leaving, of letting off a few more words of
 wisdom. He apparenciy loved notice, at.d his vani|y got the
@@ -2817,7 +2982,8 @@ CRIME AND PUNISHMENT.
 
 self-confidence and decision. By force of habit he took his old walk, and set out in the direction of the Haymarkct. Farther on he came on a young man who was grinding some very feeling ballads upon a barrel-organ. Near the man, on the footpath, was a young girl of about fifteen years of age, fashion¬ ably dre^Sf-d, with crinoline, mantle, and gloves, and a straw hat trimmed with gaudy feathers, but all old and terribly worn o'lt, who, in a ioud and cracked though not altogether un¬ pleasing voice, was singing before a shop in expectation of a couple of Jk(*pocks. K .skolnik >ff stopp d and joined one or two listeners, look out a five-kopeck-piece, and gave it to the girl. The latier at once stopped on* a ('ery high note which she bad just reached, and cried to the man, “ Come along,” avd botii immediately moved on to anotlier place.
 
-“ Do you Vike stieet-music ?” said RaskolnikofT to a middle-.aged man standing near him. The latter looked at him in surprise, but smiled. " I love it,” continued Raskolnikofl', “e-specially when they sing to the organ on a cold, dark, grey winter’s evening, when all the passers-by seem to have pale, green, sickly-looking faces—when the snow is falling like a sleet, straight down and with no wind, you know, and while the lamps shine on it all.”
+“ Do you Vike stieet-music ?” said RaskolnikofT to a middle-.aged man standing near him. The latter looked at him in surprise, but smiled. " I love it,” continued Raskolnikofl',
+“e-specially when they sing to the organ on a cold, dark, grey winter’s evening, when all the passers-by seem to have pale, green, sickly-looking faces—when the snow is falling like a sleet, straight down and with no wind, you know, and while the lamps shine on it all.”
 
 “ I don’t know Excuse me,” said the man, frightened at the question and Ra-^kolnikofiTs strange appearance, and hastily withdraM'ing to the other side of thr street.
 
@@ -2858,7 +3024,8 @@ Some were squatted on the pathway. Here was strolling about a soldier, smoking a
 
 He went*into another street. “Ah, the (Jrystal Palace!
 Razoumikhin spoke of thc'Crystal Palace. What do I want?
-Ah! yes 1 to read I ZosiinofiT said he had read in the papers-
+Ah! yes 1 to read I ZosiinofiT said he had read in the
+papers-
 
 *E
 
@@ -2946,17 +3113,21 @@ paused as*]f a new thought had suddenly struck him.
 
 *‘Or what, or what? Now what? 7'ell mel *’
 
-“Nonsense!” said Zametoff to himself, “it can’t be.” Both became silent. After this unexpected and fittul outburst of laughter, Raskolnikoff iiad !>ecome lost in thoir, ht and looked very sad. He leaned on the table with h^ elbows, buried his head in his hands, and seemed to hav4‘ quite forgotten Zametoff. The silence continued a long time. “ You do not drink your tea ; it is getting cold,” said the latter, at last “ VVhnt ? Tea ? Yes ! ” Raskolnikoff snatched at his glass, put a piece of bread in his mouth, and then, a iter looking at Zametoflf, seenjin dy rccollectedrand rou.sed himself. His face at once resumed its previous smile, and he continued to sip his lea. ‘
+“Nonsense!” said Zametoff to himself, “it can’t be.” Both became silent. After this unexpected and fittul outburst of laughter, Raskolnikoff iiad !>ecome lost in thoir, ht and looked very sad. He leaned on the table with h^ elbows, buried his head in his hands, and seemed to hav4‘ quite forgotten Zametoff. The silence continued a long time. “ You do not drink your tea ; it is getting cold,” said the latter, at last
+“ VVhnt ? Tea ? Yes ! ” Raskolnikoff snatched at his glass, put a piece of bread in his mouth, and then, a iter looking at
+Zametoflf, seenjin dy rccollectedrand rou.sed himself. His face at once resumed its previous smile, and he continued to sip his lea. ‘
 
 “What a number of rogues there are about,” Zametoff said.
 “ I read not long ago, in the Moscow papers, that they had captured a whole gang of forgers in that city. Quite a colony.”
 
-“ That’s old news. I read it a month ago,” replied Raiikolnikoff in a careless manner. “And you call such as these rogues?” he added, smiling. » ..
+“ That’s old news. I read it a month ago,” replied
+Raiikolnikoff in a careless manner. “And you call such as these rogues?” he added, smiling. » ..
 
 “ Why not ? ”
 
 V Rogues indeed ! VVhy, they are only children and babies.
-Fifty banded together'for such purposes! Is it possible? 'I'hree w'oiild be quite sufficient, and tlien they shtmld be sure of one another—not babble over their cups. 7*he b.ibies I Tiien to liire unreliable people to change the notes at the money-changers’, persons whose hands tremble as they receive
+Fifty banded together'for such purposes! Is it possible? 'I'hree w'oiild be quite sufficient, and tlien they shtmld be sure of one another—not babble over their cups. 7*he b.ibies I
+Tiien to liire unreliable people to change the notes at the money-changers’, persons whose hands tremble as they receive
 the roubles. On such their lives depend! kar t/|tter to
 strangle ycyarselfl The man goes in, receives the change,
 
@@ -3004,7 +3175,8 @@ CRIME AND PUNISHMENT.
 
 Good. This would be my plan,” Raslcolnikoflf said, as he again bent near to the face of his listener, and speaking to such a tragic whisper as almost to make the latter shudder. “1 should take the money and all I could find, and make oiT, going, however, in no particular direction, but on and on until I came to some obscure and enclosed place, where no one was about—a market-garden, or any such-like spot. 1 should then look about me for a stone, perhaps a pound and a half in weight, lying, it may be, in a corner against a partition, say a stone used tor building purposes; this I should lift up and tinder it there would be a hole. In thjit hole 1 should deposit all the things I had got, (oil hack the stone, stamp it down with my feet, and be off. For a year I should let them lie—; for^two years, three years. Now then, search for them 1 Where are they ? ”
 
-“You are indeed mad,” said Zametoff, also in a low tone, but turning away from Raskolnikoff. The latter’s eyes glistened, he became paler than ever, whilst his upper-lip trembled violently. He placed his face closer, if possible, to that of Zametoff, his lips moving as if he wished to speak, but no words esca[)ed them—several moments elapsed— Raskolnikoff knew what he was doing, but felt utterly unable to control himself, that strange impulse was upon him as wh^n he stood at the bolted door, to come forth and let all be known. ^ *
+“You are indeed mad,” said Zametoff, also in a low tone, but turning away from Raskolnikoff. The latter’s eyes glistened, he became paler than ever, whilst his upper-lip trembled violently. He placed his face closer, if possible, to that of Zametoff, his lips moving as if he wished to speak, but no words esca[)ed them—several moments elapsed—
+Raskolnikoff knew what he was doing, but felt utterly unable to control himself, that strange impulse was upon him as wh^n he stood at the bolted door, to come forth and let all be known. ^ *
 
 “ What if I killed the old woman arid Elizabeth?” he asked suddenly, and then-came to himself.
 
@@ -3016,7 +3188,8 @@ Raskolnikoff eyed him savagely. “Speak out. What do you think ? Yes ? Is it so
 
 **Caught at lastl caught, my /ine fellow! What people believe lest than ever, they must have believed once, eh?”
 
-“Not at all. You frightened me into the supposition,” said Zametbfi', visibly confused.
+“Not at all. You frightened me into the supposition,” said
+Zametbfi', visibly confused.
 
 “So you dotnot think this? Then why thosefquestions in the office? Why did the lieutenant question me after luy swoon? Waiter,” be cried, seizing his cap^ “here^ bow much ? ”
 
@@ -3038,7 +3211,9 @@ Just as Raskolnikoff opened the street-door, he found him¬ self face.to face wi
 
 *' I was tired of yop all, you wearied me to death. 1 wish to be alone," replied Raskolnikoff calmly.
 
-" Alone 1 when you can hardly move, and your face is like a sheet, and you have hardly any breatb in your body ? W^at were you doing in the Crystal Palace ? Tell me instantly 1" “Get away!" Raskolnikoff said, and tried to push past and get fred! This exasperated Razoumikhin, and be seized Raskolnikoff firmly by the shoulders.
+" Alone 1 when you can hardly move, and your face is like a sheet, and you have hardly any breatb in your body ? W^at were you doing in the Crystal Palace ? Tell me instantly 1"
+“Get away!" Raskolnikoff said, and tried to push past and get fred! This exasperated Razoumikhin, and be seized
+Raskolnikoff firmly by the shoulders.
 
 “What! ^ou dare to say ‘getaway* to me? I tell you what I will do with you, Pll take you round the waist, wrap you up in a bundle, and run home with you, and Idck you in;« that's what I’ll do.” ,
 
@@ -3055,7 +3230,10 @@ What right have you to restrain me by force? You see I
 S|>eak in sober sense, do I not? l^ave me alone then, and
 cease your kindness. I may he ungrateful, I may be base, only let me! be. For God’s sake, do so 1 Go ! go ! go! ”
 
-He commenced collectedly and carefully, avoiding giving ofTence, alti^uugh this was ready to burst forth, and ended in heat and with a long-drawn breath, as in his scene with Looshin. Razoumikhin stood a little while in thought, and then withdrew his handc. “Well then, go!" he said, and Raskolnikuff went past him. “ Stop! ” he roared after him.* “Listen! 'I ake yourself off with your babble and fancies, and sit on your troubles as a hen on her eggs. There is no sign of life within you. You are made of oil, and have not a drop of blood in your veins. I believe not in such as you. Stop, 1 say, and hear to the end,” he cried with redoubled rage, as he saw Kaskoluikoff turn to go. “You know I have a gathering at my new place to-day. They are probably arriving now. I left my uncle there, and 1 must run back Look here, if you were not such a fool, such a confounded fool, an infernal fool with (Strangers—you sec I recognize your cleverness, but you arc .a fool, or else if you were not, you would come and join us, instca i of wearing out your boots. Will you make one of u.s? Zo^■!moff will be there. Cornel'^’
+He commenced collectedly and carefully, avoiding giving ofTence, alti^uugh this was ready to burst forth, and ended in heat and with a long-drawn breath, as in his scene with
+Looshin. Razoumikhin stood a little while in thought, and then withdrew his handc. “Well then, go!" he said, and
+Raskolnikuff went past him. “ Stop! ” he roared after him.*
+“Listen! 'I ake yourself off with your babble and fancies, and sit on your troubles as a hen on her eggs. There is no sign of life within you. You are made of oil, and have not a drop of blood in your veins. I believe not in such as you. Stop, 1 say, and hear to the end,” he cried with redoubled rage, as he saw Kaskoluikoff turn to go. “You know I have a gathering at my new place to-day. They are probably arriving now. I left my uncle there, and 1 must run back Look here, if you were not such a fool, such a confounded fool, an infernal fool with (Strangers—you sec I recognize your cleverness, but you arc .a fool, or else if you were not, you would come and join us, instca i of wearing out your boots. Will you make one of u.s? Zo^■!moff will be there. Cornel'^’
 
 “ No."
 
@@ -3110,9 +3288,11 @@ Rasicolnikoff looked quietly on, but the sight was extremely repulsive to him. T
 He ought to be at ten o’clock.” He turned round and looked about him, and then moved off in the direction of the district office. Hip, heart was empty and depiessed, and he strove again to drive off thought. No feeling of anguish came, neither was there any trace of that tierce energy which moved him when he Ibft th^i house to “put an end to it a.11.’*
 
 “ What will be the end of it ? The result lies in ray own will. What kind of end? Ah, we are all alike, and accept the bit of ground for our feet and live. Must this be the end?
-Shall I say the word or not ? Oh, how weary I feel! Oh, to lie down or sit anywhere! How foolish it is to strive against ■ my illness I Bah I What thoughts run through my brain I ” Thus he meditated as he went drowsily along tiie banks of the canal, until, turning to the right and then to the left, he reached the office building. He stopped short, however, and, turning down a lane, went on past two other streets, with no fixed purpose, simply, no doubt, to .give himself a few moments longer for reflection. He went on, his eyes fixed on the ground, until all of a sudden he started, as if sopie one had whispered in his ear. Raising his eyes he saw that he stood before the house^ at its very gates.
+Shall I say the word or not ? Oh, how weary I feel! Oh, to lie down or sit anywhere! How foolish it is to strive against ■ my illness I Bah I What thoughts run through my brain I ”
+Thus he meditated as he went drowsily along tiie banks of the canal, until, turning to the right and then to the left, he reached the office building. He stopped short, however, and, turning down a lane, went on past two other streets, with no fixed purpose, simply, no doubt, to .give himself a few moments longer for reflection. He went on, his eyes fixed on the ground, until all of a sudden he started, as if sopie one had whispered in his ear. Raising his eyes he saw that he stood before the house^ at its very gates.
 
-Quick as lightning, an idea rushed into his head, and he marched through the yard and made his way up t!.>e wellknown staircase to the fourth story. It was, as u^ual, very dark, and as lie reached each landing he peered almost with caution. There was the room newly-painted, where DJlpitri and Mikola had worked. I le reachetf the fourth landing and he paused before the murdered woman’s room m doubt. The door ipas wide open and he could hear voices within; this he had not anticipated. However, after wavering a little, he went straight lin. The room was being done up, and in it were some workmen. This astonished him—indeed, it would seem he had expected to find everything as he bad left it, even to the,dead bodies lying on the floor. But to see the
+Quick as lightning, an idea rushed into his head, and he marched through the yard and made his way up t!.>e wellknown staircase to the fourth story. It was, as u^ual, very dark, and as lie reached each landing he peered almost with caution. There was the room newly-painted, where DJlpitri and
+Mikola had worked. I le reachetf the fourth landing and he paused before the murdered woman’s room m doubt. The door ipas wide open and he could hear voices within; this he had not anticipated. However, after wavering a little, he went straight lin. The room was being done up, and in it were some workmen. This astonished him—indeed, it would seem he had expected to find everything as he bad left it, even to the,dead bodies lying on the floor. But to see the
 
 CRIME AND PUNISHMENT. 1351
 
@@ -3146,7 +3326,8 @@ Instead of replying, Raskolnikoff walker! to tfie outer door and, standing outsi
 
 “ Do you want to know ? Come to the porter. I will let you know." ^
 
-“Very weB, let us go; wc have finished. Are you ready, Aleshka ? ” »
+“Very weB, let us go; wc have finished. Are you ready,
+Aleshka ? ” »
 
 “ Come, then,”*said Raskolnikoflf indifierently, and he went before them downstairs. “ Porter I ” he shouted as he rdkehed the ground fk>or. •
 
@@ -3175,7 +3356,8 @@ Ask the porter tlicre—he knows m,i;,’* ' Raskolnikoff replied indifferently,
 
 “What for? Come, out you go, then, if you won*t explain yourself,” suddenly shouted the other porter, a huge fellow in a smock-frock, with a large bunch of keys round his waist; and he caught Raskolnikoff by the shoulder and pilched him into the street The latter lurched forward, but recovered himself, and, giving one look ai the speciaiors, went quietly away.
 
-“ Wluit shall I do now ? ” thought Raskolnikoff. He was standing on the bridge, near a crossing, and was looking ardund him as if expecting some one fb speak. But no one tpoke, and all was dark and dull, and dead as a stone—at least to him, and him alone. Suddenly, about two hundred .•^t?ps from him, at the. end of a street, a sound of voices wa? heard, and a crowd began to gather. In the middle of the road he could discern a carriage, at a standstill, and round about gleamed a number of lights. **What was thamatter?*’ R<askolnikoff went up to the crowd. He seemed to wish to take interest in the least incident, and coldly smilii^ as he thought that now it really fras derxided, he would hiinself up, aud Ikat all would soon be at an eadL
+“ Wluit shall I do now ? ” thought Raskolnikoff. He was standing on the bridge, near a crossing, and was looking ardund him as if expecting some one fb speak. But no one tpoke, and all was dark and dull, and dead as a stone—at least to him, and him alone. Suddenly, about two hundred .•^t?ps from him, at the. end of a street, a sound of voices wa? heard, and a crowd began to gather. In the middle of the road he could discern a carriage, at a standstill, and round about gleamed a number of lights. **What was thamatter?*’
+R<askolnikoff went up to the crowd. He seemed to wish to take interest in the least incident, and coldly smilii^ as he thought that now it really fras derxided, he would hiinself up, aud Ikat all would soon be at an eadL
 
 CHIMB AND PUNISHMENT.
 
@@ -3185,7 +3367,8 @@ CHAPTER VII.
 
 In the middle of the street stood a carriage^ to which wup harnessed a pair of fiery c^rey horses ; it was empty, the coach¬ man had descended to bold the horses’ heads. T&e police were there, and a number of people crowded round. One held a lantern, the ra)S of which were directed on some object lying in the road, at the very wheels of the carriage; every one had something to say, and, amidst the confusion, above aU could be heard thg coachman endeavouring to exculpate himself. Ra^koinikofT phshed his way through the crowd, and managed to obtain, at last, a glance al the cause of the comiflotion. On the ground lay a man insensible, with blowd streaming from bis face on to his shabby-genteel Clothes. He had been trampled under the horses’ feet, his face appeared literally beaten in ; evidently it yas no laughing matter.
 
-*' I was driving carefully enough,” exclaimed the coachmim, '*but the* drunken man did not see my light. I saw him crossing the street, and, just as he neared the horses, he began to reel about. I shouted, but it was too late; he fell before the horses. I pulled up at once, but the horses arc young and shy, and they trampled upon him. That’s how it happened.”
+*' I was driving carefully enough,” exclaimed the coachmim,
+'*but the* drunken man did not see my light. I saw him crossing the street, and, just as he neared the horses, he began to reel about. I shouted, but it was too late; he fell before the horses. I pulled up at once, but the horses arc young and shy, and they trampled upon him. That’s how it happened.”
 
 One or two out of the crowd shouted: “ Quite right, wef saw it all 1 ” The coaclvtian was not so very low-spirited ‘or frightened, and it was*eiddent the carriage belonged to some rich and distinguished personage, who was av/aiting its arrival somewhere. 'I'he police acted accordingly, and prepared to carry the injured man to the hospital; lio one knew his name.
 Meanwhile, Raskolnikoff had pushed still nearer, arid just then the light from the lantern shone on the lace of the unfortunate man. He recognized him.
@@ -3203,7 +3386,9 @@ Helpers were soon found; they raised the man and bore him away. The house was ha
 
 Catherine Ivanovna, as usual, was feeling ill, and walking to and fro, wth her hands pressed to her forehead, muttering to herself, and constantly coughing. Occasj.onally she would stop to speak to her eldest daughter, the tfen-year-old Polenka, who kept her great wise eyd^ fixed upon her, although engaged at tbe time in undressing her little brother, who had been unwell all the day, 'in order to put him to bed. The still younger sister stood near, waiting for her turn to be relieved of her rags. The.outer door was dosed, in order to keep out the tobacco smoke rising from the floor below and added to the cough of the poor consumptive woman. Catherine Ivanovna, it appeared, had been in worse health this week; the red spot on iier cheek burned more brightly than ever.
 
-** You cannot think, you cannot even imagine, Polenka,” said she, as she continued her march, “ the style in which we lived at papa's, and how happy we were, until this drunkard brought me and all of you children lo ruin. Papa was a Colonel and almost the Governor, ;there was only one step higher for him; and everybody used to say to him, * We ajready look upon you, Ivan Michailitch, as our Governor,' when I—when I—oh'l wretched life!**—(she clutched at her throat to ease a fit of coughing)—''when 1 appeared at the ball at the Commander’s. Princess Bezeemelnaya uked as 1 passed with your father, Polya: ^ Is that the noble girl who danced with a shawl at the commencement of the holidays?*— You must sew that hole uf; see ^to it at once and darn it, as I
+** You cannot think, you cannot even imagine, Polenka,” said she, as she continued her march, “ the style in which we lived at papa's, and how happy we were, until this drunkard brought me and all of you children lo ruin. Papa was a
+Colonel and almost the Governor, ;there was only one step higher for him; and everybody used to say to him, * We ajready look upon you, Ivan Michailitch, as our Governor,' when I—when I—oh'l wretched life!**—(she clutched at her throat to ease a fit of coughing)—''when 1 appeared at the ball at the Commander’s. Princess Bezeemelnaya uked as 1 passed with your father, Polya: ^ Is that the noble girl who danced with a shawl at the commencement of the holidays?*—
+You must sew that hole uf; see ^to it at once and darn it, as I
 taught you.—My cough! oh dear I it will tear me to pici|ps 1 —
 And then it was that Prince Tschegolsky, who had just airived from St. Petersburg, asked me to dance a roasurka with him; the very next day he wished to make proposals for me, but I thanked him* in flattering terms and told him 'my heart was given to another. That other was your father, child. My fatlier was fearfully angered about it!c—Is the water ready ?
 Give roe the .shirt and stockings, Leda** (turning to the young
@@ -3221,7 +3406,8 @@ child). ** I must wash your things, too, to-night—God! what is that ? Again ! 
 On the sofa, there, place his head so," said Raskolnikoff.
 Run over in the street, drunk," shouted some one from the landing.
 
-Catherine Ivanovna stood erect, deadly pale, and breathing with difficulty. The children were frightened, an?i the little Leda gave a screaiw, agd ran to Polya and clutched at her dress, trembling the while. Having sqpn Marmeladoff properly laid down, Kaskolnikolf now turned to the wife. •
+Catherine Ivanovna stood erect, deadly pale, and breathing with difficulty. The children were frightened, an?i the little
+Leda gave a screaiw, agd ran to Polya and clutched at her dress, trembling the while. Having sqpn Marmeladoff properly laid down, Kaskolnikolf now turned to the wife. •
 
 “ For heaven's sake, be calm, do not be alari^ed !" said lie quickly. “ He was crossing a street and was knocked down by a carriage. Do not distress yourself--he will come to. I ordered him to be brought herd? You know me.* I was here once, you recollect? He will recover, I will pay!"
 
@@ -3258,7 +3444,9 @@ crowd bark., From every floor the occupants poured, and, after hesitating at the
 
 What have you come here to look at—with cig.'uettes too! he, he, he!—^and hats on! Have you no respect for the dying ? Away 1 Be off! ”
 
-A violent fit of coughing stopped her further speech, but her words were of avail. Catherine Ivanovna seemed to he rather feared—at any rate, the crowd began to fall back towards the door, having gratified tfiat secret feeling of satisfaction at witnessing distress from <vhich no man is free, though it may be accompanied by most sincere feelings of pky and corami.seratior. Some one in the crowd here made a suggestion to take the wounded man to the hospital, which Catherine Ivanovna no sooner heard than she rushed to the door to lecture the crowd again. Hs-re she encountered Madame Lippevechzel, who, hearing of the accident, was making her w'ay into the room in O'der to see how matters stood. She was an extremely chcleric and disorderly German woman.
+A violent fit of coughing stopped her further speech, but her words were of avail. Catherine Ivanovna seemed to he rather feared—at any rate, the crowd began to fall back towards the door, having gratified tfiat secret feeling of satisfaction at witnessing distress from <vhich no man is free, though it may be accompanied by most sincere feelings of pky and corami.seratior. Some one in the crowd here made a suggestion to take the wounded man to the hospital, which
+Catherine Ivanovna no sooner heard than she rushed to the door to lecture the crowd again. Hs-re she encountered
+Madame Lippevechzel, who, hearing of the accident, was making her w'ay into the room in O'der to see how matters stood. She was an extremely chcleric and disorderly German woman.
 
 ** ! Mein Gotti '*—clasping her hands. “ Your drunken
 
@@ -3274,11 +3462,15 @@ her place,” and even now could not deny herself this
 
 pleasure.) “ Amalia Ludvigovna-” ’
 
-*'l h<i)ve told you time after time not to dare to call me Amalia Ludvigovna, but Amalia Ivanovna.”
+*'l h<i)ve told you time after time not to dare to call me
+Amalia Ludvigovna, but Amalia Ivanovna.”
 
 “ You are not Amalia Ivanovna, you are Amalia Ludvigovna.
 I am not one of your low flatterers, like Mr. Lebftiatnikoff, who is grinning there at the door.” (This gentleman was really there, and saying, with a radiant face, “ Now they grapple!”) ”1 shall always call you Amalia Ludvigovna, and really I cannot understand why this title does not^lea.»!e you.
-You see yourself what has befallen my husband. 1 ask you at once to close the doT)r and let no one enter, otherwise 1 swear to-morrow your conduct shall be reported to the Governor-General. I'he Prince knew me in his youth, and reooll^ts Simon Zacharovitch very well, and has shown him many kindnc.sses. Every one knows that my husband had many powerful friends and protectojp, whom he abandoned from feelings of delicacy, as he knew his own unhappy weakness; and now>even now, one helps us (pointing to Raskolnikofl), this noble-minded young man who has me.'ins and connections, whom my husband knew as a child. And rest assured, Amalia Ludvigovna-”
+You see yourself what has befallen my husband. 1 ask you at once to close the doT)r and let no one enter, otherwise 1 swear to-morrow your conduct shall be reported to the Governor-
+General. I'he Prince knew me in his youth, and reooll^ts
+Simon Zacharovitch very well, and has shown him many kindnc.sses. Every one knows that my husband had many powerful friends and protectojp, whom he abandoned from feelings of delicacy, as he knew his own unhappy weakness; and now>even now, one helps us (pointing to Raskolnikofl), this noble-minded young man who has me.'ins and connections, whom my husband knew as a child. And rest assured,
+Amalia Ludvigovna-”
 
 All this was ypoken very quickly, but coughing at times sadly interfered with Catherine Ivanovna’s eloquence.* At this moment the dyir^ man revived and moaned, and the wife ran back to him. Mgirtpela^ioff opened his eyes, and fixed an unexpressionless look upon Raskolnikoff, who was standing near. His breath came with difficulty and rarely, whilst la^e drops of perspiration stood on his f^drehead, and the blood oozed from his injured lips. Catherine Ivanovna watched him with a stern look, but from her eyes ran a few tears. ‘
 
@@ -3328,14 +3520,17 @@ M3
 
 kept augmenting. Only one dim candle lighted up the whole scene.
 
-At this moment the crowd opened its ranks to let little Polenka pass, who had run for her sister. She was quite out of breath, and, catching her mother’s eye, went up to her and said, She is coming, I met her in the street.” A young girl made her way quietly and timidly through the centre of the crowd, and strange indeed was her unexpected appearance in the room, in the midst of poverty, rags, di.stress, and death itself. She, too, was in rags, and her clothes worthless, although decked out for the street with all the glaring promiifbnce of her kind. Sonia ram.-iined^t the threshold of the inner door, and stood there looking as one in a grange place, who knew
+At this moment the crowd opened its ranks to let little
+Polenka pass, who had run for her sister. She was quite out of breath, and, catching her mother’s eye, went up to her and said, She is coming, I met her in the street.” A young girl made her way quietly and timidly through the centre of the crowd, and strange indeed was her unexpected appearance in the room, in the midst of poverty, rags, di.stress, and death itself. She, too, was in rags, and her clothes worthless, although decked out for the street with all the glaring promiifbnce of her kind. Sonia ram.-iined^t the threshold of the inner door, and stood there looking as one in a grange place, who knew
 
 3 obody. Her gaudy attire, her coloured silk dress with its isplaced train, the light boots, the parasol (quitp unnecessiry at night), her little round hat trimmed with flaming scarlet feathers, all made a striking figure in such a scene. From under her hat appeared a p(^r little wan and frightened countenance, with open mouth and eyes, immovable from tercor. Sonia was small and slightly built, with fair hair and complexion, and possessed very attractive blue eyes. She continued to stand there, breathing heavily from having hurried, until some whij».'ering amongst the crowd, evidently al)out her, reached her ears. She cast down her eyes, and advanced farther into the room, although barely beyond the threshc^d.
-The last sacraments Hhd now been administered, and Catherine Ivanovna went up to th^ dying man. The priest prepared to retire, and, before leaving, turned to say one or two words of consolation to her. * *
+The last sacraments Hhd now been administered, and Catherine
+Ivanovna went up to th^ dying man. The priest prepared to retire, and, before leaving, turned to say one or two words of consolation to her. * *
 
 “What will become of these?” she asked, pointing to her children.
 
-“God as merciful, lady. Trust in tlie power of the Most High,” commenced the priest.
+“God as merciful, lady. Trust in tlie power of the Most
+High,” commenced the priest.
 
 “ He is not merciful to us.” ^
 
@@ -3360,11 +3555,13 @@ Cather'ne Ivanovna turned again to the dying man, and rubbed the perspiration an
 
 Her cough stopped furthdir words, and slie was obliged l^ain to hold her throat with one hand, whiUt with the other she placed a iiandkerchief to her mouth. She withdrew it as soon as the fit had subsided, and held it out to the priest. It was full of blood. He turned his head away, and said nothing.
 Marmeladofi’ seemed now in great pain, and his eyes were rigidjy staring at his wife, who was now anew bending over hipi. He was evidently endeavouring to say something to her; his lips moved, and an indistinct sdiind came from them.
-Catherine Ivanovna divined chat he yfished to ask her pardon, (tod at once cried harshly to him:
+Catherine Ivanovna divined chat he yfished to ask her pardon,
+(tod at once cried harshly to him:
 
 Keep quiet 1 husUl There is no need. I know what you want to say."
 
-The dying buiiband refrained from further efforts, but at the same moment his now wandering eyes fell upon hie daughter Sonia, standi tig uC the door. At first he did not recognise her, ns she was standing in the shade. “ Who is that ? " he asked, in a thick, hoarse voire, a^is face assumed an aspect ^terror, his eyes glaring wildly where his daugnler stooa. ^
+The dying buiiband refrained from further efforts, but at the same moment his now wandering eyes fell upon hie daughter
+Sonia, standi tig uC the door. At first he did not recognise her, ns she was standing in the shade. “ Who is that ? " he asked, in a thick, hoarse voire, a^is face assumed an aspect ^terror, his eyes glaring wildly where his daugnler stooa. ^
 
 “ Lie still 1 will you f ” cried Cathciine Ivanovna.
 
@@ -3378,7 +3575,9 @@ CRIME AND PUNISHMENT.
 
 “ He is gone I ” cried Catherine Ivanovna, gazing at the corpse of her husband. **What shall 1 do now? How to bury him? And how shall I feed them ?”
 
-kaskolnikoff came up to Catherine Ivanovna. Catherine Ivanovna,” he begar^ “ last week your dead husband imparted to me the history of h!s life and all his circumstances. Be assured th.at he spoke of you with thS Inghest respect That i^.;ne evening when I learned bow devoted he was to ybu all, and how he loved and esteemed you es{.)eciany, Catherine Ivanovna—spite of his unhappy weakness, that moment saw us friends. Allow me now to assist to discharge a debt to my dear friend. Here are twenty roubles; if they are of use to you in ycnir need, then—I—in a word—I will come again; to¬ morrow—to-morrow without fail—that is, perhaps, to-morrow, again. Adieu!”
+kaskolnikoff came up to Catherine Ivanovna. Catherine
+Ivanovna,” he begar^ “ last week your dead husband imparted to me the history of h!s life and all his circumstances. Be assured th.at he spoke of you with thS Inghest respect That i^.;ne evening when I learned bow devoted he was to ybu all, and how he loved and esteemed you es{.)eciany, Catherine
+Ivanovna—spite of his unhappy weakness, that moment saw us friends. Allow me now to assist to discharge a debt to my dear friend. Here are twenty roubles; if they are of use to you in ycnir need, then—I—in a word—I will come again; to¬ morrow—to-morrow without fail—that is, perhaps, to-morrow, again. Adieu!”
 
 He rapidly passed out of the room, and made his way through the crowd to the stairs, where he came face to face with Nicodemus 'I'homich, who having heard of the misfor¬ tune, was hastening up. They had not met since the sedne in the office, but j^fcodemus lliomich recognized him iin mediately.
 
@@ -3392,7 +3591,8 @@ a kind man, I know,” he finished, with a smile, as he looked straight into the
 
 “ Yes, I am all over blood,” Raskolnikoflf answered with a peculiar glance. He smiled and tossed his head, and passed downstairs.
 
-He descended quietly without hurrying. A new life seetfted welling up within him,«a feeling akin to that of a condemned Iran upon suddenly receiving his pardon. Half-way down the
+He descended quietly without hurrying. A new life seetfted welling up within him,«a feeling akin to that of a condemned
+Iran upon suddenly receiving his pardon. Half-way down the
 
 146 CRIME AND PUNISHMENT.
 
@@ -3423,7 +3623,8 @@ Instead of a reply, he saw the child draw nearer to him; and her swollen lips we
 
 “ And you learned to prey ? " ,
 
-*‘Oh, y.9s~loiig ago. 1 used to pray myself, and Kti^a and Leda prayed aloud together with mamma. First they prayed to * Oar Lady,* and then prayed, * God, forgive and bless dear sister Sonia,* ^and then, * Lord, pardon and bl^ss our other papa,* because our old papa was dead, and this was our new* one, and we prayed for him, too."
+*‘Oh, y.9s~loiig ago. 1 used to pray myself, and Kti^a and
+Leda prayed aloud together with mamma. First they prayed to * Oar Lady,* and then prayed, * God, forgive and bless dear sister Sonia,* ^and then, * Lord, pardon and bl^ss our other papa,* because our old papa was dead, and this was our new* one, and we prayed for him, too."
 
 “ Polya, my name is Rodion; when you pray, pray for mo too, for Rodion—nothing else."
 
@@ -3455,7 +3656,8 @@ t43 CKIME AND PUNISHMENT.
 he waa not a man who generally showed the effect of his potations.
 
 “I am only corae to tell you that you have won your bet.
-I cannot though, make one ot you. 1 am so weak, that 1 shall fall down directly. That is all, and, now, good'bye !
+I cannot though, make one ot you. 1 am so weak, that 1
+shall fall down directly. That is all, and, now, good'bye !
 Come to me to-morrow.”
 
 ** l.i'l me accompany you home since you are so weak.”
@@ -3468,7 +3670,8 @@ Zowmoff came out with a certain amount of readiness, and looked with ^ome curios
 
 “Certainly,” replied Raskolnikoff.
 
-*'lt is a good thing you are going to see iiim home,” Zosimoff retnaiked to Kiuoumtkhin. What to-morrow will bring we shall see, but to-day he is not so bad; there is a remarkable change.”
+*'lt is a good thing you are going to see iiim home,”
+Zosimoff retnaiked to Kiuoumtkhin. What to-morrow will bring we shall see, but to-day he is not so bad; there is a remarkable change.”
 
 “ Do you know whai Zosimoff whispered to me as we came out?„” said Kazoumikhin as soon as tliey were in the street.
 “I did not tell you then, l>ccause there were fools about:
@@ -3543,7 +3746,8 @@ During thiS half-hour they had been entertained by N astasia, who was standing b
 
 “Nothing, nothing! ’’ he cried out to them, “this is only a swK*ijn. Water! He .will soon come to himself and be all right. The doctor said so."
 
-And Razoumikliin seized Dounia by tiie hand and ahno^t dragged her Jorward to “see him come to hinisehV’ The moiher and sister looked on Razoumikhin with feelin::s o: gratitude, as one providend^Ily sent; they had already learned from Na.stasia what this “ hvely yobng man," as she rail«^him, Iv'd hcent to Rodia in his Ilhiess, in the Course of her coni'.deulial coi'.v«:ibaiiou with Douuiaand Pulci'.eria Alexandtovna.
+And Razoumikliin seized Dounia by tiie hand and ahno^t dragged her Jorward to “see him come to hinisehV’ The moiher and sister looked on Razoumikhin with feelin::s o: gratitude, as one providend^Ily sent; they had already learned from Na.stasia what this “ hvely yobng man," as she rail«^him,
+Iv'd hcent to Rodia in his Ilhiess, in the Course of her coni'.deulial coi'.v«:ibaiiou with Douuiaand Pulci'.eria Alexandtovna.
 
 PART III.
 
@@ -3559,12 +3763,14 @@ Ra.ckolniko^f half-ro^ and sat upon the courh ; then, after cutting short the fl
 
 “ 1 will stay with him,” said Razoumikhin briskly; “I will not leave his side for a minute; my guests may look after themsel;^'es and take aftront if they choose ! JJesitfes, rny uncle is there to play the hof»t.”
 
-“ How can I ever thank you enough ? ’ began Pulcheria Alexandrov^a, again pressij^S Ras^tolnikofTs hnnd, but her sorcut her short.
+“ How can I ever thank you enough ? ’ began Pulcheria
+Alexandrov^a, again pressij^S Ras^tolnikofTs hnnd, but her sorcut her short.
 
 “ 1 cannot, I cannot do witli it,” repealed he in an agonized voice, “ do not keep on tormenting me ! Go away a4 once !
 I cannot st^nd it!”
 
-“ Let us go, mamma,” whispered Dounia in an.xious tone, “ let us leave the room for the present at any rzuf our' presence merely worties him.”
+“ Let us go, mamma,” whispered Dounia in an.xious tone,
+“ let us leave the room for the present at any rzuf our' presence merely worties him.”
 
 “And am I not to spend a single minute .with him aftf'
 
@@ -3574,7 +3780,8 @@ CRIME AND PUNISHMENT.
 
 *52
 
-being parted from him these three years ? ** groaned Pulcheria Alexandrovna.
+being parted from him these three years ? ** groaned Pulcheria
+Alexandrovna.
 
 “Wait a bit,” said RaskolnikofT, “you are always interrupt¬ ing me, and making me forget what I w'as about to say. Have you seen Looshin ? ”
 
@@ -3588,7 +3795,8 @@ the <levil niiglii lake him-” *
 
 “ What do you mean, Rodia ? You could not surely ?—it is
 
-not, possible! ” began the terrified niotlier, but a glance at Dounia prevented her from proceeding further.
+not, possible! ” began the terrified niotlier, but a glance at
+Dounia prevented her from proceeding further.
 
 Euxodia Romanovna stood with her eyes fixed on her brother waiting for a^further explanation. The two ladies felt cruelly perplexed, having already heard of the quarrel through Nastasia, who had given some account of it after her own fashicAi and to the best of her com prehension.
 
@@ -3596,7 +3804,8 @@ Euxodia Romanovna stood with her eyes fixed on her brother waiting for a^further
 
 “Good heavens!” cried Pulcheria Alexandrovna.
 
-^Only consider what you are saying, brother?” said Euxodia Romanovna vehemently, but she restrained herself, and added in a gentle tone : “ Perhaps you are not quite yourself at this moment—you are feeling tired?”
+^Only consider what you are saying, brother?” said Euxodia
+Romanovna vehemently, but she restrained herself, and added in a gentle tone : “ Perhaps you are not quite yourself at this moment—you are feeling tired?”
 
 Do you think I am'wandering ? No. You are going to marry Igoshin on my account. 1 will not accept the sacrifice.
 So you will just write to him to-morrow a.nd break^ off the engagement. Bring me your letter to read in the morningi and it will be all settled.”
@@ -3644,7 +3853,8 @@ This conversation iook place^on the landing just outside the landlady’s door. 
 
 CRIME AND PUNISHMENT
 
-ing the light. Razoumikhin was in a state of great excitement Halt' an hour earlier, when he had been taking Raskolnikofif home, he had been most loquacious, and was conscious of it; still his head had remained clear, in spite of the immense quan¬ tity of wine he had taken in the course of the evening. He had now ftillen into an ecstatic state, heightened by the effects of the lieady liquor. He had caught hot!) ladies by the hand, and began to harangue them in the most unconstrained fashion, attempting to convince them and add emphasis to each word by squeezing their fingers, while his eyes remained fixed on Euxodia Romanovna. The poor women, suffering from his grasp, endeavoured from time lo time ko disengage the fingers imprisoned in hl.s large lx>ny hand, but he paid no heed, and only clasped them all the tighter, never thinking of the pain hq was inflicting.. Had they asked him to oblige them by thiowirg himself down liead foremost, he wou’d have done it in an instant. Pulchcria Alc-xan^lrovna felt RazoumVehin to be very eccentric, and his grip ternble;*still she thought of her Rodia, and 80 closed her eyes to the peculiar manner of thp }OLiQg man, who seemed to have been sent so providentially to licr aid.
+ing the light. Razoumikhin was in a state of great excitement
+Halt' an hour earlier, when he had been taking Raskolnikofif home, he had been most loquacious, and was conscious of it; still his head had remained clear, in spite of the immense quan¬ tity of wine he had taken in the course of the evening. He had now ftillen into an ecstatic state, heightened by the effects of the lieady liquor. He had caught hot!) ladies by the hand, and began to harangue them in the most unconstrained fashion, attempting to convince them and add emphasis to each word by squeezing their fingers, while his eyes remained fixed on Euxodia Romanovna. The poor women, suffering from his grasp, endeavoured from time lo time ko disengage the fingers imprisoned in hl.s large lx>ny hand, but he paid no heed, and only clasped them all the tighter, never thinking of the pain hq was inflicting.. Had they asked him to oblige them by thiowirg himself down liead foremost, he wou’d have done it in an instant. Pulchcria Alc-xan^lrovna felt RazoumVehin to be very eccentric, and his grip ternble;*still she thought of her Rodia, and 80 closed her eyes to the peculiar manner of thp }OLiQg man, who seemed to have been sent so providentially to licr aid.
 
 Euxodia Romanovn.i, indeed, shared her motbr i’s ar-.xieties, but, though not naturally timid, she could not endure the fiery glances cast on her by her brothers friend without some feel¬ ings of surprise, and even uneasiness, ilad it not been fortho unbounded conridence in this singular man witii which Nastasia’^
 account had inspired iier, she would have made her e 5 ca|>e at
@@ -3669,7 +3879,8 @@ a foob If you must know, sheJias fallen in love ^ith me; and she would be sure t
 
 I.et us go, mamma,” said Euxodia Romanovna, “ 1 feci sure he will keep his promise. Docs not my brother owe his life to his care ? And if the doctor really consents to sp«nd the night here, what^erc could we wish?”
 
-‘*Come, you understand me, you are an angel!” cried Razeumikhin enthusiastically. Let us be ofi't Nastasia, go upstairs at once with the light, and ^tay by him; I shall’be back in a quarter of an hour.”
+‘*Come, you understand me, you are an angel!” cried
+Razeumikhin enthusiastically. Let us be ofi't Nastasia, go upstairs at once with the light, and ^tay by him; I shall’be back in a quarter of an hour.”
 
 Pulclwria Alexandrovna, though not altogei her* convinced, made no more objections. Razoumikhin seized both ladies by the arm, and half-led, half-dragged them Uown the stairs.
 The mothef still felt som^ anxit^: “He can bestir himself certainly, and wdshes to do all he can for us; but can we depend on any promises he makes in hi.s present cdl^idition ? ’ • The young man divined her thoughts. ,
@@ -3686,18 +3897,23 @@ Be angry with any one else you like, but not with me ! I am his fricn«1, and co
 
 “What are you saying?” cried the mother.
 
-V Is*it possible that the doctor can have said so?” asked Euxodia Romanovna in alarm.
+V Is*it possible that the doctor can have said so?” asked
+Euxodia Romanovna in alarm.
 
-“ He did, but he is mistaken, completely mistaken. He had given Rodi.i^ome medicine, a^>owder, which I saw; and, just then, you arrived. Well, it would have been better if you had waited till to-morrow. We did well to retire. In* another Iiour Zosimoff himself will come, and report to you on his con¬ dition. J^e is not intoxicated, and I shall be all right by then.
+“ He did, but he is mistaken, completely mistaken. He had given Rodi.i^ome medicine, a^>owder, which I saw; and, just then, you arrived. Well, it would have been better if you had waited till to-morrow. We did well to retire. In* another
+Iiour Zosimoff himself will come, and report to you on his con¬ dition. J^e is not intoxicated, and I shall be all right by then.
 But why did I get so terribly excited? Because the wretched fellows drew me into a discussion, and I have vowed never to argue with any one again ! They will talk such stuff! A little more, and 1 should have seized them by (he throat! 1 left my
 
 uncle there to preside over the enter/ainment. Well, would wu credit it? 'riiey are partisans of complete impersonality ; supreme progress, in their eyes, is to be as little resemblance as possible to oneself. We Russians have chosen to live on other people’s ideas, and we are saturated with them. Is it true? Is what I say true?” cried Razoumikhin, squeezing both ladies’ hands.
 
-" Oh, good gracious! I know nothir.g about it,” said poor Pulchcria Alexandrovna. ^
+" Oh, good gracious! I know nothir.g about it,” said poor
+Pulchcria Alexandrovna. ^
 
-'* Yes, yes—though 1 cannot agree with you in every point,” added Euxodia Romanovna gravely. Scarcely had she uttered these words when a cry of pain escaped her, provoked by Razoumikhin's energetic shake of her hand. ^
+'* Yes, yes—though 1 cannot agree with you in every point,” added Euxodia Romanovna gravely. Scarcely had she uttered these words when a cry of pain escaped her, provoked by
+Razoumikhin's energetic shake of her hand. ^
 
-“Yes, yes! say? Well then, you are a fountain of ‘goodness and purity and reason and perfection I ” exclaimed the young man, transported with joy. “-Give me your hand, give it to me, and let me have yours, too, that I may fall upon
+“Yes, yes! say? Well then, you are a fountain of
+‘goodness and purity and reason and perfection I ” exclaimed the young man, transported with joy. “-Give me your hand, give it to me, and let me have yours, too, that I may fall upon
 
 CRIME AND PUNISHMENT.
 
@@ -3709,7 +3925,8 @@ my knees and kiss them this instant! ” And down he went in the centre of the {
 
 “ Please get up,” said Dounia, laughing, though ihe could not help feeling rather uneasy also.
 
-“Never, never, unless you give roe your hands! There! now 1 am up, and we will walk on. 1 am an unlucky idiot, quite unworthy of you, and blush to think that I am in liquor at this moment —1 am not worthy to love you, but all who are not perfect brutes must kneel and bow down before you That is why I did hr^mage. Here are y 6 ur lodgings, ai)d Peter Petrovilch deserved to be turned out by Rodion for putting you.here I How dared he lodge you in such a*place?—it is scandalous ! 1 )o you know the sort of people that live here ^
+“Never, never, unless you give roe your hands! There! now 1 am up, and we will walk on. 1 am an unlucky idiot, quite unworthy of you, and blush to think that I am in liquor at this moment —1 am not worthy to love you, but all who are not perfect brutes must kneel and bow down before you That is why I did hr^mage. Here are y 6 ur lodgings, ai)d Peter
+Petrovilch deserved to be turned out by Rodion for putting you.here I How dared he lodge you in such a*place?—it is scandalous ! 1 )o you know the sort of people that live here ^
 
 And are you engaged to this pan? Well, 1 n^ust say that your future husband is an uncommonly queer sort of fellow !"
 
@@ -3754,28 +3971,36 @@ CRIME AND PUNISHMENT.
 these were the only irregularities in her profile, and gave a peculiarly firm and .ilmost hauglity cast to her beauty. The expression of her face was usually grave and pensive, whicli made it look all the more chaitning when suddenly enlivened by the gay smile of youth. Razoumikhin had ijevcr seen anything to equal it; he was ardent, sincere, honest, and frank, strong as a knight of romance, and over heated by wine—so it was easy to explain his infatuation. Besides, as chance would have it, he saw Dounia for the first time at a moment when her features were to some extent transfigured by tender affec¬ tion and the delight of seeing Rodia; her expression turned to one of indignant pride on receiving her brother’s insolent com¬ mands—and the conquest was complete.
 
 * He had only spoken the truth, when he had declared imhis
-drunken frankness that Piascovia Paulovna, Haskulnikoff’s eccentric landlady, might be jealous not merely of Euxodia Romanovna, but even of Pulchieria Alexandrovnajierself. The latter had retaint:d sonie traces of her former beauty, though she was*how three and-lorty; and she did not look her age, as is often the cose with women who preserve their lucid faculties, vivid perceptions, an.i pure, honest, warm hearts to the verge of old age. Her hair, indeed, had begun to turn grey and grow thin; lines had already gathered round her eyes, and sorrow and care had stamped themselves on her cheeks* still she was handsome • She might have sat for a portrait^ of Dounetchka some twcftty years later, with.out the projecting under-lip which gave so much character to the face of the young girl. Pulcheria Alexandrovna was affectionate and sensitive by nature, but not weak; though timid and inclined to yield, she could make a stand when principle, honesty, or convictiqns were at stake.
+drunken frankness that Piascovia Paulovna, Haskulnikoff’s eccentric landlady, might be jealous not merely of Euxodia
+Romanovna, but even of Pulchieria Alexandrovnajierself. The latter had retaint:d sonie traces of her former beauty, though she was*how three and-lorty; and she did not look her age, as is often the cose with women who preserve their lucid faculties, vivid perceptions, an.i pure, honest, warm hearts to the verge of old age. Her hair, indeed, had begun to turn grey and grow thin; lines had already gathered round her eyes, and sorrow and care had stamped themselves on her cheeks* still she was handsome • She might have sat for a portrait^ of
+Dounetchka some twcftty years later, with.out the projecting under-lip which gave so much character to the face of the young girl. Pulcheria Alexandrovna was affectionate and sensitive by nature, but not weak; though timid and inclined to yield, she could make a stand when principle, honesty, or convictiqns were at stake.
 
-Within twenty minutes of Kazoumikhin’s departure, two light taps were heard at the door. He was back again. **I am not comingin. 1 have ncy tiuiq,'^ was his hasty declaration when the door opened. ** He is sleeping like a lamb, and I ordy hope it may last for ten hours I Nastasia is with him, and * has orders to stay till I return. Now 1 am off in search of Zosimoff. He will bring you his report, and then you must go to bed, for I can see how tired you are.” He had scarcely uttered these words when he vanished.
+Within twenty minutes of Kazoumikhin’s departure, two light taps were heard at the door. He was back again. **I am not comingin. 1 have ncy tiuiq,'^ was his hasty declaration when the door opened. ** He is sleeping like a lamb, and I ordy hope it may last for ten hours I Nastasia is with him, and * has orders to stay till I return. Now 1 am off in search of
+Zosimoff. He will bring you his report, and then you must go to bed, for I can see how tired you are.” He had scarcely uttered these words when he vanished.
 
-**What an active, obliging young man!” exclaimed Pulcheria Alexandrovna, delighted. •
+**What an active, obliging young man!” exclaimed Pulcheria
+Alexandrovna, delighted. •
 
 x6o CRIME AND PUNISHMENT.
 
-“ He certainly seems extremely kind I ” replied Euxodia Romanovna with some warmth, and she began to pace up and down the room again.
+“ He certainly seems extremely kind I ” replied Euxodia
+Romanovna with some warmth, and she began to pace up and down the room again.
 
 About an hour afterwards, steps were heard along the corridor, ^nd another knock at the door. This time the two women were confidently awaiting the fulfilment of Razouniikhin’s promise; and he returned, accompanied by Zosimoff.
 The latter had not hesitated a second about leaving the banquet to visit Raskolnikoff, but his friend had more difficulty in persuading him to cal! upon the ladies, as he placed little faith in Ra/.oumikhin’s assertions, believing him to be still in liquor. The doctor’s self-esteem, however, was soon reassured and even fl;ith*red, for he found himself regarded as an or.nie. During the ten minutes he remainecr, he succeedetf in allaying Pulcheri.i Alexandrovna’s anxiety.
-He showed the greatest interest in his patient, while expressing himself in gc-we and reserved language, as becomes a doctor of twenty-seven called in to a critical case. He never wan¬ dered from his subject or attempted to enter intd general convcrsaiion. Tliough he had at once noticed Euxodia Romanovna’s beauty, he did not allow himself to pay her the slightest attention, but addressed all his remarks to Pulcheria Alexandrovna.
+He showed the greatest interest in his patient, while expressing himself in gc-we and reserved language, as becomes a doctor of twenty-seven called in to a critical case. He never wan¬ dered from his subject or attempted to enter intd general convcrsaiion. Tliough he had at once noticed Euxodia
+Romanovna’s beauty, he did not allow himself to pay her the slightest attention, but addressed all his remarks to Pulcheria Alexandrovna.
 
 All this was gratifying to the mother. He declared Raskolnil^off to be now in a most satisfactory* condition. He con¬ sidered his patient’s illness to he owrng partly to the low material condition in which he had been living for some months past, but to have its origin likewise in mental causes : it was a complex product of various pliysical and [isychological influences, such as preoccufation, care, anxiety, apprehension, brooding, etc ZosimofT, having noticed, witliout appearing to do so, that Euxodia Romanovna was listening with mailed attention, proceeded to dilate complacently on this theme.
-When Pulcheria .Mexandrfftpo asl^ed with timid anxiety if he lud not observed symptoms of insanity in her son, he 'j%>lied, with a calm, frank smile, that the meaning of his words had l)een nnuch exaggerated He had certainly noticed a fixed idea, somewhat resembling monomania, in the ^patient, and this all the more because he (Zosimoff) was now directing his attention espt'cially to this most interesting branch of m^ical study. “But we must take into consideration," added he, “ that up to to day my patient has been constantly delirious,
+When Pulcheria .Mexandrfftpo asl^ed with timid anxiety if he lud not observed symptoms of insanity in her son, he 'j%>lied, with a calm, frank smile, that the meaning of his words had l)een nnuch exaggerated He had certainly noticed a fixed idea, somewhat resembling monomania, in the ^patient, and this all the more because he (Zosimoff) was now directing his attention espt'cially to this most interesting branch of m^ical study. “But we must take into consideration," added he,
+“ that up to to day my patient has been constantly delirious,
 
 CRIME AND PUNISHMENT. i6x
 
 and that the arrival of his friends cannot fail to distract his mind, assist him to regain strength, and exercise a beneficial influence—that is, if we can secure him against any fresh shock,” ended he, significantly. Then he rose and bowed both ceremoniously and cordially, taking his leave amidst thanks and blessings, and a profusion of grateful acknowledg¬ ments. Euxodia Romanovna even held out the little hand which he had never attempted to touch. In short, the doctor retired delighted with his call, and still more with himself.
 
-“We will talk everything over to-morrow; go to bed at once, now; it is high time for you to take some rest,” were Razouniikhin’s orders, as he went out with ZosimoflT. “I shall bring you news the first thing to-mormw,”
+“We will talk everything over to-morrow; go to bed at once, now; it is high time for you to take some rest,” were
+Razouniikhin’s orders, as he went out with ZosimoflT. “I shall bring you news the first thing to-mormw,”
 
 • “That Euxodia Romanovna is certainly a charming#yojing girl!” observed Zosimoff, quite simply, as soon aa they «erc in the street.
 
@@ -3799,18 +4024,21 @@ But that is not the question now; what I have to tell you is that I am going to 
 
 ** 1 ara not suggesting anything.”
 
-“She is a modest w^man, my friend—quiet and timid, chaste as Diana, and withal most sensitive and affectionate! I Would to heaven you would rid me of her. She lavishes so many attentions upon me thvit I am wearied of them, and will hand them over to vou ! ” • *“
+“She is a modest w^man, my friend—quiet and timid, chaste as Diana, and withal most sensitive and affectionate! I
+Would to heaven you would rid me of her. She lavishes so many attentions upon me thvit I am wearied of them, and will hand them over to vou ! ” • *“
 
 Zosimoff laughed stilk more h'*artily. “ It is easy to see that yqu have not been on your gv.-ird; you know more than you*choose to,say I But why should 1 make love to her?”
 
 “ I assure you, you will find no difficulty in winning her gi>od graces j you h.ave only to go on chattering about some¬ thing, take cf chair by her sitfc, and talk away. And, then, you are a doctor, and can cure her of some little ,ailment.
-I vow you will never repent it. She has a piano. I sing a little, you know, and so 1 treated her to a little pathetic Russian ditty. She likes anything sentimental. That was our first beginning ; but you are a peifcct master of the instrument and play like a Rubinstein. I am sure you will never repent
+I vow you will never repent it. She has a piano. I sing a little, you know, and so 1 treated her to a little pathetic
+Russian ditty. She likes anything sentimental. That was our first beginning ; but you are a peifcct master of the instrument and play like a Rubinstein. I am sure you will never repent
 
 . . .
 
 “But what is to come of all this ?”
 
-“ Have I failed to make my meaning clear ? Don’t ycu see til.It you would just suit each oilier perfectly? This is not the lirA lime I have considered your case. You are sure to come to it sooner or later, and there you w'ould find your feather¬ bed, and whatever else you want. Here you would be in port, secure from all agitation, and have excellent cakes ancf savoury dishes your samovar ready at night, and a warming-pan for your bed. All the repose af the grave, and yet a happy life 1 But now we have chattered enouJ,h j let us be off tombed. 1 i.sten. I sometimes wake in the night, and, if 1 do, 1 shml go and see how Rodion is getting on; so don’t be alarmed if you hoar me pass. Should you feel inclined, you might go up just once, and if you notice anything unusual about him be sure to call me—tliough I don’t expect this will be necessary.”
+“ Have I failed to make my meaning clear ? Don’t ycu see til.It you would just suit each oilier perfectly? This is not the lirA lime I have considered your case. You are sure to come to it sooner or later, and there you w'ould find your feather¬ bed, and whatever else you want. Here you would be in port, secure from all agitation, and have excellent cakes ancf savoury dishes your samovar ready at night, and a warming-pan for your bed. All the repose af the grave, and yet a happy life 1
+But now we have chattered enouJ,h j let us be off tombed. 1 i.sten. I sometimes wake in the night, and, if 1 do, 1 shml go and see how Rodion is getting on; so don’t be alarmed if you hoar me pass. Should you feel inclined, you might go up just once, and if you notice anything unusual about him be sure to call me—tliough I don’t expect this will be necessary.”
 
 CRIME AND PUNISHMENT.
 
@@ -3820,7 +4048,8 @@ CHAPTER 11.
 
 The following morning, soon after seven, Rar.oumikhin awolco, troubled by cares which had never before crossed Jiiis mind.
 He recalled all the incidents of the previous evening, and felt that he had undergone a new mental experience. At the same time, he was conscious that the dfeam which had flitted across his brain was absurdly impracticable. Indeed, he felt the chimera so ridiculous that he was ashamed to recall it, and passed on hastily to.the more practical questions bequeathed to him by the precedii^g day. He felt what distressed him most was the idea of having figured al a low blackguard. Not 6nly had he appeared drunk, but, abusing the advantage given him by his position as benefactor to a young girl obliged to have recourse to his aid, he had allowed a secret silly feeling of jealousy to lead him to spciak against her Ipver without knowing their exact relations, or even the gentleman's true circumsRinces. What right had he to judge l^etcr Petrovitch so'freely? Who hid asked his opinion? Besides, was it at all likely that a creature hkc Euxodia Romanovna should marry a man quite unworthy of her for the sake of worldly advantage ?
-There must be some merit in this Peter Petrovitch. 'Phere was this point of the lodgings, certainly—Imt how was he to know what ilnit house was? Besides, tiie ladies were only Slaying there tenn orarily while other quarters were being made ready for them. Oh 1 how miserable it all was 1 And how could he justify himself by pleading drunkenness—an absurd excuse that could only aggravate his misconduct! In vino veri/as, and here, under the influence of wine, he had revealed the whoje truth—viz , the meanness of a ridiculoifs jealousy.
+There must be some merit in this Peter Petrovitch. 'Phere was this point of the lodgings, certainly—Imt how was he to know what ilnit house was? Besides, tiie ladies were only
+Slaying there tenn orarily while other quarters were being made ready for them. Oh 1 how miserable it all was 1 And how could he justify himself by pleading drunkenness—an absurd excuse that could only aggravate his misconduct! In vino veri/as, and here, under the influence of wine, he had revealed the whoje truth—viz , the meanness of a ridiculoifs jealousy.
 How could he, Razoumikhin, have allowed himself to cherish such a dream? He, the drunken, brutal prarrler of ye.sierday, and this be^tiful girl 1 be more odious and absurd
 
 than to think of linking them together?
@@ -3833,7 +4062,8 @@ CRIME AND PUNISHMENT.
 
 utter dejection, “ it is done now, and it is hopeless to think of effacing my misdeeds. 1 shall give up all idea of that, and simply present myself before them without saying anything— merely discharge my task, and make no excuses. ] shall not say a word—it is too late now, the deed is done ! ”
 
-Vet he* dressed himself with extra care. He had but one suit, and even had he possessed several, he would pr(»bably have retained the one jsp wore the previous evening, in order to avoid the appearance of having “got himself up.” Yet a cynical disorder would have been Imd taste ; he had no right to offend against decorum, esjiecially w^hen he was wanted and had been expressly requested to* come. So he brushed his clothes carefully ; afid, as to his linen, that was always spotless. Having asked NasUsia for some soip, he proceeded conscientiously to his ablutions, washing his head and neck, and bestowing great attention on his hands. When the moment canie for deciding whether he should shave (Prascovia Paulovna possessing some excellent razors which had belonged to her deceased husband, Mr. Zarnitzin), he answered the question in the negative with a sort of irritation : ** No, 1 will keep as 1 am, lest they should fancy 1 shaved because—no, not for the whole world ! ”
+Vet he* dressed himself with extra care. He had but one suit, and even had he possessed several, he would pr(»bably have retained the one jsp wore the previous evening, in order to avoid the appearance of having “got himself up.” Yet a cynical disorder would have been Imd taste ; he had no right to offend against decorum, esjiecially w^hen he was wanted and had been expressly requested to* come. So he brushed his clothes carefully ; afid, as to his linen, that was always spotless. Having asked NasUsia for some soip, he proceeded conscientiously to his ablutions, washing his head and neck, and bestowing great attention on his hands. When the moment canie for deciding whether he should shave (Prascovia
+Paulovna possessing some excellent razors which had belonged to her deceased husband, Mr. Zarnitzin), he answered the question in the negative with a sort of irritation : ** No, 1 will keep as 1 am, lest they should fancy 1 shaved because—no, not for the whole world ! ”
 
 If is monologue was interrupted by the arrival of ZosimofiT, who'had gone liorne for a short time after passing the night at Prascovia Paulovna's, and had now returried to visit his patient.
 Razournikhm Informed him that RaskQlnjkoff was sleeping like a dormouse. Zosimoff ordered him not to be disturbed, and prpmised to turn in again between ten and eleven. “ Provided he is to be found here ! ” added he. “ With such a whimsical patient, there is no depending on anything ! Do you know whether he was to go to them, or they to come here ? ”
@@ -3865,15 +4095,19 @@ And Vorphyrius too.”
 “Adieu then for the present; pray thank Prascovia Faulovna on my behalf for her hospitality. She shut herself up in Ijer room, and made no answer when 1 wished her good morning through the door. I know she was up by seven, for I saw the samovar being carried in from the kitchen. She Vould not deign to admit me into her presence-”
 
 Razoumikhin reached the ladies' quarters exactly at nine o’clock. Tjiey bad risen before-eeven, and were expecting him with feverish anxiety, fie walked in with a clouded brow, made an awkward bow, and then regretted bitterly* having entered in this fashion. He had reckoned without his .host :
-Pulcherta Alexandrovna ran to meet him, seized both his hands, and *seemed ready to kiss them. I'^e young man glanced timidly at Euxodia Romanovna, but, instead of the Qiocking expression and ill-disguised scorn which he expected to read on her haughty countenance, he found^gratitude and
+Pulcherta Alexandrovna ran to meet him, seized both his hands, and *seemed ready to kiss them. I'^e young man glanced timidly at Euxodia Romanovna, but, instead of the
+Qiocking expression and ill-disguised scorn which he expected to read on her haughty countenance, he found^gratitude and
 
 i66 CRIME AND PUNISHMENT.
 
 afTectionate sympathy, which overwhelmed with confusion.
 He would certainly have been more at his ease had they received him with repror.ches. Fortunately, he had a topic of conversation ready to hand, which he at once broached.
-On learning that her son was not yet awake, but going on as well as possible, I'ulcheria Aiexandrovna said it was all the better, as she much wished for some conversation with Razouniikhin first. Then the ladies inquired whether their visitor had already breakiasted, and, hearing he had not, invited him to join them, as they had waited for him to come, before sitting down to table.
+On learning that her son was not yet awake, but going on as well as possible, I'ulcheria Aiexandrovna said it was all the better, as she much wished for some conversation with
+Razouniikhin first. Then the ladies inquired whether their visitor had already breakiasted, and, hearing he had not, invited him to join them, as they had waited for him to come, before sitting down to table.
 
-Euxodia Romanovna rang the bell, which was answered by a ragged servant. He was ordorod to bring in the tea, which wai* sffrved in such a slovenly manner that the ladies felt quite ashamed. Ruxouniikhin inveighed vehemently against such a “ hole,” tlien, remembering Looshiri, he stopped short, looked out of countenance, and felt delight'.*d to be rescued fiom his embarrassing situation by the (jucstions 5hf)wered upon him by Pulcheria Aiexandrovna. His answers kept him taflking for three-quarters of an hour, telling all that he knew of the prin¬ cipal occurrences in Rodion Ronianovitch’s life during the past year, and ending with a circum'^tanlial account of his friend's illness. He naturally passed over all that it was undesirable to mcnirion, such as the scene at the police-office and its conseqifences. The two women listened eagerly, and, when he imagined himscll to have given evorj* d-cuiil of interest, their curiosity w.as not yet satisfied.
+Euxodia Romanovna rang the bell, which was answered by a ragged servant. He was ordorod to bring in the tea, which wai* sffrved in such a slovenly manner that the ladies felt quite ashamed. Ruxouniikhin inveighed vehemently against such a
+“ hole,” tlien, remembering Looshiri, he stopped short, looked out of countenance, and felt delight'.*d to be rescued fiom his embarrassing situation by the (jucstions 5hf)wered upon him by
+Pulcheria Aiexandrovna. His answers kept him taflking for three-quarters of an hour, telling all that he knew of the prin¬ cipal occurrences in Rodion Ronianovitch’s life during the past year, and ending with a circum'^tanlial account of his friend's illness. He naturally passed over all that it was undesirable to mcnirion, such as the scene at the police-office and its conseqifences. The two women listened eagerly, and, when he imagined himscll to have given evorj* d-cuiil of interest, their curiosity w.as not yet satisfied.
 
 /‘And tell me, tell me, what you think—ah, excuse me, I am still ignorant of your name,” said Pulcheria Aiexandrovna eagerly.
 
@@ -3892,15 +4126,19 @@ he does not appiear hypochondriacal in the least, hut simply cold and absolutely
 
 • “Heaven grant it may!” cried Pulchcria Alcxandrovna^inuch perturbed by these revelations about the charactcr^f her Rodia.
 
-At length Razoumikliin ventured to look a little more closely at Euxodi.i Romanovna. While he talked he had often cast a glance her way, but Onfy by stealth. Sife had been somelimQS sitting at the table, listening to him with attention, and then, rising, would pace up and down the room with folded arms and clo<>'ed lips, occasionally stopping to ask a question. It was a habit of hers, also, not to hear people out She was wearing a tliin, d.ark woollen dress, and a small white fichu round her neck. Rnzeumikhin soon perceived, by various indications, that the two w'omen were very poor. Had Euxodia Romanovna*been anayed like a queen, ssl'.e would probably not have intmjTd.aed him in the least; but now, per¬ haps just because of the poverty of her attire, he felt greatly constrained in her presence, and exercised a circumspection over his expressions and gestures which naturally added to his embarrassment.
+At length Razoumikliin ventured to look a little more closely at Euxodi.i Romanovna. While he talked he had often cast a glance her way, but Onfy by stealth. Sife had been somelimQS sitting at the table, listening to him with attention, and then, rising, would pace up and down the room with folded arms and clo<>'ed lips, occasionally stopping to ask a question. It was a habit of hers, also, not to hear people out
+She was wearing a tliin, d.ark woollen dress, and a small white fichu round her neck. Rnzeumikhin soon perceived, by various indications, that the two w'omen were very poor. Had
+Euxodia Romanovna*been anayed like a queen, ssl'.e would probably not have intmjTd.aed him in the least; but now, per¬ haps just because of the poverty of her attire, he felt greatly constrained in her presence, and exercised a circumspection over his expressions and gestures which naturally added to his embarrassment.
 
-“You have given us many curious details as to ujy brother’.i character and—with great impartiality. It is quite right; I thought you were an admirer ol, his,” observed Euxodia Romanovna,^with a smile. ** 1 think some w'oman must have affected his life.” added she thoughtfully. •
+“You have given us many curious details as to ujy brother’.i character and—with great impartiality. It is quite right; I thought you were an admirer ol, his,” observed Euxodia
+Romanovna,^with a smile. ** 1 think some w'oman must have affected his life.” added she thoughtfully. •
 
 “ I never said so; > ou may possibly be right, only- "
 
 “What?”
 
-“He lovef no one, and perhaps he never ^vill/ pursued Razoumikhio.
+“He lovef no one, and perhaps he never ^vill/ pursued
+Razoumikhio.
 
 “ You mean that he,is incapable of loving? "
 
@@ -3912,21 +4150,26 @@ CRIME AND PUNISHMENT.
 
 «
 
-brother you are—in almost every respect?” were the words that escaped the young man's lips. Then, suddenly re¬ membering the judgment he had just passed on Raskolnikoff, he became confused and turned as red as a lobster. Euxodia Romanovna looked at liim, and could not help smiling.
+brother you are—in almost every respect?” were the words that escaped the young man's lips. Then, suddenly re¬ membering the judgment he had just passed on Raskolnikoff, he became confused and turned as red as a lobster. Euxodia
+Romanovna looked at liim, and could not help smiling.
 
-“You liiay both be mistaken in Rodia's character,''remarked Pulchcria Alexandrovna, slightly piqued. “ I am not speaking of the present, Dounetchka. What Peter Petrovitch writes in this letter, and what you and 1 suppose, may not be true, but you can scarcely imagine, Dmitri Prokofitch, how capricious and whimsical he is. When he was but fifteen, his character was a constant source of surprise to me.’ Even now, 1 con¬ sider him capable of doing things that would never occur to any one else. To go no further, he nearly broke my heart eighteen moruhs since by taking it into his head to marry that daughter ol his landlady’s, as you may have heard ? ”
+“You liiay both be mistaken in Rodia's character,''remarked
+Pulchcria Alexandrovna, slightly piqued. “ I am not speaking of the present, Dounetchka. What Peter Petrovitch writes in this letter, and what you and 1 suppose, may not be true, but you can scarcely imagine, Dmitri Prokofitch, how capricious and whimsical he is. When he was but fifteen, his character was a constant source of surprise to me.’ Even now, 1 con¬ sider him capable of doing things that would never occur to any one else. To go no further, he nearly broke my heart eighteen moruhs since by taking it into his head to marry that daughter ol his landlady’s, as you may have heard ? ”
 
 “ Do you know the whole story ? ” asked Euxodia Roman¬ ovna.
 
 “Would not you have thought,” continued the mother eagerly, “that he would have yielded to my tears and en¬ treaties, and been touched by our distress and my illness, and been afraid of causing my death ? On the contrary, he would have carried out his intentions with the utmost composure, without yielding to any consideration. And yet, how can he help loving us ? ”
 
-“ He never spoke to me on the subject,” replied Razoumikhin cautiou.sly, “but 1 have heard sornething about it from Madame Znrniizin, though she is not over-communicative, and what has come to my ears sounded very strange.”
+“ He never spoke to me on the subject,” replied Razoumikhin cautiou.sly, “but 1 have heard sornething about it from
+Madame Znrniizin, though she is not over-communicative, and what has come to my ears sounded very strange.”
 
 “ Well, what did you learn?” asked both women at once.
 
-‘•Oh, nothing leally very inteicsting! All I know is. that this marriage, which was all arranged and about to co'ne off when the young lady died, did not at all meet with Madame Zarnittin's approval. Thep others say that the young girl had no pretension to good-looks—in fact, she was vefy plsi^; they s()eak Oi her, too, as sickly in appearance, and extremely peculiar. Still there must have been something attractive about her, or it would be difficult to understand-”
+‘•Oh, nothing leally very inteicsting! All I know is. that this marriage, which was all arranged and about to co'ne off when the young lady died, did not at all meet with Madame
+Zarnittin's approval. Thep others say that the young girl had no pretension to good-looks—in fact, she was vefy plsi^; they s()eak Oi her, too, as sickly in appearance, and extremely peculiar. Still there must have been something attractive about her, or it would be difficult to understand-”
 
-“I have IK) doubt she had her good points," remarked Euxodia Romanovna laconically.
+“I have IK) doubt she had her good points," remarked
+Euxodia Romanovna laconically.
 
 “ May heaven forgive me for having been so glad to hear of her death l^^jnd yet 1 don’t know for which of the two the
 
@@ -3934,7 +4177,8 @@ CRIME AND PUNISHMENT
 
 169
 
-marriage would have been most fatal,” concluded the mother, and then timidly, after much hesitation and many ;;lances at Dounia, who appeared to disapprove highly of her tactics, she again began to question Raroumikhin as to the scene of the preceding day between Rodia and I.^shin. This^ was the incident which seemed most especially to distress and even terrify her. The young man gave a detailed account of the altercation which he had witnessed, but added, In conclusion, that he considered Raskolnikoff to have wantonly and deliberately insulted Peter Pelrovitch, no longer excusing his conduct on the scorq of illness.
+marriage would have been most fatal,” concluded the mother, and then timidly, after much hesitation and many ;;lances at
+Dounia, who appeared to disapprove highly of her tactics, she again began to question Raroumikhin as to the scene of the preceding day between Rodia and I.^shin. This^ was the incident which seemed most especially to distress and even terrify her. The young man gave a detailed account of the altercation which he had witnessed, but added, In conclusion, that he considered Raskolnikoff to have wantonly and deliberately insulted Peter Pelrovitch, no longer excusing his conduct on the scorq of illness.
 
 “ He must have preAieditated this before he fell ill,” he ended by saying. *
 
@@ -3958,7 +4202,9 @@ perfectly open with Dmitri Prokofitch, Dounetchka?”
 ** This is the situation/’ continued the mother hastily, ns if allowing her to make her grief known were removing a load from her breast. ** Early tiiis morning we received a letter from Peter Petrovitch, in reply to one we had written inform¬ ing him of our arrival. You see, he had promised to come and meef us at the station yesterday, but in his place appeared a servant, who brought us here, and said his master would call on the morrow. And now, instead of coming, Peter Petrovitch has sent this note. You had better read it yourself, it contains something which causes me great uneasiness, you will see at once what it is,—and th -n be so kind as fo give me your frank opinion, Dmitri Prokofitch! You Vnow Kodia’s character better than any one elsd, and we can have no better counsellor.
 I must tell you beforehand thai Dounetchka decidi’d the poiht in a second, but 1 could not tell how to act, so—I waited for you."
 
-Razouinikhin unfolded the jetter, which bore the date of the previous evening, and read as follows:—“ Mndame Pulchena Alexandrovna,—I have the honour of informing you that an un¬ expected engagement prevented my meeting your train, but 1 sent a reliable person in my place. My Senate business will again prevent my wailing upon you in the morning, nor do 1 wish to interfere with a mother's visit to her son, nor with that of Kuxodia Romanovna to her brother. Consequently it will be precisely eight o’clock at night bcf.Te I do myself the honour of calling at your lodgings. 1 must earnestly request to be spared the presence of Rodion Romanovitch throughout this visit, as he oHcred me the grossest insults during the call 1 paid him in his sickrdom yesterday. ludependenlly of this, I wish to come to a personal explanation with you on a point which we may perhaps regard in different light*.. 1 have tjie honour to give you notice beforehand that, if, in spite of my express desire, I should find Rodion Romanovitch with you, 1 sliail he obliged at once to retire, ar.d the blame will rest ‘^ith ypurself. 'Flits I write because 1 have reason to believe that Rodion Romanovitch, who appeared so ill at the time of my visit, suddenly regained his strength within two hours, and might, consequently, make his way to you. Yesterday, in fact, I 5-aw him with my dwn eyes, in the lodgings of a drunEard who had just been run over by a carriage; under the pretext of paying for the funeral expenses, he gave five-and-twenty roubles to the daughter of the deceased, a young person of notorious conduct.
+Razouinikhin unfolded the jetter, which bore the date of the previous evening, and read as follows:—“ Mndame Pulchena
+Alexandrovna,—I have the honour of informing you that an un¬ expected engagement prevented my meeting your train, but 1 sent a reliable person in my place. My Senate business will again prevent my wailing upon you in the morning, nor do 1 wish to interfere with a mother's visit to her son, nor with that of Kuxodia Romanovna to her brother. Consequently it will be precisely eight o’clock at night bcf.Te I do myself the honour of calling at your lodgings. 1 must earnestly request to be spared the presence of Rodion Romanovitch throughout this visit, as he oHcred me the grossest insults during the call 1 paid him in his sickrdom yesterday. ludependenlly of this, I wish to come to a personal explanation with you on a point which we may perhaps regard in different light*.. 1 have tjie honour to give you notice beforehand that, if, in spite of my express desire, I should find Rodion Romanovitch with you, 1 sliail he obliged at once to retire, ar.d the blame will rest ‘^ith ypurself. 'Flits I write because 1 have reason to believe that Rodion
+Romanovitch, who appeared so ill at the time of my visit, suddenly regained his strength within two hours, and might, consequently, make his way to you. Yesterday, in fact, I 5-aw him with my dwn eyes, in the lodgings of a drunEard who had just been run over by a carriage; under the pretext of paying for the funeral expenses, he gave five-and-twenty roubles to the daughter of the deceased, a young person of notorious conduct.
 
 CRIME AND PUNISHMENT.
 
@@ -3982,11 +4228,13 @@ given this person the last coins—which-”
 
 thing aijout it. Yesterday, certainly, 1 myself-”
 
-“The best thing, mamma, w'ill be to go to him, and then we shall sooA see what we ought to do. Tune is getting on—why, it is actually past ten!” exclaime;! Euxodia Komanovna, look¬ ing at a splendid gold enamelled ^w’atch, secured by a slight Venetian ettkin wiiich lookfcd quite out of keeping with the rest of her attire. •
+“The best thing, mamma, w'ill be to go to him, and then we shall sooA see what we ought to do. Tune is getting on—why, it is actually past ten!” exclaime;! Euxodia Komanovna, look¬ ing at a splendid gold enamelled ^w’atch, secured by a slight
+Venetian ettkin wiiich lookfcd quite out of keeping with the rest of her attire. •
 
 “It must have been a present from him," thought Kazou mikhin.
 
-“Ah, it i« time to go!—high time, Dounelchka! ” said Pulcheria Alexandrovna, quite alarmed. “ He might think we were resenting his reception of us last night, if we stayed away any longer. Oh, dear me!” While she spoke, she was hasjly
+“Ah, it i« time to go!—high time, Dounelchka! ” said
+Pulcheria Alexandrovna, quite alarmed. “ He might think we were resenting his reception of us last night, if we stayed away any longer. Oh, dear me!” While she spoke, she was hasjly
 
 17 * CRIME AND PUNISHMENT.
 
@@ -3999,7 +4247,8 @@ putting on her bonnet and mantle. Dounetchka, too, was preparing to go out. Her 
 
 Petrovna. She was dressed a^ in white- Ah me! Dmitri
 
-Prokofitch, you have not yet heard of the death of Marfa Petrovna ? ”
+Prokofitch, you have not yet heard of the death of Marfa
+Petrovna ? ”
 
 “No, I liave not. What Marfa Petrovna?”
 
@@ -4022,12 +4271,14 @@ CRIME AND PUNISHMENT.
 * Ah, Dmitri Prokofitch, how painful a mother may some*
 times find her position ! Here is this staircase—fhis dreadful staircase I"
 
-“ Mamma darling, you arc pale, do compose yourself,” said Dounia, caressing her mother, “Why torture youtself thus when it must give him pleasure to see you ? ” added she with flashing eyes.
+“ Mamma darling, you arc pale, do compose yourself,” said
+Dounia, caressing her mother, “Why torture youtself thus when it must give him pleasure to see you ? ” added she with flashing eyes.
 
 “ Stop, let me go first to see if he is awake.”
 
 The two ladies slowly followed Razoumikhin up the stairs.
-On reaching the fourth floor, they noticed that the landlady's door stood ajar, an<4 that a pair of piercing black eyes was watching them through Ihe chink. When it met theirs, the door was suddenly closed with such a bang that Pulcheria Alexandrovna all but shrieked. * ”
+On reaching the fourth floor, they noticed that the landlady's door stood ajar, an<4 that a pair of piercing black eyes was watching them through Ihe chink. When it met theirs, the door was suddenly closed with such a bang that Pulcheria
+Alexandrovna all but shrieked. * ”
 
 CHAPTER III.
 
@@ -4048,18 +4299,22 @@ I am actually astonished to And how well he is to-day,” began Zosimoff. “If 
 
 “ It may be possible,” returned Raskolnikoff, coldly.
 
-*“Now that 1 can enter into conversation with you,” con¬ tinued Zosimoff, “I am anxious to convince you that it is important to remove the primary causes which developed your illness: if you can do that, *you will recover; otherwise, the dise;ise will gain ground. I am in the dark as to these primary causes, but tliey must be known to yourself. You are intelli¬ gent and have doubtless observed your own condition. 1 believe your health to have declined ever since you left the University. You cannot continue without occupation, and the best thing for you, in my opinion, would he to set to work agam, have some object in view, and pursue it steadily.”
+*“Now that 1 can enter into conversation with you,” con¬ tinued Zosimoff, “I am anxious to convince you that it is important to remove the primary causes which developed your illness: if you can do that, *you will recover; otherwise, the dise;ise will gain ground. I am in the dark as to these primary causes, but tliey must be known to yourself. You are intelli¬ gent and have doubtless observed your own condition. 1 believe your health to have declined ever since you left the
+University. You cannot continue without occupation, and the best thing for you, in my opinion, would he to set to work agam, have some object in view, and pursue it steadily.”
 
-*' Yes, yes, certainly, you are quite right—I shall resume my University studies as soon as possjbIe,*and then—all will go well.”
+*' Yes, yes, certainly, you are quite right—I shall resume my
+University studies as soon as possjbIe,*and then—all will go well.”
 
 * I'he doctor had given this sage advice partly to impress the
 ladies. As he ceased, he looked at his patient, and was doubtless somewhat disconcerted by the mocking expression plainly portrayed on his face. But ZosimofT was soon consoled, for Pulcheria Alexandrovna hastened to thank him and was especially demonstrative in her expressions of gratitude for his call of the previous night,*. i \
 
-“ What, did he go to you during the night ?" asked Raskolnikoff uneasily. “And you actually took no re.st after youf fatiguing journey ? "
+“ What, did he go to you during the night ?" asked
+Raskolnikoff uneasily. “And you actually took no re.st after youf fatiguing journey ? "
 
 “ Oh, Kociia, it was only two o’clock. DouQia and I never go to bed at home earlier than that”
 
-“1 don’t know how to thank him either,” continued Raskolnikoff, suddenly knitting his br6ws and looking down.
+“1 don’t know how to thank him either,” continued
+Raskolnikoff, suddenly knitting his br6ws and looking down.
 “Putting aside the question of money—to which you must
 
 CRIME AND PUNISHiMENT.
@@ -4072,7 +4327,8 @@ You see how frank I am.”
 “ Don't trouble yourself,” said Zosimoff, atfecting to laugh. ^‘Suppose yourself my first patient! We doctors, on first shirting, are as fond of our patients as if they were our own children ; indeed, some of us grow positively attached to them.
 And my practice is not a large one yet.”
 
-I say nothing about / 1 /m,” said RaskolnikofT, pointing to Kazoumikhin, 1 have *done nothing imt insult and plague him.”
+I say nothing about / 1 /m,” said RaskolnikofT, pointing to
+Kazoumikhin, 1 have *done nothing imt insult and plague him.”
 
 What nonsense he talks! You seem cjuite in a sentintcnial vein to-day!” e.xclaimed Kazoumikhin. •
 
@@ -4096,11 +4352,13 @@ CRIME AND PUNISHMENT.
 
 felt yesterday. But that is all ov^r now, and we may call our* selves ha})py again, and now I may tell you. Only fancy, we ran here almost as soon as we had left the station to see you, and this woman—(why, there she is! Good morning, Nastasia) —she told us first thing that you had been in bed with a fever, and hadVun out into the street in your delirium, and how they had gone to look for you. You cannot picture our feelings.”
 
-Yes, yes, it was all most annoying,” muttered Raskoinikoif, but in such an absent and even indifferent manner that Doiinetchka looked up in surprise.
+Yes, yes, it was all most annoying,” muttered Raskoinikoif, but in such an absent and even indifferent manner that
+Doiinetchka looked up in surprise.
 
 " Let me see, 1 had something else to ^y to you,” continued he, making an effort to rack his melnory. “Oh yes, I hope, mamma, that neither ylm nor Dounta will think that 1 should hs.ve‘refused to come to see you to-day, or was waiting for you to call on nw first.”
 
-“Whatever makes you say that, Rodia?” exclaimed Pulcheria ^\lexandrovna, as ^luch astonished this time as her daughter.
+“Whatever makes you say that, Rodia?” exclaimed
+Pulcheria ^\lexandrovna, as ^luch astonished this time as her daughter.
 
 “ It sounds like the most formal courtesy," thought Doun* etchka ; “ he makes peace and apologizes as if he were reciting a lesson, or satisfying the rules of etiquette.”
 
@@ -4114,7 +4372,8 @@ Yes, yes, it was all most annoying,” muttered Raskoinikoif, but in such an abs
 
 “ Quite true,” returned Raskoinikoif uneasily. “ I remember everything, down to the smallest detail; the strange mrt of it is that 1 cannot explain why 1 said or did anything, ot why I went to' such and such a place.”
 
-“That is a well-known phenomenon,” remarked 2 ^simofr. *' The act is often accomplished with singular skill and ability, but the principle from which it emanates becomes altered in the diseased brain and depends on various morbid conditions.** This phrase ^ the diseased brain,'* threw a chill over those assembled. ,, 2^imoff had let the words escape him un-
+“That is a well-known phenomenon,” remarked 2 ^simofr. *' The act is often accomplished with singular skill and ability, but the principle from which it emanates becomes altered in the diseased brain and depends on various morbid conditions.**
+This phrase ^ the diseased brain,'* threw a chill over those assembled. ,, 2^imoff had let the words escape him un-
 
 CRIME AND PUNISHMENT.
 
@@ -4135,7 +4394,8 @@ folly yesterday; 1 must have indeed have been out of my mind. All that mon§y yo
 
 “ Don’t be so sure of that,” returned he, with a distorted smile. Conversation l.inguishcd for a while. Every one felt conscious of something forced in his words and silence, in the recoTiciliation and pardon. *
 
-“ Have you heard of Marfa Petrovna’s death, Rodia ? ” askeB Pulcheria Alexandrovnn, suddenly.
+“ Have you heard of Marfa Petrovna’s death, Rodia ? ” askeB
+Pulcheria Alexandrovnn, suddenly.
 
 “ Who is Marfa Petrovna ? ”
 
@@ -4143,9 +4403,11 @@ folly yesterday; 1 must have indeed have been out of my mind. All that mon§y yo
 
 “ Oh, ye-yes, I remember now. And so she is dead; well, really! ” ssyd he, starting up as if from sleep. ** Can it be really true? W’hat did she die of?”
 
-“ Why, fancy, she fell down dead! ” replied Pulcheria Alexandrovn^ eagerly, encoyrage 4 * by her son's apparent interest. *'l^e died the very day my letter to ypu was posted. As far as we can tell, that dreadful man was the cause of her death. They say he beat her black *and blue I"
+“ Why, fancy, she fell down dead! ” replied Pulcheria
+Alexandrovn^ eagerly, encoyrage 4 * by her son's apparent interest. *'l^e died the very day my letter to ypu was posted. As far as we can tell, that dreadful man was the cause of her death. They say he beat her black *and blue I"
 
-**Did such scenes really occur in their household?” asked Raskolnikoff, turning to his sister.
+**Did such scenes really occur in their household?” asked
+Raskolnikoff, turning to his sister.
 
 *‘On the contrary, ke always showed great patience, and behaved most politely to her-~indeed, ne was often far too
 
@@ -4159,7 +4421,8 @@ indulgent, and so matters went on for seven years—then he suddenly Idst all pa
 
 The young girl frowned. “Oh, he is a terrible man! I cannot conceive anything more dreadful,” replied she, shud¬ dering, and becoming pensive.
 
-“1'his scene had taken place in the morning,” continued Pulcheria Alexandrovna. “ Then she ordered the horses to be put in at once, because she was intendirvg to drive to tow’n im¬ mediately after dinner, as she u. ually did on such occasions ;
+“1'his scene had taken place in the morning,” continued
+Pulcheria Alexandrovna. “ Then she ordered the horses to be put in at once, because she was intendirvg to drive to tow’n im¬ mediately after dinner, as she u. ually did on such occasions ;
 
 she made a hearty meaX they say-”
 
@@ -4182,7 +4445,8 @@ she made a hearty meaX they say-”
 “ We are," answered Dounia, eyeing him wi|h severity.
 “ Mamma was so trightened that she actually crossed herself as we came upstairs.” The young man s face worked convulsively.
 
-“ Oh, what are you sa’);ing, pounia ? Do n^t be sfifended, pray, Kodia! How ran you talk so, Dounia ?” said rulcheria Alexivndroyna apologetically, quite confused. “ It is true that 1 thought, all the time 1 w’as in the train, of the pleasure of being with you and talking to you again. I wa.s so overjoyed that I did not even think the journey long! And now I am happy, quite happy, to be with you again, Rodia.”
+“ Oh, what are you sa’);ing, pounia ? Do n^t be sfifended, pray, Kodia! How ran you talk so, Dounia ?” said rulcheria
+Alexivndroyna apologetically, quite confused. “ It is true that 1 thought, all the time 1 w’as in the train, of the pleasure of being with you and talking to you again. I wa.s so overjoyed that I did not even think the journey long! And now I am happy, quite happy, to be with you again, Rodia.”
 
 “Say no more, mamma,” murmured he in much agitation, ptr.:ssing her hand, but averting his eyes, “ we shall have plenty
 
@@ -4198,7 +4462,8 @@ Raskolnikoff sat down again and looked round without saying a word Every cue sta
 
 “ Heaven be praised! I thought he was going to have another attack,” said Pulcheri.i ^lexandrovna, who had been crossing herself.
 
-“What is the nKitier witii you, Kod:a ?” asked Kuxodia Romanovna, anMou^ly. .
+“What is the nKitier witii you, Kod:a ?” asked Kuxodia
+Romanovna, anMou^ly. .
 
 “Well, it nnly some nonsense liiat came into my head again,” replied he, beginning to laugh.
 
@@ -4219,7 +4484,8 @@ man,” added he, nodding to P.azoutn.khin; “but wliere are you offio? ' Razou
 
 “I am obliged to go too.* I hjfvc some business to attend to," said he. ’
 
-“You have nothing in the world to attend to; stay You are only goinj because Zosimoff iias left. Don’t go. But what is the time? Is it twelve o'clock? Wliat a pretty watch you have there. Dounia! Why do you keep so silent? I have to do all the talking.”
+“You have nothing in the world to attend to; stay
+You are only goinj because Zosimoff iias left. Don’t go. But what is the time? Is it twelve o'clock? Wliat a pretty watch you have there. Dounia! Why do you keep so silent? I have to do all the talking.”
 
 ** It was a present from Marfa Petrovna," repliei;^ Dounia.
 
@@ -4256,7 +4522,8 @@ He looked attentively at the two women. “ See, you are here —and yet I feel 
 CKIME AND PUNISHMENT. i8i
 
 **This room?” resumed he absently. *^Yes, it has bad a good deal to do with it—that is just what 1 thought myself —if you only knew, mamma, what a strange idea your 1 ^ord 8 conveyed,” added he suddenly, with an enigmatical smile.
-Raskolnikofi* was scarcely able to endure the presence of tiie mother and sister from whom he had been separated for three years, yet with whom he found it impossible to conver.se. Ytt there was a subject he felt obliged to mention; just now, when be had started up, he had told himself this question must be settled, one way or other—that very d.iy. At this moment he felt glad to bring it forward as a means of esc.')pc from his embarrassment. *' Listen to what I have to s.iy, Dounia,” he began in a harsh voice. I am ready to ai>ologize for what passed between us yesterday, but I consider’ it ‘tny duty to remind you that I keep to my alternative; you have to choose between me and Looshin. I may be infamous, but there is no reason why you should be. One is enough. So if you marry Looshin, from that moment I shall cease to consider >ou luy sister.”
+Raskolnikofi* was scarcely able to endure the presence of tiie mother and sister from whom he had been separated for three years, yet with whom he found it impossible to conver.se. Ytt there was a subject he felt obliged to mention; just now, when be had started up, he had told himself this question must be settled, one way or other—that very d.iy. At this moment he felt glad to bring it forward as a means of esc.')pc from his embarrassment. *' Listen to what I have to s.iy,
+Dounia,” he began in a harsh voice. I am ready to ai>ologize for what passed between us yesterday, but I consider’ it ‘tny duty to remind you that I keep to my alternative; you have to choose between me and Looshin. I may be infamous, but there is no reason why you should be. One is enough. So if you marry Looshin, from that moment I shall cease to consider >ou luy sister.”
 
 **Rodia i Kudia ! '1 here you are, beginning to talk in the
 
@@ -4268,7 +4535,8 @@ used yesterday.”
 
 ^*She is l^ingl” thought Raskoldikoif to himself, biting his nails as a vent lor his anger. ** She is too proud to qwd that she longs to become my bencfactrcs.s! What arrogance! The love ut such despicable souls is as bad os their hate. Oh, how 1 detest them^U!”
 
-'* In one word,” pursued Dounetchka, '* I am about to marry Peter Petrovitch b^ause, of two evils, I choose the least. I intend to be loyal in rendering all that he expects of me, and thus he will nut be deceived in his wife. Whkt made you o 5®*
+'* In one word,” pursued Dounetchka, '* I am about to marry
+Peter Petrovitch b^ause, of two evils, I choose the least. I intend to be loyal in rendering all that he expects of me, and thus he will nut be deceived in his wife. Whkt made you o 5®*
 
 102 CHIME AND PUNISHMENT.
 
@@ -4276,9 +4544,12 @@ smile just now?** She coloured, riod her eyes sparkled with indignation. ^
 
 “ All that he expects ? ’* echoed he, with a bitter smile.
 
-“ Up to a certain point. From the manner in which Peter Pctrovitch made his proposal, I saw at once what he was likely to require. He may think rather too highly of himself, but I jiof>e he may be able to appreciate me too. Why are you laughing again ? ”
+“ Up to a certain point. From the manner in which Peter
+Pctrovitch made his proposal, I saw at once what he was likely to require. He may think rather too highly of himself, but I jiof>e he may be able to appreciate me too. Why are you laughing again ? ”
 
-And why are you blushing again? You are false, sister I You cannot have any esteem for Igoshin; I have seen and iieard him. You must, therefore, be n^arrying him for inlere.’jted motives ; your conduct is sordid, to say the least of it, and I am glad, at all events, to see you c m blush for it! *’ ‘/■It'is quite untrue, 1 am not saying what is false 1" cried tHte young girl, IdSing her composure. “ I shall not marry him unless 1 am convinced that 1 can esteem him thoroughly.
+And why are you blushing again? You are false, sister I
+You cannot have any esteem for Igoshin; I have seen and iieard him. You must, therefore, be n^arrying him for inlere.’jted motives ; your conduct is sordid, to say the least of it, and I am glad, at all events, to see you c m blush for it! *’
+‘/■It'is quite untrue, 1 am not saying what is false 1" cried tHte young girl, IdSing her composure. “ I shall not marry him unless 1 am convinced that 1 can esteem him thoroughly.
 Fortunately,^the means of discf^vering this lies within my power lo-day. This marriage is not sordid, as you declare! But, even supposing you were right and I was taking such a mean step, would it not be cruel of you to speak as you do ? Why .should you exact from me a heroism which you may possibly find yourself unable to carry into practice? It is nothing but tyranny and de-»poti.'>m ! If I am injuring any one, it is myself onl)^—I am guilty of no one’s death ! Why do you look at me so* terribly? What makes you turn pale? Rodia! dear
 
 Ro<lia-” » *
@@ -4288,7 +4559,8 @@ Ro<lia-” » *
 ‘*No, it is nothing—a passing weaknc'S merely! My head was swimming, but I was not faint. Fainting-fits belong to women. Ah, yes, what w.is it I was about to say?. Oh, how are you going to ascertain this very clay whether Looshin is worthy ot your esteem, and wiiether he—appreciates you?
 That was your expression ,*}. believe, unless my ^ars deceived me ?” , ^
 
-“ Show my brother Peter i’etrovitch's letter, mamma,*’ said Dounetchka.
+“ Show my brother Peter i’etrovitch's letter, mamma,*’ said
+Dounetchka.
 
 Ptilcheria Alexandrovna held out the letter \i{ith trembling fingers. RaskolnikofT read it twice through, and very carefully.
 Some outburst was expected by all, and the mother was especially anxious. The young man seemed considering some¬ thing for a minute, and then handed back the letter.
@@ -4299,24 +4571,28 @@ CRIME AND PUNISHMENT. 1S3
 
 “Peter Petrov itch never boasts of having received a good education,” said Euxodia Romanovna, slightly nettled by her brother’s manner; “ he is proud of being a self-made man.”
 
-“ Well, he has reason to be proud of it; I don’t object to that. You seem vexL-d, lister, at my making a frivolous remark about this letter; do you imagine tbaf I insist on such trifles simply to lease you? On the contrary, my remarks‘on*his style bear on the present attitude of affairs * His phrase, ‘You will have no one but yourself to blame,’ is perfectly ex¬ plicit. In short, he announces bis intention of rearing at once if he finds me with \ou. By this threat he intimates that, un¬ less you obey him, he will leave you in the lurch after bringing you to St. Petersburg. What do you say to that? Can these words offend you as much, coming from Looshin's pen, as if they had been wiittcn by him ” (pointing to Razouraikhin) “or by Zosimoffor myself?”
+“ Well, he has reason to be proud of it; I don’t object to that. You seem vexL-d, lister, at my making a frivolous remark about this letter; do you imagine tbaf I insist on such trifles simply to lease you? On the contrary, my remarks‘on*his style bear on the present attitude of affairs * His phrase,
+‘You will have no one but yourself to blame,’ is perfectly ex¬ plicit. In short, he announces bis intention of rearing at once if he finds me with \ou. By this threat he intimates that, un¬ less you obey him, he will leave you in the lurch after bringing you to St. Petersburg. What do you say to that? Can these words offend you as much, coming from Looshin's pen, as if they had been wiittcn by him ” (pointing to Razouraikhin) “or by Zosimoffor myself?”
 
 “No,” replied Dounetrhka, “I feel that he e.vpressed his thoughts too plainly, and that he may not have the gift of stj'le —your remark was vory Judicious. 1 scarcely expected———”
 
-“ Looking at the letter as that of a business man, he could scarce ly have e.\prtssed himself differently, and he is, perhaps, not to be brought to book foi his apparent boorishness. Still, I must disenchant you on another point; one clause of his letter conmins a vile calumny against myself. I gave a miser¬ able, consumptive v, idovv some money yesterday—not, as he says, ‘under the pretext of paying for the fu.neral expenses,’ but actually for that object; and sum was given by me to the widow herself, not to the de4d man’s daughter—* the young person of notorious conduct* to whom he a.iudes, and upon whom, moreover, I had never set eyes till yesterday. In all this, I can see nothing but a desire to slander me in your eyes and separate tne from you. Here, again, he writes in his legal style, making his intention abundantly evident without any attempt to couch it in«civil terms. He is intelligent, but dis¬ cretion requires something more. Ail this shows pretty well
+“ Looking at the letter as that of a business man, he could scarce ly have e.\prtssed himself differently, and he is, perhaps, not to be brought to book foi his apparent boorishness. Still,
+I must disenchant you on another point; one clause of his letter conmins a vile calumny against myself. I gave a miser¬ able, consumptive v, idovv some money yesterday—not, as he says, ‘under the pretext of paying for the fu.neral expenses,’ but actually for that object; and sum was given by me to the widow herself, not to the de4d man’s daughter—* the young person of notorious conduct* to whom he a.iudes, and upon whom, moreover, I had never set eyes till yesterday. In all this, I can see nothing but a desire to slander me in your eyes and separate tne from you. Here, again, he writes in his legal style, making his intention abundantly evident without any attempt to couch it in«civil terms. He is intelligent, but dis¬ cretion requires something more. Ail this shows pretty well
 
 i84 crime and punishment.
 
 what the man is, and I don’t see much trace of any feeling for you. This I say on your account, as I really wish you well.”
 Dounetchka did not answer; her mind was quite made up, she w*as looking forward to that evening.
 
-“ Well, Rodia, what do you decide ? ” asked Pulcheria Alexandrovna, whose anxiety had been still further increased by hearing her son’s business-like discussion of the matter.
+“ Well, Rodia, what do you decide ? ” asked Pulcheria
+Alexandrovna, whose anxiety had been still further increased by hearing her son’s business-like discussion of the matter.
 
 ** What do you mean ? "
 
 “You see what Peter Petrovitch writes: he does not wish you to join us to-night, and even declares that he shall go, if you come. That is why 1 ask whal you mean to do.”
 
-“The decision does not rest with •mc.^ It is for you and Dounia to see whether ybu feel aggrieved by Peter Petrovitch’s requirements. I shall do just as you like,” added he coldly. >
+“The decision does not rest with •mc.^ It is for you and
+Dounia to see whether ybu feel aggrieved by Peter Petrovitch’s requirements. I shall do just as you like,” added he coldly. >
 
 “ Dounetchka has already decided the question, and 1 quite agree with her,” hastily rejoined his mother.
 
@@ -4330,7 +4606,8 @@ Dounetchka did not answer; her mind was quite made up, she w*as looking forward 
 
 CHAPTER IV.
 
-At this moment the door was noiselessly opened; a girl entered the room, casting a timid look around her. Her appearance caused general surprise, and evfry eye was inquisit?Vdy on her. RaskolnikofT did not ai hrst remember her. It was Sophia Semenovna Marmeladoff. He had seen her for the first cime the day before, but in connection with circumstances and in a dress which had left quite a different ftnpression of her upon his mind. On this occasion she seemed a girl in modest and even poor array, with becoming and reserved manners and anxious face. She wore a very simple and short
+At this moment the door was noiselessly opened; a girl entered the room, casting a timid look around her. Her appearance caused general surprise, and evfry eye was inquisit?Vdy on her. RaskolnikofT did not ai hrst remember her. It was
+Sophia Semenovna Marmeladoff. He had seen her for the first cime the day before, but in connection with circumstances and in a dress which had left quite a different ftnpression of her upon his mind. On this occasion she seemed a girl in modest and even poor array, with becoming and reserved manners and anxious face. She wore a very simple and short
 
 CRIME AND PUNISHMENT. iSS
 
@@ -4343,12 +4620,14 @@ He remembered that Looshin's letter, which had been read by his mother and siste
 “I really did not expect you,” he made haste to observe, whilst inviting her by a look to remain. “ Pray, be seated.
 You come, I presume, from Catherine Ivanovna? Kxcn.se me, not there; but here.” •
 
-On Sonia’s visit, Razoumikhin, seated near the <ioor on bne of the only three chairs which were in the room, had partly risen in order to allow the girl to pass by. Raskolnikoff’s first movement liad been to motion the latter to the part of Ihe couch where Zosimulf had just been seated, but reflecting on the familiar character of this piece of furniture, which was his own, bed, he reconsidered his request and 'pointed to Razoumikhin’s chair.
+On Sonia’s visit, Razoumikhin, seated near the <ioor on bne of the only three chairs which were in the room, had partly risen in order to allow the girl to pass by. Raskolnikoff’s first movement liad been to motion the latter to the part of Ihe couch where Zosimulf had just been seated, but reflecting on the familiar character of this piece of furniture, which was his own, bed, he reconsidered his request and 'pointed to
+Razoumikhin’s chair.
 
 “ Come and sit here,” said he to his friend, whilst causing
 him to take^the seat the doctor hi|d just vacated.
 
-Sonia sat down, almost trembling with nervousness, and timidly looked at both ladies. It was self-evident * that she herself could not realize how she had the audacity to sk near them. This^thought caused her such pain that she suddenly rose, and, greatly distressed, addressed Raskolnikoflf: '*1—1 have only called for a moment. Excuse my having disturbed you,” she remarked in a hesitating voice. “ It was Catherine Ivanovna sent me; not having any one else near, she begs
+Sonia sat down, almost trembling with nervousness, and timidly looked at both ladies. It was self-evident * that she herself could not realize how she had the audacity to sk near them. This^thought caused her such pain that she suddenly rose, and, greatly distressed, addressed Raskolnikoflf: '*1—1 have only called for a moment. Excuse my having disturbed you,” she remarked in a hesitating voice. “ It was Catherine
+Ivanovna sent me; not having any one else near, she begs
 
 x86
 
@@ -4356,9 +4635,11 @@ CRIME AND PUNISHMENT.
 
 most earnestly that you will be kind enough to be present to¬ morrow morning at the funeral-service, at St Mitrophane’s and to come afterwards to our place—I should say her place —^to take some refreshment She trusts you will do her this honour." After these words, painfully uttered, Sonia remained silent
 
-“I shall mostly certainly try. I will do my very best," stammered, in his turn, Raskolnikoff, who had now partly risen. “Pray be seated," added he, somewhat brusquely, “doI You are not in a very great hurry, are you? I am anxious to have a word with you; a ipoment or two will suffice.” At the same time he inviie*d her with a gesture to resume her seat. Sonia obeyed, ca«;ting her timid glances once more cfti the two ladie?, and suddt nly taking them oft" again. *
+“I shall mostly certainly try. I will do my very best," stammered, in his turn, Raskolnikoff, who had now partly risen. “Pray be seated," added he, somewhat brusquely,
+“doI You are not in a very great hurry, are you? I am anxious to have a word with you; a ipoment or two will suffice.” At the same time he inviie*d her with a gesture to resume her seat. Sonia obeyed, ca«;ting her timid glances once more cfti the two ladie?, and suddt nly taking them oft" again. *
 
-Raskolnikoff s features tightened, his pale face turned scarlet, his eyes shot fire. “Mother," said he, in a quivering voice, “this is Sophia Semenovitcli* MarmeladolT, the daughter of poor Mr. Marmeladoff, who w.as run over yesterday, and of whom I told you."
+Raskolnikoff s features tightened, his pale face turned scarlet, his eyes shot fire. “Mother," said he, in a quivering voice,
+“this is Sophia Semenovitcli* MarmeladolT, the daughter of poor Mr. Marmeladoff, who w.as run over yesterday, and of whom I told you."
 
 Pulcheria Alcxandrovna looked at Sonia and gently closed her eyes. In spile of the dread she experienced with reference to her son, she could not refuse herself this satisfaction.
 I>ounetchka turned towards the girl and began to examine her seriobsly. On hearing Raskolnikoff mention her name, Sonia onfce more looked up, but with increasing emlmrrassment.
@@ -4421,7 +4702,8 @@ Adieu, Nastte^ia. Why I positively catch myself saying it again 1 ”
 
 Pulcheria.Alcxandrovna intended to bow to Sonia, but, in spite of her kindly wish, she could not make up her mind to do so, and hurriedly left the room. It was, however, not so with Kuxodia Romanovna, who seemed to have been im¬ patiently waiting for this moment. When, following her mother, she passed by Sonia, she made her a perfectly courteous bow. The girl became confused, and bowed, in her \.urn, with nervous hurry, whilst even her face betrayed an e)^ression of sadness, as if Kuxodia Romanovna’s politeness had painfully ailected her. .
 
-‘* Farewell, Dounia! ” cried RaskolnikofT in the passage, “/jive me your hand !”
+‘* Farewell, Dounia! ” cried RaskolnikofT in the passage,
+“/jive me your hand !”
 
 “ But I have just now given it to you, have you already for¬ gotten ? ’ answered Dounia, turning towards him with an affable air, although she felt more or less constrained.
 
@@ -4439,7 +4721,8 @@ her suddenly occurred to his mind. **This is the matter I have to talk to you ab
 
 “Then, am 1 to say to Catherine Ivanovna that you are coming?” On saying which, Sonia was preparing to take leave.
 
-“1 am at your service in a moment, Sophia Semenovna; wc have no secrets, don’t be uncomfortable. I am anxious to say a word or two to you.” And, suddenly stopping, he said to Razoumikhin : “You know that—what is his name?—-rorpiiyrius Petrovitch ? ”
+“1 am at your service in a moment, Sophia Semenovna; wc have no secrets, don’t be uncomfortable. I am anxious to say a word or two to you.” And, suddenly stopping, he said to
+Razoumikhin : “You know that—what is his name?—-rorpiiyrius Petrovitch ? ”
 
 “ I should think 4 did, he is a relation of mine ! Well, what about him?” replied Razoumikhin, greatly perplexed by this question. ^
 
@@ -4449,7 +4732,8 @@ her suddenly occurred to his mind. **This is the matter I have to talk to you ab
 
 “ 1 think you told me that he was examining people who had been pledging things with the old woman. Now, 1 have been pledging things there also—not worth talking about, I admit. A little ring my sister gave me when I went to St Petersburg, and a silver watch which belonged to my father. The lot is not worth more than five or six roubles, but 1 cling to the things as so many keepsakes. What am I to do now ? !1^ do
 
-not wish these things to be lost, especially the watch. I trem^ bled just now lest *my mother should wish to see it when Dounetchka’s watch was mentioned. It is the only thing left of my father’s. If it were to get lost, my mother would get iH in consequence. So much for women 1 1 want you to tell me
+not wish these things to be lost, especially the watch. I trem^ bled just now lest *my mother should wish to see it when
+Dounetchka’s watch was mentioned. It is the only thing left of my father’s. If it were to get lost, my mother would get iH in consequence. So much for women 1 1 want you to tell me
 
 how 1 am to act? 1 know that an affidavit must be taken before the police. But would it not be better for* me to go straight to Porphyrius himself? What say you? I want to arrange about this as soon as possible. You will see that even before dintter my mother wil ask* about the watch.”
 
@@ -4466,7 +4750,8 @@ CRIME AND PUNISHMENT.
 as yesterday, even. I^t us go! So you knew the old woman ?
 Everything seems to turn out admfrably! Yes, Sophia Ivan¬ ovna-’
 
-•‘Sophia Semenovna,” corrected RaskolnikofT. “Sophia Semenovna, this is my friend, Razoumikhin, a good fellow.”
+•‘Sophia Semenovna,” corrected RaskolnikofT. “Sophia
+Semenovna, this is my friend, Razoumikhin, a good fellow.”
 
 “ If you are obliged to go out-"commenced Sonia, whom
 
@@ -4486,7 +4771,8 @@ this introduction had more and mure confused, and who did not dare raise her eye
 
 “ Oh, no! I remember.”
 
-“ I have heard my poor father speak of you. Only I did not know your- name then, neither did he. i have cotilfe now— and when 1 discovered your name yesterday—I asked to-day; ‘Does Mr. Raskolnikoff live^here?* I did not know that you also lived in furnished lodgings.* Good-bye. •! wi% tell Catherine Ivanovna.”
+“ I have heard my poor father speak of you. Only I did not know your- name then, neither did he. i have cotilfe now— and when 1 discovered your name yesterday—I asked to-day; ‘Does Mr. Raskolnikoff live^here?* I did not know that you also lived in furnished lodgings.* Good-bye. •! wi% tell
+Catherine Ivanovna.”
 
 Pleased that she was at last able to go, Sonia withdrew with ilipid stride and downcast look. She was lunging to reach the first corner of the street to the right, •in order to escape the scrutiny of the two young men and to reflect un¬ observed on the various incidents of her visit. Never had she experienced anything like it The whole of an unknown world
 
@@ -4494,7 +4780,8 @@ CRIME AND PUNISHMENT.
 
 191
 
-rose confusedly to her mind She suddenly remembered that Raskolnikoff had of his oVn accord given expression to his intention of visiting her to-day; he might therefore call in il^e course of the morning, or he might do so at once !
+rose confusedly to her mind She suddenly remembered that
+Raskolnikoff had of his oVn accord given expression to his intention of visiting her to-day; he might therefore call in il^e course of the morning, or he might do so at once !
 
 “ Would to heaven he did not call to-day ! ” she murmured sadly. “Great heavens! in my home—in that room—he would see—heavens 1"
 
@@ -4513,12 +4800,14 @@ X9> CRIME AND PUNISHMENT.
 
 and full beard was of yet lighter colour than his hair. His blue eyes had a cold, serious, and hxed look. The stranger had had plenty of opportunity to notice that Sonia was absent in mind and thoughtful. Having reached her house, she entered it; whilst the man behind her kept on following, seeming somewhat astonished. After having entered the courtyard, Sonia took the staircase on the right—^the one that ascended to her lodging. “ Bah! *’ said the gentleman to him¬ self, ascending the same staircase the girl had taken. Then for the first time Sonia noticed the man’s presence. Having reached the third floor, she walked down a passage and rang at number nine, where could be read ovi the door the two words, “ Rapeniasumoff^ Jailor^"' written in chalk. ** Bah ! ” re¬ peated, the unknown man, surprised at this coincidence, whilst ringing the bell of number eight. The two doors were six paces from one another.
 
-“ Are you living at RapernasumofT’s ? ” he asked of Sonia, with a smile.' “ He mended* me a waistcoat yesterday. 1 lodge here, close to you, in Madame Ressiich Gertrude Karlovna’s rooms. Isn’t that strange ? ” Sonia looked at¬ tentively at him. “ We are neighbours, then?” he went on, in a plea.sant tone of voice. “ I have only been in St. Petersburg since the day before yesterday. Well, till we meet again.”
+“ Are you living at RapernasumofT’s ? ” he asked of Sonia, with a smile.' “ He mended* me a waistcoat yesterday. 1 lodge here, close to you, in Madame Ressiich Gertrude
+Karlovna’s rooms. Isn’t that strange ? ” Sonia looked at¬ tentively at him. “ We are neighbours, then?” he went on, in a plea.sant tone of voice. “ I have only been in St. Petersburg since the day before yesterday. Well, till we meet again.”
 Soma made no reply. The door was opened and the girl quickly entered. She felt frightened, abashed.
 
 kazounnkhin was in excellent spirits wlulst accompanying his friend to Porphyrius’s. ' '
 
-“Capital, my dear fellow!” he repeated more than once, “aftid I am delighted, I can tell you! I did not know that you yourself had been pledging things with the old woman. Was it long ago ? I mean, is it long since you were there ?”
+“Capital, my dear fellow!” he repeated more than once,
+“aftid I am delighted, I can tell you! I did not know that you yourself had been pledging things with the old woman. Was it long ago ? I mean, is it long since you were there ?”
 
 “Where do you mean ? ” answered Raskolnikoff, s^ming to question his memory. “I was there, I liunk, two days before she died. I am tmt anxious to yike my things out of pawn just now,” he added somewhat hurriedly, as if this questioi^had struck him. I have only got about a rouble left, thanks to the follies 1 committed yesterday whilst in the state of mind I was in! ” * He laid considerable stress on the words “ state of mind.” ♦
 
@@ -4560,7 +4849,8 @@ I must, as soon as I can, catch his eye, and make sure of that, otherwise 1*11 m
 
 “ In what way ? Not at all! ” replied Razoumikhin, vexed.
 
-“I am right, though. Just now, for instance, you were fidgeting on the edge of your chair, a thing you never do, and people might have thought you had th» cra*bip. You kept on starting up; your temper was continually changing ; you got cross, to become a moment afterwards like honey and sugar.* Why, you everj blushed, and when you were asked to dinner you turned scarlet.”
+“I am right, though. Just now, for instance, you were fidgeting on the edge of your chair, a thing you never do, and people might have thought you had th» cra*bip. You kept on starting up; your temper was continually changing ; you got cross, to become a moment afterwards like honey and sugar.*
+Why, you everj blushed, and when you were asked to dinner you turned scarlet.”
 
 “Nonsense ! what makes you say that ? "
 
@@ -4579,7 +4869,8 @@ Buf 1 hope you have taken care of your toilet to-day ? Bless me, if I don’t th
 
 “ You horrid wretch ! ”
 
-Rnskolnikoff burst out laughing, ard this hilarity, which he seemed unable to check, continued till the two young ,^en reached Porphyrius Petrovitch’s hoflse. The visitors’ lau^ter ' could be heard within, and Raskolnikc'/f trusted that it might
+Rnskolnikoff burst out laughing, ard this hilarity, which he seemed unable to check, continued till the two young ,^en reached Porphyrius Petrovitch’s hoflse. The visitors’ lau^ter
+' could be heard within, and Raskolnikc'/f trusted that it might
 
 be. ^ •
 
@@ -4591,7 +4882,8 @@ CRIME AND PUNISHMENT.
 
 CHAPTER V.
 
-Raskolnikoff entered the magislraie’s house with the air of a man doing his very best to keep his countenance, but who only succeeded in doing so at great pains. Behind him cainc Razoumikhin, blushing like a peony, his features distorted by anger and shame. The ungainly person and discomfited aspect nf this big hoy were, at the moment, amusing enough to justify his comrade’s hilarity. Porphyrius Petrovilch. standing up in the middle of the room, looked inquiringly at his two visitors. Rlskoinikoff bowed to the master of the house, shook hands with him, and seemed to make a violent effort to «stiiie his laugiiing mood whilst having to an^^wer ci:^tomary questions. But no sooner had he recovered his^sclf-poss^ssion and stammered out a lew words, than, in the very act of intro¬ duction, his eyes accidently met those of Razoumikhin. He couKi no longer contain himself, and his serious* attitude van¬ ished before a tit 01 merriment, all the more uncontrullahlc from its previous curb. Razoumikhin unwittingly played into his friend’s hands, for this “silly laughter” threw him into a passion, which lent to the interview an air of frank and natural gaiety.
+Raskolnikoff entered the magislraie’s house with the air of a man doing his very best to keep his countenance, but who only succeeded in doing so at great pains. Behind him cainc
+Razoumikhin, blushing like a peony, his features distorted by anger and shame. The ungainly person and discomfited aspect nf this big hoy were, at the moment, amusing enough to justify his comrade’s hilarity. Porphyrius Petrovilch. standing up in the middle of the room, looked inquiringly at his two visitors. Rlskoinikoff bowed to the master of the house, shook hands with him, and seemed to make a violent effort to «stiiie his laugiiing mood whilst having to an^^wer ci:^tomary questions. But no sooner had he recovered his^sclf-poss^ssion and stammered out a lew words, than, in the very act of intro¬ duction, his eyes accidently met those of Razoumikhin. He couKi no longer contain himself, and his serious* attitude van¬ ished before a tit 01 merriment, all the more uncontrullahlc from its previous curb. Razoumikhin unwittingly played into his friend’s hands, for this “silly laughter” threw him into a passion, which lent to the interview an air of frank and natural gaiety.
 
 “ Wretch! ” howled Razoumikhin, violently raising his arm.
 
@@ -4628,7 +4920,8 @@ So you are already accjuainted, and since when ? ”
 
 Razouniikhin’s question seemed to annoy Zametoff some¬ what; he soon, however, got over that, “ll was yesterday, at your house; that we became acquainted,” he said in his &sy way.
 
-“ Then the finger of fate has been at work. Do you know, Porphyrius, that last week ha expressed a very great wish tp be introduced to you, but it would appear that you have beeb^bie • to become acquainted without me. Have you any tobacco, by-the-by ? ” •
+“ Then the finger of fate has been at work. Do you know,
+Porphyrius, that last week ha expressed a very great wish tp be introduced to you, but it would appear that you have beeb^bie • to become acquainted without me. Have you any tobacco, by-the-by ? ” •
 
 Porp^byriiis Petrovitch was in morning-costume:—dressinggown, slippers down at heel, speckless linen. 'He was a man of thirty-five, below medium. height, stout, and even somewhat corpulent. He had neither bqard nor moustache, and his hair was cut short. His large round head was particu-
 
@@ -4657,7 +4950,8 @@ who hardly noticed the financial explanation, you can, if you like, write direct
 
 “Can I write such a letter on unstamped paper?” inter¬ rupted KaskolnikofT, pretending only to see the pecuniary side of the case.
 
-“ On any paper you like I" Porphyriu.s Petrovitch uttered these words in a frankly railing way, with a suggestive look at KaskolnikofT. At all events, the latter would have sworn that this look was meant for him, and was the result of Heaven only knows what secret thoughV. He might, after all, said he to himself, bti mistaken. “ He knows ! ’ was the momentary thought.
+“ On any paper you like I" Porphyriu.s Petrovitch uttered these words in a frankly railing way, with a suggestive look at KaskolnikofT. At all events, the latter would have sworn that this look was meant for him, and was the result of
+Heaven only knows what secret thoughV. He might, after all, said he to himself, bti mistaken. “ He knows ! ’ was the momentary thought.
 
 “ Excuse my having disturbed you about such a triHe,” was • the slightly disconcerted reply. “ These things are not worth
 more than five roubles, but as|ocia!ion nrakes them [larticulariy
@@ -4676,7 +4970,8 @@ CRIME AND PUNISHMENT. 199
 
 “Have I done well ? Wjis it natural? Did I pitch my key too high?*’ Raskolnikoff asked himself anxiously. “I ought not to have said ‘women* in the general sense.**
 
-“ Has your mother paid you a visit ? *’ inquired Porphyrius Petrovitch.
+“ Has your mother paid you a visit ? *’ inquired Porphyrius
+Petrovitch.
 
 “Yes! *’
 
@@ -4686,9 +4981,11 @@ CRIME AND PUNISHMENT. 199
 
 The magistrate was silent for a moment; he seemed to be thinking. “Under any circumstances your things won’t get lost,” was his calm ^nd cold remark. “ Do you know, I have been expecting your*visit for some time.” On saying which, he quickly pushed the ash-tray to RaAiumikhin, who kept on dropping his cigarette-ash on the carpet. Raskolnikoff shud¬ dered, but the magistrate did not seem to notice <t, anxious as he was to preserve his carpet.
 
-“You have been expecting lys visit? But how did you know that he had pledged anything there ? ” cried Racoumikhin.
+“You have been expecting lys visit? But how did you know that he had pledged anything there ? ” cried
+Racoumikhin.
 
-Porphyrius Petrovitch, without any further reply, said to Raskolnikoff: “Youx things, a ring and a watch, were at her place, wrapped up in a piece of paper, and on this paper your name was legiblv written in pencil, with the date of the day she had receiv-. d these things from you.” •
+Porphyrius Petrovitch, without any further reply, said to
+Raskolnikoff: “Youx things, a ring and a watch, were at her place, wrapped up in a piece of paper, and on this paper your name was legiblv written in pencil, with the date of the day she had receiv-. d these things from you.” •
 
 “What a memory you must have got!” said Raskolnikoff, with a forced smile, doing Jii% best to look the magistrate unflinch¬ ingly in the face. However he could not help adding: “ 1 say so, because, as the owners of the pledged articles are no doubt very numerous, you must, I should fancy, have some difficulty in remembering them all; but I see, on the contrary, that you do nothir^ of the kind. (Oh I fool! why add that ?) ”
 
@@ -4704,7 +5001,8 @@ Porphyrius Petrovitch, without any further reply, said to Raskolnikoff: “Youx 
 
 CRIME AND PUNISHMENT.
 
-" He was rather unwell! A pretty expression, to be sure! exclaimed Razoumikhin. “The fact is that up to yesterday he has been almost unconscious. Would you believe it, Porphyrius ? Yesterday, when he could hardly stand upright, he seized the moment when Zosimoflfhad just left him, to dress, to be off by stealth, and to go loafing about, Heaven only knows where, till midnight, being, all the time, in a completely raving condition. Can you imagine such a thing? It is a most remarkable case! *'
+" He was rather unwell! A pretty expression, to be sure! exclaimed Razoumikhin. “The fact is that up to yesterday he has been almost unconscious. Would you believe it,
+Porphyrius ? Yesterday, when he could hardly stand upright, he seized the moment when Zosimoflfhad just left him, to dress, to be off by stealth, and to go loafing about, Heaven only knows where, till midnight, being, all the time, in a completely raving condition. Can you imagine such a thing? It is a most remarkable case! *'
 
 “Indeed! In a completely raving state?” remarked Porphyrius, with the toss of the head peculiar to Russian rustics.
 
@@ -4716,7 +5014,8 @@ CRIME AND PUNISHMENT.
 
 “In my opinion, you were talking ver>' sensibly and even with considerable shrewdness; only I thought you too irritable,” observed Zametoff off-handedly. *"
 
-“Just now,” added Porphyrius Petrovitch, “Nicoderaus Thomich told me he met you late last night, in the lodgings of an official who had been run over-”
+“Just now,” added Porphyrius Petrovitch, “Nicoderaus
+Thomich told me he met you late last night, in the lodgings of an official who had been run over-”
 
 “Exactly!” pul in Razoumikhin. “This proves my own statement definitely! Did you not behave like a lunatic in that man*s place ? You gave all you had to pay for the funeral expenses 1 l*'admit that you wished to assist the widow, but
 
@@ -4737,8 +5036,10 @@ Yesterday 1 was in the mood for largess. Mr. Zametoff knows that I did find one!
 
 ** Look alive, then! ” * •
 
-Porphyrius Petrovitch went out to order tea. All kinds of thdugbts were at work in Raskolnikoffs brain. He was ex¬ cited. “ They don’t even take pains to dissemble ; they certainly don’t mince matters as far as I am concerned: that is something, at all events! Since Porphyrius knew next to nothing about me, why on earth .should he have spoken^with Nicodemus Thomich at all? They even scorn to deny that they are on my track, almost like a pack of hounds! They cer¬ tainly speak out plainly enough ! ” he said, trembling with rage.
-“Well, do so, as bluntly as you like, but don’t play with me as the cat would with the mouse ! That’s not quite ci^il, Porphyrius Petrovitch; 1 won’t quite allow that yet! I’ll make a stand arid tell you some plain truths to your facev, and then you shalPfind out my re.il opinion about you ! ” He had some difficulty in breathing. “ But supposing that all this is pure fancy?—a kind of mirage? Suppose 1 had misunderstood?
+Porphyrius Petrovitch went out to order tea. All kinds of thdugbts were at work in Raskolnikoffs brain. He was ex¬ cited. “ They don’t even take pains to dissemble ; they certainly don’t mince matters as far as I am concerned: that is something, at all events! Since Porphyrius knew next to nothing about me, why on earth .should he have spoken^with
+Nicodemus Thomich at all? They even scorn to deny that they are on my track, almost like a pack of hounds! They cer¬ tainly speak out plainly enough ! ” he said, trembling with rage.
+“Well, do so, as bluntly as you like, but don’t play with me as the cat would with the mouse ! That’s not quite ci^il,
+Porphyrius Petrovitch; 1 won’t quite allow that yet! I’ll make a stand arid tell you some plain truths to your facev, and then you shalPfind out my re.il opinion about you ! ” He had some difficulty in breathing. “ But supposing that all this is pure fancy?—a kind of mirage? Suppose 1 had misunderstood?
 Let me try and keep up my^asty*part, and not commit myself, like the fool, by blind anger! Ought 1 to give them credit for intentions they have not ? Their words are, in them-seives, not very extraordinary ones—so much must be allowed; *but a double meaning may lurk beneath them. Why did Porphyrius, in speaking of the old woman, simply say ’At her place?’
 Why did 2^metoff observe that I had spoken very sensibly ?
 Why tbmr peculiar maimer?—yes, it is this ma^er of theirs.
@@ -4751,7 +5052,8 @@ How is it possible that all this cannot have struck Razoumikhin ?
 The booby ijever notices anything'! But I seem to be feverish again 1 Did Porphyrins give me a kind of wink just now, or was I deceived in some way? The idea is absurd! Why should he wink at me ? Perhaps they intend to upset my nervous organisation, and, by so doing, drive me to extremes!
 Either the whole thing is a phantasmagoria, or—they know I **Zameto!f, himself, is insolent. He has thought things over since yesterday. 1 suspected that he would change his opinion !
 He behaves here as he would at home, and yet it is his first visit I Porphyrius does not consider him in the light of a stranger; he sat down even, and tarnOd his back on him.
-Those two have become fast friends, and I am sure that I am the^caiise of their intimacy, 1 am sure they were talking of me when we, came in! Can they know anything about my visit to the old woman’s room ? I am longing to know! When 1 stated that 1 had gone out to engage lodgings, Porphyrius did not notice niy observation, fiut 1 did w ell to mention that, as it may come in handy later on ! As for my condition of mind, the magistrate did not seem to want to know anything about that. He is evidently ])erfectly aware as to how I spent the evening. But he knew nothing about my mother’s visit. And as for that hag—who made a pencil note of the date of the pledging ? No, no I your affected assurance does not mislead me. Up to the present you are without facts; you have nothing but idle conjectures. Bring forward one single fact, assuming you can do as much as that I The visit 1 paid to the old woman proves nothing; it may be attributed to my condi¬ tion of mind at the lime. 1 distinctly remember what 1 told the journeymen and the dvornik. But Jo they really know that I went there at all ? I do not intend leaving till I am certain on that pbint! Why have 1 come at all.?* But I 4m getting angry, a thing to he feared! What makes me so irritable?
+Those two have become fast friends, and I am sure that I am the^caiise of their intimacy, 1 am sure they were talking of me when we, came in! Can they know anything about my visit to the old woman’s room ? I am longing to know! When 1 stated that 1 had gone out to engage lodgings, Porphyrius did not notice niy observation, fiut 1 did w ell to mention that, as it may come in handy later on ! As for my condition of mind, the magistrate did not seem to want to know anything about that. He is evidently ])erfectly aware as to how I spent the evening. But he knew nothing about my mother’s visit. And as for that hag—who made a pencil note of the date of the pledging ? No, no I your affected assurance does not mislead me. Up to the present you are without facts; you have nothing but idle conjectures. Bring forward one single fact, assuming you can do as much as that I The visit 1 paid to the old woman proves nothing; it may be attributed to my condi¬ tion of mind at the lime. 1 distinctly remember what 1 told the journeymen and the dvornik. But Jo they really know that
+I went there at all ? I do not intend leaving till I am certain on that pbint! Why have 1 come at all.?* But I 4m getting angry, a thing to he feared! What makes me so irritable?
 Perhaps it is better that it should be so. 1 shall continue my r6le of invalid. Perhaps he’ll be^m to worry me, so as ^ make me forget myself. Ah i why have I come at ail ? ”
 
 All these thoughts flashed through his mind with the rapidity of lightning, Porphyrius Petrovitch came back a moment afterwards. He seemed in a very good temper. “When I left your place yesterday, old fellow, 1 was really not well,” he commenced, addressing Razoumikhin with a cheerincss which was only just ,j7ecoming apparent, but that is all gone now,”
@@ -4770,19 +5072,25 @@ CRIME AND PUNISHMENT.
 
 “ The question was not put like that,” remarked I’orphyrius.
 
-“ Not exactly liWe that, 1 own,” immediately admitted Razouroikhin, who had moved according to his wont. “ Listen, Rodia, and give us yom opinion—1 insist. Yesterday,* when those fellows upset me, and I was expecting youf having told them you were coming—these Sociaiist.s then commenced by airing tiioir theory. We all kno^ what it is—in other words, crime is a protest again*.t a badly-organized social state of things --that’s all. When they have said that, they liave said all ; they admit no other cause for crimin.il acts; in their own
+“ Not exactly liWe that, 1 own,” immediately admitted
+Razouroikhin, who had moved according to his wont. “ Listen,
+Rodia, and give us yom opinion—1 insist. Yesterday,* when those fellows upset me, and I was expecting youf having told them you were coming—these Sociaiist.s then commenced by airing tiioir theory. We all kno^ what it is—in other words, crime is a protest again*.t a badly-organized social state of things --that’s all. When they have said that, they liave said all ; they admit no other cause for crimin.il acts; in their own
 opinion, man is driven to commit crime in ronse(|iicnce of
 some irresistible centrifugal influence, and nothing else. This is their favourite theme.”
 
-“Talking of crime and centrifugal influence,”said Porplqvius Petrovitch, speaking to RaskolmkofF, “ I remember a produc¬ tion of yours which greatly interested me. 1 am speaking about your article on crime. I don’t very well remember the title. I was delighted in reading it two months ago in the Periodicql Word”
+“Talking of crime and centrifugal influence,”said Porplqvius
+Petrovitch, speaking to RaskolmkofF, “ I remember a produc¬ tion of yours which greatly interested me. 1 am speaking about your article on crime. I don’t very well remember the title. I was delighted in reading it two months ago in the Periodicql
+Word”
 
-^ My article? In the PtrioJual Wordf” asked Raskolnikofi astonished. “ I wrote, it is true, an article six months ago, when 1 left the University, in connection with s''>me l^ook, but 1 sent it to the Hebdomadal Wordy and not to the Periodical Word”
+^ My article? In the PtrioJual Wordf” asked Raskolnikofi astonished. “ I wrote, it is true, an article six months ago, when 1 left the University, in connection with s''>me l^ook, but 1 sent it to the Hebdomadal Wordy and not to the Periodical
+Word”
 
 “That is the paper it cam^out if).”
 
 “In the meaniime, the Hebdomadal Word ceased to'appear; that was why my article was not fiublished at the time.*’ ,
 
-“ Quite so; but, whilst no longer appearing, the Hebdomadal Word bec&mQ amalgamated with the Periodical Word, and this is how your article was published by the last paper two months aga Did you not kuqw that ?”
+“ Quite so; but, whilst no longer appearing, the Hebdomadal
+Word bec&mQ amalgamated with the Periodical Word, and this is how your article was published by the last paper two months aga Did you not kuqw that ?”
 
 Raskolnikoff had not known it «
 
@@ -4835,7 +5143,8 @@ CRIME AND PUNISHMENT.
 
 “ I do,” replied, with considerable stress, Rasko\nikon‘, who, during the whole of this tirade, had kept his eye obstinately fixed on some spot in the carpet.
 
-“ And—do you believe in God? Excuse my inquisitiveness.'^ “I do,” repeated the young man, raising his eyes on'Porphyrius.
+“ And—do you believe in God? Excuse my inquisitiveness.'^
+“I do,” repeated the young man, raising his eyes on'Porphyrius.
 
 “And in the resurrection of Lazarus?’*
 
@@ -4882,14 +5191,16 @@ ao9
 
 peeping in the retort where this process of evolution takes place. At all events there isf there must be, some^ immutable law at work in this process—chance has nothing whatever to do with it.”
 
-** 1 really think that both of you are joking,” exclaimed, at last, Razoumikhin; you are mystifying one another, 1 fancy) You are not really talking seriously, are you, Rodia 1 ”
+** 1 really think that both of you are joking,” exclaimed, at last, Razoumikhin; you are mystifying one another, 1 fancy)
+You are not really talking seriously, are you, Rodia 1 ”
 
 Without replying, Kaskoloikoff raised on him his pale and apparently suffering face. Whilst looking at its calm and woe¬ begone expression, Razoumikhin thought the caustic, irritating, and rude manner Porphyrius had assumed was very singular.
 
 '*W’ell, my dear frfen^ if you are really serious, of course you are perfectly right in saying that ^'our statements are not new ones, and that they are very much like what we have read and heard a thousand times; but I am grieved tq observe that the only original opinion you adduce, is a moral right to shed blood—this opinion I find you support, even defend, with fanaticism. This is, in fact, tlfic main key to ^our article.
 Moral licence or authority to kill is, to my mind, even more terrible tlran otheial legal authority to the same effect.”
 
-** Quite so. It is, in fact, much more terrible,” remarked Porphyrius.
+** Quite so. It is, in fact, much more terrible,” remarked
+Porphyrius.
 
 No, you raid more than you really thought; you did not mean that at ail! 1 purpose reading your article; whilst
 
@@ -4900,7 +5211,8 @@ talking, people are sometimes carried away! You canqot really have such opinions
 “ Yes, yes,” went on Porphyrius, “ I now almost understand your way of looking at crime; but, excuse my persistency, if a young man fancies himself a Lycurgus or a Mahomet of the future, of*course his hrst step will be to trample under foot every obstacle in the way of his crusade.”
 
 ** He will say to himself, * I propose undertaking a long campaign, and, in order tu db so, 1 shall require money.' And then, of course, he will get money. Can you guess how?"
-All at once, Zametoff sniffed iD*his corner. Raskolnikoff did not even look at him. I roust admit,” he added coolly, “that such cases occasionally occur. They are snares set by vanity for vain and foolish •people; young men are especially caught in them.”
+All at once, Zametoff sniffed iD*his corner. Raskolnikoff did not even look at him. I roust admit,” he added coolly,
+“that such cases occasionally occur. They are snares set by vanity for vain and foolish •people; young men are especially caught in them.”
 
 “ You understand tnat, do you ? * ,
 
@@ -4924,7 +5236,8 @@ At all events, you are logical. But what will his conscience tell you ? ”
 
 “ Then, I sup[)Oso,” asked Razoumikhin, “ men of genius, who have aVight to kill, can experience no anguish, even when doing so ? "
 
-“ Why introduce here the word ‘ can' ? Suffering is neither permitted nor forbidden in their case, 'rhey may suffer, if they pity their victim. Suffering is part and parcel of ex¬ tensive intelligence and a feeling heart. A man who is really great, it seems to me, must suffer considerably here below," added Raskolnikoff, affected with a sudden melancholy which contracted with his manner in the course of the preceding conversation. He looked up, regarded tfie others with dreamy eye, smiled and took his cap. His manner was much too cdltn, when compared with his bearing on entering the house, and he remembered it. Every one rose. Once more Porphyrius Petrovitch touched upon the Lite discussion.
+“ Why introduce here the word ‘ can' ? Suffering is neither permitted nor forbidden in their case, 'rhey may suffer, if they pity their victim. Suffering is part and parcel of ex¬ tensive intelligence and a feeling heart. A man who is really great, it seems to me, must suffer considerably here below," added Raskolnikoff, affected with a sudden melancholy which contracted with his manner in the course of the preceding conversation. He looked up, regarded tfie others with dreamy eye, smiled and took his cap. His manner was much too cdltn, when compared with his bearing on entering the house, and he remembered it. Every one rose. Once more
+Porphyrius Petrovitch touched upon the Lite discussion.
 
 “One ^moment, if you please, taunt me or not, get angry or not, but—I want to ask one more trifling question. 1 am ashamed to trespass as I am doing—now* that 1 am^^n the subject, and in order that? I iilay not forget it, I Should like to communicate to you a small idea which has struck me-”
 
@@ -4948,11 +5261,13 @@ Only a kind of literary inquisitiveness induced me to put my question; all I wan
 
 What an apparent trap! shallow cunning 1" thought
 
-RaskolnikofT in disgust. “ Permit me to observe,*’ he replied curtly, "that I luithcr consider myself a Maiioinet nor a Napoleon, nor any one like them ; consequently 1 am not in a position to enligh.ten you as to wh.it I should do if I were in their shoes.”
+RaskolnikofT in disgust. “ Permit me to observe,*’ he replied curtly, "that I luithcr consider myself a Maiioinet nor a
+Napoleon, nor any one like them ; consequently 1 am not in a position to enligh.ten you as to wh.it I should do if I were in their shoes.”
 
 " Come, now! where is the man who at this time, in this country, does not look upon himself as a Napoleon?” retorted the magistrate, with brusque lamiliarity. 'I'he very intonation of his voice savoured pt menial reserve.
 
-“ Is it not very likely that some coming Napoleon did for Alena Ivauovna last week ? ” suddenly blustered Zametoff from his corner. ' •
+“ Is it not very likely that some coming Napoleon did for
+Alena Ivauovna last week ? ” suddenly blustered Zametoff from his corner. ' •
 
 Without saying a word, RaskolnikofT fixed on Porphyrius a firm and jienetrating glanc e. RaskolnikofT was beginning to look sullen. He seemed to have been suspec^^ng something for some time past. He looked round him vitii an irritable air. For a moment there was an,ominous silence. Raskob nikoff was getting ready to g5. *
 
@@ -4978,7 +5293,8 @@ On going upstairs—was it not between seven and eight you entered the house ? �
 
 “Yes,” replied Raskolnikoff, and he immediately regretted an answer he ought to have avoided.
 
-V Well, in going upstairs, between seven and eight, did you not see on the second floor, in one of the roonis, when the door was wide open—you remember, I dare say?—did you not see two painters, or, at all events, one ot the two ? They were wl)itewashing the room, I believe; you must have seen them I 'fhe matter is of the utmost importance to them ! ”
+V Well, in going upstairs, between seven and eight, did you not see on the second floor, in one of the roonis, when the door was wide open—you remember, I dare say?—did you not see two painters, or, at all events, one ot the two ? They were wl)itewashing the room, I believe; you must have seen them I
+'fhe matter is of the utmost importance to them ! ”
 
 "Painters, you say? I saw none,” replied Raskolnikoff slowly, trying to sound his memory: for a moment he violently .strained '^it to discover, as quickly as he could, thd trap con¬ cealed by the magistrate’s question. " No, I did not see a single one; I did not even see any room standing open,” he went on, delighted at having discovered the trap, " bu^n the fourth floor 1 remember noticing that the man lodging on the same^ landing as Alena Ivanovna was in the act of moving. 1 remember that very well, as I met a few soldiers carrying a sofa, and I was obliged to-back against the wall; but, as for painters, I don’t remember seeing a single one—1 don't emi remember a room that had its door open. No, 1 saw nothing.”
 
@@ -4991,7 +5307,8 @@ ai3
 Ka^cumikhin, who, till that moment, had attentively listened;
 “it was on the very day of the murder that painter^ were busy in that room, whilst he came there two days previously I Why are you asking that question ? "
 
-“ Right 1 1 have confused th^ dates! ” cried Porphyrius,.tap¬ ping his forehead. ** Deuce take me 1 That job makes me luse my head! ^ he added by way of excuse, and speaking to KaskolnikofiT. ** It is very important that we should know if anybody saw them in that room between seven and eight I thought I might luive got that information from you without thinking any more i^bout it. 1 had positively confused the days! ** * .
+“ Right 1 1 have confused th^ dates! ” cried Porphyrius,.tap¬ ping his forehead. ** Deuce take me 1 That job makes me luse my head! ^ he added by way of excuse, and speaking to
+KaskolnikofiT. ** It is very important that we should know if anybody saw them in that room between seven and eight I thought I might luive got that information from you without thinking any more i^bout it. 1 had positively confused the days! ** * .
 
 “ You ought to be more attentive! ” grumbled Razoumikhin.
 These last words were uttered in the ante room, as Porphyrtus very civilly led his visitors to the door. They were gloomy and morose on leaving the house, and had gone son^e distance before speaking. RaskoInikofT breathed like a man who had just been subjected to a severe trial.
@@ -5000,7 +5317,8 @@ CHAPTER VI,
 
 **I no not believe it! I cannot believe repealed
 
-Razoumikhin, doing his utmost to dispel Raskolnikod^s conclusions. They ware* already close to Bakalcicff's, where Pulcheria Alexandrovna and Dounia had been waiting some time for them. In the heat of their discussion, Kazoumiklfln stopped periodically in the middle of the road; he was greatly excited, for this was the first time the two young men talked about the subject which, up to the piesent, had only been covertly touched upon.
+Razoumikhin, doing his utmost to dispel Raskolnikod^s conclusions. They ware* already close to Bakalcicff's, where
+Pulcheria Alexandrovna and Dounia had been waiting some time for them. In the heat of their discussion, Kazoumiklfln stopped periodically in the middle of the road; he was greatly excited, for this was the first time the two young men talked about the subject which, up to the piesent, had only been covertly touched upon.
 
 ** Don't believe it then, if you like!" answered Kaskolnikod with cold and indifferent smij^ **^s usual, you have noticed nothing; as for me, 1 have weighed every word." ,
 
@@ -5018,7 +5336,8 @@ CRIME AND PUNISHMENT.
 
 siliy suspicion, they would have taken good care to dissimulate; they would have hidden their hand to make you confidential, and would have waited for the right moment to unmask their batteries. If your supposition is a correct one, their behaviour to-day would have been both c^msy and daring! ”
 
-** If they had had tacts to go upon, I mean of course serious fiictsi, or evidence with more or less of basis, then they would have done their best to hide their hand in the hope of gaining fresh advantage over me (they certainly would long since have searched my lodgings). But they have no evidence, none whatever—everything ends in idle conjectures, in suspicion without solid ground, that is why they have recourse to effrontery. Perhaps all we ought to fear in the matter is Porpliyrius’s disirust at having no kind of proof. He may have ulterior intentions, for the man seems intelligent; he may have wanted to frighten me—you know, old fellow, that he has some system of his own, besides, cases of that kind are always unpleasant to clear up. Let us drop the subject 1 ”
+** If they had had tacts to go upon, I mean of course serious fiictsi, or evidence with more or less of basis, then they would have done their best to hide their hand in the hope of gaining fresh advantage over me (they certainly would long since have searched my lodgings). But they have no evidence, none whatever—everything ends in idle conjectures, in suspicion without solid ground, that is why they have recourse to effrontery. Perhaps all we ought to fear in the matter is
+Porpliyrius’s disirust at having no kind of proof. He may have ulterior intentions, for the man seems intelligent; he may have wanted to frighten me—you know, old fellow, that he has some system of his own, besides, cases of that kind are always unpleasant to clear up. Let us drop the subject 1 ”
 
 The thing is hateful! hateful! I quite understand ! But, since we have frankly touched oo this subject (and I think we have been quite right in doing so), I can no longer hesitate in confessing titat I had for some time given them credit for having such an idea. 1 know they did not dare to give utterance to it, 1 know that it only existed in their minds in a vague state; but it was too mucli of a good thing to take it up.”
 
@@ -5036,11 +5355,13 @@ And yet the fellow has been having his say as if he were convinced I** thought R
 
 talk with Zametofl ai the traktir,** • ,
 
-** Deuce take them all 1 I’ll go myself to Porf^hyrius 1 He is a relative, and I’ll use the man so as to sound him, I’ll compel him to make a complete confession ! And as for ZametofT-”
+** Deuce take them all 1 I’ll go myself to Porf^hyrius 1 He is a relative, and I’ll use the man so as to sound him, I’ll compel him to make a complete confession ! And as for
+ZametofT-”
 
 ** The bait has taken at last! ” Raskolnikoff said to himself.
 
-Wait I ” cried Razoumikhin, suddenly seizing his friend by the shoulder. “Wait! You are digressing just now! On careful reflection, I am convinced you are digressing! Where now do you notice a snare? You maintain that the question in connection with the journeymen painters was meant as a trap? Just reason for a moment: supposing you had done Ata/, would you nave been fool enough to h.ive said that you had seen the men at woric in the lodging on the second floor ?
+Wait I ” cried Razoumikhin, suddenly seizing his friend by the shoulder. “Wait! You are digressing just now! On careful reflection, I am convinced you are digressing! Where now do you notice a snare? You maintain that the question in connection with the journeymen painters was meant as a trap? Just reason for a moment: supposing you had done
+Ata/, would you nave been fool enough to h.ive said that you had seen the men at woric in the lodging on the second floor ?
 On the contrary, even if you had seen them, }ou would ppe have owned to it I Who would make statements to com¬ promise himself? ’’
 
 “ If 1 had done /Aa/ I should not have hesitated*to say that 1 had seeif the painters,” answered Raskolnikoff, to vAiom this conversation seemed particularly objectionable
@@ -5091,7 +5412,8 @@ CRIME AND PUNISHMENT. ax;
 teeth, clenched his fists, aD<^ having (xromised himself that he would squeeze Porphyrius that very* day like v lemon, he ascended to the ladies* room to reassure Pulcheria Alcxandrovna, whom this long absence had already made uneasy.
 When Raskolnikofi reached his home, his temples were moist with sweat, and he felt a difficulty in breathing. He ascended his staircase in very great haste, entered his room, which had remained open, and forthwith locked himself up in it. Then, beside himself with fear, he ran to the hiding place, thrust his hand under the wall-paper, and probed the hole in every direc¬ tion. Meeting with no obstacle, after having fumbled in every nook and corner, he rose*again with a sigh ot relief. Just now, at the very moment of his arrival at BfikaleiefTs, he had been struck with the idea that one of the stolen articles hacf prob¬ ably slipped down in a crack in the wall. Supposing, he thought, some one were to find it there at some time or other —a watch-chain, a cull-link, or even one of the pieces of paper in which the trinkets had been wrapped up, which had on it some particulars jotted down by the old woman—what a terrible piece of evidence wouM not this bel Me remained as if absorbed in some hazy reverie, and a strange, stupefied smile bung on his lips. He ended by taking his c.ip and quietly leaving the room. His ideas were getting confused. Thought¬ fully he went downstairs, and reached the entrance-gate. •
 
-** Hallo! there he is 1 '* exclaimed a loud voice. The youfig man looked up. The,pqrter, standing in his box-door, pointed Raskolnikoff out to a little man of plebeian appearance. This person wore a species of klialat and a waistcoat, and might, aua distance, have been taken for a countrywoman. His head, covered with a greasy cap, was bent forwards; Jie seemed also very ysund-shouldered. Judging by his wrinklcd^and wan face, he must have i)evn over fifty. His little eyes had a hard and discontented look.
+** Hallo! there he is 1 '* exclaimed a loud voice. The youfig man looked up. The,pqrter, standing in his box-door, pointed
+Raskolnikoff out to a little man of plebeian appearance. This person wore a species of klialat and a waistcoat, and might, aua distance, have been taken for a countrywoman. His head, covered with a greasy cap, was bent forwards; Jie seemed also very ysund-shouldered. Judging by his wrinklcd^and wan face, he must have i)evn over fifty. His little eyes had a hard and discontented look.
 
 “What is the matter?” asj^ed Raskolnikoff, on getting clo.se to the porter.
 
@@ -5119,7 +5441,8 @@ The porter was likewise somewhat surprised, although not ▼ery greatly. Having 
 RaskolnikolT was now walking by his side. AU of a sudden h^^clt his legs give way, and a chill come down his back; for a moment his heart seemed to sink, then began to beat with extraordinary violence. The :wo men advanced in this way, side by sjde, for some distance, without saying a sipgle word.
 The stranger did not take notice of his fellow-pedestrian.
 
-“But wiiat do you—how?—who is a murderer?" stammered Raskolnikoff m a scarcely intelligyLile voice.
+“But wiiat do you—how?—who is a murderer?" stammered
+Raskolnikoff m a scarcely intelligyLile voice.
 
 *' It is you who are a murderer )’* said the otl.er, emphtsizing his reply more markedly, and more energefically than ever; seeming at the same time to have on his lips a smile of triumphant hatred, and looking hard at RaskolnikofiTs pale face, whose eyes liad beconfo glassy.
 
@@ -5137,7 +5460,8 @@ The latter opened the door, and remained for some tim^ in the doorway, not seemi
 
 “Quite right,” replied Razoumikhin. They moved off on tiptoe and pushed the door to. Another half-hour passed by, when RaskolnikofT opened his eyes, lay down again on his back, and thrust both hands under his l.ead.
 
-“ Who is that man? Who is that fellow thit has risen (jrom the bowels of the earth ? Where has he been and what can be have seen ? He has seen everything, that's clear. Where can he have been at the tfmC, and from what hiding-place can ho have witnessed the deed ? How is it tiiat he did not turn jjp sooner? And how can he have seen? Can such a thing 15e possible? Hem I” continued RaskolnikofT, with ic'y tremor, “and as for the jewel-box which Mikolka found behind the door, could any one have expected such a thing as ihAt?”
+“ Who is that man? Who is that fellow thit has risen (jrom the bowels of the earth ? Where has he been and what can be have seen ? He has seen everything, that's clear. Where can he have been at the tfmC, and from what hiding-place can ho have witnessed the deed ? How is it tiiat he did not turn jjp sooner? And how can he have seen? Can such a thing 15e possible? Hem I” continued RaskolnikofT, with ic'y tremor,
+“and as for the jewel-box which Mikolka found behind the door, could any one have expected such a thing as ihAt?”
 
 He felt that he was getting weaker and wjaker, that hi.% bodily strength was failing him, and he experienced in conse¬ quence great disgust at hitfiseif.* “I ought to have kn ^wn that,” be thought«with a bitter smile, “ how did 1 dare, knowing what I am, anticipating what would happen, how did I^d«ire take an axe and shed blood? 1 must have known everything beforehand. Indeed, 1 did know k 1 ” he muttered in despair.
 At moments he would reflet on a thought: “ No^ people of that cast of mind are not constituted like that The real ruler —the mao who dares all—bombards Toulon, massacres in
@@ -5146,7 +5470,9 @@ X20
 
 CRIME AND PUNISHMENT.
 
-Parisi abandons an army in Egypt, gets rid of half a million of men on his Moscow campaign, aitd gets off scot free at Vilna by means of a pun; when he is dead and gone, people put up statues for him ; everything seems allowable in his case. No, men like tiiat are not made of flesh, but rather of bronze I Another idea, which suddenly, struck him, nearly made him laugh: “Napoleon, the Pyramids, Waterloo, and an old woman, the widow of a college bursar—a contemptible usurer, who hides a red morocco trunk under her bed. How would Porphyrius Petroviteb digest such an amalgam ? Aestheticism could not swallow that. * Would Napoleon have crept under an old woman’s bed! ’ he might ask. ^ Hew absurd! ”
+Parisi abandons an army in Egypt, gets rid of half a million of men on his Moscow campaign, aitd gets off scot free at Vilna by means of a pun; when he is dead and gone, people put up statues for him ; everything seems allowable in his case. No, men like tiiat are not made of flesh, but rather of bronze I
+Another idea, which suddenly, struck him, nearly made him laugh: “Napoleon, the Pyramids, Waterloo, and an old woman, the widow of a college bursar—a contemptible usurer, who hides a red morocco trunk under her bed. How would
+Porphyrius Petroviteb digest such an amalgam ? Aestheticism could not swallow that. * Would Napoleon have crept under an old woman’s bed! ’ he might ask. ^ Hew absurd! ”
 
 Occasionally he felt .that he was nearly delirious; his state was one of feverish excitement. " As for the old woman, she is bf no accquint! ” he exclaimed by his and starts. “ Let us grant that she has been a mistake all along ! She has always been an incident. 1 wished to complete the thing as quickly as possiblei It was not a Human being, it was a principle I destroyed I The principle I have destroyed, but 1 could not step over it, I am no farther than before. All I could do was to kill! And in that 1 was not very successful, 1 fancy. A principle? Why on earth did that silly fellow Razoumikhin attack Socialists just now? They are hard-working business men, ‘they work for llie common weal.’ No, I have but one life', I have no wish to wait for the ‘common weal.’ I wish to live myself, otherwise it would be better not to exist at all. I have no desire to neglect a starving mother, and clutch the money I have by me, on the pretext that some day or other tfiferybody will be happy. As some of them say, I contribute my stone towards the building-up of universal happiness, and that must be enough to set my mind at ease. Hah! bah!
 Why then have you forgotten me ? As I have buft a certain time to live, 1 intend to have my share of happiness forLhwith.
@@ -5158,7 +5484,8 @@ CRIME AND PUNISHMENT.
 331
 
 bah! Thirdly, because in the act of doing, 1 was anxious to proceed with as much justice as possible; amongst various kinds of vermin I selected the most noisome, and in destroying it 1 determined only to take just enough to give me a suitable start in life, neither more nor l^ess (the remainder would have gone to the convent to which she had bequeathed her fortune) -~hah! hah! I am absolutely so much vermin,” he added, grinding bis teeth, “ because I am probably more vile and more ignoble than the vermin that has been destroyed, and because 1 felt certain that after ray deed I should say so ! Can there be anything like my terror? Oh! platitude! platitude! 1 can now realize the Prophet on horseback, scimitar in hand!
-Allah wills it!—therefore obey, tremhling creature! 'I'he Prophet was right when, in marshalling some picked ftoops in the open, he struck down the good and bad, Without even deigning an explanation! Obey, trembling creature, and beware you have no will, because«tlic matter nt issue does not concern you! I shall never, never forgive the old woman ! ”
+Allah wills it!—therefore obey, tremhling creature! 'I'he
+Prophet was right when, in marshalling some picked ftoops in the open, he struck down the good and bad, Without even deigning an explanation! Obey, trembling creature, and beware you have no will, because«tlic matter nt issue does not concern you! I shall never, never forgive the old woman ! ”
 
 His hair was moist with sweat, his parched lips moved, his motionless gaze was fixed pn the ceiling. **How 1 loved my mother and sister! And why do 1 hate them now ? For I do hate them, I detest their presence, I cannot bear them near me ! I remember getting close to my mother, quite lately, and kissing her. Fancy kissing her, whilst thinking
 
@@ -5176,7 +5503,8 @@ He became unconscious, and to his great surprise, dreamed that he was in the str
 CRIME AND PUNISHMENT.
 
 forgotten. Suddenly he stopped} and noticed that, on the opposite pavement, somebody was beckoning to him. He crossed the street to join him, but, all of a sudden, the man turned about, and, as if nothing had happened, continued on his way, with bent head, without looking round, without seem¬ ing to call RaskolnikolT. “ Can 1 have made a mistake ? ” he thought, continuing, however, to follow the man. When he had advanced somewhat, he suddenly recognized him, and was seized with fear; it was the very man, looking on the ground as before, with the same stoop, wearing the self-same garment.
-Raskolnikoff, whose heart was beating /ast, advanced yet a little; they both entered a pereoulok.* And yet the man did not turn round. “ Can he know that I am behind him ? ” RoskOlnikofT asked himself. The man now entered a large house. Raskolnikoff quickly advanced to the door, looking hard, thinking that this mysterious individual might now turn and call him< And when tha latter was in the courtyard, he looked round all of a sudden, seeming to continue waving his hand as l>c(ore.
+Raskolnikoff, whose heart was beating /ast, advanced yet a little; they both entered a pereoulok.* And yet the man did not turn round. “ Can he know that I am behind him ? ”
+RoskOlnikofT asked himself. The man now entered a large house. Raskolnikoff quickly advanced to the door, looking hard, thinking that this mysterious individual might now turn and call him< And when tha latter was in the courtyard, he looked round all of a sudden, seeming to continue waving his hand as l>c(ore.
 
 RaskolnikofT hastened to enter the house, but, once within, the man had vanished. Assuming that be had ascended the first staircase, he did the same. In truth, slow and regular steps could now be heard two floors above. How strange, he seemed to recognize these stairs! Here was the window of the first flour, through which the sad, mysterious moonlight was shining. Here was the second floor.* Why !—the very room where the painters were at work ! Why, then, did he not r«€Ognize the house from the very first ? The footsteps of the man who was ahead of him now ceased to be heard. **He must have stopped—have hidden somewhere. Here is the third stoj[cy—shall I go on ? And the silence !—this terrible silence! ” But he continued his ascent. The very echo of his own footsteps appalled him. Heavens I how dark 1 Surely the num is hidden in some qornec,? Ah 1 the room opening on the landing was wide open! Raskolnikpff stopp^^ and entered.* Darkness and spa^e within. He now entered the sitting-room, keeping on tiptoe. The light of the moon shone brightly here, and cast its fullest light; the furniture had not been touched; chairs, mirror, sofa, and pictures, all had re¬ tained their former places. The' moon, with its enoimouf round copper-colour^ face, was fully visible from the window.
 In deadly silence hu now waited. Suddenly he beard a grating
@@ -5190,7 +5518,8 @@ He knew it was Alena Ivanovna. Frightened, I suppose,” he thought. And now ^e 
 His heart stood still, bi^ feet were leaden—he wished to cry, and woke.
 
 He breathed with an effort, bui he fancied he was dreaming, wiien he perceived, in the doorw:iy of his room, a man whom he had never seen before, and who was carefully watching •hi in. Raskolnikoff had not as yet had fii»e to open his eyes wide before he once more closed them. Lying on his back he sc.arcely moved. “ Am 1 still drear.M'ng?” he thought, and gently raised Ins t'yelids to •cast a timid glance at the stranger. The*latter, continuing in the same pia^e, went on with his inspection. Sudd«nly he entered, gently closed the door behind him, approached the table, and, dfter a moment’s interval, sat down quietly on a chair near the couch.
-During the whole of this yme he had not taken his eyes off Raskolnikoff. Then he deposited his hat by his side, rested both bands cn the knob of his walking-stick, £^d allowed his
+During the whole of this yme he had not taken his eyes off
+Raskolnikoff. Then he deposited his hat by his side, rested both bands cn the knob of his walking-stick, £^d allowed his
 
 234
 
@@ -5210,10 +5539,12 @@ CHAPTER I.
 
 “ Am I really wide-ayake ? ” RaskolnikofT asked himself once more, whilst looking at lus unexpected visitor with mistrust’ ful eye. “ Svidriga'ilofT? Nonsense ! impossible !** said he at last, aloud, not daring to trust his ears. This exclamation seemed to cause the stranger no kind of surprise. *
 
-“ I have called on you lor two reasons. 'I'he first, because I wished to make your arquaiatance personally, having for some time past heard speak of you in the most flattering terms; secondly, 1 trust you will not refuse me your help in an enterprise affecting directly your sister Kuxodia's interests.
+“ I have called on you lor two reasons. 'I'he first, because
+I wished to make your arquaiatance personally, having for some time past heard speak of you in the most flattering terms; secondly, 1 trust you will not refuse me your help in an enterprise affecting directly your sister Kuxodia's interests.
 Alone, without introductions, and I should have some difficulty in being received by her, now that she is prejudiced against me; hut, introduced by you, 1 presume that things would be otherwise.” •
 
-“You have been wrong in relying on me,” replied Raskolnikoff. • •
+“You have been wrong in relying on me,” replied
+Raskolnikoff. • •
 
 “Permit me to ask you whether it was yesterday that these ladies arrived?” No reply from Raskolnikoff*. “It vgs yesterday, I know. I myself have only been here since the day before yesterday. Now, this is what 1 am going to tell you on the subject, Rodion Romanovitch, and 1 tbin^ it need’ less to justify myself; but let me ask you, what may there be so very vicious in this on my part, assuming one to view things healthily, without prejudice ? ” ,
 
@@ -5266,8 +5597,10 @@ In RaskolnikofiPs opinion, this man had some preconceived plan, and was an extre
 “ I am of opinion that you are extremely so 1 ”
 
 “ Because 1 have taken no offence at your brutal questiows ?
-Why should I ? Why should 1 be offended ? 1 have answered you in the same way you have questioned me,” retorted Svidrigailoff with a singularly good-natured look. -“Jn triuh I hardly take an interest in anything,” lie continued thoughtfully.
-“At this time especially, nothing engages my attention. You may, if you like, think that 1 seeji: to enlist your good graces from interested ipotivcs, all the more as 1 have to do with your sister as 1 have just told you. prankly, 1 do get vciy weary— especially has this been the case the last three days ; so4hat 1 was really glad to see you. Do not be pained, Rodion Romanovitch, if I tell you that you yourself seem very strange to me. Say what you hke, libere is something very funny about you, and especially now. 1 do not mean at this very moment,
+Why should I ? Why should 1 be offended ? 1 have answered you in the same way you have questioned me,” retorted
+Svidrigailoff with a singularly good-natured look. -“Jn triuh I hardly take an interest in anything,” lie continued thoughtfully.
+“At this time especially, nothing engages my attention. You may, if you like, think that 1 seeji: to enlist your good graces from interested ipotivcs, all the more as 1 have to do with your sister as 1 have just told you. prankly, 1 do get vciy weary— especially has this been the case the last three days ; so4hat 1 was really glad to see you. Do not be pained, Rodion
+Romanovitch, if I tell you that you yourself seem very strange to me. Say what you hke, libere is something very funny about you, and especially now. 1 do not mean at this very moment,
 
 228
 
@@ -5277,7 +5610,8 @@ but for some time past. All right! I shall say no more. Don’t look so angry. I
 
 ‘'Perha[^ you are no bear at all,” said Raskolnikoflf. “Nay, more, you seem to me a very well-bred man, and, at all events, you know when it suits you to be sa”
 
-" 1 do not care a jot for, any one’s opinion,” answered Svii'lrigailoif in an off-hand and slightly disdainful tone of voice. “Why, therefore, not assume the ways of a badly-bred man in a country where they are so elastic, and especially if one has a natural tendency that way ?” added he with a laugh.
+" 1 do not care a jot for, any one’s opinion,” answered
+Svii'lrigailoif in an off-hand and slightly disdainful tone of voice. “Why, therefore, not assume the ways of a badly-bred man in a country where they are so elastic, and especially if one has a natural tendency that way ?” added he with a laugh.
 
 Raskolnikoflf looked at him gloomily. “1 have heard that you know many people here. You^are*not what is called a man without friends. This being so, what are you doing here —what is your purposc*^?”
 
@@ -5286,7 +5620,8 @@ The abolition of serfdom has not rumed us, and yet I am not anxious to renew for
 
 “Ah! were you in the habit of doing .‘fo?”
 
-“Of course I was I Eight years ago, there was quite a clique ofvus—very gentlemanly fellow.s, capitalists, men of letters— w'ho used to spend our time in playing cards, in cheating one another to our heart’s content. Have you ever noticed that in Russia njost of the nobs are more or less pickpocketf ? About this time a cardsharper from Nijine, whom I owed seventy thousand roubles, had me locked up for debt. It was then that Marfa Petrovna showed herself in her true colour^. She made terms with my creditor, and, in consideration thirty thousand roubles, she paid him, and secured my liberty. We were 4naFried, upon which she did her best to bury me like a treasure in her country-house. She vzas five years older than myself, and was very fond*of me. For seven whole yean I never stirred from our village. Ot»erve that during the whole course of her life she kept in her possession, by way of hold
+“Of course I was I Eight years ago, there was quite a clique ofvus—very gentlemanly fellow.s, capitalists, men of letters— w'ho used to spend our time in playing cards, in cheating one another to our heart’s content. Have you ever noticed that in
+Russia njost of the nobs are more or less pickpocketf ? About this time a cardsharper from Nijine, whom I owed seventy thousand roubles, had me locked up for debt. It was then that Marfa Petrovna showed herself in her true colour^. She made terms with my creditor, and, in consideration thirty thousand roubles, she paid him, and secured my liberty. We were 4naFried, upon which she did her best to bury me like a treasure in her country-house. She vzas five years older than myself, and was very fond*of me. For seven whole yean I never stirred from our village. Ot»erve that during the whole course of her life she kept in her possession, by way of hold
 
 CRilCE AKD PUNISHMENT.
 
@@ -5302,9 +5637,11 @@ suppose if she had ngt had this hold upon yoy, you would have left her in the lu
 
 “ Well, yes—no," muttered SvidrigatlofF, who seemed to have become absent-minded.
 
-“What sort of man can this fellow really be?” thought Kaskolnikoff.
+“What sort of man can this fellow really be?” thought
+Kaskolnikoff.
 
-“This bill,” continued Svidrigailoff, “did not vex me in any sort of way. I remained in the village of my own accord. Well, about a year ago, on the occasion of my birthday, Marfa Petrovna returned me this document, in addition to a large .sum of money, by way of present. She had plenty of it. * See what confidence I have in you,^Arcadius Ivanovitchl’ said she. Those were , her very words, I assure you. ^o you believe me? * But you must know that I played the squire’s part uncommon^ well: everybody knows me down the country-side. And, in order to have something to do, I sent* for books. Marfa Petrovna, at bottom, approved of m]r taste for reading, although later on. the got anxious lest*l might weary from too much application.”
+“This bill,” continued Svidrigailoff, “did not vex me in any sort of way. I remained in the village of my own accord. Well, about a year ago, on the occasion of my birthday, Marfa Petrovna returned me this document, in addition to a large .sum of money, by way of present. She had plenty of it. * See what confidence
+I have in you,^Arcadius Ivanovitchl’ said she. Those were , her very words, I assure you. ^o you believe me? * But you must know that I played the squire’s part uncommon^ well: everybody knows me down the country-side. And, in order to have something to do, I sent* for books. Marfa Petrovna, at bottom, approved of m]r taste for reading, although later on. the got anxious lest*l might weary from too much application.”
 
 230
 
@@ -5329,7 +5666,8 @@ Svidrig.iiloflf looked at his interlocutor with a strange look.
 
 “ Do you really mean she appears to you,?”
 
-“ Yes, she has already done so three times. The first time I saw her was on the very day of her burial, an hour after my return from the churchyard. Tins was on the eve of my de¬ parture for St. Petersburg. I saw her ag.ain on my journey, the day before yesterday she ajipeared lo me at daybreak at the Malaia yichera station; ■ her last appearance occurred two hours ago, in one of the rooms of iny lodgings. I was alone.”
+“ Yes, she has already done so three times. The first time
+I saw her was on the very day of her burial, an hour after my return from the churchyard. Tins was on the eve of my de¬ parture for St. Petersburg. I saw her ag.ain on my journey, the day before yesterday she ajipeared lo me at daybreak at the Malaia yichera station; ■ her last appearance occurred two hours ago, in one of the rooms of iny lodgings. I was alone.”
 
 “Were you wide awake?”
 
@@ -5340,7 +5678,8 @@ Svidrig.iiloflf looked at his interlocutor with a strange look.
 “You have (dten s.iid so?” asked Svidrigailoff, surprised.
 “Is**it possible? Well, was I wrong in saying that there is a point in common between us—yes or no?”
 
-“You have never said anything of the kind!" replied Raskolnikoff irritably. <
+“You have never said anything of the kind!" replied
+Raskolnikoff irritably. <
 
 “I have not?”
 
@@ -5361,7 +5700,8 @@ CRIME AND PUNISHMENT.
 
 "What does she say? She talks n(Misense, talks about silly and insigniheant things. Such is man! It vexes me. On Iwr first appearance I was tired out—the funeral and service, the
 dinner, all this bad scarcely |ivcn me breathing-time. 1 was
-at last in my study, was smoking a cigar whilst giving scope to my reflections, when I saw her enter hy the door. * Arcadius Ivanovitch,' says she, * to-day, as a result of all the bother you have had, you have forgotten to wind up the dining-room clock.* I bad, you must know, been in the habit of winding this clock up once a weik, and, if 1 used to forget it, my wife always reminded me of it. The foUbwing day, 1 started for St. Petersburg. At daybreak, having stopped at a station, I got out and entered the refreshment bar. 1 h&d slept badly,
+at last in my study, was smoking a cigar whilst giving scope to my reflections, when I saw her enter hy the door. * Arcadius Ivanovitch,' says she, * to-day, as a result of all the bother you have had, you have forgotten to wind up the dining-room clock.* I bad, you must know, been in the habit of winding this clock up once a weik, and, if 1 used to forget it, my wife always reminded me of it. The foUbwing day, 1 started for
+St. Petersburg. At daybreak, having stopped at a station, I got out and entered the refreshment bar. 1 h&d slept badly,
 
 my eyes were heavy; I ordered a cup of coUbe- All at once,
 
@@ -5374,7 +5714,8 @@ This very day, after a detestable dinner which I could not digest, 1 was in my r
 
 CRIME AND PUNISHMENT.
 
-But perhaps you have been flying all along ?" observed Raskolnikoff^
+But perhaps you have been flying all along ?" observed
+Raskolnikoff^
 
 **lt is but seldom that I do so” replied Svidrigailofif, ab> scntly, and without in any way seeming to heed the rudeness of the question.
 
@@ -5389,7 +5730,8 @@ I used to have a servant called Philka; he had just been buried In a f)t of abse
 
 “Indeed, I do nothing of the kind ! ”, rtipliod the young man sharply, even angrily.
 
-What do people generally say on the subject?” muttered Svidrigailoff, by way of soliloquy, who, with drooping head, was looking askance. “People will tell you, ‘You arc ill: hence, what appears to you is nothing but a vision, t^e results of delirium.’ But that is not logical reasoning. 1 admit that apparitions only happen to the sick; but that proves that, in order to see them, one must be sick, and not that they are not in existence.” ' \
+What do people generally say on the subject?” muttered
+Svidrigailoff, by way of soliloquy, who, with drooping head, was looking askance. “People will tell you, ‘You arc ill: hence, what appears to you is nothing but a vision, t^e results of delirium.’ But that is not logical reasoning. 1 admit that apparitions only happen to the sick; but that proves that, in order to see them, one must be sick, and not that they are not in existence.” ' \
 
 “Tile/are not in existence, I am positive 1'^replied Raskolnikoff yehemently.
 
@@ -5401,7 +5743,8 @@ CRIME AND PUNISHMENT.
 
 must in consequence, in order to be well, live on or by his mundane life. But let him get ill, let his oocmal physical organization get out of order, then, forthwith becomes manifest the possibility of another world ; and, in proportion to his in¬ creasing illness, his contact with the next world becomes nearer and nearer till death hurls him straight away into it.’* This argument I have held for a long time ; and if you believe in another life, nothing can prevent you admitting this.”
 
-1 do not believe in another life,” replied Raskoliiikofll Svidrigailoff remained pensive. ** Supposing we found there nothing but spiders or such-like things?” asked he, all of a sudden. * •
+1 do not believe in another life,” replied Raskoliiikofll
+Svidrigailoff remained pensive. ** Supposing we found there nothing but spiders or such-like things?” asked he, all of a sudden. * •
 
 “ The man is mad,” thought Raskolnikoff.
 
@@ -5419,7 +5762,8 @@ This sinister replv sent a shudder through KaskolnikofTs veins. SvidrigailoA^To^
 
 1 am obliged to go out.” *
 
-“Well and good. Is it true that your sister, ETuxodia Romanovna, is going to marry Mr. Looshin ? ”
+“Well and good. Is it true that your sister, ETuxodia
+Romanovna, is going to marry Mr. Looshin ? ”
 
 “ 1 must ask you to leaM^ my sister alone, and not to mention her name. I cannot even understand how you dare speak of her to me at all, if you really are Svidiigadofi^” ,
 
@@ -5453,14 +5797,18 @@ But, whilst in Moscow, 1 had decided to sue for Euxodia’s hand, and to pose as
 
 CRIME AND PUNISHMENT. fS5
 
-brought with me the sum yrhich Marfa Petrovna made me a present of a year ago. This is plenty for my purposes—excuse me, but I am coming to the point:—befose starting, 1 want to have done with Mr. Looshin—not that I exactly detest him, though he was the cause of mj last dispute with my wif^ but I w.as enraged when I found out that she bad contrived this marriage. 1 now appeal to you for an introduction to Euxodia Koniajiovna; you may, if you think fit, be present at our interview. To begin with : 1 am anxious to submit to your sister all the incotiveniences which would arise from her marriage wkh Mr. I>ooshin, then 1 would beg of her to forgive the annoyances I have caused her, begging, at the same time, her acceptance of ten thousand roubles, i^hich would make up for a breach, which, I am persuaded, she would not regref if* she saw the possibility of such a thing.” *
+brought with me the sum yrhich Marfa Petrovna made me a present of a year ago. This is plenty for my purposes—excuse me, but I am coming to the point:—befose starting, 1 want to have done with Mr. Looshin—not that I exactly detest him, though he was the cause of mj last dispute with my wif^ but
+I w.as enraged when I found out that she bad contrived this marriage. 1 now appeal to you for an introduction to Euxodia
+Koniajiovna; you may, if you think fit, be present at our interview. To begin with : 1 am anxious to submit to your sister all the incotiveniences which would arise from her marriage wkh Mr. I>ooshin, then 1 would beg of her to forgive the annoyances I have caused her, begging, at the same time, her acceptance of ten thousand roubles, i^hich would make up for a breach, which, I am persuaded, she would not regref if* she saw the possibility of such a thing.” *
 
 “ But you must be mad, po.siiively mad! ” cried Raskol- • nikoif, with more surprise than anger. " How d^^te you speak in this way?”
 
-“ I expected you wi:>uld protest, but I shall first show you that, although not wealthy, 1 can yet dispose of these ten thousand roubles, whieV 1 can do very well without. • If Euxodia Romanovna will not accept them, Heaven knows only what use I may make of them. Secondly, my conscience is perfectly at ease, my offer bemg in every way an unselfish*one.
+“ I expected you wi:>uld protest, but I shall first show you that, although not wealthy, 1 can yet dispose of these ten thousand roubles, whieV 1 can do very well without. • If
+Euxodia Romanovna will not accept them, Heaven knows only what use I may make of them. Secondly, my conscience is perfectly at ease, my offer bemg in every way an unselfish*one.
 Believe me or not, but the future will piovo this to Euxodia as well as to yourself. JL qwii that I have behaved very badly to your respected sister; 1 regret it bitterly, and 1 am most anxious not only to make up the vexations I have caused*her by some kind of pecuniary compensation, but to do her some kind of service, so that it may not be said that 1 have only injured l^r. If my proposition were not a straightforward one,
 
-I would not make it as frankly as 1 do, and I would draw the line to-day at an offer of ten thousand rouble.s, considering that I made a much larger offer five weeks ago. Besides, it is likely that I may marry a young girl before long, and under such conditions,*! cannot be suspected of wishing to‘fascinate Euxodia Romanovna. To sum up, 1 tell you that, if the latter does become Mr. Looshin^s wife, she is sure to receive this amount later, but from another qfiarter. But, pray, do not get angry, Rodion Romanovjftch t Judge calmly and soberly."
+I would not make it as frankly as 1 do, and I would draw the line to-day at an offer of ten thousand rouble.s, considering that I made a much larger offer five weeks ago. Besides, it is likely that I may marry a young girl before long, and under such conditions,*! cannot be suspected of wishing to‘fascinate
+Euxodia Romanovna. To sum up, 1 tell you that, if the latter does become Mr. Looshin^s wife, she is sure to receive this amount later, but from another qfiarter. But, pray, do not get angry, Rodion Romanovjftch t Judge calmly and soberly."
 Svtdfigaifoff himself .had proaouoced these w'ords with extra¬ ordinary apathy. •
 
 2^6
@@ -5524,7 +5872,8 @@ CRIME AND PUNISHMENT.
 ** You certainly have made the most of your tinte since your arrival in St. Petersburg.*’
 
 ** Well, 1 am off: by-ihe-by, I was going to forget something.
-Tell your sister, Rodion Roipanovitch, that Marfa Petrovna has bequeathed to her three thousand roubles. Fact, Marfa Petrovna made her will in my presence a week iKsfore her death—in two or three weeks’ time, Euxodia Romanovna may take possession of her legacy.”
+Tell your sister, Rodion Roipanovitch, that Marfa Petrovna has bequeathed to her three thousand roubles. Fact, Marfa
+Petrovna made her will in my presence a week iKsfore her death—in two or three weeks’ time, Euxodia Romanovna may take possession of her legacy.”
 
 Is that the truth ? "
 
@@ -5534,9 +5883,11 @@ On going out, Svidriguiloff passed Kazoumikhin in the doorway.
 
 CHAPTER II.
 
-It was close u]'>on eight ©'ch)ck when the two young men set out for BakaleiclTs, wishing to get the start of Looshin. * “Tell me,” asked Raxoumikhin, as soon as they were in the street, *‘who was the man that left your house when I entered it ? ” •
+It was close u]'>on eight ©'ch)ck when the two young men set out for BakaleiclTs, wishing to get the start of Looshin. *
+“Tell me,” asked Raxoumikhin, as soon as they were in the street, *‘who was the man that left your house when I entered it ? ” •
 
-“ That was Svidrigailoff, the landowner, with whom my sister once lived as governessy and whose house she was obliged to leave because he made love to her. Marfa Petrovna, that gentleman’s wife, turned her out of doors. Eater on, thiswery Marfa Petrovna apologized to Dounia. She has died quite btely. It was about her that my mother was talking just now. 1 don’t k^ow why, but 1 am very much afraid of«the man.
+“ That was Svidrigailoff, the landowner, with whom my sister once lived as governessy and whose house she was obliged to leave because he made love to her. Marfa Petrovna, that gentleman’s wife, turned her out of doors. Eater on, thiswery
+Marfa Petrovna apologized to Dounia. She has died quite btely. It was about her that my mother was talking just now. 1 don’t k^ow why, but 1 am very much afraid of«the man.
 He is very queer, and has some firmly-settled plan—one would almost fancy that he knows something. He came here shortly after his wife’s burial. Dounia must be protected against him.
 This is what I meant to tell you.” ^
 
@@ -5553,11 +5904,13 @@ I must thank you, Rodia, for having told me that. We will protect her, never fea
 
 “Yes 1 and have carefully, very carefully, taken stock of him.”
 
-“ Are you sure ? Did you carefully notice him ? ” added Raskolnikoff.
+“ Are you sure ? Did you carefully notice him ? ” added
+Raskolnikoff.
 
 “ ^ did indeed, I remember lys face arid should recognize it nrnongst a thousand. 1 have a good memory for faces.”
 
-They were once more silent. “ Do you know—it seems to —that I am perhaps the dupe of an illusion,” stammered Raskolnikoff.
+They were once more silent. “ Do you know—it seems to —that I am perhaps the dupe of an illusion,” stammered
+Raskolnikoff.
 
 “What makes you say this? I don’t understand you very well." , .
 
@@ -5579,7 +5932,8 @@ blunder; and, if I were in your place, 1 would delight in mystifying them. What 
 
 “ Right 1 ” answered RaskoIrtikofT. But what may you say to-morrow ? ” said he to himself. Strange to say, up to the present time he had not once thought of asking himself, **What will Razoumikhin say when he shall know that I am guilty?” At this idea he looked hard at his friend. The accounts of his visit to Porphyrins had interested him but little ; other thint^s a*bsoiFbed his attention at this moment
 
-They met Looshm in the passage; 4ie had turned up pre¬ cisely at eight, but had lost much time in looking (or the number, so that they entered all three together without looking or bowing. These young men were the first on the scene. Peter Pctrovitch. a stickler for proprie^, stayed a moment behind to take his overcoat off. Pulchena Alexandrovna 'immediately advanced towards him. Dounia and Kaskolnikoff greeted each other. Peter Petrovitcli, on entering, bowed to the ladies in an amiable manner, although with suitable gravity. Besides, he stood somewhat disconcerted. Pulchena Aiexandrovna, who seemed ill at ease, begged all her guests to sit round the samovar. Dounia and Looshin sat opposite to one another at the ends of the table. Kazouinikhin and R.askoinikoif laced
+They met Looshm in the passage; 4ie had turned up pre¬ cisely at eight, but had lost much time in looking (or the number, so that they entered all three together without looking or bowing. These young men were the first on the scene. Peter
+Pctrovitch. a stickler for proprie^, stayed a moment behind to take his overcoat off. Pulchena Alexandrovna 'immediately advanced towards him. Dounia and Kaskolnikoff greeted each other. Peter Petrovitcli, on entering, bowed to the ladies in an amiable manner, although with suitable gravity. Besides, he stood somewhat disconcerted. Pulchena Aiexandrovna, who seemed ill at ease, begged all her guests to sit round the samovar. Dounia and Looshin sat opposite to one another at the ends of the table. Kazouinikhin and R.askoinikoif laced
 Pulcheria AIexandrovn|, the former at Looshin’s side, the
 latter by the side of his sister.
 
@@ -5595,12 +5949,14 @@ CRIME AND PUNISHMENT.
 
 ** 1 am delighted to hear it And Euxodia Romanovna has also, I trust, not been overtired ? ”
 
-** 1 am young and strong, and do not get tired; but for my mother this journey has been a very trying one,” replied Dounia.
+** 1 am young and strong, and do not get tired; but for my mother this journey has been a very trying one,” replied
+Dounia.
 
 “What can you expect ? Our highways are very long, Russia is a large country, and, however much I longed to do so, I was not able to meet you yesterday. I hope, however, that you have not had much inconvenience ? ” ‘
 
 “ On the contrary, Peter Petrovitch, we have been in a bad, plight,” Pulcheria Alexandrovna hastened to reply, with peculiar emphasis, “and, had not God sent us Dmitri Prokohtch, 1 do not know what would have become of us yesterday.
-Permit me to introduce to yo^ our deliverer, Dmitri Prokohtch Razoumikhin," added she.
+Permit me to introduce to yo^ our deliverer, Dmitri Prokohtch
+Razoumikhin," added she.
 
 “Why—I have already had the pleasure—yesterday!” stam¬ mered Looshin, casting a malicious side-glance at the young m^n, whilst silently knitting his brows.
 
@@ -5618,7 +5974,8 @@ CRIME AND PUNISHMENT.
 
 •41
 
-“Good heavens! Is it possible that he purposes pursuing Dounetchka as far as herd?” exclaimed Pulcheria Alexandrovna.
+“Good heavens! Is it possible that he purposes pursuing
+Dounetchka as far as herd?” exclaimed Pulcheria Alexandrovna.
 
 “ It seems to me that you need none of you be very anxious as to his presence in St. Petersburg, provided, let roe tell you, that you mean to avoid all kind of dealing with him.# As for me, I am wide-awake, and I shall soon know where be is quartered.”
 
@@ -5629,7 +5986,8 @@ He is the most vicious, the most depraved of men. I am justified in believing th
 
 “ Good heavens ! ” exclaimed Pulcheria Alexandrovna. Raskolnikoff listened attentively.
 
-“You speak, I presume, from certain information?” asked Dounia, in a severe tone of voicei
+“You speak, I presume, from certain information?” asked
+Dounia, in a severe tone of voicei
 
 “I only repeat what I have heard from Marfa Petrovna herself. It must be remembered that, from a judicial point of view, this affair is a very obscure one:—at the time of the oc¬ currence there used to live here-~^nd it appears that she still does so—a certain woman p( the name of Resslich, a foreigner, who lent money at usurious rates, and carried on other small trades. An intricate and mysterious connection bad existed
 
@@ -5647,9 +6005,11 @@ In a word, there was nq. trial. Marfa Petrovna started for the country, lavished
 
 “ Quite so, but he was compelled—or, more correctly, driven —to commit suicide, in consequence of the incessant brutality and systematic vexation of his master.”
 
-did not know that,” replied Dounia, drily. “ I have only heard a somewhat strange story about‘this circumstance; this Philips it appears, was hypochondriacal, a kind of philosophic servant, who, according to the statements of his fellow-servants, had gone wrong through reading; he is supposed to have hanged himself to escape his masjter’s sneers and not ins blows.
+did not know that,” replied Dounia, drily. “ I have only heard a somewhat strange story about‘this circumstance; this
+Philips it appears, was hypochondriacal, a kind of philosophic servant, who, according to the statements of his fellow-servants, had gone wrong through reading; he is supposed to have hanged himself to escape his masjter’s sneers and not ins blows.
 
-1 have always seen ti\e latter treat his servants very humanely; he was beloved by them, although they attributed to him Philip’s death.”
+1 have always seen ti\e latter treat his servants very humanely; he was beloved by them, although they attributed to him
+Philip’s death.”
 
 I observe, Euxodia Romanovna, that you have a f^sire to exculpate him,” replied Looshin, with a trrtacherous smile. *‘The fact is, the man is a good hand at currying favour with the ladies; poor Marfa Petrovna, who has died under such strange circumstances, is a lamentable proof of it. I have only wished to warn your mother and ypursclf, by way of warning as to the attempts he will not (ail to renew. As for me, I am firmly persuaded that this man will die in a debtors* prison.
 
@@ -5662,7 +6022,8 @@ Marfa Petrovna thought to^ much about her children’s in¬ terests, to indulge 
 “Pray, Peter Petrovitch, let us talk no more about Mr.
 SvidrigaYloff,” exclaimed Dounia. “ This subject is unpleasant to me.”
 
-“He called upon me just now,” said, somewhat sharply, Raskolnikoff, who, ujp to that moment, had not said a word.
+“He called upon me just now,” said, somewhat sharply,
+Raskolnikoff, who, ujp to that moment, had not said a word.
 
 The com[)any turned towards him with exclamations of surprise. Peter Petrovitch himself seertied curious.
 
@@ -5679,13 +6040,15 @@ before her death, had lett you, in her will, three thousand roubles, and that yo
 
 “ He also told me that he himself was not rich, and that the whole of the fortune would pass to his children, who are now staying with their aunt. He has also informed me that he was living quite near me, but where 1 don’t know—I forgot even to ask him.”
 
-“And what is he anxious to*propose to Dounia?” asked Pulcheria, anxiously. “ Did he tell you ? ”
+“And what is he anxious to*propose to Dounia?” asked
+Pulcheria, anxiously. “ Did he tell you ? ”
 
 “He did”
 
 “ What was it ? ”
 
-“You shall know bter on.” After having m.'tde this answer, RaskolnikofT began to drink hit tea.
+“You shall know bter on.” After having m.'tde this answer,
+RaskolnikofT began to drink hit tea.
 
 Peter Petrovitch k>oked at hit watch. “ An urgent matter compels me to go. 1, therefore, will not disturb your party,”
 
@@ -5695,14 +6058,16 @@ added he, with a somewhat nettled air. Upon this, be ro.se.
 
 •* Stay, Peter Petrovitch," said Dounia, ** you had intended spending the whole of your evening with us. Besides, you yourself wrote that you wanted to have an explanation of some kin<]*with mamma.” *’
 
-” You are quite right, Euxodia Romanovna,” replied Petet Petrovitch, in an nlTectcd tone of voice, whilst pretending to sit down, holding, however, his hat in his hand. ** I certainly wanted to clear up with your respected mother and yourself .some matters of the utmost gravity. But, as your brother cannot explain in tny presence certain' proposals of Mr. Svid* rigailolTs, 1 am neither a'ble nor anxious to make an explanation, brfrre a third party, on certain points of the utmost importance.
+” You are quite right, Euxodia Romanovna,” replied Petet
+Petrovitch, in an nlTectcd tone of voice, whilst pretending to sit down, holding, however, his hat in his hand. ** I certainly wanted to clear up with your respected mother and yourself .some matters of the utmost gravity. But, as your brother cannot explain in tny presence certain' proposals of Mr. Svid* rigailolTs, 1 am neither a'ble nor anxious to make an explanation, brfrre a third party, on certain points of the utmost importance.
 Besides, I had expressed in the most formal terms a desire left unheeded.” Ixioshin's face had become hard and repellent. „ .
 
 “1 admit that you asked that my brother should not be present at our interview, and, if your request has not been acceded to, it was solely at my entreaty,” replied Dounia. ** You wrote to us that my brother had insulted you; according to me, no misunderstanding ought to exist between you, and a reconciliation must take place. If Rodia has really offended you, he must apologize, and will do so.”
 
 On hearing these words, Peter Petrovitch felt less than ever disposed to make concessions. ” With the best will in the world, Euxodia Romanovna, it is impossible to forget certain insults. In all things there is a limit dangerous to overstep, for, once stepped over, return or retraction is impossible.”
 
-“ Put this sensitiveness on one side, Peter Petrovitch,” cried Dounia, moved; ** be the noble and intelligent man 1 have always known you to be, and which 1 always wish to see you.
+“ Put this sensitiveness on one side, Peter Petrovitch,” cried
+Dounia, moved; ** be the noble and intelligent man 1 have always known you to be, and which 1 always wish to see you.
 
 1 have made you a sacred promisi ; trust me, therefore, in this matter, and believe me capable of ju^ing imprtially.
 The part of arbitrator, whicli 1 claim at this mome.\ is as great a surprise for my brother as for you. ‘When this day, upon feceipt of your letter, 1 urgently asked him to be present at our interview, 1 did not in any way communicate to him my intetitions. Believe me, that it you refuse to be reconciled,
@@ -5723,7 +6088,8 @@ I weigh your intc-rcst with what is dearest to me in life, and you com; l.iin th
 RaskolnikofT snuled sarcasiicaliy. Kaxouinikhin pulled a face, but the girl’s reply did not appi^asc Looshin, who became more and more .irrogant aftvl intractable. ^
 
 '‘Love fur your husband, ior the luture companion of your life, should ri o superior to a brother’s love,” he cried, sententiously ; *‘at all events, I must nut be placed on the same level. Alibovgh 1 stated just now that 1 did not wisii, nay, could not exptain myself in your brother's presence on the main object of iny visft, ^here is one point, and that a very important one for me, wiiich I am anxious to clear up, and at th.s very moment, with your miaiier. Your son," continued he, whilst addressing himself to Pulci.eria Alcxandrovna, “offended me yesterday, in presence of Mr. Kazoutnikhin—excuse lue, but 1 have*forgotteii yuur name,” said he to the latter*, with a pleasant bow, “by the way in which he distorted a remark made by me some time ago, as I was taking tea at your house.
-I stated on that occasion that, in iity opinion, a poor girl, who had been familial* with poverty, offered her husband more guarantees for virtue and happhress than a girl who had always lived in afHucnce. Your son has delilreratcly attached another meaning to my words; he has attributed to me odious intentions, and, in doing so, J. presume he relied on your own correspondence. It would be a great relief to me, Fulcheria Alexandrovna, if you dan prove me mistaken. me, there-
+I stated on that occasion that, in iity opinion, a poor girl, who had been familial* with poverty, offered her husband more guarantees for virtue and happhress than a girl who had always lived in afHucnce. Your son has delilreratcly attached another meaning to my words; he has attributed to me odious intentions, and, in doing so, J. presume he relied on your own correspondence. It would be a great relief to me, Fulcheria
+Alexandrovna, if you dan prove me mistaken. me, there-
 
 • I 30»
 
@@ -5731,7 +6097,8 @@ S4<> CKIMK Al^D PUNISHMENT.
 
 fore, I pray, in whit words you reproduced my statement in your letter to Rodion Romanovitch.”
 
-“I scarcely remember,” replied Pulcheria Alexandrovna, “ but I give it as I understood it. I do not know how Rodia has repeated the senter^ce to you. He may have strained the woVding.”
+“I scarcely remember,” replied Pulcheria Alexandrovna,
+“ but I give it as I understood it. I do not know how Rodia has repeated the senter^ce to you. He may have strained the woVding.”
 
 “He can only have been able to do so under the influence of what you wrote him.”
 
@@ -5739,13 +6106,15 @@ fore, I pray, in whit words you reproduced my statement in your letter to Rodion
 
 “ Well saiti, mamma !” exclaimed'the girl.
 
-'•‘Then it is I who iim wro.’.gl” cried Looshin, angered. fc.et me tell you, Peter Petrovilch, you keep on accusing Rodion. Now you, in your last letter, you charge him with something un’rue,” pursued Pulcheria Alexandrova, greatly comfortcvl, by the girl’s appryvai.
+'•‘Then it is I who iim wro.’.gl” cried Looshin, angered. fc.et me tell you, Peter Petrovilch, you keep on accusing
+Rodion. Now you, in your last letter, you charge him with something un’rue,” pursued Pulcheria Alexandrova, greatly comfortcvl, by the girl’s appryvai.
 
 **I do not remember having written anything untrue.”
 
 *‘Accordit»g to your letter,” declared Uaskolnikoff, without turning towards Looshiii, “ 1 had given to a girl, whom 1 had only seen once, the money T was supposed to have given to the widow of a man who had been run ovei by a carriage. You wrote that with the intention of getting me in bad odcur with my family, and, in order to succeed all the better in this, you have described in the most ignoble manner, the conduct of a girl, a stranger to yoviiself. This is a base defan>ation.”
 
-“Excuse me, sir,” answered Looshin, trembling with passion, “if in my letter I at all expatiated on what concerns you, it was solely because your mother and sister had asked me to let them know how 1 had found you, 'ud the impression you made upon me. I defy you to point out a single untruthful line in the passage in question. ^ )o you deny having squan¬ dered your money? And, as to the unhappy family in ques¬ tion, would you go so far 'as to guarantee ttie respe»;^ability of all its’members ?” *
+“Excuse me, sir,” answered Looshin, trembling with passion,
+“if in my letter I at all expatiated on what concerns you, it was solely because your mother and sister had asked me to let them know how 1 had found you, 'ud the impression you made upon me. I defy you to point out a single untruthful line in the passage in question. ^ )o you deny having squan¬ dered your money? And, as to the unhappy family in ques¬ tion, would you go so far 'as to guarantee ttie respe»;^ability of all its’members ?” *
 
 ‘.‘According to ray ideas', with all your respectability, you are not worth the finger of the young woman you slander.*’
 
@@ -5759,7 +6128,9 @@ CRIME AND PUNISHMENT.
 
 Rodia! ” exclaimed Pulcheria Alexandrovna. Dounstchka blushed, Razoumikhin knitted his brows, while oa Looshin’s lips played a scornful smile.
 
-“Judge for yourself, Euxodia Romanovna,” said he, “if it is possible for us to be friends, i trust that this is now under stood, and that there may be n5 more talk about it 1 auT ofi, in order to no longer embarrass your family circle; besides, yo.i have coniidences to exchange.” He rose and took his hat But let me tell you, before going, that I do not wish to be exposed, ju future, to a similar interview. Of you especially, Pulcheria Ale.xandrovna, do I ask tins favour, all tiie more :*s my letter was addrcsjtd tf) you, and to no one else.”
+“Judge for yourself, Euxodia Romanovna,” said he, “if it is possible for us to be friends, i trust that this is now under stood, and that there may be n5 more talk about it 1 auT ofi, in order to no longer embarrass your family circle; besides, yo.i have coniidences to exchange.” He rose and took his hat
+But let me tell you, before going, that I do not wish to be exposed, ju future, to a similar interview. Of you especially,
+Pulcheria Ale.xandrovna, do I ask tins favour, all tiie more :*s my letter was addrcsjtd tf) you, and to no one else.”
 
 Pulcheria Aloxtndroviia felt somewhat rufilud. “You think yourself, then, wholly master here, Peter Pelrovitch! Doupia has told you why your wish was not tulfilled, Mthough her intentions were of tire best But I must tell yon that your style of writing is an iinpenous o^e. Arc we to lo^k upon all your wishes as cominam.s? Let me tell you that you ought, above all things, to treat us, under presrnt circumstances, w'ith consideration, for our confidence in yourself has caused us tr> give up everything to cum’c here, and, consequently, you hai*: us at your men y.”
 
@@ -5787,16 +6158,23 @@ fumptuous, had reckoned too much on his own power and on the helplessness oi his
 
 “What? Is that really so?” shouted Looshin, all the more disconcerted a , ewn at the c.leventh hour, he had scarcely believed such a rupture possible. “ And is that the way the wind blows? iliit permit me to say\ Kuxodia, that 1 am in a pusition to protest.” *
 
-V What right have you to speak in this way?” interrupted Pulcheria ARxaiuirovna vehemently. “How c.iri you protest?
-What is your right? Do you think 1 would entrust my Dounia to a. tiuni like you?. Be ofT! leave us, henceforth, in ^H^acel Wc have been wrong to asaent to an unmannerly thing, and 1 e^peclalIy.”
+V What right have you to speak in this way?” interrupted
+Pulcheria ARxaiuirovna vehemently. “How c.iri you protest?
+What is your right? Do you think 1 would entrust my
+Dounia to a. tiuni like you?. Be ofT! leave us, henceforth, in
+^H^acel Wc have been wrong to asaent to an unmannerly
+thing, and 1 e^peclalIy.”
 
-“And yet, Pulcheria Ale.xandrovna,” replied Peter Petro-I’/lch, exasperated, “you have bound me down by making me a jiromisc which you now decline to fulhl, anJ this has put me to some expense.”
+“And yet, Pulcheria Ale.xandrovna,” replied Peter Petro-
+I’/lch, exasperated, “you have bound me down by making me a jiromisc which you now decline to fulhl, anJ this has put me to some expense.”
 
 This last complaint was so much in keejiing with I.ooshin’s character, that Kaskolnikoff, in spit.; oi his wraiii, coulil hardly near it without bursting out laughing.^ Tbii- however, not the case with l^ulcherla Ale\androvnn.
 
-“Expense?” retorted shi vjolcntly. “Do you mean, per¬ haps, the box y-'U .‘iciU us? But you managed to forward it carriage-tice. Heavens I you pielend that we have bound you down in some kiod of way ! Fancy turnip ; the tables in t,ach a manner! Say, rather, that wc were at your mercy, 1‘cter Petrovitrh, and not you at ours !’*
+“Expense?” retorted shi vjolcntly. “Do you mean, per¬ haps, the box y-'U .‘iciU us? But you managed to forward it carriage-tice. Heavens I you pielend that we have bound you down in some kiod of way ! Fancy turnip ; the tables in t,ach a manner! Say, rather, that wc were at your mercy, 1‘cter
+Petrovitrh, and not you at ours !’*
 
-“ Enough, mamma ! enough ! I must lx g ! ” said Euxodia Romanovna. “ Petei PetroVitch, do me the I'avcur ot living the room 1 ” *
+“ Enough, mamma ! enough ! I must lx g ! ” said Euxodia
+Romanovna. “ Petei PetroVitch, do me the I'avcur ot living the room 1 ” *
 
 ‘*1 am doing so; only, another word,” he said, almost beside h{nis(df. “"N'our mother seems to have completely forgotten that 1 a.sked tor the honour* of your hand at a time when all kinds of rep(.>rts were going about oonceming you. In braving, for your sake, \>ubiic opinion, in vindicating your reputation, I had reason to hope that you would be ihauklul to me in con-
 
@@ -5804,7 +6182,8 @@ CRIME AND PUNISHMENT. ^49
 
 ficqucnce—indeed, I fancied I had a right to rely on your gratitude, ^^y e^'es are open%d, however. 1 see that my con¬ duct wa^ indiscreet, and that 1 was wrong to ignore public opinion.'*
 
-“It seems that the fellow wants his head broken I” cried Razoumikhin, who had started nip to chastise him for hi» in¬ solence.
+“It seems that the fellow wants his head broken I” cried
+Razoumikhin, who had started nip to chastise him for hi» in¬ solence.
 
 “Yon are a base, bad man 1“ cried Doiinia.
 
@@ -5836,9 +6215,11 @@ Upon which RaskolnikotT i*ela*ed somewhat curiously his interview with Svidrigai
 
 Raskolnikoff observed her lean “ I rather fancy that T shall hive further opportunity of sccin:; kim,v he remarked to his sister. t
 
-“We shall be sure to find his v iiercabcut^. I’ll m d;e that liiy busim;‘.4.’' cn^'d Ra/fjutnikhui cncrgf'tirailv. '* Depend upon it, I .‘.hall nut hi'-e sudit of him. i lia\c Kodia’s per* m:>"don. lie himsell void me not very long ago. ‘ Waich over my sister! * Do you consent to tliai, JCuxodia Kumanovna? ” Dounia *:niiied whilst holding out her hand to the young mnn. Puk uria Alexandrovna r:ast on her a timid glance; in ythcr respects, the three tlv u^and rorhles Iiad decide.ily calmed her. A quarter of .in hour l.itcr, e\erybody was chattering with great animation. E.en R-i^kolnikoff, although taciturn, listened for some time attentively to what wa.s being said. Ka/.'mmikhin cn^iossed all the converssti-'n.
+“We shall be sure to find his v iiercabcut^. I’ll m d;e that liiy busim;‘.4.’' cn^'d Ra/fjutnikhui cncrgf'tirailv. '* Depend upon it, I .‘.hall nut hi'-e sudit of him. i lia\c Kodia’s per* m:>"don. lie himsell void me not very long ago. ‘ Waich over my sister! * Do you consent to tliai, JCuxodia Kumanovna? ”
+Dounia *:niiied whilst holding out her hand to the young mnn. Puk uria Alexandrovna r:ast on her a timid glance; in ythcr respects, the three tlv u^and rorhles Iiad decide.ily calmed her. A quarter of .in hour l.itcr, e\erybody was chattering with great animation. E.en R-i^kolnikoff, although taciturn, listened for some time attentively to what wa.s being said. Ka/.'mmikhin cn^iossed all the converssti-'n.
 
-“And wliy, may 1 .T.k, why leave this place? “ he exclaimed V'i'ii conviction. “ Wliat will vuJ do *in vovii wiciched little town? The main thing to take into con.suicration is that you arc all together here, and you know that you are indispensable to one another. Don't forget, you cannot separate. I..et me urge you to remain a little longer. upon me as a fii. nj,
+“And wliy, may 1 .T.k, why leave this place? “ he exclaimed
+V'i'ii conviction. “ Wliat will vuJ do *in vovii wiciched little town? The main thing to take into con.suicration is that you arc all together here, and you know that you are indispensable to one another. Don't forget, you cannot separate. I..et me urge you to remain a little longer. upon me as a fii. nj,
 
 as an arfsoci.iic, and I am convinced liiat wc shail stlirt a p- yinq; business. Now li-.tcn, and I will expl.iin 10 \uu my p;oject in all its details. 'I'he idea came upon me this very morning,
 
@@ -5852,9 +6233,11 @@ CRIME AND rUNISKMENT
 
 uncle’s visit in order to accept his proposal. AcM to his thousand roubles another thousand of vour own, ^nd behold the partnership is a settled thin^! Now, what shall wc start?"
 
-'I’hen Razoumikhin set about explaining his plan. According to him, the greater number of sour publishers and bookscMerb did badly because they did not thoroughly understand theii business; but, with good books, money could be made. Foi the last two years he had been connected with divers firm;*, understood the trade, and had a fair knowledge of three European langu;tj;;’b. A week I’cfore, he had told Raskolriikofi that his German was poor,And had said so in order to induce his friend to help him in a tran-lafion whirl* would bring in a few roubles. Raskolnii-u'ff had not, however, been duped by tjii'* falsi-hood. •
+'I’hen Razoumikhin set about explaining his plan. According to him, the greater number of sour publishers and bookscMerb did badly because they did not thoroughly understand theii business; but, with good books, money could be made. Foi the last two years he had been connected with divers firm;*, understood the trade, and had a fair knowledge of three
+European langu;tj;;’b. A week I’cfore, he had told Raskolriikofi that his German was poor,And had said so in order to induce his friend to help him in a tran-lafion whirl* would bring in a few roubles. Raskolnii-u'ff had not, however, been duped by tjii'* falsi-hood. •
 
-“Then why?” asked Razoumikhin, getting interested, “why not go in for a good thing, when we have ;t heady one of the most essential means of action—money? Of course we shall have to woik, we mean doing so, we shall all of us do so—you, Kuxodia, I, Roduui. Why, there are publications which pay
+“Then why?” asked Razoumikhin, getting interested, “why not go in for a good thing, when we have ;t heady one of the most essential means of action—money? Of course we shall have to woik, we mean doing so, we shall all of us do so—you,
+Kuxodia, I, Roduui. Why, there are publications which pay
 uncommonU n\'- 11I ail, we shall have the advantag|p
 
 of knowing just what to ir.inslair. Wc bhail be irauslaters, publishers, teacliers. Now I can he of immense value because of my experienre. Having been close up<jn two years in the very thick of publishers, I know the ins and outs of the business, which is lujt <^0 very difficult after all, let me tell you I W'hen the chance doe? tflrn up of earning soiuething, why let it go by? 1 could mention t'vo or ilirce books whose bnn'dngout would be something like a gold mine. Even the fact of pointing them out to one of our publishin t firms ought to in; worth to mc somctiiing like five hundred roubles—but catch me doing sol And, even then, the n'-o-lles rfiight be cajiable of hrs'laiingl As to the plant, the p.i,-rr, printinr, .selling—leave that to me, 1 know all alx^ul it! VV'e must commence in a simll way; later out w'o w.il do business on a bigger scale, and we snail be sure to make ends meet." •
@@ -5870,7 +6253,8 @@ Heaven only knows. Wc arc obviously ol>'..g-.d ,to remain «
 
 rcrtain time here,” continued she, casting a glance on her eon. , *
 
-“And what do you think of the idea, brother?” asked Dounia.
+“And what do you think of the idea, brother?” asked
+Dounia.
 
 “Think it an excellent idea,”replied Raskolnikoff. *' Mind, a Itfrgc publishing Itouse can*t^e founded in a day, but 1 know five or six books whose success w'ould be cermin. And one thing, you may have every confidence in Ra/oumikhin*s capacity: he is a clever fellow—and, besides, you can talk the matter over again.”
 
@@ -5906,18 +6290,21 @@ lie made un effuri to face her, *«lt is nothing. 1 shall come back ! " he suiii
 
 “ He is not selfish ; he is mad ! mad ! 1 tell you 1 Can you not see that? It is you wiio arifpitiless in tiiis instance 1" re¬ torted Kazouraikhin, whilst bending over the >\..ung lady whose hand he f^rippcii rou'^hly.
 
-** ] shall be bat k before h»ng 1" I^e yelled to PuJdieri.1 Alexandrovna, now umiost iaiutiug. Aitu he rushed out of t!Iio room.
+** ] shall be bat k before h»ng 1" I^e yelled to PuJdieri.1
+Alexandrovna, now umiost iaiutiug. Aitu he rushed out of t!Iio room.
 
 KnskolnikofT was waiting ft>r him at the end of the passage. ** 1 knew you wcru.d come after me,” he observed. “ (*o back to them I Don’t leave them J Stay with them to morrow.
 Stay With them always*) •If—if I ran, I w 111 return. Farewell 1 ”
 
-He was moving away without holuing out his hand to Razoumikhin. •
+He was moving away without holuing out his hand to
+Razoumikhin. •
 
 “But, whither are you going?” stammered out the hitter, aghast. “ Wiiat is wiong with you? How can you behave in this way?^* •
 
 Kaskolnik<>£r stopped again. “Omeforall, never qMestion me about anytiii.ng 1 I have nothing to say > not call. 1 may come again. Ixtave me; but, as for them, do uot leave them 1 Do you understand ? " .
 
-The passage was dai k. Theywstood close to a lamp. Fora moment both looked at each other in silence. At tins moment Razoumikhin recalled the whole o^bis past life. RasLolniko/T’s fixed and fiery look seemed as if anxious to p.*'ohc his very souL All at once he shivered and grew pale as a (.orp;;e; the dreadful truth had dawned upon him.
+The passage was dai k. Theywstood close to a lamp. Fora moment both looked at each other in silence. At tins moment
+Razoumikhin recalled the whole o^bis past life. RasLolniko/T’s fixed and fiery look seemed as if anxious to p.*'ohc his very souL All at once he shivered and grew pale as a (.orp;;e; the dreadful truth had dawned upon him.
 
 • *i sot
 
@@ -5931,7 +6318,9 @@ It v.’oiild be needless to describe the scene which followed uporw Rar.oumikhi
 
 Cl I.AFTER IVo
 
-Ra.skolnikoff w'ent straight to the waterside where Soni.i was li\a:)g. 'I'hc threc-btoried house was an old building ]>aniteii green. The >oung man had some diQiculty in finding ihe dvornik, and got from him vague information about the (piaftcis of ilie tailor Ka[>ernasumofr. After having discovered in a comer of the yard the foot oi a steep and gloomy stair¬ case, he ascendi'il to the sccr>nd floor,*an*d followed the gallery lacing the courtyard. Whilst groping in the dark, and asking Imifself how KapernasumofFs lodgings could be reached, a dour o[>ened close to him ; he seized it mechanically.
+Ra.skolnikoff w'ent straight to the waterside where Soni.i was li\a:)g. 'I'hc threc-btoried house was an old building ]>aniteii green. The >oung man had some diQiculty in finding ihe dvornik, and got from him vague information about the
+(piaftcis of ilie tailor Ka[>ernasumofr. After having discovered in a comer of the yard the foot oi a steep and gloomy stair¬ case, he ascendi'il to the sccr>nd floor,*an*d followed the gallery lacing the courtyard. Whilst groping in the dark, and asking
+Imifself how KapernasumofFs lodgings could be reached, a dour o[>ened close to him ; he seized it mechanically.
 
 "Who is there? ” asked a timid female voice.
 
@@ -5949,7 +6338,8 @@ CRIME AND PUNISHMENT.
 
 irighicncd her. Al! of a sudden, her pale face coloured up, and tears came into her C)e9. She experienced extreme con> fusion, united with a certain geiiile feeling. kaskolrnhofT turned aside with a rapid inoveracut and sat down on a chair, close to the tabic. In the twir.kling of an eye, he took stock of everything in the room. • •
 
-Tiiis room was lar.'c, witli a very low ceiling, and was the only one let out by tiu; KapernasuinofTs; in the wall, lui the left-hand side, was a dv^-r giving access to iIkmfs. On the opposite side, in the wall on the right, there was another door, which was .always locked, 'i'hat was another lodging, having antither numljer. Sonia’s room was more like an outhouse, of irregular recl..n:;uLir shape, whiclugave it an uncommon character. The wall, widi its three windows facing the canal, cut it obiicjucly, forming thus an extremely aculc^angle, in*tht: back portion ot whic h nothing could be seen, cons.dering thv f’ccbL- light of the candle. On the other hand, the other angle was an extremely obtuse one.* Tliis large rooAi contained scarcely any furniture. In the right-hand corner was the bed; i>etween the bc^i aiid the door, a chair; on the same side, facing the dour of the next se t, stood a deal table, covered '.sith a blue cloth; close to the table were two rush chairs.
+Tiiis room was lar.'c, witli a very low ceiling, and was the only one let out by tiu; KapernasuinofTs; in the wall, lui the left-hand side, was a dv^-r giving access to iIkmfs. On the opposite side, in the wall on the right, there was another door, which was .always locked, 'i'hat was another lodging, having antither numljer. Sonia’s room was more like an outhouse, of irregular recl..n:;uLir shape, whiclugave it an uncommon character. The wall, widi its three windows facing the canal, cut it obiicjucly, forming thus an extremely aculc^angle, in*tht: back portion ot whic h nothing could be seen, cons.dering thv f’ccbL- light of the candle. On the other hand, the other angle was an extremely obtuse one.* Tliis large rooAi contained scarcely any furniture. In the right-hand corner was the bed; i>etween the bc^i aiid the door, a chair; on the same side, facing the dour of the next se t, stood a deal table, covered
+'.sith a blue cloth; close to the table were two rush chairs.
 Agaiiist the opposite v near the acute aivle, w'as placed a small chest of drawers, of unvarnished wur.d, which seemed out of p’ace in iliis vacant .>pot. This was the whole of the furniture. The yellowish and worn paper had everywhere a-'s itiled a darkiah ccfloftr, j robably the effect of the damp amt C{/..l-smoke, Everything in the place denoted poverty. Even the bed had no curtains. Sonia silently considered the virfitor, wliv") examined her room so alteniivcly and so unceremoniously.
 Fir^ally, she beg:in to trc.nble with fc.ir, as if in presence of the arbitratof of her fate. *
 
@@ -5989,7 +6379,8 @@ He look her hand. Sonia smiled feebly. “ 1 have always been like this,” she 
 
 “If 1 lived in such a room as this, *1 should be afraid of the night,” he remaiked gloomily.
 
-“My lodgers are good kindly folk,” answered Sonia, who did not as yet seem have recovered her preF.enre of mind, “and the furniture-—everything is theirs. The> are very kind, their children olten come here.”
+“My lodgers are good kindly folk,” answered Sonia, who did not as yet seem have recovered her preF.enre of mind,
+“and the furniture-—everything is theirs. The> are very kind, their children olten come here.”
 
 “They uie stammerers, are they not^ ’*
 
@@ -6024,7 +6415,9 @@ nijie and ten; he seemea to be walking ahead of me. I could have sworn thui it w
 
 Sonia emphasi/.ed these woids with an almost desperate empltasis. Si^e was a- prey to* extreme agitaticfh, grew sad whilst wringing her i.ands. Her pale c’neeks had assumed a fresh colour, suffering was depicted in her eyes. A sensitive chord had l>een toucheth: she was longing to speak, to excul¬ pate Catherine lvan(>vna. .Suddenly an insatiable compassion, if sueii an expres ion may be used, became vis'l»lc in all her features.
 
-“She beat inel V/hat are you .saying? Great hea/ens 1 She beat me ! .And even if she hid ? Uut you know nothing She is so sad—oh, iToif sad !--and ill at the same lime. She looks for justice. Being pure, she believes that ju tice reigns paramount, and she rlaiuis ii as her own. Treat her hadTy if you will, (>he will not be unjust herself. She does not con¬ ceive that it is imposnihie for justice to exist in th» world, and she becotnes vexed like a child—like a little c'nld. * Yes, she is just I **
+“She beat inel V/hat are you .saying? Great hea/ens 1
+She beat me ! .And even if she hid ? Uut you know nothing
+She is so sad—oh, iToif sad !--and ill at the same lime. She looks for justice. Being pure, she believes that ju tice reigns paramount, and she rlaiuis ii as her own. Treat her hadTy if you will, (>he will not be unjust herself. She does not con¬ ceive that it is imposnihie for justice to exist in th» world, and she becotnes vexed like a child—like a little c'nld. * Yes, she is just I **
 
 “And as for yo’irselt—what is going to become of you?”
 Sonia questioned him, ^ith a look. “They are on your hands.
@@ -6062,7 +6455,8 @@ happened? Ah! what sorrow has the recollection of this caused me the whole of th
 “ Yes, I—I. I had gone to see them," she went on, weep' ing, *'when my father said to me: 'Sonia, 1 have a headache, read me something. There is a book.' It w:is a book belong¬ ing to Andreas Semcnovitch LebeziatnikofT, who always used to lend us very funny books. ‘ I must really he off,’ 1 answered, as 1 had no desire to read, having only called on them, to show Catherine Ivanovna a purchase I had made.
 Elizibcth, the hiickslrei^, had brought me ruffs and collars, preity enil»ioid<;red collars, almost neiv. 1 had them cheap.
 They pleased C'atherine Ivanovna amazingly, and slyj tried them on whilst looking appiovingly in the glass.* 'Give lf)cm me, Sonia, do,’ said she. Df course they were of no use to her, but she is like that. She always recalls her happy younger days I She looks at herself in th*e glass althnug)) fBr very many years she has had neither gowns nor anything else. Another thing, she never asks the least thing of anybody. .So proud is ■•he, lh:it :!ie would rather give away the liule she has, and ;^ct •she asked me for those collars, Ixiing so j)lcased with them.
-To me It was a struggle to part with them. ‘ What do you war.t with them, C’atljcrine Ivanovm?' 1 asked. Ves, I did indeed. I ought not to have spoken to her like that. *Sht letked at me so sadly in return that it was pitiful. Not that .she regretted the coil.lr^—by no mc.nns ; no, it was my lefusal, as I could clearly see. Ah. could I but recall all th;it now ' Had these words but been left unpronounced 1 Yes, indeed ' .•\flcr all, what can all this be to you?"
+To me It was a struggle to part with them. ‘ What do you war.t with them, C’atljcrine Ivanovm?' 1 asked. Ves, I did indeed. I ought not to have spoken to her like that. *Sht letked at me so sadly in return that it was pitiful. Not that .she regretted the coil.lr^—by no mc.nns ; no, it was my lefusal, as I could clearly see. Ah. could I but recall all th;it now '
+Had these words but been left unpronounced 1 Yes, indeed ' .•\flcr all, what can all this be to you?"
 
 “ Used you to know that Jiuckstrcss, this Eli/abcth ?"
 
@@ -6070,7 +6464,8 @@ To me It was a struggle to part with them. ‘ What do you war.t with them, C’
 
 “Catherine Ivanovna is in li)c la.‘'t stage of consumption, she will die before long," said Ra.skolnikoff, after a moment’s silence, and without replying to her question. ,
 
-“ Oh no, no, no I" And Sonia, unconscious of what she wa? doing, seized both hands of her visitor, as if Catherine Ivanovna’s fate had depended qn iiini.
+“ Oh no, no, no I" And Sonia, unconscious of what she wa? doing, seized both hands of her visitor, as if Catherine
+Ivanovna’s fate had depended qn iiini.
 
 ** But it would be all the better if she were to die.”
 
@@ -6118,11 +6513,13 @@ CRIME AND PUNISHMENT.
 
 “ No, I tell you! No, God will protert her I" repeated Sonia by herself. • •
 
-“ For all you know: besides there maybe no God,” answered Raskolnikov bitterly, and looking at the young woman with a smile.
+“ For all you know: besides there maybe no God,” answered
+Raskolnikov bitterly, and looking at the young woman with a smile.
 
 A sudden change took place in the girl's countenance^ the muscles of her face grew bard. She cast on her interlocutor a Itjok of reproach, •seemed anxious to speak, but not a word fell froia her. Sobbing, she covered her face with her hands.
 
-“You tell me that Catherine Ivanovna is troubled in her mind? So are you ! ” he remarked, after an interval. Several minu'.es went by whilst he continued his tramp, not noticing her. Sudd'.^nly he approached her. His cyc^ gleamed, his lips trembled, and, resting his two hands on her Shoulders, be cast rin angry look on this face bathed in tears. In a moment, he bent downwards, kissing the girl's feet. She started back frightened, as she would have done from a m.idinan. ^'or Ra«ikolnikoff’s face at this moment was that of one.
+“You tell me that Catherine Ivanovna is troubled in her mind? So are you ! ” he remarked, after an interval. Several minu'.es went by whilst he continued his tramp, not noticing her. Sudd'.^nly he approached her. His cyc^ gleamed, his lips trembled, and, resting his two hands on her Shoulders, be cast rin angry look on this face bathed in tears. In a moment, he bent downwards, kissing the girl's feet. She started back frightened, as she would have done from a m.idinan. ^'or
+Ra«ikolnikoff’s face at this moment was that of one.
 
 “What are you doing? .And to me?” stammered Sonia, growing pale with sormw-smitten heart.
 
@@ -6142,25 +6539,29 @@ no purpose, and that your sacrifice will avail no one! But teli me, pray,’* hp
 “And as for them, what will become of them ?” asked Sonia, feebly, looking at him with a martyr-like ea/e; though she seemed in nowise astonislied at his advice. Kaskolnikoff ex¬ amined her with singular curiosity.
 
 Her look had toid him all. She herself had had the same idc'a.
-Many a time and oft, In the height of despair, she had thought of the same thing, hatl tliought of iU .so •seriously that now she experienced no kiiid«of 'urpiise at this jiroposed solution. 'I'he crgelty of the word.s she had not noticed, and, .as may be thought, the import of the young man’s reproach had left no sting; Kuskoliiikoif observing at the same lime that his way of ' looking at her sin had escaped her. He understood, however, perfectly weft to wliat extent 'the thought of her wretched condition tortured her, and he asked himself more than once what it was that, up to the present, could have prevented her from committing suicide. His only’answer to the que.stion was the girl's devotion to those poor little children, and to Catherine Ivanovna, the coiT^umpiive and demented woman who beat her head against the wall. Neverllieless, it was clear to him that Sonia, with her temperament and education, could not go on indefinitely. Me had already found it difikult to understand how, failing suicide, madneks 'had not severed her from such a life, lie saw, of course, that .^onia's position was an (Exceptional social phenomenon, but was not that all the more reason that shame had not killed her at the outset of such a life, a life against which her former ‘^tate, as well .is her relatively high mental culture, ought to nave nauseated her? \Vh.it was it then that did brace her up? H.id she perhaps a taste for debauch? Suiely not!—vice had not aficcted her character; her body alone was soiled. Raskolnikoff IsiJcrstood this, for he read the girl's heart like a iKfOk.
+Many a time and oft, In the height of despair, she had thought of the same thing, hatl tliought of iU .so •seriously that now she experienced no kiiid«of 'urpiise at this jiroposed solution. 'I'he crgelty of the word.s she had not noticed, and, .as may be thought, the import of the young man’s reproach had left no sting; Kuskoliiikoif observing at the same lime that his way of ' looking at her sin had escaped her. He understood, however, perfectly weft to wliat extent 'the thought of her wretched condition tortured her, and he asked himself more than once what it was that, up to the present, could have prevented her from committing suicide. His only’answer to the que.stion was the girl's devotion to those poor little children, and to
+Catherine Ivanovna, the coiT^umpiive and demented woman who beat her head against the wall. Neverllieless, it was clear to him that Sonia, with her temperament and education, could not go on indefinitely. Me had already found it difikult to understand how, failing suicide, madneks 'had not severed her from such a life, lie saw, of course, that .^onia's position was an (Exceptional social phenomenon, but was not that all the more reason that shame had not killed her at the outset of such a life, a life against which her former ‘^tate, as well .is her relatively high mental culture, ought to nave nauseated her? \Vh.it was it then that did brace her up? H.id she perhaps a taste for debauch? Suiely not!—vice had not aficcted her character; her body alone was soiled. Raskolnikoff IsiJcrstood this, for he read the girl's heart like a iKfOk.
 
 “ Her lot is fixed," thought he, “a watciy grave—the mad¬ house,'or a brutish existence!” This latter contingency was especially re^xsilent to him, .but, sceptic as he wn-;, he couid not help believing it a possibility. “ Is it possible that such is really the case ? " he .asked himself. Is it possible that this creature, who s.lili retains a pure mind, should end by becoming
 
 CRIME AND PUNISHMENT, *63
 
 deliberately tnire-like ? Has she not already become familiar with it, and if up to the present she has been able.to bear with sncii a life, has it not been so, because vice has already lost its hideousness in i»cr eyes? Impossible again ! " cried he, on his part, in the same way as Sonia had cried a moment ago.
-“No, that wh.cli up to lhe«prcsent has prevented her*from throwing herself into the canal has l>een the fear of sin and its punishment. May she not be mad after all? Who .says she is not so? I* she in full possession of all her faculties? Is it possible to speak as she does? l)o people of sound judgment reason sl < she reasons? (an people anticipate future de¬ struction with such tranquillity, turning a deaf ear to warnings and forebodings? Does she expect a miracle? It must be S'\ And does not all this seem like signs of mental 4cra’^gement ? ” •
+“No, that wh.cli up to lhe«prcsent has prevented her*from throwing herself into the canal has l>een the fear of sin and its punishment. May she not be mad after all? Who .says she is not so? I* she in full possession of all her faculties? Is it possible to speak as she does? l)o people of sound judgment reason sl < she reasons? (an people anticipate future de¬ struction with such tranquillity, turning a deaf ear to warnings and forebodings? Does she expect a miracle? It must be
+S'\ And does not all this seem like signs of mental 4cra’^gement ? ” •
 
 To this idea he clung obstinately. Svinia—mad! Such a prospect displeased him less than the oilvr ones. Oner more he examined the girl aUenlivoly.* “And you—yefu often pray to (lod, Sonia?” he asked her.
 
 tso answer. Standing by her sid he waited for a reply.
-“What could I !>•, wiial shruld 1 be without (kul?” crjod she in a low 'uied but energetic voice, and, whilst casting on Raskolnikoff a rapid glance of her brilliant eyes, slie gripped hi<^ hand.
+“What could I !>•, wiial shruld 1 be without (kul?” crjod she in a low 'uied but energetic voice, and, whilst casting on
+Raskolnikoff a rapid glance of her brilliant eyes, slie gripped hi<^ hand.
 
 “Omc, I V. not mistaken I ” he mutt^Ted to himself.
 
 “ And what docs (lod do lor you !" a .kea lie, anxious to clear his doubts yet more. ‘ •
 
-For a long lime the girl remained silent, as if incapable of reply. Emolii.n made her bos )m heave. “Stay! Do*not (juestion me ! A"ou have no such right! ” exclaimed slie, all of a sudden, with l< r#ks of anger.
+For a long lime the girl remained silent, as if incapable of reply. Emolii.n made her bos )m heave. “Stay! Do*not
+(juestion me ! A"ou have no such right! ” exclaimed slie, all of a sudden, with l< r#ks of anger.
 
 “I exifectcd a much ! “ was tlie man's thought. *
 
@@ -6185,7 +6586,8 @@ The girl still held tl^e same position, a pace or two from the table, “It was 
 
 “ Elizabeth—I a .ked her to ! ”
 
-“ Elizabeth. How strange!" he thpnght. Everything with Sonia assum- d to his mind an increasingly extraordinary aspect.
+“ Elizabeth. How strange!" he thpnght. Everything with
+Sonia assum- d to his mind an increasingly extraordinary aspect.
 He too|t the book to the li .:ht, and turned it over. “ Where is
 mention madwol Ea/arus?" asl-ed he, abruptly. Sonin, looking hard on the ground, preserved silence, whilst moving somewhat from the fable. “ Where is mention irade of the resurrection of I.azarus?' Find me the passage, Soma.”
 
@@ -6228,24 +6630,29 @@ Sonia kept hesitating* Her heart beat loud. She seemed alraid to read. He consid
 
 Soi'.ia opened the book and looked for the pSssage. Her hands trembled. Tim \iords stuck in her throat. 'J'wicc did she try to read without being able to utter the first syllable.
 
-“Now a certain ni.:n \t.is sick, named Lazarus, ul Bethany/* she read, at last, with an cflort; but suddenly, at the third void, her voice crew wheezy, and gave way like an over-MU ciicd chord. Breath was deficient in her oppressed bosom.
+“Now a certain ni.:n \t.is sick, named Lazarus, ul Bethany/* she read, at last, with an cflort; but suddenly, at the third void, her voice crew wheezy, and gave way like an over-
+MU ciicd chord. Breath was deficient in her oppressed bosom.
 Ka kolnikofi partly explained to l.im.velf Sonia’s hesitation to obey him; and, in propoition, as he understood her better, he insisted still more iii.pefiously on her reading. He felt what it must cost the girl to by bare to him, to some extent, her heart-ol-hearts. She evidently could not, wilhoul dilfinilty, make up her mind to confide to a stranger the sentiments which, probably, Since her teens had been her s&oport, her v:jf:>ufti-^7rhtn, what with a sotti.«<h father and a stepmother, demented by misfortune, to say nothing of starving children, she heard nothing but icpioacn and offensive clamour. He r.aw all this, but he likewise saw that, notwithstanding this re¬ pugnance, she was most anxious to read—to read to Imui, and that now—let the consequences be what they may! The gir"s look, the agitation to whicli she w'as a prey, told him «s much, and, by a violent effoit ovcahersclf, Sonia conquered the spasm which parched her ^Iiroat, and continued to read the eleventh chapter of the Gospel according to St. John. She thus reached the nineteenth verse:— .
 
 366
 
 CRIME AND PUNISHMENT.
 
-“And many of the Jews came to Martha and Maty, to comfort them concerning their brother. Then Martha, as soon as she heard that Jesus was comitig, went and met him; but Mary sat still in the house. Then said Martltu unto Jesus, Lord, if Thou hadst btxn here, my brother had not died.* But I know, that even now, wiiatsoever Thou wilt ask of God, God will give it Thee."
+“And many of the Jews came to Martha and Maty, to comfort them concerning their brother. Then Martha, as soon as she heard that Jesus was comitig, went and met him; but Mary sat still in the house. Then said Martltu unto
+Jesus, Lord, if Thou hadst btxn here, my brother had not died.* But I know, that even now, wiiatsoever Thou wilt ask of
+God, God will give it Thee."
 
 Here she paused, to overcome the emotion which once more caused her voice to tremble. "Jesus saith unto her, Thy brother shall rise again. Martha saith unto Him, 1 know that he shall rise again in the resurrection at the last day. Jesus said unto her, 1 am the resinrectiop., and the life; he that believeth in Me, though- he were dead, yet shall he live; and whomsoever liveth and believeth in Me shall never die. Believest
 
 thou this? She saith unto Him,-" And, altliougli she
 
-had difficulty in breathing, Sonia rai.sed her voice, as if in reading the words of Martha she was making her own con¬ fession of faith: V'ea, Loid: I believe that Thou ar: the Christ, the Son of God, which should come into the world."
+had difficulty in breathing, Sonia rai.sed her voice, as if in reading the words of Martha she was making her own con¬ fession of faith: V'ea, Loid: I believe that Thou ar: the
+Christ, the Son of God, which should come into the world."
 
 ^She stopped, raised her eyes rapidly on him, but cast them down on her book, and continued to read. Raskoliiikoff listened without stirring—without turning towards her—his elbows resting on the table, looking aside. Thus the u-.id'.’.g continued till the thiity-second verse.
 
-" Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying uhtb Him, Lord, if Thou hadst been here, iny brother had not died. When Jesus, therefore, saw iicr weeping, and the Jews ai»o weeping which cauic with her, he groaned in the spirit, and was troubled, and said, Where have ye laid inni? They ‘:aid unto Him, Lord, come and see. Jesus wept. Then said the Jews, Behold how He loved him. And some of them *^aid, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?” Ra kolnikoffburned towards Iter and looked at her w ith agitation. His suspicion was a correct one. She was urembling in all her limbs, a prey to lever. He had expected this. She was getting to the miraculous story, and a feeling of triumpii was taking poshes* sion of her. Her voice, strengthened by joy, liad a metallic ring. The lines became misty to her troubled eyes, bu:, fortunately, she knew the passr.^^^e by heart. At the la^t iir.<^
+" Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying uhtb Him, Lord, if Thou hadst been here, iny brother had not died. When Jesus, therefore, saw iicr weeping, and the Jews ai»o weeping which cauic with her, he groaned in the spirit, and was troubled, and said, Where have ye laid inni? They ‘:aid unto Him, Lord, come and see. Jesus wept. Then said the Jews, Behold how
+He loved him. And some of them *^aid, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?” Ra kolnikoffburned towards Iter and looked at her w ith agitation. His suspicion was a correct one. She was urembling in all her limbs, a prey to lever. He had expected this. She was getting to the miraculous story, and a feeling of triumpii was taking poshes* sion of her. Her voice, strengthened by joy, liad a metallic ring. The lines became misty to her troubled eyes, bu:, fortunately, she knew the passr.^^^e by heart. At the la^t iir.<^
 
 CRIME AKD PUNISHMENT.
 
@@ -6253,8 +6660,12 @@ CRIME AKD PUNISHMENT.
 
 ** Could not this man, which opened the eyes of the blind—** she lowered her voice, emphasizing passionately the dv.>ubt, the blame, the reproach of these unbelieving and blind Jews, who,_ a moment after, fell, as if struck by lightning, on their knees, to sob and to believe. “Yes,** thought she, deeply affected by this joyful hope, “yes, he—he w'ho is blind, who •dares not believe—he, also, will hear—will believe in an instant, immediately, now, this very moment!"
 
-“Jesus therefore, again groaning in Himself, cometh to the grave. It was a cave, and a stone lay upon it. Jesns said, Take ye away the stone. Martha, the sister of him tliat was dead, saith unto Him, kord, by this time he stinketh; for he h.iih been dead four days.” She stroirgly emphasized the word Jour, “Jesus saith unto her. Said 1 not unto thee,»th9t, if thou wouldest believe, thou shouldest see the ftlory of Cod?
-Then tli.-y took away the stone from the place where the dead was laid. And Jesus Iificd uj:^ his eyes, and said, Father, I thank 'I'hee that Thou ha.st heard Me. And "1 knew that 'I'hou hearest Me always; but, because of the people whicir stand by I said it, that they may believe that '1 hou hast sent Me. And w!i(‘n he fluis had spoken, He cried with, Ji loud voice, l.azarus, come forth. And he that was dead came /^?^M,”--(on reading these words, Sonia slmddered, as if she herself had been witness of the miracle)—“bound hand and foot with grave-clothes; and his face was Iwund about with a napkin Jesus saith unto them, Loose him, and let him go Then many of the Jew*ivfi'\h came to Mory^ and had ucr, thi; thiny[s which Jesus did^ believed on llimf ^
+“Jesus therefore, again groaning in Himself, cometh to the grave. It was a cave, and a stone lay upon it. Jesns said,
+Take ye away the stone. Martha, the sister of him tliat was dead, saith unto Him, kord, by this time he stinketh; for he h.iih been dead four days.” She stroirgly emphasized the word
+Jour, “Jesus saith unto her. Said 1 not unto thee,»th9t, if thou wouldest believe, thou shouldest see the ftlory of Cod?
+Then tli.-y took away the stone from the place where the dead was laid. And Jesus Iificd uj:^ his eyes, and said, Father, I thank 'I'hee that Thou ha.st heard Me. And "1 knew that
+'I'hou hearest Me always; but, because of the people whicir stand by I said it, that they may believe that '1 hou hast sent Me. And w!i(‘n he fluis had spoken, He cried with, Ji loud voice, l.azarus, come forth. And he that was dead came /^?^M,”--(on reading these words, Sonia slmddered, as if she herself had been witness of the miracle)—“bound hand and foot with grave-clothes; and his face was Iwund about with a napkin Jesus saith unto them, Loose him, and let him go
+Then many of the Jew*ivfi'\h came to Mory^ and had ucr, thi; thiny[s which Jesus did^ believed on llimf ^
 
 She read no more,—such a thing would have been impossible to her,—closed tlie book, and, briskly rising, said, in a Icwtoned and choking voice, without turning towards the man she was talkiVig to: “So much for the resurrection of*La 2 arus.”
 She seemed afraid to raise her eyes on Kaskul tikoff, whilst her feverish trcmljling continued. The dying piece of caudle dimly lit up this low-ceilingcd rotbm, in winch an assassin and a harlot had ju6t read the Book of Books. At most, five niriutes elapsed. •
@@ -6285,7 +6696,8 @@ havtJ done? You, also, have exce<xled- You have fuid
 
 pluck for that-You have laid hands on yourself—have
 
-destroyed a life—your very own. (That is the same thing I) You might have lived by your talents—your understanding, and*—you will die in some public place! i>ut this you caniio: bear the thought of, and, if you remain you will reasoa as I do. Even now', you are more or less crazed. Therefore, we must be off together; we must folio.the same rOStd! Let us go!"
+destroyed a life—your very own. (That is the same thing I)
+You might have lived by your talents—your understanding, and*—you will die in some public place! i>ut this you caniio: bear the thought of, and, if you remain you will reasoa as I do. Even now', you are more or less crazed. Therefore, we must be off together; we must folio.the same rOStd! Let us go!"
 
 “ Why ? Why talk in that way ? ” replied Sonia, strangely troubled by this language. * %
 
@@ -6293,19 +6705,24 @@ destroyed a life—your very own. (That is the same thing I) You might have live
 
 CRIME AND PUNISHMENT. 169
 
-“ What must be done—oh I what must be done ? ” repeated Sonia, weepingly, nringing her hands.
+“ What must be done—oh I what must be done ? ” repeated
+Sonia, weepingly, nringing her hands.
 
 “You say, what must be done? The cable'must be cut once for all—a forward movement must he made, happen what may. Do you understand ? Well, you will later on. Liberty and power! IJut above aII— power 1 To rule all trembling crealurt s, over the whole anthill. I'hat is the goal!
-Remcmbtir!—that is the heirloom I leave you. I am speaking to you perhaps for tl.e last time. Should 1 not come to-morrow% you will discover all, and then rememl>er what I have been saying, l^ter on, a few years hence, with life and cx()erience, you will [perhaps understand their meaning. If 1 romc to¬ morrow, you will know' who it wag that killed Elisabeth 1 Farewell 1 ”
+Remcmbtir!—that is the heirloom I leave you. I am speaking to you perhaps for tl.e last time. Should 1 not come to-morrow% you will discover all, and then rememl>er what I have been saying, l^ter on, a few years hence, with life and cx()erience, you will [perhaps understand their meaning. If 1 romc to¬ morrow, you will know' who it wag that killed Elisabeth 1
+Farewell 1 ”
 
 Sonia shivered and looked at him with bewilderment*. *'But do you really know who has killed her?'* she asked, cold with terror.
 
-“ I know it, ami I shall reveal it—but lo you—you alone 1, I have selected you. I shall not come to ask lor forgiveness, b'ut simply to make the revelation. It is some time since 1 have seleried you. Fuxn the fir.st moment your father spoke to me of you, even during Kli/abelh’s lifetime, the idea Vas upon me. Farewell! I^on’t shake bands. 'J ill tomorrow 1 ”
+“ I know it, ami I shall reveal it—but lo you—you alone 1,
+I have selected you. I shall not come to ask lor forgiveness, b'ut simply to make the revelation. It is some time since 1 have seleried you. Fuxn the fir.st moment your father spoke to me of you, even during Kli/abelh’s lifetime, the idea Vas upon me. Farewell! I^on’t shake bands. 'J ill tomorrow 1 ”
 
 He went out, leaving with Sonia the impression tiiat he was a madivmn: whilst she herself was like a madwoman, and felt herself to be so. Her he.ad was giddy. "(Ircat heavens!
 Hew can he know "who it was that killed Eli/Jibeth? What was the meaning of his words? How strange!” And yet she had no kind of suspicion as to the truth. “ He m8.st be rad, indeed—has left mother and sister, and why ? Wiiat can have happened? Arui what may be his purjwse? What vras it all he*talked ai)out? He kis.scd my feet, and ho said—yes, he said—-that he could not live without me ! Oh, heavens 1”
 
-Behind the lo<.ked door, there was a room which had long been standing empty, and w'hich formed jiart of Gertrude Karlovna Ressiich's fet. This room was to let, judging from a board placed outside the principal entrance, and from the bills pasted against the windows overlooking the cariaL Sonia knew that no one lived there. ^But during all the preceding scene Mr. Svidrigadoff, hidden behind the door, had not ceased to listen aitenliveiy to the conversation. When Raskoloikoff went out^ Mrs. Resslich’s tenant reflected for
+Behind the lo<.ked door, there was a room which had long been standing empty, and w'hich formed jiart of Gertrude
+Karlovna Ressiich's fet. This room was to let, judging from a board placed outside the principal entrance, and from the bills pasted against the windows overlooking the cariaL Sonia knew that no one lived there. ^But during all the preceding scene Mr. Svidrigadoff, hidden behind the door, had not ceased to listen aitenliveiy to the conversation. When
+Raskoloikoff went out^ Mrs. Resslich’s tenant reflected for
 
 270 CRIME AND PUNISHMENT.
 
@@ -6313,7 +6730,8 @@ one moment, returned noiselessly to the room contiguous to the empty one, took .
 
 CHAPTER V,
 
-When, on the following day, preciiiely at eleven o’clock, RaskolnikofT called on,, the examining magistrate, he was astonished to have to dance atu-ndance f(»r a considerable time.” According to his idea, he ought to have been admitted immediately; ten minutes, iiowever, elapsed before he cotild *’see Porphyrias Pcirovitch. In ihe outer room where he bad , been w'aiting,«people came .andT went without heeding liini in the least. In the next room, which was a kind of office, a f^w clerks were at woik, and it was evident that not one of tlv m had evt-n an idea who Raskolnikoff miglit be. The young mart cast a mistrustful look about him. ^‘Was there no',’’ ihouglu he, “ some spy, some mysterious myrmidon of the lav. ordered to watch him, and, if necessary, to prevent his escape?"
+When, on the following day, preciiiely at eleven o’clock,
+RaskolnikofT called on,, the examining magistrate, he was astonished to have to dance atu-ndance f(»r a considerable time.” According to his idea, he ought to have been admitted immediately; ten minutes, iiowever, elapsed before he cotild *’see Porphyrias Pcirovitch. In ihe outer room where he bad , been w'aiting,«people came .andT went without heeding liini in the least. In the next room, which was a kind of office, a f^w clerks were at woik, and it was evident that not one of tlv m had evt-n an idea who Raskolnikoff miglit be. The young mart cast a mistrustful look about him. ^‘Was there no',’’ ihouglu he, “ some spy, some mysterious myrmidon of the lav. ordered to watch him, and, if necessary, to prevent his escape?"
 Hut he noticed nothing of the kind ; the clerks were all hard at work, and the other people paid iiim 110 kind of .attention. 'I’he visitor began to become re.issurcK. ' ** 11,” thought he, “this mysteriou,^ personage of yesteiday, this spectre which had Ksen irom the bowels of t’ne earth, kiuw all, and had seen .ail, would they, 1 should like to know, let me stand about like this? Would they not rather have arrested me, instead of waiting til^ I should come of my own accord? Hehce this man has either made no kind of revelation as yet about me, or, more probably, he knows nothing, and lia'i seen nothing {besides, how could he have &‘en anything?): ron.sequt'^tly I . have misjudged, and all that h.ippened yesterday was nothing but an illusion of my diseased imagination.” 'J’ius explanation, which had offered itself the day before to his mind, at the time he felt most foaiful, he considered a more likely one.
 
 Whilst thinking about all this and getting ready for a new struggle, Raskolnikoff suddenly perceived that he was tremb¬ ling ; he became indignant at the very thought that it was fear
@@ -6322,13 +6740,16 @@ CRIME AND PUNISHMENT.
 
 *7*
 
-of an inierview with the hateful Porphyrius Petrovitch which Jed him to do so. The most terrible thing to him was to And himself once again in presence of this man. Hb hated him beyond all expression, and wha: he dreaded was lest he might show his hatred. His indignation v^as so grc.it that it suddenly $topi>ed this trembiipg ; he therefore prepared hjmself to enter with a calm and self possessed air, promised himself to s))eak as little as possible, to be very carefully nn the watch in r rder to check, al)Ove all things, his ir.isciblc disposition. In the midst of these reflection':, he was intioduccd to Porphynus Petrovitch. The latter was alone in his office, a room of medium dimensions, containing a large table, facing a sofa covered with shiny leather, a btiteau. a cupboard standing in a corn'-i. and a few ciiairs : ait this lurniturc, provided by the State, was of yellow wood. In the wall, or rath^in th’e \vainscoting of the «)llicr end, there was a closed door, which led one to think that there were other rooms behind it As soon as J^orphyrius Pelrovitch Ind serf! Raskolnikoif enltr his office, he went to close the door which had given him admission, and bbth stood f.M ing one another. 'I'he magistrate received his visitor to ail ayipearancea in a pleasant and afiabie manner, and it was only .it the expiration of a few moments that the latter observed the magistrate's somewhat ernbaiia>.cd manner—he seemed to have been disturbed in a more or less clandestine occupation. *
+of an inierview with the hateful Porphyrius Petrovitch which
+Jed him to do so. The most terrible thing to him was to And himself once again in presence of this man. Hb hated him beyond all expression, and wha: he dreaded was lest he might show his hatred. His indignation v^as so grc.it that it suddenly $topi>ed this trembiipg ; he therefore prepared hjmself to enter with a calm and self possessed air, promised himself to s))eak as little as possible, to be very carefully nn the watch in r rder to check, al)Ove all things, his ir.isciblc disposition. In the midst of these reflection':, he was intioduccd to Porphynus Petrovitch. The latter was alone in his office, a room of medium dimensions, containing a large table, facing a sofa covered with shiny leather, a btiteau. a cupboard standing in a corn'-i. and a few ciiairs : ait this lurniturc, provided by the State, was of yellow wood. In the wall, or rath^in th’e \vainscoting of the «)llicr end, there was a closed door, which led one to think that there were other rooms behind it As soon as
+J^orphyrius Pelrovitch Ind serf! Raskolnikoif enltr his office, he went to close the door which had given him admission, and bbth stood f.M ing one another. 'I'he magistrate received his visitor to ail ayipearancea in a pleasant and afiabie manner, and it was only .it the expiration of a few moments that the latter observed the magistrate's somewhat ernbaiia>.cd manner—he seemed to have been disturbed in a more or less clandestine occupation. *
 
 “ Good ! my respectable fncml 1 Here you are then—in our latitudes!” commenced Porphyrius, holding out both hantls. ** Pray, be sealed, hatuchla! But, perhaps, you don’t like being called respectable.^ 'i'herelore batuchkn^ for ekiort!
 Pray, don’t think me familiar. Sit down here on the 8of.i.”
 
 Raskolnikoff did so w'thout taking his eyes off the judge.
-“These* words * in our latitudes,’ these excuses for his familiarity, tliis expression, ‘for *ihort,* wljat could be the meaning of ah this ? He held out his hands to me wiihout shaking mine, withdrawing thcrn^beforc 1 could do so,” thought R.iskoinikoff mistruslfuliv. Both watched each other, but no sooner did their eyes meet thai) they botli turned them as.'de with the rapidity oi a flash of lightning.
+“These* words * in our latitudes,’ these excuses for his familiarity, tliis expression, ‘for *ihort,* wljat could be the meaning of ah this ? He held out his hands to me wiihout shaking mine, withdrawing thcrn^beforc 1 could do so,” thought
+R.iskoinikoff mistruslfuliv. Both watched each other, but no sooner did their eyes meet thai) they botli turned them as.'de with the rapidity oi a flash of lightning.
 
 *’I have called with this paper—about the- If you
 
@@ -6346,7 +6767,8 @@ hurriedly, before he had even examined it; then, after hav¬ ing cast a glance o
 “Yesterday,” observed RaskojUiikoff, “you had, I fancy, a wish to examine me formally—with reference to my dealings with—the victim. At least so it seemed to me ! ”
 
 “ Why did I say,' So it seemed ? ’ ” reflected the young man ail of a sudden. “ After all, wliat can be the harm of it ?
-Why should I distress myself about that I ” he added, mentally, a moment afterwards. The very f^ct of his proximity to Porphyrias, with whom he had scarcely as yet interchanged a word, had immeasurably increased his mistrust; he marked this in k mon^ent, and concluded that such a mood was an exceedingly dangerous one, inasmuch as his agitation, his • nervou.s irritation, would only increase. “'I'hat is badl very bad I 1 shaU be saying something thoughtless! ”
+Why should I distress myself about that I ” he added, mentally, a moment afterwards. The very f^ct of his proximity to
+Porphyrias, with whom he had scarcely as yet interchanged a word, had immeasurably increased his mistrust; he marked this in k mon^ent, and concluded that such a mood was an exceedingly dangerous one, inasmuch as his agitation, his • nervou.s irritation, would only increase. “'I'hat is badl very bad I 1 shaU be saying something thoughtless! ”
 
 “Quite right. Put do not put yourself out of the way, there is time, plenty of time,” murmured Petrovitch, who, without apparent design, kept going tc^ and fro, now approach¬ ing the window, now his bureau, to return a moment after¬ wards to the table. At times he would avoid Raskolnikoff’s suspicious look, at times again he drew up sluirp whilst look¬ ing kis visitor straight in the face. Thu sight of this short chubby man, whose movements recalled those of a ball re¬ bounding from wall to wall, was an extremely odd one. “No hurry, no hurry, I assure you ! Tut you smoke, do you not!
 Have you any tobacco? Here is a cigarette!” he went on, offering his visitor a paquitos. “You notice that 1 am re¬ ceiving yon here, but my quarters arc there l)ehind the wains¬ coting. The State provides me w'ith I am here as it
@@ -6355,7 +6777,8 @@ were on the wing, because certain alterations are being made in my rooms. Everyt
 
 “1 believe you,” answered ^Rn.^^kolnikoff, looking at him almost derisively.
 
-“ Not to be despised, by any means,” repeated Petrovitch, whose mind seem^ to be preoccupied with something else— “ not to be despised! ” he continued in a very loud tone of voice, and drawing himself up close to Raskolnikofl^ whom he
+“ Not to be despised, by any means,” repeated Petrovitch, whose mind seem^ to be preoccupied with something else—
+“ not to be despised! ” he continued in a very loud tone of voice, and drawing himself up close to Raskolnikofl^ whom he
 
 CRIME AND PUNISHMENT. 173
 
@@ -6369,7 +6792,8 @@ RaskolnikofiTs anger grew ih consequence; he could Hardly help returning the mag
 
 quarters provided by i!»e State, 1 did so-” Saying which,
 
-Poiphyrius Petroviich blinked, his face assumed for a rnomfnt an expiession of roguish gaiety, the wrinkles on his brow became smoothed, his small eyes grew smaller still, his features expanded, and, booking Raskolnikoff straight in, the iace, he burst out into a j»rolfjnged fit of nervous laughter, which shook him from head to foot. I'he young man, on his part, laughed likewise, with more or less of an effort, however, at sigiit of which Porphyrius's hilarity increased to such ai;^ ex¬ tent that liis lace grew nearly crimson. At this Raskolnikoff experienced more or less aversion, which led him to forget all caution; he ceased laughing, knitted his brows, Ind, whilst Porphyrifis gave way to his hilarity, which seemed a somewhat teigned one, he fixed on him a look of hatred, in truth, they were both off their guard. Porphyrius had, in fact, laughed at his visitor, who had taken tliis in bad part: whereas the former seemed to care* but little about RaskolnikoflI’s displeasure.
+Poiphyrius Petroviich blinked, his face assumed for a rnomfnt an expiession of roguish gaiety, the wrinkles on his brow became smoothed, his small eyes grew smaller still, his features expanded, and, booking Raskolnikoff straight in, the iace, he burst out into a j»rolfjnged fit of nervous laughter, which shook him from head to foot. I'he young man, on his part, laughed likewise, with more or less of an effort, however, at sigiit of which Porphyrius's hilarity increased to such ai;^ ex¬ tent that liis lace grew nearly crimson. At this Raskolnikoff experienced more or less aversion, which led him to forget all caution; he ceased laughing, knitted his brows, Ind, whilst
+Porphyrifis gave way to his hilarity, which seemed a somewhat teigned one, he fixed on him a look of hatred, in truth, they were both off their guard. Porphyrius had, in fact, laughed at his visitor, who had taken tliis in bad part: whereas the former seemed to care* but little about RaskolnikoflI’s displeasure.
 This circumstance gave the young man much matter for thought. He fancied that his visit had in no kind of way dis> composed the magistrate; on the contrary, it was Raskolnikoff who had been caught in a irap, a snare, an ambush of some kind ur other. Th<^ mine was, perhaps, already charged, and might burst at any moment. «
 
 374
@@ -6379,11 +6803,14 @@ CRIMK AND PUNISHMENT.
 Anxious to get straight to the point, he rose nnd took up his cap. “Porphyrius Petrovitch," h& cried, in a resolute tone of voice, betraying more or less irritation, “yesterday you ex¬ pressed the desire to subject me to a judicial examination.
 (He laid special stress on this last word.) 1 have called at your'bidding; if you have questions to put, do so; if not, allow me to withdraw. 1 can’t afford to vraste my time here, as I have other things to attend to. In a word, I must go to the funeral of the official who has been run over, and of whom you have heard speak,” he added, regretting, however, the last part of his sentence. Then, with increasing anger, he went on: “Let me tell you that all this worr'es me! The thing i? hanging over much too long. It is that mainly that has made me ^11., In one w'ord,”—he corttiniied, his voice seeming more and mor*e irritable, for he felt that the rentark about ids illness was yet more out of place than the j)rr;vio«iS one—“in one word, either be good enoqgh to cross examine me, or let me go this veiy moment. If you do question me, do so in the usual formal way; otherw'isc, 1 shall o'oject. In the mean¬ while, adicu, since we have nothing more to do with one uQplher.”
 
-“ Good gracious ? What can you be talking about ? Question you about what?” replied the rnagisiiate, immediately ceasing his laugh- “Don’t, I beg, disturb youisclf.” He requested Kaskoinikuir to .sit down once more, continuing, nevcuheless, his tiamp about the room. “There is time, plenty of time. 'I'he matter is not of such im[>ortance affer all. On the conirarj;, 1 am delighted at your visit—for .is such do 1 lake your call. As for my horrid way of laughing, haiuchka^ Rodion Romanovitch, I must apologize. I am a nervous man, and the shrewdness of vour observations has tickled me. There are times* wnen I go up and down like an clastic Wll, and that for half an hour at a time. I am fond of laughter. My temperament leads me to dread apoplexy. But, pray, do sit down—why remain standing? Do, 1 must reque{% you, batuchke ; otherwise I shall fancy that you are cross.”
+“ Good gracious ? What can you be talking about ? Question you about what?” replied the rnagisiiate, immediately ceasing his laugh- “Don’t, I beg, disturb youisclf.” He requested
+Kaskoinikuir to .sit down once more, continuing, nevcuheless, his tiamp about the room. “There is time, plenty of time. 'I'he matter is not of such im[>ortance affer all. On the conirarj;, 1 am delighted at your visit—for .is such do 1 lake your call. As for my horrid way of laughing, haiuchka^ Rodion
+Romanovitch, I must apologize. I am a nervous man, and the shrewdness of vour observations has tickled me. There are times* wnen I go up and down like an clastic Wll, and that for half an hour at a time. I am fond of laughter. My temperament leads me to dread apoplexy. But, pray, do sit down—why remain standing? Do, 1 must reque{% you, batuchke ; otherwise I shall fancy that you are cross.”
 
 His brows still knit, Raskolnikoff held his tongue, listened, and watched. In the meanwhile he sat down.
 
-“As far as 1 am concerned, bmtucAku^ Rodion Romanovitch, I will tell you something which st^l reveal to you my dis¬ position,*' answered Porphyrius Pctrovitch. continuing to fidget about the room, and, as before, avoiding his visitor's gaze.
+“As far as 1 am concerned, bmtucAku^ Rodion Romanovitch,
+I will tell you something which st^l reveal to you my dis¬ position,*' answered Porphyrius Pctrovitch. continuing to fidget about the room, and, as before, avoiding his visitor's gaze.
 
 CRIME AND PUNISHMENT.
 
@@ -6391,9 +6818,11 @@ CRIME AND PUNISHMENT.
 
 “I live alone^ you must know, never go into society, and am, therefore, unknown; add fo which, that 1 am a man on the shady side of forty, somewhat played out. You may have noticed, Rodion Romanovitoh, that here—I mean in Russia, of course, and especially in St. Petersburg circles—that when two intelligent men happen to meet who, as yet, are not familiar, but who, however, have mutual esteem—as, for instanre, you and I have at this moment—don’t know what to talk about for half an hour at a time. They seem, both of them, as if petrified. Every one else has a subject for con¬ versation—ladies, for instance, people in society, the upper ten—all these sets havebsome topic or other. It is the thing, but somehow people of the middle class, like you and I, seem constrained and taciturn. How docs that come, about, bahtchknl Have we no social interests? Or is it, rather, owing to our being too stiaightforwaid to mislead one another? 1 don’t know. What is your opinion, pray? But do, I beg, remove your cap, one would really ftincy that yon wanted to be off, and that pains me. 1, you must know, am so contented.’*
 
-Kaskolniko/T laid hitf cap down. He did not, however, become more h>quarious; and, with knit bro\v\, lisienetf to Porphyrius's idle < halter. “I bupiiose,” thought he, “he only doles out his small-talk to distract my attention.”
+Kaskolniko/T laid hitf cap down. He did not, however, become more h>quarious; and, with knit bro\v\, lisienetf to
+Porphyrius's idle < halter. “I bupiiose,” thought he, “he only doles out his small-talk to distract my attention.”
 
-“ I don’t ofi'ei >ou any coffee,” went on the incxhaultiblc Porphynus, “because this is not the place for it, but can you not spend a few ftiiAutes with a friend, by way of causing hnn some little distraction? You must know that all these
+“ I don’t ofi'ei >ou any coffee,” went on the incxhaultiblc
+Porphynus, “because this is not the place for it, but can you not spend a few ftiiAutes with a friend, by way of causing hnn some little distraction? You must know that all these
 
 professional obligations- Dtm’l be vexed, lutuchka^ if you
 
@@ -6405,7 +6834,8 @@ Tnc trapeze is said to btand in high favour amongst State counsellors—cminsell
 much sense as accuracy.” (Raskolnikoff had made no state¬ ment of the^ind.) **One gets cohfused, one loses the thread of the investigation. Yet, as far as our judicial customs go, I agree with you fully. Where, for instance, is there a man under suspicion of some kind or other, were it even the most thickheaded moujik, who does not know that the magistrate will commence by putting all sorts of out of thc-way questions to take him off the scent (if I may be allovred to use your happy simile), and that then he suddenly gives him one between the eyes? A blow of the axe on his sinciput ? (if again 1 may be permitted to use your ingenious metaphor). Hah, hahl And do you mean to say that, when I spok^ to you about quarters provided by the State, that—hah, hah ! You are very caustic.
 But I lyon't revert to that again. By the-by !—one remark
 
-produces another, one thought attracts another—but you were talking just now of the practice or form in vogue with the ex-*au]ining magistrate. But what is this form ? You know as 1 do • that in rnany'cascs the form means nothing at all. Occasion¬ ally a simple conversation, a friendly interview, brings about a more certain result. The practice or form will never die out— I can vouch for that; l>\it what, after all, is the form, I ask once moVe? You can’t compel an examining magistrate to be ham¬ pered or hound by it everlastingly. His duty or method is, in its way, one of the liberal prolessions or something very much like it.”
+produces another, one thought attracts another—but you were talking just now of the practice or form in vogue with the ex-*au]ining magistrate. But what is this form ? You know as 1 do • that in rnany'cascs the form means nothing at all. Occasion¬ ally a simple conversation, a friendly interview, brings about a more certain result. The practice or form will never die out—
+I can vouch for that; l>\it what, after all, is the form, I ask once moVe? You can’t compel an examining magistrate to be ham¬ pered or hound by it everlastingly. His duty or method is, in its way, one of the liberal prolessions or something very much like it.”
 
 Porphyrias Petrovitch stopped a moment to take breath. He kept on talking, now uttering pure nonSfen^ie, now again intro¬ ducing, in spite of this trash, an occasional enigmatical remarlf, after which he went on with his cupidities. His iramp about the room was more like a rare—he moved his stout legs more and more quickly, without looking up; his right hand was thrust*deep in the pocket of his coat, whilst witl^ the left he unceasingly gesticulated in a way unconnected with his observations. KaskolnikofT noticed, or fancied he noticed,
 that, whilst running round and round the room, he ha(5|j,twice
@@ -6443,12 +6873,15 @@ CRIME AND PUNISHMENT. 979
 has n >wn into my clutches, and I have got him. That is very nice. You don't think so, {Perhaps ?” •
 
 Raskolnikoff kept silent. Pale and immovable, he con> tinned to watch Porphyrius’s face with a laboured effort of attention. “ The lesson is a good one T’he reflected. But it is not, as yesterday, a case of thtf cat playing with the mouses Of course, he does not talk to me in this way for the mere pleasure of showing me his hand; he is much too intelligent for that.
-He must have something else in view—what can it be? Come, friend, what you do say is only to frighten me. You have no kind of evidence, and the man of yesterday does not exist 1 All you wisii is to perplex me—to enrage me, so as to enable you to make your last move, should you catch me in such a mood, but you will not; all your pains will be in vaitx! ,fiut why should he speak in such covert terms? I presume he must be speculating on the excitability of my nervous system.
+He must have something else in view—what can it be? Come, friend, what you do say is only to frighten me. You have no kind of evidence, and the man of yesterday does not exist 1
+All you wisii is to perplex me—to enrage me, so as to enable you to make your last move, should you catch me in such a mood, but you will not; all your pains will be in vaitx! ,fiut why should he speak in such covert terms? I presume he must be speculating on the excitability of my nervous system.
 But, dear friend, ilrat won't go c^wn, in spile of y^ur machina¬ tions. ^\'e will try and find out what you really have been driving at.”
 
 'And he prepared to brave boldly the terrible catastrophe he anticipated. Occasionally the dc'.ire came upon him to rr^h on Porphyrius, and to strangle him there and then. From the first moment of having entered the magistrate’s olifice, what he hao dreaded most was, lest he might lose his temper. ^ He felt his heart beating vioienliy, his lips become parched, his spittle becoming congealed. He resolved, however, to hold his tongue, knowing that* ulider the circumstances, such would be the best tactics. By similar means, he felt sure that he w^uld not only not become compromised, but that he might succeed in exasperating his enemy, in order to let him drop some im¬ prudent observation. This, at all events, was Kaskolnikoff’s hope. * *
 
-“I see you don’t believe, you think 1 am jesiing," continued Porphyrius, more and more at his ease, without ceasing to in¬ dulge in his little laugh, whilst continuing his perambulation about the room.* “ You may be right. God has given me a face which only arouses comical thoughts in others. I’m a buffoon. But excuse an old man’s cackle. You, Rodion Romanovilch, you are in your priroe, and, like all young people, you appreciate, above all tlyngs, human intelligence. Intellec¬ tual smartness and abstract rational deductions entice you.
+“I see you don’t believe, you think 1 am jesiing," continued
+Porphyrius, more and more at his ease, without ceasing to in¬ dulge in his little laugh, whilst continuing his perambulation about the room.* “ You may be right. God has given me a face which only arouses comical thoughts in others. I’m a buffoon. But excuse an old man’s cackle. You, Rodion
+Romanovilch, you are in your priroe, and, like all young people, you appreciate, above all tlyngs, human intelligence. Intellec¬ tual smartness and abstract rational deductions entice you.
 But, to return to the special case we were talkyig about just
 
 sSo CRIME AND PUNISHMENT.
@@ -6461,9 +6894,11 @@ But nature comes to the aid of .this human magistrate 1 There’s the rub 1 And 
 
 CRIME AND PUNISHMENT. t8i
 
-to a man of psychologic mind! Nature, my friend, is the most transparent of mirrors? To contemplate heiiis sufhclent But why do you grow pale, Rodion Romanovitch ? Perhaps you are too hot; shall 1 open the window?”
+to a man of psychologic mind! Nature, my friend, is the most transparent of mirrors? To contemplate heiiis sufhclent
+But why do you grow pale, Rodion Romanovitch ? Perhaps you are too hot; shall 1 open the window?”
 
-“By no means, 1 beg!” cried KaskolnikolT bursting out laughin g. “ Don’t heed me, pray I ” Porphyrins stopped «hort^ waited a moment, and burst out laughing himself. RaskolnikolT, whose hilarity had suddenly died out, rose. “ Porphyrius Petrovilch,” he shouted in clear and loud voice, although he could scarcely stand on his trembling legs, “ I ran no longer doubt that you suspect me of having assassinated this old woman as well as her sister Elizabeth. Let me tell you that for sonic time 1 have had enough of this. If you think you have the right to hunt me down, to have me arrested, hui^t me dr»wn, have me arrested. But you shall not trifle with me, you shall not torture me.” Suddenly his lips quivered, his eyes gleamed, and his voice, which uj) to that moment had been self-possessed, reached its highest diapason. “ f will not per* mit it,” Ik* ycDed hoarsely, whilst striking a violent blow on the table. “Do you hear me, J^orphyrius Pctrovitch, I shall not permit* this !’* • ^
+“By no means, 1 beg!” cried KaskolnikolT bursting out laughin g. “ Don’t heed me, pray I ” Porphyrins stopped «hort^ waited a moment, and burst out laughing himself. RaskolnikolT, whose hilarity had suddenly died out, rose. “ Porphyrius
+Petrovilch,” he shouted in clear and loud voice, although he could scarcely stand on his trembling legs, “ I ran no longer doubt that you suspect me of having assassinated this old woman as well as her sister Elizabeth. Let me tell you that for sonic time 1 have had enough of this. If you think you have the right to hunt me down, to have me arrested, hui^t me dr»wn, have me arrested. But you shall not trifle with me, you shall not torture me.” Suddenly his lips quivered, his eyes gleamed, and his voice, which uj) to that moment had been self-possessed, reached its highest diapason. “ f will not per* mit it,” Ik* ycDed hoarsely, whilst striking a violent blow on the table. “Do you hear me, J^orphyrius Pctrovitch, I shall not permit* this !’* • ^
 
 “ But, goodness gracious 1 what on earth is wrong with you?” asked the magistrate, disturbed to ail appearances.
 “ Batuchka / Rodion Roinanovitcii! My good friend I What on earth is the ma tn with you?”
@@ -6483,7 +6918,8 @@ Porphyrius’s fright seemed so natural that i^askolnikoff re^
 
 uiained silent whilst examining him with curiosity. He refused, however, the proffered water,
 
-“ Rodion Komanovitch ! My dear friend ! If you go on in this way you will go mad, I am positive! Drink, pray, if only a few drops ! He almost forced the glass of water into his hand? Raskolnikoff raised it mechanically to his lips, when suddenly he tliought better of it, and replaced it on the table with disgust. '*Yes, ye.s, you have had a slight ht. One or two more, my friend, and you will have another attack of your malady,” observed the magistrate in the kindest tone of voice, appearing greatly agitated. “ Is it possible that people can take so little care of themselves? It was the same with Dmitri Prokofitch, who called here yestcirUy. I admit mine to be a caustic ..temperament, that mine is a horrid disposition, but that such a meaning could possibly be attributed to harmless remarks! He called here yesterday, when you had gone, and in the course ot dinner he t.alked, talked. You had sent him had you not? But do sit down, batuckka! do sit down, for heaven's sake I ”
+“ Rodion Komanovitch ! My dear friend ! If you go on in this way you will go mad, I am positive! Drink, pray, if only a few drops ! He almost forced the glass of water into his hand? Raskolnikoff raised it mechanically to his lips, when suddenly he tliought better of it, and replaced it on the table with disgust. '*Yes, ye.s, you have had a slight ht. One or two more, my friend, and you will have another attack of your malady,” observed the magistrate in the kindest tone of voice, appearing greatly agitated. “ Is it possible that people can take so little care of themselves? It was the same with Dmitri
+Prokofitch, who called here yestcirUy. I admit mine to be a caustic ..temperament, that mine is a horrid disposition, but that such a meaning could possibly be attributed to harmless remarks! He called here yesterday, when you had gone, and in the course ot dinner he t.alked, talked. You had sent him had you not? But do sit down, batuckka! do sit down, for heaven's sake I ”
 
 “ 1 did not indeed 1—although, I knew that he had called, and his object in doing so ! ” replied Raskolnikoff drily.
 
@@ -6492,7 +6928,9 @@ uiained silent whilst examining him with curiosity. He refused, however, the pro
 “I did. And what did you gather from it?"
 
 “ I gathered from it, batuchka! Rodion Romanovitch, the knowledge of a good many of your doings—in fact, I know all! 1 know that you went, towards nigiufall, to hire the kod^^ing. 1 know that you pulled the hell, and that a question of yours, in connection with bloodstains, as well as your manner, frigfitened both journeymen and dvorniks. 1 know what was your mood at the time. Excitement of such a kind will drive you out of your mind, be assured I A praiseworthv indig¬ nation is'at work within you, cotnplainmg now as t6 destiny, now on the subject of police-agents You keep going here and there to induce people as far as possible to formulate their accusations. This stupid kind of tittle-tattle is hateful .% you, and you are anxious to put a stop to it as &;Oon as possible.
-Am 1 right? Have 1 laid f.nger on the sentiments which actuate yon ? But you are not satisfied by turning your own brain, you want to do, or rather do the same thing to my good Ka/oumikhin. Really, it is a pity {;o upset so good a fellow I His kindness exposes him more than any one else to suffer contagion fronj your own malady. But you shall know all as
+Am 1 right? Have 1 laid f.nger on the sentiments which actuate yon ? But you are not satisfied by turning your own brain, you want to do, or rather do the same thing to my good
+Ka/oumikhin. Really, it is a pity {;o upset so good a fellow I
+His kindness exposes him more than any one else to suffer contagion fronj your own malady. But you shall know all as
 
 CRIME AND PUNISHMENT. aSj
 
@@ -6503,7 +6941,9 @@ Raskolnikoff sat down once again. A feverish tremor shook his whole frame. He li
 
 “ In our judicial practice there has cropped up an almost analogous psychological case, a morbid case, if you will,” con¬ tinued Porphyrius. “A man accused himself of a murdg* he was innocent of; naturally, he declared himself /guilty, told no end of a tale, a string of hallucinations of which he had been the plaything, and his account w^ so lifelike, seemed so much in harmony with the facts of the act, that it defied denial.
 I^ow are we to explain this? Without any kind of fault of his own, this man had, in part, been the cause of an assassination.
-Hearing that he had unwittingly facilitated the assassin’s wo]^, lie was, as a consequence, so grieved that his reason gave way, and he fancied iiim.self the murdt^rer! To cut matters short, a higher tribunal examined the affair, and it was discovered that the wretched man was innocent. But, had it not been, nowcver, for this identical tribunal, it would have been all up with the man in question. ’ That is what you may expect, batuchka] Men sometimes go wrong when waudering about of a nkht, asking all kinds of questions about blood and bloodstains! 1 assure you that, in my profession, I have had great oppor¬ tunities for studying psychology 1 It is a tendenc/of the same kind whi^ sometimes induces a man to throw himseff out of a window or from the top of a steeple. But you are ill, Rodion Roinanovitch, you were wrong to neglect your illness at the outset. You should have consulted a medical man of ex¬ perience, insteacf of allowing yourself to be treated by that vulgar Zosinioff! What has ha]9pened is with you the effect of delirium! ”
+Hearing that he had unwittingly facilitated the assassin’s wo]^, lie was, as a consequence, so grieved that his reason gave way, and he fancied iiim.self the murdt^rer! To cut matters short, a higher tribunal examined the affair, and it was discovered that the wretched man was innocent. But, had it not been, nowcver, for this identical tribunal, it would have been all up with the man in question. ’ That is what you may expect, batuchka]
+Men sometimes go wrong when waudering about of a nkht, asking all kinds of questions about blood and bloodstains! 1 assure you that, in my profession, I have had great oppor¬ tunities for studying psychology 1 It is a tendenc/of the same kind whi^ sometimes induces a man to throw himseff out of a window or from the top of a steeple. But you are ill, Rodion
+Roinanovitch, you were wrong to neglect your illness at the outset. You should have consulted a medical man of ex¬ perience, insteacf of allowing yourself to be treated by that vulgar Zosinioff! What has ha]9pened is with you the effect of delirium! ”
 
 For a moment Raskolnikoff ^fancied he saw everything turning about him. “Cap the fellow be lying at this very moment?” he asked himbelt. And he strove to dispel such a suspicion, dreading the outburst of mad passion it might cause.
 
@@ -6513,8 +6953,10 @@ CRIME AND PUNISHMENT.
 
 *' I was not delirious, I was perfectly rational i ” he exclaimed, racking his mind in order to see Porphyrius’s hand. *' Do you hear ? "
 
-“I do, and understand Even yesterday you told me as much, laying particular stress on this point I 1 perfectly under* stand all you may say 1 Ha i ha! But permit me, my dear Rodion Romanovitch, to submit an observation. Suppose you are really guilty or that you have had some kind of share in this cursed business—I ask you, would you insist this to have been the case whilst delirious or whilst fully conscious? In my opinion, it would be quite the contrary. If you think your ca.se to be a doubtful one, you should doggedly maintain that you acted under the influence of delirium. Am I right?”
-Th^ manner of the question permitted the su.spicion of some kind of snard. Whilst jiutting it, Porphyrius had bent over KaskolnikofT, who sank down on the sofa silently—silently looking his ^interlocutor in the face. “It’s like Mr. Razoti* mikhin’s visit. If you were guilty, all you have to say is that he called here of his own accord, w’ithout admitting that he really did so at your instigation. Now, lar from doing so, you admit, on the contrary, that it was you who sent him! ”
+“I do, and understand Even yesterday you told me as much, laying particular stress on this point I 1 perfectly under* stand all you may say 1 Ha i ha! But permit me, my dear
+Rodion Romanovitch, to submit an observation. Suppose you are really guilty or that you have had some kind of share in this cursed business—I ask you, would you insist this to have been the case whilst delirious or whilst fully conscious? In my opinion, it would be quite the contrary. If you think your ca.se to be a doubtful one, you should doggedly maintain that you acted under the influence of delirium. Am I right?”
+Th^ manner of the question permitted the su.spicion of some kind of snard. Whilst jiutting it, Porphyrius had bent over
+KaskolnikofT, who sank down on the sofa silently—silently looking his ^interlocutor in the face. “It’s like Mr. Razoti* mikhin’s visit. If you were guilty, all you have to say is that he called here of his own accord, w’ithout admitting that he really did so at your instigation. Now, lar from doing so, you admit, on the contrary, that it was you who sent him! ”
 
 RaskolnikofT had never admitted anything of the kind. Cold ran down his spinal cord. *‘You persist in lying 1” he said, in a slow and feeble voice, whilst attempting to smile. “You persist in your attempts to prove to me that you can read my hand, that you know every answer of mine l)y way of antici¬ pation.” lie went on, feeling, howwer, that he no longer weighed his woids as he ought to have done: “Either you want to frighten me, or you are simply poking fun at me.”
 Saying this, R^skolnikoff continued lt.oking hard at the magis¬ trate. AJl of a sudden an outburst of rage once more caused his eyes to sparkle. “You do nothin.; bnt lie!” he yelled.
@@ -6566,15 +7008,18 @@ CRIME AND PUNISHMENT.
 
 287
 
-The magistrate had no longer the affected boobyish look which lent to his countenance its former good-natured aspect —he knitted his brows, spoke like one having authority, and seemed on the point of throwing off his mask. At first uneasy, Raskolnikoff burst all at once into a terrible passion; and yet, strange to say, although extrdhiely exasperated, he obeyed the order to lower his voice. He felt, besides, that he could not do otherwise, and this thought contributed to .additional irritation.
+The magistrate had no longer the affected boobyish look which lent to his countenance its former good-natured aspect —he knitted his brows, spoke like one having authority, and seemed on the point of throwing off his mask. At first uneasy,
+Raskolnikoff burst all at once into a terrible passion; and yet, strange to say, although extrdhiely exasperated, he obeyed the order to lower his voice. He felt, besides, that he could not do otherwise, and this thought contributed to .additional irritation.
 
-“ I will not permit myself to be tortured! ” he went on, “Arrest me, search me, order your investigations, but act legally and don’t trifle •with me! Do not dare to have the audacity-! *'
+“ I will not permit myself to be tortured! ” he went on,
+“Arrest me, search me, order your investigations, but act legally and don’t trifle •with me! Do not dare to have the audacity-! *'
 
 “ Do not, I must request, disturb yourself on the sul^joct of the law,” replied Porphyrius, in his cunning lone of voice, whilst considering Raskolnikoff with a show of exultation, “ it, was only in a familiar, friendly kind of way that invited you 10 come and see me.” "
 
 “ 1 don’t want to have anything to do with your despicable friendship! Do you hear! But I am off. Have you any kind of intention to arrest me ? ” •
 
-As he neared the door, Porphyrius once more seized his at m a little above the elbow. “ Would you not like to see a litile surprise?” chuckled the magistrate, who .seemed more, and more lively, more and more bantering, a mood which drove Raskolnikoff abM^lutely beside himself.
+As he neared the door, Porphyrius once more seized his at m a little above the elbow. “ Would you not like to see a litile surprise?” chuckled the magistrate, who .seemed more, and more lively, more and more bantering, a mood which drove
+Raskolnikoff abM^lutely beside himself.
 
 “What little surprise? What do you mean?” asked the young man, stopping suddenly, whilst watching Porphyrius with anxiety.
 
@@ -6594,7 +7039,8 @@ CRIME AND PUNISHMENT.
 
 *'I understand all, all!’' vociferated KaskolnikolT. **You keep on lying and putting me out so that I may commit myself."
 
-But there is nothing for you to commit yourself about, batuchka^ Rodion Romanovitch. Look at the state you are in 1 Don’f shout, or I shall call for hdlp!"
+But there is nothing for you to commit yourself about, batuchka^ Rodion Romanovitch. Look at the state you are in 1
+Don’f shout, or I shall call for hdlp!"
 
 “You liar! you will do nothing of the kind! You knew I was ill, and you wanted was to exas^ierate me, to drive me to extremes so that you might get some kind of confession out of me! That was your object! Produce your proofs ! 1 see
 
@@ -6613,7 +7059,8 @@ them, officials, witnesses, anybody you fancy! 1 am quite
 
 reac^y! ”
 
-And then occurred a singular incident out of the usual way of things, and one which neither Raskolnikoff nor Porphyrius Vetroviicl). could have anticipated.
+And then occurred a singular incident out of the usual way of things, and one which neither Raskolnikoff nor Porphyrius
+Vetroviicl). could have anticipated.
 
 CHAPTER VI.
 
@@ -6626,7 +7073,8 @@ CRIME AND PUNISHMENT. 289
 
 No reply, but the cause of the noise was easily to be guessed at. Some one wanted (o enter the magistrate’s sUidy, and was being prevented from doing so.
 
-*‘VVhat on earth is the matter there?” once more cried Porphyrins anxiously.
+*‘VVhat on earth is the matter there?” once more cried
+Porphyrins anxiously.
 
 “It is the prisoner MikolRa who is being brought up^” was the reply.
 
@@ -6727,7 +7175,8 @@ Please God, we shall meet again often
 
 “ And we are likely to become intimate ?" asked Raskolnikofif.
 
-“tVe are likely to become intimate,” repeated Porphyrius Petrovitch like an echo, and, with a wink, he looked at his interlocutor very seriously. “You are off to a dinner-party, arc you not ?”
+“tVe are likely to become intimate,” repeated Porphyrius
+Petrovitch like an echo, and, with a wink, he looked at his interlocutor very seriously. “You are off to a dinner-party, arc you not ?”
 
 ''To a funenil, you mean !”
 
@@ -6746,7 +7195,10 @@ No doubt you have been telling him night and day, in every key, * You are the mu
 
 “ How could I avoid doing so?”
 
-“Yours is a subtle mind—nothing escapes you. Prides, you like a joke, and yours is a humorous vein I haha 1 That, I am told, used to be the distinct attribute of our writer Gogol ?”
+“Yours is a subtle mind—nothing escapes you. Prides,
+you like a joke, and yours is a humorous vein I haha 1 That,
+I am told, used to be the distinct attribute of our writer
+Gogol ?”
 
 “So it was,”
 
@@ -6836,7 +7288,9 @@ PART V.
 CHAPTER X.
 
 On the morrow of the fatal day when Peter Petrovitch had had his explanation with the Raskolnikoff ladies, his ideas cleared; and, to his extreme regret, he was obliged ty own that the rupture, in which even the day before be would not believe, was in good earnest an accomplished fact. The serpent of wounded vanity had gnawed his heart all night long.
-On rising, Peter Petrovitch’s first thought was to ^ and look at himself in the glass—fearful, lest in the course of the night an overflow of bile might have occurred. This apprehension was, however, luckily, a 'groundless one. Whilst examinii^ his pale and distinguished countenance, he was consoled for a moment by the thought that he would not find it so difhcult to replace Dounia, and—who knows ?—perhaps advantageously 1 Soon, however, he banished such a chimerical hope, ahd, vigorously clearing his throat, he provoked a sneering smile on the part of bis young friend and bedroom-companion, Andreas Semenovitch Lebeziatnikoff. Peter Petrovitch noticed the silent sneer, and entered it to the account of his young friend— an account which had already been considerably overdrawn for some time past Pi is anger increased on reflecting that he ought not*to speak of this mischance with Andreas Semftnovitch.
+On rising, Peter Petrovitch’s first thought was to ^ and look at himself in the glass—fearful, lest in the course of the night an overflow of bile might have occurred. This apprehension was, however, luckily, a 'groundless one. Whilst examinii^ his pale and distinguished countenance, he was consoled for a moment by the thought that he would not find it so difhcult to replace Dounia, and—who knows ?—perhaps advantageously 1
+Soon, however, he banished such a chimerical hope, ahd, vigorously clearing his throat, he provoked a sneering smile on the part of bis young friend and bedroom-companion, Andreas
+Semenovitch Lebeziatnikoff. Peter Petrovitch noticed the silent sneer, and entered it to the account of his young friend— an account which had already been considerably overdrawn for some time past Pi is anger increased on reflecting that he ought not*to speak of this mischance with Andreas Semftnovitch.
 Tius was the second folly which anger had led him to commit last night, he had succumbed to a need of extravasating his excessive irritability. • *
 
 During the whble of the morning, bad luck contrived to per¬ secute Looshin. In the very coerthouse, the case in which he was engaged reserved for him another disappointment. What vexed bim more than all, however,.was that he could not bring to reason the owner of thy lodging he had secured with a view to his pending marriage. This individual, a German by birth, was a quoudam working-man on whom, fortune bad
@@ -6846,7 +7300,8 @@ During the whble of the morning, bad luck contrived to per¬ secute Looshin. In 
 298 CRIME AND PUNISHMENT.
 
 smiled He would hear of no kind of compromise^ and in¬ sisted on the uttermost farthing df the forfeit stipulated in the contract, although Peter Petrovitch gave up his apartments almost entirely renovated. Neither did the upholsterer show himself less harsh. He insisted on retaining the very last rouble of the deposit he had received for the sale of the movables, of which Peter Petrovitch had not as yet taken possession; “Am I absolutely to marry for the sake of so much furniture?” asked himself the unfortunate man of business, grinding his teeth. At thought of this, a last ray of hope flashed through his mind: “ Is it possible that things are so desperate? Can nothing more be tried?” The thought of Dounetchka’s charms had pierced his heart like a thorn.
-This was a trying ordeal for hini to pass through, and, if desire alone could‘have done it, Peter Petrovitch would have killed KaskolnikofT there and then.
+This was a trying ordeal for hini to pass through, and, if desire alone could‘have done it, Peter Petrovitch would have killed
+KaskolnikofT there and then.
 
 “Another folly of mine was not to have given them any money,” thbught he, on going slowly and sadly to Lebeziatnikoff*s room. “ Why the deuce was I so Jew-like? That was a foolish calculation 1 By leaving them temporarily in difflculties, 1 fancied I should prepare them later on to look upon me as a kind of Providence. Whereas now they have entirely slipped through my fingers ! If, for instance, I had given them fifteen hundred roubles, say just enough to get an outfit with—if, perhaps, I had bought them a few presents at the English stores, such an act would have been at one and the same time generous and—clever ! They would not have dropped me as easily as they have 1 With their notions, they would certainly have believed themselves obliged, in case of rupture, to return me both presents and money, a restitution they would have found unpleasant and ditficult! Besides, the thing would have been with them a matter of conscience; * How,’ they would have a-ked, ‘turn a man out who has proved himself so generous and so sensitive? * Hem ! I have made a mistake !"
 
@@ -6856,30 +7311,41 @@ CRIME AND PUNISHMENT. 399
 
 remembered even that he had been invited to it, but his per¬ sonal preoccupations had provented his paying any attention to that. In the absence of Catherine Ivanovna (who was then at the cemetery), Madame Lippevechzel bustled about th<' table on which the things were laid. Whilst talking with the landlady, Peter Petrovitch learped that it was a regular dinner¬ party, that almost all the lodgers of the house had been invited, amongst them several who had not even known the defunct.
 Andreas Semenovitch Lebeziantnikoff himself had received an invitation, notwithstanding his rupture with Catherine Ivanovna.
-Indeed, they would think themselves highly favoured if Peter Petrovitch were to consent to honour the repast with his presence, considering that he of all the tenants was the most noteworthy personage.
+Indeed, they would think themselves highly favoured if Peter
+Petrovitch were to consent to honour the repast with his presence, considering that he of all the tenants was the most noteworthy personage.
 
-Cutlierine Ivanovna, forgetting all her grievances in Con¬ nection with her landlady, thought it her duty to address to the latter a formal invitation; hence was it that at this moment Amalia Ivanovna occupied herself with a kind of jdy about the dinner. Madame l.ippevechzel was, besides, in full dress, and, although in mourning, she experienced extreme pleasure in showing off a beautiful new silk gown. Informed of all these details, Peter Petrovitch was struck with an idea, add returned pensively to his rooni,*or rather to that of Andreas Semenovitch liebeziatiiikoff, for he had just heaid that Raskolnikoff would be amongst the guests. That day, for some reason or other, Andreas .Semenovitt:h spent the whole of the morning at home. Between this gentleman and Peter Petro¬ vitch there existed a strange connection, which after all is easily explained: Peter Petrovitch hated and despised him beyOnd all measure, almost from the first day he had come to ask his hospitality; he seemed, at the same time, to be somewhat in fear of hifti. • •
+Cutlierine Ivanovna, forgetting all her grievances in Con¬ nection with her landlady, thought it her duty to address to the latter a formal invitation; hence was it that at this moment Amalia Ivanovna occupied herself with a kind of jdy about the dinner. Madame l.ippevechzel was, besides, in full dress, and, although in mourning, she experienced extreme pleasure in showing off a beautiful new silk gown. Informed of all these details, Peter Petrovitch was struck with an idea, add returned pensively to his rooni,*or rather to that of Andreas
+Semenovitch liebeziatiiikoff, for he had just heaid that Raskolnikoff would be amongst the guests. That day, for some reason or other, Andreas .Semenovitt:h spent the whole of the morning at home. Between this gentleman and Peter Petro¬ vitch there existed a strange connection, which after all is easily explained: Peter Petrovitch hated and despised him beyOnd all measure, almost from the first day he had come to ask his hospitality; he seemed, at the same time, to be somewhat in fear of hifti. • •
 
-On arriving at St. Petersburg, Looshin had at first put up at Lebeziatmkoff’s, not only for the sake of economy, but also for another reason. In his part gf the country, he had heard speak of his forn>er pupil, Andreas Semenovitch, as one of the most advanced young Liberals of the metropolis, and even as a man likely to hold an eventual position in certain circles which had passed into a legendary conditipn. This circumstance struck Peter Petrovitch. For a long time he had experienced a vague dread with regard to these powerful confraternities which knew all, respected no one, and waged war with everybody. It
+On arriving at St. Petersburg, Looshin had at first put up at
+Lebeziatmkoff’s, not only for the sake of economy, but also for another reason. In his part gf the country, he had heard speak of his forn>er pupil, Andreas Semenovitch, as one of the most advanced young Liberals of the metropolis, and even as a man likely to hold an eventual position in certain circles which had passed into a legendary conditipn. This circumstance struck Peter Petrovitch. For a long time he had experienced a vague dread with regard to these powerful confraternities which knew all, respected no one, and waged war with everybody. It
 
 CRIME AND PUNISHMENT.
 
 300
 
-is needless to add that his absence from the capital did not give him the opportunity of having distinct notions on the subject Like other'people, he had heard that there existed in St Peters¬ burg Liberals, Nihilists, restorers of wrong, and so forth—names which in his mind, as in the minds of the majority, had assumed a meaning of absurd exaggeration. What he particularly dreaded were the inquiries made concerning this or that individual by revolutionary parties. Certain reminiscences going back to the outset of his career did not contribute a little to magnify within him tiiis fear, which had greatly increased since the time he hugged the wish to settle in St. Petersburg.
-Two persons, more or less of high rank, who had started him in life, had been exposed to the ill-will of the Radicals, and the result was for them an extremely nasty one. This was why, from fhe very first moment of his arrival in the metropolis', Peter Petrovitch had been so anxious to find out how the land lay, in order to gain, if possible, the good graces of “our younger folk.” He reckoned on Andreas Semenovitch to assist him in the matter. Looshin’s conversation on the occasion of his visit to Raskolnikoff has shown us that he bad already succeeded in catching to a certain extent the language of the advanced party.
+is needless to add that his absence from the capital did not give him the opportunity of having distinct notions on the subject
+Like other'people, he had heard that there existed in St Peters¬ burg Liberals, Nihilists, restorers of wrong, and so forth—names which in his mind, as in the minds of the majority, had assumed a meaning of absurd exaggeration. What he particularly dreaded were the inquiries made concerning this or that individual by revolutionary parties. Certain reminiscences going back to the outset of his career did not contribute a little to magnify within him tiiis fear, which had greatly increased since the time he hugged the wish to settle in St. Petersburg.
+Two persons, more or less of high rank, who had started him in life, had been exposed to the ill-will of the Radicals, and the result was for them an extremely nasty one. This was why, from fhe very first moment of his arrival in the metropolis',
+Peter Petrovitch had been so anxious to find out how the land lay, in order to gain, if possible, the good graces of
+“our younger folk.” He reckoned on Andreas Semenovitch to assist him in the matter. Looshin’s conversation on the occasion of his visit to Raskolnikoff has shown us that he bad already succeeded in catching to a certain extent the language of the advanced party.
 
 Andreas Semenovitch was a clerk in a Government office.
 He was short, puny, scrofulous, had almost white hair and mutton-chop whiskers, of which he was very proud. In addition, he was nearly always afflicted with sore eyes.
 Although a decent enough fellow at bottom, he showed in bis ianguaf^c a presumption which frequently savoured of over¬ whelming conceit, which contrasted lidiculously with his insignificant exterior. He was, however, considered* one of the most gentlemanlike lodgers of the place, because he did not drink, and paid his rent regularly. With exception of these good points, Andreas Semenovitch w'as, after all, rather a fool.
 An inconsiderate fascination had induced him to side with the party of progress. He was qne of those innumerable pimpletons who become infatuated with new flecking idea^-who, by their silliness, throw disci;edit on the cause they may be greatly infatuated with. In other respects, notwithstanding his kindly disposition, l.cbeziatnikoff had got so far as to find his former-fellow lodger and tu!or, Peter Petrovitch, unbearable.
-This antipathy was a mutual one. ' In spite of his simplicity, Andreas Semenovitch began to have an inkling that Peter
+This antipathy was a mutual one. ' In spite of his simplicity,
+Andreas Semenovitch began to have an inkling that Peter
 
 CRIME AND PUNISHMENT. Soi
 
-Petrovitch detested him at heart, and that nothing conld be done with such a man. He Tiad done his best to expound to Iifm Fourier^s system and Darwin's theory; but Peter Petro¬ vitch, who at iirst i'.ad seemed to listen with sneering looks, now no longer restrained himself to making cutting remarks to his young instructor. The fadf is that Ixioshin had come to the conclusion that LebeziatnikofF was not only a fool, but a braggart, without any kind of importance in his own set. His special craze was the Pr^a^anda^ with reference to which he was by no means an authority, for he frequently floundered in Iiis explanations. So w'hat could be feared from such a man ?
+Petrovitch detested him at heart, and that nothing conld be done with such a man. He Tiad done his best to expound to
+Iifm Fourier^s system and Darwin's theory; but Peter Petro¬ vitch, who at iirst i'.ad seemed to listen with sneering looks, now no longer restrained himself to making cutting remarks to his young instructor. The fadf is that Ixioshin had come to the conclusion that LebeziatnikofF was not only a fool, but a braggart, without any kind of importance in his own set. His special craze was the Pr^a^anda^ with reference to which he was by no means an authority, for he frequently floundered in
+Iiis explanations. So w'hat could be feared from such a man ?
 
-Let it be observed, by the way, that, since iiis visit to Andreas Scmenovitch (especially in its early days), Peter Petro¬ vitch had cheerfully, or at all events without protest, accepted his friend's singular compliments, when—for example, the latter gave him great credit because of his zeal for the founding of a new Commune in the Meschtschanslcaya Street, wjj^en he used to tell him ; ** You are much too intelligent to become enraged if your wife, one month after marriage, were to take a lover; or, a man of your ca{)acity would never have his children christened,” and so on. * Peter Petrovitch, on hearing tlogs fulsomeness, would wince in no kind of way, so agreeable was flattery to him. In the course of the njoroing, he had negotiated some shares, and now, seated at his table, he was counting the money he had received. Andreas Semenovitch, who had hardly ever any money, was strutting alxiut tire room, effecting to regard these bundles of banknotes with contemptu¬ ous indifference. Of course, Peter Petrovitch did not believe by any manner of means that this contempt was sincere. Un his {'>art, Lebeziatniko/T guessed, not without pain, Looshin’s scepticisrry thinking that the latter was, doubtless^ greatly delighted to show his money off in his presence, with* a view to humiliate him and to remind him of the distance fortune had placed between them. On this occasion, Peter Petrovitch was more ill disposed and more inattentive than ever, although Lebezj'atnikoff rfes developing his favourite subjc^ct—the establishment of a new species of Commune of pecul iar nature.
+Let it be observed, by the way, that, since iiis visit to
+Andreas Scmenovitch (especially in its early days), Peter Petro¬ vitch had cheerfully, or at all events without protest, accepted his friend's singular compliments, when—for example, the latter gave him great credit because of his zeal for the founding of a new Commune in the Meschtschanslcaya Street, wjj^en he used to tell him ; ** You are much too intelligent to become enraged if your wife, one month after marriage, were to take a lover; or, a man of your ca{)acity would never have his children christened,” and so on. * Peter Petrovitch, on hearing tlogs fulsomeness, would wince in no kind of way, so agreeable was flattery to him. In the course of the njoroing, he had negotiated some shares, and now, seated at his table, he was counting the money he had received. Andreas Semenovitch, who had hardly ever any money, was strutting alxiut tire room, effecting to regard these bundles of banknotes with contemptu¬ ous indifference. Of course, Peter Petrovitch did not believe by any manner of means that this contempt was sincere. Un his {'>art, Lebeziatniko/T guessed, not without pain, Looshin’s scepticisrry thinking that the latter was, doubtless^ greatly delighted to show his money off in his presence, with* a view to humiliate him and to remind him of the distance fortune had placed between them. On this occasion, Peter Petrovitch was more ill disposed and more inattentive than ever, although
+Lebezj'atnikoff rfes developing his favourite subjc^ct—the establishment of a new species of Commune of pecul iar nature.
 The man of business only interrupted his calculations, to give vent from time to time to some •sneering and rude remark.
 But of this, Andreas Semenovitch took no kind of heed. In his eyes, Looshin's bad temper was owing to the disgust of a discarded lover. He^ therefore, lost no time in breaking this
 
@@ -6889,11 +7355,15 @@ CRIME AND PUNISHMENT.
 
 subject, wishing to express, concerniog it, a few advanced opinions wbicli might console his*worthy friend, and which, he trusted, might, at any rate, be of use in bringing about his prospective regeneration.
 
-It appears that a funerahrepast is being prepared at that widow’s?” asked Looshin poiht-blank, interrupting Andreas Senienovitch in the most interesting part of his statement.
+It appears that a funerahrepast is being prepared at that widow’s?” asked Looshin poiht-blank, interrupting Andreas
+Senienovitch in the most interesting part of his statement.
 
 “ Do you mean to say you knew nothing about it ? I spoke to you yesterday on the subject, giving you my opinion aliout the wiiole ceremonial. From what I heard, she has also invited you. Didn't you yoursel; h.avc a word with her yesterday ? ”
 
-“ I certainly never would have believed, cotisidering the pov^rt^ she is in, that the silly woman wmuld go and spend on a dinner all the money she had received from that other ass— RaskolnikofT. Just now, on getting home, 1 was .aghast on seeing the wine and all the preparations! She has invited no end of people—the deuce only knows why I ” continued Peter IVtrovitch, who seemed intentionally to have turned the con¬ versation on tiiis topic. “Do you mean to say that she has ujvited me, too?” ho added all at Once, looking up. “And when did she? I don’t remember anything about it. At all events, I shan’t go. What on earth should 1 be doing there ? ;\ll I know of the woman is hairing chatted with her yesterday I'or a minute or .so, when I told her that, as the widow of a riovernment otlicial, she might perhaps get temporary help, t.’an sl\o have invited me because of that'?”
+“ I certainly never would have believed, cotisidering the pov^rt^ she is in, that the silly woman wmuld go and spend on a dinner all the money she had received from that other ass—
+RaskolnikofT. Just now, on getting home, 1 was .aghast on seeing the wine and all the preparations! She has invited no end of people—the deuce only knows why I ” continued Peter
+IVtrovitch, who seemed intentionally to have turned the con¬ versation on tiiis topic. “Do you mean to say that she has ujvited me, too?” ho added all at Once, looking up. “And when did she? I don’t remember anything about it. At all events, I shan’t go. What on earth should 1 be doing there ? ;\ll I know of the woman is hairing chatted with her yesterday
+I'or a minute or .so, when I told her that, as the widow of a riovernment otlicial, she might perhaps get temporary help, t.’an sl\o have invited me because of that'?”
 
 “ I don’t intend going either! ” replied Lebeziatnikoff.
 
@@ -6903,9 +7373,12 @@ It appears that a funerahrepast is being prepared at that widow’s?” asked Lo
 
 “Whom have I thrashed ? Whom are you talking about?” ictorted I..ebeziatnikofr, angry and blushing.
 
-“ 1 am talking to you about Catherine Ivanovna, whoqj you thrashed about a month ago! I found that out ycstlrday How now about your convictions? Is thatnhe way to solve the question of female suffrage ? Hah 1 hah 1 hah ! ’* After this sally, which seemed to have eased his mind somewhat^ Peter Petrovitch resumed ccunting his money.
+“ 1 am talking to you about Catherine Ivanovna, whoqj you thrashed about a month ago! I found that out ycstlrday
+How now about your convictions? Is thatnhe way to solve the question of female suffrage ? Hah 1 hah 1 hah ! ’* After this sally, which seemed to have eased his mind somewhat^
+Peter Petrovitch resumed ccunting his money.
 
-“That’s nonsense, to say nothing of calumny 1* replied Lebeziatnikoff, excitedly, who did not like being reminded of this incident., “ Things did not happen in this way at all I
+“That’s nonsense, to say nothing of calumny 1* replied
+Lebeziatnikoff, excitedly, who did not like being reminded of this incident., “ Things did not happen in this way at all I
 
 CRIME AND PUNISHMENT.
 
@@ -6915,8 +7388,10 @@ What you have been told is false, U’iili reference to the particular circumsta
 
 '‘Hah ) hah ! hah! " Looshin continued to chuckle.
 
-Vou want to pick a quarrel with me because you arc in a bad temper, but that docs not matter, and has nothing what¬ ever to do with the question of w'omen. This has been my argument Assuming a woman to be in every res[)ect man's equal, even in the matter of bodily strength (and people *ate beginning to hold this theory), then equauty must exist here also. Of course, 1 have reflected that there really was no occasion to put such a question, for in luture societ5% in which occasions for quarrelling will be impossible, there will also be no open violence. Hence the consideration of ecjuality may be left out in the contention. 1 am not such a fool—although, of course, quarrels may arise—1 should say, although they '^till exibt for the time being, that later on none will be left.
-But hang it! a fellow is likely to fall out with you I It is not that matter which prevents my acceptance of Catherine Ivanovna’s inviiation. If I don’t go to dinner there, it is simply on principle, in'order to discourage by my absence the idiotic custom of funeral-feasts I That’s why 1 1 n}ight go, to
+Vou want to pick a quarrel with me because you arc in a bad temper, but that docs not matter, and has nothing what¬ ever to do with the question of w'omen. This has been my argument Assuming a woman to be in every res[)ect man's equal, even in the matter of bodily strength (and people *ate beginning to hold this theory), then equauty must exist here also. Of course, 1 have reflected that there really was no occasion to put such a question, for in luture societ5% in which occasions for quarrelling will be impossible, there will also be no open violence. Hence the consideration of ecjuality may be left out in the contention. 1 am not such a fool—although, of course, quarrels may arise—1 should say, although they
+'^till exibt for the time being, that later on none will be left.
+But hang it! a fellow is likely to fall out with you I It is not that matter which prevents my acceptance of Catherine
+Ivanovna’s inviiation. If I don’t go to dinner there, it is simply on principle, in'order to discourage by my absence the idiotic custom of funeral-feasts I That’s why 1 1 n}ight go, to
 
 be sure, to make fun of them; but unfortunately there f^ili be no clergy, otherwise 1 would go without a moment’s hesitation.”
 
@@ -6968,7 +7443,8 @@ modesty, a useless and even absurd thing, 1 can fully under¬ stand the girl’s
 that she only uses her liberty, only exercises her right. If |hq,
 of her own free will, were to say to me: 'Be mine,’ I should be delighted, for the girl pleases me. But, under existing circum¬ stances, no one has ever been more polite, more considerate towards her than I, no one has ever done more iustice to her worth. I wait and I hope) And that is all i”
 
-"I would recommend you to make her a little present instead. 1 wager you not as yet tliought of that?” ^ “You do not understand anything, as I have already told you. Her condili(;n, doubtless, authorizes your sarcasms, but the question is quite anotl^er one! You only despise her.
+"I would recommend you to make her a little present instead. 1 wager you not as yet tliought of that?” ^
+“You do not understand anything, as I have already told you. Her condili(;n, doubtless, authorizes your sarcasms, but the question is quite anotl^er one! You only despise her.
 Going by a lact wiiich to you seems falsely dishonourable, you refuse to regard humanely a human creature. You do not know w’hat her nature Is !"
 
 “Tell me,” resumed Looshin, “can you—or, to speak more plainly, are you friends enough with the girl in question, to ask her to step in here for a moment or so ? They must, all of them, have returned from the cemetery. I fancy I heard them coming up the stairs. I should just like to see her for a moment.”
@@ -6985,7 +7461,8 @@ CRIME AND PUNISHMENT.
 
 ril go for her at once, and, you may depend on it, I shall not disturb you.” *
 
-F'ive minutes afterwards, I^beziatnikoff led Sonetchka into the room. She stepped forward, extremely surprised and anxious. Under such circumstances she was always frightened; fre^ faces disconcerted her. This was, in her case, one of the impressions of childhood, and age had only increased this shy¬ ness. Peter Peirovitch showed himself polite and kind. Re¬ ceiving, as a serious and respectable man, so young, and, in a sense, so interesting a creature, he thought himself entitled to greet her with some show of cheery familiarity. He did his best to set her at ease, whilst asking her to take a chair facing him. Sonia sat down, looked in turns at Lebeziatnikoff and at the money on the table, when, all of a sudden, her eyrs turned on Peter Petrovitch, from whom .she could not withdraw them. A species of fascination had seized on her. Lebeziatnikoff moved towards the door. Looshin rose, made a sign to Sonia to sft down again, and stopped Andreas Semenovitch at the moment the latter was going out
+F'ive minutes afterwards, I^beziatnikoff led Sonetchka into the room. She stepped forward, extremely surprised and anxious. Under such circumstances she was always frightened; fre^ faces disconcerted her. This was, in her case, one of the impressions of childhood, and age had only increased this shy¬ ness. Peter Peirovitch showed himself polite and kind. Re¬ ceiving, as a serious and respectable man, so young, and, in a sense, so interesting a creature, he thought himself entitled to greet her with some show of cheery familiarity. He did his best to set her at ease, whilst asking her to take a chair facing him. Sonia sat down, looked in turns at Lebeziatnikoff and at the money on the table, when, all of a sudden, her eyrs turned on Peter Petrovitch, from whom .she could not withdraw them. A species of fascination had seized on her. Lebeziatnikoff moved towards the door. Looshin rose, made a sign to
+Sonia to sft down again, and stopped Andreas Semenovitch at the moment the latter was going out
 
 “ Is Raskolnikoff there ? Has he arrived ?” he asked of him, a whisper. ‘
 
@@ -6997,7 +7474,8 @@ F'ive minutes afterwards, I^beziatnikoff led Sonetchka into the room. She steppe
 “Yes, you are perfectly right. In my personal conviction, your fears are greatly exaggerated, but that does not matter— you are justified. As you wish it, therefore, 1 will remain. I will go and stand by the w-inciow, and shall not disturb you.
 To my mind, it is your rightv”
 
-Peter Petrovitch once more came and sftt down opposite Sonia and watched her attentively. Suddenly his face assumed a grave, almost severe, expression, seeming to say: “Nor must you, madam, either, imagine things which are not.” Sonia entirely lost countenance.
+Peter Petrovitch once more came and sftt down opposite
+Sonia and watched her attentively. Suddenly his face assumed a grave, almost severe, expression, seeming to say: “Nor must you, madam, either, imagine things which are not.” Sonia entirely lost countenance.
 
 “To begin with; Sophia Semenovna, be kind enough to make my apologies to your greatly-respected mother. I am right, I
 
@@ -7013,9 +7491,11 @@ b'.-lieve, in using the word ? Catherine Ivanovna is a mother to you, is she not
 
 ** I will do so forthwith.” And Sonetchka rose.
 
-“ But that is not yet all,” continued Peter Petrovitch, who smiled on seeinu the simplicity of the girl, and her ignorance of worldly ways. “You scarcely know me, my dear Sophia Semenovna, if you think that, with so futile and unimportant a motive, 1 would have presumed to disturb a person like your¬ self. I have another object in view.” * ’
+“ But that is not yet all,” continued Peter Petrovitch, who smiled on seeinu the simplicity of the girl, and her ignorance of worldly ways. “You scarcely know me, my dear Sophia
+Semenovna, if you think that, with so futile and unimportant a motive, 1 would have presumed to disturb a person like your¬ self. I have another object in view.” * ’
 
-At a gesture from her interlocutor, Sonia hastened to sit down again. The many-coloured banknotes lying on the table struck her once more, but she quickly turned her* eyes away, and raised them on Peter Petrovitch; to Uxjk at another person’s money seemed to her extremely out of place, especially for a person in her position. By turns she examined tiie goldrimmed evfv^lass which Peter Petrovitch held in his left hand; then the heavy ring, set with a yellow stone, which was twink¬ ling on the middle finger of this hand. Finally, no longer knowing what to do with her eyes, she fixed them straigh^on Looshin. The latter, after having preserved for some moments a majestic silence, weal on:—
+At a gesture from her interlocutor, Sonia hastened to sit down again. The many-coloured banknotes lying on the table struck her once more, but she quickly turned her* eyes away, and raised them on Peter Petrovitch; to Uxjk at another person’s money seemed to her extremely out of place, especially for a person in her position. By turns she examined tiie goldrimmed evfv^lass which Peter Petrovitch held in his left hand; then the heavy ring, set with a yellow stone, which was twink¬ ling on the middle finger of this hand. Finally, no longer knowing what to do with her eyes, she fixed them straigh^on
+Looshin. The latter, after having preserved for some moments a majestic silence, weal on:—
 
 “ I happened yesterday to interchange, by the way, a word or two with poor Catherine Ivanovna. This was enouglr to prove to me that she is in a state—anti-natural—if I may use such a word-”
 
@@ -7049,9 +7529,11 @@ I confined myself to making her understand that, as the widow of an oOicial who 
 
 looking hard at Peter Petroviich.
 
-“Such a thing is possible—but we will talk of this l.'ilor ou At all ev^ents, some kind of steps might ue taken this ver. day.
+“Such a thing is possible—but we will talk of this l.'ilor ou
+At all ev^ents, some kind of steps might ue taken this ver. day.
 We shall meet again to-night, when we shall talk about the matter, and lay the foundations, if 1 may use such an expression.
-Call in about seven. 1 am sure that Andreas Semcnovi%h will kindly be present at our conference. But there is one point which must, first of all, be thoroughly gone into. It is for that very reason that I took the fiberty of disturbing you when 1 asked you to come here. In my opinion, no money should be entrusted in Catherine’s own hands. Indeed, it would be inadvisable to do so; witness, for'instance, to-day's banquet She is without shoes .and stockings, and yet goes and buys
+Call in about seven. 1 am sure that Andreas Semcnovi%h will kindly be present at our conference. But there is one point which must, first of all, be thoroughly gone into. It is for that very reason that I took the fiberty of disturbing you when 1 asked you to come here. In my opinion, no money should be entrusted in Catherine’s own hands. Indeed, it would be inadvisable to do so; witness, for'instance, to-day's banquet
+She is without shoes .and stockings, and yet goes and buys
 
 CRIME AND PUNISHMENT. 309
 
@@ -7063,7 +7545,8 @@ She was very anxious to do honour to her late husband's memory, hut she is, for 
 “ 'fhen it is a settled thing. I^et me ask you to acedpt* for your relative this sum, which must represent my own subscrip¬ tion. 1 am most anxious that my name should not be con¬ nected with this matter. Being myselt, to sonic extent, in pecuniary straits, 1 regret not being able to do more.”
 
 Upon which Peter Petrovitch handed to Sonia a ten-roublo note, after having carefully unfolded it. The girl received it with a blush, stamnierod a few indistinct words, and made h.astte to withdraw. Peter Petrovitch escorted her as far as the door.
-Finally she left the room, and returned to Catherine Ivanovna, a prey to extraordinary agitation. During this scene Andreas Scmenovitch, unwilling to disturb the interview, had remained near the window, or hi^d moved about the room. No sooner had Sonia left, however, when, approaching Peter Petrovitch, he held out his hand to him with solemn gesture.
+Finally she left the room, and returned to Catherine Ivanovna, a prey to extraordinary agitation. During this scene Andreas
+Scmenovitch, unwilling to disturb the interview, had remained near the window, or hi^d moved about the room. No sooner had Sonia left, however, when, approaching Peter Petrovitch, he held out his hand to him with solemn gesture.
 
 “ 1 have heard and seen all,” said he, with peculiar emphasis.
 “Your conduct was noble—nay, rather, humane, for 1 do not admit suc[i a word as noble. I saw your desire to* escape being thanked. And, although I am, to tell 101: the truth, opposed, on principle, to private charity—which, far from rooting out mi.sery, encourages its increase—I must still own that I have watched your act with pleasure—yes, with real pleasure.” '*
@@ -7080,9 +7563,11 @@ economy: yet such a man is none the less worthy of esteem.
 I did not cKpeci such a thing from you, Peter Petrovitch, con¬ sidering your ways of viewing things. But, how fettered your ideajs are, to be sure 1 How can you be so distressed by yesterday’s mishap?” cried good-natured Andreas Semenovitch, experiencing a return of sincere*^sympathy for Peter Petrovitch.
 “ And why, after all, stand in need of being legally married, my generous and very dear Peter Petrovitch? What can you care about legal unions? Strike me if you will, but your dis¬ appointment delights njc, I am happy at the thought that you are free, that you are not yet wholly lost to humanity. I am i.andid, you must admit.”
 
-I am a supporter of legal marriage because —1 don’t want to V'car horns, because 1 don’t want to bring up another man’s children, as is the case with your free marriages,” answered Peter Petrovitch, for the sake of saying sometning. He was thoughtful,,and only listened casually to his friend’s talk.
+I am a supporter of legal marriage because —1 don’t want to V'car horns, because 1 don’t want to bring up another man’s children, as is the case with your free marriages,” answered
+Peter Petrovitch, for the sake of saying sometning. He was thoughtful,,and only listened casually to his friend’s talk.
 
-** Children? You talk about children?” resumed Andreas Semenovitch, rousing himself all at once, like a war-steed that uas heard the sound of the trumpet: ** Children 1 Here we inve a social difficulty which will tJe solved in its own good time. Many people go so far as to ignore them in toto^ as they do every family obligation. We will talk about children a little
+** Children? You talk about children?” resumed Andreas
+Semenovitch, rousing himself all at once, like a war-steed that uas heard the sound of the trumpet: ** Children 1 Here we inve a social difficulty which will tJe solved in its own good time. Many people go so far as to ignore them in toto^ as they do every family obligation. We will talk about children a little
 lat|:r on; for the present, let us discuss * the wearing of the
 horns.’ I must own that that is my fancy topic. This vulgar and coarse expression, circulated by Pooshkin, will have no place in the dictionaries of the future! * What in fact is meant oy*‘wearing the horns’? Vain bogie! On the contrary, dear friend, in free marriages such a contingency will not exist.
 The condition of cuckoldom is the natural consequence and, wo mayesay, the antidote to legal wedlock, a protest^ agaisist an indissoluble bond. From this point of view there is nuLhtng iiumiliating about it, and if 1 ever- avaunt the thought!— were to contract a legal union, I should be delighted to wear
@@ -7094,59 +7579,85 @@ CRIME AND PUNISHMENT.
 3“
 
 recognized and oi)en thing, it would be in free unions—^thc fact would no longer exist,•its very meaning wodld die out.
-Your partner would, on the contrary, prove to you that, she esteems you, since she would think you incapable of interfering with her happiness, and much too enlightened to be likely to take vengeance on a rival, ill truth, 1 sometimes think if I were wedded (freely or legally, that matters not), and my spouse were to be backward in finding a particular friend, that I would procure her one myself. ‘ My dear,* I would say, ‘ 1 love you, but 1 wish above all things that you should esteem me 1 ' Am I right ? **
+Your partner would, on the contrary, prove to you that, she esteems you, since she would think you incapable of interfering with her happiness, and much too enlightened to be likely to take vengeance on a rival, ill truth, 1 sometimes think if I were wedded (freely or legally, that matters not), and my spouse were to be backward in finding a particular friend, that I would procure her one myself. ‘ My dear,* I would say, ‘ 1 love you, but 1 wish above all things that you should esteem me 1 ' Am
+I right ? **
 
 These words scarcely brought a smile to Peter Petrovitch’s lips: his thoughts were elsewhere; he rubbed his hands with an anxious air. Andreas Semenovitch remembered later* on his friend's absence of mind
 
 CHAPTER 11 .
 
-It would be difficult to explain accurately how the idea of thfe insane banquet had taken root in Catherine Ivanovna’s dis¬ tracted brain. At all events, she spent, on tin* dinncr-fjuestion, the greater half of the sum she had received from RaskolnikofT for Marmel.idofT’s funeral. Perhaps Catherine Ivanovna believed that she »vas^ with a view of pleasing Mrs. Grundy, obliged thus to do honour to her late husb.xnd’s memory, in order to prove to ail the lodgers, and especially to Amailia Ivanovna, that the dead man “was as good as they were, if not a gloat deal belter.” Or perhaps she was a .slave to this pride ot the poor—who, under certain circumstances of life#such as a christening, wedding, or burial, are induced to .sacrifice their last penny with a view “of doing things qiiitr as decently as as others.” We are even permitted to suppose mat, at the very moment she saw herself reduced to the gre.itest misery, Catherine Ivanovilk wished to show to all these "[laupers,” not only that she “knew how to live, knd how to receive,” but that, as the daughter of a c donel, “brought up in a noble or, more accurately still, an aristocratic family,” people might see that she liad not been cut out to icrub the fioor with her own hands and to wash every night her brats* underlinen.
+It would be difficult to explain accurately how the idea of thfe insane banquet had taken root in Catherine Ivanovna’s dis¬ tracted brain. At all events, she spent, on tin* dinncr-fjuestion, the greater half of the sum she had received from RaskolnikofT for Marmel.idofT’s funeral. Perhaps Catherine Ivanovna believed that she »vas^ with a view of pleasing Mrs. Grundy, obliged thus to do honour to her late husb.xnd’s memory, in order to prove to ail the lodgers, and especially to Amailia
+Ivanovna, that the dead man “was as good as they were, if not a gloat deal belter.” Or perhaps she was a .slave to this pride ot the poor—who, under certain circumstances of life#such as a christening, wedding, or burial, are induced to .sacrifice their last penny with a view “of doing things qiiitr as decently as as others.” We are even permitted to suppose mat, at the very moment she saw herself reduced to the gre.itest misery,
+Catherine Ivanovilk wished to show to all these "[laupers,” not only that she “knew how to live, knd how to receive,” but that, as the daughter of a c donel, “brought up in a noble or, more accurately still, an aristocratic family,” people might see that she liad not been cut out to icrub the fioor with her own hands and to wash every night her brats* underlinen.
 
 The bottles of wine were neither very numerous nor of very
 
 ,}ia CRIME AND PUNISHMENT.
 
 varied brands, and the Madeira was conspicuous by its absence.
-Peter Petrovitch had much exaggerated things. At all events, wine and brandy, rum and liqueurs, all of very inferior quality, but plentiful in quantity, had been procured. The fare, which had been prepared in Amalia Ivanovna’s own kitchen, com¬ prised, in addition to the kaulia^ three or four varied dishes, and so forth. Two samovars were, in addition, kept ready for those of the guest*? who were anxious to take tea and punch after dinner. Catnerine Ivanovna herself purchased what was wanted with the assistance of one of the lodgers, a starving Pole who lived—Heaven only knows howl—with Madame I.ippevechzel. This poor wretch had from the very first moment placed himself at the widow’s disposal, and for sixatid-thirty hours ran here and there on errands, and quickly, with a zeal which he took care to make the most of on every possibiij occasion. At every moment, for the least trifle he would hun^ up, with the utmost fussiness, to ask for instruc¬ tions Irom “/«««« MarnK ladofT.” After having declared that, without the civility of “this serviceable and magnanimous man,” she really did not know what would have become of her, <iJ;ciherine Ivanovna finished by discovering that her factotum was absolutely useless. It was one of her ways to gel suaightway infauated with the first best-comer; she would view such a person under the most favourable light, and would give him credit for a thousand qualities, which only existed in her own imaginatinn, hut in which, however, she placed implicit faith.
+Peter Petrovitch had much exaggerated things. At all events, wine and brandy, rum and liqueurs, all of very inferior quality, but plentiful in quantity, had been procured. The fare, which had been prepared in Amalia Ivanovna’s own kitchen, com¬ prised, in addition to the kaulia^ three or four varied dishes, and so forth. Two samovars were, in addition, kept ready for those of the guest*? who were anxious to take tea and punch after dinner. Catnerine Ivanovna herself purchased what was wanted with the assistance of one of the lodgers, a starving
+Pole who lived—Heaven only knows howl—with Madame
+I.ippevechzel. This poor wretch had from the very first moment placed himself at the widow’s disposal, and for sixatid-thirty hours ran here and there on errands, and quickly, with a zeal which he took care to make the most of on every possibiij occasion. At every moment, for the least trifle he would hun^ up, with the utmost fussiness, to ask for instruc¬ tions Irom “/«««« MarnK ladofT.” After having declared that, without the civility of “this serviceable and magnanimous man,” she really did not know what would have become of her, <iJ;ciherine Ivanovna finished by discovering that her factotum was absolutely useless. It was one of her ways to gel suaightway infauated with the first best-comer; she would view such a person under the most favourable light, and would give him credit for a thousand qualities, which only existed in her own imaginatinn, hut in which, however, she placed implicit faith.
 But, all of a sudden, disillusion would follow upon enthusiasm, ai^d ;>he would, with many an uncalled-for remark, drop the very person she had overwhelmed a few hours prcviou^l) with excessive prai.se.
 
-Amatia Ivanovna, likew'isc, assumed sudden importance in C'alhcrine’s eyes, and grew considerably in her esteem, perhaps from the sole reason that the landlady had used every care in catering for the feast, for it was she wno took upon herself to lay the table, to provide thd plates and dishes, linen and.^o on, and to cook the provisions. On starting •for the cemetery, Catherine Ivanovna entrusted her authority to the latter—and Madame I.ippevechzel showed herself worthy of such confi¬ dence, The dinner-thingsPwere even laid in somewhat superior fashion. The plates and dishes^ glassware, cups, forks, and knives, borrowed from different lodgers, did certainly, by strange disparities, betray their varied sources, but, in spite of
+Amatia Ivanovna, likew'isc, assumed sudden importance in
+C'alhcrine’s eyes, and grew considerably in her esteem, perhaps from the sole reason that the landlady had used every care in catering for the feast, for it was she wno took upon herself to lay the table, to provide thd plates and dishes, linen and.^o on, and to cook the provisions. On starting •for the cemetery,
+Catherine Ivanovna entrusted her authority to the latter—and
+Madame I.ippevechzel showed herself worthy of such confi¬ dence, The dinner-thingsPwere even laid in somewhat superior fashion. The plates and dishes^ glassware, cups, forks, and knives, borrowed from different lodgers, did certainly, by strange disparities, betray their varied sources, but, in spite of
 
 CRIME AND PUNISHMENT. 315
 
-all this, everything was in itsjright place. When the n.ourners returned to the deceased’s house, an expression of triumph could be read on Amalia Ivanovna’s face. Proud of having BO well executed her functions, the landlady strutted about in her new roourning-gown, having, at the same time, retiimmed her cap. This pride, althougn a perfectly legitimate one,*did not seem to ple.ise Catherine Ivanovna. “ As if it would have been impossible to lay the dinner-things without Amai'.a Ivanovna!” The cap, with its new riblx^n, also seemed 10 displease her. “ Ix) and behold that silly German woman with all her fuss I She (the landlady) has been high-minded enough to come and help her poor lodgers. High-rninde;d, to be sure!
-Just fancy that 1 At Catherine Ivanovna’s home—her father w'a.s a colonel, you mus't know—theie used to be .soinctiTnos many as forty people at dinner, and such a person as Amalia Ivanovna, or, rather, Ludwigovna, would not even have been admitted to the servants’ hall.” Catherine did got want to give way to her feelings there and then, but she promised herself tliat she would put this bold creature t>ack in her right place that very day.
+all this, everything was in itsjright place. When the n.ourners returned to the deceased’s house, an expression of triumph could be read on Amalia Ivanovna’s face. Proud of having
+BO well executed her functions, the landlady strutted about in her new roourning-gown, having, at the same time, retiimmed her cap. This pride, althougn a perfectly legitimate one,*did not seem to ple.ise Catherine Ivanovna. “ As if it would have been impossible to lay the dinner-things without Amai'.a
+Ivanovna!” The cap, with its new riblx^n, also seemed 10 displease her. “ Ix) and behold that silly German woman with all her fuss I She (the landlady) has been high-minded enough to come and help her poor lodgers. High-rninde;d, to be sure!
+Just fancy that 1 At Catherine Ivanovna’s home—her father w'a.s a colonel, you mus't know—theie used to be .soinctiTnos many as forty people at dinner, and such a person as Amalia
+Ivanovna, or, rather, Ludwigovna, would not even have been admitted to the servants’ hall.” Catherine did got want to give way to her feelings there and then, but she promised herself tliat she would put this bold creature t>ack in her right place that very day.
 
-Another circumstance likewise contributed to irritate the widow. With the exception of the l*ole, wlio followed the coffin to the cemetery, scarcely a single one of the lodgers invited had done so. But, to make up for all this, wheg it was time to sit down at table, the scrubbiest and least desirable of them bustled in. ^Some of them even appeared in guisii more than unstudied. The better ones seemed to have given each other the cue to stay away, beginning with Peter I*etrovitch Looshin, the most gentlemanlikeamongst them. Catherine Ivanovna, however, had said no end of flattering things of him to everybody the evening before—that is, to Mndant^ Lipfwivechzel, to Poletchka, to Sonia, as well as to the Pole, ilc was, she assured them, a must noble and magnanimous man, who was, at the same time, immensely rich, with grand relatives, and, according to what sire said, h6 had been her first husband's particular friend,"had formerly visited at her father’s; indeed, he had promised to use all his iAfluence to procure her a snug pension. It may be observed, by the way, that, when Catherine Ivanovna extolled the wealth and* connections of any one of her acquaintances, she always did so without any personal kind of reason, and that only in order to augment the prestige of the person in question.
+Another circumstance likewise contributed to irritate the widow. With the exception of the l*ole, wlio followed the coffin to the cemetery, scarcely a single one of the lodgers invited had done so. But, to make up for all this, wheg it was time to sit down at table, the scrubbiest and least desirable of them bustled in. ^Some of them even appeared in guisii more than unstudied. The better ones seemed to have given each other the cue to stay away, beginning with Peter I*etrovitch Looshin, the most gentlemanlikeamongst them. Catherine
+Ivanovna, however, had said no end of flattering things of him to everybody the evening before—that is, to Mndant^ Lipfwivechzel, to Poletchka, to Sonia, as well as to the Pole, ilc was, she assured them, a must noble and magnanimous man, who was, at the same time, immensely rich, with grand relatives, and, according to what sire said, h6 had been her first husband's particular friend,"had formerly visited at her father’s; indeed, he had promised to use all his iAfluence to procure her a snug pension. It may be observed, by the way, that, when Catherine
+Ivanovna extolled the wealth and* connections of any one of her acquaintances, she always did so without any personal kind of reason, and that only in order to augment the prestige of the person in question.
 
 3*4
 
 CRIME AND PUNISHMENT.
 
-Next to Looshin, and probably “to ape him,” that “fellow” LebeziatnikofT, also failed to put in an appearance. What did the man really think of himself? Catherine Ivanovna had been very considerate, to say the least of it, to invite him, and this she had only done because Peter Petrovitch and he lived togAher; if civility was shown* to one of the two, it was, of course, necessary to do the same to the other. The absence likewise of a lady of fashion and of her daughter, who was “ withering on the stalk,” was commented on. These two jiersons had only lived about a fortnight at Madame Lippevechzel’sj they had, however, more than once complained of the noises made in the Marmeladoff’s room, especially when the deceased used to come home intoxicated. As may readily be thought, the landlady had not been* slow in bringing these complaints to Catlierine Ivanovna’s ears, and, in the course of one of her inces^ant disputes w'ilh her lodger, Amalia Ivanovna threatened ^o turn ail the MarmeladofTs out of doors, con¬ sidering, she shouted, “ that they disturbed the repose of distinguished persons in whose boots they were not fit to stand.” Under present circum.stances, Catheiine Ivanovna hed been very p.i?ti< ular to invite these two ladies “in who'^o boots she was not fit to stand,” all the more so as, whenever they met on the stairs, the distinguished lady, turned her back on her disdainlully. 'I’his was a way of showing the minx how superior Catherine Ivanovna was to her in feeling—she, who could forget unhatuKsome behaviour; besides, the lady and her daugliter would have had an opportunity of convincing themselves, dining the course of the meal, that she had not been born to tiie position in which circumstances had placed her. She was fully resolved to make this clear to them at table, ta let them know that her papa l‘ad perf^rme'^ the functions of a governor, and that, consequently, there was no occasion to turn their heads away on meeting her,, A corpulent lieutenant-colonel (he was in reality only a half pay staff captain) also failed to put in appearance. He, however, had an e^use, the gout having pinned him to his easy-chair Since the previous day. ’’
+Next to Looshin, and probably “to ape him,” that “fellow”
+LebeziatnikofT, also failed to put in an appearance. What did the man really think of himself? Catherine Ivanovna had been very considerate, to say the least of it, to invite him, and this she had only done because Peter Petrovitch and he lived togAher; if civility was shown* to one of the two, it was, of course, necessary to do the same to the other. The absence likewise of a lady of fashion and of her daughter, who was
+“ withering on the stalk,” was commented on. These two jiersons had only lived about a fortnight at Madame Lippevechzel’sj they had, however, more than once complained of the noises made in the Marmeladoff’s room, especially when the deceased used to come home intoxicated. As may readily be thought, the landlady had not been* slow in bringing these complaints to Catlierine Ivanovna’s ears, and, in the course of one of her inces^ant disputes w'ilh her lodger, Amalia Ivanovna threatened ^o turn ail the MarmeladofTs out of doors, con¬ sidering, she shouted, “ that they disturbed the repose of distinguished persons in whose boots they were not fit to stand.” Under present circum.stances, Catheiine Ivanovna hed been very p.i?ti< ular to invite these two ladies “in who'^o boots she was not fit to stand,” all the more so as, whenever they met on the stairs, the distinguished lady, turned her back on her disdainlully. 'I’his was a way of showing the minx how superior Catherine Ivanovna was to her in feeling—she, who could forget unhatuKsome behaviour; besides, the lady and her daugliter would have had an opportunity of convincing themselves, dining the course of the meal, that she had not been born to tiie position in which circumstances had placed her. She was fully resolved to make this clear to them at table, ta let them know that her papa l‘ad perf^rme'^ the functions of a governor, and that, consequently, there was no occasion to turn their heads away on meeting her,, A corpulent lieutenant-colonel (he was in reality only a half pay staff captain) also failed to put in appearance. He, however, had an e^use, the gout having pinned him to his easy-chair Since the previous day. ’’
 
 To make amends, however, for all this, there first appeared— leaving the Pule out, of course—an ugly, pimply Government clerk, got up in a greasy dress coat, unsavoury as to his person, and as silent as a fish. Then an ex-post office official, a little deaf and nearly blind old man, whose rent somebody paid at
 
 CRIME AND PUNISHMENT. 315
 
 Amalia Ivanovna’s since time immemorial. These two indi* viduais were followed by a lijKutcnant on half pay, pr, to speak more correctly, a retired sutler, who, being the worse for drink, made his entry laughing most indecently at the top of his voice, and, “ just fancy! " without his waistcoat! One of the guests sat down abruptly withtiut even bowing to his hostess.
-Another one, for the want of suitable clothing, appeared in his dressing-gc'wn. This was, however, too much of a good thing, und this tree-and'Casy gentleman was turned out by Amalia Ivanovna, aided by the Pole. The latter had introduced two of his fellow-countrymen w^ho had never lodged at Madame Lippevecbzel's, and whom no one in the place knew. All this caused Catherine Ivanovna keen dissatisfaction. It certainly was worth while to make so many preparations for suchagjing.
+Another one, for the want of suitable clothing, appeared in his dressing-gc'wn. This was, however, too much of a good thing, und this tree-and'Casy gentleman was turned out by Amalia
+Ivanovna, aided by the Pole. The latter had introduced two of his fellow-countrymen w^ho had never lodged at Madame
+Lippevecbzel's, and whom no one in the place knew. All this caused Catherine Ivanovna keen dissatisfaction. It certainly was worth while to make so many preparations for suchagjing.
 Fearing lest the table, which took up the whole breadth of the room, might be too small, care had been taken to provide the children’s dinner on a travelling-trunk standing in a corner:
-Poletchka, as being the eldest, had to attend to the two vounger ones, to see that they ale properly and made right use (){ their handkerchiefs. Under these conditions, Catherine Ivanovna could not help receiving her guests with aimq^t insolent haughtiness. Holding, goodness only knows wh>, Amalia Ivanovna responsible for the absence of the principal guests, she alt at once assumed so rude a tone towards her landlady that the latter remarked it in u moment, and was greatly ruffled in consequence. 'I'hus the feast commenced under unfavourable aiApices. At last, every one sat down.
+Poletchka, as being the eldest, had to attend to the two vounger ones, to see that they ale properly and made right use
+(){ their handkerchiefs. Under these conditions, Catherine
+Ivanovna could not help receiving her guests with aimq^t insolent haughtiness. Holding, goodness only knows wh>,
+Amalia Ivanovna responsible for the absence of the principal guests, she alt at once assumed so rude a tone towards her landlady that the latter remarked it in u moment, and was greatly ruffled in consequence. 'I'hus the feast commenced under unfavourable aiApices. At last, every one sat down.
 
-RaskolnikofT appeared almost immediately after his return from the cemetery. Catherine Ivanovna wms enchanted* to See him—histly, because, of all the persons present, he was the only cultured man (she introduced him to the ron^any as being likefly, within a year or two, to occupy a chair at the University of St. rctersburg); next, breausc he apologized respectfully for not having been able, in spite of hts utmost desire, to be present at the obsequies. She did her best to induce him to siton her left, Amalia Ivanovna having taken a seat on her right, and then in an undertone she commenced with the young man such a conversation as her duties of hostess admitted of. On the othes hand, the malady she was subjected to had assumed^ for the last few days a more alarming character than ever, and the cough w'hich racked her breast ^en prevented her ifrom finishing a 8en{ence; never
+RaskolnikofT appeared almost immediately after his return from the cemetery. Catherine Ivanovna wms enchanted* to
+See him—histly, because, of all the persons present, he was the only cultured man (she introduced him to the ron^any as being likefly, within a year or two, to occupy a chair at the
+University of St. rctersburg); next, breausc he apologized respectfully for not having been able, in spite of hts utmost desire, to be present at the obsequies. She did her best to induce him to siton her left, Amalia Ivanovna having taken a seat on her right, and then in an undertone she commenced with the young man such a conversation as her duties of hostess admitted of. On the othes hand, the malady she was subjected to had assumed^ for the last few days a more alarming character than ever, and the cough w'hich racked her breast ^en prevented her ifrom finishing a 8en{ence; never
 
 3x6 CRIME AND PUNISHMENT.
 
 theleiis, she was delighted to have some one to whom she could confi.de the indignation i^e experienced face to face with this heterogeneous gathering. At first her anger was manifested by jeering remarks made at the expense of the guests, and especially of the landlady herself.
 
 ‘Mt is all the fault of that ithotic woman ! You know very well whom I am talking about." And Catherine, with a movement of the head, pointed to the landlady. Look at her! ’’ she exclaimed, “ she is opening her eyes as wide as she can, she guesses that we are talking about her, but can’t make out what we are saying, that’s why she is making such goggle* eyes. Oh i the laughing-stock 1 Ha ! ha! hah ! Hi! hi! hi!
-And what docs she pretend to prove with her bonnet ? Hi 1 hi Iv! She wants to make everybody believe that she is honouring me awfully by sitting down ai my table! I had retpiested her to invite a few good people, and, in preference, those who had known my hu.sband. Just look at the collection of vulgar fellows and scrubs she has scraped together for me I Look at that animal!—he has not even washed himself, dis¬ gusting beast! And as for ihc)se unhappy Poles—Ha! ha!
+And what docs she pretend to prove with her bonnet ? Hi 1 hi Iv! She wants to make everybody believe that she is honouring me awfully by sitting down ai my table! I had retpiested her to invite a few good people, and, in preference, those who had known my hu.sband. Just look at the collection of vulgar fellows and scrubs she has scraped together for me I
+Look at that animal!—he has not even washed himself, dis¬ gusting beast! And as for ihc)se unhappy Poles—Ha! ha!
 I^obody about heie seems to kno^ them. 'I'liis is the first that I sc‘‘ of them. Why, I would wish to know, have they come at all? They are like so many strings of onions, one
 
 neck to the otlicr. I say, you-! ’’ she called out to one of
 
-ththn. “Help yourself! Don’t forgot the beerl Or w'ould you prefer brandy? Look, he has got up, he is making bit* I'ow! 1 suppose they are some poor devils, people hard-up 1 All is one to thorn, provided they can eat I One thing in their iavour is tliat tlioy dori’t make any noise, only—only I am so airaid lor my landlady's plate 1 Amalia Ivanovna!”—she went on almost aloud, addre.ssing Madame Ltppevechzel—“if your spoons should by chance get stolen, I must warti you that I am not answerable fiir them 1 ”
+ththn. “Help yourself! Don’t forgot the beerl Or w'ould you prefer brandy? Look, he has got up, he is making bit*
+I'ow! 1 suppose they are some poor devils, people hard-up 1
+All is one to thorn, provided they can eat I One thing in their iavour is tliat tlioy dori’t make any noise, only—only I am so airaid lor my landlady's plate 1 Amalia Ivanovna!”—she went on almost aloud, addre.ssing Madame Ltppevechzel—“if your spoons should by chance get stolen, I must warti you that
+I am not answerable fiir them 1 ”
 
 Alter having thus satisfied her resentment, she once more
 tun^d towards Raskolntkcx'l and chuckled on, drawif|^ his
@@ -7166,7 +7677,8 @@ Sonia hastened tcf deliver Peter Pctrovitcl/s excuses to her stepmother, making 
 3i8 crime and punishment.
 
 For want of clothes, neither of the two ladies was in mourning. Sonia wore a dark cimiamon costume; the widow had put on a print-gown of sombre colour—the only one she possofised. Peter Petrovitch’s excuses were well received.
-After having listened with an affected air to Sonia’s account, Catherine Ivanovna assumed an«important tone of voice whilst inquiring after Peter Petrovitch’s health. Then, without con¬ cerning herself very greatly about the remaining guests who mi.:;ht hear her, she remarked to Raskolniko'i that so respect¬ able and esteemed a man as Peter Petrovitch would have been very much out of his clement in the midst of so singular a society; she therefore understood why he had not come, in spite of the former tics which united him to hei family.
+After having listened with an affected air to Sonia’s account,
+Catherine Ivanovna assumed an«important tone of voice whilst inquiring after Peter Petrovitch’s health. Then, without con¬ cerning herself very greatly about the remaining guests who mi.:;ht hear her, she remarked to Raskolniko'i that so respect¬ able and esteemed a man as Peter Petrovitch would have been very much out of his clement in the midst of so singular a society; she therefore understood why he had not come, in spite of the former tics which united him to hei family.
 
 “Thjjt is why, Rodion Romanovitch, 1 am so particularly ohligl'd to you for not having despised my hospitality, although ofi'ered under such conditions,” she added, almost aloud ; “be¬ sides, I am convinced that it was only your friendship for my poor husband which induced you to keep faith with me.” Then, once more, Catherine Ivanovna beg.in to make fun of her guests. Suddenly, addressing herself with particular solicitude to the deaf old gentleman, she called cut to him, to the other end of the table: “Would you like some more roast meat?
 Have you been helped to port wine?” Tl»e guest thus addressed made no reply, and it was long before he understood whaf they .a.skcd him, although his neighbours did their utmost to explain it to him. He, however, looked all round, with hi« mouth wide open, which added to tli^ general merriment.
@@ -7192,7 +7704,8 @@ Yes, he used to get 4 ns hair pulled—that happened more than once," bawled the
 “There are certain idiots who ought not only to have^their hair pulled, but to be sent about their business with the bit)om* stick. I am not now, however, alluding to the deceased,” retorted Catherine fvanovna vehemently. Her cheeks grew purple, her chest heaved more and more. Another moment and there was likely to be a scene. Many laughed, finding this droll. Some incited the sutler; they spoke to him in a whisper —in a word, they all vied with one nnollier as to*who should add fuePto the flame. *
 
 “Permit me to ask whom you are talking about? Whom do you mean?” inquired the ex-sutler with a threatening voice.
-“But no, it’s useless! It’s of* no import^^nce after all I A widow I Only a poor widow! I forgive her 1 Never mind '" And he tossed off another glasa of brandy.
+“But no, it’s useless! It’s of* no import^^nce after all I A widow I Only a poor widow! I forgive her 1 Never mind '"
+And he tossed off another glasa of brandy.
 
 Raskolnikoff listened in silence. He experienced a feeling of disgust. Out of consideratioii only, and in order not to dis¬ please Catherine Ivanovna, he tasted the viands with which she filled his plate at every moment. The young man kept his eyes fixed on Sonia, who, more and more anxious, followed
 
@@ -7201,14 +7714,19 @@ CKIME AND PUNISHMENT.
 320
 
 with anxiety the progress of Catherine’s exasperation. She anticipated iliat the dinner would come to an unpleasant end.
-Amongst other things, the latter knew that she was the principal cause which had prevented the two country ladies from being present on the occasion. She had heard from Amalia Ivanyvna’s own lips that, on« being invited, the insulted mother had asked “ how she could let her daughter sit down by the side of that youn^ lady^ Sonia fancied that her step¬ mother was already informed of the insult. Now, an insult to Sonia was, in Caliierine Ivanovna’s eyes, worse than an insult offered to herself, her children, or her father’s memory. It was a mortal outrage. Sonia concluded that Caliierine Ivanovna had, at present, but one thing at heart—namely, to prove to these artificial women that they were both of them, etc., etc.
-Just ut thi.^ moment a guest, seated at the other end of the tabic, sent down to Sonia a plate on which were deposited two hearts, pierced by a dart and made of bread crumbs. Catherine Ivanovna, gliwing with anger, forthw'ith declared, in a loud lone of voice, that the author of this joke was assuredly “ some drunken fool.”
+Amongst other things, the latter knew that she was the principal cause which had prevented the two country ladies from being present on the occasion. She had heard from Amalia
+Ivanyvna’s own lips that, on« being invited, the insulted mother had asked “ how she could let her daughter sit down by the side of that youn^ lady^ Sonia fancied that her step¬ mother was already informed of the insult. Now, an insult to
+Sonia was, in Caliierine Ivanovna’s eyes, worse than an insult offered to herself, her children, or her father’s memory. It was a mortal outrage. Sonia concluded that Caliierine Ivanovna had, at present, but one thing at heart—namely, to prove to these artificial women that they were both of them, etc., etc.
+Just ut thi.^ moment a guest, seated at the other end of the tabic, sent down to Sonia a plate on which were deposited two hearts, pierced by a dart and made of bread crumbs. Catherine
+Ivanovna, gliwing with anger, forthw'ith declared, in a loud lone of voice, that the author of this joke was assuredly “ some drunken fool.”
 
 Upon this she announced her intension of retiring, as soon
 
 as she obtained her pension, to 'I'-, her native town, where
 
-;hc would start an educational establishment for the use of youn^ ladies of rank. All at once she produced the honorary certificate’’ of which the late Marmeladoff had spoken to Raskolnikoff at their meeting in the tavern. Under existing circumstance s this document proved Catherine’s right to open a boarding school; she had, however, above all provided her¬ self with it wMth the object of confusing the two “ finicals,” sup¬ posing tlicm to have accepted her invitation ; she would have demonstrated to them, by means of conclusive evidence, that “the daughter of a colonel, the descendant of a noblb, if not aristocrat lamily, was rather above adventures es, whose number Ivid become so large nowadays.” The document had soon made the round of the table, the drunken guests passing i^'^rom h.ind to hand without oppo.sition on Catherine’s part, for this certificate designated her in full the daughter of a Court coun¬ cillor, which authorized her in part, if not wholly, to call her¬ self a colonel s daughter.
+;hc would start an educational establishment for the use of youn^ ladies of rank. All at once she produced the honorary certificate’’ of which the late Marmeladoff had spoken to
+Raskolnikoff at their meeting in the tavern. Under existing circumstance s this document proved Catherine’s right to open a boarding school; she had, however, above all provided her¬ self with it wMth the object of confusing the two “ finicals,” sup¬ posing tlicm to have accepted her invitation ; she would have demonstrated to them, by means of conclusive evidence, that
+“the daughter of a colonel, the descendant of a noblb, if not aristocrat lamily, was rather above adventures es, whose number Ivid become so large nowadays.” The document had soon made the round of the table, the drunken guests passing i^'^rom h.ind to hand without oppo.sition on Catherine’s part, for this certificate designated her in full the daughter of a Court coun¬ cillor, which authorized her in part, if not wholly, to call her¬ self a colonel s daughter.
 
 Then the widow enlarged on the charms of the happy and
 
@@ -7225,7 +7743,8 @@ Mangot, who had once ujjJon a time taught hei; French; he would not hesitate to 
 
 she announced her intention of taking Sonia with her to T-,
 
-and entrusting her with the gbnoral management of her*cstahiishment. At these words, somebody burst out laughing at the other end of the table. Catherine Ivanovna prctcnde<l to have heard nothing; but, raising her voice, declared that Sonia Semenovna possessed every necessary quality to assist her in her enterprise. After having extolled the girl’s genth-ness, patience, unselfishness, mental capacity, and nobility of character, she gently tapped her cheek and twice kis^^od her effusively.
+and entrusting her with the gbnoral management of her*cstahiishment. At these words, somebody burst out laughing at the other end of the table. Catherine Ivanovna prctcnde<l to have heard nothing; but, raising her voice, declared that Sonia
+Semenovna possessed every necessary quality to assist her in her enterprise. After having extolled the girl’s genth-ness, patience, unselfishness, mental capacity, and nobility of character, she gently tapped her cheek and twice kis^^od her effusively.
 Sonia blushed, and suddenly Catherine Ivanovna bvist into tears.
 
 “ My nerves are greatly agitated,” said she, by way o£ ajx'logy, ‘‘and I am so tired that 1 can do no more; therefore,* as you h.ive all done, we w'ill take tea.” •
@@ -7233,14 +7752,17 @@ Sonia blushed, and suddenly Catherine Ivanovna bvist into tears.
 Amalia Ivanovna, greatly vexed because she had not hetm able to squeeze a single word in during the preceding con¬
 versation, t hose this op|1ortunity to make another attempt, ^nd,
 with much tact observed to the future schoolmistress that she should pay the utmost attention to her pupils' linen, and that, above all, she should prevent their reading novels in bed.
-Fatigue an<l irritation had rendered Catherine Ivanovnli not over-patient; hence she took this wise counsel in very bad part, and, to belicve*her, the landlady knew nothing of what she was talking aliout. In a seminary for young ladies of rank, the care of the linen belonged to the housekeepef and not to the manageress; as for her remark in connection with the reading of novels, it was simply uncalled for. • In a word, Amalia Ivanovna was reque.sted to hold her tongue. Instead of complying, however, with this request, the latter retorted sharply that she had only spoken ‘ with reason” —that her intentions were always of the best, and that for a long time Catherine IvaiHivna had not paid her a single penny. “You • are not telling the truth when talking of your good intentions," retorted the visitor; “ as late as yesterday, when the deceased was laid out on the table, you cavU'' ^nd abused me about the rent.” Thereupon the landlady observed with some show of logic, that '*she had invited those ladies, but that they had , failed to come, because they were people^ of rank, and
+Fatigue an<l irritation had rendered Catherine Ivanovnli not over-patient; hence she took this wise counsel in very bad part, and, to belicve*her, the landlady knew nothing of what she was talking aliout. In a seminary for young ladies of rank, the care of the linen belonged to the housekeepef and not to the manageress; as for her remark in connection with the reading of novels, it was simply uncalled for. • In a word, Amalia Ivanovna was reque.sted to hold her tongue. Instead of complying, however, with this request, the latter retorted sharply that she had only spoken ‘ with reason” —that her intentions were always of the best, and that for a long time
+Catherine IvaiHivna had not paid her a single penny. “You • are not telling the truth when talking of your good intentions," retorted the visitor; “ as late as yesterday, when the deceased was laid out on the table, you cavU'' ^nd abused me about the rent.” Thereupon the landlady observed with some show of logic, that '*she had invited those ladies, but that they had , failed to come, because they were people^ of rank, and
 
 CRIME AND PUNISHMENT.
 
 could not think of visiting any lady who was not so.” Upon which, her opponent replied that 'a kitchenmaid had not the capacities requisite for sitting in judgment on real nobility.
 
-Aiv.alia Ivanovna, stung to the quick, retorted that “her vater was a most important man in Berlin, and was in the habit of walking about with his hands in his pockets, and always going ‘Puff, putfl*” And, in order to give a more precise notion of her vater^ Madame Lippevechzel rose, thrust her hands in her pockets, and, puffing out her cheeks, began to imitate the noise of a blacksmith's bellows. At this there was general merriment amongst the various lodgers, who, in the hope of a battle royal between the two women, did their utmost to excite Amalia Ivanovna. Catherine Ivanovna, losing ijii control over herself, declared in a loud voice that Aniana Ivanovna had never had a vater^ th.'it she was nothing more nor less than a Finn from St Petersburg, and must have ' been, once upon a time, a cook, or perhaps even something worse, 'riieri came a furious repartee from Amalia Ivanovna.
-It was* Catherine Ivanovna herself, more likely, who had never had a vattr. As for her, her own vaier was a Berliner, who was in the habit of wearing long frock-coats, and was always going “Puff, puflT! ” Catherine Ivanovna answered con¬ temptuously that her birth was known to every one, and that some honorary certificate, in printed characters, stated her to bo a toloncrs daughter, whilst Amalia Ivanovna (even assum¬ ing her ever to have had a father at aii) could, probably, only trace her origin to some Finnish milkmah ; but, more likely, she had never had a father at all, considering that no one knew for dertain what lier real patronymic was, whether her name was Amalia Ivanovna or Amalia Ludwigovna. The landlady, beside herself, exclaimed, striking the table with her fist, tnat she was ad Ivanovna, and not a Ludwigovna ; that hdlr vaJer^s name was Johann, and that he was a bailiff, which Catherine Ivanovna’s father had never been. Upon this the widow rose, and in a calm tone of voice, which the pallor of her faci% and the agitation of her bosom belied, shouted:
+Aiv.alia Ivanovna, stung to the quick, retorted that “her vater was a most important man in Berlin, and was in the habit of walking about with his hands in his pockets, and always going ‘Puff, putfl*” And, in order to give a more precise notion of her vater^ Madame Lippevechzel rose, thrust her hands in her pockets, and, puffing out her cheeks, began to imitate the noise of a blacksmith's bellows. At this there was general merriment amongst the various lodgers, who, in the hope of a battle royal between the two women, did their utmost to excite Amalia Ivanovna. Catherine Ivanovna, losing ijii control over herself, declared in a loud voice that Aniana Ivanovna had never had a vater^ th.'it she was nothing more nor less than a Finn from St Petersburg, and must have
+' been, once upon a time, a cook, or perhaps even something worse, 'riieri came a furious repartee from Amalia Ivanovna.
+It was* Catherine Ivanovna herself, more likely, who had never had a vattr. As for her, her own vaier was a Berliner, who was in the habit of wearing long frock-coats, and was always going “Puff, puflT! ” Catherine Ivanovna answered con¬ temptuously that her birth was known to every one, and that some honorary certificate, in printed characters, stated her to bo a toloncrs daughter, whilst Amalia Ivanovna (even assum¬ ing her ever to have had a father at aii) could, probably, only trace her origin to some Finnish milkmah ; but, more likely, she had never had a father at all, considering that no one knew for dertain what lier real patronymic was, whether her name was Amalia Ivanovna or Amalia Ludwigovna. The landlady, beside herself, exclaimed, striking the table with her fist, tnat she was ad Ivanovna, and not a Ludwigovna ; that hdlr vaJer^s name was Johann, and that he was a bailiff, which Catherine
+Ivanovna’s father had never been. Upon this the widow rose, and in a calm tone of voice, which the pallor of her faci% and the agitation of her bosom belied, shouted:
 
 “ If you again dare to place your miserable vater on a level with my papa, I will pull your cap off, and trample it under foot.”
 
@@ -7248,7 +7770,8 @@ Amalia Ivanovna now began to run about the room ex¬ claiming at the top of her 
 
 CRIME AND PUNISHMENT 323
 
-then she hastened to take the plate inmi the dinner-table, i'here now ensued an indescribable confusion and hubbub, the children commenced tb weep, Sonia rushed to her step¬ mother to prevent her giving way to violence, but Amalia Ivanovna having suddenly made an allusion to the yellow ticket, Catherine Ivanovna pushed the girl on one sid]p and marched straight up to her landlady prepared to execute her threat. At this moment the door was opened. Peter Petrovitch suddenly appeared on the threshold. He cast a severe look on the united company. Catherine Ivanovna ran towaids him.
+then she hastened to take the plate inmi the dinner-table, i'here now ensued an indescribable confusion and hubbub, the children commenced tb weep, Sonia rushed to her step¬ mother to prevent her giving way to violence, but Amalia
+Ivanovna having suddenly made an allusion to the yellow ticket, Catherine Ivanovna pushed the girl on one sid]p and marched straight up to her landlady prepared to execute her threat. At this moment the door was opened. Peter Petrovitch suddenly appeared on the threshold. He cast a severe look on the united company. Catherine Ivanovna ran towaids him.
 
 CHAPTER HI.
 
@@ -7257,7 +7780,9 @@ IC's shameful! 1 shall complain to the Covernor-General him¬
 
 self. She will he held responsible. Come, in memory of the hospitality you have leceived at my father’s house, to the Help of these poor orphans ! ”
 
-“Permit me, madam, permit me, 1 beg,” answered Peter Petrovitch, making a movement to put her aside, “ I never had the honour, as you know very well yourself, of your papa’s acquaintance. Excuse me, madam !”—(here some one began to laugh aloud)—‘'and 1 do not intend to take part in your continual squabbles with Amalia Ivanovna. 1 am here Cor a matter which is j>ersonal to myself. 1 am anxious to have an immediate explanation with your step daughter, Sophia Ivanovilk. That i.s her name, 1 believe? Allow*me, there¬ fore, to come in.” And, leaving Catherine Ivanovna to her¬ self, Peter Petiovitch went to Sonia’s part of the room.
+“Permit me, madam, permit me, 1 beg,” answered Peter
+Petrovitch, making a movement to put her aside, “ I never had the honour, as you know very well yourself, of your papa’s acquaintance. Excuse me, madam !”—(here some one began to laugh aloud)—‘'and 1 do not intend to take part in your continual squabbles with Amalia Ivanovna. 1 am here Cor a matter which is j>ersonal to myself. 1 am anxious to have an immediate explanation with your step daughter, Sophia
+Ivanovilk. That i.s her name, 1 believe? Allow*me, there¬ fore, to come in.” And, leaving Catherine Ivanovna to her¬ self, Peter Petiovitch went to Sonia’s part of the room.
 
 Catherine Ivanovna remainetj^ as if glued to her place, she could not understand Peter Petrovitch’s denial a>i to ever having been her father’s guest, T'his hospitality, which only existed in her imagination, had been to her a species of dogma.
 What struck her, likewise, was Looshin’s haughty, and even threatening, tone of voice. Silence was, however, somewhat restored at his appearance. The careful dress of the man of law jarred extremely with the untidiness of Madame Leppe-
@@ -7269,11 +7794,15 @@ CRIME AND PUNISHMENT.
 vcchzel’s lodgers, each of whom felt sure that a motive of ex¬ ceptional gravity could alone account for the latter's presence in such a gathering; hence all exacted some unusual result.
 Raskplnikoff, wiio happened to be by Sonia’s side, made way to allow Peter Petrovitch to pass; the latter did not seem to obsei^ye the young man. Lebeaiatnikoff appeared a moment after in his turn, l)ut, instead of entering the room, he remained in the doorway, listening inquisitively, without succeeding in undersUindiivi what was the matter.
 
-'• Excuse my troubling your company, but I am compelled to do so for a sulliciently weighty reason,” commenced I’eter Petrovitch, without addressing any one in particular. “ Indeed, I am delighted at having the opportunity of coming to an ex¬ planation in such a large assembly. Amalia Ivanovna, I must ask you most humbly, in your capacity as landlady, to listen to the conversation 1 purpose holding with Sophia Ivanovna.”
+'• Excuse my troubling your company, but I am compelled to do so for a sulliciently weighty reason,” commenced I’eter
+Petrovitch, without addressing any one in particular. “ Indeed, I am delighted at having the opportunity of coming to an ex¬ planation in such a large assembly. Amalia Ivanovna, I must ask you most humbly, in your capacity as landlady, to listen to the conversation 1 purpose holding with Sophia Ivanovna.”
 
-■ Then, turning towards the surprised and already frightened gill, he addAJ: “Sophia Ivanovna, 1 discovered, immediately after your visit, the loss of a hundred-rouble note on the National bank, which had been lying on a table in my friend Andreas Semenovitch Lebeziatnikoffs room. If you should haj^pen to know what has become of this note, and will tell me so, I give you, in the presence of everybody liere, my word of honour that the matter shall go no further. Otherwise, I shall be compelled to have recourse to very serious measures, and then—you will only have yourself to blame.”
+■ Then, turning towards the surprised and already frightened gill, he addAJ: “Sophia Ivanovna, 1 discovered, immediately after your visit, the loss of a hundred-rouble note on the
+National bank, which had been lying on a table in my friend
+Andreas Semenovitch Lebeziatnikoffs room. If you should haj^pen to know what has become of this note, and will tell me so, I give you, in the presence of everybody liere, my word of honour that the matter shall go no further. Otherwise, I shall be compelled to have recourse to very serious measures, and then—you will only have yourself to blame.”
 
-A profound silence followed upon these words. Even the children left off crying. Sonia, pale as death, looked at Looshin without being able to answer. As yet she did not seem to have understood. A few seconds elapsed. “Well, what is your reply?" 'asked Peter Petrovitch, attentively watching riie girl. *
+A profound silence followed upon these words. Even the children left off crying. Sonia, pale as death, looked at
+Looshin without being able to answer. As yet she did not seem to have understood. A few seconds elapsed. “Well, what is your reply?" 'asked Peter Petrovitch, attentively watching riie girl. *
 
 “I do not know—I know nothing,” was the answer in a feeble tone of voice.
 
@@ -7294,11 +7823,13 @@ Now, judge, how can I suspect Andreas Semenovitch ? The mere thought of such a t
 relative; I make you a present of ten roubles for her benefit, and it is thys you reward me! See! that is not right! You must learn a lesson. Reflect, think; I urge you to do so as youi best friend, for that is your only course at this moment!
 If not, I shall be inflexible! Well, do you confess?”
 
-*'4 have taken nothing from you! ” murmured the frightened Sonia. “You gave me ten roubles, here they are, take them l)ack! ” The young girl pulled her handkerchief out of her pocket, undid a knot she had made in it, and produced a tenrouble note, which she handed to I.ooshin.
+*'4 have taken nothing from you! ” murmured the frightened
+Sonia. “You gave me ten roubles, here they are, take them l)ack! ” The young girl pulled her handkerchief out of her pocket, undid a knot she had made in it, and produced a tenrouble note, which she handed to I.ooshin.
 
 “You persist, then, in dcnyiiig having stolen the hundred roubles?” he asked, in a reproachful tone, without taking the note back.
 
-i^opta looked round the roon), and on the different faces saw nothing but a severe, angr)’, or jeering look. She looked at Raskolnikoff, who, standing upright against the wall with folded arms, had his ardent gaze fixed on her. “ Good heavens! ” she groaned.
+i^opta looked round the roon), and on the different faces saw nothing but a severe, angr)’, or jeering look. She looked at
+Raskolnikoff, who, standing upright against the wall with folded arms, had his ardent gaze fixed on her. “ Good heavens! ” she groaned.
 
 “Amalia Ivanovna, it will be necessary to communicate with the police; consequently, 1 n)ust most humbly ask you to get t^^e porter to come upstairs,” said Looshin in a gentle and even affectionate voice.
 
@@ -7308,7 +7839,8 @@ Goit der barmherzig/ I knew the creature was a thief 1 ” exclaimed Madame Lii�
 
 Everybody in the room was talking noisily. All the guests had beepme excited.
 
-“ What! ” cried Catherine Ivanovn.i, recovering all at once from her stupor, whilst darting w'ith a rapid movement toward.s T«ooshin. “What! accuse her of theft ? • She? Sonia? You coward! you coward! ” And then she went quickly ;%> to the girl, whom she strained closely in her bony arms. “ Sonia 1 how could you have accepted ten roubles from him ? Foolish child I Give them up I Give the money up immediately 1 Here!"
+“ What! ” cried Catherine Ivanovn.i, recovering all at once from her stupor, whilst darting w'ith a rapid movement toward.s T«ooshin. “What! accuse her of theft ? • She? Sonia? You coward! you coward! ” And then she went quickly ;%> to the girl, whom she strained closely in her bony arms. “ Sonia 1 how could you have accepted ten roubles from him ? Foolish child I Give them up I Give the money up immediately 1
+Here!"
 
 Catherine Ivanovna took the note fiom Sonia's hand, crumpled it l^etween her fingers, and threw it in Looshin’s face.
 The rolled-up paper hit Peter Petrovitch, and rebounded on
@@ -7323,14 +7855,17 @@ the floor. Amalia Ivanovna hastened to pick it up. The lawyer grew angry. *
 
 At this moment many persons came and stood in the door< way beside Lebeziatnikoff ; amongst them were the two ladies from the country.
 
-*' Madwoman, say you ? Is it me you treat as a madwoman, you idiot?" shouted Catherine Ivanovna. **You yourself are an idiot, a vile agent of some kind or other, a base man ! And to say that Sonia has taken his money ! Sonia a thief! Why, you idiot, she is more likely to give it you 1 ” And Catherine Ivanovna burst out in a nervous laughter. " Do you see that idiot?" she added, going from one lodger to another, and pointing Looshin out to them; all of a sudden she saw Ivanovna, and her anger knew no longer any bounds “Wfi.it! vou also, you cat I you also, you miserable German woman 1 you pretend to say that Sonia i.s a thief? Is it possyi^de ? Why, '^he has not left the room ; on leaving you, you rascal, she came straight here to sit down to table with us, everybody has seen that I She went and sat down by the side of Rodion
+*' Madwoman, say you ? Is it me you treat as a madwoman, you idiot?" shouted Catherine Ivanovna. **You yourself are an idiot, a vile agent of some kind or other, a base man ! And to say that Sonia has taken his money ! Sonia a thief! Why, you idiot, she is more likely to give it you 1 ” And Catherine
+Ivanovna burst out in a nervous laughter. " Do you see that idiot?" she added, going from one lodger to another, and pointing Looshin out to them; all of a sudden she saw
+Ivanovna, and her anger knew no longer any bounds “Wfi.it! vou also, you cat I you also, you miserable German woman 1 you pretend to say that Sonia i.s a thief? Is it possyi^de ? Why, '^he has not left the room ; on leaving you, you rascal, she came straight here to sit down to table with us, everybody has seen that I She went and sat down by the side of Rodion
 Romanovitch ! Turn hef pockets inside out I As she h|s
 been nowhere ei.'-i*, she must have got the money about her? .Search! search away! Only, if you don’t find anything, my man, you will be held answerable for your behaviour! 1 shall complain to the Emperor, to the merciful Czar; I shall go dnd throw inyscli at his feet this very day. 1 am an orphan, and 1 sh.ill gain admittance*. You think it will be refused? But you are wrong, I shall gain an audience. Because she is gentle you thought you would have nothing to fear, fou counted on her timidity, did you not? But, if she is timid, J, my man, am not afraid, and your calculation will “be upset!
 Search 1 therefore. Go on and search, but be qui^ about it!" And Catherine Ivanovna seized Ix)Osli''Ti by the arm, and dragged him towards Sonia.
 
 “1 am ready, I ask no l>etter—but be calm, madam, be calm 1" he stamnl^red. “I see clearly that you are not afraid!
 But it must be done at the polioe office; although, it is true, there are more than sufficient witnesses here. I am ready!
-Yet it is somewhat difficult for a man—considering her sex—if Amalia Ivanovna would lyndly assist. It is not like this, though, that such matters are settled."
+Yet it is somewhat difficult for a man—considering her sex—if
+Amalia Ivanovna would lyndly assist. It is not like this, though, that such matters are settled."
 
 ** Have her searched by whom you please 1 " crjed Catherine
 
@@ -7339,7 +7874,8 @@ Yet it is somewhat difficult for a man—considering her sex—if Amalia Ivanovn
 Ivanovna. “Sonia, show them your pockets! There! there!
 I^ok, monster, you see it is empty; there was a handkerchief in it, nothing more, as you can prove to yourself! Now for the^other pocket, now! There! there! Do you see?”
 
-Not satisfied with emptying Sonia’s pockets, Catherine Ivauiovna turned them inside ofit, one after the other. But, at the very moment of her tiuis showing the lining of the righthand pocket, there dropped out of it a small paper, which fell at Ix)oshin's feet. Every one saw it, several even uttered a cry. Peter Petrovitch .stooped to the ground, picked up the paper with his two fingers, and unfolded it coram populo. It was a hundred-rouble note, folded eight times. Peter Petro vitch held it up within sight of all, in order to leave no doubt as to,Sonia’s guilt.
+Not satisfied with emptying Sonia’s pockets, Catherine
+Ivauiovna turned them inside ofit, one after the other. But, at the very moment of her tiuis showing the lining of the righthand pocket, there dropped out of it a small paper, which fell at Ix)oshin's feet. Every one saw it, several even uttered a cry. Peter Petrovitch .stooped to the ground, picked up the paper with his two fingers, and unfolded it coram populo. It was a hundred-rouble note, folded eight times. Peter Petro vitch held it up within sight of all, in order to leave no doubt as to,Sonia’s guilt.
 
 “ 'Phief 1 Begone I Police ! where are the police I ” shouted jMadame Lippevechzel. “She ought to be sent to Siberia!
 Away withjher 1
@@ -7348,7 +7884,8 @@ Exclamations were heard on all sides. Raskolnikoflf, silent, only left off looki
 
 “No, it is not I! I have taken nothing! I know nothing about it!” she cried in heartrending tones, whilst rushing to¬ wards Catherine Ivanovna, who opened her arms as a kind of inviolable refuge for the young giri.
 
-“Sonia, Sonia, I do not believe it! Vou sec that I tlo not believe ill” repeated Catherine Ivanovna, blind to the evidence. These words were accompanied by a thousand caresse.s, wliilst showering kisses on the girl, seizing her hands and straining her in her aims like a child. “You to have stolen something ? But how stupid these jieople are! Good Heaven ! You are idiots, idiot.s every one of you I ’’ she cried out to those present. “You do not as yet know this loving young heart! She rob? She? Wny, I tell you, sh%, would sell her last garment, she would go barelboied rather than leave you without help if yoR were in need—that is what she is! She even accepted the yellow ticket because my children were dying with hunger—sbe has sold herself for us I Oh 1 my poor husband, my poor dear hysband! Great God! But, why don't you defend her, you, all of you, instead of remaining impassive? Rodion Romanovitch, why don’t you take up the
+“Sonia, Sonia, I do not believe it! Vou sec that I tlo not believe ill” repeated Catherine Ivanovna, blind to the evidence. These words were accompanied by a thousand caresse.s, wliilst showering kisses on the girl, seizing her hands and straining her in her aims like a child. “You to have stolen something ? But how stupid these jieople are! Good
+Heaven ! You are idiots, idiot.s every one of you I ’’ she cried out to those present. “You do not as yet know this loving young heart! She rob? She? Wny, I tell you, sh%, would sell her last garment, she would go barelboied rather than leave you without help if yoR were in need—that is what she is! She even accepted the yellow ticket because my children were dying with hunger—sbe has sold herself for us I Oh 1 my poor husband, my poor dear hysband! Great God! But, why don't you defend her, you, all of you, instead of remaining impassive? Rodion Romanovitch, why don’t you take up the
 
 CRIME AND PUNISHMENT.
 
@@ -7356,12 +7893,14 @@ CRIME AND PUNISHMENT.
 
 cudgels for her? Do you think her guilty? You, every one of you here, are not fit to be^*coiT) pared to herl Qreat God! come to her help! ”
 
-The tears, the supplications, and the despair of poor Cathefine seemed to make a profound impression on the bystanders Her consumptive face, parched lips, her almost inaudible voice, expressed so deep-seated a suffering, that it was almost impossible to remain unaffected by them. Peter Petrovitch at once awakened to gentler feelings. "Madam! madam!” he ex¬ claimed earnestly, "this unpleasantness concerns you in no kind of way! Nobody thinks of accusing you of comfjHcity; it was you yourself who, in turning the girl's pockets inside-out, dis¬ covered the stolen note; that only suffices to establish your own complete innocence. I am disposed in every shapp and form to show myself indulgent for an act to which misfortune may have impelled Sophi.i Semenovna, but why should she object to contess? She fears dishonour, I ran well under* stand! It was her first fault, I believe ! Pcrh.ips she had lost her prc->ence of mind ! 'l‘he thing is clear, perfectly efear!
+The tears, the supplications, and the despair of poor Cathefine seemed to make a profound impression on the bystanders
+Her consumptive face, parched lips, her almost inaudible voice, expressed so deep-seated a suffering, that it was almost impossible to remain unaffected by them. Peter Petrovitch at once awakened to gentler feelings. "Madam! madam!” he ex¬ claimed earnestly, "this unpleasantness concerns you in no kind of way! Nobody thinks of accusing you of comfjHcity; it was you yourself who, in turning the girl's pockets inside-out, dis¬ covered the stolen note; that only suffices to establish your own complete innocence. I am disposed in every shapp and form to show myself indulgent for an act to which misfortune may have impelled Sophi.i Semenovna, but why should she object to contess? She fears dishonour, I ran well under* stand! It was her first fault, I believe ! Pcrh.ips she had lost her prc->ence of mind ! 'l‘he thing is clear, perfectly efear!
 But'look to what she exposes herself I Gentlemen,” said he to the bystanders, "moved by pity, I am ready to forgive evep now, in spite of the personal insults levelled at me.” Then, turning once more to Sonia, he adclt d : " Young girl, may this day’s humiliation serve >ou as a lesson for the future ! I shall not procerd furiiicr in this matter, bygones shall be bygonbs.
 Enough ! ”
 
 Peter Petroviich caSt a hypocritical look at Raskolnikotf.
-Their eyes met: those of the young man flashed fire. As for Catherine Ivanovna, she seemed to have heard nothing, atid continued to hug Sonia with a species of frenzy. In imitation of their mother, the children likewise pressed the girl in their little arm^ Poletchka, without understanding wiiat* it was abr>ut, "obbed as if she would break her very heart; her pietty lace, bathed in tear.s, was resting on Soma's shoulder.
+Their eyes met: those of the young man flashed fire. As for
+Catherine Ivanovna, she seemed to have heard nothing, atid continued to hug Sonia with a species of frenzy. In imitation of their mother, the children likewise pressed the girl in their little arm^ Poletchka, without understanding wiiat* it was abr>ut, "obbed as if she would break her very heart; her pietty lace, bathed in tear.s, was resting on Soma's shoulder.
 
 But, all of a sudden, a sonoroai# voice was heard in the doorway: * What t base thing to do!” Peter Petrovitch turned quickly round. " W'hat a base thing to do! ” repeated l.ebeziatnikoff, looking hard at Looshin. The latter felt a kind of shudder pass through him. Eve^y one saw, and remembered it afterwards. Lebeziatniko/f entered the room. **And you dared to call upon me as a witness?” continued he» approachthe lawyer.
 
@@ -7372,13 +7911,15 @@ CRIME AND PUNISHMENT.
 What do you mean, Andreas Semeoovitch ? What are you talking abQUt?” stammered Loos>iiin.
 
 mean that you are a calumniator, that is what I mean !’* answered Lebeziatnikoff passionately. He was a prey to violent passion, and, whilst looking hard at Peter Petrovitch, his small sickly eyes had an expression of unaccustomed harshness.
-Raskolnikoif listened intently, his gaze fixed on the young Socialist's countenance. There was a moment of silence. At lirst Peter Petrovitch was almost disconcerted.
+Raskolnikoif listened intently, his gaze fixed on the young
+Socialist's countenance. There was a moment of silence. At lirst Peter Petrovitch was almost disconcerted.
 
 “ If it is I you mean-” he stammered. “ But what is the
 
 matter with you? Are you in your sound senses?”
 
-“ Yes, I am in my sound senses, and you—you are a knave 1 How base 1 I have heard all, and have not spoken before becan5e I wished to understaiid all; although 1 own there are yet some things 1 cannot account for—I am trying to find out what your motive can be for doing all this.”
+“ Yes, I am in my sound senses, and you—you are a knave 1
+How base 1 I have heard all, and have not spoken before becan5e I wished to understaiid all; although 1 own there are yet some things 1 cannot account for—I am trying to find out what your motive can be for doing all this.”
 
 “But wjiat have I done? Have you nearly finished talking in riddles? You have been drinking, I fancy!”
 
@@ -7388,7 +7929,8 @@ and I can swear to it 1 It was he, he !” went on Lebeziatnikoff, addressing ev
 
 “Are you mad or not, you simpleton?” retorted Looshin passionately. “ She herself acknowledged here, but a moment ago, in presence of everybody, that she only received ten roubles from me. How then is it possible that I could have given her more ?”
 
-“ I saw it, saw it with my own eyes!” repeated Andreas Semenovitch energetically, “and, although it is in'opposition to my principles, I am ready to swear to it in open court; I mvself saw you stealthily slip the money in her pocket 1 Only, in my folly, 1 believed you were acting from generosityAt the moment you wished her good-bye at the <kor, whilst offering her your right hand, you slily slipped in her pocket a piece of paper you were holding in your other hand. 1 saw it, 1 say, —saw it with my own eyes J”
+“ I saw it, saw it with my own eyes!” repeated Andreas
+Semenovitch energetically, “and, although it is in'opposition to my principles, I am ready to swear to it in open court; I mvself saw you stealthily slip the money in her pocket 1 Only, in my folly, 1 believed you were acting from generosityAt the moment you wished her good-bye at the <kor, whilst offering her your right hand, you slily slipped in her pocket a piece of paper you were holding in your other hand. 1 saw it, 1 say, —saw it with my own eyes J”
 
 Looshin grew pale. ** What yarn are you spinning us here? ” retorted he insolently. “ How could you, when standing neat the window^ see the paper at all ? Your wretched eyes have
 
@@ -7398,13 +7940,15 @@ CRIME AND PUNISHMENT.
 
 been the dupe of some illusion. You saw wrong, let me tell you!” / »
 
-By no means, there was no illusion ! In spite of the distance I was at, I saw clearly and saw eyerything I I admit that it Vas dilficult to see the paper from the position 1 was in—in so far your observation is a just one^ but, in consequence of a par ticular circumstance, 1 knew for a positive fact that it was a hundred-rouble note. After you gave Sophia Semenovna ten roubles, 1 was then quite close to the table, 1 saw you at the same time take up a hundred-rouble note. This did not escape me, because at the very moment I was struck with an idea. VVhen you had folded the paper, you held it tightly in the palm of your hand. I then thought no more about it, but, on rising, you passed it from your right hand to the left Ojfie, and n^rly dropped it. I remember that distinctly, for I was struck again with the same idea—namely, that you were anxious to assist Sophia Semenovna without my knowing. ^ You may im^igine with what attention 1 was now following your doings.
+By no means, there was no illusion ! In spite of the distance
+I was at, I saw clearly and saw eyerything I I admit that it Vas dilficult to see the paper from the position 1 was in—in so far your observation is a just one^ but, in consequence of a par ticular circumstance, 1 knew for a positive fact that it was a hundred-rouble note. After you gave Sophia Semenovna ten roubles, 1 was then quite close to the table, 1 saw you at the same time take up a hundred-rouble note. This did not escape me, because at the very moment I was struck with an idea. VVhen you had folded the paper, you held it tightly in the palm of your hand. I then thought no more about it, but, on rising, you passed it from your right hand to the left Ojfie, and n^rly dropped it. I remember that distinctly, for I was struck again with the same idea—namely, that you were anxious to assist Sophia Semenovna without my knowing. ^ You may im^igine with what attention 1 was now following your doings.
 Yes, 1 saw you tltrust the paper in her pocket I saw it, jfieli you once again, and I will swear to it !*'
 
 Lebeziatnikoff was almd&t suffocated with indignation. O9 all sides were heard various exclamations; most of them expressed astonishment, but some were proffered in a tone of menace. Everybody crowded round Peter Petrovitch.
 Catherine Ivanovna rushed to LebeziatnikoiT.
 
-“ Andreas Senienovitch ! I have misjudged you! You— defend her ! You alorfe—side with her I It is (lod, yes God Himself, who has sent you to aid the orphan I Andreas Sen^enovitch, my dear friend. baiuchkaV' And Catherine Ivanovna, without seeming conscious of what she was doing, fell at the young man’s feet. *
+“ Andreas Senienovitch ! I have misjudged you! You— defend her ! You alorfe—side with her I It is (lod, yes God
+Himself, who has sent you to aid the orphan I Andreas Sen^enovitch, my dear friend. baiuchkaV' And Catherine Ivanovna, without seeming conscious of what she was doing, fell at the young man’s feet. *
 
 “This if nonsense, sheer nonsense I” vociferated Looshin, beside himself with rage. “ You are talking folly, sir!—* I foigot, I remember, I remember, I forgot*—what is the mean> ing of such contradictions ? To judge, then, from what you say, you wish to imply that I .slipped a hundred roubles in her fiocket? And pray, why? Pray, again, with what object?
 
@@ -7423,7 +7967,8 @@ principle that the right hand ought not to know- In | word,
 
 (yod alone knows all the conjectures which oci'iirred to my mind! ,
 
-“Your conduct puzzled me to such an extent that I deter¬ mined to ihink it over later on at my leisure; in the mean¬ while, I thought that 1 should be wanting in delicacy if I ^'ere to let you know that 1 was a party to your secieL In the midst of all this, one fear came upon me:—I thought that Sophia Semenovna, not knowing your generosity, might per¬ chance lose the note. That was why 1 made uy. my mind to come here; I wanted to take her aside to tell licr liow you had conjured the money into her pocket. But, previous to doing so, 1 called for a moment at Madame Kobyliatnikoff’s to hand tl^em the General Vie 7 v of the Positive Method^ and to recom¬ mend specially Ibderit’s article (Wagner’s is also worth some¬ thing). A moment afterwards I came here, and was a witness to this.scene! Now, answer me, could I have had all these ideas, could I have indulged in all that reasoning, if' I had not seen you introduce the hundred roubles ituo Sophia Semen¬ ovna's pocket ?”
+“Your conduct puzzled me to such an extent that I deter¬ mined to ihink it over later on at my leisure; in the mean¬ while, I thought that 1 should be wanting in delicacy if I ^'ere to let you know that 1 was a party to your secieL In the midst of all this, one fear came upon me:—I thought that
+Sophia Semenovna, not knowing your generosity, might per¬ chance lose the note. That was why 1 made uy. my mind to come here; I wanted to take her aside to tell licr liow you had conjured the money into her pocket. But, previous to doing so, 1 called for a moment at Madame Kobyliatnikoff’s to hand tl^em the General Vie 7 v of the Positive Method^ and to recom¬ mend specially Ibderit’s article (Wagner’s is also worth some¬ thing). A moment afterwards I came here, and was a witness to this.scene! Now, answer me, could I have had all these ideas, could I have indulged in all that reasoning, if' I had not seen you introduce the hundred roubles ituo Sophia Semen¬ ovna's pocket ?”
 
 Wlien Andreas Semenowitch had had his say, he las over¬ powered with fatigue, and his face was bathti^d in perspiration.
 Alas! even in Russian, he had some trouble to express him.sclf suitably, although he knew no other language. His oratorical effort had exhausted him. His words, nevertheless, produced an extraordinat}' effect. The tone of sincerity with which he uttered them left conviction on the minds of his heareis. Peter Petrovitch felt that things were beginning to look bad for him.
@@ -7438,8 +7983,11 @@ But this attack, far from turning to Peter Petrovitch's account, only roused vio
 
 Kaskolnikoff stepped forward from the crowd. *'Jl can accomit for his conduct; and, if necessary, can also take* my oathr' he said in a firm tone of voice. At hrst sight, the young man’s tranquil assurance proved to every on^ concerned that he knew the ins and outs of the mystery, and that the imbroglio was about to be cleared up. *
 
-"I understand all now, I understand all I” pursued Raskob nikoff, speaking pointedly to LebeziatnikofT. " Kroin the very commencement of this incident, I suspected some contemptilHe intrigue. My suspicions were based on certain circumstances known to myself alone, and which 1 purpose going into, fur they will show the matter in its true light. It is you, Andfeas Senienovitch, who, by your invaluable statements, have defi¬ nitely shed light in mt mind. 1 must request evciy one to pay attention. This gentleman,” he went on, pointing to Peter Petrovitch, "has of late solicited the hand of my si^er, Luxodia Romanovna RaskolnikofiT. Having only of tale come to St. Petersburg, he called to see rne the day before^ yesterday.
-But at odr very first interview we commenced quarrelling, and 1 ejected him, as two witnes‘«es can prove. This man is a very malicious individual. The day before yesterday, I was not as yet aware that he was lodging with you, Andreas Semenovitch—thanks to this circumstance, which 1 was unacquainted with he was present the day bnfore yesterday, that is, on the very day of our quarrel, at the moment when, as a friend of the late Mr. Marmeladoff, I pfifered his wi‘e, Catherine Ivanovna, a little money to meet the funeral expenses. He immediately wrote to my mother, informing her that I had given this money, not to Catherine Ivanovna, but to ^Sophia Sem«>
+"I understand all now, I understand all I” pursued Raskob nikoff, speaking pointedly to LebeziatnikofT. " Kroin the very commencement of this incident, I suspected some contemptilHe intrigue. My suspicions were based on certain circumstances known to myself alone, and which 1 purpose going into, fur they will show the matter in its true light. It is you, Andfeas Senienovitch, who, by your invaluable statements, have defi¬ nitely shed light in mt mind. 1 must request evciy one to pay attention. This gentleman,” he went on, pointing to Peter
+Petrovitch, "has of late solicited the hand of my si^er,
+Luxodia Romanovna RaskolnikofiT. Having only of tale come to St. Petersburg, he called to see rne the day before^ yesterday.
+But at odr very first interview we commenced quarrelling, and 1 ejected him, as two witnes‘«es can prove. This man is a very malicious individual. The day before yesterday, I was not as yet aware that he was lodging with you, Andreas Semenovitch—thanks to this circumstance, which 1 was unacquainted with he was present the day bnfore yesterday, that is, on the very day of our quarrel, at the moment when, as a friend of the late Mr. Marmeladoff, I pfifered his wi‘e, Catherine
+Ivanovna, a little money to meet the funeral expenses. He immediately wrote to my mother, informing her that I had given this money, not to Catherine Ivanovna, but to ^Sophia Sem«>
 
 334 CRIME AND PUNISHMENT.
 
@@ -7447,21 +7995,27 @@ liovna, speaking, at the same time, of this girl in the most out¬ rageous manne
 
 “ I«ist night, in an interview with my mother and sister, an interview at which he was present, I established the truth of lacts misrepresented by himself. The money in question, I explained, had been given to Catherine Ivanovna to pay for her husband's funeral, and not, as alleged, to Sophia Semen¬ ovna, whose very face had been unknown to me till that day.
 Enraged to see that his slander did not obtain the wished-for result,Jie grossly insulted my mother and sister. An irreparabld rupture was the result: he was shown the door. Ay this occurred last night. Now, reflect, and you will understand what interest he had in establishing Sophia Semenovna\s guilt.
-If he had shccecded in proving her guilty of theft, it was I who woukl l>e guilty in the opinion of my mother and sister, since I had not feared to introduce the latter to a thief; he, on the contrary, whilst injuring me, had protected my sister’s, his future wife's respectability. In a word, his plan was to set me at variance with my family, so that he might be restored to their (avour. At the same time he would lie avenged on me, having reason to believe that I was greatly interested in the honour and comfort of Sophia Semenovna. This was his scheme 1 You see how well I understand it. Such is the explanation of his conduct, and there can be no other 1”
+If he had shccecded in proving her guilty of theft, it was I who woukl l>e guilty in the opinion of my mother and sister, since I had not feared to introduce the latter to a thief; he, on the contrary, whilst injuring me, had protected my sister’s, his future wife's respectability. In a word, his plan was to set me at variance with my family, so that he might be restored to their
+(avour. At the same time he would lie avenged on me, having reason to believe that I was greatly interested in the honour and comfort of Sophia Semenovna. This was his scheme 1
+You see how well I understand it. Such is the explanation of his conduct, and there can be no other 1”
 
 With the.se word.s Raskolnikoflf finished his remarks, whicli were frequently interrupted by the exclamations of an audience who were, on the whole, extremely attentive. But, in s[)ite of interruptions, his observations preservea to the vefy end an imperturbable calmness, assurance, and clearness. His vibrat¬ ing voice, his convinced accent, and his severe face profoundly affected his hearers. « ^
 
 ‘*Yes, yes, it is so!” Lebeziatnikofif made haste to admit.
-“You must be right, for, at the very moment that Sophia Semenovna entered my room, he asked me with great interest if you were there, if 1 had seen you among Catherine Ivanovna’s guests. He drew me into the recess of a window to whisper tins question to me. He must have desired your presence f Yes, yes, you are quite right 1”
+“You must be right, for, at the very moment that Sophia
+Semenovna entered my room, he asked me with great interest if you were there, if 1 had seen you among Catherine Ivanovna’s guests. He drew me into the recess of a window to whisper tins question to me. He must have desired your presence f
+Yes, yes, you are quite right 1”
 
 CRIME AND PUNISHMENT.
 
 3S5
 
 Looshin, who was very pale, remained silent, and smiled scornfully. He seemed to looking for some way of getting out of his difficulty. Perhaps he would gladly have made off there and then; but, at that moment, retreat seemed almost impossible—to have left would have been an implicit acknow¬ ledgment of the justice of the^accusations made against Jiim, and to own his culpability in having slandered Sophia Semen¬ ovna. On the other hand, the attitude of the various guests after their carouse was anything but an assuring one. The sutler, though without a very accurate idea of the matter under discussion, shouted louder than anybody else, and pro¬ posed certain measures by no means pleasant for Looshin.
-Nearly everybody was more or less intoxicated; moreover, the scetie had gathered together in the room a number of, other lodgers who had not feasted with Catherine Ivanovna. Yhe three Poles, who were greatly excited, kept uttering in their OW’D language all sorts of threats against Peter JPetrovitch’s person.
+Nearly everybody was more or less intoxicated; moreover, the scetie had gathered together in the room a number of, other lodgers who had not feasted with Catherine Ivanovna. Yhe three Poles, who were greatly excited, kept uttering in their
+OW’D language all sorts of threats against Peter JPetrovitch’s person.
 
-Sonia listened with sustained attention, but did not al yet seeiii to have recovered her presence of mind; one might also fancy that she was ju t rc/fcovering from a fainting fit. She (^d not take her eyes off Kaskolnikoff, feeling that her sole hope was in him. Catheruie Ivanovna se*.‘ined in great suffering, tor, at every breath she took, a husky sound escaped from her lungs. The silliest face was that of Amalia Ivanovna. She seemed as if she could understand nothing—with gaping mouth, looked on amazed. ‘All she could make out was that Peter Petroviich was in a bad w-ay. Raskolnikoff wished again to speak, but was obliged to give up his intention through inability to make himself heard. On all sides fell insults and threats against Looshin, around whom a compact and liostile group had collected. But the lawyer did not lose countenance.
+Sonia listened with sustained attention, but did not al yet seeiii to have recovered her presence of mind; one might also fancy that she was ju t rc/fcovering from a fainting fit. She (^d not take her eyes off Kaskolnikoff, feeling that her sole hope was in him. Catheruie Ivanovna se*.‘ined in great suffering, tor, at every breath she took, a husky sound escaped from her lungs. The silliest face was that of Amalia Ivanovna. She seemed as if she could understand nothing—with gaping mouth, looked on amazed. ‘All she could make out was that Peter
+Petroviich was in a bad w-ay. Raskolnikoff wished again to speak, but was obliged to give up his intention through inability to make himself heard. On all sides fell insults and threats against Looshin, around whom a compact and liostile group had collected. But the lawyer did not lose countenance.
 Knowing tiiat his game was up, he had recourse to effrontery.
 
 “ Permit me, gentlemen, permit me, but do not crowd round me like that—once more permit me to pass,” he said, endeavour¬ ing to make his i^y. “ It is quite useless, I assure you, to seek to intimid ae me by menace, mich trifles don’t frighten me.
@@ -7483,13 +8037,15 @@ wish you every kind of enlightenment—mental as well as ocular. Permit me, gent
 He succeedv:d in making his way out, but the ex-sutler find¬ ing that insult was not a very effective punishment, took a glass from the table, and threw it with all his might in the direction of Ih’ter Petrovitch. Unfortunately, the projectile, meant for the latter, caught Amalia Ivanovna, who began to utter pierc^g screams. Whilst brandishing the glass, the sutler lost his balance, and rolled heavily under the table.
 LootOiin returned to I..ebeziatnikoflrs rooms, and an hour after¬ wards left the house. Being naturally timid, Sonia had kn()>vn, lo,pg before this incident, that her “position exposed her to many a charge, and that the first best-comer might insult her with impunity. Up to the present, she had always hoped to be able to disarm ill-will, by dint of circumspection, gentleness, and* humility, towards one and all. 'J'his illusion had now vanished. She had, doubtless, patience enough to bear her late accusation with resignation and without a murmur, but for a moment the deception was too cruel a one. Although her inn}!>cence had gained a victory over calumny, her heart sank, as soon as her first dread had passed away and she was in a position to explain things to herself, at the thought of her abandonment and isolation in the world. A nervous crisis set in, and, beside herself, she rushed from the room and returned to her own abode in all haste. Her exit took place ^nly a few moments after Looshin’s. ®
 
-The accident that had ha[)pened to Amaha Ivanovna had caused general hilarity, but the lady in question took it so badly to heart that, in a burst of passion at the expense of Catherine Ivanovna, who, overcome by pain and anguish, had been obliged to take to her bed, she exclaimed: “Begone from here! At once! Begone! ” Whilst yelling these words in an lufuiiated tone of voice, Madame Lippeveebzel seized
+The accident that had ha[)pened to Amaha Ivanovna had caused general hilarity, but the lady in question took it so badly to heart that, in a burst of passion at the expense of
+Catherine Ivanovna, who, overcome by pain and anguish, had been obliged to take to her bed, she exclaimed: “Begone from here! At once! Begone! ” Whilst yelling these words in an lufuiiated tone of voice, Madame Lippeveebzel seized
 
 CRIME AND PUNISHMENT.
 
 337
 
-every article belonging to her lodger, and threw it in a heap on the floor. Exhausted and *faint, poor Catherine^ Ivanovna, nevertheless, jumped from Wr bed and rushed on Amalia Ivanovna. But the contest was too unequal a one—the land¬ lady had no difliculty in repelling the assault.
+every article belonging to her lodger, and threw it in a heap on the floor. Exhausted and *faint, poor Catherine^ Ivanovna, nevertheless, jumped from Wr bed and rushed on Amalia
+Ivanovna. But the contest was too unequal a one—the land¬ lady had no difliculty in repelling the assault.
 
 ‘*VVhatl it is not enough *10 have slandered Sonia,a but this creature must now attack me I What I am I to be ej'/cted on the very day my poor husband has been taken to his grave? And, after having partaken of my hospitality, ani 1 tu be turned adnti with my children? Where shall I go?
 Where shall I go?” sobbed the poor woman. “Great God !"’ she exclaimed all at once, rolling her glittering eyes, **is it possible that there is no justice? Whom wilt thou defend, unless it be us, we who are fatherless ? But wait! 'I'hpre are yet magistrates and law courts left in the world. 1 shall aj^pcal to them 1 Wait but a while, infamous woman ! Poletchk.a, stay with the children, I shall be back in a moment. In case you are turned away, wait in the street. We shall'*see if there is any justice left here below ! ”
@@ -7506,7 +8062,8 @@ CHAPTEJl IV.
 Rafkolnikoff had valiantly pleaded the cause of Sonia against that of Looshin, although he himself had his ow!i heayy share of cares and soirows. Independently of the interest he felt in the girl, he had joyfully, after the morning's torture, seized the opportunity of shaking o(T imi>ressions which had become unbeatable. f')n the other hand, his pending in¬ terview with Sonia preoccupied, nay even frightened, him at times: he was bound to reveal to her who it was that had killed Elizabeth, and, anticipating the pain of such a confession, he strove to dispel the very thought of it.
 
 When, on leaving Catherine Ivanovna's, he had said: “And novl, Sophia Semenovna, what will you say after this?'' he was, like the gladiator excited by the contest, still warm from his victory over Looshin, who had thrown down the glove o-' challenge. ‘ Hut, strange to say, when he reached KapernasumoiPs place, his self-possession forsook him all at once, to make way for fear. Unilecidcd, he stopped at the door, saying:
-“Must I confess who has killed Elizabeth?” The question was a strange one, for, at the moment of putting it, he felt not only the impossibility of his making the confession, but his wish to put it off a moment longer. As yet, he did not know why it was impossible—he only ftlt it to be so; and he was almost weighed down by the painful consciousness of his weakness face to face with necessity. To spare himself further torture, he hastened to open the door, and, before entering, looked at Sonia. She was seated, her elbows resting on her small table, her face hidden in her hands. On perceiving Raskolnikoff, she forthwith rose to meet him, as if she had been in expeetktion of him.
+“Must I confess who has killed Elizabeth?” The question was a strange one, for, at the moment of putting it, he felt not only the impossibility of his making the confession, but his wish to put it off a moment longer. As yet, he did not know why it was impossible—he only ftlt it to be so; and he was almost weighed down by the painful consciousness of his weakness face to face with necessity. To spare himself further torture, he hastened to open the door, and, before entering, looked at Sonia. She was seated, her elbows resting on her small table, her face hidden in her hands. On perceiving
+Raskolnikoff, she forthwith rose to meet him, as if she had been in expeetktion of him.
 
 “What would have become of me without you?” she asked passionately, whilst accompanying him to the mid<lle of the room. .\ccording to appearances, she only thought of the serv^e the young man had done her, and she was anxious to thank him in consequence. Then she s^ood waiting. Raskolnikoff ap¬ proached the table and sat down on the chair the girl had just vacated. She remained standing close to him, just precisely as she had done the night before.
 
@@ -7519,7 +8076,8 @@ position, and the habits it implies. Did you understand that fully?”
 Sonia's face assumed an expression of sorrow. “Don’t speak again as you did yesterday ! ” she replied. “ Pray, pray, don’t begin like that again ! I have su£rercd more than enough.”
 She hastened to smile, fearing kst her reproach might pain,her visitor. “Just now, 1 left there, more like a madwoman. What is going on now? I was anxious to return, but I fancied all along that you would come.”
 
-He informed her that Amalia Ivanovna had turned the Marmeladoffs out of doors, and that Catherine Ivanovna had gone in search of justice!
+He informed her that Amalia Ivanovna had turned the
+Marmeladoffs out of doors, and that Catherine Ivanovna had gone in search of justice!
 
 “Heavens!'* cried .Sonia. “Let us go!” Upon this she seized her cape.
 
@@ -7545,11 +8103,13 @@ Sonia looked at him with anxiety; under such words, pro¬ nounced in a faltering
 
 “TJiat is possible; but once again, tell me, what would you decide upon ? ”
 
-“What interest can you have in knowing what 1 would do in a contingency which may not even come about?” answered Sonia, witii repugnance.
+“What interest can you have in knowing what 1 would do in a contingency which may not even come about?” answered
+Sonia, witii repugnance.
 
 *‘*rhen you would rather let Looshin live and commit villainies? .\nd yet you have not courage to say that you would do so ? ”
 
-“Let me tell you that I am not in the secrets of Divine Providence. And what can be the good of asking me what 1 would do in an improbable case? Why such idle questions?
+“Let me tell you that I am not in the secrets of Divine
+Providence. And what can be the good of asking me what 1 would do in an improbable case? Why such idle questions?
 How is it possible that the existence of some other person should depend on my will ? And who has selected me to act as arbitrator of the life and death of others ? "
 
 “Introduce Divine Providence, and there is nothing more to '* Ihj said! ” retorted Raskolnikoff in a bitter tone of voice.
@@ -7569,7 +8129,8 @@ No reply. Ra^ikolnikofT had relied on making explanations under quite diffi.rcnt
 
 “What is the matter with you?” she repeated, moving slightly away from hmi.
 
-“Nothing, Sonia; don’t be afraid. It is not worth while, it IS all nonsense' ” he murmured, like a man absent in rfiind.
+“Nothing, Sonia; don’t be afraid. It is not worth while, it
+IS all nonsense' ” he murmured, like a man absent in rfiind.
 “Only, why can 1 have come to torment you?” added he ail at once, looking at his interIocutre.ss. “ Ves, why ? I kerq) on asking rnyself this question, Sonia.”
 
 Perhaps he had done so a quarter of an hour before, but at this moment his weakness was such that he scarcely retained consciousness; a continued trembling shook his whole frame.
@@ -7600,7 +8161,8 @@ He turned tow.ards the girl, and looked at her with a singular rigidity, whilst 
 « Sonia fell on the point of being seized with convulsions.
 “ JJut *5’ou—why frighten me like this ? " she asked, with a child-•ise smile.
 
-*• I know it, because 1 am very intimate with him / ” went on KaskolniKoff, whose look remained lixed on her, as if he bad not strength to turn his eyes aside. “Elizabeth—lie had no wish to niurdtT her—he killed her without premeditation, lie onlyintondcd. to kill the old woman, when he should find her alone. He went t'j her hemse- -but at the very moment Elizab'^lh came in - he was there—and he killed her.”
+*• I know it, because 1 am very intimate with him / ” went on
+KaskolniKoff, whose look remained lixed on her, as if he bad not strength to turn his eyes aside. “Elizabeth—lie had no wish to niurdtT her—he killed her without premeditation, lie onlyintondcd. to kill the old woman, when he should find her alone. He went t'j her hemse- -but at the very moment Elizab'^lh came in - he was there—and he killed her.”
 
 A painful silence lollowed upon those woids. Fora moment both* continued to look at one another. “And so you can't gu.'ss?” he asked abiuptly, leeling like a man on the point of liirowing himself from the top of a steeple.
 
@@ -7608,7 +8170,8 @@ A painful silence lollowed upon those woids. Fora moment both* continued to look
 
 “Try again.'’
 
-At the moment he pronounced these words, Raskolnikofl <*vperienccd afresh, in his heaiT-of-hearts, that feeling of ^^ihiness he knew so well. He looked at Sonia, and suddenly read on her fave the same expressioiLas on that of Elizabeth, when the wretched woman recoiled from the murderer advancing towards her, hatchet in hai^d. In that supreme moment Elizabeth had raised her arm, as children do when they begin to be afraid, and ready to weej^'fix a glaring immovable gj.ancc on the^ object which frightens them, in the same
+At the moment he pronounced these words, Raskolnikofl <*vperienccd afresh, in his heaiT-of-hearts, that feeling of ^^ihiness he knew so well. He looked at Sonia, and suddenly read on her fave the same expressioiLas on that of Elizabeth, when the wretched woman recoiled from the murderer advancing towards her, hatchet in hai^d. In that supreme moment
+Elizabeth had raised her arm, as children do when they begin to be afraid, and ready to weej^'fix a glaring immovable gj.ancc on the^ object which frightens them, in the same
 
 CRIME AND PUNISHMENT.
 
@@ -7710,12 +8273,14 @@ Sonia listened witit .avidity. “ Rut why did you lake noihing, since, as you t
 
 “Why did you wish me to accompany you?" a-iked the eiri timidly. .
 
-“Not to roll or to kill, 1 a.ssnre you," answered Raskolni ko.f, with a caustic smile. “,We are nut of thv» same way of thinking. And—do you know, .Soma?—it is only nf late that I have known why 1 asked you yesterday to accompany me.
+“Not to roll or to kill, 1 a.ssnre you," answered Raskolni ko.f, with a caustic smile. “,We are nut of thv» same way of thinking. And—do you know, .Soma?—it is only nf late that
+I have known why 1 asked you yesterday to accompany me.
 When I asked you to do so, I* did not as yet know what it would lead to. I see it /low. I have bjiit one wish—it is that you should not leave me. You wtll not do so, will you.
 
 340 CRIME AND PUNISHMENT.
 
-Sonia ? ” She clasped his hand. ** And why have 1 told her this? Why makt^ such a confessioij ? ” he exclaimed, a moment afterwards. He looked at her with infinite compassion, whilst his V9ice expressed the most profound despair. **I see, Sonia, that you are waiting for some kind of explanation, but what am I tosjiy? You understand notkinj' about liie matter, and 1 should only bt; causing you additional pain. 1 see you arc once moie commencing to weep and to embrace me. Why do so at all? Because, lading in courage to bear my own burden, I have imposed it on another—because I seek in the anguish ol others .some mitigation for iny own. And you can love a < oward like that ? "
+Sonia ? ” She clasped his hand. ** And why have 1 told her this? Why makt^ such a confessioij ? ” he exclaimed, a moment afterwards. He looked at her with infinite compassion, whilst his V9ice expressed the most profound despair. **I see, Sonia, that you are waiting for some kind of explanation, but what am
+I tosjiy? You understand notkinj' about liie matter, and 1 should only bt; causing you additional pain. 1 see you arc once moie commencing to weep and to embrace me. Why do so at all? Because, lading in courage to bear my own burden, I have imposed it on another—because I seek in the anguish ol others .some mitigation for iny own. And you can love a < oward like that ? "
 
 “ !iut you are bkewisc sufferiMg !” exclaimed Sonia.
 
@@ -7744,9 +8309,11 @@ He turned towards her, looked at her sadly, and loA hei hands. “ You are indee
 I was their sole hope. I entered the University, but, for want of means, was obliged to put a stop to my studies. Sup¬ posing even I had cf‘Mtimicd them:—1 might, lofiking flievery thing in a most favourable light, at the e.xpiration of ten or fifteen years, h.ive been appointed to a mastcishiij) at a public# '.oul, 01 have obtained some kind of (lovcrnfticnt position^ w>t:i a salary of a thou.s.ind roubles.” (fb* g.ive tin' inqifcssioi' of repeating a lo.sson.) “ Jlut, in the meanwhile, care and sorrow would have ruined tnygnother's health, aivl as for my si.'.ter--- something worse miglit have h.ipprneti to her. 'J'o dejlfrive oneself of everything, to leave one's mother in want, to submit to .1 .sister’s dishonour—is that life? And to undergo all that to ol>tairi—what.’ After having buried my kith and kin i might have reared a fresh family, with the pro})abiiity of leavirui, at mv death, wife .and ciiildren without a mouthful of bread !
 Well—well, I argued with myself that witii the old woman’'; money, I should cease to be on my mother’s hand.s, that I could again return to the University, and thus secure an introduction to life—that wa.» all. Of cours e 1 was wrf>ng to l^iil the woman — but enough I ’ RaskolnikofT seemed exhausU d, apid sank be¬ head with dejectw.n. •
 
-“That was not it I that was not ill” cried Sonia plaintively “ Ts it possible ? --no, there was somelliing else I ’
+“That was not it I that was not ill” cried Sonia plaintively
+“ Ts it possible ? --no, there was somelliing else I ’
 
-“ You are o’ioj)ini«m that there was somelh’ng else I And, I have told you the whole jruth I ”
+“ You are o’ioj)ini«m that there was somelh’ng else I And,
+I have told you the whole jruth I ”
 
 “The whole truth 1 Oh 1 heavens I ”
 
@@ -7766,7 +8333,8 @@ His eyes glistened with a feverish gleam. Delirium had almost afTected him again
 Beneath his forced animation could be read extreme lassitude.
 Sonia knew' that he was suffering. She also w'as beginning to lose her self-control. “ What singular language!. To offer similar cxphiniitions as plausible ones!” She was thoroughly amazed and wrung her hands in an excess of despaii.
 
-“No, Son a, it is not that!” he w’ent on, suddenly raising his bt'a'd ; his thoughts had all at once taken a new turn, and he seemed to have actiuired, in consequence, another lease of ..vivacity. “It is not that! Conceive rather that I am ex¬ cessively vain, envious, ill-disposed, vindictive, and, what is more,f inclined to :olly. I told you just now* that 1 had been obliged to leave the University. 1 iniglit perhaps have been able to rem.ain. My mother would ha,ve {)aid my fees, and 1 cohld have g.'iined enough by w'ork of some kind for food and clothing, 1 could have accomplished that! My lessons were bringing me in fifty kopecks each. Kazoumikhin vrorks hard, I can tell you I But I was exasperated and would not. Yes, exasp>er4ited is the word I 'Phen I took to iny rooms as the spider docs to its corner. You knew my den—you visited tne once, 1 think. Do you know, Sonia, that a man's mind l^ecomes paralyzed in small pioky rooms? How I used to detest the place! And yet 1 could not leave them. 1 stopped there w’holc days, alwa)S in bed, unwilling to read, indifferent even to food. I used to s.iy to myself, *11 Nastasia bKngs me up anything, I will take it; if not, I will go without.” 1 was too angry to ask for anything! I had given up reading and sold my books; my notebooks arc covered with an inch of dusi%. In the evening I was without light, for want o4 means to buy candles; I ought to have studi^, but would not—no, 1 pre¬ ferred musing on my couch. 1 need not'tell you what my vagaries were all about. Then it was that I commenced to think—But I am wrong! 1 i&m not telling things correctly!
+“No, Son a, it is not that!” he w’ent on, suddenly raising his bt'a'd ; his thoughts had all at once taken a new turn, and he seemed to have actiuired, in consequence, another lease of ..vivacity. “It is not that! Conceive rather that I am ex¬ cessively vain, envious, ill-disposed, vindictive, and, what is more,f inclined to :olly. I told you just now* that 1 had been obliged to leave the University. 1 iniglit perhaps have been able to rem.ain. My mother would ha,ve {)aid my fees, and 1 cohld have g.'iined enough by w'ork of some kind for food and clothing, 1 could have accomplished that! My lessons were bringing me in fifty kopecks each. Kazoumikhin vrorks hard,
+I can tell you I But I was exasperated and would not. Yes, exasp>er4ited is the word I 'Phen I took to iny rooms as the spider docs to its corner. You knew my den—you visited tne once, 1 think. Do you know, Sonia, that a man's mind l^ecomes paralyzed in small pioky rooms? How I used to detest the place! And yet 1 could not leave them. 1 stopped there w’holc days, alwa)S in bed, unwilling to read, indifferent even to food. I used to s.iy to myself, *11 Nastasia bKngs me up anything, I will take it; if not, I will go without.” 1 was too angry to ask for anything! I had given up reading and sold my books; my notebooks arc covered with an inch of dusi%. In the evening I was without light, for want o4 means to buy candles; I ought to have studi^, but would not—no, 1 pre¬ ferred musing on my couch. 1 need not'tell you what my vagaries were all about. Then it was that I commenced to think—But I am wrong! 1 i&m not telling things correctly!
 
 I used to keep on asking myself: As you know' that the majority are fools, why not try and be more enlightened th.m
 
@@ -7780,7 +8348,8 @@ Whilst speaking thus, Raskolnikoff looked at Sonia, but he was no longer trouble
 
 prey to a gloomy fanaticism. For a very long time he had had no kind of dealing with other men. The girl understood Ui:il this austere code was his belief as well as his law. •
 
-“'i'hcn I liecame certain, .Sonia,” he went on, growing^ore arid more excited, “that power is only given to the man who dare stoop to pick it m>. Nothing more is needed, except courage. From the moment this truth had dawmed upon mo*-- a truth as clear as the light of the sun—I longed to dare, and I committed murder. All 1 wonted was to do some daring thing, Sonia ; that was my sole motive ! ”
+“'i'hcn I liecame certain, .Sonia,” he went on, growing^ore arid more excited, “that power is only given to the man who dare stoop to pick it m>. Nothing more is needed, except courage. From the moment this truth had dawmed upon mo*-- a truth as clear as the light of the sun—I longed to dare, and I committed murder. All 1 wonted was to do some daring thing,
+Sonia ; that was my sole motive ! ”
 
 “Cease, cease, 1 pray ! ” cried the girl, beside herself. “Vou turned away from God, and God has punished you, by giving you up to Satan ! ”
 
@@ -7788,7 +8357,9 @@ prey to a gloomy fanaticism. For a very long time he had had no kind of dealing 
 
 “Cease! Jest not, unbelieving man; you ’understand nothing !* O l^ord ! will be ever understand ? ”
 
-“1 am not jesting, Sonia; I am not, indeed. I know that It was Satan who was ten^pting me. But, Sonia, say no more, I ask of you!” he repeated, with gloomy persistency. “I know all. Whafbver you may say to me, I have said to my self, over and over again, whilst* dreaming in the dr.rk, Un I the inner struggles 1 have had! How unbearable my reflections were, and how I longed to throw 4hem off for ever 1 Do you think that 1 went thither ^ke a hare-brained madman! Far from it. I acted on ripe reflection, and that was my loss!
+“1 am not jesting, Sonia; I am not, indeed. I know that
+It was Satan who was ten^pting me. But, Sonia, say no more,
+I ask of you!” he repeated, with gloomy persistency. “I know all. Whafbver you may say to me, I have said to my self, over and over again, whilst* dreaming in the dr.rk, Un I the inner struggles 1 have had! How unbearable my reflections were, and how I longed to throw 4hem off for ever 1 Do you think that 1 went thither ^ke a hare-brained madman! Far from it. I acted on ripe reflection, and that was my loss!
 Do you think 1 indulged in illusions? When 1 f.xamined toy*
 
 *M SOI
@@ -7815,7 +8386,8 @@ CKixMii AMD PUMISa^LiiMT,
 
 some day- Did 1 really kill the old woman? No, it wa>
 
-myself 1 killed!—it was ynysell 1 have irrevocably ruined I As for the old woman, it was Satan, aitd not I, who killed her.
+myself 1 killed!—it was ynysell 1 have irrevocably ruined I
+As for the old woman, it was Satan, aitd not I, who killed her.
 Hut enough, enough, Sonia, enough! leave me I he cri<*d all at once in a heartrending voice, ''leave me!*' RnskoInikolT icsted his elbow on his kn^s, and convulsively gripped his head between bis hands.
 
 “ How he is suffering I ” groaned Sonia.
@@ -7824,7 +8396,8 @@ And what must be done now ? Tell me ! ” he asked, sud¬ denly r.aising his hea
 
 *'VVhat must be done?” exclaimed the girl, rushirig u[> to him, whilst her eyes, wliich had hitherto been filled with tears, brightened up all ot a sadden. “ Rise!” (Saving which, sire seized Raskolnikoff ij) Ure shoulder; he rose sliehlly, lo«kpij' at Soma with .istonishmeiU.) “ Go forthwith, go this very moment to the nearest public [>lace, prostr.ate yourself, kiss the eailii ^ you have stained, bow down in every dircclinn, sind proclaim at the top of your voice to the passers-by, ‘I am a nujrtk'rer!’ ' and God will give you peace again I Will you "o? Will you go?” she askfti trembling, whilst seizing his hands with ten-lold strength, and fixing on liim a burning glance. •
 
-d’he girl's sudden exaltation plunged Raskolnikoff in a profound stupor. *‘You wish me to go to the galleys, then, Sonia? You wish me to accuse myself, is it not so?” he asked in his depn^ssed way.
+d’he girl's sudden exaltation plunged Raskolnikoff in a profound stupor. *‘You wish me to go to the galleys, then,
+Sonia? You wish me to accuse myself, is it not so?” he asked in his depn^ssed way.
 
 “You must make atonement, so that you may be redeemed theieiiy 1 ”
 
@@ -7840,12 +8413,14 @@ d’he girl's sudden exaltation plunged Raskolnikoff in a profound stupor. *‘Y
 
 CRIME AND PUNISHMENT.
 
-guilty of murder, and that, not daring to benefit by the stolen money, I went and hid it under a stone ?” he added with a splenetic smile. “Why, they would laugh at me, they would call'4iie u fool, for not having made use of it. Fancy!—a cowardly fool! They could not understand such a thing, Sonia, they are incapable of urderstanding. Why, then, give myself up? No, I shall do no such thing. Therefore, Sonia, be reasonable, I beg-”
+guilty of murder, and that, not daring to benefit by the stolen money, I went and hid it under a stone ?” he added with a splenetic smile. “Why, they would laugh at me, they would call'4iie u fool, for not having made use of it. Fancy!—a cowardly fool! They could not understand such a thing,
+Sonia, they are incapable of urderstanding. Why, then, give myself up? No, I shall do no such thing. Therefore, Sonia, be reasonable, I beg-”
 
 “And to carry a burden like that—a lifetime!”
 
 “I shall get used to it,” he replied in a fierce tone.
-“ Listen !” he went on a moment later, more or less moved, “it is time to speak seriously; I am here to tell you that the police are in search of me, that they arc going to arrest me-;^”
+“ Listen !” he went on a moment later, more or less moved,
+“it is time to speak seriously; I am here to tell you that the police are in search of me, that they arc going to arrest me-;^”
 
 “Ah !” exclaimed Soma, alarmed.
 
@@ -7884,7 +8459,8 @@ CHAPTER I.
 
 ANDRFAf? Skmrnovitch lookod upsct. "I am in search of \()U, Sophia Semenovna. Excuse me, I r.ither expected to find you hero,” he said brusquely to Has'kolnikidf “ Of course, I ne *d hardly say that J did not give you credit for anything . wrong—hut 1 was just thinking—hy the by, ('atherine Ivanovna .has—gone Wack home mad 1” he concludeil, once more addivssipg Sonia. The girl uttered a shriek 1
 
-“ At all events, she gives that impression. None of us know what to do! She has been driven from the jilace •ihe had moved to. and, for all we can make out, she may have been turned rnit of doors with blows. She went to Simon Zakiiariich's chief without hndtng him—}>e was dining at the time with one ol his colleagues. And, would you beii-ve me? she iniuiediatch went to the house of tiiat other (leueral, wlu.re she insisted upon seeing Simon Zakharilch's chief, whilst he was yet al table. Of course, they turned lier out there. She .savSjthal she insulted him right and left, and h.id even thrown something at him. I can't conceive why she has not been locked up. Slie now exjilaius her future plans to evcrylx dy, even to .\malia Ivanovna ! Unfortunal«Jy her exciteincn is so :roal that people can’t glean very I'nuoh from her fltc'uf wools. Why, she even maintains that, as no other resource is leit her, she me ms to turn organ-grin ler, that her children shad sing and dance for charily, and that she intends %) go every day outside tlie General’s house. Peopli, siie sa)'S, shall .iCe the chiUhen of noble fanrlly beg in U^c public stre ts !
+“ At all events, she gives that impression. None of us know what to do! She has been driven from the jilace •ihe had moved to. and, for all we can make out, she may have been turned rnit of doors with blows. She went to Simon
+Zakiiariich's chief without hndtng him—}>e was dining at the time with one ol his colleagues. And, would you beii-ve me? she iniuiediatch went to the house of tiiat other (leueral, wlu.re she insisted upon seeing Simon Zakharilch's chief, whilst he was yet al table. Of course, they turned lier out there. She .savSjthal she insulted him right and left, and h.id even thrown something at him. I can't conceive why she has not been locked up. Slie now exjilaius her future plans to evcrylx dy, even to .\malia Ivanovna ! Unfortunal«Jy her exciteincn is so :roal that people can’t glean very I'nuoh from her fltc'uf wools. Why, she even maintains that, as no other resource is leit her, she me ms to turn organ-grin ler, that her children shad sing and dance for charily, and that she intends %) go every day outside tlie General’s house. Peopli, siie sa)'S, shall .iCe the chiUhen of noble fanrlly beg in U^c public stre ts !
 And yet she beats them so as to make them weep. Lena boi'ig taught the ‘Little Farn,',' whilst her little boy and Polya Iviikliailovna are being instructed in^dancing. She even cuts their clothes up to convert them into acrt»bats’ costumes; and, being in want, of musical instruments, she purposes using a
 
 354
@@ -7897,7 +8473,8 @@ wash-hnnd*basin as a species of drum. But advice anti counsel she objects to. C?
 
 Lebcziatnikoff would have gone on much longer in this strain, had not Sonia, who had listened to him with tuted breath, suddenly seized her bonnet and cloak previous to^rush¬ ing out of the room. Her toilet was completed as she went along. The two young men followed her.
 
-'* She is positively mad !" said Andreas Semenovitch to Rc.rkolnikoff. “ I told Sophia Semenovna that she only seemed so, as I did not want to frighten the girl; but doubt is out of the question. Fl would appear that tubercles "form in the brain with people in C'-nsumplion. 1 wish to goodness 1 knew son^;- thing of dortoring. Of coiiise, I did my best to influence Catherine Ivariovna, but she won’t hear anything.” * •
+'* She is positively mad !" said Andreas Semenovitch to Rc.rkolnikoff. “ I told Sophia Semenovna that she only seemed so, as I did not want to frighten the girl; but doubt is out of the question. Fl would appear that tubercles "form in the brain with people in C'-nsumplion. 1 wish to goodness 1 knew son^;- thing of dortoring. Of coiiise, I did my best to influence
+Catherine Ivariovna, but she won’t hear anything.” * •
 
 “ Did you talk to her, then, about tubercles?”
 
@@ -7914,7 +8491,8 @@ not visit me in prison ! ** Five minutes afterwards he once more looked up, smil
 He .silently watched her, without, however, betraying anything in his stare.
 
 “Do not be vexed, brother dear. I have only called for a moment,” said Dounia. Her face had a sen-^us, but not severe, expression ; her gaze, a svveel limpidity. The young man*felt that his sister’s proceeding was <liclatcd by afieciion.
-“ Rrothor, dearest, 1 know all—all! Dmitri Trokofiich has told me everything. You are being persecuted and tormented, y<^u are unVler the onus of suspicions as false as they are hiitefcl. Hut Dmftri Prokofitch is positive that you have nothing to fear, and that you are wrong in ge’tiing affected in the way you do. I am not precisely of his way of thinking, for I l*an quite understand the indignation you must feel, and I should not at ail he smprised if your whole life sunered from its eficcts. And 1 do fear that. You liave left us, have you not? Well, I do not presume to sit in judgment on your resolution, 1 dare not do so, and I implore you to forgive me f(»r the reproaches 1 have levelled at you. • 1 leel that, if I were m your place, 1, like yourself, shoulti withdraw from the world.
+“ Rrothor, dearest, 1 know all—all! Dmitri Trokofiich has told me everything. You are being persecuted and tormented, y<^u are unVler the onus of suspicions as false as they are hiitefcl. Hut Dmftri Prokofitch is positive that you have nothing to fear, and that you are wrong in ge’tiing affected in the way you do. I am not precisely of his way of thinking, for
+I l*an quite understand the indignation you must feel, and I should not at ail he smprised if your whole life sunered from its eficcts. And 1 do fear that. You liave left us, have you not? Well, I do not presume to sit in judgment on your resolution, 1 dare not do so, and I implore you to forgive me f(»r the reproaches 1 have levelled at you. • 1 leel that, if I were m your place, 1, like yourself, shoulti withdraw from the world.
 Hut* I sliall not let mother know anything about that. On the contrary, 1 shall always talk to her about you. and shall tell her, on your behalf, that you will be sure to come and see her.
 Do not lit anxious about her in any way. I shall make it a point to reassure her, and ytni, on your part, cause her no pain: but come, if only once. Remember always that she is your mother ! And my only object in paying you this visit v^s to tell you,” said Dounia, rising,'“ that if, by chapee, you needed me—whatever might be the piyfiose—that I Wi»uld lx yours in life, as in death. Call, and I will come,® Farewell!” She turned on her heel, and moved tow-ards the door.
 
@@ -7932,25 +8510,30 @@ The girl had l)ecome perfectly crimson, but a sudden fear look possession of her
 
 the window. .She waited another moment, looking at him anxiously, and withdrew sadly troubled.
 
-No, it was n*>t indifTerence he experienced conrerning his sister. 'Phere had been one moment, and that the last one, when he felt a violent desire to clasp her in his arms, to bid good-bye, atnl tell her all; and yet he could not even maRe^up his mind to hold his hand out to her. “ Perhaps, later on, she might shudder at siicii a recollection—she might even say I had stolen a kiss! Ile'^ides, would slie he able to*bcar such a confession?” he .added mentally, a moment or two Jlftcrw.ir9s. “No, she could not; women like her can dt) no such thing-” And oncr mme his thought.s turned on Sonia.
+No, it was n*>t indifTerence he experienced conrerning his sister. 'Phere had been one moment, and that the last one, when he felt a violent desire to clasp her in his arms, to bid good-bye, atnl tell her all; and yet he could not even maRe^up his mind to hold his hand out to her. “ Perhaps, later on, she might shudder at siicii a recollection—she might even say
+I had stolen a kiss! Ile'^ides, would slie he able to*bcar such a confession?” he .added mentally, a moment or two Jlftcrw.ir9s. “No, she could not; women like her can dt) no such thing-” And oncr mme his thought.s turned on Sonia.
 
 A cool breezt- w.is blowii.g in at the window. It was gettin|^
 
 • iusk. Suddenl;., RriskolnikofT took up his cap and went out.
-Of rourst.* he was neither able nor anxious to worry himself al'out his health. But this continual fear and anguish could not fail to have their consequences, and, if fever bail not a.s yet laid him low, it was perhaps owing to the artificial strength which this moral awakening was temporarily giving him. Me now wandered about without aim or purpose, 'l*hc sun Imd set. For some lime KaskolnikotT experienced a form of suiVcdng which, without being specially acute, w.is ta^matkable for a character of continuity. He ihouglit 01 the frars he would have to pass in mortal anxief^ “a stHrcies of eternity within the space of a square foot.” And it was usually of a night that this thought haunted hitp most. Under the influence of this stupid pli^sical discomfort which sun.set favours, how could he help doing foolish thj^gs? “I had belter go to Sonia, and to Dounia as well!” he muttered, irritated.
+Of rourst.* he was neither able nor anxious to worry himself al'out his health. But this continual fear and anguish could not fail to have their consequences, and, if fever bail not a.s yet laid him low, it was perhaps owing to the artificial strength which this moral awakening was temporarily giving him. Me now wandered about without aim or purpose, 'l*hc sun Imd set. For some lime KaskolnikotT experienced a form of suiVcdng which, without being specially acute, w.is ta^matkable for a character of continuity. He ihouglit 01 the frars he would have to pass in mortal anxief^ “a stHrcies of eternity within the space of a square foot.” And it was usually of a night that this thought haunted hitp most. Under the influence of this stupid pli^sical discomfort which sun.set favours, how could he help doing foolish thj^gs? “I had belter go to
+Sonia, and to Dounia as well!” he muttered, irritated.
 Hearing himself c.dled, he turned round. Lebeziatnikofl was running after him.
 
 “ Why—do you know ?— f have been to jout place wanting you! What do you think ? She has positively done as she
 
 358 CRIME AND PUNISHMENT.
 
-said she wmild, and has started off with her children f Sophia Semenovna and I have had all tfhe trouble in the world to find them. She is beating a frying-pan, and her children are dancing to^thc tune! Poor things they are all in tears. They hang ai)Out public places and shops, and a lot of gabies are following thiyn about I Look sharp! ” ••
+said she wmild, and has started off with her children f Sophia
+Semenovna and I have had all tfhe trouble in the world to find them. She is beating a frying-pan, and her children are dancing to^thc tune! Poor things they are all in tears. They hang ai)Out public places and shops, and a lot of gabies are following thiyn about I Look sharp! ” ••
 
 “And how about Sonia?” asked Raskolnikoff anxiously, wliii.st doin'; his best to keep up with Andreas Semenovilch.
 
-“She is quite off her head. I should say, rather, that it is (‘allicrine Ivanovna, and not Sophia Semenovna, who is like tliat; but it’.s six of one and half a dozen of the other. As for Catherine Ivanovna, it’s a clear case of insanity. I assure you th.it she is positively deranged. They are all of them about to be taken to the st.ition-house, and you « an imagine the efiee: thjft 'will have on her. 'fhey are now by the w.itcrsido, neai the bridge—not f.xr horn Sophia .Semenovna’s. We are clo^e there.”
+“She is quite off her head. I should say, rather, that it is
+(‘allicrine Ivanovna, and not Sophia Semenovna, who is like tliat; but it’.s six of one and half a dozen of the other. As for Catherine Ivanovna, it’s a clear case of insanity. I assure you th.it she is positively deranged. They are all of them about to be taken to the st.ition-house, and you « an imagine the efiee: thjft 'will have on her. 'fhey are now by the w.itcrsido, neai the bridge—not f.xr horn Sophia .Semenovna’s. We are clo^e there.”
 
-I>y the 1*anal, not far from the br:(l:v% there was a crow'.j, nvi?iily composed of little boys and girls. Catherine Ivanovna's harsh and Inisky voice could already be lieard on the budge itself. Of a truth, the sight was sinuular cn mgu to attract the attention of the passers-by. Wearing a wretched s;raw-hat dre^ss-‘d in her old gown, over which she had thrown a shaw! bandana-fashion—Catherine Ivanovna justified but two well LebeziatnikofTs statements. She was exliausted and jianting.
+I>y the 1*anal, not far from the br:(l:v% there was a crow'.j, nvi?iily composed of little boys and girls. Catherine Ivanovna's harsh and Inisky voice could already be lieard on the budge itself. Of a truth, the sight was sinuular cn mgu to attract the attention of the passers-by. Wearing a wretched s;raw-hat dre^ss-‘d in her old gown, over which she had thrown a shaw! bandana-fashion—Catherine Ivanovna justified but two well
+LebeziatnikofTs statements. She was exliausted and jianting.
 Her consumptive face more than ever testified to her sufterings (for jKJople atlhcted with this malady look worse out in the open than in their own homes), and yet, notwithstanding her weakness, she was prey to an excitement whicii kept on momentarily increasing. She rushed towards her children^ scolded them .severely, and there, in i^rcscnce of every .,ne, busied herself with their cht^rcg.aphic and musical educa ion— reminded them why thpy ha'i to dance and sing, and then, grieved to find tliem so wanting m intelligence, set about l>eating them. These prpceedings she interrupted ^y addiessing the public. If amongst the crowi;^ she happened to ! ee a fairly well dressed nia^, she would hasten to explain to him to what exiremities the children “of a noble, nay, even aristocratic, family” were reduced. Did she hear laughter or jeering remarks, she would forthwith turn on the propagators thereof, and lx.‘gin to bandy word^ with them.
 
 Many lookers-on certainly tittered—others shook their heads
@@ -7959,18 +8542,25 @@ CRIME AND PUNISHMENT.
 
 359
 
-—all inquisitely watched this erased woman surrounded by rrigh'enfd children. As for fryinpr-pan, Lebeziatyikofl had made a mistake—at all events, Kuskolnikoff saw none. By way of acrompaniment, Catherine Ivanovna would heat ker hands in lime, whilst Poletchka sang and T^ena and Kolia danced. Sometimes she would even try and sing, but as a regular thing siie would, after a note or two, be interrupted by a fit of coughi»>g : this would throw her in dcsp>air—lead her to (virse her malady, whilst rendering her incapable of checking her tears. But what more especially pul her out of temper were the tears and fear of Kolia and Lena. As Lel)eziatnikof! had said, she had done her best to dress her children after the f:ishion of street singers. Her little boy wore a sort of red-anduhile turban to represent a Turk. Not having stvifi* ('nougjli to make Lena a dress, she had confined her adornments to a red I'cad-dre^s, or, to i^peak more accrurately, to the nightcap of the ’.ite Simon Zakharitch. 'I’his article w.'is decoratgj with a white ostiich feather which once upon a tmif had belonged to Catherine Ivanovna’s grandmcllier, and which she had f)rcsevved up to the present m her trunk as a precious heirloom.
-J’olctchka w'ore her everyday dre.ss. .She never left hej^ mother's side, guessing her nwntal derangement, and, looking It her timidly, strove to spate her the sigiit of her tears. The ( iii; I was alja/iu d to Imd iic.self thus in the streets, in the midst of crowd.s. Sonia kept close to Catheiine Ivanovna, afid in>ccasingly implored her to conn; honje with her. J3ut Catheiine remnined inff’^ xible.
+—all inquisitely watched this erased woman surrounded by rrigh'enfd children. As for fryinpr-pan, Lebeziatyikofl had made a mistake—at all events, Kuskolnikoff saw none. By way of acrompaniment, Catherine Ivanovna would heat ker hands in lime, whilst Poletchka sang and T^ena and Kolia danced. Sometimes she would even try and sing, but as a regular thing siie would, after a note or two, be interrupted by a fit of coughi»>g : this would throw her in dcsp>air—lead her to (virse her malady, whilst rendering her incapable of checking her tears. But what more especially pul her out of temper were the tears and fear of Kolia and Lena. As Lel)eziatnikof! had said, she had done her best to dress her children after the f:ishion of street singers. Her little boy wore a sort of red-anduhile turban to represent a Turk. Not having stvifi* ('nougjli to make Lena a dress, she had confined her adornments to a red
+I'cad-dre^s, or, to i^peak more accrurately, to the nightcap of the ’.ite Simon Zakharitch. 'I’his article w.'is decoratgj with a white ostiich feather which once upon a tmif had belonged to
+Catherine Ivanovna’s grandmcllier, and which she had f)rcsevved up to the present m her trunk as a precious heirloom.
+J’olctchka w'ore her everyday dre.ss. .She never left hej^ mother's side, guessing her nwntal derangement, and, looking
+It her timidly, strove to spate her the sigiit of her tears. The ( iii; I was alja/iu d to Imd iic.self thus in the streets, in the midst of crowd.s. Sonia kept close to Catheiine Ivanovna, afid in>ccasingly implored her to conn; honje with her. J3ut
+Catheiine remnined inff’^ xible.
 
 “Don’t talk to me, Soma I she vv»mld exclaim, coughing.
 “You don’t know what you ask. you are more like a chil^.
-Have I not told you that 1 would on no account go back to dial drunken Gennaii w'oman ? Everybody, the wlmle of the town, shall see re.iuccd to beegary the children of a hi]^h-ljiorn 'alher, who h^y.diy served his coiirdry^Iuring Ins liftiime, and vvno may l>e said to liave died in her service.” (Cathenne Ivanovna bad already succeeded ii\ worming this idea into her head, and it wouAd now have been impossible to make her relinquish it.) “l.et^that good for-noihing General be vune*s of our distress! But you must be silly, Sonia! And you wish us to live on you? No! wc have ijportged quite enough as it isl Is that you, Rodion Romanovitch?” she exclaimed on Slicing the latter; and, dartmg towards htoiy she cried: “Do make that silly goose understand that this is our^ best !
+Have I not told you that 1 would on no account go back to dial drunken Gennaii w'oman ? Everybody, the wlmle of the town, shall see re.iuccd to beegary the children of a hi]^h-ljiorn 'alher, who h^y.diy served his coiirdry^Iuring Ins liftiime, and vvno may l>e said to liave died in her service.” (Cathenne
+Ivanovna bad already succeeded ii\ worming this idea into her head, and it wouAd now have been impossible to make her relinquish it.) “l.et^that good for-noihing General be vune*s of our distress! But you must be silly, Sonia! And you wish us to live on you? No! wc have ijportged quite enough as it isl Is that you, Rodion Romanovitch?” she exclaimed on
+Slicing the latter; and, dartmg towards htoiy she cried: “Do make that silly goose understand that this is our^ best !
 
 36 o
 
 CRIME AND PUNISHMENT.
 
-Pt*">j)le give alms to organ-grinders, don’t they ? And they will be sure to distinguish us trom them; people will know that we are high-born folk in distress, and, mark my words, that vile General will yet have to go about his business ! We intend hanging about his place every day, and when the Emperor passes there, I will thfiow myself at his feet and draw his attention to my children, and implore his protection in tbrir behalf. He is the father of the friendless, and what’s more, he is merciful ~ you’ll see how he will protect us. .And
+Pt*">j)le give alms to organ-grinders, don’t they ? And they will be sure to distinguish us trom them; people will know that we are high-born folk in distress, and, mark my words, that vile General will yet have to go about his business ! We intend hanging about his place every day, and when the
+Emperor passes there, I will thfiow myself at his feet and draw his attention to my children, and implore his protection in tbrir behalf. He is the father of the friendless, and what’s more, he is merciful ~ you’ll see how he will protect us. .And
 
 us for that atrocious General- Lena, keep straight I Now,
 
@@ -7979,7 +8569,8 @@ Kolia, just you go thron/h tiiat step once more! And what raav you be whining an
 (Talheripe herself was almost in tears (this did not, howevt-.
 [jrevent her incessant chattel) whilst drawing Raskolnikoffs attiAition to her woebegone charges. The young man did his best to persurule her to go home again; thinking to appeal to tier vanity, he even reminded her 'that it was not seemly tn ramble about piililic thoroughfaurs like so many organ-grinders, especially in the case of persons purposing to open a boardingschool for young ladies of rank.
 
-“A boarding-school—hah! hah! hah! What a joke I ” ex¬ claimed Catherine Ivanovna, who was immediately taken with a violent coughing-fit. “No, Rodi«m Rbnianovitch, that vision lias collapsed ! Everybody has fors.akcn us! And as for that Gbneral—you must know, Rodion Ronianovitch, that I threw at his head the inkstand which I iound on the hall-table side by side with the sheet on which visitors registered their ponies.
+“A boarding-school—hah! hah! hah! What a joke I ” ex¬ claimed Catherine Ivanovna, who was immediately taken with a violent coughing-fit. “No, Rodi«m Rbnianovitch, that vision lias collapsed ! Everybody has fors.akcn us! And as for that
+Gbneral—you must know, Rodion Ronianovitch, that I threw at his head the inkstand which I iound on the hall-table side by side with the sheet on which visitors registered their ponies.
 And wh'en I had inscribed mine, I threw the ink-well and ran awav. Oh I the contwiptible cowards! But I snap my fingers at the lot ol them, for I shall support my own children, and nobody shall catch mv bowing and scraping I has
 
 had more than enough to put up with!” she added, drawing his attention to Sonia. “Poletchka, how much money have we got together? Show your takings! What! only two kopecks? Scurvy lot I Tljey give nothing, but persist, for all that, in following us about, whilst making game of us all the time! Now, what* can that idiot be laughing at?” (She pointed to some one in the crowd.) ’’But it's all Kolia’s
@@ -8030,7 +8621,8 @@ care of the money, Poletclika. You sec there arc still generous and high-minded 
 • People are not allowed to tau.-.., scandal in the strecl.s.
 M iiul your behaviour, if you please ! ” *
 
-“Mind your own behavi<.ur! I am in the same pomion as Oigan grinders; please leave me alvnc ! ” •*
+“Mind your own behavi<.ur! I am in the same pomion as
+Oigan grinders; please leave me alvnc ! ” •*
 
 “Oigun grinders must have a licenccv you have gut none, and you cause a crowd to gather. What is >uar address ?”
 
@@ -8042,7 +8634,8 @@ CRIME AND PUNISHMENT. 363
 
 man in the cloak; ** permit me to accompany you home; you are not in your place in this c^&wd—you are ill.” ,
 
-“ Sir, you know nothing; allow me to inform you I ” cried Catherine Ivanovna. *'\Ve are going to the Nevsky Proainjct.
+“ Sir, you know nothing; allow me to inform you I ” cried
+Catherine Ivanovna. *'\Ve are going to the Nevsky Proainjct.
 Sonia, Sonia! Where is she gone to? What is she crying about? What ever is the letter with you all? Kolia, i.ena, where are you?” she inquired, with sudden atixiety.
 
 Foolish, foolish children ! Kolia 1 Lena! What has become of them ? ”
@@ -8060,10 +8653,16 @@ obstacle, and she fell. *
 A crowd was not slow in gathering round both women.
 Ra'^kolnikoff and Lel vziatnikoiT were the first to hurry up, in .liidition to the oKiciai and the constable. *' Move on, move on 1 ” the latter continued to exclaim, whilst doing his best to drive away the lookers on. But, on careful examination, it transpired that Catherfhe Ivanovna had not been hurt in the. way Sonia had fancied, and tlvat the blood which stained the pavement had spurted from her Iuiig.'>. •
 
-“ 1 know what that means,” whispeied the gentleman in the cloak to the tw'O young men, “that is comsumptioi); blood spurts out in that manner, and then the patient gets Choked.
-Not so very long ago, I saw an instance oi it at the house of a L.dy-relative. She lost close ui)on a pint of blood t[uite unexpectedly. Nothing can be d^ie for her. She will die,” “This way, this way, to my lodgings!” implored Sonia.
+“ 1 know what that means,” whispeied the gentleman in the
+cloak to the tw'O young men, “that is comsumptioi); blood
+spurts out in that manner, and then the patient gets Choked.
+Not so very long ago, I saw an instance oi it at the house of a
+L.dy-relative. She lost close ui)on a pint of blood t[uite
+unexpectedly. Nothing can be d^ie for her. She will die,”
+“This way, this way, to my lodgings!” implored Sonia.
 “That is where I am living, TUi second house, rny Ir.dging.
-Quick, quick ! Sena for a medical man. Good Lord 1 ” the Went on, going from one to another
+Quick, quick ! Sena for a medical man. Good Lord 1 ” the
+Went on, going from one to another
 
 Thanks to the active intervention of the cloaked officer, matter!^ were soon arranged; even the cpnstable helped to move Catherine Ivanovna. She was, however,^nearly dead
 
@@ -8071,13 +8670,20 @@ Thanks to the active intervention of the cloaked officer, matter!^ were soon arr
 
 when placed on Sonia's bed. The hemorrhage continued for some little time, but the patien\ soon came to herself again.
 In addition to Sonia and Raskolnikoff, I^beziatnikoff and the official entered the room. They were soon joined by the constable, after having first dispersed the idlers, several of wlvom had accompanied the 'dreary procession as far as the doorway. Poletchka came back, leading the two trembling and weeping fugitives. KapernasumofPs people likewise hurried in; the tailor,, a lame and one-eyed man, was a singular type, with hair and beard like pig’s bristles ; hie wife .seemed scared, which was, however, her normal look; the cliildrcn’s faces expressed a condition of stupefied surprise.
-Suddenly Svidrigaiioff appeared amongst those present. Not knowing that he inhabited this house, and not remembering having even seen him in the crowd, Raskolnikoff was greatly surprised at their meeting. There wah a talk as to the advisabilitv of sending for a doctor and a piiest. The gentle¬ man in the cloak, however, considered the resources of art of ho avail under the circumstances, and .said as much to Raskolnikoff; nevertheless, he did what was necessary to pbtain for the patient both spiritual and medical assistance, it was KapcrnasuinulT who took upon himself to go in search of a medical man. Catherine Ivanovna was now, fortunately, somewhat more at east-, and the hemorrhage had ceased for the time being. 'i'he wretched woman cast a sickly, but sharp and penetrating look on Sonia, who, pale and trembling, was sponging her brow with a handkerchief. At last she begged to be propped up. In this position they raised her on the bed, holding her on both sides.
+Suddenly Svidrigaiioff appeared amongst those present. Not knowing that he inhabited this house, and not remembering having even seen him in the crowd, Raskolnikoff was greatly surprised at their meeting. There wah a talk as to the advisabilitv of sending for a doctor and a piiest. The gentle¬ man in the cloak, however, considered the resources of art of ho avail under the circumstances, and .said as much to
+Raskolnikoff; nevertheless, he did what was necessary to pbtain for the patient both spiritual and medical assistance, it was KapcrnasuinulT who took upon himself to go in search of a medical man. Catherine Ivanovna was now, fortunately, somewhat more at east-, and the hemorrhage had ceased for the time being. 'i'he wretched woman cast a sickly, but sharp and penetrating look on Sonia, who, pale and trembling, was sponging her brow with a handkerchief. At last she begged to be propped up. In this position they raised her on the bed, holding her on both sides.
 
 “Where are the children?” she asked in a feeble voice.
 “Have you brought them home, Polya? Oh, the silly creatures!
-And what could have induced you to run away ? ” Once more blood covered her parched lips. She looked round the room.
-“ And this is how you live, is it, Sonia ? I had not even paid you a single visit, and to come under such circumst^ces! ” She cast a pitying glance on the girl. “Wc l.ave lived on you, Sonia. Polya, Lena, Kolia, cipme here, ^ere they are, Sonia, take them all. I entrust them to your hands. I am wearied !
-I'he game is up I Let m<^go, let me die in peace.’* She was obeyed; and sank back on her pillow.
+And what could have induced you to run away ? ” Once more
+blood covered her parched lips. She looked round the room.
+“ And this is how you live, is it, Sonia ? I had not even paid
+you a single visit, and to come under such circumst^ces! ”
+She cast a pitying glance on the girl. “Wc l.ave lived on you,
+Sonia. Polya, Lena, Kolia, cipme here, ^ere they are, Sonia,
+take them all. I entrust them to your hands. I am wearied !
+I'he game is up I Let m<^go, let me die in peace.’* She was
+obeyed; and sank back on her pillow.
 
 “What say you?-^a priest? I am not in need of one. Do any of you happen to have a rouble to spare ? My conscience
 
@@ -8100,7 +8706,8 @@ All, yes, indeed! What more ran thtr silly creature watit ? 11 ere'is something 
 
 '* * In a D.aghestanian valb-y, bi'Mcath a torrid sun-'
 
-Hew 1 used to like itl Poletchka, dear, your mrdher loved ilbii ballad to distraction! Your father used to sing it before vi*e were married. Happy days! That shall be our song I But how?—what? Wlr^', 1 have forgotten, can’t you remind me of the rest ? ”
+Hew 1 used to like itl Poletchka, dear, your mrdher loved ilbii ballad to distraction! Your father used to sing it before vi*e were married. Happy days! That shall be our song I
+But how?—what? Wlr^', 1 have forgotten, can’t you remind me of the rest ? ”
 
 And, a prey to terrible excitement, she strove to sit up on t'.e bed. At last, in a har^^h, broken, and unmusical voice, she commenced, drawing breath at every word, whilst^l^r face expressed increasing terror : ^
 
@@ -8114,14 +8721,16 @@ Sore wounded in ihc t<reast-
 
 •
 
-Suddenly Gathering lvan*jvna dburst into tears, and with poignant grief she criea, "Your Excellency, protect the orphans 1 in memory of former hospitality received at the hands ot Simon Zakharitch! It might even be called princely ? Ah! ” she shuddered forth all of a sudden and as if trying to rcrnll where she was; then she looked with a sort of anguish a( all the by^
+Suddenly Gathering lvan*jvna dburst into tears, and with poignant grief she criea, "Your Excellency, protect the orphans 1 in memory of former hospitality received at the hands ot Simon
+Zakharitch! It might even be called princely ? Ah! ” she shuddered forth all of a sudden and as if trying to rcrnll where she was; then she looked with a sort of anguish a( all the by^
 
 366 CRIME AND PUNISHMENT.
 
 slanders, but only recognized Sonia, and seemed surprised to see her there, ** Sonia, Sonia\” she exclaimed in gentle and tender accents: S<;nia, dearest, are you here ? She was once more propped up. *' Enough ! All is over 1 I am done for I ” cried the sick woman with an accent of bitter despair, and she allowed her head to sfnk again on the pillow.
 
 Once more she became drowsy, but it was not for long.
-Her ghastly and fleshless face fell back, her mouth opened, i:er legs stretched convulsively, she heaved a heavy sigh, and died. Sonia, more dead than alive herself, threw herself on the corpse, clutched it in her arms, and leaned her head on the (lead woman’s lean bosom. Poletchka, in her turn, kissed her mother’s feet, in the midst of sobs. Too young as yet to xi^d^rstand what had happened, Kolia and Lena had none the less a suspicion of a terrible catastrophe They twined their arms round each other's necks, and, after havitig looked hard at one anpther, burst into tears. 'I’hc dresses they wore wer*' their aciobatic suits; the one in n turban, the other wearing a ni^tcap trimmed with an ostrich'feaihcr. How did the “honorary certificate” get all at once on the bed, side by side *with Catherine Ivanovna ? For ttiere it was, on th*; pillow.
+Her ghastly and fleshless face fell back, her mouth opened, i:er legs stretched convulsively, she heaved a heavy sigh, and died. Sonia, more dead than alive herself, threw herself on the corpse, clutched it in her arms, and leaned her head on the (lead woman’s lean bosom. Poletchka, in her turn, kissed her mother’s feet, in the midst of sobs. Too young as yet to xi^d^rstand what had happened, Kolia and Lena had none the less a suspicion of a terrible catastrophe They twined their arms round each other's necks, and, after havitig looked hard at one anpther, burst into tears. 'I’hc dresses they wore wer*' their aciobatic suits; the one in n turban, the other wearing a ni^tcap trimmed with an ostrich'feaihcr. How did the
+“honorary certificate” get all at once on the bed, side by side *with Catherine Ivanovna ? For ttiere it was, on th*; pillow.
 Kaskolnikolf saw it witli his own eyes. He went towards thit window. Lebeziatnikoff hastened to do the same.
 
 “ Dead ! ” said Andreas Semenovitch.
@@ -8134,7 +8743,8 @@ Lebeziatnikoff immediately made* room, and discreetly moved away. Nevertheless, 
 “ A| for the whole of this business—I mean the burial, and
 so on—1 purpose l>cing responsible. You know that it will cost something, and I have told you before that 1 have mure than 1 want. Poletchka and the two younger ones 1 purpose getting into an orphanage,«where they will he taken goc% car'^ of. 1 siiall also invest a sum of flfteecn hundred roubles in
 favour of them all, till tbe time of |heir majority, so that
-Sophia Semenovna may have no anxiety on the score of their maintenance. As tor het, I purpose drawing her out of the mire, for she is a good creaturp, is she not ? Very well, tell Kuxodia Romanovna the use 1 have made of her money.'*
+Sophia Semenovna may have no anxiety on the score of their maintenance. As tor het, I purpose drawing her out of the mire, for she is a good creaturp, is she not ? Very well, tell
+Kuxodia Romanovna the use 1 have made of her money.'*
 
 Why sq generous ? ” asked Raskolniko£
 
@@ -8144,24 +8754,32 @@ CRIME AND PUNISHMENT.
 
 '*Sceptical as ever!” replied Svidriga'ilofif, with a laugh.
 Have 1 not told you that ttys money was of no use to me?
-Veiy well, then, give me credit for acting from humanity. But ()erhaps you do not admit anything of the kind? After aX,' he added, pointing to the corner where the corpse was resting “that woman, at all events, wdfb not * vermin,* like a rertti'* old money-lender. Do you grant that it was ‘better for her In die,* and that Looshin continued living to do infamous things?
+Veiy well, then, give me credit for acting from humanity. But
+()erhaps you do not admit anything of the kind? After aX,' he added, pointing to the corner where the corpse was resting
+“that woman, at all events, wdfb not * vermin,* like a rertti'* old money-lender. Do you grant that it was ‘better for her In die,* and that Looshin continued living to do infamous things?
 Wdihoui my help, for instance, Poletchka would be condemned lo the same existence as her sister."
 
-His somewhat spiteful tone of voice was full of suggestivLmeaning, and whilst speaking he did not take his eyes oi)' RnskolnikolTs face. 'I'he latter grt w p.ale, and felt a chill on ''earing almost the identical words he had made use of ixhl^is ('onversation with Sonia. He started back and eyed Svidri-L'ailofT with a singular look. “ How do you know that ?*' he stammered forth. •
+His somewhat spiteful tone of voice was full of suggestivLmeaning, and whilst speaking he did not take his eyes oi)'
+RnskolnikolTs face. 'I'he latter grt w p.ale, and felt a chill on ''earing almost the identical words he had made use of ixhl^is
+('onversation with Sonia. He started back and eyed Svidri-
+L'ailofT with a singular look. “ How do you know that ?*' he stammered forth. •
 
-“Why, 1 live there, on the other side of that wall,^in Madapie Resslich’s rooms. She is a dear old friend oJ mine.
+“Why, 1 live there, on the other side of that wall,^in
+Madapie Resslich’s rooms. She is a dear old friend oJ mine.
 
 I am So{>hia Semenovna’s next-door neighbour.*'
 
 “You art'?** * ,
 
-“ I am," continued Svidrigailoff, writhing with laughter, ■‘and I give you my word af honour, my dearest Rodion Romanovitrh, lliaT you have greatly inurested me. I told you we should meet again—in f^act, 1 had a foreboding to that eflc»'t. Well, we have met, as you sue And you shall .sec how well favoured 1 am, and that people can yet manage to live with me.”
+“ I am," continued Svidrigailoff, writhing with laughter, ■‘and I give you my word af honour, my dearest Rodion
+Romanovitrh, lliaT you have greatly inurested me. I told you we should meet again—in f^act, 1 had a foreboding to that eflc»'t. Well, we have met, as you sue And you shall .sec how well favoured 1 am, and that people can yet manage to live with me.”
 
 PART VI.
 
 CHAPTER I.
 
-This was a stran^<* time for RaskoInikoiT: it seemed as if a haze had fallen upon him, and wrapped him in an impenetrable and gloomy solituile. In recalling the time, long afterwards, hat tecollected that his powers of perception were dim and inelastic, and that this hazy condition lasted, with the excep¬ tion of rare intervals, rigiit up to the final catastrophe, lie was fuliy^convinccd tiiat his errors had been numerous in ma^iy cases—for example, as regards the date, time, and order of many events. At last, when trying to bring back reminis¬ cences of past times, and explaining them to himself, he was <often obliged to admit outside evidence to assist him. One incident he would confound with another, nr regard another as the consequence of an act which, perhaps, existed in his imagination only. At times he experienced a sickly dis¬ turbing fear which gradually worked itself up into a state of panic-stricken terror. Then he recollected that there were moments, hours, and even days when complete a{>athy hold Ijim, a complete contrast to the terror spoken of, and like to death itself.
+This was a stran^<* time for RaskoInikoiT: it seemed as if a haze had fallen upon him, and wrapped him in an impenetrable and gloomy solituile. In recalling the time, long afterwards, hat tecollected that his powers of perception were dim and inelastic, and that this hazy condition lasted, with the excep¬ tion of rare intervals, rigiit up to the final catastrophe, lie was fuliy^convinccd tiiat his errors had been numerous in ma^iy cases—for example, as regards the date, time, and order of many events. At last, when trying to bring back reminis¬ cences of past times, and explaining them to himself, he was <often obliged to admit outside evidence to assist him. One incident he would confound with another, nr regard another as the consequence of an act which, perhaps, existed in his imagination only. At times he experienced a sickly dis¬ turbing fear which gradually worked itself up into a state of panic-stricken terror. Then he recollected that there were moments, hours, and even days when complete a{>athy hold
+Ijim, a complete contrast to the terror spoken of, and like to death itself.
 
 In such days us these, far from wi.^hing clearly to survey his position, he strove to avoid all contemplation of his state.
 Such circumstances of daily life as required prompt solution, he was, of course, obli^d to be inter>^sied in, but he was only too glad to bury in oblivion and avoid just those questions which were for him of most vital moment PrincipJly the question of Svidriua'ilofT disturbed him—hft mind stopped at him. With SvidrigailofTs Ifearful and*too plainly expressed words in Sonia’s chamber, at the time of Catherine Ivanovna’s death, the thoughts of Raskolnikoff took a new departure.
@@ -8175,7 +8793,11 @@ and solitary part of the town, l^ld he found himself seated in a miserable drink
 
 Once, in passing some place, |;^e recollected that it was here
 on one occasion he had given a rendezvous to Svidrigailoff.
-One morning he rose before dawn and was astonished to find his bed had been under a bush, upon the bare earth; why he was there he knew not Casually, he came across SvidrigailofT twice during the few days following the death of Catbcrir.e Ivanovna—on both occasions near Sonia’s quarters, where Raskolniko/T aimlessly loitered. I'hey simply exchanged a few ordinary words, never approached the great point; it would seem that was avoided by common consent The boil^ T>f Catherine Ivanovna still lay in the room. SvidrigailofT in¬ formed RaskolnikofT that the children of Catherine Ivanovna W'ere provided for; that, thanks to some inllueiuial friends of his and the means of the orj^hans, they were placed in \icry good Ijands. He also touched upon Sonia, and promised him¬ self to visit RaskolnikofT, ^nd confer with him upon certain affairs. This conversatioti took place on the staircase. SvidrU* gailotT vras looking straight in Ra&kolnikofi’s eyes when, breakin" the silence in a low voice, the former asked;
+One morning he rose before dawn and was astonished to find his bed had been under a bush, upon the bare earth; why he was there he knew not Casually, he came across SvidrigailofT twice during the few days following the death of Catbcrir.e
+Ivanovna—on both occasions near Sonia’s quarters, where
+Raskolniko/T aimlessly loitered. I'hey simply exchanged a few ordinary words, never approached the great point; it would seem that was avoided by common consent The boil^ T>f
+Catherine Ivanovna still lay in the room. SvidrigailofT in¬ formed RaskolnikofT that the children of Catherine Ivanovna
+W'ere provided for; that, thanks to some inllueiuial friends of his and the means of the orj^hans, they were placed in \icry good Ijands. He also touched upon Sonia, and promised him¬ self to visit RaskolnikofT, ^nd confer with him upon certain affairs. This conversatioti took place on the staircase. SvidrU* gailotT vras looking straight in Ra&kolnikofi’s eyes when, breakin" the silence in a low voice, the former asked;
 
 “What has come over you, Rodion KomanovitcK? you listen, but seem to he in a daze; pluck up your spirits, n^an.
 We must have a talk together—pity 'tis I’m so busy. Ah!
@@ -8184,7 +8806,8 @@ Rodion Romanovjtclj,” a<lded he suddenly, “how oecessaty it is to a man to h
 He stepped aside to make room for a priest and his clerk, who came to perform the service of the dead. Svidrigailoflf was particular that this duty should be performed twice h day.
 They parted, and, after a moment of indecision, Rnskolnikofif followed the pope into Sonia's room. * He stood upon the threshold. The service commenced softly and sad. The idea of death always invoked in RaskolnikofT a sort of mystical awe, which had always kept him away from such celebrations.
 Besides, now there was $omethin| still more awful to him.
-He looked on the children ; all were on their knees round the body. Poletchka cried. Near thehi, and silently weeping Sonia prayed. “All these days she has never looked at me, or spoken a word," Raskolnikoff suddenly th*ought The sun •hone clearly into the room, the fumes of the incinse rolled
+He looked on the children ; all were on their knees round the body. Poletchka cried. Near thehi, and silently weeping
+Sonia prayed. “All these days she has never looked at me, or spoken a word," Raskolnikoff suddenly th*ought The sun •hone clearly into the room, the fumes of the incinse rolled
 
 370 CRIME AND PUNISHMENT.
 
@@ -8210,7 +8833,9 @@ like you, unless you are a lunatic-”
 
 Have you seen them lately ? ” 4
 
-"Just now. Have you not seen them all this time? 1^11 me now, where do you hide yourself all day ? I myself have been here three times to-day. Your mother was taken very ill 1 ..5t evening, but she would See you. Euxodia Romanovna did ^ all she could to dissuade. Nothing would prevent her. *If he is ill and his mind is deranged, who is there to nurse him if not his own mother ? ’ She was dreadfully agitated, and as we could not leave her alone, we all came over here and tried to soothe her all the way. Behold, you were out 1 She sat down and waited ten minutes m silence. At last she stood up and said, * If he can go out, he is not ill, his mother is forgotten, it does not become me to sue for his alTection—let us go away r When at home again, she began crying bitterly. * 1 see,' she said, ’his time is not for us.’ Her idea is that •jophia Semenovna is either your fiancie or you/ mistress. 1 called on her to see how things stood. 1 went and saw a cofhn and a host of wailing children. Sophia was busy putting them into mourning, but you were not there 1 « 1 returned and reported the result to Euxodia Romanovna. Evidently, love was not the explanation—more^probably tbs other reason, and, now, 1 behold you coolly sitting here, devouring boiled beef, as if you had not tasted food for days. Your cental condition does n<A interfere with your appetite—;but you are not mad. No, no, ril swear. Nevertheless, I’ve done with you, and am not going to ^ crack my head over your mysteries, l^only came
+"Just now. Have you not seen them all this time? 1^11 me now, where do you hide yourself all day ? I myself have been here three times to-day. Your mother was taken very ill 1 ..5t evening, but she would See you. Euxodia Romanovna did ^ all she could to dissuade. Nothing would prevent her. *If he is ill and his mind is deranged, who is there to nurse him if not his own mother ? ’ She was dreadfully agitated, and as we could not leave her alone, we all came over here and tried to soothe her all the way. Behold, you were out 1 She sat down and waited ten minutes m silence. At last she stood up and said, * If he can go out, he is not ill, his mother is forgotten, it does not become me to sue for his alTection—let us go away r
+When at home again, she began crying bitterly. * 1 see,' she said, ’his time is not for us.’ Her idea is that •jophia
+Semenovna is either your fiancie or you/ mistress. 1 called on her to see how things stood. 1 went and saw a cofhn and a host of wailing children. Sophia was busy putting them into mourning, but you were not there 1 « 1 returned and reported the result to Euxodia Romanovna. Evidently, love was not the explanation—more^probably tbs other reason, and, now, 1 behold you coolly sitting here, devouring boiled beef, as if you had not tasted food for days. Your cental condition does n<A interfere with your appetite—;but you are not mad. No, no, ril swear. Nevertheless, I’ve done with you, and am not going to ^ crack my head over your mysteries, l^only came
 
 37*
 
@@ -8258,7 +8883,8 @@ CRIME AND PUNISHMENT.
 
 373
 
-despeiatQ venture. Cftn it really be that Dounia is privy to it all? Then he added aloud., weighing each word : Euxodia Romanovna comes here to see you, and you yourself wish to see a man who says you want air. Perhaps that letter ci2me from some such person ? ” he said, apart.
+despeiatQ venture. Cftn it really be that Dounia is privy to it all? Then he added aloud., weighing each word : Euxodia
+Romanovna comes here to see you, and you yourself wish to see a man who says you want air. Perhaps that letter ci2me from some such person ? ” he said, apart.
 
 “What letter?” "
 
@@ -8274,7 +8900,8 @@ They were both silent a minute. •» ,
 
 “Tell me, 1 be^ wh^re have you gleaned this, and why you take so much interest in the affair?” asked Kaskolnikoff wi^ii evident emotion.
 
-“ What a question, Porphyrias told me among other person He knows all about it.”
+“ What a question, Porphyrias told me among other person
+He knows all about it.”
 
 “ Porphyrius ? ”
 
@@ -8290,7 +8917,8 @@ They were both silent a minute. •» ,
 
 was a time when 1 thought’ — Ah! Well- Some other
 
-time. What need is there to^drink, you intoxicate me without wine. I am drunk, Rodka,*without wine, 4 am drunk. Ahl Good-bye. 1 will come again very soon.” He departed.
+time. What need is there to^drink, you intoxicate me without wine. I am drunk, Rodka,*without wine, 4 am drunk. Ahl
+Good-bye. 1 will come again very soon.” He departed.
 
 N
 
@@ -8320,9 +8948,11 @@ CKIMK AND PUNISUMKNT.
 
 ** We thaii lee—we shall see! '* said he to himself. He opened the door, and encountered Pofphyrius face to face. .The latter entered. Raskolnikoff staggered for a moment, but quickly recovered. The visit did not dismay him. ** Perhaps this is the finale, but why does he come upon me like a cat, with muffled tread? Can he have b^en listening?*' •
 
-“You did not expect visitors, Rodion Komanuviich?" said Porpbyrius, smiling graciously. '* 1 have been thinking for a long time oi calling on you, and, as I was passing, I thought I might drop in for a few minutes. Where are you off to? 1 won't detain you long, only the time to smoke .t cigaictie, if you will allow me ? ’*
+“You did not expect visitors, Rodion Komanuviich?" said
+Porpbyrius, smiling graciously. '* 1 have been thinking for a long time oi calling on you, and, as I was passing, I thought I might drop in for a few minutes. Where are you off to? 1 won't detain you long, only the time to smoke .t cigaictie, if you will allow me ? ’*
 
-“Be seated, Porphyrius Petroviich, be seated,” said RaskolnikoCf to his guest, assuming such an air of friendship that he himself could have been astonished at his own affability. tRus the victim, in fear and trembling for his life, at la^t does not feel the knife at his throat. He seated himself m front of Porphytius, and gazed upon him without flinching. Porphvrius blinked a little, and commenced rolling his cigarette.
+“Be seated, Porphyrius Petroviich, be seated,” said RaskolnikoCf to his guest, assuming such an air of friendship that he himself could have been astonished at his own affability. tRus the victim, in fear and trembling for his life, at la^t does not feel the knife at his throat. He seated himself m front of
+Porphytius, and gazed upon him without flinching. Porphvrius blinked a little, and commenced rolling his cigarette.
 
 **Speak! s()eak I *' Raskolnikoff mutely cried in his heart.
 “What are you going to say?”
@@ -8330,7 +8960,8 @@ CKIMK AND PUNISUMKNT.
 CHAPTER II.
 
 “On I these cigarettes 1” Porphyrius Petroviich commenced at last, " they'll be the death of in^ and yet I can't give them up I 1 am always coughing—a tickling in the throat is setting m, and 1 am asthmatical. 1 have been to consult Boikine of late; he examines every one of his patients at least ha)f*an hour at a time. After having thumped and bumped me about Tor ever so long, he told me, amongst other things: * Tobacco is a bad thing for you—your lungs are affected.' Tiiat's all very w'cll, but how am I to go without my tobacco? What am 1 to use as a substitute?* Unfortunately I can’t drink, hah! hah!
-Everything is relative^ 1 suppose, Rodion Romanoviich ? ” “There, be is beginning with some more of his legal palaver 1 “ Raskolnikoff growled to ^imself. His late interview with the magistrate sud^nly occurred to him, at which anger affected his mind. * «
+Everything is relative^ 1 suppose, Rodion Romanoviich ? ”
+“There, be is beginning with some more of his legal palaver 1 “ Raskolnikoff growled to ^imself. His late interview with the magistrate sud^nly occurred to him, at which anger affected his mind. * «
 
 you know, by-the^by, that 1 called on ypu the night
 
@@ -8340,9 +8971,12 @@ CRIME AND PUNISHMENT.
 
 before last?” continued Forphyrius, looking about “ I was in this very room. I happened t6, be coming this way, just as 1 am going to-day, and the idea struck me to drop in. Your do^r was open—I entered, hoping to see you in the course of a few minutes, but went away again without leaving my name with your servant. Do you neVer shut your place ? "
 
-Raskolnikoff’s face grew gloomier and gloomier. Porphyrius Petrovitch evidently guessed what the latter was thinking alK)ut
+Raskolnikoff’s face grew gloomier and gloomier. Porphyrius
+Petrovitch evidently guessed what the latter was thinking alK)ut
 
-“ I have called, my dear Rodion Romanovitch, just to clear things up a bit 1 owe you an explanation,” he went on, smiling and gently slapping the young man on the knee; but almost at the self-same moment his face assumed a serious and ev^n sad expression, to RaskolnikofiTs great astonishment, to whom the magistrate appeared in quite a different light “At our last interview, an unusual scene took place between us, Rodion. rl somehow feel that I did not behave very well to yoiL You remember, I dare say, how we parted; we were ()Oth more or less excited. I fear we were wanting in the most common courtesy, and yet we are both of us gentlemen.”
+“ I have called, my dear Rodion Romanovitch, just to clear things up a bit 1 owe you an explanation,” he went on, smiling and gently slapping the young man on the knee; but almost at the self-same moment his face assumed a serious and ev^n sad expression, to RaskolnikofiTs great astonishment, to whom the magistrate appeared in quite a different light “At our last interview, an unusual scene took place between us,
+Rodion. rl somehow feel that I did not behave very well to yoiL You remember, I dare say, how we parted; we were
+()Oth more or less excited. I fear we were wanting in the most common courtesy, and yet we are both of us gentlemen.”
 
 , “ What can he be driving at now f ” Raskolnikoff asked him¬ self, continuing his inquisitive scrutiny of Porphyrius.
 
@@ -8364,7 +8998,10 @@ What occurred there has been told me with the utpio;;t accuracy by some one who-
 Very well, then, how, under such circumstances, could a man help becoming biassed? *One swallow does not make a summer,’ as the English proverb says: a hundred suppositions do not constitute one single proof. Reason speaks in that way, 1 admit, but let a man try to subject prejudice to reason.
 An examining magistrate, after all, is only a man—hence given to prejudice.
 
-** 1 also remembered, on the occasion in question, the artigIc you had published in some review. That virgin effort of yours, I assure you, 1 greatly enjoyed—as an amateur, however, be it understo^. It was redolent of sincere conviction,* of genuine enthusiasm. The article was evidently written some 8lceples.s night under feverish conditions. Thaf author, 1 said to myself, whikt reading it, will do better things than that. How, now, 1 ask you, could I avoid connecting that with what followed upon H? Such a tendency was but a natural one. Am 1 saying anything 1 should not? Am I*at this moment committing myself to any definite statement? I do no more than give utterance to a thought which struck me at the time. What may 1 ^.thinking about now ? Nothing—or, at all events, what is IjkMyjpOunt to it. For the time being, P have to deal with there are facts wi.ich implicate him—what are facts,
+** 1 also remembered, on the occasion in question, the artigIc you had published in some review. That virgin effort of yours,
+I assure you, 1 greatly enjoyed—as an amateur, however, be it understo^. It was redolent of sincere conviction,* of genuine enthusiasm. The article was evidently written some 8lceples.s night under feverish conditions. Thaf author, 1 said to myself, whikt reading it, will do better things than that. How, now, 1 ask you, could I avoid connecting that with what followed upon
+H? Such a tendency was but a natural one. Am 1 saying anything 1 should not? Am I*at this moment committing myself to any definite statement? I do no more than give utterance to a thought which struck me at the time. What may 1 ^.thinking about now ? Nothing—or, at all events, what is
+IjkMyjpOunt to it. For the time being, P have to deal with there are facts wi.ich implicate him—what are facts,
 
 378
 
@@ -8375,9 +9012,11 @@ after all? If I tell you all this /low, as I am doing, I do so. I assure you, mo
 "And you remember, of course, Mr. Razoumikhin’s chatter-
 in|^?« Wc bad purposely informed him of some of our sus¬
 picions, hoping that he might make you uneasy, for we knew perfectly well that Razoumikhin would not be able to contain his indignation. ZametoH*, in particular, had been struck by youi boldness, and it certainly was a bold thing for a person to exclaim all of a sudden in an ojien irakiir: ' I am an assassin 1 ’ That was really too much of a good thing. Well, I waited for ytiu with trusting patience, and, id and behold, Providence sends you! How my heart did beat when 1 saw you coming!
-Now, 1 a.sk you, where was the need of your coming at that time at all? If you remember, you came in laughing immo¬ derately. 'I'hat laughter gave me food for thought, but, had 1 not been vciy prejudiced at the time, 1 should have taken no notice of it. And as for Mr. K.'izoumikhin on that occasion— aivi the stone, the stone, you will remember, under which the stolen things are iudden? 1 fancied 1 can see it from here; it is somewhere in a kitchen-garden—it was a kitchen-garden you mentioned to Zametoff, was it not? And then, when your article was broached, we fancied we discovered a latent thought beneath every word yoti uttered. That was the way, Rodion Romanovitch, that my conviction grew little by little. And yet,’ said 1 to myself, * all 'that may be explained in ^ite a different way, and perhaps more rationally.After all, a real
+Now, 1 a.sk you, where was the need of your coming at that time at all? If you remember, you came in laughing immo¬ derately. 'I'hat laughter gave me food for thought, but, had 1 not been vciy prejudiced at the time, 1 should have taken no notice of it. And as for Mr. K.'izoumikhin on that occasion— aivi the stone, the stone, you will remember, under which the stolen things are iudden? 1 fancied 1 can see it from here; it is somewhere in a kitchen-garden—it was a kitchen-garden you mentioned to Zametoff, was it not? And then, when your article was broached, we fancied we discovered a latent thought beneath every word yoti uttered. That was the way, Rodion
+Romanovitch, that my conviction grew little by little. And yet,’ said 1 to myself, * all 'that may be explained in ^ite a different way, and perhaps more rationally.After all, a real
 
-r \iof, however slight, would be far more valuable.* But, when beard all about the ^ll-ringing, my doubts vanished; 1 fancied I had the indispensable proof, and did not seem to care for further investigation. r ;
+r \iof, however slight, would be far more valuable.* But, when beard all about the ^ll-ringing, my doubts vanished; 1 fancied
+I had the indispensable proof, and did not seem to care for further investigation. r ;
 
 " At that moment, I would willingly have paid a thodi|M
 roubles out ef my own pocket to have seen you, with mgf
@@ -8389,13 +9028,17 @@ CRm£ ANU PUNISHMENT.
 eyes, walking close to that mao had called you an assafsin,
 and jto whom you did not d^e |o give the lie I I j&drait that
 the ravings and sayings of a person sufiTering from delirium should not be taken too seriously. Then, Rodion RomaiiCK vitch. how could you be surprised at my conduct towards you ?
-And why, pray, call on me theiff? Some demon, 1 fancy, must assuredly have impelled you to do so, and, of a truth, if Mikolka had not separated us. You remember his coming in, do you not? It was more like a clap of thunder I And how did 1 receive him ? You remember that I did not attach the least faith to his statements, don't you ? When you bad gone, 1 continued cross-questioning him. His replies on certain points were of so topical a character that 1 was astonished myself; his utterances, however, left me quite incredulous §nd I continued like a rock in my previous convictions."
+And why, pray, call on me theiff? Some demon, 1 fancy, must assuredly have impelled you to do so, and, of a truth, if
+Mikolka had not separated us. You remember his coming in, do you not? It was more like a clap of thunder I And how did 1 receive him ? You remember that I did not attach the least faith to his statements, don't you ? When you bad gone, 1 continued cross-questioning him. His replies on certain points were of so topical a character that 1 was astonished myself; his utterances, however, left me quite incredulous §nd
+I continued like a rock in my previous convictions."
 
 *‘Razouniikhin told me, however, just now, that at present you are convinced of Mikolka’s guilt—you yourself having assured him so!" He could not continue, his breath fgiled
 
 hinj-
 
-**Mr. Razoumikhin !" exclaimed Porphyrius Petrovitch, who seemed quite happy to hafe at last heard an observation contp from RaskolnikofiT. ** Hah I hah ! What I had to do was to get rid of Mr. Razoumikhin, who used to come to me with a long face, and who has nothing to do with this matter. 1 would rather leave him out, with your permission. As for Mikolka, would you like to know what he is like, or at least my notion of him ? Fir.st*of all, he is more like a child—he has not yet forgotten baby-ways. Without being exactly of craven disposition, he is as sensitive as an artist. Don’t laugh iri give him that character. He is unaffected, lively, whimsical When he is in his village he sings, dances, tells strifieg, which the country-lads round and about c^me and hear. He will drink till he loses his senses—not, I must tell you, that he is a sot, but because he cannot throw off the force of example when he is with his fellows. He cannot* realize having committed a theft by taking (5bssession of the jewel-case he came across.
+**Mr. Razoumikhin !" exclaimed Porphyrius Petrovitch, who seemed quite happy to hafe at last heard an observation contp from RaskolnikofiT. ** Hah I hah ! What I had to do was to get rid of Mr. Razoumikhin, who used to come to me with a long face, and who has nothing to do with this matter. 1 would rather leave him out, with your permission. As for
+Mikolka, would you like to know what he is like, or at least my notion of him ? Fir.st*of all, he is more like a child—he has not yet forgotten baby-ways. Without being exactly of craven disposition, he is as sensitive as an artist. Don’t laugh iri give him that character. He is unaffected, lively, whimsical
+When he is in his village he sings, dances, tells strifieg, which the country-lads round and about c^me and hear. He will drink till he loses his senses—not, I must tell you, that he is a sot, but because he cannot throw off the force of example when he is with his fellows. He cannot* realize having committed a theft by taking (5bssession of the jewel-case he came across.
 
 * As I found it lying^n the ground,' he says, * I had a perfect
 right to take it'
@@ -8466,7 +9109,9 @@ nothing by it. The second object of my visit-
 
 **Well, and what may that be?” asked Raskolnikoff, panting.
 
-1 have already told you. I was anxious to account for niy behaviour, not wishing to appear in your eyes as an ogre, es^ially—you may believe me or not—as I am all in your favour. Considering, therefore, the interest I feel for you, 1 earnestly urge you to go and acknowledge your crime. 1 called before to give the same advice. It is by far the wisest thing you can do—for you as well as for myself, who will then wash my hands of tlie affair. Now, am 1 candid enough ? ** Raskolnikoff considered • a moment ** Listen lb me, Porphyrius Petrovitch 1 To use your own statement, you have against me nothing bi^t psychological sentiments, and yet you aspire to mathematical evidence. Who has told you ■ that you are absolutely rights?”
+1 have already told you. I was anxious to account for niy behaviour, not wishing to appear in your eyes as an ogre, es^ially—you may believe me or not—as I am all in your favour. Considering, therefore, the interest I feel for you, 1 earnestly urge you to go and acknowledge your crime. 1 called before to give the same advice. It is by far the wisest thing you can do—for you as well as for myself, who will then wash my hands of tlie affair. Now, am 1 candid enough ? **
+Raskolnikoff considered • a moment ** Listen lb me,
+Porphyrius Petrovitch 1 To use your own statement, you have against me nothing bi^t psychological sentiments, and yet you aspire to mathematical evidence. Who has told you ■ that you are absolutely rights?”
 
 ** Yes, Rodion Romanovitch, 1 am absolutely right. 1 hold a proof I And this.proof 1 came*ia possession ^ the other
 day; God ha| sent it me 1’*
@@ -8476,7 +9121,9 @@ C&liiiL AND PUN 1 SHMJ&NT. 3^3
 « What is it 1”
 
 ** 1 shall not tell you, Kodioii |tbmaDovitch. But 1 have no
-right to procrastinate. 1 atn'^going to have yotf arrested 1 Judge, therefore: whatever you purpose doing is not of o^ch importance to me just now; all I sav and have said has been solely done for your interest. •The best alternative is the^ne 1 suggest, you may depend on it, Rodion Romanovitch 1 ” RaskolnikofT scowled. ** Your language is more than absurd —it is impudent Assuming me to be guilty (which 1 in no wise acknowledge), why should I denounce myself, since, as you tell me yourself, I shall be a/ resf when in prison 1 ”
+right to procrastinate. 1 atn'^going to have yotf arrested 1
+Judge, therefore: whatever you purpose doing is not of o^ch importance to me just now; all I sav and have said has been solely done for your interest. •The best alternative is the^ne 1 suggest, you may depend on it, Rodion Romanovitch 1 ”
+RaskolnikofT scowled. ** Your language is more than absurd —it is impudent Assuming me to be guilty (which 1 in no wise acknowledge), why should I denounce myself, since, as you tell me yourself, I shall be a/ resf when in prison 1 ”
 
 *'You should not, Rodion, take these words too literally; you may or you may not find rest there. 1 am undoubtedly of opinion that prison pacifies a culprit, but, after ali, that is only a theory—and a theory peculiar to myself. Now, 1 be an authority for you ? Who knows but that 1 may at this very moment be hiding something from you ? You cannot expect me to give you an insight into all my setirets, hah t hah ! As to the gain you will get from following my advite, it is simply incontestable. You will be sure to have your punish¬ ment shortened. Think /or a moment, at what an auspicious time you will make your confession: at a time when another man is lying under suspicion and has thrown confusion into magisterial investigations 1 As far as I am personally con> cerned, 1 solemnly pledge myself, in the presence of God, to give you legally the full benefits of your initiative. The judges, 1 promise you, shall know nothing of the psychological aspect of the case, nor of any suspicion bearing on yourself; so that your step shall have, in their eyes, the character of absolute spontaneity. They will see in your crime nothing more than the result of a fatal impulse—and, in truth, it is nothing else. 1 am an honest man, Rodion Romanovitch, and 1 slfall keep my word.”
 
@@ -8496,7 +9143,8 @@ You have jet much of it ahead of you. And you refuse shortened punishment 1 You 
 
 “I shall obtain the benefit of extenuating circumstances,” remarked RaskolnikofT, with a smile.
 
-“ It is an undignified form of shame (though, perhaps, you may not be aware of it) which prevents you from making a (onfessioh. I would be above that 1”
+“ It is an undignified form of shame (though, perhaps, you may not be aware of it) which prevents you from making a
+(onfessioh. I would be above that 1”
 
 “By no means I” muttered the young man scornfully. He onc^ more pretended to rise, but sat down again, a prey to visible dejection.
 
@@ -8522,7 +9170,8 @@ be assured of that. 1 only add this: time will show whethei^I am a knave or an h
 
 "When do you propose arresting me?”
 
-** I can yet give you one or two days' liberty. Think I Ask God to inspire you, friend I Believe me, the advice I am giving you is the very^best for you to follow 1 ”
+** I can yet give you one or two days' liberty. Think I Ask
+God to inspire you, friend I Believe me, the advice I am giving you is the very^best for you to follow 1 ”
 
 " And supposing 1 escaped now ?’* asked Raskolnikoff, with his singular smile.
 
@@ -8531,11 +9180,13 @@ When I shall have Aad you ar^sted—at the expiration of a month or two, or even
 
 386 CRIME AND PUNISHMENT.
 
-this^ moment, but wait and see. In truth, Rodion Romano* vitch, suficnnf; is a grand thing.^ In the mouth of a coarse man, who deprives himself of notning, such a statement might aflbid food for laughter. Never mind, however, but there lies a theory in su0ering. Mikolka is right. You won’t escape, Rodion Romanovitch.” *
+this^ moment, but wait and see. In truth, Rodion Romano* vitch, suficnnf; is a grand thing.^ In the mouth of a coarse man, who deprives himself of notning, such a statement might aflbid food for laughter. Never mind, however, but there lies a theory in su0ering. Mikolka is right. You won’t escape,
+Rodion Romanovitch.” *
 
 Raskolnikoff rose and took his cap. Porphyrius Petrovitch did the same. ** Are you going for a walk ? 'I'he night will be a fine one, as long as we get no storm. That would be all the better though, as it would clear the air.”
 
-“ Porphyrius Petrovitch," said the young man, in curl and hurried accents, ** do not run away with the idea that I have been making a confession to-day. You are a strange man, and I hg\e listened to you from pure curiosity. But remember, I have confesse^l to nothing. Pray do not forgot that"
+“ Porphyrius Petrovitch," said the young man, in curl and hurried accents, ** do not run away with the idea that I have been making a confession to-day. You are a strange man, and
+I hg\e listened to you from pure curiosity. But remember, I have confesse^l to nothing. Pray do not forgot that"
 
 “ I shall not forget it, you may depend- How he is
 
@@ -8555,7 +9206,8 @@ longer any occasion to put off the moment of explanation.
 One question, however, engaged bis attention very fully on •his way; had Svidriga'iloff gone to Porphyrius? “NdJ*’ was his reply, as far as he could judge. No, SvidrigaHoff had not gone there! This he could have sworn to. On recalling mentally every circumstance in connection with Porpbyrius’s visit^he repeatedly came- to the same negative conclusion. But, even assuming Svidrigailoff not to have gone to the magistrate as yet, m’ght he, however, not do so sooner or later ?
 
 Even on this point, the young man was disposed to answer himself in the negative. But why? He could not have explained the reasons of his conclusion, and, even had he been able to do so, he certainly would not have gone far out of his way to find the answer. All this worried, and yet at the same time left him indifferent. What was stranger anfl*yet more incredible still, was that, in spite of the critical nature of his present position, Rasicolnikoff had not much anxiety about it; what did. however, torture him, was a much nfore impor¬ tant question, a question, too, which interested him personally; but this was not the one. He experienced in addition a species of mental torpor, aUhoiigh he was at this time in a much lietter mood for reasoning than he had been (or days previous9.
-After all the skirmishing he had gone through, w.is it absolutely necessary to commence another to enal^le him to get the mastery of all these distressing difficulties ? Was it, for instance, worth while (if the expression be permissible) to lay siege to Svidrigailoff, to endeavour to circumvent him, fearing lest the latter might pay a visit to the magistrate ? All this enervated him! •
+After all the skirmishing he had gone through, w.is it absolutely necessary to commence another to enal^le him to get the mastery of all these distressing difficulties ? Was it, for instance, worth while (if the expression be permissible) to lay siege to
+Svidrigailoff, to endeavour to circumvent him, fearing lest the latter might pay a visit to the magistrate ? All this enervated him! •
 
 He hastened, however, to go in search of Svidrigailoff.
 Did he really expect from him something new, advice of some kind, the means, perhaps, of getting out of his difficulty?
@@ -8567,7 +9219,8 @@ S88 CRiMB AND PUNISHMBNT.
 
 girl It vrould perhaps be better to feel his way with Svidrigailoff; for, in spite of himself, he had long since come to the conclusion that Arcadius Ivanovltch was, to a certain extent, indispensable to himself. And yet what could there possibly be in common between these two men ? Their very profligacy wa\not of a nature to bring them together. The man was in reality objectionable to him; he was evidently a thorough rak^ decidedly crafty and knavish, probably utterly depraved. Evil reports were in circulation about him. It is true that he seemed interested in Catherine Ivanovna's children; but did people know the real reason? With men of his stamp one could hardly avoid the suspicion of underhanded intentions of some kind or other.
 
-Another thought had for many days di^^turbed Raskolnikoff, and,\lthough he did his best to drive it away, it was none the less painful to him. “ Svidrigailoff persists in hovering about me,” he often said to himself, “Svicirigailrilff has evidently discovered my secret. Svidrigailoff has had, .and may yet have, intentions towards my sister; the latter idea is the most probable. Supposing he knows my secret, might he not try and wield it as a kind of hold on»Dounia?” This thought vlhicb occasionally even worried him in his .sleeps had never struck him so forcibly as at this very moment of his visit to Svidrigailoff. At first it occurred to him to tell his sister everything—a step which would make a striking difference in the situation. Then he thought it best to give himself up, to prevent any kind of outward proceed mg on Dounetchka's part. As for the letter—for Dounia had received one that vei^ morning—who could have written to her in St. Peters¬ burg? (Nfight it not have been Looshin?) Razoumikhin certainly kept most excellent watch, but he knew nothing.
+Another thought had for many days di^^turbed Raskolnikoff, and,\lthough he did his best to drive it away, it was none the less painful to him. “ Svidrigailoff persists in hovering about me,” he often said to himself, “Svicirigailrilff has evidently discovered my secret. Svidrigailoff has had, .and may yet have, intentions towards my sister; the latter idea is the most probable. Supposing he knows my secret, might he not try and wield it as a kind of hold on»Dounia?” This thought vlhicb occasionally even worried him in his .sleeps had never struck him so forcibly as at this very moment of his visit to
+Svidrigailoff. At first it occurred to him to tell his sister everything—a step which would make a striking difference in the situation. Then he thought it best to give himself up, to prevent any kind of outward proceed mg on Dounetchka's part. As for the letter—for Dounia had received one that vei^ morning—who could have written to her in St. Peters¬ burg? (Nfight it not have been Looshin?) Razoumikhin certainly kept most excellent watch, but he knew nothing.
 
 ** Ought*! not to take him fully into my confldence ? ” Raskolnikoff asked himself, witjf a pang. “ One thing is certain-—
 
@@ -8581,7 +9234,8 @@ CRIME AND PUNISHMENT.
 389
 
 wholly used as a trcAtir, All the windows were wide open.
-Judging from the faces looleing out of them, the^ place Inust have f^en full. In the la^te hall they were singing songs, playing the clarionet, the violin, and the drum. Woipen’s voices were likewise heard. Surprised to find himself in this neighbourhood, the youth was on the point of recovering his footsteps, when, all of a sudden, be discovered at one of the windows of the trakHr^ Svidrigaidofif seated, pipe in mouth at one of the tea-tables. This caused him astonishment, mixed with fear. Svidriga'iloff looked at him in silence, and what astonished Raskolnikoff still more was that the former was making preparation to rise, as if anxious to steal gently away t>erore any one should have seen him. Raskolnikoff, on his part, pretended not to see him, and looked sideways, whilst, nevertheless, continuing his watch. Anxiety caused his heart to beat. Svidrigailoif was evidently desirous not to be noticed He took his pipe out of bis mouth and wished to escape Raskolnikoff’s gaze, but on rising and moving his chair he prpbably found that it was already too late. There was bdlween them nearly the same game as on the occasion of their inter¬ view in Raskolnikoff's room. Each knew himself observ ed Jt>y the other. A malignant smile appeared on Svidrigailoff’s face.
+Judging from the faces looleing out of them, the^ place Inust have f^en full. In the la^te hall they were singing songs, playing the clarionet, the violin, and the drum. Woipen’s voices were likewise heard. Surprised to find himself in this neighbourhood, the youth was on the point of recovering his footsteps, when, all of a sudden, be discovered at one of the windows of the trakHr^ Svidrigaidofif seated, pipe in mouth at one of the tea-tables. This caused him astonishment, mixed with fear. Svidriga'iloff looked at him in silence, and what astonished Raskolnikoff still more was that the former was making preparation to rise, as if anxious to steal gently away t>erore any one should have seen him. Raskolnikoff, on his part, pretended not to see him, and looked sideways, whilst, nevertheless, continuing his watch. Anxiety caused his heart to beat. Svidrigailoif was evidently desirous not to be noticed He took his pipe out of bis mouth and wished to escape
+Raskolnikoff’s gaze, but on rising and moving his chair he prpbably found that it was already too late. There was bdlween them nearly the same game as on the occasion of their inter¬ view in Raskolnikoff's room. Each knew himself observ ed Jt>y the other. A malignant smile appeared on Svidrigailoff’s face.
 At last he burst out laughing.
 
 **Come in if you like, 1 am here I” he shouted from the window.
@@ -8620,7 +9274,8 @@ You very much excite my curiosity from that fact alone! ^ ^Fimm that alone?" c
 
 ** It is sufficient.” Svidrigavlpff.was visibly excited, although he had only drunk half a glass of wine.
 
-'* When you called upon nae you were not aware, I believe, if I could ^ve what you call opinions of my own,” remarked Raskolnikoff. ^ *
+'* When you called upon nae you were not aware, I believe, if I could ^ve what you call opinions of my own,” remarked
+Raskolnikoff. ^ *
 
 "That was ^uite a different thing. Every man has hiy own
 
@@ -8631,7 +9286,8 @@ special basinesa. But as for the miracle, I must tell you that you have evidentl
 ** I don't,” replied KaskolnikofT with surprise.
 
 believe you. 1 have, however, given you those particulars on two occasions. The address has become mechanically fixed on your memory, which has brought you here in spite of yourself. Why, whilst I was talking to you just now, I could see that you were absent in mind. You do not take care enough of yourself, Rodion Romanovitch. but here is some' thing else: 1 am convinced that there are in St. Petersbpijg no end of people who talk to themselves as they walk about The town is half-full of lunatics. If we had any savants^ then doctors, lawyers, and philosophers would be able tp make very intigresting studies here, each one in his own special branch.
-There does not exist another place where the human miiTd can be subjected to such gloomy and singular influences. The eflect of the climate itielf is unfavourable. Unfortunately, St. Petersburg happens to be the administrative centre of the country, and its character affects the whole of Russia. But I am not talking about that now, all I wanted to tell you was that I had seen you more than once passing through the street.
+There does not exist another place where the human miiTd can be subjected to such gloomy and singular influences. The eflect of the climate itielf is unfavourable. Unfortunately,
+St. Petersburg happens to be the administrative centre of the country, and its character affects the whole of Russia. But I am not talking about that now, all I wanted to tell you was that I had seen you more than once passing through the street.
 When you leave your rooms, you walk erect. When you have gone about twenty paces your head hangs, and you cross your hands behind your back. You look up, but it is evident that you see nothing, either ahead of you or by your side. Afflast your lips begin to move, you talk to yourself, sometimes even you gesticulate, you recite, you slop in the very middle of the causeway for a longer or a shorter tjpe. What can be the use of such gotogs-onr Others, besides myself, may notice you, and that may have dangers of its own. Of course, these things in no way concern me, I don't pretend to be able to influence you; but you n^ertheiess understand I hope.” *
 
 ** Do you mean ^nt I am being follow^ ? " asked Raskolnikofij lixiitg an inquiring look on Svidrigailoff.
@@ -8688,7 +9344,8 @@ when he finds that he is nothing in particular. 1 really thought you would tell 
 
 “ Who are you, and why have yOu come here at all ? ”
 
-**you ask me who I am! You know: a nobleman, who has served a year or two in the cavalry; after which I have beeq dawdling about St. Petersburg; then I married Marfa Petrovna, and went .and lived in the country. That’s my biography 1"
+**you ask me who I am! You know: a nobleman, who has served a year or two in the cavalry; after which I have beeq dawdling about St. Petersburg; then I married Marfa
+Petrovna, and went .and lived in the country. That’s my biography 1"
 
 ** You gamble, I think ? ”
 
@@ -8721,8 +9378,10 @@ CKfiME AND PUNISHMENT.
 
 395
 
-originally at the bottom of it I ought to tell you that Marfa Petrovna did not mind so ftiuch alwut the country-wenches.
-Well, somebody got ut as %dy*s maid, a girl from a neigh¬ bouring village. Her name was Paracha. She was very ptetty, but a perfect fool; her tears, her shrieks, 'brought a^ut a regular to-do. One day, aft^ dinner, Euxodta Romanovna took me aside, and, looking at me with gleaming eyes, insisted that I should leave Paracha alone. That was, I believe, the first time we ever had a private chat Naturally I was eager to comply with her request, I did my best to appear affected, vexed; in a word, I was thoroughly conscientious in what I did.
+originally at the bottom of it I ought to tell you that Marfa
+Petrovna did not mind so ftiuch alwut the country-wenches.
+Well, somebody got ut as %dy*s maid, a girl from a neigh¬ bouring village. Her name was Paracha. She was very ptetty, but a perfect fool; her tears, her shrieks, 'brought a^ut a regular to-do. One day, aft^ dinner, Euxodta Romanovna took me aside, and, looking at me with gleaming eyes, insisted that I should leave Paracha alone. That was, I believe, the first time we ever had a private chat Naturally I was eager to comply with her request, I did my best to appear affected, vexed; in a word, I was thoroughly conscientious in what
+I did.
 
 **Prom that time we often used to have private interviews, when she used to read me a lecture, would implore m^ ^with tearful eyes to change my mode of life. Yes with tearful eyes I That will tell to what extent a passion for proselytism can go with young women. Of course 1 attributed all my shortcomings to my unlucky star. I posed as a man longing for light, and finally I used an instrument which never fails in its effect on the feminine heart: in other words—flattery. I hope you will not be angry if I add that Euxodia Romanovna did not turn a deaf ear to the eulc^y I lavished on her. Un¬ fortunately, I spoiled the whole thing by my impatience and want of discretion. Whilst talking with your sister, I ought to have put some kind of damper on my eyes. My way of looking frightened her to the extent of becoming odious.
 Without going into details, let it suffice to say that a rupture took place between us. As a result, I committed still further indiscretions. I indulged in offensive criticism at *thc expense of proselytizers. Paracha was more than once the cause of unpleasantness and so on; in a word, iny ^existence was becoming quite a ridiculous one.
@@ -8732,12 +9391,15 @@ Without going into details, let it suffice to say that a rupture took place betw
 3^6 CRIME AND PUNISHMENT.
 
 what degree of imbecility anger can lead a man i Never do anything when you are in that^state, Rodion Romanovitcli.
-Knowing that Euxodia was, to ^all intents and purposes, a [)aupcr (forgive me! I really do not mean tliat—but, after all, what is a wordiO, that she depended on her exertions, that both her mother and yourself Vere on her bands (hang it! you are still scowling!), I made up ray mind to offer her the whole of my fortune (I could have realized thirty thousand roubles at the time), and to propose that we should elope to St. Petersburg. Once there, 1 need scarcely add, 1 would have sworn eternal love, and so on, and so on.
+Knowing that Euxodia was, to ^all intents and purposes, a
+[)aupcr (forgive me! I really do not mean tliat—but, after all, what is a wordiO, that she depended on her exertions, that both her mother and yourself Vere on her bands (hang it! you are still scowling!), I made up ray mind to offer her the whole of my fortune (I could have realized thirty thousand roubles at the time), and to propose that we should elope to
+St. Petersburg. Once there, 1 need scarcely add, 1 would have sworn eternal love, and so on, and so on.
 
 ** Would you believe it ? I was so smitten with her at this time that, if she had said * Kill or poison Marfa Petrovna and marry me,* 1 would have done so there and then! But the catastrophe you are acquainted with put a stop to all that, and you can imagine how furious 1 was on hearing that my wife had arran^d a marriage between Euxodia Romanovna and that miserable pettifogger, Looshin; for, on the whole, your sistei^ would have done better to have accepted my offers than throw herself awajr on such a fellow. Am I right ? 1 see you have been listening very attentively^most interesting young man-**
 
 Svidrigailoff struck a heavy blow on the table. He was very red, and, although he had hardly drunk two glasses of cham¬ pagne, intoxication was beginning to show its effects on him.
-Kaskolnikoff noticed it, and determined to make the most of this circumstance to find out the secret Intentions of the man he looked upon as his most dangerous enemy. ** Well, after all that, 1 no longer doubt that you have come here after my sister,” he declared all the more boldly as he wished to throw Svidrigailoff off ins guard.
+Kaskolnikoff noticed it, and determined to make the most of this circumstance to find out the secret Intentions of the man he looked upon as his most dangerous enemy. ** Well, after all that, 1 no longer doubt that you have come here after my sister,” he declared all the more boldly as he wished to throw
+Svidrigailoff off ins guard.
 
 The latter did his best to destroy the effect produced by his statements: “Nonsensei»Hid I not tell you. Besides, your sister can*t bear the sight of me.**
 
@@ -8771,7 +9433,8 @@ You there, some water!” He seized the bottle, and without any kind of ceremony
 
 CRIME AND PUNISHMENT.
 
-run aw<iy with that idea, my temper is a morose one; 1 injure no Hme, however, although 1 sometimes spend thdree con* secutive days alone, without sf»eaking to anybody* That hus^y, Resslich, has some ideas ot her own ; she reckons that I shall soon be sick of my wife, that 1 shall leave her in her change, for her to do as she likes. I heard from her that the father, a former Government official, is infirm; that for the last three years he has lost the use of his legs, and does not get out of his easy-chair; that the mother is a very intelligent woman; that the son serves somewhere in the provinces, and does not help his parents; that the eldest daughter is married and never writes home. These good people have two young nephews on their bands, and their youngest daughter has been taken away from the High School before she had finished her education; sheill be sixteen in a month—that is the one meant for me.
+run aw<iy with that idea, my temper is a morose one; 1 injure no Hme, however, although 1 sometimes spend thdree con* secutive days alone, without sf»eaking to anybody* That hus^y, Resslich, has some ideas ot her own ; she reckons that
+I shall soon be sick of my wife, that 1 shall leave her in her change, for her to do as she likes. I heard from her that the father, a former Government official, is infirm; that for the last three years he has lost the use of his legs, and does not get out of his easy-chair; that the mother is a very intelligent woman; that the son serves somewhere in the provinces, and does not help his parents; that the eldest daughter is married and never writes home. These good people have two young nephews on their bands, and their youngest daughter has been taken away from the High School before she had finished her education; sheill be sixteen in a month—that is the one meant for me.
 
 “ Provided with these particulars, 1 call on the family in the capacity of country gentleman, widower, in possession of friends and means. My fifty years do not seem to raise the least ^objection. You should have seen me talking with papa and mamma ! It was really too good! The young lady enters, wearing a short dress, and bows, blushing like a peony (I diresay she had some little preliminary drill). 1 don’t know what your taste is in the matter of female faces; but, in my opinion, these sixteen years, these yet childlike eyes, this timidity, these modest tears, all have more charm than beauty; besides, the little thing is very pretty, with her fair hair, her wayward curls, her ruddy and slightly pouting lips, her tiny feet. In a word, we have become acquainted, 1 mentioned that family affairs made it necessary to hasten my marriage, and the following day, that was the day before yesterday, we were betrothed. When 1 call there now, she remains seated on my knee^ the whole of my visit, and 1 kiss her momentarily.
 She blushes, without, ho\^fiver, objecting; her mother has no doubt given her to understand that a future husband may in* dulge in such little familiapties. Taken in that ligh%the privileges of betrothal are scarcely less agreeable than those of matrimony.
@@ -8782,7 +9445,8 @@ CRiMB AND PUNISHMENT.
 
 399
 
-Doticed the finciful expression which Raphael has given to that virginal face? She is something like it The d^y follolring the betrothal I bought for my future wife presents to the value of fifteen hundred roubles: diamonds, pearls, and a silvermounted dressing-case; you should have seen her slight Madonna like countenance bedm 1 Even yesterday, I waa not backward in taking her upon my lap; she blushed, and 1 saw in her eyes little tears she strove to hide. We were left together, then she threw her arms round my neck, and, in hugging me, swore that she would be to me a good, obedient, and faithful spouse, that she would make me happy, that she would devote to me every moment of her life, and that, in return, she would ask of me but one thing —mjf esteem/ want no presents 1*
+Doticed the finciful expression which Raphael has given to that virginal face? She is something like it The d^y follolring the betrothal I bought for my future wife presents to the value of fifteen hundred roubles: diamonds, pearls, and a silvermounted dressing-case; you should have seen her slight
+Madonna like countenance bedm 1 Even yesterday, I waa not backward in taking her upon my lap; she blushed, and 1 saw in her eyes little tears she strove to hide. We were left together, then she threw her arms round my neck, and, in hugging me, swore that she would be to me a good, obedient, and faithful spouse, that she would make me happy, that she would devote to me every moment of her life, and that, in return, she would ask of me but one thing —mjf esteem/ want no presents 1*
 she said. To hear a little angel of sixteen, with cheeks bi|rning
 with virginal modesty, make you a similar declaration, with tears of enthusiasm in her eyes, acknowledge yourself, is not that delicious? Listen, 1 purpose introducing jrou to my betrothed, only I cannot do so immediately.”
 
@@ -8834,7 +9498,9 @@ notwithstanding the natural curiosity it has aroused in me. 1 ifanted to postpon
 
 CRUiS AND PUNISHMENT. 401
 
-grettest pletnire in handing to her tome little money for Catherine Ivanovna’s babies,*in addition to some pecuniary aid for the use of her hoihes; lastly, 1 have told her the whole of Sophia Semenovna’s story, without omitting a s^gle detail. It pr^uced an indescribable effect That is why Sophia Semenovna has been invited tcacall to-day at the —^ Mansion, where the lady in question has been temporarily staying since her return from the country."
+grettest pletnire in handing to her tome little money for
+Catherine Ivanovna’s babies,*in addition to some pecuniary aid for the use of her hoihes; lastly, 1 have told her the whole of Sophia Semenovna’s story, without omitting a s^gle detail. It pr^uced an indescribable effect That is why Sophia
+Semenovna has been invited tcacall to-day at the —^ Mansion, where the lady in question has been temporarily staying since her return from the country."
 
 ** That does not matter, I shall call on her all the same.”
 "Do as you please, only I won’t accompany you; what would be the good ? But do you know 1 am positive that you mistrust me, because up to the present I have been considerate enough not to bother yon with ticklish questions ? You know what I am alluding to, of course ? 1 venture to say that you look upon luy discretion as something extraordinary 1 S 6 *you had better be considerate by way of gratitude I ’’
@@ -8848,14 +9514,18 @@ Is it money you want? If so, I can supply your travellingexpenses."
 
 " I understand: you are asking yourself if you have aoted ethically, as it behoves a man and a dttzen. You ought to have asked yourself that question before ; at the piesent time it is somewhat of an anachronism, hah { hah 1 If you think you have been guilty of a crime, you should blow your brains out, that’s what you want to do, is it note"
 
-"Jt seems to me that you are doing your very best to irritate me in tb« hope 1 may free you of my presence." • "Oh! you eccentric man! But here we are, be kind enough to ascend. * Look, here* is Sophia Semenovna’s door, there is nobody within! Don’t you believe me? Ask the KapemaiumofiTs, she leaves her*kcy with them. Why, here comes Madame Kapremastimoff herselC Well? What? (She is slightly deat) Has Sophia SemenovnSi gone out ? Where
+"Jt seems to me that you are doing your very best to irritate me in tb« hope 1 may free you of my presence." •
+"Oh! you eccentric man! But here we are, be kind enough to ascend. * Look, here* is Sophia Semenovna’s door, there is nobody within! Don’t you believe me? Ask the
+KapemaiumofiTs, she leaves her*kcy with them. Why, here comes Madame Kapremastimoff herselC Well? What? (She is slightly deat) Has Sophia SemenovnSi gone out ? Where
 
 40 S CRIME AND PUNISHMENT.
 
 is sbe gone to ? Are jrou satisfied now ? She is not at home^ and^she won’t probably come back till late in the evening.
 Now then, ^ome into my rooms. * Did you not intend calling on me at the same time ? This is my set Madame Resslich is {one out. That woman has always a thousand and one things to attend to, but she is* an excellent woman, I assure you; she might, perhaps, be of use to you if you were a Utde more reasonable. You see what I am doing. 1 take from my desk a five-per-cent bond (look at the lot left), which I shall convert this very day into cash. Have you had a good look ? I have done here, 1 lock my desk, I lock my rooms, and here we are once more on the staircase. If you like, we will take a cab, as I am going to the Islands. Would not a short drive tempt you ? You hear me tell the coachman to take^metothe Pointe d'Elaguine. You still refuse? Come, let me tempt you. The rain threatens, but never mind, we can have the hood up-"
 
-By this Gme Svidrigailoff was in the vehicle. In spite of his excessive distrust, Raskolnikoff thought that there could be no danger in delay. Without, therefore, saying anything, he turned round and once more went in the direction of the Hkymarket. Had he looked round, he might have seen that Svidrigailoff, after having gone a short distance in the cab, got out and paid the driver. But the youtvg man advanced without doing so. He had soon got round the comer, and, as was his habit when alone, sank in a profound reverie. Having reached the bridge, he stopped at the raiKng. and kept his eyes fixed on the canal. Not far off stood his sister Euxodia, care¬ fully watching him. After having made his way over the bridge, he parsed close, without, however, seeing her. Donnelchka, on the contrary, at sight of her brother, experienced a feeling of surprise and of anxiety, • For a moment she stopped, asking herself whether th^ should address him, but suddenly perceived Svidrigailoff rapidly approaching her from the diie.:- tion of the Haymarket He was advancinjg prudentlyjjand mysteriously, stopped on the* pavement, avoiding the Im^ge, thus doing hia Ixst to escape^ Raskolnikoffa gaze. He lud already noticed Dounia, and now beckohed her. The girl thought, he was calling her to him, and telling her to avoid attracting Rodion Romanofitch’s attention. Obedient to Svidriga'uoffs lignali^ Dounia quickly withdrew fiom her brother and tHe former.
+By this Gme Svidrigailoff was in the vehicle. In spite of his excessive distrust, Raskolnikoff thought that there could be no danger in delay. Without, therefore, saying anything, he turned round and once more went in the direction of the
+Hkymarket. Had he looked round, he might have seen that Svidrigailoff, after having gone a short distance in the cab, got out and paid the driver. But the youtvg man advanced without doing so. He had soon got round the comer, and, as was his habit when alone, sank in a profound reverie. Having reached the bridge, he stopped at the raiKng. and kept his eyes fixed on the canal. Not far off stood his sister Euxodia, care¬ fully watching him. After having made his way over the bridge, he parsed close, without, however, seeing her. Donnelchka, on the contrary, at sight of her brother, experienced a feeling of surprise and of anxiety, • For a moment she stopped, asking herself whether th^ should address him, but suddenly perceived Svidrigailoff rapidly approaching her from the diie.:- tion of the Haymarket He was advancinjg prudentlyjjand mysteriously, stopped on the* pavement, avoiding the Im^ge, thus doing hia Ixst to escape^ Raskolnikoffa gaze. He lud already noticed Dounia, and now beckohed her. The girl thought, he was calling her to him, and telling her to avoid attracting Rodion Romanofitch’s attention. Obedient to
+Svidriga'uoffs lignali^ Dounia quickly withdrew fiom her brother and tHe former.
 
 CRIME AND PUNISHMENT.
 
@@ -8863,11 +9533,14 @@ CRIME AND PUNISHMENT.
 
 **Conie ft tittle quicker,** whispered Svidrigatiofr. ftm very ptirticular that Rodion RCunanovitch should know nothing of our interview. 1 ought td tell you that he hunted me up some short time ago in a iraktir close by, and that 1 had, all the trouble in the world to get rid of him, He knows that I have written to you, and suspects something. Surely jrou can't have told him, and yet, if not you, who can ? "
 
-“ Now that we have turned the corner/* interrupted Dounia, “my brother will no longer be able to see us. 1 most tell you that 1 cannot come any farther with you. Tell me every¬ thing here; whatever you may have to say can very well be said in the street.”
+“ Now that we have turned the corner/* interrupted Dounia,
+“my brother will no longer be able to see us. 1 most tell you that 1 cannot come any farther with you. Tell me every¬ thing here; whatever you may have to say can very well be said in the street.”
 
-“ Excuse me, but private matters cannot be very well men* tioned in an open thoroughfare; secondly, you ought to see Sophia Semenovna; thirdly, 1 must show you certain pa^jt^rs ] lastly, if you should refuse to come to my rooms, I shall refuse every explanation, and move off in a trice. But, pray, don't forget that 1 am the depository of a very singular secret affect¬ ing yuur deaily beloved brother.” *
+“ Excuse me, but private matters cannot be very well men* tioned in an open thoroughfare; secondly, you ought to see
+Sophia Semenovna; thirdly, 1 must show you certain pa^jt^rs ] lastly, if you should refuse to come to my rooms, I shall refuse every explanation, and move off in a trice. But, pray, don't forget that 1 am the depository of a very singular secret affect¬ ing yuur deaily beloved brother.” *
 
-Dounia remained undecided, and cast a searching look on Svidrigailoff. “What art you afraid of?” observed the latter tranquilly. “ We are not in the country here. And even la the country you did me more harm than I you-——”
+Dounia remained undecided, and cast a searching look on
+Svidrigailoff. “What art you afraid of?” observed the latter tranquilly. “ We are not in the country here. And even la the country you did me more harm than I you-——”
 
 “ Does ^phia Semenovna know ? ”
 
@@ -8887,8 +9560,11 @@ obey him. His heart beat load, his breast was oppressed. He did'liis best to spe
 
 ** Although 1 know you to be a man without honour, 1 am not in the least afraid of you. Sliow the way 1 ** she said in a tone of voice, the calm of which was belied by the excessive pallor of her countenance.
 
-Svidrigailofif stopped at Sonia’s door. Allow me to make sure whether she is in. No, slie is not. 'I'hat’s awkward 1 But 1 know that she will shortly be home again. She is only gone out to see a lady on the subject of the orphans 8he*'1h so interest in. I have also had to do with the same case. If Sophia Semenovna does not come back within ten minute^, and you insist on speaking with her, 1 will send her to you this very day. There is my set: two rooms.
-MadSme Resslich, my landlady, lives on the other side of that door. Now, just look heie, I purpose showing you my prin¬ cipal papers: Close to my bedroom—which is this—there are unoccupied rooms. Pay attention—for you must get the right bearings of the place." The two furnished rooms forming Svidriga'iioflTs lodging were fairly spacioua Dounetchka inspected them with considerable mistrust, but she discovered nothing of a dubious character either in the furniture or the arrangement of the place. She might, however, have noticed Svidrigai'lofl* was quartered between two other partly-occupied sets of rooms. To get to his own, he was obliged to go .through two nearly-empty ones, which formed part of bis landitor'* occupancy. Opening the door of his bedroom he showed flounetchka the empty set. The girl hesitated on the threshold, not understanding why she was requested to make an inspection, but Svidrigailoff soon set her at rest on that
+Svidrigailofif stopped at Sonia’s door. Allow me to make sure whether she is in. No, slie is not. 'I'hat’s awkward 1
+But 1 know that she will shortly be home again. She is only gone out to see a lady on the subject of the orphans 8he*'1h so interest in. I have also had to do with the same case. If Sophia Semenovna does not come back within ten minute^, and you insist on speaking with her, 1 will send her to you this very day. There is my set: two rooms.
+MadSme Resslich, my landlady, lives on the other side of that door. Now, just look heie, I purpose showing you my prin¬ cipal papers: Close to my bedroom—which is this—there are unoccupied rooms. Pay attention—for you must get the right bearings of the place." The two furnished rooms forming
+Svidriga'iioflTs lodging were fairly spacioua Dounetchka inspected them with considerable mistrust, but she discovered nothing of a dubious character either in the furniture or the arrangement of the place. She might, however, have noticed
+Svidrigai'lofl* was quartered between two other partly-occupied sets of rooms. To get to his own, he was obliged to go .through two nearly-empty ones, which formed part of bis landitor'* occupancy. Opening the door of his bedroom he showed flounetchka the empty set. The girl hesitated on the threshold, not understanding why she was requested to make an inspection, but Svidrigailoff soon set her at rest on that
 
 <l|h]St look at that second big room. Look at that locked
 doo% You see that chair, the only one in the place? 1 mov% it there from my own room, to be a1[>Ie to listen under comfortable conditions. Sophia Semenovna's table stands jai$ on the other side of that door. The girl sat there, and was talking confidentially^ with Rodion ’Romanovitch, whilst 1 was lining in this chair listening to their conversation. I spent here
@@ -8920,13 +9596,17 @@ Kkconmikhio to have accompaniod you. One thing 1 was oertaia of-—namely, that,
 
 4o6 ClflME AND PUNlSHIfENT.
 
-doubtless you did not wish to offend Rodion Romanovitch Itp other respects everything about you is divine. But as for your brot 1 )er, what shall I say ? < You saw him just now your¬ self. What did you think of him ? ”
+doubtless you did not wish to offend Rodion Romanovitch
+Itp other respects everything about you is divine. But as for your brot 1 )er, what shall I say ? < You saw him just now your¬ self. What did you think of him ? ”
 
 Surety you are not basing your accusation on such a slight fopndalion ? " *
 
 *‘fiy no means—but on Rodion Ronianovitch’s own words.
-He came two successive days to spend his evening here with Sophia Semenovna. I showed you where they were seated He made a complete revelation to the girl. In other words, he is a murderer. He murdered an old usurious money-lender, with whom he had pledged various articles. A few moments after the murder, the victim’s sister, a huckstress, by name of Elizabeth, came in by accident, and she was likewise murdered.
-T 6 *effect his purpo-ie, he made use of a hatchet he had brought with him. Theft was his intention, and thei't was his act—he took money and various other things. This is what he told Sophia Semenovna, word for word. She alone knows the scctet, but she has had no share in the deed On the contrary, on hearing the account, she was every bit as much frightened as you are now yourself. Be easy, s)ie will not denounce your brother.’*
+He came two successive days to spend his evening here with
+Sophia Semenovna. I showed you where they were seated
+He made a complete revelation to the girl. In other words, he is a murderer. He murdered an old usurious money-lender, with whom he had pledged various articles. A few moments after the murder, the victim’s sister, a huckstress, by name of Elizabeth, came in by accident, and she was likewise murdered.
+T 6 *effect his purpo-ie, he made use of a hatchet he had brought with him. Theft was his intention, and thei't was his act—he took money and various other things. This is what he told
+Sophia Semenovna, word for word. She alone knows the scctet, but she has had no share in the deed On the contrary, on hearing the account, she was every bit as much frightened as you are now yourself. Be easy, s)ie will not denounce your brother.’*
 
 ** Impossible 1 ” stammered the panting girl with pallid lips ** impossible! he had no kind of reason, not the slightest motive to commit such a crime. The thing is false! ”
 
@@ -8934,7 +9614,8 @@ T 6 *effect his purpo-ie, he made use of a hatchet he had brought with him. Thef
 
 V “ Is it at all likely that he has stolen ? Can he even have had sueh thoughts } " cried Dougia, quickly rising. ** You know him, you have seen him} do you think be can be a thief?”
 
-**l'hat class, Euxodia Romanovna, contains many varietiea In a general way of speaking, thieves are conscious of their finUt: and yet I have heard speak of a roan of noble%haracter who had robbed his own lackey. How can ‘we judge? Y’our brother may have thought diat he was committing a' praise¬ worthy act I, like you, would most assuredly have turned a deaf ear to this story, had I heard it indirectly, but 1 could ^ doubt the evidence of my own earn. Where may you be going to, Ettxadia Romanovna?”
+**l'hat class, Euxodia Romanovna, contains many varietiea
+In a general way of speaking, thieves are conscious of their finUt: and yet I have heard speak of a roan of noble%haracter who had robbed his own lackey. How can ‘we judge? Y’our brother may have thought diat he was committing a' praise¬ worthy act I, like you, would most assuredly have turned a deaf ear to this story, had I heard it indirectly, but 1 could ^ doubt the evidence of my own earn. Where may you be going to, Ettxadia Romanovna?”
 
 CRIME AND PUNISHMENT.
 
@@ -8971,7 +9652,8 @@ It was to go into this matter privately with you that 1 asked yoti to cojne here
 
 PThat all depends on yoiQ and on you alonej” he com* menccd in a low tone. His eyes sparkled, his agitation was such that he could hardly speak. Dounia, frightened, moved some distance away from him. ** You—one word from you, and he is saved! ” be continued, trembling in every limb. “ 1 —I will save him. I have both money and friends. He shall go abroad forthwith, and I myselt will procure him a passport. 1 will get two; one for him and one for me. I have friends on whose devotion and intelligence I can rely. What say you ?
 I can also get a passport for you, and for your mother. W^hy think of Razoumikhin at all ? My love is surely worth his. I love you (Jevotedly. I^t me but kiss the hem of your garment!
-Pr^, do 1 The rustling of your dress affects me beyond contron Speak, and I will execute your behests, whatever they may be I I will do wonders! Your wishes shall be mine. But not look like that; for, let me teil you, you are killing mel" He was beginning to rave. It seemed as though aberration of mind was setting in. Dounia, with a bound, reached the door, which she commenced shaking with all her might. ** Open 1 open! ” she exclaimed, hoping she might l^ heard from without. *'Open, 1 sayl Is there nobody about the p'ace?” •
+Pr^, do 1 The rustling of your dress affects me beyond contron Speak, and I will execute your behests, whatever they may be I I will do wonders! Your wishes shall be mine. But not look like that; for, let me teil you, you are killing mel"
+He was beginning to rave. It seemed as though aberration of mind was setting in. Dounia, with a bound, reached the door, which she commenced shaking with all her might. ** Open 1 open! ” she exclaimed, hoping she might l^ heard from without. *'Open, 1 sayl Is there nobody about the p'ace?” •
 
 Svidrigailoff rose. He had now in part recovered his selfpossession, A bitter, mocking smile hovered on his yetquivering lips. “ Nob^y is near,*’ he said slowly; '*my land¬ lady has gone out, and you are wrong to shout thus; you are giving fourseif needless trouble.^
 
@@ -8979,13 +9661,15 @@ Svidrigailoff rose. He had now in part recovered his selfpossession, A bitter, m
 
 “ 1 have lost the key, I cannot find it."
 
-' **Then this is a snare?” cried Dounia,ipale as a spectre, and, rushing to a distant p^ of the room, she barricaded herself behind a small table accident bid placed within her reach. Then she became still, without ceasing to fix her lopk on her enemy, whose slightest movements she surveyed Standing bolt-upright on the othfir side of the room, SvidrigftUoff (ud n;^ budge from his posirion. To all outward appear*
+' **Then this is a snare?” cried Dounia,ipale as a spectre, and, rushing to a distant p^ of the room, she barricaded herself behind a small table accident bid placed within her reach. Then she became still, without ceasing to fix her lopk on her enemy, whose slightest movements she surveyed
+Standing bolt-upright on the othfir side of the room, SvidrigftUoff (ud n;^ budge from his posirion. To all outward appear*
 
 CRIKE AND PUNISHMENT. 409
 
 ance, he had once more regained complete self^ontrol. Never* tbcless, his face remained pale,Hmd bis smile continued to dhfy the girl.
 
-**Just now yon made use of the word, * snare,* Euxodia Romanovna. If there really be such a thing, you must oc aware that all my precautions ai^ taken. Sophia Semenovng is away from home. Five other rooms separate us from Kaper* nasumoff's set. Also, I am at least twice as strong as you are, independently of which 1 have nothing to tear, for, should you lodge a complaint against me, your brother would be lost.
+**Just now yon made use of the word, * snare,* Euxodia
+Romanovna. If there really be such a thing, you must oc aware that all my precautions ai^ taken. Sophia Semenovng is away from home. Five other rooms separate us from Kaper* nasumoff's set. Also, I am at least twice as strong as you are, independently of which 1 have nothing to tear, for, should you lodge a complaint against me, your brother would be lost.
 Besides, nobody would believe you, every appearance is dead against a young woman who goes alone to a man's house.
 And, even supposing you were to forget your brother, you could prove nothing. To prove a crnninal assault, Etixodia Roman¬ ovna, is a very difficult matter." ••
 
@@ -9006,7 +9690,8 @@ you killed, you vile man ! Nothing was yours in her bouse. 1 to6k possession ot 
 
 *‘Well, and how about your brother? It is only out of curiosity I put that question,” said Svidrigailolf, continuing in the same position.
 
-** Denounce him if you like 1 But do not stir, or I’ll fire t You have poisoned your own wife, as 1 know full well, you are yourself a murderer! ”
+** Denounce him if you like 1 But do not stir, or I’ll fire t
+You have poisoned your own wife, as 1 know full well, you are yourself a murderer! ”
 
 “Are you quite sure that I poisoned Marfa Petrovna?”
 
@@ -9025,13 +9710,15 @@ Yes 1 you yourself led me to believe as much; you spoke to'die about poison. I k
 Dounia aimed, waiting for his slightest movement to fire.
 A deafhly pallor covered the<girl’s face; her lower lip was quivering with the quivqi”of passion, and her large black eyes flashed fire. Never had she seemed so beautiful to Svidrigailolf before. He advanced a st^p. A report followed, ^be'ball had grazed his head and gone and imbedded itself in the wall behind. She stopped. , *
 
-“Only a wasp’s sting I” lie observed' with a slight laugh. *'It was ray head she aimed at——. What’s this? Bloodrl” He drew out his handkerchief to wipe away a trickling streak running down his right temple; the ^11 had grazed the skin of the cranium. Dounia lowered her weapon, and regarded
+“Only a wasp’s sting I” lie observed' with a slight laugh. *'It was ray head she aimed at——. What’s this? Bloodrl”
+He drew out his handkerchief to wipe away a trickling streak running down his right temple; the ^11 had grazed the skin of the cranium. Dounia lowered her weapon, and regarded
 
 CRIME AND PUNISHMENT.
 
 4«i
 
-Svidriga^off with a kind of stupor. She seemed incapable^of realizing what she had just dope. ** I see you have q;iis$ed me ^fire again—1 am waiting/* went on SvidrigailofT, whose in* difforence seemed of a sinister character. “ If you delaji^ I shall have time to seize you before you can defend yourself.*' With a shudder, DounetchkI rapidly cocked her revolver, and once more threatened her persecutor. ** Leave me 1 ” she exclaimed in despair, ** I swear 1 shall fire again—I shall kill you!"
+Svidriga^off with a kind of stupor. She seemed incapable^of realizing what she had just dope. ** I see you have q;iis$ed me ^fire again—1 am waiting/* went on SvidrigailofT, whose in* difforence seemed of a sinister character. “ If you delaji^ I shall have time to seize you before you can defend yourself.*'
+With a shudder, DounetchkI rapidly cocked her revolver, and once more threatened her persecutor. ** Leave me 1 ” she exclaimed in despair, ** I swear 1 shall fire again—I shall kill you!"
 
 **It is indeed impossible you should miss me four paces off.
 
@@ -9057,7 +9744,9 @@ For*a moment a terrible struggle was at work in Svidrigaflofifs mind. His eyes w
 
 CRIME AND PUNISHMENT.
 
-un, the table behind him without turning towards Euxodia Romanoyna). ** Take it, and 1» gone quickly! ” he went on, intently looking out of the window. Dounia approached the table to take the key. ** Quick 1 quick I repeated Svidri-He had not changed his ^sition, nor looked at her her was addressing, but the w6rd ** quick” was pronounced in a tone of voice, the meaning of which was not to be mistaken.
+un, the table behind him without turning towards Euxodia
+Romanoyna). ** Take it, and 1» gone quickly! ” he went on, intently looking out of the window. Dounia approached the table to take the key. ** Quick 1 quick I repeated Svidri-
+He had not changed his ^sition, nor looked at her her was addressing, but the w6rd ** quick” was pronounced in a tone of voice, the meaning of which was not to be mistaken.
 
 Dounia seized the key, darted to the door, opened it in all haste, and quickly left the room. A moment after, she rushed as if demented, along the canal hank, in the direction of the bridge. Svidrigailoff remained another three minutes near the window. At last he slowly turned round, looked about him, and passed his hand across hts brow. His features, which a stn^ge smile had distorted, revealed the most heartrending derpair. Perceiving that there was blood upon his hand, he angrily looked at it, wetted a cloth, and washed the wound.
 The revolver which Dotfnia had thrown away had rolled as far as door. He picked it up, and began to examine iL It was a small old-fashioned threc-chambered weapon, and there were still two charges and one rap. After a moment's reflecpon, he thrust the revolver in his* pocket, took his hat, and went out.
@@ -9073,7 +9762,8 @@ C&I}ilE AND PUNISHMENT. 413
 that he gathered one of the clerks to have stolen something, which he had sold to a Jew, without having, however, permitt^ his companions to have their share of the result of this commero cial operation. At last it turned out that the stolen article wa.s one of the teaspoons belonging to Vauxhall. It was recogniScU by some of the attendants of the place, and the circumstance threatened to take a nasty turn, had not Svidrigailoff ct>in> pensated the losers. He forthwith rose and left the garden.
 It was then close upon ten.
 
-'Hie whole of that evening he had not taken a single drop of wine; at the Vauxhall he bad confined himself to nothing but tea, and that only because custom compelled him to order some Ifind of refreshment. The temperature was stifling, and black clouds began to pile up in the sky. A violent thunderstorm broke about ten. Svidrigailoff got home drenche^ to the akin.
+'Hie whole of that evening he had not taken a single drop of wine; at the Vauxhall he bad confined himself to nothing but tea, and that only because custom compelled him to order some
+Ifind of refreshment. The temperature was stifling, and black clouds began to pile up in the sky. A violent thunderstorm broke about ten. Svidrigailoff got home drenche^ to the akin.
 He locked himself up in his rooms, opened his writing-desk, from which he took all his money and tore two or three papers.
 After having put his cash in his pocket, he thought df changing his clothes, but, as the rain continued to full, he thought it hardly worth while, took his hat and went out, without shutting the outer door. He theri^upon went straight to Sonia’s place, whom he found within. The girl was not alone; on the con¬ trary, she was surrounded by four young children belonging to the Kapernasumoffs. Sophia Semenovna was helping them to tea. She respectfully received her visitor, looked with surprise ai his drenched garments—without, however, any comment.
 At sight of the stranger, all the children scampered off, seized with indescriliable fear. Svidrigailoff sat down close to the table, and invited Sonia to do the same. The Utter timidly prepased to listen to what he had to say.
@@ -9086,19 +9776,23 @@ At sight of the stranger, all the children scampered off, seized with indescrili
 
 CRtMK AND PVNISHlill^T.
 
-between us. The money is indispensable to you, Sophia Semenovna, for your continuing* to live as you are doing is out of the question.” '
+between us. The money is indispensable to you, Sophia
+Semenovna, for your continuing* to live as you are doing is out of the question.” '
 
-**You have been so kind to the orphans, to the dead woWn, and to myself I" stammered Sonia, “and, if I have Bci^cely thanked you up to < the present, do not believe that-”
+**You have been so kind to the orphans, to the dead woWn, and to myself I" stammered Sonia, “and, if I have
+Bci^cely thanked you up to < the present, do not believe that-”
 
 “ That will do! ”
 
 “ As to this money, Arcadius Ivanovitch, I am very grateful to you, but I am not in want of it now. Having only myself to look after, 1 shall always be able to help myself. Do not accuse me of ingratitude if I refuse your ofTt'r. And, since you are so generously disposed, this money-’*
 
-“ Take it, Sophia Semenovna, and do not, 1 beg, raise any futVher objections, as I have no time to listen to them. Rodion Romanovitch has but a choice of two alternatives: either to blow his brains out or to go to Siberia.” At these words, Sonia bejfan to tremble, and looked at her interlocutor in bewilderinent.
+“ Take it, Sophia Semenovna, and do not, 1 beg, raise any futVher objections, as I have no time to listen to them. Rodion Romanovitch has but a choice of two alternatives: either to blow his brains out or to go to Siberia.” At these words,
+Sonia bejfan to tremble, and looked at her interlocutor in bewilderinent.
 
 “Don’t be uneasy,” pursued Svidrigailoff, “I know every¬ thing from his own lips, and I am no chatterbox, I shall say rfothing to any one. You were gloriously inspired when you advised him to accuse himself. It is by far the wisest thing he could do. And when he goes to Siberia, you are going with him, are you not ? In that case you will require mf)ney—you uill require money for him, do you understand? The sum 1 olTer you is meant for him, through your intermediary. You have, liesidcs, promised Amalia Ivanovna to pay off what is owing to iier. Why, then, Sophia Ivanovna, burden yourself always so lightly with similar responsibilities? The debtor of this German woman was Catherine Ivanovna, and not you; you shtAild have sent the Gcrin^n woin:..n to the very deuce!
 People want some kind of calculation in this life. Now, if to¬ morrow or the day after lo-morrow, some one begins by asking you questions about me, don't say one word about my visit, nor tell any one that I have*given you money. And imw fare¬ well** (He rose.) “Remember me to Rodion Romanovitch.
-And, by-the-by, you would db well to entrust your money to Mr. Rasoumikhin. You know him, do you not? He is a good fellow. Take it to hiiti to-morrow, or when you have the opportunity. But, between now ^and then, mind some one does not rob you of it"
+And, by-the-by, you would db well to entrust your money to
+Mr. Rasoumikhin. You know him, do you not? He is a good fellow. Take it to hiiti to-morrow, or when you have the opportunity. But, between now ^and then, mind some one does not rob you of it"
 
 CRIME AND PUNISHMENT.
 
@@ -9107,9 +9801,12 @@ CRIME AND PUNISHMENT.
 Sonia had risen and fixed an anxious Ijok on her visitor.
 She was very anxious to say ibmething, to put sonys kintf of question, but she was frightened, and did not know how to commence. ”And do you, then, purpose starting in sqch weather as this ? ”
 
-" When people are going to iVmerica, do they bother about the rain 7 Farewell, my dear Sophia ^menovna 1 May you live long and happily, for you are useful to others. By-the-by, give my regards to Mr. Razoumikhin. Tell him that Arcadius Ivanovitch Svidrig.iiloff wishes him well Don't forget."
+" When people are going to iVmerica, do they bother about the rain 7 Farewell, my dear Sophia ^menovna 1 May you live long and happily, for you are useful to others. By-the-by, give my regards to Mr. Razoumikhin. Tell him that Arcadius
+Ivanovitch Svidrig.iiloff wishes him well Don't forget."
 
-When he had left her, Sonia remained weighed down by a vague feeling of fear. That same evening, Svidrigailoflf made another singular and very unex[>ected call The rain kept on, .At twenty minutes past eleven, he presented himself, dripping wet, at the house of ins future wife, whose parents occupied a small flat in Vasili-OstrofT. He had considerable difficulty in gaining admittance, and his appearance at so unrea^nable an hour caused at first excessive astonishment. At first it was set down as the freak of a drunken roan, but this impressionVas of Ihort duration, for when he was so disposed, Arcadius Ivanovitch had the mosf taking manners. The thoiightfi^l mother brought forward the easy-chair of the invalid father, and forthwith opened the conversation with a few ambiguous questions. The good lady could never go straight to the point; if, for example, she wished to find out when it would suit Arcadius Ivanovitch to have the ceremony solemnized, she would commence by *putting some pointed question al)oiit Paris, or Parisian high-life, in order to bring him little by little back to Vasili'Ostroff. On previous occasions this HtfSc manoeuvre had succeeded very well; but this time Svidrigailoi! showed himself more impatient than usual, and iasisted on immediately seeing his affianced, although he was told that siie had retired for the night. II is requfift was, liowever, granted.
+When he had left her, Sonia remained weighed down by a vague feeling of fear. That same evening, Svidrigailoflf made another singular and very unex[>ected call The rain kept on, .At twenty minutes past eleven, he presented himself, dripping wet, at the house of ins future wife, whose parents occupied a small flat in Vasili-OstrofT. He had considerable difficulty in gaining admittance, and his appearance at so unrea^nable an hour caused at first excessive astonishment. At first it was set down as the freak of a drunken roan, but this impressionVas of Ihort duration, for when he was so disposed, Arcadius
+Ivanovitch had the mosf taking manners. The thoiightfi^l mother brought forward the easy-chair of the invalid father, and forthwith opened the conversation with a few ambiguous questions. The good lady could never go straight to the point; if, for example, she wished to find out when it would suit Arcadius Ivanovitch to have the ceremony solemnized, she would commence by *putting some pointed question al)oiit
+Paris, or Parisian high-life, in order to bring him little by little back to Vasili'Ostroff. On previous occasions this HtfSc manoeuvre had succeeded very well; but this time Svidrigailoi! showed himself more impatient than usual, and iasisted on immediately seeing his affianced, although he was told that siie had retired for the night. II is requfift was, liowever, granted.
 He informed the young lady that an important piece of busmess required his absence lot some time from St. Peters¬ burg, that he had brought her fifteen thousand roubles, and that he begged of her to accept ^this trifle, of which for some time previously he h&d intend^ to make her a present before their marriage. As there was n<^ kind of cohesion between this present and his announced departure, it did not seem that such a nocturnal visit, in thfi midst of a ppuring rain, was an absolulp necessity.
 
 416 CRIME AND PUNISHMENT.
@@ -9138,7 +9835,8 @@ What have you got besides ? ”
 
 The seedy waiter moved away disappointed. %
 
-^ “This is a queer house, I suppose,” thought Svidrigailofil ‘*I fancy that I am taken for^some fellow who has beet) to a place of amusement, and who has had some fun by the way. I should like to know what soft of people put up here.” <
+^ “This is a queer house, I suppose,” thought Svidrigailofil
+‘*I fancy that I am taken for^some fellow who has beet) to a place of amusement, and who has had some fun by the way. I should like to know what soft of people put up here.” <
 
 He lit his candle, and carefully inspe^ed his bedroom.^ It was very small, andlso low in the filing that a man of Svidri* gailofiPs buit4 could scarcely stand upright in it The ^niture
 
@@ -9154,10 +9852,12 @@ On bringing the tea-things, the waiter was once more in¬ duced to ask whether s
 4 i8 crIme and punishment.
 
 fovskjr Park, he had been struck with the same lugubrious idea.
-Jla then thought about the Lower Neva, and experienced the selfsame ^iver as when he bad stood on the bridge looking at the river. “ 1 never could bear water, even in a landscape^” be'thought, and a strange idea begot a smile. .** Why, at such a time as this, I ought to snap* my fingers at aestheticism and all ^he rest of it; and yet, I am all at once as particular as a dog looking for a corner? Why didn’t 1 go just now to Petrovsky OstrofT? I suppose the cold and the dark must have frightened me! Not bad that 1 1 like to feel nice I But why not blow the candle out?” (He did so.) “Those two fellows have gone to bed, 1 suppose,” he went on, seeing np longer any light through the chink of the partition. ‘*It is now, Marfa Petrovna, that your visit would have some sense.
+Jla then thought about the Lower Neva, and experienced the selfsame ^iver as when he bad stood on the bridge looking at the river. “ 1 never could bear water, even in a landscape^” be'thought, and a strange idea begot a smile. .** Why, at such a time as this, I ought to snap* my fingers at aestheticism and all ^he rest of it; and yet, I am all at once as particular as a dog looking for a corner? Why didn’t 1 go just now to
+Petrovsky OstrofT? I suppose the cold and the dark must have frightened me! Not bad that 1 1 like to feel nice I But why not blow the candle out?” (He did so.) “Those two fellows have gone to bed, 1 suppose,” he went on, seeing np longer any light through the chink of the partition. ‘*It is now, Marfa Petrovna, that your visit would have some sense.
 It is pitch dark, the place is propitions, the situation an ex¬ ceptional one. And, somehow, you don't come.”
 
-Sleep continued to shun him. Gradually Dounetchka’s image roids before him, and a sudden trembling affected his frame at the recollection of the interview he had had with her a few hours previously. “ That’s all over. Strange to say, 1 have never particularly detested anybody; I have never had s&iy special longing to take vengeance on any living thing—bad sijjn, that! Neither have I ever been quarrelsome, or \-iolent —another bad sign. But, the promises made the girl this morning 1 She could have done anything with me.” He became silent and set his teeth. His fancy once more evoked Dounetchka, just as she appeared at the moment when, having dropped the revolver, incapable of further resistance, she fixed oni him her terror-stricken look. He remembered how he pitied her that moment, how heavy at heart he was. “The devil take such thoughts I No more of them! ” He was now getting drowsy, when suddenly it occurred to him that some¬ thing was moving beneath the bedclothes and running down his arm and leg. He trembled: “Hang it all I a mouse 1
+Sleep continued to shun him. Gradually Dounetchka’s image roids before him, and a sudden trembling affected his frame at the recollection of the interview he had had with her a few hours previously. “ That’s all over. Strange to say, 1 have never particularly detested anybody; I have never had s&iy special longing to take vengeance on any living thing—bad sijjn, that! Neither have I ever been quarrelsome, or \-iolent —another bad sign. But, the promises made the girl this morning 1 She could have done anything with me.” He became silent and set his teeth. His fancy once more evoked
+Dounetchka, just as she appeared at the moment when, having dropped the revolver, incapable of further resistance, she fixed oni him her terror-stricken look. He remembered how he pitied her that moment, how heavy at heart he was. “The devil take such thoughts I No more of them! ” He was now getting drowsy, when suddenly it occurred to him that some¬ thing was moving beneath the bedclothes and running down his arm and leg. He trembled: “Hang it all I a mouse 1
 suppose,” he thought. “There’s that meat on the|^ble.”
 Objecting to take cold, he neither rose nor uncovered, out all at once a sinfilar feeling affected his foot. He thrust aside the blankets, lit his candle, and sfith a shivei* bent over his bed, which he unsuccessfully examined. He shook the bedclothef^ and suddenly a mouse leaifed forward. He did his best to catch it, but, remaining in the*mouse indulged in many a gyration, and slipped trough his groping fingers; all ft ooce
 
@@ -9165,17 +9865,20 @@ CRIME AND PUNISHMENT. 41 ^
 
 it disappeared beneath his pillow. Svidrigailoff threw the pillow down, but at the same^nolnent he felt that sometHlng else had leaped upon him, ind was crawling over* his body ben^th his shirt. A nervous quiver seised on him, and be awoke. The room was perfectly dark; he was lying on nis bed, wrapped in the blankets af before. The wind continued its moan in the open: “ This fidgets me I" he exclaimed, angrily.
 
-He now got up and seated himself on the bedside, with his back to the window. ** I think I had better keep awake,” be remarked. A cold and damp chill came tiirough the lattice, sgid, without quitting his place, SvidrigmlofT drew the bed¬ clothes together and wrapped them round him. As for the candle, he left it untouched. He thought of notliing, he did • not want to think; but fancies, incoherent ideas rushed thrddgh his mind. He was dozing. Was it the effects of the cold, the darkness, the damp, or of the wind which was stirring in the trees—at all events his fancies had taken a fancifin, fantastic turn—his mind now dwelt on flowers. He thought it*was Trifiity-Sunday, and that, in glorious weather, he saw before him a smiling landscape.* In the midst of some blossoming flower-beds, there stood out an elegant English cottage; hone^ suckle was climbing about the doorway; on either side of .a richly-carpeted staircase there rose Chinese vases containing exquisite exotics. In the windows, in bowls halcfllled with water, he saw bouquets of white hyacinths weighing down their green supports, whilst shedding overpowering periumcs. These flowers particularly attracted Svidrigailoff’s attention—he longed to be quite near them; he now ascended the stairs and entered a large and lofty dining-room. There also, as well as every¬ where else—at the windows, near the door openiog on the terrace, nay, on the terrace itself—flowers, flowers cv«^where.
+He now got up and seated himself on the bedside, with his back to the window. ** I think I had better keep awake,” be remarked. A cold and damp chill came tiirough the lattice, sgid, without quitting his place, SvidrigmlofT drew the bed¬ clothes together and wrapped them round him. As for the candle, he left it untouched. He thought of notliing, he did • not want to think; but fancies, incoherent ideas rushed thrddgh his mind. He was dozing. Was it the effects of the cold, the darkness, the damp, or of the wind which was stirring in the trees—at all events his fancies had taken a fancifin, fantastic turn—his mind now dwelt on flowers. He thought it*was
+Trifiity-Sunday, and that, in glorious weather, he saw before him a smiling landscape.* In the midst of some blossoming flower-beds, there stood out an elegant English cottage; hone^ suckle was climbing about the doorway; on either side of .a richly-carpeted staircase there rose Chinese vases containing exquisite exotics. In the windows, in bowls halcfllled with water, he saw bouquets of white hyacinths weighing down their green supports, whilst shedding overpowering periumcs. These flowers particularly attracted Svidrigailoff’s attention—he longed to be quite near them; he now ascended the stairs and entered a large and lofty dining-room. There also, as well as every¬ where else—at the windows, near the door openiog on the terrace, nay, on the terrace itself—flowers, flowers cv«^where.
 The floors were strewn with freshly-d^t grass, which exhaled a sweet perfume. A delicious breeze made itself felt through the open lattice; birds were warbling .beneath the windows. But in the very middle of the room, on a table covered^ with a silken cloth,nhere stood—a coffin. Wreaths of flowers surrounded it everywhere; the ins*de was padded with gros dt-NapUs and mhite frilling.
 
-On this bier there rested, in tne midst of flowers, a dainty maiden, dad in a spotless‘gossamer shremd. Her arms were CfSMc^ OB breast; they might have oeen taken for those
+On this bier there rested, in tne midst of flowers, a dainty maiden, dad in a spotless‘gossamer shremd. Her arms were
+CfSMc^ OB breast; they might have oeen taken for those
 
 420
 
 CRIME AND PUNISHMENT.
 
 of St marble statue. Her bright, fair hair was disherciled and dank; a crown of roses encircled her brow. The well-defined and already hardened outline of her face seemed as if hewn out of marble, but it was the smile on her pale lips which expressed heartrending anguish—the anguish known only to childhood.
-Svidrigailofif knew this maiden,' near whose corpse was neither holy picture, nor blazing taper, nor any one praying. It was the body of a suicide—one who had drowned herself. In her four¬ teenth year her heart had been broken by an outrage which had appalled her virgin soul, had filled her mind with unmerited shame, and wrung from her despairing wails—wails hushed by soughing winds one lowering, gloomy night. Svidrigallo^* awoke, left his bed, and approached the casement. After ‘ haying groped for the window-fastening, he opened it, exposing thereby his face and nearly naked body to the nipping of the icy air which came rushing into the small room. There must have beea a garden under the window, probably a tea-garden, whe^e. most likely, in the daytime comic songs were sung, and tea was served on little tables. But now darkness reigned supreme, and indistinct blackish patches took the place of solid things. For five minutes SvidrigaildfT, resting on the window¬ sill, looked down into the darkness. In the middle of the night two cannon-shots were heard,
+Svidrigailofif knew this maiden,' near whose corpse was neither holy picture, nor blazing taper, nor any one praying. It was the body of a suicide—one who had drowned herself. In her four¬ teenth year her heart had been broken by an outrage which had appalled her virgin soul, had filled her mind with unmerited shame, and wrung from her despairing wails—wails hushed by soughing winds one lowering, gloomy night. Svidrigallo^* awoke, left his bed, and approached the casement. After
+‘ haying groped for the window-fastening, he opened it, exposing thereby his face and nearly naked body to the nipping of the icy air which came rushing into the small room. There must have beea a garden under the window, probably a tea-garden, whe^e. most likely, in the daytime comic songs were sung, and tea was served on little tables. But now darkness reigned supreme, and indistinct blackish patches took the place of solid things. For five minutes SvidrigaildfT, resting on the window¬ sill, looked down into the darkness. In the middle of the night two cannon-shots were heard,
 
 “That's a signal! The Neva is rising,” he thought, **the lower portions of the town will be inundated by morning, rats will be drowned in their cellars; the cursing and swearing occu¬ pants of ground floors will be saving theif goods and chattels, in spite of wind and rain; they'll have to shift to higher rooms.
 Blit what time can it be ? ” At the very moment he asked him¬ self this question, a clock near at hand struck three. ** Another hour, and it'll be day. Why wait any longer? Ill off in a trice to the Petrovsky Island.” Hereupon he closed the window, blew the light out, and dressed, when, candlestick in hand, be left his room to rouse the waiter, pay his bill, and leave the inn. ** This is my best time, 1 could not have a better.” Foia long pibriod he rambled about the long and nanv>w corridor, and, meeting no one, he was on thf 'point of scouting out, wh^ lo and behold 1 in a dark corner between an old cupboard and a iloor he discovered a strangg object, something which seemad to live. On stooping down, light ip hand, he saw that it wm a little trembling aod« weeping girl of about five years of
@@ -9194,7 +9897,9 @@ had, it appeared, broken a cup, and, fearing punishment|^ad,
 in the course of the evening, made away from the house m the midst of the pelting rain. After having been long enough out* side, she had at last returned, and hidden behind the cupboard, where she had si)ent the whole night trembling, wegpiog, frightened at the dark, yet more frightened still at the thought of being, perhaps, cruelly beaten, not only for the broken cup,
 but for the prank she hafi indulged in. Svidrigailoff raised |he
 child up in his arms, took her to his room, and, having laid her on his bed, proceeded to undress her. She was stockmgless,* and her wretched boots were as damp as if they had stood the whole long night in a puddle. When he had undressed her, he laid her down, and carefully wrapped her in the blankets.
-In a moment the child was asleep. Having now seen to all this, Svidrigailoff once more gave way to his “What on earth am I meddling with?” angrily. “ What absurdity 1 ” In his vexation he took up the
+In a moment the child was asleep. Having now seen to all this, Svidrigailoff once more gave way to his
+“What on earth am I meddling with?”
+angrily. “ What absurdity 1 ” In his vexation he took up the
 candle to go in search of the waiter previous to 1e|ving the
 place. “ After all, only a litfle girl 1^” he exclaimed, uttering an oath at the moment of quitting thexoom. He turned round, hqwever, to cast one more glance at the little thing, to make sure that she was sleeping, and sleeping comfortatily.
 
@@ -9207,7 +9912,8 @@ morose thoughts, he asked himsdf
 
 429 CRIME AND PUNISHMENT.
 
-sees,the long black lashes of thp little steeper gently move; beneath the half-closed eyelids tjiere seemed a tendency to some cunning, sly, in nowise childish twinkle. Can the child be awake and only pretend to sleep? Ves her lips smile —they quiver as with a desire to check a laugh. But now she throws aside constraint—she merrily laughs—there is, in that small face, a bold, brazen, luring look, without one trait of youth, for it is the face of a French harlot Suddenly she opens both eyes wide—they gaze on Svidrigailoflf with a lewd and amorous look—they ask, they smile. Nothing so re¬ pugnant as this childish face, whose youthful traits betoken lust *'What! at such an age?" he cries, a prey to horror.^ “Can such things be?” And now she turns on him her painx^.d face with outstretched arms. “Accursed thing!” exclaims Svidrigailoflf with a cry of horror; he raises his hand to strike her, and at the same moment wakes.
+sees,the long black lashes of thp little steeper gently move; beneath the half-closed eyelids tjiere seemed a tendency to some cunning, sly, in nowise childish twinkle. Can the child be awake and only pretend to sleep? Ves her lips smile —they quiver as with a desire to check a laugh. But now she throws aside constraint—she merrily laughs—there is, in that small face, a bold, brazen, luring look, without one trait of youth, for it is the face of a French harlot Suddenly she opens both eyes wide—they gaze on Svidrigailoflf with a lewd and amorous look—they ask, they smile. Nothing so re¬ pugnant as this childish face, whose youthful traits betoken lust *'What! at such an age?" he cries, a prey to horror.^
+“Can such things be?” And now she turns on him her painx^.d face with outstretched arms. “Accursed thing!” exclaims Svidrigailoflf with a cry of horror; he raises his hand to strike her, and at the same moment wakes.
 
 He was (lying on his bed—wrapped in his blankets—the candlp had not been lit—day was dawning. “ I have had the nightmare all night 1 ” Ho sat bolt-upright, and noticed with disgust that he was cramped and jaded. A thick fog was hanging without, through which nothing was visible. It was nearly five o’clock ; SvidrigailofT had slept too long 1 He rose once more, put on his damp garments, and, feeling for the revolver in his pocket, took it out to make quite sure that the cap was correctly fixed. He then sat down, and on the first page of his notebook wrote a few words in largd letters.
 Having re-read them, he once more rested his elbows on the table, lost in thought. The flies were feasting on the untouched meat. He watched them for some time, then chased them away.
@@ -9257,7 +9963,8 @@ CHAPTER VL
 
 I
 
-Tir.4T tame day, between six and seven in the evening, Raskolnikoff called on his mother and sister. The two ladies occupied at this time, in the Baialeieff mansion, a floor which Razouraikhin had recommended them. On ascending the staircase, Raskolnikoff seemed to hesitate once more. Nothing in the world, however, would have induced him to swerve from his purpose; he ha^ therefore, made up his mind to pay his visit “To begin with, they do not as yet know anything," he thought, “ and by this time they have got into the way of taking me for an eccentricity.” His clothes were mudstained and torn; and the bodily fatigue, to say nothing of the mental struggle he had*ifndergone for nearly twenty-four hours, had affected his face almost beyond recognition. Heaven only knows where the youth had ^pent the whole night One thing was certain, he was resolved. He tapped at the door, which his mother open&l. Dounetchka had gone out; the housemaid likewise was absent at the present moment. Fulcheria Alexandrovna remained at first dumb with joyful surprise; then seized her son’s hand and pulled him into the room.
+Tir.4T tame day, between six and seven in the evening,
+Raskolnikoff called on his mother and sister. The two ladies occupied at this time, in the Baialeieff mansion, a floor which Razouraikhin had recommended them. On ascending the staircase, Raskolnikoff seemed to hesitate once more. Nothing in the world, however, would have induced him to swerve from his purpose; he ha^ therefore, made up his mind to pay his visit “To begin with, they do not as yet know anything," he thought, “ and by this time they have got into the way of taking me for an eccentricity.” His clothes were mudstained and torn; and the bodily fatigue, to say nothing of the mental struggle he had*ifndergone for nearly twenty-four hours, had affected his face almost beyond recognition. Heaven only knows where the youth had ^pent the whole night One thing was certain, he was resolved. He tapped at the door, which his mother open&l. Dounetchka had gone out; the housemaid likewise was absent at the present moment. Fulcheria Alexandrovna remained at first dumb with joyful surprise; then seized her son’s hand and pulled him into the room.
 
 “Here you are then at lastl” she exclaimed in a voice trembling with emotion. “Do not be vexed, Rodia, if I receive you with tears, put them down to happiness. Perhaps you think I am depressed? On the contrary 1 am merry, full of laughter, only 1 have got into this a'osurd way of shedding tears* Since your father’s death, I weep in this way for the least thing. Sit down, darling, I see you are tired. And, by-the-by, what makes you so dirty ?”
 
@@ -9274,9 +9981,11 @@ CRIME AND PUNISHMENT.
 —Do foo know, Rodia, I am positively reading for the third time the article you contributed to a review and wjiich ifraitri Prokofitch has lent me. It lias been quite a revelation for me, • and I have ever since been able to account for everything, and to see what a silly creature I have been. * That is the sort of thing which takes up all his ^ime/ I have said to myself) *he keeps turning over in his bead new ideas, and does not like being taken out of them; savanfs are all like that' Well, in spite of all my pains to read your article, there are many things in it quite beyond me; but, knowing how ignorant I am, 1 have no occasion to be puzzled if 1 can't quite make it all out”
 
 , **Just let me look at it, mother?” Raskolnikoff took the review, and cast a rapid glance over his article. An author always experiences great satisfaction on seeing himself in jirint for the first time, especially when he is not more than twenty* three. Although full of grave cares, our hero could not escape this satisfaction, which was, after all, only a moigentary one.
-Having read a few lines, he became thoughtful, and a terrible pang gnawed at his heart. This perusal had suddenly aroused the mental anguish of the last few months, and it was with a feeling of violent antipathy that he threw the pamphlet onlho Uble.
+Having read a few lines, he became thoughtful, and a terrible pang gnawed at his heart. This perusal had suddenly aroused the mental anguish of the last few months, and it was with a feeling of violent antipathy that he threw the pamphlet onlho
+Uble.
 
-'*Silly as 1 am, Rodia, I am quite ix)sitive that in a short time hence you will hold one of the first, if not the foremost, place in the scientific world. And yet some of them have .dared to think you were insane! Hah! hah! iiahl You, perhaps, have nevef heard that opinion? Oh! the silly people 1 How, 1 should like to know, could they judge in* tellect ? And yet to think that Dounetchka, yes, DounetChka ' herself, had her doubts! Is it possible? A few days ago, , Rodi^ 1 was quite grieving as to the way you lodged dressed, .ind lived. But now 1 can efUite understand how foonsh 1 was.
+'*Silly as 1 am, Rodia, I am quite ix)sitive that in a short time hence you will hold one of the first, if not the foremost, place in the scientific world. And yet some of them have .dared to think you were insane! Hah! hah! iiahl You, perhaps, have nevef heard that opinion? Oh! the silly people 1 How, 1 should like to know, could they judge in* tellect ? And yet to think that Dounetchka, yes, DounetChka ' herself, had her doubts! Is it possible? A few days ago, ,
+Rodi^ 1 was quite grieving as to the way you lodged dressed, .ind lived. But now 1 can efUite understand how foonsh 1 was.
 
 1 am certain that, if you only cHbose, you will before long succeed, with your powers and talent. I suppose you ase not very ambitious for the time bc^igi engaged as you evidently are with more important-” *
 
@@ -9286,14 +9995,17 @@ Having read a few lines, he became thoughtful, and a terrible pang gnawed at his
 
 436 CR1M£ AND PUNISHMENT.
 
-tion, Just as 1 have mine. She is not disposed to let me know any of her <;oncems—as she pleases, of course 1 I have never had secrets from my children. 1 tinow, of course, that Oounia is very clever, and that she loves both you and me. But I cannot quite see things in their real light, and I very much regret that she cannot share the jpleasant visit you are paying me. When she gets home, I will tell her: 'Your brother . called during your absence; where were you all the time?'
+tion, Just as 1 have mine. She is not disposed to let me know any of her <;oncems—as she pleases, of course 1 I have never had secrets from my children. 1 tinow, of course, that Oounia is very clever, and that she loves both you and me. But
+I cannot quite see things in their real light, and I very much regret that she cannot share the jpleasant visit you are paying me. When she gets home, I will tell her: 'Your brother . called during your absence; where were you all the time?'
 Mind you don't spoil me over much, Rodia; call here whenever you can do so without disturbing yourself—1 can wait, as long as I only know you love me. I shall read your productions, and I shall hear everybody talk about you, and, of coume, I, shall get an occasional visit. What more can 1 want ? I see that,you called here to-day to comfort your old mother." All at once, Pulcheria Alexandrovna burst into tears. “ Here I am again I Don't mind me, dear; I know I am foolish! But,
 
 ' bless me, 1« am forgetting everything!" she exclaimed, rising ' all at pnce. ** There is some coflee, and 1 forgot to ofler it you. Now you know what is meant by the seiflshness of elderly people. Wait a moment."
 
-It’s really not worth while, mothdr, I am off directly. I did not come here for that. Listen to me, I pray." Pulcheria Alexandrovna timidly approached her son. "Mother dear, tell me, will you, in spite of anything that may happen, in spite of anything you may hear, will you always love me as much as you do now ? " he asked all at once.
+It’s really not worth while, mothdr, I am off directly. I did not come here for that. Listen to me, I pray." Pulcheria
+Alexandrovna timidly approached her son. "Mother dear, tell me, will you, in spite of anything that may happen, in spite of anything you may hear, will you always love me as much as you do now ? " he asked all at once.
 
-These words rushed spontaneously from his very heart of hearts long before he had time to weigh their import. "Rodia, ‘jRodia, what is the matter with you? How can you ask me , such a question? Who will ever presume to say one word against ypu ? Should any one dare to do so, I would refuse to listen, and would drive him from iay presence*"
+These words rushed spontaneously from his very heart of hearts long before he had time to weigh their import. "Rodia,
+‘jRodia, what is the matter with you? How can you ask me , such a question? Who will ever presume to say one word against ypu ? Should any one dare to do so, I would refuse to listen, and would drive him from iay presence*"
 
 " The object of my visit was to assure you that 1 have always loved you, and 1 am delighted that we should happen to to alone just now; yes, even without Dounetchka," he wJbt on, with the same ardour; "and, even should y6u be unhappy, remember that your son loves you now more than himseli]!^ and that you have been wrong to doubt his affection. 1 shall never cease to love you. But enough 1 1 thought that I was bound above all things to give you this assurance.*’
 
@@ -9308,7 +10020,8 @@ Since this morning, up to the very moment of your visit, I have been more like a
 
 *‘I am."
 
-“I thought as much I But, if you must go, let me g<yVith you. nounia shall also come, for she loves you dearly. And, if necessary, Sophia Semenovna might come, for 1 may tell you I am ready to look upon her as a daughter. DmitiY Prokofitch will help \is in our preparations for departure, but whefe are ymi going to?"
+“I thought as much I But, if you must go, let me g<yVith you. nounia shall also come, for she loves you dearly. And, if necessary, Sophia Semenovna might come, for 1 may tell you
+I am ready to look upon her as a daughter. DmitiY Prokofitch will help \is in our preparations for departure, but whefe are ymi going to?"
 
 “ Good-bye, mother! •
 
@@ -9330,7 +10043,8 @@ The mother asked no more. She felt her son to be pj^sing tlfrough a crisis, and 
 
 4i8 CRiiSE AND PUNISHMElTr.
 
-to the fact that mjr mother’s heart had gloomy forebodings Then^ery night we reached St. Petersburg, at our very first in¬ terview, yobr face told me all, ar.d this day, on opening the door to you, I thought, on seeing you, that the fatal hour had com'^. Rodia, you surety cannot be going at once ? **
+to the fact that mjr mother’s heart had gloomy forebodings
+Then^ery night we reached St. Petersburg, at our very first in¬ terview, yobr face told me all, ar.d this day, on opening the door to you, I thought, on seeing you, that the fatal hour had com'^. Rodia, you surety cannot be going at once ? **
 
 “No,”
 
@@ -9376,7 +10090,8 @@ this time above all, I nee^ all my strength.'* He Iqpked suspiciously at his sis
 
 ** Thanks be to God t That was the very thing we were all so afraid of—I mean, Sophia Semenovna and 11 You still cling •to life then ? Praise be to God !"
 
-Raskolnikoff smiled bitterly. " I used not to do, but just now I called on our mother, and we embraced with tears; 1 aip in¬ credulous, and yet I asked her to pray for me. God only knows, Dounetchka; as for myself, 1 can no longer account for my thoughts and feclines! ” •
+Raskolnikoff smiled bitterly. " I used not to do, but just now
+I called on our mother, and we embraced with tears; 1 aip in¬ credulous, and yet I asked her to pray for me. God only knows, Dounetchka; as for myself, 1 can no longer account for my thoughts and feclines! ” •
 
 “You have seen our mother, you say? And you^have sppken to her?” excl.iimed Dounia. alarmed. “But, tell me, you surely cannot have told her that ? ”
 
@@ -9402,7 +10117,8 @@ Both remained silent (or some time. Rnskolnikoff was looking down, whilst Dounet
 
 %
 
-it is^meet 1 should be gone. } purpose giving myself up, although I do not know why I do^” Tears were streaming ' down his sister's face. “ 1 see you weep, Dounia; but can yon clasp my hand?"
+it is^meet 1 should be gone. } purpose giving myself up, although I do not know why I do^” Tears were streaming
+' down his sister's face. “ 1 see you weep, Dounia; but can yon clasp my hand?"
 
 “Have you ever doubted it?/* And she pressed it con¬ vulsively to her heart. '* You surely know that in offering to expiate your offence you are washing out half your crime?" she exclaimed, whilst clasping her brother in her arms.
 
@@ -9414,7 +10130,9 @@ it is^meet 1 should be gone. } purpose giving myself up, although I do not know 
 
 ” But, brother dear, that is not the point^at issue!*
 
-" I own 1 have broken through the laws of csthetidsm 1 But I cannot conceive in how far it is more glorious to she!^ some besieged town, than to destro)f by the blows of an axe!
+" I own 1 have broken through the laws of csthetidsm 1
+But I cannot conceive in how far it is more glorious to she!^
+some besieged town, than to destro)f by the blows of an axe!
 The fears of sesthei'cism are the surest signs of impotence!
 Never have I felt that truth more strongly than now, and never
 
@@ -9427,17 +10145,20 @@ have I BO slightly realized the nature of my crime 1 Neverjhave 1 felt more capa
 His pale and fagged fa^ had certainly recoTered colour.
 But, on giving utterance to his last words, his eyes accidently met those of Dounia. She looked at him with such sorrow that his mood once more becami normal. He was obliged, he admitted, to acknowledge that, on the whole, he had brought about the misfortune of these two poor women.
 
-*'lf, Dounia darling, you think me guilty, forgive me^ although pardon cannot be in case of proven crime. Farewell 1 do not let us haggle. It is time, high time, I should be gone. ^£ut 1 ask you on no account to follow me. I have one other call to make. Go, go without delay to our mother, and stay with her I 1 ask this as a favour—the last I shall ever ask K Do not forsake her, she is now in bitter anxiety, and 1 dread her incapacity for contending with grief; she will die or go out of her mind. Watch, therefore! Kazoumikhin will giot forsake you; I can depend on him. And, above all, do not beway me; for, though a murderer, I'll strive to the end of life for courage and what’s good. Some day, perhaps, you may hear of me. And I shall cause you no sham<!; for, be assured, I will yet prove— But now, farewell (he hastened to add, on remarking an unusual expre^^sion in Dounia’s eyes whilst making her these* promises. “Why weep like that? Don’t weep I it is not for
+*'lf, Dounia darling, you think me guilty, forgive me^ although pardon cannot be in case of proven crime. Farewell 1 do not let us haggle. It is time, high time, I should be gone. ^£ut 1 ask you on no account to follow me. I have one other call to make. Go, go without delay to our mother, and stay with her I 1 ask this as a favour—the last I shall ever ask K Do not forsake her, she is now in bitter anxiety, and 1 dread her incapacity for contending with grief; she will die or go out of her mind. Watch, therefore! Kazoumikhin will giot forsake you; I can depend on him. And, above all, do not beway me; for, though a murderer, I'll strive to the end of life for courage and what’s good. Some day, perhaps, you may hear of me. And I shall cause you no sham<!; for, be assured, I will yet prove—
+But now, farewell (he hastened to add, on remarking an unusual expre^^sion in Dounia’s eyes whilst making her these* promises. “Why weep like that? Don’t weep I it is not for
 
 ever. One moment more. I was forgetting-” He took
 
-(rom the table a thick, dust-covered book, opened it, and took from it a small ivory miniature. It was the likeness of his landlady’s daughter, the girl he had loved. For a moment he contemplated this expressive and sorrowing face, kissed it,*&nd handed it to Dounetchka. ** I more than once talked with her about— ihat^ but with her alone,’’ he went on absfe^tly. trusted her with that project which was destined to have so lamentable an ending. Be at ease,’’ lie continued whilst addressing Dounia, “she was as horror-stricken asyoursellfand Tih glad to think that she’s dead/ind gone.”
+(rom the table a thick, dust-covered book, opened it, and took from it a small ivory miniature. It was the likeness of his landlady’s daughter, the girl he had loved. For a moment he contemplated this expressive and sorrowing face, kissed it,*&nd handed it to Dounetchka. ** I more than once talked with her about— ihat^ but with her alone,’’ he went on absfe^tly. trusted her with that project which was destined to have so lamentable an ending. Be at ease,’’ lie continued whilst addressing Dounia, “she was as horror-stricken asyoursellfand
+Tih glad to think that she’s dead/ind gone.”
 
 Then, returning to the main point at issue, he went ofl: principal thing for me to know at this moment is, whether I have carefully considered what I am going to do, %nd whether 1 am ready to take Jill its consequences. Can it be true? What moral power shall 1 have left on leaving the bulks, crushed, perhaps, bjr twenty years, of sufTering? Will life be,wonb living then ? And so 1 really purp^ bearing the
 
 .!32 CRIMB AND PUNISHMENT.
 
-weigjit of such an existence t 1 was a coward indeed this morning, when I was on the poiht of throwing myself in the Neva I” *
+weigjit of such an existence t 1 was a coward indeed this morning, when I was on the poiht of throwing myself in the
+Neva I” *
 
 A/id then they both left the house. During the whole of this distressing interview Dounia had only been kept up by her lore for her brother. Thef parted in the street. After having gone some distance, the girl turned round to have one last look at him. On reaching the corner of the street, he himself did the very same thing. Their eyes met, but, observing that his sister’s gaxe was fixed on his, he made a gesture of impatience, and even of anger, in order to induce her to continue on her way; then he disappeared. ,
 
@@ -9452,7 +10173,8 @@ CRIME AND PUNISHMENT.
 433
 
 suicide deprived her of all rjst This had also been Doi|Qia*s
-fear. Bu^ after some conversation, both girls had adduced various reasons in the way ot tranquillizatioo, and had to some ^ esteot succeeded As soon as they had parted, however, ehey again became tortured by anxiety. Sonia remembered how SvidrigaSloir had told her th^ day before: '* RaskolntkoflP has
+fear. Bu^ after some conversation, both girls had adduced various reasons in the way ot tranquillizatioo, and had to some ^ esteot succeeded As soon as they had parted, however, ehey again became tortured by anxiety. Sonia remembered how
+SvidrigaSloir had told her th^ day before: '* RaskolntkoflP has
 
 but two alternatives, either Siberia or- ** She knew,
 
@@ -9473,19 +10195,23 @@ The young man no loneer appeared in his usual state of mind. He could not remain
 
 CRIME AND PUNISHMENT.
 
-came without sequence—or, to apeak more accurateljr, his mind' wan4ored, his hands werd slightlf trembling. Sonia preserved silence. From a littfe box she produced two Crosses—one in cypress, the other in copper; she then crossed herself, and, after having done the same for Raskolnikoff, hung the oypress cross round his neck.*^
+came without sequence—or, to apeak more accurateljr, his mind' wan4ored, his hands werd slightlf trembling. Sonia preserved silence. From a littfe box she produced two
+Crosses—one in cypress, the other in copper; she then crossed herself, and, after having done the same for Raskolnikoff, hung the oypress cross round his neck.*^
 
 ** This is a symbolic way of showing that I am taking a cross upon myself, hah! hali! As if this were my first day of suffering I "J'he cypress cross is one used by humble folk; the cop[)er one belonged to Elizabeth; keep it for yourself, but let me have a peep at it t So, you mean to tell me that she was wearing it at that moment? I am acquainted with two^ other religious objects: a silver cross and an image. 1 —on that occasion —threw them at the old woman. I ought to put them* round my neck now. But 1 am talking rubbish, and forget what is before me; I am unhinged. I think 1 ought to let you knqw, Sonia, that I called here on purpo.se to tell you,
 80 th|it you might make quite sure. I think that is all. IHiat
 is why I called (and yet 1 fancy I had something more to say to you). Yes, by-the-by, you yourself have induced me to
 ta|:e this step, 1 am going to be iraplisoned, your wish will be
-satisfied. VVhy weep, then—you also ? Enough, no more of ' it k If you but knew how {>ainful this is to me ! ** At sight of Sonia in tears his heart became oppressed. ** What, after all, am I to her?” he asked himself. “Why should she be interested in me, in the same way that my mother and Dounif are ? ’’
+satisfied. VVhy weep, then—you also ? Enough, no more of
+' it k If you but knew how {>ainful this is to me ! ** At sight of Sonia in tears his heart became oppressed. ** What, after all, am I to her?” he asked himself. “Why should she be interested in me, in the same way that my mother and Dounif are ? ’’
 
 Do make the sign of the cross, say just one short prayer!” im^red the girl in a trembling voice.
 
-*' I will pray as much as you like 1 And that earnestly, Sonia, earnestly.”
+*' I will pray as much as you like 1 And that earnestly,
+Sonia, earnestly.”
 
-He was longing to say much more. He now made several signs of the cross. Sonia, lied round his bead a green handker¬ chief, the same one probably that Marmeladoflf had spoken about in the tavern, and which ix that time was use<^^ fhe iHiole family. The recollection of this circrmstance flashed through his mind, but he abstained from broaching the subject He was beginning to notice hefw he was becoming more and more distracted, and that he was very much igitate4* This made him uneasy. Suddenly he observed that Sonia was making preparadons to go out Vith him.
+He was longing to say much more. He now made several signs of the cross. Sonia, lied round his bead a green handker¬ chief, the same one probably that Marmeladoflf had spoken about in the tavern, and which ix that time was use<^^ fhe iHiole family. The recollection of this circrmstance flashed through his mind, but he abstained from broaching the subject He was beginning to notice hefw he was becoming more and more distracted, and that he was very much igitate4*
+This made him uneasy. Suddenly he observed that Sonia was making preparadons to go out Vith him.
 
 “What are you (loing? Where are you going to? Stop
 
@@ -9495,11 +10221,13 @@ CIUME AND PUNISHMENT.
 
 m
 
-here, do! 1 want to be alone i ” he cried in an irritable voice, whilst moving to the door. •** Why go there accompaniefl by a crowd! ” he grumbled as be went out Sonia did not persist • He did not even take leave of her, he had forgotten her. Only one thought was supreme at this moment: ** Is the game /eally up?’* he asked himself on going downstairs. **Is theip no possibility of retracting, of making everything right, and of keeping away from there ? **
+here, do! 1 want to be alone i ” he cried in an irritable voice, whilst moving to the door. •** Why go there accompaniefl by a crowd! ” he grumbled as be went out Sonia did not persist •
+He did not even take leave of her, he had forgotten her. Only one thought was supreme at this moment: ** Is the game /eally up?’* he asked himself on going downstairs. **Is theip no possibility of retracting, of making everything right, and of keeping away from there ? **
 
 Nevertheless he went on, understanding suddenly that the ’ hour for hesitating was past Once in the street, be remem¬ bered that he had forgotten to bid Sonia good-bye how she had stood stock-still in the middle of the room, how a word of *his had almost glued her to the spot. He then asked himself another question which had been haunting his mind for some moments without assuming full shape: **Why did I makh*tbat call at all ? 1 told her I came on business. What business ?
 
-I have absolutely none whatever. Did I call to let her know , that 1 was going there ? That was hardly necessary I Did 1 call to tell her 1 loved her? Nonsense! Why, 1 havfi just pushed her aside like a veritable cur 1 And as to her cross, what do I want with it ? « Oh, how I have degenerated 1 No, what I wanted were her tears; what I wanted was to see Ber anguish of heart! Perhaps by calling 1 only wanted to ggint time, to delay the fatal moment a little longer I And I have positively dared to think of a lofty destiny, I have fancied myself called to bring about great things—I, who am so vile, Irretched, and cowardly! ’*
+I have absolutely none whatever. Did I call to let her know , that 1 was going there ? That was hardly necessary I Did 1 call to tell her 1 loved her? Nonsense! Why, 1 havfi just pushed her aside like a veritable cur 1 And as to her cross, what do I want with it ? « Oh, how I have degenerated 1 No, what I wanted were her tears; what I wanted was to see Ber anguish of heart! Perhaps by calling 1 only wanted to ggint time, to delay the fatal moment a little longer I And I have positively dared to think of a lofty destiny, I have fancied myself called to bring about great things—I, who am so vile,
+Irretched, and cowardly! ’*
 
 He was advancing along the canal-bank, and had not much further to go; but on reaching the bridge, he stopped < his progress for a moment, then quickly moved to the Haymarket. His looks wandered eagerly from right tp left; bw strove to examine every object within view, without lAing able tp concentrate his attention on anything. ** In a week, in a month,” he thought, ** I shall again Be crossing this brid^p—a priaon-van will be taking me somewhere; how shall I then contemplate this canal ? Shall l*hotice that signboard ? The word * company^ is written on it; shall 1 read it in the same way 1 do to-day ? JWhat wUl nfy feelings and my thoughts be like? How trumpery my anticipations are! The matter ts ibteresting in a way—-what aor 1 going to distress myielf about? I am behaving like a child. 1 am posing, as it were^ to myself; and yet, why should 1 blulh at my thoughts?
 
@@ -9533,7 +10261,9 @@ CRIME AND PUNISHMENT.
 
 437
 
-particularly affect him, and it was in a calm state of mind that be went in the direction of the police-office. Oq his road, only one apparition struck hhn: he had, it must be owned, expected to see it—and therefore it. did not surprise him. At the very moment when he had prostrated himself for the second time in the public n&rket-place, he had percei 7 ed Sonia at a short distance from him. The girl had done her beat to escape his observation, whilst hiding behind one of the woo<^n stalls which stand about the place. She was, therefore, accompanying him whilst he was ascending his Cahrairy^l From that moment Raskolnikoff acquired the egrtainty that Sonia was his for ever, would follow him any¬ where, even if destiny were to lead him to the end of the world. This is the fatal spot. He entered the courtyard mth a tolerably firm footstep. The police-office was on the tnird floor. “Before I get there I shall still have time to turn back," the youth thought All the while he hacUnot con¬ fessed—he liked to tell himself that he might change, his mind.
+particularly affect him, and it was in a calm state of mind that be went in the direction of the police-office. Oq his road, only one apparition struck hhn: he had, it must be owned, expected to see it—and therefore it. did not surprise him. At the very moment when he had prostrated himself for the second time in the public n&rket-place, he had percei 7 ed
+Sonia at a short distance from him. The girl had done her beat to escape his observation, whilst hiding behind one of the woo<^n stalls which stand about the place. She was, therefore, accompanying him whilst he was ascending his
+Cahrairy^l From that moment Raskolnikoff acquired the egrtainty that Sonia was his for ever, would follow him any¬ where, even if destiny were to lead him to the end of the world. This is the fatal spot. He entered the courtyard mth a tolerably firm footstep. The police-office was on the tnird floor. “Before I get there I shall still have time to turn back," the youth thought All the while he hacUnot con¬ fessed—he liked to tell himself that he might change, his mind.
 
 As on the occasion of his first visit, he found the staircase covered with filth—made tbuler still by the smells coming from the various kitchens opening on every lobby. His legs were giving way os he mounted the stairs. For a moment hb stopped to take breath—to collect himself—to make ready for bis interview. "But for what purpose?. Why?" he sudoenly asked himself. "As the cup must be emptied, it cannot matter how it is takea^ The bitterer the better.'* Then all at once he remembered Elia Petrovitch, Lieutenant Powder. "Is that the man I have to see? Might 1 not see somebody else —Nicodemus Thomich for instance ? Supposing I were to go instead to the home of the superintendent of police 'gnd tell him everything in a private booveriation? No, not I will tell it to Powder; it will be over ail the sooner." With a shudder, with scarcely any. self-control left, Rsskolnikoff opened the door of the superintendent's office. On this occarion, be only^w in the outer room a porter and a labour^ ing mdh. The cons^ble did not even heed him. Raskolni¬ koff now entered into the inner-room, where two clerks were bmy. Zametoff and Nkodemtit Thomich were both absent
 
@@ -9547,8 +10277,10 @@ p SW
 
 CRIME AND FUNISHMI^NT.
 
-**A-a‘alif without hearing ^is words—without se«ng his I guessed the presence of a Russian^as somebody relates in some story or other—^ At your servicer* suddenly ex(;lainied a well-known voice. Raskolnikoff started. He was face to face with Powder, who had just left an inner room.
-“Fate wills it--how can he*have got here?*'thought the youth. **You visiting us? What's up?** exclaimed Elia Petrovitch, who seemed in a very good temper, and even somewhat merry. ** If you have called on business, you are too early. It is quite by accident I am here. But, pray, in
+**A-a‘alif without hearing ^is words—without se«ng his
+I guessed the presence of a Russian^as somebody relates in some story or other—^ At your servicer* suddenly ex(;lainied a well-known voice. Raskolnikoff started. He was face to face with Powder, who had just left an inner room.
+“Fate wills it--how can he*have got here?*'thought the youth. **You visiting us? What's up?** exclaimed Elia
+Petrovitch, who seemed in a very good temper, and even somewhat merry. ** If you have called on business, you are too early. It is quite by accident I am here. But, pray, in
 
 what can I- I must really say that I>>—^ What? What
 
@@ -9560,11 +10292,13 @@ do you-? Excuse me-" ,
 
 “^Rodion Romanitch.**
 
-“Yes, yes, yes I Rodion Romanitch—Romanitch 1 I had it on the tip of my tongue. 1 must confess that 1 sincerely regret the way in which we treated /ou when— But 1 had things explained later on: 1 discovered you were a young writer— a real savant^ I was told. I knew, of course, that you intended to go in for literature. Bless me 1 where is the man of letters—the pundit, who in his early days has not lived more or less loosely ? Both my wife and I adore books, but, as for my wife, it is quite a passion I She dotes on literature and artl With the exception of birth, everything else can be gdl by talent, knowledge, intellect, and* genius I What, for instance, is a hat? A hat is like a cake—I can always buy ' one at ^immermano's; but, as to what there is under the hat, that is s thing which can't be bought I I ought to say that I even intended to call '6n you with a view to apology sbd explanation; but 1 thought perluq»s you— Still, I am,for¬ getting to ask you why i am favoured with this mait It spears that your family is now in St PetenUirg ? **
+“Yes, yes, yes I Rodion Romanitch—Romanitch 1 I had it on the tip of my tongue. 1 must confess that 1 sincerely regret the way in which we treated /ou when— But 1 had things explained later on: 1 discovered you were a young writer— a real savant^ I was told. I knew, of course, that you intended to go in for literature. Bless me 1 where is the man of letters—the pundit, who in his early days has not lived more or less loosely ? Both my wife and I adore books, but, as for my wife, it is quite a passion I She dotes on literature and artl With the exception of birth, everything else can be gdl by talent, knowledge, intellect, and* genius I What, for instance, is a hat? A hat is like a cake—I can always buy
+' one at ^immermano's; but, as to what there is under the hat, that is s thing which can't be bought I I ought to say that I even intended to call '6n you with a view to apology sbd explanation; but 1 thought perluq»s you— Still, I am,for¬ getting to ask you why i am favoured with this mait It spears that your family is now in St PetenUirg ? **
 
 “ Yes, my mother and sister.* ^
 
-'* 1 have even had the honour and pleasure of meeting your Bister—she is as charming af the is weU-bred. Now, r^y,* I
+'* 1 have even had the honour and pleasure of meeting your
+Bister—she is as charming af the is weU-bred. Now, r^y,* I
 sincerely deplore that altercatio|k of ours on that spe^l
 occasion. As to ihe various conjectures that were started with teferenpe to your sudden disappeanincei their apparent
 
@@ -9577,19 +10311,26 @@ your indignation on the subjcfi. And, now that y^r family ia Imng in St. Petersb
 
 **No, not for the present. I called to—^in fact, I thought I should see ZametoiT.” * •
 
-"Yes, 1 remember. You were rather intimate with him; at all events, so 1 have heard. Well, 21ameto0‘ is no longer engaged here. Yes, we have lost Alexander Gregorievitch 1 He left yesterday, and i am sorry that, previous to leaving, there was an interchange of hard words between him and some of us. He is a little inconsistent monkey, that’s what he is.
+"Yes, 1 remember. You were rather intimate with him; at all events, so 1 have heard. Well, 21ameto0‘ is no longer engaged here. Yes, we have lost Alexander Gregorievitch 1
+He left yesterday, and i am sorry that, previous to leaving, there was an interchange of hard words between him and some of us. He is a little inconsistent monkey, that’s what he is.
 At first he was rather a promising kind of fellow, but he has been foolish enough to take up with some of our gay dogs, ^pd he has got the idea that he is to pass this and that examiiiaSon, just for the show of the thing, and to be considered a man knowing a thing or twa Mind, I don't compare with
 
-you, you undersund, nor with your friend Mr. Rasmmik^in; for men of your stamp have gone in for scientific studies seriously, and reverses do not affect you particularly. The pleasures of life have no Mnd of hold on men like you; yougi is the austere, ascetic, monkish life of the book'tnan. As long as you have a book, a pen behind your ear, and some scientt^ inquiry to make, you have all you want. Even I, you must know, up to a certain point ■ — By-the*by, have you read Livingston's Correspondence ? ”
+you, you undersund, nor with your friend Mr. Rasmmik^in; for men of your stamp have gone in for scientific studies seriously, and reverses do not affect you particularly. The pleasures of life have no Mnd of hold on men like you; yougi is the austere, ascetic, monkish life of the book'tnan. As long as you have a book, a pen behind your ear, and some scientt^ inquiry to make, you have all you want. Even I, you must know, up to a certain point ■ — By-the*by, have you read
+Livingston's Correspondence ? ”
 
 "No,”
 
-"Well, 1 have. I notice, by*the-way, that the number of Nihilists has greatly increased—which is not to be wondefSd at in such times as these. Between ourselves, you are no Nihilist, I suppose? Answer me frankly, quite franklyj”
+"Well, 1 have. I notice, by*the-way, that the number of
+Nihilists has greatly increased—which is not to be wondefSd
+at in such times as these. Between ourselves, you are no
+Nihilist, I suppose? Answer me frankly, quite franklyj”
 
 " N—o.”
 
 You may be quite as frank with thfi as you would be with yourself! As for the service^that it quite another things I sup^se you thought I was going to say friendships but you are mistaken these. Not friendship, but the feelings of a mad and dlisen, feelings of humanity/nd of love for the Almighty.
-I may be an official lArsoi^c^ a red-tapist: I am none the lest, bgwnver, a roan and a dtis^ Ym were talking just now of ZtmetoE Wen, ZametoR I must tell you, is a young man tfbo goea in for French alyle, who d^ the big in shedy Imlltiei when be has baea drbAing an eatra riiis of wine.
+I may be an official lArsoi^c^ a red-tapist: I am none the lest, bgwnver, a roan and a dtis^ Ym were talking just now of
+ZtmetoE Wen, ZametoR I must tell you, is a young man tfbo goea in for French alyle, who d^ the big in shedy
+Imlltiei when be has baea drbAing an eatra riiis of wine.
 
 Fa 5«
 
@@ -9608,7 +10349,8 @@ Elia Petrovitch’s remarks (he had evidently just been dining) struck the young
 
 I am talking about those young women who have their hair cut Titus^shion," continued the inexhaustible Elia Petrovitch.
 
-I pall them midwives, and 1 rather consider the name a good one. Hah 1 ha! Why, they attend lectures on medicine, and study anatomy I Now, do you think, if 1 were taken ill, that I should allow myself to be treated l^y a young lady? Habl hah! ” Elia Petrovitch began to laugh, well satished with his Ctwn wit can understand the love of learning, but surely people can learn without going to extremes ? What occasion is there for insolence? Why insult persons of rank, as that good-for-nothing Zametoflf does? Why should he insult n^e, 1 should like to know? Another nfania which is making terrible headway is suicide. A man squanders every peony be p^sesses, and kjlls himself there snd then! Even quite young , girls, striplings, and greybeards put an end to their lives 1 Why, ' just noyr we have heard of a gentleman, who has settled Here quite lately, having done so. 1 sky, Nil Paulttch I Nil Paulitch 1 What was the name of tHat gentleman who blew his brains out this morning in the Peterburgskaia?**
+I pall them midwives, and 1 rather consider the name a good one. Hah 1 ha! Why, they attend lectures on medicine, and study anatomy I Now, do you think, if 1 were taken ill, that I should allow myself to be treated l^y a young lady? Habl hah! ” Elia Petrovitch began to laugh, well satished with his
+Ctwn wit can understand the love of learning, but surely people can learn without going to extremes ? What occasion is there for insolence? Why insult persons of rank, as that good-for-nothing Zametoflf does? Why should he insult n^e, 1 should like to know? Another nfania which is making terrible headway is suicide. A man squanders every peony be p^sesses, and kjlls himself there snd then! Even quite young , girls, striplings, and greybeards put an end to their lives 1 Why, ' just noyr we have heard of a gentleman, who has settled Here quite lately, having done so. 1 sky, Nil Paulttch I Nil Paulitch 1 What was the name of tHat gentleman who blew his brains out this morning in the Peterburgskaia?**
 
 **Svidrigallofr,'’answeredtfSome one, in a husky vo!|^, from
 Ihe next room.
@@ -9647,12 +10389,14 @@ hand to the young man. ^
 
 “ I only wished—1 wanted to tell Zametoff— ”
 
-I quite understand—quite—charmed to have seen you! ** “Enchanted, 1 am sdVcI Au mv/r/” said Ra.<iikornikpfif with a smile.
+I quite understand—quite—charmed to have seen you! **
+“Enchanted, 1 am sdVcI Au mv/r/” said Ra.<iikornikpfif with a smile.
 
 He staggered out. His head was giddy. He could hardly * stand upright, and, going downstairs, he was obliged to clutch the wall to save himself from falling. It struck him that a porter, w'ho was goin^ to the poUce-othce, touched him whilst {lassiog; that a dog was barking somewhere on the first floor, and that a woman was shouting out to silence the animal.
 Having got down the stairs, he entered the yard. Standfbg, not far from the door, he saw Sonia, pale as death, watching him with a singular look. He stopped opposite her. ^The gin was beating her hands together; her countenance expressed tfle utmost despair. At the sight,^RaskolnikofT smiled—but
 sugh a smile I A moment a|terwards he had gone back to the
-police-office. Elia Petrovitch was in the act of ransacking some papers, fiefore him stood the same rooujik who jdst now,*on ascendingL the stairs,«had come into contact with RaskolnikofT.
+police-office. Elia Petrovitch was in the act of ransacking some papers, fiefore him stood the same rooujik who jdst now,*on ascendingL the stairs,«had come into contact with
+RaskolnikofT.
 
 • ** Ah t I'hcre you are again Have you forgotten aometbing ? But what is the matter with you ? ”
 
@@ -9688,7 +10432,8 @@ Siberia I On the banks of a broad standi a town,
 one of the administrative centres of Russia; in the town is a fortress, in the fortress a prison. In the prison Rodion Ru]eoInikoff had lain for nine months, a transported convict or the second class. A year and a half had passed since the com¬ mission of the crime. «
 
 Justice took its course with him without much diffi^lty.
-The criminal fairly and clearly maintained his confession, with¬ out in any way confusing himself as to details or extenuating 'any circumstance. Ni^itHhr did he mutilate any fact, nor spare the most minute detail. He recounted every incident of the crime, and cleared up the mystery of the pledge (the Hide * package of wood and iron) which he showed to the woman; explained his taking of the old woman^s keys, described their shape, and the trunk with its contents, and even enumerated some of the particular articles, and, finally, explained the murder of Elizabeth—up to that moment a profound enigma; further, Koch’s coming and knocking at the door, his bStng followed by the student, their conversation; then hjow he, the^
+The criminal fairly and clearly maintained his confession, with¬ out in any way confusing himself as to details or extenuating
+'any circumstance. Ni^itHhr did he mutilate any fact, nor spare the most minute detail. He recounted every incident of the crime, and cleared up the mystery of the pledge (the Hide * package of wood and iron) which he showed to the woman; explained his taking of the old woman^s keys, described their shape, and the trunk with its contents, and even enumerated some of the particular articles, and, finally, explained the murder of Elizabeth—up to that moment a profound enigma; further, Koch’s coming and knocking at the door, his bStng followed by the student, their conversation; then hjow he, the^
 criminal, went downstairs, and, hearing the noise |pade by*
 Mikolka and Dmitri^ crept iCito the empty room. Finally, in filll confirmation of all he said, K^kolnikoff desaibed the
 ex|ct court and gate where, lyiderneath a stone, he had hidden
@@ -9713,33 +10458,42 @@ CRIME AND PUmSHMfiNT.
 
 445
 
-nutidaHon of himself at the •very time when Mikolka's eoa* fessioo so complicated matters that suspicion was enflrely, diverted from the real culprit (Porpbyrius Petr6vitch keji * his word) All this helped to mitigate the punishment Furthermore, several circumstances, strongly favourabll to
+nutidaHon of himself at the •very time when Mikolka's eoa* fessioo so complicated matters that suspicion was enflrely, diverted from the real culprit (Porpbyrius Petr6vitch keji * his word) All this helped to mitigate the punishment
+Furthermore, several circumstances, strongly favourabll to
 the accused, were brought tcf tight during the course o|^ the
 trial His co-student, Razoumikhin, deposed, and proved, that during Raskolnikoft's stay at the University he con¬ siderably assisted, out of his own poor and inadequate means, ^ a sick and consumptive comrade, indeed almost keeping him entirely for six months. When the latter died, Kaskolnikoff ^went to the old and infirm father (whom his son had supported since he was thirteen years of age), and finally succeeded in placing him in an asylum; and, upon his death, also decently buried him. His former landlady, the mother of RaskoliiMfoff's deceased sweetheart—the widow Zarnitzin—testified to his extreme bravery upon the occasion of a fire near the dwel- . ling, when Raskolnikoff, at the peril of his life, succeeded in * extricating two children from the flames. These fact^ were duly corroborated by other and independent witnesses. Briefly, * ' the court, influenced by these facts, his confession, and previous good character, sentenced him to eight years' hard labour, #ith ' transportation to Siberia. , •
 
-During the course of the trial, RaskolnikofT's mother became very ill Dounia and Razoumikhin found it advisable to •remove their residence from St 'Petersburg, and the latter chose a town upon the railway, a little distance from the city only, so that he was able to follow closely all the details of the case, and at the same time to enjoy the company of Euwodia* Roroanovnx This illness of Pulcheria Romanovna was rather peculiar, and of a nervous character, accompanied by halle-* cinations. DounisL upon feturning from her lasif interview Vith her brother, fimnd her mother*gxcited and delirious. The same evening, conferring with RazoumilEhin, they agreefj how to meet the inquiries of the mother, and invented tales to explain the absence of Raskolnikofl*—bow hfi^liad gone upon a mistion to a distant land upon the borders of Russia, a mission which would prdcure him Sotb money and repute. But • Pttkhcria never asked after her son—on the contrary, she herself met them with a complete history of Raskolnikovs • sadtka departure. She delated to them, with tears, how he ,
+During the course of the trial, RaskolnikofT's mother became very ill Dounia and Razoumikhin found it advisable to •remove their residence from St 'Petersburg, and the latter chose a town upon the railway, a little distance from the city only, so that he was able to follow closely all the details of the case, and at the same time to enjoy the company of Euwodia*
+Roroanovnx This illness of Pulcheria Romanovna was rather peculiar, and of a nervous character, accompanied by halle-* cinations. DounisL upon feturning from her lasif interview
+Vith her brother, fimnd her mother*gxcited and delirious. The same evening, conferring with RazoumilEhin, they agreefj how to meet the inquiries of the mother, and invented tales to explain the absence of Raskolnikofl*—bow hfi^liad gone upon a mistion to a distant land upon the borders of Russia, a mission which would prdcure him Sotb money and repute. But • Pttkhcria never asked after her son—on the contrary, she herself met them with a complete history of Raskolnikovs • sadtka departure. She delated to them, with tears, how he ,
 had4eken his farewell; at the tame |ime she hinted that she
 
 44^
 
 ckA(£ and punishment.
 
-knew of very serioui and secret dicumstancei^ which it was necessary to keep unmentioned^ at RaskoInikolT had many ‘powerful ehemiea She assured ibem that he would ultimately become a man of mark in the State, and mentioned the article as W {uoof of his great talents.
+knew of very serioui and secret dicumstancei^ which it was necessary to keep unmentioned^ at RaskoInikolT had many
+‘powerful ehemiea She assured ibem that he would ultimately become a man of mark in the State, and mentioned the article as W {uoof of his great talents.
 
-This article she read unceasingly, at times aloud, and almost slept with it. Dounia and Kasoumikhin became at last very much alarmed at her.peculiarities, and especially at her omis¬ sions. For instance, now she did not even complain of her son’s silence, whilst formerly, living in her quiet village, her one hope and one joy was to receive a letter from her beloved child. This last circumstance^ to inexplicable, was very alarm^ ing to Dounia, and led her to believe that her mother knew of some evil which had befallen him, and dreaded the question for «fcar of learning something even worse. In any case, Dounia saw that her mother’s condition was very critical
+This article she read unceasingly, at times aloud, and almost slept with it. Dounia and Kasoumikhin became at last very much alarmed at her.peculiarities, and especially at her omis¬ sions. For instance, now she did not even complain of her son’s silence, whilst formerly, living in her quiet village, her one hope and one joy was to receive a letter from her beloved child. This last circumstance^ to inexplicable, was very alarm^ ing to Dounia, and led her to believe that her mother knew of some evil which had befallen him, and dreaded the question for «fcar of learning something even worse. In any case,
+Dounia saw that her mother’s condition was very critical
 
-Twice it happened that the mother directed the conversation in such a idanner that it was impossible to reply without mentioniftg the whereabouts of her son, and on Dounia’s answers, which were necessarily equivocal and unsatisfactory, she fell into a deep melancholy. Dounia saw at last how difficult it was to*1nveut, and decided to keep silent upon the matter entirely ,—jt became, however, more and more apparent that Pulcheria suspected the worst. Dounia remembered, from the words of Raskolnikoff. that her mother had heard her speak in her sleep during the n^ht which followed the interview with Svidrigatloff* After days of oiistinate silence, she would become hysterical and talk loudly and incessantly of her son, his hopes, and hts • futufio* Hjr fancies were at times very strange. They tried to divert her, but she saw their object clttriy, and only
+Twice it happened that the mother directed the conversation in such a idanner that it was impossible to reply without mentioniftg the whereabouts of her son, and on Dounia’s answers, which were necessarily equivocal and unsatisfactory, she fell into a deep melancholy. Dounia saw at last how difficult it was to*1nveut, and decided to keep silent upon the matter entirely ,—jt became, however, more and more apparent that Pulcheria suspected the worst. Dounia remembered, from the words of
+Raskolnikoff. that her mother had heard her speak in her sleep during the n^ht which followed the interview with Svidrigatloff* After days of oiistinate silence, she would become hysterical and talk loudly and incessantly of her son, his hopes, and hts • futufio* Hjr fancies were at times very strange. They tried to divert her, but she saw their object clttriy, and only
 > talked on.
 
-The sOdtence was pronounced about five months after ibe confession to Elia Petro^tch. Rasoumilhm visited him id gaol ^fs soon as possible; Sonia also. At last camatJ^ transportation. Dounia declared *her conviction, along llrith Rasoumikhin, thtjl the adieu was not for eves. The latter^
+The sOdtence was pronounced about five months after ibe confession to Elia Petro^tch. Rasoumilhm visited him id gaol ^fs soon as possible; Sonia also. At last camatJ^ transportation. Dounia declared *her conviction, along llrith
+Rasoumikhin, thtjl the adieu was not for eves. The latter^
 head was full of projects for the future, involving their eiid||pu-
 tioD to Siberia in three or four'years, wher^tbe soil was neb, and wanting only labour and a little capital to yield a livdi-* hood; and, in fact, to settls^ in the very town where kolnikoft would be, and commence i new career. All wept on taking leavet Raskolnikoff during the last few days wm very
 
 CRIME AND PUNISHMENT. 447
 
-mtich preoccupied, spoke of mother, and was much tjpih cerned about her. When he was informed of h^r criticat condition, he became very gloomy. With Sonia he was specially uncommunicative and distant Sonia, with the ai^^ol the money given by SvidrigaUoff, had already arranged to accompany the batch of prisoners with whom he was tQ*be despatched She had never mentioned a word of her in* tendon to Raskokiikoff, but both knew it would be so. At the last moment he wore a strange smile when listening to the ardent assurances of his sister and Razoumikhin with regard to the bright future which would open before them when be re-^t^ned from hard labour. He foresaw the certainty of his "mother’s death. He and Sonia at last set oO*.
+mtich preoccupied, spoke of mother, and was much tjpih cerned about her. When he was informed of h^r criticat condition, he became very gloomy. With Sonia he was specially uncommunicative and distant Sonia, with the ai^^ol the money given by SvidrigaUoff, had already arranged to accompany the batch of prisoners with whom he was tQ*be despatched She had never mentioned a word of her in* tendon to Raskokiikoff, but both knew it would be so. At the last moment he wore a strange smile when listening to the ardent assurances of his sister and Razoumikhin with regard to the bright future which would open before them when be re-^t^ned from hard labour. He foresaw the certainty of his
+"mother’s death. He and Sonia at last set oO*.
 
-Two months after, Razoumikhin married Dounia. U>e nuptials were sad and quiet Among the invited guests were Porphyrius Petrovitch and Zosimoff. For a long time Razou* mikhin’s character had been growing firmer and more decided.
+Two months after, Razoumikhin married Dounia. U>e nuptials were sad and quiet Among the invited guests were
+Porphyrius Petrovitch and Zosimoff. For a long time Razou* mikhin’s character had been growing firmer and more decided.
 Dounia believed blindly that this improvement was permaqgnt, and^ that he would carry out all his resolutions. He com* menced by re-entering the University to finish his course. fThe two elaborated incessSintly the plans they had formed tp emigrate to Siberia within four or five years. Until then, they relied upon Sonia. •
 
 Pulcheria Alexandrovna joyfully blessed her dauf'hter’s union with Razoumikhin, but after the marriage the relapsed still more into her gloomy condition. Razoumikhin tried to rouse her by telling her the story of RaskolnikofTs gallant conduct at the fire. The recital enraptured her. She could do nothing but talk of it and enter into conversation abdut it to perfect strangers, in the streets, shops, and ,carriages
@@ -9752,9 +10506,11 @@ At last her coAdition reached its utmost limits. She thetf gave #ay to floods of
 
 CRIME AND PUNISHMENT.
 
-hopioured her mother by ass^ting her. After tn ftlarinmg day, parsed in foolish imagining and stupid fteaks, Pulcheria Alexandrovna broke down entirely, and next morning was in a high state of fever; in a fortnight she died. During the delirium, she spoke words which left no doubt that she knew mere of the fearful fate of her son than Dounia and her husband were aware of.
+hopioured her mother by ass^ting her. After tn ftlarinmg day, parsed in foolish imagining and stupid fteaks, Pulcheria
+Alexandrovna broke down entirely, and next morning was in a high state of fever; in a fortnight she died. During the delirium, she spoke words which left no doubt that she knew mere of the fearful fate of her son than Dounia and her husband were aware of.
 
-Raskolnikoff did not learn for a long time the death of his mother, although the mode of a regular correspondence had been arranged through Sonia. Every month a letter came to Rasoumikhin, and equally regular ones w'ent to Siberia. The letters of Sonia at hrst appeared to Dounia and Rasoumikhin^« dry and unsatisfactory, but afterwards they came to understand thj^ the letters could not be better, as they always contained the most complete statement of the condition of their unhappy brother. Sonia described very simply and clearly the every¬ day realities and surroundings of KabkolnikofiTs life. She did now speak of her own self, her own hopes, her feelings, her future, and instead of giving her own impressions of the prisoner, she contented herself with ^chronicling his own words. !ifthe related what questions he had asked, the desires expressed^ and finally reported the state of his health.
+Raskolnikoff did not learn for a long time the death of his mother, although the mode of a regular correspondence had been arranged through Sonia. Every month a letter came to
+Rasoumikhin, and equally regular ones w'ent to Siberia. The letters of Sonia at hrst appeared to Dounia and Rasoumikhin^« dry and unsatisfactory, but afterwards they came to understand thj^ the letters could not be better, as they always contained the most complete statement of the condition of their unhappy brother. Sonia described very simply and clearly the every¬ day realities and surroundings of KabkolnikofiTs life. She did now speak of her own self, her own hopes, her feelings, her future, and instead of giving her own impressions of the prisoner, she contented herself with ^chronicling his own words. !ifthe related what questions he had asked, the desires expressed^ and finally reported the state of his health.
 
 * But little consolation could Dounia or her husband draw from
 these communications, especially at first. Sonia reported his state as always sombre and taciturn; when she told him the latest news from St. Petersburg, he gave no attention, and even upon her announcing the death of his mother, which, no d^ubt, he anticipated, he showed no signs of emotion. He seemed to comprehend his situation thoroughly, and mani¬ fested no astonishment at anything in a life so different from his foriner one. His health was satisfaclory. He performed his duties without repugnance. *To his ijpocl he was indifferent, but, excepting on feast-days and holidays, this was so bad ha Accepted some money from Sonia to procure him tea..
@@ -9792,7 +10548,8 @@ Still, had destiny only given him the faculty of repentance— the burning regre
 My idea will then not appear so strange. Oh, you twopennyhalfpenny philosophers and wise men! why do you stop half¬ way? And why does my behaviour appear so guilty?*’ continued to himself. *' Because it is a crime ? What does the word crime mean ? My conscience is easy. My act was, de¬ cidedly, unlawful. I certainly broke the letter of the law, and shed Mood. Well, let the letter of the law uke my head, that's *aU. Undoubtedly, many benefactors of humanity, who have not inhtflited power, but have attained to it; should have been punished for the very ^t of their stejA; but these people prevailed, and are justified, whilst 1 have not known how to shape my steps; consequeq^tly, 1 was wrong m makii% the. attempt* •
 
 He owned to one fault onlv—his feebleness in confesidiig; he snflTeced from the thought^ Why did Be not kill himself?
-Why, when choosing between the river and confession, had hp pceferred the latter? Was*the desire to live so difficnll to conquer? Did Svidrigatloff,.who teared death, tunnomit iti^ He tormented himself with this question, and cWd nog under*
+Why, when choosing between the river and confession, had hp pceferred the latter? Was*the desire to live so difficnll to conquer? Did Svidrigatloff,.who teared death, tunnomit iti^
+He tormented himself with this question, and cWd nog under*
 
 CRinE AND PUNISHMENT.
 
@@ -9801,7 +10558,8 @@ CRinE AND PUNISHMENT.
 •tand that his deciskm against arose from a prcMntimenl of foture resurrection and a new life. He attributed it, ratH^, to a weakness in his characteif He looked upon hts convict companions, and marvelled to see how they all loved life—how they prised life. It appeared to him it was prized more in prison than in liberty. What pains and tortures would cot these miserable' creatures endure 1 Looking farther, be dit* covered much more inexplicable.
 
 In the prison many things escaped him. He lived, as it were, with lowered eyes; he recognized nothing. But, after a time, he commence^ involuntarily, to receive impressions.
-A^e thing he remarked was the impassable abyss which existed between iitm and the other convicts. They were as different nations, and they looked upon one another with distrust, and evident hostility. Independent of the ordinary criniinals, tiitjre were to be found within the prison a number of Polish political offenders. These looked upon the others as brytes, and desinsed them from head to foot. But Raskolnikoff could not to regard them. He clearly saw that some of these insignifi&nt creatures were far more intelltgent than the Poles themsehrea ^Among the Russians were*an officer and two seminarists, whp loathed the canaiUe of the prison. Raskolnikoff saw this error, too. As for himself, he was not liked, and was avoided by ilk He even came to be hated. Wliy ? He knew not. Many, far guiltier than he, despised him, laughed at him, and derided hos crime.
+A^e thing he remarked was the impassable abyss which existed between iitm and the other convicts. They were as different nations, and they looked upon one another with distrust, and evident hostility. Independent of the ordinary criniinals, tiitjre were to be found within the prison a number of Polish political offenders. These looked upon the others as brytes, and desinsed them from head to foot. But Raskolnikoff could not to regard them. He clearly saw that some of these insignifi&nt creatures were far more intelltgent than the Poles themsehrea ^Among the Russians were*an officer and two seminarists, whp loathed the canaiUe of the prison. Raskolnikoff saw this error, too. As for himself, he was not liked, and was avoided by ilk
+He even came to be hated. Wliy ? He knew not. Many, far guiltier than he, despised him, laughed at him, and derided hos crime.
 
 ** You are a gentlernkn,** they would say to him. ** It was not a very gentlemanly act to kill with a hatchet.^
 
@@ -9817,9 +10575,11 @@ Shu never teemed to ingratiate hciself witb^them, indeed, th^ lai i if ml her^-e
 CKIME AND PUNISHMENT.
 
 moment while at work. How<!ycr, they all knew her, and her . hiskory, hpw she had followwi him; they knew how she lived, where she lived. She never ghvc them money nor showed special favours to any one. Once only, at Christmas, she distriouted amongst them white rolls and cakes. But, little by little, between them and Sonia, an intimacy became established.
-She wrote letters for them to their friends and relations, and took them to the post. When friends arrived, it was upon the recommendations of the prisoners, that the former placed in Sonia’s hands, little parcels and even money. The wives and sweethearts knew her and went to her. When she appeared
+She wrote letters for them to their friends and relations, and took them to the post. When friends arrived, it was upon the recommendations of the prisoners, that the former placed in
+Sonia’s hands, little parcels and even money. The wives and sweethearts knew her and went to her. When she appeared
 
-where they were at work, all took off their hats and ma^ a bow. “Little mother, Sophia Semenovn^ thou art our ther, tender and compassionate,” these churlish and branded (d^ns said to her. She smiled in return; they loved even to
+where they were at work, all took off their hats and ma^ a bow. “Little mother, Sophia Semenovn^ thou art our ther, tender and compassionate,” these churlish and branded
+(d^ns said to her. She smiled in return; they loved even to
 
 see her walk, and turned to look upon her as she |>assed by.
 They praised her for being so little, and knew not what not to pruse her for. They even went to her with their ailments.
@@ -9836,12 +10596,14 @@ CRIME AND PUNISHMEKT.
 4S3
 
 for wbat and by whoa, none'knew. The commonest tnde was abandoned, because everybody bad his own idea as to 4he mode of purauing it, but no tvjo agreed Agriculture was also abandon^. People gathered together in crowds, agreed upon a common action, swearing never to abandon one anotlmr, then immediately rushed to sonAething else, forgot their agree¬ ment, and ended in rushing upon and murdering each ottfer.
-Incendiarism was rife everywhere and famine set in. Every¬ thing perished The pestilence raged more and more^ Of the whole world only a few remained; these were the pure and elect, predestined to found a new race, to inaugurate the new Itfe, and purify the earth; but the chosen were not recognized. jNone knew their voices or heard their words.
+Incendiarism was rife everywhere and famine set in. Every¬ thing perished The pestilence raged more and more^ Of the whole world only a few remained; these were the pure and elect, predestined to found a new race, to inaugurate the new
+Itfe, and purify the earth; but the chosen were not recognized. jNone knew their voices or heard their words.
 
 This nonsensical dream, so weird and horrifying, lingered so strongly in bis recollection, that he could hardly realize it eites only a dream. It was now the second week aiter Easter, the days were clear and bright, and they opened the iron-barred windows of the prison for the first time. During his Idhg illness, Sonia was able to see him but twice. The prison rules Were stringent, and it was difficult to obtain a permit. But she often '^came to the prison dooM, principally towards evening, and stood under the hospital windows for a short time. Ode evening, when almost convalescent, be rose after sleep, and suddenly went to the window, and there, at the prison gale, beheld Sonia. Something pierced him to the heart, he tiembled and quickly withdrew from the window. The follow¬ ing day, Sonia did not appear, nor next evening either. He noticed that he awaited her appearance vilb Impatience.
 At last came his discharge from the hospital Returoing^to prison, he learned that Sonia was ill, ai^ confined to the house. * 1
 
-He was much distressed, and sent to inquire after her. He quickly discovered Ibat her illness .was not dangerous. On learning, on her part, that he yru concerned about tier, Sonia sefibMed a note in pencil to him, that she was only suffering frm a chill, and that she would sbon, very soon come to sqc him his work. When he read this letter his heart beat The liay wu again bright and ^nial In the early morning, fboiit ilx, he was sent to work by the side of the rtve^ where were tnanged sheds for the prd^iaratioo of alabaster*. Ohly ^hiee workmeii were sent Ihere. One of the prisonai% WHh the gqgrd, retuned to the prison for tctaxe tow; the other
+He was much distressed, and sent to inquire after her. He quickly discovered Ibat her illness .was not dangerous. On learning, on her part, that he yru concerned about tier, Sonia sefibMed a note in pencil to him, that she was only suffering frm a chill, and that she would sbon, very soon come to sqc him his work. When he read this letter his heart beat
+The liay wu again bright and ^nial In the early morning, fboiit ilx, he was sent to work by the side of the rtve^ where were tnanged sheds for the prd^iaratioo of alabaster*. Ohly ^hiee workmeii were sent Ihere. One of the prisonai% WHh the gqgrd, retuned to the prison for tctaxe tow; the other
 
 454
 
@@ -9858,11 +10620,14 @@ They tried to mak, but could not, and tears stood b their eyes. They were TOth p
 He knew it, and was congous* fully of his renewed wStg.
 And she—she was part of his life I •
 
-The evening of that day cam^ and Raskbln&ofr lay JHid thought of her. Hts feUow^nvicts seeified to have bolM kind^ upon him durim the day. He ^[loke to them, and tSiuf Mbd cheerfully, m thotight of this chai^ and mdA all will novr diange 1** lie tecoljeet^ how ha Heated MIS but tbe^ memories hardly troubled her. Mekabv
+The evening of that day cam^ and Raskbln&ofr lay JHid thought of her. Hts feUow^nvicts seeified to have bolM kind^ upon him durim the day. He ^[loke to them, and tSiuf
+Mbd cheerfully, m thotight of this chai^ and mdA all will novr diange 1** lie tecoljeet^ how ha
+Heated MIS but tbe^ memories hardly troubled her. Mekabv
 
 CRIME AND PUNISHMENT. 455
 
-the unending affeciion which^iuid ended all her suflTetit:^ Yes; and wbAt were now all ih&e forments of the pa:^ 1 All^ even his sin, and sentence, andi exile—appeared to him, in the
+the unending affeciion which^iuid ended all her suflTetit:^
+Yes; and wbAt were now all ih&e forments of the pa:^ 1 All^ even his sin, and sentence, andi exile—appeared to him, in the
 first transports, as if they had not occurred or were swe{:rt aw|^.
 He could not, that evening, bring his thoughts to bear long upon anything; he only felt I fiife—full, real, earnest life, coming, and had driven away his cogitationa Under his pillow lay the New Testament. He took it up mechanically.
 The book belonged to Sonia; it was that same from which she had read to him of the raising of l^zarus. At the commence^ ment of his confinement he thought that she would pester him religious teaching, and force the book upon hint; bu^ to his astonishment, she never *fipoke of religion, nor ever mentioned the Scriptures. He himself asked for it during Ips illness, and she silently laid the book by his side. It Rad remained unopened.

@@ -35,7 +35,8 @@ The translator's idea of rendering the Upanishads into clear simple English, acc
 
 The desire to unlock the closed doors of this ancient treasure house, awakened at that time, led to a series of classes on the Upanishads at The Vedanta Centre of Boston during its early days in St. Botolph Street. The translation and commentary then given were transcribed and, after studious revision, were published in the Centre's monthly magazine, "The Message of the East," in 1913 and 1914.. Still further revision has brought it to its present form.
 
-So far as was consistent with a faithful rendering of the Sanskrit text, the Swami throughout his translation has sought to eliminate all that might seem obscure and confusing to the modern mind. While retaining in remarkable measure the rhythm and archaic force of the lines, he has tried not to sacrifice directness and simplicity of style. Where he has been obliged to use the Sanskrit term for lack of an exact English equivalent, he has invariably interpreted it by a familiar English word in brackets; and everything has been done to remove the sense of strangeness in order that the Occidental reader may not feel himself an alien in the new regions of thought opened to him.
+So far as was consistent with a faithful rendering of the
+Sanskrit text, the Swami throughout his translation has sought to eliminate all that might seem obscure and confusing to the modern mind. While retaining in remarkable measure the rhythm and archaic force of the lines, he has tried not to sacrifice directness and simplicity of style. Where he has been obliged to use the Sanskrit term for lack of an exact English equivalent, he has invariably interpreted it by a familiar English word in brackets; and everything has been done to remove the sense of strangeness in order that the Occidental reader may not feel himself an alien in the new regions of thought opened to him.
 
 Even more has the Swami striven to keep the letter subordinate to the spirit. Any Scripture is only secondarily an historical document. To treat it as an object of mere intellectual curiosity is to cheat the world of its deeper message. If mankind is to derive the highest benefit from a study of it, its appeal must be primarily to the spiritual consciousness; and one of the salient merits of the present translation lies in this, that the translator approaches his task not only with the grave concern of the careful scholar, but also with the profound reverence and fervor of the true devotee.
 
@@ -52,16 +53,22 @@ Kena-Upanishad
 
                           Introduction
 
-The Upanishads represent the loftiest heights of ancient Indo-Aryan thought and culture. They form the wisdom portion or Gnana-Kanda of the Vedas, as contrasted with the Karma-Kanda or sacrificial portion. In each of the four great Vedas--known as Rik, Yajur, Sama and Atharva--there is a large portion which deals predominantly with rituals and ceremonials, and which has for its aim to show man how by the path of right action he may prepare himself for higher attainment. Following this in each Veda is another portion called the Upanishad, which deals wholly with the essentials of philosophic discrimination and ultimate spiritual vision. For this reason the Upanishads are known as the Vedanta, that is, the end or final goal of wisdom (Veda, wisdom; anta, end).
+The Upanishads represent the loftiest heights of ancient
+Indo-Aryan thought and culture. They form the wisdom portion or Gnana-Kanda of the Vedas, as contrasted with the Karma-Kanda or sacrificial portion. In each of the four great Vedas--known as
+Rik, Yajur, Sama and Atharva--there is a large portion which deals predominantly with rituals and ceremonials, and which has for its aim to show man how by the path of right action he may prepare himself for higher attainment. Following this in each
+Veda is another portion called the Upanishad, which deals wholly with the essentials of philosophic discrimination and ultimate spiritual vision. For this reason the Upanishads are known as the Vedanta, that is, the end or final goal of wisdom (Veda, wisdom; anta, end).
 
-The name Upanishad has been variously interpreted. Many claim that it is a compound Sanskrit word Upa-ni-shad, signifying "sitting at the feet or in the presence of a teacher"; while according to other authorities it means "to shatter" or "to destroy" the fetters of ignorance. Whatever may have been the technical reason for selecting this name, it was chosen undoubtedly to give a picture of aspiring seekers "approaching" some wise Seer in the seclusion of an Himalayan forest, in order to learn of him the profoundest truths regarding the cosmic universe and God. Because these teachings were usually given in the stillness of some distant retreat, where the noises of the world could not disturb the tranquillity of the contemplative life, they are known also as Aranyakas, Forest Books. Another reason for this name may be found in the fact that they were intended especially for the Vanaprasthas (those who, having fulfilled all their duties in the world, had retired to the forest to devote themselves to spiritual study).
+The name Upanishad has been variously interpreted. Many claim that it is a compound Sanskrit word Upa-ni-shad, signifying
+"sitting at the feet or in the presence of a teacher"; while according to other authorities it means "to shatter" or "to destroy" the fetters of ignorance. Whatever may have been the technical reason for selecting this name, it was chosen undoubtedly to give a picture of aspiring seekers "approaching" some wise Seer in the seclusion of an Himalayan forest, in order to learn of him the profoundest truths regarding the cosmic universe and God. Because these teachings were usually given in the stillness of some distant retreat, where the noises of the world could not disturb the tranquillity of the contemplative life, they are known also as Aranyakas, Forest Books. Another reason for this name may be found in the fact that they were intended especially for the Vanaprasthas (those who, having fulfilled all their duties in the world, had retired to the forest to devote themselves to spiritual study).
 
-The form which the teaching naturally assumed was that of dialogue, a form later adopted by Plato and other Greek philosophers. As nothing was written and all instruction was transmitted orally, the Upanishads are called Srutis, "what is heard." The term was also used in the sense of revealed, the Upanishads being regarded as direct revelations of God; while the Smritis, minor Scriptures "recorded through memory," were traditional works of purely human origin. It is a significant fact that nowhere in the Upanishads is mention made of any author or recorder.
+The form which the teaching naturally assumed was that of dialogue, a form later adopted by Plato and other Greek philosophers. As nothing was written and all instruction was transmitted orally, the Upanishads are called Srutis, "what is heard." The term was also used in the sense of revealed, the
+Upanishads being regarded as direct revelations of God; while the Smritis, minor Scriptures "recorded through memory," were traditional works of purely human origin. It is a significant fact that nowhere in the Upanishads is mention made of any author or recorder.
 
 No date for the origin of the Upanishads can be fixed, because the written text does not limit their antiquity. The word Sruti makes that clear to us. The teaching probably existed ages before it was set down in any written form. The text itself bears evidence of this, because not infrequently in a dialogue between teacher and disciple the teacher quotes from earlier Scriptures now unknown to us. As Professor Max Müller states in his lectures on the Vedanta Philosophy: "One feels certain that behind all these lightning-flashes of religious and philosophic thought there is a distant past, a dark background of which we shall never know the beginning." Some scholars place the Vedic period as far back as 4000 or 5000 B.C.; others from 2000 to 1400 B.C.
 But even the most conservative admit that it antedates, by several centuries at least, the Buddhistic period which begins in the sixth century B.C.
 
-The value of the Upanishads, however, does not rest upon their antiquity, but upon the vital message they contain for all times and all peoples. There is nothing peculiarly racial or local in them. The ennobling lessons of these Scriptures are as practical for the modern world as they were for the Indo-Aryans of the earliest Vedic age. Their teachings are summed up in two Maha-Vakyam or "great sayings":--Tat twam asi (That thou art) and Aham Brahmasmi (I am Brahman). This oneness of Soul and God lies at the very root of all Vedic thought, and it is this dominant ideal of the unity of all life and the oneness of Truth which makes the study of the Upanishads especially beneficial at the present moment.
+The value of the Upanishads, however, does not rest upon their antiquity, but upon the vital message they contain for all times and all peoples. There is nothing peculiarly racial or local in them. The ennobling lessons of these Scriptures are as practical for the modern world as they were for the Indo-Aryans of the earliest Vedic age. Their teachings are summed up in two
+Maha-Vakyam or "great sayings":--Tat twam asi (That thou art) and Aham Brahmasmi (I am Brahman). This oneness of Soul and God lies at the very root of all Vedic thought, and it is this dominant ideal of the unity of all life and the oneness of Truth which makes the study of the Upanishads especially beneficial at the present moment.
 
 One of the most eminent of European Orientalists writes: "If we fix our attention upon it (this fundamental dogma of the Vedanta system) in its philosophical simplicity as the identity of God and the Soul, the Brahman and the Atman, it will be found to possess a significance reaching far beyond the Upanishads, their time and country; nay, we claim for it an inestimable value for the whole race of mankind.
 
@@ -72,7 +79,8 @@ Publishing only the Latin text. Despite the distortions which must have resulted
 "The access to (the Vedas) by means of the Upanishads is in my eyes the greatest privilege which this still young century (1818) may claim before all previous centuries." This testimony is borne out by the thoughtful American scholar, Thoreau, who writes:
 "What extracts from the Vedas I have read fall on me like the light of a higher and purer luminary which describes a loftier course through a purer stratum  free from particulars, simple, universal."
 
-The first English translation was made by a learned Hindu, Raja Ram Mohun Roy (1775-1833). Since that time there have been various European translations--French, German, Italian and English. But a mere translation, however accurate and sympathetic, is not sufficient to make the Upanishads accessible to the Occidental mind. Professor Max Müller after a lifetime of arduous labor in this field frankly confesses: "Modern words are round, ancient words are square, and we may as well hope to solve the quadrature of the circle, as to express adequately the ancient thought of the Vedas in modern English."
+The first English translation was made by a learned Hindu, Raja Ram Mohun Roy (1775-1833). Since that time there have been various European translations--French, German, Italian and
+English. But a mere translation, however accurate and sympathetic, is not sufficient to make the Upanishads accessible to the Occidental mind. Professor Max Müller after a lifetime of arduous labor in this field frankly confesses: "Modern words are round, ancient words are square, and we may as well hope to solve the quadrature of the circle, as to express adequately the ancient thought of the Vedas in modern English."
 
 Without a commentary it is practically impossible to understand either the spirit or the meaning of the Upanishads. They were never designed as popular Scriptures. They grew up essentially as text books of God-knowledge and Self-knowledge, and like all text books they need interpretation. Being transmitted orally from teacher to disciple, the style was necessarily extremely condensed and in the form of aphorisms. The language also was often metaphorical and obscure. Yet if one has the perseverance to penetrate beneath these mere surface difficulties, one is repaid a hundredfold; for these ancient Sacred Books contain the most precious gems of spiritual thought.
 
@@ -84,7 +92,8 @@ Paramananda
 
                          Isa-Upanishad
 
-This Upanishad desires its title from the opening words Isa-vasya, "God-covered."  The use of Isa (Lord)--a more personal name of the Supreme Being than Brahman, Atman or Self, the names usually found in the Upanishads--constitutes one of its
+This Upanishad desires its title from the opening words
+Isa-vasya, "God-covered."  The use of Isa (Lord)--a more personal name of the Supreme Being than Brahman, Atman or Self, the names usually found in the Upanishads--constitutes one of its
 peculiarities.   It forms the closing chapter of the Yajur-Veda,
 known as Shukla (White).
 
@@ -119,7 +128,8 @@ II
 
 If one should desire to live in this world a hundred years, one should live performing Karma (righteous deeds).  Thus thou mayest live; there is no other way.  By doing this, Karma (the fruits of thy actions) will not defile thee.
 
-If a man still clings to long life and earthly possessions, and is therefore unable to follow the path of Self-knowledge (Gnana-Nishta) as prescribed in the first Mantram (text), then he may follow the path of right action (Karma-Nishta).  Karma here means actions performed without selfish motive, for the sake of the Lord alone.  When a man performs actions clinging blindly to his lower desires, then his actions bind him to the plane of ignorance or the plane of birth and death; but when the same actions are performed with surrender to God, they purify and liberate him.
+If a man still clings to long life and earthly possessions, and is therefore unable to follow the path of Self-knowledge
+(Gnana-Nishta) as prescribed in the first Mantram (text), then he may follow the path of right action (Karma-Nishta).  Karma here means actions performed without selfish motive, for the sake of the Lord alone.  When a man performs actions clinging blindly to his lower desires, then his actions bind him to the plane of ignorance or the plane of birth and death; but when the same actions are performed with surrender to God, they purify and liberate him.
 
 III
 
@@ -192,7 +202,8 @@ Therefore the wise man sees Him in every manifested form.  They who have a true 
 
 XV
 
-The face of Truth is hidden by a golden disk.  O Pushan (Effulgent Being)!  Uncover (Thy face) that I, the worshipper of Truth, may behold Thee.
+The face of Truth is hidden by a golden disk.  O Pushan
+(Effulgent Being)!  Uncover (Thy face) that I, the worshipper of Truth, may behold Thee.
 
 XVI
 
@@ -213,21 +224,26 @@ O Lord!  Thou knowest all our deeds, remove all evil and delusion from us.  To T
 
 Here ends this Upanishad
 
-This Upanishad is called Isa-Vasya-Upanishad, that which gives Brahma-Vidya or knowledge of the All-pervading Deity.  The dominant thought running through it is that we cannot enjoy life or realize true happiness unless we consciously "cover" all with the Omnipresent Lord.  If we are not fully conscious of that which sustains our life, how can we live wisely and perform our duties? Whatever we see, movable or immovable, good or bad, it is all "That." We must not divide our conception of the universe; for in dividing it, we have only fragmentary knowledge and we thus limit ourselves.
+This Upanishad is called Isa-Vasya-Upanishad, that which gives
+Brahma-Vidya or knowledge of the All-pervading Deity.  The dominant thought running through it is that we cannot enjoy life or realize true happiness unless we consciously "cover" all with the Omnipresent Lord.  If we are not fully conscious of that which sustains our life, how can we live wisely and perform our duties? Whatever we see, movable or immovable, good or bad, it is all "That." We must not divide our conception of the universe; for in dividing it, we have only fragmentary knowledge and we thus limit ourselves.
 
 He who sees all beings in his Self and his Self in all beings, he never suffers; because when he sees all creatures within his true Self, then jealousy, grief and hatred vanish.  He alone can love.
 That AH-pervading One is self- effulgent, birthless, deathless, pure, untainted by sin and sorrow.  Knowing this, he becomes free from the bondage of matter and transcends death.  Transcending death means realizing the difference between body and Soul and identifying oneself with the Soul.  When we actually behold the undecaying Soul within us and realize our true nature, we no longer identify ourself with the body which dies and we do not die with the body.
 
-Self-knowledge has always been the theme of the Sages; and the Upanishads deal especially with the knowledge of the Self and also with the knowledge of God, because there is no difference between the Self and God.  They are one and the same.  That which comes out of the Infinite Whole must also be infinite; hence the Self is infinite.  That is the ocean, we are the drops.  So long as the drop remains separate from the ocean, it is small and weak; but when it is one with the ocean, then it has all the strength of the ocean.  Similarly, so long as man believes himself to be separate from the Whole, he is helpless; but when he identifies himself with It, then he transcends all weakness and partakes of Its omnipotent qualities.
+Self-knowledge has always been the theme of the Sages; and the
+Upanishads deal especially with the knowledge of the Self and also with the knowledge of God, because there is no difference between the Self and God.  They are one and the same.  That which comes out of the Infinite Whole must also be infinite; hence the Self is infinite.  That is the ocean, we are the drops.  So long as the drop remains separate from the ocean, it is small and weak; but when it is one with the ocean, then it has all the strength of the ocean.  Similarly, so long as man believes himself to be separate from the Whole, he is helpless; but when he identifies himself with It, then he transcends all weakness and partakes of Its omnipotent qualities.
 
                         Katha-Upanishad
 
-The Katha-Upanishad is probably the most widely known of all the Upanishads.  It was early translated into Persian and through this rendering first made its way into Europe.  Later Raja Ram Mohun Roy brought out an English version.  It has since appeared in various languages; and English, German and French writers are all agreed in pronouncing it one of the most perfect expressions of the religion and philosophy of the Vedas.  Sir Edwin Arnold popularized it by his metrical rendering under the name of "The Secret of Death," and Ralph Waldo Emerson gives its story in brief at the close of his essay on "Immortality."
+The Katha-Upanishad is probably the most widely known of all the Upanishads.  It was early translated into Persian and through this rendering first made its way into Europe.  Later Raja Ram
+Mohun Roy brought out an English version.  It has since appeared in various languages; and English, German and French writers are all agreed in pronouncing it one of the most perfect expressions of the religion and philosophy of the Vedas.  Sir Edwin Arnold popularized it by his metrical rendering under the name of "The Secret of Death," and Ralph Waldo Emerson gives its story in brief at the close of his essay on "Immortality."
 
-There is no consensus of opinion regarding the place of this Upanishad in Vedic literature.  Some authorities declare it to belong to the Yajur-Veda, others to the Sama-Veda, while a large number put it down as a part of the Atharva-Veda.  The story is first suggested in the Rig-Veda; it is told more definitely in the Yajur-Veda; and in the Katha-Upanishad it appears fully elaborated and interwoven with the loftiest Vedic teaching.
+There is no consensus of opinion regarding the place of this
+Upanishad in Vedic literature.  Some authorities declare it to belong to the Yajur-Veda, others to the Sama-Veda, while a large number put it down as a part of the Atharva-Veda.  The story is first suggested in the Rig-Veda; it is told more definitely in the Yajur-Veda; and in the Katha-Upanishad it appears fully elaborated and interwoven with the loftiest Vedic teaching.
 There is nothing however, to indicate the special place of this final version, nor has any meaning been found for the name Katha.
 
-The text presents a dialogue between an aspiring disciple, Nachiketas, and the Ruler of Death regarding the great Hereafter.
+The text presents a dialogue between an aspiring disciple,
+Nachiketas, and the Ruler of Death regarding the great Hereafter.
 
                         Katha-Upanishad
 
@@ -285,7 +301,9 @@ VIII
 
 The foolish man in whose house a Brahmana guest remains without food, all his hopes and expectations, all the merit gained by his association with the holy, by his good words and deeds, all his sons and cattle, are destroyed.
 
-According to the ancient Vedic ideal a guest is the representative of God and should be received with due reverence and honor.  Especially is this the case with a Brahmana or a Sannyasin whose life is wholly consecrated to God.  Any one who fails to give proper care to a holy guest brings misfortune on himself and his household.  When Yama returned, therefore, one of the members of his household anxiously informed him of Nachiketas' presence and begged him to bring water to wash his feet, this being always the first service to an arriving guest.
+According to the ancient Vedic ideal a guest is the representative of God and should be received with due reverence and honor.  Especially is this the case with a Brahmana or a
+Sannyasin whose life is wholly consecrated to God.  Any one who fails to give proper care to a holy guest brings misfortune on himself and his household.  When Yama returned, therefore, one of the members of his household anxiously informed him of
+Nachiketas' presence and begged him to bring water to wash his feet, this being always the first service to an arriving guest.
 
 IX
 
@@ -302,7 +320,9 @@ Yama replied: Through my will Auddalaki Aruni (thy father) will know thee, and b
 
 XII
 
-Nachiketas said: In the realm of heaven there is no fear, thou (Death) art not there; nor is there fear of old age.  Having crossed beyond both hunger and thirst and being above grief, (they) rejoice in heaven.
+Nachiketas said: In the realm of heaven there is no fear, thou
+(Death) art not there; nor is there fear of old age.  Having crossed beyond both hunger and thirst and being above grief,
+(they) rejoice in heaven.
 
 XIII
 
@@ -313,7 +333,8 @@ This I beg as my second boon.
 
 XIV
 
-Yama replied: I know well that fire which leads to the realm of heaven.  I shall tell it to thee.  Listen to me.  Know, O Nachiketas, that this is the means of attaining endless worlds and their support.  It is hidden in the heart of all beings.
+Yama replied: I know well that fire which leads to the realm of heaven.  I shall tell it to thee.  Listen to me.  Know, O
+Nachiketas, that this is the means of attaining endless worlds and their support.  It is hidden in the heart of all beings.
 
 XV
 
@@ -322,7 +343,9 @@ Nachiketas repeated all as it was told to him.  Then Death, being pleased with h
 
 XVI
 
-The great-soured Yama, being well pleased, said to him (Nachiketas): I give thee now another boon.  This fire (sacrifice) shall be named after thee.  Take also this garland of many colours.
+The great-soured Yama, being well pleased, said to him
+(Nachiketas): I give thee now another boon.  This fire
+(sacrifice) shall be named after thee.  Take also this garland of many colours.
 
 XVII
 
@@ -330,13 +353,15 @@ He who performs this Nachiketa fire-sacrifice three times, being united with the
 
 XVIII
 
-He who knows the three-fold Nachiketa fire and performs the Nachiketa fire-sacrifice with three-fold knowledge, having cast off the fetters of death and being beyond grief, he rejoices in the realm of heaven.
+He who knows the three-fold Nachiketa fire and performs the
+Nachiketa fire-sacrifice with three-fold knowledge, having cast off the fetters of death and being beyond grief, he rejoices in the realm of heaven.
 
 XIX
 
 O Nachiketas, this is thy fire that leads to heaven, which thou hast chosen as thy second boon.  People will call this fire after thy name.  Ask the third boon, Nachiketas.
 
-Fire is regarded as "the foundation of all the worlds," because it is the revealer of creation.  If there were no fire or light, no manifested form would be visible.  We read in the Semitic Scriptures, "In the beginning the Lord said, 'Let there be light."'  Therefore, that which stands in the external universe as one of the purest symbols of the Divine, also dwells in subtle form in the heart of every living being as the vital energy, the life-force or cause of existence.
+Fire is regarded as "the foundation of all the worlds," because it is the revealer of creation.  If there were no fire or light, no manifested form would be visible.  We read in the Semitic
+Scriptures, "In the beginning the Lord said, 'Let there be light."'  Therefore, that which stands in the external universe as one of the purest symbols of the Divine, also dwells in subtle form in the heart of every living being as the vital energy, the life-force or cause of existence.
 
 Yama now tells Nachiketas how, by performing sacrifice with the three-fold knowledge, he may transcend grief and death and reach heaven.  The three-fold knowledge referred to is regarding the preparation of the altar and fire.  Nachiketas being eager to learn, listened with wholehearted attention and was able to repeat all that was told him.  This so pleased Yama that he granted him the extra boon of naming the fire-sacrifice after him and gave him a garland set with precious stones.
 
@@ -384,7 +409,8 @@ What man dwelling on the decaying mortal plane, having approached the undecaying
 
 XXIX
 
-O Death, that regarding which there is doubt, of the great Hereafter, tell us.  Nachiketas asks for no other boon than that which penetrates this hidden secret.
+O Death, that regarding which there is doubt, of the great
+Hereafter, tell us.  Nachiketas asks for no other boon than that which penetrates this hidden secret.
 
                           Part Second
 
@@ -433,13 +459,15 @@ When taught by a man of inferior understanding, this Atman cannot be truly known
 
 IX
 
-O Dearest, this Atman cannot be attained by argument; It is truly known only when taught by another (a wise teacher).  O Nachiketas, thou hast attained It.  Thou art fixed in Truth.  May we ever, find a questioner like thee.
+O Dearest, this Atman cannot be attained by argument; It is truly known only when taught by another (a wise teacher).  O
+Nachiketas, thou hast attained It.  Thou art fixed in Truth.  May we ever, find a questioner like thee.
 
 Knowledge of the Atman or Self cannot be attained when it is taught by those who themselves lack in real understanding of It; and who therefore, having no definite conviction of their own, differ among themselves as to its nature and existence.  Only he who has been able to perceive the Self directly, through the unfoldment of his higher nature, can proclaim what It actually is; and his words alone carry weight and bring illumination.  It is too subtle to be reached by argument.  This secret regarding the Hereafter cannot be known through reasoning or mere intellectual gymnastics.  It is to be attained only in a state of consciousness which transcends the boundary line of reason.
 
 X
 
-I know that (earthly) treasure is transitory, for the eternal can never be attained by things which are non-eternal.  Hence the Nachiketa fire (sacrifice) has been performed by me with perishable things and yet I have attained the eternal.
+I know that (earthly) treasure is transitory, for the eternal can never be attained by things which are non-eternal.  Hence the
+Nachiketa fire (sacrifice) has been performed by me with perishable things and yet I have attained the eternal.
 
 XI
 
@@ -463,7 +491,8 @@ Nachiketas said: That which thou seest, which is neither virtue nor vice, neithe
 
 XV
 
-Yama replied: That goal which all the Vedas glorify, which all austerities proclaim, desiring which (people) practice Brahmacharya (a life of continence and service), that goal I tell thee briefly--it is Aum.
+Yama replied: That goal which all the Vedas glorify, which all austerities proclaim, desiring which (people) practice
+Brahmacharya (a life of continence and service), that goal I tell thee briefly--it is Aum.
 
 What name can man give to God?  How can the Infinite be bound by any finite word?  All that language can express must be finite, since it is itself finite.  Yet it is very difficult for mortals to think or speak of anything without calling it by a definite name.  Knowing this, the Sages gave to the Supreme the name A-U-M which stands as the root of all language.  The first letter "A" is the mother-sound, being the natural sound uttered by every creature when the throat is opened, and no sound can be made without opening the throat.  The last letter "M," spoken by closing the lips, terminates all articulation.  As one carries the sound from the throat to the lips, it passes through the sound "U."  These three sounds therefore cover the whole field of possible articulate sound.  Their combination is called the Akshara or the imperishable word, the Sound-Brahman or the Word God, because it is the most universal name which can be given to the Supreme. Hence it must be the word which was "in the beginning" and corresponds to the Logos of Christian theology.
 It is because of the all-embracing significance of this name that it is used so universally in the Vedic Scriptures to designate the Absolute.
@@ -536,7 +565,8 @@ Here the two signify the Higher Self and the lower self, dwelling in the innermo
 
 II
 
-May we be able to learn that Nachiketa fire-sacrifice, which is a bridge for those who perform sacrifice.  May we also know the One, who is the highest imperishable Brahman for those who desire to cross over to the other shore which is beyond fear.
+May we be able to learn that Nachiketa fire-sacrifice, which is a bridge for those who perform sacrifice.  May we also know the
+One, who is the highest imperishable Brahman for those who desire to cross over to the other shore which is beyond fear.
 
 The significance of this text is May we acquire the knowledge of Brahman, the Supreme, in both manifested and unmanifested form.  He is manifested as the Lord of sacrifice for those who follow the path of ritual. He is the unmanifested, eternal, universal Supreme Being for those who follow the path of wisdom.  The "other shore," being the realm of immortality, is said to be beyond fear; because disease, death, and all that which mortals fear, cease to exist there.  It is believed by many that these two opening verses were a later interpolation.
 
@@ -580,7 +610,8 @@ Beyond the senses are the objects, beyond the objects is the mind, beyond the mi
 
 XI
 
-Beyond the great Atman is the Unmanifested; beyond the Unmanifested is the Purusha (the Cosmic Soul); beyond the Purusha there is nothing.  That is the end, that is the final goal.
+Beyond the great Atman is the Unmanifested; beyond the
+Unmanifested is the Purusha (the Cosmic Soul); beyond the Purusha there is nothing.  That is the end, that is the final goal.
 
 In these two verses the Teacher shows the process of discrimination, by which one attains knowledge of the subtle Self.  Beginning with the sense-organs, he leads up to the less and less gross, until he reaches that which is subtlest of all, the true Self of man.  The senses are dependent on sense-objects, because without these the senses would have no utility.  Superior to sense-objects is the mind, because unless these objects affect the mind, they cannot influence the senses.  Over the mind the determinative faculty exercises power; this determinative faculty is governed by the individual Self; beyond this Self is the undifferentiated creative energy known as Avyaktam; and above this is the Purusha or Supreme Self.  Than this there is nothing higher.  That is the goal, the Highest Abode of Peace and Bliss.
 
@@ -598,7 +629,8 @@ Here Yama gives the practical method to be followed if one wishes to realize the
 
 XIV
 
-Arise!  Awake!  Having reached the Great Ones (illumined Teachers), gain understanding.  The path is as sharp as a razor, impassable and difficult to travel, so the wise declare.
+Arise!  Awake!  Having reached the Great Ones (illumined
+Teachers), gain understanding.  The path is as sharp as a razor, impassable and difficult to travel, so the wise declare.
 
 This is the eternal call of the wise: Awake from the slumber of ignorance!
 Arise and seek out those who know the Truth, because only those who have direct vision of Truth are capable of teaching It.  Invoke their blessing with a humble spirit and seek to be instructed by them.  The path is very difficult to tread.  No thoughtless or lethargic person can safely travel on it.  One must be strong, wakeful and persevering.
@@ -618,7 +650,8 @@ The intelligent man, who has heard and repeated the ancient story of Nachiketas,
 
 XVII
 
-He who with devotion recites this highest secret of immortality before an assembly of Brahmanas (pious men) or at the time of Shraddha (funeral ceremonies), gains everlasting reward, he gains everlasting reward.
+He who with devotion recites this highest secret of immortality before an assembly of Brahmanas (pious men) or at the time of
+Shraddha (funeral ceremonies), gains everlasting reward, he gains everlasting reward.
 
                           Part Fourth
 
@@ -684,7 +717,8 @@ XII
 
 The Purusha (Self), of the size of a thumb, resides in the middle of the body as the lord of the past and the future, (he who knows Him) fears no more.  This verily is That.
 
-The seat of the Purusha is said to be the heart, hence It "resides in the middle of the body." Although It is limitless and all-pervading, yet in relation to Its abiding-place It is represented as limited in extension, "the size of a thumb." This refers really to the heart, which in shape may be likened to a thumb.  Its light is everywhere, yet we see it focused in a lamp and believe it to be there only; similarly, although the life-current flows everywhere in the body, the heart is regarded as peculiarly its seat.
+The seat of the Purusha is said to be the heart, hence It
+"resides in the middle of the body." Although It is limitless and all-pervading, yet in relation to Its abiding-place It is represented as limited in extension, "the size of a thumb." This refers really to the heart, which in shape may be likened to a thumb.  Its light is everywhere, yet we see it focused in a lamp and believe it to be there only; similarly, although the life-current flows everywhere in the body, the heart is regarded as peculiarly its seat.
 
 XIII
 
@@ -704,7 +738,8 @@ O Gautama (Nachiketas), as pure water poured into pure water becomes one, so als
 
 I
 
-The city of the Unborn, whose knowledge is unchanging, has eleven gates.  Thinking on Him, man grieves no more; and being freed (from ignorance), he attains liberation.  This verily is That.
+The city of the Unborn, whose knowledge is unchanging, has eleven gates.  Thinking on Him, man grieves no more; and being freed
+(from ignorance), he attains liberation.  This verily is That.
 
 This human body is called a city with eleven gates, where the eternal unborn Spirit dwells.  These gates are the two eyes, two ears, two nostrils, the mouth, the navel, the two lower apertures, and the imperceptible opening at the top of the head.  The Self or Atman holds the position of ruler in this city; and being above the modifications of birth, death and all human imperfections, It is not affected by the changes of the physical organism.  As the intelligent man through constant thought and meditation realizes the splendour of this Supreme Spirit, he becomes free from that part of his nature which grieves and suffers, and thus he attains liberation.
 
@@ -762,11 +797,13 @@ There is one ruler, the Self of all living beings, who makes the one form manifo
 
 XIII
 
-Eternal among the changing, consciousness of the conscious, who, though one, fulfils the desires of many: the wise who perceive Him seated within their Self, to them belongs eternal peace, not to others.
+Eternal among the changing, consciousness of the conscious, who, though one, fulfils the desires of many: the wise who perceive
+Him seated within their Self, to them belongs eternal peace, not to others.
 
 XIV
 
-They (the wise) perceive that indescribable highest bliss, saying, This is That.  How am I to know It?  Does It shine (by Its own light) or does It shine (by reflected light)?
+They (the wise) perceive that indescribable highest bliss, saying, This is That.  How am I to know It?  Does It shine (by
+Its own light) or does It shine (by reflected light)?
 
 XV
 
@@ -791,7 +828,8 @@ III
 From fear of Him the fire burns, from fear of Him the sun shines.
 From fear of Him Indra and Vayu and Death, the fifth, speed forth.
 
-Just as the body cannot live or act without the Soul, similarly nothing in the created world can exist independent of Brahman, who is the basis of all existence. His position is like that of a king whom all must obey; hence it is said that the gods of sun, moon, wind, rain, do His bidding. He is likened to an upraised thunderbolt, because of the impartial and inevitable nature of His law, which all powers, great or small, must obey absolutely.
+Just as the body cannot live or act without the Soul, similarly nothing in the created world can exist independent of Brahman, who is the basis of all existence. His position is like that of a king whom all must obey; hence it is said that the gods of sun, moon, wind, rain, do His bidding. He is likened to an upraised thunderbolt, because of the impartial and inevitable nature of
+His law, which all powers, great or small, must obey absolutely.
 
 IV
 
@@ -801,7 +839,8 @@ As soon as a man acquires knowledge of the Supreme, he is liberated; but if he f
 
 V
 
-As in a mirror, so is He seen within oneself; as in a dream, so (is He seen) in the world of the fathers (departed spirits); as in water, so (is He seen) in the world of Gandharvas (the angelic realm).  As light and shadow, so (is He seen) in the world of Brahma (the Creator).
+As in a mirror, so is He seen within oneself; as in a dream, so (is He seen) in the world of the fathers (departed spirits); as in water, so (is He seen) in the world of Gandharvas (the angelic realm).  As light and shadow, so (is He seen) in the world of
+Brahma (the Creator).
 
 When by means of a purified understanding one beholds God within, the image is distinct as in a polished mirror; but one cannot have clear vision of the Supreme by attaining to the various realms known as heavens, where one reaps the fruit of his good deeds.  It is only by developing one's highest consciousness here in this life that perfect God-vision can be attained.
 
@@ -817,7 +856,8 @@ Higher than the senses is the mind, higher than the mind is the intellect, highe
 
 VIII
 
-Beyond the Unmanifested is the all-pervading and imperceptible Being (Purusha).  By knowing Him, the mortal is liberated and attains immortality.
+Beyond the Unmanifested is the all-pervading and imperceptible
+Being (Purusha).  By knowing Him, the mortal is liberated and attains immortality.
 
 This division of the individual into senses, mind, intellect, self-consciousness, undifferentiated creative energy and the Absolute Self is explained in the commentary of verse XI, Part Third.
 
@@ -874,7 +914,8 @@ As has been explained in Part Fourth, verse XII, the inner Self, although unlimi
 
 XVIII
 
-Thus Nachiketas, having acquired this wisdom taught by the Ruler of Death, together with all the rules of Yoga, became free from impurity and death and attained Brahman (the Supreme).  So also will it be with another who likewise knows the nature of the Self.
+Thus Nachiketas, having acquired this wisdom taught by the Ruler of Death, together with all the rules of Yoga, became free from impurity and death and attained Brahman (the Supreme).  So also will it be with another who likewise knows the nature of the
+Self.
 
 PEACE CHANT
 
@@ -897,7 +938,8 @@ Peace Chant
 May my limbs, speech, Prana (life-force), sight, hearing,
 strength and all my senses, gain in vigor.   All is the Brahman
 (Supreme Lord) of the Upanishads.  May I never deny the Brahman.
-May the Brahman never deny me.  May there be no denial of the Brahman.  May there be no separation from the Brahman.  May all the virtues declared in the sacred Upanishads be manifest in me, who am devoted to the Atman (Higher Self).  May they be manifest in me.
+May the Brahman never deny me.  May there be no denial of the
+Brahman.  May there be no separation from the Brahman.  May all the virtues declared in the sacred Upanishads be manifest in me, who am devoted to the Atman (Higher Self).  May they be manifest in me.
 
 OM! PEACE! PEACE! PEACE!
 
@@ -905,7 +947,8 @@ OM! PEACE! PEACE! PEACE!
 
 I
 
-By whom commanded and directed does the mind go towards its objects?  Commanded by whom does the life-force, the first (cause), move?  At whose will do men utter speech?  What power directs the eye and the ear?
+By whom commanded and directed does the mind go towards its objects?  Commanded by whom does the life-force, the first
+(cause), move?  At whose will do men utter speech?  What power directs the eye and the ear?
 
 Thus the disciple approached the Master and inquired concerning the cause of life and human activity.  Having a sincere longing for Truth he desired to know who really sees and hears, who actuates the apparent physical man.  He perceived all about him the phenomenal world, the existence of which he could prove by his senses; but he sought to know the invisible causal world, of which he was now only vaguely conscious.  Is mind all-pervading and all-powerful, or is it impelled by some other force, he asked.  Who sends forth the vital energy, without which nothing can exist?  The teacher replies:
 
@@ -960,7 +1003,8 @@ Knowledge means union between subject and object.  To gain this union one must p
 
 II
 
-The disciple said: I do not think I know It well, nor do I think that I do not know It.  He among us who knows It truly, knows (what is meant by) "I know" and also what is meant by "I know It not."
+The disciple said: I do not think I know It well, nor do I think that I do not know It.  He among us who knows It truly, knows
+(what is meant by) "I know" and also what is meant by "I know It not."
 
 This appears to be contradictory, but it is not.  In the previous chapter we learned that Brahman is "distinct from the known" and "beyond the unknown."
 The disciple, realizing this, says: "So far as mortal conception is concerned, I do not think I know, because I understand that It is beyond mind and speech; yet from the higher point of view, I cannot say that I do not know; for the very fact that I exist, that I can seek It, shows that I know; for It is the source of my being.  I do not know, however, in the sense of knowing the whole Infinite Ocean of existence."  The word knowledge is used ordinarily to signify acquaintance with phenomena only, but man must transcend this relative knowledge before he can have a clear conception of God.  One who wishes to attain Soul-consciousness must rise above matter.
@@ -1011,7 +1055,8 @@ Brahman asked: "What power resides in thee?" Agni replied: "I can burn up all wh
 
 VI
 
-Brahman placed a straw before him and said: "Burn this."  He (Agni) rushed towards it with all speed, but was not able to burn it.  So he returned from there and said (to the Devas): "I was not able to find out what this great mystery is."
+Brahman placed a straw before him and said: "Burn this."  He
+(Agni) rushed towards it with all speed, but was not able to burn it.  So he returned from there and said (to the Devas): "I was not able to find out what this great mystery is."
 
 VII
 
@@ -1038,13 +1083,17 @@ XII
 
 Then he saw in that very space a woman beautifully adorned, Uma of golden hue, daughter of Haimavat (Himalaya).  He asked: "What is this great mystery?"
 
-Here we see how the Absolute assumes concrete form to give knowledge of Himself to the earnest seeker.  Brahman, the impenetrable mystery, disappeared and in His place appeared a personal form to represent Him.  This is a subtle way of showing the difference between the Absolute and the personal aspects of Deity.  The Absolute is declared to be unknowable and unthinkable, but He assumes deified personal aspects to make Himself known to His devotees.  Thus Uma, daughter of the Himalaya, represents that personal aspect as the offspring of the Infinite Being; while the Himalaya stands as the symbol of the Eternal, Unchangeable One.
+Here we see how the Absolute assumes concrete form to give knowledge of Himself to the earnest seeker.  Brahman, the impenetrable mystery, disappeared and in His place appeared a personal form to represent Him.  This is a subtle way of showing the difference between the Absolute and the personal aspects of Deity.  The Absolute is declared to be unknowable and unthinkable, but He assumes deified personal aspects to make
+Himself known to His devotees.  Thus Uma, daughter of the
+Himalaya, represents that personal aspect as the offspring of the Infinite Being; while the Himalaya stands as the symbol of the
+Eternal, Unchangeable One.
 
                           Part fourth
 
 I
 
-She (Uma) said: "It is Brahman.  It is through the victory of Brahman that ye are victorious."  Then from her words, he (Indra) knew that it (that mysterious form) was Brahman.
+She (Uma) said: "It is Brahman.  It is through the victory of
+Brahman that ye are victorious."  Then from her words, he (Indra) knew that it (that mysterious form) was Brahman.
 
 Uma replied to Indra, "It is to Brahman that you owe your victory.  It is through His power that you live and act.  He is the agent and you are all only instruments in His hands.  Therefore your idea that 'This victory is ours, this glory is ours,' is based on ignorance."  At once Indra saw their mistake.
 The Devas, being puffed up with vanity, had thought they themselves had achieved the victory, whereas it was Brahman; for not even a blade of grass can move without His command.
@@ -1077,7 +1126,12 @@ VI
 That Brahman is called Tadvanam (object of adoration).  He is to be worshipped by the name Tadvanam.  He who knows Brahman thus, is loved by all beings.
 
 Brahman is the object of adoration and the goal of all beings.
-For this reason he should be worshipped and meditated upon as Tadvanam.  Whoever knows Him in this aspect becomes one with Him, and serves as a clear channel through which the blessings of Brahman flow out to others.  The knower of God partakes of all His lovable qualities and is therefore loved by all true devotees.
+For this reason he should be worshipped and meditated upon as
+Tadvanam.  Whoever knows Him in this aspect becomes one with Him,
+and serves as a clear channel through which the blessings of
+Brahman flow out to others.  The knower of God partakes of all
+His lovable qualities and is therefore loved by all true
+devotees.
 
 VII
 
@@ -1096,11 +1150,14 @@ Here ends this Upanishad.
 
 This Upanishad is called Kena, because it begins with the inquiry: "By whom" (Kena) willed or directed does the mind go towards its object?  From whom comes life?  What enables man to speak, to hear and see?  And the teacher in reply gives him the definition of Brahman, the Source and Basis of existence.  The spirit of the Upanishads is always to show that no matter where we look or what we see or feel in the visible world, it all proceeds from one Source.
 
-The prevailing note of all Vedic teaching is this: One tremendous Whole becoming the world, and again the world merging in that Whole.  It also strives in various ways to define that Source, knowing which all else is known and without which no knowledge can be well established.  So here the teacher replies: That which is the eye of the eye, the ear of the ear, that is the inexhaustible river of being which flows on eternally; while bubbles of creation rise on the surface, live for a time, then burst.
+The prevailing note of all Vedic teaching is this: One tremendous Whole becoming the world, and again the world merging in that
+Whole.  It also strives in various ways to define that Source, knowing which all else is known and without which no knowledge can be well established.  So here the teacher replies: That which is the eye of the eye, the ear of the ear, that is the inexhaustible river of being which flows on eternally; while bubbles of creation rise on the surface, live for a time, then burst.
 
 The teacher, however, warns the disciple that this eye, ear, mind, can never perceive It; for It is that which illumines speech and mind, which enables eye and ear and all sense-faculties to perform their tasks.  "It is distinct from the known and also It is beyond the unknown."  He who thinks he knows It, knows It not; because It is never known by those who believe that It can be grasped by the intellect or by the senses; but It can be known by him who knows It as the basis of all consciousness.
 
-The knower of Truth says, "I know It not," because he realizes the unbounded, infinite nature of the Supreme.  "Thou art this (the visible), Thou art That (the invisible), and Thou art all that is beyond," he declares.  The ordinary idea of knowledge is that which is based on sense preceptions; but the knowledge of an illumined Sage is not confined to his senses.  He has all the knowledge that comes from the senses and all that comes from Spirit.
+The knower of Truth says, "I know It not," because he realizes the unbounded, infinite nature of the Supreme.  "Thou art this
+(the visible), Thou art That (the invisible), and Thou art all that is beyond," he declares.  The ordinary idea of knowledge is that which is based on sense preceptions; but the knowledge of an illumined Sage is not confined to his senses.  He has all the knowledge that comes from the senses and all that comes from
+Spirit.
 
 The special purpose of this Upanishad is to give us the knowledge of the Real, that we may not come under the dominion of the ego by identifying ourselves with our body, mind and senses.  Mortals become mortals because they fall under the sway of ego and depend on their own limited physical and mental strength.  The lesson of the parable of the Devas and Brahman is that there is no real power, no real doer except God.  He is the eye of the eye, the ear of the ear; and eyes, ears, and all our faculties have no power independent of Him.  When we thus realize Him as the underlying Reality of our being, we transcend death and become immortal.
 

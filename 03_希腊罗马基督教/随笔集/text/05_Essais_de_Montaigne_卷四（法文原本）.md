@@ -15,7 +15,9 @@ src_sha256: "67cb41a7c074f495a47a894c50874f625d98b0b9ea89b3be0c7c42903f53dd05"
 
 # Essais de Montaigne 卷四（法文原本）
 
-Produced by Claudine Corbasson, Hans Pieterse and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)
+Produced by Claudine Corbasson, Hans Pieterse and the
+Online Distributed Proofreading Team at http://www.pgdp.net
+(This file was produced from images generously made available by The Internet Archive/American Libraries.)
 
     Au lecteur.
 
@@ -91,7 +93,8 @@ Produced by Claudine Corbasson, Hans Pieterse and the Online Distributed Proofre
   SUR MONTAIGNE, LES ESSAIS
   ET LES ILLUSTRATIONS DU PRÉSENT OUVRAGE.
 
-[A.III] RÉSUMÉ CHRONOLOGIQUE DES FAITS PRINCIPAUX DE LA VIE DE MONTAIGNE.
+[A.III] RÉSUMÉ CHRONOLOGIQUE
+DES FAITS PRINCIPAUX DE LA VIE DE MONTAIGNE.
 
 _François Ier régnant._
 
@@ -948,7 +951,8 @@ _Nota._--L’indication N. =I=, 620, Italie, signifie qu’il y a lieu de se rep
 
 =Montaigne et les guerres civiles.=--Sur ce qu’il pensait de la moralité publique en son époque, N. =I=, 550, Nous.--Guerres de religion du temps de Montaigne, N. =I=, 668, Deuxiemes.--Pillage de sa maison, N. =III=, 414, Sac.--Montaigne à la Bastille, N. =III=, 614, Receu.
 
-=Quelques-unes de ses idées sur certains points.=--Montaigne chrétien et moraliste, N. =I=, 590, Instruisants.--Le doute est de règle dans les controverses religieuses, N. =II=, 332, Reseruément.--Résumé de la morale de Montaigne, N. =III=, 546, Sequi;
+=Quelques-unes de ses idées sur certains points.=--Montaigne chrétien et moraliste, N. =I=, 590, Instruisants.--Le doute est de règle dans les controverses religieuses, N. =II=, 332,
+Reseruément.--Résumé de la morale de Montaigne, N. =III=, 546, Sequi;
 N. =III=, 704, Extrauagance.--Montaigne et le suicide, N. =I=, 628, Contestations.--Montaigne et la fatalité, N. =III=, 126, Regret.--Son influence sur nos lois, N. =III=, 610, Iustice.
 
 =Voyages.=--Journal de voyage de Montaigne, N. =I=, 92, Voyages; N. =III=, 654, Experience.--Sur son titre de bourgeoisie romaine, N. =III=, 480, Bulle.
@@ -1094,7 +1098,8 @@ G., Stobée, attribué à Socrate).
 
 --* Ne soyez pas plus sage qu’il ne faut, soyez modéré dans votre sagesse (St Paul aux Romains).
 
---Nul homme n’a su, nul homme ne saura rien de certain (I. G., Xénophon).
+--Nul homme n’a su, nul homme ne saura rien de certain (I. G.,
+Xénophon).
 
 --* La vie que nous vivons est-elle la vie, ou est-ce ce que nous appelons mort qui est la vie? (I. G., Stobée).
 
@@ -1128,7 +1133,8 @@ G., Iliade).
 
 --De toutes les œuvres de Dieu, rien n’est plus inconnu à l’homme que la trace du vent (d’après l’Ecclésiaste).
 
---Chacun s’occupe à sa manière des dieux et des hommes (I. G., Euripide).
+--Chacun s’occupe à sa manière des dieux et des hommes (I. G.,
+Euripide).
 
 --L’opinion que tu as de ton importance te perdra, parce que tu te crois quelque chose (I. G., Stobée).
 
@@ -1143,7 +1149,8 @@ G., Iliade).
 
 --* Je n’établis rien (I. G., Sextus Empiricus).
 
---* Je ne comprends pas, je m’arrête, j’examine (I. G., Sextus Empiricus).
+--* Je ne comprends pas, je m’arrête, j’examine (I. G., Sextus
+Empiricus).
 
 --* Je prends pour guide la coutume et les sens.
 
@@ -1165,7 +1172,8 @@ Première rature dans le texte: _est appuie sur_, substitué à [-_vient de_-] (
 
 Deuxième renvoi figurant dans la marge de droite et prenant place après le mot douleurs: _Etiam innocenter cogit mentiri dolor. Dou il auient que celluy que le iuge a [-faict-] geiner pour ne le faire mourir innocent il le face mourir et innocent et geiné_ (addition qui figure dans l’édition de 1595).
 
-Deuxième rature dans le texte: _confessions_, substitué à [-_accusations_-] (variante qui figure dans l’édition de 1595).
+Deuxième rature dans le texte: _confessions_, substitué à
+[-_accusations_-] (variante qui figure dans l’édition de 1595).
 
 Troisième rature dans le texte: _loge_, substitué à [-_compte_-] (variante qui figure dans l’édition de 1595).
 
@@ -1312,7 +1320,9 @@ CHAPITRE XXI.
 
 CHAPITRE XXII.
 
-=Des coutumes et de la circonspection à apporter dans les modifications à faire subir aux lois en vigueur=, =I=, 155.--Force de l’habitude; elle s’exerce même malgré des intermittences de certaine durée (MITHRIDATE, ALIMENTATION de certains peuples, endurcissement de l’ATHLÈTE, habitants des CATARACTES, MUSIQUE CÉLESTE, VÊTEMENTS parfumés, bruit de CLOCHES), 155.--Les vices prennent pied chez l’enfant dès le bas âge et devraient être combattus dès ce moment, 159.--Habileté à laquelle on peut atteindre par l’habitude, 161.--Puissance de la coutume sur les opinions; elle est cause de la diversité des institutions humaines, 161.--Coutumes bizarres de certains peuples, 161.--Les lois de la conscience dérivent plus des coutumes que de la nature; notre attachement au gouvernement, au pays, est notamment un fait d’habitude, 169.--L’habitude est aussi la source de grands abus, entre autres la vénalité des charges de la justice, son mode d’administration; et, en fait de choses de moindre importance, le grotesque de certains vêtements de notre époque; difficulté d’aller à l’encontre, 173.--Il n’en faut pas moins se conformer aux usages et, sauf le cas d’absolue nécessité, se garder de toute innovation dans les institutions publiques. Ébranlement causé en France par l’introduction de la Réforme (CHARONDAS, LYCURGUE, l’ÉPHORE et la CYTHARE, la RÉFORME et la LIGUE, le SÉNAT ROMAIN, l’ORACLE de DELPHES), 177.--L’obéissance aux lois est un principe de la religion chrétienne; quant à ses propres dogmes, ils sont hors de toute discussion, 181.--Cas où l’absolue nécessité impose des modifications à l’état de choses existant (OCTAVIUS, CATON, AGÉSILAS, ALEXANDRE LE GRAND, les LACÉDÉMONIENS avec Lysandre et Périclès, PHILOPŒMEN), 185.
+=Des coutumes et de la circonspection à apporter dans les modifications à faire subir aux lois en vigueur=, =I=, 155.--Force de l’habitude; elle s’exerce même malgré des intermittences de certaine durée
+(MITHRIDATE, ALIMENTATION de certains peuples, endurcissement de l’ATHLÈTE, habitants des CATARACTES, MUSIQUE CÉLESTE, VÊTEMENTS parfumés, bruit de CLOCHES), 155.--Les vices prennent pied chez l’enfant dès le bas âge et devraient être combattus dès ce moment, 159.--Habileté à laquelle on peut atteindre par l’habitude, 161.--Puissance de la coutume sur les opinions; elle est cause de la diversité des institutions humaines, 161.--Coutumes bizarres de certains peuples, 161.--Les lois de la conscience dérivent plus des coutumes que de la nature; notre attachement au gouvernement, au pays, est notamment un fait d’habitude, 169.--L’habitude est aussi la source de grands abus, entre autres la vénalité des charges de la justice, son mode d’administration; et, en fait de choses de moindre importance, le grotesque de certains vêtements de notre époque; difficulté d’aller à l’encontre, 173.--Il n’en faut pas moins se conformer aux usages et, sauf le cas d’absolue nécessité, se garder de toute innovation dans les institutions publiques. Ébranlement causé en France par l’introduction de la Réforme (CHARONDAS, LYCURGUE, l’ÉPHORE et la CYTHARE, la RÉFORME et la LIGUE, le SÉNAT ROMAIN, l’ORACLE de DELPHES), 177.--L’obéissance aux lois est un principe de la religion chrétienne; quant à ses propres dogmes, ils sont hors de toute discussion, 181.--Cas où l’absolue nécessité impose des modifications à l’état de choses existant
+(OCTAVIUS, CATON, AGÉSILAS, ALEXANDRE LE GRAND, les LACÉDÉMONIENS avec Lysandre et Périclès, PHILOPŒMEN), 185.
 
 CHAPITRE XXXIII.
 
@@ -1332,7 +1342,8 @@ CHAPITRE XXVI.
 
 CHAPITRE XXVII.
 
-=De l’amitié=, =I=, 297.--Le discours de La Boétie sur la servitude volontaire, a été le point de départ de l’amitié qui l’unit si étroitement à Montaigne, 297.--L’amitié vraie est le sentiment le plus élevé de la société; il est essentiellement différent des autres affections qui s’y rencontrent communément et en ont l’apparence, 299.--Toute contrainte exclut l’amitié; c’est ce qui fait que les rapports entre les pères et les fils revêtent un autre caractère; de même entre les frères que divisent souvent des questions d’intérêt (ARISTIPPE), 299.--Entre hommes et femmes, dans le mariage comme en dehors, un autre sentiment prédomine et l’amitié ne saurait y trouver place, 301.--Les unions contre nature admises chez les Grecs y tendaient parfois (PLAIDOYER à ce sujet des philosophes de l’Académie; ACHILLE et PATROCLE, HARMODIUS et ARISTOGITON), 303.--Caractère essentiel de l’amitié parfaite; elle ne se raisonne pas et deux âmes, unies par ce sentiment, n’en font qu’une (LA BOÉTIE et MONTAIGNE, TIBERIUS GRACCHUS et BLOSIUS), 307.--Dans les amitiés communes, il faut user de prudence et de circonspection (CHILON, ARISTOTE), 311.--Entre amis véritables, tout est commun; et, si l’un est assez heureux pour pouvoir donner à son ami, c’est celui qui donne, qui est l’obligé (DIOGÈNE le philosophe, testament d’EUDAMIDAS et ARÉTHÉE le Corinthien), 311.--Aussi, dans l’amitié véritable, les deux amis ne s’appartenant plus, ce sentiment est exclusif chez eux et ils ne sauraient l’étendre à une personne tierce, 313.--Dans les autres relations que l’on peut avoir, peu importent d’ordinaire le caractère, la religion, les mœurs des personnes avec lesquelles on est en rapport; il n’en est pas de même en amitié, 315.--Regrets profonds qu’a laissés à Montaigne, jusqu’à la fin de ses jours, la perte de son ami, 317.--Pourquoi Montaigne substitue au Discours sur la servitude volontaire de La Boétie, qu’il avait dessein de transcrire ici, la pièce de vers du même auteur qu’il donne dans le chapitre suivant, 319.
+=De l’amitié=, =I=, 297.--Le discours de La Boétie sur la servitude volontaire, a été le point de départ de l’amitié qui l’unit si étroitement à Montaigne, 297.--L’amitié vraie est le sentiment le plus élevé de la société; il est essentiellement différent des autres affections qui s’y rencontrent communément et en ont l’apparence, 299.--Toute contrainte exclut l’amitié; c’est ce qui fait que les rapports entre les pères et les fils revêtent un autre caractère; de même entre les frères que divisent souvent des questions d’intérêt (ARISTIPPE), 299.--Entre hommes et femmes, dans le mariage comme en dehors, un autre sentiment prédomine et l’amitié ne saurait y trouver place, 301.--Les unions contre nature admises chez les
+Grecs y tendaient parfois (PLAIDOYER à ce sujet des philosophes de l’Académie; ACHILLE et PATROCLE, HARMODIUS et ARISTOGITON), 303.--Caractère essentiel de l’amitié parfaite; elle ne se raisonne pas et deux âmes, unies par ce sentiment, n’en font qu’une (LA BOÉTIE et MONTAIGNE, TIBERIUS GRACCHUS et BLOSIUS), 307.--Dans les amitiés communes, il faut user de prudence et de circonspection (CHILON, ARISTOTE), 311.--Entre amis véritables, tout est commun; et, si l’un est assez heureux pour pouvoir donner à son ami, c’est celui qui donne, qui est l’obligé (DIOGÈNE le philosophe, testament d’EUDAMIDAS et ARÉTHÉE le Corinthien), 311.--Aussi, dans l’amitié véritable, les deux amis ne s’appartenant plus, ce sentiment est exclusif chez eux et ils ne sauraient l’étendre à une personne tierce, 313.--Dans les autres relations que l’on peut avoir, peu importent d’ordinaire le caractère, la religion, les mœurs des personnes avec lesquelles on est en rapport; il n’en est pas de même en amitié, 315.--Regrets profonds qu’a laissés à Montaigne, jusqu’à la fin de ses jours, la perte de son ami, 317.--Pourquoi Montaigne substitue au Discours sur la servitude volontaire de La Boétie, qu’il avait dessein de transcrire ici, la pièce de vers du même auteur qu’il donne dans le chapitre suivant, 319.
 
 CHAPITRE XXVIII.
 
@@ -1340,7 +1351,9 @@ CHAPITRE XXVIII.
 
 CHAPITRE XXIX.
 
-=De la modération=, =I=, 345.--Il faut de la modération, même dans l’exercice de la vertu (HORACE, S. PAUL, HENRI III, la MÈRE DE PAUSANIAS, le dictateur POSTHUMIUS), 345.--La philosophie elle-même poussée à l’extrême, comme toutes autres choses, est préjudiciable (CALLICLÈS), 345.--Dans tous les plaisirs permis, entre autres dans ceux du mariage, la modération est nécessaire (S. THOMAS, les MUSULMANS, ZÉNOBIE, JUPITER, les rois de PERSE, ÉPAMINONDAS et PÉLOPIDAS, SOPHOCLE et PÉRICLÈS, l’empereur ÆLIUS VÉRUS), 347.--L’homme s’applique à aggraver les misères de sa condition: c’est avec des privations et des souffrances qu’on croit guérir ou calmer les passions, c’est donner d’un excès dans un autre, 351.--C’est à ce sentiment qu’il faut rattacher les sacrifices humains généralement pratiqués dans les temps passés et qui subsistaient également en Amérique, lors de sa découverte (AMURAT, les peuples d’AMÉRIQUE, FERNAND CORTEZ), 351.
+=De la modération=, =I=, 345.--Il faut de la modération, même dans l’exercice de la vertu (HORACE, S. PAUL, HENRI III, la MÈRE DE
+PAUSANIAS, le dictateur POSTHUMIUS), 345.--La philosophie elle-même poussée à l’extrême, comme toutes autres choses, est préjudiciable (CALLICLÈS), 345.--Dans tous les plaisirs permis, entre autres dans ceux du mariage, la modération est nécessaire (S. THOMAS, les MUSULMANS, ZÉNOBIE, JUPITER, les rois de PERSE, ÉPAMINONDAS et
+PÉLOPIDAS, SOPHOCLE et PÉRICLÈS, l’empereur ÆLIUS VÉRUS), 347.--L’homme s’applique à aggraver les misères de sa condition: c’est avec des privations et des souffrances qu’on croit guérir ou calmer les passions, c’est donner d’un excès dans un autre, 351.--C’est à ce sentiment qu’il faut rattacher les sacrifices humains généralement pratiqués dans les temps passés et qui subsistaient également en Amérique, lors de sa découverte (AMURAT, les peuples d’AMÉRIQUE, FERNAND CORTEZ), 351.
 
 CHAPITRE XXX.
 
@@ -1385,7 +1398,8 @@ CHAPITRE XXXIX.
 
 CHAPITRE XL.
 
-=Le bien et le mal qui nous arrivent ne sont souvent tels que par l’idée que nous nous en faisons=, =I=, 441.--La diversité des opinions sur les biens et les maux est grande; la mort elle-même n’apparaît pas à tous comme un mal, 441.--Des gens plaisantent sur son seuil même, en allant au supplice, etc. (THÉODORE et LYSIMAQUE, les habitants d’ARRAS; plaisanteries de CONDAMNÉS conduits au supplice, de BOUFFONS à leurs derniers moments), 443.--Dans les Indes, les femmes s’ensevelissent ou se brûlent vivantes sur le corps de leurs maris; fréquemment les vicissitudes de la guerre amènent des populations entières à se donner volontairement la mort (au royaume de NARSINGUE, le peuple de MILAN, les XANTHIENS, les GRECS lors des guerres médiques), 447.--Souvent l’homme sacrifie sa vie à la conservation de ses opinions religieuses (les TURCS, les JUIFS sous Jean et Emmanuel de Portugal, les ALBIGEOIS), 447.--Parfois la mort est recherchée comme constituant un état préférable à la vie; elle ne saurait donc être un sujet de crainte (PYRRHON), 449.--La douleur est tenue par certains comme le plus grand des maux; il en est qui nient sa réalité, tandis que d’autres au contraire, mentant à eux-mêmes, prétendent faussement ne redouter dans la mort que la douleur qui d’ordinaire l’accompagne (ARISTIPPE, HIÉRONYME, POSIDONIUS et POMPÉE, Saint AUGUSTIN), 451.--La réalité de la douleur n’est pas douteuse, c’est même le propre de la vertu de la braver, 453.--Plus elle est violente plus elle est courte, et plus il est possible à l’homme d’en diminuer l’acuité en réagissant contre elle, ce que nous permettent de faire les forces de l’âme, et ce à quoi nous parvenons tous sous l’empire de sentiments divers (les FEMMES EN COUCHES, en particulier celles des SUISSES et les BOHÉMIENNES; la femme de SABINUS, des enfants de LACÉDÉMONE, MUTIUS SCEVOLA, les GLADIATEURS, les FEMMES par coquetterie, une FILLE de Picardie, les TURCS, S. LOUIS, GUILLAUME dernier duc de Guyenne, FOULQUES comte d’Anjou, Q. MAXIMUS, M. CATON, L. PAULUS, TÉREZ roi de Thrace, les ESPAGNOLS, austérité du cardinal BORROMÉE, ACCIDENT funeste que certains supportent sans peine), 455.--Est-ce un bien ou non d’avoir beaucoup d’enfants (MONTAIGNE, THALÈS)? 465.--L’opinion que nous en avons fait seule le prix des choses, 465.--Comment Montaigne réglait ses dépenses alors qu’il n’était pas encore maître de ses biens, 467.--L’indigence peut subsister chez le riche comme elle existe chez le pauvre, 469.--Être riche est un surcroît d’embarras; on est bientôt en proie à l’avarice et à ses tourments (MONTAIGNE, CÉSAR, DENYS et un Syracusain), 469.--Vivre au jour le jour suivant ses revenus, sans trop se préoccuper de l’imprévu, est le parti le plus sage (FÉRAULEZ seigneur Persan, un vieux PRÉLAT), 471.--Les biens ne sont donc pas plus réels que les maux; les uns comme les autres ne sont tels que par l’appréciation que nous en portons, 475.--En somme, il faut savoir se commander et, finalement, il nous est toujours loisible de mettre un terme à ce que nous envisageons comme des maux, quand ils nous deviennent intolérables, 475.
+=Le bien et le mal qui nous arrivent ne sont souvent tels que par l’idée que nous nous en faisons=, =I=, 441.--La diversité des opinions sur les biens et les maux est grande; la mort elle-même n’apparaît pas à tous comme un mal, 441.--Des gens plaisantent sur son seuil même, en allant au supplice, etc. (THÉODORE et LYSIMAQUE, les habitants d’ARRAS; plaisanteries de CONDAMNÉS conduits au supplice, de BOUFFONS à leurs derniers moments), 443.--Dans les Indes, les femmes s’ensevelissent ou se brûlent vivantes sur le corps de leurs maris; fréquemment les vicissitudes de la guerre amènent des populations entières à se donner volontairement la mort (au royaume de NARSINGUE, le peuple de MILAN, les XANTHIENS, les GRECS lors des guerres médiques), 447.--Souvent l’homme sacrifie sa vie à la conservation de ses opinions religieuses (les TURCS, les JUIFS sous Jean et Emmanuel de Portugal, les
+ALBIGEOIS), 447.--Parfois la mort est recherchée comme constituant un état préférable à la vie; elle ne saurait donc être un sujet de crainte (PYRRHON), 449.--La douleur est tenue par certains comme le plus grand des maux; il en est qui nient sa réalité, tandis que d’autres au contraire, mentant à eux-mêmes, prétendent faussement ne redouter dans la mort que la douleur qui d’ordinaire l’accompagne (ARISTIPPE, HIÉRONYME, POSIDONIUS et POMPÉE, Saint AUGUSTIN), 451.--La réalité de la douleur n’est pas douteuse, c’est même le propre de la vertu de la braver, 453.--Plus elle est violente plus elle est courte, et plus il est possible à l’homme d’en diminuer l’acuité en réagissant contre elle, ce que nous permettent de faire les forces de l’âme, et ce à quoi nous parvenons tous sous l’empire de sentiments divers (les FEMMES EN COUCHES, en particulier celles des SUISSES et les BOHÉMIENNES; la femme de SABINUS, des enfants de LACÉDÉMONE, MUTIUS SCEVOLA, les GLADIATEURS, les FEMMES par coquetterie, une FILLE de Picardie, les TURCS, S. LOUIS, GUILLAUME dernier duc de Guyenne, FOULQUES comte d’Anjou, Q. MAXIMUS, M. CATON, L. PAULUS, TÉREZ roi de Thrace, les ESPAGNOLS, austérité du cardinal BORROMÉE, ACCIDENT funeste que certains supportent sans peine), 455.--Est-ce un bien ou non d’avoir beaucoup d’enfants (MONTAIGNE, THALÈS)? 465.--L’opinion que nous en avons fait seule le prix des choses, 465.--Comment Montaigne réglait ses dépenses alors qu’il n’était pas encore maître de ses biens, 467.--L’indigence peut subsister chez le riche comme elle existe chez le pauvre, 469.--Être riche est un surcroît d’embarras; on est bientôt en proie à l’avarice et à ses tourments (MONTAIGNE, CÉSAR, DENYS et un Syracusain), 469.--Vivre au jour le jour suivant ses revenus, sans trop se préoccuper de l’imprévu, est le parti le plus sage (FÉRAULEZ seigneur Persan, un vieux PRÉLAT), 471.--Les biens ne sont donc pas plus réels que les maux; les uns comme les autres ne sont tels que par l’appréciation que nous en portons, 475.--En somme, il faut savoir se commander et, finalement, il nous est toujours loisible de mettre un terme à ce que nous envisageons comme des maux, quand ils nous deviennent intolérables, 475.
 
 CHAPITRE XLI.
 
@@ -1490,7 +1504,8 @@ CHAPITRE VI.
 
 CHAPITRE VII.
 
-=Des récompenses honorifiques=, =II=, 11.--Les distinctions honorifiques sont éminemment propres à récompenser la valeur (l’empereur AUGUSTE), 11.--A cet égard, l’institution des ordres de chevalerie est une conception des plus heureuses (ordre de S. MICHEL), 11.--Les récompenses pécuniaires s’appliquent à des services rendus de tout autre caractère, 13.--La vaillance est une vertu assez commune qui prime chez nous la vertu proprement dite, laquelle est bien autrement rare, 13.--Conditions dans lesquelles se décernait l’ordre de Saint-Michel; abus qui en a été fait, discrédit en lequel il est tombé; mieux vaudrait ne pas le donner à des gens le méritant, que l’avilir en le prodiguant, 13.--Ce discrédit rend difficile de mettre en honneur un nouvel ordre de chevalerie (ordre du S.-ESPRIT), 15.--En France, la vaillance tient chez l’homme le premier rang comme la chasteté chez la femme, 17.
+=Des récompenses honorifiques=, =II=, 11.--Les distinctions honorifiques sont éminemment propres à récompenser la valeur
+(l’empereur AUGUSTE), 11.--A cet égard, l’institution des ordres de chevalerie est une conception des plus heureuses (ordre de S. MICHEL), 11.--Les récompenses pécuniaires s’appliquent à des services rendus de tout autre caractère, 13.--La vaillance est une vertu assez commune qui prime chez nous la vertu proprement dite, laquelle est bien autrement rare, 13.--Conditions dans lesquelles se décernait l’ordre de Saint-Michel; abus qui en a été fait, discrédit en lequel il est tombé; mieux vaudrait ne pas le donner à des gens le méritant, que l’avilir en le prodiguant, 13.--Ce discrédit rend difficile de mettre en honneur un nouvel ordre de chevalerie (ordre du S.-ESPRIT), 15.--En France, la vaillance tient chez l’homme le premier rang comme la chasteté chez la femme, 17.
 
 CHAPITRE VIII.
 
@@ -1518,7 +1533,8 @@ Souvent même, nous nous astreignons à l’égard des bêtes, à ce que ne fera
 
 Examinons maintenant si l’homme a lieu de s’enorgueillir de ses connaissances. Avec tant de vices et d’appétits déréglés, est-il en droit de se glorifier de sa raison? 201.--La science ne nous garantit ni des maladies, ni des incommodités de la vie (VARRON, ARISTOTE), 201.--Les ignorants sont plus sages et savent plus que bien des savants, 203.--Dès le principe, Dieu nous a interdit la science; la religion veut que nous demeurions ignorants et obéissants (la GENÈSE, les SIRÈNES et ULYSSE, S. PAUL), 203.--Mais la présomption est le partage de l’homme (CICÉRON, LUCRÈCE, DÉMOCRITE, ARISTOTE, CHRYSIPPE, SÉNÈQUE), 205.--Et pourtant, combien la force d’âme de nos philosophes est impuissante contre les douleurs physiques devant lesquelles l’ignorant souvent demeure impassible (POSIDONIUS, ARCÉSILAS, DENYS D’HÉRACLÉE), 207.--Les effets de l’ignorance sont préférables à ceux de la science; selon quelques philosophes, reconnaître la faiblesse de son jugement est le souverain bien (PYRRHON, au BRÉSIL), 209.--Les maladies du corps et de l’esprit sont souvent causées par l’agitation de notre âme, le génie est proche de la folie (LE TASSE), 211.--L’indolence de l’esprit, non toutefois une indolence complète laquelle n’est du reste ni possible ni durable, produit la vigueur corporelle et la santé (CRANTOR et ÉPICURE), 213.--La science nous renvoie souvent à l’ignorance pour nous adoucir les maux présents, 215.--La philosophie agit de même, lorsqu’elle nous incite à oublier les maux passés (LYCAS, THRASYLAUS), 215.--En nous concédant de mettre fin à notre vie quand elle nous est devenue insupportable, elle témoigne encore plus nettement de son impuissance (CICÉRON, HORACE, DÉMOCRITE, ANTISTHÈNE, CHRYSIPPE, CRATÈS, SEXTIUS), 219.--La simplicité et l’ignorance sont des conditions de tranquillité (VALENS, LICINIUS, MAHOMET, LYCURGUE), 221.--Il est dans le NOUVEAU MONDE des nations qui, sans magistrats et sans lois, vivent plus régulièrement que nous ne faisons, 221.--Funestes effets de la curiosité et de l’orgueil, 223.--A quoi SOCRATE a dû le nom de Sage, 223.--Les recherches sur la nature divine sont condamnables; nos notions sur l’Être suprême sont imparfaites, lui seul peut se connaître et s’interpréter (S. AUGUSTIN, TACITE, PLATON, CICÉRON), 223.--Ce que nous possédons de la vérité, ce n’est point avec nos propres forces que nous y sommes arrivés, nous en sommes incapables (S. PAUL), 225.--A la fin de leur vie, les plus savants philosophes se sont aperçus qu’ils n’avaient rien appris (VELLEIUS, PHÉRÉCIDE, SOCRATE, PLATON, CICÉRON), 227.--Examinons jusqu’à quel degré de connaissances ont pu parvenir les plus grands génies, 229.--Il y a trois manières de philosopher: l’une dogmatique, qui est celle de ceux qui assurent avoir trouvé la vérité; l’autre, académique, est appliquée par ceux qui déclarent qu’elle est au-dessus de notre compréhension; la troisième, sceptique, est le propre de ceux qui la cherchent encore, 229.--État d’esprit et doctrine des PYRRHONIENS qui personnifient ce dernier mode, 231.--Avantage de leur doctrine; toutes les opinions étant contestables, il n’y a pas de raison pour se décider et adopter plutôt l’une que l’autre, 233.--Dans la vie ordinaire, ils agissent comme tout le monde, se soumettant aux lois, aux usages, parce qu’ils doutent qu’on puisse leur en substituer de meilleurs (PYRRHON), 235.--Combien sont plus faciles à gouverner les esprits simples et peu curieux; plus que tous autres, ils sont préparés à recevoir la parole de Dieu, 237.--Quant aux DOGMATISTES qui prétendent avoir trouvé la vérité, leur assurance ne fait guère que masquer leur doute et leur ignorance (SOCRATE, CICÉRON, ARISTOTE, ÉPICURE), 239.--Souvent les philosophes affectent d’être obscurs, pour ne pas révéler le vide de leur science (ARISTOTE, CARNÉADE, ÉPICURE, HÉRACLITE), 241.--Certains ont dédaigné les arts libéraux et même les sciences, prétendant que ces études détournent des devoirs de la vie (CICÉRON, ZÉNON, CHRYSIPPE, PLUTARQUE, ÉPICURE, SOCRATE), 241.--On ne sait si Platon était dogmatiste ou sceptique; ses opinions ont donné naissance à dix sectes différentes, 243.--On peut en dire autant de la plupart des philosophes anciens de quelque renom; combien se contredisent eux-mêmes (ANAXAGORE, PARMÉNIDE, XÉNOPHANE, SÉNÈQUE, PLUTARQUE, EURIPIDE, DÉMOCRITE, EMPÉDOCLE)! 243.--Il ne faut pas s’étonner de voir tant de gens s’efforcer ainsi de découvrir la vérité, il y a quelque charme à cette recherche (les STOÏCIENS, DÉMOCRITE), 245.--L’étude de la nature est également une occupation où se complaît notre esprit (EUDOXE), 247.--Mais il est peu probable qu’ÉPICURE, PLATON et PYTHAGORE nous aient donné comme réels, l’un ses atomes, l’autre son spiritualisme, le dernier ses nombres; en émettant ces théories, ils n’ont sans doute que voulu faire échec à d’autres systèmes préconisés, ne reposant pas sur des bases plus solides, 247.--La vraie philosophie consiste à ne rien donner comme certain et à respecter ostensiblement la religion et les lois de son pays, tout en réservant son jugement, 249.--Malgré notre impuissance à déterminer ce que c’est que DIEU, la question a été fort agitée par les anciens; l’opinion la plus fondée est celle qui le représente comme une puissance incompréhensible qui a produit et conserve tout (VALERIUS SERANUS, S. PAUL, PYTHAGORE, NUMA), 251.--Mais il faut au peuple une religion palpable qui émeuve l’homme dans ses croyances et quand il prie; et, de tous les cultes, le plus excusable est celui du SOLEIL, 258.--Opinions diverses des philosophes sur la nature de DIEU; elles sont sans nombre (THALÈS, ANAXIMANDRE, ANAXIMÈNE, ANAXAGORE, ALCMÉON, PYTHAGORE, PARMÉNIDE, EMPÉDOCLE, PROTAGORAS, DÉMOCRITE, PLATON, SOCRATE, SPEUSIPPE, ARISTOTE, HÉRACLIDE DU PONT, THÉOPHRASTE, STRATON, ZÉNON, DIOGÈNE D’APOLLONIE, XÉNOPHANE, ARISTON, CLÉANTHE, PERSÉE, CHRYSIPPE, DIAGORAS, THÉODORE, ÉPICURE, ENNIUS), 255.--Cette diversité montre la faiblesse de notre raison; mais ce qui est le comble de l’extravagance, c’est de faire des DIEUX des hommes que nous connaissons tant, on comprend mieux que des bêtes on ait fait des dieux parce qu’elles nous sont moins connues. Une autre folie, est de déifier certaines abstractions, comme la concorde, la liberté, ou certains de nos maux comme la peur, la fièvre, etc., 257.--Impudente prudence des ÉGYPTIENS au sujet de leurs dieux, 259.--Est-ce sérieusement que les philosophes ont traité de la hiérarchie de leurs divinités, comme aussi de la condition des hommes dans une autre vie (PLATON, MAHOMET)? 259.--Il n’est pas concevable que notre âme dégagée des sens ses organes, puisse conserver ses goûts, ses affections; et si, dans une autre vie, nous n’existons plus tels que nous sommes sur la terre, ce n’est pas nous qui sentirons, qui jouirons; ce qui a cessé d’être, n’est plus (PYTHAGORE, le PHÉNIX, le VER A SOIE), 261.--Et puis, pourquoi les dieux récompenseraient-ils ou puniraient-ils l’homme, après sa mort? n’est-ce pas par leur volonté qu’il a été tel? 263.--Il est ridicule de prétendre arriver à connaître Dieu, sa nature, etc., en prenant l’homme pour terme de comparaison, ainsi que cela s’est toujours fait, 265.--C’est en partant de là qu’on a cru l’apaiser par des prières, des fêtes, des présents, et même en immolant des êtres humains sur ses autels (TIBERIUS SEMPRONIUS, PAUL ÉMILE, ALEXANDRE LE GRAND, ÉNÉE, les GÈTES, AMESTRIS, les idoles de THEMIXTATAN, les CARTHAGINOIS, les LACÉDÉMONIENS, IPHIGÉNIE, les deux DECIUS), 265.--Prétendre satisfaire à la justice divine en choisissant soi-même son expiation, est un contre-sens; est-ce au criminel à fixer le châtiment qu’il a encouru (POLYCRATE, les CORYBANTES, les MÉNADES, certains MAHOMÉTANS)? 267.--Il n’est pas moins ridicule de juger d’après nous-mêmes du pouvoir et des perfections de DIEU; de croire qu’il peut se réjouir, se fâcher, etc., que ses règlements, sa juridiction ressemblent aux nôtres, et que c’est à notre intention qu’il a fait les lois qui régissent le monde (STILPON), 269.--Non seulement ces lois s’appliquent à notre monde mais aux autres encore si, comme il est vraisemblable, il en existe en nombre infini, probablement bien différents de celui-ci où l’éloignement des lieux suffit pour que de grandes différences subsistent entre les êtres qui s’y trouvent (PLATON, DÉMOCRITE, ÉPICURE, PLINE, HÉRODOTE, PLUTARQUE), 271.--Les règles que nous avons cru déduire de la nature sont sans cesse démenties par les faits; tout est obscurité et doute; nous ne savons même pas si nous vivons. Diversité des opinions sur le MONDE et la NATURE (MÉTRODORE DE CHIO, EURIPIDE, MELISSUS, PROTAGORAS, NAUSIPHANE, PARMÉNIDE, ZÉNON), 275.--C’est que la puissance divine ne peut être définie par aucun langage humain, dont l’imperfection est cause de toutes les erreurs et contestations qui se produisent, 277.--C’est par suite de cette même imperfection que nous disons qu’il y a des choses impossibles à Dieu, comme de ne pas être, de faire que le passé ne soit pas, etc.; du reste notre outrecuidance à vouloir tout soumettre à notre examen, à faire Dieu à notre image, fait que nous lui prêtons des attributs qui, pour lui, sont dépourvus de sens, alors qu’il ne nous est pas donné d’avoir de lui la moindre conception (PLINE, ÉPICURE, THALÈS, PLATON, PYTHAGORE, TERTULLIEN, STRATON, CICÉRON, S. AUGUSTIN, S. PAUL), 279.--Nous l’avons tellement rabaissé que nous, incapables de créer quoi que ce soit, sommes arrivés à faire des dieux à la douzaine (FAUSTINE, AUGUSTE, les THASIENS et AGÉSILAS, TRISMÉGISTE), 281.--Énoncé de quelques-uns des arguments que les philosophes ont mis en avant pour déterminer la nature de DIEU, 283.--On allait jusqu’à admettre couramment que les DIEUX pouvaient entrer en rapport avec la femme (PAULINE; un GARDIEN du temple d’Hercule, LAURENTINA et TERUNCIUS, APOLLON, ARISTON et PÉRICTIONE, les MERLINS), 285.--Chaque être s’estimant la perfection, si les bêtes s’avisaient de faire des divinités, chacune les ferait, elle aussi, à son image (XÉNOPHANE), 287.--L’homme s’est imaginé que tout, dans le monde, n’existe que pour lui; que pour lui seul il fait jour, il pleut, il tonne; que les dieux ne parlent et n’agissent que pour lui, qu’ils épousent ses querelles, partagent ses plaisirs (NEPTUNE et JUNON, les CAUNIENS), 289.--Il donnait à chacun d’eux telle ou telle attribution: l’un guérissait de la toux, l’autre de la fièvre, etc.; il y en avait dont la puissance était si bornée, qu’il en fallait bien cinq ou six pour produire un épi de blé, 289.--Outre qu’il était de principe que, dans son propre intérêt, on doit laisser ignorer au peuple beaucoup de choses vraies et lui en donner à croire de fausses, dès que l’esprit humain veut pénétrer certains mystères, il s’y perd. Combien d’idées n’ont-elles pas été émises sur la matière dont est formé le soleil? en vérité, mieux eût valu s’abstenir (SCÉVOLA, VARRON, S. AUGUSTIN, ANAXAGORE, ZÉNON, ARCHIMÈDE, SOCRATE, POLYENUS), 291.--N’a-t-on pas imaginé que le mouvement des corps célestes fonctionne d’après les mêmes moyens que les machines de notre invention! 293.--En somme, la philosophie nous présente toutes choses comme font les poètes, sous forme d’énigmes (TIMON et PLATON), 293.--Du reste l’homme n’a pas d’idées plus nettes sur lui-même que sur tout ce qui l’entoure: en combien de parties différentes du corps n’a-t-on pas logé l’âme? quelle explication a pu être donnée de ce que celle-ci s’unit à une substance matérielle (une SERVANTE de Milet, CICÉRON et DÉMOCRITE, SOCRATE)? 295.--Ce qui fait qu’on ne révoque pas en doute ces théories, c’est qu’on ne les discute jamais; on les accepte sous l’autorité du nom de qui les a émises et, si on vient à tenter de les soumettre à l’examen, on s’égare soi-même (ARISTOTE, PYTHAGORE), 299.--Voulons-nous, pour nous décider, recourir à l’expérience? les sens nous trompent; à la raison? sujette elle aussi à l’erreur, elle ne peut pas mieux nous guider que les sens, 303.--Que nous apprend celle-ci sur la nature de l’âme par exemple? A chaque philosophe elle enseigne que l’âme est une substance différente suivant l’idée que chacun s’en fait (CRATÈS, DICÉARQUE, PLATON, THALÈS, ASCLÉPIADE, HÉSIODE, ANAXIMANDRE, PARMÉNIDE, EMPÉDOCLE, POSSIDONIUS, CLÉANTHE, GALIEN, HIPPOCRATE, VARRON, ZÉNON, HÉRACLIDE DU PONT, XÉNOCRATE, les ÉGYPTIENS, les CHALDÉENS, ARISTOTE, LACTANCE, SÉNÈQUE, les DOGMATISTES, CICÉRON, S. BERNARD, HÉRACLITE), 305.--Où loge-t-elle? la même divergence règne sur ce point (nombre d’entre les PHILOSOPHES déjà cités; HIÉROPHILE, DÉMOCRITE, ÉPICURE, MOÏSE, STRATON, CHRYSIPPE, les STOÏCIENS, etc.), 305.--Ces opinions diverses ne prouvent-elles pas la vanité des recherches philosophiques, joint à cela les définitions incohérentes émises sur le monde et sur l’homme? Faiblesse du système des atomes et de quelques autres (PLATON, les ÉPICURIENS, COTTA, ZÉNON, SOCRATE), 309.--Si bien qu’on est tenté de croire que ce n’est pas sérieusement que ces philosophes ont débité leurs rêveries; de fait, il n’y a rien d’absurde qui n’ait été dit sur ces sujets, par l’un ou par l’autre, 311.--Pour en revenir à l’âme, l’opinion la plus vraisemblable est qu’elle loge au cerveau et que de là, au moyen des différents organes, elle gouverne le corps, 313.--Quant à son origine, nouvel embarras; diversité des opinions à ce sujet; est-ce une émanation de l’âme universelle? préexiste-t-elle au corps? est-elle immortelle ou non? 313.--Ce qu’il y a de certain, c’est qu’elle naît avec le corps, croît, se fortifie et s’affaiblit avec lui; qu’il ne faut pour la troubler, pour faire d’un sage un furieux, qu’un accident souvent léger, une maladie, la bave d’un chien (SOCRATE, CATON), 317.--Les plus hardis Dogmatistes eux-mêmes ne soutiennent que faiblement le dogme de l’immortalité de l’âme (PHÉRÉCYDE DE SYROS, THALÈS), 321.--Bien que certaines considérations portent à concevoir ce dogme, aucun de ceux qui l’ont admis n’ont insisté et n’ont produit à l’appui de raisons de quelque valeur; ils n’ont rencontré juste que par hasard, et il nous faut sur ce sujet nous en rapporter uniquement à ce que nous enseigne la révélation, 323.--Arguments qui, selon différents philosophes, militent pour ce principe; tous sont défectueux et, avec eux, le système de la métempsycose et autres auxquels il a donné lieu (PYTHAGORE, ORIGÈNE, VARRON, CHRYSIPPE, PLATON, PINDARE, PLUTARQUE), 325.--La manière dont se forme le corps humain est aussi inconnue que la nature de l’âme, tout est mystère dans la génération (ARCHÉLAÜS, PYTHAGORE, PLATON, ALCMÉON, DÉMOCRITE, ÉPICURE, ARISTOTE, GALIEN), 329.--D’où cette conclusion: ne se connaissant pas lui-même, l’homme ne peut arriver avec ses propres moyens à la connaissance de quoi que ce soit (PROTAGORAS, THALÈS), 331.
 
-En raison de notre impuissance à faire la lumière par nous-mêmes, les arguments qui précèdent ne sont pas sans danger; ils peuvent se retourner contre nous, 333.--L’esprit humain malgré les mesures prises pour le contenir et le guider, ayant toujours tendance à échapper et à divaguer, mieux vaut s’en tenir sur ces questions aux enseignements de la foi et éviter toute controverse; toutefois si, avec certaines gens, on est obligé de les discuter, ces arguments pourront être utilement employés, 335.--Actuellement, les sciences sont l’objet d’un enseignement officiel, en dehors duquel toute innovation est abusivement prohibée, 337.--Il n’en est pas moins vrai que l’esprit humain ne peut outrepasser certaines limites dans la connaissance des choses, parce qu’il ignore les causes premières et que, l’âme étant incapable de distinguer entre la vérité et le mensonge, force nous est de nous arrêter dès les premiers pas, 339.--Aussi est-il plus facile et moins hasardeux d’être Pyrrhonien et de refuser à l’homme la possibilité d’une certitude sur quoi que ce soit, que d’être Dogmatiste et d’admettre dans une certaine mesure cette possibilité, 339.--En dehors de l’infinie diversité d’opinions qui nous divisent, nous varions nous-mêmes constamment dans les jugements que nous portons sur un même sujet, 343.--Ces jugements sont essentiellement variables avec nos dispositions physiques, et cette influence est bien difficile à constater; ceux qui parlent en public, par exemple, n’arrivent-ils pas à subir eux-mêmes l’effet de leur propre parole (CLÉOMÈNE, l’ARÉOPAGE, MONTAIGNE)? 345.--Les passions auxquelles l’âme est en proie, n’ont pas une action moindre; les plus grands hommes sont ceux qui éprouvent les passions les plus fortes; quelle confiance par suite avoir en notre jugement soumis à de pareils mobiles, d’autant qu’il semble que plus il est exalté plus il a part aux secrets des dieux (THÉMISTOCLE, DÉMOSTHÈNE)? 353.--Peut-on disconvenir que sous l’influence de l’amour nous voyons, nous pensons, nous agissons tout autrement que lorsque nous sommes au calme? Sommes-nous plus dans la vérité dans un cas que dans l’autre? C’est un point qu’il n’est pas facile de décider (MONTAIGNE, PYRRHON), 355.--De tout cela il résulte qu’il ne faut pas se laisser aller aisément aux opinions nouvelles, on risque de perdre au change; et puis, quel privilège ont donc les nouveautés pour nous séduire et nous entraîner (CLÉANTHE DE SAMOS, NICÉTAS DE SYRACUSE, COPERNIC)? 355.--Quelles garanties particulières de stabilité présentent-elles pour l’avenir (ARISTOTE, PARACELSE, THÉOPHRASTE, JACQUES PELETIER, PTOLÉMÉE)? 357.--Tout en ce monde et ce monde lui-même ne se modifient-ils pas continuellement? Combien sont incertaines les données que nous avons sur son origine (PLATON, les PRÊTRES D’ÉGYPTE et HÉRODOTE, ARISTOTE et CICÉRON, SALOMON et ISAIE, HÉRACLITE, APULÉE, ALEXANDRE, les CHALDÉENS, ZOROASTRE, SAÏS, ATHÈNES, ÉPICURE), 361.--Dans le Nouveau Monde, n’a-t-on pas retrouvé des pratiques et des traditions ayant cours, qui existent ou ont existé dans le monde ancien? 363.--Malgré ces ressemblances qu’on relève en des lieux différents bien éloignés les uns des autres, il est certain que l’esprit de l’homme change suivant les climats et les siècles, et son inconstance dans ses désirs est une preuve indéniable de sa faiblesse (VÉGÈCE, les PRÊTRES D’ÉGYPTE, SOLON, ATHÈNES, THÈBES, CYRUS), 367.--Incapables de discerner ce qui leur conviendrait, souvent les hommes demandent au ciel des biens qui sont pour eux une source de malheurs (SOCRATE, les LACÉDÉMONIENS, MIDAS, CLÉOBIS et BITON, TROPHONIUS et AGAMÈDE), 369.--Dans l’impossibilité où ils sont de discerner en quoi consiste le souverain bien, il semble que ce qui en est le plus approchant soit ce que les Pyrrhoniens considèrent comme tel: l’ataraxie, c’est-à-dire le calme absolu de l’esprit ne décidant jamais sur rien (PYTHAGORE, ARISTOTE, ARCHÉSILAS), 371.--En prenant la raison pour guide, la confusion, nos embarras sont les mêmes, car tout change autour de nous, et les lois plus encore que toute autre chose; souvent ce qui est légitime ici est criminel ailleurs, 373.--On n’est même pas d’accord sur ce qu’on appelle les lois naturelles; elles sont aussi inconstantes que les autres; pas une n’est observée par toutes les nations (PROTAGORAS, ARISTON, THRASYMAQUE), 375.--Que de choses, sur lesquelles l’accord devrait exister, voyons-nous acceptées par les uns, proscrites par les autres, en raison du point de vue différent auquel chacun se place (PEUPLADES chez lesquelles les enfants mangent leurs pères et mères défunts, LYCURGUE, PLATON, ARISTIPPE et DENYS LE TYRAN, ARISTIPPE et DIOGÈNE, SOLON pleurant son fils, SOCRATE pleuré par sa femme), 377.--Les plaidoyers des avocats et en maintes occasions les embarras des juges, prouvent combien les lois prêtent à interprétation; les idées sur la morale n’ont pas plus de fixité (ARCÉSILAS, DICÉARQUE), 379.--Les lois et les mœurs tiennent surtout leur autorité de ce qu’elles existent. Si on remontait à leur origine, on constaterait parfois combien sont discutables les principes qu’elles consacrent; aussi les philosophes qui se piquaient le plus de ne rien accepter sans examen, ne se faisaient-ils nullement scrupule de ne pas les observer et de ne tenir aucun compte des bienséances (CHRYSIPPE, MÉTROCLÈS et CRATÈS, DIOGÈNE, HIPPARCHIA), 381.--Des philosophes ont avancé que, dans un même sujet, subsistent les apparences les plus contraires; ce qu’il y a de certain, c’est que les termes les plus clairs peuvent toujours être interprétés différemment et que bien des écrits obscurs ont, grâce à cela, trouvé des interprétations qui les ont mis en honneur (HÉRACLITE, PROTAGORAS), 383.--Homère n’a-t-il pas été présenté comme ayant traité en maître les questions de tous genres? Et Platon n’est-il pas constamment invoqué comme s’étant prononcé en toutes choses, dans le sens de celui qui le cite, etc.? 387.--Quoique les notions qui nous viennent des sens puissent, comme on l’a dit, être erronées, les sens sont pourtant la source de toutes nos connaissances (CHRYSIPPE, CARNÉADE), 389.--Si nous ne pouvons tout expliquer, peut-être est-ce parce que certains sens existent dans la nature et que l’homme s’en trouve dépourvu, ce qu’il lui est impossible de constater, 391.--C’est par les sens que, malgré les erreurs en lesquelles ils nous induisent, toute science s’acquiert; chacun d’eux y contribue et aucun ne peut suppléer à un autre (ÉPICURE, TIMAGORAS), 395.--L’expérience révèle les erreurs et les incertitudes dont est entaché le témoignage des sens qui, bien souvent, en imposent à la raison (PHILOXÈNE, NARCISSE, PYGMALION, DÉMOCRITE, THÉOPHRASTE, le JOUEUR DE FLÛTE de Gracchus), 399.--Par contre, les passions de l’âme ont également action sur les opérations des sens et concourent à les altérer, 403.--C’est avec raison que la vie de l’homme a été comparée à un songe; que nous dormions ou que nous soyons éveillés, notre état d’âme varie peu, 405.--En général, les sens des animaux sont plus parfaits que ceux de l’homme; des différences sensibles se peuvent aisément constater entre eux, 405.--Même chez l’homme, nombreuses sont les circonstances qui modifient les témoignages des sens, et leur enlèvent tout degré de certitude, d’autant que souvent les indications données par l’un sont contradictoires avec celles fournies par un autre, 409.--En somme, on ne peut rien juger définitivement des choses d’après les apparences que nous en donnent les sens, 413.--En outre, rien chez l’homme n’est à l’état stable; constamment en transformation, il est insaisissable (PLATON, PARMÉNIDE, PYTHAGORE, HÉRACLITE, ÉPICHARME, PLUTARQUE), 415.--D’où nous arrivons à conclure qu’il n’y a rien de réel, rien de certain, rien qui n’existe que Dieu; que l’homme n’est rien, ne peut rien par lui-même; et que, seule, la foi chrétienne lui permet de s’élever au-dessus de sa misérable condition (PLUTARQUE, SÉNÈQUE), 417.
+En raison de notre impuissance à faire la lumière par nous-mêmes, les arguments qui précèdent ne sont pas sans danger; ils peuvent se retourner contre nous, 333.--L’esprit humain malgré les mesures prises pour le contenir et le guider, ayant toujours tendance à échapper et à divaguer, mieux vaut s’en tenir sur ces questions aux enseignements de la foi et éviter toute controverse; toutefois si, avec certaines gens, on est obligé de les discuter, ces arguments pourront être utilement employés, 335.--Actuellement, les sciences sont l’objet d’un enseignement officiel, en dehors duquel toute innovation est abusivement prohibée, 337.--Il n’en est pas moins vrai que l’esprit humain ne peut outrepasser certaines limites dans la connaissance des choses, parce qu’il ignore les causes premières et que, l’âme étant incapable de distinguer entre la vérité et le mensonge, force nous est de nous arrêter dès les premiers pas, 339.--Aussi est-il plus facile et moins hasardeux d’être Pyrrhonien et de refuser à l’homme la possibilité d’une certitude sur quoi que ce soit, que d’être Dogmatiste et d’admettre dans une certaine mesure cette possibilité, 339.--En dehors de l’infinie diversité d’opinions qui nous divisent, nous varions nous-mêmes constamment dans les jugements que nous portons sur un même sujet, 343.--Ces jugements sont essentiellement variables avec nos dispositions physiques, et cette influence est bien difficile à constater; ceux qui parlent en public, par exemple, n’arrivent-ils pas à subir eux-mêmes l’effet de leur propre parole (CLÉOMÈNE, l’ARÉOPAGE, MONTAIGNE)? 345.--Les passions auxquelles l’âme est en proie, n’ont pas une action moindre; les plus grands hommes sont ceux qui éprouvent les passions les plus fortes; quelle confiance par suite avoir en notre jugement soumis à de pareils mobiles, d’autant qu’il semble que plus il est exalté plus il a part aux secrets des dieux (THÉMISTOCLE, DÉMOSTHÈNE)? 353.--Peut-on disconvenir que sous l’influence de l’amour nous voyons, nous pensons, nous agissons tout autrement que lorsque nous sommes au calme? Sommes-nous plus dans la vérité dans un cas que dans l’autre? C’est un point qu’il n’est pas facile de décider (MONTAIGNE, PYRRHON), 355.--De tout cela il résulte qu’il ne faut pas se laisser aller aisément aux opinions nouvelles, on risque de perdre au change; et puis, quel privilège ont donc les nouveautés pour nous séduire et nous entraîner (CLÉANTHE DE SAMOS, NICÉTAS DE SYRACUSE, COPERNIC)? 355.--Quelles garanties particulières de stabilité présentent-elles pour l’avenir (ARISTOTE, PARACELSE, THÉOPHRASTE, JACQUES PELETIER, PTOLÉMÉE)? 357.--Tout en ce monde et ce monde lui-même ne se modifient-ils pas continuellement? Combien sont incertaines les données que nous avons sur son origine (PLATON, les PRÊTRES D’ÉGYPTE et HÉRODOTE, ARISTOTE et CICÉRON, SALOMON et ISAIE, HÉRACLITE, APULÉE, ALEXANDRE, les CHALDÉENS, ZOROASTRE, SAÏS, ATHÈNES, ÉPICURE), 361.--Dans le Nouveau Monde, n’a-t-on pas retrouvé des pratiques et des traditions ayant cours, qui existent ou ont existé dans le monde ancien? 363.--Malgré ces ressemblances qu’on relève en des lieux différents bien éloignés les uns des autres, il est certain que l’esprit de l’homme change suivant les climats et les siècles, et son inconstance dans ses désirs est une preuve indéniable de sa faiblesse (VÉGÈCE, les PRÊTRES D’ÉGYPTE, SOLON, ATHÈNES, THÈBES, CYRUS), 367.--Incapables de discerner ce qui leur conviendrait, souvent les hommes demandent au ciel des biens qui sont pour eux une source de malheurs (SOCRATE, les LACÉDÉMONIENS, MIDAS, CLÉOBIS et BITON, TROPHONIUS et AGAMÈDE), 369.--Dans l’impossibilité où ils sont de discerner en quoi consiste le souverain bien, il semble que ce qui en est le plus approchant soit ce que les Pyrrhoniens considèrent comme tel: l’ataraxie, c’est-à-dire le calme absolu de l’esprit ne décidant jamais sur rien (PYTHAGORE, ARISTOTE, ARCHÉSILAS), 371.--En prenant la raison pour guide, la confusion, nos embarras sont les mêmes, car tout change autour de nous, et les lois plus encore que toute autre chose; souvent ce qui est légitime ici est criminel ailleurs, 373.--On n’est même pas d’accord sur ce qu’on appelle les lois naturelles; elles sont aussi inconstantes que les autres; pas une n’est observée par toutes les nations (PROTAGORAS, ARISTON, THRASYMAQUE), 375.--Que de choses, sur lesquelles l’accord devrait exister, voyons-nous acceptées par les uns, proscrites par les autres, en raison du point de vue différent auquel chacun se place (PEUPLADES chez lesquelles les enfants mangent leurs pères et mères défunts, LYCURGUE, PLATON, ARISTIPPE et DENYS LE TYRAN, ARISTIPPE et DIOGÈNE, SOLON pleurant son fils, SOCRATE pleuré par sa femme), 377.--Les plaidoyers des avocats et en maintes occasions les embarras des juges, prouvent combien les lois prêtent à interprétation; les idées sur la morale n’ont pas plus de fixité (ARCÉSILAS, DICÉARQUE), 379.--Les lois et les mœurs tiennent surtout leur autorité de ce qu’elles existent. Si on remontait à leur origine, on constaterait parfois combien sont discutables les principes qu’elles consacrent; aussi les philosophes qui se piquaient le plus de ne rien accepter sans examen, ne se faisaient-ils nullement scrupule de ne pas les observer et de ne tenir aucun compte des bienséances (CHRYSIPPE, MÉTROCLÈS et CRATÈS, DIOGÈNE, HIPPARCHIA), 381.--Des philosophes ont avancé que, dans un même sujet, subsistent les apparences les plus contraires; ce qu’il y a de certain, c’est que les termes les plus clairs peuvent toujours être interprétés différemment et que bien des écrits obscurs ont, grâce à cela, trouvé des interprétations qui les ont mis en honneur (HÉRACLITE, PROTAGORAS), 383.--Homère n’a-t-il pas été présenté comme ayant traité en maître les questions de tous genres? Et Platon n’est-il pas constamment invoqué comme s’étant prononcé en toutes choses, dans le sens de celui qui le cite, etc.? 387.--Quoique les notions qui nous viennent des sens puissent, comme on l’a dit, être erronées, les sens sont pourtant la source de toutes nos connaissances (CHRYSIPPE, CARNÉADE), 389.--Si nous ne pouvons tout expliquer, peut-être est-ce parce que certains sens existent dans la nature et que l’homme s’en trouve dépourvu, ce qu’il lui est impossible de constater, 391.--C’est par les sens que, malgré les erreurs en lesquelles ils nous induisent, toute science s’acquiert; chacun d’eux y contribue et aucun ne peut suppléer à un autre (ÉPICURE, TIMAGORAS), 395.--L’expérience révèle les erreurs et les incertitudes dont est entaché le témoignage des sens qui, bien souvent, en imposent à la raison (PHILOXÈNE, NARCISSE, PYGMALION, DÉMOCRITE, THÉOPHRASTE, le JOUEUR DE FLÛTE de Gracchus), 399.--Par contre, les passions de l’âme ont également action sur les opérations des sens et concourent à les altérer, 403.--C’est avec raison que la vie de l’homme a été comparée à un songe; que nous dormions ou que nous soyons éveillés, notre état d’âme varie peu, 405.--En général, les sens des animaux sont plus parfaits que ceux de l’homme; des différences sensibles se peuvent aisément constater entre eux, 405.--Même chez l’homme, nombreuses sont les circonstances qui modifient les témoignages des sens, et leur enlèvent tout degré de certitude, d’autant que souvent les indications données par l’un sont contradictoires avec celles fournies par un autre, 409.--En somme, on ne peut rien juger définitivement des choses d’après les apparences que nous en donnent les sens, 413.--En outre, rien chez l’homme n’est à l’état stable; constamment en transformation, il est insaisissable (PLATON, PARMÉNIDE, PYTHAGORE, HÉRACLITE,
+ÉPICHARME, PLUTARQUE), 415.--D’où nous arrivons à conclure qu’il n’y a rien de réel, rien de certain, rien qui n’existe que Dieu; que l’homme n’est rien, ne peut rien par lui-même; et que, seule, la foi chrétienne lui permet de s’élever au-dessus de sa misérable condition (PLUTARQUE, SÉNÈQUE), 417.
 
 CHAPITRE XIII.
 
@@ -1535,7 +1551,8 @@ CHAPITRE XV.
 
 CHAPITRE XVI.
 
-=De la gloire=, =II=, 441.--En tout, il y a lieu de distinguer le nom et la chose, 442.--A Dieu seul appartient gloire et honneur; l’homme manque de tant d’autres choses qui lui sont autrement nécessaires, qu’il est bien puéril à lui de rechercher celles-là, 441.--Plusieurs philosophes ont prêché le mépris de la gloire laquelle, chez l’homme, est cause de si grands dommages; elle n’est à rechercher que lorsque d’autres avantages plus réels l’accompagnent (CHRYSIPPE, DIOGÈNE, les SIRÈNES et ULYSSE), 443.--Et cependant l’homme est tellement complexe que bien que ce mépris fût un des dogmes fondamentaux de sa doctrine, Épicure lui-même, à son heure dernière, n’a pas été sans se préoccuper du soin de sa réputation, 445.--Selon d’autres philosophes la gloire est désirable pour elle-même; le plus généralement on admet qu’il ne faut ni la rechercher, ni la fuir (CARNÉADE, ARISTOTE), 447.--Erreur de ceux qui ont cru que la vertu n’est désirable que pour la gloire qui l’accompagne (CICÉRON), 447.--S’il en était ainsi, il ne faudrait jamais faire de belles actions que lorsqu’on est remarqué (SEXTUS PEDUCEUS, SEXTILIUS RUFUS, M. CRASSUS et Q. HORTENSIUS), 447.--La vertu serait chose bien frivole, si elle tirait sa recommandation de la gloire, 449.--Quant à Montaigne, toute la gloire qu’il désire, c’est de passer une vie tranquille, telle qu’il la conçoit, 449.--C’est le hasard qui donne la gloire: que de belles actions demeurent inconnues (CÉSAR, ALEXANDRE), 449.--La vertu est à rechercher pour elle-même, indépendamment de l’approbation des hommes, 451.--Le jugement des foules est méprisable; le sage ne doit pas attacher de prix à l’opinion des fous (DÉMÉTRIUS, CICÉRON), 453.--Quand on ne suivrait pas le droit chemin uniquement parce qu’il est droit, il faudrait encore le suivre pour son propre avantage, les choses honnêtes étant ordinairement celles qui profitent le plus (PAUL ÉMILE, FABIUS), 453.--On fait trop cas de la louange et de la réputation, d’ailleurs on n’est jamais jugé que sur des apparences; aussi notre juge le plus sûr, c’est nous-mêmes, 455.--Certains vont jusqu’à vouloir que leurs noms soient connus à tout prix, même par des crimes (ÉROSTRATE, MANLIUS CAPITOLINUS), 457.--Qu’est-ce pourtant que la gloire attachée à un nom? n’est-il pas des noms communs à plusieurs familles, témoin celui de MONTAIGNE? 457.--Peu d’hommes, sur un très grand nombre, jouissent de la gloire à laquelle ils pourraient prétendre (les GRECS, les ROMAINS, les LACÉDÉMONIENS), 459.--Les écrits qui relatent leurs actions, le souvenir qui s’en conserve sont eux-mêmes de bien courte durée, 459.--A quel degré ne faut-il pas atteindre pour que notre mémoire se perpétue! dans de telles conditions, et la vertu portant elle-même sa récompense, est-ce la peine de sacrifier à la gloire? 461.--On peut cependant arguer en sa faveur qu’elle est un stimulant pour les hommes; qu’elle les porte quelquefois à la vertu, parce que redoutant le blâme de la postérité, ils recherchent son estime (TRAJAN, NÉRON, PLATON), 461.--Un semblable mobile équivaut à avoir recours à la fausse monnaie quand la bonne ne suffit pas; cela a été le cas de tous les législateurs (NUMA, SERTORIUS, ZOROASTRE, TRISMÉGISTE, ZAMOLXIS, CHARONDAS, MINOS, LYCURGUE, DRACON et SOLON, MOÏSE, la religion des BÉDOUINS), 463.--Quant aux femmes, elles ont tort d’appeler honneur ce qui est leur devoir; celles qui ne sont retenues que par la crainte de perdre leur honneur, sont bien près de céder, 463.
+=De la gloire=, =II=, 441.--En tout, il y a lieu de distinguer le nom et la chose, 442.--A Dieu seul appartient gloire et honneur; l’homme manque de tant d’autres choses qui lui sont autrement nécessaires, qu’il est bien puéril à lui de rechercher celles-là, 441.--Plusieurs philosophes ont prêché le mépris de la gloire laquelle, chez l’homme, est cause de si grands dommages; elle n’est à rechercher que lorsque d’autres avantages plus réels l’accompagnent (CHRYSIPPE, DIOGÈNE, les SIRÈNES et ULYSSE), 443.--Et cependant l’homme est tellement complexe que bien que ce mépris fût un des dogmes fondamentaux de sa doctrine, Épicure lui-même, à son heure dernière, n’a pas été sans se préoccuper du soin de sa réputation, 445.--Selon d’autres philosophes la gloire est désirable pour elle-même; le plus généralement on admet qu’il ne faut ni la rechercher, ni la fuir (CARNÉADE, ARISTOTE), 447.--Erreur de ceux qui ont cru que la vertu n’est désirable que pour la gloire qui l’accompagne (CICÉRON), 447.--S’il en était ainsi, il ne faudrait jamais faire de belles actions que lorsqu’on est remarqué (SEXTUS PEDUCEUS, SEXTILIUS RUFUS, M. CRASSUS et Q. HORTENSIUS), 447.--La vertu serait chose bien frivole, si elle tirait sa recommandation de la gloire, 449.--Quant à Montaigne, toute la gloire qu’il désire, c’est de passer une vie tranquille, telle qu’il la conçoit, 449.--C’est le hasard qui donne la gloire: que de belles actions demeurent inconnues (CÉSAR, ALEXANDRE), 449.--La vertu est à rechercher pour elle-même, indépendamment de l’approbation des hommes, 451.--Le jugement des foules est méprisable; le sage ne doit pas attacher de prix à l’opinion des fous (DÉMÉTRIUS, CICÉRON), 453.--Quand on ne suivrait pas le droit chemin uniquement parce qu’il est droit, il faudrait encore le suivre pour son propre avantage, les choses honnêtes étant ordinairement celles qui profitent le plus (PAUL ÉMILE, FABIUS), 453.--On fait trop cas de la louange et de la réputation, d’ailleurs on n’est jamais jugé que sur des apparences; aussi notre juge le plus sûr, c’est nous-mêmes, 455.--Certains vont jusqu’à vouloir que leurs noms soient connus à tout prix, même par des crimes (ÉROSTRATE, MANLIUS CAPITOLINUS), 457.--Qu’est-ce pourtant que la gloire attachée à un nom? n’est-il pas des noms communs à plusieurs familles, témoin celui de MONTAIGNE? 457.--Peu d’hommes, sur un très grand nombre, jouissent de la gloire à laquelle ils pourraient prétendre (les GRECS, les ROMAINS, les LACÉDÉMONIENS), 459.--Les écrits qui relatent leurs actions, le souvenir qui s’en conserve sont eux-mêmes de bien courte durée, 459.--A quel degré ne faut-il pas atteindre pour que notre mémoire se perpétue! dans de telles conditions, et la vertu portant elle-même sa récompense, est-ce la peine de sacrifier à la gloire? 461.--On peut cependant arguer en sa faveur qu’elle est un stimulant pour les hommes; qu’elle les porte quelquefois à la vertu, parce que redoutant le blâme de la postérité, ils recherchent son estime (TRAJAN, NÉRON, PLATON), 461.--Un semblable mobile équivaut à avoir recours à la fausse monnaie quand la bonne ne suffit pas; cela a été le cas de tous les législateurs (NUMA, SERTORIUS, ZOROASTRE, TRISMÉGISTE, ZAMOLXIS, CHARONDAS,
+MINOS, LYCURGUE, DRACON et SOLON, MOÏSE, la religion des BÉDOUINS), 463.--Quant aux femmes, elles ont tort d’appeler honneur ce qui est leur devoir; celles qui ne sont retenues que par la crainte de perdre leur honneur, sont bien près de céder, 463.
 
 CHAPITRE XVII.
 
@@ -1547,7 +1564,8 @@ CHAPITRE XVIII.
 
 CHAPITRE XIX.
 
-=De la liberté de conscience=, =II=, 529.--Le zèle religieux est souvent excessif et conséquemment injuste, 529.--C’est à ce zèle outré des premiers chrétiens qu’il faut attribuer la perte d’un grand nombre d’ouvrages de l’antiquité (l’empereur TACITE et CORNELIUS TACITE), 531.--Leur intérêt les a aussi portés à louer de très mauvais empereurs favorables au christianisme, et à en calomnier de bons qui lui étaient contraires; du nombre de ces derniers est JULIEN, surnommé l’Apostat, qui était un homme de premier ordre; sa continence, sa justice (ALEXANDRE, SCIPION), 531.--Appréciation portée sur lui par deux historiens chrétiens ses contemporains, AMMIEN MARCELLIN et EUTROPE, 533.--Sa sobriété, son application au travail, son habileté dans l’art militaire (ALEXANDRE LE GRAND), 533.--Sa mort a quelque similitude avec celle d’Épaminondas, 535.--On l’a surnommé l’Apostat; c’est un surnom qu’il ne mérite pas, n’ayant vraisemblablement jamais été chrétien par le cœur. Il était excessivement superstitieux; l’exclamation qu’on lui prête, lorsqu’il se sentit frappé à mort, ne semble pas avoir été dite (MARCUS BRUTUS), 535.--Il voulait rétablir le paganisme et détruire les chrétiens en entretenant leurs divisions par une tolérance générale, 525.--Nos rois, probablement par impuissance, suivent le même système à l’égard des catholiques et des protestants, 537.
+=De la liberté de conscience=, =II=, 529.--Le zèle religieux est souvent excessif et conséquemment injuste, 529.--C’est à ce zèle outré des premiers chrétiens qu’il faut attribuer la perte d’un grand nombre d’ouvrages de l’antiquité (l’empereur TACITE et CORNELIUS TACITE), 531.--Leur intérêt les a aussi portés à louer de très mauvais empereurs favorables au christianisme, et à en calomnier de bons qui lui étaient contraires; du nombre de ces derniers est JULIEN, surnommé l’Apostat, qui était un homme de premier ordre; sa continence, sa justice
+(ALEXANDRE, SCIPION), 531.--Appréciation portée sur lui par deux historiens chrétiens ses contemporains, AMMIEN MARCELLIN et EUTROPE, 533.--Sa sobriété, son application au travail, son habileté dans l’art militaire (ALEXANDRE LE GRAND), 533.--Sa mort a quelque similitude avec celle d’Épaminondas, 535.--On l’a surnommé l’Apostat; c’est un surnom qu’il ne mérite pas, n’ayant vraisemblablement jamais été chrétien par le cœur. Il était excessivement superstitieux; l’exclamation qu’on lui prête, lorsqu’il se sentit frappé à mort, ne semble pas avoir été dite (MARCUS BRUTUS), 535.--Il voulait rétablir le paganisme et détruire les chrétiens en entretenant leurs divisions par une tolérance générale, 525.--Nos rois, probablement par impuissance, suivent le même système à l’égard des catholiques et des protestants, 537.
 
 CHAPITRE XX.
 
@@ -1590,7 +1608,8 @@ CHAPITRE XXVIII.
 
 CHAPITRE XXIX.
 
-=De la vertu=, =II=, 591.--Par le mot vertu, il faut entendre ici la force d’âme. Ce n’est pas en des élans impétueux mais passagers que consiste ce genre de vertu; elle demande de la persévérance, un caractère solide et constant, et se rencontre rarement, 591.--Bien qu’il la possédât à un haut degré, PYRRHON essaya vainement de toujours mettre sa vie en conformité avec sa doctrine; c’est que ce n’est pas tout de témoigner de la fermeté d’âme dans une circonstance donnée, le difficile est de se montrer tel dans toutes ses actions, 591.--Traits de courage amenés par une soudaine résolution (un PAYSAN et un GENTILHOMME du pays de Montaigne, une FEMME de Bergerac), 593.--Autres exemples, ceux-là suite de déterminations, de projets arrêtés longtemps à l’avance; ces actions fortes et courageuses longuement préméditées sont, en général, le fruit de préjugés absurdes ou de fausses doctrines (les FEMMES HINDOUES, les GYMNOSOPHISTES, CALANUS), 595.--Le dogme de la fatalité, souvent mis en avant mais facile à réfuter, est fréquemment exploité pour surexciter les esprits; c’est lui qui inspire tant d’audace aux TURCS (les BÉDOUINS, deux MOINES de Florence, un JEUNE TURC, HENRY DE NAVARRE), 597.--Quant aux assassins, la plupart du temps ce sont les passions religieuses ou politiques qui arment leur bras (les assassins du PRINCE D’ORANGE et du DUC DE GUISE, la secte des ASSASSINS), 601.
+=De la vertu=, =II=, 591.--Par le mot vertu, il faut entendre ici la force d’âme. Ce n’est pas en des élans impétueux mais passagers que consiste ce genre de vertu; elle demande de la persévérance, un caractère solide et constant, et se rencontre rarement, 591.--Bien qu’il la possédât à un haut degré, PYRRHON essaya vainement de toujours mettre sa vie en conformité avec sa doctrine; c’est que ce n’est pas tout de témoigner de la fermeté d’âme dans une circonstance donnée, le difficile est de se montrer tel dans toutes ses actions, 591.--Traits de courage amenés par une soudaine résolution (un PAYSAN et un
+GENTILHOMME du pays de Montaigne, une FEMME de Bergerac), 593.--Autres exemples, ceux-là suite de déterminations, de projets arrêtés longtemps à l’avance; ces actions fortes et courageuses longuement préméditées sont, en général, le fruit de préjugés absurdes ou de fausses doctrines (les FEMMES HINDOUES, les GYMNOSOPHISTES, CALANUS), 595.--Le dogme de la fatalité, souvent mis en avant mais facile à réfuter, est fréquemment exploité pour surexciter les esprits; c’est lui qui inspire tant d’audace aux TURCS (les BÉDOUINS, deux MOINES de Florence, un JEUNE TURC, HENRY DE NAVARRE), 597.--Quant aux assassins, la plupart du temps ce sont les passions religieuses ou politiques qui arment leur bras (les assassins du PRINCE D’ORANGE et du DUC DE GUISE, la secte des ASSASSINS), 601.
 
 CHAPITRE XXX.
 
@@ -3573,7 +3592,8 @@ Thales.--22 à 35, B, Il est temps... office.
 
 =430.=--=Ch. XXXIX= (XL dans les éd. ant.).--=432=, 11 à 12, C, et me feroit... creance.--22 à 27, B, I’ay veu... qualitez.--27 à 38, C, Les compagnons... _sciat_.--=434=, 10 à 14, C, Vn Roy... ceux-là.--16 à 35, B, Ie sçais... _concinnitas_.--=436=, 26 à 27, C, Sur ce subiect... chose.--28 à =438=, 1, B, Et eusse... succedé.--1 à 21, C, I’ay naturellement... conception.--15 à 19.--21 à 26, B, A bienuienner... lasches.--26 à =440=, 19, Ce sont grands... imprimer.
 
-=440.=--=Ch. XL= (XLI dans les éd. ant.).--=442=, 22 à 29, C, Celui-là... _daret!_--26 à 29, B, Or, laissons... leur mort.--30.--=444=, 21.--=446=, 1 à 9, C, Au royaume... maistre.--18 à =448=, 36, B, Toute opinion... _concurrerunt_.--36 à 40, C, I’ay veu... ardente.
+=440.=--=Ch. XL= (XLI dans les éd. ant.).--=442=, 22 à 29,
+C, Celui-là... _daret!_--26 à 29, B, Or, laissons... leur mort.--30.--=444=, 21.--=446=, 1 à 9, C, Au royaume... maistre.--18 à =448=, 36, B, Toute opinion... _concurrerunt_.--36 à 40, C, I’ay veu... ardente.
 
 =450=, 20, B, si nous en deuenons... lasches.--28, B, Aristippus, Hieronymus et.--29.--=452=, 20.--22 à 35, B, Toutesfois... la douleur.--=454=, 6.--16 à 17, B, _Non enim... beati._--25, _si grauis... leuis._--27 à 30, B, Si tu ne la... _exeamus_.--35.--33 à =456=, 25, B, de ne nous... desclouë.--30 à 31, B, Comme le... l’âme.--33.--=458=, 7 à 11, B, Outre tant... iumeaux.--12 à 14.--20 à 25, B, Et Cicero... _mollissimus._--41 à =460=, 2, B, _Quis... contraxit?_
 
@@ -3591,7 +3611,8 @@ Thales.--22 à 35, B, Il est temps... office.
 
 =520=, 10 à 17, C, _grauissimi_... malheur.--11, B, _grauissimi... necessitatis._--13 à 17, B, Voyla pourquoi... malheur.--27 à 29, B, Raison... choses.--34 à 39, C, Antiochus... soyent.--=524=, 1 à 5, B, Alexandre... impérial.--25 à 31, B, En cette... à trait.--=528=, 23.--24 à 26, B, Nous raisonnons... hazard.--=Ch. XLVIII.=
 
-=530=, 9 à 34, B, Les Numides... commande.--35.--=532=, 14, B, Platon... santé.--17.--23, B, institution... Cyrus.--28 à 35, B, et pour l’aduantage... empire.--=534=, 2, B, la plus part du temps.--5, B, quoy qu’en... Xenophon.--12 à 15, C, _cædebant... decernit._--14 à 15, B, Leurs battailles... routes.--23 à 27, C, On assene... _gladiis_.--32 à =536=, 31, B, Celle dequoy... inuentions.--32.--33.--=538=, 4.--9, C, et bardelles.--11 à 19, C, Ce que i’ay... _currentium_.--17 à 19, B, _Et Numidæ... currentium._--24 à =544=, 9, C, Le Courtisan... son assiette.--=538=, 24 à 36, B, Le Courtisan... exercice.
+=530=, 9 à 34, B, Les Numides... commande.--35.--=532=, 14, B,
+Platon... santé.--17.--23, B, institution... Cyrus.--28 à 35, B, et pour l’aduantage... empire.--=534=, 2, B, la plus part du temps.--5, B, quoy qu’en... Xenophon.--12 à 15, C, _cædebant... decernit._--14 à 15, B, Leurs battailles... routes.--23 à 27, C, On assene... _gladiis_.--32 à =536=, 31, B, Celle dequoy... inuentions.--32.--33.--=538=, 4.--9, C, et bardelles.--11 à 19, C, Ce que i’ay... _currentium_.--17 à 19, B, _Et Numidæ... currentium._--24 à =544=, 9, C, Le Courtisan... son assiette.--=538=, 24 à 36, B, Le Courtisan... exercice.
 
 =540=, 4 à 9, B, Pour verifier... salent.--21 à 35, B, Quelcun de... _transcurrerunt_.--=542=, 7 à 17, B, Bajazet... Herodote.--24 à 36, B, Ie n’estime... viuoit.--=544=, 8 à 9, B, pour montrer... son assiette.--=Ch. XLIX.=--14.--=546=, 6 à 8, B, Il n’y a... insensiblement.--30.--=548=, 2, C, comme font les Venitiens.--4 à 8, B, Et touchoyent... l’autre?--29, B, comme i’en ay veu.
 
@@ -3600,9 +3621,11 @@ L.=--15.--15 à 17, B, Car ie ne... faire veoir.--17 à =554=, 1.--5 à =556=, 1
 
 =560=, 9 à 15, B, contre l’opinion... dit-il.--15, B, à Rome.--24, B, bonne institution et.--=562=, 1 à 2, C, _Nec minimo... secetur._--20 à 23, C, Oyez dire... chambriere.--27.--27.--=564.=--=Ch. LII.=--23 à 25, C, Il ne fut... Romains.--=Ch. LIII.=--=566=, 11 à 13, C, _Dum abest... tenet._--20 à 28, C, _Nam cum... venirent._--35.--=Ch. LIIII.=--=568=, 14, B, merueilleux.--23 à 25, C, Les daiz... tauernes.--30 à 37, B, Le saubriquet... à plat.
 
-=570=, 5 à 6, B, Le desir... volupté.--21 à =572=, 22, C, Il se peut... prix.--=570=, 21 à 24, B, il y a ignorance... premiere.--25.--26, B, simplement.--=572=, 8 à 22, B, Les païsants... prix.--29.--29.--31.--=574.=-=-Ch. LV.=--10.--19 à =576=, 30, C, I’ayme... sa boue.--=574=, 25 à 30, B, les senteurs... parfumees.--=576=, 7 à 10, B, On lit de... plus mal.--16 à 27, B, Ie voudrois... soudain.--=578.=--=Ch. LVI.=--1 à 13, C, Ie propose... comme icy.--6 à 10, B, tenant pour... suis nay.--20.--21, B, sinon... tousiours.--22 à 24, B, C’est l’vnique... cette là.
+=570=, 5 à 6, B, Le desir... volupté.--21 à =572=, 22, C,
+Il se peut... prix.--=570=, 21 à 24, B, il y a ignorance... premiere.--25.--26, B, simplement.--=572=, 8 à 22, B, Les païsants... prix.--29.--29.--31.--=574.=-=-Ch. LV.=--10.--19 à =576=, 30, C, I’ayme... sa boue.--=574=, 25 à 30, B, les senteurs... parfumees.--=576=, 7 à 10, B, On lit de... plus mal.--16 à 27, B, Ie voudrois... soudain.--=578.=--=Ch. LVI.=--1 à 13, C, Ie propose... comme icy.--6 à 10, B, tenant pour... suis nay.--20.--21, B, sinon... tousiours.--22 à 24, B, C’est l’vnique... cette là.
 
-=580=, 5, B, et peut... ayder.--7 à 9, B, comme il... pouuoir.--9.--10 à 15, B, Platon... constance.--26 à 32, C, _Si nocturnus..._ malice.--28 à 32, B, Et l’assiette... malice.--34 à =584=, 6, C, Et me desplaist... part.--=582=, 2.--7 à =584=, 6, B, Quelle prodigieuse... part.--7.--15 à =590=, 11, C, Ny n’est... taire.--=584=, 15.--17, B, C’estoyent... esbats.--23 à 33, B, Ce n’est pas... temerité.--33.--=586=, 10 à =588=, 17, B, L’vn de noz... le nom.--36, B, _verbis indisciplinatis._--38.--38 à =590=, 5, B, Ie propose... non instruisants.
+=580=, 5, B, et peut... ayder.--7 à 9, B, comme il... pouuoir.--9.--10 à 15, B, Platon... constance.--26 à 32, C, _Si nocturnus..._ malice.--28 à 32, B, Et l’assiette... malice.--34 à =584=, 6,
+C, Et me desplaist... part.--=582=, 2.--7 à =584=, 6, B, Quelle prodigieuse... part.--7.--15 à =590=, 11, C, Ny n’est... taire.--=584=, 15.--17, B, C’estoyent... esbats.--23 à 33, B, Ce n’est pas... temerité.--33.--=586=, 10 à =588=, 17, B, L’vn de noz... le nom.--36, B, _verbis indisciplinatis._--38.--38 à =590=, 5, B, Ie propose... non instruisants.
 
 =590=, 11.--22.--25.--36, B, et le conuions à l’iniustice.--26, C, _Quæ, nisi... diuis._--33 à 38, C, Au pied... _ipse_.--33 à 35, B, Au pied... auarice.--=592=, 11.--18 à 19, C, _Tacito... concipimus._--20.--31 à 35, B, Les Dieux... prudence.--36, B, comme d’vn iargon, et.--39, C, ou de nostre contenance.--=594=, 2.--11 à 16, C, Ny les... _mica_.--11 à 12, B, Ny les... meschant.--=Ch.
 LVII.=--24.--=598=, 3 à 5, C, Si l’espine... Daulphiné.--9 à 14, B, Ouy, en... d’eux-mesmes.--21 à 28, C, _Vbi iam..._ dangereux.--29.
@@ -3675,15 +3698,20 @@ Pline.--23 à 26, B, Tout ainsi... boule.--31 à 35, B, _A multis..._ aërées.-
 
 =220=, 22, B, par les Espagnols.--=222=, 14 à 24, B, O cuider... sagesse.--34 à =224=, 1, C, Si elle... Ciceron.--=222=, 36 à =224=, 1, B, _Melius..._ Ciceron.--3 à 7, C, Nous disons... sienne.--8 à 22, B, et le fait... _omnia_.--=226=, 11.--21 à 29, B, C’est... descouure.--31 à 37, B, Nous sçauons... _vitæ_.--39 à =228=, 3, B, Et pendant... _diffidens_.--14, B, de sagesse.--21.--37 à 40, B, de qui... Xenophanes.
 
-=230=, 16 à 21, B, Zenon... science.--=232=, 10 à =234=, 20, C, Pourquoy... croyent.--=232=, 20 à 21, B, _ad quamcumque... adhærescunt._--24 à 26, B, _Hoc..._ autres.--30 à 33, B, Qu’iray-ie... ignorons.--=234=, 1 à 7, B, S’il est... professeur.--23 à 24, B, Rien... faux.--27, B, et suspension.--=236=, B, _non enim... voluit._--7.--14, B, en regle et droicture.--17 à =238=, 2, B, Si n’est-il... humaines.--11 à 14, C, C’est vne... valons.--12 à 13, C, _Dominus... sunt._--24 à 37, B, _quam docti... requiratis._
+=230=, 16 à 21, B, Zenon... science.--=232=, 10 à =234=, 20,
+C, Pourquoy... croyent.--=232=, 20 à 21, B, _ad quamcumque... adhærescunt._--24 à 26, B, _Hoc..._ autres.--30 à 33, B, Qu’iray-ie... ignorons.--=234=, 1 à 7, B, S’il est... professeur.--23 à 24,
+B, Rien... faux.--27, B, et suspension.--=236=, B, _non enim... voluit._--7.--14, B, en regle et droicture.--17 à =238=, 2, B, Si n’est-il... humaines.--11 à 14, C, C’est vne... valons.--12 à 13, C, _Dominus... sunt._--24 à 37, B, _quam docti... requiratis._
 
-=240=, 4 à 5, B, Et pourtant... escrits.--8.--10 à 32, C, Oyez la... disciplines.--10 à 18, B, Oyez la... _nota_.--19.--22 à 23, B, Clytomachus... estoit.--31 à 37, B, Cicero... disciplines.--=242=, 4 à 9, B, De quelque... _profuerunt_.--10.--9 à 31, B, Le conducteur... d’autruy.--32 à 36, C, comme... autres.--38.--38 à =244=, 20, B, Et les reconciliateurs... matiere.--25 à 30, C, semblable... _prouidentiæ_.--26.--29 à 30, B, reuenant... _prouidentiæ_.--35.--35, B, et trouuent... sçauoir.--=246=, 3.--7 à 8, B, Et volontiers... supposé.--15 à 35, C, _Satius..._ apres.--15 à 20, B, _Satius..._ salutaire.--31.--=248=, 2.--7 à 9, B, pourueu... _vi_.--15.--19 à 39, B, Platon... compte.
+=240=, 4 à 5, B, Et pourtant... escrits.--8.--10 à 32, C, Oyez la... disciplines.--10 à 18, B, Oyez la... _nota_.--19.--22 à 23, B,
+Clytomachus... estoit.--31 à 37, B, Cicero... disciplines.--=242=, 4 à 9, B, De quelque... _profuerunt_.--10.--9 à 31, B, Le conducteur... d’autruy.--32 à 36, C, comme... autres.--38.--38 à =244=, 20,
+B, Et les reconciliateurs... matiere.--25 à 30, C, semblable... _prouidentiæ_.--26.--29 à 30, B, reuenant... _prouidentiæ_.--35.--35, B, et trouuent... sçauoir.--=246=, 3.--7 à 8, B, Et volontiers... supposé.--15 à 35, C, _Satius..._ apres.--15 à 20, B, _Satius..._ salutaire.--31.--=248=, 2.--7 à 9, B, pourueu... _vi_.--15.--19 à 39, B, Platon... compte.
 
 =250=, 5 à 7, B, _Non tam... voluisse._--22, B, soubs quelque nom.--24 à 34, B, _Iupiter..._ songes.--36.--39 à =252=, 20, B, Pythagoras... effect.--21.--42 à =256=, 30, B, Thales... inconsiderée.--32.--=258=, B, nos morts et sepultures.--7 à 12, C, _Quæ procul... iracundias._--9 à 12, B, _Formæ... iracundias._--13 à 15, B, non-seulement... misere.--16 à 25, C, _Quid..._ veneration.--19 à 25, B, Les Ægyptiens... veneration.
 
 =260=, 2 à 4, B, Si sont... mondaines.--17.--30, B, Tout... mortel.--27 à 28, B, et parfaitement... experience.--35 à 36, C, _Hector... equo._--40 à 41, C, _Quod... migrant._--=262=, 4 à 8.--25 à 26, C, _Scilicet... toto._--31 à 32, C, _Inter... omnes._--45 à =264=, 1, B, s’il... mortelle.--13 à 20, C, C’est... cognoissance.--29 à 34, B, Comme... d’or.--33 à =266=, 20, C, _Sulmone..._ contente.--1 à 17, B, Les Getes... _malorum_.--25.--26 à 37, C, et de vouloir... _occidissent_.--33 à 35.--36 à 37, B, _Quæ fuit... Occidissent._--38 à =268=, 12, C, qui ne... prophete.--=266=, 39 à =268=, 3, B, et ne... peine.--7 à 12, B, Et elle... prophete.--13 à 14, B, en la... l’embonpoinct.--15 à 25, B, _Tantus... intulit._--34 à =270=, 2, B, _Infirmum..._ cela.
 
-=270=, 32.--38 à 39, C, _Terramque... innumerali._--=272=, 4 à 5, C, _Cum... crescat._--10 à 12, C, _Quare... æther._--14 à 19, B, que Platon... createur.--22 à 23, B, Epicurus... dissemblables.--27 à 29, B, Et au... Ceres.--31 à 42, C, Et y a... est ainsi.--39 à 41, des nations... noire.--=274=, 6 à 8, B, Cela... ignorance.--14.--15 à 18, B, la neige... Ou si.--23 à =276=, 3, C, Et non... vaine.--=274=, 26 à 27, B, la mort... moment.--32 à =276=, B, Protagoras... vaine.--3.--16 à 22, C, Prenons... embourbez.--27, B, assurent que.--35 à 36, C, Cette fantasie... balance.--=278=, 6.--32 à 36 B, _Mirum..._ similitude.--40.--41 à =280=, 26, C, Et est... corps.
+=270=, 32.--38 à 39, C, _Terramque... innumerali._--=272=, 4 à 5, C, _Cum... crescat._--10 à 12, C, _Quare... æther._--14 à 19, B, que Platon... createur.--22 à 23, B, Epicurus... dissemblables.--27 à 29, B, Et au... Ceres.--31 à 42, C, Et y a... est ainsi.--39 à 41, des nations... noire.--=274=, 6 à 8, B, Cela... ignorance.--14.--15 à 18, B, la neige... Ou si.--23 à =276=, 3, C, Et non... vaine.--=274=, 26 à 27, B, la mort... moment.--32 à =276=, B, Protagoras... vaine.--3.--16 à 22, C, Prenons... embourbez.--27, B, assurent que.--35 à 36,
+C, Cette fantasie... balance.--=278=, 6.--32 à 36 B, _Mirum..._ similitude.--40.--41 à =280=, 26, C, Et est... corps.
 
 =280=, 1 à 26, B, _Magna..._ corps.--28 à =292=, 14, C, Voyez... familieres.--=280=, 40 à =282=, 2, B, _Quasi..._ faict.--8, B, quand... trouue.--9 à 13, B, L’homme... faire.--20 à 37, B, Nous sommes... bonté.--39 à =284=, 6, Les biens... compagnons.--14 à 15, B, _Profecto... camparant._--27 à =286=, 11, B, Varro... langue.--13 à 14, A, (le lyon... espece).--19 à 25, B, D’où... _humana_.--38 à 39, B, _Tam... natura._--=288=, 12 à 13, B, pour nous... des leurs.--18 à 22, B, Les Cauniens... territoire.--24, B, qui la peste.--24 à 25, B, qui vne sorte... _Deos_.--27 à 28, B, à chasque... Dieu--31 à 36, B, _O sancte... venerandus._--37 à 39, B, qui loge... _auo_.--42 à =290=, 8, B, Trois à... mauuais.
 
@@ -3710,14 +3738,17 @@ Platon.--35, B, et fanatiques folies.--34 à =294=, 10, B, Ie suis... poetique.-
 
 =390=, 8, C, _Via... mentis._--13, B, Et selon... sentiment.--=392=, 2 à 4, C, _An poterunt... reuincent._--20, B, laquelle... consequences.--=394=, 14 à 21, B, Qui apprend... tasté.--=396=, 10, C, _Quicquid... videtur._--15, C, _Nec tamen... noli._--21 à 24, B, Timagoras... l’instrument.--38 à 47, B, Ce conseil... l’impudence.--42 à =398=, 4, C, Au cas... science.--10 à 16, C, _Extantésque... raptim._--31 à 41, C, Quant à... bouche.--42 à =400=, 9, B, Et Zenon... à moy.
 
-=400.=--=402=, 15, B, _Vt despici... possit._--20 à 22, C, Que Theophrastus... changer.--25 à 27, B, _Fit etiam... timore._--42 à =404=, 1, B, Ils mentent... à l’enuy.--5, C, _Multimodis... vigere._--18 à 31, C, Ceux qui... dormir?--25 à 31, B, Nous veillons... dormir?--=406=, 18 à 21, C, Quelque... qualité?--23, _Lurida...
+=400.=--=402=, 15, B, _Vt despici... possit._--20 à 22, C, Que
+Theophrastus... changer.--25 à 27, B, _Fit etiam... timore._--42 à =404=, 1, B, Ils mentent... à l’enuy.--5, C, _Multimodis... vigere._--18 à 31, C, Ceux qui... dormir?--25 à 31, B, Nous veillons... dormir?--=406=, 18 à 21, C, Quelque... qualité?--23, _Lurida...
 Arquati._--41 à =408=, 1, C, si nous... _bina_.--10 à 15, _Et vulgo... colore._--28.
 
 =410=, 2 à 9, C, Ces personnes... desdaignables?--14, C, _Vt cibus... ex se._--24.--28 à 32, B, Pourquoy... friandise.--34.--=414=, 16 à 22, B, Estimant... grand cas.--26 à 39, C, Epicharmus... autres.--=416=, 2 à 5, C, _Mutat... cogit._--=418=, 23.--25, B, Extraordinairement.--28, B, C’est à... metamorphose.
 
 =420.=--=Ch. XIII.=--17 à 25, C, _Prouehimur..._ auec nous.--27, B, _Tot circa... deos._--29 à 35, B, Comment... qu’vn.--=422=, 11 à 18, C, Et cette... actions.--18.--18, B, _Non tanta... fulgor._--25, B, D’autant... dessein.--33 à 35, C, _Vidimus... morti._--=424=, 5, C, _Impiger... coacta._--19 à 22, B, Pendant... gens.--22 à 25, C, Albucilla... Sicile.--26 à 31, B, Et C. Fimbria... transperça.--37, C, Si Cæsar... croire.--=426=, 8 à 13, B, Il n’y a rien... cogitation.--33 à 40, B, L’histoire... auancé.
 
-=430.=--=Ch. XIV.=--32.--=432.=--=Ch. XV.=--2.--5, B, _In æquo... amittendæ._--9.--14, C, _Si nunquam... parens._--28 à 30, B, Combien... l’Amour?--31, C, Elle est... escorche.--=434=, 6 à 12, C, Ceux de... à un autre.--12 à 17, B, I’ay chassé... deuant.--21, C, _Nisi... mea._--26 à 35, C, La rigueur... _heri_.--26, B, Pourquoy inuenta... amants.--43.--37 à =436=, 20, C, Pourquoy a... languissante.--10.--14.--23 à 31, C, C’est vn... dommage.--=438=, 2 à 5, C, Qu’ils... _serpunt_.--8 à 14, B, Les histoires... d’ailleurs.--14 à 17, C, Il y a... hayes.--17 à =440=, 29, B, _Furem..._ trente ans.
+=430.=--=Ch. XIV.=--32.--=432.=--=Ch. XV.=--2.--5, B, _In æquo... amittendæ._--9.--14, C, _Si nunquam... parens._--28 à 30, B,
+Combien... l’Amour?--31, C, Elle est... escorche.--=434=, 6 à 12, C, Ceux de... à un autre.--12 à 17, B, I’ay chassé... deuant.--21, C, _Nisi... mea._--26 à 35, C, La rigueur... _heri_.--26, B,
+Pourquoy inuenta... amants.--43.--37 à =436=, 20, C, Pourquoy a... languissante.--10.--14.--23 à 31, C, C’est vn... dommage.--=438=, 2 à 5, C, Qu’ils... _serpunt_.--8 à 14, B, Les histoires... d’ailleurs.--14 à 17, C, Il y a... hayes.--17 à =440=, 29, B, _Furem..._ trente ans.
 
 =440.=--=Ch. XVI.=--=442=, 32 à 36, C, Le premier... _fleurisse_.--40, C, _Gloria... est._--=446=, 6 à 8, B, Aristote... fuyr.--22 à =448=, 5, B, N’y va... _suam_.--9, B, _Profecto... obscuràtque._--12 à 18, B, C’est le... longueur.--19, B, _Quasi... sit._--28 à 34, B, _Vera..._ particulier.
 
@@ -3731,7 +3762,8 @@ XVII.=--=466=, 16, B, Et de qui... parlent.--26, B, _Nec id... fuit._--37.--42.-
 
 =480=, 7 à 14, B, La secte... Nature.--17 à 19, C, _Agros... vigebant._--20, C, vn peu.--24 à 33, B, C. Marius... hault.--38 à =482=, 2, C, _Ipse... hominum._--2, B, Et Platon... république.--6, B, à vostre.--7.--11.--17, C, et rondeur.--17, C, et douceur.--20, C, ny le poil releué.--22.--25, C, entre... moyennement.--31, C, pieça.--32, C, _Minutatim... ætas._--=484=, B, et ne ly... clerc.--10, C, ny trancher... vaille.--11 à 13, B, ny equipper... cheuaux.--20, B, pourquoy... ongles, et.--23, C, _Tanti... aurum._--25, B, Extremement oisif... soing.--33 à 36, B, (vne occasion... inquietude).--41.--41 à =486=, 7, B, Qui est... patience.--10 à 14, B, ou, si i’en... poussif.--32 à 35, C, I’ayme... apparences.--32 à =488=, 11, C, A vn danger... souffrance.--12, B, _Dubia... mala._--14 à 30, C, Aux euenements... reproche.--37 à =490=, 10, C, _Spem..._ Queste.
 
-=490=, 11, B, _Capienda... est._--12 à 14, C, Et i’excuse... peut.--14, B, point.--14, C, voir... faute.--24, C, _Turpe... genu._--35, C, _Nunc..._ tousiours tout.--44 à =492=, 8, B, Les marchans... _bonitas_.--9 à 12, B, grand... homme. [Le reste de la phrase est modifié en conséquence par la substitution de la 1e personne à la 3e: mes vengeances, ma parole, ma foy].--16, C, que de plier... seruice.--22, C, Par là... manquer.--26.--26 à 28, B, Aristote... d’autruy.--28 à 30, C, Apollonius... verité.--30 à 37, B, C’est là... impremeditement.--=494=, 3, si ce n’est... verité.--10 à 12, B, _Quo... quis probitatis._--14, C, Comme... Tibere.--17, C, Qui est... mensonge.--18 à =496=, 1, B, Ceux qui... preiudice.--2 à 4, C, I’aduoüe... ouuert.--4, B, comme ie suis.--4 à 17, C, sans consideration... l’euenement.--17 à 19, B, Aristippus... chacun.--26, B, et miserable.--26, B, mot à mot.--28 à 33, B, Mais ce... autheur.--37 à =498=, 31, C, Cecy que... dessein.--6, B, par fois.
+=490=, 11, B, _Capienda... est._--12 à 14, C, Et i’excuse... peut.--14, B, point.--14, C, voir... faute.--24, C, _Turpe... genu._--35,
+C, _Nunc..._ tousiours tout.--44 à =492=, 8, B, Les marchans... _bonitas_.--9 à 12, B, grand... homme. [Le reste de la phrase est modifié en conséquence par la substitution de la 1e personne à la 3e: mes vengeances, ma parole, ma foy].--16, C, que de plier... seruice.--22, C, Par là... manquer.--26.--26 à 28, B, Aristote... d’autruy.--28 à 30, C, Apollonius... verité.--30 à 37, B, C’est là... impremeditement.--=494=, 3, si ce n’est... verité.--10 à 12, B, _Quo... quis probitatis._--14, C, Comme... Tibere.--17, C, Qui est... mensonge.--18 à =496=, 1, B, Ceux qui... preiudice.--2 à 4, C, I’aduoüe... ouuert.--4, B, comme ie suis.--4 à 17, C, sans consideration... l’euenement.--17 à 19, B, Aristippus... chacun.--26, B, et miserable.--26, B, mot à mot.--28 à 33, B, Mais ce... autheur.--37 à =498=, 31, C, Cecy que... dessein.--6, B, par fois.
 
 =500=, 2 à 5, C, Ie diray... lettre.--6 à 12, C, Messala... l’âme.--7, B, Ce qu’on... Trapezonce.--13.--14 à 17, C, Il m’est... _continet_.--14, B, trois... parauant.--15 à 17, B, et d’oublier... _continet_.--26, C, les mots.--26 à 34, C, Et suis... raison.--34 à 37, B, Ce n’est... reçoy.--=502=, 5, C, et profondement.--7, B, long.--17, B, si non... instruisables.--34 à 37, C, moins... chien.--39, B, et que... vin.--44.--=504=, 4.--5, B, Qu’on... non.--31, C, _Ne si..._ choisir.--34 à 37, B, et le philosophe... mesme.--=506=, 9 à 11, B, La raison... baston.--17 à 20, C, les miennes... foiblesse.--20, B, _Ipsa... lubrica._--=508=, 12, C, _Nunquam... supersint._--22 à 27, B, Ie fay... plaide.--32 à 35, C’est vne... opaque.--39, C, du courage.--39, C, corporelle.--40.
 
@@ -3749,15 +3781,19 @@ XVII.=--=466=, 16, B, Et de qui... parlent.--26, B, _Nec id... fuit._--37.--42.-
 
 =570.=--11, C, _Et lupus... fera est._--26 à 36, C, Et tout... repentance.--40 à 42, B, Et luy... insensiblement.--=572=, 3 à 5, C, C’est vne... d’entreprinse.--7 à 16, B, Ce n’est... les bras.--19.--20 à 31, B, Et cherchons... soy pas.--32.--36 à =580=, 12, C’est aussi... theme.--=574=, 4, B, _Quum in... esset._--7, B, et pour... combat.--34, B, trois cents... Curiatiens.--=576=, 37, B, et l’exerçons... sçauoir.--33 à 37, B, vtile... experience.--=578=, 22, B, Consus.--25 à 30, B, Escrime... present.--38 à =580=, 11, B, Aussi y... conferent point.
 
-=580=, 17, B, Doncq.--22 à =582=, 34, B, Les premieres... maistres.--=584=, 12, B, trois... auoit.--14 à =586=, 3, B, Chalcondyle... suitte.--=Ch. XXVIII.=--5.--18 à 21, B, Comme on... gaigna.--24, C, _Imponit... honestis._--25 à 28, C, Et Philopœmen... employer.--=588=, 7 à 9, C, _Tu secanda... domos._--22, B, On peut... abecedaire.--24, C, _Diuersos... conueniunt._--40 à =590=, 2, B, La nuict... fut vn.
+=580=, 17, B, Doncq.--22 à =582=, 34, B, Les premieres... maistres.--=584=, 12, B, trois... auoit.--14 à =586=, 3, B,
+Chalcondyle... suitte.--=Ch. XXVIII.=--5.--18 à 21, B, Comme on... gaigna.--24, C, _Imponit... honestis._--25 à 28, C, Et Philopœmen... employer.--=588=, 7 à 9, C, _Tu secanda... domos._--22, B, On peut... abecedaire.--24, C, _Diuersos... conueniunt._--40 à =590=, 2, B, La nuict... fut vn.
 
 =590.=--=Ch. XXIX.=--24 à 26, B, sauf... gros.--=592=, 19, B, qu’on le puisse.--=594=, 23 à 27, C, _Vbi... viris._--28 à =596=, 24, B, Vn homme... enseuelis.--34 à 37, C, Et n’estoit... terrestre.--=598=, 42 à =600=, 29, B, Vn jeune... espaule.
 
-=600=, 29 à =602=, 25, C, Il n’est... patience.--25 à 36, B, Les Assassins... d’œuure.--=604.=--=Ch. XXX.=--33, _Vt quum... reuocentur._--34 à =606=, 3, C, Ie vien... femmes.--3 à 14, B, Ce que... apporte.--=Ch. XXXI.=--19 à 23, B, La plus part... l’enfance.--=608=, 3 à 7, C, _Rabie..._ visage.--12 à 14, C, _Gratum... agendis._--22 à 31, C, au trauers... soif.--40.
+=600=, 29 à =602=, 25, C, Il n’est... patience.--25 à 36, B,
+Les Assassins... d’œuure.--=604.=--=Ch. XXX.=--33, _Vt quum... reuocentur._--34 à =606=, 3, C, Ie vien... femmes.--3 à 14, B,
+Ce que... apporte.--=Ch. XXXI.=--19 à 23, B, La plus part... l’enfance.--=608=, 3 à 7, C, _Rabie..._ visage.--12 à 14, C, _Gratum... agendis._--22 à 31, C, au trauers... soif.--40.
 
 =610=, 19.--30.--28 à 31, C, Car les... proposer.--=612=, 20.--=614=, 5 à =618=, 27, C, Ceux qui... le moins.--=616=, 7.--12, B, _Omnia... subsidunt._
 
-=620.=--=Ch. XXXII.=--2, B, et à mon... despouilles.--15.--=622=, 23.--=624=, B, L’histoire... miracle.--32 à 40, C, Vn paysan... s’y tua.--40 à =626=, 10, B, Epicharis... contre luy?--27, C, (comme...) auant.--31 à =628=, 2, C, I’ay cogneu... fermeté.--5, B, ce que... Bodin.--7, B, ou ne voudroient.--7 à 14, B, Il semble... insupportable!--14.--18 à 21, B, desquels... se monter.
+=620.=--=Ch. XXXII.=--2, B, et à mon... despouilles.--15.--=622=, 23.--=624=, B, L’histoire... miracle.--32 à 40, C, Vn paysan... s’y tua.--40 à =626=, 10, B, Epicharis... contre luy?--27, C,
+(comme...) auant.--31 à =628=, 2, C, I’ay cogneu... fermeté.--5, B, ce que... Bodin.--7, B, ou ne voudroient.--7 à 14, B, Il semble... insupportable!--14.--18 à 21, B, desquels... se monter.
 
 =630.=--29.--=632.=--=Ch. XXXIII.=--=634=, 12.--28, C, s’il en faut... peinture.--=636=, 10 à =638=, 2, B, Me ressouuenant... Cæsar.
 
@@ -3767,7 +3803,8 @@ XXXIV.=--16, B, Scipion... Xenophon.
 =650.=--1.--8, C, _Rheni... æquat._--10.--13.--=652=, 3.--19 à 25, _Ocior... secum._--37 à =654=, 2, C, Il fit... _artus_.--7 à 10, C, _Si... agris._--36, C, et disoit-il... entreprises.--=656=, 20.--21 à 35, B, Suiuant... militaire.--=658=, 4.
 
 =660=, 14 à 18, B, La passion... prenoient.--37.--=662.=--=Ch.
-XXXV.=--22 à 27, C, La touche... perdus.--27 à =664=, 1, B, cherchent... morts.--1 à 10, C, La vie... la vie.--10 à 12, B, Est-ce... suis plus?--13 à 30, C, S’il y a... conséquence.--=666=, 26.--=668=, 29.--44.
+XXXV.=--22 à 27, C, La touche... perdus.--27 à =664=, 1, B, cherchent... morts.--1 à 10, C, La vie... la vie.--10 à 12, B,
+Est-ce... suis plus?--13 à 30, C, S’il y a... conséquence.--=666=, 26.--=668=, 29.--44.
 
 =670=, 2.--=672=, 18.--20.--37.--=674=, 15.--20, B, excellens... vsage.
 
@@ -3802,7 +3839,8 @@ LIVRE TROISIÈME.
 
 =120=, 19, B, Nature... vsage.--25.--26, B, à bon marché.--=124=, 16, B, ou pechez de profession.--17.--21 à 27, B, Ie ne... office.--32, B, ny d’interruption.--=126=, 33 à =128=, 5, La force... limites.--6.--17.--18 à =130=, 1, B, Ie n’ay... gariement.
 
-=130=, 11, B, _Nec tam... sit._--21, B, Moy... trouue que.--24 à 27, B, Et trouue... spirituelle.--30.--34.--34 à =132=, 32, B, Miserable... douloureuses.--35.--=134=, 20 à 24, A voir... accoustumee.--26.--=136.=--=Ch. III.=--5 à 7, B, Voyla... _ageret_.--16, B, bandee et.--24, B, Les liures... estude.--27, B, se range... fortifie.--31.--31 à =138=, 11, B, Le mediter... memoyre.--16.--19.--29, B, et toute... commune.
+=130=, 11, B, _Nec tam... sit._--21, B, Moy... trouue que.--24 à 27, B, Et trouue... spirituelle.--30.--34.--34 à =132=, 32,
+B, Miserable... douloureuses.--35.--=134=, 20 à 24, A voir... accoustumee.--26.--=136.=--=Ch. III.=--5 à 7, B, Voyla... _ageret_.--16, B, bandee et.--24, B, Les liures... estude.--27, B, se range... fortifie.--31.--31 à =138=, 11, B, Le mediter... memoyre.--16.--19.--29, B, et toute... commune.
 
 =140=, 23.--24.--=142=, 4 à 10, B, Et le conseil... equitables.--=144=, 11, B, de _Capsula totæ_.--=146=, 7, B, et non... affaires.--=148=, 16.--22, B, belles et.--22.--22 à 23, B, _nam... habemus._
 
@@ -3823,7 +3861,8 @@ LIVRE TROISIÈME.
 =220=, 5 à 13, B, Car cette... chasteté.--=222=, 11.--40.--=224=, 9, B, outre... républiques.--19 à 21, B, c’est des... remede.--=226=, 6.--10 à 12, B, Les femmes... couuertement.--=228=, 5, B, si cuysant et.--24, B, d’vn visage sérieux.
 
 =230=, 2 à 6, B, Il est... l’a tuee.--24 à 35, B, Mais...
-Mecenas?--=232=, 10 à 16, B, Phedon... polices.--=234=, 23, B, Chacun... vicissitude.--31 à 36, B, Les aigreurs... en sent.--=236=, 10 à 15, B, Le Senat... tres-difficiles.--27.--=238=, 6.--13, B, et qui... l’incitast?
+Mecenas?--=232=, 10 à 16, B, Phedon... polices.--=234=, 23, B,
+Chacun... vicissitude.--31 à 36, B, Les aigreurs... en sent.--=236=, 10 à 15, B, Le Senat... tres-difficiles.--27.--=238=, 6.--13, B, et qui... l’incitast?
 
 =240=, 7, B, _Contextus... occupati._--14, B, _Pectus... facit._--24, B, Elles... disent.--=242=, 15, maniant et.--=244=, 7 à 11, B, Et auroy... chantres.--16, B, ie ne... aile.--31 à 33, B, tu te... feinte.--=246=, 4, B, A Paris... Montaigne.--11 à 27, B, Imitation... l’air.--=248=, 20.--21 à 25, B, en vn... beauté.--30, B, qu’on ayt... ensemble.
 
@@ -3836,7 +3875,8 @@ Princesse.--=266=, 5.--15.--15 à 21, B, Ieanne... abusee.--24 à 27, B, Platon.
 
 =280=, 4.--7, B, la grace.--10 à 12, B, me remettroit... à soy.--14, B, et le... santé.--17.--17, B, et la... la vie.--33 à 39, B, Et ce... frais.--=282=, 3 à 5, B, En verité... fait.--6.--14, B, ou à la... suiue.--19 à 23, B, Xenophon... informe.--29 à 36, B, Et entre... lissee.--=284=, 1 à 4, B, Et la... Harmodiens.--9 à 12, B, Et Marguerite... bonnes.--16, B, _Amor... nescit._--20.--30.--31 à =286=, 1, B, achetant... à vne.--16 à 20, Platon... nostre.--=Ch. VI.=--=288=, 19, B, Comme... _succurreret_.--27, B, sinon... toutesfois.
 
-=290=, 7, B, _Quo... est._--18, B, ressoudre et.--24 à 26, B, Epicurus... sage.--26, B, me.--=292=, 9 à 32, Si i’en... bœufs.--=294=, 12 à 16, B, Le conseil... memoire.--24 à =296=, 3, B, Et a l’on... seruice.--10.--17 à 22, B, La iurisdiction... _versatur_.--29 à 32, B, Et son... liberaux.--39, B, il faut... respandre.--=298=, 10 à 12, B, _Quo in... possis?_--15.--29 à =300=, 18, B, Comment... Princes.
+=290=, 7, B, _Quo... est._--18, B, ressoudre et.--24 à 26, B,
+Epicurus... sage.--26, B, me.--=292=, 9 à 32, Si i’en... bœufs.--=294=, 12 à 16, B, Le conseil... memoire.--24 à =296=, 3, B, Et a l’on... seruice.--10.--17 à 22, B, La iurisdiction... _versatur_.--29 à 32, B, Et son... liberaux.--39, B, il faut... respandre.--=298=, 10 à 12, B, _Quo in... possis?_--15.--29 à =300=, 18, B, Comment... Princes.
 
 =300=, 24, B, principalement.--25 à 31, B, _Pecuniarum..._ coffre.--=304=, 24 à 31, B, Et la... _formarum_.--32, B, par rapport.--44, B, multiplication et.--=308=, 38, B, et boucliers de bois.
 
@@ -3848,7 +3888,8 @@ Princesse.--=266=, 5.--15.--15 à 21, B, Ieanne... abusee.--24 à 27, B, Platon.
 
 =340=, 18.--20.--22 à 24, B, ou sur... contention.--29 à 31, B, Cet autre... sien.--=342=, 3, B, _Nihil... litteris._--5, B, _Nec ad... differendum._--27, B, _sub... latentes._--30.--=344=, 4 à 10, B, Il m’est... exercer.--16, B, Le monde... inquisition.--22 à 26, Et tous... l’imite.--=346=, 12 à 14, B, Mison... respondit-il.--16 à 19, B, Si ie... alteration.--24, B, Ce que... sain.--26 à 31, B, Non seulement... exemples.--32, B, par celuy qui l’inuenta.--33.--34 à =348=, 26, B, Nos yeux... conscience.
 
-=350=, 20 à 23, B, Comme... amas.--=352=, 15 à 17, B, Et les... estuyee.--=354=, 3, B, _Principis... suos._--15 à 19, B, Les Carthaginois... bon heur.--=356=, 4.--25, B, et casuelles.--34, B, Et y... subtils.--36, B, _Vt quisque... dicimus._
+=350=, 20 à 23, B, Comme... amas.--=352=, 15 à 17, B, Et les... estuyee.--=354=, 3, B, _Principis... suos._--15 à 19, B, Les
+Carthaginois... bon heur.--=356=, 4.--25, B, et casuelles.--34, B, Et y... subtils.--36, B, _Vt quisque... dicimus._
 
 =360=, 18, B, Qu’on... moy-mesme.--=362=, 2 à 20, B, Qu’ils... sots.--=364=, 3, B, Le dogme... ailleurs.--5, B, Mais icy.--10 à 16, B, Et pouuons... institution.--22, B, Mon humeur... principians.--36 à =366=, 1, B, L’obstination... l’asne.--8, B, ny moins... Lycurgus.--25, B, royal... s’esbatant.--=368=, 10, B, et le deuancer.--31, B, Et Seneque... _potest_.
 
@@ -3867,7 +3908,8 @@ Princesse.--=266=, 5.--15.--15 à 21, B, Ieanne... abusee.--24 à 27, B, Platon.
 =430=, 15, B, fantasies et vsances.--24 à 27, Ie voudroy...
 Xenophon.--=432=, 21 à 24, B, Qu’on... œconomique.--30 à 32, B, Il n’aduiendra... quitte.--=434=, 4.--5 à 8, Ces interruptions... party.--16 à 22, B, Elle embrasse... occasion.--=436=, 1, B, _Rerum... finium._--7 à 10, B, ou comme... besoing est.--39 à =438=, 5, B, Ieune... soixante.--8 à 11, B, et me... course.
 
-=440=, 35 à =442=, 6, B, Qui se... femmes.--=444=, 2 à 12, B, I’embrasseroy... l’iniure.--16 à 22, B, Ie me... quittée.--29 à 33, B, Plaisante... _præcordia_.--37.--=446=, 1 à 3, B, Si estimons... hideuses.--6 à 9, B, Pourtant... pourroit.--24.--24 à 30, B, La decrepitude... compagnie.--=448=, 16 à 21, B, Il escoule... estat.
+=440=, 35 à =442=, 6, B, Qui se... femmes.--=444=, 2 à 12, B,
+I’embrasseroy... l’iniure.--16 à 22, B, Ie me... quittée.--29 à 33, B, Plaisante... _præcordia_.--37.--=446=, 1 à 3, B, Si estimons... hideuses.--6 à 9, B, Pourtant... pourroit.--24.--24 à 30, B, La decrepitude... compagnie.--=448=, 16 à 21, B, Il escoule... estat.
 
 =450=, 4.--24, B, Tant... l’effect.--35.--=452=, 8 à 25, B, Mon... par fois.--=454=, 12 à 16, B, Quand... d’estrangers.--=456=, 13.--13, B, extreme.--18 à 25, B, _Si cum... vita._--36 à =458=, 1, B, La majesté... pompe.--14, B, _Nulla... composuit._--26.--38, B, sans... particuliere.
 
@@ -3887,7 +3929,8 @@ Dieux.--24 à 27, B, _Nihil..._ ie dy.--36 à =474=, 5, B, Par ce... discordante
 
 =520=, 9, B, _Neque... efferentem._--14.--31 à 33, B, Alcibiades... condition.--=522=, 23 à 26, B, Ceux qui... siecle.--32, _Quæ est... peti._--=524=, 5, B, _Mihi..._ monde.--10 à 12, B, L’abstinence... espace.--36.--=526.=--=Ch. XI.=--10, B, obscure et obtuse.--33, B, Ils passent... conséquences.--=528=, 2.--2 à 13, B, Plaisans... coustume.--30.--32, B, _Ita... committere._
 
-=530=, 7 à 12, B, et vont... particuliere.--24, B, ou par... narration.--30 à 32, B, La parole... l’hyperbole.--37, _Quasi... turba._--=532=, 16, B, _Miramur... fallentia._--=534=, 22, B, ou pour dire... s’engendrent.--24, B, et sommes... refuter.--35, B, enquestente... resolutiue.--39 à 41, B, Iris... bout.--43, B, Ignorance... science.--=538=, 2, B, _Videantur... modo._--30, B, au moins.
+=530=, 7 à 12, B, et vont... particuliere.--24, B, ou par... narration.--30 à 32, B, La parole... l’hyperbole.--37, _Quasi... turba._--=532=, 16, B, _Miramur... fallentia._--=534=, 22, B, ou pour dire... s’engendrent.--24, B, et sommes... refuter.--35, B, enquestente... resolutiue.--39 à 41, B, Iris... bout.--43, B,
+Ignorance... science.--=538=, 2, B, _Videantur... modo._--30, B, au moins.
 
 =540=, 8, B, _Captisque... visa._--14, B, l’experience et.--18 à 24, B, On recite... iustice.--29 à 33, B, Car en ce... _nesciam_.--38.--=546.=--=Ch. XII.=--14.--16, B, Il n’a... maisons.--20, B, qui estimons... releue.--=548=, 4.--14.--21, B, creances.--22, B, C’est luy... besoigne.
 
@@ -3897,7 +3940,8 @@ Dieux.--24 à 27, B, _Nihil..._ ie dy.--36 à =474=, 5, B, Par ce... discordante
 
 =570=, 5 à 8, B, Comment... heureuse.--11 à 15, B, D’vne... suffoquant.--=572=, 10, B, _Exilia... tyro._--14 à 16, B, _Parem..._ frappe.--18 à 20, B, et prendre... Noel.--27 à 32, B, Ils poiseront... mots.--=574=, 2 à 10, B, Il fut... fournir.--19, B, L’vne nous... effraye.--21, B, Vn quart... particuliers.--29 à 39, B, Si nous... poids.--=576=, 3, B, _Quo me... hospes._--11 à 17, B, _Plus solet..._ souffre.--19.--20.--20, B, Que leur... agitable.--30.--36 à =578=, 5, B, Il est à... songes.--8 à =580=, 3, B, Si ie... Dieux.
 
-=580=, 3.--4 à 18, B, Vrayement... façon.--34, B, en vne... enfantine.--=582=, 1.--10, B, _Mille... dedit._--11 à 16, B, Nature... mort.--35 à 38, B, Ie m’en... autre.--=584=, 8 à 20, B, Ces patissages... faire.--22, B, En le... donnoit.--27 à 30, B, Au hazard... estranger.--31 à 34, B, Nous autres... allegation.--33.--=586=, 2 à 5, B, d’escrire... perdre.--8.--15 à 18, B, Accessoirement... l’inscience.--22.--24, B, et si... iniustice.--27 à =588=, 2, B, _Ipsi..._ pied.--2.--4, B, Mais en... elle-mesme.--8, B, et Platon... nature.--11 à 28, B, Phryné... beauté.
+=580=, 3.--4 à 18, B, Vrayement... façon.--34, B, en vne... enfantine.--=582=, 1.--10, B, _Mille... dedit._--11 à 16, B,
+Nature... mort.--35 à 38, B, Ie m’en... autre.--=584=, 8 à 20, B, Ces patissages... faire.--22, B, En le... donnoit.--27 à 30, B, Au hazard... estranger.--31 à 34, B, Nous autres... allegation.--33.--=586=, 2 à 5, B, d’escrire... perdre.--8.--15 à 18, B, Accessoirement... l’inscience.--22.--24, B, et si... iniustice.--27 à =588=, 2, B, _Ipsi..._ pied.--2.--4, B, Mais en... elle-mesme.--8, B, et Platon... nature.--11 à 28, B, Phryné... beauté.
 
 =590=, 26 à =592=, 6, B, Dirai-ie... conscience.--11.--20, B, comme... chacun.--28.--34, B, Ce mystere... soupçon.--35.--=594=, 14 à 19, B, Nous faillons... amplifions.--34.--43, B, _Tunc... firmo._--=596=, 12.--16, B, en ce temps là.--23.--=598=, 1, B, comme.--5 à 12, B, _Vt magis..._ imitation.--15.--=Ch. XIII.=--25, B, _Per... viam._--27, B, de beaucoup.
 
@@ -3905,7 +3949,8 @@ Dieux.--24 à 27, B, _Nihil..._ ie dy.--36 à =474=, 5, B, Par ce... discordante
 
 =610=, 1 à 4, B, Ingenieux... l’homme.--=612=, 11, B, Combien... crime.--18 à 22, B, Et de ce... profitable.--29.--31 à =614=, 6, B, En la... estrené.--24 à 28, B, Qui bien... ordinairement.--=616=, 11, B, _Sit... arces._--13 à 34, B, En cette... faicte.--35.--=618=, 19 à 21, B, D’apprendre... importante.--27.
 
-=620=, 4 à 6, B, Platon... Xenophon.--10 à 13, B, D’où... s’enquiert. --16, B, comme... Euthydeme.--26, B, _Nihil... præcurrere._--31.--41. --=622=, 2.--2 à 7, B, Car le... adioustoit-il.--21 à 26, B, Les sçauans... cecy.--30.--31, B, _Sola... est._--=624=, 2 à 14, B, Ce qu’on... mescognoissable.--16.--20, B, Platon... hardiesse.--35.--35.--=626=, 17 à 20, B, Ie le... silence.--=628=, 8 à 13, B, Et le... mauuais.--36.--39 à 41, B, Ie n’ay... heure.
+=620=, 4 à 6, B, Platon... Xenophon.--10 à 13, B, D’où... s’enquiert. --16, B, comme... Euthydeme.--26, B, _Nihil... præcurrere._--31.--41. --=622=, 2.--2 à 7, B, Car le... adioustoit-il.--21 à 26, B,
+Les sçauans... cecy.--30.--31, B, _Sola... est._--=624=, 2 à 14, B, Ce qu’on... mescognoissable.--16.--20, B, Platon... hardiesse.--35.--35.--=626=, 17 à 20, B, Ie le... silence.--=628=, 8 à 13, B, Et le... mauuais.--36.--39 à 41, B, Ie n’ay... heure.
 
 =630.=--=632=, 8, B, Nous mettons... moule.--15 à 17, B, Et comme... sage.--22.--33, B, Et ce... Lybie.--=634=, 11, B, Et Seneque... soy.--18 à 21, B, Socrates... l’eau.--22 à 31, B, Seneque... mollesse.--=636=, 6, B, aussi.--37, B, comme... heures.--=638=, 14 à 16, B, Tout métail... capacité.--34.--39, B, Fascheuse... iour.
 
@@ -3922,7 +3967,8 @@ Dieux.--24 à 27, B, _Nihil..._ ie dy.--36 à =474=, 5, B, Par ce... discordante
 =690=, 3, B, de chanter, de sonner.--7.--13.--13 à 16, B, Et la...
 Rome.--21 à 32, B, Il s’est... abstinence.--32, B, et fouler la glace.--35 à 38, B, Il s’est... venin.--=692=, 4 à 8, B, Il est... correcteurs.--12 à 15, B, La grandeur... eminentes.--18.--24 à 29, B, L’intemperance... exemplaire.--30 à 32, B, pareillement... _contractio_: et.--34 à =694=, 10, B, Le voir... vertu.--19.--22, B, _Stulti... fertur._--25, B, Aussi... viure.--=696=, 10.--20, B, passée... future.--48 à =698=, 2, B, Et me... _acerrimus_.--6, B, ains... talons.--12, B, tout bon... _sunt_.--16 à 31, B, Elle faict... voluptez.--33, B, _Intrandum... peruidendum._--35 à =700=, 2, B, Et ce... nature.
 
-=700=, 5, B, auec... tousiours.--10 à 13, B, _Qui velut... diuina._--15.--16.--16, B, et tres-principale.--18 à 22, B, L’authorité... _motus?_--31.--34 à =702=, 4, B, lesquelles... temporelles.--4.--4 à 6, B, Entre... sousterraines.--6, B, ce grand homme.--14 à 18, B, Ces humeurs... diuin.--18.--19, B, et basses.--21.--26, B, _Diis... imperas._--=704=, 1 à 4, B, Si auons... cul.--5, B, et humain... ordre.--7.
+=700=, 5, B, auec... tousiours.--10 à 13, B, _Qui velut... diuina._--15.--16.--16, B, et tres-principale.--18 à 22, B,
+L’authorité... _motus?_--31.--34 à =702=, 4, B, lesquelles... temporelles.--4.--4 à 6, B, Entre... sousterraines.--6, B, ce grand homme.--14 à 18, B, Ces humeurs... diuin.--18.--19, B, et basses.--21.--26, B, _Diis... imperas._--=704=, 1 à 4, B, Si auons... cul.--5, B, et humain... ordre.--7.
 
 [Db.121] FASCICULE Db
 
@@ -3953,7 +3999,8 @@ Qui veut, en dehors du procédé graphique que nous avons donné dans le préamb
 
 _Dans le présent relevé, le volume est indiqué au titre courant;--les nombres en caractères gras marquant la page;--ceux en caractères ordinaires, la ligne._
 
-_Les indications affectées de la lettre A s’appliquent aux additions que présente l’édition de 1595, par rapport à l’exemplaire de Bordeaux;--celles affectées de la lettre D, à ce qui fait défaut dans celle-là et se trouve dans celui-ci;--enfin, celles affectées de la lettre R marquent que ce qui précède cette lettre et fait partie du texte du premier de ces deux documents, se trouve remplacé, dans le second, par ce qui la suit._
+_Les indications affectées de la lettre A s’appliquent aux additions que présente l’édition de 1595, par rapport à l’exemplaire de
+Bordeaux;--celles affectées de la lettre D, à ce qui fait défaut dans celle-là et se trouve dans celui-ci;--enfin, celles affectées de la lettre R marquent que ce qui précède cette lettre et fait partie du texte du premier de ces deux documents, se trouve remplacé, dans le second, par ce qui la suit._
 
 [Db.121] ESSAIS DE MONTAIGNE.
 
@@ -4006,7 +4053,8 @@ XIX= (XIX, R, XX).
 
 =190=, 20, n’as-tu, A, pas.--=194=, 31, telle humanite, R *, si notable bonte.--=196=, 31, des, R, de.--=198=, 12, presenter, R, representer.--14, representer, R, presenter.
 
-=200=, 16, confidence, R, confiance.--18, clemence, D *, et douceur.--=202=, 6, dit, R, di.--8, s’ennuïast... domination, R, se peut ennuier de son iuste gouuernement.--=Ch. XXIV= (XXIV, R, XXV).--31, n’auoir, R, n’auoit.--32, gouuernement, D, et en garde.--=204=, 21, A, faict.--22, occupe, R, saisi.--37, vn Prince, R, leur Prince.--39, rudement, D, qu’vn pastre.--=206=, 11, hommes, R, gens.--36, qu’il, R, à quoi il.--=208=, 24, destourner, R, de tourner.
+=200=, 16, confidence, R, confiance.--18, clemence, D *, et douceur.--=202=, 6, dit, R, di.--8, s’ennuïast... domination, R, se peut ennuier de son iuste gouuernement.--=Ch. XXIV= (XXIV,
+R, XXV).--31, n’auoir, R, n’auoit.--32, gouuernement, D, et en garde.--=204=, 21, A, faict.--22, occupe, R, saisi.--37, vn Prince, R, leur Prince.--39, rudement, D, qu’vn pastre.--=206=, 11, hommes, R, gens.--36, qu’il, R, à quoi il.--=208=, 24, destourner, R, de tourner.
 
 =210=, 16, naistre, A, souuent.--17, d’esprit, D, souuent.--28, suppleassent en, R, supplissent.--=212=, 8, formerent, R, formairent.--18, _Nequidquam_, R, _Nequicquam_.--32, sot et presomptueux, R, fier et plus outrecuidé.--=216=, 5, V, R, cinquiesme.--=218=, 13, pris appetit, R, prins le gout.--34, et, A, coustumierement.--35, qu’vn, R, que tout.--38, ασωτους, R, asotos.
 
@@ -4039,20 +4087,24 @@ XIX= (XIX, R, XX).
 =350=, 11, plus, R, que.--39, luy, M, seruist.--=352.=--=Ch. XXX= (XXX, R, XXXI).--=354=, 9, de grande, R, estre de.--=356=, 24, vne, R, d’vne.--29, nauigé, R, nauigué.--57, qu’on, R, que l’on.--=358=, 19, du, R, de ce.--29 à 30, vray... verité, R, vray, il semble que nous n’auons autre touche de la verité.--40, les accommodant, R, et les auons seulement accommodées.
 
 =360.=--=362=, 1, perfection, D, _Viri a Diis recentes_ [Traduction:
-Ces hommes semblent être formés récemment de la main des Dieux].--=366=, 23, leur, A, dont ils.--26, à point, R, bien.--39, d’Alexia, R, de Alesia.
+Ces hommes semblent être formés récemment de la main des
+Dieux].--=366=, 23, leur, A, dont ils.--26, à point, R, bien.--39, d’Alexia, R, de Alesia.
 
 =370=, 33, du combat, R, d’vn combat.--=374=, 38, dont, R, d’où.--=376=, 11, rien qui vaille, R, guiere de plaisir.--=Ch. XXXI= (XXXI, R, XXXII).--=378=, 19, par la, R, par le bonheur et.--31, moultures, R, mouldures.
 
-=380.=--=Ch. XXXII= (XXXII, R, XXXIII).--25, regles, R, lois.--=384.=--=Ch. XXXIII= (XXXIII, R, XXXIV).--29, fallut, R, fausit.--=386=, 19, empenné, R, empanné.--22, aposteme, R, apostume.--25, aposteme, R, apostume.--=388=, 3, se guignoyent, R, le guignoint.--17, de retirer, R, d’auoir retiré.--=Ch. XXXIV= (XXXIV, R,
+=380.=--=Ch. XXXII= (XXXII, R, XXXIII).--25, regles, R, lois.--=384.=--=Ch. XXXIII= (XXXIII, R, XXXIV).--29, fallut,
+R, fausit.--=386=, 19, empenné, R, empanné.--22, aposteme, R, apostume.--25, aposteme, R, apostume.--=388=, 3, se guignoyent, R, le guignoint.--17, de retirer, R, d’auoir retiré.--=Ch. XXXIV= (XXXIV, R,
 XXXV).
 
-=390=, 27, Notaire, R, Notere.--=392.=--=Ch. XXXV= (XXXV, R, XXXVI).--13, est, D, à la verité.--25, A, et soubs... nostre.--34, du, R, d’vn.--=394=, 1, à celle d’vn homme, R, à vn home.--4, scarbillat, R, scarrebillat.--5, amitonné, R, emmitonné.--16, Perses, R, Persiens.--34, l’vn, R, vn.--=396=, 5, Ouide, D, à deux doigts prez.--16, oignants, R, ouignant.--18, couroit, R, tiroit.--23, en estants, R, estant.--16, estropies, R, stropiez.--30, A, et nous... voir.--=398.=--=Ch. XXXVI= (XXXVI, R, XXXVII).--11, et les ayme, R, et si les ayme.--16, _suadent_, R, _laudent nisi_.
+=390=, 27, Notaire, R, Notere.--=392.=--=Ch. XXXV= (XXXV, R,
+XXXVI).--13, est, D, à la verité.--25, A, et soubs... nostre.--34, du, R, d’vn.--=394=, 1, à celle d’vn homme, R, à vn home.--4, scarbillat, R, scarrebillat.--5, amitonné, R, emmitonné.--16, Perses, R, Persiens.--34, l’vn, R, vn.--=396=, 5, Ouide, D, à deux doigts prez.--16, oignants, R, ouignant.--18, couroit, R, tiroit.--23, en estants, R, estant.--16, estropies, R, stropiez.--30, A, et nous... voir.--=398.=--=Ch. XXXVI= (XXXVI, R, XXXVII).--11, et les ayme, R, et si les ayme.--16, _suadent_, R, _laudent nisi_.
 
 =400=, 11, attribuerent, R, attribuarent.--13, A, de leur nation.--30, detracter, R, retracter.--32, pour, R, a.--35, Et il faut, R, Mais il faut.--36, inuention, R, conception.--=402=, 5, ny dressee à, R, pour.--6, naifue, D, ny dressee à cela.--20, il estimera, R, estimer.--28, la supreme, R, l’excessiue.--=404=, 23, cœur, R, chœur.--=Ch. XXXVII= (XXXVII, R, XXXVIII).--30, pleingnit, R, pleinsit.--34, le Duché, R, la duché.--=406=, 23, nostre ame, R, nos ames.--35, despend, R, desprend.--=408=, 5, nommer, R, nomer.--5, honeste homme tantost apres, R, tantost honeste home.--8, ny heure à peine en laquelle, R, auquel.
 
 =410.=--=Ch. XXXVIII= (XXXVIII, R, XXXIX).--11, au contraire, R, au rebours.--=412=, 4, Emanuel Roy, R, le Roy Emanuel.--5, peril, A, de fortune.--5, peril, R, fortune.--8, bord, R, sauuete.--18, viuent, R, viuoint.--=416=, 9, establissions, R, establissons.--12, A, de chose.--21, vertu, D, dict Antisthenes.--=418=, 8, à l’exemple, R, suiuant l’exemple.--27, tant d’amitiez, R, l’amitié.--32, hommes, R, homes.--33, vieux, R, vieils.--34, certain, R, nul certein.
 
-=420=, 3, et ne, R, ny.--=422=, 2, veux, R, puis.--9, portent, nonobstant, R, ne laissent pas de porter.--=424=, 6, cerchent, R, recherchent.--8, bonté, R, et en bonté.--9, rassasier, R, ressasier.--20, delicieuse, R, delicate.--20, sorte, R, forme.
+=420=, 3, et ne, R, ny.--=422=, 2, veux, R, puis.--9, portent, nonobstant, R, ne laissent pas de porter.--=424=, 6, cerchent,
+R, recherchent.--8, bonté, R, et en bonté.--9, rassasier, R, ressasier.--20, delicieuse, R, delicate.--20, sorte, R, forme.
 
 =430=, 2, vous remettra, R, les remettra.--=Ch. XXXIX= (XXXIX, R, XL).--=432=, 11, et me feroit on, R, on me feroit.--25, vulgaire, R, vulguere.--29, scauantes... par, R, scauantes: se recommandans par.--=434=, 16, comme, D, c’est.--22, A, au moins.--26, curieusement, R, ingenieusement.--31, souuent, R, souent.--32, A, en ce lieu.--33, Retournant, R, Reuenant.--=436=, 33, A, espece de.--34, que, D, ie ne suis.
 
@@ -4104,7 +4156,8 @@ LIVRE SECOND.
 
 =640=, 35 à =642=, 4. [La phrase commençant par ces mots: «L’histoire ecclesiastique...», est intervertie avec la suivante: «Pelasgia et Sophronia...»].--1, A, religion et.--31, riuiere, A, de.--=644=, 3, de quantité, R, d’vne quantité.--10, à la, R, en.--12, mesme; que, D, la.--14, de, A, ne.--29, retourne, R, retourna.--40, sentiroit, A, de.--=646=, 28, occis... main, R, de ma main occis.--35, s’embraiserent, R, s’embraisarent.--=648=, 2, firent, A, vn.--4, entouré, R, entourné.--14, en, R, dans.--22, A, auec plus d’ordre et plus.
 
-=650.=--=652=, 6, vins, A, et.--30, douleur, D *, insupportable.--=654.=--=Ch. III.=--7, sens, D, si beau.--5 à 11, car... desdie [est mis entre parenthèses dans l’exemplaire de Bordeaux].--=658.=--=Ch. V.=--9, r’encontrer, R, rencontrer.
+=650.=--=652=, 6, vins, A, et.--30, douleur, D *, insupportable.--=654.=--=Ch. III.=--7, sens, D, si beau.--5 à 11, car... desdie [est mis entre parenthèses dans l’exemplaire de
+Bordeaux].--=658.=--=Ch. V.=--9, r’encontrer, R, rencontrer.
 
 =660.=--=662=, 3, sçauoir, R, qu’il sceut.--13, vient de, R, est appuié sur.--21, a gehenné, R, geiné.--37, le General, R *, vn general.--58, ce peu de, R, le peu de la.--39, tout rauagé, R, rauagé tous les villages à l’enuiron.--=664.=--=Ch. VI.=--=666=, 1, noble, B, homme.--=668=, 39, au delà, D, mort.
 
@@ -4169,7 +4222,8 @@ SECOND VOLUME.
 
 =270=, 32, attaquent, R *, attachent.--=272=, 26, ce nouueau... monde, R, ces nouuelles terres.--37, accouchent, R, s’accouchent.--40, vsage, D, et conoissance.--=274=, 16, la disoit, R, disoit estre.--17, l’homme, R, ou l’home le.--34, Mausiphanes, R *, Nausiphanez.--=276=, 12, Grammariens, R, Grammairiennes.--33, ny moins, R, ne moins.--=278=, 33, rabrouent, R, rebrouent.--41, attribué, R, doné.
 
-=280=, 3, à ce Roy là c’estoit, R, ce lui estoit.--8, apporte, R, aporte.--20, ruinent, R, nuisent.--22, elles chacune, R, eus chacun.--25, deuinent, R, diuinent.--=282=, 25, sçachiez, R, saches.--=284=, 5, accession, R, succession.--26, trouue, R *, trouua.--29, secrestin, R, secretain.--=286=, 5, les peres, R, le pere.--9, trouue... croyance, R, treuue descriez par la creance.
+=280=, 3, à ce Roy là c’estoit, R, ce lui estoit.--8, apporte,
+R, aporte.--20, ruinent, R, nuisent.--22, elles chacune, R, eus chacun.--25, deuinent, R, diuinent.--=282=, 25, sçachiez, R, saches.--=284=, 5, accession, R, succession.--26, trouue, R *, trouua.--29, secrestin, R, secretain.--=286=, 5, les peres, R, le pere.--9, trouue... croyance, R, treuue descriez par la creance.
 
 =290=, 6, humaine, R, l’humaine.--12, fausses, R, fauces.--21, voulu, R, volu.--24, matiere est, D, le ciel et.--25, et de pierre... de son, R, ou auec Anaxagoras de pierre et telle estoffe de nostre.--30, produite de, D, la beauté et.--32, d’en sçauoir, R, en scauoir.--38, de touts, R, tous.--=294=, 7, ces, R, ses.--8, descousu, D *, Timon l’apelle par iniure grand forgeur de miracles.--10, A, Toutes les... poetique.--40, d’estages, R, estages.--=296=, 12, feint, R, feinte.--12, ou autre, R, vn.--20, pourueu, R, prouueu.--29, qu’il ne, R, qui ne.
 
@@ -4191,13 +4245,15 @@ SECOND VOLUME.
 
 =380=, 24, Diogarchus, R *, Dicearchus.--28, s’annoblissent, R, s’ennoblissent.--=382=, 26, perdre. C’est chose, R, auilir. C’est vn’ espece.--30, quarrefour, R, carrefour.--35, A, vagabonds et oisifs.--=384=, 5, demanda, R, demandoit.--18, de pouuoir, R, qu’il peut.--=386=, Il y a, R, Car il y a.--28, ne luy, R, il ne luy.--29, buletants, R, belutant.--=388=, 3, diuersement, R, differemment.--5, entreprises, R, entreprinses.--8, y faict, R, en faict.
 
-=390=, 14, A, rien.--36, est, R, c’est.--39, à nous, R, en nous.--=392=, à voir, R, y voir.--=394=, 17, miaulement, R, mieinement.--20, formage, R, fromage.--=396=, 25, l’effect, R, effaict.--45, faut, R, se faut.--=398=, 17, arquebuse, R, arquebouse.--23, functions, R, operations.
+=390=, 14, A, rien.--36, est, R, c’est.--39, à nous, R, en nous.--=392=, à voir, R, y voir.--=394=, 17, miaulement, R, mieinement.--20, formage, R, fromage.--=396=, 25, l’effect,
+R, effaict.--45, faut, R, se faut.--=398=, 17, arquebuse, R, arquebouse.--23, functions, R, operations.
 
 =400=, 6, fascheux... donner, R, fascheus lequel oiant vn doner.--7, il se print, R, se prit.--41, couureurs, R, recouureurs.--45, poultre, R, poutre.--=402=, 17, A, fut pourquoi ce.--34, flusteur, R, fleuteur.--=404=, 1, A, se trompent.--28, endort, D, et.--33, fait celles, R, faict ceux.--35, penser, D, si.--=408=, 6, le son autre, que, R, le son, autre que.--18, operation, R, action.--43, elle n’aille, R, elles n’aillent.
 
 =410=, 1, la roule, R, les roule.--2, elle vous semble equable, R, elles vous semblent equables.--2, pareille, R, pareilles.--5, embesongner, R, embesoigner.--=414=, 11, Ainsi... subjectes, R, Ainsin estant toutes choses subjectes.--12, qui y cherche, R, cherchant.--17, estimant, A, qu’.--20, seul, R, sul.--41, decrepite, R, decrepité.--=416=, 41, partit, R, part.
 
-=420.=--=Ch. XIII.=--29, Comment, R, Comant.--34, place, R, places.--=422=, 13, actions, R, distinctions.--9, ç’a, R, çà.--=424=, 27, pour ne se pouuoir, R, ne se pouuant.--33, circonscriuist, R, circonscript.--37, l’a osé, R, la osé.--=426=, 40, auoit, A, si.--=428=, 31, suyuant, après s’estre, R, après, s’estant.--35, ains, R, voire.--41, de le, R, à le.
+=420.=--=Ch. XIII.=--29, Comment, R, Comant.--34, place, R, places.--=422=, 13, actions, R, distinctions.--9, ç’a, R, çà.--=424=, 27, pour ne se pouuoir, R, ne se pouuant.--33, circonscriuist,
+R, circonscript.--37, l’a osé, R, la osé.--=426=, 40, auoit, A, si.--=428=, 31, suyuant, après s’estre, R, après, s’estant.--35, ains, R, voire.--41, de le, R, à le.
 
 =430.=--=Ch. XIV.=--14, l’autre, A *, estant tous pareils et.--20, choix, R, plus.--20, A, tente et.--=432.=--=Ch. XV.=--=434=, 13, vieil, R, vieus.--23, à vray dire, R, à dire verité.--38, desire montrer, R *, chacune desire montrer.--=436=, 8, infantine, R, enfantine.--9, froide, R, fiere.--10, triompher, D, de la rigueur.--gardoient, R, aymoient.--=438=, 7, L’ordre et, D, le.--31, bien à poinct, R, parfaitement.
 
@@ -4221,7 +4277,8 @@ SECOND VOLUME.
 
 =530.=--=534=, 11, l’Apostat, R, apostat.--=536=, 8, la religion, R *, sa religion.--=Ch. XX.=--=538=, 34, _veteris_, R, _vetuli_.
 
-=540=, 9, à quelque, R, de la.--9, nette, R, verte.--=542=, 10, comme, R, comment.--=Ch. XX.=--19, dont, R, de quoy.--=544=, 8, degradent, D *, iustement.--13, raison, R *, grande raison.--19, le champ et au propre, R, la place et au milieu de.--=546.=--=Ch. XXI.=--14 à 38, A, Fortune... ennemies. [Un renvoi sans objet que porte ici l’ex. de Bordeaux, semble indiquer que ce passage devait être sur une feuille volante qui a disparu].--=548=, 4, Portugalois, R, Portugaiz.--7, brauement, R, plus glorieusement.--12, glorieusement, R, laborieusement.--21, consumer, R, consommer.--21, son armée, R, l’armée.
+=540=, 9, à quelque, R, de la.--9, nette, R, verte.--=542=, 10, comme, R, comment.--=Ch. XX.=--19, dont, R, de quoy.--=544=, 8, degradent, D *, iustement.--13, raison, R *, grande raison.--19, le champ et au propre, R, la place et au milieu de.--=546.=--=Ch. XXI.=--14 à 38, A, Fortune... ennemies. [Un renvoi sans objet que porte ici l’ex. de Bordeaux, semble indiquer que ce passage devait être sur une feuille volante qui a disparu].--=548=, 4, Portugalois, R,
+Portugaiz.--7, brauement, R, plus glorieusement.--12, glorieusement, R, laborieusement.--21, consumer, R, consommer.--21, son armée, R, l’armée.
 
 =550=, 1, affin de, R, pour.--7, soucy, R *, soin.--8, dedans, R, dans.--9, cœur, D *, et en sa teste.--=Ch. XXII.=--20, reuient, R, vient.--23, car, D, là.--26, destourna iamais pour, R, destournoit du droit pour aller.--=552=, 20, recreu. Pour, R, recreu et que pour.--22, A, comme vsage.--=Ch. XXIII.=--=554=, 19, d’Alemaigne, R, de l’Alemaigne.--37, abondant, R *, foisonnant.--=556=, 3, d’emmener, R *, d’en mener.--=558=, 1, voire, R, et.--=Ch. XXIV.=
 
@@ -4273,9 +4330,11 @@ LIVRE TROISIÈME.
 
 =80=, 9, la sentent, R, le sentent.--=82=, 8, Fortune, R, la fortune.--15, qui peuuent, R, peuuent.--21, A, en ce.--26, d’obligation, R, obligation.--34, A, _Vtatur... potest._--35, legitimes, D *, et equitables.--36, temperees, R *, equables et temperees.--=84=, 20, suspendoit, R, suspendit.--22, avec, R, à tout.--22, de quel, R, du quel.--24, aux victorieux, R, victorius.--26, party, D *, par application de dessein.--=86=, 9, vne intestine aspreté, R, aspreté intestine.--17, au moins, R, mais au moins.--21, aux vns... encore, R, à ceux là et à ceux-ci tient encore.--=88=, 6, A, à mon gré.--21, n’en puis-ie, R, ne puis-ie.--27, n’est, A, ce.--33, A, à cette heure.--33, négotier, D, entre nous.
 
-=90=, 25, leur asne, R, à l’asne.--36, nationale, D, locale.--=94=, 14, trahison doit, R, perfidie peut.--16, chastier, R, punir.--16, perfidies, R, trahisons.--20, A, par apres.--30, Visilicie, R, Vislicie.--=96=, 3, luy mesme estre, R, estre luy mesme.--13 à 16, Et nostre... pratiquez. [Dans l’ex. de Bordeaux, cette phrase est reportée après «chiens», lig. 26].--14, A, au lieu des armes d’or qu’il leur auoit promis.--39, employe, R, y employe.--=98=, 9, fils, D *, contre luy.--17, de Lithuanie, R, des Lithuaniens.--17, introduisit... desfaire, R, fit autresfois cette loy, que les criminels condamnes, eussent à executer eus mesmes de leurs mains la sentance capitale contre eus donée.--31, guarison, R, guerison.
+=90=, 25, leur asne, R, à l’asne.--36, nationale, D, locale.--=94=, 14, trahison doit, R, perfidie peut.--16, chastier, R, punir.--16, perfidies, R, trahisons.--20, A, par apres.--30, Visilicie, R,
+Vislicie.--=96=, 3, luy mesme estre, R, estre luy mesme.--13 à 16, Et nostre... pratiquez. [Dans l’ex. de Bordeaux, cette phrase est reportée après «chiens», lig. 26].--14, A, au lieu des armes d’or qu’il leur auoit promis.--39, employe, R, y employe.--=98=, 9, fils, D *, contre luy.--17, de Lithuanie, R, des Lithuaniens.--17, introduisit... desfaire, R, fit autresfois cette loy, que les criminels condamnes, eussent à executer eus mesmes de leurs mains la sentance capitale contre eus donée.--31, guarison, R, guerison.
 
-=100=, 24, propre salut, D *, oui.--27, a, R, ha.--=102=, 1, le profit, R, l’vtilité.--23, suis ie, R, y suis ie.--26, abolir, R, renuerser.--27, promesses, D *, et sermens.--=104=, 28, A, toute.--=106=, 4, exhortements, R, enhortemens.--17, l’honneur, R *, l’honnesteté.--=Ch. II.=--=108=, 2, fouruoyent, R, se fouruoyent.--12, l’heure, D, presante.--25, speciale, R, particuliere.--32, et crus, R, crus.
+=100=, 24, propre salut, D *, oui.--27, a, R, ha.--=102=, 1, le profit, R, l’vtilité.--23, suis ie, R, y suis ie.--26, abolir,
+R, renuerser.--27, promesses, D *, et sermens.--=104=, 28, A, toute.--=106=, 4, exhortements, R, enhortemens.--17, l’honneur, R *, l’honnesteté.--=Ch. II.=--=108=, 2, fouruoyent, R, se fouruoyent.--12, l’heure, D, presante.--25, speciale, R, particuliere.--32, et crus, R, crus.
 
 =110=, 2, science, D *, sans art.--7, distinctement, R, particulierement.--8, plus pleinement, R, pleinement.--=114=, 8, à en parler, R, à qui sauoit a reprobation plus tost parler.--19, naturel, R, nature.--=118=, 6, pour la, R, par.--21, A, du dehors.--30, qu’il, R, qu’Erasme.
 
@@ -4291,7 +4350,8 @@ LIVRE TROISIÈME.
 
 =170=, 22, compagnie, R, compaignie.--=172=, 6, accueils, R, acceuils.--24, grammairienne, D *, et voyelle.--34, m’apporte, R, apporte.--=174=, 6, ie voy, R, ie voioi.--6, la voy, R, la voyois.--13, vne exemple, R, vn exemple.--19, part, R, leur part.--=176=, 5, port, R, teint.--30, mette, R, iette.--=178.=--=Ch. V.=
 
-=180=, 37, verdissant, R, fleurissant.--=182=, 7, faudroit, R *, y faudroit.--7, lucte, R, luicte.--28, à se tenir, R, de se tenir.--=184=, 19, affreté, R, affreré.--24, puissances, R, opérations.--26, le morfondu, R, au morfondu.--29, à vn rauissement, R, au rauissement.--33, l’esprit, R, mon esprit.--34, clairté, R, portée.--37, tire, R, faict.--=186=, 10, A, fascheusement.--27, deuroit, R, deuoit.--=188=, 9, au faillir, R, aus mesfaicts.--18, Thales, A, luy.--33, cache, R, couure.
+=180=, 37, verdissant, R, fleurissant.--=182=, 7, faudroit,
+R *, y faudroit.--7, lucte, R, luicte.--28, à se tenir, R, de se tenir.--=184=, 19, affreté, R, affreré.--24, puissances, R, opérations.--26, le morfondu, R, au morfondu.--29, à vn rauissement, R, au rauissement.--33, l’esprit, R, mon esprit.--34, clairté, R, portée.--37, tire, R, faict.--=186=, 10, A, fascheusement.--27, deuroit, R, deuoit.--=188=, 9, au faillir, R, aus mesfaicts.--18, Thales, A, luy.--33, cache, R, couure.
 
 =190=, 4, d’estre blanchie, R, ou blanchie.--10, fuis, R, crains.--21, Voyre, R, Oui.--21, fit-il, R, dict-il.--23, dit-il, R, fit-il.--30, qu’il m’appartient, R, qui m’appartient.--=192=, 12, A, Et le sexe... taire le plus.--13, C’est vne, R *, Il est bon aussi, que c’est vne.--14, Non pas, D, mesme.--39, l’interest, R, interest.--=196=, 6, ne la face, R, la face.--32, emploite, R, en-ploite.--37, alors, R, en ce cas.--=198=, 2, dit, R, fit.--6, leurs charges, R, leur charge.--24, vne de, R, vn de.--24, cordonniere, R, courdonniere.--27, continuation, R, constance.--34, maistresse, D, et d’amye.
 
@@ -4309,7 +4369,8 @@ LIVRE TROISIÈME.
 
 =260=, 2, sans ame, D *, ou sans sentiment.--=262=, 9, liberté, D *, Nous courons à peu pres mesme fortune. Ils sont trop extremes en contrainte, nous en licence.--22, tousiours, D, estoyent.--23, affaires aux Sarmates, R, aux Sauromates.--27, et à nous aussi, R, come à nous.--30, ieunes hommes, R, iunes gens.--=264=, 4, tout leur art, R, toute leur art.--32, peut, R, put.--33, par tout, R, en tout.--=266=, 15, sac, R *, poche.--17, auec, R, à tout.--24, loix... iuges, R, loix que pour decider l’opportunité des mariages les iuges.--=268=, 8, _vndenum_, R, _heu denum_ [Horace dit _octavum_].--37, est egalement mienne, R, me fait egalement moi.--42, generale, R, vniuerselle.
 
-=270=, 7, de la raison commune, R, et communes.--9, legeres, R *, menues.--10, iustes, R *, pressantes.--23, d’autres miennes fautes, R, de null’ autre partie de ce traicté.--23, i’estime, R, ie tiens.--26, difficile, R *, tres difficile.--28, prendre, D, proprement.--31, nostres, D, et des plus cretez.--31, deux, A, et des plus cretez.--=272=, 3, circonstances... particulieres, R, particulieres et generales circonstances.--=274=, 31, de recommencer, R, à recommencer.--=276=, 23, dislaier, R, retarder.--=278=, 5, farcir, R *, que farcir.--7, breuuage, R, boisson.--18, desmenbrons, R, dessirons.--35, sa, R, leur.
+=270=, 7, de la raison commune, R, et communes.--9, legeres,
+R *, menues.--10, iustes, R *, pressantes.--23, d’autres miennes fautes, R, de null’ autre partie de ce traicté.--23, i’estime, R, ie tiens.--26, difficile, R *, tres difficile.--28, prendre, D, proprement.--31, nostres, D, et des plus cretez.--31, deux, A, et des plus cretez.--=272=, 3, circonstances... particulieres, R, particulieres et generales circonstances.--=274=, 31, de recommencer, R, à recommencer.--=276=, 23, dislaier, R, retarder.--=278=, 5, farcir, R *, que farcir.--7, breuuage, R, boisson.--18, desmenbrons, R, dessirons.--35, sa, R, leur.
 
 =280=, 17, la vie, R, l’ame.--19, fort, R, bien.--24, veu, R, sachant.--=282=, 5, qu’on me fait, R *, que ie sens.--8, ausquels, R, ausqueles.--13, exhortoit, R, enhortoit.--19, contre, R, à l’encontre.--20, embesongna, R, embesougnat.--33, fust, R *, soit.--34, La laideur, R, Vne laideur.--34, d’vne vieillesse, R, et vne vieillesse.--=284=, 3, laquelle, D *, si plaisamment.--16, galbe, R, garbe.--21, sagesse, R, par sagesse.--28, rassis, R, prudent.--=286=, 22, paele, R, poele.--=Ch. VI.=--28, pour voir, R, voir.--=288=, 2, esternuent, R, estrenuent.--4, esternuement, R, estrenuement.--16, spécialement, R, et notamment.--22, m’ait, D, au moins.
 
@@ -4321,7 +4382,9 @@ LIVRE TROISIÈME.
 
 =320=, 29, les épaules, R, leurs épaules.--=Ch. VII.=--28, n’est, A, ce.--=324=, 3, donneroit, R, donroit.--8, en la, R, à la.--=326=, 28, feignit, R, feingnit.--33, par terre, R, à terre.--38, s’enialouser, R, s’en ialouser.
 
-=330=, 2, pretendoit à, R, enuioit.--=Ch. VIII.=--22, A, et irremediables.--=332=, 5, similitude, R, exemple.--17, est, R, n’est.--18, à reculons, R, qu’à reculons.--18, conuenance, R, accord.--19, accord, R, similitude.--23, A, aussi bon... meschants.--27, à cette heure, R, asture.--=334=, 2, Mais comme, R, Comme.--=336=, 1, fuyons, A, à.--27, imperieusement, R, imperieuse.--28, Ie prends... souuent, R, Ie preste l’espaule aus reprehantions que l’on faict en mes escris: et les ai souuent changez.--31, ceder, D *, oui, à mes despens.--31, malaisé, R *, certes malaisé.--=338=, 6, opposoit, R, faisoit.--8, victoire, R, gloire.--9, Toutesfois, R, Mais.--33, à ce que ie dits, R, à propos.--37, traitter, R, treter.
+=330=, 2, pretendoit à, R, enuioit.--=Ch. VIII.=--22, A, et irremediables.--=332=, 5, similitude, R, exemple.--17, est,
+R, n’est.--18, à reculons, R, qu’à reculons.--18, conuenance,
+R, accord.--19, accord, R, similitude.--23, A, aussi bon... meschants.--27, à cette heure, R, asture.--=334=, 2, Mais comme, R, Comme.--=336=, 1, fuyons, A, à.--27, imperieusement, R, imperieuse.--28, Ie prends... souuent, R, Ie preste l’espaule aus reprehantions que l’on faict en mes escris: et les ai souuent changez.--31, ceder, D *, oui, à mes despens.--31, malaisé, R *, certes malaisé.--=338=, 6, opposoit, R, faisoit.--8, victoire, R, gloire.--9, Toutesfois, R, Mais.--33, à ce que ie dits, R, à propos.--37, traitter, R, treter.
 
 =340=, 27, voylà, A, vn.--=342=, 18, du langage, R, de langage.--30, nullement, R, rarement.--=344=, 24, poursuy, R, rechercherois.--25, affin, R, pour.--25, affin, R, pour.--26, A, que le... l’imite.--=346=, 13, seul, R, tout seul.--13, de ce, D, mesme.--13, seul, R, tout seul.--17, la riuiere courre, R, courre la riuiere.--19, De vray, R, Voyre mais.--30, retorquables à, R, contournables vers.--31, bien dit, R, dit.--32, bien, R, tres.--34, le iour, R, du iour.--38, d’entendement, D, et gentil personnage.--39, autant, R, aussi.--=348=, 1, A, du registre.--5, ennuyeux, R, enuieux.--5, la prerogatiue, R, les prerogatiues.--7, s’il... faudroit, R, S’ils entandoint latin il leur faudroit.--10, ne dis, R, n’en tans.--11, tache, R, coulpe.--13, A, et seuere.--15, ce neantmoins à l’oster, R, à l’oster ce neantmoins.
 
@@ -4379,7 +4442,8 @@ XI.=--2, doiuent, R, deuoint.--29, resuassoit, R, rauassois.--=528=, 1, presuppo
 =590=, 27, seule, R, la seule.--30, religions, non, R, relligions nous.--=592=, 6, vne apparence, R, vn port.--10, celle, R, celuy.--33, mon soupçon, R, ma supçon.--=594=, 3, l’interpretation, R, interpretation.--17, enuieux, R, ialoux.--20, en, R, dans.--20, dans, R, en.--26, remonte, R, remonta.--36, dispersé, R, desparti.--=596=, 6, harquebusier, R, harquebousier.--9, harquebusade, R, harquebousade.--28, lendemain, R, l’endemain.--33, indiscrete liberté, R, liberté indiscrete.--=598=, 9, punition, R, vengence.--11, laideur, R, haine.--12, abhorrer, R, hayr.--18, De mesme qu’, R, Comme.--=Ch.
 XIII.=--27, A, de beaucoup.--27, plus vil, R, moins digne.
 
-=600=, 2, conference, R, ressemblance.--=602=, contrat, R, vn contrat.--=604=, 9, et redoutons, R, redoutons.--26, sur qui, R, auquel.--36, contraire, R, rebours.--=606=, 3, à soye, R, de soye.--19, raccourcissement, R, racourciment.--20, ou, A, signe.--23, A, et tourneuire.--31, on, R, l’on.--42, commentaires, R, commenteres.--=608=, 2, s’entent, R, s’antent.--10, leurs ouurages, R, leur ouurage.--29, d’Hydra, R, de Hydra.--30, dist, R, fit.--33, tu nous en apportes, R, en voicy.
+=600=, 2, conference, R, ressemblance.--=602=, contrat, R, vn contrat.--=604=, 9, et redoutons, R, redoutons.--26, sur qui,
+R, auquel.--36, contraire, R, rebours.--=606=, 3, à soye, R, de soye.--19, raccourcissement, R, racourciment.--20, ou, A, signe.--23, A, et tourneuire.--31, on, R, l’on.--42, commentaires, R, commenteres.--=608=, 2, s’entent, R, s’antent.--10, leurs ouurages, R, leur ouurage.--29, d’Hydra, R, de Hydra.--30, dist, R, fit.--33, tu nous en apportes, R, en voicy.
 
 =610=, 7, bout, R, coin.--=614=, 6, estrené, R *, aussi estrené.--=616=, 15, peut, R, sauroit.--19, gouuernement, R, son gouuernement.--24, peint, R, trop peint.--28, robuste, D, vertu.--29, A, quiete.
 
@@ -6381,7 +6445,8 @@ Ne craignons point d’estimer qu’il y a quelque chose illicite contre les enn
 
 Voyla pourquoy en cette incertitude et perplexité, que nous apporte l’impuissance de voir et choisir ce qui est le plus commode, pour les difficultez que les diuers accidens et circonstances de chaque chose tirent: le plus seur, quand autre consideration ne nous y conuieroit, est à mon aduis de se rejetter au party, où il y a plus d’honnesteté et de iustice: et puis qu’on est en doute du plus court chemin, tenir tousiours le droit, =I=, 194.
 
-Il est loysible à vn homme d’honneur, de parler ainsi que les Lacedemoniens, deffaicts par Antipater, sur le poinct de leurs accords:
+Il est loysible à vn homme d’honneur, de parler ainsi que les
+Lacedemoniens, deffaicts par Antipater, sur le poinct de leurs accords:
 Vous nous pouuez commander des charges poisantes et dommageables autant qu’il vous plaira: mais de honteuses, et deshonnestes, vous perdrez vostre temps de nous en commander. Chacun doit auoir iuré à soy mesme, ce que les Roys d’Ægypte faisoient solennellement iurer à leurs iuges, qu’ils ne se desuoyeroient de leur conscience, pour quelque commandement qu’eux mesmes leur en fissent. A telles commissions il y a note euidente d’ignominie, et condemnation, =III=, 92.
 
 IGNORANCE.
@@ -8629,7 +8694,8 @@ CALVITIUS, _Opus chronologicum_.--V. N. =III=, 560, Gibelin.
 
 22, +Homme+.--Cette idée si juste et les termes employés à la rendre si heureux sont passés à l’état d’aphorisme que l’on entend dire sans cesse. Charron s’en est emparé comme de tant d’autres de Montaigne; le chapitre I du premier livre de son ouvrage sur la Sagesse commence ainsi: «L’homme est un sujet merveilleusement divers et ondoyant, et sur lequel il est très malaisé d’y avoir un jugement assuré.»--«L’inconstance des hommes est si variée dans ses effets, qu’on peut essayer de la peindre, même après Pascal» (CHATEAUBRIAND).--Ondoyant et divers est du reste une expression qu’affectionne Montaigne, on la retrouve à diverses reprises dans les Essais, =I=, 300: =II=, 70.
 
-22, +Vniforme+.--Pensée à rapprocher du ch. I du liv. II, où Montaigne traite de l’inconstance de nos actions.
+22, +Vniforme+.--Pensée à rapprocher du ch. I du liv. II, où
+Montaigne traite de l’inconstance de nos actions.
 
 27, +Peine+.--En =79=. Les Mamertins étaient les descendants des mercenaires employés, lors de leurs guerres, par les Syracusains et les Carthaginois. Ramassis de gens sans aveu et de tous les pays, ils s’étaient établis par les armes aux environs de Messine, en Sicile, dont ils avaient fait leur place d’armes, prenant pour nom celui de leur dieu Mamers ou Mars confirmant par là leur résolution de faire la guerre pour la guerre, et, de fait, ne vivant que de brigandage.--Lors de la guerre civile entre Marius et Sylla, ils avaient embrassé le parti du premier à l’instigation de l’un de leurs orateurs (que Plutarque nomme Stenon dans l’_Instruction pour ceux qui manient affaires d’état_, Stennius dans les _Apophthegmes_, Stenis dans la _Vie de Pompée_), ce qui avait attiré sur eux Pompée, lieutenant du second.
 S’étant tout d’abord réclamés de leur privilège, ils s’étaient attiré cette réponse: «Que parlez-vous de lois à qui porte l’épée?»--Lors de la reddition de Calais aux Anglais, en 1347, Eustache de S.-Pierre a renouvelé l’acte de dévouement de Sténon à l’égard de ses concitoyens.
@@ -8740,7 +8806,8 @@ DIODORE DE SICILE, I, 6.--«Il est étonnant et regrettable, lit-on dans l’Enc
 
     MALHERBE.
 
-On ne saurait dire toutefois que, même de nos jours, la mémoire des Chefs d’État qui, abusant de leur irresponsabilité constitutionnelle, laissent tout faire, échappe à toute sanction. La simple énonciation d’une quelconque de ces mentions, suivant le cas: «Panama, Fachoda, Algésiras, Grèves universelles, Expulsion des congrégations, Suppression de l’enseignement religieux, Confiscation des biens de l’Église, Accroissement des monopoles, Déficit,etc...», au revers d’une médaille à leur effigie, en dira plus à la postérité que toutes les polémiques de l’époque.
+On ne saurait dire toutefois que, même de nos jours, la mémoire des Chefs d’État qui, abusant de leur irresponsabilité constitutionnelle, laissent tout faire, échappe à toute sanction. La simple énonciation d’une quelconque de ces mentions, suivant le cas: «Panama, Fachoda, Algésiras, Grèves universelles, Expulsion des congrégations,
+Suppression de l’enseignement religieux, Confiscation des biens de l’Église, Accroissement des monopoles, Déficit,etc...», au revers d’une médaille à leur effigie, en dira plus à la postérité que toutes les polémiques de l’époque.
 
 7, +Loix+.--Comparaison tirée des corporations de métiers: le maître et le compagnon.
 
@@ -8800,7 +8867,8 @@ Ce fut un des plus grands hommes de guerre de France; il avait été fait conné
 
 7, +Mort+.--Ce ne furent pas les seules excentricités de ce prince, recommandable du reste sous bien des rapports. Il avait fait faire son cercueil, y avait joint le drap mortuaire et tous les objets nécessaires à ses funérailles, le tout disposé dans un coffre dont il avait la clef et que, dans les dernières années de sa vie, on portait à sa suite dans tous ses voyages. A sa mort, occasionnée, comme celle de son père, pour avoir mangé immodérément du melon, il ordonna qu’on lui coupât les cheveux, qu’on lui arrachât les dents, qu’on les broyât et les réduisît en cendres, et que son corps fût enfermé dans un sac rempli de chaux vive.
 
-13, +Religion+.--Cyrus, fils de Cambyse, seigneur perse, et de Mandane, fille d’Astyage, roi des Mèdes, commanda d’abord les armées de Cyaxare, fils et successeur d’Astyage; puis, se rendant indépendant, se fit nommer roi des Perses qui depuis longtemps étaient sous la domination des Mèdes (=560=). Peu à peu, il agrandit son empire, défit Crésus, roi de Lydie, à la bataille de Thymbrée (=548=), et s’annexa ses états; s’empara de Babylone (=538=); hérita de la Médie, et devint ainsi le maître d’un empire qui embrassait la majeure partie de l’Asie.
+13, +Religion+.--Cyrus, fils de Cambyse, seigneur perse, et de
+Mandane, fille d’Astyage, roi des Mèdes, commanda d’abord les armées de Cyaxare, fils et successeur d’Astyage; puis, se rendant indépendant, se fit nommer roi des Perses qui depuis longtemps étaient sous la domination des Mèdes (=560=). Peu à peu, il agrandit son empire, défit Crésus, roi de Lydie, à la bataille de Thymbrée (=548=), et s’annexa ses états; s’empara de Babylone (=538=); hérita de la Médie, et devint ainsi le maître d’un empire qui embrassait la majeure partie de l’Asie.
 C’était un prince brave, énergique, qui ne demandait aux vaincus qu’obéissance et tribut, et respectait leurs institutions. On ignore quelle fut sa fin; Xénophon, dont Montaigne adopte la version, le fait mourir âgé, entouré de ses enfants; selon Hérodote, il fut tué dans une expédition contre les Massagètes, peuple de la Scythie, et son corps étant resté entre leurs mains, Thomyris leur reine, dont le fils avait péri peu auparavant, lui fit couper la tête et plonger dans une outre pleine de sang, en disant: «Monstre, abreuve-toi de ce sang dont tu as toujours été altéré» (=530=).--Le fait mentionné ici dans les Essais est relaté par Xénophon (_Cyropédie_, VIII, 7).
 
 14, +Grand+.--L’éd. de 88 porte «grand prince», ce que confirme la suite du récit.
@@ -9062,7 +9130,8 @@ CHAPITRE X.
 
 13, +Pense+.--On en disait autant de Cazalis, député de la noblesse aux États généraux de 1789.
 
-21, +Part+.--Le même reproche de «sentir l’huile» fut fait à Démosthène par Pythéas, autre orateur, critiquant par là en lui la préparation excessive de ses discours, ce qui ne l’empêchait pas d’être le premier orateur de son temps et peut-être de tous les temps.--«L’improvisation ne s’improvise pas; il faut une longue préparation et des méditations approfondies pour parler d’abondance.»
+21, +Part+.--Le même reproche de «sentir l’huile» fut fait à
+Démosthène par Pythéas, autre orateur, critiquant par là en lui la préparation excessive de ses discours, ce qui ne l’empêchait pas d’être le premier orateur de son temps et peut-être de tous les temps.--«L’improvisation ne s’improvise pas; il faut une longue préparation et des méditations approfondies pour parler d’abondance.»
 
 31, +Fortuites+.--C’était le cas de Mirabeau, le grand orateur de ces mêmes États généraux de 1789; la contradiction l’enflammait. Au début ses vues étaient confuses, sa parole entrecoupée, mais, peu à peu, avec la discussion et les interruptions, la lumière se faisait dans son esprit, ses expressions se précisaient, s’accentuaient, et son génie oratoire et politique se faisait jour et s’imposait.
 
@@ -9101,7 +9170,8 @@ Jupiter, souverain maître des dieux et des hommes, l’était aussi de l’Olym
 =76=,
 
 1, +Art+.--CICÉRON, _De Divin._, II, 23.--Les Étrusques (auj.
-Toscans) étaient les grands magiciens de l’Italie, comme les Thessaliens ceux de Grèce, les Chaldéens ceux de l’Asie. L’empereur Julien, lors de son expédition en Perse, avait avec lui des aruspices toscans.
+Toscans) étaient les grands magiciens de l’Italie, comme les
+Thessaliens ceux de Grèce, les Chaldéens ceux de l’Asie. L’empereur Julien, lors de son expédition en Perse, avait avec lui des aruspices toscans.
 
 7, +Fortuite+.--Platon, dans sa République, V, 8, etc., veut en effet que les chefs du gouvernement fassent en sorte que les plus excellents hommes soient mariés avec les plus excellentes femmes, et de même les hommes les plus méprisables avec des femmes de leur caractère; mais que la chose soit décidée par une espèce de sort, ménagé avec tant d’artifice, que ces derniers s’en prennent à la fortune, dont la part dans son système est pourtant faite très restreinte, et non à leurs gouvernants.
 
@@ -9227,7 +9297,8 @@ Ce chapitre a le nº XVI dans les éd. ant. et l’ex. de Bordeaux.
 
 =90=,
 
-12, +Charge+.--«Qui donna jamais à l’erreur le nom de crime?» SÉNÈQUE.--Plutarque rapporte à ce propos ce mot d’Archélaüs, roi de Macédoine. On l’animait un jour contre quelqu’un qui, par mégarde, avait jeté de l’eau sur lui: «Ce n’est pas moi qu’il a mouillé, dit le Prince, mais celui pour qui il m’a pris.»
+12, +Charge+.--«Qui donna jamais à l’erreur le nom de crime?»
+SÉNÈQUE.--Plutarque rapporte à ce propos ce mot d’Archélaüs, roi de Macédoine. On l’animait un jour contre quelqu’un qui, par mégarde, avait jeté de l’eau sur lui: «Ce n’est pas moi qu’il a mouillé, dit le Prince, mais celui pour qui il m’a pris.»
 
 18, +Emmy+.--Au milieu, du latin _in medio_, d’où vient aussi midi, _medius dies_, et même minuit, _media nox_.
 
@@ -9393,7 +9464,8 @@ Un proverbe italien dit dans le même sens: «Louez la vie après la mort, et le
 
 =104=,
 
-1, +Corinthe+.--Denys le Jeune, tyran de Syracuse, en ayant été chassé, se retira à Corinthe, où, pour subsister, il se fit maître d’école, =343=.--En 1793, lors de la Révolution, le duc d’Orléans, depuis Louis-Philippe roi de France, donna pendant huit mois, pour pouvoir vivre, des leçons de mathématiques et de géographie, à Reiguenau (Suisse).
+1, +Corinthe+.--Denys le Jeune, tyran de Syracuse, en ayant été chassé, se retira à Corinthe, où, pour subsister, il se fit maître d’école, =343=.--En 1793, lors de la Révolution, le duc d’Orléans, depuis Louis-Philippe roi de France, donna pendant huit mois, pour pouvoir vivre, des leçons de mathématiques et de géographie, à
+Reiguenau (Suisse).
 
 8, +Marché+.--Sous le règne de Louis XII, qui l’y avait fait enfermer (1500); on montre encore dans les ruines du château la chambre, en contre-bas du sol, où il fut détenu.
 
@@ -9415,7 +9487,8 @@ Un proverbe italien dit dans le même sens: «Louez la vie après la mort, et le
 
 16, +Croist+.--De sa croissance, à la fleur de son âge, disons-nous aujourd’hui.--«Celui qu’aiment les dieux, meurt jeune.» MENANDRE.
 
-21, +Course+.--Il semble qu’il soit ici question de Henri de Lorraine, dit le Balafré, duc de Guise, qui aspirait au trône de France et était sur le point d’y parvenir, quand il fut assassiné à Blois, par ordre de Henri III (1588); précisément à l’époque ou peu après, Montaigne a dû écrire ces lignes qui ne se trouvent pas dans l’édition parue cette même année.
+21, +Course+.--Il semble qu’il soit ici question de Henri de
+Lorraine, dit le Balafré, duc de Guise, qui aspirait au trône de France et était sur le point d’y parvenir, quand il fut assassiné à Blois, par ordre de Henri III (1588); précisément à l’époque ou peu après, Montaigne a dû écrire ces lignes qui ne se trouvent pas dans l’édition parue cette même année.
 
 CHAPITRE XIX.
 
@@ -9441,7 +9514,8 @@ C’est que c’est là la vraie division. Combien sont bons, malgré leurs faut
 
 =110=,
 
-14, +Regles+.--Var. des éditions antérieures: _sectes des Philosophes_, au lieu de: «regles».
+14, +Regles+.--Var. des éditions antérieures: _sectes des
+Philosophes_, au lieu de: «regles».
 
 22, +Santé+.--«Ignorant toutes les incommodités de l’humanité, il mourut dans des conditions telles qu’on ne saurait en souhaiter de meilleures», dit Valère Maxime, VIII, 13, en parlant de Xénophyle de Chalcis, philosophe pythagoricien, que Montaigne qualifie musicien.
 
@@ -9482,7 +9556,8 @@ C’est que c’est là la vraie division. Combien sont bons, malgré leurs faut
 
 1, +Terme+.--Les éditions antérieures à 1588 ajoutent: «_et ce fameux Mahumet aussi_.» Ce membre de phrase a disparu, Montaigne s’étant vraisemblablement aperçu de l’inexactitude qu’il commettait, Mahomet n’ayant commencé à prêcher qu’à quarante ans et étant mort à soixante-deux.
 
-6, +Lyon+.--En 1305. Le pape Clément V (Bertrand de Got), que Montaigne appelle son voisin parce qu’il était gascon et qu’il avait été archevêque de Bordeaux, venait d’être couronné à Lyon. Après la cérémonie, retournant à son logis, il traversait la ville à cheval, la tiare sur la tête. Le roi (Philippe le Bel) et successivement ses deux frères avaient tenu la bride de sa monture, et cet honneur venait d’échoir au duc Jean II de Bretagne, quand passant près d’un mur surchargé de spectateurs, le mur s’écroula, le pape fut renversé de cheval, sa tiare tomba; il y eut douze morts, dont le duc de Bretagne, et un grand nombre de blessés, dont le duc de Lorraine qui eut un bras et une cuisse cassés.
+6, +Lyon+.--En 1305. Le pape Clément V (Bertrand de Got), que
+Montaigne appelle son voisin parce qu’il était gascon et qu’il avait été archevêque de Bordeaux, venait d’être couronné à Lyon. Après la cérémonie, retournant à son logis, il traversait la ville à cheval, la tiare sur la tête. Le roi (Philippe le Bel) et successivement ses deux frères avaient tenu la bride de sa monture, et cet honneur venait d’échoir au duc Jean II de Bretagne, quand passant près d’un mur surchargé de spectateurs, le mur s’écroula, le pape fut renversé de cheval, sa tiare tomba; il y eut douze morts, dont le duc de Bretagne, et un grand nombre de blessés, dont le duc de Lorraine qui eut un bras et une cuisse cassés.
 
 7, +Iouant+.--Henri II, blessé à mort, en 1559, dans un tournoi, par le comte de Montgommery, capitaine de ses gardes.
 
@@ -9542,7 +9617,8 @@ Philomènes, par un fou rire que lui causa la vue d’un âne mangeant des figue
 
 3, +Ageret+.--Mademoiselle de Gournay a donné de ce vers de Catulle la traduction suivante: «Quand mon âge fleuri roulait son gai printemps», qui mérite d’être conservée pour sa grâce et la fidélité originale de la traduction. LE CLERC.
 
-11, +Non plus+.--Pas davantage. On trouve dans l’_Horace_ de Corneille cette expression avec la même signification:
+11, +Non plus+.--Pas davantage. On trouve dans l’_Horace_ de
+Corneille cette expression avec la même signification:
 
     «...... Quel malheur si l’amour de sa femme
     Ne peut non plus sur lui, que le mien sur ton âme.»
@@ -9836,7 +9912,8 @@ CHAPITRE XXII.
 
 3, +Coutume+.--Le fait cité est plus ici une question d’habitude que de coutume; la conclusion émise n’en est pas moins juste pour l’une comme pour l’autre: «En amour notamment le lien de l’habitude est bien fort; pour s’en apercevoir, il faut être sur le point de rompre; combien de gens vivent ensemble comme s’ils s’aimaient, faute de pouvoir se passer l’un de l’autre.» Mme DE RIEUX.--«Le mariage doit combattre sans trêve, ni repos, ce monstre qui dévore tout, l’habitude.» BALZAC.
 
-10, +République+.--Cet antre est aux Enfers, un lieu où, selon PLATON, _République_, VII, toutes les âmes séjournaient après la mort, en attendant qu’il fût statué sur leur sort. Celles d’entre elles appelées à retourner sur la terre, libres de choisir tel ou tel genre de vie, choisissaient toujours immanquablement, et c’est ce à quoi il est fait ici allusion, d’après leurs anciennes habitudes.
+10, +République+.--Cet antre est aux Enfers, un lieu où, selon
+PLATON, _République_, VII, toutes les âmes séjournaient après la mort, en attendant qu’il fût statué sur leur sort. Celles d’entre elles appelées à retourner sur la terre, libres de choisir tel ou tel genre de vie, choisissaient toujours immanquablement, et c’est ce à quoi il est fait ici allusion, d’après leurs anciennes habitudes.
 
 12, +Poison+.--Mithridate, roi du Pont, s’était habitué au poison, en en prenant régulièrement à petites doses, dans le but de déjouer les tentatives d’empoisonnement, si bien que, dans sa vieillesse, réduit par les circonstances à se tuer, il essaya en vain de ce moyen.--C’est sur un principe analogue que repose la vaccination, dont la découverte fut due au hasard, et aussi l’emploi de tous les sérums que la science de Pasteur a par déductions créés contre la rage, le croup, etc., ouvrant un champ aux recherches de ses élèves et successeurs, méritant par là d’être considéré comme l’un des bienfaiteurs de l’humanité.--Cette accoutumance toutefois ne s’applique pas à tout, et le czar Pierre le Grand voulut en vain habituer les enfants de ses matelots à ne boire que de l’eau de mer; tous moururent.
 
@@ -10044,7 +10121,8 @@ MYTH.
 
 17, +Impériales+.--Peut-être Waifre ou Hunold, ducs d’Aquitaine à l’époque de Charlemagne... PAUL ÉMILE, historien latin du XVe siècle, dit: «Charlemagne projetait de donner une nouvelle législation à ses peuples, en commençant par ceux de France; un de ceux, gascon, qui l’avaient suivi en Espagne, se prononça et devant l’opposition des conseils tenus à cet effet, ce projet fut abandonné.»
 
-19, +Vende+.--La vénalité des charges de juge, introduite en France en 1526, sous François Ier, par le chancelier Duprat, comme moyen de subvenir à la pénurie du Trésor, a subsisté jusqu’à la Révolution.--Sans demander que ces errements soient rétablis, les juges s’en trouvaient incontestablement plus indépendants, et il serait à désirer aujourd’hui que par mode de recrutement et d’avancement, ils fussent à nouveau affranchis des pouvoirs publics et des pressions que trop souvent ceux-ci exercent sur eux, cherchent à exercer ou passent pour le faire; l’inamovibilité qui leur avait été donnée comme garantie est insuffisante à cet effet, d’autant qu’on ne la respecte même plus.
+19, +Vende+.--La vénalité des charges de juge, introduite en
+France en 1526, sous François Ier, par le chancelier Duprat, comme moyen de subvenir à la pénurie du Trésor, a subsisté jusqu’à la Révolution.--Sans demander que ces errements soient rétablis, les juges s’en trouvaient incontestablement plus indépendants, et il serait à désirer aujourd’hui que par mode de recrutement et d’avancement, ils fussent à nouveau affranchis des pouvoirs publics et des pressions que trop souvent ceux-ci exercent sur eux, cherchent à exercer ou passent pour le faire; l’inamovibilité qui leur avait été donnée comme garantie est insuffisante à cet effet, d’autant qu’on ne la respecte même plus.
 Il faudrait que, du haut en bas de la hiérarchie, le corps judiciaire se recrutât exclusivement par lui-même dans des conditions déterminées par la loi; peut-être alors cours et tribunaux en reviendraient, comme jadis, à ne rendre que des arrêts et non plus des services, alors que les parlements tenaient tête à l’occasion à l’autorité royale et qu’en dépit de la prison et de l’exil, ils se refusaient à l’enregistrement de ses édits quand ils estimaient qu’il y avait abus ou déni de justice.
 
 20, +Payer+.--Nous n’en sommes plus tout à fait là, mais pas loin.
@@ -10127,7 +10205,8 @@ Cette locution viendrait, dit-on, d’une ancienne coutume qui obligeait celui q
 
 29, +Heures+.--Après la bataille de Leuctres, =371=, qui enleva à tout jamais aux Spartiates la prééminence en Grèce, le nombre des fuyards fut considérable, et les lois de Lacédémone les notaient d’infamie; devant l’inconvénient d’avoir un aussi grand nombre de citoyens frappés d’incapacité, alors qu’on avait tant besoin de soldats, Agésilas proposa et fit adopter de laisser dormir les lois ce jour-là, et de leur rendre toute leur autorité le lendemain. PLUTARQUE, _Agésilas et Apophth. des Lacédémoniens_. C’était en fait l’amnistie que nous appliquons si fréquemment à tout propos et souvent hors de propos, accommodée suivant les convenances du parti au pouvoir.
 
-30, +Calendrier+.--Alexandre assiégeait Tyr, =332=. Le devin Aristandre lui annonça à la suite d’un sacrifice que, d’après l’examen des entrailles des victimes, la ville tomberait, dans le mois, en son pouvoir. On était au dernier jour du mois, et les assistants se moquaient de cette impossibilité flagrante. Alexandre, ne voulant pas que la science du devin, dont il usait fréquemment pour faire accepter ses projets par son armée, se trouvât en défaut, ordonna que ce jour, qui était le trentième du mois, fût compté comme seulement le vingt-septième, et sur l’heure il fit sonner les trompettes et donner l’assaut; la ville, assiégée depuis sept mois, fut emportée le jour même. PLUTARQUE, _Alexandre_.
+30, +Calendrier+.--Alexandre assiégeait Tyr, =332=. Le devin
+Aristandre lui annonça à la suite d’un sacrifice que, d’après l’examen des entrailles des victimes, la ville tomberait, dans le mois, en son pouvoir. On était au dernier jour du mois, et les assistants se moquaient de cette impossibilité flagrante. Alexandre, ne voulant pas que la science du devin, dont il usait fréquemment pour faire accepter ses projets par son armée, se trouvât en défaut, ordonna que ce jour, qui était le trentième du mois, fût compté comme seulement le vingt-septième, et sur l’heure il fit sonner les trompettes et donner l’assaut; la ville, assiégée depuis sept mois, fut emportée le jour même. PLUTARQUE, _Alexandre_.
 
 31, +May+.--Cet autre, c’est encore Alexandre. Les Grecs et les Perses se trouvaient en présence sur les bords du Granique; on était au mois de juin (en grec Daisios), et un ancien usage voulait que les rois de Macédoine n’ouvrissent pas les hostilités ce mois-là.
 Alexandre, pour n’être pas arrêté par cette superstition, déclara qu’à l’avenir ce mois serait appelé «second mai» (en grec Artemisios), et, passant outre, livra sa première grande bataille contre les Perses, =334=. PLUTARQUE, _Alexandre_.--Une superstition analogue, qui ne leur permettait pas de se mettre en marche avant la pleine lune, avait empêché les Spartiates de prendre part à la bataille de Marathon, =490=.
@@ -10147,7 +10226,8 @@ CHAPITRE XXIII.
 
 7, +Nostres+.--En 1562; François de Guise, surnommé le Balafré, de la maison de Lorraine. V. N. =I=, 24: Nostres.
 
-31, +Propos+.--Récit tiré de _La Fortune de la Cour_, par DE DAMPMARTIN, courtisan du règne de Henri III.
+31, +Propos+.--Récit tiré de _La Fortune de la Cour_, par DE
+DAMPMARTIN, courtisan du règne de Henri III.
 
 =188=,
 
@@ -10601,7 +10681,8 @@ Quand ils disent, c’est vn homme sçauant, il leur semble tout dire.»
 
 3, +Espices+.--Salaire des vacations de juges, d’expéditions judiciaires, etc. L’usage de qualifier de la sorte la rémunération officieuse de certains services rendus, était fort ancien et avait pour origine la rareté des épices et le cas qu’on en faisait, quand le commerce avec les Indes qui les produit, n’existait pas; on en offrait aux grands seigneurs et en général à ceux dont on avait à reconnaître ou se ménager les bons offices. Cette redevance, passée dans les mœurs, a été plus tard convertie en argent; elle n’est pas à confondre avec ce que nous appelons aujourd’hui épingles ou encore pots de vin qui sont des dons illicites, sollicités abusivement et consentis pour obtenir des passe-droits.
 
-16, +Epicharmus+.--Dans les _Stromates_ (mélanges) de CLÉMENT D’ALEXANDRIE, II; et dans PLUTARQUE, _De la Sagacité des animaux_.
+16, +Epicharmus+.--Dans les _Stromates_ (mélanges) de CLÉMENT
+D’ALEXANDRIE, II; et dans PLUTARQUE, _De la Sagacité des animaux_.
 
 17, +Empennées+.--Arrangées, préparées à l’instar des flèches que l’on garnit de plumes, ou des traits qu’on munissait d’ailerons, pour les empêcher de tourner sur eux-mêmes et faire qu’ils aient plus de portée et de justesse.
 
@@ -10666,7 +10747,8 @@ Quand ils disent, c’est vn homme sçauant, il leur semble tout dire.»
 
 =250=,
 
-2, +Besongne+.--Henri IV partageait ce sentiment d’estime que Montaigne avait pour Plutarque: «Il me sourit toujours d’une fraîche nouveauté, écrivait-il à Marie de Médicis; c’est un ami; il m’a dit à l’oreille beaucoup de maximes excellentes pour ma conduite et pour le gouvernement de mes affaires.»
+2, +Besongne+.--Henri IV partageait ce sentiment d’estime que
+Montaigne avait pour Plutarque: «Il me sourit toujours d’une fraîche nouveauté, écrivait-il à Marie de Médicis; c’est un ami; il m’a dit à l’oreille beaucoup de maximes excellentes pour ma conduite et pour le gouvernement de mes affaires.»
 
 2, +Mille+.--Add. des éd. ant.: _et mille_.
 
@@ -10862,7 +10944,8 @@ Notons encore que l’enfant ne peut plus tout apprendre, qu’il faut choisir, 
 
 15, +Soleil+.--SEXTUS EMPIRICUS, _Pyrrh. Hyp._, I, 14.
 
-19, +Cocqs+.--PLUTARQUE, _De l’envie et de la haine_, vers le commencement.--Alexandre le Grand frémissait, dit-on, au seul toucher d’une pêche; Turenne se trouvait mal, assure-t-on, s’il voyait une araignée: petites faiblesses de grands homme, si cela est exact.--Jacques Ier d’Angleterre, qu’on ne saurait mettre sur le même rang, se trouvait mal, dit-on encore, à la vue d’une épée nue; peut-être était-ce le souvenir de sa mère qui l’obsédait.--Plusieurs membres de la famille de Candale, avec laquelle Montaigne était lié, et c’est probablement à eux qu’il fait allusion ici, ne pouvaient supporter l’odeur de la pomme.--Ambroise Paré en dit autant de Wladislas, roi de Pologne, et cite des exemples de l’horreur inspirée par le pain, les œufs, les légumes, les chats, les souris, les araignées, etc...--Les cas de ces singulières antipathies et autres analogues sont fort nombreux, en voici quelques autres: Alaüs Borrichius cite un cabaretier qui frémissait et se couvrait d’une sueur froide, quand il voyait du vinaigre; une demoiselle qui ne pouvait regarder une plume, sans jeter des cris; un gentilhomme écossais qui pleurait à l’aspect d’une anguille.--Le maréchal de Brézé s’évanouissait à la vue d’un lapin; la fièvre s’emparait d’Erasme, dès qu’il voyait ou sentait du poisson; Joseph Scaliger tremblait en apercevant du lait, et ne pouvait souffrir davantage le cresson; l’illustre mathématicien Cardan avait horreur des œufs; Ladislas Jagellon redoutait les pommes; si l’on faisait sentir ce fruit à un sieur La Chesnaye, secrétaire de François Ier, le sang s’échappait en abondance de ses narines; on cite des gens que le froissement d’une robe de soie fait tomber en pâmoison.--Samuel Pelissius parle d’un homme qui se troublait et divaguait, quand il voyait de la salade; un autre éprouvait une douleur aiguë quand on parlait des pieds ou de ce qui s’y rapporte, bas, souliers, etc., et cette douleur cessait dès qu’on parlait de la tête ou de ce qui s’y rapporte, cheveux, etc...--Henri III ne pouvait demeurer dans une chambre où était un chat; le maréchal de Schomberg avait la même aversion.--Un conseiller au parlement de Bordeaux avait été si effrayé à la vue d’un hérisson qu’il crut, pendant plus de deux ans, que ses entrailles étaient dévorées par cet animal.--D’après Pierius Valerianus, l’odeur des roses faisait évanouir le cardinal Caraffa; il en dit autant d’un cardinal de Cordoue, d’un évêque de Breslau; et ce qui est plus particulier, il cite un espagnol, Dom Juan Rual de Polemaque, sur lequel entendre prononcer le mot _Lana_ produisait le même effet.--Balzac a écrit: «La rose est mon inclination, comme c’était l’aversion de M. le chevalier de Guise»; Catherine de Médicis ne pouvait non plus en supporter l’odeur.--Le chancelier Bacon tombait en défaillance, quand il y avait une éclipse de lune; le duc d’Epernon quand, dans un repas, on lui servait du levraut; le maréchal d’Albret, du marcassin.--Il existe sur ce sujet deux ouvrages publiés l’un en 1617, l’autre en 1665, le premier de Sagittarius, savant allemand, le second de Martin Schoockius, savant hollandais. PAYEN.
+19, +Cocqs+.--PLUTARQUE, _De l’envie et de la haine_, vers le commencement.--Alexandre le Grand frémissait, dit-on, au seul toucher d’une pêche; Turenne se trouvait mal, assure-t-on, s’il voyait une araignée: petites faiblesses de grands homme, si cela est exact.--Jacques Ier d’Angleterre, qu’on ne saurait mettre sur le même rang, se trouvait mal, dit-on encore, à la vue d’une épée nue; peut-être était-ce le souvenir de sa mère qui l’obsédait.--Plusieurs membres de la famille de Candale, avec laquelle Montaigne était lié, et c’est probablement à eux qu’il fait allusion ici, ne pouvaient supporter l’odeur de la pomme.--Ambroise Paré en dit autant de
+Wladislas, roi de Pologne, et cite des exemples de l’horreur inspirée par le pain, les œufs, les légumes, les chats, les souris, les araignées, etc...--Les cas de ces singulières antipathies et autres analogues sont fort nombreux, en voici quelques autres: Alaüs Borrichius cite un cabaretier qui frémissait et se couvrait d’une sueur froide, quand il voyait du vinaigre; une demoiselle qui ne pouvait regarder une plume, sans jeter des cris; un gentilhomme écossais qui pleurait à l’aspect d’une anguille.--Le maréchal de Brézé s’évanouissait à la vue d’un lapin; la fièvre s’emparait d’Erasme, dès qu’il voyait ou sentait du poisson; Joseph Scaliger tremblait en apercevant du lait, et ne pouvait souffrir davantage le cresson; l’illustre mathématicien Cardan avait horreur des œufs; Ladislas Jagellon redoutait les pommes; si l’on faisait sentir ce fruit à un sieur La Chesnaye, secrétaire de François Ier, le sang s’échappait en abondance de ses narines; on cite des gens que le froissement d’une robe de soie fait tomber en pâmoison.--Samuel Pelissius parle d’un homme qui se troublait et divaguait, quand il voyait de la salade; un autre éprouvait une douleur aiguë quand on parlait des pieds ou de ce qui s’y rapporte, bas, souliers, etc., et cette douleur cessait dès qu’on parlait de la tête ou de ce qui s’y rapporte, cheveux, etc...--Henri III ne pouvait demeurer dans une chambre où était un chat; le maréchal de Schomberg avait la même aversion.--Un conseiller au parlement de Bordeaux avait été si effrayé à la vue d’un hérisson qu’il crut, pendant plus de deux ans, que ses entrailles étaient dévorées par cet animal.--D’après Pierius Valerianus, l’odeur des roses faisait évanouir le cardinal Caraffa; il en dit autant d’un cardinal de Cordoue, d’un évêque de Breslau; et ce qui est plus particulier, il cite un espagnol, Dom Juan Rual de Polemaque, sur lequel entendre prononcer le mot _Lana_ produisait le même effet.--Balzac a écrit: «La rose est mon inclination, comme c’était l’aversion de M. le chevalier de Guise»; Catherine de Médicis ne pouvait non plus en supporter l’odeur.--Le chancelier Bacon tombait en défaillance, quand il y avait une éclipse de lune; le duc d’Epernon quand, dans un repas, on lui servait du levraut; le maréchal d’Albret, du marcassin.--Il existe sur ce sujet deux ouvrages publiés l’un en 1617, l’autre en 1665, le premier de Sagittarius, savant allemand, le second de Martin Schoockius, savant hollandais. PAYEN.
 
 26, +Boucle+.--C.-à-d. contenir. Métaphore tirée de l’usage où l’on est de boucler une jument par l’interposition d’un anneau pour empêcher qu’elle ne soit saillie, ce qui était également le principe des ceintures de chasteté du moyen âge, dont le musée de Cluny, à Paris, a des spécimens; se dit aussi de quelqu’un jeté en prison.
 
@@ -10898,7 +10981,8 @@ Notons encore que l’enfant ne peut plus tout apprendre, qu’il faut choisir, 
 
 =274=,
 
-2, +Bergamasque+.--Le patois de Bergame passait, du temps de Montaigne, pour le langage le plus grossier de l’Italie.
+2, +Bergamasque+.--Le patois de Bergame passait, du temps de
+Montaigne, pour le langage le plus grossier de l’Italie.
 
 7, +Pas+.--C.-à-d. pas plus que ne fait, que ne sait.--Un emploi analogue du verbe faire se retrouve dans cette expression «si fait», encore en usage: «Vous ne mangez pas?--Si fait (si, je fais l’action de manger)».
 
@@ -11208,7 +11292,8 @@ Hercule et Philoctète, Thésée et Pirithoüs, Oreste et Pylade, Pythias et Dam
 
 15, +Intelligence+.--Tiberius Gracchus avait obtenu le vote d’une loi agraire qui distribuait aux citoyens pauvres les richesses qu’Attale, roi de Pergame, avait laissées au peuple romain; devant la résistance qu’y fit le sénat, un mouvement populaire se produisit dont les adversaires de Tiberius, qui redoutaient son influence, profitèrent pour le faire assassiner au milieu de ses partisans, contre lesquels, lui mort, des poursuites furent exercées, =133=. CICÉRON, _De l’Amitié_, 11; PLUTARQUE, _Vie des Gracques_, 5; VALÈRE MAXIME, IV, 7.
 
-20, +Lælius+.--A semblables questions insidieuses, que dans leur ardeur judiciaire les accusateurs publics sont trop souvent portés à adresser, une seule réponse est à faire, c’est celle que fit Monseigneur Turinaz, évêque de Nancy, poursuivi en justice à l’occasion de faits amenés en France par la loi de séparation de l’Église et de l’État. Le Président du tribunal lui disant à un moment donné: «Et qu’auriez-vous fait, si vous n’aviez été évêque?»--«La question ne se pose pas, répondit le prélat, puisque je suis évêque.»
+20, +Lælius+.--A semblables questions insidieuses, que dans leur ardeur judiciaire les accusateurs publics sont trop souvent portés à adresser, une seule réponse est à faire, c’est celle que fit
+Monseigneur Turinaz, évêque de Nancy, poursuivi en justice à l’occasion de faits amenés en France par la loi de séparation de l’Église et de l’État. Le Président du tribunal lui disant à un moment donné: «Et qu’auriez-vous fait, si vous n’aviez été évêque?»--«La question ne se pose pas, répondit le prélat, puisque je suis évêque.»
 
 24, +Gracchus+.--Les éd. ant. aj.: _de laquelle il se pouuoit respondre comme de la sienne_.--A la suite de cet événement, Blosius, qui ne fut pas autrement inquiété, quitta Rome pour retourner en Asie; mais peu après, il se donna la mort.
 
@@ -11302,7 +11387,8 @@ En somme cette maxime, appliquée à la vie privée, est très discutable; elle 
 
 8, +Seize+.--Les éd. ant. port.: _dixhuict_.
 
-9, +Ouurage+.--Le _Discours sur la servitude volontaire_ que Montaigne renonce à insérer contrairement à ce qu’il s’était proposé au commencement de ce chapitre, parce qu’il venait d’être partiellement publié en Suisse par les Protestants (1578), dans le but de s’en faire une arme contre la royauté. V. N. =I=, 296: _Contre-vn_.
+9, +Ouurage+.--Le _Discours sur la servitude volontaire_ que
+Montaigne renonce à insérer contrairement à ce qu’il s’était proposé au commencement de ce chapitre, parce qu’il venait d’être partiellement publié en Suisse par les Protestants (1578), dans le but de s’en faire une arme contre la royauté. V. N. =I=, 296: _Contre-vn_.
 
 18, +Iouant+.--C’est ce que dit CORNELIUS NEPOS d’Épaminondas: «Il était tellement respectueux de la vérité, qu’il ne mentit jamais même en jouant.»
 
@@ -11317,7 +11403,8 @@ CHAPITRE XXVIII.
 
 31, +Chapitre XXVIII+.--Ce chapitre n’est à proprement parler que la dédicace à Madame de Grammont de vingt-neuf sonnets de La Boétie, élégie amoureuse à l’imitation de Pétrarque, composée dans la jeunesse de l’auteur et aussi faible dans la forme que dans le fond. Ils ont été supprimés, comme n’étant pas de Montaigne, dans la plupart des éditions postérieures à celle de 1588. Nous en aurions fait autant, s’il était bien prouvé que la mention écrite, à la vérité de sa main, sur l’exemplaire de Bordeaux: «Ces vingt neuf sonnets d’Estienne de la Boétie, qui estoient mis en ce lieu, ont esté despuis imprimez avec ses œuures», et qui figure, à l’exclusion des dits sonnets, sur l’édition originale de 1595, témoignait incontestablement qu’il n’avait pas l’intention de les reproduire, auquel cas la dédicace aurait dû disparaître également et ce chapitre tout entier être supprimé. La conserver seule est, comme le font observer Courbet et Royer, une anomalie.
 
-33, +Guissen+.--Diane, vicomtesse de Louvigny, de la maison de Foix, connue avant son mariage sous le nom de la _Belle Corisande d’Andouins_, avait épousé le comte de Grammont et de Guiche, qui mourut au siège de La Fère en 1580. Le nom exact est Guissen, dont par corruption on a fait Guichen, puis Guiche. Devenue veuve, Madame de Grammont devint et demeura longtemps la maîtresse de Henri de Navarre avant son avènement au trône de France. Il en était éperdument amoureux et eut même l’intention de l’épouser; c’est pour aller la retrouver qu’il s’arrêta, au lieu de pousser de l’avant, après la bataille de Coutras et perdit de la sorte le fruit de sa victoire. Du reste, elle le payait de retour et lui fut dévouée toute sa vie; pendant les guerres de la Ligue, elle vendit pour lui ses diamants, engagea ses biens et alla jusqu’à lui envoyer des levées de 20 à 24.000 gascons qu’elle avait enrôlés à ses frais.
+33, +Guissen+.--Diane, vicomtesse de Louvigny, de la maison de
+Foix, connue avant son mariage sous le nom de la _Belle Corisande d’Andouins_, avait épousé le comte de Grammont et de Guiche, qui mourut au siège de La Fère en 1580. Le nom exact est Guissen, dont par corruption on a fait Guichen, puis Guiche. Devenue veuve, Madame de Grammont devint et demeura longtemps la maîtresse de Henri de Navarre avant son avènement au trône de France. Il en était éperdument amoureux et eut même l’intention de l’épouser; c’est pour aller la retrouver qu’il s’arrêta, au lieu de pousser de l’avant, après la bataille de Coutras et perdit de la sorte le fruit de sa victoire. Du reste, elle le payait de retour et lui fut dévouée toute sa vie; pendant les guerres de la Ligue, elle vendit pour lui ses diamants, engagea ses biens et alla jusqu’à lui envoyer des levées de 20 à 24.000 gascons qu’elle avait enrôlés à ses frais.
 
 =320=,
 
@@ -11558,7 +11645,8 @@ PLUTARQUE, _Flaminius_, 3.
 
 23, +Montioies+.--Ou mieux «mont joug», du latin _mons jugum_; ce sont à proprement parler des mouvements de terrain dénommés «croupes» en topographie; cette appellation est fréquente dans les régions montagneuses, notamment dans le Jura; de là vient le nom du château ou fort de Joux, près de Pontarlier.
 
-25, +Païs+.--Arzac est une localité à cinq lieues de Bordeaux.--L’envahissement des sables dans le Médoc est estimé de 20 à 25 mètres par an. On a calculé que depuis l’époque à laquelle remonte la formation de ces dunes (environ 2.500 ans), l’Océan a empiété sur les terres de 80 kilomètres; le fort Cantin, construit en 1754, à plus de 200m en arrière du rivage, est depuis plus de cinquante ans déjà enseveli sous les eaux; dans deux mille ans, les sables atteindraient Bordeaux, si on ne les arrêtait ou s’ils ne s’arrêtaient d’eux-mêmes; on les combat au moyen de plantes à racines nombreuses et traçantes qui les fixent et finissent par les convertir en terres cultivables.
+25, +Païs+.--Arzac est une localité à cinq lieues de
+Bordeaux.--L’envahissement des sables dans le Médoc est estimé de 20 à 25 mètres par an. On a calculé que depuis l’époque à laquelle remonte la formation de ces dunes (environ 2.500 ans), l’Océan a empiété sur les terres de 80 kilomètres; le fort Cantin, construit en 1754, à plus de 200m en arrière du rivage, est depuis plus de cinquante ans déjà enseveli sous les eaux; dans deux mille ans, les sables atteindraient Bordeaux, si on ne les arrêtait ou s’ils ne s’arrêtaient d’eux-mêmes; on les combat au moyen de plantes à racines nombreuses et traçantes qui les fixent et finissent par les convertir en terres cultivables.
 
 29, +Gibaltar+.--Gibraltar. Selon les anciens, ce détroit n’existait primitivement pas: d’après la fable, ce serait Hercule qui aurait ouvert ce passage aux eaux de l’Océan, en séparant les deux monts Abyla et Calpé qui, depuis, furent dénommés «Colonnes d’Hercule». Le nom de Gibraltar qu’il porte aujourd’hui, dérive de l’arabe «Djebel el-Tarik (montagne de Tarik), le premier général musulman qui, le franchissant, envahit l’Espagne, 710.
 
@@ -11644,7 +11732,8 @@ Ambroise Paré, contemporain de Montaigne, en fait souvent mention, mais presque
 
 8, +Interest+.--Contre son intérêt, à son détriment, à ses dépens; cette acception, tout opposée à celle de nos jours, est fréquente dans les Essais.
 
-12, +Pere+.--Ne pouvant avoir d’enfant de Déjotarus son mari, Stratonice, pour ne pas laisser le trône de Galatie sans héritier, le pria d’en chercher auprès d’une autre et choisit elle-même à cet effet, parmi les captives faites à la guerre, une belle jeune fille qui avait nom Electra. PLUTARQUE, _Des vertueux faits des femmes_.--Une reine de Portugal, Elisabeth, prenait sur ses genoux les enfants que son mari avait eus de diverses maîtresses; Diane de Poitiers le faisait pour les enfants de Catherine de Médicis.
+12, +Pere+.--Ne pouvant avoir d’enfant de Déjotarus son mari,
+Stratonice, pour ne pas laisser le trône de Galatie sans héritier, le pria d’en chercher auprès d’une autre et choisit elle-même à cet effet, parmi les captives faites à la guerre, une belle jeune fille qui avait nom Electra. PLUTARQUE, _Des vertueux faits des femmes_.--Une reine de Portugal, Elisabeth, prenait sur ses genoux les enfants que son mari avait eus de diverses maîtresses; Diane de Poitiers le faisait pour les enfants de Catherine de Médicis.
 
 14, +Vsance+.--Usage; de l’italien _usanza_, qui a même signification.
 
@@ -11730,7 +11819,8 @@ BOUCHET.
 
 CHAPITRE XXXIII.
 
-6, +Raison+.--Dans ce chapitre qui est l’analogue du chapitre XXIII de ce même livre, Montaigne semble s’être proposé de prouver que la Providence dirige parfois les événements par une intervention immédiate et directe.--Le mot fortune considéré comme ayant le sens de fatalité, qui se trouve employé ici et ailleurs dans bien d’autres passages des Essais avec cette acception et qu’il eût pu remplacer sans rien changer à son idée par celui-là même de Providence, est un de ceux qui, à Rome, prêtèrent à la censure, lorsque le livre fut examiné par les docteurs moines, ainsi que les appelle l’auteur dans son journal de voyages, lors de son séjour en Italie en 1581. Dans les pays d’inquisition, à Rome surtout, il était défendu de dire _fatum_ ou _fata_ (destin, fatalité). Montaigne se justifie (=I=, 588) d’avoir employé quelques-uns de ces mots prohibés, _verba indisciplinata_, plaidoyer qu’il n’a introduit dans son ouvrage, qu’après son retour de Rome. LE CLERC.
+6, +Raison+.--Dans ce chapitre qui est l’analogue du chapitre
+XXIII de ce même livre, Montaigne semble s’être proposé de prouver que la Providence dirige parfois les événements par une intervention immédiate et directe.--Le mot fortune considéré comme ayant le sens de fatalité, qui se trouve employé ici et ailleurs dans bien d’autres passages des Essais avec cette acception et qu’il eût pu remplacer sans rien changer à son idée par celui-là même de Providence, est un de ceux qui, à Rome, prêtèrent à la censure, lorsque le livre fut examiné par les docteurs moines, ainsi que les appelle l’auteur dans son journal de voyages, lors de son séjour en Italie en 1581. Dans les pays d’inquisition, à Rome surtout, il était défendu de dire _fatum_ ou _fata_ (destin, fatalité). Montaigne se justifie (=I=, 588) d’avoir employé quelques-uns de ces mots prohibés, _verba indisciplinata_, plaidoyer qu’il n’a introduit dans son ouvrage, qu’après son retour de Rome. LE CLERC.
 
 19, +Fortune+.--En 1503. GUICCIARDINI, _Hist. de France_, VI.--Cette autre pire fortune fut qu’à partir de ce moment, le duc de Valentinois, César Borgia, vit renverser sa puissance et tout tourner contre lui. Le pape Jules II, successeur de son père, le fit arrêter et le contraignit à livrer toutes ses forteresses; à peine sorti de prison, il fut arrêté à nouveau par Gonzalve de Cordoue et envoyé au roi d’Espagne qui avait des griefs contre lui. Étant parvenu à s’échapper, il se réfugia auprès du roi de Navarre son beau-frère, et l’ayant accompagné dans une expédition contre l’Espagne, fut tué au siège de Viana, 1507.
 
@@ -11773,7 +11863,8 @@ Valère Maxime et Sénèque disent que c’est d’un assassin que Jason reçut 
 
 15, +Attiques+.--Le mine attique valait 100 drachmes (environ 50 francs).
 
-18, +Prudence+.--N’a-t-on pas vu, lors du cataclysme qui, en septembre 1905, a si fortement éprouvé l’Italie méridionale, à Stefanoconi, dans les Calabres, une famille de quatre personnes ensevelie sous l’effondrement de leur maison; et, quelques heures après, une nouvelle secousse de tremblement de terre faire crouler le clocher voisin qui, tombant sur un mur resté debout, ouvrit une issue à cette famille qui, ainsi, put sortir saine et sauve.
+18, +Prudence+.--N’a-t-on pas vu, lors du cataclysme qui, en septembre 1905, a si fortement éprouvé l’Italie méridionale, à
+Stefanoconi, dans les Calabres, une famille de quatre personnes ensevelie sous l’effondrement de leur maison; et, quelques heures après, une nouvelle secousse de tremblement de terre faire crouler le clocher voisin qui, tombant sur un mur resté debout, ouvrit une issue à cette famille qui, ainsi, put sortir saine et sauve.
 
 21, +Fils+.--APPIEN, _Guerres civiles_, IV.--En 42, sous le triumvirat d’Octave, Antoine et Lépide; Suétone désigne les victimes sous le nom d’Aquilius Florus.
 
@@ -12319,7 +12410,8 @@ Les exemples en ce genre abondent sous la terreur: le général Biron, entre aut
 
 =452=,
 
-2, +Mal+.--CICÉRON, _Tusc._, II, 25, raconte le fait un peu différemment: Pompée venant de Syrie à Rhodes, où se trouvait Posidonius, désirait l’entendre et lui exprimait ses regrets de ne le pouvoir pas, le voyant affecté de douleurs aiguës: «L’état de souffrance où vous me trouvez, lui répondit le philosophe, ne m’empêchera pas de satisfaire à votre désir; il ne sera pas dit qu’un aussi grand homme soit venu inutilement honorer ma retraite de sa présence.» Réponse, ajoute Cicéron, qui fut suivi d’un discours, aussi grave qu’éloquent, sur cette question qu’il n’y a rien de bon que ce qui est honnête.
+2, +Mal+.--CICÉRON, _Tusc._, II, 25, raconte le fait un peu différemment: Pompée venant de Syrie à Rhodes, où se trouvait
+Posidonius, désirait l’entendre et lui exprimait ses regrets de ne le pouvoir pas, le voyant affecté de douleurs aiguës: «L’état de souffrance où vous me trouvez, lui répondit le philosophe, ne m’empêchera pas de satisfaire à votre désir; il ne sera pas dit qu’un aussi grand homme soit venu inutilement honorer ma retraite de sa présence.» Réponse, ajoute Cicéron, qui fut suivi d’un discours, aussi grave qu’éloquent, sur cette question qu’il n’y a rien de bon que ce qui est honnête.
 
 17, +Instant+.--Louis Racine fait dire à ce propos à un épicurien:
 
@@ -12752,7 +12844,8 @@ argument que c’estoit un homme de néant_ (éd. ant. à 88), _peu_ (éd. de
 
 7, +Roys+.--Les éd. ant. aj.: _et les princes_.
 
-12, +Locriens+.--DIODORE DE SICILE, XII, 20.--Une des lois de Zéleucus portait que l’adultère aurait les yeux crevés; son fils ayant été convaincu de ce crime, il voulut lui appliquer la loi; le peuple demanda grâce. Zéleucus condescendit à ses instances, en ne lui faisant crever qu’un œil, dit-on, mais en s’en faisant crever un à lui-même.
+12, +Locriens+.--DIODORE DE SICILE, XII, 20.--Une des lois de
+Zéleucus portait que l’adultère aurait les yeux crevés; son fils ayant été convaincu de ce crime, il voulut lui appliquer la loi; le peuple demanda grâce. Zéleucus condescendit à ses instances, en ne lui faisant crever qu’un œil, dit-on, mais en s’en faisant crever un à lui-même.
 
 17, +Putain+.--Le roi saint Louis ne permettait qu’aux courtisanes de porter des ceintures dorées, d’où le proverbe: «Bonne renommée vaut mieux que ceinture dorée.»
 
@@ -12781,7 +12874,8 @@ CHAPITRE XLIV.
 6, +Pressant+.--PLUTARQUE, _Alexandre_, 7.--Dans la nuit qui précéda la bataille d’Arbelles (=331=), et contrairement à ses habitudes en pareil cas.--Le grand Condé dormit également la veille de la bataille de Rocroy (1643). «Le lendemain à l’heure marquée, il fallut réveiller d’un profond sommeil cet autre Alexandre.» BOSSUET.--Napoléon disait que ce n’était pas là une preuve de grandeur d’esprit, mais de lassitude; lui-même dormit de la sorte la nuit qui précéda Austerlitz
 (1805).
 
-12, +Ronfler+.--PLUTARQUE, _Othon_, 8.--Vaincu à Bébriac (69), Othon, quoiqu’il n’eût pas encore lieu de désespérer, se sacrifia, contre le sentiment de ses soldats qui lui étaient tout dévoués, dans la pensée, qui ne se réalisa pas, de ramener la paix et l’union dans l’empire.--Louis XVI dormit paisiblement la nuit qui précéda son supplice (1793); de même le général Biron, en 1794, le maréchal Ney, en
+12, +Ronfler+.--PLUTARQUE, _Othon_, 8.--Vaincu à Bébriac (69),
+Othon, quoiqu’il n’eût pas encore lieu de désespérer, se sacrifia, contre le sentiment de ses soldats qui lui étaient tout dévoués, dans la pensée, qui ne se réalisa pas, de ramener la paix et l’union dans l’empire.--Louis XVI dormit paisiblement la nuit qui précéda son supplice (1793); de même le général Biron, en 1794, le maréchal Ney, en
 1815.
 
 22, +Partement+.--Départ.--PLUTARQUE, _Caton d’Utique_, 19. V. N. =II=, 586: Ieune Caton.
@@ -12832,11 +12926,13 @@ CHAPITRE XLVI.
 
 5, +Benoist+.--Jehan était souvent, au moyen âge, employé comme synonyme de sot, innocent, badaud; on dit encore de nos jours, dans le même sens: «Jeanjean»;--Guillaume se disait parfois, comme terme de mépris, des gens dont on ne faisait pas grand cas;--Benoist et Benêt se prononçaient de même façon et avaient même signification, qu’a conservée l’épithète de «benêt», niais ridicule.
 
-8, +Guillaumes+.--Quatorze rois d’Égypte portèrent le nom de Ptolémée; huit rois d’Angleterre celui de Henri; neuf rois de France, à l’époque de Montaigne, s’étaient appelés Charles; la Flandre a eu neuf de ses comtes du nom de Baudoin; l’Aquitaine, dix de ses ducs du nom de Guillaume.
+8, +Guillaumes+.--Quatorze rois d’Égypte portèrent le nom de
+Ptolémée; huit rois d’Angleterre celui de Henri; neuf rois de France, à l’époque de Montaigne, s’étaient appelés Charles; la Flandre a eu neuf de ses comtes du nom de Baudoin; l’Aquitaine, dix de ses ducs du nom de Guillaume.
 
 10, +Venu+.--Guienne ne vient pas de Guillaume, mais de l’ancien nom romain du pays, _Aquitania_, dont on a fait d’abord Aquienne, et ensuite la Guyenne.
 
-18, +Nom+.--Guillaume le Breton (conseiller intime de Philippe-Auguste), étant venu à Rouen, invita à manger chez lui, le jour de la fête de son saint patron, tous les chevaliers portant ce nom; il s’en trouva trois cents.
+18, +Nom+.--Guillaume le Breton (conseiller intime de
+Philippe-Auguste), étant venu à Rouen, invita à manger chez lui, le jour de la fête de son saint patron, tous les chevaliers portant ce nom; il s’en trouva trois cents.
 
 19, +Seruiteurs+.--C’est la très grande affluence de gens du même nom, se distinguant parfois, mais pas toujours, par des surnoms ou des sobriquets, qui, lors des croisades, au XIIe siècle, introduisit en France, pour permettre de s’y reconnaître, l’usage des noms de famille.
 Chez les anciens, ce nom n’existait pas davantage, toutefois, dans les grandes familles, le nom de l’un des ancêtres qui avait marqué était quelquefois conservé, et si ses descendants ne le portaient pas toujours, il servait néanmoins à indiquer qu’il en faisait partie, tels les Séleucides en Grèce, la gens Fabia à Rome, et même les Mérovingiens, les Carlovingiens dans l’ancienne France. Cela se retrouve encore chez les Orientaux; mais, en outre, au nom de chacun s’accole d’une façon indissoluble l’indication de qui il est fils:
@@ -12884,8 +12980,10 @@ Atman ben Mohamed (Atman fils de Mohamed).
 
 26, +Bon+.--C.-à-d. ceci est important.
 
-28, +Connestable+.--Ce nom que nous écrivons Guesclin, se trouve écrit dans les actes publics de l’époque: Glecquin, Gléaquin, Glayaquin, Glesquin, Gleyquin, Claikin, etc... MICHELET.--En dehors des formes que signale Montaigne, MÉNAGE en a relevé nombre d’autres:
-Guéclin, Gayaquin, Guesquinius, Guesclinius, Guesquinas, etc...--Dans ses _Mémoires_, III, 70, FROISSART rapporte, sur l’origine de Duguesclin et de son nom, qu’un chevalier breton lui conta qu’au temps où Charlemagne combattait en Espagne les rois maures qui en étaient les maîtres, l’un de ces rois, du nom d’Aquin, passa par mer en Bretagne, débarqua à Vannes, conquit le pays et, pour affermir sa conquête et au besoin assurer sa retraite, construisit non loin de là, sur le bord de la mer, une tour «moult belle», qu’on appela le Glay. Charlemagne, de retour de son expédition, se porta contre Aquin qui, vaincu, s’enfuit en si grande hâte, qu’en se rembarquant, il oublia un de ses enfants qui dormait dans la tour. L’enfant fut porté à Charlemagne qui le fit baptiser; Roland et Olivier furent ses parrains; et, en souvenir de ces diverses circonstances, il reçut le nom d’Olivier du Glay-Aquin et de lui serait issu Bertrand du Guesclin. V. N. =I=, 32: Auuergne.
+28, +Connestable+.--Ce nom que nous écrivons Guesclin, se trouve écrit dans les actes publics de l’époque: Glecquin, Gléaquin,
+Glayaquin, Glesquin, Gleyquin, Claikin, etc... MICHELET.--En dehors des formes que signale Montaigne, MÉNAGE en a relevé nombre d’autres:
+Guéclin, Gayaquin, Guesquinius, Guesclinius, Guesquinas, etc...--Dans ses _Mémoires_, III, 70, FROISSART rapporte, sur l’origine de
+Duguesclin et de son nom, qu’un chevalier breton lui conta qu’au temps où Charlemagne combattait en Espagne les rois maures qui en étaient les maîtres, l’un de ces rois, du nom d’Aquin, passa par mer en Bretagne, débarqua à Vannes, conquit le pays et, pour affermir sa conquête et au besoin assurer sa retraite, construisit non loin de là, sur le bord de la mer, une tour «moult belle», qu’on appela le Glay. Charlemagne, de retour de son expédition, se porta contre Aquin qui, vaincu, s’enfuit en si grande hâte, qu’en se rembarquant, il oublia un de ses enfants qui dormait dans la tour. L’enfant fut porté à Charlemagne qui le fit baptiser; Roland et Olivier furent ses parrains; et, en souvenir de ces diverses circonstances, il reçut le nom d’Olivier du Glay-Aquin et de lui serait issu Bertrand du Guesclin. V. N. =I=, 32: Auuergne.
 
 30, +D’Alsinois+.--François Ier avait fait à son sujet cet assez mauvais jeu de mots: «Pauvre comte qui ne possède que six noix.»
 
@@ -12947,7 +13045,8 @@ Outre leur général, les vainqueurs y perdirent 6.000 hommes; les vaincus 12.00
 
 =524=,
 
-1, +Iournée+.--PLUTARQUE, _Pyrrhus_, 8; le texte grec porte Mégaclès.--En =278=, à la bataille d’Asculum. Ayant observé qu’il était l’objet d’attaques personnelles de l’ennemi, Pyrrhus avait donné son manteau et ses armes à Mégaclès, un de ses amis, dont lui-même avait pris l’armure. Ces attaques se poursuivant, Mégaclès, qu’on prenait pour le roi, finit par succomber, et la nouvelle de la mort du roi se répandant, faillit compromettre le succès de la journée: l’ardeur des Romains s’en accrut, tandis que les siens s’en trouvaient découragés, ce qui amena Pyrrhus à se multiplier en combattant à découvert pour que chacun fût à même de constater qu’il existait encore. V. =I=, 494 et N.
+1, +Iournée+.--PLUTARQUE, _Pyrrhus_, 8; le texte grec porte
+Mégaclès.--En =278=, à la bataille d’Asculum. Ayant observé qu’il était l’objet d’attaques personnelles de l’ennemi, Pyrrhus avait donné son manteau et ses armes à Mégaclès, un de ses amis, dont lui-même avait pris l’armure. Ces attaques se poursuivant, Mégaclès, qu’on prenait pour le roi, finit par succomber, et la nouvelle de la mort du roi se répandant, faillit compromettre le succès de la journée: l’ardeur des Romains s’en accrut, tandis que les siens s’en trouvaient découragés, ce qui amena Pyrrhus à se multiplier en combattant à découvert pour que chacun fût à même de constater qu’il existait encore. V. =I=, 494 et N.
 Italie.
 
 3, +Particuliere+.--Nelson, au combat de Trafalgar (1805), paré de toutes ses décorations, était facilement reconnaissable.--Henri IV se distinguait également bien au milieu des siens: «Si vous perdez vos enseignes, cornettes ou guidons, ralliez-vous à mon panache blanc, leur disait-il, à la bataille d’Ivry (1590); vous le trouverez toujours au chemin de l’honneur et de la victoire.»
@@ -13228,7 +13327,8 @@ CHAPITRE L.
 
 =554=,
 
-27, +Eschecs+.--Le jeu d’échec ayant été inventé, dit-on, par Palamède, lors de la guerre de Troie, il est possible qu’Alexandre l’ait pratiqué.
+27, +Eschecs+.--Le jeu d’échec ayant été inventé, dit-on, par
+Palamède, lors de la guerre de Troie, il est possible qu’Alexandre l’ait pratiqué.
 
 32, +Autre+.--Socrate.
 
@@ -13252,7 +13352,8 @@ CHAPITRE LI.
 
 8, +Paroles+.--Ce chapitre a été traduit, vers 1689, en langage de l’époque par M. DE PLASSAC.
 
-10, +Pied+.--Ce mot est d’Agésilas. PLUTARQUE, _Apophth. des Lacédémoniens_.
+10, +Pied+.--Ce mot est d’Agésilas. PLUTARQUE, _Apophth. des
+Lacédémoniens_.
 
 13, +Thucydidez+.--Non l’historien, mais le chef à Athènes du parti aristocratique contre Périclès; frappé d’ostracisme en =444=, c’est alors qu’il se trouvait à Sparte; le fait est rapporté par PLUTARQUE, _Périclès_, 5.
 
@@ -13652,7 +13753,8 @@ Ceux qui en tiennent pour cette version, s’appuient sur le membre de phrase qu
 
 =608=,
 
-4, +Distinguo+.--Terme de logique, emprunté du latin, signifiant: _Je distingue_, qui se retrouvait à tous propos dans les discussions scolastiques, faisant le pendant de ces deux autres: _Concedo_ (_j’accorde_, _j’admets_) et _Nego_ (_je nie_, _je n’admets pas_).
+4, +Distinguo+.--Terme de logique, emprunté du latin, signifiant: _Je distingue_, qui se retrouvait à tous propos dans les discussions scolastiques, faisant le pendant de ces deux autres: _Concedo_
+(_j’accorde_, _j’admets_) et _Nego_ (_je nie_, _je n’admets pas_).
 
 17, +Assaut+.--Devant l’ennemi, l’homme est retenu par l’honneur et le devoir; sa mort est exaltée à l’avance; s’il recule, c’est l’infamie et il a pour témoin l’armée entière; dans son lit, aucun de ces mobiles ne le soutient, sa pensée le reporte vers ce qu’il a sujet de regretter, son entourage gémit, l’au-delà l’inquiète, souvent ses idées sont affaiblies; les circonstances sont absolument différentes, il est naturel que l’état d’âme s’en ressente.
 
@@ -13860,7 +13962,8 @@ Il n’est question qu’à la fin de ce chapitre de ce qui fait l’objet de so
 
 26, +Contestations+.--Dans ce chapitre, l’auteur penche visiblement pour le suicide; mais ne voulant pas mettre les théologiens contre lui, il débute en rééditant son adhésion à tout ce qui, chez eux, est de principe, ainsi qu’il agit chaque fois qu’il va émettre une proposition tant soit peu hardie et en opposition avec les idées en cours, déclarant que telle n’est pas sa croyance et qu’il ne fait qu’enquérir et débattre.--J.-J. ROUSSEAU, dans ses fameuses lettres pour et contre le suicide (_Nouvelle Héloïse_, liv. II, lettres 1 et 2), a puisé ici plusieurs des arguments qu’il met en avant.
 
-26, +Philippus+.--En =338=, après la bataille de Chéronée.--Cet exemple et les suivants sont tirés de PLUTARQUE, _Apophth. des Lacédémoniens_.
+26, +Philippus+.--En =338=, après la bataille de Chéronée.--Cet exemple et les suivants sont tirés de PLUTARQUE, _Apophth. des
+Lacédémoniens_.
 
 30, +Agis+.--Agis I, roi de Sparte.
 
@@ -13996,7 +14099,8 @@ EUSÈBE, _Hist. ecclés._, VIII, 14, toutefois celui-ci ne la nomme pas, quoique
 
 21, +Nerua+.--TACITE, _Ann._, VI, 26.
 
-34, +Garde+.--«Une femme ne cèle que ce qu’elle ne sait pas.» Proverbe.--Caton l’Ancien disait qu’il fallait se repentir de trois choses seulement: révéler son secret à une femme; passer un jour dans l’oisiveté; aller par mer dans un endroit accessible par terre.
+34, +Garde+.--«Une femme ne cèle que ce qu’elle ne sait pas.»
+Proverbe.--Caton l’Ancien disait qu’il fallait se repentir de trois choses seulement: révéler son secret à une femme; passer un jour dans l’oisiveté; aller par mer dans un endroit accessible par terre.
 
 35, +Corps+.--Auguste avait exprimé devant Fulvius ses regrets de laisser l’empire à Tibère son beau-fils et l’idée que, parfois, il avait de revenir sur sa détermination. Fulvius rapporta le fait à sa femme, et celle-ci à Livie, femme d’Auguste et mère de Tibère, qui vint récriminer. Aussi, le lendemain, quand Fulvius vint le saluer, lui disant suivant sa coutume: «Dieu te garde, César», Auguste lui répondit: «Dieu te fasse sage, Fulvius». Il comprit de suite par là que lui d’abord, sa femme ensuite, avaient trop parlé. PLUTARQUE, _Du trop parler_, 9.--TACITE, _Ann._, I, 5, rapporte également le fait; mais il l’attribue à un nommé Fabius Maximus et ne dit pas que sa femme se tua, mais seulement qu’à ses funérailles on l’entendit s’accuser d’être la cause de sa mort.
 
@@ -14006,7 +14110,8 @@ EUSÈBE, _Hist. ecclés._, VIII, 14, toutefois celui-ci ne la nomme pas, quoique
 
 19, +De là+.--De Capoue, ou de la Campanie, comme dit TITE-LIVE, _Ann._, XXVI, 15.
 
-33, +Consul+.--Lors de la reprise de Capoue par les Romains (=211=).--D’après une autre version, Jubellius Taurea ne se serait pas tué lui-même; compris au nombre de ceux condamnés à périr, il aurait simplement à ce moment apostrophé le consul Quintus Fulvius. Tite-Live rapporte également qu’au moment où le supplice de ces sénateurs s’apprêtait, on remit au consul un courrier arrivant de Rome, contenant un sénatus-consulte leur faisant grâce, et que Fulvius, le pressentant, remit à l’ouvrir jusqu’à ce que l’exécution fût terminée.
+33, +Consul+.--Lors de la reprise de Capoue par les Romains
+(=211=).--D’après une autre version, Jubellius Taurea ne se serait pas tué lui-même; compris au nombre de ceux condamnés à périr, il aurait simplement à ce moment apostrophé le consul Quintus Fulvius. Tite-Live rapporte également qu’au moment où le supplice de ces sénateurs s’apprêtait, on remit au consul un courrier arrivant de Rome, contenant un sénatus-consulte leur faisant grâce, et que Fulvius, le pressentant, remit à l’ouvrir jusqu’à ce que l’exécution fût terminée.
 
 39, +Vie+.--Ce fait semble se rapporter non à une ville des Indes, mais à celle des Marmaréens, peuplade qui occupait sur les frontières de la Lycie un rocher fortifié. Ayant attaqué l’arrière-garde d’Alexandre, celui-ci revint sur ses pas et mit le siège devant leur forteresse; convaincus bientôt de l’inutilité de toute résistance, ses défenseurs décidèrent de tuer enfants, femmes et vieillards, de mettre le feu aux maisons, d’exécuter ensuite une sortie et de se sauver dans les montagnes voisines, ce qu’ils firent (=334=). DIODORE DE SICILE,
 XXVII, 18.
@@ -14538,7 +14643,8 @@ Dans sa comédie des «Remplaçantes», M. Brieux combat ces mêmes errements si
 
 =50=,
 
-2, +Fille+.--NICÉPHORE, XII, 34.--Ses histoires éthiopiques qui comprennent entre autres l’histoire amoureuse de _Théagène et Charyclée_, qu’appréciait tellement Racine que, dit-on, il la savait par cœur. Le fait raconté par Montaigne est contredit par BAYLE, _Héliodore_.
+2, +Fille+.--NICÉPHORE, XII, 34.--Ses histoires éthiopiques qui comprennent entre autres l’histoire amoureuse de _Théagène et
+Charyclée_, qu’appréciait tellement Racine que, dit-on, il la savait par cœur. Le fait raconté par Montaigne est contredit par BAYLE, _Héliodore_.
 
 20, +Estudes+.--Ce genre de peine, qui ne s’applique plus aujourd’hui, s’est longtemps maintenu de pratique courante; et, jusqu’à la Révolution, on condamnait au feu et on brûlait un peu partout, en France, en Angleterre, aussi bien qu’à Rome, les livres frappés d’interdit et notamment ceux entachés d’hérésie.--En 1735, Voltaire eut ses Lettres philosophiques, ou Lettres anglaises, brûlées à Paris par la main du bourreau; et en 1760, il en fut de même, à Genève, de l’_Émile_ de J.-J. Rousseau.
 
@@ -14568,7 +14674,8 @@ Epaminondas).
 1, +Estre+.--Tous deux en eurent: Alexandre en eut un, Hercule, de Barsine, fille d’Artabase, du sang des rois d’Arménie, ce fils atteignit l’âge de dix-sept ans; et un autre posthume, Alexandre, de Roxane, fille d’un satrape de Perse. Cassandre, fils d’Antipater, les fit mourir tous deux avec leurs mères (V. N. =III=, 14: Possession).
 L’histoire conserve encore le souvenir d’un troisième, né de Cléophis, reine d’un royaume des Indes, qui reçut son nom et régna sur les états de sa mère.--De César, on connaît Césarion, qu’il eut de Cléopâtre (V. N. =II=, 634: Cæsarion); on lui attribuait aussi la paternité de Brutus, l’un de ses assassins, fils de Servilia, sœur de Caton d’Utique.
 
-1, +Phidias+.--Ses œuvres les plus célèbres sont: le Jupiter Olympien, les sculptures du Parthénon, dont il fut l’architecte, et la statue de Minerve, qui en surmontait le fronton.
+1, +Phidias+.--Ses œuvres les plus célèbres sont: le Jupiter
+Olympien, les sculptures du Parthénon, dont il fut l’architecte, et la statue de Minerve, qui en surmontait le fronton.
 
 6, +Filles+.--Attila avait un grand nombre de femmes parmi lesquelles se trouvait une de ses filles, nommée Esca; ces alliances incestueuses n’étaient pas réprouvées par les Huns.--Dans des conditions particulières, l’histoire des filles de Loth nous présente quelque chose d’analogue (GENÈSE, XIX).
 
@@ -14771,7 +14878,8 @@ Plutarque, à Chéronée, en Grèce.--Le poète anglais DRYDEN (1631 à 1701) a 
 
 4, +De la philosophie... morale+.--Var. des éd. ant.: _des meurs et regles de nostre vie_.
 
-4, +Morale+.--Avant Cicéron, les Romains, si on en excepte Lucrèce, s’étaient peu adonnés à la philosophie, et n’y avaient que médiocrement réussi.
+4, +Morale+.--Avant Cicéron, les Romains, si on en excepte
+Lucrèce, s’étaient peu adonnés à la philosophie, et n’y avaient que médiocrement réussi.
 
 6, +Impudence+.--Allusion à la lettre de Cicéron par laquelle il prie Lucceius d’écrire l’histoire de son consulat de manière à lui mériter les éloges de la postérité (V. =I=, 430 et N. Registres).
 
@@ -14820,7 +14928,8 @@ ABBÉ JAY.
 15, +Souuent+.--Se reporter à ce même dialogue, _De Oratoribus_, 23.
 
 19. +Essem+.--Pour pouvoir, en dehors de la négligence de style
-résultant de la répétition de mots que présente cette phrase, juger exactement de la défectuosité de sa prononciation qu’incrimine Montaigne, il faudrait l’entendre dire avec celle de l’époque que nous ne connaissons guère, faute de données suffisantes sur ce point.
+résultant de la répétition de mots que présente cette phrase, juger exactement de la défectuosité de sa prononciation qu’incrimine
+Montaigne, il faudrait l’entendre dire avec celle de l’époque que nous ne connaissons guère, faute de données suffisantes sur ce point.
 
 20, +Bale+.--C.-à-d. la lecture des historiens est mon passe-temps le plus agréable, celui où je me complais davantage; métaphore tirée du jeu de paume, où, quand la balle vous arrive de côté droit, elle est plus facile à renvoyer.--Les éditions antérieures présentent cette variante: _Les historiens sont le vray gibier de mon estude, car ils sont plaisans et aysez: et quant et quant la consideration des natures et conditions de diuers hommes, les coustumes des nations differentes, c’est le vray suiect de la science morale_, au lieu de: «Les historiens... menacent».
 
@@ -15010,7 +15119,8 @@ Rendu à la liberté, après être resté un mois en leur pouvoir, il arma quelq
 
 9, +Nous+.--Nous, chrétiens, qui croyons à l’immortalité de l’âme.
 
-31, +Changée+.--L’exemplaire de Bordeaux donne, de la main de Montaigne, une variante de cet épisode: «Ces iours passés... l’avoir changée» (lig. 12 à 31), lequel n’existe pas dans les éditions antérieures. En se reportant au relevé de ces variantes (fasc. E), on aura un spécimen relativement étendu de l’orthographe personnelle de l’auteur des Essais, et la comparaison des deux textes ne laissera aucun doute sur la supériorité de celui de 1595.
+31, +Changée+.--L’exemplaire de Bordeaux donne, de la main de
+Montaigne, une variante de cet épisode: «Ces iours passés... l’avoir changée» (lig. 12 à 31), lequel n’existe pas dans les éditions antérieures. En se reportant au relevé de ces variantes (fasc. E), on aura un spécimen relativement étendu de l’orthographe personnelle de l’auteur des Essais, et la comparaison des deux textes ne laissera aucun doute sur la supériorité de celui de 1595.
 
 =104=,
 
@@ -15297,7 +15407,8 @@ Observons, en passant, que cette rime, dans les deux premiers vers, de Montaigne
 
 7, +Crocodile+.--Appelé aussi alligator, reptile de l’ordre des sauriens, amphibie à quatre pattes de la forme d’un énorme lézard, mais atteignant jusqu’à 3 et 4 mètres de longueur; se rencontre sur les bords de grands cours d’eau de la zone tropicale en Afrique, en Asie et en Amérique; le crocodile était à Thèbes, en Égypte, l’objet d’une grande vénération.
 
-13, +Faire+.--Ce fait s’est rencontré en Allemagne (Gaspard Hauser), en France (le sauvage de l’Aveyron), et on pourrait en citer d’autres.--Gaspard Hauser qui, de 1828 à 1833, excita vivement l’attention en Bavière, fut découvert à l’âge apparent de 15 à 16 ans; il semblait n’avoir jamais rien vu, rien appris, être absolument étranger à la vie commune; il n’avait aucune idée du temps, des distances, était presque inconscient de ses mouvements.--Le sauvage de l’Aveyron, enfant trouvé en 1800 dans les forêts de cette région, pouvait avoir une dizaine d’années, il se trouvait physiquement et moralement en même état que Gaspard Hauser; il fut placé à l’institution des sourds et muets, où plusieurs années de soins assidus parvinrent à éveiller, mais bien faiblement, son intelligence et le langage.
+13, +Faire+.--Ce fait s’est rencontré en Allemagne (Gaspard
+Hauser), en France (le sauvage de l’Aveyron), et on pourrait en citer d’autres.--Gaspard Hauser qui, de 1828 à 1833, excita vivement l’attention en Bavière, fut découvert à l’âge apparent de 15 à 16 ans; il semblait n’avoir jamais rien vu, rien appris, être absolument étranger à la vie commune; il n’avait aucune idée du temps, des distances, était presque inconscient de ses mouvements.--Le sauvage de l’Aveyron, enfant trouvé en 1800 dans les forêts de cette région, pouvait avoir une dizaine d’années, il se trouvait physiquement et moralement en même état que Gaspard Hauser; il fut placé à l’institution des sourds et muets, où plusieurs années de soins assidus parvinrent à éveiller, mais bien faiblement, son intelligence et le langage.
 
 22, +Oyseaux+.--C.-à-d. ne conversons-nous pas avec eux dans un autre langage et en employant d’autres termes qu’avec les oiseaux.
 
@@ -15328,7 +15439,8 @@ Montaigne, dans cette controverse, semble pencher pour l’affirmative, au point
 
 36, +Mary+.--Chacun, dit HÉRODOTE, V, 5, a plusieurs femmes; lorsqu’il vient à mourir, il s’élève entre elles de grandes contestations pour savoir celle qu’il aimait le mieux; ses amis s’intéressent vivement à la dispute. Celle en faveur de qui on s’est prononcé reçoit les éloges de l’assistance; son plus proche parent l’immole ensuite sur le tombeau de son mari et on l’enterre avec lui; les autres femmes sont très affligées de cette préférence, qui est pour elles un très grand affront.--Voir aussi POMPONIUS MELA, II, 3, etc.
 
-40, +Capitaines+.--Le chef des Sotiates, peuple de l’Aquitaine (Gaule), dit CÉSAR, _De Bello Gall._, III, 22, était accompagné de 600 hommes dévoués, liés à lui par un pacte tel qu’ils jouissaient de tous les biens de la vie dont ce chef lui-même avait la jouissance, mais par contre, s’il venait à périr de mort violente, ils participaient à son sort et se tuaient de leurs propres mains; institution à laquelle certains font remonter l’origine du régime féodal.
+40, +Capitaines+.--Le chef des Sotiates, peuple de l’Aquitaine
+(Gaule), dit CÉSAR, _De Bello Gall._, III, 22, était accompagné de 600 hommes dévoués, liés à lui par un pacte tel qu’ils jouissaient de tous les biens de la vie dont ce chef lui-même avait la jouissance, mais par contre, s’il venait à périr de mort violente, ils participaient à son sort et se tuaient de leurs propres mains; institution à laquelle certains font remonter l’origine du régime féodal.
 
 =154=,
 
@@ -15348,7 +15460,8 @@ Montaigne, dans cette controverse, semble pencher pour l’affirmative, au point
 
 =156=,
 
-10, +Sylla+.--Allusion à la maladie pédiculaire dont il mourut (=78=), conséquence des débauches auxquelles il se livra toute sa vie. Cette maladie, connue sous le nom de phtiriase, est très rare; elle est caractérisée par la génération rapide d’une telle quantité de vermine, qu’elle finit par ronger vivant le malheureux atteint de cette affection. Le roi Hérode, l’empereur Galère périrent de la sorte, et les premiers chrétiens y virent une punition céleste du premier pour le massacre des innocents, du second pour la persécution dont eux-mêmes furent l’objet sous le règne de Dioclétien et dont il avait été le principal instigateur; il s’en produirait encore des cas, particulièrement chez les alcooliques invétérés.--PASCAL a exprimé d’une façon analogue cette fragilité de l’homme: «Cromwell allait ravager toute la chrétienté; la famille royale était perdue et la sienne à jamais puissante, sans un petit grain de sable qui se mit dans son urètre; Rome même allait trembler sous lui, mais ce petit gravier qui n’était rien ailleurs, mis en cet endroit, le voilà mort, sa famille abaissée et le roi rétabli.» Seulement, Pascal a fait erreur:
+10, +Sylla+.--Allusion à la maladie pédiculaire dont il mourut
+(=78=), conséquence des débauches auxquelles il se livra toute sa vie. Cette maladie, connue sous le nom de phtiriase, est très rare; elle est caractérisée par la génération rapide d’une telle quantité de vermine, qu’elle finit par ronger vivant le malheureux atteint de cette affection. Le roi Hérode, l’empereur Galère périrent de la sorte, et les premiers chrétiens y virent une punition céleste du premier pour le massacre des innocents, du second pour la persécution dont eux-mêmes furent l’objet sous le règne de Dioclétien et dont il avait été le principal instigateur; il s’en produirait encore des cas, particulièrement chez les alcooliques invétérés.--PASCAL a exprimé d’une façon analogue cette fragilité de l’homme: «Cromwell allait ravager toute la chrétienté; la famille royale était perdue et la sienne à jamais puissante, sans un petit grain de sable qui se mit dans son urètre; Rome même allait trembler sous lui, mais ce petit gravier qui n’était rien ailleurs, mis en cet endroit, le voilà mort, sa famille abaissée et le roi rétabli.» Seulement, Pascal a fait erreur:
 Cromwell n’est pas mort de la pierre, mais de la fièvre.
 
 11, +Empereur+.--Du latin _imperator_, titre qui se décernait, à Rome, aux généraux victorieux; c’est le sens dans lequel il est employé ici.
@@ -15942,14 +16055,16 @@ Montaigne a été ici induit en erreur par une incorrection qui subsiste dans qu
 
 30, +Stoiciens+.--Péripatéticiens, V. N. =I=, 32: Aristote, et =I=, 82: Peripatéticiens;--Epicuriens, V. N. =I=, 30: L’aduenir;--Stoiciens, V. N. =I=, 18: Stoiques.
 
-33, +Academiciens+.--École philosophique fondée à Athènes, par Platon, vers =388=; elle tirait son nom d’un jardin, devenu promenade publique, ayant appartenu primitivement à un certain Academus et dans lequel Platon donnait ses leçons.--On compte trois Académies: la première, ou Académie ancienne, avait pour base les enseignements de Socrate, transmis et érigés en système par Platon: elle admettait l’existence d’un Dieu, d’une Providence, l’immortalité de l’âme; au point de vue moral, elle considérait la raison humaine comme impuissante à nous donner la solution précise de toutes les questions en présence desquelles l’homme se trouve, et indiquait dans l’ordre moral la pratique du bien, comme le plus sûr moyen d’arriver au bonheur; dans les arts, le beau, comme l’idéal du but à poursuivre;
+33, +Academiciens+.--École philosophique fondée à Athènes, par
+Platon, vers =388=; elle tirait son nom d’un jardin, devenu promenade publique, ayant appartenu primitivement à un certain Academus et dans lequel Platon donnait ses leçons.--On compte trois Académies: la première, ou Académie ancienne, avait pour base les enseignements de Socrate, transmis et érigés en système par Platon: elle admettait l’existence d’un Dieu, d’une Providence, l’immortalité de l’âme; au point de vue moral, elle considérait la raison humaine comme impuissante à nous donner la solution précise de toutes les questions en présence desquelles l’homme se trouve, et indiquait dans l’ordre moral la pratique du bien, comme le plus sûr moyen d’arriver au bonheur; dans les arts, le beau, comme l’idéal du but à poursuivre;
 Aristote, qui plus tard fonda l’école des Péripatéticiens, Speusippe, Xénocrate, Crantor en firent partie. La deuxième, ou Académie moyenne, fondée vers =244=, par Arcésilas, posait en principe qu’en rien on ne peut arriver à la certitude. La troisième, ou Académie nouvelle, fondée par Carnéade, vers =160=, sans tomber dans un scepticisme absolu, enseignait que l’on ne peut atteindre qu’au probable.--Ces principes se modifièrent encore par la suite, avec Philon notamment qui, vers l’an =88=, revint à la doctrine de Platon et s’efforça de la concilier avec le stoïcisme.
 
 37, +Epechistes+.--Qui hésitent, qui s’abstiennent de juger; qualification donnée aux sceptiques et que Montaigne explique un peu plus loin.--V. N. =II=, 208: Pyrrho, et _Lexique_ au mot Sceptiques.
 
 38, +Homere+.--Auteur de l’_Iliade_ et de l’_Odyssée_, considérées toutes deux comme les chefs-d’œuvre de l’épopée. On ne sait que peu de chose de lui; la tradition le représente vieux et aveugle, errant de ville en ville et récitant ses vers; certains ont contesté son existence et émis l’idée que ces deux poèmes résument les œuvres éparses d’une époque fabuleuse de la Grèce.--Dans l’_Iliade_, Homère chante les effets de la colère d’Achille, les malheurs des Grecs au siège de Troie pendant la retraite de ce héros et la vengeance terrible qu’il tire du meurtre de Patrocle son ami. On y admire la grandeur des conceptions, la beauté et la simplicité du plan, la hardiesse de l’imagination, la richesse et la sublimité des images.--Dans l’_Odyssée_, il raconte les aventures d’Ulysse errant de contrée en contrée après la prise de Troie, et le retour de ce prince dans son royaume d’Ithaque. Le plan en est régulier, l’imagination moins éclatante, mais un vif intérêt et une séduisante naïveté vous captivent.--Ces deux poèmes, en dehors de leur beauté intrinsèque, avaient pour les anciens le mérite de renfermer les traditions théologiques, les noms et l’origine des peuples, la description et la situation des pays, et, à ce titre, jouissaient chez eux, sous ces divers rapports, d’une grande autorité.
 
-38, +Sages+.--Thalès, Solon, Bias, Chilon, Cléobule, Pittacus, Périandre; quelques-uns substituent à ce dernier Myson, d’autres Anacharsis, bien que celui-ci fût scythe; ils s’occupaient surtout de morale et de politique.
+38, +Sages+.--Thalès, Solon, Bias, Chilon, Cléobule, Pittacus,
+Périandre; quelques-uns substituent à ce dernier Myson, d’autres Anacharsis, bien que celui-ci fût scythe; ils s’occupaient surtout de morale et de politique.
 
 39, +Archilochus+.--Aussi méchant que licencieux dans ses poésies; il fut banni par plusieurs villes qui mirent ses écrits en interdit, et il finit par être assassiné; il était cependant tellement estimé pour ses talents poétiques, qu’on le regardait presque comme l’égal d’Homère; il ne reste de lui que quelques fragments de poésie.
 
@@ -16041,7 +16156,8 @@ V. N. =II=, 276: Que sçay-ie?
 
 =244=,
 
-5, +Fantasies+.--Socrate entendant Platon lire son dialogue de Lysis, ou de l’Amitié, se serait écrié: «Dieux! que de choses ce jeune homme me prête!» Et, en effet, Platon a mis sous le nom de son maître beaucoup de choses que celui-ci n’a jamais dites. DIOGÈNE LAERCE.
+5, +Fantasies+.--Socrate entendant Platon lire son dialogue de
+Lysis, ou de l’Amitié, se serait écrié: «Dieux! que de choses ce jeune homme me prête!» Et, en effet, Platon a mis sous le nom de son maître beaucoup de choses que celui-ci n’a jamais dites. DIOGÈNE LAERCE.
 
 26, +Verité+.--Add. de 88: _Car au bout de ses discours, il venoit à s’escrier..._
 
@@ -16100,7 +16216,8 @@ XVII, 23.
 
 D’une façon générale la religion qui répond à un des besoins essentiels de l’humanité (car à qui a la foi, elle donne un but à la vie), est un soutien et une consolation dans ses épreuves, en est aussi l’agent moralisateur par excellence, et personne jusqu’ici n’a rien trouvé en approchant qui comme efficacité soit de nature à lui être substitué. «S’il n’existait pas, il faudrait l’inventer», a-t-on dit de Dieu; on peut en dire autant de la religion, et bien aveugles sont ceux qui le nient, bien criminels ceux qui la combattent. Si son action est bienfaisante, et en conscience le contraire n’est pas soutenable, qu’importe ce que sont ses dogmes et ses mystères! ses ennemis au nom de la raison les taxent de superstition, de mystifications, peut-être, mais qu’opposer à ce fait qu’il y a parmi les croyants autant d’intelligences supérieures que parmi ceux qui ne le sont pas?
 
-De nos jours ces derniers, l’emportant dans les conseils du Gouvernement, dans l’espoir de la saper, après en avoir chassé les Congrégations religieuses enseignantes et hospitalières dont, à juste titre, ils redoutaient l’influence pour le triomphe de leurs idées, sont, dans leur aveuglement, arrivés à faire prononcer en France la séparation de l’Église et de l’État. Envisagée à ce seul point de vue, c’est là une lourde faute politique: l’État y perd la main-mise sur le clergé, qu’il avait du fait du Concordat; après quelques années d’épreuve, l’Église, devenue indépendante, sera plus forte que jamais, et aura acquis de pouvoir jouer un rôle politique considérable alors qu’auparavant elle n’en avait aucun. Quel sera ce rôle? Il est douteux qu’elle entre dans le jeu de ceux qui ne rêvent que sa ruine; conservatrice par essence, elle apportera aux conservateurs un point d’appui qui leur fait actuellement défaut, et son action pourra devenir prépondérante si elle a la sagesse de ne s’inféoder plus particulièrement à aucun des partis (monarchiques ou républicains) de cette nuance. Il lui suffira, pour cela, qu’après avoir, par les moyens dont elle dispose, fait de la propagande et stimulé le zèle électoral de tous ses fidèles, restant neutre entre tous les partis conservateurs jusqu’après le premier tour de scrutin, de propos délibéré elle agisse au second tour, avec toute son énergie, exclusivement en faveur de celui d’entre eux, quel qu’il soit, qui, au premier, aura obtenu la majorité, lui ralliant tous ceux sur lesquels son influence a action.
+De nos jours ces derniers, l’emportant dans les conseils du
+Gouvernement, dans l’espoir de la saper, après en avoir chassé les Congrégations religieuses enseignantes et hospitalières dont, à juste titre, ils redoutaient l’influence pour le triomphe de leurs idées, sont, dans leur aveuglement, arrivés à faire prononcer en France la séparation de l’Église et de l’État. Envisagée à ce seul point de vue, c’est là une lourde faute politique: l’État y perd la main-mise sur le clergé, qu’il avait du fait du Concordat; après quelques années d’épreuve, l’Église, devenue indépendante, sera plus forte que jamais, et aura acquis de pouvoir jouer un rôle politique considérable alors qu’auparavant elle n’en avait aucun. Quel sera ce rôle? Il est douteux qu’elle entre dans le jeu de ceux qui ne rêvent que sa ruine; conservatrice par essence, elle apportera aux conservateurs un point d’appui qui leur fait actuellement défaut, et son action pourra devenir prépondérante si elle a la sagesse de ne s’inféoder plus particulièrement à aucun des partis (monarchiques ou républicains) de cette nuance. Il lui suffira, pour cela, qu’après avoir, par les moyens dont elle dispose, fait de la propagande et stimulé le zèle électoral de tous ses fidèles, restant neutre entre tous les partis conservateurs jusqu’après le premier tour de scrutin, de propos délibéré elle agisse au second tour, avec toute son énergie, exclusivement en faveur de celui d’entre eux, quel qu’il soit, qui, au premier, aura obtenu la majorité, lui ralliant tous ceux sur lesquels son influence a action.
 
 20, +Celles+.--Des divinités.--Dans les éd. ant. cette phrase suit immédiatement celle où il est parlé de la divinité inconnue à Athènes, ce qui explique l’interruption d’idée que le texte présente.
 
@@ -16172,7 +16289,8 @@ LXIV, 4.
 
 10, +Amestris+.--PLUTARQUE, _De la superstition_, 13; HÉRODOTE, VII, 114.--Amestris était la femme et non la mère de Xerxès; celle-ci était Atossa, fille de Cyrus.
 
-14, +Themixtitan+.--Ou plutôt Tenuxtitlan, pris souvent pour une divinité, est l’ancien nom de Mexico; ce nom de Mexico (source d’eau) n’était alors lui-même que celui d’une partie de la ville, les Espagnols l’ont appliqué à la ville entière.
+14, +Themixtitan+.--Ou plutôt Tenuxtitlan, pris souvent pour une divinité, est l’ancien nom de Mexico; ce nom de Mexico (source d’eau) n’était alors lui-même que celui d’une partie de la ville, les
+Espagnols l’ont appliqué à la ville entière.
 
 16, +Innocence+.--Ces sacrifices humains, d’enfants et autres, étaient fréquents chez les Mexicains; en une seule fois, rapportent les chroniques, auraient été immolés douze mille prisonniers de guerre.
 Au début de la conquête, des blancs, faits prisonniers ou dont les indigènes s’étaient emparés par surprise, furent sacrifiés de la sorte.
@@ -16281,7 +16399,8 @@ Il avait d’abord écrit:
     «Tu fis dans une guerre et si triste et si longue,
     Périr tant de chrétiens, martyrs d’une diphtongue.»
 
-21, +Donc+.--C’est le raisonnement désigné en scolastique sous le nom de «Sophisme du menteur», attribué par les uns à Zénon (CICÉRON, _Acad._, II, 29; AULU-GELLE, XVIII, 2; etc.), par d’autres à Épaminondas, et qui a été le sujet de discussions innombrables: «Tu dis que tu es un menteur; si tu dis vrai, tu mens; si tu mens, tu ne dis pas vrai; donc tu n’es pas un menteur.»
+21, +Donc+.--C’est le raisonnement désigné en scolastique sous le nom de «Sophisme du menteur», attribué par les uns à Zénon (CICÉRON, _Acad._, II, 29; AULU-GELLE, XVIII, 2; etc.), par d’autres à
+Épaminondas, et qui a été le sujet de discussions innombrables: «Tu dis que tu es un menteur; si tu dis vrai, tu mens; si tu mens, tu ne dis pas vrai; donc tu n’es pas un menteur.»
 
 36, +Que sçay-ie?+--Cette devise et la balance en équilibre, sont devenues l’épigraphe des Essais. Elles figurent pour la première fois dans l’édition de 1635, au-dessous du portrait de Montaigne. Elles caractérisent du reste parfaitement sa philosophie, que peint également bien cette maxime qu’il avait inscrite en grec sur les solives de sa bibliothèque: «Il n’est point de raisonnement auquel on ne puisse opposer un raisonnement contraire.» C’est ce «Que sçay-ie?» qui indignait si fort Pascal et lui a fait dire en parlant de Montaigne: «Il met toutes choses dans un doute si universel et si général, que l’homme doutant même s’il doute, son incertitude roule sur elle-même dans un cercle perpétuel et sans repos, s’opposant également à ceux qui disent que tout est incertain et à ceux qui disent que tout ne l’est pas, parce qu’il ne veut rien assurer. C’est dans ce doute qui doute de soi, et dans cette ignorance qui s’ignore, que consiste l’essence de son opinion. Il ne peut l’exprimer par aucun terme positif; car, s’il dit qu’il doute, il se trahit en assurant au moins qu’il doute, ce qui étant formellement contre ses intentions, il en est réduit à ne s’expliquer que par interrogations, de sorte que, ne voulant pas dire: «Je ne sais», il dit: «Que sais-je?» de quoi il a fait sa devise, en la mettant sous les bassins d’une balance, lesquels pesant les contradictions, se trouvent dans un parfait équilibre; en un mot, il est pur Pyrrhonien.»--Et, ce disant, Pascal était bien dans le vrai, car non seulement Montaigne était pyrrhonien, mais il en a convenu:
 Lors de la reconstruction de son château, après l’incendie de 1885, on a trouvé dans les décombres un jeton de cuivre dont l’empreinte figure au Musée de Périgueux et porte: sur une face les armes de Montaigne entourées du collier de Saint-Michel et l’exergue «MICHEL, SEIGNEVR DE MONTAIGNE»; au revers, dans un écu, une balance dont les plateaux sont horizontaux et la légende «42. 1576 Ἐπέχω» (Je m’abstiens), qui est précisément le mot d’ordre et le principe essentiel de l’école des sceptiques: le chiffre 42 indique l’âge que Montaigne avait alors, en 1576.--Une autre épigraphe: «_Vires acquirit eundo_ (_ses forces s’accroissent au fur et à mesure qu’il va_)», se trouve sur une édition de 1598 et un grand nombre d’autres subséquentes. Elle est écrite de la main même de l’auteur sur l’exemplaire de Bordeaux qui devait servir à la réimpression de l’ouvrage, et cependant elle n’a été reproduite ni sur l’édition de 1595, ni sur celle de 1635, ce qui porte à croire que les éditeurs posthumes de Montaigne, s’inspirant probablement de sa pensée qu’ils avaient été à même de connaître, ne l’ont considérée que comme une idée à laquelle, à la réflexion, il n’aurait pas été donné suite; si exacte fût-elle, puisque le texte primitif allait toujours en augmentant, appliquée à son œuvre par l’auteur lui-même, elle eût dénoté par trop de prétention, escomptant par avance une vogue qui n’est venue que notablement plus tard.
@@ -16300,7 +16419,8 @@ Lors de la reconstruction de son château, après l’incendie de 1885, on a tro
 
 40, +Yeux+.--_Et mesurer à nostre mesure_, ajout. les éd. préc.
 
-41, +Nostres+.--C.-à-d. chrétien comme nous. Il s’agit ici de TERTULLIEN, dans ce passage si connu et si souvent cité dans les discussions théologiques: «_Quis negat Deus esse corpus, etsi spiritus sit?_ (_Qui peut nier que bien qu’esprit, Dieu n’ait aussi un corps?_)» ce qui, à tout prendre, n’est qu’une assertion de rhéteur qui n’éclaire en rien la question.
+41, +Nostres+.--C.-à-d. chrétien comme nous. Il s’agit ici de
+TERTULLIEN, dans ce passage si connu et si souvent cité dans les discussions théologiques: «_Quis negat Deus esse corpus, etsi spiritus sit?_ (_Qui peut nier que bien qu’esprit, Dieu n’ait aussi un corps?_)» ce qui, à tout prendre, n’est qu’une assertion de rhéteur qui n’éclaire en rien la question.
 
 =280=,
 
@@ -16401,7 +16521,8 @@ Ie te fournis de lumiere le iour, à fin que tu veilles; d’ombre la nuict, à 
 
 =292=,
 
-1, +Perscrutent+.--Qui recherchent, scrutent; mot forgé par Montaigne, du latin _perscrutari_, chercher, rechercher avec soin, examiner à fond.
+1, +Perscrutent+.--Qui recherchent, scrutent; mot forgé par
+Montaigne, du latin _perscrutari_, chercher, rechercher avec soin, examiner à fond.
 
 7, +Herbes+.--Montaigne semble dire que le soleil ne tue ni les plantes, ni les herbes; cela se produit dans certaines conditions.
 Pour ce qui est de la pierre qui, dit-il, «ne luit point au feu», on rend facilement incandescent aujourd’hui un caillou avec les hautes températures que l’on obtient avec le four électrique, et on ne peut pas plus fixer ces foyers de 3000° qu’on ne peut regarder fixement le soleil.
@@ -17393,7 +17514,8 @@ CHAPITRE XIV.
 
 28, +Circonference+.--Ces absurdités sont jeux d’écoliers, nous ne connaissons pas le raisonnement captieux démontrant que «_le contenu est plus grand que le contenant_».--Pour prouver que «_le centre d’un cercle est aussi grand que sa circonférence_, on suppose le cercle se déroulant suivant une ligne droite; sa circonférence se développant de A en A’, [Illustration] le centre O vient en O´, or OO´ = AA´. De même acabit sont les problèmes suivants:
 
-«_Le diamètre d’un cercle est égal à sa demi-circonférence._» Observons tout d’abord que dans un cercle les deux demi-circonférences décrites sur les deux moitiés d’un diamètre sont au total égales à la demi-circonférence qui les englobe; [Illustration] appliquant ce principe de proche en proche à toutes les demi-circonférences intérieures que l’on peut construire de la sorte, leur total reste égal à la demi-circonférence extérieure en même temps qu’elles en arrivent à se confondre avec le diamètre.--Si on considère que dans le problème précédent AA´ est égal à trois fois le diamètre, et que la présente démonstration conclut à ce que le diamètre est égal à la demi-circonférence, on en arrive à ce que un égale deux.
+«_Le diamètre d’un cercle est égal à sa demi-circonférence._»
+Observons tout d’abord que dans un cercle les deux demi-circonférences décrites sur les deux moitiés d’un diamètre sont au total égales à la demi-circonférence qui les englobe; [Illustration] appliquant ce principe de proche en proche à toutes les demi-circonférences intérieures que l’on peut construire de la sorte, leur total reste égal à la demi-circonférence extérieure en même temps qu’elles en arrivent à se confondre avec le diamètre.--Si on considère que dans le problème précédent AA´ est égal à trois fois le diamètre, et que la présente démonstration conclut à ce que le diamètre est égal à la demi-circonférence, on en arrive à ce que un égale deux.
 
 Si un égale deux, «_deux égale trois_». Supposons trois nombres a, b, c, tels que: a = b + c. Il en ressort que: 2a = 2b + 2c et aussi 3a = 3b + 3c; de ces deux additions égales en inversant les deux termes de la seconde, on a: 2a + 3b + 3c = 2b + 2c + 3a; de chacun des deux termes de cette dernière retranchons 5a, elle devient 3b + 3c - 3a = 2b + 2c - 2a ou 3 (b + c - a) = 2 (b + c - a); supprimant le facteur commun b + c - a, on a 3 = 2.
 
@@ -17593,7 +17715,8 @@ Cette forteresse elle-même allait tomber aux mains des Barbares qui déjà en e
 
 =458=,
 
-1, +Surnom+.--Ce nom d’Eyquem, que l’auteur qualifie de surnom (mais au XVIe siècle, surnom s’employait souvent comme synonyme de nom), était bel et bien son nom de famille, et il est le premier qui l’ait abandonné.--Son bisaïeul, Ramon Eyquem, habitait le village de Blanquefort en Médoc, à quelques kil. N.-O. de Bordeaux, et avait dans cette dernière ville une maison de commerce de vins, de pastels et de poissons salés, située près du fort du Ha (actuellement le palais de justice), dans l’espace existant entre ce fort et l’église cathédrale de Saint-André. Ce Ramon acheta, en 1478, la maison noble de Montaigne (à environ cinq lieues en aval de Bergerac), dont son arrière-petit-fils prit le nom à l’exclusion du sien, ce qui se faisait et se fait encore communément.--Ce nom d’Eyquem, il est vraisemblable que Montaigne ne l’a supprimé qu’après la mort de son père et après avoir quitté ses fonctions de conseiller, car on trouve encore les deux noms accolés dans le passage du testament de La Boétie où celui-ci lègue ses livres et papiers à M. Michel Ayquem de Montaigne, conseiller, etc.--Ce nom, qui semble venir du flamand _Ecke_ (_chêne_) et du germain _Heim_ (_hameau_, _habitation_), existant en Gascogne et se retrouvant en Angleterre, il est probable que c’est le fait des alliances contractées entre Gascons et Anglais durant les trois siècles pendant lesquels la domination étrangère s’est maintenue dans cette partie du midi de la France.
+1, +Surnom+.--Ce nom d’Eyquem, que l’auteur qualifie de surnom
+(mais au XVIe siècle, surnom s’employait souvent comme synonyme de nom), était bel et bien son nom de famille, et il est le premier qui l’ait abandonné.--Son bisaïeul, Ramon Eyquem, habitait le village de Blanquefort en Médoc, à quelques kil. N.-O. de Bordeaux, et avait dans cette dernière ville une maison de commerce de vins, de pastels et de poissons salés, située près du fort du Ha (actuellement le palais de justice), dans l’espace existant entre ce fort et l’église cathédrale de Saint-André. Ce Ramon acheta, en 1478, la maison noble de Montaigne (à environ cinq lieues en aval de Bergerac), dont son arrière-petit-fils prit le nom à l’exclusion du sien, ce qui se faisait et se fait encore communément.--Ce nom d’Eyquem, il est vraisemblable que Montaigne ne l’a supprimé qu’après la mort de son père et après avoir quitté ses fonctions de conseiller, car on trouve encore les deux noms accolés dans le passage du testament de La Boétie où celui-ci lègue ses livres et papiers à M. Michel Ayquem de Montaigne, conseiller, etc.--Ce nom, qui semble venir du flamand _Ecke_ (_chêne_) et du germain _Heim_ (_hameau_, _habitation_), existant en Gascogne et se retrouvant en Angleterre, il est probable que c’est le fait des alliances contractées entre Gascons et Anglais durant les trois siècles pendant lesquels la domination étrangère s’est maintenue dans cette partie du midi de la France.
 
 4, +Place+.--L’autre nom de Montaigne, c’est Michel, son prénom qui, en effet, pouvait et a dû être attribué à bien d’autres.
 
@@ -17815,7 +17938,8 @@ Lucrèce n’a pas manqué de joindre sur ce point à la force physique la supé
 
 34, +Procerité+.--Haute taille; mot forgé, par Montaigne, du latin _proceritas_, grandeur.
 
-34, +Personnes+.--ARISTOTE, _Politique_, IV, 4, le dit des Éthiopiens; en ce qui concerne les Indiens, c’est Strabon qui rapporte que certains d’entre eux choisissaient pour roi le plus beau d’entre les concurrents.
+34, +Personnes+.--ARISTOTE, _Politique_, IV, 4, le dit des
+Éthiopiens; en ce qui concerne les Indiens, c’est Strabon qui rapporte que certains d’entre eux choisissaient pour roi le plus beau d’entre les concurrents.
 
 =482=,
 
@@ -17946,7 +18070,8 @@ III, vol. =IV=, fasc. A.
 
 23, +Barleduc+.--Lors du voyage que la cour de France y fit en 1559, le roi conduisant en Lorraine Claude de France, sa sœur, mariée au duc Charles III.
 
-24, +René+.--Le père du duc René, le vainqueur de Charles le Téméraire, duc de Bourgogne. C’est ce roi René qui se retira en Provence, ce qui donna lieu au dicton: «Se chauffer à la cheminée du roi René», pour dire: se chauffer au soleil.--On a pensé que l’exhibition de ce portrait avait eu pour objet de donner occasion aux Guise d’entamer un plaidoyer en faveur de leur maison, afin d’obtenir pour l’un des leurs l’investiture qui leur fut octroyée du duché de Bar, lequel duché était distinct de la principauté du même nom qu’ils détenaient déjà et qui à la mort du dit roi René avait fait retour à la couronne de France; du reste François II était inféodé aux Guise dont il avait épousé la nièce, Marie Stuart.
+24, +René+.--Le père du duc René, le vainqueur de Charles le
+Téméraire, duc de Bourgogne. C’est ce roi René qui se retira en Provence, ce qui donna lieu au dicton: «Se chauffer à la cheminée du roi René», pour dire: se chauffer au soleil.--On a pensé que l’exhibition de ce portrait avait eu pour objet de donner occasion aux Guise d’entamer un plaidoyer en faveur de leur maison, afin d’obtenir pour l’un des leurs l’investiture qui leur fut octroyée du duché de Bar, lequel duché était distinct de la principauté du même nom qu’ils détenaient déjà et qui à la mort du dit roi René avait fait retour à la couronne de France; du reste François II était inféodé aux Guise dont il avait épousé la nièce, Marie Stuart.
 
 27, +Creon+.--Crayon; beaucoup de personnes encore prononcent créon, d’après l’orthographe ancienne.
 
@@ -18128,7 +18253,8 @@ Ce chapitre, traduit presque textuellement d’Ammien Marcellin, contient un bel
 
 18, +Creance+.--Une grande partie des ouvrages de cet historien a été perdue, Montaigne en donne l’explication. Nous n’avons que des fragments de ses Annales qui allaient de la mort d’Auguste à celle de Néron; et de ses Histoires qui vont de l’avènement de Galba jusqu’à Nerva. Tacite est universellement regardé comme le plus grand historien des temps anciens; il est grave, profond, énergique, concis sans manquer d’abondance; il peint ses portraits des plus vives couleurs; ses jugements flétrissent le crime et la tyrannie; il est d’ailleurs exact, n’écrivant que ce qu’il a vu ou que des contemporains lui ont raconté.
 
-22, +Julian+.--Était neveu de Constantin le Grand. Envoyé en Gaule avec le titre de César, il fixa son séjour à Lutèce (Paris) et se signala contre les Germains. Élu empereur en 361, il renonça ouvertement au christianisme dans lequel on l’avait élevé, ce qui le fit surnommer l’Apostat (du grec ἀφίσταμαι, se retirer), et fit de vains efforts pour relever le paganisme. Il ne régna que deux ans; durant ce temps, il fit de sages lois, réforma les abus les plus criants, fit la guerre aux Perses, débuta par des succès, mais dut battre en retraite, la région où il avait pénétré ayant été dévastée par l’ennemi et n’offrant plus aucunes ressources; blessé mortellement au cours de cette retraite, il mourut peu après (363).--Dédaigné à la cour dans sa jeunesse, il s’était adonné à l’étude et possédait à fond l’éloquence et la philosophie; il appartenait à l’école des Stoïciens dont il portait le manteau, la longue barbe, en même temps qu’il pratiquait l’austérité de leurs mœurs; jamais sa haine contre le christianisme ne le porta à aucune violence contre les Chrétiens.
+22, +Julian+.--Était neveu de Constantin le Grand. Envoyé en
+Gaule avec le titre de César, il fixa son séjour à Lutèce (Paris) et se signala contre les Germains. Élu empereur en 361, il renonça ouvertement au christianisme dans lequel on l’avait élevé, ce qui le fit surnommer l’Apostat (du grec ἀφίσταμαι, se retirer), et fit de vains efforts pour relever le paganisme. Il ne régna que deux ans; durant ce temps, il fit de sages lois, réforma les abus les plus criants, fit la guerre aux Perses, débuta par des succès, mais dut battre en retraite, la région où il avait pénétré ayant été dévastée par l’ennemi et n’offrant plus aucunes ressources; blessé mortellement au cours de cette retraite, il mourut peu après (363).--Dédaigné à la cour dans sa jeunesse, il s’était adonné à l’étude et possédait à fond l’éloquence et la philosophie; il appartenait à l’école des Stoïciens dont il portait le manteau, la longue barbe, en même temps qu’il pratiquait l’austérité de leurs mœurs; jamais sa haine contre le christianisme ne le porta à aucune violence contre les Chrétiens.
 
 23, +L’apostat+.--«Ce sont deux grands écueils de tout croire et de ne rien croire. Si vous voulez savoir quels étaient Constantin et Julien, ne croyez ni tout le mal qu’on a dit de Julien, ni tout le bien qu’on a dit de Constantin.» CATHERINOT.
 
@@ -18209,7 +18335,8 @@ CHAPITRE XX.
 
 12, +Morbidezza+.--Terme de peinture et de sculpture; mollesse et délicatesse des chairs, en particulier chez la femme et chez l’enfant.
 
-17, +Donnent+.--C’est là une pensée d’ÉPICHARME, conservée par XÉNOPHON, dans ses _Mémoires sur Socrate_, II, 1, 20. Elle a été reproduite par VOITURE: «Pour l’ordinaire, la fortune nous vend bien chèrement ce qu’on croit qu’elle nous donne.» Elle se retrouve chez LA FONTAINE, qui dans son poème de «Philémon et Baucis» semble l’avoir imitée de Voiture:
+17, +Donnent+.--C’est là une pensée d’ÉPICHARME, conservée par
+XÉNOPHON, dans ses _Mémoires sur Socrate_, II, 1, 20. Elle a été reproduite par VOITURE: «Pour l’ordinaire, la fortune nous vend bien chèrement ce qu’on croit qu’elle nous donne.» Elle se retrouve chez LA FONTAINE, qui dans son poème de «Philémon et Baucis» semble l’avoir imitée de Voiture:
 
     «Il lit au front de ceux qu’un vain luxe environne,
     Que la Fortune vend ce qu’on croit qu’elle donne.»
@@ -18470,7 +18597,8 @@ CHAPITRE XXVI.
 
 15, +Quelqu’vn+.--Ce quelqu’un c’est Philoclès, un des généraux d’Athènes, dans la guerre du Péloponnèse, qui, lui-même fait prisonnier un peu plus tard à la bataille d’Ægos Potamos (=404=), fut mis à mort avec 3.000 autres prisonniers. PLUTARQUE, _Lysandre_, 5; XÉNOPHON, _Hist. Gr._, II; etc.
 
-18, +Æginetes+.--En =458=. CICÉRON, _De Off._, III, 11; VALÈRE MAXIME, IX, 2; mais Elien, Plutarque et Xénophon, qui relatent également le fait, disent que ce fut pour les mettre hors d’état de manier la lance, sans les rendre incapables de ramer. Peut-être est-ce en retour que fut rendue à Égine cette loi qui ordonnait de mettre à mort tout Athénien qui aborderait dans l’île, loi dont faillit être victime Platon quand il y fut déporté par ordre de Denys le Tyran; il n’aurait dû son salut qu’à ce que quelqu’un aurait dit par dérision que ce n’était qu’un philosophe, sur quoi on se borna à l’agréer comme esclave.--A certains moments de l’empire romain, on coupa aussi les jarrets aux prisonniers de guerre pour les empêcher de servir plus tard.
+18, +Æginetes+.--En =458=. CICÉRON, _De Off._, III, 11; VALÈRE
+MAXIME, IX, 2; mais Elien, Plutarque et Xénophon, qui relatent également le fait, disent que ce fut pour les mettre hors d’état de manier la lance, sans les rendre incapables de ramer. Peut-être est-ce en retour que fut rendue à Égine cette loi qui ordonnait de mettre à mort tout Athénien qui aborderait dans l’île, loi dont faillit être victime Platon quand il y fut déporté par ordre de Denys le Tyran; il n’aurait dû son salut qu’à ce que quelqu’un aurait dit par dérision que ce n’était qu’un philosophe, sur quoi on se borna à l’agréer comme esclave.--A certains moments de l’empire romain, on coupa aussi les jarrets aux prisonniers de guerre pour les empêcher de servir plus tard.
 
 19, +Lacedemone+.--PLUTARQUE, _Lycurgue_, 14.
 
@@ -18974,11 +19102,13 @@ Sylla mort, il reprend la Narbonnaise et l’Espagne à ses adversaires politiqu
 
 25, +Ventidius+.--César lui confia quelques affaires importantes en Gaule; après la mort du dictateur, il seconda Antoine contre ses meurtriers; postérieurement opposé aux Parthes, il les chassa de l’Asie Mineure (=35=).
 
-28, +Agis+.--Agis III tenta de remettre en vigueur les lois de Lycurgue, d’abolir les dettes, de faire un nouveau partage des terres, mais il échoua et fut mis à mort par l’influence de ceux dont il menaçait les intérêts (=244= à =239=).
+28, +Agis+.--Agis III tenta de remettre en vigueur les lois de
+Lycurgue, d’abolir les dettes, de faire un nouveau partage des terres, mais il échoua et fut mis à mort par l’influence de ceux dont il menaçait les intérêts (=244= à =239=).
 
 28, +Cleomenes+.--Cleomène III, poursuivant l’œuvre d’Agis III son prédécesseur, opéra une révolution à Sparte, égorgea les éphores qui s’y opposaient, détruisit le Sénat, abolit les dettes, effectua un nouveau partage des terres et bannit le luxe. Ayant à combattre les Achéens, d’abord vainqueur, il finit par être vaincu; il passa alors en Égypte pour y chercher des secours, mais déçu dans ses espérances, et peu après menacé dans sa liberté, il fut réduit à se donner la mort.
 
-29, +Lycurgus+.--Les éd. ant. ajoutent: _et Scipion encore à Epaminondas qui estoyent aussi de son rolle_.
+29, +Lycurgus+.--Les éd. ant. ajoutent: _et Scipion encore à
+Epaminondas qui estoyent aussi de son rolle_.
 
 32, +Parangonner+.--Comparer; mot d’étymologie grecque, que les Italiens ont conservé avec le sens qu’il a ici; en français, n’est plus employé que comme terme d’imprimerie.
 
@@ -19449,7 +19579,8 @@ CHAPITRE XXXVI.
 
 12, +Athenæ+.--Vers grec cité par AULU-GELLE, III, 11, et reproduit en latin.--La même incertitude règne sur le lieu de naissance de quelques illustrations semblables: Christophe Colomb est revendiqué par Gênes, Savone, Nervi, Cogoletto, Cuecaro et Calvi. Huit villes se sont disputé l’honneur d’avoir vu naître Cervantès: Madrid, Tolède, Séville, Lucana, Esquivias, Alcazar de San Juan, Consnegra et Alcala de Hénarès.--On ne connaît pas avec certitude où est né Charlemagne.
 
-13, +Alexandre le Grand+.--Fils de Philippe et d’Olympias, eut Aristote pour précepteur et monta sur le trône en =336=. Dès son début, il soumit la Grèce qui, se fiant sur sa jeunesse, avait cru pouvoir secouer le joug que son père lui avait imposé, et détruisit Thèbes de fond en comble. Puis, se faisant nommer généralissime des Grecs contre les Perses, il franchit l’Hellespont avec 30.000 hommes et 5.000 chevaux; défit sur les bords du Granique (=334=) l’armée de Darius roi des Perses et soumit l’Asie Mineure; l’année suivante il le vainquit lui-même à Issus en Cilicie (=333=), et y fit prisonnière sa famille qu’il traita avec générosité; acheva la soumission de la Syrie, de l’Égypte où il fit bâtir Alexandrie, et pénétra jusqu’en Libye où il se fit déclarer fils de Jupiter, par l’oracle d’Ammon. A son retour, il remporta une nouvelle victoire sur Darius (=331=), qui fut bientôt suivie de la mort de ce roi et le rendit maître de toute la Perse. Poursuivant ses conquêtes, il attaqua les Scythes, les Indiens, défit le roi Porus qu’il traita avec magnanimité et s’avança jusqu’à l’Indus. Ses soldats refusant de le suivre plus loin, il revint à Babylone où il mourut d’une fièvre aiguë (=323=), usé qu’il était par les débauches et les excès de toutes sortes.--A sa mort, son corps, après avoir été embaumé et exposé pendant sept jours, fut placé dans un cercueil d’or et transporté, suivant le désir qu’il en avait manifesté, à Alexandrie (Égypte). Sur le chariot qui effectuait le transport et qui était traîné par 64 mulets, attelés à quatre timons, se présentant 8 de front, sur une égale profondeur, s’élevait une chambre sépulcrale monumentale où abondaient l’or, la pourpre et les pierreries. César et Auguste se firent ouvrir son tombeau, et sur sa tête ce dernier plaça une couronne d’or; l’empereur Septime Sévère en interdit l’accès; et, depuis, on ignore ce qu’il est devenu.
+13, +Alexandre le Grand+.--Fils de Philippe et d’Olympias, eut
+Aristote pour précepteur et monta sur le trône en =336=. Dès son début, il soumit la Grèce qui, se fiant sur sa jeunesse, avait cru pouvoir secouer le joug que son père lui avait imposé, et détruisit Thèbes de fond en comble. Puis, se faisant nommer généralissime des Grecs contre les Perses, il franchit l’Hellespont avec 30.000 hommes et 5.000 chevaux; défit sur les bords du Granique (=334=) l’armée de Darius roi des Perses et soumit l’Asie Mineure; l’année suivante il le vainquit lui-même à Issus en Cilicie (=333=), et y fit prisonnière sa famille qu’il traita avec générosité; acheva la soumission de la Syrie, de l’Égypte où il fit bâtir Alexandrie, et pénétra jusqu’en Libye où il se fit déclarer fils de Jupiter, par l’oracle d’Ammon. A son retour, il remporta une nouvelle victoire sur Darius (=331=), qui fut bientôt suivie de la mort de ce roi et le rendit maître de toute la Perse. Poursuivant ses conquêtes, il attaqua les Scythes, les Indiens, défit le roi Porus qu’il traita avec magnanimité et s’avança jusqu’à l’Indus. Ses soldats refusant de le suivre plus loin, il revint à Babylone où il mourut d’une fièvre aiguë (=323=), usé qu’il était par les débauches et les excès de toutes sortes.--A sa mort, son corps, après avoir été embaumé et exposé pendant sept jours, fut placé dans un cercueil d’or et transporté, suivant le désir qu’il en avait manifesté, à Alexandrie (Égypte). Sur le chariot qui effectuait le transport et qui était traîné par 64 mulets, attelés à quatre timons, se présentant 8 de front, sur une égale profondeur, s’élevait une chambre sépulcrale monumentale où abondaient l’or, la pourpre et les pierreries. César et Auguste se firent ouvrir son tombeau, et sur sa tête ce dernier plaça une couronne d’or; l’empereur Septime Sévère en interdit l’accès; et, depuis, on ignore ce qu’il est devenu.
 
 31, +Possession+.--Alexandre ne désigna personne pour lui succéder, se contentant de léguer sa couronne au plus digne. Son empire fut partagé entre ses généraux et ce partage fut la source de guerres longues et sanglantes. Perdiccas, auquel en mourant il avait remis son anneau royal, se considérant de ce fait comme appelé à régner sur l’ensemble, effectua le partage sans rien se réserver pour lui-même en particulier: Séleucus reçut la Syrie et la haute Asie;
 Ptolémée, l’Égypte; Antigone, l’Asie Mineure; Eumène, la Cappadoce et la Paphlagonie; Lysimaque, la Thrace; Antipater, la Macédoine et la Grèce. Quelques-uns, comme Séleucus et Ptolémée, firent souche et leurs dynasties régnèrent jusqu’au moment où, deux ou trois siècles après, leurs états devinrent simples provinces romaines.
@@ -19638,7 +19769,8 @@ _elle deburoit laisser cette charge à ceulx, qui font profession de reigler nos
 
 10, +Empeschement+.--Les éd. ant. port.: _rengregement de mal_.
 
-13, +Quatre+.--Ces quatre frères étaient: Pierre, le père de Montaigne, qui était l’aîné. Thomas, que l’on appelait M. de S.-Michel, parce qu’il était curé de cette paroisse où se trouvait sis le château de Montaigne; il mourut jeune. Pierre minor, dit Seigneur de Gaviac; il succéda aux emplois ecclésiastiques de son frère Thomas et devint chanoine de S.-André et de S.-Seurin de Bordeaux et curé de Lahontan, localité dont il est question plus loin, page 60. Enfin Raymond, Seigneur de Dussaguet, avocat au parlement de Bordeaux.
+13, +Quatre+.--Ces quatre frères étaient: Pierre, le père de
+Montaigne, qui était l’aîné. Thomas, que l’on appelait M. de S.-Michel, parce qu’il était curé de cette paroisse où se trouvait sis le château de Montaigne; il mourut jeune. Pierre minor, dit Seigneur de Gaviac; il succéda aux emplois ecclésiastiques de son frère Thomas et devint chanoine de S.-André et de S.-Seurin de Bordeaux et curé de Lahontan, localité dont il est question plus loin, page 60. Enfin Raymond, Seigneur de Dussaguet, avocat au parlement de Bordeaux.
 
 16, +Mal+.--Et cela lui réussit si mal.
 
@@ -19896,7 +20028,8 @@ On peut essayer de guérir les tuberculeux, on y parviendra peut-être pour nomb
 
 21, +Euenemens+.--Néanmoins, elles réussissent dans quelques heureuses circonstances.
 
-22, +Necessité+.--«Honore les médecins à cause de la nécessité (sous-entendu: où tu es d’y avoir recours),» dit l’ECCLÉSIASTIQUE, XXXVIII, 1; et il ajoute: «parce qu’il est une création du Très-Haut».
+22, +Necessité+.--«Honore les médecins à cause de la nécessité
+(sous-entendu: où tu es d’y avoir recours),» dit l’ECCLÉSIASTIQUE, XXXVIII, 1; et il ajoute: «parce qu’il est une création du Très-Haut».
 
 23, +Asa+.--«Affligé, dit l’ÉCRITURE (II _Paralipomènes_, XVI, 12), d’un mal qui lui tomba sur les pieds et remonta plus haut (probablement la goutte), il n’eut point recours au Seigneur et mit plutôt sa confiance dans la science des médecins.» On croit que par médecins, il faut entendre ici les magiciens, parce qu’alors la plupart des médecins usaient de sortilèges et de superstition, et qu’il est vraisemblable que s’il en eût été autrement, ce reproche ne lui eût pas été adressé.
 
@@ -19908,7 +20041,8 @@ On peut essayer de guérir les tuberculeux, on y parviendra peut-être pour nomb
 
 33, +Sorte+.--Les éd. ant. port.: _me coucher sur le costé droit, si i’ayme autant y estre, que sur le gauche_, au lieu de: «m’abrier... sorte».
 
-36, +Clairet+.--Ancien nom du vin de Bordeaux que, dit-on, les Anglais, qui en sont fort amateurs et gros consommateurs, lui ont conservé et qui vient de ce que, relativement aux autres vins du Midi, il est peu chargé en couleur.
+36, +Clairet+.--Ancien nom du vin de Bordeaux que, dit-on, les
+Anglais, qui en sont fort amateurs et gros consommateurs, lui ont conservé et qui vient de ce que, relativement aux autres vins du Midi, il est peu chargé en couleur.
 
 =66=,
 
@@ -20037,7 +20171,8 @@ CHAPITRE PREMIER.
 
 29, +Iuste+.--Cette cause est celle de la Ligue, confédération du parti catholique sous Henri III, fondée par le duc de Guise, dans le but apparent de défendre la religion contre les Calvinistes; en réalité, pour renverser le roi. Henri IV y mit fin par ses victoires et son abjuration en 1593.
 
-31, +Potest+.--Cette citation ne figure pas ici dans l’ex. de Bordeaux; elle est reproduite dans la présente édition une seconde fois, =III=, 502.
+31, +Potest+.--Cette citation ne figure pas ici dans l’ex. de
+Bordeaux; elle est reproduite dans la présente édition une seconde fois, =III=, 502.
 
 =84=,
 
@@ -20048,7 +20183,8 @@ Montaigne, à son instar, est disposé à faire sa cour aux deux partis en prés
 
 9, +Atticus+.--CORNÉLIUS NÉPOS, _Atticus_, 6.--Atticus s’éloigna de Rome, pendant les guerres civiles, pour ne pas prendre part aux troubles publics. Il se refusa constamment à toute situation officielle et resta constamment lié avec les hommes les plus éminents, quoiqu’ils fussent divisés entre eux, avec Sylla et Cinna, Pompée et César, Antoine et Cicéron, Brutus et Octave. Jouissant d’une grande fortune et d’un grand crédit, il n’en usa que pour faire réparer les injustices et secourir les victimes des divers partis.
 
-17, +Honneste+.--Combien est d’à propos cette appréciation de Montaigne sur la conduite à tenir en cas de troubles. En ces temps, dès qu’il s’en produit, on gémit, on ferme boutique, on se clôt chez soi, on émigre ou encore on va voir, semblant faire cause commune avec les fauteurs de désordre et de la sorte donnant plus d’importance au mouvement et ajoutant à la difficulté de la répression, s’en remettant exclusivement du soin de ramener l’ordre au Gouvernement qui parfois trahit, parfois lâche pied, et en tout cas, n’a pas toujours sous la main de quoi parer au mal, qui va grandissant d’instant en instant.
+17, +Honneste+.--Combien est d’à propos cette appréciation de
+Montaigne sur la conduite à tenir en cas de troubles. En ces temps, dès qu’il s’en produit, on gémit, on ferme boutique, on se clôt chez soi, on émigre ou encore on va voir, semblant faire cause commune avec les fauteurs de désordre et de la sorte donnant plus d’importance au mouvement et ajoutant à la difficulté de la répression, s’en remettant exclusivement du soin de ramener l’ordre au Gouvernement qui parfois trahit, parfois lâche pied, et en tout cas, n’a pas toujours sous la main de quoi parer au mal, qui va grandissant d’instant en instant.
 Il en serait souvent autrement si dès le début chacun s’y employait; en Angleterre, quand le fait se produit, chacun prenant parti a possibilité de s’enrôler momentanément dans la police, à laquelle ce concours immédiat permet la plupart du temps d’étouffer le mal dès qu’il se manifeste. Que ne tente-t-on pareille chose en France! il ne manque pas de gens d’ordre et de cœur pour s’y prêter; sa réalisation serait peut-être plus facile qu’on ne se l’imagine, et procurerait un appoint moral sérieux et effectif qui n’est pas à négliger.--On commence du reste, dans nos grandes villes où les attaques nocturnes vont se multipliant dans une proportion inquiétante, à se faire à l’idée que le plus sûr est encore de se protéger soi-même, et à préconiser la création de gardes de nuit, à la charge des particuliers et à l’instar des sérénos en Espagne et de ce qui existe de semblable en d’autres pays sous d’autres noms, spécialement chargés de veiller dans telle rue, tel quartier, à la sûreté de tous, prévenir les effractions, prêter assistance aux passants attardés, poursuivre et arrêter les malfaiteurs.--Cette attitude inerte des populations en cas de troubles, se retrouve également lorsque se produit un incendie; la plupart viennent voir, puis se dérobent aussitôt, laissant aux sapeurs-pompiers et à l’armée, quand il s’en trouve des détachements sur les lieux, la tâche exclusive de le combattre; cette observation n’a pas trait, bien entendu, à Paris et autres villes, où le service de secours contre l’incendie est organisé de toutes pièces et n’a besoin d’aucune aide.
 
 18, +Applicent+.--D’un fait particulier auquel a trait cette citation, Montaigne fait une maxime générale, en changeant un peu les paroles de l’auteur.
@@ -20204,7 +20340,8 @@ CORNÉLIUS NÉPOS, _Timoléon_, 1.--Son frère Timophane voulant usurper le pouv
 
 26, +Loix+.--PLUTARQUE, _Marius_, 10.--Ce propos fut tenu par Marius, auquel on faisait reproche d’avoir en =90=, au mépris de la loi, concédé le droit de cité à un millier d’habitants de l’Ombrie, et à d’autres, pour s’en faire des partisans.
 
-28, +Ennemis+.--Épaminondas n’avait-il pas emprunté aux Lacédémoniens...--Les Lacédémoniens sacrifiaient aux Muses, en usant à la guerre d’instruments de musique dans le but indiqué ici; et aussi pour que, par leur intervention, leurs hauts faits passassent à la postérité.
+28, +Ennemis+.--Épaminondas n’avait-il pas emprunté aux
+Lacédémoniens...--Les Lacédémoniens sacrifiaient aux Muses, en usant à la guerre d’instruments de musique dans le but indiqué ici; et aussi pour que, par leur intervention, leurs hauts faits passassent à la postérité.
 
 29, +Destremper+.--Modérer, tempérer.
 
@@ -20614,7 +20751,8 @@ CHAPITRE IV.
 
 =162=,
 
-2, +Peloponnesiaque+.--PLUTARQUE, _Périclès_, 21.--On a accusé Périclès d’avoir fait naître cette guerre pour détourner de lui les accusations dont il était l’objet, par suite de l’envie qu’il excitait.
+2, +Peloponnesiaque+.--PLUTARQUE, _Périclès_, 21.--On a accusé
+Périclès d’avoir fait naître cette guerre pour détourner de lui les accusations dont il était l’objet, par suite de l’envie qu’il excitait.
 
 2, +Reuoquer+.--Éloigner; en ce sens, c’est purement le mot latin _revocare_.
 
@@ -20871,7 +21009,8 @@ Montaigne s’y montre tour à tour sérieux et badin, grave et plaisant, sage e
 
 =190=,
 
-1, +Sot+.--Cela arrive très souvent, et a fait dire à LA ROCHEFOUCAULD dans ses _Pensées_ qu’un sot n’a pas assez d’étoffe pour être bon.
+1, +Sot+.--Cela arrive très souvent, et a fait dire à LA
+ROCHEFOUCAULD dans ses _Pensées_ qu’un sot n’a pas assez d’étoffe pour être bon.
 
 3, +Paroy+.--Le côté intérieur d’une muraille.
 
@@ -20913,7 +21052,8 @@ La délimitation entre ce qui se peut et ce qui ne se peut pas dire sans inconv�
 
 24, +Estriuent+.--Résistent.
 
-25, +Suiuent+.--Vers de la traduction, par AMYOT, du traité de PLUTARQUE, _Qu’il faut qu’un philosophe converse avec les Princes_, 5.
+25, +Suiuent+.--Vers de la traduction, par AMYOT, du traité de
+PLUTARQUE, _Qu’il faut qu’un philosophe converse avec les Princes_, 5.
 
 30, +Mal mesler+.--Brouiller.
 
@@ -20997,7 +21137,8 @@ Ce ne fut qu’en 1875 que STANLEY le constata, en même temps que l’existence
 
 28, +Rebours+.--Et plus à contre-cœur.
 
-30, +Esperé+.--Montaigne avait épousé en 1565 Françoise de la Chassaigne, fille d’un conseiller au Parlement de Bordeaux, comme lui-même l’était à ce moment. Il semble s’être marié un peu pour combler le vide laissé en lui par la mort de La Boétie, survenue deux ans auparavant. Bien que, dans les Essais, Montaigne se soit en quelque sorte fait une loi de passer sous silence sa vie conjugale, qu’il n’y fasse guère allusion que lorsqu’il se plaint des difficultés que présente par moments la vie domestique, ou qu’il exprime la confiance qu’il a, lorsqu’il s’absente, en qui en son absence a la gestion de sa maison, il y a lieu de penser qu’avec les idées qu’il avait sur le mariage si, comme il est probable, l’affection et la confiance ont régné entre les deux époux, leurs épanchements ont toujours été modérés, et qu’il n’eût pu dire, à son lit de mort, à sa femme comme son ami La Boétie, qui avait sur ce point des idées d’une élévation de sentiments bien autres, le dit à la sienne ainsi qu’il le rapporte lui-même: «Ayant été joint à vous par le saint nœud du mariage, qui est l’un des plus respectables et inviolables que Dieu nous ait donnés ici-bas, je vous ai aimée, chérie et estimée autant qu’il m’a été possible et suis tout assuré que vous m’avez rendu réciproque affection que je ne saurais reconnaître.»--De fait, Françoise de la Chassaigne, morte en 1627, femme de sens, très rangée, très entendue dans les soins du ménage, paraît avoir été en même temps une épouse discrète, s’effaçant volontiers, telle que Montaigne pouvait la souhaiter; lui mort, elle se dévoua à sa mémoire et à son œuvre.
+30, +Esperé+.--Montaigne avait épousé en 1565 Françoise de la
+Chassaigne, fille d’un conseiller au Parlement de Bordeaux, comme lui-même l’était à ce moment. Il semble s’être marié un peu pour combler le vide laissé en lui par la mort de La Boétie, survenue deux ans auparavant. Bien que, dans les Essais, Montaigne se soit en quelque sorte fait une loi de passer sous silence sa vie conjugale, qu’il n’y fasse guère allusion que lorsqu’il se plaint des difficultés que présente par moments la vie domestique, ou qu’il exprime la confiance qu’il a, lorsqu’il s’absente, en qui en son absence a la gestion de sa maison, il y a lieu de penser qu’avec les idées qu’il avait sur le mariage si, comme il est probable, l’affection et la confiance ont régné entre les deux époux, leurs épanchements ont toujours été modérés, et qu’il n’eût pu dire, à son lit de mort, à sa femme comme son ami La Boétie, qui avait sur ce point des idées d’une élévation de sentiments bien autres, le dit à la sienne ainsi qu’il le rapporte lui-même: «Ayant été joint à vous par le saint nœud du mariage, qui est l’un des plus respectables et inviolables que Dieu nous ait donnés ici-bas, je vous ai aimée, chérie et estimée autant qu’il m’a été possible et suis tout assuré que vous m’avez rendu réciproque affection que je ne saurais reconnaître.»--De fait, Françoise de la Chassaigne, morte en 1627, femme de sens, très rangée, très entendue dans les soins du ménage, paraît avoir été en même temps une épouse discrète, s’effaçant volontiers, telle que Montaigne pouvait la souhaiter; lui mort, elle se dévoua à sa mémoire et à son œuvre.
 
 =202=,
 
@@ -21147,7 +21288,8 @@ Ce ne fut qu’en 1875 que STANLEY le constata, en même temps que l’existence
 
 3, +Cet office+.--Dans l’éd. de 88, cette phrase suit immédiatement celle où l’on trouve quelques lignes plus haut que Zénon, par ses lois, réglait «les secousses du dépucelage». L’intercalation que Montaigne a faite postérieurement, rompt la liaison des idées et fait que l’on ne voit pas tout d’abord à quoi se rapportent ces mots «à cet office».
 
-4, +Nation+.--Dans l’île de Chypre (HÉRODOTE, I, 199; ATHÉNÉE, XII);--à Héliopolis, en Phénicie (EUSÈBE, _Vie de Constantin_, III, 58);--à Sicca Veneria, auj. le Kef, en Numidie (VALÈRE MAXIME, II, 6, 15).--A Babylone, dit HÉRODOTE, I, 199, les dames, par dévotion, se prostituent une fois dans leur vie. Chacune, à cet effet, se rend au temple, et n’en sort qu’après avoir subi qui a jeté son dévolu sur elle; ne lui demandant rien pour prix de ses complaisances et tenue de recevoir ce qu’il lui remet. Celles qui ont une taille élégante et de la beauté n’y font pas long séjour; les laides y restent davantage parce qu’elles ne peuvent satisfaire à la loi, il y en a même qui y demeurent trois ou quatre ans. Après ce sacrifice, rentrées chez elles, leur vertu y est à l’abri de toute faiblesse.
+4, +Nation+.--Dans l’île de Chypre (HÉRODOTE, I, 199; ATHÉNÉE,
+XII);--à Héliopolis, en Phénicie (EUSÈBE, _Vie de Constantin_, III, 58);--à Sicca Veneria, auj. le Kef, en Numidie (VALÈRE MAXIME, II, 6, 15).--A Babylone, dit HÉRODOTE, I, 199, les dames, par dévotion, se prostituent une fois dans leur vie. Chacune, à cet effet, se rend au temple, et n’en sort qu’après avoir subi qui a jeté son dévolu sur elle; ne lui demandant rien pour prix de ses complaisances et tenue de recevoir ce qu’il lui remet. Celles qui ont une taille élégante et de la beauté n’y font pas long séjour; les laides y restent davantage parce qu’elles ne peuvent satisfaire à la loi, il y en a même qui y demeurent trois ou quatre ans. Après ce sacrifice, rentrées chez elles, leur vertu y est à l’abri de toute faiblesse.
 
 5, +Garces+.--L’éd. de 88 aj.: _et de garçons_.
 
@@ -21286,7 +21428,8 @@ soupçonnée.--«Par injure» est un latinisme: _injuria_, c’est-à-dire _sine
 
 22, +Maltalent+.--Méchanceté, dépit.
 
-28, +Don+.--C’est ce qui ne fut que trop bien vérifié par un Octavius. Ce fait donna lieu à un acte de dévouement d’un des affranchis du meurtrier, qui, pour sauver son maître, se déclara l’auteur du crime; mais, quelque temps après, la vérité fut connue et justice fut faite (58). TACITE, _Ann._, XIII, 44.
+28, +Don+.--C’est ce qui ne fut que trop bien vérifié par un
+Octavius. Ce fait donna lieu à un acte de dévouement d’un des affranchis du meurtrier, qui, pour sauver son maître, se déclara l’auteur du crime; mais, quelque temps après, la vérité fut connue et justice fut faite (58). TACITE, _Ann._, XIII, 44.
 
 34, +Monopoles+.--Assemblées factieuses.
 
@@ -21390,7 +21533,8 @@ rapporté par CICÉRON d’après LUCILIUS qui vivait cent ans avant lui. Ce n�
 
 23, +Cheuet+.--Hausser le chevet; expression usitée du temps de Montaigne pour dire «renchérir sa marchandise».
 
-27, +Flaminius+.--En =192=. Devant entrer en opérations contre Antiochus roi de Syrie, auquel on prêtait force alliés, pour ramener à leur juste valeur les forces de ce prince qu’on exaltait devant lui, Flaminius contait qu’un hôte, chez lequel il avait été reçu, lui ayant offert, au mois de juin, un festin où figuraient du gibier en quantité abondante et variée, on s’étonnait qu’il pût en être ainsi en cette saison. A quoi l’hôte répondit que cette diversité n’était qu’apparente, que cette venaison n’était autre que de la chair de porc déguisée par les assaisonnements. «Il en est ainsi, ajoute Flaminius, des armées du roi, dont il vient d’être fait une description si emphatique.» TITE-LIVE, XXXV, 49.
+27, +Flaminius+.--En =192=. Devant entrer en opérations contre
+Antiochus roi de Syrie, auquel on prêtait force alliés, pour ramener à leur juste valeur les forces de ce prince qu’on exaltait devant lui, Flaminius contait qu’un hôte, chez lequel il avait été reçu, lui ayant offert, au mois de juin, un festin où figuraient du gibier en quantité abondante et variée, on s’étonnait qu’il pût en être ainsi en cette saison. A quoi l’hôte répondit que cette diversité n’était qu’apparente, que cette venaison n’était autre que de la chair de porc déguisée par les assaisonnements. «Il en est ainsi, ajoute Flaminius, des armées du roi, dont il vient d’être fait une description si emphatique.» TITE-LIVE, XXXV, 49.
 
 27, +Felon+.--Var. de 88: _ambitieux_.
 
@@ -21456,7 +21600,8 @@ rapporté par CICÉRON d’après LUCILIUS qui vivait cent ans avant lui. Ce n�
 
 20, +S’encheuestroyent+.--Se mettaient la chevêtre (le licou), comme on fait à une bête de somme;--signifie ici «s’embarrasser», ce qui est son acception la plus ordinaire.
 
-21, +Eux mesmes+.--ELIEN, _De Animal._, XVII, 25; STRABON, XV.--Alexandre était sur les bords de l’Hydaspe, occupé à construire la flotte qu’il envoya en reconnaissance sur le golfe Persique, lorsque sur le sommet d’une colline lui apparurent rangés en bataille un assez grand nombre de ces singes; les prenant pour des ennemis, il allait les faire charger, quand le roi Taxile, qui l’accompagnait, le détrompa; ils étaient de taille extraordinaire, c’étaient probablement des orang-outangs (nom qui en malais signifie homme de la forêt) qui existent encore dans ces contrées; ils ont une grande ressemblance avec un homme et par leur intelligence et leur conformation semblent des êtres intermédiaires entre lui et la brute; se tiennent ordinairement debout sur les pieds de derrière, sont pleins de force et d’agilité et de caractère relativement doux. Pour s’en emparer vivants, les chasseurs, quand ils en voient sur un arbre, s’établissent avec un seau d’eau à portée de leur vue et font mine de se débarbouiller, substituent à leur seau un pot rempli de glu et s’éloignent; le singe descend de son arbre, s’englue la figure et, n’y voyant plus, devient de proie facile. On procède encore, en ayant de grands sacs dans un desquels entre le chasseur qui, en se retirant, en laisse d’autres garnis de poils et enduits de glu à l’intérieur, que naturellement les singes essaient de chausser, ce qui les met à leur merci; néanmoins on les connaît peu, tous ceux qui ont été amenés en Europe, n’ayant pu y supporter les rigueurs du climat.--A la même catégorie appartiennent le Gibbon qu’on trouve également dans ces contrées, le Chimpanzé qui dans l’ensemble se rapproche encore plus de l’homme et appartient au continent africain. En Afrique se trouve aussi le Gorille, de taille beaucoup plus considérable, dépassant parfois deux mètres, beaucoup plus fort et de caractère offensif, n’hésitant pas à attaquer l’homme, dont, au contraire, les autres évitent l’approche.
+21, +Eux mesmes+.--ELIEN, _De Animal._, XVII, 25; STRABON,
+XV.--Alexandre était sur les bords de l’Hydaspe, occupé à construire la flotte qu’il envoya en reconnaissance sur le golfe Persique, lorsque sur le sommet d’une colline lui apparurent rangés en bataille un assez grand nombre de ces singes; les prenant pour des ennemis, il allait les faire charger, quand le roi Taxile, qui l’accompagnait, le détrompa; ils étaient de taille extraordinaire, c’étaient probablement des orang-outangs (nom qui en malais signifie homme de la forêt) qui existent encore dans ces contrées; ils ont une grande ressemblance avec un homme et par leur intelligence et leur conformation semblent des êtres intermédiaires entre lui et la brute; se tiennent ordinairement debout sur les pieds de derrière, sont pleins de force et d’agilité et de caractère relativement doux. Pour s’en emparer vivants, les chasseurs, quand ils en voient sur un arbre, s’établissent avec un seau d’eau à portée de leur vue et font mine de se débarbouiller, substituent à leur seau un pot rempli de glu et s’éloignent; le singe descend de son arbre, s’englue la figure et, n’y voyant plus, devient de proie facile. On procède encore, en ayant de grands sacs dans un desquels entre le chasseur qui, en se retirant, en laisse d’autres garnis de poils et enduits de glu à l’intérieur, que naturellement les singes essaient de chausser, ce qui les met à leur merci; néanmoins on les connaît peu, tous ceux qui ont été amenés en Europe, n’ayant pu y supporter les rigueurs du climat.--A la même catégorie appartiennent le Gibbon qu’on trouve également dans ces contrées, le Chimpanzé qui dans l’ensemble se rapproche encore plus de l’homme et appartient au continent africain. En Afrique se trouve aussi le Gorille, de taille beaucoup plus considérable, dépassant parfois deux mètres, beaucoup plus fort et de caractère offensif, n’hésitant pas à attaquer l’homme, dont, au contraire, les autres évitent l’approche.
 
 25, +Serments+.--Ce juron s’emploie encore fréquemment; s’il est la plus droite des exclamations de cette nature, la moins droite, autrement dit la moins orthodoxe, était Jarnidieu (je renie Dieu), fort employée aussi à cette époque; d’où pour éviter un blasphème est venu Jarnicoton qui avec Ventre-saint-gris étaient les jurons habituels d’Henri IV; Louis XI disait Pasquedieu; Duquesne, Cent diables.--Par le Chien! est un juron sans signification particulière, imaginé pour éviter de jurer par les dieux, analogue à celui de Vertuchou, par la vertu du chou, qui s’emploie parfois en France. _Cappari_ viendrait, dit-on, du nom italien du câprier, auquel cas il ne signifierait également rien; ne serait-ce pas plutôt le juron grec altéré _catara_, qui signifie malédiction et qui est d’usage courant dans le pays de Naples?
 
@@ -21519,7 +21664,8 @@ rapporté par CICÉRON d’après LUCILIUS qui vivait cent ans avant lui. Ce n�
 
 =254=,
 
-6, +Adorées+.--En Afrique: les Atarantes, dit HÉRODOTE; les Éthiopiens (STRABON); les Atlantes (PLINE).
+6, +Adorées+.--En Afrique: les Atarantes, dit HÉRODOTE; les
+Éthiopiens (STRABON); les Atlantes (PLINE).
 
 10, +Necessaires+.--Var. de 88: _naturelles_.
 
@@ -21789,8 +21935,10 @@ Toutefois le mot de la présente édition a bien été dit, notamment par Scipio
 
 3, +Sophiste+.--Signifie «ami de la sagesse»; s’employa d’abord en bonne part et c’est ici le cas; mais tomba dans le discrédit, quand ceux qui se disaient tels, se mirent à enseigner à prix d’argent l’art de parler et de disputer sur tout, faisant eux-mêmes profession de soutenir indifféremment en toutes questions le pour et le contre et à attaquer les principes les plus évidents et les plus respectés. Ils fleurirent en Grèce, surtout au =Ve= siècle; Socrate les combattit ardemment en détournant ses concitoyens de ces disputes frivoles pour les ramener à la recherche sincère de la vérité.
 
-4, +Harmodiens+.--Aristogiton et Harmodius étaient deux jeunes Athéniens, liés d’une étroite amitié. La sœur du second ayant été outragée par Hipparque qui, avec Hippias son frère, exerçait la tyrannie à Athènes, ils conçurent le projet d’en délivrer la ville.
-Harmodius fut tué, après s’être défait d’Hipparque; et Aristogiton, mis à la torture pour dénoncer ses complices, nomma tous les amis d’Hippias qui furent aussitôt mis à mort. Interrogé s’il n’en restait pas d’autres, il répondit qu’il n’y avait plus que lui Hippias qui méritât la mort; celui-ci le fit aussitôt conduire au supplice (=514=). Leur initiative amena l’expulsion d’Hippias; les Athéniens leur érigèrent alors une statue et consacrèrent leur mémoire par des fêtes.--Bion donnait les noms d’Aristogitons et Harmodiens aux premiers poils follets qui venaient estomper le visage des jeunes gens, laissant entendre par là qu’ils les débarrassaient des importunités dont ils étaient l’objet, comme Aristogiton et Harmodius avaient mis fin à l’oppression d’un tyran. PLUTARQUE, _De l’amour_, 34.
+4, +Harmodiens+.--Aristogiton et Harmodius étaient deux jeunes
+Athéniens, liés d’une étroite amitié. La sœur du second ayant été outragée par Hipparque qui, avec Hippias son frère, exerçait la tyrannie à Athènes, ils conçurent le projet d’en délivrer la ville.
+Harmodius fut tué, après s’être défait d’Hipparque; et Aristogiton, mis à la torture pour dénoncer ses complices, nomma tous les amis d’Hippias qui furent aussitôt mis à mort. Interrogé s’il n’en restait pas d’autres, il répondit qu’il n’y avait plus que lui Hippias qui méritât la mort; celui-ci le fit aussitôt conduire au supplice
+(=514=). Leur initiative amena l’expulsion d’Hippias; les Athéniens leur érigèrent alors une statue et consacrèrent leur mémoire par des fêtes.--Bion donnait les noms d’Aristogitons et Harmodiens aux premiers poils follets qui venaient estomper le visage des jeunes gens, laissant entendre par là qu’ils les débarrassaient des importunités dont ils étaient l’objet, comme Aristogiton et Harmodius avaient mis fin à l’oppression d’un tyran. PLUTARQUE, _De l’amour_, 34.
 
 5, +Non qu’en+.--Mais pas autant que dans.
 
@@ -21903,7 +22051,8 @@ PLINE, _Hist. nat._, VIII, 16.
 
 34, +Gregoire treizieme+.--S’est surtout rendu célèbre par la réforme du calendrier Julien; était très versé dans la jurisprudence; aimait les lettres et les arts et embellit Rome de plusieurs édifices; fit célébrer par d’odieuses réjouissances la S.-Barthélemy.
 
-35, +Catherine+.--Catherine de Médicis, qui fit commencer les Tuileries et encouragea les travaux de Bernard Palissy, quand il eut découvert l’émail. Quant au Pont-Neuf, jeté sur la Seine à Paris où il existe encore sous ce nom, commencé en 1578 sous Henri III, ses travaux furent interrompus de 1580 à 1601, et il ne fut achevé qu’en 1604, sous Henri IV.
+35, +Catherine+.--Catherine de Médicis, qui fit commencer les
+Tuileries et encouragea les travaux de Bernard Palissy, quand il eut découvert l’émail. Quant au Pont-Neuf, jeté sur la Seine à Paris où il existe encore sous ce nom, commencé en 1578 sous Henri III, ses travaux furent interrompus de 1580 à 1601, et il ne fut achevé qu’en 1604, sous Henri IV.
 
 =296=,
 
@@ -22009,7 +22158,8 @@ Cette sentence que MONTAIGNE traduit après l’avoir citée est tirée de PLUTA
 
 33, +Enfance+.--Voilà comme balbutiaient ces prétendus enfants.
 
-36, +Cannibales+.--Ceci donne une idée de ce qu’étaient mes Cannibales, c.-à-d. ces hommes du Nouveau Monde que nous traitons de sauvages.
+36, +Cannibales+.--Ceci donne une idée de ce qu’étaient mes
+Cannibales, c.-à-d. ces hommes du Nouveau Monde que nous traitons de sauvages.
 
 39, +Peru+.--Atahualpa, dernier roi du Pérou, de la famille des Incas. Fait prisonnier par Pizarre, il fut, quelques mois après (1533), étranglé par son ordre. ZARATE, II, 7; DE LA VEGA, I, 36; GOMERA, 117;
 HERRERA, V, III, 4 et autres historiens de la conquête de l’Amérique.
@@ -22584,7 +22734,8 @@ ainsi s’exprime LA FONTAINE dans la fable _L’homme entre deux âges et ses d
 
 19, +Prestez+.--Combien vous faites de sacrifices pour...
 
-21, +Cher+.--Ce passage donne à penser que dans le ménage de Montaigne, non plus que dans tout autre, tout n’allait pas toujours à son gré.--V. =III=, 384.
+21, +Cher+.--Ce passage donne à penser que dans le ménage de
+Montaigne, non plus que dans tout autre, tout n’allait pas toujours à son gré.--V. =III=, 384.
 
 28, +Autre+.--Ceci contredit le proverbe: «Service de grand n’est pas héritage.»
 
@@ -22619,7 +22770,8 @@ ainsi s’exprime LA FONTAINE dans la fable _L’homme entre deux âges et ses d
 
 24, +Raisons+.--Mes pièces de recettes et de dépenses à l’appui de mes comptes.
 
-33, +L’estranger+.--Celui que je bois chez les autres. DIOGÈNE LAERCE, VI, 54.--«Pain d’autrui a bon goût.» _Proverbe russe._
+33, +L’estranger+.--Celui que je bois chez les autres. DIOGÈNE
+LAERCE, VI, 54.--«Pain d’autrui a bon goût.» _Proverbe russe._
 
 =388=,
 
@@ -23010,7 +23162,8 @@ La conclusion de ce quatrain est celle de Montaigne: «Un peu d’absence fait g
 
 6, +Accouez+.--Attachés, accrochés. Ce terme est encore employé par les marchands de chevaux: Accouer quatre ou cinq chevaux, c’est les attacher à la file les uns des autres, le licol de l’un à la queue de celui qui le précède.
 
-8, +Chiennine+.--SAXON LE GRAMMAIRIEN, dans son _Histoire du Danemark_, VIII, parlant de la conversion des peuples de Rugen, dit que les habitants de Karenty, une de leurs villes, après avoir renoncé au culte de leurs idoles, ne laissaient pas de les redouter encore, se souvenant de la manière dont elles avaient souvent puni leurs impudicités, les coupables, en action, demeurant liés l’un à l’autre comme des chiens sans pouvoir se dégager, au point que parfois surpris ainsi, ils avaient été, en cet état, placés l’un d’un côté, l’autre de l’autre, sur une perche qui les soutenait en l’air et, de la sorte, livrés à la risée publique.
+8, +Chiennine+.--SAXON LE GRAMMAIRIEN, dans son _Histoire du
+Danemark_, VIII, parlant de la conversion des peuples de Rugen, dit que les habitants de Karenty, une de leurs villes, après avoir renoncé au culte de leurs idoles, ne laissaient pas de les redouter encore, se souvenant de la manière dont elles avaient souvent puni leurs impudicités, les coupables, en action, demeurant liés l’un à l’autre comme des chiens sans pouvoir se dégager, au point que parfois surpris ainsi, ils avaient été, en cet état, placés l’un d’un côté, l’autre de l’autre, sur une perche qui les soutenait en l’air et, de la sorte, livrés à la risée publique.
 
 27, +Viuoit+.--La Boétie.
 
@@ -23140,7 +23293,8 @@ PLUTARQUE, _Antoine_, 15.
 
 =454=,
 
-8, +Raison+.--Dans le Journal de son voyage en Allemagne et en Italie, Montaigne dit de lui-même qu’«il se conforme et renge, en tant qu’en luy est, aux modes du lieu où il se treuue: et qu’il portoit à Auguste (Augsbourg) un bonnet fourré par la ville».
+8, +Raison+.--Dans le Journal de son voyage en Allemagne et en
+Italie, Montaigne dit de lui-même qu’«il se conforme et renge, en tant qu’en luy est, aux modes du lieu où il se treuue: et qu’il portoit à Auguste (Augsbourg) un bonnet fourré par la ville».
 
 10, +Vn+.--Et tellement un (égal, indifférent) que je me plains, en vieillissant, de cette manière d’être qui fait que je suis content de tout.
 
@@ -23154,7 +23308,8 @@ PLUTARQUE, _Antoine_, 15.
 
 35, +Façons+.--A l’encontre de ces hommes qui s’effarouchent des façons contraires aux leurs, je voyage parce que je suis las de nos manières.
 
-36, +Logis+.--Aussi «se faschoit-il, comme il le dit dans son Journal de voyages, de rencontrer à Rome si grand nombre de François, qu’il ne trouuoit en la rue quasi personne qui ne le saluast en sa langue».--Nous pouvons en dire autant aujourd’hui des étrangers à Paris. Anglais et Allemands en particulier pullulent, non seulement en qualité de touristes qui sont légions, mais y demeurant soit pour leur agrément, soit pour faire le commerce ou se livrer à l’industrie: c’est une véritable invasion; et, où qu’on soit, où qu’on aille, on y entend parler les langues étrangères au moins autant que le français.
+36, +Logis+.--Aussi «se faschoit-il, comme il le dit dans son
+Journal de voyages, de rencontrer à Rome si grand nombre de François, qu’il ne trouuoit en la rue quasi personne qui ne le saluast en sa langue».--Nous pouvons en dire autant aujourd’hui des étrangers à Paris. Anglais et Allemands en particulier pullulent, non seulement en qualité de touristes qui sont légions, mais y demeurant soit pour leur agrément, soit pour faire le commerce ou se livrer à l’industrie: c’est une véritable invasion; et, où qu’on soit, où qu’on aille, on y entend parler les langues étrangères au moins autant que le français.
 
 =456=,
 
@@ -23199,7 +23354,8 @@ BONNEFON.
 
 5, +Ouurier+.--Aristippe.
 
-8, +Aristippique+.--Contre la vertu telle que la définissait Aristippe. DIOGÈNE LAERCE, II.
+8, +Aristippique+.--Contre la vertu telle que la définissait
+Aristippe. DIOGÈNE LAERCE, II.
 
 11, +Presse+.--La foule, la multitude.
 
@@ -23270,7 +23426,8 @@ NAIGEON.--Cela peut s’appliquer également à Charles VIII qui, en 1484, resti
 
 26, +Muances+.--Changements. Ils ne font pas difficulté de passer d’un sujet à un autre tout différent.
 
-30, +L’Eunuche+.--_L’Andrienne_, _l’Eunuque_, deux comédies de Térence.
+30, +L’Eunuche+.--_L’Andrienne_, _l’Eunuque_, deux comédies de
+Térence.
 
 31, +Torquatus+.--_Sylla_, _Cicéron_, _Torquatus_, titres de chapitres des _Vies parallèles_ de PLUTARQUE.
 
@@ -23492,7 +23649,8 @@ ROUSSEAU, _Émile_, V. Sénèque a souvent, lui aussi, exprimé la même pensée
 
 3, +Pointe+.--S’abandonnent à l’impétuosité de leurs désirs. Courir de pointe, c’est courir avec impétuosité, c’est ce que les Italiens appellent _la furia francese_.
 
-5, +Histrioniam+.--Fragment de PÉTRONE, conservé par JEAN DE SALISBURY, _Polycratic._, III, 8.--S. Jean Chrysostome et d’autres ont employé cette comparaison: «Le monde est une comédie qui se joue en différentes scènes; les spectateurs se connaissent mieux que les acteurs.» BOSSUET.
+5, +Histrioniam+.--Fragment de PÉTRONE, conservé par JEAN DE
+SALISBURY, _Polycratic._, III, 8.--S. Jean Chrysostome et d’autres ont employé cette comparaison: «Le monde est une comédie qui se joue en différentes scènes; les spectateurs se connaissent mieux que les acteurs.» BOSSUET.
 
     «Ce monde n’est qu’une œuvre de comiques,
     Où chacun fait ses rôles différents,
@@ -23635,7 +23793,8 @@ Le mieux évidemment est de chercher à prévenir les grèves. L’un des pallia
 
 17, +Ridicules+.--«Grands effets et petites causes; mais combien souvent au-dessous y a-t-il d’autres causes!» (Ste-BEUVE), la cause apparente n’étant que la dernière goutte faisant déborder le vase.--Le proverbe: «Faute d’un point, Martin perdit son âne», appliqué aux faits de la vie courante semblant sans importance et qui par suite de particularités imprévues sont gros de conséquences, rend la même idée que celle exprimée ici par Montaigne concernant les événements qui bouleversent le monde: Un sieur Martin, dit la tradition, prieur de l’abbaye d’Asello (d’Italie), avait fait graver sur la porte du couvent cette inscription: «_Porta, patens esto, nulli claudaris honesto_ (Porte, sois ouverte à tous, ne sois fermée pour aucun honnête homme)»; mais, par inattention, l’ouvrier avait déplacé une virgule, ce qui permettait de lire: «_Porta, patens esto nulli, claudaris honesto_ (Porte, ne sois ouverte à personne, reste fermée à l’honnête homme)», ce qui, provoquant l’indignation publique, avait amené la destitution du prieur. Son successeur s’empressa de rectifier l’erreur et l’on dit depuis: «_Uno pro puncto, caruit Martinus Asello_ (Pour un seul point, Martin perdit Asello)», c.-à-d. son couvent, qu’un malin et après lui tout le monde a traduit «son âne».
 
-19, +Mouton+.--Allusion à l’origine des démêlés de Charles le Téméraire, duc de Bourgogne, d’abord avec les Suisses qui le battirent à Granson et à Morat (1476), puis avec René de Lorraine leur allié, contre lequel il perdit la bataille de Nancy, où il périt (1477). Le fait initial de ces hostilités fut la saisie par le comte de Romont, vassal du duc de Bourgogne, à un Suisse qui traversait ses terres, d’un chariot chargé de peaux de mouton; pour se venger, les Suisses enlevèrent au comte de Romont une partie de ses terres, ce qui amena celui-ci à demander aide et protection à son suzerain. PHILIPPE DE COMINES.
+19, +Mouton+.--Allusion à l’origine des démêlés de Charles le
+Téméraire, duc de Bourgogne, d’abord avec les Suisses qui le battirent à Granson et à Morat (1476), puis avec René de Lorraine leur allié, contre lequel il perdit la bataille de Nancy, où il périt (1477). Le fait initial de ces hostilités fut la saisie par le comte de Romont, vassal du duc de Bourgogne, à un Suisse qui traversait ses terres, d’un chariot chargé de peaux de mouton; pour se venger, les Suisses enlevèrent au comte de Romont une partie de ses terres, ce qui amena celui-ci à demander aide et protection à son suzerain. PHILIPPE DE COMINES.
 
 19, +Engraueure+.--La gravure.
 
@@ -23759,7 +23918,8 @@ CHAPITRE XI.
 
 8, +Sent+.--Cette appréciation n’est pas juste. La réforme du calendrier était nécessaire pour mettre de l’exactitude dans les observations et calculs astronomiques, fixer avec précision certaines époques de l’histoire, rétablir la concordance entre ses indications et la réalité; l’erreur, sous ce dernier rapport, était déjà assez sensible pour qu’on désirât en voir arrêter les progrès qui, à la longue, aurait amené une transposition complète de saisons: déjà on était en été, que d’après lui le printemps n’avait pas encore pris fin.
 
-16, +Iours+.--L’erreur qui demeure n’est pas telle que le dit Montaigne, et on y pare par le moyen qu’il indique, mais qui avait été décidé dès le principe, en ne faisant pas bissextile l’année qui termine chaque siècle qui, sans cette convention, devrait l’être, son millésime étant divisible par 4.
+16, +Iours+.--L’erreur qui demeure n’est pas telle que le dit
+Montaigne, et on y pare par le moyen qu’il indique, mais qui avait été décidé dès le principe, en ne faisant pas bissextile l’année qui termine chaque siècle qui, sans cette convention, devrait l’être, son millésime étant divisible par 4.
 
 26, +Plutarque+.--_Questions romaines_, 24.
 
@@ -24404,7 +24564,8 @@ Il posait en principe que le sage se suffit à lui-même, que le monde est sa pa
 
 25, +Sert+.--Et cela leur suffit.--_Jubeat lex, non suadeat._ «La loi ordonne, elle ne persuade pas,» a dit le chancelier de l’Hospital.
 
-26, +Equité+.--Il est curieux de rapprocher cette appréciation de ce que pensaient à cet égard les révolutionnaires de 1793. Déjà la Déclaration des droits de l’homme inscrite en tête de la Constitution du 3 septembre 1791 avait posé que le but de toute association politique est la conservation de ces droits, dont la liberté, la propriété, la sûreté, la résistance à l’oppression, qui sont naturels et imprescriptibles.--Le 24 avril 1793, la Convention discutant un projet nouveau de Constitution, Robespierre proposait d’y introduire les articles ci-après:--Toute loi qui viole les droits imprescriptibles de l’homme, est essentiellement injuste et tyrannique et n’est point loi.--Tout acte contre la sûreté ou contre la propriété d’un homme, exercé par qui que ce soit même au nom de la loi, hors des cas déterminés par elle et des formes qu’elle prescrit, est arbitraire et nul; le respect même de la loi défend de s’y soumettre et, si l’on veut l’exécuter par la violence, il est permis de le repousser par la force.--La résistance à l’oppression est la conséquence des autres droits de l’homme et du citoyen.--Lorsque le gouvernement viole les droits du peuple, l’insurrection est pour le peuple, et pour chaque portion du peuple, le plus sacré des droits et le plus indispensable des devoirs.--Quand la garantie sociale manque à un citoyen, il rentre dans le droit naturel de défendre lui-même tous ses droits.--Et le 4 novembre 1848, la seconde République proclamait à son tour qu’il y a des droits antérieurs et supérieurs aux lois positives.--Cette légitimité de la résistance à des lois injustes a été fréquemment affirmée, notamment par Sophocle, Cicéron, Victor Hugo, Eugène Pelletan, Léon XIII, Pie X.
+26, +Equité+.--Il est curieux de rapprocher cette appréciation de ce que pensaient à cet égard les révolutionnaires de 1793. Déjà la Déclaration des droits de l’homme inscrite en tête de la Constitution du 3 septembre 1791 avait posé que le but de toute association politique est la conservation de ces droits, dont la liberté, la propriété, la sûreté, la résistance à l’oppression, qui sont naturels et imprescriptibles.--Le 24 avril 1793, la Convention discutant un projet nouveau de Constitution, Robespierre proposait d’y introduire les articles ci-après:--Toute loi qui viole les droits imprescriptibles de l’homme, est essentiellement injuste et tyrannique et n’est point loi.--Tout acte contre la sûreté ou contre la propriété d’un homme, exercé par qui que ce soit même au nom de la loi, hors des cas déterminés par elle et des formes qu’elle prescrit, est arbitraire et nul; le respect même de la loi défend de s’y soumettre et, si l’on veut l’exécuter par la violence, il est permis de le repousser par la force.--La résistance à l’oppression est la conséquence des autres droits de l’homme et du citoyen.--Lorsque le gouvernement viole les droits du peuple, l’insurrection est pour le peuple, et pour chaque portion du peuple, le plus sacré des droits et le plus indispensable des devoirs.--Quand la garantie sociale manque à un citoyen, il rentre dans le droit naturel de défendre lui-même tous ses droits.--Et le 4 novembre 1848, la seconde République proclamait à son tour qu’il y a des droits antérieurs et supérieurs aux lois positives.--Cette légitimité de la résistance à des lois injustes a été fréquemment affirmée, notamment par Sophocle, Cicéron, Victor Hugo, Eugène
+Pelletan, Léon XIII, Pie X.
 
 28, +Ordinairement+.--V. N. =III=, 602: Procez.
 
@@ -24930,7 +25091,8 @@ CICÉRON, _Tusc._, V, 17.--Montaigne en fait ici application à un usage fort di
 5, +Luy+.--Épaminondas pouvait d’autant mieux être porté à en agir ainsi que CORNÉLIUS NÉPOS, _Épaminondas_, 2, le représente comme ayant si bien appris à chanter, à danser et à sonner (du latin _sonare_, jouer des instruments; on dit encore «sonner du cor»), qu’aucun Thébain ne lui était supérieur dans ces différents exercices. V. N. =III=, 18:
 Epaminondas.
 
-5, +L’ayeul+.--Il y a là confusion entre Scipion, le premier Africain, le vainqueur de Zama, et son petit-fils adoptif Scipion Émilien, le second Africain, qui prit Carthage; sur ce point, l’éd. de 88 présente la var. suivante: _du ieune Scipion (tout compté, le premier homme des Romains)_, au lieu de: «de Scipion... celeste». Le premier a vaincu Annibal et ce qui a trait à la Sicile se rapporte à lui; mais la liaison avec Lælius et la collaboration à des comédies s’appliquent nettement au second. Toutefois, il est à observer que tous deux se sont illustrés au même degré, ont été victimes de l’envie, ont fini dans un exil plus ou moins volontaire; qu’il y a eu deux Lælius, comme il y a eu deux Scipion, qui respectivement les ont suivis chacun sur le théâtre de leur gloire et leur sont restés fidèles dans l’adversité; qu’enfin si Térence fut le familier de Scipion Émilien, Ennius avait été celui de son aïeul.
+5, +L’ayeul+.--Il y a là confusion entre Scipion, le premier
+Africain, le vainqueur de Zama, et son petit-fils adoptif Scipion Émilien, le second Africain, qui prit Carthage; sur ce point, l’éd. de 88 présente la var. suivante: _du ieune Scipion (tout compté, le premier homme des Romains)_, au lieu de: «de Scipion... celeste». Le premier a vaincu Annibal et ce qui a trait à la Sicile se rapporte à lui; mais la liaison avec Lælius et la collaboration à des comédies s’appliquent nettement au second. Toutefois, il est à observer que tous deux se sont illustrés au même degré, ont été victimes de l’envie, ont fini dans un exil plus ou moins volontaire; qu’il y a eu deux Lælius, comme il y a eu deux Scipion, qui respectivement les ont suivis chacun sur le théâtre de leur gloire et leur sont restés fidèles dans l’adversité; qu’enfin si Térence fut le familier de Scipion Émilien, Ennius avait été celui de son aïeul.
 
 7, +Celeste+.--AULU-GELLE, VII, 1.
 
@@ -25066,7 +25228,8 @@ Ce cercueil ayant été volé, fut remplacé par un cercueil de verre; c’est l
 
 =704=,
 
-6, +Extrauagance+.--Cette phrase clôt et résume la morale de Montaigne; morale qui n’est pas sans doute assez parfaite pour des chrétiens, mais qu’il serait à souhaiter voir servir de guide à tous ceux qui n’ont pas le bonheur de l’être. Elle formera toujours un bon citoyen et un honnête homme. Elle n’est pas fondée sur l’abnégation, mais elle a pour premier principe la bienveillance envers les autres, sans distinction de pays, de mœurs, de croyances religieuses. Elle nous instruit à aimer le gouvernement sous lequel nous vivons, à respecter les lois auxquelles nous sommes soumis, sans mépriser le gouvernement et les lois des autres nations, nous avertissant de ne pas croire que nous ayons seuls le dépôt de la justice et de la vérité. Elle n’est pas héroïque, mais elle n’a rien de faible; souvent même elle agrandit, elle transporte notre âme par la peinture des fortes vertus de l’antiquité, par le mépris des choses mortelles et l’enthousiasme des grandes vérités; mais bientôt, elle nous ramène à la simplicité de la vie commune, nous y fixe par un nouvel attrait et semble ne nous avoir élevés si haut dans ses théories sublimes, que pour nous réduire avec plus d’avantage à la facile pratique des devoirs habituels et des vertus ordinaires. VILLEMAIN.
+6, +Extrauagance+.--Cette phrase clôt et résume la morale de
+Montaigne; morale qui n’est pas sans doute assez parfaite pour des chrétiens, mais qu’il serait à souhaiter voir servir de guide à tous ceux qui n’ont pas le bonheur de l’être. Elle formera toujours un bon citoyen et un honnête homme. Elle n’est pas fondée sur l’abnégation, mais elle a pour premier principe la bienveillance envers les autres, sans distinction de pays, de mœurs, de croyances religieuses. Elle nous instruit à aimer le gouvernement sous lequel nous vivons, à respecter les lois auxquelles nous sommes soumis, sans mépriser le gouvernement et les lois des autres nations, nous avertissant de ne pas croire que nous ayons seuls le dépôt de la justice et de la vérité. Elle n’est pas héroïque, mais elle n’a rien de faible; souvent même elle agrandit, elle transporte notre âme par la peinture des fortes vertus de l’antiquité, par le mépris des choses mortelles et l’enthousiasme des grandes vérités; mais bientôt, elle nous ramène à la simplicité de la vie commune, nous y fixe par un nouvel attrait et semble ne nous avoir élevés si haut dans ses théories sublimes, que pour nous réduire avec plus d’avantage à la facile pratique des devoirs habituels et des vertus ordinaires. VILLEMAIN.
 
 7, +Tendrement+.--_Plus doucement, plus délicatement_, comme porte l’édition de 1588.
 

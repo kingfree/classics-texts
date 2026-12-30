@@ -296,7 +296,8 @@ ARG. What Cléante? We are speaking about him who has asked you in marriage.
 
 ANG. Yes, of course.
 
-ARG. Well, he is the nephew of Mr. Purgon, and the son of his brother-in-law, Mr. Diafoirus; and this son is called Thomas Diafoirus, and not Cléante. Mr. Fleurant and I decided upon this match this morning, and to-morrow this future son-in-law will be brought to me by his father.... What is the matter, you look all scared?
+ARG. Well, he is the nephew of Mr. Purgon, and the son of his brother-in-law, Mr. Diafoirus; and this son is called Thomas
+Diafoirus, and not Cléante. Mr. Fleurant and I decided upon this match this morning, and to-morrow this future son-in-law will be brought to me by his father.... What is the matter, you look all scared?
 
 ANG. It is because, father, I see that you have been speaking of one person, and I of another.
 
@@ -639,7 +640,8 @@ TOI. I forsake you! I had rather die. In vain does your stepmother try to take m
 
 ANG. Try, I beseech you, to let Cléante know about the marriage they have decided upon.
 
-TOI. I have nobody to employ for that duty but the old usurer Punchinello, my lover; it will cost me a few honeyed words, which I am most willing to spend for you. To-day it is too late for that, but to-morrow morning early I will send for him, and he will be delighted to....
+TOI. I have nobody to employ for that duty but the old usurer
+Punchinello, my lover; it will cost me a few honeyed words, which I am most willing to spend for you. To-day it is too late for that, but to-morrow morning early I will send for him, and he will be delighted to....
 
 SCENE XI.—BÉLINE (_in the house_), ANGÉLIQUE, TOINETTE.
 
@@ -754,7 +756,8 @@ SCENE V.—ARGAN, ANGÉLIQUE, CLÉANTE, TOINETTE.
 
 TOI. (_to_ ARGAN). Indeed, Sir, I am of your opinion now, and I unsay all that I said yesterday. Here are Mr. Diafoirus the father, and Mr. Diafoirus the son, who are coming to visit you. How well provided with a son-in-law you will be! You will see the best-made young fellow in the world, and the most intellectual. He said but two words to me, it is true, but I was struck with them, and your daughter will be delighted with him.
 
-ARG. (_to_ CLÉANTE, _who moves as if to go_). Do not go, Sir. I am about, as you see, to marry my daughter, and they have just brought her future husband, whom she has not as yet seen.
+ARG. (_to_ CLÉANTE, _who moves as if to go_). Do not go,
+Sir. I am about, as you see, to marry my daughter, and they have just brought her future husband, whom she has not as yet seen.
 
 CLE. You do me great honour, Sir, in wishing me to be witness of such a pleasant interview.
 
@@ -876,7 +879,8 @@ ARG. Now, quick, my chair; and seats for everybody. (_Servants bring chairs._) S
 
 MR. DIA. Sir, it is not because I am his father, but I can boast that I have reason to be satisfied with him, and that all those who see him speak of him as of a youth without guile. He has not a very lively imagination, nor that sparkling wit which is found in some others; but it is this which has always made me augur well of his judgment, a quality required for the exercise of our art. As a child he never was what is called sharp or lively. He was always gentle, peaceful, taciturn, never saying a word, and never playing at any of those little pastimes that we call children’s games. It was found most difficult to teach him to read, and he was nine years old before he knew his letters. A good omen, I used to say to myself; trees slow of growth bear the best fruit. We engrave on marble with much more difficulty than on sand, but the result is more lasting; and that dulness of apprehension, that heaviness of imagination, is a mark of a sound judgment in the future. When I sent him to college, he found it hard work, but he stuck to his duty, and bore up with obstinacy against all difficulties. His tutors always praised him for his assiduity and the trouble he took. In short, by dint of continual hammering, he at last succeeded gloriously in obtaining his degree; and I can say, without vanity, that from that time till now there has been no candidate who has made more noise than he in all the disputations of our school. There he has rendered himself formidable, and no debate passes but he goes and argues loudly and to the last extreme on the opposite side. He is firm in dispute, strong as a Turk in his principles, never changes his opinion, and pursues an argument to the last recesses of logic. But, above all things, what pleases me in him, and what I am glad to see him follow my example in, is that he is blindly attached to the opinions of the ancients, and that he would never understand nor listen to the reasons and the experiences of the pretended discoveries of our century concerning the circulation of the blood and other opinions of the same stamp.[3]
 
-T. DIA. (_pulling out of his pocket a long paper rolled up, and presenting it to_ ANGÉLIQUE). I have upheld against these circulators a thesis which, with the permission (_bowing to_ ARGAN) of this gentleman, I venture to present to the young lady as the first-fruits of my genius.
+T. DIA. (_pulling out of his pocket a long paper rolled up, and presenting it to_ ANGÉLIQUE). I have upheld against these circulators a thesis which, with the permission (_bowing to_
+ARGAN) of this gentleman, I venture to present to the young lady as the first-fruits of my genius.
 
 ANG. Sir, it is a useless piece of furniture to me; I do not understand these things.
 
@@ -1955,7 +1959,8 @@ TOI. Certainly.
 
 ARG. And the care and trouble she takes about me.
 
-TOI. Quite right. (_To_ BÉRALDE) Will you let me convince you; and to show you at once how my mistress loves my master. (_To_ ARGAN) Sir, allow me to undeceive him, and to show him his mistake.
+TOI. Quite right. (_To_ BÉRALDE) Will you let me convince you; and to show you at once how my mistress loves my master. (_To_
+ARGAN) Sir, allow me to undeceive him, and to show him his mistake.
 
 ARG. How?
 
@@ -1975,7 +1980,8 @@ ARG. Is there no danger in counterfeiting death?
 
 TOI. No, no. What danger can there be? Only stretch yourself there. It will be so pleasant to put your brother to confusion. Here is my mistress. Mind you keep still.
 
-SCENE XVIII.—BÉLINE, ARGAN (_stretched out in his chair_), TOINETTE.
+SCENE XVIII.—BÉLINE, ARGAN (_stretched out in his chair_),
+TOINETTE.
 
 TOI. (_pretending not to see_ BÉLINE). Ah heavens! Ah! what a misfortune! What a strange accident!
 
@@ -2792,7 +2798,8 @@ CHORUS
     You really deserve to enter
     into our learned group
 
-SIXTH DOCTOR With the kind allowance of the respected gentleman in charge, of the successors of Hippocrates, and of the whole circle of those with their eyes fixed on us, I ask you, oh determined baccalaureate holder, a college graduate not unworthy of Montpelier, what are the remedies to be given to the blind, the deaf, the mute, to manchotics, claudics, and all the estropiatics, for problem feet, toothaches, afflictions, rabies, and the overwhelmingly great commotion in every newlywed?
+SIXTH DOCTOR
+ With the kind allowance of the respected gentleman in charge, of the successors of Hippocrates, and of the whole circle of those with their eyes fixed on us, I ask you, oh determined baccalaureate holder, a college graduate not unworthy of Montpelier, what are the remedies to be given to the blind, the deaf, the mute, to manchotics, claudics, and all the estropiatics, for problem feet, toothaches, afflictions, rabies, and the overwhelmingly great commotion in every newlywed?
 
 BACCALAUREATE HOLDER
     Give a clyster,
@@ -2804,7 +2811,8 @@ CHORUS
     You really deserve to enter
     into our learned group
 
-SEVENTH DOCTOR The baccalaureate gentleman has marvelously addressed all those illnesses; but if I do not bore the most learned faculty and the entire honorable company present here in body and in mind, I will put one question to him; yesterday a sick person fell into my hands, a person of rank and rich as Croesus. He has a severe fever that is ongoing, a serious headache, with trouble breathing and diarrhea of the stomach, along with a serious problem in his side and real difficulty and pain breathing. Please tell me, learned baccalaureate holder, what to do for him.
+SEVENTH DOCTOR
+ The baccalaureate gentleman has marvelously addressed all those illnesses; but if I do not bore the most learned faculty and the entire honorable company present here in body and in mind, I will put one question to him; yesterday a sick person fell into my hands, a person of rank and rich as Croesus. He has a severe fever that is ongoing, a serious headache, with trouble breathing and diarrhea of the stomach, along with a serious problem in his side and real difficulty and pain breathing. Please tell me, learned baccalaureate holder, what to do for him.
 
 BACCALAUREATE HOLDER
     Give a clyster,
@@ -2816,7 +2824,8 @@ CHORUS
     You really deserve to enter
     into our learned group
 
-THE SAME DOCTOR But if, holding off from asking why, the illness about which an opinion has been furnished, doesn’t want to get well, then what’s to be done for it?
+THE SAME DOCTOR
+ But if, holding off from asking why, the illness about which an opinion has been furnished, doesn’t want to get well, then what’s to be done for it?
 
 BACCALAUREATE HOLDER
     Give a clyster,
@@ -2829,7 +2838,8 @@ CHORUS
     You really deserve to enter
     into our learned group
 
-EIGHTH DOCTOR I beg leave of you, sir, who are in charge, of the select assembly of doctors, both practicing and eager to practice, and of the curious flock of onlookers.
+EIGHTH DOCTOR
+ I beg leave of you, sir, who are in charge, of the select assembly of doctors, both practicing and eager to practice, and of the curious flock of onlookers.
 
  Oh so smart Baccalaureate holder, who so far could not be outflanked, I shall ask you one important question. Sirs, give us your attention. Quite early to-day, slightly before I had breakfast, a once lovely young Italian lady came to me. In fact, I still think of her as being somewhat a young girl. She was all pale-fleshed. The best doctors call it a white fever. She came complaining of a migraine, of shortness of breath, of feeling overburdened, of swollen legs and terrible weariness; of a pounding heart, and of a choked feeling, also called hysterical inhalation, which, like all illnesses ending in –ic, casts a snub on Galen. She appeared worn out and looked as green as goose droppings. Judging from her small racing heartbeat and the foul urine she brought in a container, she appeared not to be free of feverish bouts. Lastly, she was so weak that she came from her bed on horseback, actually, it was a mule. She hadn’t had her menses since that day that is called the day of lots of water. But she told me in my ear that it was a real marvel that she wasn’t dead. Because in her line of work there wasn’t much love, just too much heartiness. Her gallant guy had gone to Germany to serve on a campaign for mister Brandenburg. So far a bunch of charlatans, doctors, apothecaries, and surgeons have been working in vain to cure her illness, going so far as the new influenzas of that dopey Van Helmont, using everything from crab eyes to alchemy.
 
@@ -2845,9 +2855,11 @@ CHORUS
     You really deserve to enter
     into our learned group
 
-SAME DOCTOR But if such an enormous and mortally obstinate withering of the natural organs cannot be cured by giving a clyster, purifying, and purging, over and over again for a hundred times, what would you finally come up with to do for her?
+SAME DOCTOR
+ But if such an enormous and mortally obstinate withering of the natural organs cannot be cured by giving a clyster, purifying, and purging, over and over again for a hundred times, what would you finally come up with to do for her?
 
-BACCALAUREATE HOLDER Order her, in the name of blessed Hippocrates, to couple with a good young lad.
+BACCALAUREATE HOLDER
+ Order her, in the name of blessed Hippocrates, to couple with a good young lad.
 
 GENTLEMAN IN CHARGE
     Do you swear to observe the statutes
@@ -2875,7 +2887,8 @@ GENTLEWOMAN IN CHARGE
 BACCALAUREATE HOLDER
     I do swear.
 
-GENTLEMAN IN CHARGE With this venerable and learned doctor’s cap, I give and grant you the power, might and medical license, plus the approach to take, namely,
+GENTLEMAN IN CHARGE
+ With this venerable and learned doctor’s cap, I give and grant you the power, might and medical license, plus the approach to take, namely,
 
     Clysterizing,
     Purifying,
@@ -2895,25 +2908,31 @@ _Second Entry of the_ BALLET.
 
  _All the_ DOCTORS _and_ APOTHECARIES _come and do him reverence_.
 
-BACCALAUREATE HOLDER Great teachers in regard to instruction concerning rhubarb and senna, it would undoubtedly be a foolish, inappropriate and ridiculous thing for me if I allowed myself to engage in providing you with praises and undertake to add light to the sun, stars to the sky, flames to hell, waves to the ocean, and roses to the spring.
+BACCALAUREATE HOLDER
+ Great teachers in regard to instruction concerning rhubarb and senna, it would undoubtedly be a foolish, inappropriate and ridiculous thing for me if I allowed myself to engage in providing you with praises and undertake to add light to the sun, stars to the sky, flames to hell, waves to the ocean, and roses to the spring.
 
  Allow me, with just a single word of all my gratitude to say thank you to such a learned group. To you, to you, I owe much more than to nature and to my father; nature and my father made me a human being. But you have made me a doctor (which is much more). Honor, favor, and gratitude that will definitely remain as feeling in this heart forever.
 
-CHORUS Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
+CHORUS
+ Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
 
 _Third Entry of the_ BALLET.
 
  _All the _DOCTORS _and_ APOTHECARIES _dance to the sound of instruments and voices, the clapping of hands, and the beating of _APOTHECARIES’ _mortars._
 
-SURGEON May he just see his learned stipulations and fill the offices of surgeons and apothecaries.
+SURGEON
+ May he just see his learned stipulations and fill the offices of surgeons and apothecaries.
 
-CHORUS Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
+CHORUS
+ Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
 
-APOTHECARY May all his years be good and favorable for him and may he never grapple with plagues or epidemics that are evil beasts.
+APOTHECARY
+ May all his years be good and favorable for him and may he never grapple with plagues or epidemics that are evil beasts.
 
  But always pleurisies, pulmonias in the kidneys and vesical lumps, one-year rheumatisms, and all kinds of fevers, bloodflows, diabolic gouts, St. Joan’s problems, Poitou colics, Dutch scurvy, small and large poxes, good cankers and long brain problems.
 
-CHORUS Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
+CHORUS
+ Live a long life, live a long life, live a long life, live a long life, a hundred times let the new doctor who speaks so well live a long life! For a thousand, thousand years let him eat and drink, and cure and kill.
 
 _Fourth Entry of the _BALLET.
 

@@ -15,7 +15,8 @@ src_sha256: "c15b8b1ff615f1c5eada316e3137107267add36639397b883693096082723995"
 
 # The Ashtadhyayi of Panini, Book I（Srisa Chandra Vasu 英译）
 
-GOVERNMENT  OF  INDIA ARCHEOLOGICAL  SURVEY  OF  INDIA
+GOVERNMENT  OF  INDIA
+ARCHEOLOGICAL  SURVEY  OF  INDIA
 
 CENTRAL
 
@@ -49,7 +50,8 @@ Indian  Press.
 
 (AU  right*  rescrve.il.)
 
-OiNTRAL  ARCHAEOLOGIGAS LIBKAKY,  NlW  ii£LHl.
+OiNTRAL  ARCHAEOLOGIGAS
+LIBKAKY,  NlW  ii£LHl.
 
 Aoo.  Ni>.  .  .  XT  I  SX  . —
 
@@ -156,7 +158,8 @@ y  Any  encouraget  of  Sanskrit  learning  subscribing  for  ten  or  more ;  l
 
 '•*  Our  hearty  thanks  are  due  to  the  Honourable  E.  White,  C.  s.,  Director Public  Instruction,  N.-W.  P.  and  Oudh,  for  his  kindly  subscribing  for  10 ’  ies  #f  our  work,  and  to  all  those  gentlemen  who  have  hitherto  subscribed ny  number  of  copies  .r  in  any  way  encouraged  us  in  our  undertaking.
 
-PAnini  Office A  1 1 ah
+PAnini  Office
+A  1 1 ah
 
 Office  |
 a  b  a  d.  /
@@ -1226,7 +1229,9 @@ rately,  apart,’  *75  ‘  yesterday,’  ‘  to-morrow,'  f^rr  ‘  by  da
 
 particle,’  ?ts  ‘ease,’  fPTT  ‘  perpetually/ ?Tfffr  ‘suddenly,  hastily,'  fan  ‘  with¬ out,’  irmr  ‘variously,’  tffftff  ‘greeting,  peace,’  tw  *  exclamation,  oblation  to Manes,’ *r*Tff  ‘ enough,’  ‘  exclamation,’  *1?^,  (interjection)  ‘oblation of  butter,’  '  again,  moreover,  otherwise.’  srftff  ‘  being  present,’  wg  '  in a  low  voice,  secretly,  privately,'  ^T*rr  ‘  patience,  pardon,'  '  aloft  in  the
 
-air/fl^T'at  night  or  in  the  evening,’  fHffr  ‘  falsely,'  g>yr  'in  vain,’  jrr ‘formerly,’  or ‘mutually,  together,'  ‘frequently,  almost/  3** ‘again,  repeatedly’  or  vT^rffair  ‘at  the  same  time,'
+air/fl^T'at  night  or  in  the  evening,’  fHffr  ‘  falsely,'  g>yr  'in  vain,’  jrr
+‘formerly,’  or ‘mutually,  together,'  ‘frequently,  almost/  3**
+‘again,  repeatedly’  or  vT^rffair  ‘at  the  same  time,'
 
 *  violently '  '  repeatedly,’  wpffff  or  wnfa  ‘  with’  inr^,  ‘  reverence,'
 
@@ -1273,7 +1278,8 @@ Words  formed  by  kpt  affixes  which  end  in  *T  orjr,  or  (connot¬ ed  by
 
 Thus,  in  the  following  examples,  the  words  within  quotation  are  avya¬ yas  ‘  WT$*«Tr/  4 ‘ /  *T3P#,  'he  eats  first  having  made it  relishing’  (III.  4.  26).  rRT:  +  %  III.  4.  9  =  tfr  ‘*T^/
 
-( X  +  %  =  ^.  Rig  Veda  V.  66.  3).  ttw  *  tf’ntfr  ’ VTT  4ln5Stt*iT  ffrftPT  (Rig  Veda  III.  36.  10).  *TPT:  ^
+( X  +  %  =  ^.  Rig  Veda  V.  66.  3).  ttw  *  tf’ntfr  ’
+VTT  4ln5Stt*iT  ffrftPT  (Rig  Veda  III.  36.  10).  *TPT:  ^
 
 ‘Wl  ‘?*r,’  (Rig  Veda  I.  25.  21,  ^  +  #rsr  III.  4.  11  $ti).
 
@@ -3369,7 +3375,8 @@ Anudatta  defined.
 in  writing.  The  word  '  vowel  ’  of  the  previous  sQtra  is  understood  in  this .  also.  These  accents  arc  the  qualities  of  letters,  and  are  well  known  in  the  sacred and  secular  literature.  The  vowel  which  is  perceived  as  having  a  high tone  is  called  udatta.  'Ibis  tone  depends  upon  the  organ  from  which  the  vowel is  pronounced.  In  the  various  organs,  such  as  the  throat,  palate,  &c.,  if  a  vowel is  pronounced  from  a  higher  part  of  that  organ,  it  is  called  udatta.  The vowel  in  the  pronouncing  of  which  there  is  the  restraining  and  checking of  the  bodily  parts,  and  in  which  there  is  dryness  and  roughness  of  tone as  well  as  a  contraction  of  the  larynx,  is  said  to  have  the  acute  accent.
 The  word  is  used  in  sQtra  111.  r.  3.*  "  The  first  vowel  of  an  affix  has the  udatta  accent."  As  $  +  -  qtfaqw  kartavyam.
 
-II  H  H  *35™!  (  TO  )  II II  w fa  11
+II  H  H  *35™!  (  TO  )  II
+II  w fa  11
 
 30.  The  vowel  that  is  perceived  as  having  a
 low  tone  is  called  Anud&tta  or  gravely  accented.
@@ -4358,7 +4365,8 @@ affix  #rq;,  by  which  the  word  ganakt  is  formed  from  ganaka,  in  addit
 
 •trWt  =  nroWr®^t.  Because  the  feminine  affix  in  aryani  conveys  more than  its  feminine  signification.  See  Rule  IV.  1.  49-
 
-This  rule  d  ies  not,  of  course,  apply  when  it  is  n  n  a  masculine  noun which  is  compounded,  but  it  is  a  noun  without  any  gender  or  neuter  noun which  is  compounded  with  a  feminine  noun.  Therefore The  word  up*  is  an  indeclinable  and  is  without  any  gender.
+This  rule  d  ies  not,  of  course,  apply  when  it  is  n  n  a  masculine  noun which  is  compounded,  but  it  is  a  noun  without  any  gender  or  neuter  noun which  is  compounded  with  a  feminine  noun.  Therefore
+The  word  up*  is  an  indeclinable  and  is  without  any  gender.
 
 11  11  11  sn<xir**»
 
@@ -4672,7 +4680,8 @@ Indicatory  letters.
 
 with  a  word  in  the  locative,  as  tor*:,  q-giar:.  The  ^  indicates  that  the final  of  the  word  called  f?  should  be  elided  when  an  affix  having  indicatory d  is  added.  The  initial  $  of  an  affix  is  replaced  by  ipj  (VII.  i.  *.)
 
-The  letter  is  always  an  when  initial.  As  in  the  aphorism  IV.  4 85  Ostttw:)  the  affix  xjt  comes  after  the  word  wst  food.’  As  +  nj  =  otst.'.
+The  letter  is  always  an  when  initial.  As  in  the  aphorism  IV.  4
+85  Ostttw:)  the  affix  xjt  comes  after  the  word  wst  food.’  As  +  nj  =  otst.'.
 The  0  causes  Vriddhi.
 
 This  sQtra  could  very  well  have  been  included  in  the  last  aphorism.
@@ -4835,7 +4844,8 @@ II  nwiHt  limits  <ng>*  *4  wifi*,*  ,  n
 n  ii
 
 15.  After  verbs  having  the  sense  of  ‘  motion,’
-or  ‘injury,’  when  expressing  interchange  of  action,  the Atmanepada  affixes  are  not  used.
+or  ‘injury,’  when  expressing  interchange  of  action,  the
+Atmanepada  affixes  are  not  used.
 
 Bk.  I.  Cii.  III.  §  1 6,  17.]
 
@@ -4864,7 +4874,8 @@ ff%:  11  wrc*fa«ri  *  ‘rrfa  11
 «rrf%7K«  ii  'T«'mrmr*^fa  *1^1}  11
 
 16.  And  after  the  verbs  which  take  the  words
-itaretara  ‘  each  other,’  and  anyonya  ‘  one  another,’  as upapada  (or  dependant  qualifying  words),  the  affixes  of Atmanepada  are  not  used,  though  reciprocity  of  action bo  denoted.
+itaretara  ‘  each  other,’  and  anyonya  ‘  one  another,’  as upapada  (or  dependant  qualifying  words),  the  affixes  of
+Atmanepada  are  not  used,  though  reciprocity  of  action bo  denoted.
 
 Thus  ffifcrcra  Mrfft  sprfar  4  they  cut  each  other  ’  wsqfarro  eqfa^rfar •they  cut  one  another.’
 
@@ -5476,7 +5487,8 @@ Vart.— This  ascending  must  refer  to  heavenly  bodies.  Therefore  in TTfW
 II  ^<77^:  7%*TRP?n*m*  H7I?T  II
 
 41.  •  After  the  verb  kram,  preceded  by  vi,  the
-Atmanepada  is  employed,  when  used  in  the  sense  of ‘  placing  of  foot-steps.’
+Atmanepada  is  employed,  when  used  in  the  sense  of
+‘  placing  of  foot-steps.’
 
 As  '  tJvie  horse  is  pacing.’  The  term  vikramapa  is  applied  to
 
@@ -5684,7 +5696,8 @@ ot:  H  11  11  sm: ,  afasrft  ,  (  a:  *t<>  qo  )  11
 *r*r:  II  TOfa  JTffUTPT  Wfo  »
 
 52.  After  the  verb  gr.!  preceded  by  sam,  the
-Atmanepada  is  used,  when  employed  in  the  sense  of ‘  promising.’
+Atmanepada  is  used,  when  employed  in  the  sense  of
+‘  promising.’
 
 As  'he  promises  to  pay  a  hundred  rupees.’  If  it  docs  not
 
@@ -5714,7 +5727,8 @@ The  Atmanepada  verbs.
 [Bk.  I.  Ch.  III.  §  54f  55-
 
 54.  After  the  verb  char,  preceded  by  sam,  and
-connected  with  a  noun  in  the  Instrumental  case,  the Atmanepada  is  employed.
+connected  with  a  noun  in  the  Instrumental  case,  the
+Atmanepada  is  employed.
 
 As  '  he  rides  on  the  horse-back.’
 
@@ -6476,7 +6490,8 @@ The  causative  of  to  eat,  takes  Atmanepada!  Thus  vpx  Devadatta
 
 cats ;  he  is  made  to  cat  by  Devadatta.
 
-ll  ct  ll  H  l  ***• I  1  *^*1^  (  )  II
+ll  ct  ll  H  l  ***•
+I  1  *^*1^  (  )  II
 
 11
 
@@ -6813,7 +6828,8 @@ Bha  Defined.
 
 1Y5
 
-Why  do  we  say  ‘when  not  a  Sarvanft.msth&na  ’?  Observe Ea*T*i»ft  two  kings,  crsrmi  kings.  The  w  is  not  elided.
+Why  do  we  say  ‘when  not  a  Sarvanft.msth&na  ’?  Observe
+Ea*T*i»ft  two  kings,  crsrmi  kings.  The  w  is  not  elided.
 
 ^  w  n  tf^Tpt  u  )
 
@@ -6921,7 +6937,8 @@ Tho  word  ‘  karaka  ’  thus  is  synonymous  with  tho  word  oauso  (hotn
 
 )  II
 
-wFwi  n  v  w  mxnqjm  «ptt^  uvft  triwf nwfir* R II  ^«*TTrm.l»<W»TTTT»TWT3MHO«4T^  11
+wFwi  n  v  w  mxnqjm  «ptt^  uvft  triwf nwfir* R
+II  ^«*TTrm.l»<W»TTTT»TWT3MHO«4T^  11
 
 ‘  24.  A  noun  whose  relation  to  an  aotion  is  that  of  a  fixed point  from  which  departure  takes  place  is  called  apAdfina  or Tablation.
 
@@ -7109,7 +7126,8 @@ datta.
 
 Why  do  we  say  *  tho  person  whom  it  is  intended  to  inform  ’?  Observe TWPifti  wbu  .  Hero  pathi  is  in  tho  Locativo  case.
 
-^  frtnrib  ii  ^  ii  v%rfk  n  vnf:,  rnm-mil: , (mo  wjppo)  n
+^  frtnrib  ii  ^  ii  v%rfk  n  vnf:,  rnm-mil: ,
+(mo  wjppo)  n
 
 wfan  n  n^i*f  "5ti w  *fx  vmjiTT®  »fn^i*nivi  n
 
@@ -7537,7 +7555,10 @@ in  the  case  of  hri  to  lose  and  kri  to  make,  is  optionally  called ka
 
 Primitive.
 
-As  v^fq.  htxJ  qmrwqn Tho  boy  takes  4ho  load, q^ifqqrc  ^qq’vn Devadatta  makes  tho  mat.
+As  v^fq.  htxJ  qmrwqn
+Tho  boy  takes  4ho  load,
+q^ifqqrc  ^qq’vn
+Devadatta  makes  tho  mat.
 
 ni  (Caubal).
 
@@ -8222,7 +8243,9 @@ qiMHq^’rVivvn  nwfai  ii
 Bk.  I.  Ch.  IV  §  91-92.]  Karmapravachaniya.
 
 90.  The  words  prati,  pari  and  anu  are  karma  pravacli-
-anlya  when  used  in  the  sense  of  ‘sign*  (in  the  direcfcionjof) ‘mere  statement  of  circumstance’  (' as  regards ’)  ‘division* ‘share  of’  and  *  pervasion’  severally.
+anlya  when  used  in  the  sense  of  ‘sign*  (in  the  direcfcionjof)
+‘mere  statement  of  circumstance’  (' as  regards ’)  ‘division*
+‘share  of’  and  *  pervasion’  severally.
 
 As  (1)  nw  vTn  vTx  or  vrg  fu^R  fir<n  g  ‘  the  lightening  is  flashing  in the  direction  of  the  tree.’  (2;  Run:  nnr— ‘Devadatta
 

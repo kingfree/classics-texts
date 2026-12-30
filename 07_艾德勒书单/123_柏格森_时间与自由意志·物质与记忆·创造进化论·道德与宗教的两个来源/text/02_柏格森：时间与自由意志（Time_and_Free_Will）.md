@@ -15,7 +15,8 @@ src_sha256: "f10c242975dd66b0a81066fe4a44d15ea9e040f91bd117efb291e19d4fc8c8fb"
 
 # 柏格森：时间与自由意志（Time and Free Will）
 
-Produced by Clare Graham & Marc D'Hooghe at Free Literature (Images generously made available by the Internet Archive)
+Produced by Clare Graham & Marc D'Hooghe at Free Literature
+(Images generously made available by the Internet Archive)
 
 TIME
 
@@ -150,7 +151,9 @@ Remarques sur l'organisation des Congrès de Philosophie. _Bulletin de la Soc. f
 Préface à un volume de la collection _Les grands philosophes,_ (_G.
 Tarde,_ par ses fils). Paris. Michaud, 1909.
 
-Remarques à propos d'une thèse soutenue par M. Dwelshauvers "L'inconscient dans la vie mentale." _Bulletin de la Soc. fr. de Phil.,_ Feb. 1910.
+Remarques à propos d'une thèse soutenue par M. Dwelshauvers
+"L'inconscient dans la vie mentale." _Bulletin de la Soc. fr. de
+Phil.,_ Feb. 1910.
 
 A propos d'un article de Mr. W. B. Pitkin intitule "James and Bergson." _Journal of Philosophy, Psychology and Scientific Methods,_ Vol. VII, No. 14, July 7, 1910, pp. 385-388.
 
@@ -220,7 +223,8 @@ _J. Royce,_ The Reality of the Temporal, (_Int. Journal of Ethics,_ Apr. 1910, p
 
 _G. M. Sauvage,_ The New Philosophy in France, (_Catholic University Bulletin,_ Washington, Apr. 1906, Mar. 1908).
 
-_Norman Smith,_ Subjectivism and Realism in Modern Philosophy, (_Philosophical Review,_ Apr. 1908, pp. 138-148).
+_Norman Smith,_ Subjectivism and Realism in Modern Philosophy,
+(_Philosophical Review,_ Apr. 1908, pp. 138-148).
 
 _G. F. Stout,_ Free Will and Determinism, (_Speaker,_ London, May 10,
 1890).
@@ -354,7 +358,8 @@ _F. Rauh,_ Sur la position du problème du libre arbitre, (_Rev. de Mét. et de 
 
 _P. P. Raymond,_ La philosophie de l'intuition et la philosophie du concept, (_Études franciscaines,_ June 1909).
 
-_E. Seillière,_ L'Allemagne et la philosophie bergsonienne, (_L'Opinion,_ July 3, 1909).
+_E. Seillière,_ L'Allemagne et la philosophie bergsonienne,
+(_L'Opinion,_ July 3, 1909).
 
 _G. Sorel, L'Évolution créatrice,_ (_Le Mouvement socialiste,_ Oct.
 Dec. 1907, Jan. Mar. Apr. 1908).
@@ -379,7 +384,8 @@ _I. Benrubi,_ Henri Bergson, (_Die Zukunft,_ June 4, 1910).
 
 _K. Bornhausen,_ Die Philosophie Henri Bergsons und ihre Bedeutung für den Religionsbegriff, (_Zeitschrift für Theologie und Kirche,_ Tübingen, Jahrg. XX, Heft I 1910, pp. 39-77.)
 
-_O. Braun, Materie und Gedächtnis,_ (_Archiv für die gesamte Psychologie,_ Vol. 15, 1909, Heft 4, pp. 13-15).
+_O. Braun, Materie und Gedächtnis,_ (_Archiv für die gesamte
+Psychologie,_ Vol. 15, 1909, Heft 4, pp. 13-15).
 
 _Hans Driesch,_ H. Bergson, der biologische Philosoph., (_Zeitschrift
 für den Ausbau der Entwickelungslehre,_ Jahrg. II, Heft 1/2, Stuttgart,
@@ -431,7 +437,8 @@ Reprinted in Collected Works, Vol. 10).
 
 _A. Crespi,_ La metafisica di H. Bergson, (_Coenobium,_ July-Aug. 1908).
 
-_L. Ferri, Essai sur les données immédiates de la conscience,_ (_Rivista Italiana di Filosofia,_ Mar.-Apr. 1890, pp. 248-9).
+_L. Ferri, Essai sur les données immédiates de la conscience,_
+(_Rivista Italiana di Filosofia,_ Mar.-Apr. 1890, pp. 248-9).
 
 _A. Levi,_ Sulle ultime forme dell' indeterminismo francese, Firenze, Civelli, 1903.
 
@@ -446,7 +453,8 @@ Roma, 1903.
 
 _G. Prezzolini,_ Del linguaggio come causa di errore, (H. Bergson), Firenze, Spinelli, 1904.
 
-_G. Prezzolini,_ La filosofia di H. Bergson, (in _La Teoria Sindacalista,_ Napoli, Perrella, 1909, pp. 283-335).
+_G. Prezzolini,_ La filosofia di H. Bergson, (in _La Teoria
+Sindacalista,_ Napoli, Perrella, 1909, pp. 283-335).
 
 _F. de Sarlo,_ Le correnti filosofiche del secolo XIX, (_Flegrea,_ III 6; Sept. 20, 1901, pp. 531-554)·
 
@@ -730,7 +738,8 @@ This is exactly what happens, as we shall easily perceive by glancing at the two
 
 Fechner took as his starting-point a law discovered by Weber, according to which, given a certain stimulus which calls forth a certain sensation, the amount by which the stimulus must be increased for consciousness to become aware of any change bears a fixed relation to the original stimulus. Thus, if we denote by Ε the stimulus which corresponds to the sensation S, and by ΔΕ the amount by which the original stimulus must be increased in order that a sensation of difference may be produced, we shall have ΔΕ/E = const. This formula has been much modified by the disciples of Fechner, and we prefer to take no part in the discussion; it is for experiment to decide between the relation established by Weber and its substitutes. Nor shall we raise any difficulty about granting the probable existence of a law of this nature. It is here really a question not of measuring a sensation but only of determining the exact moment at which an increase of stimulus produces a change in it. Now, if a definite amount of stimulus produces a definite shade of sensation, it is obvious that the minimum amount of stimulus required to produce a change in this shade is also definite; and since it is not constant, it must be a function of the original stimulus. But how are we to pass from a relation between the stimulus and its minimum increase to an equation which connects the **"amount of sensation" with the corresponding stimulus? The whole of psychophysics is involved in this transition, which is therefore worthy of our closest consideration.
 
-[Sidenote: The underlying assumptions and the process by which Fechner's Law is reached.]
+[Sidenote: The underlying assumptions and the process by which
+Fechner's Law is reached.]
 
 We shall distinguish several different artifices in the process of transition from Weber's experiments, or from any other series of similar observations, to a psychophysical law like Fechner's. It is first of all agreed to consider our consciousness of an increase of stimulus as an increase of the sensation S: this is therefore called S. It is then asserted that all the sensations ΔS, which correspond to the smallest perceptible increase of stimulus, are equal to one another. They are therefore treated as quantities, and while, on the one hand, these quantities are supposed to be always equal, and, on the other, experiment has given a certain relation ΔΕ = ∫(E) between the stimulus Ε and its minimum increase, the constancy of ΔS is expressed by writing ΔS = C ΔE/∫(E), C being a constant quantity.
 Finally it is agreed to replace the very small differences ΔS and ΔΕ by the infinitely small differences _d_S and _d_E, whence an equation which is, this time, a differential one: _d_S = C _d_E/∫(E). We shall now simply have to integrate on both sides to obtain the desired relation[24]: S=C ∬_d_E/∫(E). And the transition will thus be made from a proved law, which only concerned the _occurrence_ of a sensation, to an unprovable law which gives its _measure._
@@ -963,7 +972,8 @@ This result might have been foreseen by noticing that mechanics necessarily deal
 
 It follows from this analysis that space alone is homogeneous, that objects in space form a discrete multiplicity, and that every discrete multiplicity is got by a process of unfolding in space. It also follows that there is neither duration nor even succession in space, if we give to these words the meaning in which consciousness takes them: each of the so-called successive states of the external world exists alone; their multiplicity is real only for a consciousness that can first retain them and then set them side by side by externalizing them in relation to one another. If it retains them, it is because these distinct states of the external world give rise to states of consciousness which permeate one another, imperceptibly organize themselves into a whole, and bind the past to the present by this very process of connexion. If it externalizes them in relation to one another, the reason is that, thinking of their radical distinctness (the one having ceased to be when the other appears on the scene), it perceives them under the form of a discrete multiplicity, which amounts to setting them out in line, in the space in which each of them existed separately. The space employed for this purpose is just that which is called homogeneous time.
 
-[Sidenote: Two kinds of multiplicity: two senses of the word "distinguish," the one qualitative and the other quantitative.]
+[Sidenote: Two kinds of multiplicity: two senses of the word
+"distinguish," the one qualitative and the other quantitative.]
 
 But another conclusion results from this analysis, namely, that the multiplicity of conscious states, regarded in its original purity, is not at all like the discrete multiplicity which goes to form a number. In such a case there is, as we said, a qualitative multiplicity. In short, we must admit two kinds of multiplicity, two possible senses of the word "distinguish," two conceptions, the one qualitative and the other quantitative, of the difference between _same_ and _other._ Sometimes this multiplicity, this distinctness, this heterogeneity contains number only potentially, as Aristotle would have said. Consciousness, then, makes a qualitative discrimination without any further thought of counting the qualities or even of distinguishing them as _several._ In such a case we have multiplicity without quantity. Sometimes, on the other hand, it is a question of a multiplicity of terms which are counted or which are conceived as capable of being counted; but we think then of the possibility of externalizing them in relation to one another, we set them out in space. Unfortunately, we are so accustomed to illustrate one of these two meanings of the same word by the other, and even to perceive the one in the other, that we find it extraordinarily difficult to distinguish between them or at least to express this distinction in words. Thus I said that several conscious states are organized into a whole, permeate one another, gradually gain a richer content, and might thus give any one ignorant of space the feeling of pure duration; but the very use of the word "several" shows that I had already isolated these states, externalized them in relation to one another, and, in a word, set them side by side; thus, by the very language which I was compelled to use, I betrayed the deeply ingrained habit of setting out time in space. From this spatial setting out, already accomplished, we are compelled to borrow the terms which we use to describe the state of a mind which has not yet accomplished it: these terms are thus misleading from the very beginning, and the idea of a multiplicity without relation to number or space, although clear for pure reflective thought, cannot be translated into the language of common sense. And yet we cannot even form the idea of discrete multiplicity without considering at the same time a qualitative multiplicity. When we explicitly count units by stringing them along a spatial line, is it not the case that, alongside this addition of identical terms standing out from a homogeneous background, an organization of these units is going on in the depths of the soul, a wholly dynamic process, not unlike the purely qualitative way in which an anvil, if it could feel, would realize a series of blows from a hammer? In this sense we might almost say that the numbers in daily use have each their emotional equivalent. Tradesmen are well aware of it, and instead of indicating the price of an object by a round number of shillings, they will mark the next smaller number, leaving themselves to insert afterwards a sufficient number of pence and farthings. In a word, the process by which we count units and make them into a discrete multiplicity has two sides; on the one hand we assume that they are identical, which is conceivable only on condition that these units are ranged alongside each other in a homogeneous medium; but on the other hand the third unit, for example, when added to the other two, alters the nature, the appearance and, as it were, the rhythm of the whole; without this interpenetration and this, so to speak, qualitative progress, no addition would be possible. Hence it is through the quality of quantity that we form the idea of quantity without quality.
 

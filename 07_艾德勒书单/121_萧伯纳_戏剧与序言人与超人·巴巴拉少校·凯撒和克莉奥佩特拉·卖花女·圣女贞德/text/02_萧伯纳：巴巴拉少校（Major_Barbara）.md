@@ -21,7 +21,8 @@ BERNARD SHAW
 
 ACT I
 
-It is after dinner on a January night, in the library in Lady Britomart Undershaft's house in Wilton Crescent. A large and comfortable settee is in the middle of the room, upholstered in dark leather. A person sitting on it [it is vacant at present] would have, on his right, Lady Britomart's writing table, with the lady herself busy at it; a smaller writing table behind him on his left; the door behind him on Lady Britomart's side; and a window with a window seat directly on his left. Near the window is an armchair.
+It is after dinner on a January night, in the library in
+Lady Britomart Undershaft's house in Wilton Crescent. A large and comfortable settee is in the middle of the room, upholstered in dark leather. A person sitting on it [it is vacant at present] would have, on his right, Lady Britomart's writing table, with the lady herself busy at it; a smaller writing table behind him on his left; the door behind him on Lady Britomart's side; and a window with a window seat directly on his left. Near the window is an armchair.
 
 Lady Britomart is a woman of fifty or thereabouts, well dressed and yet careless of her dress, well bred and quite reckless of her breeding, well mannered and yet appallingly outspoken and indifferent to the opinion of her interlocutory, amiable and yet peremptory, arbitrary, and high-tempered to the last bearable degree, and withal a very typical managing matron of the upper class, treated as a naughty child until she grew into a scolding mother, and finally settling down with plenty of practical ability and worldly experience, limited in the oddest way with domestic and class limitations, conceiving the universe exactly as if it were a large house in Wilton Crescent, though handling her corner of it very effectively on that assumption, and being quite enlightened and liberal as to the books in the library, the pictures on the walls, the music in the portfolios, and the articles in the papers.
 
@@ -37,7 +38,8 @@ LADY BRITOMART. Don't begin to read, Stephen. I shall require all your attention
 
 STEPHEN. It was only while I was waiting--
 
-LADY BRITOMART. Don't make excuses, Stephen. [He puts down The Speaker]. Now! [She finishes her writing; rises; and comes to the settee]. I have not kept you waiting very long, I think.
+LADY BRITOMART. Don't make excuses, Stephen. [He puts down The
+Speaker]. Now! [She finishes her writing; rises; and comes to the settee]. I have not kept you waiting very long, I think.
 
 STEPHEN. Not at all, mother.
 
@@ -57,16 +59,19 @@ LADY BRITOMART [astonished] Nonsense! [With some remorse] My poor boy, did you t
 
 STEPHEN. What is it, then, mother? You are making me very uneasy.
 
-LADY BRITOMART [squaring herself at him rather aggressively] Stephen: may I ask how soon you intend to realize that you are a grown-up man, and that I am only a woman?
+LADY BRITOMART [squaring herself at him rather aggressively]
+Stephen: may I ask how soon you intend to realize that you are a grown-up man, and that I am only a woman?
 
 STEPHEN [amazed] Only a--
 
-LADY BRITOMART. Don't repeat my words, please: It is a most aggravating habit. You must learn to face life seriously, Stephen. I really cannot bear the whole burden of our family affairs any longer. You must advise me: you must assume the responsibility.
+LADY BRITOMART. Don't repeat my words, please: It is a most aggravating habit. You must learn to face life seriously,
+Stephen. I really cannot bear the whole burden of our family affairs any longer. You must advise me: you must assume the responsibility.
 
 STEPHEN. I!
 
 LADY BRITOMART. Yes, you, of course. You were 24 last June.
-You've been at Harrow and Cambridge. You've been to India and Japan. You must know a lot of things now; unless you have wasted your time most scandalously. Well, advise me.
+You've been at Harrow and Cambridge. You've been to India and
+Japan. You must know a lot of things now; unless you have wasted your time most scandalously. Well, advise me.
 
 STEPHEN [much perplexed] You know I have never interfered in the household--
 
@@ -90,7 +95,8 @@ LADY BRITOMART [complacently] Yes: I have made a very good match for Sarah. Char
 
 STEPHEN. But the will says also that if he increases his income by his own exertions, they may double the increase.
 
-LADY BRITOMART. Charles Lomax's exertions are much more likely to decrease his income than to increase it. Sarah will have to find at least another 800 pounds a year for the next ten years; and even then they will be as poor as church mice. And what about Barbara? I thought Barbara was going to make the most brilliant career of all of you. And what does she do? Joins the Salvation Army; discharges her maid; lives on a pound a week; and walks in one evening with a professor of Greek whom she has picked up in the street, and who pretends to be a Salvationist, and actually plays the big drum for her in public because he has fallen head over ears in love with her.
+LADY BRITOMART. Charles Lomax's exertions are much more likely to decrease his income than to increase it. Sarah will have to find at least another 800 pounds a year for the next ten years; and even then they will be as poor as church mice. And what about
+Barbara? I thought Barbara was going to make the most brilliant career of all of you. And what does she do? Joins the Salvation Army; discharges her maid; lives on a pound a week; and walks in one evening with a professor of Greek whom she has picked up in the street, and who pretends to be a Salvationist, and actually plays the big drum for her in public because he has fallen head over ears in love with her.
 
 STEPHEN. I was certainly rather taken aback when I heard they were engaged. Cusins is a very nice fellow, certainly: nobody would ever guess that he was born in Australia; but--
 
@@ -113,8 +119,10 @@ LADY BRITOMART. My dear Stephen: where is the money to come from?
 It is easy enough for you and the other children to live on my income as long as we are in the same house; but I can't keep four families in four separate houses. You know how poor my father is: he has barely seven thousand a year now; and really, if he were not the Earl of Stevenage, he would have to give up society. He can do nothing for us: he says, naturally enough, that it is absurd that he should be asked to provide for the children of a man who is rolling in money. You see, Stephen, your father must be fabulously wealthy, because there is always a war going on somewhere.
 
 STEPHEN. You need not remind me of that, mother. I have hardly ever opened a newspaper in my life without seeing our name in it.
-The Undershaft torpedo! The Undershaft quick firers! The Undershaft ten inch! the Undershaft disappearing rampart gun! the Undershaft submarine! and now the Undershaft aerial battleship!
-At Harrow they called me the Woolwich Infant. At Cambridge it was the same. A little brute at King's who was always trying to get up revivals, spoilt my Bible--your first birthday present to me--by writing under my name, "Son and heir to Undershaft and Lazarus, Death and Destruction Dealers: address, Christendom and Judea." But that was not so bad as the way I was kowtowed to everywhere because my father was making millions by selling cannons.
+The Undershaft torpedo! The Undershaft quick firers! The
+Undershaft ten inch! the Undershaft disappearing rampart gun! the Undershaft submarine! and now the Undershaft aerial battleship!
+At Harrow they called me the Woolwich Infant. At Cambridge it was the same. A little brute at King's who was always trying to get up revivals, spoilt my Bible--your first birthday present to me--by writing under my name, "Son and heir to Undershaft and
+Lazarus, Death and Destruction Dealers: address, Christendom and Judea." But that was not so bad as the way I was kowtowed to everywhere because my father was making millions by selling cannons.
 
 LADY BRITOMART. It is not only the cannons, but the war loans that Lazarus arranges under cover of giving credit for the cannons. You know, Stephen, it's perfectly scandalous. Those two men, Andrew Undershaft and Lazarus, positively have Europe under their thumbs. That is why your father is able to behave as he does. He is above the law. Do you think Bismarck or Gladstone or Disraeli could have openly defied every social and moral obligation all their lives as your father has? They simply wouldn't have dared. I asked Gladstone to take it up. I asked The Times to take it up. I asked the Lord Chamberlain to take it up.
 But it was just like asking them to declare war on the Sultan.
@@ -144,7 +152,8 @@ LADY BRITOMART. Don't stammer, Stephen. Speak distinctly.
 
 STEPHEN. But this is so frightful to me, mother. To have to speak to you about such things!
 
-LADY BRITOMART. It's not pleasant for me, either, especially if you are still so childish that you must make it worse by a display of embarrassment. It is only in the middle classes, Stephen, that people get into a state of dumb helpless horror when they find that there are wicked people in the world. In our class, we have to decide what is to be done with wicked people; and nothing should disturb our self possession. Now ask your question properly.
+LADY BRITOMART. It's not pleasant for me, either, especially if you are still so childish that you must make it worse by a display of embarrassment. It is only in the middle classes,
+Stephen, that people get into a state of dumb helpless horror when they find that there are wicked people in the world. In our class, we have to decide what is to be done with wicked people; and nothing should disturb our self possession. Now ask your question properly.
 
 STEPHEN. Mother: you have no consideration for me. For Heaven's sake either treat me as a child, as you always do, and tell me nothing at all; or tell me everything and let me take it as best I can.
 
@@ -170,7 +179,9 @@ LADY BRITOMART. Nonsense! you could easily get a manager and pay him a salary.
 
 STEPHEN. My father evidently had no great opinion of my capacity.
 
-LADY BRITOMART. Stuff, child! you were only a baby: it had nothing to do with your capacity. Andrew did it on principle, just as he did every perverse and wicked thing on principle. When my father remonstrated, Andrew actually told him to his face that history tells us of only two successful institutions: one the Undershaft firm, and the other the Roman Empire under the Antonines. That was because the Antonine emperors all adopted their successors. Such rubbish! The Stevenages are as good as the Antonines, I hope; and you are a Stevenage. But that was Andrew all over. There you have the man! Always clever and unanswerable when he was defending nonsense and wickedness: always awkward and sullen when he had to behave sensibly and decently!
+LADY BRITOMART. Stuff, child! you were only a baby: it had nothing to do with your capacity. Andrew did it on principle, just as he did every perverse and wicked thing on principle. When my father remonstrated, Andrew actually told him to his face that history tells us of only two successful institutions: one the
+Undershaft firm, and the other the Roman Empire under the
+Antonines. That was because the Antonine emperors all adopted their successors. Such rubbish! The Stevenages are as good as the Antonines, I hope; and you are a Stevenage. But that was Andrew all over. There you have the man! Always clever and unanswerable when he was defending nonsense and wickedness: always awkward and sullen when he had to behave sensibly and decently!
 
 STEPHEN. Then it was on my account that your home life was broken up, mother. I am sorry.
 
@@ -200,7 +211,8 @@ LADY BRITOMART. Certainly not: the money is settled. But he provided it. So you 
 
 STEPHEN. Nor do I.
 
-LADY BRITOMART. But Sarah does; and Barbara does. That is, Charles Lomax and Adolphus Cusins will cost them more. So I must put my pride in my pocket and ask for it, I suppose. That is your advice, Stephen, is it not?
+LADY BRITOMART. But Sarah does; and Barbara does. That is,
+Charles Lomax and Adolphus Cusins will cost them more. So I must put my pride in my pocket and ask for it, I suppose. That is your advice, Stephen, is it not?
 
 STEPHEN. No.
 
@@ -212,7 +224,8 @@ LADY BRITOMART. I am not determined: I ask your advice; and I am waiting for it.
 
 STEPHEN [obstinately] I would die sooner than ask him for another penny.
 
-LADY BRITOMART [resignedly] You mean that I must ask him. Very well, Stephen: It shall be as you wish. You will be glad to know that your grandfather concurs. But he thinks I ought to ask Andrew to come here and see the girls. After all, he must have some natural affection for them.
+LADY BRITOMART [resignedly] You mean that I must ask him. Very well, Stephen: It shall be as you wish. You will be glad to know that your grandfather concurs. But he thinks I ought to ask
+Andrew to come here and see the girls. After all, he must have some natural affection for them.
 
 STEPHEN. Ask him here!!!
 
@@ -231,7 +244,8 @@ STEPHEN [in utter consternation] Do you mean to say that my father is coming her
 LADY BRITOMART [looking at her watch] I said nine. [He gasps. She rises]. Ring the bell, please. [Stephen goes to the smaller writing table; presses a button on it; and sits at it with his elbows on the table and his head in his hands, outwitted and overwhelmed]. It is ten minutes to nine yet; and I have to prepare the girls. I asked Charles Lomax and Adolphus to dinner on purpose that they might be here. Andrew had better see them in case he should cherish any delusions as to their being capable of supporting their wives. [The butler enters: Lady Britomart goes behind the settee to speak to him]. Morrison: go up to the drawingroom and tell everybody to come down here at once.
 [Morrison withdraws. Lady Britomart turns to Stephen]. Now remember, Stephen, I shall need all your countenance and authority. [He rises and tries to recover some vestige of these attributes]. Give me a chair, dear. [He pushes a chair forward from the wall to where she stands, near the smaller writing table. She sits down; and he goes to the armchair, into which he throws himself]. I don't know how Barbara will take it. Ever since they made her a major in the Salvation Army she has developed a propensity to have her own way and order people about which quite cows me sometimes. It's not ladylike: I'm sure I don't know where she picked it up. Anyhow, Barbara shan't bully me; but still it's just as well that your father should be here before she has time to refuse to meet him or make a fuss. Don't look nervous, Stephen, it will only encourage Barbara to make difficulties. I am nervous enough, goodness knows; but I don't show it.
 
-Sarah and Barbara come in with their respective young men, Charles Lomax and Adolphus Cusins. Sarah is slender, bored, and mundane. Barbara is robuster, jollier, much more energetic. Sarah is fashionably dressed: Barbara is in Salvation Army uniform.
+Sarah and Barbara come in with their respective young men,
+Charles Lomax and Adolphus Cusins. Sarah is slender, bored, and mundane. Barbara is robuster, jollier, much more energetic. Sarah is fashionably dressed: Barbara is in Salvation Army uniform.
 Lomax, a young man about town, is like many other young men about town. He is affected with a frivolous sense of humor which plunges him at the most inopportune moments into paroxysms of imperfectly suppressed laughter. Cusins is a spectacled student, slight, thin haired, and sweet voiced, with a more complex form of Lomax's complaint. His sense of humor is intellectual and subtle, and is complicated by an appalling temper. The lifelong struggle of a benevolent temperament and a high conscience against impulses of inhuman ridicule and fierce impatience has set up a chronic strain which has visibly wrecked his constitution.
 He is a most implacable, determined, tenacious, intolerant person who by mere force of character presents himself as--and indeed actually is--considerate, gentle, explanatory, even mild and apologetic, capable possibly of murder, but not of cruelty or coarseness. By the operation of some instinct which is not merciful enough to blind him with the illusions of love, he is obstinately bent on marrying Barbara. Lomax likes Sarah and thinks it will be rather a lark to marry her. Consequently he has not attempted to resist Lady Britomart's arrangements to that end.
 
@@ -249,10 +263,12 @@ BARBARA [through the door] Come in, Dolly, and behave yourself.
 
 Barbara comes to her mother's writing table. Cusins enters smiling, and wanders towards Lady Britomart.
 
-SARAH [calling] Come in, Cholly. [Lomax enters, controlling his features very imperfectly, and places himself vaguely between Sarah and Barbara].
+SARAH [calling] Come in, Cholly. [Lomax enters, controlling his features very imperfectly, and places himself vaguely between
+Sarah and Barbara].
 
 LADY BRITOMART [peremptorily] Sit down, all of you. [They sit.
-Cusins crosses to the window and seats himself there. Lomax takes a chair. Barbara sits at the writing table and Sarah on the settee]. I don't in the least know what you are laughing at, Adolphus. I am surprised at you, though I expected nothing better from Charles Lomax.
+Cusins crosses to the window and seats himself there. Lomax takes a chair. Barbara sits at the writing table and Sarah on the settee]. I don't in the least know what you are laughing at,
+Adolphus. I am surprised at you, though I expected nothing better from Charles Lomax.
 
 CUSINS [in a remarkably gentle voice] Barbara has been trying to teach me the West Ham Salvation March.
 
@@ -271,7 +287,8 @@ LADY BRITOMART. You are not called on to say anything, Charles.
 
 SARAH. Are you serious, mother?
 
-LADY BRITOMART. Of course I am serious. It is on your account, Sarah, and also on Charles's. [Silence. Charles looks painfully unworthy]. I hope you are not going to object, Barbara.
+LADY BRITOMART. Of course I am serious. It is on your account,
+Sarah, and also on Charles's. [Silence. Charles looks painfully unworthy]. I hope you are not going to object, Barbara.
 
 BARBARA. I! why should I? My father has a soul to be saved like anybody else. He's quite welcome as far as I am concerned.
 
@@ -287,7 +304,8 @@ CUSINS [cautiously] If I may say so, Lady Brit, I think Charles has rather happi
 
 LOMAX [handsomely] Not that I mind, you know, if Sarah don't.
 
-LADY BRITOMART [crushingly] Thank you. Have I your permission, Adolphus, to invite my own husband to my own house?
+LADY BRITOMART [crushingly] Thank you. Have I your permission,
+Adolphus, to invite my own husband to my own house?
 
 CUSINS [gallantly] You have my unhesitating support in everything you do.
 
@@ -419,7 +437,8 @@ Lomax's too long suppressed mirth explodes in agonized neighings.
 
 LADY BRITOMART [outraged] Charles Lomax: if you can behave yourself, behave yourself. If not, leave the room.
 
-LOMAX. I'm awfully sorry, Lady Brit; but really, you know, upon my soul! [He sits on the settee between Lady Britomart and Undershaft, quite overcome].
+LOMAX. I'm awfully sorry, Lady Brit; but really, you know, upon my soul! [He sits on the settee between Lady Britomart and
+Undershaft, quite overcome].
 
 BARBARA. Why don't you laugh if you want to, Cholly? It's good for your inside.
 
@@ -452,7 +471,8 @@ BARBARA. No: he says it's bad form to be a dissenter. But I don't despair of Cho
 
 LADY BRITOMART. It is not my doing, Andrew. Barbara is old enough to take her own way. She has no father to advise her.
 
-BARBARA. Oh yes she has. There are no orphans in the Salvation Army.
+BARBARA. Oh yes she has. There are no orphans in the Salvation
+Army.
 
 UNDERSHAFT. Your father there has a great many children and plenty of experience, eh?
 
@@ -523,13 +543,15 @@ UNDERSHAFT. Well, I will make a bargain with you. If I go to see you to-morrow i
 
 BARBARA. Take care. It may end in your giving up the cannons for the sake of the Salvation Army.
 
-UNDERSHAFT. Are you sure it will not end in your giving up the Salvation Army for the sake of the cannons?
+UNDERSHAFT. Are you sure it will not end in your giving up the
+Salvation Army for the sake of the cannons?
 
 BARBARA. I will take my chance of that.
 
 UNDERSHAFT. And I will take my chance of the other. [They shake hands on it]. Where is your shelter?
 
-BARBARA. In West Ham. At the sign of the cross. Ask anybody in Canning Town. Where are your works?
+BARBARA. In West Ham. At the sign of the cross. Ask anybody in
+Canning Town. Where are your works?
 
 UNDERSHAFT. In Perivale St Andrews. At the sign of the sword. Ask anybody in Europe.
 
@@ -559,7 +581,10 @@ LADY BRITOMART. Don't mock, Andrew.
 
 UNDERSHAFT [shocked--to Barbara] You don't think I am mocking, my love, I hope.
 
-BARBARA. No, of course not; and it wouldn't matter if you were: half the Army came to their first meeting for a lark. [Rising] Come along. Come, Dolly. Come, Cholly. [She goes out with Undershaft, who opens the door for her. Cusins rises].
+BARBARA. No, of course not; and it wouldn't matter if you were:
+half the Army came to their first meeting for a lark. [Rising]
+Come along. Come, Dolly. Come, Cholly. [She goes out with
+Undershaft, who opens the door for her. Cusins rises].
 
 LADY BRITOMART. I will not be disobeyed by everybody. Adolphus: sit down. Charles: you may go. You are not fit for prayers: you cannot keep your countenance.
 
@@ -587,7 +612,8 @@ Lady Britomart, with a sudden flounce, gives way to a little gust of tears.
 
 STEPHEN [going to her] Mother: what's the matter?
 
-LADY BRITOMART [swishing away her tears with her handkerchief] Nothing. Foolishness. You can go with him, too, if you like, and leave me with the servants.
+LADY BRITOMART [swishing away her tears with her handkerchief]
+Nothing. Foolishness. You can go with him, too, if you like, and leave me with the servants.
 
 STEPHEN. Oh, you mustn't think that, mother. I--I don't like him.
 
@@ -600,7 +626,9 @@ LADY BRITOMART [violently] I won't be consoled, Stephen. There is nothing the ma
 STEPHEN. Where are you going, mother?
 
 LADY BRITOMART. To the drawingroom, of course. [She goes out.
-Onward, Christian Soldiers, on the concertina, with tambourine accompaniment, is heard when the door opens]. Are you coming, Stephen?
+Onward, Christian Soldiers, on the concertina, with tambourine
+accompaniment, is heard when the door opens]. Are you coming,
+Stephen?
 
 STEPHEN. No. Certainly not. [She goes. He sits down on the settee, with compressed lips and an expression of strong dislike].
 
@@ -609,7 +637,8 @@ ACT II
 The yard of the West Ham shelter of the Salvation Army is a cold place on a January morning. The building itself, an old warehouse, is newly whitewashed. Its gabled end projects into the yard in the middle, with a door on the ground floor, and another in the loft above it without any balcony or ladder, but with a pulley rigged over it for hoisting sacks. Those who come from this central gable end into the yard have the gateway leading to the street on their left, with a stone horse-trough just beyond it, and, on the right, a penthouse shielding a table from the weather. There are forms at the table; and on them are seated a man and a woman, both much down on their luck, finishing a meal of bread [one thick slice each, with margarine and golden syrup] and diluted milk.
 
 The man, a workman out of employment, is young, agile, a talker, a poser, sharp enough to be capable of anything in reason except honesty or altruistic considerations of any kind. The woman is a commonplace old bundle of poverty and hard-worn humanity. She looks sixty and probably is forty-five. If they were rich people, gloved and muffed and well wrapped up in furs and overcoats, they would be numbed and miserable; for it is a grindingly cold, raw, January day; and a glance at the background of grimy warehouses and leaden sky visible over the whitewashed walls of the yard would drive any idle rich person straight to the Mediterranean.
-But these two, being no more troubled with visions of the Mediterranean than of the moon, and  being compelled to keep more of their clothes in the pawnshop, and less on their persons, in winter than in summer, are not depressed by the cold: rather are they stung into vivacity, to which their meal has just now given an almost jolly turn. The man takes a pull at his mug, and then gets up and moves about the yard with his hands deep in his pockets, occasionally breaking into a stepdance.
+But these two, being no more troubled with visions of the
+Mediterranean than of the moon, and  being compelled to keep more of their clothes in the pawnshop, and less on their persons, in winter than in summer, are not depressed by the cold: rather are they stung into vivacity, to which their meal has just now given an almost jolly turn. The man takes a pull at his mug, and then gets up and moves about the yard with his hands deep in his pockets, occasionally breaking into a stepdance.
 
 THE WOMAN. Feel better otter your meal, sir?
 
@@ -626,12 +655,14 @@ THE MAN. Yus, you dessay! I know. Every loafer that can't do nothink calls issel
 THE WOMAN. Then why don't you go and get it?
 
 THE MAN. I'll tell you why. Fust: I'm intelligent--fffff! it's rotten cold here [he dances a step or two]--yes: intelligent beyond the station o life into which it has pleased the capitalists to call me; and they don't like a man that sees through em. Second, an intelligent bein needs a doo share of appiness; so I drink somethink cruel when I get the chawnce.
-Third, I stand by my class and do as little as I can so's to leave arf the job for me fellow workers. Fourth, I'm fly enough to know wots inside the law and wots outside it; and inside it I do as the capitalists do: pinch wot I can lay me ands on. In a proper state of society I am sober, industrious and honest: in Rome, so to speak, I do as the Romans do. Wots the consequence?
+Third, I stand by my class and do as little as I can so's to leave arf the job for me fellow workers. Fourth, I'm fly enough to know wots inside the law and wots outside it; and inside it I do as the capitalists do: pinch wot I can lay me ands on. In a proper state of society I am sober, industrious and honest: in
+Rome, so to speak, I do as the Romans do. Wots the consequence?
 When trade is bad--and it's rotten bad just now--and the employers az to sack arf their men, they generally start on me.
 
 THE WOMAN. What's your name?
 
-THE MAN. Price. Bronterre O'Brien Price. Usually called Snobby Price, for short.
+THE MAN. Price. Bronterre O'Brien Price. Usually called Snobby
+Price, for short.
 
 THE WOMAN. Snobby's a carpenter, ain't it? You said you was a painter.
 
@@ -662,7 +693,8 @@ PRICE. We're companions in misfortune, Rummy. Both on us got names that nobody c
 
 RUMMY. Who saved you, Mr. Price? Was it Major Barbara?
 
-PRICE. No: I come here on my own. I'm goin to be Bronterre O'Brien Price, the converted painter. I know wot they like. I'll tell em how I blasphemed and gambled and wopped my poor old mother--
+PRICE. No: I come here on my own. I'm goin to be Bronterre
+O'Brien Price, the converted painter. I know wot they like. I'll tell em how I blasphemed and gambled and wopped my poor old mother--
 
 RUMMY [shocked] Used you to beat your mother?
 
@@ -680,7 +712,8 @@ Jenny Hill, a pale, overwrought, pretty Salvation lass of 18, comes in through t
 
 JENNY [supporting him] Come! pluck up. I'll get you something to eat. You'll be all right then.
 
-PRICE [rising and hurrying officiously to take the old man off Jenny's hands] Poor old man! Cheer up, brother: you'll find rest and peace and appiness ere. Hurry up with the food, miss: e's fair done. [Jenny hurries into the shelter]. Ere, buck up, daddy!
+PRICE [rising and hurrying officiously to take the old man off
+Jenny's hands] Poor old man! Cheer up, brother: you'll find rest and peace and appiness ere. Hurry up with the food, miss: e's fair done. [Jenny hurries into the shelter]. Ere, buck up, daddy!
 She's fetchin y'a thick slice o breadn treacle, an a mug o skyblue. [He seats him at the corner of the table].
 
 RUMMY [gaily] Keep up your old art! Never say die!
@@ -734,7 +767,8 @@ PRICE [intimidated]. No, matey: she ain't anything to do with me.
 
 BILL. Good job for you! I'd put two meals into you and fight you with one finger after, you starved cur. [To Jenny] Now are you goin to fetch out Mog Habbijam; or am I to knock your face off you and fetch her myself?
 
-JENNY [writhing in his grasp] Oh please someone go in and tell Major Barbara--[she screams again as he wrenches her head down; and Price and Rummy, flee into the shelter].
+JENNY [writhing in his grasp] Oh please someone go in and tell
+Major Barbara--[she screams again as he wrenches her head down; and Price and Rummy, flee into the shelter].
 
 BILL. You want to go in and tell your Major of me, do you?
 
@@ -750,7 +784,8 @@ SHIRLEY [springing up and facing him fiercely, with the mug in his hand] You tak
 
 BILL [contemptuously, but backing a little] Wot good are you, you old palsy mug? Wot good are you?
 
-SHIRLEY. As good as you and better. I'll do a day's work agen you or any fat young soaker of your age. Go and take my job at Horrockses, where I worked for ten year. They want young men there: they can't afford to keep men over forty-five. They're very sorry--give you a character and happy to help you to get anything suited to your years--sure a steady man won't be long out of a job. Well, let em try you. They'll find the differ. What do you know? Not as much as how to beeyave yourself--layin your dirty fist across the mouth of a respectable woman!
+SHIRLEY. As good as you and better. I'll do a day's work agen you or any fat young soaker of your age. Go and take my job at
+Horrockses, where I worked for ten year. They want young men there: they can't afford to keep men over forty-five. They're very sorry--give you a character and happy to help you to get anything suited to your years--sure a steady man won't be long out of a job. Well, let em try you. They'll find the differ. What do you know? Not as much as how to beeyave yourself--layin your dirty fist across the mouth of a respectable woman!
 
 BILL. Don't provoke me to lay it acrost yours: d'ye hear?
 
@@ -830,9 +865,11 @@ BILL [insolently] Wot's that to you?
 
 BARBARA [calmly making a note] Afraid to give his name. Any trade?
 
-BILL. Who's afraid to give his name? [Doggedly, with a sense of heroically defying the House of Lords in the person of Lord Stevenage] If you want to bring a charge agen me, bring it. [She waits, unruffled]. My name's Bill Walker.
+BILL. Who's afraid to give his name? [Doggedly, with a sense of heroically defying the House of Lords in the person of Lord
+Stevenage] If you want to bring a charge agen me, bring it. [She waits, unruffled]. My name's Bill Walker.
 
-BARBARA [as if the name were familiar: trying to remember how] Bill Walker? [Recollecting] Oh, I know: you're the man that Jenny Hill was praying for inside just now. [She enters his name in her note book].
+BARBARA [as if the name were familiar: trying to remember how]
+Bill Walker? [Recollecting] Oh, I know: you're the man that Jenny Hill was praying for inside just now. [She enters his name in her note book].
 
 BILL. Who's Jenny Hill? And what call has she to pray for me?
 
@@ -854,7 +891,8 @@ BARBARA [considering] Well, you see, there's no use putting down your name unles
 
 BILL [still smarting] That's no concern o yours.
 
-BARBARA. Just so. [very businesslike] I'll put you down as [writing] the man who--struck--poor little Jenny Hill--in the mouth.
+BARBARA. Just so. [very businesslike] I'll put you down as
+[writing] the man who--struck--poor little Jenny Hill--in the mouth.
 
 BILL [rising threateningly] See here. I've ad enough o this.
 
@@ -1031,7 +1069,8 @@ BARBARA. That's right, Bill. Hold out against it. Put out your strength. Don't l
 
 BILL. Wot dye mean? Wy ain't I got a art the same as ennybody else?
 
-BARBARA. A man with a heart wouldn't have bashed poor little Jenny's face, would he?
+BARBARA. A man with a heart wouldn't have bashed poor little
+Jenny's face, would he?
 
 BILL [almost crying] Ow, will you lea me alown? Av I ever offered to meddle with you, that you come noggin and provowkin me lawk this? [He writhes convulsively from his eyes to his toes].
 
@@ -1054,7 +1093,8 @@ BILL. Well, I can. [To Barbara] Eah! do you know where I'm goin to, and wot I'm 
 
 BARBARA. Yes: you're going to heaven; and you're coming back here before the week's out to tell me so.
 
-BILL. You lie. I'm goin to Kennintahn, to spit in Todger Fairmile's eye. I bashed Jenny Ill's face; and now I'll get me own face bashed and come back and show it to er. E'll it me ardern I it er. That'll make us square. [To Adolphus] Is that fair or is it not? You're a genlmn: you oughter know.
+BILL. You lie. I'm goin to Kennintahn, to spit in Todger
+Fairmile's eye. I bashed Jenny Ill's face; and now I'll get me own face bashed and come back and show it to er. E'll it me ardern I it er. That'll make us square. [To Adolphus] Is that fair or is it not? You're a genlmn: you oughter know.
 
 BARBARA. Two black eyes wont make one white one, Bill.
 
@@ -1098,7 +1138,8 @@ UNDERSHAFT. Yes.
 
 CUSINS. Anything out of the common?
 
-UNDERSHAFT. Only that there are two things necessary to Salvation.
+UNDERSHAFT. Only that there are two things necessary to
+Salvation.
 
 CUSINS [disappointed, but polite] Ah, the Church Catechism.
 Charles Lomax also belongs to the Established Church.
@@ -1133,7 +1174,8 @@ CUSINS. Barbara won't stand that. You will have to choose between your religion 
 
 UNDERSHAFT. So will you, my friend. She will find out that that drum of yours is hollow.
 
-CUSINS. Father Undershaft: you are mistaken: I am a sincere Salvationist. You do not understand the Salvation Army. It is the army of joy, of love, of courage: it has banished the fear and remorse and despair of the old hellridden evangelical sects: it marches to fight the devil with trumpet and drum, with music and dancing, with banner and palm, as becomes a sally from heaven by its happy garrison. It picks the waster out of the public house and makes a man of him: it finds a worm wriggling in a back kitchen, and lo! a woman! Men and women of rank too, sons and daughters of the Highest. It takes the poor professor of Greek, the most artificial and self-suppressed of human creatures, from his meal of roots, and lets loose the rhapsodist in him; reveals the true worship of Dionysos to him; sends him down the public street drumming dithyrambs [he plays a thundering flourish on the drum].
+CUSINS. Father Undershaft: you are mistaken: I am a sincere
+Salvationist. You do not understand the Salvation Army. It is the army of joy, of love, of courage: it has banished the fear and remorse and despair of the old hellridden evangelical sects: it marches to fight the devil with trumpet and drum, with music and dancing, with banner and palm, as becomes a sally from heaven by its happy garrison. It picks the waster out of the public house and makes a man of him: it finds a worm wriggling in a back kitchen, and lo! a woman! Men and women of rank too, sons and daughters of the Highest. It takes the poor professor of Greek, the most artificial and self-suppressed of human creatures, from his meal of roots, and lets loose the rhapsodist in him; reveals the true worship of Dionysos to him; sends him down the public street drumming dithyrambs [he plays a thundering flourish on the drum].
 
 UNDERSHAFT. You will alarm the shelter.
 
@@ -1210,7 +1252,8 @@ CUSINS. A father's love for a grown-up daughter is the most dangerous of all inf
 
 UNDERSHAFT. Keep to the point. We have to win her; and we are neither of us Methodists.
 
-CUSINS. That doesn't matter. The power Barbara wields here--the power that wields Barbara herself--is not Calvinism, not Presbyterianism, not Methodism--
+CUSINS. That doesn't matter. The power Barbara wields here--the power that wields Barbara herself--is not Calvinism, not
+Presbyterianism, not Methodism--
 
 UNDERSHAFT. Not Greek Paganism either, eh?
 
@@ -1232,13 +1275,15 @@ UNDERSHAFT [with redoubled force] And you?
 
 CUSINS. Oh, mad as a hatter. You are welcome to my secret since I have discovered yours. But I am astonished. Can a madman make cannons?
 
-UNDERSHAFT. Would anyone else than a madman make them? And now [with surging energy] question for question. Can a sane man translate Euripides?
+UNDERSHAFT. Would anyone else than a madman make them? And now
+[with surging energy] question for question. Can a sane man translate Euripides?
 
 CUSINS. No.
 
 UNDERSHAFT [reining him by the shoulder] Can a sane woman make a man of a waster or a woman of a worm?
 
-CUSINS [reeling before the storm] Father Colossus--Mammoth Millionaire--
+CUSINS [reeling before the storm] Father Colossus--Mammoth
+Millionaire--
 
 UNDERSHAFT [pressing him] Are there two mad people or three in this Salvation shelter to-day?
 
@@ -1248,7 +1293,8 @@ UNDERSHAFT [pushing him lightly off and resuming his equanimity suddenly and com
 
 CUSINS. Take care! Barbara is in love with the common people. So am I. Have you never felt the romance of that love?
 
-UNDERSHAFT [cold and sardonic] Have you ever been in love with Poverty, like St Francis? Have you ever been in love with Dirt, like St Simeon? Have you ever been in love with disease and suffering, like our nurses and philanthropists? Such passions are not virtues, but the most unnatural of all the vices. This love of the common people may please an earl's granddaughter and a university professor; but I have been a common man and a poor man; and it has no romance for me. Leave it to the poor to pretend that poverty is a blessing: leave it to the coward to make a religion of his cowardice by preaching humility: we know better than that. We three must stand together above the common people: how else can we help their children to climb up beside us? Barbara must belong to us, not to the Salvation Army.
+UNDERSHAFT [cold and sardonic] Have you ever been in love with
+Poverty, like St Francis? Have you ever been in love with Dirt, like St Simeon? Have you ever been in love with disease and suffering, like our nurses and philanthropists? Such passions are not virtues, but the most unnatural of all the vices. This love of the common people may please an earl's granddaughter and a university professor; but I have been a common man and a poor man; and it has no romance for me. Leave it to the poor to pretend that poverty is a blessing: leave it to the coward to make a religion of his cowardice by preaching humility: we know better than that. We three must stand together above the common people: how else can we help their children to climb up beside us? Barbara must belong to us, not to the Salvation Army.
 
 CUSINS. Well, I can only say that if you think you will get her away from the Salvation Army by talking to her as you have been talking to me, you don't know Barbara.
 
@@ -1332,10 +1378,12 @@ BARBARA. Two million millions would not be enough. There is bad blood on your ha
 Money is no use. Take it away. [She turns to Cusins]. Dolly: you must write another letter for me to the papers. [He makes a wry face]. Yes: I know you don't like it; but it must be done. The starvation this winter is beating us: everybody is unemployed.
 The General says we must close this shelter if we cant get more money. I force the collections at the meetings until I am ashamed, don't I, Snobby?
 
-PRICE. It's a fair treat to see you work it, miss. The way you got them up from three-and-six to four-and-ten with that hymn, penny by penny and verse by verse, was a caution. Not a Cheap Jack on Mile End Waste could touch you at it.
+PRICE. It's a fair treat to see you work it, miss. The way you got them up from three-and-six to four-and-ten with that hymn, penny by penny and verse by verse, was a caution. Not a Cheap
+Jack on Mile End Waste could touch you at it.
 
 BARBARA. Yes; but I wish we could do without it. I am getting at last to think more of the collection than of the people's souls.
-And what are those hatfuls of pence and halfpence? We want thousands! tens of thousands! hundreds of thousands! I want to convert people, not to be always begging for the Army in a way I'd die sooner than beg for myself.
+And what are those hatfuls of pence and halfpence? We want thousands! tens of thousands! hundreds of thousands! I want to convert people, not to be always begging for the Army in a way
+I'd die sooner than beg for myself.
 
 UNDERSHAFT [in profound irony] Genuine unselfishness is capable of anything, my dear.
 
@@ -1370,7 +1418,8 @@ BARBARA. Hullo, Bill! Back already!
 
 BILL [nagging at her] Bin talkin ever sense, av you?
 
-BARBARA. Pretty nearly. Well, has Todger paid you out for poor Jenny's jaw?
+BARBARA. Pretty nearly. Well, has Todger paid you out for poor
+Jenny's jaw?
 
 BILL. NO he ain't.
 
@@ -1380,7 +1429,8 @@ BILL. So it is snowy. You want to know where the snow come from, don't you?
 
 BARBARA. Yes.
 
-BILL. Well, it come from off the ground in Parkinses Corner in Kennintahn. It got rubbed off be my shoulders see?
+BILL. Well, it come from off the ground in Parkinses Corner in
+Kennintahn. It got rubbed off be my shoulders see?
 
 BARBARA. Pity you didn't rub some off with your knees, Bill! That would have done you a lot of good.
 
@@ -1396,7 +1446,8 @@ JENNY. Oh no. We're so sorry, Mr Walker.
 BARBARA [enjoying it frankly] Nonsense! of course it's funny.
 Served you right, Bill! You must have done something to him first.
 
-BILL [doggedly] I did wot I said I'd do. I spit in is eye. E looks up at the sky and sez, "O that I should be fahnd worthy to be spit upon for the gospel's sake!" a sez; an Mog sez "Glory Allelloolier!"; an then a called me Brother, an dahned me as if I was a kid and a was me mother washin me a Setterda nawt. I adn't just no show wiv im at all. Arf the street prayed; an the tother arf larfed fit to split theirselves. [To Barbara] There! are you settisfawd nah?
+BILL [doggedly] I did wot I said I'd do. I spit in is eye. E looks up at the sky and sez, "O that I should be fahnd worthy to be spit upon for the gospel's sake!" a sez; an Mog sez "Glory
+Allelloolier!"; an then a called me Brother, an dahned me as if I was a kid and a was me mother washin me a Setterda nawt. I adn't just no show wiv im at all. Arf the street prayed; an the tother arf larfed fit to split theirselves. [To Barbara] There! are you settisfawd nah?
 
 BARBARA [her eyes dancing] Wish I'd been there, Bill.
 
@@ -1421,7 +1472,8 @@ BILL [contemptuously] Not likely. I'd give her anather as soon as look at er. Le
 
 JENNY. Major: may I take a little of it for the Army?
 
-BARBARA. No: the Army is not to be bought. We want your soul, Bill; and we'll take nothing less.
+BARBARA. No: the Army is not to be bought. We want your soul,
+Bill; and we'll take nothing less.
 
 BILL [bitterly] I know. It ain't enough. Me an me few shillins is not good enough for you. You're a earl's grendorter, you are.
 Nothin less than a underd pahnd for you.
@@ -1430,7 +1482,8 @@ UNDERSHAFT. Come, Barbara! you could do a great deal of good with a hundred poun
 
 BARBARA. Oh, you're too extravagant, papa. Bill offers twenty pieces of silver. All you need offer is the other ten. That will make the standard price to buy anybody who's for sale. I'm not; and the Army's not. [To Bill] You'll never have another quiet moment, Bill, until you come round to us. You can't stand out against your salvation.
 
-BILL [sullenly] I cawn't stend aht agen music all wrastlers and artful tongued women. I've offered to pay. I can do no more. Take it or leave it. There it is. [He throws the sovereign on the drum, and sits down on the horse-trough. The coin fascinates Snobby Price, who takes an early opportunity of dropping his cap on it].
+BILL [sullenly] I cawn't stend aht agen music all wrastlers and artful tongued women. I've offered to pay. I can do no more. Take it or leave it. There it is. [He throws the sovereign on the drum, and sits down on the horse-trough. The coin fascinates
+Snobby Price, who takes an early opportunity of dropping his cap on it].
 
 Mrs Baines comes from the shelter. She is dressed as a Salvation Army Commissioner. She is an earnest looking woman of about 40, with a caressing, urgent voice, and an appealing manner.
 
@@ -1449,7 +1502,8 @@ UNDERSHAFT. You really think so?
 
 MRS BAINES. I know it. I remember 1886, when you rich gentlemen hardened your hearts against the cry of the poor. They broke the windows of your clubs in Pall Mall.
 
-UNDERSHAFT [gleaming with approval of their method] And the Mansion House Fund went up next day from thirty thousand pounds to seventy-nine thousand! I remember quite well.
+UNDERSHAFT [gleaming with approval of their method] And the
+Mansion House Fund went up next day from thirty thousand pounds to seventy-nine thousand! I remember quite well.
 
 MRS BAINES. Well, won't you help me to get at the people? They won't break windows then. Come here, Price. Let me show you to this gentleman [Price comes to be inspected]. Do you remember the window breaking?
 
@@ -1525,7 +1579,8 @@ BARBARA. Stop. [Undershaft stops writing: they all turn to her in surprise]. Mrs
 
 MRS BAINES [astonished] Why not, dear?
 
-BARBARA. Why not! Do you know what my father is? Have you forgotten that Lord Saxmundham is Bodger the whisky man? Do you remember how we implored the County Council to stop him from writing Bodger's Whisky in letters of fire against the sky; so that the poor drinkruined creatures on the embankment could not wake up from their snatches of sleep without being reminded of their deadly thirst by that wicked sky sign? Do you know that the worst thing I have had to fight here is not the devil, but Bodger, Bodger, Bodger, with his whisky, his distilleries, and his tied houses? Are you going to make our shelter another tied house for him, and ask me to keep it?
+BARBARA. Why not! Do you know what my father is? Have you forgotten that Lord Saxmundham is Bodger the whisky man? Do you remember how we implored the County Council to stop him from writing Bodger's Whisky in letters of fire against the sky; so that the poor drinkruined creatures on the embankment could not wake up from their snatches of sleep without being reminded of their deadly thirst by that wicked sky sign? Do you know that the worst thing I have had to fight here is not the devil, but
+Bodger, Bodger, Bodger, with his whisky, his distilleries, and his tied houses? Are you going to make our shelter another tied house for him, and ask me to keep it?
 
 BILL. Rotten drunken whisky it is too.
 
@@ -1565,7 +1620,8 @@ CUSINS. It is a wedding chorus from one of Donizetti's operas; but we have conve
 
 BARBARA. Dolly: you are breaking my heart.
 
-CUSINS. What is a broken heart more or less here? Dionysos Undershaft has descended. I am possessed.
+CUSINS. What is a broken heart more or less here? Dionysos
+Undershaft has descended. I am possessed.
 
 MRS BAINES. Come, Barbara: I must have my dear Major to carry the flag with me.
 
@@ -1577,7 +1633,8 @@ BARBARA [coming forward a little as she puts the offer behind her with a shudder
 
 JENNY. Not come!
 
-MRS BAINES [with tears in her eyes] Barbara: do you think I am wrong to take the money?
+MRS BAINES [with tears in her eyes] Barbara: do you think
+I am wrong to take the money?
 
 BARBARA [impulsively going to her and kissing her] No, no:
 God help you, dear, you must: you are saving the Army. Go; and may you have a great meeting!
@@ -1692,7 +1749,8 @@ Barbara says nothing; but an expression of pain passes over her face.
 
 LADY BRITOMART [warning him in low tones to be careful] Charles!
 
-LOMAX [much concerned, sitting down sympathetically on the settee beside Barbara] I'm awfully sorry, Barbara. You know I helped you all I could with the concertina and so forth. [Momentously] Still, I have never shut my eyes to the fact that there is a certain amount of tosh about the Salvation Army. Now the claims of the Church of England--
+LOMAX [much concerned, sitting down sympathetically on the settee beside Barbara] I'm awfully sorry, Barbara. You know I helped you all I could with the concertina and so forth. [Momentously]
+Still, I have never shut my eyes to the fact that there is a certain amount of tosh about the Salvation Army. Now the claims of the Church of England--
 
 LADY BRITOMART. That's enough, Charles. Speak of something suited to your mental capacity.
 
@@ -1814,7 +1872,8 @@ LADY BRITOMART. Quite right. Go and let him in.
 
 MORRISON. Thank you, my lady. [He withdraws].
 
-LADY BRITOMART. Children: go and get ready. [Sarah and Barbara go upstairs for their out-of-door wrap]. Charles: go and tell Stephen to come down here in five minutes: you will find him in the drawing room. [Charles goes]. Adolphus: tell them to send round the carriage in about fifteen minutes. [Adolphus goes].
+LADY BRITOMART. Children: go and get ready. [Sarah and Barbara go upstairs for their out-of-door wrap]. Charles: go and tell
+Stephen to come down here in five minutes: you will find him in the drawing room. [Charles goes]. Adolphus: tell them to send round the carriage in about fifteen minutes. [Adolphus goes].
 
 MORRISON [at the door] Mr Undershaft.
 
@@ -1839,7 +1898,8 @@ LADY BRITOMART. Andrew: Stephen is an excellent son, and a most steady, capable,
 
 UNDERSHAFT. My dear Biddy: the Undershaft tradition disinherits him. It would be dishonest of me to leave the cannon foundry to my son.
 
-LADY BRITOMART. It would be most unnatural and improper of you to leave it to anyone else, Andrew. Do you suppose this wicked and immoral tradition can be kept up for ever? Do you pretend that Stephen could not carry on the foundry just as well as all the other sons of the big business houses?
+LADY BRITOMART. It would be most unnatural and improper of you to leave it to anyone else, Andrew. Do you suppose this wicked and immoral tradition can be kept up for ever? Do you pretend that
+Stephen could not carry on the foundry just as well as all the other sons of the big business houses?
 
 UNDERSHAFT. Yes: he could learn the office routine without understanding the business, like all the other sons; and the firm would go on by its own momentum until the real Undershaft--probably an Italian or a German--would invent a new method and cut him out.
 
@@ -1853,7 +1913,8 @@ UNDERSHAFT. True. Probably I have. That is another argument in favor of a foundl
 
 LADY BRITOMART. Andrew: don't be aggravating. And don't be wicked. At present you are both.
 
-UNDERSHAFT. This conversation is part of the Undershaft tradition, Biddy. Every Undershaft's wife has treated him to it ever since the house was founded. It is mere waste of breath. If the tradition be ever broken it will be for an abler man than Stephen.
+UNDERSHAFT. This conversation is part of the Undershaft tradition, Biddy. Every Undershaft's wife has treated him to it ever since the house was founded. It is mere waste of breath. If the tradition be ever broken it will be for an abler man than
+Stephen.
 
 LADY BRITOMART [pouting] Then go away.
 
@@ -1874,13 +1935,16 @@ UNDERSHAFT. That's just it: all the foundlings I can find are exactly like Steph
 
 LADY BRITOMART. Andrew!!
 
-UNDERSHAFT. I want a man with no relations and no schooling: that is, a man who would be out of the running altogether if he were not a strong man. And I can't find him. Every blessed foundling nowadays is snapped up in his infancy by Barnardo homes, or School Board officers, or Boards of Guardians; and if he shows the least ability, he is fastened on by schoolmasters; trained to win scholarships like a racehorse; crammed with secondhand ideas; drilled and disciplined in docility and what they call good taste; and lamed for life so that he is fit for nothing but teaching. If you want to keep the foundry in the family, you had better find an eligible foundling and marry him to Barbara.
+UNDERSHAFT. I want a man with no relations and no schooling: that is, a man who would be out of the running altogether if he were not a strong man. And I can't find him. Every blessed foundling nowadays is snapped up in his infancy by Barnardo homes, or
+School Board officers, or Boards of Guardians; and if he shows the least ability, he is fastened on by schoolmasters; trained to win scholarships like a racehorse; crammed with secondhand ideas; drilled and disciplined in docility and what they call good taste; and lamed for life so that he is fit for nothing but teaching. If you want to keep the foundry in the family, you had better find an eligible foundling and marry him to Barbara.
 
-LADY BRITOMART. Ah! Barbara! Your pet! You would sacrifice Stephen to Barbara.
+LADY BRITOMART. Ah! Barbara! Your pet! You would sacrifice
+Stephen to Barbara.
 
 UNDERSHAFT. Cheerfully. And you, my dear, would boil Barbara to make soup for Stephen.
 
-LADY BRITOMART. Andrew: this is not a question of our likings and dislikings: it is a question of duty. It is your duty to make Stephen your successor.
+LADY BRITOMART. Andrew: this is not a question of our likings and dislikings: it is a question of duty. It is your duty to make
+Stephen your successor.
 
 UNDERSHAFT. Just as much as it is your duty to submit to your husband. Come, Biddy! these tricks of the governing class are of no use with me. I am one of the governing class myself; and it is waste of time giving tracts to a missionary. I have the power in this matter; and I am not to be humbugged into using it for your purposes.
 
@@ -1953,19 +2017,23 @@ STEPHEN [rising and looking at him steadily] I know the difference between right
 
 UNDERSHAFT [hugely tickled] You don't say so! What! no capacity for business, no knowledge of law, no sympathy with art, no pretension to philosophy; only a simple knowledge of the secret that has puzzled all the philosophers, baffled all the lawyers, muddled all the men of business, and ruined most of the artists: the secret of right and wrong. Why, man, you're a genius, master of masters, a god! At twenty-four, too!
 
-STEPHEN [keeping his temper with difficulty] You are pleased to be facetious. I pretend to nothing more than any honorable English gentleman claims as his birthright [he sits down angrily].
+STEPHEN [keeping his temper with difficulty] You are pleased to be facetious. I pretend to nothing more than any honorable
+English gentleman claims as his birthright [he sits down angrily].
 
 UNDERSHAFT. Oh, that's everybody's birthright. Look at poor little Jenny Hill, the Salvation lassie! she would think you were laughing at her if you asked her to stand up in the street and teach grammar or geography or mathematics or even drawingroom dancing; but it never occurs to her to doubt that she can teach morals and religion. You are all alike, you respectable people.
 You can't tell me the bursting strain of a ten-inch gun, which is a very simple matter; but you all think you can tell me the bursting strain of a man under temptation. You daren't handle high explosives; but you're all ready to handle honesty and truth and justice and the whole duty of man, and kill one another at that game. What a country! what a world!
 
-LADY BRITOMART [uneasily] What do you think he had better do, Andrew?
+LADY BRITOMART [uneasily] What do you think he had better do,
+Andrew?
 
 UNDERSHAFT. Oh, just what he wants to do. He knows nothing; and he thinks he knows everything. That points clearly to a political career. Get him a private secretaryship to someone who can get him an Under Secretaryship; and then leave him alone. He will find his natural and proper place in the end on the Treasury bench.
 
-STEPHEN [springing up again] I am sorry, sir, that you force me to forget the respect due to you as my father. I am an Englishman; and I will not hear the Government of my country insulted. [He thrusts his hands in his pockets, and walks angrily across to the window].
+STEPHEN [springing up again] I am sorry, sir, that you force me to forget the respect due to you as my father. I am an
+Englishman; and I will not hear the Government of my country insulted. [He thrusts his hands in his pockets, and walks angrily across to the window].
 
 UNDERSHAFT [with a touch of brutality] The government of your country! _I_ am the government of your country: I, and Lazarus.
-Do you suppose that you and half a dozen amateurs like you, sitting in a row in that foolish gabble shop, can govern Undershaft and Lazarus? No, my friend: you will do what pays US.
+Do you suppose that you and half a dozen amateurs like you, sitting in a row in that foolish gabble shop, can govern
+Undershaft and Lazarus? No, my friend: you will do what pays US.
 You will make war when it suits us, and keep peace when it doesn't. You will find out that trade requires certain measures when we have decided on those measures. When I want anything to keep my dividends up, you will discover that my want is a national need. When other people want something to keep my dividends down, you will call out the police and military. And in return you shall have the support and applause of my newspapers, and the delight of imagining that you are a great statesman.
 Government of your country! Be off with you, my boy, and play with your caucuses and leading articles and historic parties and great leaders and burning questions and the rest of your toys. _I_ am going back to my counting house to pay the piper and call the tune.
 
@@ -1987,7 +2055,8 @@ Stephen goes to the smaller writing table and busies himself with his letters.
 Sarah, Barbara, Lomax, and Cusins come in ready for walking.
 Barbara crosses the room to the window and looks out. Cusins drifts amiably to the armchair, and Lomax remains near the door, whilst Sarah comes to her mother.
 
-SARAH. Go and get ready, mamma: the carriage is waiting. [Lady Britomart leaves the room.]
+SARAH. Go and get ready, mamma: the carriage is waiting. [Lady
+Britomart leaves the room.]
 
 UNDERSHAFT [to Sarah] Good day, my dear. Good afternoon, Mr.
 Lomax.
@@ -2037,13 +2106,15 @@ UNDERSHAFT [scandalized] My dear! It is a spotlessly clean and beautiful hillsid
 
 CUSINS. With a Methodist chapel? Oh do say there's a Methodist chapel.
 
-UNDERSHAFT. There are two: a primitive one and a sophisticated one. There is even an Ethical Society; but it is not much patronized, as my men are all strongly religious. In the High Explosives Sheds they object to the presence of Agnostics as unsafe.
+UNDERSHAFT. There are two: a primitive one and a sophisticated one. There is even an Ethical Society; but it is not much patronized, as my men are all strongly religious. In the High
+Explosives Sheds they object to the presence of Agnostics as unsafe.
 
 CUSINS. And yet they don't object to you!
 
 BARBARA. Do they obey all your orders?
 
-UNDERSHAFT. I never give them any orders. When I speak to one of them it is "Well, Jones, is the baby doing well? and has Mrs Jones made a good recovery?" "Nicely, thank you, sir." And that's all.
+UNDERSHAFT. I never give them any orders. When I speak to one of them it is "Well, Jones, is the baby doing well? and has Mrs
+Jones made a good recovery?" "Nicely, thank you, sir." And that's all.
 
 CUSINS. But Jones has to be kept in order. How do you maintain discipline among your men?
 
@@ -2056,7 +2127,8 @@ BARBARA. What was he saying yesterday?
 UNDERSHAFT. Never mind, my dear. He thinks I have made you unhappy. Have I?
 
 BARBARA. Do you think I can be happy in this vulgar silly dress?
-I! who have worn the uniform. Do you understand what you have done to me? Yesterday I had a man's soul in my hand. I set him in the way of life with his face to salvation. But when we took your money he turned back to drunkenness and derision. [With intense conviction] I will never forgive you that. If I had a child, and you destroyed its body with your explosives--if you murdered Dolly with your horrible guns--I could forgive you if my forgiveness would open the gates of heaven to you. But to take a human soul from me, and turn it into the soul of a wolf! that is worse than any murder.
+I! who have worn the uniform. Do you understand what you have done to me? Yesterday I had a man's soul in my hand. I set him in the way of life with his face to salvation. But when we took your money he turned back to drunkenness and derision. [With intense conviction] I will never forgive you that. If I had a child, and you destroyed its body with your explosives--if you murdered
+Dolly with your horrible guns--I could forgive you if my forgiveness would open the gates of heaven to you. But to take a human soul from me, and turn it into the soul of a wolf! that is worse than any murder.
 
 UNDERSHAFT. Does my daughter despair so easily? Can you strike a man to the heart and leave no mark on him?
 
@@ -2070,7 +2142,8 @@ UNDERSHAFT. You have learnt something. That always feels at first as if you had 
 
 BARBARA. Well, take me to the factory of death, and let me learn something more. There must be some truth or other behind all this frightful irony. Come, Dolly. [She goes out].
 
-CUSINS. My guardian angel! [To Undershaft] Avaunt! [He follows Barbara].
+CUSINS. My guardian angel! [To Undershaft] Avaunt! [He follows
+Barbara].
 
 STEPHEN [quietly, at the writing table] You must not mind Cusins, father. He is a very amiable good fellow; but he is a Greek scholar and naturally a little eccentric.
 
@@ -2082,7 +2155,9 @@ STEPHEN [embarrassed] Mother--
 
 LADY BRITOMART. Don't be apologetic, Stephen. And don't forget that you have outgrown your mother. [She goes out].
 
-Perivale St Andrews lies between two Middlesex hills, half climbing the northern one. It is an almost smokeless town of white walls, roofs of narrow green slates or red tiles, tall trees, domes, campaniles, and slender chimney shafts, beautifully situated and beautiful in itself. The best view of it is obtained from the crest of a slope about half a mile to the east, where the high explosives are dealt with. The foundry lies hidden in the depths between, the tops of its chimneys sprouting like huge skittles into the middle distance. Across the crest runs a platform of concrete, with a parapet which suggests a fortification, because there is a huge cannon of the obsolete Woolwich Infant pattern peering across it at the town. The cannon is mounted on an experimental gun carriage: possibly the original model of the Undershaft disappearing rampart gun alluded to by Stephen. The parapet has a high step inside which serves as a seat.
+Perivale St Andrews lies between two Middlesex hills, half climbing the northern one. It is an almost smokeless town of white walls, roofs of narrow green slates or red tiles, tall trees, domes, campaniles, and slender chimney shafts, beautifully situated and beautiful in itself. The best view of it is obtained from the crest of a slope about half a mile to the east, where the high explosives are dealt with. The foundry lies hidden in the depths between, the tops of its chimneys sprouting like huge skittles into the middle distance. Across the crest runs a platform of concrete, with a parapet which suggests a fortification, because there is a huge cannon of the obsolete
+Woolwich Infant pattern peering across it at the town. The cannon is mounted on an experimental gun carriage: possibly the original model of the Undershaft disappearing rampart gun alluded to by
+Stephen. The parapet has a high step inside which serves as a seat.
 
 Barbara is leaning over the parapet, looking towards the town. On her right is the cannon; on her left the end of a shed raised on piles, with a ladder of three or four steps up to the door, which opens outwards and has a little wooden landing at the threshold, with a fire bucket in the corner of the landing. The parapet stops short of the shed, leaving a gap which is the beginning of the path down the hill through the foundry to the town. Behind the cannon is a trolley carrying a huge conical bombshell, with a red band painted on it. Further from the parapet, on the same side, is a deck chair, near the door of an office, which, like the sheds, is of the lightest possible construction.
 
@@ -2134,7 +2209,8 @@ UNDERSHAFT. Oh, I don't know. Which side wins does not concern us here. No: the 
 
 CUSINS [from the platform] Dummy soldiers?
 
-UNDERSHAFT. No: the real thing. [Cusins and Barbara exchange glances. Then Cusins sits on the step and buries his face in his hands. Barbara gravely lays her hand on his shoulder, and he looks up at her in a sort of whimsical desperation]. Well, Stephen, what do you think of the place?
+UNDERSHAFT. No: the real thing. [Cusins and Barbara exchange glances. Then Cusins sits on the step and buries his face in his hands. Barbara gravely lays her hand on his shoulder, and he looks up at her in a sort of whimsical desperation]. Well,
+Stephen, what do you think of the place?
 
 STEPHEN. Oh, magnificent. A perfect triumph of organization.
 Frankly, my dear father, I have been a fool: I had no idea of what it all meant--of the wonderful forethought, the power of organization, the administrative capacity, the financial genius, the colossal capital it represents. I have been repeating to myself as I came through your streets "Peace hath her victories no less renowned than War." I have only one misgiving about it all.
@@ -2195,11 +2271,13 @@ LADY BRITOMART. It is not. Your ridiculous cannons and that noisy banging foundr
 
 UNDERSHAFT [stooping to smell the bouquet] Where did you get the flowers, my dear?
 
-LADY BRITOMART. Your men presented them to me in your William Morris Labor Church.
+LADY BRITOMART. Your men presented them to me in your William
+Morris Labor Church.
 
 CUSINS [springing up] Oh! It needed only that. A Labor Church!
 
-LADY BRITOMART. Yes, with Morris's words in mosaic letters ten feet high round the dome. NO MAN IS GOOD ENOUGH TO BE ANOTHER MAN'S MASTER. The cynicism of it!
+LADY BRITOMART. Yes, with Morris's words in mosaic letters ten feet high round the dome. NO MAN IS GOOD ENOUGH TO BE ANOTHER
+MAN'S MASTER. The cynicism of it!
 
 UNDERSHAFT. It shocked the men at first, I am afraid. But now they take no more notice of it than of the ten commandments in church.
 
@@ -2331,8 +2409,10 @@ UNDERSHAFT [determinedly] No: none of that. You must keep the true faith of an A
 
 CUSINS. What on earth is the true faith of an Armorer?
 
-UNDERSHAFT. To give arms to all men who offer an honest price for them, without respect of persons or principles: to aristocrat and republican, to Nihilist and Tsar, to Capitalist and Socialist, to Protestant and Catholic, to burglar and policeman, to black man white man and yellow man, to all sorts and conditions, all nationalities, all faiths, all follies, all causes and all crimes. The first Undershaft wrote up in his shop IF GOD GAVE THE HAND, LET NOT MAN WITHHOLD THE SWORD. The second wrote up ALL HAVE THE RIGHT TO FIGHT: NONE HAVE THE RIGHT TO JUDGE. The third wrote up TO MAN THE WEAPON: TO HEAVEN THE VICTORY. The fourth had no literary turn; so he did not write up anything; but he sold cannons to Napoleon under the nose of George the Third. The fifth wrote up PEACE SHALL NOT PREVAIL SAVE WITH A SWORD IN HER HAND.
-The sixth, my master, was the best of all. He wrote up NOTHING IS EVER DONE IN THIS WORLD UNTIL MEN ARE PREPARED TO KILL ONE ANOTHER IF IT IS NOT DONE. After that, there was nothing left for the seventh to say. So he wrote up, simply, UNASHAMED.
+UNDERSHAFT. To give arms to all men who offer an honest price for them, without respect of persons or principles: to aristocrat and republican, to Nihilist and Tsar, to Capitalist and Socialist, to Protestant and Catholic, to burglar and policeman, to black man white man and yellow man, to all sorts and conditions, all nationalities, all faiths, all follies, all causes and all crimes. The first Undershaft wrote up in his shop IF GOD GAVE THE HAND, LET NOT MAN WITHHOLD THE SWORD. The second wrote up ALL
+HAVE THE RIGHT TO FIGHT: NONE HAVE THE RIGHT TO JUDGE. The third wrote up TO MAN THE WEAPON: TO HEAVEN THE VICTORY. The fourth had no literary turn; so he did not write up anything; but he sold cannons to Napoleon under the nose of George the Third. The fifth wrote up PEACE SHALL NOT PREVAIL SAVE WITH A SWORD IN HER HAND.
+The sixth, my master, was the best of all. He wrote up NOTHING IS EVER DONE IN THIS WORLD UNTIL MEN ARE PREPARED TO KILL ONE
+ANOTHER IF IT IS NOT DONE. After that, there was nothing left for the seventh to say. So he wrote up, simply, UNASHAMED.
 
 CUSINS. My good Machiavelli, I shall certainly write something up on the wall; only, as I shall write it in Greek, you won't be able to read it. But as to your Armorer's faith, if I take my neck out of the noose of my own morality I am not going to put it into the noose of yours. I shall sell cannons to whom I please and refuse them to whom I please. So there!
 
@@ -2357,7 +2437,8 @@ BARBARA [hypnotized] Before I joined the Salvation Army, I was in my own power; 
 
 UNDERSHAFT [approvingly] Just so. And why was that, do you suppose?
 
-BARBARA. Yesterday I should have said, because I was in the power of God. [She resumes her self-possession, withdrawing her hands from his with a power equal to his own]. But you came and showed me that I was in the power of Bodger and Undershaft. Today I feel--oh! how can I put it into words? Sarah: do you remember the earthquake at Cannes, when we were little children?--how little the surprise of the first shock mattered compared to the dread and horror of waiting for the second? That is how I feel in this place today. I stood on the rock I thought eternal; and without a word of warning it reeled and crumbled under me. I was safe with an infinite wisdom watching me, an army marching to Salvation with me; and in a moment, at a stroke of your pen in a cheque book, I stood alone; and the heavens were empty. That was the first shock of the earthquake: I am waiting for the second.
+BARBARA. Yesterday I should have said, because I was in the power of God. [She resumes her self-possession, withdrawing her hands from his with a power equal to his own]. But you came and showed me that I was in the power of Bodger and Undershaft. Today I feel--oh! how can I put it into words? Sarah: do you remember the earthquake at Cannes, when we were little children?--how little the surprise of the first shock mattered compared to the dread and horror of waiting for the second? That is how I feel in this place today. I stood on the rock I thought eternal; and without a word of warning it reeled and crumbled under me. I was safe with an infinite wisdom watching me, an army marching to
+Salvation with me; and in a moment, at a stroke of your pen in a cheque book, I stood alone; and the heavens were empty. That was the first shock of the earthquake: I am waiting for the second.
 
 UNDERSHAFT. Come, come, my daughter! Don't make too much of your little tinpot tragedy. What do we do here when we spend years of work and thought and thousands of pounds of solid cash on a new gun or an aerial battleship that turns out just a hairsbreadth wrong after all? Scrap it. Scrap it without wasting another hour or another pound on it. Well, you have made for yourself something that you call a morality or a religion or what not. It doesn't fit the facts. Well, scrap it. Scrap it and get one that does fit. That is what is wrong with the world at present. It scraps its obsolete steam engines and dynamos; but it won't scrap its old prejudices and its old moralities and its old religions and its old political constitutions. What's the result? In machinery it does very well; but in morals and religion and politics it is working at a loss that brings it nearer bankruptcy every year. Don't persist in that folly. If your old religion broke down yesterday, get a newer and a better one for tomorrow.
 
@@ -2376,12 +2457,14 @@ UNDERSHAFT. I fed you and clothed you and housed you. I took care that you shoul
 
 BARBARA [bewildered] The seven deadly sins!
 
-UNDERSHAFT. Yes, the deadly seven. [Counting on his fingers] Food, clothing, firing, rent, taxes, respectability and children.
+UNDERSHAFT. Yes, the deadly seven. [Counting on his fingers]
+Food, clothing, firing, rent, taxes, respectability and children.
 Nothing can lift those seven millstones from Man's neck but money; and the spirit cannot soar until the millstones are lifted. I lifted them from your spirit. I enabled Barbara to become Major Barbara; and I saved her from the crime of poverty.
 
 CUSINS. Do you call poverty a crime?
 
-UNDERSHAFT. The worst of crimes. All the other crimes are virtues beside it: all the other dishonors are chivalry itself by comparison. Poverty blights whole cities; spreads horrible pestilences; strikes dead the very souls of all who come within sight, sound or smell of it. What you call crime is nothing: a murder here and a theft there, a blow now and a curse then: what do they matter? they are only the accidents and illnesses of life: there are not fifty genuine professional criminals in London. But there are millions of poor people, abject people, dirty people, ill fed, ill clothed people. They poison us morally and physically: they kill the happiness of society: they force us to do away with our own liberties and to organize unnatural cruelties for fear they should rise against us and drag us down into their abyss. Only fools fear crime: we all fear poverty.
+UNDERSHAFT. The worst of crimes. All the other crimes are virtues beside it: all the other dishonors are chivalry itself by comparison. Poverty blights whole cities; spreads horrible pestilences; strikes dead the very souls of all who come within sight, sound or smell of it. What you call crime is nothing: a murder here and a theft there, a blow now and a curse then: what do they matter? they are only the accidents and illnesses of life: there are not fifty genuine professional criminals in
+London. But there are millions of poor people, abject people, dirty people, ill fed, ill clothed people. They poison us morally and physically: they kill the happiness of society: they force us to do away with our own liberties and to organize unnatural cruelties for fear they should rise against us and drag us down into their abyss. Only fools fear crime: we all fear poverty.
 Pah! [turning on Barbara] you talk of your half-saved ruffian in West Ham: you accuse me of dragging his soul back to perdition.
 Well, bring him to me here; and I will drag his soul back again to salvation for you. Not by words and dreams; but by thirty-eight shillings a week, a sound house in a handsome street, and a permanent job. In three weeks he will have a fancy waistcoat; in three months a tall hat and a chapel sitting; before the end of the year he will shake hands with a duchess at a Primrose League meeting, and join the Conservative Party.
 
@@ -2391,7 +2474,8 @@ UNDERSHAFT. You know he will. Don't be a hypocrite, Barbara. He will be better f
 
 BARBARA. And leave the east end to starve?
 
-UNDERSHAFT [his energetic tone dropping into one of bitter and brooding remembrance] I was an east ender. I moralized and starved until one day I swore that I would be a fullfed free man at all costs--that nothing should stop me except a bullet, neither reason nor morals nor the lives of other men. I said "Thou shalt starve ere I starve"; and with that word I became free and great. I was a dangerous man until I had my will: now I am a useful, beneficent, kindly person. That is the history of most self-made millionaires, I fancy. When it is the history of every Englishman we shall have an England worth living in.
+UNDERSHAFT [his energetic tone dropping into one of bitter and brooding remembrance] I was an east ender. I moralized and starved until one day I swore that I would be a fullfed free man at all costs--that nothing should stop me except a bullet, neither reason nor morals nor the lives of other men. I said
+"Thou shalt starve ere I starve"; and with that word I became free and great. I was a dangerous man until I had my will: now I am a useful, beneficent, kindly person. That is the history of most self-made millionaires, I fancy. When it is the history of every Englishman we shall have an England worth living in.
 
 LADY BRITOMART. Stop making speeches, Andrew. This is not the place for them.
 
@@ -2445,7 +2529,8 @@ LOMAX. Delighted. Cholly is the usual ticket.
 
 UNDERSHAFT [to Lady Britomart] Biddy--
 
-LADY BRITOMART [violently] Don't dare call me Biddy. Charles Lomax: you are a fool. Adolphus Cusins: you are a Jesuit.
+LADY BRITOMART [violently] Don't dare call me Biddy. Charles
+Lomax: you are a fool. Adolphus Cusins: you are a Jesuit.
 Stephen: you are a prig. Barbara: you are a lunatic. Andrew: you are a vulgar tradesman. Now you all know my opinion; and my conscience is clear, at all events [she sits down again with a vehemence that almost wrecks the chair].
 
 UNDERSHAFT. My dear, you are the incarnation of morality. [She snorts]. Your conscience is clear and your duty done when you have called everybody names. Come, Euripides! it is getting late; and we all want to get home. Make up your mind.
@@ -2472,7 +2557,8 @@ UNDERSHAFT. Pity! The scavenger of misery.
 
 CUSINS. Well, love.
 
-UNDERSHAFT. I know. You love the needy and the outcast: you love the oppressed races, the negro, the Indian ryot, the Pole, the Irishman. Do you love the Japanese? Do you love the Germans? Do you love the English?
+UNDERSHAFT. I know. You love the needy and the outcast: you love the oppressed races, the negro, the Indian ryot, the Pole, the
+Irishman. Do you love the Japanese? Do you love the Germans? Do you love the English?
 
 CUSINS. No. Every true Englishman detests the English. We are the wickedest nation on earth; and our success is a moral horror.
 
@@ -2600,7 +2686,8 @@ BARBARA [angered by his levity] Take care, Dolly, take care. Oh, if only I could
 
 CUSINS. And leave me!
 
-BARBARA. Yes, you, and all the other naughty mischievous children of men. But I can't. I was happy in the Salvation Army for a moment. I escaped from the world into a paradise of enthusiasm and prayer and soul saving; but the moment our money ran short, it all came back to Bodger: it was he who saved our people: he, and the Prince of Darkness, my papa. Undershaft and Bodger: their hands stretch everywhere: when we feed a starving fellow creature, it is with their bread, because there is no other bread; when we tend the sick, it is in the hospitals they endow; if we turn from the churches they build, we must kneel on the stones of the streets they pave. As long as that lasts, there is no getting away from them. Turning our backs on Bodger and Undershaft is turning our backs on life.
+BARBARA. Yes, you, and all the other naughty mischievous children of men. But I can't. I was happy in the Salvation Army for a moment. I escaped from the world into a paradise of enthusiasm and prayer and soul saving; but the moment our money ran short, it all came back to Bodger: it was he who saved our people: he, and the Prince of Darkness, my papa. Undershaft and Bodger: their hands stretch everywhere: when we feed a starving fellow creature, it is with their bread, because there is no other bread; when we tend the sick, it is in the hospitals they endow; if we turn from the churches they build, we must kneel on the stones of the streets they pave. As long as that lasts, there is no getting away from them. Turning our backs on Bodger and
+Undershaft is turning our backs on life.
 
 CUSINS. I thought you were determined to turn your back on the wicked side of life.
 
@@ -2608,7 +2695,8 @@ BARBARA. There is no wicked side: life is all one. And I never wanted to shirk m
 
 CUSINS [gasping] Middle cl--! A snub! A social snub to ME! from the daughter of a foundling!
 
-BARBARA. That is why I have no class, Dolly: I come straight out of the heart of the whole people. If I were middle-class I should turn my back on my father's business; and we should both live in an artistic drawingroom, with you reading the reviews in one corner, and I in the other at the piano, playing Schumann: both very superior persons, and neither of us a bit of use. Sooner than that, I would sweep out the guncotton shed, or be one of Bodger's barmaids. Do you know what would have happened if you had refused papa's offer?
+BARBARA. That is why I have no class, Dolly: I come straight out of the heart of the whole people. If I were middle-class I should turn my back on my father's business; and we should both live in an artistic drawingroom, with you reading the reviews in one corner, and I in the other at the piano, playing Schumann: both very superior persons, and neither of us a bit of use. Sooner than that, I would sweep out the guncotton shed, or be one of
+Bodger's barmaids. Do you know what would have happened if you had refused papa's offer?
 
 CUSINS. I wonder!
 

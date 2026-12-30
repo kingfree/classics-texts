@@ -15,7 +15,8 @@ src_sha256: "8ab067fbb6e9b8869d79d4cb7f9c10a0737236a639bc741694769c9637e731f1"
 
 # 伽利略：星际信使（The sidereal messenger of Galileo Galilei）
 
-Produced by David Edwards, Turgut Dincer and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)
+Produced by David Edwards, Turgut Dincer and the Online
+Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)
 
   +—————————————————————————————————————————————————————+
   | Transcriber’s note:                                 |
@@ -37,7 +38,8 @@ THE SIDEREAL MESSENGER
 
 EXHIBITED IN THE LOAN COLLECTION OF SCIENTIFIC APPARATUS AT THE SOUTH KENSINGTON MUSEUM, 1876.
 
-_From a photograph of the Science and Art Department, South Kensington._]
+_From a photograph of the Science and Art Department, South
+Kensington._]
 
     THE SIDEREAL MESSENGER
 

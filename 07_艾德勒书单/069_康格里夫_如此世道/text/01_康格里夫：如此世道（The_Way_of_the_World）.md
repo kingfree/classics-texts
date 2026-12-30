@@ -25,7 +25,8 @@ Transcribed from the 1895 Methuen & Co. edition (_Comedies of William Congreve_,
 
     —_Metuat doti deprensa_.—_Ibid_.
 
-TO THE RIGHT HONOURABLE RALPH, EARL OF MOUNTAGUE, ETC.
+TO THE RIGHT HONOURABLE
+RALPH, EARL OF MOUNTAGUE, ETC.
 
 MY LORD,—Whether the world will arraign me of vanity or not, that I have presumed to dedicate this comedy to your lordship, I am yet in doubt; though, it may be, it is some degree of vanity even to doubt of it.  One who has at any time had the honour of your lordship’s conversation, cannot be supposed to think very meanly of that which he would prefer to your perusal.  Yet it were to incur the imputation of too much sufficiency to pretend to such a merit as might abide the test of your lordship’s censure.
 

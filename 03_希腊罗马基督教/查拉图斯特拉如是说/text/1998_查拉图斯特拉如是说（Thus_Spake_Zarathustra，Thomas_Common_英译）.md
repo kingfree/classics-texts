@@ -267,14 +267,16 @@ My brother writes as follows about the origin of the first part of “Zarathustr
 
 The first part of “Zarathustra” was written in about ten days—that is to say, from the beginning to about the middle of February 1883. “The last lines were written precisely in the hallowed hour when Richard Wagner gave up the ghost in Venice.”
 
-With the exception of the ten days occupied in composing the first part of this book, my brother often referred to this winter as the hardest and sickliest he had ever experienced. He did not, however, mean thereby that his former disorders were troubling him, but that he was suffering from a severe attack of influenza which he had caught in Santa Margherita, and which tormented him for several weeks after his arrival in Genoa. As a matter of fact, however, what he complained of most was his spiritual condition—that indescribable forsakenness—to which he gives such heartrending expression in “Zarathustra”. Even the reception which the first part met with at the hands of friends and acquaintances was extremely disheartening: for almost all those to whom he presented copies of the work misunderstood it. “I found no one ripe for many of my thoughts; the case of ‘Zarathustra’ proves that one can speak with the utmost clearness, and yet not be heard by any one.” My brother was very much discouraged by the feebleness of the response he was given, and as he was striving just then to give up the practice of taking hydrate of chloral—a drug he had begun to take while ill with influenza,—the following spring, spent in Rome, was a somewhat gloomy one for him.
+With the exception of the ten days occupied in composing the first part of this book, my brother often referred to this winter as the hardest and sickliest he had ever experienced. He did not, however, mean thereby that his former disorders were troubling him, but that he was suffering from a severe attack of influenza which he had caught in Santa
+Margherita, and which tormented him for several weeks after his arrival in Genoa. As a matter of fact, however, what he complained of most was his spiritual condition—that indescribable forsakenness—to which he gives such heartrending expression in “Zarathustra”. Even the reception which the first part met with at the hands of friends and acquaintances was extremely disheartening: for almost all those to whom he presented copies of the work misunderstood it. “I found no one ripe for many of my thoughts; the case of ‘Zarathustra’ proves that one can speak with the utmost clearness, and yet not be heard by any one.” My brother was very much discouraged by the feebleness of the response he was given, and as he was striving just then to give up the practice of taking hydrate of chloral—a drug he had begun to take while ill with influenza,—the following spring, spent in Rome, was a somewhat gloomy one for him.
 He writes about it as follows:—“I spent a melancholy spring in Rome, where I only just managed to live,—and this was no easy matter. This city, which is absolutely unsuited to the poet-author of ‘Zarathustra’, and for the choice of which I was not responsible, made me inordinately miserable. I tried to leave it. I wanted to go to Aquila—the opposite of Rome in every respect, and actually founded in a spirit of enmity towards that city (just as I also shall found a city some day), as a memento of an atheist and genuine enemy of the Church—a person very closely related to me,—the great Hohenstaufen, the Emperor Frederick II. But Fate lay behind it all: I had to return again to Rome. In the end I was obliged to be satisfied with the Piazza Barberini, after I had exerted myself in vain to find an anti-Christian quarter. I fear that on one occasion, to avoid bad smells as much as possible, I actually inquired at the Palazzo del Quirinale whether they could not provide a quiet room for a philosopher. In a chamber high above the Piazza just mentioned, from which one obtained a general view of Rome and could hear the fountains plashing far below, the loneliest of all songs was composed—‘The Night-Song’. About this time I was obsessed by an unspeakably sad melody, the refrain of which I recognised in the words, ‘dead through immortality.’”
 
 We remained somewhat too long in Rome that spring, and what with the effect of the increasing heat and the discouraging circumstances already described, my brother resolved not to write any more, or in any case, not to proceed with “Zarathustra”, although I offered to relieve him of all trouble in connection with the proofs and the publisher. When, however, we returned to Switzerland towards the end of June, and he found himself once more in the familiar and exhilarating air of the mountains, all his joyous creative powers revived, and in a note to me announcing the dispatch of some manuscript, he wrote as follows: “I have engaged a place here for three months: forsooth, I am the greatest fool to allow my courage to be sapped from me by the climate of Italy. Now and again I am troubled by the thought: WHAT NEXT? My ‘future’ is the darkest thing in the world to me, but as there still remains a great deal for me to do, I suppose I ought rather to think of doing this than of my future, and leave the rest to THEE and the gods.”
 
 The second part of “Zarathustra” was written between the 26th of June and the 6th July. “This summer, finding myself once more in the sacred place where the first thought of ‘Zarathustra’ flashed across my mind, I conceived the second part. Ten days sufficed. Neither for the second, the first, nor the third part, have I required a day longer.”
 
-He often used to speak of the ecstatic mood in which he wrote “Zarathustra”; how in his walks over hill and dale the ideas would crowd into his mind, and how he would note them down hastily in a note-book from which he would transcribe them on his return, sometimes working till midnight. He says in a letter to me: “You can have no idea of the vehemence of such composition,” and in “Ecce Homo” (autumn 1888) he describes as follows with passionate enthusiasm the incomparable mood in which he created Zarathustra:—
+He often used to speak of the ecstatic mood in which he wrote
+“Zarathustra”; how in his walks over hill and dale the ideas would crowd into his mind, and how he would note them down hastily in a note-book from which he would transcribe them on his return, sometimes working till midnight. He says in a letter to me: “You can have no idea of the vehemence of such composition,” and in “Ecce Homo” (autumn 1888) he describes as follows with passionate enthusiasm the incomparable mood in which he created Zarathustra:—
 
 “—Has any one at the end of the nineteenth century any distinct notion of what poets of a stronger age understood by the word inspiration? If not, I will describe it. If one had the smallest vestige of superstition in one, it would hardly be possible to set aside completely the idea that one is the mere incarnation, mouthpiece or medium of an almighty power. The idea of revelation in the sense that something becomes suddenly visible and audible with indescribable certainty and accuracy, which profoundly convulses and upsets one—describes simply the matter of fact. One hears—one does not seek; one takes—one does not ask who gives: a thought suddenly flashes up like lightning, it comes with necessity, unhesitatingly—I have never had any choice in the matter.
 There is an ecstasy such that the immense strain of it is sometimes relaxed by a flood of tears, along with which one’s steps either rush or involuntarily lag, alternately. There is the feeling that one is completely out of hand, with the very distinct consciousness of an endless number of fine thrills and quiverings to the very toes;—there is a depth of happiness in which the painfullest and gloomiest do not operate as antitheses, but as conditioned, as demanded in the sense of necessary shades of colour in such an overflow of light. There is an instinct for rhythmic relations which embraces wide areas of forms (length, the need of a wide-embracing rhythm, is almost the measure of the force of an inspiration, a sort of counterpart to its pressure and tension). Everything happens quite involuntarily, as if in a tempestuous outburst of freedom, of absoluteness, of power and divinity. The involuntariness of the figures and similes is the most remarkable thing; one loses all perception of what constitutes the figure and what constitutes the simile; everything seems to present itself as the readiest, the correctest and the simplest means of expression.
@@ -2225,7 +2227,8 @@ Thus spake Zarathustra.
 
 XXV. THE PITIFUL.
 
-My friends, there hath arisen a satire on your friend: “Behold Zarathustra! Walketh he not amongst us as if amongst animals?”
+My friends, there hath arisen a satire on your friend: “Behold
+Zarathustra! Walketh he not amongst us as if amongst animals?”
 
 But it is better said in this wise: “The discerning one walketh amongst men AS amongst animals.”
 
@@ -3237,7 +3240,9 @@ Where is beauty? Where I MUST WILL with my whole Will; where I will love and per
 
 Loving and perishing: these have rhymed from eternity. Will to love: that is to be ready also for death. Thus do I speak unto you cowards!
 
-But now doth your emasculated ogling profess to be “contemplation!” And that which can be examined with cowardly eyes is to be christened “beautiful!” Oh, ye violators of noble names!
+But now doth your emasculated ogling profess to be “contemplation!”
+ And that which can be examined with cowardly eyes is to be christened
+“beautiful!” Oh, ye violators of noble names!
 
 But it shall be your curse, ye immaculate ones, ye pure discerners, that ye shall never bring forth, even though ye lie broad and teeming on the horizon!
 
@@ -3383,7 +3388,8 @@ And especially ABOVE the heavens: for all Gods are poet-symbolisations, poet-sop
 
 Verily, ever are we drawn aloft—that is, to the realm of the clouds: on these do we set our gaudy puppets, and then call them Gods and Supermen:—
 
-Are not they light enough for those chairs!—all these Gods and Supermen?—
+Are not they light enough for those chairs!—all these Gods and
+Supermen?—
 
 Ah, how I am weary of all the inadequate that is insisted on as actual!
 Ah, how I am weary of the poets!
@@ -3432,7 +3438,8 @@ Thus spake Zarathustra.
 
 XL. GREAT EVENTS.
 
-There is an isle in the sea—not far from the Happy Isles of Zarathustra—on which a volcano ever smoketh; of which isle the people, and especially the old women amongst them, say that it is placed as a rock before the gate of the nether-world; but that through the volcano itself the narrow way leadeth downwards which conducteth to this gate.
+There is an isle in the sea—not far from the Happy Isles of
+Zarathustra—on which a volcano ever smoketh; of which isle the people, and especially the old women amongst them, say that it is placed as a rock before the gate of the nether-world; but that through the volcano itself the narrow way leadeth downwards which conducteth to this gate.
 
 Now about the time that Zarathustra sojourned on the Happy Isles, it happened that a ship anchored at the isle on which standeth the smoking mountain, and the crew went ashore to shoot rabbits. About the noontide hour, however, when the captain and his men were together again, they saw suddenly a man coming towards them through the air, and a voice said distinctly: “It is time! It is the highest time!” But when the figure was nearest to them (it flew past quickly, however, like a shadow, in the direction of the volcano), then did they recognise with the greatest surprise that it was Zarathustra; for they had all seen him before except the captain himself, and they loved him as the people love: in such wise that love and awe were combined in equal degree.
 
@@ -3596,7 +3603,8 @@ Art thou not thyself the wind with shrill whistling, which bursteth open the gat
 
 Art thou not thyself the coffin full of many-hued malices and angel-caricatures of life?
 
-Verily, like a thousand peals of children’s laughter cometh Zarathustra into all sepulchres, laughing at those night-watchmen and grave-guardians, and whoever else rattleth with sinister keys.
+Verily, like a thousand peals of children’s laughter cometh
+Zarathustra into all sepulchres, laughing at those night-watchmen and grave-guardians, and whoever else rattleth with sinister keys.
 
 With thy laughter wilt thou frighten and prostrate them: fainting and recovering will demonstrate thy power over them.
 
@@ -3833,7 +3841,8 @@ This do I speak unto you in parable. Yesterday at the stillest hour did the grou
 
 The hour-hand moved on, the timepiece of my life drew breath—never did I hear such stillness around me, so that my heart was terrified.
 
-Then was there spoken unto me without voice: “THOU KNOWEST IT, ZARATHUSTRA?”—
+Then was there spoken unto me without voice: “THOU KNOWEST IT,
+ZARATHUSTRA?”—
 
 And I cried in terror at this whispering, and the blood left my face: but I was silent.
 
@@ -4628,7 +4637,8 @@ The rest: these are always the great majority, the common-place, the superfluous
 
 Him who is of my type, will also the experiences of my type meet on the way: so that his first companions must be corpses and buffoons.
 
-His second companions, however—they will call themselves his BELIEVERS,—will be a living host, with much love, much folly, much unbearded veneration.
+His second companions, however—they will call themselves his
+BELIEVERS,—will be a living host, with much love, much folly, much unbearded veneration.
 
 To those believers shall he who is of my type among men not bind his heart; in those spring-times and many-hued meadows shall he not believe, who knoweth the fickly faint-hearted human species!
 
@@ -5707,7 +5717,9 @@ When the animals had spoken these words they were silent and waited, so that Zar
 
 LVIII. THE GREAT LONGING.
 
-O my soul, I have taught thee to say “to-day” as “once on a time” and “formerly,” and to dance thy measure over every Here and There and Yonder.
+O my soul, I have taught thee to say “to-day” as “once on a time” and
+“formerly,” and to dance thy measure over every Here and There and
+Yonder.
 
 O my soul, I delivered thee from all by-places, I brushed down from thee dust and spiders and twilight.
 
@@ -6548,7 +6560,8 @@ What! Hardly have I escaped from that magician, and must another necromancer aga
 
 But the devil is never at the place which would be his right place: he always cometh too late, that cursed dwarf and club-foot!”—
 
-Thus cursed Zarathustra impatiently in his heart, and considered how with averted look he might slip past the black man. But behold, it came about otherwise. For at the same moment had the sitting one already perceived him; and not unlike one whom an unexpected happiness overtaketh, he sprang to his feet, and went straight towards Zarathustra.
+Thus cursed Zarathustra impatiently in his heart, and considered how with averted look he might slip past the black man. But behold, it came about otherwise. For at the same moment had the sitting one already perceived him; and not unlike one whom an unexpected happiness overtaketh, he sprang to his feet, and went straight towards
+Zarathustra.
 
 “Whoever thou art, thou traveller,” said he, “help a strayed one, a seeker, an old man, who may here easily come to grief!
 
@@ -6680,7 +6693,8 @@ They persecute me: now art THOU my last refuge. NOT with their hatred, NOT with 
 
 Hath not all success hitherto been with the well-persecuted ones? And he who persecuteth well learneth readily to be OBSEQUENT—when once he is—put behind! But it is their PITY—
 
-—Their pity is it from which I flee away and flee to thee. O Zarathustra, protect me, thou, my last refuge, thou sole one who divinedst me:
+—Their pity is it from which I flee away and flee to thee. O
+Zarathustra, protect me, thou, my last refuge, thou sole one who divinedst me:
 
 —Thou hast divined how the man feeleth who killed HIM. Stay! And if thou wilt go, thou impatient one, go not the way that I came. THAT way is bad.
 
@@ -6763,7 +6777,8 @@ Already am I less alone; unconscious companions and brethren rove around me; the
 
 When, however, he spied about and sought for the comforters of his lonesomeness, behold, there were kine there standing together on an eminence, whose proximity and smell had warmed his heart. The kine, however, seemed to listen eagerly to a speaker, and took no heed of him who approached. When, however, Zarathustra was quite nigh unto them, then did he hear plainly that a human voice spake in the midst of the kine, and apparently all of them had turned their heads towards the speaker.
 
-Then ran Zarathustra up speedily and drove the animals aside; for he feared that some one had here met with harm, which the pity of the kine would hardly be able to relieve. But in this he was deceived; for behold, there sat a man on the ground who seemed to be persuading the animals to have no fear of him, a peaceable man and Preacher-on-the-Mount, out of whose eyes kindness itself preached. “What dost thou seek here?” called out Zarathustra in astonishment.
+Then ran Zarathustra up speedily and drove the animals aside; for he feared that some one had here met with harm, which the pity of the kine would hardly be able to relieve. But in this he was deceived; for behold, there sat a man on the ground who seemed to be persuading the animals to have no fear of him, a peaceable man and
+Preacher-on-the-Mount, out of whose eyes kindness itself preached. “What dost thou seek here?” called out Zarathustra in astonishment.
 
 “What do I here seek?” answered he: “the same that thou seekest, thou mischief-maker; that is to say, happiness upon earth.
 
@@ -8010,7 +8025,8 @@ When, however, this took place with the ugliest man, Zarathustra stood there lik
 
 And immediately it became still and mysterious round about; from the depth however there came up slowly the sound of a clock-bell.
 Zarathustra listened thereto, like the higher men; then, however, laid he his finger on his mouth the second time, and said again: “COME! COME!
-IT IS GETTING ON TO MIDNIGHT!”—and his voice had changed. But still he had not moved from the spot. Then it became yet stiller and more mysterious, and everything hearkened, even the ass, and Zarathustra’s noble animals, the eagle and the serpent,—likewise the cave of Zarathustra and the big cool moon, and the night itself. Zarathustra, however, laid his hand upon his mouth for the third time, and said:
+IT IS GETTING ON TO MIDNIGHT!”—and his voice had changed. But still he had not moved from the spot. Then it became yet stiller and more mysterious, and everything hearkened, even the ass, and Zarathustra’s noble animals, the eagle and the serpent,—likewise the cave of
+Zarathustra and the big cool moon, and the night itself. Zarathustra, however, laid his hand upon his mouth for the third time, and said:
 
 COME! COME! COME! LET US NOW WANDER! IT IS THE HOUR: LET US WANDER INTO THE NIGHT!
 
@@ -8209,7 +8225,8 @@ But soon there came to him his recollection, and he took in at a glance all that
 
 O ye higher men, YOUR distress was it that the old soothsayer foretold to me yester-morn,—
 
-—Unto your distress did he want to seduce and tempt me: ‘O Zarathustra,’ said he to me, ‘I come to seduce thee to thy last sin.’
+—Unto your distress did he want to seduce and tempt me: ‘O
+Zarathustra,’ said he to me, ‘I come to seduce thee to thy last sin.’
 
 To my last sin?” cried Zarathustra, and laughed angrily at his own words: “WHAT hath been reserved for me as my last sin?”
 
@@ -8261,7 +8278,8 @@ Concepts of good and evil are therefore, in their origin, merely a means to an e
 Applying this principle to mankind, Nietzsche attacked Christian moral values. He declared them to be, like all other morals, merely an expedient for protecting a certain type of man. In the case of Christianity this type was, according to Nietzsche, a low one.
 
 Conflicting moral codes have been no more than the conflicting weapons of different classes of men; for in mankind there is a continual war between the powerful, the noble, the strong, and the well-constituted on the one side, and the impotent, the mean, the weak, and the ill-constituted on the other. The war is a war of moral principles.
-The morality of the powerful class, Nietzsche calls NOBLE- or MASTER-MORALITY; that of the weak and subordinate class he calls SLAVE-MORALITY. In the first morality it is the eagle which, looking down upon a browsing lamb, contends that “eating lamb is good.” In the second, the slave-morality, it is the lamb which, looking up from the sward, bleats dissentingly: “Eating lamb is evil.”
+The morality of the powerful class, Nietzsche calls NOBLE- or
+MASTER-MORALITY; that of the weak and subordinate class he calls SLAVE-MORALITY. In the first morality it is the eagle which, looking down upon a browsing lamb, contends that “eating lamb is good.” In the second, the slave-morality, it is the lamb which, looking up from the sward, bleats dissentingly: “Eating lamb is evil.”
 
 (B.) The Master- and Slave-Morality Compared.
 
@@ -8308,7 +8326,8 @@ Almost the whole of this is quite comprehensible. It is a discourse against all 
 Chapter IV. The Despisers of the Body.
 
 Here Zarathustra gives names to the intellect and the instincts; he calls the one “the little sagacity” and the latter “the big sagacity.” Schopenhauer’s teaching concerning the intellect is fully endorsed here.
-“An instrument of thy body is also thy little sagacity, my brother, which thou callest ‘spirit,’” says Zarathustra. From beginning to end it is a warning to those who would think too lightly of the instincts and unduly exalt the intellect and its derivatives: Reason and Understanding.
+“An instrument of thy body is also thy little sagacity, my brother, which thou callest ‘spirit,’” says Zarathustra. From beginning to end it is a warning to those who would think too lightly of the instincts and unduly exalt the intellect and its derivatives: Reason and
+Understanding.
 
 Chapter IX. The Preachers of Death.
 
@@ -8334,7 +8353,8 @@ He disliked the evil it suggested, and in rechristening the act Voluntary Death,
 
 Chapter XXII. The Bestowing Virtue.
 
-An important aspect of Nietzsche’s philosophy is brought to light in this discourse. His teaching, as is well known, places the Aristotelian man of spirit, above all others in the natural divisions of man. The man with overflowing strength, both of mind and body, who must discharge this strength or perish, is the Nietzschean ideal. To such a man, giving from his overflow becomes a necessity; bestowing develops into a means of existence, and this is the only giving, the only charity, that Nietzsche recognises. In paragraph 3 of the discourse, we read Zarathustra’s healthy exhortation to his disciples to become independent thinkers and to find themselves before they learn any more from him (see Notes on Chapters LVI., par. 5, and LXXIII., pars. 10, 11).
+An important aspect of Nietzsche’s philosophy is brought to light in this discourse. His teaching, as is well known, places the Aristotelian man of spirit, above all others in the natural divisions of man. The man with overflowing strength, both of mind and body, who must discharge this strength or perish, is the Nietzschean ideal. To such a man, giving from his overflow becomes a necessity; bestowing develops into a means of existence, and this is the only giving, the only charity, that Nietzsche recognises. In paragraph 3 of the discourse, we read
+Zarathustra’s healthy exhortation to his disciples to become independent thinkers and to find themselves before they learn any more from him (see Notes on Chapters LVI., par. 5, and LXXIII., pars. 10, 11).
 
  ...
 
@@ -8547,7 +8567,8 @@ Chapter LVII. The Convalescent.
 We meet with several puzzles here. Zarathustra calls himself the advocate of the circle (the Eternal Recurrence of all things), and he calls this doctrine his abysmal thought. In the last verse of the first paragraph, however, after hailing his deepest thought, he cries:
 “Disgust, disgust, disgust!” We know Nietzsche’s ideal man was that “world-approving, exuberant, and vivacious creature, who has not only learnt to compromise and arrange with that which was and is, but wishes to have it again, AS IT WAS AND IS, for all eternity insatiably calling out da capo, not only to himself, but to the whole piece and play” (see Note on Chapter XLII.). But if one ask oneself what the conditions to such an attitude are, one will realise immediately how utterly different Nietzsche was from his ideal. The man who insatiably cries da capo to himself and to the whole of his mise-en-scene, must be in a position to desire every incident in his life to be repeated, not once, but again and again eternally. Now, Nietzsche’s life had been too full of disappointments, illness, unsuccessful struggles, and snubs, to allow of his thinking of the Eternal Recurrence without loathing—hence probably the words of the last verse.
 
-In verses 15 and 16, we have Nietzsche declaring himself an evolutionist in the broadest sense—that is to say, that he believes in the Development Hypothesis as the description of the process by which species have originated. Now, to understand his position correctly we must show his relationship to the two greatest of modern evolutionists—Darwin and Spencer. As a philosopher, however, Nietzsche does not stand or fall by his objections to the Darwinian or Spencerian cosmogony. He never laid claim to a very profound knowledge of biology, and his criticism is far more valuable as the attitude of a fresh mind than as that of a specialist towards the question. Moreover, in his objections many difficulties are raised which are not settled by an appeal to either of the men above mentioned. We have given Nietzsche’s definition of life in the Note on Chapter LVI., par. 10. Still, there remains a hope that Darwin and Nietzsche may some day become reconciled by a new description of the processes by which varieties occur. The appearance of varieties among animals and of “sporting plants” in the vegetable kingdom, is still shrouded in mystery, and the question whether this is not precisely the ground on which Darwin and Nietzsche will meet, is an interesting one. The former says in his “Origin of Species”, concerning the causes of variability: “...there are two factors, namely, the nature of the organism, and the nature of the conditions. THE FORMER SEEMS TO BE MUCH THE MORE IMPORTANT (The italics are mine.), for nearly similar variations sometimes arise under, as far as we can judge, dissimilar conditions; and on the other hand, dissimilar variations arise under conditions which appear to be nearly uniform.” Nietzsche, recognising this same truth, would ascribe practically all the importance to the “highest functionaries in the organism, in which the life-will appears as an active and formative principle,” and except in certain cases (where passive organisms alone are concerned) would not give such a prominent place to the influence of environment. Adaptation, according to him, is merely a secondary activity, a mere re-activity, and he is therefore quite opposed to Spencer’s definition: “Life is the continuous adjustment of internal relations to external relations.” Again in the motive force behind animal and plant life, Nietzsche disagrees with Darwin. He transforms the “Struggle for Existence”—the passive and involuntary condition—into the “Struggle for Power,” which is active and creative, and much more in harmony with Darwin’s own view, given above, concerning the importance of the organism itself. The change is one of such far-reaching importance that we cannot dispose of it in a breath, as a mere play upon words. “Much is reckoned higher than life itself by the living one.” Nietzsche says that to speak of the activity of life as a “struggle for existence,” is to state the case inadequately. He warns us not to confound Malthus with nature. There is something more than this struggle between the organic beings on this earth; want, which is supposed to bring this struggle about, is not so common as is supposed; some other force must be operative. The Will to Power is this force, “the instinct of self-preservation is only one of the indirect and most frequent results thereof.” A certain lack of acumen in psychological questions and the condition of affairs in England at the time Darwin wrote, may both, according to Nietzsche, have induced the renowned naturalist to describe the forces of nature as he did in his “Origin of Species”.
+In verses 15 and 16, we have Nietzsche declaring himself an evolutionist in the broadest sense—that is to say, that he believes in the
+Development Hypothesis as the description of the process by which species have originated. Now, to understand his position correctly we must show his relationship to the two greatest of modern evolutionists—Darwin and Spencer. As a philosopher, however, Nietzsche does not stand or fall by his objections to the Darwinian or Spencerian cosmogony. He never laid claim to a very profound knowledge of biology, and his criticism is far more valuable as the attitude of a fresh mind than as that of a specialist towards the question. Moreover, in his objections many difficulties are raised which are not settled by an appeal to either of the men above mentioned. We have given Nietzsche’s definition of life in the Note on Chapter LVI., par. 10. Still, there remains a hope that Darwin and Nietzsche may some day become reconciled by a new description of the processes by which varieties occur. The appearance of varieties among animals and of “sporting plants” in the vegetable kingdom, is still shrouded in mystery, and the question whether this is not precisely the ground on which Darwin and Nietzsche will meet, is an interesting one. The former says in his “Origin of Species”, concerning the causes of variability: “...there are two factors, namely, the nature of the organism, and the nature of the conditions. THE FORMER SEEMS TO BE MUCH THE MORE IMPORTANT (The italics are mine.), for nearly similar variations sometimes arise under, as far as we can judge, dissimilar conditions; and on the other hand, dissimilar variations arise under conditions which appear to be nearly uniform.” Nietzsche, recognising this same truth, would ascribe practically all the importance to the “highest functionaries in the organism, in which the life-will appears as an active and formative principle,” and except in certain cases (where passive organisms alone are concerned) would not give such a prominent place to the influence of environment. Adaptation, according to him, is merely a secondary activity, a mere re-activity, and he is therefore quite opposed to Spencer’s definition: “Life is the continuous adjustment of internal relations to external relations.” Again in the motive force behind animal and plant life, Nietzsche disagrees with Darwin. He transforms the “Struggle for Existence”—the passive and involuntary condition—into the “Struggle for Power,” which is active and creative, and much more in harmony with Darwin’s own view, given above, concerning the importance of the organism itself. The change is one of such far-reaching importance that we cannot dispose of it in a breath, as a mere play upon words. “Much is reckoned higher than life itself by the living one.” Nietzsche says that to speak of the activity of life as a “struggle for existence,” is to state the case inadequately. He warns us not to confound Malthus with nature. There is something more than this struggle between the organic beings on this earth; want, which is supposed to bring this struggle about, is not so common as is supposed; some other force must be operative. The Will to Power is this force, “the instinct of self-preservation is only one of the indirect and most frequent results thereof.” A certain lack of acumen in psychological questions and the condition of affairs in England at the time Darwin wrote, may both, according to Nietzsche, have induced the renowned naturalist to describe the forces of nature as he did in his “Origin of Species”.
 
 In verses 28, 29, and 30 of the second portion of this discourse we meet with a doctrine which, at first sight, seems to be merely “le manoir a l’envers,” indeed one English critic has actually said of Nietzsche, that “Thus Spake Zarathustra” is no more than a compendium of modern views and maxims turned upside down. Examining these heterodox pronouncements a little more closely, however, we may possibly perceive their truth. Regarding good and evil as purely relative values, it stands to reason that what may be bad or evil in a given man, relative to a certain environment, may actually be good if not highly virtuous in him relative to a certain other environment. If this hypothetical man represent the ascending line of life—that is to say, if he promise all that which is highest in a Graeco-Roman sense, then it is likely that he will be condemned as wicked if introduced into the society of men representing the opposite and descending line of life.
 
@@ -8574,7 +8595,8 @@ At the last eight verses many readers may be tempted to laugh. In England we alm
 
 Chapter LXII. The Cry of Distress.
 
-We now meet with Zarathustra in extraordinary circumstances. He is confronted with Schopenhauer and tempted by the old Soothsayer to commit the sin of pity. “I have come that I may seduce thee to thy last sin!” says the Soothsayer to Zarathustra. It will be remembered that in Schopenhauer’s ethics, pity is elevated to the highest place among the virtues, and very consistently too, seeing that the Weltanschauung is a pessimistic one. Schopenhauer appeals to Nietzsche’s deepest and strongest sentiment—his sympathy for higher men. “Why dost thou conceal thyself?” he cries. “It is THE HIGHER MAN that calleth for thee!” Zarathustra is almost overcome by the Soothsayer’s pleading, as he had been once already in the past, but he resists him step by step. At length he can withstand him no longer, and, on the plea that the higher man is on his ground and therefore under his protection, Zarathustra departs in search of him, leaving Schopenhauer—a higher man in Nietzsche’s opinion—in the cave as a guest.
+We now meet with Zarathustra in extraordinary circumstances. He is confronted with Schopenhauer and tempted by the old Soothsayer to commit the sin of pity. “I have come that I may seduce thee to thy last sin!” says the Soothsayer to Zarathustra. It will be remembered that in Schopenhauer’s ethics, pity is elevated to the highest place among the virtues, and very consistently too, seeing that the Weltanschauung is a pessimistic one. Schopenhauer appeals to Nietzsche’s deepest and strongest sentiment—his sympathy for higher men. “Why dost thou conceal thyself?” he cries. “It is THE HIGHER MAN that calleth for thee!” Zarathustra is almost overcome by the Soothsayer’s pleading, as he had been once already in the past, but he resists him step by step. At length he can withstand him no longer, and, on the plea that the higher man is on his ground and therefore under his protection, Zarathustra departs in search of him, leaving Schopenhauer—a higher man in
+Nietzsche’s opinion—in the cave as a guest.
 
 Chapter LXIII. Talk with the Kings.
 

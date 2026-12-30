@@ -346,7 +346,7 @@ function isCell(line, family) {
   return t.length <= (family === "cjk" ? 6 : 2);
 }
 
-function shouldBreak(prev, cur, family, median) {
+function shouldBreak(prev, cur, family, median, prevRaw) {
   if (isCell(prev, family) || isCell(cur, family)) return true;
   if (prev.includes("|") || cur.includes("|")) return true;
   if (/\S[ \t]{3,}\S/.test(prev) || /\S[ \t]{3,}\S/.test(cur)) return true;
@@ -359,8 +359,17 @@ function shouldBreak(prev, cur, family, median) {
     return false;
   }
   const p = prev.trim();
-  if (!/[.!?:;]["'”’)\]]*$/.test(p)) return false;
-  if (/^[A-ZÄÖÜÀÂÉÈÊËÎÏÔÙÛÇ"“(\[]/.test(cur)) return true;
+  const c = cur.trim();
+  // 短行 + 大写（或偈号）起头的续行：偈颂/诗行（GRETIL 巴利 gāthā、Griffith 诗体英译）的典型形态。
+  // 散文硬换行的续行绝大多数小写开头，故此规则几乎只命中诗行；命中时保留原行结构，不丢字。
+  // 长度要看「上一条原始行」prevRaw：prev 是已累积的段落，越合越长，用它判断会随合并失效。
+  const pr = (prevRaw ?? prev).trim();
+  const capNext = /^(?:\d+\s+)?[A-ZÄÖÜÀÂÉÈÊËÎÏÔÙÛÇ\u0410-\u042F\u0401"“'‘(\[]/.test(c);
+  if (!/[.!?:;]["'”’)\]]*$/.test(p)) {
+    if (capNext && pr.length <= 62 && c.length <= 72) return true;
+    return false;
+  }
+  if (/^[A-ZÄÖÜÀÂÉÈÊËÎÏÔÙÛÇ\u0410-\u042F\u0401"“(\[]/.test(cur)) return true;
   return prev.length < median * 0.85;
 }
 
@@ -375,7 +384,7 @@ export function reflow(text, ctx) {
     nonEmpty++;
     lens.push(l.length);
     const t = l.trim();
-    const hit = ctx.family === "cjk" ? /[。！？；：…』」”）】〕》]$/.test(t) : /[.!?:;]["'”’)\]]*$/.test(t);
+    const hit = ctx.family === "cjk" ? /[。！？；：…』」”）】〕》]$/.test(t) : /[.!?:;]["'”’»)\]]*$/.test(t);
     if (hit) term++;
   }
   if (nonEmpty < 20) return text;
@@ -388,7 +397,18 @@ export function reflow(text, ctx) {
   const limit = ctx.family === "cjk" ? 60 : 100;
   if (median > limit || ratio > 0.6) return text;
   // 近乎无标点的文本（如四库本白文），硬换行本身就是唯一的结构，不能合并
-  if (ratio < 0.08) { ctx.warnings.push("近乎无标点，保留原硬换行"); return text; }
+  // 拉丁家族要分开看：硬换行散文（追忆似水年华、孔德、有闲阶级论…）句末标点极少落在行尾，
+  // ratio 同样很低，但必须重排；真正不能合并的是印度系转写（IAST 梵文/巴利文），行结构即偈颂/句读。
+  if (ctx.family === "latin") {
+    if (!ctx.force?.has("reflow")) {
+      const latinLetters = (text.match(/\p{Script=Latin}/gu) || []).length;
+      const indicMarks = (text.match(/[āīūṛṝḷḹṃṅṇṣśṭḍḥṟĀĪŪṚṜḶḸṂṆṢŚṬḌḤ]/g) || []).length;
+      const indicShare = latinLetters ? indicMarks / latinLetters : 0;
+      // 实测：40 个印度系转写 indicShare 13.1%~20.1%，54 个硬换行散文一律 0.0%
+      if (indicShare > 0.05) { ctx.warnings.push("印度系转写（IAST），保留原硬换行"); return text; }
+      if (ratio < 0.02) { ctx.warnings.push("近乎无标点，保留原硬换行"); return text; }
+    }
+  } else if (ratio < 0.08) { ctx.warnings.push("近乎无标点，保留原硬换行"); return text; }
 
   // 韵文保护：诗行不能连成散文
   if (ctx.family === "latin") {
@@ -399,7 +419,7 @@ export function reflow(text, ctx) {
     for (const l of lines) {
       const t = l.trim();
       if (t === "") { prevBlank = true; continue; }
-      if (!prevBlank) { tot++; if (/^[a-zà-ÿ]/.test(t)) cont++; }
+      if (!prevBlank) { tot++; if (/^[a-zà-ÿ\u0430-\u044F\u0451]/.test(t)) cont++; }
       prevBlank = false;
     }
     if (tot >= 20 && cont / tot < 0.25) { ctx.warnings.push("疑似韵文（续行几乎都以大写开头），保留原行结构"); return text; }
@@ -415,17 +435,26 @@ export function reflow(text, ctx) {
     if (!block.length) return;
     const cellish = block.filter((l) => isCell(l, ctx.family)).length;
     if (block.length > 1 && cellish / block.length >= 0.3) { out.push(...block); block = []; return; }
-    // 块内韵文保护：多数续行以大写开头
+    // 块内韵文保护：多数续行以大写开头；或大写续行与短行同时占多数（整段偈颂/诗节）
     if (ctx.family === "latin" && block.length >= 3) {
       let up = 0;
-      for (let i = 1; i < block.length; i++) if (/^[A-ZÄÖÜÀÂÉÈÊËÎÏÔÙÛÇ]/.test(block[i].trim())) up++;
-      if (up / (block.length - 1) >= 0.85) { out.push(...block); block = []; return; }
+      let short = 0;
+      for (let i = 1; i < block.length; i++) {
+        const cur = block[i].trim();
+        const prev = block[i - 1].trim();
+        if (/^(?:\d+\s+)?[A-ZÄÖÜÀÂÉÈÊËÎÏÔÙÛÇ\u0410-\u042F\u0401"“'‘]/.test(cur)) up++;
+        if (cur.length <= 62 && prev.length <= 62) short++;
+      }
+      const n = block.length - 1;
+      if (up / n >= 0.85 || (up / n >= 0.6 && short / n >= 0.6)) { out.push(...block); block = []; return; }
     }
     if (block.length > 1) {
       let buf = block[0];
+      let prevRaw = block[0];
       for (let i = 1; i < block.length; i++) {
-        if (shouldBreak(buf, block[i], ctx.family, median)) { out.push(buf); buf = block[i]; continue; }
+        if (shouldBreak(buf, block[i], ctx.family, median, prevRaw)) { out.push(buf); buf = block[i]; prevRaw = block[i]; continue; }
         buf = ctx.family === "cjk" ? joinCJK(buf, block[i]) : joinLatin(buf, block[i], ctx);
+        prevRaw = block[i];
         joins++;
       }
       out.push(buf);
@@ -434,7 +463,9 @@ export function reflow(text, ctx) {
   };
   for (const line of lines) {
     if (line.trim() === "") { flush(); out.push(""); continue; }
-    if (/^#{1,6}\s/.test(line) || /^\s{0,3}(?:[-*+]\s|\d+[.)]\s|>\s|\|)/.test(line) || /^\s{4,}\S/.test(line)) {
+    // 校勘注分隔线（\- - -）、转义编号脚注（1\. …）、PTS/BJT/CPD 页码标记：结构行，不并入正文
+    const structural = /^\s*(?:\\-\s+-|\d+\\\.\s|\\?\[(?:PTS|BJT|CPD)[\s\]])/.test(line);
+    if (/^#{1,6}\s/.test(line) || /^\s{0,3}(?:[-*+]\s|\d+[.)]\s|>\s|\|)/.test(line) || /^\s{4,}\S/.test(line) || structural) {
       flush();
       out.push(line);
       continue;

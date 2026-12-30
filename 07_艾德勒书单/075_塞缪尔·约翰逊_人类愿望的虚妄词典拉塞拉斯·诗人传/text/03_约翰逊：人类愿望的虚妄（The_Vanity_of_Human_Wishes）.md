@@ -27,11 +27,15 @@ and
 Two _Rambler_ papers
 (1750)
 
-With an Introduction by Bertrand H. Bronson
+With an Introduction by
+Bertrand H. Bronson
 
-Publication Number 22 (Series VI, No. 2)
+Publication Number 22
+(Series VI, No. 2)
 
-Los Angeles William Andrews Clark Memorial Library University of California
+Los Angeles
+William Andrews Clark Memorial Library
+University of California
 1950
 
 _GENERAL EDITORS_
@@ -43,7 +47,8 @@ H.T. SWEDENBERG, JR., _University of California, Los Angeles_
 
 _ASSISTANT EDITORS_
 
-W. EARL BRITTON, _University of Michigan_ JOHN LOFTIS, _University of California, Los Angeles_
+W. EARL BRITTON, _University of Michigan_
+JOHN LOFTIS, _University of California, Los Angeles_
 
 _ADVISORY EDITORS_
 
@@ -158,7 +163,8 @@ Printed for R. DODSLEY at Tully's Head in Pall-Mall, and Sold by M. COOPER in Pa
 
 M.DCC.XLIX.
 
-THE TENTH SATIRE
+THE
+TENTH SATIRE
 OF
 _JUVENAL_.
 
@@ -212,8 +218,10 @@ The rustling Brake alarms, and quiv'ring Shade,
 Nor Light nor Darkness bring his Pain Relief,
 One shews the Plunder, and one hides the Thief.
 
-Yet[c] still the gen'ral Cry the Skies assails And Gain and Grandeur load the tainted Gales;
-Few know the toiling States man's Fear or Care, Th' insidious Rival and the gaping Heir.
+Yet[c] still the gen'ral Cry the Skies assails
+And Gain and Grandeur load the tainted Gales;
+Few know the toiling States man's Fear or Care,
+Th' insidious Rival and the gaping Heir.
 [Footnote c: Ver. 23-27.]
 
 Once[d] more, _Democritus_, arise on Earth,
@@ -304,9 +312,13 @@ On weak Foundations raise th' enormous Weight?
 Why but to sink beneath Misfortune's Blow,
 With louder Ruin to the Gulphs below?
 
-What[f] gave great _Villiers_ to th' Assassin's Knife, And fix'd Disease on _Harley_'s closing Life?
-What murder'd _Wentworth_, and what exil'd _Hyde_, By Kings protected and to Kings ally'd?
-What but their Wish indulg' in Courts to shine, And Pow'r too great to keep or to resign? [Footnote f: Ver. 108-113.]
+What[f] gave great _Villiers_ to th' Assassin's Knife,
+And fix'd Disease on _Harley_'s closing Life?
+What murder'd _Wentworth_, and what exil'd _Hyde_,
+By Kings protected and to Kings ally'd?
+What but their Wish indulg' in Courts to shine,
+And Pow'r too great to keep or to resign?
+ [Footnote f: Ver. 108-113.]
 
 When[g] first the College Rolls receive his Name,
 The young Enthusiast quits his Ease for Fame;
@@ -616,7 +628,9 @@ Mankind must necessarily be diversified by various Tastes, since Life affords an
 He that enlarges his Curiosity after the Works of Nature, demonstrably multiplies the Inlets to Happiness, and, therefore, the younger Part of my Readers, to whom I dedicate this vernal Speculation, must excuse me for calling upon them to make use at once of the Spring of the Year, and the Spring of Life; to acquire, while their Minds may be yet impressed with new Images, a Love of innocent Pleasures, and an ardour for useful Knowledge; and to remember, that a blighted Spring makes a barren Year, and that the vernal Flowers, however beautiful and gay, are only intended by Nature as Preparatives to Autumnal Fruits.
 
 _LONDON_:
-Printed for J. PAYNE, and J. BOUQUET, in Pater-noster-Row; where Letters for the RAMBLER are received, and the preceding Numbers may be had.
+Printed for J. PAYNE, and J. BOUQUET, in Pater-noster-Row;
+where Letters for the RAMBLER are received, and the preceding
+Numbers may be had.
 
 THE RAMBLER.
 
@@ -655,7 +669,9 @@ There are, indeed, some natural Reasons why these Narratives are often written b
 If the Biographer writes from personal Knowledge, and makes haste to gratify the publick Curiosity, there is Danger left his Interest, his Fear, his Gratitude, or his Tenderness, overpower his Fidelity, and tempt him to conceal, if not to invent. There are many who think it an Act of Piety to hide the Faults or Failings of their Friends, even when they can no longer suffer by their Detection; we therefore see whole Ranks of Characters adorned with uniform Panegyrick, and not to be known from one another, but by extrinsick and casual Circumstances. "Let me remember, says _Hale_, when I find myself inclined to pity a Criminal, that there is likewise a Pity due to the Country." If there is a Regard due to the Memory of the Dead, there is yet more Respect to be paid to Knowledge, to Virtue, and to Truth.
 
 _LONDON_:
-Printed for J. PAYNE, and J. BOUQUET, in Pater-noster-Row, where Letters for the RAMBLER are received, and the preceding Numbers may be had.
+Printed for J. PAYNE, and J. BOUQUET, in Pater-noster-Row,
+where Letters for the RAMBLER are received, and the preceding
+Numbers may be had.
 
 PUBLICATIONS OF THE AUGUSTAN REPRINT SOCIETY
 
@@ -763,7 +779,8 @@ R.C. BOYS, University of Michigan
 E.N. HOOKER, University of California, Los Angeles
 H.T. SWEDENBERG, JR., University of California, Los Angeles
 
-TO THE AUGUSTAN REPRINT SOCIETY _William Andrews Clark Memorial Library 2205 West Adams Blvd., Los Angeles 7, California_
+TO THE AUGUSTAN REPRINT SOCIETY _William Andrews Clark Memorial Library
+2205 West Adams Blvd., Los Angeles 7, California_
 
 As MEMBERSHIP FEE I enclose for:
 

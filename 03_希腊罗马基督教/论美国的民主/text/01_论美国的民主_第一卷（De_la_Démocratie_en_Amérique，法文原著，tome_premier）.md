@@ -215,7 +215,8 @@ Penserai-je que le Créateur a fait l'homme pour le laisser se débattre sans fi
 
 Il est un pays dans le monde où la grande révolution sociale dont je parle semble avoir à peu près atteint ses limites naturelles; elle s'y est opérée d'une manière simple et facile, ou plutôt on peut dire que ce pays voit les résultats de la révolution démocratique qui s'opère parmi nous, sans avoir eu la révolution elle-même.
 
-Les émigrants qui vinrent se fixer en Amérique au commencement du XVIIe siècle dégagèrent en quelque façon le principe de la démocratie de tous ceux contre lesquels il luttait dans le sein des vieilles sociétés de l'Europe, et ils le transplantèrent seul sur les rivages du Nouveau-Monde. Là, il a pu grandir en liberté, et, marchant avec les moeurs, se développer paisiblement dans les lois.
+Les émigrants qui vinrent se fixer en Amérique au commencement du XVIIe siècle dégagèrent en quelque façon le principe de la démocratie de tous ceux contre lesquels il luttait dans le sein des vieilles sociétés de l'Europe, et ils le transplantèrent seul sur les rivages du
+Nouveau-Monde. Là, il a pu grandir en liberté, et, marchant avec les moeurs, se développer paisiblement dans les lois.
 
 Il me paraît hors de doute que tôt ou tard nous arriverons, comme les Américains, à l'égalité presque complète des conditions. Je ne conclus point de là que nous soyons appelés un jour à tirer nécessairement, d'un pareil état social, les conséquences politiques que les Américains en ont tirées. Je suis très loin de croire qu'ils aient trouvé la seule forme de gouvernement que puisse se donner la démocratie; mais il suffit que dans les deux pays la cause génératrice des lois et des moeurs soit la même, pour que nous ayons un intérêt immense à savoir ce qu'elle a produit dans chacun d'eux.
 
@@ -400,7 +401,8 @@ La chute d'un arbre renversé par l'âge, la cataracte d'un fleuve, le mugisseme
 
 À l'est du grand fleuve, les bois disparaissaient en partie; à leur place s'étendaient des prairies sans bornes. La nature, dans son infinie variété, avait-elle refusé la semence des arbres à ces fertiles campagnes, ou plutôt la forêt qui les couvrait avait-elle été détruite jadis par la main de l'homme? C'est ce que les traditions ni les recherches de la science n'ont pu découvrir.
 
-Ces immenses déserts n'étaient pas cependant entièrement privés de la présence de l'homme; quelques peuplades erraient depuis des siècles sous les ombrages de la forêt ou parmi les pâturages de la prairie. À partir de l'embouchure du Saint-Laurent jusqu'au delta du Mississipi, depuis l'océan Atlantique jusqu'à la mer du Sud, ces sauvages avaient entre eux des points de ressemblance qui attestaient leur commune origine. Mais, du reste, ils différaient de toutes les races connues[17]: ils n'étaient ni blancs comme les Européens, ni jaunes comme la plupart des Asiatiques, ni noirs comme les nègres; leur peau était rougeâtre, leurs cheveux longs et luisants, leurs lèvres minces et les pommettes de leurs joues très saillantes. Les langues que parlaient les peuplades sauvages de l'Amérique différaient entre elles par les mots, mais toutes étaient soumises aux mêmes règles grammaticales. Ces règles s'écartaient en plusieurs points de celles qui jusque là avaient paru présider à la formation du langage parmi les hommes.
+Ces immenses déserts n'étaient pas cependant entièrement privés de la présence de l'homme; quelques peuplades erraient depuis des siècles sous les ombrages de la forêt ou parmi les pâturages de la prairie. À partir de l'embouchure du Saint-Laurent jusqu'au delta du Mississipi, depuis l'océan Atlantique jusqu'à la mer du Sud, ces sauvages avaient entre eux des points de ressemblance qui attestaient leur commune origine. Mais, du reste, ils différaient de toutes les races connues[17]: ils n'étaient ni blancs comme les Européens, ni jaunes comme la plupart des
+Asiatiques, ni noirs comme les nègres; leur peau était rougeâtre, leurs cheveux longs et luisants, leurs lèvres minces et les pommettes de leurs joues très saillantes. Les langues que parlaient les peuplades sauvages de l'Amérique différaient entre elles par les mots, mais toutes étaient soumises aux mêmes règles grammaticales. Ces règles s'écartaient en plusieurs points de celles qui jusque là avaient paru présider à la formation du langage parmi les hommes.
 
          [Note 17: On a découvert depuis quelques ressemblances entre
          la conformation physique, la langue et les habitudes des
@@ -471,7 +473,8 @@ C'est là que les hommes civilisés devaient essayer de bâtir la société sur 
 
 CHAPITRE II.
 
-DU POINT DE DÉPART ET DE SON IMPORTANCE POUR L'AVENIR DES ANGLO-AMÉRICAINS.
+DU POINT DE DÉPART ET DE SON IMPORTANCE POUR L'AVENIR DES
+ANGLO-AMÉRICAINS.
 
      Utilité de connaître le point de départ des peuples pour
      comprendre leur état social et leurs lois. -- L'Amérique est le
@@ -569,19 +572,22 @@ C'est dans les colonies anglaises du Nord, plus connues sous le nom d'États de 
          six: 1º le Connecticut; 2º Rhode-Island; 3º Massachusetts; 4º
          Vermont; 5º New-Hampshire; 6º Maine.]
 
-Les principes de la Nouvelle-Angleterre se sont d'abord répandus dans les États voisins; ils ont ensuite gagné de proche en proche les plus éloignés, et ont fini, si je puis m'exprimer ainsi, par _pénétrer_ la confédération entière. Ils exercent maintenant leur influence au-delà de ses limites sur tout le monde américain. La civilisation de la Nouvelle-Angleterre a été comme ces feux allumés sur les hauteurs qui, après avoir répandu la chaleur autour d'eux, teignent encore de leurs clartés les derniers confins de l'horizon.
+Les principes de la Nouvelle-Angleterre se sont d'abord répandus dans les États voisins; ils ont ensuite gagné de proche en proche les plus éloignés, et ont fini, si je puis m'exprimer ainsi, par _pénétrer_ la confédération entière. Ils exercent maintenant leur influence au-delà de ses limites sur tout le monde américain. La civilisation de la
+Nouvelle-Angleterre a été comme ces feux allumés sur les hauteurs qui, après avoir répandu la chaleur autour d'eux, teignent encore de leurs clartés les derniers confins de l'horizon.
 
 La fondation de la Nouvelle-Angleterre a offert un spectacle nouveau; tout y était singulier et original.
 
 Presque toutes les colonies ont eu pour premiers habitants des hommes sans éducation et sans ressources, que la misère et l'inconduite poussaient hors du pays qui les avait vus naître, ou des spéculateurs avides et des entrepreneurs d'industrie. Il y a des colonies qui ne peuvent pas même réclamer une pareille origine: Saint-Domingue a été fondé par des pirates, et de nos jours, les cours de justice d'Angleterre se chargent de peupler l'Australie.
 
-Les émigrants qui vinrent s'établir sur les rivages de la Nouvelle-Angleterre appartenaient tous aux classes aisées de la mère-patrie. Leur réunion sur le sol américain présenta, dès l'origine, le singulier phénomène d'une société où il ne se trouvait ni grands seigneurs ni peuple, et, pour ainsi dire, ni pauvres ni riches. Il y avait, à proportion gardée, une plus grande masse de lumières répandue parmi ces hommes que dans le sein d'aucune nation européenne de nos jours. Tous, sans en excepter peut-être un seul, avaient reçu une éducation assez avancée, et plusieurs d'entre eux s'étaient fait connaître en Europe par leurs talents et leur science. Les autres colonies avaient été fondées par des aventuriers sans famille; les émigrants de la Nouvelle-Angleterre apportaient avec eux d'admirables éléments d'ordre et de moralité; ils se rendaient au désert accompagnés de leurs femmes et de leurs enfants. Mais ce qui les distinguait surtout de tous les autres, était le but même de leur entreprise. Ce n'était point la nécessité qui les forçait d'abandonner leur pays; ils y laissaient une position sociale regrettable et les moyens de vivre assurés; ils ne passaient point non plus dans le Nouveau-Monde afin d'y améliorer leur situation ou d'y accroître leurs richesses; ils s'arrachaient aux douceurs de la patrie pour obéir à un besoin purement intellectuel; en s'exposant aux misères inévitables de l'exil, ils voulaient faire triompher _une idée_.
+Les émigrants qui vinrent s'établir sur les rivages de la
+Nouvelle-Angleterre appartenaient tous aux classes aisées de la mère-patrie. Leur réunion sur le sol américain présenta, dès l'origine, le singulier phénomène d'une société où il ne se trouvait ni grands seigneurs ni peuple, et, pour ainsi dire, ni pauvres ni riches. Il y avait, à proportion gardée, une plus grande masse de lumières répandue parmi ces hommes que dans le sein d'aucune nation européenne de nos jours. Tous, sans en excepter peut-être un seul, avaient reçu une éducation assez avancée, et plusieurs d'entre eux s'étaient fait connaître en Europe par leurs talents et leur science. Les autres colonies avaient été fondées par des aventuriers sans famille; les émigrants de la Nouvelle-Angleterre apportaient avec eux d'admirables éléments d'ordre et de moralité; ils se rendaient au désert accompagnés de leurs femmes et de leurs enfants. Mais ce qui les distinguait surtout de tous les autres, était le but même de leur entreprise. Ce n'était point la nécessité qui les forçait d'abandonner leur pays; ils y laissaient une position sociale regrettable et les moyens de vivre assurés; ils ne passaient point non plus dans le Nouveau-Monde afin d'y améliorer leur situation ou d'y accroître leurs richesses; ils s'arrachaient aux douceurs de la patrie pour obéir à un besoin purement intellectuel; en s'exposant aux misères inévitables de l'exil, ils voulaient faire triompher _une idée_.
 
 Les émigrants, ou, comme ils s'appelaient si bien eux-mêmes, les _pèlerins_ (pilgrims), appartenaient à cette secte d'Angleterre à laquelle l'austérité de ses principes avait fait donner le nom de puritaine. Le puritanisme n'était pas seulement une doctrine religieuse; il se confondait encore en plusieurs points avec les théories démocratiques et républicaines les plus absolues. De là lui étaient venus ses plus dangereux adversaires. Persécutés par le gouvernement de la mère-patrie, blessés dans la rigueur de leurs principes par la marche journalière de la société au sein de laquelle ils vivaient, les puritains cherchèrent une terre si barbare et si abandonnée du monde, qu'il fût encore permis d'y vivre à sa manière et d'y prier Dieu en liberté.
 
 Quelques citations feront mieux connaître l'esprit de ces pieux aventuriers que tout ce que nous pourrions ajouter nous-même.
 
-Nathaniel Morton, l'historien des premières années de la Nouvelle-Angleterre, entre ainsi en matière[25]: «J'ai toujours cru, dit-il, que c'était un devoir sacré pour nous, dont les pères ont reçu des gages si nombreux et si mémorables de la bonté divine dans l'établissement de cette colonie, d'en perpétuer par écrit le souvenir.
+Nathaniel Morton, l'historien des premières années de la
+Nouvelle-Angleterre, entre ainsi en matière[25]: «J'ai toujours cru, dit-il, que c'était un devoir sacré pour nous, dont les pères ont reçu des gages si nombreux et si mémorables de la bonté divine dans l'établissement de cette colonie, d'en perpétuer par écrit le souvenir.
 Ce que nous avons vu et ce qui nous a été raconté par nos pères, nous devons le faire connaître à nos enfants, afin que les générations à venir apprennent à louer le Seigneur; afin que la lignée d'Abraham son serviteur, et les fils de Jacob son élu, gardent toujours la mémoire des miraculeux ouvrages de Dieu (_Ps._ CV, 5, 6). Il faut qu'ils sachent comment le Seigneur a apporté sa vigne dans le désert; comment il l'a plantée et en a écarté les païens; comment il lui a préparé une place, en a enfoncé profondément les racines et l'a laissée ensuite s'étendre et couvrir au loin la terre (_Ps._ LXXX, 15, 13); et non seulement cela, mais encore comment il a guidé son peuple vers son saint tabernacle, et l'a établi sur la montagne de son héritage (_Exod._, XV, 13). Ces faits doivent être connus, afin que Dieu en retire l'honneur qui lui est dû, et que quelques rayons de sa gloire puissent tomber sur les noms vénérables des saints qui lui ont servi d'instruments.»
 
          [Note 25: _New-England's Memorial_, p. 14; Boston, 1826.
@@ -598,7 +604,8 @@ L'auteur continue et peint de cette manière le départ des premiers émigrants[
 «C'est ainsi, dit-il, qu'ils quittèrent cette ville (Delft-Haleft) qui avait été pour eux un lieu de repos; cependant ils étaient calmes; ils savaient qu'ils étaient pèlerins et étrangers ici-bas. Ils ne s'attachaient pas aux choses de la terre, mais levaient les yeux vers le ciel, leur chère patrie, où Dieu avait préparé pour eux sa cité sainte.
 Ils arrivèrent enfin au port où le vaisseau les attendait. Un grand nombre d'amis qui ne pouvaient partir avec eux, avaient du moins voulu les suivre jusque là. La nuit s'écoula sans sommeil; elle se passa en épanchements d'amitié, en pieux discours, en expressions pleines d'une véritable tendresse chrétienne. Le lendemain ils se rendirent à bord; leurs amis voulurent encore les y accompagner; ce fut alors qu'on ouït de profonds soupirs, qu'on vit des pleurs couler de tous les yeux, qu'on entendit de longs embrassements et d'ardentes prières dont les étrangers eux-mêmes se sentirent émus. Le signal du départ étant donné, ils tombèrent à genoux, et leur pasteur, levant au ciel des yeux pleins de larmes, les recommanda à la miséricorde du Seigneur. Ils prirent enfin congé les uns des autres, et prononcèrent cet adieu qui, pour beaucoup d'entre eux, devait être le dernier.»
 
-Les émigrants étaient au nombre de cent cinquante à peu près, tant hommes que femmes et enfants. Leur but était de fonder une colonie sur les rives de l'Hudson; mais, après avoir erré long-temps dans l'Océan, ils furent enfin forcés d'aborder les côtes arides de la Nouvelle-Angleterre, au lieu où s'élève aujourd'hui la ville de Plymouth. On montre encore le rocher où descendirent les pèlerins[27].
+Les émigrants étaient au nombre de cent cinquante à peu près, tant hommes que femmes et enfants. Leur but était de fonder une colonie sur les rives de l'Hudson; mais, après avoir erré long-temps dans l'Océan, ils furent enfin forcés d'aborder les côtes arides de la
+Nouvelle-Angleterre, au lieu où s'élève aujourd'hui la ville de Plymouth. On montre encore le rocher où descendirent les pèlerins[27].
 
          [Note 27: Ce rocher est devenu un objet de vénération aux
          États-Unis. J'en ai vu des fragments conservés avec soin dans
@@ -674,7 +681,8 @@ Dès 1628[33], une charte de cette nature fut accordée par Charles Ier à des �
          History of the colony of Massachusetts, by Hutchinson_, vol.
          1, p. 9.]
 
-Mais, en général, on n'octroya les chartes aux colonies de la Nouvelle-Angleterre que long-temps après que leur existence fut devenue un fait accompli. Plymouth, Providence, New-Haven, l'État de Connecticut et celui de Rhode-Island[34] furent fondés sans le concours et en quelque sorte à l'insu de la mère-patrie. Les nouveaux habitants, sans nier la suprématie de la métropole, n'allèrent pas puiser dans son sein la source des pouvoirs; ils se constituèrent eux-mêmes, et ce ne fut que trente ou quarante ans après, sous Charles II, qu'une charte royale vint légaliser leur existence.
+Mais, en général, on n'octroya les chartes aux colonies de la
+Nouvelle-Angleterre que long-temps après que leur existence fut devenue un fait accompli. Plymouth, Providence, New-Haven, l'État de Connecticut et celui de Rhode-Island[34] furent fondés sans le concours et en quelque sorte à l'insu de la mère-patrie. Les nouveaux habitants, sans nier la suprématie de la métropole, n'allèrent pas puiser dans son sein la source des pouvoirs; ils se constituèrent eux-mêmes, et ce ne fut que trente ou quarante ans après, sous Charles II, qu'une charte royale vint légaliser leur existence.
 
          [Note 34: Voyez _id._, p. 42-47.]
 
@@ -768,7 +776,8 @@ De pareils écarts font sans doute honte à l'esprit humain; ils attestent l'inf
 
 À côté de cette législation pénale si fortement empreinte de l'étroit esprit de secte et de toutes les passions religieuses que la persécution avait exaltées et qui fermentaient encore au fond des âmes, se trouve placé, et en quelque sorte enchaîné avec elles, un corps de lois politiques qui, tracé il y a deux cents ans, semble encore devancer de très loin l'esprit de liberté de notre âge.
 
-Les principes généraux sur lesquels reposent les constitutions modernes, ces principes, que la plupart des Européens du XVIIe siècle comprenaient à peine, et qui triomphaient alors incomplétement dans la Grande-Bretagne, sont tous reconnus et fixés par les lois de la Nouvelle-Angleterre: l'intervention du peuple dans les affaires publiques, le vote libre de l'impôt, la responsabilité des agents du pouvoir, la liberté individuelle et le jugement par jury, y sont établis sans discussion et en fait.
+Les principes généraux sur lesquels reposent les constitutions modernes, ces principes, que la plupart des Européens du XVIIe siècle comprenaient à peine, et qui triomphaient alors incomplétement dans la
+Grande-Bretagne, sont tous reconnus et fixés par les lois de la Nouvelle-Angleterre: l'intervention du peuple dans les affaires publiques, le vote libre de l'impôt, la responsabilité des agents du pouvoir, la liberté individuelle et le jugement par jury, y sont établis sans discussion et en fait.
 
 Ces principes générateurs y reçoivent une application et des développements qu'aucune nation de l'Europe n'a encore osé leur donner.
 
@@ -1065,7 +1074,8 @@ Il est impossible de comprendre que l'égalité ne finisse pas par pénétrer da
 
 Or, je ne sais que deux manières de faire régner l'égalité dans le monde politique: il faut donner des droits à chaque citoyen, ou n'en donner à personne.
 
-Pour les peuples qui sont parvenus au même état social que les Anglo-Américains, il est donc très difficile d'apercevoir un terme moyen entre la souveraineté de tous et le pouvoir absolu d'un seul.
+Pour les peuples qui sont parvenus au même état social que les
+Anglo-Américains, il est donc très difficile d'apercevoir un terme moyen entre la souveraineté de tous et le pouvoir absolu d'un seul.
 
 Il ne faut point se dissimuler que l'état social que je viens de décrire ne se prête presque aussi facilement à l'une et à l'autre de ces deux conséquences.
 
@@ -1175,7 +1185,8 @@ J'ai choisi l'un des États de la Nouvelle-Angleterre.
 
 La commune et le comté ne sont pas organisés de la même manière dans toutes les parties de l'Union; il est facile de reconnaître, cependant, que dans toute l'Union les mêmes principes, à peu près, ont présidé à la formation de l'un et de l'autre.
 
-Or, il m'a paru que ces principes avaient reçu dans la Nouvelle-Angleterre des développements plus considérables, et atteint des conséquences plus éloignées que partout ailleurs. Ils s'y montrent donc pour ainsi dire plus en relief, et se livrent ainsi plus aisément à l'observation de l'étranger.
+Or, il m'a paru que ces principes avaient reçu dans la
+Nouvelle-Angleterre des développements plus considérables, et atteint des conséquences plus éloignées que partout ailleurs. Ils s'y montrent donc pour ainsi dire plus en relief, et se livrent ainsi plus aisément à l'observation de l'étranger.
 
 Les institutions communales de la Nouvelle-Angleterre forment un ensemble complet et régulier; elles sont anciennes; elles sont fortes par les lois, plus fortes encore par les moeurs; elles exercent une influence prodigieuse sur la société entière.
 
@@ -1291,13 +1302,15 @@ Cette doctrine est universellement admise aux États-Unis. J'examinerai autre pa
 
 La commune, prise en masse et par rapport au gouvernement central, n'est qu'un individu comme un autre, auquel s'applique la théorie que je viens d'indiquer.
 
-La liberté communale découle donc, aux États-Unis, du dogme même de la souveraineté du peuple; toutes les républiques américaines ont plus ou moins reconnu cette indépendance; mais chez les peuples de la Nouvelle-Angleterre, les circonstances en ont particulièrement favorisé le développement.
+La liberté communale découle donc, aux États-Unis, du dogme même de la souveraineté du peuple; toutes les républiques américaines ont plus ou moins reconnu cette indépendance; mais chez les peuples de la
+Nouvelle-Angleterre, les circonstances en ont particulièrement favorisé le développement.
 
 Dans cette partie de l'Union, la vie politique a pris naissance au sein même des communes; on pourrait presque dire qu'à son origine chacune d'elles était une nation indépendante. Lorsqu'ensuite les rois d'Angleterre réclamèrent leur part de la souveraineté, ils se bornèrent à prendre la puissance centrale. Ils laissèrent la commune dans l'état où ils la trouvèrent; maintenant les communes de la Nouvelle-Angleterre sont sujettes; mais dans le principe elles ne l'étaient point ou l'étaient à peine. Elles n'ont donc pas reçu leurs pouvoirs; ce sont elles au contraire qui semblent s'être dessaisies, en faveur de l'État, d'une portion de leur indépendance: distinction importante, et qui doit rester présente à l'esprit du lecteur.
 
 Les communes ne sont en général soumises à l'État que quand il s'agit d'un intérêt que j'appellerai _social_, c'est-à-dire qu'elles partagent avec d'autres.
 
-Pour tout ce qui n'a rapport qu'à elles seules, les communes sont restées des corps indépendants; et parmi les habitants de la Nouvelle-Angleterre, il ne s'en rencontre aucun, je pense, qui reconnaisse au gouvernement de l'État le droit d'intervenir dans la direction des intérêts purement communaux.
+Pour tout ce qui n'a rapport qu'à elles seules, les communes sont restées des corps indépendants; et parmi les habitants de la
+Nouvelle-Angleterre, il ne s'en rencontre aucun, je pense, qui reconnaisse au gouvernement de l'État le droit d'intervenir dans la direction des intérêts purement communaux.
 
 On voit donc les communes de la Nouvelle-Angleterre vendre et acheter, attaquer et se défendre devant les tribunaux, charger leur budget ou le dégrever, sans qu'aucune autorité administrative quelconque songe à s'y opposer[73].
 
@@ -1337,7 +1350,8 @@ Il faut bien se persuader que les affections des hommes ne se portent en génér
 
 Il arrive souvent, en Europe, que les gouvernants eux-mêmes regrettent l'absence de l'esprit communal; car tout le monde convient que l'esprit communal est un grand élément d'ordre et de tranquillité publique; mais ils ne savent comment le produire. En rendant la commune forte et indépendante, ils craignent de partager la puissance sociale et d'exposer l'État à l'anarchie. Or, ôtez la force et l'indépendance de la commune, vous n'y trouverez jamais que des administrés et point de citoyens.
 
-Remarquez d'ailleurs un fait important: la commune de la Nouvelle-Angleterre est ainsi constituée qu'elle peut servir de foyer à de vives affections, et en même temps il ne se trouve rien à côté d'elle qui attire fortement les passions ambitieuses du coeur humain.
+Remarquez d'ailleurs un fait important: la commune de la
+Nouvelle-Angleterre est ainsi constituée qu'elle peut servir de foyer à de vives affections, et en même temps il ne se trouve rien à côté d'elle qui attire fortement les passions ambitieuses du coeur humain.
 
 Les fonctionnaires du comté ne sont point élus et leur autorité est restreinte. L'État lui-même n'a qu'une importance secondaire; son existence est obscure et tranquille. Il y a peu d'hommes qui, pour obtenir le droit de l'administrer, consentent à s'éloigner du centre de leurs intérêts et à troubler leur existence.
 
@@ -1352,7 +1366,8 @@ De cette manière, la vie communale se fait en quelque sorte sentir à chaque in
 Les Américains s'attachent à la cité par une raison analogue à celle qui fait aimer leur pays aux habitants des montagnes. Chez eux la patrie a des traits marqués et caractéristiques; elle a plus de physionomie qu'ailleurs.
 
 Les communes de la Nouvelle-Angleterre ont en général une existence heureuse. Leur gouvernement est de leur goût aussi bien que de leur choix. Au sein de la paix profonde et de la prospérité matérielle qui règnent en Amérique, les organes de la vie municipale sont peu nombreux.
-La direction des intérêts communaux est aisée. De plus, il y a long-temps que l'éducation politique du peuple est faite, ou plutôt il est arrivé tout instruit sur le sol qu'il occupe. Dans la Nouvelle-Angleterre, la division des rangs n'existe pas même en souvenir; il n'y a donc point de portion de la commune qui soit tentée d'opprimer l'autre, et les injustices, qui ne frappent que des individus isolés, se perdent dans le contentement général. Le gouvernement présentât-il des défauts, et certes il est facile d'en signaler, ils ne frappent point les regards, parce que le gouvernement émane réellement des gouvernés, et qu'il lui suffit de marcher tant bien que mal, pour qu'une sorte d'orgueil paternel le protège. Ils n'ont rien d'ailleurs à quoi le comparer. L'Angleterre a jadis régné sur l'ensemble des colonies, mais le peuple a toujours dirigé les affaires communales. La souveraineté du peuple dans la commune est donc non seulement un état ancien, mais un état primitif.
+La direction des intérêts communaux est aisée. De plus, il y a long-temps que l'éducation politique du peuple est faite, ou plutôt il est arrivé tout instruit sur le sol qu'il occupe. Dans la
+Nouvelle-Angleterre, la division des rangs n'existe pas même en souvenir; il n'y a donc point de portion de la commune qui soit tentée d'opprimer l'autre, et les injustices, qui ne frappent que des individus isolés, se perdent dans le contentement général. Le gouvernement présentât-il des défauts, et certes il est facile d'en signaler, ils ne frappent point les regards, parce que le gouvernement émane réellement des gouvernés, et qu'il lui suffit de marcher tant bien que mal, pour qu'une sorte d'orgueil paternel le protège. Ils n'ont rien d'ailleurs à quoi le comparer. L'Angleterre a jadis régné sur l'ensemble des colonies, mais le peuple a toujours dirigé les affaires communales. La souveraineté du peuple dans la commune est donc non seulement un état ancien, mais un état primitif.
 
 L'habitant de la Nouvelle-Angleterre s'attache à sa commune, parce qu'elle est forte et indépendante; il s'y intéresse, parce qu'il concourt à la diriger; il l'aime, parce qu'il n'a pas à s'y plaindre de son sort: il place en elle son ambition et son avenir; il se mêle à chacun des incidents de la vie communale: dans cette sphère restreinte qui est à sa portée, il s'essaie à gouverner la société; il s'habitue aux formes sans lesquelles la liberté ne procède que par révolutions, se pénètre de leur esprit, prend goût à l'ordre, comprend l'harmonie des pouvoirs, et rassemble enfin des idées claires et pratiques sur la nature de ses devoirs ainsi que sur l'étendue de ses droits.
 
@@ -1770,7 +1785,8 @@ Il y a des communes et une vie communale dans chaque État; mais dans aucun des 
 
 On commence à apercevoir ces différences dans l'État de New-York; elles sont déjà très sensibles dans la Pensylvanie; mais elles deviennent moins frappantes lorsqu'on s'avance vers le nord-ouest. La plupart des émigrants qui vont fonder les États du nord-ouest sortent de la Nouvelle-Angleterre, et ils transportent les habitudes administratives de la mère-patrie dans leur patrie adoptive. La commune de l'Ohio a beaucoup d'analogie avec la commune du Massachusetts.
 
-Nous avons vu qu'au Massachusetts le principe de l'administration publique se trouve dans la commune. La commune est le foyer dans lequel viennent se réunir les intérêts et les affections des hommes. Mais il cesse d'en être ainsi à mesure que l'on descend vers des États où les lumières ne sont pas si universellement répandues, et où par conséquent la commune offre moins de garanties de sagesse et moins d'éléments d'administration. À mesure donc que l'on s'éloigne de la Nouvelle-Angleterre, la vie communale passe en quelque sorte au comté.
+Nous avons vu qu'au Massachusetts le principe de l'administration publique se trouve dans la commune. La commune est le foyer dans lequel viennent se réunir les intérêts et les affections des hommes. Mais il cesse d'en être ainsi à mesure que l'on descend vers des États où les lumières ne sont pas si universellement répandues, et où par conséquent la commune offre moins de garanties de sagesse et moins d'éléments d'administration. À mesure donc que l'on s'éloigne de la
+Nouvelle-Angleterre, la vie communale passe en quelque sorte au comté.
 Le comté devient le grand centre administratif, et forme le pouvoir intermédiaire entre le gouvernement et les simples citoyens.
 
 J'ai dit qu'au Massachusetts les affaires du comté sont dirigées par la cour des sessions. La cour des sessions se compose d'un certain nombre de magistrats nommés par le gouverneur et son conseil. Le comté n'a point de représentation, et son budget est voté par la législature nationale.
@@ -2424,7 +2440,8 @@ Il est tout à la fois moins redoutable et moins efficace.
 
 Aussi les législateurs des États-Unis ne l'ont-ils pas considéré comme un remède extrême aux grands maux de la société, mais comme un moyen habituel de gouvernement.
 
-Sous ce point de vue, il exerce peut-être plus d'influence réelle sur le corps social en Amérique qu'en Europe. Il ne faut pas en effet se laisser prendre à l'apparente douceur de la législation américaine, dans ce qui a rapport aux jugements politiques. On doit remarquer, en premier lieu, qu'aux États-Unis le tribunal qui prononce ces jugements est composé des mêmes éléments et soumis aux mêmes influences que le corps chargé d'accuser, ce qui donne une impulsion presque irrésistible aux passions vindicatives des partis. Si les juges politiques, aux États-Unis, ne peuvent prononcer des peines aussi sévères que les juges politiques d'Europe, il y a donc moins de chances d'être acquitté par eux. La condamnation est moins redoutable et plus certaine.
+Sous ce point de vue, il exerce peut-être plus d'influence réelle sur le corps social en Amérique qu'en Europe. Il ne faut pas en effet se laisser prendre à l'apparente douceur de la législation américaine, dans ce qui a rapport aux jugements politiques. On doit remarquer, en premier lieu, qu'aux États-Unis le tribunal qui prononce ces jugements est composé des mêmes éléments et soumis aux mêmes influences que le corps chargé d'accuser, ce qui donne une impulsion presque irrésistible aux passions vindicatives des partis. Si les juges politiques, aux
+États-Unis, ne peuvent prononcer des peines aussi sévères que les juges politiques d'Europe, il y a donc moins de chances d'être acquitté par eux. La condamnation est moins redoutable et plus certaine.
 
 Les Européens, en établissant les tribunaux politiques, ont eu pour principal objet de _punir_ les coupables; les Américains, de leur _enlever le pouvoir_. Le jugement politique, aux États-Unis, est en quelque façon une mesure préventive. On ne doit donc pas y enchaîner le juge dans des définitions criminelles bien exactes.
 
@@ -2657,7 +2674,8 @@ Les autres voulaient réunir tous les habitants des anciennes colonies dans un s
 
 Ainsi, s'agissait-il d'organiser une ligue et non un gouvernement national, c'était à la majorité des États à faire la loi, et non point à la majorité des habitants de l'Union. Car chaque État, grand ou petit, conservait alors son caractère de puissance indépendante, et entrait dans l'Union sur le pied d'une égalité parfaite.
 
-Du moment, au contraire, où l'on considérait les habitants des États-Unis comme formant un seul et même peuple, il était naturel que la majorité seule des citoyens de l'Union fît la loi.
+Du moment, au contraire, où l'on considérait les habitants des
+États-Unis comme formant un seul et même peuple, il était naturel que la majorité seule des citoyens de l'Union fît la loi.
 
 On comprend que les petits États ne pouvaient consentir à l'application de cette doctrine sans abdiquer complétement leur existence, dans ce qui regardait la souveraineté fédérale; car de puissance corégulatrice, ils devenaient fraction insignifiante d'un grand peuple. Le premier système leur eût accordé une puissance déraisonnable; le second les annulait.
 
@@ -3356,7 +3374,8 @@ Les cours fédérales, dit-elle, devront juger tous les procès qui prendront _n
 
 Deux exemples feront parfaitement comprendre la pensée du législateur.
 
-La constitution interdit aux États le droit de faire des lois sur la circulation de l'argent; malgré cette prohibition, un État fait une loi semblable. Les parties intéressées refusent d'obéir, attendu qu'elle est contraire à la constitution. C'est devant un tribunal fédéral qu'il faut aller, parce que le moyen d'attaque est pris dans les lois des États-Unis.
+La constitution interdit aux États le droit de faire des lois sur la circulation de l'argent; malgré cette prohibition, un État fait une loi semblable. Les parties intéressées refusent d'obéir, attendu qu'elle est contraire à la constitution. C'est devant un tribunal fédéral qu'il faut aller, parce que le moyen d'attaque est pris dans les lois des
+États-Unis.
 
 Le congrès établit un droit d'importation. Des difficultés s'élèvent sur la perception de ce droit. C'est encore devant les tribunaux fédéraux qu'il faut se présenter, parce que la cause du procès est dans l'interprétation d'une loi des États-Unis.
 
@@ -3917,7 +3936,8 @@ Un seul exemple permettra au lecteur d'en juger.
 
 La constitution donne au congrès le droit d'appeler la milice des différents États au service actif, lorsqu'il s'agit d'étouffer une insurrection ou de repousser une invasion; un autre article dit que dans ce cas le président des États-Unis est le commandant en chef de la milice.
 
-Lors de la guerre de 1812, le président donna l'ordre aux milices du Nord de se porter vers les frontières; le Connecticut et le Massachusetts, dont la guerre lésait les intérêts, refusèrent d'envoyer leur contingent.
+Lors de la guerre de 1812, le président donna l'ordre aux milices du Nord de se porter vers les frontières; le Connecticut et le
+Massachusetts, dont la guerre lésait les intérêts, refusèrent d'envoyer leur contingent.
 
 La constitution, dirent-ils, autorise le gouvernement fédéral à se servir des milices en cas d'_insurrection_ et d'_invasion_; or il n'y a, quant à présent, ni insurrection ni invasion. Ils ajoutèrent que la même constitution qui donnait à l'Union le droit d'appeler les milices en service actif, laissait aux États le droit de nommer les officiers; il s'ensuivait, selon eux, que, même à la guerre, aucun officier de l'Union n'avait le droit de commander les milices, excepté le président en personne. Or, il s'agissait de servir dans une armée commandée par un autre que lui.
 
@@ -4130,10 +4150,12 @@ De l'extrémité sud des États-Unis, je passe immédiatement à l'extrémité n
 
 Je dois indiquer d'abord une compilation fort curieuse intitulée _Collection of the Massachusetts historical society_, imprimé pour la première fois à Boston en 1792, réimprimée en 1806. Cet ouvrage n'existe pas à la Bibliothèque Royale, ni, je crois, dans aucune autre.
 
-Cette collection (qui se continue) renferme une foule de documents très précieux relativement à l'histoire des différents États de la Nouvelle-Angleterre. On y trouve des correspondances inédites et des pièces authentiques qui étaient enfouies dans les archives provinciales.
+Cette collection (qui se continue) renferme une foule de documents très précieux relativement à l'histoire des différents États de la
+Nouvelle-Angleterre. On y trouve des correspondances inédites et des pièces authentiques qui étaient enfouies dans les archives provinciales.
 L'ouvrage tout entier de Gookin relatif aux Indiens y a été inséré.
 
-J'ai indiqué plusieurs fois dans le cours du chapitre auquel se rapporte cette note, l'ouvrage de Nathaniel Morton intitulé _New England's Memorial_. Ce que j'en ai dit suffit pour prouver qu'il mérite d'attirer l'attention de ceux qui voudraient connaître l'histoire de la Nouvelle-Angleterre. Le livre de Nathaniel Morton forme un vol. in-8º, réimprimé à Boston en 1826. Il n'existe pas à la Bibliothèque Royale.
+J'ai indiqué plusieurs fois dans le cours du chapitre auquel se rapporte cette note, l'ouvrage de Nathaniel Morton intitulé _New England's Memorial_. Ce que j'en ai dit suffit pour prouver qu'il mérite d'attirer l'attention de ceux qui voudraient connaître l'histoire de la
+Nouvelle-Angleterre. Le livre de Nathaniel Morton forme un vol. in-8º, réimprimé à Boston en 1826. Il n'existe pas à la Bibliothèque Royale.
 
 Le document le plus estimé et le plus important que l'on possède sur l'histoire de la Nouvelle-Angleterre est l'ouvrage de R. Cotton Mather intitulé _Magnalia Christi Americana, or the ecclesiastical history of New-England_, 1620-1698, 2 vol. in-8º, réimprimés à Hartford en 1820. Je ne crois pas qu'on le trouve à la Bibliothèque Royale.
 
@@ -4197,7 +4219,8 @@ On voit que l'action visible du démon dans les affaires de ce monde lui semble 
 
 Dans un grand nombre d'endroits de ce même livre se révèle l'esprit de liberté civile et d'indépendance politique qui caractérisait les contemporains de l'auteur. Leurs principes en matière de gouvernement se montrent à chaque pas. C'est ainsi, par exemple, qu'on voit les habitants du Massachusetts, dès l'année 1630, dix ans après la fondation de Plymouth, consacrer 400 livres sterling à l'établissement de l'Université de Cambridge.
 
-Si je passe des documents généraux relatifs à l'histoire de la Nouvelle-Angleterre à ceux qui se rapportent aux divers États compris dans ses limites, j'aurai d'abord à indiquer l'ouvrage intitulé: _The History of the colony of Massachusetts, by Hutchinson, lieutenant-governor of the Massachusetts province_, 2 vol. in-8º. Il se trouve à la Bibliothèque Royale un exemplaire de ce livre: c'est une seconde édition imprimée à Londres en 1765.
+Si je passe des documents généraux relatifs à l'histoire de la
+Nouvelle-Angleterre à ceux qui se rapportent aux divers États compris dans ses limites, j'aurai d'abord à indiquer l'ouvrage intitulé: _The History of the colony of Massachusetts, by Hutchinson, lieutenant-governor of the Massachusetts province_, 2 vol. in-8º. Il se trouve à la Bibliothèque Royale un exemplaire de ce livre: c'est une seconde édition imprimée à Londres en 1765.
 
 L'histoire de Hutchinson, que j'ai plusieurs fois citée dans le chapitre auquel cette note se rapporte, commence à l'année 1628 et finit en 1750.
 Il règne dans tout l'ouvrage un grand air de véracité; le style en est simple et sans apprêt. Cette histoire est très détaillée.
@@ -4205,7 +4228,8 @@ Il règne dans tout l'ouvrage un grand air de véracité; le style en est simple
 Le meilleur document à consulter, quant au Connecticut, est l'histoire de Benjamin Trumbull, intitulée: _A complete History of Connecticut, civil and ecclesiastical_, 1630-1764, 2 vol. in-8º, imprimés en 1818 à New-Haven. Je ne crois pas que l'ouvrage de Trumbull se trouve à la Bibliothèque Royale.
 
 Cette histoire contient un exposé clair et froid de tous les événements survenus dans le Connecticut durant la période indiquée au titre.
-L'auteur a puisé aux meilleures sources, et ses récits conservent le cachet de la vérité. Tout ce qu'il dit des premiers temps du Connecticut est extrêmement curieux. Voyez notamment dans son ouvrage la Constitution de 1639, vol. 1, chap. VI, p. 100; et aussi les _Lois pénales du Connecticut_, vol. 1, chap. VII, p. 123.
+L'auteur a puisé aux meilleures sources, et ses récits conservent le cachet de la vérité. Tout ce qu'il dit des premiers temps du Connecticut est extrêmement curieux. Voyez notamment dans son ouvrage la
+Constitution de 1639, vol. 1, chap. VI, p. 100; et aussi les _Lois pénales du Connecticut_, vol. 1, chap. VII, p. 123.
 
 On estime avec raison l'ouvrage de Jérémie Belknap intitulé: _History of New-Hampshire_, 2 vol. in-8º, imprimés à Boston en 1792. Voyez particulièrement, dans l'ouvrage de Belknap, le chap. III du premier volume. Dans ce chapitre, l'auteur donne sur les principes politiques et religieux des puritains, sur les causes de leur émigration, et sur leurs lois, des détails extrêmement précieux. On y trouve cette citation curieuse d'un sermon prononcé en 1663: «Il faut que la Nouvelle-Angleterre se rappelle sans cesse qu'elle a été fondée dans un but de religion et non dans un but de commerce. On lit sur son front qu'elle a fait profession de pureté en matière de doctrine et de discipline. Que les commerçants et tous ceux qui sont occupés à placer denier sur denier se souviennent donc que c'est la religion et non le gain qui a été l'objet de la fondation de ces colonies. S'il est quelqu'un parmi nous qui, dans l'estimation qu'il fait du monde et de la religion, regarde le premier comme 13 et prend la seconde seulement pour 12, celui-là n'est pas animé des sentiments d'un véritable fils de la Nouvelle-Angleterre.» Les lecteurs rencontreront dans Belknap plus d'idées générales et plus de force de pensée que n'en présentent jusqu'à présent les autres historiens américains.
 
@@ -4231,7 +4255,8 @@ Aux États-Unis, les principales dispositions de la loi anglaise relative aux su
 «La première règle que nous suivons en matière de succession, dit M.
 Kent, est celle-ci: Lorsqu'un homme meurt intestat, son bien passe à ses héritiers en ligne directe; s'il n'y a qu'un héritier ou une héritière, il ou elle recueille seul toute la succession. S'il existe plusieurs héritiers du même degré, ils partagent également entre eux la succession, sans distinction de sexe.»
 
-Cette règle fut prescrite pour la première fois dans l'État de New-York par un statut du 23 février 1786 (voyez _Revised Statutes_, vol. 3; _Appendice_, p. 48); elle a été adoptée depuis dans les statuts révisés du même État. Elle prévaut maintenant dans toute l'étendue des États-Unis, avec cette seule exception que dans l'État de Vermont l'héritier mâle prend double portion.
+Cette règle fut prescrite pour la première fois dans l'État de New-York par un statut du 23 février 1786 (voyez _Revised Statutes_, vol. 3; _Appendice_, p. 48); elle a été adoptée depuis dans les statuts révisés du même État. Elle prévaut maintenant dans toute l'étendue des
+États-Unis, avec cette seule exception que dans l'État de Vermont l'héritier mâle prend double portion.
 
 _Kent's commentaries_, vol. 4, p. 370.
 
@@ -4347,7 +4372,8 @@ Dans la constitution de New-Hampshire (p. 105), la corruption, les manoeuvres co
 
 Dans le Vermont (chap. II, art. 24) la mauvaise administration;
 
-Dans la Caroline du Sud (art. 5), le Kentucky (art. 5), le Tennessee (art. 4), l'Ohio (art. I, § 23, 24), la Louisiane (art. 5), le Mississipi (art. 5), l'Alabama (art. 6), la Pensylvanie (art. 4), les délits commis dans les fonctions.
+Dans la Caroline du Sud (art. 5), le Kentucky (art. 5), le Tennessee (art. 4), l'Ohio (art. I, § 23, 24), la Louisiane (art. 5), le
+Mississipi (art. 5), l'Alabama (art. 6), la Pensylvanie (art. 4), les délits commis dans les fonctions.
 
 Dans les États d'Illinois, de Géorgie, du Maine et du Connecticut, on ne spécifie aucun crime.
 
@@ -5043,7 +5069,8 @@ législature est nécessaire pour l'application des revenus et la disposition de
 10. Le produit de la vente ou cession de toutes les terres appartenant à
 l'État, excepté de celles réservées ou appropriées à un usage public, ou cédées aux États-Unis, et le fonds appelé des écoles communales, formeront et resteront, un fonds perpétuel, dont l'intérêt sera inviolablement appliqué à l'entretien des écoles communales de l'État.
 
-Un droit de barrières sera perçu sur toutes les parties navigables du canal, entre les grands lacs de l'Ouest et du Nord et l'océan Atlantique, qui sont établies ou qu'on établira par la suite. Ces droits ne seront pas inférieurs à ceux agréés par les commissaires des canaux, et spécifiés dans leur rapport à la législature du 12 mars 1831.
+Un droit de barrières sera perçu sur toutes les parties navigables du canal, entre les grands lacs de l'Ouest et du Nord et l'océan
+Atlantique, qui sont établies ou qu'on établira par la suite. Ces droits ne seront pas inférieurs à ceux agréés par les commissaires des canaux, et spécifiés dans leur rapport à la législature du 12 mars 1831.
 
 Ce droit, ainsi que celui sur toutes les salines, établi par la loi du 15 avril 1817, et les droits sur les ventes à l'enchère (excepté une somme de 33,500 dollars dont il est disposé par cette même loi), et enfin le montant du revenu établi par décision de la législature du 13 mars 1820 (au lieu de la taxe sur les passagers des bâtiments à vapeur), sont et resteront inviolablement appliqués à l'achèvement des communications par eau, au paiement de l'intérêt et au remboursement du capital des sommes empruntées déjà, ou qu'on emprunterait par la suite, pour terminer ces travaux.
 
@@ -5223,7 +5250,8 @@ FIN DE LA TABLE DU PREMIER VOLUME.
 
 Page iii: "nous" a été supprimé de la phrase "Si nous nous sauvons nous-mêmes, nous sauvons en même temps (nous) les peuples qui nous environnent."
 
-Page 8; "et qu'on voit encore aujourd'hui s'avancer au milieu des ruines qu'elles a faites." a été corrigée et est maintenant "et qu'on voit encore aujourd'hui s'avancer au milieu des ruines qu'elle a faites."
+Page 8; "et qu'on voit encore aujourd'hui s'avancer au milieu des ruines qu'elles a faites." a été corrigée et est maintenant
+"et qu'on voit encore aujourd'hui s'avancer au milieu des ruines qu'elle a faites."
 
 Page 27: La carte mentionnée dans la note 3 n'est pas présente dans ce fichier, elle sera ajoutée dès que possible.
 

@@ -17,7 +17,8 @@ src_sha256: "85d191f62907869534854b024bfc478bc9c733aaa8c162abb2fe19650e03ad10"
 
 Le dh ua" αὐ.“ PES Ee. A συ ἡ 4 y 2 Eo e Ξ ἀξ. em.
 
-R ED ow ' P BE d e -
+R ED ow '
+P BE d e -
 
 -
 v
@@ -39,7 +40,8 @@ DR, PHIL.
 
 ^  DOLUMEN I
 
-.LIPSIAE N AEDIBUS B. G. TEUBNERI.
+.LIPSIAE
+N AEDIBUS B. G. TEUBNERI.
 
  MDCCCLXXX.
 
@@ -65,7 +67,11 @@ e
 
 PRAEFATIO.
 
-Opus magnum et diffieile, sed necessarium et ab omnibus, qui hane partem litterarum adtigerunt, jam diu desideratum, ad quod dissertatione mea, quae inscribitur Quaestiones Archimedeae (Hauniae MDCCCLXXIX), uiam, quantum potui, muniui, ut opera Archimedis tandem aliquando e legibus artis criticae ederentur et ita, ut philologis quoque non res modo, sed etiam uerba ipsa et quasi manum Archimedis requirentibus satisfieret, id iam ipse efficere conabor. nam quod primum omnium faciendum erat, ut codex Florentinus praestantissimus denuo diligenter conferretur, id mihi Florentiae facere licuit mense Octobri anni MDCCCLXXIX, quo profectus eram pecunia Instituti Carlsbergici adiutus. quam ob liberalitatem iis uiris, qui huie institute praesunt, gratias hoc loco ago quam maximas, in primis 1. N. Maduigio, uiro doctissimo et clarissimo, praeceptori meo, qui ceteris suis beneficiis hoc quoque adiunxit.
+Opus magnum et diffieile, sed necessarium et ab omnibus, qui hane partem litterarum adtigerunt, jam diu desideratum, ad quod dissertatione mea, quae inscribitur Quaestiones Archimedeae (Hauniae
+MDCCCLXXIX), uiam, quantum potui, muniui, ut opera
+Archimedis tandem aliquando e legibus artis criticae ederentur et ita, ut philologis quoque non res modo, sed etiam uerba ipsa et quasi manum Archimedis requirentibus satisfieret, id iam ipse efficere conabor. nam quod primum omnium faciendum erat, ut codex
+Florentinus praestantissimus denuo diligenter conferretur, id mihi Florentiae facere licuit mense Octobri anni
+MDCCCLXXIX, quo profectus eram pecunia Instituti Carlsbergici adiutus. quam ob liberalitatem iis uiris, qui huie institute praesunt, gratias hoc loco ago quam maximas, in primis 1. N. Maduigio, uiro doctissimo et clarissimo, praeceptori meo, qui ceteris suis beneficiis hoc quoque adiunxit.
 
 eodem itinere etiam codicem Uenetum inspexi et in Arenario totum contuli.
 
@@ -79,11 +85,16 @@ VI PRAEFATIO.
 
 uberius disputabo. hoc loco pauca tantum dicenda sunt de ea ratione, quam in hac editione comparanda secutus sum.
 
-in uniuersum editionem  Pappi, quam  parauit Fr. Hultsch, uir doctissimus, tamquam exemplar omnium consensu comprobatum mihi imitandam proposui. itaque non modo notas criticas Graecis uerbis subiunxi, sed etiam interpretationem Latinam addidi, ad quam notae res mathematicas plerumque explicantes adcedunt.
+in uniuersum editionem  Pappi, quam  parauit
+Fr. Hultsch, uir doctissimus, tamquam exemplar omnium consensu comprobatum mihi imitandam proposui. itaque non modo notas criticas Graecis uerbis subiunxi, sed etiam interpretationem Latinam addidi, ad quam notae res mathematicas plerumque explicantes adcedunt.
 
-Primum igitur quod ad adparatum, quem uocant, criticum adtinet, eum ita comparaui, ut id maxime adpareret, quid quoque loco praeberet codex Florentinus, et sicubi emendanda erat scriptura eius, quis emendationis auctor esset. quare ubicunque a codice Florentino discessi, in notis eius scripturam primo loco posui, deinde adiunxi emendatae scripturae auctorem, ita ut, ubi nihil ultra additum est, omnes auctores tempore medios, ubi nonnullorum scriptura discrepans enotata est, ceteros certe cum codice Florentino consentire intellegendum sit. qua in re hoc tamen tenendum est, errores apertos codicum Parisiensium prorsus omissos esse. ubi sola scriptura codicis Florentini indieatur, errores eius iam in ceteris codicibus correcti sunt, si collationibus Torellianis fides habenda est; sed non dubito, quin in multis eius modi locis scriptura codicum Parisinorum parum diligenter enotata sit (Quaest. Arch. p. 111 sq.). in locis grauioribus*) codices Parisinos inspexit Henricus Lebégue mea causa rogatus a Carolo Graux, uiro doctissimo mihique ami-
+Primum igitur quod ad adparatum, quem uocant, criticum adtinet, eum ita comparaui, ut id maxime adpareret, quid quoque loco praeberet codex Florentinus, et sicubi emendanda erat scriptura eius, quis emendationis auctor esset. quare ubicunque a codice
+Florentino discessi, in notis eius scripturam primo loco posui, deinde adiunxi emendatae scripturae auctorem, ita ut, ubi nihil ultra additum est, omnes auctores tempore medios, ubi nonnullorum scriptura discrepans enotata est, ceteros certe cum codice Florentino consentire intellegendum sit. qua in re hoc tamen tenendum est, errores apertos codicum Parisiensium prorsus omissos esse. ubi sola scriptura codicis Florentini indieatur, errores eius iam in ceteris codicibus correcti sunt, si collationibus Torellianis fides habenda est; sed non dubito, quin in multis eius modi locis scriptura codicum Parisinorum parum diligenter enotata sit
+(Quaest. Arch. p. 111 sq.). in locis grauioribus*) codices
+Parisinos inspexit Henricus Lebégue mea causa rogatus a Carolo Graux, uiro doctissimo mihique ami-
 
-*) Scripturis eodd. Parisin., de quibus me certiorem fecit H. Lebégue, stellulam adfixi.
+*) Scripturis eodd. Parisin., de quibus me certiorem fecit
+H. Lebégue, stellulam adfixi.
 
 PRAEFATIO. VII
 
@@ -164,7 +175,8 @@ Nizze — A/s vorhandene Werke, übersetzt und erklirt. Stralsund 1824. 4.
 
 Censor Ienensis (Jen.) — Uir doctus ignotus, qui de editione Torellii censuram proposuit Jenaer Litteraturzeitung 1795 Nr. 112—13 p. 610—223.
 
-Wurm — Fr. Wurmiü censura editionis Gutenückeri Jahns Jahrbücher XIV p. 115— 85.
+Wurm — Fr. Wurmiü censura editionis Gutenückeri
+Jahns Jahrbücher XIV p. 115— 85.
 
 emendationes nonnullas ipse proposui Quaest. Arch.
 
@@ -180,7 +192,10 @@ In interpretatione Latina, quam totam de meo conscripsi, id maxime secutus sum, 
 
 PRAEFATIO. IX
 
-exposuerat, signis, quibus nostri mathematiei utuntur, exprimerem. quod ut fieret, interdum ab usu linguae Latinae longius discedere coactus sum, maxime in colloeatione uerborum, et parum Latine loqui, ne aut obscura esset interpretatio aut a Graecis uerbis nimis disereparet. in multorum uerberum interpretatione Hultschium secutus sum, uelut, eo praeeunte pro Graecorum διπλάσιος cebt. sequente genetiuo dixi: duplo maior quam, cett. (Hultsch: Pappus I p. 59 not. 1); sed ubi haec orationis forma minus apta erat, uelut pro Graeco διπλασίονα λόγον ἔχευν, scripsi: duplicem rationem habere quam, et similia (cfr. Liuius XXXIV, 19, 4: Columella I, 8, 8; Plinius ἢ. nat. XIX, 9;
+exposuerat, signis, quibus nostri mathematiei utuntur, exprimerem. quod ut fieret, interdum ab usu linguae
+Latinae longius discedere coactus sum, maxime in colloeatione uerborum, et parum Latine loqui, ne aut obscura esset interpretatio aut a Graecis uerbis nimis disereparet. in multorum uerberum interpretatione
+Hultschium secutus sum, uelut, eo praeeunte pro
+Graecorum διπλάσιος cebt. sequente genetiuo dixi: duplo maior quam, cett. (Hultsch: Pappus I p. 59 not. 1); sed ubi haec orationis forma minus apta erat, uelut pro Graeco διπλασίονα λόγον ἔχευν, scripsi: duplicem rationem habere quam, et similia (cfr. Liuius XXXIV, 19, 4: Columella I, 8, 8; Plinius ἢ. nat. XIX, 9;
 Quintil. II, 3, 3).!)
 
 In notis interpretationi adiunctis maxime id studui, ut supplerem, quae ab Archimede in demonstratione omissa erant, et locos obscuriores illustrarem. in libris de sphaera et cylindro et libello de dimensione circuli in notis indicaui, quaecunque de genuina scriptura Archimedis suspieari licet. hi enim libri non modo dialecto Dorica spoliati sunt, sed etiam plurimis locis reficti, cum transscriptor et adderet, quae ei necessaria uiderentur, et omitteret, quae abesse posse putaret, et omnino suae aetatis sermonem et rerum mathematicarum nomina, quae tum in usu erant, inferret. itaque cum intellegerem, in his libris manum Archimedis restitui non posse, satius duxi recensionem posteriorem sequi et tantum modo apertissimos scribendi errores corrigere. sed praeter quam quod,
@@ -190,11 +205,16 @@ In notis interpretationi adiunctis maxime id studui, ut supplerem, quae ab Archi
 *
 
 X PRAEFATIO.
-ut dixi, in notis indicaui genuinam Archimedis scripturam, ubicunque aut constabat aut probabili coniectura restitui poterat, etiam additamenta plurima in Graecis uerbis uncis [ ] inclusi, in interpretatione omisi; in interpretatione contra uncis [ ] inclusa sunt, quae ipse addidi ad Archimedis uerba et demonstrationis rationem illustranda. de additamentis illis cfr. quae scripsi Quaest. Àrch. p. 69— 18 et Neue Jahrbücher Suppl. XI p. 384—398. in iis locis, quos postea subditiuos esse intellexi, semper causam in notis breuiter indicaui; de ceteris satis esto semel hie illas duas disputationes citasse. unum locum tamen, in quo longiore disputatione opus est, hic uberius tractare libet.
+ut dixi, in notis indicaui genuinam Archimedis scripturam, ubicunque aut constabat aut probabili coniectura restitui poterat, etiam additamenta plurima in Graecis uerbis uncis [ ] inclusi, in interpretatione omisi; in interpretatione contra uncis [ ] inclusa sunt, quae ipse addidi ad Archimedis uerba et demonstrationis rationem illustranda. de additamentis illis cfr. quae scripsi
+Quaest. Àrch. p. 69— 18 et Neue Jahrbücher Suppl. XI p. 384—398. in iis locis, quos postea subditiuos esse intellexi, semper causam in notis breuiter indicaui; de ceteris satis esto semel hie illas duas disputationes citasse. unum locum tamen, in quo longiore disputatione opus est, hic uberius tractare libet.
 
-de sphaera et cylindro I, 41 (apud Torellium I, 47) p. 172, 8: x«l ὡς ἄρα τὸ πολύγωνον πρὸς τὸ πολύ- yovov, 0 M κύκλος πρὸς τὸν N χύκλον] sint spatia rectangula lateribus polygonorum (P, p) et lineis angulos iungentibus comprehensa 3, 8: quae aequalia sunt radiis (E,r) quadratis cireulorum M, N. et circulis N, M aequales sunt superficies figurarüm eireumscriptae et inscriptae (O, 0). iam Archimedes inde, quod est
+de sphaera et cylindro I, 41 (apud Torellium I, 47) p. 172, 8: x«l ὡς ἄρα τὸ πολύγωνον πρὸς τὸ πολύ- yovov, 0 M κύκλος πρὸς τὸν N χύκλον] sint spatia rectangula lateribus polygonorum (P, p) et lineis angulos iungentibus comprehensa 3, 8: quae aequalia sunt radiis (E,r) quadratis cireulorum M, N. et circulis
+N, M aequales sunt superficies figurarüm eireumscriptae et inscriptae (O, 0). iam Archimedes inde, quod est
 
-S:s— EK?: 4.45, concludi uult 0:0 — ΕΚ": 4.15. si genuina essent uerba illa, hoc sic efficeret: $:s — ΕΚ": 4.4", sed S:s— RH*:r-—M:N,et EK?:.444* — P:p; quare P:p-— M:N;sed M: N —O:oet P:p— ER? : 4; quare 0:0 — ΕΚ": 4.413. quod quam prauum sit, nemo non uidet; nam polygonorum prorsus peruerse mentio iniecta est, cum deberet sie concludi: $5.5 1:Dp—MINESBM
+S:s— EK?: 4.45, concludi uult 0:0 — ΕΚ": 4.15. si genuina essent uerba illa, hoc sic efficeret: $:s — ΕΚ": 4.4", sed
+S:s— RH*:r-—M:N,et EK?:.444* — P:p; quare
+P:p-— M:N;sed M: N —O:oet P:p— ER? : 4;
+quare 0:0 — ΕΚ": 4.413. quod quam prauum sit, nemo non uidet; nam polygonorum prorsus peruerse mentio iniecta est, cum deberet sie concludi: $5.5 1:Dp—MINESBM
 
 sed S:s- EK: 4.45, quare Θέ AME
 
@@ -202,9 +222,12 @@ PRAEFATIO. XI
 
 augent malum uerba sequentia lin. 13: τὸν δὲ αὐτόν, ὃν καὶ τὸ πολύγωνον (debebat esse τὰ πολύγωνα), quae praecedere debebant uerba: διπλασίονα λόγον ἤπερ ἡ EK πρὸς 4 4, cum hoc ex illo concludatur. adparet igitur,
 - hos duos locos subditiuos esse. sed repugnare uidetur
-Eutocius, qui haec habet: ἐπεὶ δέδεικται, ὅτι ἐστὶν ὡς τὸ πολύγωνον πρὸς τὸ πολύγωνον, οὕτως ὁ Μ κύκλος πρὸς τὸν N. sed puto, eum minus proprie loqui et ad ipsam rationem ab Archimede in priore parte propositionis demonstratam O : o — EK? : A4 A? respicere. nam cum 0:0 — M: N (ex hypothesi) et EK?:44? — P:yp (Eucl. VI, 20),
+Eutocius, qui haec habet: ἐπεὶ δέδεικται, ὅτι ἐστὶν ὡς τὸ πολύγωνον πρὸς τὸ πολύγωνον, οὕτως ὁ Μ κύκλος πρὸς τὸν N. sed puto, eum minus proprie loqui et ad ipsam rationem ab Archimede in priore parte propositionis demonstratam O : o — EK? : A4 A? respicere. nam cum 0:0 — M: N (ex hypothesi) et
+EK?:44? — P:yp (Eucl. VI, 20),
 
-hine ratio P: p — M: N tam facile sequitur, ut Eutocius recte dicere possit, hanc rationem simul cum 1lla demonstratam esse. eodem modo Archimedes dicit: ἐδείχϑη δὲ ὡς ἡ EK πρὸς A44, οὕτως ἡ ἐκ τοῦ κέντρου τοῦ Μ κύκλου πρὸς τὴν ἐκ τοῦ κέντρου τοῦ IN κύκλου (p. 174, 13), cum tamen hoc tantum demonstrauerit: 0:0 — EK?: 4 A4?, unde facile concluditur Rh:r-— ΕΚ: 44. subditiua esse uerba illa, hinc quoque adparet, quod Archimedes prop. 42 p. 176, 25 hanc ipsam rationem 0:0 — P: proponit his uerbis additis: ἑκάτερος γὰρ τῶν λόγων διπλάσιός ἐστι τοῦ, ὃν ἔχει ἡ τοῦ περιγεγραμμένου πλευρὰ πρὸς τὴν τοῦ ἐγγεγραμμένου πλευράν (h. e. ΕΚ: 424). haee uerba sine dubio in prop. 41 addidisset, si ibi quoque hac ratione uti uoluisset; et praeterea Eutocius ad prop. 42 uerba ἕχάτερος γὰρ κτλ. illustrat, cum tamen satis esset uerba ipsius Archimedis ex prop. 41 adferre. quare puto, uerba illa a transscriptore ad similitudinem propositionis 42 interposita esse. hoc
+hine ratio P: p — M: N tam facile sequitur, ut Eutocius recte dicere possit, hanc rationem simul cum 1lla demonstratam esse. eodem modo Archimedes dicit: ἐδείχϑη δὲ ὡς ἡ EK πρὸς A44, οὕτως ἡ ἐκ τοῦ κέντρου τοῦ Μ κύκλου πρὸς τὴν ἐκ τοῦ κέντρου τοῦ
+IN κύκλου (p. 174, 13), cum tamen hoc tantum demonstrauerit: 0:0 — EK?: 4 A4?, unde facile concluditur
+Rh:r-— ΕΚ: 44. subditiua esse uerba illa, hinc quoque adparet, quod Archimedes prop. 42 p. 176, 25 hanc ipsam rationem 0:0 — P: proponit his uerbis additis: ἑκάτερος γὰρ τῶν λόγων διπλάσιός ἐστι τοῦ, ὃν ἔχει ἡ τοῦ περιγεγραμμένου πλευρὰ πρὸς τὴν τοῦ ἐγγεγραμμένου πλευράν (h. e. ΕΚ: 424). haee uerba sine dubio in prop. 41 addidisset, si ibi quoque hac ratione uti uoluisset; et praeterea Eutocius ad prop. 42 uerba ἕχάτερος γὰρ κτλ. illustrat, cum tamen satis esset uerba ipsius Archimedis ex prop. 41 adferre. quare puto, uerba illa a transscriptore ad similitudinem propositionis 42 interposita esse. hoc
 
 XII PRAEFATIO.
 
@@ -212,7 +235,9 @@ ideo quoque pluribus uerbis exposui, ut uno saltem exemplo additamentum manifest
 
 in his igitur libris dialectum Doricam restituendam non esse putaul, in ceteris uero in uniuersum eam tenui rationem, quam proposul Quaest. Àrch. p. 18 sq., sed eam aspere exigendam esse non censui, ut potius cautior essem, quam ut in contrarium uitium inciderem.
 
-Quibus subsidüs in epigrammate et ns libris, qui Latine tantum exstant, usus sim, suis locis dieetur. nunc finem faciam, cum ante gratias egero Nicolao Anziani, uiro doctissimo, praefecto bibliothecae Laurentianae, cuius humanitatem egregiam Florentiae cognoui.
+Quibus subsidüs in epigrammate et ns libris, qui
+Latine tantum exstant, usus sim, suis locis dieetur. nunc finem faciam, cum ante gratias egero Nicolao
+Anziani, uiro doctissimo, praefecto bibliothecae Laurentianae, cuius humanitatem egregiam Florentiae cognoui.
 
 haec habui, quae dieerem de consilio meo in hae editione paranda. utinam ne uires meae tanto oneri nimis impares sint!
 
@@ -275,7 +300,9 @@ e AAA
 
 δὲ τούτοις, ὅτι πᾶς κύλινδρος τὴν βάσιν ἔχων ἴσην τῷ μεγίστῳ κύκλῳ τῶν ἐν τῇ σφαίρᾳ, ὕψος δὲ ἴσον τῇ διαμέτρῳ τὴς σφαίρας αὐτός τε ἡμιόλιός ἐστιν τῆς σφαίρας, καὶ ἡ ἐπιφάνεια αὐτοῦ τῆς ἐπιφανείας τῆς σφαίρας. ταῦτα δὲ τὰ συμπτώματα αὐτῇ τῇ φύ- σει προυπῆρχεν περὶ τὰ εἰρημένα σχήματα, ἠγνοεῖτο δὲ ὑπὸ τῶν πρὸ ἡμῶν περὶ γεωμετρίαν ἀνεστραμ- μένων. νενοηκὼς δέ, ὅτι τούτων τῶν σχημάτων ἐστὶν οἰκεῖα, οὐκ ὀχνήσαιμι ἂν ἀντιπαραβαλεῖν αὐτὰ πρός τε τὰ τότε τεϑεωρημένα καὶ πρὸς τὰ δόξαντα ἀποδειχϑῆναι ἀσφαλέστατα τῶν ὑπὸ Εὐδόξου περὶ τὰ στερεὰ ϑεωρηϑέντων' ὅτι πᾶσα πυραμὶς τρίτον ἐστὶ μέρος πρίσματος τοῦ βάσιν ἔχοντος τὴν αὐτὴν τῇ πυ- ραμίδι καὶ ὕψος ἴσον, καὶ ὅτι πᾶς κῶνος τρίτον μέρος ἐστὶ vot κυλίνδρου τοῦ βάσιν ἔχοντος τὴν αὐτὴν τῷ κώνῳ καὶ ὕψος ἴσον. καὶ γὰρ τούτων προυπαρχόντων φυσικῶς περὶ ταῦτα τὰ σχήματα, πολλῶν πρὸ Εὐδόξου γεγενημένων ἀξίων λόγου γεωμετρῶν συνέβαινεν ὑπὸ
 
-1, πᾶς) πάσης σφαίρας F, πάσης σφαίρας ὁ B; cuiusque sphaerae" Ür.; fortasse retinenda erat scriptura cod. B eb τῆς σφαίρας lin. 4 delenda. τὴν βάσιν] 1 F; ὁ βάσιν μέν B. ἔχων] Β; ἔχοντος v ἴσην) F; τὴν αὐτήν B; om.Cr. 2. ἴσον] B: ioco» F. 3. e] B; om. F. αὐτός τὲ —— B; vore ἡμιόλιον F. ἔστιν] F; ἐστι B. 5. δὲ τὰ : αὐτῇ] om. B; ,haec autem accidentia' Cr. τῇ] om. F. ταῦτα μὲν τῇ φύσει Barrowius. 6. ἠγνοεῖτο] ἠγνόειστο F; yvost B; οὐ μέντοι γέγονεν Riualtus;- uerum non fuerant superio-
+1, πᾶς) πάσης σφαίρας F, πάσης σφαίρας ὁ B; cuiusque sphaerae" Ür.; fortasse retinenda erat scriptura cod. B eb τῆς σφαίρας lin. 4 delenda. τὴν βάσιν] 1 F; ὁ βάσιν μέν B. ἔχων] Β; ἔχοντος v ἴσην) F; τὴν αὐτήν B; om.Cr. 2. ἴσον]
+B: ioco» F. 3. e] B; om. F. αὐτός τὲ —— B; vore ἡμιόλιον F. ἔστιν] F; ἐστι B. 5. δὲ τὰ : αὐτῇ] om. B; ,haec autem accidentia' Cr. τῇ] om. F. ταῦτα μὲν τῇ φύσει Barrowius. 6. ἠγνοεῖτο] ἠγνόειστο F; yvost
+B; οὐ μέντοι γέγονεν Riualtus;- uerum non fuerant superio-
 ribus cognita" Cr. 7. δὲ ὑπὸ τῶν] om. B, lacuna relicta; |
 ὑπὸ τῶν om. F lacuna relicta; suppleuit Riualtus; »qui ante.
 
@@ -284,13 +311,17 @@ cla FB; ἀνεσκεμμένων Riualtus. ἀνεσκεμμένων τεϑεω
 
 DE SPHAERA ET CYLINDRO I. D
 
-habentem circulo maximo sphaerae aequalem, altitudinem autem diametro sphaerae aequalem, et ipsum dimidia parte maiorem esse sphaera, et superficiem eius superficie sphaerae dimidia parte maiorem.') hae autem proprietates ipsa natura figuris, quas commemoraul, inde ab initio erant, ignorabantur autem ab iis, qui ante me geometriae studebant. sed cum intellexerim, eas harum figurarum proprias esse, non dubitauerim, eas eodem loco ponere, quo et ea, quae antea perspexi, et ea, quae putantur firmissimis documentis demonstrata esse eorum theorematum, quae Eudoxus de figuris solidis proposuit: quamuis pyramidem tertiam esse partem prismatis eandem basim habentis, quam pyramis, et altitudinem aequalem, et quemuis conum tertiam partem esse cylindri basim eandem habentis, quam conus, et altitudinem aequalem. nam cum hae quoque proprietates ipsa natura his figuris essent inde ab initio, accidit, ut ab ommni-
+habentem circulo maximo sphaerae aequalem, altitudinem autem diametro sphaerae aequalem, et ipsum dimidia parte maiorem esse sphaera, et superficiem eius superficie sphaerae dimidia parte maiorem.') hae autem proprietates ipsa natura figuris, quas commemoraul, inde ab initio erant, ignorabantur autem ab iis, qui ante me geometriae studebant. sed cum intellexerim, eas harum figurarum proprias esse, non dubitauerim, eas eodem loco ponere, quo et ea, quae antea perspexi, et ea, quae putantur firmissimis documentis demonstrata esse eorum theorematum, quae
+Eudoxus de figuris solidis proposuit: quamuis pyramidem tertiam esse partem prismatis eandem basim habentis, quam pyramis, et altitudinem aequalem, et quemuis conum tertiam partem esse cylindri basim eandem habentis, quam conus, et altitudinem aequalem. nam cum hae quoque proprietates ipsa natura his figuris essent inde ab initio, accidit, ut ab ommni-
 
-Tota epistula usque ad καλῶς p. 6, 6 in F manu posteriore, saeculi, ut uidetur, XV, scripta 'est. Riualtus cod. B secutus est, cum lacunas eius partim coniecturis partim interpretatione T. Cremonensis Graece uersa suppleret.  Torellius Riualti scripturam praebet receptis coniecturis Barrowii (Archimedis opera. Londini 1675. 4 p. 1—2); sed in initio ἀπ- WRAP σοι e cod. Ueneto recepit.
+Tota epistula usque ad καλῶς p. 6, 6 in F manu posteriore, saeculi, ut uidetur, XV, scripta 'est. Riualtus cod. B secutus est, cum lacunas eius partim coniecturis partim interpretatione T. Cremonensis Graece uersa suppleret.  Torellius
+Riualti scripturam praebet receptis coniecturis Barrowii (Archimedis opera. Londini 1675. 4 p. 1—2); sed in initio ἀπ-
+WRAP σοι e cod. Ueneto recepit.
 
 1) ἢ. e. I, 31 πόρισμα.
 
-lacuna relicta. τότε] τό F; τὲ B. ϑεωρημένα Β. καὶ πρός) καίπερ Riualtus; ὥσπερ " Barrowius, 11. ἀποδειχϑῆναι ἀσφαλέστατα) πολλὰ lacuna relicta F; zo4 lacuna relicta B. τῶν ὑπὸ Εὐδόξου) om. F lacuna relicta; Éov post lacunam B; τῶν ὑπὸ τοῦ Εὐδόξου Riualtus. 12. ϑεωρητέντων F; ϑεωρεϑέντων B; corr. Riualtus. 13. μέρος ἐστί B. zvo«- μέδει F. 15. βάσιν μέν Torellius. 16. τούτων] Β; που τῶν F; om. Torellius. 17. Inter πρό et Εὐδόξου lacunam habet B, sed mg. ἐν τοῖς ἐσχάτοις χωρίοις τούτοις οὐδὲν λείπει.
+lacuna relicta. τότε] τό F; τὲ B. ϑεωρημένα Β. καὶ πρός) καίπερ Riualtus; ὥσπερ " Barrowius, 11. ἀποδειχϑῆναι ἀσφαλέστατα) πολλὰ lacuna relicta F; zo4 lacuna relicta B. τῶν ὑπὸ Εὐδόξου) om. F lacuna relicta; Éov post lacunam
+B; τῶν ὑπὸ τοῦ Εὐδόξου Riualtus. 12. ϑεωρητέντων F; ϑεωρεϑέντων B; corr. Riualtus. 13. μέρος ἐστί B. zvo«- μέδει F. 15. βάσιν μέν Torellius. 16. τούτων] Β; που τῶν F; om. Torellius. 17. Inter πρό et Εὐδόξου lacunam habet B, sed mg. ἐν τοῖς ἐσχάτοις χωρίοις τούτοις οὐδὲν λείπει.
 18. ὁπό] τό Riualtus; ἀπό Barrowius.
 
 10
@@ -319,7 +350,8 @@ D. Ἐπὶ τὰ αὐτὰ δὴ κοίλην καλῶ τὴν τοιαύτη
 om. FB. 6. ἀπόφανσιν B. καλῶς] hine rursus incipiunt F manus 1, ACDV, ed. Basil. 7. po? nuo lacuna relicta B.
 ezooréliousv| om. VAD; λλομεν post lacunam B. 8. ἀαπο-
 
-δειξης F. — 9. περί] ve F. 10. ἔρρωσο] ερρώμένω F, ἐρρωμέ- vog VABCD; corr. ed. Basil. 11. γράφονται] hic rursus incipit Cr. τα] vo F; corr. BC.* ἀξιώματα] αξιωμα F; corr. - BC.* 12. αποδειξης F. 13. Titulum hic et p.:.8 lin. 21 om. F; hunc et numerorum seriem addidit Torellius. 19. ἄν] tk» F; corr. Riualtus.
+δειξης F. — 9. περί] ve F. 10. ἔρρωσο] ερρώμένω F, ἐρρωμέ- vog VABCD; corr. ed. Basil. 11. γράφονται] hic rursus incipit Cr. τα] vo F; corr. BC.* ἀξιώματα] αξιωμα F; corr. -
+BC.* 12. αποδειξης F. 13. Titulum hic et p.:.8 lin. 21 om. F; hunc et numerorum seriem addidit Torellius. 19. ἄν] tk» F; corr. Riualtus.
 
 DE SPHAERA ET CYLINDRO I. *
 
@@ -362,7 +394,8 @@ AAMBANOMENA.
 β΄. Τῶν δὲ ἄλλων γραμμῶν, ἐὰν ἐν ἐπιπέδῳ οὖσαι
 
 2. ἔχουσαι Barrowius. | 10. κατ᾽ αὐτῆς len., probat
-Nizze. 11. στερεόν om. F lacuna relicta; —« δὲ καλῶ atramento euanidiore scriptum esse uidetur. 12. πρός] F per compendium, ἐπὶ Torellius. τῷ κέντρῳ) scripsi; TO μοριον F, τὸ κέντρον uulgo. 19. xovow F. 23. τῶν] τω τῶν F.
+Nizze. 11. στερεόν om. F lacuna relicta; —« δὲ καλῶ atramento euanidiore scriptum esse uidetur. 12. πρός] F per compendium, ἐπὶ Torellius. τῷ κέντρῳ) scripsi; TO μοριον
+F, τὸ κέντρον uulgo. 19. xovow F. 23. τῶν] τω τῶν F.
 
 DE SPHAERA. ET CYLINDRO I. 9
 
@@ -402,7 +435,8 @@ lin. 9 propter τὰς ἐπιφανείας lin. 6.
 
 τὰ αὐτὰ πέρατα ἔχουσιν, ἀνίσους εἶναι τὰς τοιαύτας, ἐπειδὰν ὦσιν ἀμφότεραι ἐπὶ τὰ αὐτὰ κοῖλαι, καὶ ἤτοι ὅλη περιλαμβάνηται ἡ ἑτέρα αὐτῶν ὑπὸ τῆς ἑτέρας καὶ τῆς εὐθείας τῆς τὰ αὐτὰ πέρατα ἐχούσης αὐτῇ, ἤ n , , A R δὰ ,
 
-τινα μὲν περιλαμβάνηταί, τινα δὲ κοινὰ ἔχῃ, καὶ ἐλάσ- Govc εἶναι τὴν περιλαμβανομένην.
+τινα μὲν περιλαμβάνηταί, τινα δὲ κοινὰ ἔχῃ, καὶ ἐλάσ-
+Govc εἶναι τὴν περιλαμβανομένην.
 
 , € , Ὰ M ον 3 ^ lod ' 3 ht
 
@@ -448,7 +482,8 @@ didi. 20. αὐτὸ scripsi, ἑαυτό F, uulgo. De propositionum numeratione
 
 5 νον περιγεγράφϑω τὸ ὑποκείμενον" λέγω, ὅτι ἡ περί- μέτρος τοῦ πολυγώνου μείζων ἐστὶ τῆς περιμέτρου τοῦ κύκλου. 5h
 
-ἐπεὶ γὰρ συναμφότερος ἡ Β.Α͂ 4 μείζων ἐστὶ τῆς BA περιφερείας διὰ τὸ τὰ αὐτὰ πέρατα ἔχουσαν περι-
+ἐπεὶ γὰρ συναμφότερος ἡ Β.Α͂ 4 μείζων ἐστὶ τῆς
+BA περιφερείας διὰ τὸ τὰ αὐτὰ πέρατα ἔχουσαν περι-
 
 10 λαμβάνειν τὴν περιφέρειαν, ὁμοίως δὲ καὶ συναμφότερος
 
@@ -507,7 +542,9 @@ prop. 3.
 
 14 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-κείσϑω διὰ τὸ β΄ τοῦ πρώτου τῶν Εὐκλείδου τῷ 4 ἴσον τὸ BI, καὶ κείσϑω τις εὐϑεῖα γραμμὴ ἡ ZH: τὸ δὴ ΓΑ͂ ἑαυτῷ ἐπισυντιϑέμενον ὑπερέξει τοῦ 4. πεπολλαπλασιάσϑω οὖν καὶ ἔστω τὸ A40" καὶ ὅσα- πλάσιόν ἐστι τὸ 4Θ τοῦ AI τοσαυταπλάσιος ἔστω ἡ ΖΗ τῆς ΗΕ. ἔστιν ἄρα ὡς τὸ ΘΑ͂ πρὸς 4Γ, οὕτως ἡ ΖΗ πρὸς HE: καὶ ἀνάπαλέν ἐστιν ὡς ἡ EH πρὸς HZ, οὕτως τὸ 4Γ πρὸς A40. καὶ ἐπεὶ μεῖξόν ἐστι τὸ 4 τοῦ 4, τουτέστι τοῦ ΓΒ, τὸ ἄρα ΓΑ͂ πρὸς τὸ A46 λόγον ἐλάσσονα ἔχει, ἥπερ τὸ ΓΑ͂ πρὸς DI'B* καὶ συνϑέντι ἡ ΕΖ ἄρα πρὸς ΖΗ ἐλάσσονα λόγον ἔχει, ἤπερ τὸ AB πρὸς ΒΓ [διὰ λῆμμα] ἴσον δὲ τὸ ΒΓ τῷ Zl ἡ ΕΖ ἄρα πρὸς ΖΗ ἔλασσονα λόγον ἔχει, ἤπερ τὸ 48 πρὸς τὸ 4. Εὑρημέναι εἰσὶν ἄρα δύο εὐϑεῖαι ἄνισοι ποιοῦσαι τὸ ἐπίταγμα [τουτέστι τὴν μείζονα πρὸς τὴν ἐλάσσονα λόγον ἔχειν ἐλάσσονα ἢ τὸ μεῖξον μέγεϑος πρὸς τὸ ἔλασσον].
+κείσϑω διὰ τὸ β΄ τοῦ πρώτου τῶν Εὐκλείδου τῷ 4 ἴσον τὸ BI, καὶ κείσϑω τις εὐϑεῖα γραμμὴ ἡ ZH: τὸ δὴ ΓΑ͂ ἑαυτῷ ἐπισυντιϑέμενον ὑπερέξει τοῦ 4. πεπολλαπλασιάσϑω οὖν καὶ ἔστω τὸ A40" καὶ ὅσα- πλάσιόν ἐστι τὸ 4Θ τοῦ AI τοσαυταπλάσιος ἔστω ἡ ΖΗ τῆς ΗΕ. ἔστιν ἄρα ὡς τὸ ΘΑ͂ πρὸς 4Γ, οὕτως ἡ ΖΗ πρὸς HE: καὶ ἀνάπαλέν ἐστιν ὡς ἡ EH πρὸς
+HZ, οὕτως τὸ 4Γ πρὸς A40. καὶ ἐπεὶ μεῖξόν ἐστι τὸ 4 τοῦ 4, τουτέστι τοῦ ΓΒ, τὸ ἄρα ΓΑ͂ πρὸς τὸ
+A46 λόγον ἐλάσσονα ἔχει, ἥπερ τὸ ΓΑ͂ πρὸς DI'B* καὶ συνϑέντι ἡ ΕΖ ἄρα πρὸς ΖΗ ἐλάσσονα λόγον ἔχει, ἤπερ τὸ AB πρὸς ΒΓ [διὰ λῆμμα] ἴσον δὲ τὸ ΒΓ τῷ Zl ἡ ΕΖ ἄρα πρὸς ΖΗ ἔλασσονα λόγον ἔχει, ἤπερ τὸ 48 πρὸς τὸ 4. Εὑρημέναι εἰσὶν ἄρα δύο εὐϑεῖαι ἄνισοι ποιοῦσαι τὸ ἐπίταγμα [τουτέστι τὴν μείζονα πρὸς τὴν ἐλάσσονα λόγον ἔχειν ἐλάσσονα ἢ τὸ μεῖξον μέγεϑος πρὸς τὸ ἔλασσον].
 
 y.
 
@@ -521,12 +558,14 @@ Hauber. 6. HE] ZE F; corr. C. 7. ἡ ZH] vo ZH F5 corr. Torellius. HE] ZE F; cor
 
 DE SPHAERA ET CYLINDRO I. 15
 
-ponatur per secundam propositionem primi libri Euclidis") [Eucl. elem. I, 2] ΒΓ — Ζ, et ponatur linea recta ZH. ltaque I'4 magnitudo ipsa sibi addita 4 magnitudinem excedet [λαμβ. 5]. multiplicetur igitur
+ponatur per secundam propositionem primi libri
+Euclidis") [Eucl. elem. I, 2] ΒΓ — Ζ, et ponatur linea recta ZH. ltaque I'4 magnitudo ipsa sibi addita 4 magnitudinem excedet [λαμβ. 5]. multiplicetur igitur
 
 et sit 40 [2 41); et quoties ΑΓ in A40 continetur,
 
 toties contineatur HE in ZH. est igitur ΘΑ͂: AT' — ΖΗ: ΗΕ [cfr. Eucl. V, 15]. et e contrario [Eucl.
-V, 1 πόρισμα] EH: HZ — 4Γ: 40. et quoniam A0 7 42:40 — ΓΒ, οἰ ΓΑ: 409 ΓΑ: ΓΒ.) et componendo igitur EZ:ZH « 4B: ΒΓ [u. Eutocius].?) sed BI'— Z4. itaque EZ: ZH « AB: 2. Itaque inuentae sunt duae lineae rectae inaequales, quae praestant id, quod iussum est [id est, maiorem ad minorem rationem habere minorem quam maior magnitudo
+V, 1 πόρισμα] EH: HZ — 4Γ: 40. et quoniam
+A0 7 42:40 — ΓΒ, οἰ ΓΑ: 409 ΓΑ: ΓΒ.) et componendo igitur EZ:ZH « 4B: ΒΓ [u. Eutocius].?) sed BI'— Z4. itaque EZ: ZH « AB: 2. Itaque inuentae sunt duae lineae rectae inaequales, quae praestant id, quod iussum est [id est, maiorem ad minorem rationem habere minorem quam maior magnitudo
 ad minorem |.
 
 Il.
@@ -593,7 +632,8 @@ metri eireuli inter se perpendiculares, ΓΒ et ZZ. si igitur 4 44 HI' in duas p
 sed quonam / NHI'— 2A4KM, sed  ΝΗΓ — 2THT, erit igitur
 
 ΡΥ 5 ER M:
-el anguli ad 4, T puncta positi recti sunt; itaque UE AK ΤῊ - ΗΠ)
+el anguli ad 4, T puncta positi recti sunt; itaque
+UE AK ΤῊ - ΗΠ)
 
 1) Archimedes scripserat lin. 21—922: πολυγώνου ἐστὶ ἰσο-
 πλεύρου καὶ ἀρτιοπλεύρου πλευρά: u. Eutocius.
@@ -620,7 +660,8 @@ Qt
 
 18 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-κλον καὶ ἰσοπλεύρου [φανερόν, ὅτι καὶ ὁμοίου τῷ ἐγγραφομένῳ. οὗ πλευρὰ ἡ NI ἐπεὶ δὲ ἐλάσσων ἐστὶν ἢ διπλασία ἡ ὑπὸ NHI τῆς ὑπὸ 4ΚΜ, δι- πλασία δὲ τῆς ὑπὸ ΤΗΓ, ἐλάσσων ἄρα ἡ ὑπὸ ΤῊΓ τῆς ὑπὸ ΚΜ’ καί εἰσιν ὀρϑαὶ αἱ πρὸς τοῖς 4, T: ἡ ἄρα MK πρὸς AK μείξονα λόγον ἔχει, ἤπερ ἡ ΓΗ πρὸς ΗΤ. ἴση δὲ ἡ ΓῊ τῇ HE: ὥστε ἡ ΗΞ πρὸς HT ἐλάσσονα λόγον ἔχει: τουτέστιν ἡ ΠΟ πρὸς NT; ἤπερ ἡ ΜΚ πρὸς ΚΑ. Ἔτι δὲ ἡ ΜΚ πρὸς ΚΑ ἐλάσσονα λόγον ἔχει; ἤπερ τὸ .4 πρὸς τὸ B' καί ἔστι ἡ μὲν HO πλευρὰ τοῦ περιγραφομένου πολυγώνου. ἡ δὲ ΓΝ τοῦ ἐγγραφομένου. ὅπερ προέκειτο εὑρεῖν.
+κλον καὶ ἰσοπλεύρου [φανερόν, ὅτι καὶ ὁμοίου τῷ ἐγγραφομένῳ. οὗ πλευρὰ ἡ NI ἐπεὶ δὲ ἐλάσσων ἐστὶν ἢ διπλασία ἡ ὑπὸ NHI τῆς ὑπὸ 4ΚΜ, δι- πλασία δὲ τῆς ὑπὸ ΤΗΓ, ἐλάσσων ἄρα ἡ ὑπὸ ΤῊΓ τῆς ὑπὸ ΚΜ’ καί εἰσιν ὀρϑαὶ αἱ πρὸς τοῖς 4, T: ἡ ἄρα MK πρὸς AK μείξονα λόγον ἔχει, ἤπερ ἡ ΓΗ πρὸς ΗΤ. ἴση δὲ ἡ ΓῊ τῇ HE: ὥστε ἡ ΗΞ πρὸς
+HT ἐλάσσονα λόγον ἔχει: τουτέστιν ἡ ΠΟ πρὸς NT; ἤπερ ἡ ΜΚ πρὸς ΚΑ. Ἔτι δὲ ἡ ΜΚ πρὸς ΚΑ ἐλάσσονα λόγον ἔχει; ἤπερ τὸ .4 πρὸς τὸ B' καί ἔστι ἡ μὲν HO πλευρὰ τοῦ περιγραφομένου πολυγώνου. ἡ δὲ ΓΝ τοῦ ἐγγραφομένου. ὅπερ προέκειτο εὑρεῖν.
 
 δ΄.
 
@@ -655,7 +696,8 @@ tur  polygonum circumseribi et in-
 
 scribi sectori
 
-—L.. 1) Nam HE: HT—IIO: NI, qiia HE: HT—ORS:I'T LQbid. p. 178 nr. 4) — 205:2rT'T — IIO:T'N (Eucl. I, 26).
+—L.. 1) Nam HE: HT—IIO: NI, qiia HE: HT—ORS:I'T
+LQbid. p. 178 nr. 4) — 205:2rT'T — IIO:T'N (Eucl. I, 26).
 
 7 IIO πρὸς NT' lin. 7
 
@@ -683,7 +725,8 @@ scribi sectori
 
 , CONS , , » ; , γράψαι περὶ τὸν κύκλον πολύγωνον καὶ ἄλλο ἐγγράψαι, e hl Ἁ x M , X 3 , , ὥστε τὸ περιγραφὲν πρὸς τὸ ἐγγραφὲν ἐλάσσονα λόγον ἔχειν, ἢ τὸ μεῖξον μέγεϑος πρὸς τὸ ἔλασσον.
 
-ἐκκείσϑω κύκλος ὁ .4 καὶ δύο μεγέϑη ἄνισα τὰ E, Z καὶ μεῖξον τὸ E. δεῖ οὖν πολύγωνον ἐγγράψαι, εἰς τὸν κύκλον x«l ἄλλο περιγράψαι., ἵνα γένηται τὸ ἐπιταχϑέν.
+ἐκκείσϑω κύκλος ὁ .4 καὶ δύο μεγέϑη ἄνισα τὰ
+E, Z καὶ μεῖξον τὸ E. δεῖ οὖν πολύγωνον ἐγγράψαι, εἰς τὸν κύκλον x«l ἄλλο περιγράψαι., ἵνα γένηται τὸ ἐπιταχϑέν.
 
 1. τοῦ O] sic F; Καὶ Torellius (cum ed. Bas.), qui etiam |
 in sequentibus, sicut. in ipsa figura has litteras permutauit.
@@ -699,7 +742,9 @@ ita ut H:OK — E:Z [prop. 2]. et ἃ O9 puncto uti
 
 supra [prop. 3] dueatur linea [90.4] ad ΚΘ perpendicularis, et iungatur Καὶ Δ lineae H aequalis [prop. ὃ p. 16, 7]. si igitur ἐ 448 in duas partes aequales secuerimus et dimidium in duas partes aequales et hoe deineeps fecerimus, relinquetur angulus minor quam duplex angulus 4 KO.
 
-relinquatur igitur ( 44 Μ-« 24 KO. itaque linea AM latus erit polygoni circulo inseripti [p. 16, 20]. et si L 421 M in duas partes aequales secuerimus per lineam ΖΝ et ab N puncto lineam Ν ΞΟ cireulum tangentem duxerimus, ea latus erit polygoni circum eireulum cireumseripti similis!) polygono, quod nominauimus [h. e. inscripto]. et eodem modo, quo supra [prop. 3], erit
+relinquatur igitur ( 44 Μ-« 24 KO. itaque linea
+AM latus erit polygoni circulo inseripti [p. 16, 20]. et si L 421 M in duas partes aequales secuerimus per lineam ΖΝ et ab N puncto lineam Ν ΞΟ cireulum tangentem duxerimus, ea latus erit polygoni circum eireulum cireumseripti similis!) polygono, quod nominauimus [h. e. inscripto]. et eodem modo, quo supra
+[prop. 3], erit
 
 EO:AM « E: Z7)
 
@@ -713,7 +758,8 @@ ponantur circulus 4 et duae magnitudines inaequa-
 1) U. p. 18, 1 et Eutocius ad prop. 3 extr.
 
 23) [| A4M — 2MAII C2A4K0; itaque [| MAII  AK6;
-quare 4K : ΚΘ. MZ: 4Π 5o: AN : dII « AK: KO; sed ZN:411— ON:MII 2 SO: AM-AK: KO — E:Z5: OAM « E:2. II litteram in figura ipse addidi. :
+quare 4K : ΚΘ. MZ: 4Π 5o: AN : dII « AK: KO; sed
+ZN:411— ON:MII 2 SO: AM-AK: KO — E:Z5: OAM « E:2. II litteram in figura ipse addidi. :
 
 e
 
@@ -744,7 +790,8 @@ p 90, ὥστε viv τοῦ πε- οιγραφέντος πολυγώνου πλ
 Z
 J;/4
 
-Gov ἐστί. καὶ τοῦ μὲν τῆς πλευρᾶς πρὸς τὴν πλευρὰν διπλάσιός ἐστι ὁ τοῦ πολυγώνου πρὸς τὸν πολύγωνον [ὅμοια γάρ]. τῆς δὲ Γ πρὸς τὴν Η ὁ τῆς I πρὸς τὴν 4. καὶ τὸ περιγραφὲν ἄρα πολύγωνον πρὸς τὸ ἐγγφαφὲν ἐλώσσονα λόγον ἔχει, ἤπερ ἡ I πρὸς τὴν 42. πολλῷ
+Gov ἐστί. καὶ τοῦ μὲν τῆς πλευρᾶς πρὸς τὴν πλευρὰν διπλάσιός ἐστι ὁ τοῦ πολυγώνου πρὸς τὸν πολύγωνον
+[ὅμοια γάρ]. τῆς δὲ Γ πρὸς τὴν Η ὁ τῆς I πρὸς τὴν 4. καὶ τὸ περιγραφὲν ἄρα πολύγωνον πρὸς τὸ ἐγγφαφὲν ἐλώσσονα λόγον ἔχει, ἤπερ ἡ I πρὸς τὴν 42. πολλῷ
 
 ἔχει, ἤπερ τὸ Ε πρὸς τὸ Ζ.
 
@@ -765,7 +812,8 @@ DE SPHAERA ET CYLINDRO I. 23
 
 les E, Z, quarum maior sit E. oportet igitur polygonum circulo inscribi et aliud cireumscribi, ita ut fiat id, quod iussum est.
 
-nam sumo duas lineas rectas D, z/f, quarum maior sit I, ita ut Γ ad z//4 minorem rationem habeat quam E ad Z [prop. 2]. et sumpta linea H media inter lineas I, Z/ proportionali [Eucl. VI, 13], erit igitur eliam Γ΄» H.') cireumscribatur igitur polygonum circum cireulum et aliud inscribatur, ita ut latus polygoni cireumseripti ad latus inscripti minorem ralionem habeat, quam I' ad H [prop. 3] quare etiam ratio duplicata [laterum] minor est ratione duplicata [linearum I, ΗΠ: et laterum ratio duplicata aequalis est rationi polygonorum [Eucl. VI, 20] [similia . enim sunt, u. p. 21 not. 1]; ratio autem linearum I, H duplieata aequalis est rationi linearum Γ᾽, z/ [Eucl. V def. 10]. habet igitur etiam polygonum circumsceriptum ad inscriptum minorem rationem quam Γ΄ δα Z, et multo etiam magis minorem rationem quam E ad Z
+nam sumo duas lineas rectas D, z/f, quarum maior sit I, ita ut Γ ad z//4 minorem rationem habeat quam
+E ad Z [prop. 2]. et sumpta linea H media inter lineas I, Z/ proportionali [Eucl. VI, 13], erit igitur eliam Γ΄» H.') cireumscribatur igitur polygonum circum cireulum et aliud inscribatur, ita ut latus polygoni cireumseripti ad latus inscripti minorem ralionem habeat, quam I' ad H [prop. 3] quare etiam ratio duplicata [laterum] minor est ratione duplicata [linearum I, ΗΠ: et laterum ratio duplicata aequalis est rationi polygonorum [Eucl. VI, 20] [similia . enim sunt, u. p. 21 not. 1]; ratio autem linearum I, H duplieata aequalis est rationi linearum Γ᾽, z/ [Eucl. V def. 10]. habet igitur etiam polygonum circumsceriptum ad inscriptum minorem rationem quam Γ΄ δα Z, et multo etiam magis minorem rationem quam E ad Z
 [nam Γ΄: z « E: Z ex hypothesi]. |
 
 TH
@@ -827,9 +875,13 @@ panda sunt, quae initio prop. 6 dicta sunt.,
 
 26. ΠΕΡῚ ΣΦΑΙΡΑ͂Σ ΚΑΙ KTAINAPOY Δ΄.
 
-χωρίον πρὸς αὐτὸν τὸν κύκλον, τοῦ δὲ ἐγγραφομένου μείξων ὁ κύκλος, πολλῷ μᾶλλον τὸ περιγραφὲν πρὸς M , 2 , , LÁ TOV κύκλον ἑλασσονα λόγον Eye,
+χωρίον πρὸς αὐτὸν τὸν κύκλον, τοῦ δὲ ἐγγραφομένου
+μείξων ὁ κύκλος, πολλῷ μᾶλλον τὸ περιγραφὲν πρὸς
+M , 2 , , LÁ
+TOV κύκλον ἑλασσονα λόγον Eye,
 | ἢ τὸ συναμφότερον 0 τε κύκλος
-22 1 3 , A; J*M καὶ τὸ B χωρίον πρὸς «vrov à! , pt Ld τὸν κύκλον. καὶ διελόντι ἄρα τὰ ἀπολείμματα τοῦ περιγεγραμ- μένου πολυγώνου πρὸς τὸν κύ- κλον. ἐλάσσονα λόγον ἔχει, ἥπερ τὸ B χωρίον πρὸς τὸν κύκλον. , , Pp NL 3 , ἑλασσονα ἄρα τὰ ἀπολείμματα τοῦ περιγεγραμμένου πολυγώνου τοῦ Β χωρίου. ἢ οὕτως" ἐπεὶ τὸ περιγραφὲν πρὸς τὸν κύκλον 24 À 7 " "^ M , e , A ἐλασσονα λόγον ἔχει. ἢ τὸ συναμφότερον ὃ τε κύκλος Α MY , N Ν , ^ - A καὶ τὸ B χωρίον πρὸς τὸν κύκλον, διὰ τοῦτο δὴ ἔλασ- σον ἔσται τὸ περιγραφὲν συναμφοτέρου. ὥστε καὶ ὅλα
+22 1 3 , A; J*M καὶ τὸ B χωρίον πρὸς «vrov à! , pt Ld τὸν κύκλον. καὶ διελόντι ἄρα τὰ ἀπολείμματα τοῦ περιγεγραμ- μένου πολυγώνου πρὸς τὸν κύ- κλον. ἐλάσσονα λόγον ἔχει, ἥπερ τὸ B χωρίον πρὸς τὸν κύκλον. , , Pp NL 3 , ἑλασσονα ἄρα τὰ ἀπολείμματα τοῦ περιγεγραμμένου πολυγώνου τοῦ Β χωρίου. ἢ οὕτως" ἐπεὶ τὸ περιγραφὲν πρὸς τὸν κύκλον
+24 À 7 " "^ M , e , A ἐλασσονα λόγον ἔχει. ἢ τὸ συναμφότερον ὃ τε κύκλος Α MY , N Ν , ^ - A καὶ τὸ B χωρίον πρὸς τὸν κύκλον, διὰ τοῦτο δὴ ἔλασ- σον ἔσται τὸ περιγραφὲν συναμφοτέρου. ὥστε καὶ ὅλα
 * , 3 , “2 ^- , w
 τὰ περιλείμματα ἐλασσονὰα ἔσται τοῦ χωρίου rov B. ὁμοίως δὲ καὶ ἐπὶ τοῦ τομέως.
 
@@ -847,14 +899,17 @@ pendium F. 18. περιλιμματα Εἰ; corr. AD. 19. ἐπί ego addidi. 2
 
 DE SPHAERA ET CYLINDRO I. : 2T
 
-cireulus 4 autem maior est polygono inscripto [p. 10, 23], multo igitur magis polygonum circumscriptum ad A cireulum minorem rationem habet quam 4 -- B: B. itaque subtrahendo [per conuersionem propositionis ab Eutoeio ad prop. 2 demonstratae, ἃ. p. 15 not. 3; cfr.
+cireulus 4 autem maior est polygono inscripto [p. 10, 23], multo igitur magis polygonum circumscriptum ad
+A cireulum minorem rationem habet quam 4 -- B: B. itaque subtrahendo [per conuersionem propositionis ab
+Eutoeio ad prop. 2 demonstratae, ἃ. p. 15 not. 3; cfr.
 Eucl. V, 17] segmenta polygoni cireumseripti ad cireulum minorem habent rationem, quam B spatium ad eireulum. minora igitur [Eucl. V, 10] segmenta relicta polygoni eireumsceripti erunt spatio B. uel hoc modo: quoniam polygonum cireumseriptum ad circulum minorem rationem habet, quam circulus simul cum B spatio ad circulum, polygonum circumscriptum minus erit quam .4-- B); quare segmenta relicta omnia minora erunt spatio B [REucl. I κοιν. évv. 5]. Similiter etiam in sectore dicendum.
 
 VII.
 
 81 cono aequicrurio inscribitur pyramis aequilateram basim habens, superficies eius praeter basim aequalis est triangulo basim habenti perimetro basis aequalem, altitudinem autem lineam a uertice ad latus aliquod basis perpendicularem ductam.
 
-sib eonus aequicrurius, cuius basis sit circulus ABI, et ei inscribatur pyramis basim aequilateram
+sib eonus aequicrurius, cuius basis sit circulus
+ABI, et ei inscribatur pyramis basim aequilateram
 
 1) Ex Eutocio adparet, Archimedem lin. 16—17 scripsisse:
 διὰ δὴ τοῦτο ἔλασσόν ἐστι τὸ περιγραφόμενον τοῦ συναμφ.
@@ -868,7 +923,9 @@ Ceterum Archimedes uix duas demonstrationes dederat; genuinam hanc fere fuisse p
 
 βάσιν τὸ ABI. λέγω, ὅτι ἡ ἐπιφάνεια αὐτῆς χωρὶς τῆς βάσεως ἴση ἐστὶ τῷ εἰρημένῳ τριγώνῳ.
 
-ἐπεὶ γὰρ ἰσοσκελὴς ὁ κῶνος, καὶ ἰσόπλευρος ἡ βάσις τῆς πυραμίδος. τὰ ὕψη τῶν περιεχόντων τριγώνων τὴν πυραμίδα ἴσα ἐστὶν ἀλλήλοις. καὶ βάσιν μὲν ἔχει τὰ τρίγωνα τὰς 48, ΒΓ, ΓΑ, ὕψος δὲ τὸ εἰρη- μένον. ὥστε τὰ τρίγωνα ἴσα ἐστὶ τριγώνῳ βάσιν μὲν ἔχοντι τὴν ἴσην ταῖς AB, ΒΓ, ΓΑ, ὕψος δὲ τὴν εἰρημένην εὐϑεῖαν [τουτέστιν ἡ ἐπιφάνεια τῆς πυραμίδος χωρὶς τοῦ ABI τριγώνου].
+ἐπεὶ γὰρ ἰσοσκελὴς ὁ κῶνος, καὶ ἰσόπλευρος ἡ βάσις τῆς πυραμίδος. τὰ ὕψη τῶν περιεχόντων τριγώνων τὴν πυραμίδα ἴσα ἐστὶν ἀλλήλοις. καὶ βάσιν μὲν ἔχει τὰ τρίγωνα τὰς 48, ΒΓ, ΓΑ, ὕψος δὲ τὸ εἰρη- μένον. ὥστε τὰ τρίγωνα ἴσα ἐστὶ τριγώνῳ βάσιν μὲν ἔχοντι τὴν ἴσην ταῖς
+AB, ΒΓ, ΓΑ, ὕψος δὲ τὴν εἰρημένην εὐϑεῖαν
+[τουτέστιν ἡ ἐπιφάνεια τῆς πυραμίδος χωρὶς τοῦ ABI τριγώνου].
 
 [σαφέστερον ἄλλως ἡ δεῖξις]
 
@@ -877,7 +934,8 @@ Ceterum Archimedes uix duas demonstrationes dederat; genuinam hanc fere fuisse p
 λέγω, ὅτι τὰ 4418, AAT, Β4Γ τρίγωνα ἴσα ἐστὶ τριγώνῳ, οὗ ἡ μὲν βάσις ἴση ἐστὶ τῇ περιμέτρῳ τοῦ ΑΒΓ τριγώνου, ἡ δὲ ἀπὸ τῆς κορυφῆς ἐπὶ τὴν βάσιν
 
 1. v0] τω F; corr. ἃ. βάσιν μὲν ἔχουσα ἴσοπλ. τρίγωνον
-τό uel βάσιν τὸ τρίγωνον τό Nizze. 8. κονος F. 5. τριγώ- νῶν errore om. Torellius; sine codicum auctoritate suppleuit Nizze; habet F. 1717. Haec demonstratio altera postea interposita numero ἢ significatur in F, sed numerum om. iam ed.
+τό uel βάσιν τὸ τρίγωνον τό Nizze. 8. κονος F. 5. τριγώ- νῶν errore om. Torellius; sine codicum auctoritate suppleuit
+Nizze; habet F. 1717. Haec demonstratio altera postea interposita numero ἢ significatur in F, sed numerum om. iam ed.
 Basil. 18. ἔστω] ὠστε F; corr. B manu 2? (Quaest. Arch. p.129) 20. μέν deleo; cum librarius alibi toties βάσιν μέν scripsisset, particula hie quoque irrepsit.
 
 DE SPHAERA ET CYLINDRO I. 29
@@ -890,7 +948,9 @@ eomprehendentium aequales sunt." οὖ basim habent trianguli 4B, BI, Iz lineas,
 
 [Demonstratio aliter et magis perspicue exposita ]?).
 
-[Sit conus aequicrurius, cuius basis sit circulus A BI, uerlex uero z/ punctum; et cono inscribatur pyramis basim habens triangulum aequilaterum 4:8, et ducantur hneae 27/44, 4I, 4B. dico triangulos 4418, AAI,BAI aequales esse triangulo cuius basis aequalis sit perimetro trianguli 4 BI, perpendicularis autem a uertice ad basim ducta aequalis lineae a 7/ puncto ad BI' perpendiculari.
+[Sit conus aequicrurius, cuius basis sit circulus A BI, uerlex uero z/ punctum; et cono inscribatur pyramis basim habens triangulum aequilaterum 4:8, et ducantur hneae 27/44, 4I, 4B. dico triangulos 4418,
+AAI,BAI aequales esse triangulo cuius basis aequalis sit perimetro trianguli 4 BI, perpendicularis autem a uertice ad basim ducta aequalis lineae a 7/ puncto ad
+BI' perpendiculari.
 
 ducantur enim perpendiculares ZzK, 214, 4M ineae; sunt igitur aequales [cfr. not. 1]. et ponatur iriangulus EZ H basim EZ aequalem habens perimetro
 
@@ -911,7 +971,8 @@ reiicienda erat, sed ne typothetis molestia existeret, retinui.
 
 κάϑετος ἴδη τῇ χαϑέτῳ τῇ ἀπὸ τοῦ 4 ἐπὶ τὴν ΒΓ ἀγομένῃ.
 
-ἤχϑωσαν γὰρ κάϑετοι al ΖΦ ἈΚ. 214, AM. αὗται ἄρα ἴσαι ἀλλήλαις εἰσίν. καὶ κείσϑω τρίγωνον τὸ ΕΖΗ ἔχον τὴν μὲν ΕΖ βάσιν τῇ περιμέτρῳ τοῦ ABI τρι- γώνου ἴσην. τὴν δὲ HO κάϑετον τῇ 4 4 ἴσην. ἐπεὶ οὖν τὸ ὑπὸ τῶν BI, 44 διπλάσιόν ἐστιν τοῦ ΖΒΓ τριγώνου, ἔστιν δὲ καὶ τὸ μὲν ὑπὸ τῶν AB, 4Κὶ δι- πλάσιον τοῦ AB. τριγώνου, τὸ δὲ ὑπὸ ADI, 4Μ διπλάσιον τοῦ 44 τριγώνου, τὸ ἄρα ὑπὸ τῆς περι- μέτρου τοῦ ABI' τριγώνου, τουτέστι τῆς EZ, καὶ τῆς 44, τουτέστι τῆς HO, διπλάσιόν ἐστι τῶν 4418, BAT, AAT τριγώνων. ἔστι δὲ καὶ τὸ ὑπὸ EZ, ΗΘ διπλάσιον τοῦ ΕΖΗ τριγώνου. ἴσον ἄρα τὸ ΕΖΗ τρίγωνον τοῖς 448, BAI, 44 τριγώνοις].
+ἤχϑωσαν γὰρ κάϑετοι al ΖΦ ἈΚ. 214, AM. αὗται ἄρα ἴσαι ἀλλήλαις εἰσίν. καὶ κείσϑω τρίγωνον τὸ ΕΖΗ ἔχον τὴν μὲν ΕΖ βάσιν τῇ περιμέτρῳ τοῦ ABI τρι- γώνου ἴσην. τὴν δὲ HO κάϑετον τῇ 4 4 ἴσην. ἐπεὶ οὖν τὸ ὑπὸ τῶν BI, 44 διπλάσιόν ἐστιν τοῦ ΖΒΓ τριγώνου, ἔστιν δὲ καὶ τὸ μὲν ὑπὸ τῶν AB, 4Κὶ δι- πλάσιον τοῦ AB. τριγώνου, τὸ δὲ ὑπὸ ADI, 4Μ διπλάσιον τοῦ 44 τριγώνου, τὸ ἄρα ὑπὸ τῆς περι- μέτρου τοῦ ABI' τριγώνου, τουτέστι τῆς EZ, καὶ τῆς 44, τουτέστι τῆς HO, διπλάσιόν ἐστι τῶν 4418,
+BAT, AAT τριγώνων. ἔστι δὲ καὶ τὸ ὑπὸ EZ, ΗΘ διπλάσιον τοῦ ΕΖΗ τριγώνου. ἴσον ἄρα τὸ ΕΖΗ τρίγωνον τοῖς 448, BAI, 44 τριγώνοις].
 
 η.
 
@@ -932,7 +993,8 @@ DE SPHAERA ET CYLINDRO I. 9l
 
 ZXd irianguli ABI, altitudinem autem HO aequalem lineae Z4. iam quo-
 
-H niam Z4 BI»244-2A4BI
+H niam
+Z4 BI»244-2A4BI
 
 [Eucl. I, 41],
 et
@@ -941,7 +1003,9 @@ AB»« 4K —2AB4A,
 et
 AI» 4M-—2A4AI,
 
-erit igitur rectangulum, Z' quod a perimetro trianguli 4BI', h. e. linea Ζ ΕΖ, et 44, h. e. linea HO, continetur — 2»«(A44B -- BAI'4- AAT); sed ΕΖ »« ΗΘ - 2ΕΖΗ [Eucl. I, 41]; quare
+erit igitur rectangulum,
+Z' quod a perimetro trianguli 4BI', h. e. linea Ζ ΕΖ, et 44, h. e. linea
+HO, continetur — 2»«(A44B -- BAI'4- AAT); sed ΕΖ »« ΗΘ - 2ΕΖΗ [Eucl. I, 41]; quare
 
 EZH-— AAB--BAT-- AAT].
 
@@ -949,7 +1013,8 @@ VIIH.
 
 $1 cireum conum aequicrurium pyramis circumscribitur, superficies pyramidis praeter basim aequalis est triangulo basim habenti lineam perimetro basis aequalem, altitudinem autem latus coni.
 
-sib eonus, euius basis sit circulus A4BI, et circumscribatur pyramis, ita ut basis eius, h. e. polygonum 24 EZ, cireum cireulum A4 BI' sit circumscripta. dico superficiem pyramidis praeter basim aequalem esse triangulo, quem commemorauimus..
+sib eonus, euius basis sit circulus A4BI, et circumscribatur pyramis, ita ut basis eius, h. e. polygonum
+24 EZ, cireum cireulum A4 BI' sit circumscripta. dico superficiem pyramidis praeter basim aequalem esse triangulo, quem commemorauimus..
 
 cum enim axis coni ad basim perpendicularis sit,
 
@@ -973,9 +1038,14 @@ E
 
 KE
 
-ἐπιξζευγνύμεναι κάϑετοι ἐπὶ τὰς AE, ΖΕ, ZA. αἱ HA, HB, ἘΠ᾽ ἄρα αἱ εἰρημέναι κάϑετοι ἴσαι εἰσὶν ἀλλήλαις" πλευραὶ γάρ εἰσιν τοῦ κώνου. κείσϑω δὴ τὸ τρίγωνον τὸ OKA ἴσην ἔχον τὴν μὲν OK τῇ περιμέτρῳ τοῦ 24 EZ τριγώνου, τὴν δὲ AM κά- ϑετον ἴσην τῇ Η A. ἐπεὶ οὖν τὸ μὲν ὑπὸ 4Ε. AH διπλάσιόν ἐστι τοῦ ΕΖ Η͂ τριγώνου, τὸ δὲ ὑπὸ 4Z, ΗΒ διπλάσιόν ἐστι τοῦ 4 ΖΗ τριγώνου, τὸ δὲ ὑπὸ EZ, ΓΗ διπλάσιόν ἐστι τοῦ ΕΗΖ τριγώνου. ἔστιν ἄρα τὸ ὑπὸ τῆς 0 K καὶ τῆς AH, τουτέστι τῆς M A, διπλάσιον τῶν EAH, ZAH, ΕΗΖ τριγώνων. ἔστιν
+ἐπιξζευγνύμεναι κάϑετοι ἐπὶ τὰς
+AE, ΖΕ, ZA. αἱ HA, HB, ἘΠ᾽ ἄρα αἱ εἰρημέναι κάϑετοι ἴσαι εἰσὶν ἀλλήλαις" πλευραὶ γάρ εἰσιν τοῦ κώνου. κείσϑω δὴ τὸ τρίγωνον τὸ OKA ἴσην ἔχον τὴν μὲν OK τῇ περιμέτρῳ τοῦ
+24 EZ τριγώνου, τὴν δὲ AM κά- ϑετον ἴσην τῇ Η A. ἐπεὶ οὖν τὸ μὲν ὑπὸ 4Ε. AH διπλάσιόν ἐστι τοῦ ΕΖ Η͂ τριγώνου, τὸ δὲ ὑπὸ 4Z, ΗΒ διπλάσιόν ἐστι τοῦ 4 ΖΗ τριγώνου, τὸ δὲ ὑπὸ
+EZ, ΓΗ διπλάσιόν ἐστι τοῦ ΕΗΖ τριγώνου. ἔστιν ἄρα τὸ ὑπὸ τῆς 0 K καὶ τῆς AH, τουτέστι τῆς M A, διπλάσιον τῶν EAH,
+ZAH, ΕΗΖ τριγώνων. ἔστιν
 
-δὲ καὶ τὸ ὑπὸ τῶν ΘΚ, AM διπλάσιον τοῦ A4KO τρι- γώνου. διὰ τοῦτο δὴ ἴση ἐστὶν ἡ ἐπιφάνεια τῆς πυ- ραμέδος χωρὶς τῆς βάσεως τριγώνῳ βάσιν μὲν ἔχοντι ἴσην 3] περιμέτρῳ TOU AES ὕψος δὲ τὴν es TOU κώνου.
+δὲ καὶ τὸ ὑπὸ τῶν ΘΚ, AM διπλάσιον τοῦ A4KO τρι- γώνου. διὰ τοῦτο δὴ ἴση ἐστὶν ἡ ἐπιφάνεια τῆς πυ- ραμέδος χωρὶς τῆς βάσεως τριγώνῳ βάσιν μὲν ἔχοντι ἴσην 3] περιμέτρῳ TOU AES ὕψος δὲ τὴν es
+TOU κώνου.
 
 4. καὶ αἴ] «t om. F.
 
@@ -991,7 +1061,10 @@ DE SPHAERA ET CYLINDRO I. 99
 
 h. e. ad circulum ABI, et lineae ἃ centro circuli ad puncta contactus ductae perpendiculares sint ad contingentes [Eucl. III, 18], erunt!) igitur etiam lineae .& uertice coni ad puncta contactus ductae perpendiculares ad ΖΕ, ΖΕ, Zzf [u. Eutocius] . itaque perpendieulares, quas commemorauimus, H 4, H B, HT", aequales sunt; sunt enim coni latera. ponatur igitur iriangulus ΘΚΛ aequalem habens OK latus perimetro irianguli Z/ EZ, perpendicularem autem 44 M aequalem lineae H 4. quoniam igitur
 
-AE AH —2EAH [Eucl. I, 41], οὐ AZ »«HB-—24Z2H, οὗ EZ» I'H — 2EHZ, est igitur ΘΚ »« AH, uel, quod idem est, OK »«MA-—2(EAH - ZAH -- ΕΗΖ). est autem etiam OK «4M -—-24K90 [Eucl. I, 41].
+AE AH —2EAH [Eucl. I, 41], οὐ AZ »«HB-—24Z2H, οὗ EZ» I'H — 2EHZ, est igitur ΘΚ »« AH, uel, quod idem est,
+OK »«MA-—2(EAH - ZAH -- ΕΗΖ).
+est autem etiam
+OK «4M -—-24K90 [Eucl. I, 41].
 
 [quare 24K0 — 2(EAH -ἰ ZAH -- EHZ)»:
 AKO0 — EAH -ἰ ZAH -- EHZ] est igitur superficies pyramidis praeter basim aequa-
@@ -1012,7 +1085,10 @@ Archimedes, ed. Heiberg. I. 3
 
 ἔστω κώνου ἰσοσκελοῦς βάσις 0 ABI' κύκλος, κο-
 
-10 ρυφὴ δὲ τὸ Z4, καὶ διήχϑω τις εἰς αὐτὸν εὐϑεῖα ἡ AI" καὶ ἀπὸ τῆς κορυφῆς ἐπὶ τὰ 4, Γ ἐπεζεύχϑωσαν αἱ 44. 4Γ. λέγω, ὅτι τὸ AAT τρίγωνον ἔλασσόν ἐστι τῆς ἐπιφανείας τοῦ κώνου τῆς μεταξὺ τῶν AAT. τετμήσϑω ἡ 48Γ περιφέ- ρεια δίχα κατὰ τὸ B, καὶ ἐπ- εζεύχϑωσαν αἵ AB, ΓΒ. ZB. ἔσται δὴ τὰ AB A4, ΒΓΙΖ τρί- γωνα μείζονα τοῦ 441 τρι- yovov. ᾧ δὴ ὑπερέχει τὰ εἰρημένα τρίγωνα τοῦ 4411 τριγώνου, ἔστω τὸ Θ. τὸ δὴ Θ ἤτοι τῶν AB, ΒΓ τμημά- τῶν ἔλασσόν ἔστιν, ἢ οὔ. ἔστω “μὴ ἔλασσον πρότερον. ἐπεὶ οὖν δύο εἰσὶν ἐπιφάνειαι T v6 κωνικὴ ἡ μεταξὺ τῶν 4.48 μετὰ τοῦ AEB τμήματος καὶ ἡ τοῦ 448 τρι- —
+10 ρυφὴ δὲ τὸ Z4, καὶ διήχϑω τις εἰς αὐτὸν εὐϑεῖα ἡ
+AI" καὶ ἀπὸ τῆς κορυφῆς ἐπὶ τὰ 4, Γ ἐπεζεύχϑωσαν αἱ 44. 4Γ. λέγω, ὅτι τὸ
+AAT τρίγωνον ἔλασσόν ἐστι τῆς ἐπιφανείας τοῦ κώνου τῆς μεταξὺ τῶν AAT. τετμήσϑω ἡ 48Γ περιφέ- ρεια δίχα κατὰ τὸ B, καὶ ἐπ- εζεύχϑωσαν αἵ AB, ΓΒ. ZB. ἔσται δὴ τὰ AB A4, ΒΓΙΖ τρί- γωνα μείζονα τοῦ 441 τρι- yovov. ᾧ δὴ ὑπερέχει τὰ εἰρημένα τρίγωνα τοῦ 4411 τριγώνου, ἔστω τὸ Θ. τὸ δὴ Θ ἤτοι τῶν AB, ΒΓ τμημά- τῶν ἔλασσόν ἔστιν, ἢ οὔ. ἔστω
+“μὴ ἔλασσον πρότερον. ἐπεὶ οὖν δύο εἰσὶν ἐπιφάνειαι T v6 κωνικὴ ἡ μεταξὺ τῶν 4.48 μετὰ τοῦ AEB τμήματος καὶ ἡ τοῦ 448 τρι- —
 
 tg S 5. περιληφϑέν]ὔ scripsi; περιλειφϑὲν F, uulgo. .
 6. ἐμπεσούσης] swnscovonus F; postea corr. D
@@ -1031,7 +1107,8 @@ rectae ducuntur ad uerticem coni, triangulus, qui continetur a linea incidenti e
 
 sit 4BI' circulus basis coni aequicruri, uertex autem Zz/ punctum, et in circulum incidat linea ATI, et a uertice ad 4, I' puncta ducantur lineae 4, ZI. dico triagulum 4.411 minorem esse superficie coni, quae inter 44, A4/I' leas sit.")
 
-secetur 4BI' ambitus in duas partes aequales in B puncto, et ducantur 4B, ΓΒ, 4B. erunt igitur tranguli 484, BI'4 maiores triangulo A4 4I") [u.
+secetur 4BI' ambitus in duas partes aequales in
+B puncto, et ducantur 4B, ΓΒ, 4B. erunt igitur tranguli 484, BI'4 maiores triangulo A4 4I") [u.
 Eutocius]. sit igitur € spatium aequale ei spatio, quo excedunt irianguh 4B, ΒΓ 4 iriangulum 4 ZI. itaque € spatium aut minus est segmentis 4 B, BI, aut non minus. — prius sib ne minus. quoniam igitur datae sunt duae superficies, conica superficies, quae est inter lineas 4421, 248, una cum segmento AEB et triangulus 421B, eundem terminum habentes perimetrum itrianguh 421B, maior erit superficies comprehendens comprehensa [A«uf. 4]. itaque superficies co-
 
 1) Graece genetiuus legitur, qui ad uerbum κύκλον uel po-
@@ -1049,7 +1126,9 @@ ABz, BAT' τρίγωνα τοῦ 441 τριγώνου (u. Eutocius).
 
 36 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-γώνου τὸ αὐτὸ πέρας ἔχουσαι τὴν περίμετρον τοῦ τριγώνου τοῦ 4418. μείζων ἔσται ἡ περιλαμβάνουσα τῆς περιλαμβανομένης. usífov ἄρα éoviv ἡ κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν 4448 μετὰ τοῦ AEB τμή- ματος τοῦ 48Β4 τριγώνου. ὁμοίως δὲ καὶ ἡ μεταξὺ τῶν Β4Γ μετὰ τοῦ ΓΖΒ τμήματος μείξων ἐστὶν τοῦ BAT τριγώνου. ὅλη ἄρα ἡ κωνικὴ ἐπιφάνεια μετὰ τοῦ Θ χωρίου μείζων ἐστὶ τῶν εἰρημένων τριγώνων. τὰ δὲ εἰρημένα τρίγωνα ἴσα ἐστὶ τῷ τε 441 τρι- γώνῳ καὶ τῷ Θ χωρίῳ. κοινὸν ἀφῃρήσϑω τὸ O χω- οίον᾽ λοιπὴ ἄρα ἡ κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν AAT μείξων ἐστὶ τοῦ AT τριγώνου.
+γώνου τὸ αὐτὸ πέρας ἔχουσαι τὴν περίμετρον τοῦ τριγώνου τοῦ 4418. μείζων ἔσται ἡ περιλαμβάνουσα τῆς περιλαμβανομένης. usífov ἄρα éoviv ἡ κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν 4448 μετὰ τοῦ AEB τμή- ματος τοῦ 48Β4 τριγώνου. ὁμοίως δὲ καὶ ἡ μεταξὺ τῶν Β4Γ μετὰ τοῦ ΓΖΒ τμήματος μείξων ἐστὶν τοῦ
+BAT τριγώνου. ὅλη ἄρα ἡ κωνικὴ ἐπιφάνεια μετὰ τοῦ Θ χωρίου μείζων ἐστὶ τῶν εἰρημένων τριγώνων. τὰ δὲ εἰρημένα τρίγωνα ἴσα ἐστὶ τῷ τε 441 τρι- γώνῳ καὶ τῷ Θ χωρίῳ. κοινὸν ἀφῃρήσϑω τὸ O χω- οίον᾽ λοιπὴ ἄρα ἡ κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν
+AAT μείξων ἐστὶ τοῦ AT τριγώνου.
 
 ἔστω δὴ τὸ Θ ἔλασσον τῶν AB, BI' τμημάτων. τέμνοντες δὴ τὰς AB, ΒΓ περιφερείας δίχα καὶ τὰς
 
@@ -1060,7 +1139,9 @@ ABz, BAT' τρίγωνα τοῦ 441 τριγώνου (u. Eutocius).
 25
 
 τοῦ Θ χωρίου. λελείφϑω τὰ imi τῶν AE, EB, ΒΖ.
-ZI εὐθειῶν, καὶ ἐπεξεύχϑωσαν αἱ AE, AZ. πάλιν τοίνυν κατὰ τὰ αὐτὰ ἡ μὲν ἐπιφάνεια τοῦ κώνου ἡ μεταξὺ τῶν 44Ε μετὰ τοῦ ἐπὶ τῆς AE τμήματος μείζων ἐστὶ τοῦ 441Ε τριγώνου: ἡ δὲ μεταξὺ τῶν EAB μετὰ τοῦ ἐπὶ τῆς ΕΒ τμήματος μείξων ἐστὶ τοῦ EAB τριγώνου. ἡ ἄρα ἐπιφάνεια ἡ μεταξὺ τῶν 4418 μετὰ τῶν AE, ΕΒ τμημάτων μείζων ἐστὶ τῶν AZ E, ΕΒ4 τριγώνων. ἐπεὶ δὲ τὰ 4Ε4, AEB τρίγωνα μείξονά ἐστι τοῦ AB τριγώνου, καϑῶς δέδεικται, πολλῷ ἄρα ἡ ἐπιφάνεια τοῦ κώνου ἡ μεταξὺ τῶν A ZB μετὰ τῶν ἐπὶ τῶν AE, ΕΒ τμημάτων μείζων ἐστὶ τοῦ
+ZI εὐθειῶν, καὶ ἐπεξεύχϑωσαν αἱ AE, AZ. πάλιν τοίνυν κατὰ τὰ αὐτὰ ἡ μὲν ἐπιφάνεια τοῦ κώνου ἡ μεταξὺ τῶν 44Ε μετὰ τοῦ ἐπὶ τῆς AE τμήματος μείζων ἐστὶ τοῦ 441Ε τριγώνου: ἡ δὲ μεταξὺ τῶν
+EAB μετὰ τοῦ ἐπὶ τῆς ΕΒ τμήματος μείξων ἐστὶ τοῦ
+EAB τριγώνου. ἡ ἄρα ἐπιφάνεια ἡ μεταξὺ τῶν 4418 μετὰ τῶν AE, ΕΒ τμημάτων μείζων ἐστὶ τῶν AZ E, ΕΒ4 τριγώνων. ἐπεὶ δὲ τὰ 4Ε4, AEB τρίγωνα μείξονά ἐστι τοῦ AB τριγώνου, καϑῶς δέδεικται, πολλῷ ἄρα ἡ ἐπιφάνεια τοῦ κώνου ἡ μεταξὺ τῶν A ZB μετὰ τῶν ἐπὶ τῶν AE, ΕΒ τμημάτων μείζων ἐστὶ τοῦ
 
 5. δέ scripsi; cfr. Quaest. Arch. p. 145; δὴ F, uulgo.
 6. τῶν BZI'] vov A4BI' τριγωνον F, uulgo; τῶν ΒΖ, 4I' To-
@@ -1068,11 +1149,13 @@ rellius. 19. 44 ΓῚ scripsi; 448 F, uulgo; 424, 4Τ' Torellius. . 15. ἡμι�
 
 DE SPHAERA ET CYLINDRO I. ΒΥ!
 
-niea, quae est inter lineas 4 Zf, 4 B, una cum segmento AEB, maior est triangulo 4Bzf. et eodem modo coniea superficies, quae est inter lineas B, 41 Γ, una cum segmento I'ZB, maior est triangulo B41I* tota igitur superficies coniea [quae est inter lineas 421, ZT'
+niea, quae est inter lineas 4 Zf, 4 B, una cum segmento
+AEB, maior est triangulo 4Bzf. et eodem modo coniea superficies, quae est inter lineas B, 41 Γ, una cum segmento I'ZB, maior est triangulo B41I* tota igitur superficies coniea [quae est inter lineas 421, ZT'
 et ambitum A4EBZI'| una cum spatio O maior est
 iriangulis, quos commemorauimus [4B 75, BAI] sed trianguli 4 B 2, B ΖΓ aequales sunt triangulo 4 1 I' una eum spatio € [ex hypothesi] subitrahatur Θ᾽ spatium, quod commune est. itaque, quae reliqua est conica superficies, quae est inter lineas 4 Zl, ΓΖ, maior est triangulo 4I.
 
-iam sib €0 spatium minus segmentis 4B, BI. & igitur ambitus 4B, BI'in duas partes aequales seceuerimus et dimidios ambitus in duas aequales, relinquemus aliquando segmenta minora quam € spatium [prop. 6 p. 24, 1]. relinquantur segmenta, quae sunt in lineis 4E, EB, ΒΖ, ZI, et ducantur AE, 41Ζ. rursus igitur eodem modo [quo supra p. 34, 26] superficlies coni, quae est inter lineas 44, 4 Ε, cum segmento in linea 4 E posito maior est triangulo A444E, et coni superficies, quae est inter lineas EZ, Z1 B, cum segmento in EB linea posito maior est triangulo E 1B. quare superficies, quae est inter 471, 4, Β, cum segmentis 4E, EB maior est triangulis 471 E, EB Z4. sed quoniam irianguhD 4Ez1, 24 ΕΒ maiores sunt 4 B4 iriangulo [u. Eutocius, p. 34, 19], multo igitur magis superfieies conica, quae est inter lineas 471, 4, Β, cum segmentis in 4 E, EB positis maior est triangulo 4.418.
+iam sib €0 spatium minus segmentis 4B, BI. & igitur ambitus 4B, BI'in duas partes aequales seceuerimus et dimidios ambitus in duas aequales, relinquemus aliquando segmenta minora quam € spatium
+[prop. 6 p. 24, 1]. relinquantur segmenta, quae sunt in lineis 4E, EB, ΒΖ, ZI, et ducantur AE, 41Ζ. rursus igitur eodem modo [quo supra p. 34, 26] superficlies coni, quae est inter lineas 44, 4 Ε, cum segmento in linea 4 E posito maior est triangulo A444E, et coni superficies, quae est inter lineas EZ, Z1 B, cum segmento in EB linea posito maior est triangulo E 1B. quare superficies, quae est inter 471, 4, Β, cum segmentis 4E, EB maior est triangulis 471 E, EB Z4. sed quoniam irianguhD 4Ez1, 24 ΕΒ maiores sunt 4 B4 iriangulo [u. Eutocius, p. 34, 19], multo igitur magis superfieies conica, quae est inter lineas 471, 4, Β, cum segmentis in 4 E, EB positis maior est triangulo 4.418.
 
 1) Nam ex hypothesi est 8 — 4EB -- l'ZB segmentis.
 
@@ -1110,7 +1193,8 @@ uulgo; ΒΖ, 4Γ Torellius. ΒΖ, ZI'vuquevov Nizze. 6. τὸ Θ F'; corr. Torel
 
 DE SPHAERA ET CYLINDRO I. 90
 
-eodem autem modo adparet superficiem, quae inter B4, AI'lineas sit, cum segmentis in ΒΖ, ZI" positis maiorem esse triangulo Β 41. tota igitur superficies,
+eodem autem modo adparet superficiem, quae inter
+B4, AI'lineas sit, cum segmentis in ΒΖ, ZI" positis maiorem esse triangulo Β 41. tota igitur superficies,
 
 quae est inter 41, 4] Γ lineas, una cum segmentis, quae
 
@@ -1124,7 +1208,8 @@ X.
 
 81 ducuntur lineae tangentes circulum, qui basis est coni [aequicruri]?) in plano circuli positae et concurrentes, ἃ punctis autem contactus et concursus ad coni uerticem lineae ducuntur, trianguli, qui ἃ conlingentibus et lineis ad uerticem coni ductis continentur, maiores sunt superficle coni, quae ab his lineis abscinditur.
 
-sib conus, cuius basis circulus ABI, uertex autem punctum £, et ducantur lineae circulum A4 BI' contingentes in plano eodem positae, 471, I'/4, et ab E puneto, quod est uertex coni, ad 4, 7/, I' puncta ducantur lineae EA4, Ε4, EI. dico, triangulos A4 E, Z4 EI' maiores esse quam coni superficiem, quae inter lineas 4E, ΓΕ et ambitum ABI' est.
+sib conus, cuius basis circulus ABI, uertex autem punctum £, et ducantur lineae circulum A4 BI' contingentes in plano eodem positae, 471, I'/4, et ab E puneto, quod est uertex coni, ad 4, 7/, I' puncta ducantur lineae EA4, Ε4, EI. dico, triangulos A4 E,
+Z4 EI' maiores esse quam coni superficiem, quae inter lineas 4E, ΓΕ et ambitum ABI' est.
 
 1) Nam etiamsi aequalia essent segmenta spatio 9, idem
 fieret (Eucl. I xowv. ἐνν. 5); eo magis cum segmenta etiam mi-
@@ -1143,14 +1228,17 @@ nora sint.
 ἤχϑω γὰρ ἡ HBZ ἐφαπτομένη τοῦ κύκλου καὶ παράλληλος οὖσα τῇ 4Γ δίχα τμηϑείσης τῆς ABI περιφερείας κατὰ τὸ Β' καὶ ἀπὸ τῶν H, Ζ ἐπὶ τὸ E ἐπεξεύχϑωσαν αἵ H E, ΖΕ. καὶ ἐπεὶ μείζους εἰσὶν αἵ ΗΖ. A4Z τῆς HZ, κοιναὶ προδσκείσϑωσαν αἱ H A, ZI* ὅλαι ἄρα αἱ 44, 4Γ μείζους εἰσὶν τῶν AH, HZ, ZI. καὶ ἐπεὶ αἱ AE, EB, ΕΓ πλευραί εἰσιν τοῦ κώνου, ἴσαι εἰσὶν διὰ τὸ ἰσοσκελῆ εἶναι τὸν κῶνον. ὁμοίως δὲ xci κάϑετοί εἰσιν [ὡς ἐδείχϑη ἐν τῷ λήμματι]" τὰ δὲ ὑπὸ τῶν καϑέτων καὶ τῶν βάσεων τῶν AE, ΖΓΕ τριγώνων μείξονά ἐστι τῶν AHE, HEZ, ΖΕΓ τρι- γώνων. εἰσὺν γὰρ αἵ μὲν AH, ΗΖ, ΖΓ ἐλάσσους τῶν ΓΖ, 44. τὰ δὲ ὕψη αὐτῶν ἴσα [φανερὸν γάρ, ὅτι ἡ ἀπὸ τῆς χορυφῆς τοῦ ὀρϑοῦ κώνου ἐπὶ τὴν ἐπαφὴν τῆς βάσεως ἐπιξευγνυμένη κάϑετός ἐστιν ἐπὶ τὴν ἐφαπτομένην]. à δὲ μείξονά ἐστιν τὰ AEA, 4ΓΕ τρίγωνα τῶν AEH, ΗΕΖ. ΖΕΓ τριγώνων, ἔστω τὸ Θ᾽ χωρίον: τὸ δὴ Θ χωρίον ἤτοι ἔλαττόν ἐστιν τῶν περιλειμμάτων τῶν AHBK, BZI'A ἢ οὐκ ἔλαττον. ἔστω πρότερον μὴ ἔλαττον. ἐπεὶ οὖν εἰσιν ἐπιφάνειαι σύνϑετοι,. ἥ τε τῆς πυραμίδος τῆς ἐπὶ βάσεως τοῦ Η4Γ2Ζ τραπεξίου κορυφὴν ἔχουσα τὸ E καὶ ἡ κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν AEI' μετὰ τοῦ ABI τμή- ματος, καὶ πέρας ἔχουσι τὴν αὐτὴν περίμετρον τοῦ
 
 1. j om. F. 9. Agger F. 10. τῶν AE 4, 4ΓῈ τρι-
-γώνων μείζονά ἐστι om. Εἰ; suppleuit Torellius. 16. δέ] scripsi; δὴ F, uulgo. 17. τὸ Θ χωρίον: τὸ δὴ O χωρίον om. F lacuna relicta; suppleuit ed. Basil. et Cr.; iam D: τὸ Θ q00/ov: τὸ δὴ χωρίον. vo δὲ O χωρίον, sed manu 2. 18. τῶν περιλειμμάτων usque ad ἐπεὶ οὖν lm. 20 (incl) om. F lacuna relicta; suppleuit ed. Basil. (et Cr.), sed habet περιλημμάτων (περιλεμμ. Torellius) lin. 19, 4H B, BZI'lin. 19, πρῶτον et οὐκ (pro πρότερον μή) lin. 20, quos errores correxi. — 21. βάσεως]
+γώνων μείζονά ἐστι om. Εἰ; suppleuit Torellius. 16. δέ] scripsi; δὴ F, uulgo. 17. τὸ Θ χωρίον: τὸ δὴ O χωρίον om. F lacuna relicta; suppleuit ed. Basil. et Cr.; iam D: τὸ Θ q00/ov: τὸ δὴ χωρίον. vo δὲ O χωρίον, sed manu 2. 18. τῶν περιλειμμάτων usque ad ἐπεὶ οὖν lm. 20 (incl) om. F lacuna relicta; suppleuit ed. Basil. (et Cr.), sed habet περιλημμάτων
+(περιλεμμ. Torellius) lin. 19, 4H B, BZI'lin. 19, πρῶτον et οὐκ (pro πρότερον μή) lin. 20, quos errores correxi. — 21. βάσεως]
 
 DE SPHAERA ET CYLINDRO I. 41
 
 " dueatur enim Η ΒΖ linea circulum contingens et lineae 4I' parallela, ambitu A4BI'in B puncto in duas partes aequales diuiso [u. Eutocius] et ab H, Z punetis ad E punctum ducantur lineae HE, ZE. et quoniam Hz -- 427 HZ [Euc. I, 20], communes addantur H 4, ZI'lineae. itaque totae
 
 AA-- AUT AH --HZ- ZI.
-et quoniam 4E, EB, ET latera sunt coni, aequales sunt, quia conus aequicrurius est. sed eaedem etiam perpendiculares sunt [u. Eutocius ad prop. 8]. sed trianguli 4 EZ, 4T'E maiores sunt triangulis 4 H E, H EZ, ZEI"; nam ΑΗ - HE -]- ZI' bases minores sunt DL4-- 4 Abasibus, et altitudines aequales?) [tum cfr. Eucl.
+et quoniam 4E, EB, ET latera sunt coni, aequales sunt, quia conus aequicrurius est. sed eaedem etiam perpendiculares sunt [u. Eutocius ad prop. 8]. sed trianguli 4 EZ, 4T'E maiores sunt triangulis 4 H E, H EZ,
+ZEI"; nam ΑΗ - HE -]- ZI' bases minores sunt
+DL4-- 4 Abasibus, et altitudines aequales?) [tum cfr. Eucl.
 VI, 1]. quo autem spatio maiores sunt trianguli 4 E Zi, ΖΓΕ iriangulhs AEH, ΗΕΖ, ΖΕΙ͂, sit O spatium. itaque Θ᾽ spatium aut minus est spatiis relictis 4 H B K, ΒΖΓ 4?) aut non minus. sit prius ne minus. iam eum habeamus superficies coniunctas, superficiem pyramidis, cuius basis est trapezium H AT'Z, uerticem
 
 A) Archimedes sine dubio scripserat hunc fere in modum: τὰ ἄρα AEZ, 4ΓΕ τρίγωνα μείζονα cett., quod etiam usus non Archimedeus uerbi κάϑετος lin. 10 (Quaest. Arch. p. 71) significat; falsarius causam uoluit significare, sed tum postea scribendum erat: τῶν ὑπὸ τῶν καϑέτων καὶ τῶν βάσεων τῶν A H E κτλ.
@@ -1173,9 +1261,12 @@ AET' τριγώνου, δῆλον, ὡς ἡ ἐπιφάνεια τῆς πυρ
 
 χωρὶς τοῦ AEI τριγώνου μείζων ἐστὶν τῆς κωνικῆς ἐπιφανείας μετὰ τοῦ τμήματος τοῦ ABI. κοινὸν ἀφῃρήσθω τὸ ABI τμῆμα. λοιπὰ. ἄρα τὰ
 
-μετὰ τῶν ΔΗ ΒΚ, ΒΖΓ 4 περι- λειμμάτων μείζονά ἐστιν τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AE, ΕΓ. τῶν δὲ AHBK, ΒΖΓ Δ περιλειμμάτων οὐκ ἔλασ- σόν ἐστι τὸ Θ χωρίον. πολλῷ ἄρα. τὰ 488, ΗΒ κὸν τρίγωνα μετὰ τοῦ O μείζονα ἔσται τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AE, EI. ἀλλὰ τὰ AHE, ΗΕΖ, ΓΕΖ τρίγωνα μετὰ τοῦ Θ ἐστιν τὼ AEA, Ζ4ΕΓ τρίγωνα. τὰ ἄρα AEZ, A4EI' τρί- γωνα μείξονα ἔσται τῆς εἰρημένης κωνικῆς ἐπιφανείας.
+μετὰ τῶν ΔΗ ΒΚ, ΒΖΓ 4 περι- λειμμάτων μείζονά ἐστιν τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AE, ΕΓ. τῶν δὲ AHBK, ΒΖΓ Δ περιλειμμάτων οὐκ ἔλασ- σόν ἐστι τὸ Θ χωρίον. πολλῷ ἄρα. τὰ 488, ΗΒ κὸν τρίγωνα μετὰ τοῦ O μείζονα ἔσται τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AE, EI. ἀλλὰ τὰ
+AHE, ΗΕΖ, ΓΕΖ τρίγωνα μετὰ τοῦ Θ ἐστιν τὼ
+AEA, Ζ4ΕΓ τρίγωνα. τὰ ἄρα AEZ, A4EI' τρί- γωνα μείξονα ἔσται τῆς εἰρημένης κωνικῆς ἐπιφανείας.
 
-ἔστω δὴ τὸ Θ ἔλασσον τῶν περιλειμμάτων. ἀεὶ δὴ περιγράφοντες πολύγωνα περὶ τὰ τμήματα ὁμοίως δίχα τεμνομένων τῶν περιλειπομένων περιφερειῶν καὶ ἀγο- μένων ἐφαπτομένων λείψομέν τινα ἀπολείμματα, & ἔσται ἐλάσσονα τοῦ Θ χωρίου. λελείφϑω καὶ ἔστω τὰ Α ΜΚ, KNB, BEA, AOT ἐλάσσονα ὄντα τοῦ Θ χωρίου, καὶ ἐπεξεύχϑω ἐπὶ τὸ E. πάλιν δὴ φανερόν, ὅτι τὰ AH E,
+ἔστω δὴ τὸ Θ ἔλασσον τῶν περιλειμμάτων. ἀεὶ δὴ περιγράφοντες πολύγωνα περὶ τὰ τμήματα ὁμοίως δίχα τεμνομένων τῶν περιλειπομένων περιφερειῶν καὶ ἀγο- μένων ἐφαπτομένων λείψομέν τινα ἀπολείμματα, & ἔσται ἐλάσσονα τοῦ Θ χωρίου. λελείφϑω καὶ ἔστω τὰ Α ΜΚ,
+KNB, BEA, AOT ἐλάσσονα ὄντα τοῦ Θ χωρίου, καὶ ἐπεξεύχϑω ἐπὶ τὸ E. πάλιν δὴ φανερόν, ὅτι τὰ AH E,
 
 1, AET] ABI' F. — 7. περιλειμμάτων] scripsi; περιλημμ.
 F, uulgo. 11. περιλειμμάτων] scripsi; περιλιματων F; περι- λημμάτων uulgo. 17. DEZ] scripsi; om. F, uulgo ob praecedens ΗΕΖ; ZEI ed. Basil, Torellius. 21. περιλειμματων)]
@@ -1188,7 +1279,9 @@ TT
 
 DE SPHAERA ET CYLINDRO I. 43
 
-habentem E punctum, et superficiem conicam, quae est inter lineas 4E, EI, una cum segmento ABI, et terminum habeant eandem perimetrum trianguli A4 ET, adparet, superficiem pyramidis praeter triangulum 4 ET' maiorem esse conica superfieie una cum segmento ABI [λαμβ. 4]. subtrahatur segmentum 4BI' commune. itaque qui reliqui sunt trianguli 4H E, H EZ, ΖΕΙ͂ una cum spatiis relictis 4 HBK, BZI'4, maiores sunt superficie conica, quae est inter lineas 4 E, ΕΓ [Eucl I xow. évv. b]. spatium autem € non minus est spatiis relictis 4H BK, ΒΖΓ 4. itaque trianguli AHE, ΗΕΖ, ZETI' una cum spatio 9 multo maiores erunt Eacurünie coniea, quae inter lineas A E, EI' est. sed [ex hypothesi] sunt:
+habentem E punctum, et superficiem conicam, quae est inter lineas 4E, EI, una cum segmento ABI, et terminum habeant eandem perimetrum trianguli A4 ET, adparet, superficiem pyramidis praeter triangulum 4 ET' maiorem esse conica superfieie una cum segmento
+ABI [λαμβ. 4]. subtrahatur segmentum 4BI' commune. itaque qui reliqui sunt trianguli 4H E, H EZ, ΖΕΙ͂ una cum spatiis relictis 4 HBK, BZI'4, maiores sunt superficie conica, quae est inter lineas 4 E, ΕΓ [Eucl I xow. évv. b]. spatium autem € non minus est spatiis relictis 4H BK, ΒΖΓ 4. itaque trianguli AHE, ΗΕΖ, ZETI' una cum spatio 9 multo maiores erunt Eacurünie coniea, quae inter lineas A E,
+EI' est. sed [ex hypothesi] sunt:
 
 AHE -- ΗΕΖ: EZ -- 9 — AEA -- AET.
 itaque trianguli 4 E71, 4 EI' maiores erunt conica superficie, quam commemorauimus.
@@ -1225,7 +1318,11 @@ manu 1; ἀπολήμματα ed. Basil; ἀποτμήματα Torellius.
 
 μὲν ἔχουσα τὸ ΑΜΝΒΞΟΓ πολύγωνον, κορυφὴν δὲ
 
-τὸ E χωρὶς τοῦ AEI τριγώνου τῆς κωνικῆς ἐπιφα- νείας τῆς μεταξὺ τῶν ΔΕΓΓ μετὰ τοῦ 4ΒΓ' τμήματος. κοινὸν ἀφῃρήσθω τὸ ΑΒΓ τμῆμα. λοιπὰ ἄρα τὰ AEM, MEN, ΝΕΙΞ, ΞΕΟ, ΟΕΓ τρίγωνα μετὰ τῶν AMK, KNB, BEA, AOT' περιλειμμάτων μείζονα ἔσται τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AEI. ἀλλὰ τῶν μὲν εἰρημένων περιλειμμάτων μεῖζόν ἐστιν τὸ Θ χωρίον, τῶν δὲ AEM, MEN, ΝΕΙ͂. ΞΕΟ, O ET' τριγώνων μείζονα ἐδείχϑη τὰ A4EH, ΗΕΖ, ΖΕΓ τρίγωνα. πολλῷ ἄρα τὰ ΑΕΗ, ΗΕΖ. ΖΕΓ τρίγωνα μετὰ τοῦ Θ χωρίου. τουτέστι τὰ AA E, 4 ΕΓ τρίγωνα. μείξονά ἐστιν τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AETI εὐϑειῶν.
+τὸ E χωρὶς τοῦ AEI τριγώνου τῆς κωνικῆς ἐπιφα- νείας τῆς μεταξὺ τῶν ΔΕΓΓ μετὰ τοῦ 4ΒΓ' τμήματος. κοινὸν ἀφῃρήσθω τὸ ΑΒΓ τμῆμα. λοιπὰ ἄρα τὰ
+AEM, MEN, ΝΕΙΞ, ΞΕΟ, ΟΕΓ τρίγωνα μετὰ τῶν
+AMK, KNB, BEA, AOT' περιλειμμάτων μείζονα ἔσται τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν AEI. ἀλλὰ τῶν μὲν εἰρημένων περιλειμμάτων μεῖζόν ἐστιν τὸ Θ χωρίον, τῶν δὲ AEM, MEN, ΝΕΙ͂. ΞΕΟ,
+O ET' τριγώνων μείζονα ἐδείχϑη τὰ A4EH, ΗΕΖ, ΖΕΓ τρίγωνα. πολλῷ ἄρα τὰ ΑΕΗ, ΗΕΖ. ΖΕΓ τρίγωνα μετὰ τοῦ Θ χωρίου. τουτέστι τὰ AA E, 4 ΕΓ τρίγωνα. μείξονά ἐστιν τῆς κωνικῆς ἐπιφανείας τῆς μεταξὺ τῶν
+AETI εὐϑειῶν.
 
 ,
 
@@ -1247,7 +1344,12 @@ ES Tu
 
 DE SPHAERA ET CYLINDRO I. 45
 
-ducantur!). rursus igitur adparet, triangulos A4 HE, ΗΕΖ, ZEI' maiores futuros esse iriangulis 4 EM, MEN, NEX, &EO, OEI',; nam bases maiores sunt basibus [λαμβ. 2], et altitudines aequales [u. p. 41, 8]. porro autem rursus, uti supra [p. 42, 1], pyramis basim habens polygonum 4 MN ZOI, uerticem autem E punctum praeter triangulum 4 EI' superficiem maiorem habet coni superficie, quae est inter lineas A4 E, EI, cum segmento ABI'[A«uf. 4]. subtrahatur, quod eommune est segmentum ABI. itaque qui relinquuntur trianguli 4EM, MEN, NEA, SEO, OETI' cum spatiis relictis 4MK, KNB, B4, AOT, maiores erunt eoniea superficie, quae est inter lineas A4 E, ΕΓ [Euecl. I xou. évv. 5]. sed spatus relictis, quae commemorauimus, maius est spatium € [ex hypothesi], et demonstratum est, triangulis 4 EM, MEN, N E&, SEO, OEI' maiores esse triangulos AEH, ΗΕΖ, ZEI. itaque trianguli ΑΕΗ, ΗΕΖ, ΖΕΙ͂ cum O spatio, h. e. trianguli 4 4 E, 4 EI, multo maiores sunt superfiele conica, quae est inter lineas ΔΕ, EI.
+ducantur!). rursus igitur adparet, triangulos A4 HE, ΗΕΖ, ZEI' maiores futuros esse iriangulis 4 EM,
+MEN, NEX, &EO, OEI',; nam bases maiores sunt basibus [λαμβ. 2], et altitudines aequales [u. p. 41, 8]. porro autem rursus, uti supra [p. 42, 1], pyramis basim habens polygonum 4 MN ZOI, uerticem autem
+E punctum praeter triangulum 4 EI' superficiem maiorem habet coni superficie, quae est inter lineas A4 E,
+EI, cum segmento ABI'[A«uf. 4]. subtrahatur, quod eommune est segmentum ABI. itaque qui relinquuntur trianguli 4EM, MEN, NEA, SEO, OETI' cum spatiis relictis 4MK, KNB, B4, AOT, maiores erunt eoniea superficie, quae est inter lineas A4 E, ΕΓ
+[Euecl. I xou. évv. 5]. sed spatus relictis, quae commemorauimus, maius est spatium € [ex hypothesi], et demonstratum est, triangulis 4 EM, MEN, N E&, SEO,
+OEI' maiores esse triangulos AEH, ΗΕΖ, ZEI. itaque trianguli ΑΕΗ, ΗΕΖ, ΖΕΙ͂ cum O spatio, h. e. trianguli 4 4 E, 4 EI, multo maiores sunt superfiele conica, quae est inter lineas ΔΕ, EI.
 
 XI.
 
@@ -1268,7 +1370,8 @@ uerbo εὐϑεῖαι cfr. quae collegi Neue Jahrb. Suppl. XI p. 372.
 
 τευμήσϑω γὰρ ἑκατέρα: τῶν AB, Γ4 δίχα κατὰ i τὰ E, Z σημεῖα. καὶ ἐπεξεύχϑωσαν αἱ AE, EB, ΓΖ. -
 
-Z4. καὶ ἐπεὶ α AE, EB τῆς AB [διαμέτρου] μεί- ζους εἰσίν, καί ἐστιν ἰσούψη τὰ παραλληλόγραμμα τὰ ἐπ᾿ αὐτῶν, μείξονα οὖν ἐστιν. τὰ παραλληλύγραμμα, ὧν [αἴ βάσεις μὲν αἱ AE, ΕΒ, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τοῦ 4847 παραλληλογράμμου. τένι ἄρα μείζονά ἐστιν; ἔστω τῷ Η χωρίῳ. τὸ δὴ H χωρίον ἤτοι ἔλασσον τῶν AE, EB, ΓΖ. ZA ἐπιπέδων ἐστὶ τμημάτων ἢ οὐκ ἔλασσον. ἔστω πρότερον μὴ ἔλασσον. καὶ ἐπεὶ ἡ ἀποτεμνομένη κυλινδρικὴ ἐπι- φάνεια ὑπὸ τῶν AI, Bz εὐϑειῶν καὶ τὰ 4ΕΒ. DUZA4 τμήματα πέρας ἔχει τὸ τοῦ 4ΓΒ 4 παρ- αλληλογράμμου. ἐπίπεδον. ἀλλὰ καὶ ἡ συγκειμένη ἐπιφάνεια ἐκ τῶν “παραλληλογράμμων, ὧν βά- ὅεις μὲν α AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, καὶ τῶν AEB, UZzZA τριγώνων πέρας ἔχει τὸ τοῦ 48Β4Γ παραλληλογράμ- μου ἐπίπεδον. καὶ ἡ ἑτέρα τὴν ἑτέραν περιλαμβάνει, καὶ ἀμφότεραι ἐπὶ τὰ αὐτὰ κοῖλαί εἰσιν. μείζων οὖν ἐστιν ἡ
+Z4. καὶ ἐπεὶ α AE, EB τῆς AB [διαμέτρου] μεί- ζους εἰσίν, καί ἐστιν ἰσούψη τὰ παραλληλόγραμμα τὰ ἐπ᾿ αὐτῶν, μείξονα οὖν ἐστιν. τὰ παραλληλύγραμμα, ὧν [αἴ βάσεις μὲν αἱ AE, ΕΒ, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τοῦ 4847 παραλληλογράμμου. τένι ἄρα μείζονά ἐστιν; ἔστω τῷ Η χωρίῳ. τὸ δὴ H χωρίον ἤτοι ἔλασσον τῶν AE, EB, ΓΖ. ZA ἐπιπέδων ἐστὶ τμημάτων ἢ οὐκ ἔλασσον. ἔστω πρότερον μὴ ἔλασσον. καὶ ἐπεὶ ἡ ἀποτεμνομένη κυλινδρικὴ ἐπι- φάνεια ὑπὸ τῶν AI, Bz εὐϑειῶν καὶ τὰ 4ΕΒ. DUZA4 τμήματα πέρας ἔχει τὸ τοῦ 4ΓΒ 4 παρ- αλληλογράμμου. ἐπίπεδον. ἀλλὰ καὶ ἡ συγκειμένη ἐπιφάνεια ἐκ τῶν “παραλληλογράμμων, ὧν βά- ὅεις μὲν α AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, καὶ τῶν
+AEB, UZzZA τριγώνων πέρας ἔχει τὸ τοῦ 48Β4Γ παραλληλογράμ- μου ἐπίπεδον. καὶ ἡ ἑτέρα τὴν ἑτέραν περιλαμβάνει, καὶ ἀμφότεραι ἐπὶ τὰ αὐτὰ κοῖλαί εἰσιν. μείζων οὖν ἐστιν ἡ
 
 2. AI'A4B Torellius. 4. I'Z] περιφερειῶν add. ed. Ba-
 sil., Torellius. 6. διαμέτρου, per se falsum, sed ad € codicum adcommodatum, om. ed. Basil, Torellius. 9. αἴ deleo. βάσεις] Bec cum compendio syllabae wg uel mc F.
@@ -1277,7 +1380,11 @@ sil., Torellius. 6. διαμέτρου, per se falsum, sed ad € codicum adcomm
 
 DE SPHAERA ET CYLINDRO 1. 41
 
-BA. dico, superficiem cylindrieam lineis AI, B abseisam maiorem esse parallelogrammo A4I'B Z4. secetur enim uterque [ambitus]') 4B, ΓΩ͂ in duas partes aequales punctis E, Z, et ducantur lineae A4E, EB, ΓΖ, Z4. et quoniam AE -F- EB AB [Eucl. 1, 20], et parallelogramma in iis posita eandem habent altitudinem [quia rectus est cylindrus], parallelogramma igitur, quorum bases sunt lineae AE, EB, altitudo uero eadem, quae cylindri est, maiora sunt ABAT parallelogrammo [Eucl. VI, 1]. quo autem spatio maiora sunt, sit H spatium.) Itaque spatium H aut minus est segmentis planis 4E, EB, ΓΖ, Z A, aub non minus. prius sit ne minus. et quoniam superfieies cylindriea lineis 4, Bzf/ abscisa cum segmentis A4EB, ΓΖ4 terminum habet planum parallelogrammi .A4I'Bz/, superficies autem ex parallelogrammis, quorum bases sunt AE, EB lineae, altitudo autem eadem, quae cylindri est, et ex triangulis AEB, Il'Z4 composita et ipsa terminum habet planum parallelogrammi 4B ZI, et altera alteram comprehendit, et utraque in eandem partem «caua est,
+BA. dico, superficiem cylindrieam lineis AI, B abseisam maiorem esse parallelogrammo A4I'B Z4. secetur enim uterque [ambitus]') 4B, ΓΩ͂ in duas partes aequales punctis E, Z, et ducantur lineae A4E,
+EB, ΓΖ, Z4. et quoniam AE -F- EB AB [Eucl. 1, 20], et parallelogramma in iis posita eandem habent altitudinem [quia rectus est cylindrus], parallelogramma igitur, quorum bases sunt lineae AE, EB, altitudo uero eadem, quae cylindri est, maiora sunt
+ ABAT parallelogrammo [Eucl. VI, 1]. quo autem spatio maiora sunt, sit H spatium.) Itaque spatium
+H aut minus est segmentis planis 4E, EB, ΓΖ, Z A, aub non minus. prius sit ne minus. et quoniam superfieies cylindriea lineis 4, Bzf/ abscisa cum segmentis A4EB, ΓΖ4 terminum habet planum parallelogrammi .A4I'Bz/, superficies autem ex parallelogrammis, quorum bases sunt AE, EB lineae, altitudo autem eadem, quae cylindri est, et ex triangulis
+AEB, Il'Z4 composita et ipsa terminum habet planum parallelogrammi 4B ZI, et altera alteram comprehendit, et utraque in eandem partem «caua est,
 
 1) Hoe uerbum Archimedes ipse uix omiserat, praesertim
 cum eo non addito 4B, I'4 necessario de lineis rectis acciperentur.
@@ -1316,10 +1423,13 @@ ias κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν ΑΓ, ΒΖ εὐ�
 
 Η χωρίῳ. λοιπὴ ἄρα ἡ ἀποτεμνομένη κυλινδρικὴ ἐπι- φάνεια ὑπὸ τῶν AI, Β4 εὐϑειῶν Mies ἐστὶ τοῦ 4Γ8Β4 παραλληλογράμμου.
 
-ἀλλὰ δὴ ἔστω ἔλασσον τὸ Η quigtont τῶν AE, EB, ΓΖ. Ζ4 ἐπιπέδων τμημάτων" xoi τετμήσϑω ἑκάστη τῶν AE, EB, ΓΖ, ZA περιφερειῶν δίχα. κατὰ τὰ O, K, A, M σημεῖα. καὶ ἐπεξεύχϑωσαν αἴ A40, ΘΕ, EK, KB, ΓΑ, AZ, ΖΜ, ΜΖ [τῶν δὲ AE, ΕΒ, ΓΖ, Ζ4 ἄρα ἐπιπέδων τμημάτων ἀφαιρεῖται οὐκ ἔλασσον ἢ τὸ ἥμισυ τὰ 4ΘΕ, EKB, I'AZ, ZMA τρίγωνα]. τούτου οὖν ἑξῆς γινομένου καταλειφϑήσεταί τινα τμή- ματα. ἃ ἔσται ἐλάσσονα τοῦ Η χωρίου. καταλελείφϑω καὶ ἔστω τὰ 40, ΘΕ, EK, ΚΒ, ΓΑ, AZ, ZM, ΜΖ.
+ἀλλὰ δὴ ἔστω ἔλασσον τὸ Η quigtont τῶν AE, EB, ΓΖ. Ζ4 ἐπιπέδων τμημάτων" xoi τετμήσϑω ἑκάστη τῶν AE, EB, ΓΖ, ZA περιφερειῶν δίχα. κατὰ τὰ
+O, K, A, M σημεῖα. καὶ ἐπεξεύχϑωσαν αἴ A40, ΘΕ,
+EK, KB, ΓΑ, AZ, ΖΜ, ΜΖ [τῶν δὲ AE, ΕΒ, ΓΖ, Ζ4 ἄρα ἐπιπέδων τμημάτων ἀφαιρεῖται οὐκ ἔλασσον ἢ τὸ ἥμισυ τὰ 4ΘΕ, EKB, I'AZ, ZMA τρίγωνα]. τούτου οὖν ἑξῆς γινομένου καταλειφϑήσεταί τινα τμή- ματα. ἃ ἔσται ἐλάσσονα τοῦ Η χωρίου. καταλελείφϑω καὶ ἔστω τὰ 40, ΘΕ, EK, ΚΒ, ΓΑ, AZ, ZM, ΜΖ.
 
 4. αἴ] deleo. βάσεις] βασ cum compendio ἐς uel ss F.
-10] vo F. αὐτό] «vro F, sed corr. man. 1. 6. ἀφαιρησϑω F; corr. Torellius. AEÉ] EB F. 8. εὐϑειῶν] ευϑεια F.
+10] vo F. αὐτό] «vro F, sed corr. man. 1. 6. ἀφαιρησϑω
+F; corr. Torellius. AEÉ] EB F. 8. εὐϑειῶν] ευϑεια F.
 10. βάσεις ut lin. 4 F. 11: τῷ] om. F; corr. A B.
 12. βάσεις] βασις ἘΠ; corr. BD. αὐτὸ τῷ] scripsi ex B; τῷ
 om. F, uulgo. 13. ΑΓΒ Torellus. 16. 4ΓΖΒ Torellius.
@@ -1328,14 +1438,23 @@ om. F, uulgo. 13. ΑΓΒ Torellus. 16. 4ΓΖΒ Torellius.
 
 DE SPHAERA ET CYLINDRO I. 49
 
-maior igitur est superficies cylindrica lineis AI', ΒΖ abscisa cum segmentis planis 4EB, I'Z4, quam superfieies ex parallelogrammis, quorum bases sunt AE, EB lineae, altitudo autem eadem, quae cylindri est, et triangulis 4EB, ΓΖ 4, composita [λαμβ. 4]. subtrahantur trianguli 4EB, ΓΖ 4 communes. itaque quae relinquitur superficies cylindriea lineis ΑΓ, B4 abscisa cum segmentis planis AE, EB, ΓΖ, ZZ, maior est superficie ex parallelogrammis composita, quorum bases sunt lineae AE, EB, altitudo autem eadem, quae cylindri est. haec autem parallelogramma aequalia sunt parallelogrammo AI'Bzf una cum spatio H [ex hypothesi itaque quae relinquitur superfieies cylindricea lineis AI, Bf abscisa, maior est parallelogrammo .A41I'B zt.)
+maior igitur est superficies cylindrica lineis AI', ΒΖ abscisa cum segmentis planis 4EB, I'Z4, quam superfieies ex parallelogrammis, quorum bases sunt
+AE, EB lineae, altitudo autem eadem, quae cylindri est, et triangulis 4EB, ΓΖ 4, composita [λαμβ. 4]. subtrahantur trianguli 4EB, ΓΖ 4 communes. itaque quae relinquitur superficies cylindriea lineis ΑΓ, B4 abscisa cum segmentis planis AE, EB, ΓΖ, ZZ, maior est superficie ex parallelogrammis composita, quorum bases sunt lineae AE, EB, altitudo autem eadem, quae cylindri est. haec autem parallelogramma aequalia sunt parallelogrammo AI'Bzf una cum spatio H [ex hypothesi itaque quae relinquitur superfieies cylindricea lineis AI, Bf abscisa, maior est parallelogrammo .A41I'B zt.)
 
-sed rursus sit spatium H minus segmentis planis AE, EB, ΓΖ, Z4. et secentur ambitus 4E, EB, ΓΖ, Z2 omnes in duas partes aequales punctis 0, Καὶ, A4, M, et ducantur lineae 40, OE, EK, KB, Γἅ, AZ, ZM, M^) quod si deinceps fecerimus, relinquentur segmenta quaedam, quae minora erunt spatio H.  relinquantur et sint 40, OE, EK, KB, U'4, AZ, ΖΜ, MA segmenta. similiter igitur?) demonstrabimus paralle-
+sed rursus sit spatium H minus segmentis planis
+AE, EB, ΓΖ, Z4. et secentur ambitus 4E, EB, ΓΖ,
+Z2 omnes in duas partes aequales punctis 0, Καὶ, A4, M, et ducantur lineae 40, OE, EK, KB, Γἅ, AZ, ZM,
+M^) quod si deinceps fecerimus, relinquentur segmenta quaedam, quae minora erunt spatio H.  relinquantur et sint 40, OE, EK, KB, U'4, AZ, ΖΜ, MA segmenta. similiter igitur?) demonstrabimus paralle-
 
 1) Quia ex hypothesi H — ΜῈ - EB -ἰ ΓΖ - Ζ4 seg-
 mentis. |
 2) Uerba, quae sequuntur: τῶν δέ lin. 21 --- τρέγωνα lin.
-23 subditiua sunt. Archimedes tacite usus erat prop. 6 p. 24, 6, ubi de eà ipsa re, de qua in uerbis subditius agitur, Euclides citatur, demonstratione propria non addita; nec apud Archimedem quidquam inuenitur, unde colligatur AGE - EKB - DAZ-ZMAS 4(AE-EEB-- TZ 4- Z4). praeterea offendunt particulae δέ et ἄρα coniunctae.
+23 subditiua sunt. Archimedes tacite usus erat prop. 6 p. 24,
+6, ubi de eà ipsa re, de qua in uerbis subditius agitur,
+Euclides citatur, demonstratione propria non addita; nec apud
+Archimedem quidquam inuenitur, unde colligatur
+AGE - EKB - DAZ-ZMAS 4(AE-EEB-- TZ 4- Z4).
+praeterea offendunt particulae δέ et ἄρα coniunctae.
 
 3) Se. ac supra p. 46, 8 ex Eucl. I, 20; VI, 1.
 
@@ -1353,7 +1472,11 @@ Archimedes, ed. Heiberg. I. Δ
 
 50 ΠΕΡῚ ΣΦΑΙΡΑΣ KAI KTAINAPOT Δ΄.
 
-ὁμοίως δὴ δείξομεν. ὅτι τὰ παραλληλόγραμμα, ὧν βάσεις uiv α 4Θ, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ xv-λίνδρῳ, μείζονα ἔσται τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίν- δρῷ. καὶ ἐπεὶ ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, B4 εὐθειῶν καὶ τὰ AEB, ΓΖΖΩ͂ ἐπέ. πεδὰ τμήματα πέρας ἔχει τὸ τοῦ 4ΓΒ 4 παραλληλο- γράμμου ἐπίπεδον. ἀλλὰ καὶ ἡ συγκειμένη ἐπιφάνεια ἐκ τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ AO, OE, EK, ΚΒ, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, καὶ τῶν AOEKB, ΓΑΖΜ4Ζ εὐθϑυγράμμων, κοινὰ ἀφ- ῃρήσϑω τὰ A4OEKB, l'AZMA εὐθύγραμμα λοιπὴ ἄρα ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐϑειῶν καὶ τὰ A40, OE, EK, KB, I A, AZ, ΖΜ, MA ἐπίπεδα τμήματα μείξονά ἐστιν τῆς συγκειμένης ἐπιφανείας ἐκ τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ A0, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τὰ δὲ παραλληλόγραμμα, ὧν βά- σεις μὲν αἱ 40, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, μείζονά ἐστιν τῶν παραλληλογράμμων, ὧν βάσεις μὲν α AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ xvALv-δρῳ᾽ καὶ ἡ ἀποτεμνομένη ἄρὰ κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐθειῶν καὶ τὰ AO, ΘΕ, EK, KB, UA, AZ, ΖΜ, ΜΖ ἐπίπεδα τμήματα μείζονά ἐστιν τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἵ AE,
+ὁμοίως δὴ δείξομεν. ὅτι τὰ παραλληλόγραμμα, ὧν βάσεις uiv α 4Θ, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ xv-λίνδρῳ, μείζονα ἔσται τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίν- δρῷ. καὶ ἐπεὶ ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, B4 εὐθειῶν καὶ τὰ AEB, ΓΖΖΩ͂ ἐπέ. πεδὰ τμήματα πέρας ἔχει τὸ τοῦ 4ΓΒ 4 παραλληλο- γράμμου ἐπίπεδον. ἀλλὰ καὶ ἡ συγκειμένη ἐπιφάνεια ἐκ τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ AO,
+OE, EK, ΚΒ, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, καὶ τῶν AOEKB, ΓΑΖΜ4Ζ εὐθϑυγράμμων, κοινὰ ἀφ- ῃρήσϑω τὰ A4OEKB, l'AZMA εὐθύγραμμα λοιπὴ ἄρα ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν
+AI, Β4 εὐϑειῶν καὶ τὰ A40, OE, EK, KB, I A,
+AZ, ΖΜ, MA ἐπίπεδα τμήματα μείξονά ἐστιν τῆς συγκειμένης ἐπιφανείας ἐκ τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἱ A0, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τὰ δὲ παραλληλόγραμμα, ὧν βά- σεις μὲν αἱ 40, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, μείζονά ἐστιν τῶν παραλληλογράμμων, ὧν βάσεις μὲν α AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ xvALv-δρῳ᾽ καὶ ἡ ἀποτεμνομένη ἄρὰ κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐθειῶν καὶ τὰ AO, ΘΕ, EK,
+KB, UA, AZ, ΖΜ, ΜΖ ἐπίπεδα τμήματα μείζονά ἐστιν τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἵ AE,
 
 1. τῶν παραλληλογραμμῶὼν F; corr. ed. Basil. βασις F;
 
@@ -1371,7 +1494,12 @@ FE; eorr. BD.
 
 DE SPHAERA ET CYLINDRO I. 51
 
-logramma, quorum bases sint 40, O E, EK, K B, altitudo autem eadem, quae cylindri est, maiora futura esse parallelogrammis, quorum bases sint lineae AE, EB, altitudo autem eadem, quae cylindri est. et quoniam superficies cylindrica lineis AI; B abscisa cum segmentis planis 4 ΕΒ, ΓΖ 4 terminum habet planum parallelogrammi “ΓΒ 21, superficies autem ex parallelogrammis, quorum bases sunt lineae 40, ΘΕ, EK, KB, altitudo autem eadem, quae cylindri est, et figuris rectilineis 40 EK B, I'AZM 4 composita [et ipsa terminum habet planum parallelogrammi A4 ΓΒ Ζ,, maior igitur est superficies cylindriea lineis AI, B abscisa cum segmentis planis 4 ΕΒ, ΓΖ 4 superficie ex parallelogrammis, quorum bases sunt lineae 446, OE, EK, KB, altitudo autem eadem, quae cylindri est, et figuris rectilineis 40 EK B, I'AZMA composita (λαμβ. 4)].')  subtrahantur figurae 46ΘΕ KB, I'AZMz communes. itaque quae relinquitur superfieies cylindrica lineis 41, Β 4] abscisa cum segmentis planus 40, OE, EK, KB, ΓΑ, AZ, ΖΜ, MA, maior est superficie cylindriea ex parallelogrammis composita, quorum bases sunt lineae 40, ΘΕ, EK, KB, altitudo autem eadem, quae cylindri est. haec autem parallelogramma maiora sunt parallelogrammis, quorum bases sunt lieae AE, EB, altitudo autem
+logramma, quorum bases sint 40, O E, EK, K B, altitudo autem eadem, quae cylindri est, maiora futura esse parallelogrammis, quorum bases sint lineae AE,
+EB, altitudo autem eadem, quae cylindri est. et quoniam superficies cylindrica lineis AI; B abscisa cum segmentis planis 4 ΕΒ, ΓΖ 4 terminum habet planum parallelogrammi “ΓΒ 21, superficies autem ex parallelogrammis, quorum bases sunt lineae 40, ΘΕ, EK,
+KB, altitudo autem eadem, quae cylindri est, et figuris rectilineis 40 EK B, I'AZM 4 composita [et ipsa terminum habet planum parallelogrammi A4 ΓΒ Ζ,, maior igitur est superficies cylindriea lineis AI, B abscisa cum segmentis planis 4 ΕΒ, ΓΖ 4 superficie ex parallelogrammis, quorum bases sunt lineae 446,
+OE, EK, KB, altitudo autem eadem, quae cylindri est, et figuris rectilineis 40 EK B, I'AZMA composita (λαμβ. 4)].')  subtrahantur figurae 46ΘΕ KB,
+I'AZMz communes. itaque quae relinquitur superfieies cylindrica lineis 41, Β 4] abscisa cum segmentis planus 40, OE, EK, KB, ΓΑ, AZ, ΖΜ, MA, maior est superficie cylindriea ex parallelogrammis composita, quorum bases sunt lineae 40, ΘΕ, EK,
+KB, altitudo autem eadem, quae cylindri est. haec autem parallelogramma maiora sunt parallelogrammis, quorum bases sunt lieae AE, EB, altitudo autem
 | 1) Post εὐϑυγράμμων lin. 11 aut a transscriptore aut a libra-
 ris haec fere omissa esse puto: πέρας ἔχει τὸ τοῦ 4ΓΒΖΩ͂ παραλληλογράμμου ἐπίπεδον, “μείζων ovv ἐστιν ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐϑειῶν καὶ τὰ A E B, ΓΖ4 ἐπίπεδα τμήματα τῆς συγκειμένης ἐπιφανείας ἔκ τῶν παραλληλογράμμων, ὧν βάσεις μὲν αἴ 40, OE, EK, KB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, καὶ τῶν AO EK B, TAZMA εὐϑυ- γράμμων (cfr. p. 46—48).
 A*
@@ -1386,7 +1514,8 @@ A*
 
 592 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τὰ δὲ παραλ- ληλόγφραμμα, ὧν βάσεις μὲν αἱ AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, ἴσα ἐστὶν τῷ 4 4 ΓΒ παραλληλο- γράμμῳ καὶ τῷ H χωρίῳ᾽ καὶ ἡ ἀποτεμνομένη ἄρα κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐϑειῶν καὶ τὰ 40, OE, EK, KB, ΓΑ, AZ, ΖΜ, MA ἐπίπεδα τμήματα μείζονά ἐστιν τοῦ 4ΓΒ 4 παραλληλογράμμου καὶ τοῦ Η χωρίου. ἀφαιρεϑέντων δὲ τὰ A40, OE, EK, ΚΒ, Γ4, AZ, ZM, MZ τμήματα τοῦ Η χωρίου. ἐλάσσονα. λοιπὴ ἄρα ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφά- veux ὑπὸ τῶν AI, Β4 εὐϑειῶν μείζων ἐστὶν τοῦ 43“ΓΒ 4 παραλληλογράμμου.
+EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ. τὰ δὲ παραλ- ληλόγφραμμα, ὧν βάσεις μὲν αἱ AE, EB, ὕψος δὲ τὸ αὐτὸ τῷ κυλίνδρῳ, ἴσα ἐστὶν τῷ 4 4 ΓΒ παραλληλο- γράμμῳ καὶ τῷ H χωρίῳ᾽ καὶ ἡ ἀποτεμνομένη ἄρα κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν AI, Β4 εὐϑειῶν καὶ τὰ 40, OE, EK, KB, ΓΑ, AZ, ΖΜ, MA ἐπίπεδα τμήματα μείζονά ἐστιν τοῦ 4ΓΒ 4 παραλληλογράμμου καὶ τοῦ Η χωρίου. ἀφαιρεϑέντων δὲ τὰ A40, OE,
+EK, ΚΒ, Γ4, AZ, ZM, MZ τμήματα τοῦ Η χωρίου. ἐλάσσονα. λοιπὴ ἄρα ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφά- veux ὑπὸ τῶν AI, Β4 εὐϑειῶν μείζων ἐστὶν τοῦ 43“ΓΒ 4 παραλληλογράμμου.
 
 ιβ΄.
 
@@ -1410,7 +1539,8 @@ HU - - E e ἢ καὶ ἔστωσαν iv τῇ ἐπιφανείᾳ αὐτο�
 
 2. βασις F. 8. 4248] FB*; AA4BI' C*; AI'Z24B uulgo. -
 
-παραλληλογραμμαὰ FC. 8. ἀφαιρεϑέντων] scripsi; ἀφαιρεϑεντα, F, uulgo. 10. λοιπὸν F; corr. B. 12. AI'AB Torellius. —
+παραλληλογραμμαὰ FC. 8. ἀφαιρεϑέντων] scripsi; ἀφαιρεϑεντα,
+F, uulgo. 10. λοιπὸν F; corr. B. 12. AI'AB Torellius. —
 18. ιγ΄ F. 16. βάσεις] βασ cum compendio ἐς uel ἧς F ; corr. D. -
 
 at dco
@@ -1422,13 +1552,16 @@ ocu XS il i
 
 DE SPHAERA ET CYLINDRO I. 53
 
-eadem, quae cylindri est. itaque etiam superficies cylindriea lineis 4I, B2 abscisa et segmenta plana A40, OE, EK, KB, UA, AZ, ΖΜ, Mz maiora sunt parallelogrammis, quorum bases sunt 4 E, EB lineae, altitudo autem eadem, quae cylindri est. haec autem parallelogramma aequalia sunt parallelogrammo “ΓΒ et spatio H [ex hypothesi] itaque etiam superficies cylindrica lineis 41, Β 4 abscisa cum segmentis planis 40, OE, EK, KB, IA, AZ, ΖΜ, MZ maior est parallelogrammo 41I'Bzf cum H spatio. subtrahantur autem segmenta 40, ΘΕ, EK, KB, L'A, AZ, ΖΜ, M. minora spatio H [p. 48, 25]. itaque quae relinquitur superficies cylindrica lineis AI', B1 abscisa, maior est parallelogrammo 48 Z.
+eadem, quae cylindri est. itaque etiam superficies cylindriea lineis 4I, B2 abscisa et segmenta plana
+A40, OE, EK, KB, UA, AZ, ΖΜ, Mz maiora sunt parallelogrammis, quorum bases sunt 4 E, EB lineae, altitudo autem eadem, quae cylindri est. haec autem parallelogramma aequalia sunt parallelogrammo “ΓΒ et spatio H [ex hypothesi] itaque etiam superficies cylindrica lineis 41, Β 4 abscisa cum segmentis planis 40, OE, EK, KB, IA, AZ, ΖΜ, MZ maior est parallelogrammo 41I'Bzf cum H spatio. subtrahantur autem segmenta 40, ΘΕ, EK, KB, L'A, AZ, ΖΜ,
+M. minora spatio H [p. 48, 25]. itaque quae relinquitur superficies cylindrica lineis AI', B1 abscisa, maior est parallelogrammo 48 Z.
 
 XII.
 
 ΟῚ in superficie cylindri recti duae lineae datae sunt, et a terminis linearum ducuntur lineae circulos contingentes, qui bases sunt cylindri, in plano circulorum positae, et concurrunt!)  parallelogramma, quae lineis contingentibus et lateribus cylindri continentur, maiora erunt superficie cylindri, quae inter lineas est in superficie cylindri ductas.
 
-sib cireulus A4BI' basis cylindri recti, et in superfieie eius duae lineae datae sint, quarum termini sint A4, I' puncta. ab 4, I' autem punctis ducantur lineae cireulum contingentes in eodem plano positae, et concurrant in puncto H. fingantur autem etiam in altera
+sib cireulus A4BI' basis cylindri recti, et in superfieie eius duae lineae datae sint, quarum termini sint
+A4, I' puncta. ab 4, I' autem punctis ducantur lineae cireulum contingentes in eodem plano positae, et concurrant in puncto H. fingantur autem etiam in altera
 
 1) Prop. 10 p. 38, 13 erat: καὶ συμπίπτουσαι.
 
@@ -1444,7 +1577,11 @@ DA ΠΕΡῚ Z$AIPAX ΚΑΙ KTAINAPOT Α΄.
 
 ἑτέρᾳ βάσει τοῦ κυλίνδρου ἀπὸ τῶν περάτων τῶν ἐν τῇ ἐπιφανείᾳ εὐϑεῖαι ἠγμέναι ἐπιψαύουσαι τοῦ κύκλου. δεικτέον, ὅτι τὰ παραλληλόγραμμα τὰ περιεχόμενα ὑπὸ τῶν ἐπιψαυουσῶν καὶ τῶν πλευρῶν τοῦ κυλίνδρου μείζονα ἐστι τῆς κατὰ τὴν ABI "oi ἐπιφα- νείας τοῦ πυλίνδρῦν:
 
-ἤχϑω γὰρ ἡ EZ ἐπιψαύουσα, καὶ ἀπὸ τῶν E, Ζ σημείων ἤχϑωσάν τινες εὐϑεῖαι παρὰ τὸν ἄξονα τοῦ κυλίνδρου ἕως τῆς ἐπιφανείας τῆς ἑτέρας βάσεως. τὰ δὴ παραλληλόγραμμα τὰ περιεχόμενα ὑπὸ τῶν AH, ΗΓ καὶ τῶν πλευρῶν τοῦ κυλίνδρου μείζονα ἐστι τῶν παραλληλογράμμων τῶν περιεχομένων ὑπό ve τῶν 4 E, ΕΖ, 2Γ καὶ τῆς πλευ- ρᾶς τοῦ κυλίνδρου [ἐπεὶ γὰρ «6 EH, HZ τῆς EZ μείζους εἰσίν, κοι- ναὶ προσχείσϑωσαν αἱ AE, ZI. ὅλαι ἄρα αἱ HA, ΗΓ μείξους εἰσὶν τῶν AE, EZ, ZI]. à δὴ μείζονά ἐστιν, ἔστω τὸ Καὶ χωρίον. τοῦ δὴ Κὶ χωρίου τὸ ἥμισυ ἤτοι μεῖξόν ἐστι τῶν δχη- μάτων τῶν περιεχομέ- vov ὑπὸ τῶν AE, EZ, ZI εὐϑειῶν καὶ τῶν A 4, 248. ΒΘ, ΘΓ περιφερειῶν
+ἤχϑω γὰρ ἡ EZ ἐπιψαύουσα, καὶ ἀπὸ τῶν E, Ζ σημείων ἤχϑωσάν τινες εὐϑεῖαι παρὰ τὸν ἄξονα τοῦ κυλίνδρου ἕως τῆς ἐπιφανείας τῆς ἑτέρας βάσεως. τὰ δὴ παραλληλόγραμμα τὰ περιεχόμενα ὑπὸ τῶν AH, ΗΓ καὶ τῶν πλευρῶν τοῦ κυλίνδρου μείζονα ἐστι τῶν παραλληλογράμμων τῶν περιεχομένων ὑπό ve τῶν 4 E, ΕΖ, 2Γ καὶ τῆς πλευ- ρᾶς τοῦ κυλίνδρου [ἐπεὶ γὰρ «6 EH, HZ τῆς
+EZ μείζους εἰσίν, κοι- ναὶ προσχείσϑωσαν αἱ
+AE, ZI. ὅλαι ἄρα αἱ
+HA, ΗΓ μείξους εἰσὶν τῶν AE, EZ, ZI]. à δὴ μείζονά ἐστιν, ἔστω τὸ Καὶ χωρίον. τοῦ δὴ Κὶ χωρίου τὸ ἥμισυ ἤτοι μεῖξόν ἐστι τῶν δχη- μάτων τῶν περιεχομέ- vov ὑπὸ τῶν AE, EZ,
+ZI εὐϑειῶν καὶ τῶν A 4, 248. ΒΘ, ΘΓ περιφερειῶν
 
 1. περάτων τῶν] τῶν om. F; corr. Torellius. 2. Post ἐπι-
 φανείᾳ fortasse addendum est εὐθειῶν, cogitatione saltem.
@@ -1455,7 +1592,10 @@ DE SPHAERA ET CXLINDRO I. δῦ
 
 basi eylindri a terminis linearum in superficie ductarum lineae cireulum contingentes ductae. demonstrandum, parallelogramma, quae lineis contingentibus et lateribus eylindri contineantur, maiora esse superficie cylindriea in ambitu 4 BI' posita.
 
-dueatur enim EZ linea contingens!), et ἃ punctis E, Z dueantur lineae axi cylindri parallelae usque ad?) superficiem?) alterius basis. itaque parallelogramma, quae leis 4H, HI' et lateribus cylindri continentur, maiora sunt parallelogrammis, quae lineis 4E, EZ, ZI' et latere cylindri continentur. quo igitur maiora sunt spatio, sib K spatium. itaque dimidium spatii Καὶ aut maius est figuris, quae lineis A4 E, EZ, ZI' et arcubus 44, 4B, BO, OT' continentur, aut non maius. sit prius maius. superficiei autem, quae composita est ex parallelogrammis in lineis 4E, EZ,
+dueatur enim EZ linea contingens!), et ἃ punctis
+E, Z dueantur lineae axi cylindri parallelae usque ad?) superficiem?) alterius basis. itaque parallelogramma, quae leis 4H, HI' et lateribus cylindri continentur, maiora sunt parallelogrammis, quae lineis 4E, EZ,
+ZI' et latere cylindri continentur. quo igitur maiora sunt spatio, sib K spatium. itaque dimidium spatii Καὶ aut maius est figuris, quae lineis A4 E, EZ,
+ZI' et arcubus 44, 4B, BO, OT' continentur, aut non maius. sit prius maius. superficiei autem, quae composita est ex parallelogrammis in lineis 4E, EZ,
 
 1) Post ἐπιψαύουσα lin. 7 Nizze addi uult: δέχα τμηϑεί-
 σης τῆς ABI περιφερείας κατὰ τὸ B, et fortasse sic scripserat . Archimedes.
@@ -1477,7 +1617,8 @@ HU HPELUECUEEZULFP itaque cum altitudo eadem sit, parallelogramma, quorum bases 
 Ul ELA E , P - x 2 , " |
 ἡ ov. ἔστω πρότερον μεῖξον. τῆς δὲ ἐπιφανείας τῆς
 
-συγκειμένης ἐκ τῶν παραλληλογράμμων τῶν κατὰ τὰς AE, EZ, 2Γ καὶ τοῦ 4ΕΖΓ τραπεξίου. καὶ τοῦ κατεναντίον αὐτοῦ ἐν τῇ ἑτέρᾳ βάσει τοῦ κυλίνδρου πέρας ἐστὶν ἡ περίμετρος τοῦ παραλληλογράμμου τοῦ κατὰ τὴν AI. ἔστιν δὲ καὶ τῆς ἐπιφανείας τῆς συγ-
+συγκειμένης ἐκ τῶν παραλληλογράμμων τῶν κατὰ τὰς
+AE, EZ, 2Γ καὶ τοῦ 4ΕΖΓ τραπεξίου. καὶ τοῦ κατεναντίον αὐτοῦ ἐν τῇ ἑτέρᾳ βάσει τοῦ κυλίνδρου πέρας ἐστὶν ἡ περίμετρος τοῦ παραλληλογράμμου τοῦ κατὰ τὴν AI. ἔστιν δὲ καὶ τῆς ἐπιφανείας τῆς συγ-
 
 κειμένης ἐκ τῆς ἐπιφανείας τοῦ κυλίνδρου τῆς κατὰ
 
@@ -1647,7 +1788,8 @@ p. 394, 11.
 κλον ἴση ἡ ΚΖ, καὶ τῇ ΚΖ ἴση ἡ AZ τῆς δὲ ΓΖ ἡμίσεια ἔστω ἡ I'T. ἔσται δὴ τὸ ΚΩ͂Τ τρίγωνον ἴσον τῷ περιγεγραμμένῳ εὐθυγράμμῳ περὶ τὸν 4 κύ- κλον [ἐπειδὴ βάσιν μὲν ἔχει τῇ περιμέτρῳ ἴσην, ὕψος ὃὲ ἴσον τῇ ἐκ τοῦ κέντρου τοῦ A4 κύχλου], τὸ δὲ EA παραλληλόγραμμον τῇ ἐπιφανείᾳ τοῦ πρίσματος τοῦ περὶ τὸν κύλινδρον περιγεγραμμένου [ἐπειδὴ περιέχεται ὑπὸ τῆς πλευρᾶς τοῦ κυλίνδρου καὶ τῆς ἴσης τῇ περι- μέτρῳ τῆς βάσεως τοῦ πρίσματος]. κείσϑω δὴ τῇ ΕΖ ἴση ἡ ΕΡ. ἴσον ἄρα ἐστὶν τὸ ZPA τρίγωνον τῷ EA παραλληλογράμμῳ, ὥστε καὶ τῇ ἐπιφανείᾳ τοῦ πρίσ- ματος. καὶ ἐπεὶ ὅμοιά ἐστι τὰ εὐθύγραμμα τὰ περὶ τοὺς 4. B κύκλους περιγεγραμμένα, τὸν αὐτὸν ἕξει λόγον [τὰ εὐθύγραμμα]. ὄνπερ αἵ ἐκ τῶν κέντρων δυνάμει. ἕξει ἄρα τὸ ΚΤΩ͂ τρίγωνον πρὸς τὸ περὶ τὸν B χύκλον εὐθύγραμμον λόγον, ov ἡ T4 πρὸς τὴν Η δυνάμει [nó γὰρ TZ, Η ἴσαι εἰσὶν ταῖς ἐκ τοῦ κέντρου]. ἀλλ᾽ ὃν ἔχει λόγον ἡ ΤΖ πρὸς H δυνά- ust, τοῦτον ἔχει τὸν λόγον ἡ T4 πρὸς ΡΖ μήκει [ἡ γὰρ Η τῶν T4, ΡΖ μέση ἐστὶ ἀνάλογον διὰ τὸ καὶ τῶν ΓΖ, EZ: πῶς δὲ τοῦτο; ἐπεὶ γὰρ ἴση ἐστὶν ἡ μὲν AT τῇ ΤΙ, ἡ δὲ PE τῇ EZ, διπλασία ἄρα ἐστὶν ἡ ΓΖ τῆς T4, καὶ ἡ ΡΖ τῆς PE. ἔστιν ἄρα, ὡς ἡ ΓΖ πρὸς 4Τ' οὕτως ἡ ΡΖ πρὸς ΖΕ. τὸ ἄρα ὑπὸ
 
 1. δέ] scripsi; δὴ F, uulgo. — 5. τῷ) ro F. 19. τὴν H]
-vo H F. ἐκ τοῦ κέντρου] per compendium FC, quod in loco interpolato ferendum est; ἐκ τῶν πέντρων uulgo; ,ex centris" Cr. 20. πρὸς H] πρὸς τὴν H ed. Basil,  FFOPMEEMM 25. ὡς
+vo H F. ἐκ τοῦ κέντρου] per compendium FC, quod in loco interpolato ferendum est; ἐκ τῶν πέντρων uulgo; ,ex centris"
+Cr. 20. πρὸς H] πρὸς τὴν H ed. Basil,  FFOPMEEMM 25. ὡς
 
 iin F; ὡς ἡ 4ΤΓ' uulgo.
 
@@ -1661,7 +1803,8 @@ autem ΓΖ dimidium sit
 Ax K 4 T aequalis erit figurae
 Pr cireum 4 circulum cireum-
 
-scriptae), parallelogrammum autem E 4 superficiei prismatiscirceum cylindrum cireumseripti.) ^ ponatur igitur lineae EZ aequalis E Plinea. itaquetriangulus :
+scriptae), parallelogrammum autem E 4 superficiei prismatiscirceum cylindrum cireumseripti.) ^ ponatur igitur lineae EZ aequalis
+E Plinea. itaquetriangulus :
 ZPA aequals est parallelogrammo E 4 [Eucl.I, 41]; quare etiam superficiei prismatis. et quoniam similes sunt figurae rectilineae circum 4, B circulos circumseriptae, eandem rationem habebunt?) quam radii quadrati [u. Eutocius]. habebit igitur triangulus Καὶ T'Z ad figuram rectilineam circum B circulum circumseriptam eandem rationem, quam T'4?: H? [quia T4, H
 radiis aequales sunt ex hypothesi]. |
 
@@ -1687,7 +1830,8 @@ prismatis basis est, altitudo autem 42 aequalis lateri cylindri.
 
 τῶν I'4, ΕΖ ἴσον ἐστὶ τῷ ὑπὸ τῶν T4, ΡΖ. τῷ δὲ
 
-ὑπὸ τῶν ΓΩ͂, ΕΖ ἴσον ἐστὶ τὸ ἀπὸ Η. καὶ τῷ ὑπὸ. τῶν T4, ΡΖ ἄρα ἴσον ἐστὶ τὸ ἀπὸ τῆς H. ἔστιν ἄρα, ὡς ἡ TZl πρὸς H, οὕτως ἡ Η πρὸς ΡΖ. ἔστιν ἄρα, ὡς ἡ T4 πρὸς ΡΖ, τὸ ἀπὸ τῆς Τ'Ζ πρὸς τὸ ἀπὸ τῆς H. ἐὰν γὰρ τρεῖς εὐϑεῖαι ἀνάλογον ὦσιν, ἔστιν, ὡς ἡ πρώτη πρὸς τὴν τρίτην, τὸ ἀπὸ τῆς πρώ- τῆς εἶδος πρὸς τὸ ἀπὸ τῆς δευτέρας εἶδος τὸ ὅμοιον καὶ ὁμοίως ἀναγεγραμμένον]Ί. ὃν δὲ λόγον ἔχει ἡ T4 πρὸς ΡΖ μήκει. τοῦτον ἔχει τὸ ΚΤ A τρίγωνον πρὸς T0 PAZ [ἐπειδήπερ ἴσαι εἰσὶν αἵ Καὶ Ζ, AZ]. τὸν αὐτὸν ἄρα λόγον ἔχει τὸ ΚΤ Ζ τρίγωνον πρὸς τὸ εὐθύγραμμον τὸ περὶ τὸν Β κύκλον περιγεγραμμένον, ὅνπερ τὸ Τ ΚΩ͂ τρίγωνον πρὸς τὸ ΡΖ 4 τρίγωνον. ἴσον ἄρα ἐστὶν τὸ Z 4 τρίγωνον τῷ περὶ τὸν B κύκλον περιγεγραμμένῳ εὐθυγράμμῳ. ὥστε καὶ ἡ ἐπιφάνεια τοῦ πρίσματος τοῦ περὶ τὸν .4 κύλινδρον περιγεγραμ- μένου τῷ εὐθυγράμμῳ τῷ περὶ τὸν B κύκλον ἴση ἐστί. καὶ ἐπεὶ ἐλάσσονα λόγον ἔχει τὸ εὐθύγραμμον τὸ περὶ τὸν B κύκλον πρὸς τὸ ἐγγεγραμμένον iv τῷ κύκλῳ
+ὑπὸ τῶν ΓΩ͂, ΕΖ ἴσον ἐστὶ τὸ ἀπὸ Η. καὶ τῷ ὑπὸ. τῶν T4, ΡΖ ἄρα ἴσον ἐστὶ τὸ ἀπὸ τῆς H. ἔστιν ἄρα, ὡς ἡ TZl πρὸς H, οὕτως ἡ Η πρὸς ΡΖ. ἔστιν ἄρα, ὡς ἡ T4 πρὸς ΡΖ, τὸ ἀπὸ τῆς Τ'Ζ πρὸς τὸ ἀπὸ τῆς H. ἐὰν γὰρ τρεῖς εὐϑεῖαι ἀνάλογον ὦσιν, ἔστιν, ὡς ἡ πρώτη πρὸς τὴν τρίτην, τὸ ἀπὸ τῆς πρώ- τῆς εἶδος πρὸς τὸ ἀπὸ τῆς δευτέρας εἶδος τὸ ὅμοιον καὶ ὁμοίως ἀναγεγραμμένον]Ί. ὃν δὲ λόγον ἔχει ἡ
+T4 πρὸς ΡΖ μήκει. τοῦτον ἔχει τὸ ΚΤ A τρίγωνον πρὸς T0 PAZ [ἐπειδήπερ ἴσαι εἰσὶν αἵ Καὶ Ζ, AZ]. τὸν αὐτὸν ἄρα λόγον ἔχει τὸ ΚΤ Ζ τρίγωνον πρὸς τὸ εὐθύγραμμον τὸ περὶ τὸν Β κύκλον περιγεγραμμένον, ὅνπερ τὸ Τ ΚΩ͂ τρίγωνον πρὸς τὸ ΡΖ 4 τρίγωνον. ἴσον ἄρα ἐστὶν τὸ Z 4 τρίγωνον τῷ περὶ τὸν B κύκλον περιγεγραμμένῳ εὐθυγράμμῳ. ὥστε καὶ ἡ ἐπιφάνεια τοῦ πρίσματος τοῦ περὶ τὸν .4 κύλινδρον περιγεγραμ- μένου τῷ εὐθυγράμμῳ τῷ περὶ τὸν B κύκλον ἴση ἐστί. καὶ ἐπεὶ ἐλάσσονα λόγον ἔχει τὸ εὐθύγραμμον τὸ περὶ τὸν B κύκλον πρὸς τὸ ἐγγεγραμμένον iv τῷ κύκλῳ
 
 mw € » ^ τοῦ, Ov ἔχει ἡ ἐπιφάνεια τοῦ 4 κυλίνδρου πρὸς τὸν
 
@@ -1706,7 +1850,8 @@ sed ἘΣ EH» TA ΡΖ,
 
 οὐ
 
-ἘΣ OPZURETA4:PAZS quare triangulus Καὶ Τ' Ζ ad figuram rectilineam cireum B cireulum cireumseriptam eandem rationem habet, quam triangulus TK Δ ad triangulum ΡΖ 4 [u. Eutocius]. aequalis igitur est triangulus ΖΡ figurae rectilineae cireum B circulum circumseriptae [Eucl.
+ἘΣ OPZURETA4:PAZS quare triangulus Καὶ Τ' Ζ ad figuram rectilineam cireum
+B cireulum cireumseriptam eandem rationem habet, quam triangulus TK Δ ad triangulum ΡΖ 4 [u. Eutocius]. aequalis igitur est triangulus ΖΡ figurae rectilineae cireum B circulum circumseriptae [Eucl.
 V, 9]. quare etiam superficies prismatis circum .4 cylindrum circumseripli aequalis est figurae rectilineae cireum B circulum circumsceriptae. et quoniam figura rectilinea cireum B circulum circumscripta ad figuram eireulo inscriptam minorem rationem habet, quam superfieies 4 cylindri ad B circulum [ex hypothesi] habebit igitur etiam superficies prismatis circum cylindrum cireumscripti ad figuram circulo B inscriptam minorem rationem, quam superficies cylindri ad B cir-
 
 Nizzio. et ex Eutocio adparet Archimedem Scripsisge: τὸν αὖ- , τὸν ἕξει λόγον͵ ὄνπερ.
@@ -1738,7 +1883,8 @@ DE SPHAERA ET CYLINDRO I. 61
 
 culum. permutando igitur [prisma ad cylindrum minorem rationem habet, quam figura cireulo B inscripta ad B cireulum]?), quod absurdum est [u. Eutocius]?). itaque fieri non potest, ut B circulus minor sit superfiele cylindri.
 
-sib autem, si fieri potest, maior. rursus autem fingatur figura rectilinea. circulo B inscripta et alia cireumseripta, ita ut figura circumscripta ad inscriptam minorem rationem habeat, quam B cireulus ad superficiem cylindri [prop. 5], et inscribatur cireulo A4 polygonum simile polygono circulo B inseripto, et prisma. in polygono circulo [.4] inscripto construatur. ei rursus linea K Zl aequalis sit perimetro figurae rectilneae cireulo 4 inscriptae, et linea Z4 ei aequalis sit. erit igitur triangulus Καὶ Τ 2] maior figura rectilinea cireulo 44 inseripta?), parallelogrammum autem E.4 aequale superficiei prismatis ex parallelogrammis compositae. quare etiam triangulus PAZ aequalis est superficiei prismatis [quia aequalis est parallelogrammo E4; p.62, 12] οὖ quoniam figurae rectilineae circulis 4, Z inscriptae similes sunt, eandem inter se rationem habent, quam radii circulorum quadrati [Eucl.
+sib autem, si fieri potest, maior. rursus autem fingatur figura rectilinea. circulo B inscripta et alia cireumseripta, ita ut figura circumscripta ad inscriptam minorem rationem habeat, quam B cireulus ad superficiem cylindri [prop. 5], et inscribatur cireulo A4 polygonum simile polygono circulo B inseripto, et prisma. in polygono circulo [.4] inscripto construatur. ei rursus linea K Zl aequalis sit perimetro figurae rectilneae cireulo 4 inscriptae, et linea Z4 ei aequalis sit. erit igitur triangulus Καὶ Τ 2] maior figura rectilinea cireulo 44 inseripta?), parallelogrammum autem E.4 aequale superficiei prismatis ex parallelogrammis compositae. quare etiam triangulus PAZ aequalis est superficiei prismatis [quia aequalis est parallelogrammo
+E4; p.62, 12] οὖ quoniam figurae rectilineae circulis 4, Z inscriptae similes sunt, eandem inter se rationem habent, quam radii circulorum quadrati [Eucl.
 
 1) Archimedes pro καὶ ἐναλλάξ᾽ ὅπερ ἀδύνατον p. 04, 26
 scripserat: ἐναλλὰξ ἄρα ἐλάσσονα λόγον ἔχει τὸ πρῖσμα πρὸς τὸν κύλινδρον, ἤπερ τὸ ἐγγεγραμμένον εἰς τὸν Β κύκλον πολύγωνον πρὸς τὸν B κύκλον" ὅπερ ἄτοπον, ut ex Eutocio adparet.
@@ -1783,7 +1929,8 @@ I
 
 DE SPHAERA ET CYLINDRO I. 69
 
-XII, 1]. sed etiam trianguli K Tz, ZP.4 eandem inter se rationem habent, quam radii circulorum qua-Grati!) itaque figura rectilinea circulo A4 inscripta ad figuram circulo B inscriptam eandem rationem habet, quam triangulus K 2 ad triangulum A4ZP. minor autem est figura rectilmea circulo A4 inscripta triangulo K T4 itaque etiam figura rectilinea cireulo B inscripta minor est triangulo Z P4; quare etiam superficie prismatis cylindro inscripti. quod fieri nequit?) itaque fieri non potest, ut circulus B maior sit superfieie cylindri. demonstratum autem est, ne minorem quidem eum esse. itaque aequalis est.
+XII, 1]. sed etiam trianguli K Tz, ZP.4 eandem inter se rationem habent, quam radii circulorum qua-
+Grati!) itaque figura rectilinea circulo A4 inscripta ad figuram circulo B inscriptam eandem rationem habet, quam triangulus K 2 ad triangulum A4ZP. minor autem est figura rectilmea circulo A4 inscripta triangulo K T4 itaque etiam figura rectilinea cireulo B inscripta minor est triangulo Z P4; quare etiam superficie prismatis cylindro inscripti. quod fieri nequit?) itaque fieri non potest, ut circulus B maior sit superfieie cylindri. demonstratum autem est, ne minorem quidem eum esse. itaque aequalis est.
 
 XIV.
 
@@ -1801,7 +1948,8 @@ cfr. p. 61 not. 2.
 
 4) Hane propositionem ut XIV 2» citat Pappus I p. 390,
 16. sed uerba ipsa Archimedis interpolator addidit, ut recte
-suspicatus est Hultschius; neque enim Pappi temporibus scripta Archimedis in linguam communem conuersa circumferebantur ; hoc enim post Eutocium demum factum.est (Quaest. Arch. p. 71—78).
+suspicatus est Hultschius; neque enim Pappi temporibus scripta
+Archimedis in linguam communem conuersa circumferebantur ; hoc enim post Eutocium demum factum.est (Quaest. Arch. p. 71—78).
 
 10
 
@@ -1827,11 +1975,13 @@ Bn. [
 
 DE SPHAERA ET CYLINDRO I. | 11
 
-sit linea Ζ,, et inter I', 41 lineas media proportionalis E linea. circulus autem B radium lineae E aequalem habeat. dico, circulum .B aequalem esse superficiei coni praeter basim.
+sit linea Ζ,, et inter I', 41 lineas media proportionalis
+E linea. circulus autem B radium lineae E aequalem habeat. dico, circulum .B aequalem esse superficiei coni praeter basim.
 
 nam si aequalis non est, aut maior est aut minor. prius minor sit. sunt igitur duae magnitudines inaequales, superficies coni et B circulus, quarum maior est $uperficies coni. itaque fieri potest, ut circulo B polygonum aequilaterum insceribatur et aliud circumscribatur simile inscripto, ita ut polygonum circumscriptum ad inseriphlum minorem rationem habeat, quam superficies coni ad B circulum [prop. 5]. finga-
 
-tur igitur polygonum circum A4 (4) cireulum circumseriptum simile polygono eireum B cireumseripto. et in polygono circum 4 circulum
+tur igitur polygonum circum A4
+(4) cireulum circumseriptum simile polygono eireum B cireumseripto. et in polygono circum 4 circulum
 | | cireumseripto pyramis construatur
 Z2 B5 eundem habens uerticem, quem d habet conus. iam quoniam similia 4 sunt jpolygona cireum 4, B circulos circumscripta, eandem habent rationem inter se, quam radi circulorum quadrati [p. 66, 24], id est, quam habet I": E?, id est Γ΄: Z/ [Eucl. VI, 20 πόρ. 2]. sed quam rationem habet I' ad zf, eam habet polygonum circumseriptum circum 44 circulum ad superficiem pyramidis cireum :conum circumsceriptae. eandem igitur
 1) Nam polygonum cireumscriptum aequale est triangulo,
@@ -1849,11 +1999,15 @@ obseuritas uerborum proxime sequentium lin. 24— 28 interpolatorij non Archimed
 
 ὃ TIEPI ΣΦΑΙ͂ΡΑΣ ΚΑῚ KYAINAPOT Α΄.
 
-τὸ εὐθύγραμμον τὸ περὶ τὸν 4 κύκλον πρὸς το εὐϑύγραμ- μον τὸ περὶ τὸν Β κύκλον καὶ αὐτὸ τὸ εὐθύγραμμον πρὸς τὴν ἐπιφάνειαν τῆς πυραμίδος τῆς περιγεγραμ- μένης περὶ τὸν κῶνον. ὥστε ἴση ἐστὶν ἡ ἐπιφάνεια τῆς πυραμίδος τῷ εὐθυγράμμῳ τῷ περὶ τὸν Β κύκλον περιγεγραμμένῳ. ἐπεὶ οὖν ἐλάσσονα λόγον ἔχει τὸ εὐθύγραμμον τὸ περὶ τὸν B κύκλον περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἤπερ ἡ ἐπιφάνεια τοῦ κώνου Ἁ Α P 3 , : , er e ? , πρὸς vov B κύκλον, ἐλάασσόνα λόγον &&ew ἡ ἐπιφάνεια τῆς πυραμίδος τῆς περὶ τὸν κῶνον περιγεγραμμένης N M 2 , b! ^ 7 , προς το qeu Sueca τὸ £v τῷ B nido éyyeyoau-μένον, ἤπερ ἡ ἐπιφάνεια τοῦ κώνου πρὸς τὸν B xvxÀov' ὅπερ ἀδύνατον [ἡ μὲν γὰρ ἐπιφάνεια τῆς πυρα- μίδος μείξων οὖσα δέδεικται τῆς ἐπιφανείας τοῦ κώνου, M] X 2 , 2 , 2 vd , 2! τὸ δὲ ἐγγεγραμμένον εὐϑύυγραμμον ἕν τῷ B κύκλῳ ἔλασ- σόν ἐστι τοῦ B κύκλου]. οὐκ ἄρα 0 B κύκλος ἐλάσσων ἔσται τῆς ἐπιφανείας τοῦ κώνου. --- λέγω δή, ὅτι οὐδὲ μείξων. εἰ γὰρ δυνατόν ἐστιν, ἔστω usífov. πάλιν
+τὸ εὐθύγραμμον τὸ περὶ τὸν 4 κύκλον πρὸς το εὐϑύγραμ- μον τὸ περὶ τὸν Β κύκλον καὶ αὐτὸ τὸ εὐθύγραμμον πρὸς τὴν ἐπιφάνειαν τῆς πυραμίδος τῆς περιγεγραμ- μένης περὶ τὸν κῶνον. ὥστε ἴση ἐστὶν ἡ ἐπιφάνεια τῆς πυραμίδος τῷ εὐθυγράμμῳ τῷ περὶ τὸν Β κύκλον περιγεγραμμένῳ. ἐπεὶ οὖν ἐλάσσονα λόγον ἔχει τὸ εὐθύγραμμον τὸ περὶ τὸν B κύκλον περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἤπερ ἡ ἐπιφάνεια τοῦ κώνου Ἁ Α P 3 , : , er e ? , πρὸς vov B κύκλον, ἐλάασσόνα λόγον &&ew ἡ ἐπιφάνεια τῆς πυραμίδος τῆς περὶ τὸν κῶνον περιγεγραμμένης
+N M 2 , b! ^ 7 , προς το qeu Sueca τὸ £v τῷ B nido éyyeyoau-μένον, ἤπερ ἡ ἐπιφάνεια τοῦ κώνου πρὸς τὸν B xvxÀov' ὅπερ ἀδύνατον [ἡ μὲν γὰρ ἐπιφάνεια τῆς πυρα- μίδος μείξων οὖσα δέδεικται τῆς ἐπιφανείας τοῦ κώνου,
+M] X 2 , 2 , 2 vd , 2!
+τὸ δὲ ἐγγεγραμμένον εὐϑύυγραμμον ἕν τῷ B κύκλῳ ἔλασ- σόν ἐστι τοῦ B κύκλου]. οὐκ ἄρα 0 B κύκλος ἐλάσσων ἔσται τῆς ἐπιφανείας τοῦ κώνου. --- λέγω δή, ὅτι οὐδὲ μείξων. εἰ γὰρ δυνατόν ἐστιν, ἔστω usífov. πάλιν
 
 δὴ νοείσϑω εἰς τὸν Βὶ κύκλον πολύγωνον ἐγγεγραμ-
 
-, AC TAA / er Ἁ μένον καὶ ἄλλο περιγεγραμμένον, ὥστε τὸ περιγεγραμ- μένον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἔχειν TOU, ὃν ἔχει ὁ B κύκλος πρὸς τὴν ἐπιφάνειαν τοῦ
+, AC TAA / er Ἁ μένον καὶ ἄλλο περιγεγραμμένον, ὥστε τὸ περιγεγραμ- μένον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἔχειν
+TOU, ὃν ἔχει ὁ B κύκλος πρὸς τὴν ἐπιφάνειαν τοῦ
 
 r M 2 , , H , κώνου, καὶ εἰς τὸν A4 κύκλον νοείσϑω ἐγγεγραμμένον πολύγωνον ὅμοιον τῷ εἰς τὸν B κύκλον ἐγγεγραμμένῳ" καὶ ἀναγεγράφϑω ἀπ᾽ αὐτοῦ πυραμὶς τὴν αὐτὴν κορυφὴν ἔχουσα τῷ κώνῳ. ἐπεὶ ovv ὅμοιά ἐστι τὰ ἐν τοῖς 4, B
 
@@ -1864,7 +2018,9 @@ r M 2 , , H , κώνου, καὶ εἰς τὸν A4 κύκλον νοείσϑω
 
 DE SPHAERA ET CYLINDRO I. 19
 
-rationem habet figura rectilinea circum .4 circulum circumscripta ad figuram cireum B circumscriptam, quam haec ipsa figura!) ad superficiem pyramidis circum conum cireumseriptae. quare superficies pyramidis aequalis est figurae rectilineae cireum B cireulum cireumscriptae [Euel. V, 9]. iam quoniam minorem rationem habet figura rectilinea circum B circulum circumscripta ad figaram inscriptam, quam superficies coni ad B cireulum, minorem rationem habebit superficies pyramidis eireum conum circumscriptae ad figuram rectilineam circulo B inscriptam, quam superficies coni ad B circulum. quod fieri non potest?) itaque fieri non potest, ut B circulus minor sit superficie coni. — dico igitur, eum ne maiorem quidem esse. sit enim, si fieri potest, maior. rursus igitur fingatur circulo B polygonum inscriptum et aliud cirecumseriptum, ita ut polygonum cireumseriptum ad inscriptum minorem rationem habeat, quam B circulus ad superficiem coni [prop. 5], et circulo 44 fingatur polygonum inscriptum simile polygono circulo B inscripto. et in eo pyramis construatur eundem uerticem habens, quem habet conus. iam quoniam polygona circulis 4, E inscripta similia sunt, eandem habebunt rationem inter se, quam radii quadrati [Eucl. XIT, 1]. polygona igitur inter
+rationem habet figura rectilinea circum .4 circulum circumscripta ad figuram cireum B circumscriptam, quam haec ipsa figura!) ad superficiem pyramidis circum conum cireumseriptae. quare superficies pyramidis aequalis est figurae rectilineae cireum B cireulum cireumscriptae
+[Euel. V, 9]. iam quoniam minorem rationem habet figura rectilinea circum B circulum circumscripta ad figaram inscriptam, quam superficies coni ad B cireulum, minorem rationem habebit superficies pyramidis eireum conum circumscriptae ad figuram rectilineam circulo B inscriptam, quam superficies coni ad B circulum. quod fieri non potest?) itaque fieri non potest, ut B circulus minor sit superficie coni. — dico igitur, eum ne maiorem quidem esse. sit enim, si fieri potest, maior. rursus igitur fingatur circulo B polygonum inscriptum et aliud cirecumseriptum, ita ut polygonum cireumseriptum ad inscriptum minorem rationem habeat, quam B circulus ad superficiem coni
+[prop. 5], et circulo 44 fingatur polygonum inscriptum simile polygono circulo B inscripto. et in eo pyramis construatur eundem uerticem habens, quem habet conus. iam quoniam polygona circulis 4, E inscripta similia sunt, eandem habebunt rationem inter se, quam radii quadrati [Eucl. XIT, 1]. polygona igitur inter
 
 1) H. e. figura Mirdsunn circum 4 circulum circumscripta.
 2) Nam superficies pyramidis maior est superficie coni
@@ -1882,15 +2038,18 @@ cum ἃ. 11. ενγεγραμμενον F. 16. ἐστι] εσται per compend
 
 14 ΠΕΡῚ ΣΦΑΙΡΑ͂Σ ΚΑΙ KTAINAPOT Α΄,
 
-καὶ ἡ Γ πρὸξ τὴν Zl μήκει. ἡ δὲ Γ' πρὸς τὴν Zl μεί- — Cova λόγον ἔχει, ἢ τὸ πολύγωνον τὸ év τῷ 4 κύκλῳ ἐγγεγραμμένον πρὸς τὴν ἐπιφάνειαν τῆς πυραμίδος τῆς ἐγγεγραμμένης εἰς τὸν κῶνον [ἡ γὰρ ἐκ τοῦ xév- . τρου τοῦ 4 κύκλου πρὸς τὴν πλευρὰν τοῦ κώνου μεί- .
-Cove λόγον ἔχει. ἤπερ ἡ ἀπὸ τοῦ κέντρου ἀγομένη κάϑετος ἐπὶ μίαν πλευρὰν τοῦ πολυγώνου πρὸς τὴν ἐπὶ τὴν πλευρὰν τοῦ πολυγώνου κάϑετον ἀγομένην, ἀπὸ τῆς κορυφῆς τοῦ xovov]' μείξονα ἄρα λόγον ἔχει - τὸ πολύγωνον τὸ ἐν τῷ A4 κύκλῳ ἐγγεγραμμένον πρὸς τὸ πολύγωνον τὸ ἐν τῷ B ἐγγεγραμμένον, ἢ αὐτὸ τὸ πολύγωνον πρὸς τὴν ἐπιφάνειαν τῆς πυραμέδος. μεί- ζῶν ἄρα ἐστὶν ἡ ἐπιφάνεια τῆς πυραμίδος τοῦ ἐν τῷ Β πολυγώνου ἐγγεγραμμένου. ἐλάσδονα δὲ λόγον ἔχει τὸ πολύγωνον τὸ περὶ τὸν Β κύκλον περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἢ 0 B κύκλος πρὸς τὴν ἐπι- φάνειαν τοῦ κώνου. πολλῷ ἄρα τὸ πολύγωνον τὸ περὶ τὸν B κύκλον περιγεγραμμένον πρὸς τὴν ἐπιφά- veLXv τῆς πυραμίδος τῆς ἐν τῷ κώνῳ ἐγγεγραμμένης ἐλάσσονα λόγον ἔχει, ἢ ὃ B κύκλος πρὸς τὴν ἐπιφά- νδιαν τοῦ κώνου" ὅπερ ἀδύνατον [τὸ μὲν γὰρ πεέρι- γεγραμμένον πολύγωνον μεῖξόν ἐστιν τοῦ B κύκλου, ἡ δὲ ἐπιφάνεια τῆς πυραμίδος τῆς ἐν τῷ κώνῳ ἐλάσ- Gov ἐστὶ τῆς ἐπιφανείας τοῦ κώνου]. οὐκ ἄρα οὐδὲ
+καὶ ἡ Γ πρὸξ τὴν Zl μήκει. ἡ δὲ Γ' πρὸς τὴν Zl μεί- —
+Cova λόγον ἔχει, ἢ τὸ πολύγωνον τὸ év τῷ 4 κύκλῳ ἐγγεγραμμένον πρὸς τὴν ἐπιφάνειαν τῆς πυραμίδος τῆς ἐγγεγραμμένης εἰς τὸν κῶνον [ἡ γὰρ ἐκ τοῦ xév- . τρου τοῦ 4 κύκλου πρὸς τὴν πλευρὰν τοῦ κώνου μεί- .
+Cove λόγον ἔχει. ἤπερ ἡ ἀπὸ τοῦ κέντρου ἀγομένη κάϑετος ἐπὶ μίαν πλευρὰν τοῦ πολυγώνου πρὸς τὴν ἐπὶ τὴν πλευρὰν τοῦ πολυγώνου κάϑετον ἀγομένην, ἀπὸ τῆς κορυφῆς τοῦ xovov]' μείξονα ἄρα λόγον ἔχει - τὸ πολύγωνον τὸ ἐν τῷ A4 κύκλῳ ἐγγεγραμμένον πρὸς τὸ πολύγωνον τὸ ἐν τῷ B ἐγγεγραμμένον, ἢ αὐτὸ τὸ πολύγωνον πρὸς τὴν ἐπιφάνειαν τῆς πυραμέδος. μεί- ζῶν ἄρα ἐστὶν ἡ ἐπιφάνεια τῆς πυραμίδος τοῦ ἐν τῷ Β πολυγώνου ἐγγεγραμμένου. ἐλάσδονα δὲ λόγον ἔχει τὸ πολύγωνον τὸ περὶ τὸν Β κύκλον περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἢ 0 B κύκλος πρὸς τὴν ἐπι- φάνειαν τοῦ κώνου. πολλῷ ἄρα τὸ πολύγωνον τὸ περὶ τὸν B κύκλον περιγεγραμμένον πρὸς τὴν ἐπιφά- veLXv τῆς πυραμίδος τῆς ἐν τῷ κώνῳ ἐγγεγραμμένης ἐλάσσονα λόγον ἔχει, ἢ ὃ B κύκλος πρὸς τὴν ἐπιφά- νδιαν τοῦ κώνου" ὅπερ ἀδύνατον [τὸ μὲν γὰρ πεέρι- γεγραμμένον πολύγωνον μεῖξόν ἐστιν τοῦ B κύκλου, ἡ δὲ ἐπιφάνεια τῆς πυραμίδος τῆς ἐν τῷ κώνῳ ἐλάσ-
+Gov ἐστὶ τῆς ἐπιφανείας τοῦ κώνου]. οὐκ ἄρα οὐδὲ
 
 llb  τὧἷἷνϑ
 
 μείξων ἐστὶν ὁ κύκλος τῆς ἐπιφανείας τοῦ κώνου. ἐδείχϑη δέ, ὅτι οὐδὲ ἐλάσσων. ἴσος ἄρα.
 
 7. πρὸς τὴν ἐπὶ “τὴν πλευρὰν. τοῦ πολυγώνου] om. F; corr. -
-ed. Basil.* 11. αὐτὸ τό] τὸ cvr0? cfr. p. 72, 2. 19. xovo — F. 25. ὃ κύκλος] « ὃ κύκλος B Torellius.
+ed. Basil.* 11. αὐτὸ τό] τὸ cvr0? cfr. p. 72, 2. 19. xovo —
+F. 25. ὃ κύκλος] « ὃ κύκλος B Torellius.
 
 DE SPHAERA ET CYLINDRO I. 15
 
@@ -1899,7 +2058,8 @@ se eandem habent rationem, quam Γ΄: Z [Eucl. VI, 20 πόρ. 2]. sed Γ: 4] mai
 1) H. e. circulo A4 inscriptum.
 
 2) Nam polygonum cireumscriptum maius est circulo B,
-sed superficies pyramidis inscriptae minor superficie coni (prop. 12 p. 58, 5). sed quibus hoc ipsum continetur uerbis lin. 21 — 924 in suspicionem uocantur uerbis p. 64, 26 sq. damnatis (p. 67 not. 2); cfr. 69 not. 2.
+sed superficies pyramidis inscriptae minor superficie coni (prop. 12 p. 58, 5). sed quibus hoc ipsum continetur uerbis lin. 21 — 924 in suspicionem uocantur uerbis p. 64, 26 sq. damnatis
+(p. 67 not. 2); cfr. 69 not. 2.
 
 10
 
@@ -1987,9 +2147,13 @@ p. 61 not. 2.
 
 18 ΠΕΡῚ ΣΦΑΙ͂ΡΑΣ ΚΑῚ KTAINAPOT A.
 
-μέσον λόγον ἔχει τῆς τε πλευρᾶς τοῦ κώνου τῆς με- ταξὺ τῶν παραλλήλων ἐπιπέδων καὶ τῆς ἴσης ἀμφο- τέραις ταῖς ἐκ τῶν κέντρων τῶν χύκλων τῶν ἐν τοῖς παραλλήλοις ἐπιπέδοις. ἔστω κῶνοβ, οὗ τὸ διὰ τοῦ ἄξονος τρίγωνον ἴσον τῷ ABI, καὶ τευμήσϑω παραλλήλῳ ἐπιπέδῳ τῇ βάσει, καὶ ποιείτω τομὴν τὴν 4 E- ἄξων. δὲ τοῦ κώνου ἔστω ἡ ΒΗ. κύκλος δέ τις ἐχκείσϑω. οὗ ἡ ἐκ τοῦ we μέση ἀνάλογόν ἐστι τῆς τὲ A4 καὶ συναμφοτέρου τῆς AZ, HA. ἔστω δὲ κύκλος ὁ Θ. λέγω, ὅτι ὁ Θ xv-κλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν ἈῊΡ... ἐχκείσϑωσαν γὰρ κύκλοι οἵ 4, Κι, καὶ τοῦ μὲν E κύκλου ἡ ἐκ τοῦ κέντρου δυνάσϑω τὸ ὑπὸ τῶν Β4Ζ, v. τοῦ δὲ 4 1 ἐκ TOU LOK δυ- 9 νάσϑω τὸ ὑπὸ BAH. ὁ μὲν ἄρα A κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ vob 4ΒΓ κώνου, ὃ δὲ K κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ A EB. καὶ ἐπεὶ τὸ ὑπὸ τῶν ΒΑ, AH ἴσον ἐστὶ τῷ τε ὑπὸ τῶν B, AZ καὶ τῷ ὑπὸ τῆς 4 4 καὶ συν-
+μέσον λόγον ἔχει τῆς τε πλευρᾶς τοῦ κώνου τῆς με- ταξὺ τῶν παραλλήλων ἐπιπέδων καὶ τῆς ἴσης ἀμφο- τέραις ταῖς ἐκ τῶν κέντρων τῶν χύκλων τῶν ἐν τοῖς παραλλήλοις ἐπιπέδοις. ἔστω κῶνοβ, οὗ τὸ διὰ τοῦ ἄξονος τρίγωνον ἴσον τῷ ABI, καὶ τευμήσϑω παραλλήλῳ ἐπιπέδῳ τῇ βάσει, καὶ ποιείτω τομὴν τὴν 4 E- ἄξων. δὲ τοῦ κώνου ἔστω ἡ ΒΗ. κύκλος δέ τις ἐχκείσϑω. οὗ ἡ ἐκ τοῦ we μέση ἀνάλογόν ἐστι τῆς τὲ A4 καὶ συναμφοτέρου τῆς
+AZ, HA. ἔστω δὲ κύκλος ὁ Θ. λέγω, ὅτι ὁ Θ xv-κλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν ἈῊΡ... ἐχκείσϑωσαν γὰρ κύκλοι οἵ 4, Κι, καὶ τοῦ μὲν E κύκλου ἡ ἐκ τοῦ κέντρου δυνάσϑω τὸ ὑπὸ τῶν Β4Ζ, v. τοῦ δὲ 4 1 ἐκ TOU LOK δυ- 9 νάσϑω τὸ ὑπὸ BAH. ὁ μὲν ἄρα
+A κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ vob 4ΒΓ κώνου, ὃ δὲ K κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ A EB. καὶ ἐπεὶ τὸ ὑπὸ τῶν ΒΑ, AH ἴσον ἐστὶ τῷ τε ὑπὸ τῶν B,
+AZ καὶ τῷ ὑπὸ τῆς 4 4 καὶ συν-
 
-π αμφοτέρου τῆς 4Z, AH διὰ τὸ ἿΝ παράλληλον εἶναι τὴν ZZ τῇ AH, 4 ἀλλὰ τὸ μὲν ὑπὸ AB, AH δύ- Ta^ veru, ἡ ἐκ τοῦ κέντρου τοῦ 4
+π αμφοτέρου τῆς 4Z, AH διὰ τὸ ἿΝ παράλληλον εἶναι τὴν ZZ τῇ AH, 4 ἀλλὰ τὸ μὲν ὑπὸ AB, AH δύ-
+Ta^ veru, ἡ ἐκ τοῦ κέντρου τοῦ 4
 
 κύκλου, τὸ δὲ ὑπὸ BA, 42 δύναται ἡ ἐκ τοῦ κέντρου τοῦ K κύκλου, τὸ δὲ ὑπὸ τῆς 4 4 καὶ συναμφοτέρου τῆς ZZ, AH δύναται ἡ
 
@@ -1999,7 +2163,8 @@ DE SPHAERA ET CYLINDRO I. 19
 
 inter latus coni, quod inter plana parallela positum est, et lineam aequalem utrique simul radio circulorum in planis parallelis positorum.!)
 
-sit conus eiusmodi, ut triangulus per axem eius positus aequalis sit triangulo ABI, et secetur plano basi parallelo, et efficiat [planum secans] sectionem 4 E. axis autem coni sib. ΒΗ linea. ponatur autem cireulus, euius radius media sit proportionalis inter lineas 421 et ZZ - H A, et sit circulus €. dico, cireulum Θ᾽ aequalem esse superficiei coni inter lineas ΖΕ, AT' positae.
+sit conus eiusmodi, ut triangulus per axem eius positus aequalis sit triangulo ABI, et secetur plano basi parallelo, et efficiat [planum secans] sectionem
+4 E. axis autem coni sib. ΒΗ linea. ponatur autem cireulus, euius radius media sit proportionalis inter lineas 421 et ZZ - H A, et sit circulus €. dico, cireulum Θ᾽ aequalem esse superficiei coni inter lineas ΖΕ, AT' positae.
 
 ponantur enim circuli 4, K, et radius circuli Καὶ quadratus aequalis sit B »« ZZ, radius autem circuli 4 quadratus aequalis B.4 »« AH. itaque circulus 44 aequalis est superficiei coni Z4BI, Καὶ autem cireulus aequalis superficiei coni Z/EB [prop. 14]. et quoniam
 
@@ -2034,7 +2199,9 @@ vov ZB E xovov. λοιπὴ ἄρα ἡ ἑπιφαάνεια τοῦ κῶνο�
 
 [ΛΗΜΜΑ.]
 
-[Ἔστω παραλληλόγραμμον τὸ ΒΑ H, καὶ διάμετρος αὐτοῦ ἔστω ἡ BH. τετμήσϑω ἡ BA πλευρά, ὡς ἔτυχεν, κατὰ τὸ Zl, καὶ διὰ τοῦ 4 ἤχϑω παράλληλος τῇ AH ἡ 40, διὰ δὲ τοῦ Z τῇ ΒΑ ἡ KA. λέγω, ὅτι τὸ ὑπὸ B.AH ἴσον ἐστὶ τῷ τε ὑπὸ Β41 καὶ τῷ ὑπὸ - 4A καὶ συναμφοτέρου τῆς ZZ, AH. ἐπεὶ γὰρ τὸ μὲν ὑπὸ BAH ὅλον ἐστὶ τὸ BH, τὸ δὲ ὑπὸ BAZ τὸ ΒΖ. τὸ δὲ ὑπὸ 44 καὶ συναμφοτέρου τῆς 41Ζ, AH ὁ MNA γνώμων (τὸ μὲν γὰρ ὑπὸ A4AH ἴσον . ἐστὶ τῷ KH διὰ τὸ ἴσον εἶναι τὸ ΚΘ παραπλήρωμα . τῷ 4 4 παραπληρώματι, τὸ δὲ ὑπὸ 44, AZ τῷ 414). ὅλον ἄρα τὸ BH, ὅπερ ἐστὶν τὸ ὑπὸ ΒΑ Η, ἴσον ἐστὶ τῷ τε ὑπὸ Β4Ζ καὶ τῷ MNA γνώμονι, ὅς ἐστιν ἴσος τῷ ὑπὸ Z4 καὶ συναμφοτέρου τῆς AH, 4Ζ.}
+[Ἔστω παραλληλόγραμμον τὸ ΒΑ H, καὶ διάμετρος αὐτοῦ ἔστω ἡ BH. τετμήσϑω ἡ BA πλευρά, ὡς ἔτυχεν, κατὰ τὸ Zl, καὶ διὰ τοῦ 4 ἤχϑω παράλληλος τῇ
+AH ἡ 40, διὰ δὲ τοῦ Z τῇ ΒΑ ἡ KA. λέγω, ὅτι τὸ ὑπὸ B.AH ἴσον ἐστὶ τῷ τε ὑπὸ Β41 καὶ τῷ ὑπὸ - 4A καὶ συναμφοτέρου τῆς ZZ, AH. ἐπεὶ γὰρ τὸ μὲν ὑπὸ BAH ὅλον ἐστὶ τὸ BH, τὸ δὲ ὑπὸ BAZ τὸ ΒΖ. τὸ δὲ ὑπὸ 44 καὶ συναμφοτέρου τῆς 41Ζ,
+AH ὁ MNA γνώμων (τὸ μὲν γὰρ ὑπὸ A4AH ἴσον . ἐστὶ τῷ KH διὰ τὸ ἴσον εἶναι τὸ ΚΘ παραπλήρωμα . τῷ 4 4 παραπληρώματι, τὸ δὲ ὑπὸ 44, AZ τῷ 414). ὅλον ἄρα τὸ BH, ὅπερ ἐστὶν τὸ ὑπὸ ΒΑ Η, ἴσον ἐστὶ τῷ τε ὑπὸ Β4Ζ καὶ τῷ MNA γνώμονι, ὅς ἐστιν ἴσος τῷ ὑπὸ Z4 καὶ συναμφοτέρου τῆς AH, 4Ζ.}
 
 AHMMATA.
 α΄. Οἱ κῶνοι ol ἴσον ὕψος ἔχοντες τὸν αὐτὸν ἔχουσι λόγον ταῖς βάσεσιν" καὶ οἵ ἴσας ἔχοντες βάσεις τὸν
@@ -2049,7 +2216,8 @@ thesi], erit radius eireuli 4 quadratus aequalis radiis cireulorum K, € quadra
 
 A4 — K 4- 93)
 
-sed circulus ^4 aequalis est superficiei coni B AI, K autem cireulus aequalis superficiei coni Z/B E. itaque quae relinquitur [Eucl. I xow. évv. 3] superficies coni inter plana parallela 4 E, A4I' posita, aequalis est cireulo O.?)
+sed circulus ^4 aequalis est superficiei coni B AI,
+K autem cireulus aequalis superficiei coni Z/B E. itaque quae relinquitur [Eucl. I xow. évv. 3] superficies coni inter plana parallela 4 E, A4I' posita, aequalis est cireulo O.?)
 
 LEMMATA.
 
@@ -2164,7 +2332,8 @@ basium proportionales sunt; XI def. 24) κῶνοι καὶ κύλινδροι �
 
 ἔστωσαν δύο κῶνοι ἰσοσκελεῖς οὗ ABI, AEZ: καὶ τοῦ ABI' ἡ μὲν βάσις ἴση ἔστω τῇ ἐπιφανείᾳ τοῦ 4ΕΖ, τὸ δὲ ὕψος τὸ AH ἴσον ἔστω τῇ ἀπὸ τοῦ κέντρου τῆς βάσεως τοῦ O ἐπὶ μίαν πλευρὰν τοῦ κώ- vov, oiov ἐπὶ τὴν A E, καϑέτῳ ἠγμένῃ τῇ ΚΘ. λέγω, ὅτι ἴσοι εἰσὶν οἱ κῶνοι.
 
-ἐπεὶ γὰρ ἴση ἐστὶν ἡ βάσις τοῦ ABI τῇ ἐπιφανείᾳ τοῦ Z4EZ [τὰ δὲ ἴσα πρὸς τὸ αὐτὸ τὸν αὐτὸν ἔχει λόγον], ὡς ἄρα ἡ τοῦ ΒΑΓ βάσις πρὸς τὴν τοῦ AEZ βάσιν, οὕτως ἡ ἐπιφάνεια τοῦ 24 ΕΖ πρὸς τὴν βάσιν τοῦ 4 ΕΖ. ἀλλ᾽ ὡς ἡ ἐπιφάνεια πρὸς τὴν ἰδίαν βά- σιν, οὕτως ἡ Z10 πρὸς τὴν OK [ἐδείχϑη γὰρ τοῦτο, ὅτι παντὸς κώνου ἰσοσχελοῦς ἡ ἐπιφάνεια πρὸς τὴν βάσιν τὸν αὐτὸν λόγον ἔχει, ὃν ἡ πλευρὰ τοῦ κώνου πρὸς τὴν ἐκ τοῦ κέντρου τῆς βάσεως, τουτέστι ἡ 4E πρὸς ΕΘ. ὡς δὲ ἡ ΕΖ πρὸς ΘΖ, οὕτως ἡ EO πρὸς ΘΚ. ἰσογώνια γάρ ἐστι τὰ τρίγωνα. ἴση δέ ἐστιν ἡ OK τῇ AH] ὡς ἄρα ἡὴ βάσις τοῦ ΒΑΓ πρὸς τὴν βάσιν τοῦ 4 ΕΖ. οὕτως τὸ ὕψος τοῦ 4 ΕΖ πρὸς τὸ ὕψος τοῦ ABI. τῶν ABI, AEZ ἄρα ἀντιπεπόν- ϑασιν αἱ βάσεις τοῖς ὕψεσιν. ἴσος ἄρα ἐστὶν ὁ BAT τῷ 4 EZ κώνῳ.
+ἐπεὶ γὰρ ἴση ἐστὶν ἡ βάσις τοῦ ABI τῇ ἐπιφανείᾳ τοῦ Z4EZ [τὰ δὲ ἴσα πρὸς τὸ αὐτὸ τὸν αὐτὸν ἔχει λόγον], ὡς ἄρα ἡ τοῦ ΒΑΓ βάσις πρὸς τὴν τοῦ AEZ βάσιν, οὕτως ἡ ἐπιφάνεια τοῦ 24 ΕΖ πρὸς τὴν βάσιν τοῦ 4 ΕΖ. ἀλλ᾽ ὡς ἡ ἐπιφάνεια πρὸς τὴν ἰδίαν βά- σιν, οὕτως ἡ Z10 πρὸς τὴν OK [ἐδείχϑη γὰρ τοῦτο, ὅτι παντὸς κώνου ἰσοσχελοῦς ἡ ἐπιφάνεια πρὸς τὴν βάσιν τὸν αὐτὸν λόγον ἔχει, ὃν ἡ πλευρὰ τοῦ κώνου πρὸς τὴν ἐκ τοῦ κέντρου τῆς βάσεως, τουτέστι ἡ 4E πρὸς ΕΘ. ὡς δὲ ἡ ΕΖ πρὸς ΘΖ, οὕτως ἡ EO πρὸς ΘΚ. ἰσογώνια γάρ ἐστι τὰ τρίγωνα. ἴση δέ ἐστιν ἡ
+OK τῇ AH] ὡς ἄρα ἡὴ βάσις τοῦ ΒΑΓ πρὸς τὴν βάσιν τοῦ 4 ΕΖ. οὕτως τὸ ὕψος τοῦ 4 ΕΖ πρὸς τὸ ὕψος τοῦ ABI. τῶν ABI, AEZ ἄρα ἀντιπεπόν- ϑασιν αἱ βάσεις τοῖς ὕψεσιν. ἴσος ἄρα ἐστὶν ὁ BAT τῷ 4 EZ κώνῳ.
 
 ,
 
@@ -2176,11 +2345,16 @@ devil κῶνος ὁ βάσιν μὲν ἔχων ἴσην τῇ ἐπιφαν
 πὴ , - , M er e N ἑτέρου κώνου τῶν περιεχόντων τὸν ῥόμβον., ὕψος δὲ
 
 5. καϑετον F; corr. ed. Basil.* 10. οὕτως per comp. F; item
-lin. 12. 12. 40] EO F; corr. man. 2, B. 9.K] E supra scriptum man.2 F. 1. ἢ AE τουτεστι Εἰ; corr.ed. Basil.^ 16. ΕΘ] 40 F; E supra scriptum man. 2; corr. Torellius. 04] 6E F man. 2, Torellius. οὕτως] per comp. F, ut lin. 19. ΕΘ] 40 F man. 2, B, ed. Basil, Torellius. 28, 19'F. 94. xovov F.
+lin. 12. 12. 40] EO F; corr. man. 2, B. 9.K] E supra scrip-
+tum man.2 F. 1. ἢ AE τουτεστι Εἰ; corr.ed. Basil.^ 16. ΕΘ]
+40 F; E supra scriptum man. 2; corr. Torellius. 04] 6E
+F man. 2, Torellius. οὕτως] per comp. F, ut lin. 19. ΕΘ]
+40 F man. 2, B, ed. Basil, Torellius. 28, 19'F. 94. xovov F.
 
 DE SPHAERA ET CYLINDRO I. 80
 
-sint duo coni aequierurii 48, 4 ΕΖ; 6t basis coni 4BI' aequalis sit superficiei coni Z4 EZ, altitudo autem .4H aequalis lineae ΚΘ a centro basis Θ᾽ ad atus eoni, uelut 4] E, perpendiculari duetae. dico, conos esse aequales. nam quoniam basis coni A4 BI' aequalis est superfiie coni ZEZ, erit, ut basis coni ΒΑ͂Γ ad basim com Z1 EZ, itia superficies coni ZEZ ad basim coni Z EZ [Eucl. V, 7]. sed 4 ut superficies ad basim eiusdem coni, ita 2/0 ad ΘΙ.) itaque ut basis coni ΒΑ͂Γ ad basim coni Pedes 4 EZ, ita altitudo coni Z4 EZ ad
+sint duo coni aequierurii 48, 4 ΕΖ; 6t basis coni 4BI' aequalis sit superficiei coni Z4 EZ, altitudo autem .4H aequalis lineae ΚΘ a centro basis Θ᾽ ad atus eoni, uelut 4] E, perpendiculari duetae. dico, conos esse aequales. nam quoniam basis coni A4 BI' aequalis est superfiie coni ZEZ, erit, ut basis coni ΒΑ͂Γ ad basim com Z1 EZ, itia superficies coni ZEZ ad basim coni Z EZ [Eucl. V, 7]. sed 4 ut superficies ad basim eiusdem coni, ita 2/0 ad ΘΙ.) itaque ut basis coni ΒΑ͂Γ ad basim coni
+Pedes 4 EZ, ita altitudo coni Z4 EZ ad
 Kx
 
 B
@@ -2209,9 +2383,11 @@ superficies coni ZEZ: basis coni ZEZ — AE:EO0 (prop. 15); sed 4E: ΕΘ — 04:
 
 ἴσον τῇ ἀπὸ τῆς χορυφῆς τοῦ ἑτέρου κώνου καϑέτῳ ἀγομένῃ ἐπὶ μίαν πλευρὰν τοῦ ἑτέρου κώνου.
 
-ἔστω ῥόμβος ἐξ ἰσοσκελῶν κώνων συγκείμενος ὃ 48ΒΓ4,, οὗ βάσις ὁ περὶ διάμετρον τὴν ΒΓ κύκλος, ὕψος δὲ τὸ A. ἐκκείσϑω δέ τις ἕτερος ὁ HO K τὴν μὲν βάσιν ἔχων τῇ ἐπιφανείᾳ τοῦ 4ΒΓ' κώνου ἴσην, τὸ δὲ ὕψος ἴσον τῇ ἀπὸ τοῦ 44 σημείου καϑέτῳ ἐπὶ τὴν AB ἢ τὴν ἐπ᾽ εὐθείας αὐτῇ ἠγμένῃ. ἔστω δὲ ἡ AZ, τὸ δὲ ὕψος τοῦ OHK κώνου ἔστω τὸ O0 4: ἴσον δή ἐστιν τὸ O A τῇ 42. λέγω, ὅτι ἴσος ἐστὴν ὁ κῶ- vog τῷ ῥόμβῳ.
+ἔστω ῥόμβος ἐξ ἰσοσκελῶν κώνων συγκείμενος ὃ 48ΒΓ4,, οὗ βάσις ὁ περὶ διάμετρον τὴν ΒΓ κύκλος, ὕψος δὲ τὸ A. ἐκκείσϑω δέ τις ἕτερος ὁ HO K τὴν μὲν βάσιν ἔχων τῇ ἐπιφανείᾳ τοῦ 4ΒΓ' κώνου ἴσην, τὸ δὲ ὕψος ἴσον τῇ ἀπὸ τοῦ 44 σημείου καϑέτῳ ἐπὶ τὴν AB ἢ τὴν ἐπ᾽ εὐθείας αὐτῇ ἠγμένῃ. ἔστω δὲ ἡ
+AZ, τὸ δὲ ὕψος τοῦ OHK κώνου ἔστω τὸ O0 4: ἴσον δή ἐστιν τὸ O A τῇ 42. λέγω, ὅτι ἴσος ἐστὴν ὁ κῶ- vog τῷ ῥόμβῳ.
 
-ἐκκείσϑω γὰρ ἕτερος κῶνος 0 MNA τὴν μὲν βά- civ ἔχων ἴσην τῇ βάσει τοῦ 4ΒΓ κώνου, τὸ δὲ ὕψος ἴσον τῇ 44. καὶ ἔστω τὸ ὕψος αὐτοῦ τὸ ΝΟ. ἐπεὶ οὖν ἡ NO τῇ 44 ἴση ἐστίν, ἔστιν ἄρα, ὡς ἡ NO πρὸς 4Ε, οὕτως ἡ 44 πρὸς 4Ε. ἀλλ᾽ ὡς μὲν ἡ AA πρὸς 4Ε, οὕτως ὁ ABI 4 ῥόμβος πρὸς τὸν BI'Z κῶνον. ὡς δὲ ἡ ΝΟ πρὸς τὴν 4Ε, οὕτως ὁ ΜΝΞ κῶνος πρὸς τὸν BI'4 κῶνον [διὰ τὸ τὰς βάσεις αὐ- τῶν εἶναι ἴσας]. ὡς ἄρα ὁ MNA κῶνος πρὸς τὸν
+ἐκκείσϑω γὰρ ἕτερος κῶνος 0 MNA τὴν μὲν βά- civ ἔχων ἴσην τῇ βάσει τοῦ 4ΒΓ κώνου, τὸ δὲ ὕψος ἴσον τῇ 44. καὶ ἔστω τὸ ὕψος αὐτοῦ τὸ ΝΟ. ἐπεὶ οὖν ἡ NO τῇ 44 ἴση ἐστίν, ἔστιν ἄρα, ὡς ἡ NO πρὸς 4Ε, οὕτως ἡ 44 πρὸς 4Ε. ἀλλ᾽ ὡς μὲν ἡ
+AA πρὸς 4Ε, οὕτως ὁ ABI 4 ῥόμβος πρὸς τὸν BI'Z κῶνον. ὡς δὲ ἡ ΝΟ πρὸς τὴν 4Ε, οὕτως ὁ ΜΝΞ κῶνος πρὸς τὸν BI'4 κῶνον [διὰ τὸ τὰς βάσεις αὐ- τῶν εἶναι ἴσας]. ὡς ἄρα ὁ MNA κῶνος πρὸς τὸν
 
 Ζ σ΄, 7 4
 
@@ -2223,10 +2399,12 @@ DE SPHAERA ET CYLINDRO I. 8T
 
 altitudinem autem aequalem lineae, quae a uertice alterius coni ad latus prioris coni!) perpendicularis dueitur. —. git rhombus ex conis aequicruriis compositus 4 B I4, euius basis sit circulus circum BI' diametrum descriptus, altitudo autem 424. ponatur autem alius conus H0 K basim habens superficiei coni 4 BI' aequalem, altitudinem autem aequalem lineae ἃ z/ puncto ad 48 lineam uel eandem productam perpendiculari. sit autem 2/Z linea, altitudo autem coni 9. H Καὶ sit ΘΑ͂ linea, itaque 94 — 42. dieo, conum [HO K] aequalem esse rhombo.
 
-ponatur enim alius conus M.N 4 basim habens basi eoni 4 BI' aequalem, altitudinem autem aequalem 4 Ζ lineae. οὖ sit altitudo eius NO linea. iam quoniam O4 ert [Eucl V, 1]
+ponatur enim alius conus M.N 4 basim habens basi eoni 4 BI' aequalem, altitudinem autem aequalem 4 Ζ lineae. οὖ sit altitudo eius NO linea. iam quoniam
+O4 ert [Eucl V, 1]
 
 ΝΟ: ΖΕ ΞΞ 4242: ΖΕ.
-sed AA: AE — ABI A: BI Z5,
+sed
+AA: AE — ABI A: BI Z5,
 
 et
 
@@ -2274,7 +2452,9 @@ ace 94" Wo da
 
 DE SPHAERA ET CYLINDRO I. 89
 
-et quoniam superficies coni 4BI' aequalis est basi coni ΗΘΚ, erit, ut superficies coni 4BI' ad basim eiusdem coni, ita basis coni ΗΘΚ ad basim coni MN) sed ut superficies coni 4 BI' ad basim eiusdem coni, ita 4B ad BE [prop. 15], h. e. 421 ad 42.) itaque ut basis coni HO K ad basim coni ΝΜ, ita 4 4 ad 4Z. sed 44 — NO [ex hypothesi], et 44Z — 09.4 [ex hypothesi] itaque ut basis coni HO K ad basim coni M.N 5, ita erit NO altitudo ad 9.4. conorum igitur ΗΘΚ, MN& bases in contraria sunt proportione altitudinum. quare coni aequales sunt [λημμ. 4 p. 82]. sed demonstratum est, conum MN, aequalem esse rhombo 4BI'4. itaque etiam HO K conus aequalis est rhombo ABI 4.
+et quoniam superficies coni 4BI' aequalis est basi coni ΗΘΚ, erit, ut superficies coni 4BI' ad basim eiusdem coni, ita basis coni ΗΘΚ ad basim coni
+MN) sed ut superficies coni 4 BI' ad basim eiusdem coni, ita 4B ad BE [prop. 15], h. e. 421 ad 42.) itaque ut basis coni HO K ad basim coni ΝΜ, ita 4 4 ad 4Z. sed 44 — NO [ex hypothesi], et 44Z — 09.4
+[ex hypothesi] itaque ut basis coni HO K ad basim coni M.N 5, ita erit NO altitudo ad 9.4. conorum igitur ΗΘΚ, MN& bases in contraria sunt proportione altitudinum. quare coni aequales sunt [λημμ. 4 p. 82]. sed demonstratum est, conum MN, aequalem esse rhombo 4BI'4. itaque etiam HO K conus aequalis est rhombo ABI 4.
 
 XIX.
 
@@ -2306,7 +2486,8 @@ hypothesi). uerba lin. 4—5 Archimedis uix sunt.
 
 2 Ζ σημείου καϑέτου ἐπὶ τὴν AB τῆς ΖΗ, ἔστω ἴσον τῇ ΖΗ. λέγω, Ort,
 
-4 E τ ἐὰν ἀπὸ τοῦ ABI κώνου 2, νοηϑῇ ἀφῃρημένος ὁ 4 Z ἜΣ 7 BAZE ῥόμβος, τῷ περι- »1 λείωματει ἴσος ἔσται ὃ
+4 E τ ἐὰν ἀπὸ τοῦ ABI κώνου 2, νοηϑῇ ἀφῃρημένος ὁ
+4 Z ἜΣ 7 BAZE ῥόμβος, τῷ περι- »1 λείωματει ἴσος ἔσται ὃ
 
 zt ^i OK.A xovog. .
 
@@ -2342,7 +2523,8 @@ superficiei coni ZBE, altitudo autem lineae ZH.)
 sed quoniam superfieles coni 4BI' composita est ex superficie coni BZ/E et superficie inter AE, AT' posita, superficies autem coni A4BI' aequalis est basi
 
 1) Quaest. Arch. p. 75 dixi lin. 21—265 subditiuas mihi
-uideri esse, quippe quae nihil contineant nisi inutilem et ab Archimedis consuetudine abhorrentem repetitionem prop. 17; sed etiam lin. 19— 21, quibus interpositis praue interrumpitur constructio, et membra ab ὥστε lin. 15 pendentia et per μέν lin. 15— δέ lin. 25 coniuncta uiolenter disiunguntur, interpolatori tribuo.
+uideri esse, quippe quae nihil contineant nisi inutilem et ab
+Archimedis consuetudine abhorrentem repetitionem prop. 17; sed etiam lin. 19— 21, quibus interpositis praue interrumpitur constructio, et membra ab ὥστε lin. 15 pendentia et per μέν lin. 15— δέ lin. 25 coniuncta uiolenter disiunguntur, interpolatori tribuo.
 
 2) Ex us, quae not. 1 de uerbis similibus lin. 19— 25 dixi,
 ueri simile fit, etiam uerba, quae hoc loco sequuntur lin. 26 διὰ δὴ — 28 προαπεδείχϑη, interpolatori deberi.
@@ -2362,7 +2544,8 @@ F.
 
 99 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑῚ KTAINAPOT Α΄.
 
-καὶ τῆς μεταξὺ τῶν 4Ε. 4Γ, ἀλλ᾽ ἡ μὲν τοῦ ABD τοῦ OK A4, ἡ ἄρα τοῦ MNA βάσις ἴση ἐστὶ ταῖς βά- σεσιν τῶν OK 4, OIIP. καί εἰσιν οἱ κῶνοι ὑπὸ τὸ αὐτὸ ὕψος. ἴσος ἄρα ἐστὶν καὶ 0 MNA κῶνος τοῖς OKA, OIIP κώνοις. ἀλλ᾽ ὃ μὲν MNA κῶνος ἴσος ἐστὶ τῷ 4ΒΓ κώνῳ. ὁ δὲ IIOP τῷ BAEZ um λοιπὸς ἄρα ὁ OK 4 κῶνος τῷ περιλείμματι ἴσος ἐστίν.
+καὶ τῆς μεταξὺ τῶν 4Ε. 4Γ, ἀλλ᾽ ἡ μὲν τοῦ ABD τοῦ OK A4, ἡ ἄρα τοῦ MNA βάσις ἴση ἐστὶ ταῖς βά- σεσιν τῶν OK 4, OIIP. καί εἰσιν οἱ κῶνοι ὑπὸ τὸ αὐτὸ ὕψος. ἴσος ἄρα ἐστὶν καὶ 0 MNA κῶνος τοῖς
+OKA, OIIP κώνοις. ἀλλ᾽ ὃ μὲν MNA κῶνος ἴσος ἐστὶ τῷ 4ΒΓ κώνῳ. ὁ δὲ IIOP τῷ BAEZ um λοιπὸς ἄρα ὁ OK 4 κῶνος τῷ περιλείμματι ἴσος ἐστίν.
 
 ,
 
@@ -2372,7 +2555,8 @@ X.
 
 , e 7 - 3 M - -“ ω. οἷ πέδων. ὕψος δὲ ἴσον τῇ ἀπὸ τῆς κορυφῆς τοῦ ἑτέρου κώνου ἐπὶ τὴν πλευρὰν τοῦ ἑτέρου κώνου χκαϑέτῳ -
 3 ,
-ἠγμένῃ. - » - ς ἔστω δόμβος ἐξ ἰσοσκελῶν κώνων συγκείμενος ὁ ABIZ4, καὶ τμηϑήτω ὁ ἕτερὸς κῶνος ἐπιπέδῳ παρ-
+ἠγμένῃ. - » - ς ἔστω δόμβος ἐξ ἰσοσκελῶν κώνων συγκείμενος ὁ
+ABIZ4, καὶ τμηϑήτω ὁ ἕτερὸς κῶνος ἐπιπέδῳ παρ-
 
 , — , M , Ἁ ^ 2 N t
 
@@ -2391,13 +2575,15 @@ DE SPHAERA ET CYLINDRO I. 93
 
 coni MN, et superfieies coni Z/BE aequalis basi coni O II P, et.superficies inter Z/ E, AT' posita aequalis basi coni 9 K 4 [ex hypothesi], basis igitur coni MN aequalis est basibus conorum ΘΚ 4, OIIP, et omnes coni illi eandem habent altitudinem; quare
 
-MNg& — 60K A -- OIIPJ) sed MNAE — ABI' [prop. 11], et IIOP— BAEZ [prop. 18]. [itaque 4BI' — 60K A --- BAEZ, et ablato rhombo BZ EZ] erit igitur conus ΘΚ 4 aequalis frusto relicto [Eucl. I xoi. évv. 3].
+MNg& — 60K A -- OIIPJ) sed MNAE — ABI' [prop. 11], et IIOP— BAEZ
+[prop. 18]. [itaque 4BI' — 60K A --- BAEZ, et ablato rhombo BZ EZ] erit igitur conus ΘΚ 4 aequalis frusto relicto [Eucl. I xoi. évv. 3].
 
 XX.
 
 Si in rhombo ex conis aequieruriis composito alter conus plano basi parallelo secatur, et in circulo inde orto eonus construitur uerticem habens eundem, quem alter conus [rhombi], et rhombus inde ortus a toto rhombo aufertur, frusto relicto aequalis erit conus basim habens aequalem superficiei coni inter plana parallela positae, altitudinem autem lineae a uertice prioris?) coni ad latus alterius coni perpendiculari ductae.
 
-sib rhombus ex conis aequicruriis compositus A4 BIZ, et secetur alter conus plano basi parallelo, quod efficiat sectionem EZ; et in circulo circeum diametrum EZ descripto construatur conus uerticem habens Z punctum. effieietur igitur rhombus EB 4Z, et fingatur ablatus ab toto rhombo. ponatur autem conus
+sib rhombus ex conis aequicruriis compositus A4 BIZ, et secetur alter conus plano basi parallelo, quod efficiat sectionem EZ; et in circulo circeum diametrum
+EZ descripto construatur conus uerticem habens Z punctum. effieietur igitur rhombus EB 4Z, et fingatur ablatus ab toto rhombo. ponatur autem conus
 
 1) Ex lemm. 1; cfr. Quaest. Arch. p. 48.
 2) H. e. eius, qui plano parallelo secatur; cfr. p. 83 not. 6.
@@ -2433,9 +2619,12 @@ Vy
 
 DE SPHAERA ET CYLINDRO I. 95
 
-OK. basim habens superficiei inter ΑΓ, EZ positae aequalem, altitudinem autem lineae ab 7/ puncto ad B.A4 uel eandem productam perpendieulari ductae. dico, conum ΘΚ 4 aequalem esse frusto relicto, quod commemorauimus.
+OK. basim habens superficiei inter ΑΓ, EZ positae aequalem, altitudinem autem lineae ab 7/ puncto ad
+B.A4 uel eandem productam perpendieulari ductae. dico, conum ΘΚ 4 aequalem esse frusto relicto, quod commemorauimus.
 
-ponantur enim duo coni MNA, OIIP. et basis coni MNA aequalis sit superficiei coni 4BI' altitudo autem lineae 7/H!'); coni autem ΟΡ basis aequalis sit superficiei coni EBZ, altitudo autem lineae Z1 H.?) quoniam autem, ut supra [prop. 19 p. 90, 28], superfides coni 4 BI' composita est ex superficie coni EBZ et superficie inter EZ, AI' posita, et superficies coni ABT' aequalis est basi coni MN S, et superficies coni EBZ aequalis basi coni OPII, et superficies inter
+ponantur enim duo coni MNA, OIIP. et basis coni MNA aequalis sit superficiei coni 4BI' altitudo autem lineae 7/H!'); coni autem ΟΡ basis aequalis sit superficiei coni EBZ, altitudo autem lineae Z1 H.?) quoniam autem, ut supra [prop. 19 p. 90, 28], superfides coni 4 BI' composita est ex superficie coni EBZ et superficie inter EZ, AI' posita, et superficies coni
+ ABT' aequalis est basi coni MN S, et superficies coni
+EBZ aequalis basi coni OPII, et superficies inter
 
 1) Uerba sequentia lin. 9—10 subditiua esse puto; cfr.
 p..91 not. 2.
@@ -2483,13 +2672,15 @@ DE SPHAERA ET CYLINDRO I. οἵ
 
 ΕΖ, 4 posita aequalis basi coni € K Δ, basis igitur coni MN A aequalis est basibus conorum OZIIP, 0 K A. et coni eandem altitudinem habent. itaque etiam conus
 MNE —09K.A -|- OIIP [p. 93 not. 1].
-sed MNA — ABI'4 [prop. 18], et OIIP — EBAZ [prop. 18] [itaque 4BI'Z — O9K4-- EBZZ. auferatur, qui communis est rhombus EBZZ] . eri igitur, qui relinquitur, conus € K 4 aequalis frusto relieto [Euel. I xow. vv. 3].
+sed MNA — ABI'4 [prop. 18], et OIIP — EBAZ
+[prop. 18] [itaque 4BI'Z — O9K4-- EBZZ. auferatur, qui communis est rhombus EBZZ] . eri igitur, qui relinquitur, conus € K 4 aequalis frusto relieto [Euel. I xow. vv. 3].
 
 XXI.
 
 Si eireulo polygonum inscribitur aequilaterum, euius latera paria sunt numero, et ducuntur lineae angulos!) polygoni eoniungentes, ita ut parallelae. sint cuiuis linearum sub duo latera subtendentium polygoni, omnes simul lineae coniungentes ad diametrum circuli eam habent rationem, quam habet linea subtendens sub latera polygoni uno pauciora, quam dimidius numerus eorum est, ad latus polygoni.
 
-sib cireulus ABI'zZi, et ei inseribatur polygonum AEZBHOIMNZAK, et ducantur lineae EK, Z A, ΒΖ, HN, OM. adparet igitur, eas parallelas esse lineae sub duo latera polygoni subtendenti.") iam dico, omnes simul lineas, quas commemorauimus, ad diametrum circuli rationem habere, quam ΓΕ ad E A.
+sib cireulus ABI'zZi, et ei inseribatur polygonum
+AEZBHOIMNZAK, et ducantur lineae EK, Z A, ΒΖ, HN, OM. adparet igitur, eas parallelas esse lineae sub duo latera polygoni subtendenti.") iam dico, omnes simul lineas, quas commemorauimus, ad diametrum circuli rationem habere, quam ΓΕ ad E A.
 
 ducantur enim lineae ΖΚ, 4B, H 4, O N. parallela igitur linea ZK est lineae E47?) B.4 lineae ΖΚ, et
 
@@ -2514,7 +2705,10 @@ I'M τῇ ON. [καὶ ἐπεὶ δύο παραλληλοί εἰσιν αἱ 
 
 KZ, καὶ δύο διηγμέναι εἰσὶν αἱ EK, 40] ἔστιν ἄρα.
 
-ὡς ἡ ΕΞ πρὸς Ξ4, ὁ ΚΕ πρὸς KO' ὡς δ᾽ ἡ ΚΕ πρὸς ΞΟ. ἡ ΖΠ πρὸς ΠΟ, ὡς δὲ ἡ ZII πρὸς ΠΟ, ἡ 4Π πρὸς ΠΡ, ὡς δὲ ἡ 4Π πρὸς ΠΡ, οὕτως ἡ ΒΣ πρὸς ΣΡ, καὶ ἔτι, ὡς ἡ μὲν ΒΣ πρὸς ΣΡ, ἡ 2Σ πρὸς ET, ὡς δὲ ἡ 42 πρὸς ΣΤ, ἡ ΗΥ̓ πρὸς T T, καὶ ἔτι, ὡς ἡ μὲν HTT πρὸς TT, ἡ ΝΥ͂ πρὸς TO, ὡς δὲ ἡ ΝΥ͂ πρὸς ΥΦ, ἡ ΘΧ πρὸς ΧΦ, καὶ ἔτι, ὡς μὲν ἡ OX πρὸς ΧΦ, ἡ MX πρὸς XI' [καὶ πάντα ἄρα πρὸς πάντα ἐστίν. ὡς εἷς τῶν λόγων πρὸς ἕνα]. ὡς ἄρα ἡ ΕΞ πρὸς 5.4. οὕτως αἱ ΕΚ, ΖΑ, Β4, ΗΝ, OM πρὸς τὴν 4Γ διάμετρον. ὡς δὲ ἡ ΕΞ πρὸς & A4, οὕτως ἡ ΓΕ πρὸς E A. ἔσται ἄρα καὶ ὡς ἡ ΓΕ πρὸς Ε4, οὕτω πᾶ- σαι αἱ EK, Z4, B4, HN, ΘΜ πρὸς τὴν 4Γ διάμετρον.
+ὡς ἡ ΕΞ πρὸς Ξ4, ὁ ΚΕ πρὸς KO' ὡς δ᾽ ἡ ΚΕ πρὸς ΞΟ. ἡ ΖΠ πρὸς ΠΟ, ὡς δὲ ἡ ZII πρὸς ΠΟ, ἡ 4Π πρὸς ΠΡ, ὡς δὲ ἡ 4Π πρὸς ΠΡ, οὕτως ἡ ΒΣ πρὸς ΣΡ, καὶ ἔτι, ὡς ἡ μὲν ΒΣ πρὸς ΣΡ, ἡ 2Σ πρὸς ET, ὡς δὲ ἡ 42 πρὸς ΣΤ, ἡ ΗΥ̓ πρὸς
+T T, καὶ ἔτι, ὡς ἡ μὲν HTT πρὸς TT, ἡ ΝΥ͂ πρὸς TO, ὡς δὲ ἡ ΝΥ͂ πρὸς ΥΦ, ἡ ΘΧ πρὸς ΧΦ, καὶ ἔτι, ὡς μὲν ἡ OX πρὸς ΧΦ, ἡ MX πρὸς XI' [καὶ πάντα ἄρα πρὸς πάντα ἐστίν. ὡς εἷς τῶν λόγων πρὸς ἕνα]. ὡς ἄρα ἡ ΕΞ πρὸς 5.4. οὕτως αἱ ΕΚ, ΖΑ, Β4, ΗΝ,
+OM πρὸς τὴν 4Γ διάμετρον. ὡς δὲ ἡ ΕΞ πρὸς & A4, οὕτως ἡ ΓΕ πρὸς E A. ἔσται ἄρα καὶ ὡς ἡ ΓΕ πρὸς Ε4, οὕτω πᾶ- σαι αἱ EK, Z4,
+B4, HN, ΘΜ πρὸς τὴν 4Γ διάμετρον.
 
 κβ΄.
 
@@ -2544,8 +2738,11 @@ porro
 
 BE XP—.4ZL:2ZLT.d]-HT:TT[d..
 porro |
-Hp TPPI—NT:TO-0XxX:X0-—MX:XI [d itaque ER:54-—EK--Z4--B4--HN--0M:4AT [Euel. V, 12]. sed EE: 524 — ΓΕ: EA [Eucl. VI, 4].
-Itaque etiam DlE:EA— EK -ZA-d- Be -HN-24- 0M: AT.
+Hp TPPI—NT:TO-0XxX:X0-—MX:XI [d itaque
+ER:54-—EK--Z4--B4--HN--0M:4AT
+[Euel. V, 12]. sed EE: 524 — ΓΕ: EA [Eucl. VI, 4].
+Itaque etiam
+DlE:EA— EK -ZA-d- Be -HN-24- 0M: AT.
 
 XXII.
 
@@ -2564,7 +2761,8 @@ y ca
 
 100 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-τμήματος τὸν αὐτὸν λόγον ἔχουσιν. ὃν ἡ ἀπὸ τῆς διαμέτρου τοῦ κύκλου ἐπὶ τὴν πλευρὰν τοῦ πολυγώνου ἐπιξευγνυμένη πρὸς τὴν τοῦ πολυγώνου πλευρᾶν. εἰς γὰρ κύκλον τὸν 4 ΒΓ διήχϑω τις εὐθεῖα ἡ 4Γ, xci ἐπὶ τῆς AT πολύγωνον ἐγγεγράφϑω εἰς τὸ ABI τμῆμα ἀρτιόπλευρόν τε καὶ ἴσας ἔχον τὰς πλευρὰς χωρὶς τῆς βάσεως τῆς AI" καὶ ἐπεξζεύχϑωσαν αἱ ΖΗ, ΕΘ. αἵ εἰσιν παράλληλοι τῇ βάσει τοῦ τμήματος. λέγω; ὅτι ἐστὶν ὡς αἱ ΖΗ, ΕΘ, AE πρὸς ΒΗ, οὕτως ἡ 4Z πρὸς ZB. 10 πάλιν γὰρ ὁμοίως ἐπεξεύχϑωσαν αἱ HE, 40" παρ- ἄλληλοι ἄρα εἰσὶν τῇ ΒΖ: διὰ δὴ ταὐτά ἐστιν, ὡς ἡ ΚΖ πρὸς ΚΒ, ἥ τε ΗΚ πρὸς ΚΑ, καὶ ἡ ΕΜ πρὸς MA, καὶ ἡ ΜΘ πρὸς ΜΝ, καὶ ἡ ΞΑ πρὸς ΕΝ [καὶ ὡς ἄρα πάντα πρὸς πάντα, εἷς τῶν λόγων πρὸς ἕνα]. ὡς ἄρα αἱ ΖΗ, ΕΘ, 43 πρὸς ΒΕ, οὕτως ἡ ΖΚ πρὸς ΚΒ. ὡς δὲ ἡ ΖΚ πρὸς ΚΒ, οὕτως ἡ ZZ πρὸς ΖΒ. ὡς ἄρα ἡ 42 πρὸς ZB, οὕτως αἱ ΖΗ, ΕΘ, A& πρὸς BÀ.
+τμήματος τὸν αὐτὸν λόγον ἔχουσιν. ὃν ἡ ἀπὸ τῆς διαμέτρου τοῦ κύκλου ἐπὶ τὴν πλευρὰν τοῦ πολυγώνου ἐπιξευγνυμένη πρὸς τὴν τοῦ πολυγώνου πλευρᾶν. εἰς γὰρ κύκλον τὸν 4 ΒΓ διήχϑω τις εὐθεῖα ἡ 4Γ, xci ἐπὶ τῆς AT πολύγωνον ἐγγεγράφϑω εἰς τὸ ABI τμῆμα ἀρτιόπλευρόν τε καὶ ἴσας ἔχον τὰς πλευρὰς χωρὶς τῆς βάσεως τῆς AI" καὶ ἐπεξζεύχϑωσαν αἱ ΖΗ, ΕΘ. αἵ εἰσιν παράλληλοι τῇ βάσει τοῦ τμήματος. λέγω; ὅτι ἐστὶν ὡς αἱ ΖΗ, ΕΘ, AE πρὸς ΒΗ, οὕτως ἡ 4Z πρὸς ZB. 10 πάλιν γὰρ ὁμοίως ἐπεξεύχϑωσαν αἱ HE, 40" παρ- ἄλληλοι ἄρα εἰσὶν τῇ ΒΖ: διὰ δὴ ταὐτά ἐστιν, ὡς ἡ ΚΖ πρὸς ΚΒ, ἥ τε ΗΚ πρὸς ΚΑ, καὶ ἡ ΕΜ πρὸς
+MA, καὶ ἡ ΜΘ πρὸς ΜΝ, καὶ ἡ ΞΑ πρὸς ΕΝ [καὶ ὡς ἄρα πάντα πρὸς πάντα, εἷς τῶν λόγων πρὸς ἕνα]. ὡς ἄρα αἱ ΖΗ, ΕΘ, 43 πρὸς ΒΕ, οὕτως ἡ ΖΚ πρὸς ΚΒ. ὡς δὲ ἡ ΖΚ πρὸς ΚΒ, οὕτως ἡ ZZ πρὸς ΖΒ. ὡς ἄρα ἡ 42 πρὸς ZB, οὕτως αἱ ΖΗ, ΕΘ, A& πρὸς BÀ.
 
 σι
 
@@ -2587,7 +2785,8 @@ u/
 
 21. 4B] Β4 ed. Basil, Torellius.
 
-EP 10 953 / τε SN τάν C
+EP 10 953 / τε
+SN τάν C
 
 l ἐξολονσ y alf
 
@@ -2598,7 +2797,9 @@ quam linea a diametro circuli ad latus polygoni ducta ad latus polygoni. ducatur
 super lineam .4I' polygonum latera praeter basim AI' aequalia et paria numero habens segmento A4 BI'inscribatur. et ducantur ΖΗ, EO, quae parallelae sunt basi segmenti [p. 91 not. 2]. dico esse
 
 ZH -- EO -- AES: BR — AZ:ZB.
-rursus enim, ut supra [p. 96, 25], ducantur lineae H E, 40; parallelae igitur sunt lineae ΒΖ [p. 91 not. 3]. eadem. de causa, qua supra [p. 99, 2 sq.], erit — KZ:KB—HK:KA—EM:MA— M0:MN — RA: EN.) ithque
+rursus enim, ut supra [p. 96, 25], ducantur lineae H E, 40; parallelae igitur sunt lineae ΒΖ [p. 91 not. 3]. eadem. de causa, qua supra [p. 99, 2 sq.], erit —
+KZ:KB—HK:KA—EM:MA— M0:MN — RA: EN.)
+ithque
 
 LH J- EO -- AES: BE-— ZK:KB [Eucl. V, 12].
 
@@ -2611,7 +2812,8 @@ Z4Z:ZB -—ZH 4- EO 4 - 428 : ΒΕ.
 
 XXIII.
 
-Sit in sphaera A4BI'Z cireulus maximus, et ei inseribatur polygonum aequilaterum, cuius laterum numerus per quattuor diuidi possit. lineae autem ATI, ZA B diametri sint [inter se perpendieulares].) si igitur manente diametro A4I' circulus 4BI'zf cum polygono cireumuoluitur, adparet, ambitum eius per superficiem
+Sit in sphaera A4BI'Z cireulus maximus, et ei inseribatur polygonum aequilaterum, cuius laterum numerus per quattuor diuidi possit. lineae autem ATI,
+ZA B diametri sint [inter se perpendieulares].) si igitur manente diametro A4I' circulus 4BI'zf cum polygono cireumuoluitur, adparet, ambitum eius per superficiem
 
 1) Uerba sequentia lin. 14—16 Archimedis non sunt; cfr.
 p. 98, 10; Neue Jahrb. Suppl. XI p. 388.
@@ -2647,7 +2849,10 @@ altero 1 supra scripto F. 20. αἴ] addidi; om. Εἰ, uulgo.
 DE SPHAERA ET CYLINDRO I. 108
 
 - Sphaerae cireumuolutum iri, angulos autem polygoni
-praeter angulos ad .4, I' puncta positos per ambitus eireulorum in superficie sphaerae descriptorum et ad ABI A circulum perpendieularium. et diametri eorum erunt lineae angulos polygoni coniungentes lineae Bf parallelae. latera autem polygoni per conos quosdam cireumuoluentur, AZ, ANN latera per superficiem coni, cuius basis est circulus circum diametrum ΖΝ deseriptus, uertex autem .4 punctum, latera uero ZH, MN per superfiiem conicam circumuoluentur, cuius basis est circulus circum diametrum .H M descriptus, uertex autem punctum, in quo ZH, MN lineae productae et sibi in uicem et lineae 41 concurrunt; latera autem BH, Mí per superficiem conicam circumuoluentur, cuius basis est circulus circum ΒΖ diametrum descriptus ad A4BI'zi circulum perpendicularis, uertex autem punctum, in quo BH, 4M hneae productae et sibi in uicem et lineae I' A4 concurrunt. eodem modo etiam Z' ]atera in altero semicireulo posita rursus per superfieies conicas circumuoluentur his similes. itaque in sphaera figura inseripta erib comprehensa per superficies conicas, quas commemorauimus, cuius superfieles minor erit superficie sphaerae. secta enim sphaera plano in linea Bf posito ad cireulum ABI'4 perpendiculari superficies alterius
+praeter angulos ad .4, I' puncta positos per ambitus eireulorum in superficie sphaerae descriptorum et ad
+ABI A circulum perpendieularium. et diametri eorum erunt lineae angulos polygoni coniungentes lineae Bf parallelae. latera autem polygoni per conos quosdam cireumuoluentur, AZ, ANN latera per superficiem coni, cuius basis est circulus circum diametrum ΖΝ deseriptus, uertex autem .4 punctum, latera uero ZH,
+MN per superfiiem conicam circumuoluentur, cuius basis est circulus circum diametrum .H M descriptus, uertex autem punctum, in quo ZH, MN lineae productae et sibi in uicem et lineae 41 concurrunt; latera autem BH, Mí per superficiem conicam circumuoluentur, cuius basis est circulus circum ΒΖ diametrum descriptus ad A4BI'zi circulum perpendicularis, uertex autem punctum, in quo BH, 4M hneae productae et sibi in uicem et lineae I' A4 concurrunt. eodem modo etiam
+Z' ]atera in altero semicireulo posita rursus per superfieies conicas circumuoluentur his similes. itaque in sphaera figura inseripta erib comprehensa per superficies conicas, quas commemorauimus, cuius superfieles minor erit superficie sphaerae. secta enim sphaera plano in linea Bf posito ad cireulum ABI'4 perpendiculari superficies alterius
 
 10
 
@@ -2674,7 +2879,8 @@ M 2 , , - 2 , M
 
 9. τοῦ ἐν τῷ] scripsi; του F C*; τοῦ ἐν B*, ed. Basil., Torellius.
 18. ὑπὸ τετράδος μετρουμένας] Scripsi; τετραγωνους P, uulgo; del.
-Hauber, Nizze; (τετραπλεύρῃ) ed. Basil; τετρακώλου censor Ienensis; ὡς τετράπλευρας γίνεσϑαι Torellius. 19. παραλλή-
+Hauber, Nizze; (τετραπλεύρῃ) ed. Basil; τετρακώλου censor
+Ienensis; ὡς τετράπλευρας γίνεσϑαι Torellius. 19. παραλλή-
 
 DE SPHAERA ET CYLINDRO I. 105
 
@@ -2698,7 +2904,8 @@ sphaerae (λαμβ. 4 p. 10). nec Archimedes hoc praetermiserat; cfr. Quaest. Ar
 3) Archimedem puto scripsisse lin. 22—923: οὗ τὸ πλῆϑος
 τῶν πλευρῶν μετρείσϑω ὑπὸ τετράδος; Quaest. Arch. p. 76.
 
-λοις οὔσαις] Nizzius; παραλληλους ουσας F, uulgo. 21. AT'B zd Torellius.
+λοις οὔσαις] Nizzius; παραλληλους ουσας F, uulgo. 21. AT'B zd
+Torellius.
 
 10
 
@@ -2708,24 +2915,32 @@ sphaerae (λαμβ. 4 p. 10). nec Archimedes hoc praetermiserat; cfr. Quaest. Ar
 
 106 ΠΕΡῚ ΣΦΑΙΡᾺΣ ΚΑΙ KYAINAPOY Α΄.
 
-τεινούσῃ εὐθείᾳ. κύκλος δέ τις ἐκκείσϑω ὁ E, οὗ ἡ ἐκ τοῦ κέντρου δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς AE καὶ τῆς ἴσης ταῖς EZ, ΗΘ, ΓΩ͂, ΚΑ, ΜΝ. λέγω, - ὅτι ὃ χύκλος οὗτος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ εἰς
+τεινούσῃ εὐθείᾳ. κύκλος δέ τις ἐκκείσϑω ὁ E, οὗ ἡ ἐκ τοῦ κέντρου δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς
+AE καὶ τῆς ἴσης ταῖς EZ, ΗΘ, ΓΩ͂, ΚΑ, ΜΝ. λέγω, - ὅτι ὃ χύκλος οὗτος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ εἰς
 τὴν σφαῖραν ἐγγραφομένου σχήματος. t |
 
 ἐχκείσϑωσαν γὰρ κύκλοι οἵ O, II, P,-E, T, T, καὶ τοῦ uiv O ἡ ἐκ τοῦ χέντρου δυνάσϑω τὸ περι- ἐχόμενον ὑπό τε τῆς Ε 4 καὶ τῆς ἡμισείας τῆς ΕΖ,
 
 y/i
 
-ῃ δὲ ἐκ τοῦ κέντρου τοῦ II δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς E.4 καὶ τῆς ἡμισείας τῶν EZ, HO, ἡ δὲ ἐκ τοῦ κέντρου τοῦ P δυνάσϑω τὸ περιεχόμενον ὑπὸ τῆς ΕΑ καὶ. τῆς ἡμισείας τῶν ΗΘ, ΓΖ, ἡ δὲ ἐκ τοῦ κέντρου τοῦ Σ δυνάσθω τὸ περιεχόμενον ὑπό τε τῆς EA καὶ τῆς ἡμισείας τῶν D, K A, ἡ δὲ ἐκ τοῦ κέν- τρου τοῦ T δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς AE καὶ τῆς ἡμισείας τῶν K 4, ΜΝ, ἡ δὲ ἐκ τοῦ κέντρου τοῦ T δυνάσϑω τὸ περιεχόμενον ὑπό vs τῆς AE καὶ τῆς ἡμισείας τῆς ΜΝ. διὰ δὴ ταῦτα ὁ μὲν Ο κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ 4ΕΖ κώνου, ὁ δὲ II τῇῪ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν EZ, HO, ὁ δὲ P τῇ μεταξὺ τῶν ΗΘ, ΓΖ, ὁ δὲ E τῇ μεταξὺ τῶν -
+ῃ δὲ ἐκ τοῦ κέντρου τοῦ II δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς E.4 καὶ τῆς ἡμισείας τῶν EZ, HO, ἡ δὲ ἐκ τοῦ κέντρου τοῦ P δυνάσϑω τὸ περιεχόμενον ὑπὸ τῆς ΕΑ καὶ. τῆς ἡμισείας τῶν ΗΘ, ΓΖ, ἡ δὲ ἐκ τοῦ κέντρου τοῦ Σ δυνάσθω τὸ περιεχόμενον ὑπό τε τῆς
+EA καὶ τῆς ἡμισείας τῶν D, K A, ἡ δὲ ἐκ τοῦ κέν- τρου τοῦ T δυνάσϑω τὸ περιεχόμενον ὑπό τε τῆς AE καὶ τῆς ἡμισείας τῶν K 4, ΜΝ, ἡ δὲ ἐκ τοῦ κέντρου τοῦ T δυνάσϑω τὸ περιεχόμενον ὑπό vs τῆς AE καὶ τῆς ἡμισείας τῆς ΜΝ. διὰ δὴ ταῦτα ὁ μὲν Ο κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ 4ΕΖ κώνου, ὁ δὲ II τῇῪ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν EZ, HO, ὁ δὲ
+P τῇ μεταξὺ τῶν ΗΘ, ΓΖ, ὁ δὲ E τῇ μεταξὺ τῶν -
 
 1. δέ] scripsi; 0x F, uulgo. 6. T] in rasura F.
 
 |
 
-lineae sub latera subtendenti. ponatur autem cireulus ἐπ, euius radius quadratus aequalis sit rectangulo, quod linea 4E et linea omnibus simul lineis EZ, ΗΘ, ΓΖ, KA, MN aequali eontinetur. dico, hune circulum aequalem esse superficiei figurae sphaerae inscriptae.
+lineae sub latera subtendenti. ponatur autem cireulus ἐπ, euius radius quadratus aequalis sit rectangulo, quod linea 4E et linea omnibus simul lineis EZ, ΗΘ, ΓΖ,
+KA, MN aequali eontinetur. dico, hune circulum aequalem esse superficiei figurae sphaerae inscriptae.
 
 DE SPHAERA ET CYLINDRO I. 101
 
-ponantur enim circuli O, I], P, Σ, T, T, et radius cireuli O quadratus aequalis sit rectangulo, quod conlinetur linea E44 et dimidia linea EZ, radius autem eireuli ΠΟ quadratus aequalis sit rectangulo, quod con linetur linea EB et dimidia parte linearum EZ, ΗΘ, radius autem circuli P quadratus aequalis sit rectangulo, quod linea EA et dimidia parte linearum ΗΘ, ΓΖ contmnetur, radius autem circuli Σ᾽ quadratus aequalis sit rectangulo, quod linea E.4 et dimidia parte linearum I'Zl, Καὶ A continetur, radius autem circuli T quadratus aequalis sit rectangulo, quod linea AE οὐ dimidia parte linearum. K 4, MN continetur, radius autem circuli T quadratus aequalis sit rectangulo, quod linea 4 E et dimidia linea MN continetur. itaque circulus O aequalis est superficiei coni 4EZ [prop. 14], 77 cireulus aequalis superficiei conieae inter EZ, HO limeas positae, P circulus superficiei inter ΗΘ, ΓΖ“ positae, 2: superficie1 inter ΖΓ, Καὶ 4 positae, T superficiei inter K 4, MN positae) Ὑ᾽ circulus
+ponantur enim circuli O, I], P, Σ, T, T, et radius cireuli O quadratus aequalis sit rectangulo, quod conlinetur linea E44 et dimidia linea EZ, radius autem eireuli ΠΟ quadratus aequalis sit rectangulo, quod con linetur linea EB et dimidia parte linearum EZ, ΗΘ, radius autem circuli P quadratus aequalis sit rectangulo, quod linea EA et dimidia parte linearum ΗΘ, ΓΖ contmnetur, radius autem circuli Σ᾽ quadratus aequalis sit rectangulo, quod linea E.4 et dimidia parte linearum I'Zl, Καὶ A continetur, radius autem circuli T quadratus aequalis sit rectangulo, quod linea
+AE οὐ dimidia parte linearum. K 4, MN continetur, radius autem circuli T quadratus aequalis sit rectangulo, quod linea 4 E et dimidia linea MN continetur. itaque circulus O aequalis est superficiei coni 4EZ
+[prop. 14], 77 cireulus aequalis superficiei conieae inter
+EZ, HO limeas positae, P circulus superficiei inter ΗΘ, ΓΖ“ positae, 2: superficie1 inter ΖΓ, Καὶ 4 positae,
+T superficiei inter K 4, MN positae) Ὑ᾽ circulus
 
 1) Haec omnia sequuntur ex prop. 16, quia aequalia sunt
 latera polygoni.
@@ -2742,7 +2957,10 @@ latera polygoni.
 
 108 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT A.
 
-41, Καὶ 4’ καὶ ἔτι ὁ μὲν T ἴσος ἐστὶ τῇ ἐπιφανείᾳ τ κώνου τῇ μεταξὺ τῶν ΚΑ, ΜΝ’ ὁ δὲ T τῇ τοῦ ΜΒΝ κώνου ἐπιφανείᾳ ἴσος ἐστίν. οἱ πάντες ἄρα κύκλοι ἴσοι εἰσὶν τῇ τοῦ ἐγγεγραμμένου σχήματος ἐπι- φανείᾳ. καὶ φανερόν, ὅτι αἷ ἐκ τῶν κέντρων τῶν Ο, I1, P, Σ, T, T κύκλων δύνανται τὸ περιεχόμεμον ὑπό τε τῆς AE καὶ δὶς τῶν ἡμίσεων τῆς EZ, HO, ΓΖ, K 4, MN, αἵ ὅλαι εἰσὶν α EZ, ΗΘ, ΓΖ, KA, ΜΝ. oj ἄρα ἐκ τῶν κέντρων τῶν O, II, P, X, T, T κύκλων δύνανται τὸ περιεχόμενον ὑπό τε τῆς 4Ε καὶ πασῶν τῶν EZ, HO, I'Z, KA, ΜΝ. ἀλλὰ καὶ ἡ ἐκ τοῦ κέντρου τοῦ ΚΞ κύκλου δύναται τὸ ὑπὸ τῆς AE καὶ τῆς συγκειμένης ἐκ πασῶν τῶν EZ, HO, L4, Καὶ 4, ΜΝ. ἡ ἄρα ἐκ τοῦ κέντρου τοῦ XE κύκλου δύναται τὰ ἀπὸ τῶν ἐκ τῶν κέντρων τῶν O, II, P, X, T, κύκλων. καὶ ὁ κύκλος ἄρα ὁ E ἴσος ἐστὶ τοῖς O, II, P, Z, T, T κύχλοις. οἱ δὲ O, II, P, 2, T, T χύκλοῦς ἐπρδείχθησαυ ἴσοι τῇ εἰρημένῃ vot σχήματος ἐπιφα- νείᾳ. καὶ ὁ A ἄρα κύκλος ἴσος ἔσται τῇ ἐπιφανείᾳ, τοῦ σχήματος. 1
+41, Καὶ 4’ καὶ ἔτι ὁ μὲν T ἴσος ἐστὶ τῇ ἐπιφανείᾳ τ κώνου τῇ μεταξὺ τῶν ΚΑ, ΜΝ’ ὁ δὲ T τῇ τοῦ ΜΒΝ κώνου ἐπιφανείᾳ ἴσος ἐστίν. οἱ πάντες ἄρα κύκλοι ἴσοι εἰσὶν τῇ τοῦ ἐγγεγραμμένου σχήματος ἐπι- φανείᾳ. καὶ φανερόν, ὅτι αἷ ἐκ τῶν κέντρων τῶν Ο,
+I1, P, Σ, T, T κύκλων δύνανται τὸ περιεχόμεμον ὑπό τε τῆς AE καὶ δὶς τῶν ἡμίσεων τῆς EZ, HO, ΓΖ, K 4,
+MN, αἵ ὅλαι εἰσὶν α EZ, ΗΘ, ΓΖ, KA, ΜΝ. oj ἄρα ἐκ τῶν κέντρων τῶν O, II, P, X, T, T κύκλων δύνανται τὸ περιεχόμενον ὑπό τε τῆς 4Ε καὶ πασῶν τῶν EZ, HO, I'Z, KA, ΜΝ. ἀλλὰ καὶ ἡ ἐκ τοῦ κέντρου τοῦ ΚΞ κύκλου δύναται τὸ ὑπὸ τῆς AE καὶ τῆς συγκειμένης ἐκ πασῶν τῶν EZ, HO, L4, Καὶ 4, ΜΝ. ἡ ἄρα ἐκ τοῦ κέντρου τοῦ XE κύκλου δύναται τὰ ἀπὸ τῶν ἐκ τῶν κέντρων τῶν O, II, P, X, T, κύκλων. καὶ ὁ κύκλος ἄρα ὁ E ἴσος ἐστὶ τοῖς O, II,
+P, Z, T, T κύχλοις. οἱ δὲ O, II, P, 2, T, T χύκλοῦς ἐπρδείχθησαυ ἴσοι τῇ εἰρημένῃ vot σχήματος ἐπιφα- νείᾳ. καὶ ὁ A ἄρα κύκλος ἴσος ἔσται τῇ ἐπιφανείᾳ, τοῦ σχήματος. 1
 1
 
 κε΄.
@@ -2768,7 +2986,8 @@ Lid
 
 sed etiam radius circuli E quadratus
 
-— AE(EZ--HO--0DI4-F-KA--MN) [ex hypothesi] radius igitur circuli ,5 quadratus aequalis est radiis circulorum O, 17, P, 2, T, quadratis. quare etiam?) !
+— AE(EZ--HO--0DI4-F-KA--MN)
+[ex hypothesi] radius igitur circuli ,5 quadratus aequalis est radiis circulorum O, 17, P, 2, T, quadratis. quare etiam?) !
 
 gE—0--In--PJ-z-r-T-m.
 
@@ -2805,7 +3024,8 @@ iin AB
 
 opes d
 
-διὰ δὴ τὸ προδειχϑὲν ἴσος ἐστὲν ὁ κύκλος τῇ τοῦ εἰρημένου σχήματος ἐπιφανείᾳ. καὶ ἐπεὶ ἐδείχ- ϑη. ὅτι ἐστὶν, ὡς ἡ ἴση 20 . πάσαις Txio El, ZK, BA, H A, OM πρὸς τὴν διάμετρον τοῦ  XUXAOU τὴν AT, οὕτως ἡ ΓΕ πρὸς EA, τὸ ἄρα ὑπὸ 25 τῆς ἴσης πάσαις ταῖς εἰρημέναις καὶ τῆς E, τουτ-
+διὰ δὴ τὸ προδειχϑὲν ἴσος ἐστὲν ὁ κύκλος τῇ τοῦ εἰρημένου σχήματος ἐπιφανείᾳ. καὶ ἐπεὶ ἐδείχ- ϑη. ὅτι ἐστὶν, ὡς ἡ ἴση 20 . πάσαις Txio El, ZK,
+BA, H A, OM πρὸς τὴν διάμετρον τοῦ  XUXAOU τὴν AT, οὕτως ἡ ΓΕ πρὸς EA, τὸ ἄρα ὑπὸ 25 τῆς ἴσης πάσαις ταῖς εἰρημέναις καὶ τῆς E, τουτ-
 
 ἕστιν τὸ ἀπὸ τῆς ἐκ τοῦ κέντρου τοῦ P κύχλου,
 
@@ -2828,7 +3048,8 @@ scribatur polygonum!) aequilaterum, «cuius laterum numerus?) per quattuor diuid
 
 ducantur enim lineae sub duo latera polygoni subtendentes, EI, O M, et iis parallelae lineae ΖΚ, 4B, ΗΖ. ponatur autem circulus P, cuius radius quadratus aequalis sit rectangulo, quod linea E.4 et linea aequali limeis omnibus EI, ΖΚ, Bzl, H4, OM continetur. ilaque propter ea, quae antea demonstrauimus [prop. 24], eireulus aequalis est superficiei figurae, quam commemorauimus. et quoniam demonstratum est, lineam omnibus lineis EI, ZK, Bi, H 4, 9M aequalem ad diametrum circuli 4I' eam habere rationem, quam ΓΕ ad EA [prop. 21], erit
 
-EA»(EI -ZK -- BA-- HA-- 6M), h. e. radius cireuli P quadratus [ex hypothesi], — 4Γ »«ΓΕ [Eucl VI, 16]. sed BO TERT AD [Edel HI, 15].
+EA»(EI -ZK -- BA-- HA-- 6M), h. e. radius cireuli P quadratus [ex hypothesi], — 4Γ »«ΓΕ [Eucl VI, 16]. sed
+BO TERT AD [Edel HI, 15].
 
 itaque radius circuli P quadratus « AI" [et radius cireuli P — AI: quare etiam diameter circuli P minor
 
@@ -2848,7 +3069,8 @@ et quia desideratur καί ante ἰσόπλευρον: ἰσογώνιόν τε 
 
 112 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-ἀπὸ τῆς 4Γ [ἐλάσσων ἄρα ἐστὶν ἡ ἐκ τοῦ χέντρου τοῦ P τῆς AI. ὥστε ἡ διάμετρος τοῦ P κύκλου ἐλάσ- Gov ἐστὶν ἢ διπλασία τῆς διαμέτρου τοῦ ABI'Z κύ- χλου, καὶ δύο ἄρα τοῦ Α48ΒΓ4 κύκλου διάμετροι
+ἀπὸ τῆς 4Γ [ἐλάσσων ἄρα ἐστὶν ἡ ἐκ τοῦ χέντρου τοῦ P τῆς AI. ὥστε ἡ διάμετρος τοῦ P κύκλου ἐλάσ-
+Gov ἐστὶν ἢ διπλασία τῆς διαμέτρου τοῦ ABI'Z κύ- χλου, καὶ δύο ἄρα τοῦ Α48ΒΓ4 κύκλου διάμετροι
 
 μείζους εἰσὶ τῆς διαμέτρου τοῦ P κύκλου, καὶ τὸ τε-
 
@@ -2901,7 +3123,8 @@ Archimedes, ed. Heiberg. I. 8
 
 κῶνος ὁ P ἴσος ἐστὶν τῷ ἐγγεγραμμένῳ ἐν τῇ σφαίρᾳ σχήματι.
 
-ἀπὸ γὰρ τῶν κύκλων. ὧν εἰσι διάμετροι αἵ ΖΝ, HM, 0 A, IK, κῶνοι ἀναγεγράφϑωσαν κορυφὴν ἔχον- vte τὸ τῆς σφαίρας κέντρον. ἔσται δὴ ῥόμβος στερεὸς ἔκ τὲ τοῦ κώνου, οὗ βάσις μέν ἐστι ὁ κύκλος ὁ. περὶ τὴν ΖΝ, E δὲ τὸ 4 σημεῖον, καὶ τοῦ κώνου, οὗ βάσις ὁ αὐτὸς κύκλος. κο- ovg: δὲ τὸ X σημεῖον. καὶ ἴσος ἐστὶ τῷ κώνῳ τῷ βάσιν μὲν ἔχοντι τὴν ἐπιφάνειαν τοῦ N AZ, ὕψος δὲ ἴσον τῇ ἀπὸ τοῦ X καϑέτῳ ἠγμένῃ. πάλιν δὲ καὶ τὸ περιλελειμ- μένον τοῦ ῥόμβου τὸ περι- ἐχόμενον ὑπό τε τῆς ἐπιφα- νείας τοῦ κώνου τῆς μεταξὺ τῶν παραλλήλων ἐπιπέδων τῶν κατὰ τὰς ΖΝ, ΗΜ καὶ τῶν ἐπιφανειῶν τῶν κώνων τοῦ τε ΖΝΧ καὶ τοῦ ΗΜΧ ἴσον ἐστὶ τῷ κώνῳ τῷ βά- σιν μὲν ἔχοντι ἴσην τῇ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν παραλλήλων ἐπιπέδων τῶν κατὰ τὰς MH, ΖΝ, ὕψος δὲ ἴσον τῇ ἀπὸ τοῦ Χ ἐπὶ τὴν ΖΗ καϑέτῳ ἠγμένῃ δέδεικται γὰρ ταῦτα. ἔτι δὲ καὶ τὸ περιλει- πόμενον τοῦ κώνου τὸ περιεχόμενον ὑπό τε τῆς ἐἔπι- φανείας τοῦ κώνου τῆς μεταξὺ τῶν παραλλήλων ἐπι- πέδων τῶν κατὰ τὰς HM, Β4 καὶ τῆς ἐπιφανείας
+ἀπὸ γὰρ τῶν κύκλων. ὧν εἰσι διάμετροι αἵ ΖΝ,
+HM, 0 A, IK, κῶνοι ἀναγεγράφϑωσαν κορυφὴν ἔχον- vte τὸ τῆς σφαίρας κέντρον. ἔσται δὴ ῥόμβος στερεὸς ἔκ τὲ τοῦ κώνου, οὗ βάσις μέν ἐστι ὁ κύκλος ὁ. περὶ τὴν ΖΝ, E δὲ τὸ 4 σημεῖον, καὶ τοῦ κώνου, οὗ βάσις ὁ αὐτὸς κύκλος. κο- ovg: δὲ τὸ X σημεῖον. καὶ ἴσος ἐστὶ τῷ κώνῳ τῷ βάσιν μὲν ἔχοντι τὴν ἐπιφάνειαν τοῦ N AZ, ὕψος δὲ ἴσον τῇ ἀπὸ τοῦ X καϑέτῳ ἠγμένῃ. πάλιν δὲ καὶ τὸ περιλελειμ- μένον τοῦ ῥόμβου τὸ περι- ἐχόμενον ὑπό τε τῆς ἐπιφα- νείας τοῦ κώνου τῆς μεταξὺ τῶν παραλλήλων ἐπιπέδων τῶν κατὰ τὰς ΖΝ, ΗΜ καὶ τῶν ἐπιφανειῶν τῶν κώνων τοῦ τε ΖΝΧ καὶ τοῦ ΗΜΧ ἴσον ἐστὶ τῷ κώνῳ τῷ βά- σιν μὲν ἔχοντι ἴσην τῇ ἐπιφανείᾳ τοῦ κώνου τῇ μεταξὺ τῶν παραλλήλων ἐπιπέδων τῶν κατὰ τὰς MH, ΖΝ, ὕψος δὲ ἴσον τῇ ἀπὸ τοῦ Χ ἐπὶ τὴν ΖΗ καϑέτῳ ἠγμένῃ δέδεικται γὰρ ταῦτα. ἔτι δὲ καὶ τὸ περιλει- πόμενον τοῦ κώνου τὸ περιεχόμενον ὑπό τε τῆς ἐἔπι- φανείας τοῦ κώνου τῆς μεταξὺ τῶν παραλλήλων ἐπι- πέδων τῶν κατὰ τὰς HM, Β4 καὶ τῆς ἐπιφανείας
 
 4. ἀναναγεγραφϑώσαν F. 6. τοῦ] addidi; om. F, uulgo.
 ἐστι] ἔστω per comp. F; corr. Torellius. 10. xoi]. om.
@@ -3020,7 +3243,8 @@ DE SPHAERA ET CYLINDRO I. 191
 
 XXVIII.
 
-Sit 4BI'4 circulus maximus sphaerae; et cireum ABI circulum cireumscribatur polygonum aequilaierum et aequiangulum, et numerus laterum eius per quattuor diuidi possit. polygonum autem cireum cireulum circeumsceriptum comprehendat circulus circumscriptus, eodem centro, quo 418 Γ 41, descriptus. manente igitur EH linea planum EZ HO circumuoluatur, in quo et polygonum et circulus est. adparet igitur, ambitum circuli 4 BI'Z/1 per superficiem sphaerae circeumuolutum iri, ambitum autem circuli EZHO per aliam superficiem sphaerae idem centrum habentis, quod habet minor sphaera, cireumuolutum iri. puncta autem contactus, in quibus latera contingunt [circulum minorem], cireulos ad circulum 4 BI'z/ perpendiculares in sphaera minore describunt. anguli autem polygoni praeter angulos ad E, H puncta positos per ambitus circulorum circumuoluentur in superficie sphaerae maioris descriptorum ad circulum EZ HO perpendicularium. latera autem polygoni per superficies conicas eireumuoluentur, quemadmodum in propositionibus praecedentibus [23— 27]. figura igitur per superficies conieas comprehensa circum sphaeram minorem circumseripta, maiori uero sphaerae inscripta erit. super-
+Sit 4BI'4 circulus maximus sphaerae; et cireum
+ABI circulum cireumscribatur polygonum aequilaierum et aequiangulum, et numerus laterum eius per quattuor diuidi possit. polygonum autem cireum cireulum circeumsceriptum comprehendat circulus circumscriptus, eodem centro, quo 418 Γ 41, descriptus. manente igitur EH linea planum EZ HO circumuoluatur, in quo et polygonum et circulus est. adparet igitur, ambitum circuli 4 BI'Z/1 per superficiem sphaerae circeumuolutum iri, ambitum autem circuli EZHO per aliam superficiem sphaerae idem centrum habentis, quod habet minor sphaera, cireumuolutum iri. puncta autem contactus, in quibus latera contingunt [circulum minorem], cireulos ad circulum 4 BI'z/ perpendiculares in sphaera minore describunt. anguli autem polygoni praeter angulos ad E, H puncta positos per ambitus circulorum circumuoluentur in superficie sphaerae maioris descriptorum ad circulum EZ HO perpendicularium. latera autem polygoni per superficies conicas eireumuoluentur, quemadmodum in propositionibus praecedentibus [23— 27]. figura igitur per superficies conieas comprehensa circum sphaeram minorem circumseripta, maiori uero sphaerae inscripta erit. super-
 
 leras addit, nonnullas permutat F, sed Z, I' 4 ut in nostra figura ponuntur; quare mutaui ordinem ed. ' Basil. et Torellii.
 28. ἐπὶ τῶν πρὸ τούτου] uel ἐπὶ τῶν πρότερον Nizze; ἐπὶ τοῦ
@@ -3047,9 +3271,11 @@ NEL AM LL cmn πῆι
 
 DE SPHAERA ET CYLINDRO I. 123
 
-fieiem autem figurae cireumscriptae maiorem esse su-. perfieie sphaerae, sie demonstrabitur. sit enim linea KA diametrus cireuli alicuius in sphaera minore descripti, contingentibus lateribus polygoni cireumsceripti cireulum 4B I' 41 in punctis K, Ζ. diuisa igitur sphaera plano in linea Καὶ Z ad cireulum A4BI'Zl perpendiculari posito, etiam superficies figurae circum sphaeram circumscriptae eodem plano diuidetur. et adparet, [super-
+fieiem autem figurae cireumscriptae maiorem esse su-. perfieie sphaerae, sie demonstrabitur. sit enim linea
+KA diametrus cireuli alicuius in sphaera minore descripti, contingentibus lateribus polygoni cireumsceripti cireulum 4B I' 41 in punctis K, Ζ. diuisa igitur sphaera plano in linea Καὶ Z ad cireulum A4BI'Zl perpendiculari posito, etiam superficies figurae circum sphaeram circumscriptae eodem plano diuidetur. et adparet, [super-
 fieles sphaerae et figurae| eosdem terminos in plano
-habere (utraque enim superficies!) terminum habet ambitum cireuli cireum diametrum KI' ad circulum A BI' 4 perpendicularis descripti), et utraque in eandem parlem cáàua est, et altera superficies ab altera et plano eosdem terminos habenti comprehenditur. minor igitur est superficies comprehensa segmenti sphaerae superfieie figurae circum id cireumseriptae [λαμβ. 4 p. 10]. eodem modo etiam superficies reliqui sphaerae segmenti minor est superficie figurae circum id cireumseriptae. adparet igitur, etiam totam superfieiem sphaerae minorem esse superficie figurae circum eam circumscriptae.
+habere (utraque enim superficies!) terminum habet ambitum cireuli cireum diametrum KI' ad circulum
+A BI' 4 perpendicularis descripti), et utraque in eandem parlem cáàua est, et altera superficies ab altera et plano eosdem terminos habenti comprehenditur. minor igitur est superficies comprehensa segmenti sphaerae superfieie figurae circum id cireumseriptae [λαμβ. 4 p. 10]. eodem modo etiam superficies reliqui sphaerae segmenti minor est superficie figurae circum id cireumseriptae. adparet igitur, etiam totam superfieiem sphaerae minorem esse superficie figurae circum eam circumscriptae.
 
 XXIX.
 
@@ -3130,7 +3356,8 @@ DE SPHAERA ET CYLINDRO I. 127
 
 quod continetur uno latere polygoni et linea aequali . ommibus lineis angulos polygoni iungentibus — Z0 »« ΘΚ [Eucl. VI, 16]. quare radius cireuli 4 quadratus aequalis est Z0 »« 60 Καὶ
 
-[prop. 29]. itaque radius circuli 47 0 K." sed linea 6 K aequalis est diametro cireuli 4 BI'4 [u. Eutocius]. adparet igitur, circulum .4, h. e. superficiem figurae circum sphaeram minorem circumseriptae, maiorem esse quam quadruplo maiorem cireulo maximo sphaerae.?)
+[prop. 29]. itaque radius circuli 47 0 K." sed linea
+6 K aequalis est diametro cireuli 4 BI'4 [u. Eutocius]. adparet igitur, circulum .4, h. e. superficiem figurae circum sphaeram minorem circumseriptae, maiorem esse quam quadruplo maiorem cireulo maximo sphaerae.?)
 
 XXXI.
 
@@ -3196,7 +3423,8 @@ Archimedes, ed. Heiberg. I. | Md
 
 λβ΄.
 
-Εὰν ἢ ἐν σφαίρᾳ σχῆμα ἐγγεγραμμένον καὶ ἄλλο περιγεγραμμένον ὑπὸ ὁμοίων πολυγώνων τὸν αὐτὸν τρόπον τοῖς πρότερον κατεσκευασμένα, ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχήματος πρὸς τὴν TOU ἐγγε- γραμμένου ἐπιφάνειαν διπλασίονα λόγον ἔχει. ἤπερ T πλευρὰ τοῦ περιγεγραμμένου πολυγώνου περὶ τὸν μέγιστον κύκλον πρὸς τὴν πλευρὰν τοῦ ἐγγεγραμμένου πολυγώνου ἐν τῷ αὐτῷ κύκλῳ. αὐτὸ δὲ τὸ σχῆμα τὸ περιγεγραμμένον πρὸς τὸ σχῆμα τὸ ἐγγεγραμμένον τριπλασίονα λόγον ἔχει τοῦ αὐτοῦ λόγου.
+Εὰν ἢ ἐν σφαίρᾳ σχῆμα ἐγγεγραμμένον καὶ ἄλλο περιγεγραμμένον ὑπὸ ὁμοίων πολυγώνων τὸν αὐτὸν τρόπον τοῖς πρότερον κατεσκευασμένα, ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχήματος πρὸς τὴν TOU ἐγγε- γραμμένου ἐπιφάνειαν διπλασίονα λόγον ἔχει. ἤπερ
+T πλευρὰ τοῦ περιγεγραμμένου πολυγώνου περὶ τὸν μέγιστον κύκλον πρὸς τὴν πλευρὰν τοῦ ἐγγεγραμμένου πολυγώνου ἐν τῷ αὐτῷ κύκλῳ. αὐτὸ δὲ τὸ σχῆμα τὸ περιγεγραμμένον πρὸς τὸ σχῆμα τὸ ἐγγεγραμμένον τριπλασίονα λόγον ἔχει τοῦ αὐτοῦ λόγου.
 
 ἔστω ἐν σφαίρᾳ κύκλος ὁ 48 ΓΖΩ͂, καὶ ἐγγεγράφϑω εἰς αὐτὸν πολύγωνον ἰσόπλευρον. τὸ δὲ πλῆϑος τῶν πλευρῶν αὐτοῦ μετρείσϑω ὑπὸ τετράδος" καὶ ἄλλο περιγεγράφϑω περὶ τὸν κύκλον Ὅμοιον τῷ ἐγγεγφραμ- μένῳ, αἷ δὲ τοῦ περιγεγραμμένου πολυγώνου πλευραὶ ἐπιψαυέτωσαν τοῦ κύκλου κατὰ μέσα τῶν περιφερειῶν τῶν ἀποτεμνομένων ὑπὸ τῶν τοῦ ἐγγεγραμμένου πο- λυγώνου πλευρῶν. αἵ δὲ EH, ΖΘ διάμετροι πρὸς ὀρϑὰς ἔστωσαν ἀλλήλαις τοῖ κύκλου τοῦ περιλαμ- βάνοντος τὸ περιγεγραμμένον πολύγωνον καὶ ὁμοίως κείμεναι ταῖς AI, Β4 διαμέτροις. καὶ νοείσϑωσαν ἐπιζευγνύμεναι ἐπὶ τὰς ἀπεναντίον γωνίας τοῦ πολυ- yOvov, av γίγνονται ἀλλήλαις τε καὶ τῇ ΖΒ 41Θ παρ- ἄλληλοι. μενούσης δὴ τῆς ΕΗ διαμέτρου καὶ περι- ἐνεχϑεισῶν τῶν περιμέτρων τῶν πολυγώνων περὶ τὴν τοῦ κύχλου περιφέρειαν τὸ μὲν ἐγγεγραμμένον σχῆμα
 
@@ -3234,7 +3462,8 @@ cfr. Quaest. Arch. p. 76. hoc ipsum uerbum addi uoluit Nizze.
 
 ἔσται ἐν τῇ σφαίρα, τὸ δὲ περιγεγραμμένον. δεικτέον οὖν, ὅτι ἡ μὲν ἐπιφάνεια τοῦ περιγεγραμμένου σχή- ματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου διπλα- σίονα λόγον ἔχει. ἥπερ ἡ EA πρὸς AK, τὸ δὲ σχῆμα τὸ περιγεγραμμένον τριπλασίονα λόγον ἔχει τοῦ αὐτοῦ λόγου.
 
-ἔστω γὰρ ὁ μὲν M κύκλος ἴσος τῇ ἐπιφανείᾳ τοῦ περιγεγραμμένου περὶ τὴν σφαῖραν. ὃ δὲ Ν ἴσος τῇ ἐπιφανείᾳ τοῦ ἐγγεγραμμένου. δύναται ἄρα τοῦ μὲν M ἡ ἐκ τοῦ κέντρου τὸ περιεχόμενον ὑπὸ τῆς ΕΔ καὶ τῆς ἴσης πάσαις ταῖς ἐπιξευγνυούσαις τὰς γωνίας τοῦ πολυγώνου τοῦ περιγεγραμμένου, ἡ δὲ ἐκ τοῦ κέν- τρου τοῦ Ν τὸ ὑπὸ τῆς AK καὶ τῆς ἴσης πάσαις ταῖς ἐπιξευγνυούσαις τὰς γωνίας. καὶ ἐπεὶ ὅμοιά ἔστι τὰ πολύγωνα, ὅμοια ἂν & καὶ τὰ περιεχόμενα χωρία ὑπὸ τῶν εἰρημένων γραμμῶν [τουτέστι τῶν ἐπὶ τὰς γωνίας καὶ τῶν πλευρῶν τῶν πολυγώνων, ὥστε τὸν αὐτὸν λόγον ἔχειν πρὸς ἄλληλα, ὃν ἔχουσιν αἱ τῶν πολυγώνων πλευραὶ δυνάμει. ἀλλὰ καὶ ὃν ἔχει λόγον τὰ περιεχόμενα ὑπὸ τῶν εἰρημένων γραμμῶν. τοῦτον ἔχουσιν αἵ ἐκ τῶν κέντρων τῶν M, Ν κύκλων πρὸς ἀλλήλας δυνάμει. ὥστε καὶ αἷ τῶν M, Ν διάμετροι τὸν αὐτὸν ἔχουσι λόγον ταῖς τῶν πολυγώνων πλευραῖς. of δὲ κύκλοι πρὸς ἀλλήλους διπλασίονα λόγον ἔχουσιν τῶν διαμέτρων, οἵτινες ἴσοι εἰσὶν ταῖς ἐπιφανείαις τοῦ περιγεγραμμένου καὶ τοῦ ἐγγεγραμμένου]. δῆλον οὖν, ὅτι ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχήματος περὶ τὴν σφαῖραν πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου
+ἔστω γὰρ ὁ μὲν M κύκλος ἴσος τῇ ἐπιφανείᾳ τοῦ περιγεγραμμένου περὶ τὴν σφαῖραν. ὃ δὲ Ν ἴσος τῇ ἐπιφανείᾳ τοῦ ἐγγεγραμμένου. δύναται ἄρα τοῦ μὲν
+M ἡ ἐκ τοῦ κέντρου τὸ περιεχόμενον ὑπὸ τῆς ΕΔ καὶ τῆς ἴσης πάσαις ταῖς ἐπιξευγνυούσαις τὰς γωνίας τοῦ πολυγώνου τοῦ περιγεγραμμένου, ἡ δὲ ἐκ τοῦ κέν- τρου τοῦ Ν τὸ ὑπὸ τῆς AK καὶ τῆς ἴσης πάσαις ταῖς ἐπιξευγνυούσαις τὰς γωνίας. καὶ ἐπεὶ ὅμοιά ἔστι τὰ πολύγωνα, ὅμοια ἂν & καὶ τὰ περιεχόμενα χωρία ὑπὸ τῶν εἰρημένων γραμμῶν [τουτέστι τῶν ἐπὶ τὰς γωνίας καὶ τῶν πλευρῶν τῶν πολυγώνων, ὥστε τὸν αὐτὸν λόγον ἔχειν πρὸς ἄλληλα, ὃν ἔχουσιν αἱ τῶν πολυγώνων πλευραὶ δυνάμει. ἀλλὰ καὶ ὃν ἔχει λόγον τὰ περιεχόμενα ὑπὸ τῶν εἰρημένων γραμμῶν. τοῦτον ἔχουσιν αἵ ἐκ τῶν κέντρων τῶν M, Ν κύκλων πρὸς ἀλλήλας δυνάμει. ὥστε καὶ αἷ τῶν M, Ν διάμετροι τὸν αὐτὸν ἔχουσι λόγον ταῖς τῶν πολυγώνων πλευραῖς. of δὲ κύκλοι πρὸς ἀλλήλους διπλασίονα λόγον ἔχουσιν τῶν διαμέτρων, οἵτινες ἴσοι εἰσὶν ταῖς ἐπιφανείαις τοῦ περιγεγραμμένου καὶ τοῦ ἐγγεγραμμένου]. δῆλον οὖν, ὅτι ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχήματος περὶ τὴν σφαῖραν πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου
 
 1. περιγεγραμμένον) Nizze; syyeyoeuusvov F, uulgo. 13.
 
@@ -3242,7 +3471,8 @@ cfr. Quaest. Arch. p. 76. hoc ipsum uerbum addi uoluit Nizze.
 
 DE SPHAERA ET CYLINDRO I. 133
 
-cireumseripta erit. itaque demonstrandum est, superficiem figurae circumseriptae ad superficiem inscriptae eam habere rationem quam E 4“: 4 K*, figuram autem cireumseriptam [ad inscriptam]!) eam, quam Ed :AK-.
+cireumseripta erit. itaque demonstrandum est, superficiem figurae circumseriptae ad superficiem inscriptae eam habere rationem quam E 4“: 4 K*, figuram autem cireumseriptam [ad inscriptam]!) eam, quam
+Ed :AK-.
 
 sit enim cireulus M aequalis superficiei figurae circum sphaeram cireumsceriptae, circulus autem JN aequalis superficiei figurae inscriptae. itaque radius cireuli M quadratus aequalis est rectangulo, quod contimetur linea E. et linea aequali omnibus lineis an-
 gulos polygoni circumsceripti iungentibus j|[prop. 29],
@@ -3255,7 +3485,10 @@ Archimedes certe haec uerba non omiserat.
 μένου lin. 14. ὁ
 
 3) Nam triangula, in quae diuiduntur polygona similia, et
-ipsa similia erunt (Eucl. VI, 20). quare lineae angulos iungentes, quae sibi respondent, eam habebunt rationem, quam EA ad AK (Eucl. VI, 4); itaque etiam omnes lineae illae polygoni circumscripti ad omnes polygoni inscripti eandem rationem habebunt (Eucl. V, 12); quare similia sunt rectangula illa (Eucl. VI def. 1), et eam rationem habebunt, quam E4?:A4XK* (Euel. VI, 20).
+ipsa similia erunt (Eucl. VI, 20). quare lineae angulos iungentes, quae sibi respondent, eam habebunt rationem, quam
+EA ad AK (Eucl. VI, 4); itaque etiam omnes lineae illae polygoni circumscripti ad omnes polygoni inscripti eandem rationem habebunt (Eucl. V, 12); quare similia sunt rectangula illa
+(Eucl. VI def. 1), et eam rationem habebunt, quam E4?:A4XK*
+(Euel. VI, 20).
 
 lius; ,inseriptae' Cr. 17. καί] ἡ F; corr. Torellius. τῶν πλευρῶν) τὰς πλευρὰς per comp. F; corr. Torellius. 18. αλ- ληλας ἘΠ; corr. ed. Basil.
 
@@ -3274,7 +3507,9 @@ Aramis
 ἴσον τῷ M, ὁ δὲ O βάσιν ἔχων τὸν O κύκλον ἴσον
 e
 
-5 τῷ Ν, ὕψος δὲ ὁ μὲν E κῶνος τὴν ἐκ τοῦ κέντρου “ , e X Ἁ 9 ^ - A N τῆς σφαίρας. ὁ δὲ O τὴν ἀπὸ τοῦ κέντρου ἐπὶ τὴν AK κάϑετον ἠγμένην. ἴσος ἄρα ὃ μὲν Ξ' κῶνος τῷ σχήματι τῷ περιγεγραμμένῳ περὶ τὴν σφαῖραν, ὁ δὲ Ο τῷ ἐγγεγραμμένῳ. δέδεικται γὰρ ταῦτα. καὶ ἐπεὶ 10 ὅμοιά ἐστι τὰ πολύγωνα, τὸν αὐτὸν ἔχει λόγον ἡ EA Ἢ πρὸς 4Κ, ὃν ἡ ἐκ τοῦ κέντρου τῆς σφαίρας πρὸς τὴν j LIRE - / - , p ON M , ἅπο TOU κέντρου τῆς σφαίρας ἐπὶ τὴν AK καϑετον 9 , ᾿ $ ἢ p , » 3o M &youévqv. τὸν αὑτὸν ἄρα λόγον ἔχει τὸ Uiog TOU 5 κώνου πρὸς τὸ ὕψος τοῦ Ο κώνου, ὃν ἡ EA πρὸς AK. 16 ἔχει δὲ καὶ ἡ διάμετρος τοῦ Μ κύκλου πρὸς τὴν διά- μέτρον τοῦ NN κύκλου λόγον, ὃν ἔχει ἡ E.A πρὸς AK.
+5 τῷ Ν, ὕψος δὲ ὁ μὲν E κῶνος τὴν ἐκ τοῦ κέντρου
+“ , e X Ἁ 9 ^ - A N τῆς σφαίρας. ὁ δὲ O τὴν ἀπὸ τοῦ κέντρου ἐπὶ τὴν
+AK κάϑετον ἠγμένην. ἴσος ἄρα ὃ μὲν Ξ' κῶνος τῷ σχήματι τῷ περιγεγραμμένῳ περὶ τὴν σφαῖραν, ὁ δὲ Ο τῷ ἐγγεγραμμένῳ. δέδεικται γὰρ ταῦτα. καὶ ἐπεὶ 10 ὅμοιά ἐστι τὰ πολύγωνα, τὸν αὐτὸν ἔχει λόγον ἡ EA Ἢ πρὸς 4Κ, ὃν ἡ ἐκ τοῦ κέντρου τῆς σφαίρας πρὸς τὴν j LIRE - / - , p ON M , ἅπο TOU κέντρου τῆς σφαίρας ἐπὶ τὴν AK καϑετον 9 , ᾿ $ ἢ p , » 3o M &youévqv. τὸν αὑτὸν ἄρα λόγον ἔχει τὸ Uiog TOU 5 κώνου πρὸς τὸ ὕψος τοῦ Ο κώνου, ὃν ἡ EA πρὸς AK. 16 ἔχει δὲ καὶ ἡ διάμετρος τοῦ Μ κύκλου πρὸς τὴν διά- μέτρον τοῦ NN κύκλου λόγον, ὃν ἔχει ἡ E.A πρὸς AK.
 - Pd μ- , δ , “ , "
 τῶν ἄρα S, O κώνων. «t διάμετροι τῶν βασεῶν τοῖς ei : ' 33:N » , e » , ' i. ὕψεσι τὸν αὐτὸν ἔχουσι λόγον [ὅμοιοι ἄρα εἰσίν]. καὶ ll διὰ τοῦτο τριπλασίονα λόγον ἕξει ὁ A κῶνος πρὸς τὸν b —————
 !
@@ -3377,9 +3612,12 @@ eas media proportionalis sit 7/ linea. fingatur autem
 
 » eliam sphaera per centrum secta per circulum EZ HO.
 
-fingatur autem etiam polygonum cireulo inscriptum et aliud cireumsceriptum, ita ut polygonum circumscriptum inscripto simile sit, et latus polygoni cireumsoeripti [ad latus inseripti]') minorem rationem habeat, quam B ad 4 [prop. 3]. quare?) superficies figurae circum sphaeram circumseriptae ad superficiem figurae inscripbae minorem rationem habet, quam superficies sphaerae ad circulum 4. quod fieri non potest. nam superficies figurae circumsceriptae maior est superficie sphaerae [prop. 28 p. 122], sed superficies figurae inscriptae minor est circulo A4 [prop. 25]. itaque superfieies sphaerae circulo 44 maior non est.
+fingatur autem etiam polygonum cireulo inscriptum et aliud cireumsceriptum, ita ut polygonum circumscriptum inscripto simile sit, et latus polygoni cireumsoeripti
+[ad latus inseripti]') minorem rationem habeat, quam
+B ad 4 [prop. 3]. quare?) superficies figurae circum sphaeram circumseriptae ad superficiem figurae inscripbae minorem rationem habet, quam superficies sphaerae ad circulum 4. quod fieri non potest. nam superficies figurae circumsceriptae maior est superficie sphaerae [prop. 28 p. 122], sed superficies figurae inscriptae minor est circulo A4 [prop. 25]. itaque superfieies sphaerae circulo 44 maior non est.
 
-dico iam, ne minorem quidem eam esse. si enim fier1 potest, minor sit. et ut supra inueniantur lineae B, I, itia ut B ad I' minorem rationem habeat, quam circulus 4 ad superficiem sphaerae [prop. 2], et linea z/ media inter B, I' proportionalis. et inscri-
+dico iam, ne minorem quidem eam esse. si enim fier1 potest, minor sit. et ut supra inueniantur lineae
+B, I, itia ut B ad I' minorem rationem habeat, quam circulus 4 ad superficiem sphaerae [prop. 2], et linea z/ media inter B, I' proportionalis. et inscri-
 
 1) Archimedes non omiserat: πρὸς τὴν τοῦ ἐγγεγραμμένου
 lin. 6; sed cum haec omissio toties occurrat, satius duxi, hanc neglegentiam ransscriptori tribuere, quam cum mNizzio haec uerba omnibus locis addere.
@@ -3399,7 +3637,8 @@ tionem, quam B? : 413, h. e. quam B : I' (Eucl. VI, 20 zoo. 2), et eam, quam sup
 
 περιγεγράφϑω πάλιν, ὥστε τὴν τοῦ περιγεγραμμένου ἐλάσσονα λόγον ἔχειν τοῦ τῆς B πρὸς zi [καὶ τὰ διπλάσια ἄρα]. ἡ ἐπιφάνεια ἄρα τοῦ περιγεγραμμένου πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου ἐλάσσονα λόγον ἔχει, ἤπερ ὁ .4 κύκλος πρὸς τὴν ἐπιφάνειαν τῆς σφαίρας᾽ ὅπερ ἄτοπον. ἡ μὲν γὰρ TOU περιγε- γραμμένου ἐπιφάνεια μείζων ἐστὶ τοῦ 4 κύκλου, ἡ δὲ τοῦ ἐγγεγραμμένου ἐλάσσων τῆς ἐπιφανείας τῆς σφαίρας.
 
-οὐκ ἄρα οὐδὲ ἐλάσσων ἡ ἐπιφάνεια τῆς σφαίρας TOU Α κύκλου. ἐδείχϑη δέ, ὅτι οὐδὲ μείξων. ἡ ἄρα ἐπιφάνεια τῆς σφαίρας ἴση ἐστὶ τῷ 4 κύκλῳ, τουτέστι τῷ τετραπλασίῳ τοῦ μεγίστου κύκλου.
+οὐκ ἄρα οὐδὲ ἐλάσσων ἡ ἐπιφάνεια τῆς σφαίρας
+TOU Α κύκλου. ἐδείχϑη δέ, ὅτι οὐδὲ μείξων. ἡ ἄρα ἐπιφάνεια τῆς σφαίρας ἴση ἐστὶ τῷ 4 κύκλῳ, τουτέστι τῷ τετραπλασίῳ τοῦ μεγίστου κύκλου.
 
 λδ΄.
 
@@ -3454,7 +3693,8 @@ p. 139; sed uerba praecedentia lin. 2—3 hic quoque subditiua sunt; nihil enim 
 
 γον τοῦ, ὃν ἔχει ἡ σφαῖρα πρὸς τὸν ΚΞ κῶνον. ἔστωσαν οὖν αἱ K, Η, αἱ δὲ I, O εἰλημμέναι ὥστε τῷ ἴσῳ ἀλλή- λων ὑπερέχειν τὴν K τῆς I καὶ τὴν I τῆς Θ καὶ τὴν Θ τῆς H. νοείσϑω δὲ καὶ εἰς τὸν 4ΒΓΖ κύκλον ἐγγεγραμμένον πολύγωνον. οὗ τὸ πλῆϑος τῶν πλευ- ρῶν μετρείσϑω ὑπὸ τετράδος, καὶ ἄλλο περιγεγραμ- μένον ὅμοιον τῷ ἐγγεγραμμένῳ., καϑάπερ ἐπὶ τῶν πρό- τερον" ἡ δὲ τοῦ περιγεγραμμένου πολυγώνου πλευρὰ πρὸς τὴν τοῦ ἐγγεγραμ- μένου ἐλάσσονα λόγον
 | ἐχέτω τοῦ, ὃν ἔχει ἡ Καὶ
-χδ πρὸς I. καὶ ἔστωσαν /at AI, Β4 διάμετροι πρὸς ὀρϑὰς ἀλλήλαις. εἰ οὖν μενούσης τῆς AI' διαμέτρου περι- ἐνεχϑείη τὸ ἐπίπεδον, ἐν ᾧ τὰ πολύγωνα, ἔσται σχήματα τὸ μὲν ἐγγεγραμμένον ἐν᾿ τῇ σφαίρᾳ, τὸ δὲ περιγεγραμμένον, xci ἕξει τὸ περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον τριπλασίονα λόγον, ἥπερ ἡ πλευρὰ τοῦ περιγεγραμμένου πρὸς τὴν τοῦ ἐγγεγραμ- μένου εἰς τὸν ABI κύκλον. ἡ δὲ πλευρὰ πρὸς τὴν πλευρὰν ἐλάσσονα λόγον ἔχει, ἤπερ ἡ Καὶ πρὸς τὴν I: ὥστε τὸ σχῆμα τὸ περιγεγραμμένον ἐλάσσονα λόγον ἔχει ἢ τριπλασίονα τοῦ K πρὸς 1. ἔχει δὲ καὶ ἡ K πρὸς H μείξονα λόγον ἢ τριπλάσιον τοῦ, ὃν ἔχει ἡ K πρὸς I [τοῦτο γὰρ φανερὸν διὰ λημμάτων]. πολλῷ ἄρα τὸ περιγραφὲν πρὸς τὸ ἐγγραφὲν ἐλάσσονα
+χδ πρὸς I. καὶ ἔστωσαν /at AI, Β4 διάμετροι πρὸς ὀρϑὰς ἀλλήλαις. εἰ οὖν μενούσης τῆς
+AI' διαμέτρου περι- ἐνεχϑείη τὸ ἐπίπεδον, ἐν ᾧ τὰ πολύγωνα, ἔσται σχήματα τὸ μὲν ἐγγεγραμμένον ἐν᾿ τῇ σφαίρᾳ, τὸ δὲ περιγεγραμμένον, xci ἕξει τὸ περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον τριπλασίονα λόγον, ἥπερ ἡ πλευρὰ τοῦ περιγεγραμμένου πρὸς τὴν τοῦ ἐγγεγραμ- μένου εἰς τὸν ABI κύκλον. ἡ δὲ πλευρὰ πρὸς τὴν πλευρὰν ἐλάσσονα λόγον ἔχει, ἤπερ ἡ Καὶ πρὸς τὴν I: ὥστε τὸ σχῆμα τὸ περιγεγραμμένον ἐλάσσονα λόγον ἔχει ἢ τριπλασίονα τοῦ K πρὸς 1. ἔχει δὲ καὶ ἡ K πρὸς H μείξονα λόγον ἢ τριπλάσιον τοῦ, ὃν ἔχει ἡ K πρὸς I [τοῦτο γὰρ φανερὸν διὰ λημμάτων]. πολλῷ ἄρα τὸ περιγραφὲν πρὸς τὸ ἐγγραφὲν ἐλάσσονα
 
 p————————— ΒΝ
 
@@ -3470,11 +3710,13 @@ lineae inaequales, ita ut maior linea ad minorem ra-
 
 iionem habeat minorem, quam sphaera ad conum 5
 
-[prop. 2]. sint igitur lineae K, H, et lineae I, Θ᾽ ita sumantur, ut aequali spatio excedat K linea lineam I, I lineam 0, € lineam H. fingatur autem etiam circulo A4BI'Z polygonum inscriptum, cuius laterum numerus per quattuor diuidi possit, et aliud circumscriptum inscripto simile, sicut antea. et latus polyconi cireumseripti ad latus inscripti minorem rationem
+[prop. 2]. sint igitur lineae K, H, et lineae I, Θ᾽ ita sumantur, ut aequali spatio excedat K linea lineam I,
+I lineam 0, € lineam H. fingatur autem etiam circulo A4BI'Z polygonum inscriptum, cuius laterum numerus per quattuor diuidi possit, et aliud circumscriptum inscripto simile, sicut antea. et latus polyconi cireumseripti ad latus inscripti minorem rationem
 
 ἴῃ
 
-habeat, quam Κὶ : 1 [prop. 3]. et sint diametri AI, B inter se perpendiculares. si igitur manente diametro 41 cireumuoluitur!) planum, in quo sunt polygona, orientur figurae, altera sphaerae inscripta, altera cireumseripta, et habebit figura circumscripta ad inscriptam iriplicem rationem, quam latus polygoni circumseripti ad latus inscripti circulo 4A BIZ [prop. 92]. sed latera minorem habent rationem quam Κὶ : 1 [ex
+habeat, quam Κὶ : 1 [prop. 3]. et sint diametri AI,
+B inter se perpendiculares. si igitur manente diametro 41 cireumuoluitur!) planum, in quo sunt polygona, orientur figurae, altera sphaerae inscripta, altera cireumseripta, et habebit figura circumscripta ad inscriptam iriplicem rationem, quam latus polygoni circumseripti ad latus inscripti circulo 4A BIZ [prop. 92]. sed latera minorem habent rationem quam Κὶ : 1 [ex
 hypothesi]. quare figura circumscripta [ad inscriptam |?)
 minorem rationem habet quam £K?:1?. sed etiam ΚΙΗΣ K?:1? [u. Eutocius]. itaque figura circumscripta ad inscriptam multo minorem rationem habet,
 
@@ -3513,11 +3755,13 @@ supra [p.142, 9]. et fingatur polygonum circulo 4B I4 inseriptum et aliud eircum
 1) καί lin. 21 uidetur significare: nunc quoque, ut antea.
 uulgo. 28. πρὸς τὴν I: ἡ δὲ K] om. F; corr. ed. Basil. et
 
-B man. 2 Archimedes, ed. Heiberg. I. 10
+B man. 2
+Archimedes, ed. Heiberg. I. 10
 
 1406 ΠΕΡῚ Z$AIPAZ ΚΑΙ ΚΥΛΙΝΔΡΟΥ͂ Α΄.
 
-Cove: λόγον ἔχει ἢ τριπλάσιον τοῦ, ὃν ἔχει ἡ K πρὸς τὴν 1 ὥστε ἐλάσσονα λόγον ἔχει τὸ σχῆμα τὸ περι- γεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἢ ἡ K πρὸς τὴν H. ἡ δὲ K πρὸς τὴν Η ἐλάσσονα λόγον ἔχει, ἢ ὃ X
+Cove: λόγον ἔχει ἢ τριπλάσιον τοῦ, ὃν ἔχει ἡ K πρὸς τὴν 1 ὥστε ἐλάσσονα λόγον ἔχει τὸ σχῆμα τὸ περι- γεγραμμένον πρὸς τὸ ἐγγεγραμμένον, ἢ ἡ K πρὸς τὴν
+H. ἡ δὲ K πρὸς τὴν Η ἐλάσσονα λόγον ἔχει, ἢ ὃ X
 
 5 κῶνος πρὸς τὴν σφαῖραν: ὅπερ ἀδύνατον. τὸ μὲν γὰρ ἐγγεγραμμένον ἔλασσόν ἐστι τῆς σφαίρας, τὸ δὲ περί- γεγραμμένον μεῖξον τοῦ E κώνου. οὐκ ἄρα οὐδὲ ἐλάσ- 6cv ἐστὶν ἢ τετραπλασία ἡ σφαῖρα τοῦ κώνου τοῦ βάσιν μὲν ἔχοντος ἴσην τῷ ABI κύκλῳ, ὕψος δὲ
 
@@ -3536,7 +3780,10 @@ Torellius.
 
 DE SPHAERA ET CYLINDRO I. 147
 
-habet, quam K:.H. sed K ad H minorem rationem habet, quam conus ,$ ad sphaeram [ex hypothesi] [itaque figura circumscripta ad inscriptam minorem rationem habet, quam conus 4 ad sphaeram]. quod fieri non potest. nam figura inscripta minor est sphaera [prop. 23 p. 102], sed figura circumscripta maior cono E [prop. 31 πόρισμα p. 128]. itaque sphaera ne minor quidem est quam quadruplo maior cono basim habenti aequalem circulo 4 BI7, altitudinem autem aequalem radio sphaerae. demonstratum autem est, ne maiorem quidem eam esse. itaque quadrupla est.
+habet, quam K:.H. sed K ad H minorem rationem habet, quam conus ,$ ad sphaeram [ex hypothesi]
+[itaque figura circumscripta ad inscriptam minorem rationem habet, quam conus 4 ad sphaeram]. quod fieri non potest. nam figura inscripta minor est sphaera
+[prop. 23 p. 102], sed figura circumscripta maior cono
+E [prop. 31 πόρισμα p. 128]. itaque sphaera ne minor quidem est quam quadruplo maior cono basim habenti aequalem circulo 4 BI7, altitudinem autem aequalem radio sphaerae. demonstratum autem est, ne maiorem quidem eam esse. itaque quadrupla est.
 
 COROLLARIUM.!)
 
@@ -3639,13 +3886,16 @@ AFSSUEZUC TAPb A4X.
 
 demonstrandum est, circulum aequalem esse superficlel figurae.
 
-sumatur enim circulus M, cuius radius quadratus aequalis sib rectangulo EO »« 4$ EZ. itaque M circulus aequalis est superficiei coni, cuius basis est circulus circum EZ descriptus, uertex autem punctum 6 [prop. 14]. sumatur autem etiam alius circulus Ν, cuius radius quadratus aequalis sit rectangulo
+sumatur enim circulus M, cuius radius quadratus aequalis sib rectangulo EO »« 4$ EZ. itaque M circulus aequalis est superficiei coni, cuius basis est circulus circum EZ descriptus, uertex autem punctum 6
+[prop. 14]. sumatur autem etiam alius circulus Ν, cuius radius quadratus aequalis sit rectangulo
 
 EI-i(EZ--I24).
 
-hic igitur aequalis erit superficiei coni, quae est inter plana parallela in lineis EZ, I'Z posita [prop. 16]. et eodem modo sumatur alius circulus 5, cuius radius quadratus aequalis sit rectangulo AD» i(IA--AH).
+hic igitur aequalis erit superficiei coni, quae est inter plana parallela in lineis EZ, I'Z posita [prop. 16]. et eodem modo sumatur alius circulus 5, cuius radius quadratus aequalis sit rectangulo
+AD» i(IA--AH).
 
-itaque et ipse aequalis est superficiei conicae, quae est inter plana parallela in lineis 4H, I'7 posita [prop. 16]. omnes igitur circuli aequales erunt toti
+itaque et ipse aequalis est superficiei conicae, quae est inter plana parallela in lineis 4H, I'7 posita
+[prop. 16]. omnes igitur circuli aequales erunt toti
 
 superficiei figurae, et radii eorum quadrati aequales erunt rectangulo 4I'»« (EZ J- ΓΖ4- AK).!) sed
 
@@ -3663,7 +3913,8 @@ ed. Basil, Torellius. 7. γίνεται] per comp. F. 12. οὖν] addidi; om. F
 
 152 IIEPI ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT A.
 
-μένῳ ὑπὸ μιᾶς πλευρᾶς τῆς 4Γ καὶ τῆς ἴσης ταῖς EZ, Γ4ά καὶ τῇ ἡμισείᾳ τῆς βάσεως τῇ AK. ἐδύνατο δὲ xal ἡ ἐκ τοῦ κέντρου τοῦ Α κύκλου ἴσον τῷ αὐτῷ χωρίῳ. 0 ἄρα Δ κύκλος ἴσος ἔσται τοῖς M, N, & κύκλοις, ὥστε καὶ τῇ ἐπιφανείᾳ τοῦ ἐγγεγραμμένου σχήματος.
+μένῳ ὑπὸ μιᾶς πλευρᾶς τῆς 4Γ καὶ τῆς ἴσης ταῖς
+EZ, Γ4ά καὶ τῇ ἡμισείᾳ τῆς βάσεως τῇ AK. ἐδύνατο δὲ xal ἡ ἐκ τοῦ κέντρου τοῦ Α κύκλου ἴσον τῷ αὐτῷ χωρίῳ. 0 ἄρα Δ κύκλος ἴσος ἔσται τοῖς M, N, & κύκλοις, ὥστε καὶ τῇ ἐπιφανείᾳ τοῦ ἐγγεγραμμένου σχήματος.
 
 λς΄.
 
@@ -3717,9 +3968,12 @@ vto πιτρἴνῳ,..,... ἃ.
 
 Ἢ ἐπιφάνεια τοῦ ἐγγεγραμμένου σχήματος ἐν τῷ τμήματι τῆς σφαίρας ἐλάσσων ἐστὶ τοῦ κύκλου, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν ἠγμένῃ τοῦ κύκλου, ὅς ἐστι βάσις τοῦ τμήματος.
 
-ἔστω σφαῖρα, καὶ ἐν αὐτῇ μέγιστος κύκλος ὁ ABEZ: καὶ ἔστω τμῆμα ἐν τῇ σφαίρᾳ, οὗ βάσις ὃ περὶ διά- μετρον τὴν AB, καὶ ἐγγεγράφϑω εἰς αὐτὸ τὸ εἰρη- μένον δχῆμα, καὶ ἐν τῷ τμήματι τοῦ κύκλου πολύγω- vov' καὶ τὰ λοιπὰ τὰ αὐτά, διαμέτρου μὲν τῆς σφαίρας οὔσης τῆς Θ΄. ἐπεξευγμένων δὲ τῶν AE, 04. καὶ ἔστω κύκλος ὁ Μ, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἔστω τῇ A0. δεικτέον, ὅτι ὁ Μ κύκλος μείξων ἐστὶ τῆς τοῦ σχήματος ἐπιφανείας.
+ἔστω σφαῖρα, καὶ ἐν αὐτῇ μέγιστος κύκλος ὁ ABEZ: καὶ ἔστω τμῆμα ἐν τῇ σφαίρᾳ, οὗ βάσις ὃ περὶ διά- μετρον τὴν AB, καὶ ἐγγεγράφϑω εἰς αὐτὸ τὸ εἰρη- μένον δχῆμα, καὶ ἐν τῷ τμήματι τοῦ κύκλου πολύγω- vov' καὶ τὰ λοιπὰ τὰ αὐτά, διαμέτρου μὲν τῆς σφαίρας οὔσης τῆς Θ΄. ἐπεξευγμένων δὲ τῶν AE, 04. καὶ ἔστω κύκλος ὁ Μ, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἔστω τῇ
+A0. δεικτέον, ὅτι ὁ Μ κύκλος μείξων ἐστὶ τῆς τοῦ σχήματος ἐπιφανείας.
 
-ἡ γὰρ ἐπιφάνεια τοῦ σχήματος δέδεικται ἴση οὖσα κύκλῳ, οὗ ἡ ἐκ τοῦ κέντρου ἴσον. δύναται τῷ περι- ἐχομένῳ ὑπό τε τῆς ΕΘ καὶ τῶν EZ, TA, KA 9D di ὑπὸ τῆς EO καὶ τῶν EZ, I4, ΚΑ δέδεικται ἴσον τῷ ὑπὸ τῶν EA, ΚΘ περιεχο- μένῳ: τὸ δὲ ὑπὸ τῶν EA, KO ἔλασσόν ἐστι τοῦ ἀπὲ τῆς 46 [καὶ γὰρ τοῦ ὑπὸ
+ἡ γὰρ ἐπιφάνεια τοῦ σχήματος δέδεικται ἴση οὖσα κύκλῳ, οὗ ἡ ἐκ τοῦ κέντρου ἴσον. δύναται τῷ περι- ἐχομένῳ ὑπό τε τῆς ΕΘ καὶ τῶν EZ, TA, KA 9D di ὑπὸ τῆς EO καὶ τῶν EZ,
+I4, ΚΑ δέδεικται ἴσον τῷ ὑπὸ τῶν EA, ΚΘ περιεχο- μένῳ: τὸ δὲ ὑπὸ τῶν EA,
+KO ἔλασσόν ἐστι τοῦ ἀπὲ τῆς 46 [καὶ γὰρ τοῦ ὑπὸ
 
 M ὅτι ἡ ἐκ τοῦ κέντρου τοῦ
 
@@ -3736,7 +3990,8 @@ XXXVII.
 
 Superficies figurae segmento sphaerae inscriptae minor est cireulo, cuius radius aequalis est lineae a uertice segmenti ad ambitum ductae circuli, qui basis est segmenti.
 
-sit sphaera, et in ea circulus maximus 4B EZ, et in sphaera segmentum sit, cuius basis sit circulus circum diametrum 4B descriptus, et ei inscribatur figura, quam ecommemorauimus [prop. 36], et segmento circuli polygonum. et cetera eodem modo comparentur ἢ), ut linea 9.4 diametrus sphaerae sit, οὐ ducantur lineae A E, ΘΑ͂. et sit circulus M, cuius radius aequalis sit lineae 440. demonstrandum est, circulum M maiorem esse superficie sphaerae.
+sit sphaera, et in ea circulus maximus 4B EZ, et in sphaera segmentum sit, cuius basis sit circulus circum diametrum 4B descriptus, et ei inscribatur figura, quam ecommemorauimus [prop. 36], et segmento circuli polygonum. et cetera eodem modo comparentur ἢ), ut linea 9.4 diametrus sphaerae sit, οὐ ducantur lineae
+A E, ΘΑ͂. et sit circulus M, cuius radius aequalis sit lineae 440. demonstrandum est, circulum M maiorem esse superficie sphaerae.
 
 nam demonstratum est, superficiem figurae aequalem esse circulo, cuius radius quadratus aequalis sit rectangulo ΕΘ »« (EZ 4- Γ4 - K A4) [prop. 35]. et demonstratum est ΕΘ »« (EZ -ἰ- I4 -- KA) — EA» ΚΘ [prop. 22;
 Eucl. VI, 16].?)
@@ -3766,7 +4021,8 @@ hoc uerbum: (cov ὄντος τῷ ἀπὸ O A addunt ed. "Basil., Torellius; o
 
 Τὸ ἐγγεγραμμένον σχῆμα ἐν τῷ τμήματι ὑπὸ κω- νικῶν ἐπιφανειῶν περιεχόμενον σὺν τῷ κώνῳ τῷ βά- σιν μὲν τὴν αὐτὴν ἔχοντι τῷ σχήματι, κορυφὴν δὲ τὸ κέντρον τῆς σφαίρας ἴσον ἐστὶ τῷ κώνῳ τῷ βάσιν ἔχοντι ἴσην τῇ ἐπιφανείᾳ τοῦ σχήματος, ὕψος δὲ τῇ ἀπὸ τοῦ κέντρου τῆς σφαίρας ἐπὶ μίαν πλευρὰν τῶν τοῦ πολυγώνου καϑέτῳ ἠγμένῃ.
 
-ἔστω γὰρ σφαῖρα. καὶ ἐν αὐτῇ μέγιστος κύκλος. καὶ τμῆμα ἔλασσον ἡμικυκλίου τὸ ABI, καὶ κέντρον τὸ Ε' καὶ ἐγγεγράφϑω εἰς τὸ 4Β8Γ τμῆμα πολύγω- νον ἀρτιόπλευρον χωρὶς τῆς ΑΓ ὁμοίως τοῖς πρότε- gov, καὶ μενούσης τῆς BE περιενεχϑεῖσα ἡ σφαῖρα ποιείτω σχῆμά τι ὑπὸ χκωνικῶν ἐπιφανειῶν περιεχό- μένον, καὶ ἀπὸ τοῦ κύκλου τοῦ περὶ διάμετρον τὴν AT' κῶνος ἀναγεγράφϑω κορυφὴν ἔχων τὸ κέντρον. καὶ εἰλήφϑω κῶνος ὁ Καὶ βάσιν μὲν ἔχων ἴσην τῇ ἐπιφανείᾳ τοῦ σχήματος, ὕψος δὲ τῇ ἀπὸ τοῦ E χέντρου ἐπὶ μέαν πλευρὰν τοῦ πολυγώνου καϑέτῳ ἠγμένῃ. δεικτέον, ὅτι ὁ K κῶνος ἴσος ἐστὶ τῷ περιεχομένῳ σχήματι σὺν τῷ κώνῳ τῷ AEI.
+ἔστω γὰρ σφαῖρα. καὶ ἐν αὐτῇ μέγιστος κύκλος. καὶ τμῆμα ἔλασσον ἡμικυκλίου τὸ ABI, καὶ κέντρον τὸ Ε' καὶ ἐγγεγράφϑω εἰς τὸ 4Β8Γ τμῆμα πολύγω- νον ἀρτιόπλευρον χωρὶς τῆς ΑΓ ὁμοίως τοῖς πρότε- gov, καὶ μενούσης τῆς BE περιενεχϑεῖσα ἡ σφαῖρα ποιείτω σχῆμά τι ὑπὸ χκωνικῶν ἐπιφανειῶν περιεχό- μένον, καὶ ἀπὸ τοῦ κύκλου τοῦ περὶ διάμετρον τὴν
+AT' κῶνος ἀναγεγράφϑω κορυφὴν ἔχων τὸ κέντρον. καὶ εἰλήφϑω κῶνος ὁ Καὶ βάσιν μὲν ἔχων ἴσην τῇ ἐπιφανείᾳ τοῦ σχήματος, ὕψος δὲ τῇ ἀπὸ τοῦ E χέντρου ἐπὶ μέαν πλευρὰν τοῦ πολυγώνου καϑέτῳ ἠγμένῃ. δεικτέον, ὅτι ὁ K κῶνος ἴσος ἐστὶ τῷ περιεχομένῳ σχήματι σὺν τῷ κώνῳ τῷ AEI.
 
 2. M] AM F. 4. 4s F; μα΄ Torellius. 9. τῇ] Nizze;
 τὴν F, uulgo. 21. τῇ] Nizze; τὴν F, uulgo. 23. περιεχο- μένῳ] προειρημένῳ Nizze. σχήματι) τμηματι F; con. ed. Basil; figurae dictae'* Cr.
@@ -3780,7 +4036,8 @@ XXXVIII.
 
 Figura segmento?) inscripta per superficies conicas comprehensa una cum cono basim eandem habenti, quam figura, uerticem autem centrum sphaerae aequalis es& cono basim habenti superficiei figurae aequalem, altitudinem autem lineae a centro sphaerae ad latus aliquod polygoni perpendiculari ductae aequalem.
 
-sit enim sphaera, et in ea circulus maximus, et segmentum 4 BI' minus dimidia parte circuli, et cenirum E. et segmento ABI" inscribatur polygonum [aequilaterum]?), cuius latera paria sint numero praeler lineam 4I, eodem modo, quo supra, et manente linea B E cireumuoluatur sphaera?) et efficiat figuram per superficies conicas comprehensam, et in circulo cireum diametrum ΑΓ descripto conus construatur uerticem habens centrum. et sumatur conus K basim habens superficiei figurae aequalem, altitudinem autem limeae ἃ centro E ad latus aliquod polygoni perpendiculari ductae. demonstrandum est, conum K aequalem esse figurae comprehensae?) una cum cono Α ΕΓ.
+sit enim sphaera, et in ea circulus maximus, et segmentum 4 BI' minus dimidia parte circuli, et cenirum E. et segmento ABI" inscribatur polygonum
+[aequilaterum]?), cuius latera paria sint numero praeler lineam 4I, eodem modo, quo supra, et manente linea B E cireumuoluatur sphaera?) et efficiat figuram per superficies conicas comprehensam, et in circulo cireum diametrum ΑΓ descripto conus construatur uerticem habens centrum. et sumatur conus K basim habens superficiei figurae aequalem, altitudinem autem limeae ἃ centro E ad latus aliquod polygoni perpendiculari ductae. demonstrandum est, conum K aequalem esse figurae comprehensae?) una cum cono Α ΕΓ.
 
 1) In hac quoque propositione desideratur significatio, seg-
 mentum minus esse hemisphaerio; u. p. 153 not. 2.
@@ -3807,7 +4064,9 @@ quod coniectura addit Nizzius; sed u. p. 149 not. 2.
 ἀναγεγράφϑωσαν δὴ καὶ κῶνοι ἀπὸ τῶν κύκλων τῶν περὶ διαμέτρους τὰς OH, ZA κορυφὴν ἔχοντες τὸ E σημεῖον. οὐκοῦν ὁ uiv HBOE ῥόμβος. στερεὸς
 
 ΖΦ
-Z 9 βάσις ἴση ἐστὶ τῇ ἐπιφανείᾳ z τοῦ ΗΒΘ κώνου, τὸ ὕψος A ΖΦ δὲ τῇ ἀπὸ τοῦ Ε ἐπὶ τὴν
+Z 9 βάσις ἴση ἐστὶ τῇ ἐπιφανείᾳ
+z τοῦ ΗΒΘ κώνου, τὸ ὕψος
+A ΖΦ δὲ τῇ ἀπὸ τοῦ Ε ἐπὶ τὴν
 | HB &youévg καϑέτῳ. vo δὲ
 περιλεῖμμα τὸ περιεχόμενον ii ὑπὸ τῆς ἐπιφανείας τῆς με- ταξὺ τῶν παραλλήλων ἐἜπι- πέδων τῶν κατὰ τὰς ΗΘ, ZA καὶ τῶν κωνικῶν τῶν LEA, ΗΕΘ ἴσον ἐστὲ κώνῳ, οὗ ἡ βάσις μέν ἐστιν ἴση τῇ ἐπιφανείᾳ τῇ μεταξὺ τῶν παραλλήλων ἐπι- πέδων τῶν κατὰ τὰς HO, Z4, ὕψος δὲ τῇ ἀπὸ τοῦ E ἐπὶ τὴν ΖΗ καϑέτῳ ἠγμένῃ. πάλιν τὸ περιλεῖμμα τὸ περιεχόμενον ὑπό τε τῆς ἐπιφανείας τῆς μεταξὺ τῶν παραλλήλων ἐπιπέδων τῶν κατὰ τὰς ZA, 4Γ καὶ τῶν κωνικῶν τῶν AED, ZEA ἴσον ἐστὶ κώνῳ, οὗ ἡ μὲν βάσις ἴση ἐστὶ τῇ ἐπιφανείᾳ τῇ μεταξὺ τῶν παραλλή- λων ἐπιπέδων τῶν κατὰ τὰς Z4, AI, ὕψος δὲ τῇ ἀπὸ τοῦ E ἐπὶ τὴν Ζ.4 καϑέτῳ ἠγμένῃ. oi οὖν εἰρη- μένοι κῶνοι ἴσοι ἔσονται τῷ σχήματι μετὰ τοῦ 4ΕΓ κώνου καὶ ὕψος μὲν ἴσον ἔχουσιν τῇ ἀπὸ τοῦ E ἐπὶ μίαν πλευρὰν τοῦ πολυγώνου καϑέτῳ ἠγμένῃ, τὰς δὲ
 
@@ -3823,7 +4082,8 @@ DE SPHAERA ET CYLINDRO I. 159
 
 eonstruantur igitur etiam in circulis circum diametros 9H, Z4 descriptis coni uerticem habentes punetum E. itaque rhombus solidus H.BO E aequalis est cono, cuius basis aequalis est superficiei coni H B O, altitudo autem lineae ab E ad HB perpendiculari
 
-duetae [prop. 18]. spatium autem relictum!) comprehensum per superficiem inter parallela plana in lineis HO, Z.4 posita et per superficies conicas Z E44, H EO aequale est cono, cuius basis aequalis est superficiei inter plana parallela in lineis ΗΘ, Z 4 posita, altitudo autem lineae ab E ad ZH perpendiculari ductae [prop. 20]. rursus spatium relictum?) comprehensum per superficiem inter plana parallela in lineis Z4, AT' posita et per superficies conicas AEI, ΖΕ. aequale est cono, cuius basis aequalis est superficiel inter plana parallela in limeis Z4, AI' posita, altitudo autem lineae ab E ad Z4 perpendiculari ductae [prop. 20]. coni igitur, quos commemorauimus, aequales erunt figurae una cum cono AEI' et altitudinem habent aequalem lineae ab E ad latus aliquod polygoni perpendieulari ductae, bases autem superficiei figurae
+duetae [prop. 18]. spatium autem relictum!) comprehensum per superficiem inter parallela plana in lineis
+HO, Z.4 posita et per superficies conicas Z E44, H EO aequale est cono, cuius basis aequalis est superficiei inter plana parallela in lineis ΗΘ, Z 4 posita, altitudo autem lineae ab E ad ZH perpendiculari ductae [prop. 20]. rursus spatium relictum?) comprehensum per superficiem inter plana parallela in lineis Z4, AT' posita et per superficies conicas AEI, ΖΕ. aequale est cono, cuius basis aequalis est superficiel inter plana parallela in limeis Z4, AI' posita, altitudo autem lineae ab E ad Z4 perpendiculari ductae [prop. 20]. coni igitur, quos commemorauimus, aequales erunt figurae una cum cono AEI' et altitudinem habent aequalem lineae ab E ad latus aliquod polygoni perpendieulari ductae, bases autem superficiei figurae
 
 quod iransscriptoris neglegentia omissum est, ut ἐπιφανειῶν post κωνικῶν p. 158 lin. 12, 19.
 1) Productis lineis Z H, 90 4, donec concutrunt, et subtracto
@@ -3843,7 +4103,8 @@ rhombo his lineis productis οὐ lineis ZE, EA comprehenso.
 λ΄.
 Ἔστω σφαῖρα, καὶ ἐν αὐτῇ μέγιστος κύκλος 0 48ΒΓ,
 
-καὶ τμῆμα ἔλασσον ἡμικυκλίου, ὃ ἀποτέμνει ἡ 48, M , M n M D EN τιν , δε PEN 25 καὶ κέντρον τὸ zÍ' καὶ &z0 τοῦ κέντρου TOU Zi ἐπὶ
+καὶ τμῆμα ἔλασσον ἡμικυκλίου, ὃ ἀποτέμνει ἡ 48,
+M , M n M D EN τιν , δε PEN 25 καὶ κέντρον τὸ zÍ' καὶ &z0 τοῦ κέντρου TOU Zi ἐπὶ
 
 τὰ 4, B ἐπεξεύχϑωσαν αἱ 44, 4B, καὶ περὶ τὸν
 
@@ -3858,7 +4119,8 @@ Been
 
 DE SPHAERA ET CYLINDRO 1.. 101
 
-AZHBOAI' aequales. sed etiam Καὶ conus eandem altitudinem et basim superficiei figurae aequalem habet. itaque aequalis est conis, quos commemorauimus; hos autem figurae cum cono .4EI' aequales esse, demonstratum est. itaque etiam conus K figurae et cono EAI aequalis est.
+AZHBOAI' aequales. sed etiam Καὶ conus eandem altitudinem et basim superficiei figurae aequalem habet. itaque aequalis est conis, quos commemorauimus; hos autem figurae cum cono .4EI' aequales esse, demonstratum est. itaque etiam conus K figurae et cono
+EAI aequalis est.
 
 COROLLARIUM,
 
@@ -3871,7 +4133,8 @@ Sit sphaera, et in ea circulus maximus ΖΒΓ, et segmentum minus semicirculo li
 1) δέδεικται γὰρ τοῦτο lin. 21, quae uerba inter se con-
 iuncta disiungunt, delenda censeo.
 
-Basil. 17. ia viv] scripsi; τὴν F, uulgo. οὐ Ap. P, mie Torellius. T nue scripsi; τετμησϑῶ F, uulgo; ,,et secetur in eo Lorie
+Basil. 17. ia viv] scripsi; τὴν F, uulgo. οὐ Ap. P, mie
+Torellius. T nue scripsi; τετμησϑῶ F, uulgo; ,,et secetur in eo Lorie
 
 Archimedes, ed. Heiberg. I. 11
 
@@ -3885,7 +4148,9 @@ Archimedes, ed. Heiberg. I. 11
 
 162 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Α΄.
 
-γενηϑέντα τομέα περιγεγράφϑω πολύγωνον καὶ περὶ αὐτὸ κύκλος. ἕξεῖ δὴ τὸ αὐτὸ χέντρον τῷ ABI κύ- κλῳ. ἐὰν δὴ μενούσης τῆς EK περιενεχϑὲν τὸ πολύ- γῶνον εἰς τὸ αὐτὸ πάλιν ἀποκατασταϑῇ. ὁ περιγεγραμ- μένος κύκλος κατὰ ἐπιφανείας οἰσϑήσεται σφαίρας. καὶ a γωνίαι τοῦ πολυγώνου κύκλους γράψουσιν, ὧν at διάμετροι ἐπιζευγνύουσιν τὰς γωνίας τοῦ πολυγώνου οὖσαι παράλληλοι τῇ 48’ τὰ δὲ σημεῖα, καϑ᾽ ἃ ἅπ- τονται τοῦ ἐλάσσονος κύκλου αἱ τοῦ πολυγώνου πλευ- ραί, κύκλους γράφουσιν ἐν τῇ ἐλάσσονι σφαίρᾳ, ὧν διάμετροι ἔσονται oí ἐπιξευγνύουσαι τὰς ἁφὰς παράλ- ληλοι οὖσαι τῇ 4B: αἵ δὲ πλευραὶ κατὰ κωνικῶν ἐπι- φανειῶν οἰσϑήσονται, καὶ ἔσται τι περιγραφὲν σχῆμα ὑπὸ κωνικῶν ἐπιφανειῶν περιεχόμενον, οὗ βάσις ὁ A x y c A - , , περὶ τὴν ZH κύχλος" ἡ δὴ vov εἰρημένου δχήματος ἐπιφάνεια μείξων ἐστὶ τῆς τοῦ ἐλάσσονος τμήματος E] , u , c M N , ἐπιφανείας. ov βασις ὁ περὶ τὴν 4B xvxAosg. ἤχϑωσαν γὰρ ἐφαπτόμεναι αἵ 4 Μ, ΒΝ. κατὰ κω- ^ P 2 , 3 y A Ἁ ^ Ἁ νικῆς ἄρα ἐπιφανείας οἰσϑήσονται, καὶ τὸ σχῆμα τὸ γενηϑὲν ὑπὸ τοῦ πολυγώνου τοῦ 4MOEANSB μεί- ξονα ἕξει τὴν ἐπιφάνειαν τοῦ τμήματος τῆς σφαέρας,
+γενηϑέντα τομέα περιγεγράφϑω πολύγωνον καὶ περὶ αὐτὸ κύκλος. ἕξεῖ δὴ τὸ αὐτὸ χέντρον τῷ ABI κύ- κλῳ. ἐὰν δὴ μενούσης τῆς EK περιενεχϑὲν τὸ πολύ- γῶνον εἰς τὸ αὐτὸ πάλιν ἀποκατασταϑῇ. ὁ περιγεγραμ- μένος κύκλος κατὰ ἐπιφανείας οἰσϑήσεται σφαίρας. καὶ a γωνίαι τοῦ πολυγώνου κύκλους γράψουσιν, ὧν at διάμετροι ἐπιζευγνύουσιν τὰς γωνίας τοῦ πολυγώνου οὖσαι παράλληλοι τῇ 48’ τὰ δὲ σημεῖα, καϑ᾽ ἃ ἅπ- τονται τοῦ ἐλάσσονος κύκλου αἱ τοῦ πολυγώνου πλευ- ραί, κύκλους γράφουσιν ἐν τῇ ἐλάσσονι σφαίρᾳ, ὧν διάμετροι ἔσονται oí ἐπιξευγνύουσαι τὰς ἁφὰς παράλ- ληλοι οὖσαι τῇ 4B: αἵ δὲ πλευραὶ κατὰ κωνικῶν ἐπι- φανειῶν οἰσϑήσονται, καὶ ἔσται τι περιγραφὲν σχῆμα ὑπὸ κωνικῶν ἐπιφανειῶν περιεχόμενον, οὗ βάσις ὁ
+A x y c A - , , περὶ τὴν ZH κύχλος" ἡ δὴ vov εἰρημένου δχήματος ἐπιφάνεια μείξων ἐστὶ τῆς τοῦ ἐλάσσονος τμήματος
+E] , u , c M N , ἐπιφανείας. ov βασις ὁ περὶ τὴν 4B xvxAosg. ἤχϑωσαν γὰρ ἐφαπτόμεναι αἵ 4 Μ, ΒΝ. κατὰ κω- ^ P 2 , 3 y A Ἁ ^ Ἁ νικῆς ἄρα ἐπιφανείας οἰσϑήσονται, καὶ τὸ σχῆμα τὸ γενηϑὲν ὑπὸ τοῦ πολυγώνου τοῦ 4MOEANSB μεί- ξονα ἕξει τὴν ἐπιφάνειαν τοῦ τμήματος τῆς σφαέρας,
 
 οὗ βάσις ὁ περὶ διάμετρον τὴν 41Β κύκλος ἱπέρας
 
@@ -3936,11 +4201,13 @@ L^
 2. γάρ] γινξται per comp. F. 3. γίνεται ἡ] B; γινεται
 per comp. F; ἐστι 5, ed. Basil., Torellius. 4. λημασι supra scripto μ F. 8. mógtopuo: om. F. 13. ἔτι τῆς] scripsi, ἐπὶ τῆς F, uulgo; τῆς ἔτι ed. Basil, Torellius. — 14. τὸ γὰρ ὕπο τοῦ πολυγώνου περιγεγραμμένον] scripsi (περιγεγραμμένον pro. é yys-γραμμένον iam Darrowius); ἐγγεγράμμενον F, uulgo; τὸ γὰρ
 
-περιγεγραμμένον σχῆμα τῷ τομεῖ ἐγγεγραμμένον σχῆμα ἐστιν (lin. 15) T'orellius. 16. τότε] scripsi; rovro F, uulgo. δέ]
+περιγεγραμμένον σχῆμα τῷ τομεῖ ἐγγεγραμμένον σχῆμα ἐστιν
+(lin. 15) T'orellius. 16. τότε] scripsi; rovro F, uulgo. δέ]
 
 DE SPHAERA ET CYLINDRO I. 165
 
-. maior est superficie coni ex lineis M.4, ΝΒ orta. nam Z ΖΜ»ΜΑ
+. maior est superficie coni ex lineis M.4, ΝΒ orta. nam
+Z ΖΜ»ΜΑ
 
 πὴ ς οὐ Sk
 
@@ -3950,11 +4217,13 @@ DE SPHAERA ET CYLINDRO I. 165
 Z
 A B perfieles superficie 1 maior erit [u. Euto-/ cius]. adparet igitur, / eliam superficiem γνῷ figurae circumserip-
 
-tae maiorem esse superficie segmenti A sphaerae minoris.
+tae maiorem esse superficie segmenti
+A sphaerae minoris.
 
 COROLLARIUM.
 
-Et adparet, superficiem figurae circum sectorem cireumseriptae aequalem esse circulo, cuius radius quadratus aequalis sit rectangulo, quod continetur uno latere polygoni et omnibus lineis angulos polygoni iungentibus et praeterea dimidia basi polygoni, quod commemorauimus. nam figura circumscripta ex polygono orta segmento sphaerae maioris inscripta est [tum u. prop. 35].
+Et adparet, superficiem figurae circum sectorem cireumseriptae aequalem esse circulo, cuius radius quadratus aequalis sit rectangulo, quod continetur uno latere polygoni et omnibus lineis angulos polygoni iungentibus et praeterea dimidia basi polygoni, quod commemorauimus. nam figura circumscripta ex polygono orta segmento sphaerae maioris inscripta est
+[tum u. prop. 35].
 
 XL.
 
@@ -3999,12 +4268,14 @@ DE SPHAERA ET CYLINDRO I. 101
 sit enim sphaera, et in ea circulus maximus 4 Β ΓΖ, et centrum E. et cireum sectorem circumsceribatur polygonum 4 KZ, et circum id circulus eireumscribatur, et efficiatur figura, sicut antea. et sit circulus N, cuius radius quadratus aequalis sit rectangulo, quod continetur uno latere polygoni et omnibus lineis [angulos] iungentibus cum dimidio lineae K 4. hoc autem spatium aequale est rectangulo, quod continetur lineis MO, ZH, quae altitudo est segmenti sphaerae maioris. hoe enim antea demonsiratum est [prop. 22: Eucl. VI, 16]. itaque radius cireuli N quadratus aequalis est ΜΘ »« HZ. sed ΗΖ" 4,3): (nam si ducimus lineam KZ, parallela erit lineae 71.4. sed eliam linea 4B parallela est lineae K 4, et communis est linea ZE. quare triangulus ZKH similis est iriangulo 7/445 [Eucl. I, 29].
 [erit igitur ΖΚ: 44 — ZH: 45 (Eucl. VI, 4)].
 
-sed ΖΚ 44; quare etiam ZH 7 44) et ΜΘ — I4 (nam si ducitur linea EO, erit EO linea parallela lineae
+sed ΖΚ 44; quare etiam ZH 7 44) et ΜΘ — I4
+(nam si ducitur linea EO, erit EO linea parallela lineae
 
 1) De omisso uerbo γωνίας u. index.
 
 2) Sequentia uerba lin. 14—15 iam Nizzius deleuit, nec du-
-bitari potest, quin transseriptori debeantur. addita sunt ex lin. 9 ad demonstrandum HZ 7 A&, sed et re et uerbis praua (debebat esse: vov τμήματος τῆς ἐλάσσονος σφαίρας). etiam alia in hac propositione subditiua uideri possint, sed cum ex Eutocio totam demonstrationem ut subobscuram repetenti, adpareat, eam aliquatenus turbatam fuisse, nihil mutaui.
+bitari potest, quin transseriptori debeantur. addita sunt ex lin. 9 ad demonstrandum HZ 7 A&, sed et re et uerbis praua
+(debebat esse: vov τμήματος τῆς ἐλάσσονος σφαίρας). etiam alia in hac propositione subditiua uideri possint, sed cum ex Eutocio totam demonstrationem ut subobscuram repetenti, adpareat, eam aliquatenus turbatam fuisse, nihil mutaui.
 
 4. ἐπιζευγνυουσῶν) ἐπιξευγνυουσῶν τὰς γωνίας ed. Basil, To-
 rellius, Cr. (non BC*). 9. δ] 5 Torellius. 12. ΗΖ] ΝΖ F.
@@ -4021,11 +4292,14 @@ uulgo. 28. EO] EH F; corr. Torellius.
 
 168 ΠΕΡῚ ΣΦΑΙΡΑ͂Σ ΚΑῚ KTAINAPOT Α΄.
 
-ἄρα ἐστὴν ἡ EO τῇ ΜΘ. διπλασία ἄρα ἐστὶν ἡ MO τῆς ΕΟ. ἀλλὰ καὶ ἡ ΓΖ διπλασία ἐστὶν τῆς ΕΟ. ἴση ἄρα ἡ MO τῇ ΓΖΩ. τὸ δὲ ὑπὸ τῶν L4, 45 ἴσον τῷ ἀπὸ τῆς 44. ἡ ἄρα τοῦ σχήματος τοῦ ΚΖ 4 ἐπιφάνεια μείζων ἐστὶ τοῦ κύκλου, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν ἠγμένῃ τοῦ κύκλου, ὅς ἐστι βάσις TOU τμήματος, τοῦ περὶ διάμετρον τὴν 4B. ὁ γὰο Ν κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ περιγεγραμμένου περὶ τὸν τομέα δχήματος.
+ἄρα ἐστὴν ἡ EO τῇ ΜΘ. διπλασία ἄρα ἐστὶν ἡ
+MO τῆς ΕΟ. ἀλλὰ καὶ ἡ ΓΖ διπλασία ἐστὶν τῆς ΕΟ. ἴση ἄρα ἡ MO τῇ ΓΖΩ. τὸ δὲ ὑπὸ τῶν L4, 45 ἴσον τῷ ἀπὸ τῆς 44. ἡ ἄρα τοῦ σχήματος τοῦ ΚΖ 4 ἐπιφάνεια μείζων ἐστὶ τοῦ κύκλου, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν ἠγμένῃ τοῦ κύκλου, ὅς ἐστι βάσις
+TOU τμήματος, τοῦ περὶ διάμετρον τὴν 4B. ὁ γὰο Ν κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ περιγεγραμμένου περὶ τὸν τομέα δχήματος.
 
 IIOPIZMA α΄.
 
-Γίνεται δὲ καὶ τὸ περιγεγραμμένον σχῆμα περὶ τὸν τομέα σὺν τῷ κώνῳ, οὗ βάσις ὁ περὶ διάμετρον τὴν ΚΑ κύκλος, κορυφὴ δὲ τὸ κέντρον, ἴσον κώνῳ, οὗ ἡ μὲν βάσις ἴση ἐστὶ τῇ ἐπιφανείᾳ τοῦ σχήματος. ὕψος δὲ τῇ ἀπὸ τοῦ κέντρου ἐπὶ τὴν πλευρὰν καϑέτῳ ἠγμένῃ [ἢ δὴ ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου τῆς σφαίρας]. τὸ γὰρ περιγεγραμμένον σχῆμα τῷ τομεῖ ἐγγεγραμμένον ἐστὶν εἰς τὸ τμῆμα τῆς μείξονος σφαίρας, ἧς κέντρον ἐστὶ τὸ αὐτό [δῆλον οὖν τὸ λεγόμενόν ἐστιν ἐκ τοῦ προγεγραμμένου].
+Γίνεται δὲ καὶ τὸ περιγεγραμμένον σχῆμα περὶ τὸν τομέα σὺν τῷ κώνῳ, οὗ βάσις ὁ περὶ διάμετρον τὴν ΚΑ κύκλος, κορυφὴ δὲ τὸ κέντρον, ἴσον κώνῳ, οὗ ἡ μὲν βάσις ἴση ἐστὶ τῇ ἐπιφανείᾳ τοῦ σχήματος. ὕψος δὲ τῇ ἀπὸ τοῦ κέντρου ἐπὶ τὴν πλευρὰν καϑέτῳ ἠγμένῃ
+[ἢ δὴ ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου τῆς σφαίρας]. τὸ γὰρ περιγεγραμμένον σχῆμα τῷ τομεῖ ἐγγεγραμμένον ἐστὶν εἰς τὸ τμῆμα τῆς μείξονος σφαίρας, ἧς κέντρον ἐστὶ τὸ αὐτό [δῆλον οὖν τὸ λεγόμενόν ἐστιν ἐκ τοῦ προγεγραμμένου].
 
 ΠΟΡΙΣΜΑ β΄.
 
@@ -4042,11 +4316,15 @@ DE SPHAERA ET CYLINDRO I. 169
 
 ΜΘ [Eucl. VI, 2], quia MO — OZ [Eucl. III, 3] et
 
-ΘΕ — EZ. erit igitur MO — 2EO0.!) sed etiam DI4-—9 EO. itaque ΜΘ —I'4). sed L'4»« 45 — A4 4??) superfieies igitur figurae K Z4 maior est circulo, cuius radius aequalis est lineae a uertice segmenti ad ambitum duetae circuli, qui basis est segmenti, ἢ. e. circuli eireum diametrum 4B descripti. nam circulus N aequalis est superficiei figurae circum sectorem cireumseriptae [prop. 39 πόρισμα p. 164].?)
+ΘΕ — EZ. erit igitur MO — 2EO0.!) sed etiam
+DI4-—9 EO. itaque ΜΘ —I'4). sed L'4»« 45 — A4 4??) superfieies igitur figurae K Z4 maior est circulo, cuius radius aequalis est lineae a uertice segmenti ad ambitum duetae circuli, qui basis est segmenti, ἢ. e. circuli eireum diametrum 4B descripti. nam circulus
+N aequalis est superficiei figurae circum sectorem cireumseriptae [prop. 39 πόρισμα p. 164].?)
 
 COROLLARIUM I.
 
-Erit autem etiam figura circum sectorem circum-Scripta una cum cono, culus basis est circulus circum ΚΑ descriptus, uerlex autem centrum, aequalis cono, cuius basis aequalis est superficiei figurae, altitudo autem lineae a centro ad latus perpendiculari ductae.*) nam figura circum sectorem circumscripta inscripta est segmento sphaerae maioris, cuius centrum idem est [tum u. prop. 38].
+Erit autem etiam figura circum sectorem circum-
+Scripta una cum cono, culus basis est circulus circum ΚΑ descriptus, uerlex autem centrum, aequalis cono, cuius basis aequalis est superficiei figurae, altitudo autem lineae a centro ad latus perpendiculari ductae.*) nam figura circum sectorem circumscripta inscripta est segmento sphaerae maioris, cuius centrum idem est
+[tum u. prop. 38].
 
 COROLLARIUM II.
 
@@ -4088,7 +4366,8 @@ uo.
 2. δέ] δὲ ἴσον Torellius. 6. μα΄ om. F; μζ΄ "oréllius.
 10. ἀρτιογώνιον Nizze. τούτῳ] scripsi; TOUTOU F, uulgo.
 16. εγγεγραμμενον F, ut uidetur, sed in rasura. 11. ἢ 7]
-scripsi; ἡ Ε; ἤ uulgo. 81. κύκλος ὁ M] scripsi; ὁ M κυκλος F, uulgo.
+scripsi; ἡ Ε; ἤ uulgo. 81. κύκλος ὁ M] scripsi; ὁ M κυκλος
+F, uulgo.
 
 DE SPHAERA ET CYLINDRO I. 111
 
@@ -4096,7 +4375,8 @@ minoris]. nam conus aequalis figurae una cum cono basim maiorem habebit circulo,
 
 XLI.
 
-Sit rursus sphaera, et in ea circulus maximus, et segmentum semicirculo minus ABI, et centrum 2f. et sectori 4 BI' inscribatur polygonum [aequilaterum]), cuius latera paria sunt numero, et ei simile polygonum cireumsceribatur, et latera eorum parallela sint, et cireum polygonum circumsceriptum circulus circumscribatur. et eodem modo, quo antea, manente linea HB cireumuoluantur circuli [cum polygonis]?), et effieiant figuras per superficies conicas comprehensas. demonstrandum est, superficiem figurae circumsceriptae ad superficiem inscriptae duplicem rationem habere, quam latus polygoni cireumseripti ad latus inscripti, figuram uero [ecircumscriptam] una cum cono [ad figuram inscriptbam una cum cono]?) triplicem rationem.
+Sit rursus sphaera, et in ea circulus maximus, et segmentum semicirculo minus ABI, et centrum 2f. et sectori 4 BI' inscribatur polygonum [aequilaterum]), cuius latera paria sunt numero, et ei simile polygonum cireumsceribatur, et latera eorum parallela sint, et cireum polygonum circumsceriptum circulus circumscribatur. et eodem modo, quo antea, manente linea
+HB cireumuoluantur circuli [cum polygonis]?), et effieiant figuras per superficies conicas comprehensas. demonstrandum est, superficiem figurae circumsceriptae ad superficiem inscriptae duplicem rationem habere, quam latus polygoni cireumseripti ad latus inscripti, figuram uero [ecircumscriptam] una cum cono [ad figuram inscriptbam una cum cono]?) triplicem rationem.
 
 sib enim circulus M, cuius radius quadratus aequalis sit rectangulo, quod continetur uno latere polygoni cireumseripti e£ omnibus lineis angulos iungentibus et praeterea dimidio lineae EZ.) erit igitur circulus M
 
@@ -4114,9 +4394,11 @@ e Debebat esse lin. 23: καὶ «τῆς ἴσης “πάσαις ταῖς É
 
 ματος. εἰλήφϑω δὲ καὶ ὁ Ν κύκλος, οὗ ἡ ἐκ τοῦ κέν- τρου ἴσον δύναται τῷ περιεχομένῳ ὑπό τε μιᾶς πλευ- ρᾶς τοῦ ἐγγεγραμμένου πολυγώνου καὶ πασῶν τῶν ἐπιξευγνυουσῶν τὰς γωνίας σὺν τῇ ἡμισείᾳ τῆς AI.
 
-5 ἔσται δὴ καὶ οὗτος ἴσος τῇ ἐπιφανείᾳ τοῦ ἐγγεγφραμ- μένου σχήματος. ἀλλὰ τὰ εἰρημένα χωρία ἐστὶ πρὸς ἄλληλα, ὡς τὸ ἀπὸ τῆς ΕΚ πλευρᾶς πρὸς τὸ ἀπὸ τῆς 4.44 πλευρᾶς [καὶ ὡς ἄρα τὸ πολύγωνον πρὸς τὸ πο- Avyovov, ὁ M κύκλος πρὸς τὸν Ν κύκλον]. φανερὸν
+5 ἔσται δὴ καὶ οὗτος ἴσος τῇ ἐπιφανείᾳ τοῦ ἐγγεγφραμ- μένου σχήματος. ἀλλὰ τὰ εἰρημένα χωρία ἐστὶ πρὸς ἄλληλα, ὡς τὸ ἀπὸ τῆς ΕΚ πλευρᾶς πρὸς τὸ ἀπὸ τῆς 4.44 πλευρᾶς [καὶ ὡς ἄρα τὸ πολύγωνον πρὸς τὸ πο-
+Avyovov, ὁ M κύκλος πρὸς τὸν Ν κύκλον]. φανερὸν
 
-10 οὖν, ὅτι χαὶ ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχή- ματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου σχή- ματος διπλασίονα λόγον ἔχει, ἥπερ ἡ EK πρὸς 44 [τὸν δὲ αὐτόν, ὃν καὶ τὸ πολύγωνον].
+10 οὖν, ὅτι χαὶ ἡ ἐπιφάνεια τοῦ περιγεγραμμένου σχή- ματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐγγεγραμμένου σχή- ματος διπλασίονα λόγον ἔχει, ἥπερ ἡ EK πρὸς 44
+[τὸν δὲ αὐτόν, ὃν καὶ τὸ πολύγωνον].
 
 1. δέ] scripsi; δὴ F, uulgo. N] M F; corr. Torellius.
 12. τὴν 4.4 ed. Basil, Torellus (non BC*),
@@ -4149,14 +4431,18 @@ dratis aequalia S, 8; erit $: s— EK? — R:r?— MIN
 
 τὴν διάμετρον τοῦ κύκλου, ὅς ἐστι βάσις τοῦ O, οὕτως —
 
-τὸ ὕψος τοῦ ΞΞΞ κώνου πρὸς τὸ ὕψος τοῦ Ο κώνου er » ν΄ ἃ e - A uA - ' E [ὅμοιον ἄρα εἰσὶν ot κῶνοι]. ὁ & ἄρα κῶνος πρὸς τὸν O κῶνον τριπλασίονα λόγον ἔχει. ἥπερ ἡ διάμετρος πρὸς τὴν διάμετρον. φανερὸν ovv, ὅτι xol τὸ σχῆμα τὸ περιγεγραμμένον σὺν τῷ κώνῳ πρὸς τὸ ἐγγεγραμ- μένον σὺν τῷ κώνῳ τριπλασίονα λόγον ἔχει, ἤπερ ἡ ΕΚ πρὸς 44.
+τὸ ὕψος τοῦ ΞΞΞ κώνου πρὸς τὸ ὕψος τοῦ Ο κώνου er » ν΄ ἃ e - A uA - ' E
+[ὅμοιον ἄρα εἰσὶν ot κῶνοι]. ὁ & ἄρα κῶνος πρὸς τὸν
+O κῶνον τριπλασίονα λόγον ἔχει. ἥπερ ἡ διάμετρος πρὸς τὴν διάμετρον. φανερὸν ovv, ὅτι xol τὸ σχῆμα τὸ περιγεγραμμένον σὺν τῷ κώνῳ πρὸς τὸ ἐγγεγραμ- μένον σὺν τῷ κώνῳ τριπλασίονα λόγον ἔχει, ἤπερ ἡ ΕΚ πρὸς 44.
 
 4. »wvxÀ cum comp. ον F. 6. τῷ] vo F. 8. τῷ] (prius)
 το F. 12. οὕτως) o? F. 14. οὕτως] per comp. F, ut lin. 18.
 
 DE SPHAERA ET CYLINDRO I. 115
 
-sit") rursus conus X basim habens cireulo M aequalem, altitudinem autem radium sphaerae minoris. hic igitur conus aequalis est figurae circumsceriptae una cum eono, cuius basis est circulus cireum EZ descriptus, uerlex autem Z/ [prop. 40 coroll. 1]. et sit ahus conus O basim habens aequalem circulo N, altitudinem autem lineam ἃ z/ puncto ad A4 perpendicularem ductam. erit igitur etiam hic aequalis figurae inseriptae una cum cono, cuius basis est circulus circum AI' deseriptus, uertex autem Z/ centrum [prop. 38]. haec enim omnia antea scripta sunt. et [quoniam]?) est, u& EK ad radium sphaerae minoris, ità 44 ad lineam a centro [7] ad 4 perpendicularem ductam [u. Eutocius], demonstratum autem est, lineam EK ad 4 4 eandem rationem habere quam radium circuli M ad radium circuli N [u. Eutocius]?), erit igitur, ut diametrus cireuli, qui basis est coni ,Z, ad diametrum circuli, qui basis est coni O, ita altitudo coni 5 ad altitudinem coni O. itaque ἐπὶ conus ad conum O triplicem rationem habet, quam diametrus ad diametrum [λημμ. 5 p. 82; Eucl. XII, 12]. adparet igitur, etiam figuram cireumsceriptam una cum cono ad inscriptam una cum cono eam habere rationem, quam EK? : 4 4*.
+sit") rursus conus X basim habens cireulo M aequalem, altitudinem autem radium sphaerae minoris. hic igitur conus aequalis est figurae circumsceriptae una cum eono, cuius basis est circulus cireum EZ descriptus, uerlex autem Z/ [prop. 40 coroll. 1]. et sit ahus conus O basim habens aequalem circulo N, altitudinem autem lineam ἃ z/ puncto ad A4 perpendicularem ductam. erit igitur etiam hic aequalis figurae inseriptae una cum cono, cuius basis est circulus circum
+AI' deseriptus, uertex autem Z/ centrum [prop. 38]. haec enim omnia antea scripta sunt. et [quoniam]?) est, u& EK ad radium sphaerae minoris, ità 44 ad lineam a centro [7] ad 4 perpendicularem ductam
+[u. Eutocius], demonstratum autem est, lineam EK ad 4 4 eandem rationem habere quam radium circuli M ad radium circuli N [u. Eutocius]?), erit igitur, ut diametrus cireuli, qui basis est coni ,Z, ad diametrum circuli, qui basis est coni O, ita altitudo coni 5 ad altitudinem coni O. itaque ἐπὶ conus ad conum O triplicem rationem habet, quam diametrus ad diametrum [λημμ. 5 p. 82; Eucl. XII, 12]. adparet igitur, etiam figuram cireumsceriptam una cum cono ad inscriptam una cum cono eam habere rationem, quam EK? : 4 4*.
 
 (Eucl. XII, 2); sed circulis M, NN aequales sunt. superficies figurarum. uerba antecedentia delenda sunt; ἃ. praef.
 
@@ -4185,7 +4471,8 @@ V, 18 tacite concluserat, diametros eandem rationem habere, quam radios.
 
 ἔστω σφαῖρα, καὶ μέγιστος ἐν αὐτῇ κύκλος ὁ ABI, καὶ τμῆμα ἐν αὐτῇ ἔλασσον ἡμισφαιρίου, οὗ βάσις ὃ περὶ τὴν AI' κύκλος πρὸς ὀρϑὰς ὧν τῷ ABI κύκλῳ᾽ καὶ εἰλήφϑω κύκλος ὁ Ζ, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ 48’ δεῖ δεῖξαι, ὅτι ἡ ἐπιφάνεια τοῦ ABI τμήματος ἴση ἐστὶ τῷ Ζ κύκλῳ.
 
-εἶ γὰρ μή, ἔστω μείζων ἡ ἐπιφάνεια τοῦ Ζ κύκλου" καὶ εἰλήφϑω τὸ 4 κέντρον, καὶ ἀπὸ τοῦ Z4 ἐπὶ τὰ A, I' ἐπιξευχϑεῖσαι ἐκβεβλήσθωσαν. καὶ δύο μεγεθῶν ἀνίσων ὄντων. τῆς τε ἐπιφανείας τοῦ τμήματος καὶ τοῦ Ζ κύκλου, ἐγγεγράφϑω εἰς τὸν 48ΒΓ' τομέα πο- λύγωνον ἰσόπλευρον καὶ ἀρτιογώνιον, καὶ ἄλλο τούτῳ ὅμοιον περιγεγράφϑω, ὥστε τὸ περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἔχειν, ἥπερ ἡ ἐπι- φάνεια τοῦ τμήματος τῆς σφαίρας πρὸς τὸν Ζ κύκλον. περιενεχϑέντος δὲ τοῦ κύκλου, ὡς καὶ πρότερον, ἔσται δύο σχήματα ὑπὸ χκωνικῶν ἐπιφανειῶν περιεχόμενα, ὧν τὸ μὲν περιγεγραμμένον, τὸ δὲ ἐγγεγραμμένον" καὶ ἡ τοῦ περιγεγραμμένου σχήματος ἐπιφάνεια πρὸς τὴν τοῦ ἐγγεγραμμένου ἔσται, ὡς τὸ περιγεγραμμένον πολύγωνον πρὸς τὸ ἐγγεγραμμένον" ἑκάτερος γὰρ τῶν λόγων διπλάσιός ἐστι τοῦ, ὃν ἔχει ἡ τοῦ περιγεγραμ-
+εἶ γὰρ μή, ἔστω μείζων ἡ ἐπιφάνεια τοῦ Ζ κύκλου" καὶ εἰλήφϑω τὸ 4 κέντρον, καὶ ἀπὸ τοῦ Z4 ἐπὶ τὰ
+A, I' ἐπιξευχϑεῖσαι ἐκβεβλήσθωσαν. καὶ δύο μεγεθῶν ἀνίσων ὄντων. τῆς τε ἐπιφανείας τοῦ τμήματος καὶ τοῦ Ζ κύκλου, ἐγγεγράφϑω εἰς τὸν 48ΒΓ' τομέα πο- λύγωνον ἰσόπλευρον καὶ ἀρτιογώνιον, καὶ ἄλλο τούτῳ ὅμοιον περιγεγράφϑω, ὥστε τὸ περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἔχειν, ἥπερ ἡ ἐπι- φάνεια τοῦ τμήματος τῆς σφαίρας πρὸς τὸν Ζ κύκλον. περιενεχϑέντος δὲ τοῦ κύκλου, ὡς καὶ πρότερον, ἔσται δύο σχήματα ὑπὸ χκωνικῶν ἐπιφανειῶν περιεχόμενα, ὧν τὸ μὲν περιγεγραμμένον, τὸ δὲ ἐγγεγραμμένον" καὶ ἡ τοῦ περιγεγραμμένου σχήματος ἐπιφάνεια πρὸς τὴν τοῦ ἐγγεγραμμένου ἔσται, ὡς τὸ περιγεγραμμένον πολύγωνον πρὸς τὸ ἐγγεγραμμένον" ἑκάτερος γὰρ τῶν λόγων διπλάσιός ἐστι τοῦ, ὃν ἔχει ἡ τοῦ περιγεγραμ-
 
 1. μ' F; μη΄ Torellius. 9. τῷ] vo FC*. 14. τά] το
 FBC*. 18. τούτῳ] rovro F. 28. ἡ om. Εἰ; corr. Torellius.
@@ -4198,7 +4485,9 @@ Cuiusuis sphaerae segmenti minoris hemisphaerio superfieies aequalis est cireulo
 
 " Sit sphaera, et in ea circulus maximus ABI', et segmentum in ea hemisphaerio minus, cuius basis sit cireulus eireum 4I' descriptus ad cireulum A BI perpendicularis. et sumatur cireulus Z, cuius radius aequalis sit lineae 418. demonstrari oportet, superfieiem segmenti A4BI' aequalem esse circulo Z.
 
-si enim aequalis non est, sit superficies circulo Z maior. et sumatur centrum Z/, et ἃ 7f puncto ad A, I' lineae ductae produeantur. datis igitur duabus magnitudinibus inaequalibus, superficie segmenti et cireulo Z, inseribatur sectori A4 BI' polygonum aequilaterum, cuius latera!) paria sunt numero, et aliud huie simile circumsceribatur, ita ut polygonum circumseriptum ad inscriptum minorem rationem habeat, . quam superficies segmenti sphaerae ad Z circulum [prop. 6 p. 22]. cirecumuoluto autem, sicut antea, cireulo orientur duae figurae per superficies conieas comprehensae, quarum altera circumscripta erit, altera inscripta. et superficies figurae circeumsceriptae ad superfieiem inscriptae eam habebit rationem, quam polygonum cireumseriptum ad inscriptum. utraque enim ratio duplex est quam ea, quam habet latus polygoni cireumseripti ad latus inscripti [u: Eutocius] sed
+si enim aequalis non est, sit superficies circulo Z maior. et sumatur centrum Z/, et ἃ 7f puncto ad A,
+I' lineae ductae produeantur. datis igitur duabus magnitudinibus inaequalibus, superficie segmenti et cireulo Z, inseribatur sectori A4 BI' polygonum aequilaterum, cuius latera!) paria sunt numero, et aliud huie simile circumsceribatur, ita ut polygonum circumseriptum ad inscriptum minorem rationem habeat, . quam superficies segmenti sphaerae ad Z circulum
+[prop. 6 p. 22]. cirecumuoluto autem, sicut antea, cireulo orientur duae figurae per superficies conieas comprehensae, quarum altera circumscripta erit, altera inscripta. et superficies figurae circeumsceriptae ad superfieiem inscriptae eam habebit rationem, quam polygonum cireumseriptum ad inscriptum. utraque enim ratio duplex est quam ea, quam habet latus polygoni cireumseripti ad latus inscripti [u: Eutocius] sed
 
 1) Archimedes scripserat ἀρτιόπλευρον lin. 18; cfr. p. 168
 not. 2.
@@ -4209,7 +4498,8 @@ not. 2.
 
 μένου πολυγώνου πλευρὰ πρὸς τὴν τοῦ ἐγγεγραμμένου πλευράν. ἀλλὰ τὸ περιγεγραμμένον πολύγωνον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἔχει, ἥπερ ἡ τοῦ εἰρημένου τμήματος ἐπιφά- veut πρὸς τὸν Z κύχλον. μείζων δέ ἐστιν ἡ τοῦ περι-
 | γεγραμμένου σχήματος ἐπι-
-φάνεια τῆς ἐπιφανείας τοῦ τμήματος. καὶ ἡ τοῦ ἐγ- γεγραμμένου σχήματος ἐπι- φάνεια ἄρα μείζων ἐστὶ τοῦ Z κύκλου ὅπερ ἀδύνατον. δέδεικται γὰρ ἡ εἰρημένη τοῦ σχήματος ἐπιφάνεια ἐλάσσων οὖσα τοῦ τηλικούτου i 15 xvxAov. — ἔστω πάλιν ὃ κύκλος μείζων τῆς &mupa-
+φάνεια τῆς ἐπιφανείας τοῦ τμήματος. καὶ ἡ τοῦ ἐγ- γεγραμμένου σχήματος ἐπι- φάνεια ἄρα μείζων ἐστὶ τοῦ
+Z κύκλου ὅπερ ἀδύνατον. δέδεικται γὰρ ἡ εἰρημένη τοῦ σχήματος ἐπιφάνεια ἐλάσσων οὖσα τοῦ τηλικούτου i 15 xvxAov. — ἔστω πάλιν ὃ κύκλος μείζων τῆς &mupa-
 | νείας᾽" καὶ ὁμοίως περιγεγράφϑω καὶ ἐγγεγράφϑω
 ὅμοια πολύγωνα: καὶ τὸ περιγεγραμμένον πρὸς τὸ ἐγγεγραμμένον ἐλάσσονα λόγον ἐχέτω τοῦ. ὃν ἔχει ὁ κύκλος πρὸς τὴν ἐπιφάνειαν τοῦ τμήματος. οὐκ ἄρα 20 ἐλάσσων ἡ ἐπιφάνεια τοῦ Ζ κύκλου. ἐδεέχϑη δέ, ὡς οὐδὲ μεέξων" ἔση ἄρα.
 
@@ -4217,12 +4507,17 @@ not. 2.
 Καὶ ἐὰν μεῖξον ἡμισφαιρίου ἡ τὸ τμῆμα, ὁμοίως αὐτοῦ ἡ ἐπιφάνεια ἴση ἐστὲ κύκλῳ, οὗ ἡ ἐκ τοῦ κέν- 95 τρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς ἐπὶ τὴν περιφέρειαν ἠγμένῃ τοῦ κύκλου, ὅς ἐστι βάσις τοῦ τμήματος.
 
 8. eyyeyoeusvov F. 19. τμήματος] Nizze; σχηματος F,
-uulgo. 20. ἐλάσσων) Nizze; μειξζων F, uulgo. 21. μείζων] Nizze; ελασσων Β', uulgo. 22. μα΄ F; μϑ' Torellius. 23. τό] addidi; om. F, uulgo. 28. ἐστέ] scere: per comp. F; corr.
+uulgo. 20. ἐλάσσων) Nizze; μειξζων F, uulgo. 21. μείζων]
+Nizze; ελασσων Β', uulgo. 22. μα΄ F; μϑ' Torellius. 23.
+τό] addidi; om. F, uulgo. 28. ἐστέ] scere: per comp. F; corr.
 Torellius.
 
 DE SPHAERA ET CYLINDRO I. 179
 
-polygonum cireumscriptum ad inscriptum minorem rationem habet, quam superficies segmenti, quod commemorauimus, ad circulum Z [ex hypothesi]  superficies autem figurae circumscripiae maior est superficie segmenti [prop. 39]. itaque etiam superficies figurae inscriptae maior est cireulo Z. quod fieri non pot-^ est. nam demonstratum est, superficiem figurae, quam commemorauimus, minorem esse eius modi circulo [prop. 37]. sib rursus circulus maior superficie. et eodem modo, quo supra, polygona similia cireumseribantur et imseribantur. et cireumscriptum ad inscriptum minorem rationem habeat, quam circulus ad superficiem segmenti [prop. 6 p. 22]. itaque!) superfieies minor non est circulo Z. demonstratum autem, ne maiorem quidem eam esse. aequalis igitur.
+polygonum cireumscriptum ad inscriptum minorem rationem habet, quam superficies segmenti, quod commemorauimus, ad circulum
+Z [ex hypothesi]  superficies autem figurae circumscripiae maior est superficie segmenti [prop. 39]. itaque etiam superficies figurae inscriptae maior est cireulo Z. quod fieri non pot-^ est. nam demonstratum est, superficiem figurae, quam commemorauimus, minorem esse eius modi circulo
+[prop. 37].
+sib rursus circulus maior superficie. et eodem modo, quo supra, polygona similia cireumseribantur et imseribantur. et cireumscriptum ad inscriptum minorem rationem habeat, quam circulus ad superficiem segmenti [prop. 6 p. 22]. itaque!) superfieies minor non est circulo Z. demonstratum autem, ne maiorem quidem eam esse. aequalis igitur.
 
 Le
 
@@ -4245,7 +4540,8 @@ mede omissam esse. conficitur hoc modo. sit S superficies segmenti, O et o super
 
 ἔστω γὰρ σφαῖρα, καὶ ἐν αὐτῇ μέγιστος κύκλος, καὶ νοείσϑω τετμημένη ἐπιπέδῳ ὀρθῷ τῷ κατὰ τὴν Az ὔὕ καὶ τὸ 484 ἔλασσον
 
-ἔστω ἡμισφαιρίου" καὶ FE διάμετρος ἡ ΒΓ πρὸς ὀρϑὰς τῇ 441 καὶ ἀπὸ
+ἔστω ἡμισφαιρίου" καὶ
+FE διάμετρος ἡ ΒΓ πρὸς ὀρϑὰς τῇ 441 καὶ ἀπὸ
 
 τῶν Β, Γ ἐπὶ τὸ 4 ἐπε- ξεύχϑωσαν αἵ B.A, 4Γ. ' » ς x , καὶ ἔστω ὃ uiv E x- . xÀog, οὗ ἡ ἐκ τοῦ κέν- ἔρου ἴση ἐστὶ τῇ AB, C. ! δὲ Ζ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου i61 ἐστὶ τῇ
 
@@ -4255,7 +4551,8 @@ AT, ὃ δὲ Η κύκλος. οὗ ἡ ἐκ τοῦ κέντρου ἴση �
 
 e
 
-0 H κύκλος ἄρα ἴσος ἐστὶ τοῖς δυσὶ κύκλοις τοῖς E, Z. ὁ δὲ Η κύκλος ἴσος ἐστὶν ὅλῃ τῇ ἐπιφανείᾳ τῆς σφαίρας [ἐπειδήπερ ἑκατέρα τετραπλασία ἐστὶ τοῦ περὶ διάμετρον τὴν ΒΓ κύκλου], ὁ δὲ E κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ AB. τμήματος [δέδεικται γὰρ τοῦτο ἐπὶ τοῦ ἐλάσσονος ἡμισφαιρίου] λοιπὸς ἄρα ὃ Ζ κύκλος ἴσος ἐστὶ τῇ τοῦ 4Γ4 τμήματος ἐπιφανείᾳ, ὃ δή ἐστι μεῖξον ἡμισφαιρίου.
+0 H κύκλος ἄρα ἴσος ἐστὶ τοῖς δυσὶ κύκλοις τοῖς
+E, Z. ὁ δὲ Η κύκλος ἴσος ἐστὶν ὅλῃ τῇ ἐπιφανείᾳ τῆς σφαίρας [ἐπειδήπερ ἑκατέρα τετραπλασία ἐστὶ τοῦ περὶ διάμετρον τὴν ΒΓ κύκλου], ὁ δὲ E κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ AB. τμήματος [δέδεικται γὰρ τοῦτο ἐπὶ τοῦ ἐλάσσονος ἡμισφαιρίου] λοιπὸς ἄρα ὃ Ζ κύκλος ἴσος ἐστὶ τῇ τοῦ 4Γ4 τμήματος ἐπιφανείᾳ, ὃ δή ἐστι μεῖξον ἡμισφαιρίου.
 
 δ΄.
 
@@ -4268,7 +4565,11 @@ DB] AB F, suprà scripto Τ' manu 2. 20. ελασσωνος F. 92.
 
 DE SPHAERA ET CYLINDRO I. 181
 
-sit enim sphaera, et in ea circulus maximus, et fingatur secta plano perpendiculari in linea 4.4 posito. ei 4B 44 segmentum minus sit hemisphaerio. et diameter BI' perpendicularis sit ad lineam 447. et ἃ punctis B, Γ ad A4 ducantur lineae B.4, AI. et sit E circulus, euius radius aequalis sit lineae 4B, Z autem cireulus, euius radius aequalis sit lineae AT, H autem circulus, cuius radius aequalis sit lineae ΓΒ. itaque eireulus H aequalis est duobus circulis E, Z.!) sed cireulus H aequalis est toti superficie sphaerae [Eucl. XII, 2; prop. 33], et E cireulus aequalis est superficiei segmenti 4B [prop. 42]. itaque qui relinquitur cireulus Z, aequalis est superficiei segmenti AI'Z4, quod hemisphaerio maius est.
+sit enim sphaera, et in ea circulus maximus, et fingatur secta plano perpendiculari in linea 4.4 posito. ei 4B 44 segmentum minus sit hemisphaerio. et diameter BI' perpendicularis sit ad lineam 447. et ἃ punctis B, Γ ad A4 ducantur lineae B.4, AI. et sit
+E circulus, euius radius aequalis sit lineae 4B, Z autem cireulus, euius radius aequalis sit lineae AT,
+H autem circulus, cuius radius aequalis sit lineae ΓΒ. itaque eireulus H aequalis est duobus circulis E, Z.!) sed cireulus H aequalis est toti superficie sphaerae
+[Eucl. XII, 2; prop. 33], et E cireulus aequalis est superficiei segmenti 4B [prop. 42]. itaque qui relinquitur cireulus Z, aequalis est superficiei segmenti
+AI'Z4, quod hemisphaerio maius est.
 
 XLIV.
 
@@ -4277,7 +4578,9 @@ Cuiuis sectori sphaerae aequalis est conus basim habens superficiei segmenti sph
 sit sphaera, et in ea circulus maximus 4 B4, et
 
 tocius); itaque Ὁ :0 « 2: 85:0 :Ζ2 «0:8, quod fieri non potest; nam o « S (prop. 36), sed O — Z (prop. 40).
-BEEN AZUE-SRBI*:417?:4B? (Eucl. XII, 2), et eum angulus B.4I' rectus sit (Eucl. III, 31), erit BI? — AT? -ἰ 4B? (Eucl. I, 47); tum u. Quaest. Arch. p. 48.
+BEEN AZUE-SRBI*:417?:4B? (Eucl. XII, 2), et eum angulus B.4I' rectus sit (Eucl. III, 31), erit
+BI? — AT? -ἰ 4B? (Eucl. I, 47);
+tum u. Quaest. Arch. p. 48.
 
 usitov| scripsi; μειξων F, uulgo. 28." μβ΄ F; ν΄ Torellius.
 24. βασι F.
@@ -4296,7 +4599,8 @@ usitov| scripsi; μειξων F, uulgo. 28." μβ΄ F; ν΄ Torellius.
 
 κλον τὸν ἴσον τῇ κατὰ τὴν ABA πεφιφέρειαν ἐπι-
 
-φανείῳ; ὕψος δὲ ἴσον τῇ BI. δεικτέον, ὅτι ὃ τομεὺς 0 ABI ἴσος ἐστὶ τῷ εἰρημένῳ κώνῳ.
+φανείῳ; ὕψος δὲ ἴσον τῇ BI. δεικτέον, ὅτι ὃ τομεὺς
+0 ABI ἴσος ἐστὶ τῷ εἰρημένῳ κώνῳ.
 
 εἰ γὰρ μή, ἔστω μείξων ὃ τομεὺς τοῦ κώνου" καὶ κείσϑω ὃ O κῶνος, οἷος εἴρηται. δύο δὴ μεγεθῶν ἀνίσων ὄντων, τοῦ τομέως καὶ τοῦ Θ κώνου, εὑρή- σϑωσαν δύο γραμμαὶ αἵ 4, E, μείξων δὲ ἢ 4 τῆς Ε, καὶ voient λόγον ἐχέτω à A πρὸς Ε, ἤπερ ὃ το-
 
@@ -4306,7 +4610,8 @@ i
 |
 
 μεὺς πρὸς τὸν κῶνον.
-καὶ εἰλήφϑωσαν δύο γραμμαὶ αἵ Z, H, ὅπως τῷ ἴσῳ ὑπερέχῃ ἡ Δ τῆς Ζ, καὶ ἡ Ζ Eu H, καὶ ἡ H τῆς καὶ περὶ τὸν ἐπί- πεδὸν τομέα τοῦ κύ- κλου περιγεγράφϑω geni onis ἰσόπλευ- ρον καὶ ἀφτιογώνιον, καὶ τούτῳ ὅμοιον ἐγγεγράφϑω, ὅπως ἡ τοῦ περιγεγραμ- μένου πλευρὰ ἐλάσ- σονα λόγον ἔχῃ πρὸς
+καὶ εἰλήφϑωσαν δύο γραμμαὶ αἵ Z, H, ὅπως τῷ ἴσῳ ὑπερέχῃ ἡ Δ τῆς Ζ, καὶ ἡ Ζ
+Eu H, καὶ ἡ H τῆς καὶ περὶ τὸν ἐπί- πεδὸν τομέα τοῦ κύ- κλου περιγεγράφϑω geni onis ἰσόπλευ- ρον καὶ ἀφτιογώνιον, καὶ τούτῳ ὅμοιον ἐγγεγράφϑω, ὅπως ἡ τοῦ περιγεγραμ- μένου πλευρὰ ἐλάσ- σονα λόγον ἔχῃ πρὸς
 
 τὴν ToU ἐγγεγραμμένου τοῦ, ὃν ἔχει ἡ 4 πρὸς Z. καὶ ὁμοίως τοῖς πρότερον περιενεχϑέντος τοῦ κύκλου γε- γενήσθϑω δύο σχήματα ὑπὸ κωνικῶν ἐπιφανειῶν περι- ἐχόμενα. τὸ ἄρα περιγεγραμμένον σὺν τῷ κώνῳ τῷ
 
@@ -4314,9 +4619,12 @@ i. κῶνος] scripsi; xovog o F, uulgo. 8. ./ bis scripsi, αὖ
 
 DE SPHAERA ET CYLINDRO I. 183
 
-.eentrum I, et conus basim habens circulum aequalem superficiei in ambitu 4“ Β 4 positae, altitudinem autem lineae BI' aequalem. demonstrandum est, sectorem ABI'4 aequalem esse cono, quem commemorauimus.
+.eentrum I, et conus basim habens circulum aequalem superficiei in ambitu 4“ Β 4 positae, altitudinem autem lineae BI' aequalem. demonstrandum est, sectorem
+ABI'4 aequalem esse cono, quem commemorauimus.
 
-si enim aequalis non est, maior sit sector cono. et ponatur conus € talis, qualem commemorauimus. datis igitur duabus magnitudinibus inaequalibus, sectore et cono 6) inueniantur duae lineae 74, E, maior autem Δ limea Z, et minorem rationem habeat 4 ad E, quam sector ad conum [prop. 2]. et sumantur duae lineae Z, H, ita ut!) aequali spatio excedat linea A lineam Z, Z lineam H, H lineam E. οὖ circum sectorem planum?) cireuli cireumscribatur polygonum aequilaterum, cuius latera?) paria sunt numero, et ei simile inseribatur polygonum, ita ut!) latus circumseripti ad latus inscripti minorem rationem habeat, quam 71: Z [prop. 4]. et eodem modo, quo antea, cireumuoluto circulo oriantur duae figurae per superficlies conicas comprehensae. figura igitur circum-
+si enim aequalis non est, maior sit sector cono. et ponatur conus € talis, qualem commemorauimus. datis igitur duabus magnitudinibus inaequalibus, sectore et cono 6) inueniantur duae lineae 74, E, maior autem Δ limea Z, et minorem rationem habeat 4 ad
+E, quam sector ad conum [prop. 2]. et sumantur duae lineae Z, H, ita ut!) aequali spatio excedat linea
+A lineam Z, Z lineam H, H lineam E. οὖ circum sectorem planum?) cireuli cireumscribatur polygonum aequilaterum, cuius latera?) paria sunt numero, et ei simile inseribatur polygonum, ita ut!) latus circumseripti ad latus inscripti minorem rationem habeat, quam 71: Z [prop. 4]. et eodem modo, quo antea, cireumuoluto circulo oriantur duae figurae per superficlies conicas comprehensae. figura igitur circum-
 
 1) ὅπως pro ὥστε (ut lin. 22 et supra p. 8, 18; prop. 3
 p. 14, 22; 4 p. 18, 23; cfr. ad 11, 4) transscriptori debetur; u.
@@ -4341,7 +4649,8 @@ lin. 9, 14, 26 (et in figura) cum Cr.; z ubique Εἰ, uulgo.
 
 184 ΠΕΡῚ E$AIPAX ΚΑΙ KTAINAPOT Δ΄.
 
-κορυφὴν ἔχοντι τὸ Γ σημεῖον πρὸς τὸ ἐγγεγραμμένον σὺν τῷ κώνῳ τριπλασίονα λόγον ἔχει τοῦ, ὃν ἔχει ἡ πλευρὰ τοῦ περιγεγραμμένου πολυγώνου πρὸς τὴν πλευρὰν τοῦ ἐγγεγραμμένου. ἀλλὰ ἡ τοῦ περιγεγραμ- μένου ἐλάσσονα λόγον ἔχει, ἥπερ ἡ 4 πρὸς Z. ἐλάσ- σονα λόγον ἄρα ἕξει ἢ τριπλάσιον τὸ εἰρημένον στε- ρεὸν σχῆμα τοῦ τῆς 4 πρὸς Ζ. ἡ δὲ 4 πρὸς E μείξονα λόγον ἔχει ἢ τριπλάσιον τοῦ τῆς 4 πρὸς Ζ. τὸ ἄρα περιγεγραμμένον σχῆμα στερεὸν τῷ τομεῖ πρὸς τὸ ἐγγε- γραμμένον δχῆμα ἐλάσσονα λόγον ἔχει τοῦ. ὃν ἔχει ἡ A πρὸς E. ἡ δὲ 4 πρὸς E ἐλάσσονα λόγον ἔχει, ἢ ὁ στερεὸς τομεὺς πρὸς τὸν Θ κῶνον. μείζονα ἄρα λόγον ἔχει ὁ στερεὸς τομεὺς πρὸς τὸν Θ κῶνον, ἢ τὸ περιγεγραμμένον τῷ τομεῖ σχῆμα πρὸς τὸ ἐγγεγραμ- μένον᾽ καὶ ἐναλλάξ. μεῖξον δέ ἐστι τὸ περιγεγραμμέ- νον στερεὸν σχῆμα τοῦ τμήματος. καὶ τὸ ἐγγεγραμ- μένον ἄρα σχῆμα iv τῷ τομεῖ μεῖξόν ἐστι τοῦ Θ κώνου" ὅπερ ἀδύνατον. δέδεικται. γὰρ ἐν τοῖς ἄνω ἔλασσον ὃν τοῦ τηλικούτου κώνου [τουτέστι τοῦ ἔχοντος βάσιν μὲν κύκλον, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν ἐπιξζευγνυ- μένῃ εὐθείᾳ τοῦ κύκλου, ὅς ἐστι βάσις τοῦ τμήματος, ὕψος δὲ τὴν ἐκ τοῦ κέντρου τῆς σφαίρας. οὗτος δέ ἐστιν ὁ εἰρημένος κῶνος ὁ Θ' βάσιν vs γὰρ ἔχει κύ- κλον ἴσον τῇ ἐπιφανείᾳ τοῦ τμήματος. τουτέστι τῷ
+κορυφὴν ἔχοντι τὸ Γ σημεῖον πρὸς τὸ ἐγγεγραμμένον σὺν τῷ κώνῳ τριπλασίονα λόγον ἔχει τοῦ, ὃν ἔχει ἡ πλευρὰ τοῦ περιγεγραμμένου πολυγώνου πρὸς τὴν πλευρὰν τοῦ ἐγγεγραμμένου. ἀλλὰ ἡ τοῦ περιγεγραμ- μένου ἐλάσσονα λόγον ἔχει, ἥπερ ἡ 4 πρὸς Z. ἐλάσ- σονα λόγον ἄρα ἕξει ἢ τριπλάσιον τὸ εἰρημένον στε- ρεὸν σχῆμα τοῦ τῆς 4 πρὸς Ζ. ἡ δὲ 4 πρὸς E μείξονα λόγον ἔχει ἢ τριπλάσιον τοῦ τῆς 4 πρὸς Ζ. τὸ ἄρα περιγεγραμμένον σχῆμα στερεὸν τῷ τομεῖ πρὸς τὸ ἐγγε- γραμμένον δχῆμα ἐλάσσονα λόγον ἔχει τοῦ. ὃν ἔχει ἡ
+A πρὸς E. ἡ δὲ 4 πρὸς E ἐλάσσονα λόγον ἔχει, ἢ ὁ στερεὸς τομεὺς πρὸς τὸν Θ κῶνον. μείζονα ἄρα λόγον ἔχει ὁ στερεὸς τομεὺς πρὸς τὸν Θ κῶνον, ἢ τὸ περιγεγραμμένον τῷ τομεῖ σχῆμα πρὸς τὸ ἐγγεγραμ- μένον᾽ καὶ ἐναλλάξ. μεῖξον δέ ἐστι τὸ περιγεγραμμέ- νον στερεὸν σχῆμα τοῦ τμήματος. καὶ τὸ ἐγγεγραμ- μένον ἄρα σχῆμα iv τῷ τομεῖ μεῖξόν ἐστι τοῦ Θ κώνου" ὅπερ ἀδύνατον. δέδεικται. γὰρ ἐν τοῖς ἄνω ἔλασσον ὃν τοῦ τηλικούτου κώνου [τουτέστι τοῦ ἔχοντος βάσιν μὲν κύκλον, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν ἐπιξζευγνυ- μένῃ εὐθείᾳ τοῦ κύκλου, ὅς ἐστι βάσις τοῦ τμήματος, ὕψος δὲ τὴν ἐκ τοῦ κέντρου τῆς σφαίρας. οὗτος δέ ἐστιν ὁ εἰρημένος κῶνος ὁ Θ' βάσιν vs γὰρ ἔχει κύ- κλον ἴσον τῇ ἐπιφανείᾳ τοῦ τμήματος. τουτέστι τῷ
 
 4. Post περιγεγραμμένου addit Torellius: πρὸς τὴν τοῦ ἐγ-
 γεγραμμένου. 5. A] scripsi cum Cr. ut lin. 7 bis, 8, 10, 11; 4 ubique F, uulgo; cfr. p. 182, 8. 12. μείζονα ἄρα λόγον ἔχει ὃ στερεὸς τομεὺς πρὸς τὸν e κῶνον] addidi; om. F, uulgo.
@@ -4352,7 +4661,10 @@ vov addunt ed. Basil, Torellius: ἐλάσσονα λόγον ἔχει 7] ὃ �
 
 DE SPHAERA ET CYLINDRO I. 185
 
-seripta eum cono uerticem habenti punctum I' ad figuram inseripibam cum cono iriplicem rationem habet, quam latus polygoni cireumsceripti ad latus inscripti [prop. 41]. sed latus polygoni cireumseripti [ad latus inscripti]" minorem rationem habet, quam 4: Z. itaque figura solida [circumscripta cum cono ad figuram imseriptam eum 6010) minorem rationem habebit, quam 45: Z?. sed 4: E 4?: Z??) itaque figura solida cireum sectorem circumscripta) ad figuram in-Scriplam minorem rationem habet, quam 4: E. sed 4 ad E minorem rationem habet, quam sector solidus ad conum € [ex hypothesi]. maiorem igitur rationem habet sector solidus ad conum O, quam figura circum sectorem circumscripta?) ad inscriptam.$) et uicissim. maior autem est figura solida circumscripta sectore [prop. 39]. itaque etiam figura sectori inscripta maior est cono €. quod fieri non potest. nam supra demonstratum est, minorem eam esse eius modi cono
+seripta eum cono uerticem habenti punctum I' ad figuram inseripibam cum cono iriplicem rationem habet, quam latus polygoni cireumsceripti ad latus inscripti
+[prop. 41]. sed latus polygoni cireumseripti [ad latus inscripti]" minorem rationem habet, quam 4: Z. itaque figura solida [circumscripta cum cono ad figuram imseriptam eum 6010) minorem rationem habebit, quam 45: Z?. sed 4: E 4?: Z??) itaque figura solida cireum sectorem circumscripta) ad figuram in-
+Scriplam minorem rationem habet, quam 4: E. sed 4 ad E minorem rationem habet, quam sector solidus ad conum € [ex hypothesi]. maiorem igitur rationem habet sector solidus ad conum O, quam figura circum sectorem circumscripta?) ad inscriptam.$) et uicissim. maior autem est figura solida circumscripta sectore
+[prop. 39]. itaque etiam figura sectori inscripta maior est cono €. quod fieri non potest. nam supra demonstratum est, minorem eam esse eius modi cono
 
 1) Haec uerba transscriptor potius quam aut Archimedes
 aut librarius omisit.
@@ -4388,7 +4700,8 @@ DE SPHAERA ET CYLINDRO I. 181
 
 [prop. 38 coroll]!) itaque sector solidus maior non est cono 6.
 
-sit igitur rursus conus € maior sectore solido. rursus igitur eodem modo 4 linea maior linea E ad eam minorem rationem habeat, quam conus ad sectorem [prop. 2]. et eodem modo sumantur lineae Z, H, ita ut differentiae eaedem sint. et latus polygoni
+sit igitur rursus conus € maior sectore solido. rursus igitur eodem modo 4 linea maior linea E ad eam minorem rationem habeat, quam conus ad sectorem [prop. 2]. et eodem modo sumantur lineae Z,
+H, ita ut differentiae eaedem sint. et latus polygoni
 [aequilateri| cuius latera paria sunt numero?) eircum
 sectorem planum cireumscripti ad latus inscripti minorem rationem habeat, quam 4:Z [prop. 4]. et oriantur figurae solidae circum solidum sectorem descriptae.) eodem igitur modo demonstrabimus, figuram solidam cireum sectorem circumsceriptam^*) ad inscriptam minorem rationem habere, quam 4: E, et quam conus Θ᾽ ad sectorem." maior autem est sector figura eil inscripta [prop. 36].*) itaque € conus maior est figura cireumsceripta.) quod fieri non potest [prop. 40 coroll 2; efr. prop. 42—43; ἃ. not. 1]5) itaque sector aequalis est cono 6.*).
 
@@ -4405,7 +4718,8 @@ gov; u.'p. 163 not. 1.
 p. 185 not. 7.
 
 5) Sint F, f figurae solidae, L, 1 latera polygonorum. erit:
-E:i-—.L*:1? (prop. 41) — 4?:Z? (ex hypothesi) «7 A4: E (p. 185 not. 3) « Θ : sectorem (ex hypothesi) sequentia uerba lin. 15—18 subditiua sunt; Archimedes scripsisset: καὶ ἐναλ- λὰξ. pro prauo τμήματι lin. 17 Nizzius coni. τομεῖ.
+E:i-—.L*:1? (prop. 41) — 4?:Z? (ex hypothesi) «7 A4: E
+(p. 185 not. 3) « Θ : sectorem (ex hypothesi) sequentia uerba lin. 15—18 subditiua sunt; Archimedes scripsisset: καὶ ἐναλ- λὰξ. pro prauo τμήματι lin. 17 Nizzius coni. τομεῖ.
 
 " 6ὴ) Sequentia iransscriptori tribuerim, maxime ob τοῦτο
 
@@ -4424,14 +4738,17 @@ B.
 Πρότερον μὲν ἐπέστειλάς μοι γράψαι τῶν προβλη- μάτων τὰς ἀποδείξεις, ὧν αὐτὸς τὰς προτάσεις ἀπ- ἔστειλα Κόνωνι. συμβαίνει δὲ αὐτῶν τὰ πλεῖστα γρά- φεσϑαι διὰ τῶν ϑεωρημάτων, ὧν πρότερον ἀπέστειλά σοι τὰς ἀποδείξεις, ὅτι τε πάσης σφαίρας ἡ ἐπιφάνεια τετραπλασία ἐστὶ τοῦ μεγίστου κύκλου τῶν ἐν τῇ σφαίρᾳ, καὶ διότι παντὸς τμήματος σφαέρας τῇ ἐπι- φανείᾳ ἴσος ἐστὶ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ εὐθείᾳ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος ἐπὶ τὴν περιφέρειαν τῆς βάσεως ἀγομένῃ. καὶ διότι πάσης σφαίρας ὁ κύλινδρος ὁ βάσιν μὲν ἔχων τὸν μέγιστον κύκλον τῶν ἐν τῇ σφαίρᾳ, ὕψος δὲ ἴσον τῇ διαμέτρῳ τῆς σφαίρας αὐτός τε ἡμιόλιός ἐστι τῷ μεγέϑει τῆς σφαίρας. καὶ ἡ ἐπιφάνεια αὐτοῦ ἡμιολία τῆς ἐπιφα- νείας τῆς σφαίρας, καὶ διότι πᾶς τομεὺς στερεὸς ἴσος ἐστὶ κώνῳ τῷ βάσιν μὲν. ἔχοντι τὸν κύκλον τὸν ἴσον τῇ ἐπιφανείᾳ τοῦ τμήματος τῆς σφαίρας τοῦ ἐν τῷ τομεῖ, ὕψος δὲ ἴσον τῇ ἐκ τοῦ κέντρου τῆς σφαίρας. ὅσα μὲν οὖν τῶν ϑεωρημάτων καὶ προβλημάτων γρά- gerat διὰ τούτων τῶν ϑεωρημάτων, iv τῷδε τῷ βι-
 
 1. ΖΙωσιϑεῳ F, corr. Torellius. 8. αποδειξης F. 4. Ko-
-vov. F, uulgo. τ ϑεορηματων F. 8Ββ. διότι] scripsi; δὴ ort F, uulgo. τμήματος] om. F; corr. Cr, ed. Basil. 16. διότι] δὴ i Barrowius. 21. διὰ τούτων τῶν cum B; διαυτουτῶν τῶν
+vov. F, uulgo. τ ϑεορηματων F. 8Ββ. διότι] scripsi; δὴ ort
+F, uulgo. τμήματος] om. F; corr. Cr, ed. Basil. 16. διότι] δὴ i Barrowius. 21. διὰ τούτων τῶν cum B; διαυτουτῶν τῶν
 
 ἐδῶ ὐμω, κἔ νυ δδλδιλούδ ιν,
 
 II.
 Archimedes Dositheo s.
 
-Antea me admonuisti, ut demonstrationes eorum problematum persceriberem, quorum propositiones, ipse Cononi miseram.') accidit autem, ut pleraque eorum conficiantur per ea theoremata, quorum demonstrationes antea tibi misi?): cuiusuis sphaerae superficiem quadruplo maiorem esse circulo maximo sphaerae [I, 33], et superficiei cuiusuis segmenti sphaerae aequalem esse circulum, euius radius aequalis sit lineae a uertice segmenti ad ambitum basis ductae [I, 42—43], et cylindrum basim habentem circulum maximum sphaerae, altitudinem autem diametro sphaerae aequalem et ipsum dimidia parte maiorem esse sphaera et superfieiem eius superficie sphaerae dimidia parte maiorem [L 34 πόρισμα], et quemuis sectorem solidum aequalem esse cono basim habenti circulum aequalem superficiei segmenti sphaerae in sectore positi, altitudinem autem radio sphaerae aequalem [I, 44]. quaecunque igitur theoremata et problemata?) per haec theoremata
+Antea me admonuisti, ut demonstrationes eorum problematum persceriberem, quorum propositiones, ipse
+Cononi miseram.') accidit autem, ut pleraque eorum conficiantur per ea theoremata, quorum demonstrationes antea tibi misi?): cuiusuis sphaerae superficiem quadruplo maiorem esse circulo maximo sphaerae [I, 33], et superficiei cuiusuis segmenti sphaerae aequalem esse circulum, euius radius aequalis sit lineae a uertice segmenti ad ambitum basis ductae [I, 42—43], et cylindrum basim habentem circulum maximum sphaerae, altitudinem autem diametro sphaerae aequalem et ipsum dimidia parte maiorem esse sphaera et superfieiem eius superficie sphaerae dimidia parte maiorem
+[L 34 πόρισμα], et quemuis sectorem solidum aequalem esse cono basim habenti circulum aequalem superficiei segmenti sphaerae in sectore positi, altitudinem autem radio sphaerae aequalem [I, 44]. quaecunque igitur theoremata et problemata?) per haec theoremata
 
 1) Erant praeter problemata huius libri propositiones quae-
 dam de helicibus (cfr. infra) et de conoidibus rectangulis (Quaest.
@@ -4457,7 +4774,9 @@ LI
 ,
 
 α΄.
-Τὸ δεύτερον qv: κώνου δοϑέντος ἢ κυλίνδρου σφαῖραν εὑρεῖν τῷ κώνῳ ἢ τῷ κυλίνδρῳ ἴσην. ἔστω ὁ διδόμενος κῶνος ἢ κύλινδρος ὁ 4, καὶ τῷ A ἴση ἡ B σφαῖρα καὶ κείσϑω τοῦ 44 κώνου ἢ κυ- λίνδρου ἡμιόλιος κύλινδρος ὁ I'Z4, τῆς δὲ B σφαί- ρας ἡμιόλιος κύλινδρος, οὗ βάσις ὁ περὶ διάμετρον τὴν ΗΘ κύκλος, ἄξων δὲ ὁ KA ἴσος τῇ διαμέτρῳ τῆς B σφαίρας. ἴσος ἄρα ἐστὶν ὁ E κύλινδρος τῷ Καὶ κυλίνδρῳ [vov δὲ ἴσων κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν]. ὡς ἄρα ὁ E κύκλος πρὸς τὸν K κύκλον, τουτέστιν ὡς τὸ ἀπὸ τῆς l4 πρὸς τὸ ἀπὸ τῆς HO, οὕτως ἡ ΚΑ πρὸς ΕΖ. ἴση δὲ ἡ KA τῇ ΗΘ [ὁ γὰρ ἡμιόλιος κύλινδρος τῆς σφαίρας ἴσον ἔχει τὸν ἄξονα τῇ διαμέτρῳ τῆς σφαίρας, καὶ ὃ Καὶ κύκλος μέγιστός ἐστι τῶν ἐν τῇ σφαέρᾳ]. ὡς ἄρα τὸ ἀπὸ ΓΖ πρὸς τὸ ἀπὸ ΗΘ, οὕτως ἡ ΗΘ πρὸς τὴν ΕΖ. ἔστω
+Τὸ δεύτερον qv: κώνου δοϑέντος ἢ κυλίνδρου σφαῖραν εὑρεῖν τῷ κώνῳ ἢ τῷ κυλίνδρῳ ἴσην. ἔστω ὁ διδόμενος κῶνος ἢ κύλινδρος ὁ 4, καὶ τῷ
+A ἴση ἡ B σφαῖρα καὶ κείσϑω τοῦ 44 κώνου ἢ κυ- λίνδρου ἡμιόλιος κύλινδρος ὁ I'Z4, τῆς δὲ B σφαί- ρας ἡμιόλιος κύλινδρος, οὗ βάσις ὁ περὶ διάμετρον τὴν ΗΘ κύκλος, ἄξων δὲ ὁ KA ἴσος τῇ διαμέτρῳ τῆς B σφαίρας. ἴσος ἄρα ἐστὶν ὁ E κύλινδρος τῷ Καὶ κυλίνδρῳ [vov δὲ ἴσων κυλίνδρων ἀντιπεπόνθασιν αἱ βάσεις τοῖς ὕψεσιν]. ὡς ἄρα ὁ E κύκλος πρὸς τὸν
+K κύκλον, τουτέστιν ὡς τὸ ἀπὸ τῆς l4 πρὸς τὸ ἀπὸ τῆς HO, οὕτως ἡ ΚΑ πρὸς ΕΖ. ἴση δὲ ἡ KA τῇ ΗΘ [ὁ γὰρ ἡμιόλιος κύλινδρος τῆς σφαίρας ἴσον ἔχει τὸν ἄξονα τῇ διαμέτρῳ τῆς σφαίρας, καὶ ὃ Καὶ κύκλος μέγιστός ἐστι τῶν ἐν τῇ σφαέρᾳ]. ὡς ἄρα τὸ ἀπὸ ΓΖ πρὸς τὸ ἀπὸ ΗΘ, οὕτως ἡ ΗΘ πρὸς τὴν ΕΖ. ἔστω
 4. α΄ Torellius; cfr. Quaest. Arch. p. 156. b. εὑρεῖν}
 ευρ cum comp. ἢν uel εν F. 11. 8' Torelhus. 18. εὑρεῖν
 
@@ -4540,7 +4859,10 @@ O0ÀLOg κύλινδρος. OU
 
 τρον τὴν I'Z κύκλος.
 
-ἄξων δὲ ὁ EZ. καὶ εἰλήφϑω τῶν ΓΩ, ΕΖ δύο μέσαι ἀνάλογον «t ΗΘ, ΜΝ, ὥστε εἶναι ὡς τὴν ΓΖ πρὸς τὴν HO, τὴν ΗΘ πρὸς τὴν ΜΝ, καὶ τὴν ΜΝ πρὸς τὴν EZ. καὶ νοείσϑω κύλινδρος. οὗ βάσις Ó περὶ διάμε- τρον τὴν ΗΘ κύκλος, ἄξων δὲ ὁ ΚΑ ἴσος τῇ ΗΘ διαμέτρῳ. λέγω δή, ὅτι ἴσος ἐστὶν ὁ Ε κύλινδρος τῷ K κυλίνδρῳ. καὶ ἐπεί ἐστιν, ὡς ἡ D πρὸς ΗΘ, ἡ
+ἄξων δὲ ὁ EZ. καὶ εἰλήφϑω τῶν ΓΩ, ΕΖ δύο μέσαι ἀνάλογον «t ΗΘ, ΜΝ, ὥστε εἶναι ὡς τὴν ΓΖ πρὸς τὴν
+HO, τὴν ΗΘ πρὸς τὴν ΜΝ, καὶ τὴν ΜΝ πρὸς τὴν
+EZ. καὶ νοείσϑω κύλινδρος. οὗ βάσις Ó περὶ διάμε- τρον τὴν ΗΘ κύκλος, ἄξων δὲ ὁ ΚΑ ἴσος τῇ ΗΘ διαμέτρῳ. λέγω δή, ὅτι ἴσος ἐστὶν ὁ Ε κύλινδρος τῷ
+K κυλίνδρῳ. καὶ ἐπεί ἐστιν, ὡς ἡ D πρὸς ΗΘ, ἡ
 
 9. τῶν] των της F; corr. ed. Basil. 11. δέ] scripsi; δὴ
 
@@ -4551,18 +4873,21 @@ P
 
 DE SPHAERA ET CYLINDRO II. 193
 
-H0? — LA »« MN. itaque I4: MN —  Γ4": ΗΘ", hoe est — ΗΘ: EZ. et uicissim [Eucl. V, 16] D4:H0 — HO: MN— MN: EZ?)
+H0? — LA »« MN. itaque I4: MN —  Γ4": ΗΘ", hoe est — ΗΘ: EZ. et uicissim [Eucl. V, 16]
+D4:H0 — HO: MN— MN: EZ?)
 
 et utraque linea ΓΖ, EZ data est. itaque duarum linearum datarum ΓΖ, EZ duae mediae proportionales sunt HO, MN. itaque utraque linea HO, MN
 data est. |
 
 componetur autem problema hoc modo. sit conus uel cylindrus datus 4. oportet igitur sphaeram cono uel.cylindro 4 aequalem inuenire.
 
-sib cono uel cylindro A44 dimidia parte maior cylindrus, cuius basis est circulus circum diametrum I4 deseriptus, axis autem EZ linea. et sumantur?) inter lineas ΓΖ, EZ duae mediae proportionales HO, MN [u. Eutocius], ita ut sit
+sib cono uel cylindro A44 dimidia parte maior cylindrus, cuius basis est circulus circum diametrum I4 deseriptus, axis autem EZ linea. et sumantur?) inter lineas ΓΖ, EZ duae mediae proportionales HO, MN
+[u. Eutocius], ita ut sit
 
 D4A:H0-H0:MN -- ΜΝ: ΕΖ.
 
-et fingatur cylindrus, cuius basis sit circulus circum diametrum HO descriptus, axis autem K 4 diametro HO aequals. dico, cylindrum E aequalem esse cylindro K. nam quoniam ΓΖ : ΗΘ — ΜΝ: EB et
+et fingatur cylindrus, cuius basis sit circulus circum diametrum HO descriptus, axis autem K 4 diametro
+HO aequals. dico, cylindrum E aequalem esse cylindro K. nam quoniam ΓΖ : ΗΘ — ΜΝ: EB et
 
 1) Quia I'4: HO — HO: MN; tum u. Eucl. V def. 10.
 
@@ -4584,13 +4909,16 @@ Z*ehimedes, ed, Heiberg. I. 18
 
 194 IIEPI ΣΦΑΙΡΑΣ ΚΑΙ KYTAINAPOY Β΄.
 
-ΜΝ πρὸς ΕΖ, καὶ ἐναλλάξ, καὶ ἴση. ἡ ΗΘ τῇ ΚΑ [ὡς ἄρα ἡ I4 πρὸς ΜΝ, τουτέστιν ὡς τὸ ἀπὸ τῆς ΓΖ πρὸς τὸ ἀπὸ HO, οὕτως ὁ E κύκλος πρὸς τὸν K κύκλον] ὡς ἄρα ὁ E κύκλος πρὸς τὸν K κύκλον, οὕτως ἡ Κ πρὸς τὴν ΕΖ [τῶν ἄρα E, K κυλίνδρων ἀντιπεπόνϑασιν αἱ βάσεις τοῖς ὕψεσιν). ἴσος ἄρα ὁ E κύλινδρος τῷ Καὶ κυλίνδρῳ. ὁ δὲ K χύλινδρος τῆς σφαίρας, ἧς διάμετρος ἡ HO, ἡμιόλιός ἐστιν. καὶ ἡ σφαῖρα ἄρα. ἧς ἡ διάμετρος ἴση ἐστι τῇ HO, τουτ- στιν ἡ B, ἴση ἐστὶ τῷ 4 κώνῳ ἢ κυλίνδρῳ.
+ΜΝ πρὸς ΕΖ, καὶ ἐναλλάξ, καὶ ἴση. ἡ ΗΘ τῇ ΚΑ
+[ὡς ἄρα ἡ I4 πρὸς ΜΝ, τουτέστιν ὡς τὸ ἀπὸ τῆς ΓΖ πρὸς τὸ ἀπὸ HO, οὕτως ὁ E κύκλος πρὸς τὸν
+K κύκλον] ὡς ἄρα ὁ E κύκλος πρὸς τὸν K κύκλον, οὕτως ἡ Κ πρὸς τὴν ΕΖ [τῶν ἄρα E, K κυλίνδρων ἀντιπεπόνϑασιν αἱ βάσεις τοῖς ὕψεσιν). ἴσος ἄρα ὁ E κύλινδρος τῷ Καὶ κυλίνδρῳ. ὁ δὲ K χύλινδρος τῆς σφαίρας, ἧς διάμετρος ἡ HO, ἡμιόλιός ἐστιν. καὶ ἡ σφαῖρα ἄρα. ἧς ἡ διάμετρος ἴση ἐστι τῇ HO, τουτ- στιν ἡ B, ἴση ἐστὶ τῷ 4 κώνῳ ἢ κυλίνδρῳ.
 
 β΄.
 
 Παντὶ τμήματι τῆς σφαίρας ἴσος ἐστὶ κῶνος ὁ βάσιν μὲν ἔχων τὴν αὐτὴν τῷ τμήματι, ὕψος δὲ εὐϑεῖαν, ἥτις πρὸς τὸ ὕψος τοῦ τμήματος τὸν αὐτὸν λόγον ἔχει, ὃν συναμφότερος ἥ τε ἐκ τοῦ κέντρου τῆς σφαί- φας καὶ τὸ ὕψος τοῦ λοιποῦ τμήματος πρὸς τὸ ὕψος τοῦ λοιποῦ τμήματος.
 
-ἔστω σφαῖρα, ἐν ἧ μέγιστος κύκλος, οὗ διάμετρος ἡ Al" καὶ τετμήσϑω ἐπιπέδῳ ἡ σφαῖρα τῷ διὰ τῆς ΒΖ πρὸς ὀρϑὰς τῇ Al" καὶ ἔστω κέντρον τὸ O. καὶ πεποιήσϑω, ὡς συναμφότερος ἡ ΘΑ͂, AE πρὸς τὴν AE, οὕτως ἡ 4Ε πρὸς ΓΕ. καὶ πάλιν πεποιήσθω, ὡς συναμφότερος ἡ OI', ΓΕ πρὸς ΓΕ, οὕτως ἡ ΚΕ πρὸς EA. καὶ ἀναγεγράφϑωσαν κῶνοι ἀπὸ τοῦ κύ- κλου τοῦ περὶ διάμετρον τὴν ΒΖ κορυφὰς ἔχοντες τὰ K, 4 σημεῖα. λέγω, ὅτι ἴσος ἐστὶν ὁ uiv BAZ κῶνος
+ἔστω σφαῖρα, ἐν ἧ μέγιστος κύκλος, οὗ διάμετρος ἡ Al" καὶ τετμήσϑω ἐπιπέδῳ ἡ σφαῖρα τῷ διὰ τῆς ΒΖ πρὸς ὀρϑὰς τῇ Al" καὶ ἔστω κέντρον τὸ O. καὶ πεποιήσϑω, ὡς συναμφότερος ἡ ΘΑ͂, AE πρὸς τὴν AE, οὕτως ἡ 4Ε πρὸς ΓΕ. καὶ πάλιν πεποιήσθω, ὡς συναμφότερος ἡ OI', ΓΕ πρὸς ΓΕ, οὕτως ἡ ΚΕ πρὸς EA. καὶ ἀναγεγράφϑωσαν κῶνοι ἀπὸ τοῦ κύ- κλου τοῦ περὶ διάμετρον τὴν ΒΖ κορυφὰς ἔχοντες τὰ
+K, 4 σημεῖα. λέγω, ὅτι ἴσος ἐστὶν ὁ uiv BAZ κῶνος
 
 6. βασ cum comp. «s F. 10. B] HB F. 11. y To-
 
@@ -4613,12 +4941,15 @@ Cuiuis segmento sphaerae aequalis est conus basim habens eandem, quam segmentum,
 sib sphaera, et in ea circulus maximus, cuius diametrus sib 4I. et sphaera secetur plano per B Z lineam posito ad A4T' lineam perpendiculari. et centrum sit Θ. et fiat^ ΘΑ͂ --- 4E: AE— 4Ε: ΓΕ. et rursus fiat?) ΘΙ ἜΓΕ:ΓΕΞΕ ΚΕ: ΕΑ“, οὐ construantur in circulo eireum diametrum ΒΖ descripto coni uertices habentes puncta K, Ζ. :dico, conum B ZZ aequalem
 
 1) Uerba ὡς ἄρα lin. 2— Καὶ κύκλον lin. 4 deleo. neque
-enim inde, quod I'4: H0 — MN : EZ οἱ HO—KA, concluditur ΓΖ : MN — E: K; hoc enim ex Eucl. V def. 10 et XII, 2 sequitur (u. not. 2).
+enim inde, quod I'4: H0 — MN : EZ οἱ HO—KA, concluditur ΓΖ : MN — E: K; hoc enim ex Eucl. V def. 10 et
+XII, 2 sequitur (u. not. 2).
 
 2) Nam
-ΠΥ MN-—IHO0:EZ-—KA:EZ; sed ΓΖ: ΜΙΝ — Τ' 22: H0* (Eucl V def. 10) — E: Καὶ (Eucl. "XII, 2)3». E: K — KA: EZ. uerba sequentia deleo; cfr. p. 190, 20.
+ΠΥ MN-—IHO0:EZ-—KA:EZ; sed ΓΖ: ΜΙΝ — Τ' 22: H0*
+(Eucl V def. 10) — E: Καὶ (Eucl. "XII, 2)3». E: K — KA: EZ. uerba sequentia deleo; cfr. p. 190, 20.
 
-EX". B:sed E -- dad ge hypothesi). quare cum K — E, erit 7) B — 9, A
+EX". B:sed E -- dad ge hypothesi). quare cum
+K — E, erit 7) B — 9, A
 
 . 4) Archimedes cres γεγονέτω lin. 21; Quaest. Arch. p. 70.
 
@@ -4642,7 +4973,8 @@ EX". B:sed E -- dad ge hypothesi). quare cum K — E, erit 7) B — 9, A
 
 / iN,
 
-κορυφὴν δὲ τὸ Θ σημεῖον. καὶ ἔστω κῶνος ὁ M βάσιν ἔχων κύκλον ἴσον τῇ ἐπιφανεία τοῦ ΒΓΖ τμήματος τῆς σφαίρας, τουτέστιν οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ BI, ὕψος δὲ ἴσον τῇ ἐκ τοῦ χέντρου τῆς σφαίρας. ἔσται δὴ ὁ M κῶνος ἴσος τῷ BI'OZ στερεῷ τομεῖ. τοῦτο γὰρ δέδεικται ἐν τῷ πρώτῳ βιβλίῳ. ἐπεὶ δέ ἐστιν, ὡς ἡ 4Ε πρὸς EI, οὕτως συναμφότερος ἡ € A, AE πρὸς AE, διελόντι ἔσται, ὡς ἡ I4 πρὸς ΓΕ,
+κορυφὴν δὲ τὸ Θ σημεῖον. καὶ ἔστω κῶνος ὁ M βάσιν ἔχων κύκλον ἴσον τῇ ἐπιφανεία τοῦ ΒΓΖ τμήματος τῆς σφαίρας, τουτέστιν οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ BI, ὕψος δὲ ἴσον τῇ ἐκ τοῦ χέντρου τῆς σφαίρας. ἔσται δὴ ὁ M κῶνος ἴσος τῷ BI'OZ στερεῷ τομεῖ. τοῦτο γὰρ δέδεικται ἐν τῷ πρώτῳ βιβλίῳ. ἐπεὶ δέ ἐστιν, ὡς ἡ 4Ε πρὸς EI, οὕτως συναμφότερος ἡ € A,
+AE πρὸς AE, διελόντι ἔσται, ὡς ἡ I4 πρὸς ΓΕ,
 οὕτως 9? ΘΑ πρὸς AE, τουτέστιν ἡ ΓΘ πρὸς AE: |
 καὶ ἐναλλάξ, ὡς ἡ 4Γ πρὸς ΓΘ ἐστιν, οὕτως ἡ ΓΕ
 
@@ -4654,7 +4986,8 @@ EX". B:sed E -- dad ge hypothesi). quare cum K — E, erit 7) B — 9, A
 
 DE SPHAERA ET CYLINDRO II. 197
 
-esse segmento sphaerae ad Γ΄ punctum posito, conum autem B KZ segmento ad 4 punctum posito. ducantur enim lineae BO, ΘΖ, et fingatur conus basim habens circulum cireum BZ diametrum deseriptum, uerlicem autem punctum Θ. et sit conus M, basim habens cireulum superficiei segmenti sphaerae BI'Z aequalem, h. e. circulum, cuius radius aequalis est BI' altitudinem autem radio sphaerae aequalem. erii igitur conus M aequalis sectori solido BI'0Z. hoc enim in primo libro demonstratum est [I, 44]. sed quoniam ΖΕ: EI'—04-- AE: AE [ex hypo-
+esse segmento sphaerae ad Γ΄ punctum posito, conum autem B KZ segmento ad 4 punctum posito. ducantur enim lineae BO, ΘΖ, et fingatur conus basim habens circulum cireum BZ diametrum deseriptum, uerlicem autem punctum Θ. et sit conus M, basim habens cireulum superficiei segmenti sphaerae
+BI'Z aequalem, h. e. circulum, cuius radius aequalis est BI' altitudinem autem radio sphaerae aequalem. erii igitur conus M aequalis sectori solido BI'0Z. hoc enim in primo libro demonstratum est [I, 44]. sed quoniam ΖΕ: EI'—04-- AE: AE [ex hypo-
 thesi| dirimendo erit [Eucl. V, 17]
 D24:PE-—04:AE-—IO0:AE, et uicissim [Eucl. V, 16] ZIT': ΓΘΈΓΕ: EA, et componendo [Eucl. V, 18]
 
@@ -4666,7 +4999,8 @@ xévvoov ἴση ἐστὶ τῇ BI' delenda sunt (lin. 7—8.)
 
 198 ΠΕΡῚ XoAIPAX ΚΑΙ KTAINAPOT Β΄.
 
-πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. καί ἐστιν ἴση ἡ ΘΙ᾽ τῷ ἄξονι τοῦ M κώνου. καὶ ὡς ἄρα ἡ 29Θ πρὸς τὸν ἄξονα τοῦ M κώνου, οὕτως 0 M κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. ἴσος ἄρα ὃ 5 κῶνος ὁ βάσιν μὲν ἔχων τὸν M κύκλον, ὕψος δὲ τὴν ἐκ τοῦ κέντρου τῆς σφαίρας, τῷ Β41ΖΘ στερεῷ δόμβῳ [τοῦτο γὰρ ἐν τοῖς λήμμασι τοῦ πρώτου βιβλίου δέ- δεικται. ἢ οὕτως" ἐπεί ἐστιν, ὡς ἡ 4 πρὸς τὸ ὕψος τοῦ M κώνου. οὕτως ὁ M κύκλος πρὸς τὸν περὶ 10 διάμετρον τὴν ΒΖ κύκλον, ἴσος ἄρα ἐστὶν ὁ Μ κῶνος τῷ κώνῳ. οὗ βάσις μὲν ὁ περὶ διάμετρον τὴν ΒΖ κύκλος. ὕψος δὲ ἡ 40. ἀντιπεπόνϑασι γὰρ αὐτῶν et βάσεις τοῖς ὕψεσιν. ἀλλ᾽ ὁ κῶνος ὁ βάσιν μὲν ἔχων τὸν περὶ διάμετρον τὴν ΒΖ κύκλον, ὕψος δὲ τὴν 15 40, ἴσος ἐστὶ τῷ BAZO στερεῷ ῥδόμβῳ]. ἀλλ᾽ ὁ M κῶνος ἴσος ἐστὶ τῷ ΒΓΖΘ στερεῷ τομεῖ. καὶ ὁ BI'ZO στερεὸς τομεὺς ἄρα ἴσος ἐστὶ τῷ Β 412Θ στερεῷ δόμβῳ. κοινοῦ ἀφαιρεϑέντος τοῦ κώνου, οὗ βάσις μέν ἐστιν ὃ περὶ διάμετρον τὴν ΒΖ κύκλος, ὕψος δὲ ἡ EO, 20 λοιπὸς ἄρα ὁ Β4Ζ κῶνος ἴσος ἐστὶ τῷ ΒΖΓ τμήματι τῆς σφαίρας. ὁμοίως δὲ δειχϑήσεται καὶ 0 ΒΚΖ xovog ἴσος τῷ ΒΑΖ τμήματι τῆς σφαίρας: ἐπεὶ γάρ ἐστιν. ὡς συναμφότερος. ἡ OI', ΓΕ πρὸς ΓΕ, οὕτως ἡ ΚΕ πρὸς EA, διελόντι ἄρα, ὡς ἡ ΚΑ πρὸς AE, 26 οὕτως ἡ ΘΙΓ πρὸς ΓΕ' ἴση δὲ ἡ ΘΓ τῇ ΘΑ͂. καὶ ἐναλλὰξ ἄρα ἐστίν, ὡς ἡ ΚΑ πρὸς 4Θ, οὕτως ἡ AE πρὸς EI. ὥστε καὶ συνϑέντι, ὡς ἡ ΚΘ πρὸς O A, ἡ 4Γ πρὸς ΓΕ, τουτέστι τὸ ἀπὸ Β΄ πρὸς τὸ ἀπὸ ΒΕ. κείσϑω δὴ πάλιν κύκλος ὁ NN ἴσην ἔχων τὴν
+πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. καί ἐστιν ἴση ἡ ΘΙ᾽ τῷ ἄξονι τοῦ M κώνου. καὶ ὡς ἄρα ἡ 29Θ πρὸς τὸν ἄξονα τοῦ M κώνου, οὕτως 0 M κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. ἴσος ἄρα ὃ 5 κῶνος ὁ βάσιν μὲν ἔχων τὸν M κύκλον, ὕψος δὲ τὴν ἐκ τοῦ κέντρου τῆς σφαίρας, τῷ Β41ΖΘ στερεῷ δόμβῳ
+[τοῦτο γὰρ ἐν τοῖς λήμμασι τοῦ πρώτου βιβλίου δέ- δεικται. ἢ οὕτως" ἐπεί ἐστιν, ὡς ἡ 4 πρὸς τὸ ὕψος τοῦ M κώνου. οὕτως ὁ M κύκλος πρὸς τὸν περὶ 10 διάμετρον τὴν ΒΖ κύκλον, ἴσος ἄρα ἐστὶν ὁ Μ κῶνος τῷ κώνῳ. οὗ βάσις μὲν ὁ περὶ διάμετρον τὴν ΒΖ κύκλος. ὕψος δὲ ἡ 40. ἀντιπεπόνϑασι γὰρ αὐτῶν et βάσεις τοῖς ὕψεσιν. ἀλλ᾽ ὁ κῶνος ὁ βάσιν μὲν ἔχων τὸν περὶ διάμετρον τὴν ΒΖ κύκλον, ὕψος δὲ τὴν 15 40, ἴσος ἐστὶ τῷ BAZO στερεῷ ῥδόμβῳ]. ἀλλ᾽ ὁ M κῶνος ἴσος ἐστὶ τῷ ΒΓΖΘ στερεῷ τομεῖ. καὶ ὁ BI'ZO στερεὸς τομεὺς ἄρα ἴσος ἐστὶ τῷ Β 412Θ στερεῷ δόμβῳ. κοινοῦ ἀφαιρεϑέντος τοῦ κώνου, οὗ βάσις μέν ἐστιν ὃ περὶ διάμετρον τὴν ΒΖ κύκλος, ὕψος δὲ ἡ EO, 20 λοιπὸς ἄρα ὁ Β4Ζ κῶνος ἴσος ἐστὶ τῷ ΒΖΓ τμήματι τῆς σφαίρας. ὁμοίως δὲ δειχϑήσεται καὶ 0 ΒΚΖ xovog ἴσος τῷ ΒΑΖ τμήματι τῆς σφαίρας: ἐπεὶ γάρ ἐστιν. ὡς συναμφότερος. ἡ OI', ΓΕ πρὸς ΓΕ, οὕτως ἡ ΚΕ πρὸς EA, διελόντι ἄρα, ὡς ἡ ΚΑ πρὸς AE, 26 οὕτως ἡ ΘΙΓ πρὸς ΓΕ' ἴση δὲ ἡ ΘΓ τῇ ΘΑ͂. καὶ ἐναλλὰξ ἄρα ἐστίν, ὡς ἡ ΚΑ πρὸς 4Θ, οὕτως ἡ AE πρὸς EI. ὥστε καὶ συνϑέντι, ὡς ἡ ΚΘ πρὸς O A, ἡ 4Γ πρὸς ΓΕ, τουτέστι τὸ ἀπὸ Β΄ πρὸς τὸ ἀπὸ ΒΕ. κείσϑω δὴ πάλιν κύκλος ὁ NN ἴσην ἔχων τὴν
 
 10. ἐστίν per comp. F. 19. «vxAov F; corr. C. 11.
 
@@ -4680,14 +5014,22 @@ L]
 
 . DE SPHAERA ET CYLINDRO II. 199
 
-scriptum [Eucl. XII, 2]. et OI' linea aequalis est axi coni M. quare ut 410 ad axem coni M, ita circulus M ad eireulum cireum diametrum BZ descriptum. conus igitur basim habens cireulum M, altitudinem autem radium sphaerae aequalis est rhombo solido BAZ0.) sed conus M aequalis est sectori solido BI'Z0. itaque etiam sector solidus BI'ZO aequalis est rhombo solido BZ/ZO.  subtracto, qui communis esb, cono, euius basis est circulus circum diametrum B.Z descriptus, altitudo autem ΕΘ linea, qui relinquitur conus BZ/Z aequalis est segmento sphaerae ΒΖ Γ. similiter autem demonstrabitur, etiam conum BKZ aequalem esse segmento sphaerae B.4Z. nam quoniam es& OI'-- Il'E: 'E— KE: EA, erit igitur dirimendo [Eucl. V, 17] K4: AE — ΘΓ; ΓΕ. sed ΘΓ -- 094. itaque etiam uicissim [Eucl. V, 16] K4:440 — AE: EI. quare etiam componendo [Eucl. V, 18] K0:604-—A4D:DE-BA4?: BE? [u. Eutocius].
+scriptum [Eucl. XII, 2]. et OI' linea aequalis est axi coni M. quare ut 410 ad axem coni M, ita circulus
+M ad eireulum cireum diametrum BZ descriptum. conus igitur basim habens cireulum M, altitudinem autem radium sphaerae aequalis est rhombo solido
+BAZ0.) sed conus M aequalis est sectori solido
+BI'Z0. itaque etiam sector solidus BI'ZO aequalis est rhombo solido BZ/ZO.  subtracto, qui communis esb, cono, euius basis est circulus circum diametrum
+B.Z descriptus, altitudo autem ΕΘ linea, qui relinquitur conus BZ/Z aequalis est segmento sphaerae ΒΖ Γ. similiter autem demonstrabitur, etiam conum BKZ aequalem esse segmento sphaerae B.4Z. nam quoniam es& OI'-- Il'E: 'E— KE: EA, erit igitur dirimendo [Eucl. V, 17] K4: AE — ΘΓ; ΓΕ. sed ΘΓ -- 094. itaque etiam uicissim [Eucl. V, 16]
+K4:440 — AE: EI.
+quare etiam componendo [Eucl. V, 18]
+K0:604-—A4D:DE-BA4?: BE? [u. Eutocius].
 
 ponatur igitur rursus circulus NN radium aequalem
 
 1) Nam conus M aequalis est cono, cuius basis est circu-
 lus circum ΒΖ descriptus, altitudo autem ΖΘ (I lemm. 4 p. 82), et hie conus (E) rhombo illi solido aequalis est. nam sint coni, ex quibus constat rhombus, Lb, et b,; erit k:k, :k,- 40:E4:E0 (I lemm. 1 p. 80); sed 40 — Ez - EO; tum ἃ. Quaest. Arch. p. 48.
 
-στερεός] στερεοῦ F. 18. ἀφαιρεϑετος F. 238, ὡς] o F; ὡς 9 DB; corr. ed. Basil.
+στερεός] στερεοῦ F. 18. ἀφαιρεϑετος F. 238, ὡς] o F; ὡς
+9 DB; corr. ed. Basil.
 
 10
 
@@ -4709,7 +5051,8 @@ e e , M δ᾿ A , ^ οὕτῶς ὁ Ν xvxàÀog πρὺς τὸν περὶ δ
 
 ΠΟΡΙΣΜΑ.
 
-Καὶ φανερόν, ὅτι γίγνεται καϑόλου τμῆμα σφαίρας πρὸς κῶνον τὸν βάσιν μὲν ἔχοντα τὴν αὐτὴν τῷ τμή- ματι καὶ ὕψος ἴσον, ὡς συναμφότερος ἥ τε ἐκ τοῦ κέν- τρου τῆς σφαίρας καὶ ἡ κάϑετος τοῦ λοιποῦ τμήματος πρὸς τὴν χάϑετον τοῦ λοιποῦ τμήματος. ὡς γὰρ ἡ 4 E πρὸς EI, οὕτως ὁ 428 κῶνος, τουτέστι τὸ ΒΓΖ τμῆμα πρὸς τὸν ΒΓΖ κῶνον.
+Καὶ φανερόν, ὅτι γίγνεται καϑόλου τμῆμα σφαίρας πρὸς κῶνον τὸν βάσιν μὲν ἔχοντα τὴν αὐτὴν τῷ τμή- ματι καὶ ὕψος ἴσον, ὡς συναμφότερος ἥ τε ἐκ τοῦ κέν- τρου τῆς σφαίρας καὶ ἡ κάϑετος τοῦ λοιποῦ τμήματος πρὸς τὴν χάϑετον τοῦ λοιποῦ τμήματος. ὡς γὰρ ἡ
+4 E πρὸς EI, οὕτως ὁ 428 κῶνος, τουτέστι τὸ ΒΓΖ τμῆμα πρὸς τὸν ΒΓΖ κῶνον.
 
 l. AB. ὃ ἄρα Ν κύκλος ἴσος ἔσται τῇ] om. F; suppleuit ed. Basil. 13. BOZZz F; corr. ed. Basil. 15. BZ FBC*.
 18. πόρισμα] mg. [v] F. 20. πρὸς κῶνον bis F. 21. ὡς] o F.
@@ -4718,11 +5061,13 @@ DE SPHAERA ET CYLINDRO II. 201
 
 habens lineae 4B. itaque circulus NN aequalis erit superfieiei segmenti B.4Z. et fingatur conus JN altitudinem habens aequalem radio sphaerae. itaque aequalis est sectori solido B9 Z 4. hoc enim in libro primo
 demonstratum est [u. Eutoeius|] et quoniam demon-
-stratum est: ΚΘ: Θ.4 — 485: ΒΕ", hoc est radius cireuli N quadratus ad radium quadratum circuli cireum ΒΖ diametrum descripti, hoe est circulus Ν ad cireulum cireum diametrum ΒΖ descriptum [REucl. XII, 2], aequalis autem 40 linea altitudini coni N, erit igitur, ut ΚΘ linea ad altitudinem coni N, ita circulus N ad cireulum circum diametrum BZ descriptum. conus igitur NN, hoe est sector BOZ A4, aequalis est figurae BOZK [u. Eutocius]. addatur communis conus, euius basis est circulus circum ΒΖ descriptus, altitudo autem EO. itaque totum segmentum sphaerae A4BZ aequale est cono BZK, quod erat demonsirandum.
+stratum est: ΚΘ: Θ.4 — 485: ΒΕ", hoc est radius cireuli N quadratus ad radium quadratum circuli cireum ΒΖ diametrum descripti, hoe est circulus Ν ad cireulum cireum diametrum ΒΖ descriptum [REucl. XII, 2], aequalis autem 40 linea altitudini coni N, erit igitur, ut ΚΘ linea ad altitudinem coni N, ita circulus
+N ad cireulum circum diametrum BZ descriptum. conus igitur NN, hoe est sector BOZ A4, aequalis est figurae BOZK [u. Eutocius]. addatur communis conus, euius basis est circulus circum ΒΖ descriptus, altitudo autem EO. itaque totum segmentum sphaerae A4BZ aequale est cono BZK, quod erat demonsirandum.
 
 COROLLARIUM.
 
-Et adparet, omnino segmentum sphaerae ad conum basim eandem habentem, quam segmentum, et altitudinem aequalem eam habere rationem, quam radius sphaerae una cum altitudine!) reliqui segmenti ad altitudinem?) reliqui segmenti. nam ut ΖΕ ad EI,ita conus z/Z B, hoc est segmentum ΒΓ Ζ [prop. 2], ad conum BI'Z [I lemm. 1 p. 80].?)
+Et adparet, omnino segmentum sphaerae ad conum basim eandem habentem, quam segmentum, et altitudinem aequalem eam habere rationem, quam radius sphaerae una cum altitudine!) reliqui segmenti ad altitudinem?) reliqui segmenti. nam ut ΖΕ ad
+EI,ita conus z/Z B, hoc est segmentum ΒΓ Ζ [prop. 2], ad conum BI'Z [I lemm. 1 p. 80].?)
 
 1) Archimedes scripserat: τὸ ὕψος lin: 22; Quaest. Archi-
 med. p. 71.
@@ -4737,7 +5082,8 @@ prop. 8, ubi citat τὸ πόρισμα τοῦ δευτέρου ϑεωρήμα�
 τῶν αὐτῶν ὑποχειμένων, ὅτι καὶ ὁ ΚΒΖ κῶνος. ἴσος ἐστὶ τῷ B.AZ τμήματι τῆς σφαίρας. ἔστω γὰρ κῶνος ὁ Ν βάσιν μὲν ἔχων [τὴν] ἴσην τῇ ἐπιφανείᾳ τῆς σφαίρας, ὕψος δὲ τὴν ἐκ τοῦ κέντρου τῆς σφαίρας. 5 ἴσος ἄρα ἐστὶν ὁ κῶνος τῇ σφαίρᾳ [ἡ γὰρ σφαῖρα δέδεικται τετραπλασία τοῦ κώνου τοῦ βάσιν μὲν ἔχον- τος τὸν μέγιστον κύκλον καὶ ὕψος τὴν ἐκ τοῦ κέντρου. ' ἀλλὰ μὴν καὶ ὁ Ν κῶνος τοῦ αὐτοῦ ἐστι τετραπλά-  —
 σιος, ἐπεὶ καὶ ἡ βάσις τῆς βάσεως καὶ ἡ ἐπιφάνεια |
 10 τῆς σφαίρας τοῦ μεγίστου κύκλου τῶν ἐν αὐτῇ]. καὶ |
-ἐπεί ἐστιν, ὡς συναμφότερος ἡ ΘΑ͂, AE πρὸς AE, ἡ AE πρὸς EI, διελόντι καὶ ἐναλλάξ, ὡς ἡ ΘΓ πρὸς ΓΖ, ἡ AE πρὸς EI. πάλιν ἐπεί ἐστιν, ὡς ἡ KE πρὸς ΕΑ, συναμφότερος ἡ ΘΓΕ πρὸς ΓΕ, διελόντι 15 x«l ἐναλλάξ, ὡς ἡ K.4 πρὸς ΓΘ, τουτέστι πρὸς Θ A, οὕτως ἡ 4Ε πρὸς ΕΓΓ, τουτέστιν ἡ ΘΓ πρὸς I'A. καὶ συνϑέντι" ἴση δὲ ἡ AO τῇ OI. ὡς ἄρα ἡ ΚΘ
+ἐπεί ἐστιν, ὡς συναμφότερος ἡ ΘΑ͂, AE πρὸς AE, ἡ
+AE πρὸς EI, διελόντι καὶ ἐναλλάξ, ὡς ἡ ΘΓ πρὸς ΓΖ, ἡ AE πρὸς EI. πάλιν ἐπεί ἐστιν, ὡς ἡ KE πρὸς ΕΑ, συναμφότερος ἡ ΘΓΕ πρὸς ΓΕ, διελόντι 15 x«l ἐναλλάξ, ὡς ἡ K.4 πρὸς ΓΘ, τουτέστι πρὸς Θ A, οὕτως ἡ 4Ε πρὸς ΕΓΓ, τουτέστιν ἡ ΘΓ πρὸς I'A. καὶ συνϑέντι" ἴση δὲ ἡ AO τῇ OI. ὡς ἄρα ἡ ΚΘ
 
 πρὸς ΘΙ, ἡ ΘΖ πρὸς 4Γ΄ καὶ ὅλη ἡ Κα πρὸς 440 ἐστιν, ὡς ἡ 40 πρὸς 4Γ, τουτέστιν ὡς ἡ ΚΘ πρὸς
 
@@ -4745,11 +5091,16 @@ prop. 8, ubi citat τὸ πόρισμα τοῦ δευτέρου ϑεωρήμα�
 
 n DE SPHAERA ET CYLINDRO II. 203
 
-lisdem positis demonstrabimus!), etiam conum KBZ aequalem esse segmento sphaerae B.4Z. sit enim conus NN basim habens superficiei sphaerae aequalem, altitudinem autem radium sphaerae. conus igitur sphaerae aequalis est. et quoniam est
+lisdem positis demonstrabimus!), etiam conum
+KBZ aequalem esse segmento sphaerae B.4Z. sit enim conus NN basim habens superficiei sphaerae aequalem, altitudinem autem radium sphaerae. conus igitur sphaerae aequalis est. et quoniam est
 
-04-4- AE: AE— AE: EI, erit dirimendo et uieissim [Eucl. V, 17 et 16] OD:I4-A4E:EI [qua ΘΑ͂ — OIX. rursus quoniam K E: EA — ΘΓ - Dl'E:T'E, erit dirimendo et uicissim K A4: ΓΘ, hoc est K4:04-— AE: ΕΓ -ΞΞΘΙΓ: ΓΖ.
+04-4- AE: AE— AE: EI, erit dirimendo et uieissim [Eucl. V, 17 et 16]
+OD:I4-A4E:EI [qua ΘΑ͂ — OIX.
+rursus quoniam K E: EA — ΘΓ - Dl'E:T'E, erit dirimendo et uicissim K A4: ΓΘ, hoc est
+K4:04-— AE: ΕΓ -ΞΞΘΙΓ: ΓΖ.
 
-et componendo [Eucl. V, 18], aequalis autem 440 lineae ΘΙ); itaque ΚΘ: ΘΓ — ΘΖ : AI, [et uicissim (Eucl.
+et componendo [Eucl. V, 18], aequalis autem 440 lineae
+ΘΙ); itaque ΚΘ: ΘΓ — ΘΖ : AI, [et uicissim (Eucl.
 V, 16) ΚΘ: ΘΩ͂ — ΘΓ: AI, et componendo (Eucl.
 V, 18)] KZ: 40 — 40: AI'— ΚΘ: ΘΑ͂ [u. Euto-
 
@@ -4771,7 +5122,9 @@ Basil., Torellius. 14. ΘΓΕῚ ΘΙ͂, ΓΕ Torellius.
 
 204 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KYTAINAPOT Β΄. -
 
-ΘΑ͂. ἴσον ἄρα τὸ ὑπὸ 4Κ, O.4 τῷ ὑπὸ τῶν 4ΘΚ. πάλιν ἐπεί ἐστιν, ὡς ἡ ΚΘ πρὸς OI, ἡ ΘΖ πρὸς ΓΖ, ἐναλλάξ. ὡς δὲ ἡ ΘΓ πρὸς I, ἐδείχϑη ἡ AE πρὸς EI. ὡς ἄρα ἡ ΚΘ πρὸς ΘΩ͂, ἡ AE πρὸς ΕΓ. καὶ ὡς ἄρα τὸ ἀπὸ ΚΩ͂ πρὸς τὸ ὑπὸ KO, τὸ ἀπὸ 4Γ πρὸς τὸ ὑπὸ τῶν AEI. τὸ δὲ ὑπὸ τῶν KO4 ἴσον ἐδείχϑη τῷ ὑπὸ ΚΩ͂, AO. ὡς ἄρα τὸ ἀπὸ KZ πρὸς τὸ ὑπὸ τῶν ΚΖ, AO, τουτέστιν ἡ ΚΩ͂ πρὸς A40, τὸ ἀπὸ 4Γ πρὸς τὸ ὑπὸ AEI, τουτέστι πρὸς τὸ ἀπὸ EB. καί ἐστιν ἴση ἡ 4ἍΓ τῇ ἐκ τοῦ κέντρου τοῦ NN κύκλου. ὡς ἄρα τὸ ἀπὸ τῆς ἐκ τοῦ κέντρου τοῦ NN κύκλου πρὸς τὸ ἀπὸ ΒΕ, τουτέστιν ὁ Ν κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον, οὕτως ἡ KA πρὸς AO, τουτέστιν ἡ KZ πρὸς τὸ ὕψος τοῦ N κώ- νου. ἴσος ἄρα ἐστὲὴν ὁ Ν κῶνος, τουτέστιν ἡ σφαῖρα, τῷ BAZK στερεῷ ῥόμβῳ [ἢ οὕτως" ἔστιν ἄρα, ὡς ὃ Ν κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. οὕτως ἡ 4Κὶ πρὸς τὸ ὕψος τοῦ Ν κώνου. ἴσος ἄρα ἐστὶν ὁ Ν κῶνος τῷ κώνῳ, οὗ βάσις μέν ἐστιν ὁ περὶ
+ΘΑ͂. ἴσον ἄρα τὸ ὑπὸ 4Κ, O.4 τῷ ὑπὸ τῶν 4ΘΚ. πάλιν ἐπεί ἐστιν, ὡς ἡ ΚΘ πρὸς OI, ἡ ΘΖ πρὸς ΓΖ, ἐναλλάξ. ὡς δὲ ἡ ΘΓ πρὸς I, ἐδείχϑη ἡ AE πρὸς
+EI. ὡς ἄρα ἡ ΚΘ πρὸς ΘΩ͂, ἡ AE πρὸς ΕΓ. καὶ ὡς ἄρα τὸ ἀπὸ ΚΩ͂ πρὸς τὸ ὑπὸ KO, τὸ ἀπὸ 4Γ πρὸς τὸ ὑπὸ τῶν AEI. τὸ δὲ ὑπὸ τῶν KO4 ἴσον ἐδείχϑη τῷ ὑπὸ ΚΩ͂, AO. ὡς ἄρα τὸ ἀπὸ KZ πρὸς τὸ ὑπὸ τῶν ΚΖ, AO, τουτέστιν ἡ ΚΩ͂ πρὸς A40, τὸ ἀπὸ 4Γ πρὸς τὸ ὑπὸ AEI, τουτέστι πρὸς τὸ ἀπὸ
+EB. καί ἐστιν ἴση ἡ 4ἍΓ τῇ ἐκ τοῦ κέντρου τοῦ NN κύκλου. ὡς ἄρα τὸ ἀπὸ τῆς ἐκ τοῦ κέντρου τοῦ NN κύκλου πρὸς τὸ ἀπὸ ΒΕ, τουτέστιν ὁ Ν κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον, οὕτως ἡ KA πρὸς AO, τουτέστιν ἡ KZ πρὸς τὸ ὕψος τοῦ N κώ- νου. ἴσος ἄρα ἐστὲὴν ὁ Ν κῶνος, τουτέστιν ἡ σφαῖρα, τῷ BAZK στερεῷ ῥόμβῳ [ἢ οὕτως" ἔστιν ἄρα, ὡς ὃ Ν κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΒΖ κύκλον. οὕτως ἡ 4Κὶ πρὸς τὸ ὕψος τοῦ Ν κώνου. ἴσος ἄρα ἐστὶν ὁ Ν κῶνος τῷ κώνῳ, οὗ βάσις μέν ἐστιν ὁ περὶ
 
 20 διάμετρον τὴν ΒΖ κύκλος. ὕψος δὲ ἡ AK. ἀντιπε-
 
@@ -4780,16 +5133,23 @@ Basil., Torellius. 14. ΘΓΕῚ ΘΙ͂, ΓΕ Torellius.
 πόνϑασιν γὰρ αὐτῶν αἵ βάσεις τοῖς ὕψεσιν. ἀλλ᾽ οὗτος 0 κῶνος ἴσος ἐστὶ τῷ BKZA στερεῷ δόμβῳ. καὶ ὁ N ἄρα κῶνος, τουτέστιν ἡ σφαῖρα, ἴση ἐστὶ τῷ ΒΖ ΚΩ͂ στερεῷ ῥόμβῳ] ὧν ὃ B AZ κῶνος ἴσος ἐδείχϑη τῷ ΒΓΖ τμήματι τῆς σφαίρας. λοιπὸς ἄρα ὁ ΒΚΖ κῶνος ἴσος ἐστὶ τῷ ΒΑΖ τμήματι τῆς σφαίρας.
 
 1. 4K, OA] 40, OK Torellius; ó9«, ϑα ed. Basil.
-40K] 4K, 0A Torellius; óx ed. Basil. 3. post ἐναλλάξ addunt ed. Basil., Torellius (non Cr): ὡς ἡ KO πρὸς ΘΩ͂, ἡ O D πρὸς ΓΖ. AE] AE F. 4. AE] ΘῈ F. 5. ΚΘ, O 4 Torellius, ut lin. 6. 6. AE, ΕΤ' Torellius, ut lin. 9.
+40K] 4K, 0A Torellius; óx ed. Basil. 3. post ἐναλλάξ
+addunt ed. Basil., Torellius (non Cr): ὡς ἡ KO πρὸς ΘΩ͂, ἡ
+O D πρὸς ΓΖ. AE] AE F. 4. AE] ΘῈ F. 5. ΚΘ,
+O 4 Torellius, ut lin. 6. 6. AE, ΕΤ' Torellius, ut lin. 9.
 21. Bac cum comp. zs F. 24. BKZA Torellius. post
 
 DE SPHAERA ET CYLINDRO II. 205
 
-cius] itaque AK »«04-— 40 »« OK. rursus quoniam ΚΘ: ΘΓ -- ΘΩ͂: ΓΖΩ, etiam uicissim [ΚΘ: 94 — ODI': Γ4).
+cius] itaque AK »«04-— 40 »« OK. rursus quoniam ΚΘ: ΘΓ -- ΘΩ͂: ΓΖΩ, etiam uicissim
+[ΚΘ: 94 — ODI': Γ4).
 
-sed demonstratum est OI':I'4-— AE: EI. itaque K0:04-— AE: EI. quare etiam Κ45: K0 »5« 04 — AI: AE »« ET ἴα. Eutocius].) sed demonstratum est ΚΘ 2« ΘΖ — K 4 »« 40. itaque ΚΖ: Καὶ «40, hoc est
+sed demonstratum est OI':I'4-— AE: EI. itaque
+K0:04-— AE: EI. quare etiam Κ45: K0 »5« 04 — AI: AE »« ET ἴα. Eutocius].) sed demonstratum est ΚΘ 2« ΘΖ — K 4 »« 40. itaque ΚΖ: Καὶ «40, hoc est
 
-ΚΖ: 30 — AI": AE» ET, hoe est — 41: EB??) et AI' aequalis est radio eireuli /N.?) quare ut radius circuli N quadratus ad B E?, hoc est ut circulus Ν ad circulum circum diametrum ΒΖ descriptum [Eucl. XII, 2], ita K Ζ ad A40, hoe est Κα ad altitudinem coni N. conus igitur Ν, hoe est sphaera, aequalis est rhombo solido B ZZ K-*) quorum?) conus B Z/Z aequalis est segmento sphaerae BIZ [u. p. 198, 20 sqq.]. itaque qui relinquitur, conus BK Z aequalis est segmento sphaerae B AZ.
+ΚΖ: 30 — AI": AE» ET, hoe est — 41: EB??) et AI' aequalis est radio eireuli /N.?) quare ut radius circuli N quadratus ad
+B E?, hoc est ut circulus Ν ad circulum circum diametrum ΒΖ descriptum [Eucl. XII, 2], ita K Ζ ad A40, hoe est Κα ad altitudinem coni N. conus igitur Ν, hoe est sphaera, aequalis est rhombo solido B ZZ K-*) quorum?) conus B Z/Z aequalis est segmento sphaerae
+BIZ [u. p. 198, 20 sqq.]. itaque qui relinquitur, conus BK Z aequalis est segmento sphaerae B AZ.
 
 1) Ex eius adnotatione comperimus, Archimedem scrip-
 sisse: οὕτως ἡ AE lin. 4; ὑπὸ τῶν KO 4, οὕτως lin. 5.
@@ -4808,7 +5168,8 @@ proportione supra p. 204, 11 sq. demonstrata adparet, conum IN aequalem esse con
 hfcb--EK4:KE:lEd (I lemm. 1 p. 80), et ZR XE RE; tum u. Quaest. Arch. p. 48; cfr. p. 199 not. 1.
 5) ὧν lin. 24 h. e. conorum, ex quibus constat rhombus.
 
-ῥδομβῷ addit Torellius: τῷ ἐκ τοῖν κώνοιν συγκειμένῳ τοῖν BAZ, BKZ; ,ex conis δα et bkf composito' Cr.
+ῥδομβῷ addit Torellius: τῷ ἐκ τοῖν κώνοιν συγκειμένῳ τοῖν BAZ,
+BKZ; ,ex conis δα et bkf composito' Cr.
 
 10
 
@@ -4823,22 +5184,26 @@ hfcb--EK4:KE:lEd (I lemm. 1 p. 80), et ZR XE RE; tum u. Quaest. Arch. p. 48; cfr
 
 γεγονέτω, καὶ ἔστω τῆς σφαίρας μέγιστος κύκλος ὁ A4 BE, διάμετρος δὲ αὐτοῦ ἡ ΑΒ. καὶ ἐκβεβλήσϑω πρὸς τὴν AB ἐπίπεδον ὀρϑόν. καὶ ποιείτω τὸ ἐπί- πεδον ἐν τῷ AABE κύκλῳ τομὴν τὴν 4E, καὶ ἐπ- ἐξεύχϑωσαν αἱ AZ, B A.
 
-ἐπεὶ οὖν λόγος ἐστὶ τῆς ἐπιφανείας τοῦ A4 AE τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ABE τμήμα- τος δοϑείς, ἀλλὰ τῇ ἐπιφανείᾳ τοῦ 44. τμήματος ἴσος ἐστὶ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ AA, τῇ δὲ ἐπιφανείᾳ τοῦ 4 ΒΕ τμήματος ἴσος ἐστὶ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ 4B, ὡς δὲ οὗ εἰρημένοι κύχλοι πρὸς ἀλλήλους, οὕτως τὸ ἀπὸ 44 πρὸς τὸ ἀπὸ 418. τουτέστιν ἡ 4Γ πρὸς ΓΒ. λόγος ἄρα τῆς 4ΓΓ πρὸς ΓΒ δοϑείς. ὥστε δοϑέν ἐστι τὸ I' σημεῖον. καί ἐστι τῇ AB πρὸς ὀρϑὰς ἡ AE. ϑέσει ἄρα καὶ τὸ διὰ τῆς 4 E ἐπίπεδον.
+ἐπεὶ οὖν λόγος ἐστὶ τῆς ἐπιφανείας τοῦ A4 AE τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ABE τμήμα- τος δοϑείς, ἀλλὰ τῇ ἐπιφανείᾳ τοῦ 44. τμήματος ἴσος ἐστὶ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ
+AA, τῇ δὲ ἐπιφανείᾳ τοῦ 4 ΒΕ τμήματος ἴσος ἐστὶ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ 4B, ὡς δὲ οὗ εἰρημένοι κύχλοι πρὸς ἀλλήλους, οὕτως τὸ ἀπὸ 44 πρὸς τὸ ἀπὸ 418. τουτέστιν ἡ 4Γ πρὸς ΓΒ. λόγος ἄρα τῆς 4ΓΓ πρὸς ΓΒ δοϑείς. ὥστε δοϑέν ἐστι τὸ I' σημεῖον. καί ἐστι τῇ AB πρὸς ὀρϑὰς ἡ AE. ϑέσει ἄρα καὶ τὸ διὰ τῆς 4 E ἐπίπεδον.
 
 συντεϑήσεται δὲ οὕτως" ἔστω σφαῖρα, ἧς μέγιστος κύχλος 0 ABE, καὶ διάμετρος ἡ 48. ὁ δὲ δοϑεὶς λόγος ὁ τῆς Ζ πρὸς H. καὶ τετμήσϑω ἡ AB κατὰ τὸ
 
 1. δ΄ Torellius. 8. τεμεῖν] τιμ cum comp. ἐν uel ην F.
 b: φαιρας F. T9. δοϑείς om. F; corr. Torellius. 14. 44, τῇ “δὲ ἐπιφανείᾳ τοῦ ABE τμήματος ἴσος ἐστὶ κύκλος, οὗ 7 ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ lin. 158 om. FP; suppleuit ed.
-Basil. 19. σημεῖον] syllab. μεῖον in rasura F. 22, AA BE Torellius.
+Basil. 19. σημεῖον] syllab. μεῖον in rasura F. 22, AA BE
+Torellius.
 
 DE SPHAERA ET CYLINDRO II. 201
 II.
 
 Tertium problema hoc erat: datam sphaeram plano secare, ita ut superficles segmentorum inter se rationem datam habeant.)
 
-fiat, et sib 444 BE circulus maximus sphaerae, et diametrus eius 4.8. et ponatur planum ad A4B lineam perpendieulare?), et faciat planum illud in circulo AZABE sectionem ZE lineam, et esu AA, BA lineae.
+fiat, et sib 444 BE circulus maximus sphaerae, et diametrus eius 4.8. et ponatur planum ad A4B lineam perpendieulare?), et faciat planum illud in circulo
+AZABE sectionem ZE lineam, et esu AA, BA lineae.
 
-iam quoniam data est ratio, quam habet superfieles segmenti 7/4 E ad superficiem segmenti zB E, et superficiei segmenti Z/4 E aequalis est circulus, cuius radius aequalis est lineae 4 7f [I, 43], superficiei autem segmenti Z/B E aequalis est circulus, cuius radius aequalis est lineae ΖΒ [1,42], et quam rationem eireuli, quos commemorauimus, inter se habent, eam habet 421? ad 4218" [Eucl. XII, 2], hoe est AI' ad ΓΒ [u. Eutocius], data igitur est ratio AI': I'B.?) quare datum est I' punctum [u. Eutocius] et ZE ad AB perpendicularis est. itaque etiam planum per ΖΕ positum positione datum est.
+iam quoniam data est ratio, quam habet superfieles segmenti 7/4 E ad superficiem segmenti zB E, et superficiei segmenti Z/4 E aequalis est circulus, cuius radius aequalis est lineae 4 7f [I, 43], superficiei autem segmenti Z/B E aequalis est circulus, cuius radius aequalis est lineae ΖΒ [1,42], et quam rationem eireuli, quos commemorauimus, inter se habent, eam habet 421? ad 4218" [Eucl. XII, 2], hoe est AI' ad ΓΒ [u. Eutocius], data igitur est ratio AI': I'B.?) quare datum est I' punctum [u. Eutocius] et ZE ad
+AB perpendicularis est. itaque etiam planum per ΖΕ positum positione datum est.
 
 componetur autem hoc modo. sit sphaera, cuius cireulus maximus sit 4 B 4 E, et diametrus 4B. et data ralio sit Z: H. et secetur 4B in I' puncto ita, ut
 
@@ -4880,7 +5245,8 @@ A E, καὶ ἐπεξεύχϑωσαν αἱ 44, 48. καὶ ἐκκείσϑωσ
 
 DE SPHAERA ET CYLINDRO II. 209
 
-sib 4I': BI'— Z:H [Eucl. VI, 10]. et per I' punetum sphaera secetur plano ad AB lineam perpendiculari, - el communis?) sectio sit ΖΕ}, et ducantur 42, 4B. et ponantur duo circuli O, K, ita ut € radium lineae 44 aequalem habeat, K autem lineae Z/ B. itaque 9 circulus aequalis est superficiei segmenti Z/ A4 E [I, 43], K autem superficie segmenti ZB E [I, 42]. hoc enim in primo libro demonstratum est. et quoniam angulus 421B rectus est [Eucl. III, 31], et ΓΖ perpendieularis, erit. 4I': I'B, hoc est Z: H — 421? : AB?
+sib 4I': BI'— Z:H [Eucl. VI, 10]. et per I' punetum sphaera secetur plano ad AB lineam perpendiculari, - el communis?) sectio sit ΖΕ}, et ducantur 42, 4B. et ponantur duo circuli O, K, ita ut € radium lineae 44 aequalem habeat, K autem lineae Z/ B. itaque 9 circulus aequalis est superficiei segmenti Z/ A4 E [I, 43],
+K autem superficie segmenti ZB E [I, 42]. hoc enim in primo libro demonstratum est. et quoniam angulus 421B rectus est [Eucl. III, 31], et ΓΖ perpendieularis, erit. 4I': I'B, hoc est Z: H — 421? : AB?
 [u. p. 206, 17], hoe est radius circuli 9 quadratus ad radium circuli K quadratum, hoc est 0: Καὶ [80].
 XII, 2], hoc est superficies segmenti Z/4 E ad super-
 fidem segmenti sphaerae ΖΒ E. |
@@ -4899,7 +5265,8 @@ Archimedes, ed. Heiberg. I. 14
 
 ἔστω ἡ δοθεῖσα σφαῖρά ἡ 48ΒΓ4. δεῖ δὴ αὐτὴν τεμεῖν ἐπιπέδῳ, ὥστε τὰ τμήματα τῆς σφαίρας πρὸς ἄλληλα λόγον ἔχειν τὸν δοϑέντα.
 
-τετμήσϑω διὰ τῆς AI' ἐπιπέδῳ. λόγος ἄρα τοῦ AAT τμήματος τῆς σφαίρας πρὸς τὸ ABI' τμῆμα τῆς 10 σφαίρας δοϑείς. τετμήσϑω δὲ ἡ σφαῖρα διὰ τοῦ κέν-
+τετμήσϑω διὰ τῆς AI' ἐπιπέδῳ. λόγος ἄρα τοῦ
+AAT τμήματος τῆς σφαίρας πρὸς τὸ ABI' τμῆμα τῆς 10 σφαίρας δοϑείς. τετμήσϑω δὲ ἡ σφαῖρα διὰ τοῦ κέν-
 
 του, καὶ ἔστω ἡ τομὴ μέγιστος κύκλος 0 ABI ZA, κέν-
 
@@ -4917,17 +5284,21 @@ ex
 
 1. ε΄ Torellius. 2. τὲμ cum comp. ἐν uel ην F. 13.
 
-DE SPHAERA ET CYLINDRO II. 211 IV.!)
+DE SPHAERA ET CYLINDRO II. 211
+IV.!)
 
 Datam sphaeram ita secare, ut segmenta sphaerae inter se datam rationem habeant")
 
 data sphaera sib 4.ΒΓ 24. oportet igitur eam plano ita seeare, ut segmenta sphaerae inter se datam rationem habeant.
 
-secetur plano per ΖΓ posito. ratio igitur segmenti A AI' ad segmentum sphaerae A4BI' data est. secetur autem sphaera per centrum [plano ad planum per AI' positum perpendiculari]?), et sectio sit circulus maximus A4BI'4, centrum autem K, et diametrus ΖΒ. et fiat^) Kz4--X:4X-PX:xXBet
+secetur plano per ΖΓ posito. ratio igitur segmenti
+A AI' ad segmentum sphaerae A4BI' data est. secetur autem sphaera per centrum [plano ad planum per AI' positum perpendiculari]?), et sectio sit circulus maximus A4BI'4, centrum autem K, et diametrus ΖΒ. et fiat^) Kz4--X:4X-PX:xXBet
 
 KB--BX:BX-— AX:XA,
 
-et ducantur lineae 4/4, AI, AP, PI. itaque conus A AI'aequalis est segmento sphaerae 42/1, et APT conus segmento ABI' [prop. 2]. quare data est ratio AT: 4PI. sed 44DT': 4PI'— AX: XP?) quare etiam ratio 4X: XP data est. et eodem modo, quo supra [u. Eutocius], per constructionem erit
+et ducantur lineae 4/4, AI, AP, PI. itaque conus
+A AI'aequalis est segmento sphaerae 42/1, et APT conus segmento ABI' [prop. 2]. quare data est ratio
+AT: 4PI. sed 44DT': 4PI'— AX: XP?) quare etiam ratio 4X: XP data est. et eodem modo, quo supra [u. Eutocius], per constructionem erit
 
 1) Transseriptor nescio qua de causa propositiones III et
 IV permutauit; u. Neue Jahrb. Suppl. XI p. 392; cfr. Entocius ad prop. IV et περὶ ἑλώι. praef.
@@ -4961,7 +5332,10 @@ ex
 
 ΒΚ, ἡ ΚΖ πρὸς 44, συνϑέντι, ὡς ἡ PK πρὸς KB, τουτέστι πρὸς Κ4, οὕτως ἡ ΚΑ πρὸς 44... καὶ ὅλη ἄρα ἡ PA πρὸς ὅλην τὴν Καὶ 4 ἐστιν, ὡς ἡ Καὶ 4 πρὸς
 424. ἴσον ἄρα τὸ ὑπὸ τῶν PAZ τῷ ἀπὸ AK. ὡς
-ἄρα ἡ PA πρὸς 44, τὸ ἀπὸ ΚΑ πρὸς τὸ ἀπὸ A4. καὶ ἐπεί ἐστιν, ὡς ἡ 4 2 πρὸς 4 K, οὕτως ἡ Z1 X πρὸς XB, ἔσται ἀνάπαλιν καὶ συνϑέντι, ὡς Καὶ 4 πρὸς A4, οὕτως ἡ Β4 πρὸς 4Χ [καὶ ὡς ἄρα τὸ ἀπὸ K.4 πρὸς τὸ ἀπὸ 44]. οὕτως τὸ ἀπὸ ΒΖ πρὸς τὸ ἀπὸ 4Χ] [πάλιν ἐπεί ἐστιν, ὡς ἡ AX πρὸς Z4 X, συναμφότερος ἡ KB, BX πρὸς BX, διελόντι, ὡς ἡ 44 πρὸς AX, οὕτως ἡ KB πρὸς BX]. καὶ κείσϑω τῇ K B ἴση ἡ ΒΖ. ὅτι γὰρ ἐκτὸς τοῦ P πεσεῖται, δῆλον [καὶ ἔσται ὡς ἡ AA πρὸς AX, οὕτως ἡ ZB πρὸς BX. ὥστε καὶ ὡς ἡ 44 πρὸς 4X, ἡ ΒΖ πρὸς ZX]. ἐπεὶ δὲ λόγος ἐστὶ τῆς 4 4 πρὸς ΑΧ δοϑείς, καὶ τῆς PA ἄρα πρὸς AX λόγος ἐστὶ δοϑείς. ἐπεὶ οὖν ὁ τῆς PA πρὸς AX λόγος συν- ἧπται ἔκ τὲ τοῦ, ὃν ἔχει ἡ PA πρὸς 44, καὶ ἡ 44 πρὸς ΑΧ, ἀλλ᾽ ὡς μὲν ἡ PA πρὸς 44, τὸ ἀπὸ 4B πρὸς τὸ ἀπὸ 4Χ, ὡς δὲ ἡ 44 πρὸς AX, οὕτως ἡ ΒΖ πρὸς ΖΧ, ὁ ἄρα τῆς PA πρὸς AX λόγος συν- ἥπται ἔκ τε τοῦ. ὃν ἔχει τὸ ἀπὸ ΒΩ πρὸς τὸ ἀπὸ
+ἄρα ἡ PA πρὸς 44, τὸ ἀπὸ ΚΑ πρὸς τὸ ἀπὸ A4. καὶ ἐπεί ἐστιν, ὡς ἡ 4 2 πρὸς 4 K, οὕτως ἡ Z1 X πρὸς
+XB, ἔσται ἀνάπαλιν καὶ συνϑέντι, ὡς Καὶ 4 πρὸς A4, οὕτως ἡ Β4 πρὸς 4Χ [καὶ ὡς ἄρα τὸ ἀπὸ K.4 πρὸς τὸ ἀπὸ 44]. οὕτως τὸ ἀπὸ ΒΖ πρὸς τὸ ἀπὸ 4Χ]
+[πάλιν ἐπεί ἐστιν, ὡς ἡ AX πρὸς Z4 X, συναμφότερος ἡ KB, BX πρὸς BX, διελόντι, ὡς ἡ 44 πρὸς AX, οὕτως ἡ KB πρὸς BX]. καὶ κείσϑω τῇ K B ἴση ἡ ΒΖ. ὅτι γὰρ ἐκτὸς τοῦ P πεσεῖται, δῆλον [καὶ ἔσται ὡς ἡ
+AA πρὸς AX, οὕτως ἡ ZB πρὸς BX. ὥστε καὶ ὡς ἡ 44 πρὸς 4X, ἡ ΒΖ πρὸς ZX]. ἐπεὶ δὲ λόγος ἐστὶ τῆς 4 4 πρὸς ΑΧ δοϑείς, καὶ τῆς PA ἄρα πρὸς AX λόγος ἐστὶ δοϑείς. ἐπεὶ οὖν ὁ τῆς PA πρὸς AX λόγος συν- ἧπται ἔκ τὲ τοῦ, ὃν ἔχει ἡ PA πρὸς 44, καὶ ἡ 44 πρὸς ΑΧ, ἀλλ᾽ ὡς μὲν ἡ PA πρὸς 44, τὸ ἀπὸ 4B πρὸς τὸ ἀπὸ 4Χ, ὡς δὲ ἡ 44 πρὸς AX, οὕτως ἡ ΒΖ πρὸς ΖΧ, ὁ ἄρα τῆς PA πρὸς AX λόγος συν- ἥπται ἔκ τε τοῦ. ὃν ἔχει τὸ ἀπὸ ΒΩ πρὸς τὸ ἀπὸ
 
 6. PA, 4.2 Torellius. ἴσον ἄρα — ἀπὸ AK delet Hau-
 ber. 8. 4X] BX F. 17. 44] PX Hauber. 18. ἄρα om. Torellius. Post 4X idem addit: καὶ τῆς PA ἄρα πρὸς Az.
@@ -4976,7 +5350,9 @@ et quoniam est PB: BK — ΚΖ: 42 [ἀνάπαλιν Eucl.
 V, i πόρισμα], erit componendo [Eucl. V, 18] PK: K B, hoe est PK: ΚΙ - ΚΑ: 42. quare etiam
 
 PA:KA-—KA4:424 [Eucl. V, 12; Eutocius].
-itaque P4 »« 44 — Καὶ 4? [Eucl. VI, 17].") erit etiam PA: 44 — KA?: A4? [u. Eutocius]. et quoniam Ad:A4K — AX: XB, erit e contrario [Eucl. V, 1 πόρ.] et componendo [Eucl. V, 18] foe ho B S ECX S) et ponatur BZ — KB; nam extra P punctum eam egressuram esse, adparet [u. Eutocius]. sed quoniam ratio 4.4: 4X data est [u. Eutocius], erit igitur etiam ralio P4: 4X data?) iam quoniam ratio P4: 4X composita est ex rationibus PA: 424 et 424: AX, sed P4: 42 — 285: 4X* [u. Eutocius]4), et 44:AX — BZ:ZX [u. not. 2],
+itaque P4 »« 44 — Καὶ 4? [Eucl. VI, 17].") erit etiam
+PA: 44 — KA?: A4? [u. Eutocius]. et quoniam
+Ad:A4K — AX: XB, erit e contrario [Eucl. V, 1 πόρ.] et componendo [Eucl. V, 18] foe ho B S ECX S) et ponatur BZ — KB; nam extra P punctum eam egressuram esse, adparet [u. Eutocius]. sed quoniam ratio 4.4: 4X data est [u. Eutocius], erit igitur etiam ralio P4: 4X data?) iam quoniam ratio P4: 4X composita est ex rationibus PA: 424 et 424: AX, sed P4: 42 — 285: 4X* [u. Eutocius]4), et 44:AX — BZ:ZX [u. not. 2],
 
 itaque ratio ΡΖ : 4X composita est ex rationibus
 
@@ -4985,7 +5361,8 @@ itaque ratio ΡΖ : 4X composita est ex rationibus
 det sequens ἄρα li. 7, sed refertur ad proportionem ῬΑ: A ub ΚΟ: vix ut ex Eutocio quoque adparet.
 
 2) Sequentia uerba καὶ ὡς lin. 10 — ἀπὸ 4X lin. 11 sub-
-ditiua sunt, ut cognoscimus ex Eutocii adnotatione: ὡς δὲ τὸ ἀπὸ KA πρὸς τὸ ἀπὸ A A, οὕτως τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ ZX-ἐδείχϑη γάρ, ὡς ἡ KA πρὸς A4, 7 Β4 πρὸς 4X. sed etiam proxima uerba πάλιν lin. 12 — πρὸς BX lin. 14 et καὶ ἔσται lin. 15 — zoóg ZX lin. 17 delenda sunt. nam ut adpareat, rationem 24: 4X datam esse, Eutocius prius demonstrat BZ:ZX-44:4X, quod non fecisset, si iam apud Archimedem ipsum demonstrationem inuenisset.
+ditiua sunt, ut cognoscimus ex Eutocii adnotatione: ὡς δὲ τὸ ἀπὸ KA πρὸς τὸ ἀπὸ A A, οὕτως τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ ZX-ἐδείχϑη γάρ, ὡς ἡ KA πρὸς A4, 7 Β4 πρὸς 4X. sed etiam proxima uerba πάλιν lin. 12 — πρὸς BX lin. 14 et καὶ ἔσται lin. 15 — zoóg ZX lin. 17 delenda sunt. nam ut adpareat, rationem 24: 4X datam esse, Eutocius prius demonstrat
+BZ:ZX-44:4X, quod non fecisset, si iam apud Archimedem ipsum demonstrationem inuenisset.
 
 3) Genuinam huius loci formam praebet Eutocius: ἐπεὶ δὲ
 λόγος ἐστὶ τῆς 44 πρὸς AX δοϑείς, καὶ τῆς ΡΔ πρὸς 4X, καὶ τῆς P ἄρα πρὸς A4 λόγος ἐστὶ δοϑείς.
@@ -5003,18 +5380,27 @@ Ad, ἐδείχϑη τὸ ἀπὸ B. praeterea p. 214 lin. 1: γεγονέτω.
 
 25
 
-4X, καὶ ἡ ΒΖ πρὸς ZX. πεποιήσϑω δὲ ὡς ἡ PA πρὸς AX, ἡ ΒΖ πρὸς ΖΘ. λόγος δὲ τῆς PA πρὸς AX δοϑείς. λόγος ἄρα καὶ τῆς ΖΒ πρὸς ΖΘ δο- ϑείς. δοθεῖσα δὲ ἡ BZ' ἴση γάρ ἐστι τῇ ἐκ τοῦ κέντρου" δοθεῖσα ἄρα καὶ ἡ ΖΘ. καὶ ὁ τῆς ΒΖ ἄρα λόγος πρὸς ΖΘ συνῆπται ἔκ τε τοῦ, ὃν ἔχει τὸ ἀπὸ Β 4 πρὸς τὸ ἀπὸ 4 X, καὶ ἡ ΒΖ πρὸς ZX. ἀλλ᾽ ὁ ΒΖ πρὸς ΖΘ λόγος συνῆπται ἔκ ve τοῦ τῆς ΒΖ πρὸς ΖΧ καὶ τοῦ τῆς ZX πρὸς ΖΘ [κοινὸς ἀφῃρήσθω ὁ τῆς ΒΖ πρὸς ZX] λοιπὸν ἄρα ἐστὶν ὡς τὸ ἀπὸ BA, τουτέστι δοϑὲν πρὸς τὸ ἀπὸ 4X, οὕτως ἡ XZ πρὸς ΖΘ, τουτέστι πρὸς δοϑέν. καί ἐστιν δοθεῖσα ἡ Ζ4 εὐϑεῖα. εὐθεῖαν ἄρα δοθεῖσαν τὴν 412 τεμεῖν δεῖ κατὰ τὸ Χ καὶ ποιεῖν, ὡς τὴν ΧΖ πρὸς δοϑεῖσαν [τὴν ZO], οὕτως τὸ δοϑὲν [τὸ ἀπὸ B] πρὸς τὸ ἀπὸ Ω͂Χ. τοῦτο οὕτως ἁπλῶς μὲν λεγόμενον ἔχει διορισ- μόν, προστιϑεμένων δὲ τῶν προβλημάτων τῶν ἐνθάδε ὑπαρχόντων [τουτέστι τοῦ τε διπλασίαν εἶναι τὴν 4B τῆς ΒΖ καὶ τοῦ μείζονα τῆς ΖΘ τὴν ΖΒ. ὡς κατὰ τὴν ἀνάλυσιν] οὐκ ἔχει διορισμόν. καὶ ἔσται τὸ πρό- βλημα τοιοῦτον: δύο δοϑεισῶν εὐθειῶν τῶν B, ΒΖ. καὶ διπλασίας οὔσης τῆς Β4 τῆς BZ, καὶ σημείου ἐπὶ τῆς ΒΖ τοῦ O, τεμεῖν τὴν 48 κατὰ τὸ X καὶ ποιεῖν, ὡς τὸ ἀπὸ B. πρὸς τὸ ἀπὸ 4Χ, τὴν XZ πρὸς ΖΘ. ἕκαάτερα δὲ ταῦτα ἐπὶ τέλει ἀναλυϑήσεταί τε καὶ συντεϑήσεται.
+4X, καὶ ἡ ΒΖ πρὸς ZX. πεποιήσϑω δὲ ὡς ἡ PA πρὸς AX, ἡ ΒΖ πρὸς ΖΘ. λόγος δὲ τῆς PA πρὸς
+AX δοϑείς. λόγος ἄρα καὶ τῆς ΖΒ πρὸς ΖΘ δο- ϑείς. δοθεῖσα δὲ ἡ BZ' ἴση γάρ ἐστι τῇ ἐκ τοῦ κέντρου" δοθεῖσα ἄρα καὶ ἡ ΖΘ. καὶ ὁ τῆς ΒΖ ἄρα λόγος πρὸς ΖΘ συνῆπται ἔκ τε τοῦ, ὃν ἔχει τὸ ἀπὸ Β 4 πρὸς τὸ ἀπὸ 4 X, καὶ ἡ ΒΖ πρὸς ZX. ἀλλ᾽ ὁ ΒΖ πρὸς ΖΘ λόγος συνῆπται ἔκ ve τοῦ τῆς ΒΖ πρὸς ΖΧ καὶ τοῦ τῆς ZX πρὸς ΖΘ [κοινὸς ἀφῃρήσθω ὁ τῆς ΒΖ πρὸς ZX] λοιπὸν ἄρα ἐστὶν ὡς τὸ ἀπὸ
+BA, τουτέστι δοϑὲν πρὸς τὸ ἀπὸ 4X, οὕτως ἡ XZ πρὸς ΖΘ, τουτέστι πρὸς δοϑέν. καί ἐστιν δοθεῖσα ἡ Ζ4 εὐϑεῖα. εὐθεῖαν ἄρα δοθεῖσαν τὴν 412 τεμεῖν δεῖ κατὰ τὸ Χ καὶ ποιεῖν, ὡς τὴν ΧΖ πρὸς δοϑεῖσαν
+[τὴν ZO], οὕτως τὸ δοϑὲν [τὸ ἀπὸ B] πρὸς τὸ ἀπὸ Ω͂Χ. τοῦτο οὕτως ἁπλῶς μὲν λεγόμενον ἔχει διορισ- μόν, προστιϑεμένων δὲ τῶν προβλημάτων τῶν ἐνθάδε ὑπαρχόντων [τουτέστι τοῦ τε διπλασίαν εἶναι τὴν 4B τῆς ΒΖ καὶ τοῦ μείζονα τῆς ΖΘ τὴν ΖΒ. ὡς κατὰ τὴν ἀνάλυσιν] οὐκ ἔχει διορισμόν. καὶ ἔσται τὸ πρό- βλημα τοιοῦτον: δύο δοϑεισῶν εὐθειῶν τῶν B, ΒΖ. καὶ διπλασίας οὔσης τῆς Β4 τῆς BZ, καὶ σημείου ἐπὶ τῆς ΒΖ τοῦ O, τεμεῖν τὴν 48 κατὰ τὸ X καὶ ποιεῖν, ὡς τὸ ἀπὸ B. πρὸς τὸ ἀπὸ 4Χ, τὴν XZ πρὸς ΖΘ. ἕκαάτερα δὲ ταῦτα ἐπὶ τέλει ἀναλυϑήσεταί τε καὶ συντεϑήσεται.
 
 συντεϑήσεται δὲ τὸ πρόβλημα οὕτως" ἔστω ὁ Óo-ϑεὶς λόγος ὁ τῆς II πρὸς 2, μείζονος πρὸς ἐλάσσονα.
 
 2. δὲ] δή Torellius. 8. συνῆπται) συνηπτε F; fortasse
 συνῆπται καί. 18. εὐϑείαν ἄρα] scripsi; παρὰ per comp. F,
 
-uulgo; καὶ δή 6] ἄρα Torellius. 19. τῆς] (alt.) scripsi; τὴν F, uulgo. τήν] τῆς F per comp., uulgo; τὴν ΒΖ τῆς ΖΘ
+uulgo; καὶ δή 6] ἄρα Torellius. 19. τῆς] (alt.) scripsi; τὴν
+F, uulgo. τήν] τῆς F per comp., uulgo; τὴν ΒΖ τῆς ΖΘ
 
 DE SPHAERA ET CYLINDRO II. 215
 
-BA?:A4X? et BZ:ZX. . fiat!) autem PA: AX — BZ:Z0. ratio autem P4: 4X data est; itaque etiam ratio ΖΒ: ΖΘ data. sed etiam ΒΖ data est; radio enim aequalis est. quare etiam ΖΘ data. itaque etiam ratio ΒΖ: ΖΘ composita est ex rationibus B zf?: 4 X? et ΒΖ: ΖΧ. sed eadem ratio etiam ex rationibus BZ:ZX et ZX: ZO composita est?) itaque quod relinquitur B Z1?, hoc est spatium datum, ad Z/ X? eam rationem habet, quam XZ ad ZO, hoc est ad datam lhnneam [u. Eutoeius]. et data est linea Z7f. datam igitur lineam Z/Z secare oportet in puncto X, ita ut sit, sicut XZ ad lineam datam, ita datum spatium ad Z1 X?. hoc si ita indefinite proponitur, determinationem habet, sed adiunctis condicionibus, quae hoc loco exstant, determinationem non habet. et erit problema huiusmodi: datis duabus limeis Bzf et ΒΖ, quarum Bz duplo maior est linea ΒΖ, et puncto O in linea ΒΖ hneam ZB in puncto X ita secare, ut fiat Bod: W^ πὰ ΧΩ Ζῶ.
+BA?:A4X? et BZ:ZX. . fiat!) autem
+PA: AX — BZ:Z0.
+ratio autem P4: 4X data est; itaque etiam ratio ΖΒ: ΖΘ data. sed etiam ΒΖ data est; radio enim aequalis est. quare etiam ΖΘ data. itaque etiam ratio ΒΖ: ΖΘ composita est ex rationibus B zf?: 4 X? et ΒΖ: ΖΧ. sed eadem ratio etiam ex rationibus
+BZ:ZX et ZX: ZO composita est?) itaque quod relinquitur B Z1?, hoc est spatium datum, ad Z/ X? eam rationem habet, quam XZ ad ZO, hoc est ad datam lhnneam [u. Eutoeius]. et data est linea Z7f. datam igitur lineam Z/Z secare oportet in puncto X, ita ut sit, sicut XZ ad lineam datam, ita datum spatium ad Z1 X?. hoc si ita indefinite proponitur, determinationem habet, sed adiunctis condicionibus, quae hoc loco exstant, determinationem non habet. et erit problema huiusmodi: datis duabus limeis Bzf et ΒΖ, quarum
+Bz duplo maior est linea ΒΖ, et puncto O in linea ΒΖ hneam ZB in puncto X ita secare, ut fiat
+Bod: W^ πὰ ΧΩ Ζῶ.
 
 quorum utrumque in fine et resoluetur et componetur.?)
 
@@ -5026,7 +5412,8 @@ componetur autem problema hoe modo: data ratio sit lineae 7/ ad Z2, maioris ad m
 — πρὸς ZX lin. 10 subditiua esse.
 
 3) Quod hie pollicetur supplementum, iam Dioclis et Dio-
-nysodori temporibus interciderat, sed Eutocius putat, se ipsam Archimedis resolutionem repperisse, neque iniuria (Quaest. Arch. p. 91). aliam totius problematis resolutionem dedit Hugenius: opera mechanica cet. (Lugd. Batau. 1751. 4) II p. 388—991.
+nysodori temporibus interciderat, sed Eutocius putat, se ipsam
+Archimedis resolutionem repperisse, neque iniuria (Quaest. Arch. p. 91). aliam totius problematis resolutionem dedit Hugenius: opera mechanica cet. (Lugd. Batau. 1751. 4) II p. 388—991.
 
 Torellius. 23. 48] AB F. 27. δέ] scripsi; δὴ F, uulgo.
 28. μείζονος} scripsi; ust£ov F, uulgo.
@@ -5043,21 +5430,27 @@ Torellius. 23. 48] AB F. 27. δέ] scripsi; δὴ F, uulgo.
 
 25
 
-τοῦ κέντρου. καὶ ἔστω τομὴ ὁ ABI'4 κύκλος, καὶ διάμετρος ἔστω ἡ B4, κέντρον δὲ τὸ K. καὶ τῇ KB ἴση κείσϑω ἡ ΒΖ, καὶ τετμήσϑω ἡ ΒΖ κατὰ τὸ O, ὥστε εἶναι ὡς τὴν ΘΖ πρὸς ΘΒ, τὴν II πρὸς X. καὶ ἔτι τετμήσϑω ἡ Β4 κατὰ τὸ X, ὥστε εἶναι ὡς τὴν ΧΖ πρὸς OZ, τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ 4X, καὶ διὰ τοῦ X ἐπίπεδον ἐκβεβλήσθω ὀρϑὸν πρὸς τὴν B. λέγω, ὅτι τὸ ἐπίπεδον τοῦτο τεμεῖ τὴν σφαῖραν, ὥστε εἶναι, ὡς τὸ usifov τμῆμα πρὸς τὸ ἔλασσον, τὴν Π πρὸς Σ. πεποιήσϑω γὰρ ὡς μὲν συναμφότερος ἡ KBX πρὸς BX, οὕτως ἡ 4Χ πρὸς 4Χ, ὡς δὲ συναμφό- τερος ἡ ΚΩ͂Χ πρὸς ΧΩ͂, ἡ PX πρὸς XB, καὶ ἐπ- εξεύχϑωσαν αἵ 4.4, AI, AP, PI. ἔσται δὴ διὰ τὴν κατασκευὴν, ὡς ἐδείξαμεν ἐν τῇ ἀναλύσει, ἴσον τὸ ὑπὸ PAZ τῷ ἀπὸ AK: καὶ ὡς ἡ ΚΑ πρὸς A44, ἡ Β4 πρὸς 4X. ὥστε καὶ ὡς τὸ ἀπὸ K 4 πρὸς "τὸ ἀπὸ 44, τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ 4X. καὶ ἐπεὶ τὸ ὑπὸ τῶν PAZ τῷ ἀπὸ AK ἐστιν ἴσον [ἔστιν, ὡς ἡ PA πρὸς 44, τὸ ἀπὸ AK πρὸς τὸ ἀπὸ 421], ἔσται ἄρα καὶ ὡς ἡ PA πρὸς 42, τὸ ἀπὸ B πρὸς τὸ ἀπὸ AX, τουτέστιν ἡ ΧΖ πρὸς ΖΘ. καὶ ἐπεί ἐστιν, ὡς συναμ- φότερος ἡ K BX πρὸς B X, οὕτως ἡ 4X πρὸς X A, ἴση δέ ἐστιν ἡ K B τῇ ΒΖ, ἔσται ἄρα καὶ ὡς ἡ ZX πρὸς XB, οὕτως 7 4X πρὸς X4. ἀναστρέψαντι, ὡς ἡ ΧΖ πρὸς ZB, οὕτως ἡ XA πρὸς 44. ὥστε καὶ ὡς ἡ 44 πρὸς
+τοῦ κέντρου. καὶ ἔστω τομὴ ὁ ABI'4 κύκλος, καὶ διάμετρος ἔστω ἡ B4, κέντρον δὲ τὸ K. καὶ τῇ KB ἴση κείσϑω ἡ ΒΖ, καὶ τετμήσϑω ἡ ΒΖ κατὰ τὸ O, ὥστε εἶναι ὡς τὴν ΘΖ πρὸς ΘΒ, τὴν II πρὸς X. καὶ ἔτι τετμήσϑω ἡ Β4 κατὰ τὸ X, ὥστε εἶναι ὡς τὴν ΧΖ πρὸς OZ, τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ 4X, καὶ διὰ τοῦ X ἐπίπεδον ἐκβεβλήσθω ὀρϑὸν πρὸς τὴν B. λέγω, ὅτι τὸ ἐπίπεδον τοῦτο τεμεῖ τὴν σφαῖραν, ὥστε εἶναι, ὡς τὸ usifov τμῆμα πρὸς τὸ ἔλασσον, τὴν Π πρὸς Σ. πεποιήσϑω γὰρ ὡς μὲν συναμφότερος ἡ KBX πρὸς BX, οὕτως ἡ 4Χ πρὸς 4Χ, ὡς δὲ συναμφό- τερος ἡ ΚΩ͂Χ πρὸς ΧΩ͂, ἡ PX πρὸς XB, καὶ ἐπ- εξεύχϑωσαν αἵ 4.4, AI, AP, PI. ἔσται δὴ διὰ τὴν κατασκευὴν, ὡς ἐδείξαμεν ἐν τῇ ἀναλύσει, ἴσον τὸ ὑπὸ PAZ τῷ ἀπὸ AK: καὶ ὡς ἡ ΚΑ πρὸς A44, ἡ Β4 πρὸς 4X. ὥστε καὶ ὡς τὸ ἀπὸ K 4 πρὸς "τὸ ἀπὸ 44, τὸ ἀπὸ Β4 πρὸς τὸ ἀπὸ 4X. καὶ ἐπεὶ τὸ ὑπὸ τῶν PAZ τῷ ἀπὸ AK ἐστιν ἴσον [ἔστιν, ὡς ἡ
+PA πρὸς 44, τὸ ἀπὸ AK πρὸς τὸ ἀπὸ 421], ἔσται ἄρα καὶ ὡς ἡ PA πρὸς 42, τὸ ἀπὸ B πρὸς τὸ ἀπὸ AX, τουτέστιν ἡ ΧΖ πρὸς ΖΘ. καὶ ἐπεί ἐστιν, ὡς συναμ- φότερος ἡ K BX πρὸς B X, οὕτως ἡ 4X πρὸς X A, ἴση δέ ἐστιν ἡ K B τῇ ΒΖ, ἔσται ἄρα καὶ ὡς ἡ ZX πρὸς XB, οὕτως 7 4X πρὸς X4. ἀναστρέψαντι, ὡς ἡ ΧΖ πρὸς
+ZB, οὕτως ἡ XA πρὸς 44. ὥστε καὶ ὡς ἡ 44 πρὸς
 
 8. τὴν] scripsi; zo F, uulgo. 11. KB, B X Torellius, ut
-lin. 23. 13. ΚΩ͂, 4X idem. 15. τό] vo F. 16. P.A, Az 'Torellius, ut lin. 19. 17. Post ΚΑ repetit F: προς A44 ῃ B προς 4X ὠὡστὲ και.ως vo «zo K.A zog Az ἡ ΒΖ προς 4X oc6vs και ὡς vo «zo Κα; similia BC*. — 22. oc] σ supra scriptum manu 1 F. 25. AX] 4Χ F; corr. Torellius.
+lin. 23. 13. ΚΩ͂, 4X idem. 15. τό] vo F. 16. P.A,
+Az 'Torellius, ut lin. 19. 17. Post ΚΑ repetit F: προς A44 ῃ B προς 4X ὠὡστὲ και.ως vo «zo K.A zog Az ἡ ΒΖ προς 4X oc6vs και ὡς vo «zo Κα; similia BC*. — 22. oc] σ supra scriptum manu 1 F. 25. AX] 4Χ F; corr. Torellius.
 
 DE SPHAERA ET CYLINDRO II. 2i
 
-data sit, et secetur plano per centrum posito, et sectio sit eireulus 4BI'ZI, cuius diametrus sit Bf, eentrum autem K. et ponatur ΒΖ lineae KB aequalis, et secetur ΒΖ in puncto O ita, ut sit ΘΖ: ΘΒ — II : 2-. porro secetur linea BZ/ in puncto X ita, ut sit X QU. — BotsxsalX?, et per X ducatur planum ad B. perpendiculare. dico, hoe planum sphaeram ita secaturum esse, ut maius segmentum ad minus eam rationem habeat, quam IJ: 2. fiat) enim K B - BX: BX— AX: 4X et KA--4X:X24-—PX:XB, el dueantur lineae 4.4, ΑΓ, AP, PI. erit igitur
+data sit, et secetur plano per centrum posito, et sectio sit eireulus 4BI'ZI, cuius diametrus sit Bf, eentrum autem K. et ponatur ΒΖ lineae KB aequalis, et secetur ΒΖ in puncto O ita, ut sit ΘΖ: ΘΒ — II : 2-. porro secetur linea BZ/ in puncto X ita, ut sit
+X QU. — BotsxsalX?, et per X ducatur planum ad B. perpendiculare. dico, hoe planum sphaeram ita secaturum esse, ut maius segmentum ad minus eam rationem habeat, quam IJ: 2. fiat) enim K B - BX: BX— AX: 4X et
+KA--4X:X24-—PX:XB, el dueantur lineae 4.4, ΑΓ, AP, PI. erit igitur
 
 propter constructionem, ut in analysi demonstrauimus
 
 . [p. 212, 6), P4 »« 44 — AK?, et
 
 KA:44-—B4:24X [p. 212, 9—10].
-quare etiam Καὶ 4? : 4.21 — B4? : 4X*?; et quoniam PA» A4A-— AK?
+quare etiam Καὶ 4? : 4.21 — B4? : 4X*?; et quoniam
+PA» A4A-— AK?
 
 erit igitur etiam [P4 »« 42 : 421?, hoc est]
 
@@ -5075,7 +5468,8 @@ Er Archimedes pro πεποιήσϑω scripserat γεγονέτω lin. 11 et hoc 
 
 218 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑῚ KTAINAPOT Β΄.
 
-AX, οὕτως ἣ ΒΖ πρὸς ZX. καὶ ἐπεί ἐστιν, ὡς ἡ PA πρὸς 44, οὕτως ἡ ΧΖ πρὸς ΖΘ, ὡς δὲ ἡ A44 πρὸς AX, οὕτως ἡ ΒΖ πρὸς ZX, καὶ δι’ ἴσου ἐν τῇ τε- ταραγμένῃ ἀναλογίᾳ, ὡς ἡ PA πρὸς AX, οὕτως ἡ ΒΖ πρὸς ΖΘ. χαὶ ὡς ἄρα ἡ AX πρὸς ΧΡ, οὕτως ἡ ΖΘ πρὸς ΘΒ. ὡς δὲ ἡ ZO πρὸς ΘΒ, οὕτως ἡ II πρὸς Σ. καὶ ὡς ἄρα 7 4X πρὸς ΧΡ, τουτέστιν ὃ 4Γ A κῶνος πρὸς τὸν Α͂ΡΓ κῶνον, τουτέστι τὸ 442Γ τμῆμα τῆς σφαίρας πρὸς τὸ ΑΒΓ τμῆμα τῆς σφαίρας, οὕτως ἡ
+AX, οὕτως ἣ ΒΖ πρὸς ZX. καὶ ἐπεί ἐστιν, ὡς ἡ PA πρὸς 44, οὕτως ἡ ΧΖ πρὸς ΖΘ, ὡς δὲ ἡ A44 πρὸς
+AX, οὕτως ἡ ΒΖ πρὸς ZX, καὶ δι’ ἴσου ἐν τῇ τε- ταραγμένῃ ἀναλογίᾳ, ὡς ἡ PA πρὸς AX, οὕτως ἡ ΒΖ πρὸς ΖΘ. χαὶ ὡς ἄρα ἡ AX πρὸς ΧΡ, οὕτως ἡ ΖΘ πρὸς ΘΒ. ὡς δὲ ἡ ZO πρὸς ΘΒ, οὕτως ἡ II πρὸς Σ. καὶ ὡς ἄρα 7 4X πρὸς ΧΡ, τουτέστιν ὃ 4Γ A κῶνος πρὸς τὸν Α͂ΡΓ κῶνον, τουτέστι τὸ 442Γ τμῆμα τῆς σφαίρας πρὸς τὸ ΑΒΓ τμῆμα τῆς σφαίρας, οὕτως ἡ
 Π πρὸς Σ. |
 
 ,
@@ -5084,9 +5478,11 @@ AX, οὕτως ἣ ΒΖ πρὸς ZX. καὶ ἐπεί ἐστιν, ὡς ἡ 
 
 Τῷ δοϑέντι τμήματι σφαίρας ὅμοιον x«l ἄλλῳ τῷ δοϑέντι ἴσον τὸ αὐτὸ συστήσασϑαι.
 
-ἔστω τὰ δύο δοϑέντα τμήματα σφαίρας τὰ ABI, EZH. καὶ ἔστω τοῦ μὲν 41ΒΓ τμήματος βάσις ὃ περὶ διάμετρον τὴν AB κύκλος; κορυφὴ δὲ τὸ Γ σημεῖον, τοῦ δὲ EZH βάσις ὁ περὶ διάμετρον τὴν ΕΖ, κορυφὴ ὃὲ τὸ Η σημεῖον. δεῖ δὴ εὑρεῖν τμῆμα σφαίρας, ὃ ἔσται τῷ μὲν ABI' τμήματι ἴσον, τῷ δὲ ΕΖΗ ὅμοιον.
+ἔστω τὰ δύο δοϑέντα τμήματα σφαίρας τὰ ABI,
+EZH. καὶ ἔστω τοῦ μὲν 41ΒΓ τμήματος βάσις ὃ περὶ διάμετρον τὴν AB κύκλος; κορυφὴ δὲ τὸ Γ σημεῖον, τοῦ δὲ EZH βάσις ὁ περὶ διάμετρον τὴν ΕΖ, κορυφὴ ὃὲ τὸ Η σημεῖον. δεῖ δὴ εὑρεῖν τμῆμα σφαίρας, ὃ ἔσται τῷ μὲν ABI' τμήματι ἴσον, τῷ δὲ ΕΖΗ ὅμοιον.
 
-εὑρήσϑω, καὶ ἔστω τὸ OK 4, καὶ ἔστω αὐτοῦ βά- σις μὲν ὁ περὶ διάμετρον τὴν ΘΚ κύκλος, κορυφὴ δὲ τὸ 4 σημεῖον. ἔστωσαν δὴ καὶ κύκλοι ἐν ταῖς σφαί- θαι οὗ ANBI, ΘΞ Κα A, EOZH, διάμετροι δὲ αὐτῶν πρὸς ὀρϑὰς ταῖς βάσεσιν τῶν τμημάτων gb ΓΝ, AK, HO. καὶ ἔστω κέντρα và II, P, Σ. καὶ πεποιήσϑω,
+εὑρήσϑω, καὶ ἔστω τὸ OK 4, καὶ ἔστω αὐτοῦ βά- σις μὲν ὁ περὶ διάμετρον τὴν ΘΚ κύκλος, κορυφὴ δὲ τὸ 4 σημεῖον. ἔστωσαν δὴ καὶ κύκλοι ἐν ταῖς σφαί- θαι οὗ ANBI, ΘΞ Κα A, EOZH, διάμετροι δὲ αὐτῶν πρὸς ὀρϑὰς ταῖς βάσεσιν τῶν τμημάτων gb ΓΝ, AK,
+HO. καὶ ἔστω κέντρα và II, P, Σ. καὶ πεποιήσϑω,
 
 8. κῶνον] κωνον προς (comp. F. 442Γ] 44Γ Ἐς corr. To-
 rellus. 11. ς΄ Torelhus. 12. ἄλλῳ] αλλο F; corr. ΑΒ. 26.
@@ -5094,17 +5490,21 @@ HO] ΗΘ F; corr. Torellius.
 
 DE SPHAERA ET CYLINDRO II. 219
 
-quare etiam 421: 4X — BZ:ZX [Eucl. V, 1 zóg.]. et quoniam est PA:44 — XZ:Z0, ek 42:4X — ΒΖ: ΖΧ,
+quare etiam 421: 4X — BZ:ZX [Eucl. V, 1 zóg.]. et quoniam est
+PA:44 — XZ:Z0, ek 42:4X — ΒΖ: ΖΧ,
 
-erit ex aequali in perturbata ratione [Eucl. V, 21; Eutocius] PA4: 4X — BZ:Z0, et AX: XP— Z0:0 B.!) sed ΖΘ: 6B — II: Z [ex hypothesi]. quare etiam AX: XP, hoc est conus A41I'4 ad conum ΑΓ ΡΓ [p. 211 not. 5], hoc est segmentum sphaerae Α 4 Γ΄ ad segmentum sphaerae ABI' [prop. 2] — II: 2.
+erit ex aequali in perturbata ratione [Eucl. V, 21; Eutocius] PA4: 4X — BZ:Z0, et AX: XP— Z0:0 B.!) sed ΖΘ: 6B — II: Z [ex hypothesi]. quare etiam
+AX: XP, hoc est conus A41I'4 ad conum ΑΓ ΡΓ [p. 211 not. 5], hoc est segmentum sphaerae Α 4 Γ΄ ad segmentum sphaerae ABI' [prop. 2] — II: 2.
 
 X
 
 Segmentum sphaerae construere dato segmento sphaerae simile et alii dato idem aequale.?)
 
-duo segmenta sphaerae data sint 4BI, ΕΖΗ. et segmenti A4BI' basis sit circulus circum diametrum AB descriptus, uertex autem I' punctum, segmenti autem ΕΖΗ basis circulus circum diametrum EZ descriptus, uertex autem punetum H. oportet igitur segmentum sphaerae reperiri segmento ABI' aequale et idem segmento EZH simile.
+duo segmenta sphaerae data sint 4BI, ΕΖΗ. et segmenti A4BI' basis sit circulus circum diametrum
+AB descriptus, uertex autem I' punctum, segmenti autem ΕΖΗ basis circulus circum diametrum EZ descriptus, uertex autem punetum H. oportet igitur segmentum sphaerae reperiri segmento ABI' aequale et idem segmento EZH simile.
 
-reperiatur, et sit € K 4, et basis eius sit*circulus cireum diametrum € K descriptus, uertex autem punctum 4. praeterea sint circuli [maximi]?) sphaerarum ANBI, ΘΞΚ 4, EOZH, et diametri eorum ad bases segmentorum perpendiculares ΓΝ, 4,5, ΗΟ, et centra
+reperiatur, et sit € K 4, et basis eius sit*circulus cireum diametrum € K descriptus, uertex autem punctum 4. praeterea sint circuli [maximi]?) sphaerarum
+ANBI, ΘΞΚ 4, EOZH, et diametri eorum ad bases segmentorum perpendiculares ΓΝ, 4,5, ΗΟ, et centra
 
 1) Nam conuertlendo P4: XP — BZ: BO, et uicissim
 PA:BZ-—XP:B0- 4X:70j unde uicissim
@@ -5118,7 +5518,8 @@ AX: XP —Z0:B0. |
 
 Ζ
 
-5 Ζ πρὸς T, οὕτως ὁ ΨΥ πρὸς T4, ὡς δὲ συναμφό- τερος ἡ ΣΟ. ΟΦ πρὸς O4, οὕτως ἡ 9 Φ πρὸς OH. καὶ νοείσϑωσαν κῶνοι. ὧν βάσεις μέν εἰσιν οἱ περὶ διαμέτρους τὰς 48, ΘΚ, ΕΖ κύκλοι, κορυφαὶ δὲ τὰ X, "WW, OQ, σημεῖα. ἔσται. δὴ ἴσος ὁ μὲν ABX κῶνος τῷ 48ΒΓ τμήματι τῆς σφαίρας, ὁ δὲ ΨΘΚ' τῷ OK A, ὁ ὃὲ ΕΩΖ τῷ ΕΗΖ. τοῦτο γὰρ δέδεικται. καὶ ἐπεὶ 10 ἔσον ἐστὶ τὸ ABI' τμῆμα τῆς σφαίρας τῷ O0 K τμή-
+5 Ζ πρὸς T, οὕτως ὁ ΨΥ πρὸς T4, ὡς δὲ συναμφό- τερος ἡ ΣΟ. ΟΦ πρὸς O4, οὕτως ἡ 9 Φ πρὸς OH. καὶ νοείσϑωσαν κῶνοι. ὧν βάσεις μέν εἰσιν οἱ περὶ διαμέτρους τὰς 48, ΘΚ, ΕΖ κύκλοι, κορυφαὶ δὲ τὰ
+X, "WW, OQ, σημεῖα. ἔσται. δὴ ἴσος ὁ μὲν ABX κῶνος τῷ 48ΒΓ τμήματι τῆς σφαίρας, ὁ δὲ ΨΘΚ' τῷ OK A, ὁ ὃὲ ΕΩΖ τῷ ΕΗΖ. τοῦτο γὰρ δέδεικται. καὶ ἐπεὶ 10 ἔσον ἐστὶ τὸ ABI' τμῆμα τῆς σφαίρας τῷ O0 K τμή-
 
 ματι. ἴσος ἄρα καὶ ὁ AXB κῶνος τῷ ΨΘΚ κώνῳ
 
@@ -5126,7 +5527,8 @@ AX: XP —Z0:B0. |
 
 e
 
-ὕψεσιν] ἔστιν ἄρα, ὡς ὁ κύκλος ὁ περὶ διάμετρον τὴν AB πρὸς τὸν κύκλον τὸν περὶ διάμετρον τὴν OK,
+ὕψεσιν] ἔστιν ἄρα, ὡς ὁ κύκλος ὁ περὶ διάμετρον τὴν
+AB πρὸς τὸν κύκλον τὸν περὶ διάμετρον τὴν OK,
 
 3. TA] T in rasura F. 4. 90] ΟΦ F; corr. manus 2.
 
@@ -5142,7 +5544,8 @@ et
 
 ZO--006:00— 900:20H.
 
-el fingantur coni, quorum bases sint circuli cireum AB, 0 K, EZ descripti, uertices autem puncta X, 3, £2, erit igitur conus 4 B X segmento sphaerae A4 BI' aequalis, conus 9/O K segmento O K 4, conus Ef2Z segmento EHZ. hoe enim demonstratum est [prop. 2]. et quoniam segmentum sphaerae A4 BI'segmento ΘΚ A4 aequale est, etiam conus A4XB cono *"UOK aequalis est. itaque circulus eircum diametrum 4B descriptus ad cireulum cireum diametrum 0 K descriptum eam
+el fingantur coni, quorum bases sint circuli cireum
+AB, 0 K, EZ descripti, uertices autem puncta X, 3, £2, erit igitur conus 4 B X segmento sphaerae A4 BI' aequalis, conus 9/O K segmento O K 4, conus Ef2Z segmento EHZ. hoe enim demonstratum est [prop. 2]. et quoniam segmentum sphaerae A4 BI'segmento ΘΚ A4 aequale est, etiam conus A4XB cono *"UOK aequalis est. itaque circulus eircum diametrum 4B descriptus ad cireulum cireum diametrum 0 K descriptum eam
 
 sed omissionem iransscriptori imputare malim, quam cum Nizzio μέγιστοι addere; Quaest. Arch. p. 76.
 
@@ -5161,22 +5564,28 @@ sed omissionem iransscriptori imputare malim, quam cum Nizzio μέγιστοι a
 
 222 ΠΈΡΙ Z$PAIPAZ ΚΑῚ KYTAINAPOT Β΄.
 
-οὕτως ἡ ΨΥ πρὸς XT. ὡς δὲ ὁ κύκλος πρὸς τὸν κύχλον, τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ. ὡς ἄρα τὸ ἀπὸ AB πρὸς τὸ ἀπὸ OK, οὕτως ἡ ΨΥ πρὸς XT. καὶ ἐπεὶ ὅμοιόν ἐστι τὸ EZH τμῆμα τῷ OKA τμή- ματι. ὅμοιος ἄρα ἐστὶ καὶ ὁ ΕΖ κῶνος τῷ ΨΘΚ κώνῳ [τοῦτο γὰρ δειχϑήσεται). ἔστιν ἄρα, ὡς ἡ (36D πρὸς τὴν ΕΖ, οὕτως ἡ ΨΥ πρὸς ΘΚ. λόγος δὲ τῆς OQ, πρὸς τὴν ΕΖ δοϑείς. λόγος ἄρα καὶ τῆς ΨΥ πρὸς την ΘΚ δοϑείς. ὃ αὐτὸς ἔστω ὁ τῆς XT πρὸς Z. καί ἐστι δοϑεῖσα ἡ XT* δοϑεῖσα ἄρα καὶ ἡ Z1. καὶ ἐπεί ἐστιν, ὡς ἡ "UT πρὸς XT, τουτέστι τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὕτως ἡ ΘΚ πρὸς 4, κείσϑω τῷ ἀπὸ ΘΚ ἴσον τὸ ὑπὸ AB, c. ἔσται ἄρα καί, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὕτως ἡ AB πρὸς τὴν c. ἐδείχϑη δὲ καί, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὔ- vog ἡ ΘΚ πρὸς Ζ. καὶ ἐναλλὰξ ὡς ἡ AB πρὸς ΘΚ, οὕτως 1 S πρὸς 4. ὡς δὲ ἡ AB πρὸς ΘΚ, οὕτως ἡ ΘΚ πρὸς ς [διὰ τὸ ἴσον εἶναι τὸ ἀπὸ ΘΚ τῷ ὑπὸ τῶν AB, s] ὡς ἄρα ἡ AB πρὸς ΘΚ, οὕτως ἡ ΘΚ πρὸς c, καὶ ἡ S πρὸς 4. δύο ἄρα δοϑεισῶν τῶν 48, 2 δύο μέσαι κατὰ τὸ συνεχὲς ἀνάλογόν εἰσιν αἱ 0 K, c.
+οὕτως ἡ ΨΥ πρὸς XT. ὡς δὲ ὁ κύκλος πρὸς τὸν κύχλον, τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ. ὡς ἄρα τὸ ἀπὸ AB πρὸς τὸ ἀπὸ OK, οὕτως ἡ ΨΥ πρὸς XT. καὶ ἐπεὶ ὅμοιόν ἐστι τὸ EZH τμῆμα τῷ OKA τμή- ματι. ὅμοιος ἄρα ἐστὶ καὶ ὁ ΕΖ κῶνος τῷ ΨΘΚ κώνῳ [τοῦτο γὰρ δειχϑήσεται). ἔστιν ἄρα, ὡς ἡ (36D πρὸς τὴν ΕΖ, οὕτως ἡ ΨΥ πρὸς ΘΚ. λόγος δὲ τῆς
+OQ, πρὸς τὴν ΕΖ δοϑείς. λόγος ἄρα καὶ τῆς ΨΥ πρὸς την ΘΚ δοϑείς. ὃ αὐτὸς ἔστω ὁ τῆς XT πρὸς Z. καί ἐστι δοϑεῖσα ἡ XT* δοϑεῖσα ἄρα καὶ ἡ Z1. καὶ ἐπεί ἐστιν, ὡς ἡ "UT πρὸς XT, τουτέστι τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὕτως ἡ ΘΚ πρὸς 4, κείσϑω τῷ ἀπὸ ΘΚ ἴσον τὸ ὑπὸ AB, c. ἔσται ἄρα καί, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὕτως ἡ AB πρὸς τὴν c. ἐδείχϑη δὲ καί, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, οὔ- vog ἡ ΘΚ πρὸς Ζ. καὶ ἐναλλὰξ ὡς ἡ AB πρὸς ΘΚ, οὕτως 1 S πρὸς 4. ὡς δὲ ἡ AB πρὸς ΘΚ, οὕτως ἡ ΘΚ πρὸς ς [διὰ τὸ ἴσον εἶναι τὸ ἀπὸ ΘΚ τῷ ὑπὸ τῶν AB, s] ὡς ἄρα ἡ AB πρὸς ΘΚ, οὕτως ἡ ΘΚ πρὸς c, καὶ ἡ S πρὸς 4. δύο ἄρα δοϑεισῶν τῶν 48, 2 δύο μέσαι κατὰ τὸ συνεχὲς ἀνάλογόν εἰσιν αἱ 0 K, c.
 
 συντεϑήσεται δὲ τὸ πρόβλημα οὕτως" ἔστω, ᾧ μὲν δεῖ ἴσον τμῆμα συστήσασϑαι, τὸ ABI, ᾧ δὲ ὅμοιον, τὸ ΕΖΗ͂. καὶ ἔστωσαν μέγιστοι κύκλοι τῶν σφαιρῶν of ABI'N, EHZO, διάμετροι δὲ αὐτῶν αἵ ΓΝ, HO, καὶ κέντρα τὰ II, 2X. καὶ πεποιήσϑω, ὡς μὲν συν- αἀμφότερος ἡ ΠΝ, NT πρὸς NT, οὕτως ἡ XT πρὸς
 
 2. τὸ ἀπό] οὕτως τὸ ἀπό lorelius. 4. τῷ] τα F. δὅ.
 ὅμοιος} ομοιως F; corr. ABC. 9. OK] OK ὦ F; corr. ed.
-Basil. 13. ἔσται] per comp. F. 19. AB] 4B F. 22. δέ] scripsi; δὴ F, uulgo. 25. EHZO] scripsi; ΕΗ Ζῶ Ἐς HEOZ uulgo. HO] HO F; corr. BCD.
+Basil. 13. ἔσται] per comp. F. 19. AB] 4B F. 22.
+δέ] scripsi; δὴ F, uulgo. 25. EHZO] scripsi; ΕΗ Ζῶ Ἐς
+HEOZ uulgo. HO] HO F; corr. BCD.
 
 DE SPHAERA ET CYLINDRO II. 228
 
 rationem habet, quam ΨΥ: XT [I lemm. 4 yp. 82]. sed ut circulus ad circulum, ita 4B?: 9 K? [Eucl.
-XII, 2]. itaque 4B?: OK? — «FT :XT. et quoniam segmentum EZH segmento 0 K.4 simile est, etiam conus EZ£2 cono WO K similis erit [u. Eutocius]. itaque  Φ: EZ — ΨΥ : ΘΚ [u. Eutocius; cfr. I lemm. 5 p.82]. sed ratio $2 : EZ data est [u. Eutocius]. itaque eliam ratio 7D: ΘΚ data est. eadem sit ratio XT:.4. et data est linea XT [u. Eutocius] quare eliam Z7 linea data est. et quoniam est ΨΥ. : XT, hoc es6 4B? : OK? — ΘΚ: 4), ponatur
+XII, 2]. itaque 4B?: OK? — «FT :XT. et quoniam segmentum EZH segmento 0 K.4 simile est, etiam conus EZ£2 cono WO K similis erit [u. Eutocius]. itaque  Φ: EZ — ΨΥ : ΘΚ [u. Eutocius; cfr. I lemm. 5 p.82]. sed ratio $2 : EZ data est [u. Eutocius]. itaque eliam ratio 7D: ΘΚ data est. eadem sit ratio
+XT:.4. et data est linea XT [u. Eutocius] quare eliam Z7 linea data est. et quoniam est ΨΥ. : XT, hoc es6 4B? : OK? — ΘΚ: 4), ponatur
 
 4 Boc 8 x 0K-.
 
-erit igitur eliam 4B?: Κ᾿ — A4B:67) sed demonstratum est 4B?: OK? — OK: Z. vicissim. igitur [Eucl V, 16] 4B:0K —6:z [u. Eutocius].) sed AB:OK -—0K:sc [Eucl. VI, 17]. itaque
+erit igitur eliam 4B?: Κ᾿ — A4B:67) sed demonstratum est 4B?: OK? — OK: Z. vicissim. igitur
+[Eucl V, 16] 4B:0K —6:z [u. Eutocius].) sed
+AB:OK -—0K:sc [Eucl. VI, 17]. itaque
 
 AB:0K —0K:c6-—53s:.
 itaque inter datas lineas 4B, z/ duae mediae proportionales in proportione continua sunt O0 K, 5. [quare eae quoque datae sunt; prop. 1 p. 192, 23].
@@ -5207,9 +5616,14 @@ omisisse.
 
 224 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Β΄.
 
-TI, ὡς δὲ συναμφότερος ἡ Σ ΟΦ πρὸς ΟΦ, ἡ ῷ πρὸς OH. ἴσος ἄρα ἐστὶν ὁ μὲν XAB κῶνος τῷ ΑΒΓ τμήματι τῆς σφαίρας, ὁ δὲ ΖΩΕ τῷ ΕΗΖ. πεποιήσϑω, ὡς ἡ $2 πρὸς EZ, οὕτως ἡ XT πρὸς Z. καὶ δύο δοθεισῶν εὐθειῶν τῶν AB, 4 δύο μέσαι ἀνάλογον εἰλήφϑωσαν, αἱ ΘΚ, c, ὥστε εἶναι ὡς τὴν AB πρὸς ΘΚ, οὕτως τὴν ΚΘ πρὸς €, καὶ τὴν € πρὸς
+TI, ὡς δὲ συναμφότερος ἡ Σ ΟΦ πρὸς ΟΦ, ἡ ῷ πρὸς OH. ἴσος ἄρα ἐστὶν ὁ μὲν XAB κῶνος τῷ ΑΒΓ τμήματι τῆς σφαίρας, ὁ δὲ ΖΩΕ τῷ ΕΗΖ. πεποιήσϑω, ὡς ἡ $2 πρὸς EZ, οὕτως ἡ XT πρὸς Z. καὶ δύο δοθεισῶν εὐθειῶν τῶν AB, 4 δύο μέσαι ἀνάλογον εἰλήφϑωσαν, αἱ ΘΚ, c, ὥστε εἶναι ὡς τὴν
+AB πρὸς ΘΚ, οὕτως τὴν ΚΘ πρὸς €, καὶ τὴν € πρὸς
 2. καὶ ἐπὶ τῆς ΘΚ κύκλου τμῆμα ἐφεστάσϑω τὸ ΘΚ 4
-ὅμοιον τῷ ΕΖΗ͂ κύκλου τμήματι, καὶ ἀναπεπληρώσϑω ὁ κύκλος. καὶ ἔστω αὐτοῦ διάμετρος ἡ AE. καὶ vo-εἰσϑω σφαῖρα, ἧς μέγιστος κύκλος ἐστὶν ὁ AOFEK, κέντρον δὲ τὸ P. καὶ διὰ τῆς ΘΚ ἐπίπεδον ὀρϑὸν ἐκβεβλήσϑω πρὸς τὴν 413. ἔσται δὴ τὸ τμῆμα τῆς σφαίρας τὸ ἐπὶ τὰ αὐτὰ τῷ 4 ὅμοιον τῷ ΕΖΗ τμή- ματι τῆς σφαίρας. ἐπειδὴ καὶ τῶν κύκλων τὰ τμήματα ἦν ὅμοια. λέγω δέ, ὅτι καὶ ἴσον ἐστὶ và ABI τμή- ματι τῆς σφαίρας. πεποιήσϑω, ὡς συναμφότερος ἡ PA, ETT πρὸς ET, οὕτως ἡ "P πρὸς T A. ἴσος ἄρα ὁ ΨΘΚ κῶνος τῷ ΘΚΑ τμήματι τῆς σφαίρας. καὶ ἐπειδὴ ὅμοιός ἐστιν ὁ ΨΘΚ κῶνος τῷ Ζ22Ε κώνῳ, ἔστιν ἄρα. ὡς ἡ ΘΦ πρὸς EZ, τουτέστιν ἡ XT πρὸς Z4, οὕτως ἡ ΨΥ πρὸς OK. xvi ἐναλλὰξ καὶ ἀνάπα- Aw. ὡς ἄρα ἡ ΨΥ πρὸς XT, ἡ ΘΚ πρὸς z. καὶ ἐπειδὴ ἀνάλογόν εἰσιν αἱ 4B, KO, s, A, ἔστιν, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, ἡ OK πρὸς Zl. ὡς δὲ ἡ ΘΚ πρὸς 4. ἡ ΨΥ πρὸς ΧΤ. καὶ ὡς ἄρα τὸ ἀπὸ AB πρὸς τὸ ἀπὸ KO, τουτέστιν ὁ περὶ διάμετρον
+ὅμοιον τῷ ΕΖΗ͂ κύκλου τμήματι, καὶ ἀναπεπληρώσϑω ὁ κύκλος. καὶ ἔστω αὐτοῦ διάμετρος ἡ AE. καὶ vo-εἰσϑω σφαῖρα, ἧς μέγιστος κύκλος ἐστὶν ὁ AOFEK, κέντρον δὲ τὸ P. καὶ διὰ τῆς ΘΚ ἐπίπεδον ὀρϑὸν ἐκβεβλήσϑω πρὸς τὴν 413. ἔσται δὴ τὸ τμῆμα τῆς σφαίρας τὸ ἐπὶ τὰ αὐτὰ τῷ 4 ὅμοιον τῷ ΕΖΗ τμή- ματι τῆς σφαίρας. ἐπειδὴ καὶ τῶν κύκλων τὰ τμήματα ἦν ὅμοια. λέγω δέ, ὅτι καὶ ἴσον ἐστὶ và ABI τμή- ματι τῆς σφαίρας. πεποιήσϑω, ὡς συναμφότερος ἡ
+PA, ETT πρὸς ET, οὕτως ἡ "P πρὸς T A. ἴσος ἄρα ὁ ΨΘΚ κῶνος τῷ ΘΚΑ τμήματι τῆς σφαίρας. καὶ ἐπειδὴ ὅμοιός ἐστιν ὁ ΨΘΚ κῶνος τῷ Ζ22Ε κώνῳ, ἔστιν ἄρα. ὡς ἡ ΘΦ πρὸς EZ, τουτέστιν ἡ XT πρὸς
+Z4, οὕτως ἡ ΨΥ πρὸς OK. xvi ἐναλλὰξ καὶ ἀνάπα-
+Aw. ὡς ἄρα ἡ ΨΥ πρὸς XT, ἡ ΘΚ πρὸς z. καὶ ἐπειδὴ ἀνάλογόν εἰσιν αἱ 4B, KO, s, A, ἔστιν, ὡς τὸ ἀπὸ AB πρὸς τὸ ἀπὸ ΘΚ, ἡ OK πρὸς Zl. ὡς δὲ ἡ ΘΚ πρὸς 4. ἡ ΨΥ πρὸς ΧΤ. καὶ ὡς ἄρα τὸ ἀπὸ
+AB πρὸς τὸ ἀπὸ KO, τουτέστιν ὁ περὶ διάμετρον
 
 1. ΤΠ] TV (— TT?) F; sed fortasse V est y. 204]
 ΣΟ, ΟΦ Torellius. 4, ΦΊ ΟΦ F; corr. BCD. 8. ἐφε- στάσϑω)] scripsi; ἐπεστασϑὼ F, uulgo. 13. ἔσται] per comp.
@@ -5219,9 +5633,14 @@ DE SPHAERA ET CYLINDRO II. 225
 et
 20 J- 00:00 — $$0:0H.
 
-conus igitur X.4B segmento sphaerae A4BI', conus Z9 E segmento EHZ aequalis est [prop. 2]. fiat!)
-Q0:EZ- ΧΤ: 2. et datis duabus lineis 4B, Z, duae mediae proportionales sumantur ΘΚ, s [prop. 1 p. 192, 23], ut sit 4B: OK — OK:$— 6:4. οὐ ἴῃ ΘΚ linea construatur segmentum circuli ΘΚ 4 segmento EZH simile [cfr. Eucl. III, 33 et III def. 11], et expleatur circulus [Eucl. III, 25], et diametrus eius sit AX. et finpatur sphaera, cuius circulus maximus sit AO0K, centrum autem P. et per 9 K lineam ducatur planum ad 4,5 perpendieulare.?) erit igitur segmentum sphaerae in eadem parte positum, in qua 4 punetum, segmento sphaerae ΕΖΗ simile, cum eliam ecireulorum segmenta similia sint. dico autem?), id aequale esse etiam segmento sphaerae ABI. fiat!)
-PE--ET:EZT-—'Tr:7T4. iaque conus «OK aequalis est segmento sphaerae O9 K 4 [prop. 2]. et quoniam conus 97/0 K similis est cono ΖΕ, erit $,0 : EZ, hoc est XT: 4 [ex hypothesi], — ΨΥ: ΘΚ [p. 222, 9]. et uicissim [Eucl. V, 16]
+conus igitur X.4B segmento sphaerae A4BI', conus
+Z9 E segmento EHZ aequalis est [prop. 2]. fiat!)
+Q0:EZ- ΧΤ: 2. et datis duabus lineis 4B, Z, duae mediae proportionales sumantur ΘΚ, s [prop. 1 p. 192, 23], ut sit 4B: OK — OK:$— 6:4. οὐ ἴῃ ΘΚ linea construatur segmentum circuli ΘΚ 4 segmento
+EZH simile [cfr. Eucl. III, 33 et III def. 11], et expleatur circulus [Eucl. III, 25], et diametrus eius sit
+AX. et finpatur sphaera, cuius circulus maximus sit
+AO0K, centrum autem P. et per 9 K lineam ducatur planum ad 4,5 perpendieulare.?) erit igitur segmentum sphaerae in eadem parte positum, in qua 4 punetum, segmento sphaerae ΕΖΗ simile, cum eliam ecireulorum segmenta similia sint. dico autem?), id aequale esse etiam segmento sphaerae ABI. fiat!)
+PE--ET:EZT-—'Tr:7T4. iaque conus «OK aequalis est segmento sphaerae O9 K 4 [prop. 2]. et quoniam conus 97/0 K similis est cono ΖΕ, erit $,0 : EZ, hoc est XT: 4 [ex hypothesi], — ΨΥ: ΘΚ
+[p. 222, 9]. et uicissim [Eucl. V, 16]
 
 [XS WD— 4:0K] et e eontrario [Eucl. V, 7 zóg.] ΨΥ: ΧΤ -- ΘΚ: ZA. et quoniam proportionales sunt limeae 4B, ΚΘ, c, 4, ert 4B?:0 Κα — ΘΚ: 4 [u. Eutocius] sed
 
@@ -5244,7 +5663,8 @@ Archimedes, ed. Heiberg. I. 15
 
 226 ΠΕΡῚ ΣΦΑΙΡΑ͂Σ ΚΑΙ KTAINAPOT B.
 
-τὴν AB κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΘΚ κύκλον, οὕτως ἡ ΨΥ πρὸς τὴν XT. ἴσος ἄρα ἐστὶν 0 XAB κῶνος τῷ ΨΘΚ χώνῳ. ὥστε καὶ τὸ ABI τμῆμα τῆς σφαίρας ἴσον ἐστὶ τῷ ΘΚ 4 τμήματι τῆς σφαίρας. τῷ δοϑέντι ἄρα τμήματι τῷ 48ΒΓ ἴσον καὶ ἄλλῳ τῷ δοϑέντι ὅμοιον τῷ EZH τὸ αὐτὸ συνέσταται τὸ O0 K A.
+τὴν AB κύκλος πρὸς τὸν περὶ διάμετρον τὴν ΘΚ κύκλον, οὕτως ἡ ΨΥ πρὸς τὴν XT. ἴσος ἄρα ἐστὶν
+0 XAB κῶνος τῷ ΨΘΚ χώνῳ. ὥστε καὶ τὸ ABI τμῆμα τῆς σφαίρας ἴσον ἐστὶ τῷ ΘΚ 4 τμήματι τῆς σφαίρας. τῷ δοϑέντι ἄρα τμήματι τῷ 48ΒΓ ἴσον καὶ ἄλλῳ τῷ δοϑέντι ὅμοιον τῷ EZH τὸ αὐτὸ συνέσταται τὸ O0 K A.
 
 ,
 
@@ -5252,10 +5672,13 @@ Archimedes, ed. Heiberg. I. 15
 4ύο δοϑέντων σφαίρας τμημάτων, εἶτε τῆς αὐτῆς εἴτε μή. εὑρεῖν τμῆμα σφαίρας. ὃ ἔσται ἑνὶ μὲν τῶν δοϑέντων ὅμοιον, τὴν δὲ ἐπιφάνειαν ἕξει ἴσην τῇ τοῦ
 
 ἑτέρου τμήματος ἐπιφανείᾳ.
-ἔστω τὰ δοϑέντα τμήματα σφαιρικὰ κατὰ τὰς ABI, A EZ περιφερείας. καὶ ἔστω, ᾧ μὲν δεῖ ὅμοιον εὑρεῖν, τὸ κατὰ τὴν ABI περιφέρειαν, οὗ δὲ τὴν ἐπιφάνειαν ἴσην ἔχειν τῇ ἐπιφανείᾳ τὸ κατὰ τὴν A4 EZ. καὶ γε- γενήσϑω, καὶ ἔστω τὸ KAM τμῆμα τῆς σφαίρας τῷ μὲν ABI τμήματι ὅμοιον, τὴν δὲ ἐπιφάνειαν ἴσην ἐχέτω τῇ τοῦ 4 ΕΖ τμήματος ἐπιφανείᾳ. καὶ νοείσϑω τὰ κέντρα τῶν σφαιρῶν. καὶ Óv αὐτῶν ἐπίπεδα ἐκ- βεβλήσϑω ὀρϑὰ πρὸς τὰς τῶν τμημάτων βάσεις. καὶ ἐν μὲν ταῖς σφαίραις τομαὶ ἔστωσαν οὗ KAMN, BAIO0, EZHA μέγιστοι κύκλοι, ἐν δὲ ταῖς βάσεσι τῶν τμημάτων αἱ KM, AI, AZ Σ;εὐϑεῖαι. διάμετροι δὲ τῶν σφαιρῶν πρὸς ὀρϑὰς οὖσαι ταῖς KM, AT,
+ἔστω τὰ δοϑέντα τμήματα σφαιρικὰ κατὰ τὰς ABI,
+A EZ περιφερείας. καὶ ἔστω, ᾧ μὲν δεῖ ὅμοιον εὑρεῖν, τὸ κατὰ τὴν ABI περιφέρειαν, οὗ δὲ τὴν ἐπιφάνειαν ἴσην ἔχειν τῇ ἐπιφανείᾳ τὸ κατὰ τὴν A4 EZ. καὶ γε- γενήσϑω, καὶ ἔστω τὸ KAM τμῆμα τῆς σφαίρας τῷ μὲν ABI τμήματι ὅμοιον, τὴν δὲ ἐπιφάνειαν ἴσην ἐχέτω τῇ τοῦ 4 ΕΖ τμήματος ἐπιφανείᾳ. καὶ νοείσϑω τὰ κέντρα τῶν σφαιρῶν. καὶ Óv αὐτῶν ἐπίπεδα ἐκ- βεβλήσϑω ὀρϑὰ πρὸς τὰς τῶν τμημάτων βάσεις. καὶ ἐν μὲν ταῖς σφαίραις τομαὶ ἔστωσαν οὗ KAMN,
+BAIO0, EZHA μέγιστοι κύκλοι, ἐν δὲ ταῖς βάσεσι τῶν τμημάτων αἱ KM, AI, AZ Σ;εὐϑεῖαι. διάμετροι δὲ τῶν σφαιρῶν πρὸς ὀρϑὰς οὖσαι ταῖς KM, AT,
 
 1. τὴν AB κύκλος πρὸς τὸν περὶ διάμετρον) om. F; corr.
-Torellius (et Cr.). 2. κυκλος Εἰ; corr. Torellius. 6. αλλο F; corr. ed. Basil.* 8. ζ΄ Torellius. 10. evo cum comp. ἐν uel 4» F. ἑνί] ἕν F; corr. B*. 17. τμῆμα] om. F; corr.
+Torellius (et Cr.). 2. κυκλος Εἰ; corr. Torellius. 6. αλλο
+F; corr. ed. Basil.* 8. ζ΄ Torellius. 10. evo cum comp. ἐν uel 4» F. ἑνί] ἕν F; corr. B*. 17. τμῆμα] om. F; corr.
 Torellius. sed fortasse potius delenda sunt τῆς σφαίρας. 21. ὀρϑὰ πρός} Syllab. — $c προς in rasura Εἰ; uidetur fuisse ορϑαι.
 
 ἀρ... c.
@@ -5266,11 +5689,18 @@ metrum 4B descriptus ad circulum eireum ΘΑ deseriptum [Eucl XII, 2] — ΨΥ :
 
 sunt eoni X4B, ΨΘΚ [I lemm. 4 p. 82]. itaque
 
-etiam segmentum sphaerae 4 BI' aequale est segmento 6 K.A. itaque inuentum est segmentum OK 4 dato segmento 481 aequale et idem alii segmento dato EZH simile.
+etiam segmentum sphaerae 4 BI' aequale est segmento
+6 K.A. itaque inuentum est segmentum OK 4 dato
+segmento 481 aequale et idem alii segmento dato
+EZH simile.
 
 VL
 
-Datis duobus segmentis sphaerae, siue eiusdem siue non eiusdem, segmentum sphaerae inuenire, quod alteri datorum simile sit, et superficiem superficiei alierius segmenti aequalem habeat.!) — segmenta sphaerarum?) data in arcubus 4BI, 4 EZ posita sint. et segmentum in arcu ABI' positum id sit, cui simile segmentum inueniendum est, segmentum autem in areu 4 EZ positum id, euius superficiel superficiem aequalem segmentum quaesitum habere oportet. fiat, et segmentum sphaerae Καὶ 4M segmento A4BI'simile sit, superficiem autem superficiei segmenti ./ EZ aequalem habeat. et fingantur centra sphaerarum, et per ea ducantur plana ad bases segmentorum perpendicularia, et in sphaeris sectiones sint cireuli maximi. K 4M N, BAI'O, ΕΖΗ 4, in basibus autem segmentorum K M, AI, 412 lmeae. diametri autem sphaerarum ad lineas KM, 4T, 412 perpendiculares sint ΔΝ, BO, EH. et
+Datis duobus segmentis sphaerae, siue eiusdem siue non eiusdem, segmentum sphaerae inuenire, quod alteri datorum simile sit, et superficiem superficiei alierius segmenti aequalem habeat.!) — segmenta sphaerarum?) data in arcubus 4BI, 4 EZ posita sint. et segmentum in arcu ABI' positum id sit, cui simile segmentum inueniendum est, segmentum autem in areu
+4 EZ positum id, euius superficiel superficiem aequalem segmentum quaesitum habere oportet. fiat, et segmentum sphaerae Καὶ 4M segmento A4BI'simile sit, superficiem autem superficiei segmenti ./ EZ aequalem habeat. et fingantur centra sphaerarum, et per ea ducantur plana ad bases segmentorum perpendicularia, et in sphaeris sectiones sint cireuli maximi. K 4M N,
+BAI'O, ΕΖΗ 4, in basibus autem segmentorum K M,
+AI, 412 lmeae. diametri autem sphaerarum ad lineas
+KM, 4T, 412 perpendiculares sint ΔΝ, BO, EH. et
 
 1) dvo δοϑέντων τμαμάτων σφαίρας εἴτε τᾶς αὐτᾶς sits
 ἄλλας εὑρεῖν τι τμᾶμα σφαίρας, ὃ ἐσσείται αὐτὸ μὲν ὅμοιον τῷ ἑτέρῳ τῶν τμαμάτων, τὰν δὲ ἐπιφάνειαν ἴσαν ἕξει τὰ ἐπι- φανείᾳ τοῦ ἑτέρου τμάματος. περὶ ἑλέκ. praef.
@@ -5287,18 +5717,26 @@ Datis duobus segmentis sphaerae, siue eiusdem siue non eiusdem, segmentum sphaer
 
 228 ΠΕΡῚ ZAIPAX ΚΑΙ KTAINAPOT Β΄.
 
-242 ἔστωσαν α AN, ΒΘ, EH. καὶ ἐπεξεύχϑωσαν αἱ AM, BI, EZ. καὶ ἐπεὶ ἴση ἐστὶν ἡ τοῦ KAM τμή- ματος τῆς σφαίρας ἐπιφάνεια τῇ τοῦ 4 ΕΖ τμήματος. ἐπιφανείᾳ, ἴσος ἄρα ἐστὶν καὶ ὁ κύκλος. οὗ ἡ ἐκ τοῦ μανερουλὶ ἴση ἐστὶ vj AM, τῷ κύκλῳ, οὗ ἡ ἐκ τοῦ VEPQDU ἴση ἐστὶ τῇ EZ [αἱ γὰρ ἐπιφάνειαι ἐῶν Mr μένων τμημάτων ἴσαι ἐδείχϑησαν κύκλοις, ὧν «bL ἐκ τῶν κέντρων ἴσαι εἰσὶν ταῖς ἀπὸ τῶν κορυφῶν τῶν τμημάτων ἐπὶ τὰς βάσεις ἐπιξευγνυούσαις]. ὥστε καὶ ἡ MA τῇ EZ ἴση ἐστίν. ἐπεὶ δὲ ὅμοιόν ἐστι vo K AM τῷ 48ΒΓ τμήματι, ἔστιν ὡς 7 AP πρὸς ΡΝ, ἡ ΒΠ πρὸς ΠΘ. καὶ ἀνάπαλιν καὶ συνϑέντι, ὡς ἡ Ν.4 πρὸς AP, οὕτως ἡ ΘΒ πρὸς ΒΠ. ἀλλὰ καὶ ὡς ἡ PA πρὸς AM, οὕτως ἡ ΒΠ πρὸς ΓΒ [ὅμοια γὰρ τὰ τρίγωνα" ὡς ἄρα ἡ N.4 πρὸς 4Μ, τουτέστι πρὸς ΕΖ, οὕτως ἡ ΘΒ πρὸς ΒΓ. καὶ ἐναλλάξ. λόγος δὲ τῆς ΕΖ πρὸς BI óo9sí(g δοθεῖσα γὰρ ἑκατέρα. λόγος ἄρα καὶ τῆς AN πρὸς ΘΒ δοϑείς. καί ἐστι δοϑεῖσα ἡ ΒΘ. δο- ϑεῖσα ἄρα καὶ ἡ AN. ὥστε καὶ ἡ σφαῖρα δοϑεῖσά ἐστιν.
+242 ἔστωσαν α AN, ΒΘ, EH. καὶ ἐπεξεύχϑωσαν αἱ
+AM, BI, EZ. καὶ ἐπεὶ ἴση ἐστὶν ἡ τοῦ KAM τμή- ματος τῆς σφαίρας ἐπιφάνεια τῇ τοῦ 4 ΕΖ τμήματος. ἐπιφανείᾳ, ἴσος ἄρα ἐστὶν καὶ ὁ κύκλος. οὗ ἡ ἐκ τοῦ μανερουλὶ ἴση ἐστὶ vj AM, τῷ κύκλῳ, οὗ ἡ ἐκ τοῦ
+VEPQDU ἴση ἐστὶ τῇ EZ [αἱ γὰρ ἐπιφάνειαι ἐῶν Mr μένων τμημάτων ἴσαι ἐδείχϑησαν κύκλοις, ὧν «bL ἐκ τῶν κέντρων ἴσαι εἰσὶν ταῖς ἀπὸ τῶν κορυφῶν τῶν τμημάτων ἐπὶ τὰς βάσεις ἐπιξευγνυούσαις]. ὥστε καὶ ἡ MA τῇ EZ ἴση ἐστίν. ἐπεὶ δὲ ὅμοιόν ἐστι vo K AM τῷ 48ΒΓ τμήματι, ἔστιν ὡς 7 AP πρὸς ΡΝ, ἡ ΒΠ πρὸς ΠΘ. καὶ ἀνάπαλιν καὶ συνϑέντι, ὡς ἡ Ν.4 πρὸς
+AP, οὕτως ἡ ΘΒ πρὸς ΒΠ. ἀλλὰ καὶ ὡς ἡ PA πρὸς
+AM, οὕτως ἡ ΒΠ πρὸς ΓΒ [ὅμοια γὰρ τὰ τρίγωνα" ὡς ἄρα ἡ N.4 πρὸς 4Μ, τουτέστι πρὸς ΕΖ, οὕτως ἡ ΘΒ πρὸς ΒΓ. καὶ ἐναλλάξ. λόγος δὲ τῆς ΕΖ πρὸς
+BI óo9sí(g δοθεῖσα γὰρ ἑκατέρα. λόγος ἄρα καὶ τῆς
+AN πρὸς ΘΒ δοϑείς. καί ἐστι δοϑεῖσα ἡ ΒΘ. δο- ϑεῖσα ἄρα καὶ ἡ AN. ὥστε καὶ ἡ σφαῖρα δοϑεῖσά ἐστιν.
 
 συντεϑήσεται δὲ οὕτως" ἔστω τὰ δοϑέντα δύο τμή- ματα σφαίρας τὰ ABI, 4ΕΖ, τὸ μὲν ABI ᾧ δεῖ ὅμοιον, τὸ δὲ 4EZ, οὗ τὴν heces ἴσην ius τῇ
 
 11. ἔστι» ἔστιν ἄρα Torellius, οὐ hoc habet Eutocius; sed
-fieri potest, ut ἄρα a transscriptore omissum sit. 13. BII] ΘΠ F. 17. δοϑείς] om. F; corr. ed. Basil, Cr. 18. δο- Q'síc] om. F; corr. ed. Basil, Cr. 21. à£] scripsi; δὴ F, uulgo.
+fieri potest, ut ἄρα a transscriptore omissum sit. 13. BII] ΘΠ F. 17. δοϑείς] om. F; corr. ed. Basil, Cr. 18. δο-
+Q'síc] om. F; corr. ed. Basil, Cr. 21. à£] scripsi; δὴ F, uulgo.
 28. £yswv] εχει Εἰ; corr. Torellius. auditur δεῖ ex lin. 22; cfr.
 p. 226, 16.
 
 DE SPHAERA ET CYLINDRO Il. 299
 
-ducantur lineae 4M, BI', EZ. οὖ quoniam superfides K 4M segmenti sphaerae aequalis est superficiei segmenti 2] EZ, etiam cireulus, euius radius aequalis est lineae 44M, aequalis est circulo, cuius radius aequalis est lineae EZ [I, 42—43].' quare etiam MA -— EZ [Eucl. XII, 2]. porro quoniam [segmenium] K 4M segmento A4BI'simile est, erit
+ducantur lineae 4M, BI', EZ. οὖ quoniam superfides K 4M segmenti sphaerae aequalis est superficiei segmenti 2] EZ, etiam cireulus, euius radius aequalis est lineae 44M, aequalis est circulo, cuius radius aequalis est lineae EZ [I, 42—43].' quare etiam
+MA -— EZ [Eucl. XII, 2]. porro quoniam [segmenium] K 4M segmento A4BI'simile est, erit
 
 AP: PN —  ΒΠ: ΠΘ [u. Eutocius].
 et conuertendo [Eucl. V, 5 zog.] [PN: 4P— I10:BII)J
@@ -5313,7 +5751,9 @@ A
 “27
 Θ
 
-et componendo [Eucl. V, 18] NA4: AP — ΒΘ: BII. sed etiam P4: 4M — BII:I'BJ) quare NA: AM, hoe es& ΝΖ: EZ — ΘΒ: ΒΓ [δι᾽ ἴσου Eucl. V, 22]. et uicissim [Eucl. V, 16] [NA: 9B — EZ: BI'] ratio autem EZ: BI'data est; utraque enim linea data est [u. Eutocius] quare etiam ratio ἽΝ: ΘΒ data. et BO data est; itaque etiam 4 N. itaque etiam sphaera data est [Eucl. dat. def. 5].
+et componendo [Eucl. V, 18] NA4: AP — ΒΘ: BII. sed etiam P4: 4M — BII:I'BJ) quare NA: AM, hoe es& ΝΖ: EZ — ΘΒ: ΒΓ [δι᾽ ἴσου Eucl. V, 22]. et uicissim [Eucl. V, 16] [NA: 9B — EZ: BI'] ratio autem EZ: BI'data est; utraque enim linea data est
+[u. Eutocius] quare etiam ratio ἽΝ: ΘΒ data. et
+BO data est; itaque etiam 4 N. itaque etiam sphaera data est [Eucl. dat. def. 5].
 
 componetur autem hoc modo: sint data duo segmenta sphaerae 4BI', Z4 EZ, quorum ABI'id sit, cui simile segmentum inuenire oportet, 4 EZ autem
 
@@ -5333,16 +5773,21 @@ componetur autem hoc modo: sint data duo segmenta sphaerae 4BI', Z4 EZ, quorum A
 
 25
 
-οὕτως ἡ BO πρὸς AN. καὶ περὶ διάμετρον τὴν AN κύκλος γεγράφϑω. καὶ νοείσϑω σφαῖρα. ἧς μέγιστος ἔστω κύκλος ὃ AKNM, καὶ τετμήσϑω ἡ ΝΑ κατὰ τὸ P, ὥστε εἶναι ὡς τὴν OII πρὸς II B, τὴν ΝΡ πρὸς PA. καὶ διὰ τοῦ P ἐπιπέδῳ τετμήσϑω ἡ ἐπιφάνεια ὀρϑῷ πρὸς τὴν AN, καὶ ἐπεξζεύχϑω ἡ AM. ὅμοια ἄρα ἐστὶν τὰ ἐπὶ τῶν KM, AI' εὐϑειῶν τῶν κύκλων τμήματα. ὥστε καὶ τὰ τμήματα τῶν σφαιρῶν ἐστιν ὅμοια. καὶ ἐπεί ἐστιν, ὡς ἡ ΘΒ πρὸς BII, οὕτως ἡ NA πρὸς 4Ρ' καὶ γὰρ κατὰ διαίρεσιν: ἀλλὰ καὶ ὡς ἡ ΠΒ πρὸς BI, οὕτως ἡ PA πρὸς 4Μ, καὶ ὡς ἄρα ἡ ΘΒ πρὸς NA, ἡ ΒΓ πρὸς AM. ἦν δὲ καὶ ὡς ἡ ΘΒ πρὸς AN, ἡ ΒΓ πρὸς EZ. ἴση ἄρα ἐστὶν ἡ ΕΖ τῇ AM. ὥστε καὶ ὃ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἐστὶν ἡ ΕΖ, ἴσος ἐστὶ τῷ κύκλῳ, οὗ ἡ ἐκ τοῦ κέν- τρου ἴση ἐστὶ τῇ ΔΜ. καὶ ὃ μὲν τὴν ἐκ τοῦ κέντρου ἔχων τὴν ΕΖ κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ 24ΕΖ2Ζ τμήματος. 0 δὲ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ AM, ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ K AM τμήματος. τοῦτο γὰρ ἐν τῷ πρώτῳ δέδεικται. [o0 ἄρα καὶ ἡ ἐπιφάνεια τοῦ ΚΑΜ τμήματος τῇ ἐπιφανείᾳ τοῦ 4 ΕΖ τμήματος τῆς σφαΐρας, καί ἐστιν ὅμοιον τὸ KAM τῷ ABL.
+οὕτως ἡ BO πρὸς AN. καὶ περὶ διάμετρον τὴν AN κύκλος γεγράφϑω. καὶ νοείσϑω σφαῖρα. ἧς μέγιστος ἔστω κύκλος ὃ AKNM, καὶ τετμήσϑω ἡ ΝΑ κατὰ τὸ P, ὥστε εἶναι ὡς τὴν OII πρὸς II B, τὴν ΝΡ πρὸς
+PA. καὶ διὰ τοῦ P ἐπιπέδῳ τετμήσϑω ἡ ἐπιφάνεια ὀρϑῷ πρὸς τὴν AN, καὶ ἐπεξζεύχϑω ἡ AM. ὅμοια ἄρα ἐστὶν τὰ ἐπὶ τῶν KM, AI' εὐϑειῶν τῶν κύκλων τμήματα. ὥστε καὶ τὰ τμήματα τῶν σφαιρῶν ἐστιν ὅμοια. καὶ ἐπεί ἐστιν, ὡς ἡ ΘΒ πρὸς BII, οὕτως ἡ
+NA πρὸς 4Ρ' καὶ γὰρ κατὰ διαίρεσιν: ἀλλὰ καὶ ὡς ἡ ΠΒ πρὸς BI, οὕτως ἡ PA πρὸς 4Μ, καὶ ὡς ἄρα ἡ ΘΒ πρὸς NA, ἡ ΒΓ πρὸς AM. ἦν δὲ καὶ ὡς ἡ ΘΒ πρὸς AN, ἡ ΒΓ πρὸς EZ. ἴση ἄρα ἐστὶν ἡ ΕΖ τῇ AM. ὥστε καὶ ὃ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἐστὶν ἡ ΕΖ, ἴσος ἐστὶ τῷ κύκλῳ, οὗ ἡ ἐκ τοῦ κέν- τρου ἴση ἐστὶ τῇ ΔΜ. καὶ ὃ μὲν τὴν ἐκ τοῦ κέντρου ἔχων τὴν ΕΖ κύκλος ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ 24ΕΖ2Ζ τμήματος. 0 δὲ κύκλος, οὗ ἡ ἐκ τοῦ κέντρου ἴση ἐστὶ τῇ AM, ἴσος ἐστὶ τῇ ἐπιφανείᾳ τοῦ K AM τμήματος. τοῦτο γὰρ ἐν τῷ πρώτῳ δέδεικται. [o0 ἄρα καὶ ἡ ἐπιφάνεια τοῦ ΚΑΜ τμήματος τῇ ἐπιφανείᾳ τοῦ 4 ΕΖ τμήματος τῆς σφαΐρας, καί ἐστιν ὅμοιον τὸ
+KAM τῷ ABL.
 
 8 AN] AN F. AM]AMTF. 12. κατα] scripsi Quaest.
 Arch. p. 157; τὰ κατα F, uulgo; τοῦτο κατά '"lorelhus. 17. τῷ] scripsi; om. F, vulgo. κύκλῳ, ov ἡ ἐκ τοῦ κέντρου ἴση ἐστί] om. F; corr. ed. Basil, Cr. 28. τῇ ἐπιφανείᾳ τοῦ 4 EZ τμήματος] om. Εἰ; corr. ed. Basil. (4 ES pro Z EZ, quod corr.
 Torellius), sed post τῆς σφαῖρας; ipse transposul. ,superficies igitur kim portionis sphaerae similis est abc et aequalis superficiei def* Cr.
 
-teb segmentum quaesitum. et construantur eadem, quae in analysi, et fiat BI': EZ — BO: AN. et cireum diametrum ANN circulus describatur. et fingatur sphaera, cuius circulus maximus sit 4 K NM, et secetur ΝΖ in puncto P, ita ut sit GII:IIB — NP:P4A [Eucl. VI, 10].
+teb segmentum quaesitum. et construantur eadem, quae in analysi, et fiat BI': EZ — BO: AN. et cireum diametrum ANN circulus describatur. et fingatur sphaera, cuius circulus maximus sit 4 K NM, et secetur ΝΖ in puncto P, ita ut sit
+GII:IIB — NP:P4A [Eucl. VI, 10].
 
 et superficies secetur plano per P ducto ad 4N lineam perpendieulari, et ducatur 44M. similia igitur sunt segmenta circulorum in lineis K M, AI' posita [u. Eutocius]") quare etiam segmenta sphaerarum similia sunt. et quoniam 0B: BI] — N A4: AP (nam etiam per diremptionem [est ΘΙ: BI] — NP: AP; tum u.
-Eucl. V, 18]), et etiam ΠΒ: BI'— PA: AM [p. 229 not. i], itaque etiam ΘΒ: NA4— ΒΓ: AM) erat autem ΘΒ: ΖΝ — BI': EZ [ex hypothesi]. itaque EZ -— 4M [Eucl V, 9]. quare etiam circulus, cuius radius est EZ, aequalis est circulo, cuius radius aequalis es& 4M lineae. et circulus radium habens EZ aequalis est superficie segmenti Z/ EZ, circulus autem, cuius radius aequalis est lineae Δ M, aequalis est superfieiei segmenti K 4M. hoc enim in primo libro demonstratum est [I, 42—43]. itaque etiam superfieles segmenti K 4M aequalis est superficiei ZEZ segmenti sphaerae, et simile est segmentum K 4M segmento 44 BI.
+Eucl. V, 18]), et etiam ΠΒ: BI'— PA: AM [p. 229 not. i], itaque etiam ΘΒ: NA4— ΒΓ: AM) erat autem ΘΒ: ΖΝ — BI': EZ [ex hypothesi]. itaque
+EZ -— 4M [Eucl V, 9]. quare etiam circulus, cuius radius est EZ, aequalis est circulo, cuius radius aequalis es& 4M lineae. et circulus radium habens EZ aequalis est superficie segmenti Z/ EZ, circulus autem, cuius radius aequalis est lineae Δ M, aequalis est superfieiei segmenti K 4M. hoc enim in primo libro demonstratum est [I, 42—43]. itaque etiam superfieles segmenti K 4M aequalis est superficiei ZEZ segmenti sphaerae, et simile est segmentum K 4M segmento 44 BI.
 
 1) H. e. γεγονέτω lin. 2.
 
@@ -5357,13 +5802,16 @@ tum ἐναλλάξ (Eucl V, 16).
 e
 “πὸ τῆς δοϑείσης σφαίρας τμῆμα τεμεῖν ἐπιπέδῳ ὥστε τὸ τμῆμα πρὸς τὸν κῶνον τὸν βάσιν ἔχοντα τὴν αὐτὴν τῷ τμήματι καὶ ὕψος ἴσον τὸν δοϑέντα λόγον
 ἔχειν. |
-ἔστω ἡ δοϑεῖσα σφαῖρα, ἧς μέγιστος κύκλος ὁ ABI, διάμετρος δὲ αὐτῆς ἡ B4. δεῖ δὴ τὴν σφαῖ- ραν ἐπιπέδῳ τεμεῖν τῷ διὰ τῆς AI, ὅπως τὸ ABD τμῆμα τῆς σφαίρας πρὸς τὸν ABI' κῶνον λόγον ἔχῃ
+ἔστω ἡ δοϑεῖσα σφαῖρα, ἧς μέγιστος κύκλος ὁ
+ABI, διάμετρος δὲ αὐτῆς ἡ B4. δεῖ δὴ τὴν σφαῖ- ραν ἐπιπέδῳ τεμεῖν τῷ διὰ τῆς AI, ὅπως τὸ ABD τμῆμα τῆς σφαίρας πρὸς τὸν ABI' κῶνον λόγον ἔχῃ
 
 A - 10 τὸν αὐτὸν τῷ δοϑέντι.
 
 1ὅ
 
-γεγονέτω, καὶ ἔστω κέντρον τῆς σφαίρας τὸ Ε' καὶ ὡς συναμφότερος ἡ EZZ πρὸς 4Ζ, οὕτως ἡ HZ πρὸς ΖΒ. ἴσος ἄρα ἐστὶν ὁ AI'H κῶνος τῷ ABI τμήματι. λόγος ἄρα καὶ τοῦ ΔΗΓ κώνου πρὸς τὸν ABI' κῶνον δοϑείς. λόγος ἄρα τῆς ΗΖ πρὸς ZB δοϑείς. ὡς δὲ ἡ ΗΖ πρὸς ZB, συναμφότερος ἡ Ε4Ζ πρὸς ZZ. λόγος ἄρα συναμφοτέρου τῆς Ε4Ζ πρὸς 242 δοϑείς [ὥστε καὶ τῆς ΕΖ πρὸς 4Z. δοϑεῖσα ἄρα καὶ ἡ ZZ]. ὥστε καὶ ἡ AI. καὶ ἐπεὶ συναμφότερος ἡ EAZ πρὸς AZ μείξονα λόγον ἔχει, ἥπερ συναμφότερος ἡ EAB πρὸς 4B, καί ἐστιν συναμφότερος μὲν ἡ EAB τρὶς ἡ EZ, ἡ δὲ Β4 δὶς ἡ EA, συν- αμφότερος ἄρα 7 EZ πρὸς 41 μείξονα λόγον ἔχει TOU, ὃν ἔχει τρία πρὸς δύο. καί ἐστιν ὃ συναμφο-
+γεγονέτω, καὶ ἔστω κέντρον τῆς σφαίρας τὸ Ε' καὶ ὡς συναμφότερος ἡ EZZ πρὸς 4Ζ, οὕτως ἡ HZ πρὸς ΖΒ. ἴσος ἄρα ἐστὶν ὁ AI'H κῶνος τῷ ABI τμήματι. λόγος ἄρα καὶ τοῦ ΔΗΓ κώνου πρὸς τὸν
+ABI' κῶνον δοϑείς. λόγος ἄρα τῆς ΗΖ πρὸς ZB δοϑείς. ὡς δὲ ἡ ΗΖ πρὸς ZB, συναμφότερος ἡ Ε4Ζ πρὸς ZZ. λόγος ἄρα συναμφοτέρου τῆς Ε4Ζ πρὸς 242 δοϑείς [ὥστε καὶ τῆς ΕΖ πρὸς 4Z. δοϑεῖσα ἄρα καὶ ἡ ZZ]. ὥστε καὶ ἡ AI. καὶ ἐπεὶ συναμφότερος ἡ EAZ πρὸς AZ μείξονα λόγον ἔχει, ἥπερ συναμφότερος ἡ EAB πρὸς 4B, καί ἐστιν συναμφότερος μὲν ἡ EAB τρὶς ἡ EZ, ἡ δὲ Β4 δὶς ἡ EA, συν- αμφότερος ἄρα 7 EZ πρὸς 41 μείξονα λόγον ἔχει
+TOU, ὃν ἔχει τρία πρὸς δύο. καί ἐστιν ὃ συναμφο-
 
 1. η΄ Torellius; om. ed. Basil. 8. τὸν βάσιν] scripsi;
 
@@ -5373,12 +5821,14 @@ VH.
 
 AÀ sphaera data plano segmentum abscindere, ita αὖ segmentum ad conum eandem basim habentem, quam segmentum, et altitudinem aequalem datar i ràüonem habeat.")
 
-data sphaera ea sit, cuius circulus maximus est ABI, diametrus autem eius Bf. oportet igitur sphaeram plano per ΑΓ ducto ita secare, ut?) segmentum sphaerae 4BI' ad conum A4BI' datam rationem habeat.
+data sphaera ea sit, cuius circulus maximus est
+ABI, diametrus autem eius Bf. oportet igitur sphaeram plano per ΑΓ ducto ita secare, ut?) segmentum sphaerae 4BI' ad conum A4BI' datam rationem habeat.
 
 fiat, et centrum sphaerae sit E, et sit
 
 E4--2£42:24Z-lHZ:ZB.
-itaque conus Α΄ ΓΗ͂ aequalis est segmento A4 BI'[prop.2]. quare ratio conorum 4HT': 4BI' data. quare etiam HZ:ZB [I lemm. 1 p. 80]. sed
+itaque conus Α΄ ΓΗ͂ aequalis est segmento A4 BI'[prop.2]. quare ratio conorum 4HT': 4BI' data. quare etiam
+HZ:ZB [I lemm. 1 p. 80]. sed
 
 EX EE E. L4 :az.
 quare etiam ratio ΕΖ -ἰ- 42: 412 data est?) itaque
@@ -5402,7 +5852,10 @@ Tu AZ Torellius, ut p. 234 lin. 1.
 
 234 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Β΄.
 
-τέρου τῆς ΕΖΖ πρὸς Ζ4 λόγος ὁ αὐτὸς τῷ δοϑέντι. δεῖ ἄρα τὸν διδόμενον λόγον εἰς τὴν σύνϑεσιν μεί- Cove εἶναι TOU, Ov ἔχει τρία πρὸς δύο. συντεϑήσεται δὲ τὸ πρόβλημα οὕτως" ἔστω ἡ Óo-ϑεῖσα σφαῖρα. ἧς μέγιστος κύκλος ὁ 48ΒΓΩ͂, διάμε- τρος δὲ ἡ B4, κέντρον δὲ τὸ E, ὃ δὲ δοϑεὶς λόγος ὁ τῆς ΘΚ πρὸς ΚΑ, μείξων τοῦ, ὃν ἔχει τρία πρὸς δύο. ἔστι δὲ ὡς τρία πρὸς δύο, συναμφότερος ἡ EZB πρὸς 248. καὶ ἡ ΘΚ ἄρα πρὸς ΚΑ μείζονα λόγον 10 ἔχει τοῦ, ὃν ἔχει συναμφότερος ἡ EZB. πρὸς AB. διελόντι ἄρα ἡ O.4 πρὸς AK μείζονα λόγον ἔχει, ἤπερ ἡ ΕΖ πρὸς 48. καὶ πεποιήσϑω, ὡς ἡ 0.4 πρὸς AK, 9 οὕτως ἡ ΕΖ πρὸς 41, καὶ διὰ τοῦ Z τῇ B Zl πρὸς ὀρϑὰς ἤχϑω ἡ 42, καὶ διὰ τῆς ΓΑ͂ ἤχϑω ἐπίπεδον ὀρϑὸν πρὸς τὴν BZ. λέγω, ὅτι τὸ ἀπὸ ABI' τμῆμα τῆς σφαίρας πρὸς τὸν A ΒΙΓ κῶνον λόγον ἔχει τὸν αὐτὸν τῷ ΘΚ πρὸς K A.
+τέρου τῆς ΕΖΖ πρὸς Ζ4 λόγος ὁ αὐτὸς τῷ δοϑέντι. δεῖ ἄρα τὸν διδόμενον λόγον εἰς τὴν σύνϑεσιν μεί-
+Cove εἶναι TOU, Ov ἔχει τρία πρὸς δύο.
+συντεϑήσεται δὲ τὸ πρόβλημα οὕτως" ἔστω ἡ Óo-ϑεῖσα σφαῖρα. ἧς μέγιστος κύκλος ὁ 48ΒΓΩ͂, διάμε- τρος δὲ ἡ B4, κέντρον δὲ τὸ E, ὃ δὲ δοϑεὶς λόγος ὁ τῆς ΘΚ πρὸς ΚΑ, μείξων τοῦ, ὃν ἔχει τρία πρὸς δύο. ἔστι δὲ ὡς τρία πρὸς δύο, συναμφότερος ἡ EZB πρὸς 248. καὶ ἡ ΘΚ ἄρα πρὸς ΚΑ μείζονα λόγον 10 ἔχει τοῦ, ὃν ἔχει συναμφότερος ἡ EZB. πρὸς AB. διελόντι ἄρα ἡ O.4 πρὸς AK μείζονα λόγον ἔχει, ἤπερ ἡ ΕΖ πρὸς 48. καὶ πεποιήσϑω, ὡς ἡ 0.4 πρὸς AK, 9 οὕτως ἡ ΕΖ πρὸς 41, καὶ διὰ τοῦ Z τῇ B Zl πρὸς ὀρϑὰς ἤχϑω ἡ 42, καὶ διὰ τῆς ΓΑ͂ ἤχϑω ἐπίπεδον ὀρϑὸν πρὸς τὴν BZ. λέγω, ὅτι τὸ ἀπὸ ABI' τμῆμα τῆς σφαίρας πρὸς τὸν
+A ΒΙΓ κῶνον λόγον ἔχει τὸν αὐτὸν τῷ ΘΚ πρὸς K A.
 K πεποιήσϑω γὰρ ὡς συναμ- ΄ φότερος ἡ Ε4Ζ πρὸς ZZ, οὕτως ἡ ΗΖ πρὸς ΖΒ. ἴσος ἄρα ἐστὶν ὁ I'AH κῶνος τῷ 48ΒΓ τμήματι τῆς 2ὅ σφαίρας. καὶ ἐπεί ἐστιν, ὡς ἡ ΘΚ πρὸς ΚΑ, οὕτως συναμφότερος ἡ EZZ πρὸς 41, τουτέστιν ἡ HZ πρὸς ZB, τουτέστιν ὁ ΑῊΓ xàvog πρὸς τὸν 4ΒΓ κῶνον, ἴσος δὲ ὁ ΑΗΓ κῶνος τῷ 48ΒΓ τμήματι τῆς σφαίρας, ὡς ἄρα τὸ 4ΒΓ τμῆμα πρὸς τὸν ABI' κῶ- 30 νον, οὕτως ἡ ΘΚ πρὸς K A.
 4. δέ] scripsi; δὴ F, uulgo. 8. EZ, 4B Torellius, ut
 
@@ -5418,7 +5871,10 @@ OK:KA4»EZ-4- 48: 48.
 dirimendo igitur 64: ΚΑῚ ΕΖ: 48.) et fiat?) 04:4K — E4:24Z, et per Z ad lineam B perpendieularis ducatur 412 Γ᾽, et per I'4 ducatur planum ad B4 lineam perpendiculare. dico, segmentum sphaerae in A BI' positum ad conum ABI" eandem rationem habere, quam OK: Καὶ. fiat?) enim
 
 EA--4Z:4Z-—HZ:ZB.
-itaque conus I'4H aequalis est segmento sphaerae ABI'[prop. 2]. et quoniam OK:KA4-—EA--242:242*) — ΗΖ: ΖΒ — conus AHI':conum ABI'[Ilemm. 1 p. 80], et conus ΗΓ aequalis est segmento sphaerae ABI erit igitur, ut segmentum 418 δὰ conum ABI, ita OK : Καὶ A.
+itaque conus I'4H aequalis est segmento sphaerae
+ABI'[prop. 2]. et quoniam
+OK:KA4-—EA--242:242*) — ΗΖ: ΖΒ — conus
+AHI':conum ABI'[Ilemm. 1 p. 80], et conus ΗΓ aequalis est segmento sphaerae ABI erit igitur, ut segmentum 418 δὰ conum ABI, ita OK : Καὶ A.
 
 1) Ex Pappi hnbr. VII, 45 conuersa (II p. 684).
 
@@ -5449,7 +5905,9 @@ E
 
 ἔστω σφαῖρα, x«l ἐν αὐτῇ μέγιστος κύκλος ὁ ABI A, καὶ διάμετρος ἡ Β4,, καὶ τετμήσϑω ἐπιπέδῳ διὰ τῆς ΑΓ ὀρϑῷ πρὸς τὸν 4ΒΓ4 κύκλον, καὶ ἔστω μεῖξον τμῆμα τῆς σφαίρας τὸ ABI. λέγω, ὅτι τὸ ABI τμῆμα πρὸς τὸ 44Γ ἐλάσσονα μὲν ἢ διπλασίονα λό- γον ἔχει. ἤπερ ἡ ἐπιφάνεια τοῦ μείζονος τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐλάσσονος τμήματος. μείζονα δὲ ἢ ἡμιόλιον.
 
-ἐπεζεύχϑωσαν γὰρ αἱ Β.444, καὶ ἔστω κέντρον τὸ E. καὶ πεποιήσϑω, ὡς μὲν συναμφότερος ἡ EZ Z πρὸς AZ, ἡ ΘΖ πρὸς ZB, ὡς δὲ συναμφότερος ἡ EBZ πρὸς ΒΖ. οὕτως ἡ ΗΖ πρὸς ZZ. καὶ νοείσϑωσαν κῶνοι βάσιν ἔχοντες τὸν περὶ διάμετρον τὴν AI' xv-
+ἐπεζεύχϑωσαν γὰρ αἱ Β.444, καὶ ἔστω κέντρον τὸ
+E. καὶ πεποιήσϑω, ὡς μὲν συναμφότερος ἡ EZ Z πρὸς
+AZ, ἡ ΘΖ πρὸς ZB, ὡς δὲ συναμφότερος ἡ EBZ πρὸς ΒΖ. οὕτως ἡ ΗΖ πρὸς ZZ. καὶ νοείσϑωσαν κῶνοι βάσιν ἔχοντες τὸν περὶ διάμετρον τὴν AI' xv-
 
 20 xAov, χορυφὰς δὲ τὰ O, Η σημεῖα. ἔσται δὴ ἴσος ὃ
 
@@ -5480,7 +5938,8 @@ et fingantur coni basim habentes circulum cireum AT' diametrum descriptum, uerti
 πω μς περὶ ἕλίκ. praet. : u. Neue Jahrbücher, Suppl. xi 396 sq
 2) πεπονήσϑω lin. 16 5: γεγονέτω.
 
-F; corr. ed. Basil.* 15. B4, A4 Torellius. 16. EZ, 4Z Torellius. 17. EB, ΒΖ idem. 19. βάσιν μέν Torellius.
+F; corr. ed. Basil.* 15. B4, A4 Torellius. 16. EZ, 4Z
+Torellius. 17. EB, ΒΖ idem. 19. βάσιν μέν Torellius.
 
 σι
 
@@ -5494,7 +5953,12 @@ F; corr. ed. Basil.* 15. B4, A4 Torellius. 16. EZ, 4Z Torellius. 17. EB, ΒΖ id
 
 238 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Β΄.
 
-ΑΓΗ τῷ 4477. καί ἐστιν, ὡς τὸ ἀπὸ ΒΑ πρὸς τὸ ἀπὸ 44, οὕτως ἡ ἐπιφάνεια τοῦ ABI? τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ 44 Γ τμήματος. τοῦτο γὰρ προ- γέγραπται [δεικτέον, ὅτι τὸ μεῖξον τμῆμα τῆς σφαίρας πρὸς τὸ ἔλασσον ἐλάσσονα λόγον ἔχει ἢ διπλάσιον, ἥπερ ἡ ἐπιφάνεια τοῦ μείξονος τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐλάσσονος τμήματος]. λέγω, ὅτι καὶ € ΑΘΓ κῶνος πρὸς τὸν 4ΗΓ, τουτέστιν ἡ ΖΘ πρὸς ZH, ἐλάσσονα λόγον ἔχει ἢ διπλάσιον τοῦ. ὃν ἔχει τὸ ἀπὸ BA πρὸς τὸ ἀπὸ 44, τουτέστιν ἡ ΒΖ πρὸς ZZ. καὶ ἐπεί ἐστιν, ὡς [μὲν] συναμφότερος ἡ Ε41Ζ πρὸς ZZ, οὕτως ἡ ΘΖ πρὸς ΖΒ [ὡς δὲ συναμφότερος  EBZ πρὸς ΒΖ, οὕτως ἡ ΖΗ πρὸς Ζ41]. ἔσται καὶ ὡς ἡ ΒΖ πρὸς Z4, ἡ ΘΒ πρὸς ΒΕ. ἴση γὰρ ἡ BE τῇ 4 E [τοῦτο γὰρ ἐν τοῖς ἐπάνω συναποδέδεικται]. πά- λιν ἐπεί ἐστιν, ὡς συναμφότερος ἡ ΕΒΖ πρὸς ΒΖ, ἡ ΗΖ πρὸς Z4, ἔστω τῇ ΒΕ ἴση ἡ ΒΚ. δῆλον γάρ, ὅτι μείξων ἐστὶν ἡ ΘΒ τῆς BE, ἐπεὶ καὶ ἡ ΒΖ τῆς Z4. καὶ ἔσται, ὡς ἡ ΚΖ πρὸς ΖΒ, ἡ ΗΖ πρὸς Z Z. ὡς δὲ ἡ ΖΒ πρὸς Z4, ἐδείχϑη ἡ ΘΒ πρὸς BE, ἴση δὲ ἡ ΒΕ τῇ ΚΒ' ὡς ἄρα ἡ ΘΒ πρὸς ΒΚ, οὕτως ἡ ΚΖ πρὸς ΖΗ. καὶ ἐπεὶ ἡ ΘΖ πρὸς ΖΚ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΘΒ πρὸς BK, ὡς δὲ ἡ ΘΒ πρὸς BK, ἐδείχϑη ἡ ΚΖ πρὸς ZH, ἡ ΘΖ ἄρα πρὸς ΖΚ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΚΖ πρὸς ΖΗ. ἔλασσον ἄρα τὸ ὑπὸ τῶν ΘΖΗ τοῦ ἀπὸ ΖΚ. τὸ ἄρα ὑπὸ τῶν ΘΖΗ πρὸς τὸ ἀπὸ ΖΗ [τουτέστιν ἡ ΖΘ πρὸς ZH] ἐλάσσονα λόγον ἔχει! τοῦ, ὃν ἔχει τὸ ἀπὸ τῆς ΚΖ πρὸς τὸ ἀπὸ ΖΗ [τὸ δὲ ἀπὸ ΚΖ πρὸς τὸ ἀπὸ
+ΑΓΗ τῷ 4477. καί ἐστιν, ὡς τὸ ἀπὸ ΒΑ πρὸς τὸ ἀπὸ 44, οὕτως ἡ ἐπιφάνεια τοῦ ABI? τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ 44 Γ τμήματος. τοῦτο γὰρ προ- γέγραπται [δεικτέον, ὅτι τὸ μεῖξον τμῆμα τῆς σφαίρας πρὸς τὸ ἔλασσον ἐλάσσονα λόγον ἔχει ἢ διπλάσιον, ἥπερ ἡ ἐπιφάνεια τοῦ μείξονος τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐλάσσονος τμήματος]. λέγω, ὅτι καὶ € ΑΘΓ κῶνος πρὸς τὸν 4ΗΓ, τουτέστιν ἡ ΖΘ πρὸς ZH, ἐλάσσονα λόγον ἔχει ἢ διπλάσιον τοῦ. ὃν ἔχει τὸ ἀπὸ
+BA πρὸς τὸ ἀπὸ 44, τουτέστιν ἡ ΒΖ πρὸς ZZ. καὶ ἐπεί ἐστιν, ὡς [μὲν] συναμφότερος ἡ Ε41Ζ πρὸς ZZ, οὕτως ἡ ΘΖ πρὸς ΖΒ [ὡς δὲ συναμφότερος  EBZ πρὸς ΒΖ, οὕτως ἡ ΖΗ πρὸς Ζ41]. ἔσται καὶ ὡς ἡ ΒΖ πρὸς Z4, ἡ ΘΒ πρὸς ΒΕ. ἴση γὰρ ἡ BE τῇ
+4 E [τοῦτο γὰρ ἐν τοῖς ἐπάνω συναποδέδεικται]. πά- λιν ἐπεί ἐστιν, ὡς συναμφότερος ἡ ΕΒΖ πρὸς ΒΖ, ἡ ΗΖ πρὸς Z4, ἔστω τῇ ΒΕ ἴση ἡ ΒΚ. δῆλον γάρ, ὅτι μείξων ἐστὶν ἡ ΘΒ τῆς BE, ἐπεὶ καὶ ἡ ΒΖ τῆς
+Z4. καὶ ἔσται, ὡς ἡ ΚΖ πρὸς ΖΒ, ἡ ΗΖ πρὸς Z Z. ὡς δὲ ἡ ΖΒ πρὸς Z4, ἐδείχϑη ἡ ΘΒ πρὸς BE, ἴση δὲ ἡ ΒΕ τῇ ΚΒ' ὡς ἄρα ἡ ΘΒ πρὸς ΒΚ, οὕτως ἡ ΚΖ πρὸς ΖΗ. καὶ ἐπεὶ ἡ ΘΖ πρὸς ΖΚ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΘΒ πρὸς BK, ὡς δὲ ἡ ΘΒ πρὸς
+BK, ἐδείχϑη ἡ ΚΖ πρὸς ZH, ἡ ΘΖ ἄρα πρὸς ΖΚ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΚΖ πρὸς ΖΗ. ἔλασσον ἄρα τὸ ὑπὸ τῶν ΘΖΗ τοῦ ἀπὸ ΖΚ. τὸ ἄρα ὑπὸ τῶν ΘΖΗ πρὸς τὸ ἀπὸ ΖΗ [τουτέστιν ἡ ΖΘ πρὸς
+ZH] ἐλάσσονα λόγον ἔχει! τοῦ, ὃν ἔχει τὸ ἀπὸ τῆς ΚΖ πρὸς τὸ ἀπὸ ΖΗ [τὸ δὲ ἀπὸ ΚΖ πρὸς τὸ ἀπὸ
 
 2. ἀπὸ 447 ἀπὸ om. F; corr. ed. Basil. 9. διπλάσιον]
 διπλασίονα Eutocius. 11. ΕΖ, 42 Torellus. 12, EB, ΒΖ
@@ -5503,7 +5967,16 @@ F; corr. ed. Basil.* 15. B4, A4 Torellius. 16. EZ, 4Z Torellius. 17. EB, ΒΖ id
 . ABI, et conus AI'H segmento 4441 Γ [ρτορ. 2]. et
 
 )
-superficies segmenti .4BI' ad superficiem segmenti AAI eam rationem habet, quam B.4?: 4.413. hoe enim antea demonstratum est.) dico, etiam?) conum ΑΘΙΓ δὰ AHI', hoc est OZ: ZH [1 lemm. 1 p. 80] minorem quam duplieem rationem habere, quam BA?:444?, hoc est BZ: ZZ [u. Eutocius]. et quoniam EZ -- 42:42 -- ΘΖ: ΖΒ, erit etiam BZ:Z4-—0B:BE; nam BE -—- 4E) rursus quoniam EB-L-BZ:BZ-— HZ:ZA, sit Β Καὶ — B E. adparet enim ΘΒ." B E, quia BZ Z4. eb erit KZ: ZB — HZ:Z424) sed LB:Z4-—0B:BE, ut demonstratum est, οὐ B.E — K B; quare ΘΒ. ΒΚ --ΚΖ: ΖΗ.) et quomam ΘΖ: ΖΚ “ΘΒ: ΒΚ [u. Eutocius], sed demonstratum est 9B: BK — KZ: ZH, itaque GOZiE-JXE:LH. quare ΘΖ »« ZH « Z K? [u. Eutocius] . itaque OZ» ΖΗ: ΖΗ" «.- ΚΖ' :ΖΗ" [u. Eutocius].5)
+superficies segmenti .4BI' ad superficiem segmenti
+AAI eam rationem habet, quam B.4?: 4.413. hoe enim antea demonstratum est.) dico, etiam?) conum ΑΘΙΓ δὰ AHI', hoc est OZ: ZH [1 lemm. 1 p. 80] minorem quam duplieem rationem habere, quam
+BA?:444?, hoc est BZ: ZZ [u. Eutocius]. et quoniam EZ -- 42:42 -- ΘΖ: ΖΒ, erit etiam
+BZ:Z4-—0B:BE;
+nam BE -—- 4E) rursus quoniam
+EB-L-BZ:BZ-— HZ:ZA, sit Β Καὶ — B E. adparet enim ΘΒ." B E, quia BZ Z4. eb erit KZ: ZB — HZ:Z424) sed
+LB:Z4-—0B:BE, ut demonstratum est, οὐ B.E — K B; quare ΘΒ. ΒΚ --ΚΖ: ΖΗ.) et quomam ΘΖ: ΖΚ “ΘΒ: ΒΚ [u. Eutocius], sed demonstratum est 9B: BK — KZ: ZH, itaque
+GOZiE-JXE:LH.
+quare ΘΖ »« ZH « Z K? [u. Eutocius] . itaque
+OZ» ΖΗ: ΖΗ" «.- ΚΖ' :ΖΗ" [u. Eutocius].5)
 
 1) Demonstratum est (1, 42---48), superficies segmentorum
 aequales esse circulis, cuius radii sint Β 4, 44; sed circuli illi inter.se rationem habent, quam BA?: 44: (Eucl. XII, 9).
@@ -5522,7 +5995,8 @@ tum ἐναλλάξ (Eucl. V, 16).
 6) Ex eius adnotatione adparet, Archimedem scripsisse lin.
 28: ἔχει ἤπερ τὸ ἀπὸ KZ πρὸς κτλ.
 
-idem. 16. ἐστιν] ἐστι F. EB, ΒΖ 'Torellius. 26. ΘΖ, ZH idem, ut lin. 27.
+idem. 16. ἐστιν] ἐστι F. EB, ΒΖ 'Torellius. 26. ΘΖ,
+ZH idem, ut lin. 27.
 
 ὡς eiae M EE -
 
@@ -5538,9 +6012,13 @@ idem. 16. ἐστιν] ἐστι F. EB, ΒΖ 'Torellius. 26. ΘΖ, ZH idem, ut l
 
 240 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Β΄.
 
-ΖΗ διπλασίονα λόγον ἔχει. ἤπερ ἡ ΚΖ πρὸς ΖΗ]. ἡ ἄρα ΘΖ πρὸς ΖΗ ἐλάσσονα λόγον ἔχει ἢ διπλα- σίονα τοῦ, ὃν ἔχει ἡ ΚΖ πρὸς ZH [9 ΚΖ πρὸς ΖΗ ἐλάσσονα λόγον ἔχει ἢ διπλασίονα τοῦ, ὃν ἔχει ἡ ΒΖ πρὸς Ζ4). τοῦτο δὲ ἐζητοῦμεν. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΕ τῇ ΕΖ, ἔλασσον ἄρα τὸ ὑπὸ τῶν ΒΖΖΩ τοῦ ὑπὸ τῶν BE. ἡ ZB ἄρα πρὸς ΒΕ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΕΖ πρὸς 4Ζ, τουτέστιν ἡ ΘΒ πρὸς ΒΖ. ἔλασσον ἄρα τὸ ἀπὸ ZB τοῦ ὑπὸ τῶν O BE, τουτέστι τοῦ ὑπὸ τῶν ΘΒΚ. ἔστω ἴσον τὸ ἀπὸ ΒΝ τῷ ὑπὸ OBK. ἔστιν ἄρα. ὡς ἡ ΘΒ πρὸς ΒΚ, τὸ ἀπὸ ΘΝ πρὸς τὸ ἀπὸ NK. τὸ δὲ ἀπὸ ΘΖ πρὸς τὸ ἀπὸ ΖΚ μείζονα λόγον ἔχει, ἢ τὸ ἀπὸ ΘΝ πρὸς τὸ ἀπὸ NK [καὶ τὸ ἀπὸ ΘΖ ἄρα πρὸς τὸ ἀπὸ ΖΚ μείξονα λόγον ἔχει, ἥπερ ἡ ΘΒ πρὸς ΒΚ, τουτέστιν ἡ ΘΒ πρὸς BE, τουτέστιν ἡ ΚΖ πρὸς ZH] ἡ ἄρα ΘΖ πρὸς ΖΗ μείζονα λόγον ἔχει ἢ ἡμιόλιον τοῦ τῆς ΚΖ πρὸς ZH [τοῦτο γὰρ ἐπὶ τέλει]. καί ἐστιν, ὡς μὲν ἡ ΘΖ πρὸς ΖΗ, ὁ AOT κῶνος πρὸς τὸν AHI' κῶνον. τουτέστι τὸ ΑΒΓ τμῆμα πρὸς τὸ 44Γ τμῆμα. ὡς δὲ ἡ KZ πρὸς ZH, ἡ ΒΖ πρὸς Ζ4, τουτέστι τὸ ἀπὸ Β.4 πρὸς τὸ ἀπὸ 44. τουτέστιν ἡ ἐπιφάνεια τοῦ ABI τμή- ματος πρὸς τὴν ἐπιφάνειαν τοῦ 441 Γ τμήματος. ὥστε τὸ μεῖξον τμῆμα πρὸς τὸ ἔλασσον ἐλάσσονα μὲν ἢ διπλασίονα λόγον ἔχει τοῦ, ὃν ἔχει ἡ ἐπιφάνεια τοῦ μείζονος τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐλάσσονος τμήματος, μείξονα δὲ ἢ ἡμιόλιον.
+ΖΗ διπλασίονα λόγον ἔχει. ἤπερ ἡ ΚΖ πρὸς ΖΗ]. ἡ ἄρα ΘΖ πρὸς ΖΗ ἐλάσσονα λόγον ἔχει ἢ διπλα- σίονα τοῦ, ὃν ἔχει ἡ ΚΖ πρὸς ZH [9 ΚΖ πρὸς ΖΗ ἐλάσσονα λόγον ἔχει ἢ διπλασίονα τοῦ, ὃν ἔχει ἡ ΒΖ πρὸς Ζ4). τοῦτο δὲ ἐζητοῦμεν. καὶ ἐπεὶ ἴση ἐστὶν ἡ ΒΕ τῇ ΕΖ, ἔλασσον ἄρα τὸ ὑπὸ τῶν ΒΖΖΩ τοῦ ὑπὸ τῶν BE. ἡ ZB ἄρα πρὸς ΒΕ ἐλάσσονα λόγον ἔχει, ἤπερ ἡ ΕΖ πρὸς 4Ζ, τουτέστιν ἡ ΘΒ πρὸς ΒΖ. ἔλασσον ἄρα τὸ ἀπὸ ZB τοῦ ὑπὸ τῶν O BE, τουτέστι τοῦ ὑπὸ τῶν ΘΒΚ. ἔστω ἴσον τὸ ἀπὸ ΒΝ τῷ ὑπὸ
+OBK. ἔστιν ἄρα. ὡς ἡ ΘΒ πρὸς ΒΚ, τὸ ἀπὸ ΘΝ πρὸς τὸ ἀπὸ NK. τὸ δὲ ἀπὸ ΘΖ πρὸς τὸ ἀπὸ ΖΚ μείζονα λόγον ἔχει, ἢ τὸ ἀπὸ ΘΝ πρὸς τὸ ἀπὸ NK
+[καὶ τὸ ἀπὸ ΘΖ ἄρα πρὸς τὸ ἀπὸ ΖΚ μείξονα λόγον ἔχει, ἥπερ ἡ ΘΒ πρὸς ΒΚ, τουτέστιν ἡ ΘΒ πρὸς BE, τουτέστιν ἡ ΚΖ πρὸς ZH] ἡ ἄρα ΘΖ πρὸς ΖΗ μείζονα λόγον ἔχει ἢ ἡμιόλιον τοῦ τῆς ΚΖ πρὸς ZH
+[τοῦτο γὰρ ἐπὶ τέλει]. καί ἐστιν, ὡς μὲν ἡ ΘΖ πρὸς ΖΗ, ὁ AOT κῶνος πρὸς τὸν AHI' κῶνον. τουτέστι τὸ ΑΒΓ τμῆμα πρὸς τὸ 44Γ τμῆμα. ὡς δὲ ἡ KZ πρὸς ZH, ἡ ΒΖ πρὸς Ζ4, τουτέστι τὸ ἀπὸ Β.4 πρὸς τὸ ἀπὸ 44. τουτέστιν ἡ ἐπιφάνεια τοῦ ABI τμή- ματος πρὸς τὴν ἐπιφάνειαν τοῦ 441 Γ τμήματος. ὥστε τὸ μεῖξον τμῆμα πρὸς τὸ ἔλασσον ἐλάσσονα μὲν ἢ διπλασίονα λόγον ἔχει τοῦ, ὃν ἔχει ἡ ἐπιφάνεια τοῦ μείζονος τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ἐλάσσονος τμήματος, μείξονα δὲ ἢ ἡμιόλιον.
 
-ὃ. ZH] ZH. ὡς δέ Torellius. ΖΗ ΖΗ, ἡ ΒΖ πρὸς Z4. ἡ ΘΖ ἄρα πρὸς ZH idem. uerba uncis inclusa om. Cr., in parenthesi habet ed. Basil. 6. ΒΖ, ZZ 'Torellius. [?
+ὃ. ZH] ZH. ὡς δέ Torellius. ΖΗ ΖΗ, ἡ ΒΖ πρὸς
+Z4. ἡ ΘΖ ἄρα πρὸς ZH idem. uerba uncis inclusa om. Cr., in parenthesi habet ed. Basil. 6. ΒΖ, ZZ 'Torellius. [?
 
 BE, EZ idem. 9. ΘΒ, B E idem. 10. ΘΒ, BK idem.
 11. € BK] ed. Basil.; BG K F; ΘΒ, BK Torellius. 13. ἀπὸ
@@ -5549,17 +6027,22 @@ BE, EZ idem. 9. ΘΒ, B E idem. 10. ΘΒ, BK idem.
 
 DE SPHAERA ET CYLINDRO II. 241
 
-. quare ΘΖ : ZH minorem quam duplicem rationem habet, quam KZ: ZH. hoe autem quaerebamus." οὗ quonam BE — EZ, erit ΒΖ »« ZA« BE»« ΕΖ [u. Eutocius] itaque ZB: BE « EZ: 4Z [u. Eutoeius] ἢ. e. 0B: ΒΖ.) quare ZB* « OB »« ΒΕ", hoe οϑὺ «“ ΘΒ »«. BK [nam BE— BK]. st BN? — ΘΒ »« BK. erit igitur 9B: BK — 0N?*:N K*? [u. Eutocius]. sed 0Z*':ZK?*—0N?:NK? [u. Eutocius].
+. quare ΘΖ : ZH minorem quam duplicem rationem habet, quam KZ: ZH. hoe autem quaerebamus." οὗ quonam BE — EZ, erit ΒΖ »« ZA« BE»« ΕΖ
+[u. Eutocius] itaque ZB: BE « EZ: 4Z [u. Eutoeius] ἢ. e. 0B: ΒΖ.) quare ZB* « OB »« ΒΕ", hoe οϑὺ «“ ΘΒ »«. BK [nam BE— BK]. st
+BN? — ΘΒ »« BK.
+erit igitur 9B: BK — 0N?*:N K*? [u. Eutocius]. sed 0Z*':ZK?*—0N?:NK? [u. Eutocius].
 
 itaque ΘΖ : Z H ratio maior quam sesquialtera est quam ratio KZ:ZH [u. Eutocius]. et ut ΘΖ : ZH, ita conus A4O0I' ad conum AHT' [p. 238, 8], hoc est segmentum A4BI'ad segmentum 4471 [ρ. 290, 21]. est autem K Z: ZH — BZ:Z 4 [p.239 not.5] —B 4?: A 4?
 [p. 238, 10], hoe est superficies segmenti A4BI' ad superfieiem segmenti 42/I'[p. 239 not. 1l]. itaque segmentum maius ad minus minorem quam duplicem rationem habet, quam superficies segmenti maioris ad superficiem minoris, maiorem autem quam sesquialteram.
 
 1) Quaerebatur proprie
-ΖΘ:ΖΗ «823: 245 (p. 238, 7—10); sed est (p. 239 not. 5) ΚΖ:ΖΗ ΞΕ ΒΖ: 225: KZ?*:ZH?- BZ*i:Zzg"? 3: 92: ZH « BZ*:Z4A*,
+ΖΘ:ΖΗ «823: 245
+(p. 238, 7—10); sed est (p. 239 not. 5) ΚΖ:ΖΗ ΞΕ ΒΖ: 225: KZ?*:ZH?- BZ*i:Zzg"? 3: 92: ZH « BZ*:Z4A*,
 2) Nam Ez: 4Z — ΘΒ: ΒΖ (p. 239 not. 3).
 3) Cfr. Quaest. Arch. p. 45; Eutocius ad p. 238, 25.
 
-ΝΑΊ ἀπό om. F; corr. Torellius. 28, ὥστε] Hauber; αλ- Aors F, uulgo; ὥστε ἄρα Nizze.
+ΝΑΊ ἀπό om. F; corr. Torellius. 28, ὥστε] Hauber; αλ-
+Aors F, uulgo; ὥστε ἄρα Nizze.
 
 Archimedes, ed. Heiberg. I. 16
 
@@ -5575,18 +6058,24 @@ Archimedes, ed. Heiberg. I. 16
 
 AAA SX.
 
-Ἔστω σφαῖρα. ἐν 5 μέγιστος κύκλος ὁ ABI 4, διάμετρος δὲ ἡ AI, κέντρον δὲ τὸ E, καὶ τετυμήσϑω ἐπιπέδῳ ὀρϑῷ διὰ τῆς B. πρὸς τὴν AI. λέγω, ὅτι τὸ μεῖζον τμῆμα τὸ 4.48 πρὸς τὸ ἔλασσον τὸ ΒΓΖ ἐλάσσονα ἢ διπλάσιον λόγον ἔχει τοῦ, ὃν ἔχει ἡ ἐπι- φάνεια τοῦ 48 4 τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ΒΓ. τμήματος. μείζονα δὲ ἢ ἡμιόλιον. ἐπεξεύχϑωσαν γὰρ αἵ 48. ΒΓ. ὁ δὲ τῆς ἐπιφανείας πρὸς τὴν ἐπι- φάνειαν λόγος ὃ τοῦ κύκλου ἐστίν, οὗ ἡ ἐκ τοῦ κέν- τρου ἡ AB, πρὸς τὸν κύκλον, οὗ ἡ ἐκ τοῦ κέντρου ἡ BI, τουτέστιν ὁ τῆς 40 πρὸς τὴν OI. κείσϑω τῇ ἐκ τοῦ κέντρου τοῦ κύκλου ἴση ἑκατέρα τῶν AZ, ΓΗ. ὁ δὴ τοῦ Β44 τμήματος πρὸς τὸ Bl λόγος συν- ἥπται ἐκ τοῦ, ὃν ἔχει τὸ BA ZA τμῆμα πρὸς τὸν κχκῶ- vov, οὗ ἡ βάσις μέν ἐστιν ὁ περὶ διάμετρον τὴν Β 4 κύκλος. κορυφὴ δὲ τὸ Α΄ σημεῖον, καὶ ὁ αὐτὸς κῶνος πρὸς τὸν κῶνον τὸν βάσιν μὲν ἔχοντα τὴν αὐτήν, κορυφὴν δὲ τὸ Γ σημεῖον, καὶ ὃ εἰρημένος κῶνος πρὸς τὸ BI'4 τμῆμα. ἀλλ᾽ 0 μὲν τοῦ ΒΑ4 τμήματος λόγος πρὸς τὸν B.A 4 κῶνον, ὁ τῆς ΗΘ ἐστι πρὸς ΘΙ᾽ ὁ δὲ τοῦ κώνου πρὸς τὸν κῶνον ὁ τῆς 49 πρὸς OI* ὁ δὲ τοῦ ΒΓΖ κώνου πρὸς τὸ τμῆμα τὸ BIZ ὃ τῦς A0 ἐστι πρὸς ΘΖ. ὁ δὲ συνημμένος ἐκ τοῦ τῆς HO πρὸς ΘΓ καὶ τῆς 4€ πρὸς ΘΓ ὃ τοῦ ὑπὸ τῶν ΗΘΑ͂
+Ἔστω σφαῖρα. ἐν 5 μέγιστος κύκλος ὁ ABI 4, διάμετρος δὲ ἡ AI, κέντρον δὲ τὸ E, καὶ τετυμήσϑω ἐπιπέδῳ ὀρϑῷ διὰ τῆς B. πρὸς τὴν AI. λέγω, ὅτι τὸ μεῖζον τμῆμα τὸ 4.48 πρὸς τὸ ἔλασσον τὸ ΒΓΖ ἐλάσσονα ἢ διπλάσιον λόγον ἔχει τοῦ, ὃν ἔχει ἡ ἐπι- φάνεια τοῦ 48 4 τμήματος πρὸς τὴν ἐπιφάνειαν τοῦ ΒΓ. τμήματος. μείζονα δὲ ἢ ἡμιόλιον. ἐπεξεύχϑωσαν γὰρ αἵ 48. ΒΓ. ὁ δὲ τῆς ἐπιφανείας πρὸς τὴν ἐπι- φάνειαν λόγος ὃ τοῦ κύκλου ἐστίν, οὗ ἡ ἐκ τοῦ κέν- τρου ἡ AB, πρὸς τὸν κύκλον, οὗ ἡ ἐκ τοῦ κέντρου ἡ BI, τουτέστιν ὁ τῆς 40 πρὸς τὴν OI. κείσϑω τῇ ἐκ τοῦ κέντρου τοῦ κύκλου ἴση ἑκατέρα τῶν AZ, ΓΗ. ὁ δὴ τοῦ Β44 τμήματος πρὸς τὸ Bl λόγος συν- ἥπται ἐκ τοῦ, ὃν ἔχει τὸ BA ZA τμῆμα πρὸς τὸν κχκῶ- vov, οὗ ἡ βάσις μέν ἐστιν ὁ περὶ διάμετρον τὴν Β 4 κύκλος. κορυφὴ δὲ τὸ Α΄ σημεῖον, καὶ ὁ αὐτὸς κῶνος πρὸς τὸν κῶνον τὸν βάσιν μὲν ἔχοντα τὴν αὐτήν, κορυφὴν δὲ τὸ Γ σημεῖον, καὶ ὃ εἰρημένος κῶνος πρὸς τὸ BI'4 τμῆμα. ἀλλ᾽ 0 μὲν τοῦ ΒΑ4 τμήματος λόγος πρὸς τὸν B.A 4 κῶνον, ὁ τῆς ΗΘ ἐστι πρὸς ΘΙ᾽ ὁ δὲ τοῦ κώνου πρὸς τὸν κῶνον ὁ τῆς 49 πρὸς OI* ὁ δὲ τοῦ ΒΓΖ κώνου πρὸς τὸ τμῆμα τὸ BIZ ὃ τῦς
+A0 ἐστι πρὸς ΘΖ. ὁ δὲ συνημμένος ἐκ τοῦ τῆς HO πρὸς ΘΓ καὶ τῆς 4€ πρὸς ΘΓ ὃ τοῦ ὑπὸ τῶν ΗΘΑ͂
 
 12. ἡ ΒΙ προς (comp. HBI'F; corr. ed. Basil.*; fort.
 ἐστὶν ἡ BI.  OI'|ATFBC*. 14.05]scripsi; δὲ F, uulgo.
 16. οὗ ἡ] ἡ delendum censeo. («c cum comp. ἧς F. 18.
-κῶνον τόν] scripsi; τόν om. F, uulgo. 24. συνημμένος] alterum g supra scriptum manu 1 F. 26. HO 4] scripsi; HAO F; A0 H ed. Basi, 40, ΘΗ Torellius.
+κῶνον τόν] scripsi; τόν om. F, uulgo. 24. συνημμένος] alterum g supra scriptum manu 1 F. 26. HO 4] scripsi; HAO
+F; A0 H ed. Basi, 40, ΘΗ Torellius.
 
 DE SPHAERA ET CYLINDRO II. 243
 
 ALITER!)
 
-Sit sphaera, in qua circulus maximus 4 Β ΓΖ, diameirus autem 4I, centrum autem £, et secetur plano per B ad ATI'perpendiculari. dico, segmentum maius 4 AB ad minus BI'Z4 minorem quam duplicem rationem habere, quam habet superficies segmenti 4 B ad superficiem segmenti BI, maiorem autem, quam sesquialteram. ducantur enim 4B, BI'lineae. iam ratio superficiei ad superficiem ea est, quam habet eireulus, cuius radius est 4.8, ad circulum, cuius radius est ΒΓ [I, 42—43], hoc est 40: GI?) ponatur radio circuli aequalis utraque linea 4Z, ΓΗ͂. itaque ralio segmenti B.47/1 ad segmentum BI'4/?) composita est ex ratione, quam habet segmentum B “4 ad conum, culus basis est circulus circum diametrum ΒΖ descriptus, uertex autem punctum 4, et ratione, quam habet idem conus ad conum basim habentem eandem, uerticem autem punctum I, et ratione, quam hic conus, quem [ultimo loco] commemorauimus, ad segmentum BI'4 habet [u. Eutocius] sed segmentum B A ad conum Βὶ 4.2] eam habet rationem, quam ΗΘ: 6T' [prop. 2 πόρ.], conus uero ad conum eam, quam 40:61 [IL λημμ. 1 p. 80], conus autem Β ΓΖ ad segmentum BlI' eam, quam 40 : ΘΖ [prop. 2 zog. et Eucl. V, 7 . 1) Haec demonstratio, quam etiam Eutocius habuit, priore neque clarior neque breuior est. sed cum. uerba ipsa pessime deprauata esse constet, ueri simile est, tenorem quoque demonstrationis a transscriptore dilatatum et amplificatum esse (Neue Jahrb. Suppl. XI p. 395—96; Quaest. Arch. p. 75—76).
+Sit sphaera, in qua circulus maximus 4 Β ΓΖ, diameirus autem 4I, centrum autem £, et secetur plano per B ad ATI'perpendiculari. dico, segmentum maius
+4 AB ad minus BI'Z4 minorem quam duplicem rationem habere, quam habet superficies segmenti 4 B ad superficiem segmenti BI, maiorem autem, quam sesquialteram. ducantur enim 4B, BI'lineae. iam ratio superficiei ad superficiem ea est, quam habet eireulus, cuius radius est 4.8, ad circulum, cuius radius est ΒΓ [I, 42—43], hoc est 40: GI?) ponatur radio circuli aequalis utraque linea 4Z, ΓΗ͂. itaque ralio segmenti B.47/1 ad segmentum BI'4/?) composita est ex ratione, quam habet segmentum B “4 ad conum, culus basis est circulus circum diametrum ΒΖ descriptus, uertex autem punctum 4, et ratione, quam habet idem conus ad conum basim habentem eandem, uerticem autem punctum I, et ratione, quam hic conus, quem [ultimo loco] commemorauimus, ad segmentum BI'4 habet [u. Eutocius] sed segmentum B A ad conum Βὶ 4.2] eam habet rationem, quam ΗΘ: 6T'
+[prop. 2 πόρ.], conus uero ad conum eam, quam 40:61
+[IL λημμ. 1 p. 80], conus autem Β ΓΖ ad segmentum
+BlI' eam, quam 40 : ΘΖ [prop. 2 zog. et Eucl. V, 7 . 1) Haec demonstratio, quam etiam Eutocius habuit, priore neque clarior neque breuior est. sed cum. uerba ipsa pessime deprauata esse constet, ueri simile est, tenorem quoque demonstrationis a transscriptore dilatatum et amplificatum esse (Neue Jahrb. Suppl. XI p. 395—96; Quaest. Arch. p. 75—76).
 
 2) Nam circuli inter se rationem habent, quam AB?: BI"?
 (Eucl. XII, 2); tum u. p. 238, 10.
@@ -5607,12 +6096,16 @@ genuinam cognoscimus: lin. 14: BI'Z τμῆμα, σύγκειται 8x τὲ
 φημὶ δή. ὅτι καὶ τὸ μεῖξον τμῆμα πρὸς τὸ ἔλασ- cov μείζονα λόγον ἔχει ἢ ἡμιόλιον τοῦ τῆς ἐπιφανείας
 
 1. τὸ ἀπο] (prius) τὴν F; corr. BD. |. 2. OI'] HO, GIF; corr.
-ed. Basil, Cr. 8. ἐπί] (prius) προς per comp. F ; corr. ed. Basil. ΗΘ, ΘΑ "Torelius. 4. ἐπί] προς per comp. Εἰ; corr. ed. Basil. T Post prius 9.4 in ed. Basil. et Cr. legitur: πρὸς τὸ ἀπὸ ΘΤΙ͂' ἐπὶ τὴν ΘΗ͂, sed haec uerba om. F; Torellius ea recepit, O H in ΘΖ mutato, et praeterea addidit: ὃ αὐτός ἐστι τῷ ἀπὸ 4Θ ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ or ἐπὶ τὴν ΘΖ. ó δὲ τοῦ ὑπὸ τῶν ΗΘ, 04 ἐπὶ τὴν ΘΑ πρὸς τὸ ἀπὸ ΘΓ ἐπὶ τὴν OH. aliam huius loci diffcillimi emendandi uiam ingressus sum Neue Jahrb. Suppl. XI p. 396, nondum cognita scriptura codicis ἘΝ.
+ed. Basil, Cr. 8. ἐπί] (prius) προς per comp. F ; corr. ed. Basil. ΗΘ, ΘΑ "Torelius. 4. ἐπί] προς per comp. Εἰ; corr. ed. Basil. T Post prius 9.4 in ed. Basil. et Cr. legitur: πρὸς τὸ ἀπὸ ΘΤΙ͂' ἐπὶ τὴν ΘΗ͂, sed haec uerba om. F; Torellius ea recepit, O H in ΘΖ mutato, et praeterea addidit: ὃ αὐτός ἐστι τῷ ἀπὸ 4Θ ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ or ἐπὶ τὴν ΘΖ. ó δὲ τοῦ ὑπὸ τῶν ΗΘ, 04 ἐπὶ τὴν ΘΑ πρὸς τὸ ἀπὸ ΘΓ ἐπὶ τὴν OH. aliam huius loci diffcillimi emendandi uiam ingressus sum Neue
+Jahrb. Suppl. XI p. 396, nondum cognita scriptura codicis ἘΝ.
 5. ἐπί] (priore loco) scripsi; πρὸς F, uulgo. τὴν ΘΗ] το
 
 DE SPHAERA ET CYLINDRO II. 245
 
- z09.; u. Eutocius] sed ratio ex HO : OI' e& 40 : ΘΙ composita haee est: H0 »« 0.4: OI' [u. Eutocius]. sed HO »« 0.4: 0I? una cum 40: ΘΖ est (HO »« 0 4) »« 0.4 : OI? »« ΘΖ [u. lemma Eutocii].") sed (HO»«0 4)»«0 A[:9 1"? 2« 0Z2]— 0 A4* »« OH [:91"7»«0Z] [ibid.] itaque [demonstrandum 680] 04? »« OH : OI? 2« OZ « A0? : OI",
+ z09.; u. Eutocius] sed ratio ex HO : OI' e& 40 : ΘΙ composita haee est: H0 »« 0.4: OI' [u. Eutocius]. sed HO »« 0.4: 0I? una cum 40: ΘΖ est
+(HO »« 0 4) »« 0.4 : OI? »« ΘΖ [u. lemma Eutocii].") sed
+(HO»«0 4)»«0 A[:9 1"? 2« 0Z2]— 0 A4* »« OH [:91"7»«0Z]
+[ibid.] itaque [demonstrandum 680] 04? »« OH : OI? 2« OZ « A0? : OI",
 
 hoe est — 40? 5 ΘΗ : OI? 25« OH [u. Eutocius]. . quare [demonstrandum] ΓΘ" »« ΖΘ. I'G? 2« ΘΗ [u.
 Eutoeius| [demonstrandum] igitur ZO — 9H [quod
@@ -5636,23 +6129,34 @@ in B, ed. Basil, Cr., Torellio additur: πρὸς ἐπιφάνειαν ; idem p
 
 246 ΠΕΡῚ ΣΦΑΙΡΑΣ ΚΑΙ KTAINAPOT Β΄.
 
-λόγου. ἀλλ᾽ 0 μὲν τῶν τμημάτων ἐδείχϑη ὁ αὐτὸς τῷ. ὃν ἔχει τὸ ἀπὸ AO ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ ΘΓΙΓ ἐπὶ τὴν ΘΖ. τοῦ δὲ τῆς ἐπιφανείας λόγου ἡμιό- λιός ἐστιν ὃ τοῦ ἀπὸ AB κύβου πρὸς τὸν. ἀπὸ ΒΓ κύβον. φημὶ δή. ὅτι τὸ ἀπὸ .4O ἐπὶ τὴν OH πρὸς τὸ ἀπὸ ΓΘ ἐπὶ τὴν ΘΖ μείξονα λόγον ἔχει, ἤπερ [ὃ ἀπὸ τῆς AB κύβος πρὸς τὸν ἀπὸ τῆς ΒΓ κύβον, τουτέστιν] ὁ ἀπὸ τῆς 46Θ κύβος πρὸς τὸν ἀπὸ ΘΒ κύβον. τουτέστιν ὁ τοῦ ἀπὸ 4Θ πρὸς τὸ ἀπὸ ΒΘ καὶ ὃ τῆς 4Θ πρὸς ΘΒ. ὁ δὲ τοῦ ἀπὸ AO πρὸς τὸ ἀπὸ ΘΒ προσλαβὼν τὸν τῆς 4Θ πρὸς ΘΒ ὃ τοῦ ἀπὸ A0 ἐστιν πρὸς τὸ ὑπὸ τῶν ΓΘΒ. ὁ δὲ τοῦ ἀπὸ 46 πρὸς τὸ ὑπὸ τῶν ΒΘΓ ὁ τοῦ ἀπὸ AO ἐστιν ἐπὶ τὴν ΘΗ πρὸς τὸ ὑπὸ τῶν ΒΘΓ ἐπὶ τὴν OH. φημὶ δή, ὅτι ἄρα τὸ ἀπὸ 4Θ ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ ΓΘ ἐπὶ τὴν OZ μείξονα λόγον ἔχει. ἤπερ [τὸ ἀπὸ A0 πρὸς τὸ ὑπὸ BOI, τουτέστι] τὸ ἀπὸ 40. ἐπὶ τὴν ΘΗ πρὸς τὸ ὑπὸ ΒΘΓ ἐπὶ τὴν ΘΗ. δεικτέον οὖν, ὅτι τὸ ἀπὸ ΘΙΓ ἐπὶ τὴν ΘΖ ἔλασσόν ἐστι τοῦ ὑπὸ τῶν ΒΘΓ᾽ ἐπὶ τὴν ΗΘ. ὃ ταὐτόν ἐστι τῷ δεῖξαι, ὅτι τὸ ἀπὸ ΓΘ πρὸς τὸ ὑπὸ ΒΘΓΓ ἐλάσσονα λόγον ἔχει. ἤπερ ἡ ΗΘ πρὸς ΘΖ [δεῖ ἄρα δεῖξαι, ὅτι ἡ ΗΘ πρὸς ΘΖ μείζονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς OB]. ἤχϑω ἀπὸ τοῦ E τῇ ΕΓ πρὸς ὀρϑὰς ἡ EK, καὶ ἀπὸ τοῦ
+λόγου. ἀλλ᾽ 0 μὲν τῶν τμημάτων ἐδείχϑη ὁ αὐτὸς τῷ. ὃν ἔχει τὸ ἀπὸ AO ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ ΘΓΙΓ ἐπὶ τὴν ΘΖ. τοῦ δὲ τῆς ἐπιφανείας λόγου ἡμιό- λιός ἐστιν ὃ τοῦ ἀπὸ AB κύβου πρὸς τὸν. ἀπὸ ΒΓ κύβον. φημὶ δή. ὅτι τὸ ἀπὸ .4O ἐπὶ τὴν OH πρὸς τὸ ἀπὸ ΓΘ ἐπὶ τὴν ΘΖ μείξονα λόγον ἔχει, ἤπερ [ὃ ἀπὸ τῆς AB κύβος πρὸς τὸν ἀπὸ τῆς ΒΓ κύβον, τουτέστιν] ὁ ἀπὸ τῆς 46Θ κύβος πρὸς τὸν ἀπὸ ΘΒ κύβον. τουτέστιν ὁ τοῦ ἀπὸ 4Θ πρὸς τὸ ἀπὸ ΒΘ καὶ ὃ τῆς 4Θ πρὸς ΘΒ. ὁ δὲ τοῦ ἀπὸ AO πρὸς τὸ ἀπὸ ΘΒ προσλαβὼν τὸν τῆς 4Θ πρὸς ΘΒ ὃ τοῦ ἀπὸ
+A0 ἐστιν πρὸς τὸ ὑπὸ τῶν ΓΘΒ. ὁ δὲ τοῦ ἀπὸ 46 πρὸς τὸ ὑπὸ τῶν ΒΘΓ ὁ τοῦ ἀπὸ AO ἐστιν ἐπὶ τὴν ΘΗ πρὸς τὸ ὑπὸ τῶν ΒΘΓ ἐπὶ τὴν OH. φημὶ δή, ὅτι ἄρα τὸ ἀπὸ 4Θ ἐπὶ τὴν ΘΗ πρὸς τὸ ἀπὸ ΓΘ ἐπὶ τὴν OZ μείξονα λόγον ἔχει. ἤπερ [τὸ ἀπὸ
+A0 πρὸς τὸ ὑπὸ BOI, τουτέστι] τὸ ἀπὸ 40. ἐπὶ τὴν ΘΗ πρὸς τὸ ὑπὸ ΒΘΓ ἐπὶ τὴν ΘΗ. δεικτέον οὖν, ὅτι τὸ ἀπὸ ΘΙΓ ἐπὶ τὴν ΘΖ ἔλασσόν ἐστι τοῦ ὑπὸ τῶν ΒΘΓ᾽ ἐπὶ τὴν ΗΘ. ὃ ταὐτόν ἐστι τῷ δεῖξαι, ὅτι τὸ ἀπὸ ΓΘ πρὸς τὸ ὑπὸ ΒΘΓΓ ἐλάσσονα λόγον ἔχει. ἤπερ ἡ ΗΘ πρὸς ΘΖ [δεῖ ἄρα δεῖξαι, ὅτι ἡ ΗΘ πρὸς ΘΖ μείζονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς OB]. ἤχϑω ἀπὸ τοῦ E τῇ ΕΓ πρὸς ὀρϑὰς ἡ EK, καὶ ἀπὸ τοῦ
 
 4. πτρϑβον κυκλοῦ F; corr. B. ὅ. κύβον] κυκλον F; corr.
-B. ὅτι τό] ott vov F; "corr. Torelhus. 6. ἤπερ] ἥπερ ἡ Ε; corr. Torellius. 8. ἀπὸ τῆς] τῆς F; corr. B. 9. ἀπὸ A46] 40 F; corr. B. 11. ὁ τοῦ] Nizze (Cr); o δὲ vov F, uulgo. 12. ΓΘ, ΘΒ Torellius. 18. ΒΘ ΓῚ scripsi; ΒΘ, ΘΓ Torellius ;
+B. ὅτι τό] ott vov F; "corr. Torelhus. 6. ἤπερ] ἥπερ ἡ Ε; corr. Torellius. 8. ἀπὸ τῆς] τῆς F; corr. B. 9. ἀπὸ A46] 40
+F; corr. B. 11. ὁ τοῦ] Nizze (Cr); o δὲ vov F, uulgo. 12. ΓΘ, ΘΒ Torellius. 18. ΒΘ ΓῚ scripsi; ΒΘ, ΘΓ Torellius ;
 OBI F, uulgo. 14. BOT'] ut lin. 13. 17. ὑπὸ] απο F; corr. Torellius. BO, ΘΙ idem, ut lin. 18, 20, 21. 24. E τῇ ΕΤ' πρὸς ὀρϑὰς ἡ ἘΚ, καὶ ἀπὸ τοῦ] om. F; corr. Torellius et ed. Basil, nisi quod pro καί habet 7/790; om. Cr.
 
 br -
 
 DE SPHAERA ET CYLINDRO II. 241
 
-inter se. sed demonstratum est, rationem, quam inter se habent segmenta, esse — 40? »« ΘΗ : OI" »« ΘΖ. ratio uero 485: BI" sesquialtera est, quam ratio, quam superficies inter se habent [u. Eutocius]. dico igitur, A A0? »« 0H : ΓΘ" »5« OZ rationem maiorem esse quam A0? : 9 B? [u. Eutocius], hoe est
+inter se. sed demonstratum est, rationem, quam inter se habent segmenta, esse — 40? »« ΘΗ : OI" »« ΘΖ. ratio uero 485: BI" sesquialtera est, quam ratio, quam superficies inter se habent [u. Eutocius]. dico igitur, A
+A0? »« 0H : ΓΘ" »5« OZ rationem maiorem esse quam
+A0? : 9 B? [u. Eutocius], hoe est
  40?: BO? »« 4Θ: ΘΒ |u. Eutocius].
-sed 4A40?:0B? »« 40:0 B — A0? : I'OSX« OB [u. Eutocius]. sed 40?:T]'0»« 0B — A0* 3 OH: (BO»« OI) 25« OH [u. Eutoeius]  dieo igitur A0? »« OH: ΓΘ“ »« ΘΖ!» A0? 5 OH:(BOS«OIT7)2«0H. demonstrandum igitur DI'€?»« ΘΖ «“«(ΒΘ;»«ΘΓῚ »«ΘΗ [u. Eutocius]. quod idem est, ac si demonstramus:
-I'9?: BO »5« OI' X HO: ΘΖ [u. Eutocius].") ducatur ab E puncto ad ET' lineam perpendicularis linea EK, et ἃ B puncto ad eam perpendicularis linea B 4.
+sed 4A40?:0B? »« 40:0 B — A0? : I'OSX« OB
+[u. Eutocius]. sed 40?:T]'0»« 0B — A0* 3 OH: (BO»« OI) 25« OH
+[u. Eutoeius]  dieo igitur
+A0? »« OH: ΓΘ“ »« ΘΖ!» A0? 5 OH:(BOS«OIT7)2«0H. demonstrandum igitur
+DI'€?»« ΘΖ «“«(ΒΘ;»«ΘΓῚ »«ΘΗ [u. Eutocius]. quod idem est, ac si demonstramus:
+I'9?: BO »5« OI' X HO: ΘΖ [u. Eutocius].") ducatur ab E puncto ad ET' lineam perpendicularis linea
+EK, et ἃ B puncto ad eam perpendicularis linea B 4.
 
 1) Uerba sequentia δεῖ lin. 22 — ΘΒ lin. 23 ex Eutocio
-huc translata sunt, propter p. 248 lin. 1—3 superuacua. his deletis uerba ἐπίλοιπον p. 248 lin. 1 — ΘΒ lin. 3, quae habet Eutocius, retinenda sunt.
+huc translata sunt, propter p. 248 lin. 1—3 superuacua. his deletis uerba ἐπίλοιπον p. 248 lin. 1 — ΘΒ lin. 3, quae habet
+Eutocius, retinenda sunt.
 
 [5]
 
@@ -5664,7 +6168,9 @@ huc translata sunt, propter p. 248 lin. 1—3 superuacua. his deletis uerba ἐ�
 
 248 ΠΕΡῚ ZPAIPAX ΚΑΙ KTAINAPOT Β΄.
 
-B κάϑετος ἐπ᾿ αὐτὴν ἡ BA. ἐπίλοιπον ἡμῖν δεῖξαι, διότι ἡ ΗΘ πρὸς ΘΖ μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς ΘΒ. ἴση δέ ἐστιν ἡ ΘΖ συναμφοτέρῳ τῇ 40, KE. δεῖξαι ἄρα δεῖ, ὅτι ἡ HO πρὸς συναμφότερον τὴν ΘΑ͂, ΚΕ μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς ΘΒ. καὶ ἀφαιρεϑείσης ἄρα ἀπὸ τῆς ΘΗ τῆς ΓΘ, ἀπὸ δὲ τῆς ΚΕ τῆς EA ἴσης τῇ ΒΘ δεήσει δειχϑῆναι. ὅτι λοιπὴ ἡ ΓΗ πρὸς λοιπὴν συναμφότερον τὴν A0, Καὶ A μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς OB, τουτέστιν ἡ ΘΒ πρὸς ΘΑ͂, τουτέστιν ἡ AE πρὸς ΘΑ͂. καὶ ἐναλ- λάξ. ὅτι ἡ ΚΕ πρὸς EA μείζονα λόγον ἔχει, ἤπερ συναμφότερος ἡ ΚΑ, 0.4 πρὸς ΘΑ͂. καὶ διελόντι ἡ KA πρὸς AE μείξονα λόγον ἔχει. ἤπερ ἡ Καὶ 4 πρὸς ΘΑ͂. ὅτι ἐλάσσων ἐστὶν ἡ AE τῆς O A.
+B κάϑετος ἐπ᾿ αὐτὴν ἡ BA. ἐπίλοιπον ἡμῖν δεῖξαι, διότι ἡ ΗΘ πρὸς ΘΖ μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς ΘΒ. ἴση δέ ἐστιν ἡ ΘΖ συναμφοτέρῳ τῇ 40,
+KE. δεῖξαι ἄρα δεῖ, ὅτι ἡ HO πρὸς συναμφότερον τὴν ΘΑ͂, ΚΕ μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς ΘΒ. καὶ ἀφαιρεϑείσης ἄρα ἀπὸ τῆς ΘΗ τῆς ΓΘ, ἀπὸ δὲ τῆς ΚΕ τῆς EA ἴσης τῇ ΒΘ δεήσει δειχϑῆναι. ὅτι λοιπὴ ἡ ΓΗ πρὸς λοιπὴν συναμφότερον τὴν A0, Καὶ A μείξονα λόγον ἔχει, ἤπερ ἡ ΓΘ πρὸς OB, τουτέστιν ἡ ΘΒ πρὸς ΘΑ͂, τουτέστιν ἡ AE πρὸς ΘΑ͂. καὶ ἐναλ- λάξ. ὅτι ἡ ΚΕ πρὸς EA μείζονα λόγον ἔχει, ἤπερ συναμφότερος ἡ ΚΑ, 0.4 πρὸς ΘΑ͂. καὶ διελόντι ἡ
+KA πρὸς AE μείξονα λόγον ἔχει. ἤπερ ἡ Καὶ 4 πρὸς ΘΑ͂. ὅτι ἐλάσσων ἐστὶν ἡ AE τῆς O A.
 
 9'.
 Tov τῇ ἴσῃ ἐπιφανείᾳ περιεχομένων σφαιρικῶν τμημάτων μεῖξόν ἐστι τὸ ἡμισφαίριον. ἔστω ἐν σφαίρᾳ μέγιστος κύκλος ὁ ABI'A, διά- μέτρος δὲ αὐτοῦ ἡ AL, καὶ ἄλλη σφαῖρα, ἧς μέγιστος κύκλος ὁ ΕΖΗΘ, διάμετρος δὲ αὐτοῦ ἡ EH- καὶ τε- τμήσϑω ἐπιπέδῳ ἡ μὲν ἑτέρα σφαῖρα διὰ τοῦ κέντρου,
@@ -5674,9 +6180,11 @@ Tov τῇ ἴσῃ ἐπιφανείᾳ περιεχομένων σφαιρικ�
 
 DE SPHAERA ET CYLINDRO II. 249
 
-. restat, αὖ demonstremus: H0 : 9Z 7 I'0: ΘΒ [u. Eutocius] sed ΘΖ — 40 - KE [u. Eutocius]!) itaque demonstrandum ΗΘ: ΘΑ͂ - KE-—I':O9B. quare eliam subtracta a 60 H linea linea ΓΘ et a Καὶ linea linea E aequali lineae BO?) demonstrandum erit LH:A40--KA7I0:90B [u. Eutocius],
+. restat, αὖ demonstremus: H0 : 9Z 7 I'0: ΘΒ [u. Eutocius] sed ΘΖ — 40 - KE [u. Eutocius]!) itaque demonstrandum ΗΘ: ΘΑ͂ - KE-—I':O9B. quare eliam subtracta a 60 H linea linea ΓΘ et a Καὶ linea linea E aequali lineae BO?) demonstrandum erit
+LH:A40--KA7I0:90B [u. Eutocius],
 
-hoe est » 9B: ΘΑ, hoc est — A4E:04 [nam AE — 0B], et uicissim K E: E47» K.4-- 04:0 A*), et dirimendo Κα: 4E K4:0 45), hoc est
+hoe est » 9B: ΘΑ, hoc est — A4E:04 [nam
+AE — 0B], et uicissim K E: E47» K.4-- 04:0 A*), et dirimendo Κα: 4E K4:0 45), hoc est
 
 AE « ΘᾺ [Eucl. V, 10].5)
 
@@ -5720,7 +6228,8 @@ mee ἐπιφανείας σφαίρας τμαμάτων. περὶ £A(x. prae
 
 ἔστιν δὴ τὸ μὲν κατὰ τὴν Ζ ΕΘ περιφέρειαν τμῆμα τῆς σφαίρας ἡμισφαίριον, τῶν δὲ κατὰ τὴν Β 4 Ζ περι- φέρειαν τομῶν ἐν μὲν τῷ ἑτέρῳ σχήματι. πρὸς ὃ τὸ Σ σημεῖον, μεῖξον ἡμισφαιρίου, ἐν δὲ τῷ ἑτέρῳ ἔλασ- σον ἡμισφαιρίου. ἴσαι δὲ ἔστωσαν αἱ τῶν εἰρημένων τμημάτων ἐπιφάνειαι. λέγω οὖν, ὅτι μεῖξόν ἐστι τὸ κατὰ τὴν ΖΕΘ περιφέρειαν ἡμισφαίριον τοῦ κατὰ τὴν Β.44 περιφέρειαν τμήματος.
 
-ἐπεὶ γὰρ ἴσαι εἰσὶν αἱ ἐπιφάνειαι τῶν εἰρημένων τμημάτων. φανερόν, ὅτι ἴση ἐστὶν ἡ ΒΑ τῇ ΕΖ εὐ- ϑείᾳ [δέδεικται γὰρ ἑκάστου τμήματος ἡ ἐπιφάνεια Gn οὖσα κύκλῳ. οὗ ἡ ἐκ τοῦ κέντρου dag ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος εὐθείᾳ ἀγομένῃ ἐπὶ τὴν περιφέρειαν τοῦ κύκλου, Og ἐστι βάσις τοῦ τμή- ματος]. [καὶ ἐπεὶ μείξων ἐστὺὴν ἡμίσεως κύκλου ἡ ΒΑ4 περιφέρεια ἐν τῷ ἑτέρῳ σχήματι, πρὸς 0 τὸ Σ' σημεῖον δῆλον, ὅτι ἡ ΒΑ ἐλάσσων ἐστὶν ἢ διπλασίων δυνάμει τῆς 4Κ. τῆς δὲ ἐκ τοῦ κέντρου μείζων ἢ διπλασίων δυνάμει. ἔστω δὲ καὶ τῇ ἐκ τοῦ κέντρου τοῦ ABA κύκλου ἴση ἡ ΓΕ, καὶ ὃν ἔχει λόγον ἡ ΓΙ πρὸς τὴν ΓΚ, τοῦτον ἐχέτω ἡ ΜΑ͂ πρὸς AK. ἀπὸ δὲ τοῦ κύ- κλου τοῦ περὶ διάμετρον τὴν B4 κῶνος ἔστω κορυ-
+ἐπεὶ γὰρ ἴσαι εἰσὶν αἱ ἐπιφάνειαι τῶν εἰρημένων τμημάτων. φανερόν, ὅτι ἴση ἐστὶν ἡ ΒΑ τῇ ΕΖ εὐ- ϑείᾳ [δέδεικται γὰρ ἑκάστου τμήματος ἡ ἐπιφάνεια
+Gn οὖσα κύκλῳ. οὗ ἡ ἐκ τοῦ κέντρου dag ἐστὶ τῇ ἀπὸ τῆς κορυφῆς τοῦ τμήματος εὐθείᾳ ἀγομένῃ ἐπὶ τὴν περιφέρειαν τοῦ κύκλου, Og ἐστι βάσις τοῦ τμή- ματος]. [καὶ ἐπεὶ μείξων ἐστὺὴν ἡμίσεως κύκλου ἡ ΒΑ4 περιφέρεια ἐν τῷ ἑτέρῳ σχήματι, πρὸς 0 τὸ Σ' σημεῖον δῆλον, ὅτι ἡ ΒΑ ἐλάσσων ἐστὶν ἢ διπλασίων δυνάμει τῆς 4Κ. τῆς δὲ ἐκ τοῦ κέντρου μείζων ἢ διπλασίων δυνάμει. ἔστω δὲ καὶ τῇ ἐκ τοῦ κέντρου τοῦ ABA κύκλου ἴση ἡ ΓΕ, καὶ ὃν ἔχει λόγον ἡ ΓΙ πρὸς τὴν ΓΚ, τοῦτον ἐχέτω ἡ ΜΑ͂ πρὸς AK. ἀπὸ δὲ τοῦ κύ- κλου τοῦ περὶ διάμετρον τὴν B4 κῶνος ἔστω κορυ-
 
 1. ταῇ scripsi; τὰ μὲν F, n: 4. ἔστιν] ἔστω Nizze;
 sed respicitur ad p. 248, 21 sq. 6. τομῶν] τμημάτων Nizze.
@@ -5732,15 +6241,18 @@ DE SPHAERA ET CYLINDRO II. 251
 
 altera sphaera per centrum, altera autem non per cenirum. et plana secantia ad diametros AI, EH perpendieularia sint et secent^) in lineis 4/B, ΖΘ.
 
-itaque segmentum sphaerae in ambitu Z EO positum hemisphaerium est, segmentum autem in ambitu BA44 positum?) in altera figura, ad quam est 2 signum, malus hemisphaerio, in altera uero minus. aequales autem sint superficies segmentorum, quae commemorauimus. dico igitur, hemisphaerium in Z ΕΘ ambitu positum maius esse segmento in B 471 ambitu posito.
+itaque segmentum sphaerae in ambitu Z EO positum hemisphaerium est, segmentum autem in ambitu
+BA44 positum?) in altera figura, ad quam est 2 signum, malus hemisphaerio, in altera uero minus. aequales autem sint superficies segmentorum, quae commemorauimus. dico igitur, hemisphaerium in Z ΕΘ ambitu positum maius esse segmento in B 471 ambitu posito.
 
 nam quoniam aequales sunt superficies segmento-
 rum, adparet, esse B4 — EZ |I, 42—43; Eucl. XII, 2].
-[et quoniam ambitus B 471 in altera figura, ad quam Zi signum est, maior est semicirculo] adparet esse
+[et quoniam ambitus B 471 in altera figura, ad quam
+Zi signum est, maior est semicirculo] adparet esse
 
 hn424K"
 
-sed maiorem duplici quadrato radi [u. Eutocius].?) praeterea autem linea ΓΞ aequalis sit radio circuli ABA, ei sit l8: D'K — MA: AK. et in circulo circum Β 47 diametrum descripto construatur conus uer-
+sed maiorem duplici quadrato radi [u. Eutocius].?) praeterea autem linea ΓΞ aequalis sit radio circuli
+ABA, ei sit l8: D'K — MA: AK. et in circulo circum Β 47 diametrum descripto construatur conus uer-
 
 1) Aut auditur of κύκλοι, aut potius Archimedes scripserat:
 τετμαπόντων. cfr. Quaest. Arch. p. 88.
@@ -5799,7 +6311,8 @@ quare puto p. 250, 22 post δυνάμει excidisse: ἔστω δὴ ἡ BA τ�
 
 254 IIEPI ΣΦΑΙΡΑ͂Σ ΚΑΙ KTAINAPOT Β΄.
 
-τῆς 48. μεῖξον οὖν ἐστι καὶ τὸ συναμφότερον τοῦ συναμφοτέρου [τὸ ἄρα περιεχύμενον ὑπὸ τῶν ΓΑ͂Ρ μεῖξόν ἐστι τοῦ ὑπὸ τῶν AKA] τῷ δὲ ὑπὸ τῶν AK. ἴσον ἐστὶ τὸ ὑπὸ τῶν ΜΚΓ [ὥστε μεῖζόν ἐστι τὸ ὑπὸ τῶν ΓΑ͂, AP τοῦ ὑπὸ τῶν MKI'] ὥστε μεί- ξονα λόγον ἔχει ἡ ΓΑ͂ πρὸς τὴν KI, ἤπερ ἡ MK πρὸς τὴν AP. ὃν δὲ λόγον ἔχει ἡ 4Γ πρὸς τὴν ΓΚ, τοῦτον ἔχει τὸ ἀπὸ τῆς AB πρὸς τὸ ἀπὸ τῆς BK. δῆλον οὖν, ὅτι μείξονα λόγον ἔχει τὸ ἥμισυ τοῦ ἀπὸ τῆς 48. 0 ἐστιν ἴσον τῷ ἀπὸ AP, πρὸς τὸ ἀπὸ τῆς ΒΚ, ἥπερ ἡ ΜΚ πρὸς τὴν διπλασίαν τῆς 4}, ἥ ἐστιν ἴση τῇ AN. μείζονα ἄρα λόγον ἔχει καὶ 0 κύκλος ὃ περὶ διάμετρον τὴν ΖΘ πρὸς τὸν κύκλον τὸν περὶ διάμετρον τὴν B4, ἡ MK πρὸς τὴν N A. ὥστε μείζων ἐστὺν ὃ κῶνος ὁ βάσιν μὲν ἔχων τὸν περὶ διάμετρον τὴν ΖΘ κύκλον, κορυφὴν δὲ τὸ! N σημεῖον τοῦ κώνου τοῦ βάσιν μὲν ἔχοντος κύκλον τὸν περὶ διάμετρον τὴν B ZA, κορυφὴν δὲ το Μ σημεῖον. δῆλον οὖν, ὅτι καὶ τὸ ἡμισφαίριον τὸ κατὰ τὴν ΕΖΘ περιφέρειαν μεῖξόν ἐστι τοῦ τμήματος τοῦ κατὰ τὴν Β 4 4 περιφέρειαν.
+τῆς 48. μεῖξον οὖν ἐστι καὶ τὸ συναμφότερον τοῦ συναμφοτέρου [τὸ ἄρα περιεχύμενον ὑπὸ τῶν ΓΑ͂Ρ μεῖξόν ἐστι τοῦ ὑπὸ τῶν AKA] τῷ δὲ ὑπὸ τῶν
+AK. ἴσον ἐστὶ τὸ ὑπὸ τῶν ΜΚΓ [ὥστε μεῖζόν ἐστι τὸ ὑπὸ τῶν ΓΑ͂, AP τοῦ ὑπὸ τῶν MKI'] ὥστε μεί- ξονα λόγον ἔχει ἡ ΓΑ͂ πρὸς τὴν KI, ἤπερ ἡ MK πρὸς τὴν AP. ὃν δὲ λόγον ἔχει ἡ 4Γ πρὸς τὴν ΓΚ, τοῦτον ἔχει τὸ ἀπὸ τῆς AB πρὸς τὸ ἀπὸ τῆς BK. δῆλον οὖν, ὅτι μείξονα λόγον ἔχει τὸ ἥμισυ τοῦ ἀπὸ τῆς 48. 0 ἐστιν ἴσον τῷ ἀπὸ AP, πρὸς τὸ ἀπὸ τῆς ΒΚ, ἥπερ ἡ ΜΚ πρὸς τὴν διπλασίαν τῆς 4}, ἥ ἐστιν ἴση τῇ AN. μείζονα ἄρα λόγον ἔχει καὶ 0 κύκλος ὃ περὶ διάμετρον τὴν ΖΘ πρὸς τὸν κύκλον τὸν περὶ διάμετρον τὴν B4, ἡ MK πρὸς τὴν N A. ὥστε μείζων ἐστὺν ὃ κῶνος ὁ βάσιν μὲν ἔχων τὸν περὶ διάμετρον τὴν ΖΘ κύκλον, κορυφὴν δὲ τὸ! N σημεῖον τοῦ κώνου τοῦ βάσιν μὲν ἔχοντος κύκλον τὸν περὶ διάμετρον τὴν B ZA, κορυφὴν δὲ το Μ σημεῖον. δῆλον οὖν, ὅτι καὶ τὸ ἡμισφαίριον τὸ κατὰ τὴν ΕΖΘ περιφέρειαν μεῖξόν ἐστι τοῦ τμήματος τοῦ κατὰ τὴν Β 4 4 περιφέρειαν.
 
 1. μεῖξον]) scripsi cum Eutocio; μειξων F, uulgo. 2. I'A,
 AP Torellius. 8. μειξζων F. in figura litteram O ex Eutocio addidit Nizze, litteram Z/ ed. Basil, sed praue; corr. Torellius.
@@ -5807,17 +6320,23 @@ AP Torellius. 8. μειξζων F. in figura litteram O ex Eutocio addidit Nizze
 lin. 4. 4. MKT. ὥστε μεῖξόν ἐστι τὸ ὑπὸ τῶν] om. F; corr.
 Cr., ed. Basil. 5. ΓΑΡ ed. Basil. MK, KI Torellius.
 10. AP, πρὸς τὸ ἀπό] om. F; corr. Cr., ed. Basil. 19. AN ]
-AH F; corr. A, Cr, ed. Basil. 14. 7j] ἤπερ Torellius. ΜΚ] HMK F; corr. ed. Basil.* ΝΛ] MA F; corr. Torellius; ;I* Jr. usi£ov F. 15. διάμετρον] διαμετρον μὲν F, ut etiam lin. 17; corr. utroque loco Torellius. in fine Aozuwóovs
+AH F; corr. A, Cr, ed. Basil. 14. 7j] ἤπερ Torellius. ΜΚ]
+HMK F; corr. ed. Basil.* ΝΛ] MA F; corr. Torellius; ;I* Jr. usi£ov F. 15. διάμετρον] διαμετρον μὲν F, ut etiam lin. 17; corr. utroque loco Torellius. in fine Aozuwóovs
 
 περι σφαιρας καὶ κυλινδρου B F, Cr.
 
 DE SPHAERA ET CYLINDRO II. 255
 
-AP» PI--A4P' -A4K»«KI-4-AK»«I5 [hoe est I'4»« AP AK »« K5 (u. Eutocius)]. sed MK»«KI-—,XZ5K»«KA [ὰ. Eutocius].
+AP» PI--A4P' -A4K»«KI-4-AK»«I5
+[hoe est I'4»« AP AK »« K5 (u. Eutocius)]. sed
+MK»«KI-—,XZ5K»«KA [ὰ. Eutocius].
 
 quare ΓΑ: KI' ^ MK: 4P [u. Eutocius]|. sed
 ATDL':TDK — 4B?: BK? Τὰ. Eutocius].
-adparet igitur, esse 1.4 B^: ΒΚ" MK:2 P, hoc est AP: BK?» MK: AN [u. Eutocius]. quare etiam circulus cireum diametrum ΖΘ descriptus ad eireulum circum diametrum Bf descriptum maiorem rationem habet, quam MK:NA4?) quare conus basim habens circulum circum diametrum ZO descriptum, uerticem autem punctum JN, maior est cono basim habenti cireulum circum diametrum Bf descriptum 5), uerticem autem punctum M [u. Eutocius]. adparet igitur, etiam hemisphaerium in ambitu EZO positum maius esse segmento in B.471 ambitu posito [p. 252, 1 sq.].
+adparet igitur, esse 1.4 B^: ΒΚ" MK:2 P, hoc est
+AP: BK?» MK: AN [u. Eutocius].
+quare etiam circulus cireum diametrum ΖΘ descriptus ad eireulum circum diametrum Bf descriptum maiorem rationem habet, quam MK:NA4?) quare conus basim habens circulum circum diametrum ZO descriptum, uerticem autem punctum JN, maior est cono basim habenti cireulum circum diametrum Bf descriptum 5), uerticem autem punctum M [u. Eutocius]. adparet igitur, etiam hemisphaerium in ambitu EZO positum maius esse segmento in B.471 ambitu posito
+[p. 252, 1 sq.].
 
 20 sq. (καὶ ταῦτα μέν --- λεχϑήσεται), in quibus etiam mira breuitas offendit. haec enim figura altera praeter unum locum p. 250, 6 prorsus neglegitur. itaque transscriptor ab instituto suo demonstrationem Archimedis corrigendi destitit.
 1) Ex eo adparet, Archimedem τήν ante K I' et AP lin. 6 et 7,
@@ -5838,7 +6357,8 @@ E
 
 *
 
-La 6 jagir Ch nint oth TD AniMdE düsar f odqn xiebV. t ιαατ ϑυσσν jag atloD. mass coi N44 2XM, igqsp st lan «i thesi. Qu. utirienisih soit MR o. Jf τοῦς V qaid t en Eos v.s ὃς psurienralb. muda uU be. iSoT9U Ux zEXx ΗΝ, VM E 123484 ORUM oiii uo imr vs dete, o οὐδε, idus. arose
+La 6 jagir Ch nint oth TD AniMdE düsar f odqn xiebV. t ιαατ ϑυσσν jag atloD. mass coi N44 2XM, igqsp st lan «i thesi. Qu. utirienisih soit MR o. Jf τοῦς V qaid t en Eos v.s ὃς psurienralb. muda uU be. iSoT9U Ux zEXx ΗΝ, VM E 123484
+ORUM oiii uo imr vs dete, o οὐδε, idus. arose
 
 dier Ez
 ὩΣ
@@ -5859,7 +6379,8 @@ i
 
 JA c ( "4 ] 1 2.144. rn T ὙΕΙ͂Σ zu Zi s sili / ;
 f. | ; g^wuo 13 H E VM Veit ' nn
-2, ᾿ JD ^ E 1 ^" E E. ' A "t i TeDTRL I E “5.3 ΡΥ. Los D - "
+2, ᾿ JD ^ E 1 ^" E
+E. ' A "t i TeDTRL I E “5.3 ΡΥ. Los D - "
 
 ». , c »
 
@@ -5997,7 +6518,8 @@ DIMENSIO CIRCULI. 261
 latere [altero]|') trianguli. sed etiam perimetrus figu-
 rae rectilineae minor est altero latere, quia etiam ambitu eireuli minor est [de sph. et cyl. I p. 10].
 
-itaque figura rectilinea minor est triangulo E [Zeitsechr. f. Math., hist. Abth. XXIV yp. 180 nr. 12]; quod fieri nequit.
+itaque figura rectilinea minor est triangulo E
+[Zeitsechr. f. Math., hist. Abth. XXIV yp. 180 nr. 12]; quod fieri nequit.
 
 sit autem circulus, si fieri potest, minor triangulo E. et cireumscribatur quadratum, et ambitus in duas partes aequales secentur, et per puncta [sectionum] lineae contingentes ducantur. itaque /, O A4 P rectus est [Eucl.
 III, 18]; quare OP — MP; nam MP — PA [Zeitschr. f. Math., hist. Abth. XXIV p. 181 nr. 15]. itaque
@@ -6041,7 +6563,9 @@ p.
 
 20
 
-τὸ 4Γ4 λόγον ἔχει. ὃν ἕπτα πρὸς ἕν, τὸ 4ΓΖ2Ζ πρὸς τὸ ADA ἐστιν, ὡς κβ΄ πρὸς ζ΄. ἀλλὰ τοῦ AI τετραπλάσιόν ἐστι τὸ I'H τετράγωνον" τὸ δὲ 4Γ4Ζ τρίγωνον τῷ AB κύκλῳ ἴσον ἐστίν [ἐπεὶ ἡ μὲν ΑΓΓ κάϑετος ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου. ἡ δὲ βάσις τῆς διαμέτρου τριπλασίων καὶ τῷ ξ΄ ἔγγιστα ὑπερέχουσα δειχϑήσεται]Ί. ὃ κύκλος οὖν πρὸς τὸ ΓΗ τετράγωνον λόγον ἔχει, ὃν ια΄ πρὸς ιδ΄.
+τὸ 4Γ4 λόγον ἔχει. ὃν ἕπτα πρὸς ἕν, τὸ 4ΓΖ2Ζ πρὸς τὸ
+ADA ἐστιν, ὡς κβ΄ πρὸς ζ΄.
+ἀλλὰ τοῦ AI τετραπλάσιόν ἐστι τὸ I'H τετράγωνον" τὸ δὲ 4Γ4Ζ τρίγωνον τῷ AB κύκλῳ ἴσον ἐστίν [ἐπεὶ ἡ μὲν ΑΓΓ κάϑετος ἴση ἐστὶ τῇ ἐκ τοῦ κέντρου. ἡ δὲ βάσις τῆς διαμέτρου τριπλασίων καὶ τῷ ξ΄ ἔγγιστα ὑπερέχουσα δειχϑήσεται]Ί. ὃ κύκλος οὖν πρὸς τὸ ΓΗ τετράγωνον λόγον ἔχει, ὃν ια΄ πρὸς ιδ΄.
 
 u
 
@@ -6091,7 +6615,8 @@ AT'Z ed. Basil., uulgo. 15. Post βάσις Wallis addit: τῇ τοῦ κύκλ
 
 264. KYTKAOT METPHEIX.
 
-ἔστω κύκλος, καὶ διάμετρος ἡ AI, καὶ κέντρον τὸ E, καὶ ἡ DI'AZ ἐφαπτομένη, καὶ ἡ ὑπὸ ΖΕΓ τρίτον ὀρϑῆς. ἡ ΕΖ ἄρα πρὸς ΖΓ λόγον ἔχει, ὃν vS' πρὸς ονγ. ἡ δὲ ΕΓ πρὸς τὴν ΓΖ λόγον ἔχει... ὃν σξε' πρὸς ovy. τετμήσϑω οὖν ἡ ὑπὸ ΖΕΓ δέχα τῇ EH. ἔστιν ἄρα, ὡς ἡ ΖΕ πρὸς EI, ἡ ΖΗ πρὸς ΗΓ [καὶ ἐναλλὰξ καὶ συνθέντι]. ὡς ἄρα συναμφότερος ἡ ΖΕ, ΕΓ πρὸς ZI ἡ ΕΓ πρὸς ΓΗ. ὥστε ἡ ΓΕ πρὸς ΓΗ μείζονα λόγον ἔχει. ἤπερ qoc iind Qvy. ἡ e ἄρα
+ἔστω κύκλος, καὶ διάμετρος ἡ AI, καὶ κέντρον τὸ
+E, καὶ ἡ DI'AZ ἐφαπτομένη, καὶ ἡ ὑπὸ ΖΕΓ τρίτον ὀρϑῆς. ἡ ΕΖ ἄρα πρὸς ΖΓ λόγον ἔχει, ὃν vS' πρὸς ονγ. ἡ δὲ ΕΓ πρὸς τὴν ΓΖ λόγον ἔχει... ὃν σξε' πρὸς ovy. τετμήσϑω οὖν ἡ ὑπὸ ΖΕΓ δέχα τῇ EH. ἔστιν ἄρα, ὡς ἡ ΖΕ πρὸς EI, ἡ ΖΗ πρὸς ΗΓ [καὶ ἐναλλὰξ καὶ συνθέντι]. ὡς ἄρα συναμφότερος ἡ ΖΕ, ΕΓ πρὸς ZI ἡ ΕΓ πρὸς ΓΗ. ὥστε ἡ ΓΕ πρὸς ΓΗ μείζονα λόγον ἔχει. ἤπερ qoc iind Qvy. ἡ e ἄρα
 
 ex
 
@@ -6117,7 +6642,8 @@ DIMENSIO CIRCULI. 265
 
 EI:IZ-265:153 [u. Eutocius].
 
-iam secetur ( Z ET' in duas partes aequales linea E H. est igitur ZESEI'T-—ZH:HI [πὲ VI, 5].
+iam secetur ( Z ET' in duas partes aequales linea E H. est igitur
+ZESEI'T-—ZH:HI [πὲ VI, 5].
 
 quare
 
@@ -6125,7 +6651,8 @@ EPCTEP-ZI'-—EI:rH [uw Eutocmus]J^) quare
 
 DECTH —-51/11:153 [u. Eutocius].^)
 
-» itaque EH? : HI? — 349450 : 28409 [u. Eutocius].
+» itaque
+EH? : HI? — 349450 : 28409 [u. Eutocius].
 
 itaque EH: HI'— 911 : 108. rursus secetur eodem modo / HET' linea EO. propter eadem igitur erit
 
@@ -6151,9 +6678,11 @@ T. φυνϑέντι d ἐναλλάξ Wallis. 10. μείξονα λόγον Wall
 
 266 ' | KTKAOT METPHZIZ.
 
-ovy. ἔτι δίχα ἡ ὑπὸ ΚΕΓ τῇ AE. ἡ ΕΓ ἄρα πρὸς ADT μείξονα [μήκει] "λόγον ἔχει. ἤπερ δχογ' i πρὸς ovy. ἐπεὶ ovv ἡ ὑπὸ ZEI τρίτον οὖσα ὀρϑῆς "u-τμηται τετράκις δίχα, ἡ ὑπὸ AED ὀρϑῆς ἐστι μη΄.
+ovy. ἔτι δίχα ἡ ὑπὸ ΚΕΓ τῇ AE. ἡ ΕΓ ἄρα πρὸς
+ADT μείξονα [μήκει] "λόγον ἔχει. ἤπερ δχογ' i πρὸς ovy. ἐπεὶ ovv ἡ ὑπὸ ZEI τρίτον οὖσα ὀρϑῆς "u-τμηται τετράκις δίχα, ἡ ὑπὸ AED ὀρϑῆς ἐστι μη΄.
 
-κείσϑω οὖν αὐτῇ ἴση πρὸς τῷ Ε ἡ ὑπὸ ΓΕΜ. ἡ ἄρα ὑπὸ AEM ὀρϑῆς ἐστι κδ΄. καὶ ἡ AM ἄρα εὐϑεῖα τοῦ περὶ τὸν κύκλον ἐστὶ πολυγώνου πλευρὰ πλευρὰς ἔχοντος qs. ἐπεὶ oov ἡ ΕΓ πρὸς τὴν ΓΑ ἐδείχϑη μείζονα λόγον ἔχουσα, ἤπερ δχογ' ι.΄ πρὸς ονγ΄, ἀλλὰ τῆς μὲν ED διπλῆ ἡ AD, τῆς δὲ ΓΑ διπλασίων ἡ AM, καὶ ἡ 4Ἅ4Γ ἄρα πρὸς τὴν τοῦ 4S πολυγώνου περίμετρον μείξονα λόγον ἔχει, ἤπερ δχογ' ι΄ πρὸς
+κείσϑω οὖν αὐτῇ ἴση πρὸς τῷ Ε ἡ ὑπὸ ΓΕΜ. ἡ ἄρα ὑπὸ AEM ὀρϑῆς ἐστι κδ΄. καὶ ἡ AM ἄρα εὐϑεῖα τοῦ περὶ τὸν κύκλον ἐστὶ πολυγώνου πλευρὰ πλευρὰς ἔχοντος qs. ἐπεὶ oov ἡ ΕΓ πρὸς τὴν ΓΑ ἐδείχϑη μείζονα λόγον ἔχουσα, ἤπερ δχογ' ι.΄ πρὸς ονγ΄, ἀλλὰ τῆς μὲν ED διπλῆ ἡ AD, τῆς δὲ ΓΑ διπλασίων ἡ
+AM, καὶ ἡ 4Ἅ4Γ ἄρα πρὸς τὴν τοῦ 4S πολυγώνου περίμετρον μείξονα λόγον ἔχει, ἤπερ δχογ' ι΄ πρὸς
 
 e
 M xz. καί ἐστιν τριπλασία, καὶ ὑπερέχουσιν χξζ' V^, ἅπερ τῶν Óyoy ι΄ ἐλάττονά ἐστιν ἢ τὸ ἕβδομον. ὥστε τὸ πολύγωνον τὸ περὶ τὸν κύκλον τῆς διαμξεροι ἐστὶ τριπλάσιον καὶ ἐλάττονι ἢ τῷ ἑβδόμῳ μέρει μεῖξον. ἡ τοῦ κύκλου ἄρα περίμετρος πολὺ μᾶλλον ἐλάσσων ἐστὶν ἢ τριπλασίων καὶ ἑβδόμῳ μέρει μείξων.
@@ -6183,12 +6712,15 @@ quare EK: I'K 7 23391:1593 [u. Eutocius| rursus
 secetur / K EI' linea AE. erit igitur |
 EI': AI' 7 46184 :153 [u. Eutocius].
 
-iam quoniam ( Z EI, qui tertia pars est recti, quater in partes aequales diuisus est, /, 4 EI' erit pars duodequinquagesima recti. ponatur!) igitur ei aequalis L ΓΕΜ ad punctum E. itaque /, 4E M pars uicesima quarta est recti. quare linea 4M latus est polygoni 96 latera habentis cireum circulum cireumseripti. et quoniam demonstratum est EI': ΓΖ.» 461934 : 153, et AI'—2EI,AM—-2I'4,  AI'etütam ad perimetrum polygoni 96 latera habentis maiorem habet rationem, quam 46734: 14688 [u. Eutoeius] est igitur triplo maior [perimetrus polygoni], et supersunt 6674, quod minus est septima parte 46/54. itaque [perimetrus] polygoni cireumseripti minor est quam triplo et septima parte maior diametro. quare ambitus circuli multo magis?) minor est quam triplo et septima parte maior diametro.
+iam quoniam ( Z EI, qui tertia pars est recti, quater in partes aequales diuisus est, /, 4 EI' erit pars duodequinquagesima recti. ponatur!) igitur ei aequalis
+L ΓΕΜ ad punctum E. itaque /, 4E M pars uicesima quarta est recti. quare linea 4M latus est polygoni 96 latera habentis cireum circulum cireumseripti. et quoniam demonstratum est EI': ΓΖ.» 461934 : 153, et
+AI'—2EI,AM—-2I'4,  AI'etütam ad perimetrum polygoni 96 latera habentis maiorem habet rationem, quam 46734: 14688 [u. Eutoeius] est igitur triplo maior [perimetrus polygoni], et supersunt 6674, quod minus est septima parte 46/54. itaque [perimetrus] polygoni cireumseripti minor est quam triplo et septima parte maior diametro. quare ambitus circuli multo magis?) minor est quam triplo et septima parte maior diametro.
 
 sit circulus, et diametrus AI, et ( B. AT' tertia pars recti. itaque 4B: BI'— 1351: 180 [u. Eutocius].
 
 1) Quamquam Euto6ius: κείσϑω οὖν, φησι, ἴση αὐτῇ ἡ
-ὑπὸ I'EM, tamen ex sequentibus adparet, eum suis ipsius uerbis uti. quare ne infra quidem (lin. 8: δέδεικται, lin. 9: ovy', καὶ ἐστι τῆς) constat, eum genuinam formam praebere. sed lin. 19—20 puto eum recte praebere: κύκλος περὶ διάμετρον τὴν AT' καὶ τρίτον ὀρϑῆς ἡ ὑπὸ BALD; lin. 10 om. διπλασίων. de lin. 10, 11, 15, 21 ἃ. p. 269 not. '
+ὑπὸ I'EM, tamen ex sequentibus adparet, eum suis ipsius uerbis uti. quare ne infra quidem (lin. 8: δέδεικται, lin. 9: ovy', καὶ ἐστι τῆς) constat, eum genuinam formam praebere. sed lin. 19—20 puto eum recte praebere: κύκλος περὶ διάμετρον τὴν
+AT' καὶ τρίτον ὀρϑῆς ἡ ὑπὸ BALD; lin. 10 om. διπλασίων. de lin. 10, 11, 15, 21 ἃ. p. 269 not. '
 
 2) Perimetrus enim polygoni maior est ambitu circuli; de
 sph. et cyl. I, 1.
@@ -6205,13 +6737,16 @@ eve] ve F; corr. B manu 2.3
 
 268 KYTKAOT METPHZIZ.
 
-δίχα ἡ ὑπὸ ΒΑΓ τῇ AH. ἐπεὶ ἴση ἐστὶν ἡ ὑπὸ BAH τῇ ὑπὸ ΗΓΒ. ἀλλὰ καὶ τῇ ὑπὸ H AL, καὶ ἡ ὑπὸ ΗΓΒ τῇ ὑπὸ Η4Γ ἐστιν ἴση. καὶ κοινὴ ἡ ὑπὸ AHTI  ὀρϑή. καὶ τρίτη ἄρα ἡ ὑπὸ ΗΖΓ τρίτῃ τῇ ὑπὸ ALH ἴση. ἰσογώνιον ἄρα τὸ 4ΗΓ τῷ ΓΗΖ
+δίχα ἡ ὑπὸ ΒΑΓ τῇ AH. ἐπεὶ ἴση ἐστὶν ἡ ὑπὸ
+BAH τῇ ὑπὸ ΗΓΒ. ἀλλὰ καὶ τῇ ὑπὸ H AL, καὶ ἡ ὑπὸ ΗΓΒ τῇ ὑπὸ Η4Γ ἐστιν ἴση. καὶ κοινὴ ἡ ὑπὸ
+AHTI  ὀρϑή. καὶ τρίτη ἄρα ἡ ὑπὸ ΗΖΓ τρίτῃ τῇ ὑπὸ ALH ἴση. ἰσογώνιον ἄρα τὸ 4ΗΓ τῷ ΓΗΖ
 
 s d
 
 E
 
-τριγώνῳ. ἔστιν ἄρα, ὡς ἡ AH πρὸς HI, ἡ ΓΗ προς ΗΖ. καὶ ἡ 4Γ πρὸς ΓΖ. ἀλλ᾽ ὡς ἡ 4Γ πρὸς ΓΖ, καὶ συναμφότερος ἡ ΓΑΒ πρὸς BI. καὶ ὡς συναμ- φότερος ἄρα ἡ Β4Γ πρὸς BI, 4Η πρὸς HI. διὰ τοῦτο οὖν ἡ AH πρὸς τὴν ΗΓ ἐλάσσονα λόγον ἔχει. ἤπερ Me πρὸς vx, ἡ δὲ 4Γ πρὸς τὴν ΓΗ ἐλαάσ- σονα, ἢ ὃν γιγ' κ΄ δ΄ πρὸς ψπ΄. δίχα ἡ ὑπὸ Γ ΔΗ τῇ A0. ἡ AO ἄρα διὰ τὰ αὐτὰ πρὸς τὴν ΘΙ ἐλάσσονα λόγον ἔχει, ἢ ὃν εὐκδ' κι΄ δ΄ πρὸς vm, ἢ ὃν αωὠκγ' πρὸς Gu. ἑκατέρα γὰρ ἑκατέρας δ' ιγ΄. ὥστε ἡ ΑΓ πρὸς τὴν ΓΘ, ἢ ὃν αωλη΄ 9/ ια΄ πρὸς cu. ἔτι δέχα ἡ ὑπὸ ΘΑἅΓ τῇ ΚΑ. καὶ ἡ AK πρὸς τὴν KI' ἐλάσ-
+τριγώνῳ. ἔστιν ἄρα, ὡς ἡ AH πρὸς HI, ἡ ΓΗ προς ΗΖ. καὶ ἡ 4Γ πρὸς ΓΖ. ἀλλ᾽ ὡς ἡ 4Γ πρὸς ΓΖ, καὶ συναμφότερος ἡ ΓΑΒ πρὸς BI. καὶ ὡς συναμ- φότερος ἄρα ἡ Β4Γ πρὸς BI, 4Η πρὸς HI. διὰ τοῦτο οὖν ἡ AH πρὸς τὴν ΗΓ ἐλάσσονα λόγον ἔχει. ἤπερ Me πρὸς vx, ἡ δὲ 4Γ πρὸς τὴν ΓΗ ἐλαάσ- σονα, ἢ ὃν γιγ' κ΄ δ΄ πρὸς ψπ΄. δίχα ἡ ὑπὸ Γ ΔΗ τῇ
+A0. ἡ AO ἄρα διὰ τὰ αὐτὰ πρὸς τὴν ΘΙ ἐλάσσονα λόγον ἔχει, ἢ ὃν εὐκδ' κι΄ δ΄ πρὸς vm, ἢ ὃν αωὠκγ' πρὸς Gu. ἑκατέρα γὰρ ἑκατέρας δ' ιγ΄. ὥστε ἡ ΑΓ πρὸς τὴν ΓΘ, ἢ ὃν αωλη΄ 9/ ια΄ πρὸς cu. ἔτι δέχα ἡ ὑπὸ ΘΑἅΓ τῇ ΚΑ. καὶ ἡ AK πρὸς τὴν KI' ἐλάσ-
 
 1. Ante δίχα ed. Basil. habet τετμήσϑω. , 8. τῇ] ἄρα τῇ
 ed. Basil. 4. ἄρα] scripsi; εσται F, uulgo; ἄρα ἴση ἔσται ed.
@@ -6224,17 +6759,23 @@ DIMENSIO CIRCULI. 269
 
 secetur!) ( B AT' in partes aequales linea 4 H. iam
 quoniam [| BA4AH τ ΗΓΒ [Eucl. IIT, 26], sed etiam
-—H ATI, erit HI'B —H ΖΓ. et communis est / ΗΓ rectus [Eucl. III, 31]. quare etiam ΗΖΓ — ΓΗ [Eucl. I, 32]. quare triangula A4HI, I'HZ angulos aequales habent. est igitur [Eucl. VI, 4]
+—H ATI, erit HI'B —H ΖΓ. et communis est / ΗΓ rectus [Eucl. III, 31]. quare etiam ΗΖΓ — ΓΗ
+[Eucl. I, 32]. quare triangula A4HI, I'HZ angulos aequales habent. est igitur [Eucl. VI, 4]
 
 AH:HI'—IH:HZzZ-—AID:LUZz.
-sed AD: I'Z—ID4-- AB:BI' [Eucl VI, 3; Eutocius. quare I'4 - AB: ΒΓ — AH : ΗΓ. itaque ΔΗ: ΗΓ «2911: 180 [u. Eutocius]?) et AD:IH «930184 1:180 [u. Eutocius].
+sed AD: I'Z—ID4-- AB:BI' [Eucl VI, 3; Eutocius. quare I'4 - AB: ΒΓ — AH : ΗΓ. itaque ΔΗ: ΗΓ «2911: 180 [u. Eutocius]?) et
+AD:IH «930184 1:180 [u. Eutocius].
 
 secetur eodem modo / I'A4H limea A40. propter eadem igitur erit 40 : ΘΓ « 59244 1 : 180 [u. Eutocius], hoe est « 1828 : 240. altera?) enim alterius τς [u.
 Eutoeius]. quare est A4I': ΓΘ — 18384», : 240 [u. Eu-
 iocius|. porro secetur / O.4I' linea K A. est igitur
 
 1) Cum p. 266, 20—21; 268, 9—12; 13—16; 268, 17—270,1
-.àb Eutocio non ipsis uerbis Archimedis citari uideantur, has contra scripturas in lemmatis eius seruatas genuinas putauerim et in uerbis Archimedis a transscriptore mutatas: lin. 1: ce-TU o9 c δίχα; ἐπεὶ oov; lin. 8: ἄρα τῇ: lin. 4: λοιπή οὐ λοιπῇ pro τρίτη et τρίτῃ: lin. 5: ἔστιν ἴση: ἄρα ἐστί; AHT' τρί- yovov; lin. 8 καί (prius) om.; in. 16: πρὸς O T' ἐλάσσονα λόγον ἔχει ἥπερ; lin. 15: ἐστὶ δ' Dy ' lin. 17: GOAT γωνία. simul alia transscriptionis uestigia colligam: ut lin. 5 om. coíyovov prop. 1 p. 260, 14; 2 p. 262, 6; διπλῆ p. 266, 10 (διπλασίων Nizze; cfr. prop. 9 p. 262, δ); τοῦ qe πολυγώνου ,p. 266, 11; 210, 9; τὸ πολυγώνον pro ἡ περίμετρος τοῦ πολυγώνου p. '266, 15 (ἡ περίμετρος τοῦ πολυγώνου τοῦ - egit — μείξων Nizze). praeterea Eutocius uerba ἡ δὲ 4Γ΄-- ψπ' 266, 21 habuisse non uidetur; debebat insuper esse ἡ γὰρ án.
+.àb Eutocio non ipsis uerbis Archimedis citari uideantur, has contra scripturas in lemmatis eius seruatas genuinas putauerim et in uerbis Archimedis a transscriptore mutatas: lin. 1: ce-
+TU o9 c δίχα; ἐπεὶ oov; lin. 8: ἄρα τῇ: lin. 4: λοιπή οὐ λοιπῇ pro τρίτη et τρίτῃ: lin. 5: ἔστιν ἴση: ἄρα ἐστί; AHT' τρί- yovov; lin. 8 καί (prius) om.; in. 16: πρὸς O T' ἐλάσσονα λόγον ἔχει ἥπερ; lin. 15: ἐστὶ δ' Dy ' lin. 17: GOAT γωνία. simul alia transscriptionis uestigia colligam: ut lin. 5 om. coíyovov prop. 1 p. 260, 14; 2 p. 262, 6; διπλῆ p. 266, 10 (διπλασίων
+Nizze; cfr. prop. 9 p. 262, δ); τοῦ qe πολυγώνου ,p. 266, 11; 210, 9; τὸ πολυγώνον pro ἡ περίμετρος τοῦ πολυγώνου p. '266,
+15 (ἡ περίμετρος τοῦ πολυγώνου τοῦ - egit — μείξων
+Nizze). praeterea Eutocius uerba ἡ δὲ 4Γ΄-- ψπ' 266, 21 habuisse non uidetur; debebat insuper esse ἡ γὰρ án.
 
 2) Hie, ut sagpissime in hac propositione, utitur propor-
 tione illa, quam exposui Quaest. Arch. p. 48.
@@ -6274,7 +6815,9 @@ AK:KI'—1007:66 [u. Eutocius]. altera enim alterius est 11. itaque.
 AD:IDIK-«100941:66 [u. Eutocius].
 porro secetur / Κα AI'') linea 44. erit igitur
 
-44: 4Γ « 20161: 66 [u. Eutocius], et 4I': I4 « 20111:66 [u. Eutocius]. et e contrario [Γ4: 4ΓῚ 66:20171 (Pappus VII, 49 p. 688); sed I'4 latus est polygoni 96 latera habentis. quare]?) perimetrus polygoni ad diametrum maiorem rationem habet quam 6336 : 20171, quod maius est quam triplo et 19 maius quam 20171. itaque perimeirus polygoni inseripti 96 latera habentis?) maior est quam triplo et 10 maior diametro. quare etiam multo magis*) cireulus maior est quam iriplo et 19 maior diametro. ilaque ambitus circuli triplo maior est diametro et excedit spatio minore quam 1, maiore autem quam 14.5)
+44: 4Γ « 20161: 66 [u. Eutocius], et 4I': I4 « 20111:66 [u. Eutocius]. et e contrario
+[Γ4: 4ΓῚ 66:20171 (Pappus VII, 49 p. 688); sed
+I'4 latus est polygoni 96 latera habentis. quare]?) perimetrus polygoni ad diametrum maiorem rationem habet quam 6336 : 20171, quod maius est quam triplo et 19 maius quam 20171. itaque perimeirus polygoni inseripti 96 latera habentis?) maior est quam triplo et 10 maior diametro. quare etiam multo magis*) cireulus maior est quam iriplo et 19 maior diametro. ilaque ambitus circuli triplo maior est diametro et excedit spatio minore quam 1, maiore autem quam 14.5)
 
 1) KAI' γωνία lin. 3 Eutocius. ceteras huius paginae
 discrepantias, quae apud eum inueniuntur, inde ortas esse puto, quod Archimedis demonstrationem non ad uerbum citauit, sed suis uerbis reddidit.
@@ -6308,12 +6851,16 @@ TO E
 k
 (wif ὉΡῚ i
 "
-aid MM E rcc Terr AaMUCTS AMI i M j*.4 r! » ! i Mb ; Ki ἊΣ 8 "
+aid MM E rcc Terr AaMUCTS AMI i
+M j*.4 r! » !
+i Mb ; Ki ἊΣ 8 "
 t
-ΩΝ ER (GTAarm iIEDI ? CE 17 Atl {1} ΜΝ } ᾿ L] 7 E *o re sN it bl
+ΩΝ ER (GTAarm iIEDI ? CE 17 Atl {1} ΜΝ } ᾿ L] 7
+E *o re sN it bl
 ἧς
 22s 4 x |
-β E E Ρ) / ΕΥ̓ 4 - A 4 y τὶ E .
+β E E Ρ) / ΕΥ̓ 4 -
+A 4 y τὶ E .
 * it. , }
 GIE μι σ᾽ 7 ᾿ς,
 Ur * & |'
@@ -6396,17 +6943,20 @@ matices communicandae.
 1. τοῦ] τὸ rov F; corr. Torellius. 2. ὀρϑογωνίου) $o
 supra scriptum manu 1 F. xovosideog F. — 3. επεέψαυων F.
 4. τμημα F; corr. Torelius. 12. προεβάλλετο] B; προεβαῖ-
-λεντο FCD; ποοεβάλλοντο A, ed. Basil, Torellius. 15. scsi-ται F; corr. Torellius. 11. ἀποτμαϑέωντι] Torellius; «o-τμαϑεντι F, uulgo; ἀποτμαϑέντα A,ed. Basil. 19. ποτ᾽ ἄλλαλα]) Torellus; ποτὶ τὰ αλλὰ F, uulgo. 20. c. SCr1ps8l;
+λεντο FCD; ποοεβάλλοντο A, ed. Basil, Torellius. 15. scsi-ται F; corr. Torellius. 11. ἀποτμαϑέωντι] Torellius; «o-τμαϑεντι F, uulgo; ἀποτμαϑέντα A,ed. Basil. 19. ποτ᾽ ἄλλαλα])
+Torellus; ποτὶ τὰ αλλὰ F, uulgo. 20. c. SCr1ps8l;
 υπετιϑεμεϑα F, uulgo; ὑπεϑέμεϑα Nizze 29. at | addidit
 Torellius; om. F, uulgo.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 211
 
-. jn quo axis superficiem conoidis tangat. et si planum conoides rectangulum contingat, et aliud plánum con-Ungenti parallelum segmentum conoidis aliquod abseindat, basim segmenti abscisi uocari planum secione conoidis in plano abseindenti comprehensum, uerticem autem punctum, in quo alterum planum conoides contingat, axem autem eam pàrtem lineae per uerticem segmenti axi conoidis parallelae ductae, quae intra segmentum comprehenditur.
+. jn quo axis superficiem conoidis tangat. et si planum conoides rectangulum contingat, et aliud plánum con-
+Ungenti parallelum segmentum conoidis aliquod abseindat, basim segmenti abscisi uocari planum secione conoidis in plano abseindenti comprehensum, uerticem autem punctum, in quo alterum planum conoides contingat, axem autem eam pàrtem lineae per uerticem segmenti axi conoidis parallelae ductae, quae intra segmentum comprehenditur.
 
 consideranda autem haec proponebantur:
 
-cur, si segmenta!) conoidis rectanguhln plano ad axem perpendiculari abscindantur, segmentum abscisum dimidia parte maius sit cono basim habenti eandem, quam segmentum, et eundem axem [prop. 21]; et cur, si ἃ conoide rectangulo planis quoquo modo duetis duo segmenta absceindantur, segmenta abscisa duplicem inter se rationem habeant, quam axes [prop. 24].
+cur, si segmenta!) conoidis rectanguhln plano ad axem perpendiculari abscindantur, segmentum abscisum dimidia parte maius sit cono basim habenti eandem, quam segmentum, et eundem axem [prop. 21]; et cur, si ἃ conoide rectangulo planis quoquo modo duetis duo segmenta absceindantur, segmenta abscisa duplicem inter se rationem habeant, quam axes
+[prop. 24].
 
 de obtusiangulo autem conoide haec supponimus?): si in plano sunt sectio coni obtusianguli, diametrus eius, lineae sectioni coni obtusianguli proximae?), et mánente diametro planum, in quo sunt hae lineae omnes, circumuolutum rursus in eum statum restitui-
 
@@ -6426,10 +6976,15 @@ paàrabola, hyperbola, ellipsis. in uocabaülis nouis obtusianguli et acutiangul
 
 218 ΠΕΡῚ KONOEIAEO9N ΚΑΙ ZoAIPOEIAESN.
 
-μαί, ἀποκατασταϑῇ πάλιν, 096v ὥρμασεν, αἱ μὲν ἔγ- γιστα εὐϑείαι τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς δῆ- c b - λον ὡς κῶνον ἰσοσκελέα περιλαψούνται, OU κορυφὰ , A ^ ?, ει " ἑσσείται τὸ σαμεῖον,. καϑ ὁ αἱ ἔγγιστα συμπίπτοντι, » M ς - , ' ENS mns - ἄξων δὲ ἃ μεμενακοῦσα διάμετρος. τὸ δὲ ὑπὸ τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς δχῆμα περιλαφϑὲν 2 , . " «uBAvyoviov κωνοειδὲς καλείσϑαι. ἄξονα δὲ αὐτοῦ A - NA τὰν μεμενακοῦσαν διάμετρον, κορυφὰν δὲ τὸ Gaustov, € [4 m , w καϑ' ὃ ἁπτέται ὁ ἄξων τᾶς ἐπιφανείας τοῦ κωνοει- δέος. τὸν δὲ κῶνον τὸν περιλαφϑέντα ὑπὸ τᾶν ἔγ- γιστα τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς περιέχοντα τὸ κωνοειδὲς καλείσϑαι, τὰν δὲ μεταξὺ εὐϑεῖαν τᾶς τε κορυφᾶς τοῦ κωνοειδέος καὶ τᾶς κορυφᾶς τοῦ κώ- νου τοῦ περιέχοντος τὸ κωνοειδὲς ποτεοῦσαν τῷ ἄξονι καλείσϑαι. καὶ εἴ κα τοῦ ἀμβλυγωνίου κωνοειδέος ἐπίπεδον ἐπιψαύῃ, παρὰ δὲ τὸ ἐπιψαῦον ἐπίπεδον ἄλλο SP 2 Y 3 , “Ὁ ^ 3 94 , ἐπίπεδον ἀχϑὲν ἀποτέμῃ τμᾶμα τοῦ κωνοειδεος. βάσιν μὲν καλείσϑαι τοῦ ἀποτμαϑέντος τμάματος τὸ ἐπίπεδον τὸ περιλαφϑὲν ὑπὸ τᾶς τοῦ κωνοειδέος τομᾶς ἐν τῷ ἀπο- ἐόν. Ὁ 9a SAC τέμνοντι ἐπιπέδῳ, κορυφὰν δὲ τὸ σαμεῖον, καϑ' ὃ ἁπτέ- ^ 3 , M 3 b ^ , Pd M ται τὸ ἐπίπεδον τὸ ἐπιψαῦον τοῦ κωνοειδέος. ἄξονα δὲ v 2 -“ 3 ἂν F 3 ' ^ ? , A τὰν ἀπολαφϑεῖσαν ἐν τῷ τμάματι ἀπὸ τᾶς ἀχϑείσας διὰ τὰς κορυφᾶς τοῦ τμάματος καὶ τᾶς κορυφᾶς τοῦ κώνου E MC 3 — TOU περιέχοντος τὸ χωνοειδές. x«i τὰν μεταξὺ τᾶν εἰρημέναν κορυφᾶν εὐϑεῖαν ποτεοῦσαν τῷ ἄξονι κα- λείσϑαι. τὰ μὲν οὖν ὀρϑογώνια κωνοειδέα πάντα ὁμοῖά evt, τῶν δὲ ἀμβλυγωνίων κωνοειδέων ὁμοῖα καλείσϑω, ὧν κα οἵ κώνοι οἱ περιεχόντες τὰ κωνοει-
+μαί, ἀποκατασταϑῇ πάλιν, 096v ὥρμασεν, αἱ μὲν ἔγ- γιστα εὐϑείαι τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς δῆ- c b - λον ὡς κῶνον ἰσοσκελέα περιλαψούνται, OU κορυφὰ , A ^ ?, ει " ἑσσείται τὸ σαμεῖον,. καϑ ὁ αἱ ἔγγιστα συμπίπτοντι, » M ς - , ' ENS mns - ἄξων δὲ ἃ μεμενακοῦσα διάμετρος. τὸ δὲ ὑπὸ τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς δχῆμα περιλαφϑὲν 2 , . " «uBAvyoviov κωνοειδὲς καλείσϑαι. ἄξονα δὲ αὐτοῦ
+A - NA τὰν μεμενακοῦσαν διάμετρον, κορυφὰν δὲ τὸ Gaustov, € [4 m , w καϑ' ὃ ἁπτέται ὁ ἄξων τᾶς ἐπιφανείας τοῦ κωνοει- δέος. τὸν δὲ κῶνον τὸν περιλαφϑέντα ὑπὸ τᾶν ἔγ- γιστα τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς περιέχοντα τὸ κωνοειδὲς καλείσϑαι, τὰν δὲ μεταξὺ εὐϑεῖαν τᾶς τε κορυφᾶς τοῦ κωνοειδέος καὶ τᾶς κορυφᾶς τοῦ κώ- νου τοῦ περιέχοντος τὸ κωνοειδὲς ποτεοῦσαν τῷ ἄξονι καλείσϑαι. καὶ εἴ κα τοῦ ἀμβλυγωνίου κωνοειδέος ἐπίπεδον ἐπιψαύῃ, παρὰ δὲ τὸ ἐπιψαῦον ἐπίπεδον ἄλλο
+SP 2 Y 3 , “Ὁ ^ 3 94 , ἐπίπεδον ἀχϑὲν ἀποτέμῃ τμᾶμα τοῦ κωνοειδεος. βάσιν μὲν καλείσϑαι τοῦ ἀποτμαϑέντος τμάματος τὸ ἐπίπεδον τὸ περιλαφϑὲν ὑπὸ τᾶς τοῦ κωνοειδέος τομᾶς ἐν τῷ ἀπο- ἐόν. Ὁ 9a SAC τέμνοντι ἐπιπέδῳ, κορυφὰν δὲ τὸ σαμεῖον, καϑ' ὃ ἁπτέ- ^ 3 , M 3 b ^ , Pd M ται τὸ ἐπίπεδον τὸ ἐπιψαῦον τοῦ κωνοειδέος. ἄξονα δὲ v 2 -“ 3 ἂν F 3 ' ^ ? , A τὰν ἀπολαφϑεῖσαν ἐν τῷ τμάματι ἀπὸ τᾶς ἀχϑείσας διὰ τὰς κορυφᾶς τοῦ τμάματος καὶ τᾶς κορυφᾶς τοῦ κώνου
+E MC 3 —
+TOU περιέχοντος τὸ χωνοειδές. x«i τὰν μεταξὺ τᾶν εἰρημέναν κορυφᾶν εὐϑεῖαν ποτεοῦσαν τῷ ἄξονι κα- λείσϑαι. τὰ μὲν οὖν ὀρϑογώνια κωνοειδέα πάντα ὁμοῖά evt, τῶν δὲ ἀμβλυγωνίων κωνοειδέων ὁμοῖα καλείσϑω, ὧν κα οἵ κώνοι οἱ περιεχόντες τὰ κωνοει-
 
 3. ἰσοσκελέα) scripsi; ἐσοσκελη F, uulgo. κορυφῃ E;
-corr. V. 4. ἐσσείται] επειται Y; ἐσεῖται B*. 8. τὰν] τα F; corr. BC. 10. τᾶν] τας F; corr. B*. 17. τμημα F,
+corr. V. 4. ἐσσείται] επειται Y; ἐσεῖται B*. 8. τὰν] τα
+F; corr. BC. 10. τᾶν] τας F; corr. B*. 17. τμημα F,
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 219
 
@@ -6483,7 +7038,8 @@ cupándo posteriora significant; nam p. 288, 7 sq. demum definitur ἀπότμα
 
 3) Sic recte F; u. p. 277 not. 2.
 
-ed. Basil. uulgo; ᾧ συναμφότερα Torellius. 15. z:]addidi; om. F, uulgo. 19. ὑπετιϑέμεϑα Torellius, ὑπεϑέμεϑα Nizze. 20. τομὰς F; corr. Torellius. 21. αποκαταστη F ΟἿ; corr. B man. 2*,
+ed. Basil. uulgo; ᾧ συναμφότερα Torellius. 15. z:]addidi; om. F, uulgo. 19. ὑπετιϑέμεϑα Torellius, ὑπεϑέμεϑα Nizze. 20. τομὰς
+F; corr. Torellius. 21. αποκαταστη F ΟἿ; corr. B man. 2*,
 29. vzo τὲ F; corr. Torellius. 24. καὶ addidi; oi. F, uulgo.
 
 10
@@ -6496,7 +7052,8 @@ ed. Basil. uulgo; ᾧ συναμφότερα Torellius. 15. z:]addidi; om. F, uu
 
 282 ΠΕΡῚ KGQNOEIAES9N ΚΑΙ ZéAIPOEIAESN.
 
-ροειδὲς καλείσϑαι. ἑκατέρου δὲ τῶν σφαιροδιδέων ἄξονα μὲν καλείσϑαι τὰν μεμενακοῦσαν διά Li uet ιάμετρον., ᾿ E 3, 3 Δ " " κορυφὰν δὲ τὸ σαμεῖον, xo9' ὃ ἁπτέται ὃ ἄξων τᾶς ἐπιφανείας τοῦ σφαιροειδέος, κέντρον δὲ καλείσϑαι τὸ μέσον τοῦ ἄξονος. καὶ διάμετρον τὰν διὰ τοῦ κέντρου ποτ᾽ ὀρϑὰς ἀγομέναν τῷ ἄξονι. καὶ εἴ κα τῶν σφαιρο- , ς Ὧν 2.) : , εἰδέων σχημάτων ὑποτερουοῦν ἐπίπεδα παράλληλα 3 , Mi , Ἁ MI Α 3 , A] , ἐἑπιψαύωντι μὴ τέμνοντα, παρὰ δὲ τὰ ἐπίπεδα τὰ ψαύ- οντα ἄλλο ἐπίπεδον ἀχϑῇ. τέ Ó 6 δές, và χϑῇ τέμνον τὸ σφαιροειδές, τῶν γενομένων τμαμάτων βάσιν μὲν καλείσϑαι τὸ περι- λαφϑὲν ὑπὸ τᾶς τοῦ σφαιροειδέος τομᾶς ἐν τῷ τέμνοντι 3 , A x ^ " 2 τὰν , , ἐπιπέδῳ, κορυφὰς δὲ τὰ σαμεῖα, xo9' ἃ ἐπιψαύοντι τοῦ σφαιροειδέος τὰ παράλληλα ἐπίπεδα. ἀξόνας δὲ τὰς ἐναπολαφϑείσας εὐθείας ἐν τοῖς τμαμάτεσσιν ἀπὸ τᾶς εὐθείας τᾶς τὰς κορυφὰς αὐτῶν ἐπιξευγνυούσας. ὅτι δὲ τὰ ἐπιψαύοντα ἐπίπεδα τοῦ σφαιροειδέος καϑ' ὃν μόνον ἁπτόνται σαμεῖον τᾶς ἐπιφανείας αὐτοῦ, καὶ ὅτι & τὰς ἁφὰς ἐπιξζευγνύουσα εὐθεῖα διὰ τοῦ κέν- τρου TOU σφαιροειδέος πορευέται. δειξοῦμες. ᾿ὁμοῖα ^ * - T t δὲ καλείσϑαι τῶν σφαιροειδέων σχημάτων, ὧν κα οὗ ἀξονες ποτὶ τὰς διαμέτρους τὸν αὐτὸν λόγον ἔχωντι. τμάματα δὲ σφαιροειδέων σχημάτων καὶ κωνοειδέων ὁμοῖα καλείσϑω, si κα ἀφ᾽ ὁμοίων σχημάτων ἀφαι- ρημένα ἔωντι καὶ τάς τε βασίας ὁμοίας ἔχωντι, καὶ οἵ 9 , ? - ^ , ^ 3 Fr Ἁ 3 , m ἀξόνες αὐτῶν ἤτοι ὀρϑοὶ ἐόντες ποτὶ τὰ ἐπίπεδα τῶν βασίων ἢ γωνίας ἴσας ποιούντες ποτὶ τὰς ὁμολόγους διαμέτρους τῶν βασίων. τὸν αὐτὸν ἔχωντι λόγον ποτ᾽ ἀλλάλους ταῖς ὁμολόγοις διαμέτροις τῶν βασίων.
+ροειδὲς καλείσϑαι. ἑκατέρου δὲ τῶν σφαιροδιδέων ἄξονα μὲν καλείσϑαι τὰν μεμενακοῦσαν διά
+Li uet ιάμετρον., ᾿ E 3, 3 Δ " " κορυφὰν δὲ τὸ σαμεῖον, xo9' ὃ ἁπτέται ὃ ἄξων τᾶς ἐπιφανείας τοῦ σφαιροειδέος, κέντρον δὲ καλείσϑαι τὸ μέσον τοῦ ἄξονος. καὶ διάμετρον τὰν διὰ τοῦ κέντρου ποτ᾽ ὀρϑὰς ἀγομέναν τῷ ἄξονι. καὶ εἴ κα τῶν σφαιρο- , ς Ὧν 2.) : , εἰδέων σχημάτων ὑποτερουοῦν ἐπίπεδα παράλληλα 3 , Mi , Ἁ MI Α 3 , A] , ἐἑπιψαύωντι μὴ τέμνοντα, παρὰ δὲ τὰ ἐπίπεδα τὰ ψαύ- οντα ἄλλο ἐπίπεδον ἀχϑῇ. τέ Ó 6 δές, và χϑῇ τέμνον τὸ σφαιροειδές, τῶν γενομένων τμαμάτων βάσιν μὲν καλείσϑαι τὸ περι- λαφϑὲν ὑπὸ τᾶς τοῦ σφαιροειδέος τομᾶς ἐν τῷ τέμνοντι 3 , A x ^ " 2 τὰν , , ἐπιπέδῳ, κορυφὰς δὲ τὰ σαμεῖα, xo9' ἃ ἐπιψαύοντι τοῦ σφαιροειδέος τὰ παράλληλα ἐπίπεδα. ἀξόνας δὲ τὰς ἐναπολαφϑείσας εὐθείας ἐν τοῖς τμαμάτεσσιν ἀπὸ τᾶς εὐθείας τᾶς τὰς κορυφὰς αὐτῶν ἐπιξευγνυούσας. ὅτι δὲ τὰ ἐπιψαύοντα ἐπίπεδα τοῦ σφαιροειδέος καϑ' ὃν μόνον ἁπτόνται σαμεῖον τᾶς ἐπιφανείας αὐτοῦ, καὶ ὅτι & τὰς ἁφὰς ἐπιξζευγνύουσα εὐθεῖα διὰ τοῦ κέν- τρου TOU σφαιροειδέος πορευέται. δειξοῦμες. ᾿ὁμοῖα ^ * - T t δὲ καλείσϑαι τῶν σφαιροειδέων σχημάτων, ὧν κα οὗ ἀξονες ποτὶ τὰς διαμέτρους τὸν αὐτὸν λόγον ἔχωντι. τμάματα δὲ σφαιροειδέων σχημάτων καὶ κωνοειδέων ὁμοῖα καλείσϑω, si κα ἀφ᾽ ὁμοίων σχημάτων ἀφαι- ρημένα ἔωντι καὶ τάς τε βασίας ὁμοίας ἔχωντι, καὶ οἵ 9 , ? - ^ , ^ 3 Fr Ἁ 3 , m ἀξόνες αὐτῶν ἤτοι ὀρϑοὶ ἐόντες ποτὶ τὰ ἐπίπεδα τῶν βασίων ἢ γωνίας ἴσας ποιούντες ποτὶ τὰς ὁμολόγους διαμέτρους τῶν βασίων. τὸν αὐτὸν ἔχωντι λόγον ποτ᾽ ἀλλάλους ταῖς ὁμολόγοις διαμέτροις τῶν βασίων.
 6. σφαιροειδεωσ Ε΄. 8. wovovza] ἐπιψαύονταϑ 10. τμη-
 
 ματων F; corr. Torellius. 12. ἃ] ἃς F; corr. B. 14. τμαματε- σιν FB*. 15. τᾶς] (posterius) scripsi; rx F CD; om. B, uulgo.
@@ -6536,7 +7093,8 @@ gentis, quae intra segmenta comprehendantur. plana autem sphaeroides contingenti
 
 284 ΠΕΡῚ K€NOEIAESN ΚΑῚ E$AIPOEIAE9N.
 
-προβαλλέται δὲ περὶ τῶν σφαϊροείδέων τάδε ϑεω- ρήσαι" διὰ τί, εἰ xu TL τῶν σφαιροείδέων δχημᾶτων. ἐπιπέδῳ τμαϑῇ διὰ τοῦ κέντρου ὀρϑῷ ποτὶ τὸν ἄξονα, τῶν γεναμένων τμαμάτων ἑχάτερόν διπλά- σίον ἐσδσείται τοῦ κώνου τοῦ βάσιν ἔχοντος τὼν würüy τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. εἰ δέ κα ὀῤθῷ μὲν ποτὶ τὸν ἄξονα τῷ ἐπιπέδῳ τμαϑῇ., μὴ διὰ τοῦ κέν- TQov δέ, τῶν γεναμένων τμαμάτων τὸ μὲν μεῖξον ποτὶ τὸν χῶνον τὸν τὰν αὐτὰν βάσιν ἔχοντα τῷ τμάματι, καὶ ἄξονὰ τὸν αὐτὸν τοῦτον ἕξει τὸν λόγον. ὃν ἃ συναμφοτέραις ἴσα τᾷ vs ἡμισείᾳ τᾶς εὐθείας, & ἐστιν ἄξων τοῦ δφαιροειδέος, καὶ τῷ ἄξονι τῷ τοῦ ἐλάδσσο-. vog τμάματος ποτὶ τὸν ἄξονα τοῦ ἐλάσδονος τμάματος, τὸ δὲ ἔλασσον τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν tQ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον. ἔχει τὸν λόγον, ὃν ἁ συναμφοτέραις ἴσα τὰ τὲ ἡμι- σείᾳ τᾶς εὐθείας. ἅ ἐστιν ἄξων τοῦ σφαιροειδέος, καὶ τῷ ἄξονι τῷ τοῦ μείζονος τμάμαξος ποτὶ τὸν ἄξονὰ τοῦ μείξονος τμάματος. καὶ διὰ τί, εἴ κα τῶν σφὰιρο- εἰδέων τι ἐπιπέδῳ τμαϑῇ διὰ τοῦ κέντρου μὴ ὀρϑῷ ποτὶ τὸν ἄξονα, τῶν γεναμένων τμὰμαάτῶν ἑκάτερον διπλάσιον ἐσσείται τοῦ σχήματος τοῦ βάσιν ἔχοντος
+προβαλλέται δὲ περὶ τῶν σφαϊροείδέων τάδε ϑεω- ρήσαι" διὰ τί, εἰ xu TL τῶν σφαιροείδέων δχημᾶτων. ἐπιπέδῳ τμαϑῇ διὰ τοῦ κέντρου ὀρϑῷ ποτὶ τὸν ἄξονα, τῶν γεναμένων τμαμάτων ἑχάτερόν διπλά- σίον ἐσδσείται τοῦ κώνου τοῦ βάσιν ἔχοντος τὼν würüy τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. εἰ δέ κα ὀῤθῷ μὲν ποτὶ τὸν ἄξονα τῷ ἐπιπέδῳ τμαϑῇ., μὴ διὰ τοῦ κέν-
+TQov δέ, τῶν γεναμένων τμαμάτων τὸ μὲν μεῖξον ποτὶ τὸν χῶνον τὸν τὰν αὐτὰν βάσιν ἔχοντα τῷ τμάματι, καὶ ἄξονὰ τὸν αὐτὸν τοῦτον ἕξει τὸν λόγον. ὃν ἃ συναμφοτέραις ἴσα τᾷ vs ἡμισείᾳ τᾶς εὐθείας, & ἐστιν ἄξων τοῦ δφαιροειδέος, καὶ τῷ ἄξονι τῷ τοῦ ἐλάδσσο-. vog τμάματος ποτὶ τὸν ἄξονα τοῦ ἐλάσδονος τμάματος, τὸ δὲ ἔλασσον τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν tQ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον. ἔχει τὸν λόγον, ὃν ἁ συναμφοτέραις ἴσα τὰ τὲ ἡμι- σείᾳ τᾶς εὐθείας. ἅ ἐστιν ἄξων τοῦ σφαιροειδέος, καὶ τῷ ἄξονι τῷ τοῦ μείζονος τμάμαξος ποτὶ τὸν ἄξονὰ τοῦ μείξονος τμάματος. καὶ διὰ τί, εἴ κα τῶν σφὰιρο- εἰδέων τι ἐπιπέδῳ τμαϑῇ διὰ τοῦ κέντρου μὴ ὀρϑῷ ποτὶ τὸν ἄξονα, τῶν γεναμένων τμὰμαάτῶν ἑκάτερον διπλάσιον ἐσσείται τοῦ σχήματος τοῦ βάσιν ἔχοντος
 τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. γιγνέται |
 δὲ τὸ δχῆμα ἀπότμαμὰ κώνου. εἰ δέ κα pure διὰ τοῦ κέντρου μήτε ὀρϑῷ ποτὶ τὸν ἄξονα τῷ ἐπιπέδῳ Tuan τὸ σφαιροειδές, τῶν γεναμένων τμαμάτων τὸ μὲν μεῖ- ἕον ποτὶ τὸ σχῆμα τὸ βάσιν ἔχον τὰν αὐτὰν τῷ τμά- ματι καὶ ἄξονα τὸν αὐτόν τοῦτον ἕξει τὸν λόγον. Ov
 
@@ -6550,11 +7108,13 @@ consideranda autem de sphaeroidibus haec proponuntur: cur, si quaeuis figurarum 
 
 fsegmentorum inde orientium duplo maius sit cono ba-
 
-'sim habenti eandem, quam segmentum, et axem eundem [prop.27]. sin plano ad axem perpendiculari neque uero per centrum secatur, maius segmentorum inde orientium ad conum eandem basim habentem, quam segmentum, eb axem eundem hanc habebit rationem, quam linea dimidio axi sphaeroidis et simul axi segmenti minoris aequalis ad axem segmenti minoris, minus autem segmentum ad conum basim eandem habentem, quam
+'sim habenti eandem, quam segmentum, et axem eundem
+[prop.27]. sin plano ad axem perpendiculari neque uero per centrum secatur, maius segmentorum inde orientium ad conum eandem basim habentem, quam segmentum, eb axem eundem hanc habebit rationem, quam linea dimidio axi sphaeroidis et simul axi segmenti minoris aequalis ad axem segmenti minoris, minus autem segmentum ad conum basim eandem habentem, quam
 
 segmentum, et axem eundem hanc habet rationem, quam linea dimidio axi sphaeroidis et simul axi seg-
 
-menti maioris aequalis ad axem segmenti maioris [prop. 29]. et cur, si quoduis sphaeroides plano per centrum ad axem non perpendiculari secetur, utrum-
+menti maioris aequalis ad axem segmenti maioris
+[prop. 29]. et cur, si quoduis sphaeroides plano per centrum ad axem non perpendiculari secetur, utrum-
 
 | uis segmentorum inde orientium duplo maius sit figura
 
@@ -6617,7 +7177,8 @@ significatione iubendi, quae inest in πρόβλημα.
 
 288 ΠΕΡῚ KSNOEIAE9N ΚΑῚ XPAIPOEIAESNN.
 
-3 , E" - ^ ἀποδειξίας αὐτῶν μετὰ ταῦτα γραψοῦμές τοι τὰ προ- κείμενα. εὐτύχει. » «- , ἂν , , Ei κα κῶνος ἐπιπέδῳ b aif. συμπίπτοντι πάσαις
+3 , E" - ^ ἀποδειξίας αὐτῶν μετὰ ταῦτα γραψοῦμές τοι τὰ προ- κείμενα. εὐτύχει. » «- , ἂν , ,
+Ei κα κῶνος ἐπιπέδῳ b aif. συμπίπτοντι πάσαις
 
 ^ e , P" A »Ἤ ταῖς τοῦ κώνου πλευραῖς, ἃ τομὰ ἐσσείται ἤτοι κύκλος ^*^ , 5 : ἢ ὀξυγωνίου κώνου τομά. εἰ uiv ovv κύκλος ἃ τομά, δῆλον, ὅτι τὸ ἀπολαφϑὲν ἀπ᾽ αὐτοῦ τμᾶμα ἐπὶ τὰ αὐτὰ τᾷ τοῦ κώνου κορυφᾷ κῶνος ἐσσείται. εἰ δέ κα c A » 3 ΄ , , Α ᾽ ἃ τομὰ γενήται ὀξυγωνίου κώνου τομά, τὸ ἀπολαφϑὲν ἀπὸ τοῦ κώνου σχῆμα ἐπὶ τὰ αὐτὰ τᾷ τοῦ κώνου κο- ρυφᾷ ἀπότμαμα κώνου καλείσϑω. τοῦ δὲ ἀποτμάμα- τος βάσις μὲν καλείσϑω τὸ ἐπίπεδον τὸ περιλαφϑὲν ὑπὸ τᾶς TOU ὀξυγωνίου κώνου τομᾶς, κορυφὰ. δὲ τὸ σαμεῖον, ὃ καὶ τοῦ κώνου κορυφά, ἄξων δὲ ἃ ἀπὸ τᾶς κορυφᾶς τοῦ κώνου ἐπὶ τὸ κέντρον τᾶς τοῦ ὀξυ-
 
@@ -6630,7 +7191,8 @@ Nor» eos , , , , ^ 5 5 pet ἴσαι καὶ ὁμοίαι ἀλλάλαις. �
 , , — e A] 3 : Ἁ , A - κύχλοι γενώνται, δῆλον, οτι τὸ ἀποτμαϑὲν ἀπὸ τοῦ κυλίνδρου σχῆμα μεταξὺ τῶν παραλλήλων ἐπιπέδων κύλινδρος ἐσσείται. εἰ δέ κα αἵ τομαὶ γενώνται ὀξυ- γωνίων κώνων τομαί, τὸ ἀπολαφϑὲν ἀπὸ τοῦ κυλίν- δρου σχῆμα μεταξὺ τῶν παραλλήλων ἐπιπέδων τόμος κυλίνδρου καλείσϑω. τοῦ δὲ τόμον βάσις μὲν καλείσϑω
 
 1. αποδειξεις F, uulgo. yoowovusv σοι F, uulgo. ὃ.
-τμαϑῇ)} Torellius; τμηϑὴ F, uulgo. συνπιπτοντι F. πᾶσαι FC*. 1. xovog F. 8. c] om. F. 9. Post κορυφᾷ in F repetuntur: xowvog εσσειται εἰ δὲ κα vou γενηται οξυγωνιου xovov τομὰ τὸ ἀπολαφϑεν απὸ του κωνου σχημὰ ἔπι τὰ αὕτα τὴ του xovov κορυφα; corr. C. τᾷ] τη F; corr. Torellus. 15.
+τμαϑῇ)} Torellius; τμηϑὴ F, uulgo. συνπιπτοντι F. πᾶσαι
+FC*. 1. xovog F. 8. c] om. F. 9. Post κορυφᾷ in F repetuntur: xowvog εσσειται εἰ δὲ κα vou γενηται οξυγωνιου xovov τομὰ τὸ ἀπολαφϑεν απὸ του κωνου σχημὰ ἔπι τὰ αὕτα τὴ του xovov κορυφα; corr. C. τᾷ] τη F; corr. Torellus. 15.
 ἐπιξευχϑεισας F; corr. B*. tua$7| Torellius; τμηϑὴ F,
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 289
@@ -6670,10 +7232,13 @@ Archimedes, ed. Heiberg. I. T9
 
 €.
 
-δ , ς σῷ ^ y LA , Εἴ κα μεγεϑεα — m πληϑει ἄλλοις MEyE-EA d , , ^ 3. ΓΝ , ϑεσιν ἴσοις τῷ πλήϑει κατὰ δύο rov αὑτὸν λόγον ἔχωντι τὰ ὁμοίως τεταγμένα, λεγήται δὲ τά τε πρῶτα , , ^ , ul , » 3 μεγεϑεα ποτί τινα ἄλλα μεγέϑεα ἡ παντὰ ἢ τινὰ αὐ- LS , , c Y Mr ry 2. » τῶν ἕν λόγοις ὁποιοισοῦν, καὶ τὰ UVOTtQOV ποτ΄ ἄλλα μεγέϑεα τὰ ὁμόλογα ἐν τοῖς αὐτοῖς λόγοις, πάντα τὰ πρῶτα μεγέϑεα ποτὶ πάντα, ἃ λεγόνται, τὸν αὐτὸν ἑξοῦντι λόγον, ὃν ἔχοντι πάντα τὰ ὕστερον μεγέϑεα ποτὶ πάντα, ἃ λεγόνται. ἔστω τινὰ μεγέϑεα τὰ 4, B, I, 4, E, Z ἄλλοις μεγέϑεσιν ἴσοις τῷ πλήϑει τοῖς H, O, I, Κα, 4, M κατὰ δύο τὸν αὐτὸν ἔχοντα λόγον. καὶ ἐχέτω τὸ μὲν
+δ , ς σῷ ^ y LA , Εἴ κα μεγεϑεα — m πληϑει ἄλλοις MEyE-
+EA d , , ^ 3. ΓΝ , ϑεσιν ἴσοις τῷ πλήϑει κατὰ δύο rov αὑτὸν λόγον ἔχωντι τὰ ὁμοίως τεταγμένα, λεγήται δὲ τά τε πρῶτα , , ^ , ul , » 3 μεγεϑεα ποτί τινα ἄλλα μεγέϑεα ἡ παντὰ ἢ τινὰ αὐ-
+LS , , c Y Mr ry 2. » τῶν ἕν λόγοις ὁποιοισοῦν, καὶ τὰ UVOTtQOV ποτ΄ ἄλλα μεγέϑεα τὰ ὁμόλογα ἐν τοῖς αὐτοῖς λόγοις, πάντα τὰ πρῶτα μεγέϑεα ποτὶ πάντα, ἃ λεγόνται, τὸν αὐτὸν ἑξοῦντι λόγον, ὃν ἔχοντι πάντα τὰ ὕστερον μεγέϑεα ποτὶ πάντα, ἃ λεγόνται. ἔστω τινὰ μεγέϑεα τὰ 4, B, I, 4, E, Z ἄλλοις μεγέϑεσιν ἴσοις τῷ πλήϑει τοῖς H, O, I, Κα, 4, M κατὰ δύο τὸν αὐτὸν ἔχοντα λόγον. καὶ ἐχέτω τὸ μὲν
 
 3. vete) τομα F;corr.B*. ὅ, α' Torellus; Cr. τῷ] co F, ed.
-Basil.  7.zAq9mF. 13.9 Torellius, Cr. 16. gov] scripsi; εχοντι Εἰ, uulgo. 17. ποτί τινα ἄλλα] scripsi; ποτι τ΄ αλλα F, uulgo; fort. ποτ᾽ ἄλλα ut lin. 18. 18. ποτα αλλα F. 22. λεγωνται F.
+Basil.  7.zAq9mF. 13.9 Torellius, Cr. 16. gov] scripsi; εχοντι Εἰ, uulgo. 17. ποτί τινα ἄλλα] scripsi; ποτι τ΄ αλλα
+F, uulgo; fort. ποτ᾽ ἄλλα ut lin. 18. 18. ποτα αλλα F. 22. λεγωνται F.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 291
 
@@ -6698,7 +7263,8 @@ prop. 11; Quaest. Arch. p. 50.
 
 299 ΠΕΡῚ KONOEIAE9N ΚΑΙ ZóAIPOEIAES9N.
 
-4A ποτὶ τὸ B τὸν αὐτὸν λόγον, ὃν τὸ H ποτὶ τὸ O, τὸ δὲ B ποτὶ τὸ D, ὃν τὸ Θ ποτὶ τὸ I1, καὶ τὰ ἄλλα ὁμοίως τούτοις. λεγέσϑω δὲ τὰ μὲν A, B,I, 4, E, Z μεγέϑεα ποτί τινα ἄλλα μεγέϑεα τὰ N, Ξ, O, II, P, Z ἐν λόγοις ὁποιοισοῦν, τὰ δὲ H, O, I, K, A, M ποτί τινα ἄλλα τὰ T, T, Φ, X, Ψ, OQ, τὰ ὁμόλογα ἐν τοῖς αὐτοῖς λόγοις. καὶ ὃν μὲν ἔχει λόγον τὸ 4 ποτὶ τὸ N, τὸ Η ἐχέτω ποτὶ τὸ T, ὃν δὲ λόγον ἔχει τὸ B ποτὶ τὸ ΚΞ, τὸ Θ ἐχέτω ποτὶ τὸ T, καὶ τὰ ἄλλα ὁμοίως ᾿ τούτοις. δεικτέον, ὅτι πάντα τὰ A, B, Γ, 4, E, Z ποτὶ πάντα τὰ Ν, 5E, O, II], P, Σὶ τὸν αὐτὸν ἔχοντι λόγον, ὃν πάντα τὰ H, O, I, K, A, M ποτὶ πάντα PEUT UPOMB OXHNOOQr
+4A ποτὶ τὸ B τὸν αὐτὸν λόγον, ὃν τὸ H ποτὶ τὸ O, τὸ δὲ B ποτὶ τὸ D, ὃν τὸ Θ ποτὶ τὸ I1, καὶ τὰ ἄλλα ὁμοίως τούτοις. λεγέσϑω δὲ τὰ μὲν A, B,I, 4, E, Z μεγέϑεα ποτί τινα ἄλλα μεγέϑεα τὰ N, Ξ, O, II, P, Z ἐν λόγοις ὁποιοισοῦν, τὰ δὲ H, O, I, K, A, M ποτί τινα ἄλλα τὰ T, T, Φ, X, Ψ, OQ, τὰ ὁμόλογα ἐν τοῖς αὐτοῖς λόγοις. καὶ ὃν μὲν ἔχει λόγον τὸ 4 ποτὶ τὸ N, τὸ Η ἐχέτω ποτὶ τὸ T, ὃν δὲ λόγον ἔχει τὸ B ποτὶ τὸ ΚΞ, τὸ Θ ἐχέτω ποτὶ τὸ T, καὶ τὰ ἄλλα ὁμοίως ᾿ τούτοις. δεικτέον, ὅτι πάντα τὰ A, B, Γ, 4, E, Z ποτὶ πάντα τὰ Ν, 5E, O, II], P, Σὶ τὸν αὐτὸν ἔχοντι λόγον, ὃν πάντα τὰ H, O, I, K, A, M ποτὶ πάντα
+PEUT UPOMB OXHNOOQr
 
 ἐπεὶ γὰρ τὸ m N ποτὶ τὸ 4 τὸν αὐτὸν ἔχει λό- yov, ὃν τὸ T ποτὶ τὸ H, τὸ δὲ A ποτὶ τὸ B, ὃν vo
 
@@ -6708,7 +7274,8 @@ prop. 11; Quaest. Arch. p. 50.
 de | ΕΝ
 β |
 Tul | | !
-ἊΝ ΧΟ AH OIKAM H mori τὸ O, τὸ δὲ B ποτὶ τὸ E, ὃν τὸ Θ ποτὶ τὸ T, τὸν αὐτὸν ἕξει λόγον τὸ NN ποτὶ τὸ ,Ξ3, ὃν τὸ T ποτὶ τὸ T. διὰ τὰ αὐτὰ δὲ καὶ τὸ Κ΄ ποτὶ τὸ O, ὃν τὸ Υ ποτὶ τὸ Φ, καὶ τούτοις τὰ ἄλλα ὁμοίως. ἔχοντι δὴ
+ἊΝ ΧΟ AH OIKAM
+H mori τὸ O, τὸ δὲ B ποτὶ τὸ E, ὃν τὸ Θ ποτὶ τὸ T, τὸν αὐτὸν ἕξει λόγον τὸ NN ποτὶ τὸ ,Ξ3, ὃν τὸ T ποτὶ τὸ T. διὰ τὰ αὐτὰ δὲ καὶ τὸ Κ΄ ποτὶ τὸ O, ὃν τὸ Υ ποτὶ τὸ Φ, καὶ τούτοις τὰ ἄλλα ὁμοίως. ἔχοντι δὴ
 4. τινὰ ἄλλα] scripsi; ταλλα F; τὰ ἄλλα ed. Basil, uulgo;
 fort. zov ἄλλα. | 5.M|] M,N FBC* 86. τινὰ diia] scripsi;
 ?,
@@ -6718,7 +7285,8 @@ fort. zov ἄλλα. | 5.M|] M,N FBC* 86. τινὰ diia] scripsi;
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 293
 
-A: B— H:0. e B:I'—0:I eb cetera eodem modo. et 4, B, I, 4, E, Z ad alias magnitudines Ν, E, O, II, P, Z in quauis proportione sint, οὐ H, €, I, K, 4, M ad alias T, T, Φ, X, Ψ, δ similiter positae in eadem proportione sint, et sit A:N — H: T, B: E — 0: T, et cetera eodem modo.
+A: B— H:0. e B:I'—0:I eb cetera eodem modo. et 4, B, I, 4, E, Z ad alias magnitudines Ν, E, O, II, P, Z in quauis proportione sint, οὐ H, €, I, K, 4, M ad alias T, T, Φ, X, Ψ, δ similiter positae in eadem proportione sint, et sit
+A:N — H: T, B: E — 0: T, et cetera eodem modo.
 
 demonstrandum
 A-BAXLDPLALEMTZO ἨΘΈΙΞἝΚ ΑΜ.
@@ -6726,7 +7294,8 @@ N--FEJO--H--P--H£Z ΤῊΥἘ ΦΈΛΧΈΨΈΩ
 
 nam quoniam
 
-TrS$eXwq2 .) eodem modo concluditur etiam ES :Q— LT: P. et cetera eodem modo.) itaque
+TrS$eXwq2 .) eodem modo concluditur etiam
+ES :Q— LT: P. et cetera eodem modo.) itaque
 
 1) Cum N:4-— T: H, A4: B— H:0, erit δι᾽ ἴσου (Eucl.
 V; 29) IN: B-—T: 0, sed B:E—90: T; quare δι᾿ ἴσου (Eucl.
@@ -6738,7 +7307,8 @@ Quaest. Arch. p. 50—51.
 :II2 05: X, II: P— Fur taies J:9,.
 
 iam cum 3 d. Hee H: 6, ent (Eucl. V, 18) 4A--B:4— H--0:H»5:4-- B: H-- 6 — 4: H (Eucl. V, 16). sed ex N: A— T: H sequitur (Eucl.V,16) 4: H— N: T— E:
-(Eucl. V, 16) — O: 9 (Eucl. V, 16) — Γ΄: I (Eucl. V, 16; est enm 4:N — H:T, Β: ἢ -ἰ 0:7, ΓΊΟ -- I: 6, ΜῊ Ξ- - KUXESPPLEASPSEIZL—M: Ὡ, lin. 9). quare A--B:H--0-—LrTr:I;u unde (ἐναλλάξ, συνθέντι, ἐναλλάξ) τ μεθεις- D:I—O0:4—]II:X (Eucl. V, 16) — 4:K (Eucl V, 16), et eodem modo semper progredi possumus.
+(Eucl. V, 16) — O: 9 (Eucl. V, 16) — Γ΄: I (Eucl. V, 16; est enm 4:N — H:T, Β: ἢ -ἰ 0:7, ΓΊΟ -- I: 6, ΜῊ Ξ- - KUXESPPLEASPSEIZL—M: Ὡ, lin. 9). quare
+A--B:H--0-—LrTr:I;u unde (ἐναλλάξ, συνθέντι, ἐναλλάξ) τ μεθεις- D:I—O0:4—]II:X (Eucl. V, 16) — 4:K (Eucl V, 16), et eodem modo semper progredi possumus.
 
 ἴῃ | NNNEERE- AXI EEENDEEE
 a NC——
@@ -6755,18 +7325,28 @@ ET
 
 τὰ uiv A, B, I, 4, E, Z πάντα ποτὶ τὸ A4 τὸν αὖ- τὸν λόγον, Ov ἔχοντι τὰ H, O, I, K, 4, M πᾶντα ποτὶ τὸ H, τὸ δὲ 4 ποτὶ τὸ N, ὃν τὸ H ποτὶ τὸ T, τὸ δὲ Ν ποτὶ πάντα τὰ N, Ξ, O, HI, P, Xi τὸν αὐτὸν λόγον, ὃν τὸ T ποτὶ πάντα τὰ T, T, Φ, X, Ψ, 9. δῆλον ovv, ὅτι πάντα τὰ A, B, DI, 4, E, Z ποτὶ πάντα τὰ Ν, ΚΞ, O, II, P, Σ τὸν αὐτὸν ἔχοντι λόγον, ὃν πάντα τὰ H, O, I, K, A, M ποτὶ πάντα τὰ T, T, Ó, X, Ψ, Q.
 
-φανερὸν δέ, ὅτι καί, εἴ κα τῶν τε 4, B, I, 4, E, Z μεγεϑέων τὰ μὲν A, B, Γ, 4, E λεγώνται ποτὶ τὰ Ν, A, O, II, P, τὸ δὲ Ζ μηδὲ ποϑ᾽ ἕν λεγήται, χαὶ τῶν H, 0, I, Κὶ 4, M «à uiv H, 0, I, K, A λεγώνται ποτὶ τὰ T, T, Ó, X, Ψ, τὰ ὁμοῖα ἐν τοῖς αὐτοῖς λόγοις, τὸ δὲ M μηδὲ ποϑ᾽ ἕν λεγήται, ὁμοίως πάντα τὰ 4, B, Γ, 4, E, Z ποτὶ πάντα τὰ Ν, ΚΞ, Ο, II, P τὸν αὐτὸν ἑξοῦντι λόγον, ὃν πάντα τὰ H, Θ, I, K, 4, M ποτὶ πάντα τὰ T, T, Φ, X, Ψ.
+φανερὸν δέ, ὅτι καί, εἴ κα τῶν τε 4, B, I, 4,
+E, Z μεγεϑέων τὰ μὲν A, B, Γ, 4, E λεγώνται ποτὶ τὰ Ν, A, O, II, P, τὸ δὲ Ζ μηδὲ ποϑ᾽ ἕν λεγήται, χαὶ τῶν H, 0, I, Κὶ 4, M «à uiv H, 0, I, K, A λεγώνται ποτὶ τὰ T, T, Ó, X, Ψ, τὰ ὁμοῖα ἐν τοῖς αὐτοῖς λόγοις, τὸ δὲ M μηδὲ ποϑ᾽ ἕν λεγήται, ὁμοίως πάντα τὰ 4, B, Γ, 4, E, Z ποτὶ πάντα τὰ Ν, ΚΞ, Ο,
+II, P τὸν αὐτὸν ἑξοῦντι λόγον, ὃν πάντα τὰ H, Θ, I,
+K, 4, M ποτὶ πάντα τὰ T, T, Φ, X, Ψ.
 
 Ei κα γραμμαὶ ἴσαι ἀλλάλαις ἔωντι ὁποσαιοῦν τῷ , »! ΕΝ ) € , , j πλήϑει, καὶ παρ᾽ ἑκάσταν αὐτᾶν παραπέσῃ τι χωρίον
 
 2. εχωντι F, ut uidetur. I] om. F. 1. εχωντι F BC.
 11. λεγώνται scripsi; λεγωτι F, uulgo; λέγωντι Torellius, 12.
-P] PC Ἐς corr. Torellius. μηδὲ zo9" ἕν] scripsi; μηδεποϑὲν F, uulgo. 13. M] M μεγεϑέων Torellius. 14. W] Wo F; corr. Torellius. 15. μηδεποϑὲεν F, uulgo. I$. BLEU ἃς corr. Torellius. 18. Ψ] Ψω F; corr. Torellus. 19. y Torellius, Cr. 20. αλληλαις F; corr. Torellius. 21. παρα- z£og] scripsi; παρεμπεσὴ F, uulgo.
+P] PC Ἐς corr. Torellius. μηδὲ zo9" ἕν] scripsi; μηδεποϑὲν
+F, uulgo. 13. M] M μεγεϑέων Torellius. 14. W] Wo F; corr. Torellius. 15. μηδεποϑὲεν F, uulgo. I$. BLEU ἃς corr. Torellius. 18. Ψ] Ψω F; corr. Torellus. 19. y
+Torellius, Cr. 20. αλληλαις F; corr. Torellius. 21. παρα- z£og] scripsi; παρεμπεσὴ F, uulgo.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 20D
 
-πον B--P-- 4--E--Z:4— H4- 0 -- IH- K - A4- M: H.) sed 4: N — H: T [ἀνάπαλιν Eucl. V, 1 πόρ.], et Ν:Ν-Ξ- ΟἘΠΈΡΈΣΠΞΤ: ἜΡΙ C POLCCMNEIE adparet ergo esse gU nen PULEEFCD HLO- LEKTAEM, N-EEGFO-BII-CBRP-TEO T-LTcT64X-LYw-2 ,et adparet, etiam si ex magnitudinibus 4, B, I;
-Z, E, Z magnitudines 4, B, I', 4, E ad N, 5, Ὁ, II, P in proportione sint, Z autem in nulla proportione, et ex H, 0, I, Καὶ, 4, M magnitudinibus H, 0, I, K, 4 ad T, T, 9, X, Ψ in proportione sint, similiter positae in eadem proportione, M autem in nulla :sit proportione, item esse: - A*BETEALETZ, HLOCTIEKLATM, N4 E-FO-JIH-JP T--T-ró-rx4w*w
+πον B--P-- 4--E--Z:4— H4- 0 -- IH- K - A4- M: H.) sed 4: N — H: T [ἀνάπαλιν Eucl. V, 1 πόρ.], et Ν:Ν-Ξ- ΟἘΠΈΡΈΣΠΞΤ: ἜΡΙ C POLCCMNEIE adparet ergo esse gU nen PULEEFCD HLO- LEKTAEM,
+N-EEGFO-BII-CBRP-TEO T-LTcT64X-LYw-2 ,et adparet, etiam si ex magnitudinibus 4, B, I;
+Z, E, Z magnitudines 4, B, I', 4, E ad N, 5, Ὁ,
+II, P in proportione sint, Z autem in nulla proportione, et ex H, 0, I, Καὶ, 4, M magnitudinibus H, 0,
+I, K, 4 ad T, T, 9, X, Ψ in proportione sint, similiter positae in eadem proportione, M autem in nulla :sit proportione, item esse: -
+A*BETEALETZ, HLOCTIEKLATM,
+N4 E-FO-JIH-JP T--T-ró-rx4w*w
 
 II.
 
@@ -6780,7 +7360,10 @@ inde ἐναλλάξ (Eucl. V, 16) sequitur proportio.
 2) Nam N-J-ZS:T--LT—&:7T (συνϑέντι καὶ ἐναλ-
 
 λαξδ — Ο: Φ (ἐνῶ λλα!): unde ἐναλλὰξ καὶ συνϑέντι καὶ ἐναλλάξ:
-NTETO ADqeTd s ET Y BIOMLO-LIH-LP-Lzz o N ΠΤ T'
+NTETO
+ADqeTd s ET Y
+BIOMLO-LIH-LP-Lzz o N
+ΠΤ T'
 
 3) Nam à: ἴσου est (Eucl. V, 22)
 
@@ -6807,7 +7390,10 @@ tum ἐναλλαξ.
 
 ὑπερβάλλον εἴδει τετραγώνῳ. ἔωντι δὲ αἱ πλευραὶ τῶν ὑπερβλημάτων τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, καὶ ἃ ὑπεροχὰ ἴσα τᾷ ἐλαχίστᾳ, ἔωντι δὲ καὶ ἄλλα χωρία τῷ μὲν πλήϑει ἴσα τούτοις. τῷ δὲ μεγέϑει ἕκαστον ἴσον τῷ μεγίστῳ, ποτὶ μὲν πάντα τὰ ἕτερα χωρία ἐλάσ- σονα λόγον ἑξοῦντι τοῦ, ὃν ἔχει & ἴσα συναμφοτέραις ταῖς τὲ τοῦ μεγίστου ὑπερβλήματος πλευραῖς καὶ μιᾷ τῶν ἰσᾶν ἐουσᾶν ποτὶ τὰν ἴσαν συναμφοτέραις τῷ τὲ τρίτῳ μέρει τᾶς τοῦ μεγίστου ὑπερβλήματος πλευρᾶς καὶ τᾷ ἡμισέᾳ μιᾶς r&v ἰσᾶν ἐουσᾶν, ποτὶ δὲ τὰ λοιπὰ χωρία ἄνευ τοῦ μεγίστου μείζονα λόγον ἑξοῦντι τοῦ αὐτοῦ λόγου.
 
-ἔστωσαν γὰρ ἴσαι εὐϑείαι ὁποσαιοῦν τῷ πλήϑει, ἐφ᾽ ἂν τὰ 4- καὶ παραπεπτωκέτω παρ᾽ ἑκάσταν αὐτᾶν χωρίον ὑπερβάλλον εἴδει τετραγώνῳ. ἔστων δὲ τῶν ὑπερβλημάτων πλευραὶ «6 B, I, 4, E, Z, Η τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, καὶ ἃ ὑπεροχὰ ἔστω ἴσα τᾷ ἐλαχίστᾳ. καὶ μεγίστα μὲν ἔστω ἁ Β, ἐλαχίστα δὲ ἁ Η. ἔστω δὲ καὶ ἄλλα χωρία, ἐφ᾽ ὧν ἕκαστον τῶν O, I, K, A, τῷ μὲν πλήϑει ἴσα τούτοις, τῷ δὲ μεγέϑει ἕκαστον ἴσον ἔστω τῷ μεγίστῳ τῷ παρὰ τὰν AB παρα- κειμένῳ. ἔστω δὲ & μὲν OI γραμμὰ ἴσα τᾷ 4, & δὲ KA ἴσα τᾷ B, καὶ τᾶν μὲν OI γραμμᾶν ἑκάστα ἔστω διπλασία τᾶς I, τὰν δὲ Καὶ 4 ἕχάστα τριπλασία τᾶς K. δεικτέον, ὅτι τὰ χωρία πάντα, ἐν οἷς τὰ Θ, I, K, 4, ποτὶ μὲν πάντα τὰ ἕτερα χωρία τὰ AB, AI, A4, AE, AZ, AH ἐλάσσονα λόγον ἔχει τοῦ, ὃν ἔχει & ΘΙΚΑ εὐϑεῖα ποτὶ τὰν IK, ποτὶ δὲ τὰ λοιπὰ ἄνευ
+ἔστωσαν γὰρ ἴσαι εὐϑείαι ὁποσαιοῦν τῷ πλήϑει, ἐφ᾽ ἂν τὰ 4- καὶ παραπεπτωκέτω παρ᾽ ἑκάσταν αὐτᾶν χωρίον ὑπερβάλλον εἴδει τετραγώνῳ. ἔστων δὲ τῶν ὑπερβλημάτων πλευραὶ «6 B, I, 4, E, Z, Η τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, καὶ ἃ ὑπεροχὰ ἔστω ἴσα τᾷ ἐλαχίστᾳ. καὶ μεγίστα μὲν ἔστω ἁ Β, ἐλαχίστα δὲ ἁ Η. ἔστω δὲ καὶ ἄλλα χωρία, ἐφ᾽ ὧν ἕκαστον τῶν O, I,
+K, A, τῷ μὲν πλήϑει ἴσα τούτοις, τῷ δὲ μεγέϑει ἕκαστον ἴσον ἔστω τῷ μεγίστῳ τῷ παρὰ τὰν AB παρα- κειμένῳ. ἔστω δὲ & μὲν OI γραμμὰ ἴσα τᾷ 4, & δὲ
+KA ἴσα τᾷ B, καὶ τᾶν μὲν OI γραμμᾶν ἑκάστα ἔστω διπλασία τᾶς I, τὰν δὲ Καὶ 4 ἕχάστα τριπλασία τᾶς K. δεικτέον, ὅτι τὰ χωρία πάντα, ἐν οἷς τὰ Θ, I, K, 4, ποτὶ μὲν πάντα τὰ ἕτερα χωρία τὰ AB, AI, A4,
+AE, AZ, AH ἐλάσσονα λόγον ἔχει τοῦ, ὃν ἔχει & ΘΙΚΑ εὐϑεῖα ποτὶ τὰν IK, ποτὶ δὲ τὰ λοιπὰ ἄνευ
 
 7. τε] om. F. τᾷ et πλευρᾷ Nizze. 10. ἡμισα ἘΠ corr.
 
@@ -6817,15 +7403,18 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 201
 
 dens, et latera spatiorum excedentium aequali differentia inter se excedunt, et differentia minimae aequalis est, et praeterea alia spatia data sunt numero his aequalia, magnitudine autem omnes maximo aequalia, haec spatia ad omnia spatia priora minorem rationem habebunt, quam linea aequalis lateribus maximi spatii excedentis et simul uni ex lineis inter se aequalibus ad lineam aequalem tertiae parti lateris maximi spatii excedentis et simul dimidiae parti unius ex lineis inter se aequalibus, ad cetera autem spatia praeter maximum maiorem rationem, quam eaedem lineae.)
 
-nam datae sint lineae aequales quotlibet numero, in quibus sint litterae A4. et singulis adplicetur spatium figura quadrata excedens. latera autem spatiorum excedentium B, Γ, Z, E, Z, H aequali differentia inter se excedant, et differentia minimae aequalis sit. et maxima sit B, minima autem H. sed etiam alia spatia data sint, in quibus singulis omnes litterae €, I, Καὶ, 4, numero his aequalia, magnitudine autem omnia maximo spatio ἡ limeae 4B adplieato aequalia sint. sit autem
+nam datae sint lineae aequales quotlibet numero, in quibus sint litterae A4. et singulis adplicetur spatium figura quadrata excedens. latera autem spatiorum excedentium B, Γ, Z, E, Z, H aequali differentia inter se excedant, et differentia minimae aequalis sit. et maxima sit
+B, minima autem H. sed etiam alia spatia data sint, in quibus singulis omnes litterae €, I, Καὶ, 4, numero his aequalia, magnitudine autem omnia maximo spatio ἡ limeae 4B adplieato aequalia sint. sit autem
 
 Θ- ἴτε. 4, K-4-A—B,et0--I—2I, K4- A—3K.
-demonstrandum est, omnia spatia, im quibus sint litterae Θ, I, Καὶ, 4, ad omnia priora spatia 4B, ATI, A4, AE, AZ, AH minorem rationem habere, quam 0 --I-d- K-L-.4:1I-- EK, ad reliqua autem praeter
+demonstrandum est, omnia spatia, im quibus sint litterae Θ, I, Καὶ, 4, ad omnia priora spatia 4B, ATI,
+A4, AE, AZ, AH minorem rationem habere, quam 0 --I-d- K-L-.4:1I-- EK, ad reliqua autem praeter
 
 1) Demonstrationem breuius exposui Quaest. Arch. p. 57,
 arithmeticam dedit Nizze p. 157.  -
 
-scripsi; ἡ F, uulgo. ἑκάστα r&v» Torellius; auditur στοιχεῖον (littera). 23. τὰν] τα F'; corr. ed. Basil.* γραμμα F; corr. ed. Basil.*
+scripsi; ἡ F, uulgo. ἑκάστα r&v» Torellius; auditur στοιχεῖον
+(littera). 23. τὰν] τα F'; corr. ed. Basil.* γραμμα F; corr. ed. Basil.*
 
 298 ΠΕΡῚ KONOEIAE9N ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩ͂Ν.
 
@@ -6846,7 +7435,8 @@ e " -
 
 αὐτὰ οὖν τὰ χωρία. ἐν oig τὰ I, πάντων μὲν τῶν, ἐν οἷς τὰ 4, ἐλάσσονά ἔντῃ τῶν δὲ λοιπῶν ἄνευ τοῦ μεγίστου μείζονα. πάλιν ἐντὶ γραμμαί τινες αἵ B, I, 4, E, Z, H τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, «αἱ ἁ ς Ὁ - 5 ΄ QUA. 9p y. NNI. - vzegoyc ἴσα τᾷ ἑἐλαχίδστα. καὶ ἄλλαι γραμμαί, ἐφ΄ «v τὰ K, 4, τῷ μὲν πλήϑει ἴσαι ταύταις, τῷ δὲ μεγέϑει ἑκάστα ἴσαι τᾷ μεγίστα. τὰ ovv τετράγωνα τὰ ἀπὸ
 
-4, ἐπεὶ τῶν παῤαβιηνότων Nizze. in figura litteras Θ, I, K, A inuerso ordine habet F; litteras O, I permutant ed. Basil., Torellius; corr. Nizze. 9. διπλάσια Nizze, ut lin. 10.
+4, ἐπεὶ τῶν παῤαβιηνότων Nizze. in figura litteras Θ, I,
+K, A inuerso ordine habet F; litteras O, I permutant ed. Basil., Torellius; corr. Nizze. 9. διπλάσια Nizze, ut lin. 10.
 10. μειζον F; corr. Torellius. 15. ὑπεροχὰ ἴσα] ᾿ὁπερεχουσαι
 ico, F; corr. ed. Basil. 17. ἴσαι] ica?
 
@@ -6869,12 +7459,17 @@ ter se aequali differentia excedunt, et differentia minimo aequalis est. spatia 
 
 300 ΠΕΡῚ KSNOEIAE9N ΚΑῚ Zo AIPOEIAESN.
 
-πασᾶν τᾶν ἰσᾶν ἀλλάλαις τε καὶ τᾷ μεγίστᾳ πάντων μὲν τῶν τετραγώνων τῶν ἀπὸ [πασᾶν] τᾶν τῷ ἴσῳ ἀλλάλαν ὑπερεχουσᾶν ἐλάσσονά ἐντι ἢ τριπλάσια, τῶν δὲ λοιπῶν χωρὶς τοῦ ἀπὸ τᾶς μεγίστας τετραγώνου μείζονα ἢ τριπλάσια. δεδείκται γὰρ τοῦτο ἐν τοῖς περὶ τᾶν ἑλίκων ἐχδεδομένοις. τὰ οὖν χωρία, ἐν οἷς τὸ K, πάντων μὲν τῶν χωρίων. ἐν οἷς τὰ B, I, 4, E, Z, H, ἐλάσσονά ἐστιν, αὐτῶν δὲ τῶν, ἐν οἷς τὰ I, 4, E, Z, H, μείζονα: ὥστε καὶ πάντα τὰ χωρία, ἐν οἷς τὰ I, K, πάντων μὲν τῶν. ἐν οἷς τὰ AB, AT, A4, AE, AZ, AH, ἐλάσσονά ἐστι, τῶν δέ, ἐν οἷς τὰ AT, AA, AE, AZ, AH, μείζονα. δῆλον οὖν, ὅτι πάντα τὰ χωρία, ἐν οἷς τὰ O, I, K, 4, ποτὶ μὲν τὰ χωρία, ἐν οἷς τὰ AB, AI, A4, AE, AZ, AH, ἐλάσσονα λόγον ἔχοντι τοῦ. ὃν ἔχει ἃ Θ΄. ποτὶ τὰν IK, ποτὶ δὲ τὰ λοιπὰ χωρὶς τοῦ, ἐν ᾧ τὸ AB, μείξονα τοῦ αὐτοῦ λόγου. γ΄.
+πασᾶν τᾶν ἰσᾶν ἀλλάλαις τε καὶ τᾷ μεγίστᾳ πάντων μὲν τῶν τετραγώνων τῶν ἀπὸ [πασᾶν] τᾶν τῷ ἴσῳ ἀλλάλαν ὑπερεχουσᾶν ἐλάσσονά ἐντι ἢ τριπλάσια, τῶν δὲ λοιπῶν χωρὶς τοῦ ἀπὸ τᾶς μεγίστας τετραγώνου μείζονα ἢ τριπλάσια. δεδείκται γὰρ τοῦτο ἐν τοῖς περὶ τᾶν ἑλίκων ἐχδεδομένοις. τὰ οὖν χωρία, ἐν οἷς τὸ K, πάντων μὲν τῶν χωρίων. ἐν οἷς τὰ B, I, 4, E,
+Z, H, ἐλάσσονά ἐστιν, αὐτῶν δὲ τῶν, ἐν οἷς τὰ I, 4,
+E, Z, H, μείζονα: ὥστε καὶ πάντα τὰ χωρία, ἐν οἷς τὰ I, K, πάντων μὲν τῶν. ἐν οἷς τὰ AB, AT, A4,
+AE, AZ, AH, ἐλάσσονά ἐστι, τῶν δέ, ἐν οἷς τὰ AT,
+AA, AE, AZ, AH, μείζονα. δῆλον οὖν, ὅτι πάντα τὰ χωρία, ἐν οἷς τὰ O, I, K, 4, ποτὶ μὲν τὰ χωρία, ἐν οἷς τὰ AB, AI, A4, AE, AZ, AH, ἐλάσσονα λόγον ἔχοντι τοῦ. ὃν ἔχει ἃ Θ΄. ποτὶ τὰν IK, ποτὶ δὲ τὰ λοιπὰ χωρὶς τοῦ, ἐν ᾧ τὸ AB, μείξονα τοῦ αὐτοῦ λόγου. γ΄.
 
 Ei κα κώνου τομᾶς ὁποιασοῦν εὐϑείαι ἐπιψαύωντι ἀπὸ τοῦ αὐτοῦ σαμείου ἀγμέναι. ἔωντι δὲ καὶ ἄλλαι εὐϑείαι ἐν τᾷ τοῦ κώνου τομᾷ παρὰ τὰς ἐπιψαυούσας ἀγμέναι καὶ τεμνούσαι ἀλλάλας, τὰ περιεχόμενα ὑπὸ τῶν τμαμάτων τὸν αὐτὸν ἑξοῦντι λόγον ποτ᾽ ἄλλαλα, ὃν τὰ τετράγωνα τὰ ἀπὸ τᾶν ἐπιψαυουσᾶν" ὁμόλογον
 
 2. πασᾶν τῶν] Torelius; παντῶν F, uulgo. fort. scrib.
-τῶν. 8. αλλαλων F; corr. Torellus. ὑπερεχουσαι F; corr. ed. Basil. 6. £A/xcv] scripsi; sAux«» F, uulgo. 8. ἐστι»} ἐντι B. 10. v] (alt) addidi; om. F, uulgo. 11. ἐστι] ἐντι B. τά} addidi; om. F, uulgo. 16. v6] τά Torellius, fortasse recte. μειξων ἘΠ: corr. Torellius. y ] om. ed. Basil., Cr., Torellus. 28. ποτ᾽ ἀλλαλα] Torellius; ποτὶ τὰ αλλὰ F, uulgo.
+τῶν. 8. αλλαλων F; corr. Torellus. ὑπερεχουσαι F; corr. ed. Basil. 6. £A/xcv] scripsi; sAux«» F, uulgo. 8. ἐστι»} ἐντι B. 10. v] (alt) addidi; om. F, uulgo. 11. ἐστι] ἐντι B. τά} addidi; om. F, uulgo. 16. v6] τά Torellius, fortasse recte. μειξων ἘΠ: corr. Torellius. y ] om. ed. Basil., Cr.,
+Torellus. 28. ποτ᾽ ἀλλαλα] Torellius; ποτὶ τὰ αλλὰ F, uulgo.
 24. τῶν επιψαυουσῶν F, uulgo.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 301
@@ -6911,7 +7506,12 @@ Ei κα ἀπὸ τᾶς αὐτᾶς ὀρϑογωνίου κώνου τομᾶ
 ἔστω δὴ πρῶτον ἃ de suvopsg τὸ ἕτερον τμᾶμα
 
 1. ἐσσείται) ἐπειτὰ F; corr. ed. Basi. 2. và τετραγώνῳ]
-scripsi; τετραγώνον F, uulgo; τετραγώνῳ Torellius. τῷ] co F; corr. Torellius, 8. τὰς] addidi; om. F, uulgo. παραλ- λήλους F; corr. Nizze.  evrog F; corr. Torelius. 5. δ΄ Ür, Torellius. 6. ἀποτμηϑέεοντι, F; corr. Torellius. ὁπωσοῦν] D; οποσουν F, uulgo; ὁποσαοῦν Torellius. 8. αὐτά] αυταν FBC*. 9. τμαματεσι F. 11. τάς] (alterum) τὰν FBC*.
+scripsi; τετραγώνον F, uulgo; τετραγώνῳ Torellius. τῷ] co
+F; corr. Torellius, 8. τὰς] addidi; om. F, uulgo. παραλ-
+λήλους F; corr. Nizze.  evrog F; corr. Torelius. 5. δ΄ Ür,
+Torellius. 6. ἀποτμηϑέεοντι, F; corr. Torellius. ὁπωσοῦν]
+D; οποσουν F, uulgo; ὁποσαοῦν Torellius. 8. αὐτά] αυταν
+FBC*. 9. τμαματεσι F. 11. τάς] (alterum) τὰν FBC*.
 14. αὐτᾶς] «vr cum comp. ας, pu addita syllaba ἂς (cir-
 cumfiexu super c posito, ut solet) F 16. ἔστων] comp. uocabuli ἔστω addito accentu acuto Εἰ; ἔστωσαν uulgo*;e ἔστω ed.
 Basil, Torellius, Cr. 18. ἐγγραφόμενα) μὲ supra scriptum manu 1 F. 20. πρῶτον ἃ] scripsi; « om. F, uulgo.
@@ -6933,7 +7533,8 @@ Z
 | NA
 i ἣ
 
-menti 4.4Ὲ sit ZZ, segmenti autem O BI'linea BH, et sit 4Z — BH. demonstrandum est, et segmenta A4 E, 6 BI' aequalia esse et triangula iis ita inscripta, ut diximus.
+menti 4.4Ὲ sit ZZ, segmenti autem O BI'linea BH, et sit 4Z — BH. demonstrandum est, et segmenta
+A4 E, 6 BI' aequalia esse et triangula iis ita inscripta, ut diximus.
 
 primum igitur linea alterum segmentum abscindens
 
@@ -6962,7 +7563,12 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 305
 
 € I' perpendicularis ad diametrum sectionis coni rectanguli sit. sumatur autem linea, cui parallelae lineae a sectione ductae quadratae aequales sunt [spatiis ipsa hac linea et ea parte diametri comprehensis, quam linea a sectione ducta ad uerticem uersus abseindit]!),
 quae duplo maior est linea [a uertice sectionis| ad
-axem coni ducta?), et sit ea, in qua est littera M. et ab 4 lea AK ad ZZ perpendicularis ducatur. iam quoniam 412 diametrus est segmenti, linea A E in puncto Z in duas partes aequales secatur, et 212 diametro sectionis coni rectanguli?) parallela est. ita enim omnes lineas lineae AE parallelas in duas . partes aequales secat. itaque, sib 4Z?: 4 Κα — N: M. quare lineae a sectione ad lineam 2/Z ductae lineae AE parallelae quadratae aequales sunt spatiis lineae NN aequali adplieatis latitudinem habentibus eas lineas, quas ipsae a Z/Z ad punctum 47 uersus abseindunt. hoc enim in conicis demonstratum est.) itaque AZ? — N42.
+axem coni ducta?), et sit ea, in qua est littera
+M. et ab 4 lea AK ad ZZ perpendicularis ducatur. iam quoniam 412 diametrus est segmenti, linea
+A E in puncto Z in duas partes aequales secatur, et 212 diametro sectionis coni rectanguli?) parallela est. ita enim omnes lineas lineae AE parallelas in duas . partes aequales secat. itaque, sib 4Z?: 4 Κα — N: M. quare lineae a sectione ad lineam 2/Z ductae lineae
+AE parallelae quadratae aequales sunt spatiis lineae
+NN aequali adplieatis latitudinem habentibus eas lineas, quas ipsae a Z/Z ad punctum 47 uersus abseindunt. hoc enim in conicis demonstratum est.) itaque
+AZ? — N42.
 
 sed etiam 0H? — M»« BH, quoniam 9H ad diametrum perpendicularis est [et linea M parametrus; ium ἃ. ÁÀpollon. con. I, 11]. itaque
 
@@ -6999,18 +7605,21 @@ Archimedes, ed. Heiberg. I. 20
 
 Πᾶν χωρίον τὸ περιεχόμενον ὑπὸ ó£vyovíov xovov τομᾶς ποτὶ τὸν κύκλον τὸν ἔχοντα διάμετρον ἴσαν τᾷ μείζονι διαμέτρῳ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς τὸν αὐτὸν ἔχει λόγον, ὃν ἃ ἐλάσσων διάμετρος αὐτᾶς ποτὶ τὰν μείξω, τὰν τοῦ κύκλου διάμετρον.
 
-ἔστω γὰρ ὀξυγωνίου κώνου τομά, ἐφ᾽ ἃς τὰ 4, Β, I, 4, διάμετρος δὲ αὐτᾶς & μὲν μείζων ἔστω, ἐφ᾽ ἃς
+ἔστω γὰρ ὀξυγωνίου κώνου τομά, ἐφ᾽ ἃς τὰ 4, Β,
+I, 4, διάμετρος δὲ αὐτᾶς & μὲν μείζων ἔστω, ἐφ᾽ ἃς
 
 7. τμημα F; corr. Torellius; item lin. 8. 9. τμηματὰ F;
 corr, Torellius, ut etiam lin. 10. — 11. διαμέτρῳ) uyc F; corr. ed. Basil. 12. διαμέτρου] μετὰ ἘΠ; corr. Torellius. latet in his compendium aliquod uocabuli διάμετρος. 18. τᾷ τοῦ]
 
-scripsi; τὰς του F, uulgo. 18. ε΄ Torellius. 91. τᾶς] τὰ F; corr. Torellius. τομὰς] rou« ἘΠ; corr. Torellius. 28.
+scripsi; τὰς του F, uulgo. 18. ε΄ Torellius. 91. τᾶς] τὰ
+F; corr. Torellius. τομὰς] rou« ἘΠ; corr. Torellius. 28.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 301
 
 quare ΘΗ — ΑΚ [Eucl. V, 9]. sed etiam ZZ — BH. quare erit 6H »« BH — AK »« 4Z.
 
-itaque etiam ΘΗ Β — 4142Z?), et etiam dupla [quare I9B- 21.41.5) sed segmentum 4 2 Ε' tertia parte maius est triangulo 4421 E, et segmentum Θ Β Γ' iriangulo € BI' [vero«y. παραβ. propp. 17 et 24]. adparet igitur, et segmenta et triangula iis inscripta aequalia esse.
+itaque etiam ΘΗ Β — 4142Z?), et etiam dupla [quare
+I9B- 21.41.5) sed segmentum 4 2 Ε' tertia parte maius est triangulo 4421 E, et segmentum Θ Β Γ' iriangulo € BI' [vero«y. παραβ. propp. 17 et 24]. adparet igitur, et segmenta et triangula iis inscripta aequalia esse.
 
 sin neutra linearum segmenta abscindentium ad diametrum sectionis coni rectanguli perpendicularis est, abscisa a diametro sectionis coni rectanguli linea diametro alterius segmenti aequali, et a termino lineae abscisae linea ab diametrum perpendiculari ducta segmentum inde ortum utrique segmento aequale erit. adparet igitur, quod propositum est [Eucl. I xot. évv. 1].
 
@@ -7024,7 +7633,8 @@ sit enim sectio coni aeutianguli, in qua sint litterae 4, B, I, Z4, diametrus au
 2) Nam EZ — ZA, et altitudo eadem est. quare
 ZEA:--—22442. ,
 
-τὰν) scripsi; ποτὶ τὰν F, uulgo; τουτέστι ποτὶ τάν ed, Basil, Torellius; ,,quae est circuli diametros^ Cr. 20 *
+τὰν) scripsi; ποτὶ τὰν F, uulgo; τουτέστι ποτὶ τάν ed, Basil,
+Torellius; ,,quae est circuli diametros^ Cr. 20 *
 
 e
 
@@ -7036,7 +7646,9 @@ e
 
 p^
 
-εἰ γὰρ μή ἐστιν ἴσος ὁ Ψ κύκλος e , τῷ περιεχομένῳ ^ “- χωρίῳ vxo τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς, ἔστω πρῶτον, εἰ δυνα- TOv, μείξων. δυνα- ^ e. ; M TOv δὴ ἐστιν Eig TOV
+εἰ γὰρ μή ἐστιν ἴσος ὁ Ψ κύκλος e , τῷ περιεχομένῳ ^ “- χωρίῳ vxo τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς, ἔστω πρῶτον, εἰ δυνα-
+TOv, μείξων. δυνα- ^ e. ; M
+TOv δὴ ἐστιν Eig TOV
 
  JVxoxiovzoÀvyo-
 
@@ -7044,7 +7656,9 @@ vov ἐγγράψαι &o-
 
 “τιόγωνον μεῖξον
 
-τοῦ 4ΒΓΔ4 χω- Qíov. νοείσϑω δὴ ἐγγεγραμμένον. ἐγγεγράφϑω δὲ καὶ εἰς τὸν “ΕΓΖ
+τοῦ 4ΒΓΔ4 χω-
+Qíov. νοείσϑω δὴ ἐγγεγραμμένον.
+ἐγγεγράφϑω δὲ καὶ εἰς τὸν “ΕΓΖ
 κύκλον εὐθύγραμ- |
 μον ὁμοῖον τῷ ἐν τῷ Ψ κύκλῳ ἐγ-
 
@@ -7060,7 +7674,8 @@ qua sunt 4, I, minor autem ea, in qua B, 4. sit autem circulus, circum diametrum
 nam si circulus 9 spatio sectione coni acutianguli eomprehenso aequalis non est, sit prius, si fieri potest, maior. potest igitur fieri, ut circulo 9*9 inscribatur polygonum [aequilaterum], cuius anguli pares sunt numero, maius spatio 4BI/.) fingatur igitur inscriptum. οὖ etiam circulo A ET'Z inscribatur figura rectilinea, polygono circulo 4f inscripto similis, et ab angulis eius lineae ad ΑΓ diametrum perpen-
 
 1) Nam fieri potest, ut circulo Y^ inscribatur polygonum (p),
-ita ut spatia relieta minora sint eo spatio, quo 7^ spatium ABI'4 excedit; τι. de sph. et cyl I, 6 p. 24. ent igitur:
+ita ut spatia relieta minora sint eo spatio, quo 7^ spatium
+ABI'4 excedit; τι. de sph. et cyl I, 6 p. 24. ent igitur:
 
 JD —p« U-— ABId»:p—ABIA.
 
@@ -7076,15 +7691,20 @@ JD —p« U-— ABId»:p—ABIA.
 
 310 ΠΕΡῚ KONOEIAEON ΚΑΙ EóAIPOEIAE9N.
 
-ἀπὸ τᾶν γωνιᾶν αὐτοῦ καϑέτοι ἄχϑωσαν ἐπὶ τὰν AT διάμετρον, ἐπὶ δὲ τὰ σαμεῖα, καϑ᾽ ἃ τέμνοντι at καϑέτοι τὰν τοῦ ὀξυγωνίου κώνου τομᾶν, εὐϑείαι ἐπεξεύχϑω- σαν. ἐσσείται δή τι ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ ἐγγεγραμμένον εὐθύγραμμον, καὶ ἕξει αὐτὸ ποτὶ τὸ 2 , i! 2 - , , ον το ΕΒ — ΕΓΖ κύκλῳ ἐγγεγραμμένον , M A ^ τὸν αὐτὸν λόγον, ov & B ποτὶ τὰν EZ. ἐπεὶ γὰρ αἱ ΕΘ, KA καϑέτοι εἰς τὸν αὐτὸν λόγον τετμήνται κατὰ τὰ M, B, δῆλον, ὅτι τὸ AE τραπέξιον ποτὶ τὸ ΘΜ τὸν αὐτὸν ἔχει λόγον, ὃν & ΘΕ ποτὶ τὰν BO. διὰ ταὐτὰ δὲ καὶ τῶν ἄλλων τραπεξίων ἕκαστον τῶν ἐν τῷ κύκλῳ ποϑ᾽ ἕκαστον τῶν τραπεξζίων τῶν ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ τοῦτον ἔχει τὸν λόγον, ὃν ἃ ΕΘ ποτὶ τὰν ΒΘ. ἔχοντι δὲ καὶ τὰ τρίγωνα τὰ M »" M] 3 - K HI ^ - » ποτὶ τοῖς 4, Γ τὰ ἐν τῷ κυκλῷ ποτὶ τὰ ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ τοῦτον τὸν λόγον. ἕξει ovv καὶ ὅλον τὸ εὐθύγραμμον τὸ ἐν τῷ Δ ΕΓΖ κύκλῳ ἐγγεγραμμένον ποτὶ ὅλον τὸ ἐγγεγραμμένον εὐϑύγραμ- μον ἐν τᾷ τοῦ ὀξυγωνίου. κώνου τομᾷ τὸν αὐτὸν ÀO-γον, ὃν ἃ ΕΖ ποτὶ τὰν BA. ἔχει δὲ τὸ αὐτὸ εὐϑύ- γραμμον καὶ ποτὶ τὸ ἐν τῷ Ψ κύκλῳ ἐγγεγραμμένον τοῦτον τὸν λόγον, διότι καὶ ot κύκλοι τοῦτον εἶχον Ν , y, ἢ 3 X . N 3 , 2 vov Aoyov. ἴσον ἄρα éoriv τὸ εὐϑυγραμμοὸν τὸ ἐν τῷ Ψ κύκλῳ ἐγγεγραμμένον τῷ εὐθυγράμμῳ τῷ ἐν m ^ » , , ; - 5 , d bx τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ ἐγγεγραμμένῳ ὅπερ “ τ hod - ἀδύνατον. μεῖξον γὰρ ἠν ὅλου τοῦ περιεχομένου yo-ρίου ὑπὸ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς.
+ἀπὸ τᾶν γωνιᾶν αὐτοῦ καϑέτοι ἄχϑωσαν ἐπὶ τὰν AT διάμετρον, ἐπὶ δὲ τὰ σαμεῖα, καϑ᾽ ἃ τέμνοντι at καϑέτοι τὰν τοῦ ὀξυγωνίου κώνου τομᾶν, εὐϑείαι ἐπεξεύχϑω- σαν. ἐσσείται δή τι ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ ἐγγεγραμμένον εὐθύγραμμον, καὶ ἕξει αὐτὸ ποτὶ τὸ 2 , i! 2 - , , ον το ΕΒ — ΕΓΖ κύκλῳ ἐγγεγραμμένον , M A ^ τὸν αὐτὸν λόγον, ov & B ποτὶ τὰν EZ. ἐπεὶ γὰρ αἱ ΕΘ, KA καϑέτοι εἰς τὸν αὐτὸν λόγον τετμήνται κατὰ τὰ M, B, δῆλον, ὅτι τὸ AE τραπέξιον ποτὶ τὸ ΘΜ τὸν αὐτὸν ἔχει λόγον, ὃν & ΘΕ ποτὶ τὰν BO. διὰ ταὐτὰ δὲ καὶ τῶν ἄλλων τραπεξίων ἕκαστον τῶν ἐν τῷ κύκλῳ ποϑ᾽ ἕκαστον τῶν τραπεξζίων τῶν ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ τοῦτον ἔχει τὸν λόγον, ὃν ἃ ΕΘ ποτὶ τὰν ΒΘ. ἔχοντι δὲ καὶ τὰ τρίγωνα τὰ
+M »" M] 3 - K HI ^ - » ποτὶ τοῖς 4, Γ τὰ ἐν τῷ κυκλῷ ποτὶ τὰ ἐν τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ τοῦτον τὸν λόγον. ἕξει ovv καὶ ὅλον τὸ εὐθύγραμμον τὸ ἐν τῷ Δ ΕΓΖ κύκλῳ ἐγγεγραμμένον ποτὶ ὅλον τὸ ἐγγεγραμμένον εὐϑύγραμ- μον ἐν τᾷ τοῦ ὀξυγωνίου. κώνου τομᾷ τὸν αὐτὸν ÀO-γον, ὃν ἃ ΕΖ ποτὶ τὰν BA. ἔχει δὲ τὸ αὐτὸ εὐϑύ- γραμμον καὶ ποτὶ τὸ ἐν τῷ Ψ κύκλῳ ἐγγεγραμμένον τοῦτον τὸν λόγον, διότι καὶ ot κύκλοι τοῦτον εἶχον Ν , y, ἢ 3 X . N 3 , 2 vov Aoyov. ἴσον ἄρα éoriv τὸ εὐϑυγραμμοὸν τὸ ἐν τῷ Ψ κύκλῳ ἐγγεγραμμένον τῷ εὐθυγράμμῳ τῷ ἐν m ^ » , , ; - 5 , d bx τᾷ τοῦ ὀξυγωνίου κώνου τομᾷ ἐγγεγραμμένῳ ὅπερ
+“ τ hod - ἀδύνατον. μεῖξον γὰρ ἠν ὅλου τοῦ περιεχομένου yo-ρίου ὑπὸ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς.
 2. τέμνοντι] scripsi; τεμνονται F, uulgo. 4. δή] scripsi;
 δὲ F, uulgo. τιῇ v: εὐθύγραμμον ed. Basil, Torellius. ego εὐθύγραμμον lin. 5. post ἐγγεγραμμένον addere malui (om. F,
 
-uulgo) ὅ. αὐτό] scripsi; ro «vro F, uulgo. litteras H, X, O, P, Z (E?) N in figura cum F addidi; IIipse addidi. 9. τὸ 9 M]
+uulgo) ὅ. αὐτό] scripsi; ro «vro F, uulgo. litteras H, X, O,
+P, Z (E?) N in figura cum F addidi; IIipse addidi. 9. τὸ 9 M]
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 511
 
-dieulares ducantur, et ad puncta, in quibus lineae perpendieulares sectionem coni aeutianguli secant, lineae ducantur. erit igitur figura quaedam rectilinea sectioni coni acutianguli inscripta, et habebit ad figuram rectilineam cireudlo AZEI'Z inscriptam eandem rationem, quam B7/: EZ. nam quoniam EO, Καὶ 4, lineae perpendiculares eadem proportione in punotis M, B sectae sunt, adparet, trapezium. 4 E ad 9 M eam habere rationem, quam O0 E: ΒΘ.) eadem de causa etiam cetera trapezia singula, quae in circulo sunt, ad singula trapezia, quae in sectione coni acutianguli sunt, eam habent rationem, quam ΕΘ: BO. sed etiam triangula ad puncta 44, I' in circulo posita ad triangula in sectione coni aeutianguli posita eandem rationem habent.) itaque etiam tota figura rectilinea circulo AEI'Z inscripta ad totam figuram sectioni coni acutianguli inscriptam eam rationem habet, quam EZ: B 41.?) sed eadem figura etiam ad figuram circulo 97 inscriptam hanc rationem habet, quoniam etiam circuli hanc rationem habebant [Eucl. V, 16]*) itaque figura circulo *7U7 inscripta figurae sectioni coni acutianguli inscriptae aequalis est [Eucl. V, 9]. quod fieri non potest. maior enim erat toto spatio sectione coni acutianguli comprehenso.
+dieulares ducantur, et ad puncta, in quibus lineae perpendieulares sectionem coni aeutianguli secant, lineae ducantur. erit igitur figura quaedam rectilinea sectioni coni acutianguli inscripta, et habebit ad figuram rectilineam cireudlo AZEI'Z inscriptam eandem rationem, quam B7/: EZ. nam quoniam EO, Καὶ 4, lineae perpendiculares eadem proportione in punotis
+M, B sectae sunt, adparet, trapezium. 4 E ad 9 M eam habere rationem, quam O0 E: ΒΘ.) eadem de causa etiam cetera trapezia singula, quae in circulo sunt, ad singula trapezia, quae in sectione coni acutianguli sunt, eam habent rationem, quam ΕΘ: BO. sed etiam triangula ad puncta 44, I' in circulo posita ad triangula in sectione coni aeutianguli posita eandem rationem habent.) itaque etiam tota figura rectilinea circulo
+AEI'Z inscripta ad totam figuram sectioni coni acutianguli inscriptam eam rationem habet, quam EZ: B 41.?) sed eadem figura etiam ad figuram circulo 97 inscriptam hanc rationem habet, quoniam etiam circuli hanc rationem habebant [Eucl. V, 16]*) itaque figura circulo *7U7 inscripta figurae sectioni coni acutianguli inscriptae aequalis est [Eucl. V, 9]. quod fieri non potest. maior enim erat toto spatio sectione coni acutianguli comprehenso.
 
 1) U. Zeitschr. f. Math., hist. Abth. XXIV p. 180 nr. 11.
 2) Habent enim rationem, quam IIH:1I5, quae aequalis
@@ -7132,7 +7752,8 @@ A M * , e , ? αὖ γραφέντος δὴ καὶ εἰς τὸν Ψ' κύκ�
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 918
 
-sed, si fieri potest, minor sit [circulus Ὁ]. rursus igitur fieri potest, ut sectioni coni acutianguli imseribatur polygonum [aequilaterum], cuius latera paria sunt numero!) maius circulo 97.) inscribatur igitur, et lineae ab angulis eius ad A4I' perpendiculares ductae producantur ad ambitum cireuli. rursus igitur circulo AELIZ figura rectilinea inscripta erit, quae ad figuram sectioni coni acutianguli inscriplam eam rationem habebit, quam EZ: Bz [p. 310, 5 sq.]. si igitur etiam circulo 9 inscribitur figura ei similis, figura circulo ΜΡ inscripta demonstrabitur aequalis esse figurae sectioni coni acutianguli inscriptae [p. 310, 16 sq.]. quod fieri non potest. itaque circulus 4/ ne minor quidem est spatio sectione coni acutianguli comprehenso. adparet igitur, hoc spatium ad circulum A EI'Z eam rationem habere, quam B4: EZ.)
+sed, si fieri potest, minor sit [circulus Ὁ]. rursus igitur fieri potest, ut sectioni coni acutianguli imseribatur polygonum [aequilaterum], cuius latera paria sunt numero!) maius circulo 97.) inscribatur igitur, et lineae ab angulis eius ad A4I' perpendiculares ductae producantur ad ambitum cireuli. rursus igitur circulo
+AELIZ figura rectilinea inscripta erit, quae ad figuram sectioni coni acutianguli inscriplam eam rationem habebit, quam EZ: Bz [p. 310, 5 sq.]. si igitur etiam circulo 9 inscribitur figura ei similis, figura circulo ΜΡ inscripta demonstrabitur aequalis esse figurae sectioni coni acutianguli inscriptae [p. 310, 16 sq.]. quod fieri non potest. itaque circulus 4/ ne minor quidem est spatio sectione coni acutianguli comprehenso. adparet igitur, hoc spatium ad circulum A EI'Z eam rationem habere, quam B4: EZ.)
 
 y.
 
@@ -7162,7 +7783,8 @@ aequalem esse circulo 9/; tum ἃ. p. 308, 4 et Eucl. V, 7.
 
 κύκλον τὸν αὐτὸν » , e M ἔχει λόγον. Ov τὸ ΓΝ" E a περιεχόμενον ὑπὸ τᾶν AT, B4 ποτὶ τὸ ἀπὸ τᾶς EZ τετρά- yovov. περιγεγράφϑω δὴ κύκλος περὶ διάμε- τρον τὰν AT. τὸ δὴ Χ χωρίον ποτὶ τὸν , e. , κύκλον, οὐ διάμετρος ἃ AT, τὸν αὐτὸν ἔχει λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν AI, B4 ποτὶ τὸ ἀπὸ τᾶς 4Γ τετρά- γωνον. δεδείκται γὰρ ἔχον, ὃν & B ποτὶ
 
-» T τὰν AI. ἔχει δὲ καὶ ὁ κύκλος, ov διάμετρος ἃ ΑΓ, M j. , e , c N 2:9 , ποτὶ TOV κύκλον, οὐ διάμετρος ἃ EZ, vov αὑτὸν λόγον, e M DRAN - , ν P A IAS AN »" ὃν τὸ «zo τᾶς Al' τετράγωνον ποτὶ τὸ ἀπὸ τᾶς EZ. δῆλον ovv, ὅτι τὸ X χωρίον ποτὶ τὸν Uf κύχλον τὸν
+» T τὰν AI. ἔχει δὲ καὶ ὁ κύκλος, ov διάμετρος ἃ ΑΓ,
+M j. , e , c N 2:9 , ποτὶ TOV κύκλον, οὐ διάμετρος ἃ EZ, vov αὑτὸν λόγον, e M DRAN - , ν P A IAS AN »" ὃν τὸ «zo τᾶς Al' τετράγωνον ποτὶ τὸ ἀπὸ τᾶς EZ. δῆλον ovv, ὅτι τὸ X χωρίον ποτὶ τὸν Uf κύχλον τὸν
 
 25 αὐτὸν ἔχει λόγον, ὃν τὸ ὑπὸ τᾶν AIL, Bi περιεχό- |
 
@@ -7184,7 +7806,8 @@ sit ΑΓ. et sit circulus, in quo sit littera *?P, et diametrus eius EZ. demonst
 
 X: W — ALI» BA:EZ*.
 
-circumseribatur igitur [circum spatium X] circulus, circum diametrum AI' descriptus. habebit igitur spaiium X ad circulum, cuius diametrus est 4I, eandem rationem, quam habet A4I'»« ΒΩ: AI. nam demonstratum est, spatium X ad. circulum, cuius diametrus sit 4I, eam habere rationem, quam B Z : AI' [prop. 4]. sed etiam circulus, cuius diametrus est AI", ad circulum, cuius diametrus est EZ, eam rationem habet, quam .41?: EZ? [Eucl. XII, 2]. adparet igitur, esse AX: W — AI'»« BA: EZ? [Eucl. V, 22].
+circumseribatur igitur [circum spatium X] circulus, circum diametrum AI' descriptus. habebit igitur spaiium X ad circulum, cuius diametrus est 4I, eandem rationem, quam habet A4I'»« ΒΩ: AI. nam demonstratum est, spatium X ad. circulum, cuius diametrus sit 4I, eam habere rationem, quam B Z : AI' [prop. 4]. sed etiam circulus, cuius diametrus est AI", ad circulum, cuius diametrus est EZ, eam rationem habet, quam .41?: EZ? [Eucl. XII, 2]. adparet igitur, esse
+AX: W — AI'»« BA: EZ? [Eucl. V, 22].
 
 VI.
 
@@ -7192,7 +7815,8 @@ Spatia sectione coni acutianguli comprehensa eam inter se rationem habent, quam 
 
 omen MM im oom IC IET CU EE E E PEE m m DDR m E P Bm E I m
 
-lius. 28. roux» Torellius. 29. ποτ᾽ ἄλλαλα] mor. τα oA F; corr. ed. Basil.
+lius. 28. roux» Torellius. 29. ποτ᾽ ἄλλαλα] mor. τα oA
+F; corr. ed. Basil.
 
 10
 
@@ -7208,7 +7832,8 @@ lius. 28. roux» Torellius. 29. ποτ᾽ ἄλλαλα] mor. τα oA F; corr. e
 
 λελάφϑω δὴ κύκλος τις, ἐν ᾧ τὸ Ψ, ἀπὸ δὲ τᾶς |
 διαμέτρου αὐτοῦ τετράγωνον ἔστω τὸ Καὶ. ἔχει δὴ |
-τὸ μὲν .4 χωρίον ποτὶ τὸν "V κύκλον τὸν αὐτὸν Àóyov, ὃν τὸ ΓΖ ποτὶ τὸ KA, ὁ δὲ Ψ' xvxAog ποτὶ τὸ B χωρίον τὸν αὐτὸν λόγον. ὃν τὸ K.4 ποτὶ τὸ EZ. δῆλον οὖν, ὅτι τὸ 4 χωρίον ποτὶ τὸ B τὸν αὐτὸν ἔχει λόγον, ὃν τὸ ΓΖ ποτὶ τὸ EZ.
+τὸ μὲν .4 χωρίον ποτὶ τὸν "V κύκλον τὸν αὐτὸν Àóyov, ὃν τὸ ΓΖ ποτὶ τὸ KA, ὁ δὲ Ψ' xvxAog ποτὶ τὸ
+B χωρίον τὸν αὐτὸν λόγον. ὃν τὸ K.4 ποτὶ τὸ EZ. δῆλον οὖν, ὅτι τὸ 4 χωρίον ποτὶ τὸ B τὸν αὐτὸν ἔχει λόγον, ὃν τὸ ΓΖ ποτὶ τὸ EZ.
 
 ΠΟΡΙΣΜΑ.
 'E. , δὲ p e Ἁ , ’, x τούτου δὲ φανερόν, ὅτι τὰ περιεχόμενα χωρία υπὸ ὁμοίαν ὀξυγωνίων κώνων τομᾶν τὸν αὐτὸν λ6- » 2M bi M , 2 3 yov ἔχοντε ποτ΄ ἄλλαλα. Ov ἔχοντι δυνάμει ποτ ἀλ- λάλας αἱ ὁμολόγοι διαμέτροι τᾶν τομᾶν.
@@ -7221,9 +7846,13 @@ s4c»tt bis F; corr. BV.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 911
 
-sectionum conorum acutiangulorum comprehensa inter se habent. sint spatia sectione coni aeutianguli comprehensa, in quibus sint litterae A, B. rectangulum autem I'4 diametris con-
+sectionum conorum acutiangulorum comprehensa inter se habent. sint spatia sectione coni aeutianguli comprehensa, in quibus sint litterae
+A, B. rectangulum autem I'4 diametris con-
 | tineatur sectionis coni
-acutianguli, quae 4 spatium comprehendit, rectangulum autem EZ “7 contineatur diametris alterius sectionis. demonstrandum est, esse 4: B — I4: EZ. sumatur igitur circulus aliquis, in quo sit littera 9), et in diametro eius construatur 44 quadratum KA. erit igitur 4: Ψ — ΓΖ : Καὶ 4 [prop. 5], et etiam D:B-—KA:EZ [prop. 5; Eucl. V, 16]. adparet igitur, esse 4: B — I4: EZ [Eucl. V, 22].
+acutianguli, quae 4 spatium comprehendit, rectangulum autem EZ
+“7 contineatur diametris alterius sectionis. demonstrandum est, esse 4: B — I4: EZ. sumatur igitur circulus aliquis, in quo sit littera 9), et in diametro eius construatur 44 quadratum KA. erit igitur 4: Ψ — ΓΖ : Καὶ 4 [prop. 5], et etiam
+D:B-—KA:EZ [prop. 5; Eucl. V, 16].
+adparet igitur, esse 4: B — I4: EZ [Eucl. V, 22].
 
 COROLLARIUM.
 
@@ -7274,7 +7903,8 @@ VII.
 
 Data sectione coni acutianguli et linea ἃ centro seetionis coni acutianguli erecta perpendiculari ad planum, in quo esi sectio coni acutianguli, fieri potest, ut inueniatur conus uerticem habens terminum lineae erectae, in cuius superficie sit data sectio coni acutianguli.
 
-data sit sectio coni aeutianguli et linea a centro eius perpendicularis erecta ad planum, in quo est sectio coni acutianguli. et per lh neam erectam diametrumque minorem ducatur planum, et in eo sit diametrus minor A4 B, et centrum
+data sit sectio coni aeutianguli et linea a centro eius perpendicularis erecta ad planum, in quo est sectio coni acutianguli. et per lh neam erectam diametrumque minorem ducatur planum, et in eo sit diametrus minor
+A4 B, et centrum
 
 sectionis coni
 
@@ -7294,7 +7924,8 @@ Z
 
 920. ΠΕΡῚ KONOEIAEO9N ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩΝ,
 
-τρου ποτὶ τὸ ἀπὸ 4Γ τετράγωνον. δυνατὸν δέ ἐστιν, ἐπεὶ μείξων ἐστὴν ὁ λόγος τοῦ. ὃν ἔχει τὸ ὑπὸ τᾶν AA, AB περιεχόμενον ποτὶ τὸ ἀπὸ τᾶς 4 Γ' τετρά- γῶωνον. ἀπὸ δὲ τᾶς AZ ἐπίπεδον ἀνεστακέτω ὀρϑὸν ποτὶ τὸ ἐπίπεδον, ἐν à ἐντι αἱ ΑΓ, AZ. ἐν δὲ τῷ
+τρου ποτὶ τὸ ἀπὸ 4Γ τετράγωνον. δυνατὸν δέ ἐστιν, ἐπεὶ μείξων ἐστὴν ὁ λόγος τοῦ. ὃν ἔχει τὸ ὑπὸ τᾶν
+AA, AB περιεχόμενον ποτὶ τὸ ἀπὸ τᾶς 4 Γ' τετρά- γῶωνον. ἀπὸ δὲ τᾶς AZ ἐπίπεδον ἀνεστακέτω ὀρϑὸν ποτὶ τὸ ἐπίπεδον, ἐν à ἐντι αἱ ΑΓ, AZ. ἐν δὲ τῷ
 
 ἐπιπέδῳ τούτῳ κύκλος γεγράφϑω περὶ διάμετρον τὰν
 
@@ -7321,7 +7952,8 @@ M autem punctum fingatur sublime in ambitu eius. ducatur autem praeterea lineae 
 1) Quo modo Archimedes hanc condicionem inuenerit, ne-
 scimus; ueram eam esse, ostendit Nizze p. 162— 63.
 2) Est enim ΒΓ: EII— 4D: A44 (Zeitschr. f£. Math., hist.
-ÁAbth. XXIV p. 178 nr. 4) o: EI?: EII? - 41? : 44?; &ed EII*—EIIxEP, et A4? — AA AB.
+ÁAbth. XXIV p. 178 nr. 4) o: EI?: EII? - 41? : 44?; &ed
+EII*—EIIxEP, et A4? — AA AB.
 
 δὴ ἘΦ uulgo. 19. ἄχϑω)] ἀνεστακέτωῦ 26. ὑπὸ τᾶν] scripsi; ε»ὔ . . : om. F, uulgo*; ὑπό ed. Basil, Torellius.
 Archimedes, ed. Heiberg. I. 21
@@ -7338,9 +7970,16 @@ Archimedes, ed. Heiberg. I. 21
 
 44, 48, τὸν αὐτὸν ἔχει λόγον vo ὑπὸ τᾶν AE, EZ ποτὶ τὸ ὑπὸ τᾶν ΠΕ, EP, ὃν τὸ τετράγωνον τὸ ἀπὸ τᾶς ἡμισείας τᾶς μείζονος διαμέτρου ποτὶ τὸ ὑπὸ τᾶν 44, AB. ἔστιν δέ. ὡς μὲν τὸ ὑπὸ τᾶν AE, ΕΖ ποτὶ τὸ ὑπὸ τᾶν ΕΠ. EP, οὕτω τὸ ὑπὸ τᾶν 44. AZ ποτὶ τὸ ὑπὸ t&v 13. 40. ὡς δὲ τὸ ἀπὸ τᾶς ἡμι- δείας τὰς μείζονος διαμέτρου ποτὶ τὸ ὑπὸ τᾶν A4,
 248. οὕτως τὸ ἀπὸ τὰς ΘΚ τετράγωνον ποτὶ τὸ ὑπὸ
-τᾶν 4Κ, ΚΒ. τὸν αὐτὸν ἄρα ἔχει λόγον τὸ ὑπὸ τᾶν AA, AZ ποτὶ τὸ ὑπὸ τᾶν Ξ.44, 40. ὃν τὸ ἀπὸ τᾶς OK τετράγωνον ποτὶ τὸ ὑπὸ τᾶν AK, KB. ἔχει δὲ καὶ τὸ ὑπὸ τᾶν & A, AO ποτὶ τὸ ἀπὸ τᾶς Γ.Ζ τετρά- yovov τὸν αὐτὸν λόγον, ὃν τὸ ὑπὸ AK, KB ποτὶ τὸ ἀπὸ τᾶς KI' τετράγωνον. ἔχει ἄρα καὶ τὸ ὑπὸ τᾶν 4 A, AZ περιεχόμενον ποτὶ τὸ ἀπὸ τᾶς l'4 τετράγωνον ' , A , κι 1 9 A] - A b] , 4, - τον αὑτὸν λόγον, OV TO ἄπο τᾶς ΘΚ ποτὶ τὸ ἅπο τὰς KI. τῷ δὲ ὑπὸ τᾶν 4.4, AZ περιεχομένῳ ἴσον ἐστὶ τὸ ἀπὸ τᾶς AM τετράγωνον: ἐν ἡμικυχλίῳ γὰρ τῷ 5 ράγ ἡμικυκλίῳ γὰρ vc
+τᾶν 4Κ, ΚΒ. τὸν αὐτὸν ἄρα ἔχει λόγον τὸ ὑπὸ τᾶν
+AA, AZ ποτὶ τὸ ὑπὸ τᾶν Ξ.44, 40. ὃν τὸ ἀπὸ τᾶς
+OK τετράγωνον ποτὶ τὸ ὑπὸ τᾶν AK, KB. ἔχει δὲ καὶ τὸ ὑπὸ τᾶν & A, AO ποτὶ τὸ ἀπὸ τᾶς Γ.Ζ τετρά- yovov τὸν αὐτὸν λόγον, ὃν τὸ ὑπὸ AK, KB ποτὶ τὸ ἀπὸ τᾶς KI' τετράγωνον. ἔχει ἄρα καὶ τὸ ὑπὸ τᾶν 4 A,
+AZ περιεχόμενον ποτὶ τὸ ἀπὸ τᾶς l'4 τετράγωνον
+' , A , κι 1 9 A] - A b] , 4, - τον αὑτὸν λόγον, OV TO ἄπο τᾶς ΘΚ ποτὶ τὸ ἅπο τὰς
+KI. τῷ δὲ ὑπὸ τᾶν 4.4, AZ περιεχομένῳ ἴσον ἐστὶ τὸ ἀπὸ τᾶς AM τετράγωνον: ἐν ἡμικυχλίῳ γὰρ τῷ 5 ράγ ἡμικυκλίῳ γὰρ vc
 
-M , P4 e Ἁ 3: .À P4 περὶ τὰν AZ κάϑετος ἄχϑη ἃ 4M. τὸν αὐτὸν ἄρα E , Ἁ 9 b] -» , Ἁ à! , A] ἔχει Aoyov τὸ ἅπο τὰς ΛΜ τετράγωνον ποτὶ τὸ ἀπὸ τῶς 4Γ, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ἀπὸ τᾶς KI. ὥστε ἐπ᾽ εὐθείας ἐστὶν τὰ I', Θ. M σαμεῖα. ἃ δὲ ΓΜ ἐν τᾷ ἐπιφανείᾳ ἐστὶ τοῦ κώνου. δῆλον οὖν, ὅτι M ' - 3 m: 3 , 2 , lod , καὶ τὸ O σαμεῖον ἐν τᾷ ἐπιφανείᾳ ἐσσείται τοῦ κώ-
+M , P4 e Ἁ 3: .À P4 περὶ τὰν AZ κάϑετος ἄχϑη ἃ 4M. τὸν αὐτὸν ἄρα
+E , Ἁ 9 b] -» , Ἁ à! , A] ἔχει Aoyov τὸ ἅπο τὰς ΛΜ τετράγωνον ποτὶ τὸ ἀπὸ τῶς 4Γ, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ἀπὸ τᾶς KI. ὥστε ἐπ᾽ εὐθείας ἐστὶν τὰ I', Θ. M σαμεῖα. ἃ δὲ ΓΜ ἐν τᾷ ἐπιφανείᾳ ἐστὶ τοῦ κώνου. δῆλον οὖν, ὅτι
+M ' - 3 m: 3 , 2 , lod , καὶ τὸ O σαμεῖον ἐν τᾷ ἐπιφανείᾳ ἐσσείται τοῦ κώ-
 
 l 3 - vov. ὑπέκειτο δὲ μὴ εἶμεν. οὐκ ἄρα ἐστὶ σαμεῖον οὐδὲν ἐπὶ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς, ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφανείᾳ τοῦ προειρημένου κώνου. ὅλα l. 4dBlsuB E;:corr. B, ὧν 3. τᾶς μείζονος] Torellius; της μειξονος F, uulgo. 4. EZ] EI'F; corr. Torellius. 6.
 H]AXRF. 8. 4B] AB E; corr. B, Cr. 10, EA] ZA T.
@@ -7350,8 +7989,16 @@ corr. Torellius. 25. ἐπέκειτο Torellius.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 328
 
-habet 4 E »« EZ: II E »« EP eandem rationem, quam quadratum dimidiae diametri maioris ad 424 »« 4B [Euel. V, 22]. est autem AE5€EZ:EII»X EP— 447€ AZ: AR »« 40.) sed ut quadratum dimidiae diametri maioris ad AA» AB, ita est ΘΚ: ΑΚ »« K B [Apollon. I, 21]. itaque erit AA» AZ:RA4»« 40 —0K?: AK »« KB. sed etiam Bwuoc 40.4! —AK»KB:iKIE*^) quare uoc udZ:lu?-—0K?:KI* [Eucl.V;.22]. sed 444 »« AZ — AM*; linea enim AM in semicirculo eireum AZ descripto perpendicularis est [tum ἃ.
-Zeitschr. f. Math., hist. Abth. XXIV p. 181 nr. 16]. erib igitur AM?: AI? — ΘΚ": KT" [hoc est 4M: AI'— 0K: KT]. itaque in eadem linea posita sunt puncta I, 9, M.?) sed linea I'M in superficie coni est [Apollon. I, 1]. adparet ergo, etiam punctum Θ᾽ in superficie coni esse. supposuimus autem, non esse. itaque nullum punctum est in sectione coni aculianguli, quod in superficie
+habet 4 E »« EZ: II E »« EP eandem rationem, quam quadratum dimidiae diametri maioris ad 424 »« 4B
+[Euel. V, 22]. est autem
+AE5€EZ:EII»X EP— 447€ AZ: AR »« 40.)
+sed ut quadratum dimidiae diametri maioris ad
+AA» AB, ita est ΘΚ: ΑΚ »« K B [Apollon. I, 21]. itaque erit
+AA» AZ:RA4»« 40 —0K?: AK »« KB.
+sed etiam
+Bwuoc 40.4! —AK»KB:iKIE*^) quare uoc udZ:lu?-—0K?:KI* [Eucl.V;.22]. sed 444 »« AZ — AM*; linea enim AM in semicirculo eireum AZ descripto perpendicularis est [tum ἃ.
+Zeitschr. f. Math., hist. Abth. XXIV p. 181 nr. 16]. erib igitur
+AM?: AI? — ΘΚ": KT" [hoc est 4M: AI'— 0K: KT]. itaque in eadem linea posita sunt puncta I, 9, M.?) sed linea I'M in superficie coni est [Apollon. I, 1]. adparet ergo, etiam punctum Θ᾽ in superficie coni esse. supposuimus autem, non esse. itaque nullum punctum est in sectione coni aculianguli, quod in superficie
 
 1) Nam cum IIE t ΞΞ 4, erit (p. 321 not. 2)
 AE: EII— A4A:A5, et cum 40 4 EP, erit etiam (ibid) EZ: EP— 42: 10. tum multiplieando inuenitur proportio, quam quaerimus.
@@ -7419,7 +8066,10 @@ XXV p. 43 8q.; Philologisk Samfunds Mindeskrift (Hauniae 1879)
 
 326 . HEPI K9NOEIAE9N ΚΑΙ Z$AIPOEIAESN.
 
-EB, εἰ μὲν ἴσον ἐστὶ τὸ τετράγωνον τὸ ἀπὸ vàg NN τῷ περιεχομένῳ ὑπὸ τᾶν ZA, 4H, κύκλος, εἰ δὲ μή ἐστιν ἴσον. ὀξυ- γωνίου κώνου τομὰ τοιαύτα, ὥστε τὸ τετράγω- νον τὸ ἀπὸ τᾶς ἑτέρας διαμέτρου ποτὶ τὸ ἀπὸ τᾶς ΕΒ τὸν αὐτὸν ἔχειν λόγον, ὃν ἔχει τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ τᾶν ZA, AH. κῶνος δὲ λελάφϑω xo-ουφὰν ἔχων τὸ Γ Ideo ein σαμεῖον. οὗ ἐν τᾷ P ἐπιφανείᾳ ἐσσεί- ται ὃ κύκλος ἢ & τοῦ ὀξυγωνίου κώνου τομὰ & περὶ διάμετρον τὰν EB: δυνατὸν δέ ἐστι τοῦτο, ἐπεὶ ἀπὸ τοῦ I' ἐπὶ μέσαν τὰν EB ἀχϑεῖσα ὀρϑά ἐἔντι ποτὶ τὸ ἐπίπεδον τὸ κατὰ τὰν EB. ἐν ταύτᾳ δὴ τᾷ ἐπι- φανείᾳ ἐστὶ καὶ ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν AB. εἰ γὰρ μή ἐστιν, ἐσσείται τι σαμεῖον ἐπὶ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς. ὃ οὐκ ἐσσείται ἐν τᾷ ἐπιφανείᾳ τοῦ κώνου. νοεΐίσϑω τι σαμεῖον λελαμμένον τὸ Θ. ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφα- ψείᾳ τοῦ κώνου, καὶ ἀπὸ τοῦ Θ κάϑετος ἄχϑω ἃ ΘΚ
+EB, εἰ μὲν ἴσον ἐστὶ τὸ τετράγωνον τὸ ἀπὸ vàg NN τῷ περιεχομένῳ ὑπὸ τᾶν ZA, 4H, κύκλος, εἰ δὲ μή ἐστιν ἴσον. ὀξυ- γωνίου κώνου τομὰ τοιαύτα, ὥστε τὸ τετράγω- νον τὸ ἀπὸ τᾶς ἑτέρας διαμέτρου ποτὶ τὸ ἀπὸ τᾶς ΕΒ τὸν αὐτὸν ἔχειν λόγον, ὃν ἔχει τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ τᾶν
+ZA, AH. κῶνος δὲ λελάφϑω xo-ουφὰν ἔχων τὸ Γ
+Ideo ein σαμεῖον. οὗ ἐν τᾷ
+P ἐπιφανείᾳ ἐσσεί- ται ὃ κύκλος ἢ & τοῦ ὀξυγωνίου κώνου τομὰ & περὶ διάμετρον τὰν EB: δυνατὸν δέ ἐστι τοῦτο, ἐπεὶ ἀπὸ τοῦ I' ἐπὶ μέσαν τὰν EB ἀχϑεῖσα ὀρϑά ἐἔντι ποτὶ τὸ ἐπίπεδον τὸ κατὰ τὰν EB. ἐν ταύτᾳ δὴ τᾷ ἐπι- φανείᾳ ἐστὶ καὶ ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν AB. εἰ γὰρ μή ἐστιν, ἐσσείται τι σαμεῖον ἐπὶ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς. ὃ οὐκ ἐσσείται ἐν τᾷ ἐπιφανείᾳ τοῦ κώνου. νοεΐίσϑω τι σαμεῖον λελαμμένον τὸ Θ. ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφα- ψείᾳ τοῦ κώνου, καὶ ἀπὸ τοῦ Θ κάϑετος ἄχϑω ἃ ΘΚ
 
 1. EB] EB κυκῖλος ἡ ελλειψις F, uulgo; ultima uerba de-
 leui. ὅ. τομα] roucv FBC* 11. ἔχειν]ὔ εχει F ; corr. Torellius.
@@ -7473,29 +8123,40 @@ planum per AI' ΓΒ positum, et EB eorum sectio communis; tum u. Eucl XI def. 4 
 
 ἐπὶ v&v AB: ἁ δὲ ΓΚ ἐπιξευχϑεῖσα ἐκβεβλήσϑω καὶ συμπιπτέτω τᾷ EB κατὰ τὸ 4. διὰ δὲ τοῦ 4 ἄχϑω τις ἐν τῷ ὀρϑῷ -ἐπιπέδῳ τῷ κατὰ τὰν EB ποτ᾽ ὀρϑὰς τᾷ EB & AM. τὸ δὲ M νοείσϑω μετέωρον ἐν τᾷ 3 , ^ , Pd X ^ Ἁ - ^ ἐπιφανείᾳ τοῦ κώνου. ἄχϑω δὲ καὶ διὰ τοῦ 4 παρὰ τὰν AB ἁ ΠΡ ἔστιν δή, ὡς μὲν τὸ ἀπὸ τᾶς N τε- τράγωνον ποτὶ τὸ ὑπὸ τᾶν Z4, 4H, οὕτως τὸ ἀπὸ vüg 44M ποτὶ τὸ ὑπὸ τᾶν EA, AB, ὡς δὲ τὸ ὑπὸ τᾶν Ζ4, AH ποτὶ τὸ ὑπὸ τᾶν 44, 4B, οὕτως τὸ ὑπὸ EA, AB ποτὶ τὸ ὑπὸ τᾶν ΠΑ, AP. ἐσσείται
 - [3 ' 3. UN - , LY ' dea X"
-οὖν, ὡς τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ 44, 2418 περιεχόμενον, οὕτως τὸ ἀπὸ τᾶς 4 Μ τετράγωνον ποτὶ τὸ ὑπὸ τῶν ΠΑ, AP. ἔχει δέ, ὡς τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ τᾶν 44, 48. οὕτως τὸ ἀπὸ τᾶς ΘΚ τετράγωνον ποτὶ τὸ ὑπὸ τᾶν AK, KB, ἐπεὶ ἐν τᾷ αὐτᾷ ὀξυγωνίου κώνου τομᾷ καϑέτοι ἐντὶ 2 , 3". , M b! ? A ^ » ἀγμέναι ἐπὶ διάμετρον τὰν 4B. τὸν. αὐτὸν ἄρα ἔχει , NOCM 9 50x - , ABE ἢ - Aoyov τὸ ἄπο τᾶς 44M τετραγωῶνον ποτὶ TO ὕπὸ τᾶν I4, AP, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ὑπὸ τᾶν AK,
+οὖν, ὡς τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ 44, 2418 περιεχόμενον, οὕτως τὸ ἀπὸ τᾶς 4 Μ τετράγωνον ποτὶ τὸ ὑπὸ τῶν ΠΑ, AP. ἔχει δέ, ὡς τὸ ἀπὸ τᾶς Ν τετράγωνον ποτὶ τὸ ὑπὸ τᾶν 44, 48. οὕτως τὸ ἀπὸ τᾶς ΘΚ τετράγωνον ποτὶ τὸ ὑπὸ τᾶν AK, KB, ἐπεὶ ἐν τᾷ αὐτᾷ ὀξυγωνίου κώνου τομᾷ καϑέτοι ἐντὶ 2 , 3". , M b! ? A ^ » ἀγμέναι ἐπὶ διάμετρον τὰν 4B. τὸν. αὐτὸν ἄρα ἔχει , NOCM 9 50x - , ABE ἢ -
+Aoyov τὸ ἄπο τᾶς 44M τετραγωῶνον ποτὶ TO ὕπὸ τᾶν
+I4, AP, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ὑπὸ τᾶν AK,
 2) ^ A]
 KB. ἔχει δὲ xol τὸ ὑπὸ τᾶν 114, AP ποτὶ τὸ ἀπὸ
 - , * - i| , κι à] e Ἁ “«
 τᾶς ΓΑ͂ τετράγωνον τὸν αὐτὸν λόγον, ὃν τὸ ὑπὸ τᾶν
 - 3 $ ,
-AK, KB ποτὶ τὸ ἀπὸ τᾶς KI. τὸν αὐτὸν ovv λό- " A SN - L4. Α A 34; ΣᾺ, yov ἔχει τὸ ἄπο τᾶς ΑΜ τετραγῶνον ποτὶ τὸ ἀπὸ
+AK, KB ποτὶ τὸ ἀπὸ τᾶς KI. τὸν αὐτὸν ovv λό-
+" A SN - L4. Α A 34; ΣᾺ, yov ἔχει τὸ ἄπο τᾶς ΑΜ τετραγῶνον ποτὶ τὸ ἀπὸ
 - - ,
-τᾶς AI' τετράγωνον, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ἀπὸ τᾶς KI. ὥστε ἐπ' εὐϑείας ἐντὶ τὰ Γ, 0, M σαμεῖα. ἃ δὲ ΓΜ ἐν τᾷ ἐπιφανείᾳ τοῦ κώνου. δῆλον οὖν, '΄ω ^ , — , ὅτι καὶ τὸ Θ cousiov ἐν τᾷ ἐπιφανείᾳ ἐστὶ τοῦ κώνου. *4 5 € 5€ ὑπέκειτο δὲ μὴ εἶμεν. φανερὸν ovv ἐστιν, ὃ ἔδει δείξαι.
+τᾶς AI' τετράγωνον, ὃν τὸ ἀπὸ τᾶς ΘΚ ποτὶ τὸ ἀπὸ τᾶς KI. ὥστε ἐπ' εὐϑείας ἐντὶ τὰ Γ, 0, M σαμεῖα. ἃ δὲ ΓΜ ἐν τᾷ ἐπιφανείᾳ τοῦ κώνου. δῆλον οὖν,
+'΄ω ^ , — , ὅτι καὶ τὸ Θ cousiov ἐν τᾷ ἐπιφανείᾳ ἐστὶ τοῦ κώνου. *4 5 € 5€ ὑπέκειτο δὲ μὴ εἶμεν. φανερὸν ovv ἐστιν, ὃ ἔδει δείξαι.
 
 2. τὸ 4] το A Ἐ; corr. B*. 8. τῷ κατα] scripsi; κατὰ
 F, uulgo. 4. τᾷ] (prius) rag F, corr. Torellius. 16. τῶν τῶν per comp. F; corr. Torellius. 21. τὸ ὑπὸ τᾶν AK] ποτ & F; corr. ed. Basil, Cr. 22. oj»] supra scriptum manu 1 Εἰ,
 
 . DE CONOIDIBUS ET SPHAEROIDIBUS. 929
 
-et linea I'K ducta producatur et lineae EB in puncto A4 incidat. et per 44 ducatur linea ΔΜ ad lineam EB perpendieularis in plano perpendieulari in linea EB posito. M autem punctum fingatur sublime in superfieie coni. ducatur autem etiam per 44 punctum linea ΠΡ lineae 4B parallela. erit igitur N*-Z4»4H-324M*':EA2 4385 et praeterea erit ΠΟ 4424B—EA»4B:IHA-« APP) erit igitur BED Use B- 41M*:H4A5« AP [Eucl. V, 22]. δι autem N?: 442 »« ZB — 0K?: AK »« K B, quoniam in eadem sectione coni acutianguli perpendiculares ductae sunt ad diametrum A4 B [Apollon. I, 21]. ergo 4M* : I4 »« AP — OK? : AK »« ΚΒ. estautem
+et linea I'K ducta producatur et lineae EB in puncto
+A4 incidat. et per 44 ducatur linea ΔΜ ad lineam
+EB perpendieularis in plano perpendieulari in linea
+EB posito. M autem punctum fingatur sublime in superfieie coni. ducatur autem etiam per 44 punctum linea ΠΡ lineae 4B parallela. erit igitur
+N*-Z4»4H-324M*':EA2 4385 et praeterea erit ΠΟ 4424B—EA»4B:IHA-« APP) erit igitur
+BED Use B- 41M*:H4A5« AP [Eucl. V, 22].
+δι autem N?: 442 »« ZB — 0K?: AK »« K B, quoniam in eadem sectione coni acutianguli perpendiculares ductae sunt ad diametrum A4 B [Apollon. I, 21]. ergo 4M* : I4 »« AP — OK? : AK »« ΚΒ. estautem
 BU dP:I4'— AK» KB: ΚΙ |ctr.
 p. 323 not. 2]. erit igitur etiam ΠΤ’ —0K*:KI*7 [Euck, V, 27]
 
 [et 4 M: I4 — ΘΚ: KI ]. itaque in eadem linea recta sunt puncta I, 90, M [p. 3283 not. 3]. linea uero I'M in superficie coni est [Apollon. I, 1]. adparet igitur, etiam punetum O in superficie coni esse. supposuimus autem, non esse. adparet igitur id, quod demonstrandum erat.
 
 1) Nam
-AM?:EA»« AB —d* : EB* (Apollon.1,91) — N?*:Zd»« 4H (u. p. 327 not. 2).
+AM?:EA»« AB —d* : EB* (Apollon.1,91) — N?*:Zd»« 4H
+(u. p. 327 not. 2).
 
 2) Nam cum ZA4Z4c»o EIIA, ent Za:A4 — EA:1IIA, et
 
@@ -7513,7 +8174,8 @@ cum ΖΦ HBco ABP, erit etiam d H: 4B — AB: AP (Eucl. VI, 4). multiplieando ig
 
 ἔστω τᾶς δοϑείσας τοῦ ὀξυγωνίου κώνου τομᾶς ἃ ἑτέρα διάμετρος & B4, κέντρον δὲ τὸ Ζ. ἁ δὲ ΓΖ γραμμὰ ἔστω ἀνεστακοῦσα ἀπὸ τοῦ κέντρου, ὡς εἰρή- ται. ἃ δὲ τοῦ ὀξυγωνίου κώνου τομὰ νοείσϑω περὶ διάμετρον τὰν 41Β ἐν ἐπιπέδῳ ὀρϑῷ ποτὶ τὸ ἐπίπεδον τό, ἐν ᾧ ἐντι α AB, ΓΩ͂. δεῖ δὲ κύλινδρον εὑρεῖν τὸν ἄξονα ἔχοντα ἐπ᾽ εὐθείας τᾷ D'4, οὗ ἐν τᾷ ἐπι- φανείᾳ ἐσσείται & δοϑεῖσα τοῦ ὀξυγωνίου κώνου τομά.
 
-ἀπὸ δὴ τῶν A4, B σαμείων ἄχϑων παρὰ τὰν I'4 αἱ AZ, ΒΗ. ἃ δὴ ἑἕτέρα διάμετρος τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς ἤτοι ἴσα ἐντὶ τῷ διαστήματι τᾶν AZ, BH ἢ μείζων ἢ ἐλάσσων. ἔστω δὴ πρότερον ἴσα τᾷ ΖΗ, & δὲ ΖΗ ἔστω ποτ᾽ ὀρϑὰς τᾷ ΓΖ. ἀπὸ δὲ vüg ZH ἀνεστακέτω ἐπίπεδον ὀρϑὸν ποτὶ τὰν I'Z,
+ἀπὸ δὴ τῶν A4, B σαμείων ἄχϑων παρὰ τὰν I'4 αἱ AZ, ΒΗ. ἃ δὴ ἑἕτέρα διάμετρος τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς ἤτοι ἴσα ἐντὶ τῷ διαστήματι τᾶν
+AZ, BH ἢ μείζων ἢ ἐλάσσων. ἔστω δὴ πρότερον ἴσα τᾷ ΖΗ, & δὲ ΖΗ ἔστω ποτ᾽ ὀρϑὰς τᾷ ΓΖ. ἀπὸ δὲ vüg ZH ἀνεστακέτω ἐπίπεδον ὀρϑὸν ποτὶ τὰν I'Z,
 
 1. v Torellius. 3. τᾶς] τ cum comp. ας addita insuper
 littera c F. μὴ ὀρϑᾶς] om. F, uulgo; corr. Torellius; omitti nequit propter lin. 12: ὡς εἰρήται. 10. & ἑτέρα] scripsi; ἑετερα F, uulgo. 18. ἄχϑων] scripsi; αχϑὼω F, uulgo. 20. τᾶν] rov ἘΠ; corr. Torellius.
@@ -7526,11 +8188,13 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 591
 
 Data sectione coni acutianguli et linea a centro sectionis eoni acutianguli erecta non perpendiculari in plano, quod ab altera diametro erectum est perpendieulare ad planum, in quo est sectio coni acutianguli, fieri potest, ut cylindrus inueniatur, axem habens in producta linea erecta, cuius in superficle sit sectio coni acutianguli data.
 
-sit altera diametrus datae sectionis coni acutianguli B A, centrum autem 7i, linea autem I'Z/ a centro erecta sit, ita ut diximus. et sectio coni acutianguli fingatur cireum diametrum 4B descripta in plano, ad id planum perpendieulari,in quo sunt lineae 4B, ΓΖ. oportet igitur inueniri cylindrum axem habentem in producta linea ΓΖ, in cuius superficie sit data sectio coni acutianguli.
+sit altera diametrus datae sectionis coni acutianguli
+B A, centrum autem 7i, linea autem I'Z/ a centro erecta sit, ita ut diximus. et sectio coni acutianguli fingatur cireum diametrum 4B descripta in plano, ad id planum perpendieulari,in quo sunt lineae 4B, ΓΖ. oportet igitur inueniri cylindrum axem habentem in producta linea ΓΖ, in cuius superficie sit data sectio coni acutianguli.
 
 ilaque a punctis 4, B ducantur lineae 4Z, BH lineae ΓΖ parallelae. altera igitur diametrus sectionis coni aeutianguli aut aequalis est distantiae linearum
 
-kd M " £5 Ἂς
+kd M
+" £5 Ἂς
 * Sene
 
 AZ, BH aut maior aut minor. prius igitur aequalis sit lineae ZH, et ZH perpendicularis sit ad lineam ΓΖ. et a linea ZH erigatur planum ad lineam ΓΖ, perpen-
@@ -7545,7 +8209,8 @@ AZ, BH aut maior aut minor. prius igitur aequalis sit lineae ZH, et ZH perpendic
 
 2332 ΠΕΡῚ K9NOEIAES9N ΚΑΙ ZeAIPOEIAESN,
 
-καὶ ἐν τῷ ἐπιπέδῳ τούτῳ κύκλος ἔστω περὶ διάμετρον τὰν ΖΗ, καὶ ἀπὸ τοῦ κύκλου τούτου κύλινδρος ἔστω ἄξονα ἔχων τὰν I'4. ἐν δὴ τᾷ ἐπιφανείᾳ τοῦ κυλίν- ὅρου τούτου ἐστὶν ἃ τοῦ ὀξυγωνίου κώνου. τομά. εἰ γὰρ μή ἐστιν, ἐσσείται τι σαμεῖον ἐπὶ τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς, ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφανείᾳ τοῦ κυλίνδρου. νοείσϑω δή τι σαμεῖον λελαμμένον ἐπὶ τὰς τοῦ ὀξυγωνίου κώνου τομᾶς τὸ O, ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφανείᾳ τοῦ κυλίνδρου. καὶ ἀπὸ τοῦ Θὰ ΘΚ κάϑετος ἄχϑω ἐπὶ τὰν 418. ἐσσείται δὴ αὐτὰ ὀρϑὰ ποτὶ τὸ ἐπίπεδον, ἐν ᾧ ἐντι αἱ AB, IZ. ἀπὸ δὲ τοῦ K ἄχϑω παρὰ τὰν ΓΖΩ͂ ἁ KA, καὶ ἀπὸ τοῦ 4 ἀνεστα-
+καὶ ἐν τῷ ἐπιπέδῳ τούτῳ κύκλος ἔστω περὶ διάμετρον τὰν ΖΗ, καὶ ἀπὸ τοῦ κύκλου τούτου κύλινδρος ἔστω ἄξονα ἔχων τὰν I'4. ἐν δὴ τᾷ ἐπιφανείᾳ τοῦ κυλίν- ὅρου τούτου ἐστὶν ἃ τοῦ ὀξυγωνίου κώνου. τομά. εἰ γὰρ μή ἐστιν, ἐσσείται τι σαμεῖον ἐπὶ τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς, ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφανείᾳ τοῦ κυλίνδρου. νοείσϑω δή τι σαμεῖον λελαμμένον ἐπὶ τὰς τοῦ ὀξυγωνίου κώνου τομᾶς τὸ O, ὃ οὔκ ἐστιν ἐν τᾷ ἐπιφανείᾳ τοῦ κυλίνδρου. καὶ ἀπὸ τοῦ Θὰ ΘΚ κάϑετος ἄχϑω ἐπὶ τὰν 418. ἐσσείται δὴ αὐτὰ ὀρϑὰ ποτὶ τὸ ἐπίπεδον, ἐν ᾧ ἐντι αἱ AB, IZ. ἀπὸ δὲ τοῦ
+K ἄχϑω παρὰ τὰν ΓΖΩ͂ ἁ KA, καὶ ἀπὸ τοῦ 4 ἀνεστα-
 
 κέτω & 4M ποτ᾽ ὀρϑὰς τᾷ ΖΗ ἐν τῷ κύκλῳ τῷ περὶ
 
@@ -7561,18 +8226,30 @@ AZ, BH aut maior aut minor. prius igitur aequalis sit lineae ZH, et ZH perpendic
 
 γώνῳ. ἔστιν δὲ ἴσον καὶ τῷ ἀπὸ AM. ἴσαι ἄρα ἐντὶ.
 
-αἱ OK, MA καϑέτοι" παραλλήλοι οὖν ἐντι αἴ AK, MO: ὥστε καὶ αἱ 4Γ, MO παραλλήλοι ἐσδούνται. καὶ ἐν vG ἐπιφανείᾳ ἄρα ἐστὶ τοῦ κυλίνδρου ἃ O0 M,
+αἱ OK, MA καϑέτοι" παραλλήλοι οὖν ἐντι αἴ AK,
+MO: ὥστε καὶ αἱ 4Γ, MO παραλλήλοι ἐσδούνται. καὶ ἐν vG ἐπιφανείᾳ ἄρα ἐστὶ τοῦ κυλίνδρου ἃ O0 M,
 
 10. δὴ] scripsi; δὲ F, uulgo. 13. τῷ] ταῦ ΕἸ corr. B.
 17. τἂν] τῶν per comp. Εἰ; corr. Torellius. 18. 44, 4B]
-scripsi; 448 F, uulgo. 21. àv] λόγον, ὅν ed. Basil, Torellius; ,,Peaàm, quam" Cr. 22. Ad] 44 τῆς ελλειψεως F, uulgo (τᾶς Torellius); corr. Nizze; cfr. p. 325 not. 2. 28. τᾶν] vac
+scripsi; 448 F, uulgo. 21. àv] λόγον, ὅν ed. Basil, Torellius; ,,Peaàm, quam" Cr. 22. Ad] 44 τῆς ελλειψεως F, uulgo
+(τᾶς Torellius); corr. Nizze; cfr. p. 325 not. 2. 28. τᾶν] vac
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 828
 
-dieulare, et in hoc plano circulus sit cireum diametrum ZH descriptus, et in hoc circulo cylindrus construatur axem habens ΓΖ. in huius igitur cylindri superficie est sectio coni acutianguli [data] δὴ si non est, erit punctum aliquod in sectione coni acutianguli, quod in superficie cylindri non sit. fingatur igitur punctum aliquod & sumptum in sectione coni acutianguli, quod non sit in superficie cylindri, et ἃ puncto € ducatur 6 K ad lineam 4 B perpendicularis. haee igitur perpendieularis erit ad planum, in quo sunt lineae 48, ΓΖ [Euel. XI def. 4]. et a K puncto ducatur K 4 lineae I'4 parallela, et in puncto 4 erigatur 4M ad lineam ZH perpendieularis in circulo cireum ZH descripto.
-M autem punctum fingatur sublime in ambitu semicireuli cireum. diametrum ZH descripti. itaque erit OK?':AK»« KB — ZI?*:A44»« 4B, quoniam ZH aequalis est alteri diametro.!) sed etiam est ZA» AH: AK »« KB — ZI? : AZ?) quare Z4 »« AH — 0 K?;?) sed etiam A42 A4H-4M**)
+dieulare, et in hoc plano circulus sit cireum diametrum
+ZH descriptus, et in hoc circulo cylindrus construatur axem habens ΓΖ. in huius igitur cylindri superficie est sectio coni acutianguli [data] δὴ si non est, erit punctum aliquod in sectione coni acutianguli, quod in superficie cylindri non sit. fingatur igitur punctum aliquod & sumptum in sectione coni acutianguli, quod non sit in superficie cylindri, et ἃ puncto € ducatur
+6 K ad lineam 4 B perpendicularis. haee igitur perpendieularis erit ad planum, in quo sunt lineae 48, ΓΖ
+[Euel. XI def. 4]. et a K puncto ducatur K 4 lineae
+I'4 parallela, et in puncto 4 erigatur 4M ad lineam
+ZH perpendieularis in circulo cireum ZH descripto.
+M autem punctum fingatur sublime in ambitu semicireuli cireum. diametrum ZH descripti. itaque erit
+OK?':AK»« KB — ZI?*:A44»« 4B, quoniam ZH aequalis est alteri diametro.!) sed etiam est
+ZA» AH: AK »« KB — ZI? : AZ?)
+quare Z4 »« AH — 0 K?;?) sed etiam
+A42 A4H-4M**)
 
-quare lineae perpendiculares ΘΑ, M.4 aequales sunt. itaque 4K ΜΘ [Eucl. I, 33]. quare etiam ZI'4 MO [Eucl. XI, 9]. itaque 9M in superficie cylindri est,
+quare lineae perpendiculares ΘΑ, M.4 aequales sunt. itaque 4K ΜΘ [Eucl. I, 33]. quare etiam ZI'4 MO
+[Eucl. XI, 9]. itaque 9M in superficie cylindri est,
 
 1) Itaque ZI' dimidiae alteri diametro ellipsis aequalis est;
 eb 421 — 4B; tum τι. Apollon. I, 21.
@@ -7605,7 +8282,9 @@ per comp. F; corr. Torellius. τῷ] vo F. 26. deapóyqn] εῶντι F; corr. T
 ἀλλ ἔστω ἐλάσσων ἁ ἑτέρα διάμετρος τᾶς ΖΗ. ᾧ δὴ μεῖζον δυνάται ἃ ΖΓ τᾶς ἡμισείας τᾶς ἑτέρας διαμέτρου ἔστω τὸ ἀπὸ τᾶς ΓΙ τετράγωνον. καὶ ἀπὸ τοῦ & ἀνεστακέτω γραμμὰ ἴσα τᾷ ἡμισείᾳ τᾶς ἑτέρας
 
 5. δῆλον) δηλ F. περιλαμβάνων) Scripsi; περιλαμβανων
-ταν ελλειψιν F, uulgo; περι. τὰν τοῦ ὀξυγωνίου κώνου τομάν Nizze; u. p. 325 not. 2. 6. q 1 scripsi; ῃ F, uulgo. T. τῶν] scripsi; ταν F, uulgo. E; corr. ed. Basil., Cr.; cfr. Quaest. Arch. p. 123— 24. à addidi; om. F, uulgo. 12. oat AB, ΓΔ) ἃ BIA F; corr. Torellius. in figura litteras partim permutauit, partim om. F. 16. ovc« F, uulgo. 17. κα΄ F; corr. ed. Basil, Cr. 18. uei£ov ἘΠ; corr. Torelhus.
+ταν ελλειψιν F, uulgo; περι. τὰν τοῦ ὀξυγωνίου κώνου τομάν
+Nizze; u. p. 325 not. 2. 6. q 1 scripsi; ῃ F, uulgo. T. τῶν] scripsi; ταν F, uulgo. E; corr. ed. Basil., Cr.; cfr. Quaest. Arch. p. 123— 24. à addidi; om. F, uulgo. 12. oat AB, ΓΔ) ἃ BIA F; corr. Torellius. in figura litteras partim permutauit, partim om. F. 16. ovc« F, uulgo. 17. κα΄
+F; corr. ed. Basil, Cr. 18. uei£ov ἘΠ; corr. Torelhus.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 9895
 
@@ -7613,7 +8292,8 @@ quoniam ἃ puncto M, quod in superficie est, axi parallela ducta est. adparet i
 
 Iam hoc quoque adparet, cylindrum comprehendentem [ellipsim] rectum esse, si altera diametrus [ellipsis] aequalis sit distantiae linearum a terminis alterius diametri lineae erectae parallelarum ductarum.!)
 
-rursus altera diametrus maior sit linea Z H, et IIZ aequalis sit alteri diametro. et ab J/Z planum erigatur ad id planum perpendiculare, in quo sunt lineae 4B, I'4, et in hoe plano sit circulus circum diametrum ΠΖ descriptus, et in hoc circulo cylindrus
+rursus altera diametrus maior sit linea Z H, et
+IIZ aequalis sit alteri diametro. et ab J/Z planum erigatur ad id planum perpendiculare, in quo sunt lineae 4B, I'4, et in hoe plano sit circulus circum diametrum ΠΖ descriptus, et in hoc circulo cylindrus
 
 (1550 / 1M n construatur axem habens Z/P. in huius igitur cylindri superficie eodem modo demonstrabitur esse sectio coni
 acutianguli.?) |
@@ -7643,11 +8323,13 @@ lius. ὅ. κύλινδρος] vov xviwógov F; corr. B*, Cr. 6. τάν] scripsi
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 3391
 
-et perpendieularis ad planum, in quo sunt lineae 4 B, ΓΖ. et N punctum fingatur sublime. itaque erit LDN-—IZ) in eo igitur plano, in quo sunt lineae
+et perpendieularis ad planum, in quo sunt lineae 4 B, ΓΖ. et N punctum fingatur sublime. itaque erit
+LDN-—IZ) in eo igitur plano, in quo sunt lineae
 
 DE uM
 
-ZH, ΓΝ, circulus PPS cireum diaámetrum ZH. is igitur per N ueniet [quia ZI' — ΓΝ — ΓΗ͂Ι; et in hoe circulo construatur cylindrus axem habens I'Zf. in huius igitur cylindri superficie est sectio coni acutianguli nam si non est, erit in ea punctum aliquod, quod in superficie cylindri non sit. sumatur igitur aliquod punctum [eius modi] in ea, O, et linea O K ducatur perpendicularis ad lineam 4 B, et ab K ducatur K 4 lineae I'4/ parallela, et ab 44 ducatur 4 M ad lineam Z H perpendicularis in semicireulo circum diametrum Z H. M autem fingatur in ambitu semicirculi cireum Z H descripti positum; et ab M ad productam lineam K 4 perpendicularis ducatur .M O. ea igitur
+ZH, ΓΝ, circulus PPS cireum diaámetrum ZH. is igitur per N ueniet [quia ZI' — ΓΝ — ΓΗ͂Ι; et in hoe circulo construatur cylindrus axem habens I'Zf. in huius igitur cylindri superficie est sectio coni acutianguli nam si non est, erit in ea punctum aliquod, quod in superficie cylindri non sit. sumatur igitur aliquod punctum [eius modi] in ea, O, et linea O K ducatur perpendicularis ad lineam 4 B, et ab K ducatur
+K 4 lineae I'4/ parallela, et ab 44 ducatur 4 M ad lineam Z H perpendicularis in semicireulo circum diametrum Z H. M autem fingatur in ambitu semicirculi cireum Z H descripti positum; et ab M ad productam lineam K 4 perpendicularis ducatur .M O. ea igitur
 
 BDNam I'N*— IA -Ἔ N &? (Eucl. I, 47), et ex hypothesi est ΓΖ - ΓΞ -ἘΝΞ", quia NX dimidiae diametro aequalis est.
 
@@ -7661,7 +8343,8 @@ Archimedes, ed. Heiberg. I. 22
 
 ἐπίπεδον, ἐν ᾧ ἐντι αἱ AB, UA, ἐπεὶ ποτ’ ὀρϑάς ἐντε & ΚΑ τᾷ ΖΗ. ἔστιν δή. ὡς μὲν τὸ ἀπὸ τᾶς MO ποτὶ τὸ ἀπὸ τᾶς M, οὕτως τὸ ἀπὸ τᾶς EIN ποτὶ τὸ ἀπὸ τᾶς ΝΙΓ, ὡς δὲ τὸ ἀπὸ τᾶς Μ.Α ποτὶ τὸ ὑπὸ τᾶν AK, KB, οὕτως τὸ ἀπὸ ΓΝ ποτὶ τὸ ἀπὸ τᾶς
 444. ἐπεὶ τὸ μὲν ἀπὸ τᾶς ΜΑ͂ ἴσον ἐστὶ τῷ ὑπὸ τᾶν
-AZ, AH περιεχομένῳ, τὸ δὲ ἀπὸ τᾶς ΓΝ τῷ ἀπὸ τᾶς ΓΖ. ἔστιν ἄρα, ὡς τὸ ἀπὸ τᾶς MO τετράγωνον ποτὶ τὸ ὑπὸ τἂν AK, KB, οὕτως τὸ ἀπὸ τᾶς ΞΝ ποτὶ τὸ ἀπὸ τᾶς 4 Zl. ἔντι δὲ καὶ τὸ ἀπὸ τᾶς ΚΘ τετρά- yovov ποτὶ τὸ ὑπὸ τᾶν AK, KB, ὡς τὸ ἀπὸ τᾶς EN ποτὶ τὸ ἀπὸ τᾶς 44, ἐπεὶ ἴσα ἐστὶν & EN τᾷ ἡμισέᾳ τᾶς ἑτέρας διαμέτρου. δῆλον οὖν, ὅτι ἴσαι ἐντὶ αἵ MO, OK καϑέτοι,. ὥστε παραλλήλοι α KO, ΘΜ. ἐπεὶ δὲ & ΜΘ παρὰ τὸν ἄξονά ἐντι τοῦ κυλίνδρου, καὶ τὸ M δαμεῖον ἐν τᾷ ἐπιφανείᾳ αὐτοῦ, ἀναγκαῖον, καὶ τὰν ΜΘ ἐν τᾷ ἐπιφανείᾳ εἶμεν τοῦ κυλίνδρου. φανερὸν οὖν, ὅτι καὶ τὸ Θ ἐν τᾷ ἐπιφανείᾳ ἐντὶ αὐτοῦ. οὐκ ἦν δέ. δῆλον ovv, ὅτι ἀναγκαῖόν ἐστι τὰν τοῦ ὀξυγωνίου κώνου τομὰν ἐν τᾷ ἐπιφανείᾳ εἶμεν τοῦ κυλίνδρου.
+AZ, AH περιεχομένῳ, τὸ δὲ ἀπὸ τᾶς ΓΝ τῷ ἀπὸ τᾶς ΓΖ. ἔστιν ἄρα, ὡς τὸ ἀπὸ τᾶς MO τετράγωνον ποτὶ τὸ ὑπὸ τἂν AK, KB, οὕτως τὸ ἀπὸ τᾶς ΞΝ ποτὶ τὸ ἀπὸ τᾶς 4 Zl. ἔντι δὲ καὶ τὸ ἀπὸ τᾶς ΚΘ τετρά- yovov ποτὶ τὸ ὑπὸ τᾶν AK, KB, ὡς τὸ ἀπὸ τᾶς EN ποτὶ τὸ ἀπὸ τᾶς 44, ἐπεὶ ἴσα ἐστὶν & EN τᾷ ἡμισέᾳ τᾶς ἑτέρας διαμέτρου. δῆλον οὖν, ὅτι ἴσαι ἐντὶ αἵ
+MO, OK καϑέτοι,. ὥστε παραλλήλοι α KO, ΘΜ. ἐπεὶ δὲ & ΜΘ παρὰ τὸν ἄξονά ἐντι τοῦ κυλίνδρου, καὶ τὸ M δαμεῖον ἐν τᾷ ἐπιφανείᾳ αὐτοῦ, ἀναγκαῖον, καὶ τὰν ΜΘ ἐν τᾷ ἐπιφανείᾳ εἶμεν τοῦ κυλίνδρου. φανερὸν οὖν, ὅτι καὶ τὸ Θ ἐν τᾷ ἐπιφανείᾳ ἐντὶ αὐτοῦ. οὐκ ἦν δέ. δῆλον ovv, ὅτι ἀναγκαῖόν ἐστι τὰν τοῦ ὀξυγωνίου κώνου τομὰν ἐν τᾷ ἐπιφανείᾳ εἶμεν τοῦ κυλίνδρου.
 
 1. ποτ᾿] ποτι F. 7. 16] τω ἘΠ; corr. Torellius. 9. τὸ
 ὑπὸ) ὑπο F; corr. Torellius. 13. ἴσαι] vec F5 corr. Torellius. 14. παραλλήλοι] scripsi; σὰν FE, uulgo. KO] ΚΘ
@@ -7680,7 +8363,9 @@ MA? — AZ»AÀAH et ΓΝ" — ΓΖ".5)
 
 erit igitur [Eucl. V, 22]
 
-MO?: 4AK »« KB — EN*: 4255 est autem eliam K0*: 4K »« KB —EN?: 4.45, quoniam ,$N aequalis est dimidiae alteri diametro [Apollon. I, 21]. itaque adparet esse MO — OK; quare etiam ΚΟ t 60 M [Eucl. I, 33].*) quoniam autem linea MO axi cylindri parallela est?), et punctum M in superficie eius positum, necesse est, etiam lineam MO in superficie cylindri esse. adparet igitur, etiam punctum 6 in superficie eius esse. sed [ex hypothesi] non erat. adparet igitur necesse esse, sectionem coni acutianguli in superficie cylindri esse.
+MO?: 4AK »« KB — EN*: 4255 est autem eliam K0*: 4K »« KB —EN?: 4.45, quoniam ,$N aequalis est dimidiae alteri diametro
+[Apollon. I, 21]. itaque adparet esse MO — OK; quare etiam ΚΟ t 60 M [Eucl. I, 33].*) quoniam autem linea MO axi cylindri parallela est?), et punctum M in superficie eius positum, necesse est, etiam lineam
+MO in superficie cylindri esse. adparet igitur, etiam punctum 6 in superficie eius esse. sed [ex hypothesi] non erat. adparet igitur necesse esse, sectionem coni acutianguli in superficie cylindri esse.
 
 1) Quia K A4 t I'4 et I4 .L ZH. quoniam igitur K 4. | ZH
 
@@ -7689,7 +8374,8 @@ ABHZ.|.0MOK (Eucl. XI, 18);
 
 iam quoniam MO .L K 4, erit (Eucl. XI def. 4) MO .|. AB HZ.
 
-2 Nam AN X MO (Hucl XI, 6) et NI' € M4; itaque LN — M (Eucl. ΧΙ, 10) et [. ἐξ — O — 905. itaque N I'EcMAO, et erit (Eucl. VI, 4 MO: MA— EN:NT.
+2 Nam AN X MO (Hucl XI, 6) et NI' € M4; itaque
+LN — M (Eucl. ΧΙ, 10) et [. ἐξ — O — 905. itaque N I'EcMAO, et erit (Eucl. VI, 4 MO: MA— EN:NT.
 
 3) Nam AZ»2« AH: AK» KB — 1'Z* : 44) (p. 338 not. 2)
 et MA! — AZ»«AH (Zeitschr. f. Math., hist. Abth. XXIV p.
@@ -7714,7 +8400,8 @@ e m - ὅτι ὁ κύλινδρος τριπλάσιός ἐστι τοῦ κώ
 
 ,
 
-p. .“ C er ^ : L7 - - 1 ^ M , Or. μὲν πᾶς κῶνος ποτὶ κῶνον τὸν συγκείμενον ἔχει λόγον ἔκ τὲ τοῦ τῶν βασίων λόγου καὶ ἐκ τοῦ -“ e ^w τῶν ὑψέων, ἀποδεικνύται ὑπὸ τῶν πρότερον. ἃ αὐτὰ
+p. .“ C er ^ : L7 - - 1 ^ M ,
+Or. μὲν πᾶς κῶνος ποτὶ κῶνον τὸν συγκείμενον ἔχει λόγον ἔκ τὲ τοῦ τῶν βασίων λόγου καὶ ἐκ τοῦ -“ e ^w τῶν ὑψέων, ἀποδεικνύται ὑπὸ τῶν πρότερον. ἃ αὐτὰ
 3 , -
 δὲ ἀπόδειξίς ἐντι καί, διότι πᾶν ἀπότμαμα κώνου ποτὶ ἀπότμαμα κώνου τὸν συγκείμενον λόγον ἔχει ἔκ τὲ τοῦ τῶν βασίων λόγου καὶ ἐκ τοῦ τῶν ὑψέων. e mw , lod καὶ ὅτι πᾶς τόμος κυλίνδρου τριπλασίων ἐστὶ τοῦ ἀποτμάματος τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν
 m , i Ld E ς Nune | 2 , δ ^
@@ -7736,7 +8423,8 @@ Ei κα τὸ ὀρϑογώνιον κωνοειδὲς ἐπιπέδῳ τμα�
 
 c M , , ' u ^ ἃ τομὰ xvxAog ἐσσείται TO κέντρον ἔχων ἐπὶ τοῦ ἄξονος.
 
-εἶ x« τὸ ἀμβλυγώνιον κωνοειδὲς ἐπιπέδῳ τμαϑ' ἢ MN - ? ' ^ “ ^ ^ M - 3 διὰ τοῦ ἄξονος ἡ παρὰ vOv ἄξονα ἢ διὰ τᾶς κορυφᾶς τοῦ κώνου τοῦ περιέχοντος τὸ κωνοειδές, & τομὰ ἐσσεί-
+εἶ x« τὸ ἀμβλυγώνιον κωνοειδὲς ἐπιπέδῳ τμαϑ' ἢ
+MN - ? ' ^ “ ^ ^ M - 3 διὰ τοῦ ἄξονος ἡ παρὰ vOv ἄξονα ἢ διὰ τᾶς κορυφᾶς τοῦ κώνου τοῦ περιέχοντος τὸ κωνοειδές, & τομὰ ἐσσεί-
 
 1 4β. Ἐπ ἰα΄ Torellius. 8. τοῦ] (alt.) τῶν per comp. Fr, corr. BD. 5. διότι] ὅτι Nizze. 13. wy' F; v8* Torellius.
 15. ἀξωνος F. παρά) per comp. F. 16. xovov] κωνοειδεος F;
@@ -7823,7 +8511,8 @@ mandinus annotat. fol. 37, Riualtus p. 271, Torellius p. 314 sq., Nizzius p. 168
 
 ιβ΄.
 
-Εἴ κα τὸ ὀρϑογώνιον κωνοειδὲς ἐπιπέδῳ τμαϑῇ μήτε διὰ τοῦ ἄξονος μήτε παρὰ τὸν ἄξονα μήτε ποτ᾽ 2 A - ^ € M 3 , 3 ΄ , ὄρϑας τῷ ἄξονι, ἃ τομὰ ἐσσείται ὀξυγωνίου κώνου
+Εἴ κα τὸ ὀρϑογώνιον κωνοειδὲς ἐπιπέδῳ τμαϑῇ μήτε διὰ τοῦ ἄξονος μήτε παρὰ τὸν ἄξονα μήτε ποτ᾽
+2 A - ^ € M 3 , 3 ΄ , ὄρϑας τῷ ἄξονι, ἃ τομὰ ἐσσείται ὀξυγωνίου κώνου
 
 , , 1 | c / ? ΄ ς
 touc, διάμετρος δὲ αὐτᾶς « μείζων ἐσσείται ἃ ἐνάπο-
@@ -7839,7 +8528,8 @@ w 2 vw w ^" , - — λαφϑεῖσα ἐν τῷ κωνοειδεῖ τᾶς γ
 
 χκωνοειδέος καὶ διάμετρος τᾶς τομᾶς ἃ Β Ζί. δεικτέον, ὅτι ἃ τομὰ TOU κωνοειδέος ἃ ἀπὸ τοῦ ἐπιπέδου vot κατὰ τὰν AI' ὀξυγωνίου ἐστὶ κώνου τομά, καὶ διά- μέτρος αὐτᾶς ἃ μείζων ἐστὶν & ATI, ἃ δὲ ἐλάσσων διάμετρος ἴσα ἐντὶ τᾷ 4.4 τᾶς μὲν Γ᾽ 4 παρὰ τὰν Β 4 ἐούσας. τᾶς δὲ 4 4 καϑέτου ἐπὶ τὰν Γ 4.
 
-νοείσϑω τι σαμεῖον ἐπὶ τᾶς τομᾶς λελαμμένον τὸ K, καὶ ἀπὸ τοῦ K κάϑετος ἄχϑω ἐπὶ τὰν ΓΑ͂ ἁ ΚΘ. ἐσσείται οὖν ἃ ΚΘ κάϑετος ἐπὶ τὸ ἐπίπεδον τό. ἐν o ἐστιν ἃ AI'B ὀρϑογωνίου κώνου τομά, διότι καὶ
+νοείσϑω τι σαμεῖον ἐπὶ τᾶς τομᾶς λελαμμένον τὸ
+K, καὶ ἀπὸ τοῦ K κάϑετος ἄχϑω ἐπὶ τὰν ΓΑ͂ ἁ ΚΘ. ἐσσείται οὖν ἃ ΚΘ κάϑετος ἐπὶ τὸ ἐπίπεδον τό. ἐν o ἐστιν ἃ AI'B ὀρϑογωνίου κώνου τομά, διότι καὶ
 
 1. ιδ΄ F; uy Torellius. 2. τμηϑὴη F; corr. Torellius. 6.
 τᾶς] F; ἀπὸ τὰς uulgo. 9. διάμετρος} α διάμετρος F'; corr. ed. Basil. 19. τετμησϑω F, qui omnino in sequentibus usque ad finem huius libri semper τμημα, τμηϑη, τμηϑεντος,
@@ -7869,13 +8559,16 @@ oo9c αλλω F; corr. Torellius. 15. BI' F; corr. ed. Basil.*
 
 346 ΠΕΡῚ KOSNOEIAES9N ΚΑΙ ZoAIPOEIAEON.
 
-τὸ τέμνον ἐπίπεδον ὀρϑόν ἐστι ποτὶ τὸ αὐτὸ ἐπίπεδον. διὰ δὲ τοῦ O ἄχϑω ἁ EZ ὀρϑὰς ποιοῦσα γωνίας ποτὶ τὰν B, καὶ διὰ τᾶν EZ, ΚΘ εὐϑειᾶν ἐπίπεδον ἐκβεβλήσϑω" ἐσσείται δὲ τοῦτο ὀρϑὸν ποτὶ τὰν BA. τετμησέται δὴ τὸ κωνοειδὲς σχῆμα ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα. ὥστε ἃ τομὰ κύκλος ἐσσείται, κέντρον δὲ αὐτοῦ τὸ 4. ἃ ἄρα ΚΘ ἴσον δυνασείται τῷ ὑπὸ Z0, ΘΕ [ἡμικύκλιον γάρ ἐστι τὸ ἐπὶ τῆς EZ, καὶ ἃ ΚΘ κάϑετος οὖσα μέση γίνεται ἀνάλογον τῷ ὑπὸ M τἂν EO, OZ περιεχο-
+τὸ τέμνον ἐπίπεδον ὀρϑόν ἐστι ποτὶ τὸ αὐτὸ ἐπίπεδον. διὰ δὲ τοῦ O ἄχϑω ἁ EZ ὀρϑὰς ποιοῦσα γωνίας ποτὶ τὰν B, καὶ διὰ τᾶν EZ, ΚΘ εὐϑειᾶν ἐπίπεδον ἐκβεβλήσϑω" ἐσσείται δὲ τοῦτο ὀρϑὸν ποτὶ τὰν BA. τετμησέται δὴ τὸ κωνοειδὲς σχῆμα ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα. ὥστε ἃ τομὰ κύκλος ἐσσείται, κέντρον δὲ αὐτοῦ τὸ 4. ἃ ἄρα ΚΘ ἴσον δυνασείται τῷ ὑπὸ
+Z0, ΘΕ [ἡμικύκλιον γάρ ἐστι τὸ ἐπὶ τῆς EZ, καὶ ἃ ΚΘ κάϑετος οὖσα μέση γίνεται ἀνάλογον τῷ ὑπὸ
+M τἂν EO, OZ περιεχο-
 
 μένῳ]. ἄχϑω δὲ ἐπιψαύ-
 
 ουδα τᾶς τοῦ κώνου το-
 
-ens μᾶς & uiv MN παρὰ τὰν AI" ἐπιψαυέτω δὲ κατὰ τὸ Ν' ἁ δὲ BT παρὰ τὰν ΕΖ. τὸ δὴ ͵ P περιεχόμενον ὑπὸ τᾶν A A0, ΘΓ ποτὶ τὸ περιεχό-
+ens μᾶς & uiv MN παρὰ τὰν AI" ἐπιψαυέτω δὲ κατὰ τὸ Ν' ἁ δὲ BT παρὰ τὰν ΕΖ. τὸ δὴ ͵ P περιεχόμενον ὑπὸ τᾶν
+A A0, ΘΓ ποτὶ τὸ περιεχό-
 
 2 e
 
@@ -7899,10 +8592,13 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 941
 
 seeans et ipsum ad idem planum perpendiculare [Eucl. XI
 
-def. 4]. et per € ducatur linea EZ rectos angulos ad BA efficiens, et per lineas EZ, ΚΘ planum ducatur. hoc autem ad B z/ perpendiculare erit.) itaque conoides plano ad axem perpendiculari sectum erit. sectio igitur circulus erit, et centrum eius punctum Z/ [prop. 11, a]. erit igitur K 0? — ΖΘ »« OE.) ducantur autem sectionem coni contingentes linea M N lineae AT' parallela, quae contingat in puncto N, et linea BT lineae EZ parallela. erit igitur
+def. 4]. et per € ducatur linea EZ rectos angulos ad
+BA efficiens, et per lineas EZ, ΚΘ planum ducatur. hoc autem ad B z/ perpendiculare erit.) itaque conoides plano ad axem perpendiculari sectum erit. sectio igitur circulus erit, et centrum eius punctum Z/ [prop. 11, a]. erit igitur K 0? — ΖΘ »« OE.) ducantur autem sectionem coni contingentes linea M N lineae AT' parallela, quae contingat in puncto N, et linea BT lineae EZ parallela. erit igitur
 
 A40 »« OI': EO 5« 0Z — NT?: BT*.
-hoc enim demonstratum est [prop. 3]. sed NT— TM, quia BP — B M.?) erit igitur A40 »« OU': KO? — TM?: TB. quare etiam ΘΚ: 409 5« OIT' — BT?: TM? [Eucl. V, 7 nisus
+hoc enim demonstratum est [prop. 3]. sed NT— TM, quia BP — B M.?) erit igitur
+A40 »« OU': KO? — TM?: TB.
+quare etiam ΘΚ: 409 5« OIT' — BT?: TM? [Eucl. V, 7 nisus
 
 1) Nam cum KO LABI' planum per KO, EZ positum
 ad ABI' perpendieulare erit (Eucl. AI. 18); tum ἃ. Eucl. XI def. 4
@@ -7933,7 +8629,8 @@ TM YF; corr. man. 2.
 ,
 
 ιγ΄.
-E Ἁ 3 , X , , - Εἴ κα τὸ ἀμβλυγώνιον χκωνοειδὲς ἐπιπέδῳ τμαϑῇ , " ^w , - » συμπίπτοντι πάσαις ταῖς τοῦ κώνου πλευραῖς τοῦ πε- Χ Ἁ Aj ? 3 εν -" P4 ec ριέχοντος τὸ κωνοειδὲς μὴ ποτ᾽ ὀρϑὰς τῷ ἄξονι, ἃ τομὰ ἐσσείται ὀξυγωνίου κώνου τομά. διάμετρος δὲ αὐτᾶς & μείζων ἐσσείται ἃ ἐναπολαφϑεῖσα ἐν τῷ κω- vosLÓst ἀπὸ τᾶς γενομένας τομᾶς τῶν ἐπιπέδων τοῦ τε τέμνοντος τὸ σχῆμα καὶ τοῦ ἀχϑέντος διὰ τοῦ ἄξονος ὀρϑοῦ ποτὶ τὸ τέμνον ἐπίπεδον. τεμνέσϑω γὰρ τὸ ἀμβλυγώνιον κωνοειδὲς ἐπιπέδῳ. ς , , ᾿ ον ᾽ ,ὔ , ? ^ A ^" ὡς εἰρήται, καὶ ἄλλῳ ἐπιπέδῳ τμαϑέντος αὐτοῦ διὰ TOU ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν κω- 2 , i νοειδέος τομὰ ἔστω & 48ΒΓ ἀμβλυγωνίου κώνου vou, -» € 3 - τοῦ δὲ τέμνοντος τὸ σχῆμα ἐπιπέδου ἃ AI' εὐϑεῖα, " " - € ἄξων δὲ τοῦ κωνοειδέος καὶ διάμετρος τᾶς τομᾶς C
+E Ἁ 3 , X , , - Εἴ κα τὸ ἀμβλυγώνιον χκωνοειδὲς ἐπιπέδῳ τμαϑῇ , " ^w , - » συμπίπτοντι πάσαις ταῖς τοῦ κώνου πλευραῖς τοῦ πε- Χ Ἁ Aj ? 3 εν -" P4 ec ριέχοντος τὸ κωνοειδὲς μὴ ποτ᾽ ὀρϑὰς τῷ ἄξονι, ἃ τομὰ ἐσσείται ὀξυγωνίου κώνου τομά. διάμετρος δὲ αὐτᾶς & μείζων ἐσσείται ἃ ἐναπολαφϑεῖσα ἐν τῷ κω- vosLÓst ἀπὸ τᾶς γενομένας τομᾶς τῶν ἐπιπέδων τοῦ τε τέμνοντος τὸ σχῆμα καὶ τοῦ ἀχϑέντος διὰ τοῦ ἄξονος ὀρϑοῦ ποτὶ τὸ τέμνον ἐπίπεδον. τεμνέσϑω γὰρ τὸ ἀμβλυγώνιον κωνοειδὲς ἐπιπέδῳ. ς , , ᾿ ον ᾽ ,ὔ , ? ^ A ^" ὡς εἰρήται, καὶ ἄλλῳ ἐπιπέδῳ τμαϑέντος αὐτοῦ διὰ TOU ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν κω- 2 , i νοειδέος τομὰ ἔστω & 48ΒΓ ἀμβλυγωνίου κώνου vou, -» € 3 - τοῦ δὲ τέμνοντος τὸ σχῆμα ἐπιπέδου ἃ AI' εὐϑεῖα,
+" " - € ἄξων δὲ τοῦ κωνοειδέος καὶ διάμετρος τᾶς τομᾶς C
 
 1. TAB FE; corr. ed. Basil.* 2. τὸ ἀπὸ τᾶς ΘΚ usque
 ad τὸ ἀπὸ τᾶς AI'lin. 5 om. F; corr. Commandinus. — 5. τε- τράγωνον] addidi; om. F, uulgo. ὁμοίως] syllab. ὡς per comp.
@@ -7970,7 +8667,8 @@ F. ἔδειχϑήσεται Nizzius cum D. 8. ἔχοντι F; corr. AB.
 
 350 ΠΕΡῚ K€NOEIAES9N ΚΑΙ XZoAIPOEIAESNN.
 
-B 4. νοείσϑω δή τι ἐπὶ τᾶς τομᾶς λελαμμένον causiov τὸ K, καὶ ἀπὸ τοῦ K χάϑετος ἄχϑω ἐπὶ τὰν AT ἁ ΚΘ. ἐσσείται δὴ αὐτὰ ὀρϑὰ ποτὶ τὸ ἐπίπεδον τό, ἐν ᾧ ἐντι & ABI' κώνου τομά. διὰ δὲ τοῦ Θ ἄχϑω ἃ ΕΖ ποτ᾽ ὀρϑὰς τᾷ B, καὶ διὰ τἂν EZ, ΚΘ εὐϑειᾶν 3 , , , οὗ , , ^ ἐπίπεδον ἄχϑω τέμνον TO χκωνοειδές. τετμησέται δὴ ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, ὥστε ἃ τομὰ κύκλος 3 , , ^ , - 1 δον , e ἐσσείται, κέντρον δὲ αὐτοῦ τὸ 24. ἃ ἄρα κάϑετος ἃ KO ἴσον δυνασείται τῷ περιεχομένῳ ὑπὸ τᾶν OE, ΘΖ. ἄχϑω δὲ πάλιν & μὲν ΜΝ παρὰ τὰν 4Γ ἐπι- ψαύουσα τᾶς τοῦ κώνου τομᾶς κατὰ τὸ N, ἃ δὲ BT παρὰ τὰν ΕΖ. τὸ δὴ περιεχόμενον ὑπὸ ΕΘ, ΘΖ ι ' , ER τς - ' ᾽ν
+B 4. νοείσϑω δή τι ἐπὶ τᾶς τομᾶς λελαμμένον causiov τὸ K, καὶ ἀπὸ τοῦ K χάϑετος ἄχϑω ἐπὶ τὰν AT ἁ ΚΘ. ἐσσείται δὴ αὐτὰ ὀρϑὰ ποτὶ τὸ ἐπίπεδον τό, ἐν ᾧ ἐντι & ABI' κώνου τομά. διὰ δὲ τοῦ Θ ἄχϑω ἃ ΕΖ ποτ᾽ ὀρϑὰς τᾷ B, καὶ διὰ τἂν EZ, ΚΘ εὐϑειᾶν 3 , , , οὗ , , ^ ἐπίπεδον ἄχϑω τέμνον TO χκωνοειδές. τετμησέται δὴ ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, ὥστε ἃ τομὰ κύκλος 3 , , ^ , - 1 δον , e ἐσσείται, κέντρον δὲ αὐτοῦ τὸ 24. ἃ ἄρα κάϑετος ἃ
+KO ἴσον δυνασείται τῷ περιεχομένῳ ὑπὸ τᾶν OE, ΘΖ. ἄχϑω δὲ πάλιν & μὲν ΜΝ παρὰ τὰν 4Γ ἐπι- ψαύουσα τᾶς τοῦ κώνου τομᾶς κατὰ τὸ N, ἃ δὲ BT παρὰ τὰν ΕΖ. τὸ δὴ περιεχόμενον ὑπὸ ΕΘ, ΘΖ ι ' , ER τς - ' ᾽ν
 
 ποτὶ τὸ περιεχόμενον ὑπὸ τᾶν 40, ΘΓΙΓ τὸν αὐτὸν
 - , I3] Ἁ , A 3 3, - X
@@ -7998,9 +8696,11 @@ aliquod K in sectione sumptum, et a K puncto ducatur ΚΘ δα. ΑΓ perpendicul
 
 M
 
-[Eucl. XI def. 4]. et per € dueatur EZ ad B4 perpendieularis, et per lineas EZ, K planum ducatur eonoides secans. itaque sectum erit plano ad axem perpendieulari [p. 347 not. 1]; quare sectio circulus erit, eb centrum eius z/ punctum [prop. 1l, b]. itaque erit K9? — ΘΕ »« ΘΖ [p. 341 not. 2]. ducatur autem rursus linea M N lineae ATI' parallela sectionem coni in NN puncto contingens, et linea B T lineae EZ parallela. erit igitur E0 »« OZ: 40 5« ΘΙ — BT? : TN? [prop. 3].
+[Eucl. XI def. 4]. et per € dueatur EZ ad B4 perpendieularis, et per lineas EZ, K planum ducatur eonoides secans. itaque sectum erit plano ad axem perpendieulari [p. 347 not. 1]; quare sectio circulus erit, eb centrum eius z/ punctum [prop. 1l, b]. itaque erit K9? — ΘΕ »« ΘΖ [p. 341 not. 2]. ducatur autem rursus linea M N lineae ATI' parallela sectionem coni in NN puncto contingens, et linea B T lineae EZ parallela. erit igitur
+E0 »« OZ: 40 5« ΘΙ — BT? : TN? [prop. 3].
 
-quare ert K0?*: 40 »« ΘΓ — BT?:TTN*?. eodem modo igitur demonstrabimus, etiam quadrata ceterarum linearum a sectione ad A4I' lineam perpendicularium ductarum ad rectangula partibus lineae A4I' ἃ perpendieularibus effectis comprehensa eandem habere ralionem, quam ΒΤ: TN?. est autem BT « TN, quia MT- TN [et MT BT]. nam etiam MB « BP;
+quare ert K0?*: 40 »« ΘΓ — BT?:TTN*?. eodem modo igitur demonstrabimus, etiam quadrata ceterarum linearum a sectione ad A4I' lineam perpendicularium ductarum ad rectangula partibus lineae A4I' ἃ perpendieularibus effectis comprehensa eandem habere ralionem, quam ΒΤ: TN?. est autem BT « TN, quia
+MT- TN [et MT BT]. nam etiam MB « BP;
 
 352 ΠΕΡῚ KGNOEIAEO9N ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩ͂Ν,
 
@@ -8077,15 +8777,21 @@ Archimedes, ed. Heiberg. I. 23
 
 ς
 
-ἃ μὲν BT ποτ᾽ ὀρϑὰς τᾷ Β4. ἁ δὲ ΗΝ παρὰ τὰν AT ἐπιψαύουσα τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς κατὰ τὸ Ν' ἄχϑω δὲ καὶ ἁ M4 διὰ τοῦ X παρὰ τὰν AT. δ , ^ - ὁμοίως δὴ τοῖς πρότερον δειχϑησοῦντι τὰ “τετράγωνα Ἁ 9 Ἁ - , ^ 9 M ^^ —- i] » τὰ ἀπὸ τᾶν καϑέτων τᾶν ἀπὸ τᾶς τομᾶς ἐπὶ τᾶν AT ἀγμέναν ποτὶ τὰ περιεχόμενα ὑπὸ τῶν τᾶς AT τμα- μάτων τὸν αὐτὸν ἔχοντα λόγον, ὃν τὸ ἀπὸ τᾶς BT , A 8.2955. - er * ΕΥ̓ ς , τετράγωνον ποτὶ TO &zO τας TN. οτι μὲν ovv ἃ τομὰ ἐστιν ὀξυγωνίου κώνου Tou&, καὶ διάμετρος αὐτᾶς ἃ ΓΑ, δῆλον" ὅτι δὲ μείζων, δεικτέον. τὸ γὰρ ὑπὸ τᾶν IIX, ΧΡ περιεχόμενον ποτὶ τὸ ὑπὸ MX, ΧΑ τὸν
+ἃ μὲν BT ποτ᾽ ὀρϑὰς τᾷ Β4. ἁ δὲ ΗΝ παρὰ τὰν
+AT ἐπιψαύουσα τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς κατὰ τὸ Ν' ἄχϑω δὲ καὶ ἁ M4 διὰ τοῦ X παρὰ τὰν AT. δ , ^ - ὁμοίως δὴ τοῖς πρότερον δειχϑησοῦντι τὰ “τετράγωνα Ἁ 9 Ἁ - , ^ 9 M ^^ —- i] » τὰ ἀπὸ τᾶν καϑέτων τᾶν ἀπὸ τᾶς τομᾶς ἐπὶ τᾶν AT ἀγμέναν ποτὶ τὰ περιεχόμενα ὑπὸ τῶν τᾶς AT τμα- μάτων τὸν αὐτὸν ἔχοντα λόγον, ὃν τὸ ἀπὸ τᾶς BT , A 8.2955. - er * ΕΥ̓ ς , τετράγωνον ποτὶ TO &zO τας TN. οτι μὲν ovv ἃ τομὰ ἐστιν ὀξυγωνίου κώνου Tou&, καὶ διάμετρος αὐτᾶς ἃ ΓΑ, δῆλον" ὅτι δὲ μείζων, δεικτέον. τὸ γὰρ ὑπὸ τᾶν
+IIX, ΧΡ περιεχόμενον ποτὶ τὸ ὑπὸ MX, ΧΑ τὸν
 2. A Á , bil | 3 M - M 9 '
 αὐτὸν ἔχει λόγον. Ov τὸ &zo τᾶς B T ποτὶ τὸ ἀπὸ τᾶς IN T, ἐπεὶ παρα τὰς ἐπιψαυούσας ἐντὶ αἱ ΠΡ, M 4. ἔλασσον δέ ἐστι τὸ ὑπὸ τᾶν ΠΧ, XP περιεχόμενον τοῦ ὑπὸ τᾶν MX, XA, ἐπεὶ καὶ ἃ XII τᾶς ΧΑ. ἔλασσον ἄρα ἐστὶν καὶ τὸ ἀπὸ τᾶς ΒΤ τετράγωνον τοῦ ἀπὸ τᾶς TN. ὥστε καὶ τὰ ἀπὸ τᾶν κχκαϑέτων τετράγωνα τᾶν ἀπὸ τᾶς τομᾶς ἐπὶ τὰν AT' ἀγομέναν ἐλάσσονά ἐντι τῶν ὑπὸ τῶν τμαμάτων τᾶς 4Γ περι- , - Ξ e , A , ἐχομένων. δῆλον ovv, Or. μείξων ἐντὶ διάμετρος ἁ I A. » M 2 A Ἁ 3 , - εἴ κα τὸ ἐπιπλατὺ σφαιροειδὲς ἐπιπέδῳ τμαϑῇ. τὰ μὲν ἄλλα τὰ αὐτὰ ἐσσείται, τᾶν δὲ διαμέτρων ἃ ἐλάσσων ἐσσείται & ἐναπολαφϑεῖσα ἐν τῷ σφαιροειδεῖ.
 
 ἐξ αὐτῶν δὲ φανερὸν ἐν πάντεσσι τοῖς σχημάτεσσιν.
 
 1. τὰ] τὰ δὲ F. 8. δέ] scripsi; δὴ F, uulgo. 4. ὁμοίως]
-syllab. ὡς per comp. F. δειχϑήσεται Nizzius. ὅ. τᾶν] (prim.) των F; corr. Torellius. 6. ἀγμέναν] scripsi; eyusvog F, uulgo; ἀγομένας A*, ed. Basil.; ἀγομέναν Torellius. 13.
-M4] MH FBC*. 156. ἃ] ἡ F;corr. Torellius. 18. τᾶν ἀπό] Torellius; τῶν απὸ F, uulgo. τᾶς] ταν FC*. 19. ελασσων F; corr. Torellius. ὑπὸ τῶν] Torellus; vxo τὰν Εἰ, uulgo.
+syllab. ὡς per comp. F. δειχϑήσεται Nizzius. ὅ. τᾶν]
+(prim.) των F; corr. Torellius. 6. ἀγμέναν] scripsi; eyusvog
+F, uulgo; ἀγομένας A*, ed. Basil.; ἀγομέναν Torellius. 13.
+M4] MH FBC*. 156. ἃ] ἡ F;corr. Torellius. 18. τᾶν ἀπό]
+Torellius; τῶν απὸ F, uulgo. τᾶς] ταν FC*. 19. ελασσων
+F; corr. Torellius. ὑπὸ τῶν] Torellus; vxo τὰν Εἰ, uulgo.
 
 περιέεχομενὰα F; corr. Torellius. 23. ἃ ἐλάσσων) scripsi; ἃ
 
@@ -8097,7 +8803,9 @@ M4] MH FBC*. 156. ἃ] ἡ F;corr. Torellius. 18. τᾶν ἀπό] Torellius; τ
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 350
 
-B T ad B 4 perpendicularis, e& ΗΝ lineae A4I' parallela sectionem coni acutianguli in ΝΟ puncto contingens. ducatur autem etiam M4 per X punctum lineae ΑΓ parallela. itaque eodem modo, quo antea"), demonstrabitur, quadrata linearum a sectione [cireum ΑΓ descripta] ad 4I" perpendicularium ductarum ad rectangula partibus lineae ΑΓ [ab ipsis effectis] comprehensa eandem rationem habere, quam B T? ad T.N*. hinc igitur adparet, sectionem esse coni acutianguli sectionem, cuius [altera] diametrus sit I'4 [Apollon. I, 21]. sed maiorem diametrum eam esse, demonstrandum est. est enim ΠΧ» XP: MX»« X4 — BT^: NT*, quoniam ΠΡ, M4 lineis contingentibus parallelae sunt [prop. 3]. sed IIX »« XP — M X »« X A, quia XII « X A.?)
+B T ad B 4 perpendicularis, e& ΗΝ lineae A4I' parallela sectionem coni acutianguli in ΝΟ puncto contingens. ducatur autem etiam M4 per X punctum lineae ΑΓ parallela. itaque eodem modo, quo antea"), demonstrabitur, quadrata linearum a sectione [cireum ΑΓ descripta] ad 4I" perpendicularium ductarum ad rectangula partibus lineae ΑΓ [ab ipsis effectis] comprehensa eandem rationem habere, quam B T? ad T.N*. hinc igitur adparet, sectionem esse coni acutianguli sectionem, cuius [altera] diametrus sit I'4 [Apollon. I, 21]. sed maiorem diametrum eam esse, demonstrandum est. est enim ΠΧ» XP: MX»« X4 — BT^: NT*, quoniam ΠΡ, M4 lineis contingentibus parallelae sunt
+[prop. 3]. sed IIX »« XP — M X »« X A, quia
+XII « X A.?)
 
 quare etiam B T? — T'N?. itaque etiam quadrata linearum a sectione ad AI' lineam perpendicularium ductarum minora sunt rectangulis partibus lineae ΑΓ comprehensis. adparet igitur, ΓΑ͂ maiorem esse diametrum.?)
 
@@ -8132,7 +8840,8 @@ om. F, uulgo. 25. πασι F, uulgo. τοῖς} τοι F. σχημα- τεσιν
 
 t€ .
 
-? - ? , ^ 3 M N e -w Ev τῷ ὀρϑογωνίῳ κωνοειδεῖ ἀπὸ παντὸς ὁτουοῦν
+? - ? , ^ 3 M N e -w
+Ev τῷ ὀρϑογωνίῳ κωνοειδεῖ ἀπὸ παντὸς ὁτουοῦν
 
 δαμείου τῶν ἐν τᾷ ἐπιφανείᾳ τοῦ κωνοειδέος τᾶν
 
@@ -8162,7 +8871,8 @@ scripsi; rou F, uulgo. 16. τᾶν ἀγομέναν Torellius. ἘΠ: αὐτ�
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 951
 
-lelis secentur, sectiones earum similes futuras esse. nam quadrata perpendicularium ad rectangula partibus [diametri] comprehensa easdem rationes habebunt.)
+lelis secentur, sectiones earum similes futuras esse. nam quadrata perpendicularium ad rectangula partibus
+[diametri] comprehensa easdem rationes habebunt.)
 
 XV.
 
@@ -8192,9 +8902,12 @@ r2
 358 ΠΕΡῚ K&NOEIAES9N ΚΑΙ ZoAIPOEIAESN.
 
 3 - -
-ἀχϑέντος γὰρ ἐπιπέδου διά vs τᾶς εὐθείας τᾶς ἐν 4 » 2 M - - - τῷ κωνοειδεῖ ἀγομένας διὰ τᾶς κορυφᾶς τοῦ κώνου τοῦ περιέχοντος τὸ κωνοειδὲς x«l διὰ τοῦ σαμείου. 8... ἃ q.d. uw) ep 9b e ANS , eid ἀφ οὐ ἄγεται ἃ ἐς αὐτὸ, ἃ τομὰ ἑσσείται ἀμβλυγω- νίου κώνου τομά, διάμετρος δὲ αὐτᾶς ἁ ἀπὸ τᾶς κο- ρυφᾶς τοῦ κώνου ἐν τῷ κωνοειδεῖ ἀγομένα. ἐν δὲ τᾷ τοῦ ἀμβλυγωνίου κώνου τομᾷ ἀπὸ παντὸς σαμείου τοῦ ἐπὶ τᾶς τομᾶς τᾶν ἀγομέναν εὐϑειᾶν παρὰ τὰν οὕτως ἀγμέναν γφαμμὲν αἱ μὲν ἐπὶ τὰ αὐτὰ ἀγομέναῖϊ; ἐφ᾽ & ἐστιν αὐτᾶς τὰ κυρτά, ἐχτὸς πίπτοντι, «t δὲ ἐπὶ ϑάτερα ἐντός. Εἴ κα τῶν κωνοειδέων δχημάτων ἐπίπεδον ἐφ- , 1 / N / 5 «ἡ d ^ e / απτήται μὴ véuvov τὸ κωνοειδές, x«9' ἕν μόνον ἁψέται σαμεῖον, καὶ τὸ διὰ τᾶς ἁφᾶς καὶ τοῦ ἄξονος ἐπέπε- δον ἀχϑὲν ὀρϑὸν ἐσσείται ποτὶ τὸ ἐπιψαῦον ἐπίπεδον. ἐφαπτέσϑω γάρ. εἰ δυνατόν, κατὰ πλείονα σαμεῖα. λαφϑέντων δὴ δύο σαμείων, x«9' ἃ ἁπτέται τὸ ἐπι- “ 3.1: ἂν , v xe. ) δ , ψαῦον ἐπίπεδον τοῦ κωνοειδέος, καὶ ἀφ᾽ ἑκατέρου M ' » , pei fas - 33-74 - ^ - παρὰ τὸν ἄξονα εὐϑειᾶν ἀχϑεισᾶν ἀπὸ τᾶν ἀχϑεισᾶν παρὰ τὸν ἄξονα ἐπίπεδον ἐκβληϑὲν ἤτοι διὰ τοῦ ἄξονος ἢ παρὰ τὸν ἄξονα ἐσσείται ἀγμένον. ὥστε τὰν τομὰν , , , κ᾿ DN Ἢ , , 2 - ποιήσει κώνου τομάν, καὶ τὰ σαμεῖα ἐσσούνται ἐν TG τοῦ κώνου τομᾷ, ἐπεὶ ἔν τε τᾷ ἐπιφανείᾳ ἐντὶ καὶ ἐν τῷ ἐπιπέδῳ. «& οὖν μεταξὺ τῶν σαμείων εὐϑεῖα ἐντὸς ἐσσείται τᾶς τοῦ κώνου rouGg' ὥστε καὶ τᾶς TOU κω- νοειδέος ἐπιφανείας ἐντὸς ἐσσείται. ἔστιν δὲ ἃ εὐϑεῖα
+ἀχϑέντος γὰρ ἐπιπέδου διά vs τᾶς εὐθείας τᾶς ἐν 4 » 2 M - - - τῷ κωνοειδεῖ ἀγομένας διὰ τᾶς κορυφᾶς τοῦ κώνου τοῦ περιέχοντος τὸ κωνοειδὲς x«l διὰ τοῦ σαμείου. 8... ἃ q.d. uw) ep 9b e ANS , eid ἀφ οὐ ἄγεται ἃ ἐς αὐτὸ, ἃ τομὰ ἑσσείται ἀμβλυγω- νίου κώνου τομά, διάμετρος δὲ αὐτᾶς ἁ ἀπὸ τᾶς κο- ρυφᾶς τοῦ κώνου ἐν τῷ κωνοειδεῖ ἀγομένα. ἐν δὲ τᾷ τοῦ ἀμβλυγωνίου κώνου τομᾷ ἀπὸ παντὸς σαμείου τοῦ ἐπὶ τᾶς τομᾶς τᾶν ἀγομέναν εὐϑειᾶν παρὰ τὰν οὕτως ἀγμέναν γφαμμὲν αἱ μὲν ἐπὶ τὰ αὐτὰ ἀγομέναῖϊ; ἐφ᾽ & ἐστιν αὐτᾶς τὰ κυρτά, ἐχτὸς πίπτοντι, «t δὲ ἐπὶ ϑάτερα ἐντός. Εἴ κα τῶν κωνοειδέων δχημάτων ἐπίπεδον ἐφ- , 1 / N / 5 «ἡ d ^ e / απτήται μὴ véuvov τὸ κωνοειδές, x«9' ἕν μόνον ἁψέται σαμεῖον, καὶ τὸ διὰ τᾶς ἁφᾶς καὶ τοῦ ἄξονος ἐπέπε- δον ἀχϑὲν ὀρϑὸν ἐσσείται ποτὶ τὸ ἐπιψαῦον ἐπίπεδον. ἐφαπτέσϑω γάρ. εἰ δυνατόν, κατὰ πλείονα σαμεῖα. λαφϑέντων δὴ δύο σαμείων, x«9' ἃ ἁπτέται τὸ ἐπι-
+“ 3.1: ἂν , v xe. ) δ , ψαῦον ἐπίπεδον τοῦ κωνοειδέος, καὶ ἀφ᾽ ἑκατέρου
+M ' » , pei fas - 33-74 - ^ - παρὰ τὸν ἄξονα εὐϑειᾶν ἀχϑεισᾶν ἀπὸ τᾶν ἀχϑεισᾶν παρὰ τὸν ἄξονα ἐπίπεδον ἐκβληϑὲν ἤτοι διὰ τοῦ ἄξονος ἢ παρὰ τὸν ἄξονα ἐσσείται ἀγμένον. ὥστε τὰν τομὰν , , , κ᾿ DN Ἢ , , 2 - ποιήσει κώνου τομάν, καὶ τὰ σαμεῖα ἐσσούνται ἐν TG τοῦ κώνου τομᾷ, ἐπεὶ ἔν τε τᾷ ἐπιφανείᾳ ἐντὶ καὶ ἐν τῷ ἐπιπέδῳ. «& οὖν μεταξὺ τῶν σαμείων εὐϑεῖα ἐντὸς ἐσσείται τᾶς τοῦ κώνου rouGg' ὥστε καὶ τᾶς TOU κω- νοειδέος ἐπιφανείας ἐντὸς ἐσσείται. ἔστιν δὲ ἃ εὐϑεῖα
 
-,9. κονοειδὲς F. 4. ἐς αὐτό] scripsi; ἐσαυτὰ F, uulgo; παρ᾽ αὐτάν Nizzius; ,aequidistans illi4^ Cr. 7. τομᾷ του F; corr. Torellius. 12. εφαπτεται ἘΠ; corr. Torellius. FT. ax] scripsi; δὲ F, uulgo; ,igitur* Cr. 19. ἀπό] scripsi; απὸ δὲ F, uulgo. 20. παρα] τᾶν mz«oc? 22. σαμεῖα] σα- supra m. 1 F. 23. ἐπεί] Nizzius; ἐπεὶ ov» F, uulgo.
+,9. κονοειδὲς F. 4. ἐς αὐτό] scripsi; ἐσαυτὰ F, uulgo; παρ᾽ αὐτάν Nizzius; ,aequidistans illi4^ Cr. 7. τομᾷ του F; corr. Torellius. 12. εφαπτεται ἘΠ; corr. Torellius. FT. ax] scripsi; δὲ F, uulgo; ,igitur* Cr. 19. ἀπό] scripsi; απὸ δὲ
+F, uulgo. 20. παρα] τᾶν mz«oc? 22. σαμεῖα] σα- supra m. 1 F. 23. ἐπεί] Nizzius; ἐπεὶ ov» F, uulgo.
 
 — m νος A
 
@@ -8220,7 +8933,8 @@ non secans, in uno solo puncto tanget, et planum per punctum contactus et axem d
 
 αὐτὰ ἐν τῷ ἐπιψαύοντι ἐπιπέδῳ, διότι καὶ τὰ σαμεῖα
 
-“ὔ Pid 2 , 3 , 3 , : A, -— TOU ἄρα ἐπιψαύοντος ἐπιπέδου ἐσσείται τι ἐντὸς τοῦ κωνοειδέος᾽ ὅπερ ἀδύνατον. ὑπέκειτο γὰρ μὴ τέμνειν. x«9' ἕν ἄρα μόνον ἁψέται σαμεῖον. ὅτι δὲ καὶ τὸ
+“ὔ Pid 2 , 3 , 3 , : A, -—
+TOU ἄρα ἐπιψαύοντος ἐπιπέδου ἐσσείται τι ἐντὸς τοῦ κωνοειδέος᾽ ὅπερ ἀδύνατον. ὑπέκειτο γὰρ μὴ τέμνειν. x«9' ἕν ἄρα μόνον ἁψέται σαμεῖον. ὅτι δὲ καὶ τὸ
 
 5 διὰ τᾶς ἁφᾶς καὶ τοῦ ἄξονος ἐπίπεδον ἀχϑὲν ὀρϑὸν
 
@@ -8268,7 +8982,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 961
 1) Zeitschr. f. Math., hist. Abth. XXV p. 47 nr. 4.
 
 8. τοῦ κωνοειδέος)] τοῦ μὲν xowv.? ἐσουνται F. 9. κονῶν
-F. 10. αἴ] deleo. 11. αἵ δὲ εὐϑείαι usque ad τᾶς διαμέτρου lin. 13 ego suppleui; om. F, uulgo. 14. ἐσουντα! F. 16. ἘΝ (alt.) προς per comp. F; corr. Torellius. 24. ABI'] Torellius; BI'F, uulgo.
+F. 10. αἴ] deleo. 11. αἵ δὲ εὐϑείαι usque ad τᾶς διαμέτρου lin. 13 ego suppleui; om. F, uulgo. 14. ἐσουντα! F. 16. ἘΝ (alt.) προς per comp. F; corr. Torellius. 24. ABI']
+Torellius; BI'F, uulgo.
 
 10
 
@@ -8288,7 +9003,8 @@ e - 3 τό, ἐν Q ἐντι αἱ KO, B4. δῆλον οὖν, ὅτι τὸ �
 
 71-0
 
-Ei κα τῶν σφαιροειδέων σχημάτων ὁποτερουοῦν Ds p e , 1 , ^ € 2 ^ , ἐπίπεδον ἁπτήται μὴ τέμνον τὸ σχῆμα, καϑ᾿ fv μόνον ἁψέται σαμεῖον, καὶ τὸ διὰ τᾶς ἁφᾶς καὶ τοῦ ἄξονος ἐπίπεδον ἀχϑὲν ὀρϑὸν ἐσσείται ποτὶ τὸ ἐπιψαῦον ἐπί- πεδον. ἁπτέσϑω γὰρ κατὰ πλείονα σαμεῖα. λαφϑέντων δὴ τῶν σαμείων, x«9' ἃ ἁπτέται τὸ ἐπίπεδον τοῦ σφαιροειδέος, καὶ ἀφ᾽ ἑκατέρου αὐτῶν παρὰ τὸν ἄξονα εὐθειᾶν ἀχϑεισᾶν καὶ διὰ τᾶν ἀχϑεισᾶν ἐπιπέδου ἐκ- βληϑέντος & τομὰ ἐσσείται ὀξυγωνίου κώνου τομά, καὶ τὰ σαμεῖα ἐσσούνται ἐν τᾷ τοῦ κώνου τομᾷ. ἃ τὰ 1 - , 2 P" 2 1 2 , ^^ ovv μεταξὺ τῶν σαμείων εὐϑεῖα ἐντὸς ἐσσείται vüg τοῦ κώνου τομᾶς. ὥστε καὶ τᾶς τοῦ σφαιροειδέος ἐπιφανείας ἐντὸς ἐσσείται. ἔστιν δὲ & εὐϑεῖα ἐν τῷ 2 , , / , ^ 1 - - EJ ἐπιψαύοντι ἐπιπέδῳ, διότι καὶ τὰ δαμεῖα. τοῦ OUV ἐπιψαύοντος ἐπιπέδου ἐσσείται τι ἐντὸς τοῦ σφαιρο-
+Ei κα τῶν σφαιροειδέων σχημάτων ὁποτερουοῦν
+Ds p e , 1 , ^ € 2 ^ , ἐπίπεδον ἁπτήται μὴ τέμνον τὸ σχῆμα, καϑ᾿ fv μόνον ἁψέται σαμεῖον, καὶ τὸ διὰ τᾶς ἁφᾶς καὶ τοῦ ἄξονος ἐπίπεδον ἀχϑὲν ὀρϑὸν ἐσσείται ποτὶ τὸ ἐπιψαῦον ἐπί- πεδον. ἁπτέσϑω γὰρ κατὰ πλείονα σαμεῖα. λαφϑέντων δὴ τῶν σαμείων, x«9' ἃ ἁπτέται τὸ ἐπίπεδον τοῦ σφαιροειδέος, καὶ ἀφ᾽ ἑκατέρου αὐτῶν παρὰ τὸν ἄξονα εὐθειᾶν ἀχϑεισᾶν καὶ διὰ τᾶν ἀχϑεισᾶν ἐπιπέδου ἐκ- βληϑέντος & τομὰ ἐσσείται ὀξυγωνίου κώνου τομά, καὶ τὰ σαμεῖα ἐσσούνται ἐν τᾷ τοῦ κώνου τομᾷ. ἃ τὰ 1 - , 2 P" 2 1 2 , ^^ ovv μεταξὺ τῶν σαμείων εὐϑεῖα ἐντὸς ἐσσείται vüg τοῦ κώνου τομᾶς. ὥστε καὶ τᾶς τοῦ σφαιροειδέος ἐπιφανείας ἐντὸς ἐσσείται. ἔστιν δὲ & εὐϑεῖα ἐν τῷ 2 , , / , ^ 1 - - EJ ἐπιψαύοντι ἐπιπέδῳ, διότι καὶ τὰ δαμεῖα. τοῦ OUV ἐπιψαύοντος ἐπιπέδου ἐσσείται τι ἐντὸς τοῦ σφαιρο-
 2. ποτί] scripsi; ez. F, uulgo; ἃ. Philol. Samfd. Minde-
 skrift. Haun. 1879 p. 19. , 9i] Scripsi; δὲ F, uulgo. 7. r6, ἐν] vo, s» F; corr. C. ὅτι] ὅτι καί A (non BC*), ed. Ba-
 
@@ -8298,13 +9014,17 @@ siL, Torellius. 10. (£' Torelhus. 11. ὁποτερουοῦν] scripsi; οπο
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 2363
 
-ad B perpendieularis, et [in ea] planum erigatur ad axem perpendieulare. hoe igitur sectionem circulum faciet, cuius centrum sit K [prop. 11, a—b]. sectio autem huius plani et plani contingentis circulum continget. itaque cum € K rectos angulos faciet [Eucl. IIT, 18]. quare ad planum, in quo sunt lineae KO, B4, perpendieularis erit [Eucl. XI def. 4]. adparet igitur, planum contingens ad idem planum perpendieulare esse, quoniam etiam lineae in eo positae [ad idem planum perpendiculares sunt. Eucl. XI, 18].
+ad B perpendieularis, et [in ea] planum erigatur ad axem perpendieulare. hoe igitur sectionem circulum faciet, cuius centrum sit K [prop. 11, a—b]. sectio autem huius plani et plani contingentis circulum continget. itaque cum € K rectos angulos faciet
+[Eucl. IIT, 18]. quare ad planum, in quo sunt lineae
+KO, B4, perpendieularis erit [Eucl. XI def. 4]. adparet igitur, planum contingens ad idem planum perpendieulare esse, quoniam etiam lineae in eo positae [ad idem planum perpendiculares sunt. Eucl. XI, 18].
 
 XVI.
 
 a) Si planum utramuis figurarum sphaeroideón tangit non secans figeuram, in uno solo puncto tanget, et planum per punetum contactus et axem ductum ad planum contingens perpendieulare erit.')
 
-tangat enim in pluribus punctis. sumptis igitur punetis, in quibus planum sphaeroides tangit, et ab utroque eorum lineis axi parallelis ductis et per ductas lineas plano posito sectio erit coni acutianguli sectio [prop. 11, c], et puncta in coni sectione erunt. itaque linea puncta iungens intra coni sectionem erit [Apollon. I, 10]. quare etiam intra superficiem conoidis erit. ea autem linea in plano contingenti est, quia etiam puncta [in eo sunt] itaque pars quaedam plani continmgentis intra sphaeroides erit. at non est; nam
+tangat enim in pluribus punctis. sumptis igitur punetis, in quibus planum sphaeroides tangit, et ab utroque eorum lineis axi parallelis ductis et per ductas lineas plano posito sectio erit coni acutianguli sectio
+[prop. 11, c], et puncta in coni sectione erunt. itaque linea puncta iungens intra coni sectionem erit
+[Apollon. I, 10]. quare etiam intra superficiem conoidis erit. ea autem linea in plano contingenti est, quia etiam puncta [in eo sunt] itaque pars quaedam plani continmgentis intra sphaeroides erit. at non est; nam
 
 1) Praef. p. 282, 16: ὅτε δὲ τὰ ἐπιψαύοντα ἐπίπεδα τοῦ
 
@@ -8336,7 +9056,8 @@ Ei κα τῶν κωνοειδέων ἢ τῶν σφαιροειδέων 6yn-μ
 
 , 2 y e i] ς M , , πεδα παραλληλὰα ἐπιψαύωντι, ἃ τὰς ἀφᾶς ἐπιζευγνυουσα εὐθεῖα διὰ τοῦ κέντρου τοῦ σφαιροειδέος πορευσέται.
 
-εἰ μὲν οὖν κα ποτ᾽ ὀρϑὰς τῷ ἄξονι τὰ ἐπίπεδα ἔωντι,. δῆλον. ἀλλ᾽ ἔστω μὴ ποτ᾽ ὀρϑάς. τὸ δὴ ἐπί- M ? A A ^ A Ll E [4 - -
+εἰ μὲν οὖν κα ποτ᾽ ὀρϑὰς τῷ ἄξονι τὰ ἐπίπεδα ἔωντι,. δῆλον. ἀλλ᾽ ἔστω μὴ ποτ᾽ ὀρϑάς. τὸ δὴ ἐπί-
+M ? A A ^ A Ll E [4 - -
 
 πεδον τὸ ἀχϑὲν διὰ τοῦ ἄξονος καὶ τᾶς ἀφᾶς τᾶς ἑτέρας ὀρϑὸν ἐσσείται ποτὶ τὸ ἐπιψαῦον ἐπίπεδον. ὥστε καὶ ποτὶ τὸ παράλληλον αὐτῷ. ἀναγκαῖον ἄρα
 
@@ -8516,11 +9237,13 @@ O, plani autem per centrum sphaeroides secantis sectio
 
 319 ΠΕΡῚ ΚΩΝΟΕΙΔΕΩ͂Ν ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩ͂Ν. ;
 
-κότος διὰ τοῦ κέντρου τὸ σφαιροειδὲς ἔστω τομὰ ἃ ΑΓ εὐϑεῖα. λελάφϑω δή τι καὶ ἄλλο σφαιροειδὲς ἴσον καὶ ὁμοῖον τούτῳ, καὶ τμαϑέντος αὐτοῦ διὰ τοῦ ἄξονος ἐπιπέδω τομὰ ἔστω ἃ ΕΖΗ Ν᾽ ὀξυγωνίου κώνου τομά, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σφαι- ροειδέος ἃ EH, καὶ κέντρον τὸ K. καὶ διὰ τοῦ Καὶ ἄχϑω ἃ ΖΝ γωνίαν ποιοῦσα τὰν Καὶ ἴσαν τᾷ Θ, ἀπὸ δὲ τᾶς ΖΝ ἐπίπεδον ἔστω ἀνεστακὸς ὀρϑὸν ποτὶ τὸ ἐπίπεδον, ἐν ᾧ ἐστιν & ΕΖΗΝ τομά. ἐντὶ δὴ δύο ὀξυγωνίων κώνων touc αἱ ABI'4, EZHN ἴσαι καὶ ὁμοίαι ἀλλάλαις. ἐφαρμόξοντι οὖν ἐπὶ ἀλλάλας, τε- ϑείσας τᾶς EH ἐπὶ τὰν Β4 καὶ τᾶς ΖΝ ἐπὶ τὰν AI. ἐφαρμόξει δὲ καὶ τὸ ἐπίπεδον τὸ κατα τὰν ΝΖ τῷ ἐπιπέδῳ τῷ κατὰ τὰν AI, ἐπεὶ ἀπὸ τᾶς αὐτᾶς
+κότος διὰ τοῦ κέντρου τὸ σφαιροειδὲς ἔστω τομὰ ἃ ΑΓ εὐϑεῖα. λελάφϑω δή τι καὶ ἄλλο σφαιροειδὲς ἴσον καὶ ὁμοῖον τούτῳ, καὶ τμαϑέντος αὐτοῦ διὰ τοῦ ἄξονος ἐπιπέδω τομὰ ἔστω ἃ ΕΖΗ Ν᾽ ὀξυγωνίου κώνου τομά, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σφαι- ροειδέος ἃ EH, καὶ κέντρον τὸ K. καὶ διὰ τοῦ Καὶ ἄχϑω ἃ ΖΝ γωνίαν ποιοῦσα τὰν Καὶ ἴσαν τᾷ Θ, ἀπὸ δὲ τᾶς ΖΝ ἐπίπεδον ἔστω ἀνεστακὸς ὀρϑὸν ποτὶ τὸ ἐπίπεδον, ἐν ᾧ ἐστιν & ΕΖΗΝ τομά. ἐντὶ δὴ δύο ὀξυγωνίων κώνων touc αἱ ABI'4, EZHN ἴσαι καὶ ὁμοίαι ἀλλάλαις. ἐφαρμόξοντι οὖν ἐπὶ ἀλλάλας, τε- ϑείσας τᾶς EH ἐπὶ τὰν Β4 καὶ τᾶς ΖΝ ἐπὶ τὰν
+AI. ἐφαρμόξει δὲ καὶ τὸ ἐπίπεδον τὸ κατα τὰν ΝΖ τῷ ἐπιπέδῳ τῷ κατὰ τὰν AI, ἐπεὶ ἀπὸ τᾶς αὐτᾶς
 
 γραμμᾶς ποτὶ τὸ αὐτὸ ἐπίπεδον ἀμφότερα ὀρϑά ἐντι.
 
-ἐφαρμόξει οὖν καὶ τὸ τμᾶμα τὸ ὑπὸ τοῦ ἐπιπέδου ἀποτεμνόμενον τοῦ κατὰ τὰν ΝΖ ἀπὸ τοῦ σφαιροει- δέος τὸ ἐπὶ τὰ αὐτὰ τῷ E τῷ ἑτέρῳ τμάματι τῷ ἀπο- τεμνομένῳ ἀπὸ τοῦ ἑτέρου δφαιροειδέος ὑπὸ τοῦ ἐπι- πέδου τοῦ κατὰ τὰν ΑΓ ἐπὶ τὰ αὐτὰ τῷ B, καὶ τὸ λοιπὸν τμᾶμα ἐπὶ τὸ λοιπόν, καὶ αἷ ἐπιφανείαι τῶν τμαμάτων ἐπὶ τὰς ἐπιφανείας. πάλιν δὲ καὶ τεϑείσας τὰς EH ἐπὶ τὰν B 4 οὕτως. ὥστε τὸ μὲν E κατὰ τὸ 4 κείσϑαι,. τὸ δὲ Η κατὰ τὸ B, τὰν δὲ μεταξυ τῶν N, Z δαμείων γραμμὰν ἐπὶ τὰν μεταξὺ τῶν 4, Γ σαμείων, δῆλον, ὡς αἵ τε τῶν ὀξυγωνίων κώνων τομαὶ
+ἐφαρμόξει οὖν καὶ τὸ τμᾶμα τὸ ὑπὸ τοῦ ἐπιπέδου ἀποτεμνόμενον τοῦ κατὰ τὰν ΝΖ ἀπὸ τοῦ σφαιροει- δέος τὸ ἐπὶ τὰ αὐτὰ τῷ E τῷ ἑτέρῳ τμάματι τῷ ἀπο- τεμνομένῳ ἀπὸ τοῦ ἑτέρου δφαιροειδέος ὑπὸ τοῦ ἐπι- πέδου τοῦ κατὰ τὰν ΑΓ ἐπὶ τὰ αὐτὰ τῷ B, καὶ τὸ λοιπὸν τμᾶμα ἐπὶ τὸ λοιπόν, καὶ αἷ ἐπιφανείαι τῶν τμαμάτων ἐπὶ τὰς ἐπιφανείας. πάλιν δὲ καὶ τεϑείσας τὰς EH ἐπὶ τὰν B 4 οὕτως. ὥστε τὸ μὲν E κατὰ τὸ 4 κείσϑαι,. τὸ δὲ Η κατὰ τὸ B, τὰν δὲ μεταξυ τῶν
+N, Z δαμείων γραμμὰν ἐπὶ τὰν μεταξὺ τῶν 4, Γ σαμείων, δῆλον, ὡς αἵ τε τῶν ὀξυγωνίων κώνων τομαὶ
 
 ἐφαρμοξοῦντι ἐπ ἀλλάλας, καὶ τὸ μὲν Ζ ἐπὶ τὸ Γ΄
 
@@ -8531,7 +9254,9 @@ O, plani autem per centrum sphaeroides secantis sectio
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 313
 
--sit linea 4I. sumatur igitur etiam aliud sphaeroides huie aequale et simile, et secto eo plano per axem posito sectio sit EZ HN coni aeutianguli sectio, diametrus autem eius et axis sphaeroidis EH [prop. 11, c] et centrum K. οὐ per K ducatur Z.N angulum K aequalem faciens angulo 6, et in Z N planum erigatur ad id planum perpendiculare, in quo est sectio EZ H N. itaque duae sectiones conorum acutiangulorum sunt inter se aequales et similes 4BI'Zi, EZHN. quare inter se congruunt, lineà EH in Bf lea posita et hnea ΖΝ in AI. et etiam planum in ΝΖ linea positum plano in linea ΑΓ. posito congruit, quoniam utrumque ab eadem linea ad idem planum perpendiculare est [p. 367 not. 2]. quare etiam segmentum plano in linea ΝΖ posito a sphaeroide abscisum in eadem parte positum, in quo est E punctum, alteri segmento congruit ab altero sphaeroide plano in linea AI' posito absceiso in eadem parte, in qua est B punctum, et reliquum segmentum reliquo, et superfieies segmentorum inter se. rursus autem etiam linea EH in linea B4 ita posita, αὖ E punctum in Z ponatur, H autem in B, linea autem N, Z puncta iungens in linea puncta 44, I' iungenti, adparet fore, ut et sectiones conorum acutiangulorum inter se congruant, et Z punctum in Γ᾽ cadat, et N punctum in A. eodem αλληλαις F, uulgo. ἐφαρμοξωντι F; corr. Torellius. αλλας
+-sit linea 4I. sumatur igitur etiam aliud sphaeroides huie aequale et simile, et secto eo plano per axem posito sectio sit EZ HN coni aeutianguli sectio, diametrus autem eius et axis sphaeroidis EH [prop. 11, c] et centrum K. οὐ per K ducatur Z.N angulum K aequalem faciens angulo 6, et in Z N planum erigatur ad id planum perpendiculare, in quo est sectio EZ H N. itaque duae sectiones conorum acutiangulorum sunt inter se aequales et similes 4BI'Zi, EZHN. quare inter se congruunt, lineà EH in Bf lea posita et hnea ΖΝ in AI. et etiam planum in ΝΖ linea positum plano in linea ΑΓ. posito congruit, quoniam utrumque ab eadem linea ad idem planum perpendiculare est [p. 367 not. 2]. quare etiam segmentum plano in linea ΝΖ posito a sphaeroide abscisum in eadem parte positum, in quo est E punctum, alteri segmento congruit ab altero sphaeroide plano in linea
+AI' posito absceiso in eadem parte, in qua est B punctum, et reliquum segmentum reliquo, et superfieies segmentorum inter se. rursus autem etiam linea
+EH in linea B4 ita posita, αὖ E punctum in Z ponatur, H autem in B, linea autem N, Z puncta iungens in linea puncta 44, I' iungenti, adparet fore, ut et sectiones conorum acutiangulorum inter se congruant, et Z punctum in Γ᾽ cadat, et N punctum in A. eodem αλληλαις F, uulgo. ἐφαρμοξωντι F; corr. Torellius. αλλας
 —. F; corr. Torellius. 12. τᾶς ZN| α ΖΝ F; corr. Torellius.
 183. ro κατὰ F. 15. ποτί] ὀρϑὰ ποτί Nizzius. ὀρϑα]
 scripsi; om. F, uulgo. 18. τὸ ἐπὶ τὰ αὐτὰ τῷ E| scripsi;
@@ -8548,7 +9273,8 @@ Torellius; & «Mea F, uulgo. 27. ἐφαρμοξοῦντι] scripsi;
 
 914 ΠΕΡῚ KONOEIAESN ΚΑΙ EoAIPOEIAEQ9N.
 
-τὸ κατὰ τὰν ΝΖ ἐφαρμόξει τῷ ἐπιπέδῳ τῷ κατὰ ταν AI, καὶ τῶν τμαμάτων τῶν ἀποτεμνομένων ὑπὸ τοῦ ἐπιπέδου τοῦ κατὰ τὰν ΝΖ τὸ μὲν ἐπὶ τὰ αὐτὰ τῷ Η ἐφαρμόξει τῷ τμάματι τῷ ἀποτεμνομένῳ ὑπὸ τοῦ ἐπιπέδου τοῦ κατὰ τὰν AI' ἐπὶ τὰ αὐτὰ τῷ B, τὸ δὲ ἐπὶ τὰ αὐτὰ τῷ E τῷ ἐπὶ τὰ αὐτὰ τῷ 4. ἐπεὶ δὲ τὸ αὐτὸ τμᾶμα ἐφ᾽ ἑκάτερον τῶν τμαμάτων ἐφαρμόξει, δῆλον, ὅτι ἴσα ἐντὶ τὰ τμάματα᾽ διὰ ταὐτὰ δὲ καὶ αἱ ἐπιφανείαι.
+τὸ κατὰ τὰν ΝΖ ἐφαρμόξει τῷ ἐπιπέδῳ τῷ κατὰ ταν
+AI, καὶ τῶν τμαμάτων τῶν ἀποτεμνομένων ὑπὸ τοῦ ἐπιπέδου τοῦ κατὰ τὰν ΝΖ τὸ μὲν ἐπὶ τὰ αὐτὰ τῷ Η ἐφαρμόξει τῷ τμάματι τῷ ἀποτεμνομένῳ ὑπὸ τοῦ ἐπιπέδου τοῦ κατὰ τὰν AI' ἐπὶ τὰ αὐτὰ τῷ B, τὸ δὲ ἐπὶ τὰ αὐτὰ τῷ E τῷ ἐπὶ τὰ αὐτὰ τῷ 4. ἐπεὶ δὲ τὸ αὐτὸ τμᾶμα ἐφ᾽ ἑκάτερον τῶν τμαμάτων ἐφαρμόξει, δῆλον, ὅτι ἴσα ἐντὶ τὰ τμάματα᾽ διὰ ταὐτὰ δὲ καὶ αἱ ἐπιφανείαι.
 
 i.
 
@@ -8562,7 +9288,8 @@ wipe ἑκάτερον F, uulgo; ἑκατέρῳ Torellus. 8. τὰ αὐτά B
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 315
 
-amodo etiam planum in linea ΝΖ positum plano in AT posito eongruit, et ex segmentis plano in ΝΖ posito abseisis id, quod in eadem parte est, in qua punctum 4, eongruit segmento plano in 4I" posito abseiso in eadem parte, in qua B, praeterea quod in eadem parte est, in qua est punctum E, ei, quod in eadem parte est, in qua z/. et quoniam idem segmentum utrique segmento congruit, adparet, segmenta aequalia esse, e£ eadem de causa etiam superficies.
+amodo etiam planum in linea ΝΖ positum plano in
+AT posito eongruit, et ex segmentis plano in ΝΖ posito abseisis id, quod in eadem parte est, in qua punctum 4, eongruit segmento plano in 4I" posito abseiso in eadem parte, in qua B, praeterea quod in eadem parte est, in qua est punctum E, ei, quod in eadem parte est, in qua z/. et quoniam idem segmentum utrique segmento congruit, adparet, segmenta aequalia esse, e£ eadem de causa etiam superficies.
 
 XIX.
 
@@ -8582,7 +9309,8 @@ corr. Barrowius. 20. τοῦ μέν] scripsi; onmi. F, uulgo. τομα) τομ�
 
 316 ΠΕΡῚ K9NOEIAEQ9N ΚΑῚ X$AIPOEIAE9N.
 
-B 4. πεσείται δὲ ἃ ἐπιφάνεια αὐτοῦ ἐκτὸς τοῦ Tud-ματος, ἐπεί ἐστιν ἤτοι κωνοειδὲς ἢ σφαιροειδὲς μὴ μεῖξον τοῦ ἡμίσεος τοῦ σφαιροειδέος. τοῦ δὴ κυλίέν- δρου τούτου ἀεὶ δίχα τεμνομένου ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, ἐσσείται ποτὲ τὸ καταλειπόμενον ἔλασσον τοῦ προτεϑέντος στερεοῦ μεγέϑεος. ἔστω δὴ τὸ κατα- λελειμμένον ἀπ᾽ αὐτοῦ κύλινδρος ὁ ἔχων βάσιν τὸν κύκλον τὸν περὶ διάμετρον τὰν ΑΓ , ἄξονα δὲ τὸν Ε4 ἐλάσσων τοῦ προτεϑέντος στερεοῦ μεγέϑεος. διαι- ρήσϑω δὴ & B ἐς τὰς ἴσας τᾷ E κατὰ τὰ P, O, II, E, καὶ ἀπὸ τᾶν διαιρεσίων ἄχϑων εὐϑείαι παρὰ τὰν ΑΓ ἔστε ποτὶ τὰν τοῦ κώνου τομάν, ἀπὸ δὲ τᾶν ἀχϑεισᾶν ἐπίπεδα ἀνεστακέτω ὀρϑὰ ποτὶ τὰν B 4. ἐσσούνται δὴ αἵ τομαὶ κύκλοι τὰ κέντρα ἐχόντες ἐπὶ τᾶς B. ἀφ᾽ ἑκάστου δὴ τῶν κύκλων δύο κυλένδροι ἀναγεγράφϑων, ἑκάτερος ἔχων ἄξονα ἴσον τῷ Ε 4,6 μὲν ἐπὶ τὰ αὐτὰ τοῦ κύκλου, ἐφ᾽ & ἐστι τὸ 24, ὃ δὲ ἐπὶ τὰ αὐτά, ἐφ᾽ & ἐστι τὸ B. ἐσσείται δή τι ἐν τῷ τμά- ματι σχῆμα στερεὸν ἐγγεγραμμένον ἐκ τῶν κυλίνδρων συγκείμενον τῶν ἐπὶ τὰ αὐτὰ ἀναγραφέντων, ἐφ᾽ ἅ ἐστι τὸ Zi, καὶ ἄλλο περιγεγθαμμένον ἐκ τῶν κυλίν- δρῶν συγκείμενον τῶν ἐπὶ τὰ αὐτὰ ἀναγραφέντων, ἐφ᾽ ἃ τὸ B ἐστιν. λοιπὸν δέ ἐστι δείξαι, ὅτι τὸ περιγεγραμμένον τοῦ ἐγγεγραμμένου ὑπερέχει ἐλάσσονι
+B 4. πεσείται δὲ ἃ ἐπιφάνεια αὐτοῦ ἐκτὸς τοῦ Tud-ματος, ἐπεί ἐστιν ἤτοι κωνοειδὲς ἢ σφαιροειδὲς μὴ μεῖξον τοῦ ἡμίσεος τοῦ σφαιροειδέος. τοῦ δὴ κυλίέν- δρου τούτου ἀεὶ δίχα τεμνομένου ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, ἐσσείται ποτὲ τὸ καταλειπόμενον ἔλασσον τοῦ προτεϑέντος στερεοῦ μεγέϑεος. ἔστω δὴ τὸ κατα- λελειμμένον ἀπ᾽ αὐτοῦ κύλινδρος ὁ ἔχων βάσιν τὸν κύκλον τὸν περὶ διάμετρον τὰν ΑΓ , ἄξονα δὲ τὸν Ε4 ἐλάσσων τοῦ προτεϑέντος στερεοῦ μεγέϑεος. διαι- ρήσϑω δὴ & B ἐς τὰς ἴσας τᾷ E κατὰ τὰ P, O,
+II, E, καὶ ἀπὸ τᾶν διαιρεσίων ἄχϑων εὐϑείαι παρὰ τὰν ΑΓ ἔστε ποτὶ τὰν τοῦ κώνου τομάν, ἀπὸ δὲ τᾶν ἀχϑεισᾶν ἐπίπεδα ἀνεστακέτω ὀρϑὰ ποτὶ τὰν B 4. ἐσσούνται δὴ αἵ τομαὶ κύκλοι τὰ κέντρα ἐχόντες ἐπὶ τᾶς B. ἀφ᾽ ἑκάστου δὴ τῶν κύκλων δύο κυλένδροι ἀναγεγράφϑων, ἑκάτερος ἔχων ἄξονα ἴσον τῷ Ε 4,6 μὲν ἐπὶ τὰ αὐτὰ τοῦ κύκλου, ἐφ᾽ & ἐστι τὸ 24, ὃ δὲ ἐπὶ τὰ αὐτά, ἐφ᾽ & ἐστι τὸ B. ἐσσείται δή τι ἐν τῷ τμά- ματι σχῆμα στερεὸν ἐγγεγραμμένον ἐκ τῶν κυλίνδρων συγκείμενον τῶν ἐπὶ τὰ αὐτὰ ἀναγραφέντων, ἐφ᾽ ἅ ἐστι τὸ Zi, καὶ ἄλλο περιγεγθαμμένον ἐκ τῶν κυλίν- δρῶν συγκείμενον τῶν ἐπὶ τὰ αὐτὰ ἀναγραφέντων, ἐφ᾽ ἃ τὸ B ἐστιν. λοιπὸν δέ ἐστι δείξαι, ὅτι τὸ περιγεγραμμένον τοῦ ἐγγεγραμμένου ὑπερέχει ἐλάσσονι
 
 2. ἐστιν} ἐστιν (comp.) δὲ F; corr. Torellius. 8. ἡμισεως
 F; corr. Torellius. 6. δὴ] scripsi; δὲ F, uulgo. καταλε- λιμμενον F. 7. 0] om. AB, ed. Basil, Torellius. 9. ελασ- σον Ἐς; corr. Torellius. διαιρεισϑὼ F. 10. τᾷ] τας Εἰ; corr.
@@ -8592,7 +9320,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 911
 
 "superficies autem eius extra segmentum cadet, quomiam est aut conoides aut sphaeroides [segmentum]!) non maius dimidia parte [totius] sphaeroidis [prop. : 15,a—b; prop.17]. hoc igitur eylindro semper deinceps in duas partes aequales diuiso planis ad axem
 |perpendieularibus, aliquando quod relinquitur, minus
-erii data magnitudine solida. itaque quod ex eo re-.linquitur, sit cylindrus basim habens circulum circum diametrum 4I' descriptum, axem autem E, [qui] minor [sit]?) data magnitudine solida. diuidatur igitur linea B Z/ in lineas lineae EZ/ aequales in punctis P, O, II, &?), et a punctis diuisionis lineae ducantur lineae A4I' parallelae usque ad sectionem coni, et in ductis lineis plana erigantur ad lineam Bf perpendieularia. sectiones igitur circuli erunt centra habentes in linea B Z. in singulis igitur circulis bini cylindri construantur uterque axem lineae E Z1 aequalem habentes, alter in eadem parte circuli, in qua est Z punctum, alter in eadem, in qua B. ergo in segmento figura quaedam solida inscripta erit ex cylindris composita in eandem partem constructis, in qua est punctum 4, et alia cireumsceripta ex cylindris composita in
+erii data magnitudine solida. itaque quod ex eo re-.linquitur, sit cylindrus basim habens circulum circum diametrum 4I' descriptum, axem autem E, [qui] minor [sit]?) data magnitudine solida. diuidatur igitur linea B Z/ in lineas lineae EZ/ aequales in punctis
+P, O, II, &?), et a punctis diuisionis lineae ducantur lineae A4I' parallelae usque ad sectionem coni, et in ductis lineis plana erigantur ad lineam Bf perpendieularia. sectiones igitur circuli erunt centra habentes in linea B Z. in singulis igitur circulis bini cylindri construantur uterque axem lineae E Z1 aequalem habentes, alter in eadem parte circuli, in qua est Z punctum, alter in eadem, in qua B. ergo in segmento figura quaedam solida inscripta erit ex cylindris composita in eandem partem constructis, in qua est punctum 4, et alia cireumsceripta ex cylindris composita in
 
 —Ó—— MÀ
 
@@ -8643,13 +9372,15 @@ lineae ΒΖ per quattuor diuidi posset, quia cylindrus ,,semper deinceps in duas
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 919
 
-eandem partem constructis,in qua est B. restat autem, ut demonstremus, figuram circumseriptam excedere inscriptam spatio minore, quam data magnitudo solida est. unusquisque igitur cylindrorum figurae inscriptae aequalis est cylindro in eodem circulo constructo in eandem partem, in qua est punctum B, uelut 9 H — 60 I, K 4- KM, et ceteri eodem modo. quare etiam omnes cylindri omnibus aequales sunt. adparet igitur, figuram eireumseriptam excedere inscriptam cylindro
+eandem partem constructis,in qua est B. restat autem, ut demonstremus, figuram circumseriptam excedere inscriptam spatio minore, quam data magnitudo solida est. unusquisque igitur cylindrorum figurae inscriptae aequalis est cylindro in eodem circulo constructo in eandem partem, in qua est punctum B, uelut 9 H — 60 I,
+K 4- KM, et ceteri eodem modo. quare etiam omnes cylindri omnibus aequales sunt. adparet igitur, figuram eireumseriptam excedere inscriptam cylindro
 |basim habenti eireulum cireum diametrum AT'de-
 scriptum, axem autem EZ. hic autem minor est data magnitudine solida.)
 
 XX.
 
-Dato segmento utriusuis conoideón absciso plano non ad axem perpendiculari, uel segmento utriusuis Sphaeroideón non maiore, quam est dimidia pars sphaeroidis, eodem modo absciso fieri potest, ut in
+Dato segmento utriusuis conoideón absciso plano non ad axem perpendiculari, uel segmento utriusuis
+Sphaeroideón non maiore, quam est dimidia pars sphaeroidis, eodem modo absciso fieri potest, ut in
 
 1) Ex hypothesi p. 376, 9. hoc autem fieri potest per
 E Eucl. X, 1; cfr. Quaest. Arch. p. 45.
@@ -8681,7 +9412,8 @@ ar /, ς , 2 , , τοῦ σφαιροειδέος ὁμοίως ἀποτετμ�
 
 μ᾽ 2 L4 M 3 M ^N Ἁ m" p M τὸ ἐπίπεδον τὸ ἀποτετμακὸς τὸ δοϑὲν τμᾶμα τοῦ uiv σχήματος τομὰ ἔστω ἃ 4ΒΓ κώνου τομά, τοῦ δὲ 3 , lod 3 , ' -» e 3 w ἐπιπέδου τοῦ ἀἁποτετμακότος TO τμᾶμα & I'4 εὐϑεῖα. ἐπεὶ οὖν ὑποκείται τὸ ἐπίπεδον τὸ ἀποτετμακὸς τὸ τμᾶμα μὴ εἶμεν ὀρϑὸν ποτὶ τὸν ἄξονα. ἁ τομὰ ἐσσεί-
 
-3 , , , , Ἁ Jv e ται ὀξυγωνίου κώνου rou«, διάμετρος δὲ αὐτᾶς & AT. ἔστω δὴ παράλληλος τᾷ AT ἃ ΦΥ͂ ἐπιψαύουσα τᾶς τοῦ κώνου touGg, ἐπιψαυέτω δὲ κατὰ τὸ B, καὶ ἀπὸ τᾶς O T ἀνεστακέτω ἐπίπεδον παράλληλον τῷ κατὰ τὰν AI" ἐπιψαύσει δὲ τοῦτο τοῦ σχήματος κατὰ τὸ B. καὶ εἰ μέν ἐστι τὸ τμᾶμα ὀρϑογωνίου κωνοειδέος. ἀπὸ τοῦ B ἄχϑω παρὰ τὸν ἄξονα & B 4, εἰ δὲ ἀμ-
+3 , , , , Ἁ Jv e ται ὀξυγωνίου κώνου rou«, διάμετρος δὲ αὐτᾶς & AT. ἔστω δὴ παράλληλος τᾷ AT ἃ ΦΥ͂ ἐπιψαύουσα τᾶς τοῦ κώνου touGg, ἐπιψαυέτω δὲ κατὰ τὸ B, καὶ ἀπὸ τᾶς O T ἀνεστακέτω ἐπίπεδον παράλληλον τῷ κατὰ τὰν AI" ἐπιψαύσει δὲ τοῦτο τοῦ σχήματος κατὰ τὸ
+B. καὶ εἰ μέν ἐστι τὸ τμᾶμα ὀρϑογωνίου κωνοειδέος. ἀπὸ τοῦ B ἄχϑω παρὰ τὸν ἄξονα & B 4, εἰ δὲ ἀμ-
 
 βλυγωνίου, ἀπὸ τᾶς χορυφᾶς τοῦ κώνου τοῦ περι- .
 
@@ -8698,7 +9430,8 @@ BA δίχα τὰν AI. ἐσσείται oov, τὸ uiv B χορυφα
 
 ualtus. ἐγγράψαι) εγγεγραψαι F. 3. συγκείμενον] των
 
-συγκειμενῶν F; corr. Torellius. 4. ἐγγραφέντος B. — 7. τμᾶμα] 510 F, ut lin. 9, 11, 18, 19. 10. 4814 ἘΣ corr. Nizzius. — 14.
+συγκειμενῶν F; corr. Torellius. 4. ἐγγραφέντος B. — 7. τμᾶμα]
+510 F, ut lin. 9, 11, 18, 19. 10. 4814 ἘΣ corr. Nizzius. — 14.
 AI) 'AT F; corr. "Torelius. 18. ἔστω δὴ παράλληλος τᾷ AI']
 
 om. F, uulgo; suppleuit Torellius, qui tamen δή omisit eb pro -
@@ -8713,7 +9446,8 @@ segmento figura solida inseribatur et alia cireumsceribatur ex cylindrorum frust
 
 inscriptam spatio minore, quam quaeuis data magnitudo solida est. — datum sit segmentum, quale dictum est. figura igitur alio plano per axem secta ad planum datum segmentum abscindens perpendiculari figurae sectio sib 4 BI' coni sectio, plani autem segmentum abseindentis linea I'A44. iam quoniam suppositum est, planum segmentum abscindens ad axem perpendieulare non esse, sectio erit coni acultianguli sectio, et diametrus eius linea A4 Γ΄.) sit igitur linea. 6 lineae AI' parallela coni sectionem contingens, et conlingat in puncto B, et in linea 7 erigatur planum plano in AI' posito parallelum. hoc igitur figuram in B puneto continget [prop. 16, b]. iam si est segmentum conoidis rectanguli, a B puncto ducatur B 4 axi parallela, sin [segmentum conoidis] obtusianguli, linea a uertice coni conoides comprehendentis ad B punetum dueta producatur [et sit] B, sin [segmen-
 itum] sphaeroidis, linea [a centro sphaeroidis| ad B
-dueta abscindatur [et sit] B Z.?) adparet igitur, lineam B. in duas parles aequales diuidere lineam 4 Γ΄.)
+dueta abscindatur [et sit] B Z.?) adparet igitur, lineam
+B. in duas parles aequales diuidere lineam 4 Γ΄.)
 
 1) U. propp. 12, 13, 14.
 
@@ -8744,14 +9478,17 @@ Basil, Torellius; ,erit igitur Cr.
 ἐπιπέδῳ ποτὶ τὸ ἐπίπεδον, ἐν ᾧ ἐστιν & τοῦ ὀξυγωνίου
 
 , , A - n" , | , , ὯΝ,
-χώνου τομα, διὰ τᾶς ἑτέρας διαμέτρου ἐόντος τοῦ E] , M * ; , δ ὩΣ » ἐπιπέδου. δυνατὸν ovv ἐστιν κύλινδρον svosiv ἄξονα ἔχοντα τὰν B 4, οὐ ἐν τᾷ ἐπιφανείᾳ ἐσσείται ἃ τοῦ 2 , ΄ ἢ LY , 1 ὀξυγωνίου κώνου touc περὶ διάμετρον τὰν AI. πε- σείται δὲ ἃ ἐπιφάνεια αὐτοῦ ἐχτὸς τοῦ τμάματος, P] nt » , ^4 , - ἐπεί ἐστιν ἤτοι κωνοειδέος ἢ σφαιροειδέος τμᾶμα, καὶ οὐ μεῖξόν ἐστιν τοῦ ἡμισέως τοῦ σφαιροειδέος. ἐδσεί- ται δή τις κυλίνδρου τόμος βάσιν μὲν ἔχων τὰν τοῦ ὀξυγωνίου κώνου τομὰν τὰν περὶ διάμετρον τὰν 4Γ,
+χώνου τομα, διὰ τᾶς ἑτέρας διαμέτρου ἐόντος τοῦ
+E] , M * ; , δ ὩΣ » ἐπιπέδου. δυνατὸν ovv ἐστιν κύλινδρον svosiv ἄξονα ἔχοντα τὰν B 4, οὐ ἐν τᾷ ἐπιφανείᾳ ἐσσείται ἃ τοῦ 2 , ΄ ἢ LY , 1 ὀξυγωνίου κώνου touc περὶ διάμετρον τὰν AI. πε- σείται δὲ ἃ ἐπιφάνεια αὐτοῦ ἐχτὸς τοῦ τμάματος,
+P] nt » , ^4 , - ἐπεί ἐστιν ἤτοι κωνοειδέος ἢ σφαιροειδέος τμᾶμα, καὶ οὐ μεῖξόν ἐστιν τοῦ ἡμισέως τοῦ σφαιροειδέος. ἐδσεί- ται δή τις κυλίνδρου τόμος βάσιν μὲν ἔχων τὰν τοῦ ὀξυγωνίου κώνου τομὰν τὰν περὶ διάμετρον τὰν 4Γ,
 
 7. επιφανειαι F. 9. τμάματος] sic F, ut lin. 10. 11.
 tov] (prius) addidi; om. F, uulgo. ἡμίσεος Torellius. 12. 07]
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 383
 
-itaque B punctum uertex segmenti erit, linea autem B4 axis.) quare data est coni acutianguli sectio cireum diametrum “41 descripta, et linea B4 a centro , erecta in plano ad id planum perpendieulari, in quo
+itaque B punctum uertex segmenti erit, linea autem
+B4 axis.) quare data est coni acutianguli sectio cireum diametrum “41 descripta, et linea B4 a centro , erecta in plano ad id planum perpendieulari, in quo
 | est seelio coni acutianguli, ita ut planum illud per
 
 alteram diametrum positum sit. fieri igitur potest,
@@ -8792,7 +9529,8 @@ E
 ? - :
 ὀξυγωνίων κώνων τομαὶ ὁμοίαι τᾷ περὶ τὰν AT διά- |
 
-ὠξτρον, ἐπεὶ παράλληλά ἐντι τὰ ἐπίπεδα. ἀφ᾽ ἑκάστας δὴ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς ἀναγεγράφϑων κυλίνδρου τόμοι δύο, ὁ μὲν ἐπὶ τὰ αὐτὰ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς τῷ 4, o δὲ ἐπὶ và αὐτὰ τῷ B, ἄξονα ἐχόντες ἴσον τῷ 4 E. ἐσσούνται δή τινα σχήματα στερεά, τὸ μὲν ἐγγεγραμμένον ἐν τῷ τμάματι, τὸ δὲ περιγεγραμμένον, ἐκ κυλίνδρου τόμων ἴσον ὕψος ἐχόντων συγκείμενα. λοιπὸν δέ ἐστι δείξαι. ὅτι τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγεγραμμένου ἐλάσσονι ὑπερέχει τοῦ προτεϑέντος, στερεοῦ μεγέϑεος. δειχ-
+ὠξτρον, ἐπεὶ παράλληλά ἐντι τὰ ἐπίπεδα. ἀφ᾽ ἑκάστας δὴ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς ἀναγεγράφϑων κυλίνδρου τόμοι δύο, ὁ μὲν ἐπὶ τὰ αὐτὰ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς τῷ 4, o δὲ ἐπὶ và αὐτὰ τῷ
+B, ἄξονα ἐχόντες ἴσον τῷ 4 E. ἐσσούνται δή τινα σχήματα στερεά, τὸ μὲν ἐγγεγραμμένον ἐν τῷ τμάματι, τὸ δὲ περιγεγραμμένον, ἐκ κυλίνδρου τόμων ἴσον ὕψος ἐχόντων συγκείμενα. λοιπὸν δέ ἐστι δείξαι. ὅτι τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγεγραμμένου ἐλάσσονι ὑπερέχει τοῦ προτεϑέντος, στερεοῦ μεγέϑεος. δειχ-
 
 ϑησέται δὲ ὁμοίως τῷ προτέρῳ, ὅτι τὸ περιγεγραμ-
 
@@ -8801,12 +9539,17 @@ p m" « 3 , € , —"- , μένον Gy1ru« TOU ἐγγεγραμμένου ὑ
 : .*
 
 1. οὖν] scripsi; μὲν F, uulgo; δή Nizzius.  ÓV/g«] ἀεὶ δίχα
-Nizzius. 7. 4B] AB F; corr. Torellius. 8. διαιρεσεῶν F, uulgo. 9. ευϑεια F; corr. B*. ἔστε] εσται F; corr.
-Torellius. 10. ανεστακοτων EF; corr. Torellius. Figura in F paullo aliter descripta est. 12. τμάματος] sic F, ut lin. 19. ἐσσούνται] scripsi; ἐσουνται F, uulgo. 14. ἀφ᾽ scripsi; ἐφ ἘΝ uulgo; ,in unaquaque'* Cr. ἑκαστης ἘΠ; corr. Torelliua.
+Nizzius. 7. 4B] AB F; corr. Torellius. 8. διαιρεσεῶν
+F, uulgo. 9. ευϑεια F; corr. B*. ἔστε] εσται F; corr.
+Torellius. 10. ανεστακοτων EF; corr. Torellius. Figura in
+F paullo aliter descripta est. 12. τμάματος] sic F, ut lin. 19.
+ἐσσούνται] scripsi; ἐσουνται F, uulgo. 14. ἀφ᾽ scripsi; ἐφ
+ἘΝ uulgo; ,in unaquaque'* Cr. ἑκαστης ἘΠ; corr. Torelliua.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 385
 
-igitur [semper deinceps] in duas aequales partes diuiso') planis parallelis plano in linea .4 I' posito, quod reliquum est, [aliquando] minus erit data magnitudine solida [Eucl. X, 1]. frustum basim habens sectionem eoni aeutianguli cireum diametrum A4TI' deseriptam, axem autem E, minus sit data magnitudine solida. diuidatur igitur linea 2/ B in partes lineae 4 E aequales, et ἃ punctis diuisionum ducantur lineae usque ad coni sectionem lineae A4I' parallelae, et in ductis lineis plana erigantur plano in AI' posito parallela. ergo haec [plana] superfieiem segmenti seeant, et orientur sectiones conorum acutiangulorum sectioni cireum diametrum 4 Γ΄ descriptae similes, quia plana parallela sunt [prop. 14 p. 354, 25]. iam ἴῃ singulis seetionibus conorum aeutiangulorum bina frusta cylindri construantur, alterum in eadem parte sectionis coni acutianguli, in qua est z/, alterum in eadem parte, in qua est B, axem habentia hneae Ζ E aequalem.  orientur igitur figurae quaedam solidae, altera segmento inscripta, altera circumscripta, ex cylindri frustis altitudinem aequalem habentibus compositae. restat autem, ut demonstremus, figuram cireumseriptam excedere inscriptam spatio minore, quam est data magnitudo solida. eodem autem modo, quo supra [prop. 19 p. 318], demonstrabitur, figuram cir-
+igitur [semper deinceps] in duas aequales partes diuiso') planis parallelis plano in linea .4 I' posito, quod reliquum est, [aliquando] minus erit data magnitudine solida [Eucl. X, 1]. frustum basim habens sectionem eoni aeutianguli cireum diametrum A4TI' deseriptam, axem autem E, minus sit data magnitudine solida. diuidatur igitur linea 2/ B in partes lineae
+4 E aequales, et ἃ punctis diuisionum ducantur lineae usque ad coni sectionem lineae A4I' parallelae, et in ductis lineis plana erigantur plano in AI' posito parallela. ergo haec [plana] superfieiem segmenti seeant, et orientur sectiones conorum acutiangulorum sectioni cireum diametrum 4 Γ΄ descriptae similes, quia plana parallela sunt [prop. 14 p. 354, 25]. iam ἴῃ singulis seetionibus conorum aeutiangulorum bina frusta cylindri construantur, alterum in eadem parte sectionis coni acutianguli, in qua est z/, alterum in eadem parte, in qua est B, axem habentia hneae Ζ E aequalem.  orientur igitur figurae quaedam solidae, altera segmento inscripta, altera circumscripta, ex cylindri frustis altitudinem aequalem habentibus compositae. restat autem, ut demonstremus, figuram cireumseriptam excedere inscriptam spatio minore, quam est data magnitudo solida. eodem autem modo, quo supra [prop. 19 p. 318], demonstrabitur, figuram cir-
 
 .cumseriptam excedere inscriptam frusto basim habenti
 
@@ -8814,7 +9557,8 @@ igitur [semper deinceps] in duas aequales partes diuiso') planis parallelis plan
 not. 3, sed cum mutari nequeat, hic quoque retinui Torellianam.
 
 15. ἀναγεγραφϑωντι F; corr. Torellius. 16. τᾶς] addidi; om. F,
-uulgo. 17. τῷ] (prius) to F; corr. Torellius. 18. ἐσσούνται) Scripsi; ἐσουνται F, uulgo. 22. ἐλασσον F; corr. Torellius.
+uulgo. 17. τῷ] (prius) to F; corr. Torellius. 18. ἐσσούνται)
+Scripsi; ἐσουνται F, uulgo. 22. ἐλασσον F; corr. Torellius.
 
 Archimedes, ed. Heiberg. I. 25
 
@@ -8858,7 +9602,8 @@ sit enim segmentum conoidis rectanguli plano abseisum ad axem perpendiculari, et
 construatur enim conus *97 dimidia parte maior cono, cuius basis est [cireulus] cireum diametrum .AT' descriptus, axis autem ΒΖ. sit autem etiam cylindrus basim habens circulum circum diametrum ATI' descriptum, axem autem B. erit igitur conus *F
 
 1) Cfr. p. 276, 12: διὰ τί, εἴ κα τοῦ ὀρϑογωνίου κώνοει-
-δέος τμάματα ἀποτμαϑῇ ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, τὸ ἀπο- τμαϑὲν τμᾶμα ἡμιόλιον ἐσσείται τοῦ κώνου τοῦ βάσιν ἔχοντος TOY: αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. et περὶ ἕλικ. praef.: ὅτι. δὲ τὸ ἀποτμαϑὲν τμᾶμα ἡμιόλιον ἐσσείται τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ὕψος ἴσον, δείξαι δεῖ.
+δέος τμάματα ἀποτμαϑῇ ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, τὸ ἀπο- τμαϑὲν τμᾶμα ἡμιόλιον ἐσσείται τοῦ κώνου τοῦ βάσιν ἔχοντος
+TOY: αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. et περὶ ἕλικ. praef.: ὅτι. δὲ τὸ ἀποτμαϑὲν τμᾶμα ἡμιόλιον ἐσσείται τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ὕψος ἴσον, δείξαι δεῖ.
 
 25*
 
@@ -8988,7 +9733,8 @@ Torellius. 25. Z2] ΖΕ F; corr. Torellius. 26. ἔσον τᾷ 4E usque δὰ �
 
 392 ΠΕΡῚ K€NOEIAE9N ΚΑΙ Z$ AIPOEIAEQN.
 
-4 E ποτὶ ἕκαστον τῶν κυλίνδρων τῶν ἐν và ἐγγεγραμ- μένῳ σχήματι ἄξονα ἐχόντων τὸν αὐτὸν ἕξει τοῦτον τὸν ἜΡΟΝ: ὃν & ἡμίσεια τᾶς διαμέτρου τᾶς βάσιος αὐτοῦ ποτὶ τὰν ἀνολελυμμέναων ἀπ᾽ αὐτᾶς μεταξὺ τᾶν AB, Β4 εὐϑειᾶν. καὶ πάντες οἱ κυλίνδροι οἱ ἐν τῷ κυλίνδρῳ, οὗ βάσις μέν ἐστιν ὁ κύκλος ὁ περὶ διάμε- τρον τὰν 4Γ, ἄξων δέ [ἐστιν] & 41 εὐϑεῖα, ποτὶ πάντας τοὺς κυλίνδρους τοὺς ἐν τῷ ἐγγεγραμμένῳ σχήματι τὸν αὐτὸν ἕξοῦντι λόγον, Ov πάσαι αἱ εὐθείαι αἱ ἐκ τῶν κέντρων τῶν κύκλων. οἵ ἐντι βασίες τῶν εἰρη- μένων κυλίνδρων. ποτὶ πάσας τὰς εὐϑείας τὰς ἀπο- λελαμμένας ἀπ᾽ αὐτᾶν μεταξὺ τᾶν AB, BA. αἱ δὲ εἰρημέναι εὐϑείαι τῶν εἰρημένων χωρὶς τᾶς 4 4 μειζό- veg ἐντὶ ἢ διπλασίαι. ὥστε καὶ οἱ κυλένδροι πάντες of ἐν τῷ κυλίνδρῳ, οὗ ἄξων ὁ AI; μειξόνες ἐντὶ ἢ διπλασίονι τοῦ ἐγγεγραμμένου σχήματος. πολλῷ ἄρα καὶ ὁ ὅλος κύλινδρος, οὗ ἄξων & 48. μείξων ἐντὶ ἢ διπλασίων τοῦ ἐγγεγραμμένου σχήματος. τοῦ δὲ WU κώνου ἦν διπλασίων. ἔλασσον ἄρα τὸ ἐγγεγραμμένον σχῆμα τοῦ ἃ κώνου" ὅπερ ἀδύνατον. ἐδείχϑη γὰρ ὁ μεῖξον. οὐκ ἄρα ἐστὶν μεῖξον τὸ κωνοειδὲς τοῦ "JU. κώνου. ὁμοίως δὲ οὐδὲ ἔλασσον. πάλιν γὰρ ἐγγε- γράφϑω τὸ σχῆμα, καὶ περιγεγράφϑω, ὥστε ὑπερέχειν ἕκαστον ἑκάστου ἐλάσσονι, ἥπερ ἁλίκῳ ὑπερέχει ὁ Ψ'
+4 E ποτὶ ἕκαστον τῶν κυλίνδρων τῶν ἐν và ἐγγεγραμ- μένῳ σχήματι ἄξονα ἐχόντων τὸν αὐτὸν ἕξει τοῦτον τὸν ἜΡΟΝ: ὃν & ἡμίσεια τᾶς διαμέτρου τᾶς βάσιος αὐτοῦ ποτὶ τὰν ἀνολελυμμέναων ἀπ᾽ αὐτᾶς μεταξὺ τᾶν
+AB, Β4 εὐϑειᾶν. καὶ πάντες οἱ κυλίνδροι οἱ ἐν τῷ κυλίνδρῳ, οὗ βάσις μέν ἐστιν ὁ κύκλος ὁ περὶ διάμε- τρον τὰν 4Γ, ἄξων δέ [ἐστιν] & 41 εὐϑεῖα, ποτὶ πάντας τοὺς κυλίνδρους τοὺς ἐν τῷ ἐγγεγραμμένῳ σχήματι τὸν αὐτὸν ἕξοῦντι λόγον, Ov πάσαι αἱ εὐθείαι αἱ ἐκ τῶν κέντρων τῶν κύκλων. οἵ ἐντι βασίες τῶν εἰρη- μένων κυλίνδρων. ποτὶ πάσας τὰς εὐϑείας τὰς ἀπο- λελαμμένας ἀπ᾽ αὐτᾶν μεταξὺ τᾶν AB, BA. αἱ δὲ εἰρημέναι εὐϑείαι τῶν εἰρημένων χωρὶς τᾶς 4 4 μειζό- veg ἐντὶ ἢ διπλασίαι. ὥστε καὶ οἱ κυλένδροι πάντες of ἐν τῷ κυλίνδρῳ, οὗ ἄξων ὁ AI; μειξόνες ἐντὶ ἢ διπλασίονι τοῦ ἐγγεγραμμένου σχήματος. πολλῷ ἄρα καὶ ὁ ὅλος κύλινδρος, οὗ ἄξων & 48. μείξων ἐντὶ ἢ διπλασίων τοῦ ἐγγεγραμμένου σχήματος. τοῦ δὲ WU κώνου ἦν διπλασίων. ἔλασσον ἄρα τὸ ἐγγεγραμμένον σχῆμα τοῦ ἃ κώνου" ὅπερ ἀδύνατον. ἐδείχϑη γὰρ ὁ μεῖξον. οὐκ ἄρα ἐστὶν μεῖξον τὸ κωνοειδὲς τοῦ "JU. κώνου. ὁμοίως δὲ οὐδὲ ἔλασσον. πάλιν γὰρ ἐγγε- γράφϑω τὸ σχῆμα, καὶ περιγεγράφϑω, ὥστε ὑπερέχειν ἕκαστον ἑκάστου ἐλάσσονι, ἥπερ ἁλίκῳ ὑπερέχει ὁ Ψ'
 
 3. βασεως F, uulgo. 4. αὐτοῦ) Nizzius; αὐτὰς F, uulgo.
 
@@ -8997,7 +9743,8 @@ Torellius. πάντες οὖν o[? 7. 4I] scripsi cum Cr.; pur
 
 Fs 4B Commandinus. 8. γεγραμμενω F; corr. AC. 10.
 
-ἐντὶ βασίες) scripsi; ev τὴ βασει εἰσ (cum comp. qv uel ww) F, uulgo (τῷ pro τη Torellius). 12. ἀπ᾽ αὐτᾶν] scripsi; «zo τὰς F, uulgo. 18. τᾶς} τὰν F; corr. Torellius. μειξὼν F; corr.
+ἐντὶ βασίες) scripsi; ev τὴ βασει εἰσ (cum comp. qv uel ww) F, uulgo (τῷ pro τη Torellius). 12. ἀπ᾽ αὐτᾶν] scripsi; «zo τὰς
+F, uulgo. 18. τᾶς} τὰν F; corr. Torellius. μειξὼν F; corr.
 Torellius. 15. οὗ scripsi; ov ὁ F, uulgo. 41] 4B Commandinus. 16. πολλῷ! delet Commandinus. 19. ελασσων
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 393
@@ -9031,7 +9778,8 @@ ed. Basil, Torellius.
 
 w ^ e - δχῆμα τοῦ Ψ κώνου. πάλιν δὲ ὁ πρῶτος κύλινδρος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ὁ ἔχων ἄξονα τὰν 4 Ε ποτὶ
 
-Ἁ - , ^ - , τὸν πρῶτον κύλινδρον τῶν £v τῷ περιγεγραμμένῳ P , A] * 3 Ἁ 5" P4 εἶ ^ σχήματι τὸν τὸν αὐτὸν ἔχοντα ἄξονα τὰν ΕΖ τὸν
+Ἁ - , ^ - , τὸν πρῶτον κύλινδρον τῶν £v τῷ περιγεγραμμένῳ
+P , A] * 3 Ἁ 5" P4 εἶ ^ σχήματι τὸν τὸν αὐτὸν ἔχοντα ἄξονα τὰν ΕΖ τὸν
 
 S Ἃ “7 τι A 93 Ἁ - , αὐτὸν ἔχει λόγον, Ov τὸ ἄπο τᾶς 42] τετράγωνον
 
@@ -9039,10 +9787,12 @@ S Ἃ “7 τι A 93 Ἁ - , αὐτὸν ἔχει λόγον, Ov τὸ ἄπο
 
 ΄ - 9 ^w , , Ἁ κύλινδρον τῶν ἐν τῷ περιγεγραμμένῳ σχήματι τὸν » A ' ' 314 P , e t ἔχοντα ἄξονα τὰν EZ τὸν αὐτὸν ἔχει λόγον, Ov ἃ 44 ποτὶ τὰν ΚΕ δυνάμει: οὗτος δέ ἐστιν Ó αὐτὸς τῷ, ὃν ἔχει ἃ B ποτὶ τὰν BE, καὶ τῷ, ὃν ἔχει ἁ 2.4 ποτὶ τὰν ΕΞ καὶ τῶν ἄλλων κυλίνδρων ἕκαστος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ἄξονα ἐχόντων ἴσον τᾷ 4Ε
 
-. ὦ δ , - Μ᾿ - ποτὶ ἕκαστον τῶν κυλίνδρων τῶν ἐν τῷ περιγεγραμ- » , 1 , er - μένῳ σχήματι ἄξονα ἐχόντων τὸν αὐτόν, ἕξει τοῦτον τὸν λόγον, ὃν ἁ ἡμίσεια τᾶς διαμέτρου τᾶς βάσιος αὐτοῦ ποτὶ τὰν ἀπολελαμμέναν ἀπ᾽ αὐτᾶς μεταξὺ τᾶν AB, Β4 εὐϑειᾶν. καὶ πάντες ovv οἱ κυλίνδροι of ἐν τῷ ὅλῳ κυλίνδρῳ, οὗ ἄξων ἐστὶν ἁ B εὐϑεῖα,
+. ὦ δ , - Μ᾿ - ποτὶ ἕκαστον τῶν κυλίνδρων τῶν ἐν τῷ περιγεγραμ- » , 1 , er - μένῳ σχήματι ἄξονα ἐχόντων τὸν αὐτόν, ἕξει τοῦτον τὸν λόγον, ὃν ἁ ἡμίσεια τᾶς διαμέτρου τᾶς βάσιος αὐτοῦ ποτὶ τὰν ἀπολελαμμέναν ἀπ᾽ αὐτᾶς μεταξὺ τᾶν
+AB, Β4 εὐϑειᾶν. καὶ πάντες ovv οἱ κυλίνδροι of ἐν τῷ ὅλῳ κυλίνδρῳ, οὗ ἄξων ἐστὶν ἁ B εὐϑεῖα,
 
 3. τὰν] την F; corr. Torellus. 8. τῶν] scripsi; rov F,
-uulgo. 9. τὸν τόν] scripsi; vov Εἰ, uulgo. ταν] scripsi; τὰ F, uulgo. 10. ἔχει] Torellius; εἰχὲ F, uulgo. 12. κυλίνδρῳ] κυλινδρων FACD*. τάν] vov (comp.) αν F. 18. τῶν] scripsi;
+uulgo. 9. τὸν τόν] scripsi; vov Εἰ, uulgo. ταν] scripsi; τὰ
+F, uulgo. 10. ἔχει] Torellius; εἰχὲ F, uulgo. 12. κυλίνδρῳ] κυλινδρων FACD*. τάν] vov (comp.) αν F. 18. τῶν] scripsi;
 
 τον F, uulgo. 16. ταν] τὰ F. ἃ] Torellius; o F, uulgo.
 18. ἴσον] Torellius; «ccv Εἰ, uulgo. 21. τᾶς διαμέτρου] om.
@@ -9064,7 +9814,8 @@ figura inscripta segmento minor est, et figura inscripta minor est figura circum
 
 . eylindrus primus totius cylindri axem habens z1 E ad
 
-primum cylindrum figurae circumseriptae eundem axem EZ habentem eandem rationem habet, quam
+primum cylindrum figurae circumseriptae eundem axem
+EZ habentem eandem rationem habet, quam
 
 AZ: 42 [p. 391 not. 2].
 
@@ -9152,7 +9903,8 @@ sit igitur conus Ψ dimidia parte maior hoc segmento [coni]. erit igitur frustum
 TOU κώνου: cfr. lin. 15.
 2) U. supra prop. 10 p 840, 8.
 
-19, 20; corr. Torellius. 18. τὸ τοῦ] scripsi; ro F, uulgo; τοῦ Torellius. κωνοξιδὲς F; corr. Torellius. 19. την αὐτὴν, utrumque per comp., F; corr. Torellius. 23. δή] scripsi; δὲ
+19, 20; corr. Torellius. 18. τὸ τοῦ] scripsi; ro F, uulgo; τοῦ
+Torellius. κωνοξιδὲς F; corr. Torellius. 19. την αὐτὴν, utrumque per comp., F; corr. Torellius. 23. δή] scripsi; δὲ
 
 F, uulgo. 21. σχῆμα] om. F; corr. Torellius.
 Archimedes, ed. Heiberg. I. 26
@@ -9203,7 +9955,11 @@ per comp. FB*. 28. ἐχόντων] egovra F; corr. B. ποτί] πρός
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 403
 
-habentibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali segmentum eonoidis conum 3 excedit [prop. 20]. et plana frustorum produeantur ad superficiem frusti basim habentis eandem, quam segmentum, et axem eundem. rursus igitur primum frustum totius frusti axem habens Z4 E ad primum frustum figurae inscriptae axem habens 4 E eandem rationem habet, quam 4415: Καὶ E. nam frusta eandem altitudinem habentia eandem rationem inter se habent, quam bases"), bases autem eorum, quoniam similes sunt coni acutianguli sectiones [prop. 14 coroll], eandem rationem habent, quam quadrata diametrorum suarum sibi respondentium [prop. 6 coroll.], et lineae 471, Καὶ E dimidiae sunt diametri sibi respondentes. est autem 4.41": KE?— B4: BE [quadr. parab. prop. 3], quoniam B4 diametro parallela est [p. 399 not. 2], et lineae 471, Καὶ E parallelae lineae in puncto B contingent. sed BZ:BE-— 44: ΕΞ [p. 3991 not. 4]. itaque primum frustum frusti totius ad primum frustum figurae inscriptae eandem rationem habebit, quam 441: ΕΞ. et ceterorum frustorum unumquodque eorum, quae in toto frusto sunt axem habentia lineae Ζ7 E aequalem, ad unumquodque frustum figurae inscriptae eundem axem habens eandem rationem habet, quam dimidia diametrus basium eius ad eam partem eius?) quae inter lineas 4B, B4 abscinditur.
+habentibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali segmentum eonoidis conum 3 excedit [prop. 20]. et plana frustorum produeantur ad superficiem frusti basim habentis eandem, quam segmentum, et axem eundem. rursus igitur primum frustum totius frusti axem habens
+Z4 E ad primum frustum figurae inscriptae axem habens
+4 E eandem rationem habet, quam 4415: Καὶ E. nam frusta eandem altitudinem habentia eandem rationem inter se habent, quam bases"), bases autem eorum, quoniam similes sunt coni acutianguli sectiones [prop. 14 coroll], eandem rationem habent, quam quadrata diametrorum suarum sibi respondentium [prop. 6 coroll.], et lineae 471, Καὶ E dimidiae sunt diametri sibi respondentes. est autem 4.41": KE?— B4: BE [quadr. parab. prop. 3], quoniam B4 diametro parallela est
+[p. 399 not. 2], et lineae 471, Καὶ E parallelae lineae in puncto B contingent. sed BZ:BE-— 44: ΕΞ
+[p. 3991 not. 4]. itaque primum frustum frusti totius ad primum frustum figurae inscriptae eandem rationem habebit, quam 441: ΕΞ. et ceterorum frustorum unumquodque eorum, quae in toto frusto sunt axem habentia lineae Ζ7 E aequalem, ad unumquodque frustum figurae inscriptae eundem axem habens eandem rationem habet, quam dimidia diametrus basium eius ad eam partem eius?) quae inter lineas 4B, B4 abscinditur.
 
 1) Cfr. prop. 10 p. 340.
 
@@ -9247,7 +10003,8 @@ E , 1 2 ἜΣ , , ,
 
 πέδῳ διὰ τοῦ ἄξονος τοῦ μὲν κωνοειδέος ἔστω τομὰ ἃ ΑΒΓ ὀρϑογωνίου κώνου τομά, διάμετρος δὲ αὐτᾶς ἃ B, τῶν δὲ ἐπιπέδων αἱ AZ, ΕΓ εὐϑείαι, τοῦ μὲν ὀρϑοῦ ποτὶ τὸν ἄξονα & ΕΓ, τοῦ δὲ μὴ ὀρϑοῦ à Z A. ἀξόνες δὲ ἔστων τῶν τμαμάτων αἱ BO, KA ἴσαι
 
-1: ὁμοίως] syll. ὡς per comp. Ε. 7. μειξων EF. 9. ελασσων UE 10. ἀποτμηματος F. 13. κε΄ Torellius. 15. ezorum-ϑεωντι ἘΠ, uulgo (τ pro & AB, ed. Basil), ἀποτματέωντι Torellius. 17. ἐσουνται F, uulgo. 18. ἀποτετμησϑω F; corr.
+1: ὁμοίως] syll. ὡς per comp. Ε. 7. μειξων EF. 9. ελασσων
+UE 10. ἀποτμηματος F. 13. κε΄ Torellius. 15. ezorum-ϑεωντι ἘΠ, uulgo (τ pro & AB, ed. Basil), ἀποτματέωντι Torellius. 17. ἐσουνται F, uulgo. 18. ἀποτετμησϑω F; corr.
 Torellius. τμάματα] 510 E ut lin. 14. 20. Post ἄξονος haec uerba habet F, uulgo: xol ἄλλῳ ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, sed adparet, delenda esse. nam conoides secandum
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 405
@@ -9262,11 +10019,13 @@ abseindantur enim a conoide aliquo rectangulo duo segmenta ita, ut dictum est. s
 
 1) Quia conus *9/ minor est figura inscripta.
 
-esse et perpendiculari et non perpendiculari plano, iam lin. 18—19: δύο τμάματα, ὡς εἰρήται (lin. 14—16) dictum est. quare Nizzius male post ἄξονα supplet: καὶ ἄλλῳ μὴ ὀρϑῷ ποτὶ vOv ἄξονα. 21. 4ΒΓῚ BI' F; corr. Torellius. 24. ἔστων] scripsi; soro F; ἔστωσαν AD, BC*.
+esse et perpendiculari et non perpendiculari plano, iam lin. 18—19: δύο τμάματα, ὡς εἰρήται (lin. 14—16) dictum est. quare
+Nizzius male post ἄξονα supplet: καὶ ἄλλῳ μὴ ὀρϑῷ ποτὶ vOv ἄξονα. 21. 4ΒΓῚ BI' F; corr. Torellius. 24. ἔστων] scripsi; soro F; ἔστωσαν AD, BC*.
 
 400 ΠΕΡῚ ΚΟΝΟΒΙΔΈΩΝ ΚΑῚ ΣΦΑΙΡΟΕΙΔΕΩΝ,
 
-ἀλλάλαις, κορυφαὶ δὲ τὰ B, Δ. δεικτέον, ὅτι ἴσον ἐστὶ τὸ τμᾶμα τοῦ κωνοειδέος, οὗ κορυφὰ τὸ Β, τῷ τμάματι τοῦ κωνοειδέος. οὗ κορυφὰ τὸ A. ἐπεὶ γὰρ ἀπὸ τᾶς αὐτᾶς ὀρϑογωνίου κώνου τομᾶς 5 δύο τμάματά ἐντι ἀφῃρημένα τό τε AAZ καὶ τὸ ΕΒΓ, καί ἐντι αὐτῶν oí διαμέτροι ἴσαι αἱ K 4, ΒΘ, ἴσον ἐστὶ τὸ τρίγωνον τὸ AAK τῷ EOB' δεδείκται γάρ, ὅτι τὸ 4412 τρίγωνον ἴσον ἐστὶ τῷ ΕΒΓ ΄ τρι- γώνῳ. ἄχϑω δὴ & AX κάϑετος ἐπὶ τὰν KA ἐκβλη- 10 ϑεῖδαν. καὶ ἐπεὶ ἴσαι αἱ ΒΘ, K A, ἴσαι καὶ αἵ ΕΘ, AX. ἔστω δὴ ἐν τῷ τμάματι, οὗ κορυφὰ τὸ B, κῶνος ἐγγεγραμμένος τὰν αὐτὰν βάσιν ἔχων τῷ τμάματι καὶ
+ἀλλάλαις, κορυφαὶ δὲ τὰ B, Δ. δεικτέον, ὅτι ἴσον ἐστὶ τὸ τμᾶμα τοῦ κωνοειδέος, οὗ κορυφὰ τὸ Β, τῷ τμάματι τοῦ κωνοειδέος. οὗ κορυφὰ τὸ A. ἐπεὶ γὰρ ἀπὸ τᾶς αὐτᾶς ὀρϑογωνίου κώνου τομᾶς 5 δύο τμάματά ἐντι ἀφῃρημένα τό τε AAZ καὶ τὸ ΕΒΓ, καί ἐντι αὐτῶν oí διαμέτροι ἴσαι αἱ K 4, ΒΘ, ἴσον ἐστὶ τὸ τρίγωνον τὸ AAK τῷ EOB' δεδείκται γάρ, ὅτι τὸ 4412 τρίγωνον ἴσον ἐστὶ τῷ ΕΒΓ ΄ τρι- γώνῳ. ἄχϑω δὴ & AX κάϑετος ἐπὶ τὰν KA ἐκβλη- 10 ϑεῖδαν. καὶ ἐπεὶ ἴσαι αἱ ΒΘ, K A, ἴσαι καὶ αἵ ΕΘ,
+AX. ἔστω δὴ ἐν τῷ τμάματι, οὗ κορυφὰ τὸ B, κῶνος ἐγγεγραμμένος τὰν αὐτὰν βάσιν ἔχων τῷ τμάματι καὶ
 
 —— —À— — — — — —À —À ......-.-.--.-...--..ν....... — — — — — — —
 
@@ -9286,7 +10045,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 401
 
 ΒΘ, K 4 inter se aequales, et uertices puncta B, Ζ. demonstrandum .est, segmentum conoidis, cuius uertex sit B, aequale esse segmento conoidis, cuius uertex sit 4.
 
-nam quoniam ab eadem sectione coni rectanguli duo segmenta abscisa sunt, 4.4Z et ΕΒΓ; et diametri eorum K 4, B aequales sunt, triangulum 44K aequale est triangulo EO B; nam demonstratum est, triangulum A4 4Z aequale esse triangulo E B I'[prop.3].") ducatur igitur linea 4X ad productam lineam Καὶ ἡ perpendicularis. et quoniam ΒΘ — Καὶ 4, erit etiam EO0 — AX.?) inscribatur igitur segmento, cuius uertex est B, conus eandem basim habens, quam segmentum, et eundem axem, et segmento, cuius uertex est 4, segmentum coni eandem basim habens, quam seg-
+nam quoniam ab eadem sectione coni rectanguli duo segmenta abscisa sunt, 4.4Z et ΕΒΓ; et diametri eorum K 4, B aequales sunt, triangulum 44K aequale est triangulo EO B; nam demonstratum est, triangulum A4 4Z aequale esse triangulo E B I'[prop.3].") ducatur igitur linea 4X ad productam lineam Καὶ ἡ perpendicularis. et quoniam ΒΘ — Καὶ 4, erit etiam
+EO0 — AX.?) inscribatur igitur segmento, cuius uertex est B, conus eandem basim habens, quam segmentum, et eundem axem, et segmento, cuius uertex est 4, segmentum coni eandem basim habens, quam seg-
 
 1) Et BO, KA diametri (prop. 11, a) sectionum bases in
 que partes aequales diuidunt (prop. 3 p. 302,9); tum u. Eucl.
@@ -9305,7 +10065,9 @@ uulgo. 6. αὐτῶν αἴ] scripsi; «£ om. F, uulgo. 14. απο- vunuc F, u
 
 A08 ΠΕΡῚ KS9NOEIAESN ΚΑῚ ZoAIPOEIAESN.
 
-ματι καὶ ἄξονα τὸν αὐτόν. ἄχϑω δὲ ἀπὸ τοῦ A4 κάϑετος ἐπὶ τὰν 42 ἁ AM. ἐσσείται δὴ αὐτὰ ὕψος τοῦ ἀποτμάματος τοῦ χώνου, οὗ xogvQ& τὸ ΖΔ. τὸ δὲ ἀπότμαμα τοῦ κώνου, οὗ xogug& τὸ 4, καὶ ὃ κῶνος. οὗ χορυφὰ τὸ B, τὸν συγκείμενον λόγον ἔχοντι ποτ᾽ ἄλλαλα ἔκ τε τοῦ τῶν βασίων λόγου καὶ ἐκ τοῦ τῶν ὑψέων. τὸν συγκείμενον οὖν ἔχοντι λόγον ἔκ τε τοῦ, ὃν ἔχει τὸ περιεχόμενον χωρίον ὑπὸ τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς τᾶς περὶ διάμετρον τὰν AZ ποτὶ τὸν κύκλον τὸν περὶ διάμετρον τὰν EI', καὶ ἐκ τοῦ, ὃν ἔχει ἃ ΜΔ ποτὶ τὰν ΒΘ. τὸ δὲ χωρίον τὸ περι- ἐχόμενον ὑπὸ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς ποτὶ τὸν αὐτὸν κύκλον τὸν αὐτὸν ἔχει λόγον, ὃν τὸ πε- ριεχόμενον ὑπὸ τᾶν διαμέτρων ποτὶ τὸ τετράγωνον τὸ ἀπὸ v&üg EI' [ἔχει καὶ τὸ ἀπότμημα τοῦ κώ- νου, οὗ χορυφὰ τὸ 4, πρὸς τὸν κῶνον, οὗ χορυφὰ τὸ B, τὸν συγκείμενον λόγον ἔκ τε τοῦ, ὃν ἔχει ἁ ΚΑ ποτὶ τὰν EO, καὶ τοῦ. ὃν ἔχει & ΜΖ ποτὶ τὰν BO: & μὲν γὰρ ΚΑ ἡμίσεά ἐντι τᾶς διαμέτρου τᾶς βάσιος τᾶς τοῦ ἀποτμήματος τοῦ κώνου, οὗ κορυφὰ τὸ 4, & δὲ EO ἡμίσεα τᾶς διαμέτρου τᾶς βάσεως τοῦ κώνου, «t δὲ 4M, BO ὕψεά ἐντι αὐτῶν. ἔχει δὲ ἃ AM ποτὶ τὰν ΒΘ τὸν αὐτὸν λόγον, ὃν καὶ ποτὶ τὰν ΚΑ, ἐπεὶ ἃ ΒΘ ἴση ἐστὶ τᾷ Καὶ 4. ἔχει δὲ καὶ ἃ AM ποτὶ τὰν K 4, ὃν ἃ ΧΑ ποτὶ τὰν AK]. ἔχοι οὖν κα καὶ τὸ ἀπότμαμα τοῦ κώνου ποτὶ τὸν κῶνον τὸν συγ- κείμενον λόγον ἔκ vs τοῦ, ὃν ἔχει & AK ποτὶ τὰν
+ματι καὶ ἄξονα τὸν αὐτόν. ἄχϑω δὲ ἀπὸ τοῦ A4 κάϑετος ἐπὶ τὰν 42 ἁ AM. ἐσσείται δὴ αὐτὰ ὕψος τοῦ ἀποτμάματος τοῦ χώνου, οὗ xogvQ& τὸ ΖΔ. τὸ δὲ ἀπότμαμα τοῦ κώνου, οὗ xogug& τὸ 4, καὶ ὃ κῶνος. οὗ χορυφὰ τὸ B, τὸν συγκείμενον λόγον ἔχοντι ποτ᾽ ἄλλαλα ἔκ τε τοῦ τῶν βασίων λόγου καὶ ἐκ τοῦ τῶν ὑψέων. τὸν συγκείμενον οὖν ἔχοντι λόγον ἔκ τε τοῦ, ὃν ἔχει τὸ περιεχόμενον χωρίον ὑπὸ τᾶς τοῦ ὀξυγω- νίου κώνου τομᾶς τᾶς περὶ διάμετρον τὰν AZ ποτὶ τὸν κύκλον τὸν περὶ διάμετρον τὰν EI', καὶ ἐκ τοῦ, ὃν ἔχει ἃ ΜΔ ποτὶ τὰν ΒΘ. τὸ δὲ χωρίον τὸ περι- ἐχόμενον ὑπὸ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς ποτὶ τὸν αὐτὸν κύκλον τὸν αὐτὸν ἔχει λόγον, ὃν τὸ πε- ριεχόμενον ὑπὸ τᾶν διαμέτρων ποτὶ τὸ τετράγωνον τὸ ἀπὸ v&üg EI' [ἔχει καὶ τὸ ἀπότμημα τοῦ κώ- νου, οὗ χορυφὰ τὸ 4, πρὸς τὸν κῶνον, οὗ χορυφὰ τὸ B, τὸν συγκείμενον λόγον ἔκ τε τοῦ, ὃν ἔχει ἁ ΚΑ ποτὶ τὰν EO, καὶ τοῦ. ὃν ἔχει & ΜΖ ποτὶ τὰν
+BO: & μὲν γὰρ ΚΑ ἡμίσεά ἐντι τᾶς διαμέτρου τᾶς βάσιος τᾶς τοῦ ἀποτμήματος τοῦ κώνου, οὗ κορυφὰ τὸ 4, & δὲ EO ἡμίσεα τᾶς διαμέτρου τᾶς βάσεως τοῦ κώνου, «t δὲ 4M, BO ὕψεά ἐντι αὐτῶν. ἔχει δὲ ἃ
+AM ποτὶ τὰν ΒΘ τὸν αὐτὸν λόγον, ὃν καὶ ποτὶ τὰν ΚΑ, ἐπεὶ ἃ ΒΘ ἴση ἐστὶ τᾷ Καὶ 4. ἔχει δὲ καὶ ἃ AM ποτὶ τὰν K 4, ὃν ἃ ΧΑ ποτὶ τὰν AK]. ἔχοι οὖν κα καὶ τὸ ἀπότμαμα τοῦ κώνου ποτὶ τὸν κῶνον τὸν συγ- κείμενον λόγον ἔκ vs τοῦ, ὃν ἔχει & AK ποτὶ τὰν
 
 1. δέ] δὲ καί D (non BC*); ed. Basil, Torellius. 2, δή]
 Torellius; δὲ F, uulgo. 8. 4] 4 F. 5. εχωντι F; corr. D. ποτι ταλλαλα F. 11. MA] scripsi; NA FBC*; ΛΜ ed. Basil,
@@ -9315,7 +10077,8 @@ Torellius. In figura lineas ZII, AII et litteras O, II addidi.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 409
 
-mentum, et eundem axem. ducatur autem ab ^4 puncto linea ΑΜ ad lineam .4Z perpendicularis. ea igitur altitudo erit segmenti coni, cuius uertex est 4.") segmentum autem coni, euius uertex est 74, et conus, cuius uertex est B, eam inter se rationem habent, quae composita est ex ratione basium et ratione altitudinum.?) habent igitur rationem compositam ex ratione, quam habet spatium comprehensum sectione coni aeutianguli [prop. 12] cireum diametrum 4Ζ descripta ad circulum [prop. 11,a] cireum diametrum EI' descriptum, et ratione M4: BO. sed spatium sectione coni aeutianguli comprehensum ad eundem cireulum eandem rationem habet, quam rectangulum diametris [illius] comprehensum ad EI* [prop. 5].?) quare etiam segmentum coni ad conum rationem ha-
+mentum, et eundem axem. ducatur autem ab ^4 puncto linea ΑΜ ad lineam .4Z perpendicularis. ea igitur altitudo erit segmenti coni, cuius uertex est 4.") segmentum autem coni, euius uertex est 74, et conus, cuius uertex est B, eam inter se rationem habent, quae composita est ex ratione basium et ratione altitudinum.?) habent igitur rationem compositam ex ratione, quam habet spatium comprehensum sectione coni aeutianguli [prop. 12] cireum diametrum 4Ζ descripta ad circulum [prop. 11,a] cireum diametrum
+EI' descriptum, et ratione M4: BO. sed spatium sectione coni aeutianguli comprehensum ad eundem cireulum eandem rationem habet, quam rectangulum diametris [illius] comprehensum ad EI* [prop. 5].?) quare etiam segmentum coni ad conum rationem ha-
 
 1) Quia à uertice 4 ad basim perpendicularis ducta est
 (u. quadr. parab. 17 extr.)
@@ -9349,17 +10112,21 @@ AX: ἴσα γάρ ἐστιν ἃ AX τᾷ EO" καὶ ἐκ τοῦ, ὃν ἔ
 20
 
 τραγώνοις τοῖς ἀπὸ τῶν ἀξόνων αὐτῶν.
-2 , N ^ ? , , , ἀποτετμάσϑω γὰρ τοῦ ὀρϑογωνίου κωνοειδέος δύο τμάματα, ὡς ἔτυχεν. ἔστω δὲ τῷ μὲν τοῦ ἑτέρου τμάματος ἄξονι ἴσα ἃ K, τῷ δὲ τοῦ ἑτέρου ἴσα ἁ A. δεικτέον, ὅτι τὰ τμάματα τὸν αὐτὸν ἔχοντι λόγον 2 Pd -" 2 ᾿ -“ ποτ΄ ἀλλαλα τοῖς ἀπὸ τὰν K, 4 τετραγῶνοις. τμαϑέντος δὴ τοῦ κωνοειδέος ἐπιπέδῳ διὰ τοῦ
+2 , N ^ ? , , , ἀποτετμάσϑω γὰρ τοῦ ὀρϑογωνίου κωνοειδέος δύο τμάματα, ὡς ἔτυχεν. ἔστω δὲ τῷ μὲν τοῦ ἑτέρου τμάματος ἄξονι ἴσα ἃ K, τῷ δὲ τοῦ ἑτέρου ἴσα ἁ A. δεικτέον, ὅτι τὰ τμάματα τὸν αὐτὸν ἔχοντι λόγον
+2 Pd -" 2 ᾿ -“ ποτ΄ ἀλλαλα τοῖς ἀπὸ τὰν K, 4 τετραγῶνοις. τμαϑέντος δὴ τοῦ κωνοειδέος ἐπιπέδῳ διὰ τοῦ
 
 ΤΑ ΧΑ Τ RV. 2. ἕτερος} scripsi; ex F, uulgo. 3. τᾶς] της ἘΠ; corr. Torellius. προς per comp. Εἰ; corr. Torellius, ut lin. 4 bis. τᾶς AK] τῆς AN F, της AK ed. Basil. ; corr. Torellius. 4. AM] AK FVD. 5. AK] AN F; corr.
 AB. AM] AK F; corr. AB. καί vo ov F; corr. Torellius.
-AM] AN F; corr. AB. . &. vor F; corr. Torellius. 7. απο- τμημα F. 10. ἁἀποτμήματος FE; corr. Torellius. 19. «s' Torellius. 16. αὐτῶν] αὐτὴσ cum comp. ov supra c Εἰ; αὐτοῖς ed. Basil. corr. ΟἿ, 17. ἀποτετμησϑω F, ut lin. 14; corr. Torellius. 18. τῷ] r« F; corr. B* D. 19. K] AK FBC*. 4] 44 FBC*.
+AM] AN F; corr. AB. . &. vor F; corr. Torellius. 7. απο- τμημα F. 10. ἁἀποτμήματος FE; corr. Torellius. 19. «s'
+Torellius. 16. αὐτῶν] αὐτὴσ cum comp. ov supra c Εἰ; αὐτοῖς ed. Basil. corr. ΟἿ, 17. ἀποτετμησϑω F, ut lin. 14; corr. Torellius. 18. τῷ] r« F; corr. B* D. 19. K] AK
+FBC*. 4] 44 FBC*.
 
 puD--———— — IE
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 411
 
-bebit compositam ex A4K:.4X (nam AX — ΕΘ)" et 4M: ΒΘ. altera autem harum rationum, AK : A X, aequalis est rationi 4K:.4M.*) itaque segmentum [coni] ad conum eam rationem habet, quam
+bebit compositam ex A4K:.4X (nam AX — ΕΘ)" et 4M: ΒΘ. altera autem harum rationum, AK : A X, aequalis est rationi 4K:.4M.*) itaque segmentum
+[coni] ad conum eam rationem habet, quam
 
 AK: AM AM : BO.
 
@@ -9378,7 +10145,9 @@ abscindantur enim a conoide rectangulo duo segmenta quouis modo sumpta, et axi a
 secto igitur conoide plano per axem posito segmenti
 
 1) U. p. 406, 10. Ducatur AII X AX et ZII —— AII. erit
-ZII minor diametrus ellipsis, cuius maior diametrus est AZ (prop. 12). et (Eucl. VI, 2) ZO: OII—— ZK:K4-—1. sed OII — AX (Eucl. I, 34) — ΘΕ. quare erit ZI] — EI. itaque A4Z»«ZII: EI? — AZ: EUL— AK: EO — AK:4AX.
+ZII minor diametrus ellipsis, cuius maior diametrus est AZ
+(prop. 12). et (Eucl. VI, 2) ZO: OII—— ZK:K4-—1. sed
+OII — AX (Eucl. I, 34) — ΘΕ. quare erit ZI] — EI. itaque A4Z»«ZII: EI? — AZ: EUL— AK: EO — AK:4AX.
 
 2) Nam trianguü MK^A, AK X similes sunt; tum u. Eucl,
 
@@ -9402,7 +10171,9 @@ E i
 
 Ν -»"“Ὕ. ^ τὸν ἄξονα. τὸ δὴ τμᾶμα τοῦ κωνοειδέος τὸ βάσιν b » 1 , 1 4 , 1 μὲν ἔχον τὸν xvxÀov τὸν περὶ διάμετρον τὰν .AI, ἄξονα δὲ τὰν B4 ἴσον ἐστὶ τῷ τμάματι τῷ ἄξονα ἔχοντι
 4 4
-2 m 4 5 € » " ἴσον τῷ K. εἰ uiv ovv καὶ & K ica ἐσεὺ πὰ A, / ci ^ ^ -w ; 2 , $44/ φανερὸν. ovr, καὶ τὰ τμαματα ἴσα ἑσσουνται ἀλλάλοις. ἑκάτερον γὰρ αὐτῶν ἴσον τῷ αὐτῷ. καὶ τὰ τετρά- N $ “-π » » 9.7 ^ 95 ἐς δ - γωνα τὰ ἀπὸ τᾶν K, 4 icc ὥστε τὸν αὐτὸν ἕξοῦντι λόγον τὰ τμάματα τοῖς τετραγώνοις τοῖς ἀπὸ τῶν ἀξόνων. εἰ δὲ μὴ ἴσα ἐστὶν ἃ 4 τᾷ K, ἔστω ἃ 4 ἴσα τᾷ ΒΘ. καὶ διὰ τοῦ Θ᾽ ἐπίπεδον ἄχϑω ὀρϑὸν ποτὶ M N Ἁ ἡ m Ν , p A , τὸν ἄξονα. τὸ δὴ τμᾶμα τὸ βασιν ἔχον τὸν κύκλον
+2 m 4 5 € » " ἴσον τῷ K. εἰ uiv ovv καὶ & K ica ἐσεὺ πὰ A, / ci ^ ^ -w ; 2 , $44/ φανερὸν. ovr, καὶ τὰ τμαματα ἴσα ἑσσουνται ἀλλάλοις. ἑκάτερον γὰρ αὐτῶν ἴσον τῷ αὐτῷ. καὶ τὰ τετρά-
+N $ “-π » » 9.7 ^ 95 ἐς δ - γωνα τὰ ἀπὸ τᾶν K, 4 icc ὥστε τὸν αὐτὸν ἕξοῦντι λόγον τὰ τμάματα τοῖς τετραγώνοις τοῖς ἀπὸ τῶν ἀξόνων. εἰ δὲ μὴ ἴσα ἐστὶν ἃ 4 τᾷ K, ἔστω ἃ 4 ἴσα τᾷ ΒΘ. καὶ διὰ τοῦ Θ᾽ ἐπίπεδον ἄχϑω ὀρϑὸν ποτὶ
+M N Ἁ ἡ m Ν , p A , τὸν ἄξονα. τὸ δὴ τμᾶμα τὸ βασιν ἔχον τὸν κύκλον
 
 16 τὸν περὶ διάμετρον τὰν EZ, ἄξονα δὲ τὰν ΒΘ ἴσον
 
@@ -9410,7 +10181,8 @@ E i
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 413
 
-sectio sit A4BI' rectanguli coni sectio [prop. 11, ἃ], axis autem Bf. et ponatur B4 lineae K aequalis, et per Z/ punctum planum ducatur ad axem perpendieulare. segmentum igitur conoidis basim habens eireulum cireum diametrum A4I' descriptum, axem autem Β 4 aequale est segmento axem habenti lineae K aequalem [prop. 23]. quare si K — 4, constat, eliam segmenta aequalia inter se fore; nam utrumque eorum eidem aequale est. et K? — 45. quare segmenta eandem rationem habebunt, quam quadrata axium. sin 4 linea lineae K aequalis non est, sit 4 — BO, et per Θ᾽ ducatur planum ad axem perpendieulare. segmentum igitur basim habens circulum cireum diametrum ZZ descriptum, axem autem ΒΘ
+sectio sit A4BI' rectanguli coni sectio [prop. 11, ἃ], axis autem Bf. et ponatur B4 lineae K aequalis, et per Z/ punctum planum ducatur ad axem perpendieulare. segmentum igitur conoidis basim habens eireulum cireum diametrum A4I' descriptum, axem autem Β 4 aequale est segmento axem habenti lineae
+K aequalem [prop. 23]. quare si K — 4, constat, eliam segmenta aequalia inter se fore; nam utrumque eorum eidem aequale est. et K? — 45. quare segmenta eandem rationem habebunt, quam quadrata axium. sin 4 linea lineae K aequalis non est, sit 4 — BO, et per Θ᾽ ducatur planum ad axem perpendieulare. segmentum igitur basim habens circulum cireum diametrum ZZ descriptum, axem autem ΒΘ
 
 6. ἐστί] comp. F, BC*; evr/ uulgo. τμάματι] sic F, ut lin. 8, 11.
 7. 4] 4 F; corr. ed. Basil.* 9. ἴσον] comp. F. 10. τὰν]
@@ -9428,9 +10200,11 @@ Scripsi; τῶν F, uulgo. 4] 4 F; corr. ed. Basil.* 14. δή] scripsi; ὃς F,
 
 ᾿ 4 - , —- v » δ - :
 
-ἐστὶ τῷ τμᾶάματι τῷ ἔχοντι ἄξονα ἴσον τᾷ 4. ἐγγε- , A , , ^ γράφϑωσαν δὴ κώνοι βασίας μὲν ἐχόντες vovg κύκλους τοὺς περὶ διαμέτρους τὰς AI, EZ, κορυφὰν δὲ τὸ B σαμεῖον. ὁ δὴ κῶνος ὁ ἔχων ἄξονα τὰν Β 4 ποτὶ τὸν χῶνον τὸν ἔχοντα ἄξονα τὰν ΒΘ τὸν συγκεί- μένον ἔχει λόγον ἔκ τε τοῦ, ὃν ἔχει & 44 ποτὶ τὰν ΘΕ δυνάμει, καὶ ἐκ τοῦ, ὃν ἔχει & 48 ποτὶ τὰν ΒΘ μάκει. ὃν δὲ λόγον ἔχει & 4 4 ποτὶ τὰν ΘΕ δυνά- uev, τοῦτον ἔχει ἃ Β4 ποτὶ τὰν ΒΘ μάκει. ὃ ἄρα κῶνος ὁ ἔχων ἄξονα τὰν Β4 ποτὶ τὸν κῶνον τὸν ἔχοντα ἄξονα τὰν ΒΘ τὸν συγκείμενον ἔχει λόγον ἔκ τὲ TOU, ὃν ἔχει ἃ ZB ποτὶ τὰν ΘΒ, καὶ ἐκ τοῦ. Ov ἔχει ἃ 48 ποτὶ τὰν ΒΘ. οὗτος δέ ἐστιν ὁ αὐτὸς τῷ, ὃν ἔχει τὸ τετράγωνον τὸ ἀπὸ τᾶς ZB ποτὶ τὸ τετρά- -. Ἁ 3 'N ld τι Ἁ , Ἢ EU e ^ €
+ἐστὶ τῷ τμᾶάματι τῷ ἔχοντι ἄξονα ἴσον τᾷ 4. ἐγγε- , A , , ^ γράφϑωσαν δὴ κώνοι βασίας μὲν ἐχόντες vovg κύκλους τοὺς περὶ διαμέτρους τὰς AI, EZ, κορυφὰν δὲ τὸ
+B σαμεῖον. ὁ δὴ κῶνος ὁ ἔχων ἄξονα τὰν Β 4 ποτὶ τὸν χῶνον τὸν ἔχοντα ἄξονα τὰν ΒΘ τὸν συγκεί- μένον ἔχει λόγον ἔκ τε τοῦ, ὃν ἔχει & 44 ποτὶ τὰν ΘΕ δυνάμει, καὶ ἐκ τοῦ, ὃν ἔχει & 48 ποτὶ τὰν ΒΘ μάκει. ὃν δὲ λόγον ἔχει & 4 4 ποτὶ τὰν ΘΕ δυνά- uev, τοῦτον ἔχει ἃ Β4 ποτὶ τὰν ΒΘ μάκει. ὃ ἄρα κῶνος ὁ ἔχων ἄξονα τὰν Β4 ποτὶ τὸν κῶνον τὸν ἔχοντα ἄξονα τὰν ΒΘ τὸν συγκείμενον ἔχει λόγον ἔκ τὲ TOU, ὃν ἔχει ἃ ZB ποτὶ τὰν ΘΒ, καὶ ἐκ τοῦ. Ov ἔχει ἃ 48 ποτὶ τὰν ΒΘ. οὗτος δέ ἐστιν ὁ αὐτὸς τῷ, ὃν ἔχει τὸ τετράγωνον τὸ ἀπὸ τᾶς ZB ποτὶ τὸ τετρά- -. Ἁ 3 'N ld τι Ἁ , Ἢ EU e ^ €
 yovov τὸ &zo τᾶς OB. ον δὲ λόγον ἔχει ὁ κῶνος ὁ |
-LA '"»» ' M M - M L4 , r ἄξονα ἔχων τὰν B 4 ποτὶ τὸν κῶνον vov ἄξονα ἔχοντα — τὰν ΘΒ. τοῦτον ἔχει τὸν λόγον τὸ τμᾶμα τοῦ κωνοειδέος VEM. E A! M1 * w X^ 132 LÀ Ἁ τὸ ἄξονα ἔχον τὰν Z B ποτὶ τὸ τμᾶμα τὸ ἄξονα ἔχον τὰν δὼ Uf ' c , , 2 , “Ὁ N ΘΒ. éx&vsQov γὰρ ἡμιόλιόν ἐστιν. καί ἐστιν τῷ μὲν , -" P d 2) A , A] ^- — τμάματι τῷ ἄξονα ἔχοντι vov B zl ἴσον τὸ τμᾶμα τοῦ , M P4 E] p - En Α , ^ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ K, τῷ δὲ τμάματι τῷ ἄξονα ἔχοντι τὰν ΘΒ ἴσον τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ A4, καὶ τᾷ μὲν Β4 ἴσα & K, τᾷ δὲ ΘΒ ἴσα & 4. δῆλον οὖν, ὅτι τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ K τὸν αὐτὸν ἔχει λόγον ποτὶ τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον »" - ev N , N E ἐν " M ^ ἴσον τᾷ 4, ον τὸ τετράγῶνον τὸ ἄπο τᾶς K ποτὶ τὸ τετράγωνον τὸ ἀπὸ τᾶς 4.
+LA '"»» ' M M - M L4 , r ἄξονα ἔχων τὰν B 4 ποτὶ τὸν κῶνον vov ἄξονα ἔχοντα — τὰν ΘΒ. τοῦτον ἔχει τὸν λόγον τὸ τμᾶμα τοῦ κωνοειδέος
+VEM. E A! M1 * w X^ 132 LÀ Ἁ τὸ ἄξονα ἔχον τὰν Z B ποτὶ τὸ τμᾶμα τὸ ἄξονα ἔχον τὰν δὼ Uf ' c , , 2 , “Ὁ N ΘΒ. éx&vsQov γὰρ ἡμιόλιόν ἐστιν. καί ἐστιν τῷ μὲν , -" P d 2) A , A] ^- — τμάματι τῷ ἄξονα ἔχοντι vov B zl ἴσον τὸ τμᾶμα τοῦ , M P4 E] p - En Α , ^ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ K, τῷ δὲ τμάματι τῷ ἄξονα ἔχοντι τὰν ΘΒ ἴσον τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ A4, καὶ τᾷ μὲν Β4 ἴσα & K, τᾷ δὲ ΘΒ ἴσα & 4. δῆλον οὖν, ὅτι τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον ἴσον τᾷ K τὸν αὐτὸν ἔχει λόγον ποτὶ τὸ τμᾶμα τοῦ κωνοειδέος τὸ ἄξονα ἔχον »" - ev N , N E ἐν " M ^ ἴσον τᾷ 4, ον τὸ τετράγῶνον τὸ ἄπο τᾶς K ποτὶ τὸ τετράγωνον τὸ ἀπὸ τᾶς 4.
 
 1. τῷ] scripsi; τω F, uulgo. 2. δή] δυο A, ed. Basil,
 
@@ -9439,7 +10213,10 @@ B. 15. OB] EB F; corr. ed. Basil.* 16. ὁ ἄξονα] ὁ ad-
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 415
 
-aequale est segmento axem habenti aequalem lineae ΖΛ. inscribantur igitur coni bases habentes circulos circum diametros 4I EZ descriptos, uerticem autem punctum B. conus igitur axem habens B Z/ ad conum axem habentem B O0 eam rationem habet, quam habet A4*:0E* »« AB: B9.) sed 2.42: 0E? — BzZ: BO [quadr. parab. prop. 3]. quare conus axem habens B z/ ad conum axem habentem B9 eam habet rationem, quam  , 4B:0B»« 4B: BO — A4B*:0B*. eb quam rationem habet conus axem habens Bf ad conum axem habentem 9 B, eam rationem habet segmentum conoidis axem habens z/1B ad segmentum axem habens € B. utrumque enim [segmentum] dimidia parte maius est [cono basim eandem habenti eb axem eundem; prop. 21]. et segmento axem habenti Β zí aequale est segmentum conoidis axem habens lineae K aequalem, segmento autem axem habenti 0B segmentum axem aequalem habens lineae 44, et Β4-- K, ΘΒ — 4. adparet igitur, segmentum conoidis axem habens lineae K aequalem ad segmentum conoidis axem habens lineae 4 aequalem eandem rationem habere, quam K? ad 43.
+aequale est segmento axem habenti aequalem lineae ΖΛ. inscribantur igitur coni bases habentes circulos circum diametros 4I EZ descriptos, uerticem autem punctum
+B. conus igitur axem habens B Z/ ad conum axem habentem B O0 eam rationem habet, quam habet
+A4*:0E* »« AB: B9.)
+sed 2.42: 0E? — BzZ: BO [quadr. parab. prop. 3]. quare conus axem habens B z/ ad conum axem habentem B9 eam habet rationem, quam  , 4B:0B»« 4B: BO — A4B*:0B*. eb quam rationem habet conus axem habens Bf ad conum axem habentem 9 B, eam rationem habet segmentum conoidis axem habens z/1B ad segmentum axem habens € B. utrumque enim [segmentum] dimidia parte maius est [cono basim eandem habenti eb axem eundem; prop. 21]. et segmento axem habenti Β zí aequale est segmentum conoidis axem habens lineae K aequalem, segmento autem axem habenti 0B segmentum axem aequalem habens lineae 44, et Β4-- K, ΘΒ — 4. adparet igitur, segmentum conoidis axem habens lineae K aequalem ad segmentum conoidis axem habens lineae 4 aequalem eandem rationem habere, quam K? ad 43.
 
 1) Habent enim rationem ex ratione: basium et ratione
 axium compositam (prop. 10); sed ratio basium ea est, quam habet 4.41: E? (Eucl. XII, 2).
@@ -9457,12 +10234,14 @@ F, uulgo. 28. ἴσον] scripsi; tog» F, uulgo. 1] AK F. -27. τετράγων
 
 416 ΠΕΡῚ KSNOEIAESN ΚΑΙ ZoAIPOEIAESN.
 ,
-κε΄. , Πᾶν τμᾶμα ἀμβλυγωνίου κωνοειδέος ἀποτετμαμέ- νον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα ποτὶ τὸν χῶνον οἱ , 2! Ἁ ἮΝ X ^ , i1 e τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ὕψος ἴσον τοῦτον ἔχει τὸν λόγον, ὃν ἔχει ἃ συναμφοτέραις , “ 2 ^ , X bl , - ἴσα τῷ τε ἄξονι τοῦ τμάματος καὶ τῷ τριπλασίᾳ τᾶς , ^M Pid Mi y - » ποτεούσας τῷ ἄξονι ποτὶ τὰν ἴσαν ἀμφοτέραις τῷ τε ἄξονι τοῦ τμάματος καὶ τᾷ διπλασίᾳ τᾶς ποτεούσας τῷ ἄξονι. s " ^ 3 , , 9 ἔστω τι τμᾶμα ἀμβλυγωνίου κωνοειδέος ἀποτετμα- , ? , 3 Dd M Ἁ A , μένον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, καὶ τμαϑέντος , - , ’ὔ L4 A hd A ς M EU αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ἃ τομὰ ἔστω αὐτοῦ μὲν τοῦ κωνοειδέος ἃ ABI' ἀμβλυγωνίου , , — SN 2 ’ ld 9 , κώνου τομά, TOU δὲ ἐπιπέδου τοῦ ἀποτέμνοντος τὸ τμᾶμα & 4Γ εὐϑεῖα, ἄξων δὲ ἔστω τοῦ τμάματος & Β4, & δὲ ποτεοῦσα τῷ ἄξονι ἔστω ἁ BO, καὶ τᾷ ΒΘ ἴσα ἃ ZO καὶ & ΖΗ. δεικτέον, ὅτι τὸ τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ Sii ug καὶ ἄξονα τὸν αὐτὸν λόγον ἔχει, ὃν ἃ HA ποτὶ τὰν Z4. ἔστω δὴ κύλινδρος τὰν αὐτὰν βάσιν ἔχων τῷ τμά- ἢ ᾿ 3f ^ ^ 2 - 5 ματι καὶ ἄξονα τὸν αὐτόν, πλευραὶ δὲ αὐτοῦ ἔστωσαν 2 ^ j 3 αἱ DA, I'T. ἔστω δὲ καὶ xàvóg τις, ἐν ᾧ τὸ "P, καὶ ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ , 30x N - X" y * , τμάματι καὶ ἄξονα τὰν Bzi τοῦτον ἐχέτω vOv λόγον, ὃν ἔχει ἃ ΗΖ ποτὶ τὰν A4Z. φαμὶ δὴ τὸ τμᾶμα τοῦ
+κε΄. , Πᾶν τμᾶμα ἀμβλυγωνίου κωνοειδέος ἀποτετμαμέ- νον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα ποτὶ τὸν χῶνον οἱ , 2! Ἁ ἮΝ X ^ , i1 e τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ὕψος ἴσον τοῦτον ἔχει τὸν λόγον, ὃν ἔχει ἃ συναμφοτέραις , “ 2 ^ , X bl , - ἴσα τῷ τε ἄξονι τοῦ τμάματος καὶ τῷ τριπλασίᾳ τᾶς , ^M Pid Mi y - » ποτεούσας τῷ ἄξονι ποτὶ τὰν ἴσαν ἀμφοτέραις τῷ τε ἄξονι τοῦ τμάματος καὶ τᾷ διπλασίᾳ τᾶς ποτεούσας τῷ ἄξονι. s
+" ^ 3 , , 9 ἔστω τι τμᾶμα ἀμβλυγωνίου κωνοειδέος ἀποτετμα- , ? , 3 Dd M Ἁ A , μένον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα, καὶ τμαϑέντος , - , ’ὔ L4 A hd A ς M EU αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ἃ τομὰ ἔστω αὐτοῦ μὲν τοῦ κωνοειδέος ἃ ABI' ἀμβλυγωνίου , , — SN 2 ’ ld 9 , κώνου τομά, TOU δὲ ἐπιπέδου τοῦ ἀποτέμνοντος τὸ τμᾶμα & 4Γ εὐϑεῖα, ἄξων δὲ ἔστω τοῦ τμάματος & Β4, & δὲ ποτεοῦσα τῷ ἄξονι ἔστω ἁ BO, καὶ τᾷ ΒΘ ἴσα ἃ ZO καὶ & ΖΗ. δεικτέον, ὅτι τὸ τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ Sii ug καὶ ἄξονα τὸν αὐτὸν λόγον ἔχει, ὃν ἃ HA ποτὶ τὰν Z4. ἔστω δὴ κύλινδρος τὰν αὐτὰν βάσιν ἔχων τῷ τμά- ἢ ᾿ 3f ^ ^ 2 - 5 ματι καὶ ἄξονα τὸν αὐτόν, πλευραὶ δὲ αὐτοῦ ἔστωσαν 2 ^ j 3 αἱ DA, I'T. ἔστω δὲ καὶ xàvóg τις, ἐν ᾧ τὸ "P, καὶ ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ , 30x N - X" y * , τμάματι καὶ ἄξονα τὰν Bzi τοῦτον ἐχέτω vOv λόγον, ὃν ἔχει ἃ ΗΖ ποτὶ τὰν A4Z. φαμὶ δὴ τὸ τμᾶμα τοῦ
 
 1. κξ΄ Torellius. 2. ἀποτετμημενον F, ut lin. 10; corr.
 Torelius. ὅ. ἃ συναμφοτέραις] scripsi; συναμφοτερα F, "uulgo.
 6. τῷ] vo F. 15. ἃ 4Γ εὐϑεῖα)] scripsi; ευϑεια Εἰ, uulgo;
-εὐθεῖα ἃ AI'ed. Basil, Torellius. 16. B4] Β44 T; corr. ed. Basil*. ^ soriovco F; corr. Torellius. 18. τὸν βάσιν] Torellius; ταν βασιν F, uulgo. 19. λόγον] τὸν αὐτὸν λόγον
+εὐθεῖα ἃ AI'ed. Basil, Torellius. 16. B4] Β44 T; corr. ed. Basil*. ^ soriovco F; corr. Torellius. 18. τὸν βάσιν]
+Torellius; ταν βασιν F, uulgo. 19. λόγον] τὸν αὐτὸν λόγον
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 411
 
@@ -9470,7 +10249,9 @@ XXV.
 
 Quoduis segmentum conoidis obtusianguli plano ad axem perpendiculari abscisum ad conum eandem basim habentem, quam segmentum, et altitudinem aequalem eam habet rationem, quam linea utrique simul aequalis, et axi segmenti et triplici lineae axi adiectae ad lineam utrique aequalem et axi segmenti et dupliei lineae axi adiectae.)
 
-sit segmentum aliquod conoidis obtusianguli plano ad axem perpendiculari abscisum, et secto eo alio plano per axem posito ipsius conoidis sectio sit 48 Γ coni obtusianguli sectio [prop. 11, b], plani autem segmentum abscindentis linea A4I', axis autem segmenti sit Bz/, et linea axi adiecta sit BO, et sit B0 -—Z0- ZH. demonstrandum est, segmentum ad conum basim habentem eandem, quam segmentum, et eundem axem eam rationem habere, quam HA : Za.
+sit segmentum aliquod conoidis obtusianguli plano ad axem perpendiculari abscisum, et secto eo alio plano per axem posito ipsius conoidis sectio sit 48 Γ coni obtusianguli sectio [prop. 11, b], plani autem segmentum abscindentis linea A4I', axis autem segmenti sit Bz/, et linea axi adiecta sit BO, et sit
+B0 -—Z0- ZH. demonstrandum est, segmentum ad conum basim habentem eandem, quam segmentum, et eundem axem eam rationem habere, quam
+HA : Za.
 
 sit igitur cylindrus eandem basim habens, quam segmentum, et axem eundem, latera autem eius sint lineae D 4, I'T. sit autem etiam conus quidam, in quo sit littera *P, et ad conum eandem basim habentem, quam segmentum, et axem B1 eam habeat rationem, quam HZ:21Z. dico igitur, segmentum
 
@@ -9498,7 +10279,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 419
 
 conoidis aequale esse cono 9. nam si aequale non est, aut maius est aut minus. prius, si fieri potest, maius sit. inscribatur igitur segmento figura solida, et alia cireumsceribatur ex cylindris altitudinem aequalem habentibus composita, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali excedit segmentum conoidis conum *9 [prop. 19]. producaniur igitur plana omnium cylindrorum ad superficiem cylindri basim habentis circulum circum diametrum
 
-AT' descriptum, axem autem Bf. itaque totus cylindrus diuisus erit in cylindros numero cylindris figurae cirecumscriptae aequales, magnitudine autem maximo eorum aequales. et quoniam figura circum-Scripta excedit inscripbam minore spatio, quam quo segmentum conum */ excedit, et figura circumscripta maior est segmento, adparet, etiam figuram inscriptam maiorem esse cono *"P. sit igitur BP tertia pars
+AT' descriptum, axem autem Bf. itaque totus cylindrus diuisus erit in cylindros numero cylindris figurae cirecumscriptae aequales, magnitudine autem maximo eorum aequales. et quoniam figura circum-
+Scripta excedit inscripbam minore spatio, quam quo segmentum conum */ excedit, et figura circumscripta maior est segmento, adparet, etiam figuram inscriptam maiorem esse cono *"P. sit igitur BP tertia pars
 
 corr. Torellius. In figura litteras M, NN permutant Cr., ed.
 Basil, Torellius. 24. ἐλαασσονι F. 271. 5| om. F; corr. ed.
@@ -9510,7 +10292,9 @@ Basil. 28. τμᾶμα] sic F, ut p. 420 lin. 12.
 
 420 ΠΕΡῚ KGNOEIAEQ9N ΚΑῚ ΣΦΑΤΡΟΕΙΔΈΩΝ.
 
-γραμμένον σχῆμα μεῖζόν ἐστι τοῦ "P χώνου. ἔστω δὴ τρίτον μέρος τᾶς Bz4 ἁ BP. ἐσσείται οὖν & ΗΔ“ τριπλασία τᾶς OP. καὶ ἐπεὶ ὁ μὲν κύλινδρος ὁ βάσιν LÀ Ν , Ἁ X , A P d ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν AI, ἄξονα δὲ τὰν B ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν & ΗΖ ποτὶ τὰν OP, ἔχει δὲ καὶ ὁ εἰρημένος κῶ- vog ποτὶ τὸν Ψ κῶνον, ὃν & ZZ ποτὶ τὰν HA, ἕξει ἄρα καὶ ἀνομοίως τῶν λόγων τεταγμένων τὸν Ψ- A , e , e , , ' αὐτὸν λόγον ὁ κύλινδρος ὁ εἰρημένος ποτὶ τὸν Ψ κῶνον, ὃν ἃ ZZ ποτὶ τὰν OP. ἔστωσαν δὲ γραμμαὶ "E 3,1521 «€: M ok - ' , , » κειμέναι, ἐφ᾽ ἂν và AH, τῷ μὲν πλήϑει ἴσαι τοῖς τμα- μάτεσσιν τοῖς ἐν τᾷ B4 εὐϑείᾳ, τῷ δὲ μεγέϑει ἑκάστα ἴσα τᾷ ZB, καὶ παρ᾽ ἑἕκάσταν αὐτᾶν παραπεπτωκέτω
+γραμμένον σχῆμα μεῖζόν ἐστι τοῦ "P χώνου. ἔστω δὴ τρίτον μέρος τᾶς Bz4 ἁ BP. ἐσσείται οὖν & ΗΔ“ τριπλασία τᾶς OP. καὶ ἐπεὶ ὁ μὲν κύλινδρος ὁ βάσιν
+LÀ Ν , Ἁ X , A P d ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν AI, ἄξονα δὲ τὰν B ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν & ΗΖ ποτὶ τὰν OP, ἔχει δὲ καὶ ὁ εἰρημένος κῶ- vog ποτὶ τὸν Ψ κῶνον, ὃν & ZZ ποτὶ τὰν HA, ἕξει ἄρα καὶ ἀνομοίως τῶν λόγων τεταγμένων τὸν Ψ- A , e , e , , ' αὐτὸν λόγον ὁ κύλινδρος ὁ εἰρημένος ποτὶ τὸν Ψ κῶνον, ὃν ἃ ZZ ποτὶ τὰν OP. ἔστωσαν δὲ γραμμαὶ
+"E 3,1521 «€: M ok - ' , , » κειμέναι, ἐφ᾽ ἂν và AH, τῷ μὲν πλήϑει ἴσαι τοῖς τμα- μάτεσσιν τοῖς ἐν τᾷ B4 εὐϑείᾳ, τῷ δὲ μεγέϑει ἑκάστα ἴσα τᾷ ZB, καὶ παρ᾽ ἑἕκάσταν αὐτᾶν παραπεπτωκέτω
 
 16 χωρίον ὑπερβάλλον εἴδει τετραγώνῳ, καὶ τὸ μὲν μέ-
 
@@ -9519,7 +10303,8 @@ Basil. 28. τμᾶμα] sic F, ut p. 420 lin. 12.
 γιστον ἔστω ἴσον τῷ ὑπὸ ΖΩ͂, 4B, τὸ δὲ ἐλάχιστον ἴσον τῷ ὑπὸ ΖΟ, ΟΒ. αἱ δὲ πλευραὶ τῶν ὑπερβλη- μάτων τῷ ἴσῳ ἀλλάλαν ὑπερεχόντων [καὶ γὰρ oc ἴσαι αὐταῖς αἵ ἐπὶ τᾶς Β 4 εὐθείας τῷ ἴσῳ ἀλλάλων ὑπερέχουσιν]. καὶ ἔστω & μὲν τοῦ μεγίστου ὑπερβλή- ματος πλευρά, ἐφ᾽ ἃς τὸ N, ἴσα τᾷ B, ἃ δὲ τοῦ ἐλαχί- στου ἴσα τᾷ ΒΟ. ἔστω δὲ καὶ ἄλλα χωρία, ἐν οἷς τὸ 4, τῷ μὲν πλήϑει ἴσα τούτοις, τῷ δὲ μεγέϑει ἕκαστον ἴσον τᾷ μεγίστῳ τῷ ὑπὸ τᾶν ZZ, 48. ὁ δὴ κύ-
 
 2. ἐπειται F. 9. ἄρα καί] scripsi; «uero. post lacunam
-F, uulgo; ov» Commandinus; ἄρα Torellius. τεταγμένων] Commandinus; τεταραγμένον F, uulgo; τεταγμένον Torellius.
+F, uulgo; ov» Commandinus; ἄρα Torellius. τεταγμένων]
+Commandinus; τεταραγμένον F, uulgo; τεταγμένον Torellius.
 11. 0v] om. FBC*. OP] ΘΟ F; corr. ed. Basil.* ἔστω-
 coy| comp. F. δέ] scripsi; δὲ αὐ F, uulgo. 12. ἐσὰ F; corr.
 ὩΣ 13. τᾷ] vo F; corr. Torellius. 14. αὐτων F; corr.
@@ -9564,10 +10349,12 @@ c y, ' λινδρος ὁ βάσιν μὲν ἔχων τὸν χύκχλον τ
 
 ἁ δὲ Ν τᾷ Β4. ὁ ἄρα κύλινδρος ὁ βάσιν μὲν ἔχων ᾿
 
-τὸν κύχλον τὸν περὶ διάμετρον τὰν AI, ἄξονα δὲ τὰν 4Ε ποτὶ τὸν κύλινδρον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν K 4, ἄξονα δὲ τὰν ΖΕ τὸν αὐτὸν ἕξει λόγον, ὃν τὸ 9) χωρίον ποτὶ τὸ AM. ὁμοίως δὲ δειχϑησέται καὶ τῶν ἄλλων κυλίν- δρων ἕκαστος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ἄξονα ἔχων τὰν ἴσαν τᾷ gl E ποτὶ τὸν κύλινδρον τὸν ἐν τῷ ἐγγε- γραμμένῳ σχήματι τὸν ἔχοντα τὸν αὐτὸν ἄξονα τοῦ- τον ἔχων τὸν λόγον, ὃν ἔχει τὸ $2 χωρίον ποτὶ τὸ ὁμόλογον τῶν παρὰ τὰν  παραπεπτωκότων ὑπερβάλ- λον τῷ τετραγώνῳ. ἔστιν δή τινα μεγέϑεα, ot κυλίν- δροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ, ὧν en ἄξονα. Tp ἴσον τᾷ 4E, καὶ ἄλλα μεγέϑεα, và χωρία, ἐν oig τὸ
+τὸν κύχλον τὸν περὶ διάμετρον τὰν AI, ἄξονα δὲ τὰν 4Ε ποτὶ τὸν κύλινδρον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν K 4, ἄξονα δὲ τὰν ΖΕ τὸν αὐτὸν ἕξει λόγον, ὃν τὸ 9) χωρίον ποτὶ τὸ
+AM. ὁμοίως δὲ δειχϑησέται καὶ τῶν ἄλλων κυλίν- δρων ἕκαστος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ἄξονα ἔχων τὰν ἴσαν τᾷ gl E ποτὶ τὸν κύλινδρον τὸν ἐν τῷ ἐγγε- γραμμένῳ σχήματι τὸν ἔχοντα τὸν αὐτὸν ἄξονα τοῦ- τον ἔχων τὸν λόγον, ὃν ἔχει τὸ $2 χωρίον ποτὶ τὸ ὁμόλογον τῶν παρὰ τὰν  παραπεπτωκότων ὑπερβάλ- λον τῷ τετραγώνῳ. ἔστιν δή τινα μεγέϑεα, ot κυλίν- δροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ, ὧν en ἄξονα. Tp ἴσον τᾷ 4E, καὶ ἄλλα μεγέϑεα, và χωρία, ἐν oig τὸ
 
 7. πᾶν] τὰς F; corr. AB. 12. EN] addidi; om. F, uulgo;
-A&M OCr., ed. Basil, Torellius. ἴσον ἐστὶ vo ΞΜ. ἃ γὰρ A] om. F; corr. ed. Basil. (EN pro E M). 13. M] scripsi;
+A&M OCr., ed. Basil, Torellius. ἴσον ἐστὶ vo ΞΜ. ἃ γὰρ
+A] om. F; corr. ed. Basil. (EN pro E M). 13. M] scripsi;
 
 N F, uulgo. 14. N] M ed. Basil, Torellius. 19. EN Torellius.
 24. ὁμόλογον ον λογον Εἰ: corr. Torellius. τῶν παρα] ταν
@@ -9576,9 +10363,14 @@ N F, uulgo. 14. N] M ed. Basil, Torellius. 19. EN Torellius.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS, 423
 
-comprehenso, aequalia. itaque cylindrus basim habens cireulum cireum diametrum 4 Γ᾽ descriptum, axem autem 4 E ad cylindrum basim habentem circulum cireum diametrum K A4 descriptum, axem autem 4E eandem rationem habet, quam z/4?: Καὶ E? [Eucl. XII, Eis-XII, 2)... sed UA LAE -—LdB4sZE» BE. hoe enim in omnibus sectionibus coni obtusianguli accidit." et spatium ,9'N — Z4 »« B4, et ZSM-—LEBE;
+comprehenso, aequalia. itaque cylindrus basim habens cireulum cireum diametrum 4 Γ᾽ descriptum, axem autem 4 E ad cylindrum basim habentem circulum cireum diametrum K A4 descriptum, axem autem 4E eandem rationem habet, quam z/4?: Καὶ E? [Eucl. XII,
+Eis-XII, 2)... sed
+UA LAE -—LdB4sZE» BE.
+hoe enim in omnibus sectionibus coni obtusianguli accidit." et spatium ,9'N — Z4 »« B4, et
+ZSM-—LEBE;
 
-nam E -—ZBetM-—BEet N—B4.?) itaque cylindrus basim habens circulum circum diametrum Al1' descriptum, axem autem 71 E ad cylindrum basim habentem circulum circum diametrum K 4 descriptum, axem autem 47 Εἰ eandem rationem habebit, quam («Ὁ spatium ad € M. et eodem modo demonstrabimus, eliam unumquemque ex ceteris cylindris totius cylindri axem habentem lineae Z/ E aequalem ad cylindrum figurae inscriptae eundem axem habentem eam rationem habere, quam spatium £/ ad respondens spatium eorum, quae lineae ,3 adplicata sunt figura quadrata excedentia. sunt igitur magnitudines quaedam, cylindri totius cylindri, quorum singuli axem habent lineae z/f E aequalem, et aliae magnitudines,
+nam E -—ZBetM-—BEet N—B4.?) itaque cylindrus basim habens circulum circum diametrum
+Al1' descriptum, axem autem 71 E ad cylindrum basim habentem circulum circum diametrum K 4 descriptum, axem autem 47 Εἰ eandem rationem habebit, quam («Ὁ spatium ad € M. et eodem modo demonstrabimus, eliam unumquemque ex ceteris cylindris totius cylindri axem habentem lineae Z/ E aequalem ad cylindrum figurae inscriptae eundem axem habentem eam rationem habere, quam spatium £/ ad respondens spatium eorum, quae lineae ,3 adplicata sunt figura quadrata excedentia. sunt igitur magnitudines quaedam, cylindri totius cylindri, quorum singuli axem habent lineae z/f E aequalem, et aliae magnitudines,
 
 1) Apollon. I, 21; cfr. Zeitschr. f. Math., hist. Abth. XXV
 p. 55 nr. 24. sed sequentia uerba lin. 9.10 delenda sunt, quia nomen ἡ πλαδία πλευρά ab Apollonio demum inuentum est. interpolator uerba Archimedis ad genus dicendi Apollonii adcommodare uoluit.
@@ -9598,11 +10390,13 @@ p. 55 nr. 24. sed sequentia uerba lin. 9.10 delenda sunt, quia nomen ἡ πλα�
 424 ΠΕΡῚ KOSNOEIAES9N KAI Zo AIPOEIAEQN,
 
 4. ἴσα τούτοις τῷ πλήϑει κατὰ δύο μεγέϑεα τὸν
-39A “ , 2 ^ er , . y 3 M αὑτὸν ἔχοντα λόγον, ἐπεὶ ot τὲ xvA(vÓOgoi ἴσοι ἐντὶ ἀλλάλοιξ. καὶ τὰ £2 χωρία ἴσα ἀλλάλοις" λεγόνται δὲ " / M 2/ , xA τῶν τὲ κυλίνδρων τινὲς ποτὶ ἄλλους κυλίνδρους τοὺς , ^" ? , , c N ? N ἐν TQ ἐγγεγραμμένῳ σχήματι, ὁ δὲ ἔσχατος ουδὲ
+39A “ , 2 ^ er , . y 3 M αὑτὸν ἔχοντα λόγον, ἐπεὶ ot τὲ xvA(vÓOgoi ἴσοι ἐντὶ ἀλλάλοιξ. καὶ τὰ £2 χωρία ἴσα ἀλλάλοις" λεγόνται δὲ
+" / M 2/ , xA τῶν τὲ κυλίνδρων τινὲς ποτὶ ἄλλους κυλίνδρους τοὺς , ^" ? , , c N ? N ἐν TQ ἐγγεγραμμένῳ σχήματι, ὁ δὲ ἔσχατος ουδὲ
 
 ? t € , [3
 
-z00' ἕν λεγέται, καὶ τῶν χωρίων. ἐν οἷς τὰ 4, z0T ἄλλα χωρία τὰ παρὰ τὰν Ξ' παραπεπτωκότα ὑπερβάλ- Aovra εἴδει τετραγώνῳ, τὰ δὲ ὁμόλογα ἐν τοῖς αὐτοῖς
+z00' ἕν λεγέται, καὶ τῶν χωρίων. ἐν οἷς τὰ 4, z0T ἄλλα χωρία τὰ παρὰ τὰν Ξ' παραπεπτωκότα ὑπερβάλ-
+Aovra εἴδει τετραγώνῳ, τὰ δὲ ὁμόλογα ἐν τοῖς αὐτοῖς
 
 , 2 2 9 ^ λόγοις, τὸ δὲ ἔσχατον οὐδὲ zo9' ὃν λεγέται. δῆλον οὖν, ὃτι χαὶ πάντες οἱ κυλίνδροι οἱ ἐν τῷ ὅλῳ κυλίν-
 
@@ -9616,11 +10410,13 @@ N e e , ἃ M , - καὶ ὁλος ὁ κύλινδρος ποτὶ TO ἐγγ�
 3 , “ , 5 , , N -» εἶ δυνατόν. ἔλασσον. πάλιν οὖν ἐγγεγράφϑω εἰς τὸ τμᾶμα
 
 3. αλληλοις (alt.) F. λεγωνται F. — 4. rovc] addidi; om.
-F, uulgo. 6. zo9" ἕν] scripsi; ποϑὲν F, uulgo. 8. αὐτοῖς] Nizzius; om. F, uulgo. 9. zo9" £y] u. lin. 6. 11. τῷ] scripsi; om. F, uulgo. 16. ME Torelhnus. 17. M Torellius.
+F, uulgo. 6. zo9" ἕν] scripsi; ποϑὲν F, uulgo. 8. αὐτοῖς]
+Nizzius; om. F, uulgo. 9. zo9" £y] u. lin. 6. 11. τῷ] scripsi; om. F, uulgo. 16. ME Torelhnus. 17. M Torellius.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 425
 
-spatia, in quibus est littera £2, illis numero aequales, binae eum binis in eadem proportione, quoniam el cylindri inter se aequales sunt, et spatia f2 inter se aequalia. porro et cylindrorum nonnulli cum aliis cylindris, qui sunt in figura inscripta, in proportione sunt, ulàimus autem in nulla est proportione,!) et spatiorum, in quibus sunt litterae $2, [nonnulla] cum alis spatiis, quae lineae 5 adplicata sunt figura quadrata excedentia, respondentia 1n iisdem proportionibus, uliimum autem in nulla proportione. adparet igitur, eliam omnes cylindros totius cylindri ad ommes cylndros figurae inscriptae eandem rationem habere, quam omnia spatia $$ ad omnia spatia adplicata praeter maximum [prop. 1]. demonstratum autem, ommia simul spatia € ad omnia spatia adplicata praeter maximum maiorem rationem habere, quam N-4-5:455-4-4N [prop. 2]. quare etiam totus cylindrus ad figuram inscriptam maiorem rationem habet, quam ZZ : P^) quam rationem totum cylindrum ad conum €/7 habere demonstratum est. itaque totus cylndrus ad figuram inscriptam maiorem rationem habet, quam ad 9 conum. quare conus 9 maior est figura inscripta [Eucl. V, 8]; quod fieri non potest. . nam demonstratum est, figuram inscriptam maiorem esse cono ὧδ. itaque segmentum conoidis maius non est cono *?P. — sed ne minus quidem est. sit enim, si fieri potest, minus. rursus igitur segmento inscri-
+spatia, in quibus est littera £2, illis numero aequales, binae eum binis in eadem proportione, quoniam el cylindri inter se aequales sunt, et spatia f2 inter se aequalia. porro et cylindrorum nonnulli cum aliis cylindris, qui sunt in figura inscripta, in proportione sunt, ulàimus autem in nulla est proportione,!) et spatiorum, in quibus sunt litterae $2, [nonnulla] cum alis spatiis, quae lineae 5 adplicata sunt figura quadrata excedentia, respondentia 1n iisdem proportionibus, uliimum autem in nulla proportione. adparet igitur, eliam omnes cylindros totius cylindri ad ommes cylndros figurae inscriptae eandem rationem habere, quam omnia spatia $$ ad omnia spatia adplicata praeter maximum [prop. 1]. demonstratum autem, ommia simul spatia € ad omnia spatia adplicata praeter maximum maiorem rationem habere, quam
+N-4-5:455-4-4N [prop. 2]. quare etiam totus cylindrus ad figuram inscriptam maiorem rationem habet, quam ZZ : P^) quam rationem totum cylindrum ad conum €/7 habere demonstratum est. itaque totus cylndrus ad figuram inscriptam maiorem rationem habet, quam ad 9 conum. quare conus 9 maior est figura inscripta [Eucl. V, 8]; quod fieri non potest. . nam demonstratum est, figuram inscriptam maiorem esse cono ὧδ. itaque segmentum conoidis maius non est cono *?P. — sed ne minus quidem est. sit enim, si fieri potest, minus. rursus igitur segmento inscri-
 
 1) Quia cylindri figurae inscriptae uno pauciores sunt, quam
 cylindri totius cylindri.
@@ -9637,11 +10433,14 @@ cylindri totius cylindri.
 
 426 ΠΕΡῚ K&NOEIAES9N ΚΑῚ ZoAIPOEIAESN.
 
-σχῆμα στερεόν, καὶ ἄλλο περιγεγράφϑω ἐκ κυλίνδρων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει ὁ κῶνος τοῦ τμάματος, καὶ τὰ ἄλλα τὰ αὐτὰ κατε- σκευάσϑω. ἐπεὶ οὖν ἔλασσόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ τμάματος, καὶ ἐλάσσονι ὑπερέχει τὸ περιγεγραμ- μένον τοῦ ἐγγεγραμμένου., ἢ ὁ Ψ κῶνος τοῦ τμάματος. δῆλον, ὅτι καὶ τὸ περιγεγραμμένον σχῆμα ἔλασσόν ἐστι τοῦ ΔΨ κώνου. πάλιν δὴ 0 τε κύλινδρος ὁ πρῶ- TOS τῶν ἐν τῷ ὅλῳ κυλίνδρῳ 6 ἔχων ἄξονα τὰν AE
+σχῆμα στερεόν, καὶ ἄλλο περιγεγράφϑω ἐκ κυλίνδρων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει ὁ κῶνος τοῦ τμάματος, καὶ τὰ ἄλλα τὰ αὐτὰ κατε- σκευάσϑω. ἐπεὶ οὖν ἔλασσόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ τμάματος, καὶ ἐλάσσονι ὑπερέχει τὸ περιγεγραμ- μένον τοῦ ἐγγεγραμμένου., ἢ ὁ Ψ κῶνος τοῦ τμάματος. δῆλον, ὅτι καὶ τὸ περιγεγραμμένον σχῆμα ἔλασσόν ἐστι τοῦ ΔΨ κώνου. πάλιν δὴ 0 τε κύλινδρος ὁ πρῶ-
+TOS τῶν ἐν τῷ ὅλῳ κυλίνδρῳ 6 ἔχων ἄξονα τὰν AE
 
 A δ - , -“" , ^ ποτὶ TOV πρῶτον κύλινδρον τῶν ἐν τῷ περιγεγραμ-
 
-μένῳ σχήματι τὸν ἔχοντα ἄξονα τὰν A4 E τὸν αὐτὸν ἔχει λόγον, ὃν τὸ 4), χωρίον ποτὶ τὸ Ξ'Ν' ἴσον γὰρ JE δ , Á 4 - » ͵ er ἑκάτερον ξκατερῷ" καὶ τῶν ἄλλων κυλίνδρων ἕχαστος b , ^ er " , N Y , ΄ ^ τῶν ἐν τῷ ολῳ κυλίνδρῳ ἄξονα ἐχόντων τὰν ἴσαν ἊΝ M M , N , L7 τὰ Z4 E moti ἘΡΨΟΜΈΞΗΝΟ ΟΝ τὸν ἕν τῷ ΤΥ ΕΥ̓Θὸμ- S , P f, μένῳ σχήματι κατ᾽ αὐτὸν ἐόντα καὶ ἄξονα ἔχοντα τὸν αὐτὸν τοῦτον ἕξει τὸν Nai ὃν τὸ € χωρίον ποτὶ τὸ ὁμόλογον τῶν παρὰ τὰν A παραβλημάτων σὺν τῷ ὑπερβλήματι, διὰ τὸ ἕκαστον τῶν περιγεγραμμένων χωρὶς τοῦ μεγίστου ἴσον εἶμεν ἑκάστῳ τῶν ἐγγεγραμ- / ' w ; er 5 OPE CPTIRT 7 , μένων σὺν τῷ μεγίστῳ. ἕξει ovv καὶ ὁ ὅλος χύλιν- δρος ποτὶ τὸ περιγεγραμμένον σχῆμα τὸν αὐτὸν λόγον, ὃν πάντα τὰ 9) χωρία ποτὶ τὰ παραβλήματα σὺν τοῖς ὑπερβλημάτεσσιν. δεδείκται δὲ πάλιν πάντα τὰ £9) χωρία ποτὶ πάντα τὰ ἕτερα ἐλάσσω λόγον ἔχοντα τοῦ,
+μένῳ σχήματι τὸν ἔχοντα ἄξονα τὰν A4 E τὸν αὐτὸν ἔχει λόγον, ὃν τὸ 4), χωρίον ποτὶ τὸ Ξ'Ν' ἴσον γὰρ
+JE δ , Á 4 - » ͵ er ἑκάτερον ξκατερῷ" καὶ τῶν ἄλλων κυλίνδρων ἕχαστος b , ^ er " , N Y , ΄ ^ τῶν ἐν τῷ ολῳ κυλίνδρῳ ἄξονα ἐχόντων τὰν ἴσαν ἊΝ M M , N , L7 τὰ Z4 E moti ἘΡΨΟΜΈΞΗΝΟ ΟΝ τὸν ἕν τῷ ΤΥ ΕΥ̓Θὸμ-
+S , P f, μένῳ σχήματι κατ᾽ αὐτὸν ἐόντα καὶ ἄξονα ἔχοντα τὸν αὐτὸν τοῦτον ἕξει τὸν Nai ὃν τὸ € χωρίον ποτὶ τὸ ὁμόλογον τῶν παρὰ τὰν A παραβλημάτων σὺν τῷ ὑπερβλήματι, διὰ τὸ ἕκαστον τῶν περιγεγραμμένων χωρὶς τοῦ μεγίστου ἴσον εἶμεν ἑκάστῳ τῶν ἐγγεγραμ- / ' w ; er 5 OPE CPTIRT 7 , μένων σὺν τῷ μεγίστῳ. ἕξει ovv καὶ ὁ ὅλος χύλιν- δρος ποτὶ τὸ περιγεγραμμένον σχῆμα τὸν αὐτὸν λόγον, ὃν πάντα τὰ 9) χωρία ποτὶ τὰ παραβλήματα σὺν τοῖς ὑπερβλημάτεσσιν. δεδείκται δὲ πάλιν πάντα τὰ £9) χωρία ποτὶ πάντα τὰ ἕτερα ἐλάσσω λόγον ἔχοντα τοῦ,
 
 1. σχῆμα] om. F; corr. Torellius. 3. ὑπερὲχ cum comp.
 qv uel εν F. 8. περιγραμμέρον F. 13. τὸ &N] ΞΜ Torellius. 14. ἑκατέρῳ) addidi; om. F, uulgo. 15. vov] addidi; om. F, uulgo; cfr. p. 422, 21. 18. τόν] om. FBC*.
@@ -9653,10 +10452,12 @@ nbi νιν
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 421
 
-batur figura solida, et alia circumscribatur ex cylindris altitudinem aequalem habentibus composita, ita αὖ figura eireumscripta excedat inscriptam spatio minore, quam quali excedit conus segmentum, et cetera eadem construantur. iam quoniam figura inscripta minor est segmento, et figura circumscripta excedit inscriptam minore spatio, quam quo conus 977 segmentum excedit, adparet, etiam figuram circumsceriptam minorem esse cono *9J. rursus igitur et cylindrus primus totius cylindri axem habens 42] Εἰ ad primum cylindrum figurae cireumsceriptae axem habentem ZE eandem rationem habet, quam spatium (ὦ ad EN (utraque enim aequalia sunt), et ceterorum cylindrorum unusquisque eorum, qui in toto cylindro sunt axem habentes lineae 7/ E aequalem, ad cylindrum figurae circeumseriptae eodem loco positum et eundem axem habentem eam rationem habebit, quam spatium $, ad spatium respondens eorum, quae lineae ,& adplieata .sunt, adsumpto excessu, quia unusquisque eireumseriptorum praeter maximum aequalis est unicuique inscriptorum cum maximo.!) habebit igitur etiam totus cylindrus ad figuram circumsceriptam eandem rationem, quam omnia spatia $2 ad spatia adplieata cum excessibus [prop. 1]. rursus autem demonstratum est, omnia spatia €) ad omnia illa spatia
+batur figura solida, et alia circumscribatur ex cylindris altitudinem aequalem habentibus composita, ita αὖ figura eireumscripta excedat inscriptam spatio minore, quam quali excedit conus segmentum, et cetera eadem construantur. iam quoniam figura inscripta minor est segmento, et figura circumscripta excedit inscriptam minore spatio, quam quo conus 977 segmentum excedit, adparet, etiam figuram circumsceriptam minorem esse cono *9J. rursus igitur et cylindrus primus totius cylindri axem habens 42] Εἰ ad primum cylindrum figurae cireumsceriptae axem habentem ZE eandem rationem habet, quam spatium (ὦ ad EN
+(utraque enim aequalia sunt), et ceterorum cylindrorum unusquisque eorum, qui in toto cylindro sunt axem habentes lineae 7/ E aequalem, ad cylindrum figurae circeumseriptae eodem loco positum et eundem axem habentem eam rationem habebit, quam spatium $, ad spatium respondens eorum, quae lineae ,& adplieata .sunt, adsumpto excessu, quia unusquisque eireumseriptorum praeter maximum aequalis est unicuique inscriptorum cum maximo.!) habebit igitur etiam totus cylindrus ad figuram circumsceriptam eandem rationem, quam omnia spatia $2 ad spatia adplieata cum excessibus [prop. 1]. rursus autem demonstratum est, omnia spatia €) ad omnia illa spatia
 
 1) Sint €, €; €, €, cylindri inscripti, C, C, C, C, C, cir-
-cumscripti, Καὶ cylindri totius cylindri, r, *, 7, T, Υς spatia adplicata adsumpto excessu. iam supra p. 422, 14 sq. demonstratum est K:c, — $$:7,, K:c, — &$:r, Kio 5: in, Ko m0 :7,; sed c, — C, €, — C,, ὦ, — C,, c, — Οἱ. itaque K: C, — Q9:r, Κα: Οἱ — 8:7, cett.
+cumscripti, Καὶ cylindri totius cylindri, r, *, 7, T, Υς spatia adplicata adsumpto excessu. iam supra p. 422, 14 sq. demonstratum est K:c, — $$:7,, K:c, — &$:r, Kio 5: in,
+Ko m0 :7,; sed c, — C, €, — C,, ὦ, — C,, c, — Οἱ. itaque K: C, — Q9:r, Κα: Οἱ — 8:7, cett.
 
 10
 
@@ -9702,17 +10503,21 @@ xe. !
 
 ἐπίπεδον τὸ ἀποτετμακὸς τὸ τμᾶμα τοῦ μὲν σχήματος τομὰ ἔστω ἃ 4ΒΓ ἀμβλυγωνίου κώνου τομά, τοῦ δὲ
 
-. &M Torellius. 2. M Torellius. 7. τὸν] scripsi; τὸ F, uulgo. ΨΊ 9? «ovo» Torellus. 12. ελασσ cum comp. ην ueli» F. — 14. κη΄ Torellius. 16. ἀποτμηϑη F, ut lin. 17; corr. Torellius. 17. τὸ βάσιν] scripsi; vov (comp.) βασιν F, uulgo. ἔχοντος BC*, ed. Basil, Torellius. 19. et συναμφο-
+. &M Torellius. 2. M Torellius. 7. τὸν] scripsi; τὸ
+F, uulgo. ΨΊ 9? «ovo» Torellus. 12. ελασσ cum comp. ην ueli» F. — 14. κη΄ Torellius. 16. ἀποτμηϑη F, ut lin. 17; corr. Torellius. 17. τὸ βάσιν] scripsi; vov (comp.) βασιν F, uulgo. ἔχοντος BC*, ed. Basil, Torellius. 19. et συναμφο-
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 499
 
-minorem rationem habere, quam καὶ -- Νὡ ΣΕ - ΔΝ [prop. 2]. quare etiam totus cylindrus ad figuram circumscriptam minorem rationem habebit, quam Z21:0P. sed . ut Z241:0P, ita totus cylindrus ad conum 9). itaque idem cylindrus ad figuram circumscriptam minorem rationem habet, quam ad *?P. quare [figura] circum-Scripta maior est cono "7 [Eucl. V, 8]; quod fieri non potest. nam demonstratum est, figuram circumscriptam minorem esse cono *?P. itaque segmentum conoidis minus non est cono *"P. οὖ quoniam nec maius nec minus est, constat propositum.
+minorem rationem habere, quam καὶ -- Νὡ ΣΕ - ΔΝ
+[prop. 2]. quare etiam totus cylindrus ad figuram circumscriptam minorem rationem habebit, quam Z21:0P. sed . ut Z241:0P, ita totus cylindrus ad conum 9). itaque idem cylindrus ad figuram circumscriptam minorem rationem habet, quam ad *?P. quare [figura] circum-
+Scripta maior est cono "7 [Eucl. V, 8]; quod fieri non potest. nam demonstratum est, figuram circumscriptam minorem esse cono *?P. itaque segmentum conoidis minus non est cono *"P. οὖ quoniam nec maius nec minus est, constat propositum.
 
 XXVI.
 
 Iam etiam si plano ad axem non perpendiculari segmentum conoidis obtusianguli abscinditur, 510 quoque ad segmentum coni basim habens eandem, quam segmentum, ei eundem axem eam rationem habebit, quam linea utrique aequalis, et axi segmenti et {11- ᾿ pliei lineae axi adiectae ad lineam utrique aequalem, et axi et duplici lineae axi adiectae.!)
 
-sit enim segmentum conoidis obtusianguli abscisum plano, ita ut dictum est. figura autem alio plano per axem secta ad planum segmentum abscindens perpendiculari figurae sectio sit 4 BI' coni obtusianguli sectio [prop. 11, b], plani autem segmentum abscindentis
+sit enim segmentum conoidis obtusianguli abscisum plano, ita ut dictum est. figura autem alio plano per axem secta ad planum segmentum abscindens perpendiculari figurae sectio sit 4 BI' coni obtusianguli sectio
+[prop. 11, b], plani autem segmentum abscindentis
 
 1) P. 280, 10: εἴ xo τοῦ ἀμβλυγωνίου κωνοειδέος τμᾶμα
 ἀποτμαϑῇ ἐπιπέδῳ μὴ ὀρϑῷ ποτὶ τὸν ἄξονα, τὸ ἀποτμαϑὲν τμᾶμα ποτὶ τὸ σχῆμα τὸ βάσιν ἔχον τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν, ὃ γινέται ἀπότμαμα κώνου, τοῦτον κτλ. ut hoc loco, nisi quod ibi ἀμφοτέραις legitur pro συναμφοτέραις lin. 20.
@@ -9754,7 +10559,9 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 491
 
 linea I' 4, uertex autem coni conoides comprehendentis sit punctum 6. et per B punctum ducatur lineae AI' parallela linea ^ sectionem coni contingens, et conüngat in puncto B, et [linea] a Θ ad B ducta producatur. ea igitur lineam ΑΓ in duas partes aequales secabit!), et uertex segmenti erit B, axis autem B?) et BO linea axi adiuncta [p. 278, 24]. sit autem ΒΘ --- ΘΖ -- ΖΗ.
 
-et ἃ linea P planum erigatur parallelum plano in AT' posito. contmget igitur conoides in B [prop. 16, b]. et quoniam planum in A4I' positum ad axem non perpendieulare conoides secat, sectio erit coni acutianguli sectio, et diametrus eius maior I'4 [prop. 13]. data igitur coni acutianguli sectione circum diametrum AI' descripta, et linea ΒΩ a centro erecta in plano in diametro posito ad id planum perpendiculari, in quo est coni acutianguli sectio, fieri potest, ut inueniatur cylindrus axem habens in producta linea ΒΖ, cuius in superficie sit coni acutliangüli sectio circum diametrum ΑΓ descripta.?) eo igitur inuento erit frustum quoddam cylindri eandem basim habens, quam segmentum, et eundem axem, altera autem basis eius erit planum in linea $7 positum. rursus autem hoc quoque fieri potest, ut conus inueniatur uerticem habens punétum B, cuius in superficie sit coni acuti-
+et ἃ linea P planum erigatur parallelum plano in
+AT' posito. contmget igitur conoides in B [prop. 16, b]. et quoniam planum in A4I' positum ad axem non perpendieulare conoides secat, sectio erit coni acutianguli sectio, et diametrus eius maior I'4 [prop. 13]. data igitur coni acutianguli sectione circum diametrum
+AI' descripta, et linea ΒΩ a centro erecta in plano in diametro posito ad id planum perpendiculari, in quo est coni acutianguli sectio, fieri potest, ut inueniatur cylindrus axem habens in producta linea ΒΖ, cuius in superficie sit coni acutliangüli sectio circum diametrum ΑΓ descripta.?) eo igitur inuento erit frustum quoddam cylindri eandem basim habens, quam segmentum, et eundem axem, altera autem basis eius erit planum in linea $7 positum. rursus autem hoc quoque fieri potest, ut conus inueniatur uerticem habens punétum B, cuius in superficie sit coni acuti-
 
 1) Zeitschr. f. Math., hist. Abth. XXV. p. 56 nr. 26; cfr.
 supra p. 381 not. 3.
@@ -9796,9 +10603,12 @@ Archimedes, ed. Heiberg. I. 28
 
 434 ΠΕΡῚ K€&$NOEIAESN ΚΑῚ ZoAIPOEIAEQNN.
 
-» A 2 ^ τῷ Ψ᾽ εἰ μὲν δυνατόν ἐστιν, ἔστω usitov. ἐγγεγράφϑω ^ 4 ^ , E ^ δὴ sig τὸ τοῦ κωνοειδέος τμᾶμα σχῆμα στερεόν. καὶ Pd , , y ἄλλο περιγεγράφϑω ἐκ κυλίνδρου τόμων ἴσον ὕψος ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ
+» A 2 ^ τῷ Ψ᾽ εἰ μὲν δυνατόν ἐστιν, ἔστω usitov. ἐγγεγράφϑω ^ 4 ^ , E ^ δὴ sig τὸ τοῦ κωνοειδέος τμᾶμα σχῆμα στερεόν. καὶ
+Pd , , y ἄλλο περιγεγράφϑω ἐκ κυλίνδρου τόμων ἴσον ὕψος ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ
 - - » , 53
-τοῦ κωνοειδέος τμᾶμα τοῦ "U^ κώνου. ἐπεὶ ovv τὸ περιγεγραμμένον σχῆμα μεῖξον ἐὸν τοῦ τμάματος ἐλάσ- e - — σονι ὑπερέχει τοῦ ἐγγεγραμμένου σχήματος, ἢ τὸ τμᾶμα τοῦ Ψ κώνου, δῆλον, ὅτι μεῖξόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ "V κώνου. διάχϑω δὴ τὰ ἐπίπεδα τῶν τό- μῶν τῶν ἐγγεγραμμένων ἐν τῷ τμάματι πάντων ἔστε ποτὶ τὰν ἐπιφάνειαν τοῦ τόμου τοῦ βάσιν ἔχοντος τὰν e - , V» 1 eu e αὐτὰν τῷ τμαάματι καὶ ἄξονα τὸν αὐτόν, καὶ & τε BP , , » » M P4 Ἁ τῷ Ἁ P τρίτον μέρος ἔστω τᾶς B, καὶ τὰ ἄλλα τὰ αὑτὰ τοῖς πρότερον κατεσκευάσϑω. πάλιν δὴ. ὁ πρῶτος τόμος ^" 2 — tU , c ^ x A M τῶν £v τῷ ολῷ τομῷ ὁ ἔχων ἄξονα τὰν 4E ποτὶ M ^- , ^ , » , , , τὸν πρῶτον τόμον τῶν fv τῷ ἐγγεγραμμένῳ σχήματι Ed - u ' τὸν ἔχοντα ἄξονα τὰν ZLE τοῦτον ἔχει τὸν λόγον, ὃν τὸ ἀπὸ τᾶς 44 τετράγωνον ποτὶ τὸ ἀπὸ τᾶς ΚΕ. οἵ γὰρ τόμοι o( ἴσον ὕψος ἐχόντες τὸν αὐτὸν ἔχοντι λόγον ποτ᾽ ἀλλάλους, ὅνπερ αἱ βασίες αὐτῶν. αἱ δὲ βασίες αὐτῶν, ἐπεὶ ὁμοίαι ἐντὶ ὀξυγωνίων κώνων , ' 5... SUA / » 3 3 ,
+τοῦ κωνοειδέος τμᾶμα τοῦ "U^ κώνου. ἐπεὶ ovv τὸ περιγεγραμμένον σχῆμα μεῖξον ἐὸν τοῦ τμάματος ἐλάσ- e - — σονι ὑπερέχει τοῦ ἐγγεγραμμένου σχήματος, ἢ τὸ τμᾶμα τοῦ Ψ κώνου, δῆλον, ὅτι μεῖξόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ "V κώνου. διάχϑω δὴ τὰ ἐπίπεδα τῶν τό- μῶν τῶν ἐγγεγραμμένων ἐν τῷ τμάματι πάντων ἔστε ποτὶ τὰν ἐπιφάνειαν τοῦ τόμου τοῦ βάσιν ἔχοντος τὰν e - , V» 1 eu e αὐτὰν τῷ τμαάματι καὶ ἄξονα τὸν αὐτόν, καὶ & τε BP , , » » M P4 Ἁ τῷ Ἁ P τρίτον μέρος ἔστω τᾶς B, καὶ τὰ ἄλλα τὰ αὑτὰ τοῖς πρότερον κατεσκευάσϑω. πάλιν δὴ. ὁ πρῶτος τόμος ^" 2 — tU , c ^ x A M τῶν £v τῷ ολῷ τομῷ ὁ ἔχων ἄξονα τὰν 4E ποτὶ
+M ^- , ^ , » , , , τὸν πρῶτον τόμον τῶν fv τῷ ἐγγεγραμμένῳ σχήματι
+Ed - u ' τὸν ἔχοντα ἄξονα τὰν ZLE τοῦτον ἔχει τὸν λόγον, ὃν τὸ ἀπὸ τᾶς 44 τετράγωνον ποτὶ τὸ ἀπὸ τᾶς ΚΕ. οἵ γὰρ τόμοι o( ἴσον ὕψος ἐχόντες τὸν αὐτὸν ἔχοντι λόγον ποτ᾽ ἀλλάλους, ὅνπερ αἱ βασίες αὐτῶν. αἱ δὲ βασίες αὐτῶν, ἐπεὶ ὁμοίαι ἐντὶ ὀξυγωνίων κώνων , ' 5... SUA / » 3 3 ,
 τομαί, τὸν αὑτὸν [ovv| λόγον ἔχοντι mov ἄλλαλας.
 κι ρ-ς , , ? — , κι i" , ον αἱ ὁμολόγοι διαμέτροι αὐτᾶν δυνάμει. ov δὲ Aoyov ἔχει τὸ ἀπὸ τᾶς 4.4 τετράγωνον ποτὶ τὸ ἀπὸ τᾶς KE, τοῦτον ἔχει τὸ ὑπὸ τᾶν Z4, 4B περιεχόμενον ποτὶ τὸ ὑπὸ τᾶν LE, ΕΒ. ἐπεί ἐστιν ἃ uiv Z4 ἀγμένα
 1. μέν] scripsi; yog (comp.) ux F, uulgo; μέν ἐστι Torel-
@@ -9811,7 +10621,10 @@ Basil, Torellius. 5. vzsosy cum comp. ἣν uel w F. 8. σχή- ματος] τμ
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 485
 
-inscribatur igitur segmento conoidis figura solida, et alia cireumseribatur ex cylindri frustis altitudinem aequalem habentibus composita, iia ut figura circumseripta excedat inscriptam spatio minore, quam quali excedit segmentum conoidis conum 93 [prop. 20]. iam quoniam figura circumscripta, quae segmento maior est, minore spatio figuram inscriptam excedit, quam quo segmentum excedit conum UJ, adparet, figuram inseriptam maiorem esse cono V). producantur igitur plana frustorum omnium segmento inscriptorum usque ad superfieiem frusti basim habentis eandem, quam segmentum, et eundem axem, et sit BP-—31BA, eb cetera eadem construantur, quae antea. rursus igitur primum írustum totius frusti axem habens AE ad primum írustum figurae inscriptae axem habens A4 E eam rationem habet, quam 4421": Καὶ αἰ nam frusta altitudinem aequalem habentia eam inter se rationem habent, quam bases [cfr. prop. 10]. bases autem, quoniam sectiones conorum acutiangulorum similes sunt [prop. 14 coroll], eandem inter se rationem habent, quam quadrata diametrorum respondentium [prop. 6 coroll]. sed DU T TIBET E—ZA4X4BOZESEB,
+inscribatur igitur segmento conoidis figura solida, et alia cireumseribatur ex cylindri frustis altitudinem aequalem habentibus composita, iia ut figura circumseripta excedat inscriptam spatio minore, quam quali excedit segmentum conoidis conum 93 [prop. 20]. iam quoniam figura circumscripta, quae segmento maior est, minore spatio figuram inscriptam excedit, quam quo segmentum excedit conum UJ, adparet, figuram inseriptam maiorem esse cono V). producantur igitur plana frustorum omnium segmento inscriptorum usque ad superfieiem frusti basim habentis eandem, quam segmentum, et eundem axem, et sit
+BP-—31BA, eb cetera eadem construantur, quae antea. rursus igitur primum írustum totius frusti axem habens AE ad primum írustum figurae inscriptae axem habens
+A4 E eam rationem habet, quam 4421": Καὶ αἰ nam frusta altitudinem aequalem habentia eam inter se rationem habent, quam bases [cfr. prop. 10]. bases autem, quoniam sectiones conorum acutiangulorum similes sunt [prop. 14 coroll], eandem inter se rationem habent, quam quadrata diametrorum respondentium [prop. 6 coroll]. sed
+DU T TIBET E—ZA4X4BOZESEB,
 
 lius. 11. svysyo. F. τμάματι] scripsi; σχηματι F, uulgo. ἔστε] sccsuroa, F; corr. Torellius. 12. τὰν] (prius) scripsi, τὴν F, uulgo; om. ed. Basil, Torellius. 14. τὰ ἄλλα] scripsi; τ΄ clc F, uulgo. 15. κατεσκευάσϑω] scripsi; κατασκευασϑὼ F, uulgo. 16. ἄξονα] c Pul 17. τῶν] Scripsi; τὸν F, uulgo.
 20. εχωντι F. 21. αἵ δὲ βασίες αὐτῶν] om. Εἰ; corr. Com-
@@ -9830,7 +10643,8 @@ Sic etiam p. 436 lin. 3. ?7. ZEB E uulgo, at, p. 436 lin. 4,
 
 436 ΠΕΡῚ KOSNOEIAES9N ΚΑῚ XZoAIPOEIAE9N.
 
-^^ € , διὰ τοῦ O, καϑ' ὃ αἱ ἔγγιστα συμπίπτοντι, αἱ δὲ 44. ΚΕ παρὰ τὰν κατὰ τὸ Β ἐπιψαύουσαν. ἔστιν δὲ τὸ μὲν ὑπὸ τᾶν ZZ, 4B περιεχόμενον ἴσον τῷ “2 yo-Qíp, τὸ δὲ ὑπὸ τᾶν ΖΕ, ΕΒ τῷ ΞΜ. ἔχει οὖν ὃ πρῶτος τόμος τῶν ἐν τῷ ὅλῳ τόμῳ ὁ ἔχων ἄξονα τὰν 4Ε ποτὶ τὸν πρῶτον τόμον τῶν ἐν τῷ ἐγγε-
+^^ € , διὰ τοῦ O, καϑ' ὃ αἱ ἔγγιστα συμπίπτοντι, αἱ δὲ 44. ΚΕ παρὰ τὰν κατὰ τὸ Β ἐπιψαύουσαν. ἔστιν δὲ τὸ μὲν ὑπὸ τᾶν ZZ, 4B περιεχόμενον ἴσον τῷ “2 yo-
+Qíp, τὸ δὲ ὑπὸ τᾶν ΖΕ, ΕΒ τῷ ΞΜ. ἔχει οὖν ὃ πρῶτος τόμος τῶν ἐν τῷ ὅλῳ τόμῳ ὁ ἔχων ἄξονα τὰν 4Ε ποτὶ τὸν πρῶτον τόμον τῶν ἐν τῷ ἐγγε-
 
 , , ' ᾽ p ' ' γραμμένῳ σχήματι vov ἔχοντα ἄξονα τὰν ΖΕ τὸν
 
@@ -9862,14 +10676,17 @@ i
 3 δ δ - , τι , M , A αὐτὸν ἕξοῦντι λόγον. ov παντὰ τὰ $) χωρία moti -
 
 1. ὃ αἴ] ας F; corr. Torellius. συμπίπτωντι F. 4. EN]
-Torellius, ut lin. 8. 6. τῶν] scripsi; ro» F, uulgo. 8. τό] (prius) ro F. 10. τὰν] addidi; om. F, uulgo. 12, τάν] addidi ; om. F, uulgo. 13. τὰν Ξ] τὰ NX EF; corr. ed. Basil. — 15. τόμοι of] om. Εἰ; corr. Torellius. 17. πληϑὴ F. κατά] κα supra manu 1 F. 18. ἔχοντα] εχωντι F; ἔχοντι uulgo; corr.
+Torellius, ut lin. 8. 6. τῶν] scripsi; ro» F, uulgo. 8. τό]
+(prius) ro F. 10. τὰν] addidi; om. F, uulgo. 12, τάν] addidi ; om. F, uulgo. 13. τὰν Ξ] τὰ NX EF; corr. ed. Basil. — 15. τόμοι of] om. Εἰ; corr. Torellius. 17. πληϑὴ F. κατά] κα supra manu 1 F. 18. ἔχοντα] εχωντι F; ἔχοντι uulgo; corr.
 Torellius. αλλαλους F; corr. BC. 20. ποϑ᾽ ἕν] scripsi;
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 451
 
-quoniam Z7/ linea per € ducta est, in quo lineae sectioni proximae inter se incidunt, et 471, K E lineae in puncto B contingenti parallelae.!") sed Z4» 48 - (2,
+quoniam Z7/ linea per € ducta est, in quo lineae sectioni proximae inter se incidunt, et 471, K E lineae in puncto B contingenti parallelae.!") sed
+Z4» 48 - (2,
 
-οὐ ZE»« EB ---ἰ Μ. itaque primum frustum totius frusti axem habens ΖΕ ad primum frustum figurae inscriplae axem habens Z/E eandem rationem habet, quam (ὦ ad ,5M. et ceterorum quoque frustorum unumquodque eorum, quae in toto frusto sunt axem habentia lineam lineae ZE aequalem, ad frustum in figura inscripta eodem loco positum et axem habens lineam lineae Z/ E aequalem eam rationem habet, quam spatium £4, ad respondens spatium eorum, quae lineae A adplieata sunt figura quadrata excedentia. rursus igitur magnitudines quaedam sunt, frusta totius frusti, et aliae magnitudines, spatia, in quibus est littera f$), numero frustis aequales et binae cum binis in eadem proportione. et frusta cum aliis frustis, quae in figura inscripta sunt, in proportione sunt, ultimum autem Ífrustum in nulla proportione?), et spatia ££ cum alins spatiis, quae lineae 5 adplicata sunt figuris quadratis excedentia, respondentia in iisdem proportionibus, ultimum autem in nulla est. adparet igitur, eliam omnia frusta ad omnia eandem rationem habitura esse, quam omnia spatia “(ὁ ad omnia spatia
+οὐ ZE»« EB ---ἰ Μ. itaque primum frustum totius frusti axem habens ΖΕ ad primum frustum figurae inscriplae axem habens Z/E eandem rationem habet, quam (ὦ ad ,5M. et ceterorum quoque frustorum unumquodque eorum, quae in toto frusto sunt axem habentia lineam lineae ZE aequalem, ad frustum in figura inscripta eodem loco positum et axem habens lineam lineae Z/ E aequalem eam rationem habet, quam spatium £4, ad respondens spatium eorum, quae lineae
+A adplieata sunt figura quadrata excedentia. rursus igitur magnitudines quaedam sunt, frusta totius frusti, et aliae magnitudines, spatia, in quibus est littera f$), numero frustis aequales et binae cum binis in eadem proportione. et frusta cum aliis frustis, quae in figura inscripta sunt, in proportione sunt, ultimum autem Ífrustum in nulla proportione?), et spatia ££ cum alins spatiis, quae lineae 5 adplicata sunt figuris quadratis excedentia, respondentia in iisdem proportionibus, ultimum autem in nulla est. adparet igitur, eliam omnia frusta ad omnia eandem rationem habitura esse, quam omnia spatia “(ὁ ad omnia spatia
 
 1) Apollon. I, 21; Zeitschr. f. Math., hist. Abth, XXV p. 55
 nr. 24; cfr. supra p. 422, 5 sq.
@@ -9929,7 +10746,11 @@ Z4: P; cfr. p. 420, 8 sq. itaque figura minor est cono.
 
 Παντὸς σχήματος σφαιροειδέος ἐπιπέδῳ τμαϑέντος
 
-διὰ τοῦ κέντρου ὀρϑῷ ποτὶ τὸν ἄξονα τὸ ἁμίσεον τοῦ σφαιροειδέος διπλάσιόν ἐστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἔστω σφαιροειδὲς δχῆμα ἐπιπέδῳ τετμαμένον διὰ a , ? A 4 ' » D N τοῦ χέντρου ὀρϑῷ ποτὶ τὸν ἄξονα. τμαϑέντος δὲ , —" 2 ? , M ω 227 -" M , αὐτοῦ ἄλλῳ ἐπιπέδῳ διὰ τοῦ ἄξονος τοῦ μὲν ὀχήματος e LI c 3 , , , τομὰ ἔστω & ABI ὀξυγωνίου κώνου τομά, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σφαιροειδέος & BA, κέντρον δὲ τὸ Θ. διοίσει δὲ οὐδέν, εἴτε ἃ μείζων ἐστὶ διά- usrtoog ἃ ΒΩ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς. εἴτε ἃ ἐλάσσων. τοῦ δὲ τετμακότος ἐπιπέδου τὸ σχῆμα τομὰ ἔστω ἃ I'4 εὐϑεῖα. ἐσσείται δὴ αὐτὰ διὰ τοῦ O καὶ ὀρϑὰς ποιήσει γωνίας ποτὶ τὰν Β4ΐ, ἐπεὶ τὸ DES) c , * - / LA u$ ER, ' ἐπίπεδον ὑποκείται διὰ τοῦ κέντρου τε ἄχϑαι καὶ ὀρϑὸν εἶμεν ποτὶ τὸν ἄξονα. δεικτέον, ὅτι τὸ ἁμίσεον τοῦ σφαιροειδέος τμᾶμα τὸ βάσιν μὲν ἔχον τὸν χύκλον τὸν περὶ διάμετρον τὰν 4ΓΓ, κορυφὰν δὲ τὸ B σα- " , , 3 ^ p. - , 2 μεῖον διπλάσιόν ἐστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἔστω γὰρ κῶνός τις, ἐν ᾧ τὸ "P, διπλασίων τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ N M 2 ἜΑ ^N M M Ἁ € , d ἄξονα τὸν αὐτὸν τὰν OB. φαμὶ δὴ τὸ ἀμίέδεον τοῦ σφαιροειδέος ἴσον εἶμεν τῷ Ψ κώνῳ. εἰ οὖν μή ἐστιν ἴσον τὸ ἁμέίσεον τοῦ σφαιροειδέος τῷ Ψ κώνῳ. ἔστω πρῶτον, εἰ δυνατόν, usifov. ἐγγεγράφϑω δὴ
+διὰ τοῦ κέντρου ὀρϑῷ ποτὶ τὸν ἄξονα τὸ ἁμίσεον τοῦ σφαιροειδέος διπλάσιόν ἐστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἔστω σφαιροειδὲς δχῆμα ἐπιπέδῳ τετμαμένον διὰ a , ? A 4 ' » D N τοῦ χέντρου ὀρϑῷ ποτὶ τὸν ἄξονα. τμαϑέντος δὲ , —" 2 ? , M ω 227 -" M , αὐτοῦ ἄλλῳ ἐπιπέδῳ διὰ τοῦ ἄξονος τοῦ μὲν ὀχήματος e LI c 3 , , , τομὰ ἔστω & ABI ὀξυγωνίου κώνου τομά, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σφαιροειδέος & BA, κέντρον δὲ τὸ Θ. διοίσει δὲ οὐδέν, εἴτε ἃ μείζων ἐστὶ διά- usrtoog ἃ ΒΩ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς. εἴτε ἃ ἐλάσσων. τοῦ δὲ τετμακότος ἐπιπέδου τὸ σχῆμα τομὰ ἔστω ἃ I'4 εὐϑεῖα. ἐσσείται δὴ αὐτὰ διὰ τοῦ
+O καὶ ὀρϑὰς ποιήσει γωνίας ποτὶ τὰν Β4ΐ, ἐπεὶ τὸ
+DES) c , * - / LA u$ ER, ' ἐπίπεδον ὑποκείται διὰ τοῦ κέντρου τε ἄχϑαι καὶ ὀρϑὸν εἶμεν ποτὶ τὸν ἄξονα. δεικτέον, ὅτι τὸ ἁμίσεον τοῦ σφαιροειδέος τμᾶμα τὸ βάσιν μὲν ἔχον τὸν χύκλον τὸν περὶ διάμετρον τὰν 4ΓΓ, κορυφὰν δὲ τὸ B σα-
+" , , 3 ^ p. - , 2 μεῖον διπλάσιόν ἐστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἔστω γὰρ κῶνός τις, ἐν ᾧ τὸ "P, διπλασίων τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ
+N M 2 ἜΑ ^N M M Ἁ € , d ἄξονα τὸν αὐτὸν τὰν OB. φαμὶ δὴ τὸ ἀμίέδεον τοῦ σφαιροειδέος ἴσον εἶμεν τῷ Ψ κώνῳ. εἰ οὖν μή ἐστιν ἴσον τὸ ἁμέίσεον τοῦ σφαιροειδέος τῷ Ψ κώνῳ. ἔστω πρῶτον, εἰ δυνατόν, usifov. ἐγγεγράφϑω δὴ
 
 1. x9" Torellius. 6. σχῆμα] τμημὰα F; corr. ed Basil.*;
 »portiof Cr. τετμημενον F, uulgo. 8. διά] scripsi; του μὲν δια F, uulgo. σχήματος] τμηματος F; corr. B. 11. 0] Oz F.
@@ -9942,7 +10763,8 @@ XXVII.
 
 Quauis figura sphaeroidis per centrum plano ad axem perpendiculari secta, dimidia pars sphaeroidis duplo maior est cono basim eandem habenti, quam segmentum, et eundem axem.!)
 
-sit figura sphaeroidis per centrum plano ad axem perpendiculari secta. ea autem alio plano per axem posito secta, figurae sectio sit 4BI'4 coni acutianguli sectio [prop. 11, c], diametrus autem eius et axis sphaeroidis ΒΖ, centrum autem 0. nihil autem interest, utrum maior diametrus sectionis coni acutianguli sit. B1 an minor. plani autem figuram secantis sectio sit linea IA. ea igitur per punctum 6 [ducta] erit, e& cum linea Bf rectos angulos faciet, quoniam suppositum est, planum et per centrum ductum esse et ad axem perpendiculare [Euel. XI, 18 et XI def. 4]. demonstrandum est, dimidiam partem sphaeroidis basim habentem circulum circum diametrum .4I' descriptum, uerticem autem punetum B duplo maiorem esse cono basim eandem habenti, quam segmentum, et eundem axem.
+sit figura sphaeroidis per centrum plano ad axem perpendiculari secta. ea autem alio plano per axem posito secta, figurae sectio sit 4BI'4 coni acutianguli sectio [prop. 11, c], diametrus autem eius et axis sphaeroidis ΒΖ, centrum autem 0. nihil autem interest, utrum maior diametrus sectionis coni acutianguli sit. B1 an minor. plani autem figuram secantis sectio sit linea IA. ea igitur per punctum 6 [ducta] erit, e& cum linea Bf rectos angulos faciet, quoniam suppositum est, planum et per centrum ductum esse et ad axem perpendiculare
+[Euel. XI, 18 et XI def. 4]. demonstrandum est, dimidiam partem sphaeroidis basim habentem circulum circum diametrum .4I' descriptum, uerticem autem punetum B duplo maiorem esse cono basim eandem habenti, quam segmentum, et eundem axem.
 
 sib enim conus aliquis, in quo sit littera 9/, duplo maior cono basim habenti eandem, quam segmentum, ei eundem axem B. dico igitur, dimidiam partem sphaeroidis aequalem esse cono *F. iam si dimidia pars sphaeroidis cono 9 aequalis non est, sit primum, si fieri potest, maior. inscribatur igitur segmento,
 
@@ -9959,7 +10781,8 @@ sib enim conus aliquis, in quo sit littera 9/, duplo maior cono basim habenti ea
 
 εἰς τὸ τμᾶμα τὸ ἁμίσεον τοῦ σφαιροειδέος σχῆμα στε- ρεόν, καὶ ἄλλο περιγεγράφϑω ἐκ κυλίνδρων ὕψος ἴσον
 
-ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ 5 ἁμίσεον τοῦ σφαιροειδέος vot "IU κώνου. ἐπεὶ οὖν μεῖξον ἐὸν τὸ περιγεγραμμένον σχῆμα τοῦ ἁμίσεος τοῦ σφαιροειδέος ἐλάσσονι ὑπερέχει τοῦ ἐγγεγραμ- μένου σχήματος, ἢ τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ Jj χώνου, δῆλον οὖν, ὅτι καὶ τὸ ἐγγεγραμμένον σχῆμα 10 ἐν τῷ τμάματι τῷ ἁμισέῳ τοῦ σφαιροειδέος μεῖξόν
+ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ 5 ἁμίσεον τοῦ σφαιροειδέος vot "IU κώνου. ἐπεὶ οὖν μεῖξον ἐὸν τὸ περιγεγραμμένον σχῆμα τοῦ ἁμίσεος τοῦ σφαιροειδέος ἐλάσσονι ὑπερέχει τοῦ ἐγγεγραμ- μένου σχήματος, ἢ τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ
+Jj χώνου, δῆλον οὖν, ὅτι καὶ τὸ ἐγγεγραμμένον σχῆμα 10 ἐν τῷ τμάματι τῷ ἁμισέῳ τοῦ σφαιροειδέος μεῖξόν
 
 8. ἐχόντων] εχον τον (comp.) F. Litteram P in figura ad-
 
@@ -9967,9 +10790,11 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 443
 
 quod dimidia pars est sphaeroidis, figura solida, et alia cireumscribatur ex cylindris altitudinem aequalem habentibus composita, ita ut figura circumscripta , excedat inscriptam minore spatio, quam quali excedit dimidia pars sphaeroidis conum * [prop. 19]. itaque quoniam figura circumscripta, quae maior est dimidia parte sphaeroidis, minore spatio excedit figuram in-. scriptam, quam quo dimidia pars sphaeroidis conum *PF
 | excedit, adparet, etiam figuram segmento inscriptam,
-quod dimidia pars sphaeroidis est, maiorem esse cono J'. sit igitur cylindrus basim habens circulum circum
+quod dimidia pars sphaeroidis est, maiorem esse cono
+J'. sit igitur cylindrus basim habens circulum circum
 
-didi; quadratum 1 addidit Torellius, sed seorsum; ego cum ceteris 1unxi. 6. ἁμίσεος] F; ἁμίσεως uulgo. T. ἐλάσσονι] Nizzius; ἐλασσον F, uulgo. d οὖ» delendum? 10. τῷ ἁἀμισέῳ] scripsi; vov ἀμισεος FCD, vov ἁμίσεως uulgo.
+didi; quadratum 1 addidit Torellius, sed seorsum; ego cum ceteris 1unxi. 6. ἁμίσεος] F; ἁμίσεως uulgo. T. ἐλάσσονι]
+Nizzius; ἐλασσον F, uulgo. d οὖ» delendum? 10. τῷ ἁἀμισέῳ] scripsi; vov ἀμισεος FCD, vov ἁμίσεως uulgo.
 
 10
 
@@ -9981,14 +10806,18 @@ didi; quadratum 1 addidit Torellius, sed seorsum; ego cum ceteris 1unxi. 6. ἁ�
 
 444 ΠΕΡῚ KGNOEIAE9N ΚΑῚ X$AIPOEIAESNN.
 
-ἐστι τοῦ Ψ' χώνου. ἔστω δὴ κύλινδρος βάσιν μὲν ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν 41, ἄξονα δὲ τὰν ΒΘ. ἐπεὶ οὖν οὗτος ὁ κύλινδρος τριπλάσιός ἔστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμά- ματι καὶ ἄξονα τὸν αὐτόν, ὁ δὲ "V κῶνος διπλάσιός ἐστι τοῦ αὐτοῦ κώνου. δῆλον. ὡς ὃ κύλινδρος ἡμιό- λιός ἐστι τοῦ Ψ' κώνου. ἐκβεβλήσθω δὴ τὰ ἐπίπεδα τῶν κυλίνδρων πάντων, ἐξ ὧν συγκείται τὸ ἐγγεγραμ- μένον σχῆμα. ἔστε ποτὶ τὰν ἐπιφάνειαν τοῦ κυλίνδρου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἐσσείται δὴ ὃ ὅλος κύλινδρος διαιρημένος εἰς κυλίνδρους. τῷ μὲν πλήϑει ἴσους τοῖς κυλίνδροις τοῖς ἐν τῷ περιγεγραμμένῳ σχήματι, τῷ δὲ μεγέϑει ἴσους τῷ μεγίστῳ αὐτῶν. ἔστων οὖν γραμμαὶ κει- μέναι, ἐφ᾽ ἂν τὰ A, τῷ πλήϑει ἴσαις τοῖς τμαμάτεσσι τοῖς τᾶς BO εὐϑείας, τῷ δὲ μεγέϑει ἴσα ἑκάστα τᾷ BO, καὶ ἀπὸ ἑκάστας τετράγωνον ἀναγεγράφϑω. ἀφαι- ρήσθϑω δὴ ἀπὸ μὲν τοῦ ἐσχάτου τετραγώνου γνώμων πλάτος ἔχων ἴσον τᾷ ΒΙ. ἐσσείται δὴ οὗτος ἴσος τῷ περιεχομένῳ ὑπὸ τᾶν BI, Iz. ἀπὸ δὲ τοῦ παρ᾽ αὐτῷ τετραγώνου γνώμων ἀφαιρήσϑω πλάτος ἔχων διπλάσιον τᾶς ΒΙ. ἐσσείται δὴ οὗτος ἴσος τῷ περι- ἐχομένῳ ὑπὸ τᾶν BX, X4. καὶ ἀεὶ ἀπὸ τοῦ ἐχομένου τετραγώνου γνώμων ἀφαιρήσϑω, οὗ πλάτος ἑνὶ τμά- ματι μεῖζον τοῦ πλάτεος τοῦ πρὸ αὐτοῦ ἀφαιρημένου γνώμονος. ἐσσείται δὴ ἕκαστος αὐτῶν ἴσος τῷ περι-
+ἐστι τοῦ Ψ' χώνου. ἔστω δὴ κύλινδρος βάσιν μὲν ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν 41, ἄξονα δὲ τὰν ΒΘ. ἐπεὶ οὖν οὗτος ὁ κύλινδρος τριπλάσιός ἔστι τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμά- ματι καὶ ἄξονα τὸν αὐτόν, ὁ δὲ "V κῶνος διπλάσιός ἐστι τοῦ αὐτοῦ κώνου. δῆλον. ὡς ὃ κύλινδρος ἡμιό- λιός ἐστι τοῦ Ψ' κώνου. ἐκβεβλήσθω δὴ τὰ ἐπίπεδα τῶν κυλίνδρων πάντων, ἐξ ὧν συγκείται τὸ ἐγγεγραμ- μένον σχῆμα. ἔστε ποτὶ τὰν ἐπιφάνειαν τοῦ κυλίνδρου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἐσσείται δὴ ὃ ὅλος κύλινδρος διαιρημένος εἰς κυλίνδρους. τῷ μὲν πλήϑει ἴσους τοῖς κυλίνδροις τοῖς ἐν τῷ περιγεγραμμένῳ σχήματι, τῷ δὲ μεγέϑει ἴσους τῷ μεγίστῳ αὐτῶν. ἔστων οὖν γραμμαὶ κει- μέναι, ἐφ᾽ ἂν τὰ A, τῷ πλήϑει ἴσαις τοῖς τμαμάτεσσι τοῖς τᾶς BO εὐϑείας, τῷ δὲ μεγέϑει ἴσα ἑκάστα τᾷ
+BO, καὶ ἀπὸ ἑκάστας τετράγωνον ἀναγεγράφϑω. ἀφαι- ρήσθϑω δὴ ἀπὸ μὲν τοῦ ἐσχάτου τετραγώνου γνώμων πλάτος ἔχων ἴσον τᾷ ΒΙ. ἐσσείται δὴ οὗτος ἴσος τῷ περιεχομένῳ ὑπὸ τᾶν BI, Iz. ἀπὸ δὲ τοῦ παρ᾽ αὐτῷ τετραγώνου γνώμων ἀφαιρήσϑω πλάτος ἔχων διπλάσιον τᾶς ΒΙ. ἐσσείται δὴ οὗτος ἴσος τῷ περι- ἐχομένῳ ὑπὸ τᾶν BX, X4. καὶ ἀεὶ ἀπὸ τοῦ ἐχομένου τετραγώνου γνώμων ἀφαιρήσϑω, οὗ πλάτος ἑνὶ τμά- ματι μεῖζον τοῦ πλάτεος τοῦ πρὸ αὐτοῦ ἀφαιρημένου γνώμονος. ἐσσείται δὴ ἕκαστος αὐτῶν ἴσος τῷ περι-
 
 1. βάσιν] scripsi; ὃ βασιν F, uulgo. 9. ἔστε] εσσειται F';
-corr. Torellius. 11. διαιρημένος} scripsi; δεαιρουμένος F, uulgo. 14. ἔστων scripsi; ἔστω δὴ F; ἔστωσαν δή Nizzius cum BD. 15. :c« F; corr. Torellius. τμημασι F, uulgo; τμάμασι Torellius. 19. ἴσον] scripsi; ce» F, uulgo. δή] Nizzius; δὲ F, uulgo. 21. τετραγωνων F. 22. τῷ] vo F.
+corr. Torellius. 11. διαιρημένος} scripsi; δεαιρουμένος F, uulgo. 14. ἔστων scripsi; ἔστω δὴ F; ἔστωσαν δή Nizzius cum BD. 15. :c« F; corr. Torellius. τμημασι F, uulgo; τμάμασι Torellius. 19. ἴσον] scripsi; ce» F, uulgo. δή]
+Nizzius; δὲ F, uulgo. 21. τετραγωνων F. 22. τῷ] vo F.
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 445
 
-diametrum A4I' descriptum, axem autem BO. iam quoniam hie eylindrus triplo maior est cono basim habenti eandem, quam segmentum, et eundem axem [Euel. XII, 10; cfr. supra prop. 10], sed conus * duplo maior eodem cono, adparet, cylindrum dimidia parte maiorem esse cono 9. producantur igitur plana omnium eylindrorum, ex quibus composita est figura inscripta, usque ad superficiem cylindri basim habentis eandem; quam segmentum, et eundem axem. totus igitur cylindrus diuisus erit in cylindros numero aequales cylindris figurae circumsceriptae, magnitudine autem maximo eorum aequales. ponantur igitur lineae quaedam, in quibus sint litterae ,Z, numero partibus lineae BO aequales, magnitudine autem singulae aequales lineae BO, et in singulis quadratum construatur. auferatur igitur ab ultimo quadrato gnomon latitudinem habens lineae BJ aequalem. is igitur aequalis erit BI? 14." a quadrato autem ei proximo auferatur gnomon latitudinem habens 2 BI. is igitur aequalis ert BX»« X4. οὖ semper deinceps a quadrato sequenti auferatur gnomon, cuius latitudo una parte
+diametrum A4I' descriptum, axem autem BO. iam quoniam hie eylindrus triplo maior est cono basim habenti eandem, quam segmentum, et eundem axem
+[Euel. XII, 10; cfr. supra prop. 10], sed conus * duplo maior eodem cono, adparet, cylindrum dimidia parte maiorem esse cono 9. producantur igitur plana omnium eylindrorum, ex quibus composita est figura inscripta, usque ad superficiem cylindri basim habentis eandem; quam segmentum, et eundem axem. totus igitur cylindrus diuisus erit in cylindros numero aequales cylindris figurae circumsceriptae, magnitudine autem maximo eorum aequales. ponantur igitur lineae quaedam, in quibus sint litterae ,Z, numero partibus lineae BO aequales, magnitudine autem singulae aequales lineae BO, et in singulis quadratum construatur. auferatur igitur ab ultimo quadrato gnomon latitudinem habens lineae BJ aequalem. is igitur aequalis erit
+BI? 14." a quadrato autem ei proximo auferatur gnomon latitudinem habens 2 BI. is igitur aequalis ert BX»« X4. οὖ semper deinceps a quadrato sequenti auferatur gnomon, cuius latitudo una parte
 [lineae BO| maior est latitudine gnomonis ante ablati.
 unusquisque igitur eorum aequalis erit spatio partibus
 
@@ -10010,7 +10839,8 @@ uulgo. ἑνί] scripsi; μὲν ἡ FCD; uiv ἴσον AB, ed. Basil; uiv ἔχ
 
 ὅλῳ κυλίνδρῳ ποτὶ πάντας vovg ἑτέρους κυλίνδρους τὸν αὐτὸν ἑξοῦντι λόγον. ὃν πάντα τὰ τετράγωνα ποτὶ πάντας τοὺς γνωμόνας τοὺς ἀφαιρημένους ἀπ᾽ αὐτῶν. ὁ ἄρα κύλινδρος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸ ἐγγεγραμμένον σχῆμα τὸν αὐτὸν ἔχει λόγον, ὃν πάντα τὰ τετράγωνα ποτὶ πάντας τοὺς γνωμόνας τοὺς ἀφαιρημένους ἀπ᾽ αὐτῶν. τὰ δὲ τετράγωνα πάντων τῶν γνωμόνων τῶν ἀφαιρημένων ἀπ᾽ αὐτῶν μείξονά ἐντι ἢ ἡμιόλια. ἐντὶ γάρ τινὲς γραμμαὶ κειμέναι αἵ ΞΡ, 2X, ET, RT, 5t
 
-τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, καὶ & ἐλαχίστα ἴσα τᾷ ὑπεροχᾷ. ἐντὶ δὲ καὶ ἄλλαι γραμμαί, ἐφ᾽ &v τὰ δύο B.E. τῷ μὲν πλήϑει ἴσαι ταύταις, τῷ “δὲ μεγέϑει ἑκάστα ἴσα τᾷ μεγίστᾳ. τὰ οὖν τετράγωνα τὰ ἀπὸ πασᾶν, ἃν ἐστιν ἑκάστα ἴσα τᾷ μεγίστᾳ, πάντων μὲν τῶν τετραγώνων τῶν ἀπὸ τᾶν τῷ ἴσῳ ἀλλάλαν ὑπερ- ἐχουσᾶν ἐλάσσονά ἐντι ἢ τριπλάσια, τῶν δὲ λοιπῶν χωρὶς τοῦ ἀπὸ τᾶς μεγίστας μείζονα ἢ τριπλασίονα. τοῦτο γὰρ ἐν τοῖς περὶ τᾶν ἑλίκων ἐκδεδομένοις δε- δείκται. ἐπεὶ δὲ πάντα τὰ τετράγωνα ἐλάσσονά ἐντι ἢ τριπλάσια τῶν ἑτέρων τετραγώνων, ἅ ἐντι ἀφαιρη- μένα ἀπ᾽ αὐτῶν, δῆλον, ὅτι τῶν λοιπῶν μείζονά ἐντι ἢ ἡμιόλια. τῶν οὖν γνωμόνων μείζονά ἐντι ἢ ἡμιόλια. ὥστε καὶ ὁ κύλινδρος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν μείζων ἐστὺὴν ἢ ἡμιόλιος
+τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι, καὶ & ἐλαχίστα ἴσα τᾷ ὑπεροχᾷ. ἐντὶ δὲ καὶ ἄλλαι γραμμαί, ἐφ᾽ &v τὰ δύο
+B.E. τῷ μὲν πλήϑει ἴσαι ταύταις, τῷ “δὲ μεγέϑει ἑκάστα ἴσα τᾷ μεγίστᾳ. τὰ οὖν τετράγωνα τὰ ἀπὸ πασᾶν, ἃν ἐστιν ἑκάστα ἴσα τᾷ μεγίστᾳ, πάντων μὲν τῶν τετραγώνων τῶν ἀπὸ τᾶν τῷ ἴσῳ ἀλλάλαν ὑπερ- ἐχουσᾶν ἐλάσσονά ἐντι ἢ τριπλάσια, τῶν δὲ λοιπῶν χωρὶς τοῦ ἀπὸ τᾶς μεγίστας μείζονα ἢ τριπλασίονα. τοῦτο γὰρ ἐν τοῖς περὶ τᾶν ἑλίκων ἐκδεδομένοις δε- δείκται. ἐπεὶ δὲ πάντα τὰ τετράγωνα ἐλάσσονά ἐντι ἢ τριπλάσια τῶν ἑτέρων τετραγώνων, ἅ ἐντι ἀφαιρη- μένα ἀπ᾽ αὐτῶν, δῆλον, ὅτι τῶν λοιπῶν μείζονά ἐντι ἢ ἡμιόλια. τῶν οὖν γνωμόνων μείζονά ἐντι ἢ ἡμιόλια. ὥστε καὶ ὁ κύλινδρος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν μείζων ἐστὺὴν ἢ ἡμιόλιος
 
 8. ἀφαιρημένους} scripsi; ἀφαερομενους F, uulgo; ἄφαι-
 ρουμένους ed. Basil, Tlorellius; sic etiam lin. 7. 9. 7/] om. F.
@@ -10031,7 +10861,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 449
 lindri ad omnes ceteros cylindros eandem rationem habebunt, quam omnia quadrata ad omnes gnomones ab iis ablatos [prop. 1]. itaque cylindrus basim habens eandem, quam segmentum, et eundem axem ad figuram inscriptam eandem habet rationem, quam omnia quadrata ad omnes gnomones ab iis ablatos. sed [omnia] quadrata illa maiora sunt quam dimidia parte maiora omnibus gnomonibus ab iis ablatis. sunt enim lineae quaedam positae, E P, & Z, E T, T, 4 6, aequali differentia inter se excedentes, et minima differentiae aequalis est.) sed etiam aliae quaedam lineae sunt, in quibus sunt duae litterae ,Z,5, numero illis aequales, magnitudine autem singulae aequales maximae. quadrata igitur omnium linearum, quarum quaeque maximae [ilarum] aequalis est, omnibus quadratis linearum inter se aequali differentia excedentium minora sunt quam triplo maiora, reliquis autem praeter quadratum maximae maiora quam iriplo maiora. hoc enim in libro de helicibus edito demonstratum est [prop. 10 coroll]. quoniam autem omnia quadrata minora sunt quam triplo maiora alteris quadratis, quae ab iis ablata sunt, adparet, reliquiis maiora ea esse quam dimidia parte maiora. gnomonibus igitur maiora sunt quam dimidia parte maiora. quare etiam cylindrus basim habens eandem, quam segmentum, et eundem axem maior est quam dimidia parte maior figura in-
 
 1) Sunt enim 5BI, 4BI, 3BI, 28 BI.
-τριπλάσια] διπλασιὰ F; corr. ed. Basil.* 22. μείξονα] vo post lacunam F; corr. ed. Basil. 23. ἡμιολιὼω (alt. loco) F; corr.
+τριπλάσια] διπλασιὰ F; corr. ed. Basil.* 22. μείξονα] vo post
+lacunam F; corr. ed. Basil. 23. ἡμιολιὼω (alt. loco) F; corr.
 Torellius. 2424, βασιν μὲν F, uulgo; μὲν deleui. | 25. μειξον
 F. ἢ ἡμιόλιος] ἡμίσεος ἘΠ; corr. ed, Basil, Cr. .
 Archimedes, ed. Heiberg. I. 29
@@ -10066,11 +10897,13 @@ scriptam maiorem esse cono ἢ. itaque dimidia pars sphaeroidis maior non est co
 
 dinem aequalem habentibus composita, ita ut figura
 
-cireumseripta excedat inscriptam spatio minore, quam quo conus 9 dimidiam sphaeroidis partem excedit, et cetera eadem, quae antea, econstruantur. iam quoniam figura inscripta segmento minor est, adparet, etiam figuram cireumseriptam minorem esse cono *P. rursus igitur primus cylindrus totius cylindri axem habens OG E ad primum cylindrum figurae circumsceriptae axem habentem 6 E eandem rationem habet, quam primum quadratum ad se ipsum.') secundus autem cylindrus totius cylindri axem habens EII ad seeundum cylindrum figurae circumscriptae axem habentem ΕΠ eandem rationem habet, quam secundum quadratum ad gnomonem ab eo ablatum. et ceterorum etiam eylindrorum unusquisque eorum, qui in toto cylindro sunt axem habentes lineam lineae Θ E aequalem, ad cylindrum in figura circumscripta eodem loco positum et axem eundem habentem eam rationem habet, quam
+cireumseripta excedat inscriptam spatio minore, quam quo conus 9 dimidiam sphaeroidis partem excedit, et cetera eadem, quae antea, econstruantur. iam quoniam figura inscripta segmento minor est, adparet, etiam figuram cireumseriptam minorem esse cono *P. rursus igitur primus cylindrus totius cylindri axem habens
+OG E ad primum cylindrum figurae circumsceriptae axem habentem 6 E eandem rationem habet, quam primum quadratum ad se ipsum.') secundus autem cylindrus totius cylindri axem habens EII ad seeundum cylindrum figurae circumscriptae axem habentem ΕΠ eandem rationem habet, quam secundum quadratum ad gnomonem ab eo ablatum. et ceterorum etiam eylindrorum unusquisque eorum, qui in toto cylindro sunt axem habentes lineam lineae Θ E aequalem, ad cylindrum in figura circumscripta eodem loco positum et axem eundem habentem eam rationem habet, quam
 
 1) Utraque enim uirisque aequalia sunt.
 
-uulgo. 25. τάν] addidi; om. F, uulgo. 26. εγγεγραμμενω F; eorr. Torellius. 2". καὶ ἄξονα ἔχοντα) scripsi; om. F,
+uulgo. 25. τάν] addidi; om. F, uulgo. 26. εγγεγραμμενω
+F; eorr. Torellius. 2". καὶ ἄξονα ἔχοντα) scripsi; om. F,
 
 uulgo; καὶ ἔχοντα ἄξονα Torellius.
 
@@ -10084,7 +10917,10 @@ uulgo; καὶ ἔχοντα ἄξονα Torellius.
 
 τοῦτον ἔχει τὸν λόγον, Ov τὸ ὁμοίως τεταγμένον αὐτῷ τετράγωνον ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρη- μένον. καὶ πάντες οὖν οἵ κυλίνδροι ol ἐν τῷ ὅλῳ κυλίνδρῳ ποτὶ πάντας τοὺς κυλίνδρους τοὺς ἐν τῷ
 4 4
-, , hl 9. δ ^ , τι περιγεγραμμένῳ σχήματι τὸν αὐτὸν ἑξοῦντι λόγον, ὃν Ἄν , ^ πάντα τὰ τετράγωνα ποτὶ τὸ ἴσον τῷ πρώτῳ τετρα- γώνῳ καὶ τοῖς γνωμόνεσσι τοῖς ἀπὸ τῶν λοιπῶν τε- τραγώνων ἀφαιρημένοις. καὶ τὰ τετράγωνα πάντα 294 " , ᾽ ^ c , d , - , ἑλαδσσονὰ ἔντι ἢ ἡμιόλια TOU ἴσου TQ τὲ πρῶτῷ τε- τραγώνῳ καὶ τοῖς γνωμόνεσσιν τοῖς ἀπὸ τῶν λοιπῶν ἀφαιρημένοις, διότι τῶν τετραγώνων τῶν ἀπὸ τᾶν τῷ , 2 ς - A A479 Ὁ - , ἴσῳ ἀλλάαλαν ὑπερεχουσᾶν χωρὶς τοῦ ἄπο τᾶς μεγίστας , , ?^ , ς A , τετραγώνου μείξονά ἐντι ἢ τριπλάσια. ὃ ἄρα xvAm-" , 51 EU ' 9 M bd , Α δρος ὁ βασιν [μὲν] ἔχων τὰν «vvcv τῷ τμάματι καὶ » b] 5 Ἁ 3 , *?*t e , , , 5 - ἄξονα τὸν αὐτὸν ἑλασόσῶν ἡ ηἡμιόλιὸς ἐστι TOU περι- γεγραμμένου σχήματος" ὅπερ ἀδύνατον. τοῦ γὰρ *P κώνου ἡμιόλιός ἐστι. τὸ δὲ περιγεγραμμένον δχῆμα ἔλαττον ἐδείχϑη τοῦ Ψ κώνου. οὐκ ἄρα ἐστὶν ἔλασ- Gov τὸ ἡμίσεον τοῦ σφαιροειδέος τοῦ "I" κώνου. ἐπεὶ δὲ οὔτε μεῖξόν ἐστιν οὐδὲ ἔλασσον, ἴσον ἄρα ἐστίν.
+, , hl 9. δ ^ , τι περιγεγραμμένῳ σχήματι τὸν αὐτὸν ἑξοῦντι λόγον, ὃν Ἄν , ^ πάντα τὰ τετράγωνα ποτὶ τὸ ἴσον τῷ πρώτῳ τετρα- γώνῳ καὶ τοῖς γνωμόνεσσι τοῖς ἀπὸ τῶν λοιπῶν τε- τραγώνων ἀφαιρημένοις. καὶ τὰ τετράγωνα πάντα
+294 " , ᾽ ^ c , d , - , ἑλαδσσονὰ ἔντι ἢ ἡμιόλια TOU ἴσου TQ τὲ πρῶτῷ τε- τραγώνῳ καὶ τοῖς γνωμόνεσσιν τοῖς ἀπὸ τῶν λοιπῶν ἀφαιρημένοις, διότι τῶν τετραγώνων τῶν ἀπὸ τᾶν τῷ , 2 ς - A A479 Ὁ - , ἴσῳ ἀλλάαλαν ὑπερεχουσᾶν χωρὶς τοῦ ἄπο τᾶς μεγίστας , , ?^ , ς A , τετραγώνου μείξονά ἐντι ἢ τριπλάσια. ὃ ἄρα xvAm-
+" , 51 EU ' 9 M bd , Α δρος ὁ βασιν [μὲν] ἔχων τὰν «vvcv τῷ τμάματι καὶ » b] 5 Ἁ 3 , *?*t e , , , 5 - ἄξονα τὸν αὐτὸν ἑλασόσῶν ἡ ηἡμιόλιὸς ἐστι TOU περι- γεγραμμένου σχήματος" ὅπερ ἀδύνατον. τοῦ γὰρ *P κώνου ἡμιόλιός ἐστι. τὸ δὲ περιγεγραμμένον δχῆμα ἔλαττον ἐδείχϑη τοῦ Ψ κώνου. οὐκ ἄρα ἐστὶν ἔλασ-
+Gov τὸ ἡμίσεον τοῦ σφαιροειδέος τοῦ "I" κώνου. ἐπεὶ δὲ οὔτε μεῖξόν ἐστιν οὐδὲ ἔλασσον, ἴσον ἄρα ἐστίν.
 
 ,
 
@@ -10110,7 +10946,8 @@ i DE CONOIDIBUS ET SPHAEROIDIBUS. 488
 
 quadratum eodem loco positum, ad gnomonem ab eo ablatum.*) itaque etiam omnes cylindri totius cylindri ad omnes cylindros figurae circumscriptae eandem
 | habebunt rationem, quam omnia quadrata ad spatium
-aequale quadrato primo simul cum gnomonibus a reliquis quadratis ablatis [prop. 1]. et quadrata omnia minora sunt quam dimidia parte maiora spatio aequali primo quadrato simul cum gnomonibus a ' reliquis ablatis, quia quadratis linearum aequali differentia inter se excedentium praeter quadratum maximae maiora sunt quam triplo maiora. quare cylindrus basim habens eandem, quam segmentum, et eundem axem minor esí quam dimidia parte maior figura cireumseripta; quod fieri non potest. cono enim *9// dimidia parte maior est, sed demonstratum est, figuram circumsceriphlam minorem esse cono 9f. itaque dimidia pars sphaeroidis cono 9 minor non est. quoniam igitur neque maior est neque minor, aequalis est.
+aequale quadrato primo simul cum gnomonibus a reliquis quadratis ablatis [prop. 1]. et quadrata omnia minora sunt quam dimidia parte maiora spatio aequali primo quadrato simul cum gnomonibus a
+' reliquis ablatis, quia quadratis linearum aequali differentia inter se excedentium praeter quadratum maximae maiora sunt quam triplo maiora. quare cylindrus basim habens eandem, quam segmentum, et eundem axem minor esí quam dimidia parte maior figura cireumseripta; quod fieri non potest. cono enim *9// dimidia parte maior est, sed demonstratum est, figuram circumsceriphlam minorem esse cono 9f. itaque dimidia pars sphaeroidis cono 9 minor non est. quoniam igitur neque maior est neque minor, aequalis est.
 
 XXVIII.
 
@@ -10118,7 +10955,8 @@ Sed etiam si sphaeroides plano ad axem non perpendieulari per centrum secatur, i
 
 ΤΊ πον ὁ, C, C, C, C, cylindri cireumseripü, €, €; €, €, inseripti, K partes totius cylindri, Q, Q, Q, Q, ᾧ, quadrata, 9» 9s 9, 9; gnomones. demonstratum est (p. 446, 6 sq):
 
-: οἱ — Q4 : 9,» Κα : 5 — Q,:9,, K:0, — Qi σι. Ki0,—Q, 19s (nam Q9, — Q, cet); sed c, — C,, c; — C, c; — C, €, — C;.
+: οἱ — Q4 : 9,» Κα : 5 — Q,:9,, K:0, — Qi σι. Ki0,—Q, 19s
+(nam Q9, — Q, cet); sed c, — C,, c; — C, c; — C, €, — C;.
 2) P. 284, 19: εἴ κα τῶν σφαιροειδέων τι ἐπιπέδῳ Tuo
 
 deleo. 19. τὸ 7uícsov] scripsi; rov ἡμίσους F, uulgo; τὸ ἀἁμίσεον "Torellius. 20. δέ] addidi; om. Β΄, uulgo. μειξων
@@ -10133,25 +10971,33 @@ F. οὐδέ) F; οὔτε uulgo. 21. λ΄ Torellius; om. F. 25. ἀποτμήμ
 
 454 ΠΕΡῚ K€&NOEIAE9N ΚΑΙ XZoAIPOEIAESNN.
 
-τετμάσϑω γὰρ σχῆμα σφαιροειδές" τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος τομὰ ἔστω ἃ ABI'A ὀξυγωνίου κώνου τομά, κέντρον δὲ αὐτᾶς τὸ O, τοῦ δὲ τετμακότος ἐπιπέδου τὸ σχῆμα ἔστω ἃ 4Γ εὐθεῖα. ἐσσείται δὴ αὐτὰ διὰ τοῦ O ἀγομένα, ἐπεὶ τὸ ἐπίπεδον ὑπέκειτο διὰ τοῦ κέντρου ἄχϑαι. ἐσσείται οὖν τις ὀξυγωνίου κώνου τομὰ περὶ διάμετρον τὰν ATI, ἐπεὶ τὸ ἐπίπεδον τὸ ἀποτέμνον ὑπέκειτο οὐ ποτ᾽ ? A 3 -»" A ? , Pd , ( δ ὀρϑὰς εἰμεν τῷ ἄξονι ἀγμένον. ἄχϑων δή τινες αἱ ΚΑ. ΜΝ παρὰ τὰν AI' ἐπιψαυούσαι τᾶς τοῦ ὀξυ- γωνίου κώνου τομᾶς κατὰ τὰ B, 4, ἀπὸ δὲ τᾶν K A, ΜΝ ἐπίπεδα ἀνεστακέτω παράλληλα τῷ κατὰ τὰν AI. ἐπιψαύοντι δὴ ταῦτα τοῦ σφαιροειδέος κατὰ τὰ B, 4, καὶ ἃ B ἐπιξευχϑεῖσα πεσείται διὰ τοῦ O, καὶ ἐσ- σούνται τῶν τμαμάτων χορυφαὶ μὲν τὰ B, 4 σαμεῖα,
+τετμάσϑω γὰρ σχῆμα σφαιροειδές" τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος τομὰ ἔστω ἃ
+ABI'A ὀξυγωνίου κώνου τομά, κέντρον δὲ αὐτᾶς τὸ
+O, τοῦ δὲ τετμακότος ἐπιπέδου τὸ σχῆμα ἔστω ἃ 4Γ εὐθεῖα. ἐσσείται δὴ αὐτὰ διὰ τοῦ O ἀγομένα, ἐπεὶ τὸ ἐπίπεδον ὑπέκειτο διὰ τοῦ κέντρου ἄχϑαι. ἐσσείται οὖν τις ὀξυγωνίου κώνου τομὰ περὶ διάμετρον τὰν
+ATI, ἐπεὶ τὸ ἐπίπεδον τὸ ἀποτέμνον ὑπέκειτο οὐ ποτ᾽ ? A 3 -»" A ? , Pd , ( δ ὀρϑὰς εἰμεν τῷ ἄξονι ἀγμένον. ἄχϑων δή τινες αἱ ΚΑ. ΜΝ παρὰ τὰν AI' ἐπιψαυούσαι τᾶς τοῦ ὀξυ- γωνίου κώνου τομᾶς κατὰ τὰ B, 4, ἀπὸ δὲ τᾶν K A, ΜΝ ἐπίπεδα ἀνεστακέτω παράλληλα τῷ κατὰ τὰν AI. ἐπιψαύοντι δὴ ταῦτα τοῦ σφαιροειδέος κατὰ τὰ B, 4, καὶ ἃ B ἐπιξευχϑεῖσα πεσείται διὰ τοῦ O, καὶ ἐσ- σούνται τῶν τμαμάτων χορυφαὶ μὲν τὰ B, 4 σαμεῖα,
 , ,
 ἄξονες δὲ α BO, O4. δυνατὸν δή ἐστιν κύλινδρον
 
-“ » Y e - , εὑρεῖν ἄξονα ἔχοντα τὰν BO, ov ἐν τᾷ ἐπιφανείᾳ 3 / e SANEY , , XE 1 , ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν AI. εὑρεϑέντος δὲ ἐσσείται τις κυλίνδρου τόμος A 3 ^ , » - c , -«- , τῶν αὐτῶν βώσιω ἔχων, τῷ ἡμισὲῳ τοῦ σφαιφοειξος
+“ » Y e - , εὑρεῖν ἄξονα ἔχοντα τὰν BO, ov ἐν τᾷ ἐπιφανείᾳ 3 / e SANEY , , XE 1 , ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν AI. εὑρεϑέντος δὲ ἐσσείται τις κυλίνδρου τόμος
+A 3 ^ , » - c , -«- , τῶν αὐτῶν βώσιω ἔχων, τῷ ἡμισὲῳ τοῦ σφαιφοειξος
 
 (d , - ^ καὶ ἄξονα τὸν αὐτόν. πάλιν δὴ καὶ κῶνον εὑρεῖν , 2 M »" M ; P e
 
 δυνατόν ἐστι κορυφὰν ἔχοντα τὸ B σαμεῖον, ov ἐν τᾷ ἐπιφανείᾳ ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ
 
 1. σχῆμα] τμημα F; corr. ed. Basil.* ῶ. αξωνος F. 6.
-δή] δ᾽ F; corr. Torellius. ἐπεί) sem F. 7. ἄχϑαι] τε- τάχϑαι Torelius. 10. ἄχϑω»ν] scripsi cum C; αχϑὼ F, uulgo; ἄχϑωσαν Nizzius cum VBD. 11. επιψαυουσαν FBC*, 18. τῷ] vo F; corr. Torellius. 14. ἐεπυψαυωντι F. — 5] scripsi; δὲ F, uulgo. κατὰ τὰ B, 47 om. F; corr. Torellius. 15. καὶ & BZ] scripsi; καὶ τὰ B, 4 F, uulgo. δια] δὲ διὰ Εἰ; corr.
-Torellius. 17. 04] O4 FBC*. δή ἐστιν] scripsi; δὲ ἐστὸν F, uulgo. 18. evo cum comp. ἣν uel ἐν F, ut lin. 92. 20.
+δή] δ᾽ F; corr. Torellius. ἐπεί) sem F. 7. ἄχϑαι] τε- τάχϑαι Torelius. 10. ἄχϑω»ν] scripsi cum C; αχϑὼ F, uulgo; ἄχϑωσαν Nizzius cum VBD. 11. επιψαυουσαν FBC*, 18. τῷ] vo F; corr. Torellius. 14. ἐεπυψαυωντι F. — 5] scripsi; δὲ
+F, uulgo. κατὰ τὰ B, 47 om. F; corr. Torellius. 15. καὶ & BZ] scripsi; καὶ τὰ B, 4 F, uulgo. δια] δὲ διὰ Εἰ; corr.
+Torellius. 17. 04] O4 FBC*. δή ἐστιν] scripsi; δὲ ἐστὸν
+F, uulgo. 18. evo cum comp. ἣν uel ἐν F, ut lin. 92. 20.
 
 —
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 455
 
-secetur enim figura sphaeroides. secta autem ea alio plano per axem, posito ad secans planum perpendiculari figurae sectio sit 4.8 [4] coni 'acutianguli sectio [prop. 11, c], centrum autem eius punctum 6, plani autem figuram secantis sectio sit linea AI. ea igitur per € ducta erit, quoniam suppositum est, planum per centrum ductum esse, erit igitur coni acutianguli sectio quaedam circum diametrum ΑΓ deseripla, quoniam suppositum est, planum secans ad axem non perpendieulare ductum esse [prop. 14]. dueantur igitur lineae K 4, M N lineae AT" parallelae sectionem coni acutianguli contingentes in punctis B, 4, ei in lineis Κα, ΜΝ erigantur plana plano in linea 41 posito parallela. ea igitur sphaeroides in punctis B, 4] contingunt [prop. 16, b], et ducta linea B4 per O punctum cadet [prop. 16, c], et uertices segmentorum erunt puncta B, 4 [p. 282, 12], axes autem ΒΘ, ΘΖ [p. 282, 13]. potest igitur fieri, ut inueniatur cylindrus axem habens BO, in cuius superficle sit coni acutianguli sectio cireum diametrum AT' descripta [prop. 9]. eo autem inuento erit frustum quoddam cylindri eandem basim habens, quam dimidia pars sphaeroidis, οὖ eundem axem. rursus igitur fieri potest, ut inueniatur conus uerticem habens punctum B, in cuius superficie sit coni acutianguli sectio in
+secetur enim figura sphaeroides. secta autem ea alio plano per axem, posito ad secans planum perpendiculari figurae sectio sit 4.8 [4] coni 'acutianguli sectio [prop. 11, c], centrum autem eius punctum 6, plani autem figuram secantis sectio sit linea AI. ea igitur per € ducta erit, quoniam suppositum est, planum per centrum ductum esse, erit igitur coni acutianguli sectio quaedam circum diametrum ΑΓ deseripla, quoniam suppositum est, planum secans ad axem non perpendieulare ductum esse [prop. 14]. dueantur igitur lineae K 4, M N lineae AT" parallelae sectionem coni acutianguli contingentes in punctis B, 4, ei in lineis Κα, ΜΝ erigantur plana plano in linea 41 posito parallela. ea igitur sphaeroides in punctis B, 4] contingunt [prop. 16, b], et ducta linea
+B4 per O punctum cadet [prop. 16, c], et uertices segmentorum erunt puncta B, 4 [p. 282, 12], axes autem ΒΘ, ΘΖ [p. 282, 13]. potest igitur fieri, ut inueniatur cylindrus axem habens BO, in cuius superficle sit coni acutianguli sectio cireum diametrum AT' descripta [prop. 9]. eo autem inuento erit frustum quoddam cylindri eandem basim habens, quam dimidia pars sphaeroidis, οὖ eundem axem. rursus igitur fieri potest, ut inueniatur conus uerticem habens punctum
+B, in cuius superficie sit coni acutianguli sectio in
 
 διὰ τοῦ πέντρου μὴ ὀρϑῷ ποτὶ τὸν ἄξονα τῶν γεναμένων τμα- μάτων ἑκάτερον διπλάσιον ἐσσείται τοῦ σχήματος τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. γινέται δὲ τὸ σχῆμα ἀπότμαμα κώνου.
 
@@ -10163,7 +11009,8 @@ secetur enim figura sphaeroides. secta autem ea alio plano per axem, posito ad s
 
 456 ΠΕΡῚ KSNOEIAE9N ΚΑῚ ZAIPOEIAESNN.
 
-ἃ ἀπὸ διαμέτρου τᾶς AI. εὑρεϑέντος δὲ ἐσσείται τι ἀπότμαμα κώνου τὰν αὐτὰν βάσιν ἔχον τῷ τμάματι X PU " *N 2? , , , er ^^ , καὶ ἄξονα τὸν αὐτόν. λέγω δή. ὅτι TOU σφαιροειδέος τὸ ἡμίσεον διπλάσιόν ἐστι τοῦ κώνου τούτου. ἔστω δὴ ὁ Ψ κῶνος διπλάσιος τοῦ ἀποτμάματος τοῦ κώνου. εἰ οὖν μή ἐστιν ἴσον τὸ ἡμίσεον τοῦ σφαιροειδέος τῷ "U χώνῳ, ἔστω πρῶτον. εἰ δυνατόν, μεῖξον. ἐν- ἔγραψα δή τι εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος δχῆμα , ^ LA , 2 , , στερεὸν, καὶ ἄλλο περιέγραψα ἕκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν »" -»" , , ς , Ss. 5 ^"^ C245 ὄχημα vov ἐγγραφέντος vzsoéyeuv ÉACGGOVL, ἡ αλίκῳ ὑπερέχει τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ "IU κώνου. ὁμοίως δὴ τοῖς πρότερον δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος μεῖξον ἐὸν τοῦ
+ἃ ἀπὸ διαμέτρου τᾶς AI. εὑρεϑέντος δὲ ἐσσείται τι ἀπότμαμα κώνου τὰν αὐτὰν βάσιν ἔχον τῷ τμάματι
+X PU " *N 2? , , , er ^^ , καὶ ἄξονα τὸν αὐτόν. λέγω δή. ὅτι TOU σφαιροειδέος τὸ ἡμίσεον διπλάσιόν ἐστι τοῦ κώνου τούτου. ἔστω δὴ ὁ Ψ κῶνος διπλάσιος τοῦ ἀποτμάματος τοῦ κώνου. εἰ οὖν μή ἐστιν ἴσον τὸ ἡμίσεον τοῦ σφαιροειδέος τῷ "U χώνῳ, ἔστω πρῶτον. εἰ δυνατόν, μεῖξον. ἐν- ἔγραψα δή τι εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος δχῆμα , ^ LA , 2 , , στερεὸν, καὶ ἄλλο περιέγραψα ἕκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν »" -»" , , ς , Ss. 5 ^"^ C245 ὄχημα vov ἐγγραφέντος vzsoéyeuv ÉACGGOVL, ἡ αλίκῳ ὑπερέχει τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ "IU κώνου. ὁμοίως δὴ τοῖς πρότερον δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος μεῖξον ἐὸν τοῦ
 
 Jf χώνου, καὶ ὁ τόμος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ
 1. τι] scripsi; τὸ F, uulgo. 2. ἀποτμημὰ F, ut lin. 5;
@@ -10180,7 +11027,8 @@ diametro A4I'descripta.'") eo autem inuento erit segmentum quoddam coni eandem b
 ! lidam, et aliam cireumscripsi, ex frustis cylindrorum altitudinem aequalem habentibus compositas, ita ut figura cireumseripta excedat inseriptam spatio minore,
 
 - -"
-quam quali excedit dimidia pars sphaeroidis conum 17 [prop. 20]. itaque eodem modo, quo antea, demonstrabimus, figuram dimidiae parti sphaeroidis inscriptam maiorem esse cono *9P, et frustum basim habens eandem, quam segmentum, et eundem axem
+quam quali excedit dimidia pars sphaeroidis conum
+17 [prop. 20]. itaque eodem modo, quo antea, demonstrabimus, figuram dimidiae parti sphaeroidis inscriptam maiorem esse cono *9P, et frustum basim habens eandem, quam segmentum, et eundem axem
 
 1) Ex prop. 8; nam linea BO perpendicularis non est.
 
@@ -10190,10 +11038,14 @@ quam quali excedit dimidia pars sphaeroidis conum 17 [prop. 20]. itaque eodem mo
 
 456 ΠΕΡῚ KSNOEIAE€:NN ΚΑῚ ZoAIPOEIAESNN.
 
-ἃ ἀπὸ διαμέτρου τᾶς AI. εὑρεϑέντος δὲ ἐσσείται τι 3 , , ^ 2k: ἊΝ , “2 b [4 &zovueu« κώνου τὰν αὐτὰαν cow ἔχον τῷ τμᾶματι RACIO. " 2 , , , er ^ , καὶ ἄξονα τὸν αὐτόν. λέγω δή, ὅτι τοῦ σφαιροειδέος τὸ ἡμίσεον διπλάσιόν ἐστι τοῦ κώνου τούτου. ἔστω Ν ς - , : lod 2 , - δὴ ὁ Ψ κῶνος διπλάσιος τοῦ ἀποτμάματος τοῦ κώνου. ? D. A pP 2 1 x ὧν - , εἰ oov μή ἐστιν ἴσον τὸ Tuícsov τοῦ σφαιροειδέος τῷ Ψ κώνῳ, ἔστω πρῶτον. εἰ δυνατόν. μεῖξον. ἐν- ἔγραψα δή τι εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος δχῆμα , ^ A , 2 , , στερεὸν, καὶ ἄλλο περιέγραψα ἔκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι. ἢ ἁλίκῳ "xn 779 φ $ θὲχ » Ἢ / ^ “Ὁ , ὑπερέχει τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ "IU κώνου. ὁμοίως δὴ τοῖς πρότερον δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος μεῖξον ἐὸν τοῦ Jf χώνου, καὶ ὁ τόμος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ
+ἃ ἀπὸ διαμέτρου τᾶς AI. εὑρεϑέντος δὲ ἐσσείται τι 3 , , ^ 2k: ἊΝ , “2 b [4 &zovueu« κώνου τὰν αὐτὰαν cow ἔχον τῷ τμᾶματι
+RACIO. " 2 , , , er ^ , καὶ ἄξονα τὸν αὐτόν. λέγω δή, ὅτι τοῦ σφαιροειδέος τὸ ἡμίσεον διπλάσιόν ἐστι τοῦ κώνου τούτου. ἔστω Ν ς - , : lod 2 , - δὴ ὁ Ψ κῶνος διπλάσιος τοῦ ἀποτμάματος τοῦ κώνου. ? D. A pP 2 1 x ὧν - , εἰ oov μή ἐστιν ἴσον τὸ Tuícsov τοῦ σφαιροειδέος τῷ Ψ κώνῳ, ἔστω πρῶτον. εἰ δυνατόν. μεῖξον. ἐν- ἔγραψα δή τι εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος δχῆμα , ^ A , 2 , , στερεὸν, καὶ ἄλλο περιέγραψα ἔκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι. ἢ ἁλίκῳ
+"xn 779 φ $ θὲχ » Ἢ / ^ “Ὁ , ὑπερέχει τὸ ἁμίσεον τοῦ σφαιροειδέος τοῦ "IU κώνου. ὁμοίως δὴ τοῖς πρότερον δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος μεῖξον ἐὸν τοῦ
+Jf χώνου, καὶ ὁ τόμος ὁ βάσιν ἔχων τὰν αὐτὰν τῷ
 
 1. τι] scripsi; τὸ F, uulgo. 2. ezorunuc F, ut lin. $5
-corr. Torellius. κώνου] om. F; corr. Torellius. 4. ἁμίσεον Torellius, ut lin. 6. τοῦ ἀποτμάματος τοῦ κώνου Nizzius.
+corr. Torellius. κώνου] om. F; corr. Torellius. 4. ἁμίσεον
+Torellius, ut lin. 6. τοῦ ἀποτμάματος τοῦ κώνου Nizzius.
 7. ἐνέγραψα) scripsi cum VABD; eveyoowo F; ἐγγεγράφϑω
 ed. Basil, Torellius. 8. ἁμίσεον Torellus. 9. περιγεγράφϑω ed. Basil., Torellius. 14. ἁμισέῳ Torellius. 15. τόμος τοῦ κυλίνδρου Commandinus, Torellius.
 
@@ -10201,12 +11053,14 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 401
 
 diametro 44.Γ ἀθβουιρία. 1) eo autem inuento erit segmentum quoddam coni eandem basim habens, quam segmentum [sphaeroidis] et eundem axem. dico igi-
 | tur, dimidiam sphaeroidis partem duplo maiorem esse
-hoe cono. sit igitur conus 9f duplo maior segmento ' eoni itaque si dimidia pars sphaeroidis cono ἃ aequalis non est, sit primum, si fieri potest, maior.
+hoe cono. sit igitur conus 9f duplo maior segmento
+' eoni itaque si dimidia pars sphaeroidis cono ἃ aequalis non est, sit primum, si fieri potest, maior.
 | inseripsi igitur dimidiae parti sphaeroidis figuram so-
 i lidam, et aliam cireumseripsi, ex frustis cylindrorum altitudinem aequalem habentibus compositas, ita ut figura circumscripta excedat inseriptam spatio minore,
 
 - "
-quam. quali excedit dimidia pars sphaeroidis conum 17 [prop. 20]. itaque eodem modo, quo antea, demonstrabimus, figuram dimidiae parti sphaeroidis inscriptam maiorem esse cono V, et frustum basim habens eandem, quam segmentum, et eundem axem
+quam. quali excedit dimidia pars sphaeroidis conum
+17 [prop. 20]. itaque eodem modo, quo antea, demonstrabimus, figuram dimidiae parti sphaeroidis inscriptam maiorem esse cono V, et frustum basim habens eandem, quam segmentum, et eundem axem
 
 1) Ex prop. 8; nam linea ΒΘ perpendicularis non est.
 
@@ -10227,7 +11081,8 @@ TOU σφαιροειδέεος vov Ψ κώνου, ἐγγεγραφϑῶ εἰς
 
 , 2 , , e i 3 περιγεγράφϑω ἐκ κυλίνδρων τόμων ὕψος ἴσον ἐχόν- τῶν συγκείμενον, ὥστε τὸ περιγραφὲν τοῦ ἐγγραφέν-
 
-ς / 394 Κ Ἢ foscy ς , ς - τος ὑπερέχειν ἑλασσονι, ἡ ἀλίκῳ ὑπερέχει ὁ  χῶνος τοῦ ἡμίσεος τοῦ σφαιροειδέος. πάλιν οὖν ὁμοίως τοῖς πρότερον δειχϑησέται τὸ περιγεγραμμένον σχῆμα ἔλασ- σον ἐὸν τοῦ Ψ χώνου, καὶ ὁ τόμος τοῦ κυλίνδρου ὃ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν PEE - 1 , e , D e αὐτὸν τοῦ uiv Ψ κώνου ἡμιόλιος ἐών, τοῦ δὲ περι-
+ς / 394 Κ Ἢ foscy ς , ς - τος ὑπερέχειν ἑλασσονι, ἡ ἀλίκῳ ὑπερέχει ὁ  χῶνος τοῦ ἡμίσεος τοῦ σφαιροειδέος. πάλιν οὖν ὁμοίως τοῖς πρότερον δειχϑησέται τὸ περιγεγραμμένον σχῆμα ἔλασ- σον ἐὸν τοῦ Ψ χώνου, καὶ ὁ τόμος τοῦ κυλίνδρου ὃ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν
+PEE - 1 , e , D e αὐτὸν τοῦ uiv Ψ κώνου ἡμιόλιος ἐών, τοῦ δὲ περι-
 
 , , 3 , *?s € , e 3 , γεγραμμένου ὄχήματος ἑλασσῶων ἡ ἀμιολιος" ὁπὲρ ἀδύ- νατον. οὐκ ἐσσείται οὖν οὐδὲ ἔλασσον τὸ ἥμισυ τοῦ σφαιροειδέος τοῦ Ψ κώνου. ἐπεὶ δὲ οὔτε μεῖξόν ἐστιν
 
@@ -10261,7 +11116,8 @@ Quauis figura sphaeroide plano secta per centrum non posito, sed ad axem perpend
 
 λίνδρου Commandinus. 11. ἡμίσεος] ScripBi; ἡμίσους F, uulgo; varius Torelius. 1717. τό] rov (comp.) F; corr. ΒΟ, 18.
 
-μειξζων F. 21. λα΄ Torellius; om. F. ' 20. ὅν] addidit Torellius; om. F, uulgo. ἴσα συναμφοτέραις] scripsi; ἃ συν- ἀμφοτεραὰ F, uulgo; ἃ om. Torellius. τε] om. Iu corr, To-
+μειξζων F. 21. λα΄ Torellius; om. F. ' 20. ὅν] addidit
+Torellius; om. F, uulgo. ἴσα συναμφοτέραις] scripsi; ἃ συν- ἀμφοτεραὰ F, uulgo; ἃ om. Torellius. τε] om. Iu corr, To-
 
 rellius. ἁμίσεα idem.
 
@@ -10277,12 +11133,15 @@ rellius. ἁμίσεα idem.
 
 τοῦ ἄξονος τοῦ σφαιροειδέος καὶ τῷ ἄξονι τοῦ μείζονος τμάματος ποτὶ τὸν ἄξονα τὸν τοῦ μείζονος τμάματος.
 
-ἔστω γάρ τι τμᾶμα σφαιροειδέος σχήματος ἀποτε- τμαμένον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα μὴ διὰ τοῦ κέντρου. τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος τοῦ μὲν σχήματος τομὰ ἔστω ἃ ABI ὀξυγω- νίου κώνου τομά. διάμετῥος δὲ τᾶς τομᾶς καὶ ἄξων τοῦ σφαιροειδέος ἔστω ἃ ΒΖ. κέντρον δὲ τὸ O, τοῦ δὲ ἐπιπέδου τοῦ ἀποτέμνοντος τὸ τμᾶμα τομὰ ἔστω ἃ AI εὐϑεῖα. ποιήσει δὲ αὐτὰ ὀρϑὰς γωνίας ποτὶ τὰν ΒΖ. ἐπεὶ τὸ ἐπίπεδον ὀρϑὸν εἶμεν ποτὶ τὸν ἄξονα ὑπέκειτο. ἔστω δὲ τὸ τμᾶμα τὸ ἀποτετμαμένον, οὗ χορυφὰ τὸ Β Soppp, ἔλασσον ἢ ἁμίσεον τοῦ σφαι- ὑθιβεοῖ σχήματος, καὶ τᾷ ΒΘ ἴσα ἔστω & ΖΗ. δεικ- τέον, ὅτι τὸ τμᾶμα, οὗ κορυφὰ τὸ B σαμεῖον. ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἃ AH ποτὶ τὰν 4Z.
+ἔστω γάρ τι τμᾶμα σφαιροειδέος σχήματος ἀποτε- τμαμένον ἐπιπέδῳ ὀρϑῷ ποτὶ τὸν ἄξονα μὴ διὰ τοῦ κέντρου. τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος τοῦ μὲν σχήματος τομὰ ἔστω ἃ ABI ὀξυγω- νίου κώνου τομά. διάμετῥος δὲ τᾶς τομᾶς καὶ ἄξων τοῦ σφαιροειδέος ἔστω ἃ ΒΖ. κέντρον δὲ τὸ O, τοῦ δὲ ἐπιπέδου τοῦ ἀποτέμνοντος τὸ τμᾶμα τομὰ ἔστω ἃ
+AI εὐϑεῖα. ποιήσει δὲ αὐτὰ ὀρϑὰς γωνίας ποτὶ τὰν ΒΖ. ἐπεὶ τὸ ἐπίπεδον ὀρϑὸν εἶμεν ποτὶ τὸν ἄξονα ὑπέκειτο. ἔστω δὲ τὸ τμᾶμα τὸ ἀποτετμαμένον, οὗ χορυφὰ τὸ Β Soppp, ἔλασσον ἢ ἁμίσεον τοῦ σφαι- ὑθιβεοῖ σχήματος, καὶ τᾷ ΒΘ ἴσα ἔστω & ΖΗ. δεικ- τέον, ὅτι τὸ τμᾶμα, οὗ κορυφὰ τὸ B σαμεῖον. ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἃ
+AH ποτὶ τὰν 4Z.
 
 ἔστω δὴ κύλινδρος τὰν αὐτὰν βάσιν ἔχων τῷ ἐλάσσονι τμάματι καὶ ἄξονα τὸν αὐτόν. ἔστω δὲ καὶ κῶνος, ἐν ᾧ τὸ Ψ, ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τοῦτον ἔχων Tov λόγον, ὃν ἔχει & AH ποτὶ τὰν ZZ. φαμὶ δὴ τὸν Ψ χῶνον ἴσον εἶμεν τῷ τμάματι τῷ κορυφὰν ἔχοντι τὸ B σαμεῖον. εἰ γὰρ μή ἐστιν ἴσος. ἔστω πρῶτον. εἰ δυνατόν. ἐλάσσων.
 
 1. τῷ ἄξονι) scripsi; ὃ αξων F, uulgo. 8. σχήματος]
-τμηματος F; corr. ed. Basil. αἁποτετμήμενον F, ut lin. 12; corr. Torellius. 9. τμᾶμα] v supra manu 1 F. 11. εἶναι per comp. F; corr. Torellius. rie , ἁμέσεον] Scripsi; ἀμίσους F, uulgo. ᾿φαιροειδεος F. & ΖΗ] vov AZH F; corr. p.* 18. τάν] ta F; corr. AB, 19. ,91] scripsi; δὲ P,
+τμηματος F; corr. ed. Basil. αἁποτετμήμενον F, ut lin. 12; corr. Torellius. 9. τμᾶμα] v supra manu 1 F. 11. εἶναι per comp. F; corr. Torellius. rie , ἁμέσεον] Scripsi; ἀμίσους
+F, uulgo. ᾿φαιροειδεος F. & ΖΗ] vov AZH F; corr. p.* 18. τάν] ta F; corr. AB, 19. ,91] scripsi; δὲ P,
 
 uulgo. 21. τό] zo F. 22. αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν Nizzius, fortasse recte.
 
@@ -10290,10 +11149,12 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 461
 
 quam linea utrique aequalis, et dimidio axi sphaeroidis et axi segmenti maioris, ad axem segmenti maioris.)
 
-sib enim segmentum aliquod figurae sphaeroidis plano ad axem perpendiculari non per centrum. abscisum. secto autem eo alio plano per axem posito figurae sectio sib 4B I' coni acutianguli sectio [prop. 11, e], diametrus autem sectionis et axis sphaeroidis sit linea .B Z, centrum autem 0; plani autem segmentum abseindentis sectio sit linea AI: ea igitur cum BZ rectos angulos faciet, quoniam suppositum est, planum ad axem perpendieulare esse [Eucl. XI, 18;
+sib enim segmentum aliquod figurae sphaeroidis plano ad axem perpendiculari non per centrum. abscisum. secto autem eo alio plano per axem posito figurae sectio sib 4B I' coni acutianguli sectio [prop. 11, e], diametrus autem sectionis et axis sphaeroidis sit linea .B Z, centrum autem 0; plani autem segmentum abseindentis sectio sit linea AI: ea igitur cum
+BZ rectos angulos faciet, quoniam suppositum est, planum ad axem perpendieulare esse [Eucl. XI, 18;
 XIdef.4]. sit autem segmentum abscisum, euius uertex sit B punctum, minus quam dimidium sphaeroidis, et si& ZH — BO. demonstrandum, segmentum, cuius uertex sib B, ad conum eandem basim habentem, quam segmentum, et eundem axem eam habere rationem, quam ΖΗ: ZZ.
 
-sib igitur cylindrus eandem basim habens, quam segmentum minus, et eundem axem. sit autem etiam conus, in quo sit littera 97, ad conum eandem basim habentem [quam segmentum, et eundem axem] eam habens rationem, quam ΖΗ: ZZ. dico igitur, conum Δ aequalem esse segmento uerticem habenti punctum B. nam si aequalis non est, sit primum, si fieri potest, minor. inseripsi igitur segmento figuram solidam, et
+sib igitur cylindrus eandem basim habens, quam segmentum minus, et eundem axem. sit autem etiam conus, in quo sit littera 97, ad conum eandem basim habentem [quam segmentum, et eundem axem] eam habens rationem, quam ΖΗ: ZZ. dico igitur, conum Δ aequalem esse segmento uerticem habenti punctum
+B. nam si aequalis non est, sit primum, si fieri potest, minor. inseripsi igitur segmento figuram solidam, et
 
 DP. 984. 6: εἰ δέ χα ὀρϑῷ μὲν ποτὶ τὸν ἄξονα τῷ ἐπι- πέδῳ τμαϑῇ, μὴ διὰ τοῦ κέντρου δέ, τῶν γεναμένων τμαμάτων τὸ μὲν μεῖζον κτλ. τὸ δὲ ἔλασσον Tp quor ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι, καὶ ἄξονα, τὸν αὐτὸν τοῦ- τον ἔχει τὸν λόγον, ὃν & ΄συναμφοτέραις ἴσα τῷ τε ἡμισέᾳ τᾶς εὐθείας, ἅ ἐστιν ἄξων τοῦ σφαιροειδέος κτλ. ut lin. 1—3,
 
@@ -10310,7 +11171,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 463
 
 aliam cireumscripsi ex cylindris altitudinem aequalem habentibus compositas, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali segmenium sphaeroidis maius est cono *" [prop. 19]. iam
 
-quoniam figura circumscripta, quae segmento maior est, excedit figuram inscriptam spatio minore, quam quo segmentum conum excedit, adparet, etiam figuram inseriplam maiorem esse cono 9f. sit igitur BP -— 1 BA.
+quoniam figura circumscripta, quae segmento maior est, excedit figuram inscriptam spatio minore, quam quo segmentum conum excedit, adparet, etiam figuram inseriplam maiorem esse cono 9f. sit igitur
+BP -— 1 BA.
 
 iam quoniam BH — ὃ BO, et Bl —93 BP, adparet, esse ΖΗ — 30P. itaque cylindrus basim habens eandem, quam segmentum, et axem Bí ad conum eandem basim habentem et eundem axem eam rationem habet, quam 44H: ΘΡ [Eucl. XII, 10]. conus autem, quem commemorauimus, ad conum 9, eandem rationem habet, quam 42: 41H. itaque cum perturbata sit
 
@@ -10326,7 +11188,8 @@ comp. F. τᾶς BO, ἁ δὲ B4 τᾶς BP, δῆλον, ὅτι τριπλα�
 
 464 IIEPI KS$NOEIAESN ΚΑῚ Z$AIPOEIAESN.
 
-yov τεταγμένων ὁ κύλινδρος ὃ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸν Ψ κῶνον. τὸν αὐτὸν λόγον, ὃν & 42 ποτὶ τὰν OP. ἔστων δὴ γφαμμαὶ κειμέναι, ἐφ’ ὧν τὰ E, Ν, τῷ μὲν πλήϑει ἴσαι τοῖς τμαμάτεσσιν τοῖς τᾶς B, τῷ δὲ μεγέϑει ἑχάστα ἴσα τᾷ Z4. ἔστω δὲ καὶ τᾶν ΞΟ ἕκάστα ἴσα τᾷ Β4. τᾶν οὖν NO ἕχάστα διπλασία ἐσσείται τᾶς O 4. παραπεπτωκέτω δὴ παρ᾽ ἑἕκάσταν αὐτᾶν χωρίον τι πλάτος ἔχον ἴσον τᾷ B, ὥστε εἶμεν ἕκαστον τῶν ἐχόντων τὰς διαμέτρους τετράγωνον. ἀφαιρήσϑω δὴ ἀπὸ μὲν τοῦ πρώτου γνώμων πλάτος ἔχων ἴσον τᾷ ΒΕ, ἀπὸ δὲ τοῦ δευτέρου πλάτος ἔχων ἴσον τᾷ BX. καὶ ἐφ᾽ ἑκάστου τὸν αὐτὸν τρόπον εἷς ἀπὸ τοῦ ἑπομένου yo-ρίου γνώμων ἀφαιρήσϑω πλάτος ἔχων ἑνὶ τμάματι ἔλασσον τοῦ πλάτεος τοῦ πρὸ αὐτοῦ γνώμονος ἀφαι- ρημένου. ἐσσείται δὴ ὁ μὲν ἀπὸ τοῦ πρώτου χωρίου γνώμων ἀφαιρημένος ἴδος τῷ περιεχομένῳ ὑπὸ τᾶν ΒΕ. ΕΖ, καὶ τὸ λοιπὸν χωρίον παραπεπτωκὸς παρὰ τὰν ΝΟ ὑπερβάλλον εἴδει τετραγώνῳ τὰν τοῦ ὑπερ- βλήματος πλευρὰν ἔχον ἴσαν τᾷ 4Ε, ὁ δὲ ἀπὸ τοῦ δευτέρου χωφίου γὐώμων ἀφαιφημένος ἴσος τῷ περι- ἐχομένῳ ὑπὸ τᾶν Z X, XB, καὶ τὸ λοιπὸν χωρίον παρὰ τὰν ΝΟ παραπεπτωκὸς ὑπερβάλλον εἴδει τετραγώνῳ" καὶ τὰ λοιπὰ ὁμοίως τούτοις ἑξοῦντι. διάχϑω δὲ τὰ ἐπίπεδα πάντων τῶν κυλίνδρων, ἐξ ὧν συγκείται τὸ
+yov τεταγμένων ὁ κύλινδρος ὃ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸν Ψ κῶνον. τὸν αὐτὸν λόγον, ὃν & 42 ποτὶ τὰν OP. ἔστων δὴ γφαμμαὶ κειμέναι, ἐφ’ ὧν τὰ E, Ν, τῷ μὲν πλήϑει ἴσαι τοῖς τμαμάτεσσιν τοῖς τᾶς B, τῷ δὲ μεγέϑει ἑχάστα ἴσα τᾷ Z4. ἔστω δὲ καὶ τᾶν ΞΟ ἕκάστα ἴσα τᾷ Β4. τᾶν οὖν NO ἕχάστα διπλασία ἐσσείται τᾶς
+O 4. παραπεπτωκέτω δὴ παρ᾽ ἑἕκάσταν αὐτᾶν χωρίον τι πλάτος ἔχον ἴσον τᾷ B, ὥστε εἶμεν ἕκαστον τῶν ἐχόντων τὰς διαμέτρους τετράγωνον. ἀφαιρήσϑω δὴ ἀπὸ μὲν τοῦ πρώτου γνώμων πλάτος ἔχων ἴσον τᾷ ΒΕ, ἀπὸ δὲ τοῦ δευτέρου πλάτος ἔχων ἴσον τᾷ BX. καὶ ἐφ᾽ ἑκάστου τὸν αὐτὸν τρόπον εἷς ἀπὸ τοῦ ἑπομένου yo-ρίου γνώμων ἀφαιρήσϑω πλάτος ἔχων ἑνὶ τμάματι ἔλασσον τοῦ πλάτεος τοῦ πρὸ αὐτοῦ γνώμονος ἀφαι- ρημένου. ἐσσείται δὴ ὁ μὲν ἀπὸ τοῦ πρώτου χωρίου γνώμων ἀφαιρημένος ἴδος τῷ περιεχομένῳ ὑπὸ τᾶν ΒΕ. ΕΖ, καὶ τὸ λοιπὸν χωρίον παραπεπτωκὸς παρὰ τὰν ΝΟ ὑπερβάλλον εἴδει τετραγώνῳ τὰν τοῦ ὑπερ- βλήματος πλευρὰν ἔχον ἴσαν τᾷ 4Ε, ὁ δὲ ἀπὸ τοῦ δευτέρου χωφίου γὐώμων ἀφαιφημένος ἴσος τῷ περι- ἐχομένῳ ὑπὸ τᾶν Z X, XB, καὶ τὸ λοιπὸν χωρίον παρὰ τὰν ΝΟ παραπεπτωκὸς ὑπερβάλλον εἴδει τετραγώνῳ" καὶ τὰ λοιπὰ ὁμοίως τούτοις ἑξοῦντι. διάχϑω δὲ τὰ ἐπίπεδα πάντων τῶν κυλίνδρων, ἐξ ὧν συγκείται τὸ
 
 2. τὸν | vo Ψ F. 8. ἔστων] C; sevo per comp. F;
 ἔστωσαν uulgo. 5. τὰς] scripsi cum B; τα Ἐς uulgo; ἐν τῷ ed. Basil, Torellius. Ξ ΟῚ] ANO F. 0 τὰν To F ; corr.
@@ -10381,12 +11244,18 @@ Archimedes, ed. Heiberg. I. 30
 
 466 ΠΕΡῚ KSNOEIAEQ9N ΚΑῚ ZoAIPOEIAEQSN.
 
-ἐγγεγραμμένον σχῆμα ἐν τῷ τμάματι, ποτὶ τὰν ἐπι- φάνειαν τοῦ κυλίνδρου τοῦ βάσιν ἔχοντος τὰν αὐτὰν ^ , Ἅ ΤᾺ ἢ 3 , ? , M t£ τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἐσσείται δὴ ὁ ὅλος , / , ΄ ox N , κύλινδρος διαιρημένος εἰς κυλίνδρους τῷ μὲν πλήϑει v P H “ , Ζ ^v) N ἴσους vois ἐν τῷ περιγεγραμμένῳ σχήματι, τῷ δὲ με- 7 “« , od e »-»Ὕ , γέϑει ἴσους τῷ μεγίστῳ αὐτῶν. ὁ δὲ πρῶτος xv-λινδρος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ὁ ἔχων ἄξονα τὰν M M ^ , Dd 2 »
+ἐγγεγραμμένον σχῆμα ἐν τῷ τμάματι, ποτὶ τὰν ἐπι- φάνειαν τοῦ κυλίνδρου τοῦ βάσιν ἔχοντος τὰν αὐτὰν ^ , Ἅ ΤᾺ ἢ 3 , ? , M t£ τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. ἐσσείται δὴ ὁ ὅλος , / , ΄ ox N , κύλινδρος διαιρημένος εἰς κυλίνδρους τῷ μὲν πλήϑει v P H “ , Ζ ^v) N ἴσους vois ἐν τῷ περιγεγραμμένῳ σχήματι, τῷ δὲ με-
+7 “« , od e »-»Ὕ , γέϑει ἴσους τῷ μεγίστῳ αὐτῶν. ὁ δὲ πρῶτος xv-λινδρος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ὁ ἔχων ἄξονα τὰν
+M M ^ , Dd 2 »
 
 4 E ποτὶ τὸν πρῶτον κύλινδρον τῶν ἕν τῷ ἐγγεγραμ- /, d M p] 2 M Ν cS μένῳ σχήματι rov ἔχοντα ἄξονα τὰν Z4 E τὸν αὕτον
 
 » , MJ ^| , à] 3 ^ "
-ἔχει λόγον, ὃν τὸ τετράγωνον τὸ ἀπὸ τᾶς 4Γ ποτὶ τὸ ἀπὸ τᾶς ΚΕ. οὗτος δέ ἐστιν ὁ αὐτὸς τῷ, ὃν ἔχει τὸ ὑπὸ τᾶν B, AZ περιεχόμενον ποτὶ τὸ ὑπὸ τᾶν BE, ΕΖ. ἔχει oov ὁ κύλινδρος ποτὶ τὸν κύλινδρον τὸν αὐτὸν λόγον, ὃν τὸ πρῶτον χωρίον ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον. ὁμοίως δὲ καὶ ^ E74 , — t , - er , δ τῶν ἄλλων κυλίνδρων τῶν ἐν τῷ ολῳῷ κυλίνδρῳ ἕκα- “ » ' » ^ οἷ ? 315 στος ἄξονα ἔχων τὰν ἴσαν τᾷ 4 E ποτὶ τὸν κατ᾽ αὐτὸν , Ἁ , Cd 3 , , Pd κύλινδρον τὸν ἐν τῷ ἐγγεγραμμένῳ σχήματι ἄξονα “2 ϑνον, » er N / M A CE ἔχοντα τὸν αὐτὸν τοῦτον ἕξει τὸν λόγον, Ov τὸ ὁμοέως τεταγμένον αὐτῷ χωρίον ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον. ἐντὶ οὖν μεγέϑεά τινα οὗ κυ- λένδροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ καὶ ἄλλα μεγέϑεα τὰ χωρία τὰ παρὰ τὰς ARN παραπεπτωκότα πλάτος ἔχοντα τὰν ἴσαν τᾷ B, τῷ δὲ πλήϑει ἴσα τοῖς κυλίνδροις A N , Y LP ΤᾺΝ " / / x καὶ κατὰ δύο τὸν αὑτὸν ἔχοντα λόγον. λεγόνται δὲ οἵ τε κυλίνδροι ποτ᾽ ἄλλους κυλίνδρους τοὺς ἐν τῷ ἐγγεγραμμένῳ σχήματι, ὁ δὲ ἔσχατος οὐδὲ ποϑ᾽ ὃν , 2 P4 , M 329 λεγέται. καὶ τὰ χωρία zov ἄλλα χωρία, τοὺς ἀπ
+ἔχει λόγον, ὃν τὸ τετράγωνον τὸ ἀπὸ τᾶς 4Γ ποτὶ τὸ ἀπὸ τᾶς ΚΕ. οὗτος δέ ἐστιν ὁ αὐτὸς τῷ, ὃν ἔχει τὸ ὑπὸ τᾶν B, AZ περιεχόμενον ποτὶ τὸ ὑπὸ τᾶν
+BE, ΕΖ. ἔχει oov ὁ κύλινδρος ποτὶ τὸν κύλινδρον τὸν αὐτὸν λόγον, ὃν τὸ πρῶτον χωρίον ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον. ὁμοίως δὲ καὶ ^ E74 , — t , - er , δ τῶν ἄλλων κυλίνδρων τῶν ἐν τῷ ολῳῷ κυλίνδρῳ ἕκα-
+“ » ' » ^ οἷ ? 315 στος ἄξονα ἔχων τὰν ἴσαν τᾷ 4 E ποτὶ τὸν κατ᾽ αὐτὸν , Ἁ , Cd 3 , , Pd κύλινδρον τὸν ἐν τῷ ἐγγεγραμμένῳ σχήματι ἄξονα
+“2 ϑνον, » er N / M A CE ἔχοντα τὸν αὐτὸν τοῦτον ἕξει τὸν λόγον, Ov τὸ ὁμοέως τεταγμένον αὐτῷ χωρίον ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον. ἐντὶ οὖν μεγέϑεά τινα οὗ κυ- λένδροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ καὶ ἄλλα μεγέϑεα τὰ χωρία τὰ παρὰ τὰς ARN παραπεπτωκότα πλάτος ἔχοντα τὰν ἴσαν τᾷ B, τῷ δὲ πλήϑει ἴσα τοῖς κυλίνδροις
+A N , Y LP ΤᾺΝ " / / x καὶ κατὰ δύο τὸν αὑτὸν ἔχοντα λόγον. λεγόνται δὲ οἵ τε κυλίνδροι ποτ᾽ ἄλλους κυλίνδρους τοὺς ἐν τῷ ἐγγεγραμμένῳ σχήματι, ὁ δὲ ἔσχατος οὐδὲ ποϑ᾽ ὃν , 2 P4 , M 329 λεγέται. καὶ τὰ χωρία zov ἄλλα χωρία, τοὺς ἀπ
 
 5. τοῖς] τους F; corr. BC*. 6. κύλινδρος] scripsi; ὁ xv-
 λινδρος F, uulgo. 8. τῶν] τον Εἰ; corr. B. 10. JIT']| AJEF;
@@ -10394,7 +11263,10 @@ corr. ed. Basil* 17. κατ᾽ αὐτόν] κατατον F supra seripto v
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 461
 
-composita est figura segmento inscripta, ad superficiem eylindri basim habentis eandem, quam segmentum, et eundem axem. totus igitur cylindrus diuisus erit in cylindros numero cylindris figurae  circumscriptae aequales, magnitudine autem maximo eorum aequales. primus autem cylindrus totius cylindri axem habens 4E ad primum cylindrum figurae inscriptae axem habentem z/ E eandem habet rationem, quam ZI": Καὶ E* [Eucl. XII, 11; XII, 2], quae eadem est, quam habet Ba»«42:BE»« EZ [Apollon. I, 21; cfr. supra p.447 not.1] itaque cylindrus ad cylindrum eandem rationem habet, quam primum spatium ad gnomonem ab eo ablatum. et eodem modo ceterorum cylindrorum totius cylindri unusquisque axem habens lineam lineae Z E aequalem ad cylindrum in figura inscripta eodem loco positum et eundem axem habentem eam rationem habet, quam spatium eodem loco positum ad gmnomonem ab eo ablatum. sunt igitur magnitudines quaedam, cylindri totius cylindri, et aliae magnitudines, spatia lineis ΚΞΝ adplicata latitudinem habentia limeam lineae Β 4] aequalem, numero cylindris aequales et binae cum binis in eadem proportione.) praeierea et cylindri cum alus cylindris, qui in figura inseripba sunt, in proportione sunt, ultimus autem in nulla proportione, et spatia cum aliis spatiis, [gno-
+composita est figura segmento inscripta, ad superficiem eylindri basim habentis eandem, quam segmentum, et eundem axem. totus igitur cylindrus diuisus erit in cylindros numero cylindris figurae  circumscriptae aequales, magnitudine autem maximo eorum aequales. primus autem cylindrus totius cylindri axem habens 4E ad primum cylindrum figurae inscriptae axem habentem z/ E eandem habet rationem, quam ZI": Καὶ E*
+[Eucl. XII, 11; XII, 2], quae eadem est, quam habet
+Ba»«42:BE»« EZ [Apollon. I, 21; cfr. supra p.447 not.1] itaque cylindrus ad cylindrum eandem rationem habet, quam primum spatium ad gnomonem ab eo ablatum. et eodem modo ceterorum cylindrorum totius cylindri unusquisque axem habens lineam lineae
+Z E aequalem ad cylindrum in figura inscripta eodem loco positum et eundem axem habentem eam rationem habet, quam spatium eodem loco positum ad gmnomonem ab eo ablatum. sunt igitur magnitudines quaedam, cylindri totius cylindri, et aliae magnitudines, spatia lineis ΚΞΝ adplicata latitudinem habentia limeam lineae Β 4] aequalem, numero cylindris aequales et binae cum binis in eadem proportione.) praeierea et cylindri cum alus cylindris, qui in figura inseripba sunt, in proportione sunt, ultimus autem in nulla proportione, et spatia cum aliis spatiis, [gno-
 monibus| ab 115 ablatis, respondentia in iisdem pro-
 
 1) Quia cylindri cylindris, spatia tip aequalia sunt.
@@ -10421,12 +11293,14 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 469
 
 portionibus, ultimum autem spatium in nulla proportione." adparet igitur, etiam ommes cylindros ad omnes alteros eandem rationem habituros esse, quam
 omnia spatia ad omnes gnomones [prop. l|. itaque
-cylindrus basim habens eandem, quam segmentum, et eundem axem ad figuram segmento inscriptam eandem rationem habebit, quam omnia spatia ad omnes gnomones. et quoniam positae sunt lineae quaedam aequales, in quibus sunt litterae V, O, et singulis adplicatum est spatium figura quadrata excedens, latera autem excessuum aequali differentia inter se excedunt, et differentia minimo aequalis est, et alia spatia sunt, . quae lineis ,£/N adplicata sunt, latitudinem habentia lineae BZ/ aequalem et numero illis?) aequalia, magnitudine autem singula maximo aequalia, adparet, omnia simul spatia, quorum quodque maximo aequale est, ad omnia altera spatia minorem rationem habere, quam ,£N:4 NO--45O [prop. 2]. itaque manifestum est, eadem spatia ad omnes gnomones maiorem rationem habitura esse, quam ΕΝ: NO 4- 3 EO.?) itaque cylindrus basim habens eandem, quam segmen-'um, et eundem axem ad figuram segmento inscriptam maiorem rationem habet, quam &N:41 NO XL 2 XO.
+cylindrus basim habens eandem, quam segmentum, et eundem axem ad figuram segmento inscriptam eandem rationem habebit, quam omnia spatia ad omnes gnomones. et quoniam positae sunt lineae quaedam aequales, in quibus sunt litterae V, O, et singulis adplicatum est spatium figura quadrata excedens, latera autem excessuum aequali differentia inter se excedunt, et differentia minimo aequalis est, et alia spatia sunt, . quae lineis ,£/N adplicata sunt, latitudinem habentia lineae BZ/ aequalem et numero illis?) aequalia, magnitudine autem singula maximo aequalia, adparet, omnia simul spatia, quorum quodque maximo aequale est, ad omnia altera spatia minorem rationem habere, quam ,£N:4 NO--45O [prop. 2]. itaque manifestum est, eadem spatia ad omnes gnomones maiorem rationem habitura esse, quam ΕΝ: NO 4- 3 EO.?) itaque cylindrus basim habens eandem, quam segmen-
+'um, et eundem axem ad figuram segmento inscriptam maiorem rationem habet, quam &N:41 NO XL 2 XO.
 
 1) Quia à spatio ultimo nullus gnomon ablatus est.
 2) Spatuis, quae lineis NO adplicata sunt.
 3) Sit summa spatiorum ἐξ Ν — s, summa spatiorum
-NO-—Ss, summa gnomonum — 8, (85 — 8, — $,); erit $:5,  EN:4 NO--4 EO. tum conuertendo (Pappus VII, 48 p. 688) 5, τς RN τ ΕΝ --ΝῸ-- 50; . sed EN — NO -- ΞΟ; itaque E&N-—4NO—i150-—iNO-r25O.
+NO-—Ss, summa gnomonum — 8, (85 — 8, — $,); erit $:5,  EN:4 NO--4 EO. tum conuertendo (Pappus VII, 48 p. 688) 5, τς RN τ ΕΝ --ΝῸ-- 50; . sed EN — NO -- ΞΟ; itaque
+E&N-—4NO—i150-—iNO-r25O.
 
 10
 
@@ -10436,14 +11310,17 @@ NO-—Ss, summa gnomonum — 8, (85 — 8, — $,); erit $:5,  EN:4 NO--4 EO. tu
 
 410 ΠΕΡῚ KSNOEIAES9N ΚΑΙ ZoAIPOEIAESN.
 
-ἔχει, ἢ & ΒΝ ποτὶ τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ τᾶς NO καὶ δυοῖς τριταμορίοις τᾶς ΞΟ. ἔστιν δὲ τᾷ μὲν AN ἴσα & AZ, τᾷ δὲ ἡμισέᾳ τᾶς ΝΟ & 40, τὰ δὲ δύο τριταμόρια τᾶς ΞΟ ἁ Z P. ὅλος ἄρα ὃ κύλινδρος ποτὶ τὸ σχῆμα τὸ ἐγγεγραμμένον ἐν τῷ τμάματι μεί- Cove λόγον ἔχει, ἢ ὃν ἔχει & 42 ποτὶ τὰν OP. ὃν ὃὲ λόγον ἔχει ἃ AZ ποτὶ τὰν OP, τοῦτον ἐδείχϑη ἔχων ὃ αὐτὸς κύλινδρος ποτὶ τὸν " κῶνον. μείξονα οὖν ἕξει λόγον ποτὶ τὸ ἐγγεγραμμένον σχῆμα ἢ ποτὶ τὸν Uf κῶνον ὅπερ ἀδύνατον. ἐδείχϑη γὰρ μεῖξον ἐὸν τὸ ἐγγεγραμμένον σχῆμα vov *P κώνου. οὐκ ἄρα ἐστὶ μεῖξον τὸ τοῦ σφαιροειδέος τμᾶμα τοῦ *P κώνου. ἀλλ᾽ ἔστω. εἰ δυνατόν, ἔλασσον. πάλιν δὴ ἐγγεγράφϑω τι εἰς τὸ τμᾶμα σχῆμα στερεόν. καὶ ἄλλο περιγεγράφϑω ἐκ κυλίνδρων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ μείξων ἐστὲν 0 Ψ' κῶνος τοῦ τμά- ματος. καὶ τὰ ἄλλα τὰ αὐτὰ τοῖς πρότερον κατεσκευ- ἄσϑω. ἐπεὶ οὖν ἔλασσόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ τμάματος, καὶ ἐλάσσονι ὑπερέχει τὸ περιγραφὲν τοῦ ἐγγραφέντος. ἢ ὁ Ψ κῶνος τοῦ τμάματος, δῆλον, ὅτι καὶ τὸ περιγραφὲν σχῆμα ἔλασσόν ἐστι τοῦ "P κώνου. πάλιν δὴ ὁ πρῶτος κύλινδρος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ὁ ἔχων ἄξονα τὰν 41Ε ποτὶ τὸν πρῶ- τον κύλινδρον τῶν ἐν τῷ περιγεγραμμένῳ σχήματι τὸν ἔχοντα ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν τὸ ἔσχατον χωρίον τῶν παρὰ τὰν ANN παραπεπτω- κότων πλάτος ἐχόντων ἴσον τᾷ Β 4 ποτ᾽ αὑτό. ἑκά- τερὰ γὰρ ἴσα ἐστίν. ὁ δὲ δεύτερος κύλινδρος τῶν ἐν
+ἔχει, ἢ & ΒΝ ποτὶ τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ τᾶς NO καὶ δυοῖς τριταμορίοις τᾶς ΞΟ. ἔστιν δὲ τᾷ μὲν
+AN ἴσα & AZ, τᾷ δὲ ἡμισέᾳ τᾶς ΝΟ & 40, τὰ δὲ δύο τριταμόρια τᾶς ΞΟ ἁ Z P. ὅλος ἄρα ὃ κύλινδρος ποτὶ τὸ σχῆμα τὸ ἐγγεγραμμένον ἐν τῷ τμάματι μεί-
+Cove λόγον ἔχει, ἢ ὃν ἔχει & 42 ποτὶ τὰν OP. ὃν ὃὲ λόγον ἔχει ἃ AZ ποτὶ τὰν OP, τοῦτον ἐδείχϑη ἔχων ὃ αὐτὸς κύλινδρος ποτὶ τὸν " κῶνον. μείξονα οὖν ἕξει λόγον ποτὶ τὸ ἐγγεγραμμένον σχῆμα ἢ ποτὶ τὸν Uf κῶνον ὅπερ ἀδύνατον. ἐδείχϑη γὰρ μεῖξον ἐὸν τὸ ἐγγεγραμμένον σχῆμα vov *P κώνου. οὐκ ἄρα ἐστὶ μεῖξον τὸ τοῦ σφαιροειδέος τμᾶμα τοῦ *P κώνου. ἀλλ᾽ ἔστω. εἰ δυνατόν, ἔλασσον. πάλιν δὴ ἐγγεγράφϑω τι εἰς τὸ τμᾶμα σχῆμα στερεόν. καὶ ἄλλο περιγεγράφϑω ἐκ κυλίνδρων ὕψος ἴσον ἐχόντων συγκείμενον, ὥστε τὸ περιγεγραμμένον σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ μείξων ἐστὲν 0 Ψ' κῶνος τοῦ τμά- ματος. καὶ τὰ ἄλλα τὰ αὐτὰ τοῖς πρότερον κατεσκευ- ἄσϑω. ἐπεὶ οὖν ἔλασσόν ἐστι τὸ ἐγγεγραμμένον σχῆμα τοῦ τμάματος, καὶ ἐλάσσονι ὑπερέχει τὸ περιγραφὲν τοῦ ἐγγραφέντος. ἢ ὁ Ψ κῶνος τοῦ τμάματος, δῆλον, ὅτι καὶ τὸ περιγραφὲν σχῆμα ἔλασσόν ἐστι τοῦ "P κώνου. πάλιν δὴ ὁ πρῶτος κύλινδρος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ὁ ἔχων ἄξονα τὰν 41Ε ποτὶ τὸν πρῶ- τον κύλινδρον τῶν ἐν τῷ περιγεγραμμένῳ σχήματι τὸν ἔχοντα ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν τὸ ἔσχατον χωρίον τῶν παρὰ τὰν ANN παραπεπτω- κότων πλάτος ἐχόντων ἴσον τᾷ Β 4 ποτ᾽ αὑτό. ἑκά- τερὰ γὰρ ἴσα ἐστίν. ὁ δὲ δεύτερος κύλινδρος τῶν ἐν
 
 3. 40] 4E F; corr. Torellius. 4. δύο τριταμόρια)
 Scripsi; τριτὰ δυο μοριὰ F, uulgo; error ortus est ex signis
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 411
 
-sed EN — 4Z, 4 NO— 40, ὃ O— AP.)) itaque totus cylindrus ad figuram segmento inscriptam maiorem habet rationem, quam Z1Z: OP. sed demonstratum est, eundem cylindrum ad conum *"/U eam habere rationem, quam 4/Z:0P. maiorem igitur rationem habebit [idem cylindrus] ad figuram 1η- scriptam quam ad conum 7?) quod fieri non potest. nam demonstratum est, figuram inscriptam maiorem esse cono *U. quare segmentum sphaeroidis cono "7 maius non est. — sed, 51 fieri potest, sit minus. rursus igitur segmento inscribatur figura solida, et alia circumseribatur ex cylindris aequalem altitudinem habenlibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali conus 9f maior es& segmento [prop. 19], et cetera eadem, quae antea, construantur. iam quoniam figura inscripta segmento minor est, et figura cireumscripta inseriptam excedit minore spatio, quam quo conus 977 segmentum excedit, adparet, etiam figuram cireumsceriptam minorem esse cono *V/, rursus igitur primus cylimdrus totius cylindri axem habens z/ E ad primum cylindrum figurae eireumseriptae eundem axem habentem eam rationem habet, quam ultimum spatium eorum, quae lineae AN adplieata sunt latitudinem habentia lineae B
+sed EN — 4Z, 4 NO— 40, ὃ O— AP.)) itaque totus cylindrus ad figuram segmento inscriptam maiorem habet rationem, quam Z1Z: OP. sed demonstratum est, eundem cylindrum ad conum *"/U eam habere rationem, quam 4/Z:0P. maiorem igitur rationem habebit [idem cylindrus] ad figuram 1η- scriptam quam ad conum 7?) quod fieri non potest. nam demonstratum est, figuram inscriptam maiorem esse cono *U. quare segmentum sphaeroidis cono "7 maius non est. — sed, 51 fieri potest, sit minus. rursus igitur segmento inscribatur figura solida, et alia circumseribatur ex cylindris aequalem altitudinem habenlibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali conus 9f maior es& segmento [prop. 19], et cetera eadem, quae antea, construantur. iam quoniam figura inscripta segmento minor est, et figura cireumscripta inseriptam excedit minore spatio, quam quo conus 977 segmentum excedit, adparet, etiam figuram cireumsceriptam minorem esse cono *V/, rursus igitur primus cylimdrus totius cylindri axem habens z/ E ad primum cylindrum figurae eireumseriptae eundem axem habentem eam rationem habet, quam ultimum spatium eorum, quae lineae
+AN adplieata sunt latitudinem habentia lineae B
 
 1) Nam B4 —3BP— EO — BP 4- AF.
 
@@ -10464,9 +11341,15 @@ p. 450, 18. |
 
 412 ΠΕΡῚ K9NOEIAES9N ΚΑῚ ZoAIPOEIAESN.
 
-τῷ ὅλῳ κυλίνδρῳ ἄξονα ἔχων ἴσον τᾷ Z4 E ποτὶ τὸν κύλινδρον τὸν κατ᾽ αὐτὸν ἐόντα τῶν ἐν τῷ περιγε- γραμμένῳ σχήματι τὸν αὐτὸν ἔχει λόγον, ὃν τὸ πρῶ- τον χωρίον τῶν παρὰ τὰν JEN παραπεπτωκότων , d τὰν E » M λ , ^ zAcrog éyovvov ἴσον τὰ Β4 ποτὶ τὸν yvouove τὸν , / » 5 TNCM ᾿ ὦ τα M D ἀφαιρημένον ἀπ΄ αὐτοῦ" καὶ τῶν ἄλλων δὲ κυλίνδρων rcr D , - (f A ἡ 2 , z ἕκαστος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ἄξονα ἐχόντων ἴσον ld M N 3 ᾽ ;. , » - τᾷ Z1 E ποτὶ τὸν κατ αὐτὸν κύλινδρον τῶν £v τῷ περιγεγραμμένῳ σχήματι τὸν αὐτὸν λόγον. ὃν τὸ ς ΄ ͵ 9 b ^ à Ἁ e ὁμόλογον χωρίον αὐτῷ TOV παρὰ rcv XN παραπεπτῶ- MI , A 35:5 2 Ee . 29 κότων ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον πρώτου λεγομένου τοῦ ἐσχάτου. καὶ πάντες οὖν οἵ κυλίνδροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ ποτὶ πάντας τοὺς / Ἃ 3 od / , N κυλίνδρους τοὺς ἐν τῷ περιγεγραμμένῳ σχήματι τὸν 2 ' c ^" / € ΙΑ M ^ ' ' αὐτὸν ἑἕξοῦντι λόγον, Ov πάντα τὰ χωρία τὰ παρὰ τὰν EN παραπεπτωκότα ποτὶ τὸ ἴσον τῷ τε ἐσχάτῳ κειμένῳ χωρίῳ καὶ τοῖς γνωμόνεσσι τοῖς ἀφαιρημένοις ἀπὸ τῶν 2 ' ' 3. N “ , rS ἘΝ 5 / ἄλλων διὰ τὰ αὐτὰ τοῖς πρότερον. ἐπεὶ οὖν δεδείκται., ὅτι τὰ χωρία πάντα τὰ παρὰ τὰν AN παραπεπτωκότα ποτὶ τὰ χωρία πάντα τὰ παρὰ τὰν NO παραπεπτω- , ξ , / , jd m" , κότα ὑπερβάλλοντα εἴδει τετραγώνῳ χωρὶς vOt μεγί- A » MI , ς
+τῷ ὅλῳ κυλίνδρῳ ἄξονα ἔχων ἴσον τᾷ Z4 E ποτὶ τὸν κύλινδρον τὸν κατ᾽ αὐτὸν ἐόντα τῶν ἐν τῷ περιγε- γραμμένῳ σχήματι τὸν αὐτὸν ἔχει λόγον, ὃν τὸ πρῶ- τον χωρίον τῶν παρὰ τὰν JEN παραπεπτωκότων , d τὰν E » M λ , ^ zAcrog éyovvov ἴσον τὰ Β4 ποτὶ τὸν yvouove τὸν , / » 5 TNCM ᾿ ὦ τα M D ἀφαιρημένον ἀπ΄ αὐτοῦ" καὶ τῶν ἄλλων δὲ κυλίνδρων rcr D , - (f A ἡ 2 , z ἕκαστος τῶν ἐν τῷ ὅλῳ κυλίνδρῳ ἄξονα ἐχόντων ἴσον ld M N 3 ᾽ ;. , » - τᾷ Z1 E ποτὶ τὸν κατ αὐτὸν κύλινδρον τῶν £v τῷ περιγεγραμμένῳ σχήματι τὸν αὐτὸν λόγον. ὃν τὸ ς ΄ ͵ 9 b ^ à Ἁ e ὁμόλογον χωρίον αὐτῷ TOV παρὰ rcv XN παραπεπτῶ-
+MI , A 35:5 2 Ee . 29 κότων ποτὶ τὸν γνώμονα τὸν ἀπ᾽ αὐτοῦ ἀφαιρημένον πρώτου λεγομένου τοῦ ἐσχάτου. καὶ πάντες οὖν οἵ κυλίνδροι οἵ ἐν τῷ ὅλῳ κυλίνδρῳ ποτὶ πάντας τοὺς / Ἃ 3 od / , N κυλίνδρους τοὺς ἐν τῷ περιγεγραμμένῳ σχήματι τὸν
+2 ' c ^" / € ΙΑ M ^ ' ' αὐτὸν ἑἕξοῦντι λόγον, Ov πάντα τὰ χωρία τὰ παρὰ τὰν
+EN παραπεπτωκότα ποτὶ τὸ ἴσον τῷ τε ἐσχάτῳ κειμένῳ χωρίῳ καὶ τοῖς γνωμόνεσσι τοῖς ἀφαιρημένοις ἀπὸ τῶν
+2 ' ' 3. N “ , rS ἘΝ 5 / ἄλλων διὰ τὰ αὐτὰ τοῖς πρότερον. ἐπεὶ οὖν δεδείκται., ὅτι τὰ χωρία πάντα τὰ παρὰ τὰν AN παραπεπτωκότα ποτὶ τὰ χωρία πάντα τὰ παρὰ τὰν NO παραπεπτω- , ξ , / , jd m" , κότα ὑπερβάλλοντα εἴδει τετραγώνῳ χωρὶς vOt μεγί-
+A » MI , ς
 στου μείζονα λόγον ἔχοντι τοῦ. Ov ἔχει & | IN ποτὶ
-τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ ἱτᾶς NO καὶ » , , mw -— - ri ^ ? ' , τῷ τρίτῳ μέρει τᾶς 50. δῆλον, ὅτι τὰ αὐτὰ χωρία ' ' fa Cr "n “ΠΣ , ΄ , ποτὶ τὰ λοιπά, & ἐντι ἴσα τῷ ἐσχάτῳ χωρίῳ κειμένῳ
+τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ ἱτᾶς NO καὶ » , , mw -— - ri ^ ? ' , τῷ τρίτῳ μέρει τᾶς 50. δῆλον, ὅτι τὰ αὐτὰ χωρία
+' ' fa Cr "n “ΠΣ , ΄ , ποτὶ τὰ λοιπά, & ἐντι ἴσα τῷ ἐσχάτῳ χωρίῳ κειμένῳ
 
 1. ἴσον) scripsi; :cov F, uulgo. 2. τῶν] scripsi; vov F,
 uulgo. 5. ἴσον] Torellius; :c«» F, uulgo; τάν ἴσαν ὃ 1:
@@ -10505,7 +11388,8 @@ Q spatia EN sunt.
 
 414 ΠΕΡῚ KSNOEIAES9N ΚΑΙ ΣΦΑΙΡΟΕΙΔΈΩΝ.
 
-καὶ τοῖς γνωμόνεσσι τοῖς ἀπὸ τῶν λοιπῶν ἀφαιρου- μένοις. ἐλάσσονα λόγον ἔχοντι τοῦ, ὃν ἔχει à EN ποτὶ τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ τᾶς ΝΟ καὶ δυσὶ τριταμορίοις τᾶς ΞΟ. δῆλον ovv, ὅτι καὶ 0 κύλινδρος 0 βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸ σχῆμα τὸ περιγεγραμμένον ἐλάσσονα λόγον ἔχει τοῦ, ὃν ἔχει à Ζ4 ποτὶ τὰν OP. ὃν δὲ λόγον ἔχει & 4Ζ ποτὶ τὰν ΘΡ, τοῦτον ἔχει ὃ εἰρημένος κύλινδρος ποτὶ τὸν *P κῶνον. ἐλάσ- σονα ἄρα λόγον ἔχει ὁ αὐτὸς κύλινδρος ποτὶ τὸ περι- γεγραμμένον σχῆμα ἢ ποτὶ τὸν *P xàvov: ὅπερ ἀδύνα-
+καὶ τοῖς γνωμόνεσσι τοῖς ἀπὸ τῶν λοιπῶν ἀφαιρου- μένοις. ἐλάσσονα λόγον ἔχοντι τοῦ, ὃν ἔχει à EN ποτὶ τὰν ἴσαν συναμφοτέραις τᾷ τε ἡμισέᾳ τᾶς ΝΟ καὶ δυσὶ τριταμορίοις τᾶς ΞΟ. δῆλον ovv, ὅτι καὶ 0 κύλινδρος 0 βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸ σχῆμα τὸ περιγεγραμμένον ἐλάσσονα λόγον ἔχει τοῦ, ὃν ἔχει à Ζ4 ποτὶ τὰν
+OP. ὃν δὲ λόγον ἔχει & 4Ζ ποτὶ τὰν ΘΡ, τοῦτον ἔχει ὃ εἰρημένος κύλινδρος ποτὶ τὸν *P κῶνον. ἐλάσ- σονα ἄρα λόγον ἔχει ὁ αὐτὸς κύλινδρος ποτὶ τὸ περι- γεγραμμένον σχῆμα ἢ ποτὶ τὸν *P xàvov: ὅπερ ἀδύνα-
 
 τον. ἐδείχϑη γὰρ ἔλασσον ἐὸν τὸ περιγεγραμμένον |
 
@@ -10578,14 +11462,20 @@ Qt
 
 dib. di ilt puMCTRC
 
-τετμάσϑω γάρ τι σχῆμα σφαιροειδές, ὡς εἰρήται. καὶ τμαϑέντος αὐτοῦ ἄλλῳ ἐπιπέδῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος το- μὰ ἔστω ἃ ABI ὀξυγωνίου κώνου τομά, τοῦ δὲ τέμ- Vives ἐπιπέδου τὸ σχῆμα & ΓΑ͂ εὐθεῖα. καὶ παρὰ τὰν AI' ἄχϑων αἱ ΠΡ, ET ἐπιψαυούσαι. - TOU κώνου τομᾶς κατὰ τὰ B, Z, καὶ ἀνεστακέτω ἀπ᾿ αὐτᾶν ἐπίπεδα παράλληλα τῷ κατὰ τὰν AI. ἐπιψαυσοῦντι δὴ ταῦτα τοῦ σφαιροειδέος κατὰ τὰ B, Z, καὶ ἐσσούν- ται ρον τῶν τμαμάτων. ἄχϑω οὖν & τὰς κορυφὰς τῶν τμαμάτων ἐπιξευγνύουσα, καὶ ἔστω & ΒΖ. πεσεί.- ται δὲ αὐτὰ διὰ τοῦ κέντρου. καὶ ἔστω κέντρον τοῦ ἘΥ οὐρθειθεῦξ καὶ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς τὸ Θ. ἐπεὶ οὖν ὑπέκειτο μὴ ὀρϑῷ ποτὶ τὸν ἄξονα τε- τμᾶσϑαι τῷ ἐπιπέδῳ τὸ σχῆμα, ἃ τομά ἐστιν ὀξυγω- νίου κώνου τομά, καὶ διάμετρος αὐνᾶσ ἃ ΓΑ λε- λάφϑω οὖν ὅ τε κύλινδρος ὃ ἄξονα ἔχον ἐπ᾿ εὐθείας τᾷ ΒΩ͂, οὗ ἐν τᾷ —— ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν Α4Γ,, καὶ ὁ κῶνος ὁ κορυφῶν ἔχων τὸ Β πῇ νη τοι, οὗ ἐν τᾷ ἐπιφανείᾳ ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἁ περὶ διά- revo τὰν AI. ἐσσείται δὴ τόμος τις POM VUDOP τὰν αὐτὰν βάσιν ἔχων τῷ τμάματι καὶ ἄξονα τὸν αὐτόν, «ταὶ ἀπότμαμα κώνου τὰν αὐτὰν βάσιν ἔχον τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. δεικτέον, ὅτι τὸ τμᾶμα τοῦ σφαιροειδέος, οὗ κορυφὰ τὸ B, ποτὶ τὸ
+τετμάσϑω γάρ τι σχῆμα σφαιροειδές, ὡς εἰρήται. καὶ τμαϑέντος αὐτοῦ ἄλλῳ ἐπιπέδῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος το- μὰ ἔστω ἃ ABI ὀξυγωνίου κώνου τομά, τοῦ δὲ τέμ-
+Vives ἐπιπέδου τὸ σχῆμα & ΓΑ͂ εὐθεῖα. καὶ παρὰ τὰν AI' ἄχϑων αἱ ΠΡ, ET ἐπιψαυούσαι. - TOU κώνου τομᾶς κατὰ τὰ B, Z, καὶ ἀνεστακέτω ἀπ᾿ αὐτᾶν ἐπίπεδα παράλληλα τῷ κατὰ τὰν AI. ἐπιψαυσοῦντι δὴ ταῦτα τοῦ σφαιροειδέος κατὰ τὰ B, Z, καὶ ἐσσούν- ται ρον τῶν τμαμάτων. ἄχϑω οὖν & τὰς κορυφὰς τῶν τμαμάτων ἐπιξευγνύουσα, καὶ ἔστω & ΒΖ. πεσεί.- ται δὲ αὐτὰ διὰ τοῦ κέντρου. καὶ ἔστω κέντρον τοῦ ἘΥ οὐρθειθεῦξ καὶ τᾶς τοῦ ὀξυγωνίου κώνου τομᾶς τὸ Θ. ἐπεὶ οὖν ὑπέκειτο μὴ ὀρϑῷ ποτὶ τὸν ἄξονα τε- τμᾶσϑαι τῷ ἐπιπέδῳ τὸ σχῆμα, ἃ τομά ἐστιν ὀξυγω- νίου κώνου τομά, καὶ διάμετρος αὐνᾶσ ἃ ΓΑ λε- λάφϑω οὖν ὅ τε κύλινδρος ὃ ἄξονα ἔχον ἐπ᾿ εὐθείας τᾷ ΒΩ͂, οὗ ἐν τᾷ —— ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἃ περὶ διάμετρον τὰν Α4Γ,, καὶ ὁ κῶνος ὁ κορυφῶν ἔχων τὸ Β πῇ νη τοι, οὗ ἐν τᾷ ἐπιφανείᾳ ἐσσείται ἃ τοῦ ὀξυγωνίου κώνου τομὰ ἁ περὶ διά- revo τὰν AI. ἐσσείται δὴ τόμος τις POM VUDOP τὰν αὐτὰν βάσιν ἔχων τῷ τμάματι καὶ ἄξονα τὸν αὐτόν, «ταὶ ἀπότμαμα κώνου τὰν αὐτὰν βάσιν ἔχον τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. δεικτέον, ὅτι τὸ τμᾶμα τοῦ σφαιροειδέος, οὗ κορυφὰ τὸ B, ποτὶ τὸ
 
 3. τομαν F. 4. ABI'] ABI'4 F; corr. Nizzius. 6.
-ἄχϑων) scripsi; αχϑὼ F, uulgo. 8. ἐπίπεδα παράλληλα] Nizzius; επιπεδον παραλληῖον F, uulgo: κατα] κα F. B: δή scripsi; δὲ F, uulgo. τά] vo F; corr. AB. 10. ἄχϑω οὖν ἃ τὰς κορυφὰς. τῶν τμαμάτων] scripsi; om. F, uulgo; τὰ B, 4. ἄχϑω οὖν ἃ τὰς κορυφάς Nizzius. 1": ἐπιξευγνθουσα)
+ἄχϑων) scripsi; αχϑὼ F, uulgo. 8. ἐπίπεδα παράλληλα]
+Nizzius; επιπεδον παραλληῖον F, uulgo: κατα] κα F. B: δή scripsi; δὲ F, uulgo. τά] vo F; corr. AB. 10. ἄχϑω οὖν ἃ τὰς κορυφὰς. τῶν τμαμάτων] scripsi; om. F, uulgo; τὰ
+B, 4. ἄχϑω οὖν ἃ τὰς κορυφάς Nizzius. 1": ἐπιξευγνθουσα)
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 4T
 
-secetur enim figura sphaeroidis, ita ut diximus. et secta ea alio plano per axem ad secans planum perpendieulari figurae sectio sit 4 BI' coni acutianguli sectio [prop. 11, c], plani autem figuram secantis linea I'4. et lineae AI' parallelae dueantur lineae ΠΡ, ZT sectionem coni in punctis B, Z contingentes, et in iis plana erigantur plano in linea AI' posito parallela. ea igitur sphaeroides in punctis B, Z contingent [prop. 16, b], quae uertiees erunt segmentorum [p. 282, 12]. ducatur igitur linea uertiees segmen-
+secetur enim figura sphaeroidis, ita ut diximus. et secta ea alio plano per axem ad secans planum perpendieulari figurae sectio sit 4 BI' coni acutianguli sectio [prop. 11, c], plani autem figuram secantis linea
+I'4. et lineae AI' parallelae dueantur lineae ΠΡ,
+ZT sectionem coni in punctis B, Z contingentes, et in iis plana erigantur plano in linea AI' posito parallela. ea igitur sphaeroides in punctis B, Z contingent [prop. 16, b], quae uertiees erunt segmentorum
+[p. 282, 12]. ducatur igitur linea uertiees segmen-
 |itorum iungens, et sit ΒΖ. ea igitur per centrum
 cadet [prop. 16, c]. οὖ centrum sphaeroidis et sectionis coni acutianguli sit €. iam quoniam suppositum est, figuram plano ad axem non perpendiculari sectam esse, sectio est coni acutianguli sectio, et diametrus eius I'4 [prop. 14]. sumatur*igitur et cylin-
 |drus axem habens in producta linea BZ/, cuius in
@@ -10615,7 +11505,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 419
 basim habens eandem, quam segmentum [sphaeroidis|,
 et eundem axem eam rationem habiturum esse, quam 4H:242Z. sii aulem ZH — ΘΖ. sumatur igitur conus aliquis, in quo sit littera Ψ', qui ad segmentum coni basim habens eandem, quam segmentum, et eundem axem eam habeat rationem, uam zZ/1H: 412. iam si segmentum sphaeroidis cono aequale non est, primum, si fieri potest, maius sit inscripsi igitur segmento sphaeroidis figuram solidam, et aliam cireumseripsi ex frustis cylindrorum altitudinem aequalem habentibus compositas, ita ut figura
 
-τὸ βάσιν ἔχον] scripsi; vov βασιν ἔχοντος F, uulgo. 3. OZ] 4Z F 5. τὸ βάσιν ἔχον] scripsi; vov βασιν εἐχοντος F, uulgo.
+τὸ βάσιν ἔχον] scripsi; vov βασιν ἔχοντος F, uulgo. 3. OZ] 4Z
+F 5. τὸ βάσιν ἔχον] scripsi; vov βασιν εἐχοντος F, uulgo.
 6. eyov F; corr. Torellius. 9. ἐγγεγράφϑω et lin. 10: περι-
 γεγράφϑω Nizzius.
 
@@ -10629,9 +11520,13 @@ et eundem axem eam rationem habiturum esse, quam 4H:242Z. sii aulem ZH — ΘΖ.
 
 480 ΠΕΡῚ KOS9NOEIAES9N ΚΑΙ ZPAIPOEIAEQ9N.
 
-ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ τμᾶμα τοῦ σφαιροειδέος τοῦ ! χώνου. ὁμοίως δὴ τῷ προτέρῳ δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα μεῖζον ἐὸν τοῦ Ψ κώνου, iT e , D , ς , ' Ἁ 3 A X«L ὁ τόμος TOU κυλίνδρου ὁ βασιν ἔχων τὰν c«vr«av MS , NT * ren ' Y , TQ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸ ἐγγεγραμμέ-
+ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν ἐλάσσονι, ἢ ἁλίκῳ ὑπερέχει τὸ τμᾶμα τοῦ σφαιροειδέος τοῦ ! χώνου. ὁμοίως δὴ τῷ προτέρῳ δειχϑησέται τὸ ἐγγεγραμμένον σχῆμα μεῖζον ἐὸν τοῦ Ψ κώνου, iT e , D , ς , ' Ἁ 3 A
+X«L ὁ τόμος TOU κυλίνδρου ὁ βασιν ἔχων τὰν c«vr«av
+MS , NT * ren ' Y ,
+TQ τμάματι καὶ ἄξονα τὸν αὐτὸν ποτὶ τὸ ἐγγεγραμμέ-
 - δὲ, τσὴ ? »
-vov δχῆμα μείζονα λόγον ἔχων ἢ ποτὶ τὸν *P κῶνον᾽ m.» 28/7 3 3 , 5 1 - ὁ ἐστιν ἀδύνατον. ovx ἐσσείται ovv τὸ τοῦ σφαι- ροειδέος τμᾶμα τοῦ Ψ κώνου μεῖξον. ἀλλ᾽ ἔστω. εἰ δυνατόν, ἔλασσον. ἐγγεγραμμένον δὴ πάλιν ἔστω εἰς τὸ τμᾶμα σχῆμα στερεόν. καὶ ἄλλο περιγεγραμμένον ἐκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενα. ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν 3 , Ἃ ς , e , e E - , éAcGGovi, ἡ ἀλίκῳ ὑπερέχει ὁ Ψ' κῶνος vov τμᾶματος. , M M - 9 ^ , b παλιν δὴ διὰ τῶν αὐτῶν δειχϑησέται TO περιγεγραμ- μένον σχῆμα ἔλασσον vov "IU κώνου, καὶ ὁ τόμος τοῦ , ς , E * $22 -Ὕ , " * κυλίνδρου ὁ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι. καὶ Pd Ἁ 2 M Ν ld , ἄξονα τὸν αὐτὸν ποτὶ τὸ περιγεγραμμένον σχῆμα ἐλάσ- , , "A 4 A] ^ ^ ἄς. 3 , σονα λόγον ἔχων ἢ ποτὶ τὸν Ψ κῶνον" 0 ἐστιν ἀδύ- νατον. οὐκ ἐσσείται οὖν οὐδὲ ἔλασσον τὸ τμᾶμα τοῦ κώνου. φανερὸν ovv, O ἔδει δείξαι.
+vov δχῆμα μείζονα λόγον ἔχων ἢ ποτὶ τὸν *P κῶνον᾽ m.» 28/7 3 3 , 5 1 - ὁ ἐστιν ἀδύνατον. ovx ἐσσείται ovv τὸ τοῦ σφαι- ροειδέος τμᾶμα τοῦ Ψ κώνου μεῖξον. ἀλλ᾽ ἔστω. εἰ δυνατόν, ἔλασσον. ἐγγεγραμμένον δὴ πάλιν ἔστω εἰς τὸ τμᾶμα σχῆμα στερεόν. καὶ ἄλλο περιγεγραμμένον ἐκ κυλίνδρου τόμων ὕψος ἴσον ἐχόντων συγκείμενα. ὥστε τὸ περιγραφὲν σχῆμα τοῦ ἐγγραφέντος ὑπερέχειν 3 , Ἃ ς , e , e E - , éAcGGovi, ἡ ἀλίκῳ ὑπερέχει ὁ Ψ' κῶνος vov τμᾶματος. , M M - 9 ^ , b παλιν δὴ διὰ τῶν αὐτῶν δειχϑησέται TO περιγεγραμ- μένον σχῆμα ἔλασσον vov "IU κώνου, καὶ ὁ τόμος τοῦ , ς , E * $22 -Ὕ , " * κυλίνδρου ὁ βάσιν ἔχων τὰν αὐτὰν τῷ τμάματι. καὶ
+Pd Ἁ 2 M Ν ld , ἄξονα τὸν αὐτὸν ποτὶ τὸ περιγεγραμμένον σχῆμα ἐλάσ- , , "A 4 A] ^ ^ ἄς. 3 , σονα λόγον ἔχων ἢ ποτὶ τὸν Ψ κῶνον" 0 ἐστιν ἀδύ- νατον. οὐκ ἐσσείται οὖν οὐδὲ ἔλασσον τὸ τμᾶμα τοῦ κώνου. φανερὸν ovv, O ἔδει δείξαι.
 
 λα΄.
 Παντὸς σχήματος σφαιροειδέος ἐπιπέδῳ τμαϑέντος ὀρϑῷ ποτὶ τὸν ἄξονα μὴ διὰ τοῦ κέντρου τὸ μεῖξον
@@ -10653,7 +11548,8 @@ B. 13. vzsosysu F. 20. ἐσσεέται] εσσει F. 21. ὃ ἔδει} ὠσ
 
 DE CONOIDIBUS ET SPHAEROIDIBUS, 481
 
-cireumseripta excedat inscriptam spatio minore, quam quali segmentum sphaeroidis conum *P excedit.") eodem igitur modo, quo supra, demonstrabimus, figuram inscriptam maiorem esse cono *P, et frustum cylindri basim habens eandem, quam segmentum, et eundem axem ad figuram inscriplam maiorem rationem habere quam ad conum *7/7; quod fieri non potest. quare segmentum sphaeroidis maius non erit cono ?P. sit autem, si fieri potest, minus. inseribatur igitur rursus segmento figura solida, et alia cireumseribatur ex cylindri frustis altitudinem aequalem habentibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali conus *f segmentum excedit [prop. 20]. rursus igitur eodem modo demonstrabimus, figuram cireumscripham minorem esse cono "P, et frustum eylindri basim habens eandem, quam segmentum, et eundem axem ad figuram circumsceriptam minorem rationem habere quam ad conum 7/7; quod fieri non potest. quare segmentum ne minus quidem erii cono. manifestum ergo est, quod erat demonstrandum.
+cireumseripta excedat inscriptam spatio minore, quam quali segmentum sphaeroidis conum *P excedit.") eodem igitur modo, quo supra, demonstrabimus, figuram inscriptam maiorem esse cono *P, et frustum cylindri basim habens eandem, quam segmentum, et eundem axem ad figuram inscriplam maiorem rationem habere quam ad conum *7/7; quod fieri non potest. quare segmentum sphaeroidis maius non erit cono ?P. sit autem, si fieri potest, minus. inseribatur igitur rursus segmento figura solida, et alia cireumseribatur ex cylindri frustis altitudinem aequalem habentibus compositae, ita ut figura circumscripta excedat inscriptam spatio minore, quam quali conus *f segmentum excedit
+[prop. 20]. rursus igitur eodem modo demonstrabimus, figuram cireumscripham minorem esse cono "P, et frustum eylindri basim habens eandem, quam segmentum, et eundem axem ad figuram circumsceriptam minorem rationem habere quam ad conum 7/7; quod fieri non potest. quare segmentum ne minus quidem erii cono. manifestum ergo est, quod erat demonstrandum.
 
 XXXI.
 
@@ -10671,7 +11567,9 @@ Archimedes, ed. Heiberg. I. 31
 
 489 ΠΕΡῚ ΚΩΜΝΟΕΙΔΕΩΝ ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩ͂Ν.
 
-ἄξονος τοῦ σφαιροειδέος καὶ τῷ τοῦ ἐλάσσονος τμά- ματος ἄξονι ποτὶ τὸν τοῦ ἐλάσσονος τμάματος ἄξονα. τετμάσϑω τι σφαιροειδές. ὡς εἰρήται. τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος τομὰ ἔστω ἃ A BI' ó£vyovíov κώνου vou&, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σχήματος ἁ ΒΖ. τοῦ δὲ τέμνοντος ἐπιπέδου & I'A εὐϑεῖα. ἐσσείται δὴ αὐτὰ ποτ᾽ ὀρϑὰς τᾷ BA. ἔστω δὲ usifov τῶν τμαμάτων, οὗ κορυφὰ τὸ Β, καὶ κέντρον τοῦ σφαιροειδέος τὸ Θ. ποτικείσϑω δὴ à A4H τᾷ 40 ἴσα, καὶ ἃ ΒΖ và αὐτᾷ ἴσα. δεικτέον, ὅτι τὸ τμᾶμα τοῦ σφαιροειδέος, οὗ κορυφὰ τὸ B, ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἔχει ΕΗ ποτὶ τὰν ΕΖ. τευμάσϑω δὴ τὸ σφαιροειδὲς ἐπιπέδῳ διὰ τοῦ κέν- τρου ὀρϑῷ ποτὶ τὸν ἄξονα, καὶ ἀπὸ τοῦ γενομένου κύκλου κῶνος ἔστω κορυφὰν ἔχων τὸ Zi σαμεῖον. ἔστιν δὴ τὸ μὲν ὅλον σφαιροειδὲς διπλάσιον τοῦ τμάματος τοῦ βάσιν ἔχοντος τὸν κύκλον τὸν περὶ διάμετρον τὰν ΚΑ, κορυφὰν δὲ τὸ 4 σαμεῖον. τὸ δὲ εἰρημένον τμᾶμα διπλάσιον τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. δεδείκται γὰρ ταῦτα. τὸ ὅλον οὖν σφαιφοειδὲς τετραπλάσιόν ἐστι τοῦ κώνου τοῦ εἰρημένου. ὁ δὲ κῶνος οὗτος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν
+ἄξονος τοῦ σφαιροειδέος καὶ τῷ τοῦ ἐλάσσονος τμά- ματος ἄξονι ποτὶ τὸν τοῦ ἐλάσσονος τμάματος ἄξονα. τετμάσϑω τι σφαιροειδές. ὡς εἰρήται. τμαϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος τομὰ ἔστω ἃ
+A BI' ó£vyovíov κώνου vou&, διάμετρος δὲ αὐτᾶς καὶ ἄξων τοῦ σχήματος ἁ ΒΖ. τοῦ δὲ τέμνοντος ἐπιπέδου & I'A εὐϑεῖα. ἐσσείται δὴ αὐτὰ ποτ᾽ ὀρϑὰς τᾷ BA. ἔστω δὲ usifov τῶν τμαμάτων, οὗ κορυφὰ τὸ Β, καὶ κέντρον τοῦ σφαιροειδέος τὸ Θ. ποτικείσϑω δὴ à
+A4H τᾷ 40 ἴσα, καὶ ἃ ΒΖ và αὐτᾷ ἴσα. δεικτέον, ὅτι τὸ τμᾶμα τοῦ σφαιροειδέος, οὗ κορυφὰ τὸ B, ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἔχει ΕΗ ποτὶ τὰν ΕΖ. τευμάσϑω δὴ τὸ σφαιροειδὲς ἐπιπέδῳ διὰ τοῦ κέν- τρου ὀρϑῷ ποτὶ τὸν ἄξονα, καὶ ἀπὸ τοῦ γενομένου κύκλου κῶνος ἔστω κορυφὰν ἔχων τὸ Zi σαμεῖον. ἔστιν δὴ τὸ μὲν ὅλον σφαιροειδὲς διπλάσιον τοῦ τμάματος τοῦ βάσιν ἔχοντος τὸν κύκλον τὸν περὶ διάμετρον τὰν ΚΑ, κορυφὰν δὲ τὸ 4 σαμεῖον. τὸ δὲ εἰρημένον τμᾶμα διπλάσιον τοῦ κώνου τοῦ βάσιν ἔχοντος τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτόν. δεδείκται γὰρ ταῦτα. τὸ ὅλον οὖν σφαιφοειδὲς τετραπλάσιόν ἐστι τοῦ κώνου τοῦ εἰρημένου. ὁ δὲ κῶνος οὗτος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν
 
 5. σχήματος) τμηματος F; corr. Torellius. 7. δέ] om.
 F; corr. Torellius. 25. δέ] scripsi; δὴ F, uulgo.
@@ -10680,7 +11578,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 483
 
 sphaeroidis et axi segmenti minoris, ad axem segmenti minoris.!)
 
-secetur sphaeroides aliquod, ita ut diximus. secto autem eo alio plano per axem ad secans planum perpendiculari figurae sectio sit 418 coni acutianguli sectio, diametrus autem eius et axis figurae B4 [prop. 11, c], plani autem secantis linea I'A4. ea igitur ad lineam ΚΖ perpendicularis erit [p. 440, 15].
+secetur sphaeroides aliquod, ita ut diximus. secto autem eo alio plano per axem ad secans planum perpendiculari figurae sectio sit 418 coni acutianguli sectio, diametrus autem eius et axis figurae B4
+[prop. 11, c], plani autem secantis linea I'A4. ea igitur ad lineam ΚΖ perpendicularis erit [p. 440, 15].
 
 sit autem maius segmentum id, cuius uertex est B
 
@@ -10721,7 +11620,9 @@ ad
 Ur
 
 4 | |
-τὸ ἀπὸ τᾶς EA, ὃ αὐτός ἐστι τῷ, Ov ἔχει τὸ ὑπὸ BO, 04 ποτὶ τὸ ὑπὸ τᾶν BE, ΕΖ. ὃν δὴ λόγον ἔχει ἃ 0.4 ποτὶ τὰν E, τοῦτον ἐχέτω ἃ M movi. τὰν ΘΩ͂. ἕξει οὖν καὶ τὸ περιεχόμενον ὑπὸ τᾶν EA, ΒΘ ποτὶ τὸ ὑπὸ τᾶν BO, 64, ὃν à 40 ποτὶ τὰν AE. ὃ δὲ συγκείμενος λόγος ἔκ τε τοῦ, ὃν ἔχει τὸ ὑπὸ EZ, ΘΒ ποτὶ τὸ ὑπὸ BO, O4, καὶ ἐκ τοῦ, Ov.
+τὸ ἀπὸ τᾶς EA, ὃ αὐτός ἐστι τῷ, Ov ἔχει τὸ ὑπὸ
+BO, 04 ποτὶ τὸ ὑπὸ τᾶν BE, ΕΖ. ὃν δὴ λόγον ἔχει ἃ 0.4 ποτὶ τὰν E, τοῦτον ἐχέτω ἃ M movi. τὰν ΘΩ͂. ἕξει οὖν καὶ τὸ περιεχόμενον ὑπὸ τᾶν EA, ΒΘ ποτὶ τὸ ὑπὸ τᾶν BO, 64, ὃν à 40 ποτὶ τὰν
+AE. ὃ δὲ συγκείμενος λόγος ἔκ τε τοῦ, ὃν ἔχει τὸ ὑπὸ EZ, ΘΒ ποτὶ τὸ ὑπὸ BO, O4, καὶ ἐκ τοῦ, Ov.
 
 ^ c — 4
 
@@ -10736,7 +11637,9 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 485
 
 uimus. sed hie conus ad conum basim habentem cireulum circum diametrum A4I' descriptum, uerticem autem punetum Z7 rationem habet compositam ex
 | ralione ΘΖ: Ez et K0?: EA?.) sed
-K0?: E 4? — ΒΘ »« ΘΖ: : BE»« ΕΖ [Apollon. I, 21; efr. supra p. 447 not. 1l] sit igitur [Eucl. VI, 11]^ £4: ΘΖ — ΘΖ : EZ; quare etiam erit 5E4»«B0:B0»«04-—. 40:24 E. ralio autem com-
+K0?: E 4? — ΒΘ »« ΘΖ: : BE»« ΕΖ
+[Apollon. I, 21; efr. supra p. 447 not. 1l] sit igitur
+[Eucl. VI, 11]^ £4: ΘΖ — ΘΖ : EZ; quare etiam erit 5E4»«B0:B0»«04-—. 40:24 E. ralio autem com-
 posita ex |
 Ξ 2 »« ΘΒ: BO» 04 et BO2«04: ΒΕ »« ΕΖ
 
@@ -10753,7 +11656,10 @@ culus est (prop. 11, c).
 
 486 ΠΕΡῚ KONOEIAEO9N ΚΑΙ ZoAIPOEIAESN,
 
-τὰν K A, κορυφὰν δὲ τὸ 4 σαμεῖον ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν AI, κορυφὰν δὲ τὸ 4 σαμεῖον τὸν αὐτὸν λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν A, BO ποτὶ τὸ ὑπὸ τᾶν BE, EZ. ὃ δὲ κῶνος ὁ βάσιν ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν AI' κορυφὰν δὲ τὸ 4 σαμεῖον ποτὶ τὸ τμᾶμα τοῦ σφαιροειδέος τὸ βάσιν ἔχον τὰν αὐτὰν αὐτῷ καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν BE, EA ποτὶ τὸ περιεχόμενον ὑπὸ ΖΕ, ΕΖ [τουτέστιν ἃ ΒΕ ποτὶ EZ: τὸ γὰρ ἔλασσον ἢ ἡμίσεον τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν δεδείκται τοῦτον ἔχον τὸν λόγον, ὃν ἃ συναμφοτέραις ἴσα τᾷ τε ἡμισέᾳ τοῦ ἄξονος τοῦ σφαιροειδέος καὶ τῷ ἄξονι τῷ τοῦ μείξονος τμάματος ποτὶ τὸν ἄξονα τὸν τοῦ μείξονος τμάματος. οὗτος δέ ἐστιν, ὃν ἔχει ἃ ΖΕ ποτὶ τὰν BE]. ὃ ἄρα κῶνος ὃ ἐν τῷ ἡμισέῳ τοῦ δφαιροειδέος ποτὶ τὸ τμᾶμα TOU σφαιροειδέος τὸ ἔλασσον τοῦ ἡμίδεος τὸν αὐτὸν ἔχει λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν 5.4, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ. E4. ἐπεὶ οὖν τὸ μὲν ὅλον σφαιροειδὲς ποτὶ τὸν κῶνον τὸν ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος τὸν αὐτὸν ἔχει λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν ZH, Ξ4 ποτὶ τὸ ὑπὸ τᾶν BO, EZ: τετραπλάσιον γὰρ ἑκάτερον ἑκατέρου" ὁ δὲ κῶνος ὁ ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος ποτὶ τὸ τμᾶμα τὸ ἔλασσον ἢ τὸ ἡμίσεον τοῦ σφαιροειδέος τοῦτον ἔχει τὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν E, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, EZ, ἔχοι κα καὶ τὸ ὅλον σφαιροειδὲς ποτὶ τὸ
+τὰν K A, κορυφὰν δὲ τὸ 4 σαμεῖον ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὸν κύκλον τὸν περὶ διάμετρον τὰν
+AI, κορυφὰν δὲ τὸ 4 σαμεῖον τὸν αὐτὸν λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν A, BO ποτὶ τὸ ὑπὸ τᾶν
+BE, EZ. ὃ δὲ κῶνος ὁ βάσιν ἔχων τὸν κύκλον τὸν περὶ διάμετρον τὰν AI' κορυφὰν δὲ τὸ 4 σαμεῖον ποτὶ τὸ τμᾶμα τοῦ σφαιροειδέος τὸ βάσιν ἔχον τὰν αὐτὰν αὐτῷ καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν BE, EA ποτὶ τὸ περιεχόμενον ὑπὸ ΖΕ, ΕΖ [τουτέστιν ἃ ΒΕ ποτὶ EZ: τὸ γὰρ ἔλασσον ἢ ἡμίσεον τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν δεδείκται τοῦτον ἔχον τὸν λόγον, ὃν ἃ συναμφοτέραις ἴσα τᾷ τε ἡμισέᾳ τοῦ ἄξονος τοῦ σφαιροειδέος καὶ τῷ ἄξονι τῷ τοῦ μείξονος τμάματος ποτὶ τὸν ἄξονα τὸν τοῦ μείξονος τμάματος. οὗτος δέ ἐστιν, ὃν ἔχει ἃ ΖΕ ποτὶ τὰν BE]. ὃ ἄρα κῶνος ὃ ἐν τῷ ἡμισέῳ τοῦ δφαιροειδέος ποτὶ τὸ τμᾶμα TOU σφαιροειδέος τὸ ἔλασσον τοῦ ἡμίδεος τὸν αὐτὸν ἔχει λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν 5.4, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ. E4. ἐπεὶ οὖν τὸ μὲν ὅλον σφαιροειδὲς ποτὶ τὸν κῶνον τὸν ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος τὸν αὐτὸν ἔχει λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν
+ZH, Ξ4 ποτὶ τὸ ὑπὸ τᾶν BO, EZ: τετραπλάσιον γὰρ ἑκάτερον ἑκατέρου" ὁ δὲ κῶνος ὁ ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος ποτὶ τὸ τμᾶμα τὸ ἔλασσον ἢ τὸ ἡμίσεον τοῦ σφαιροειδέος τοῦτον ἔχει τὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν E, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, EZ, ἔχοι κα καὶ τὸ ὅλον σφαιροειδὲς ποτὶ τὸ
 
 1. τὰν] τὰ F. 7. τοῦ] το του F. εχων F. 10. ZE,
 Ἐ 4] XE, BE F. 13. yov F. 19. τοῦ ἡμίσεος scripsi;
@@ -10765,11 +11671,13 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. A81
 nus basim habens cireulum circum diametrum ATI descriptum, uerticem autem punctum Z/ ad segmentum sphaeroidis basim habens eandem, quam conus, et eundem axem eam habet rationem, quam
 
 BE» EA:ZE» EA.)
-quare conus, qui in dimidia parte .sphaeroidis est, ad segmentum sphaeroidis, quod minus est dimidia parte, eandem rationem habet, quam ,Z »« ΒΘ ad ZE»« ΕΖ [δι᾿ ἴσου Eucl V, 22]. iam quoniam totum sphae-
+quare conus, qui in dimidia parte .sphaeroidis est, ad segmentum sphaeroidis, quod minus est dimidia parte, eandem rationem habet, quam ,Z »« ΒΘ ad ZE»« ΕΖ
+[δι᾿ ἴσου Eucl V, 22]. iam quoniam totum sphae-
 | roides ad conum, qui in dimidia parte sphaeroidis est,
 | eandem rationem habet, quam
 
-ΖΗ»«ΞΖ4: ΒΘ»« 5X4 (utrumque enim utroque?) quadruplo maius est), conus
+ΖΗ»«ΞΖ4: ΒΘ»« 5X4
+(utrumque enim utroque?) quadruplo maius est), conus
 | autem, qui in dimidia sphaeroidis parte est, ad seg-
 | mentum, quod minus est dimidia parte sphaeroidis,
 eam rationeem habet, quam *X45»« BO:ZE»«EA,
@@ -10804,12 +11712,18 @@ uulgo. 28. τᾶν] (alterum) τῶν per comp: F; corr. Torellius.
 
 488 ΠΕΡῚ KSNOEIAEQ9N ΚΑῚ Z4 AIPOEIAESN.
 
-τμᾶμα τὸ ἔλασσον αὐτοῦ τὸν αὐτὸν λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν ZH, Ξ 4 ποτὶ τὸ ὑπὸ τᾶν ΖΕ, EA. ὥστε καὶ τὸ μεῖξον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸ ἔλασσον τὸν αὐτὸν λόγον ἔχει, ὃν ἁ. ὑπεροχά,
+τμᾶμα τὸ ἔλασσον αὐτοῦ τὸν αὐτὸν λόγον. ὃν τὸ περιεχόμενον ὑπὸ τᾶν ZH, Ξ 4 ποτὶ τὸ ὑπὸ τᾶν ΖΕ,
+EA. ὥστε καὶ τὸ μεῖξον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸ ἔλασσον τὸν αὐτὸν λόγον ἔχει, ὃν ἁ. ὑπεροχά,
 
 € e , A ^ ^ € ὑπερέχει τὸ περιεχόμενον ὑπὸ τᾶν ZH, Ξ4 τοῦ
 
-ς M — ^ ὑπὸ τᾶν ΖΕ, E 4, ποτὶ τὸ ὑπὸ vàv ΖΕ, EZ. ὑπερέχει M M ς - 1 E" - - ὃὲ τὸ ὑπὸ τᾶν ΖΗ, Ξ4 τοῦ ὑπὸ τᾶν ΖΕ, ΕΖ τῷ ς N - ^ -» τε ὑπὸ τᾶν A4, EH περιεχομένῳ καὶ τῷ ὑπὸ τᾶν em , » T E" ^^ LE, RE. ἔχει ἄρα τὸ μεῖζον τμᾶμα τοῦ σφαιροειδέος Ἁ A - ὧν J ποτὶ TO ἔλασσον τὸν αὐτὸν λόγον. Ov τὸ ἴσον ἀμφο-᾿ , ed ^ -Ὁ τέροις τῷ τὲ περιεχομένῳ ὑπὸ τᾶν E, EH καὶ τῷ c Α w ^ vxo τᾶν LE, EE ποτὶ τὸ περιεχόμενον ὑπὸ τᾶν ΖΕ.
-EZ. τὸ δὲ ἔλασσον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν αὐτῷ καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον. ὃν τὸ περι- ἐχόμενον ὑπὸ τᾶν ΖΕ, ΕΖ ποτὶ τὸ ὑπὸ τᾶν BE, ΕΖ hi 2t [τὸν γὰρ αὐτὸν ἔχει λόγον, ὃν ἃ ΖΕ ποτὶ τὰν BE]. ς x - e m 139A sw 7 ^ Ἁ ^ ὁ δὲ χῶνος ὁ ἐν τῷ ἐλάσσονι τμάματι ποτὶ τὸν κῶνον ^- 2 bd , , ^ SUN 2 , τι τὸν ἐν τῷ μείζονι τμάματι τὸν αὐτὸν ἔχει λόγον, ὃν Ἁ A bd L2 τὸ περιεχόμενον ὑπὸ τᾶν BE, Ez ποτὶ τὸ ἀπὸ τᾶς , Ν Ἁ ld δ , , 2 BE τετράγωνον. τὸν γὰρ τῶν ὑψεῶν λόγον ἔχοντι » , s oí κώνοι, ἐπεὶ βάσιν ἔχοντι τὰν αὐτάν. ἔχοι ovv κα τὸ μεῖζον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν 2 S signs 39 , e X ᾽ , - ἐν αὐτῷ ἐγγεγραμμένον, ὃν τὸ ἴσον ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τῶν EZ, EH καὶ τῷ ὑπὸ τᾶν » e ΖΕ, ΞΕ ποτὶ τὸ τετράγωνον τὸ ἀπὸ τᾶς BE. οὗτος
+ς M — ^ ὑπὸ τᾶν ΖΕ, E 4, ποτὶ τὸ ὑπὸ vàv ΖΕ, EZ. ὑπερέχει
+M M ς - 1 E" - - ὃὲ τὸ ὑπὸ τᾶν ΖΗ, Ξ4 τοῦ ὑπὸ τᾶν ΖΕ, ΕΖ τῷ ς N - ^ -» τε ὑπὸ τᾶν A4, EH περιεχομένῳ καὶ τῷ ὑπὸ τᾶν em , » T E" ^^
+LE, RE. ἔχει ἄρα τὸ μεῖζον τμᾶμα τοῦ σφαιροειδέος Ἁ A - ὧν J ποτὶ TO ἔλασσον τὸν αὐτὸν λόγον. Ov τὸ ἴσον ἀμφο-᾿ , ed ^ -Ὁ τέροις τῷ τὲ περιεχομένῳ ὑπὸ τᾶν E, EH καὶ τῷ c Α w ^ vxo τᾶν LE, EE ποτὶ τὸ περιεχόμενον ὑπὸ τᾶν ΖΕ.
+EZ. τὸ δὲ ἔλασσον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν αὐτῷ καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον. ὃν τὸ περι- ἐχόμενον ὑπὸ τᾶν ΖΕ, ΕΖ ποτὶ τὸ ὑπὸ τᾶν BE, ΕΖ hi 2t
+[τὸν γὰρ αὐτὸν ἔχει λόγον, ὃν ἃ ΖΕ ποτὶ τὰν BE]. ς x - e m 139A sw 7 ^ Ἁ ^ ὁ δὲ χῶνος ὁ ἐν τῷ ἐλάσσονι τμάματι ποτὶ τὸν κῶνον ^- 2 bd , , ^ SUN 2 , τι τὸν ἐν τῷ μείζονι τμάματι τὸν αὐτὸν ἔχει λόγον, ὃν Ἁ A bd L2 τὸ περιεχόμενον ὑπὸ τᾶν BE, Ez ποτὶ τὸ ἀπὸ τᾶς , Ν Ἁ ld δ , , 2
+BE τετράγωνον. τὸν γὰρ τῶν ὑψεῶν λόγον ἔχοντι » , s oí κώνοι, ἐπεὶ βάσιν ἔχοντι τὰν αὐτάν. ἔχοι ovv κα τὸ μεῖζον τμᾶμα τοῦ σφαιροειδέος ποτὶ τὸν κῶνον τὸν
+2 S signs 39 , e X ᾽ , - ἐν αὐτῷ ἐγγεγραμμένον, ὃν τὸ ἴσον ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τῶν EZ, EH καὶ τῷ ὑπὸ τᾶν » e ΖΕ, ΞΕ ποτὶ τὸ τετράγωνον τὸ ἀπὸ τᾶς BE. οὗτος
 
 1. αὐτοῦ] delet Nizzius. 2. ZH] ZN F. ΖΕ, E4]
 scripsi; ΖΕ 4 F, uulgo. 5. τοῦ] το F; corr. Torellius. 6.
@@ -10821,7 +11735,12 @@ EN F. 16. τό] τὸ περιεχόμενον Torellius. BE, Ἐ4)
 
 . DE CONOIDIBUS ET SPHAEROIDIBUS. 489
 
-[Eucl V, 22]. quare etiam maius sphaeroidis segmentum ad minus eandem rationem habet, quam ΖΗ »« ΞΖ -- ΖΕ» ΕΖ: ΖΕ» Ed [διελόντι Eucl. V, 11]. sed ZH»«H4—ZExE4-—B&EA4-xEH--ZE» AE.) itaque segmentum maius sphaeroidis ad minus eandem rationem habet, quam EA» EH--ZExEE:ZEEA. sed minus segmentum sphaeroidis ad conum eandem
+[Eucl V, 22]. quare etiam maius sphaeroidis segmentum ad minus eandem rationem habet, quam ΖΗ »« ΞΖ -- ΖΕ» ΕΖ: ΖΕ» Ed
+[διελόντι Eucl. V, 11]. sed
+ZH»«H4—ZExE4-—B&EA4-xEH--ZE» AE.)
+itaque segmentum maius sphaeroidis ad minus eandem rationem habet, quam
+EA» EH--ZExEE:ZEEA.
+sed minus segmentum sphaeroidis ad conum eandem
 | basim habentem et axem eundem eam habet rationem,
 , quam ZE »« ΕΖ : BE »« EZ.?) et conus, qui in minore segmento est, ad conum, qui est in maiore, eandem rationem habet, quam BE»« EA: ΒΕ"; coni
 | enim rationem altitudinum inter se habent, quoniam
@@ -10838,7 +11757,8 @@ eti EH»« E4-- ELZ»« S4 — EZ»« EA
 -—EH»RA--EZ»(H4—EA) —-EH»EA-FEZ» EB.
 
 2) Uerba τὸν γὰρ αὐτὸν ἔχει λόγον, ὃν ἃ ΖΕ mori τὰν
-BE lin 17 prorsus superuacua sunt, cum Archimedes iam p. 486, 5 hac ipsa proportione usus sit, nulla addita causa. itaque interpolatori tribuenda esse putaui — Hinc sequitux (Eucl. V, 22), segmentum maius ad conum in minore segmento inscriptum eam habere rationem, quam
+BE lin 17 prorsus superuacua sunt, cum Archimedes iam p. 486, 5 hac ipsa proportione usus sit, nulla addita causa. itaque interpolatori tribuenda esse putaui — Hinc sequitux
+(Eucl. V, 22), segmentum maius ad conum in minore segmento inscriptum eam habere rationem, quam
 
 mSd4»sEH--ZE-AE:BE»«EA.
 
@@ -10857,13 +11777,15 @@ BEA F; corr. Torellius. 17. ΖΕ] ZO Ἐ; corr. ed. Basil.
 490 ΠΕΡῚ KOSNOEIAEQ9N ΚΑΙ ΣΦΑΙΡΟΕΙΔΕΩΝ.
 
 .
-δὲ ὁ αὐτός ἐστι τῷ, ὃν ἔχει ἃ ΕΗ ποτὶ τὰν EZ. τὸ γὰρ ὑπὸ τᾶν Z4, EH ποτὶ τὸ ὑπὸ τᾶν EA, EA τοῦτον ἔχει τὸν λόγον, ὃν & EH ποτὶ τὰν EA, καὶ τὸ ὑπὸ τᾶν ΞΕ. ΖΕ περιεχόμενον ποτὶ τὸ ὑπὸ τᾶν ΖΕ, ΘΕ τοῦτον ἔχει τὸν λόγον, ὃν ἃ EH ποτὶ τὰν EZ: ἃ γὰρ ΞΕ ποτὶ τὰν ΘΕ τὸν αὐτὸν ἔχει λόγον. ὃν & ΕΗ ποτὶ τὰν EZ διὰ τὸ ἀνάλογον εἶμεν τὰς Ξ24, 04, AE, καὶ τὰν OZ ἴσαν εἶμεν τᾷ HA καὶ τὸ ἴσον οὖν ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τᾶν Ξ24, EH καὶ τῷ ὑπὸ τᾶν ZE, ΞΕ ποτὶ τὸ ἴσον συναμφοτέροις τῷ τε ὑπὸ τᾶν (EZ, EZ καὶ τῷ ὑπὸ τᾶν ΖΕ, ΘΕ τὸν αὐτὸν ἔχει λόγον. ὃν ἁ EH ποτὶ τὰν EZ. τὸ δὲ ἀπὸ τᾶς ΕΒ τετράγωνον ἴσον ἐντὶ ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τᾶν EZ, EA καὶ τῷ ὑπὸ τῶν ΖΕ, ΘΕ. τὸ μὲν γὰρ ἀπὸ τᾶς BO τε- τράγωνον ἴσον τῷ ὑπὸ r&v EZ, E περιεχομένῳ, & δὲ ὑπεροχά, & μεῖξόν ἐστι τὸ ἀπὸ τᾶς B E τετράγωνον τοῦ ἀπὸ τᾶς ΒΘ. ἴσον ἐστὶ τῷ περιεχομένῳ ὑπὸ τᾶν ΖΕ. ΘΕ. ἐπεὶ ἴσαι αἱ BO, ΒΖ. δῆλον οὖν, ὅτι τὸ μεῖξον τοῦ σφαιροειδέος τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν & EH ποτὶ τὰν EA.
+δὲ ὁ αὐτός ἐστι τῷ, ὃν ἔχει ἃ ΕΗ ποτὶ τὰν EZ. τὸ γὰρ ὑπὸ τᾶν Z4, EH ποτὶ τὸ ὑπὸ τᾶν EA, EA τοῦτον ἔχει τὸν λόγον, ὃν & EH ποτὶ τὰν EA, καὶ τὸ ὑπὸ τᾶν ΞΕ. ΖΕ περιεχόμενον ποτὶ τὸ ὑπὸ τᾶν ΖΕ, ΘΕ τοῦτον ἔχει τὸν λόγον, ὃν ἃ EH ποτὶ τὰν
+EZ: ἃ γὰρ ΞΕ ποτὶ τὰν ΘΕ τὸν αὐτὸν ἔχει λόγον. ὃν & ΕΗ ποτὶ τὰν EZ διὰ τὸ ἀνάλογον εἶμεν τὰς Ξ24, 04, AE, καὶ τὰν OZ ἴσαν εἶμεν τᾷ HA καὶ τὸ ἴσον οὖν ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τᾶν Ξ24, EH καὶ τῷ ὑπὸ τᾶν ZE, ΞΕ ποτὶ τὸ ἴσον συναμφοτέροις τῷ τε ὑπὸ τᾶν (EZ, EZ καὶ τῷ ὑπὸ τᾶν ΖΕ, ΘΕ τὸν αὐτὸν ἔχει λόγον. ὃν ἁ EH ποτὶ τὰν EZ. τὸ δὲ ἀπὸ τᾶς ΕΒ τετράγωνον ἴσον ἐντὶ ἀμφοτέροις τῷ τε περιεχομένῳ ὑπὸ τᾶν EZ, EA καὶ τῷ ὑπὸ τῶν ΖΕ, ΘΕ. τὸ μὲν γὰρ ἀπὸ τᾶς BO τε- τράγωνον ἴσον τῷ ὑπὸ r&v EZ, E περιεχομένῳ, & δὲ ὑπεροχά, & μεῖξόν ἐστι τὸ ἀπὸ τᾶς B E τετράγωνον τοῦ ἀπὸ τᾶς ΒΘ. ἴσον ἐστὶ τῷ περιεχομένῳ ὑπὸ τᾶν ΖΕ. ΘΕ. ἐπεὶ ἴσαι αἱ BO, ΒΖ. δῆλον οὖν, ὅτι τὸ μεῖξον τοῦ σφαιροειδέος τμᾶμα ποτὶ τὸν κῶνον τὸν βάσιν ἔχοντα τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν & EH ποτὶ τὰν EA.
 
 λβ΄.
 X , N M 2 ^ X M N - Καὶ τοίνυν εἴ κα μὴ ὀρϑῷ ποτὶ τὸν ἄξονα τῷ 3 - Ἁ x N ^ “ , ἐπιπέδῳ τμαϑῇ τὸ σφαιροειδὲς μηδὲ διὰ τοῦ κέντρου,
 
 1. 0] addidi; om. F, uulgo. EH] EN F. EZ] om.
-F5 corr. AB. 5. λόγον] 1όγον - ΕΖ“. F; corr. B; Ez in margine adscriptum, ita ut ad lineam 1 pertineret, postea hic irrepsit. EH]EN F. 6. ἃ] αὐ F5 corr. AB. 1. εἶμεν] το ειμὲν FV. 8. εἶμεν] τ᾽ εἰμὲν F; vs εἶμεν uulgo. — Hj NA F. 9. τε] addidi; om. Εἰ, uulgo. 11. g4] EE F;
+F5 corr. AB. 5. λόγον] 1όγον - ΕΖ“. F; corr. B; Ez in margine adscriptum, ita ut ad lineam 1 pertineret, postea hic irrepsit. EH]EN F. 6. ἃ] αὐ F5 corr. AB. 1. εἶμεν] το ειμὲν FV. 8. εἶμεν] τ᾽ εἰμὲν F; vs εἶμεν uulgo. — Hj
+NA F. 9. τε] addidi; om. Εἰ, uulgo. 11. g4] EE F;
 corr. AB. 12. ὅν] om. Εἰ; corr. Torellius. 158. và | scripsi;
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 491
@@ -10871,7 +11793,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 491
 es& enim SZ»« ΕΗ: ΞΩ4 ;»« ΕΖ — EH: EA, et
 
 BE» ZE:ZEXO0E-— ΕΗ: ΕΑ;
-nam A&E:O0E — EH: Ez, quia proportionales sunt lineae Ez, ΘΩ͂, 4E, οὐ ΘΩ͂ — Η4.}) itaque etiam SA4»«EH--ZE»XZ*E:Z4»«EZ4--ZE»xO0E-EH:EZ.) sed EB? — ΞΖ »« EZ--ZE»«O0E; nam
+nam A&E:O0E — EH: Ez, quia proportionales sunt lineae Ez, ΘΩ͂, 4E, οὐ ΘΩ͂ — Η4.}) itaque etiam
+SA4»«EH--ZE»XZ*E:Z4»«EZ4--ZE»xO0E-EH:EZ.) sed EB? — ΞΖ »« EZ--ZE»«O0E; nam
 
 B6? — EA» EA?)
 
@@ -10889,7 +11812,9 @@ erit ΞΘ: 42ΘΞΞΕΘ: 4Ἐ Ξε ΞΘ: ΗΔ, unde ἐναλλαξ ΞΘ:ΕΘ-Ξ
 EH:EzZ4-—Z54-EH:E4»xEd-—EHE»XZE:ZEXO0E;
 unde ἐναλλαξ
 
-SAX EH:ESE»AXZE-—SA4»-EA4:ZE»0E, et συνϑέντι EA» EH--EE»xZE:EESZE τες 5 2 »«Ε.4- ΖΕ "».ΘΕ :ΖΕ»ς«ΘΕ; et rursus ἐναλλάξ EHA»EH--EE»ZE:EA4xEA4-LZE»0E —ASEPSXLE:ZEPXO0E-—EH:EA. $T 3) Nam B0 — 0 4, et E 4:024 —604: 4E; tum u. Eucl.
+SAX EH:ESE»AXZE-—SA4»-EA4:ZE»0E, et συνϑέντι
+EA» EH--EE»xZE:EESZE τες 5 2 »«Ε.4- ΖΕ "».ΘΕ :ΖΕ»ς«ΘΕ; et rursus ἐναλλάξ
+EHA»EH--EE»ZE:EA4xEA4-LZE»0E —ASEPSXLE:ZEPXO0E-—EH:EA. $T 3) Nam B0 — 0 4, et E 4:024 —604: 4E; tum u. Eucl.
 
 T.
 
@@ -10906,11 +11831,14 @@ vo F, uulgo. 16. «] o F. 17. ueifov] scripsi; μειξων F, uulgo. 19. oí] s
 
 τετμάσϑω τὸ σφαιροειδὲς ἐπιπέδῳ, ὡς εἰρήται. τμα- ϑέντος δὲ αὐτοῦ ἐπιπέδῳ ἄλλῳ διὰ τοῦ ἄξονος ὀρϑῷ ποτὶ τὸ τέμνον ἐπίπεδον τοῦ μὲν σχήματος τομὰ ἔστω & ABI'4 ὀξυγωνίου κώνου τομά., τοῦ δὲ τέμνοντος ἐπιπέδου τὸ σχῆμα & ΓΑ͂ εὐθεῖα. παρὰ δὲ τὰν AI'
 
-ὦ Σ LONGE roa
+ὦ Σ
+LONGE roa
 bp
-.- 7} Z7 7 gt
+.- 7}
+Z7 7 gt
 m
-ψν. 4 7 A i
+ψν. 4 7
+A i
 
 ἄχϑωσαν αἱ ΠΡ, X T ἐπιψαυούσαι τᾶς τοῦ ὀξυγωνίου , ^ X ^ 3 , 2: Ὁ Jd «€ κώνου τομᾶς κατὰ τὰ B, Zl, καὶ ἀνεστακέτω cz αὐτᾶν
 
@@ -10924,7 +11852,8 @@ DE CONOIDIBUS ET SPHAEROIDIBUS. 493
 |! habens, quam segmentum [sphaeroidis], e& axem eundem
 eam habebit rationem, quam linea utrique aequalis, et dimidiae lineae uertices segmentorum inde ortorum iungenli et axi segmenti minoris, ad axem segmenti minoris.)
 
-secetur sphaeroides plano, ita ut diximus. et secto eo alio plano per axem ad secans planum perpendieulari figurae sectio sit A4BI'/ coni acutianguli sectio [prop. 11, c], plani autem figuram secantis linea I'4. et lineae A4lI' parallelae ducantur lineae ΠΡ, XT sectionem coni acutianguli in punctis B, 7 contingentes, et ab iis erigantur plana plano in linea AT' posito parallela. ea igitur sphaeroides in punctis
+secetur sphaeroides plano, ita ut diximus. et secto eo alio plano per axem ad secans planum perpendieulari figurae sectio sit A4BI'/ coni acutianguli sectio [prop. 11, c], plani autem figuram secantis linea I'4. et lineae A4lI' parallelae ducantur lineae ΠΡ, XT sectionem coni acutianguli in punctis B, 7 contingentes, et ab iis erigantur plana plano in linea
+AT' posito parallela. ea igitur sphaeroides in punctis
 
 1) P. 284, 24; εἰ δέ κα μήτε διὰ τοῦ κέντρου μήτε ὀρϑῷ
 ποτὶ τὸν ἄξονα τῷ ἐπιπέδῳ τμαϑῇ τὸ σφαιροειδές, τῶν γενα- μένων “τμαμάτων τὸ μὲν μεῖξον ποτὶ τὸ σχῆμα τὸ βάσιν ἔχον τὰν αὐτὰν τῷ τμάματι καὶ ἄξονα τὸν αὐτὸν τοῦτον ἕξει τὸν λόγον, ὃν κτῖ. ut hoc loco, nisi quod lin. 4 αὐτᾶς τᾶς legitur, et lin. 5 γενομένων omittitur.
@@ -10947,9 +11876,12 @@ tov βασιν ἔχοντος F, uulgo. 8. ἃ συναμφοτέραις] scri
 
 κέντρον τὸ Θ, μεῖξον δὲ 1 τὸ ἡμίσεον τοῦ σφαιρο-
 
-εἰδέος τὸ τμᾶμα, οὐ κορυφὰ τὸ B. ποτικείσϑω δὲ τᾷ 40 ἴσα ἃ AH, καὶ & ΒΖ τᾷ αὐτᾷ. Mi ὅτι τὸ τμᾶμα τοῦ σφαιφοειδέος τὸ μεῖξον ποτὶ τὸ CHOR τοῦ κώνου τὸ βάσιν ἔχον τὰν αὐτὰν τῷ τμάματι καὶ A A 3 A! b E M , ' €x e ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἃ EH ποτὶ τὰν E 4. , Ἁ à - τευμάσϑω γὰρ τὸ σφαιροειδὲς ἐπιπέδῳ διὰ τοῦ
+εἰδέος τὸ τμᾶμα, οὐ κορυφὰ τὸ B. ποτικείσϑω δὲ τᾷ 40 ἴσα ἃ AH, καὶ & ΒΖ τᾷ αὐτᾷ. Mi ὅτι τὸ τμᾶμα τοῦ σφαιφοειδέος τὸ μεῖξον ποτὶ τὸ CHOR τοῦ κώνου τὸ βάσιν ἔχον τὰν αὐτὰν τῷ τμάματι καὶ
+A A 3 A! b E M , ' €x e ἄξονα τὸν αὐτὸν τοῦτον ἔχει τὸν λόγον, ὃν ἃ EH ποτὶ τὰν E 4. , Ἁ à - τευμάσϑω γὰρ τὸ σφαιροειδὲς ἐπιπέδῳ διὰ τοῦ
 , —
-κέντρου παραλλήλῳ τῷ κατὰ τὰν AI' ἐπιπέδῳ, καὶ 3 [A ^ ἐγγεγράφϑω εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος ἀπό- τμαμα κώνου κορυφὰν ἔχον τὸ 4 σαμεῖον, καὶ ὃν ἔχει λόγον ἃ 40 ποτὶ τὰν E, τοῦτον ἐχέτω à H4 M M € , A - 23 , ποτὶ τὴν O1. ὁμοίως δὴ τῷ πρότερον δειχθήσεται , , ^w , Ld d , - τὸ τε ἀποτμαμα TOU κώνου τοῦ ἐν τῷ ἡμισέῳ TOU , EE à ^ , , - σφαιροειδέος ἐγγεγραμμένου ποτὶ τὸ ἀπότμαμα τοῦ , T NP , , ᾿ 5. X κώνου τοῦ ἐν τῷ ἐλάσσονι ἐγγεγραμμένου τὸν αὑτὸν ^ , t N , *c M - m ἔχον λόγον, Ov τὸ περιεχόμενον ὑπὸ τᾶν Az, BO ποτὶ τὸ ὑπὸ τᾶν BE, EZ, καὶ τὸ ἀπότμαμα τοῦ κώ-
+κέντρου παραλλήλῳ τῷ κατὰ τὰν AI' ἐπιπέδῳ, καὶ
+3 [A ^ ἐγγεγράφϑω εἰς τὸ ἡμίσεον τοῦ σφαιροειδέος ἀπό- τμαμα κώνου κορυφὰν ἔχον τὸ 4 σαμεῖον, καὶ ὃν ἔχει λόγον ἃ 40 ποτὶ τὰν E, τοῦτον ἐχέτω à H4
+M M € , A - 23 , ποτὶ τὴν O1. ὁμοίως δὴ τῷ πρότερον δειχθήσεται , , ^w , Ld d , - τὸ τε ἀποτμαμα TOU κώνου τοῦ ἐν τῷ ἡμισέῳ TOU , EE à ^ , , - σφαιροειδέος ἐγγεγραμμένου ποτὶ τὸ ἀπότμαμα τοῦ , T NP , , ᾿ 5. X κώνου τοῦ ἐν τῷ ἐλάσσονι ἐγγεγραμμένου τὸν αὑτὸν ^ , t N , *c M - m ἔχον λόγον, Ov τὸ περιεχόμενον ὑπὸ τᾶν Az, BO ποτὶ τὸ ὑπὸ τᾶν BE, EZ, καὶ τὸ ἀπότμαμα τοῦ κώ-
 - ὃν - 34/7 ? ᾽ , '
 vov τοῦ. ἐν τῷ ἐλάσσονι τμάματι ἐγγεγραμμένου ποτὶ
 - , e , hl » ΚΝ » ,
@@ -10972,7 +11904,8 @@ torum erunt B, 4 [p. 282,12]. ducatur igitur uertices
 | 0, et segmentum, cuius uertex est B, maius sit quam
 | dimidia pars sphaeroidis. adiiciatur autem linea ΖΗ
 | aequalis lineae ΖΘ, et linea ΒΖ eidem aequalis.
-! demonstrandum est, segmentum sphaeroidis maius ad "segmentum coni basim habens eandem, quam seg-
+! demonstrandum est, segmentum sphaeroidis maius ad
+"segmentum coni basim habens eandem, quam seg-
 | mentum, et eundem axem eam habere rationem, quam
 | EH: EA.
 
@@ -11009,7 +11942,9 @@ corr. B
 
 496 ΠΕΡῚ KSNOEIAES9N ΚΑῚ ZoAIPOEIAESNN.
 
-τὸ ἔλασσον τμᾶμα τοῦ σφαιροειδέος. Ov τὸ περιεχό- μενον ὑπὸ τᾶν Ez, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, EZ. ἕξει οὖν τὸ μὲν ὅλον σφαιροειδὲς ποτὶ τὸ ἀπότμαμα τοῦ κώνου τοῦ ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος ἐγγε- γραμμένου τὸν αὐτὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν ZH, E 4 ποτὶ τὸ ὑπὸ τᾶν BO, E 4. τετραπλάσιον γὰρ ἑκατέρου ἑκάτερον. τὸ δὲ ἀπότμαμα τοῦ κώνου τὸ εἰρημένον ποτὶ τὸ ἔλασσον τμᾶμα τοῦ σφαιροειδέος τὸν αὐτὸν ἔχει λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν EA, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, E. ἕξει οὖν τὸ ὅλον σφαιροειδὲς ποτὶ τὸ ἐλασσον τμᾶμα αὐτοῦ [τοῦ σφαι- ροειδέος] τὸν αὐτὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τἂν ΖΗ, Ξ4 ποτὶ τὸ ὑπὸ τᾶν ΖΕ, ΕΖ. αὐτὸ δὲ τὸ μεῖξον τμᾶμα ποτὶ τὸ ἔλασσον τὸν αὐτὸν ἔχει λόγον. ὃν & ὑπεροχά, ἅ ὑπερέχει τὸ περιεχόμενον ὑπὸ τᾶν ZH, EA τοῦ περιεχομένου ὑπὸ τᾶν ΖΕ, ÉA, ποτὶ τὸ ὑπὸ τᾶν ΖΕ, Ez. τὸ δὲ ἔλασσον τμᾶμα ποτὶ τὸ ἀπότμαμα τοῦ κώνου τοῦ ἐν αὐτῷ ἐγγεγραμμένου τὸν αὐτὸν ἔχει λόγον; ὃν τὸ ὑπὸ τᾶν ΖΕ, ΕΖ4 ποτὶ τὸ
+τὸ ἔλασσον τμᾶμα τοῦ σφαιροειδέος. Ov τὸ περιεχό- μενον ὑπὸ τᾶν Ez, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, EZ. ἕξει οὖν τὸ μὲν ὅλον σφαιροειδὲς ποτὶ τὸ ἀπότμαμα τοῦ κώνου τοῦ ἐν τῷ ἡμισέῳ τοῦ σφαιροειδέος ἐγγε- γραμμένου τὸν αὐτὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν ZH, E 4 ποτὶ τὸ ὑπὸ τᾶν BO, E 4. τετραπλάσιον γὰρ ἑκατέρου ἑκάτερον. τὸ δὲ ἀπότμαμα τοῦ κώνου τὸ εἰρημένον ποτὶ τὸ ἔλασσον τμᾶμα τοῦ σφαιροειδέος τὸν αὐτὸν ἔχει λόγον, ὃν τὸ περιεχόμενον ὑπὸ τᾶν
+EA, ΒΘ ποτὶ τὸ ὑπὸ τᾶν ΖΕ, E. ἕξει οὖν τὸ ὅλον σφαιροειδὲς ποτὶ τὸ ἐλασσον τμᾶμα αὐτοῦ [τοῦ σφαι- ροειδέος] τὸν αὐτὸν λόγον, ὃν τὸ περιεχόμενον ὑπὸ τἂν ΖΗ, Ξ4 ποτὶ τὸ ὑπὸ τᾶν ΖΕ, ΕΖ. αὐτὸ δὲ τὸ μεῖξον τμᾶμα ποτὶ τὸ ἔλασσον τὸν αὐτὸν ἔχει λόγον. ὃν & ὑπεροχά, ἅ ὑπερέχει τὸ περιεχόμενον ὑπὸ τᾶν
+ZH, EA τοῦ περιεχομένου ὑπὸ τᾶν ΖΕ, ÉA, ποτὶ τὸ ὑπὸ τᾶν ΖΕ, Ez. τὸ δὲ ἔλασσον τμᾶμα ποτὶ τὸ ἀπότμαμα τοῦ κώνου τοῦ ἐν αὐτῷ ἐγγεγραμμένου τὸν αὐτὸν ἔχει λόγον; ὃν τὸ ὑπὸ τᾶν ΖΕ, ΕΖ4 ποτὶ τὸ
 
 2^ 4 dla dio op NDA
 
@@ -11026,7 +11961,8 @@ FXx-——————Mve m Í Δ,
 
 DE CONOIDIBUS ET SPHAEROIDIBUS. 491
 
-rationem] habebit, quam ,$2»« ΒΘ: ΖΕ »« ΕΖ '[Euel. V, 29]. habebit igitur totum sphaeroides ad segmentum coni dimidiae sphaeroidis parti inscriptum ") eandem rationem, quam Z H »« (5 4: BO »« Ξ 4; uirumque enim utroque quadruplo maius est.") sed segmentum coni, quod commemorauimus, ad minus segmentum sphaeroidis eandem rationem habet, quam
+rationem] habebit, quam ,$2»« ΒΘ: ΖΕ »« ΕΖ
+'[Euel. V, 29]. habebit igitur totum sphaeroides ad segmentum coni dimidiae sphaeroidis parti inscriptum ") eandem rationem, quam Z H »« (5 4: BO »« Ξ 4; uirumque enim utroque quadruplo maius est.") sed segmentum coni, quod commemorauimus, ad minus segmentum sphaeroidis eandem rationem habet, quam
 | Ξ 2 »« ΒΘ: ΖΕ »« ΕΖ.
 habebit igitur totum sphaeroides ad minus segmentum
 | eius eandem rationem, quam ZH »« EA: ΖΕ» E44
@@ -11066,9 +12002,13 @@ xo om. F, uulgo; δειχϑήσεται Torelhus. In fine F: περι κω- φο
 
 DE CONOIDiBUS ET SPHAEROIDIBUS. 499
 
-tudines eorum eandem rationem habent, quam A4 E : EB.) itaque etiam maius segmentum sphaeroidis ad segmentum coni ei inscriptum eandem rationem habet, quam HZ»«E4—ZE»XEA:BE?.?)
+tudines eorum eandem rationem habent, quam
+A4 E : EB.)
+itaque etiam maius segmentum sphaeroidis ad segmentum coni ei inscriptum eandem rationem habet, quam
+HZ»«E4—ZE»XEA:BE?.?)
 
-sed hane rationem eandem esse, quam EH: Ez, eodem modo, quo supra [p. 490, 1 sq.; cfr. p. 488, 6], demon-Strabimus.
+sed hane rationem eandem esse, quam EH: Ez, eodem modo, quo supra [p. 490, 1 sq.; cfr. p. 488, 6], demon-
+Strabimus.
 
 ΠΕ
 

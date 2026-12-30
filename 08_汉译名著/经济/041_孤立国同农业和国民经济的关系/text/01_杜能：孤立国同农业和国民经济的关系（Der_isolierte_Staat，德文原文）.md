@@ -79,7 +79,8 @@ Langfam  —  aber  in  immer  grb^ercn  Greifen  jottt  bie ijffcntli^e  3)Jein
 „©otttc  unfere  9BifTi'enfd;aft  jemalei  flnfen,  fo  get;ören bie  ®crfc  i^on  :J(;ünen'g  ju  bcnjenigeu,  an  bencn  fte  bie 9J?6glic^feit  l;at,  ftd)  uneber  aufjuri^teu",  —  „in  bem  >§auptä iucrfe  yon  l(;ünen'ö  tft  mel;r  wirt(;fd)aftlid)e  ^Beief^eit  unb (Soiifequeuj  cnttialtcn  alö  in  ber  ganjeu  gkid;jcitigen  national* ö!onomifd}cu  Wobcliteratur  ©nglanbS  unb  Sranfveic^ö",  —  „bie 3fütf)ermcu  'itlcranber  öon  ^umOolbt'^  unb  bie  QBirtt;* fc^aftäfrcife  Jion  Ü^ünen'ö  ftnb  e^'»odjema^enbe  S'ortfd^ritte  ber eraeten  QBiffenfc^aft",  —  foldje  unb  äJ)nIi^c  -^tuöbrürfc  ber  SBcrtt)= fc^äpng  finben  lüir  bei  53aumftarf ,  j^".  *Saur,  Ä.  33 raun, ©ngel,  ^^elferid),  (i.  >§ermauu,  Laberriere,  ill).  9)Ht* :^off,  Oiobbertug,  Otofd^er,  ^.  9tbgler,  ©bleiben, g-ranj  ©c^uljc,  L.  ©tein,  OBiSfemaun,  OBoIfoff, öon  QT^uIffen  unb  bei  ben  Düngern  ber  QÜjiffenfc^aft  fetbft
 ba,    wo    in    ber   *2ütffaf|uug    ber    5 1; ü n e n 'fc^eu   l'et;ivn    ^ü^'
 
-berßänbnilTc  uiib  3rrt6ümer  untergelaufen  ftiib.  ;}{or6crtue  abn fagt:  ,,3'i-'eici"ff •  &va*tc  i^on  If^üneu  rjur  ^Utionafr ö!ouomie:  ^o^I  unb  j^O^m^l  —  »"^ -^CC^;  i^cn  If>ü  neu Deitmub  bic  cractcflc  Ü)?ct^obc  mit  bem  mcn[c(}en  = frcunblic^ficn  -§erjen  —  ®a6en,  bic  feiten  t»cr  = einigt  finb",  bie  ober  in  5:Öei[nnb!ing  mit  bem  ffttlie^en CSrnfte,  ber  MC^  ganjc  ^Sein  unb  ^cvfc^eu  bicfcö  Sliannef^  burdj; tvc^tc,  bie  (5vrungenf(i}aften  beffel6en  auf  mcnfd;lic^cm  OBiffens^ gebiete  eiflären.
+berßänbnilTc  uiib  3rrt6ümer  untergelaufen  ftiib.  ;}{or6crtue  abn fagt:  ,,3'i-'eici"ff •  &va*tc  i^on  If^üneu  rjur  ^Utionafr ö!ouomie:  ^o^I  unb  j^O^m^l  —  »"^ -^CC^;  i^cn  If>ü  neu
+Deitmub  bic  cractcflc  Ü)?ct^obc  mit  bem  mcn[c(}en  = frcunblic^ficn  -§erjen  —  ®a6en,  bic  feiten  t»cr  = einigt  finb",  bie  ober  in  5:Öei[nnb!ing  mit  bem  ffttlie^en CSrnfte,  ber  MC^  ganjc  ^Sein  unb  ^cvfc^eu  bicfcö  Sliannef^  burdj; tvc^tc,  bie  (5vrungenf(i}aften  beffel6en  auf  mcnfd;lic^cm  OBiffens^ gebiete  eiflären.
 
 !Dci-  erftc  :If)eil  biefcö  ^Bevfc«  cut()äit  bic  „Unter; fuc^uugen  Ü6cr  benßinflup,  ben  bie  ®  etreibcprei  fe, ber  JK  c  i  c^  t  ^  n  m  b  e  ö  ^  o  b  e  n  e  unb  bie  51  6  g  a  t  e  n  auf ben  *2(cfer6au  ausüben",  (et^vt  „ben  ©tanbort  ber einjelncn  QBirtfjfc^aftöjrticig  c "  unb  imd;  ber  conectcn 33e§eic^nnng  'ocn  3^ obbcr tuö  „ba§  ®cfc^  öon  ber  vcta^ tiöen  Q3orjüg(ict)  feit  iebeS  3^ö  irtfjfc^a  f  töfnftem  §".
 
@@ -188,11 +189,13 @@ irel^e  fte  ben  um  bie  ©üter  biefer  @rbe  9iingenben  5um  3?en)u§ts fe
 2c(}r  JU  bef lagen  i|i  es,  ^a^  c§  con  5bünen  nic^t  C'er»
 gcnnt  irar,  bie  Unterfu^uitgen  über  ta§  ^iserfjältniß  ^njifcben Qlrbeitölo^n  unb  l'anbrente  weiter  \ü  fübren:  aber erfreuUc^errceife  finb  bie  ?!}iaterialien  baju  aug  ber  QSirtbfcboft  bc8  ®uteä  Sellore  ermittelt,  unb  \\t  bie  -^(urcenbung ber  gefunbenen  Formeln  auf  concrete  B'^lle  bargetban.
 
-9}?öge  bie  ©röpe  ber  gefleOten  Qlufgabe,  mögt  ber Q.Man  biefe?  ©erfes  unb  bie  in  bemjelben  angercanbte  5II?et^obc rec^t  öiele  Jünger  ber  2i}iifenfd^aft  ermuntern,  bie  Unterfuctnmgen fortzuführen,  roelcbe  ber  ^P^eij^er  unvotfenbet  laifen  mupte;  möge biefer  in  ber  Einleitung  jur  erfien  Q(btfjeilung  beä  jtreiten  iJ^eilö auögefprocbenc  QBunfc^  jur  (Srfolg  t)erbei§enben  $^at  tt»erben.
+9}?öge  bie  ©röpe  ber  gefleOten  Qlufgabe,  mögt  ber
+Q.Man  biefe?  ©erfes  unb  bie  in  bemjelben  angercanbte  5II?et^obc rec^t  öiele  Jünger  ber  2i}iifenfd^aft  ermuntern,  bie  Unterfuctnmgen fortzuführen,  roelcbe  ber  ^P^eij^er  unvotfenbet  laifen  mupte;  möge biefer  in  ber  Einleitung  jur  erfien  Q(btfjeilung  beä  jtreiten  iJ^eilö auögefprocbenc  QBunfc^  jur  (Srfolg  t)erbei§enben  $^at  tt»erben.
 
 2Bo  e§  roi^tig  unb  intereffant  erfd^ien ,  ifi  felbjt  bann, irenn  bie  llntcrfuc^uug  5'ragment  tvar ,  biefes  nic^t  voxentf)alten.  Sine?  ober  bal  Q(nbcre  ifl  öieOeic^t  ein  li^ter  <etern auf  bcm  bunfien  QBcge  ber  Jsorfc^ung;  jebenfatl'5,  ridjtig  gebeutet, ein  fdiägbarer  2Öinf  für  bie  D^Jetbobe  ber  Unterfucbuug.
 
-Qln  bie  Unterfuc^ungen  über  ba?  Q.'erbältnip  jtt>ifcJ?en "^Irbeit^Iobn  unb  ^anbrente  reiben  ftci^  flcinere  -Huffäfec  unr ^Briefe  über  bie  €:tatif  bce  Vantbauce.
+Qln  bie  Unterfuc^ungen  über  ba?  Q.'erbältnip  jtt>ifcJ?en
+"^Irbeit^Iobn  unb  ^anbrente  reiben  ftci^  flcinere  -Huffäfec  unr ^Briefe  über  bie  €:tatif  bce  Vantbauce.
 
 2)en  in  ber  Q?orrebc  jum  crftcn  I^eile  verheißenen  ".^ered;«
 nungen    über    bie    3Bcarbeitung£>fDften    unl»    ben   !}^eincrtrag    bcö
@@ -204,13 +207,15 @@ Tinmit  fltib  nic^t  mir  fclteiie  ftatijtifc()c  ''?J Otiten,  fonbern  aitrf
 cinjigeg  feiner  bar  g  eftcdten  ®e)e|e  anf  etiras*
 2Inbereö,  alö  anf  bie  ;l()atfad}en  be§  l  anbroirtf)»^ fc^aftüc^en  33etriebö,  bie  er  in  öietcn  Sauren beobarijtet  unb  üerglid^en  l)at,  gegrünbet  nnb  gebaut ift.  ©eine  5ßirt()fe(?aft  ivar  etn^a  ein  (}albcö  3al}rt;nnbert  lang bie  großartigfte  i^erfncf^Sanftalt  im  2)ienfte  «ijTenfd^aftUc^er 33ctrieböprob(eme  für  bie  *4.^rarig."  25or  nnö  liegt  ber  mü(}eöotl gcrronnene  ©runb  für  bie  naturgef  e^li  d^en  2Baf)r^citen biefe^  5Berfe§,  nnb  flar  crfennen  trir  ben  5Beg  beä  ^inbcnö, ben  ber  5)?eifter  gejvanbelt.
 
-%n  erften  ilf;eile  ift  bie  g'ormel  für  „bie  mittlere Entfernung"  angegeben.  2)iefe  Formel  erleichtert  bie  genaue !i8erec^nung  ber  33earbeitnngöfoften  unb  beg  Offeinertrageö  ber einzelnen  ^(rferftücfe  je  nad;  ^age  berfelben  jum  ffiirtf)fc^aftg' f)ofe.  2)ie  3)arftcanng  ber  5Wet§obe,  troburd)  biefe  S'ormel gcfunben  ift  unb  bie  Qlugfü'^rung  be6  3Seiveife§  ftnb  and}  für  bie matf^ematifc^en  9.öiffenfd^aften  'üon  ^sntereffe,  unb  finben  ftc^  am ©c^tuffe  beg  §  7  ber  jiveiten  Qlbt^eilung  beö  jnjeiten  ^f)dU; ebenbafelbft  ift  ein  Q^erjeidjnip  ber  gebrucften  (Schriften  unb "^luffä^e  üon  ;I(;üncn'g  f)injagefügt.
+%n  erften  ilf;eile  ift  bie  g'ormel  für  „bie  mittlere
+Entfernung"  angegeben.  2)iefe  Formel  erleichtert  bie  genaue !i8erec^nung  ber  33earbeitnngöfoften  unb  beg  Offeinertrageö  ber einzelnen  ^(rferftücfe  je  nad;  ^age  berfelben  jum  ffiirtf)fc^aftg' f)ofe.  2)ie  3)arftcanng  ber  5Wet§obe,  troburd)  biefe  S'ormel gcfunben  ift  unb  bie  Qlugfü'^rung  be6  3Seiveife§  ftnb  and}  für  bie matf^ematifc^en  9.öiffenfd^aften  'üon  ^sntereffe,  unb  finben  ftc^  am ©c^tuffe  beg  §  7  ber  jiveiten  Qlbt^eilung  beö  jnjeiten  ^f)dU; ebenbafelbft  ift  ein  Q^erjeidjnip  ber  gebrucften  (Schriften  unb "^luffä^e  üon  ;I(;üncn'g  f)injagefügt.
 
 ©ine  Q(b()anbtung  über  ?^orfttrirt(;fc^oft,  al§  britter !J[}eiI  biefeS  5öertcg,  enthält  „©runbfä^c  jur  33eftimmung ber  33obenrcnte,  ber  y  or  t(;  eil^afteften  Umtrieböjcit
 
 Xlil
 
-uub  beg  QBcrf^l  ber  -^ol^bcftänbe  öon  üerf^iebenem QUfer  für  ^icfera^albungeu."
+uub  beg  QBcrf^l  ber  -^ol^bcftänbe  öon  üerf^iebenem
+QUfer  für  ^icfera^albungeu."
 
 3uben  forftrcirtf)fc!^aftUd)cnUiitcrfu^uiigen  öon  ilfjüueu's bemerft  5-  *-8aur,  „ba^  bev  Q^erfajfcr  bcö  Sfolirtcn  Staatee eine  Qlnja^I  fragen  ber  QJÖalbirertfjfcerec^nung  iinb  Der  5orft*
 tuirt[;|"c^aft  übevliaupt,  wdä^t.  6iö  je^t  faum  angeregt,  nod)
@@ -260,7 +265,9 @@ B  0  r  r  e  in  c
 
 ^n  biefcr  ^ineiten  Sütflage  ()a6eii  itamentüd)  bie i^ai^itel  über  ßnubrente,  8tati!  be§  Sanb6aiic§,  S^ieJ^- §u(^t  itnb  ^}tapybau  5eträd)tüd)c  B^M'^^c  erf)a(ten. ^ud}  ()a6e  tc^  ba§  ©au^e  nod)ma(§  einer  forgfättigeit •^^^rüfung  uuterlüorfeu ,  einzelne  fünfte  fdjärfcr beftimmt,  unb  ha,  wo  eine  längere  (Srfaljrnng  mein llrtf}ei(  berichtigt  i)at,  l>(enbernngen  getroffen.
 
-^^orjüglid)  ift  mein  ^emü^en  ba^in  gerichtet gemefen,  ^$nnfte,  bie  t()ei(i^  bnrc^,  t^eit§  o^ne  meine Sc^nlb  mi^uerftanben  finb,  an§füt)r(id)  ^n  erörtern nnb  5n  ertäntern,  nnb  id)  ()offe,  baf?  babnrd)  ba§ S^erftänbnifj  biefer  Sdjrift  bebentenb  er(eid)tert  ift.
+^^orjüglid)  ift  mein  ^emü^en  ba^in  gerichtet gemefen,  ^$nnfte,  bie  t()ei(i^  bnrc^,  t^eit§  o^ne  meine
+Sc^nlb  mi^uerftanben  finb,  an§füt)r(id)  ^n  erörtern nnb  5n  ertäntern,  nnb  id)  ()offe,  baf?  babnrd)  ba§
+S^erftänbnifj  biefer  Sdjrift  bebentenb  er(eid)tert  ift.
 
 ^a  mir  nod)  'DJMteriaüeu,  bie  mit  bem  l)iev abgel)anbe[ten  Ök'genftnnb  in  ^Nerbinbnng  ftebeii, geung  uorüegen,  nm  einen  ;,nieiten  Xf)ei(  ,yi  bilben,
 
@@ -268,7 +275,9 @@ xvm
 
 fo  ^aße  idj)  btefe  5(uf(aqc  be«?  28cr!§,  fo  tr>ett  e§ 6i§f)er  cvfrf)ieueu  i[t,  a($  erfteu  ^I)ei(  be^cidjuet.
 
-3u  bem  ^ineiten  ^^et(  luirb  ber  tfolirte  Staat unter  öeräubevteu  ^^orau§fe^uugeu  betrachtet  tüerbeu, lun  bte  (JiniDirfiutt^  aiiberer  ^oteu^en,  a(§  bte  ^ter in  ^etrad)t  t]e50i"\cnen,  fennen  ^u  lernen  nnb  §u erforfc^en.  ferner  i^ebenfe  irf)  in  bemfelben  bie ^ercd)nungen  über  bie  33earbeitnng(5foften  nnb  ben Üieinertrag  be§  ^^oben§,  iüe(d)e  biefer  ©d}rift  ,^nnt (Srnnbe  liegen,  mit5ntl)eilen,  bie  Unterfndjnng  über
+3u  bem  ^ineiten  ^^et(  luirb  ber  tfolirte  Staat unter  öeräubevteu  ^^orau§fe^uugeu  betrachtet  tüerbeu, lun  bte  (JiniDirfiutt^  aiiberer  ^oteu^en,  a(§  bte  ^ter in  ^etrad)t  t]e50i"\cnen,  fennen  ^u  lernen  nnb  §u erforfc^en.  ferner  i^ebenfe  irf)  in  bemfelben  bie ^ercd)nungen  über  bie  33earbeitnng(5foften  nnb  ben
+Üieinertrag  be§  ^^oben§,  iüe(d)e  biefer  ©d}rift  ,^nnt
+(Srnnbe  liegen,  mit5ntl)eilen,  bie  Unterfndjnng  über
 bie  (yL"»rftn)irtl)|d)aft  ^u  erweitern,  nnb  3(nffä^e  über
 bie  mittlere  (Entfernung,  über  ben  (Stjauffeebau  ic.
 I)in5n5nfiu3en.
@@ -548,7 +557,8 @@ nid;t  fo  foftbar  werben,  ale  bie  ^Iliitncibme  beö  futtere  auf grof^en 
 
 g-ür  weite  (i'ntfernun.-^en  foiumt  aber  nccb  fo(o;enber ^unft  in  33etra(^t:
 
-2)ie  Sirane^ortfcften  finb  barnadi  bercdmet,  wae  fie  für eine  ©ntfernunc^  fcn  5  9}ceilen  lüirflid)  foften.  Die  'i^ferbe, weld^e  im  ©cmmer  ba^  Jelb  beftellen,  rerfa^reu  ^ier  im SSinter  bai  ^orn.  (5§  braudien  aifo  feine  beionberen  ^^ferbe baju  cjefialten  gu  werben,  unb  auf  ha^  Äonto  beß  ifcrn= »erfa^renö  fcmmen  b(o§  btejenij^en  ^tcften,  weld)e  burd)  bie öerftärfte  3(rbeit  ber  '■^^ferbe  felbft  f)erüergebrarf)t  werben,  a(ö ^^ufbeid)laa„  '^(bnu^^unoi  bcö  2ßaa,en3eratbsi,  rerinebrteö  Juttcr u.  f.  w. ;  n{d)t  aber  hie  3infcn  Pom  ,^at»ita(wertb  ber  ''^^ferbe, unb  bai  Butter,  wa^  bie  ^])^exbe  im  S^ßinter  ju  ihrem  ?ebenö= unterhalt  gebrauten.
+2)ie  Sirane^ortfcften  finb  barnadi  bercdmet,  wae  fie  für eine  ©ntfernunc^  fcn  5  9}ceilen  lüirflid)  foften.  Die  'i^ferbe, weld^e  im  ©cmmer  ba^  Jelb  beftellen,  rerfa^reu  ^ier  im
+SSinter  bai  ^orn.  (5§  braudien  aifo  feine  beionberen  ^^ferbe baju  cjefialten  gu  werben,  unb  auf  ha^  Äonto  beß  ifcrn= »erfa^renö  fcmmen  b(o§  btejenij^en  ^tcften,  weld)e  burd)  bie öerftärfte  3(rbeit  ber  '■^^ferbe  felbft  f)erüergebrarf)t  werben,  a(ö ^^ufbeid)laa„  '^(bnu^^unoi  bcö  2ßaa,en3eratbsi,  rerinebrteö  Juttcr u.  f.  w. ;  n{d)t  aber  hie  3infcn  Pom  ,^at»ita(wertb  ber  ''^^ferbe, unb  bai  Butter,  wa^  bie  ^])^exbe  im  S^ßinter  ju  ihrem  ?ebenö= unterhalt  gebrauten.
 
 %nt  wette  (äntfernungen  muffen  aber  jum  .tornDerfa^reu
 eigene  ®ef|3anne  gebalten  werben,  unb  baburc^  iH'rnu'bren  fid>
@@ -644,7 +654,8 @@ ber  2öertb  eines  Sd)effe(ö  ^locfen  ^    ^      — ^ — „  '"^  '    I
 
 ^2cf(  bie  ganje  Labung  nad)  ber  Stabt  fommen,  fe  muffen ben  mit  Söaaren  ober  ''))rcbuften  belabenen  Sßagcn  anbere 5öagen,  bie  bvi§  für  bte  ^J'^ferbc  nötbtge  J^ntter  fahren,  beigefeUt  fein.
 
->VÜr  5  -^^leilen  Cntfernnng  i^on  ber  Stabt  befteht  fonft bie  l'abnng  etnei^  JCvigene  anc^  2250  ä5  Äorn  ober  2i?aaren, nnb  an»  150  /35  Antter.  ASier  nnrb  a(fo,  um  15  vdic Sabnngen  ä,  2400  //,  nad^  ber  Stabt  ju  bringen,  ein  ilivigen mit  Antter  für  bie  'J.'^ferbe  erforbert.
+>VÜr  5  -^^leilen  Cntfernnng  i^on  ber  Stabt  befteht  fonft bie  l'abnng  etnei^  JCvigene  anc^  2250  ä5  Äorn  ober  2i?aaren, nnb  an»  150  /35  Antter.  ASier  nnrb  a(fo,  um  15  vdic
+Sabnngen  ä,  2400  //,  nad^  ber  Stabt  ju  bringen,  ein  ilivigen mit  Antter  für  bie  'J.'^ferbe  erforbert.
 
 16  ®e|>ann  ^Pferbc,  beren  'äxbcii  16  X  (2,57  ®*ff.
 J)Jorfen  +  1,63  Utiir.)  foftct,  brin^-^cn  a(|o  nur  15  Sabunjen
@@ -720,7 +731,8 @@ Sdjfl.   ?Hodm   in  ber  x  5)^eiien  fcn  ber  Stvibt  entfeinten
 Setzen  iinr    in    cbi^ier  AiM-niel    für   ben  'Ixccfen   biefcn
 ^])reie',  fo  eiKilten  nur
 
-11193x  —  225x'^  ,  26x  _  15925x  —  199,5X-^ (182  -  X)  (80  — X)  "^  80  —  X  ~  (182  4-"  x)  («0  — x).
+11193x  —  225x'^  ,  26x  _  15925x  —  199,5X-^
+(182  -  X)  (80  — X)  "^  80  —  X  ~  (182  4-"  x)  («0  — x).
 riefe  Aovniel   üininit  Lne  auf   eine  nnbe^euten^e  ,H!eini.3feit
 
 199  5.\
@@ -775,7 +787,8 @@ cpieraus  wnb  aiiv  ber  i^fnuienbuityi,  hie  $[bam  (gmttb  öcn bem  Söorte
 
 Bwtfc^en  ber  ©röße  bes  anf  triefe  51>ei'e  in  einem  G>)nte angelegten  Äapitatei  unb  ber  Oiente  rem  5Bobcn  felbft,  ift aber  fein  beftimmtee  ^nnbaltni^  lun-hanben;  fcnbern  e^  fann inelmehr  nait  ^H'rfcbiebcnbeit  beo  ^JH-eifeS  ber  ^hobnfte,  ber
 Vbi)fi|cl;en  2?efd)affenbeit  bee  33obenä  ic.  ^anfd^en  beiben  jebeö
-iöerl)äüni^  ftatt  finben.  ?n  5}(bam  Sinitb'e  ^anbrente (©ntgrente)  tiegt  alfo  in  feiner  Si>eife  ein  5)iap[tab  für  tie eigentlid)e  2-anb=  ober  58obenrente.  o^nbem  man  ben  ^^reie ber  SÖaaren  in  i>k  brei  53eftanbtbeile:  5?lrbeitelpbn,  Äa^ital^ gewinn  nnb  ?anbrente  gerlegt,  luä^renb  tk  ?anbrente  —  in '^(bam  ©mitb'ö  ®inn  —  felbft  lüieberum  ein  nnbeftimmteö
+iöerl)äüni^  ftatt  finben.  ?n  5}(bam  Sinitb'e  ^anbrente
+(©ntgrente)  tiegt  alfo  in  feiner  Si>eife  ein  5)iap[tab  für  tie eigentlid)e  2-anb=  ober  58obenrente.  o^nbem  man  ben  ^^reie ber  SÖaaren  in  i>k  brei  53eftanbtbeile:  5?lrbeitelpbn,  Äa^ital^ gewinn  nnb  ?anbrente  gerlegt,  luä^renb  tk  ?anbrente  —  in '^(bam  ©mitb'ö  ®inn  —  felbft  lüieberum  ein  nnbeftimmteö
 3)?a§  »on  Äa|)italgeiinnn  entbcilt,  i^erfcbn^inbet  alle  Älarbeit
 unb  ^eftimmtbeit  ber  5.^egriffc.
 
@@ -835,7 +848,8 @@ bei  ben  93knufafturen  nicbt«  i})ne.
 eine  93ianufaftur  betrieben  nnrb,  nict)t  in  X'fbjug  bringt, fo  liefert  bte§  ©elüerbe  gteid)faltö  eine  JKente.
 
 2)  SSenn  ein  foI(^er  ^tb^ng  nicf)t  [tattfinbet,  |o  bleibt  \.\n\
-bem  ^^(rbeit^in-obnft  ber  5lrbeiter,  narf^bem  ber  Unter= nebmer  für  feine  9)tü^e  unb  für  baö  in  5)(afd)inen, ^öorrätben  2C.  (mit  3fu5fd)ht^  ber  ©ebäube)  ftecfenbe Äa].ntal  ben  übttd^en  ©eiüinn  belogen  ^at,  tueit  mel^r übrig,  atö  hk  .^cnfumtion  ber  Sirbeiter  beträgt;  bie
+bem  ^^(rbeit^in-obnft  ber  5lrbeiter,  narf^bem  ber  Unter= nebmer  für  feine  9)tü^e  unb  für  baö  in  5)(afd)inen, ^öorrätben  2C.  (mit  3fu5fd)ht^  ber  ©ebäube)  ftecfenbe
+Äa].ntal  ben  übttd^en  ©eiüinn  belogen  ^at,  tueit  mel^r übrig,  atö  hk  .^cnfumtion  ber  Sirbeiter  beträgt;  bie
 5rrbeit  ift  ^ier  alfo  ebenfaK»  febr  |.n-obuftii\
 
 3)  £)I;ne  93citiuirfung  ber  5tatur!räfte  fönnen  bie  C^)elyerbc
@@ -1111,7 +1125,8 @@ anbern  ®tanb|}unft  au§  lüirb  man  bte  9fte(i)nnng  mit  anbern
 
 Söiv  ne'^men  Im  unfern  fernem  53ere(^nungen  einen ©tanb^unft  an,  wo  uon  ben  genannten  ^^lu^gaben  'A  in @elb  unb  ^k  in  Äorn  angegeben  luerbcn  nui^.
 
-2)ie  oben  gegebene  ^erec^nnng  beö  Grtrag?>  ihmt  100000 DJKut^en  5?lcterlanb  erf)ä(t  bann  folgenbe  ©eftalt:
+2)ie  oben  gegebene  ^erec^nnng  beö  Grtrag?>  ihmt  100000
+DJKut^en  5?lcterlanb  erf)ä(t  bann  folgenbe  ©eftalt:
 
 5)er  Oio^ertrag  luar  bei  bem  Grtrage  wn  10  Äimiern =  5074  3:blr.  tiefer  ©elbinert^  beg  ro^en  ©rtragö  finbet ftvitt,  wenn  ber  (Sd;effel  dxoden  auf  bem  Q>!>\[k  ben  Söertl; luni  1,-291  Sl^lr,  I;at.
 
@@ -1162,7 +1177,8 @@ werben,  unb  beträqt  -: =  784  <Sd)fl.  &tccfen.
 
 l,'29t
 
-Vie  Dter  vgenannten  5(uögaben  betragen  ^uiammen  2220 (5rf)fl.  O^ocfen  unb  747  3:blr.  3tebt  man  bieie  *^{u»gabe üon  bcm  J)ic![)ertrage  -=  3930  <Bä)fi.  ?Roden  al\  )o  bleibt ein  Ueberid)u^  an  Äcrn  von  1710  2c()fl.  !^iecfen,  lüoücn bann  bie  öelbauögabe  von  lAl  )l^ix.  abgezogen  irerben uui[^,  nm  bic  reine  ^^anbrente  jn  finben.  '^a  biejer  '^bjug hier  aber  nicbt  unrflicb  gefd^eben  fann,  fc  mu§  bie»  burd) ha^  Beidjen  „-^"  bli?§  angezeigt  u^eri^en.
+Vie  Dter  vgenannten  5(uögaben  betragen  ^uiammen  2220
+(5rf)fl.  O^ocfen  unb  747  3:blr.  3tebt  man  bieie  *^{u»gabe üon  bcm  J)ic![)ertrage  -=  3930  <Bä)fi.  ?Roden  al\  )o  bleibt ein  Ueberid)u^  an  Äcrn  von  1710  2c()fl.  !^iecfen,  lüoücn bann  bie  öelbauögabe  von  lAl  )l^ix.  abgezogen  irerben uui[^,  nm  bic  reine  ^^anbrente  jn  finben.  '^a  biejer  '^bjug hier  aber  nicbt  unrflicb  gefd^eben  fann,  fc  mu§  bie»  burd) ha^  Beidjen  „-^"  bli?§  angezeigt  u^eri^en.
 
 T'ie  Sanbrente  beträgt  hemnad)  1710  (S.  9i.  -^  747  Z\){v. ^Uad)bem  unr  für  bie  0röf;e  ber  Sanbrenle  eine  fo  einfa^e v^ormel  gemnben  baben,  tonnen  iinr  hen  ^Betrag  ber  ?anb= rente  für  jeben  beliebigen  ^rnpreiö  in  öelD  angeben.
 
@@ -1187,9 +1203,11 @@ babiivd)  nidit  juefeiitlidi  iierfe^t  inerbeii.
 d.    ^ür  ben  ^reig  üon  Va  3:l^Ir.
 ift  bie  Sanbrente  1710  X  '/2  =  855  —  747  =   108  2:^Ir.
 
-6S  ergibt  [td;  i)teraug,  ba^  bie  Sanbrente  in  einem  öiel grc^ern  3}er^ä(tni[fe  atö  ber  ÄornpreiS  abnimmt.  2)ie Sanbrente  i^erl"d)n)inbet  enbürf)  cjänjticb,  wenn  1710  ®d)f(. jRocfen  im  SScrt^  gleirf)  747  S&lr.  finb,  unb  bie§  ift  ber %a[{,  wemx  ber  (Sd)effel  'Moden  0,43?  SMr.  ober  21  fei.  gilt.
+6S  ergibt  [td;  i)teraug,  ba^  bie  Sanbrente  in  einem  öiel grc^ern  3}er^ä(tni[fe  atö  ber  ÄornpreiS  abnimmt.  2)ie
+Sanbrente  i^erl"d)n)inbet  enbürf)  cjänjticb,  wenn  1710  ®d)f(. jRocfen  im  SScrt^  gleirf)  747  S&lr.  finb,  unb  bie§  ift  ber %a[{,  wemx  ber  (Sd)effel  'Moden  0,43?  SMr.  ober  21  fei.  gilt.
 
-Die  33ered)nung  ber  Sanbrente  für  3?c»ben  yon  Ber= fcbiebenen  ©raben  ber  ^rucbtbarfeit  ift  in  nad^folgenber Ueberfid^t  ^ufammengeftelft.
+Die  33ered)nung  ber  Sanbrente  für  3?c»ben  yon  Ber= fcbiebenen  ©raben  ber  ^rucbtbarfeit  ift  in  nad^folgenber
+Ueberfid^t  ^ufammengeftelft.
 
 a.    ö'Ui"  10  Äornerertrag.  «ct)fi.  3;f)(r.
 
@@ -1413,7 +1431,8 @@ X'ieö  erftrecft  fic^  aber  aud)  auf  bie  53e)olbungeu  unb .pcnerare  ber 
 
 5DJan  fann  tk  Oiicbtigfeit  ber  von  mir  o(emac^ten  (Sin=  ■ tt;eilunv3  in  Sweifel  sieben ;  man  fann  [agen,  ba§  bie  5(uöfaot nnb  bie  33eftellungöfoften  nid;t  unüeränbert  bleiben,  wenn ber  ©rtrag  ücn  berfelben  ^iää)e  iiä)  änbert,  ferner  ba^  bie ©rntefoften  nid^t  gfeid)  bleiben,  n^enn  biefetbe  Qxnk  tum einer  großem  ober  geringern  '^iä&ie  geluonnen  wirb.  i?(ber nimmermef)r  wirb  man  behaupten  fcnnen,  ba^  hk  i?(rbeit  beö
 ^flügenö  |id)  nach  ber  ©röfee  ber  ©rntc,  ober  ba^  bie  beß
-(^infa^renS  beß  ©etreibcß  [id;  gan^  nad)  ber  ©ro^e  beö ^elbeß  richte.  3öie  man  nun  and)  hk  wn  mir  gewäl)(tc (5intf)ei[ung  mobificiren  mag,  immer  wirb  man  barauf  jurürf^^ fommen,  ba§  irgenb  ein  3(ntbeit  ber  3(rbeit  ber  @rp§e  beö befteWten  Jetbesi,  ein  anbercr  ber  örpf;c  bcr  ßrnte  ^^ro^cr:= tional  fei,  nnb  bierin  liegt  fd)cn  btel'tnerfcnnung  beß  üben auögef)3rod)enen  ^Safteö.
+(^infa^renS  beß  ©etreibcß  [id;  gan^  nad)  ber  ©ro^e  beö ^elbeß  richte.  3öie  man  nun  and)  hk  wn  mir  gewäl)(tc
+(5intf)ei[ung  mobificiren  mag,  immer  wirb  man  barauf  jurürf^^ fommen,  ba§  irgenb  ein  3(ntbeit  ber  3(rbeit  ber  @rp§e  beö befteWten  Jetbesi,  ein  anbercr  ber  örpf;c  bcr  ßrnte  ^^ro^cr:= tional  fei,  nnb  bierin  liegt  fd)cn  btel'tnerfcnnung  beß  üben auögef)3rod)enen  ^Safteö.
 
 Sßenn  nun  3emanb  ein  anberes  @ut  —  unter  ^^er'^ätt^ niffen,  bie  benen  beö  Qf)ntQ  %.  ni*t  äbnfi*  finb  —  gum (gtanbpunft  feiner  Betrachtung  näbmc,  hk  Soften  ber 5lrbeit,  bie  '»^robufticußfoften  beß  ©etreibeß,  hk  ^anbrentc u.  f.  w.  nad)  ben  au§  ber  2öirflid)feit  entnommenen  5^aten berechnete,  unb  bann  auf  ber  iBafiä  ber  obigen  'Sä^e  unb nad)  berfclben  bier  beobadUetcn  53letbobe  bie  JHedjnung fortfüf)rtc  unb  ö'-'>lgcvungcn  baxanä  gögc:  fo  würbe  fic^  an^
 
@@ -1421,9 +1440,11 @@ bcr  *  3SergIe{(ftuiu3  beiber  Untcrhid)unv3en  erc^el^en,  tci^  öie
 Oiet^nungcn  mit  ganj  üer|d}iebenen  3at)(en  gefüfirt  iräreii;
 abev  eg  iinirbe  [tc^  finben,  ta^  in  mannen  Gnbrefultateu imb  Aolc^eruugen,  wenn  biete  in  5ßcrtcu  viu§.3e[prod)en ireuben,  lüieber  eine  üöffige  UebereinftininnuTv]  ben-id)e.
 
-Sßae  nun  baffelbe  3>erfal)ren,  vuif  ein  3te§  iinb  4tcy (i^ut  u.  f.  w.  angeJüanbt,  ale  @emeinld)a[tlid)e§,  i^lMüoi Uebeveinftimnienbeö  ergäbe,  tci^  iinirben  wir  al§  aWgemeincs ©cfet^  vinerfennen  muffen:  benn  wag,  fon  jebem  Stanb= punft  <ini  betrautet,  fid)  immer  g(eid)  jeigt,  bae  mu^ viud;  allgemeine,  an  Ort  nnt  3<^it  ni6)i  gebnnbenc,  @ü(tig= feit  l;aben.
+Sßae  nun  baffelbe  3>erfal)ren,  vuif  ein  3te§  iinb  4tcy
+(i^ut  u.  f.  w.  angeJüanbt,  ale  @emeinld)a[tlid)e§,  i^lMüoi Uebeveinftimnienbeö  ergäbe,  tci^  iinirben  wir  al§  aWgemeincs ©cfet^  vinerfennen  muffen:  benn  wag,  fon  jebem  Stanb= punft  <ini  betrautet,  fid)  immer  g(eid)  jeigt,  bae  mu^ viud;  allgemeine,  an  Ort  nnt  3<^it  ni6)i  gebnnbenc,  @ü(tig= feit  l;aben.
 
-5ßir  fcnnten  mebrere  in  bicfer  ©cbrift  cntwidelte Siefultate  al8  33eif)}iete  aufftellen,  wenn  wir  biefe  lun-wcg anfül;rcn  bürften;  aber  wir  fönnen  nnö  aud)  )d}on  auf  bciQ im  23ort;ergc^u'nbcn  bargefteÜte  ©efe^,  ba^  bic  "J^robuftiini beö  ©etrcibee  immer  foftbarer  wirb,  je  ärmer  ber  ^oben  ift, begießen.
+5ßir  fcnnten  mebrere  in  bicfer  ©cbrift  cntwidelte
+Siefultate  al8  33eif)}iete  aufftellen,  wenn  wir  biefe  lun-wcg anfül;rcn  bürften;  aber  wir  fönnen  nnö  aud)  )d}on  auf  bciQ im  23ort;ergc^u'nbcn  bargefteÜte  ©efe^,  ba^  bic  "J^robuftiini beö  ©etrcibee  immer  foftbarer  wirb,  je  ärmer  ber  ^oben  ift, begießen.
 
 2)iefe  ©efe^e  muffen,  grabe  weil  fie  allgemein  finb,  in ieber  26irtbfd)aft,  auf  jebem  (Mute  wirffam  fein.  T^ie  C'n-öf;e bcr  ßrnte,  beg  Sieinertrage  u.  f.  w.,  ift  ber  ficbtbarc  '^luo=
 brurf  biefer  (Mefe^e,  mcbificirt  burdi    crtlid)e  (Jinwirfuugcn.
@@ -1535,7 +1556,8 @@ ment  über^eugenb  barget(ian  werben  fann,  burd)  eine  au§fübr= lid)e  JR
 
 ^(ufjcite.  5ür  ein  @ut,  beffen  .^pmerertrag  =  Stft, i}ie  Sanbrente  ^u  beftittimen,  wenn  bieg  @ut  x  ?[ReiIen  ron ber  @tabt  entfernt  tft,
 
-gür  100000  D  9iiitli.  ü(cferlanb  iit  beim  Grtrac^e  ucn SÄ'prnem  bie  ganbrente  -  1168  ^c^ff.  JHccfen  -=-  641  Xf)(r.
+gür  100000  D  9iiitli.  ü(cferlanb  iit  beim  Grtrac^e  ucn
+SÄ'prnem  bie  ganbrente  -  1168  ^c^ff.  JHccfen  -=-  641  Xf)(r.
 
 2)er  ®d)effel  'Kocfen  bat  mid;  §  4  anf  einem  ©ute,
 iüd(be§   X    93?eilen    lu^n    ber   etvibt    entfernt    lieoit,    ben
@@ -1616,7 +1638,8 @@ n
 
 (ginflu^  \!tx  (getrfi^cpreilc  auf  bae  ^irtfjfdjaftefijliem
 
-3{nnaf)me.  ^n  bem  ifelirten  Btaai  baba  ber  23oben, mit  afleinigcr  5?fn?nvibme  bee  erften  Greife?,  iiberall ben  Wrab  ber  ArndUbarfeit,  baf^  in  ber  Tfd^laoiivien A>^^ehtiirt(;id>ift  ber  ')iorfen  nad;  ber  i^radie  einen
+3{nnaf)me.  ^n  bem  ifelirten  Btaai  baba  ber  23oben, mit  afleinigcr  5?fn?nvibme  bee  erften  Greife?,  iiberall ben  Wrab  ber  ArndUbarfeit,  baf^  in  ber  Tfd^laoiivien
+A>^^ehtiirt(;id>ift  ber  ')iorfen  nad;  ber  i^radie  einen
 
 ©rtrag  bon  8  Äcrnern  liefere  (8  ®c^fl.  »on  100 nOiittl;.,  ober  9,44  ®(^fl.  \>om  5}^agbehtrger ■iWorgcn.)  '^(ud)  befil^e  bic  nod)  imfultiüirte  $Öttb= nif;  eilten  33obeit  üon  berfelbeii  )?^t)[i[ct)eu  53e= fcl)affenbe{t,  lum  bemfelkn  ^cid)tlium  an  ''J^flanjen^ naftnuic},  nnb  foK3(id)  iumi  berfelben  örtrac^efäl^igfeit, lüte  hk  id)on  fultiüirte  (Sbene. ?yür  einen  33oben  v>on  biefem  .^ernerertrag  beträgt  bic
 
@@ -1638,7 +1661,8 @@ ba^  X  =  28,6  ift,  unb  ha^  alfo  in  ber  28,6  5)leilen  von ber  @tabt  
 
 Sllfo  gibt  ein  Cönt,  unter  ben  angenommenen  3Serf)äIt= niffen  in  ber  Entfernung  tum  28,6  ^Weilen  oon  ber  '^tatit feine  Sanbrente  mel^r.
 
-3n  einer  großem  (Entfernung  aii  28,6  5DZeilen  wirb  bie Sanbrente  negatii\  b.  b.  ber  Sanbbau  ift  mit  33erluft  üer= bunben,  unb  ba^  ^anb  fann  beyl^atb  bier  nirf)t  mebr  bebauet werben.
+3n  einer  großem  (Entfernung  aii  28,6  5DZeilen  wirb  bie
+Sanbrente  negatii\  b.  b.  ber  Sanbbau  ift  mit  33erluft  üer= bunben,  unb  ba^  ^anb  fann  beyl^atb  bier  nirf)t  mebr  bebauet werben.
 
 45
 
@@ -1668,7 +1692,8 @@ ungefähr  tie  ^älfte  beg  öggeng,  n)eld)eg  eine  2)reefd)bra(^e erforbert
 tann  atfo  ha  ncd)  reutiren,  lüo  eine  Ä'o|»|3eln>irtt)f(^aft  feinen
 ■)\etnertrag  me'^r  gibt,  üorauggefet^t,  ha'^  ber  Äörnerertrag \iä)  gleid)  bleibe,  luel^eg  burd)  bag  2Serl;ältni§  ^Unfdjen Slcferlanb  unb  ^eihe  immer  3U  erreichen  ift.
 
-(Sine  Söirt^f^aft  mit  einer  5)iürbebrad)e  ift  aber  nur bann  möglich,  lüenn  man  ben  3lcfer  nic^t  meljr  ablwedjfelnb ^ur  Si>eibe  nieberlegt,  fonberu  ibn  jebeg  Sa^r  bead'ert,  U)p= gegen  bann  ber  entferntere  3:^eil  beg  ?s-elbeg  gur  beftänbigen SÖeibe  für  bag  S^iel^  liegen  bleibt.  'I)ieg  bringt  lüieber  eine neue  (^'rf^arung,  inbem  nun  bie  IHuöfaat  opu  Äleefaamen Vüegfätlt.
+(Sine  Söirt^f^aft  mit  einer  5)iürbebrad)e  ift  aber  nur bann  möglich,  lüenn  man  ben  3lcfer  nic^t  meljr  ablwedjfelnb ^ur  Si>eibe  nieberlegt,  fonberu  ibn  jebeg  Sa^r  bead'ert,  U)p= gegen  bann  ber  entferntere  3:^eil  beg  ?s-elbeg  gur  beftänbigen SÖeibe  für  bag  S^iel^  liegen  bleibt.  'I)ieg  bringt  lüieber  eine neue  (^'rf^arung,  inbem  nun  bie  IHuöfaat  opu  Äleefaamen
+Vüegfätlt.
 
 47
 
@@ -1722,7 +1747,8 @@ betragen  ^abe.
 
 ©ag  Guantum  ^pflanjenna^rung,  wa§  bem  3(cEer  burd) bie  @rnte  ücn  einem  berliner  ©(Reffet  Bioden  entzogen wirb,  lüirb  ein  @rab  genannt  unb  burd)  „P"  besei^net.
 
-2)ie  ^^(uyfaugung  ber  übrigen  (^etreibearten  wirb  burd) M^  33erf)ältni^,  irorin  biefe  im  5föert^  unb  in  ber  5Rahrbaf= tigfeit  gegen  ben  9^ocfen  [teilen,  beftimmt,  unb  iä)  ne^me an,  ba^  bie  ©rnte  l)on
+2)ie  ^^(uyfaugung  ber  übrigen  (^etreibearten  wirb  burd)
+M^  33erf)ältni^,  irorin  biefe  im  5föert^  unb  in  ber  5Rahrbaf= tigfeit  gegen  ben  9^ocfen  [teilen,  beftimmt,  unb  iä)  ne^me an,  ba^  bie  ©rnte  l)on
 
 1  (2d)f(,  Söeijen  eine  ^^tu^faugung  ben?irft  wn  .  l'Ai"
 
@@ -1763,7 +1789,8 @@ Sagerforn  beftebt 200  «J
 
 loerbe  in  ber  ?5c»Ige  unter  1  Auber  2)ung  immer  biejentge 5)ungmaffe  oerfte^en,  bie  bur*  33erfütterung  imb  Öinftreuung  wn  870  ^  trocfenem  Autter  ju  ^/s  au§  .peu  unb ^/ö  au§  (Bho^  befte^enb,  entftanben  ift.
 
-äöir  fönnen  t)iernad)  hie  £luantität  2)ung,  weld)e  hie Kornernten  burc^  ha^  ©trcb  jurücfgeben,  beredjnen.
+äöir  fönnen  t)iernad)  hie  £luantität  2)ung,  weld)e  hie
+Kornernten  burc^  ha^  ©trcb  jurücfgeben,  beredjnen.
 
 ^ür  100  ®(!^effel  didden  beträgt  bie  «Strol^ernte
 100   X    190   =    19000  Ä5  ©trof),   unb   ^ierauö   erfolgen
@@ -1820,7 +1847,8 @@ S815
 
 O'U  einer  SCsirtljfd^aft,  bie  in  einem  be^arrenben  Buftaube ift,  b.  t),  bie  im  Ertrage  unb  im  iReid)tl)um  beg  iBoben«
 
-ft*  gfetcft  bieihi,  mu§  bte  ^dtefaugung  mit  bem  Grfatie  im (^ieiö)^emä)t  fein.  ?Kcbiictren  irtr  nun  ben  örtrav3,  ben  bie auöiaugenben  rv)etreibefaaten  gegeben  haben,  auf  Scheffel Stoffen  unb  brücfen  ben  (tviaP,,  ben  ber  xHcfer  buvc^  ^Tüngumg unb  ^dbe  erf)altcn  ijat,  in  >^uber  S'ung  viue :  fc  ergibt  [ich au«  ber  Oöleid^fteffung  ber  '^(ueüntgung  unb  beö  (Jrfapiee,  für luie  t>iele  ^(i)e^d  'Moden  '^tatjrung  in  einem  >5uber  Tung entf^alten  ift,  ober  ira^  baffelk  ift,  burcb  une  Kte(e  2d)effe( Otcden  bem  23cben  ein  Auber  T'ung  entgegen  irirb.
+ft*  gfetcft  bieihi,  mu§  bte  ^dtefaugung  mit  bem  Grfatie  im (^ieiö)^emä)t  fein.  ?Kcbiictren  irtr  nun  ben  örtrav3,  ben  bie auöiaugenben  rv)etreibefaaten  gegeben  haben,  auf  Scheffel
+Stoffen  unb  brücfen  ben  (tviaP,,  ben  ber  xHcfer  buvc^  ^Tüngumg unb  ^dbe  erf)altcn  ijat,  in  >^uber  S'ung  viue :  fc  ergibt  [ich au«  ber  Oöleid^fteffung  ber  '^(ueüntgung  unb  beö  (Jrfapiee,  für luie  t>iele  ^(i)e^d  'Moden  '^tatjrung  in  einem  >5uber  Tung entf^alten  ift,  ober  ira^  baffelk  ift,  burcb  une  Kte(e  2d)effe( Otcden  bem  23cben  ein  Auber  T'ung  entgegen  irirb.
 
 2)ie  ^(nttjenbung  biefer  '"Hedhnung  auf  i^erfcbiebene  $Bcben= arten  bai  ergeben,  ba^  biee  5ßer^vi(tni§  nacf^  ber  Wüte  be« 3?obene  terfcbicben  ift.  Tie  ^J.^rcbuftten  einer  vgteid^en  örnte
 foftet  bem   guten  33cben  ireniger  -Tung  als  bem  id)(ed>ten.
@@ -1931,13 +1959,15 @@ g.  5B.  eineg  Jitberg  I^ung,  ber  eine  ^eben  eine  größere @rnte  vrobnc
 ent|)3rtngt  aber  bic  !ü(lmal;nic  beß  (^rtragö  ber  ©vnten  ani>
 ber  ^(Imal)me  ber  ''Pflanjicnnvil;rnnv3  im  53oben,  nnb  .sperr t\  2Önlffen,  bem  bte  (Statif  [o  ^ßielee  i^erbanft,  bat  bteranf ben  (£al?  gegritnbet,  ba§  hie  ^rnd;tbarfett  ate  bas  ^^robnft gireter  gaftoren,  nämli*  ber  ütjättgfeit  nnb  beß  ^)teic^tbnmß beö  23oben0  ju  betrad)ten  fei.  Die  ?^ru(^tbarfeit  aber  finbet i^r  93iaf;  im  (Sr^engnif;,  nnb  luenn  man  bie  3:f)ätigfeit  mit T,  ben  J)tei(^tt)nm  mit  R  nnb  hie  (^rnte  mit  E  bejeid)net, fo  ift  E  =  TR.  3)ie  Slfjätigfeit  be^eicbnet,  ber  wie  tnelfte Z\)ei{  beß  @el)a(tß  an  '^Pflanjennal^rnncj  in  hie  eine  @rnte übergel;t,  nnb  burd)  beten  ^3)rcbn!tion  ttinn^eggenommen  irirb. 2)te  3:f)ätigfeit  beö  5Bübeng  [tetgt  je  mebr  ber  >£anbget)a{t beffelben  jnnimmt,  nnb  [tel;t  in  biefer  ^Be^ielntng  in  nm= gefeiertem  51^erf)ältni^  mit  ber  r^nalität  beß  23obenß.  9Rimmt man  ben  dlcden  nad;  reiner  5örad)e  jum  ?3ia^[tab  für  bie ®rD§e  ber  3:^ätigfeit,  fo  beträgt  biefe  anf  bem  ©erftenboben Ve  hiä  Vs,  wci^renb  fie  anf  bem  3floc!enbcben  auf  '/4  hi^ Vio  [teigt.
 
-33rtnvgt  man  g{eid)e  Quantitäten  ''})flan5ennal)rnng  3.  33. lU  ?^uber  Dnng  auf  ferfd)iebene  33cbenarten,  g.  ^.  auf S^^onboben  üon  3,8"  £^-ualität,  unb  auf  (Sanbboben  von  2'/«^ Qualität,  fo  wirb  bem  erftern  5Boben  baburd)  9flal;rung  für
+33rtnvgt  man  g{eid)e  Quantitäten  ''})flan5ennal)rnng  3.  33. lU  ?^uber  Dnng  auf  ferfd)iebene  33cbenarten,  g.  ^.  auf
+S^^onboben  üon  3,8"  £^-ualität,  unb  auf  (Sanbboben  von  2'/«^ Qualität,  fo  wirb  bem  erftern  5Boben  baburd)  9flal;rung  für
 10  X  3,8  —  38  ®d)fl.  Oiüden,  bem  (e|»tern  aber  nur  für
 10  X  2,5  -  25  (Bä)^.  JHoden  ert^eilt;  ober  ber  JRet^= tl)um  beß  erftern  nurb  baburd)  um  38^',  beö  te^tern  aber  nur um  25"  er^ö^t.  5)er  Oteid)tbnm  be»  5öobenö  ift  alfo  felbft ha^  ^probuft  ^weier  gaftoren,  nnb  be^eid^net  man  ben  5)ungunb  .s^umuögebalt  beß  iöobenß  mit  H,  hie  r:nalität  mit  Q, fo  ift  R  -  QH.
 
 57
 
-jy?ctd)tf*um  bes  53Dbcn0  ift  ntd>t  ^caterte,  fonbcrn "^^robuftipneniMgfeit.  X'uitg  ift  niri)t  JHetcbtbitm,  tcnbern wirb  erft  bind;  btc  (iinn.nrfum3  bes  Pöbelte  .^um  .Kcid^tbum.
+jy?ctd)tf*um  bes  53Dbcn0  ift  ntd>t  ^caterte,  fonbcrn
+"^^robuftipneniMgfeit.  X'uitg  ift  niri)t  JHetcbtbitm,  tcnbern wirb  erft  bind;  btc  (iinn.nrfum3  bes  Pöbelte  .^um  .Kcid^tbum.
 T)iefelbe  r-uantitcit  2)iing  erzeugt  auf  yer|d)iebeuen  33oben-
 arten  einen  rerfcbiebenen  ®rab  bes  :'Keirf)t^unt0.
 
@@ -1980,7 +2010,8 @@ Ge  Bert)ä(t  fic^  aber  1  :  »Ao  trie  10  :  9  ober  100  :  90 lt.  l  
 
 2)ee  grei^errn  ü.  5?ogbt  iHnnabme  einer  ganjen  ^abi für  ba§  Grbüermögen  ift  l)ieburrf^  gered)tfertigt.  5Rur  muf; man  feinen  9lugenblicf  üergeffen,  ba^  bk  wilffülirlicbc  3(n= nabmc  einer  ganzen  3a^I  für  ba^  ©rbüermogen  nur  bann ^uläfftg  ift,  n?enn  eine  5Berg(eid)img  jttjeier  gelber  ftattftnbet. ©obalb  bie  iBerg(eid)ung  Jregfällt,  cerliert  bk  nnKfü^rlidi angenommene  3a^l  ciKe  2?ebeutung,  unb  macbt  bk  'Hed)nung unflar.
 
-5?eif^ncl.  (5ö  fei  auf  bem  einen  ^dbc  bk  X^äti^- feit  =  Ve,  bk  Ülualität  =  3°,  auf  bem  anbern  gelbe  bie Ibätigfeit  ==  Vs,  bk  T-ualität  -=  3,6°,  fc  ift  bae  (ärb^ i^ermögen  beö  Iften  getbee  =  Ve  X  3  =  0,50,  beö  2ten =  %  X  3,6"  =  0,45,  unb  bae  2?erbältniB  bee  erb= Vermögens  ^luifc^en  beiben  ift  0,50  :  0,43  =  10  :  9.
+5?eif^ncl.  (5ö  fei  auf  bem  einen  ^dbc  bk  X^äti^- feit  =  Ve,  bk  Ülualität  =  3°,  auf  bem  anbern  gelbe  bie Ibätigfeit  ==  Vs,  bk  T-ualität  -=  3,6°,  fc  ift  bae  (ärb^ i^ermögen  beö  Iften  getbee  =  Ve  X  3  =  0,50,  beö  2ten =  %  X  3,6"  =  0,45,  unb  bae  2?erbältniB  bee  erb=
+Vermögens  ^luifc^en  beiben  ift  0,50  :  0,43  =  10  :  9.
 
 2)ae  gelb  D  babe  mit  bem  gelbe  A  einen  '^obcn  i^on gleicher  ^.■>^t)fifcl)er  53efcbaffcn^eit,  ber  .pumuegebalt  beibcr gelber  aber  fei  ungleict):  fo  ift  bei  pollig  gleicher  5^cbanb= luug  bie  3?erfd)iebenbeit  in  ber  C'nöf;e  ber  ('^rntcn  eine  golgc bec'  ungleicl)en  .söunuiögebaltö  beiber  gelber.
 
@@ -2033,7 +2064,8 @@ vh
 
 V  Jd
 
-5n  SBcrten  auö^ebrücft,  iac\t  t>iefe  *i)rcporticn:  5)te (jrnten  ^weier  gelber  rerbalten  ftd),  une  bie  ^Probufte  aus ben  beiben  ^aftoren,  Grbßermögen  unb  ^punniögebalt,  ftd) c^ec^en  einauber  i?er halten,
+5n  SBcrten  auö^ebrücft,  iac\t  t>iefe  *i)rcporticn:  5)te
+(jrnten  ^weier  gelber  rerbalten  ftd),  une  bie  ^Probufte  aus ben  beiben  ^aftoren,  Grbßermögen  unb  ^punniögebalt,  ftd) c^ec^en  einauber  i?er halten,
 
 !2)er  5(u§brucf  ^^-.j  .  E  fann  unter  i^erfcftt ebenen  'formen
 
@@ -2058,7 +2090,8 @@ Unter  ben  Iner  üorauegefd)icften  <Su))|.utfittonen  leibet  bie
 J)^id)ttc^feit  beö  !Cerfal)renö  feinen  3iueifel.  y^cn  v.  ^oc^Ijt yenved)lelt  aber  «pumusc^e^alt  mit  '>{eid)tl;um ;  benn  umo berfelbe  X^unv-\t>crnu\-^cn  nennt,  fann  ber  't'iatur  biefer lViett)obe  nad;  uic^t  H  =^  QU  fetm,  icnbern  ift  =  H;  aud)
 erfc^eiut    bei   it)m  ha?>  (frbuermovjen  uid)t  aU  TQ,   fonbern
 
-aU  T  mit  GO  miilti^ltcirt.  Um  nun  ^errn  D.  33üg^t'ö Formeln  mit  ^er  f){er  bargefteUten  93iett)i>be  in  (äinf(ang  ju bringen,  muJ3  baS  in  ©raben  auSgebrücfte  üDungöermDgen
+aU  T  mit  GO  miilti^ltcirt.  Um  nun  ^errn  D.  33üg^t'ö
+Formeln  mit  ^er  f){er  bargefteUten  93iett)i>be  in  (äinf(ang  ju bringen,  muJ3  baS  in  ©raben  auSgebrücfte  üDungöermDgen
 mit  Q  biinbirt,  ba^  Grbi^ermögen  aber  mit  Q  mu(ti|?liciit
 unb  mit  60  bioibirt  iverben  —  inbem  i^exx  i\  5öog^t  ba^ (ärbüevntogen,  um  eö  juv  ganzen  3al)i  ju  ergeben,  büfad) genommen  ^at.
 
@@ -2066,7 +2099,8 @@ Ueber  bie  ®rö§e  be8  ©rbyermogenß  auf  ben  berfc^iebenen 33obcnarten  
 Grnte  ben  lt)ö(|ften  5Dtef)rertrag  lieferte,  befci^e  ^ugleid)  ha^
 9J?a;rimum  be§  (Srbüermögen§.
 
-Jßenben  luir  eine  ä^nlid)e  ^etrad)tung,  wie  hie  vor-Itegenbe,  auf  ^obenarten  t'cn  rerfd)iebener  £:ualität  unb 3;^ätig!eit  an,  fo  ergeben  ficb  folgenbe  fHefultate:
+Jßenben  luir  eine  ä^nlid)e  ^etrad)tung,  wie  hie  vor-
+Itegenbe,  auf  ^obenarten  t'cn  rerfd)iebener  £:ualität  unb 3;^ätig!eit  an,  fo  ergeben  ficb  folgenbe  fHefultate:
 
 5luf  ^oben  A  unb  B  fei  3:f)ätigfeit,  T,  unb  ^pumu^= geaalt,  H,  gleid),  bie  £lualität  aber  üerl;alte  ftc^  wie  Q  :  q.
 
@@ -2170,7 +2204,9 @@ tid>.    .pier  ift  bie  aUmälige  3SerfIüd)tigung  ber  Stoffe,  au§
 ire(ct)en  jene  ^ubftan^en  befte'^en,  bem  ^^(uje  ftd)tbar.  3(6er unfern  ©innen  nti^t  wa^rnef)mbar,  unb  felbft  ben  biäl^erigen cf)emtf^en  Qfnat^jen  ent9ei)enb,  ift  ba§,  wa»  ber  Scben  an pflansennäBrenben  ©afen  —  bie  id)  mit  bem  (Sotfectiünamen
 „6pumn»gaö"  benennen  mDct)te  —  aus  ber  3ttmo|:p^äre  n)ieber
 empfängt.  2)a§  aber  ein  folc^eg  @m|3fangen  wirflirf)  ftatt^
-finbet,  ergibt  fid)  barauö,  ta^  vo^e,  au§  bem  Untergrunb t^eraiifgebradite  6rbe,  lüeld^e  anfang»  fic^  ganj  unfrud)tbar jeigt,  nacf)  mehrjähriger  23erü£)rung  mit  ber  Suft  fruchtbar lüirb  unb  ^^fianjen  nä^rt.  Selbft  2anb  aus  ben  um  bie Sannenfämpe  gezogenen  ©räben,  etwa  10  3a^re  in  einem Sali  gelegen,  bann  nneber  in  hie  ©räben  jurürfgebracbt,  hat ^ier  eine  merfanirbige,  jebod)  nur  einige  Sabre  anbaltenbe
+finbet,  ergibt  fid)  barauö,  ta^  vo^e,  au§  bem  Untergrunb t^eraiifgebradite  6rbe,  lüeld^e  anfang»  fic^  ganj  unfrud)tbar jeigt,  nacf)  mehrjähriger  23erü£)rung  mit  ber  Suft  fruchtbar lüirb  unb  ^^fianjen  nä^rt.  Selbft  2anb  aus  ben  um  bie
+Sannenfämpe  gezogenen  ©räben,  etwa  10  3a^re  in  einem
+Sali  gelegen,  bann  nneber  in  hie  ©räben  jurürfgebracbt,  hat ^ier  eine  merfanirbige,  jebod)  nur  einige  Sabre  anbaltenbe
 ;yrud)tbarfeit  gezeigt.  %ü(i)  fü^rt  bie  ftatifc[)e  Unter|uci)ung
 über  hie  Urfarf)en  ber  Dualität  be§  ^oben§  fd;Dn  a  priori ju  ©ä^en,  bie  mit  bem,  luaa  bie  3?eDbad)tung  ber  ^'^atur ergibt,  übereinftimmen.
 
@@ -2184,7 +2220,8 @@ raubenb,  auf  hen  armen  i^obcn  bereid)ernb  unvft.
 |>l)vn-iid)er  (Stoffe,  mit  3ut)ü(fenal^mc  be§  geringfügioien  Grfa^e»
 auö  ben  ^Btoppeln  imb  Surjeln  beg  ©etreibeg,  auf  einer geiüiffen  .^öf)e  be^^  förtracj»  jum  Bebarrenben  Buftanb  gelangt,
 
-Söenn  nun  auit  5Un[(i)en  ^^umuöge^alt  unb  @rtrag  beg SSobenö  fein  birefteö  SSerl^ältni^  ftattfinbet,  fc  muffen  hod), ha  jebe  2}ermebrunc}  be^  .^umuage^alt^i  eine  (Sr^öbung  beS (5rtragy  beirirft,  beibe  mit  einanber  in  Serbinbung  unb  in
+Söenn  nun  auit  5Un[(i)en  ^^umuöge^alt  unb  @rtrag  beg
+SSobenö  fein  birefteö  SSerl^ältni^  ftattfinbet,  fc  muffen  hod), ha  jebe  2}ermebrunc}  be^  .^umuage^alt^i  eine  (Sr^öbung  beS (5rtragy  beirirft,  beibe  mit  einanber  in  Serbinbung  unb  in
 irgenb  einem  iBer^ältni|3  5U  einanber  fte^en.
 
 äöelc^ee  ift  nun  biefes  SSerpltni^?
@@ -2208,7 +2245,8 @@ jietjen.     3ft  nun  ber  ^umuöget)alt  bee  SSobenS  hiv  ju  bem
 
 ®rabe  eerminbert,  ha^  haQ,  rva§>  hie  ^[(vinje  [i^  noä)  an ^umu§  .^iijwcigncn  üermavj,  bmä)  bte  5öi:r§el  unb  Stempel bei-  'Pflange,  itnb  burd;  bte  ©toppelireibc  erfe^t  werben  fann : fo  tritt  ber  bef)arrenbe  3u[tanb  ein.  2)te  örtragef^^iilfeit beä  33obeng  in  biefem  Buftanb  —  entfpringenb  au§>  ber  @{n= jaugung  atinot^^^ärifd)er  ©tcffe  —  nenne  icf)  bte  immanente.
 
-Siefe  immanente  ©rtrag^fäfiigfeit  ift  gar  [e^r  lu^n  ber V^^fif^en  23e)^affenf)eit  unb  befonberö  Don  ber  waj'fer^ ^altenben  Ä'raft  beö  ^obenS  abf)ängig  unb  finft  auf  bcm (Sanbbüben  M8  na^e  an  3^ulf  ^inab,  mäbrenb  fie  auf  beni 2[)onboben  üielfeii^t  3  hi§  4Äörner,  unb  bei  einer  an  .pumuy= gaö  reiben  ^^(tmcfpl)äre  mabr[d)einlicl)  nc^  me!^r  beträgt.
+Siefe  immanente  ©rtrag^fäfiigfeit  ift  gar  [e^r  lu^n  ber
+V^^fif^en  23e)^affenf)eit  unb  befonberö  Don  ber  waj'fer^ ^altenben  Ä'raft  beö  ^obenS  abf)ängig  unb  finft  auf  bcm (Sanbbüben  M8  na^e  an  3^ulf  ^inab,  mäbrenb  fie  auf  beni 2[)onboben  üielfeii^t  3  hi§  4Äörner,  unb  bei  einer  an  .pumuy= gaö  reiben  ^^(tmcfpl)äre  mabr[d)einlicl)  nc^  me!^r  beträgt.
 
 3(uß  ber  2;^at|ad^e,  ta^  hk  immanente  Grtrag§fäl;igfeit
 auf  ben  üerfc^iebenen  23obenarten  fo  fel^r  üerfcf)ieben  ift,  gefet jugleic^  hat^  mistige  9tefultat  bernor,  ha^  bie  (^"rnä^rung  ber ■''})flan3en  auf  einem  an  Aönmuö  armen  23Liben  nicbt  allein
@@ -2253,10 +2291,12 @@ iierhmben  mtt  ber  2ßat)rne'^mimc^,  baf;  naä)  bem  rt(i)ttg üotlfüfirtc
 
 2)iefe  '^(nfic^t  üeranla^te  ben,  leiber  ju  früf)  üerftorbenen .^rn.  ©gröber  ju  Dui^enoiü  §u  einer  Sieil^e  ücn  Untere fud)nngen  auf  i^erf^iebenen  <^elbern,  welche  in  ben  mec!(enb. lanb».  51nnalen,  Sa^rg.  16,  <B.  520,  mitge%ilt  finb.
 
-33eim  ®intaud)en  be§  g-acfmuSpa^iere  in  bie  gu  einem S3rei  erweichte  ßrbe  ergaben  fid)  if)m  folgenbe  JRefultate:
+33eim  ®intaud)en  be§  g-acfmuSpa^iere  in  bie  gu  einem
+S3rei  erweichte  ßrbe  ergaben  fid)  if)m  folgenbe  JRefultate:
 
 JReic^er  ^oben  in  ber  5Räf)e  beö  |)0feg  rof^ete  ha^
-Sacfmuö:pai.ner  nur  fc^toac^;  mit  bem  abne'^menben  23Dben= reid)t{;um  in  größerer  (Entfernung  Bom  .^ofe  na^m  bk JRöt^^ung  fufceifiße  ju  unb  würbe  fe!^r  ftar!  auf  einem  3(d"er, ber  früber  §ur  beftänbivgen  Sßeibe  gelegen  Iiatte;  auf  ge= mergeltem  3[c!er  unb  anä)  auf  Seibern,  wo  ber  ?iJJergeI  bie SfBirfnng  »erfagte,  änberte  fid)  bk  %axhe  be§  ^a^ierö  wenig ober  gar  nid)t.
+Sacfmuö:pai.ner  nur  fc^toac^;  mit  bem  abne'^menben  23Dben= reid)t{;um  in  größerer  (Entfernung  Bom  .^ofe  na^m  bk
+JRöt^^ung  fufceifiße  ju  unb  würbe  fe!^r  ftar!  auf  einem  3(d"er, ber  früber  §ur  beftänbivgen  Sßeibe  gelegen  Iiatte;  auf  ge= mergeltem  3[c!er  unb  anä)  auf  Seibern,  wo  ber  ?iJJergeI  bie SfBirfnng  »erfagte,  änberte  fid)  bk  %axhe  be§  ^a^ierö  wenig ober  gar  nid)t.
 
 ^ier  ?ieigte  fic^,  ha^  hie  @rc§e  ber  SSirfung  bes  53cergel§ mit  bem  ©rab  ber  D^ct^ung  beö  Sacfmuepapierö,  alfc  mit bem  grc^ern  ober  geringern  &e^ait  beö  33oben§  an  ©äure im  2Sert)ältni^  ftanb,  unb  ha'B  ber  Erfolg  be§  9RergeIn§  im SSorauö  au§  bem  3Ser^aIten  be§  5Bobeng  gegen  ha^  ?ac!muö= ^apm  erfannt  werben  fönne.
 
@@ -2408,7 +2448,8 @@ betreibe 1020^.
 
 „5tiemanbem  wirb  eg  in  ben  Sinn  femmen,  ^m  (^in= „ftu§  beö  -Düngerg  auf  ^k  ©ntiüicfelung  ber  Äulturgeir>äcb]e  ^u „leugnen,  allein  mit  ^•»ofitißer  ©etoi^^eit  fann  man  behaupten, „ba§  er  jur  ^eröorbringung  beö  .^0l)lenftop  in  ben  ^Pftan^en „nii^t  gebient,  bafj  er  feinen  bireften  ©influfe  barauf  gebabt „^at,  benn  tinr  finben  ja,  'iia^  ber  .^o^lenftüff,  iiom  gebiingten „Sanbe  l;erüorgebra^t,  nid;t  mef)r  beträgt,  als  ber  Jl'ol^lenftoff „be8  ungebüngten.  2)ie  gtage  na^  ber  3Birfung§lüeife  be§ „Düngerg  f)at  mit  ber,  nac^  bem  Urf^rung  be8  ^o^lenftop „ni^t  "i^a^  ©eriuvgfte  ju  t^un.  Der  ,^ül)lenftpff  ber3}egeta= „bilien  mu§  notbiuenbigertoeife  an§  einer,  anbern  Cluelle „flammen,  unb  ba  eg  ber  ^Boben  ni(i)t  ift,  ber  il)n  liefert, „f0  fann  biefe  nur  bie  Sltmofp^äre  fein."
 
-Der  .perr  33erfaffer  ber  Drganifcf)en  (5f)emie  l^at  l^ierbei aber  überfef)en,  ^a'^  eine  2ßiefe,  tk  nie  einen  @rfa^  burdi ^öewäfferung  ober  burc^  Dungjufu^r  befommt,  fi(^  nic^t  auf bem  ertrage  tum  2500  U  ^eu  ^n-.  2500  D?}ieter  erhält, fonbern  »cn  3a^r  ju  3:abr  geringere  ©rnten  liefert,  unb im  33ef)arrungg5uftanbe  nur  nod)  etwa  Vi  beg  früheren (Jrtragg  bringt.
+Der  .perr  33erfaffer  ber  Drganifcf)en  (5f)emie  l^at  l^ierbei aber  überfef)en,  ^a'^  eine  2ßiefe,  tk  nie  einen  @rfa^  burdi ^öewäfferung  ober  burc^  Dungjufu^r  befommt,  fi(^  nic^t  auf bem  ertrage  tum  2500  U  ^eu  ^n-.  2500  D?}ieter  erhält, fonbern  »cn  3a^r  ju  3:abr  geringere  ©rnten  liefert,  unb im  33ef)arrungg5uftanbe  nur  nod)  etwa  Vi  beg  früheren
+(Jrtragg  bringt.
 
 81
 
@@ -2418,7 +2459,8 @@ Sßas  ber  .perr  i^erfaffer  aU  ©runblage  für  bte  9ii(^tig=
 feit  feiner  Be^au|3tung  aufftettt,  bient  alfo  grabe  gum
 SBemeig  für  ha^  ©egent^eil.
 
-2)a^  übrigen»  ba§>  3Ser^ältni§,  in  lüel(i)em  bie  ^ffanjen ben  erforberli(^en  ^^'o^Ienftoff  auä  ber  3(tmüf^il;äre  unb  au» bem  5Büben  nehmen,  bd  ©eiyäi^fen  von  tterfct)iebenen (Gattungen  gar  fe'^r  »erfc^ieben,  anberg  bei  ben  Räumen  atö M  ben  .ipatmfrüd)ten  unb  wieberum  anberö  hei  ben  (S(i)oten=
+2)a^  übrigen»  ba§>  3Ser^ältni§,  in  lüel(i)em  bie  ^ffanjen ben  erforberli(^en  ^^'o^Ienftoff  auä  ber  3(tmüf^il;äre  unb  au» bem  5Büben  nehmen,  bd  ©eiyäi^fen  von  tterfct)iebenen
+(Gattungen  gar  fe'^r  »erfc^ieben,  anberg  bei  ben  Räumen  atö M  ben  .ipatmfrüd)ten  unb  wieberum  anberö  hei  ben  (S(i)oten=
 geiuäc^fen  ift  —  bieg  ift  in  ber  ©tatif,  wie  in  ber  |3raftilct)en
 Sanbunrtbfi^aft  längft  befannt  unb  anerfannt.  Sie  @rmitte= lung  biek»  i^erf)C(ltniffeg  ift  grabe  eine  ber  nHct)tigften,  aber auc^  fd)n)ierigften  ^iufgaben  ber  (£tatit.
 
@@ -2437,7 +2479,8 @@ barauf  5urücf'gel)en,  fo  '^ai  hie^  feine  weitere  Solge.
 5){e  Subftituirung  üon  SaBleaur  für  8  Körner  drtraj unb  400^  3fte{(!)t^um  iräre  (eicf)t  geiDeien,  §ätte  aber  im SSerfolg  ber  (Bcbrift  eine  93tenge  (Sortefturen  erfcrbert,  o^e
 bxe  9fie|u(tate  ber  tlnterm(f)«nv]  ju  änbern.
 
-5)teine  [pätern  (Jrfabrunjen  §aben  mid),  viud)  in  bem S'^eil  ber  (gtatif,  ber  in  biefer  3d)rift  jur  Qfniüenbunj fcmmt,  3«  einigen  3(enberungen  in  ben  Ba^Ienuerl^ältniffen geführt;  aber  biefe  §{enbernngen  [inb  nict}t  r>cn  ber  '^Irt, ha\i  baburd)  bie  JHirf)ttgfeit  ber  in  ©orten  au^gelj^rcd^enen Gnbrefultate  biefer  Unterfud^ung  erfdnittert  iiürb.
+5)teine  [pätern  (Jrfabrunjen  §aben  mid),  viud)  in  bem
+S'^eil  ber  (gtatif,  ber  in  biefer  3d)rift  jur  Qfniüenbunj fcmmt,  3«  einigen  3(enberungen  in  ben  Ba^Ienuerl^ältniffen geführt;  aber  biefe  §{enbernngen  [inb  nict}t  r>cn  ber  '^Irt, ha\i  baburd)  bie  JHirf)ttgfeit  ber  in  ©orten  au^gelj^rcd^enen Gnbrefultate  biefer  Unterfud^ung  erfdnittert  iiürb.
 
 S'agegen  baben  meine  fpäter  gefammelten  Grfat)rungen über  ben  (ärtrag  unb  bie  ^^(usfaugung  be»  jRapfe»  ^iefultate gegeben,  bie  den  meinen  frübern  5(nnal)men  fe^r  abtceid^enb finb.  2)ag  .^a^itel  über  ben  B^a^^^bau  ift  beöbalb  ganj umgearbeitet.
 
@@ -2468,7 +2511,8 @@ Oiei(|t^imi,  unb  i\n-licrt  alfo  in  einem  Umlaufe  57,b'\
 
 [d)ul'fe§  bebarf  bte  ©retfelbemnrt^[d)aft,  wenn  [ie  in  gleicher 2)ungfraft  bleiben  [olf.
 
-Söenn  nun  biefer  ©nngjufd^u^  aKein  an§  ber  mit  bem Slefer  t^erbunbenen  SBeibe  berüorgeI)en  folf,  fo  fragt  e§  fid), lüie  üiefe  £}uabvatrutf;en  Sßeibe  crforberlid)  [inb,  um 18  ^nber  2)ung  für  ha^  '^(cferlanb  ju  liefern.
+Söenn  nun  biefer  ©nngjufd^u^  aKein  an§  ber  mit  bem
+Slefer  t^erbunbenen  SBeibe  berüorgeI)en  folf,  fo  fragt  e§  fid), lüie  üiefe  £}uabvatrutf;en  Sßeibe  crforberlid)  [inb,  um 18  ^nber  2)ung  für  ha^  '^(cferlanb  ju  liefern.
 
 1)a  biefe  Söeibe  nie  aufgebrc^en  unb  üerjünvjt  wirb,  fo
 ift  fie  rtiel  [d;lec^ter  al§  hie  ^)ieibc  in  ber  Jlo^^|iehDirtt)ic^aft,
@@ -2523,7 +2567,8 @@ Imy  tu  einer  .^ü^Ve(w{rtf)fd)att,  bei  ive(d;er  bvig  2SerI)äItni^ bcr  �
 ber  3  %.  2B.  öeränbert  mih,  wenn  ba^  ^(cferlanb  einen jll^eil  fetneg  ©ungBebarfö  üon  ben  Siefen  erhält,  mag
 fülgenbe§  33eif|3iel  jetgen:
 
-©efe^t  mit  ber  %l^e  üon  100000  D91.  3(rfer  unb Sßeibe  feien  SBtefen  ßerbunben,  bereu  fäbrlic^er  @rtrag 100  guber  .f)eu  ä  1800  fö  ausmache.
+©efe^t  mit  ber  %l^e  üon  100000  D91.  3(rfer  unb
+Sßeibe  feien  SBtefen  ßerbunben,  bereu  fäbrlic^er  @rtrag 100  guber  .f)eu  ä  1800  fö  ausmache.
 
 (Sin  ?^uber  <^eu  üon  1800^  liefert  burd)  ^Berfütterung
 
@@ -2732,15 +2777,19 @@ Heber  btn  (Kinflufj,  Iren  Vu  (gntfcrnunti  ^C9  Jlckers
 *)  35ie  eiiigeflammetten  Sf^^^n   bejiefjen   fid)  auf  bie  am  ocMuffe
 biefeö  33anbeS  biii^ugefügten  löemerfungen.
 
-2te  klaffe.  9(rbeiten,  bte  beS  Sage  ein  ^inetmaligeg Öin=  imb  ^jergekn  erforberii,  bie  aber  burd)  D^egen  t)äuftg unterbrod^en  luerben,  §.  53.  93iä^en,  ©iuben  unb  anbere Grntearbetten.  Srf)  neunte  an,  ta^  biefe  Unterbred)ung  im Surc^fdbnitt  tägüd)  einmal  [tatt  finbet,  fc  ha^  für  biefe Älaffe  ber  breifac^e  Settßerluft,  ben  ba§  <pin=  unb  3urücf= v3e^en  oerurfad)t,  in  &ied)nung  fommt.
+2te  klaffe.  9(rbeiten,  bte  beS  Sage  ein  ^inetmaligeg
+Öin=  imb  ^jergekn  erforberii,  bie  aber  burd)  D^egen  t)äuftg unterbrod^en  luerben,  §.  53.  93iä^en,  ©iuben  unb  anbere
+Grntearbetten.  Srf)  neunte  an,  ta^  biefe  Unterbred)ung  im Surc^fdbnitt  tägüd)  einmal  [tatt  finbet,  fc  ha^  für  biefe Älaffe  ber  breifac^e  Settßerluft,  ben  ba§  <pin=  unb  3urücf= v3e^en  oerurfad)t,  in  &ied)nung  fommt.
 
-3te  Älaffe.  'arbeiten,  bie  ein  3n.teinialige§  ^^in=  unb Burüftgeben  erforbern,  burd;  ben  O^^tegen  aber  nic^t  [eid)t, wenigftenö  nicbt  fo  ^äufig  alö  bie  (Srntearbeiten  unterbrodjen werben.  2)a^in  ge!^6ren  ^pafen,  (5ggen,  ®äen,  @raben» mad)en  u.  f.  \v.
+3te  Älaffe.  'arbeiten,  bie  ein  3n.teinialige§  ^^in=  unb
+Burüftgeben  erforbern,  burd;  ben  O^^tegen  aber  nic^t  [eid)t, wenigftenö  nicbt  fo  ^äufig  alö  bie  (Srntearbeiten  unterbrodjen werben.  2)a^in  ge!^6ren  ^pafen,  (5ggen,  ®äen,  @raben» mad)en  u.  f.  \v.
 
 •Daä  .pafen  mit  Od)fen  fd;eint  ;^tt)ar  nid)t  gu  biefer klaffe  ju  get)5ren,  ba  bie  ^öäfer  beö  ?3corgeny  nad)  bem  ^elbe get)en  unb  erft  be§  3lbenbö  §urücftef)ren,  alfo  ben  SSeg  nad) bem  Drte  ber  5(rbe<!  nur  einmal  be»  S^agg  bin=  unb  jurürf* madien.  2)ie  Oc^fen  muffen  aber,  ba  fie  täglid)  3mal gelr>ec^fe(t  inerben,  ben  2ßeg  4mal  jurücflegen,  luoburd)  fie bei  ireiten  Entfernungen  fe^r  angegriffen  luerben.  iDcan  fann beötjalb  ba§  ^)afen  füg(i(^  mit  ju  biefer  klaffe  redmen.
 
 4te  klaffe.  Strbeiten,  hk  auf  bem  Jpofe  felbft  gefc^e^en, aU  ^Trefcben,  J'ungauflaben,  Äornablaben  u.  f.  lü.  ©iefe bleiben  immer  gleid;,  tie  Entfernung  beg  3(rfer§  fom  .pofe mag  fein,  ireld)e  fie  wcUe.
 
-2)ie  Soften  ber  ^ebüngung  beä  ^elbee  unb  ba^ Einholen  bc§  Äorni?  rem  Aelbe  get)i?ren  ju  ferfd^iebenen i\  (äffen.
+2)ie  Soften  ber  ^ebüngung  beä  ^elbee  unb  ba^
+Einholen  bc§  Äorni?  rem  Aelbe  get)i?ren  ju  ferfd^iebenen i\  (äffen.
 
 ^n  ber  33ebüngung  beö  <velbeö  ge'^crt  bie  Wef^ann* arbeit  .^ur  Iften  Älaffe,  bciö  ©treuen  bee  Tungg  auf  bem ?felbe  jur  3ten,  unb  baä  '^luflabeu  auf  bem  J^ofe  ^ur  -iten Älaffe  ber  ^^Irbeiten.
 
@@ -2781,7 +2830,8 @@ nuten  §meimal  loirflid)  ^^urürfgclegte  Stseg  210  x  -ttttt-   =
 
 SBei  äf)nlid>en  ?5iguren  »on  ungleiAer  (?örö§e,  fteben bie  lüirflid)  ju  burd)lviufenbcn  Sßege  im  bireften  ^erbältnif^ mit  ber  mittlem  (>'ntfernung  in  beiben  <vignren.
 
-9luf  einem  unb  bemfelben  ®ute  änbcrt  jid-»,  mit  ber C^intljeilung  te^  ^-elbeä  unb  ber  i^age  ber  Sd;läge  tat^  ^cv-
+9luf  einem  unb  bemfelben  ®ute  änbcrt  jid-»,  mit  ber
+C^intljeilung  te^  ^-elbeä  unb  ber  i^age  ber  Sd;läge  tat^  ^cv-
 ^ältni^    5iui)d;cu    ber  Sänge    ber    graben  Sinie  unb  ber  beö
 
 96  _
@@ -2904,7 +2954,8 @@ b.  mx   ben  ©rntefoften    176   X   '^/to  =     158      „
 
 £)ie  Sanbrente  con  70000  DJHutB.  2(cferlanb  beträgt:
 
-tüenn  bte  (Sntfernunj}  be§ Stcferg  Dom  ^cfe  tft:
+tüenn  bte  (Sntfernunj}  be§
+Stcferg  Dom  ^cfe  tft:
 
 0  @ntfernunp(  ....
 gjJttjebeirilO^liutBeuent^ fernunc^  änbert  [td)  b{e2anb= rente  um
@@ -3024,7 +3075,8 @@ bte  mittlere  (^'utfernunj,  in  bem  <£inuc  \me  luir  biefe  ^ier genommen 
 f(|nitt6^unft  eine  .^arre  93cergel  fommt.  !Die  @umme  aller
 ©tttfernungen,  tum  jebem  eingelnen  5}urd)fd)nittg^utnft  hi^ ^u  einer  ©de  beg  ^ieretfg  {be\:  -5}tergelgrube)  biüibirt  burd; bie  Bvi^l  ber  2}urd}fd)nittöpunfte,  gibt  bann  tk  mittlere ©ntfernung.
 
-©0  t»iel  id)  lueiß,  ift  bie  93tat§ematif  auf  hk  i?luömitte= (uug  ber  mittlem  Entfernung,  in  bem  angegebenen  @inu nod)  nid)t  angemanbt,  unb  bi§  je^t  feine  ^'^rmel  bafür  ge= funben.  53leine  Dieljä^rigen  33emül)ungen,  eine  fol(^e  ?^ormel bargufteHen,  finb  fel)r  lange  frud)tlDg  geblieben,  unb  noc^  in ber  Iften  9luflage  biefer  ©c^u-ift  mußte  iä)  erflären,  bvxß  id) fein  allgemeine^  ©efef^  für  bie  ^eftimmung  ber  mittlem Entfernung  ^abe  finbeu  tonnen.
+©0  t»iel  id)  lueiß,  ift  bie  93tat§ematif  auf  hk  i?luömitte= (uug  ber  mittlem  Entfernung,  in  bem  angegebenen  @inu nod)  nid)t  angemanbt,  unb  bi§  je^t  feine  ^'^rmel  bafür  ge= funben.  53leine  Dieljä^rigen  33emül)ungen,  eine  fol(^e  ?^ormel bargufteHen,  finb  fel)r  lange  frud)tlDg  geblieben,  unb  noc^  in ber  Iften  9luflage  biefer  ©c^u-ift  mußte  iä)  erflären,  bvxß  id) fein  allgemeine^  ©efef^  für  bie  ^eftimmung  ber  mittlem
+Entfernung  ^abe  finbeu  tonnen.
 
 2)urd)  biefe  Erflärung  tft  s^exi  Sßirtf)fd)aft§rat^  @etbl
 veranlaßt  worben,   fid)   mit  ber  Söfung   biefer  5lufgabe   ju
@@ -3141,7 +3193,8 @@ SfBenn  man  bie  Sa^^e  ber  .pöfe  auf  ben  mel^rften  ©ütern in  ?0'?ecf[
 nod)  an  fid),  unb  finb  aH  ^iftorifc^e  2)enfmä(er  ber  erften 3(nfiebelungen  ju  betrachten.  2öo  ein  See,  ein  5lu§,  ein 23a(f)  tft,  ba  (ef)nen  ficb  bie  .^cfe  baran,  unb  aUer  Met  liegt in  einer  oft  unabfeParen  ©trerfe  an  einer  (Seite  be§  ^cfeö.
 ÜÜer  erfte  ÄultiDator  einer  toilben  unb  bisher  eben  ®egenb f)atte  gang  red)l,  wenn  er  feinen  ^D^nfi^  an  einem  ©ee, ^luf;  ober  33ad)  auffc^Iug,  weit  er  iiä)  babur^  baö  erfte unb  not^wenbigfte  33ebürfni§,  ha^  Sßaffer,  auf  bie  minbeft
 füftbarfte  Sßeife  t)erfd)affte,  unb  weit  er  juerft  nur  |o  wenig
-■Slcfer  in  .Kultur  na\)m,  ha^  bie  (Entfernung  beffelben  lunn ^o\e  bod)ft  unbebeutenb  hik^.  5((g  aber  in  ben  fotgenbcn 3;al)rl}unbertcn  Sßo^ftanb  unb  33efötferung  fliegen,  ber Slcferbau  ficb  ausbeute,  bie  33iet)beerbcn  üerme^rt  würben  — ba  trieb  ber  23efi0er  be8  ^ofe§  fein  SSieb  fo  weit,  hiQ  er auf  ein  natürlid)ee  -spinberni^,  einen  ^aä),  einen  ?3^craft u.  f.  w.  ftief;,  ober  bi»  ein  örengnacbbar  it)n  an  ber  weitern äluöbreitung  mit  ©ewalt  Innbcrte.  3n  ber  neuem  ,3cit finb  nun  felbft  biefe  23iel)Weiben  grc^teutt;cilg  ju  31cfcr  gemad;t
+■Slcfer  in  .Kultur  na\)m,  ha^  bie  (Entfernung  beffelben  lunn ^o\e  bod)ft  unbebeutenb  hik^.  5((g  aber  in  ben  fotgenbcn 3;al)rl}unbertcn  Sßo^ftanb  unb  33efötferung  fliegen,  ber
+Slcferbau  ficb  ausbeute,  bie  33iet)beerbcn  üerme^rt  würben  — ba  trieb  ber  23efi0er  be8  ^ofe§  fein  SSieb  fo  weit,  hiQ  er auf  ein  natürlid)ee  -spinberni^,  einen  ^aä),  einen  ?3^craft u.  f.  w.  ftief;,  ober  bi»  ein  örengnacbbar  it)n  an  ber  weitern äluöbreitung  mit  ©ewalt  Innbcrte.  3n  ber  neuem  ,3cit finb  nun  felbft  biefe  23iel)Weiben  grc^teutt;cilg  ju  31cfcr  gemad;t
 
 itiorben,    bcr  aber  iregen  fetner   grofjen  ©ntferimnoi   ^äufig
 einen  negativen  Sieinertrag  giM.
@@ -3157,9 +3210,11 @@ brttten  ©nta  näf)ert.
 Seilten  au§guf|3red}en,  unb  ber  ©egenftanb  ift  iric^tig  genug,
 um  nod)  einen  5(ugenblicf  babei  ju  üern?ei(en.
 
-©efe^t  baä  ®ut  A  ^aW  ein  ©tütf  Met  i^on  70,000 D^ixi^.  ä  8  Corner  (Ertrag,  welc^eä  üon  bem  .f)ofe  beö  (S^utg A  400  9fiut^en,  bon  bem  be§  benarf)barten  ©utg  B  aber  nur 100  gf^ut^en  entfernt  ift.  5)ag  (SJut  B  befi^e  bagegen  ein ©tue!  Mev  i?cn  gletd)er  @rD§e  unb  (55üte,  tüeld)e§  ebenfalls 400  9ftut^en  entfernt  ift,  bem  ^lofe  bes  (Sut§  C  aber  biä auf  100  9?utt)en  na^e  liegt.
+©efe^t  baä  ®ut  A  ^aW  ein  ©tütf  Met  i^on  70,000
+D^ixi^.  ä  8  Corner  (Ertrag,  welc^eä  üon  bem  .f)ofe  beö  (S^utg A  400  9fiut^en,  bon  bem  be§  benarf)barten  ©utg  B  aber  nur 100  gf^ut^en  entfernt  ift.  5)ag  (SJut  B  befi^e  bagegen  ein ©tue!  Mev  i?cn  gletd)er  @rD§e  unb  (55üte,  tüeld)e§  ebenfalls 400  9ftut^en  entfernt  ift,  bem  ^lofe  bes  (Sut§  C  aber  biä auf  100  9?utt)en  na^e  liegt.
 
-Um  it»ie  ßiel  tüixb  nun  bie  Sanbrente  be§  (^ut§  B [teigen,  wenn  e§  baä  400  3ftut[;en  entfernte  ©tücf  an  C abtritt,  unb  bagegen  ba^  100  3ftut^en  entfernte  ©tücf  öon
+Um  it»ie  ßiel  tüixb  nun  bie  Sanbrente  be§  (^ut§  B
+[teigen,  wenn  e§  baä  400  3ftut[;en  entfernte  ©tücf  an  C abtritt,  unb  bagegen  ba^  100  3ftut^en  entfernte  ©tücf  öon
 A  wieber  er|)ä(t?
 
 105
@@ -3202,7 +3257,9 @@ bleiben  11240  3:t)(r.
 beffere   SSert^eihing   be§   3(cferö    11240  %hh.   an  ^apiiaU
 iBertb  gewonnen.
 
-©0  i[t  ju  bemerfen,  ha^  ber  auö  biefem  Umtauf d)  be§ Pörunbeigent^umg  (lerBcrgebenbe  Gewinn,  nid)t  wie  ber (gewinn  bei  einem  geWB^nIid)en,  fc  genannten  guten  ^anbel, rvü  ber  eine  .^ontraf)ent  fc  Bic(  Berliert  a(8  ber  anbere  gc= winnt,  ju  betrad)ten  ift ;  fonbcrn  biefer  ©ewinn  ift  ein  reiner 3ufd)u^  gum  'Oiationateinfommen  unb  jum  5Raticna(Bermcgen.
+©0  i[t  ju  bemerfen,  ha^  ber  auö  biefem  Umtauf d)  be§
+Pörunbeigent^umg  (lerBcrgebenbe  Gewinn,  nid)t  wie  ber
+(gewinn  bei  einem  geWB^nIid)en,  fc  genannten  guten  ^anbel, rvü  ber  eine  .^ontraf)ent  fc  Bic(  Berliert  a(8  ber  anbere  gc= winnt,  ju  betrad)ten  ift ;  fonbcrn  biefer  ©ewinn  ift  ein  reiner 3ufd)u^  gum  'Oiationateinfommen  unb  jum  5Raticna(Bermcgen.
 
 ^ebenft  man  nun,  ha^  faft  auf  feinem  ®ute  bie  ©eBäube in  ber  Glitte  bcr  ?^e(bmarf  fteben,  ba'^  faft  jebeß  ®ut  burd) Stbrunbunc^  unb  'J(uötaufcf)  geiuinnen  fann:  fo  mu§  man
 erftaunen  unb  trauern  über  bie  (^rö^c  be8  Ä'a|3italä,  ha^  für
@@ -3215,7 +3272,8 @@ ben  5flaticnalreict)tf)um  auf  biefe  Sßeife  obnc  irvjenb  einen @rfa^  öe
 ©iefe  finben  mir  nun  genügenb  in  Jolgenbem:
 
 1)  3n  ber  ©ro^e  ber  5Ibgaben,  bie  in  93^ecflenburg  nid)t
-blo^  beim  $Berfauf  ganger  ©üter,  fonbern  auc^  beim SSerfauf  eingehter  ©utg^^ertinenjien  erlegt  werben,  unb bie  beim  Umtaufe^  fogar  boppelt,  b.  ^.  r*on  bem  2Bertf) jebeö  ber  heiben  an  einen  anbern  i^efi^er  übergegan* genen  ©runbftüde,  entrichtet  werben  muffen;
+blo^  beim  $Berfauf  ganger  ©üter,  fonbern  auc^  beim
+SSerfauf  eingehter  ©utg^^ertinenjien  erlegt  werben,  unb bie  beim  Umtaufe^  fogar  boppelt,  b.  ^.  r*on  bem  2Bertf) jebeö  ber  heiben  an  einen  anbern  i^efi^er  übergegan* genen  ©runbftüde,  entrichtet  werben  muffen;
 
 2)  in  ben  Soften,  \viei6)e  bie  3Sermeffung  be»  angefauften
 ober  t^erfauften  ©tüd»,  bie  llmfd>reibung  im  ©teuerfatafter  u.  f.  m.  tierurfad)t;
@@ -3225,7 +3283,8 @@ ober  t^erfauften  ©tüd»,  bie  llmfd>reibung  im  ©teuerfatafter  u.  f.  m
 3)  in  ben  @rf)it(bßerf)ä[tnt[fen  her  Wüter,  wpburc^  näm=
 liä)  fein  ©tücf  beö  ©utg  o})nc  f^ecielfe  (StnwiKtc^ung aUer  ®utgg(äubtger  weber  üerfauft  noch  t>ertauirf)t lüerben  fann,
 
-2)te  ^c^e  9(6gaBe  6eim  3Serfauf  ganjer  ®üter  ift  ber Kultur  be§  33obeng  nicf)t  l^inberticf),  [onbern  melmeljr  günftig, tnbem  [te  ha^  [etd)tftnnige  Ueberge^en  ber  ®üter  t)cn  einer ^^anb  in  bic  anbere  I)emmt  unb  ferminbert;  aber  [td)ertirf) ift  bk  5(bgabe  auf  ben  3(u§tau[d)  einzelner  ®ut§tl)eile  t)D(^[t nad)t^eilig  für  ben  S^ationatoo^Iftanb.
+2)te  ^c^e  9(6gaBe  6eim  3Serfauf  ganjer  ®üter  ift  ber
+Kultur  be§  33obeng  nicf)t  l^inberticf),  [onbern  melmeljr  günftig, tnbem  [te  ha^  [etd)tftnnige  Ueberge^en  ber  ®üter  t)cn  einer ^^anb  in  bic  anbere  I)emmt  unb  ferminbert;  aber  [td)ertirf) ift  bk  5(bgabe  auf  ben  3(u§tau[d)  einzelner  ®ut§tl)eile  t)D(^[t nad)t^eilig  für  ben  S^ationatoo^Iftanb.
 
 2)a  biefe  Stbgabe  in  33erbinbung  mit  ben  anbern ©c^trierigfeiten  ftarf  genug  ift,  um  faft  a((e  9(ugtaufrf)ungen ju  Berl)inbern:  fo  würbe  aixä)  bie  3(uf^ebung  berfelben  fein
 iD|>fer  fein,  ober  hoä)  nur  ein  fei^r  geringe«  5)eficit  in  ben
@@ -3412,7 +3471,8 @@ alfL^ 186         „      „
 
 bieö  nmd)i  für  12000  D9^ 223,o       „      „
 
-■Die  33efteUungöfo[ten  be»  @eiftef*lav3y,  fo  nni'  bte (Srntefoften  bee  ^)iorfeuö  uub  bev  ©elfte  finb  bei  ^^leidH-iii ^cinereitvage  benen  in  ber  ^op^^ehpirti)[d}aft  gleid).
+■Die  33efteUungöfo[ten  be»  @eiftef*lav3y,  fo  nni'  bte
+(Srntefoften  bee  ^)iorfeuö  uub  bev  ©elfte  finb  bei  ^^leidH-iii ^cinereitvage  benen  in  ber  ^op^^ehpirti)[d}aft  gleid).
 
 j0rcifflbcnuirtl)rri)aft  auf  lOUOüO  Uli,  idoüou  12000  Dli
 
@@ -3422,7 +3482,8 @@ j0rcifflbcnuirtl)rri)aft  auf  lOUOüO  Uli,  idoüou  12000  Dli
 
 1^
 
-.5  ct^f5~- C3  —  .r=~
+.5  ct^f5~-
+C3  —  .r=~
 
 S5
 
@@ -3563,7 +3624,8 @@ ber  5).  A.  2B.  iine  210  :  126.
 
 X^ie  Soften,  lueld^e  ber  @ntfernuno(  angef)ören,  betragen in  ber  5).  %.  2S.  für  36000  om.  ^^üfer  mi  10  Ä^örnern (Ertrag  202,4  %\)l\\  ^-/s,  lücnn  bie  mittlere  (Entfernung  be» !?(rf"er§  vom  A^ofe  =  210  9fiut^en  ift.
 
-©iefe  Ä'üften  ne{)men  in  grabem  23erl^ältni§  mit  ber (Entfernung  ab  ober  §u;  fie  finb  atfo  für  126  Oiuf^en  ®nt=
+©iefe  Ä'üften  ne{)men  in  grabem  23erl^ältni§  mit  ber
+(Entfernung  ab  ober  §u;  fie  finb  atfo  für  126  Oiuf^en  ®nt=
 
 fernung   210  :   126  =  202,4  :  ^  X  202,4
 
@@ -3590,7 +3652,8 @@ an  erntefoften  64,i    x  ^/lo  =-     57,?       „       „
 
 Sei  210  9tutli.  mittlerer
 
-öiitfenuuig Jöei  I2e>  3{utf).  mittlerer
+öiitfenuuig
+Jöei  I2e>  3{utf).  mittlerer
 
 (Sntferiiung  merbeii  er-
 
@@ -3670,7 +3733,8 @@ für  10  jlörner mit  1  Äorn  änbert  fidi für  9  Äorner
 (201)
 1031,4
 
-Söenn  ^tuöfaat  unb  Biol^ertrag  ganj  in  .^crn  —  ben 'Bä)fi.  Roden  ju  l,«29i  Z^v.  &oib  gerechnet  —  bte  S(rbeit^= unb  a[(gemetnen  ^ulturfoften  aber  ^u  ^A  in  ^oxn  unb  ju V4  in  ©e(b  ausgebrücft  lüerben;  fo  entf^n-ingt  au»  bem ^^orfte^enben  fcigenbe  2abe[(e,  in  ber  bie  iBrücf)e  weg= ge(a[]en  ober  auögeglid)en  [inb.
+Söenn  ^tuöfaat  unb  Biol^ertrag  ganj  in  .^crn  —  ben
+'Bä)fi.  Roden  ju  l,«29i  Z^v.  &oib  gerechnet  —  bte  S(rbeit^= unb  a[(gemetnen  ^ulturfoften  aber  ^u  ^A  in  ^oxn  unb  ju V4  in  ©e(b  ausgebrücft  lüerben;  fo  entf^n-ingt  au»  bem ^^orfte^enben  fcigenbe  2abe[(e,  in  ber  bie  iBrücf)e  weg= ge(a[]en  ober  auögeglid)en  [inb.
 
 !i:t)üneii  I.
 
@@ -4451,7 +4515,8 @@ einem  gegebenen  @etreibe|)reife  ber  reichere  33cben  burrf)
 ^D^^eltüirt^f^aft,  ber  ärmere  Beben  bnrd)  2)reifelbertt?irtf)= fc^aft  ^ö^er  genufit  lüirb :  ha'$  eä  a(fo  t^cKig  fonfequent  fein fönnte,  toenn  in  einer  ©egenb,  bie  benfefben  ©etreibeprei^,
 aber  33oben  öon  üerfd)iebetter  ?S"ru(^tbar!eit  l^at,  Äo|)^'»e(=  unb
 2)reifelberlt)irt'^fd)aften  neben  einanber  beftelien.  @o  ift  g.  23. für  ben  %)m^  i^on  1  Sl^Ir.  für  ben  ©c^effel  Moden  bie Sanbrente  beiber  Sßirt^f(^aft§arten  im  ®lei(!)geit)ic^t,  luenn ber  3(cfer  ben  JReic^t^um  '^at,  ber  in  ber  M.  2B.  6,3,  in  ber 2).  %.  2ß.  5,3  Corner  hervorbringt,  unb  in  biefem  S'aCfe  ift es  glei(^gültig,  lüelc^e  3ßirt^fd)aftgart  fiier  betrieben  wirb; aber  jeber  Beben  I;i3t)ern  (?rtrag§  mu^  burd)  ^.  SS.,  jeber Beben  niebern  Örtragg  burd)  5).  ?5-  3ß.  genuM  n)erben.
-SRun  ift  aber  ber  0^eid)t'^um  be8  Bobenä  eine  üeränberlic^e ©rö^e  unb  fte^t  me^r  ober  lüeniger  in  ber  ©ematt  be§ Sanbtt)irtl;§.  ©g  fann  alfo  anä)  bann,  lüenn  bie  ®etreibe=
+SRun  ift  aber  ber  0^eid)t'^um  be8  Bobenä  eine  üeränberlic^e ©rö^e  unb  fte^t  me^r  ober  lüeniger  in  ber  ©ematt  be§
+Sanbtt)irtl;§.  ©g  fann  alfo  anä)  bann,  lüenn  bie  ®etreibe=
 greife  fid)  gleid)  bleiben,   burd)  bie  Bermebrung  beg  Bobem
 
 reicf)t6um0  a((ein,  ein  f)c^ereß  2ß{rtbid)aft0)t)ftem  auf  bem= jelben  @utc  jwecfmcifjioi  imb  nüt3(trf)  werben.
@@ -4486,9 +4551,11 @@ biefen  *'^Mtnft  fon|eqitent  fein  nnirbe.
 
 .^^ier  ift  bie  5(u[v3abe,  ben  ©elberhMg  ber  üerfd)iebenen 3öirtbfcf)att5it)[teme  für  3[eid}cn  ^Svhen  mit  gteii^em  0?etdi= tl)nm,  unter  ber  33ebingung,  ba\i  bie  5lßtrtbfd)aften  im bel)arrenben  Buftanb  bleiben,  fennen  p  lernen  unb  ^u  »er= v3letd)en;  unb  erft  bann,  irenn  biefe  3(nfaiabe  geleft  ift,  fann bie  ^rage:  unter  iueld)en  -^Ber^^ältniffen  unb  bi§i  §u  ttiel^em (^rabe  tk  23ereid)erun3  beg  33obeng  t'crtl;etl^aft  fei,  ^ur ■^pxad)e  femmen  unb  einer  ?öfung  entgegen  fe^en.
 
-Itm  aber  unfere  Unterfud)ung  beginnen  ju  fennen,  mufete irgenb  ein  (Ertrag  be§  ^obene  gum  ®runbe  gelegt  irerben, unb  um  \}on  bem,  umö  fid)  in  ber  SÖirflicftfeit  al^  ber 2)urd)fd)nittyertrag  ganjer  ''^.H-üinujen  ergibt,  nid)t  ju  n^eit abgunu'icben,  ^abe  id)  für  bcn  ifolirten  ©taat  ben  Ertrag  gu 8  c^crnern  angenommen,  ©enug,  für  tk  un§  öorliegenbe V^lufgabe  mu§  bie  5lnnal)me  beä  (*rtragg  oon  8  hörnern  al§ mit  ber  ^onfequeng  üerträgltdi  unb  übereinftimmenb  16etrad)tet ir>  erben.
+Itm  aber  unfere  Unterfud)ung  beginnen  ju  fennen,  mufete irgenb  ein  (Ertrag  be§  ^obene  gum  ®runbe  gelegt  irerben, unb  um  \}on  bem,  umö  fid)  in  ber  SÖirflicftfeit  al^  ber 2)urd)fd)nittyertrag  ganjer  ''^.H-üinujen  ergibt,  nid)t  ju  n^eit abgunu'icben,  ^abe  id)  für  bcn  ifolirten  ©taat  ben  Ertrag  gu 8  c^crnern  angenommen,  ©enug,  für  tk  un§  öorliegenbe
+V^lufgabe  mu§  bie  5lnnal)me  beä  (*rtragg  oon  8  hörnern  al§ mit  ber  ^onfequeng  üerträgltdi  unb  übereinftimmenb  16etrad)tet ir>  erben.
 
-(ä"ö  fann  bemnad^  in  bem  ifoltrten  Staat  fein  anberer Grtrag  al§  ber  i?on  8  .hörnern  [tattfinben,  unb  wenn  benno(^ in  ben  oorftebenben  ^abeffen  für  biefen  ^oben  (5rtrag§ftufen tum  5  bis  10  hörnern  angefül;rt  unb  in  23etra(ibt  gebogen
+(ä"ö  fann  bemnad^  in  bem  ifoltrten  Staat  fein  anberer
+Grtrag  al§  ber  i?on  8  .hörnern  [tattfinben,  unb  wenn  benno(^ in  ben  oorftebenben  ^abeffen  für  biefen  ^oben  (5rtrag§ftufen tum  5  bis  10  hörnern  angefül;rt  unb  in  23etra(ibt  gebogen
 finb;   fo  forbert  bie»  eine  (Erläuterung.
 
 \2S
@@ -4615,11 +4682,13 @@ erft  hei  einem  fe^r  t;or;en  Äorn^n'eig  hk  5(b|d;affung  ber
 ^rad;e  t)LH-tI;cill;aft  fein  fönnen:  benn  luenn  and)  bie  yer= meierte  ^^'(rbeit  bnrd)  p^ere  ^Preife  balb  he^a^t  luirb,  fo  ift iioä)  ber  üerminberte  (Ertrag  be§  Söinterfornö  üon  fo  grofiem (äinflu^  auf  ben  Sieinertrag,  ba\i  ber  nergröfserte  Ä'ornbau, etiua  big  ^ur  ^älfte  ber  ganzen  %lää)e,  biefen  ^erluft  nur
 |d;n)er  unb  nur  hei  fefjr  boI;en  ^^'orn|.n-eifen  unrb  becfen  fönnen.
 
-^ev  ^exihi  beg  gewonnenen  3}ie!^futterg  fann  aber  unter SSerl^ältniffen,  wie  fie  im  ifolirten  @taat  ftattfinben,  wo nämlid)  wegen  ber  Ä'onfurrcnj  ber  unfultiinrten  ©egenben tie  ■'J)reife  ber  58ie^probufte  fo  niebrig  finb,  ha^  hie  3Sief)= juc^t  —  wie  hie  ^-olge  ergeben  wirb  —  t[;eilg  eine  fe^r geringe,  f^eilö  gar  feine  Sanbrente  abwirft,  ^ur  2)ec!ung jeneg  33erlufteö  nur  wenig  beitragen,
+^ev  ^exihi  beg  gewonnenen  3}ie!^futterg  fann  aber  unter
+SSerl^ältniffen,  wie  fie  im  ifolirten  @taat  ftattfinben,  wo nämlid)  wegen  ber  Ä'onfurrcnj  ber  unfultiinrten  ©egenben tie  ■'J)reife  ber  58ie^probufte  fo  niebrig  finb,  ha^  hie  3Sief)= juc^t  —  wie  hie  ^-olge  ergeben  wirb  —  t[;eilg  eine  fe^r geringe,  f^eilö  gar  feine  Sanbrente  abwirft,  ^ur  2)ec!ung jeneg  33erlufteö  nur  wenig  beitragen,
 
 Betrad)ten  wir  aber  einen  5Boben  uon  fe^r  ^ol^er  %vnö^i' barfeit,  fo  anbern  fid;  biefe  23er^ältniffe  gar  fefjr.
 
-9)lit  ber  fteigenben  2)ungfraft  beg  $trferg  fteigt  ber Äornerertrag  big  ^n  einem  gewiffen  ^unft.
+9)lit  ber  fteigenben  2)ungfraft  beg  $trferg  fteigt  ber
+Äornerertrag  big  ^n  einem  gewiffen  ^unft.
 
 2)ie  (Steigerung  beg  ^ornertragg  fann  aber  nic^t  wie bie  ber  ©ungfraft  unbegrenzt  fein;  fie  finbet  biefe  ©renje
 inelme^r  in  ber  ^catur  ber  ^Pflanje,   hie  anä)  beim  größten
@@ -4741,14 +4810,16 @@ famen,  in  i^ergleicf)ung  mit  ber  .^(eeauöfaat  jur  26eibe;
 4)  bie  Äüften  beö  3lbfaBrcug  beg  au§  bem  ©rünfutter
 er[j:i(gteit  T^ungg  —  melrf)e  beim  ^ßeibegaug  ganj erj^Hirt  werben.
 
-2)ie  bur^  bie  (StaKfütterung  i^erurfac^ten  Soften  finb nid)t  unbebeiitenb,  unb  nur  auf  einem  8oben  lu^n  f^o'^em 2ßert^  mirb  ber  erweiterte  .^'crnbau  unb  hau  uermel;rte SSief)[utter  biefe  Soften  teden  unb  überwiegen  fönnen.
+2)ie  bur^  bie  (StaKfütterung  i^erurfac^ten  Soften  finb nid)t  unbebeiitenb,  unb  nur  auf  einem  8oben  lu^n  f^o'^em 2ßert^  mirb  ber  erweiterte  .^'crnbau  unb  hau  uermel;rte
+SSief)[utter  biefe  Soften  teden  unb  überwiegen  fönnen.
 
 @in  iBoben  fon  geringer  grud)tbavfeit  fann  biefe  itcften ni^t  wieber  bejablen,  unb  für  einen  fcld^en  33'i:ben  wirb biefe  2öirt^fc{)aft  um  fo  nerberblidjer,  aU  bie  erwartete  ?5utter= unb  2)ungi?erme^rung  in  eine  SSerminberung  umf^Iägt;  iubem  hk  g-utterfräuter  "^ier  gan^  uerfagen,  einen  uod)  gerin= gern  Ertrag  al§  ber  SBeibeflee  unb  hk  Sßeibegräfer  geben, unb  faum  hk  .Soften  be§  üerwanbteu  (Eameng  erfe^en.
 
 3n  einer  .^o|3|3eIwirt!^f($aft  wn  10  Äornern  (Ertrag  f)at
 ber  535  JRut^en  Dom  .pofe  entfernte  3lc!er  naä)  §  11  nod) bie  .^ätfte  be§  SÖert!)§  »on  bem  am  .-f)üfe  liegenben  'tiefer.
 
-3n  ber  mit  ©tallfütterung  tierbunbenen  ?'?ru(btwecbfe(= wirt^fd}aft  werben  bk  5lrbeiten,  beren  ©röfse  in  grabem SSer^ältni^  mit  ber  Entfernung  t»om  S^ofe  ftebeu,  uämlirf) ha^  Einfahren  ber  gelbfrücBte  unb  ba§  5lbfa^ren  beg  3)ungg,
+3n  ber  mit  ©tallfütterung  tierbunbenen  ?'?ru(btwecbfe(= wirt^fd}aft  werben  bk  5lrbeiten,  beren  ©röfse  in  grabem
+SSer^ältni^  mit  ber  Entfernung  t»om  S^ofe  ftebeu,  uämlirf) ha^  Einfahren  ber  gelbfrücBte  unb  ba§  5lbfa^ren  beg  3)ungg,
 flu^erorbcntlid)    terme^rt.     3Senu   man  f)ierüber   eine   eben
 
 I
@@ -5391,7 +5462,8 @@ ai       X       t-       ii           ic
 
 ??
 
-(5§  t[t  5itt»crberft  ju  bemerfen,  Ki^  ber  drtrag  be§ Sßtnterferng  in  3?e(c^ieu  mit  bem  (Srtrav3e,  ben  ber  Setzen
+(5§  t[t  5itt»crberft  ju  bemerfen,  Ki^  ber  drtrag  be§
+Sßtnterferng  in  3?e(c^ieu  mit  bem  (Srtrav3e,  ben  ber  Setzen
 ju  ü.  im  "^urt^irf)!!!!!  v3egeBen  'bat,   faft  c^enau  jufaramen^
 
 f
@@ -5438,9 +5510,11 @@ mit  ber  3Sirf Iid;feit  gu  üerg(eid)en,  unb  fte  babur(|i  gu  berid;tigen
 
 bie  5ßioüiujen
 
-©röjje Dä'Jeiten
+©röjje
+Dä'Jeiten
 
-3  a  1)1  bei-(ghnüot)ner
+3  a  1)1  bei-
+(ghnüot)ner
 
 (£imv>o[)nei' auf  ber naileile
 
@@ -5584,7 +5658,8 @@ It^iiiieu  I.  IQ
 finbet,  flar  über|(^auet,  unb  baä  innere  2i$e|en  beg  8anb=
 baueg  3UDLU-  erfor|d;t  I)at.
 
-iDie»  mag  ferner  erflären,  icarum  bie  '^(nfe^ung  üon ÄDlontften  aug  Belgien  unb  ber  ^^fal§  faft  immer  unvglücflic^e ^efultate  geliefert  l^at:  man  ga6  i^nen  in  ber  ^egel  einen Stoben,  wo  tie  g'^rtfü^rung  i^rer  ^eimatf)(ic^en  2Öirtl;fc^aft eine  Sl^or'^eit  mar,  mo  fie  üerberben  mußten,  menn  fie  ntcfct gur  IanbüWid;en  3Sirtl)f(i)aft  übergingen  —  unb  fo  mürbe  i^r
+iDie»  mag  ferner  erflären,  icarum  bie  '^(nfe^ung  üon
+ÄDlontften  aug  Belgien  unb  ber  ^^fal§  faft  immer  unvglücflic^e ^efultate  geliefert  l^at:  man  ga6  i^nen  in  ber  ^egel  einen Stoben,  wo  tie  g'^rtfü^rung  i^rer  ^eimatf)(ic^en  2Öirtl;fc^aft eine  Sl^or'^eit  mar,  mo  fie  üerberben  mußten,  menn  fie  ntcfct gur  IanbüWid;en  3Sirtl)f(i)aft  übergingen  —  unb  fo  mürbe  i^r
 33ei||3iel,  anftvttt  jur  9fiarf)eiferung  ju  reijen,  eine  SBarnung
 gegen  alle  ^Steuerungen,
 
@@ -5624,7 +5699,9 @@ eine  Sanbrente  »on 854,3       „       „
 2)ie  Beigen  erreid)en  bieg  j)iefultat  baburdi,  ba^  fie
 
 1)  ben  Ake,  alg  bie  wic^tigfte  bungerjeugenbe  ©ruci^t,
-in  einen  eben  fo  reid)en  Boben  bringen,  alg  bag Sßinterforn  felbft,  wäbrenb  bie  '?3iecflenburger  i^re SBeibe  nur  in  feiere  (Sd)läge  nel;men,  bie  burc^  brei .^ornfaaten  bereitg  einen  großen  2;^eil  il)reg  ?Heid}' tbumß  i^erloren  t;abeu;
+in  einen  eben  fo  reid)en  Boben  bringen,  alg  bag
+Sßinterforn  felbft,  wäbrenb  bie  '?3iecflenburger  i^re
+SBeibe  nur  in  feiere  (Sd)läge  nel;men,  bie  burc^  brei .^ornfaaten  bereitg  einen  großen  2;^eil  il)reg  ?Heid}' tbumß  i^erloren  t;abeu;
 
 2)  ba'^  [ie  ben  Älee  nid^t  com  S>ieb  abreiben  laffen,
 iroburd)  fcnft  eine  big  faft  auf  bie  .pälfte  oerminberte
@@ -5789,7 +5866,8 @@ mü^te  ber  JReic^f^um  be8  23oben§  in  ^Belgien  eben  fo  )xiixU fam  fein
 mel6)e§>  bem  ,f (eeirucftg  eiel  günfttvjer  ift,  f)aii|3tfäd)(td)  aber
 haxin,  ha'^  irir  xf)n  in  9Jcecf(ettburg  ablüeiben  unb  gertreten (äffen,  wä^renb  berfelbe  in  ^Belgien  ßüiti  SSiel^tritt  ntrf)t geftört,  fottbern  regelmäßig  abgemäl^et  tt?irb.
 
-2ßenn  man  non  bem  Ertrage  bee  ©etreibeg  nnb  ber Kartoffeln  iie  9(uäfaat  abgießt,  unb  ben  ^ierauö  ^er»Dr= gebenben  Ueberfd)u§  mit  ber  Summe  ber  auf  hie  ^robuftion berfelben  üerteanbten  ^Irbeitöfcften  Kergleic^t:  fc  ergibt  fi^ ^ieraug,  mie  üiel  ein  ^ö^e^el  von  jebem  biefer  ©etoäc^fe  an 5(rbeit§fDften  (atfo  mit  3(ugf^(u§  ber  atfgemeinen  Ku(tur= foften)  erforbert  f)at.
+2ßenn  man  non  bem  Ertrage  bee  ©etreibeg  nnb  ber
+Kartoffeln  iie  9(uäfaat  abgießt,  unb  ben  ^ierauö  ^er»Dr= gebenben  Ueberfd)u§  mit  ber  Summe  ber  auf  hie  ^robuftion berfelben  üerteanbten  ^Irbeitöfcften  Kergleic^t:  fc  ergibt  fi^ ^ieraug,  mie  üiel  ein  ^ö^e^el  von  jebem  biefer  ©etoäc^fe  an 5(rbeit§fDften  (atfo  mit  3(ugf^(u§  ber  atfgemeinen  Ku(tur= foften)  erforbert  f)at.
 
 DJieine  iöeredmungeu  geben  t)ierüber  folgenbe  9^efu(tatc :
 
@@ -5893,7 +5971,8 @@ b.  ber  ©ungirertl^,
 
 c.  bte  2:ranöpDrtfo[ten  biefer  Qf)emö)\e,  öon  bem  Orte t^rer  ©rgeupng  bt§  gum  ^arft^^Iah.
 
-@tne  forgfältige  Prüfung  uub  i?erg(eid)enbe  33ered)nuttg Bat  mtcf)  überjeugt,  ha^  anä)  in  ^Belgien  ber  SWeinertrag  »om 3Ste^,  unb  dfo  aucb  ber  gutterirertf)  ber  i^om  3Siet)  L^ergelir^ ten  ©eträ^fe  ni&jt  bebeutenb  tft,  unb  bafi  ber  größere  2:f)et[
+@tne  forgfältige  Prüfung  uub  i?erg(eid)enbe  33ered)nuttg
+Bat  mtcf)  überjeugt,  ha^  anä)  in  ^Belgien  ber  SWeinertrag  »om 3Ste^,  unb  dfo  aucb  ber  gutterirertf)  ber  i^om  3Siet)  L^ergelir^ ten  ©eträ^fe  ni&jt  bebeutenb  tft,  unb  bafi  ber  größere  2:f)et[
 be0  I)o^en  ?D?arft|?retfeg,  ben  biefc  @en)äcf)fe  in  ^Belgien
 baben,  aue  bem  l^ol^en  Sßertt),  ben  ber  2)ung  in  biefem  ganbc ^at,  entfi^rtngt.
 
@@ -6014,7 +6093,8 @@ ber  Äarteffeln  12  "iblr.,  unb  burd)  bie  be^  Äleel^euey  GO  'Iblr.
 boc^  md)t  in  ^tnret(^enbei-  O^^envge  üor^anben  ift,  [eine  3u= flu(^t  ntrf)t  jur  ^örnerfütterung,  fonbern  jum  5Inbau  ber ?vuttergewäd)fe  nehmen  mu§.  5)a  nun  biefe  ?5uttergett)ä(^[e in  feinem  anbevn  2ßirtl;[t^aftg[l}[tem  fo  mo^Ifeil  erzeugt  werben fimncn,  alQ  in  ber  grud)tnied)[ehü{rtB[c[)aft ;  ']o  folgt  ^ierauS ferner,  ba^  biefe  ©üter  einen  fcUtcn  Il^cil  ifirer  5lcferfläd)e, ber  l)inreic^enb  ift,  ba§  nöt^ige  2ßinterfutter  an  ^)eu,  J^ar= toffeln  n.  f.  n\  ^u  liefern,  in  %.  5®.  ^.  legen  muffen, luenn  and)  ber  (^^etreibe^>rei§  nid;t  bie  i^b^c  unb  ber  Mex nicf)t  ben  @rab  »on  <yruc^ilBarfeit  erlangt  l;at,  wo  biefe
 Sßirt^|(^aft§art  für  bie   ganje  5Iderfläd}e  jnjecfmä^ig  wäre.
 
-5lber  nur  auf  reichem  SSoben  mirb  bie  '^rDbuftion  ber 'Jnttergeiüä^fe  wol^tfeil;  auf  armem  33üben  üerfagt  ber  ^lee gang,  unb  hie  Kartoffeln  geben  einen  fo  geringen  förtrag,
+5lber  nur  auf  reichem  SSoben  mirb  bie  '^rDbuftion  ber
+'Jnttergeiüä^fe  wol^tfeil;  auf  armem  33üben  üerfagt  ber  ^lee gang,  unb  hie  Kartoffeln  geben  einen  fo  geringen  förtrag,
 ha"^  i^re  ^Probuftion  lei^t  ba^  2)ü|J|3elte  oon  bem  foftet,
 voa§>  mir  t)ier  bafür  Bered)net  l;aben.
 
@@ -6062,7 +6142,8 @@ ernäf)rt  wirb  aU  bie  ©tallfut},  \velä)e  ^ßorgüge  bleiben bann  nod; 
 
 T'ie  gleid)mä^ig  reid)Ii(!^e  Unterl;altung  beß  5Bte^e§ lüä^renb  be§  ganzen  ^af)re£i  ift  luni  ber  größten  5i?i^tig!e{t. iöei  ber  ©ommerftalffütterung  ift  biefe  ©teic^nm^igfeit, menn  nur  ©rünfutter  in  binreid)enber  931enge  ücrtianben ift,  leid)t  ju  erreid)en.  23ei  ber  Slßeibciuirt^fchaft  ift  hie^ aber  mit  großem  Sd)iinerigfeiten  r»erbunben:  benn  in  ben 'DJionaten  ^Tm  unb  3uni  ift  ber  2:\^ac^Stbum  bee  ®rafe§ fo  lebhaft,  ha'B  ha^  25iel;  nid^t  aUeö  üer3cl)ren  fann,  fonbern einen  'Jl[)eii  beffelben  in  <!^atme  fd)ie^en  läf^t,  wät;renb  in ben  5)ionaten  ^nli  unb  iJfuguft  ber  (^iraSunid^e  nad)(äf3t, unb  ha^  3Sie^  bann  in  ber  'Kegel  ?3iangel  leibet,  luenn  eS auf  hie  ©reefc^weiben  allein  angeiinefen  ift.
 
-Um  biefem  Ue&et  abgu^elfen,  müßte  man  in  ben  9)]cnaten Suli  unb  Oiuguft  Den  3ett  ju  3eit  fi^il^e  Söetbe  auf  einmal gemalten  SSiefen  unb  auf  ber  ^(eeftcppet  einräumen  fonnen ;
+Um  biefem  Ue&et  abgu^elfen,  müßte  man  in  ben  9)]cnaten
+Suli  unb  Oiuguft  Den  3ett  ju  3eit  fi^il^e  Söetbe  auf  einmal gemalten  SSiefen  unb  auf  ber  ^(eeftcppet  einräumen  fonnen ;
 ober  man  mü|te  jur  5(u&f)ülfe  eini^eg  ©rünfuttev  nacf)  ber
 SBetbe  fahren.
 
@@ -6093,7 +6174,8 @@ gefegt  bleibt,  b.  i.  je  [^äter  ber  Umbruch  bei  2)ree|d)e§  erfolgt.
 
 ^Inbererfeitö  finb  aber  mit  ber  ^tallfütterung  wefentlid) unb  unjertrennlid)  -^trbeitcn  unb  .Heften  tterbunben,  bie  bei ber  3Beibewirtf)1c^aft  nit^t  ftattfinben,  al§  ©inbolen  beö ©rünfutterC',  3(bfat)ren  beö  im  ©onuner  im  'Stall  gemachten 2)ung§  u.  m.  a.
 
-Ob  nun  ©tallfütterung  ober  5Beibewirtl)f($aft  i^ort^eil-Ijafter  fei,  ^ängt  gan^  bafon  ab,  ob  ber  SÖert^  beö  burd; bie  (Stallfütterung  mel^r  gewonnenen  ?^utter§  unb  ©ung§ größer  ober  geringer  fei  al§  ber  33etrag  ber  .Soften,  bie bmä)  bie  ©tallfütterung  üerurfac^t  werben.
+Ob  nun  ©tallfütterung  ober  5Beibewirtl)f($aft  i^ort^eil-
+Ijafter  fei,  ^ängt  gan^  bafon  ab,  ob  ber  SÖert^  beö  burd; bie  (Stallfütterung  mel^r  gewonnenen  ?^utter§  unb  ©ung§ größer  ober  geringer  fei  al§  ber  33etrag  ber  .Soften,  bie bmä)  bie  ©tallfütterung  üerurfac^t  werben.
 
 S'ieö  ift  aber  wieber  abhängig  uon  bem  großem  ober geringern  '"].H-eig,  ben  bai  %uttex  unb  ber  ^ung  baben,  unb fo  fe^en  wir  aud)  bier,  ba^  ber  %)uii  ber  lanbwirtl;fcbaft= lid)en  ''^'»robufte  neben  bem  9^ei^tbum  be§  Sobenö  am  (änbe barüber  entfd)eibet,  oh,  wann  unb  wo  bie  (StaÖfütterung ben  3}or3ug  üor  ber  5Sse{bewirtl)fd)aft  ^abe.
 
@@ -6141,7 +6223,8 @@ biefe  fommen  in  biejenigen  ©d^täge,  bie  ben  f)Drf)[ten 9fteici)tfinm  c
 
 ficationen  fällig,  inbem  eine  ber  darafteriftifdcn  (Jigcnfcbaften
 beg  einen  ©t)ftem^  anfgeo|?fert  nnb  bafür  eine  Cvigen[daft
-beö  anbern  ©ttftemg  aufgenommen  merben  fann.  (5^  ent= [te^en  babnrrf)  gemifd)te  ^."ßirtbfdaften,  bie  in  ber  '?3cittc ^n)ifrf)en  ben  reinen  Ahmten  [telien  nnb  ben  Uebergang  ihmi ber  einen  jur  anbern  ^^orm  bilben.
+beö  anbern  ©ttftemg  aufgenommen  merben  fann.  (5^  ent=
+[te^en  babnrrf)  gemifd)te  ^."ßirtbfdaften,  bie  in  ber  '?3cittc ^n)ifrf)en  ben  reinen  Ahmten  [telien  nnb  ben  Uebergang  ihmi ber  einen  jur  anbern  ^^orm  bilben.
 
 166
 
@@ -6155,10 +6238,12 @@ etiüa  ade  9  3a^re,  einmal  aufbricht,  oBne  S^üngnnci
 ein  \\iax  Äorn|aaten  baüon  nimmt,  unb  bann  wieber
 §ur  ^eibe  nieberlegt.
 
-Diefe  2ßirtf)ld)aft  üertrenbet  bie  Soften  ber  ^ree[c^= Bearbeitung  -  bie  bmä)  bie  .f ornernten  »ieffeiAt  mä)i  he-^a^lt  werben  —  um  burc^  bai  geerntete  @trül^  einen  2)ung= 5ufd)u^  für  ba^  eigent(id)e  Qtcfertanb  ju  er^ften,  unb  um bie  SBetbe  ju  tjer jungen.
+Diefe  2ßirtf)ld)aft  üertrenbet  bie  Soften  ber  ^ree[c^=
+Bearbeitung  -  bie  bmä)  bie  .f ornernten  »ieffeiAt  mä)i  he-^a^lt  werben  —  um  burc^  bai  geerntete  @trül^  einen  2)ung= 5ufd)u^  für  ba^  eigent(id)e  Qtcfertanb  ju  er^ften,  unb  um bie  SBetbe  ju  tjer jungen.
 
 3)  ÄD|)|3e(wirtf)i(^aften,  bie  in  einer  l'^rotation  neben  ber
-2)ree[^brad)e  ncd)  eine  9Mrbebrad)e  t)aben,  unb  bann ba§  Sanb  länger  al8  brei  3ctf)re  jur  SBeibe  Hegen (äffen,  ©ine  foId;e  Sßirt^f^aft  ift  bie  12fc^(ägtge  Ä.
+2)ree[^brad)e  ncd)  eine  9Mrbebrad)e  t)aben,  unb  bann ba§  Sanb  länger  al8  brei  3ctf)re  jur  SBeibe  Hegen
+(äffen,  ©ine  foId;e  Sßirt^f^aft  ift  bie  12fc^(ägtge  Ä.
 5ß.  mit  fotgenber  ^^ruc^tfolge:  1)  3)ree|d)brac^e,  2)
 SBinterfcrn,  3)  ©ommerforn,  4)  9)lürbebrad)e ,  5) ^ßinterforn,  6)  «Scmmerforn,  7)  ©ommerforn,  8)  hii
 12)  SBeibe.  2)tefe  2öirtf)fd)aft  trägt  noä)  bie  ©|?uren
@@ -6184,7 +6269,8 @@ Die  angeführten  93lcb{ficatipnen  ergeben  )i6)  fc^on  bann, irenn  and)  bi
 
 ,  168
 
-3öir  I;aben  im  §  14  gefctjen,  ha\^  in  unferm  ifoürten Staat  bie  T*.  ^)1\  fcf)on  bei  bem  ^Preifc  ßon  0,470  St)Ir. für  bcn  Srf)fl.  'Kocfen  betrieben  werben  tann,  unb  ba^  erft bei  einem  'J.^reiic,  ber  l}p^er  al8  0,Gr.5  -Il)tr.  fiir  ben  Sd)fl.
+3öir  I;aben  im  §  14  gefctjen,  ha\^  in  unferm  ifoürten
+Staat  bie  T*.  ^)1\  fcf)on  bei  bem  ^Preifc  ßon  0,470  St)Ir. für  bcn  Srf)fl.  'Kocfen  betrieben  werben  tann,  unb  ba^  erft bei  einem  'J.^reiic,  ber  l}p^er  al8  0,Gr.5  -Il)tr.  fiir  ben  Sd)fl.
 ift,  bie  .^.  59.  einen  v3rc|3ern  ^"Keinertrag  gibt  als  bie  T.  5B.
 ©äbe  C0  nun  feine  anbern  ale  bie  reinen  3[Öirtt}l'd)aft5fcrmen, [0  nnirbe  ber  'Steter  bei  ton  ^})reifen,  bie  jicifcfeen  ü,47n  Zhlx. unb  0,665  j?I)lr.  liegen,  nur  bnrcb  T.  5i^.  genuM  werben fcnnen,  iDäl)renb  I)ier  büd;  )(i)on  eine  [tariere  "I)unger5eugung, alö  bie  reine  2).  2S.  liefert,  i^ortbeilbaft  wirb,  wenn  biefe nur  mit  minbern  Soften  ale  bei  ber  reinen  Ä.  S.  bewirft werben  fann  —  we(ct)ee  beibeg  burcb  bie  gemtfcbten  Sßirtb= fd^aften  gef^ief)t.
 
@@ -6207,7 +6293,8 @@ enblicb  $ur  reinen  Ä.  2ß.  übergel^t.
 
 Stber  aud)  hier  wirb,  wenn  bie  beiben  genannten  'J)cten§en fortwäbrenb  wac^fen,  nur  ein  augenb(icflid)e^  33erweilen, fein  Stuben  unb  Sebarren  ftattfinben.
 
-Die  3Birt^fd)aft  gu  ber  ©ungfraft  gelangt,  ba^  bie  33rarf)e feine  ftärfere  X^üngung  erträgt,  wirb  hei  noä)  mefir  fteigenbem  3tei^t^um  ben  entbehrlichen  2)ung  ^ur  58ebüngung  beö ^Jiac^fcf)lag§,  b.  i.  bee  britten  Ä'ornfcl)lage§,  in  welchen  ber Älee  gefäet  wirb,  t>crwenben.  T'er  Älee,  weld)er  fonft  in ben  magerften  '^(rfer  fani,  erf)ält  nun  einen  reichen  Soben, weld)er  nad)  öcflenbeten  2ßeibejal)rcn  in  ber  ^Brad^e  entweber gar  nid}t  ober  büä)  nur  fd)Wad)  gebüngt  werben  barf,  ^abm&i  wirb  bann  ber  3:l)eil  bee  'i']ad)fd)(agß,  ber  gebüngt werben  fann,  in  einem  von  Umlauf  ju  Umlauf  ferftärftcn Tla^e  t>ergröf3ert,  hii^  aud)  biefe  iBerwenbung  be8  ©ung6 ibr  3icl  erreid)t  ^at.  1)16  fernere  Steigerung  beS  J)teid)tf)umi? fü^rt  bann  bie  iJIbfd)affung  ber  iPradbe  herbei,  unb  mit  ber=
+Die  3Birt^fd)aft  gu  ber  ©ungfraft  gelangt,  ba^  bie  33rarf)e feine  ftärfere  X^üngung  erträgt,  wirb  hei  noä)  mefir  fteigenbem  3tei^t^um  ben  entbehrlichen  2)ung  ^ur  58ebüngung  beö ^Jiac^fcf)lag§,  b.  i.  bee  britten  Ä'ornfcl)lage§,  in  welchen  ber Älee  gefäet  wirb,  t>crwenben.  T'er  Älee,  weld)er  fonft  in ben  magerften  '^(rfer  fani,  erf)ält  nun  einen  reichen  Soben, weld)er  nad)  öcflenbeten  2ßeibejal)rcn  in  ber  ^Brad^e  entweber gar  nid}t  ober  büä)  nur  fd)Wad)  gebüngt  werben  barf,  ^abm&i  wirb  bann  ber  3:l)eil  bee  'i']ad)fd)(agß,  ber  gebüngt werben  fann,  in  einem  von  Umlauf  ju  Umlauf  ferftärftcn
+Tla^e  t>ergröf3ert,  hii^  aud)  biefe  iBerwenbung  be8  ©ung6 ibr  3icl  erreid)t  ^at.  1)16  fernere  Steigerung  beS  J)teid)tf)umi? fü^rt  bann  bie  iJIbfd)affung  ber  iPradbe  herbei,  unb  mit  ber=
 
 fcl&en    üer[d)iümbct  ^ugleid)    bk  Stßppelmxi\^\ä)a\t,   mb  bie
 ^rud^tit)ec^fe(irirtt)|rf)aft  tritt  an  tt)re  «Stede.
@@ -6226,7 +6313,8 @@ SSir  Baben  bei  unfern  llnterfurf^unc^en  jwar  5Bcben  üon rerfd)iebenen  *
 öcn  einer  unb  berfelben  pf)tt|ilcbeu  33efcbaffenbeit  vor  3(ugen
 gebabt.  3n  ber  SBirfItcbfeit  finben  nnr  bavgegen  faft  auf febem  &nk  ^oben  i^cn  r»erfd)iebener  CuaÜtät  'cor.  2)er 3wecf  biefer  2d)rift  erlaubt  eö  feineen^ev^g,  bierauf  ttjeiter einzugeben;  aber  einleucbtenb  mu§  es  fein,  n^ie  ccmpltfirt  bie 9(ufgabe  ber  ?S^aU  beg  2ßirtbfrf)aft»ft)ftemg  wirb,  wenn  33er= fd^ieben^eit  im  ?Reic!^tbum  be§  31(fer§,  5ßerfc^tebenbeit  in  ber £^ua(ität  be^  33cbeng,  neben  ber  ung(eid)en  Entfernung  beö 9(cfer§  fem  S^üj^  auf  einem  unb  bemielben  ©nte  5ufammen= treffen;  einleud^tenb  mu^  ey  fein,  ha^  wie  fcKenbet  aucb einft  bie  Z'i)zcxie  ber  2anbwirtbfct)aft  ba  ftel^en  möge,  bennod) bagi  @efd)äft  be§  Sanbwirt^e,  wenn  er  niAt  bltnber  5la(i)= a^mer  fein,  fcnbern  fid)  ber  ©rünbe,  wonacb  er  l^anbctt, ftetö  bewu§t  fein  wi((,  niemale  med)antf^  werben  fann, fcnbern  immer  ein  crnflef^  unb  tiefes  «Stubium  feines  '3tanb= punfteg  unb  ber  iOer^viItniffe  ber  bürgerlid)en  ©efetlfc^aft erfcrbern  wirb.
 
-5Rad)bem  He  Unterfud)ungen  bi§  ju  biefem  ^.Mtnft  fDrt= gefübrt  finb,  fcnnen  wir  jeM  gu  bem  ifclirten  Staat,  unb gwar  jur  53eftimmung  ber  fi*  um  bie  Stabt  bilbenben Äreife  jurürffebren.
+5Rad)bem  He  Unterfud)ungen  bi§  ju  biefem  ^.Mtnft  fDrt= gefübrt  finb,  fcnnen  wir  jeM  gu  bem  ifclirten  Staat,  unb gwar  jur  53eftimmung  ber  fi*  um  bie  Stabt  bilbenben
+Äreife  jurürffebren.
 
 172
 
@@ -6271,7 +6359,8 @@ nun,  wie  l^od)  wirb  unter  ben  gegebenen  23er^ä(tniffen  ber
 
 2)er  ^Preiö  eineö  ?^aben  .^^oIge§  in  ber  (Stabt  fei  alfo unbefannt,  ober  gleid)  y  Sbaler.
 
-2)enfen  wir  uns  nun  eine  i^udienwalbuug  uon  lüOOOO ÜJKutb.  in  lOOÄaüeln  getbeilt,  woDon  jvibrlid>  eine  gebauen wirb:  fo  werben  wir  bei  einer  regelmäßigen  3:>ewirtl)fd)aftung eine  Äaüel  mit  einjährigen,  eine  Äaiu'l  mit  jweiiätirigen u.  f.  w.  biü  ^u  bunbertiäi)rigen  iBäumen  tjaben.
+2)enfen  wir  uns  nun  eine  i^udienwalbuug  uon  lüOOOO
+ÜJKutb.  in  lOOÄaüeln  getbeilt,  woDon  jvibrlid>  eine  gebauen wirb:  fo  werben  wir  bei  einer  regelmäßigen  3:>ewirtl)fd)aftung eine  Äaüel  mit  einjährigen,  eine  Äaiu'l  mit  jweiiätirigen u.  f.  w.  biü  ^u  bunbertiäi)rigen  iBäumen  tjaben.
 
 2)er  Qxtvac^  hev  c;efätlten  Äacel  |el  .     .     .  500  ^aben.
 2)ie    3iüi)d)ennui3ungen,    bte    baburd;    enti"tef)en,
@@ -6282,7 +6371,8 @@ möcjen  ebenfaüc'  betragen 500  gaben.
 
 (Summe  beö  (ärtragg  1000  gaben.
 
--Die  mit  ber  33eimrtt)id)aftung  biefer  gorft  uerbunbeueu Äoften,  alö  *,?lbmini[trationi:'=  über  ^(uffid^töfoften,  33eiamunv]
+-Die  mit  ber  33eimrtt)id)aftung  biefer  gorft  uerbunbeueu
+Äoften,  alö  *,?lbmini[trationi:'=  über  ^(uffid^töfoften,  33eiamunv]
 ober  i^epflau^uug  ber  abgel^oljten  Äaüel,  5iad)|)flanjung  ber
 ausgegangenen  ^äume  u.  f.  lr>.  woKen  wir  nad)  '^Ib^ug  ber Ühi^ung,  tie  bie  93ca[t  unb  tk  ^agb  liefern,  3U  500  %^lx. jäl)rlid)  anfd;lagen.
 
@@ -6441,7 +6531,8 @@ trägt:  @tabt:
 
 0  „ 7,2  „
 
-5)enfen  loir  un§  nun  für  einen  §(ugenb(icf,  ba§  hie (^rjeugung  be§  Brennt)ol5eg  in  ber  ©egenb  gefc^e^e,  wo ber  2$oben  feine  Sanbrente  gibt,  \o  ttjürbe  ber  ^reiS  beä ?^abeng  in  ber  'Btaht  felbft  55,g  3:^aler  betragen.  T'ie 33eirDl;ner  ber  nähern  ©egenben  lyürben  bann  aber  balb bemerfen,  ta"^  fie  i^ren  ^oben  burd;  bie  ^pol^fultur  f)bf)er nu^en  tonnten,  aU  burd;  ben  (^etreibebau ;  fie  tt)ürben  ta^
+5)enfen  loir  un§  nun  für  einen  §(ugenb(icf,  ba§  hie
+(^rjeugung  be§  Brennt)ol5eg  in  ber  ©egenb  gefc^e^e,  wo ber  2$oben  feine  Sanbrente  gibt,  \o  ttjürbe  ber  ^reiS  beä ?^abeng  in  ber  'Btaht  felbft  55,g  3:^aler  betragen.  T'ie 33eirDl;ner  ber  nähern  ©egenben  lyürben  bann  aber  balb bemerfen,  ta"^  fie  i^ren  ^oben  burd;  bie  ^pol^fultur  f)bf)er nu^en  tonnten,  aU  burd;  ben  (^etreibebau ;  fie  tt)ürben  ta^
 »^olj   ju  einem   niebrigern  ^Preife  liefern   unb  baburd)  bie
 
 entfernten  33en}cf)ner  be§  ifoltrtcn  Staatg  mit  i^rem  ^polg  oom 93hrfte  uerbrängen.  -Dieg  würbe  fo  fcrtgetjen,  bis  am  @nbe hk  i^oiiMtm,  §um  Siüecf  be§  33erfaufg  nad>  ber  8tabt,  auf bie  ber  (Stabt  gan§  na^e  gelegene  ©egenb,  üon  wo  ba§  ^dI§ am  Wü^lfeilften  geliefert  lüerben  fann,  bef^ränft  wäre.
@@ -6480,7 +6571,8 @@ SSenn  3.  53.  in  nnferm  ifclirten  Btaat,  bmä)  ©rfinbung ber  (Sparöfen
 
 @rftnbungen  unb  iBerbeffeninjjen  in  ber  ^^rcbufticn bringen  ehte  äBnIicfte  Sötrfuno;  n^te  tk  rerminberte  ^cn= lumttcn  bert'cr.
 
-Tet  5Berfa[fer  f)at  bei  ben  rorftebenben  33erecf?nun.-5eu über  bie  Acrftwirtblcbvift  hie  "^fnj^aben  über  hk  3(u§gaben  unb ben  (Srtrav3  nic^t  —  wie  Het^  hi  ben  iBeredjnunoien  über  tm '^(cferbau  ber  ^ail  rvax  —  viue  ber  SSirflid^feit  entnehmen fcnnen,  fcnbern  tie  3^b(en,  um  nur  bie  JRecbnung  beyvnnen ^u  fcnnen,  Uvicb  einer  Scbäfunj  annef)men  muffen,  (fine Unterfucbung,  tie  mit  Scbcimmgen  unb  §(nnabmen  beginnt, fann  aber,  felbt't  wenn  fte  [tcb  in  ben  Sc^Iüffen  unb  5c*(ge= rungen  fcnfequent  b(eibt,  nur  jeigen,  nite  für  fctcfee  '^(nnat)men ber  (Erfolg  lei,  nid)t  n?ie  berfelbe  in  ber  Sßirflicbfeit  ift.
+Tet  5Berfa[fer  f)at  bei  ben  rorftebenben  33erecf?nun.-5eu über  bie  Acrftwirtblcbvift  hie  "^fnj^aben  über  hk  3(u§gaben  unb ben  (Srtrav3  nic^t  —  wie  Het^  hi  ben  iBeredjnunoien  über  tm '^(cferbau  ber  ^ail  rvax  —  viue  ber  SSirflid^feit  entnehmen fcnnen,  fcnbern  tie  3^b(en,  um  nur  bie  JRecbnung  beyvnnen ^u  fcnnen,  Uvicb  einer  Scbäfunj  annef)men  muffen,  (fine
+Unterfucbung,  tie  mit  Scbcimmgen  unb  §(nnabmen  beginnt, fann  aber,  felbt't  wenn  fte  [tcb  in  ben  Sc^Iüffen  unb  5c*(ge= rungen  fcnfequent  b(eibt,  nur  jeigen,  nite  für  fctcfee  '^(nnat)men ber  (Erfolg  lei,  nid)t  n?ie  berfelbe  in  ber  Sßirflicbfeit  ift.
 
 ^ann  man  aber  tie  C^ren^e,  innerbaib  rvää^ex  tie  angenommenen  ,3cif)ien  möglii^er  Sßeife  Pen  ber  ^irflicbfeit abnieid)en  fcnnen,  angeben;  fann  man  nad)n?eifen,  ha^  and) für  biefe  mcglicbe  ören^e  iie  entn:icfe(ten  Oxenittate  nccb güitig  finb:  fc  ift  baburd)  aud)  tie  ^Ridjtigfeit  berfelben bargetban.
 
@@ -6516,7 +6608,8 @@ x  =  10     ......     42      „
 
 X  =    0 27      „
 
-b.  Der  .f)Dlgertrag  foH  nur  ben  aä^ien  X^eii  unferer Sfnna'^me  betragen,  bie  Stuögaben  foffen  aber  biefelben  bleiben.
+b.  Der  .f)Dlgertrag  foH  nur  ben  aä^ien  X^eii  unferer
+Sfnna'^me  betragen,  bie  Stuögaben  foffen  aber  biefelben  bleiben.
 
 9tl8bann  betragen
 
@@ -6952,7 +7045,8 @@ beä  .^olgfretfeg  lyirb  e§  üie[(eid)t  iuu-tf)eill^aft,  |rf)nelhüüd)|ig
 
 <Bd  würben  in  bem  ber  gorftfultur  geiribmeten  Greife felbft  wieber  mehrere  Sibt^eilungen  ober  concentrifd^e  Oiinge entfte^en,  in  benen  bie  Kultur  auf  (Srgietung  cerfc^iebenartiger  33äume  gerietet  tt)äre.
 
-S)tefer  ^reiö  mufi  bie  ®tabt  unb  ben  Äreig  ber  freien Sirtbfc^aft  mit  ^polj  yerfcrgen;  aber  nicbt  bie  rücfioärtg liegenben,  eber  t>cn  ber  (itabt  met)t  entfernten  Alreife.  2^iefe erzielen  nämlic^  it)ren  Bebarf  an  J^ol^  felbft,  tonnen  aber
+S)tefer  ^reiö  mufi  bie  ®tabt  unb  ben  Äreig  ber  freien
+Sirtbfc^aft  mit  ^polj  yerfcrgen;  aber  nicbt  bie  rücfioärtg liegenben,  eber  t>cn  ber  (itabt  met)t  entfernten  Alreife.  2^iefe erzielen  nämlic^  it)ren  Bebarf  an  J^ol^  felbft,  tonnen  aber
 
 ntc^tö  jur  (Stabt  liefern,  unb  [inb  in  btefer  Bejieftung  für bte  ©tabt  tubifferent;  weg^alB  beim  auä)  bei  ber  ^etrad)titng ber  übrigen  Greife  ber  .^oljfnltur  nic^t  lüetter  erwähnt werben  lüirb.
 
@@ -6971,7 +7065,8 @@ X^ie  (Sinna^me  für  einen  Aaben  beträgt  21  Sl^Ir.
 
 182  +  X    '■^"-
 
-399x Die  Slranötoortfoften  7-^?^ 2:Mr.
+399x
+Die  Slranötoortfoften  7-^?^ 2:Mr.
 
 182  -i-  X
 
@@ -7006,15 +7101,18 @@ T^ie  Unterfnd;uncjen  in  hm  i^cricjen  ''J.Virac^rapijen  l;aben ergeben,  'i
 
 5)ie  freie  SBh:tt)fd^aft  unb  bie  gorftwirt^fd^aft  fäm).ifen g(eid)fam  um  bie  ©telfe,  wo  fie  betrieben  werben  fotlen: beibe  mad)en  ^infprud;  auf  bie  näd;ftc  llnigcbung  ber  Stabt. 2)a  fie  aber  nid;t  unter-  unb  ncbeneinanber  betrieben  werben fönnen,  fo  entftel;t  bie  %vac{,e,  welcbe  ber  beiben  2ßirtl^fd)aftg5 arten  ben  ©ieg  baüon  tragen  unb  bie  anbere  ferbrängen  werbe.
 
-^hm  mu^  fonfeqncntcrweife  in  jeber  ©egenb  btejenige SÖirtl;[d)aft  getrieben  werben,  burd)  weld)e  ber  ^ohen  am l;üd;ften  benutzt  wirb,  unb  hie  obige  övage  wirb  alfo  auf bte  ^rage:  „weld)e  2ßirtf)[d)aftgart  gibt  in  ber  näd;ften Umgebung  ber  ©tabt  hie  böd)fte  ganbrettte?"  jurücfgefü^rt.
+^hm  mu^  fonfeqncntcrweife  in  jeber  ©egenb  btejenige
+SÖirtl;[d)aft  getrieben  werben,  burd)  weld)e  ber  ^ohen  am l;üd;ften  benutzt  wirb,  unb  hie  obige  övage  wirb  alfo  auf bte  ^rage:  „weld)e  2ßirtf)[d)aftgart  gibt  in  ber  näd;ften Umgebung  ber  ©tabt  hie  böd)fte  ganbrettte?"  jurücfgefü^rt.
 
-3Btr  muffen  alfc  unterfuc^eu,  ch  in  ber  'MU  ber  Stabt He  Äiiltur  etne§  anbern  ©eiüäc^fe»  eine  ncc^  6öf)ere  Sanb= rentc  .^enni^rt  alg  bie  ^L^rftnnrtMd)aft;  wnb  wir  n^enben  un§ tu  biefer  33e§iel)ung  gu  ber  2?etrad)tnni3  beö  5(nbane§  ber Ävirtoffel.
+3Btr  muffen  alfc  unterfuc^eu,  ch  in  ber  'MU  ber  Stabt
+He  Äiiltur  etne§  anbern  ©eiüäc^fe»  eine  ncc^  6öf)ere  Sanb= rentc  .^enni^rt  alg  bie  ^L^rftnnrtMd)aft;  wnb  wir  n^enben  un§ tu  biefer  33e§iel)ung  gu  ber  2?etrad)tnni3  beö  5(nbane§  ber Ävirtoffel.
 
 Preis  ber  ^tartoffcln  in  ber  ^tabt.
 
 3nnfd)en  .f  artcffe(n  nnb  flloden  finhä  ein  gemeinfcfiaft= lid)eö  53ta§,  nänilid)  baä  if^rcr  ^^la^rungefäBigfeit  ftatt,  unb n»enn  —  luas  f)ier  t'orauggefefit  irirb  —  feine  befcnbere 58crliebe  für  bic  eine  ober  anbere  ^ruc^t  \Mt  hvxi:  fo  iinrb ber  ^i'^reiß  beiber  genan  in  bem  33erpltni^  i^rer  9ia!)rnng8= fäi)igfeit  fielen.
 
-yiinx  ftimmen  bie  (^emifrf)en  '^(na(l}fcn  unb  bk  (Srfa^rnngen bei  ber  SSie^futternng  faft  äffe  barin  überein,  ha^  bret getiänfte  ®c{)effel  Äartoffeht  im  5D'?e!)(ge!^a(t  fctoo!^!  aU  in ber  ßrjici^rnngöfvibigfett  einem  3cf)effe(  ?Roden  gleidi  finb; imb  rviv  nehmen  biernad)  ben  ^rei»  eineg  2c{)effe(ö  ^artcffeln in  ber  @tabt  felbft  ju  Va  beö  Stocfenpreifes,  alfo  ju V2  3:^Ir.  ^r.  ®c^ff.  an.
+yiinx  ftimmen  bie  (^emifrf)en  '^(na(l}fcn  unb  bk  (Srfa^rnngen bei  ber  SSie^futternng  faft  äffe  barin  überein,  ha^  bret getiänfte  ®c{)effel  Äartoffeht  im  5D'?e!)(ge!^a(t  fctoo!^!  aU  in ber  ßrjici^rnngöfvibigfett  einem  3cf)effe(  ?Roden  gleidi  finb; imb  rviv  nehmen  biernad)  ben  ^rei»  eineg  2c{)effe(ö  ^artcffeln in  ber  @tabt  felbft  ju  Va  beö  Stocfenpreifes,  alfo  ju
+V2  3:^Ir.  ^r.  ®c^ff.  an.
 
 35ei  ben  nad)fülgenben  53ered)nungen  über  ben  (Srtrag ber  .Kartoffeln  nnb  ben  mit  bem  33au  berfelben  üerbunbenen .<^oftcn  liegen  bie  im  §  17  mitget^eiiten  Unterfncf)ungcn  über
 bie  belgi|rf)e  2ßirtl;fc^aft  jnm  ©runbe.
@@ -7042,11 +7140,13 @@ pergletrf)en:  fc  mit§  juüor  auggemttteft  werben,  ber  trte ptelfte  %^ei
 becfen.  3n  einer  7|c()![ägigen  Ko|3^ein.nrt'^fd)aft  mit  ber
 g-rucfctfclge:  1)  33ra*e,  2)  müden,  3)  ©erfte,  4)  .pafer,
 5)  ^eibe,  6)  SBeibe,  7)  2Öeibe,  finben  wir  eben  fc  tiefe
-Sßeibe[rf)täge  a(§  Kürnfi^Iäge;  unb  wenn  auf  gutem  ©oben biefe  SSirt^fdiaft  fic^  in  gleicher  Kraft  erhält,  fo  folgt  barauö, ta^  ein  ®d)(ag  mit  ©etreibe  mit  einem  Söeibefc^tag  oerbunben fein  muft,  wenn  bie  3Iu§faugung,  bk  bie  Kornfaat,  nac6 '^(bgug  beg  @rfa^e§  an^  bem  mitgeernteten  ®tro^,  bewirft, erfe^t  werben  foH ;  ober  bie  3(u§faugung  eine§  @etreibefcf)(ag§ ift  fo  gro^,  )v\e  bie  ©ungergeugung  eineS  SBeibefcf)Iag§  unb ber  (5rfa^  au§  bem  (Stro^  gufammen.
+Sßeibe[rf)täge  a(§  Kürnfi^Iäge;  unb  wenn  auf  gutem  ©oben biefe  SSirt^fdiaft  fic^  in  gleicher  Kraft  erhält,  fo  folgt  barauö, ta^  ein  ®d)(ag  mit  ©etreibe  mit  einem  Söeibefc^tag  oerbunben fein  muft,  wenn  bie  3Iu§faugung,  bk  bie  Kornfaat,  nac6
+'^(bgug  beg  @rfa^e§  an^  bem  mitgeernteten  ®tro^,  bewirft, erfe^t  werben  foH ;  ober  bie  3(u§faugung  eine§  @etreibefcf)(ag§ ift  fo  gro^,  )v\e  bie  ©ungergeugung  eineS  SBeibefcf)Iag§  unb ber  (5rfa^  au§  bem  (Stro^  gufammen.
 
 2)ie  Kartoffeln  geben,  wenn  ba§  Kraut  berfelben  auf bem  3(der  bleibt,  fein  ©tro^  gurücf,  unb  ibre  5(u§faugung mu^  alfo  gang  burd)  ben  Jlnbau  bungergeugenber  ®ewä*fe erfefit  werben.
 
-SBenn  wir  nun,  um  gu  einer  Ieicf)tern  Ueberfic^t  gu gelangen,  einen  2ßeibefrf)(ag  gur  ©in^eit  nehmen,  fo  fonnen wir  fragen :  wie  inele  S[Öeibefrf)(äge  muffen  mit  einem Kartoffelfc^Iag  oerbunben  fein ,  um  bie  Hugfaugung  ber
+SBenn  wir  nun,  um  gu  einer  Ieicf)tern  Ueberfic^t  gu gelangen,  einen  2ßeibefrf)(ag  gur  ©in^eit  nehmen,  fo  fonnen wir  fragen :  wie  inele  S[Öeibefrf)(äge  muffen  mit  einem
+Kartoffelfc^Iag  oerbunben  fein ,  um  bie  Hugfaugung  ber
 Kartoffeln   burd)    bie  2)ungergeugung    ber  S55eibe  gu  becfen.
 
 3^un  ift  aber  bie  abfofute  -^tuöfaugung  ber  Kartoffeln um  fo  größer,  auf  je  re{cf)ern  58oben  fie  fommen,  ober  je größer  ber  (vrtrag  bcrfcIbcn  ift;  bie  ©ungergeugung  bcv 3ßeibe  ift  ebenfafl§  gröf;er  auf  rcidumt,  geringer  auf  armem
@@ -7066,7 +7166,8 @@ h.  Sßenn  ber  .^artoffelfc^tag  unb  bie  2ßeibeld)läge  gleiten
 JHeic^tbum  entt)a(ten:  fo  mu§  ein  Äartoffetfd)tag  mit
 P/g  Sßeibefd)Iägett  üerbunben  fein.
 
-c.  SBerben  bie  .Kartoffeln  auf  fe^r  reichem  33Dben  erzeugt, WD  Kleebau  mit  «Stallfütterung  ftattfinbet,  unb  tüo Klee  unb  Kartoffeln  in  5Boben  »on  glei(f)em  9f?ei(^tbum fommen :  fo  erfe^eu  1  Va  (genauer  1 ,46)  Kleef(i)läge hie  Sluöfaugung  eineä  KartoffeIf(f)lage§.
+c.  SBerben  bie  .Kartoffeln  auf  fe^r  reichem  33Dben  erzeugt, WD  Kleebau  mit  «Stallfütterung  ftattfinbet,  unb  tüo
+Klee  unb  Kartoffeln  in  5Boben  »on  glei(f)em  9f?ei(^tbum fommen :  fo  erfe^eu  1  Va  (genauer  1 ,46)  Kleef(i)läge hie  Sluöfaugung  eineä  KartoffeIf(f)lage§.
 
 Sßollen  voix  nun  ben  ©rtrag  an  5y?at)runggftoff,  ben ber  Kartoffelbau  im  S^er'^ältni^  jum  (?Detreibebau  liefert, üerglei(^en,  fo  finben  mir  in  bcm  unter  a.  betrachteten  %a\i
 1)  ba^  3  (^etreibef erläge  ä  1000  D^utf).  auf  33oben,  ber
@@ -7150,7 +7251,8 @@ l'abunv3en  Äartcffe(n  nacf)  ber  (Statt  (tefern.
 meinen  3(n]d|ien  bem  ^Xcfer  0,94  ??uber  X'unc^,  irofür  td)
 fner,  jur  Grletc^terung  ber  ')terf)nunv3,  l  j^uber  annehme,  fo ta^  all'e  für  i'ebe  Sabung  Kartoffeln,  bte  nac&  ber  (Btatt geliefert  wirb,  ein  ?^uber  2)ung  jurücfgebrad^t  werben  mu§.
 
-SÖenn  nun  jeber  mit  Kartoffeln  nacB  ber  Stabt  faBrenbe Silagen  ein  ^uber  -Tünger  juriicf Bringt:  fo  erforbert  bie  3(n= icf)affung  bes  S^ungö  feine  Befonberen  ^u^ren;  aber  bie  ^ferbe Baben  auf  ber  <öin=  unb  Surücfreife  ftete  eine  ßoUe  Sabung, unb  werben  alfo  ftärfer  angeftrengt.  3n  Ermangelung  eineä ^^)k§ftabeo  aue  ber  Söirflicbfeit  nebmc  icb  an,  baf;  bie  Arac^t für  eine  viuf  ber  !''Rücfreife  mitgenommene  Sabung  halb  fo  »iet
+SÖenn  nun  jeber  mit  Kartoffeln  nacB  ber  Stabt  faBrenbe
+Silagen  ein  ^uber  -Tünger  juriicf Bringt:  fo  erforbert  bie  3(n= icf)affung  bes  S^ungö  feine  Befonberen  ^u^ren;  aber  bie  ^ferbe Baben  auf  ber  <öin=  unb  Surücfreife  ftete  eine  ßoUe  Sabung, unb  werben  alfo  ftärfer  angeftrengt.  3n  Ermangelung  eineä ^^)k§ftabeo  aue  ber  Söirflicbfeit  nebmc  icb  an,  baf;  bie  Arac^t für  eine  viuf  ber  !''Rücfreife  mitgenommene  Sabung  halb  fo  »iet
 a(ö  hie  gewö{)nli^e  %xa6)i  betrage,   ha^   a(fo   bie  9(nfu^r=
 
 foften    eineö    Auber§  3)ung    auf      ^'^     —  =   tötH
@@ -7316,12 +7418,14 @@ ift,  baB  bviburc^  bei  2)unv3bebarf  ader  Bis  ju  4^/4 93ieilen  entfernten
 
 3m  erften  ^aH  irirb,  na(^bem  hk  ganje  ©e^jenb  bis  auf 4^/4  93ietlen  tum  ber  Stabt  mit  SDung  r^erforgt  ift,  nccf)  ein Sl^eil  übrig  bleiben,  ber  auf  Soften  ber  'Btabt  irteggefcl;afft toerben  mu§,  SCu^ttte  unter  biefen  Umftänben  bie  Stcibt  fi^ ben  J'ung,  ben  hk  Sanbwirtfje  abholen,  bejahten  laffen,
 5.  35.  0,83  Ziiix.  für  ta^  mbev  ne^ien :  f o  tt?ürben  babur(^
-atte  Sanbmirt^e,  tie  lueiter  vile  4  93tei(en  i^en  ber  v^tabt tt)of)nen,  hai  S^ung^olen  aufgeben,  ber  übrig  bleibenbe  Jl^eil tt)ürbe  uergrcBert,  unb  bie  auf  hie  Söegfd^affnng  beffelben 5U  uenuenbenben  Soften  irürben  bebeutenb  uerme^rt  »erben, ©ie  (Stabt  lütrb  alfo,  tt?enn  fie  i^rem  eigenen  Sntereffe  ni(^t entgegen  ^anbeln  will,  beni  entfernt  njc^enben  Sanbtt)irtt)e ben  S^ung  umfonft  überlaffen  muffen.  Söirb  aber  bann bie  ^tatt  ficfc  ben  Stabtbuug  tum  bem  na^e  lücbnenben Sanbiüirtb  begabten  (äffen  tonnen,  lüenn  ber  ferne  luebnenbe tf)n  umfonft  eri)älf?  n^irb  ber  S^erfvüifer  einer  äi>aare  ben .9)reiö  berfelben  nad;  bem  '3iUBen,  ben  fie  bem  Käufer bringt,  beftimmen,  unb  fie  bem  Ginen  iuoI;lfeil,  bem  3(nbern tl;ener  yerfaufen  fönnen?  Ticä  fct)eint  o^ne  nnüfübrlidie Biuangömafjregelu  nid>t  erreid;bar  ju  fein;  unb  fo  muffen luir  annehmen,  baf;  unter  ben  gegebenen  Umftänben  ber ©tabtbung  überall  feinen  ^J.'^reiö  erhalten,  fcnbern  umfonft ju  ^aben  fein  wirb.
+atte  Sanbmirt^e,  tie  lueiter  vile  4  93tei(en  i^en  ber  v^tabt tt)of)nen,  hai  S^ung^olen  aufgeben,  ber  übrig  bleibenbe  Jl^eil tt)ürbe  uergrcBert,  unb  bie  auf  hie  Söegfd^affnng  beffelben 5U  uenuenbenben  Soften  irürben  bebeutenb  uerme^rt  »erben, ©ie  (Stabt  lütrb  alfo,  tt?enn  fie  i^rem  eigenen  Sntereffe  ni(^t entgegen  ^anbeln  will,  beni  entfernt  njc^enben  Sanbtt)irtt)e ben  S^ung  umfonft  überlaffen  muffen.  Söirb  aber  bann bie  ^tatt  ficfc  ben  Stabtbuug  tum  bem  na^e  lücbnenben
+Sanbiüirtb  begabten  (äffen  tonnen,  lüenn  ber  ferne  luebnenbe tf)n  umfonft  eri)älf?  n^irb  ber  S^erfvüifer  einer  äi>aare  ben .9)reiö  berfelben  nad;  bem  '3iUBen,  ben  fie  bem  Käufer bringt,  beftimmen,  unb  fie  bem  Ginen  iuoI;lfeil,  bem  3(nbern tl;ener  yerfaufen  fönnen?  Ticä  fct)eint  o^ne  nnüfübrlidie Biuangömafjregelu  nid>t  erreid;bar  ju  fein;  unb  fo  muffen luir  annehmen,  baf;  unter  ben  gegebenen  Umftänben  ber ©tabtbung  überall  feinen  ^J.'^reiö  erhalten,  fcnbern  umfonft ju  ^aben  fein  wirb.
 
 3m  ^weiten  JyaÜ,  wenn  ber  Tung  nid^t  in  hinreicbenbcr 5Ji'enge  uorl)anbcn  ift,  um  ben  53ebarf  ber  ganjen  ("»iegcnb, bie  benfelbcn  nü^lid)  üeriüenben  fann,  ^u  bef riebigen,  u^erben bie  nä^er  unb  ferner  loobncubcn  ^vanbioirtbe  mit  einanber in  Äonfnrren^  treten,  'iisne  <,.  i^.  ber  ^Tung  anfänglitt
 umfonft   5U   babcn:    'c  luürbe   berfelbe   ^um  ^bcil  nad)  hm
 
-entfernten  ©egenben  geBraci)t  werben,  nnb  bte  näl^ern (»egenben,  für  bte  berfc(6e  tcd)  einen  fo  f)cl^en  Sertf)  ^at, würben  tEjren  53ebarf  nidit  erhalten.  Um  [tc^  btefen  5ßebarf gn  t»erftrf)ern,  würben  bte  ^ewoljner  ber  ncil^ern  ©egenb gegiintngen  werben,  für  ben  2)ung  einen  ^xei^  gu  bejablen, bcr  binreic^enb  wäre,  t^a^  9(bBulcn  be[felben  narf)  fernen ©egenbcn  nni^ortl^ietl^aft  jn  niad)en.  &c\ci}t  bie  Slnantität ©tabtbung  wäre  I^inreic^enb  für  ben  33ebarf  eineg  .^reifeg Den  4  53iei(en  nm  bie  ©tabt  ^erum,  fo  werben  [ie  0,83  %^h. für  ba§  S'uber  §al)Ien  muffen:  benn  wotfen  fie  weniger, g.  ^.  nur  '/2  ülf)Ir.  für  ba§  §uber  geben,  fo  würbe  bie ^inter  biefem  greife  (iegenbe  @egenb  ben  'Dung  nocf)  mit 3}ortt)eil  faufen  unb  vibbolen  fönnen,  unb  bie  nähere  ©egenb er!^ielte  bann  nid)t  it)ren  33ebarf.
+entfernten  ©egenben  geBraci)t  werben,  nnb  bte  näl^ern
+(»egenben,  für  bte  berfc(6e  tcd)  einen  fo  f)cl^en  Sertf)  ^at, würben  tEjren  53ebarf  nidit  erhalten.  Um  [tc^  btefen  5ßebarf gn  t»erftrf)ern,  würben  bte  ^ewoljner  ber  ncil^ern  ©egenb gegiintngen  werben,  für  ben  2)ung  einen  ^xei^  gu  bejablen, bcr  binreic^enb  wäre,  t^a^  9(bBulcn  be[felben  narf)  fernen ©egenbcn  nni^ortl^ietl^aft  jn  niad)en.  &c\ci}t  bie  Slnantität ©tabtbung  wäre  I^inreic^enb  für  ben  33ebarf  eineg  .^reifeg Den  4  53iei(en  nm  bie  ©tabt  ^erum,  fo  werben  [ie  0,83  %^h. für  ba§  S'uber  §al)Ien  muffen:  benn  wotfen  fie  weniger, g.  ^.  nur  '/2  ülf)Ir.  für  ba§  §uber  geben,  fo  würbe  bie ^inter  biefem  greife  (iegenbe  @egenb  ben  'Dung  nocf)  mit 3}ortt)eil  faufen  unb  vibbolen  fönnen,  unb  bie  nähere  ©egenb er!^ielte  bann  nid)t  it)ren  33ebarf.
 
 SÖir  legen  nun  bei  unferer  23erec^nung  über  bie  2anb= rente  biefen  lefiten  mU  ^uni  (^runbe,  unb  nebmen  an,  ba'i^ ha^  'Juber  Dung  in  ber  Stabt,  ober  oiehnebr  üor  ben $ll^oren  berfelben,  0,83  3:i^Ir,  fofte.
 
@@ -7427,7 +7531,8 @@ ber  SßirtM^aft  B 7467      „
 
 ber  <5orftlütrt^fd;aft 2458      „
 
-Söenn  nun  aud;  wegen  be§  nctl^wenbigen  Sßed)[el§  ber (^rüc^te  in  ber  ^rud)tfolge  )oId)e  ®ewäd)[e  aufgenommen werben  muffen,  hie  eine  minbere  Dlu^ung  oon  berfelben  %lä6)e geben  alö  hie  Kartoffeln,  wenn  aud;  baburc^  hie  Sanbrente be§  ganjen  Selbe»  Uv  jur  .pälfte  bcffen,  Mw^^  ber  mit  Kar= toffeln  beftetlte  2:^eü  bringt,  ^erabfinfen  feilte:  fo  überwiegt beffenungead)tet  in  ber  5^ä^e  ber  'Btaht  hie  Sanbrente  ber
+Söenn  nun  aud;  wegen  be§  nctl^wenbigen  Sßed)[el§  ber
+(^rüc^te  in  ber  ^rud)tfolge  )oId)e  ®ewäd)[e  aufgenommen werben  muffen,  hie  eine  minbere  Dlu^ung  oon  berfelben  %lä6)e geben  alö  hie  Kartoffeln,  wenn  aud;  baburc^  hie  Sanbrente be§  ganjen  Selbe»  Uv  jur  .pälfte  bcffen,  Mw^^  ber  mit  Kar= toffeln  beftetlte  2:^eü  bringt,  ^erabfinfen  feilte:  fo  überwiegt beffenungead)tet  in  ber  5^ä^e  ber  'Btaht  hie  Sanbrente  ber
 freien  Sßirt^f^iaft  bie  ber  ^orftwirtltfc^aft  ncd)  |ef)r  bebeutenb.
 
 2)ie  Scrfttuttur  weicht  l^ier  wegen  ber  l^o^en  Sanbrente, bie  ber  53oben  trägt,  jurüif  unb  wirb  nad)  einem  ^oben üon  minberer  Sanbrente  oerwiefen.
@@ -7436,7 +7541,8 @@ freien  Sßirt^f^iaft  bie  ber  ^orftwirtltfc^aft  ncd)  |ef)r  bebeutenb.
 
 l^ter  no^  benf elften  JRetcf)t^um  irte  in  ber  ^abe  ber  Stabt 'i)äiie.  SStr  l^aben  aber  angencmmen,  unb  unr  muffen  biefer 5(nna^me  treu  bleiben,  i^a^  ber  33oben  nur  fc  n^ett,  als  ber 2)nnganfauf  aus  ber  Stabt  reicbt,  einen  f)c{)ern  D^ei^l^um alg  ber  übrige  %^eil  ber  großen  ßbene  ent!^ä(t.
 
-@ö  bleibt  alfc  nur  nc*  ju  unterfuc^en,  cb  auf  Scben Ben  minberm  JReicbt^um,  ber  nacB  reiner  23rad)e  8  Körner an  9iccfen  trägt,  burd)  ben  9lnban  ber  Kartoffeln  ,5um  3wecf bee  SBerfauftf,  bie  Sanbrente  fc  l)ocf)  fteigt,  ta^  baburcb  bie ?^orftfultur  jurürfgebrängt  lüirb ;  lücbnrcB  fid)  bonn  ein  neuer Kreis  mit  einer  eigent^ümlic^en  Sßirt^fcbaftäart  5njifrf)en  bem Kreife  ber  freien  Sßirt^fc^aft  unb  bem  ber  ^orftn)irt^fcf)aft bilben  würbe.
+@ö  bleibt  alfc  nur  nc*  ju  unterfuc^en,  cb  auf  Scben
+Ben  minberm  JReicbt^um,  ber  nacB  reiner  23rad)e  8  Körner an  9iccfen  trägt,  burd)  ben  9lnban  ber  Kartoffeln  ,5um  3wecf bee  SBerfauftf,  bie  Sanbrente  fc  l)ocf)  fteigt,  ta^  baburcb  bie ?^orftfultur  jurürfgebrängt  lüirb ;  lücbnrcB  fid)  bonn  ein  neuer Kreis  mit  einer  eigent^ümlic^en  Sßirt^fcbaftäart  5njifrf)en  bem Kreife  ber  freien  Sßirt^fc^aft  unb  bem  ber  ^orftn)irt^fcf)aft bilben  würbe.
 
 Sßir  bebürfen  ^u  biefer  Unterfud)ung  ber  Sofung  ber ?^rage:  me  üeränbern  fid^  hk  mit  ber  ßrjielung  ber  Kar= toffeln  Derbunbenen  ^Irbeitsfoften  auf  5Bcben  üon  perfrf)iebenem ©rtrage.
 
@@ -7474,7 +7580,8 @@ unb  in  |oId)e,  bie  mit  ber  Wri^f^e  beö  ?^elbeö  im  3Serf)ä{tmf!
 
 3lu§  ber  obigen  Snfammenftellung  ergibt  fid),  ba^  bie
 Slrbeitgfoften,  n)eld)e  bie  ^erDorbringung  eine§  ®(|effel§
-Kartoffeln  üerurfa^t,  M  bem  abne'^menbeu  Ertrag  be§ SSübeUö,  fcl;r  ftarf  gune^men,  ba^  bicfc  auf  einem  ^oben,. ber  nur  50  (Sd)fl.  üon  100  GO^  liefert,  bo^^elt  fo  üiel betragen,  al§  auf  einem  35oben  wn  115  ©d)fl.  Ertrag  auf gleicher  ^läc^e.  SBenn  nun  auf  bem  reid)en  33oben  bie
+Kartoffeln  üerurfa^t,  M  bem  abne'^menbeu  Ertrag  be§
+SSübeUö,  fcl;r  ftarf  gune^men,  ba^  bicfc  auf  einem  ^oben,. ber  nur  50  (Sd)fl.  üon  100  GO^  liefert,  bo^^elt  fo  üiel betragen,  al§  auf  einem  35oben  wn  115  ©d)fl.  Ertrag  auf gleicher  ^läc^e.  SBenn  nun  auf  bem  reid)en  33oben  bie
 .f)eri?ürbringung  üon   6  ©d)fl.  Kartoffeln  ungefähr  fo  i?iele
 
 3(r6ett  fcftet  a(§  bte  üon  1  ®^fl.  9?c(fen,  fo  wirb  bage^en auf  ärmcrm  5Boben  tie  Grjieluug  pon  3  2d)f[.  .Kartoffeln
@@ -7619,7 +7726,9 @@ lof)n,  ber  in  beiben  ©täbten  gejal)lt  wirb,  me^r  unb  me^r »ergroBern
 ift;  fo  mn|  ioä}  biefer  ^oBu  in  @e(b  auögebrücft,  nad)  ber
 3Serfd)ieben§eit  beö  ^retfee  ber  erften  Sebensbebürfniffe  fel^r »erfd)ieben  ausfallen.
 
-5^un  fonnen  5abrif=  unb  ^DJanufafturwaaren  an  bem Orte,  VOD  ber  ^Jlrbeitalobn  am  niebrigften  ift,  wenn  afte übrigen  Umftänbe  gleid)  finb,  aud)  am  woblfeilften  fabricirt werben;  unb  fo  liegt  in  ber  grö§ern  S^erwenbung  ber K'artoffeln  pr  menfd?lid)en  5Ra§rung  ein  .pemmni^  gegen bie  Stnbäufung  ber  93{cnfd)en  in  fet)r  großen  Stäbten.  (5)
+5^un  fonnen  5abrif=  unb  ^DJanufafturwaaren  an  bem
+Orte,  VOD  ber  ^Jlrbeitalobn  am  niebrigften  ift,  wenn  afte übrigen  Umftänbe  gleid)  finb,  aud)  am  woblfeilften  fabricirt werben;  unb  fo  liegt  in  ber  grö§ern  S^erwenbung  ber
+K'artoffeln  pr  menfd?lid)en  5Ra§rung  ein  .pemmni^  gegen bie  Stnbäufung  ber  93{cnfd)en  in  fet)r  großen  Stäbten.  (5)
 
 §21.
 
@@ -7634,7 +7743,8 @@ bie   auf   biefe   %xa%e   einen   entf^eibenben  (5inffu§   traben,
 üBer[id)t(td)  gufammcn  'ju  fteden.
 
 1)  Ter  5Bpben  6e[it3t  überaU  ben  JKeicf)tbum,  um  in  ber
-7j^(ägtgen  .^.  2>3.  nad}  retner  5Brac^c  8  ferner  im Olcrfen  tragen  ju  fönnen,  unb  bicfer  23cben  [dU,  in ^egug  auf  feinen  j)ieirf)tbuni,  im  bel^arrenben  Suftnnbe bleiben.
+7j^(ägtgen  .^.  2>3.  nad}  retner  5Brac^c  8  ferner  im
+Olcrfen  tragen  ju  fönnen,  unb  bicfer  23cben  [dU,  in ^egug  auf  feinen  j)ieirf)tbuni,  im  bel^arrenben  Suftnnbe bleiben.
 
 2)  2)er  i^reig  beß  OicrfenS  in  ber  ©tabt  ift  IV2  3:^ater
 pr.  (Sii)effel.
@@ -7645,7 +7755,8 @@ ber  ^Preiö  ber  33iel)|)rcbufte  fo  tief  berabgebrücft,  ba§
 in  ben  übrigen  ©egenben  beä  ifolirten  ©taatö  —  mit 5(n§nabme  be§  Äreife§  ber  freien  ^irtbfc^aft  —  ber 3{nbau  ber  guttergeir)ärf)fe  ti>e\U  nur  eine  geringe, tl^etl§  gar  feine  Sanbrente  abwirft.
 
 4)  ^la&i  ber  im  §  15  üon  ber  %.  SB.  2S.  gegebenen
-"Definition,  bttbet  ber  blo^e  ^ec^fel  Don  •'öalm--  unb Slattfrücbten  nod^  feine  %.  SB.  2B.,  fonbern  hie 3öirtf)fd)aft  erhält  erft  bann  biefe  ^Benennung,  wenn mit  bem  S55erf)fel  §wifrf)en  i^a(m=  unb  33Iattfrüc^ten bie  ^^(bfdiaffung  ber  reinen  Srad)e  t>erbunben  ift.
+"Definition,  bttbet  ber  blo^e  ^ec^fel  Don  •'öalm--  unb
+Slattfrücbten  nod^  feine  %.  SB.  2B.,  fonbern  hie 3öirtf)fd)aft  erhält  erft  bann  biefe  ^Benennung,  wenn mit  bem  S55erf)fel  §wifrf)en  i^a(m=  unb  33Iattfrüc^ten bie  ^^(bfdiaffung  ber  reinen  Srad)e  t>erbunben  ift.
 
 5)  2)ie  in  biefer  (Sd)rift  üorfommenben  23ere*nungen
 über  ben  Ertrag  oer|d)iebener  2Birtf)fc^aft8ft)fteme  finb
@@ -7756,7 +7867,8 @@ gänbe  bagegen  eine  bauernbe  SSeränberung  in  bem ^ebarf  ftatt,  fo  brin
 SSermtnberte  fid)  5.  ^.  bte  Äonfnmtion  fo  weit,  ta^  ein Ärei§  ücn  einem  .ipalbmeffer  üdu  23,5  93ieilen  ben  53ebarf ber  (Stabt  befriebigen  fönute,  fo  würbe  babur(^  auc^  ber 5[>^tttel^u-eiö  bee  ©etreibeä  U^  ^u  1  3^^lr.  für  ben  ®d)fl.
 JHorfeu  l^erunterftnfen.
 
-S3erme£)rte  fic^  im  ©egentl^eil  hk  Äonfumtion,  fo  würbe hk  bisher  fultt»irte  (£'bene  ben  23ebarf  ber  ©tabt  nid)t  me^r befriebigen  fintnen,  unb  hk  mangelfiafte  3Serforgung  beö DJiarftö  würbe  ^ö^ere  ^J)reife  erzeugen,  ^uvä)  bie  ©r^c^ung be»  ^reife§  würben  bie  entlegenften  ©üter,  weld;e  bigt)er feine  ^anbrente  trugen,  einen  Ueberf(^uJ3  gewähren,  ber  eine Sanbrente  begrünbet ;  ber  ^inter  biefen  ©ütern  liegenbe  23c>ben würbe  nod)  mit  2}Drtf)eil  angebauet  werben,  bie  fultiinrte öbene  würbe  fid)  fo  weit  erweitern,  alt'  hie  ''^H-obuftion  beö .fornS  noc^  eine  ^anbrentc  abwirft.
+S3erme£)rte  fic^  im  ©egentl^eil  hk  Äonfumtion,  fo  würbe hk  bisher  fultt»irte  (£'bene  ben  23ebarf  ber  ©tabt  nid)t  me^r befriebigen  fintnen,  unb  hk  mangelfiafte  3Serforgung  beö
+DJiarftö  würbe  ^ö^ere  ^J)reife  erzeugen,  ^uvä)  bie  ©r^c^ung be»  ^reife§  würben  bie  entlegenften  ©üter,  weld;e  bigt)er feine  ^anbrente  trugen,  einen  Ueberf(^uJ3  gewähren,  ber  eine Sanbrente  begrünbet ;  ber  ^inter  biefen  ©ütern  liegenbe  23c>ben würbe  nod)  mit  2}Drtf)eil  angebauet  werben,  bie  fultiinrte öbene  würbe  fid)  fo  weit  erweitern,  alt'  hie  ''^H-obuftion  beö .fornS  noc^  eine  ^anbrentc  abwirft.
 
 (Äobalb  bieö  gefd^eben,  würben  ^h'obuftion  unb  Äon= fumtion  wieber  im  Goleic^gewic^t  fein;  aber  ber  05etreibe= ^rei§  bliebe  für  immer  er^ö^et.
 
@@ -7771,7 +7883,8 @@ Ifjütien  I.  1  j
 Sßäre  bagegen  hie  ©r^ö^ung  be§  Äörnerertragu  ))on einer  folcben  (Steigerung  ber  Jlonfumtion  begleitet,  ha^  ber ©etreibe^reiö  fertttjä^renb  berfelbe  bliebe:  \o  limrbe  bieä  ju einer  ungemein  großen  Suna^me  ber  ^et^clferung  unb  be§
 9iationalreicf)t|)um§  führen.
 
-Sßenn  ba§  ®ut,  beffen  iöoben  8  Corner  trägt,  ungefäl^r 4  Körner  jur  SSerforgung  ber  ©täbte  abgeben  fann,  fo  wirb bagegen  ha^  ®ut  mit  einem  söobenertrage  »cn  10  Ä^örnern minbeftenä  5V2  «ferner  abgeben  fcnnen.  Bugteid}  erweitert fi(^  na^  §  14  mit  bem  fteigenben  Äörnerertrag  be§  SSobenä ber  ^^(nbau  ber  @bene  tum  31,5  big  ju  34,?  aufteilen  \)Dn ber  ©tabt.  2)urd)  biefe  gleid^jeitige  Steigerung  ber  inten=^ fiöen  unb  ber  ej:tenfiüen  .Kultur  würbe  bie  33eüölferung  beS ganzen  ©taatö  um  dwa  50  pßt.  yermel)rt  werben  fönnen; unb  biefe  größere  S^Dlf^menge  würbe  ebenfc  reid)lid)  ernährt werben  al§  frütjer  bie  fleinere.
+Sßenn  ba§  ®ut,  beffen  iöoben  8  Corner  trägt,  ungefäl^r
+4  Körner  jur  SSerforgung  ber  ©täbte  abgeben  fann,  fo  wirb bagegen  ha^  ®ut  mit  einem  söobenertrage  »cn  10  Ä^örnern minbeftenä  5V2  «ferner  abgeben  fcnnen.  Bugteid}  erweitert fi(^  na^  §  14  mit  bem  fteigenben  Äörnerertrag  be§  SSobenä ber  ^^(nbau  ber  @bene  tum  31,5  big  ju  34,?  aufteilen  \)Dn ber  ©tabt.  2)urd)  biefe  gleid^jeitige  Steigerung  ber  inten=^ fiöen  unb  ber  ej:tenfiüen  .Kultur  würbe  bie  33eüölferung  beS ganzen  ©taatö  um  dwa  50  pßt.  yermel)rt  werben  fönnen; unb  biefe  größere  S^Dlf^menge  würbe  ebenfc  reid)lid)  ernährt werben  al§  frütjer  bie  fleinere.
 
 ^ie  @rö§e  ber  Äonfumtion  in  ber  ©tabt  mu§.  Wenn man  nid^t  einzelne  Sa^re  fonbern  längere  Zeiträume  über= blicft,  mit  ber  ©rö^e  be§  ©infommeng  biefer  2tabt  im  5ßer=
 t)ältni^   fte^en.      ^ei    einem   gleid)bleibenben   Ertrage    beg
@@ -7807,7 +7920,8 @@ AÜr  ben  Äciufer  hat  ber  auö  ber  ^Jiät^e  ju  53carft gebrachte  JHüc
 
 2)a  biefer  ©elüinn  bauernb  ift,  unb  jä^rlicf)  n.neber!et)rt, fo  gibt  auä)  ber  ©runb  unb  33oben  feine?  @ut§  eine  jäl)r= lid)e  9^ente.
 
-2)ie  Sanbrente  eineö  &ut^  entf^uingt  alfo auä  bem  S^orjug,  ben  eö  Dor  bem,  bnvä)  feine Sage  über  burcf)  feinen  23oben,  fd)Ied^teften  @ute, tuelcf)eö  gur  ^efriebigung  beö  iBebarfg  nod; ^rübnfte  t^erö orbringen  mu^,  befi^t.
+2)ie  Sanbrente  eineö  &ut^  entf^uingt  alfo auä  bem  S^orjug,  ben  eö  Dor  bem,  bnvä)  feine
+Sage  über  burcf)  feinen  23oben,  fd)Ied^teften  @ute, tuelcf)eö  gur  ^efriebigung  beö  iBebarfg  nod; ^rübnfte  t^erö orbringen  mu^,  befi^t.
 
 ®er  Söert^  biefeg  SSorgugg,  in  ©elb  ober  Äorn  aug= gebrücft,  begeic^net  tk  ©ro^e  ber  Sanbrente.
 
@@ -8017,11 +8131,13 @@ bleibt  ^ieinertrag   393  2:^Ir.  11  §1.
 
 2)iefe  jur  ^efttmmung  beg  öHtterirert^e  i^on  ^eu, <BitDl>  unb  ©rag  enttücrfene  $8ered)nuno(  reichte  aber  ^ur Höfling  ber  üürliegenben  3lufgabe  nid;!  aug,  tnbem  ju biefem  3werf  ber  35iitterertrag  ber  Äübe  unb  1ämmttid)e mit  ber  SButter^robufticn  »erbunbenen  heften  befannt  fein muffen.
 
-(5g  tttar  begl^alb  not!^n)enbtg  für  eine  ^^cHänberci  v>o\i ber  ®rc§e  unb  ©üte,  wie  wir  fie  hei  ber  5ßerpac!)tung angenommen ,  eine  ^eredmung  beg  örtragg  unb  ber Soften,  hei  ^Betreibung  auf  eigene  9^e(i^nung,  ju  entwerfen —  unb  iä)  legte  f)ierbei  bie  ju  %.  bei  einer  fleinen  .'QoU (änberei  in  ben  3al)ren  1810 — 15  gemad)ten  (5rfat)rungen §um  ©runbe.
+(5g  tttar  begl^alb  not!^n)enbtg  für  eine  ^^cHänberci  v>o\i ber  ®rc§e  unb  ©üte,  wie  wir  fie  hei  ber  5ßerpac!)tung angenommen ,  eine  ^eredmung  beg  örtragg  unb  ber
+Soften,  hei  ^Betreibung  auf  eigene  9^e(i^nung,  ju  entwerfen —  unb  iä)  legte  f)ierbei  bie  ju  %.  bei  einer  fleinen  .'QoU (änberei  in  ben  3al)ren  1810 — 15  gemad)ten  (5rfat)rungen §um  ©runbe.
 
 2)ie  Äüf)e  l^atten  in  biefem  Beitraum  im  5}urd;fd)nitt px.  «Stürf  jä^rtid)  1185  ^])ctt  ?[RiIc^  gegeben.
 
-2)ie  33utter,  weld)c  nad)  Sefriebivgung  beg  SBebürfniffeg ber  .^augt)altung  übrig  blieb,  würbe  nad)  einer  nabe  liegenben fleinen  Stabt  in  einzelnen  '^^funben  perfauft.  @g  ift  l)ier aber  ber  ©ebraud),  baf?  bie  nad)  ben  <Stäbten  i^erfauftc 23utter  nid)t  gewogen,  fcnbern  mit  einem  fcgenannten  *J.*funb= fa§  gemeffen  wirb.  2)ieg  ^funbfafi  entfiält-  aber  mel^r  a(g ein  *^funb  ober  32  ioih  33utter,  unb  aui?  mcbrmaligen 5ßiegungen  ergab  fid)  bamale,  baf;  cg  im  ^urd)fd)nitt 36  Süt^i  33uttcr  fa^tc.
+2)ie  33utter,  weld)c  nad)  Sefriebivgung  beg  SBebürfniffeg ber  .^augt)altung  übrig  blieb,  würbe  nad)  einer  nabe  liegenben fleinen  Stabt  in  einzelnen  '^^funben  perfauft.  @g  ift  l)ier aber  ber  ©ebraud),  baf?  bie  nad)  ben  <Stäbten  i^erfauftc 23utter  nid)t  gewogen,  fcnbern  mit  einem  fcgenannten  *J.*funb= fa§  gemeffen  wirb.  2)ieg  ^funbfafi  entfiält-  aber  mel^r  a(g ein  *^funb  ober  32  ioih  33utter,  unb  aui?  mcbrmaligen 5ßiegungen  ergab  fid)  bamale,  baf;  cg  im  ^urd)fd)nitt
+36  Süt^i  33uttcr  fa^tc.
 
 234
 
@@ -8058,7 +8174,9 @@ foften,  8^/5  §1.  m-s  fei.
 ^tcrauö  ergifit  ftd)  fplgenbe  (Einnahme:
 69  Äüf)e  ä  72  getneffene  ^^funbe  geben
 
-4968  «5  Sutter  ä  8^/5  B^m  ma(i)t  890  %^ix.  b^ims I)er  Sßertfe  ber  Kälber  imb  bte  5Ru^ung ber  abgeral^mtett  93KIA  §ur  Ääfe= Bereitung  unb  jur  (5cbit>einemäftung i[t  angefcblagen  §u  'A  beß  SÖertfie
+4968  «5  Sutter  ä  8^/5  B^m  ma(i)t  890  %^ix.  b^ims
+I)er  Sßertfe  ber  Kälber  imb  bte  5Ru^ung ber  abgeral^mtett  93KIA  §ur  Ääfe=
+Bereitung  unb  jur  (5cbit>einemäftung i[t  angefcblagen  §u  'A  beß  SÖertfie
 ber  33utter,  alfo  gu      .    .     .     •     .  222  3:^Ir.25§(.
 
 Summe  \\i2^{x.30^i.
@@ -8134,7 +8252,8 @@ ober  87  Va  ^  SSutter  ä  8^/5  fei.  ^'3  =       15,67
 5)  Ueberfc^ufe, ^ ^-  =         5,54
 
 3u  bemerfen  ift  aber,  ha^  unter  ben  für  bie  3Sie|ibaltung
-unb  SButterprcbuftion  berechneten  Ä'often  bie  3infen  nom SBerf^  beg  5Biebftallg  unb  bie  übrigen  allgemeinen  .^ultur^ foften  nic^t  mitbegriffen  unb  nid)t  aufgefübrt  finb.  T^a  aber erft  bag,  wag  naä)  Slbgug  ber  allgemeinen  .^'ulturfüften  t^on bem  lleberfd)ufe,  ben  bie  SSie^^altung  gewäbrt,  übrig  bleibt, eine  Sanbrente  bilbet:  fo  fül)rt  bieg  §u  ber  grage,  wie  bie auf  bie  23iebba(tung  fallenben  allgemeinen  Ä'ulturfoftcn  aug=
+unb  SButterprcbuftion  berechneten  Ä'often  bie  3infen  nom
+SBerf^  beg  5Biebftallg  unb  bie  übrigen  allgemeinen  .^ultur^ foften  nic^t  mitbegriffen  unb  nid)t  aufgefübrt  finb.  T^a  aber erft  bag,  wag  naä)  Slbgug  ber  allgemeinen  .^'ulturfüften  t^on bem  lleberfd)ufe,  ben  bie  SSie^^altung  gewäbrt,  übrig  bleibt, eine  Sanbrente  bilbet:  fo  fül)rt  bieg  §u  ber  grage,  wie  bie auf  bie  23iebba(tung  fallenben  allgemeinen  Ä'ulturfoftcn  aug=
 gumitteln  unb  ju  beftimmen  finb.    (6)
 
 2)a  mir  in  ber  2Ötrfltd)fett  !etne  reinen  23iet)iüirt^fc^aften, fonbern  nur  fcld)e  Sßirt^jc^aften,  in  iüeld)en  bie  ^ieftjuc^t
@@ -8186,11 +8305,13 @@ bie  5(uggaben  §um  Slbeil  in  @elb  gum  S^^eil  in  Äorn  au^' gebrücft. 
 ftet)en,  lä^t  fid;  —  wenn  man  einen  allgemeinen  DJia^ftab
 
 ^ahm  iinll  —  bte  3ötrt^f(|aft8auggaBe  mä)i  inebr  burd)
-^oxn  unb  ©elb  allein  auöbrücfen,  fcnbern  man  mu§  ben S^eü  ber  3(u§gabe,  ber  in  ber  3}eriüenbung  Den  ^iet)= l^robnften  6efte!^t,  aud)  in  SSie^prcbuften  angeben,  «nb  ntc^t auf  .^orn  rebuciven.
+^oxn  unb  ©elb  allein  auöbrücfen,  fcnbern  man  mu§  ben
+S^eü  ber  3(u§gabe,  ber  in  ber  3}eriüenbung  Den  ^iet)= l^robnften  6efte!^t,  aud)  in  SSie^prcbuften  angeben,  «nb  ntc^t auf  .^orn  rebuciven.
 
 (Sine  t^cffig  genaue  Unterfi^eibung  unb  33erecfinung
 ift  |ier  n{d)t  ju  erreichen;  aber  icf)  glaube,  ba^  n)tv  unö
-ber  SBa^rl^eit  febr  nähern,  wenn  irir  bte  allgemeinen Äulturfoften  in  SSie^probuften,  bte  %beit§fDften  aber  luie bi§^er  ^u  ^A  in  .fern  unb  ^u  'A  in  @elb  auöbrücfen.
+ber  SBa^rl^eit  febr  nähern,  wenn  irir  bte  allgemeinen
+Äulturfoften  in  SSie^probuften,  bte  %beit§fDften  aber  luie bi§^er  ^u  ^A  in  .fern  unb  ^u  'A  in  @elb  auöbrücfen.
 
 2)er  Ertrag  einer  .^ub  ift  gleicb  87  V2  ^  ^Butter.
 
@@ -8346,10 +8467,12 @@ feinen  O^einertrag  gibt,  fenbern  mit  einem  iüirf(id)en  33er= luft  Derbu
 2)aä  vHefultat,  i)a^  hie  SSutterprobuftion  nur  in  ben entfernten  (^iegenben  mit  2]ertbeil  betrieben  u^erben  fann, Ratten  unr  aud^  id)on  aud  ber  im  §  19  mitgetbeilten allgemeinen  formet  —  vermöge  u^eidier  fid)  für  jebe» ©eiüäc^g,  beffen  i^robuftionefcften  unb  beffen  Ertrag  oon einer  gegebenen  fläche  befannt  finb,  bie  (Stelle  nacbweifen lä^t,  njo  baffelbe  erzeugt  n"»erben  muf;  —  entnncfcln  tonnen. dlad)  biefer  ©L^nnel  ift  im  §  Uj  für  ein  ^Probuft,  n^elcbey in  ^infid)t  ber  ""Prebuftiimefoften  fid)  wie  14  :  1  unb in  -öiufidit  ber  S^ranö^ortfcften  mir  2  :  1  gegen  ^)iort'en t»erbält  —  unb  ungefäf)r  in  biefem  33erl;ältnifi  uuu'ben ^utter=  unb  ©etreibe^n-cbuftion  gegen  einanbcr  fte^en  — bered;net  luorben,  baf;  baffelbe  an^  ber  ''riäbc  ber  Stabt nur  gu  9,2  fei.,  au§  ber  30  ll^teilen  entfernten  ©egeub aber  ju  5,3  f;(.  t>a^  i^funb  nadi  ber  (Etabt  geliefert  iverben fönne.  J\ann  nun  —  anc  ee  hier  ber  Aall  ift  —  ber  gange 58ebarf  burd)  i)ie  entlegene  (Mcgcnb  bcfriebigt  werben,  fo beftimmt  ber  %)xei^,  ju  nHld)cm  biefe  Wegenb  ein  fold^ey '^robuft  nad^  ber  '3tabt  liefern  fann,  aud)  ben  ''?.1iittelpveit<
 biefeg  ^Probufty    in  ber  Stabt    felbft,    unb    eä   ge^t  bierauv
 
-henm-,  bvit?  bie  (i-v,^eiti-^uiu]  biefeö  'Probuftß  in Der  3^cät)e  bev  Stabt  mit  33erlu[t  üevbunben
+henm-,  bvit?  bie  (i-v,^eiti-^uiu]  biefeö  'Probuftß  in
+Der  3^cät)e  bev  Stabt  mit  33erlu[t  üevbunben
 [ein    mu^.
 
-@8  fc^eint  bemnac^,  ta^  bte  ber  ©tabt  näber  gelegenen Greife  bie  SSietjjuc^t  ganj  aufgeben  unb  [trf)  blc^  bem  weit einträglichem  .f  ornbau  wibmen  müßten.
+@8  fc^eint  bemnac^,  ta^  bte  ber  ©tabt  näber  gelegenen
+Greife  bie  SSietjjuc^t  ganj  aufgeben  unb  [trf)  blc^  bem  weit einträglichem  .f  ornbau  wibmen  müßten.
 
 2)ieö  luürbe  auch  unftreitig  ber  ^aii  fein,  wenn  e§  ni(t)t hmä)  ein  merfiiuirbigee  ®efe^  ber  '^latur  peri^inbert  unb unmöglid;  gemalt  würbe.
 
@@ -8396,7 +8519,8 @@ beö  nnd)tic^en  ©efe^eö  gelangt:
 bat!  unter  Ü^erfjäftnii'fcn,  nne  bie  bes  iiotirten  Staatö, bie  auö  ber  33iel;5nd)t  entf^n-ingenbc  Sanbrcnte  in  bcn ber  ©tabt  nät)er  gelegenen  (^egenben,  mit  '^luena^me beö  Ä'reifeö  ber  freien  äßirtftfc^aft,  unter  5^ull  tjerab=
 [inten  unb  negatiü  luerben  mu|.
 
-^an  l)at  aber  l)äufig  ni(i)t  erfannt,  ha^  burd^  biefe Unterfud)ung  ein  ©efe^  gefunben  ift,  fonbern  bet)auptet,  baß erhaltene  3fiefultat  fei  nur  baburd)  erlangt,  baf?  bei  ber tlnterfud)ung  ^tülje  mit  geringem  9)Ulcf)=  unb  ^utterertrag jum  ©runbe  gelegt  lüorben,  leibe  aber  feine  Slnwenbung  auf Äü^e  wn  grc^erni  (ärtrage.
+^an  l)at  aber  l)äufig  ni(i)t  erfannt,  ha^  burd^  biefe
+Unterfud)ung  ein  ©efe^  gefunben  ift,  fonbern  bet)auptet,  baß erhaltene  3fiefultat  fei  nur  baburd)  erlangt,  baf?  bei  ber tlnterfud)ung  ^tülje  mit  geringem  9)Ulcf)=  unb  ^utterertrag jum  ©runbe  gelegt  lüorben,  leibe  aber  feine  Slnwenbung  auf Äü^e  wn  grc^erni  (ärtrage.
 
 3ur  Prüfung  biefer  SSel^auptung  werbe  iä)  jc|it  üon
 einem  anbern  ©tanb^unft  auögef)en,  unb  biefe  ^Berechnungen auf  eine  .^ollänberei  üon  großem  ißutterertrage  grünben.
@@ -8464,7 +8588,8 @@ ZW.  5«V3
 
 Transporttofien
 
-©onfiige Sluögafcen
+©onfiige
+Sluögafcen
 
 3:^11:.  W/s
 
@@ -8716,7 +8841,8 @@ li^ft  fct)ü^en  ju  muffen.    (7)
 Quellen,
 
 1)  (S§  finbet  eine  allgemeine  SSorliebe  für  ?5leifd)f|)eifen
-ftatt,  unb  jeber,  ber  ntc^t  in  ber  äuf^erften  ^ürftigfeit lebt,  eern^enbet  einen  S^^eil  feiner  (äinnal)me  auf  hie (Erlangung  biefe§  n,>D!^lfd)medenben  unb  fräftigen 5Ral)rung§mittelg.
+ftatt,  unb  jeber,  ber  ntc^t  in  ber  äuf^erften  ^ürftigfeit lebt,  eern^enbet  einen  S^^eil  feiner  (äinnal)me  auf  hie
+(Erlangung  biefe§  n,>D!^lfd)medenben  unb  fräftigen 5Ral)rung§mittelg.
 
 2)  5)ie  ©emüfe  unb  bie  Kartoffeln  finb  -—  mit  alleiniger
 3lu§naf)me  ber  fe^r  grcfien  ©täbte  —  überall  ein  toeit uio^lfeilere§  5ca^runggmittel,  al§  ha^  ^rob  unb  bie
@@ -8810,7 +8936,8 @@ maftung  beftimmten  .Kartoffeln  birect  ^ur  menfd)licf)en  9ial)=^ rung  üer
 
 3}ermel)rt  fi(^  bagegen  in  einem  Staat  burd)  bie  @in= fü^rung  beä  .fartoffelbaues  tu  3Solfömenge  )o  febr,  unb finft  in  y5olge  biefer  S^erme^rung  ber  !iJlrbeitglo!bn  fo  tief, ba^  ber  5){rbeiter  für  feinen  ^o})n  nur  .Kartoffeln  erfaufen fann,  unb  o^ne  iBei^ülfe  animalifd)er  ©Reifen  ganj  ober grö^tent^eilg  i^on  J^artoffeln  leben  mu^ :  fo  ift  biefer  Suftanb beg  Staats  einer  ber  bejammerngwürbigften.
 
-2)te  .Kartoffeln  fönnen  nid)t,  wie  ba^  betreibe,  von einem  Sa^r  jum  anbern  aufgehoben  werben:  eg  fann  ber Ueberfluf;  beg  einen  Saures  nid;t  ben  5.^angel  be§'  anbern erfe^en.
+2)te  .Kartoffeln  fönnen  nid)t,  wie  ba^  betreibe,  von einem  Sa^r  jum  anbern  aufgehoben  werben:  eg  fann  ber
+Ueberfluf;  beg  einen  Saures  nid;t  ben  5.^angel  be§'  anbern erfe^en.
 
 ?0^i§rat^en  nun  bie  .Kartoffeln,  fo  ift  feine  Rettung bm  ben  Uebergang  uon  einem  tt)euren  5U  einem  wohlfeilen ?{at)runggmittel  —  wie  ber  vom  g'leifd;  ju  .Kartoffeln  —
 möglid),    unb   eg   tritt   ber    3uftanb   ein,   wovon  3!)?alti^uo
@@ -8841,7 +8968,8 @@ Da  in  biefem  Greife  bie  ^anbrente  beö  '-i^obenö  unb  ber Sßertb  be8 
 
 Sßenn  ber  33ebarf  ber  (Stabt  an  animalifd)en  ^>robu!ten eine  3tu§bel}nung  ber  33ie^3ud)t  H^  50  ÜJ^eilen  um  i)ie  (Stabt berurn  erforbert,  fo  ift,  wie  wir  oben  gefet)en  baben,  ber 93tittel^rei§  ber  33utter  in  ber  ®tabt  =  5,6?  ^l  ^"^h  für bag  ^funb,  unb  mit  biefem  'greife  ber  3?utter  wirb  ber ^Prei§  ber  anbern  t^ierifc^en  (ärjeugniffe,  aiv  3ßclle,  fettem y^(eifd)  u.  f.  w.  im  Serljältni^  fteben.
 
-T)et  JKeinertrag  einer  ^ut)  beträgt  nad)  unfern  obigen Unterfud)ungen  für  bie  ©egenb,  weld)e  uon  ber  3tabt  ent-
+T)et  JKeinertrag  einer  ^ut)  beträgt  nad)  unfern  obigen
+Unterfud)ungen  für  bie  ©egenb,  weld)e  uon  ber  3tabt  ent-
 fernt ift:    30  gJieilen    0,99  3:blr.  ^3,
 
 40  „  0,59         „
@@ -8880,7 +9008,8 @@ wal)rnät)me,  würbe  i^n  üor  bem  3rrt^um  bewatjren,  als läge  eö  nur 
 ©ie  t)ö^ern  2ßirtl)fd)aftöf^fteme  ^aben  baburdb,  ba|  fie
 fünftlic^er,  com^licirter  finb,  unb  ^ugleic^  bcliere  ©infic^ten unb  Äenntniffe  erf orbern,  für  ha^  3tuge  etwa§  33lenbenbe0 unb  3Serfüf)rerifc^eg.
 
-2)a  nun  biefe  ^ol^ern  äBirtt)fd^aftöarten  an  ben  Orten, WD  fie  lanbübli^  finb,  unleugbar  einen  großem  Ertrag
+2)a  nun  biefe  ^ol^ern  äBirtt)fd^aftöarten  an  ben  Orten,
+WD  fie  lanbübli^  finb,  unleugbar  einen  großem  Ertrag
 geben  unb  ben  Soben  i^öt)er  benu|ien,  fo  ift  ber  3i'ttbum,
 „ba§  man  nur  hie  nöttjigen  Äenntniffe  gu  befi^en  brauci^e, um  ein  t)ö^ereö  3Birtl)fd)aftöf^ftem  in  eine  weniger  fultiüirte ©egenb  einzuführen",  {eiä)t  su  entfc^ulbigen,  aber  aurf)  um
 fo  gefät)rli(|er.
@@ -8896,9 +9025,11 @@ er  oft  gemvict)t  werben  fcnnte.
 
 Der  ifotirte  (Staat  ftef(t  in  .pinfic^t  bee  3(cferbaue0  ^^u^^ gleich  ba^  33{(b  einee  unb  beffelben  Staats  in  t^erfc^iebenen 3al6rl)unberteit  bar.
 
-SScr  einem  Jakbunbert  irurbe  in  9}?ecflenburg  b[o§ rreife(bernnrtt)fd)aft  getrieben,  unb  biefe  war  ben  bamaligen SSerbältniffen  a((ein  angemeffen.  3n  ben  frübeften  Seiten waren  Sagb  unb  SBie'^sucbt  wa'^rfcf)ein(id^  bie  einzigen  tlueßen ber  (Srnä^rung.  -Dagegen  wirb  im  näcftften  Jabrbunbert He  ?5rucf)twecbielwirtbid)aft  bier  r»ieUetcbt  eben  fo  allgemein lein,  alß  jep  hie  .iaoi?^elwirtbf(^att.
+SScr  einem  Jakbunbert  irurbe  in  9}?ecflenburg  b[o§ rreife(bernnrtt)fd)aft  getrieben,  unb  biefe  war  ben  bamaligen SSerbältniffen  a((ein  angemeffen.  3n  ben  frübeften  Seiten waren  Sagb  unb  SBie'^sucbt  wa'^rfcf)ein(id^  bie  einzigen  tlueßen ber  (Srnä^rung.  -Dagegen  wirb  im  näcftften  Jabrbunbert
+He  ?5rucf)twecbielwirtbid)aft  bier  r»ieUetcbt  eben  fo  allgemein lein,  alß  jep  hie  .iaoi?^elwirtbf(^att.
 
-Sc  Xüie  ber  l^eicfetbum  unb  tie  58ef  clferung  eine§  ©taatg fteigen,  ic  wirb  aud)  ein  mebr  intenfiüer  Sanbbau  Bort'^eiU ^ft.  Sinb  bie  S?erbältni[fe  nun  bi^  ju  bem  ^unft  gereift, ba^  bie  3(nwenbung  eine?  bpfjern  3:"ßirtt)f(f)aft§ft)[temy  nüPilicft wirb,  fc  ift  aud)  ba^  Sßerf  bes  Sanbwirtbs,  ber  biefe SSirt^fc^aft  guerft  einführt,  ber  5ßerafängli6feit  nic^t  unter* werfen.  T)iefe  5öirtf)fd)aft  wirb  fid)  nid)t  b(p§  auf  feinem C^ute  erf)alten,  fcnbern  fid),  ^war  langfam  aber  unwiber= ftet)Hd),  über  ba§  ganje  Sanb  verbreiten  unb  fo  tic  (anbübliche  3öirtf)fd)aft  werben.
+Sc  Xüie  ber  l^eicfetbum  unb  tie  58ef  clferung  eine§  ©taatg fteigen,  ic  wirb  aud)  ein  mebr  intenfiüer  Sanbbau  Bort'^eiU ^ft.  Sinb  bie  S?erbältni[fe  nun  bi^  ju  bem  ^unft  gereift, ba^  bie  3(nwenbung  eine?  bpfjern  3:"ßirtt)f(f)aft§ft)[temy  nüPilicft wirb,  fc  ift  aud)  ba^  Sßerf  bes  Sanbwirtbs,  ber  biefe
+SSirt^fc^aft  guerft  einführt,  ber  5ßerafängli6feit  nic^t  unter* werfen.  T)iefe  5öirtf)fd)aft  wirb  fid)  nid)t  b(p§  auf  feinem C^ute  erf)alten,  fcnbern  fid),  ^war  langfam  aber  unwiber= ftet)Hd),  über  ba§  ganje  Sanb  verbreiten  unb  fo  tic  (anbübliche  3öirtf)fd)aft  werben.
 
 Die^  war  in  ^Diecflenburg  ber  <yaU,  als  hie  MoppeU wirtbfc^aft  ^uerft  eingefüf)rt  würbe;  hie^  war  in  ©ngtanb ber  $a((,  alö  bie  Äo^pel=  unb  5)reifelberwirtbfd)aft  ber $rud)twe(i^fe(wtrtbfd)aft  weid)en  mußten.
 
@@ -8925,7 +9056,8 @@ pngtg  tft.
 
 3ßtr  !^aben  ferner  ^z\  unfern  Unterfu(^ungen  einen vStanb^unft  jum  ©runbe  gelegt,  mc  bie  mit  bem  l^anbbau öerbunbenen  \?(uögaben  3U  V4  in  @elb  unb  3U  ^/4  in  Äorn viuögebrücft  «werben  muffen  —  unb  mir  fcnnten  baburcb  für \i<x%  gegebene  @ut  \)t\  jebem  2ßect)fe(  ber  ©etreibepreifc  ben ^Reinertrag  unb  \kt  ^emirt^fdviftungsart  beftimmen.
 
-©ann  baben  mir  aber  ^\\^  bie  :3?eränberung  \\\  ben (?öetreibepreifen  burd^  \Az  gröf^ere  ober  geringere  Entfernung
+©ann  baben  mir  aber  ^\\^  bie  :3?eränberung  \\\  ben
+(?öetreibepreifen  burd^  \Az  gröf^ere  ober  geringere  Entfernung
 ßpm  'D(arft|)Iati,  alfo  gleid)fam  räumli*  bargeftefft,  unb  auf
 biefe  Sßeife  ben  ifolirten  e^taat  conftruirt.
 
@@ -8977,7 +9109,8 @@ Diefe  ^auptrefultate  unb  mit  tbncn  alle  barauö  gezogenen ^Folgerungen  b
 
 2öirtl)f(i)attöarten  [t*  trennen,  mirb  ber  ^}?et{en^af)l  nad> ftd)  änbern,  1)tefe  3a&(en  btenen  ^ier  aber  nur  ;^ur  5ßer= ftnnltcbnng  ber  3bee  unb  finb  fctneönjegö  üon  einem  mefent^ liefen  ÖinfTu^  auf  tie  entmtrfeltcn  ^^auj^tgejefic :  benn  es  tft in  biefcr  33egiel)unc\  ^■^Ieid)gültig ,  oh  5.  33.  ber  .streiß  ber 5)retfelbertt)irtl)fc^aft  einige  '33letlen  nä^er  L^ber  entfernter ßon  ber  ©tabt  anfängt.
 
-'}i\iä)  (ä^t  fid),  une  im  iJtnl^ang  sub  No.  8  bargett)an tft,  bie  Ungleichheit,  njelc^e  barauö  entfte{)t,  ha^  mit  ber gunebmenben  (Entfernung  Bon  ber  ©tabt  ber  Sßertb  beö (J^etreibeö  unb  ber  Sßertb  ber  3Steb^robufte  nid^t  in  gleichem Tser'^ältni^  abnehmen,  burc^  eine  '^(enberung  be£(  iBrni^ei, meldier  angeigt,  ber  wie  Dielfte  %U\\  ber  iHusgabe  in  (^elb auögubrittfen  ift,  genau  nneber  auegleicben.  3öenn  nun aud)  iiie  auö  ber  Söirflic^feit  entnommene  Duote  i?Dn  '/4 für  bie  3Sert)äItniffe  beö  ifolirten  (Staat§  nit^t  gutreffenb  fein fann:  fc  ift  ha^^  ^erfa^ren  felbft,  bie  33teI)prDbufte  ifjrem Sßertf)  nach  auf  !)iccfen  gu  rebuciren,  baburA  bod)  üöCftg gere^tfertigt,  unb  hie  ^^^iöglicfefeit,  auf  biefem  3®ege  rid)ttge 0?efu(tate  gu  erlangen,  barget!^an.
+'}i\iä)  (ä^t  fid),  une  im  iJtnl^ang  sub  No.  8  bargett)an tft,  bie  Ungleichheit,  njelc^e  barauö  entfte{)t,  ha^  mit  ber gunebmenben  (Entfernung  Bon  ber  ©tabt  ber  Sßertb  beö
+(J^etreibeö  unb  ber  Sßertb  ber  3Steb^robufte  nid^t  in  gleichem Tser'^ältni^  abnehmen,  burc^  eine  '^(enberung  be£(  iBrni^ei, meldier  angeigt,  ber  wie  Dielfte  %U\\  ber  iHusgabe  in  (^elb auögubrittfen  ift,  genau  nneber  auegleicben.  3öenn  nun aud)  iiie  auö  ber  Söirflic^feit  entnommene  Duote  i?Dn  '/4 für  bie  3Sert)äItniffe  beö  ifolirten  (Staat§  nit^t  gutreffenb  fein fann:  fc  ift  ha^^  ^erfa^ren  felbft,  bie  33teI)prDbufte  ifjrem Sßertf)  nach  auf  !)iccfen  gu  rebuciren,  baburA  bod)  üöCftg gere^tfertigt,  unb  hie  ^^^iöglicfefeit,  auf  biefem  3®ege  rid)ttge 0?efu(tate  gu  erlangen,  barget!^an.
 
 §  28.
 
@@ -9150,7 +9283,8 @@ jlüifcfeen  Ä.  2!ß.  unb  %.  S).  3ß.  einen  bebeutenben  6inf[u|3.
 
 @o  wie  ber  C'^eometer  mit  ^Punften  obne  ?fu§be^nung, mit  l'inien  otjne  ^^reite  red)net,  bie  bod)  hexte  in  ber  2Birf= liä^teit  nid,^t  ju  finben  finb:  fo  bürfen  aud;  wir  eine  wirt'enbe Äraft  oon  allen  ?cebenumftänben  unb  allem  .{ufviUigen  ent= fleiben  unb  nur  fo  fönnen  wir  erfennen,  weld^cn  ^^Int^eil  fie an  ben  6rfd)einungen  bat,  bie  uno  oorliegen.
 
-X)a  e»  für  ein  ein^elneö  ®ut  mogltci}  ift,  einen  'Bianbpunft  in  bem  ifolirten  Staat  aufjufinben,  ber  mit  ben 3}erf)ältni[fen  beffe(6en  übereinftimmt ;  fo  (äfst  ficf),  abjefeben Don  ber  @(i)iüierigfeit  ber  *^u§fü^rung,  hie  9}?ögücf)feit  nirf)t leugnen,  für  ein  gan,3C§  Sanb  eine  (Sfearte  ju  entirierfen,  auf iüe(d)er  ber  .^rei§,  wcju  eine  ©egenb  gehört,  burd)  hk ?särbung  angebeutet  wäre.  (Sine  folc^e  (Sparte  irürbe  eine bcc^ft  intereffante  unb  inftructife  Ueberfid^t  getv>äf)ren.  Vie Äreife  irürben  aber  nic^t,  luie  in  unferm  ifolirten  3taat regelmäßig  auf  einanber  feigen,  fcnbern  bunt  burcbeinanber gemifc^t  fein:  e§  fcnnte  v  ^-  ^^^  100  93Jeilen  Don  ber ^au^tftabt  entfernte,  aber  an  einem  ?^lu[fe  liegenbe  unb  mit einem  fe^r  frud)tbaren  33cben  ferfe^ene  ®ut  ^um  britten Äreife  geboren,  luälirenb  ba?i  10  9)teilen  t>on  ber  Stabt
+X)a  e»  für  ein  ein^elneö  ®ut  mogltci}  ift,  einen  'Bianbpunft  in  bem  ifolirten  Staat  aufjufinben,  ber  mit  ben 3}erf)ältni[fen  beffe(6en  übereinftimmt ;  fo  (äfst  ficf),  abjefeben Don  ber  @(i)iüierigfeit  ber  *^u§fü^rung,  hie  9}?ögücf)feit  nirf)t leugnen,  für  ein  gan,3C§  Sanb  eine  (Sfearte  ju  entirierfen,  auf iüe(d)er  ber  .^rei§,  wcju  eine  ©egenb  gehört,  burd)  hk ?särbung  angebeutet  wäre.  (Sine  folc^e  (Sparte  irürbe  eine bcc^ft  intereffante  unb  inftructife  Ueberfid^t  getv>äf)ren.  Vie Äreife  irürben  aber  nic^t,  luie  in  unferm  ifolirten  3taat regelmäßig  auf  einanber  feigen,  fcnbern  bunt  burcbeinanber gemifc^t  fein:  e§  fcnnte  v  ^-  ^^^  100  93Jeilen  Don  ber ^au^tftabt  entfernte,  aber  an  einem  ?^lu[fe  liegenbe  unb  mit einem  fe^r  frud)tbaren  33cben  ferfe^ene  ®ut  ^um  britten
+Äreife  geboren,  luälirenb  ba?i  10  9)teilen  t>on  ber  Stabt
 liegenbe  @ut  mit  «Sanbboben  jum   fecl)§ten  Greife  gehörte.
 
 3Bir  luenben  un»  jet^t  ju  ber  iBetrad;tung  eines  mit  ber l*anbn)irtl)f(^aft  uatürlidi  üerbunbenen  ©ewerbey  unb  einiger Äultur^iüeige,  bereu  im  erften  ^^Ibfc^nitt,  um  ben  3ufammen= ^ang  nic^t  ,^u  unterbred^eu ,  feine  (Snüäbnung  gefd)eben  ift, unb  hie  wir  je'^t  mit  iöe^iebung  auf  hie  3Sirtlid>feit  burd)= ge^en  fönnen.
@@ -9240,7 +9374,9 @@ begehrt  wirb,  unb  ber  ^reig  berfelben  ftetgt.
 
 SSenn  ber  Käufer  gwifc^en  Sßaaren,  hie  eine  burd)  bie anbere  erfe^t  werben  fonnen,  bie  5tugwal)(  '^at,  fo  wä^It  er biejenige,  hie  bei  gleicher  5Braud)barfeit  für  i^n  hie  wol^Ifeilfte
 
-tft.  ©tttft  nun  bcr  ^retg  beg  2^ud)8,  wcifirenb  ber  ^ret8 ber  anbern  33efletbunggmitte(  berfelbe  hieihi,  fo  t^erme^rt  ftcfc ber  3Serbraud)  be§  Swrf)^,  unb  ber  ber  anbern  33ef(etbung0= mittel  wirb  einge[{i)ränft.  Um  ben  üermef)rten  ^ebarf  an Iviö)  ju  liefern  wirb  eine  größere  Duantität  SBofle  aU  frül^er erforbert,  ju  beten  .öertcrbrtngung  ber  '^rcbucent  nur  burcf) erl^öl^te  greife  bewogen  werben  fann.  ^et  ber  fteigenben ?Rac^frage  naä)  Znä)  wirb  auc^  ber  ^^afericant  einen  ^ö^ern a(g  ben  gewDbnlicE)en  ©ewinn  iie))m  unb  babur(^  gur Erweiterung  feiner  gaBrif  aufgeforbert  werben.  1)ie  5Bcr= f^eile  ber  neuen  (gntberfungen  tfeeilen  fid)  a(fc  anfangt 3Wi[(i)en  bem  Käufer,  bem  ?^a6ricanten  unb  bem  '^'»robucenten beö  rc'^en  5)lateriatg.  £)ie  ?^abrifen  fcnnen  aber  in  furger ^tii  fo  "meit  öermel^rt  unb  erweitert  werben,  ba'^  [ie  ben 33egef)r  an  B^bricaten  befriebigen  fönnen,  unb  bann  bort  ber bcf)ere  ®ewinn  in  Unternel^mimgen  biefer  ?(rt  auf;  (ang= famer  gebt  bie  5ßerme^rung  be8  rc^en  9)?aterial§  \>ün  ftatten, unb  fp  wirb  aud^  ber  ©ewinn  beö  ^rcbucenten  hei  ber (^rgeugung  biefe§  9)Jateria(ä  längere  Seit  bauern;  aber  enb* Hc^  mu§  auc^  f)ier  bie  ^erüorbringung  mit  bem  33ege^r  inö ©leic^gewic^t  treten,  unb  bann  femmt  ^ule^t  ber  ganje 2}Drtl)ei(  ber  ßntbecfung  bem  Käufer  ober  2Serbraud)er  ber
+tft.  ©tttft  nun  bcr  ^retg  beg  2^ud)8,  wcifirenb  ber  ^ret8 ber  anbern  33efletbunggmitte(  berfelbe  hieihi,  fo  t^erme^rt  ftcfc ber  3Serbraud)  be§  Swrf)^,  unb  ber  ber  anbern  33ef(etbung0= mittel  wirb  einge[{i)ränft.  Um  ben  üermef)rten  ^ebarf  an Iviö)  ju  liefern  wirb  eine  größere  Duantität  SBofle  aU  frül^er erforbert,  ju  beten  .öertcrbrtngung  ber  '^rcbucent  nur  burcf) erl^öl^te  greife  bewogen  werben  fann.  ^et  ber  fteigenben ?Rac^frage  naä)  Znä)  wirb  auc^  ber  ^^afericant  einen  ^ö^ern a(g  ben  gewDbnlicE)en  ©ewinn  iie))m  unb  babur(^  gur
+Erweiterung  feiner  gaBrif  aufgeforbert  werben.  1)ie  5Bcr= f^eile  ber  neuen  (gntberfungen  tfeeilen  fid)  a(fc  anfangt 3Wi[(i)en  bem  Käufer,  bem  ?^a6ricanten  unb  bem  '^'»robucenten beö  rc'^en  5)lateriatg.  £)ie  ?^abrifen  fcnnen  aber  in  furger ^tii  fo  "meit  öermel^rt  unb  erweitert  werben,  ba'^  [ie  ben 33egef)r  an  B^bricaten  befriebigen  fönnen,  unb  bann  bort  ber bcf)ere  ®ewinn  in  Unternel^mimgen  biefer  ?(rt  auf;  (ang= famer  gebt  bie  5ßerme^rung  be8  rc^en  9)?aterial§  \>ün  ftatten, unb  fp  wirb  aud^  ber  ©ewinn  beö  ^rcbucenten  hei  ber
+(^rgeugung  biefe§  9)Jateria(ä  längere  Seit  bauern;  aber  enb* Hc^  mu§  auc^  f)ier  bie  ^erüorbringung  mit  bem  33ege^r  inö ©leic^gewic^t  treten,  unb  bann  femmt  ^ule^t  ber  ganje 2}Drtl)ei(  ber  ßntbecfung  bem  Käufer  ober  2Serbraud)er  ber
 2ßaare  gu  5flu|en.
 
 5n  @ad)fen  ift  bur^  forgfättige  "Dfuäwal^l  ber  3uct)t= t^iere,  unb  »ier(ei(i)t  aud)  burc^  f(imatifd)e  unb  ßrtlicbe  (Sin* wirfungen,  eine  Sc^afrace  von  ^clf)er  Jvein^eit  ber  SSoHe
@@ -9301,7 +9437,8 @@ lüirb  bann  ber  '•preis  ber  SSolle  unb  ber  ^rete  ber  üerld)tebenen 
 
 ■^liit  biefer  ^rage  muffen  nur  eine  anbere,  ncim(id)  bie : „in  welcher  Ö5eci,enb  beg  ifclirten  Staats  wirb  i^ie  SÖollprobufticn  ftattfinben?"  üerbinben.
 
-Söenn  ber  bebarrenbe  Buftanb  eingetreten  ift,  io  finben bie  ©efe^e,  welche  wir  für  hie  ^Preiäbeftimmung  anberer 'Probufte  entwidett  baben,  audi  auf  bie  SßcUe  ihre  Dolle ^^nwenbung.
+Söenn  ber  bebarrenbe  Buftanb  eingetreten  ift,  io  finben bie  ©efe^e,  welche  wir  für  hie  ^Preiäbeftimmung  anberer
+'Probufte  entwidett  baben,  audi  auf  bie  SßcUe  ihre  Dolle ^^nwenbung.
 
 5)(u§  ben  im  §  19  bargefteUten  Formeln  bat  fid^  bei ireiterer  (5ntwirfe(ung  ergeben,
 
@@ -9340,16 +9477,19 @@ eine  ftete  ^^(nnä^erung  ^u  bemfelben  ift,  unb  baf;  )d)on  in bem  alige
 
 3n  ber  3ötvflid)feit  fiub  anr  in  ^inft^t  ber  (Ed)äferei nod)  tu  bev  *Pericbe  be»  Ueberjange  begriffen;  in  bem ifclirten  Staat  fe^en  n)ir  bagegen  biefen  Uebergang  al»  ücüenbet an,  unb  betrachten  nur  ben  (enten  an  bav  3eitma§  uic^t gebunbenen  (Srfolg.
 
-^d)  babz  oben  gefagt:  „wenn  feine  aubere  Umftänbe eutgegenunrfen";  beun  e§  föunte  3.  ^,  [ein,  i)a^  ba3  feine (Ec^af  in  ben  nie  umgebvoct)enen,  fteppenäbnlid)en  5ßeibeu beö  ^reife§  ber  isieb^ucfet  unb  ber  2).  ^.  3ö.  ausartete  unb uneber  grcbe  Sßctfe  erzeugte.  3n  biejem  ?^aU  müBte  bie (yrjieluug  ber  feineu  3\>c[fe  in  bem  entlegenem  'übeiie  be» .treifeö  ber  .Vtovi'^elnnrtbfdiaft  gef ebenen,  unb  ber  58utter= prcbuftipu  münte  fc  üiel  ?anb  eutjogen  werben,  alö  pr .<pert>orbrtngung  bes  33ebarftf  an  fetner  ^oik  notbiueitbig märe.  2)ie  feineu  £ct)äfereieu  tuürben  bann  eine  l^ötjere l'anbrente  geu.\i£)reu,  alfo  eiuträglicf)er  fein,  a(§  hk  groben Schäfereien;  aber  tuuner  luürbe  in  bem  ber  Stabt  ,^uuäd)ft gelegenen  Sbeil  beg  .^'reifee  ber  Äcp^etwirt^fcfeaft  bie  ilu^erei iuntt)eilf)after  fein  unb  einen  p^ern  (Ertrag  getüät)reu,  al» bie  feiufte  Schäferei.
+^d)  babz  oben  gefagt:  „wenn  feine  aubere  Umftänbe eutgegenunrfen";  beun  e§  föunte  3.  ^,  [ein,  i)a^  ba3  feine (Ec^af  in  ben  nie  umgebvoct)enen,  fteppenäbnlid)en  5ßeibeu beö  ^reife§  ber  isieb^ucfet  unb  ber  2).  ^.  3ö.  ausartete  unb uneber  grcbe  Sßctfe  erzeugte.  3n  biejem  ?^aU  müBte  bie
+(yrjieluug  ber  feineu  3\>c[fe  in  bem  entlegenem  'übeiie  be» .treifeö  ber  .Vtovi'^elnnrtbfdiaft  gef ebenen,  unb  ber  58utter= prcbuftipu  münte  fc  üiel  ?anb  eutjogen  werben,  alö  pr .<pert>orbrtngung  bes  33ebarftf  an  fetner  ^oik  notbiueitbig märe.  2)ie  feineu  £ct)äfereieu  tuürben  bann  eine  l^ötjere l'anbrente  geu.\i£)reu,  alfo  eiuträglicf)er  fein,  a(§  hk  groben Schäfereien;  aber  tuuner  luürbe  in  bem  ber  Stabt  ,^uuäd)ft gelegenen  Sbeil  beg  .^'reifee  ber  Äcp^etwirt^fcfeaft  bie  ilu^erei iuntt)eilf)after  fein  unb  einen  p^ern  (Ertrag  getüät)reu,  al» bie  feiufte  Schäferei.
 
 2)ie  Arage,  ob  Quantität  unb  Qualität  beö  bem  3d\if gereid^teu  ."yutterö  unb  ber  Sßcibe  auf  He  CN^üte  unb  <5eiubeit ber  5iÖoUe  einunrfe,  ift  alfo,  trenn  iinr  auf  ben  enblidien (ärfolg,  ben  unfere  23emü^ungen  bei  ber  Sdiaf^ud^t  haben werben,  fel)eu,  \)on  ber  äuf^erften  3Bid;ttgfe{t.  $änbe  eö [id)  5.  33.,  ba\^  bie  ^^robuftion  ber  3BoÜe  uon  ber  l)C(^ften ^Ilualität  au  gewiffe  ©egenben  ober  gar  an  einzelne  ©üter gebuubeu  luäre:  fo  würben  biefe  ©egenben  ober  biefe  (bitter, eben  fo  wie  bie  5öeinberge,  bie  einen  au^ge^eid^net  fcböueu "iöeiu  liefern,  ftetö  eine  bobe  'Jieute  abwerfen,  uhmI  bie jperoorbringuug  biefer  'liH-^llgattung  b:\\\u  uid>t  unlltiirlid) tjermebrt  iverbeu  foiiute.
 
 288
 
 Obgleirf)  uufere  biö^erigeu  Unterfud)uitgeu  ha^  9ie|ultat
-v3e9eben  i)abm,  ba%  wenn  einft  bie  (Seltenheit  ber  feinen ^peerben  aufgel)0rt  ^at,  unb  bie  SöctUprcbuftion  mit  bem $^ebarf  in§  ©leid^jeioid^t  getreten  ift,  bie  feinen  (Schäfereien bann  einen  minbern  (Srtrag  alö  hie  Äü^e  unb  yietleici^t einen  geringern  ©rtrag  alö  bie  groben  (Schäfereien  v3eben werben:  fo  barf  un§  hie^,  aui^  mehreren  ®rünben,  boä) md)t  von  ben  fernem  33eftrebungen  ^ur  $I>ereblung  unb SSerbefferung  unferer  -V^eerben  abgalten.
+v3e9eben  i)abm,  ba%  wenn  einft  bie  (Seltenheit  ber  feinen ^peerben  aufgel)0rt  ^at,  unb  bie  SöctUprcbuftion  mit  bem $^ebarf  in§  ©leid^jeioid^t  getreten  ift,  bie  feinen  (Schäfereien bann  einen  minbern  (Srtrag  alö  hie  Äü^e  unb  yietleici^t einen  geringern  ©rtrag  alö  bie  groben  (Schäfereien  v3eben werben:  fo  barf  un§  hie^,  aui^  mehreren  ®rünben,  boä) md)t  von  ben  fernem  33eftrebungen  ^ur  $I>ereblung  unb
+SSerbefferung  unferer  -V^eerben  abgalten.
 
-a.  SBenn  auä)  hie  jefiige  l^o^e  ^f^u^ung  ber  feinen Sd)äfereien  nur  wätjrenb  ber  Uebergaugä^eriobe  ftattfinbet, unb  auf[;ört,  fobalb  ber  be^arrenbe  3uftvinb  eingetreten  ift: )o  erforbert  bod),  ivie  hie  ©rfaljrung  bereite  gelehrt  \)ai,
+a.  SBenn  auä)  hie  jefiige  l^o^e  ^f^u^ung  ber  feinen
+Sd)äfereien  nur  wätjrenb  ber  Uebergaugä^eriobe  ftattfinbet, unb  auf[;ört,  fobalb  ber  be^arrenbe  3uftvinb  eingetreten  ift: )o  erforbert  bod),  ivie  hie  ©rfaljrung  bereite  gelehrt  \)ai,
 biefer  Uebergang  einen  fel^r  langen  Beitrauin.  <Sad)|en  ^at
 nun  Ißon  feit  60  3al;ren,  ha^  übrige  i3ftlid)e  2)eut|d)lanb
 feit  ungefäf)r  30  Sauren,  bie  Srü(|te  biefe§  Uebergangö
@@ -9382,7 +9522,8 @@ riffen;  feinö  ber  ©efe^e,  n^oburdK  beim  freien  |)anbel  ber
 unnatürlid)en  l^oljen  ®etreibe|.n-etö  erzwungen,  wäl^renb  biefer
 in  ben  üftlii^en,  fünft  f0rnau5fü()renben  l^änbern  unnatürlich niebrig  geworben  ift.  ®er  Söeltmarft  oon  Bonbon,  ber früljer  ben  ^J)reiS  alter  nnferer  lanbwirtbfd)aftlic^en  (Sx^^eua,- niffe  regulirte,  beftimmt  jetit  nid)t  nte^r  hen  ^])xeiv  unferö ©etreibeS,  aber  nod)  ben  ber  SSolle.  5)er  ^eijen  gilt  jel^t in  Bonbon  ha^  5)reif ad)e  üon  bem,  wav  er  in  ben  ^päfen  ber Oftfee  gilt,  ber  *^reig  ber  äöolle  ift  in  Bonbon  nur  um  ben S3etrag  ber  S;rangportfoften  ^Dl)er  al§  bei  ung,  unb  wä^renb ber  ^reig  beg  ©etreibeg,  beg  5'teifc^eg,  ber  i^ntter  u.  f.  w. bei  ung  big  ,^nm  Unwertb  gefunfen  ift,  ift  ber  '"Preie  ber Sßolle  geblieben,  wie  il^n  ber  freie  äßeltl>inbel  regulirt.
 
-2)teg  ift  nun  ber  eigentlid)e  ®runb,  warum  bie  Sc^af= §ucbt  fo  au^er  allem  S^er^altnif;  hei  nng  einträglid)er  ift, alg  bie  fRinbinel)5ud;t  unb  '»Pferbejud,^^  SÖir  werben  baburd) nid}t  blo^  aufgefcrbert,  fonbern  gezwungen,  unfere  ganje Äraft  unb  Slufmerffamfeit  auf  hie  SdHif5ud)t  ^u  richten.
+2)teg  ift  nun  ber  eigentlid)e  ®runb,  warum  bie  Sc^af= §ucbt  fo  au^er  allem  S^er^altnif;  hei  nng  einträglid)er  ift, alg  bie  fRinbinel)5ud;t  unb  '»Pferbejud,^^  SÖir  werben  baburd) nid}t  blo^  aufgefcrbert,  fonbern  gezwungen,  unfere  ganje
+Äraft  unb  Slufmerffamfeit  auf  hie  SdHif5ud)t  ^u  richten.
 
 5lud)  beim  üöllig  freien  .panbel  gilt  wegen  ber  bebeu= tenben  5^rany))ortfoften  ber  SSeijen  in  ben  .v^cifen  ber  Oftfee
 nur  '^/a  t)öd;fteng  -'A   beg  S-onboner  3)iartt|)reifeg.     Sür  ben
@@ -9393,7 +9534,8 @@ BtDtfc^en  ben  ^rcbuftionäfoften  be§  ^tocfens  unb  be§ &ta^fe§  fiabet  
 
 2)ie  ^Bearbeitung  ber  33rac^e  jum  ?Rap^  mu^  forgfcittic^er fein,  in  fürgerev  Seit  befct)af[t  werben,  unb  t^eiUueife  tft eine  %abxe  mef)r  erforberlid}  aii  jum  Oiccfen;  aud)  fäUt  bie Saatbeftellung  bee  Oiapfee  mit  ben  brtncjenben  Öefdjäften ber  Kornernte  juiammen.  '^uö  biejeu  Görünben  t)abe  id)  bk heften  ber  33rvid)bearbeitunvi  jum  diccpi  um  Vs  böber  alö jum  'Hocfen  anv3enommen.
 
-2)ie  (ärutefoften  beö  9ia^fee  [inb  ^ier  fo  augeleßt,  luie meine  ^ered^nung  für  ta^  Sci^r  1838,  wo  ber  Oiapo  ^u Zeiloro  eine  9}^ittelernte  lieferte,  fie  ergeben  \)ai.
+2)ie  (ärutefoften  beö  9ia^fee  [inb  ^ier  fo  augeleßt,  luie meine  ^ered^nung  für  ta^  Sci^r  1838,  wo  ber  Oiapo  ^u
+Zeiloro  eine  9}^ittelernte  lieferte,  fie  ergeben  \)ai.
 
 äßenn  ber  2)nr(^fd)nitt6preiö  beö  Dia^-^fee,  wie  id)  vin= ne^me,  V/smai  fo  ^c(^  ift  alä  ber  bee  ^Iccfene:  fe  ift  ber Sßertb  ber  ^tapgernte  bem  ber  ^Jierfenernte  gletd).  Die aUgemeinen  Äultnrfoften  ftet>en  im  33er^ciltni§  mit  bem  dichertrage,  unb  eö  würben  biernad>  bem  ')vapßfd)lage  eben  fo wie  bem  ?Ki?cfenfdUage  382  Jlt)(r.  bafür  an5ured)nen  fein. 2)a  aber  ber  3iap§  feinen  3d)euncnraum  erforbert:  fo  gebt ha^,  wai  bem  Diorfen  bafür  angeredutet  ift,  mit  56,7  Iblr. baßon  ah,  unb  es  bleiben  alebann  325,3  .^i)lr.
 
@@ -9453,7 +9595,8 @@ Summe  ber  Äo  ten    — 75;^ — — ^ —
 293
 
 3m  §  19  tft  ber  ®a|,  ba§,  bei  .jletrf^en  ^robuf-
-tipitsifi^ften ,  bagjenige  ©ewäc^e,  auf  n)eld)ee eine  größere  Sanbrente  fällt,  ferner  fon  ber etobt  v^eBauet  werben  rnnfs,  aueßet>ri?c6en.  ^ei  ber '^(nwenbung  biefeg  Sat^ee  auf  beftimmte  (^eiüäcfefe  mu§  nun He  %m^e:  „wie  für  ein  c\egebeneö  @ett)äd)ö  hie  auf  baffelbc faUenbe  ^anbrente  auögemittell  werben  fcnne"  jur  <2prad)e fpmmen.
+tipitsifi^ften ,  bagjenige  ©ewäc^e,  auf  n)eld)ee eine  größere  Sanbrente  fällt,  ferner  fon  ber etobt  v^eBauet  werben  rnnfs,  aueßet>ri?c6en.  ^ei  ber
+'^(nwenbung  biefeg  Sat^ee  auf  beftimmte  (^eiüäcfefe  mu§  nun He  %m^e:  „wie  für  ein  c\egebeneö  @ett)äd)ö  hie  auf  baffelbc faUenbe  ^anbrente  auögemittell  werben  fcnne"  jur  <2prad)e fpmmen.
 
 3n  ber  7fcbläa,ic\en  .ftcppeln?irtf}fd)aft  muB  jeber  betreibefrf)Iag  mit  einem  älH'tbefct)lag  perbunben  fein,  um  hie  tmö) ben  ©etreibebau  bewirfte  ',?(ugfaugung  ju  erleiden.  'J^eBmen wir  nun  —  um  hie  %va^e  ju  üereinfac^en  —  porläuftg  an, ba§  t)ier  pcn  berjenigen  ©egenb,  wo  bie  3?teb'^a(tunci,  atfo and)  ber  Sßeibefi^tag,  gar  feine  Sanbrente,  aber  aud)  feinen 58er(uft  briuvgt,  bie  'Siehe  fei:  fo  mu§  ber  ©etreibefc^tag  hie ^anbrente  tum  2  Schlagen  tragen:  ober  auf  ben  @etreibe= fd)lag  fällt  bie  bo)?:^elte  Sanbrente  fon  bem,  wa^  biefer  ber %{ää)e  nacb  tragen  würbe.
 
@@ -9489,7 +9632,8 @@ geiüäcBfe  bejetti^ne,  mtr  Xüxe  SciWn,  womit  man  eine  33ucB-[tnbenfprm
 
 5n  früherer  3ett  l^telt  man  in  ?]^eff(enlnirg  ben  ?Rap§ fiir  fel^r  auöfaugenb,  unb  td^  habe  ancb  in  ber  erften  3(nf(age biefer  ©(^rift,  ber  9(utcrität  t>.  2:[)aer  unb  t.  3?egbt  folgenb, bie  9(n§faugung  beffetben  bo&i  angenommen.  5(ncb  habe  icb bamalö  ben  Grtrag  bes  ')ta^)e«  inel  ,^u  bcd^  angefcblagen, inbem  iä)  bei  unjulänglicben  eigenen  (Srfabrungen,  bk  ^aia, welcbe  mir  ein  benachbarte^  ®ut  barbot,  wo  ber  JHarsbau im  kleinen  auf  febr  fruct)tbarem  5?cben  mit  auögejeicb= netem  (Erfolge  betrieben  nnirbe,  meinen  ?(n[ä^en  jum ©rnnbe  legte.
 
-@eit  jener  Seit  bat  ii&i  aber  in  5)]edlenburg  ber  -Jiap^' bau  faft  auf  atfen  ©ütern  mit  befferm  5Boben  verbreitet,  unb ift  auf  einzelnen  ©ütern  big  ^ur  ^efamung  eineg  ganjcn Äcblage  ausgebebnt.  3cb  fann  beebalb  je^t  neben  meinen eigenen  längern  ©rfabrnngen  ancb  bie  auf  anbern  ©iitcrn gemachten  53ecbacbtnngen  benut3en  unb  ber  rctgenben  llnter= furf)itng  5um  ©runbe  legen.
+@eit  jener  Seit  bat  ii&i  aber  in  5)]edlenburg  ber  -Jiap^' bau  faft  auf  atfen  ©ütern  mit  befferm  5Boben  verbreitet,  unb ift  auf  einzelnen  ©ütern  big  ^ur  ^efamung  eineg  ganjcn
+Äcblage  ausgebebnt.  3cb  fann  beebalb  je^t  neben  meinen eigenen  längern  ©rfabrnngen  ancb  bie  auf  anbern  ©iitcrn gemachten  53ecbacbtnngen  benut3en  unb  ber  rctgenben  llnter= furf)itng  5um  ©runbe  legen.
 
 X^er  9?apgbau  ift  in  ?)3cccflenburg  für  inelc  ?anbnnrtbc bie  r.ueüe  beg  SBoblftanbeä,  unb  in  2}erbinbung  mit  bem '33lergeln  ein  <pebel  jur  Steigerung  ber  'J.\icbt=  unb  c^auf= greife  ber  Wüter  geniorben.  'Da  nun  ber  ^Hapebau  in  l-än=^ bern,  mc  berfelbe  ned)  nid)t  eingefübrt  iit,  funftig  \llebnli(^e9 (ciften  fann:  fo  glaube  i&  mid>  über  biefen  ©egenftanb  bier augfül;rlidi  i^erbreitou  ju  bürfcn.
 
@@ -9510,7 +9654,8 @@ baueg,  ba§  ber  Sßeigen  narf)  ffiap^  faft  eben  fo  ü|^^ig  murf)g,
 af§  narf)  reiner  5?rad)e,  unb  bie  5{ugfaugung  beö  JRa|?feg
 frf)ien  bur^  bie  im  Ülcfer  gurücfbleibenben  SÖurgeln  unb
 ®tc|3|?eln  unb  burrf)  bie  im  >iperbft  abfallenben  35(ätter  biefer
-^flanje  gr0^tentf)eilö  geberft  ju  merben.  3nbeffen  l^abe  tc^, fo  mie  mehrere  anbere  Sanbm:rtf)e,  bemerft,  ba^  M  ber Sßieberfe^r  beg  Jliapfeg  auf  berfelben  ©teile  ber  narf)  bem^
+^flanje  gr0^tentf)eilö  geberft  ju  merben.  3nbeffen  l^abe  tc^, fo  mie  mehrere  anbere  Sanbm:rtf)e,  bemerft,  ba^  M  ber
+Sßieberfe^r  beg  Jliapfeg  auf  berfelben  ©teile  ber  narf)  bem^
 felben   folgenbe  Steigen   gegen  ben  33rarf)mei5en   meit   mebr
 
 297         ^
@@ -9527,7 +9672,8 @@ ertrag    be§    ')lai>fe§.
 
 5)ie  ^iotigen,  wefcbe  irf)  »cu  anbern  ©ütern  über  ben 5^urc^fcbnittöertrag  beö  JRapfeS  auf  ä^nlicf)em  58oben  crbaften \^aiit,  ftimmen  !)iermit  jiemlirf)  überein,  unb  im  5( ((gemeinen nef)me  icb  an,  baf;  ber  T'urdM'cbnitt'öertrag  bec^  Jltavfee  fid' bem  ^Jaf,c  nad)  i\\  bem  bee  '){ocfcn0  wie  6  :  10  i^crt)alt, we(d)eö  auf  $Boben  »cn  12  Sd)f(.  '>^orfenertrag  12  x  */»o =  1,1  S*f(.  Okpe  rr.  100  GJH.  beträgt.
 
-2)er  JRn)?§ertrap(  \n.  100  DJR.  war  in  ben  friifiern Sauren  bcbeutenb  ^-^röf^er  atö  jefit,  unb  tctiuc(  in  bem  Zeitraum '  ypn  1820--30  31t  Z.  9,7a  ®rf)f(.  5)iefe  5(bna{)ttie beß  (^rtragg  rü^rt  jitm  3;^eil  bafjer,  ha^  bei  bem  '^Inbait  im kleinen  ber  9(tfer  für  ben  ^üap^  nod;  [orgfältioier  auögemd^ft werben  fonnte;  bau).^t)äd;(id)  aber  entiprinj-^t  biefc  !^(bnat)me ang  ber  ungeheuren  !iH'rme^^rnng  ber  Slcbfeinbe  be8  JTJapi'eö —  ber  ©tan^s  unb  ^)iü[felfä[er,  woöon  jene  bie  33Iüt()en i^erje^ren,  biefe  bie  @d)oten  anbohren.  Triefe  ^äfer  waren
+2)er  JRn)?§ertrap(  \n.  100  DJR.  war  in  ben  friifiern
+Sauren  bcbeutenb  ^-^röf^er  atö  jefit,  unb  tctiuc(  in  bem  Zeitraum '  ypn  1820--30  31t  Z.  9,7a  ®rf)f(.  5)iefe  5(bna{)ttie beß  (^rtragg  rü^rt  jitm  3;^eil  bafjer,  ha^  bei  bem  '^Inbait  im kleinen  ber  9(tfer  für  ben  ^üap^  nod;  [orgfältioier  auögemd^ft werben  fonnte;  bau).^t)äd;(id)  aber  entiprinj-^t  biefc  !^(bnat)me ang  ber  ungeheuren  !iH'rme^^rnng  ber  Slcbfeinbe  be8  JTJapi'eö —  ber  ©tan^s  unb  ^)iü[felfä[er,  woöon  jene  bie  33Iüt()en i^erje^ren,  biefe  bie  @d)oten  anbohren.  Triefe  ^äfer  waren
 bei  ber  erften  (finfü^rung  be§  9^a|?§bauef'  in  fp  geringer
 9}iengc  iiorbanben,  ba'\^  [ie  faum  bemerft  würben;  mit  ber
 ^Ausbreitung  be§  9ia|)öbaueö  hat  aber  il;re  23ermet)rung  fp
@@ -9695,7 +9841,8 @@ JpDlfanb*),  lüätjrenb  in  Den  bortigen  93^arfd;en  ber  Siorjug, bell  bev
 bem  J)ta|)gbau  geiuätiit,  bie  i)iei'  in  23etrad;t  gezogenen
 5'^ad)t^eile  übern^iegt.
 
-Söenn  wir  nun  gleid)  ha^  ?R^\VLitat  erhalten  ^aben,  ba§ in  ben  Sänbern,  wo  iöoben  unb  ©etretbe  einen  geringen Sßettb  habm,  ber  Otapöbau  einträglid;er  fein  niu^  alS  ber ©etreibebau,  fo  ift  bieö  boä)  an  tk  53ebingung  gefnüpft,
+Söenn  wir  nun  gleid)  ha^  ?R^\VLitat  erhalten  ^aben,  ba§ in  ben  Sänbern,  wo  iöoben  unb  ©etretbe  einen  geringen
+Sßettb  habm,  ber  Otapöbau  einträglid;er  fein  niu^  alS  ber ©etreibebau,  fo  ift  bieö  boä)  an  tk  53ebingung  gefnüpft,
 ba|5  ber  53üben  reic^  genug  [ei,  um  üppigen  DiapS  l}erüor=
 bringen  ^u  fönnen.  1)enn  hie  ©rfa^rung  le^rt,  ta'^  ber ^iapg  auf  armem  33oben  ben  nad)tbeiligeu  (Sinflüffen  ber äöitterung  unb  felbft  ben  23er^eevungen  ber  Ääfer  lueit lyeniger  luiberftefjt,  al§  auf  reid;em  33oben  beim  üppigen SBad;gtl;um  ber  ^])flan3en.  Sßenn  ber  JRapg  auf  reichem 23Dben  "/lo  bew  l^iocfenertrage»  gibt,  fo  linrb  er  auf  armem ^oben  faum  hk  ^^älfte  beffen,  maß  ber  Oiocfen  bringt, tragen  —  unb  bamit  (;Drt  ber  ^Kapg  auf,  eine  einträgliche «^ru^t  ^u  fein.
 
@@ -10046,11 +10193,15 @@ unb  in  i^r  miiffen  alfe  Iänblid;en  ©rjeugniffe  ben  ^Dcf)[ten ^ret§  b
 1)  3Öir  fint-eJ^  i«  ber  3Birflid)feit,   ba'^  in  allen  reid)en
 Säubern  ber  3in§fu^  fe^r  fiel  nfebriger  ift  al»  in  ben
 
-armern  tänDern  —  ob  Dies  nun  in  t;er  9^atur  unb bem  JBefen  ber  2.ad)e  ielbft  begrünbet  in,  eber  von ber  Sv-iltung  in  £*erfd;iebene  Staaten  f)errüf)rt,  muß Her  bal?in  jeftelTt  Bleiben.  —  9^un  gibt  ee  mehrere ö'abrifen  unb  9)'iannfacturen,  in  benen  bie  Sinfen  ber Äopitaianlage  einen  .^^anttbeftanbtBetl,  ber  5}(rbeitölcbn unb  bie  Slustage  für  bae  rc^e  9)Zaterial  einen  vev\)<xiU nißmäBig  niinber  bebentenben  Sl^eil  ber  jvif)rlict)en  !?(uä= a^abe  ausniacben;  alle  biete  Aabrifen  trerben  be^batb in  bem  reichern  Staat  betrieben  werben  muffen,  ivenn aud)  ba5  rcbe  9}iaterial  unb  ber  -^Irbeitelcfcn  DaielbÜ üiel  bo^er  ju  ftet)en  fommen.  2?ei  biefer  Unterfucbung lüirb  alfü  tic  3erlegunv3  bes  iH-eifee  ber  SÖaaren  in
+armern  tänDern  —  ob  Dies  nun  in  t;er  9^atur  unb bem  JBefen  ber  2.ad)e  ielbft  begrünbet  in,  eber  von ber  Sv-iltung  in  £*erfd;iebene  Staaten  f)errüf)rt,  muß
+Her  bal?in  jeftelTt  Bleiben.  —  9^un  gibt  ee  mehrere ö'abrifen  unb  9)'iannfacturen,  in  benen  bie  Sinfen  ber
+Äopitaianlage  einen  .^^anttbeftanbtBetl,  ber  5}(rbeitölcbn unb  bie  Slustage  für  bae  rc^e  9)Zaterial  einen  vev\)<xiU nißmäBig  niinber  bebentenben  Sl^eil  ber  jvif)rlict)en  !?(uä= a^abe  ausniacben;  alle  biete  Aabrifen  trerben  be^batb in  bem  reichern  Staat  betrieben  werben  muffen,  ivenn aud)  ba5  rcbe  9}iaterial  unb  ber  -^Irbeitelcfcn  DaielbÜ üiel  bo^er  ju  ftet)en  fommen.  2?ei  biefer  Unterfucbung lüirb  alfü  tic  3erlegunv3  bes  iH-eifee  ber  SÖaaren  in
 -  tie  brei  iBeftanbtBeile :  3{rbeit5lebn ,  .^cit^italgeirinn
 unb  Sanbrente,  not^tt>enbig.
 2)  33en  ber  @rcBe  beö  93krfte  t^ber  beö  '^Ibfci^ee  bangt
-ber  Umfang  unb  bie  '^luebel)uung,  i)ie  eine  Aabrif  an einem  £rt  erlangen  fann,  ab,  unb  von  ber  ©rc^e  ber Unternehmung  ift  ipieberum  ber  @rab,  bi^  ju  welchem tie  ^ert^eilung  ber  '^Jlrbeit  unb  tie  ÖrfePung  ber menf(^ti^en  Äräfte  burd)  9Diaf^inen  getrieben  tuerben fann,  abbängig.  ^iefee  ijat  aber,  ane  5}(bani  Smit^ überjeugenb  barget^an  bat,  auf  ben  ^^^rei»,  ju  K'eldjem eine  Söaare  geliefert  iverben  fann,  ben  entfc^eibenbften GinfluB.
+ber  Umfang  unb  bie  '^luebel)uung,  i)ie  eine  Aabrif  an einem  £rt  erlangen  fann,  ab,  unb  von  ber  ©rc^e  ber
+Unternehmung  ift  ipieberum  ber  @rab,  bi^  ju  welchem tie  ^ert^eilung  ber  '^Jlrbeit  unb  tie  ÖrfePung  ber menf(^ti^en  Äräfte  burd)  9Diaf^inen  getrieben  tuerben fann,  abbängig.  ^iefee  ijat  aber,  ane  5}(bani  Smit^ überjeugenb  barget^an  bat,  auf  ben  ^^^rei»,  ju  K'eldjem eine  Söaare  geliefert  iverben  fann,  ben  entfc^eibenbften
+GinfluB.
 
 !^u§  biefen  beiden  Urfac^en  lüerben  manche  ?5abrifen,  tie bem  ärmern  l'anbe  an^ugeEicren  fd)einen,  ireil  bos  rc^e ^kterial  bafelbft  erzeugt  wirb,  bcd;  mit  gröBerm  iöert^eil  in bem  reid>crn  l'anbc  betrieben  werben  fönnen,  unb  bao  ärmere Sanb  wirb  biefe  äi^aaren  von  bert  ^u  einem  niebrigern  '"^reie, alä  way  fie  bemielben  bei  ber  eigenen  (^^brication  fLM'ten würben,  bejieljen  tonnen.
 
@@ -10087,7 +10238,8 @@ Um  bie  ^Beantwortung  biefer  §rage  möglid)1t  j"  iHn-einfachen,  wollen  
 
 ^laä)  i)em  Sjer&ot  ber  (^infubr  wirb  bte  (ärjeu^ung  bes
 5Iarf)|eo  iinb  bie  ^aBricaticn  ber  Seinwanb  an  ber  ©ren^e
-beg  'BtaatQ  A,  alfc  in  ber  Gntfernun^  üon  15  5)^ei(eii  öon ber  ©tabt  gefi^e^en  muffen,  .^ier  gibt  ber  33Dben  aber  fc^on eine  beträ(i)tlid;e  Sanbrente,  unb  ber  5Irbett§(D^  tft  mev3en ber  f)öt)ern  Öetreibepreifc  bebeutenb  bö^er  afg  in  ber  30 9)?etlen  oon  ber  (2tabt  entfernten  ©egenb.  5)ie  Seinwanb fann  aifc  ücn  ^ier  an»  nnr  ju  einem  üie(  t)D^ern  alö  bem frühem  ^reis  naä)  ber  ©tabt  geliefert  werben.  2)a  aber He  Seinwanb  ein  unentbe^rlid}eg  5.^ebürfni§  ift,  fo  merben i}ie  53eiüpbner  ber  (Stabl  biefen  bo^ern  ^])retü  jaulen  muffen.
+beg  'BtaatQ  A,  alfc  in  ber  Gntfernun^  üon  15  5)^ei(eii  öon ber  ©tabt  gefi^e^en  muffen,  .^ier  gibt  ber  33Dben  aber  fc^on eine  beträ(i)tlid;e  Sanbrente,  unb  ber  5Irbett§(D^  tft  mev3en ber  f)öt)ern  Öetreibepreifc  bebeutenb  bö^er  afg  in  ber  30 9)?etlen  oon  ber  (2tabt  entfernten  ©egenb.  5)ie  Seinwanb fann  aifc  ücn  ^ier  an»  nnr  ju  einem  üie(  t)D^ern  alö  bem frühem  ^reis  naä)  ber  ©tabt  geliefert  werben.  2)a  aber
+He  Seinwanb  ein  unentbe^rlid}eg  5.^ebürfni§  ift,  fo  merben i}ie  53eiüpbner  ber  (Stabl  biefen  bo^ern  ^])retü  jaulen  muffen.
 
 X^cm  ?anbunrt^  beg  Staate  A,  ber  früf)er  (>)etreibe,
 je|it  ^(ad)§  erzeugt,  ermäd)[t  aber  au§  ber  (Sinfübrung  beä
@@ -10095,7 +10247,8 @@ Alac^§baue§  tro^  biefer  Steigerung  be§  gtad)§)3retfeg  fein 23crt^eil. 
 
 T)er  2?ejirf,  in  weld}cm  jel3t  ber  Alad)gbau  betrieben wirb,  fann  von  bem  53oben,  ber  ^lac^ö  ftatt  Äorn  trägt, fein  C'ktreibe  mel;r  nad)  ber  Stabt  liefern ;  unb  ba  alle§  .^orn,
 wag  biefer  Diftrict  fonft  erzeugte,  ^ur  58er|orgung  ber  Stabt
-notbwenbig  war:  fo  entfielt  in  ber  Stabt  ?3langel  an (betreibe.
+notbwenbig  war:  fo  entfielt  in  ber  Stabt  ?3langel  an
+(betreibe.
 
 a^ünen  I.  21
 
@@ -10105,7 +10258,8 @@ a^ünen  I.  21
 
 ^er  fünft  ben  %iaö:}^  erjeugenbe  5)tftrict  in  bem  nrmern ©taat  B  fann  n^egen  bcr  c^^xo^m  Jlvansportfoften  bei  bem ^})reife  üon  1  'h  %^ix.  für  ben  (2c^jl.  3f^ocfen  fein  ©etreibe nad)  ber  @tabt  liefern,  ©oll  ber  ?0^angel  erfe^t  werben,  fo
 mu|  ber  ^reig  be§  ©etrcibeö  fteigen  unb  jwar  fo  {)od)  fteigen,
-ba^  ber  fonft  ?s[a(^öKiu  betreibenbe  ©iftrict  —  ober  eigent= Hc^  bie  ®egenb,  hie  33ranntn)einbrennerei  unb  Oiapäbau betreibt  —  jum  Äornban  übergef)en  unb  ^orn  nad)  ber (Stabt  liefern  fann.
+ba^  ber  fonft  ?s[a(^öKiu  betreibenbe  ©iftrict  —  ober  eigent= Hc^  bie  ®egenb,  hie  33ranntn)einbrennerei  unb  Oiapäbau betreibt  —  jum  Äornban  übergef)en  unb  ^orn  nad)  ber
+(Stabt  liefern  fann.
 
 5lber  gibt  e§  benn  in  ber  ©tabt  einen  unerfd)D|)flid)en
 %onh^,  auö  bem  ^öbere  uub  immer  ^o^ere  ©etreibe^reife bejablt  werben  fonnen,  unb  an^  welcher  Quelle  fliegt  benn baö  @elb  3ur  8eja^lung  be§  t^eufern  (betreibe??
@@ -10152,7 +10306,9 @@ bem  ?^ationalreid)tbnm  jn  o(eben,  unb  bie  Äennjeic^en  üon bem  3öad)8t
 Ok|)0baueo  nad)  einer  ber  Stabt  näbern  ©egenb  ftet»  ein
 unb  baffelbe  Oiefultat:  „3}erengung  ber  fultiinrten  (Sbene unb  ^^Ibnabme  ber  @rö§e  ber  Stabt"  beri^orbringen.
 
-SSerfen  wir  nun  einen  SBHcf  auf  bie  eurp^äi[*en Staaten,  fc  finben  n?ir  giüifd)en  ben  t>er]d)iebenen  Säubern C?urc^a§,  in  Apiu[i(f)t  auf  .^ultuv^uftanb,  ^eüclferung, ©etreibe^reig  unb  Sanbrentc  einen  nidU  nitnber  c\xo^m Unterfcf)ieb  a(e  5lüifd)en  ben  Derfd)iebeuen  ©egenben  beö  ifc?
+SSerfen  wir  nun  einen  SBHcf  auf  bie  eurp^äi[*en
+Staaten,  fc  finben  n?ir  giüifd)en  ben  t>er]d)iebenen  Säubern C?urc^a§,  in  Apiu[i(f)t  auf  .^ultuv^uftanb,  ^eüclferung, ©etreibe^reig  unb  Sanbrentc  einen  nidU  nitnber  c\xo^m
+Unterfcf)ieb  a(e  5lüifd)en  ben  Derfd)iebeuen  ©egenben  beö  ifc?
 (irten  Staate.
 
 3n)ild)en  bev  Umgebung  iumi  l^onbou  unb  ben  ''^roinngen beö  e[tlid)en  9iu^(anb§,  au.  ben  Ufern  ber  Söolga  unb  be8 Uralfhtffeg,  finbet  in  biefer  iöegiebnng  »ieÜeid^t  iwd)  ein grö§erer  Unterfcf)ieb  \U\ü,  alö  in  bem  ifclirten  @taat,  5wifd)en ber  Umgehing  ber  Gentralftabt  unb  bem  äu^erften  dlant  hc^ Ä'reifeg  ber  5Bieb3ud)t.
@@ -10237,7 +10393,8 @@ Sßürben  aber  in  einem  fcld)cn  ^taai  bie  beftefjenben 91bgaben  auf  ein
 
 .^apitatten  gefammelt  irerben,  bie  baburcE)  einen  Sßertl^ erl)a(tcn,  ba§  fte  mit  3Sortf)ei(  auf  bie  UrBarmacbung  beö tüüften  33obeng  t>ern)anbt  »erben  fönnten,  es  würbe  fic^ 33efc^äftic;nng  unb  D^a^rung  für  eine  größere  93lenge  ?Oienfd)en finben,  unb  wo  bieg  ber  ?^aOf  ift,  »erme^rt  fid)  bie  SSolfö^ menge  je^r  fc^neff.
 
-I^ie  Sßirfung  ber  :?(bgvaBe  ift  alfo  bie:  ha^  fie  ben SBad)ötBum  beö  (Staats  l^enimt,  hk  3»na^me  ber  iöer^ötferung unb  bk  33ermet)rung  beg  ^a^italö  ber  3^ation  be)d)ränft.
+I^ie  Sßirfung  ber  :?(bgvaBe  ift  alfo  bie:  ha^  fie  ben
+SBad)ötBum  beö  (Staats  l^enimt,  hk  3»na^me  ber  iöer^ötferung unb  bk  33ermet)rung  beg  ^a^italö  ber  3^ation  be)d)ränft.
 
 B.   M  ßt}k\}\in^  auf  bie  l^trklid)kftt.
 
@@ -10391,7 +10548,8 @@ bernor,  weit  baö  3]clf  §u  arm  ift,  um  bobe  'greife  bejal^len 3U  fö
 ^.ionbou  ben  (^etreibepreig  burc^  gan^  (äuro|.'*a,  unb  aik  allen
 .päfen  be^i  (Sontiuentö  eilen  bann  ^d^iffe  mit  (betreibe  na6 biefem  ^eltmarft.
 
-ißir  finben  in  unfern  3^agen  bei  alten  euroväi!d)en Staaten  ein  Streben,  burd)  hol)e  3i3Ue  ober  burd)  gän^lid)e (:^iuful;rüerbote,  tai  frembe  (^ietreibe  üüui  inlänbiid;eu  '.yiarft
+ißir  finben  in  unfern  3^agen  bei  alten  euroväi!d)en
+Staaten  ein  Streben,  burd)  hol)e  3i3Ue  ober  burd)  gän^lid)e (:^iuful;rüerbote,  tai  frembe  (^ietreibe  üüui  inlänbiid;eu  '.yiarft
 
 jii  eutfenieii,  iini  burd;   fünftlt^  erzeugte  t)ü^e  ^h'eife  ben
 inlänbifcl)en  '^(cferBvUi  ju  f)eben.
@@ -10412,7 +10570,8 @@ muffen,  tnbem  ik\evlyn,  bie  in  btefem  Äampf  unterüegen, jur  3(u0tt?anb
 
 3[t  aber  hnä)  '^(uewanbcrnng  ober  burcf)  iserminberunc^ ber  (?Iicn  bie  5!Jienfcf)en5al)(  mit  bem  SSolfeeinfinnmen  mieber ins  @(eic6gen){cf)t  getreten;  fc  ift  es  feineöWegs  nctf)n?enbicj, ba§  irgenb  ein  ???itglieb  ber  adiöen  Stänbe  (ben  @runb= befi^er  rechne  id)  nur  in  ber  (5igen[c{)aft  als  '^(buiiniftratcr feineg  ©ut§,  aber  ntcf)t  in  ber  ^ejie^ung  alö  (Jm^^fänger  ber
 ^^anbrentc  ^u  ben  actiyen  Stäuben)  |c^(ed)ter  ju  (eben  Braurf^e,
-b.  b.  für  leine  5(rbeit  weniger  @enu§mittet  erbafte,  atß  f  er ber  (Sinfülrung  ber  '^(bgabe.  5^enn  ee  bangt  uon  beni (5.fiarafter  be§  23p(fe  ab,  bie  ju  loelcbem  örabc e§  öntbebrungen  unb  3(nftrengungen  ertragen n.u((,  ebe  e§  ficb  ^ur  9(u§tt3anbe  rung  ober  jur 5ßerminberung  ber  O'ben  entfrf)(ie§t.  -^pat  nun  ber 3Solf0C^arafter,  bemgemäf;  ber  ^(rbeitslobn  ficb  gebiibct  ^at, burrf)  bie  6'infübrung  ber  5(bgabe  felbft  feine  '^(enberung  — bie  toenigften§  nirf)t  nctbu^enbig  baraus  beriuH-gefjt  —  er=
+b.  b.  für  leine  5(rbeit  weniger  @enu§mittet  erbafte,  atß  f  er ber  (Sinfülrung  ber  '^(bgabe.  5^enn  ee  bangt  uon  beni
+(5.fiarafter  be§  23p(fe  ab,  bie  ju  loelcbem  örabc e§  öntbebrungen  unb  3(nftrengungen  ertragen n.u((,  ebe  e§  ficb  ^ur  9(u§tt3anbe  rung  ober  jur 5ßerminberung  ber  O'ben  entfrf)(ie§t.  -^pat  nun  ber 3Solf0C^arafter,  bemgemäf;  ber  ^(rbeitslobn  ficb  gebiibct  ^at, burrf)  bie  6'infübrung  ber  5(bgabe  felbft  feine  '^(enberung  — bie  toenigften§  nirf)t  nctbu^enbig  baraus  beriuH-gefjt  —  er=
 litten:  fü  werben  aurf)  bie  actipen  (Stänbe,  a(§  |ianbn?erfer,
 3;age(üt)ner,  ''Päd)ter  u.  l  \v.  nacf)  ü^ejabfung  ber  5(bgabc ^u  il;rem  Unterhalt  nicbt  weniger  übrig  bebalten  a(ö  früber.
 
@@ -10429,10 +10588,12 @@ SiJenu  bem  -^anbiüerfer  ober  ii^-abricanten  eine  betrnc^t= iiä)e  "äha.
 ober  ein) (|rän!en ;  ber  derminberte  5Berbraud)  bewirft  bann
 einen  lleberffu§  an  SÖaaren  btefer  "äxt,  n?e(cbe§  lüieberiim ein  (Einfen  beg  i^reife§  berfelben  §ur  Aolge  \)at.
 
-.Tonnen  bte  ^abricanten  unb  .Oanbiuerfer  bei  biefeni ''J.H-eife  nic^t  beftet)en,  fo  mitf^  ein  %\)n[  berfelben  fein ©emerbe  t)erlaffen  nnb  einen  anbern  2öc!^norl  aufiuc^en.
+.Tonnen  bte  ^abricanten  unb  .Oanbiuerfer  bei  biefeni
+''J.H-eife  nic^t  beftet)en,  fo  mitf^  ein  %\)n[  berfelben  fein ©emerbe  t)erlaffen  nnb  einen  anbern  2öc!^norl  aufiuc^en.
 S^ai^bem  bteö  gefcbe^en  ift,  unrb  ber  3)]arft  f^arfamer  t»er; forgt,  ber  ^^'»reig  ber  2öaare  fteigt  luieber,  unb  muf;,  ba  bic 3(rbeit  in  biefem  ©enterbe  nid)t  fortniä^renb  geringer  begabtt njerben  fann,  aU  in  anbern  ©enterben,  -{xüei^t  fo  I)odB  fteigen, baf)  baburd^  bie  aufgelegte  5lbgabe  erfe^t  unrb.
 
-Snbem  f)ierburd)  eine  für  ben  Sanbmann  unentbe^rtid)e SfBaare,  5.  23.  Derarbeiteteg  (äifen  t^enrer  nnrb,  fteigen  bie Searbeitungefoften  be§  23obeng,  bte  Vanbrente  beg  von  ber ®tabt  entfernteften  ©utä  ftnft  unter  0  ^erab,  unb  e§  geigen fid)  bann  biefetben,  fd)on  öfters  angefüt)rten  ©rfc^einungen, hk  eine  auf  ben  i?(c!erbau  gelegte  -^(bgabe  bert>orbringt.
+Snbem  f)ierburd)  eine  für  ben  Sanbmann  unentbe^rtid)e
+SfBaare,  5.  23.  Derarbeiteteg  (äifen  t^enrer  nnrb,  fteigen  bie Searbeitungefoften  be§  23obeng,  bte  Vanbrente  beg  von  ber ®tabt  entfernteften  ©utä  ftnft  unter  0  ^erab,  unb  e§  geigen fid)  bann  biefetben,  fd)on  öfters  angefüt)rten  ©rfc^einungen, hk  eine  auf  ben  i?(c!erbau  gelegte  -^(bgabe  bert>orbringt.
 
 <Sef)en  irir  auf  bte  3Seräuberuug ,  hie  ber  ^rei§  ber 3öaaren  unb  ber  ^Probufte  burcb  bic  (i'infiibrung  ber  ^^Ibgabc
 3ule|t,  b.  b.  nad)  üoKenbeter  Uebergangs^-teriobe  erleibet:  fo
@@ -10512,9 +10673,11 @@ gewefenen  SO^enfc^en  —  loenigftene  fo  lange  bis  fie  ju  einem anbern  
 
 ^uflaQen  auf  btc  J'anbrentc.
 
-Sßenn  ber  (Sigentpmer  eineS  @vlU  einen  3:£)eil  ber Sanbrente,  bie  ba^  @ut  i^m  bringt,  an  bm  «Staat  abgeben muf?,  fo  vinbert  bie^  in  ber  ^orm  unb  C'er  '^iuöbebnung  ber 2Öirt^fd;aft  gar  nichts.  2)iejenigen  @üter,  bereu  Sanbrente naf)e  an  0  ift,  tragen  ^u  biefer  vHbgabe  fe^^r  wenig  bei,  unb ba8  entfernteftc  ober  fd)tecbtefte  ®ut,  wirb  bacon  gar  nid)t ergriffen.  I^iefe  '?(bgabe.  fann  alfo  fo  wenig  auf  bie  3(u0= be^nung  ber  .<^u(tur,  at§  auf  bie  5BeoöIferung,  bie  3(nwen= bung  beg  .^"aj^ital?  unb  bie  £:uantttät  ber  erzeugten  "^.^robufte
+Sßenn  ber  (Sigentpmer  eineS  @vlU  einen  3:£)eil  ber
+Sanbrente,  bie  ba^  @ut  i^m  bringt,  an  bm  «Staat  abgeben muf?,  fo  vinbert  bie^  in  ber  ^orm  unb  C'er  '^iuöbebnung  ber 2Öirt^fd;aft  gar  nichts.  2)iejenigen  @üter,  bereu  Sanbrente naf)e  an  0  ift,  tragen  ^u  biefer  vHbgabe  fe^^r  wenig  bei,  unb ba8  entfernteftc  ober  fd)tecbtefte  ®ut,  wirb  bacon  gar  nid)t ergriffen.  I^iefe  '?(bgabe.  fann  alfo  fo  wenig  auf  bie  3(u0= be^nung  ber  .<^u(tur,  at§  auf  bie  5BeoöIferung,  bie  3(nwen= bung  beg  .^"aj^ital?  unb  bie  £:uantttät  ber  erzeugten  "^.^robufte
 
-einen  na(^it^etligen  öinfhi^  äuBern;  ja,  wenn  bte  ganje Svinbrente  ümi  ber  5}(bv3a6e  Mn»ev3genommen  iDÜrbe,  bliebe bk  .Kultur  be8  ^obene  bennod)  wie  fie  geiüefen  ift.
+einen  na(^it^etligen  öinfhi^  äuBern;  ja,  wenn  bte  ganje
+Svinbrente  ümi  ber  5}(bv3a6e  Mn»ev3genommen  iDÜrbe,  bliebe bk  .Kultur  be8  ^obene  bennod)  wie  fie  geiüefen  ift.
 
 '^iuä)  in  anbetet  &tücf[i(^t  mag  eg  füt  ha^  2Bcf)(  hn ^iation  glei^gültig  fein,  ob  bie  ?anbtente  in  ben  ^>inben be§  dtegenten  übet  beo  (L^'igentMmetg  unb  .^a^ntaliften  ift; benn  in  beiben  ^-ätlen  luitb  fie  geiüöf)nli(^  un^u-obuftiö  üetiuanbt.
 
@@ -10522,7 +10685,8 @@ Oeftetö  ift  bie  Vanbtente  lueit  me^t  in  ben  .öcinben  hn Äa).ntalifte
 
 Ob  nun  bet  ^apitalift  unb  bet  teic^e  ^anbeigent^ümet
 butd}  bie  Untetl^aüung  öielet  33ebtenten  unb  Suj:uö|?fetbe,
-unb  butd^  hen  ^evhvand)  üon  SufUöWaaten  bie  Sanbtente Detjel^ten,  üheic  ob  hex  ^Btciai,  wenn  betfelbe  im  23e[it5  bet Sanbtente  ift,  biefe  auf  bie  Untetbaltung  beö  ?)cititaiti3  üet* wenbet,  mag  auf  ben  9iationa(tei^tl)um  feinen  weientlid) üerfd)iebenen  @inf[uf3  auöüben.
+unb  butd^  hen  ^evhvand)  üon  SufUöWaaten  bie  Sanbtente
+Detjel^ten,  üheic  ob  hex  ^Btciai,  wenn  betfelbe  im  23e[it5  bet Sanbtente  ift,  biefe  auf  bie  Untetbaltung  beö  ?)cititaiti3  üet* wenbet,  mag  auf  ben  9iationa(tei^tl)um  feinen  weientlid) üerfd)iebenen  @inf[uf3  auöüben.
 
 @o  wie  hie  l^anbtente  nid^t  butcf)  23etwenbung  Don 9(tbeit  unb  ^a^ital,  fonbetn  butd)  ben  jufäUigen  ^ßot^ug in  hex  8age  be»  ®utä  cbet  ber  23efd)affenf)eit  beö  33obeni^ entftanben  ift,  fo  fann  fie  and)  wiebet  binweggenommen wetben,  ot)ne  ha\^  babutd)  bie  isetwenbung  i^on  Alavttal  unb 3lrbeit  geftctt  obet  eetminbett  witb.
 
@@ -10539,9 +10703,11 @@ feine  geringere  *^anbrente  beimeffen,  cilö  bem  anbern  ©ut. 2)er  Unterl
 
 ^Derjenige  :}ieinertrag,  hen  ein  ®nt  in  ber  lanbiiblic^eu 2ßtrtl;f c^aft ,  bei  einer  gemöbnlid)en ,  lueber  auoge§ei(^net vgrc^en  nD(^  geringen  2:^ätigfeit  unb  Äenntni^  beg  33en)trtl)= fd^afterg  gibt  ober  geben  fann,  bient  ^ur  9iorm  für  hie 533eftimmung  ber  Sanbrentc.
 
-I'ie  $Öirfung  einer  gemcbnlid}en  Slbätigfeit  unb  j^ennt= ui^  ift  aber  nur  ju  beftimmen  auö  ber  ©rö^e  beg  ^^-^robuftg, wel^eg  hrncä)  bie  Semübung  aUer  Sanbwtrt^e  eineg  gangen Sanbeg  ober  einer  '')3reLnn^  berüorgebrad)t  wirb.
+I'ie  $Öirfung  einer  gemcbnlid}en  Slbätigfeit  unb  j^ennt= ui^  ift  aber  nur  ju  beftimmen  auö  ber  ©rö^e  beg  ^^-^robuftg, wel^eg  hrncä)  bie  Semübung  aUer  Sanbwtrt^e  eineg  gangen
+Sanbeg  ober  einer  '')3reLnn^  berüorgebrad)t  wirb.
 
-©ie  Sotalfumme  be8  O^einertragg  aller  ®üter  eine» ganzen  Sanbeg  nad}  ^^fbjug  ber  Binfen  wm  Sertb  ber (^^ebäube  u.  f.  w.  gibt  bie  'Summe  ber  Sanbrente,  luih  biefe
+©ie  Sotalfumme  be8  O^einertragg  aller  ®üter  eine» ganzen  Sanbeg  nad}  ^^fbjug  ber  Binfen  wm  Sertb  ber
+(^^ebäube  u.  f.  w.  gibt  bie  'Summe  ber  Sanbrente,  luih  biefe
 na^  ^er^ältnife   ber  ®üte  beg  23obeng  unb   ber  Sage  auf
 
 bte  emjetnen  ®üter  »ert^eilt,  gibt  bie  Sanbvente  beg  etnjelneit  Cout§.
@@ -10585,7 +10751,8 @@ uon  fernem  33erbeffernnv3en  biefer  5ü"t  ab|d;red:t  unb  ^urücf^ält.
 
 9iun  y]ibt  eö  aber  wot)l  feine  SSerwenbung  beg  Kapitals, bie  wo^lt^ätiger  auf  ben  ganjen  ©taat  wirfte,  alö  bie  auf bk  i^erbcffevung  beö  33oben§  unb  auf  bie  6"rl;cbung  ber Kultur  beffelben  gerid;tete:  benn  wir  \)ahen  oben  geleiten, ba%  wenn  in  bem  ifclirten  Staat  bk  ''J)rebuftiLnt  i\m  8  auf 10  Äorner  fteigt,  bann  hk  23olfömenge  in  ber  Stabt  um ungefäl)r  50  :p(ät.  fteigen  fann,  ebne  ba^  ber  (^etreibepreiiJ er^öf)t  ju  werben  braud;t.
 
-5)a  alfc  bie  ^una^me  eineö  Staate  an  äÖol;lftanb, Wac^t  nnh  33etiDlferung  in  unmittelbarer  äJcrbinbung  mit ber  3unal)me  ber  intenfiüen  ^\ultur  bei?  33obenö  fte^t:  fo  ift eine  ^^Ibgabe  üom  53üben,  bie  nid)t  für  lange  .Zeiträume  — minbeftenß  für  ein  3al)rbunbert  —  unucränbert  hkiht, fonbern  mit  ber  i^ad_)t,  bie  berfelbe  gibt,  fteigt  unb  fällt, unb  fü  bie  iu'rbefferung  beö  i\^bcny  mit  belaftet  unb  bkk baburd;  Ijinbert  —  unter  allen  ;Hbgaben  ineUeidjt  biejenige, bk  ben  5lisad;ötlnim  beö  Staate  am  meiften  bemiut.
+5)a  alfc  bie  ^una^me  eineö  Staate  an  äÖol;lftanb,
+Wac^t  nnh  33etiDlferung  in  unmittelbarer  äJcrbinbung  mit ber  3unal)me  ber  intenfiüen  ^\ultur  bei?  33obenö  fte^t:  fo  ift eine  ^^Ibgabe  üom  53üben,  bie  nid)t  für  lange  .Zeiträume  — minbeftenß  für  ein  3al)rbunbert  —  unucränbert  hkiht, fonbern  mit  ber  i^ad_)t,  bie  berfelbe  gibt,  fteigt  unb  fällt, unb  fü  bie  iu'rbefferung  beö  i\^bcny  mit  belaftet  unb  bkk baburd;  Ijinbert  —  unter  allen  ;Hbgaben  ineUeidjt  biejenige, bk  ben  5lisad;ötlnim  beö  Staate  am  meiften  bemiut.
 
 3.l^u»eu  I.  23
 
@@ -10646,10 +10813,13 @@ Seber  Zd)ia^  enthält  circa  14600  GjK.*)
 
 ^^aS^-^'^        c^4  >^s  ^ee  flu
 
-3n  ber  sebufd^Iägigen  SBtrtbfcfeaft  lüe^feln  iH\i*e  imb Äai-tcffelu  a((e  5  e^abue  ihre  ^teUe,  ic  bat?  ber  ®*lac^
+3n  ber  sebufd^Iägigen  SBtrtbfcfeaft  lüe^feln  iH\i*e  imb
+Äai-tcffelu  a((e  5  e^abue  ihre  ^teUe,  ic  bat?  ber  ®*lac^
 '»Jlv.  1,   UKHd)er    jei^t  3.^rad}e  i[t,    uad>  5  0«abi-ejt  .Slartcffeln
 
-*)  2)iivd)  bie  «Belaiming  bo»  lanbigeii  ll)eiliS  bcö  ^Jlrfoi-5  mit Äiefern  ift  bie  \Ucfeifldche,  »ueldie  fniher  IGOOOU  GiK.  betrua,  W  M 143000  GÜK-  befdiranfl.
+*)  2)iivd)  bie  «Belaiming  bo»  lanbigeii  ll)eiliS  bcö  ^Jlrfoi-5  mit
+Äiefern  ift  bie  \Ucfeifldche,  »ueldie  fniher  IGOOOU  GiK.  betrua,  W  M
+143000  GÜK-  befdiranfl.
 
 356
 
@@ -10694,7 +10864,8 @@ A  r  u  d)  t  f  c  ( c\  c.
 
 }Keiri)ff)um
 
-Grtragefä()i(jteii  für SRorfouiuicfi
+Grtragefä()i(jteii  für
+SRorfouiuicfi
 
 ©rab     I    igcbeffd.
 
@@ -10728,7 +10899,8 @@ b)  Kartoffeln
 3Me  ißciveibuiig  bei  il3radie  gibt  .  .
 Sie  grud)tfpfge  liefert
 
-einen  (grfah  »on  ....  183,r3  ö-  ^g-J^aüou  fmb  bereite
+einen  (grfah  »on  ....  183,r3  ö-  ^g-
+J^aüou  fmb  bereite
 
 toerwanbt        7.3,3  +  ■'»i-js  ~  J  27,55  S-
 
@@ -10844,7 +11016,8 @@ Orab-
 
 )"}.>.
 
-93„ (Scntner
+93„
+(Scntner
 
 96,6
 
@@ -10900,7 +11073,8 @@ l-»"
 1
 ]  02
 
-93„ Sentner
+93„
+Sentner
 
 95
 
@@ -11255,7 +11429,8 @@ auf  biejenige  I^reifetbeniurtbfdiaft,  iDie  |ie  auö  ben  Suppo^
 
 Ad  1 .  2)ie  2).  %.  SB.  be§  ifolirten  Staatö  ^^at  G4  v6t. bor  !?(cferf(äd;e  jur  3^^3cibe  unb  tann  alle  nie  in  bie  iia^e fonunen,  auö  1^3tangel  an  5^eibe  bie  33rad)e  erft  im  Juliuo aufbred)en  ju  muffen.
 
-Ad  2.  J^iey  fann  fid)  nur  auf  l'ebm=  unb  Sbonbeben be5iel)en.  '3n  bem  ifolirten  Stviat  ift  aber,  um  md)t  alleö unter  einanbcr  ^u  mengen  unb  baburd;  jn  oenoirren,  bie Unterfud)ung  auf  eine  einzige  53obcnart,  ben  0)erften=  ober ?)Jittclboben  befd;rvinft,  unb  biefer  il\'*b'en  nnrb  fel;r  feiten unb  faft  niemals  auf  längere  ^cit  bem  (Einbringen  beö  i^flugt' unberftel;en.  SiCsi»  aber  auf  bem  Werftenbobcn  au^füf)rbar  ift, bort  barum  nid)t  auf  für  biefcn  ^^oben  ^uu'rfmä^ig  ^u  fein,  loeil eö  auf  einem  anbern,  bem  '^iH'i^enboben,  nid;t  anuuMibltd)  ift.
+Ad  2.  J^iey  fann  fid)  nur  auf  l'ebm=  unb  Sbonbeben be5iel)en.  '3n  bem  ifolirten  Stviat  ift  aber,  um  md)t  alleö unter  einanbcr  ^u  mengen  unb  baburd;  jn  oenoirren,  bie
+Unterfud)ung  auf  eine  einzige  53obcnart,  ben  0)erften=  ober ?)Jittclboben  befd;rvinft,  unb  biefer  il\'*b'en  nnrb  fel;r  feiten unb  faft  niemals  auf  längere  ^cit  bem  (Einbringen  beö  i^flugt' unberftel;en.  SiCsi»  aber  auf  bem  Werftenbobcn  au^füf)rbar  ift, bort  barum  nid)t  auf  für  biefcn  ^^oben  ^uu'rfmä^ig  ^u  fein,  loeil eö  auf  einem  anbern,  bem  '^iH'i^enboben,  nid;t  anuuMibltd)  ift.
 
 Ad  3.  2)er  ©anbbcben  ift  gmar  me^r  jum  SJerquefen c\eneic(t  alö  bie  beffern  ^obenarten;  ahev  e§  tft  feineöiuegg ein  nott)Uieubiv3eg  ^(ttribut  ber  I^.  5.  SB.,  ben  Sviiibbobeu in  einen  üerqueften  3uftanb  ju  uerje^en,  jumal  ba  bie  gut bearbeitete  ^rac^e  ha^  luirfiamfte  53^ittel  jur  58ertt(gung  beu £luefen  ift.  5)ie  ^erquefung  ift  l)iev  in  bcv  Siegel  ber  nad;- läffigen  ^Bearbeitung,  ober  ancb  ber  33cfcmmerung  ber  Sract)e mit  (^rbfen  —  aifo  ber  i?ibiüeict)ung  Don  ber  reinen  5).  %.  2Ö. —  jujnfc^reiben.
 
@@ -11338,11 +11513,13 @@ beö^alb  naä)  ber  (ärnte  noc^  eine  uollftänbige  ^Bearbeitung ert)alten
 
 5(ber  eg  gibt  ncd)  ein  anbere»  nie[entlid)eo  5)ioment, ma»  jur  '^(bfd)affung  ber  33rad)e  auf  Sanb=  unb  ^ur  ^ei= be^altung  berfelben  auf  [trengem  8ef)m=  nnb  Ibimboben l;inunrft  —  nmii  in  btefer  Sd;rift  iebcd)  nur  angebeutet, ntd^t  auöfüfjrlicb  erörtert  werben  fann.
 
--Dung  unb  ^umu»  [inb  in  bem  Sanbboben  mit  ber Grbe  nur  geuunugt,  in  bem  2bcnboben  aber  gef)en  beibe  eine
+-Dung  unb  ^umu»  [inb  in  bem  Sanbboben  mit  ber
+Grbe  nur  geuunugt,  in  bem  2bcnboben  aber  gef)en  beibe  eine
 c^emi|d)e  i^erbinbung  mit  ber  Grbe  ein.  ^er  '2anb  ift
 ^oröö  unb  geftattet  ber  i*uft  freien  Jutritt  ;,u  tm  barin befinblic^en  organifd;en ')ieften;  ber  Sfjonbcben  bagegen  baUt in  Ätuten  ((ärbfic^e)  jufammcn,  bilbet  nad)  jebem  ftvirfen ?Hegen  eine  Ärufte  unb  fd^üut  baburd>  ben  .öumu»  gegen
 ^erflüd)tigung.  ongteid)  be|it3t  ber  Sl^on,  aber  nid>t  ber
-3anb,  bie  ^-ä^igfeit  ^•»f(anjennäf)renbe  ©afe  aue  ber  illtmc= fp{)äre  anjujieben  —  unb  anö  biefer  93erfd)iebenbeit  beö  33er= ^altenS  ber  ^obenarten  gegen  bie  i)ltmc[vt'^ive  gebt  hk ^erfcbiebenbett  in  ber  Qualität  berfelben  t)error.  ^Ne  bciufiger unb  forgfviltiger  nun  ber  ^oten  jnmal  in  ber  beiden Jatjreägeit  bearbeitet  wirb,  befto  ftärfer  wirb  bie  l^erflüd)= tigung  beö  .pumue,  um  io  ftärfer  aber  and)  bie  (äinfangung pflan^ennäbrenber  Wafe  auf  bem  Ibonbobcn;  unb  wenn
+3anb,  bie  ^-ä^igfeit  ^•»f(anjennäf)renbe  ©afe  aue  ber  illtmc= fp{)äre  anjujieben  —  unb  anö  biefer  93erfd)iebenbeit  beö  33er= ^altenS  ber  ^obenarten  gegen  bie  i)ltmc[vt'^ive  gebt  hk ^erfcbiebenbett  in  ber  Qualität  berfelben  t)error.  ^Ne  bciufiger unb  forgfviltiger  nun  ber  ^oten  jnmal  in  ber  beiden
+Jatjreägeit  bearbeitet  wirb,  befto  ftärfer  wirb  bie  l^erflüd)= tigung  beö  .pumue,  um  io  ftärfer  aber  and)  bie  (äinfangung pflan^ennäbrenber  Wafe  auf  bem  Ibonbobcn;  unb  wenn
 biefer  nid)t  febr  reid^  an  A>nnuie  ift,   fo  wirb  wabridn-inlid^
 
 saunen  I.  24
@@ -11351,7 +11528,8 @@ saunen  I.  24
 
 bie  5ßerf(üd)tigunc\  biivd)  bte  (Eiufaugung  übemogen  — wä^renb  ber  (Saiibbcben  bei  ber  i^eavbettung  biird)  3>er= flüd^ttcjiiUi-^  ärmer  an  vf(anjennät)renbeii  Stoffen  luirb,  ct)ne burct)  ©infaucjimg  einen  (ärfa^  bafür  ju  er^\ilten.
 
-Sie  £inalttät  beg  ^obenS  erc^ibt  [t^  für  3Birtbfd;aften im  bet)arrenben  Buftanbe  au§  ber  2Sergteid)unc5  ber  bem 5tcfer  ert^etlten  Quantität  2)ung,  mit  ber  ©rcf^e  ber  barauä ![)eriun\3egangenen  (Ernten.  5)a  nun  ücn  bem  !Dung  um  \o weniger  auf  bie  ^robufticn  üon  ©rnten  Denuanbt  wirb,  je me^r  baiunt  burc"^  3}erf(üd)tigung  r^erleren  v3e^t:  \o  mirb aud)  bie  reine  33rad)e,  ben  obigen  '^(nfid^teii  nad,\  auf ©anbboben  eine  ^öernünbevung,  auf  5;[;onboben  aber  eine (^r^öt)ung  ber  Qualität  beiuirfen.
+Sie  £inalttät  beg  ^obenS  erc^ibt  [t^  für  3Birtbfd;aften im  bet)arrenben  Buftanbe  au§  ber  2Sergteid)unc5  ber  bem 5tcfer  ert^etlten  Quantität  2)ung,  mit  ber  ©rcf^e  ber  barauä ![)eriun\3egangenen  (Ernten.  5)a  nun  ücn  bem  !Dung  um  \o weniger  auf  bie  ^robufticn  üon  ©rnten  Denuanbt  wirb,  je me^r  baiunt  burc"^  3}erf(üd)tigung  r^erleren  v3e^t:  \o  mirb aud)  bie  reine  33rad)e,  ben  obigen  '^(nfid^teii  nad,\  auf ©anbboben  eine  ^öernünbevung,  auf  5;[;onboben  aber  eine
+(^r^öt)ung  ber  Qualität  beiuirfen.
 
 5n  btefer  ®(^rift  ^ben  luir  ben  jmifc^en  (£anb  nnb 3;I;on  fte^enben  9)iittelboben  oor  ^^(ugen,  auf  iüetd)em  bei
 einem  3^eid}tbum,  ber  bem  (ertrage  üon  8  hörnern  entf|.n-icbt,
@@ -11370,7 +11548,9 @@ buvd)  [te  bie  @eti.\innar6eiten  auf  ten  v3anjeu  Sommer  regelmäßig üer
 
 Sßtrb  bie  2Bra(i)e  abcjefc^afft,  fo  muffen  atfe  S^ungfu^ren wnb  ^flugarteiten  in  ben  JvüWiugg^  unb  .^erbftmonviten üo[f6rad)t  mevbeu,  unb  in  ben  5)tünaten  3uni  unb  3u(i bleibt  i^ann  ein  i^eit  ber  ©ef^anne  unbei(i)äftiv3t.  Um  bk ■Jlrferarbeiten  pt  ju  üollfü^ren,  muffen  alfo  mel;r  Wefpanne gebalten  «.'erben,  al§  bei  einer  gleiduuci^igen  ^^ertbetlung  ber 'Wirbelten  nöt^ng  gemefen  wäre.  X^aburi^  werben  aber  bie auf  einen  !?lrbeit§tag  fallenben  Soften  fef)r  bebeutenb  erbebt, unb  eö  tümmen  })m  alfo  aud;  hk  '^(cferarbeiten  l)D[;er  ^u ftel)en,  aly  in  ber  3Sirt^fd)aft  mit  reiner  33rad)e.
 
-(vg  9et)ört  nid)t  .jnm  5ßefen  ber  merflenburgifc^en Äi:^^elwirtbfd)aft  —  wie  man  l>iufig  glaubt  —  brei  .ipalni'- frücl)te  auf  einanber  folgen  jn  laffen;  fonbern  man  bat  faft immer  bie  (irbfen  unb  Kartoffeln  in  bem  2ten  ^oxn-  ober fogenannten  ©erftenfc^lag  gebauet,  unb  hierauf  bann  ®erfte ober  ^>ifer  genommen.  £^er  5)lnbau  üon  .Kartoffeln  unb (ü-bfen  war  et)emalg  aber  fel;r  befd)ränft,  unb  ber  Z\)ei[  beö iHcferö,  weld}er  bamil  nicl)t  teftellt  würbe,  trug  allerbingö brei  6palmfrüd)te  nad;  einanber.
+(vg  9et)ört  nid)t  .jnm  5ßefen  ber  merflenburgifc^en
+Äi:^^elwirtbfd)aft  —  wie  man  l>iufig  glaubt  —  brei  .ipalni'- frücl)te  auf  einanber  folgen  jn  laffen;  fonbern  man  bat  faft immer  bie  (irbfen  unb  Kartoffeln  in  bem  2ten  ^oxn-  ober fogenannten  ©erftenfc^lag  gebauet,  unb  hierauf  bann  ®erfte ober  ^>ifer  genommen.  £^er  5)lnbau  üon  .Kartoffeln  unb
+(ü-bfen  war  et)emalg  aber  fel;r  befd)ränft,  unb  ber  Z\)ei[  beö iHcferö,  weld}er  bamil  nicl)t  teftellt  würbe,  trug  allerbingö brei  6palmfrüd)te  nad;  einanber.
 
 3n  ber  neuern  ?)eit,  wo  bie  8d;äfereien  fo  fek  i^er= grö^ert  finb,  unb  faft  aller  ^}JJittelboben,  buvd;  '?lnwenbung beg  9)iergel»  unb  (^Mpfcg,  jur  ''^robuftion  ber  3d;oten= gewäd)fe  tnuglid)  geworben  ift,  l>-it  fid)  ber  Einbau  ber  Örbteii unb  .^"artoffeln  gar  fel;r  erweitert,  unb  auf  ben  nieifton ©ütern  erftreift  fid)  bie  Aruittfolge  mit  o  .i-)a[mfrüd>tcn  nad^ einanber  nur  noc^  auf  ben  tleinern  ^beil  be»  ^i-'lbec.
 
@@ -11424,7 +11604,8 @@ ba0  auf  biefem  Sßege  gefnnbene  :'){efiiltat  immer  ein  un[tct)eree.
 
 Sßeit  fti^erer  unb  entfdMebener  fübrt  bte  jroeite  9)ietbobe jum  3te(.  I^iefe  löft  jirar  ba^  üorliegenbe  ^Problem  nic^t unmittelbar,  fonberu  gibt  —  wa»  nod)  iüid}tiger  ift  —  ung ^.^luötunft  barüber,  ob  hie  ^luöfaugnug  ber  Kartoffel  burd) ben  @rfal?,  ben  [ie  M  ibrer  Ü^era-ienbung  gibt,  gebecft  ober überwogen  wirb;  fann  man  aber  ben  ih^at}  mit  einiger ©enauigfeit  beftimmen,  fo  gebt  bierau^^  bann  aud^  bie  @rö§e ber  i)(u6faugung  beroor.
 
-3}a  nun  in  ber  9?]arf  ißranbenburg  fd;on  feit  einer JReibc  Lunt  5a^ren  auf  oieten  ©ütern  ber  ^artoffelbau  in einer  foIcf)en  3{uöbe^nung  betrieben  wirb,  ha^  ganje  ®d)Iäge ber  A-etbmarf  mit  .Kartoffeln  befteKt  werben :  fo  muffen  wir auc^  üon  borttier  hie  Söfung  ber  wid)tigen  3(ufgabe,  wie  fid^ hie  3(uöfaugung  ber  Kartoffel  ^u  ber  beg  ©etreibeö  oerbält, erwarten.
+3}a  nun  in  ber  9?]arf  ißranbenburg  fd;on  feit  einer
+JReibc  Lunt  5a^ren  auf  oieten  ©ütern  ber  ^artoffelbau  in einer  foIcf)en  3{uöbe^nung  betrieben  wirb,  ha^  ganje  ®d)Iäge ber  A-etbmarf  mit  .Kartoffeln  befteKt  werben :  fo  muffen  wir auc^  üon  borttier  hie  Söfung  ber  wid)tigen  3(ufgabe,  wie  fid^ hie  3(uöfaugung  ber  Kartoffel  ^u  ber  beg  ©etreibeö  oerbält, erwarten.
 
 9^un  ift  bie  gro^e  'tffle^x^aU  ber  bortigen  ^anbwirtf)e entfd)ieben  ber  9(nfid)t,  ha^  fi^  ber  ^obenreiditbum  ibrer Selber  feit  ber  Ginfü^rung  beö  ^tartoffelbauee  im  ©anjen bebeutenb  gehoben  ^at,  unb  ha^  hiei  felbft  bann  ftattgefunben, wenn  ber  größte  3:f)eil  ber  gebaueten  Kartoffeln  §um  ^rannt= weinbrennen  benu^t  ift,  unb  bae  35ie^  ha\)on  nur  hie
 Scf)Iem|3e  erbalten  bat.
@@ -11441,13 +11622,15 @@ füt)rung  bee  Äartoffelbaueö  gleidi^eitig  anbere  '?)(e(iorationen
 einer  nähern  (Sriräcjung  weith  ju  fein.
 
 1)  ©ü  üie(  id}  ntei^,  ift  in  ber  d')laxf  erft  mit  ober  nad>
-ber  (5in[üi;runv3  be§  au5gebe(;nten  ^artoffelbaue§  ba§ 9)ierge(n  ber  S'clber  im  ®ro§en  betrieben  worben.  2)te Sßirfnncj  be§  ^Oierjels  ift  viber  auf  bem  bafür  geeig= neten  ißeben  fo  enorm,  tia^  babuvdi  auä)  obnc  .^ar= toffelbau  —  loie  im  in  "lOJecflenburg  ber  %a[{  cjen^efen —  eine  an  ta^  SSunberbare  grenjenbe  ©teivgerung  ber ßrtragefä^igfeit  be§  35oben§  ^^erüorgel^en  fann.  5^ie 5ßirfung  be§  ?[)Terget§  erlöfd^t  aber  nur  (angfam  unb erft  an^  ber  23ergleicbung  be§  4ten  Unüauf^  mit  bem 5ten  nad)  bem  93iergeln,  hei  einer  6 — 7jäf)rigen  JHo= tation,  nnrb  man  auf  gemergeltem  9(cfer  mit  ©icberl^eit entnehmen  fcnnen,  üh  ber  Äartoffelbau  ben  5Boben bereid)ert  ober  nicBt.
+ber  (5in[üi;runv3  be§  au5gebe(;nten  ^artoffelbaue§  ba§ 9)ierge(n  ber  S'clber  im  ®ro§en  betrieben  worben.  2)te
+Sßirfnncj  be§  ^Oierjels  ift  viber  auf  bem  bafür  geeig= neten  ißeben  fo  enorm,  tia^  babuvdi  auä)  obnc  .^ar= toffelbau  —  loie  im  in  "lOJecflenburg  ber  %a[{  cjen^efen —  eine  an  ta^  SSunberbare  grenjenbe  ©teivgerung  ber ßrtragefä^igfeit  be§  35oben§  ^^erüorgel^en  fann.  5^ie 5ßirfung  be§  ?[)Terget§  erlöfd^t  aber  nur  (angfam  unb erft  an^  ber  23ergleicbung  be§  4ten  Unüauf^  mit  bem 5ten  nad)  bem  93iergeln,  hei  einer  6 — 7jäf)rigen  JHo= tation,  nnrb  man  auf  gemergeltem  9(cfer  mit  ©icberl^eit entnehmen  fcnnen,  üh  ber  Äartoffelbau  ben  5Boben bereid)ert  ober  nicBt.
 
 2)  (Jine  »on  meinem  5leffen  unb  ebemaligen  <Sd)ü(er,
 bem  .perrn  iöerfin  auf  2ie|:en,  mir  mitgetbeiltc  9(n=
 fi(^t  fd^eint  in  ber  oorliegenben  ?^rage  eine  befonbere 33erücffid)tiguiig  ju  oerbienen.
 
-^err  33erlin  ift  nämlid)  ber  9)ieinung,  bnt^  ba^ (Sm^orfommcn  ber  ©iiter  in  ber  ^laxt  n?e(d)e  im ©ro^en  i^-anntwein  auö  Kartoffeln  brennen,  nic^t  fo n)ct)l  oon  einer  geringen  ',l(uöfaugung  ber  ^^artoffeln, a(0  üielmebr  t*on  ber  oortreffticben  ^efd)affenbcit  be8
+^err  33erlin  ift  nämlid)  ber  9)ieinung,  bnt^  ba^
+(Sm^orfommcn  ber  ©iiter  in  ber  ^laxt  n?e(d)e  im ©ro^en  i^-anntwein  auö  Kartoffeln  brennen,  nic^t  fo n)ct)l  oon  einer  geringen  ',l(uöfaugung  ber  ^^artoffeln, a(0  üielmebr  t*on  ber  oortreffticben  ^efd)affenbcit  be8
 !l)ung§  oon  bcn  mit  Sd^[em|^e  gefütterten  ediafen
 l)errü^re  —  inbem  bcrfelbe  nid;t  fd)immltd)  lücrbc, fonbern  ftetö  feud}t  bleibe  unb  baburd;  feinen  !;llnimo= niafge(;alt  bcnmf)re.
 
@@ -11455,13 +11638,15 @@ l)errü^re  —  inbem  bcrfelbe  nid;t  fd)immltd)  lücrbc, fonbern  ftetö  f
 
 Triefe  ,Hn[icht  c^ctrtrtnt  c^nr  febr  an  2lViIn-)d)oinlt6feit biircb  (ii-H-enc^ele  nntcrfitd^utivjcrt,  auo  me(d)en  herber^ c\e\)t,  ba§  bte  5Scrf(ücf)ttgung  beg  ^(mmLmiafö  au^  beni Urin  nm  [o  geringer  ift,  je  niebr  berfelbe  mit  S'i^nffec tierbünnt  anrb.
 
-CDiefe  ^-i^-irung  beö  ^^(innumiafe  im  fSd;afbung  tinrb aber  nid;t  allein  bnrd;  bie  5I^crfntterung  ücn  (Sd}(empe an§  c^artoffeibrennereien  beiuirft,  jonbern  fann  wa^xfd)etnHd)  auä)  hmä)  33egie^en  beö  ®d)afbiingö  mit Sßaffer,  biircb  Ueberfabren  beffelben  mit  SSiefenmcber, nnb  nad)  Stcbtgö  '?(ugabe  —  beren  iBeftätigung  td) fe^nUd)  enuarte  —  [d)on  bnrc^  ba^  b(o§e  23e[treuen
+CDiefe  ^-i^-irung  beö  ^^(innumiafe  im  fSd;afbung  tinrb aber  nid;t  allein  bnrd;  bie  5I^crfntterung  ücn  (Sd}(empe an§  c^artoffeibrennereien  beiuirft,  jonbern  fann  wa^xfd)etnHd)  auä)  hmä)  33egie^en  beö  ®d)afbiingö  mit
+Sßaffer,  biircb  Ueberfabren  beffelben  mit  SSiefenmcber, nnb  nad)  Stcbtgö  '?(ugabe  —  beren  iBeftätigung  td) fe^nUd)  enuarte  —  [d)on  bnrc^  ba^  b(o§e  23e[treuen
 beg  2)nng§  mit  ®i|)i?  erreid)t  irierben.
 
 ÜDiefe  wo^Itt)ätige  Sötrfung  fann  alfo  audi  ntc^t at§  ben  Kartoffeln  allein  angeljortg  betrad)tet,  nnb i^nen  bei  ber  23e[timmnng  i^n-er  5fugfangungäfraft n{d)t  gn  gut  gered^net  werben.
 
 3)  5)lit  ber  '^(nöbebnnng  beg  Atartoffelbaueg  ift  eine  gän^^
-lid)e  ?(enberung  in  ber  Bett  ber  ©ungabfnt)r  t^erbunben. 9Bät)renb  fünft  ber  2)ung  nac^  ber  5Brad;e  erft  in  ber ?3?itte  be§  ©cmmerg  abgefal)ren  würbe,  mu^  berfelbe ju  'i>en  Kartoffeln  fd;on  am  (5nbe  be§  SS^tnterg  auf ha^  gelb  gebrad}t  werben,  unb  ha^  gro§e  Tjuantum büngenber  (Stoffe,  wag  fonft  burc^  bie  ©äf)rung  beg Dungg  auf  bem  5)Jift^ofe  verloren  ging,  wirb  jet^t bem  '^(rfer  erhalten.
+lid)e  ?(enberung  in  ber  Bett  ber  ©ungabfnt)r  t^erbunben. 9Bät)renb  fünft  ber  2)ung  nac^  ber  5Brad;e  erft  in  ber ?3?itte  be§  ©cmmerg  abgefal)ren  würbe,  mu^  berfelbe ju  'i>en  Kartoffeln  fd;on  am  (5nbe  be§  SS^tnterg  auf ha^  gelb  gebrad}t  werben,  unb  ha^  gro§e  Tjuantum büngenber  (Stoffe,  wag  fonft  burc^  bie  ©äf)rung  beg
+Dungg  auf  bem  5)Jift^ofe  verloren  ging,  wirb  jet^t bem  '^(rfer  erhalten.
 
 4)  -Die  bnrd)  ben  Kartoffelbau  mogltd)  geworbene  beffere
 Fütterung  beg  SStebeg  fann  allein  fd)on  ben  d\ein= ertrag  ber  C*')üter  fe'^r  bebeutenb  er^ö^en;  unb  ba  gut genäl)rteg  23te^  beffern  3)ung  gibt,  ^ugleid)  eine ®rl)öf)ung  beg  53obenreid;t^umg  bewirfen.
@@ -11489,7 +11674,8 @@ T)a  bie  obige  'Eingabe  anf  ber  Safig  einer  langen  nnb »ielfeitigen  @r
 
 III.
 
-3n  ber  im  §  20  betrachteten  Söirt^^aft  A,  mel^e 1  V2  .Kleefc^Iäge  mit  einem  .Kartoffetf^lag  Derbinbet,  nnb  [ich o^ne  2)nngan!auf  in  gleichem  SBobenreid^t^nm  er!)ä[t,  ift  hie JRente,  bie  ber  Äleeban  getoäl^rt,  nad)  ben  -Daten,  bie  <Bä)rvev^ über  bie  5Rutinng  be§  ^Tteeö  in  23elgien  liefert,  bered^net.
+3n  ber  im  §  20  betrachteten  Söirt^^aft  A,  mel^e
+1  V2  .Kleefc^Iäge  mit  einem  .Kartoffetf^lag  Derbinbet,  nnb  [ich o^ne  2)nngan!auf  in  gleichem  SBobenreid^t^nm  er!)ä[t,  ift  hie JRente,  bie  ber  Äleeban  getoäl^rt,  nad)  ben  -Daten,  bie  <Bä)rvev^ über  bie  5Rutinng  be§  ^Tteeö  in  23elgien  liefert,  bered^net.
 
 SRnn  leihet  eS  aber  feinen  3iüeifel,  baf?  hie  93tild;üief)= nu^ung  im  J^reife  ber  freien  Sßirt^fd)aft  burc^  ben  5Berfauf ber  frifd)en  ?iriif(^  rveii  l;6^er  ift,  alö  in  33efg{cn  burd)  ben 23erfauf  ber  33utter,  n)orauf  fid)  bie  (Sd)n)er5f(^en  Eingaben begießen.  (58  mu§  alfo  aud)  hie  9^entc,  hie  her  .Kleebau gewährt,  in  bem  .Kreife  ber  freien  SBirtl^fc^aft  bebeutenb '^ö^er  fein,  atö  in  ber  {)ier  jum  r^runbe  gelegten  belgtfd)en 2ßirtf)fd)aft.
 
@@ -12076,7 +12262,8 @@ nämücf)  [tetg  IV2  5X()(r.  für  ben  Sc^fl.  dlodm  bleibt;
 enblid)  ber  ganje  Staat  tcrfcbwinben.  Gö  ^eigt  |id)  t)ier
 anfi^aulicf),  wie  burdi  ^ot)c  3(bgaben  ein  fruchtbarer  ^oben in  eine  SÖüfte  i^erwanbelt  werben  fann.
 
-■^a  nun  einericiiy  bot  bcv  äufu'rftcn  -ti^bc  ber  !?lbgabc fein  Dbjeft  jur  iBefteucvung  mebr  übrig  bleibt  unb  hk Staatvfafjc  bann  feine  Crinnabme  me^u-  ^at;  nnb  ba  anberer= feite,  wenn  gar  feine  5(bgabe  er'^cben  wirb,  ber  (Staat jwar  bie  grbfüc  \?(uöbel;nung  crf)ält,  tie  Staatöfaffe  aber ebenfalls  obne  (Sinnaf)mc  bleibt:  fo  mu^  eö  einen  fnnU geben,  bei  weld)em  ik  -^Ibgabe  bao  "il'lcarinuim  be^  Cfrtragc« liefert,  unb  ey  fragt  \i6),  bei  wcldH'r  i^cbi:  ber  l'lbgabe  bieicv 5)carimum  tu  bcm  i^orliegenben  %ci\{  ftattfinbct.
+■^a  nun  einericiiy  bot  bcv  äufu'rftcn  -ti^bc  ber  !?lbgabc fein  Dbjeft  jur  iBefteucvung  mebr  übrig  bleibt  unb  hk
+Staatvfafjc  bann  feine  Crinnabme  me^u-  ^at;  nnb  ba  anberer= feite,  wenn  gar  feine  5(bgabe  er'^cben  wirb,  ber  (Staat jwar  bie  grbfüc  \?(uöbel;nung  crf)ält,  tie  Staatöfaffe  aber ebenfalls  obne  (Sinnaf)mc  bleibt:  fo  mu^  eö  einen  fnnU geben,  bei  weld)em  ik  -^Ibgabe  bao  "il'lcarinuim  be^  Cfrtragc« liefert,  unb  ey  fragt  \i6),  bei  wcldH'r  i^cbi:  ber  l'lbgabe  bieicv 5)carimum  tu  bcm  i^orliegenben  %ci\{  ftattfinbct.
 
 3ßemt  bie  9lb=     fo  tft  bev  3Iäd)en=     algbann   ift  ber   Ertrag
 ^abe  beträft      Inhalt  ber  fu(tiüir=     ber  ^M^o^ahe   in  ^ert)ält=

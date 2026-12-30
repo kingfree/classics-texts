@@ -80,7 +80,8 @@ I
 
 THE EIFTH EDITION, 0
 
-Carefully reviſed and improved with conſiderable —RG© Additions by the Author. 1
+Carefully reviſed and improved with conſiderable —RG©
+Additions by the Author. 1
 
 4
 -
@@ -115,7 +116,8 @@ F A ; * * 1 * % 6.5 4 7 ol ? * 8 8 ; N -
 4 * * d b * % 83 - * 7 4 * 4 1 hd 1 F
 * * 5
 * "Iz * *
-WJ - ? x — i - . as . 1 5 1 5 Y 4 wel 4 _ 6 ; e 7 3 Fa 8 0 6. rt. „ nn e „ 2 * * W * * = ">. -_ ns 7 RN
+WJ - ? x — i - . as . 1 5 1 5 Y 4 wel 4 _ 6 ; e 7
+3 Fa 8 0 6. rt. „ nn e „ 2 * * W * * = ">. -_ ns 7 RN
 * *
 Is
 ; | 5 2 wh) ++ = Aa, er 4 £7 V
@@ -126,7 +128,8 @@ Ly 4 a * PR 2 ; * — * — 4g N >
 Fd : | ; 5 l
 1 , Ss 4 * co 4. . * * " 7 * *
 *
-by 3 % 8 J * 2 » * [2 «+ * * a.
+by 3 %
+8 J * 2 » * [2 «+ * * a.
 LEY . 8 ES. ES ve VN as 4 r r * * 0 24-45
 * 7 * Fg = Py 6% T ' x8 .>. + i 5 = a * 0 . * DJ * ay *
 * SY * — - * : *«
@@ -168,7 +171,8 @@ C
 
 N
 
-: B 0 O K „„ Of the 1 with reſpect t to the ct
+: B 0 O K „„
+Of the 1 with reſpect t to the ct
 . CY FEE | TORE: 1 .
 Chap. I. 8 1 ide, ee
 | Chap. II. Of the diference. of men in different | mY
@@ -238,18 +242,23 @@ Chap. VII. Anither origin of the night of ve
 
 Chap. VIII. — of "EY among u, * 0
 
-Chap. IX. Several forts of flavery, © 32 Chap. X. Aon neceſſary in bowl! pod fo baue 13 ry) CET at ad » 33 Chap. XI. Abwſes of flavery, ibid. . NI. Danger . the e number of flaves,
+Chap. IX. Several forts of flavery, © 32
+Chap. X. Aon neceſſary in bowl! pod fo baue 13 ry) CET at ad » 33
+Chap. XI. Abwſes of flavery, ibid.
+. NI. Danger . the e number of flaves,
 34
 
 868 .
 
 re-
 
-Chap. I. — Wu 40 8 II. That in the ſouthern ation have ic
+Chap. I. — Wu 40
+8 II. That in the ſouthern ation have ic
 
 0 18 — ve bet th IE a A, * 0 2 * 7 ps e 1 3 R N 5 "
 * A 8 7 2 5 * + LIKE: 5 vx
-4 "Sy 5 «>. 1 n 2 7 N * * F p * 4 8 * A *
+4 "Sy 5 «>. 1 n 2 7 N * *
+F p * 4 8 * A *
 
 W
 
@@ -268,7 +277,8 @@ wvernments, "77. 1D
 * XVI. aue. * 285 ee.
 IN
 
-Chap. XV IT. Of niente, 35 Chap. XVIII. of freedmen and d Re
+Chap. XV IT. Of niente, 35
+Chap. XVIII. of freedmen and d Re
 
 a
 
@@ -294,12 +304,16 @@ Chap. IV. That the lau of pahjgumy is aw afar - that depends on calculation, : 4
 
 Chap. VI. Of polygamy confidered in ien 51
 
-Chap. VII. Of an equality of treatment in caſe of many WIVES, 82 Chap. VIH. Of the feparation of wamen from men,
+Chap. VII. Of an equality of treatment in caſe of many WIVES, 82
+Chap. VIH. Of the feparation of wamen from men,
 pt
 
 | Chap. IX. G obs connection between domęſtic and
 
-Political government, 62,2 K.-- Chap. X. The principles on which the morals of the a Eaft are founded, IS Chap. XI. Of demeftic avery independently of pe-
+Political government, 62,2 K.--
+Chap. X. The principles on which the morals of the a
+Eaft are founded, IS
+Chap. XI. Of demeftic avery independently of pe-
 lygamy, | | 57
 
 Chap. XII XII. of me modeſty, 58
@@ -309,7 +323,8 @@ Chap. XII XII. of me modeſty, 58
 =
 ;
 
-Chap XIII. of 4 Baabe Page 59 Nin XIV. the Baftern manner 7 domeſtic go-
+Chap XIII. of 4 Baabe Page 59
+Nin XIV. the Baftern manner 7 domeſtic go-
 
 "'vernment, ibid.
 Chap. XV. Of divorce and REP PR , 60
@@ -325,13 +340,15 @@ to the nature of the climate. |
 
 Chap. I. Of political ſervitude, 66
 
-Chap. II. The d: ne between nations in point of courage, 1 "_ Chap. III. of the climate Te" 67
+Chap. II. The d: ne between nations in point of courage, 1 "_
+Chap. III. of the climate Te" 67
 
 Cue. IV. Pons bag a1 ref ene fm *
 
 23 8 70
 
-Chap. V. That: when the people in' the earth of 42275 Aſia, and thoſe tbe north of Europe made conqueſts, the 8 of the e were not the
+Chap. V. That: when the people in' the earth of
+42275 Aſia, and thoſe tbe north of Europe made conqueſts, the 8 of the e were not the
 
 fame, 71
 Chap. VI. A new phyſical WT of- the favery of
@@ -371,14 +388,16 @@ Chap. IX. Of the ſoil of America, a 535
 Chap. X. Qf- population in the relation it . 30
 | the manner of procuring ſubſiſtence, 383
 
-Chap. XI. M ſavage and'barbarous eee 84 Chap. XII. Of the law of nations amongſt. people:
+Chap. XI. M ſavage and'barbarous eee 84
+Chap. XII. Of the law of nations amongſt. people:
 
 | . who do not cultivate the earth, ibid..
 Chap. XIII. Of the ciuil laws of thiſe nations ho
 
 dd not cultivate the earth, | 8
 
-Chap. XIV. of the political late of the people who, ds not cultivate the earth, 1 Chap. XV. eee IEC
+Chap. XIV. of the political late of the people who, ds not cultivate the earth, 1
+Chap. XV. eee IEC
 e
 
 Chap. XVI. Of civil laws amongft people. who are ignorant of the uſe of money, 87
@@ -392,27 +411,40 @@ Chap. XVII. & the power are. dia.
 
 —
 
-vi „„ Chap. XIX. of the liberty of the Arabs, * the
+vi „„
+Chap. XIX. of the liberty of the Arabs, * the
 
-ſervitude the Tartars, Page 89 Chap. XR. Of the law of nations, as practiſed by "the Tartars, 8 e
+ſervitude the Tartars, Page 89
+Chap. XR. Of the law of nations, as practiſed by
+"the Tartars, 8 e
 
 Chap. XXI. The a} law of the Tartars, ibid. ?
 Chap. XXII. 9 6 a civil law of the German 1 117 .
 
-r e Chap. XXIII. of the regal ornaments among the Franks, 100 Wi (
+r e
+Chap. XXIII. of the regal ornaments among the
+Franks, 100 Wi (
 Chap. XXIV. Of the N 7 the kings of the i |
 Franks, © ibid.
-Chap. XXV. ente; ene Chap. XXVI. Of the time when the kings of the .
-Frans became of age, © 102 a Chap. XXVII. Continuation of the ſame ſubjeft, (
+Chap. XXV. ente; ene
+Chap. XXVI. Of the time when the kings of the .
+Frans became of age, © 102
+a Chap. XXVII. Continuation of the ſame ſubjeft, (
 5.73 104
 Chap. XXVIII. of adoption among the Germany . ;
-Chap. XXIX. of the Sanguinary temper f 'F 5 kings of the Franks, 106 ( Chap: XX. of the national aſſem blies of the Franks, © bid. FF © CMP. XXXI. Of the authority 9. the clergy under
+Chap. XXIX. of the Sanguinary temper f 'F 5
+kings of the Franks, 106 (
+Chap: XX. of the national aſſem blies of the
+Franks, © bid. FF ©
+CMP. XXXI. Of the authority 9. the clergy under
 h the firſt race, PORT | 107 (
 r
 
-: of laws in relation to the principles which form C the general kts the es and cuſtoms of a nation. wt" 4 i FO the ſubjeb of this book) 109 N II. That it is neceſſary people's minds ſbould C
+: of laws in relation to the principles which form C the general kts the es and cuſtoms of a nation. wt" 4 i FO the ſubjeb of this book) 109
+N II. That it is neceſſary people's minds ſbould C
 
-be prepared for the e 7 the beſt laws, C gs ibid. C
+be prepared for the e 7 the beſt laws,
+C gs ibid. C
 
 2 * OL PE - 3 * 2 7 3 8 2 5,
 * — $1 l «
@@ -434,15 +466,24 @@ general ſpirit of a nation be changed, 112 :
 1 rected, 4 25 ts CS
 | Chap. VII. of the Athenians ad 1 ä
 | - 79 ©
-Chap. VIII. Efefts of a ſocial tampa, 4 Chap. IX. Of the vanity and pride of nations, ibid, Chap. X. Of the charafter. of - the Spaniards and
+Chap. VIII. Efefts of a ſocial tampa, 4
+Chap. IX. Of the vanity and pride of nations,
+ibid,
+Chap. X. Of the charafter. of - the Spaniards and
 | Chineſe, „
 | Chap. XI. A reſeinmn, 11%
 Chap. XII. Of cuftoms and manners in a deſpotic
 |: : Rates: ibid.
 Chap. XIII. Of the behaviour of the Chineſe, 118
 | Chap. XIV. What are the natural means of chang-
-ing the manners and cuſtoms of a nation, 119 Chap. XV. The influence of domeſtic government on the political, Wn 2 © Chap. XVI. How ſome legiſlators have confounded the principles which govern mankind," - ibid.
-Chap. XVII. Of the peculiar quality of the Chineſe government, 123 Chap. XVIII. 4 conſequence drawn from the: preceding chapter, 124 Chap. XIX. How this union of ' N laws, manners, "ouch pe, —_— Nes W n "was effected, Q fx G08 Chap. XX. Explication 4 PMN relating fo the Chineſe, NE a7” Gus, XXI. How the laws gd to have a relation to manners and guſtoms, e ee
+ing the manners and cuſtoms of a nation, 119
+Chap. XV. The influence of domeſtic government on the political, Wn 2 ©
+Chap. XVI. How ſome legiſlators have confounded the principles which govern mankind," - ibid.
+Chap. XVII. Of the peculiar quality of the Chineſe government, 123
+Chap. XVIII. 4 conſequence drawn from the: preceding chapter, 124
+Chap. XIX. How this union of ' N laws, manners, "ouch pe, —_— Nes W n "was effected, Q fx G08
+Chap. XX. Explication 4 PMN relating fo the Chineſe, NE a7”
+Gus, XXI. How the laws gd to have a relation to manners and guſtoms, e ee
 | wa: XXII Continuation of the os dier, 1 29
 
 vii ebe rA 5. |
@@ -481,13 +522,17 @@ Chap. VU. The ſvirit of England with regard to
 | commerce, 152
 nn In what manner the. economical commerce has been ſometimes refleained, 153
 
-Chap. IX. Of the prohibition-of commerce, 1 54 Chap. X. An n to Econgical c-
+Chap. IX. Of the prohibition-of commerce, 1 54
+Chap. X. An n to Econgical c-
 
 „n oO id...
 
 conTtTENTS © dr:
 
-Chap. XIII. b. 1 is that deftroys this liberty, 1 R Chap. XIV. The laws of commerce concerning the confiſcation of merchandizes, - 18
+Chap. XIII. b. 1 is that deftroys this liberty,
+1 R
+Chap. XIV. The laws of commerce concerning the
+confiſcation of merchandizes, - 18
 | Chap. 2 of a. 1 La e of 8
 "7. 4
 | Chap. * I. 4 all law, | bs. |.
@@ -496,9 +541,12 @@ Chap. XVII. A law of Rhodes, © 160
 | Chap. XVIII. Of the judges of commerce, ibid.
 | Chap. XIX. That a prince ought not to engage |
 | © himſelf in commerce, = | 161
-Chap. XX. Continuation of the fame ubjets, - 162 Chap. XXI. Of ; the commerce of the 17 in 4
+Chap. XX. Continuation of the fame ubjets, - 162
+Chap. XXI. Of ; the commerce of the 17 in 4
 
-monarcby, 111 Chap. XXII. 4 / e ee Ons 163 Chap. XXIII. Te what nations commerce is preju-
+monarcby, 111
+Chap. XXII. 4 / e ee Ons 163
+Chap. XXIII. Te what nations commerce is preju-
 . 0% | e MI
 
 L oN 0 3 XXI. | f LS.
@@ -523,28 +571,38 @@ Chap. V. Other differences, 5 171
 
 8 Chap. VI. / the commerce of the | ancients, 17
 
-Chap. VIE. Of the commerce of the Greeks, 190 Chap. VIII. Of Alexander.” His conqueſts, 184 Chip. IX. Of the commerce of 'the Grecian kings . after the death of Alexander,, © 188
+Chap. VIE. Of the commerce of the Greeks, 190
+Chap. VIII. Of Alexander.” His conqueſts, 184
+Chip. IX. Of the commerce of 'the Grecian kings
+. after the death of Alexander,, © 188
 
 Ko, FA * * © * 8 T © > 8 | | :
 e Page 795
 
 Chap. XI. Of Carthage, and Marſeills, 199
 
-Chap. XII. The ze e Delos. Mithridates, 205 Chap. XIII. Of the Hanks f the Romans as toma-
+Chap. XII. The ze e Delos. Mithridates, 205
+Chap. XIII. Of the Hanks f the Romans as toma-
 
 _ Fitime affairs, #7: a5
 | Chap. XIV. Of the genius of the Romans with re-
 
 Pet to commercct, 208
 | Chap; XV. 6 of the Ronan, with
-_ the Barbarians, 210 Chap. XVI. Of the commerce of the Romans. with
+_ the Barbarians, 210
+Chap. XVI. Of the commerce of the Romans. with
 Arabia, and the Indies, | 217
-Chap. XVII. Of commerce after the dęſtruction of ibe weſtern. empire, F 215
+Chap. XVII. Of commerce after the dęſtruction of
+ibe weſtern. empire, F 215
 
 | Chap. XVIII. 4 ine regulation, 217
 Chap. XIX. Of commerce after the decay of the Er. man fewer in the eaſt, 1 ibid.
 | Chap. XX. How commerce broke through the. dar-
- bariſm of Europe, OP 218 Chap. XXI. The diſcovery of two new worlds, and in what manner Europe is affected by it, 227 c. XXII. Of the riches 3 drew from America, „
+ bariſm of Europe, OP 218
+Chap. XXI. The diſcovery of two new worlds, and
+in what manner Europe is affected by it, 227
+c. XXII. Of the riches 3 drew from
+America, „
 Chap. XXIII. 4 problem | 232
 
 1 (0) 0 K XXII.
@@ -552,8 +610,12 @@ ol laws in velation to the uſe of money.
 
 Cc I. The reaſon of the uſe of money, 233
 
-Chap. II. Of. the nature of money, 234 Chap. III. Of ideal money; © 232 Chap. IV. eee 238 Chap. V. Continuation of the fame ſubjent, ibid.
-Chap. VI. The reaſon why intereft was lowered one ui after the conqueſt of the Indies, 239
+Chap. II. Of. the nature of money, 234
+Chap. III. Of ideal money; © 232
+Chap. IV. eee 238
+Chap. V. Continuation of the fame ſubjent, ibid.
+Chap. VI. The reaſon why intereft was lowered one
+ui after the conqueſt of the Indies, 239
 
 FI cee
 
@@ -561,10 +623,13 @@ a
 
 © & e
 
-"> Ws NY r 0 * > [4 FF, *< Ar 4 q by 4 4 * T- * x "oY at OFT OF RO ETD Nt E PEG ew 2 7* N — +> af} ers ar 4 3 oe Ft &# 3 5 e „„ 2 5 , h . - -
+"> Ws NY r 0 * > [4
+FF, *< Ar 4 q by 4 4 * T- * x "oY at OFT OF RO ETD Nt E PEG ew 2 7* N — +> af} ers ar 4 3 oe Ft &# 3 5 e „„ 2 5 , h . - -
 
 ES: e 0 N T- 1 * as s. 1 Ml : |
-Chap. VII. How the price of things is fixt i in the OO variation ile ſign of riches, Page 240 Chap. VII. W of the Jame ſubje&,
+Chap. VII. How the price of things is fixt i in the OO
+variation ile ſign of riches, Page 240
+Chap. VII. W of the Jame ſubje&,
 241
 Chap. IX. of the * fearcity of gold a fol
 Chap. X. Of exchange, | 244
@@ -577,7 +642,8 @@ Chap. XII. The circumſtances in which the Romans
 
 changed the value of their ſpecie, © 258 5
 
-Chap. XIII. Proceedings with regard to money in lde time of the emperors, ö - 259 Chap. XIV. How exchange is a conſtraint on de-
+Chap. XIII. Proceedings with regard to money in lde time of the emperors, ö - 259
+Chap. XIV. How exchange is a conſtraint on de-
 
 "ſpotic power, | „
 
@@ -587,14 +653,16 @@ Chap. XV. The proBtice of fome countries in Traly,
 
 Cap. Xvl. 7% aFifance a hate may derive from
 
-' bankers, _—_— Chap. XVII. of public debts, ibid.
+' bankers, _—_—
+Chap. XVII. of public debts, ibid.
 
 | Chap. XVII. 27 the payment . of public debgr,
 
 265
 
 | Chap. XIX. of tending upon intereft, bs 266
-Chap. XX. Of maritime uſury, 268 Chap. XXI. Of lending by contract, and the ſtate of
+Chap. XX. Of maritime uſury, 268
+Chap. XXI. Of lending by contract, and the ſtate of
 
 «fury among ft the Romans, | ibid.
 
@@ -617,7 +685,8 @@ oy
 
 —
 
-Chap. I. of men and animals with regard to the . multiplication of their ſpecies, l 277 Chap. II. Of marriages, + 278
+Chap. I. of men and animals with regard to the . multiplication of their ſpecies, l 277
+Chap. II. Of marriages, + 278
 
 Chap. III. of the condition children, 5
 
@@ -667,13 +736,17 @@ ov. KX. That 1 * |
 ty of making laws, fo . the propagetion.
 | of the. ſpecies, . V4 ; 295
 Chap, XXI. Of the r of 'the Romani with repelt ta the propagation the: ſpeciet, ibid.
-Sox XXII. Of the expoſing of children, 5 Chap. XXIII. Of the flate of tha world * ths
+Sox XXII. Of the expoſing of children, 5
+Chap. XXIII. Of the flate of tha world * ths
 deftruftion the Remans, ' . 312. |
-Chap. XXIV. The changes which happened in Th - rope with reſpea to the number of. the inbabi . tants, {1 2483 "af XXV. . Continuation of the Jones ſubject,
+Chap. XXIV. The changes which happened in Th - rope with reſpea to the number of. the inbabi . tants, {1 2483
+"af XXV. . Continuation of the Jones ſubject,
 | v! „
 Chap. XXVI. Conſequences, dich hap. XXVII. Of the lau made in France to encourage. tht propagation of. the ſpecies, * 314
 
-1 dbap. XVIII. By what means we * r 2 5 N depaopulat ibn, gre” ibid. of . "of hypitat, „ 316.
+1 dbap. XVIII. By what means we * r 2 5
+N depaopulat ibn, gre” ibid.
+of . "of hypitat, „ 316.
 
 3 0 0 k. .
 Of be rene n rligin confterat in aa.
@@ -683,7 +756,8 @@ My 9 p
 
 Oh: at. . r ap, II. A parades of Mr. Mods: 21:14 a - — III. 25 a.mederate, government..is moſt a-
 
-7 greeable ta the Cbriſtian religion, and a deſpotic Denn to the Malametan, 322
+7 greeable ta the Cbriſtian religion, and a deſpotic
+Denn to the Malametan, 322
 | . Conſequences from the character of tha
 
 : Chriian eee that 1 the Mahemetan,
@@ -695,10 +769,12 @@ F S% 41 74 bis Hale; 23224
 * r en 2 ee
 an monarchy, and 88 et a 15 r
 
-Chap. IX. oe Aer, Chap. X. Of the g oY
+Chap. IX. oe Aer,
+Chap. X. Of the g oY
 | Chap: Ir. Of contomplanien, .
 
-Q. MIL. Of ponances, © Chap. XIII. Of inexpiable crimes, — Clap: XIV; Js what manner 7 .
+Q. MIL. Of ponances, ©
+Chap. XIII. Of inexpiable crimes, — Clap: XIV; Js what manner 7 .
 
 auce on civil laws,
 
@@ -708,9 +784,11 @@ XVE Haw the laws of relihnt gr th *«
 
 nz eee 227
 
-Cap. XVIII. How N wle 2 Med of civil laws, „
+Cap. XVIII. How N wle 2
+Med of civil laws, „
 
-þ Chap. . iet is net fomeuchyhagruth or fal-Fey of a d>frine which renders it uſeful or per-5 eee eee dee u .
+þ Chap. . iet is net fomeuchyhagruth or fal-
+Fey of a d>frine which renders it uſeful or per-5 eee eee dee u .
 
 | ö abuſ⸗ of it, 4G 45-40 La wo 338
 
@@ -736,8 +814,15 @@ B O. O E XV.
 
 Of laws as relative to che eſtabliſhment ob religion
 
-and i its external polity, Chap. I: & religious ſentiments, 347 Chap. II. Of the motives of attachment to different religions, ibid.
-Chip. III. Of temples, 7 Chap. EV. the miniſters of religiom + / ws Chap. V. Of the bounds which the laws:6ught to. = g2re/cribe to the riches of the. clergy, 354 Chap. VI. Of monaſteries, 356
+and i its external polity,
+Chap. I: & religious ſentiments, 347
+Chap. II. Of the motives of attachment to different
+religions, ibid.
+Chip. III. Of temples, 7
+Chap. EV. the miniſters of religiom + / ws
+Chap. V. Of the bounds which the laws:6ught to.
+= g2re/cribe to the riches of the. clergy, 354
+Chap. VI. Of monaſteries, 356
 -  Chap.-VII. Cf the luxury of. ſuperflition, . BY
 9 Ebap. VIII. Of the ponti ificatt, 287
 
@@ -851,7 +936,8 @@ did not perform ſuch exploits as their countrymen, who, fighting 1 in their own
 TuIs ſtrength of the fibres in norttiern countries is the cauſe that the coarſer juices are extract-
 
 | ed from their aliments. From hence reſult two
-things: one, that the parts of the' chyle or lymph are more proper, by reaſon of their large ſurface, to be applied to, and to nouriſh, the fibres: the other, that they are leſs proper, from their coarſe-"neſs, to give a certain ſubtilty to the nervous juice.
+things: one, that the parts of the' chyle or lymph are more proper, by reaſon of their large ſurface, to be applied to, and to nouriſh, the fibres: the other, that they are leſs proper, from their coarſe-
+"neſs, to give a certain ſubtilty to the nervous juice.
 Thoſe people have on Toe bodies and but little vivacity. a
 
 Tux nerves that terminate from all parts in the
@@ -896,7 +982,8 @@ moſt part J examined with the microſcope, and perceived no pyramids. In propor
 TH1s obſerration confirms what I have Lees i
 
 ſaying, that in cold countries the nervous” glands |
-are leſs expanded: they ſink deeper into their Meaths, or they are ſheltered from the action of external objects; and of courſe they hare not fuch ö lively ſenſations. 5
+are leſs expanded: they ſink deeper into their
+Meaths, or they are ſheltered from the action of external objects; and of courſe they hare not fuch ö lively ſenſations. 5
 
 IN cold climates, they have very little ſenſibili- |
 ty for plcafurey in temperate countries, they have |
@@ -918,7 +1005,8 @@ en, ceration than the delicate fibres of the inhabitants the of warm climates; c
 moved by whatever relates tothe union of the two
 
 | ſexes: here every thing leads to the object. |
-Is northern climates the animal part of love has WF ſcarce a power of making itſelf felt. In temperate climates, love, attended by a thouſand appen-
+Is northern climates the animal part of love has
+WF ſcarce a power of making itſelf felt. In temperate climates, love, attended by a thouſand appen-
 
 | dages, endeavours'to pleaſe by things that have at
 
@@ -1096,7 +1184,8 @@ A 5
 % H A P. vn.
 of Mankery.
 
-"HE very fame miſchiefs reſult "Hi wonkery: it had its riſe in the warm countries of the Eaſt, dei are not ſo nee to action as to ſpeculation. _ ;
+"HE very fame miſchiefs reſult "Hi wonkery: it had its riſe in the warm countries of the
+Eaſt, dei are not ſo nee to action as to ſpeculation. _ ;
 
 In Aſia the number of derviſes or monks ſeems to- increaſe together with the warmth of the climate. The Indies, where it is exceſhvely hot, are full of them; and the ſame indifference is found
 in Europe. |
@@ -1107,7 +1196,8 @@ means of ſubſiſting without labour: but in the ſouthern: parts of Europe the
 life, and endow them with large revenues. 'Theſe |!
 men, who live in the midſt of a plenty which they '
 know not how to enjoy, are in the right to give |
-their ſuperfluities away to the common people. 1 The poor are bereft of property; and theſe men
+their ſuperfluities away to the common people. 1
+The poor are bereft of property; and theſe men
 indemnify them by ſupporting them in idleneſs, |
 ſo as to make them even grow fond of their miſery.
 
@@ -1177,13 +1267,17 @@ A 6 | |
 
 4
 
-1 * 2 43 — — K . . gf 2 n K 2 : bd P —— — — — NAS IRR PROSE TORO PPE > YR "I" OIL ART Wl nd Cf, a _ y r 8 FN a . > Me a 2 . * 1 3 * . = g 9 5 y 5 = * - F 1 1 = 5 ?
+1 * 2 43 — — K . . gf 2 n K 2 : bd
+P —— — — — NAS IRR PROSE TORO PPE > YR "I" OIL ART Wl nd Cf, a _ y r 8 FN a . >
+Me a 2 . * 1 3 * .
+= g 9 5 y 5 = * - F 1 1 = 5 ?
 
 and lazineſs be deſtroyed by pride. In the ſouth
 
 IJ drink ten pints a day, and it does e m.
 
-4 = Ig + oo
+4 =
+Ig + oo
 
 | BOOK xIY.
 
@@ -1235,7 +1329,8 @@ no water in Which the whole ſwims, 34 i 1
 i R 28 T7 7 5 9 * 7 :
 \ « * „ - 4
 
-dong be 4 2 * 3 W
+dong be 4 2 *
+3 W
 * RY acid ,
 
 *
@@ -1246,7 +1341,8 @@ The law + which forbad the Carthaginians to drink wine, was alſo a law of the c
 Sucn a law would rr improper hs cold a tries, where the climate ſeems to force them to 2 kind of national i intempermee, very different from perſonal ebriety. Drunkenneſs predominates throughout the univerſe, in proportion to the coldneſs and humidity of the climate. Go from the equator to the north pole, and you will find this vice increaſing together with the degree of latitude.
 Go from the equator again to the ſouth pole, and you will find the fame vice travelling ſouth +, eractly in the ſame proportion.
 
-Ir is very natural that where wine is con to the climate, and conſequently to health, the exceſs of it ſhould- be more ſeverely puniſhed, than in countries where intoxication produces very few bad effects tothe perſon, fewerto the ſociety, and where it does not make people frantic and wild, but only Nupid and heavy. Hence thoſe laws* which inflicted a double puniſhment for crimes committed in drunkenneſs, were applicable only toa perſonal, and not natural ebriety. A German drinksthrough :
+Ir is very natural that where wine is con to the climate, and conſequently to health, the exceſs of it ſhould- be more ſeverely puniſhed, than in countries where intoxication produces very few bad effects tothe perſon, fewerto the ſociety, and where it does not make people frantic and wild, but only
+Nupid and heavy. Hence thoſe laws* which inflicted a double puniſhment for crimes committed in drunkenneſs, were applicable only toa perſonal, and not natural ebriety. A German drinksthrough :
 | ae and a Spanid by choice. 1
 
 ee book 2. of laws; Ar ſtotle dad of domelic aſs; 5 n e e book: 18. „
@@ -1273,8 +1369,10 @@ CHAP. .
 
 of the Laws relative tothe D empers. 7 the
 | Climate.
-E are informed ws eee FR that the Jewiſh laws concerning the leproſy were banned from the practice of the Ægyptians.
-And, indeed, the ſame diſtemper required the ſame remedies. The Greeks and the primitive Romans were ſtrangers to theſe laws, as well as to the diſ- eaſe. The climate of Ægypt and Paleſtine rendered them neceſſary; and the facility with which this diſeaſe i is ſpread, is ſufficient to make us ſenfible of the wiſdom and ſagacity of thoſe laws. 5 Even ve ourſelves have felt the effects ofthem.
+E are informed ws eee FR that the
+Jewiſh laws concerning the leproſy were banned from the practice of the Ægyptians.
+And, indeed, the ſame diſtemper required the ſame remedies. The Greeks and the primitive Romans were ſtrangers to theſe laws, as well as to the diſ- eaſe. The climate of Ægypt and Paleſtine rendered them neceſſary; and the facility with which this diſeaſe i is ſpread, is ſufficient to make us ſenfible of the wiſdom and ſagacity of thoſe laws. 5
+Even ve ourſelves have felt the effects ofthem.
 The Croiſades had brought the leproſy amongſt us; but the wiſe regulations made at that time pte vented it from ä the maſs of the Nee 5
 
 2A *. |
@@ -1294,7 +1392,8 @@ from his houſe, baniſhed to a particular place, and _
 rendered incapable of diſpoſing of his property; becauſe from the very moment he had been turned out of his houſe, he was reckoned dead in the
 
 | eye of the law. In order to prevent all communt-
-cation with lepers, they were rendered e * Civil acts.
+cation with lepers, they were rendered e *
+Civil acts.
 
 I am apt to think that Als diſcaſe W |
 
@@ -1330,7 +1429,8 @@ that e this diſeaſe; the . con-
 
 'REasoNs drawn from religion ſcemed to require that this puniſhment of guilt ſhould be permitted to continue; but the infection had reached the boſom of matrimony, and given the vicious taint even to guiltleſs infants,
 
-As it is the bufineſs of legiſlators dvr over Abende of the citizens, it would have been z wiſe part in them to have ſtopped this communication by laws made on the plan of thoſe of Moſes.
+As it is the bufineſs of legiſlators dvr over
+Abende of the citizens, it would have been z wiſe part in them to have ſtopped this communication by laws made on the plan of thoſe of Moſes.
 Tux plague is a diſtemper whoſe infectious progreſs is much more rapid. &Ægypt is its principal feat, from whence it fpreads over the whole univerſe. Moſt countries in Europe have made ex-
 
 ceeding good regulations to prevent this a, and in our times an admirable method has been contrived to ſtop it; this is by forming a line af troops round the infected country, which cuts off
@@ -1383,7 +1483,8 @@ r Ny FCC ²˙im ͤu . 8 .
 ; 2 * * 4 FX * 7 x =
 * 7
 
-8 * n * 9 1 2 2 * 1 <£ i bo rl * $7.3 997 x n * = :Z 8 F 4 F 7 Fea, ** 4 ? * 8 3 — p 4 : A 2 . _ 4
+8 * n * 9 1 2 2 * 1 <£ i bo rl * $7.3 997 x n * = :Z 8 F 4
+F 7 Fea, ** 4 ? * 8 3 — p 4 : A 2 . _ 4
 
 o 18 17 * E 8 F IAT
 : 4
@@ -1391,14 +1492,19 @@ o 18 17 * E 8 F IAT
 e H A: P. XIII.
 Effekt ari ar from the Climate / England.
 
-IN. 2 nation, ſo diſtempered by the climate ay have a. diſreliſh, of every thing, ,nay of 1 2 eie 18 evident that the government , 7 dle to the inhabitants is that in which they cannot Lay their uneaſineſs to any ſingle perſon's charge, ii and in which, being under the direction rather. of dete laws than of the prince, it is impoſſible for
+IN. 2 nation, ſo diſtempered by the climate ay have a. diſreliſh, of every thing, ,nay of 1 2 eie 18 evident that the government , 7 dle to the inhabitants is that in which they cannot
+Lay their uneaſineſs to any ſingle perſon's charge, ii and in which, being under the direction rather. of dete laws than of the prince, it is impoſſible for
 | * them to alter the government. without ens
 * _ the haws themſelves.
 *F Av if this nation baslikewiſe * Co he
 
-1 climate a certain impatience of temper, which ren-KB ders them incapable of bearing the ſame train of WH things for any long continuance; it is plain that = - the government _bare-wentioned 3 is the fitteſt for = them. CME”  oktiin ov,
+1 climate a certain impatience of temper, which ren-
+KB ders them incapable of bearing the ſame train of
+WH things for any long continuance; it is plain that = - the government _bare-wentioned 3 is the fitteſt for = them. CME”  oktiin ov,
 
-—_ ms 1 98 is not very conſidebie of itſelf; but it may become 10 when joined "0 with courage. /, Ir is quite a different thing FI levity, which . people undertake or drop a project without cauſe; it borders more upon obſtinacy, becauſe it
+—_ ms 1 98 is not very conſidebie of itſelf; but it may become 10 when joined
+"0 with courage. /,
+Ir is quite a different thing FI levity, which . people undertake or drop a project without cauſe; it borders more upon obſtinacy, becauſe it
 * proceeds from ſo lively a ſenſe of miſery, that it is
 2M not weakened even by the habit. of ſuffering. . X =: 5 Tuns temper in a free nation is extremely p proi per for diſconcerting + the projects of tyranny v,
 
@@ -1423,7 +1529,8 @@ to 2 can hardly be lulled to ſleep. 1 5 of Porr ics are a ſmooth file, which a
 a” | ly, and attains its end by a flow progreſſion. Now |
 of | the people of whom we have been ſpeaking, are”
 Cz | incapable of bearing the delays, the details, and
-of che coolneſs of negociations: In theſe they are Ir more unlikely to ſucceed than any other nation; 8 huenee they are apt to loſe 1 treaties den r ob-
+of che coolneſs of negociations: In theſe they are
+Ir more unlikely to ſucceed than any other nation; 8 huenee they are apt to loſe 1 treaties den r ob-
 : | tain * their arme. * $568
 0 Nap bs : 0 H A . xv. 1 FRY Hu |
 133 | Herr Sly
@@ -1517,10 +1624,12 @@ the fall of their empire.
 
 | CHA» XV.
 
-N RRR N p En ed Sa - 4; * r ONES R FENG +. R # OR -
+N RRR N p En ed Sa - 4; * r ONES R FENG +. R #
+OR -
 :
 
-OI unmet OC þ * * W 7 ' * 9
+OI unmet OC þ * * W
+7 ' * 9
 
 # 5
 — 0 8 8. * 7 2 F * * *
@@ -1576,7 +1685,8 @@ Tk x infranchiſe their ſlaves dithoue difficulty, they marry them, they treat 
 
 4
 
-0 . fl 1 made Diodorus ſay, that there was neither maſter nor ſlave in that country; but Diodorus has attributed to the whole continent of India, what,
+0 . fl 1 made
+Diodorus ſay, that there was neither maſter nor ſlave in that country; but Diodorus has attributed to the whole continent of India, what,
 
 according to Strabo, ib, e to a particular vation,
 
@@ -1615,7 +1725,8 @@ FX what manner the 18 e init 3 'are relative to the Nature of the Climate.
 
 \LAVER Y, n ſo called, is the: elta
 
-ler to one man over another, as renders him abſoute maſter of his life and fortune. The ſtate of 1 n lavery-is in its own nature bad. It is neither uſe-' ful to the maſter nor to the ſlave; not to the ſlave, E becauſe he can do nothing through a motive of virtue; nor to the maſter, becauſe by having an unlimited authority over his ſlaves, he inf fibly acuſtoms himſelf to the want of all moral vi
+ler to one man over another, as renders him abſoute maſter of his life and fortune. The ſtate of 1 n lavery-is in its own nature bad. It is neither uſe-' ful to the maſter nor to the ſlave; not to the ſlave,
+E becauſe he can do nothing through a motive of virtue; nor to the maſter, becauſe by having an unlimited authority over his ſlaves, he inf fibly acuſtoms himſelf to the want of all moral vi
 
 and from thence becomes fierce, en ne paſs
 
@@ -1623,15 +1734,18 @@ and from thence becomes fierce, en ne paſs
 
 a ſtate of political ſervitude, civil ſlavery is more tolerable than in other governments. Every one tought to be ſatisfied in thoſe countries with neceſ⸗ ſaries and life. Hence the condition of a ſlave i
 
-ſcarce more burdenſome than that of a ſubject. 3 Bu r in a monarchical government, where it is of the utmoſt importance that human nature ſhould
+ſcarce more burdenſome than that of a ſubject. 3
+Bu r in a monarchical government, where it is of the utmoſt importance that human nature ſhould
 
 no Lavery, In e where they ar
 
 CHAP. 14 OF; L A W .. 23
 C : N 0 Te * # 2 43 * 1 N. 7 5 | 8 8
-2111 9252241 77 4 z 5 4 a 10 ti by 2 1 12 Aan +4 NEAR {CO Hexe: Mu- x — 39 * + 2 K — 7 £5 12 * EF
+2111 9252241 77 4 z 5 4 a 10 ti by 2 1 12 Aan +4
+NEAR {CO Hexe: Mu- x — 39 * + 2 K — 7 £5 12 * EF
 
-5 = * 1 * * ” * . 0 "4.4 , + 4% 1 * * © » . 8 p 8 ne N 4 * A o , . Fa : h
+5 = * 1 * * ” * . 0 "4.4 , + 4% 1 * * © » . 8 p 8 ne N 4 *
+A o , . Fa : h
 *
 
 D L f
@@ -1741,7 +1855,8 @@ Tas third way is birth which falls with the - \ two former; for if a man could n
 
 Vol. II. B
 
-K * rh 4 * * on * 1 a * — LI N 2 * 4 3 1 > 4 "3d; , — - 5 * * 7 5 * * SJ 5 1 ” p - R 1 n A * * * *
+K * rh 4 * * on * 1 a * —
+LI N 2 * 4 3 1 > 4 "3d; , — - 5 * * 7 5 * * SJ 5 1 ” p - R 1 n A * * * *
 * ? 8 4 9 ” X » * 4 LS o Y 9 3 1 8 nee * * Fg Fur
 5 b z F * 8 . 7 5 * 9 5
 * z . L - 29 3 "OR LE 8 5 p
@@ -1752,7 +1867,8 @@ E . . : 4 * 1 * 0
 
 6 "THE *$SPIRIT Mook XV.
 very law which condemns him; it has been a continual Protection to him; he cannot therefore object againſt it. But it is not ſo with the flave.
-The law of ſlavery can never be beneſicial. to him; it is in all caſes againſt him, without ever being For his advantage; and therefore this law is contra-
+The law of ſlavery can never be beneſicial. to him; it is in all caſes againſt him, without ever being
+For his advantage; and therefore this law is contra-
 | 17 to the fundamental principle of all ſocieties.
 
 I it be pretended, that it hastbeen beneficial to mim, as his maſter has provided for his ſubſiſtence;
@@ -1782,7 +1898,8 @@ Ir is related by Lopez 4 de Camar, 5 *
 
 —
 
-CHAP. 1. oF Laws. 27 Spaniards found near St. Martha ſeveral baſtets -
+CHAP. 1. oF Laws. 27
+Spaniards found near St. Martha ſeveral baſtets -
 | full of crabs, ſnails, graſtoppers, and locuſts, which
 proved to be the ordinary provi Von of the natives.
 This the conquerors turned to a heavy charge againſt the conquered. The author owns that this, with their ſmoaking and. trimming their beards i in a different manner, gave riſe to the law by which the ; Amarin became ſlaves to the Spaniards. ” Kro wiIR DGE humanizes mankind, and reaſon 1 inclinds to mildnets; but -prejuciees eraeicate eve
@@ -1800,7 +1917,8 @@ ow | | Another Origin of Fa Right of Slavery...
 Cy
 
 ve | WOULD as IVY a that 'reliiow Tives its
-be poſſeſſors a right to enſlave thoſe ho diſſent 85 from it, in order to render its propagation more an A 1 1 Tuts was the notion 6 thas encouriged the ravas er gers of America in their iniquity f. Under the vil influence of this idea, they founded their right of uy enſlaving ſo many countties: for theſe robbers,
+be poſſeſſors a right to enſlave thoſe ho diſſent 85 from it, in order to render its propagation more an A 1
+1 Tuts was the notion 6 thas encouriged the ravas er gers of America in their iniquity f. Under the vil influence of this idea, they founded their right of uy enſlaving ſo many countties: for theſe robbers,
 
 who would abſolutely be both ee and nn
 ans, were ſuperlatively devout. | i
@@ -1814,7 +1932,8 @@ $ made, ſlavesz but it being ſtrongly urged to him as i che teadieſt means fo
 
 | n 1. % vo 4 BE 7 ; N 5 f 8
 8. + See Hiſt, of th cont of Mes yl ty of Pe,
-the. by Garcilaſſo de Ia Vega. - 5 4 * Labat's new vcyage to ihe iſles of America, — 4 116. in [ar ' IJ TIS Ss t amo.
+the. by Garcilaſſo de Ia Vega. - 5 4 * Labat's new vcyage to ihe iſles of America, — 4 116. in
+[ar ' IJ TIS Ss t amo.
 
 B 2
 
@@ -1857,13 +1976,16 @@ Tun Negroes prefer mink Saen 4
 
 ich pelite nations { highly'value; can 2
 
-a greater proof of their wanting eommon ſeuſt 7 IT is impoſſible for us to ſuppoſe theſe creatures
+a greater proof of their wanting eommon ſeuſt 7
+IT is impoſſible for us to ſuppoſe theſe creatures
 
-d be men, becauſe allowing them to be inen, afu-Ppicion would * 2 5 we hg are 'not
+d be men, becauſe allowing them to be inen, afu-
+Ppicion would * 2 5 we hg are 'not
 
 TRY
 
-o . ve Pax” „ AZHAST £70
+o . ve Pax” „
+AZHAST £70
 
 —
 
@@ -1907,7 +2029,8 @@ choice a man makes of a maſter, for: his on benefit; which forms a en conrctiti
 e n A P. giz!
 Another Origin of the Right of 8 n a *
 
-HERE is another origin of the right of ſlavery, and even of the moſt cruel. n, which is to be ſeen among men. __ THERE are countries where the exceſs of enervates the body, and renders men fo. fothful and diſpirited, that nothing but the fear of chaſ- tiſement can oblige them to perform any laborious duty: ſlarery is there moe reconcileable to rea-ſon; and the, maſter being as lazy. with reſpect to the prince, as his ſlave is with regard to him, * Adds a political to a civil ſlaver x.
+HERE is another origin of the right of ſlavery, and even of the moſt cruel. n, which is to be ſeen among men. __ THERE are countries where the exceſs of enervates the body, and renders men fo. fothful and diſpirited, that nothing but the fear of chaſ- tiſement can oblige them to perform any laborious duty: ſlarery is there moe reconcileable to rea-ſon; and the, maſter being as lazy. with reſpect to the prince, as his ſlave is with regard to him, *
+Adds a political to a civil ſlaver x.
 
 ARISTOTLE $ endeavours to prove that there are natural ſlaves; ; but what he ſays is far from
 
@@ -1915,7 +2038,8 @@ proving it. If there be any ſuch, L imagine hey are thoſe of whom I have been 
 Bu r as all men are born equal, flavery as. be accounted unnatural, though in ſome countries it. be founded on natural reaſon; and a wide difference ought to be made betwixt ſuch countries, and thoſe in which even natural reaſon rejects it,
 
 as in Europe, where it has been ſo. in aboliſhed. ;
-WE are informed 4 Plutarch, in the 1 1 Numa, that in Saturn's time, there was neither flave nor maſter. -Chriſtianiey:l bas reſtored! that "ge
+WE are informed 4 Plutarch, in the 1
+1 Numa, that in Saturn's time, there was neither flave nor maſter. -Chriſtianiey:l bas reſtored! that "ge
 
 in our climates. _
 
@@ -1944,7 +2068,9 @@ ATUR AL ſlavery, then, is to be limited to ſome particular parts of the world.
 
 all other countries even the moſt. ſervile drudgerics-
 
-may be performed by freemen. 0 "EXPERIENCE verifies my aſſertion: [Before Chri-Nianity had aboliſhed civil flavery in Europe, working in the mines was judged too toilſome for anybut flaves or malefactors: at preſent there are men employed in: them, who are known to live 4 comfortably. The magiſtrates have, by ſome ſmall pri · vileges, encouraged this profeſſion; to an increaſe of. labour, they have joined an increaſe of gain ;.
+may be performed by freemen. 0
+"EXPERIENCE verifies my aſſertion: [Before Chri-
+Nianity had aboliſhed civil flavery in Europe, working in the mines was judged too toilſome for anybut flaves or malefactors: at preſent there are men employed in: them, who are known to live 4 comfortably. The magiſtrates have, by ſome ſmall pri · vileges, encouraged this profeſſion; to an increaſe of. labour, they have joined an increaſe of gain ;.
 
 and have gone fo far as to make thoſe people bet-
 
@@ -1952,7 +2078,8 @@ ter ſatisfied with their condition, than with any 0-
 
 ther which they could have embraced.
 
-No labour is ſq heavy, but it may be broughe to a. level with the workman's ſtrength, when regulated by equity, and not by avarice,' The violent fatigues which ſlaves are made to undergo in. other parts, may be ſupplied by a ſkilful uſe of ingenious machines. The Turkiſh mines in the Bannat of 'Femeſwar, though richer than thoſe of.
+No labour is ſq heavy, but it may be broughe to a. level with the workman's ſtrength, when regulated by equity, and not by avarice,' The violent fatigues which ſlaves are made to undergo in. other parts, may be ſupplied by a ſkilful uſe of ingenious machines. The Turkiſh mines in the
+Bannat of 'Femeſwar, though richer than thoſe of.
 
 Hungary, did not yield ſo much; becauſe the working of them. depended. en on the ed.
 of their ſlaves. |
@@ -1975,7 +2102,9 @@ made lazy men, their lazineſs _ reduced them % 1
 
 0 H A P. "ok n Sorts of Sla Very.
 
-LAVERY. is of two kinds, real Us AY nal. The real annexes the ſlave to the land, which Tacitus makes & the condition of flaves among the Germans. They were not employed in the family; a ſtated tribute of corn, cattle, or other moveables, paid to their maſter, was the whole of their ſervice. And ſuch a ſervitude ſtill continues in Nungary, men 110 3 yy 4 lower Germany. 5 PxRSONAIL flavery confiſts i in domeſtic ne and relates more to the maſter's perſon. e Tur worſt degree of flavery is, when it is at 6005 both real and perſonal, as that of the Helotes among the Spartans. They underwent the fatigues of the field, and ſuffered all manner of inſults at home. This Helotiſm is contrary to the nature of things. Real ſlavery is to be found only among nations f remarkable for their ſimplicity of life; all family buſinefs being done by the wives and chil - dren. Perſonal ſlavery is peculiar to voluptuove nations; luxury requiting the ſerviee of flaves in the houſe. But Helotiſm Jury” 1. the e 50 2
+LAVERY. is of two kinds, real Us AY nal. The real annexes the ſlave to the land, which Tacitus makes & the condition of flaves among the Germans. They were not employed in the family; a ſtated tribute of corn, cattle, or other moveables, paid to their maſter, was the whole of their ſervice. And ſuch a ſervitude ſtill continues in Nungary, men 110 3 yy 4 lower Germany. 5
+PxRSONAIL flavery confiſts i in domeſtic ne and relates more to the maſter's perſon. e
+Tur worſt degree of flavery is, when it is at 6005 both real and perſonal, as that of the Helotes among the Spartans. They underwent the fatigues of the field, and ſuffered all manner of inſults at home. This Helotiſm is contrary to the nature of things. Real ſlavery is to be found only among nations f remarkable for their ſimplicity of life; all family buſinefs being done by the wives and chil - dren. Perſonal ſlavery is peculiar to voluptuove nations; luxury requiting the ſerviee of flaves in the houſe. But Helotiſm Jury” 1. the e 50 2
 
 "I
 
@@ -2048,7 +2177,8 @@ enkr. &. „ ˙ Nv war” 8
 
 born only to be ſubfervient to the pleaſures of the
 
-which fuch ſlaves ſpend their days; which! is an ad- GO 3 ditional diſadvantage to the ſtate. by I is this indolence which makes the + Eaſtern "A
+which fuch ſlaves ſpend their days; which! is an ad- GO 3 ditional diſadvantage to the ſtate. by
+I is this indolence which makes the + Eaſtern "A
 | feraglios ſo agreeable to thoſe very perſons whom. '
 
 8 be 1 8 »; *
@@ -2064,14 +2194,18 @@ N
 
 EE 23+ HR SPIRIT , BOOK XV.
 |, not extend to what does not belong to his fervice:
-4 Slavery ſhould be calculated for utility, and not for. pleaſure. The laws of chaſtity ariſe from thoſe of nature, and ought in all nations to be reſpected. L Ir a law which preſerves the chaſtity of ſlaves be good in thoſe ſtates where an arbitrary power bears down all before it, how much more will it be ſo in monarchies, and how much more ſill in
+4 Slavery ſhould be calculated for utility, and not for. pleaſure. The laws of chaſtity ariſe from thoſe of nature, and ought in all nations to be reſpected. L
+Ir a law which preſerves the chaſtity of ſlaves be good in thoſe ſtates where an arbitrary power bears down all before it, how much more will it be ſo in monarchies, and how much more ſill in
 republics? | .
-TRE law of the Lombards # has a regulation #Þ which ought to be adopted by all governments. z If a maſter debauches his flave's wife, the lave ce and his wife ſhall be reſtored to their freedom.” .F
+TRE law of the Lombards # has a regulation #Þ which ought to be adopted by all governments. z
+If a maſter debauches his flave's wife, the lave ce and his wife ſhall be reſtored to their freedom.” .F
 
 . An excellent expedient, which, without ſeverity, lays a powerful reſtraint on che incontinence of maſters! _ 5 Tote
 
 Tux Romans 3 to * bj, on this head.
-They allowed an unlimited ſcope to the maſter's Tuſts, and, in ſome meaſure, denied their llaves the privilege of marrying. It is true, they were the
+They allowed an unlimited ſcope to the maſter's
+Tuſts, and, in ſome meaſure, denied their llaves the
+privilege of marrying. It is true, they were the
 - lowelt-part of the nation; yet there ſhould have
 i been ſome care taken of their morals; eſpecially, = as in prohibiting their marriage, they ae tech the = 935 morals of the citizens. Fs _ 7
 
@@ -2084,7 +2218,9 @@ HE multitude of ſlaves has various effeQs i in different governments. It is no 
 
 JJC Series Don & 5 7
 
-Ton "we" EIN 23 79 * oy T2 a, of +% * * — * * * 3 "BP [ o
+Ton "we" EIN 23 79 * oy T2 a, of +% * * — * * * 3
+"BP
+[ o
 
 I,
 
@@ -2109,20 +2245,23 @@ I is not therefore ſurprifing, that moderate gevernments have been ſo often di
 
 volts of ſlaves; and that _— 0 ſeldom * in 7 deſpotic- „
 
-— o *. ; 8 8 « t * 2 5 "(8 3 k * 1 * 1 \ r A * N CH EF RT: en
+— o *. ; 8 8 « t * 2 5 "(8 3 k * 1 * 1 \ r A *
+N CH EF RT: en
 8 % % | p 5 * 4 *
 l * .- i
 : 7
 f , 1 o *
 
-2 8 GOO; e ag 1h IHE ge of arming bares is not 6 gert in monarchies as in republies. In. the ſor-
+2 8 GOO; e ag 1h
+IHE ge of arming bares is not 6 gert in monarchies as in republies. In. the ſor-
 
 4 The revolt. or the Mamelocs was Meet £3 this as =.
 
 body of mill ia who uſurped the 8 1 I
 6 .
 
-— : en "A LP Me
+— : en
+"A LP Me
 TE
 Tak 8
 
@@ -2148,7 +2287,8 @@ of his ſlaves. This was but a ſmall proportion:
 not form a ſeparate body; they were in the wm
 * 8 85 be faid to continue in the 3
 
-CH AP. XIV. Ne Continuation of the fame Subject. .
+CH AP. XIV. Ne
+Continuation of the fame Subject. .
 
 HEN a whole nation is of a martial 3 per, the flaves in arms are leſs to be _ dreaded. *
 
@@ -2186,7 +2326,10 @@ a- inftruments either of their gd pad or r of theie- |
 1: 1 | glory. J
 : = CHAP. xv. 0 4 E \ f F
 1 | Precautions fo ve be uſed in 22 G overnments., 1
-h c F: ENIT y ind 1 treatment 3 ee K. 5 the dangers to be apprehended from the mul- . 5 — of ſlaves in a moderate government. Men „ grow reconciled to every thing, and even to ſlave-0 WH ry, if not aggravated by the ſeverity of the maſter. „The Athenians treated their flaves with great le-
+h c
+F: ENIT y ind 1 treatment 3 ee
+K. 5 the dangers to be apprehended from the mul- . 5 — of ſlaves in a moderate government. Men „ grow reconciled to every thing, and even to ſlave-
+0 WH ry, if not aggravated by the ſeverity of the maſter. „The Athenians treated their flaves with great le-
 
 nity; and this ſecured that ſtate from the commo+»
 
@@ -2218,7 +2361,8 @@ Their manners were ſufficient to ſecure the ſideli· ty of their n ü nN was 
 0955 7457 2:
 Bur when the Romans e e ee when their ſlaves were no longer the companions of their labour, but the inſtruments of their luxury and pride; as they then wanted morals, they had need of laws. It was even neceſſary for theſe laws to be of the moſt cruel: kind, in order to e-ſtabliſn the ſafety of thoſe ſavage maſters, who lived n their ſlaves as in the midſt of enemies.
 TRE made the Syllanian e eee and other laws * which: decreed, that- when a ma-ſter was murdered, all the ſlaves under the ſame roof, or in any place ſo near the houſe, as to be within the hearing of man's voice, ſhould nam _diſtinQtion be condemned to die- Thoſe who, in this caſe, ſheltered. a ſlave, in order to ſave bim, were puniſhed as murderers $; he whom his ma-ſter commanded to kill him, and who obeyed, was reputed guilty; even he who did not hinder him from killing himſelf, was liable to be puniſhed “.
-If a maſter was murdered on a journey, they put to death I thoſe who were with him, and thoſe who T: All theſe laws took place even againſt *
+If a maſter was murdered on a journey, they put to death I thoſe who were with him, and thoſe who
+T: All theſe laws took place even againſt *
 
 .
 
@@ -2227,7 +2371,8 @@ e puniſhed as the murderer of his maſter.” s © |
 Leg 1. feft. 22 fl. de Senat. Conſult, Bü. |
 q Leg. $4602 roman
 
-Po 6 Tae eb ls ö N * F .
+Po 6 Tae eb ls ö
+N * F .
 *&} 41g” :
 9 9 * 7 F x
 7 4
@@ -2250,7 +2395,8 @@ boſom of the ſtate. The Syllanian Senatus · Con ·
 
 | ſultum was derived from the law of nations, which
 
-requires. that a ſociety, W ieren We be preſer ve. 2 peeing Er is a ubm in 1 3 . PRA giſtrates thus find themſelves under a neceſſity, of making cruel laws: becauſe they have rendered obedience difficult, they are obliged to increaſe the penalty of diſobedience, or to ſuſpect the ſlave's fidelity. A prudent legiſlator foreſces the bad con - ſequences of rendering the legiſlature terrible. The
+requires. that a ſociety, W ieren We be preſer ve. 2 peeing
+Er is a ubm in 1 3 . PRA giſtrates thus find themſelves under a neceſſity, of making cruel laws: becauſe they have rendered obedience difficult, they are obliged to increaſe the penalty of diſobedience, or to ſuſpect the ſlave's fidelity. A prudent legiſlator foreſces the bad con - ſequences of rendering the legiſlature terrible. The
 
 | ſlaves amongſt the Romans could have no conſi-
 dence in the laws; and ee the, n N 5
@@ -2349,7 +2495,8 @@ either inſults or injuries. |
 
 TY mu SS * * 8 ** * *
 
-TOR vs When Iv TR [1 * 4 * 1 4 PT" *
+TOR vs When Iv TR [1 * 4 * 1 4
+PT" *
 * *
 
 7 1 .
@@ -2364,7 +2511,8 @@ moſt nations took away from flaves the right of
 tural defence.
 ſhould give them a civil defence.
 
-Ar Sparta, ſlaves could have no juſtice ab * So exceſhve was their
+Ar Sparta, ſlaves could have no juſtice ab *
+So exceſhve was their
 
 all, as well as to one. At Rome, when they con-ſidered the injury done to a flave, they had regard only to the v intereſt of the maſter. In the breach of the Aquilian law, they confounded a wound
 
@@ -2412,7 +2560,9 @@ E- u 3 P INIT Soon r.
 i neceſſary therefore that the law N obſerve
 | theſe two inconveniencies.
 Tn ſeveral laws and decrees the . "HER at Rome; both for and againſt flaves, ſometimes to mit, and at other times to facilitate their infranehiſement, + plainly ſhew the /- embaraſſment inwhich they found themſelves in this refpet. There were even times in which they durſt not make. ws. When under Nero“ they demanded of the ſenate a permiſſion for the maſters to reduce again to ſlavery the ungrateſul freedmen, the emperòr declared that it was their duty to decide the affairs. cFindividials, and to make no general decree.
-Mvcn leſs can I determine what ought to be the regulations of a good republic in ſuch an affair; this depends on too many circumſtances. © Let us. however make ſome refleCtions.. om A-CONSIDERABLE number of freedmen ought not ſuddenly to be made by a general law. We know that among the Volfinienſes $ the freedmen becoming maſters of the ſuffrages, enacted a ſeandalous law, which gave them the right of lying the firft night with the young women married to the fre- born. 2 N " TyrrE are many ways of infenſbly 8 bew citizens into a republic. The laws may favour the aequiring a peculium, and put flaves into a condition of buying their liberty: they may pre-ſeribe a term to ſervitude like thoſe of Moſes, which limited that. of the + Hebrew ſlaves to fix years. It
+Mvcn leſs can I determine what ought to be the regulations of a good republic in ſuch an affair; this depends on too many circumſtances. © Let us. however make ſome refleCtions.. om
+A-CONSIDERABLE number of freedmen ought not ſuddenly to be made by a general law. We know that among the Volfinienſes $ the freedmen becoming maſters of the ſuffrages, enacted a ſeandalous law, which gave them the right of lying the firft night with the young women married to the fre- born. 2 N
+" TyrrE are many ways of infenſbly 8 bew citizens into a republic. The laws may favour the aequiring a peculium, and put flaves into a condition of buying their liberty: they may pre-ſeribe a term to ſervitude like thoſe of Moſes, which limited that. of the + Hebrew ſlaves to fix years. It
 
 i
 19 £
@@ -2495,7 +2645,8 @@ P
 Fs by 4 2
 a
 
-%. 3+ 4&5, 4% Yo abs 7 * L 4 W x g 2 . 3 8 2 2 e 4 - — e "+35 AY >. 7 WL. 4 I ? * * * 4 2 - * 0 2 © 7 * 2 3 * ** * - t 9 "4 8 s - is, $ ax. 9 I I 1 L 8 * 1 * — 7 «8 by >, - 46, : % 4 * « EC *
+%. 3+ 4&5, 4% Yo abs 7 * L
+4 W x g 2 . 3 8 2 2 e 4 - — e "+35 AY >. 7 WL. 4 I ? * * * 4 2 - * 0 2 © 7 * 2 3 * ** * - t 9 "4 8 s - is, $ ax. 9 I I 1 L 8 * 1 * — 7 «8 by >, - 46, : % 4 * « EC *
 -
 
 I. en. er LA EY Tis.
@@ -2543,10 +2694,12 @@ ator indus ©
 ee © H 4 P. XVII. 22 15 to. 4:
 wa -/ F reedmen. and E: un 3 5 |
 
-r r See it is. often of advantage, that the firuation of the freedmen, be but. little below that of the free · born, Af. that the laws be. calculated to remove a diſlike of their condition. But in a deſpctic government, where luxury and arbitrary power prevail, they have nothing to do in this reſpect; the freedmen . find themſelves Dn the free · born.
+r r See it is. often of advantage, that the firuation of the freedmen, be but. little below that of the free · born,
+Af. that the laws be. calculated to remove a diſlike of their condition. But in a deſpctic government, where luxury and arbitrary power prevail, they have nothing to do in this reſpect; the freedmen . find themſelves Dn the free · born.
 They rule in the court of the prince, and in- the palaces of the great; and as they ſtudy the foibles, and not the virtues of their maſter, they lead bim intirely by the former, not by the latter. Such were the freedmen of Rome in the times of the emperors.
 
-WHEN the chief ſlaves are 1 let never 5 many privileges be granted them, they can hardly be regarded as freedmen. For as they are incapable of having a family of their own, they are naturally attached to that of another; and it is only by a kind, of fiction that they are conſidered as "Citizens.
+WHEN the chief ſlaves are 1 let never 5 many privileges be granted them, they can hardly be regarded as freedmen. For as they are incapable of having a family of their own, they are naturally attached to that of another; and it is only by a kind, of fiction that they are conſidered as
+"Citizens.
 
 An} ND yet there are countries. where the 855
 
@@ -2567,7 +2720,8 @@ f * 1 * *
 
 worm: 1. 4 Ws,
 
-ſter or the prince profis in he « end 'y this very = 1: 5 paſſion. 24 1 1 H likewiſe tells us that in this uit. „ nuchs cannot live without women, and therefore marry. The law which permits their marriage
+ſter or the prince profis in he « end 'y this very = 1: 5 paſſion. 24 1
+1 H likewiſe tells us that in this uit. „ nuchs cannot live without women, and therefore marry. The law which permits their marriage
 
 * * *
 44 g ö I [EY Sth
@@ -2577,7 +2731,8 @@ Br > F 9 * . 8 + CS 5 2 7 * :
 
 44 may be founded partly on their reſpect for theſe — Fa eunuchs, and partly on their content, of the fair- 5 i ſex. ag Txvs they are truſted with the magiſtracy, beent, cauſe they have no family; and allowed to 0 mare
 hey becauſe they are magiſtrates. | |
-"Hil THEN it is that the ſenſe which remains would 2 0 fain ſ upply that which they have loſt; and the en- Pr he terprizes of deſpair. become a kind of enjoyment. he les, 90 in Milton, that ſpirit who has nothing left but _ Thy deſires, enraged at his degradation, would make uſe 1
+"Hil THEN it is that the ſenſe which remains would 2 0 fain ſ upply that which they have loſt; and the en- Pr he terprizes of deſpair. become a kind of enjoyment. he les, 90 in Milton, that ſpirit who has nothing left but _
+Thy deſires, enraged at his degradation, would make uſe 1
 * of his i impotency itſelf. 5 |
 3 WE fee in the hiſtory of China a = —
 
@@ -2616,7 +2771,8 @@ domeſtic ſervitude. |
 
 CHAP. I. 55
 
-That in the Southern Countries there i a "het Inequality between the two Sexes.
+That in the Southern Countries there i a "het
+Inequality between the two Sexes.
 
 OMEN are * marriageableat eight, n nine,
 
@@ -2632,7 +2788,8 @@ FH of the Kingdom of Algicrs, by Lief de Tuſſis, p. 61.
 *
 
 | CHAP, u. 0 F. L 4 8. . _—
-; bang is no more. "Theſe women ought then @ 09 be in a tate of dependence; for reaſon cannot procure in old age that empire which even youth and TR beauty could not give. It is therefore very natunal, that in theſe places, a man, when no law op-
+; bang is no more. "Theſe women ought then @ 09 be in a tate of dependence; for reaſon cannot procure in old age that empire which even youth and
+TR beauty could not give. It is therefore very natunal, that in theſe places, a man, when no law op-
 
 {ation | poſes it, ſhould leave one wife to take another and
 that polygamy ſhould be introduced, „
@@ -2684,7 +2841,9 @@ ago; | Mahometdniſin was fo ealily eſtabliſhed in, e
 
 „„ THE SPIRIT er
 
-end with uch difficulty extended in Europe; why Chriſtianity is maintained in Europe, and has been deftroyed in Aſia; and, in ſhort, why the Mahometans have made ſuch progreſs in China, and the Chriftians ſo little. Human reaſons however are ſubordinate to that ſupreme cauſe, who does whatever he pleaſes, and renders every thing ſubſervient to his will.
+end with uch difficulty extended in Europe; why
+Chriſtianity is maintained in Europe, and has been deftroyed in Aſia; and, in ſhort, why the Mahometans have made ſuch progreſs in China, and the
+Chriftians ſo little. Human reaſons however are ſubordinate to that ſupreme cauſe, who does whatever he pleaſes, and renders every thing ſubſervient to his will.
 
 - SOME ticular reaſons induced 8 1
 - permit polygamy: in the empire. That law, fo
@@ -2708,7 +2867,8 @@ torians.
 
 L * 5 :
 E * EA „ „ 2 | 4
-. * * — 3 * - 8 * 6 4 E * «, 7 N 3 7 ings 0 F * N w 8 : + 1 7
+. * * — 3 * - 8 * 6 4 E * «, 7
+N 3 7 ings 0 F * N w 8 : + 1 7
 | 4 * 3 ö 5 p
 cHAP. Iv. 8 1 s i % 7
 
@@ -2720,9 +2880,11 @@ CHAP. Tv.
 Sc hat the Law of Polygamy i is an of ir that e depends
 | on Calculation. 55
 
-a cco RD IN G to the See made in I ſeveral parts of Europe, there are here born more boys than girls 4 on the contrary, by the accounts we have of Aſia, there are there born mote
+a cco RD IN G to the See made in
+I ſeveral parts of Europe, there are here born more boys than girls 4 on the contrary, by the accounts we have of Aſia, there are there born mote
 + girls than boys. The law which in Europe per-
-mits only one wife, and that in Aſia which allows ſeveral, hade nn certain knee to oe: climite. . ee eee 2 4 77 In the cold climates of rg a are "wi as in Europe, more males than females; and from hence, ſay the $ Lamas, is derived the reaſon of that law, which amongſt them ne a woman to have
+mits only one wife, and that in Aſia which allows ſeveral, hade nn certain knee to oe: climite. . ee eee 2 4 77
+In the cold climates of rg a are "wi as in Europe, more males than females; and from hence, ſay the $ Lamas, is derived the reaſon of that law, which amongſt them ne a woman to have
 | many huſbands.  -- >. PB
 Bu r it is difficult for me to believe that: there are many countries, where the diſproportion can be great enough for any exigency to juſtify the introducing either the law in favour of many wives, or that of many huſbands. This would only imply,
 * a ene - dete or even a 5 or
@@ -2770,7 +2932,8 @@ diers of all thoſe nations. In Europe, ſoldiers are
 
 -Prohibited from marrying in Malabar; where the
 
-climate requires greater indulgence, they are ſatis-Red with renderin - marriage as little burthenſome to them as poſh they give one wife amongſt
+climate requires greater indulgence, they are ſatis-
+Red with renderin - marriage as little burthenſome to them as poſh they give one wife amongſt
 
 ſeveral men; which of courſe diminiſhes the at» ·
 
@@ -2831,9 +2994,11 @@ ROM the law witch: allowed a plurality of
 
 wives, followed that of an equal behaviour *
 
-to each. Mahomet, who permitted four, would 1 have every thing, as proviſions, dreſs, and conjugal duty, equally divided between them. This law is alſo in force in the Maldivian iſles 5, where N are at liberty to marry three xives.
+to each. Mahomet, who permitted four, would 1 have every thing, as proviſions, dreſs, and conjugal duty, equally divided between them. This law is alſo in force in the Maldivian iſles 5, where
+N are at liberty to marry three xives.
 
-Tux law of Moſes J even declares, that ifs any one has married his ſon to:aTlave, and this ſon ſhould : afterwards eſpouſe a free woman, her food, her raiment, and her duty of marriage, {hall he not diminiſh. They might give more to the new wife: but the firſt Was e e leſs than ſhe had 1720 3 Lore. l Toy g I
+Tux law of Moſes J even declares, that ifs any one has married his ſon to:aTlave, and this ſon ſhould : afterwards eſpouſe a free woman, her food, her raiment, and her duty of marriage, {hall he not diminiſh. They might give more to the new wife: but the firſt Was e e leſs than ſhe had 1720 3
+Lore. l Toy g I
 
 | | #80. of Alger by tene de ru. EET e f
 18 — See Pirard, c. 2. | |
@@ -2853,19 +3018,22 @@ ena. vin. IG 1 W 8. - * BY
 « 2 7 3 8 :
 tl; N , 7 ; 7; i! 2.0
 
-5 h -e 11 A P. VII. tht "1570 brian” "of the Separation of Women from Men.
+5 h -e 11 A P. VII. tht "1570 brian”
+"of the Separation of Women from Men.
 
 HE immenſe. number of wives poſſeſſed by |
 thoſe who live in rich and voluptuous countries, is a conſequence of the law of polygamy.
 Their ſeparation from men, and their cloſe con-1 naturally follow from the greatneſs of this number. Domeſtic order renders this neceſ- ſary; thus an inſolvent debtor ſeeks to conceal him-_ elf from the purſuit: of bis creditors... There are
 | elimates, where the impulſes, of nature bave Tuch.
-force that morality has almoſt none. If a man be left with ; a, WOMAN, the temptation and the fall will be the fame thing; the attack certain, the refiſtance none. In theſe countries, inſtead of. -prec cepts, thex . have recourſe to bolts and bars. 8 OR of the Chineſe claſſic authors conſiders the man as 2. prodigy of virtue, who finding. a woman alone in an TIS. can forbear making ule of
+force that morality has almoſt none. If a man be left with ; a, WOMAN, the temptation and the fall will be the fame thing; the attack certain, the refiſtance none. In theſe countries, inſtead of. -prec cepts, thex . have recourſe to bolts and bars. 8
+OR of the Chineſe claſſic authors conſiders the man as 2. prodigy of virtue, who finding. a woman alone in an TIS. can forbear making ule of
 
 force 79
 
 "gee 4 FF <3 , y : WEN ＋ T . py i: i #
 DR ” H A P. I |
-a a 3 g 53376 $ Kats of the Connexion between. eee and political g. in Rete ee wee LOW k ug, Ges 3 f i 2 an + 8 r
+a a 3 g 53376 $ Kats of the Connexion between. eee and political g. in Rete ee wee LOW k ug,
+Ges 3 f i 2 an + 8 r
 
 THE oonünton of Gems: is moderate, equal, mild, and aue n in a u href N
 
@@ -2938,7 +3106,8 @@ men by the walls of the houſe; but they ought
 
 likewiſe to be ſeparated in the ſame incloſure, in fuch a manner that each may have a diſtinct houſ- hold in the ſume family. From hence eacli derives all that relates to the practice of morality, modeſty, ehaſtity, reſerve, ſilence, peace, dependence, re-ſpect, and love; and, in a word, a general direction of her thoughts to that which in its own nature
 is a thing. of the. greateſt: importance, a n and |
-intire attachment to her family. x WoMExN: have naturally ſo many duties to fulkit;. duties: which are peculiarly theirs, that they can-
+intire attachment to her family. x
+ WoMExN: have naturally ſo many duties to fulkit;. duties: which are peculiarly theirs, that they can-
 
 not be ſufficiently excluded'from every thing that
 
@@ -2960,7 +3129,8 @@ C4
 ment, and of preventing them from entering again into ſociety. From hence it proceeds, that in the empires of Turky, Perſia, of the Mogul, China, and Japan, the manners of their wives are admi-
 rable. 0 | |
 Bo r the caſe is * Aigen; in India, where 2 multitude of Wands, and the fituation of the land, have divided the country into an infinite number of petty ſtates, which from cauſes that we have not here room to mention, afe rendered deſpotic.
-TERRE are none there but wretches, ſome pillaging, and others pillaged. Their grandees have very moderate fortunes; and thoſe whom they call rich, have only a bare ſubſiſtence, The confine-" ment of their women cannot therefore be very ſtrict; nor can they make uſe of any great precautions to keep them within due bounds; from hence it proceeds that the corruption of their manners is hard-17 to be conceived. #74 IS WE. may there ſee to what an extreme ha vices of a climate indulged in the full liberty will carry licentiouſneſs. It is there that nature has a force, and modeſty a weakneſs, which exceeds all comprehenſion. At Patan “ the wanton deſires + of the women are ſo outragious, that the men are obliged to 8 certain enn to ſhelter them **
+TERRE are none there but wretches, ſome pillaging, and others pillaged. Their grandees have very moderate fortunes; and thoſe whom they call rich, have only a bare ſubſiſtence, The confine-" ment of their women cannot therefore be very ſtrict; nor can they make uſe of any great precautions to keep them within due bounds; from hence it proceeds that the corruption of their manners is hard-17 to be conceived. #74 IS
+WE. may there ſee to what an extreme ha vices of a climate indulged in the full liberty will carry licentiouſneſs. It is there that nature has a force, and modeſty a weakneſs, which exceeds all comprehenſion. At Patan “ the wanton deſires + of the women are ſo outragious, that the men are obliged to 8 certain enn to ſhelter them **
 
 | ud coll aon of ropuges for the eſabiſhment of an India company
 01. 2. 2. .
@@ -2981,7 +3151,8 @@ are not better conducted in the petty kingdoms of
 
 Guinea. In theſe countries, the two ſexes laſe « even gs nnen propetly det to each.
 
-Rel e CHAP. XI. e e
+Rel e
+CHAP. XI. e e
 
 *
 
@@ -2989,7 +3160,8 @@ T i is not 1 a alle of wa” which i in cerbY tain places of the eaſt, requires
 
 villanies, the poiſonings, the aſſaſſinations, which
 
-the liberty of women has occaſioned at Goa, and in the Portugueſe ſettlements in the Indies, where re· ligion allows only one wife; and who, compares them with the i innocence and purity, of manners of; the women, of Turky, Perſia, Indoſtan, China, and Japan, will clearly ſee that it is often as neceflary
+the liberty of women has occaſioned at Goa, and in the Portugueſe ſettlements in the Indies, where re· ligion allows only one wife; and who, compares them with the i innocence and purity, of manners of; the women, of Turky, Perſia, Indoſtan, China, and
+Japan, will clearly ſee that it is often as neceflary
 
 to ſeparate , them from the men,. when they have but one, as when they have ſeveral.
 
@@ -3014,7 +3186,8 @@ Bi! is ditions to: livei in thoſe hats which allowil ſuch freedom of converſe
 
 „„ 1 45 1 natural  Modefty. el
 
-LL nations are equally agreed in Ou con-(© tempt and ignominy on the incontinence of women. Nature has dictated this-to all. She has
+LL nations are equally agreed in Ou con-
+(© tempt and ignominy on the incontinence of women. Nature has dictated this-to all. She has
 
 eſtabliſhed the attack, and ſhe has eſtabliſhed too 5
 
@@ -3036,7 +3209,8 @@ rer PR of che climate, a and  r-fabiig the eee 14 ont n
 
 e
 
-CHAP. XI. ee Of Jealouſy.
+CHAP. XI. ee
+Of Jealouſy.
 
 "ITH' pe to nations we . to di-ſtinguiſh between the paſſion of jealouſy,. - : and a Fealouly ariſing: from cuſtoms, manners, and laws. The one is a hot raging: fever; the other, cold,. but. ſometimes terrible, may be joined with indifference and contempt.
 Tus one, an abuſe of love, derives its So
@@ -3082,7 +3256,8 @@ of the will and advantage of the other.
 
 _ Trax neceſſity there is ſometimes for women to
 
-repudiate, and the difficulty there always is in doing it, renders that law very tyrannical, ' which gives this right to men, without granting it to women-A huſband is the maſter of the houſe; he has numberleſs ways of confining his wife to her duty, or
+repudiate, and the difficulty there always is in doing it, renders that law very tyrannical, ' which gives this right to men, without granting it to women-
+A huſband is the maſter of the houſe; he has numberleſs ways of confining his wife to her duty, or
 
 bol bringing her back to it; ſo that in his hands it ſeems as if repudiation could be only a freſh abuſe
 
@@ -3136,16 +3311,19 @@ the advantage of the huſband eee are not 6e r ge . 1
 eee aro
 L Repudiation and Diverce 3 the Roman c. |
 
-) OMULUS. permittted a huſband to repudiate his wife, if ſhe had committed adulte-TY, "prepared poiſon, or procured falſe keys. He did not grant to women the right of repudiating _ their huſbands. Plutarch * calls this a yer ſevere law.
+) OMULUS. permittted a huſband to repudiate his wife, if ſhe had committed adulte-
+TY, "prepared poiſon, or procured falſe keys. He did not grant to women the right of repudiating _ their huſbands. Plutarch * calls this a yer ſevere law.
 As the Athenian law gave 4 the power of repudiation to the wife as well as-to the huſband, and as this right was obtained by the women amongſt.
 
 the primitive Romans, notwithſtanding the law of
 
-Romulus, it is obvious that this inftitution was one of thoſe which the deputies of Rome brought from Athens, and which were inſerted into the laws of the twelve tables.
+Romulus, it is obvious that this inftitution was one of thoſe which the deputies of Rome brought from
+Athens, and which were inſerted into the laws of the twelve tables.
 
 © - Cicero { ſays that the reaſons of repudiation ſprung from the law of the twelve tables. We cannot then doubt but that this law increaſed the nymber of the reaſons for repudiation e 0. mulus.
 
-THE power of divorce was likewife an „ ment, or at leaſt a conſequence of the law of the twelve tables. For from the moment that the wife or the huſband had ſeparately the right of repudi-Os there was a much ſtronger reaſon for their
+THE power of divorce was likewife an „ ment, or at leaſt a conſequence of the law of the twelve tables. For from the moment that the wife or the huſband had ſeparately the right of repudi-
+Os there was a much ſtronger reaſon for their
 
 '. Life of Romulus.
 
@@ -3162,15 +3340,18 @@ Eni Ml. „„ „„ _ oy
 having che power of quiing mne |
 * conſent.
 
-Tus law did not require that they ſhould hay open the * cauſes of divorce. In the nature of the thing the reaſons for repudiation ſhould be given, while thoſe for a divorce are unneceffary; becauſe ' whatever cauſes the law may admit as ſufficient to breaka marriage, a mutual Or mne W er than them all.
+Tus law did not require that they ſhould hay open the * cauſes of divorce. In the nature of the thing the reaſons for repudiation ſhould be given, while thoſe for a divorce are unneceffary; becauſe
+' whatever cauſes the law may admit as ſufficient to breaka marriage, a mutual Or mne W er than them all.
 
-TRE following fact, made mention of * Dionyſius Halicarnaſſenſis , Valerius Maximus g, and Aulus Gellius J, does not appear to me to have the leaſt degree of probability: though they had at
+TRE following fact, made mention of * Dionyſius Halicarnaſſenſis , Valerius Maximus g, and
+Aulus Gellius J, does not appear to me to have the leaſt degree of probability: though they had at
 
 Rome, ſay they, the power of repudiating a wife;
 
 yet they had fo much reſpect for the auſpices, that
 
-no body, for the ſpace of five hundred and twenty years, ever made * uſe of this right, till Carvilius Ruga repudiated his, becauſe of her ſterility. We need only be ſenſihle of the nature of the human
+no body, for the ſpace of five hundred and twenty years, ever made * uſe of this right, till Carvilius
+Ruga repudiated his, becauſe of her ſterility. We need only be ſenſihle of the nature of the human
 
 mind, to perceive how very ſurpriſing it muſt be
 
@@ -3231,7 +3412,8 @@ of the Romans, before we can diſcover the real cauſe
 
 1 In his 9 oven Theſcus and Romulus,
 
-CHAP, XVI. o 11,4 M . 7 656 of the hatred they had conceived againſt Carvilius · He did not ſall into diſgrace with the people for repudiating his wife; this was an affair that did not at all concern them. But Carvilius had taken an oath to the cenſors, that by reaſon of the barrenneſs of his wife, he would repudiate her, to give children to the republic. This was a yoke which the people ſaw the cenſors were going to put upon them. I ſhall diſcover in the proſecution of this work +, the repugnance whieh they always felt to regulations of the like nature. But whencecan ſuch a contradiction betwixt thoſe authors ariſe? It is
+CHAP, XVI. o 11,4 M . 7 656 of the hatred they had conceived againſt Carvilius ·
+He did not ſall into diſgrace with the people for repudiating his wife; this was an affair that did not at all concern them. But Carvilius had taken an oath to the cenſors, that by reaſon of the barrenneſs of his wife, he would repudiate her, to give children to the republic. This was a yoke which the people ſaw the cenſors were going to put upon them. I ſhall diſcover in the proſecution of this work +, the repugnance whieh they always felt to regulations of the like nature. But whencecan ſuch a contradiction betwixt thoſe authors ariſe? It is
 
 | becauſe Plutarch examined into a fact, 3nd . o-
 
@@ -3290,7 +3472,8 @@ This remark holds good not only between different nations; but even in the diffe
 
 ——
 
-cnay. 111. E 1 © * WI 3 not then to be ſurprized; that the
+cnay. 111. E 1 © *
+WI 3 not then to be ſurprized; that the
 
 ee of the people in hot elimates has almoſt
 
@@ -3312,7 +3495,8 @@ THE eta iellers % . us, 6c as
 
 © to the pole, and from the frontiers of Muſcovy „ even ta the eaſtern. ocean, is in an extremely
 
-bc cold climate: that this large tract of land is “ divided by a chain of mountains whieh run from « weſt to eaſt, leaving Siberia on the north, and
+bc cold climate: that this large tract of land is
+“ divided by a chain of mountains whieh run from « weſt to eaſt, leaving Siberia on the north, and
 
 Great Tartary on the ſouth; that the climate « of Siberia ia ſo cold, that, excepting a few pla-
 
@@ -3364,7 +3548,8 @@ x }
 
 ther, from the mountains, which, in proportion &© as they run from ſouth to north, are levelled, in
 - © ſuch a manner, that the north wind every where
-{© blows without oppoſition; that this wind which © renders Nova Zembla uninhabitable, blowing 1 in Siberia makes it a barren waſte; that in Europe, on the contrary, the mountains of Norway and « Lapland are excellent bultrarks, which cover the
+{© blows without oppoſition; that this wind which © renders Nova Zembla uninhabitable, blowing 1 in
+Siberia makes it a barren waſte; that in Europe, on the contrary, the mountains of Norway and « Lapland are excellent bultrarks, which cover the
 
 © northern countries from the wind; ſo that at Stock-
 
@@ -3379,7 +3564,8 @@ Wx ſee likewiſe in theſe relations, that Great |
 
 Fartary, ſituated to the ſouth of Siberia, is alſo
 
-t exceeding cold, that the country will not admit of cultivation; that nothing can be found but paſturage for their flocks and herds; that trees «will not grow there, but. only brambles, as in Iceland; that there are near China and India ſome countries where there grows a kind of,millet, but
+t exceeding cold, that the country will not admit of cultivation; that nothing can be found but paſturage for their flocks and herds; that trees «will not grow there, but. only brambles, as in
+Iceland; that there are near China and India ſome countries where there grows a kind of,millet, but
 
 e that neither corn nor rice will ripen; that there e is ſcarcely a place in Chineſe Tartary at forty-
 
@@ -3387,7 +3573,8 @@ e that neither corn nor rice will ripen; that there e is ſcarcely a place in Ch
 
 < hot as. the ſouth of France; that there are no ci-
 
-e ties, except four or five towards the eaſtern oce-& an, and ſome which the Chineſe, for political rea-« ſons, have built near China; that in the reſt of «© Great Tartary, there are only a few fituated in 6 Buchar, Furqueſtan, and Cathay; that the reaſon « of this extreme cold proceeds from the nature of
+e ties, except four or five towards the eaſtern oce-& an, and ſome which the Chineſe, for political rea-« ſons, have built near China; that in the reſt of «© Great Tartary, there are only a few fituated in
+6 Buchar, Furqueſtan, and Cathay; that the reaſon « of this extreme cold proceeds from the nature of
 
 /
 
@@ -3430,11 +3617,13 @@ KLE Father Verbieſt found, that a certain place eighty
 
 Gia has properly notemperate zone, as the places fi-
 
-tuated in a very cold climate immediately touch upon thoſe which are extremely hot, that is Turky, Perſia, India, China, Corea, and Japan. —5
+tuated in a very cold climate immediately touch upon thoſe which are extremely hot, that is Turky,
+Perſia, India, China, Corea, and Japan. —5
 
 IN Europe, on the contrary, the temperate zone
 
-is very extenſi ve, though ſituated in climates wide-Iy different from each other; there being no affi-
+is very extenſi ve, though ſituated in climates wide-
+Iy different from each other; there being no affi-
 
 nity between the climates of Spain and Italy, and- |
 
@@ -3468,19 +3657,24 @@ THE Ruſſian nobility have indeed been reduced to ſervitude by the ambition of
 
 HAT we have now Laid is perlectly con-
 
-formable to hiſtory. Aſia has been conquered thirteen times; eleven by the northern nations, and twice by thoſe of the ſouth. In che early ages it was ſubdued three times by the Scythians; afterwards it was conquered once by the Medes, and once by the Perſians; again by the Greeks, the Arabs, the Moguls, the Turks, the Tartars; the Perſians, and the Afghans. I menti - on only the Upper Aſia, and ſay nothing of the invaſions made in the zeſt of the ſouth of that part
+formable to hiſtory. Aſia has been conquered thirteen times; eleven by the northern nations, and twice by thoſe of the ſouth. In che early ages it was ſubdued three times by the Scythians; afterwards it was conquered once by the
+Medes, and once by the Perſians; again by the
+Greeks, the Arabs, the Moguls, the Turks, the
+Tartars; the Perſians, and the Afghans. I menti - on only the Upper Aſia, and ſay nothing of the invaſions made in the zeſt of the ſouth of that part
 
 nur. v. OF: LA * . 71 of the world, which has moſt fegquently ſuffered ,
 
 * 1
 .
 
-, R 'F *
+, R
+'F *
 
 prodigious revolution.
 Id Europe, on the contrary, ſince the eſtabliſh-
 
-ment of the Greek and Phœnician colonies, we WM know but of four great changes; the firſt. cauſed by the conqueſt of the Romans; the ſecond by the ninundation of barbarians, who deſtroyed thoſe very 3X Romans; the third by the victories of Charlemain;
+ment of the Greek and Phœnician colonies, we
+WM know but of four great changes; the firſt. cauſed by the conqueſt of the Romans; the ſecond by the ninundation of barbarians, who deſtroyed thoſe very 3X Romans; the third by the victories of Charlemain;
 
 and the laſt bythe invaſions of the Normans. And
 
@@ -3500,9 +3694,12 @@ had to encounter in overturning the Roman empire; of che wars and labours of Cha
 
 CHAP. v.
 
-That when the People in the Marth of Afia, and. thoſe of the North of Europe made conqueſts, the ' Wd 442 wo the Conqueſt were not the font" {1
+That when the People in the Marth of Afia, and. thoſe of the North of Europe made conqueſts, the '
+Wd 442 wo the Conqueſt were not the font" {1
 
-HE nations in the north of Europe conguer> ed as freemen; the people in the north of Aſia conquered as ſlaves, and ſubdued others only to gratify the ambition of a maſter, 15 TE reaſon is, that the people of Tartary, the natural conquerors of Aſia, are themſelves enflaved. They are continually making conqueſts i in the
+HE nations in the north of Europe conguer> ed as freemen; the people in the north of
+Aſia conquered as ſlaves, and ſubdued others only to gratify the ambition of a maſter, 15
+TE reaſon is, that the people of Tartary, the natural conquerors of Aſia, are themſelves enflaved. They are continually making conqueſts i in the
 ſouth of Aſia, where they form empires: but that |
 part of the nation which continues in the country,
 
@@ -3518,7 +3715,9 @@ they have carried into their deſerts that ſervile ſpirit, which they had acqu
 
 _ cient * hiſtory.
 
-From hence it proceeds chat the genius of the Getic or Tartarian nation has always reſembled that of the empires of Aſia. The people in theſe are governed by the cudgel; the inhabitants of Tartary by ſcourges. The fpirit of Europe has always been contrary to theſe manners; and in all ages what the people of Aſia have called puniſh» ment, thoſe of Europe have deemed the moſt outrageous abuſe g. *
+From hence it proceeds chat the genius of the
+Getic or Tartarian nation has always reſembled that of the empires of Aſia. The people in theſe are governed by the cudgel; the inhabitants of
+Tartary by ſcourges. The fpirit of Europe has always been contrary to theſe manners; and in all ages what the people of Aſia have called puniſh» ment, thoſe of Europe have deemed the moſt outrageous abuſe g. *
 
 A *
 
@@ -3542,7 +3741,8 @@ Roman empire, founded monarchy and liberty.
 
 I vo not know whether the celebrated Rudbeck,
 
-b who in his Atlantica has beſtowed ſuch praiſes on Scandinavia, has made mention of that great pre-
+b who in his Atlantica has beſtowed ſuch praiſes on
+Scandinavia, has made mention of that great pre-
 
 rogative which ought to ſet this people above all
 
@@ -3569,7 +3769,8 @@ Ae phyſical Cauſe of the Slavery of fa; and
 
 f the Liberty of z ge
 
-N Aſia FIN have always had great 8 in Europe theſe could never ſubſiſt. Aſia has
+N Aſia FIN have always had great 8 in
+Europe theſe could never ſubſiſt. Aſia has
 
 chap. 20. concerning the manner of thinking amongthe German na-
 
@@ -3593,7 +3794,8 @@ N
 |
 
 * . — INS
-C ,- A — 9 EIT ys
+C ,- A —
+9 EIT ys
 * —
 
 "74 > THE SIA BOOK, xvII.
@@ -3627,14 +3829,17 @@ of Africa and erich. |
 HIS is what I had to ſay of Aſia and Europe. .
 | Afnica f is in 2 climate like that of the fouth
 
-»The waters 50 . or evaporate before or after their Cams are united. a
+»The waters 50 . or evaporate before or after their
+Cams are united. a
 
 * — 7 . A — —— _
-Wen et IEEE SS 9 FT 8 2 . * p 22, —
+Wen et IEEE SS
+9 FT 8 2 . * p 22, —
 
 | CHAP: vit. 8 . OFF Ai 3.7 1 77
 
-" * = * 5 „ 9 2 * * r * N OP * N a F „ a
+" * = * 5 „ 9 2 * * r * N
+OP * N a F „ a
 * 4. - g „ * Ps
 3 N Tx 9 < * 1288
 * * 4
@@ -3727,7 +3932,9 @@ HES E fertile provinces are always of a level: — ſurface, where the Ages are 
 
 as
 
-wü. the ok of lere cannot 1 2 jr 4 wealth of the country. is a plodge of their fidelity, But in, mountainous diſtricts, as they have but little, they may preſerye: what they have. The 0 they enjoy, or in other words, the governthey are under, is the only bleſſing worthy of chats defence, It reigns therefore more in moun · tainous and rugged countries, than i in thoſe: which nature ſeems to have moſt favoured. + + TRE mountaineers' preſerve a more 3 gvernment, becauſe they are not ſo liable to be conquered. They defend themſelves eaſily, and ate
+wü. the ok of lere cannot 1 2 jr 4 wealth of the country. is a plodge of their fidelity,
+But in, mountainous diſtricts, as they have but little, they may preſerye: what they have. The 0 they enjoy, or in other words, the governthey are under, is the only bleſſing worthy of chats defence, It reigns therefore more in moun · tainous and rugged countries, than i in thoſe: which nature ſeems to have moſt favoured. + +
+TRE mountaineers' preſerve a more 3 gvernment, becauſe they are not ſo liable to be conquered. They defend themſelves eaſily, and ate
 
 attacked with ae e ond W
 
@@ -3797,7 +4004,8 @@ r for the nouriſhment of man, and forbad the
 
 dinia was not recovered i in the time of Ariſtotle, nor is it to this day.
 
-"POM moſt temperate parts of Perl ja, Turky YL Muſcovy, and Poland, have not been able to recover perfectly fo om the der aftations of the Tartars.
+"POM moſt temperate parts of Perl ja, Turky YL
+Muſcovy, and Poland, have not been able to recover perfectly fo om the der aftations of the Tartars.
 
 *
 
@@ -3839,7 +4047,8 @@ HE inhabitants of iſlands have a a reliſh
 
 for liberty than thoſe of the continent. I-
 
-Nands are generally of a ſmall ® extent; one part of the people cannot be ſo eaſily employed to oppreſs the other; the ſea ſeparates 1 85 — from great empires; tyranny cannot ſo well ſupport itſelf within a ſmall compaſs; conquerors are ſtopped by the ſea; and the iſlanders being without the reach of their Artis, more ea preſerve their own laws.
+Nands are generally of a ſmall ® extent; one part of the people cannot be ſo eaſily employed to oppreſs the other; the ſea ſeparates 1 85 — from great empires; tyranny cannot ſo well ſupport itſelf within a ſmall compaſs; conquerors are ſtopped by the ſea; and the iſlanders being without the reach of their
+Artis, more ea preſerve their own laws.
 
 C H A | of VI. |
 of Countries raiſed by the Induftry of 1 Man.
@@ -3881,7 +4090,8 @@ of this country: were obliged to make excellent laws,
 
 and the OURS wi 1 a ci to 1
 
-thanks! 1 1 "©.
+thanks! 1
+1 "©.
 
 . . >
 * wen.” Induſtry. BY : 1
@@ -4356,7 +4566,8 @@ FE are informed by father Du Hatde, chat amongſt the Tartars the youngeſt of t
 *
 
 92 nB $PIR1T BOOK XVIII.
-males is always the heir, by reaſon that as ſoon as the elder brothers are capable of leading a paſtoral life, they leaye the houſe with a certain number of _ cattle given them by their father, and build a new habitation. The laſt of the males who continues at home with the father, is then his natural Rein I RAVE heard that a like cuſtom. Was. alſo gb-
+males is always the heir, by reaſon that as ſoon as the elder brothers are capable of leading a paſtoral life, they leaye the houſe with a certain number of _ cattle given them by their father, and build a new habitation. The laſt of the males who continues at home with the father, is then his natural Rein
+I RAVE heard that a like cuſtom. Was. alſo gb-
 apf in ſome ſmall diſtricts of England |
 find it ſtill in Brittany, in the dutehy of Rohan, ' where it obtains with regard to ignoble tenures.
 This is undoubtedly a paſtoral law conveyed thither by ſome of the people of Britain, or eſtabliſhed by ſome German nation. By Czfar and Tacitus we are man * the latter eultirated but little
@@ -4377,7 +4588,8 @@ Tux Salic * law ordains, that whena man has
 x left children behind him, the males ſhall ſucceed to |
 =! the Salic land in prejudice to the ſemales. 730 To underſtand the nature of thoſe Salic lands,
 8 | there needs no more than to ſearch into the uſages
-3 my or cuſtoms of the Franks with reſpect: to lands, be-Al fore they left Germany
+3 my or cuſtoms of the Franks with reſpect: to lands, be-
+Al fore they left Germany
 
 | Mx. Echard has very plainly proved, - that the
 word Salic is derived from Sala, which ſigni les a 67 36 ole „Tu. 63; "\F 7
@@ -4392,7 +4604,8 @@ CHAP EXT, 0 * L's w 8.
 
 hole; atid, therefoie; that Ihe a nua ce land belonging to tie houſe. I ſhall proceed farther, and examine into the natute of the houſe; and
 
-of the page "NE to the) Os Ps mw Germange (607 71998 50 * 2
+of the page "NE to the) Os Ps mw
+ Germange (607 71998 50 * 2
 
 bake Taue Jive not in e nor © can they bear to have their habitations oontigu-« cus to thoſe of others; every one leaves a ſpace et or fmall piece of ground about his houſe, which « js ineloſed. Tacitus is very exact in this account; for ſeveral laws of the 4 Barbarian codes
 
@@ -4400,7 +4613,8 @@ have different deerees againſt thoſe who thre w down
 
 this encloſure, a8 well as nnn as broke _ the houſe.
 
-Wr learn feoni Tacitus and Ciefar, nee cultivated by the Germans were given them only for the ſpace of a year; after which they again became public. They had no other patrimony but the houſe and a piece of land, within the “ inclo-ſure that ſurrounded it. It was this particular patrimony which belonged to the males. And indeed how could it belong to the daughters? Oy were to paſs into another habitation. a Tux Salic land was then within that ;nctoſure, which belonged to a German houſe; this was the ſole property they had. The Franks, after their conqueſts, acquired ere and continued
+Wr learn feoni Tacitus and Ciefar, nee cultivated by the Germans were given them only for the ſpace of a year; after which they again became public. They had no other patrimony but the houſe and a piece of land, within the “ inclo-ſure that ſurrounded it. It was this particular patrimony which belonged to the males. And indeed how could it belong to the daughters? Oy were to paſs into another habitation. a
+Tux Salic land was then within that ;nctoſure, which belonged to a German houſe; this was the ſole property they had. The Franks, after their conqueſts, acquired ere and continued
 to call them . lands. |
 
 4 Nullas Germanorum: pepuhis urbes hakitari ſatis notum oft, no pati |
@@ -4423,11 +4637,13 @@ U * ;
 
 in it, and to whom it conſequently was: moſt ſer -
 
-TAB SPIRIT ROOK XVIII, Warn the Franks lived in Germany, their rich-
+TAB SPIRIT ROOK XVIII,
+Warn the Franks lived in Germany, their rich-
 
 | * See Locks; bares; anha, Sc. The
 
-habitation and the ſmall portion of land adjoining to it, were naturally given to the male childten who. were to dwell there. But afterwards, when the Franks had by conqueſt acquired large tracts of land, they thought it hard, that che daughters and their children ſhould be incapable of enjoying any part of them. Hence it was that they introduced
+habitation and the ſmall portion of land adjoining to it, were naturally given to the male childten who. were to dwell there. But afterwards, when the
+Franks had by conqueſt acquired large tracts of land, they thought it hard, that che daughters and their children ſhould be incapable of enjoying any part of them. Hence it was that they introduced
 
 a cuſtom of allowing the father to ſettle the eſtate
 
@@ -4471,7 +4687,8 @@ F PF T7 © VP „„
 
 CHAP. XXII. o r IL 4a w $
 
-Wx need here only tranſcribe the title of the Alledial lands of the Salic law, that famous text *
+Wx need here only tranſcribe the title of the
+Alledial lands of the Salic law, that famous text *
 
 which ſo a bare ee which ſo 5 have
 
@@ -4602,7 +4819,9 @@ Fus, form. 49. 1
 
 '$ Liodembroch's collection, form, 7" _ *F. Ducange, Pithon, &c.
 
-A - _ 1 AL 2 * 6 — * h * 2 * N N wow. þ . F 2 9 ties: 12 42. f " 1 . . . os, R A TY" 9 ** EMS? 8
+A - _ 1 AL 2 * 6 — * h * 2 * N
+N wow. þ . F 2 9 ties: 12 42. f " 1 .
+. . os, R A TY" 9 ** EMS? 8
 * 8 - n £24 Is nr bs 8 ; . a 4 x IF.
 * 2 (a S N A 1 * v 1 by p ; I 8
 3
@@ -4619,11 +4838,13 @@ ths efablifhmint o fiefs, by ſetting bounds to the ſucceſſion of females; bu
 
 ment of fiefs that preſcribed limits to the ſueceſſi-
 
-on of females, and to ow er on ous * „ #5 AFTER what has volts mid; one n r
+on of females, and to ow er on ous * „ #5
+AFTER what has volts mid; one n r
 
 magine that the perpetual ſucceſſion of males to the
 
-crown of France ſhould have taken its riſe from the Salic law. And yet this is a point very certain.
+crown of France ſhould have taken its riſe from the
+Salic law. And yet this is a point very certain.
 
 I prove this from the ſeveral codes of the barbarous nations. The Salic law e and the law of the
 
@@ -4679,7 +4900,9 @@ a few murders and uſurpations, . | took * 0
 
 © H A P. In. e © the regal Ornamen ts «mm the Franks. .
 
-PEOPLE who do not 9 * land, f 4 have no idea of luxury. We may ſee in Tacitus the admirable ſimplicity of the German nations; they had «no artificial elegance of dreſs; their ornaments were derived from nature. If the family of their chief was to.be diſtinguiſhed by any particular mark, it was no other than that which nature beſtowed. The kings: of the Franks, of the Burgundians and the — wore their long
+PEOPLE who do not 9 * land, f 4 have no idea of luxury. We may ſee in
+Tacitus the admirable ſimplicity of the German nations; they had «no artificial elegance of dreſs; their ornaments were derived from nature. If the family of their chief was to.be diſtinguiſhed by any particular mark, it was no other than that which nature beſtowed. The kings: of the Franks, of the
+Burgundians and the — wore their long
 -bair for a  diadem. | ;
 
 CH A P. XXIV.
@@ -4761,7 +4984,8 @@ i
 
 part of the republic.
 
-Tux eagles, ſaid © the king of the O e goths, ceaſe to feed their young ones as ace '< their wings and talons are formed; the latter „have no need of aſſiſtance, when they are The e themſelves to ſeize their prey: it would Nag
+Tux eagles, ſaid © the king of the O e goths, ceaſe to feed their young ones as ace
+'< their wings and talons are formed; the latter „have no need of aſſiſtance, when they are The e themſelves to ſeize their prey: it would Nag
 
  * diſgrace, if the young pale in our oy.
 
@@ -4771,13 +4995,15 @@ Tux eagles, ſaid © the king of the O e goths, ceaſe to feed their young ones 
 
 W eee ee aſdernanur; In pact, fr
 
-calſizunt, Ibid. W 5 er- freie ee e, quam cvite Harn Lowers »4 5 0
+calſizunt, Ibid. W 5 er- freie ee e, quam cvite Harn
+Lowers »4 5 0
 * Tem ih conclo ve princpum irn. vel ater vel propi
 
 * frameaque juvenem ornant « = Se Ina
 + Hee opudille tos, bi primus juvents a. ante hoc dm pers
 
-videntur, mox reipublice, © N 1 Theodoric in Ges. Bs. * 3
+videntur, mox reipublice, © N
+1 Theodoric in Ges. Bs. * 3
 
 3
 
@@ -4799,7 +5025,8 @@ N he) AL
 
 «; ing their eſtates, or regulating the conduQ of « their lives. It is virtue that cone « among the Goths.”
 
-CHILDEBERT IL was 4 fifteen years old, when Gontram, his uncle, declared that he was of age, and capable of governing by himſelf. We find inthe Ripuarian laws, that the age of fifteen, the a-- bility of bearing arms, and majority.went together.
+CHILDEBERT IL was 4 fifteen years old, when
+Gontram, his uncle, declared that he was of age, and capable of governing by himſelf. We find inthe Ripuarian laws, that the age of fifteen, the a-- bility of bearing arms, and majority.went together.
 It is there ſaid c, that if a Ripuarian dies, or is killed, and leaves a fon behind him, that ſon can neither proſecute, nor be proſecuted, till e he has completely attained the age of fifteen;
 “ and then he may either anſwer for himſelf, r
 
@@ -4828,7 +5055,8 @@ CH A P. XVVII.
 
 TE haye ſeen that the Germans did not ap-
 | pear in their aſſemblies before they were
-A age; they were a part of the family, but not of the republic. This was the reaſon that the children of Clodomir king of Orleans, and conqueror of Burgundy, were not proclaimed kings, - becauſe they were of too tender an age to be preſent at the
+A age; they were a part of the family, but not of the republic. This was the reaſon that the children of Clodomir king of Orleans, and conqueror of
+Burgundy, were not proclaimed kings, - becauſe they were of too tender an age to be preſent at the
 
 _ - afſembly. They were not yet kings, but they had
 
@@ -4874,7 +5102,8 @@ e javelin into thy hands, as a token that I have
 
 e given thee all my kingdom.” Then turning
 
-toward the afſembly, he added, © You fee that my “„ ſon Childebert is grown a man; obey him.”
+toward the afſembly, he added, © You fee that my
+“„ ſon Childebert is grown a man; obey him.”
 
 Theodoric, king of the Oftrogoths, intending” to. adopt the king of the Heruli, wrote to him thus $: «It is an excellent cuſtom of ours to be adopt - te ed by arms; for men of courage alone deſerve « to be our children. Such is the efficacy of this act, that whoever is the object of it, had rather 5 die than ſubmit to any thing ignominious. «© Therefore in compliance with the national cue ſtom, and becauſe you are a man of courage, we © adopt you for our ſon by theſe bucklers, thefe
 „ fwords, theſe horſes, which we make you a | Pre-
@@ -4902,7 +5131,8 @@ T'HE SPIRET. | Book xvrts.
 of the ae ee Kaner of the Au. of 3 _ « Franks.
 
 LOVIS was not hs only prince ne the |
-Franks who had invaded Gaul. Many of his n had penetrated into this country with particular. tribes; but as he had met with much greater ſucceſs, and could grant conſiderable ſet-1 tlements to ſuch as followed him, the Franks floc-Me ked to. him from all parts, ſo that the other chiefs found themſelves too weak to make oppoſition againſt him. He formed a deſign of exterminating his whole race, and he ſucceeded +. He feared, fays Gregory of Tours *, leſt the Franks ſhould chuſe another chief. His children and ſucceſſors followed this practice to the utmoſt of their power.
+Franks who had invaded Gaul. Many of his n had penetrated into this country with particular. tribes; but as he had met with much greater ſucceſs, and could grant conſiderable ſet-1 tlements to ſuch as followed him, the Franks floc-
+Me ked to. him from all parts, ſo that the other chiefs found themſelves too weak to make oppoſition againſt him. He formed a deſign of exterminating his whole race, and he ſucceeded +. He feared, fays Gregory of Tours *, leſt the Franks ſhould chuſe another chief. His children and ſucceſſors followed this practice to the utmoſt of their power.
 | Thus the brother, the uncle, the nephew, and what
 I is ſtill worſe, the father or the ſon, were continu-
 l | ally conſpiring againſt their whole family. The
@@ -4934,7 +5164,8 @@ des 2: * * P „
 
 *
 
-CHAP. TRI. o * 1. 4 W383. : 107 very moderate degree of power ; and Czfar adds farther 9, that in times of Peace, they had no common magiſtrates; but their princes adminiſtered juſtice in cach village. Thus, as Gregory of © 'Fours + non Joe, the Feanks'1 in nn ny had no king.
+CHAP. TRI. o * 1. 4 W383. : 107 very moderate degree of power ; and Czfar adds farther 9, that in times of Peace, they had no common magiſtrates; but their princes adminiſtered juſtice in cach village. Thus, as Gregory of ©
+'Fours + non Joe, the Feanks'1 in nn ny had no king.
 
 „RE princes, ſays Tacitus - *, deliberate: on cc matters of no great concern; white affairs of : importance are ſubmitted to the whole nation; ce but in ſuch a manner, that theſe very affairs, « which are under the cognizance of the people, © are at the ſame time laid before the princes.”
 This cuſtom was obſerved by them after their N |
@@ -5042,7 +5273,8 @@ rin 7.
 
 mind, I ſhall pay more attention to the order of
 
-things, than to the things themſelves. I ſhall be obliged to wander to the right and to the left, that I gy e and diſcover t the truth.
+things, than to the things themſelves. I ſhall be obliged to wander to the right and to the left, that
+I gy e and diſcover t the truth.
 
 CHAP. H.
 
@@ -5155,7 +5387,8 @@ means they might loſe that peculiar taſte which would be the ſource of the we
 
 and that politeneſs, which would render the coun-
 
-try frequented by ſtrangers? _ IT is the buſineſs of the legiſlature to follow .
+try frequented by ſtrangers? _
+IT is the buſineſs of the legiſlature to follow .
 
 ſpirit of the nation, when it is not contrary to the principles of government; for we do nothing ſo well as when we act with freedom, and follow the
 
@@ -5176,10 +5409,12 @@ I HOULD 3 happen. to he a 1 inhabitants were of a ſociable temper, open-
 
 nr. vr or Laws 113 is naturally gay. the ſtate will gain no advantage from it, either at home or abroad. Leave it to do wy frivolous things in the moſt ſerious * and
 
-with gaiety . moſt ſerious. e 3% 2 : "a 4 That e every 7 Thing vel, not to abs corredted —_—
+with gaiety . moſt ſerious. e 3% 2 : "a 4
+That e every 7 Thing vel, not to abs corredted —_—
 - c ke 7 J i 2 7
 
-ED them ban 1e us as we 18 fait a gen-I deman of a nation which had a very great relation to that we have been deſcribing, and nature will repair whatever is amiſs. She has given us a vivacity capable of offending, and hurrying us
+ED them ban 1e us as we 18 fait a gen-
+I deman of a nation which had a very great relation to that we have been deſcribing, and nature will repair whatever is amiſs. She has given us a vivacity capable of offending, and hurrying us
 | beyond the bounds of reſpect: this ſame vivacity *
 is corrected by the politeneſs it procures, inſpiring us with a taſte for the world, 21 erte 9 for 5 the converſation ale ir fe...
 Lr them leave us as we are: our inditereri- |
@@ -5192,7 +5427,8 @@ of the Athenians and Lacedemonians..
 H E Atkenians, this ene were a
 
 nation that had ſome reſemblance to ours.
-They mingled gaiety with buſineſs; a ſtroke of raillery was as agreeable in the ſenate as in the theatre. This vivacity, which diſcovered itſelf in their councils, went along with them in the execution of their reſolves. The characteriſtie of the Lacedzmonians was gravity, ſeriouſneſs, ſeverity,
+They mingled gaiety with buſineſs; a ſtroke of raillery was as agreeable in the ſenate as in the theatre. This vivacity, which diſcovered itſelf in their councils, went along with them in the execution of their reſolves. The characteriſtie of the
+Lacedzmonians was gravity, ſeriouſneſs, ſeverity,
 
 =
 
@@ -5200,7 +5436,8 @@ F
 
 114 THE SPIRTT BOOK XIX-
 
-and ſilence. It would have been as diffieult to bring over an Athenian e as ĩt en a A i: t > L0T
+and ſilence. It would have been as diffieult to bring over an Athenian e as ĩt en a
+A i: t > L0T
 
 0 H AP. VIII.
 es, of a fecal 5
@@ -5294,7 +5531,8 @@ $ See Dampier, Vol. 3. 3 ä
 - + Edifying Letters, za th Collect. p. 0.
 
 * 4 2 — 1 — = - 7 2 ; ” a. 4 ?
-n N ts "YO 2 R * ang = _ - 4 i bs; „ Sy a PW... * * 1 a N 2 * R R 8 . 5 ä : ;
+n N ts "YO 2 R * ang = _ - 4 i bs; „ Sy a PW... * * 1 a N 2 * R
+R 8 . 5 ä : ;
 SIS — *
 .
 
@@ -5310,7 +5548,8 @@ as they are blended with others, are productive of
 tion, and notions of grandeur, produced ſuch effects
 | among the __— as are known to FU es
 
-: 0 H A P. * 0 OY ener of the Spaniards and Cine.
+: 0 H A P. *
+0 OY ener of the Spaniards and Cine.
 
 ME characters of the ſeveral cations are for-
 
@@ -5333,7 +5572,8 @@ Ks 4 . 1 — TY 8 dt Bad 4 ©
 
 IJ
 
-oP LW wk: - 17 Tires them with a prodigious activity, and ſuch an exceſſive deſire of gain, that no trading nation can put any confidence in them . This acknowledged infidelity has ſecured them the poſſeſſion of the trade to Japan. No European merchant has ever dared to undertake it in their name, how eaſy ſoever it
+oP LW wk: - 17
+Tires them with a prodigious activity, and ſuch an exceſſive deſire of gain, that no trading nation can put any confidence in them . This acknowledged infidelity has ſecured them the poſſeſſion of the trade to Japan. No European merchant has ever dared to undertake it in their name, how eaſy ſoever it
 
 might be for them to do it from their marin |
 1 N in the N |
@@ -5474,7 +5714,8 @@ Iy flattered their taſte, their vanity, and their paſ-
 
 ſions; and by their means it was reliſhed by me men.
 
-WuAr kak the change bs more eaſy was, Pig their manners at that time were foreign to the climate; and had been introduced amongſt them by conqueſt, and by a mixture of nations. . Peter I.
+WuAr kak the change bs more eaſy was,
+Pig their manners at that time were foreign to the climate; and had been introduced amongſt them by conqueſt, and by a mixture of nations. . Peter I.
 
 in giving the manners and cuſtoms of Europe to an European nation, found a facility which he did not himſelf expect. The empire of the climate is the firſt, the moſt powerful of all empires. He
 
@@ -5505,7 +5746,8 @@ na have done the ſame.
 
 nr. xv. OF LA w .
 
-en at ee A P. „ . Fa The influence of 1 ene on the $A
+en at ee A P. „ . Fa
+The influence of 1 ene on the $A
 
 ical.
 
@@ -5550,7 +5792,8 @@ We . 1 _ : "> © 7 * 1 ry . * L 4 -
 
 Wr ought not to be ſurprized, that the legiſlators of China and: Sparta ſhould confound the laws, manners, and cuſtoms: the reaſcn is, their manners repreſent their 85 and their cuſtoms their manners.
 
-TE chief object which the legiſlators of China "had in view, was to make their ſubjects live in peace and tranquillity. They would have people filled with a veneration for one another, that each ſhould be'every moment ſenſible of his dependence on ſo-
+TE chief object which the legiſlators of China
+"had in view, was to make their ſubjects live in peace and tranquillity. They would have people filled with a veneration for one another, that each ſhould be'every moment ſenſible of his dependence on ſo-
 - ciety, and of the obligations he owed to his fellow
 
 citizens. They therefore gave rules of the moſt
@@ -5579,7 +5822,8 @@ _ no regard to civility, i in forming the external beha-2 viour; he had a view t
 
 * 2 Halde. e 1 .
 
-X * N 1 A D : I 19 RS i at Ne n OL 3 e 2 "> KN 8 * WR Ms - * - 888 WF, * 5 . ; f
+X * N 1 A D : I 19
+RS i at Ne n OL 3 e 2 "> KN 8 * WR Ms - * - 888 WF, * 5 . ; f
 * n 23 - 7 * FX
 „ — N | i” 4
 
@@ -5651,10 +5895,12 @@ Turns ſtill follows.from hence a very n
 
 be”, =. DM
 8
-STILL YL 5 HY
+STILL YL
+5 HY
 * *
 
-CHAP. XIX, o. L 41 WS, ö conſequence, which is, that it is almoſt impoſſible for * Chriſtianity ever to be. eſtabliſhed in- China, The vows of v irginity, the aſſembling of women in churches, their. neceſſary communication with the miniſters of religion,. their participation in the ſa-
+CHAP. XIX, o. L 41 WS, ö conſequence, which is, that it is almoſt impoſſible for * Chriſtianity ever to be. eſtabliſhed in- China,
+The vows of v irginity, the aſſembling of women in churches, their. neceſſary communication with the miniſters of religion,. their participation in the ſa-
 
 craments, auricular confeſſion, extreme unction,
 
@@ -5672,11 +5918,13 @@ ent with the. Chriſtian *
 
 "EMAP. M
 
-Hiw this Union of Religion, Laws, Manners, and Cuſtoms among fl the Chineſe, was Hected. :
+Hiw this Union of Religion, Laws, Manners, and
+Cuſtoms among fl the Chineſe, was Hected. :
 
 *
 
-HE chief object of government which tlie Chineſe legiſlators had in view, was the peace and tranquillity of the empire: and ſubordination
+HE chief object of government which tlie
+Chineſe legiſlators had in view, was the peace and tranquillity of the empire: and ſubordination
 
 appeared to them as the moſt proper means to maintain it. Filled with this idea, they believed it their duty to inſpire 2 N nad for parents, and therefore-
 
@@ -5684,7 +5932,8 @@ appeared to them as the moſt proper means to maintain it. Filled with this idea
 
 ber, proſcribing the Chriſtian religion. Edifying Letters, 27th *
 
-$ See book 4. c. HED 365 <2 6 1 TE, „ n x *
+$ See book 4. c. HED 365 <2 6
+1 TE, „ n x *
 
 226 THE SPIRIT BOOK xix.
 exerted all their power to effect it. They eſtabliſhed a vaſt number of rites and ceremonies to do them honour when living, and after their death.
@@ -5692,7 +5941,8 @@ It was impoſſible for them to pay ſuch honours to deceaſed parents, without 
 r, |
 A VENERAT1ON for their parents was dat
 
-ity connected with a ſuitable reſpe& for all who ' repreſented them, ſuch as old men, maſters, 'magi-ſtrates, and the king. This reſpect for parents, ſuppoſed a return of love towards children, and
+ity connected with a ſuitable reſpe& for all who
+' repreſented them, ſuch as old men, maſters, 'magi-ſtrates, and the king. This reſpect for parents, ſuppoſed a return of love towards children, and
 | conſequently the ſame return from old men to the
 young, from magiftrates' to thoſe who were under their juriſdiction, and from the emperor to his 4
 ſubjects. This formed the rites, and theſe rites _ |
@@ -5731,13 +5981,15 @@ his own * weights, every merchant having three
 
 ſelling, and another of the true ſtandard for: thoſe
 
-who are upon their guard. It is not _—_— I believe, to explain this contradiQtions.. (0181
+who are upon their guard. It is not _—_—
+I believe, to explain this contradiQtions.. (0181
 
 Fux legiſlators of China lad two objects in ob; ;
 
 | they were deſirous that the people ſhould be ſub-
 
-miihye and peaceful, and that they ſhould likewiſe be laborious: and induſtrious. By the nature of the ſcil and climate, their ſubſiſtence is very pre: . .Cariousz nor can it be any other ay n ook by induſtry and labour. n Waun every one obeys, and every one is em ·
+miihye and peaceful, and that they ſhould likewiſe be laborious: and induſtrious. By the nature of the ſcil and climate, their ſubſiſtence is very pre: . .Cariousz nor can it be any other ay n ook by induſtry and labour. n
+Waun every one obeys, and every one is em ·
 
 ployed, the ſtate is in a happy ſituation. It is ne-
 
@@ -5775,7 +6027,8 @@ reſtrain it. Every thing has been forbidden, when acquired by acts of violence;
 
 ted, when obtained by artifice or labour. Let us
 
-not then compare the morals of China with thoſe of Europe. Exery one in China is obliged to be attentire to what will be for hib advantage; if the cheat has been watchful over his own intereſt, he who is the dupe ought to be attentive to his. At
+not then compare the morals of China with thoſe of
+Europe. Exery one in China is obliged to be attentire to what will be for hib advantage; if the cheat has been watchful over his own intereſt, he who is the dupe ought to be attentive to his. At
 
 are ſuffered to deceive.
 
@@ -5783,7 +6036,8 @@ _ ot; * . :
 
 CHAP. XXI.
 
-Haw the Lowe, vc cught 8 Relation to: Man-L 1965446 PO es!
+Haw the Lowe, vc cught 8 Relation to: Man-
+L 1965446 PO es!
 
 | * is hn 8 1 which thus con-
 
@@ -5865,7 +6119,8 @@ q * * L *Y
 
 . * 4 # 8 < . * i 7
 
-ol -. : . * = — K 4 7 - * * * * \ „ c 7 e 1 2 WET OO 3 "of ; , <A FAD * "BL "SY; * , 0 OUT S G 4 3 * j *. 3 R F 1 has ; th " 8 ann . Y 28 TY * ; 38 — * \ < ; * *
+ol -. : . * = —
+K 4 7 - * * * * \ „ c 7 e 1 2 WET OO 3 "of ; , <A FAD * "BL "SY; * , 0 OUT S G 4 3 * j *. 3 R F 1 has ; th " 8 ann . Y 28 TY * ; 38 — * \ < ; * *
 
 0 r 1
 
@@ -5876,7 +6131,8 @@ ol -. : . * = — K 4 7 - * * * * \ „ c 7 e 1 2 WET OO 3 "of ; , <A FAD * "BL 
 D e
 | Continuation of the ſame ahr.
 
-HE haus which gave the right ef tutelage to the mother, were moſt attentiye to the pries of the infant's perſon; thoſe which granted it to the next heir, were moſt attentive to the preſervation of the eſtate. When the manners of à people are corrupted, it is much better to give che tutelage to the mother. Amongſt thoſe whoſe laws confide in the manners of the ſubjects, the guardianſhip is granted either to the next heir, or to the mother, and ſometimes to both. ea Bib Ir we reflect on the Roman laws, we ſhall find that the ſpirit of theſe was agreeable to what I have advanced. At the time when the laws of the twelve cables were made, the manners of the Romans were moſt admirable. The guardianſhip was given to the neareſt relation of the infant; from a conſideration that he ought to have the trouble of the tutelage, who might enjoy the advantage of 3 the inheritance. They did not imagine the life of the heir in danger, though it was put into a perſon's hands who would reap a benefit by his death. But when the manners of Rome were altered, her legiſlators changed their conduct. If in the pupillary ſubſtitution, ſay Caius ® and Juſtinian , the teſtator is afraid, that the ſubſtitute will
+HE haus which gave the right ef tutelage to the mother, were moſt attentiye to the pries of the infant's perſon; thoſe which granted it to the next heir, were moſt attentive to the preſervation of the eſtate. When the manners of à people are corrupted, it is much better to give che tutelage to the mother. Amongſt thoſe whoſe laws confide in the manners of the ſubjects, the guardianſhip is granted either to the next heir, or to the mother, and ſometimes to both. ea Bib
+Ir we reflect on the Roman laws, we ſhall find that the ſpirit of theſe was agreeable to what I have advanced. At the time when the laws of the twelve cables were made, the manners of the Romans were moſt admirable. The guardianſhip was given to the neareſt relation of the infant; from a conſideration that he ought to have the trouble of the tutelage, who might enjoy the advantage of 3 the inheritance. They did not imagine the life of the heir in danger, though it was put into a perſon's hands who would reap a benefit by his death. But when the manners of Rome were altered, her legiſlators changed their conduct. If in the pupillary ſubſtitution, ſay Caius ® and Juſtinian , the teſtator is afraid, that the ſubſtitute will
 
 lay any fnares for the pupil, he — leave bogs vul- ©
 
@@ -5970,7 +6226,8 @@ cient manners { and cuſtoms of the Romans. It
 
 placed in the number of theſe cauſes the behaviour of a buſband q who beat his wife, in a manner that diſgraced the character ofa free-born woman. This
 cauſe was omitted in the following laws |}: for their
-manners, in this reſpect, had undergone a change; the eaſtern cuſtoms having baniſhed thoſe of Europe. The firſt eunuch of the empreſs, wife- to Juſtinian II. threatened her, fays the hiſtorian, to
+manners, in this reſpect, had undergone a change; the eaſtern cuſtoms having baniſhed thoſe of Europe. The firſt eunuch of the empreſs, wife- to
+Juſtinian II. threatened her, fays the hiſtorian, to
 
 chaſtize her in the ſame manner as children are
 - puniſhed at ſchool. Nothing but eſtabliſhed man-
@@ -6000,7 +6257,8 @@ Log, and character of a Nation.”
 
 "B's 4
 
-a part of their liberty. 5 I rave. ſpoken in tlie eleventh Book "of a free
+a part of their liberty. 5
+I rave. ſpoken in tlie eleventh Book "of a free
 
 people, and have given the principles of their con-
 
@@ -6035,7 +6293,8 @@ of their ſervitude, thoſe of a free People are |
 
 5 eee eee
 
-5 COP CC s * 4 * FR 0
+5 COP CC s * 4 *
+FR 0
 
 + PE 9
 = *
@@ -6089,7 +6348,8 @@ Tus prince is here in the ſame caſe with a private perſon, and againſt the o
 = prudence, is often obliged to give his confidence
 
 to thoſe who have moſt offended him, and to diſ- grace the men who have beſt ſerved him: he does that by neceſſity which other ſovereigns do by choice.
-As we are afraid of being deprived of the bleſ- Gng we already enjoy, and which may be diſguiſ- ed and miſrepreſented to us; and as fear always _ enlarges objects; the people are uneaſy under fuch
+As we are afraid of being deprived of the bleſ-
+Gng we already enjoy, and which may be diſguiſ- ed and miſrepreſented to us; and as fear always _ enlarges objects; the people are uneaſy under fuch
 
 a ſituation, and believe themſelves in danger, even
 
@@ -6182,7 +6442,8 @@ n
 
 1
 
-ae Eds os a . df Js , Me 5 1 N e 88 * rene TIT A . \ L \ 7 "7 "os n [ 2 e ASS. * . v2 : 7 e 9 oy i b * 7 o c * * * * . is
+ae Eds os a . df Js , Me 5
+1 N e 88 * rene TIT A . \ L \ 7 "7 "os n [ 2 e ASS. * . v2 : 7 e 9 oy i b * 7 o c * * * * . is
 
 136 THE SPIRIT , BOOK XIX.
 government. For a revolution formed by liberty, |
@@ -6276,13 +6537,18 @@ whom it is willing to favour with an. advantageous cammerce, it enters into ſuc
 
 FU A CET RARE PINES.
 
-1 70 THE SPIRIT BOOK XIX, Ix a ſtate, where on the one hand the opulence is extreme, and on the other the taxes are exceſſive, they are hardly able to live on a ſmall fortune without induſtry: Many, therefore, under a pretence cf travelling, or of health, retire from amongſt them, and go in ſearch of plenty, even to the countries of
+1 70 THE SPIRIT BOOK XIX,
+Ix a ſtate, where on the one hand the opulence is extreme, and on the other the taxes are exceſſive, they are hardly able to live on a ſmall fortune without induſtry: Many, therefore, under a pretence cf travelling, or of health, retire from amongſt them, and go in ſearch of plenty, even to the countries of
 very. |
-A TRADING nation has a vaſt number of little particular intereſts; it may then, injure or be injured a great number of ways. 'Thus it becomes immoderately jealous, and is more afflicted at the Proſperity vf others, than it rejoices at its wn.
+A TRADING nation has a vaſt number of little particular intereſts; it may then, injure or be injured a great number of ways. 'Thus it becomes immoderately jealous, and is more afflicted at the
+Proſperity vf others, than it rejoices at its wn.
 An its laws, otherwiſe mild and eaſy, may be ſo rigid with regard to the trade and navigation carried © on with it, that it may ſeem to trade id
 - Ty this nation ſends der aided; ir TI 1a ·
 ther be to extend its commerce than its dominion.
-As men are fond of introducing into other plades what they have eftabliſhed amongſt themſelves, they have given the people of the colonies their dyn form of government; and this government carrying proſperity along with it, they have raiſed ** nations in the foreſts 10 were ſent to inha-Se 527) Havinc Gay ſubdued a de ü nation, which by its ſituation, the goodneſs of its ports, and the nature of its products, inſpires it with jealouſy, though it has gi ven this nation its own laws, yet it holds it in great dependence: the ſubjects there are free and the ſtate itſelf in ſlavery. 7 TAE vanquiſtſed ſtate has an excellent civil government, but is oppreſſed by the law of nations;
+As men are fond of introducing into other plades what they have eftabliſhed amongſt themſelves, they have given the people of the colonies their dyn form of government; and this government carrying proſperity along with it, they have raiſed ** nations in the foreſts 10 were ſent to inha-
+Se 527)
+Havinc Gay ſubdued a de ü nation, which by its ſituation, the goodneſs of its ports, and the nature of its products, inſpires it with jealouſy, though it has gi ven this nation its own laws, yet it holds it in great dependence: the ſubjects there are free and the ſtate itſelf in ſlavery. 7
+TAE vanquiſtſed ſtate has an excellent civil government, but is oppreſſed by the law of nations;
 Tybry LA re by dier gg on the N and
 
 .
@@ -6297,7 +6563,8 @@ in wars at land, "VE not „ ok thoſe M fea. Fee
 
 Tux empire of the fea has eel 5
 | who have enjoyed it a natural pride; becauſe think-
-ing themſelves capable of extending their infults wherever they pleaſe, they 01:4, gar that ere 69a er is as boundleſs as the vovan. * i 1 Ts nation has a great imduener in whe: ars
+ing themſelves capable of extending their infults wherever they pleaſe, they 01:4, gar that ere 69a er is as boundleſs as the vovan. * i 1
+Ts nation has a great imduener in whe: ars
 
 "of its neighbours; for as its power is not employed in conqueſts, its friendſhip is more courted, and its reſentment more feared, than could naturally be
 expected from the inconſtancy” of its err |
@@ -6321,7 +6588,8 @@ Bxsipzs, as they would a rok manner be an |
 
 LY
 
-r * r 2 * 4 8 * Lad + 8 8 " wn ate / * * PTY "2; fy 9 * I 8 ky * & "gs . 1 0
+r * r 2 * 4 8 * Lad + 8 8 " wn ate / * * PTY "2; fy 9 * I 8 ky * &
+"gs . 1 0
 
 * N nn R * ; ” xs
 2 2 9 3 * 3. oh * - dal $a * TO 8
@@ -6357,9 +6625,12 @@ Ir amongſt the different 1 there is one that has been attempted to be eſtabli�
 —
 
 r
-4 * p a * * * a r 0 — bs INS 1 n * * +4644 Le 7 ö N ju — 828 — — ated" ove b V,< 3 = LL U 2 3 Tr N ä * N ©: N ** N * * 15 F 2 VE 4 * 10 Tom _ 8 Os P - -
+4 * p a * * * a r 0 — bs
+INS 1 n * * +4644 Le 7 ö N ju — 828 — — ated" ove b
+V,< 3 = LL U 2 3 Tr N ä * N ©: N ** N * * 15 F 2 VE 4 * 10 Tom _ 8 Os P - -
 
-CHAP. XXVII. Of Laws 89 14 judge of things by the appendages we join with them, it could never preſent itſelf to _ mind an Why nes 1 with the idea of liberty.
+CHAP. XXVII. Of Laws 89 14 judge of things by the appendages we join with them, it could never preſent itſelf to _ mind an
+Why nes 1 with the idea of liberty.
 | Tux laws againſt thoſe who. - rofeſsthis religion
 | - could not howeyer be of the ſanguinary kind; for
 | libertycan never infli&t ſuch puniſhments: but they
@@ -6371,7 +6642,8 @@ citizens may have more. Therefore inſtead of a ſeparation, they have choſe ra
 L | Tun en not being FO to protect .
 1 nor to be protected by it, only ſeek to perſuade: 71 their pens, thgrefore, furniſh us with excellent works in proof of a revelation, and of ns N of
 the Supreme Being. |
-Yer the ſtate prevents 'the fnting of their demblies, and does not ſuffer them tocorrect their own abuſes; it chuſes thus, through a caprice · of liber · ty, rather to leave their reformation imperfect, than to ſuffer theelergy to be the reformers. _ Trosk dignities which make a Gandamental part of the conſtitution are more fixed than elſewhere; but, on the other hand, the great in this country of liberty are nearer upon a level with the people; their ranks are more ee and ow: perſons 'more confounded.
+Yer the ſtate prevents 'the fnting of their demblies, and does not ſuffer them tocorrect their own abuſes; it chuſes thus, through a caprice · of liber · ty, rather to leave their reformation imperfect, than to ſuffer theelergy to be the reformers. _
+Trosk dignities which make a Gandamental part of the conſtitution are more fixed than elſewhere; but, on the other hand, the great in this country of liberty are nearer upon a level with the people; their ranks are more ee and ow: perſons 'more confounded.
 As thoſe who awd have a power mhish, i in
 
 * *
@@ -6411,7 +6683,8 @@ their own advantage of the folly of the great.
 
 Mx x are leſs eſteemed for frivolous; talents and attainments, than for eſſential qualities; and of this. kind there are but two, riches, and perſonal merit.
 
-Tx x enjoy a ſolid luxury, founded not on the eds of vanity, but on that of. real wants; they aſk bing: of nature hut what nature can be-2 N
+Tx x enjoy a ſolid luxury, founded not on the eds of vanity, but on that of. real wants; they aſk bing: of nature hut what nature can be-
+2 N
 
 - Tae rich enjoy a * e e and
 yet have no reliſh for frivolous amuſements; thus many having more wealth than opportunities of expence, employ it in a fantaſtical manner: in this nation they have more judgment than taſte.
@@ -6440,7 +6713,8 @@ aS * 2 9 4
 
 K « * * = 8 4 Sn a 4 * ak * * „ . 4 ea as „ W : ö — n we * ” ot . * * = 5
 
-LW cn4ay.xxvii. OF LAWS. 143 1 FTney are therefore modeſt, that is, timid, and this
+LW cn4ay.xxvii. OF LAWS. 143 1
+FTney are therefore modeſt, that is, timid, and this
 
 timidity conſtitutes their virtue; whilſt the men, without a taſte for gallantry, plunge themſelves in-
 
@@ -6485,7 +6759,8 @@ As no ſubject fears another, the whole nation is
 
 -
 
-4 — 1 Rl P 3 ” —_— — * Pr a. tl Re 2 Dre N Ger CIRC a
+4 — 1 Rl P 3 ” —_— — * Pr a. tl Re
+2 Dre N Ger CIRC a
 
 *
 
@@ -6504,7 +6779,8 @@ Bor as theſe men, who are den ſo boa, live much by themſelves, they are gener
 
 ten ſee them behave for a conſiderable time with
 
-an odd mixture of pride and ill. placed ſhame. ' Tux character of the nation is more particular-
+an odd mixture of pride and ill. placed ſhame. '
+Tux character of the nation is more particular-
 
 bed diſcovered in their literary performances, in
 
@@ -6545,7 +6821,8 @@ o :
 
 char. R Te...
 
-o · -o ·o· u · o · o·o· o · O B O © K XX.
+o · -o ·o· u · o · o·o· o · O
+B O © K XX.
 
 N Laws with reſpett to — con ſidered in its . Nature and 9
 
@@ -6553,7 +6830,8 @@ N Laws with reſpett to — con ſidered in its . Nature and 9
 
 —
 
-. ' 3 - 4 0 x „ 5 & D 8 ; 4 { bt + 4; þ * N : » 93 Sys } G * — * 75 * . : ; I 7 S<
+. ' 3 - 4 0 x „ 5 & D 8 ; 4 { bt + 4; þ * N : » 93 Sys }
+G * — * 75 * . : ; I 7 S<
 * » y ;
 4 3 9 2 "i F + 34 | 5 Fas Co
 »
@@ -6570,7 +6848,8 @@ e 123 cure tee 26 the TE K prejudices ; ; for it is almoſt a general rule, that
 
 wherever we find agreeable manners, there commerce is in a flouriſhing condition; and that where- 93 ever there is commerce, there we meet wich a ·
 
-greeable manners. dl ES ag La r us not wonder. then, if KO manners, are
+greeable manners. dl ES ag
+La r us not wonder. then, if KO manners, are
 
 now leſs ſavage. than formerly. Com: merce has e- . 1 very where diffuſed a knowledge of the mannes  _I of all nations; theſe are compared one with ano- _ ther, and from this RY reſult the ee 2 19
 
@@ -6587,7 +6866,10 @@ Vor. W 1
 
 A 1 — I q ” 25 * 444 "=? 8 7 2 92 — Fae W «zz
 
-R * 5 © a Bag, 1 X % N * * E a 7% 435 TH
+R * 5
+© a Bag, 1
+X % N * *
+E a 7% 435 TH
 
 248 THE SPI * 1 T BOOK XX. :
 ſubject of Plato's complaints : "and we daily ſec, that they poliſh and reſine che moſt barbarous.
@@ -6596,7 +6878,8 @@ CHA P. II.
 a ? 8 > a « : * 1
 ; eng * = . f 1 N ; |
 8 * * | „ 2 92 : * La 24 : , 4k 4
-" Of the Spirit of Commerce. Oo © Ya. 7 4 « be D 54 4 . 39 {14 5 = N a I 4 * dns
+" Of the Spirit of Commerce. Oo © Ya. 7 4 « be
+D 54 4 . 39 {14 5 = N a I 4 * dns
 
 EACE. is:the natural effect of trade. Two
 
@@ -6604,7 +6887,8 @@ nations who traffic with each other become
 
 _ reciprocally dependent; for if one has an intereſt in
 
-buying, the other has an intereſt in ſelling; and #lius their union is founded on their mutual 872 80 ſtties. 15 „ Bur if the ſpirit * commerce unites natich Is, ie does not in the ſame manner unite individuals.
+buying, the other has an intereſt in ſelling; and #lius their union is founded on their mutual 872 80 ſtties. 15 „
+Bur if the ſpirit * commerce unites natich Is, ie does not in the ſame manner unite individuals.
 We ſee, that in + countries where the people move only by the ſpirit of commerce, they make A traf-_ fic of all the humane, all the moral virtues:. the hs triffing things, thoſe which humanity. would 1 are there done, or there eee "only for
 1. ſpirit of trade pe in che mind of |
 man a certain ſenſe of exact juſtice, oppolite, on the one hand to robbery, and on the other tothoſe moral virtues which forbid « our always adhering 1 rigidly to the rules of private intereſt, and ſuifer us ts neglect this for the advantage of others. .
@@ -6650,7 +6934,8 @@ y Le mak ber fort, Amar bit Dx mark Gem 1
 KS?
 
 * * +
-4 . + * f 7 p 5 \ * } * " -
+4 . + * f 7 p 5 \ * } *
+" -
 * .
 — —
 * „
@@ -6690,14 +6975,16 @@ ment. In a monarchy it is commonly found- - ed on luxury; and though it be alſo
 
 -
 
-"OPT 65 47 1 heh "OM Mh 2 \
+"OPT 65 47 1 heh
+"OM Mh 2 \
 
 K * n *
 * I e F .
 
 .
 
-CAPs Av. * OF. LA W 149 Nor but that the moſt noble enterpriſes are compleated alſo in thoſe ſtates, which ſubſiſt by oconomical commerce: they have even an intrepi-
+CAPs Av. * OF. LA W 149
+Nor but that the moſt noble enterpriſes are compleated alſo in thoſe ſtates, which ſubſiſt by oconomical commerce: they have even an intrepi-
 
 dity, not to be found in monarcbies. 4 reaſon is this. ;
 On x branch. of commerce leads to another, the fmall to the moderate, the moderate to the great; thus he who has. gratifiec his: deſire, of gaining a little, raiſes bimfelf to a ſituation, in which! 5
@@ -6758,11 +7045,14 @@ S > \ $ £ |
 ; By n
 0 0
 
-. Of... Netons. that have entered into an ; eronomical 1 Commerce... * Ar 8 retreat in 7 midſt of a ſtormy ſea; Marſcilles,. a harbour Which all the winds, the ſhelves of the fea, / the diſpolitionof the coaſts, point out for a land-
+. Of... Netons. that have entered into an ; eronomical
+1 Commerce... *
+Ar 8 retreat in 7 midſt of a ſtormy ſea; Marſcilles,. a harbour Which all the winds, the ſhelves of the fea, / the diſpolitionof the coaſts, point out for a land-
 | ing place, became frequented by mariners: while -
 the barrenneſs e of the adjacent country determined the citizens to an ceconomical commerce. It was neceſſary that they ſhould be Jaborious, to fup- ; ply what nature had refuſed;.. that they ſhould be juſt, in order to live among, barbarous nations, from whom they were to derive their proſperity. 'E that they ſhould be moderate, to the end that they
 might always taſte the ſweets of a tranquil. govern- |
-ment; in ſhort, that they ſhould be frugal in their manners, to ena le them to blaſt by trade, A Eb trade the ory. certain, as it was leſs ad 8 ous.
+ment; in ſhort, that they ſhould be frugal in their manners, to ena le them to blaſt by trade, A
+Eb trade the ory. certain, as it was leſs ad 8 ous.
 Mm . Wx every where. & violence and oppreſſion |
 give birth to a commerce founded on c οom9ν. while men are conſtrained to take refuge in-marſhes, in illes, in the ſhallows of the ſea, and even on 1
 2 themſelyes. Thus it was that Tyre, Venice, | 4
@@ -6780,7 +7070,8 @@ Thus, when the Dutch were almoſt the only nation that carried on the trade from
 
 North of Europe ; the French wines, which they
 
-imported to the North, were in ſome meaſure 2 2 n or my e URI re E r bs e fact, — en are many kinds of merchandize in-Holland, which, though imported from afar;: felk for very little more than they eoſt upon the fpot. They account for it thus: a captain wha has ooeaſion to ballaſt his ſhip, will load it with marble; if. he wants wood for ſtomage, he will buy it; and provided he loſes nothing by the bargain, he will think himſelf W l Thus it is that nn has its quarries andi
+imported to the North, were in ſome meaſure 2 2 n or my e URI re E r bs e fact, — en are many kinds of merchandize in-Holland, which, though imported from afar;: felk for very little more than they eoſt upon the fpot. They account for it thus: a captain wha has ooeaſion to ballaſt his ſhip, will load it with marble; if. he wants wood for ſtomage, he will buy it; and provided he loſes nothing by the bargain, he will think himſelf W l
+Thus it is that nn has its quarries andi
 
 foraſta. 4 * dir Erin 21 32 NKirngoi AG [3 -.
 
@@ -6853,7 +7144,8 @@ In what manner. the * — has been
 ſemetimas — |
 + Art a he Þ 24 4
 
-N pag kingdoms, laws hays e made waſth . proper to humble the ſtates that have entered: into the œgDοOMmical commerce. Ther have forbid their importing any merchandizet except the product of their reſpectiye countries, and have allowed them to traffic only in vellels. built in the : kingdom to which . they bro it their commodities: 2 Ir is. necefſary that the kingdom which impoſes. 1 theſe laws ſhould itſelf be able caſily to engage in "i commerce; otherwiſe it will, at leaft, be an equal! fufferer. It is muck more a to trade - with a commercial nation, whoſe profits are moderate, and who are rendered in ſome manner dependent by the affairs of commerce; with a nation, whoſe larger views, and whoſe extended trade, enables them to diſpoſe: of their ſuperſluous merchandizes; with a wealthy nation, who can take off many of their commodities, and make them a quick» er return, in ſpecie; with a nation under a kind
+N pag kingdoms, laws hays e made waſth . proper to humble the ſtates that have entered: into the œgDοOMmical commerce. Ther have forbid their importing any merchandizet except the product of their reſpectiye countries, and have allowed them to traffic only in vellels. built in the : kingdom to which . they bro it their commodities: 2
+Ir is. necefſary that the kingdom which impoſes. 1 theſe laws ſhould itſelf be able caſily to engage in "i commerce; otherwiſe it will, at leaft, be an equal! fufferer. It is muck more a to trade - with a commercial nation, whoſe profits are moderate, and who are rendered in ſome manner dependent by the affairs of commerce; with a nation, whoſe larger views, and whoſe extended trade, enables them to diſpoſe: of their ſuperſluous merchandizes; with a wealthy nation, who can take off many of their commodities, and make them a quick» er return, in ſpecie; with a nation under a kind
 | of neceſſity to be faithful, pacific from principle,
 and that ſeeks * in, and not to conquer; it is much better, I ſay, to trade with ſuch a nation, than wich others, their conſtant rivals, who vill n. ne-
 
@@ -6871,8 +7163,10 @@ a 4 8 | *
 en r. M.
 5 ef the Prebivition of Commerce. -
 
-NTT THEIR T is a true maxim, chat one nation ſhould ne - 2 ver exchide another from trading with it, except for very great reaſons. The Japaneſe trade only with o nations, he Chineſe and the Dutch.
-The Chineſe 'gain a thouſand per cent. upon ſugars, ang ſometimes as much by the goods they take in exchaſlge.” The! Dutch make nearly the fame profits. "Every nation that acts upon Japaneſe principles, muſt neceſſarily be deceived ; for It is competition which ſets a juſt value on merchandizes, and” eſtabliſhes the relation 'berweerr
+NTT THEIR
+T is a true maxim, chat one nation ſhould ne - 2 ver exchide another from trading with it, except for very great reaſons. The Japaneſe trade only with o nations, he Chineſe and the Dutch.
+The Chineſe 'gain a thouſand per cent. upon ſugars, ang ſometimes as much by the goods they take in exchaſlge.” The! Dutch make nearly the fame profits. "Every nation that acts upon Japaneſe principles, muſt neceſſarily be deceived ; for
+It is competition which ſets a juſt value on merchandizes, and” eſtabliſhes the relation 'berweerr
 ...
 Mocn Jeſs "Oy a Pr fo thy fel ee an obligation of ſelling its manufactures only to a ſingle nation, under a pretence of their taking all at à certain price. The Poles in this manner diſ- ” poſe- -of their corn to the city of Dantzick; and ſeveral Indian princes have made a contract of the fame nature for their ſpices with the Dutch *.
 Theſe agreements ate proper only for a poor nation, whoſe inhabitants are content to forego the hopes of enriching themſelves, provided they can be ſecure of a certain ſubſiſtence; or for nations, whoſe ſtavery conſiſts either in renouncing the ufe of thoſe things which nature has given them, or in being FER to ſubmit- to a r d 11421 com-
@@ -6891,12 +7185,14 @@ N r ö
 — k 5 — A a + . 4
 
 GAP. OF, LAWS uf ;
-An Inſtitution. adopted to economical Commerce. 4 N ſtates that carry on an e commerce, they have luckily eſtabliſhed. banks, which, by 3 their. credit,, have formed a new kind of wealth; q
+An Inſtitution. adopted to economical Commerce. 4
+N ſtates that carry on an e commerce, they have luckily eſtabliſhed. banks, which, by 3 their. credit,, have formed a new kind of wealth; q
 
 but it would be quite wrong to introduce. them 4 into governments, whoſe commerce is. founded: only in luxury, The erecting: of banks in coun-- 3 tries governed by an abſolute ſovereign, ſuppoſes- _ money on the one ſide, and on the other power: 1 chat is, on the one hand, the means of. procuring every thing, without any power; and. on the other, the power, without any means of procuring at all.
 In a government of this kind, none but the prince 4
 ever had or can have a treaſure; 3. and wherever | 1
-there is one, it no ſooner becomes great, than. it. becomes the treaſure of the monarch. 3 Fon the ſame reaſon, all aſſociations of mer--— chants, in order to carry on a particular commerce, are ſeldom proper in abſolute governments. The deſign of theſe companies is to give the wealth of prixyate perſons the weight of public riches. Bug in thoſe governments, this weight can be four. d only i in the prince. Nay, they are not even always. proper in ſtates. engaged in economical commerce: for if the trade. be not ſo great as to ſurpaſs the =
+there is one, it no ſooner becomes great, than. it. becomes the treaſure of the monarch. 3
+Fon the ſame reaſon, all aſſociations of mer--— chants, in order to carry on a particular commerce, are ſeldom proper in abſolute governments. The deſign of theſe companies is to give the wealth of prixyate perſons the weight of public riches. Bug in thoſe governments, this weight can be four. d only i in the prince. Nay, they are not even always. proper in ſtates. engaged in economical commerce: for if the trade. be not ſo great as to ſurpaſs the =
 
 FRO o - by 4
 * SES IS
@@ -6910,7 +7206,8 @@ management of particular perſons, it is: much bet: I ter to leave it open, than
 to reſtrain the üben of comm ere. Mi
 | COLL 4 <2 I
 | ; 1 2 5 ; a
-; 1 G. 6 4 P $4 f . 1 : '
+; 1 G. 6 4
+P $4 f . 1 : '
 
 — — — RR — - — 2 —— ——— 2 „ ¶ n 0
 
@@ -7051,9 +7348,11 @@ An. ordinance like, this cannot, I believe, find a precedent i in any laws. but 
 
 ——
 
-een 0 H # P. XV. EF "Y "of fixing the P erſons of Merchants.
+een 0 H # P. XV. EF "Y
+"of fixing the P erſons of Merchants.
 
-soren 7 made a law, that the Athenians (CI fhoutd no longer ſeize the body for civil debts.
+soren 7 made a law, that the Athenians
+(CI fhoutd no longer ſeize the body for civil debts.
 This law he received from Egypt. It had been made by Boccorit, and renewed by Seo at pads . Publiſhed at Cadiz, in March 1 740
 
 + Plutarch in his . e
@@ -7062,7 +7361,8 @@ This law he received from Egypt. It had been made by Boccorit, and renewed by Se
 hs" :
 2 15
 
-CHAP, XVI, i OF: L'a Wis. * 169 Tears law is extremely good; with regard to the generality of civil * affairs; but there is ſufficient reaſon for its not being obſerved in thoſe of commerce. For, as merchants are obliged to entruſt large ſums, often for a very ſhort time, and to
+CHAP, XVI, i OF: L'a Wis. * 169
+Tears law is extremely good; with regard to the generality of civil * affairs; but there is ſufficient reaſon for its not being obſerved in thoſe of commerce. For, as merchants are obliged to entruſt large ſums, often for a very ſhort time, and to
 pay money as well as to receive it, there is a ne- |
 ceflity, that the debtor ſhould always fulfil his engagements at the time prefixed; and hence it becomes neceſſary to lay a conſtraint on his perſon.
 In affairs relating to common civil contracts, the law ought not to allow the ſeizure of the per-ſon ;, becauſe the liberty of one citizen is of greater importance to the public, thar the eaſe or pro-ſperity of another. But in conyentions derived from commerce, the law ought to conſider , the public proſperity, as of greater importance than the liberty of a citizen; which, however, does not hinder the reſtrictions and limitations that huma-
@@ -7093,7 +7393,8 @@ A THE r 1 R N 1
 1 IOE 0 H . XVII.
 A Law 1
 
-1 HE Rhodians went further. _ Sextus Empiricus $ obſerves, that among thoſe people, could not be excuſed from paying his fa-Kt debts, by renouncing the ſucceſſion. This. law of Rhodes was calculated for a republic, founded on commerce. Now I am inclined to think, that reaſons drawn from commerce itſelf ſhould make this limitation, that the debts contraſted by the father, ſince the ſon's entering into commerce,, ſhould not affect the eſtate or property acquired by the latter. A merchant ought never to be ignorant of his obligations, and to ſquare. his, conduct
+1 HE Rhodians went further. _ Sextus Empiricus $ obſerves, that among thoſe people, could not be excuſed from paying his fa-
+Kt debts, by renouncing the ſucceſſion. This. law of Rhodes was calculated for a republic, founded on commerce. Now I am inclined to think, that reaſons drawn from commerce itſelf ſhould make this limitation, that the debts contraſted by the father, ſince the ſon's entering into commerce,, ſhould not affect the eſtate or property acquired by the latter. A merchant ought never to be ignorant of his obligations, and to ſquare. his, conduct
 | F Je and preſent 1 5
 
 7 . XVI.
@@ -7116,7 +7417,10 @@ Tu us in a trading Gty, there are fewer judges, and more be TY
 
 $79 1 Patt ene
 
-LO "ec . Are 15 18 VL) TORR Ys H A mx. 11 "That e Prince eie e v are inf is "Commerce. 1 acre eds
+LO "ec . Are 15
+18 VL) TORR Ys H A mx. 11
+"That e Prince eie e v are inf is
+"Commerce. 1 acre eds
 
 HEOPHILUS + ſeeing a veſſel laden with
 
@@ -7129,7 +7433,8 @@ might have added, who ſhall fet bounds to us, if we monopolize, all to ourſelv
 
 more unjuſt than we: che people have ſome confidence in our juſtice, they will have none in our opulence: all theſe numerous taxes, the dee * their ante, are evident Proofs of ours.” MN
 
-— # — 4 s of 11711 "I 5 wo 1 4
+— # — 4 s of
+11711 "I 5 wo 1 4
 
 1 wren e LN I 462 EX 010 nv 0 ö $65 ra en
 
@@ -7153,14 +7458,17 @@ FRY |
 
 . of the fame Sujen, | &
 
-1 EN the Portugueſe. and Caſtilians bore Y . fray in the Eaſt- Indies, commerce ha ſuch opulent branches, that the ir Princes did. not fail to ſeize them. This 7 had, their Ettlements in thoſe parts of the world.
+1 EN the Portugueſe. and Caſtilians bore
+Y . fray in the Eaſt- Indies, commerce ha ſuch opulent branches, that the ir Princes did. not fail to ſeize them. This 7 had, their Ettlements in thoſe parts of the world.
 
 TRR vice-roy of Goa granted Selußre priviſeges to particular perſons. The people bad no confidence in theſe men; and the commerce declined, by the continual change of thoſe to whom it was intruſtedʒ no body took care to improve it, os to leave it entire to his ſucceſſor. In a word, the profit centered in a few hands, and was not ſuf-
 | n extended. |
 
-=20©> 3101934 0 1 4 P. *. 1 "of the Commerce of the Nobility in 4 Morel, by” 4 1 pn A. Ax, 8 7.
+=20©> 3101934 0 1 4 P. *. 1
+"of the Commerce of the Nobility in 4 Morel, by” 4 1 pn A. Ax, 8 7.
 
-N a 88 government, it is . to the ſpirit of commerce, that any of the nobilif ty ſhould be merchants. - 75is, ſaid the Emperors t Honorius and Theodoſius, wayld be hurtful to ci-
+N a 88 government, it is . to the ſpirit of commerce, that any of the nobilif ty ſhould be merchants. - 75is, ſaid the Emperors t
+Honorius and Theodoſius, wayld be hurtful to ci-
 
 ties; and would remove the facility f buying ang ſelling, between the merchants and the. Plebeians.
 Ix is contrary to the ſpirit of monarchy, to admit the nobility into commerce. The cuſtom of allowing the nobility of England to trade, is one of thoſe things which has there moſtly contributed. to weaken the monarchical government. -
@@ -7173,7 +7481,8 @@ ch. * a
 
 70 FP. i a W s.
 
-. 1 LY ** Nin, : 7 2
+. 1 LY **
+Nin, : 7 2
 
 0 H P. ** e
 
@@ -7186,7 +7495,8 @@ tage to trade. The practice of this country is en
 tremely wiſe; merchants are not nohles, though they may become ſo: they bave the hopes of obtaining a degree of nobility, unattended with i its actual inconveniencies. There is no ſurer way of being advanced aboxe their profeſſion, than to ma-
 nage it well, or with ſueceſs; the canſcquange.of |
 which i is commonly an affluent fortune.
-Laws which oblige. every. one to continue in his profeſſion, and to devolve it to his children, neither are Nor. can be of uſe in any but. deſpotic kingdoms; where. no body either. n n. wo. have emulation... 128 104 8 LE T none ſay, that. every © one 3
+Laws which oblige. every. one to continue in his profeſſion, and to devolve it to his children, neither are Nor. can be of uſe in any but. deſpotic kingdoms; where. no body either. n n. wo. have emulation... 128 104 8
+LE T none ſay, that. every © one 3
 
 ter in his profeſſion, when he cannot change it for
 
@@ -7241,14 +7551,16 @@ wanting all, could acquire nothing; therefore it would be much better for the in
 
 have the leaſt commerce with any nation upon
 
-earth; for commerce, in theſe wenne mult neceffarily lead them to poverty: eee A COUNTRY that always exports fewer Manu factures or commodities than it receives, will ſoon find the balance ſinking; it will receive leſs and
+earth; for commerce, in theſe wenne mult neceffarily lead them to poverty: eee
+A COUNTRY that always exports fewer Manu factures or commodities than it receives, will ſoon find the balance ſinking; it will receive leſs and
 leſs, until falling into extreme poverty, it will re- |
 ceive nothing at all. |
 | Int trading countries, the ſpecie which ſuddenly
 vaniſhes ſoon returns; becauſe thoſe nations that have recei red it, are its debtors: but it never re-
 
 * - n * bo ” " * * > & 7 , a r 5 r % , : 8 n
-Ac. oi * 1 $a 2 * 5 A ad * * oY AE 4d a CT OY. 3 IS e ry ba 6 tac CI ona. + + 8 ws __ Ws EY 5 So * F R * N * 9 N a s ING Y $6 7 *Y NS, * P s 9 12 5. 7 8 * * 1 5 y 82 T2 7 F * * » 22 o * Y *
+Ac. oi * 1 $a 2 * 5 A ad * * oY AE 4d a CT OY. 3 IS e ry ba 6 tac CI ona. + + 8 ws __ Ws EY 5 So * F R * N * 9 N a s ING Y $6 7 *Y NS, * P s 9 12 5. 7 8 * * 1 5 y 82 T2 7 F * * » 22 o *
+Y *
 
 166 THE Sir Sof Xx.
 turns into thoſe ſtates of which we have juſt been ſpeaking, eg * 5 e en it owe. them nothing. je!
@@ -7262,7 +7574,8 @@ menſe expence in providing clothes; the great, who are always fond of luxury, n
 
 LE r us next nder Japan. The vaſt quan-
 
-< . 3 5 4 "OP * % K K . N ed Py * * * * = , r
+< . 3 5 4 "OP * % K K . N ed
+Py * * * * = , r
 * A * , *\
 
 tity of what they receive, is the cauſe of the vaſt
@@ -7313,11 +7626,13 @@ It is not ſuch people as have a' ſufficiency within themſelves, but thoſe wh
 N +4 * 4
 * + 4 — £ £
 * * of *
-. ; . * . . + & TY .
+. ; . * . . + &
+TY .
 1 t x i * : * —— © * * 1 % " 0 1 k Ll 3 Sf 1 4 FT
 4 1
 5 |
-N 5 * o n ff & i $7 5 . * A o
+N 5 * o n ff & i $7 5 . *
+A o
 .
 8 * "RIF $4 re 5 8 a .
 2 f 5
@@ -7331,7 +7646,8 @@ lhe. . | - - $7 * 1
 * 4 - : =
 14 1 4 tr C4
 { 4 | * „ F | # * *
-8 N y E $ Cr —
+8 N y
+E $ Cr —
 * bt 4 FA £ » 7 | * +
 : o — N ©? , 3x :
 . r 0
@@ -7367,7 +7683,12 @@ H E $ P: I R # ; ; © % 3 3
 os the Mi -elative to 1 confidered i in «the
 - . Revolutions it bas 1 met WO: in ie. Werld. .
 
-. 0 H A P. Te ple Mo ait v5 3 B52 +v&1 0 77 „ ent „ meter 43 ee gener Conſiderations. N 1 "Pp an it 7:07 dit o: Todei 27  FTHOUGH commerce he ſubject. to great'r re-_ volutions, yet it is poſſible that certain phy-
+. 0 H A P. Te ple
+Mo ait v5 3 B52 +v&1 0 77 „ ent
+„ meter 43 ee gener Conſiderations. N 1
+"Pp an it 7:07 dit o: Todei
+27  FTHOUGH commerce he ſubject. to great'r re-
+_ volutions, yet it is poſſible that certain phy-
 | | ſical cauſes, as the quality of the ſoil, or the cli-
 2 [ mate, may fix its nature for ever.
 . Ws, at preſent, carry on the trade of the In-
@@ -7377,7 +7698,8 @@ F 4 | Abe merely by means of the ſilver which we ſend
 
 Ĩhe Indians have their arts adapted to their manner of living. Our luxury cannet be theirs; nor
 
-; theirs our wants. Their climate neither demands, =. nor allows hardly any thing which comes from 25 ours. They go in a great meaſure naked ; ſuch BY clothes as they have, the country itſelf furniſhes ;
+; theirs our wants. Their climate neither demands, =. nor allows hardly any thing which comes from 25 ours. They go in a great meaſure naked ; ſuch
+BY clothes as they have, the country itſelf furniſhes ;
 
 | [ alncd their religion, which is deeply — ona
 | + Pliny, lib, 6. chap, 23.
@@ -7396,7 +7718,8 @@ for this they give us merchandizes in return, with
 
 _ Thoſe ancient & authors, who have mentioned the — [E Indies, deſcribe them juſt as we now find them,
 
-as to their policy, cuſtoms, and manners. The Indies have been the ſame Indies they are at pre-ſent; and in every period of time, thoſe who traded to that country cartied "op Eg age brought
+as to their policy, cuſtoms, and manners. The
+Indies have been the ſame Indies they are at pre-ſent; and in every period of time, thoſe who traded to that country cartied "op Eg age brought
 
 # none in return. | : *
 
@@ -7465,7 +7788,8 @@ IH demands a great deal. The equilibrium i is main-
 
 | tuned by the lazineſs of the ſouthern nations, and
 
-by the induſtry and aQivity which ſhe has given to thoſe in the north. The latter are obliged to undergo exceſſive labour, without which they would want every thing, and degenerate into barbarians, This has naturalized ſlavery to the people of the ſouth: as they can eaſily diſpenſe with riches, they can more eaſily. diſpenſe with liberty. But the
+by the induſtry and aQivity which ſhe has given to thoſe in the north. The latter are obliged to undergo exceſſive labour, without which they would want every thing, and degenerate into barbarians,
+This has naturalized ſlavery to the people of the ſouth: as they can eaſily diſpenſe with riches, they can more eaſily. diſpenſe with liberty. But the
 
 people of the north have need of liberty, for this can beſt procure them the means of ſatisfying all thoſe wants. which they have received from nature.
 The people of the north, then, are in a forced tate, if they are not either free or barbarians. Almoſt all the people of the ſouth are, in ſome mea-ſure, in A ſtate of violence, if they FE, yok flares.
@@ -7509,7 +7833,11 @@ the prodigious difference of climate” N
 . A” 4 -ip 1 bc - +.
 13 x % bs
 * TY «i
-43 Be 95 „ 8 'Y 3 N K „5 A ether Diferences. it S244 wtzh een ine 071 1 YOM MMER CE is Lad nquer-
+43 Be 95 „ 8 'Y
+3 N K „5 A
+ether Diferences. it
+S244 wtzh een ine 071 1
+YOM MMER CE is Lad nquer-
 
 ors, ſometimes cramped” by monarchs; it rae the earth, flies from the place where it is oppreſſed, and ſtays where it has liberty to breathe : it reigns at preſent here nothing was
 ſeas, aud rocks; |
@@ -7518,7 +7846,8 @@ ors, ſometimes cramped” by monarchs; it rae the earth, flies from the place w
 1
 
 172 THE SPIRIT BOOK EXT.
-and where it it once-reighedy now there oor _ deſerts. elF £6 #54 y ies Arobaqo o fee Colchis i in its e Grudticn, which is no more than an extenſive foreſt, where the people are daily decreafing, and only defend their liberty _ 20 fe]: themfelves piece - meal to the Turks and Perſians; one could-never imagine that this ccuntry had ever, in the time of the Romans, been full e cities, where commerce aſſembled all the nations of the world. We find no monuments of theſe facts in the country itſelf; there are no traces of om except in * Phny and + Strabo. ;
+and where it it once-reighedy now there oor _ deſerts. elF £6 #54 y ies Arobaqo o fee Colchis i in its e Grudticn, which is no more than an extenſive foreſt, where the people are daily decreafing, and only defend their liberty _ 20 fe]: themfelves piece - meal to the Turks and
+Perſians; one could-never imagine that this ccuntry had ever, in the time of the Romans, been full e cities, where commerce aſſembled all the nations of the world. We find no monuments of theſe facts in the country itſelf; there are no traces of om except in * Phny and + Strabo. ;
 Tx hiſtory of commerce, is that of the commurtication of people. The numerous defeats, and the flux and reftux of populations and * owes "ers A the mouths REIN events.
 
 hes CHAP. VI
@@ -7530,7 +7859,8 @@ hes CHAP. VI
 
 1 HE wg e wy Sewing 95 which could not be acquired in a day, give us reafon to believe, that the Afyrians themſelves had pillaged other rich nations, as other nations after - wards pillaged them.
 
-TE effect of commerce is riches, che conſeer of riches, luxury; and that of luxury, the perfection of arts. We find that the arts were caried to great perfection in the time of Semiramis“; which i is a ſufficient, indication, that a conſiderable Kommerce as then cſtgblithed. u . n
+TE effect of commerce is riches, che conſeer of riches, luxury; and that of luxury, the perfection of arts. We find that the arts were caried to great perfection in the time of Semiramis“; which i is a ſufficient, indication, that a conſiderable
+Kommerce as then cſtgblithed. u . n
 
 * 1
 74 þ
@@ -7560,7 +7890,8 @@ luxury of the Perſians was that of the Medes, as:
 
 the r the Medes was that of the _ |
 rians. n a eie ee 21.6h. |
-are revdlurddad 15 happened in Aſia. The h-caſt parts of Perſia, viz Hyrcania, Margiana, na, BaAria, &c. were formerly full of flouriſhing” cities J, which are now no more; and the north of this * empire, that is, the iſthmus which ſepas! rates the Caſpian and the Euxine ſeas, was coveted with cities and meer mann are now deſtroy ed. F FO LS Ta 4% LLEES + 537 21 211 t 33 285 ER&4TOSTHENES 4 50 A ede abe front
+are revdlurddad 15 happened in Aſia. The h-caſt parts of Perſia, viz Hyrcania, Margiana, na, BaAria, &c. were formerly full of flouriſhing” cities J, which are now no more; and the north of this * empire, that is, the iſthmus which ſepas! rates the Caſpian and the Euxine ſeas, was coveted with cities and meer mann are now deſtroy ed. F FO LS Ta 4% LLEES + 537 21 211 t 33 285
+ER&4TOSTHENES 4 50 A ede abe front
 
 Patroclus 4, that the merchandiaes of India paſtel.
 
@@ -7574,9 +7905,11 @@ charges itſelf into the Euxine fea, There is not
 
 the leaſt doubt but i it was by t the nations inhabit.
 
-N # 1 Pliny, PA 6. cap. 16 and ata ty, in er wh LED! its N ö
+N #
+1 Pliny, PA 6. cap. 16 and ata ty, in er wh LED! its N ö
 * Strabo, lib. 11. 87 yy 155 wank
-E 4 1 '+ The ee of Pattoclus is of elf wag, er, fro a paſſage in Strabo, lib, 2. MRS
+E 4 1
+'+ The ee of Pattoclus is of elf wag, er, fro a paſſage in Strabo, lib, 2. MRS
 - Pliny, lib. 6. cap. 17. see allo Strabe „16. 11. vpe the et.
 fage by which the merchandites v were HO from the rab: to
 - the Cyrus, |
@@ -7645,7 +7978,8 @@ char. . OF LA V S. .
 
 "4 »" * * 1 14.4464 5 * 5 *
 * * 8 * 0 er r Q 4 = 4
-3.3 WWW N 5 , G ** t
+3.3 WWW N 5 ,
+G ** t
 
 towards the ſouth, it would have been a grand obſtacle to ſuch an'enterpvize, eſpecially in choſe times, when they had not the art of making ſluices.
 Ir may be imagined, that Seleucus would have joined the tworſeas-in/the very place where Peter I. has ſince Joined them that is, in that neck of land where the Tanais approaches the Volga: but the north of the Caſpian ſea was not then diſcovered.
@@ -7695,11 +8029,13 @@ JosEPRHVUs “ ſays, that his nation being wholly: employed in agriculture, kne
 'IT was not ſo with the Phodnicians: ein uns not a commerce of luxury; nor was their trade owing to conqueſt: their frugality, their abilities, their induſtry, their perils, and the hardſhips they ſuffered, rendered them me to 12. the nations of the world.
 
 BEFORE Alexander, the people bordering o |
-the Red fea traded only in this fea; and in that of Africa. The aſtoniſhment which filled the globe at the diſcovery of the Indian ſea, under that con - queror, is evident proof of this. I have obſerved 5, that bullion was always carried to the Indies, and never brought from thence; now the Jewiſh fleets,
+the Red fea traded only in this fea; and in that of
+Africa. The aſtoniſhment which filled the globe at the diſcovery of the Indian ſea, under that con - queror, is evident proof of this. I have obſerved 5, that bullion was always carried to the Indies, and never brought from thence; now the Jewiſh fleets,
 
 which brought gold and ſilver by the way of the
 
-Red ſea, red r, barg m_ rr n the Indies. KEY BAR 0
+Red ſea, red r, barg m_ rr n the
+Indies. KEY BAR 0
 
 + Kings, lib. x W 9. c i. ba 4
 
@@ -7710,7 +8046,8 @@ eee brit aucun cu aa. Ma
 
 LAY 9
 
-HAN. vr. 7 our LA WT 1771 BESIDES, this navigation was made on the ca-
+HAN. vr. 7 our LA WT 1771
+BESIDES, this navigation was made on the ca-
 
 ſtern coaſt of Africa; for the ſtate of navigation
 
@@ -7724,7 +8061,8 @@ Wer are informed by Pliny and Strabo, r junks of India and the Red ſea were twe
 
 veſſel would accompliſh in + ſtveh. In this pros:
 
-portion, a voyage of one year, made by the ſleetse of Greece or Rome, would take very near three, when performed by thoſe of Solomon Two ſhips of unequal: ſwiftneſs do not wecſority dialed in a time proportionate to their ſwiſt - neſs. Slowneſs is often the occafion of much greats er ſlowneſs. When it becomes neceſſary to follow the coaſts, and to be continually in a different po-ſition, when they muſt wait for à fair wind to get out of a gulph, and for another to proceed; a good ſailor takes the advantage of every favourable moment, while te other ſtill remains in a difficult ſituation, and waits. many days for another change.
+portion, a voyage of one year, made by the ſleetse of Greece or Rome, would take very near three, when performed by thoſe of Solomon
+Two ſhips of unequal: ſwiftneſs do not wecſority dialed in a time proportionate to their ſwiſt - neſs. Slowneſs is often the occafion of much greats er ſlowneſs. When it becomes neceſſary to follow the coaſts, and to be continually in a different po-ſition, when they muſt wait for à fair wind to get out of a gulph, and for another to proceed; a good ſailor takes the advantage of every favourable moment, while te other ſtill remains in a difficult ſituation, and waits. many days for another change.
 Tuis flownefs of the Indian veſſels, Which in an equal time could make but the third of the wax of thoſe of the Greeks and Romans, may be ex. plained by what we daily ſee in our modern navisgation. . The Indian veſſels, which were builewith-. a kind of en e 2 leſs water than thoſe of
 
 . * (BL * * Ih PF % ſometimes Ss i e to vids gold inſtead of ſilver wy the
@@ -7764,7 +8102,8 @@ with almoſtevery wind: this proceeds from the re-ſiſtance which the veſſel,
 
 meets with from the, water, from which it receives a ſtrong ſupport; and from the length of the veſſel, which preſents its fide: to the wind, while from the
 
-form of the helm the pro is turned to the point Propoſed ſo: that ſhe can fail very near to the wind,
+form of the helm the pro is turned to the point
+Propoſed ſo: that ſhe can fail very near to the wind,
 
 or in other words, very near the point from whence
 
@@ -7790,7 +8129,8 @@ longer in performing voyages.
 
 enough.
 
-T 4 * Se * 4 W 2 * Tr 9 * RRR
+T 4 * Se * 4 W 2 *
+Tr 9 * RRR
 
 *
 
@@ -7865,7 +8205,8 @@ her weight only, as 8 to 4. Therefore as the winds and waves act only upon the �
 
 JHE firſt Crake: were al rr ee who enjoyed the empire of the ſea, was only more ſucceſsful perhaps than others in piracys:
 | for his maritime dominion extended nofarther than
-round his own, iſle. But when the, Greeks became a great people, the Athenians obtained the real dominion of the ſea; becauſe. this commercial and conquering nation gave laws to the moſt potent monarch & of that time; and humbled the maritime powers of Syria, af alte of Cyprus, and Phœnicia. 2 Triph 129 4615 * r a ene e or Bur this Athenian Jordſhip of the ſea deſerves. to be more particularly mentioned. Athens, <« ſays Xenophon 9, rules the ſea; but as the eoun-« try, of Attica is joined to the continent, it is ra-7 4 80 by enemies, while the Athenians ate engaged in diſtant expeditions. Their leaders ſuf-
+round his own, iſle. But when the, Greeks became a great people, the Athenians obtained the real dominion of the ſea; becauſe. this commercial and conquering nation gave laws to the moſt potent monarch & of that time; and humbled the maritime powers of Syria, af alte of Cyprus, and Phœnicia. 2 Triph 129 4615 * r a ene e or
+Bur this Athenian Jordſhip of the ſea deſerves. to be more particularly mentioned. Athens, <« ſays Xenophon 9, rules the ſea; but as the eoun-« try, of Attica is joined to the continent, it is ra-7 4 80 by enemies, while the Athenians ate engaged in diſtant expeditions. Their leaders ſuf-
 
 «« fer their lands to be deſtroyed; and ſecure their << wealth, by ſending it to ſome iſland. The po-„ pulace, who are not poſſeſſed of lands, have no % unealineſs. But if the Athenians inhabited an cc Hand, and, beſide this, a e N of the ſt 0% „ 2461198 e
 
@@ -7891,7 +8232,8 @@ x 2 r 2 * 2 PK * a * . 4 a 8 n r ae YO 29 0 * A 7 R + 7 7
 * R J A +. he 523 hb a” ;
 * 7 n
 
-« fea, they would, ſo long as they were poſfeſſed « of theſe advantages, be able to annoyothers, and « at the ſame time be. out of. all danger of Leing <« annoyed”! erung AR. Lenin Pegel was ſpeakingiof England. Sims r b990 Tun Athenians, een whoſe theals our filed with ambitiods projects; the Athénians, who augmented their jealouſy, vinſtead of increaſing their influence; who were more attentive to entend their maritime empire than to enjdy it; whoſe po litical government was (ach; that the common peple diſtributed the pùblie eye nues amongſt them ſelves, while che rich were in 2 ſtate of oppreſfion;
+« fea, they would, ſo long as they were poſfeſſed « of theſe advantages, be able to annoyothers, and « at the ſame time be. out of. all danger of Leing <« annoyed”! erung AR. Lenin Pegel was ſpeakingiof England. Sims r b990
+Tun Athenians, een whoſe theals our filed with ambitiods projects; the Athénians, who augmented their jealouſy, vinſtead of increaſing their influence; who were more attentive to entend their maritime empire than to enjdy it; whoſe po litical government was (ach; that the common peple diſtributed the pùblie eye nues amongſt them ſelves, while che rich were in 2 ſtate of oppreſfion;
 
 the Athenians, I ſay, did not carry on:ſo extenſive
 
@@ -7914,7 +8256,8 @@ $ See Strabo, lib, 8,
 182! THE 'SPIRI'T. BOOK XX1.:
 one ſea to the other. Never was there a city, in which the works of art were carried to ſo high a degree of perfection. But here religion ſiniſhed the corruption, which their wealth began. They erected a temple to Venus, in Which more than a. thouſand courteſans were conſecrated to that deity;. from this ſeminary came the greateſt part of thoſe famous beauties whoſe nn on. preſumed to commit to writing
 
-Ir ſeems, that in Homer's- time the anus: 'G Greece centered in Rhodes, Corinth, and Orchomenus: Jupiter, he ſays; ,, lav the Rhodians, and made them a very: rich nation. On Corinth he beſtows the epithet of rich. In like manner, when he ſpeaks of cities that have plenty of gold, he mentions ; Orehomenus, to which he joins Thebes in Egypt. Rhodes and Corinth preſerved their power but Otohbmenus loſt hers. The ſituation of Orehomenus in; the neighbaurhood of the Helleſpont, the Propontigg and the Euxine ſea, makes us naturally imagine, that ſhe:was indebted for her wealth to a trade along that maritime coaſt, which had given riſe to the fable ofthe golden fleece: and, indeed, the name of Minysiot has been given to Orchomenus , ad welltas to the Argonauts. But theſe ſeas becoming afterwards more frequented,
+Ir ſeems, that in Homer's- time the anus: 'G Greece centered in Rhodes, Corinth, and Orchomenus: Jupiter, he ſays; ,, lav the Rhodians, and made them a very: rich nation. On Corinth he beſtows the epithet of rich. In like manner, when he ſpeaks of cities that have plenty of gold, he mentions ; Orehomenus, to which he joins Thebes in Egypt. Rhodes and Corinth preſerved their power but Otohbmenus loſt hers. The ſituation of Orehomenus in; the neighbaurhood of the Helleſpont, the Propontigg and the Euxine ſea, makes us naturally imagine, that ſhe:was indebted for her wealth to a trade along that maritime coaſt, which had given riſe to the fable ofthe golden fleece: and, indeed, the name of Minysiot has been given to
+Orchomenus , ad welltas to the Argonauts. But theſe ſeas becoming afterwards more frequented,
 
 the Greeks planted along the coaſt a greatet num-
 
@@ -7983,14 +8326,16 @@ nr. vm.
 
 0 Alexander. Hie met.
 
-JOUR. IO 8 We in the reign 15 Alexander, which made an univerſal change
+JOUR. IO 8 We in the reign 15
+Alexander, which made an univerſal change
 * face of commerce; the taking of Tyre, the
 conqueſt of Egypt, that Iikewiſe of the Indies, and the diſcovery of the ſea which lies ſouth of that. country.”
 Tux empire of Prada erte dd to the Indus .
 
 Darius, long before Alexander, had ſent ſ ſome
 
-veſſels, which ſailed down this river, and paſſed even into the Red ſea. How then were the Greeks the firſt who traded to the Indies by the South 2 Had not the Perſians done this before? Did they make no advantage of ſeas which were ſo near them;
+veſſels, which ſailed down this river, and paſſed even into the Red ſea. How then were the Greeks the firſt who traded to the Indies by the South 2
+Had not the Perſians done this before? Did they make no advantage of ſeas which were ſo near them;
 
 of the very ſeas that waſhed their coaſts? '' Alex-
 
@@ -7998,7 +8343,8 @@ ander, it is true, ſubdued the Indies; but was it neceflary for him to fubdue a
 
 trade with it? This is what I ſhall: now examine.
 
-1 ARFANA 5, which extended from the Perſian Gulf as fat as the Indus, and from the South ſea to the mountains of Paropamiſus, depended indeed in ſome meaſure on the empire of Perſia: but in the ſouthern part it was barren, ſcorehed, rude, and
+1 ARFANA 5, which extended from the Perſian
+Gulf as fat as the Indus, and from the South ſea to the mountains of Paropamiſus, depended indeed in ſome meaſure on the empire of Perſia: but in the ſouthern part it was barren, ſcorehed, rude, and
 
 uncultivated. Tradition + relates, that the armies
 
@@ -8014,7 +8360,8 @@ $ Strabo, lib. 25.
 
 een,
 
-cr. vant. tn t A 2 185 his army. The Perſians leſt the whole eonſt to the Ichthyophagi 5, the Oritz, and other barharous na-; tions. © Beſides, the Perfians were na F great ſai-
+cr. vant. tn t A 2 185 his army. The Perſians leſt the whole eonſt to the
+Ichthyophagi 5, the Oritz, and other barharous na-; tions. © Beſides, the Perfians were na F great ſai-
 
 Frey lors, and their very religion /prohibitedithiem from . entertaining any ſuch notion as that of a maritime
 
@@ -8029,7 +8376,9 @@ Bꝛsipxs, it was a received opinion F before the. expbditibn of Alexander, that
 
 India were uninhabitable “= This proceeded from a tradition that + Semiiamis had brought Hack!
 
-from „n 6 twenty men and Cyrus ber {e-! ven!“ Atti no iter rise rw fair (S75vOv ALExanDEr entered by the norch. His der Ggn was to mareh towards the eaſt: but baving found a part of the fouth full of great nations, ci-
+from „n 6 twenty men and Cyrus ber {e-! ven!“ Atti no iter rise rw fair (S75vOv
+ALExanDEr entered by the norch. His der
+Ggn was to mareh towards the eaſt: but baving found a part of the fouth full of great nations, ci-
 
 ties and rivers, Be latte mpted:teiſuhddue it, and ſuer ceèeded. 1 e 293 Ja 1c * ii ot 180 en 1 P
 
@@ -8039,9 +8388,12 @@ Hx then formed the defigh-of uniting) the Tus! dies tothe weſtern nations bya m
 
 a I > r * 2 j ' . 7 5 * 2 , . $1 e405 9.7 3 , 1 3 p73 3” EE + FAYE 9 rig 41 **
 
-8 Pliny, lib. 6 cap. 211 aba, by rr dt e N 8 fr "F They ſailed not upon the rivers, feſt they ſhould-defile the elements, © Hyde Religion of the Perſſuns. Even this A they! have:
+8 Pliny, lib. 6 cap. 211 aba, by rr dt e N 8 fr
+"F They ſailed not upon the rivers, feſt they ſhould-defile the elements, © Hyde Religion of the Perſſuns. Even this A they! have:
 no maritime commeree.' | Thoſe whotake to the dd, are treatod bY:
-chem as then „ e t nee 4 Straks! üb. 1% * 2% r ννναe il 20 nite; 2140 1 Herbdotas'fin' krelpomeue) Frys, eee Ins! dies; this muſt be 46-1 bag on 4 ke yas Ansa; and even this: vas only an ideal c e Lo firs wm wy mfibastels! +
+chem as then „ e t nee
+4 Straks! üb. 1% * 2% r ννναe il 20 nite; 2140
+1 Herbdotas'fin' krelpomeue) Frys, eee Ins! dies; this muſt be 46-1 bag on 4 ke yas Ansa; and even this: vas only an ideal c e Lo firs wm wy mfibastels! +
 + _ Ib. doe i? $39. 43 3 229 4 lat egit {1 Ait (1.78 1
 
 RU —
@@ -8116,7 +8468,8 @@ in ancient * |
 |
 x
 
-2 eee r RD EET TT IRS
+2 eee r
+RD EET TT IRS
 
 FE
 
@@ -8176,7 +8529,8 @@ nn
 
 bY the time when 3 3 the.c con-; queſt, of Egypt, they had but a very imper-
 
-0 idez of the, Red ſea, and none at all of the ocean, which joining to this ſea, on one ſide, waſn · es the coaſt of Africa, and, on the other, that of Arabia: nay, they thought ĩt ĩimpoſſible to ſail round the peninſula of Arabia. They who attempted it on each. fide, had relinquiſhed: their deſign. « How gt 4-0 it poſſible, ſaid, they , to navigate to the ſou-
+0 idez of the, Red ſea, and none at all of the ocean, which joining to this ſea, on one ſide, waſn · es the coaſt of Africa, and, on the other, that of
+Arabia: nay, they thought ĩt ĩimpoſſible to ſail round the peninſula of Arabia. They who attempted it on each. fide, had relinquiſhed: their deſign. « How gt 4-0 it poſſible, ſaid, they , to navigate to the ſou-
 & thern coaſt of Arabia, when Cambylſes's| army,
 
 10 which traverſed it on the north ſide, almoſt all
@@ -8222,12 +8576,14 @@ Tu Perſians were quite ignorant of navigation. When they had ſubdued Egypt, th
 
 the Perſians, in this reſpect, that the Grecian kings
 
-found them entire ſtrangers, not only to the commerce of the Tyrians, the Idumeans, and the Jews, on the ocean, but even to the navigation of the Red ſea. I am apt to think, that the deſtruction of the firſt Tyre by Nebuchadnezzar, together with the ſubverſion of ſeveral petty nations and towns bordering on the Red ſea, had obliterated all reer
+found them entire ſtrangers, not only to the commerce of the Tyrians, the Idumeans, and the Jews, on the ocean, but even to the navigation of the
+Red ſea. I am apt to think, that the deſtruction of the firſt Tyre by Nebuchadnezzar, together with the ſubverſion of ſeveral petty nations and towns bordering on the Red ſea, had obliterated all reer
 
 1 former knowledge of commerce.
 
 EGP, at the time of the Perſian e did not front the Red ſea; it + contained only that long narrow neck of land which the Nile covers with its inundations, and is encloſed on both fides by a chain of mountains. They were, therefore under the neceſſity of making a ſecond diſcovery of the ocean and the Red ſea; and this diſcovery engaged the curioſity of the Grecian monatchs.
-Tux r afcended the Nile, and hunted after elephants in the countries ſituated between that river and the ſea; by this progreſſion they traced the ſæa - coaſt; and as the diſcoveries were made by the Greeks, the names are all Grecian, and the temph are conſecrated to * Greek divinities.
+Tux r afcended the Nile, and hunted after elephants in the countries ſituated between that river and the ſea; by this progreſſion they traced the ſæa - coaſt; and as the diſcoveries were made by the
+Greeks, the names are all Grecian, and the temph are conſecrated to * Greek divinities.
 
 Tux Greeks ſettled in Egypt were able to come a moſt extenſive commerce; they were maſ- ters of all the harbours on the Red ſea ; Tyte, the rival of every trading nation, was no more; they were not conſtrained by the ancient + Wa
 
@@ -8236,7 +8592,8 @@ Tux Greeks ſettled in Egypt were able to come a moſt extenſive commerce; they
 + Theſe gave them an POPAY to + fudge:
 
 190 THE SPIRIT BOOK Xxr.
-of the country; in a word, eure become 80 center of the world, © _ © Tux kings of Syria left the commerce of e ſouth to thoſe of Egypt, and attached themſelves only to the northern trade, which was carried on by means of the Oxus andthe Caſpian ſea. They then imagined, that this ſea was part of the q northern
+of the country; in a word, eure become 80 center of the world, © _ ©
+Tux kings of Syria left the commerce of e ſouth to thoſe of Egypt, and attached themſelves only to the northern trade, which was carried on by means of the Oxus andthe Caſpian ſea. They then imagined, that this ſea was part of the q northern
 ocean, and Alexander, fome time before his death, |
 had fitted out a fleet J, in order to diſcover whe. ther it communicated with the ocean by the Euxine ſea, or on ſome other eaſtern ſea towards India.
 After him, Selcucus and Antiochus applied them-ſelves to make diſcoveries in it, with a particular attention; and with this view they ſcoured it with their fleets 2. That part which Seleucus ſurveyed, was named the Seleucidian ſea; that which Antiochus difcovered, the ſea of Antiochus. Attentive to the projects they might have formed on
@@ -8245,16 +8602,19 @@ whether it was that the Ptolemies, by means of their fleets on the Red ſea, wer
 of Alexander's reign. | But the Egyptian kings,
 being maſters of the iſle of Cyprus, of Pheenicia, and of a great number of towns on the coaſt of A-ſia Minor, were cha ed of all kinds of ag van
 
-PPP Gay oe] de ex edit. Alexandri, lib, 3. f . e pe
+PPP
+Gay oe] de ex edit. Alexandri, lib, 3. f . e pe
 104.
 «4 Arrian. de expedit. Alexandr', lb 7. F _ + Pliny, lib. 2, cap, 64.
 
-ju „„ — RIP „ 1 c . pp * K 3 TY A ä „ Werne n An 572 4 * K nr 0 4 R e. E. Feds 2 1 4 g * 6 * 59 p 1 7 go Wa. * TRA. « 2 . 1 0 2 5 * ©» « * * * * * 99 , " > 9 f » 1 > 5 L 9 4 x fo * ne 4 Pld * 1 OF : 2 AF 4 4 , T's Hee 45 4 by 5 5 10 3 5 { p - : *
+ju „„ — RIP „ 1 c . pp * K 3 TY A ä „
+Werne n An 572 4 * K nr 0 4 R e. E. Feds 2 1 4 g * 6 * 59 p 1 7 go Wa. * TRA. « 2 . 1 0 2 5 * ©» « * * * * * 99 , " > 9 f » 1 > 5 L 9 4 x fo * ne 4 Pld * 1 OF : 2 AF 4 4 , T's Hee 45 4 by 5 5 10 3 5 { p - : *
 * * pes 3 4 > = * J 2
 . 7 0 .
 8 . .
 
-xxr. cn. da r 1 4 . 191 e the encies for undertaking maritime expeditions, They . had no occaſion to force, they had only to fallow the genius and bent of their ſubjects. _ IAM amaxed, I confeſs, at the obſtinacy with which the ancients believed, that the Caſpian ſea was a part of the ocean. The expeditions. of Alexander, of the kings of Syria, of the Parthians and the Romans, could not make them change their ſentiments; notwithſtanding theſe nations deſeribed the Caſpian ſea with a wonderful exactneſs: but men are commonly tenacious of their errors. When only the ſouth. of this ſea was known, it was at firſt taken for the ocean; in proportion as they adyanced- along the banks of the northern coaſt, inſtead off imagining it a great lake, they ſtill believed it to be the ocean, that here made a kind of a bay: ſurveying the coaſt, their diſcoveries never went eaſtward beyond the Jaxartes, nor weſtward further than the extremity of Albama. The. ſea. towards the north was: ſhallow *, and conſequently, very unfit for navigation. Hence it was that *. er.
+xxr. cn. da r 1 4 . 191 e the encies for undertaking maritime expeditions, They . had no occaſion to force, they had only to fallow the genius and bent of their ſubjects. _
+IAM amaxed, I confeſs, at the obſtinacy with which the ancients believed, that the Caſpian ſea was a part of the ocean. The expeditions. of Alexander, of the kings of Syria, of the Parthians and the Romans, could not make them change their ſentiments; notwithſtanding theſe nations deſeribed the Caſpian ſea with a wonderful exactneſs: but men are commonly tenacious of their errors. When only the ſouth. of this ſea was known, it was at firſt taken for the ocean; in proportion as they adyanced- along the banks of the northern coaſt, inſtead off imagining it a great lake, they ſtill believed it to be the ocean, that here made a kind of a bay: ſurveying the coaſt, their diſcoveries never went eaſtward beyond the Jaxartes, nor weſtward further than the extremity of Albama. The. ſea. towards the north was: ſhallow *, and conſequently, very unfit for navigation. Hence it was that *. er.
 Icoked upon this as the ocean.
 Tus land army of Alexander had been. « on he eaſt only as far as the Hypanis, which is the laſt of thoſe rivers that fall into the Indus: thus the firſt trade which the Greeks carried on to the Indies was confined to a very ſmall part of the country. Seleucus Nicator penetrated as far as the Ganges 4. and thereby diſcovered the ſea into which this river falls, that is to ſay, the bay of Bengal. The moderns diſcover countries by voyages at ſea; the ancients diſcovered ſeas by conqueſts at land.
 
@@ -8263,7 +8623,10 @@ Tus land army of Alexander had been. « on he eaſt only as far as the Hypanis, 
 
 — ——ę—ͤ— Oo" — — — — T * A — —
 
-N 5 * HE SPIRIT BOOK XX1, SrRA50 +, notwithſtanding the teſtimony of A-Polls dss, ſeems to doubt whether the Grecian 9 kings of Bactria proceeded fartherthanSeleucus and Alexander. Were it even true, that they went no further to the eaſt than Seleucus, yet they went farther towards the ſouth: they. diſcovered I Siger, and the ports on the coaſt of Malabar, which gave riſe to the navigation I am going to mention.
+N 5 * HE SPIRIT BOOK XX1,
+SrRA50 +, notwithſtanding the teſtimony of A-
+Polls dss, ſeems to doubt whether the Grecian 9 kings of Bactria proceeded fartherthanSeleucus and
+Alexander. Were it even true, that they went no further to the eaſt than Seleucus, yet they went farther towards the ſouth: they. diſcovered I Siger, and the ports on the coaſt of Malabar, which gave riſe to the navigation I am going to mention.
 Wr are informed by Pliny *, that the navigation of the Indies was ſueceſſively carried on by
 
 three different ways. At firſt. they ſailed from the
@@ -8331,7 +8694,9 @@ ninſula of Africa, and thaton this ſide the Ganges, there are two monſoons; t
 | month of Auguſt or September; and the ſecond, '
 during which the wind is in the eaſt, begins in Ja-
 
-nuary. Thus we ſet fail from Africa for Malabar, at the ſeaſon of the year that Ptolemy's fleet uſed to put to ſea from aan ; and we return too a the Leng time as they. N ALREXANDER'S gert way Grew mented in + Cal ing from Patala to Suſa. It ſet out in the month of July, tnat is, at a ſeaſon when no ſhip dare now put to ſea to return from the Indies. Between theſe two monſoons there is an. interval of em during
+nuary. Thus we ſet fail from Africa for Malabar, at the ſeaſon of the year that Ptolemy's fleet uſed to put to ſea from aan ; and we return too a the
+Leng time as they. N
+ ALREXANDER'S gert way Grew mented in + Cal ing from Patala to Suſa. It ſet out in the month of July, tnat is, at a ſeaſon when no ſhip dare now put to ſea to return from the Indies. Between theſe two monſoons there is an. interval of em during
 
 *The monſoons blow part of the year from one quarter; and part from another ; the trade-winds blow the * round from the ſame quarter, Hel 3 -
 
@@ -8360,7 +8725,8 @@ per for taking advantage of the monſoon, in their
 paſſage from Alexandria to the Red ſea.
 Qs vx here, I pray, how navigation has by little and little arrived at perfection. Darius's fleet was two years and a half “ in falling down the Indus, and going to the Red ſea. Aſterwards the fleet of Alexander +, deſcending the Indus, arrived at Suſa in ten months, having ſailed three months on the Indus, and ſeven on the Indian ſea: at laſt, the paſſage from the coaſt · of Malabar to the Red fea was made in forty days $.
 
-.STRABO'F, who accounts for their ignorance of the countries between the Hypanis and the Ganges, ſays, there were very few of thoſe who ſailed from Egypt to the Indies, that ever proceeded ſo far as the Ganges. Theirfleets, in fact, never went thither: they ſailed with the weſtern monſoons From the mouth of the Red ſea to the coaſt of Malabar. They caſt anchor in the ports along that :coaſt, and never attempted to get round the penin-
+.STRABO'F, who accounts for their ignorance of the countries between the Hypanis and the Ganges, ſays, there were very few of thoſe who ſailed from Egypt to the Indies, that ever proceeded ſo far as the Ganges. Theirfleets, in fact, never went thither: they ſailed with the weſtern monſoons
+From the mouth of the Red ſea to the coaſt of Malabar. They caſt anchor in the ports along that :coaſt, and never attempted to get round the penin-
 
 _ ® Heredotu: in Melpomene, . Pliny, lib. 6, cap. 23. 5 Ibid.
 
@@ -8374,13 +8740,16 @@ XXI.
 
 ies at e protheir
 
-has by 's fleet he Inds:the arrivonths at laſt, e Red
+has by
+'s fleet he Inds:the arrivonths at laſt, e Red
 
-Irance Gan-ſailed led fo
+Irance
+Gan-ſailed led fo
 
 the coaſt of Coromandel.
 
-0 79+ L 4 w s. % 19 the Ganges b cape Comorin and 3 * The plan of navigation laid down by the kings of Egypt and the Romans was, to ſet out and return the ſame year “. 1 Tus it is demonſtrable, that the commerce of the Greeks and Romans to the Indies was much leſs extenſive than ours. We know extenſive countries, which they were quite ignorant of; we traffic with all the Indian nations; we even manage their trade, and 1 in our ir bottoms carry on their com-
+0 79+ L 4 w s. % 19 the Ganges b cape Comorin and 3 * The plan of navigation laid down by the kings of Egypt and the Romans was, to ſet out and return the ſame year “. 1
+Tus it is demonſtrable, that the commerce of the Greeks and Romans to the Indies was much leſs extenſive than ours. We know extenſive countries, which they were quite ignorant of; we traffic with all the Indian nations; we even manage their trade, and 1 in our ir bottoms carry on their com-
 merce. |
 Bur this commerce of the ancients was carried on with far greater facility than ours. And if the moderns were to trade only t the coaſt of Guzarat and Malabar, and, without ſeeking for the ſouth-
 
@@ -8416,10 +8785,13 @@ N. * Ev 2 — * F + 7
 * : 9 > KL A 1
 
 398 raf $yrYI RT _ BOOK At.
-taſpes ſent by Xerxes, and Hanno by the Carthaginians, ſet. out from the Pillars" of Ticroules; = failed in the attempt. - f l THe capital point in furroud icy Antes was, to diſcover and double the cape of Good - hope.
+taſpes ſent by Xerxes, and Hanno by the Carthaginians, ſet. out from the Pillars" of Ticroules; = failed in the attempt. - f l
+THe capital point in furroud icy Antes was, to diſcover and double the cape of Good - hope.
 Thoſe who ſet out from the Red ſea, found this rape nearer by half, than it would have been in letting out from the Mediterranean. The ſhore from the Red ſea is not ſo ſhallow, as that from the cape ꝗ to Hercules's'pillars. The diſcovery of the cape by Hercules's pillars was owing to the invention of the compaſs, which ſuffered them to leave the coaſt of Africagand to launch out { into the vaſt ocean, in order to ſail towards the iſland of St.
-Helena, or towards the coaſt of Braſil. It was thereſore very poſſible for them to fail from the Red ſea into the Mediterranean, but not to ſet out from 12 Mediterranean to return by the Red ſea.
-Tuus, without making this grand cirouit, after which they could ſcarce ever hope to return, it was moſt natural to trade to the eaſt of Africa by the Red ſea, and to the weſtern coaſt by Hercules's
+Helena, or towards the coaſt of Braſil. It was thereſore very poſſible for them to fail from the Red ſea into the Mediterranean, but not to ſet out from
+12 Mediterranean to return by the Red ſea.
+Tuus, without making this grand cirouit, after which they could ſcarce ever hope to return, it was moſt natural to trade to the eaſt of Africa by the
+Red ſea, and to the weſtern coaſt by Hercules's
 -pillars, |
 Tux Grecian kings of Egypt iiſhorered at firſt in the Red ſea that part ofthe coaſt of Africa, which extends from the bottom of the gulf where ſtands the town of Heroum, as far as Dira, that i is, tothe
 
@@ -8443,7 +8815,8 @@ N 4 R by
 * . 6 ? — * N
 
 FN I. 4 W 8.
-ſtreight, now. known by the name 15 Babelm 55 From thence to the promontory of Aromatiu, 6 tuated at the entrance of the Red ſea “, the coaſt had never been ſurveyed by navigators:. and this is obvious from what Artemidorus tells us , that they were acquainted with the places on that coaſt, but. knew not their diſtances: the reaſon of which is, they ſucceſſively gained a knowledge of thoſe __ by land, without failing from one to the other.
+ſtreight, now. known by the name 15 Babelm 55
+From thence to the promontory of Aromatiu, 6 tuated at the entrance of the Red ſea “, the coaſt had never been ſurveyed by navigators:. and this is obvious from what Artemidorus tells us , that they were acquainted with the places on that coaſt, but. knew not their diſtances: the reaſon of which is, they ſucceſſively gained a knowledge of thoſe __ by land, without failing from one to the other.
 BETON D this promontory, at which the coaſt a-
 
 | long - the ocean commenced, they knew ROE >
@@ -8451,11 +8824,14 @@ BETON D this promontory, at which the coaſt a-
 F Eratoſthenes and Artemidorus inform us.
 
 Such was the knowledge they had of the Mey |
-a Africa in Strabo's time, that is, in the reign of Auguſtus. But after that princes deceaſe, the Romans diſcovered the two capes Raptum and Praſſum,
+a Africa in Strabo's time, that is, in the reign of
+Auguſtus. But after that princes deceaſe, the Romans diſcovered the two capes Raptum and Praſſum,
 
 of which Strabo makes no mention, becauſe they
 
-had not been as yet diſcovered. It 1s plain, that both thoſe names are of Roman original. PrToLEMY the geographer flouriſhed under Adrian and Antoninus Pius; and the author of the Periplus of the Red ſea, whoever he was, lived a little after. Yet the former limits known Africa © to cape Praſſum, which is in about the 14th degree of ſouth latitude; while the author of the Periplus & confines it to cape Nuaptum, which is
+had not been as yet diſcovered. It 1s plain, that both thoſe names are of Roman original. PrToLEMY the geographer flouriſhed under Adrian and Antoninus Pius; and the author of the
+Periplus of the Red ſea, whoever he was, lived a little after. Yet the former limits known Africa © to cape Praſſum, which is in about the 14th degree of ſouth latitude; while the author of the
+Periplus & confines it to cape Nuaptum, which is
 
 nearly in the roth degree of the ſame latitude. In
 
@@ -8478,8 +8854,10 @@ the place called Auftricorns ; and Eratolthenes, pre; choad
 —
 
 — 1 — — .
-1 \ . _— — 2 Sn. hq > — * g *** 2 th p - 8 —— - = 2 a - — —— — — An EY —— — * 9 93 ů * 2 — - _— ways + Af — C =_ —— SEAN A - + — — Org py _ . * - — — 5 — — — — — — . — —— — — . — — - — — - — _ — 2 , ‚‚‚‚ —— ˙—-‚— —²¹˙¹¹⅛ĩͤ̃̃ ˙⁰ſÄ „4 „ 004 — — — —— = — - . — nn—_ — — — — — 0 . * n pf Ce a og . . 1 46 K + . * : Pe I 8 VE 3s 7 To 17 7 R = 6 5 4 - * R % 4A 1 x :
-R > 39 N P * 4 as ” *
+1 \ . _— — 2 Sn. hq > — * g *** 2 th p - 8 —— - = 2 a - — —— — — An EY —— — * 9 93 ů * 2 — - _— ways + Af — C =_ —— SEAN A - + — — Org py _ . * - — — 5 — — — — — — . — —— — — . — — - — — - — _ — 2 , ‚‚‚‚ —— ˙—-‚— —²¹˙¹¹⅛ĩͤ̃̃ ˙⁰ſÄ „4 „ 004 — — — —— = — - . — nn—_ — — — — — 0 . * n pf Ce a og . . 1 46 K + . * : Pe I 8 VE 3s
+7 To 17 7 R = 6 5 4 - * R % 4A 1 x :
+R > 39
+N P * 4 as ” *
 
 * 198 » ure TIA 7
 X then frequented. and Ptolemy his from a place
@@ -8487,7 +8865,8 @@ X then frequented. and Ptolemy his from a place
 ——ü— ——— öũ—x̃ —U —B-
 1
 
-with Which there was no * any communication. Io 1 WIA confirms : me in this notion is, os the people about cape Praſſum were anthropophagi *.
+with Which there was no * any communication. Io 1
+WIA confirms : me in this notion is, os the people about cape Praſſum were anthropophagi *.
 Prolemy takes notice + of a great number of places between the port or emporium Aromatum and cape
 
 Raptum, but leaves an entire blank between the
@@ -8504,11 +8883,15 @@ frica, but know very little of the inland country 5; the ancients, on the other 
 
 ſtrangers to the coaſts.
 
-1 $41D, that the Phcenicians ſent "i Necho and Eudoxus under Ptolemy Lathyrus, had made the Circuit of Africa: but at the time of Ptolemy the geographer, thoſe two voyages muſt have been look-
+1 $41D, that the Phcenicians ſent "i Necho and
+Eudoxus under Ptolemy Lathyrus, had made the
+Circuit of Africa: but at the time of Ptolemy the
+geographer, thoſe two voyages muſt have been look-
 
 ed upon as fabulous, ſince he places J, after the |
 
-Sinus Magnus, which I take to be the gulf of Siam, an unknown country, extending from A ſia to Africa, and terminating at cape Praſſum, ſo that
+Sinus Magnus, which I take to be the gulf of Siam, an unknown country, extending from A ſia to
+Africa, and terminating at cape Praſſum, ſo that
 
 | the Indian ocean would have been no more than a
 
@@ -8573,7 +8956,8 @@ days, when he was obliged to return for want of proviſions. The Carthaginians, 
 _ 400 \THE $P1RIT BOOK xxf.
 the fea is not + navigable beyond Cerne, becauſe it
 
-is ſhallow, full of mud and ſea-weeds: and, in fact, there are many of theſe in thoſe latitudes . The Carthaginian merchants, made mention of by Scylax, might find obſtacles, which Hanno, who had fixty veſſels of fifty ozrs each, had ſurmounted. Difficulties are at moſt but relative; beſides, we ought not to confound an enterpriſe, in which bravery and reſolution muſt be exerted, with things that * no extraordinary conduct.
+is ſhallow, full of mud and ſea-weeds: and, in fact, there are many of theſe in thoſe latitudes . The
+Carthaginian merchants, made mention of by Scylax, might find obſtacles, which Hanno, who had fixty veſſels of fifty ozrs each, had ſurmounted. Difficulties are at moſt but relative; beſides, we ought not to confound an enterpriſe, in which bravery and reſolution muſt be exerted, with things that * no extraordinary conduct.
 
 Tux relation of Hanno': 8 voyage is an excellent fragment of antiquity. It was written by the very man that performed i it. His recital is not mingled
 
@@ -8589,7 +8973,8 @@ of a modern failor.
 
 He obſerved from bis fleet q, that in the day-
 
-time there was a prodigious filence on the conti-, nent,.that in the night he heard the ſound of dif-W muſical inſtruments, and that fires might
+time there was a prodigious filence on the conti-, nent,.that in the night he heard the ſound of dif-
+W muſical inſtruments, and that fires might
 
 4
 
@@ -8635,7 +9020,8 @@ For the Romans retained their hatred to the Car-
 
 thaginians, even after they had deſtroyed them. But. it was victory alone that decided whether we ought
 
-Seu moderns * have imbibed theſe prejudices. : 5 What is become, fay they, of the cities deſeribed
+Seu moderns * have imbibed theſe prejudices. : 5
+What is become, fay they, of the cities deſeribed
 
 by Hanno, of which even in Pliny's time there re
 
@@ -8694,7 +9080,8 @@ of livres a year, at fifty livres to the mark. The mountains that contained the�
 
 the Potoſi of thoſe times. At preſent, the mines.
 
-of Hanover do not employ. a fourth part of thè workmen, and yet they yield more. But as the Romans had not. many.copper-mines, and but fewof ſilver; and as the Greeks knew none but the
+of Hanover do not employ. a fourth part of thè workmen, and yet they yield more. But as the
+Romans had not. many.copper-mines, and but fewof ſilver; and as the Greeks knew none but the
 - Attic mines, which were of little value, they might.
 well. be ſurprized at. their abundance.
 
@@ -8826,7 +9213,8 @@ iſland which from religious confiderations was regarded as a place of ſafety :
 
 =. weakening of Greece, was grown more important.
 
-FroM the earlieſt times, the Greeks, as has been already obſerved, ſent colonies to Propontis, and to the Euxine ſea; colonies which retained their laws and liberties under the Perſians. Alexan-Ms having undertaken his expedition againſt the
+FroM the earlieſt times, the Greeks, as has been already obſerved, ſent colonies to Propontis, and to the Euxine ſea; colonies which retained their laws and liberties under the Perſians. Alexan-
+Ms having undertaken his expedition againſt the
 
 > Juſtin, lib, 43. cap, 5. a
 See Strabo, 3
@@ -8850,7 +9238,8 @@ himſelf allies; to bribe thoſe of the Romans, and . even the Romans themſelve
 
 ans of Aſia and Europe in his pay “; to continue the war for many years, and of courſe to diſcipline his troops: he found himſelf able to train them to
 
-arma, to inſtruct them in the military art of the 9 Romans, and to form conſiderable bodies out of
+arma, to inſtruct them in the military art of the 9
+Romans, and to form conſiderable bodies out of
 
 their deſerters; in ſhort, he found himſelf able to
 
@@ -8897,7 +9286,8 @@ which was a neceſſary conſequence, the people
 
 themſelves being deſtroyed. .
 
-THE Romans, in purſuanceof aſyſtem of which I have ſpoken elſewhere *, acting as. deſtroyers, that they might not appear as conquerors, deſtroyed Carthage and Corinth; a practice by which they would have ruined themſelves, had they not ſubdued the world. When the kings of Pontus became maſters of the Greek colonies on the Euxine ſea, they took care not to deſtroy. what was to be the foundation of their own grandeur.
+THE Romans, in purſuanceof aſyſtem of which
+I have ſpoken elſewhere *, acting as. deſtroyers, that they might not appear as conquerors, deſtroyed Carthage and Corinth; a practice by which they would have ruined themſelves, had they not ſubdued the world. When the kings of Pontus became maſters of the Greek colonies on the Euxine ſea, they took care not to deſtroy. what was to be the foundation of their own grandeur.
 
 C H A p. XIII. :
 of the Genius of the Romans « as 70 maritime affairs. e
@@ -9029,7 +9419,8 @@ en. XYZ. 'O- 3 * 4 w s. 1 217 /
 
 Roman empire, the barbarians ec the Romans
 
-to eſtabliſh ſtaple· towns J, and to trade with them. 4 But even this is a proof that the minds of 15 85 8
+to eſtabliſh ſtaple· towns J, and to trade with them. 4
+But even this is a proof that the minds of 15 85 8
 mans were averſe to commerce t. „ |
 
 Sn , e > go. -
@@ -9124,11 +9515,13 @@ of the Indies; maintained that commerce, of which we have taken notice in che fi
 
 vas carried on partly by land, and partly by rivers,
 
-and had been farther facilitated by means of the Macedonian colonies; inſomuch, that Europe had 2 communication with the Indies, both by Egypt, and by Syria. The diſmembering of the latter
+and had been farther facilitated by means of the
+Macedonian colonies; inſomuch, that Europe had 2 communication with the Indies, both by Egypt, and by Syria. The diſmembering of the latter
 
 kingdom, from whence was formed rhat of Bactri-
 
-ana, did not prove any way kurtful to this commerce. Marinus the © Tyrian, quoted by Ptolemy e, makes mention of the diſcoveries made in Ind a by means of ſome Macedonian merchants, who found out new roads, which had been unknown to kings in their military expeditions. We find in Ptolemy +, that they went from Peter's tower *, as
+ana, did not prove any way kurtful to this commerce. Marinus the © Tyrian, quoted by Ptolemy e, makes mention of the diſcoveries made in Ind a by means of ſome Macedonian merchants, who found out new roads, which had been unknown to kings in their military expeditions. We find in
+Ptolemy +, that they went from Peter's tower *, as
 
 far as Sera; and the diſcovery made by mercantile people of ſo diſtant a mart, ſituated in the north-eaſt
 
@@ -9153,7 +9546,8 @@ longiqade, and about the fortieth of latitude,
 
 216 THE Sf FAA Book xxr,
 
-ener . 0 FRY L 4 . S. 1 TRE Parthians ſoon after appeared, and founded heir: empire; and when Egypt fell under the power of the Romans, this empire was at its Height,
+ener . 0 FRY L 4 . S. 1
+TRE Parthians ſoon after appeared, and founded heir: empire; and when Egypt fell under the power of the Romans, this empire was at its Height,
 
 and had received its whole extenſion.
 
@@ -9169,7 +9563,8 @@ Its chief branch was the corn brought to Rome for the ſubſiſtence of the peop
 
 CHAP. XVII.
 
-27 Commerce after the Deſtruction of the Metern Empire.
+27 Commerce after the Deſtruction of the Metern
+Empire.
 
 FTER the invaſion of the Roman empire,
 
@@ -9182,7 +9577,8 @@ one effect of the general calamity was the
 * 9 22 * FEY * * 3 % 3; dn | tes x © * * 128 n A Fw A - IRS | 7 * W *
 1 - 4-8. tr is 16d ts. 2 ea W rere rn 8 „ ES 9 a *
 * vo #8 1 * v . 3 1 :
-— * P Fi , ; 6 T HE S P I. „ BOOK XXI
+— * P
+Fi , ; 6 T HE S P I. „ BOOK XXI
 - I »
 . *
 
@@ -9195,7 +9591,8 @@ TRR laws of the 7 Viſigoths allowed private
 
 people to occupy half the beds of great rivers, provided the other half remained free for nets and boats. There muſt have been very little trade in countries ſubdued by theſe barbarians.
 
-Ix thoſe times were eſtabliſhed the ridiculous Saber: of eſheatage and ſhipwrecks. Theſe men thought, that as ſtrangers were not united to them by any civil law, they owed them on the one hand no kind of juſtice, and on the other no kind of pity.
+Ix thoſe times were eſtabliſhed the ridiculous
+Saber: of eſheatage and ſhipwrecks. Theſe men thought, that as ſtrangers were not united to them by any civil law, they owed them on the one hand no kind of juſtice, and on the other no kind of pity.
 
 Id the narrow bounds which nature had originally preſcribed to the people of thenorth, all were ſtrangers to them; and in their poverty they regarded all only as . contributing to-their riches.
 Being eſtabliſhed, before their conqueſt, on the
@@ -9208,7 +9605,8 @@ more ſtill, the Ken of their treaſuries g.
 
 4 Lib. 8. Tit. 4. Sect. 6.
 + + Toto titvlo ff de incend. ruin & neufrag, & cod. de fein
-& leg. 3. ff. ad leg, Cornel de ſicariis. 5 Sek- 1, cod, de nanfrogits, 122
+& leg. 3. ff. ad leg, Cornel de ſicariis. 5
+Sek- 1, cod, de nanfrogits, 122
 
 . W 2
 + P Nur
@@ -9220,7 +9618,8 @@ more ſtill, the Ken of their treaſuries g.
 9 1 5 "8 ; $ e's it N FRE * . : 55 hogs, „ * 9 FP F 2
 * l ' uk 3 „5 4 N en ; * RT ,
 * ny 0 Fu x. 7 FN £25 4 nA os. : 3 * A Y 4
-AP. XvIin * oF L4w e SIP 2 i » . '4 * . 0 " " - W. X -
+AP. XvIin * oF L4w e SIP 2 i » . '4 * . 0
+" " - W. X -
 * 3 *
 v D * = o 3 3 *
 
@@ -9255,7 +9654,8 @@ vol. II. K
 
 88 Aa - TIF * * » CTY rs N * N 1 K *
 > * Ele d I IAIN of 195 * * 2 ja p ly I F 9 * 8 Fl webs; —
-T4 5 4 N r 22 1 F 9 55 : = 8 7
+T4 5 4 N r 22
+1 F 9 55 : = 8 7
 5 -; ; |
 Jt THE g we * t Anz.
 ; 18 | 4+ *
@@ -9300,13 +9700,15 @@ A 5
 9
 e
 
-5 wi * Sale? 0 [5 N 223 N 937 i S * 7
+5 wi * Sale? 0
+[5 N 223 N 937 i S * 7
 * * 64 = 7 .
 42 # -
 * 1 5
 . , #29
 
-that king adminiſter juſtice. A certain Jew who had a tooth pulled out every day for ſeven days ſucceſſively, gave ten thouſand marks of filver for the eighth. Henry III. extorted from Aaron, a Jew, at York, fourteen thouſand marks of ſilver, and ten thouſand for the queen. In thoſe times they did by violence what is now done in Poland with ſome ſemblance of moderation. As princes could not dive into the purſes of their ſubjects,
+that king adminiſter juſtice. A certain Jew who had a tooth pulled out every day for ſeven days ſucceſſively, gave ten thouſand marks of filver for the eighth. Henry III. extorted from Aaron, a
+Jew, at York, fourteen thouſand marks of ſilver, and ten thouſand for the queen. In thoſe times they did by violence what is now done in Poland with ſome ſemblance of moderation. As princes could not dive into the purſes of their ſubjects,
 
 becauſe of their privileges, they put the Jews to
 
@@ -9320,7 +9722,8 @@ trifling reaſons were given in juſtification of that
 
 proceeding; it was alledged, that it was proper to try them, in order to be certain, that they had en-
 
-tirely ſhaken off the flavery of the devil. But it 18 evident, that this confiſcation was a ſpecies of the right of 5 amortifation, to recompenſe the prince, or the lords, for the taxes levied on the Jews, which ceaſed on their embracing Chriſtia ·
+tirely ſhaken off the flavery of the devil. But it 18 evident, that this confiſcation was a ſpecies of the right of 5 amortifation, to recompenſe the prince, or the lords, for the taxes levied on the
+Jews, which ceaſed on their embracing Chriſtia ·
 
 nity. In thoſe times, men, like lands; were re-
 
@@ -9420,7 +9823,9 @@ WR
 
 „
 
-WWW ge N ; Wt, PA. - en. XXI. ©OF. „ 121 ſovereigns, the eſtabliſhment of a practice which puts it in ſome meaſure out of their power. © From this time it became neceſſary that princes ſhould govern with more prudence, than they themſelves could ever have imagined: for great ex. ertions of authority were, in the event, found to be impoliticz and from experience it is evident, that nothing but the goodneſs and lenity of a govern+ ment can make it ſlourſh. , Wr begin to be eured of. Machiavelifin, and recover from it every day. More moderation is become neceſſary in the councils of princes. What would formerly have been ealled a maſter-ſtroke in
+WWW ge N ; Wt, PA. - en. XXI. ©OF. „ 121 ſovereigns, the eſtabliſhment of a practice which puts it in ſome meaſure out of their power. ©
+From this time it became neceſſary that princes ſhould govern with more prudence, than they themſelves could ever have imagined: for great ex. ertions of authority were, in the event, found to be impoliticz and from experience it is evident, that nothing but the goodneſs and lenity of a govern+ ment can make it ſlourſh. ,
+Wr begin to be eured of. Machiavelifin, and recover from it every day. More moderation is become neceſſary in the councils of princes. What would formerly have been ealled a maſter-ſtroke in
 | politics, would be now, independent of the horror
 it might occaſion, the greateſt imprudence.
 Harp ts it for men that they are in a fituation, in which, though their paſſions prompt them to be wicked, it is however their — to be bus rt mane and virtuous.
@@ -9435,7 +9840,8 @@ found, of which only ſome borders were known; and America, of which we knew not
 
 Tas Portugueſe, failing on the Atlantic ocean,
 
-diſcovered. the moſt ſouthern point of Africa; they ſaw an extenſive ſea, which carried them to the Eaſt- Indies. Their danger upon this ſea, the diſ- covery of Mozambique, Melinda, and Calicut, have been ſung by Camoens, whoſe poem makes us feel
+diſcovered. the moſt ſouthern point of Africa; they ſaw an extenſive ſea, which carried them to the
+Eaſt- Indies. Their danger upon this ſea, the diſ- covery of Mozambique, Melinda, and Calicut, have been ſung by Camoens, whoſe poem makes us feel
 
 e 1 |
 
@@ -9451,7 +9857,8 @@ e 1 |
 
 a magnificence of the Æneid.
 
-Tux Venetians had hitkerto carried on the trade of the Indies through the Turkiſh dominions, and purſued it in the midſt of oppreſſions and diſcouragements. . By the diſcovery of-the Cape of Goodhope, and thoſe which were made ſome time after, Italy was no longer the center of the trading world ; it was, if I may uſe the expreſſion, only a corner of the univerſe, and is ſo ſtill. The com-
+Tux Venetians had hitkerto carried on the trade of the Indies through the Turkiſh dominions, and purſued it in the midſt of oppreſſions and diſcouragements. . By the diſcovery of-the Cape of Goodhope, and thoſe which were made ſome time after,
+Italy was no longer the center of the trading world ; it was, if I may uſe the expreſſion, only a corner of the univerſe, and is ſo ſtill. The com-
 
 merce even of the Levant depending now on that of the great trading nations to both the Indies, Italy even in that branch can no longer be _—_ cd as a principal.
 
@@ -9470,18 +9877,23 @@ CHRISTOPHER Columbus diſcovered America; and though Spain ſent thither only a 
 
 oF WE OP
 
-_ ** D * av : 5 E — A 4 _—_— Md aa beds * - N Nenn Rien e 4 . e em n x n e b 22
+_ **
+D * av : 5 E — A 4 _—_— Md aa beds * -
+N Nenn Rien e 4 . e em
+n x n e b 22
 
 1 5 . 1 - AE * "oo: "1 *
 - 7 ö WP
 o 1 1 r 8
 * x *
 
-CHAP XXI. OF! I. 4 Wis. ye and diſcoveries in the eaſt. Theſe two nations met each other; they had recourſe to pope Alexander VI. who made the famous line 0 partition, and. adjudged the great proceſs. „ 8
+CHAP XXI. OF! I. 4 Wis. ye and diſcoveries in the eaſt. Theſe two nations met each other; they had recourſe to pope Alexander
+VI. who made the famous line 0 partition, and. adjudged the great proceſs. „ 8
 
 Bur the other nations of 1 2 would not al.
 
-low them peaceably to enjoy their ſhares. The Dutch chaſed the Portugueſe from almoſt all theit
+low them peaceably to enjoy their ſhares. The
+Dutch chaſed the Portugueſe from almoſt all theit
 
 ſettlements: in the Eaſt-Indies; and ſeveral other
 
@@ -9538,7 +9950,8 @@ protection of the mother country, who defends it
 by her arms, or ſupports it by her laws. |
 ' From hence follows a third law of Europe, that when a foreign commerce with a colony is prohibited, it is not lawful to trade in thoſe ſeas, unleſs
 in ſuch caſes as are excepted by treaty. |
-_- NaT1oNs, who are, with regard to the whole univerſe, what individuals are in a ſtate, like theſe are governed by the laws of nature, and by particular laws of their own making. One nation may reſign to another the ſea, as well as the land. The Carthaginians forbad 4 the Romans to ſail beyond certain limits, as the Greeks had obliged the king of Perſia to keep as far diſtant from the ſea-coaſt * as a horſe could gallop.
+_- NaT1oNs, who are, with regard to the whole univerſe, what individuals are in a ſtate, like theſe are governed by the laws of nature, and by particular laws of their own making. One nation may reſign to another the ſea, as well as the land. The
+Carthaginians forbad 4 the Romans to ſail beyond certain limits, as the Greeks had obliged the king of Perſia to keep as far diſtant from the ſea-coaſt * as a horſe could gallop.
 
 *
 
@@ -9549,14 +9962,16 @@ Except the Carthaginians, as we ſec by the RAY adi nn an end to the firſt Puni
 
 *
 
-chr. XXI. OF LAWS 2285 Tux great diſtance of our colonies is not an inconvenience that affects their ſafety; for if the mo-
+chr. XXI. OF LAWS 2285
+Tux great diſtance of our colonies is not an inconvenience that affects their ſafety; for if the mo-
 
 ther country, on whom they depend for their de- ;
 
 fence, is remote, no leſs remote are thoſe nations who rival the mother country, and by whom they may be afraid of being ſubdued.
 
 BESs1IDEs, this diſtance is the cauſe chat thoſo who are eſtabliſned there, cannot conform to the manner of living in a climate ſo different from their own; they are obliged therefore to draw from the mother country all the conveniencies of life.
-The {5 Carthaginians, to render the Sardinians and Corſicans more dependent, forbad their planting,
+The {5 Carthaginians, to render the Sardinians and
+Corſicans more dependent, forbad their planting,
 
 ſowing, or doing any thing of the like kind, under
 
@@ -9587,13 +10002,15 @@ K 5 | 52
 
 we © . l 2
 
-N {ks tat bat." 3 15 a WR hn - 7 * Oh ed "af * 1
+N {ks tat bat." 3 15 a WR hn - 7 * Oh ed
+"af * 1
 
 226 T HE SPIRIT BOOK XxI.
 fary, in order to furniſh us with men to labour in the mines, and to cultivate the lands of America. _- EvRoPE is arrived to ſo high a degree of power, that nothing in hiſtory can be compared to jt.
 Whether we conſider the largeneſs of its expenees, the grandeur of its engagements, the number of its troops, and the regular payment even of thoſe that are leaſt ſerviceable, and which are kept only for oſtentation.
 
-' FaTHER Du Halde ſays *, that the interior trade of China is much greater than that of all Europe. That might be, if our foreign trade did not Increaſe our inland commerce. Europe carries on the trade and navigation of the other three
+' FaTHER Du Halde ſays *, that the interior trade of China is much greater than that of all Europe. That might be, if our foreign trade did not
+Increaſe our inland commerce. Europe carries on the trade and navigation of the other three
 
 parts of the world; as France, England, and Hol-
 _ do _— that of Europe. |
@@ -9614,7 +10031,9 @@ corporated in the preſent work.
 
 9 . «
 
-» 5 r W 2 N Fo a $a xs. bets fx A n * OPER L Ob” VS © 4 * ” Fre 3 r 8 8 4 2 ; *
+» 5 r W 2
+N Fo a $a xs. bets fx A n *
+OPER L Ob” VS © 4 * ” Fre 3 r 8 8 4 2 ; *
 
 cnar- Ext. 0 f A h. 227 was obliged to ab the celebrated bankruptey
 
@@ -9667,16 +10086,20 @@ K 6 | |
 2 8 os 5 :
 
 228 THE SPIRIT BOOK Xxx.
-making uſe of Fs and * of mercury it-ſelf. 5 HowEvxx, it was not ; long before the ſpecie of Europe was doubled; this -appeared from the price of commodities, which * where was doubled. 7 -
+making uſe of Fs and * of mercury it-ſelf. 5
+HowEvxx, it was not ; long before the ſpecie of Europe was doubled; this -appeared from the price of commodities, which * where was doubled. 7 -
 
-TRE Spaniards raked into the mines, 3 out mountains, invented machines to draw out water, to break the ore, and ſeparate it; and, as they ſported with the lives of the Indians, they forced them to labour without mercy. The ſpecie of Europe ſoon doubled, and the profit of Spain diminiſhed in the ſame proportion; they had every year the ſame quantiey of. metal, which was be-
+TRE Spaniards raked into the mines, 3 out mountains, invented machines to draw out water, to break the ore, and ſeparate it; and, as they ſported with the lives of the Indians, they forced them to labour without mercy. The ſpecie of
+Europe ſoon doubled, and the profit of Spain diminiſhed in the ſame proportion; they had every year the ſame quantiey of. metal, which was be-
 come by one half leſs precious. |
 
 In double the time the ſpecie ſtill doubled, and the profit ſtill diminiſhed another half.
 
 Ix diminiſhed even more n half: let us ſee in what manner.
 
-To extract the gold "Wy as mines, to give it the requiſite preparations, and to import it into Europe, muſt be attended with ſome certain expence; I will ſuppoſe it to be as 1 to 64. When the ſpecie was once doubled, and of courſe became by one half leſs precious, the expence was as 2 to 64. Thus the galoons which brought to Spain the ſame quantity of gold, brought a thing which really was of leſs value by one half, though the expences attending it had been one half higher,
+To extract the gold "Wy as mines, to give it the requiſite preparations, and to import it into
+Europe, muſt be attended with ſome certain expence; I will ſuppoſe it to be as 1 to 64. When the ſpecie was once doubled, and of courſe became by one half leſs precious, the expence was as 2 to 64. Thus the galoons which brought to
+Spain the ſame quantity of gold, brought a thing which really was of leſs value by one half, though the expences attending it had been one half higher,
 
 Ir we proceed doubling and doubling, we ſhall find in this progreſſion the cauſe of the i ener of the wealth of Spain.
 
@@ -9727,7 +10150,8 @@ See Frazter' voyages.
 4 According to my Lord Anſon, Europe receives youly 4 Braſil two millions ſterling in gold, which is found in fand at the footof the mountains, or in the beds of rivers. When I wrote the little treatiſe mentioned in the firſt note of this chapter, the returns from Braſil were far from pm ſo en ee an vo as 2895 are at
 preſent, |
 
-2 ö 9 „ * re 7 tie. ie. tas watt ws id he hot el alt ie, 7 4 N FY _ r 3 ATA 199 1 * > 41 n — OO © F <*EF= - R * CY += Fn A *
+2 ö 9 „ * re 7 tie. ie. tas watt ws id he hot el alt ie, 7 4 N FY _ r 3 ATA 199 1 * > 41 n —
+OO © F <*EF= - R * CY += Fn A *
 
 PETE %%% ͤͤ ² — mu ⁰u¹uu ³æ—-wüm WP IT NY N . "= 7 < , hs n 8 I 25 . 8 > - *
 * a * . 1 o « * 2 N
@@ -9749,7 +10173,8 @@ Tuus public credit ſerve inſtead of mines, and
 7 leflens the _ which the Rs ae draw from
 | theirs.
 
-Tau it is, Wan Dutch Sucks: to the Eaſt-Indies has augmented, in ſome meaſure, the value of the Spaniſh merchandize; for, as they carry bullion, and give it in exchange for the merchandizes of the Eaſt, they eaſe the Spaniards: of part of a Fenn — wy PC YR too much. Ft
+Tau it is, Wan Dutch Sucks: to the Eaſt-
+Indies has augmented, in ſome meaſure, the value of the Spaniſh merchandize; for, as they carry bullion, and give it in exchange for the merchandizes of the Eaſt, they eaſe the Spaniards: of part of a Fenn — wy PC YR too much. Ft
 
 > And thiaterade;in whichSpain Gindes to ;
 
@@ -9808,7 +10233,8 @@ Cadiz, is in this reſpect only a rich individual in a ſtate very poor. Every t
 hardly any ſhare in it: this commerce is independent both of the See and bad fortune of his
 kingdom. |
 
-WERE ſome provinces of Caſtile able to give him a ſum equal to that of the cuſtom-houſe of Cadiz, his power would be much greater: his riches would be the effect of the wealth of the
+WERE ſome provinces of Caſtile able to give him a ſum equal to that of the cuſtom-houſe of
+Cadiz, his power would be much greater: his riches would be the effect of the wealth of the
 
 country: theſe provinces would animate all the others; and they would be altogether more capable
 
@@ -9853,7 +10279,10 @@ LE +
 a
 »
 
-r 3 A 9 1 2 2 r * WV * a A 71 4 2
+r 3
+A 9 1 2 2
+r * WV * a
+A 71 4 2
 
 — ß. . ̃ nen . , ̃ . ton.
 * ” FR, 2
@@ -9876,7 +10305,8 @@ i | S
 3
 
 — . — — — —
-we”: _> — = 2 \ DTS = 2: hs _ 4 — 5 a ö 1 — — — _— — PPP / A FGSEAPEI ex, r p wu 8 * , 28 1 r nr . 5
+we”: _> — = 2 \ DTS = 2: hs _ 4 — 5 a ö 1 — — — _— —
+PPP / A FGSEAPEI ex, r p wu 8 * , 28 1 r nr . 5
 * - * * * 8 +» - 4 e : MY or 2 * .
 oy - a = * £ N * * * r . * L *
 * . 8 1
@@ -9885,13 +10315,15 @@ oy - a = * £ N * * * r . * L *
 by y
 £
 
-4 Wi 5 . _ — "FEY n 0 4 12 ” 8 n Ls id tit 28 >: aid 2 . Ne * "3. Ms: N n n K A. T 9 A A * 7 en 2 * A N 2 r 4 CY * „
+4 Wi 5 . _ — "FEY n 0 4 12 ” 8 n Ls id tit 28 >: aid 2 . Ne * "3. Ms: N n n K
+A. T 9 A A * 7 en 2 * A N 2 r 4 CY * „
 * © * b VE wt - 3 7 2. 3
 5 rr. 4% * n * 9 n I — N 7 N Ve [|
 4 *
 - Py
 
-ke OR 2 Lat ö * Io Eb Coe ab or, Ü RS 9 RY 1 . wet 1. K N E Y Co L -
+ke OR 2 Lat ö * Io
+Eb Coe ab or, Ü RS 9 RY 1 . wet 1. K N E Y Co L -
 - +. ts
 * 7
 
@@ -9914,7 +10346,9 @@ merchandizes, which ſeveral nations ſend to the
 
 Indies, are very dear, the inhabitants of that country give a great deal of their commodities, which is gold and filver, for very little of thoſe of fo-
 
-reigners: the contrary to this happens when they Dare at a low price. It would perhaps be of uſe, "that theſe nations ſhould under- ſell each other, in order that the merchandizes carried to the Indies might be always cheap. Theſe are principles which deſerve to be examined, without ſeparating them however from other conſiderations ; the ſafe-
+reigners: the contrary to this happens when they
+Dare at a low price. It would perhaps be of uſe,
+"that theſe nations ſhould under- ſell each other, in order that the merchandizes carried to the Indies might be always cheap. Theſe are principles which deſerve to be examined, without ſeparating them however from other conſiderations ; the ſafe-
 
 ty of the Indies, the adyantages of only one Cu-
 
@@ -9949,7 +10383,8 @@ vages, and among civilized nations, thoſe |
 Tombactu, in the middle of Africa, have no need of money, for they exchange their ſalt for gold.
 The Moor puts his ſalt in a heap, and the Negro
 | his duſt in another; if there is not gold enough,
-the Moor takes away ſome of. his ſalt, or the Ne- F gro adds more gold, till both parties are ſatisfied. - EY Bur when a nation traffics with a great vane- =
+the Moor takes away ſome of. his ſalt, or the Ne- F gro adds more gold, till both parties are ſatisfied. - EY
+Bur when a nation traffics with a great vane- =
 | ty of merchandizes, money becomes neceſſary; be-
 cauſe a metal eaſily carried from place to place,
 | ſaves the great expences, which people would be
@@ -9991,7 +10426,8 @@ O77 * hk - | r i» af . 1 3 >» l >; * 2 1
 
 +: i Ke e ee * * * — Ss 4 5
 
-: "+ $a 1 * Ew . 1 3 4 » 7 g 1 £
+: "+ $a 1 *
+Ew . 1 3 4 » 7 g 1 £
 —
 * -
 
@@ -10012,7 +10448,8 @@ perfectly repreſents all things; and, on the other, all things perfectly repre�
 | the laws favour the diſhoneſt debtor, his effects 23
 are no longer a repreſentative or ſign of money. =
 | With reſpe& to a defpotic government, it would be
-a prodigy, did things there repreſent their ſign. 5 Tyranny and diſtruff make every one bury their ſpecie: things are not there then the repreſentative of money.
+a prodigy, did things there repreſent their ſign. 5
+Tyranny and diſtruff make every one bury their ſpecie: things are not there then the repreſentative of money.
 
 LIOISLATOoRS have aste had the art, not only to make things, in their own nature, the repreſentative of ſpecie, but to convert them into ſpecie, like the current coin. Cæſar, when he was
 + dictator, ſuffered debtors to give their lands in
@@ -10027,7 +10464,10 @@ thoſe have a treaſure concealed in Me earth. Hiſt. A |
 | giers by Longier de Taſſis, ©
 rs be civil War, book Zo
 
-4 . N a dd es his * * a "ITY Re n 2 nen Es LY C. 4 CITY n eo. 22877, L Lt J N 36 Ve 5 N 0 2 . a : 2 \
+4 . N a dd es his * * a "ITY
+Re n 2 nen Es LY C. 4
+CITY n eo. 22877, L Lt J N
+36 Ve 5 N 0 2 . a : 2 \
 
 * ; 1 3 * 2 © y
 
@@ -10053,7 +10493,9 @@ Money is not only a ſign of things; it is likewiſe a ſign and repreſentative
 LE . R
 P 7 1 pl 1 , {2% . 9 9 52 n * A * 6 4 *
 * * 0 - N * ey 0 . W n 1 = 1 1 arte. * 1 Q
-128 "II" ns (cs WOE 5 8 284 {Dex 8 R 5 9 8 #23 S Fern 5 . * y = ** 0 F r P 4 * 5 N 2 een at * 5 A BIR ** 5 9 e * * > 4 * #X -4 4% * 5 * * "pA et; =y 4 2907 9 N 2 * » 4 R RISE” 2, fe 4 F N Y 4 4 of _ *
+128 "II" ns (cs WOE 5 8 284 {Dex 8 R 5 9 8 #23 S Fern 5 . * y = ** 0 F r P 4 * 5 N 2 een at * 5 A BIR ** 5 9 e * * > 4 * #X -4 4% * 5 * * "pA et; =y 4 2907 9 N 2 * »
+4 R RISE” 2, fe 4 F N
+Y 4 4 of _ *
 
 —— | ” ” 1 1 w s. * „
 
@@ -10072,7 +10514,8 @@ ads ?
 as vilized nations commonly make uſe of ideal in {money only, becauſe they have converted their real money into ideal. At firſt, their real money was miſt ſome metal of a certain weight and ſtandard: but hen' ſoon diſhoneſty or want made them retrench a part ay, of the metal from every piece of money, to which ;
 Irs: they left the ſame name; for example, from a livre
 
-lat a pound weight they took half the filver, and ſtill continued to call it a livre; the piece which was the twentieth part of a pound of filver, they continued Sto call a ſou, though it is no more the twentieth
+lat a pound weight they took half the filver, and ſtill continued to call it a livre; the piece which was the twentieth part of a pound of filver, they continued
+Sto call a ſou, though it is no more the twentieth
 
 part of this pound of filver. By this method the irre is an ideal tivre, and the ſou an ideal ſou.
 
@@ -10080,7 +10523,10 @@ hus of the other ſubdivifions; and ſo far may this be carried, that what we ca
 
 *
 
-the happen, that we have no piece of money of tzãe elve preciſe value of a livre, nor any piece exactly 1 'ree worth a ſou: Then the livre and the fon will be Tith purely ideal. They may give to any piece of mo-
+the happen, that we have no piece of money of tzãe
+elve preciſe value of a livre, nor any piece exactly 1
+'ree worth a ſou: Then the livre and the fon will be
+Tith purely ideal. They may give to any piece of mo-
 
 ney the denomination of as many livres and as many ſous as they pleaſe; the variation may be coninual; becauſe it is as eaſy to give another name to a thing, as it is difficult to alter the thing it · wy
 delf. e | | a
@@ -10113,20 +10559,23 @@ boy draw it from amongſt themſelves, or fetch it from the mines, muſt daily i
 CHAP. V.
 | Cantinuation of the ſame Subject.
 
-"THE bullion drawn from the American mines, imported into Europe, and from thence ſent to the Eaſt, has greatly promoted the navigation of the European nations; for it is a merchandize which Europe receives in exchange from America, and which ſhe ſends in exchange to the Indies. A large quantity of gold and ſilver is therefore an advantage, when we conſider theſe metals as a mer-
+"THE bullion drawn from the American mines, imported into Europe, and from thence ſent to the Eaſt, has greatly promoted the navigation of the European nations; for it is a merchandize which
+Europe receives in exchange from America, and which ſhe ſends in exchange to the Indies. A large quantity of gold and ſilver is therefore an advantage, when we conſider theſe metals as a mer-
 
 38 THR 3 | noox 21. -
 
 efſes
 
-ther ch it conprey of the Tarorld,
+ther ch it conprey of the
+Tarorld,
 
 | "CR? Vc + * 6 22 # |
 2 9 chandiae: but AY 18 pin when er |
 
 : 2 , $ an 12 *
 * Ae "_ ada + 4 = * * wh AP * nd df * Nan
-n A 88 N R 9 Mi —_” OR Te F I z *. * * 9 8 F e * A . ” 0 Te EY ARS Paths 1 LES 7 # ht
+n A 88 N R 9 Mi —_” OR Te F I z *. * * 9
+8 F e * A . ” 0 Te EY ARS Paths 1 LES 7 # ht
 - 28 4 N n * n 3 +7 * D x 5 * N 2
 7 % n *% «a y z
 * LY
@@ -10148,7 +10597,8 @@ The Reafen why Intereft was lowered one half after
 
 the ens 26 ef the Ladies.
 
-E are inforgied by Garcilafſo $, that in Spain, after the conqueſt of the Indies,
+E are inforgied by Garcilafſo $, that in
+Spain, after the conqueſt of the Indies,
 
 the intereſt, which was at ten per cent. fell to five.
 
@@ -10189,7 +10639,8 @@ N W r Lig 5 20 * *
 "THE SPIRIT: poor It 9 on this time they were unable to bring intereſt to its ancient ſtandard, becauſe the quantity of ſpecie brought to Europe has been increaſing yearly. Beſides, as the public funds of ſome ſtates, founded on riches - procured by commerce, gave but a very ſmall intereſt, it became neceſſary for the contracts of individuals to be regulated by theſe. In fine, the courſe of exchange having ren-. dered the conveying oſ ſpecie from one country to another remarkably eaſy, money cannot be ſcarce in a place where they may be ſo readily ſupplied
 with it, "7 thoſe who have it in plenty. |
 
-CHAP. VI. 2 How the Price of Things is fixt in the Paridfun FI
+CHAP. VI. 2
+How the Price of Things is fixt in the Paridfun FI
 | * Sign of Riches. |
 
 ONEY is the price of merchandiz zes or
@@ -10207,10 +10658,12 @@ one to be purchaſed, and that this is diviſible like
 
 money: a part of this merchandize will anſwer to a part of the maſs of gold and ſilver; the half Nn; the total of the one, to the half of the total of the
 
-2 " ine nn 5 5 To - N 5
+2 " ine nn 5 5 To -
+N 5
 7
 
-other; the tenth, the bundredth, the tholſſandth ty 7 part of the One, to the tenth, the hundr edth, the S thouſandth part of the other. But as that which
+other; the tenth, the bundredth, the tholſſandth ty 7 part of the One, to the tenth, the hundr edth, the
+S thouſandth part of the other. But as that which
 „ | conſtitutes property amongſt mankind is not all at
 4 7 once in trade; and as the metals or money,-which
 * are the ſign of property, are not all in trade at the
@@ -10261,7 +10714,8 @@ certain commodity or merchandize is worth three
 
 "7
 
-"oY FR * n 1 "0 * a * 3 Cu. with £ — 1 8 L LMS i ig cc "TINY
+"oY FR * n 1 "0 * a * 3 Cu. with £ — 1 8 L
+LMS i ig cc "TINY
 - - 7 W 1 > \
 
 * * Fa : W 8 Þ 5 * * y
@@ -10286,18 +10740,21 @@ Is we ſuppoſe che quantity of ſpecie in . doubled, it will be neceſſary to 
 in the macoute; but if, in doubling! the ſpecie, |
 you double alſo the macoute, the proportion ill remain the ſame as before the doubling of either.
 
-Ir ſince the diſcovery of the Indies, gold and flyer have increaſed in Europe in the proportion of I to 20, the price of proviſions and merchandizes muſt have been inhanced in proportion of 1 to
+Ir ſince the diſcovery of the Indies, gold and flyer have increaſed in Europe in the proportion of
+I to 20, the price of proviſions and merchandizes muſt have been inhanced in proportion of 1 to
 20. But if, on the other hand, the number of
 merchandizes has increaſed as 1 to 2, it of courſe follows, that the price of theſe merchandizes and proviſions, having been raiſed in proportion of 1 to 20, and fallen in proportion of 1 to 2, it neceffarily follows, I ay, that the- PIE is only
 as I to 10. |
 
-Tax quantity of eh oe merchandizes increaſes by an augmentation of commerce, the augmentation of commerce by an augmentation of the Foie which ſucceſſively arrives, and 1 new ths of
+Tax quantity of eh oe merchandizes increaſes by an augmentation of commerce, the augmentation of commerce by an augmentation of the
+Foie which ſucceſſively arrives, and 1 new ths of
 
 K %
 
 4 _ 1 4 * 20 * 2 * * "9 a es, on * "EP £4 9 1 e N * U. "IP Pry _—
 I OE R aan a R * \ Ms EY A > | bb; pes
-wr As ets bi 5 9 n 9 * SABLE av 1 4 [4 7 n r N 2 0 mM . MF T4 * * Re x 1 "IVE * if . e : 7 3 3 ? ! j „ 5 : N F i * X 4 1 » * 12 $4 2 70 . 29 : a - 3 * —
+wr As ets bi 5 9 n 9 * SABLE av 1 4 [4 7 n r N 2 0 mM . MF T4 * *
+Re x 1 "IVE * if . e : 7 3 3 ? ! j „ 5 : N F i * X 4 1 » * 12 $4 2 70 . 29 : a - 3 * —
 
 b
 
@@ -10362,11 +10819,13 @@ Dar 29. TON 'H A P. 21 * 1 7 el n
 
 "oF wht Hs
 4 |
-HE relative NNE rc 2 ſcarcity of ſpecie in diffeterit countries, forms what is called Fac courſe of exchange.
+HE relative NNE rc 2 ſcarcity of ſpecie in diffeterit countries, forms what is called
+Fac courſe of exchange.
 
 " EXCHANGE is a fixing of the e and wo⸗
 
-mentary value of money. © '' SILVER, as a metal, has a Ot Tike all duke merchandizes, and an additional value as it is capable of becoming the fign of other mErchandizes.
+mentary value of money. ©
+'' SILVER, as a metal, has a Ot Tike all duke merchandizes, and an additional value as it is capable of becoming the fign of other mErchandizes.
 If it were no more than a mere merchandise, it |
 would lofe much of its value. Apes
 | " Sifvun,” as money, has a value, which jus |
@@ -10379,11 +10838,14 @@ tween the ſeveral metals made uſe” of ab "motiey.
 3. He eſtabliſhes the weight and ſtandard' of eve-
 piece of mon 18 In ſhort, 4. he gives to ebe ry piece that value, of which I haye' Lat
 1. Matt ban the valle in 4 1
-ſpects ien free bulie, We Tei fixed by Taw. .
+ſpects ien free bulie, We Tei fixed by
+Taw. .
 
 Tre coin of every ſtate has, beſides this, a relative value, as it is compared with the money of other countries, 'This relative value is eſtabliſhed by the exchange; and depends much on its poſitive value. It is fixed by the general opinion of the merchants, never by the decrees of the prince;
 
-e 2 W R r 9 Kb ae ws. wales nt Lei a; N 4 R n 11 b
+e 2 W R r
+9 Kb ae ws. wales nt Lei a; N 4
+R n 11 b
 
 7 n as -* ile cot f 88 2 ä „„ 7 TE EN 22 : * % the 7 i 4 F n 2 K . ks $ ** , 4 e n
 * ; 4 * wo 3
@@ -10392,14 +10854,19 @@ e 2 W R r 9 Kb ae ws. wales nt Lei a; N 4 R n 11 b
 | Hats K n OP! S144 ar '  Yg *©
 pbeeauſe it is ſubject / to inceſſant en and; de-
 
-pends on a thouſand accidents. main 170 Tx ſeveral: nations, in 0 this. N va-Ines are chiefly guided by that which has the greateſt quantity of ſpecie. If iſhe has as much ſpecie as all the; others together, it is then moſt proper for the others to zegulate theirs by her ſtandard 3 and the regulation between all the others will pretty nearly agree with the regulation! made with this: principal nation. f I the actual ſtate of the globe, Holland is ; the nation we are ſpeaking: of. Let us mine the courſe of exchange with regard to her...
-Tux have, in Holland, a piece of 8 called a florin, worth twenty ſous, or ſorty half-ſous, or gros. But, to render our ideas. as imple as poi · ble, let us imagine that they have not any ſuch piece of money in Holand as a florin, and that they have no gther but the gros: à man ho ſfould bayeia thouſand florins, would have forty thouſand gros; and ſo of the reſt. Now the exchange with Holland is determined by our knowledge, how ma-
+pends on a thouſand accidents. main 170
+Tx ſeveral: nations, in 0 this. N va-
+Ines are chiefly guided by that which has the greateſt quantity of ſpecie. If iſhe has as much ſpecie as all the; others together, it is then moſt proper for the others to zegulate theirs by her ſtandard 3 and the regulation between all the others will pretty nearly agree with the regulation! made with this: principal nation. f
+I the actual ſtate of the globe, Holland is ; the nation we are ſpeaking: of. Let us mine the courſe of exchange with regard to her...
+Tux have, in Holland, a piece of 8 called a florin, worth twenty ſous, or ſorty half-ſous, or gros. But, to render our ideas. as imple as poi · ble, let us imagine that they have not any ſuch piece of money in Holand as a florin, and that they have no gther but the gros: à man ho ſfould bayeia thouſand florins, would have forty thouſand gros; and ſo of the reſt. Now the exchange with
+Holland is determined by our knowledge, how ma-
 
 ny gros every piece of, money in our countries is
 
 worth and as the French generally reckon hy crown of three livres, the exchange makes it neceſſary for them to know how many gras are contained in a crown of three livres. If the courſe of enchange i is. at fifty · four, a crown: of three livres
 will be worth fifty · ſour gros; if it is at. fixty, it |
-will be worth. ſixty. gros. If fixer. is ſcarce in France, a crown of three livres will, be.xorth,morebos; if plentifgl it Finde u ch 1 Wy ;
+will be worth. ſixty. gros. If fixer. is ſcarce in
+France, a crown of three livres will, be.xorth,morebos; if plentifgl it Finde u ch 1 Wy ;
 
 nh 94m; 4529 yd; oy 235Hb som on ri 363b «7
 
@@ -10407,16 +10874,23 @@ nh 94m; 4529 yd; oy 235Hb som on ri 363b «7
 
 ">
 
-4 0 * 1 1 24 Y „ n * ..& ati \ 5B N 2 4 Þ he * , * n R iS gs dd. _ ” GO IT WONT. n a > 4x 4 _— wy _ 5 1 . a A * * J 4 * =», — #4 4 4 A WC FS 18 1 1 2 . p * oy G 7 bY 1 * n : BE 9 TY R = . *
+4 0 * 1 1 24 Y „ n * ..& ati \ 5B
+N 2 4 Þ he * , * n R iS gs dd. _ ” GO IT WONT. n a > 4x 4 _— wy _ 5 1 . a A * * J 4 * =», — #4 4
+4 A WC FS 18 1 1 2 . p * oy G 7 bY 1 * n : BE 9 TY R = . *
 > : = 1 4
 * 2 .
 0 . 8
 % Py
 
 2465 Turk 3$21k1T” BOOK Ern.
-Tuts ſcarcity or plenty, from whence reſults the changeableneſs of the courſe of exchange, is not the real, but a relative ſcarcity or plenty. For example; when France has greater occaſion for funds in Holland, than the Dutch of having funds in France, ſpecie is faid to be common in Frante, and ſcaree in England; and vice dere.
-Uu r us ſuppoſe that the courſe of exchange with Holland is at fifty-four, If France and Helland compoſed only one city, they would act as we do when we give change for a crown: the Frenchman would take three livres out of his pocket, and the Dutchman fiſty-four gros from his. But as there is ſome diſtance. between Paris and Amſter - dam, it is neceffary that he, who for my crown of three livres gives me fiſty-four gros, which he has in Holland, ſhould give me a bill of exchange — fifty-four gros payable in Holland. The gros is not the thing in dueltzen; but a bill Forwhat ſum. Thus in order to judge of the + ſcareity or plenty of ſpecie, we muſt know if there are in France more bills of fiſty- four gros drawn upon Holland, than there are crowns drawn upon France.
-If there are more bills from Holland than there are from France, ſpecie i is ſcarce in France, and common in Holland; it then becomes neceſſary that the exchange ſhould riſe, and that they give for my crown more than fifty-foyr gros; nn wit will not part with it; and vice verſa. A $4 14658 Tuvs the different turns in the cout bf exchange form an aceount of debtor and creditor, which muſt be oſten ſettled; and Which the ſtate in debt can no more diſcharge by exchange, than
+Tuts ſcarcity or plenty, from whence reſults the changeableneſs of the courſe of exchange, is not the real, but a relative ſcarcity or plenty. For example; when France has greater occaſion for funds in Holland, than the Dutch of having funds in
+France, ſpecie is faid to be common in Frante, and ſcaree in England; and vice dere.
+Uu r us ſuppoſe that the courſe of exchange with
+Holland is at fifty-four, If France and Helland compoſed only one city, they would act as we do when we give change for a crown: the Frenchman would take three livres out of his pocket, and the Dutchman fiſty-four gros from his. But as there is ſome diſtance. between Paris and Amſter - dam, it is neceffary that he, who for my crown of three livres gives me fiſty-four gros, which he has in Holland, ſhould give me a bill of exchange — fifty-four gros payable in Holland. The gros is not the thing in dueltzen; but a bill Forwhat ſum. Thus in order to judge of the + ſcareity or plenty of ſpecie, we muſt know if there are in
+France more bills of fiſty- four gros drawn upon
+Holland, than there are crowns drawn upon France.
+If there are more bills from Holland than there are from France, ſpecie i is ſcarce in France, and common in Holland; it then becomes neceſſary that the exchange ſhould riſe, and that they give for my crown more than fifty-foyr gros; nn wit will not part with it; and vice verſa. A $4 14658
+Tuvs the different turns in the cout bf exchange form an aceount of debtor and creditor, which muſt be oſten ſettled; and Which the ſtate in debt can no more diſcharge by exchange, than
 
 + There is mock ſpecs in lace, when date js ass, Pee tha
 paper ; there is little, when there is more paper than ſpecies +; .--
@@ -10433,7 +10907,8 @@ TS TYF=Y
 
 an individual can pay a debt by giving change for 2 piece of ſilver.
 
-Wæx will ſuppoſe that there are but thang Ges in the world, France, Spain, and Holland; that ſ ſeveral individuals in Spain are indebted to France to the value of one hundred thouſand marks of ſil· ver; and that ſeveral individuals of France owe in Spain one hundred and ten thouſand marks: now, if ſome circumſtance both in Spain and France ſhould cauſe each to withdraw his ſpecie, what will then be the courſe of exchange ? Theſe two
+Wæx will ſuppoſe that there are but thang Ges in the world, France, Spain, and Holland; that ſ ſeveral individuals in Spain are indebted to France to the value of one hundred thouſand marks of ſil· ver; and that ſeveral individuals of France owe in
+Spain one hundred and ten thouſand marks: now, if ſome circumſtance both in Spain and France ſhould cauſe each to withdraw his ſpecie, what will then be the courſe of exchange ? Theſe two
 
 nations will xeciprocally acquit each other of an
 
@@ -10462,7 +10937,9 @@ k
 20 x
 
 : ww 47 A Bi :
-os: Ss —_—_ > * < * * * S197 by I * > 7 . 4 "PL * :
+os: Ss —_—_ > * < * * * S197 by
+I * > 7 .
+4 "PL * :
 :
 
 4 hy R * , 1 Ye al ne _ 7 n 4 2 r * th. F ES end ds — 2 ev pe 9 = 4 7 I. * 2 N 2 * 2 * , e EN 8
@@ -10482,7 +10959,8 @@ In the actual ſtate of ſpecie , the par is 5 nearly at fifty-four gros to the 
 IN order to know the loſs and gain of a ſtate, in a particular ſituation of exchange, it muſt be conſidered as debtor and creditor, as buyer and ſeller. - When the exchange is below par, it loſes as a debtor, and gains as a creditor; it loſes as a buyer, and gains as a ſeller. It is plain it loſes as debtor : ſuppoſe, for inſtance, France owes Hol. land a certain number of gros, the fewer gros there
 
 are in a crown, the more crowns ſhe has to pay.
-On the other hand, if France is creditor for a certain number of gros, the leſs number of gros there are in a crown, the more crowns" ſhe will receive. The fate loſes alſo as a buyer; for, there muſt be the fame number of gros, to purchaſe the ſame quantity of merchandizes; and while the change is low, every French crown is worth fewer 'gros. For the ſame reaſon the ſtate gains as a ſeller: I ſell my merchandize in Holland for a certain number of gros; I recejve then more crowns in France, when for every fifty gros I receive a crown, than I ſhould do if I received only the fame crown for every fifty-four. The contrary to this takes place in the other ſtate. If the Dutch are indebted a certain number of crowns to France,
+On the other hand, if France is creditor for a certain number of gros, the leſs number of gros there are in a crown, the more crowns" ſhe will receive. The fate loſes alſo as a buyer; for, there muſt be the fame number of gros, to purchaſe the ſame quantity of merchandizes; and while the change is low, every French crown is worth fewer
+'gros. For the ſame reaſon the ſtate gains as a ſeller: I ſell my merchandize in Holland for a certain number of gros; I recejve then more crowns in France, when for every fifty gros I receive a crown, than I ſhould do if I received only the fame crown for every fifty-four. The contrary to this takes place in the other ſtate. If the Dutch are indebted a certain number of crowns to France,
 
 + With the expence of carriage and infurance dedudtcd,
 + In 2744.
@@ -10495,7 +10973,10 @@ RY F r R n gane, OO WE TI IO OTH RTP . * a * N P 4 9 7 * 1 * N 8 a Se] P 9 0 4 2
 
 „le 2495
 
-they will it gains? if this money is owing to them. they will loſe; is theys fell they Tee andaf * be" ner, gain. ne iin n Ir is proper to purſue tis: ſomethings Aube When the exchange is below par; for inſtance, if ir be at fifty inſtead of fifty-four, it ſnould follow that France on ſending; bills of exchange to Holland-for'fiftysfout thouſand crowns, could buy mer-- chandizes only to the value of fifty thouſand; and that, on the other hand, the Dutch ſending the value of fifty thoufand crowns to Franoe, might. buy + fifty-four: thouſand; / which makes a: difference of M; that is, a Joſs: to France of more than 5; ſothat France: would be obliged” to ſend to Holland? more in ſpecie or merchandize, than ſhe would do was the exchange at par. And as the miſchief muſt conſtantly increaſe, becauſe a debt of this: kind would bring the exchange ſtill lower, France would in. the end be ruined. It ſeems, I: ſay, as: if this ſhould certainly follow; and yet it ddes not, becauſe of the principle which F have + elſewhere-
+they will it gains? if this money is owing to them. they will loſe; is theys fell they Tee andaf * be" ner, gain. ne iin n
+Ir is proper to purſue tis: ſomethings Aube
+When the exchange is below par; for inſtance, if ir be at fifty inſtead of fifty-four, it ſnould follow that France on ſending; bills of exchange to Holland-for'fiftysfout thouſand crowns, could buy mer-- chandizes only to the value of fifty thouſand; and that, on the other hand, the Dutch ſending the value of fifty thoufand crowns to Franoe, might. buy + fifty-four: thouſand; / which makes a: difference of
+M; that is, a Joſs: to France of more than 5; ſothat France: would be obliged” to ſend to Holland? more in ſpecie or merchandize, than ſhe would do was the exchange at par. And as the miſchief muſt conſtantly increaſe, becauſe a debt of this: kind would bring the exchange ſtill lower, France would in. the end be ruined. It ſeems, I: ſay, as: if this ſhould certainly follow; and yet it ddes not, becauſe of the principle which F have + elſewhere-
 
 _ eſtabliſhed; which is; that ſtates always lean to-
 
@@ -10512,13 +10993,18 @@ A
 
 bee book 20. cap, 2 j "IF
 
-4 n * py — 9 * ä R Wa ITE SO tt *
+4 n * py — 9 * ä
+R Wa ITE SO tt *
 * \ F o Ft - =
 * 18 5 CHANT SY * 8 * a
 8 2
 * * - a
 
-250 THEvSPIRET bob XK tween the French and the Dutch; fer when a mer - chant can gain, he  cafily ſhares his profit : there ariſes then a communication of profit between the French and the Dutch. In the ſame manner the French, who bought merchandizes of Holland for fifty · four thouſand gros, and Who, when the ex-Change was at fifty-four, paid for them a thauſand crowns, will be obliged to add I niore in French crowns to buy the fame merchandizes. But the French merchant being ſenfible. of the loſs he ſuffers, will take up leſs of the merchandize of Holland. The French and the Dutch merchant will then be both loſers, the ſtate will ĩnſenſibly fall into a balance, and the lowering of the exchange will not be attended with all thoſe. inconveniencics
+250 THEvSPIRET bob XK tween the French and the Dutch; fer when a mer - chant can gain, he  cafily ſhares his profit : there ariſes then a communication of profit between the
+French and the Dutch. In the ſame manner the
+French, who bought merchandizes of Holland for fifty · four thouſand gros, and Who, when the ex-
+Change was at fifty-four, paid for them a thauſand crowns, will be obliged to add I niore in French crowns to buy the fame merchandizes. But the
+French merchant being ſenfible. of the loſs he ſuffers, will take up leſs of the merchandize of Holland. The French and the Dutch merchant will then be both loſers, the ſtate will ĩnſenſibly fall into a balance, and the lowering of the exchange will not be attended with all thoſe. inconveniencics
 which we had reaſon to be afraid of. |
 
 A MERCHANT may ſend his fivek into 2 foreign country, when the exchange is below Par, without injuring his fortune; betauſe, when it returns, be recovers what be had loſt; but a prince, who ſends only ſpecie into a foreign re coupon
@@ -10541,9 +11027,12 @@ KF 9 Mg 1 R KS ©
 
 —
 
-char. Xs of L 4A * 8. 2 a certain proportion, and that in the very nature of things. If the courſe of exchange from Ireland to England is below par, and that of England to Holland is alſo under par, that of Ireland to Holland will be ſtill lower; that is, in the compound ratio of that of Ireland to England, and that of England to Holland; for a Dutch merchant, who can have his ſpecie indirectly from Ireland, by the way of England, will not chuſe to pay dearer, by having it in the direct way. This, I ſay, . ought naturally to be the caſe: but, however, it is not exactly ſoz there are always circumſtances which vary theſe things: and the different profit 7 of drawing by one place, or of drawing by ano- <A ther, conſtitutes the particular art and dexterity of 2 the bankers, which does not belong to the Oe ſubject. 734 Wurm a fate raiſes its ſpecie, for example, when it gives the name of ſix livres, or two crowns, to what was before called three livres, or one crown,
+char. Xs of L 4A * 8. 2 a certain proportion, and that in the very nature of things. If the courſe of exchange from Ireland to England is below par, and that of England to Holland is alſo under par, that of Ireland to
+Holland will be ſtill lower; that is, in the compound ratio of that of Ireland to England, and that of England to Holland; for a Dutch merchant, who can have his ſpecie indirectly from Ireland, by the way of England, will not chuſe to pay dearer, by having it in the direct way. This, I ſay, . ought naturally to be the caſe: but, however, it is not exactly ſoz there are always circumſtances which vary theſe things: and the different profit 7 of drawing by one place, or of drawing by ano- <A ther, conſtitutes the particular art and dexterity of 2 the bankers, which does not belong to the Oe ſubject. 734
+Wurm a fate raiſes its ſpecie, for example, when it gives the name of ſix livres, or two crowns, to what was before called three livres, or one crown,
 | this new denomination, which adds nothing real to
-the crown, ought not to procure a ſingle gros more by the exchange. We ought only to have for the two mew crowns the fame number of gros which we before received for the old one. If this does not happen, it muſt not be imputed-as an effect of 'Y the regulation itſelf; but to the novelty and ſud- 4 denneſs of the affair. The exchange adheres to 4 what is already eſtabliſhed, and is not le me _ after a certain time. Mi Wurm a ſtate, inſtead of only We the ſpeeie by a law, calls it in, in order to leſſen its ſize, it often happens, that during the time taken up in its paſſing again through the mint, there are two kinds of * the large, which is the n and.
+the crown, ought not to procure a ſingle gros more by the exchange. We ought only to have for the two mew crowns the fame number of gros which we before received for the old one. If this does not happen, it muſt not be imputed-as an effect of 'Y the regulation itſelf; but to the novelty and ſud- 4 denneſs of the affair. The exchange adheres to 4 what is already eſtabliſhed, and is not le me _ after a certain time. Mi
+Wurm a ſtate, inſtead of only We the ſpeeie by a law, calls it in, in order to leſſen its ſize, it often happens, that during the time taken up in its paſſing again through the mint, there are two kinds of * the large, which is the n and.
 | L 6
 
 E . PE 0 020 "eee
@@ -10646,7 +11135,8 @@ the other bankers to give him bills of exchange at
 
 a very high price. By theſe means, his Nofit, in
 
-4 nd * * ö TY Malt Bak # en LG 4. 4a end nn hg "Re Ce R * oy
+4 nd * * ö
+TY Malt Bak # en LG 4. 4a end nn hg "Re Ce R * oy
 * * FI F o 3 7 $ +
 F * 8 75 * * ><.
 2 q g - -
@@ -10656,7 +11146,9 @@ F * 8 75 * * ><.
 234. THE-/SPIRTT., O .
 hs end; compenſates, in a great meaſure, for the ||
 foſs be ſuffered at the beginning. |
-'» DURING theſe tranſactions it is obvious the Rate muſt be in a dangerous crifis. Specie muſt become vaſtly ſcarce; 1. becauſe much the greateſt part is cried down: 2. becauſe a part will be Fent into foreign countries: 3. becauſe every one will lay it up, as not being willing to give that profit to the ſovereign, -which he hopes to receive himfelf. It is dangerous to do it flowly; and dangerous likewiſe to do it in too much haſte. If the ſuppoſed gain be immoderate, the inconveniencies increaſe i in proportion.
+'» DURING theſe tranſactions it is obvious the
+Rate muſt be in a dangerous crifis. Specie muſt become vaſtly ſcarce; 1. becauſe much the greateſt part is cried down: 2. becauſe a part will be
+Fent into foreign countries: 3. becauſe every one will lay it up, as not being willing to give that profit to the ſovereign, -which he hopes to receive himfelf. It is dangerous to do it flowly; and dangerous likewiſe to do it in too much haſte. If the ſuppoſed gain be immoderate, the inconveniencies increaſe i in proportion.
 
 Wx ſee, from what has been already ſaid, that
 
@@ -10664,9 +11156,12 @@ we We the exchange is lower than the ſpecie, a pro-
 
 Kt may be made by ſending it abroad; for the fame reaſon, when it is higher than the bete, there is b in caufing it to return, _
 
-Bo r there is a caſe in which profit may made by ſending the ſpecie out of the kingdom, andere the exchange is at par; that is, by ſending it into a forcign country to be coined over again. When It returns, an advantage may be made of it, whether it be circulated in the country, or you for fo-: e 120 I a company hits been eve lic in ae wich s an
+Bo r there is a caſe in which profit may made by ſending the ſpecie out of the kingdom, andere the exchange is at par; that is, by ſending it into a forcign country to be coined over again. When
+It returns, an advantage may be made of it, whether it be circulated in the country, or you for fo-: e 120
+I a company hits been eve lic in ae wich s an
 - immenſe ſtock, and this ſtock has in a few months
-deen raiſed twenty or twenty-five times above the original purchaſe; if, again, the ſame ſtate eſtabliſhed a bank, whoſe bills were to perform the ofhee of ſpecie, while the numerary value of theſe bills was prodigious, in order to anſwer to the numerary value of the ſtocks, (this is Mr. Law's Sy-Remz) it would follow, from the nature of things, that theſe ſtocks and theſe bills would diſappear in
+deen raiſed twenty or twenty-five times above the original purchaſe; if, again, the ſame ſtate eſtabliſhed a bank, whoſe bills were to perform the ofhee of ſpecie, while the numerary value of theſe bills was prodigious, in order to anſwer to the numerary value of the ſtocks, (this is Mr. Law's Sy-
+Remz) it would follow, from the nature of things, that theſe ſtocks and theſe bills would diſappear in
 
 1C
 
@@ -10682,7 +11177,8 @@ bove their original value, without giving a number of people the means of procur
 
 part of their effects to the nation that regulates the
 
-exchange. A project for making continual remittances into a foreign country, muſt lower the exchange. Let us ſuppoſe, that at the time of the Syſtem, in proportion to the ſtandard and weight
+exchange. A project for making continual remittances into a foreign country, muſt lower the exchange. Let us ſuppoſe, that at the time of the
+Syſtem, in proportion to the ſtandard and weight
 
 of the ſilver coin, the exchange was fixed at forty
 
@@ -10696,7 +11192,8 @@ thirty- eight, thirty / ſeven, & c. This proceeded: fo far, that aſter a While
 
 gros, and at laſt there was no exchange at all.
 
-In this caſe the exchange ouglit to have ag lated the proportion between the fpecie and the paper af France, I ſuppoſe, that by the weight ani ſtandard of the crown of ſilver, the arown af three Uivres in filver was worth forty gros, amd that the exchange being made in paper, the cron of three livres in paper was worth only eight gros, the diſ- ference was four · fiſths. The cron af three livres
+In this caſe the exchange ouglit to have ag lated the proportion between the fpecie and the paper af France, I ſuppoſe, that by the weight ani ſtandard of the crown of ſilver, the arown af three
+Uivres in filver was worth forty gros, amd that the exchange being made in paper, the cron of three livres in paper was worth only eight gros, the diſ- ference was four · fiſths. The cron af three livres
 in paper was then worth nen leſs than the |
 
  erown of three livees Os. 7 bit Ya:
@@ -10718,25 +11215,31 @@ Ns |
 
 9
 
-_ 3 Ry oy 1 RRR R
+_ 3 Ry oy 1
+RRR R
 
 2 20%
 
-256 Tr WEVSPIRET BOOK XX1Þ, POTS 2 1a v2 5111 * "PI" fer SIR} 1 1 eri! 0H A P. N. um
+256 Tr WEVSPIRET BOOK XX1Þ,
+POTS 2 1a v2 5111 * "PI" fer SIR} 1 1 eri! 0H A P. N. um
 
 1 E 5 oe ted * En Ap 7 28
 
-o& — F the Romans with regard to S162 7 2112759) OTE. Sno Yo 5ts eh Hon
+o& — F the Romans with regard to
+S162 7 2112759) OTE. Sno Yo 5ts eh Hon
 
 7
 
 V8 Ren 977 15 Si 5 e Mts
 
-OW great ſoever the exertion cy 1 been in our times, with regard to the ſpecie of — during the adminiſtration of two ſucceſ- five miniſters, {til it was greatly exceeded by the Romans; not at the time when corruption had
+OW great ſoever the exertion cy 1 been in our times, with regard to the ſpecie of — during the adminiſtration of two ſucceſ- five miniſters, {til it was greatly exceeded by the
+Romans; not at the time when corruption had
 
-erept into their republic, nor when they were in a Kaze of anarchy; but when they were, as much by their wiſdom as their courage, in the full vigour
+erept into their republic, nor when they were in a
+Kaze of anarchy; but when they were, as much by their wiſdom as their courage, in the full vigour
 
-of the conſtitution, after having ſubdued the cities vf Italy, and at the very time that they! beer for empire will the Carthaginians. ine fn Aux here I am pleaſed that I have an opportunity» of examining more *cloſely into this matter,
+of the conſtitution, after having ſubdued the cities vf Italy, and at the very time that they! beer for empire will the Carthaginians. ine fn
+Aux here I am pleaſed that I have an opportunity» of examining more *cloſely into this matter,
 
 that no example may be conn mu WINE WOE ne-
 
@@ -10772,11 +11275,13 @@ they were obliged therefore to break the force of 1 it, as well as they could. I
 
 ſible. They had in view the deliverance” of the republic with regard to the citizens; they were not therefore obliged to direct their view to the deliverance of the citizens, with reſpect to each other. This made a ſecond ſtep neceſſary. It was ordained, that the denarius, which hitherto com tained but ten aſes, ſhould contain ſixteen. Phe reſult of this double operation was, that while the creditors of the republie loſt one half , thoſe of individuals loſt only a fifth “; the price of merchans dises was augmented only a fifth; the real change of the money was only a fifth. 9 n _—_
 
-2 are obvious. 150 406 Tu Romans then andes Aae with
+2 are obvious. 150 406
+Tu Romans then andes Aae with
 
 greater prudence than we, who in our tranfactions involved both the public treaſure, and the fortunes of individuals. But this is not all; their affair was carried on amidſt more favourable 1
 
-ces than ours. vos 4 e [4 1 ttt 1 7
+ces than ours. vos 4 e
+[4 1 ttt 1 7
 
 ; 2 Pliny's Natural Hiftory lid. 33. art. . a "ry vita 6 :
 
@@ -10790,18 +11295,23 @@ C7 |
 
 & * r i N 9 r *
 * B * FI, 4 * BH n As 8 40? 4 e » " - 1 4
-1 * J PI 3 Le — v N * FB 8 RR 7 . 2 „ 4 ” 3 *
+1 * J PI 3 Le — v N * FB 8
+RR 7 . 2 „ 4 ” 3 *
 
 1 nE SATT BOOK XX17;
 
 vs 7
 
 2 IT eG on 0 H A P. XI.
-i The Gocumflnces in "kk eee changed the EM Value of their . 175 1 + Tun was cee mar gold nd il
+i The Gocumflnces in "kk eee changed the
+EM Value of their . 175 1 + Tun was cee mar gold nd il
 
 | This country has few. or no
 amines of gold or 8 When Rome was conguered by the Gauls, they found only a thouſand * weight af geld. And yet the Romans had ſacked manypowerſul cities, and brought hometheir wealth.
-For a long time they made uſe of none but copper money; and it was not till after the peace with [ Pyrrhus, that they had ſilver enough to coin + mo» I mey: they made denarii of this metal of the value Y A ten aſes p, or ten pounds of copper. At that time the proportion of filver was to that of copper, as 1 to 960. For as the Roman denarius was va - lucd-at ten aſes, or ten pounds of copper, it was awarth one hundred and twenty ounces of copper; and as the ſame denarius was valued only at one - eighth of an ounce of filver * ann
+For a long time they made uſe of none but copper money; and it was not till after the peace with
+[ Pyrrhus, that they had ſilver enough to coin + mo»
+I mey: they made denarii of this metal of the value
+Y A ten aſes p, or ten pounds of copper. At that time the proportion of filver was to that of copper, as 1 to 960. For as the Roman denarius was va - lucd-at ten aſes, or ten pounds of copper, it was awarth one hundred and twenty ounces of copper; and as the ſame denarius was valued only at one - eighth of an ounce of filver * ann
 
 e e a mw a ia
 
@@ -10821,21 +11331,26 @@ $ Freinſbemius, lib. 5. decad, 2. They ſtruck alſo, ſays the : fame author, 
 W * n * ä * Dae.
 N * a A e 2 * Nr e 3 5 n e . Sd : - * 8 Fa _ * : P / .
 
-cen. 200k. or 1 a W 8. I creaſeil at Rome; and as the proportion of t tw - EG e, e eee 15 ſupported, the, made feverdl regulations with regard
+cen. 200k. or 1 a W 8. I creaſeil at Rome; and as the proportion of t tw -
+EG e, e eee 15 ſupported, the, made feverdl regulations with regard
 
-to money, which to us are unknown. However, at the beginning of the ſecond Panic war, the $ Roman :denarmus'was' worth no more than twenty
+to money, which to us are unknown. However, at the beginning of the ſecond Panic war, the $
+Roman :denarmus'was' worth no more than twenty
 
-ounces of copper; and thus the proportion between Ro ſilyer and copper was no longer but as 1 to 160 n- The reduction wis very conſiderable, fince the r, ©
+ounces of copper; and thus the proportion between
+Ro ſilyer and copper was no longer but as 1 to 160 n- The reduction wis very conſiderable, fince the r, ©
 1 public gained five - ſixths upon all copper money. |
 
 ed But ſhe dil only what was neceflary in che nature h. of things, by eſtabliſhing the baten . ene er the metals made uſe of as money. 4215 h Tux peace whichterminated the firſt Ponie wat,
 
-o· lefe the Romans maſters of Sicily. © They ſoon enue WW tered Sardinia ; afterwards they began to know at Spain; and thus the quantity of ſilver augmented N at Nome. They tbok meaſures d0 reduce the f dea-gnarius from twenty dunces to fixteen, which bad as the effect iof putting à mearer proportion between 3 the filver and copper; thus the proportion, which e was before as I to 160, was now made as 1 to 2206. a Ir we examine into the conduct of the Romans, we ſhall never find. them ſo great as in chuſing u
+o· lefe the Romans maſters of Sicily. © They ſoon enue WW tered Sardinia ; afterwards they began to know at Spain; and thus the quantity of ſilver augmented
+N at Nome. They tbok meaſures d0 reduce the f dea-gnarius from twenty dunces to fixteen, which bad as the effect iof putting à mearer proportion between 3 the filver and copper; thus the proportion, which e was before as I to 160, was now made as 1 to 2206. a Ir we examine into the conduct of the Romans, we ſhall never find. them ſo great as in chuſing u
 - proper SOT 1 0 N * 1
 
 1 ROE £751 © 1 A P. XII. |
 1 5
-Proceedings with regard to Maney i in che time E „ 2 7 1% 1 the e L * Ret. " 1 N the legen made in the S the time of the republic, they e by .
+Proceedings with regard to Maney i in che time E „ 2 7 1% 1 the e L * Ret. "
+1 N the legen made in the S the time of the republic, they e by .
 7 * Pliny's Nat. Hiſt, hb. $3. art. 13. | "Oey Ss
 + ibid, | PATE IF
 
@@ -10857,7 +11372,8 @@ without ſpeaking of the diminution of the pays or
 
 of the gratuity, it was found diminiſnet.
 
-Wx even ſtill: ſee “ in cabinets a kind of medals, which are called plated; and are: only pieces of copper covered with a thin plate of ſilver. This money is made mention *. * ne of the 7yth book of Dio +: 1 Ve > Ro L T6 59429 Dips Julian eee to debaſe it. We
+Wx even ſtill: ſee “ in cabinets a kind of medals, which are called plated; and are: only pieces of copper covered with a thin plate of ſilver. This money is made mention *. * ne of the 7yth book of Dio +: 1 Ve > Ro L T6 59429
+Dips Julian eee to debaſe it. We
 
 ind that the coin of 9 Caracalla had an allay of more
 
@@ -10868,7 +11384,9 @@ Ix is . fans Makinoptcatadingaatatd
 | not take place in the preſent age; a prince might
 
 deceive himſelf, but he could deceive no body elſe.
-The exchange has taught the banker to. draw a compariſon between all the money in the world, N to Tr its ee ralue. The er *
+The exchange has taught the banker to. draw a
+compariſon between all the money in the world,
+N to Tr its ee ralue. The er *
 
 2 0 R Ann
 * tos Fither Joubert's Science of . Paris edit. of 1239.
@@ -10892,7 +11410,8 @@ the money can be no longer a ſecret. — 1 che prince .
 
 to begin to allay his ſilver, every body elſe would
 
-continue it, and do it for him; the ſpecie of the I true ſtandard would go abroad firſt, and nothing would be ſent back but baſe metal. If, like the 9 Roman emperors, he debaſed the ſilver, without debaſing the gold, the gold would preſently diſap- oY pear, and he would be reduced to his bad filver. ;
+continue it, and do it for him; the ſpecie of the I true ſtandard would go abroad firſt, and nothing would be ſent back but baſe metal. If, like the 9
+Roman emperors, he debaſed the ſilver, without debaſing the gold, the gold would preſently diſap- oY pear, and he would be reduced to his bad filver. ;
 The exchange, as I have ſaid in the preceding book *, has deprived princes of the opportunity of
 
 * 5
@@ -10912,7 +11431,10 @@ wy 109 Power. 6 82
 
 blihmene of commerce depended on that of the
 
-wid exchange, and the tranſactions were inconſiſtent 14 with all its laws. *. ide wel het rn 94. Anat te W I 1745, bs Carina nde a law to expel the J Jews, becauſe they remitted into foreign countries A the ſpecie of thoſe who were baniſhed into Siberin, 5 as well as chat of the foreigners entertained in her of ſervice. As all the ſubjects of the em re are 1 ſlaves, they can neither go abroad themſelves; nor
+wid exchange, and the tranſactions were inconſiſtent 14 with all its laws. *. ide wel het rn 94. Anat te
+W I 1745, bs Carina nde a law to expel the
+J Jews, becauſe they remitted into foreign countries
+A the ſpecie of thoſe who were baniſhed into Siberin, 5 as well as chat of the foreigners entertained in her of ſervice. As all the ſubjects of the em re are 1 ſlaves, they can neither go abroad themſelves; nor
 
 ſend away their effects without — - The
 
@@ -10925,7 +11447,8 @@ of fore any neee with hw laws = n
 covy. | ot 20g
 * Chap. r6, |
 
-nn .. n 0 c r " 2 Fr Y N * : 9 4: i 9 J * \ a 8 * a * 2 o
+nn .. n 0 c r " 2
+Fr Y N * : 9 4: i 9 J * \ a 8 * a * 2 o
 
 a6: THE 8 STEEN « BOOK NI. en
 „ - Corners itſelf. is inconſiſtent, with the Ruſ · |
@@ -10950,7 +11473,8 @@ in order to remove their ſpecie into foreign countries. Theſe laws may be good
 
 S4» 8 30 Qt.
 
-bad law, beeauſe it gives an advantaga to movea- co ble effects, in prejudice to the lam beeauſe it de - m ters ſtrangers from ſettling in the e m"_ th OI e eluted; CO
+bad law, beeauſe it gives an advantaga to movea- co ble effects, in prejudice to the lam beeauſe it de - m ters ſtrangers from ſettling in the e m"_ th
+OI e eluted; CO
 | Seat fn L 12 T.
 | it mtu Ai | th
 r 21 115 ee 3 Y4241 £03 ne 11011] Ho oqt 1139! Pe
@@ -10995,7 +11519,8 @@ the laſt can never be ſo; and all that we can ex ·
 
 pect from it is, that individuals have a gaod ſeeurity from the government for their money. But let us ſee the inconvenictieies \wklehs reſult. fo it,
 
-LORIN, 1 - * „ * 5 5 3 LY . t * 5 NE 7 3 *
+LORIN, 1 - * „ * 5 5 3 LY . t * 5
+NE 7 3 *
 
 1 5 :
 
@@ -11027,7 +11552,8 @@ that the ſtate has other riches beſides. They fay |
 
 that it is not an evil, becauſe there are reſources againſt it; and that it is an e v4 nee: S © reſources ſurpaſs the *
 
-7,4. ad tt Sian lack <5 . +. vos et Sl ths "PR" Fn ares a. td * of hg f 5 ** rer bh Fa 7 4 VF 4b Ys. 4 * 12 r * W 85 oY bales th K 2 Oy. TS! WV r ah N „ Ea. . .*L 9 A 9 N r *
+7,4. ad tt Sian lack <5 . +. vos et Sl ths "PR" Fn ares a. td * of hg f 5 ** rer bh Fa 7 4 VF 4b Ys. 4 * 12 r * W 85 oY bales th K
+2 Oy. TS! WV r ah N „ Ea. . .*L 9 A 9 N r *
 * a * N ; Wy, Wed RV e * 77
 . 1 p s I 5 ws
 
@@ -11078,9 +11604,16 @@ Vor. II. R | ö
 Rn n "
 * F
 
-2 R * che ants - - be ha N N N 9 FS OL OS TIT * * FL is * b 7 W n PL [; 2 7 1 *. Wy * N I PRE 'w» . —
+2 R * che ants - - be ha N N
+N 9 FS OL OS TIT * *
+FL is * b 7 W n PL [; 2 7
+1 *. Wy * N I
+PRE 'w» . —
 
-a 4, * 1 4 . g * * 2 Aa un * IF n * r 2 n 3 n * e N ?
+a 4, * 1 4 . g * * 2 Aa un *
+IF n * r 2 n
+3 n * e
+N ?
 * ＋ ye oF *
 
 266 THE SPIRIT BOOK XX11, |
@@ -11179,7 +11712,8 @@ on to the danger of inſolvency. 9
 
 N 2
 
-. r * DRE F = * he» 1
+. r *
+DRE F = * he» 1
 
 4.0 ;-
 
@@ -11189,7 +11723,8 @@ CHAP- XIX. 0 F JL. A W 8. „ 267 i” .
 
 N RP! "IN br Bans G 9 * 7 A N oh % „ 1 I vr Ab ons nbd ES EC IN, 7 r een 4 { . — * * J E * + 4
 
-4 as, = - 7 1 an N OE "TH FN
+4 as, = - 7 1 an
+N OE "TH FN
 * 7 —
 * . 2 *
 7 N b it
@@ -11225,7 +11760,8 @@ HE greatneſs of maritime uſury is founded
 
 =
 
-. or L A w 0 fe 269 i laws, or by the plebiſcita, naturalized ufury at Rome: for the creditors ſeeing the people theit debtor, their legiſlator, a and their judge, had no longer any confidence in their agreements; the people, like a debtor who has loſt his credit, eould only tempt them to lend, by allowing an exorbi· tant intereſt; eſpecially as the laws applied a remedy to the evil only from time to time, while the complaints of the people were continual, and always intimidated the creditors. 'Fhis was the cauſe
+. or L A w 0 fe 269 i laws, or by the plebiſcita, naturalized ufury at
+Rome: for the creditors ſeeing the people theit debtor, their legiſlator, a and their judge, had no longer any confidence in their agreements; the people, like a debtor who has loſt his credit, eould only tempt them to lend, by allowing an exorbi· tant intereſt; eſpecially as the laws applied a remedy to the evil only from time to time, while the complaints of the people were continual, and always intimidated the creditors. 'Fhis was the cauſe
 
 that all honeſt: means of borrowing and lending
 
@@ -11241,7 +11777,8 @@ Continuation / the ſame Subject.
 
 HE primitive IA had not any laws to
 
-regulate the rate of uſury +. In the conteſts which aroſe on this ſubject between the plebeians and the patricians, even in the 5 ſedition on the Mons facer, nothing was alledged, on the one hand,
+regulate the rate of uſury +. In the conteſts which aroſe on this ſubject between the plebeians and the patricians, even in the 5 ſedition on the
+Mons facer, nothing was alledged, on the one hand,
 
 l „ Tacit, Annal. bb, 6.
 + Uſary and intereſt among the Romans i gnificd the fanny things
@@ -11298,7 +11835,8 @@ HM.
 bles fixed the intereſt at one per rent.
 
 RR 3 " | — 2 8 —ͤ— a
-4 po ng eos Rs 45 „ * r W x 11 * K a f W 1 5 be dE 4a e 7 3 Ce r * $4 * 1 0 1 0 x 28 Yi 8 R 2 nen 1 1 ds. 4 1 5 4 = 7 Eo : - p 6 7 592 a 7 1972 Y K ©; V Dt „ PE RI "4, F 8 * 4 \ * 9 1 *
+4 po ng eos Rs 45 „ * r W x 11 * K a f W 1 5 be dE 4a e 7 3 Ce r * $4 * 1 0 1 0 x 28 Yi 8 R 2 nen 1 1 ds. 4 1 5 4 = 7 Eo : - p 6 7 592 a 7
+1972 Y K ©; V Dt „ PE RI "4, F 8 * 4 \ * 9 1 *
 
 - * 2
 8 T : : 9
@@ -11318,7 +11856,8 @@ to execute their offices, and to ſupport the republic
 
 amid{t its moſt preſſing neceſlities ?
 
-TactiT vs * ſays, that the law of the twelve ta-That he was miſtaken is obvious, and that he took another law, of which I am going to ſpeak, for the law of the twelve tables. If this had been regulated in
+TactiT vs * ſays, that the law of the twelve ta-
+That he was miſtaken is obvious, and that he took another law, of which I am going to ſpeak, for the law of the twelve tables. If this had been regulated in
 
 the Jaw of the twelve tables, why did they not make
 
@@ -11336,7 +11875,8 @@ porary regulations of which mention has already been made. Tt ordained, that wha
 
 for intereſt ſhould be deducted from the principal,
 
-and the reſt diſcharged by three equal payments, - In the year of Rome 398, the tribunes Duellius
+and the reſt diſcharged by three equal payments, -
+In the year of Rome 398, the tribunes Duellius
 
 and Menenius cauſed a law to be Paſſed, which re-
 * Annal. lib. 6. 4 32 U 4
@@ -11346,7 +11886,10 @@ M 4
 
 Ss) CELERY a 271
 
-N a xi N 1 9 ch ＋ 3 2 a I FE. 7 3 8 n , 3 Rs 2; OSS - : £ N + 2 REY
+N a xi N 1 9 ch ＋ 3 2 a
+I FE. 7 3 8 n , 3 Rs 2; OSS - :
+£ N +
+2 REY
 
 .
 
@@ -11371,7 +11914,8 @@ IT fared with this law as with all thoſe in which the legiſlator carries thing
 
 many others to confirm, correct, and temper it.
 
-Sometimes they quitted 4 the laws to follow the common practice, at others, the common practice to follow the laws; but in this caſe, cuſtom eaſi - Z prevailed. When a man wanted to borrow, he
+Sometimes they quitted 4 the laws to follow the common practice, at others, the common practice to follow the laws; but in this caſe, cuſtom eaſi -
+Z prevailed. When a man wanted to borrow, he
 
 und an obſtacle in the very law made in his fayour; . this law muft be evaded by the perſon it was made to ſuccour, and by the perſon condemned. Sempronius Afellus, the prætor, having permitted the n toact in n, to the laws,
 
@@ -11393,7 +11937,8 @@ El Veteri jam more fenus receptum erat. A on the Civil war
 
 h Poſt es kgs per Appian, on the Civil war, lib, 1, and
 
-0 ts ce hy Sc * mig 4 4 _ * 2 a * 2 * * N a a 4, * n Lat "ag . N 1 * 3 0 * - Ws * TY WIL ED: * * 55 7 * & Ne x :
+0 ts ce hy Sc * mig 4 4 _ * 2 a * 2 * * N a a 4, * n Lat "ag . N 1 * 3 0 * - Ws * TY
+WIL ED: * * 55 7 * & Ne x :
 *
 
 lieved.
@@ -11414,7 +11959,8 @@ I HAVE ſomewhere elſe * obſerved, that. the Roman provinces were exhauſted b
 
 likewiſe ruined by a moſt ſhocking uſury.
 
-CicERo takes notice +, that the inhabitants of Salamis wanted to borrow a ſum of money at Rome, but could not, becauſe of the Gabinian law. We muſt therefore enquire into the nature of this law.
+CicERo takes notice +, that the inhabitants of
+Salamis wanted to borrow a ſum of money at Rome, but could not, becauſe of the Gabinian law. We muſt therefore enquire into the nature of this law.
 
 As ſoon as lending upon intereſt was prohibited at Rome, they coptrived g all manner of ways to elude the law; and as their allies J, and the
 
@@ -11456,7 +12002,8 @@ of an ally, they preſently contrived to borrow of ſome inhabitant of the provi
 
 To remedy this abuſe, they were obliged to enact a new law; and Gabinius *, upon the paſſing of that famous law, which was intended to prevent the corruption of ſuffrages, muſt naturally have reflected, that the beſt way to attain this end, was to diſcourage the lending upon intereſt : theſe were two objects naturally connected; for uſury always increaſed at the time of elefiions +, becauſe they ſtood in need of money to bribe the voters. It is
 
-evident, that the Gabinian law had extended the Senatus Conſultum of Marcus Sempronius to the provinces, fince the people of Salamis could not borrow money at Rome, becauſe of that very law.
+evident, that the Gabinian law had extended the
+Senatus Conſultum of Marcus Sempronius to the provinces, fince the people of Salamis could not borrow money at Rome, becauſe of that very law.
 Brutus, under fictitious names, lent them ſome money { at four per cent. a month ©, and obtained for that purpoſe two Senatus Conſultums; in the former of which it was expreſsly mentioned, that this
 
 loan ſhould not be looked upon as an evaſion of the
@@ -11486,7 +12033,8 @@ hat
 
 the bond of the Salaminians.
 
-As lending upon intereſt was prohibited by the Gabinian law between provincials and Roman citizens, and the latter at that time had all the money of the univerſe in their hands, there was a neceſſity for tempting them with the bait of extravagant intereſt, in order that the avaricious. might thus loſe ſight of the danger of loſing their money.
+As lending upon intereſt was prohibited by the
+Gabinian law between provincials and Roman citizens, and the latter at that time had all the money of the univerſe in their hands, there was a neceſſity for tempting them with the bait of extravagant intereſt, in order that the avaricious. might thus loſe ſight of the danger of loſing their money.
 And as they were ten of great power in Rome, who awed the magiſtrates, and over-ruled the laws, they were emboldened to lend, and to extort great uſury. Hence the provinces were ſucceſſively ravaged by every one who had any credit in Rome: and as each governor, at entering upon his pro-
 
 vince, publiſheg his edick “, wherein he fixed the rate of intereſt in what manner he pleaſed, the le-
@@ -11514,7 +12062,9 @@ M 6
 : : 2
 
 eos od; 3 2 he Oe OG 24 5 r © Tt;
-ww” ET "> 3" +... F a . * ; * rr 7 r N o * $I $ * 2 Dy RET > n LO x: -
+ww” ET "> 3" +... F a . * ; * rr 7 r N o * $I $ *
+2 Dy RET > n
+LO x: -
 
 —— 276 ME SPIRIT BOOK/ xxII.
 
@@ -11527,7 +12077,8 @@ was even a general Senatus Conſultum, to fix the rate of intereſt at one per c
 
 4 Leg. on de verb. *
 
-a. 3 * * Ty WY R "TAE
+a. 3 * *
+Ty WY R "TAE
 * wor a
 
 D
@@ -11550,7 +12101,9 @@ CHAP. I.
 
 Of Men and Animals with regard to the Multiphication of their Owe
 
-ELI GH T of ben kind ., and Gode a " bove; © Patent of Rome, propitious queen of love!
+ELI GH T of ben kind ., and Gode a
+" bove; ©
+Patent of Rome, propitious queen of love!
 * u U mW u u *%* *%* * *
 For when the riſing ſpring adorns the mead, tk |
 And a new ſcene of nature ſtands difplay'd; _
@@ -11580,7 +12133,8 @@ Dryden's Luer.
 
 PC” * * * 0 bl ane 1 * by __ A p AE TY Fa, +" R : l 2 n 4 2 * 5 * by A N * 8 * - - — 9 * 4 =
 * a * er +d4. x0 DET. * ONE < T7? « * 4 * * 5 *
-r W hh = * A bo 7 1 —
+r W hh = *
+A bo 7 1 —
 > * 2 8 1
 
 | 298 5 THE SPIRIT BOOK XXIII.
@@ -11591,7 +12145,8 @@ Toe ways. © |
 
 EE Ba B44 of Marriage.
 
-HE natural obligation of the father to provide for his children has eſtabliſned marriage, which makes known the perſon who ought to ful - fil this obligation. The people * mentioned by Pomponius Mela + had no other way of n him than by reſemblance. 5
+HE natural obligation of the father to provide for his children has eſtabliſned marriage, which makes known the perſon who ought to ful - fil this obligation. The people * mentioned by
+Pomponius Mela + had no other way of n him than by reſemblance. 5
 
 AMONG. civilized nations, the father $ is that perſon on whom the laws, by the ceremony of marriage, have fixed this duty; becauſe they find in.him the man they want.
 
@@ -11631,7 +12186,8 @@ his children, is not then fixed; and the mother,
 
 „ 7
 
-the generally wants the means. s WomMEN who have ſubmitted to a publie IT tution, cannot have the conveniency of educating their children: the trouble of education is incom-
+the generally wants the means. s
+WomMEN who have ſubmitted to a publie IT tution, cannot have the conveniency of educating their children: the trouble of education is incom-
 | patible with their ſtation; and they are ſo corrupt,
 that they can have no protection from the law.
 
@@ -11640,14 +12196,19 @@ Ix follows from all this, that public continence
 is naturally conniected'y with the FIR a N58
 
 rt 2 | PI
-0 11 F Of the Condition of Children. 8
+0 11 F
+Of the Condition of Children. 8
 
-T 55s dictate of ak that Wha ihe ; is a marriage, children ſhould follow the ſtation or condition of the father; and that when there is not, "EN can oh gk the mother _ 3 A.
+T 55s dictate of ak that Wha ihe ; is a marriage, children ſhould follow the ſtation or condition of the father; and that when there is not,
+"EN can oh gk the mother _ 3 A.
 
-0 H A P. wi, es bs T7 Of Families, 1
+0 H A P. wi, es bs
+T7 Of Families, 1
 
-T is a cuſtom alwoſt in every nation for the I viſe to paſs into the family of the huſband.
-The contrary is without any inconveniency eſta» bliſhed at Formoſa +, where the REY *
+T is a cuſtom alwoſt in every nation for the
+I viſe to paſs into the family of the huſband.
+The contrary is without any inconveniency eſta»
+bliſhed at Formoſa +, where the REY *
 
 to the family of the wife.
 
@@ -11690,7 +12251,8 @@ ed in the father. All theſe children ought therefore to ſucceed, at leaſt if 
 
 not oppoſe it, as in Japan, where none inherit but |
 
-the children of the wife given by the emperor, Their policy demands that the gifts of the emperor ſhould not be too much divided, becauſe they
+the children of the wife given by the emperor,
+Their policy demands that the gifts of the emperor ſhould not be too much divided, becauſe they
 
 1
 
@@ -11817,7 +12379,8 @@ Continuation of the ſame .
 
 TN England, the law is often abuſed by the n ters marrying according to their own fancy,
 
-without conſulting their parents. This cuſtom is, I I am apt to imagine, more tolerated there than a-
+without conſulting their parents. This cuſtom is,
+I I am apt to imagine, more tolerated there than a-
 
 ny where elſe, from a conſideration, that as the laws have not eſtabliſhed a monaſtic celibacy, the daugh-
 
@@ -11872,13 +12435,15 @@ on to marriage: it is the young men that want to
 
 be encouraged.
 
-e 1 What it is that determines to Marriage.
+e 1
+What it is that determines to Marriage.
 
 HEREVER a lace i is found in which two perſons can live commodiouſly, there they enter into marriage. Nature has a ſufficient propenſity to it, when unreſtrained by the dificul-
 
 ty of ſubſiſtence.
 
-A RISING people increaſe and multiply vaſtly This is, becauſe with them it would be a great inconveniency to live in celibacy; and none to have many children. The contrary of which i is s thecaſc when a nation 1s formed.
+A RISING people increaſe and multiply vaſtly
+This is, becauſe with them it would be a great inconveniency to live in celibacy; and none to have many children. The contrary of which i is s thecaſc when a nation 1s formed.
 
 4
 
@@ -11968,7 +12533,8 @@ the Eaſt-India l vol. 1, p. 347+ -
 
 —
 
-x 20 * 188 * * Are a _ 1 x [WIS " "Ov C75 9 + datos. 6 TA r 9 — Ar. ** * PETS 3 A 3 * OE * 8 2. d ? 9 n e . * ” 4 . 5 LA 5 0 n 6 WOT” id : 8 4 4 bugs. we * .
+x 20 * 188 * * Are a _ 1 x [WIS " "Ov C75 9 + datos. 6
+TA r 9 — Ar. ** * PETS 3 A 3 * OE * 8 2. d ? 9 n e . * ” 4 . 5 LA 5 0 n 6 WOT” id : 8 4 4 bugs. we * .
 * * © 4 l
 = *
 
@@ -11982,14 +12548,16 @@ greater or * Number of Men. |
 
 We are but little peopled, becauſe they find employment only for a few. Corn
 lands employ a great my and n in |
-finitely more. ä Ir has been a frequent 1 in England J.
+finitely more. ä
+Ir has been a frequent 1 in England J.
 
 chat the increaſe of paſture · land diminiſhed the in-
 
 haabitants; and it has been remarked in France,
 
 that the great number of vineyards is one of the principal cauſes of the multitude of people.
-Trose countries where coal - pits furniſh a proper ſubſtance for fuel, have this advantage over others, that not having the ſame occaſion for foreſts, the lands may be cultivated. SON - In countries productive of roy m_ are at great
+Trose countries where coal - pits furniſh a proper ſubſtance for fuel, have this advantage over others, that not having the ſame occaſion for foreſts, the lands may be cultivated. SON -
+In countries productive of roy m_ are at great
 
 *
 
@@ -12026,7 +12594,8 @@ would engage them to work the following year: the
 
 ö 8 "OR p 4 1 1 3
 | - * 9 7 _ A; I” Is 48 * 2 9 9 1 2 ” 4
-N $ - 4 £0 9 7 7 J N * 4 7 Li :
+N $ - 4 £0 9 7
+7 J N * 4 7 Li :
 PS i -
 
 alias; in „ als Ns. a vaſt hen of men A
@@ -12050,13 +12619,16 @@ fruits of the earth would not be conſumed'by the
 they could purchaſe them. It is OY then 2
 VoL. II. | i : ; . ih ; 1 i 55 2
 
-4 as : _—_— . m 5 4 , N n * * * * f kin n a N
+4 as : _—_— . m 5 4 ,
+N n * * * * f kin n a N
 * * $653 A an F ö 8 2. by WEST 6 RN S 1 "
 rs YY * *. TY 1 8 o, n 7 x E * * * Ib. IRE Ye PF [os hol N 5 8 * 218 7 7
 * 2 ” — 5 2 TTY * TP 8 9 1 * 1 * 2 a ? ; : N by. YEP * 8 Y ;
 - * 5 5 0 A
 
-hes the arts would . - eftabliſied, in ee that the produce of the land may be conſumed by the labourer and the artificer. In fine, it is now Proper that many ſhould cultivate much more than is neceſſary for their on uſe. For this purpoſe, they muſt have a deſire of enjoying ſuperfluities; and theſe they can receive only from the artificer. 1 Tux machines deſigned to abiiilge art, are not 0
+hes the arts would . - eftabliſied, in ee that the produce of the land may be conſumed by the labourer and the artificer. In fine, it is now
+Proper that many ſhould cultivate much more than is neceſſary for their on uſe. For this purpoſe, they muſt have a deſire of enjoying ſuperfluities; and theſe they can receive only from the artificer. 1
+Tux machines deſigned to abiiilge art, are not 0
 always uſeful. If a piece of workmanſhip is of « |
 moderate price, ſuch as is equally.agreeable.to the L maker and buyer, thoſe machines which would render the manufacture more ſimple, or, in cther words, leſſen the number of workmen, would be pernicivous. And if water-mills were not every where e-ſtabliſned, I ſhould not have believed them ſo uſeful as is pretended, becauſe they have deprived a WM x prodigious multitude of their employment, à vat number of perſons of the uſe ee OM Sten
 gate of the land of its fereiliry, |
@@ -12075,9 +12647,13 @@ bitants ? Sometimes the climate is more favourable than the ſoil; the people mu
 
 1
 
-. * R N 2 1 * rr . * * * 1 5 * ” ” " X r = 2 9 n 7 a 4: 5s aa N * AS "PEP . 9 Gat 6. A 2 1 R 9 R "Ze * c 22 ann * ltd. *. ** * , 9 "9 A * * : F a 2 r 1 = N 7 - 5. . * . * t 4 * * : — 4. CY 4 W 2
+. * R N 2 1 * rr . * * * 1 5 * ” ” " X r = 2 9 n 7 a 4: 5s aa N * AS "PEP . 9 Gat 6. A 2
+1 R 9 R "Ze * c 22 ann * ltd.
+*. ** * , 9 "9 A * * : F a 2 r 1 = N 7 - 5. . * . * t 4 * * : — 4. CY
+4 W 2
 
-bab. Wb. 4 '»- 1 * 3 W's, 157 291 In Tonquin , the bak cauſes produce the fame effects; ſo we need not, like the Arabian travellers mentioned by Renaudot, ſearch for the origin of this in their ſentiments 4 on the metempſycho-
+bab. Wb. 4 '»- 1 * 3 W's, 157 291
+In Tonquin , the bak cauſes produce the fame effects; ſo we need not, like the Arabian travellers mentioned by Renaudot, ſearch for the origin of this in their ſentiments 4 on the metempſycho-
 
 ſis.
 Fon the fame 1 hy . of the iſle of
@@ -12087,7 +12663,8 @@ Formoſay does not allow the women to bring their children into the world, till 
 CHAP. XVY.
 07 3 ad the Number Fi its Irhabitants , ;
 
-"HAT effect which in certain countries of the caſt ſprings from phyſical cauſes, was Jo Rar in Greece by the nature of the f govern ment, The Greeks were a great nation, compo-ſed of cities, each of which bad 2 diſtinct government and ſeparate laws. They had no more the ſpirit of conqueſt and ambition, than thoſe of Swiſ- ſerland, Holland, and Germany, have at preſent.
+"HAT effect which in certain countries of the caſt ſprings from phyſical cauſes, was
+Jo Rar in Greece by the nature of the f govern ment, The Greeks were a great nation, compo-ſed of cities, each of which bad 2 diſtinct government and ſeparate laws. They had no more the ſpirit of conqueſt and ambition, than thoſe of Swiſ- ſerland, Holland, and Germany, have at preſent.
 
 In every republic the legiſlator, had in view the
 
@@ -12115,7 +12692,9 @@ EET adi ration 3 to the beinment of the Eaſt India company, vol. 1. part 2. pag
 22 Tre Sri nook” xxII.
 40 ſuch a degree as to become burthenſome. This obliged them continually to ſend out colonies 3 and, as the Swiſs do now, to let their men out to war.
 Nothing was neglected- that could hinder the too great multiplication of children.
-Tux had amongſt them repuBlics;whoſe cc con-ſtitution was very remarkable. The nations*the) had conquered were obliged-to provide ſubſiſtence dor the citizens. The 'Lacedzmonians were fed by the Helotes, the Cretans by the Periecians, and the Theſſalians by the Peneſtes. They were obliged to have only-a certain number of freemen, that their ſlaves might be able tofurniſh them with ſuhſiſtence. It is a received'matim+in our days, that it is neceſſary to limit the number of regular troops: now the Lacedæmonians were” an army maintained by the peaſants: it was proper there · fore that this army ſhould be limited; withoutth is the freemen, who fy all the advantages ofſoeiety, would · ĩncreaſe beyond nn, and the labourers the ovefloaded. 3 re 78 let Tux politics of the Greeks were particulartyem-Ployed in regulating the number of citizens. Plato & fixes chem at five thouſand and forty, and he would have them ſtop or encourage propagation, as was moſt convenient, by honours, ſhame, and the advice of the old men; he would even i regulate the number of martiages, in ſuch a manner, that the republic might be recruited without being overcharged.
+Tux had amongſt them repuBlics;whoſe cc con-ſtitution was very remarkable. The nations*the) had conquered were obliged-to provide ſubſiſtence dor the citizens. The 'Lacedzmonians were fed by the Helotes, the Cretans by the Periecians, and the Theſſalians by the Peneſtes. They were obliged to have only-a certain number of freemen, that their ſlaves might be able tofurniſh them with ſuhſiſtence. It is a received'matim+in our days, that it is neceſſary to limit the number of regular troops: now the Lacedæmonians were” an army maintained by the peaſants: it was proper there · fore that this army ſhould be limited; withoutth is the freemen, who fy all the advantages ofſoeiety, would · ĩncreaſe beyond nn, and the labourers the ovefloaded. 3 re 78 let
+Tux politics of the Greeks were particulartyem-
+Ployed in regulating the number of citizens. Plato & fixes chem at five thouſand and forty, and he would have them ſtop or encourage propagation, as was moſt convenient, by honours, ſhame, and the advice of the old men; he would even i regulate the number of martiages, in ſuch a manner, that the republic might be recruited without being overcharged.
 Jp the 18 of a country, ſays Ariſtotle ,, pro-
 1"
 64 hs nll d een we ſane cireomſtances, aQted in the
@@ -12123,7 +12702,8 @@ Jp the 18 of a country, ſays Ariſtotle ,, pro-
 lame manner, . 71 * © + Repub 1b. 5. 1 4 This,
 * Polit, lib. 7, cap. 16.
 
-1 1 E * * T! 4 De * OR + * nn 5 JT} 27 5 C DOES PP n I 2 8 . : : - dos "I * To e * £ IO TS 5 n * a *
+1 1 E * * T! 4 De *
+OR + * nn 5 JT} 27 5 C DOES PP n I 2 8 . : : - dos "I * To e * £ IO TS 5 n * a *
 
 Y __ 8 2 ARE 8 n wa ETD MN - * K 7 1
 
@@ -12217,7 +12797,8 @@ Ib. 6. 84 £:
 E ad at. nr: nr
 
 > £ + ** « 1 * p a
-ps K FA 0 4 Fo or Wore 0 WT <a 9 F "Re "0 5-8 Yen er bo 3 4 * D ; 9 1 N
+ps K FA 0 4 Fo or Wore 0 WT <a
+9 F "Re "0 5-8 Yen er bo 3 4 * D ; 9 1 N
 
 F c I NN 3 R
 
@@ -12237,11 +12818,13 @@ F 7 ? ANYONE Sp g R 7 Lt 9 8 9 5
 # * „ 3 2 # : a * "
 3
 
-That the Romans were under a SEL of making Laws, te MAY 455 r of the *
+That the Romans were under a SEL of making
+Laws, te MAY 455 r of the *
 
 ies.
 
-Ib Mb een were them · "Rees deſtroyed : continually in action, inthe heat of battle, and in the moſt violent attempts, they wore out like a weapon kept always in uſe.
+Ib Mb een were them ·
+"Rees deſtroyed : continually in action, inthe heat of battle, and in the moſt violent attempts, they wore out like a weapon kept always in uſe.
 
 - I] $84LL net here ſpeak of the attention with
 
@@ -12267,19 +12850,24 @@ N: 4
 
 298 THE SPIRIT BOOK XII his ſubject, a as Auguſtus ſays in * ſpeech related by Dio 4.
 
- Dionysivs 8 cannot believe, that aſter the death of three hundred and five ofthe Fabii, exterminated by the Veientes, there remained no more of this family but one ſingle child; becauſe the ancient law, which obliged every citizen to marry and to educate Al his children, + was ſtill in force.
+ Dionysivs 8 cannot believe, that aſter the death of three hundred and five ofthe
+Fabii, exterminated by the Veientes, there remained no more of this family but one ſingle child; becauſe the ancient law, which obliged every citizen to marry and to educate Al his children, + was ſtill in force.
 
-INDEPENDENTLY of the laws, the otitis had a particular eye upon marriages, and according to the exigencies of the republic, engaged them to it by ſhame and by puniſhments. © Tux corruption of manners that began Wade
+INDEPENDENTLY of the laws, the otitis had a particular eye upon marriages, and according to the exigencies of the republic, engaged them to it by ſhame and by puniſhments. ©
+Tux corruption of manners that began Wade
 
 place, contributed greatly to diſguſt the citizens a-
 
-gainſt marriage, which was painful to theſe who had no taſte for the pleaſures of innocence. This 1s the purport of thatſpeech ® which Metellus Numidicus, when he was cenſor, made to the people: « If it were poſſible for us to do without wives, we “ ſhould deliver ourſelves from this evil: but as *© nature has ordained that we cannot live very « happily with them, nor ſubſiſt without them, we Py ought to have more regard to our own preſervation, than to tranſient gratifications.” “
+gainſt marriage, which was painful to theſe who had no taſte for the pleaſures of innocence. This 1s the purport of thatſpeech ® which Metellus Numidicus, when he was cenſor, made to the people: « If it were poſſible for us to do without wives, we
+“ ſhould deliver ourſelves from this evil: but as *© nature has ordained that we cannot live very « happily with them, nor ſubſiſt without them, we
+Py ought to have more regard to our own preſervation, than to tranſient gratifications.” “
 
 TE corruption of manners deſtroyed the cen-ſorſhip, which was itſelf eſtabliſhed to deſtroy the
 
 215. 8e. 1 5b. 2.
 
-© + In the year of Rome 27. * dee what was done in this veſpelt in T. Livy, lib. 45, The Es pitome of T. Livy, lib. 59. Aulus Gellius, lib. 1. cap. 6. Valerivs Maximus, lib, 2. cap. 19» 2 It 5s in Aulus Gellius, lib, ORE
+© + In the year of Rome 27. * dee what was done in this veſpelt in T. Livy, lib. 45, The Es pitome of T. Livy, lib. 59. Aulus Gellius, lib. 1. cap. 6. Valerivs Maximus, lib, 2. cap. 19»
+2 It 5s in Aulus Gellius, lib, ORE
 
 FP
 
@@ -12292,9 +12880,11 @@ De *
 9 ;
 
 emis. XXI= "0 1 297 3 corruption of manners: for when this depraration 'Y became general, the cenſor loſt his power J.
-Crv1z diſcords, triumvirates, and ee weakened Rome more than any war ſne had hitherto engaged in. They left but few citizens , and the moſt part of them unmarried. To remedy this laſt evil, Cæſar and Auguſtus re-eſtabliſhed the 'Y cenſorſhip, and would even be Fcenfors themſelves. 4 Cæſar gave J rewards to thoſe who had many chil - q dren. All * women under forty-five years of age, who had neither huſband nor children, were forbid to wear jewels, or to ride in litters; an excellent method thus to attack celibacy by the pawerof vanity: The la, s of Auguſtus + were more preſſing: he impoſed Y new penalties on ſuch as were not married, and increaſed the rewards both of thoſe who were married, and of thoſe who had children.
+Crv1z diſcords, triumvirates, and ee weakened Rome more than any war ſne had hitherto engaged in. They left but few citizens , and the moſt part of them unmarried. To remedy this laſt evil, Cæſar and Auguſtus re-eſtabliſhed the 'Y cenſorſhip, and would even be Fcenfors themſelves. 4
+Cæſar gave J rewards to thoſe who had many chil - q dren. All * women under forty-five years of age, who had neither huſband nor children, were forbid to wear jewels, or to ride in litters; an excellent method thus to attack celibacy by the pawerof vanity: The la, s of Auguſtus + were more preſſing: he impoſed Y new penalties on ſuch as were not married, and increaſed the rewards both of thoſe who were married, and of thoſe who had children.
 Tacitus calls theſe Julian laws 5; to all appearanee |
-they were founded on the ancient-regulations made 3 by the ſenate, the people, and the cenſorss. 23 Tux law of Auguſtus met with numberleſs ob ſtacles; and thirty-four- years + after it had ben made, the Roman knights inſiſted on its being a. i nnn He rn on one nn as were
+they were founded on the ancient-regulations made 3 by the ſenate, the people, and the cenſorss. 23
+Tux law of Auguſtus met with numberleſs ob ſtacles; and thirty-four- years + after it had ben made, the Roman knights inſiſted on its being a. i nnn He rn on one nn as were
 
 z 0
 7. , 4&4
@@ -12322,8 +12912,11 @@ married, and on the other thoſe who were not: theſe laſt appeared by far the 
 
 ed. Auguſtus, with the gravity of the ancient
 cenſors, addreſſed them in this manner *: |
-While ſickneſs and war ſnatch away fo many «© citizens, what muſt become of this ſtate if marri-“ ages are no longer contracted? the city does not “ conſiſt of houſes, of porticos, of public places, «© but of inhabitants. You do not ſee men, like « thoſe mentioned in Fable, ſpringing out of the t earth to take care of your affairs. Your celiba-4 cy is not owing to the defire of living alone: for none of you cats or ſleeps by himſelf. You on-«© ly ſeek to enjoy your irregularities undiſturbed, «© Do you cite the example of the Veſtal Virgins? if you preſerve not the laws of chaſtity, you ought << to be puniſhed like them. You are equally bad citizens, whether your example has any influence «© on the reft of the world, or whether it be diſre-5 parded. My only view is the perpetuity of the < republic. I have increaſed the penalties ofthoſe 4 who have difobeyed; and, with regard to rewards, 4 they are ſuch, as I do not know whether virtue << has ever received greater. For leſs will a thou-« ſand men expoſe life itſelf; and yet will not © * theſe engage you to take a wife, and provide for « children ?”
-He made a law, which was called aber bis , Julia, and Papia Poppæa, from the names of the conſuls 4 for part of that year. The Frextnels of
+While ſickneſs and war ſnatch away fo many «© citizens, what muſt become of this ſtate if marri-
+“ ages are no longer contracted? the city does not
+“ conſiſt of houſes, of porticos, of public places, «© but of inhabitants. You do not ſee men, like « thoſe mentioned in Fable, ſpringing out of the t earth to take care of your affairs. Your celiba-4 cy is not owing to the defire of living alone: for none of you cats or ſleeps by himſelf. You on-«© ly ſeek to enjoy your irregularities undiſturbed, «© Do you cite the example of the Veſtal Virgins? if you preſerve not the laws of chaſtity, you ought << to be puniſhed like them. You are equally bad citizens, whether your example has any influence «© on the reft of the world, or whether it be diſre-5 parded. My only view is the perpetuity of the < republic. I have increaſed the penalties ofthoſe 4 who have difobeyed; and, with regard to rewards, 4 they are ſuch, as I do not know whether virtue << has ever received greater. For leſs will a thou-« ſand men expoſe life itſelf; and yet will not © * theſe engage you to take a wife, and provide for « children ?”
+He made a law, which was called aber bis ,
+Julia, and Papia Poppæa, from the names of the conſuls 4 for part of that year. The Frextnels of
 
 * I have abridged this ſpeech, which is of a toious length it isto |
 
@@ -12336,7 +12929,8 @@ onde. Ki.
 the evil appeared, even in their beings elected:
 
 4 2 4, m .
-o I TIT Kh 64 LET IE \ 9 n 7 O * R N * Ma n c * TY 4 nd wc Go * * 7 enn > * 4 N x pf 1 . a 46: * . a * . * *. -
+o I TIT Kh 64 LET IE \ 9 n 7
+O * R N * Ma n c * TY 4 nd wc Go * * 7 enn > * 4 N x pf 1 . a 46: * . a * . * *. -
 
 oF: La * 299? ,
 
@@ -12408,18 +13002,21 @@ written firſt in the catalogue of ſenators, and was the firſt in giving his o
 
 ae even ſtand ſooner than 2 * an n office,
 
-=> The We of Rome, who were ſeri to ſearch i into the laws of Greece, went to Athens, and to „tt fro Italy, 2 8 Aulus Gellius. lib. 2. eap. 15. 1.5 4 © + Suetonius in Auguſto, cap. 44. q Tacitus lib. 2. Ut numerus lun in aue, nien
+=> The We of Rome, who were ſeri to ſearch i into the laws of
+Greece, went to Athens, and to „tt fro Italy, 2 8 Aulus Gellius. lib. 2. eap. 15. 1.5 4 © + Suetonius in Auguſto, cap. 44. q Tacitus lib. 2. Ut numerus lun in aue, nien
 7 quod lex jubebat. | - Ss ht}
 
 + Aulus Gellius, liv. A "cha rs. 44 bs%.2 25:4
 
-A Tacitus, Annal. lib. rs. Sight ora +2 S See Law 6. 5 5. fe Decurion,
+A Tacitus, Annal. lib. rs. Sight ora +2
+S See Law 6. 5 5. fe Decurion,
 
 2 A r 1 = * 1 N
 
 CHAP: XK. ET * 3. 301
 
-? * WO IR * „ Der „ * 2 , 4 * N N * OTF _ * : N BS 2 EA 27: ky , + , 5 2 (4
+? * WO IR * „ Der „ * 2 , 4 * N N * OTF _ * : N BS 2
+EA 27: ky , + , 5 2 (4
 * S 37G 4 bo, # n K d
 . ”
 
@@ -12441,14 +13038,16 @@ Tux advantages which a man e his wife might receive from each other by will 1, w
 4 Flutarch, life of Numa. a 15 ai ,*5: |
 
 * Seethe fragments of Ulpian; tit, 14, 15. Bay. 27, and 18. which
-ease ere . e Roar ve New if- on ofthe, Romans.
+ease ere . e Roar ve New if- on ofthe,
+Romans.
 
 + Sozom, lib. xe cap. 9. they could receiv from. their lu.
 
 Frags of Ulpian, tit. 1 6. Sect. :
 - & Sozom, lib. 2. cap. 9. & leg. nic ed. rwe & Inform, penis
 
-celib, & orbit, 4 Moral works, of the bye of ame their children. 2
+celib, & orbit,
+4 Moral works, of the bye of ame their children. 2
 
 4 e wore particular aed6ant of this e W wee tit. e 33 f 7* Fo g
 
@@ -12464,7 +13063,8 @@ f COUBD AY fx N : ' *
 
 7
 
-302 THE Since wich BOOK N11 I a huſband abſented himſelf from his wife onany other cauſe than the affairs of the republic, he. could not inherit from her.
+302 THE Since wich BOOK N11
+I a huſband abſented himſelf from his wife onany other cauſe than the affairs of the republic, he. could not inherit from her.
 Tus law gave to a ſurviving huſband or wife
 
 —_— wr again, and a year and a half
@@ -12497,7 +13097,8 @@ law gave two. Fragm, of Ulpian, tit. 24. Theſe laws were not agree-
 
 able to the people; Auguſtus therefore ſoftencd or ſtrengthened them, as they were more or leſs diſpoſed to comply with them, „ Leg- 19. fl. de rite
 
-Thu 1 See Dio, li. 54. anno 536, Suetonius in Octavio, cap, 204 ; .'$ Dio, lib; 54. and in the ſame Dio, the ſpeech. of Auguſtus, lib. 56, 4+ Fragm, of Ulpian, tit. 2 6, and the a 7th law, cod. de nuptiis,.
+Thu
+1 See Dio, li. 54. anno 536, Suetonius in Octavio, cap, 204 ; .'$ Dio, lib; 54. and in the ſame Dio, the ſpeech. of Auguſtus, lib. 56, 4+ Fragm, of Ulpian, tit. 2 6, and the a 7th law, cod. de nuptiis,.
 Frag. of U — 3»
 
 A «> «az e © 2 &
@@ -12509,7 +13110,8 @@ der Tiberius. |
 
 ALL theſe roanlerkind were more conformable to the climate of Italy, than to that of the North, wherea man of fixty years of age has ſtill a conſiderable degree of ſtrength; and where women of fifty, are not always paſt child - bearing.
 
-THAT they might not be unneceſlarily Jmked in the choice they were to make, Auguſtus allows ed all the free-born citizens, who were not ſenators $, to marry freed- women 9. The Papian * law forbad the ſenators marrying freed-women, orthoſe who had been brought up to the ſtage; and from the time of i Ulpian, free-born- perſons were forbid to marry women who had led a diſorderly life, who had played in the theatre, or who had been condemned by a public ſentence. This muſt Have been eſtabliſhed by a decree of the ſenate.
+THAT they might not be unneceſlarily Jmked in the choice they were to make, Auguſtus allows ed all the free-born citizens, who were not ſenators $, to marry freed- women 9. The Papian * law forbad the ſenators marrying freed-women, orthoſe who had been brought up to the ſtage; and from the time of i Ulpian, free-born- perſons were forbid to marry women who had led a diſorderly life, who had played in the theatre, or who had been condemned by a public ſentence. This muſt
+Have been eſtabliſhed by a decree of the ſenate.
 During the time of the republic they had never made laws like theſe, becauſe the cenſors correQed this kind of diſorders 'as ſoon as they aroſe, or
 
 elſe prevented their riſing. _ ER, =
@@ -12535,7 +13137,8 @@ prehended, in the prohibition of the Papian law, not only the ſenators, but eve
 ſiderable rank in the ſtate, without mentioning perſons in an inferior ſtation: this conſtituted the law of thoſe times. Theſe marriages were therefore no longer forbidden, but to the free-born comprehended in the law of Conſtantine. TJuſti. nian * however abrogated the law of _ Conſtantine, and ſuffered all ſorts of perſons to contract theſe
 | marriages: and has! we have IWR ſo fatal a
 liberty. |
-IT is vidio 2 . nonclticy inflicted on ſuch as married contrary to the prohibition of the Jaw, were the ſame as thoſe inflicted on perſons who did not marry. Theſe marriages did not give them any civil advantage “; for the dowry + was confiſcated 5̊ after the death of the wife.
+IT is vidio 2 . nonclticy inflicted on ſuch as married contrary to the prohibition of the
+Jaw, were the ſame as thoſe inflicted on perſons who did not marry. Theſe marriages did not give them any civil advantage “; for the dowry + was confiſcated 5̊ after the death of the wife.
 AvGvsTVs having adjudged the ſucceſſion and legacies of thoſe, whom theſe laws had declared incapable, to the public treaſury , they had the appearance rather of fiſcal, than of political and civil laws. The difguſt they had already conceived at a burden which appeared too heavy, was in» _ creaſed by their ſeeing themſelves a continual prey to the avidity of the treaſury. On this account, it became neceſſary, under e * U "oe
 
 3 .
@@ -12570,7 +13173,8 @@ BESsIDEs, the emperors enervated q theſe ez
 by the privileges they granted, of the rights of
 
 huſbands, of children, and of three children. More than this, they gave * particular perſons a diſpen · ſation from the penalties of theſe laws. But the regulations eſtabliſhed for the public utility ſeem · ed incapable of admitting an alleviation.
-Ir was highly reaſonable, that they ſhould grant the rights of children to the veſtals v, whom reli» gion retained in a necefſary virginity : they gave, in the ſame manner, the privilege of F married men to; ſoldiers, becauſe they could not marry. It was au mea, to rene fe. the ur ee en 112 N
+Ir was highly reaſonable, that they ſhould grant the rights of children to the veſtals v, whom reli» gion retained in a necefſary virginity : they gave, in the ſame manner, the privilege of F married men to; ſoldiers, becauſe they could not marry. It was au mea, to rene fe. the ur ee en
+112 N
 
 + eee th hs frank par, Sutin in Ns
 
@@ -12606,13 +13210,16 @@ From henet aroſe an idea of perfection, as connetcted with a life of ſpeculati
 1 the ideas which that had only prepared. |
 
 - CmnISTIaNITY. ftamped its character on ju- WW ©
-ane for empire has always a connection with the prieſthood. This is viſible from the Theodoſian code, which is only a collection of the de-1 crees of the Chriſtian emperors. = 1 A PanEGtRIST 4 of Conſtantine ſays to that 2 emperor; Tour laws were made only to correct in vice, and to regulate manners: you have ſtrip- 80 „ ped the ancient laws of that artifice, which ſeem- Je & ed to have no * aim than to lay ſnares for n
+ane for empire has always a connection with the prieſthood. This is viſible from the Theodoſian code, which is only a collection of the de-1 crees of the Chriſtian emperors. =
+1 A PanEGtRIST 4 of Conſtantine ſays to that 2 emperor; Tour laws were made only to correct in vice, and to regulate manners: you have ſtrip- 80 „ ped the ancient laws of that artifice, which ſeem- Je & ed to have no * aim than to lay ſnares for n
 
 Nee n. e
 
 E a
 
-ſimplicity.“ S Leg. apud com, Dine 1% vw Dio, lib. 39. ö lis
+ſimplicity.“
+S Leg. apud com, Dine 1% vw
+Dio, lib. 39. ö lis
 1 dee ch. bs cee 0n this hn of Cl |
 tion.
 
@@ -12620,7 +13227,8 @@ tion.
 
 | CRAP. TI.. OF Ea ws 307
 
-Ir is certain, that the alterations made by Con-Amine took their riſe, either from ſentiments re · lating to the eſtabliſhment of Chriftianity, or ſtom ideas conceived of its perfection. From the firſt, proceeded thoſe laws which gave ſuch authority to biſhops, and which have been the foundation of the eccleſiaſtical juriſdiction: from hence thoſe laws which weakened paternal authority +, by depriving the father of his property in the poſſeſſions. of his children. 'Fo extend a new religion, they were obliged to take away the dependence of chil-- dren, who are always leaſt . is the. ready eſtabliſhed.
+Ir is certain, that the alterations made by Con-
+Amine took their riſe, either from ſentiments re · lating to the eſtabliſhment of Chriftianity, or ſtom ideas conceived of its perfection. From the firſt, proceeded thoſe laws which gave ſuch authority to biſhops, and which have been the foundation of the eccleſiaſtical juriſdiction: from hence thoſe laws which weakened paternal authority +, by depriving the father of his property in the poſſeſſions. of his children. 'Fo extend a new religion, they were obliged to take away the dependence of chil-- dren, who are always leaſt . is the. ready eſtabliſhed.
 
 Tux laws made with a view to Chriſtiun/per« fektion, were more particularly thoſe by which the
 F penalties of the Papian laws were aboliflied; the |
@@ -12633,7 +13241,8 @@ de- © creaſed or diminiſhed, according to the order co |
 = © providence.”
 bat W ParIinciPLEs of religion have had a 8 et influence on the propagation of the human ſpecies. rip⸗ Sometimes they have promoted it, as amongſt the m- Jes, the Mahometans, the Gaurs, and the Chifor WW neſe; at others, they have put a — to . a.
 
-3 ˙ R017 Bl E rnigue generis, ieee ee ot ah i, mil. acpuiruntur. ul. F Leg, unic. cod, Theod, de e. ad. & orbit. 1 { Sozomenus; page 2. *
+3 ˙ R017 Bl
+E rnigue generis, ieee ee ot ah i, mil. acpuiruntur. ul. F Leg, unic. cod, Theod, de e. ad. & orbit. 1 { Sozomenus; page 2. *
 
 *
 
@@ -12679,7 +13288,8 @@ r
 
 car t o L Ws 30
 
-Romans had granted to marriages, and to 8 number of children. But where celibacy had the preeminence, marriage could not be held in honour and ſince they could oblige the officers of the public revenue to renounce ſo many advantages. by the abolition of the penalties, it is eaſy to perceive, that with yet greater: _ 1 2750 might 2255 a 11 to the rewards. 75 Tar ſame ſpiritual de which kad l celibacy, ſoon impoſed it even as neceſſary. God forbid, that I ſhould here ſpeak againſt celibacy, as
+Romans had granted to marriages, and to 8 number of children. But where celibacy had the preeminence, marriage could not be held in honour and ſince they could oblige the officers of the public revenue to renounce ſo many advantages. by the abolition of the penalties, it is eaſy to perceive, that with yet greater: _ 1 2750 might 2255 a 11 to the rewards. 75
+Tar ſame ſpiritual de which kad l celibacy, ſoon impoſed it even as neceſſary. God forbid, that I ſhould here ſpeak againſt celibacy, as
 
 adopted by religion: - but who can be filent, when
 
@@ -12700,7 +13310,8 @@ of the expoſng call, 2 1 bbbt |
 
 IE Roman policy was-very IP in on
 
-to the expoſing of children, Romulus, ſays Dionyſus Halicarnaſſeus *, laid the citizens under an obligation to educate all their male chil-
+to the expoſing of children, Romulus, ſays
+Dionyſus Halicarnaſſeus *, laid the citizens under an obligation to educate all their male chil-
 
 a 1 5 eldeſt of their daughters. It the i in-
 
@@ -12770,7 +13381,8 @@ CHAP. XXII.
 conſtitution, had nothing to repair but the loſſes
 
 ſhe ſuſtained by her courage, by her intepidity, by her firmneſs, ber love of glory, and of virtue.
-But ſoon the wiſeſt laws could not re-eftablifh what - a dying republic, what a general anarchy, what a military government, what a rigid empire, what a proud deſpotic power, what a feeble monarchy, what a ſtupid, weak, and ſuperſtitions'court had ſucceſſively pulled down. It might indeed be faid, that they ſubdued the world only to weaken it, and to deliver it up defenceleſs to barbarians. The Gothic nations, the Getes, the Saracens and Tartars, by turns haraſſed them: and ſoon the barbarians had none to deſtroy but. barbarians. Thus, in fabulous times, after the inundations and the deluge, there aroſe out of the earth TY men, he
+But ſoon the wiſeſt laws could not re-eftablifh what - a dying republic, what a general anarchy, what a military government, what a rigid empire, what a proud deſpotic power, what a feeble monarchy, what a ſtupid, weak, and ſuperſtitions'court had ſucceſſively pulled down. It might indeed be faid, that they ſubdued the world only to weaken it, and to deliver it up defenceleſs to barbarians. The
+Gothic nations, the Getes, the Saracens and Tartars, by turns haraſſed them: and ſoon the barbarians had none to deſtroy but. barbarians. Thus, in fabulous times, after the inundations and the deluge, there aroſe out of the earth TY men, he
 deſtroyed one another. | a
 
 # ns — re —— ——
@@ -12853,7 +13465,9 @@ countries of Europe were better peopled in , thoſe
 
 days, than they are even at preſent. _
 
-I HAVE not time to treat fully of this ſubject But 1 ſhall cite the prodigious armies engaged in the cruſades, compoſed. of men of all countries, Puffendorf # ſays, that in the reign of Charles IX, there were in France twenty millions of men.
+I HAVE not time to treat fully of this ſubject
+But 1 ſhall cite the prodigious armies engaged in the cruſades, compoſed. of men of all countries,
+Puffendorf # ſays, that in the reign of Charles IX, there were in France twenty millions of men.
 
 Ir is the reunion of ſeveral little ſtates that has produced this diminution. Formerly, every village of France was a capital; there is at preſent
 
@@ -12895,14 +13509,16 @@ ROM « all this we may chen chat Europe
 
 is at preſent in a condition to require laws to
 made in favour of the propagation of the human |
-ſpecies. The politics of the ancient Greeks per-OP erg arg the inconveniencies attending
+ſpecies. The politics of the ancient Greeks per-
+OP erg arg the inconveniencies attending
 
 5 F
 
 * — countecs ſurroun] it 8 N 2. 8
 Vol. II. e
 
-er " TR ne He
+er "
+TR ne He
 * *
 
 214 THE rar Off TA.
@@ -12912,7 +13528,8 @@ but the-politics of this age call * us to take pro. per means to increaſe ours.
 
 CH A'P. XXVIL
 
-of be Law made in France. to encourage the Pre-Pagation. of* the. Species.
+of be Law made in France. to encourage the Pre-
+ Pagation. of* the. Species.
 
 EWI 8. AV. appointed * particular penſions to thoſe who had ten children, and much
 
@@ -12962,7 +13579,8 @@ O 2
 „ 10 c H A FI 5 |
 "4 29% 2 SY * e paper oece of Hoſpitals. base k.
 
-Man is not poor, WES he has 8 11 becauſe he does not work. The man who without any degree of wealth has. an employment, is As, much at his caſe as he who, without labour has an income of a hundred crowns a- year. He Who has no ſubſtance, and yet has a trade, is not
+Man is not poor, WES he has 8 11 becauſe he does not work. The man who without any degree of wealth has. an employment, is As, much at his caſe as he who, without labour has an income of a hundred crowns a- year. He
+Who has no ſubſtance, and yet has a trade, is not
 
 poorer than he who, poſſeſſing ten acres of land, is obliged to cultivate it for his ſubſiſtence. The mechanic, who gives his art as an inheritance to
 His children, has left them a fortune, which i is aug: |
@@ -13008,20 +13626,24 @@ Y : n 1 * * - \ 5 „ * 7 * i z * —
 eur: XXIX. of E A.. EC
 | & rich, © that there ſhall'be no need of hoſpitals.”
 
-He ought to have ſaid, I will begin, by rendering enen and then T will build hoſpitals. , Tux riches/ of a ſlate ſuppoſe great induſtry” Amidſt the numerous branches of trade, it is impoſſible but ſome muſt ſuffer; and of courſe the⸗
+He ought to have ſaid, I will begin, by rendering enen and then T will build hoſpitals. ,
+Tux riches/ of a ſlate ſuppoſe great induſtry”
+Amidſt the numerous branches of trade, it is impoſſible but ſome muſt ſuffer; and of courſe the⸗
 
 n muſt be in 7 momentary neceſſity.
 
 - WHENEVER this happens, the ſtate is obliged”,
 to lend them a ready aſſiſtance; whether it be to prevent the ſufferings of the people, or to avid a rebellion: In this caſe hoſpitals, or ſome equivalent regulations)”: are neceſſary to prevent this miſery.
 
-Bur when the nation is poor, private poverty” ſprings from the general calamity; and is, if L may ſo expreſs: myſelf, the general calamity itſelf. _ All the hoſpitals in the univerſe cannot cure this private poverty: on the contrary, the ſpirit of in-
+Bur when the nation is poor, private poverty” ſprings from the general calamity; and is, if L may ſo expreſs: myſelf, the general calamity itſelf. _
+All the hoſpitals in the univerſe cannot cure this private poverty: on the contrary, the ſpirit of in-
 
 dolence, which it conftantly inſpires, increaſes the
 
 general, and conſequently the-private miſery.
 
-HE NRX VIII. + refolving to reform the church of England, ruined the monks, of themſelves a lazy ſet of people, that encouraged lazineſs. in others: becauſe, as they practiſed hoſpitality, a vaſt num-Ber of idle perſons, gentlemen and citizens, ſpent their lives in running from eonvent to convent.
+HE NRX VIII. + refolving to reform the church of England, ruined the monks, of themſelves a lazy ſet of people, that encouraged lazineſs. in others: becauſe, as they practiſed hoſpitality, a vaſt num-
+Ber of idle perſons, gentlemen and citizens, ſpent their lives in running from eonvent to convent.
 He deſtroyed even the hoſpitals, in which the low-
 
 er people found ſubſiſtence,. as the gentlemen did.
@@ -13038,7 +13660,10 @@ eaſe, except thoſe who os cm thoſe VOY
 W » a 7
 *
 
-8 318 THE S$PERET Door zin re induſtrious, except thoſe who have land, ex-F cept thoſe who are engaged, in trade. AN 4 I rave obſerved, eee eee EE. of hoſpitals, becauſe fortune ſubjeQs them to num-. Wh berleſs accidents: but it is plain, that tranſient aſ. ſiſtances are much better than perpetual foundati-
+8 318 THE S$PERET Door zin re induſtrious, except thoſe who have land, ex-
+F cept thoſe who are engaged, in trade. AN
+4 I rave obſerved, eee eee EE.
+of hoſpitals, becauſe fortune ſubjeQs them to num-. Wh berleſs accidents: but it is plain, that tranſient aſ. ſiſtances are much better than perpetual foundati-
 
 ons. The evil is momentary ; it is neceſlary,
 
@@ -13090,11 +13715,13 @@ As in this work, I am not à divine, Bur a poktical writer, I may here advance t
 
 Wiru reſpect to the true religion, a planes of
 
-the leaſt degree of impartiality- muſt. ſee, that. I T 1 4 bs x
+the leaſt degree of impartiality- muſt. ſee, that. I
+T 1 4 bs x
 
 o Laws as e 1e | Religion, webu in Fart |
 
-N » 1 tata mg 2 . 3 " y - R "5"
+N » 1 tata mg 2 . 3 " y -
+R "5"
 
 —
 
@@ -13235,7 +13862,8 @@ IT is the Chriſtian religion, that, notwithſtanding the extent of the empire a
 TAE heir to the empire of Ethiopia enjoys 2 princi®.lity, and gives to other ſubjects an ex: ample of love and obedience. Not far from thenet
 
 Mr 2 . Py * 1 N 3 dh.
-e 8 2 * * — K N "$a FI 1.
+e 8 2 * * — K
+N "$a FI 1.
 4 * 44 55 :
 . m__ * 0 .
 *
@@ -13290,7 +13918,8 @@ o-w>
 
 CHAP. v.
 
-Bf hat "ihe Catholic W is mdft agreeable to a Me 4 Ys and the . to a Republic.
+Bf hat "ihe Catholic W is mdft agreeable to a Me 4
+Ys and the . to a Republic.
 
 HEN a religion i is introduced and fixed
 
@@ -13341,7 +13970,8 @@ Eck of theſe two religions was believed to be the moſt perfect; the Calviniſt
 : greeable to what Chriſt had ſaid, and the Lutheran |
 to what the 8 had PO".
 
-6 7 4. WE he LS VLA 5 IF 7 2 WE, : 7 8 4 - — f * - "6 L * * * 1 3 — 1
+6 7 4. WE he LS VLA 5 IF 7 2 WE, : 7 8 4 - — f * -
+"6 L * * * 1 3 — 1
 * y | 5 l
 = — : 5 —
 
@@ -13439,7 +14069,8 @@ to avoid uncleanneſs, not to give the leaſt uncaſineſs to their neighbour, b
 
 contrary, all the good in their power. With theſe WM © rules they think they ſhould be ſaved in any reli- Pe. gion whatſoever. . From hence it proceeds, that thoſe people, though poor and proud, . behave with MW ** e and e mots to the unhappy... = o HAP. . a
 
-q x Ef the abe. a reis HE Efſenes © made: a vow to obſerve juſtice gra
+q x Ef the abe. a reis
+HE Efſenes © made: a vow to obſerve juſtice gra
 
 | to-mankind, to do no ill to any perſon, upon IM nit
 whatſoever account, to keepfaith with all the world, the to hate injuſtice, to command with modeſty, al- WW dut ways to fide with * and to fly from all unlaw- Wc:
@@ -13493,7 +14124,8 @@ r LATIN afide ak 8 fav a 1 let
 
 2 nobler object than the Antoninus's: even Julian himſelf, Julian, (a commendation thus 'wreſted from, me, will not render me an accomplice of his
 | apoſtacy) no; there has not been a ene ner
-reign more worthy to goyern mankind... » 17 WHILE the Stoics looked upon riches, human r Wh grandeur, grief, diſquietudes, and pleaſure; as van WM nity; they were wholly, employed in labouring for d, Wl the bappineſs of mankind, and in ezerciſing the
+reign more worthy to goyern mankind... » 17
+WHILE the Stoics looked upon riches, human r Wh grandeur, grief, diſquietudes, and pleaſure; as van WM nity; they were wholly, employed in labouring for d, Wl the bappineſs of mankind, and in ezerciſing the
 1. duties of ſociety. It ſeems as if they regarded that
 „ W facred ſpirit, which they believed to dwell within chem, as a kind of favourable providence watchful orer the human race.
 Boxx for ſociety; they all believed that it was their deſtiny to labour for it; with ſo much the eſs fatigue, as their rewards were all within them-
@@ -13527,7 +14159,8 @@ of avarice.
 
 — as erpianto.
 
-” * g * a 3 * N Top] 1 = * y 8 p
+” * g * a 3 * N
+Top] 1 = * y 8 p
 * 8 *
 = L n - 4
 3 .
@@ -13539,11 +14172,14 @@ of avarice.
 *
 
 330/⁰ TH» $:Þ-FRIT BOOK XX1y, Wc!
-_are:obliged to caſt behind them every thing which W pr las any concern with this world: this forms them ve for ſpeculation. Add to this that indifference for W ve overy thing which is n by the AE ofu WM alterable fate. on Ix other cauſes. beſides theſe concur- to diſen- ¶ pe: gage their affections; for example, if the ſeverity WW mi of the. government, if the laws concerning the pro- rel perty of PRs give them, cee rt ally not
+_are:obliged to caſt behind them every thing which W pr las any concern with this world: this forms them ve for ſpeculation. Add to this that indifference for W ve overy thing which is n by the AE ofu WM alterable fate. on
+Ix other cauſes. beſides theſe concur- to diſen- ¶ pe: gage their affections; for example, if the ſeverity WW mi of the. government, if the laws concerning the pro- rel perty of PRs give them, cee rt ally not
 
 dei
 
-Tun en of the vers formerly render by Perſia a:flouriſhing. kingdom; it: corrected the bad ma: effects of deſpotic power. The fame empire is non tice rained by the Mahometan religion. tual CHAP. XI. the
+Tun en of the vers formerly render by
+Perſia a:flouriſhing. kingdom; it: corrected the bad ma: effects of deſpotic power. The fame empire is non tice rained by the Mahometan religion. tual
+CHAP. XI. the
 
 d
 
@@ -13557,7 +14193,8 @@ with the idea of good, not. with. that of ſuper: eminent; with the idea A ry, n
 
 CHAP. An.
 Of mexpiable Crimes, :
-ROM a paſſage of the books of the pontifliſ quoted by Cicero , it appears, that they had
+ROM a paſſage of the books of the pontifliſ
+quoted by Cicero , it appears, that they had
 
 amongſt the +: Romans inexpiable crimes; and it is on this that Zozymus W 10
 
@@ -13587,9 +14224,11 @@ In what manner religion has, an fen on | civil a
 ea en 287 1s 2met vol y
 
 n 259 S471 7 20F © 1: en 34 a:
-8 both e wad) the civil laws-ouglit ta 2 bave a peculiar tendency to render men good i n-"citizens, it is plain, that when one of theſe deviates tb from this end, the tendency: of the other ought to. W de be ſtrengthened. The leſs ſeverity chere is in rei. ©
+8 both e wad) the civil laws-ouglit ta 2 bave a peculiar tendency to render men good i n-
+"citizens, it is plain, that when one of theſe deviates tb from this end, the tendency: of the other ought to. W de be ſtrengthened. The leſs ſeverity chere is in rei. ©
 | gion, the more there ought to be in the civil laws; or
-Tu vs the reigning religion of Japan having fer m doctrines, and propoſing neither future rewards nor: ¶ ce puniſhments, the laws to ſupply theſe defects have been made with the ſpirit! of feverity, and are er ecuted with an extraordinary punctualit. ce Wu the doctrine of neeeſſity is eliabliſhed by ſec religion; the penalties of the las ought to be more. to ſevere, and the magiſtrate more vigilant, in order bu that men, who would otherwiſe become abandon- wl end, might be determined by theſe motives: but it I up is- quite otherwiſe, where. 1 has eſtabliſhes ba
+Tu vs the reigning religion of Japan having fer m doctrines, and propoſing neither future rewards nor: ¶ ce puniſhments, the laws to ſupply theſe defects have been made with the ſpirit! of feverity, and are er ecuted with an extraordinary punctualit. ce
+Wu the doctrine of neeeſſity is eliabliſhed by ſec religion; the penalties of the las ought to be more. to ſevere, and the magiſtrate more vigilant, in order bu that men, who would otherwiſe become abandon- wl end, might be determined by theſe motives: but it I up is- quite otherwiſe, where. 1 has eſtabliſhes ba
 che doctrine of liberty. 10906 ae e |
 From the inaQtivity of: the ſoul ſprings 5 M bolneten doctrine of predeſtination, and from this doctrine of predeſtination ſprings the inactivity ofthe ſoul. This, they ſay, is in the decrees of God; they muſt therefore indulge their repoſe. In a caſe like this, the magiſtrate ought. to awaken by the laws, thoſe who are lulled aſleep by religion.
 WHEN religion condemns things which the ci-
@@ -13757,7 +14396,9 @@ were concerned in theſe reconciliationsnss.
 
 Auencer che inhabitants of Meloges a where |
 
-© + Koran, book 1. chap. of the cow. 1 BY: 2 On renouncing the law of vetaliati on. y * De morib, Germonorim.
+© + Koran, book 1. chap. of the cow. 1 BY:
+2 On renouncing the law of vetaliati on. y *
+De morib, Germonorim.
 | + Colleclion cf Voyages that contributed to the eſtabliſhment of
 . the Eaſt-Iniia comp ny. vol, 7. pag. 303. See alſo Memoirs of the C. de Forbin, and what he ſays of the people of Macaſſar,
 
@@ -13820,7 +14461,8 @@ Nux religion - of Confucius'® Aene the immortality of the ſoul; and the ſet o
 
 Tu doctrine of the immortality of the ſoul
 
-N Chineſe philoſopher reaſons thus againſt the dofrine of Fre It is ſaid, in a book of that ſect. that the body is our dwelling-place, and the ſoul the immortal gueſt-which lodges there: but ifthe bodies of our relations are only a lodging, it is natural to regard them
+N Chineſe philoſopher reaſons thus againſt the dofrine of Fre
+It is ſaid, in a book of that ſect. that the body is our dwelling-place, and the ſoul the immortal gueſt-which lodges there: but ifthe bodies of our relations are only a lodging, it is natural to regard them
 * with the ſame contempt we ſhould feel for a ſtructute of earth and
 dirt. Is not this endeavouting to tear from the heart the virtue of
 
@@ -13848,9 +14490,11 @@ a. 1 W FI * 8 1 —
 
 LIV.
 
-r 1 * n * * * N * 32 e N
+r 1 * n * * *
+N * 32 e N
 + „ 2 ot 7, 0 NN 5
-4 9 2 9 xs. * : * 2 LEY £& ” 2 bf oY 7 Y A fr Fo SD nd.” 7
+4 9 2 9 xs. * : * 2
+LEY £& ” 2 bf oY 7 Y A fr Fo SD nd.” 7
 
 cuay. xix. o r IL A * 339 .
 falſely underſtood, has, almoſt in every part of the
@@ -13906,7 +14550,8 @@ Of the Metemfſychofis.
 
 TME doctrine of the immortality of the ſoul 1 3s divided into three branches, that of pure _ 4mmortality, that of a fimple change of habitation, and that of a metempſychoſis; that is, the ſyſtem of the Chriſtians, that of the Scythians, and that of the Indians. We have juſt been ſpeaking of the two firſt, and I ſhall ſay of the laſt, that as it has been well or ill explained, it has had good or bad effects. As it inſpires men with a certain
 | Horror againſt bloodſhed, very few murders are
-_committed in the Indies; and though they ſeldom Puniſh with death, yet they enjoy a perfect tranquillity.
+_committed in the Indies; and though they ſeldom
+Puniſh with death, yet they enjoy a perfect tranquillity.
 O the other hand, women bun themſelves at the death of their huſbands; thus it is only es in-
 nocent who ſuffer a violent death, |
 
@@ -13940,7 +14585,8 @@ Tux Mahometan and Indian religions nab
 
 an infinite number of people: the Indians hate ö
 
-the Mahometans, becaufe they eat cows; the Mahometans deteſt the Indians, becaufe 8 5 eat
+the Mahometans, becaufe they eat cows; the
+Mahometans deteſt the Indians, becaufe 8 5 eat
 
 hogs.
 CHAP. 1 XXIII.
@@ -13955,7 +14601,8 @@ N
 
 342 THE SPIRIT PoOOE XxXIy, to the neceſſities of mankind, than to the grandeur of the being it intends to honour.
 
-ATHENS * was ſubject to great inconveniencies from the prodigious number of its feſtivals. - Theſe powerful people, to whoſe decifion all the cities of Greece came to ſubmit their quarrels, could not have time to diſpatch ſuch a.muttiplicity. of affairs,
+ATHENS * was ſubject to great inconveniencies from the prodigious number of its feſtivals. - Theſe powerful people, to whoſe decifion all the cities of
+Greece came to ſubmit their quarrels, could not have time to diſpatch ſuch a.muttiplicity. of affairs,
 
 Warren Conſtantine ordained that the people ſhould reſt on the ſabbath, he made this decree for the cities +, and not for the inhabitants. of the open country; he was ſenſible, that labour in the cities was uſeful, but in the fields neceſſary.
 
@@ -13965,7 +14612,8 @@ tive to this very commerce. Proteſtant and Ca-
 
 tholic countries are ſituated q in ſuch a manner, that there is more need of labour in the former, than in the latter; the ſuppreſſion of feſtivals is therefore more ſuitable to Proteſtant than. to Car tholic countries.
 
-DAMPIiERRE © 3 chat che fn of different nations vary greatly, according to the climate. As hot climates produce a quantity. of delicate fruits, the barbarians eaſily find neceſſaries, and therefore ſpend much time in diverſions. The Indians of colder countries have not ſo much lei-
+DAMPIiERRE © 3 chat che fn of different nations vary greatly, according to the climate. As hot climates produce a quantity. of delicate fruits, the barbarians eaſily find neceſſaries, and therefore ſpend much time in diverſions. The
+Indians of colder countries have not ſo much lei-
 
 ſure, being obliged continually to fiſh and hunt; hence they have lefs _— Og; and feſtivals.
 
@@ -14061,13 +14709,17 @@ minution amounts to a third 86. Duſtin it is known that the want of tranſpirat
 
 creaſes the diſorders of the ſkin. .- The feeding on pork ought: therefore to be prohibited in climates
 
-oſe where the people are ſubject to theſe diſorders, as J, in . ee Kere, and PIR 1 an : 0 H A P. XVXVI. e of the ns Subject. I'M
+oſe where the people are ſubject to theſe diſorders, as
+J, in . ee Kere, and PIR 1 an :
+0 H A P. XVXVI.
+e of the ns Subject. I'M
 
 | IR John Chardin I ſays, that there is not 3
 
 8 navigable river in Perſia, except the Kur, which is at the extremity of the empire. The ancient 2- lav of the Gaurs, which prohibited failing on ri- *
 
-1g vers, was not therefore attended with any ineonvenience in this country, though it would have U ruined the trade of another.
+1g vers, was not therefore attended with any ineonvenience in this country, though it would have
+U ruined the trade of another.
 
 ſt FREQUENT bathings are very uſeful in Jos cli-1 mates. On this account they are ordained in the n Mahometan law, and in the Indian religion. In t the Indies it is a moſt meritorious act to pray to *
 
@@ -14091,7 +14743,8 @@ CY
 
 Ir follows from hence, that it is almoſt alway
 
-proper for a religion to have particular doctrines, and a general worſhip. In laws concerning the practice of religious worſhip, there ought to be but few particulars: for example, they ſhould com. mand mortification. . Chriſtianity is full of good . ſenſe: abſtinence is of divine inſtitution ; but a particular kind of abſtinence is ordained by human "authority, and therefore may be changed.
+proper for a religion to have particular doctrines, and a general worſhip. In laws concerning the practice of religious worſhip, there ought to be but few particulars: for example, they ſhould com. mand mortification. . Chriſtianity is full of good . ſenſe: abſtinence is of divine inſtitution ; but a particular kind of abſtinence is ordained by human
+"authority, and therefore may be changed.
 
 -
 
@@ -14115,7 +14768,9 @@ E H AP. I. *
 
 religious Sentiments..
 
-HE pious man and the atheiſt continually ' ſpeak of religion; the one talks of what he Seu and the. . of what he fears.
+HE pious man and the atheiſt continually
+' ſpeak of religion; the one talks of what he
+Seu and the. . of what he fears.
 
 e HAP. U.
 
@@ -14139,7 +14794,8 @@ Y
 , — — . GGG CY $I OT ORE "I ! * 5 9 4 . rt, * e 5 8 3 8 s [ : , , 7 N * 5
 *
 : 5
-x * 4 LY
+x *
+4 LY
 
 FR
 
@@ -14165,7 +14821,8 @@ tzße preceding book : I here ſpeak of the motives of attachment to rennd ane e
 
 CHAP, 11. 0 t' xk 4 Wo #e; 7 | 349
 
-has a fewer number. We have an extreme pro: penſity to things in which we are perpetually employed: witneſs the obftinate prejudices of the * Mahometans, and the Jews; and the readineſs with which barbarous and ſavage nations change their religion, who, as they are employed entirely
+has a fewer number. We have an extreme pro: penſity to things in which we are perpetually employed: witneſs the obftinate prejudices of the *
+Mahometans, and the Jews; and the readineſs with which barbarous and ſavage nations change their religion, who, as they are employed entirely
 
 in hunting, or war, have but few religious ceremo-
 
@@ -14213,11 +14870,13 @@ Of Temples. g
 | LEMOST allcivilizednationsdwellinhouſes:: MM ©
 tom hence naturally aroſe the idea of e- 3 recting a houſe for God, in which they might a- IF
 
-dore and ſeek him, amidſt all thejrhopes and fears. l Asp, indeed, nothing: is more comfortable to ” mankind, than a place in which they may find the
+dore and ſeek him, amidſt all thejrhopes and fears. l
+Asp, indeed, nothing: is more comfortable to ” mankind, than a place in which they may find the
 
 deity peculiarly preſent, and where they may aſ- 4
 
-ſemble together to confeſs their weakneſs, and tell Wen gets.
+ſemble together to confeſs their weakneſs, and tell
+Wen gets.
 
 Bor this natural-idea never oecurred to any but ſuch as cultivated the land; thoſe who had no houſes for. themſelves, were never known to build temples. - * * 4
 
@@ -14283,7 +14942,8 @@ who. as it may be eaſily proved, derive their original from ——
 a
 9
 
-v n 1 * 2 I £ 2 1 I. - „ : : 2 - 4 ITY : 4 N 8 68+. %, oY g , BYE. ; q 5 2 b 8 P N * 2 .
+v n 1 * 2 I £ 2 1 I. - „ : : 2 -
+4 ITY : 4 N 8 68+. %, oY g , BYE. ; q 5 2 b 8 P N * 2 .
 N Fi Ls q y ” 1 1 þ 3 : *
 
 „ THE SPIRIT BOOK xxv. en.
@@ -14293,17 +14953,20 @@ before: the eyes of the relations of the deceaſed : ¶ mer
 | Moſes therefore appointed an aſylum “ for ſuch un- ¶ guſl
 fortunate people The perpetrators of great crimes I deſerved not a place of ſafety, and they had none 4, nou the Jews had only a portable tabernacle, which con- ed ſtantly changed its place: this excluded the idea the of a ſanctuary. It is true, that they had afterwards per
 
-a temple; but the: criminals, who would reſort thi- : ther from all parts, might diſturb the divine ſervice. W app If perſons who had committed manſlaughter had cc: been driven out of the country, as was cuſtomary Eg amongſt the Greeks, they had reaſon to fear that Wl ſec they would warſhip ſtrange gods. All theſe con- ed fiderations: made them eſtabliſh cities of ſafety, eve where aer _ ſtay till the n of the high- cle
+a temple; but the: criminals, who would reſort thi- : ther from all parts, might diſturb the divine ſervice. W app
+If perſons who had committed manſlaughter had cc: been driven out of the country, as was cuſtomary Eg amongſt the Greeks, they had reaſon to fear that Wl ſec they would warſhip ſtrange gods. All theſe con- ed fiderations: made them eſtabliſh cities of ſafety, eve where aer _ ſtay till the n of the high- cle
 
 | Wa
 mo en ar, r wi
 | m . Of the Miniſters o Religion.
 
-HE firſt men, fays Porphyry, 88 only 8 In a Ky ſo Sites Fr
+HE firſt men, fays Porphyry, 88 only
+8 In a Ky ſo Sites Fr
 
 - © $I.
 
-mented ceremonies. From hence it followed , that men employed in agriculture became incapable of obſerving them all, and of filling up the number. . +PARTICULAR places were conſecrated to the gods; it then became neceſſary that they ſhould have miniſters to take care of them; in the ſame manner as every citizen took care of his houſe and domeſtic affairs. Hence the people who have no Prieſts, are generally barbarians: ſuch were for-
+mented ceremonies. From hence it followed , that men employed in agriculture became incapable of obſerving them all, and of filling up the number. . +PARTICULAR places were conſecrated to the gods; it then became neceſſary that they ſhould have miniſters to take care of them; in the ſame manner as every citizen took care of his houſe and domeſtic affairs. Hence the people who have no
+Prieſts, are generally barbarians: ſuch were for-
 
 Numb. xxxv. + Ibid,
 
@@ -14366,9 +15029,11 @@ _ tries of Europe, where, by the nature of the elimatt
 
 354 THE S8 RI BOOK xv.
 
-the law of celibacy is more difficult to obſerve, it has been retained; in thoſe of the north, where the paſſions are leſs lively, it has been baniſhed, Further, in countries where there are but few in. habitants, it has been admitted; in thoſe that are very populous, it has been rejected. It is evident,
+the law of celibacy is more difficult to obſerve, it has been retained; in thoſe of the north, where the paſſions are leſs lively, it has been baniſhed,
+Further, in countries where there are but few in. habitants, it has been admitted; in thoſe that are very populous, it has been rejected. It is evident,
 
-that theſe reflections relate only to the too great L 2 — pee . to Weg her itſelf.
+that theſe reflections relate only to the too great
+L 2 — pee . to Weg her itſelf.
 
 2
 
@@ -14382,14 +15047,16 @@ F 8 Wee families may be canine their
 Lwealth cannot be a-perpetual inheritance;
 The clergy is a family which cannot be extinQ;
 
-x a3 8 * N de,
+x a3 8 *
+N de,
 
 wealth is- therefore fixed to it * erer, and cannot
 
 e bee
 
 Pax ricor An 88 . it is ne.
-er then that their wealth ſhould alfa increaſe, "The clergy is a family which ought not to increaſe;
+er then that their wealth ſhould alfa increaſe,
+"The clergy is a family which ought not to increaſe;
 | _— wealth ought then to be limited.
 
 "Ws have retained-the regulations of the Leviti
@@ -14418,7 +15085,8 @@ favour a right of indemnity over immoveable goods |
 
 acquired in mortmain. The intereſt of the prince .
 
-has in the fame cafe made him exact a right of amortization. - In Caſtile, where no fuch right prevails, the clergy have ſeized upon every thing. In Arragon, where there is ſome right of amortizati-
+has in the fame cafe made him exact a right of amortization. - In Caſtile, where no fuch right prevails, the clergy have ſeized upon every thing. In
+Arragon, where there is ſome right of amortizati-
 
 on, they have obtained leſs: in Ffance, where this:
 
@@ -14463,7 +15131,8 @@ j I as rt g
 :
 - By "5
 
-THE" SPIRIT BOOK xxr morial was better verſed in the language of the BW ey reac
+THE" SPIRIT BOOK xxr morial was better verſed in the language of the
+BW ey reac
 
 c H a P. VL. |
 Of Monafteries..
@@ -14517,7 +15186,8 @@ ey
 
 CHAP. vir. OF I 4 WS; 357- religion. Of this number are many of the laws of
 
-Solon, many of thoſe of Plato on ſunerals, adopt - ed by Cicero; and, in ſhort, ſome of the hwy of Numa ? on ſacrifices.
+Solon, many of thoſe of Plato on ſunerals, adopt - ed by Cicero; and, in ſhort, ſome of the hwy of
+Numa ? on ſacrifices.
 
 BirDs, ſays Cicero, and paintings ho and finiſhed in a day, are gifts the moſt divine. We offer common things, ſays a Spartan, that we may always have it in our power to honour the gods.
 
@@ -14550,12 +15220,15 @@ HEN religion has ſeveral LY Fanny it is natural for them to have a chief, and f
 *
 *
 
-wy © * _— a a 8 wy * * EN * 6 * 3 WP, ae En 6 re r * , is * R
+wy © * _— a a 8 wy * * EN * 6 * 3
+WP, ae En 6 re r * , is * R
 
 n ner BOOK XXY.
 a ſovereign pontif to be eſtabliſhed. In monarchies, where the ſeveral orders of the ſtate cannot be kept too diſtin, and where all powers ought Ia t
 not to be lodged in the ſame perſon; it is proper WM |
-that the pontificate be diſtin& from the empire, M the The ſame neceſſity is not to be met with in a de. em fpotic government, the nature of which is to unite tur all the different powers in the ſame perfon. But ul. in this cafe it may happen, that the prince may iti regard religion as he does the laws themſelves, 2er dependent on his own will. To prevent this inconveniency, there ought to be monuments of re. . ligion, for inſtance, ſacred books, which fix and 3 eſtabliſh it. The king of Perſia is the chief of 3 the religion; but this religion is regulated by the Koran. The emperor of China is the ſovereign * pontif; but there are books in the hands of every 5 body, to which he himſelf muſt conform. To no bei
+that the pontificate be diſtin& from the empire, M the
+The ſame neceſſity is not to be met with in a de. em fpotic government, the nature of which is to unite tur all the different powers in the ſame perfon. But ul. in this cafe it may happen, that the prince may iti regard religion as he does the laws themſelves, 2er dependent on his own will. To prevent this inconveniency, there ought to be monuments of re. . ligion, for inſtance, ſacred books, which fix and 3 eſtabliſh it. The king of Perſia is the chief of 3 the religion; but this religion is regulated by the
+Koran. The emperor of China is the ſovereign * pontif; but there are books in the hands of every 5 body, to which he himſelf muſt conform. To no bei
 
 r „ * * i MEE” 2 i * * W * N 13, SAS 2 * 5 9 * * * a %.
 R
@@ -14572,7 +15245,8 @@ CHAT I. | .
 
 7 oleration in point of Religion.
 
-E are here. politicians, and not divines: ſtat but the divines themſelves muſt confeſs, lig that there is a great difference between tolerating ed, and approving a religion. 5 Wu the legiſlator has believed it a duty to 1
+E are here. politicians, and not divines: ſtat but the divines themſelves muſt confeſs, lig that there is a great difference between tolerating ed, and approving a religion. 5
+Wu the legiſlator has believed it a duty to 1
 
 allow the exerciſe of many religions, it is neceſſa- ,.. ry that he ſhould inforce alſo a toleration amongſt: Spir
 theſe religions themſelves. It is a principle, that |
@@ -14591,11 +15265,13 @@ gion which perſecuted it: not as à religion, but as
 
 2 rannp:
 
-IT is neceſſary then that the laws require from the ſeveral religions, not only that they ſhall not embroil the ſtate, but that they ſhall not raiſe diſ- turbances amongſt themſelves. ' A citizen does-not Fulfil-the laws, by not diſturbing the government; it is neceſſary that he ſhould not trouble any citi-
+IT is neceſſary then that the laws require from the ſeveral religions, not only that they ſhall not embroil the ſtate, but that they ſhall not raiſe diſ- turbances amongſt themſelves. ' A citizen does-not
+Fulfil-the laws, by not diſturbing the government; it is neceſſary that he ſhould not trouble any citi-
 
 zen whomſoever. | |
 
-CHAP. X Continuation of * Si guten.
+CHAP. X
+Continuation of * Si guten.
 
 8 there are ſcarce any but perſecuting - gions that have an- extraordinary zeal for being eſtabliſhed in other places {becauſe a religi - on that can tolerate others, ſeldom thinks of its own propagation); it muſt therefore be a very good civil law, when the ſtate is already ſatisfied with the
 
@@ -14615,7 +15291,8 @@ for, as I have elſewhere obſerved, the Chriſtian religion is our chief bleſ�
 
 Spirit of 2855 part 2,
 
-8 £ „* q » " _ ti N 2 + OY. *: * OG, CO OOTY OOTY OTE OT OR A et i 2 1 7 2 37" or n J * 1 F 1
+8 £ „* q » " _ ti N 2 +
+OY. *: * OG, CO OOTY OOTY OTE OT OR A et i 2 1 7 2 37" or n J * 1 F 1
 * 1 * = = *
 — * bod d&
 ö
@@ -14627,7 +15304,8 @@ Spirit of 2855 part 2,
 
 360 TH E SPIRIT. Book xxy,
 
-n A r. I E changing a Religion.
+n A r. I
+E changing a Religion.
 
 the eſtabliſhed religion of his kingdom, muſt
 
@@ -14708,7 +15386,8 @@ i >
 
 CHAP. XIII.
 
-4 my humble Remonſtrance to the Inguifitors of Spain 1 Portugal.
+4 my humble Remonſtrance to the Inguifitors of
+Spain 1 Portugal.
 
 Liſbon at the laſt Auto- de, gave occaſion
 
@@ -14796,7 +15475,8 @@ to make you ſee the truth, you have received a 1 ſingular favour: but is it fo
 
 _ © Te you have this truth, Jae FCN from © us, by the manner in which you propoſe it. The © characteriſtic of truth is its triumph: over hearts «© and minds, and not that impotency, which you <« confeſs, when you would force us to receive it by « tortures.
 
-Ir you were wiſe, you + not « Sia us to 1% death, for no other reaſon, but becauſe we are < unwilling. to deceive you. If your Chriſt is the 0 ſon of God, we hope he will reward us for be-4 ing ſo unwilling to profane his myſteries; and « we believe, that the God whom you and we 60 ſerve, will not puniſn us for having ſuffered « death for a religion which he formerly gave us, Wo 9 becauſe we believe that he ſtill continues to
+Ir you were wiſe, you + not « Sia us to 1% death, for no other reaſon, but becauſe we are < unwilling. to deceive you. If your Chriſt is the 0 ſon of God, we hope he will reward us for be-4 ing ſo unwilling to profane his myſteries; and « we believe, that the God whom you and we 60 ſerve, will not puniſn us for having ſuffered « death for a religion which he formerly gave us,
+Wo 9 becauſe we believe that he ſtill continues to
 „
 
 Tov live in an age in which the licht : of tc nature ſhines brighter than it has. ever done; « in which philoſophy has enlightened human un-«« derſtandings; in which the morality of your go-10 ſpel has been more known; in which the re-
@@ -14883,7 +15563,8 @@ Jong a time an ecclefiaftic ſuperior, they * never
 2 en ee |
 
 366 THE $PÞ1R1T' vox xx vi .
-puniſhed: this crime; and the- continuance in dil. i d: obedience-ſcemed to deſerve another puniſhment, n PonIS$HMENTS amongſt the Japaneſe are con- by fidered/as the revenge of an inſult done to the ſo- N
+puniſhed: this crime; and the- continuance in dil. i d: obedience-ſcemed to deſerve another puniſhment, n
+ PonIS$HMENTS amongſt the Japaneſe are con- by fidered/as the revenge of an inſult done to the ſo- N
 
 : 5 i true vereign. The ſongs of triumph ſung by our mar. 85
 
@@ -14891,7 +15572,8 @@ tyrs appeared as an outrage againſt him; the title to + of martyr provoked the 
 
 vas ſeen between the tribunals that condemned, wh and the accuſed who ſuffered; between the evil: *
 
-ä wt jon ee been hr = pir N "CHAP. „ 5 ara 4 the Propegation of Religion 25
+ä wt jon ee been hr = pir
+N "CHAP. „ 5 ara 4 the Propegation of Religion 25
 
 ou
 
@@ -14901,7 +15583,9 @@ diſpute on religion, It is the ſame with the people of Siam +. The Calmucks { 
 
 Bor it does W from hence, barer re
 
-Ht Forbin's memoirs, 5 Hiſtory of the Tartars, part 8. © Pics Tran hop. 27.
+Ht Forbin's memoirs,
+5 Hiſtory of the Tartars, part 8.
+© Pics Tran hop. 27.
 
 4 85 85 * * *
 
@@ -14913,7 +15597,8 @@ t. toms, will have all the ſucceſs to which its holin. „neſs might entitle 
 * lerated at firſt, becauſe there is no- attention given
 tle
 
-„co what does not ſeem to ſtrike at the authority of P' the ſovereign. As they are extremely ignorant,
+„co what does not ſeem to ſtrike at the authority of
+P' the ſovereign. As they are extremely ignorant,
 
 rer an European may render himſelf agreeable, by the hat knowledge he communicates: chis is very well in pe the beginning. But as ſoon as he has any ſucceſs, ed,
 
@@ -14936,4 +15621,5 @@ CHAP. xv. o LAV S. 3
 
 a 1
 
-1 9 a a > Ba, 8 3 4 NR te cre
+1 9 a a > Ba, 8 3 4
+NR te cre

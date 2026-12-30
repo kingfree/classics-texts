@@ -15,7 +15,10 @@ src_sha256: "9c1d29a52fffc78b7a1b91bd4d0308ec816842516e26f409e731974fd1f28f25"
 
 # 亚里士多德：动物志（Aristotle's History of Animals，英译）
 
-Produced by Chris Curnow and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)
+Produced by Chris Curnow and the Online Distributed
+Proofreading Team at http://www.pgdp.net (This file was
+produced from images generously made available by The
+Internet Archive)
 
 TRANSCRIBER'S NOTE:
 
@@ -76,7 +79,8 @@ BOOK VIII.--In the eighth book Aristotle passes on to the most interesting part 
 
 BOOK IX.--The subject of the eighth book is continued, with an account of the relations in which animals stand to each other, and especially the friendship and hostility of different species; and these are for the most part referred to the nature of their food, and their mode of procuring it. The notices of fish are not so numerous as those of other groups: this would necessarily arise from the difficulty of observation. At the conclusion of the book, an essay on bees and their congeners is given at considerable length.
 
-BOOK X.--This book, in all probability erroneously ascribed to Aristotle, is occupied with a treatise on the causes of barrenness in the human species. It appears to be rather a continuation of the seventh book, which ends abruptly; but it is well placed at the end, as no genuine work of our author.
+BOOK X.--This book, in all probability erroneously ascribed to
+Aristotle, is occupied with a treatise on the causes of barrenness in the human species. It appears to be rather a continuation of the seventh book, which ends abruptly; but it is well placed at the end, as no genuine work of our author.
 
 THE HISTORY OF ANIMALS.
 
@@ -4230,7 +4234,8 @@ In the memory of our fathers and grandfathers (for, alas! at the present time fe
 
 These objections will be better answered, when we come to those passages of the History. It may, however, be of some general avail to put a stop to these objections, which were urged against his manner of teaching; and I hope to be able to point out some peculiar sources from which Aristotle appears to have derived the more difficult parts of his History, and those which were obnoxious to dispute.
 
-Amongst other foolish and trifling questions with which some Grammarian, in the Deipnosophistæ of Athenæus, (viii. p. 352,) has endeavoured not only to impugn, but even destroy our philosopher's credibility, is the following:--"I do not much admire the diligence of Aristotle, though others praise him so highly. At what time, I should like to know, or from what Proteus or Nereus ascending from the deep, to give him information, did he learn what the fishes were doing there, and in what manner they slept and took their food; for he writes things of this kind, which are only 'the miracles of fools,' as the comic poet says."
+Amongst other foolish and trifling questions with which some
+Grammarian, in the Deipnosophistæ of Athenæus, (viii. p. 352,) has endeavoured not only to impugn, but even destroy our philosopher's credibility, is the following:--"I do not much admire the diligence of Aristotle, though others praise him so highly. At what time, I should like to know, or from what Proteus or Nereus ascending from the deep, to give him information, did he learn what the fishes were doing there, and in what manner they slept and took their food; for he writes things of this kind, which are only 'the miracles of fools,' as the comic poet says."
 
 I will not follow the rest of his argument, which relates to terrestrial and winged animals; for the aquatic, and especially the marine creatures, seem to offer the greatest opportunity for questioning the fidelity of his narrative. In the first place, then, we may observe, that of all mankind the Greeks were amongst the greatest eaters of fish, at least after the heroic and Homeric ages; for Homer is never found to mention fish at the suppers and festivals of his heroes. So that I should not wonder if the frequent and repeated industry and observation of fishermen, following their labours both in rivers and seas, to adorn the tables of their fellow citizens, supplied ample and varied information to learned men who were engaged in the investigation of natural objects. By the same means they might learn from hunters the haunts and dispositions of wild beasts, and those of domesticated animals from husbandmen. The whole life and labour of such men was devoted to the uses, advantages, and food of man; and their observations would be particularly directed to those animals which could assist in sharing the labours of mankind, or whose flesh or other parts were required for food or medicine. Their parturition and its proper time, the number of their young, the manner of bringing them up, their nutriment, the pastures and food of the parents, and the proper time for hunting them, were observed with the greatest accuracy. And if any diseases arising from the weather, their food, or their drink impended over them, and threatened their production or the life of the wild cattle, or if a peculiar or common enemy laid in wait for the life of one or all, it could not easily escape their observation; and from these circumstances we may manifestly derive the origin of those fables and narratives in which the opinions of animals are compared with the life and manner of human beings, such as the simple minds of hunters, fishers, and rustics could comprehend. In these books of natural history we find traces of many stories of this kind which it is unnecessary here to point out.
 

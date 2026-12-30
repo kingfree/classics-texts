@@ -96,7 +96,9 @@ Though always sickly and delicate Dostoevsky came out third in the final examina
 
 This story was published by the poet Nekrassov in his review and was received with acclamations. The shy, unknown youth found himself instantly something of a celebrity. A brilliant and successful career seemed to open before him, but those hopes were soon dashed. In 1849 he was arrested.
 
-Though neither by temperament nor conviction a revolutionist, Dostoevsky was one of a little group of young men who met together to read Fourier and Proudhon. He was accused of “taking part in conversations against the censorship, of reading a letter from Byelinsky to Gogol, and of knowing of the intention to set up a printing press.” Under Nicholas I. (that “stern and just man,” as Maurice Baring calls him) this was enough, and he was condemned to death. After eight months’ imprisonment he was with twenty-one others taken out to the Semyonovsky Square to be shot. Writing to his brother Mihail, Dostoevsky says: “They snapped words over our heads, and they made us put on the white shirts worn by persons condemned to death.
+Though neither by temperament nor conviction a revolutionist,
+Dostoevsky was one of a little group of young men who met together to read Fourier and Proudhon. He was accused of “taking part in conversations against the censorship, of reading a letter from
+Byelinsky to Gogol, and of knowing of the intention to set up a printing press.” Under Nicholas I. (that “stern and just man,” as Maurice Baring calls him) this was enough, and he was condemned to death. After eight months’ imprisonment he was with twenty-one others taken out to the Semyonovsky Square to be shot. Writing to his brother Mihail, Dostoevsky says: “They snapped words over our heads, and they made us put on the white shirts worn by persons condemned to death.
 Thereupon we were bound in threes to stakes, to suffer execution. Being the third in the row, I concluded I had only a few minutes of life before me. I thought of you and your dear ones and I contrived to kiss Plestcheiev and Dourov, who were next to me, and to bid them farewell.
 Suddenly the troops beat a tattoo, we were unbound, brought back upon the scaffold, and informed that his Majesty had spared us our lives.”
 The sentence was commuted to hard labour.
@@ -207,7 +209,8 @@ The old woman came back.
 
 The young man did not dispute it and took the money. He looked at the old woman, and was in no hurry to get away, as though there was still something he wanted to say or to do, but he did not himself quite know what.
 
-“I may be bringing you something else in a day or two, Alyona Ivanovna--a valuable thing--silver--a cigarette-box, as soon as I get it back from a friend...” he broke off in confusion.
+“I may be bringing you something else in a day or two, Alyona
+Ivanovna--a valuable thing--silver--a cigarette-box, as soon as I get it back from a friend...” he broke off in confusion.
 
 “Well, we will talk about it then, sir.”
 
@@ -1598,7 +1601,8 @@ No answer.
 
 “Well, confound you then!”
 
-But Raskolnikov was already stepping into the street. On the Nikolaevsky Bridge he was roused to full consciousness again by an unpleasant incident. A coachman, after shouting at him two or three times, gave him a violent lash on the back with his whip, for having almost fallen under his horses’ hoofs. The lash so infuriated him that he dashed away to the railing (for some unknown reason he had been walking in the very middle of the bridge in the traffic). He angrily clenched and ground his teeth. He heard laughter, of course.
+But Raskolnikov was already stepping into the street. On the
+Nikolaevsky Bridge he was roused to full consciousness again by an unpleasant incident. A coachman, after shouting at him two or three times, gave him a violent lash on the back with his whip, for having almost fallen under his horses’ hoofs. The lash so infuriated him that he dashed away to the railing (for some unknown reason he had been walking in the very middle of the bridge in the traffic). He angrily clenched and ground his teeth. He heard laughter, of course.
 
 “Serve him right!”
 
@@ -1936,7 +1940,8 @@ Zossimov was a tall, fat man with a puffy, colourless, clean-shaven face and str
 
 “I’ve been to you twice to-day, brother. You see, he’s come to himself,” cried Razumihin.
 
-“I see, I see; and how do we feel now, eh?” said Zossimov to Raskolnikov, watching him carefully and, sitting down at the foot of the sofa, he settled himself as comfortably as he could.
+“I see, I see; and how do we feel now, eh?” said Zossimov to
+Raskolnikov, watching him carefully and, sitting down at the foot of the sofa, he settled himself as comfortably as he could.
 
 “He is still depressed,” Razumihin went on. “We’ve just changed his linen and he almost cried.”
 
@@ -1978,7 +1983,8 @@ Perhaps, to-day even... but never mind...”
 
 “So much the better. Well, there will be some students, a teacher, a government clerk, a musician, an officer and Zametov.”
 
-“Do tell me, please, what you or he”--Zossimov nodded at Raskolnikov--“can have in common with this Zametov?”
+“Do tell me, please, what you or he”--Zossimov nodded at
+Raskolnikov--“can have in common with this Zametov?”
 
 “Oh, you particular gentleman! Principles! You are worked by principles, as it were by springs; you won’t venture to turn round on your own account. If a man is a nice fellow, that’s the only principle I go upon. Zametov is a delightful person.”
 
@@ -2536,7 +2542,8 @@ Both were silent. After his sudden fit of laughter Raskolnikov became suddenly t
 “There have been a great many of these crimes lately,” said Zametov.
 “Only the other day I read in the _Moscow News_ that a whole gang of false coiners had been caught in Moscow. It was a regular society. They used to forge tickets!”
 
-“Oh, but it was a long time ago! I read about it a month ago,” Raskolnikov answered calmly. “So you consider them criminals?” he added, smiling.
+“Oh, but it was a long time ago! I read about it a month ago,”
+Raskolnikov answered calmly. “So you consider them criminals?” he added, smiling.
 
 “Of course they are criminals.”
 
@@ -3052,13 +3059,15 @@ Raskolnikov told her his name and address and promised to be sure to come next d
 
 “Enough,” he pronounced resolutely and triumphantly. “I’ve done with fancies, imaginary terrors and phantoms! Life is real! haven’t I lived just now? My life has not yet died with that old woman! The Kingdom of Heaven to her--and now enough, madam, leave me in peace! Now for the reign of reason and light... and of will, and of strength... and now we will see! We will try our strength!” he added defiantly, as though challenging some power of darkness. “And I was ready to consent to live in a square of space!
 
-“I am very weak at this moment, but... I believe my illness is all over. I knew it would be over when I went out. By the way, Potchinkov’s house is only a few steps away. I certainly must go to Razumihin even if it were not close by... let him win his bet! Let us give him some satisfaction, too--no matter! Strength, strength is what one wants, you can get nothing without it, and strength must be won by strength--that’s what they don’t know,” he added proudly and self-confidently and he walked with flagging footsteps from the bridge.
+“I am very weak at this moment, but... I believe my illness is all over. I knew it would be over when I went out. By the way,
+Potchinkov’s house is only a few steps away. I certainly must go to Razumihin even if it were not close by... let him win his bet! Let us give him some satisfaction, too--no matter! Strength, strength is what one wants, you can get nothing without it, and strength must be won by strength--that’s what they don’t know,” he added proudly and self-confidently and he walked with flagging footsteps from the bridge.
 Pride and self-confidence grew continually stronger in him; he was becoming a different man every moment. What was it had happened to work this revolution in him? He did not know himself; like a man catching at a straw, he suddenly felt that he, too, ‘could live, that there was still life for him, that his life had not died with the old woman.’
 Perhaps he was in too great a hurry with his conclusions, but he did not think of that.
 
 “But I did ask her to remember ‘Thy servant Rodion’ in her prayers,” the idea struck him. “Well, that was... in case of emergency,” he added and laughed himself at his boyish sally. He was in the best of spirits.
 
-He easily found Razumihin; the new lodger was already known at Potchinkov’s and the porter at once showed him the way. Half-way upstairs he could hear the noise and animated conversation of a big gathering of people. The door was wide open on the stairs; he could hear exclamations and discussion. Razumihin’s room was fairly large; the company consisted of fifteen people. Raskolnikov stopped in the entry, where two of the landlady’s servants were busy behind a screen with two samovars, bottles, plates and dishes of pie and savouries, brought up from the landlady’s kitchen. Raskolnikov sent in for Razumihin. He ran out delighted. At the first glance it was apparent that he had had a great deal to drink and, though no amount of liquor made Razumihin quite drunk, this time he was perceptibly affected by it.
+He easily found Razumihin; the new lodger was already known at
+Potchinkov’s and the porter at once showed him the way. Half-way upstairs he could hear the noise and animated conversation of a big gathering of people. The door was wide open on the stairs; he could hear exclamations and discussion. Razumihin’s room was fairly large; the company consisted of fifteen people. Raskolnikov stopped in the entry, where two of the landlady’s servants were busy behind a screen with two samovars, bottles, plates and dishes of pie and savouries, brought up from the landlady’s kitchen. Raskolnikov sent in for Razumihin. He ran out delighted. At the first glance it was apparent that he had had a great deal to drink and, though no amount of liquor made Razumihin quite drunk, this time he was perceptibly affected by it.
 
 “Listen,” Raskolnikov hastened to say, “I’ve only just come to tell you you’ve won your bet and that no one really knows what may not happen to him. I can’t come in; I am so weak that I shall fall down directly. And so good evening and good-bye! Come and see me to-morrow.”
 
@@ -3146,7 +3155,8 @@ His mother was alarmed by his expression. It revealed an emotion agonisingly poi
 
 Avdotya Romanovna was pale; her hand trembled in her brother’s.
 
-“Go home... with him,” he said in a broken voice, pointing to Razumihin, “good-bye till to-morrow; to-morrow everything... Is it long since you arrived?”
+“Go home... with him,” he said in a broken voice, pointing to
+Razumihin, “good-bye till to-morrow; to-morrow everything... Is it long since you arrived?”
 
 “This evening, Rodya,” answered Pulcheria Alexandrovna, “the train was awfully late. But, Rodya, nothing would induce me to leave you now! I will spend the night here, near you...”
 
@@ -3196,7 +3206,8 @@ To-morrow all this nonsense will be over... to-day he certainly did drive him aw
 
 “Do you hear, sister,” he repeated after them, making a last effort, “I am not delirious; this marriage is--an infamy. Let me act like a scoundrel, but you mustn’t... one is enough... and though I am a scoundrel, I wouldn’t own such a sister. It’s me or Luzhin! Go now....”
 
-“But you’re out of your mind! Despot!” roared Razumihin; but Raskolnikov did not and perhaps could not answer. He lay down on the sofa, and turned to the wall, utterly exhausted. Avdotya Romanovna looked with interest at Razumihin; her black eyes flashed; Razumihin positively started at her glance.
+“But you’re out of your mind! Despot!” roared Razumihin; but
+Raskolnikov did not and perhaps could not answer. He lay down on the sofa, and turned to the wall, utterly exhausted. Avdotya Romanovna looked with interest at Razumihin; her black eyes flashed; Razumihin positively started at her glance.
 
 Pulcheria Alexandrovna stood overwhelmed.
 
@@ -3209,7 +3220,8 @@ Pulcheria Alexandrovna stood overwhelmed.
 
 “And Avdotya Romanovna can’t possibly be left in those lodgings without you. Just think where you are staying! That blackguard Pyotr Petrovitch couldn’t find you better lodgings... But you know I’ve had a little to drink, and that’s what makes me... swear; don’t mind it....”
 
-“But I’ll go to the landlady here,” Pulcheria Alexandrovna insisted, “I’ll beseech her to find some corner for Dounia and me for the night.
+“But I’ll go to the landlady here,” Pulcheria Alexandrovna insisted,
+“I’ll beseech her to find some corner for Dounia and me for the night.
 I can’t leave him like that, I cannot!”
 
 This conversation took place on the landing just before the landlady’s door. Nastasya lighted them from a step below. Razumihin was in extraordinary excitement. Half an hour earlier, while he was bringing Raskolnikov home, he had indeed talked too freely, but he was aware of it himself, and his head was clear in spite of the vast quantities he had imbibed. Now he was in a state bordering on ecstasy, and all that he had drunk seemed to fly to his head with redoubled effect. He stood with the two ladies, seizing both by their hands, persuading them, and giving them reasons with astonishing plainness of speech, and at almost every word he uttered, probably to emphasise his arguments, he squeezed their hands painfully as in a vise. He stared at Avdotya Romanovna without the least regard for good manners. They sometimes pulled their hands out of his huge bony paws, but far from noticing what was the matter, he drew them all the closer to him. If they’d told him to jump head foremost from the staircase, he would have done it without thought or hesitation in their service. Though Pulcheria Alexandrovna felt that the young man was really too eccentric and pinched her hand too much, in her anxiety over her Rodya she looked on his presence as providential, and was unwilling to notice all his peculiarities. But though Avdotya Romanovna shared her anxiety, and was not of timorous disposition, she could not see the glowing light in his eyes without wonder and almost alarm. It was only the unbounded confidence inspired by Nastasya’s account of her brother’s queer friend, which prevented her from trying to run away from him, and to persuade her mother to do the same. She realised, too, that even running away was perhaps impossible now. Ten minutes later, however, she was considerably reassured; it was characteristic of Razumihin that he showed his true nature at once, whatever mood he might be in, so that people quickly saw the sort of man they had to deal with.
@@ -3252,7 +3264,8 @@ In science, development, thought, invention, ideals, aims, liberalism, judgment,
 I get up and we’ll go on! I am a luckless fool, I am unworthy of you and drunk... and I am ashamed.... I am not worthy to love you, but to do homage to you is the duty of every man who is not a perfect beast!
 And I’ve done homage.... Here are your lodgings, and for that alone Rodya was right in driving your Pyotr Petrovitch away.... How dare he! how dare he put you in such lodgings! It’s a scandal! Do you know the sort of people they take in here? And you his betrothed! You are his betrothed? Yes? Well, then, I tell you, your _fiancé_ is a scoundrel.”
 
-“Excuse me, Mr. Razumihin, you are forgetting...” Pulcheria Alexandrovna was beginning.
+“Excuse me, Mr. Razumihin, you are forgetting...” Pulcheria
+Alexandrovna was beginning.
 
 “Yes, yes, you are right, I did forget myself, I am ashamed of it,” Razumihin made haste to apologise. “But... but you can’t be angry with me for speaking so! For I speak sincerely and not because... hm, hm!
 That would be disgraceful; in fact not because I’m in... hm! Well, anyway, I won’t say why, I daren’t.... But we all saw to-day when he came in that that man is not of our sort. Not because he had his hair curled at the barber’s, not because he was in such a hurry to show his wit, but because he is a spy, a speculator, because he is a skin-flint and a buffoon. That’s evident. Do you think him clever? No, he is a fool, a fool. And is he a match for you? Good heavens! Do you see, ladies?” he stopped suddenly on the way upstairs to their rooms, “though all my friends there are drunk, yet they are all honest, and though we do talk a lot of trash, and I do, too, yet we shall talk our way to the truth at last, for we are on the right path, while Pyotr Petrovitch... is not on the right path. Though I’ve been calling them all sorts of names just now, I do respect them all... though I don’t respect Zametov, I like him, for he is a puppy, and that bullock Zossimov, because he is an honest man and knows his work. But enough, it’s all said and forgiven. Is it forgiven? Well, then, let’s go on. I know this corridor, I’ve been here, there was a scandal here at Number 3.... Where are you here? Which number? eight? Well, lock yourselves in for the night, then. Don’t let anybody in. In a quarter of an hour I’ll come back with news, and half an hour later I’ll bring Zossimov, you’ll see! Good-bye, I’ll run.”
@@ -3306,7 +3319,8 @@ Razumihin stood facing him in gloomy and earnest reflection.
 
 “No, brother, not at all such another. I am not dreaming of any folly.”
 
-They walked along in silence and only when they were close to Raskolnikov’s lodgings, Razumihin broke the silence in considerable anxiety.
+They walked along in silence and only when they were close to
+Raskolnikov’s lodgings, Razumihin broke the silence in considerable anxiety.
 
 “Listen,” he said, “you’re a first-rate fellow, but among your other failings, you’re a loose fish, that I know, and a dirty one, too. You are a feeble, nervous wretch, and a mass of whims, you’re getting fat and lazy and can’t deny yourself anything--and I call that dirty because it leads one straight into the dirt. You’ve let yourself get so slack that I don’t know how it is you are still a good, even a devoted doctor. You--a doctor--sleep on a feather bed and get up at night to your patients! In another three or four years you won’t get up for your patients... But hang it all, that’s not the point!... You are going to spend to-night in the landlady’s flat here. (Hard work I’ve had to persuade her!) And I’ll be in the kitchen. So here’s a chance for you to get to know her better.... It’s not as you think! There’s not a trace of anything of the sort, brother...!”
 
@@ -3749,7 +3763,8 @@ A little more, and their companionship, this mother and this sister, with him af
 
 “Listen, Dounia,” he began, gravely and drily, “of course I beg your pardon for yesterday, but I consider it my duty to tell you again that I do not withdraw from my chief point. It is me or Luzhin. If I am a scoundrel, you must not be. One is enough. If you marry Luzhin, I cease at once to look on you as a sister.”
 
-“Rodya, Rodya! It is the same as yesterday again,” Pulcheria Alexandrovna cried, mournfully. “And why do you call yourself a scoundrel? I can’t bear it. You said the same yesterday.”
+“Rodya, Rodya! It is the same as yesterday again,” Pulcheria
+Alexandrovna cried, mournfully. “And why do you call yourself a scoundrel? I can’t bear it. You said the same yesterday.”
 
 “Brother,” Dounia answered firmly and with the same dryness. “In all this there is a mistake on your part. I thought it over at night, and found out the mistake. It is all because you seem to fancy I am sacrificing myself to someone and for someone. That is not the case at all. I am simply marrying for my own sake, because things are hard for me. Though, of course, I shall be glad if I succeed in being useful to my family. But that is not the chief motive for my decision....”
 
@@ -3836,7 +3851,8 @@ He remembered, too, that he had not protested against the expression “of notor
 “I did not expect you,” he said, hurriedly, with a look that made her stop. “Please sit down. You come, no doubt, from Katerina Ivanovna.
 Allow me--not there. Sit here....”
 
-At Sonia’s entrance, Razumihin, who had been sitting on one of Raskolnikov’s three chairs, close to the door, got up to allow her to enter. Raskolnikov had at first shown her the place on the sofa where Zossimov had been sitting, but feeling that the sofa which served him as a bed, was too _familiar_ a place, he hurriedly motioned her to Razumihin’s chair.
+At Sonia’s entrance, Razumihin, who had been sitting on one of
+Raskolnikov’s three chairs, close to the door, got up to allow her to enter. Raskolnikov had at first shown her the place on the sofa where Zossimov had been sitting, but feeling that the sofa which served him as a bed, was too _familiar_ a place, he hurriedly motioned her to Razumihin’s chair.
 
 “You sit here,” he said to Razumihin, putting him on the sofa.
 
@@ -4025,7 +4041,8 @@ His eyes were blue and had a cold and thoughtful look; his lips were crimson. He
 When Sonia came out on the canal bank, they were the only two persons on the pavement. He observed her dreaminess and preoccupation. On reaching the house where she lodged, Sonia turned in at the gate; he followed her, seeming rather surprised. In the courtyard she turned to the right corner. “Bah!” muttered the unknown gentleman, and mounted the stairs behind her. Only then Sonia noticed him. She reached the third storey, turned down the passage, and rang at No. 9. On the door was inscribed in chalk, “Kapernaumov, Tailor.” “Bah!” the stranger repeated again, wondering at the strange coincidence, and he rang next door, at No. 8. The doors were two or three yards apart.
 
 “You lodge at Kapernaumov’s,” he said, looking at Sonia and laughing.
-“He altered a waistcoat for me yesterday. I am staying close here at Madame Resslich’s. How odd!” Sonia looked at him attentively.
+“He altered a waistcoat for me yesterday. I am staying close here at
+Madame Resslich’s. How odd!” Sonia looked at him attentively.
 
 “We are neighbours,” he went on gaily. “I only came to town the day before yesterday. Good-bye for the present.”
 
@@ -4100,7 +4117,8 @@ Razumihin was utterly overwhelmed, turning cold with horror. “What will you te
 
 “Pig!”
 
-Raskolnikov laughed as though he could not restrain himself. So laughing, they entered Porfiry Petrovitch’s flat. This is what Raskolnikov wanted: from within they could be heard laughing as they came in, still guffawing in the passage.
+Raskolnikov laughed as though he could not restrain himself. So laughing, they entered Porfiry Petrovitch’s flat. This is what
+Raskolnikov wanted: from within they could be heard laughing as they came in, still guffawing in the passage.
 
 “Not a word here or I’ll... brain you!” Razumihin whispered furiously, seizing Raskolnikov by the shoulder.
 
@@ -4688,7 +4706,8 @@ Raskolnikov saw clearly that this was a man with a firm purpose in his mind and 
 
 “No, I am only wondering at your being too adaptable a man.”
 
-“Because I am not offended at the rudeness of your questions? Is that it? But why take offence? As you asked, so I answered,” he replied, with a surprising expression of simplicity. “You know, there’s hardly anything I take interest in,” he went on, as it were dreamily, “especially now, I’ve nothing to do.... You are quite at liberty to imagine though that I am making up to you with a motive, particularly as I told you I want to see your sister about something. But I’ll confess frankly, I am very much bored. The last three days especially, so I am delighted to see you.... Don’t be angry, Rodion Romanovitch, but you seem to be somehow awfully strange yourself. Say what you like, there’s something wrong with you, and now, too... not this very minute, I mean, but now, generally.... Well, well, I won’t, I won’t, don’t scowl! I am not such a bear, you know, as you think.”
+“Because I am not offended at the rudeness of your questions? Is that it? But why take offence? As you asked, so I answered,” he replied, with a surprising expression of simplicity. “You know, there’s hardly anything I take interest in,” he went on, as it were dreamily,
+“especially now, I’ve nothing to do.... You are quite at liberty to imagine though that I am making up to you with a motive, particularly as I told you I want to see your sister about something. But I’ll confess frankly, I am very much bored. The last three days especially, so I am delighted to see you.... Don’t be angry, Rodion Romanovitch, but you seem to be somehow awfully strange yourself. Say what you like, there’s something wrong with you, and now, too... not this very minute, I mean, but now, generally.... Well, well, I won’t, I won’t, don’t scowl! I am not such a bear, you know, as you think.”
 
 Raskolnikov looked gloomily at him.
 
@@ -4965,7 +4984,11 @@ A moment’s silence followed. Pyotr Petrovitch deliberately drew out a cambric 
 
 “That’s unavoidable; our national railways are of terrible length. ‘Mother Russia,’ as they say, is a vast country.... In spite of all my desire to do so, I was unable to meet you yesterday. But I trust all passed off without inconvenience?”
 
-“Oh, no, Pyotr Petrovitch, it was all terribly disheartening,” Pulcheria Alexandrovna hastened to declare with peculiar intonation, “and if Dmitri Prokofitch had not been sent us, I really believe by God Himself, we should have been utterly lost. Here, he is! Dmitri Prokofitch Razumihin,” she added, introducing him to Luzhin.
+“Oh, no, Pyotr Petrovitch, it was all terribly disheartening,”
+Pulcheria Alexandrovna hastened to declare with peculiar intonation,
+“and if Dmitri Prokofitch had not been sent us, I really believe by
+God Himself, we should have been utterly lost. Here, he is! Dmitri
+Prokofitch Razumihin,” she added, introducing him to Luzhin.
 
 “I had the pleasure... yesterday,” muttered Pyotr Petrovitch with a hostile glance sidelong at Razumihin; then he scowled and was silent.
 
@@ -5835,7 +5858,8 @@ Porfiry turned quickly and ran to open the window.
 
 “Some fresh air! And you must have some water, my dear fellow. You’re ill!” and he was running to the door to call for some when he found a decanter of water in the corner. “Come, drink a little,” he whispered, rushing up to him with the decanter. “It will be sure to do you good.”
 
-Porfiry Petrovitch’s alarm and sympathy were so natural that Raskolnikov was silent and began looking at him with wild curiosity. He did not take the water, however.
+Porfiry Petrovitch’s alarm and sympathy were so natural that
+Raskolnikov was silent and began looking at him with wild curiosity. He did not take the water, however.
 
 “Rodion Romanovitch, my dear fellow, you’ll drive yourself out of your mind, I assure you, ach, ach! Have some water, do drink a little.”
 
@@ -5843,7 +5867,8 @@ He forced him to take the glass. Raskolnikov raised it mechanically to his lips,
 
 “Yes, you’ve had a little attack! You’ll bring back your illness again, my dear fellow,” Porfiry Petrovitch cackled with friendly sympathy, though he still looked rather disconcerted. “Good heavens, you must take more care of yourself! Dmitri Prokofitch was here, came to see me yesterday--I know, I know, I’ve a nasty, ironical temper, but what they made of it!... Good heavens, he came yesterday after you’d been. We dined and he talked and talked away, and I could only throw up my hands in despair! Did he come from you? But do sit down, for mercy’s sake, sit down!”
 
-“No, not from me, but I knew he went to you and why he went,” Raskolnikov answered sharply.
+“No, not from me, but I knew he went to you and why he went,”
+Raskolnikov answered sharply.
 
 “You knew?”
 
@@ -6064,7 +6089,8 @@ He seemed to want to say something more, but could not speak out.
 
 “Don’t mention it, don’t mention it,” Porfiry replied, almost gleefully. “I myself, too... I have a wicked temper, I admit it! But we shall meet again. If it’s God’s will, we may see a great deal of one another.”
 
-“And will get to know each other through and through?” added Raskolnikov.
+“And will get to know each other through and through?” added
+Raskolnikov.
 
 “Yes; know each other through and through,” assented Porfiry
 Petrovitch, and he screwed up his eyes, looking earnestly at
@@ -6170,7 +6196,8 @@ The man stood still, and again suddenly bowed down, touching the ground with his
 
 And as he said this, the man bowed down again, but not to the ground, turned slowly and went out of the room.
 
-“It all cuts both ways, now it all cuts both ways,” repeated Raskolnikov, and he went out more confident than ever.
+“It all cuts both ways, now it all cuts both ways,” repeated
+Raskolnikov, and he went out more confident than ever.
 
 “Now we’ll make a fight for it,” he said, with a malicious smile, as he went down the stairs. His malice was aimed at himself; with shame and contempt he recollected his “cowardice.”
 
@@ -6283,13 +6310,15 @@ Lebeziatnikov was really angry.
 
 “And more honourable, more honourable, he-he-he!”
 
-“What do you mean by ‘more honourable’? I don’t understand such expressions to describe human activity. ‘More honourable,’ ‘nobler’--all those are old-fashioned prejudices which I reject.
+“What do you mean by ‘more honourable’? I don’t understand such expressions to describe human activity. ‘More honourable,’
+‘nobler’--all those are old-fashioned prejudices which I reject.
 Everything which is _of use_ to mankind is honourable. I only understand one word: _useful_! You can snigger as much as you like, but that’s so!”
 
 Pyotr Petrovitch laughed heartily. He had finished counting the money and was putting it away. But some of the notes he left on the table.
 The “cesspool question” had already been a subject of dispute between them. What was absurd was that it made Lebeziatnikov really angry, while it amused Luzhin and at that moment he particularly wanted to anger his young friend.
 
-“It’s your ill-luck yesterday that makes you so ill-humoured and annoying,” blurted out Lebeziatnikov, who in spite of his “independence” and his “protests” did not venture to oppose Pyotr Petrovitch and still behaved to him with some of the respect habitual in earlier years.
+“It’s your ill-luck yesterday that makes you so ill-humoured and annoying,” blurted out Lebeziatnikov, who in spite of his
+“independence” and his “protests” did not venture to oppose Pyotr Petrovitch and still behaved to him with some of the respect habitual in earlier years.
 
 “You’d better tell me this,” Pyotr Petrovitch interrupted with haughty displeasure, “can you... or rather are you really friendly enough with that young person to ask her to step in here for a minute? I think they’ve all come back from the cemetery... I hear the sound of steps...
 I want to see her, that young person.”
@@ -6550,7 +6579,8 @@ And Katerina Ivanovna in a frenzy shook Luzhin and dragged him towards Sonia.
 But in any case it’s difficult for a man... on account of her sex....
 But with the help of Amalia Ivanovna... though, of course, it’s not the way to do things.... How is it to be done?”
 
-“As you will! Let anyone who likes search her!” cried Katerina Ivanovna. “Sonia, turn out your pockets! See! Look, monster, the pocket is empty, here was her handkerchief! Here is the other pocket, look!
+“As you will! Let anyone who likes search her!” cried Katerina
+Ivanovna. “Sonia, turn out your pockets! See! Look, monster, the pocket is empty, here was her handkerchief! Here is the other pocket, look!
 D’you see, d’you see?”
 
 And Katerina Ivanovna turned--or rather snatched--both pockets inside out. But from the right pocket a piece of paper flew out and describing a parabola in the air fell at Luzhin’s feet. Everyone saw it, several cried out. Pyotr Petrovitch stooped down, picked up the paper in two fingers, lifted it where all could see it and opened it. It was a hundred-rouble note folded in eight. Pyotr Petrovitch held up the note showing it to everyone.
@@ -7093,7 +7123,8 @@ Her face looked thoughtful but not stern. Her eyes were bright and soft. He saw 
 
 She turned abruptly and went towards the door.
 
-“Dounia!” Raskolnikov stopped her and went towards her. “That Razumihin, Dmitri Prokofitch, is a very good fellow.”
+“Dounia!” Raskolnikov stopped her and went towards her. “That
+Razumihin, Dmitri Prokofitch, is a very good fellow.”
 
 Dounia flushed slightly.
 
@@ -7205,7 +7236,8 @@ She is dying.”
 “This way, this way, to my room!” Sonia implored. “I live here!...
 See, that house, the second from here.... Come to me, make haste,” she turned from one to the other. “Send for the doctor! Oh, dear!”
 
-Thanks to the official’s efforts, this plan was adopted, the policeman even helping to carry Katerina Ivanovna. She was carried to Sonia’s room, almost unconscious, and laid on the bed. The blood was still flowing, but she seemed to be coming to herself. Raskolnikov, Lebeziatnikov, and the official accompanied Sonia into the room and were followed by the policeman, who first drove back the crowd which followed to the very door. Polenka came in holding Kolya and Lida, who were trembling and weeping. Several persons came in too from the Kapernaumovs’ room; the landlord, a lame one-eyed man of strange appearance with whiskers and hair that stood up like a brush, his wife, a woman with an everlastingly scared expression, and several open-mouthed children with wonder-struck faces. Among these, Svidrigaïlov suddenly made his appearance. Raskolnikov looked at him with surprise, not understanding where he had come from and not having noticed him in the crowd. A doctor and priest were spoken of. The official whispered to Raskolnikov that he thought it was too late now for the doctor, but he ordered him to be sent for. Kapernaumov ran himself.
+Thanks to the official’s efforts, this plan was adopted, the policeman even helping to carry Katerina Ivanovna. She was carried to Sonia’s room, almost unconscious, and laid on the bed. The blood was still flowing, but she seemed to be coming to herself. Raskolnikov,
+Lebeziatnikov, and the official accompanied Sonia into the room and were followed by the policeman, who first drove back the crowd which followed to the very door. Polenka came in holding Kolya and Lida, who were trembling and weeping. Several persons came in too from the Kapernaumovs’ room; the landlord, a lame one-eyed man of strange appearance with whiskers and hair that stood up like a brush, his wife, a woman with an everlastingly scared expression, and several open-mouthed children with wonder-struck faces. Among these, Svidrigaïlov suddenly made his appearance. Raskolnikov looked at him with surprise, not understanding where he had come from and not having noticed him in the crowd. A doctor and priest were spoken of. The official whispered to Raskolnikov that he thought it was too late now for the doctor, but he ordered him to be sent for. Kapernaumov ran himself.
 
 Meanwhile Katerina Ivanovna had regained her breath. The bleeding ceased for a time. She looked with sick but intent and penetrating eyes at Sonia, who stood pale and trembling, wiping the sweat from her brow with a handkerchief. At last she asked to be raised. They sat her up on the bed, supporting her on both sides.
 
@@ -7263,7 +7295,8 @@ He walked away to the window. Lebeziatnikov skipped up to him.
 
 “She is dead,” he said.
 
-“Rodion Romanovitch, I must have two words with you,” said Svidrigaïlov, coming up to them.
+“Rodion Romanovitch, I must have two words with you,” said
+Svidrigaïlov, coming up to them.
 
 Lebeziatnikov at once made room for him and delicately withdrew.
 Svidrigaïlov drew Raskolnikov further away.
@@ -7462,7 +7495,8 @@ I owe you an explanation and must give it to you,” he continued with a slight 
 
 But almost at the same instant a serious and careworn look came into his face; to his surprise Raskolnikov saw a touch of sadness in it. He had never seen and never suspected such an expression in his face.
 
-“A strange scene passed between us last time we met, Rodion Romanovitch. Our first interview, too, was a strange one; but then... and one thing after another! This is the point: I have perhaps acted unfairly to you; I feel it. Do you remember how we parted? Your nerves were unhinged and your knees were shaking and so were mine. And, you know, our behaviour was unseemly, even ungentlemanly. And yet we are gentlemen, above all, in any case, gentlemen; that must be understood.
+“A strange scene passed between us last time we met, Rodion
+Romanovitch. Our first interview, too, was a strange one; but then... and one thing after another! This is the point: I have perhaps acted unfairly to you; I feel it. Do you remember how we parted? Your nerves were unhinged and your knees were shaking and so were mine. And, you know, our behaviour was unseemly, even ungentlemanly. And yet we are gentlemen, above all, in any case, gentlemen; that must be understood.
 Do you remember what we came to?... it was quite indecorous.”
 
 “What is he up to, what does he take me for?” Raskolnikov asked himself in amazement, raising his head and looking with open eyes on Porfiry.
@@ -7637,7 +7671,8 @@ There was another thought which had been continually hovering of late about Rask
 This idea sometimes even tormented his dreams, but it had never presented itself so vividly to him as on his way to Svidrigaïlov.
 The very thought moved him to gloomy rage. To begin with, this would transform everything, even his own position; he would have at once to confess his secret to Dounia. Would he have to give himself up perhaps to prevent Dounia from taking some rash step? The letter? This morning Dounia had received a letter. From whom could she get letters in Petersburg? Luzhin, perhaps? It’s true Razumihin was there to protect her, but Razumihin knew nothing of the position. Perhaps it was his duty to tell Razumihin? He thought of it with repugnance.
 
-In any case he must see Svidrigaïlov as soon as possible, he decided finally. Thank God, the details of the interview were of little consequence, if only he could get at the root of the matter; but if Svidrigaïlov were capable... if he were intriguing against Dounia--then...
+In any case he must see Svidrigaïlov as soon as possible, he decided finally. Thank God, the details of the interview were of little consequence, if only he could get at the root of the matter; but if Svidrigaïlov were capable... if he were intriguing against
+Dounia--then...
 
 Raskolnikov was so exhausted by what he had passed through that month that he could only decide such questions in one way; “then I shall kill him,” he thought in cold despair.
 
@@ -7862,7 +7897,8 @@ Ha-ha-ha!”
 
 “But you have provided for the children of Katerina Ivanovna. Though... though you had your own reasons.... I understand it all now.”
 
-“I am always fond of children, very fond of them,” laughed Svidrigaïlov. “I can tell you one curious instance of it. The first day I came here I visited various haunts, after seven years I simply rushed at them. You probably notice that I am not in a hurry to renew acquaintance with my old friends. I shall do without them as long as I can. Do you know, when I was with Marfa Petrovna in the country, I was haunted by the thought of these places where anyone who knows his way about can find a great deal. Yes, upon my soul! The peasants have vodka, the educated young people, shut out from activity, waste themselves in impossible dreams and visions and are crippled by theories; Jews have sprung up and are amassing money, and all the rest give themselves up to debauchery. From the first hour the town reeked of its familiar odours. I chanced to be in a frightful den--I like my dens dirty--it was a dance, so called, and there was a _cancan_ such as I never saw in my day. Yes, there you have progress. All of a sudden I saw a little girl of thirteen, nicely dressed, dancing with a specialist in that line, with another one _vis-à-vis_. Her mother was sitting on a chair by the wall. You can’t fancy what a _cancan_ that was! The girl was ashamed, blushed, at last felt insulted, and began to cry. Her partner seized her and began whirling her round and performing before her; everyone laughed and--I like your public, even the _cancan_ public--they laughed and shouted, ‘Serve her right--serve her right!
+“I am always fond of children, very fond of them,” laughed
+Svidrigaïlov. “I can tell you one curious instance of it. The first day I came here I visited various haunts, after seven years I simply rushed at them. You probably notice that I am not in a hurry to renew acquaintance with my old friends. I shall do without them as long as I can. Do you know, when I was with Marfa Petrovna in the country, I was haunted by the thought of these places where anyone who knows his way about can find a great deal. Yes, upon my soul! The peasants have vodka, the educated young people, shut out from activity, waste themselves in impossible dreams and visions and are crippled by theories; Jews have sprung up and are amassing money, and all the rest give themselves up to debauchery. From the first hour the town reeked of its familiar odours. I chanced to be in a frightful den--I like my dens dirty--it was a dance, so called, and there was a _cancan_ such as I never saw in my day. Yes, there you have progress. All of a sudden I saw a little girl of thirteen, nicely dressed, dancing with a specialist in that line, with another one _vis-à-vis_. Her mother was sitting on a chair by the wall. You can’t fancy what a _cancan_ that was! The girl was ashamed, blushed, at last felt insulted, and began to cry. Her partner seized her and began whirling her round and performing before her; everyone laughed and--I like your public, even the _cancan_ public--they laughed and shouted, ‘Serve her right--serve her right!
 Shouldn’t bring children!’ Well, it’s not my business whether that consoling reflection was logical or not. I at once fixed on my plan, sat down by the mother, and began by saying that I too was a stranger and that people here were ill-bred and that they couldn’t distinguish decent folks and treat them with respect, gave her to understand that I had plenty of money, offered to take them home in my carriage. I took them home and got to know them. They were lodging in a miserable little hole and had only just arrived from the country. She told me that she and her daughter could only regard my acquaintance as an honour.
 I found out that they had nothing of their own and had come to town upon some legal business. I proffered my services and money. I learnt that they had gone to the dancing saloon by mistake, believing that it was a genuine dancing class. I offered to assist in the young girl’s education in French and dancing. My offer was accepted with enthusiasm as an honour--and we are still friendly.... If you like, we’ll go and see them, only not just now.”
 
@@ -7881,7 +7917,8 @@ Svidrigaïlov laughed heartily; finally he called Philip, paid his bill, and beg
 “Well, if you come to that,” Svidrigaïlov answered, scrutinising Raskolnikov with some surprise, “if you come to that, you are a thorough cynic yourself. You’ve plenty to make you so, anyway. You can understand a great deal... and you can do a great deal too. But enough.
 I sincerely regret not having had more talk with you, but I shan’t lose sight of you.... Only wait a bit.”
 
-Svidrigaïlov walked out of the restaurant. Raskolnikov walked out after him. Svidrigaïlov was not however very drunk, the wine had affected him for a moment, but it was passing off every minute. He was preoccupied with something of importance and was frowning. He was apparently excited and uneasy in anticipation of something. His manner to Raskolnikov had changed during the last few minutes, and he was ruder and more sneering every moment. Raskolnikov noticed all this, and he too was uneasy. He became very suspicious of Svidrigaïlov and resolved to follow him.
+Svidrigaïlov walked out of the restaurant. Raskolnikov walked out after him. Svidrigaïlov was not however very drunk, the wine had affected him for a moment, but it was passing off every minute. He was preoccupied with something of importance and was frowning. He was apparently excited and uneasy in anticipation of something. His manner to
+Raskolnikov had changed during the last few minutes, and he was ruder and more sneering every moment. Raskolnikov noticed all this, and he too was uneasy. He became very suspicious of Svidrigaïlov and resolved to follow him.
 
 They came out on to the pavement.
 
@@ -8219,7 +8256,8 @@ Here, take them! Well now, that’s settled. Here are three 5-per-cent bonds to 
 You’ll need it for him, do you understand? Giving it to you is the same as my giving it to him. Besides, you promised Amalia Ivanovna to pay what’s owing. I heard you. How can you undertake such obligations so heedlessly, Sofya Semyonovna? It was Katerina Ivanovna’s debt and not yours, so you ought not to have taken any notice of the German woman.
 You can’t get through the world like that. If you are ever questioned about me--to-morrow or the day after you will be asked--don’t say anything about my coming to see you now and don’t show the money to anyone or say a word about it. Well, now good-bye.” (He got up.) “My greetings to Rodion Romanovitch. By the way, you’d better put the money for the present in Mr. Razumihin’s keeping. You know Mr. Razumihin? Of course you do. He’s not a bad fellow. Take it to him to-morrow or... when the time comes. And till then, hide it carefully.”
 
-Sonia too jumped up from her chair and looked in dismay at Svidrigaïlov. She longed to speak, to ask a question, but for the first moments she did not dare and did not know how to begin.
+Sonia too jumped up from her chair and looked in dismay at
+Svidrigaïlov. She longed to speak, to ask a question, but for the first moments she did not dare and did not know how to begin.
 
 “How can you... how can you be going now, in such rain?”
 
@@ -8365,7 +8403,8 @@ Raskolnikov took the magazine and glanced at his article. Incongruous as it was 
 
 “Dounia’s not at home, mother?”
 
-“No, Rodya. I often don’t see her; she leaves me alone. Dmitri Prokofitch comes to see me, it’s so good of him, and he always talks about you. He loves and respects you, my dear. I don’t say that Dounia is very wanting in consideration. I am not complaining. She has her ways and I have mine; she seems to have got some secrets of late and I never have any secrets from you two. Of course, I am sure that Dounia has far too much sense, and besides she loves you and me... but I don’t know what it will all lead to. You’ve made me so happy by coming now, Rodya, but she has missed you by going out; when she comes in I’ll tell her: ‘Your brother came in while you were out. Where have you been all this time?’ You mustn’t spoil me, Rodya, you know; come when you can, but if you can’t, it doesn’t matter, I can wait. I shall know, anyway, that you are fond of me, that will be enough for me. I shall read what you write, I shall hear about you from everyone, and sometimes you’ll come yourself to see me. What could be better? Here you’ve come now to comfort your mother, I see that.”
+“No, Rodya. I often don’t see her; she leaves me alone. Dmitri
+Prokofitch comes to see me, it’s so good of him, and he always talks about you. He loves and respects you, my dear. I don’t say that Dounia is very wanting in consideration. I am not complaining. She has her ways and I have mine; she seems to have got some secrets of late and I never have any secrets from you two. Of course, I am sure that Dounia has far too much sense, and besides she loves you and me... but I don’t know what it will all lead to. You’ve made me so happy by coming now, Rodya, but she has missed you by going out; when she comes in I’ll tell her: ‘Your brother came in while you were out. Where have you been all this time?’ You mustn’t spoil me, Rodya, you know; come when you can, but if you can’t, it doesn’t matter, I can wait. I shall know, anyway, that you are fond of me, that will be enough for me. I shall read what you write, I shall hear about you from everyone, and sometimes you’ll come yourself to see me. What could be better? Here you’ve come now to comfort your mother, I see that.”
 
 Here Pulcheria Alexandrovna began to cry.
 
@@ -8643,7 +8682,8 @@ Official duty is one thing but... you are thinking I meant to say _friendship_ i
 Zametov will make a scandal in the French style in a house of bad reputation, over a glass of champagne... that’s all your Zametov is good for! While I’m perhaps, so to speak, burning with devotion and lofty feelings, and besides I have rank, consequence, a post!
 I am married and have children, I fulfil the duties of a man and a citizen, but who is he, may I ask? I appeal to you as a man ennobled by education... Then these midwives, too, have become extraordinarily numerous.”
 
-Raskolnikov raised his eyebrows inquiringly. The words of Ilya Petrovitch, who had obviously been dining, were for the most part a stream of empty sounds for him. But some of them he understood. He looked at him inquiringly, not knowing how it would end.
+Raskolnikov raised his eyebrows inquiringly. The words of Ilya
+Petrovitch, who had obviously been dining, were for the most part a stream of empty sounds for him. But some of them he understood. He looked at him inquiringly, not knowing how it would end.
 
 “I mean those crop-headed wenches,” the talkative Ilya Petrovitch continued. “Midwives is my name for them. I think it a very satisfactory one, ha-ha! They go to the Academy, study anatomy. If I fall ill, am I to send for a young lady to treat me? What do you say?
 Ha-ha!” Ilya Petrovitch laughed, quite pleased with his own wit. “It’s an immoderate zeal for education, but once you’re educated, that’s enough. Why abuse it? Why insult honourable people, as that scoundrel Zametov does? Why did he insult me, I ask you? Look at these suicides, too, how common they are, you can’t fancy! People spend their last halfpenny and kill themselves, boys and girls and old people. Only this morning we heard about a gentleman who had just come to town. Nil Pavlitch, I say, what was the name of that gentleman who shot himself?”
@@ -8743,7 +8783,8 @@ He worried so much about her that it alarmed Dounia. When he heard about his mot
 Two months later Dounia was married to Razumihin. It was a quiet and sorrowful wedding; Porfiry Petrovitch and Zossimov were invited however. During all this period Razumihin wore an air of resolute determination. Dounia put implicit faith in his carrying out his plans and indeed she could not but believe in him. He displayed a rare strength of will. Among other things he began attending university lectures again in order to take his degree. They were continually making plans for the future; both counted on settling in Siberia within five years at least. Till then they rested their hopes on Sonia.
 
 Pulcheria Alexandrovna was delighted to give her blessing to Dounia’s marriage with Razumihin; but after the marriage she became even more melancholy and anxious. To give her pleasure Razumihin told her how Raskolnikov had looked after the poor student and his decrepit father and how a year ago he had been burnt and injured in rescuing two little children from a fire. These two pieces of news excited Pulcheria Alexandrovna’s disordered imagination almost to ecstasy. She was continually talking about them, even entering into conversation with strangers in the street, though Dounia always accompanied her. In public conveyances and shops, wherever she could capture a listener, she would begin to discourse about her son, his article, how he had helped the student, how he had been burnt at the fire, and so on!
-Dounia did not know how to restrain her. Apart from the danger of her morbid excitement, there was the risk of someone’s recalling Raskolnikov’s name and speaking of the recent trial. Pulcheria Alexandrovna found out the address of the mother of the two children her son had saved and insisted on going to see her.
+Dounia did not know how to restrain her. Apart from the danger of her morbid excitement, there was the risk of someone’s recalling Raskolnikov’s name and speaking of the recent trial. Pulcheria
+Alexandrovna found out the address of the mother of the two children her son had saved and insisted on going to see her.
 
 At last her restlessness reached an extreme point. She would sometimes begin to cry suddenly and was often ill and feverishly delirious. One morning she declared that by her reckoning Rodya ought soon to be home, that she remembered when he said good-bye to her he said that they must expect him back in nine months. She began to prepare for his coming, began to do up her room for him, to clean the furniture, to wash and put up new hangings and so on. Dounia was anxious, but said nothing and helped her to arrange the room. After a fatiguing day spent in continual fancies, in joyful day-dreams and tears, Pulcheria Alexandrovna was taken ill in the night and by morning she was feverish and delirious. It was brain fever. She died within a fortnight. In her delirium she dropped words which showed that she knew a great deal more about her son’s terrible fate than they had supposed.
 
@@ -8814,7 +8855,8 @@ They wanted to speak, but could not; tears stood in their eyes. They were both p
 
 They resolved to wait and be patient. They had another seven years to wait, and what terrible suffering and what infinite happiness before them! But he had risen again and he knew it and felt it in all his being, while she--she only lived in his life.
 
-On the evening of the same day, when the barracks were locked, Raskolnikov lay on his plank bed and thought of her. He had even fancied that day that all the convicts who had been his enemies looked at him differently; he had even entered into talk with them and they answered him in a friendly way. He remembered that now, and thought it was bound to be so. Wasn’t everything now bound to be changed?
+On the evening of the same day, when the barracks were locked,
+Raskolnikov lay on his plank bed and thought of her. He had even fancied that day that all the convicts who had been his enemies looked at him differently; he had even entered into talk with them and they answered him in a friendly way. He remembered that now, and thought it was bound to be so. Wasn’t everything now bound to be changed?
 
 He thought of her. He remembered how continually he had tormented her and wounded her heart. He remembered her pale and thin little face.
 But these recollections scarcely troubled him now; he knew with what infinite love he would now repay all her sufferings. And what were all, _all_ the agonies of the past! Everything, even his crime, his sentence and imprisonment, seemed to him now in the first rush of feeling an external, strange fact with which he had no concern. But he could not think for long together of anything that evening, and he could not have analysed anything consciously; he was simply feeling. Life had stepped into the place of theory and something quite different would work itself out in his mind.

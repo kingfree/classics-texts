@@ -5394,7 +5394,8 @@ AMBROSIUS episcopus Mediolanensis laudatur, 79. Coelibatus ejus,
     83. Aug^o. consulenti quid potissimum de Scripturis legere debeat, quo
     sese ad baptismum comparet, Isaiam præscribit, 153. Persecutionem a
     Justina Valentiniani regis matre Ariana patitur, 155, et n.
-{308} Excubat plebs in Ecclesia mori parata cum Episcopo, ib. Corpora SS.
+{308}
+Excubat plebs in Ecclesia mori parata cum Episcopo, ib. Corpora SS.
     Protasii et Gervasii divinitus detegit, ib. Synaxes ad memorias
     Martyrum prohibet, 83.
 
@@ -6653,7 +6654,8 @@ Peccatum nihil est, 25. Admittituendum immoderata in hæc infima
 Peccati caussa Deus non est, 205. peccatorum ordinator, tantum non creator,
     9, et n. Peccatum non committitur sine caussa, 22. Peccandi quædam est
     necessitas, 132. Quomodo in eam descendatur, ib.
-{320} Peccatum dæmoni est sacrificium, 15.
+{320}
+Peccatum dæmoni est sacrificium, 15.
 
 Peccati poenæ: Obcæcatio, ib. Inquietudo animi, 63. Poena sua sibi est
     omnis inordinatus animus, 11, 241, n. Peccator Deum fugere non potest:

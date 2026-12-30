@@ -50,7 +50,8 @@ By  John  Johnson  Printer  to  the  University
 
 PREFACE
 
-aim  in  writing  this  book  has  not  been  to  add  another Historj'  of  the  Roman  Empire  to  those  wliich  already
+aim  in  writing  this  book  has  not  been  to  add  another
+Historj'  of  the  Roman  Empire  to  those  wliich  already
 - exist.  !My  purpose  is  more  modest  and  much  more  limited.
 We  possess  very  good  surveys  of  the  foreign  policy  of  the Roman  Emperors,  of  the  constitutional  history  of  the  Roman Empire,  of  system  of  administration,  both  civil  and military,  and  of  the  organization  of  the  army.  Valuable  work has  been  done  in  describing  the  municipal  life  of  Italy  and of  some  of  the  provinces,  and  attempts  have  been  made  to present  complete  pictures  of  the  historical  development  of .some  of  the  provincial  areas  under  Roman  rule.  We  have not,  however,  a single  book  or  monograph  treating  of  the social  and  economic  life  of  the  Roman  Empire  as  a whole and  tracing  the  main  lines  of  its  evolution.  There  are  valuable contributions  dealing  with  one  or  another  partial  problem or  with  some  special  period.  Most  of  these  contributions, however  (for  example,  the  excellent  work  of  L.  Friedlander), have  been  written  from  the  antiquarian,  not  from  the  historical, point  of  view  ; and  no  one  has  endeavoured  to  connect the  social  and  economic  evolution  of  the  Empire  with  its constitutional  and  administrative  development  or  with  the home  and  foreign  policy  of  the  Emperors.  The  present  volume is  the  first  attempt  of  the  kind.  I am  very  well  aware  that  it is  far  from  satisfactory.  The  task  has  been  arduous  and complicated.  The  material  is  scanty  and  scattered.  No statistics  are  available.  The  interpretation  of  the  few  data \^iiCh  we  have  is  open  to  dispute,  and  most  of  the  conclusions drawn  by  modem  scholars  are  hypothetical  and  often arbitrary.  Yet,  with  all  its  difficulty,  the  task  is  attractive ^ in  itself.  I am  convinced  that,  without  a thorough  investigation of  the  social  and  economic  conditions,  no  attempt  to  write a general  history  of  the  Roman  Empire  can  be  successful.
 
@@ -116,7 +117,8 @@ xiv
 
 »T,d  Where  mV  own  judgement  is  based  on  the  work  oi  others
 
-Thave  eSr^ven  to  the  notes  a purely  bibiioErnp  neul I have  genefflly  8"'-“  biblioerapiiv  is  ar  (rnm
+Thave  eSr^ven  to  the  notes  a purely  bibiioErnp  neul
+I have  genefflly  8"'-“  biblioerapiiv  is  ar  (rnm
 
 character.  I am  aware  that  ‘ ,
 
@@ -162,7 +164,8 @@ Library;  in  France,  the  late  E.  Babelon,  R.  Cagnat.  I..
 
 p ?•  EsP^randieu,  P.  Jouguet,  A Merlil
 
-E.  Michon  P.  Perdnzet,  L.  Poinssot,  E.  Pettier,  M.  Prou ; in  Germany,  G Rodenwaldt,  K.  Schumacher,  and  R.  Zahn ; in  Italy Amelung,  S.  Aurigemma,  G.  Brusin,  G.  Calza,  M.  Delia _orte,  A.  Mmto,  R Panbeni,  A.  Spano,  P.  Sticotti ; in  Austria, Egger,  J.  Keil,  and  E.  Reisch ; in  Poland,  the  late  P Bienkowski ; m Serbia,  N.  Vulic ; in  Bulgaria,  B.  Filow  and
+E.  Michon  P.  Perdnzet,  L.  Poinssot,  E.  Pettier,  M.  Prou ; in  Germany,  G Rodenwaldt,  K.  Schumacher,  and  R.  Zahn ; in  Italy Amelung,  S.  Aurigemma,  G.  Brusin,  G.  Calza,  M.  Delia _orte,  A.  Mmto,  R Panbeni,  A.  Spano,  P.  Sticotti ; in  Austria, Egger,  J.  Keil,  and  E.  Reisch ; in  Poland,  the  late  P
+Bienkowski ; m Serbia,  N.  Vulic ; in  Bulgaria,  B.  Filow  and
 
 ''"r'  ’ '''  V.  Parvan  ; in  Belgium,  F.  f umont
 
@@ -196,9 +199,11 @@ IV.  The  Rule  of  the  Flavians  and  the  enlightened
 
 Monarchy  of  the  Antonines  . . . . loi
 
-V.  The  Roman  Empire  under  the  Flavians  and the  Antonines.  , The  Cities.  Commerce  and Industry  . . . . . . . 125
+V.  The  Roman  Empire  under  the  Flavians  and the  Antonines.  , The  Cities.  Commerce  and
+Industry  . . . . . . . 125
 
-VI.  The  Roman  Empire  under  the  Flavians  and the  Antonines.  The  City  and  the  Country  in Italy  and  in  the  European  Provinces  of  Rome  180
+VI.  The  Roman  Empire  under  the  Flavians  and the  Antonines.  The  City  and  the  Country  in
+Italy  and  in  the  European  Provinces  of  Rome  180
 
 VII.  The  Roman  Empire  under  the  Flavians  and the  Antonines.  The  City  and  the  Country  in the  Asiatic  and  the  African  Provinces  of  Rome  2 36
 
@@ -301,11 +306,16 @@ Cichorius,  Die  Reliefs  ier  Traiams&tde) ; 2,  Trajan  and the  barbarian  cb
 
 m
 
-Business  life  in  the  Western  provinces:  i,  Shepherd:  2, Sifting  grain  ; 3,  Implements  for  making  wine  or  cider (Soc.  arch,  de  Sens) : 4,  Banking  (Provinzialmuseum, Trier) ; 5,  Trade  in  clothes  {Provinzialmuseum,  Trier)  .
+Business  life  in  the  Western  provinces:  i,  Shepherd:  2,
+Sifting  grain  ; 3,  Implements  for  making  wine  or  cider
+(Soc.  arch,  de  Sens) : 4,  Banking  (Provinzialmuseum,
+Trier) ; 5,  Trade  in  clothes  {Provinzialmuseum,  Trier)  .
 
-Trade  of  the  early  Roman  Empire,  i,  Italian  harbour (Photo  C.  Faraglia) ; 2,  River  harbour  in  the  Danubian provinces  (C.  Cichorius,  Die  Reliefs  der  Traianssdule) ; 3, Isis  Geminiana  (Photo  Alinari)  . . . .
+Trade  of  the  early  Roman  Empire,  i,  Italian  harbour
+(Photo  C.  Faraglia) ; 2,  River  harbour  in  the  Danubian provinces  (C.  Cichorius,  Die  Reliefs  der  Traianssdule) ; 3, Isis  Geminiana  (Photo  Alinari)  . . . .
 
-Trade  of  the  Roman  Empire.  River  and  sea-going  ships (Mosmques  d'Afrique)  ......
+Trade  of  the  Roman  Empire.  River  and  sea-going  ships
+(Mosmques  d'Afrique)  ......
 
 Industry  and  Commerce  in  Gaul : i.  Retail  trade  in  wine  and in  pork  (Photo  Les  Archives  photograpIiitiue.s  d’Art  ct d’Histoire) ; 2,  A retail  merchant ; 3,  Transptjrt  t)f  wine  ; 4,  A cobbler  ; 5,  A pharmacy  or  a soap-shop  .
 
@@ -317,15 +327,19 @@ Alinari) ; 3,  Shipbuilding  {Jakrh.  d.  arch.  Inst.) ;
 
 Industry  at  Agedincum  (Sens) : i and  7,  Fuller ; 2,  Shoemaker ; 3,  Metal-ware  shop ; 4,  Shop  with  basket  and bag  : 5,  Business  man  or  merchant ; 6,  Tailor
 
-Business  life  in  Italy : i.  An  Italian  village  {Not.  d.  Scavi) ; 2,  A cella  vimria ; 3.  A municipal  magistrate ; 4,  An Italian  banker  (Photo  L.  Ricci)
+Business  life  in  Italy : i.  An  Italian  village  {Not.  d.  Scavi) ; 2,  A cella  vimria ; 3.  A municipal  magistrate ; 4,  An
+Italian  banker  (Photo  L.  Ricci)
 
 Business  life  in  Spain  : i,  Spanish  miners  {Rev.  arch.) ; 2.  A Spanish  health  resort  . .
 
 Agriculture  in  South  Gaul.  A rustic  pictorial  calendar  (Photo LeS  Archives  photographiques  d’Art  et  d’Histoiie)  .
 
-Business  life  in  Gaul : i.  Prosperous  bourgeois  of  Gaul  (Soc. arch,  de  Sens) ; 2,  A Gallic  business  man  (ib.) ; 3a, Selling  turnips  or  pears ; 3b,  Hoeing  and  digging ; '4, Reaping  corn ; 5,  A business  man  and  his  peasant customer
+Business  life  in  Gaul : i.  Prosperous  bourgeois  of  Gaul  (Soc. arch,  de  Sens) ; 2,  A Gallic  business  man  (ib.) ; 3a,
+Selling  turnips  or  pears ; 3b,  Hoeing  and  digging ; '4,
+Reaping  corn ; 5,  A business  man  and  his  peasant customer
 
-Ccanmerce  in  Gaul  and  Germany : i.  Transport  of  wine  by river  (Provinzialmuseum,  Trier);  2,  Loading  wine-Itoels : 3,  Unloading  a ship ; 4,  Creasing  a hill  (Provin-
+Ccanmerce  in  Gaul  and  Germany : i.  Transport  of  wine  by river  (Provinzialmuseum,  Trier);  2,  Loading  wine-
+Itoels : 3,  Unloading  a ship ; 4,  Creasing  a hill  (Provin-
 
 ! , zialmuseum,  Trier) ; 5,  Hauling  a barge  along  a river  (f6.) .
 
@@ -341,7 +355,9 @@ XXI
 
 facmgpage
 
-XXXI.  Business  life  in  Britain : i,  VUia  at  Chedworth  (restoration by  A.  Forestier,  1924;.  by  courtesy  of  The  lUmiraied London  News);  2,  A British  ploughman  (British Museum);  3,  British  traveller  and  shepherd  (i&.)  ; 4,  A British  blacksmith  (Yorkshire  Museum,  York)  . . 214
+XXXI.  Business  life  in  Britain : i,  VUia  at  Chedworth  (restoration by  A.  Forestier,  1924;.  by  courtesy  of  The  lUmiraied
+London  News);  2,  A British  ploughman  (British
+Museum);  3,  British  traveller  and  shepherd  (i&.)  ; 4,  A British  blacksmith  (Yorkshire  Museum,  York)  . . 214
 
 XXXI f.  A Histrian  Villa:  i,  The  three  temples  of  the  villa  on Brioni  Grande,  restored  by  A.  Gnirs  (Jahreshefie  des osiem  arch.  Insi,  in  Wien) ; 2,  The  main  building  of  the : same  villa  (restored  by  A,  Gnirs) ; 3,  General  view  of  Val. , Catena  and  of  the  ruins  of  the  villa  (16.)  . . ■ 220
 
@@ -357,7 +373,8 @@ XXXN,  Life  in  Asia  Minor : i,  Votive  sieie  'to  the  god  Men  (BulL de  
 
 .XXXVL  Life  in  South  Russia  : i,  A landowner  on  his  estate  ; 2,  A landowner  fighting  the  Scythians ; 3,  A landowner fighting  a Taurian  .......  240'
 
-XXXVII,  Business  life  in  Syria  : i,  Dusares,  protector  of  vineyards (Museum  of  Aleppo) ; 2,  Donkey  with  panniers  (British Museum) ; 3,  Camel  with  baskets  (British  Museiiin) ;
+XXXVII,  Business  life  in  Syria  : i,  Dusares,  protector  of  vineyards (Museum  of  Aleppo) ; 2,  Donkey  with  panniers  (British
+Museum) ; 3,  Camel  with  baskets  (British  Museiiin) ;
 
 4,  A camel  and  its  driver  bringing  country  products to  the  city  (Photo  Les  Archives  photographiques  d'Art et  d’Histoire)  . . . . ' . . ■ . . ' 242
 
@@ -373,7 +390,8 @@ ralage  .........  252
 
 XLL  Egypt.  The  Delta  in  time  of  fiood  (Photo  Moscioni)  . 254
 
-XLIL  Business  life  in  Egypt : 1,  Camel  carrying  earth ; 2,  Caitiel ^ loaded  with  grapes ; 3,  A cart  with  a canopy ; 4, Gathering  dates ; 5,  Camel  eai^ng  two*  barrels  (Collection Fouqiiet) ; 6,  Camel  carrying  jars  {British  MuseuiE)  260
+XLIL  Business  life  in  Egypt : 1,  Camel  carrying  earth ; 2,  Caitiel ^ loaded  with  grapes ; 3,  A cart  with  a canopy ; 4,
+Gathering  dates ; 5,  Camel  eai^ng  two*  barrels  (Collection Fouqiiet) ; 6,  Camel  carrying  jars  {British  MuseuiE)  260
 
 XLIII.  Africa : i.  The  fertility  of  Africa ; 2,  The  holy  com ; 3,  An
 
@@ -421,7 +439,8 @@ British  Museum  . 324
 
 Coins  of  Se veriis,  Caracalla,  Ela.gal>alus , Alexander  Sevenis,
 
-Julia  Domna,  Julia  Maesa, . Julia  .Mammaiea  (British Museum) ; Portion  of  the  frieze  of  the  Arch  of  Sevenis , (Photo  P.  Biehkows.M)  . 346
+Julia  Domna,  Julia  Maesa, . Julia  .Mammaiea  (British
+Museum) ; Portion  of  the  frieze  of  the  Arch  of  Sevenis , (Photo  P.  Biehkows.M)  . 346
 
 LIV.  Life  in  the  provinces : i,  A SpemUdm  on  an  official  tour of  inspection ; 2,  Soldier  and  i^asant ; 3,  Soldier  driving a cart  loaded  with  food  ......  367
 
@@ -441,11 +460,13 @@ LVm*  Africa  and  Germany  in  the  third  and  fourth  centuries  :
 
 The  estate  of  Julius  (Museum  of  Tunis) ; 2,  Coloui  bringing gifts  (Provinzialmuseum,  Trier)  ....  * 430
 
-LIX.  Diocletian  and^Constantine.  Coins  of  Diocletian,  medalfion of  Constantine;  coins  of  Maximinianus,  Galerius,  and Licinius.  British  Museum  450
+LIX.  Diocletian  and^Constantine.  Coins  of  Diocletian,  medalfion of  Constantine;  coins  of  Maximinianus,  Galerius,  and
+Licinius.  British  Museum  450
 
 LX.  Italy  and  Africa  in  the  time  of'  the  late  Roman  Empire :
 
-I,  A Roman  of  the  later  Empire  on  a hunting  expedition (Photo  Alinari) ; 2,  A villa  and  its  owner  in  Africa  during the  \"andalic  or  Byzantine  period  (British  Museum)  . 476
+I,  A Roman  of  the  later  Empire  on  a hunting  expedition
+(Photo  Alinari) ; 2,  A villa  and  its  owner  in  Africa  during the  \"andalic  or  Byzantine  period  (British  Museum)  . 476
 
 ABBREVIATIONS  OF  TITLES  OF  PERIODICALS.  ETC
 USED  IN  THE  DESCRIPTIONS  OF  THE
@@ -473,7 +494,8 @@ Hist.  Zeitschr..
 
 Jahrb.
 
-Jahrb*  f.  Altertiiatsk, Jaliresli.
+Jahrb*  f.  Altertiiatsk,
+Jaliresli.
 
 J.  H.  S.
 
@@ -482,7 +504,8 @@ Joam.  Sav.
 
 J.  R.  a
 
-Korr.-BIatt  der  Westd, Zeitschr.
+Korr.-BIatt  der  Westd,
+Zeitschr.
 
 Lit.  ZeatralM.
 
@@ -493,7 +516,8 @@ Mdni.  pr^s.  k f Acad.
 
 Meia.  d.  AcCf  di  Hftpoli.
 
-Hon.  Ant.  or Mon.  dei  Lincei.
+Hon.  Ant.  or
+Mon.  dei  Lincei.
 
 Mon*  Plot.
 
@@ -504,11 +528,13 @@ Hene  Heid.  Jahrb.
 
 Jahrb.  (kl.  Alt), d,  ScavL
 
-Compies-midus  m I' Acmirnii  des  hiSirip!um>  e!  ikllr^ LeMres.
+Compies-midus  m I' Acmirnii  des  hiSirip!um>  e!  ikllr^
+LeMres.
 
 Denhschrijten  der  msterreichhehen  Akmkmie  der  Hr* sensfhaJieM,
 
-E.  Esperandiei!^,  Ream!  ginha!  dr!*  has^rrUefs  dr  /j Gauie  Romaine,  i-~lXy  ii)0']-iQ2^»
+E.  Esperandiei!^,  Ream!  ginha!  dr!*  has^rrUefs  dr  /j
+Gauie  Romaine,  i-~lXy  ii)0']-iQ2^»
 
 F&rsckimge^i  in  Ephesm^.  see  Index.  If.
 
@@ -516,7 +542,8 @@ Gazetie  arcMobgique.
 
 Gdiiingisehe  gekkrte  AfizeigeH.
 
-NiuiiriiideN  der  Geselhdmjt  der  ' W issensihafkn  zu Gottingen,
+NiuiiriiideN  der  Geselhdmjt  der  ' W issensihafkn  zu
+Gottingen,
 
 Hiskmsche  Zeiischrift,
 
@@ -597,7 +624,8 @@ Rev.  nnm.
 
 Rti.  Mtis.
 
-Riv.  FiL Miv.  di  st,  ant.
+Riv.  FiL
+Miv.  di  st,  ant.
 
 RSni.  MItth.
 
@@ -614,7 +642,8 @@ Sitzb.  Wien,  Akad.
 
 Sondersclir,  d.  oest.  Inst.
 
-Stud.  Gescb.  Kol.  or Stndiea.
+Stud.  Gescb.  Kol.  or
+Stndiea.
 
 Westd.  Zeitsctir.
 
@@ -629,7 +658,8 @@ Zeitscbr.  f.  Neatest.
 Wissenscbaft.
 Zeitscbr*  f,  Ntitn.
 Zeitecbr.  f.  oest.  Gymn.
-Zeitscbr.f.  vergL  RecMswiss.
+Zeitscbr.f.  vergL  RecMs-
+wiss.
 
 Paiily-Wissowa-Krollj  Mealencyehpadie  der  khssischm
 
@@ -672,9 +702,11 @@ Rivista  di  jiMogia,
 
 Ripisia  ii  siaria  amiica.
 
-Miiiheilungen  des  deuisehen  ardmeologisrhen  lusiiiuis^ Romiscke  Ablkeiiung,
+Miiiheilungen  des  deuisehen  ardmeologisrhen  lusiiiuis^
+Romiscke  Ablkeiiung,
 
-Sekmailers  Jahrbuch  fiir  Geseizgebungy  Venvaliung  ufid Volkswirisckefi  im  deuiscken  Reich.
+Sekmailers  Jahrbuch  fiir  Geseizgebungy  Venvaliung  ufid
+Volkswirisckefi  im  deuiscken  Reich.
 
 SUzungsheruhte  der  hayrisehen  Akademie  der sdi^tefh
 
@@ -682,15 +714,18 @@ Sitzmtgsberichte  der  preussischen  Akademie  der  Wissmsekqfien.
 
 Sitzungsberichie  der  Heidelberger  Akademie  der  Wissensdmfien.
 
-SiizmtgshericMe  der  Akademie  der  WisseMSckM/ien  in Wien.
+SiizmtgshericMe  der  Akademie  der  WisseMSckM/ien  in
+Wien.
 
-Sander schrif ten  des  oesierreukisdtem  mckmaiagmhen Insiiiuts.
+Sander schrif ten  des  oesierreukisdtem  mckmaiagmhen
+Insiiiuts.
 
 Siudien  zur  GescMchie  des  rbmisehen  K&hmieSy  von  M.
 
 Rostowzew-^  1910.
 
-Wesideuische  Zeiisekrifi  fur  Geschiehie  und  KumL Wissemehafilkke  Miiiheilungen  ams  Basmen  tmd  Herze-* gmmm.
+Wesideuische  Zeiisekrifi  fur  Geschiehie  und  KumL
+Wissemehafilkke  Miiiheilungen  ams  Basmen  tmd  Herze-* gmmm.
 
 Woehemekrift  fur  Massisehe  PMhhgie*
 
@@ -700,7 +735,8 @@ Zeiisekrifi  fur  gesmmie  SimiswissemcMfkn.
 
 ZeitschHft  fur  die  NmksUmeniUche  WissemckafL
 
-Zeiisekrifi  fur  Numisn^mtiL Zeiisehrifi  fw  mskrrekhiseM  Gymmsien.
+Zeiisekrifi  fur  Numisn^mtiL
+Zeiisehrifi  fw  mskrrekhiseM  Gymmsien.
 
 Zeiisekrifi  fur  vmgMehifde  ReehistmssemcMfL
 
@@ -774,7 +810,8 @@ remained,  with  few  exceptions,  what  they  had  been  Irom  the beginning �
 
 Hence  the  civilization  of  the  Hellenistic  period  never became  a Greco-Oriental  civilization.  It  remained  alniysi purely  Greek,  with  a very  slight  admixture  of  Oriental elements.  The  chief  novel  feature  of  Greek  civilization  in  the Hellenistic  age  was  not  its  Greco-Oriental,  but  its  cosmopolitan character.  This  made  it  acceptable  to  the  \’arious new  national  states,  which  arose  both  in  the  East  and  in  the West.  In  the  East,  however,  none  of  the  new  states — Parthia,  ' Bactria,  India,  Armenia,  and  the  rest — adopted  Greek  culture thoroughly.  Greek  forms  and  Greek  ideas  remained  a thin veneer  over  a local,  purely  Oriental  substratum.  ’\Iore<j\'er, Greek  influence  in  the  East  was  confined  to  the  cities  and  to the  upper  classes  of  the  population,  and  never  aifccted  the masses.  Deeper  was  its  penetration  into  the  life  of  tlie Western  nations — the  Italians,  the  Celts,  the  Iberians,  and the  Thracians.  But  here  also  Greek  civilization  remained true  to  its  origin  and  to  its  real  character.  It  had  been,  and remained,  a civilization  of  cities  and  of  city  residents.  Thus the  Hellenistic  civilization  was  simply  a new  phase  in  tlie development  of  the  civilization  of  the  Greek  city.  Even  in  the Hellenistic  monarchies — in  Asia  Minor,  in  Syria,  in  Egypt,  on the  shores  of  the  Black  Sea— the  masses  of  the  country  people were  never  affected  by  Greek  culture  and  retained  persistently their  old  customs  and  habits  and  their  traditional  religiou.s beliefs.
 
-The  desultory  intervention  of  Rome  in  the  affairs  of  the civilized  world  during  and  after  the  Punic  wars  brought no  relief.’  Rather  it  greatly  complicated  the  situation  and effectively  aided  the  destructive  forces.  The  aim  of  the growing  Roman  Republic  was  to  prevent  any  strong  political formation  in  the  East  which  might  be  dangerous  to  the Roman  state.  The  more  troubles  there,  the  better.  The greater  the  number  of  independent  states,  the  more,  advantageous was  it  for  Rome.  And  the  more  embroglios  in  the domestic  afairs  of  every  state,  the  greater  the  hope  of  Rome’s becoming  the  controlling,  that  is,  the  ruling  power  in  the East.  The  freedom  which  was  proclaimed  for  the  Greek  cities after  the  first  (sometimes  called  the  second)  Macedonian war,  and  which  was  extended  to  the  Greek  cities  of  Asia  before,
+The  desultory  intervention  of  Rome  in  the  affairs  of  the civilized  world  during  and  after  the  Punic  wars  brought no  relief.’  Rather  it  greatly  complicated  the  situation  and effectively  aided  the  destructive  forces.  The  aim  of  the growing  Roman  Republic  was  to  prevent  any  strong  political formation  in  the  East  which  might  be  dangerous  to  the
+Roman  state.  The  more  troubles  there,  the  better.  The greater  the  number  of  independent  states,  the  more,  advantageous was  it  for  Rome.  And  the  more  embroglios  in  the domestic  afairs  of  every  state,  the  greater  the  hope  of  Rome’s becoming  the  controlling,  that  is,  the  ruling  power  in  the East.  The  freedom  which  was  proclaimed  for  the  Greek  cities after  the  first  (sometimes  called  the  second)  Macedonian war,  and  which  was  extended  to  the  Greek  cities  of  Asia  before,
 
 I
 
@@ -784,7 +821,8 @@ Italy  and  the  Civil  War
 
 during,  and  after  the  first  Syrian  war,  made  the  internal conditions  of  those  cities  almost  desperate.  The  Greek  cities in  Asia  Minor  were  suffering  the  same  economic  decay  which was  constantly  growing  in  Greece  proper.  On  the  other hand,  the  Roman  danger  increased  the  tendency  of  the greater  Hellenistic  monarchies  to  continue  the  development of  their  military  forces  to  the  detriment  of  the  healthy  economic progress  of  the  most  prosperous  lands  of  the  Near East.  With  the  exception  of  Macedonia,  however,  the accumulated  resources  of  the  Hellenistic  monarchies  were • used,  not  for  a struggle  against  Rome,  but  for  constant  internecine wars  with  each  other,  in  which  the  lesser  states  were protected  and  aided  by  Rome  in  their  efforts  to  reduce  the strength  of  the  greater,  particularly  Macedonia,  Syria,  and Egypt.
 
-Roman  intervention  in  the  affairs  of  the  East  passed through  many  stages  of  development.  The  first  phase, that  of  the  first  (or  second)  Macedonian  and  of  the  first Syrian  war,  was  (as  has  been  said)  the  phase  of  preventive wars,  carried  on  with  the  main  object  of  defending  Rome and  Italy  against  the  supposed  imperialistic  tendencies  of Macedonia  and  Syria.  The  second,  following  the  first  crushing blows  dealt  to  Macedonia  and  Syria,  was  the  phase  of  a regular protectorate  over  the  Greek  cities  and  over  some  minor Hellenistic  monarchies,  designed  to  prevent  a revival  of  the two  humbled  powers.  The  second  (or  third)  Macedonian  war was  the  most  outstanding  event  of  this  period.  Macedonia, endeavouring  to  free  herself  from  the  heavy  pressure  of Roman  interference,  was  completely  beaten  and  disappeared as  the  leading  political  power  of  the  Hellenistic  world.  As a result  of  this  disappearance,  the  protectorate  of  Rome  was practically  transformed  into  a mild  form  of  domination.
+Roman  intervention  in  the  affairs  of  the  East  passed through  many  stages  of  development.  The  first  phase, that  of  the  first  (or  second)  Macedonian  and  of  the  first Syrian  war,  was  (as  has  been  said)  the  phase  of  preventive wars,  carried  on  with  the  main  object  of  defending  Rome and  Italy  against  the  supposed  imperialistic  tendencies  of Macedonia  and  Syria.  The  second,  following  the  first  crushing blows  dealt  to  Macedonia  and  Syria,  was  the  phase  of  a regular protectorate  over  the  Greek  cities  and  over  some  minor
+Hellenistic  monarchies,  designed  to  prevent  a revival  of  the two  humbled  powers.  The  second  (or  third)  Macedonian  war was  the  most  outstanding  event  of  this  period.  Macedonia, endeavouring  to  free  herself  from  the  heavy  pressure  of Roman  interference,  was  completely  beaten  and  disappeared as  the  leading  political  power  of  the  Hellenistic  world.  As a result  of  this  disappearance,  the  protectorate  of  Rome  was practically  transformed  into  a mild  form  of  domination.
 This  was  the  third  phase  of  Roman  intervention.  The  Greek cities  and  the  Hellenistic  monarchies  were  alike  treated  by Rome  as  vassals  who  had  to  obey  her  orders.
 
 Exasperated  by  the  ruthless  way  in  which  Rome  used her  power,  Macedonia  and  Greece  both  attempted  to  liberate themselves  from  her  domination  and  regain  their  political independence.  Rome  regarded  their  attempt  as  rebellion and  crushed  it  with  terrible  cruelty.  Her  treatment  of  these two  countries  created  chaotic  conditions  which  were  very dangerous  for  herself  as  well  as  for  them.  Hatred  against
@@ -798,7 +836,8 @@ Rome  was  now  the  dominant  feeling  among  the  Greek  population throughout
 It  assumed  the  form  of  a bitter  struggle  between  the  aristocracy, which  was  protected  by  Rome,  and  the  rest  of  the population,  which  was  opposed  both  to  the  aristocracy  and  . to  Roman  domination.  .
 
 These  conditions  led  to  the  fourth  stage  in  the  development of  the  relations  between  Rome  and  the  Greco-Oriental world,  the  phase  of  complete  subjection.  Rome  now  introduced into  the  East  the  system  of  provinces  which  she  had  already adopted  for  the  government  of  the  former  Carthaginian dominions  (Sicily,  Sardinia,  Corsica,  and  Spain)  as  well  as of  the  territory  of  Carthage  (the  province  of  Africa),  and which  took  the  form  of  a permanent  military  occupation under  the  direction  of  one  of  her  annual  magistrates.
-Macedonia  became  the  first  Roman  province  in  the  Greek East.  Some  years  later  Attalus  III,  the  last  king  of  Pergamon,  on  his  death-bed  deemed  it  prudent  to  subject  his kingdom  to  the  same  regime.  He  was  probably  convinced that  a vassal,  an  enslaved  king,  was  not  strong  enough  to protect  the  land  against  the  growing  anarchy  in  Asia  Minor.
+Macedonia  became  the  first  Roman  province  in  the  Greek
+East.  Some  years  later  Attalus  III,  the  last  king  of  Pergamon,  on  his  death-bed  deemed  it  prudent  to  subject  his kingdom  to  the  same  regime.  He  was  probably  convinced that  a vassal,  an  enslaved  king,  was  not  strong  enough  to protect  the  land  against  the  growing  anarchy  in  Asia  Minor.
 He  therefore  bequeathed  his  kingdom  to  the  senate  and people  of  Rome.  His  death  was  followed  by  a bloody  social revolution,  after  the  suppression  of  which  Rome  transformed the  Pergamene  kingdom  into  the  province  of  Asia.
 
 The  transformation  of  one  portion  of  the  Greco-Oriental world  into  Roman  provinces,  together  with  the  strict  control exercised  by  Rome  over  the  remaining,  stiU  legally  independent, Hellenistic  states,  brought  a temporary  relief  to  the  Greek  East !
@@ -825,7 +864,8 @@ Italy  and  the  Civil  W a?'
 
 Etruria  fed.  with  their  corn  the  Punic  cities  of  Africa,  which devoted  themselves  to  commerce  and  to  the  production  of wine,  olive-oil,  and  fruit  for  the  Western  market,  including Etruria  herself.
 
-Apart  from  corn,  certain  regions  of  Italy,  particularly Apulia,  and  parts  of  Sicily  produced  from  time  immemorial some  of  the  finest  kinds  of  wool.  Campania  and  Etruria possessed,  along  with  a flourishing  agriculture,  a highly developed  industry,  famous  for  its  metal  wares  and  its  potteiy.
+Apart  from  corn,  certain  regions  of  Italy,  particularly
+Apulia,  and  parts  of  Sicily  produced  from  time  immemorial some  of  the  finest  kinds  of  wool.  Campania  and  Etruria possessed,  along  with  a flourishing  agriculture,  a highly developed  industry,  famous  for  its  metal  wares  and  its  potteiy.
 It  is  probable  also  that  at  a very  early  date  the  Greek  cities of  Southern  Italy  and  of  Sicily  took  up  the  culture  of  the  viiie^ and  olive  on  an  extensive  scale  in  competition  with  their motherlands  and  with  the  Punic  cities  of  Africa.  Moreover, these  Greek  cities,  as  well  as  the  Punic  cities  of  Africa  and  of the  Punic  dominions  abroad,  shared  in  the  economic  evolution of  Greece  and  gradually  became  centres  of  the  Hellenistic-  - that  is  to  say,  the  capitalistic — system.  The  economic  organization of  Sicily  under  Hiero  II,  as  revealed  by  the  .speeches of  Cicero  against  Verres,  in  which  the  fundamental  fiscal  law of  Hiero  II  is  constantly  quoted,  did  not  differ  \'ery  greatly from  that  of  other  contemporary  Hellenistic  states.  \\V know,  too,  how  flourishing  was  the  territory  of  Carthage  and other  Punic  cities,  how  intense  was  the  concentration  of  their agriculture  on  the  higher  forms  of  production,  and  how jealously  they  watched  their  subjects,  vassals,  and  allies,  to prevent  them  from  introducing  those  higher  forms  of  cultivation and  to  limit  them  to  the  production  of  corn,  which was  imported  into  the  Punic  cities.  This  policy  of  Carthage is  clearly  attested  by  the  measures  which  she  took  both  in Sardinia  and  Sicily  to  promote  corn-growing,  and  by  the character  of  Mago’  s treatise  on  agriculture,  which  was  a Punic adaptation  of  Greek  scientific  treatises  on  the  subject  to  the conditions  of  Northern  Africa.
 
 In  Central  and  Northern  Italy  the  situation  was  different.
@@ -941,7 +981,8 @@ The  Punic  wars  on  the  one  hand  accelerated  the  deca\^ of  the  few  cen
 
 I Italy  and  the  Civil  War  15
 
-Celtic  lands  in  the  north  of  Italy ; some  went  to  settle  in the  devastated  regions  of  Central  and  Southern  Italy.  The new  provinces  of  Rome — Sicily  and  Sardinia,  and  probably also  Spain — did  not  immediately  attract  large  numbers  of Roman  colonists.  They  preserved  the  features  of  economic life  that  had  prevailed  before  the  Roman  conquest.  The former  kingdom  of  Hiero  was  ruled  in  his  spirit  and  by  his methods.  The  Punic  parts  of  Sicily,  Sardinia,  and  Spain remained  for  the  Roman  state  what  they  had  been  for Carthage — granaries  and  storehouses  of  various  metals.
+Celtic  lands  in  the  north  of  Italy ; some  went  to  settle  in the  devastated  regions  of  Central  and  Southern  Italy.  The new  provinces  of  Rome — Sicily  and  Sardinia,  and  probably also  Spain — did  not  immediately  attract  large  numbers  of Roman  colonists.  They  preserved  the  features  of  economic life  that  had  prevailed  before  the  Roman  conquest.  The former  kingdom  of  Hiero  was  ruled  in  his  spirit  and  by  his methods.  The  Punic  parts  of  Sicily,  Sardinia,  and  Spain remained  for  the  Roman  state  what  they  had  been  for
+Carthage — granaries  and  storehouses  of  various  metals.
 In  fact,  as  is  shown  by  the  picture  given  by  Cicero,  even the  Greek  part  ^of  Sicily  was  reduced  by  the  Romans  to  the position  of  a corn  granarj^  for  Rome.  Notwithstanding  the annexation  of  the  first  dominions  of  the  Senafus  Pop^tlusq■ne Romanns,  the  Roman  state  remained  for  a while  a state  of peasants.  It  w’as  the  peasant  armies  of  Rome  that  vanquished the  Phoenicians  and  it  was  the  same  peasants  who conquered  the  East.  The  story  of  the  Eastern  conquests  has already  been  told.
 
 What  were  the  economic  results  of  Rome’s  victories  over Carthage  and  the  Eastern  states  ? We  must  bear  in  mind that  these  victories  w-ere  victories  at  once  of  the  Roman  state, that  is,  the  peasant  population,  and  of  the  military  and  political leaders  of  the  state,  who  were  members  of  the  ruling  hereditary aristocracy  of  Rome,  the  Roman  senate.  Being  an  achievement of  the  state,  the  victories  meant  for  the  state  as  such an  enormous  and  steady  increase  in  wealth.  Besides  acquiring immense  sums  of  coined  money  and  masses  of  precious  objects in  gold  and  silver,  Rome  became  a large  landowner.  V ast  tracts of  arable  and  pasture  land,  forests,  fisheries  on  lakes  and  rivers, mines,  and  quarries,  both  in  Italy  and  in  the  former  dominions of  Carthage  which  were  now  Roman  provinces,  became  the property  of  the  state.  The  arable  land,  which  accumulated gradually,  was  mostly  divided  among  Roman  citizens,  who w'ere  planted  out  in  new  peasant  settlements.  Nevertheless, the  increase  in  the  number  of  Roman  and  Latin  citizens did  not  Iceep  pace  with  the  increase  of  the  ager  Romanus, even  in  Italy,  especially  after  the  Gallic  and  the  Punic  wars.
@@ -1044,7 +1085,8 @@ On  the  other  hand,  there  were  now  splendid  opportunities for  selling  t
 Gaul,  Spain,  Africa  on  the  one  hand,  and  the  North  and  the Danube  provinces  on  the  other.  After  the  second  Punic  war Carthage  w'as  no  longer  the  leading  commercial  power  in  the West.  Her  activity  was  confined  to  the  improvement  of  her agriculture,  especially  to  extensive  gardening  and  the  culture of  the  vine  and  olive.“  The  heritage  of  Carthage  passed  to her  ancient  rivals,  the  Greeks  of  Sicily  and  of  South  Italy, now  the  faithful  allies  of  Rome.  The  Eastern  part  of  the Greek  world,  which  was  then  suffering  gradual  economic decay,  had  no  share  in  it.  The  destruction  of  Carthage  completely and  finally  eliminated  the  Punic  city  as  a commercial and  economic  power.  There  is  no  doubt  that  it  was  the Italian  capitalists  and  landowners,  led  by  Cato,  who  insisted on  the  destruction  of  the  city.  They  were  now  large  producers of  wine  and  olive-oil,  and  they  had  every  reason  for endeavouring  to  get  rid  of  a dangerous  rival  and  to  transform her  territory  from  a land  of  gardens,  vineyards,  and  olivegroves  into  one  of  vast  cornfields.^®
 
 We  must  not  underestimate  the  importance  of  the  Western and  of  the  Northern  markets  and  their  purchasing  powes.
-Gaul  was  a rich  country,  very  eager  to  buy  wine  and  oliveoil  and  manufactured  goods,  which  the  Greek  cities  of  Gaul and  (in  the  last  quarter  of  the  second  century)  that  part  of the  country  which  was  occupied  by  the  Romans  <hd  not produce  in  sufiftcient  quantities.  In  Spain  and  Britain  the conditions  of  life  were  almost  the  same  as  in  Gaul,  The ruling  class  in  Britain  and  in  part  of  Spain  belonged  to same  CStic  stock.  The  Ibman  portion  of  the  Spanish peninsula  had  been  accustomed  for  centuries  to  Gre^  and Phoenician  imports.  Even  Germany  and  the  Danube  lands became  gradually  acquainted  with  the  products  of  Greco-Italian  economic  activity.^
+Gaul  was  a rich  country,  very  eager  to  buy  wine  and  oliveoil  and  manufactured  goods,  which  the  Greek  cities  of  Gaul and  (in  the  last  quarter  of  the  second  century)  that  part  of the  country  which  was  occupied  by  the  Romans  <hd  not produce  in  sufiftcient  quantities.  In  Spain  and  Britain  the conditions  of  life  were  almost  the  same  as  in  Gaul,  The ruling  class  in  Britain  and  in  part  of  Spain  belonged  to same  CStic  stock.  The  Ibman  portion  of  the  Spanish peninsula  had  been  accustomed  for  centuries  to  Gre^  and Phoenician  imports.  Even  Germany  and  the  Danube  lands became  gradually  acquainted  with  the  products  of  Greco-
+Italian  economic  activity.^
 
 The  developments  we  have  described,  which  took  place  in
 
@@ -1070,15 +1112,18 @@ fhic  political  ideals  mostly  coincided
 
 anstocracy.  Like  the  members  of tha.t  dass,  they  generally  invested  their  money  in  Italian  lands which  were  chiefly  cultivated  as  vineyards  and  olive-grove<^ or  used  as  pasture  lands.  Hence  the  tacit  support  which hey  gave  to  the  ruthless  policy  of  Rome  towards  Carthage and  to  such  measures  of  the  senate  as  the  prohibition  of
 
-Rom?i7”*T\^”+u^®  newly  acquired  western  produces  of Rome.  Like  the  senators  and  the  Roman  knights  they
+Rom?i7”*T\^”+u^®  newly  acquired  western  produces  of
+Rome.  Like  the  senators  and  the  Roman  knights  they
 
-ana  Asia  Mmor.  Hence  they  supported  the  poliev  nf Ae  senate  m the  East.  They  had,  too,  a large  S in the  financid  and  economic  exploitation  of  the  provinces  in general,  and  were  therefore  staunch  supporters  of  the  g-overn ment  when  it  took  the  first  steps  on  the  path  of  imperialism.
+ana  Asia  Mmor.  Hence  they  supported  the  poliev  nf
+Ae  senate  m the  East.  They  had,  too,  a large  S in the  financid  and  economic  exploitation  of  the  provinces  in general,  and  were  therefore  staunch  supporters  of  the  g-overn ment  when  it  took  the  first  steps  on  the  path  of  imperialism.
 
 I
 
 Italy  and  the  Civil  War  23
 
-The  growing  enrichment  of  the  two  upper  classes  of Roman  citizens  and  of  the  Italian  bourgeoisie  had  a profound influence  on  the  political,  social,  and  economic  life of  the  Roman  state.  The  investment  of  large  capital  in vine  and  olive  land  increased  the  value  of  land  in  many regions  of  Italy  and  induced  many  a peasant  to  sell  his holding  and  either  to  settle  in  the  cities  or  emigrate  to  the provinces.  The  peasant  population  in  the  districts  which were  suitable  for  planting  with  vines  and  olive-trees,  or for  cattle-breeding  on  capitalistic  lines,  gradually  decreased.
+The  growing  enrichment  of  the  two  upper  classes  of
+Roman  citizens  and  of  the  Italian  bourgeoisie  had  a profound influence  on  the  political,  social,  and  economic  life of  the  Roman  state.  The  investment  of  large  capital  in vine  and  olive  land  increased  the  value  of  land  in  many regions  of  Italy  and  induced  many  a peasant  to  sell  his holding  and  either  to  settle  in  the  cities  or  emigrate  to  the provinces.  The  peasant  population  in  the  districts  which were  suitable  for  planting  with  vines  and  olive-trees,  or for  cattle-breeding  on  capitalistic  lines,  gradually  decreased.
 
 » The  never-ending  wars  which  were  carried  on  by  the  Roman senate  after  the  defeat  of  Hannibal  weakened  the  economic strength  of  the  Italian  peasants.  This  was  one  main  reason why  capital  got  hold  of  large  tracts  of  land  not  only  in  Southern but  also  in  Central  Italy,  the  stronghold  of  the  Italian peasantry,  and  why  a large  part  of  the  peasant  population  of Central  Italy  was  transformed  from  landowners  into  tenants, tilling  the  estates  of  Roman  and  municipal  capitalists.  In Etruria  the  evil  was  widely  spread  as  early  as  the  first  half  of the  second  century.  This  special  case  may  be  explained  by the  peculiar  conditions  which  prevailed  there.  From  remote antiquity  Etruria  had  been  a land  of  large  estates  and  of huge  masses  of  serfs.“
 
@@ -1102,12 +1147,15 @@ The  main  issue  of  the  struggle — the  land  question — was, however,  s
 
 I Italy  and  the  Civil  War  25
 
-vastation  on  Central  Italy  and  particularly  on  the  flourishing lands  occupied  by  the  North-Samnite  tribes.  It  ended  in a compromise.  The  allies  gave  up  their  scheme  of  a new Italian  federal  state,  the  Romans  granted  the  franchise practically  to  all  the  citizens  of  the  allied  cities.  The  claims of  the  allies  could  not  be  disregarded,  lest  the  Italo-Roman state  should  cease  to  exist.^^
+vastation  on  Central  Italy  and  particularly  on  the  flourishing lands  occupied  by  the  North-Samnite  tribes.  It  ended  in a compromise.  The  allies  gave  up  their  scheme  of  a new
+Italian  federal  state,  the  Romans  granted  the  franchise practically  to  all  the  citizens  of  the  allied  cities.  The  claims of  the  allies  could  not  be  disregarded,  lest  the  Italo-Roman state  should  cease  to  exist.^^
 
-After  this  episode  the  main  struggle  was  resumed  on a larger  scale.  The  incorporation  of  the  Italians  in  the Roman  citizen  body  swelled  the  numbers  of  the  discontented, among  whom  the  landless  proletariate  bulked  largely ; almost  all  of  them  were  ready  to  take  an  active  part  in the  contest.  On  the  other  side,  the  municipal  bourgeoisie strengthened  the  ranks  of  the  supporters  of  the  existing order.  Not  only  was  the  struggle  enlarged  and  complicated by  the  new  participants,  but  its  aspect  changed  almost completely.  When  the  dangerous  invasion  of  some  Celto-Germanic  tribes  into  Italy,  shortly  before  the  ‘ Social’  war, and  the  ‘ Social  ’ war  itself  had  shown  the  impossibility  of adhering  to  the  principle  of  enrolling  in  the  army  Roman landowners  only,  the  character  of  the  Roman  army  and  its social  composition  gradually  underwent  a radical  alteration.
+After  this  episode  the  main  struggle  was  resumed  on a larger  scale.  The  incorporation  of  the  Italians  in  the Roman  citizen  body  swelled  the  numbers  of  the  discontented, among  whom  the  landless  proletariate  bulked  largely ; almost  all  of  them  were  ready  to  take  an  active  part  in the  contest.  On  the  other  side,  the  municipal  bourgeoisie strengthened  the  ranks  of  the  supporters  of  the  existing order.  Not  only  was  the  struggle  enlarged  and  complicated by  the  new  participants,  but  its  aspect  changed  almost completely.  When  the  dangerous  invasion  of  some  Celto-
+Germanic  tribes  into  Italy,  shortly  before  the  ‘ Social’  war, and  the  ‘ Social  ’ war  itself  had  shown  the  impossibility  of adhering  to  the  principle  of  enrolling  in  the  army  Roman landowners  only,  the  character  of  the  Roman  army  and  its social  composition  gradually  underwent  a radical  alteration.
 After  the  reform  initiated  by  Marius  it  was  no  longer  a militia of  Italian  peasants  but  a more  or  less  professional  longservice  army  of  proletarians  and  poor  peasants.  On  the other  hand,  the  popular  assembly  of  Rome,  which  consisted after  the  ‘ Social  ’ war  of  a ridiculously  small  minority  of the  Roman  citizens,  ceased  to  be  a true  representative  of the  aspirations  of  the  Roman  citizens  and  became  a tool in  the  hands  of  clever  politicians.  Far  more  important  as expressing  the  wishes  of  a large  body  of  Romans,  and  far more  efficient  as  an  instrument  in  the  hands  of  ambitious leaders,  was  the  new  army.
 
-The  new  army  owed  its  origin  not  merely  to  barbarian danger  and  civil  war  but  mainly,  like  the  civil  wars  themselves, to  the  Roman  Empire,  the  Imperium  Romanum,  the Roman  world-state.  Without  such  an  army  the  worldstate  could  not  continue  to  exist;  it  was  bound  to  faU  to pieces.  This  was  shown  by  every  war  that  had  been  conducted by  Rome  between  the  condusion  of  the  great  Oriental wars  and  the  reform  of  Marius.  Such  minor  wars  as  that against  Jugurtha  in  Africa  and  that  against  the  Cdto-Iberians
+The  new  army  owed  its  origin  not  merely  to  barbarian danger  and  civil  war  but  mainly,  like  the  civil  wars  themselves, to  the  Roman  Empire,  the  Imperium  Romanum,  the
+Roman  world-state.  Without  such  an  army  the  worldstate  could  not  continue  to  exist;  it  was  bound  to  faU  to pieces.  This  was  shown  by  every  war  that  had  been  conducted by  Rome  between  the  condusion  of  the  great  Oriental wars  and  the  reform  of  Marius.  Such  minor  wars  as  that against  Jugurtha  in  Africa  and  that  against  the  Cdto-Iberians
 
 26
 
@@ -1145,13 +1193,17 @@ Caesar  perished  at  the  hands  of  a group  of  conspirators before  his  civ
 
 The  ensuing  conflicts  between  the  murderers  of  Caesar on  the  one  side,  and  the  generals  and  the  adopted  son  of Caesar  on  the  other,  show  the  usual  chaotic  character  of
 
-a struggle  for  power.  The  veterans  of  Caesar  supported Antony  and  Octavius  because  they  expected  from  them,  and from  them  only,  the  fulfilment  of  Caesar’s  promises  of  lands and  money.  Some  enthusiasts,  mostly  intellectuals,  who believed  in  the  tyranny  of  Caesar  and  the  blessings  of  liberty, as  represented  by  the  senate  and  the  murderers  of  Caesar, fought  on  the  side  of  Brutus  and  Cassius.  The  rest  who fought  on  either  side  fought  because  they  were  mobilized, because  they  were  promised  land  and  money,  and  because they  believed  that  they  were  fighting  for  the  restoration  of peace  and  order.
+a struggle  for  power.  The  veterans  of  Caesar  supported
+Antony  and  Octavius  because  they  expected  from  them,  and from  them  only,  the  fulfilment  of  Caesar’s  promises  of  lands and  money.  Some  enthusiasts,  mostly  intellectuals,  who believed  in  the  tyranny  of  Caesar  and  the  blessings  of  liberty, as  represented  by  the  senate  and  the  murderers  of  Caesar, fought  on  the  side  of  Brutus  and  Cassius.  The  rest  who fought  on  either  side  fought  because  they  were  mobilized, because  they  were  promised  land  and  money,  and  because they  believed  that  they  were  fighting  for  the  restoration  of peace  and  order.
 
 The  victory  of  Octavius  and  Antony  over  the  murderers did  not  clear  up  the  situation.  Meanwhile  Octavius — after his  adoption  by  Caesar  sometimes  called  Octavianus,  and later  named  - Augustus — endeavoured  gradually  to  create among  the  Italian  .population  the  impression,  dready  used
 
 I ■ Italy  and  the  Civil  JVar  29
 
-as  a means  of  propaganda  by' the  murderers,  that  Caesar’s intention  had  been  to  establish  a pure  monarchy  and  that Antony  was  endeavouring  to  achieve  the  same  aim.  As Octavian  spent  almost  all  his  time  in  Italy,  and  Antony' almost  all  his  time  abroad,  residing  in  the  East,  the  propaganda was  fairly  successful.  The  mistakes  committed  by Antony,  his  liaison  and  later  his  marriage  with  Cleopatra, made  the  rumours  spread  by  Octavian  that  Antony  was intending  to  make  Italy  a province  of  Egypt — ^which  was  of course  nonsense — the  more  credible  to  the  masses  of  the -Roman  citizens  in  Italy.  The  legend  was  confirmed  by Octavian’ s publication  of  the  last  will  and  testament  of Antony,  which  he  was  alleged  to  have  deposited  with  the Vestal  Virgins.  It  is  hard  to  believe  in  the  authenticity of  this  document,  unless  we  assume  that  Antony  was  practically insane.
+as  a means  of  propaganda  by' the  murderers,  that  Caesar’s intention  had  been  to  establish  a pure  monarchy  and  that Antony  was  endeavouring  to  achieve  the  same  aim.  As
+Octavian  spent  almost  all  his  time  in  Italy,  and  Antony' almost  all  his  time  abroad,  residing  in  the  East,  the  propaganda was  fairly  successful.  The  mistakes  committed  by
+Antony,  his  liaison  and  later  his  marriage  with  Cleopatra, made  the  rumours  spread  by  Octavian  that  Antony  was intending  to  make  Italy  a province  of  Egypt — ^which  was  of course  nonsense — the  more  credible  to  the  masses  of  the -Roman  citizens  in  Italy.  The  legend  was  confirmed  by
+Octavian’ s publication  of  the  last  will  and  testament  of Antony,  which  he  was  alleged  to  have  deposited  with  the Vestal  Virgins.  It  is  hard  to  believe  in  the  authenticity of  this  document,  unless  we  assume  that  Antony  was  practically insane.
 
 The  Roman  citizens,  however,  were  alarmed  'by  the prospect  of  losing  their  privileges  and  of  being  submerged by  the  population  of  the  provinces.  Accordingly,  in  the contest  between  Octavian  and  Antony  the  citizens  of  Rome, especially  the  powerful  city  bourgeoisie  all  over  Italy  and even  the  majority  of  the  higher  classes,  the  senators  and knights,  were  ready  to  support  Octavian  against  Antony, and  that  not  merely  for  the  sake  of  getting  land  and  money.
 The  battle  of  Actium  was  the  first  battle  in  the  civil  wars which  was  won,  not  by  the  armed  proletariate  fighting  for its  own  material  profit,  but  by  the  mass  of  the  Italian  citizens, inspired  by  the  idea  that  they  were  struggling  for  the  existence of  the  Roman  state  and  liberty  against  Oriental  barbarism and  slavery.  Octavian  fought  his  last  battle  in  the civil  w'ar,  not  as  a revolutionary  leader  fighting  for  personal power,  but  as  a champion  of  Roman  ideas,  a champion  of the  Roman  past  and  the  Roman  future.  He  fought  for  them against  the  spectre  of  an  Oriental  kingship.  If  the  power  of Octavian,  won  by  the  battle  of  Actium,  was  to  endure,  it was  essential  for  him  never  to  forget  how  and  why  he  had  beati victorious  at  Actium.  ,*
@@ -1162,7 +1214,8 @@ CHAP.
 
 30  , Italy  and  the  Civil  War
 
-terrorism,  many  both  rich  and  poor  were  deprived  of  their possessmns,  which  were  sold  by  the  leaders  to  fill  their  emptv treasuries  or  divided  among  the  victorious  soldiers,  the VCTerans  of  the  revolutionary  armies.  The  economic  conditions were  thoroughly  unstable.  Nobody  knew  precisely what  would  happen  to  him.,  to-morrow.  Psychologically, Italy  was  completely  unbalanced  and  wanted  one  thing  and one  thing  only — ^peace.
+terrorism,  many  both  rich  and  poor  were  deprived  of  their possessmns,  which  were  sold  by  the  leaders  to  fill  their  emptv treasuries  or  divided  among  the  victorious  soldiers,  the VCTerans  of  the  revolutionary  armies.  The  economic  conditions were  thoroughly  unstable.  Nobody  knew  precisely what  would  happen  to  him.,  to-morrow.  Psychologically,
+Italy  was  completely  unbalanced  and  wanted  one  thing  and one  thing  only — ^peace.
 
 The  strength  of  this  craving  for  peace  is  shown,  for instance,  by  the  early  poems  of  Horace  and  Vergil.  It  is  very instructive  to  follow  ^ has  often  been  done,  the  psycho-.
 
@@ -1178,7 +1231,8 @@ itfe  Sf  thT?iT“T^  of  tto  social  a«d  e^onSc
 
 le  qt  the  past.  The  same  gorgeous  villas  with  their  marble
 
-porticoes  surrounded  by  shady  parks,  gleamed  on  the  hills md  on  the  sea-shore,  m Latium,  in  Etruria,  in  Campania The  same  naodel  farms,  run  on  capitalistic  lines  and  organized on  HeUemstic  patterns  with  a dense  slave-population  which worked  in  the  vineyards,  the  olive-gro^esnhe  ^
+porticoes  surrounded  by  shady  parks,  gleamed  on  the  hills md  on  the  sea-shore,  m Latium,  in  Etruria,  in  Campania
+The  same  naodel  farms,  run  on  capitalistic  lines  and  organized on  HeUemstic  patterns  with  a dense  slave-population  which worked  in  the  vineyards,  the  olive-gro^esnhe  ^
 
 I Italy  and  the  Civil  IV ar  3 1
 
@@ -1200,9 +1254,11 @@ period.  '
 
 The  monument  has  i
 
-Eurysaces  was  to  remind  the  sjiectator  of“Ms  traL SwyysdciSj . ^tstoYis^  ft
+Eurysaces  was  to  remind  the  sjiectator  of“Ms  traL
+SwyysdciSj . ^tstoYis^  ft
 
-D'essau,' J.  1!  S, of  ins  wife,  CIL.,  i.  1016 Ms  friends,  CIL.,  L 1017 monument  of  Marcus  VerghiusE'ur^'ac^'Lw' = ^ apparitor  i^ttend^nt  oil  ma^S^^  Th?bLtmUeTs''SMh' here  from  the  drawings  of  the  Mon.  Ant  reliefs,  which  £
+D'essau,' J.  1!  S, of  ins  wife,  CIL.,  i.  1016
+Ms  friends,  CIL.,  L 1017 monument  of  Marcus  VerghiusE'ur^'ac^'Lw' = ^ apparitor  i^ttend^nt  oil  ma^S^^  Th?bLtmUeTs''SMh' here  from  the  drawings  of  the  Mon.  Ant  reliefs,  which  £
 
 bakery  trade:  the  first  is  that  of the  third  kneading,  the  fourth delivery  of  the  bread  to  the  1 tractor  (I).  Itisat^^:„'  ' or  early  Imperial  period,  i both  slave  and  free,  were  eng
 
@@ -1216,9 +1272,11 @@ II,  tab.  58.  Late  Republican  or  early  Augustan
 
 a |)eculiar  form,  not  to  explain.  The  idea  of
 
-''''  both  by  the  lonm  of  tie The  same  inscriptioo  is monimenium  Mmc&i  VergiM ^ See  CiL.,
+''''  both  by  the  lonm  of  tie
+The  same  inscriptioo  is monimenium  Mmc&i  VergiM ^ See  CiL.,
 
-7400  eg.  the  funeral  inscription ■d  of  one  of This  is  the
+7400  eg.  the  funeral  inscription ■d  of  one  of
+This  is  the
 
 ae monument : E$t  hoc  .
 
@@ -1330,14 +1388,18 @@ conditions  contributed  very  largely  not  only  to  make  this business  a mo
 
 II
 
-AUGUSTUS  AND  THE  POLICY  OF  RESTORATION AND  RECONSTRUCTION
+AUGUSTUS  AND  THE  POLICY  OF  RESTORATION
+AND  RECONSTRUCTION
 
-There  is  a wide  divergence  of  opinion  among  modernr scholars  about  the  character  and  the  significance  of  the activity  of  Augustus.  Beyond  doubt  he  was  a great  man, and  the  constitution  which  he  gave  to  the  Roman  state went  on  developing  for  at  least  two  centuries  on  the  lines which  he  had  originally  laid  down.  Beyond  doubt,  also, with  him  there  begins  a new  era  in  the  history  of  the  ancient world,  an  era  which  we  are  wont  to  call  the  age  of  the Roman  Empire — ^inadequately,  to  be  sure,  for  the  Roman Empire  {Imperium  Romanum)  existed  long  before  Augustus.
-On  these  points  all  modern  scholars  are  in  complete  agreement. But  as  soon  as  we  endeavour  to  define  more closely  the  character  of  what  we  call  the  reforms  of Augustus,  the  divergences  begin,  and  they  seem  to  be  irreconcilable. Some  scholars  insist  on  the  point  that  the  work of  Augustus  was  a work  of  restoration  and  of  restoration only,  that  his  main  object  was  to  bring  back  the  ancient  Roman state.  Others  claim  for  Augustus  the  title  of  a revolutionary reformer,  who  succeeded  in  creating  under  the  cover  of certain  ancient  formulae  a brand-new  constitution,  a purely monarchical  rule  by  the  chief  of  the  Roman  army.  Others again  take  up  an  intermediate  position.^
+There  is  a wide  divergence  of  opinion  among  modernr scholars  about  the  character  and  the  significance  of  the activity  of  Augustus.  Beyond  doubt  he  was  a great  man, and  the  constitution  which  he  gave  to  the  Roman  state went  on  developing  for  at  least  two  centuries  on  the  lines which  he  had  originally  laid  down.  Beyond  doubt,  also, with  him  there  begins  a new  era  in  the  history  of  the  ancient world,  an  era  which  we  are  wont  to  call  the  age  of  the Roman  Empire — ^inadequately,  to  be  sure,  for  the  Roman
+Empire  {Imperium  Romanum)  existed  long  before  Augustus.
+On  these  points  all  modern  scholars  are  in  complete  agreement. But  as  soon  as  we  endeavour  to  define  more closely  the  character  of  what  we  call  the  reforms  of
+Augustus,  the  divergences  begin,  and  they  seem  to  be  irreconcilable. Some  scholars  insist  on  the  point  that  the  work of  Augustus  was  a work  of  restoration  and  of  restoration only,  that  his  main  object  was  to  bring  back  the  ancient  Roman state.  Others  claim  for  Augustus  the  title  of  a revolutionary reformer,  who  succeeded  in  creating  under  the  cover  of certain  ancient  formulae  a brand-new  constitution,  a purely monarchical  rule  by  the  chief  of  the  Roman  army.  Others again  take  up  an  intermediate  position.^
 
 I do  not  propose  to  discuss  all  these  theories  in  all  their variations,  but  to  adduce  some  facts  and  to  put  forward  my own  explanation  of  them,  concentrating  attention  on  the social  and  economic  aspects  of  the  question.  It  has  been shown  in  the  last  chapter  that  the  termination  of  Ihe  civil wars  was  imposed  by  the  almost  imanimous  will  of  the population  of  the  Roman  Empire,  especially  its  more  active and  influential  portion,  the  large  masses  of  Roman  citizens in  Italy  and  in  the  provinces.  All  classes  of  this  citizenpopulation  insisted  on  one  main  point,  the  termination  of
 
-V.  STATUE  OF  AUGUSTUS  FROM  PRIMA  PORTA (Rome,  Vatican)
+V.  STATUE  OF  AUGUSTUS  FROM  PRIMA  PORTA
+(Rome,  Vatican)
 
 n The  T^olicy  of  otugustus  39
 
@@ -1370,7 +1432,8 @@ The  political  work  of  Augustus  was,  therefore,  not  a restoration of  wha
 Some  measures  were  taken  to  make  the  army  as  inoffensive as  possible  from  the  political  point  of  view.  The  legions were  stationed  not  in  Italy  but  on  the  frontiers  of  the  Roman state.  In  Italy  there  was  only  a small  body  of  troops,  the praetorian  guard  of  the  emperor.  The  legions  and  the  guard consisted  of  Roman  citizens  only,  and  were  commanded  by officers  who  belonged  exclusively  to  the  two  upper  classes of  Roman  citizens,  the  senatorial  and  equestrian  classes.  The auxiliary  forces*,  which  were  supplied  by  the  provinces,  were regarded  as  iri'egular  troops,  troops  of  the  ' allies  ’ , and  were commanded  by  Roman  officers.  The  fleet,  which  was  stationed in  Italy,  was  manned  by  Roman  citizens  of  the  lowest  class, the  freedmen,  and  by  provincials.  The  freedmen  served also  in  the  seven  regiments  of  the  city  firemen.  Alongside  of the  urban  cohorts  they  acted  as  the  policemen  of  Rome.
 All  these  measures,  however,  were  futile.  As  a matter  of fact,  the  army  was  the  master  of  the  state,  and  in  the  restored Roman  Republic  the  emperor  ruled  wholly  through  the army  and  for  so  long  as  the  army  was  willing  to  keep  him and  to  obey.  An  army  of  professionals,  who  served  for sixteen,  twenty,  or  twenty-five  years  (according  as  they belonged  to  the  praetorian  or  legionary  or  auxiliary  branch of  the  service),  an  army  of  actual  or  prospective  Roman citizens,  actual  or  future  members  of  the  sovereign  Roman people,  could  not  be  easily  eliminated  from  the  political  life of  the  state,  and,  if  it  was  not  eliminated,  it  was  bound  to  be practically  (though  not  constitutionally)  the  decisive  political force.
 
-There  was  no  other  solution  of  the  problem.  If  the Roman  citizens  who  had  won  the  war  for  Augustus  were  to remain  the  ruling  class  in  the  Empire,  they  had  to  fulfil their  first  duty,  the  duty  of  defending  the  state  from  enemies and  of  protecting  their  own  power  within  the  Empire.  The army  had  to  be  permanent,  and  had  to  be  an  army  of  professionals : no  militia  could  defend  the  frontiers  of  the  ■ Roman  state.  The  military  technique  of  that  age  was  too complicated  to  be  learned  in  a short  time.  A short-service army  in  the  Roman  Empire  was  an  impossibility,  as  an efficient  fighting  force  required  many  years  of  assiduous  train-
+There  was  no  other  solution  of  the  problem.  If  the
+Roman  citizens  who  had  won  the  war  for  Augustus  were  to remain  the  ruling  class  in  the  Empire,  they  had  to  fulfil their  first  duty,  the  duty  of  defending  the  state  from  enemies and  of  protecting  their  own  power  within  the  Empire.  The army  had  to  be  permanent,  and  had  to  be  an  army  of  professionals : no  militia  could  defend  the  frontiers  of  the  ■ Roman  state.  The  military  technique  of  that  age  was  too complicated  to  be  learned  in  a short  time.  A short-service army  in  the  Roman  Empire  was  an  impossibility,  as  an efficient  fighting  force  required  many  years  of  assiduous  train-
 
 CHAP.
 
@@ -1381,7 +1444,8 @@ ing.  If  the  army  was  to  be  an  army  of  professionals,  it could  not,  
 In  fact,  however,  the  army  remained  quiet  all  through the  long  period  of  the  rule  of  Augustus,  even  towards  the end  of  his  rule  when  the  serious  complications  on  the  Danube and  on  the  Rhine— the  ‘ revolt  ’ of  the  Pannonians  and  of the  Dalmatians  and  the  ' united  front  ’ of  the  German  tribes — made  military  service  very  dangerous  and  rendered  the  task of  completing  and  increasing  the  legions,  cohorts,  and  alae very  difficult.  Y et,  even  in  these  difficult  times,  when  recourse was  had  to  compulsory  levies,  the  army  was  almost  completely quiet  and  did  not  attempt  to  take  any  part  in  political life.  The  explanation  of  this  fact  is  to  be  found  in  the  character of  its  composition  in  the  time  of  Augustus.
 
 The  army  of  Augustus  was  no  longer  an  army  of  proletarians. Military  service,  especially  in  the  first  years  of Augustus’  reign,  was  comparatively  remunerative  and  not very  perilous.  Efficient  service  meant  advancement,  and advancement  did  not  stop  after  the  service  came  to  its normal  end.  Good  non-commissioned  officers  either  remained in  the  army  on  higher  pay  or  entered  the  ranks  of  civil officials,  personal  agents  of  the  emperor.  Common  soldiers were  sure  to  receive  at  the  close  of  their  service  a parcel of  land  or  a good  bounty  sufficient  to  build  up  a home  and to  raise  a family.  Many  people,  therefore,  even  people  of higher  social  standing,  were  now  wilhng  to  join  the  ranks.
-Moreover,  the  army  did  not  now  consist  exclusively  of Italian-born  men.  After  the  civil  wars  Italy  by  itself  was no  longer  able  to  supply  the  army  with  recruits.^  So  the Romanized  provinces,  and  even  some  parts  of  the  East, came  to  the  rescue  and  furnished  good  and  trustworthy soldiers,  none  of  whom  probably  were  proletarians.  Not  ail of  them  were  Roman  citizens,  but  Augustus  was  ready,  in case  of  need,  to  grant  the  franchise  to  every  recruit  who promised  to  be  a good  soldier  and  who  was  Romanized  enough
+Moreover,  the  army  did  not  now  consist  exclusively  of
+Italian-born  men.  After  the  civil  wars  Italy  by  itself  was no  longer  able  to  supply  the  army  with  recruits.^  So  the Romanized  provinces,  and  even  some  parts  of  the  East, came  to  the  rescue  and  furnished  good  and  trustworthy soldiers,  none  of  whom  probably  were  proletarians.  Not  ail of  them  were  Roman  citizens,  but  Augustus  was  ready,  in case  of  need,  to  grant  the  franchise  to  every  recruit  who promised  to  be  a good  soldier  and  who  was  Romanized  enough
 
 II  'The  ToUcy  of  tAugtistus  43
 
@@ -1429,9 +1493,11 @@ FLORENCE  (Uffizi).  Found  at  Rome  in  1568.  Generally  regarded as  one  of
 
 The  bas-relief  is  a beautiful  illustration  of  the  most  cherished ideas  of  Augustus.  In  the  centre  is  Terra  Mater,  with  fruit  in  her lap  and  two  children  on  her  knees,  seated  on  a rock  surrounded  by flowers  and  ears  of  corn.  She  is  the  Tellus  of  the  Carmen  Saeculare of  Horace  (29  ff.)  :
 
-Fertilis  frugum  pecorisque  Tellus Spicea  donet  Cererem  corona  *
+Fertilis  frugum  pecorisque  Tellus
+Spicea  donet  Cererem  corona  *
 
-Nutriant  fetus  et  aquae  saiubres Et  lovis  aurae.
+Nutriant  fetus  et  aquae  saiubres
+Et  lovis  aurae.
 
 The  two  animals  at  the  feet  of  Terra  Mater  represent  agriculture (the  bull)  and  grazing  (the  sheep).  The  two  figures  to  left  and right  seated,  the  one  on  a swan  and  the  other  on  a sea-dragon,  are personifications  of  the  rivers  and  the  sea,  or  the  air  and  the  water,  or perhaps  the  Aurae  of  whom  Horace  speaks.  I take  them  to  be  a combination  of  the  first  and  the  last : the  beautiful  A urae  gently blowing  over  the  sea  and  the  rivers.  Cp.  the  similar  figures  on  the armour  of  the  statue  of  Augustus  (pi.  V)  and  on  the  patera  of  Aquileia (pi.  XII,  I).  .
 
@@ -1479,11 +1545,14 @@ CHAP.
 
 on  in  the  provinces  was  known  to  the  emperor  through  his personal  agents,  the  procurators,  who  managed  his  private financial  business  in  the  senatorial  provinces  and  collected  the taxes  in  the  others.’
 
-In  their  internal  affairs  the  cities  of  the  Eastern  provinces (with  the  exception  of  Egypt)  remained  as  independent  as before,  and  perhaps  became  more  independent  than  they had  ever  been.  No  attempt  was  made  by  Augustus  to  effect any  change  in  the  social  conditions  which  prevailed  in  these provinces,  most  of  which  were  aggregates  of  Greek  and Hellenized  cities.  The  city  administration  with  its  magistrates and  its  council  {jSovXi})  was  such  a 'good  medium for  reaching  the  masses  of  the  population  that  a change  in the  system  would  have  been  a foolish  attempt  to  divert the  course  of  natural  evolution.
+In  their  internal  affairs  the  cities  of  the  Eastern  provinces (with  the  exception  of  Egypt)  remained  as  independent  as before,  and  perhaps  became  more  independent  than  they had  ever  been.  No  attempt  was  made  by  Augustus  to  effect any  change  in  the  social  conditions  which  prevailed  in  these provinces,  most  of  which  were  aggregates  of  Greek  and
+Hellenized  cities.  The  city  administration  with  its  magistrates and  its  council  {jSovXi})  was  such  a 'good  medium for  reaching  the  masses  of  the  population  that  a change  in the  system  would  have  been  a foolish  attempt  to  divert the  course  of  natural  evolution.
 
 In  the  time  of  Augustus  the  cities  of  the  Greek  East  never dreamed  of  the  possibility  of  regaining  the  ancient  liberty of  the  city-state.  They  acquiesced  in  the  fact  that  their political  liberty  was  gone  for  ever.  They  were  glad  to  retain their  local  self-government.  The  Roman  government  on its  side  desired  quiet  and  order  to  prevail  in  the  cities.  The age  of  social  and  political  revolutions  was  past.  The  best guarantee  for  the  stability  of  internal  conditions  in  the cities  was  the  rule  of  the  wealthiest  citizens.  The  protection of  this  social  class  had  been  the  traditional  policy  of  the Romans  ever  since  they  had  appeared  in  the  East,  and  it was  the  policy  of  Augustus  also.
 
-The  only  new  feature,  if  new  it  was,  discernible  in Augustus’  policy  towards  the  Eastern  provinces  was  the  fresh impetus  given  to  the  movement  initiated  by  some  of  the Hellenistic  rulers,  which  aimed  at  the  rapid  transformation of  cityless  territories  into  regular  city-states.  All  over  the East  Augustus  faithfully  followed  the  policy  of  Pompey, Caesar,  and  Antony  as  against  that  of  the  senate,  creating new  city-states  out  of  villages,  hamlets,  and  temple  territories. The  Roman  Empire  was  to  become  a commonwealth of  self-governing  cities.®  Exception  was  made  onfy  in  the case  of  Egypt,  with  its  immemorial  organization,  so  different and  so  far  removed  from  the  system  of  a Greek  city-state.®
+The  only  new  feature,  if  new  it  was,  discernible  in
+Augustus’  policy  towards  the  Eastern  provinces  was  the  fresh impetus  given  to  the  movement  initiated  by  some  of  the Hellenistic  rulers,  which  aimed  at  the  rapid  transformation of  cityless  territories  into  regular  city-states.  All  over  the East  Augustus  faithfully  followed  the  policy  of  Pompey,
+Caesar,  and  Antony  as  against  that  of  the  senate,  creating new  city-states  out  of  villages,  hamlets,  and  temple  territories. The  Roman  Empire  was  to  become  a commonwealth of  self-governing  cities.®  Exception  was  made  onfy  in  the case  of  Egypt,  with  its  immemorial  organization,  so  different and  so  far  removed  from  the  system  of  a Greek  city-state.®
 
 The  same  principle  of  policy  was  applied  by  Augustus  to the  West — to  Gaul,  Spain,  and  Africa.  Not  satisfied  with creating  new  colonies  of  Roman  citizens,  he  endeavoured  to
 
@@ -1517,7 +1586,9 @@ T'he  Policy  of  ^Augustus  5 3
 
 One  part  only  of  this  task  was  carried  through,  the  pacification of  the  lands  south  of  the  Danube,  and  that  after  a long  and bloody  fight  against  the  Pannonians  and  the  Dalmatians.
 The  second  part  of  the  task,  the  advance  of  the  Roman frontier  to  the  Elbe,  was  not  successfully  accomplished.
-The  defeat  of  Varus  in  Germany,  a disastrous  but  not  fatal reverse,  drove  Augustus  to  abandon  the  idea  of  adding Germany  to  the  Romanized  provinces.  We  must  bear  in mind  that  the  disaster  happened  in  the  second  half  of  his reign,  when  he  was  already  old.  The  decisive  step  in  the relations  between  Rome  and  Germany  was  taken  not  by Augustus  but  by  his  stepson  and  successor  Tiberius,
+The  defeat  of  Varus  in  Germany,  a disastrous  but  not  fatal reverse,  drove  Augustus  to  abandon  the  idea  of  adding
+Germany  to  the  Romanized  provinces.  We  must  bear  in mind  that  the  disaster  happened  in  the  second  half  of  his reign,  when  he  was  already  old.  The  decisive  step  in  the relations  between  Rome  and  Germany  was  taken  not  by
+Augustus  but  by  his  stepson  and  successor  Tiberius,
 
 In  the  East  no  important  military  effort  was  made  to  redeem the  shame  of  Crassus’  defeat  by  the  Parthians.  To  satisfy  public opinion,  the  Parthians  were  threatened  with  the  prospect of  a serious  war  and  agreed  to  restore  to  Rome  the  captured standards.  The  same  aim  was  pursued  in  the  expedition  of Augustus’  grandson,  Gaius  Caesar,  against  Armenia.  The principal  factors  in  the  extension  and  consolidation  of  Roman influence  in  the  East  were  diplomacy  and  trade.  But  they were  supported  by  strong  military  forces  and  by  a strenuous military  activity.  An  identical  policy  was  followed  in  Egypt and  Arabia  and  in  Northern  Africa.  The  Arabian  expedition of  Aelius  Gallus  was  not  a complete  success,  but  at  any  rate it  secured  good  harbours  for  Roman  traders  on  their  way from  Egypt  to  the  ports  of  India.^^
 
@@ -1628,7 +1699,8 @@ A gorgeous  villa  built  on  the  shore  of  the  sea,  ■ probably  in Campan
 The  villa,  with  beautiful  porticoes  in  front,  foilo’ws  the  sinuous line  of  the  shore.  Behind  are  other  buildings  and  a park.
 
 2.  PART  OF  THE  MURAL  DECORATION  OF  THE
-TABLINILM  OF  THE  HOUSE  OF  LUCRETIUS  FRONTO  AT POMPEII,  Pompeii.  My  article  in  Jahrb.  d,  d.  arch.  Inst.,  19 {1904),  pp.  103  ff.,  pi.  VI,  I.
+TABLINILM  OF  THE  HOUSE  OF  LUCRETIUS  FRONTO  AT
+POMPEII,  Pompeii.  My  article  in  Jahrb.  d,  d.  arch.  Inst.,  19 {1904),  pp.  103  ff.,  pi.  VI,  I.
 
 Another  villa  near  the  sea.  The  porticoes  and  the  quay,  which seems  here  to  be  treated  like  a lawn,  are  of  the  same  type.  Behind the  porticoes  is  seen  a series  of  separate  buildings,  scattered among  the  old  trees  of  a fine  park.  The  background  is  occupied, by  pleasant  hills  of  no  great  .height.
 
@@ -1692,7 +1764,8 @@ The  latifundium  of  Campania  was  certainly  a combination of  many  fundi  a
 
 DESCRIPTION  OF  PLATE  X
 
-1-9.  IRON  AGRICULTURAL  IMPLEMENTS  FROM POMPEII.  Foiinci  in  the  large  villa  of  L.  Flelins  Fifjrtis  (usually called  that  of  P.  Faiinius  Synistor,  but  see  M.  Della  Corte  in NeapoUs,  ii,  p.  172)  near  Boscoreale.  Field  Museum  of Natural  History  at  Chicago.  H.  F.  Con,  Antiquities  from Boscoreale  in  the  Field  Museum  of  Natural  History  (Field Museum  Public.,  152,  Anthr.  Ser,,  7,  4),  1912,  pp.  210  ff.,  and pis.  CLXIII-CLXVI ; compare  the  similar  implements found  in  the  famous  villa  of  Boscoreale,  Mon.  Ant.,  1897, pp.  436-440.  Large  quantities  of  such  implements  are  to  be seen  in  the  Museum  of  Naples.
+1-9.  IRON  AGRICULTURAL  IMPLEMENTS  FROM POMPEII.  Foiinci  in  the  large  villa  of  L.  Flelins  Fifjrtis  (usually called  that  of  P.  Faiinius  Synistor,  but  see  M.  Della  Corte  in NeapoUs,  ii,  p.  172)  near  Boscoreale.  Field  Museum  of
+Natural  History  at  Chicago.  H.  F.  Con,  Antiquities  from Boscoreale  in  the  Field  Museum  of  Natural  History  (Field Museum  Public.,  152,  Anthr.  Ser,,  7,  4),  1912,  pp.  210  ff.,  and pis.  CLXIII-CLXVI ; compare  the  similar  implements found  in  the  famous  villa  of  Boscoreale,  Mon.  Ant.,  1897, pp.  436-440.  Large  quantities  of  such  implements  are  to  be seen  in  the  Museum  of  Naples.
 
 (1)  Hoe  of  the  usual  Roman  shape.
 
@@ -1711,7 +1784,8 @@ DESCRIPTION  OF  PLATE  X
 (8)  Spud.
 
 Most  of  these  are  typical  instruments  used  in  the  vineyards.
-Some  of  them  still  retain  their  old  shape  both  in  Italy  and  in France.  I Ixave  seen  many  of  them  recently,  for  example,  in Burgundy.  A shop  full  of  such  instruments  is  one  of  the newest  discoveries  at  Pompeii.  The  owner  was  a certain Jucundianus.  In  his  shop  were  found  falces  stramentariae, serae,  compedes,  falces  vinifariae,  chains,  and  other  implements not  for  agricultural  but  for  domestic  use  (M.  Della  Corte,  in Riv,  Indo-Greco-Italica,  y (1923),  p.  113).  Close  by  was  the shop  of  another  faber  ferrarius  (M.  Delia  Corte,  ibid.,  p.  115).
+Some  of  them  still  retain  their  old  shape  both  in  Italy  and  in France.  I Ixave  seen  many  of  them  recently,  for  example,  in Burgundy.  A shop  full  of  such  instruments  is  one  of  the newest  discoveries  at  Pompeii.  The  owner  was  a certain
+Jucundianus.  In  his  shop  were  found  falces  stramentariae, serae,  compedes,  falces  vinifariae,  chains,  and  other  implements not  for  agricultural  but  for  domestic  use  (M.  Della  Corte,  in Riv,  Indo-Greco-Italica,  y (1923),  p.  113).  Close  by  was  the shop  of  another  faber  ferrarius  (M.  Delia  Corte,  ibid.,  p.  115).
 
 11
 
@@ -1731,18 +1805,21 @@ Commerce  with  neighbours  and  with  far  distant  lands,
 66  The  Policy  of  tAugustus  chap.
 
 like  China  and  India,  played  no  very  important  part  in  the economic  life  of  the  early  Empire.  This  type  of  commerce struck  the  imagination  of  contemporaries  as  it  strikes  that  of some  modern  scholars,  and  both  of  them  have  exaggerated its  importance.  Even  tin  came  chiefly  from  Spain  and  not from  Britain.  Moreover,  bronze,  for  the  manufacture  of which  tin  was  used,  had  no  longer  such  importance  in  the  life of  the  Roman  Empire  as  it  had  had  in  the  Hellenistic  period.
-From  Germany  came  amber,  some  furs,  and  slaves.  South Russia  still  supplied  Greece  with  corn  and  exported  a certain amount  of  hemp,  furs,  wax,  and  perhaps  honey.  Some  gold may  have  come  from  the  Ural  mountains!  The  Bedouins of  the  Sahara  may  have  exported  dates  and  large  numbers of  negro  slaves.  More  important  was  the  trade  of  Eg3^t  with Central  Africa : ivory,  certain  kinds  of  precious  wood,  gold, aromatic  substances,  condiments  of  different  kinds,  were  the chief  articles.  The  same  type  of  trade  developed  with  Arabia.
+From  Germany  came  amber,  some  furs,  and  slaves.  South
+Russia  still  supplied  Greece  with  corn  and  exported  a certain amount  of  hemp,  furs,  wax,  and  perhaps  honey.  Some  gold may  have  come  from  the  Ural  mountains!  The  Bedouins of  the  Sahara  may  have  exported  dates  and  large  numbers of  negro  slaves.  More  important  was  the  trade  of  Eg3^t  with Central  Africa : ivory,  certain  kinds  of  precious  wood,  gold, aromatic  substances,  condiments  of  different  kinds,  were  the chief  articles.  The  same  type  of  trade  developed  with  Arabia.
 A special  military  expedition  was  sent  thither  by  Augustus to  secure  for  Rome  some  of  the  most  important  harbours in  the  south  of  the  peninsula.  The  chief  exports  here  were  aromatic goods,  condiments,  precious  stones,  and  camels.  A similar  trade  in  luxuries  went  on  between  India  and  Egypt and  between  India  and  China  (silk)  and  Syria.
 
 The  articles  bought  in  foreign  lands  were  paid  for  in  the North  almost  entirely  by  the  export  of  oil  and  wine  and manufactured  goods.  The  goods  of  the  East  were  paid  for, without  doubt,  partly  with  silver  and  gold  coins,  as  Pliny says,  but  mostly  by  goods  produced  in  the  Empire,  especially in  Alexandria.  Taken  all  together,  the  foreign  trade  was almost  wholly  a trade  in  luxuries  and  had  no  real  importance for  the  economic  life  of  the  Empire.^^ '
 
-Of  far  greater  moment  wbs  the  internal  trade  of  the Empire,  the  trade  of  Italy  with  the  provinces  and  of  the provinces  with  each  other.®®  As  in  the  Hellenistic  period, it  was  mostly  a trade  in  products  of  prime  necessity.  Corn was  imported  and  exported  in  large  masses.  Jtaly  was unable  to  live  on  the  corn  which  she  produced.  The  same is  certainly  true  of  Greece  and  the  Greek  islands,  not  of Sicily,  though  Sicily  seems  to  have  become  to  a large  extent a land  of  pastures  and  vineyards,  of  olive  groves  and orchards.®®  Many  commercial  and  industrial  cities  of  the coast  preferred  to  receive  their  corn  by  sea  rather  than  pay
+Of  far  greater  moment  wbs  the  internal  trade  of  the
+Empire,  the  trade  of  Italy  with  the  provinces  and  of  the provinces  with  each  other.®®  As  in  the  Hellenistic  period, it  was  mostly  a trade  in  products  of  prime  necessity.  Corn was  imported  and  exported  in  large  masses.  Jtaly  was unable  to  live  on  the  corn  which  she  produced.  The  same is  certainly  true  of  Greece  and  the  Greek  islands,  not  of Sicily,  though  Sicily  seems  to  have  become  to  a large  extent a land  of  pastures  and  vineyards,  of  olive  groves  and orchards.®®  Many  commercial  and  industrial  cities  of  the coast  preferred  to  receive  their  corn  by  sea  rather  than  pay
 
 II.
 
 l:he  T^olicy  of  ^Augustus  67
 
-the  heavy  cost  of  transportation  by  land.  Lumber  was  undoubtedly exported  and  imported  in  great  quantities  for  shipbuilding. The  famous  boat  of  Catullus  was  built  of  the  timber of  Mount  Ida  in  Asia  Minor.  Wax,  hemp,  pitch,  and  tar could  not  be  produced  in  large  quantities  everywhere,  and they  were  required  by  all  the  shipbuilding  provinces  for sea-going  and  river  ships.  Metals,  which  were  needed  by Italy  for  coinage  and  by  all  large  and  small  centres  of  metallic industry,  were  not  produced  in  sufficient  amounts  either  in Italy  or  in  the  neighbourhood  of  most  of  the  cities  which  were Mmous  for  their  work  in  metal  (for  example,  Capua  and Tarentum  in  South  Italy,  Alexandria  in  Egypt,  perhaps  some cities  in  Asia  Minor  and  in  Greece,  and  some  places  in  Gaul).
+the  heavy  cost  of  transportation  by  land.  Lumber  was  undoubtedly exported  and  imported  in  great  quantities  for  shipbuilding. The  famous  boat  of  Catullus  was  built  of  the  timber of  Mount  Ida  in  Asia  Minor.  Wax,  hemp,  pitch,  and  tar could  not  be  produced  in  large  quantities  everywhere,  and they  were  required  by  all  the  shipbuilding  provinces  for sea-going  and  river  ships.  Metals,  which  were  needed  by Italy  for  coinage  and  by  all  large  and  small  centres  of  metallic industry,  were  not  produced  in  sufficient  amounts  either  in Italy  or  in  the  neighbourhood  of  most  of  the  cities  which  were Mmous  for  their  work  in  metal  (for  example,  Capua  and
+Tarentum  in  South  Italy,  Alexandria  in  Egypt,  perhaps  some cities  in  Asia  Minor  and  in  Greece,  and  some  places  in  Gaul).
 Metals  were  chiefly  mined  in  Spain,  in  Gaul,  and  in  the Danubian  provinces;  the  mines  of  the  East  seem  to  have been  of  less  importance  in  the  imperial  period.  Sulphur was  obtained  almost  exclusively  from  Sicilian  mines ; it  was indispensable  to  all  vine-growing  countries.
 
 Commerce  in  olive-oil  and  wine  played,  as  before,  a leading part  in  the  economic  life  of  Italy,  Greece,  and  Asia  Minor.
@@ -1811,8 +1888,10 @@ i r ‘The  T*oIicy  of  ^Augustus  ji
 
 all  the  beautiful  glass  ware,  especially  the  coloured  sorts and  the  vessels  adorned  with  reliefs.  In  this  branch  of  trade Campania  beat  both  Syria  and  Alexandria  almost  completely, as  is  shown  by  finds  in  South  Russia.  At  the  same  time  the cities  of  Campania  undoubtedly  began  to  use  their  abundance of  fine  oil  for  the  preparation  of  perfumes,  and  to  revive  the ancient  industry  of  jewellery,  which  had  flourished  in  Etruria in  the  Hellenistic  period  and  now  passed  to  Campania.  To this  subject  we  shall  return  in  the  next  chapter.  Still  more important  was  the  rapid  development  of  the  manufacture of  woollen  garments,  the  fine  South  Italian  brands  of  wool  being used  for  this  purpose.
 
-Campania  and  Etruria  were  not  alone  in  developing Italian  industry  in  the  Augustan  age.  At  that  time  a second Puteoli  arose  in  Aquileia,  which  became  a flourishing  centre of  both  commercial  and  industrial  life  in  the  North.  We have  already  spoken  of  the  commercial  importance  of  this city  and  of  her  trade  in  wine  with  the  Danube  regions  and. with  the  Western  shores  of  the  Adriatic  Sea.  A colony  of Roman  veterans — active  and  progressive  landowners,  who rapidly  transformed  the  territory  of  their  city  into  a flourishing vineyard  and  acquired  large  fortunes  by  exporting  the  wine to  the  Danubian  lands — Aquileia  quickly  realized  the  opportunities which  her  wonderful  situation  afforded  for  the  further development  of  her  commerce.  The  pacification  of  Noricum gave  her  citizens  access  to  the  iron  mines  of  that  country.
-The  export  of  wine  attracted  large  masses  of  amber  to  the city.  The  excellent  qualities  of  the  Aquileian  sand  and  clay opened  up  wide  possibilities  of  exporting  home-made  (not imported)  glass  and  clay  ware  to  customers  in  the  Danube region.  The  ancient  bronze  industry  of  North-western  Italy and  the  abundance  of  copper  and  silver  in  the  neighbouring mines  of  Noricum,  Raetia,  and  Dalmatia  spurred  the  activity of  bronze  and  silversmiths.  The  discovery  of  gold  near Virunum  gave  good  opportunities  to  jewellers,  who  used  also the  semi-grecious  stones  found  in  this  region.  Thus  Aquileia gradually  became  not  only  a city  of  vine-growers  and  merchants but  also  one  of  the  most  important  centres  of  industry.
+Campania  and  Etruria  were  not  alone  in  developing
+Italian  industry  in  the  Augustan  age.  At  that  time  a second Puteoli  arose  in  Aquileia,  which  became  a flourishing  centre of  both  commercial  and  industrial  life  in  the  North.  We have  already  spoken  of  the  commercial  importance  of  this city  and  of  her  trade  in  wine  with  the  Danube  regions  and. with  the  Western  shores  of  the  Adriatic  Sea.  A colony  of Roman  veterans — active  and  progressive  landowners,  who rapidly  transformed  the  territory  of  their  city  into  a flourishing vineyard  and  acquired  large  fortunes  by  exporting  the  wine to  the  Danubian  lands — Aquileia  quickly  realized  the  opportunities which  her  wonderful  situation  afforded  for  the  further development  of  her  commerce.  The  pacification  of  Noricum gave  her  citizens  access  to  the  iron  mines  of  that  country.
+The  export  of  wine  attracted  large  masses  of  amber  to  the city.  The  excellent  qualities  of  the  Aquileian  sand  and  clay opened  up  wide  possibilities  of  exporting  home-made  (not imported)  glass  and  clay  ware  to  customers  in  the  Danube region.  The  ancient  bronze  industry  of  North-western  Italy and  the  abundance  of  copper  and  silver  in  the  neighbouring mines  of  Noricum,  Raetia,  and  Dalmatia  spurred  the  activity of  bronze  and  silversmiths.  The  discovery  of  gold  near
+Virunum  gave  good  opportunities  to  jewellers,  who  used  also the  semi-grecious  stones  found  in  this  region.  Thus  Aquileia gradually  became  not  only  a city  of  vine-growers  and  merchants but  also  one  of  the  most  important  centres  of  industry.
 In  visiting  the  Museum  of  the  town,  one  is  struck  by  the abundance  of  refined  and  original  glass  products,  especially  of imitated  engraved  stones  and  cameos  and  vases  of  different shapes,  by  the  masses  of  amber  articles,  by  the  large  quantities of  iron  implements,  by  some  valuable  products  of  bronze
 
 CHAP*
@@ -1824,7 +1903,8 @@ and  silver  toreutic  art,  which  belong  in  part  to  the  Augustan age,  an
 Another  important  phenomenon  in  the  development  of industry  in  Italy  is  the  gradual  industrialization  of  life  ncft merely  in  large  cities  like  Puteoli  and  Aquifeia,  which  were great  export  harbours  and  centres  of  important  trade  routes, to  also  in  smaller  local  centres  and  ports.  A good  example is  Pompeii.  There  is  no  doubt  that  Pompeii,  which  had  alw’aj^s been  the  centre  of  a flourishing  agricultural  region  and  a harbour  of  some  importance  for  the  group  of  inland  cities that  lay  near,  gradually  became  a centre  of  local  industry which  sold  goods  produced  in  her  workshops  to  customers not  oifly  in  the  city  but  also  in  neighbouring  cities  and  in the  homesteads  of  the  country  round.  As  early  as  the  time of  Cato  some  agricultural  implements  were  manufactured there.  In  the  period  after  SuUa  and  especially  under  Augustus other  branches  of  industry  were  started  and  developed.  A clear sign  of  the  industrialization  of  the  town  is  the  development of  a new  type  of  dwelling-house  surrounded  by  shops.  These shops  were  partly  owned  and  managed  by  the  owners  of  the houses,  partly  rented  to  artisans  and  retail  traders.  It  seems as  if  from  the  very  beginning  one  of  the  specialities  of  Pompeii was  the  production  of  various  woollen  stuffs  and  clothes.
 We  shall  see  later  how  this  trade  developed,  and  how  the  city became  more  and  more  industrialized.  It  is  enough  to  note here  that  the  beginning  of  the  process  dates  from  the  reign  of Augustus.  To  the  same  time  probably  belongs  the  growth or  the  revival  of  another  speciality  of  Pompeii — a famous fish-sauce,  the  Pompeian  gamm.  „
 
-The  organization  of  Pompeian  industry  as  described  by Frank,  a combination  of  a small  factory  and  a retail  shop, may  have  been  typical  of  a small  local  centre  of  commerce and  industry,  as  the  Pompeian  atnum  and  peristyle  house was  t5q)ical  of  a country  town  of  a rather  archaic  type.  The excavations  at  Ostia  reveal  the  development  as  early  as  the first  century  a.  d.  of  a more  modem  type  of  house  and  shop.
+The  organization  of  Pompeian  industry  as  described  by
+Frank,  a combination  of  a small  factory  and  a retail  shop, may  have  been  typical  of  a small  local  centre  of  commerce and  industry,  as  the  Pompeian  atnum  and  peristyle  house was  t5q)ical  of  a country  town  of  a rather  archaic  type.  The excavations  at  Ostia  reveal  the  development  as  early  as  the first  century  a.  d.  of  a more  modem  type  of  house  and  shop.
 
 II'
 
@@ -1848,7 +1928,8 @@ In  refraining  from  regulating  the  economic  life,  of  the Roman  Empire  A
 
 Ill
 
-THE  MILITARY  TYRANNY  OF  THE  JULII AND  CLAUDII
+THE  MILITARY  TYRANNY  OF  THE  JULII
+AND  CLAUDII
 
 » At  the  death  of  Augustus  his  power  passed  to  his  stepson Tiberius,  whon>he  had  adopted  in  the  last  years  of  his  rule.
 Tiberius  was  succeeded  by  Caligula,  one  of  the  sons  of  his nephew  Germanicus,  Caligula  by  his  uncle  Claudius,  Claudius by  Nero,  the  son  of  his  second  wife  Agrippina,  one  of  the  sisters of  Caligula.  Thus  power  remained  in  the  hands  of  the  family of  Augustus  for  about  a century.  We  cannot,  however,  speak of  the  principate  being  then  a hereditary  monarchy.  In truth  the  transmission  of  power  from  one  member  of  the family  of  Augustus  to  another  was  based  wholly  on  the popularity  of  Augustus  with  the  soldiers  of  the  Roman army.  Nearly  all  the  emperors  of  the  first  century  were appointed  by  the  army,  Tiberius  by  the  provincial  armies, the  rest  mostly  by  the  praetorian  guard.  Legally  and  constitutionally, the  emperors  received  their  power  from  the  hands of  the  senate  and  people  of  Rome.  In  actual  fact,  the  principate of  the  successors  of  Augustus  was  a military  tyranny.
@@ -1959,7 +2040,9 @@ Their  nominee  Vitellius  succeeded  in  vanquishing  Otho  and the  praetorian
 I am  well  aware  that  this  conception  of  the  civil  war  of A.  D.  69  does  not  coincide  with  current  opinion.  Most  of  the scholars  who  have  dealt  with  the  year  of  the  four  emperors are  inclined  to  assume,  as  the  ultimate  cause  of  the  bloody revolution,  a kind  of  separatist  movement  on  the  part  of  the provinces  and  of  the  provincial  armies,  which  expressed  the feelings  of  the  provincials.  I do  not  see  the  slightest  trace of  the  supposed  separatist  tendencies  of  the  Roman  soldiers.
 Certainly  the  Gauls  used  the  revolution  for  their  very  vague national  aspirations,  but  the  first  act  of  the  Roman  army  was precisely  to  crush,  against  the  will  of  its  leaders,  the  local revolt  of  the  Gauls.  Moreover  the  main  arm  of  the  Roman forces  was  still  the  legions,  and  they  consisted  to  a large  extent of  men  of  Italian  origin,  mostly  even  born  and  educated  in Italy.  It  is  difficult  to  believe  that  these  men  had  so  easily forgotten  their  past,  that  they  had  lost  the  feeling  of  being masters  of  the  provinces  and  thought  of  imposing  the  will of  the  provinces  upon  the  Roman  state.
 
-What  really  happened  was,  as  has  been  said,  that  the Roman  army  expressed  its  discontent  with  the  form  which .the  principate  had  assumed  in  the  hands  of  the  last  Julio-Claudian  rulers.  The  soldiers  showed  that  they  were  masters of  the  situation,  and  that  nothing  bound  them  to  the  one Julio-Claudian  house.  They  desired  the  best  Roman  of  the senatorial  class  to  be  princeps,  to  be  the  first  man  of  the Empire  and  commander  of  the  Roman  army.  In  this  point they  were  in  full  agreement  with  the  public  opinion  of  the large  bo4y  of  Roman  citizens.  Like  the  latter,  they  never* thought  of  eliminating  the  principate  ; and  they  opposed  with energy  and  resolution  the  disintegration  of  the  Roman Empire,  as  promoted  first  by  the  Celts  of  Gaul  and  afterwards by  some  auxiliaries,  mostly  Germans  of  the  Rhine  army.
+What  really  happened  was,  as  has  been  said,  that  the
+Roman  army  expressed  its  discontent  with  the  form  which .the  principate  had  assumed  in  the  hands  of  the  last  Julio-Claudian  rulers.  The  soldiers  showed  that  they  were  masters of  the  situation,  and  that  nothing  bound  them  to  the  one Julio-Claudian  house.  They  desired  the  best  Roman  of  the senatorial  class  to  be  princeps,  to  be  the  first  man  of  the Empire  and  commander  of  the  Roman  army.  In  this  point they  were  in  full  agreement  with  the  public  opinion  of  the large  bo4y  of  Roman  citizens.  Like  the  latter,  they  never* thought  of  eliminating  the  principate  ; and  they  opposed  with energy  and  resolution  the  disintegration  of  the  Roman
+Empire,  as  promoted  first  by  the  Celts  of  Gaul  and  afterwards by  some  auxiliaries,  mostly  Germans  of  the  Rhine  army.
 In  itself  the  movement  was  a healthy  reaction  against  the degenerate  military  tyranny  of  Nero,  the  scandalous  private
 
 86
@@ -1968,7 +2051,8 @@ CHAP.
 
 The  yulii  and  Claudii
 
-life  of  an  Oriental  despot  which  he  led,  his  neglect  of  military and  civil  duties,  and  his  undisguised  sympathy  for  everything which  was  not  Roman — in  which  he  was  the  true,  although unconscious,  follower  of  Caligula.  The  struggle  against Nero  was  gradually  transformed  into  a regular  civil  war because  of  the  political  ambitions  of  the  leaders  and  the bitter  rivalry  and  competition  between  the  different  sections of  the  Roman  army.®
+life  of  an  Oriental  despot  which  he  led,  his  neglect  of  military and  civil  duties,  and  his  undisguised  sympathy  for  everything which  was  not  Roman — in  which  he  was  the  true,  although unconscious,  follower  of  Caligula.  The  struggle  against
+Nero  was  gradually  transformed  into  a regular  civil  war because  of  the  political  ambitions  of  the  leaders  and  the bitter  rivalry  and  competition  between  the  different  sections of  the  Roman  army.®
 
 But  this  civil  war  came  to  a speedy  conclusion  under the  pressure,  we  may  presume,  of  public  opinion,  especially in  Italy  which  was  the  battle-field  of  the  opposing  armies and  the  homeland  of  large  numbers  of  the  soldiers.  We  must remember  that  the  majority  of  the  troops  were  still  Romans, trained  and  educated  on  the  same  lines  as  the  Italian  burgesses and  peasants,  that  they  still  spoke  the  same  good Latin  as  was  spoken  in  Italy,  and  that  they  met  in  Italy  many veterans  with  the  traditions  of  the  army  of  Augustus.  Of  the disgust  which  civil  war  created  among  them  and  among  the people  of  Italy  in  general  two  illustrations  may  be  quoted.
 They  are  drawn  from  the  wonderful  picture  of  the  civil  war given  by  the  greatest  psychologist  in  history.  In  his  Histones (iii.  25)  Tacitus  says:  ‘ A Spaniard  named  Julius  Mansuetus who  had  been  enrolled  in  the  legion  called  “ Rapax”  had left  a young  son  at  home.  The  boy  grew  up  and  was  enlisted by  Galba  as  a soldier  in  the  sevaath  legion.  He  met  his  father on  the  field  of  battle  and  struck  him  down.  While  he  was rifling  the  dying  man,  the  two  recognized  each  other.  Flinging his  arms  round  the  bleeding  body,  in  a voice  choked  with tears  he  implored  his  father’s  spirit  to  be  appeased  and  not to  loathe  him  as  a parricide.  The  deed,  he  cried,  is  the  deed of  all : a single  soldier  is  but  a drop  in  the  ocean  of  civil  strife  !
@@ -2032,11 +2116,13 @@ viticulture  and  the  planting  of  olive-trees  developed  rapidly, the  forme
 
 Another  phenomenon  of  the  same  type  was  the  gradual migration  of  industry  to  the  provinces.  From  the  earliest times  Gaul  showed  an  unusual  capacity  for  developing  industry.
 Under  Roman  rule  she  continued  to  do  so  on  a very  large scale  and  soon  appeared  as  a serious  rival  of  Italy  in  the production  of  articles  which  were  most  characteristically Italian,  such  as*  relief  clay  vases  and  metal  ware.  The  wonderful system  of  the  French  rivers  and  the  age-long  connexion of  Gaul  with  Britain  and  Germany  made  a rapid  development of  Gallic  industry  easy  and  profitable.  Italian  products began  to  disappear  from  the  Celtic  and  German  markets.^® The  development  of  commerce  also  gradually  assumed new  and  unexpected  aspects,  especially  in  the  East.  We  have seen  how  the  trade  with  Arabia  and  India,  which  had  dealt almost  exclusively  in  luxuries,  began  to  play  a certain  part in  the  commercial  relations  of  the  Roman  Empire  in  the time  of  Augustus,  and  how  the  expedition  of  Aelius  Gallus was  partly  dictated  by  the  necessity  of  protecting  this  growing trade.^^  Its  growth  proceeded  steadily  throughout  the  time of  the  Julii  and  Claudii.  It  was  concentrated  in  Egj^pt,  as the  old  route  through  the  Persian  gulf  and  Palm5o:a  was rendered  dangerous  by  the  constant  political  complications between  Rome  and  Parthia.  It  cannot,  indeed,  be  denied that  a rather  lively  commerce  developed  also  between  the Parthian  kingdom  and  the  Roman  province  of  Syria,^®  but this  was  not  comparable  in  importance  to  the  maritime  commerce of  Egypt  with  Arabia  and,  through  Arabia,  with  India.
-The  rapid  development  of  the  latter  is  illustrated  by  the interesting  hand-book  of  an  Alexandrian  merchant,  the Periplus  Maris  Erythraei,  which  was  written  in  the  time  of Domitiap,  and  by  the  evidence  furnished  by  Pliny  the  Elder.^® On  the  other  hand,  large  finds  of  Roman  coins  in  India  enable us  to  verify  the  data  of  the  literary  sources.^’  It  seems  as if  the  commerce  was  concentrated  in  the  Arabian  harbours until  the  time  of  Claudius  and  Nero.  The  Arabian  merchants served  as  intermediaries  between  the  Egyptian  traders  and those  of  India.  It  was,  as  has  been  said,  to  a great  extent
+The  rapid  development  of  the  latter  is  illustrated  by  the interesting  hand-book  of  an  Alexandrian  merchant,  the
+Periplus  Maris  Erythraei,  which  was  written  in  the  time  of Domitiap,  and  by  the  evidence  furnished  by  Pliny  the  Elder.^® On  the  other  hand,  large  finds  of  Roman  coins  in  India  enable us  to  verify  the  data  of  the  literary  sources.^’  It  seems  as if  the  commerce  was  concentrated  in  the  Arabian  harbours until  the  time  of  Claudius  and  Nero.  The  Arabian  merchants served  as  intermediaries  between  the  Egyptian  traders  and those  of  India.  It  was,  as  has  been  said,  to  a great  extent
 
 DESCRIPTION  OF  PLATE  XIII
 
-1-4.  FOUR  PICTURES  ON  THE  STRIP  BELOW  THE  PANELS  OF THE  BLACK  ROOM  OF"  THE"  HOUSE  OF  THE  VETTII  AT  POMPEII.
+1-4.  FOUR  PICTURES  ON  THE  STRIP  BELOW  THE  PANELS  OF
+THE  BLACK  ROOM  OF"  THE"  HOUSE  OF  THE  VETTII  AT  POMPEII.
 Pompeii,  House  of  the  Vettii.  A.  Mau,  Pompeii,  its  Life  and  AH,  1899,  pp.  326  ft.; idem.,  Rom.  Miitk,,  pp,  1 f . ; A.  Sogliano  in  Mon.  Ant.,  8,  pp.  233  ff.  ;
 
 M.  RostovtzeE  in  Mem.  of  the  Afch.  Soc.  of  St.  Petersburg,  1899  (in  Russian)  ;
@@ -2082,7 +2168,8 @@ XIIL  PICTURES  FROM  THE  HOUSE  OF  THE  VETTII.  POMPEII
 
 in  ' yulii  €$ftd  Glaudii  93
 
-a commerce  dealing  in  luxuri<^.  For  these  luxuries  the Romans  paid  mostly  in  gold  and  silver.  This  kind  of  exchange was  inevitable  in  a trade  which  was  carried  on  chiefly  through intermediaries.
+a commerce  dealing  in  luxuri<^.  For  these  luxuries  the
+Romans  paid  mostly  in  gold  and  silver.  This  kind  of  exchange was  inevitable  in  a trade  which  was  carried  on  chiefly  through intermediaries.
 
 The  discovery  of  the  monsoons  by  Hipparchus  of  Alexandria in  the  late  Ptolemaic  or  early  Roman  times,  as  well  as  the natural  tendency  of  a growing  trade  to  become  more  than a trade  in  luxuries  and  a merely  passive  trade  on  one  side, led  to  the  establishment  of  a direct  route  by  sea  between Egypt  and  India.  The  main  centre  of  traffic  was  now  Alexandria. The  Arabian  harbours  lost  their  importance  ; some of  them  (Adana*and  perhaps  Socotra)  were  occupied  by  the Romans  and  served  as  watering  stations  and  refuges  for  the sailors.  Like  the  military  and  naval  stations  in  the  Crimea, they  served  also  to  protect  the  merchants  against  pirates.
 This  advance  was  due  to  the  efforts  of  the  Egyptian  merchants of  the  imperial  period,  who  secured  the  active  aid  of  the  Roman government,  first  under  Augustus  and  later  under  Claudius and  Nero.  The  new  route  was  fully  established  at  the  date of  the  Pm^/ws,  that  is,  under  Domitian.  The  trade  with India  gradually  developed  into  a regular  exchange  of  goods of  different  kinds  between  Egypt  on  the  one  side  and  Arabia and  India  on  the  other.  One  of  the  most  important  articles which  came  from  India  was  cotton,  another  probably  was  silk.
@@ -2100,7 +2187,8 @@ Nor  can  I believe  that  shortage  of  labour  was  the  chief  cause of  the 
 The  real  reason,  which  was  well  understood  by  the  landowners,  though  it  was  disregarded  by  Pliny  and  Columella, was  that  the  conditions  of  the  market  grew  worse  and  worse every  day  with  the  economic  development  of  the  Western provinces.  Central  Italy  and  Campania  were  the  principal sufierers.  For  Northern  Italy  the  Danubian  market  was  still open  and  was  daily  increasing  in  importance,  and  therefore Northern  Italy  did  not  feel  the  changed  conditions  as  much  as did  the  centre  and  the  south  of  the  peninsula.  Over-production of  wine  began  to  make  itself  felt  from  time  to  time,  a phenomenon well  known  to  modern  Italy  and  even  to  France.  The situation  was  not  disastrous  as  yet,  but  it  was  grave.  We shall  see  in  the  sixth  chapter  how  these  conditions  led  to a serious  crisis  under  Domitian.^®
 
 Hand  in  hand  with  this  change  went  the  growing  concentration of  landed  property  in  the  hands  of  a few  rich  owners.
-This  concentration  was  going  on  both  in  Italy  and  in  the provinces,  especially  in  Africa.  There  may  perhaps  be  a certain amount  of  exaggeration  in  the  well-known  statement  of Pliny  that  in  Nero’s  time  six  landowners  possessed  half  of the  territory  of  Africa,*  but  the  fact  remains  that  large estates  were  the  outstanding  feature  of  the  agrarian  conditions in  that  province.  The  growth  of  large  estates  was characteristic  of  Egypt  also.  Enormous  oWiax  were  formed in  Eg5rpt  under  Augustus,  and  still  more  under  Claudius  and Nero.  Most  of  them  were  gifts  of  the  emperors  to  their favoTuites,  women  as  well  as  men.  We  must  not,  however,  ex-; * N.  H.,  xviii.  35.
+This  concentration  was  going  on  both  in  Italy  and  in  the provinces,  especially  in  Africa.  There  may  perhaps  be  a certain amount  of  exaggeration  in  the  well-known  statement  of
+Pliny  that  in  Nero’s  time  six  landowners  possessed  half  of the  territory  of  Africa,*  but  the  fact  remains  that  large estates  were  the  outstanding  feature  of  the  agrarian  conditions in  that  province.  The  growth  of  large  estates  was characteristic  of  Egypt  also.  Enormous  oWiax  were  formed in  Eg5rpt  under  Augustus,  and  still  more  under  Claudius  and Nero.  Most  of  them  were  gifts  of  the  emperors  to  their favoTuites,  women  as  well  as  men.  We  must  not,  however,  ex-; * N.  H.,  xviii.  35.
 
 Ill  ‘The  yulii  and  Claudii  95
 
@@ -2162,7 +2250,8 @@ for  discussion  later.  The  time  of  the  Julii  and  Claudii  was a time  of
 It  is  easy  to  understand  how  such  conditions  were  bringing about  an  important  change  in  the  social  aspect  of  the Empire.  The  old  aristocracy  of  the  city  of  Rome  disappeared.
 New  men  came  to  replace  them  ; some  from  the  municipal nobility  of  Italy,  some  from  the  more  or  less  Romanized provinces,  some  from  the  ranks  of  adventurers  and  favourites of  the  emperors.  Statistics,  incomplete  as  they  may  be, show  the  gradual  development  of  the  process.  The  equestrian nobility  both  in  Italy  and  in  the  provinces  grew  enormously  in numbers.  The  majority  of  the  knights  lived  in  Italy  and  in the  provinces ; they  were  partly  well-to-do  landowners, partly  officers  in  the  army  and  officials  employed  by  the emperors.*®
 
-The  growing  prosperity  of  Italy,  the  renascence  of  the Oriental  provinces,  and  the  urbanization  of  the  Western and  of  some  of  the  Eastern  provinces  created  a strong  and numerous  city  botirgeoisie  all  over  the  Roman  Empire.  It  was the  leading  force  in  the  Empire.  The  older  men  were  members of  the  city  councils  and  of  the  colleges  of  magistrates  and priests.  The  younger  generation  served  in  the  army  and  in the  praetorian  guard,  as  officers,  as  non-commissioned  officers, as  soldiers.  For  this  task  they  were  prepared  by  a careful training  in  their  municipal  clubs,  the  collegia  iuvenum,  which were  never  stronger  and  never  better  organized  than  in  the time  of  the  J ulio-Claudian  dynasty.  On  this  bourgeoisie, along  with  the  army,  rested  in  the  last  resort  the  power  of the  emperors.*®
+The  growing  prosperity  of  Italy,  the  renascence  of  the
+Oriental  provinces,  and  the  urbanization  of  the  Western and  of  some  of  the  Eastern  provinces  created  a strong  and numerous  city  botirgeoisie  all  over  the  Roman  Empire.  It  was the  leading  force  in  the  Empire.  The  older  men  were  members of  the  city  councils  and  of  the  colleges  of  magistrates  and priests.  The  younger  generation  served  in  the  army  and  in the  praetorian  guard,  as  officers,  as  non-commissioned  officers, as  soldiers.  For  this  task  they  were  prepared  by  a careful training  in  their  municipal  clubs,  the  collegia  iuvenum,  which were  never  stronger  and  never  better  organized  than  in  the time  of  the  J ulio-Claudian  dynasty.  On  this  bourgeoisie, along  with  the  army,  rested  in  the  last  resort  the  power  of the  emperors.*®
 
 In  Rome,  Italy,  and  the  provinces  there  grew  up  along  with this  freeborn  bourgeoisie  a class  of  thrifty  and  energetic men,  that  of  the  freedmen.  Their  importance  in  the  life  of the  Empire  cannot  he  over-estimated.  In  administration they  played,  along  with  the  imperial  slaves,  a very  important part  as  assistants  and  agents  of  the  emperor.  The  emperors still  looked  upon  themselves  as  living  the  life  of  a Roman magnate,  Snd  organized  their  ‘ household’  {domus) on  the  same lines  as  the  other  Roman  nobles,  that  is  to  say,  with  the help  of  their  private  slaves  and  freedmen.  But  in  fact  their household,  though  not  identical  with  the  state  like  that of  the  Hellenistic  monarchs,  was  at  least  as  important  as, and  perhaps  more  important  than,  the  machinery  of  the
 
@@ -2177,7 +2266,8 @@ The  incipient  disturbance  in  the  economic  life  of  Italy and  the  growth
 
 IV
 
-THE  RULE  OF  THE  FLAVIANS  AND  THE ENLIGHTENED  MONARCHY  OF  THE  ANTONINES
+THE  RULE  OF  THE  FLAVIANS  AND  THE
+ENLIGHTENED  MONARCHY  OF  THE  ANTONINES
 
 • With  the  victory  of  Vespasian  over  Vitellius  the  orgy of  civil  war  ended,  apparently  under  the  pressure  of  public opinion  in  Italy  and  because  the  soldiers  were  confident  that they  had  finally  achieved  their  aim.  They  had  shown  that the  emperor  ought  to  be,  not  a nominee  of  the  praetorians,  but the  best  man  in  the  Empire,  recognized  as  such  alike  by  the army  and  by  the  senate  and  people  of  Rome,  regardless  of his  relation  to  the  family  of  Augustus.  The  year  of  the  four emperors  was  therefore  an  episode,  but  an  episode  which had  important  consequences  for  the  future  of  the  Empire  and led  to  a new  phase  in  the  history  of  the  principate.
 
@@ -2225,14 +2315,16 @@ Another  reform  of  Vespasian,  carried  out  in  the  same
 104  Flavians  and  jtntonines  chap.
 
 spirit,  was  the  new  system  of  recruiting  the  auxiliary  troops.
-It  is  very  probable  that  he  abandoned  the  policy  of  raising these  troops  almost  exclusively  from  the  peoples  and  tribes who  had  no  city  life  at  all  and  therefore  formed  the  least civilized  element  of  the  provincial  population.  From  his time  the  essential  difference  between  the  legionary  and auxiliary  troops  gradually  disappeared:  both  classes  were recruited  in  the  provinces,  in  both  we  find  some  soldiers who  were  Roman  citizens  by  birth,  both  contained  a comparatively large  number  of  men  (greater  in  the  legions, smaller  in  the  auxiliary  troops)  who  by  birth  and  education belonged  to  the  urbanized  section  of  the  population.  Moreover, despite  their  ethnical  names,  the  auxiliary  troops  did not  consist  exclusively  of  men  who  belonged  to  one  tribe  or one  locality.  In  a cohors  Thracum,  for  instance,  there  were not  only  Thracians  but  men  of  other  origin.  This  policy of  mixing  up  nations  and  tribes  in  the  military  corps  is one  which  has  been  followed  for  many  years  in  modern Russia  and  is  a wise  policy  for  a state  composed  of  many nationalities.  From  Vespasian’s  time,  too,  the  local  auxiliary regiments  never  formed  the  majority  of  the  auxiliary  troops of  a province.  The  local  cohortes,  alae,  and  numeri  of  Egypt or  Africa  were  always  less  numerous  than  those  which  bore other  than  Egyptian  or  African  names  and  which  consisted of  soldiers  of  whom  few,  if  any,  were  born  in  the  province.
+It  is  very  probable  that  he  abandoned  the  policy  of  raising these  troops  almost  exclusively  from  the  peoples  and  tribes who  had  no  city  life  at  all  and  therefore  formed  the  least civilized  element  of  the  provincial  population.  From  his time  the  essential  difference  between  the  legionary  and auxiliary  troops  gradually  disappeared:  both  classes  were recruited  in  the  provinces,  in  both  we  find  some  soldiers who  were  Roman  citizens  by  birth,  both  contained  a comparatively large  number  of  men  (greater  in  the  legions, smaller  in  the  auxiliary  troops)  who  by  birth  and  education belonged  to  the  urbanized  section  of  the  population.  Moreover, despite  their  ethnical  names,  the  auxiliary  troops  did not  consist  exclusively  of  men  who  belonged  to  one  tribe  or one  locality.  In  a cohors  Thracum,  for  instance,  there  were not  only  Thracians  but  men  of  other  origin.  This  policy of  mixing  up  nations  and  tribes  in  the  military  corps  is one  which  has  been  followed  for  many  years  in  modern
+Russia  and  is  a wise  policy  for  a state  composed  of  many nationalities.  From  Vespasian’s  time,  too,  the  local  auxiliary regiments  never  formed  the  majority  of  the  auxiliary  troops of  a province.  The  local  cohortes,  alae,  and  numeri  of  Egypt or  Africa  were  always  less  numerous  than  those  which  bore other  than  Egyptian  or  African  names  and  which  consisted of  soldiers  of  whom  few,  if  any,  were  born  in  the  province.
 
 The  measures  of  Vespasian  for  neutralizing  the  army  (from the  political  point  of  view)  were  not  less  effective  than  those which  had  been  taken  many  years  before  by  Augustus  with the  same  object.  Here  again  Vespasian  was  a good  pupil  and a faithful  follower  of  the  policy  of  Augustus.  The  restored discipline  and  fighting  power  of  the  Roman  army  were  tested in  the  difficult  wars  of  Domitian  and  during  the  crisis  which followed  his  murder.  The  army,  apart  from  the  praetorians, took  no  active  part  in  the  political  events  of  this  troubled period  and  silently  recognized  the  fait  accompli  when  Nerva was  chosen  by  the  senate  and  Trajan  was  adopted  by  Nerva.
 A vivid  illustration  of  the  conditions  of  this  time  is  afforded by  the  well-known  experience  of  Dio  Chrysostom  in  the fortress  of  one  of  the  Moesiah  legions.  It  is  hard  to  believe that  his  brilliant  speech  (was  it  delivered  in  Greek  or  in Latin  ?)  quelled  the  incipient  revolution  there.  It  is  more  likely that  the  disturbances  were  of  a purely  superficial  character.®
 
 IV  Flavians  and  ointonines  105
 
-Like  Augustus,  Vespasian  was  not  merely  a restorer.  He carried  on  valiantly  the  work  which  had  been  begun  by Augustus  and  Claudius  in  the  two  most  essential  branches of  irnperial  administration — in  the  sphere  of  finance,  where  he continued  the  development  of  bureaucracy,  and  in  the  promotion of  town-life  in  the  provinces.  Into  these  two  subjects we  cannot  enter  in  detail.  As  regards  the  former,  the  essential points  have  been  well  set  forth  by  Hirschfeld  in  his  indispensable book  and  need  not  be  repeated  here.®  There  is  only one  detail  that  should  be  emphasized  because  of  its  immense importance  for  the  economic  history  of  the  second  century, and  that  is  the  attention  paid  by  Vespasian  to  the  imperial and  public  lands.  The  far-reaching  confiscations  of  Nero  on the  one  hand  and  the  chaos  of  the  year  of  the  four  emperors on  the  other,  when  many  rich  senators  and  municipal  burgesses were  killed  off  by  the  wild  soldiery  and  by  their imperial  masters,  created  conditions  more  or  less  similar  to those  inherited  by  Augustus  from  the  civil  wars.’  The  task  of Vespasian  was  far  from  easy.  Nevertheless  he  succeeded  in satisfactorily  organizing  the  vast  estates  belonging  both to  the  emperors  and  to  the  state  and  in  practically  merging these  two  branches  of  administration  into  one,  a fusion which  resulted  in  an  enormous  increase  in  the  financial  resources of  the  emperors.  In  Italy  and  in  the  provinces  the state  still  owned  large  tracts  of  arable  land,  as  well  as  mines, quarries,  fisheries,  forests,  and  so  forth ; and  the  concentration of  these  in  the  hands  of  the  emperors  called  for  a well-defined policy  of  exploitation.  The  system  of  management  which the  greatest  landowner  in  the  Empire  should  decide  to  adopt, far  from  being  a matter  of  indifference,  was  in  reality  of
+Like  Augustus,  Vespasian  was  not  merely  a restorer.  He carried  on  valiantly  the  work  which  had  been  begun  by
+Augustus  and  Claudius  in  the  two  most  essential  branches of  irnperial  administration — in  the  sphere  of  finance,  where  he continued  the  development  of  bureaucracy,  and  in  the  promotion of  town-life  in  the  provinces.  Into  these  two  subjects we  cannot  enter  in  detail.  As  regards  the  former,  the  essential points  have  been  well  set  forth  by  Hirschfeld  in  his  indispensable book  and  need  not  be  repeated  here.®  There  is  only one  detail  that  should  be  emphasized  because  of  its  immense importance  for  the  economic  history  of  the  second  century, and  that  is  the  attention  paid  by  Vespasian  to  the  imperial and  public  lands.  The  far-reaching  confiscations  of  Nero  on the  one  hand  and  the  chaos  of  the  year  of  the  four  emperors on  the  other,  when  many  rich  senators  and  municipal  burgesses were  killed  off  by  the  wild  soldiery  and  by  their imperial  masters,  created  conditions  more  or  less  similar  to those  inherited  by  Augustus  from  the  civil  wars.’  The  task  of Vespasian  was  far  from  easy.  Nevertheless  he  succeeded  in satisfactorily  organizing  the  vast  estates  belonging  both to  the  emperors  and  to  the  state  and  in  practically  merging these  two  branches  of  administration  into  one,  a fusion which  resulted  in  an  enormous  increase  in  the  financial  resources of  the  emperors.  In  Italy  and  in  the  provinces  the state  still  owned  large  tracts  of  arable  land,  as  well  as  mines, quarries,  fisheries,  forests,  and  so  forth ; and  the  concentration of  these  in  the  hands  of  the  emperors  called  for  a well-defined policy  of  exploitation.  The  system  of  management  which the  greatest  landowner  in  the  Empire  should  decide  to  adopt, far  from  being  a matter  of  indifference,  was  in  reality  of
 
 ro6  Flavians  and  tAntonines  chap.
 
@@ -2245,7 +2337,8 @@ IV  Flavians  and  \Antonines  107
 
 tions.  The  new  colonies  and  cities  were  destined  to  play  the part  which  the  colonies  of  Caesar  and  Augustus  had  played after  the  civil  wars.  Vespasian’s  policy  was  a challenge  to the  old  Italian  cities  and  to  the  ancient  centres  of  city  life  in the  provinces,  a challenge,  too,  to  the  old  body  of  Roman citizens  which  failed  to  support  the  principate  as  established by  Augustus,  and  a direct  appeal  to  the  provinces  against  Italy in  acknowledgement  of  the  support  which  they  had  given  to the  principate  as  such,  as  well  as  to  Vespasian  personally, during  the  year  of  the  four  emperors.  After  the  reform  the principate  still  represented  the  body  of  Roman  citizens,  but that  body  was  no  longer  confined  to  the  limits  of  Italy.
 
-Of  great  importance  for  the  social  development  of  the Empire  was  the  policy  of  Vespasian  and  Titus  towards  the senate.  We  are  concerned  here,  not  with  the  constitutional ppect  of  this  question,  which  has  often  been  studied  and illustrated  by  eminent  scholars  and  which  has  but  little bearing  on  the  problems  dealt  with  in  this  volume,  but  with Vespasian’s  restoration  of  the  senate,  with  his  activity  as censor  in  removing  certain  members  of  that  body  and  filling up  the  vacancies  with  new  men.  It  was  stated  in  the  last chapter  that  this  question  has  been  carefully  investigated.® The  results  of  the  investigation  show  that  the  senate  as constituted  by  Vespasian  was  very  different  from  the  senate of  the  Julio-Claudians.  It  did  not  represent  the  ancient aristocracy  of  Republican  Rome,  nor  the  families  which  were ennobled  and  introduced  into  the  senate  by  Augustus  and which,  like  the  old  nobility,  belonged  mostly  to  the  city  of Rome  itself.  The  persecutions  of  the  emperors  of  the  Julio-Claudian  house  and  the  ‘ race  suicide’  committed  by  the  senatorial families  eliminated  the  old  stock  almost  completely.  The new  men  who  took  their  place  were  of  varied  and  sometimes of  doubtful  origin.  But  the  main  trend  of  policy  all  along was  towards  replacing  the  old  aristocracy  by  members  of  the municipal  aristocracy  of  Italy  and  the  Western  provinces.
+Of  great  importance  for  the  social  development  of  the
+Empire  was  the  policy  of  Vespasian  and  Titus  towards  the senate.  We  are  concerned  here,  not  with  the  constitutional ppect  of  this  question,  which  has  often  been  studied  and illustrated  by  eminent  scholars  and  which  has  but  little bearing  on  the  problems  dealt  with  in  this  volume,  but  with Vespasian’s  restoration  of  the  senate,  with  his  activity  as censor  in  removing  certain  members  of  that  body  and  filling up  the  vacancies  with  new  men.  It  was  stated  in  the  last chapter  that  this  question  has  been  carefully  investigated.® The  results  of  the  investigation  show  that  the  senate  as constituted  by  Vespasian  was  very  different  from  the  senate of  the  Julio-Claudians.  It  did  not  represent  the  ancient aristocracy  of  Republican  Rome,  nor  the  families  which  were ennobled  and  introduced  into  the  senate  by  Augustus  and which,  like  the  old  nobility,  belonged  mostly  to  the  city  of Rome  itself.  The  persecutions  of  the  emperors  of  the  Julio-Claudian  house  and  the  ‘ race  suicide’  committed  by  the  senatorial families  eliminated  the  old  stock  almost  completely.  The new  men  who  took  their  place  were  of  varied  and  sometimes of  doubtful  origin.  But  the  main  trend  of  policy  all  along was  towards  replacing  the  old  aristocracy  by  members  of  the municipal  aristocracy  of  Italy  and  the  Western  provinces.
 These  formed  the  majority  of  the  equestrian  class  and  their military  and  civil  career  had  shown  them  to  be  faithful servants  and  staunch  supporters  of  the  principate.  This process  was  brought  to  completion  by  Vespasian.  Under him  the  senate  was  drawn  almost  wholly  from  the  upper strata  of  the  municipal  bourgeoisie.  The  provincial  element was  mostly  Latin-speaking.  Orientals,  including  Greeks,
 
 -
@@ -2375,7 +2468,9 @@ i.  A
 
 iio  Flavians  and  tAntonines  chap.
 
-sanctuaries  these  men  gather  together  and  deceive  slaves and  sailors  and  people  of  that  sort,  stringing  together  jests  and a variety  of  gossip  and  vulgar  retorts.  Thus  they  do  no  good, but  the  very  greatest  evil.’  This  last  class  of  philosophers is  familiar  to  every  student  of  the  Roman  Empire.  They  were the  most  conspicuous  feature  of  the  cities  of  the  Roman  East in  the  first  and  second  centuries  of  our  era.  It  was  only  natural that  many  of  them  should  go  to  Rome,  where  they  found a number  of  people  who  could  understand  Greek  and  who were  interested  in  their  teaching.  Of  this  teaching  we  know very  little,  but  it  was  certainly  in  the  spirit  of  Cynic  doctrine in  general,  which  attacked  the  conventionalities  of  life  and preached  a return  to  nature.^^  Yet,  if  that  was  the  sum  and substance  of  their  teaching,  why  did  they  appear  a serious nuisance  to  Vespasian,  and  why  were  they  expelled  from Rome  with  the  philosophers  in  general,  those  philosophers that  were  the  teachers  and  inspirers  of  the  senators  who  were opposed  to  the  rule  of  Vespasian  ? It  seems  impossible  to find  any  other  explanation  than  that  all  the  philosophers, higher  and  lower  alike,  carried  on  both  a political  and  a social  propaganda  which  appeared  decidedly  dangerous  to Vespasian.^®
+sanctuaries  these  men  gather  together  and  deceive  slaves and  sailors  and  people  of  that  sort,  stringing  together  jests  and a variety  of  gossip  and  vulgar  retorts.  Thus  they  do  no  good, but  the  very  greatest  evil.’  This  last  class  of  philosophers is  familiar  to  every  student  of  the  Roman  Empire.  They  were the  most  conspicuous  feature  of  the  cities  of  the  Roman  East in  the  first  and  second  centuries  of  our  era.  It  was  only  natural that  many  of  them  should  go  to  Rome,  where  they  found a number  of  people  who  could  understand  Greek  and  who were  interested  in  their  teaching.  Of  this  teaching  we  know very  little,  but  it  was  certainly  in  the  spirit  of  Cynic  doctrine in  general,  which  attacked  the  conventionalities  of  life  and preached  a return  to  nature.^^  Yet,  if  that  was  the  sum  and substance  of  their  teaching,  why  did  they  appear  a serious nuisance  to  Vespasian,  and  why  were  they  expelled  from
+Rome  with  the  philosophers  in  general,  those  philosophers that  were  the  teachers  and  inspirers  of  the  senators  who  were opposed  to  the  rule  of  Vespasian  ? It  seems  impossible  to find  any  other  explanation  than  that  all  the  philosophers, higher  and  lower  alike,  carried  on  both  a political  and  a social  propaganda  which  appeared  decidedly  dangerous  to
+Vespasian.^®
 
 What  in  particular  did  they  preach  ? The  social  aspect of  their  sermons  was  objectionable  enough,  as  it  aroused  the bad  feelings  of  the  proletariate.  This  social  aspect  is  not, however,  in  itself  sufficient  to  explain  the  action  of  Vespasian ; and,  moreover,  it  was  peculiar  to  the  street  philosophers. There  must  have  been  something  political  in  the propaganda  of  the  street  Cynics.  The  only  common  subject of  Cynic  and  Stoic  teaching,  so  far  as  political  questions  were concerned— a subject  which  might  have  appeared  really dangerous  to  Vespasian — was  the  theme  of  the  tyrant  as opposed  to  the  king,  a theme  which  was  often  treated  both by  the  Cynics  and  by  the  Stoics  and  which  was  later  developed by  Dio  Chrysostom  in  his  famous  speeches  on  tyranny  and kingship.  One  of  the  main  points  of  contrast  between  the king  and  the  tyrant  was  that  the  king  receives  Kis  power from  God,  that  he  is  chosen  by  God  as  the  best  man,  and  that this  power  cannot  therefore  be  hereditary.  If  this  was  the point  of  connexion  between  the  philosophic  opposition  of  the senators  and  the  street  sermons  of  the  Cynics,  we  can  understand the  persecution  which  involved  both  the  senators  and
 
@@ -2392,7 +2487,8 @@ It  persisted  under  Trajan  and  even  after  Hadrian,  especially in  Alexand
 
 1 12  Flavians  and '^ntonines  chap.
 
-l am  convinced  that  those  two  political  and  social  factors were  the  chief  causes  of  the  periodical  disturbances  which took  place  in  Alexandria.  About  these  troubles  we  have  fairly full  information  both  from  literary  sources  and  from  certain documents  or  fragments  of  a political  pamphlet,  the  so-called ‘ Acts  of  the  Heathen  Martyrs’,  a curious  collection  which had  a large  vogue  among  the  Greek  and  Hellenized  population of  Egypt.  The  disturbances  assumed  the  form  of  Jewish ‘ pogroms  ’ , but  were  certainly  directed  against  the  Roman government  and  had  an  almost  purely  political  character.
+l am  convinced  that  those  two  political  and  social  factors were  the  chief  causes  of  the  periodical  disturbances  which took  place  in  Alexandria.  About  these  troubles  we  have  fairly full  information  both  from  literary  sources  and  from  certain documents  or  fragments  of  a political  pamphlet,  the  so-called ‘ Acts  of  the  Heathen  Martyrs’,  a curious  collection  which had  a large  vogue  among  the  Greek  and  Hellenized  population of  Egypt.  The  disturbances  assumed  the  form  of  Jewish
+‘ pogroms  ’ , but  were  certainly  directed  against  the  Roman government  and  had  an  almost  purely  political  character.
 There  is,  moreover,  no  doubt  that,  as  in  the  cities  of  Aaa Minor,  the  Cynic  street  philosophers  had  a powerful  influence on  the  unruly  elements  of  the  population  of  Alexandria, especially  the  proletariate.  This  influence  is  shown  by  the Cynic  themes  which  frequently  appear  in  the  so-called  ‘ Acts of  the  Martyrs’  of  Alexandria,  such  as  ‘king  and  tyrant’, ‘freedom  and  slavery’,  and  so  forth.^'^
 
 How  did  this  state  of  things  arise  ? In  Alexandria  the disturbances  begin  as  early  as  the  reign  of  Caligula.  The rest  of  the  East,  however,  shows  no  signs  of  discontent  at any  date  earlier  than  that  of  the  Flavians.  In  explanation of  this  phenomenon  I would  remind  the  reader  of  what  has been  said  in  the  last  chapter  about  the  marvellous  economic renaissance  which  began  in  the  East  after  the  end  of  the civil  wars.^®  The  economic  revival  was  followed  by  a cultural renascence  against  which  the  West  had  not  very  much  to set.  Greek  civilization,  art,  and  literature  were  again  regarded even  by  the  Romans  as  the  civilization,  the  art,  the  literature.
@@ -2408,7 +2504,8 @@ The  rule  of  Titus  was  a brief  episode  in  the  history  of  the relations
 2354-2  I
 
 on  the  imperial  power  in  general  and  on  the  emperor  personally The  struggle  was  not  confined  to  the  city  of  Rome.
-We  know  that  Dio  Chrysostom,  who  was  exiled  froin  Rome  and was  forbidden  to  stay  in  his  native  country  of  Bithynia,  led a nomadic  life,  living  in  disguise,  probably  under  assumed names,  and  preaching  everywhere  the  new  Stoico-Cynic gospel  which  now  became  his  creed.  He  devoted  himself almost  entirely  to  disseminating  his  new  ideas,  and  it  is  noteworthy that  his  propaganda  was  in  fact  directed  against Domitian  and  his  system  of  government.  It  is  typical  of the  conditions  which  prevailed  in  the  Orient  that  Dio  was not  allowed  to  live  in  Bith5mia  : his  influence  in  his  native land  might  be  dangerous  for  the  ruler.
+We  know  that  Dio  Chrysostom,  who  was  exiled  froin  Rome  and was  forbidden  to  stay  in  his  native  country  of  Bithynia,  led a nomadic  life,  living  in  disguise,  probably  under  assumed names,  and  preaching  everywhere  the  new  Stoico-Cynic gospel  which  now  became  his  creed.  He  devoted  himself almost  entirely  to  disseminating  his  new  ideas,  and  it  is  noteworthy that  his  propaganda  was  in  fact  directed  against
+Domitian  and  his  system  of  government.  It  is  typical  of the  conditions  which  prevailed  in  the  Orient  that  Dio  was not  allowed  to  live  in  Bith5mia  : his  influence  in  his  native land  might  be  dangerous  for  the  ruler.
 
 What  was  the  nature  of  his  propaganda  ? His  speeches and  the  evidence  about  the  activity  of  the  philosophers  in Rome  show  that  it  was  primarily  an  attack  on  the  tyranny which  was  identified  with  the  rule  of  Domitian.  This  was  the negative  side.  Had  the  opponents  of  Domitian  something else,  something  positive,  to  oppose  to  the  tyranny?  Later, under  Trajan,  Dio  tells  the  emperor  and  us  what  he thinks  about  the  ideal  constitution  of  the  Roman  Empire and  the  ideal  state  in  general.  Against  the  tyranny  _ he sets  the  Stoic  and  Cynic  kingship  (^aertXeta),  and  depicts it  in  colours  which  seem  to  be  derived,  partly  at  least, from  the  practice  of  the  principate  of  Trajan.*®  The current  opinion  is  that  Dio  and  the  opposition,  in  drawing such  a picture,  were  forced  to  submit  to  necessity,  to  accept the  monarchy  and  faire  bonne  mine  au  mauvais  jeu  by  identifying the  monarchy  of  Trajan  with  the  Stoic  ySacriXeia ; it  was only  with  reluctance  that  they  gave  up  their  republican ideals.  I see  no  reason  whatever  to  accept  this  view.  It seems  to  me  that  from  the  very  beginning  the  opposition,  with perhaps  some  exceptions  (if  it  be  true  that  Helvidius  Priscus
 
@@ -2461,7 +2558,8 @@ All  their  members  alike  were  required  to  have  their  domicile  and
 
 IV  Mamans  and  ^Antonines  119
 
-to  hold  some  property  in  Italy,  but  few  of  them  had  been born  there.  Sprung  from  the  municipal  aristocracy  of  the provinces,  they  kept  up  their  connexion  with  their  old  homes both  in  the  East  and  in  the  West.  Thus  the  higher  classes of  Roman  society,  now  enormously  increased  in  numbers, represented,  not  the  aristocracy  of  Rome  or  of  Italy,  but  the aristocracy  of  the  Empire,  the  wealthiest  and  the  best  educated sections  of  the  city  population  throughout  the  Roman world.  This  fact  probably  accounts  for  the  moral  change of  which  we  have  just  spoken.  The  new  nobility  was  a nobility  selected  by  the  emperors  for  the  service  of  the state  from  the . more  highly  educated  men  all  over  the Empire.  The  Roman  state  was  indeed  still  ruled  by  an aristocratic  and  plutocratic  class,  but  the  selection  of  its members  was  based  not  so  much  on  birth  and  wealth  as  on personal  merits,  efficiency,  and  intellectual  gifts.^®
+to  hold  some  property  in  Italy,  but  few  of  them  had  been born  there.  Sprung  from  the  municipal  aristocracy  of  the provinces,  they  kept  up  their  connexion  with  their  old  homes both  in  the  East  and  in  the  West.  Thus  the  higher  classes of  Roman  society,  now  enormously  increased  in  numbers, represented,  not  the  aristocracy  of  Rome  or  of  Italy,  but  the aristocracy  of  the  Empire,  the  wealthiest  and  the  best  educated sections  of  the  city  population  throughout  the  Roman world.  This  fact  probably  accounts  for  the  moral  change of  which  we  have  just  spoken.  The  new  nobility  was  a nobility  selected  by  the  emperors  for  the  service  of  the state  from  the . more  highly  educated  men  all  over  the
+Empire.  The  Roman  state  was  indeed  still  ruled  by  an aristocratic  and  plutocratic  class,  but  the  selection  of  its members  was  based  not  so  much  on  birth  and  wealth  as  on personal  merits,  efficiency,  and  intellectual  gifts.^®
 
 This  new  aristocracy,  alrnost  wholly  of  provincial  origin, naturally  understood  better  the  needs  of  the  provinces  and had  a fuller  appreciation  of  their  right  to  be  regarded  and ruled,  not  as  estates  of  the  Roman  people,  but  as  constituent parts  of  the  Roman  state.  The  change  began  as  early  as the  Flavians.  Some  measures  in  the  same  direction  had already  been  taken  by  Augustus  and  certain  of  his  successors, especially  Tiberius  and  Claudius.  The  climax  was  reached under  the  Antonines.  It  is  to  be  noted  that  none  of  the  early successors  of  Augustus,  except  Caligula  and  Claudius,  had visited  the  provinces,  and  even  their  visits  were  for  war  purposes only.  Not  one  of  the  J ulio-Claudians,  except  Tiberius,  ever  ruled a province  before  he  became  emperor.  None  of  them  knew anything  of  the  needs  and  aspirations  of  the  provincials  by personal  experience.  All  the  emperors  before  the  Flavians, with  the  exception  of  Galba,  Vitellius,  and  Otho,  whose elevation  was  merely  a reaction  of  the  provinces  against  the prevailing  practice,  were  Romans  who  lived  in  Rome  and for  whom  Rome  was  the  centre  of  the  universe.  From  the Flavians  onwards  there  was  a complete  change.  Vespasian spent  most  of  his  life  in  commanding  armies  and  in  governing provinces,  and  so  did  Titus.  Domitian,  no  doubt,  represented once  more  the  old  stock  of  city-emperors.  But  after  him every  emperor  down  to  Commodus  spent  his  life  before  his accession,  and  some,  like  Hadrian,  even  after  their  accession, almost  entirely  in  the  provinces.
 
@@ -2469,7 +2567,8 @@ This  new  aristocracy,  alrnost  wholly  of  provincial  origin, naturally  und
 
 Under  such  conditions  it  was  only  natural  that  the  old theory  and  practice  of  provincial  government  should  completely disappear,  and  that  the  emperors  of  the  second century  should  feel  themselves,  not  emperors  of  the  city  of Rome  or  of  the  Roman  citizens  only,  but  emperors  of  the whole  Empire.  This  is  shown  both  by  the  rapid  spread  of the  rights  of  Roman  citizenship  all  over  the  Empire  and  by the  growing  practice  of  conferring  on  provincial  towns  the rights  of  a Roman  municipium  or  of  a Roman  or  Latin colony.  The  changed  financial,  economic,  and  social  policy of  the  emperors  of  this  century  testifies  to  the  same  fact, but  of  this  we  shall  speak  later,  after  we  have  given  a survey of  the  Empire  in  the  second  century  from  the  economic  and social  point  of  view.
 
-It  is  to  be  observed  that,  concurrently  with  the  change  in the  attitude  of  the  Roman  government  toward  them,  the provinces  as  a whole  and  particularly  the  upper  classes became  more  and  more  reconciled  to  Roman  rule.  Of  the Western  provinces  our  knowledge  is  very  limited.  But  the enormous  mass  of  inscriptions  erected  in  the  cities  of  the West  in  honour  of  the  emperors  of  the  second  century  shows how  well  satisfied  their  upper  classes  were  with  the  existing conditions.  Even  in  the  Eastern  provinces  the  attitude  of  the population  began  gradually  to  change.  The  activity  of  Dio and  Plutarch,  the  speeches  of  Aelius  Aristides,  even  the  diatribes of  Lucian,  all  show  that  the  leading  classes  in  the  Greekspeaking  portions  of  the  Empire  gradually  acquiesced  in  the existing  state  of  things,  that  they  abandoned  their  dreams  of liberty,  and  worked  for  the  consolidation  of  Roman  power in  the  East.“  The  most  obstinate  were  the  Alexandrians.
+It  is  to  be  observed  that,  concurrently  with  the  change  in the  attitude  of  the  Roman  government  toward  them,  the provinces  as  a whole  and  particularly  the  upper  classes became  more  and  more  reconciled  to  Roman  rule.  Of  the
+Western  provinces  our  knowledge  is  very  limited.  But  the enormous  mass  of  inscriptions  erected  in  the  cities  of  the West  in  honour  of  the  emperors  of  the  second  century  shows how  well  satisfied  their  upper  classes  were  with  the  existing conditions.  Even  in  the  Eastern  provinces  the  attitude  of  the population  began  gradually  to  change.  The  activity  of  Dio and  Plutarch,  the  speeches  of  Aelius  Aristides,  even  the  diatribes of  Lucian,  all  show  that  the  leading  classes  in  the  Greekspeaking  portions  of  the  Empire  gradually  acquiesced  in  the existing  state  of  things,  that  they  abandoned  their  dreams  of liberty,  and  worked  for  the  consolidation  of  Roman  power in  the  East.“  The  most  obstinate  were  the  Alexandrians.
 They  persisted  in  fighting  the  Roman  government  and  in speaking  of  tyranny  instead  of  kingship  as  the  characteristic of  the  imperial  power.  But  it  must  be  noted  that  this  contention is  found  in  a document  which  belongs  to  the  time  of Commodus  and  that  in  this  document  Commodus  is  contrasted with  his  father.®^
 
 Another  fact  which  should  not  be  overlooked  is  that  the emperors  of  the  second  century  did  not  persecute  the  philosophers, not  even  the  Cynics.  The  task  of  fighting  and  of ridiculing  them  was  undertaken  by  the  loyal  philosophers  and sophists.  In  this  literary  strife  the  government  did  not interfere.®®
@@ -2479,8 +2578,10 @@ IV  Flavians  and  ^ntonines  12 1
 It  cannot,  however,  be  affirmed  that  there  were  no  discontented elements  in  the  Roman  Empire  during  the  second  century , Even  in  the  East  the  upper  classes  were  more  or  less  reconciled to  the  Empire.  But  this  is  not  true  of  the  lower  classes.
 The  example  of  Bithynia  and  the  disturbances  in  Alexandria under  Trajan  show  that  the  social  antagonism  of  which  we have  spoken  never  subsided  in  Asia  Minor  or  in  Egypt,  and that  it  was  not  easy  for  the  Roman  government  and  the magistrates  of  the  cities  to  deal  with  the  lower  classes  of  the city  population.®®  To  this  subject  we  shall  return  in  the  next chapter.
 
-A few  words 'may  be  added  on  the  social  constitution  of the  Roman  army  under  the  Antonines.  It  has  frequently been  stated  in  this  chapter  that  the  Roman  army  was  the decisive  factor  not  only  in  the  political  but  also  in  the  social and  economic  life  of  the  Empire.  The  question  arises,  Did the  army  remain  just  the  same  under  M.  Aurelius  and Commodus  as  it  had  been  under  the  Flavians  and  Trajan  ?
-Was  it  still,  in  the  main,  an  army  of  actual  or  prospective Roman  citizens,  commanded  by  Roman  citizens  born  in Rome  and  in  Italy  ? This  question  is  of  great  importance for  the  true  comprehension  of  the  events  of  the  second  and third  centuries.  How  far  can  we  answer  it  ? It  is  clear  that  from the  constitutional  point  of  view  the  composition  of  the  army had  not  changed.  All  through  the  second  century  the  officers were  taken  from  the  ranks  of  the  senatorial  and  equestrian classes,  the  non-commissioned  officers  were  Roman  citizens born  and  educated  in  Italy  or  in  the  Romanized  parts  of  the western  provinces.  The  soldiers  of  the  praetorian  guard were  Italians  or  natives  of  the  Romanized  provinces  of  Spaiii and  Noricum  and  of  the  province  of  Macedonia.  The  legionary soldiers  were  all  de  wre  Roman  citizens.  The  soldiers  of  the auxiliary  regiments  were  supposed  to  understand  Latin  and they  received  the  Roman  citizenship  at  the  end  of  their  term of  service.  There  is  no  doubt,  however,  that,  despite  this political  qualification,  almost  all  the  soldiers  were  provincials, the  Italians  serving  only  in  the  imperial  guard,  which  also formed  a nursery  of  non-commissioned  officers  for  the  rest of  the  army.  After  Hadrian  each  province  had  to  supply  its own  soldiers.
+A few  words 'may  be  added  on  the  social  constitution  of the  Roman  army  under  the  Antonines.  It  has  frequently been  stated  in  this  chapter  that  the  Roman  army  was  the decisive  factor  not  only  in  the  political  but  also  in  the  social and  economic  life  of  the  Empire.  The  question  arises,  Did the  army  remain  just  the  same  under  M.  Aurelius  and
+Commodus  as  it  had  been  under  the  Flavians  and  Trajan  ?
+Was  it  still,  in  the  main,  an  army  of  actual  or  prospective Roman  citizens,  commanded  by  Roman  citizens  born  in
+Rome  and  in  Italy  ? This  question  is  of  great  importance for  the  true  comprehension  of  the  events  of  the  second  and third  centuries.  How  far  can  we  answer  it  ? It  is  clear  that  from the  constitutional  point  of  view  the  composition  of  the  army had  not  changed.  All  through  the  second  century  the  officers were  taken  from  the  ranks  of  the  senatorial  and  equestrian classes,  the  non-commissioned  officers  were  Roman  citizens born  and  educated  in  Italy  or  in  the  Romanized  parts  of  the western  provinces.  The  soldiers  of  the  praetorian  guard were  Italians  or  natives  of  the  Romanized  provinces  of  Spaiii and  Noricum  and  of  the  province  of  Macedonia.  The  legionary soldiers  were  all  de  wre  Roman  citizens.  The  soldiers  of  the auxiliary  regiments  were  supposed  to  understand  Latin  and they  received  the  Roman  citizenship  at  the  end  of  their  term of  service.  There  is  no  doubt,  however,  that,  despite  this political  qualification,  almost  all  the  soldiers  were  provincials, the  Italians  serving  only  in  the  imperial  guard,  which  also formed  a nursery  of  non-commissioned  officers  for  the  rest of  the  army.  After  Hadrian  each  province  had  to  supply  its own  soldiers.
 
 These  facts  have  been  thoroughly  investigated  by  modern scholars  and  are  well  known.  Much  less  known  is  the  compo-
 
@@ -2496,15 +2597,18 @@ IV  Flavians  and  ijintonines  123
 
 landowners  and  peasants,  of  country  people,  who  had  not yet  severed  their  connexion  with  the  country  and  with agricultural  life.  We  shall  see  in  the  sixth  and  seventh chapters  that  this  rural  element  formed  the  majority  of  the population  of  the  Empire.  The  best  soldiers,  of  course,  were furnished  by  the  lands  where  city  life  developed  slowly  and did  not  absorb  a large  part  of  the  country  population,  as it  did  for  instance  in  Greece,  Italy,  and  to  a certain  extent even  in  Gaul.
 
-It  is  possible  that  the  composition  of  the  army  accounts for  the  quiet  arid  law-abiding  disposition  which  it  showed  all through  the  second  century.  It  was  easier  to  discipline  and to  keep  in  control  an  army  of  peasants,  who  had  never  taken any  part  in  political  affairs,  than  an  army  composed  of  city proletarians,  more  highly  developed  intellectually  and  more habituated  to  political  life  in  general'.  The  hypothesis  that the  army  of  the  second  century,  and  more  especially  of  the second  half  of  the  century  (under  the  rule  of  M.  Aurelius and  Commodus),  was  composed  mostly  of  the  rural  inhabitants of  the  Empire  is  corroborated  by  the  fact  that  it  was  no longer  an  army  of  volunteers.  In  the  time  of  M.  Aurelius when  the  emperors  were  engaged  in  a severe  struggle  on  the Southern  and  the  Northern  frontiers,  when  the  Germans almost  invaded  Italy,  when  plague  ravaged  the  East  and Italy,  it  was  not  possible  to  rely  upon  voluntary  enlistment any  longer.  It  is  well  known  that  under  the  pressure  of circumstances  M.  Aurelius  conscribed  slaves,  gladiators, municipal  policemen,  and  even  Germans  and  robber  tribesmen of  Dalmatia  and  Dardania.  This  may  have  been  an  exceptional measure,  but  it  indicates  that  even  in  less  critical  times M.  Aurelius  could  hardly  have  refrained  from  filling  up  his army  by  conscription.  We  must  bear  in  mind  that  military service  was  at  all  times  the  duty  both  of  Roman  citizens and  of  provincials,  and  that  conscription  was  the  regular method  of  recruiting  for  the  auxihary  troops.  As  the  greater part  of  the  population  of  the  Empire  consisted  of  country people,  and  as  the  city  residents,  particularly  in  these  hard times,  tried  to  escape  military  service  in  one  way  or  another, it  is  clear  that  the  army  of  M.  Aurelius  consisted  in  the  main of  peasants,  and  especially  peasants  of  the  less  civilized provinces  of  the  Roman  Empire,  which  furnished  the  sturdiest soldiers.  ***
+It  is  possible  that  the  composition  of  the  army  accounts for  the  quiet  arid  law-abiding  disposition  which  it  showed  all through  the  second  century.  It  was  easier  to  discipline  and to  keep  in  control  an  army  of  peasants,  who  had  never  taken any  part  in  political  affairs,  than  an  army  composed  of  city proletarians,  more  highly  developed  intellectually  and  more habituated  to  political  life  in  general'.  The  hypothesis  that the  army  of  the  second  century,  and  more  especially  of  the second  half  of  the  century  (under  the  rule  of  M.  Aurelius and  Commodus),  was  composed  mostly  of  the  rural  inhabitants of  the  Empire  is  corroborated  by  the  fact  that  it  was  no longer  an  army  of  volunteers.  In  the  time  of  M.  Aurelius when  the  emperors  were  engaged  in  a severe  struggle  on  the Southern  and  the  Northern  frontiers,  when  the  Germans almost  invaded  Italy,  when  plague  ravaged  the  East  and
+Italy,  it  was  not  possible  to  rely  upon  voluntary  enlistment any  longer.  It  is  well  known  that  under  the  pressure  of circumstances  M.  Aurelius  conscribed  slaves,  gladiators, municipal  policemen,  and  even  Germans  and  robber  tribesmen of  Dalmatia  and  Dardania.  This  may  have  been  an  exceptional measure,  but  it  indicates  that  even  in  less  critical  times M.  Aurelius  could  hardly  have  refrained  from  filling  up  his army  by  conscription.  We  must  bear  in  mind  that  military service  was  at  all  times  the  duty  both  of  Roman  citizens and  of  provincials,  and  that  conscription  was  the  regular method  of  recruiting  for  the  auxihary  troops.  As  the  greater part  of  the  population  of  the  Empire  consisted  of  country people,  and  as  the  city  residents,  particularly  in  these  hard times,  tried  to  escape  military  service  in  one  way  or  another, it  is  clear  that  the  army  of  M.  Aurelius  consisted  in  the  main of  peasants,  and  especially  peasants  of  the  less  civilized provinces  of  the  Roman  Empire,  which  furnished  the  sturdiest soldiers.  ***
 
 Flavians  and  ^ntonines  chap,  iv
 
-of  the  composition  of  the  provincial  armies h the  praetorian  guard  is  given  by  the  picture IS  Dio  in  speaking  of  the  reform  of  Septimius jmissed  the  old  praetorian  guard  and  replaced diers  of  the  provincial  armies,  mostly  Danuf , says  Dio,  ‘ he  completely  ruined  the  youth turned  to  robbery  and  to  the  gladiatorial ice  of  military  service,  and  filled  the  capital rowd  of  soldiers  savage  in  aspect,  terrible  to lent  that  most  of  them  did  not  speak  Latin— leir  manners.’  * There  is  no  doubt,  then,  that ly  of  the  end  of  the  second*  century,  though )f  Romans,  in  the  sense  of  inhabitants  of  the became  more  and  more  barbarized  and  less dative  of  the  civilized  population.  Apart  from ;he  non-commissioned  officers,  the  spirit  of  the spirit,  not  of  the  urban,  but  almost  wholly
+of  the  composition  of  the  provincial  armies h the  praetorian  guard  is  given  by  the  picture
+IS  Dio  in  speaking  of  the  reform  of  Septimius jmissed  the  old  praetorian  guard  and  replaced diers  of  the  provincial  armies,  mostly  Danuf , says  Dio,  ‘ he  completely  ruined  the  youth turned  to  robbery  and  to  the  gladiatorial ice  of  military  service,  and  filled  the  capital rowd  of  soldiers  savage  in  aspect,  terrible  to lent  that  most  of  them  did  not  speak  Latin— leir  manners.’  * There  is  no  doubt,  then,  that ly  of  the  end  of  the  second*  century,  though )f  Romans,  in  the  sense  of  inhabitants  of  the became  more  and  more  barbarized  and  less dative  of  the  civilized  population.  Apart  from ;he  non-commissioned  officers,  the  spirit  of  the spirit,  not  of  the  urban,  but  almost  wholly
 
 V
 
-THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS AND  THE  ANTONINES
+THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS
+AND  THE  ANTONINES
 
 * The  Cities.  Commerce  and  Industry
 
@@ -2577,7 +2681,9 @@ whom  the  period  of  the  Roman  Empire  represented  the  old age  {senectus)
 Side  by  side  with  the  picture  of  Aristides  let  us  set  a picture of  the  Roman  Empire  drawn  according  to  our  modern  conceptions and  related  not  only  to  its  past  but  also  to  its future  history,  which,  is  the  only  advantage  we  have  over Aristides.
 
 Aristides  was  perfectly  right  in  emphasizing  the  fact  that the  Roman  Empire  was  an  ag^egate  of  cities,  Greek,  Italian, and  provincial,  the  last  inhabited  by  more  or  less  Hellenized and  Romanized  natives  of  the  particular  province  concerned.
-Every  city  had  assigned  to  it  a smaller  or  larger  tract  of  land which  we  usually  call  its  ‘territory’.  This  territory  was either  that  of  an  ancient  Greek  or  Italian  xity-state,  or  the land  assigned  by  the  Romans  in  Italy  or  the  provinces  to a new  or  old  city,  whether  a Roman  or  Latin  colony  or  a native town.  We  have  already  dealt  with  the  gradual  development of  city  life  in  the  Empire,  which  was  promoted  more  or  less consistently  by  all  the  emperors  of  the  first  century.  This development  did  not  cease  under  the  Flavians  and  the Antonines.  Mention  has  also  been  made  of  the  activity  of Vespasian  in  creating  new  cities  or  granting  city  rights  to native  towns.  The  same  policy  was  pursued  by  the  new ‘ d5masty  ’ of  the  Antonines,  especially  Trajan  and  Hadrian.
+Every  city  had  assigned  to  it  a smaller  or  larger  tract  of  land which  we  usually  call  its  ‘territory’.  This  territory  was either  that  of  an  ancient  Greek  or  Italian  xity-state,  or  the land  assigned  by  the  Romans  in  Italy  or  the  provinces  to a new  or  old  city,  whether  a Roman  or  Latin  colony  or  a native town.  We  have  already  dealt  with  the  gradual  development of  city  life  in  the  Empire,  which  was  promoted  more  or  less consistently  by  all  the  emperors  of  the  first  century.  This development  did  not  cease  under  the  Flavians  and  the
+Antonines.  Mention  has  also  been  made  of  the  activity  of Vespasian  in  creating  new  cities  or  granting  city  rights  to native  towns.  The  same  policy  was  pursued  by  the  new
+‘ d5masty  ’ of  the  Antonines,  especially  Trajan  and  Hadrian.
 Since  the  fall  of  the  Hellenistic  monarchies  the  number  of towns  with  dynastic  names,  particularly  in  the  East,  was never  so  imposing  as  in  the  time  of  these  two  emperors.
 Along  with  cities  named  luliopolis  and  Flaviopolis  many bearing  the  title  of  Trajanopolis,  Plotinopolis,  Marcianopolis, and  Hadrianopolis  (or  other  compounds  with  Hadrian’s name)  arose  in  the  Greek  and  the  half-Greek  East.  It seems  as  though  Trajan  and  Hadrian  aimed  at  surpassing  the Seleucids,  Attalids,  and  Ptolemies.  Even  in  Egypt  Hadrian
 
@@ -2614,8 +2720,13 @@ K 2
 
 civilized,  so  modern,  one  may  say,  in  its  essential  features.  Some of  the  cities  were  large,  some  were  small,  some  were  rich  and luxurious,  some  poor  and  modest.  But  all  of  them  had  this in  common,  that  they  exerted  themselves  to  the  utmost  to make  city  life  as  easy  and  as  comfortable  as  possible.
 
-Rome,  the  huge  and  beautiful  capital  of  the  world,  was of  course  the  most  admired  and  flattered  of  all  the  cities  of the  Empire.  And  she  deserved  the  admiration  of  contemporaries as  she  fully  deserves  ours : so  beautiful  is  Rome even  in  her  ruins,  so  impressive  her  public  monuments— her temples,  the  palaces  of  her  emperors  with  their ' gardens  ’ in  the city  and  their  villas  in  the  suburbs,  her  palaces  for  the  people (baths,  basilicas,  porticoes),  and  her  public  places  and  public gardens.  With  the  city  of  Rome  vied  the  capitals  of  the richest  and  most  prosperous  provinces  : Alexandria  in  Egypt, Antioch  in  Syria,  Ephesus  in  Asia  Minor,  Carthage  in  Africa, and  Lyons  in  Gaul.®  Behind  them  came  hundreds  of  large and  beautiful  cities  both  in  the  East  and  in  the  West.  We  may enumerate  a few  of  them  : Pompeii,  Puteoli,  Ostia,  Verona, Aquileia,  and  Emona  in  Italy ; Tauromenium,  Syracuse,  and Panormus  in  Sicily;  Narbo,  Arelate,  Nemausus,  Arausio, Augusta  Treverorum,  and  Colonia  Agrippinensis  in  Gaul  and Germany ; Londinium  in  England ; Tarraco,  Corduba, Hispalis,  Italica,  Emerita,  and  Asturicain  Spain  and  Portugal;
-Hadrumetum,  Cirta,  Hippo  Regius,  and  Caesarea  in  Africa, Numidia,  and  Mauretania;  Cyrene  in  Cyrenaica;  Pola  and Salona  in  Dalmatia  ;,  Thessalonica  in  Macedonia  ; Athens, Corinth,  and  Rhodes  in  Greece ; Smyrna,  Pergamon,  and Miletus  in  Asia  ; Tarsus  in  Cilicia  ; Nicaea  and  Nicomedia  in Bithynia  ; Cyzicus  and  Byzantium  on  the  Sea  of  Marmora  and the  straits  ; Sinope  on  the  Black  Sea,  Tomi  and  Istrus  on  its Western  coast ; Panticapaeum  (a  vassal  city)  and  Chersonesus in  the  Crimea  ; Baalbek,  Palmyra,  Damascus,  and  Gerasa  in Syria;  Ctesiphon  in  Mesopotamia;  Petra  and  Bostra  in Arabia;  Jerusalem  in  Palestine.*
+Rome,  the  huge  and  beautiful  capital  of  the  world,  was of  course  the  most  admired  and  flattered  of  all  the  cities  of the  Empire.  And  she  deserved  the  admiration  of  contemporaries as  she  fully  deserves  ours : so  beautiful  is  Rome even  in  her  ruins,  so  impressive  her  public  monuments— her temples,  the  palaces  of  her  emperors  with  their ' gardens  ’ in  the city  and  their  villas  in  the  suburbs,  her  palaces  for  the  people (baths,  basilicas,  porticoes),  and  her  public  places  and  public gardens.  With  the  city  of  Rome  vied  the  capitals  of  the richest  and  most  prosperous  provinces  : Alexandria  in  Egypt, Antioch  in  Syria,  Ephesus  in  Asia  Minor,  Carthage  in  Africa, and  Lyons  in  Gaul.®  Behind  them  came  hundreds  of  large and  beautiful  cities  both  in  the  East  and  in  the  West.  We  may enumerate  a few  of  them  : Pompeii,  Puteoli,  Ostia,  Verona, Aquileia,  and  Emona  in  Italy ; Tauromenium,  Syracuse,  and Panormus  in  Sicily;  Narbo,  Arelate,  Nemausus,  Arausio,
+Augusta  Treverorum,  and  Colonia  Agrippinensis  in  Gaul  and Germany ; Londinium  in  England ; Tarraco,  Corduba,
+Hispalis,  Italica,  Emerita,  and  Asturicain  Spain  and  Portugal;
+Hadrumetum,  Cirta,  Hippo  Regius,  and  Caesarea  in  Africa, Numidia,  and  Mauretania;  Cyrene  in  Cyrenaica;  Pola  and
+Salona  in  Dalmatia  ;,  Thessalonica  in  Macedonia  ; Athens, Corinth,  and  Rhodes  in  Greece ; Smyrna,  Pergamon,  and
+Miletus  in  Asia  ; Tarsus  in  Cilicia  ; Nicaea  and  Nicomedia  in Bithynia  ; Cyzicus  and  Byzantium  on  the  Sea  of  Marmora  and the  straits  ; Sinope  on  the  Black  Sea,  Tomi  and  Istrus  on  its Western  coast ; Panticapaeum  (a  vassal  city)  and  Chersonesus in  the  Crimea  ; Baalbek,  Palmyra,  Damascus,  and  Gerasa  in Syria;  Ctesiphon  in  Mesopotamia;  Petra  and  Bostra  in
+Arabia;  Jerusalem  in  Palestine.*
 
 These  are  but  a few  cities  selected  from  thousands,  partly because  they  are  glorified  in  our  literary  sources  and  partly because  they  are  famous  for  their  well-preserved  ruins.  The list  could  be  greatly  extended.  In  addition,  archaeological excavations  have  revealed  to  us  many  cities  almost  unknown to  our  literary  sources,  but  nevertheless  beautiful  and  prosperous centres  of  life.  Such  are,  for  instance,  Thugga,  Thu-
 
@@ -2623,7 +2734,8 @@ m ;
 
 V
 
-bilis  in  Africa,  Numidia,  and  Mauretania ; Carnuntum  and Aquincum  on  the  Danube  ; Vindonissa  and  Augusta  Raurica  in  modern  Switzerland ; Virunum  in  Noricum ; Doclea in  Dalmatia  ; Calleva  Atrebatum  (Silchester),  Venta  Silurum (Caerwent),  and  Aquae  Sulis  (Bath)  in  England  ; Assos  in  Asia Minor ; some  large  villages  and  small  cities  in  Egypt,  and  so  on.®
+bilis  in  Africa,  Numidia,  and  Mauretania ; Carnuntum  and
+Aquincum  on  the  Danube  ; Vindonissa  and  Augusta  Raurica  in  modern  Switzerland ; Virunum  in  Noricum ; Doclea in  Dalmatia  ; Calleva  Atrebatum  (Silchester),  Venta  Silurum (Caerwent),  and  Aquae  Sulis  (Bath)  in  England  ; Assos  in  Asia Minor ; some  large  villages  and  small  cities  in  Egypt,  and  so  on.®
 
 The  cities  of  the  Roman  Empire  were  of  course  not  all of  ‘the  same  type.  They  varied  in  accordance  with  their historical  evolution  and  with  local  conditions.  First  come the  large  and  rich  commercial  and  industrial  towns,  mostly centres  of  an  extensive  sea  or  river  traffic,  some — like  Palmyra, Petra,  and  Bostra — important  meeting-places  of  merchants engaged  in  a lively  caravan  trade.  To  this  class  belong  most of  the  cities  which  have  been  enumerated  above  as  the  most beautiful  and  the  richest  cities  of  the  Empire.  Behind  these leaders  of  civilized  life  follow  many  large  and  well-built  towns— centres  of  extensive  and  fertile  agricultural  districts,  capitals of  provinces  or  of  subdivisions  of  provinces.  Most  of  them were  at  the  same  time  important  centres  of  a local,  provincial commerce,  being  situated  at  the  crossing-points  of  important trade  routes.  Most  of  them  were  built  on  a navigable  river.
 Of  practically  the  same  type  are  the  smaller  cities  which gradually  developed  out  of  villages  in  more  or  less  rich  agricultural districts,  such  as  almost  all  the  African  cities  mentioned above,  scores  of  cities  in  Britain,  Spain,  Gaul,  Germany, in  the  Alpine  and  the  Danubian  provinces,  in  Thrace,  Macedonia, Greece,  Asia  Minor,  Syria,  and  Egypt.  In  Egypt  such cities  were  legally  not  cities  at  all  but  villages,  though  they were  the  administrative  centres  of  large  and  rich  territories.
@@ -2691,7 +2803,8 @@ CORNER  HOUSE  IN  THE  VIA  DELLA  FORTUNA.  G.  Calza,  ibid.,  fig.  22.
 
 A four-storeyed  apartment-house.  The  first  fioor  was  occupied  by  shops (one  of  which  is  a bar-restaurant,  thermopolium) , the  upper  floors  by  private apartments,  some  of  them  of  large  size  (for  well-to-do  people).  Note  the  fine verandah  and  the  balconies.
 
-3 RESTORATION  (BY  THE  ARCHITECT  I.  GISMONDI)  OF  THE INNER  FRONT  OF  THE  'CASA  DEI  DIPINTI ' AT  OSTIA.  G.  Calza, ibid.,  fig.  28.
+3 RESTORATION  (BY  THE  ARCHITECT  I.  GISMONDI)  OF  THE
+INNER  FRONT  OF  THE  'CASA  DEI  DIPINTI ' AT  OSTIA.  G.  Calza, ibid.,  fig.  28.
 
 The  view  shows  the  inner  court  of  the  large  house  with  plants,  trees, basins,  See.  The  appended  plan,  restored  by  the  architect  Lawrence,  shows  the distribution  of  the  apartments  on  the  ground  floor  and  first  fioor.
 
@@ -2750,8 +2863,10 @@ The  Cities  14 1
 
 social  or  religious  institutions,  and  even  in  meeting  current expenditure.  The  rich  citizens  were  ready  to  help  and  gave money  freely  for  everything  that  was  needed  by  the  city : we  may  say  that  most  of  the  beautiful  public  buildings  in  the cities  of  East  and  West  were  their  gifts.  In  time  of  famine the  same  men  liberally  furnished  money  to  feed  the  starving population.  In  normal  times  they  spent  large  sums  in  enhancing the  splendour  of  mimicipal  games  or  in  giving  games and  contests  on  their  own  account.  Very  often,  too,  they  gave doles  to  the  people,  both  rich  and  poor,  in  the  form  of  money or  food  and  wine.  Public  banquets  for  large  numbers  of citizens  were  a common  feature  of  municipal  life.  Some  of these  gifts  took  the  form  of  foundations,  large  sums  of  money being  provided  to  be  invested,  or  land  and  other  real  estate  to be  rented,  for  the  creation  and  upkeep  of  one  or  other  of  the religious  or  social  institutions  of  the  city.^^
 
-It  is  amazing  to  see  what  enormous  sums  were  given  by wealthy  citizens,  especially  in  the  Greek  East.  We  know  of hundreds  of  such  donors  all  over  Greece  and  Asia  Minor,  and we  must  suppose  that  there  was  an  exceedingly  large  number of  opulent  men  who  were  moved  by  public  opinion  and  by  their own  patriotism  to  spend  freely  on  their  native  cities.  The tradition  of  liberality,  which  arose  in  the  free  Greek  cities and  developed  vigorously  in  the  Hellenistic  period,  especially in  the  third  and  second  centuries  b.  c.,  was  revived  and maintained  in  the  Roman  Empire,  notably  in  the  first  two centuries  A.  D.  From  the  East  the  habit  spread  to  Italy  along with  the  other  traits  of  Greek  municipal  life,  and  from  Italy to  the  Western  provinces.  It  was  a revelation  to  scholars  when Austrian  explorers  discovered  in  a small  city  of  Lycia  the funeral  monument  of  a man  called  Opramoas,  a native  of Rhodiapolis,  who  had  spent  millions  for  the  needs  of  his  own city,  of  other  Lycian  cities,  and  of  the  common  council  [koivov) of  the  Lycian  cities.  Nor  was  he  the  only  Lycian  to  do  so.
-Men  of  the  same  type  appear  in  all  parts  of  the  Greek  East ; among  the  most  famous  of  them  are  Julius  Eurycles  of Sparta  and  his  descendants,  and  Herodes  Atticus  of  Athens, who  are  celebrated  alike  in  our  literary  and  in  our  epigraphic sources.  And  it  is  worthy  of  note  that  the  leaders  of  this  movement were  the  best-educated  men,  the  intellectuals  of  the time,  rich  ‘ sophists’  such  as  Polemon,  Damianus,  and  Herodes Atticus.  The  same  spirit  was  shown  by  the  new  aristocracy
+It  is  amazing  to  see  what  enormous  sums  were  given  by wealthy  citizens,  especially  in  the  Greek  East.  We  know  of hundreds  of  such  donors  all  over  Greece  and  Asia  Minor,  and we  must  suppose  that  there  was  an  exceedingly  large  number of  opulent  men  who  were  moved  by  public  opinion  and  by  their own  patriotism  to  spend  freely  on  their  native  cities.  The tradition  of  liberality,  which  arose  in  the  free  Greek  cities and  developed  vigorously  in  the  Hellenistic  period,  especially in  the  third  and  second  centuries  b.  c.,  was  revived  and maintained  in  the  Roman  Empire,  notably  in  the  first  two centuries  A.  D.  From  the  East  the  habit  spread  to  Italy  along with  the  other  traits  of  Greek  municipal  life,  and  from  Italy to  the  Western  provinces.  It  was  a revelation  to  scholars  when Austrian  explorers  discovered  in  a small  city  of  Lycia  the funeral  monument  of  a man  called  Opramoas,  a native  of
+Rhodiapolis,  who  had  spent  millions  for  the  needs  of  his  own city,  of  other  Lycian  cities,  and  of  the  common  council  [koivov) of  the  Lycian  cities.  Nor  was  he  the  only  Lycian  to  do  so.
+Men  of  the  same  type  appear  in  all  parts  of  the  Greek  East ; among  the  most  famous  of  them  are  Julius  Eurycles  of
+Sparta  and  his  descendants,  and  Herodes  Atticus  of  Athens, who  are  celebrated  alike  in  our  literary  and  in  our  epigraphic sources.  And  it  is  worthy  of  note  that  the  leaders  of  this  movement were  the  best-educated  men,  the  intellectuals  of  the time,  rich  ‘ sophists’  such  as  Polemon,  Damianus,  and  Herodes Atticus.  The  same  spirit  was  shown  by  the  new  aristocracy
 
 142  Flavians  and  \Antonines  chap.
 
@@ -2820,7 +2935,8 @@ Thus  the  first  ' thing  to  be  emphasized  is  that  the  second century  wa
 The  question  whence  their  wealth  was  derived  is  one  of great  interest.  Wealthy  men  cannot  be  created  by  the  will of. emperors.  The  policy  of  the  emperors  was  naturally  to give  these  men  the  largest  possible  influence  in  city  affairs.
 But  this  policy  was  dictated  by  the  fact  of  their  existence  and their  social  importance.  Unfortunately,  we  have  no  learned work  dealing  with  this  problem.  No  scholar  has  endeavoured to  collect  the  evidence  about  the  rich  men  of  the  second century,  about  the  sources  of  their  income,  and  about  the character  of  their  economic  activity.  A careful  investigation of  this  subject  promises  good  results.  Our  information  is fairly  abundant.  As  far  as  I can  judge  from  the  evidence I have  got  together,  the  main  source  of  large  fortunes,  now  as ’before,  was  commerce.  Money  acquired  by  commerce  was increased  by  lending  it  out  mostly  on  mortgage,  and  it  was invested  in  land.  Along  with  commerce  and  with  the  closely connected  business  of  transportation,  industry  played  a part, but  it  was  a subsidiary  part,  though  some  fortunes  were undoubtedly  made  in  this  way.^®  The  development  of  commerce and  of  transport  business  in  the  second  century  is  full of  interest.  ^ We  recognize  some  of  the  old  phenomena,  of  which we  have  treated  in  the  preceding  chapters,  but  along  with them  we  find  new  features  which  were  almost  unknown  to the  first  century.
 
-As  before,  and  to  a greater  extent  than  before,  this  commerce was  a world  commerce.  The  Roman  Empire  was linked  by  commercial  relations  with  all  its  neighbours  and with  peoples  who , were  not  in  territorial  touch  with  it.  A lively  commerce  went  on  between  Gaul  and  the  Danube  lands and  Germany.  The  products  of  Roman  industry  reached even  the  Scandinavian  lands  and  the  shores  of  the  Baltic  Sea, and  in  comparatively  large  quantities.  From  the,  Danube Roman  commerce  spread  to  the  region  of  the  river  Dnieper and  reached  a high  importance  which  it  maintained  all  through
+As  before,  and  to  a greater  extent  than  before,  this  commerce was  a world  commerce.  The  Roman  Empire  was linked  by  commercial  relations  with  all  its  neighbours  and with  peoples  who , were  not  in  territorial  touch  with  it.  A lively  commerce  went  on  between  Gaul  and  the  Danube  lands and  Germany.  The  products  of  Roman  industry  reached even  the  Scandinavian  lands  and  the  shores  of  the  Baltic  Sea, and  in  comparatively  large  quantities.  From  the,  Danube
+Roman  commerce  spread  to  the  region  of  the  river  Dnieper and  reached  a high  importance  which  it  maintained  all  through
 
 L
 
@@ -2849,7 +2965,8 @@ The  development  of  the  foreign  trade  of  Alexandria  did not  kill  the  c
 The  best  sculptures  of  Palmyra,  the  most  beautiful  buildings, the  richest  tombs,  as  well  as  the  majority  of  the  inscriptions testifying  to  a large  commercial  activity,  date  from  the second  century  and  belong  largely  to  the  reigns  of  Hadrian and  Antoninus  Pius.  This  is  not  surprising,  since  the  expeditions of  Trajan  overawed  the  Parthians,  and  the  peaceful policy  of  Hadrian  and  Antoninus  secured  for  the  Palmyrene trade  long  years  of  secure  development.  Both  in  Palmyra and  in  Petra  trade  was  entirely  in  the  hands  of  the  native merchants,  who  accumulated  large  fortunes.  The  beautiful ruins  of  both  cities  and  their  gorgeous  funeral  monuments, like  those  of  Bostra,  Gerasa,  and  Doura,  which  were  connected with  the  same  trade,  show  how  opulent  their  merchants  were.
 Through  them  wealth  came  to  Antioch  and  to  the  cities  of the  Syrian,  Phoenician,  and  Palestinian  shores.®®
 
-But,  however  important  foreign  commerce  was  for  the Roman  Empire,  it  was  not  to  this  that  the  wealth  of  the  provinces was  due.  Even  for  Egypt  and  Syria  the  inter-provincial
+But,  however  important  foreign  commerce  was  for  the
+Roman  Empire,  it  was  not  to  this  that  the  wealth  of  the  provinces was  due.  Even  for  Egypt  and  Syria  the  inter-provincial
 
 L2
 
@@ -2862,7 +2979,8 @@ Who  were  the  consumers  of  all  these  articles  ? For  whom .were  such  qu
 V Commerce  and  Industry  149
 
 on  behalf  of  the  population  of  the  city  of  Rome  arid  the  army.
-Such  an  impression  is  conveyed,  above  all,  by  the  study  of  the inscriptions  which  speak  of  the  collegia  of  merchants  and  of shipowners,  the  navicularii  of  the  sea  and  the  nautae  of  the rivers. . Most  of  these  collegia  were  recognized  and  even favoured  by  the  state,  because  they  were  useful  or  rather indispensable  to  it.  No  doubt  men  of  the  same  profession felt  a natural  desire  to  associate,  to  meet  together  and  promote their  professional  interests ; but  there  is  equally  little  doubt that  the  imperial  government  would  never  have  recognized, not  \o  say  protected,  these  associations  had  it  not  been  for  their utility  to  the  state.*  It  is  a notable  fact  that  the  first  collegia to  be  not  merely  recognized  but  also  granted  protection  and privileges  were  those  of  merchants  and  shipowners.  Already in  the  Hellenistic  period,  at  least  in  Egypt,  such  associations were  in  the  service  of  the  state.  The  Romans  inherited  these relations  in  Alexandria.  It  was  natural  that  they  should extend  them  to  the  associations  which  existed  at  Rome, Ostia,  Puteoli,  Aquileia,  and  to  those  which  were  developing in  Gaul,  Spain,  and  Africa.  It  was  easier  to  deal  with  an organized  body,  of  which  the  members  were  known,  than with  a loose  mass  of  unknown  men  ; and  without  their  help the  imperial  administration  would  never  have  solved  the extremely  difficult  problem  of  transporting  large  and  bulky masses  of  goods.  As  early  as  Claudius  the  work  of  organizing the  merchants  and  shipowners  was  complete,  as  is  shown  by the  large  building  at  Ostia,  where  the  different  provincial and  local  corporations  dealing  with  the  annona  had  their offices.^^
+Such  an  impression  is  conveyed,  above  all,  by  the  study  of  the inscriptions  which  speak  of  the  collegia  of  merchants  and  of shipowners,  the  navicularii  of  the  sea  and  the  nautae  of  the rivers. . Most  of  these  collegia  were  recognized  and  even favoured  by  the  state,  because  they  were  useful  or  rather indispensable  to  it.  No  doubt  men  of  the  same  profession felt  a natural  desire  to  associate,  to  meet  together  and  promote their  professional  interests ; but  there  is  equally  little  doubt that  the  imperial  government  would  never  have  recognized, not  \o  say  protected,  these  associations  had  it  not  been  for  their utility  to  the  state.*  It  is  a notable  fact  that  the  first  collegia to  be  not  merely  recognized  but  also  granted  protection  and privileges  were  those  of  merchants  and  shipowners.  Already in  the  Hellenistic  period,  at  least  in  Egypt,  such  associations were  in  the  service  of  the  state.  The  Romans  inherited  these relations  in  Alexandria.  It  was  natural  that  they  should extend  them  to  the  associations  which  existed  at  Rome,
+Ostia,  Puteoli,  Aquileia,  and  to  those  which  were  developing in  Gaul,  Spain,  and  Africa.  It  was  easier  to  deal  with  an organized  body,  of  which  the  members  were  known,  than with  a loose  mass  of  unknown  men  ; and  without  their  help the  imperial  administration  would  never  have  solved  the extremely  difficult  problem  of  transporting  large  and  bulky masses  of  goods.  As  early  as  Claudius  the  work  of  organizing the  merchants  and  shipowners  was  complete,  as  is  shown  by the  large  building  at  Ostia,  where  the  different  provincial and  local  corporations  dealing  with  the  annona  had  their offices.^^
 
 We  must,  however,  be  careful  not  to  lay  undue  stress on  this  aspect  of  the  case.  It  is  true  that  the  imperial  annona was  the  chief  moving  force  in  the  inter-provincial  trade, buying  and  transporting  large  masses  of  corn,  oil,  wine,  meat, fish,  lumber,  hides,  metals,  and  clothes  for  the  needs  of  the armies  on  the  Rhine,  Danube,  and  Euphrates,  and  some  of these  articles  for  the  needs  of  the  capital.  But  the  annona  did not  stand  alone  in  requiring  the  good  offices  of  the  great merchants  and  the  rich  transporters.  Many  large  cities especially  in  the  East  would  have;  starved  if  they  had  been deprived  of  imported  foodstuffs ; and  many  products  of industry  could  not  be  produced  in  every  city.  The  frequent mention  of  cnrSivaL  in  the  Greek  cities  shows  that  the  corn-
 
@@ -2870,7 +2988,9 @@ We  must,  however,  be  careful  not  to  lay  undue  stress on  this  aspect  
 
 dealers  did  not  deal  with  the  annona  only,  but  that  they  had other  no  less  important  customers.
 
-Commerce  between  the  provinces  existed,  of  course,  in the  first  century,  but  it  assumed  much  larger  proportions  in the  second.  Almost  wholly  new  was  the  internal  commerce which  was  now  developing  in  almost  every  province  of  the Empire.  It  was  not  indeed  entirely  new.  Egypt,  Greece, Asia  Minor,  and  Syria  had  always  had  a good  system  of  land and  river  roads ; and  an  active  exchange  of  goods  within  the frontiers  of  these  lands,  now  Roman  provinces,  had  gone  on for  centuries.  In  Gaul,  too,  with  her  wonderful  system  of rivers  and-a  corresponding  network  of  well-Jkept  natural  roads, internal  trade  already  existed.  But  for  the  largest  part  of the  West  including  Africa,  and  for  many  regions  of  the East,  internal  commerce  became  possible  only  under  the Empire.  The  almost  complete  security  of  travel  by  road  and river,  the  absence  of  high  customs-duties,  and  above  all  the splendid  system  of  Roman  roads  produced  an  efflorescence of  provincial  commerce  never  seen  before.  This  development in  its  turn  gave  a powerful  impulse  to  the  growth  of  trade within  the  cities,  as  is  shown  by  the  number  of  inscriptions which  mention  retail-traders  and  shopowners,  and  by  the ruins  of  their  shops,  in  most  provincial  towns.
+Commerce  between  the  provinces  existed,  of  course,  in the  first  century,  but  it  assumed  much  larger  proportions  in the  second.  Almost  wholly  new  was  the  internal  commerce which  was  now  developing  in  almost  every  province  of  the Empire.  It  was  not  indeed  entirely  new.  Egypt,  Greece,
+Asia  Minor,  and  Syria  had  always  had  a good  system  of  land and  river  roads ; and  an  active  exchange  of  goods  within  the frontiers  of  these  lands,  now  Roman  provinces,  had  gone  on for  centuries.  In  Gaul,  too,  with  her  wonderful  system  of rivers  and-a  corresponding  network  of  well-Jkept  natural  roads, internal  trade  already  existed.  But  for  the  largest  part  of the  West  including  Africa,  and  for  many  regions  of  the East,  internal  commerce  became  possible  only  under  the
+Empire.  The  almost  complete  security  of  travel  by  road  and river,  the  absence  of  high  customs-duties,  and  above  all  the splendid  system  of  Roman  roads  produced  an  efflorescence of  provincial  commerce  never  seen  before.  This  development in  its  turn  gave  a powerful  impulse  to  the  growth  of  trade within  the  cities,  as  is  shown  by  the  number  of  inscriptions which  mention  retail-traders  and  shopowners,  and  by  the ruins  of  their  shops,  in  most  provincial  towns.
 
 The  growth  of  commerce  between  provinces  and  within provinces  is  an  indication  of  the  tendency  of  commerce  to become  decentralized.  The  tendency  was  strongly  marked.
 Italy  was  losing  the  dominant  position  in  commercial  life which  she  had  inherited  from  the  Greek  East  and  had  held, not  without  success,  for  about  two  centuries,  during  which she  developed  her  agriculture  and  industry  side  by  side  with trade.  True,  Italian  merchants  still  held  the  Danubian market,  they  still  exported  some  Italian  products,  they  still formed  a large  and  rich  class  in  Rome,  but  they  were  unable  to prevent  a remarkable  growth  of  commerce  and  of  a commercial class  in  the  provinces,  and  even  the  conquest  of  Italy  by  it.
@@ -3029,7 +3149,8 @@ of  the  part  played  by  the  city  in  the  economic  life  of  Gaul  and
 
 ■h
 
-mosaic  OF  MEDEINA  (ALTHIBUROS)  IN  AFRICA  PRO-CONSULARIS.  Musee  Alaoui,  Tunis.  Inventaire  des  Mosatgues de  la  (jaule  et  de  I Afnque.  ii,  1910,  No.  576 ; S.  Reinach,  Rip.
+mosaic  OF  MEDEINA  (ALTHIBUROS)  IN  AFRICA  PRO-
+CONSULARIS.  Musee  Alaoui,  Tunis.  Inventaire  des  Mosatgues de  la  (jaule  et  de  I Afnque.  ii,  1910,  No.  576 ; S.  Reinach,  Rip.
 
 - bibliograjihy  given  in  note  34  to  this
 chapter,  and  for  the  inscriptions  CIL.,^  viii,  27790.
@@ -3073,7 +3194,8 @@ No  less  important  than  Lyons  was  Treves,  the  beautiful  city on  the  Mo
 
 Two  other  great  commercial  cities  of  Gaul  were  Arelate and  Narbo.  They,  however,  were  mostly  concerned  not  with supplying  the  army  of  the  Rhine,  like  Lyons  and  Treves,  but with  the  export  of  Gallic  products,  especially  wine,  to  Rome
 
-DESCRIPTION  OF  PLATE  XXIII 'T  i r,  ^ large  funeral  monument  Found  al
+DESCRIPTION  OF  PLATE  XXIII
+'T  i r,  ^ large  funeral  monument  Found  al
 
 S“ea°«“T“.  a “?”■  j""'  A».  iH..  iv,
 
@@ -3112,14 +3234,16 @@ We  know  of  many  of  their  citizens  who  acquired  large  fortunes by  comb
 
 Once  started,  the  business  life  of  Gaul  was  bound  to develop.  Enriched  by  the  growth  of  commerce,  agriculture, and  industry,  the  country  became  an  important  consumer  of local  and  foreign  goods,  which  easily  reached  the  remotest corners  of  Britain.  Nor  was  there  any  reason  why  the  activity of  the  Gallic  merchants  should  stop  at  the  frontiers  of  Roman provinces.  They  resumed  again  the  commercial  relations which  had  existed  from  time  immemorial  with  Germany.  The products  of  the  industry  of  Gaul,  cheap  and  solid  as  they  were, though  not  very  elegant,  were  welcomed  all  over  the  Empire  ; and  with  these  products  and  her  wine  and  corn  Gaul  paid  for her  imports  from  Italy  and  the  East.
 
-In  comparison  with  Gaul,  the  commercial  life  of  Spain, Africa,  and  Britain  did  not  attain  a high  development.  The market  for  the  products  of  these  lands  was  not  very  large, and  their  trade,  apart  from  exports  to  Rome  and  Italy,  was chiefly  internal  and  in  local  products.  The  only  commercial rivals  of  Gaul  in  the  western  part  of  the  Empire  were  the Adriatic  harbours  and  particularly  Aquileia.  The  fertility  of Northern  Italy  and  the  favourable  situation  of  Aquileia, whence  natural  roads  led  to  the  main  rivers  of  the  Danube region,  gave  the  city  and  the  district  in  general  such  an advantage  that  Gaul  almost  entirely  abandoned  the  Danube market.  This  fact  explains  why  Northern  Italy  and  Dalmatia grew  in  prosperity,  while  Central  and  Southern  Italy  gradually decayed.  Aquileia  was  a clearing-house  for  the  army  of  the Danube  in  the  same  way  as  were  Lyons  and  Treves  for  the army  of  the  Rhine.  The  cities  at  the  mouth  of  the  Danube could  hardly  compete  with  her,  as  they  had  no  developed industry  nor  scientific  agriculture.®®  . • ,
+In  comparison  with  Gaul,  the  commercial  life  of  Spain,
+Africa,  and  Britain  did  not  attain  a high  development.  The market  for  the  products  of  these  lands  was  not  very  large, and  their  trade,  apart  from  exports  to  Rome  and  Italy,  was chiefly  internal  and  in  local  products.  The  only  commercial rivals  of  Gaul  in  the  western  part  of  the  Empire  were  the Adriatic  harbours  and  particularly  Aquileia.  The  fertility  of Northern  Italy  and  the  favourable  situation  of  Aquileia, whence  natural  roads  led  to  the  main  rivers  of  the  Danube region,  gave  the  city  and  the  district  in  general  such  an advantage  that  Gaul  almost  entirely  abandoned  the  Danube market.  This  fact  explains  why  Northern  Italy  and  Dalmatia grew  in  prosperity,  while  Central  and  Southern  Italy  gradually decayed.  Aquileia  was  a clearing-house  for  the  army  of  the Danube  in  the  same  way  as  were  Lyons  and  Treves  for  the army  of  the  Rhine.  The  cities  at  the  mouth  of  the  Danube could  hardly  compete  with  her,  as  they  had  no  developed industry  nor  scientific  agriculture.®®  . • ,
 
 The  same  process  of  emancipa,tion  from  Italy,  or  rather a revival  of  the  conditions  which  had  existed  before  the  Roman domination,  was  going  on  in  the  Efist.  Here  again  the  state contributed  greatly  to  the  resumption  of  a lively,  economic activity  by  the  Oriental  provinces  of  the  Empire.  The  armies of  the  middle  and  upper  Euphrates  were  good  customers  for the  inhabitants  of  Syria  and  Asia  Minor.  Another  valuable market  for  the  East  was  Rome  itself,  which  absorbed  large
 
 158  Flavians  and\Antonines  chap.
 
 quantities  of  articles  produced  there  or  imported  thither  from Gentrai  Asia,  China,  and  India,  The  same  was  true  of  Egypt.
-The  army  of  Egypt,  of  course,  was  not  large  enough  for  its consumption  to  form  a considerable  item  in  the  trade-balance of  so  rich  a country  ; but  an  important  market  was  provided by  the  city  of  Rome,  which  Egypt  supplied  with  corn,  linen, paper,  and  goods  manufactured  in  Alexandria  from  raw materials  imported  from  India  and  China.  The  state,  the army,  and  the  city  of  Rome  were  not,  however,  the  largest consumers  of  Oriental  goods.  The  growing  prosperity  of  the cities  of  the  Empire  increased  the  demand  for  articles  of  firPer quality,  which  were  not  exclusively  luxuries  but  mostly things  ministering  to  the  comfort  of  civilized  men,  such  as  the better  brands  of  coloured  woollen  and  linen  stuffs  and  of leather  ware,  more  or  less  artistic  furniture,  fine  silver  plate, perfumes  and  paints,  artistic  toilet  articles,  spices  and  the like.  These  things  became  more  and  more  necessities  of  life for  the  city  population  throughout  the  Empire,  and  it  is  not surprising  that  they  were  imported  in  ever-increasing  quantities from  the  few  places  where  they  were  made  to  the  cities  of  the East  and  the  West.  The  number  of  Alexandrian  articles, for  instance,  found  in  the  half-Greek  cities  of  South  Russia is  astonishing,  and  yet  these  cities  were  not  exceptional.  The trade  of  the  East  with  the  cities  of  the  Empire  was  the  main source  of  wealth  for  the  eastern  provinces  and  for  Egypt.^® ' ' This  Oriental  trade  was  no  longer  concentrated  in  the hands  of  Roman  and  Italian  merchants.  During  the  first century  a.  d.  the  Italian  merchants  gradually  disappeared from  the  East.  The  causes  of  their  disappearance  have  already been  stated.  Discouraged  by  the  bad  conditions  prevailing in  the  East  in  the  second  half  of  the  first  century  b.  c.  and attracted  by  the  new  markets  in  the  West,  the  Italians gradually  moved  from  East  to  West.  When  peace  came and  the  East  began  to  revive,  the  Italians  who  remained behind  were  unable  to  compete  with  the  shrewd  Orientals who  had  never  abandoned  to  the  western  immigrants  the key  positions  of  the  Oriental  trade,  Alexandria  and  the Syro-Phoenician  harbours.  From  here  in  the  second  and first  centuries  b.  c.  the  Syrian  and  Egyptian  merchants had  sent  out  their  agents  to  Delos  and  afterwards  to Puteoli,  and  they  had  maintained  their  depots  (stationes)  all through  the  difficult  times  of  the  civil  wars.  On  the  restoration
+The  army  of  Egypt,  of  course,  was  not  large  enough  for  its consumption  to  form  a considerable  item  in  the  trade-balance of  so  rich  a country  ; but  an  important  market  was  provided by  the  city  of  Rome,  which  Egypt  supplied  with  corn,  linen, paper,  and  goods  manufactured  in  Alexandria  from  raw materials  imported  from  India  and  China.  The  state,  the army,  and  the  city  of  Rome  were  not,  however,  the  largest consumers  of  Oriental  goods.  The  growing  prosperity  of  the cities  of  the  Empire  increased  the  demand  for  articles  of  firPer quality,  which  were  not  exclusively  luxuries  but  mostly things  ministering  to  the  comfort  of  civilized  men,  such  as  the better  brands  of  coloured  woollen  and  linen  stuffs  and  of leather  ware,  more  or  less  artistic  furniture,  fine  silver  plate, perfumes  and  paints,  artistic  toilet  articles,  spices  and  the like.  These  things  became  more  and  more  necessities  of  life for  the  city  population  throughout  the  Empire,  and  it  is  not surprising  that  they  were  imported  in  ever-increasing  quantities from  the  few  places  where  they  were  made  to  the  cities  of  the East  and  the  West.  The  number  of  Alexandrian  articles, for  instance,  found  in  the  half-Greek  cities  of  South  Russia is  astonishing,  and  yet  these  cities  were  not  exceptional.  The trade  of  the  East  with  the  cities  of  the  Empire  was  the  main source  of  wealth  for  the  eastern  provinces  and  for  Egypt.^® ' ' This  Oriental  trade  was  no  longer  concentrated  in  the hands  of  Roman  and  Italian  merchants.  During  the  first century  a.  d.  the  Italian  merchants  gradually  disappeared from  the  East.  The  causes  of  their  disappearance  have  already been  stated.  Discouraged  by  the  bad  conditions  prevailing in  the  East  in  the  second  half  of  the  first  century  b.  c.  and attracted  by  the  new  markets  in  the  West,  the  Italians gradually  moved  from  East  to  West.  When  peace  came and  the  East  began  to  revive,  the  Italians  who  remained behind  were  unable  to  compete  with  the  shrewd  Orientals who  had  never  abandoned  to  the  western  immigrants  the key  positions  of  the  Oriental  trade,  Alexandria  and  the Syro-Phoenician  harbours.  From  here  in  the  second  and first  centuries  b.  c.  the  Syrian  and  Egyptian  merchants had  sent  out  their  agents  to  Delos  and  afterwards  to
+Puteoli,  and  they  had  maintained  their  depots  (stationes)  all through  the  difficult  times  of  the  civil  wars.  On  the  restoration
 
 V Commerce  and  Industry  159
 
@@ -3141,9 +3265,11 @@ The  scantiness  of  our  evidence  on  the  Palmyrene  merchants prevents  us  
 
 V Commerce  and  Industry  i6i
 
-Our  survey  of  the  evolution  of  commerce  in  the  Roman Empire  in  the  first  two  centuries  A.  D.  establishes  the  fact that  commerce,  and  especially  foreign  and  inter -provincial maritime  commerce,  provided  the  main  sources  of  wealth in  the  Roman  Empire.  Most  of  the  nouveaux  riches  owed their  money  to  it.  Industry,  land,  and  money-lending  were regarded  as  more  or  less  safe  investments  for  wealth  gained by  commercial  enterprise.  The  richest  cities  of  the  Empire (I  would  emphasize  the  fact  at  the  risk  of  repetition),  the cities  in  which  the  most  opulent  men  in  the  Roman  world resided,  were  those  that  had  the  most  developed  commerce and  lay  near  the  sea  on  great  trade-routes  or  were  centres of  a lively  river  traffic.-'’*
+Our  survey  of  the  evolution  of  commerce  in  the  Roman
+Empire  in  the  first  two  centuries  A.  D.  establishes  the  fact that  commerce,  and  especially  foreign  and  inter -provincial maritime  commerce,  provided  the  main  sources  of  wealth in  the  Roman  Empire.  Most  of  the  nouveaux  riches  owed their  money  to  it.  Industry,  land,  and  money-lending  were regarded  as  more  or  less  safe  investments  for  wealth  gained by  commercial  enterprise.  The  richest  cities  of  the  Empire (I  would  emphasize  the  fact  at  the  risk  of  repetition),  the cities  in  which  the  most  opulent  men  in  the  Roman  world resided,  were  those  that  had  the  most  developed  commerce and  lay  near  the  sea  on  great  trade-routes  or  were  centres of  a lively  river  traffic.-'’*
 
-Another  source  of  wealth  was  industry.  Goods  which were  produced  by  local  industries,  especially  such  as  could not  be  reproduced  and  imitated  elsewhere,  were  widely distributed  over  the  Empire.  The  East,  and  particularly Asia  Minor  and  Phoenicia,  remained  famous  for  the  production of  fine  coloured  clothes  and  carpets.  Asia  Minor  was  the chief  centre  for  woollen  garments,  Syria  and  Egypt  for  linen.
+Another  source  of  wealth  was  industry.  Goods  which were  produced  by  local  industries,  especially  such  as  could not  be  reproduced  and  imitated  elsewhere,  were  widely distributed  over  the  Empire.  The  East,  and  particularly
+Asia  Minor  and  Phoenicia,  remained  famous  for  the  production of  fine  coloured  clothes  and  carpets.  Asia  Minor  was  the chief  centre  for  woollen  garments,  Syria  and  Egypt  for  linen.
 The  best  leather  goods  were  also  a speciality  of  the  Near East — of  Syria,  Babylonia,  Asia  Minor,  and  Egypt.  The paper  of  Egypt  had  no  rival  except  the  parchment  of  Asia Minor  and  Syria.  Syrian  and  Egyptian  glass  was  still  prized throughout  the  Roman  world.  Fine  jewellery,  too,  was mostly  of  Oriental  origin.  One  fact  is  striking  : industry forsook  the  mainland  of  Greece  for  ever.  Only  one  or  two articles  of  importance  are  named  in  our  sources  as  being produced  by  Greece  itself.®®
 
 The  most  important  feature  in  the  development  of industry  is  its  rapid  decentralization.  The  East  stiU  plays an  important  part  in  industrial  life,  but  it  does  not  stand alone.  The  West  begins  to  develop  a brilliant  industry.
@@ -3245,14 +3371,17 @@ A maker  of  wooden  shoes  (sabots)  in  his  shop.  In  his  riaht  hand
 
 he  holds  a hammer,  in  his  left  a piece  of  wood  (?).  On  the^rall  am shown  his  instruments.  V . ; • un  rne  wau  ai  e
 
-3'  fragment  of  a funeral  stele.  Sens.  In  the 1 Esperandien,  1.  1.,  No.  2780.
+3'  fragment  of  a funeral  stele.  Sens.  In  the
+1 Esperandien,  1.  1.,  No.  2780.
 Metal-ware  shop.  A customer  is  looking  at  two  ^larae  pans hung  on  the  wall,  while  the  shopowner  offers  him  a small  one  ^
 
 4-  fragment  of  a stele.  Sens.  In  the  Museum.
 
-P'  ^3  and  pi.  IX;  E.  Esperandien,  1.  1,,  No  2778' A man  near  a counter,  before  which  lie  a basket  and  a bag.  ’
+P'  ^3  and  pi.  IX;  E.  Esperandien,  1.  1,,  No  2778'
+A man  near  a counter,  before  which  lie  a basket  and  a bag.  ’
 
-n .5'  EFAGMENT  of  a stele.  Sens.  In  the  Museum G.  1. 1.,  p.  87  and  pi.  IX ; E.  Espdrandieu,  1.  1.,  No  2784
+n .5'  EFAGMENT  of  a stele.  Sens.  In  the  Museum
+G.  1. 1.,  p.  87  and  pi.  IX ; E.  Espdrandieu,  1.  1.,  No  2784
 
 m or  merchant  behind  his  counter,  holding  & stilus
 
@@ -3325,7 +3454,8 @@ Besides  commerce,  industry,  and  agriculture  (which  will be  dealt  with  i
 
 170  Flavians  and  iAntonines  chap.
 
-banks,  private  and  municipal,  developed  throughout  the Empire.
+banks,  private  and  municipal,  developed  throughout  the
+Empire.
 
 The  complicated  nature  of  the  business  transacted  by the  many  banks  {Tpdmlcu)  of  Egypt  is  highly  instructive.
 In  the  Ptolemaic  period  the  bank$,  like  commerce  and  industry, had  been  monopolized  by  the  state  and  had  not developed  any  very  considerable  activity.  The  Roman government  set  free  the  banking  business,  and  scores  of private  banks  sprang  up  in  the  various  cities  of  Egypt.  Our information  is,  indeed,  limited  to  some  small  provincial towns,  and  we  cannot  therefore  form  any  conception  of  the business  life  of  bankers  in  such  a great  centre  of  commerce and  industry  as  Alexandria.  But  even  the  local  banks  form a most  interesting  subject  of  study.  It  is  certain  that  they accepted  money  on  deposit  and  paid  interest  on  some  of  these deposits.  It  is  also  clear  that  they  effected  payments  by mere  transfer  from  one  account  to  another.  Even  transfers of  money  from  one  city  to  another  were  occasionally  carried out  through  the  medium  of  local  banks.  Another  important feature  of  banking  operations  was  the  buying  and  selling  of foreign  coins  and  the  testing  of  genuine  and  of  false  or  adulterated coins.  The  extent  to  which  the  Egyptian  banks  were engaged  in  credit  operations  is  unknown.  It  is  evident  that the  money  which  they  accumulated  did  not  lie  idle ; but,  so far  as  our  information  goes,  their  main  occupation  was  to help  their  customers  in  transacting  business,  in  paying  taxes, and  so  forth.
@@ -3414,7 +3544,8 @@ Such  were  the  cities  of  the  Roman  Empire.  The  picture of  their  social
 
 VI
 
-THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS AND  THE  ANTONINES
+THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS
+AND  THE  ANTONINES
 
 The  City  and  the  Country  in  Italy  and  in  the  European Provinces  of  Rome
 
@@ -3424,7 +3555,8 @@ VI
 
 City  and  Country  in  Italy  ^^:8  i
 
-ing  the  silence  from  time  to  time  with  complaints  about  the hardships  of  its  life  and  its  ill  treatment  by  the  cities  and  by the  government,  which  in  its  eyes  represented  them.  These complaints  are  preserved  in  certain  documents,  most  of  them Egyptian  papyri,  some  of  them  engraved  on  stone  in  other parts  of  the  ancient  world.  Indirectly  we  hear  of  the  country population  and  of  its  economic  situation  through  official  and private  documents — ^laws,  edicts  and  rescripts  of  emperors and  imperial  magistrates,  orders  of  municipal  authorities  and decrees  of  municipal  senates,  acts  of  the  representative bodies  of  the  country  population  itself,  decisions  in  lawsuits and  various  business  transactions.  This  information  is, indeed,  scanty  and  very  difficult  to  deal  with.  Hence  it  is not  surprising  that  in  most  modern  works  on  the  Roman Empire  the  country  and  the  country  population  do  not appear  at  all  or  appear  only  from  time  to  time  in  connexion with  certain  events  in  the  life  of  the  state  or  the  cities.  Yet the  question  of  the  conditions  of  life  in  the  country  is  as  vital and  as  important  as  questions  connected  with  the  state  and the  cities.  Without  a careful  investigation  of  this  problem we  can  never  understand  the  social  and  economic  development of  the  ancient  world.
+ing  the  silence  from  time  to  time  with  complaints  about  the hardships  of  its  life  and  its  ill  treatment  by  the  cities  and  by the  government,  which  in  its  eyes  represented  them.  These complaints  are  preserved  in  certain  documents,  most  of  them Egyptian  papyri,  some  of  them  engraved  on  stone  in  other parts  of  the  ancient  world.  Indirectly  we  hear  of  the  country population  and  of  its  economic  situation  through  official  and private  documents — ^laws,  edicts  and  rescripts  of  emperors and  imperial  magistrates,  orders  of  municipal  authorities  and decrees  of  municipal  senates,  acts  of  the  representative bodies  of  the  country  population  itself,  decisions  in  lawsuits and  various  business  transactions.  This  information  is, indeed,  scanty  and  very  difficult  to  deal  with.  Hence  it  is not  surprising  that  in  most  modern  works  on  the  Roman
+Empire  the  country  and  the  country  population  do  not appear  at  all  or  appear  only  from  time  to  time  in  connexion with  certain  events  in  the  life  of  the  state  or  the  cities.  Yet the  question  of  the  conditions  of  life  in  the  country  is  as  vital and  as  important  as  questions  connected  with  the  state  and the  cities.  Without  a careful  investigation  of  this  problem we  can  never  understand  the  social  and  economic  development of  the  ancient  world.
 
 Here  even  more  than  in  other  fields  of  historical  research it  is  very  dangerous  to  generalize  and  to  speak  about  the country  population  as  a unit.  Country  life  differed  in  the various  parts  of  the  ancient  world  according  to  the  economic and  social  conditions  which  prevailed  in  them  ; and  even when  these  various  parts  lost  their  political  independence and  were  incorporated  in  the  Roman  Empire  it  remained as  multiform  as  it  had  been  before.  The  upper  classes in  the  Roman  provinces  and  the  city  population  in  general were  more  or  less  Romanized  and  HeUenized ; city  life assumed  common  forms  all  over  the  Empire ; intellectual interests  and  business  life  were  more  or  less  uniform  in  the various  provinces ; but  country  life,  the  life  of  the  villages and  the  farms,  remained  almost  wholly  unaffected  by  this process  of  unification.  While  Romanization  and  Hellenization succeeded  in  the  cities,  the  country  was  very  slow  to  accept even  the  two  official  languages  of  the  Empire.  It  used  these languages  in  its  dealings  with  the  cities  and  the  a;dministration.
 But  among  themselves,  in  their  homes  and  villages,  the peasants  still  spoke  their  native  tongues.  This  fact  is  well
@@ -3518,7 +3650,8 @@ The  developments  briefly  described  above  were  more  than a threat  to  the
 were  fed  from  South  Russia,  Italy  from  Sicily,  Sardinia,  Spain, Gaul,  Africa,  and  Egypt.  The  spread  of  the  culture  of  vines and  olive-trees,  both  in  West  and  in  East,  not  only  meant economic  ruin  for  Italy  but  might  also  result  in  a com  famine throughout  the  Empire.  Rome,  of  course,  was  safe . Cora  f rorn Egypt  and  coni  from  the  imperial  and  public  lands  in  Sicily, Africa,  Gaul,  and  Spain,  delivered  as  rent  by  the  tenants, secured  a sufficient  supply  for  the  proletarians  of  the  capital and  for  the  court.  Besides,  the  emperors  took  certain  preventive measures  to  guarantee  sufficient  grain  for  the  population of  Rome  in  general  by  giving  her  a prior  claim  upon the  products  of  some  of  the  com-growing  provinces,  in  other words,  by  prohibiting  the  export  of  com  from  Egypt  to  other places  than  Rome  save  in  exceptional  cases.®  But  Rome  was only  one  of  the  cities  of  the  Empire  which  lived  on  imported grain.  We  have  mentioned  those  of  Greece  and  Asia  Minor.
 These  provinces  were  unable  to  live  on  the  import  from  South Russia,  as  its  production  continued  to  decrease  and  much  of the  corn  grown  there  was  used  by  the  imperial  armies  of  the East.  Thus,  over-production  of  wine  and  olive-oil  both  in the  East  and  in  the  West  meant  a permanent  crisis  in  the East.  The  spectre  of  famine  now  hovered  continually  before the  Greek  cities : the  reader  may  recollect  the  vivid  picture in  the  Revelation  of  St.  John,  which  is  now  proved  to  refer to  a widespread  famine  in  Asia  Minor  by  a Latin  inscription of  A.  D.  93,  recently  discovered  at  Antioch  of  Pisidia.*  The Roman  government  could  not  afford  to  let  the  Eastern  provinces starve.  Revolts  like  that  of  the  proletariate  of  Prusa  in  the  time of  Vespasian,  described  by  Dio  of  Prusa,  were  a serious  danger.
 Hence  measures  were  taken  by  the  emperors  to  encourage  the production  of  corn  and  to  limit  the  production  of  wine  and  oil.
-Very  little  is  known  about  them.  We  may  infer  from  one accidental  notice  that  Vespasian  endeavoured  indirectly  to encourage  corn-production  in  Asia.  In  an  inscription  of Cibyra  of  a.  d.  73  a rich  benefactor  orders  the  money  which he  gave  to  the  city  to  be  invested  in  ‘ corn-bearing  lands  ’ , and  directs  that  the  emperor  and  the  senate  shall  be  informed of  the  fact.  This  inscription  seems  inexplicable  except  on the  view  that  it  testifies  to  a recommendation,  at  least,  on the  part  of  the  senate  and  the  emperor  to  the  cities  of  Asia
+Very  little  is  known  about  them.  We  may  infer  from  one accidental  notice  that  Vespasian  endeavoured  indirectly  to encourage  corn-production  in  Asia.  In  an  inscription  of
+Cibyra  of  a.  d.  73  a rich  benefactor  orders  the  money  which he  gave  to  the  city  to  be  invested  in  ‘ corn-bearing  lands  ’ , and  directs  that  the  emperor  and  the  senate  shall  be  informed of  the  fact.  This  inscription  seems  inexplicable  except  on the  view  that  it  testifies  to  a recommendation,  at  least,  on the  part  of  the  senate  and  the  emperor  to  the  cities  of  Asia
 
 The  inscri;^ioii  was  found  in  the  course  of  the  excavations  conducted  there by  Sir  William  Kams ay  and  the  Michigan  Expedition  in  1924.
 
@@ -3528,7 +3661,8 @@ City  and  Country  in  Italy  189
 
 Minor  to  invest  the  funds  of  their  foundations  preferably  in corn-bearing  lands.  Further,  the  emperors  intervened forcibly  to  stop  profiteering  in  times  of  famine.  In  the inscription  of  Antioch  just  mentioned  a governor  of  Domitian takes  strict  and  even  violent  measures  (reminding  us  of  the similar  steps  taken  all  over  Europe  during  the  great  war)  to put  down  such  practices,  and  to  secure  for  the  city  a supply of  comparatively  cheap  grain.^®
 
-However  this  may  have  been,  it  is  well  known  that a general  order  was  issued  by  Domitian  to  promote  the cultivation  of  corn  in  the  provinces  and  to  assist  the  wine producers  of  Italy.  According  to  this  order,  no  new  vineyards were  to  be  planted  in  Italy  or  in  the  provinces.  Further, half  of  the  existing  vineyards  were  to  be  destroyed.  We  know that  this  measure  was  not  carried  out  in  full.  A special embassy  from  Asia  Minor,  headed  by  the  famous  orator Scopelianus,  saved  the  vineyards  of  his  province  and  perhaps of  the  East  in  general.  It  is  probable  also  that  at  least Southern  Gaul  and  Southern  Spain  (the  provinces  of  Narbonensis  and  Baetica)  succeeded  in  keeping  their  vineyards.
+However  this  may  have  been,  it  is  well  known  that a general  order  was  issued  by  Domitian  to  promote  the cultivation  of  corn  in  the  provinces  and  to  assist  the  wine producers  of  Italy.  According  to  this  order,  no  new  vineyards were  to  be  planted  in  Italy  or  in  the  provinces.  Further, half  of  the  existing  vineyards  were  to  be  destroyed.  We  know that  this  measure  was  not  carried  out  in  full.  A special embassy  from  Asia  Minor,  headed  by  the  famous  orator
+Scopelianus,  saved  the  vineyards  of  his  province  and  perhaps of  the  East  in  general.  It  is  probable  also  that  at  least Southern  Gaul  and  Southern  Spain  (the  provinces  of  Narbonensis  and  Baetica)  succeeded  in  keeping  their  vineyards.
 We  know  that  wine  was  exported  from  these  countries  without interruption.  But  it  is  an  exaggeration  to  speak  of Domitian’ s measure  as  being  entirely  abortive.  It  was apparently  enforced  in  Africa;  to  a certain  extent  in  the Danube  provinces,  in  Northern  and  Central  Gaul,  and  in part  of  Spain.  The  fact  is  attested  by  the  countermand of  Probus  (about  two  hundred  years  later)  by  which  permission to  cultivate  vines  was  given  to  the  Danube  lands, Gaul,  Spain,  and  even  Britain,  where  wine  was  never  grown.
 Moreover,  in  Africa  the  well-known  lex  Manciana  (of  the  time of  Trajan)  allows  the  planting  of  new  vineyards  only  to replace  old  ones,  and  another  law  of  Hadrian’s  time  does  not mention  vines  in  speaking  of  the  utilization  of  virgin  and waste  land  for  various  forms  of  cultivation.^^
 
@@ -3541,7 +3675,8 @@ the  virgin  and  waste  soil,  which  were  published  in  and  for Africa,  an
 The  protective  measures  of  Domitian  saved  Italian  viticulture, at  least  to  a certain  extent.  But  they  did  not  succeed in  saving  progressive  agriculture  in  Italy  in  general  and  those who  carried  it  on,  the  middle-class  landowners.  In  the  crisis at  the  end  of  the  first  century  the  middle  class  was  the  first to  suffer.  The  decay  of  industry  and  of  commerce,  which were  not  protected  by  the  emperors,  accelerated  their  ruin.
 Besides,  labour  and  especially  slave  labour,  on  which  scientific agriculture  was  based,  became  more  and  more  expensive, and  the  quality  of  the  slaves,  who  were  mostly  barbarians, increasingly  worse.  It  is  no  wonder  that  the  city  bourgeoisie of  Italy  was  unable  to  compete  with  the  large  capitalists  of the  city  of  Rome.  The  appearance  of  the  latter  class  meant in  fact  the  complete  ruin  of  scientific  agriculture.
 
-It  is  needless  to  labour  this  point.  Landowners  like Pliny  the  Younger  may  have  been  good  business  men  and good  managers  of  their  affairs  in  general,  selling  and  buying land,  lending  money,  and  so  forth.  But  agricultural  prosperity cannot  be  based  on  men  of  such  a type.  They  never  lived  on their  estates,  as  they  were  busy  in  the  city,  and  they  never depended  entirely  on  the  income  which  they  received  from one  estate,  as  was  the  case  with  many  members  of  the  city bourgeoisie  of  former  times.  Their  attitude  was,  as  we  have said,  that  of  rentiers.  They  wished  to  have  as  little  trouble as  possible,  even  at  the  expense  of  their  income.  The  safest way  to  receive  a good  but  moderate  income  from  the  land was,  not  to  cultivate  it  in  the  scientific  way  by  means  of slaves,  which  involved  a large  amount  of  personal  attention, but  to  let  it.  This  system  was  already  used  by  the  great landlords  in  the  first  century  b.  c.  It  revived  again  after  the ruin  of  the  city  bourgeoisie,  which  in  the  Augustan  period took  the  place  of  the  magnates  of  the  first  century,  at  least  in Central  and  Northern  Italy,  and  which  included  the  veterans of  the  revolutionary  armies.  The  system  of  letting  meant, of  course,  giving  up  scientific  management  and  to  a certain extent  the  cultivation  of  the  vine.  Tenants,  especially  longterm tenants,  are  rarely  good  farmers,  and  in  particular  good
+It  is  needless  to  labour  this  point.  Landowners  like
+Pliny  the  Younger  may  have  been  good  business  men  and good  managers  of  their  affairs  in  general,  selling  and  buying land,  lending  money,  and  so  forth.  But  agricultural  prosperity cannot  be  based  on  men  of  such  a type.  They  never  lived  on their  estates,  as  they  were  busy  in  the  city,  and  they  never depended  entirely  on  the  income  which  they  received  from one  estate,  as  was  the  case  with  many  members  of  the  city bourgeoisie  of  former  times.  Their  attitude  was,  as  we  have said,  that  of  rentiers.  They  wished  to  have  as  little  trouble as  possible,  even  at  the  expense  of  their  income.  The  safest way  to  receive  a good  but  moderate  income  from  the  land was,  not  to  cultivate  it  in  the  scientific  way  by  means  of slaves,  which  involved  a large  amount  of  personal  attention, but  to  let  it.  This  system  was  already  used  by  the  great landlords  in  the  first  century  b.  c.  It  revived  again  after  the ruin  of  the  city  bourgeoisie,  which  in  the  Augustan  period took  the  place  of  the  magnates  of  the  first  century,  at  least  in Central  and  Northern  Italy,  and  which  included  the  veterans of  the  revolutionary  armies.  The  system  of  letting  meant, of  course,  giving  up  scientific  management  and  to  a certain extent  the  cultivation  of  the  vine.  Tenants,  especially  longterm tenants,  are  rarely  good  farmers,  and  in  particular  good
 
 VI
 
@@ -3586,7 +3721,8 @@ O
 gradual  urbanization,  the  transformation  of  tribes  and  clans, of  'pagi  and  vid,  into  territories  with  an  urban  centre  administered by  magistrates  who  resided  in  the  city,  has  been  frequently treated.  As  one  of  the  forms  in  which  the  antagonism between  the  city  and  the  country  was  manifested,  the  relations between  the  Gaugemeinde  and  the  Stadtgemeinde  have,  of course,  a certain  importance  for  our  special  investigation.
 
 We  begin  with  Sicily,  Sardinia,  and  Corsica.  In  the preceding  chapters  it  has  been  shown  that  Sicily  in  the  time of  the  late  Republic  and  the  early  Empire,  except  for  a short interval  during  the  last  stages  of  the  civil  wars,  was  still  one of  the  granaries  from  which  large  quantities  of  corn  were exported  to  Rome.  The  testimony  of  Strabo  and  scattered notices  of  a later  date  furnish  decisive  evidence  on  this  point.
-We  have  now  to  inquire  what  were  the  main  features  of  the social  and  economic  organization  of  the  island  during  the early  Empire  as  compared  with  the  Republican  period.  It is  difficult  to  believe  that  Sicily,  like  Greece  and  Italy,  was entirely  subdivided  into  city-territories.  Evidently  the Phoenician  part  of  the  island  and  the  extensive  regions  in  the interior  were  not  thus  organized  under  Phoenician  and  Greek domination.  The  Romans  never  promoted  a thorough urbanization  of  Sicily.  Not  a single  new  city  was  founded  by them,  nor  did  they  make  any  attempt  to  revive  the  decayed Greek  cities.  In  the  Phoenician  part  they  maintained  even such  a peculiar  institution  as  the  Asiatic  temple  of  Venus  at Eryx  with  its  large  number  of  sacred  slaves  and  extensive  territory. The  picture  which  Cicero  gives  of  the  island  shows  that Rome  divided  the  Greek  cities  into  several  classes  according to  their  attitude  towards  her,  and  jealously  kept  the  public lands  which  were  not  assigned  to  the  territory  of  one  or  other of  these  cities,  whether  in  the  Phoenician  or  the  Greek  areas, as  ager  publicus  populi  Romani  to  be  rented  to  Roman  citizens and  provincials  by  the  Roman  censors.
+We  have  now  to  inquire  what  were  the  main  features  of  the social  and  economic  organization  of  the  island  during  the early  Empire  as  compared  with  the  Republican  period.  It is  difficult  to  believe  that  Sicily,  like  Greece  and  Italy,  was entirely  subdivided  into  city-territories.  Evidently  the
+Phoenician  part  of  the  island  and  the  extensive  regions  in  the interior  were  not  thus  organized  under  Phoenician  and  Greek domination.  The  Romans  never  promoted  a thorough urbanization  of  Sicily.  Not  a single  new  city  was  founded  by them,  nor  did  they  make  any  attempt  to  revive  the  decayed Greek  cities.  In  the  Phoenician  part  they  maintained  even such  a peculiar  institution  as  the  Asiatic  temple  of  Venus  at Eryx  with  its  large  number  of  sacred  slaves  and  extensive  territory. The  picture  which  Cicero  gives  of  the  island  shows  that Rome  divided  the  Greek  cities  into  several  classes  according to  their  attitude  towards  her,  and  jealously  kept  the  public lands  which  were  not  assigned  to  the  territory  of  one  or  other of  these  cities,  whether  in  the  Phoenician  or  the  Greek  areas, as  ager  publicus  populi  Romani  to  be  rented  to  Roman  citizens and  provincials  by  the  Roman  censors.
 
 The  land  which  belonged  to  the  territories  of  the  cities (with  the  exception  of  those  few  which  were  exempt  from  the land-tax)  * paid  the  tenth  part  of  the  produce  to  the  Roman treasury.  The  collection  of  this  tithe  was  regulated  by  a law of  Hiero  II,  which  was  not  changed  by  the  new  rulers.  In these  territories  the  land  was  in  the  hands  of  the  city  bourgeoisie, those  whom  Cicero  calls  the  possessor es  or  aratores
 
@@ -3622,7 +3758,10 @@ On  Corsica  we  have  almost  no  information.  It  remained a land  of  forest
 
 198  Flavians  and  ^ntonines  chap.
 
-Spain  has  always  been  considered  the  stronghold  of Romanity,  the  most  thoroughly  Romanized  province  in  the West.  Apart  from  the  fact  that  the  country  still  speaks a Romance  language— less  near,  indeed,  to  Latin  than  is Roumanian,  the  language  of  the  latest  and  the  most  shortlived province  of  the  Empire~the  supporters  of  this  view point  out  that  Spain  was  (after  Sicily,  Sardinia,  and  Corsica) the  most  ancient  province  of  Rome,  and  that  she  was  completely urbanized  by  the  Romans,  all  Spanish  tribes  and  towns having  received  Latin  rights  from  Vespasian.  There  is  no doubt  that  one  part  of  Spain  was  thoroughly  Romanized and  urbanized.  Baetica  was  a bit  of  Italy  in  Spain,  as Narbonensis  was  in  Gaul.  The  same  (more  or  less)  must  be  said of  the  coast  of  Tarraconensis  and  of  the  lowlands  of  Lusitania.
+Spain  has  always  been  considered  the  stronghold  of
+Romanity,  the  most  thoroughly  Romanized  province  in  the
+West.  Apart  from  the  fact  that  the  country  still  speaks a Romance  language— less  near,  indeed,  to  Latin  than  is
+Roumanian,  the  language  of  the  latest  and  the  most  shortlived province  of  the  Empire~the  supporters  of  this  view point  out  that  Spain  was  (after  Sicily,  Sardinia,  and  Corsica) the  most  ancient  province  of  Rome,  and  that  she  was  completely urbanized  by  the  Romans,  all  Spanish  tribes  and  towns having  received  Latin  rights  from  Vespasian.  There  is  no doubt  that  one  part  of  Spain  was  thoroughly  Romanized and  urbanized.  Baetica  was  a bit  of  Italy  in  Spain,  as Narbonensis  was  in  Gaul.  The  same  (more  or  less)  must  be  said of  the  coast  of  Tarraconensis  and  of  the  lowlands  of  Lusitania.
 This  need  not  surprise  us,  for  these  parts  of  Spain  had  had a long  cultural  development  before  the  Roman  domination.
 We  know  how  old  Iberian  civilization  was,  and  how  closely connected  with  the  other  civilizations  of  the  Southern  Mediterranean as  early  as  the  Minoan  period.  We  know,  also,  that both  Greeks  (the  Phocaeans)  and  Phoenicians  (colonists  first from  Tyre,  later  from  Carthage)  settled  down  in  Southern Spain  and  introduced  city  life  in  its  Greco-Oriental  form.^® The  Romans  were  the  last  to  come.  They  took  over  what they  found  and  did  not  at  first  add  very  much  of  their  own.
 Gradually,  however,  Spain  and  especially  Baetica  became the  happy  land  of  Roman  colonization.  Thousands  of Italians,  besides  veteran  soldiers,  settled  in  the  ancient  cities of  Baetica  and  of  parts  of  Tarraconensis  and  Lusitania.
@@ -3636,7 +3775,8 @@ VI
 
 City  and  Country  in  Spain  199
 
-a prosperous  industry,  particularly  the  fabrication  of  steel and  the  weaving  of  linen  garments.  This  economic  activity, and  above  all  the  mining  industry,  was  developed  by  the Romans.  For  Spain  was  the  richest  mining  district  of  the growing  Empire,  and  the  earliest  to  be  exploited.  Much attention  was  paid  also  to  the  excellent  olive-oil  of  the country,  which  was  better  and  cheaper  than  that  of  Italy.^^ Rich  and  prosperous  as  it  was,  Southern  Spain  remained for  long  years  a land  of  Italian  colonization.  Many  a Roman capitalist,  both  of  the  senatorial  and  of  the  equestrian  class, invested  money  in  Spanish  land.  Together  with  the  descendants of  the  old  colonists  and  some  representatives  of  the pre-Roman  upper  class,  the  new-comers  constituted  the  city bourgeoisie.  Among  them  were  to  be  found  business-managers of  Italian  capitalists  and  agents  of  the  emperors,  some  of  whom settled  down  in  the  attractive  province.  These  continued to  grow  in  numbers  and  in  wealth.  Their  income  was mainly  derived  from  agriculture.  We  know  that  both  in Baetica  and  in  Lusitania  the  Roman  colonists  received unusually  large  holdings.  This  was  the  original  source  of their  wealth,  which  steadily  increased  till  it  reached  its  climax in  the  second  century  a.  d.  The  beautiful  ruins  of  the  cities of  Baetica,  Lusitania,  and  part  of  Tarraconensis — ^notably those  of  Tarraco  and  Emerita — attest  a splendid  growth  of prosperity.  It  is  reasonable  to  suppose  that  the  foundation of  this  wealth  was  the  exploitation  of  the  land.  Good  examples of  rich  landowners  are  the  families  of  the  Emperors  Trajan and  Hadrian.  Labour  for  such  estates  and  for  the  mines  was probably  supplied  by  the  natives,  who  remained  what  they had  always  been — tillers  of  the  soil  and  miners.^®
+a prosperous  industry,  particularly  the  fabrication  of  steel and  the  weaving  of  linen  garments.  This  economic  activity, and  above  all  the  mining  industry,  was  developed  by  the Romans.  For  Spain  was  the  richest  mining  district  of  the growing  Empire,  and  the  earliest  to  be  exploited.  Much attention  was  paid  also  to  the  excellent  olive-oil  of  the country,  which  was  better  and  cheaper  than  that  of  Italy.^^ Rich  and  prosperous  as  it  was,  Southern  Spain  remained for  long  years  a land  of  Italian  colonization.  Many  a Roman capitalist,  both  of  the  senatorial  and  of  the  equestrian  class, invested  money  in  Spanish  land.  Together  with  the  descendants of  the  old  colonists  and  some  representatives  of  the pre-Roman  upper  class,  the  new-comers  constituted  the  city bourgeoisie.  Among  them  were  to  be  found  business-managers of  Italian  capitalists  and  agents  of  the  emperors,  some  of  whom settled  down  in  the  attractive  province.  These  continued to  grow  in  numbers  and  in  wealth.  Their  income  was mainly  derived  from  agriculture.  We  know  that  both  in
+Baetica  and  in  Lusitania  the  Roman  colonists  received unusually  large  holdings.  This  was  the  original  source  of their  wealth,  which  steadily  increased  till  it  reached  its  climax in  the  second  century  a.  d.  The  beautiful  ruins  of  the  cities of  Baetica,  Lusitania,  and  part  of  Tarraconensis — ^notably those  of  Tarraco  and  Emerita — attest  a splendid  growth  of prosperity.  It  is  reasonable  to  suppose  that  the  foundation of  this  wealth  was  the  exploitation  of  the  land.  Good  examples of  rich  landowners  are  the  families  of  the  Emperors  Trajan and  Hadrian.  Labour  for  such  estates  and  for  the  mines  was probably  supplied  by  the  natives,  who  remained  what  they had  always  been — tillers  of  the  soil  and  miners.^®
 
 Southern  Spain,  however,  contained  large  tracts  of  land which  were  not  in  the  hands  of  private  owners.  From  the first  years  of  the  conquest  the  Roman  people  possessed  large estates  and  most  of  the  mines.  As  in  Africa  and  in  Asia,  the emperors  of  the  Julio-Claudian  dynasty  rivalled  the  Roman people  in  the  extent  of  their  properties,  which  they  steadily enlarged  by  confiscation  and  inheritance.  The  largest  confiscations were  carried  out  by  Nero,  and  in  the  second  century they  were  represented  by  huge  tracts  of  patrimonial  land.
 The  same  fate  befell  most  of  the  mines. On  the  mode  of cultivation  of  these  patrimonial  and  public  lands  information fails,  but  we  may  fairly  suppose  that  it  did  not  differ  from
@@ -3710,7 +3850,8 @@ Jan.  : sacfifioant  dis  penatibus).  (5)  Grinding  grain  (Verg.,  Georg,,  i
 
 It  is  noticeable  that  this  rustic  pictorial  calendar  (the  designs  of  which  were certainly  taken  from  illustrated  manuscripts)  deals  almost  exclusively  with viticulture  and  gardening.  We  must  remember  that  Vienna  was  a great  centre of  agricultural  life  and  that  her  speciality  was  her  famous  wine.  Compare  the large  number  of  mosaics  found  at  Vienna  which  refer  to, wine  and  vine-planting {Invent,  des  mos.,  Nos.  169,  174,  187,  207,  220,  236,  243).
 
-A RUSTIC  PICTORIAL  CALENDAR (Mosaic  of  Vienna)
+A RUSTIC  PICTORIAL  CALENDAR
+(Mosaic  of  Vienna)
 
 XXVIIL  AGRICULTURE  IN  SOUTH  GAUL
 
@@ -3720,7 +3861,8 @@ City  and  Country  in  Caul  205
 
 These  facts  are  proved  not  only  by  the  descriptions  of  Gaul  in Polybius,  Strabo,  Caesar,  &c.,  but  also  by  the  hundreds  of ruins  of  large  and  small  villas  which  cover  the  soil  of  the Gallic  lands.  The  distribution  of  such  villas  all  over  the country  is  a well-known  fact,  on  which  it  is  unnecessary  to insist.  Careful  excavations  made  in  recent  years  both  in France  and  Belgium  and  on  the  Rhine  (especially  its  left bank)  have  fully  illustrated  the  different  types  of  these domains  : on  the  one  hand,  the  large  villas  of  rich  landowners,  the  scattered  farms  of  the  cultivators,  and  the  extensive vici  of  workmen  attached  (not  by  any  law  but  by  the economic  conditions)  to  the  villas,  and  on  the  other  the  more modest  villas,  similar  to  those  of  Pompeii.  It  is  worthy  of note  that  many  of  the  modern  names  of  cities  and  villages in  these  lands  are  derived  from  the  names  of  the  owners  of the  villas.*  They  may,  indeed,  be  counted  by  thousands.®® It  is  also  a significant  fact  that  many  temples  of  the  native gods  of  Central,  Northern,  and  Western  Gaul  were  not  connected with  the  cities  but  formed  centres  of  worship  for  the country  people  who  lived  in  native  Celtic  villages.  Some  of these  villages  have  been  excavated,  and  we  find  that  they  do not  differ  very  much  from  the  Celtic  villages  of  the  pre-Roman period.  Another  interesting  fact  is  the  existence  of  many theatres  scattered  all  over  the  land  and  associated  mostly with  the  rural  temples  just  mentioned.  Originally,  no  doubt, they  were  used  mostly  for  religious  ceremonies  connected  with the  native  cults.®’
 
-We  pass  to  Germany.  It  is  well  known  that  the  two Roman  provinces  on  the  Rhine,  Lower  and  Upper  Germany {Germania  inferior  and  superior),  were  of  comparatively late  origin  (a.  d.  8,2-90),  and  that  the  Rhine  long  formed the  military  frontier  of  the  provinces  of  Gaul.  We  cannot here  narrate  once  more  the  history  of  the  military  occupation of  the  Rhine  by  the  Romans.®®  It  will  be  enough  to  say  that, after  the  failure  of  Augustus  to  form  a province  of  Germany and  to  advance  the  frontier  to  the  Elbe,  the  Rhine  remained for  about  sixty  years  the  frontier  [of  the  Empire.  Military considerations  on  the  one  hand,  and  the  over-population  of Gaul  on  the  other,  combined  with  the  necessity  of  finding good  arable  land  for  veteran  soldiers,  forced  Vespasian  and
+We  pass  to  Germany.  It  is  well  known  that  the  two
+Roman  provinces  on  the  Rhine,  Lower  and  Upper  Germany {Germania  inferior  and  superior),  were  of  comparatively late  origin  (a.  d.  8,2-90),  and  that  the  Rhine  long  formed the  military  frontier  of  the  provinces  of  Gaul.  We  cannot here  narrate  once  more  the  history  of  the  military  occupation of  the  Rhine  by  the  Romans.®®  It  will  be  enough  to  say  that, after  the  failure  of  Augustus  to  form  a province  of  Germany and  to  advance  the  frontier  to  the  Elbe,  the  Rhine  remained for  about  sixty  years  the  frontier  [of  the  Empire.  Military considerations  on  the  one  hand,  and  the  over-population  of Gaul  on  the  other,  combined  with  the  necessity  of  finding good  arable  land  for  veteran  soldiers,  forced  Vespasian  and
 
 * The  estates  ( fundi)  were  designated  by  the  owners’  names  formed  into  an
 adjective  by  means  of  the  suffix  -acus  ox  -anus*
@@ -3789,19 +3931,22 @@ VI  City  and  Country  in  Germany  209
 wealth  by  selling  goods  to  the  Rhine  army,  invested  their money,  as  might  be  expected,  in  profitable  undertakings  in the  vicinity,  and  their  example  was  followed  by  the  merchants of  Cologne  and  the  other  commercial  cities  on  the  Rhine.
 The  idea  of  producing  com,  cattle,  and  wine  on  the  spot instead  of  importing  them,  and  of  manufacturing  wool,  metals, leather  wares  and  other  goods  in  the  neighbourhood,  instead of  shipping  them  from  far  distant  places,  was  natural  enough.
 The  easiest  way  of  realizing  it  was  to  promote  agriculture,  cattlebreeding,  and  viticulture  on  a large  scale  and  on  capitalistic lines.  Gradually,  therefore,  the  left  bank  of  the  Rhine,  along with  the  valleys  of  the  Moselle  and  of  the  Meuse,  became  a great  centre  of  capitalistic  and  mostly  agricultural  enterprise.
-It  became,  in  M.  Cumont’s  phrase,  a land  ‘ non  de  villes,  mais de  villas  ’ . Its  economic  condition  is  depicted  on  the  splendid funeral  monuments  which  the  wealthy  merchants  and  landowners  of  modem  Belgium,  Luxembourg,  and  above  all  the neighbourhood  of  Treves,  built  for  themselves  all  over  the country.  The  bas-reliefs  which  adorned  these  pillar-monuments have  already  been  mentioned  in  connexion  with  the development  of  wholesale  commerce  in  Gaul  and  on  the Rhine.  They  are  no  less  important  as  illuminating  evidence of  the  rapid  evolution  of  agriculture.  Further  testimony  to the  prosperity  of  the  whole  region  is  furnished  by  the  fine  ruins of  large  villas  which  are  to  be  seen  everywhere.  Most  of  these villas  were  either  luxurious  residences  of  the  city  merchants or  big  agricultural  and  industrial  concerns,  combining  a luxurious summer  abode  with  a series  of  buildings  of  a purely business  character.*^
+It  became,  in  M.  Cumont’s  phrase,  a land  ‘ non  de  villes,  mais de  villas  ’ . Its  economic  condition  is  depicted  on  the  splendid funeral  monuments  which  the  wealthy  merchants  and  landowners  of  modem  Belgium,  Luxembourg,  and  above  all  the neighbourhood  of  Treves,  built  for  themselves  all  over  the country.  The  bas-reliefs  which  adorned  these  pillar-monuments have  already  been  mentioned  in  connexion  with  the development  of  wholesale  commerce  in  Gaul  and  on  the
+Rhine.  They  are  no  less  important  as  illuminating  evidence of  the  rapid  evolution  of  agriculture.  Further  testimony  to the  prosperity  of  the  whole  region  is  furnished  by  the  fine  ruins of  large  villas  which  are  to  be  seen  everywhere.  Most  of  these villas  were  either  luxurious  residences  of  the  city  merchants or  big  agricultural  and  industrial  concerns,  combining  a luxurious summer  abode  with  a series  of  buildings  of  a purely business  character.*^
 
 The  funeral  monuments  and  the  ruins  of  villas  tell  us  also of  the  social  conditions  of  the  land.  Labour  for  the  large agricultural  concerns  was  furnished  by  the  native  population, by  the  Ubii,  Treveri,  &c.,  who  lived  in  villages  and  huts  near the  great  villas.  The  bas-reliefs  of  the  Igel  monument  near Treves  and  the  ruins  of  villages  near  some  of  the  Belgian  villas show  that  the  native  population  gradually  became  clients, and  in  some  cases  tenants,  of  the  rich  city  merchants.  Though the  bas-reliefs  of  Neumagen,  which  represent  peasants  making money  payments  to  a city  man,  assisted  by  one  or  more  clerks, do  not  necessarily  depict  the  coloni  of  a great  landowner  paying their  rent,  yet  the  scene  on  the  Igel  monument,  where  peasants bring  gifts  in  kind  to  their  master,  reminds  us  so  strongly  of  the 2354-=  p
 
 ■ DESCRIPTION  OF  PLATE  XXX,  ,
 
-i.DNE  OF  THE  SCULPTURES . OF  A FUNERAL  MONUMENT  OF NEUMAGEN  (RESTORED).  Found  at  Neumagen.  Museum  of  Treves.
+i.DNE  OF  THE  SCULPTURES . OF  A FUNERAL  MONUMENT  OF
+NEUMAGEN  (RESTORED).  Found  at  Neumagen.  Museum  of  Treves.
 Hettner,  Fuhrer,  &c.,  p.  14  ; E.  Foizer,  ' Ein  Neumagener  ScME  neii  erganzt in  Bonn.  Jahrb.,  120  (1911),  p.  236;  E.  Esp6randieu,  gSn.,^  vi,  No.  5193  ;
 Germania  Romana  (Atlas),  pi.  XLII,  2 ; S.  Reinach,  Rip.  d.  rei.,  ii,  p.  90,  5, and  iii,  p.  528,  7.
 
 A rowing  barge  loaded  with  four  large  wine-barrels,  and  manned  by  six oarsmen  and  two  steersmen,  one  of  whom  is  marking  the  time  by  clapping  his hands.  The  barge,  according  to  the  restoration,  had  its  prow  and  stern  adorned with  a ram's  and  a wolf’s  head.  '
 
-: 2-3.  FRAGMENTS  OF  BAS-RELIEFS  ON  THE  FUNERAL  MONUMENT OF  A RICH  MERCHANT  OF  MOGUNTIACUM.  Found  at  Mainz.  Centra!
+: 2-3.  FRAGMENTS  OF  BAS-RELIEFS  ON  THE  FUNERAL  MONUMENT
+OF  A RICH  MERCHANT  OF  MOGUNTIACUM.  Found  at  Mainz.  Centra!
 Museum  of  Mainz.  Mainzer  Zeitschr if t,  i (1906),  p.  31  ; E.  Espdrandieu,  Rec.gin., vii,  No.  5833  ; S.  Reinach,  Rip.  d.  rel.,  ii,  p.  71,  3,  4;  Germania  Romana  (Atlas), pL  XLII,  8,  and  5.  To  the  same  monument  belongs  the  bas-relief,  pi.  XX,  2.
 
 Three  workmen  rolling  barrels  up  a plank,  which  leads  apparently  to  a ship.
@@ -3893,7 +4038,8 @@ VI  City  and  Country  in  Britain  213
 
 occupation  of  the  Western  uplands  on  the  one  hand  and  on the  other  by  the  construction  of  the  Roman  limes,  comparable to  the  German  limes,  against  Scotland,  amounted  in fact  to  an  extension  of  the  provinces  of  Gaul  and  Germany northwards,  with  the  shortest  possible  military  frontier.  In its  social  and  economic  development  Roman  Britain  shows a great  similarity  to  the  Rhine  lands,  especially  those  on  the right  bank  of  the  river.  The  brilliant  sketch  of  the  Romanization  of  the  province  by  the  late  F.  Haverfield  enables  me  to confine  myself  to  a few  brief  remarks.^®
 
-Life  on  the  military  frontier  was,  of  course,  almost  identical with  that  on  the  Rhine.  Peculiar  as  it  is  and  worth a closer  study,  it  has  but  little  bearing  on  our  subject.  City life  in  the  lowlands  developed  in  close  connexion  with  the conquest  and  the  military  occupation  of  the  island.  The  four colonies  of  Britain  (Camulodunum,  Glevum,  Eburacum,  and Lindura)  were  aU  of  military  origin  and  are  comparable  therefore to  Colonia  Agrippinensis,  Castra  ’^tera  (or  Colonia  Ulpia Trajana),  Novaesium,  Bonna,  Moguntiacum,  &c.,  in  Germany. The  richest  commercial  city  was  Londinium,  which played  in  the  life  of  Britain  the  same  part  as  Treves  and  Lyons in  the  life  of  Gaul  and  Germany.  The  health  resort  of  Bath  may be  compared  with  the  many  watering-places  on  the  Rhine.  The other  Roman  cities  of  Britain,  like  most  of  the  cities  of  Central and  Northern  Gaul  and  Upper  Germany,  were  towns  of  the Celtic  population  which  provided  a market  for  farmers, chefs-lieux  of  tribal  and  rural  districts,  the  centres  of  their administrative,  religious,  commercial,  and  industrial  life.
+Life  on  the  military  frontier  was,  of  course,  almost  identical with  that  on  the  Rhine.  Peculiar  as  it  is  and  worth a closer  study,  it  has  but  little  bearing  on  our  subject.  City life  in  the  lowlands  developed  in  close  connexion  with  the conquest  and  the  military  occupation  of  the  island.  The  four colonies  of  Britain  (Camulodunum,  Glevum,  Eburacum,  and
+Lindura)  were  aU  of  military  origin  and  are  comparable  therefore to  Colonia  Agrippinensis,  Castra  ’^tera  (or  Colonia  Ulpia Trajana),  Novaesium,  Bonna,  Moguntiacum,  &c.,  in  Germany. The  richest  commercial  city  was  Londinium,  which played  in  the  life  of  Britain  the  same  part  as  Treves  and  Lyons in  the  life  of  Gaul  and  Germany.  The  health  resort  of  Bath  may be  compared  with  the  many  watering-places  on  the  Rhine.  The other  Roman  cities  of  Britain,  like  most  of  the  cities  of  Central and  Northern  Gaul  and  Upper  Germany,  were  towns  of  the Celtic  population  which  provided  a market  for  farmers, chefs-lieux  of  tribal  and  rural  districts,  the  centres  of  their administrative,  religious,  commercial,  and  industrial  life.
 Two  of  them,  Calleva  Atrebatum  and  Venta  Silurum,  have been  thoroughly  excavated  and  they  present  the  picture  of a large  village  with  some  public  buildings.
 
 Like  Northern  Gaul  and  Germany,  Britain  was  a land  not of  cities  but  of  farms  and  agricultural  estates,  a land  of  villas and  squires,  not  of  peasants  and  small  proprietors.  These landowners  were  partly  Roman  emigrants  and  veterans  and their  descendants,  partly  representatives  of  the  native  Celtic aristocracy.  This  character  of  the  lowlands  is  proved  by  the widely  distributed  remains  of  villas.  Although,  in  accordance with  the  smaller  scale  on  which  life  developed  in  Britain,  none of  them  was  as  large  and  as  luxurious  as  the  villas  of  Treves, the  courtyard  type  represents  the  houses  of  great  landowners combined  with  a large  farm  run  on  capitalistic  lines.  The
@@ -4000,7 +4146,8 @@ gave  to  the  more  important  centres  of  urban  life  the  constitu-Uon  of 
 
 The  chief  economic  resources  of  Noricum  were  rich  iron and  lead  mines,  forests,  excellent  pasture  land,  and  some  good fields.  These  were  mostly  in  the  hands  of  the  rich  city  bourgeoiste.  The  mines  were  owned  chiefly  by  the  state  and  were run,  as  in  Dalmatia  and  Spain,  through  the  medium  of  substantial  entrepreneurs’  (conductores).  The  forests,  pasture lands,  and  fields  belonged  to  the  citizens  of  the  cities.  The less  attractive  parts  of  the  territory  were  probably  left  in the  hands  of  the  native  peyegrini.^  ■
 
-We  now  turn  to  the  lands  inhabited  by  the  two  leading  races of  the  Danube  region  the  Illyrians  and  the  Thracians One  section  of  the  Illyrians,  which  had  a strong  admixture  of Celtic  blood,  namely  Histria,  became  part  of  Italy  at  an  early date ; another  which  shared  the  land  with  Thracian  and  Celtic tribes  was  incorporated  in  the  Roman  Empire  as  the  province of  Illyricum,  to  be  later  subdivided  into  the  mainly  Illyrian piovinces  of  Dalmatia  and  the  two  Pannonias,  and  the  chiefly 1 hracian  provinces  of  Moesia  Superior  and  Moesia  Inferior, toe  former  being  Thraco-Illyrian,  the  latter  almost  purely 1 hracian  The  absence  of  any  general  work  of  recent  date on  the  Illyrian  and  Thracian  provinces,  comparable  to the  volumes  of  C.  Jullian,  F,  Haverfield,  F.  Cumont,  and
+We  now  turn  to  the  lands  inhabited  by  the  two  leading  races of  the  Danube  region  the  Illyrians  and  the  Thracians
+One  section  of  the  Illyrians,  which  had  a strong  admixture  of Celtic  blood,  namely  Histria,  became  part  of  Italy  at  an  early date ; another  which  shared  the  land  with  Thracian  and  Celtic tribes  was  incorporated  in  the  Roman  Empire  as  the  province of  Illyricum,  to  be  later  subdivided  into  the  mainly  Illyrian piovinces  of  Dalmatia  and  the  two  Pannonias,  and  the  chiefly 1 hracian  provinces  of  Moesia  Superior  and  Moesia  Inferior, toe  former  being  Thraco-Illyrian,  the  latter  almost  purely 1 hracian  The  absence  of  any  general  work  of  recent  date on  the  Illyrian  and  Thracian  provinces,  comparable  to the  volumes  of  C.  Jullian,  F,  Haverfield,  F.  Cumont,  and
 
 me  so-called  some  of  which  were  afterwards
 
@@ -4043,7 +4190,8 @@ Italians  resident  in  the  Histrian  cities  also  owned  large factories  of 
 
 Much  less  Romanized  was  the  interior  of  the  peninsula and  the  land  behind  the  territory  of  Tergeste.  Tergeste itself  was  originally  an  Illyrian  settlement  and  afterwards a village  of  the  Celtic  Carni.  We  have  already  quoted  the inscription  which  speaks  of  the  Cami  and  Catali  as  being attached  to  Tergeste  : their  conditions  of  life  were  probably of  the  primitive  rural  type.  Their  ‘ chiefs’  became  Roman citizens,  but  the  other  members  of  these  tribes  probably never  attained  the  Roman  franchise.  The  same  is  true  of the  Illyrian  tribes  in  Histria,  as  is  shown  by  the  Latin  inscriptions  they  have  left,  for  instance,  those  of  the  territory  of Nesactium  and  Piquentum.®’
 
-_ The  Illyrians  of  Dalmatia,  Pannonia,  and  of  one  part  of Moesia  S uperior  were  not  a pure  race.  The  earliest  population of  these  lands  was  Thracian.  Then  came  the  Illyrians,  who enslaved  it.  Later  appeared  the  Celts,  who  mixed  with  the most  important  of  the  Illyrian  tribes— the  Libumians, Dalmatians,  lapudians,  and  Maezaeans  in  the  Northern  parts ot  the  Adriatic  area  and  the  Taulantians,  the  Encheleians,  and the  Ardiaeans  in  the  Southern  regions.  The  Illyrians  when they  hrst  came  into  contact  with  the  Romans  (in  the  third century  b c.)  had,  like  the  Iberians  in  Spain,  a long  historical them.  In  the  late  Bronze  and  in  the  early  Iron  Age they  had  been  strongly  influenced  by  the  late  Minoan  civilization.  Very  early  they  had  come  into  touch  with  the  Greeks.
+_ The  Illyrians  of  Dalmatia,  Pannonia,  and  of  one  part  of Moesia  S uperior  were  not  a pure  race.  The  earliest  population of  these  lands  was  Thracian.  Then  came  the  Illyrians,  who enslaved  it.  Later  appeared  the  Celts,  who  mixed  with  the most  important  of  the  Illyrian  tribes— the  Libumians,
+Dalmatians,  lapudians,  and  Maezaeans  in  the  Northern  parts ot  the  Adriatic  area  and  the  Taulantians,  the  Encheleians,  and the  Ardiaeans  in  the  Southern  regions.  The  Illyrians  when they  hrst  came  into  contact  with  the  Romans  (in  the  third century  b c.)  had,  like  the  Iberians  in  Spain,  a long  historical them.  In  the  late  Bronze  and  in  the  early  Iron  Age they  had  been  strongly  influenced  by  the  late  Minoan  civilization.  Very  early  they  had  come  into  touch  with  the  Greeks.
 Under  these  influences  they  developed  a material  civilization
 
 DESCRIPTION  OF  PLATE  XXXII
@@ -4108,7 +4256,8 @@ and  mountains  : grazing  and  agriculture  were  their  main occupations ; in 
 
 finally  the  Dalmatians.  But  these  states  showed  no  real cohesion  and  were  somewhat  loose  federations  of  tribes  and clans  rather  than  centralized  monarchical  states.®®
 
-The  Romans  dealt  with  the  Illyrians  and  the  Celto-Illyrians  in  the  same  way  as  they  did  with  the  Iberians  and the  Celt-Iberians.  At  a very  early  date  they  entered  into diplomatic  and  commercial  relations  with  the  cities  on  the coast  and  protected  the  early  Greek  settlements  and  cities  in the  Illyrian  lands.  The  more  such  Roman  influence  on  Illyrian affairs  asserted  itself  during  the  long  period  of  renewed  wars f against  the  leading  tribes,  the  closer  did  these  relations  become.  •
+The  Romans  dealt  with  the  Illyrians  and  the  Celto-
+Illyrians  in  the  same  way  as  they  did  with  the  Iberians  and the  Celt-Iberians.  At  a very  early  date  they  entered  into diplomatic  and  commercial  relations  with  the  cities  on  the coast  and  protected  the  early  Greek  settlements  and  cities  in the  Illyrian  lands.  The  more  such  Roman  influence  on  Illyrian affairs  asserted  itself  during  the  long  period  of  renewed  wars f against  the  leading  tribes,  the  closer  did  these  relations  become.  •
 
 In  the  second  and  first  centuries  b.  c.,  when  the  military ! power  of  the  Illyrians  was  broken  for  ever  (although  some
 
@@ -4145,7 +4294,8 @@ i.  I'X)WER  PART  OF  A PAHNONIAN  FUNERAL  STELE,  Fmiml  in vSerbia.  ^ ^ Mii
 
 The  office  of  a banker  or  a business  man.  The  banker  (in  Roman  tlrcss) is  seated  on  a chair  near^a  folding  wall-table.  In  his  left  hand  he  holds  a triptych, his  ledger  {codex  accepti  et  expensi)  , and  on  the  table  before  him  lies  a large  "bag containing  coins — ^the  day’s  takings.  In  front  of  the  table  stands  a slave  reading his  daily  report  from  the  adversaria  or  ephemerides  (the  daily  record-book),  f )!'i the  book-keeping  of  the  Romans,  see  R.  Beigel,  Rechnungswesen  imd  Buchfiikrung der  Rdmer,  1904,  and  cp.  C.  Bardt  in  Woch,  kl.  Phil,,  1905,  pp.  13  If.  On  the
 
-development  of  civilization  and  art  in  Pannonia, A,  Hekler  in  Sfrena  Buliciana,  1924,  pp.  208  E.
+development  of  civilization  and  art  in  Pannonia,
+A,  Hekler  in  Sfrena  Buliciana,  1924,  pp.  208  E.
 
 2.  A MINING  GALLERY  IN  TRANSYL-
 VANIA.
@@ -4187,20 +4337,23 @@ but  remained  as  they  had  been,  and  continued  to  live  in  the old  fash
 
 From  the  economic  point  of  view,  one  of  the  greatest attractions  of  Dalmatia  for  the  Romans  was  the  rich  iron mines  which  had  been  exploited  by  the  natives  from  time immemorial.  To  the  Romans  the  possession  of  them  was extremely  important  for  providing  the  Danube  armies  with arms  and  weapons  ; they  were  as  important  and  as  vital  as the  Gallic  mines  were  for  the  Rhine  army.  Naturally,  therefore, they  were  very  soon  taken  under  imperial  administration and  managed  by  special  contractors  under  the  direction  of imperial  procurators.  The  labour  employed  in  them  was supplied  by  the  native  tribes,  whose  members  had  been  accustomed to  this  work  for  centuries.  About  the  conditions  under which  they  worked  we  have  no  knowledge,  but  we  may' suppose  that  they  were  similar  to  those  which  prevailed  in the  mines  of  Spain,  where  single  pits  were  farmed  out  to individual  miners.®’
 
-Similar  was  the  social  and  economic  development  of  the frontier  provinces  with  a Celto-IUyrian  or  Thraco-Illyrian population — the  two  Pannonias  and  Moesia  Superior, which  were  the  main  centres  of  the  military  life  of  the  Empire on  the  Danube  frontier.  We  do  not  propose  to  describe  the phases  of  the  conquest  and  of  the  military  occupation  of  these lands.  That  has  been  done  in  a masterly  way  by  Mommsen and  his  collaborators  in  the  Corpus  of  Latin  Inscriptions, vol.  iii,  and  the  general  outlines  of  the  process  were  summarized by  Mommsen  in  the  fifth  volume  of  his  Roman History.  New  evidence  has  been  supplied  by  the  excavations carried  out  by  the  Austrians  in  some  of  the  most  important camps  : Poetovio,  Lauriacum,  Camuntum,  and  Aquincum.®® For  the  purpose  of  this  book  it  will  be  sufficient  to  say  a few
+Similar  was  the  social  and  economic  development  of  the frontier  provinces  with  a Celto-IUyrian  or  Thraco-Illyrian population — the  two  Pannonias  and  Moesia  Superior, which  were  the  main  centres  of  the  military  life  of  the  Empire on  the  Danube  frontier.  We  do  not  propose  to  describe  the phases  of  the  conquest  and  of  the  military  occupation  of  these lands.  That  has  been  done  in  a masterly  way  by  Mommsen and  his  collaborators  in  the  Corpus  of  Latin  Inscriptions, vol.  iii,  and  the  general  outlines  of  the  process  were  summarized by  Mommsen  in  the  fifth  volume  of  his  Roman
+History.  New  evidence  has  been  supplied  by  the  excavations carried  out  by  the  Austrians  in  some  of  the  most  important camps  : Poetovio,  Lauriacum,  Camuntum,  and  Aquincum.®® For  the  purpose  of  this  book  it  will  be  sufficient  to  say  a few
 2354-2  0
 
 Flavians  and  \Antonines  chap.
 
 words  about  the  main  features  of  social  and  economic  life  in these  provinces.
 
-The  progress  of  city  life  on  the  middle  Danube,  on  the have,  and  on  the  Drave  was  determined  by  the  great  Roman mihtery  centres,  which  gradually  moved  from  the  Save  to the  Drave,  and  finally  to  the  Danube.  Siscia  and  Sirmium  on the  Save,  Poetovio  and  Mursa  on  the  Drave,  Vindobona, Camimtum,  Brigetio,  Aquincum,  Singidunum,  Viminacium, ^d  Ratiaria  on  the  Danube,  and  Scupi  in  the  land  of . tile  ,,  unruly  Dardanians,  were  all  great  fortresses,  of  the legions  and  some  of  them  remained  so  to  the  end  of me  I^man  domination.  Mursa  was  the  chief  station  of  the Danube  fleet.  The  Roman  troops,  however,  were  not  planted in  a desert  land.  Celtic,  Illyrian,  and  Thraco-Illyrian  tribes these  regions,  and  they  were  not  exterminated  by the  Romans.  In  fact  most,  if  not  all,  of  the  fortresses  were built  m the  immediate  vicinity  of  large  Celtic,  Illyrian,  and ihracian  villages.  _ Such  a village  certainly  existed  near Carnuntum  , Siscia  was  an  important  Illyrian  town,  the mpital  of  the  tribe  of  the  Colapiani ; Scupi  was  a citadel  of  the Dardanians,  and  Ratiaria  of  the  Moesians  (Thracians).  To meet  the  needs  of  the  troops,  large  stretches  of  fertile  land meadows,  woods,  &c.,  were  taken  from  the  native  tribes  and assigned  to  the  fortresses.  The  prata  legionum  are  often mentioned  in  inscriptions.  In  the  second  and  third  centuries these  lands  were  usually  let  out  to  soldiers  for  exploitation  ■ the  larger  part  of  a legion’s  territory,  however,  was  not exploited  directly  by  them,  but  was  left  in  the  hands  of  the mhabitants  of  the  villages  {vtci),  who  probably  were  obliged to  deliver  part  of  the  produce  of  their  fields,  meadows,  forests, fisheries,  and  so  forth  to  the  fortress  and  to  help  the  soldiers by  personal  labour.  A good  illustration  of  the  use  of  native labour  is  furnished  by  the  funeral  cippus  of  a soldier  belonging to  the  fortress  at  Carnuntum.  In  the  pediment  the  deceased IS  represented,  with  a virga  in  his  hand,  leading  a rustic  cart dragged  by  two  oxen  and  driven  by  an  Illyrian  peasant,  who holds  a whip  and  an  axe.  It  is  clear  that  the  soldier  was in  charge  of  wood-cutting  for  the  fortress,  and  employed for  this  purpose  the  services  of  one  of  the  peasants  of  the neighbouring  village  (see  pi.  L).^®
+The  progress  of  city  life  on  the  middle  Danube,  on  the have,  and  on  the  Drave  was  determined  by  the  great  Roman mihtery  centres,  which  gradually  moved  from  the  Save  to the  Drave,  and  finally  to  the  Danube.  Siscia  and  Sirmium  on the  Save,  Poetovio  and  Mursa  on  the  Drave,  Vindobona,
+Camimtum,  Brigetio,  Aquincum,  Singidunum,  Viminacium, ^d  Ratiaria  on  the  Danube,  and  Scupi  in  the  land  of . tile  ,,  unruly  Dardanians,  were  all  great  fortresses,  of  the legions  and  some  of  them  remained  so  to  the  end  of me  I^man  domination.  Mursa  was  the  chief  station  of  the Danube  fleet.  The  Roman  troops,  however,  were  not  planted in  a desert  land.  Celtic,  Illyrian,  and  Thraco-Illyrian  tribes these  regions,  and  they  were  not  exterminated  by the  Romans.  In  fact  most,  if  not  all,  of  the  fortresses  were built  m the  immediate  vicinity  of  large  Celtic,  Illyrian,  and ihracian  villages.  _ Such  a village  certainly  existed  near Carnuntum  , Siscia  was  an  important  Illyrian  town,  the mpital  of  the  tribe  of  the  Colapiani ; Scupi  was  a citadel  of  the Dardanians,  and  Ratiaria  of  the  Moesians  (Thracians).  To meet  the  needs  of  the  troops,  large  stretches  of  fertile  land meadows,  woods,  &c.,  were  taken  from  the  native  tribes  and assigned  to  the  fortresses.  The  prata  legionum  are  often mentioned  in  inscriptions.  In  the  second  and  third  centuries these  lands  were  usually  let  out  to  soldiers  for  exploitation  ■ the  larger  part  of  a legion’s  territory,  however,  was  not exploited  directly  by  them,  but  was  left  in  the  hands  of  the mhabitants  of  the  villages  {vtci),  who  probably  were  obliged to  deliver  part  of  the  produce  of  their  fields,  meadows,  forests, fisheries,  and  so  forth  to  the  fortress  and  to  help  the  soldiers by  personal  labour.  A good  illustration  of  the  use  of  native labour  is  furnished  by  the  funeral  cippus  of  a soldier  belonging to  the  fortress  at  Carnuntum.  In  the  pediment  the  deceased IS  represented,  with  a virga  in  his  hand,  leading  a rustic  cart dragged  by  two  oxen  and  driven  by  an  Illyrian  peasant,  who holds  a whip  and  an  axe.  It  is  clear  that  the  soldier  was in  charge  of  wood-cutting  for  the  fortress,  and  employed for  this  purpose  the  services  of  one  of  the  peasants  of  the neighbouring  village  (see  pi.  L).^®
 
 territories  of  the  legions  and  the  native  tribes hved  on  them  were  under  the  management  and  r.nn  tml
 
 VI  Cifjy  and  Country  in  ^annonia  227
 
-of  the  military  authorities.  The  extent  of  these  prata  legionum is  unknown  to  us.  It  is  difficult  to  suppose  that  the  lands  of all  the  tribes  which  lived  near  the  Danube  were  regarded, in  the  strict  sense  of  the  word,  as  territories  of  the  different legions.  But  whatever  the  size  of  the  prata  may  have  been,  the development  of  the  fortresses  was  uniform  all  over  the  Danube provinces.  Near  them  settlements  of  civilians,  the  so-called canabae,  gradually  grew  up.  On  the  other  hand,  the  native villages  assigned  to  the  legions  were  gradually  invaded  by foreigners,  mostly  former  soldiers  of  the  fortress  concerned, who  settled  down  in  them,  organized  a community  of  Roman citizens,  and  introduced  Roman  habits  and  customs  and  the use  of  the  Latin  language.  We  know,  for  instance,  of  a prosperous community  of  this  type  in  the  neighbourhood  of Aquincum,  called  vicus  Vindonianus,  some  of  the  members of  which  were  even  Roman  knights.''^  Gradually  these native  yf a coalesced  with  the  canabae  of  the  fort  to  form one  settlement,  which  assumed  the  aspect  of  a real  city.
+of  the  military  authorities.  The  extent  of  these  prata  legionum is  unknown  to  us.  It  is  difficult  to  suppose  that  the  lands  of all  the  tribes  which  lived  near  the  Danube  were  regarded, in  the  strict  sense  of  the  word,  as  territories  of  the  different legions.  But  whatever  the  size  of  the  prata  may  have  been,  the development  of  the  fortresses  was  uniform  all  over  the  Danube provinces.  Near  them  settlements  of  civilians,  the  so-called canabae,  gradually  grew  up.  On  the  other  hand,  the  native villages  assigned  to  the  legions  were  gradually  invaded  by foreigners,  mostly  former  soldiers  of  the  fortress  concerned, who  settled  down  in  them,  organized  a community  of  Roman citizens,  and  introduced  Roman  habits  and  customs  and  the use  of  the  Latin  language.  We  know,  for  instance,  of  a prosperous community  of  this  type  in  the  neighbourhood  of
+Aquincum,  called  vicus  Vindonianus,  some  of  the  members of  which  were  even  Roman  knights.''^  Gradually  these native  yf a coalesced  with  the  canabae  of  the  fort  to  form one  settlement,  which  assumed  the  aspect  of  a real  city.
 Fora  and  basilicae,  baths,  theatres  and  amphitheatres were  built,  the  streets  were  paved,  the  city  style  of  house was  adopted,  and  to  this  amalgamation  of  canabae  and native  vici  were  finally  granted  the  rights  of  a municipium or  a colony.’^
 
 Those  parts  of  the  Danubian  provinces  which  were  not, in  the  strict  sense  of  the  word,  assigned  to  the  forts  but which  maintained  their  tribal  organization  were  ruled,  at any  rate  in  the  first  century  a. d.,  as  in  Dalmatia,  by  military officers  {praefecti)  appointed  by  the  emperor  or  by  the  governor of  the  province . Such  a prefect  of  the  tribe  of  the  Colapiani  was the  well-known  Antonius  Naso.’®  Gradually,  however,  urban life  developed  on  those  territories  also,  and  some  of  the  chief villages  were  transformed  into  municipia,  while  others  were obliged  to  receive  a colony  of  Roman  veterans.  In  this  way arose  such  cities  as  Savaria,  Solva,  and  Scarbantia  in  Pannonia, and  Ulpiana,  Margum,  and  Naissus  in  Moesia  Superior.
@@ -4264,13 +4417,15 @@ population.'®  •,  j
 
 How  much  land  was  still  owned  by  the  native  tribes  and how  many  villages  which  were  not  assigned  to  one  or  other of  the  cities  existed  in  Pannonia  and  Moesia  Superior  in  the second  and  third  centuries,  we  cannot  say.  Districts  like Dardania  no  doubt  retained  their  ancient  tribal  organization for  a very  long  time,  perhaps  in  perpetuity.  But  even  m the regions  assigned  to  cities  and  forts  life  retained  its  rustic character,  and  the  land  never  became  thoroughly  urbanized and  Romanized.  A glance  at  the  Pannonian  and  Moesian funeral  monuments  shows  to  what  an  extent  the  natives retained  their  original  habits  and  customs.’’
 
-Different  was  the  aspect  presented  by  the  province  of Dacia,  the  last  acquisition  of  the  Romans  on  the  banks  of the  Danube.  After  the  terrible  war  which  was  carried  out in  two  campaigns  by  Trajan  and  after  a systematic  extermination of  the  best  of  the  natives,  Dacia  became  a land  of  intensive colonization,  save  in  some  districts  which  were  left  to the  native  tribes.  The  gold  mines  of  the  province  were worked  by  Dalmatians,  the  Pirustae,  who  were  brought thither  from  their  native  land.  The  arable  land  was  measured out  and  distributed  to  colonists,  most  of  whom  came  from  the East  (as,  for  instance,  from  Galatia).  In  the  many  prosperous cities  settled  a motley  crowd  of  ex-soldiers,  Greek  and  Oriental merchants  and  artisans,  and  others.  The  land  was  rich  and offered  various  opportunities  to  the  new  settlers.  We  need not  be  surprised  that  an  opulent  boufgcoisic  soon  grew  up  m the  cities.  Thus  we  know  of  a family  of  Apulum  which  played, as  traders  and  landowners,  almost  the  same  part  in  the  life
+Different  was  the  aspect  presented  by  the  province  of
+Dacia,  the  last  acquisition  of  the  Romans  on  the  banks  of the  Danube.  After  the  terrible  war  which  was  carried  out in  two  campaigns  by  Trajan  and  after  a systematic  extermination of  the  best  of  the  natives,  Dacia  became  a land  of  intensive colonization,  save  in  some  districts  which  were  left  to the  native  tribes.  The  gold  mines  of  the  province  were worked  by  Dalmatians,  the  Pirustae,  who  were  brought thither  from  their  native  land.  The  arable  land  was  measured out  and  distributed  to  colonists,  most  of  whom  came  from  the East  (as,  for  instance,  from  Galatia).  In  the  many  prosperous cities  settled  a motley  crowd  of  ex-soldiers,  Greek  and  Oriental merchants  and  artisans,  and  others.  The  land  was  rich  and offered  various  opportunities  to  the  new  settlers.  We  need not  be  surprised  that  an  opulent  boufgcoisic  soon  grew  up  m the  cities.  Thus  we  know  of  a family  of  Apulum  which  played, as  traders  and  landowners,  almost  the  same  part  in  the  life
 
 230  Flavians  and  tAntonines  chap.
 
 of  the  province  as  the  family  of  the  Barbii  in  Aquileia  and  in the  provinces  of  Noricum  and  Pannonia.'*
 
-The  original  population  of  Dacia  consisted  mainly  of Thracians,  a large  and  powerful  nation  with  a long  and glorious  history.  Like  the  Illyrians,  the  Thracians  belonged to  the  Indo-European  stock  and  were  closely  connected  in culture  and  religion  with  the  population  of  Macedonia  and Greece.  The  history  of  the  Thracians  is  the  history  of  a permanent  struggle  against  enemies  who  threatened  them from  East,  North,  West,  and  South.  Scythians,  Illyrians, Celts,  and  Macedonians  all  tried  to  conquer  the  Thracian  land and  all  failed.  The  Romans  succeeded,  but  not  without a long  and  bitter  struggle  in  the  Balkan  mountains  and  in the  plains  of  Hungary.
+The  original  population  of  Dacia  consisted  mainly  of
+Thracians,  a large  and  powerful  nation  with  a long  and glorious  history.  Like  the  Illyrians,  the  Thracians  belonged to  the  Indo-European  stock  and  were  closely  connected  in culture  and  religion  with  the  population  of  Macedonia  and Greece.  The  history  of  the  Thracians  is  the  history  of  a permanent  struggle  against  enemies  who  threatened  them from  East,  North,  West,  and  South.  Scythians,  Illyrians, Celts,  and  Macedonians  all  tried  to  conquer  the  Thracian  land and  all  failed.  The  Romans  succeeded,  but  not  without a long  and  bitter  struggle  in  the  Balkan  mountains  and  in the  plains  of  Hungary.
 
 Of  the  social  and  economic  life  of  the  Thracians  we  kno\^’ very  little.  They  have  left  but  one  written  document,  and  this we  are  unable  to  understand.  The  archaeological  e\idence  is as  yet  meagre  and  poor.  The  only  ascertained  fact  about  their social  and  economic  life  is  that  they  were  an  agricultural people,  a people  whose  life  was  concentrated  in  villages,  not in  cities.  Some  of  their  villages  were  fortified  ; one  may  have been  the  residence  of  the  king,  the  capital  of  one  or  many tribes.  But  they  were  not  real  centres  of  urban  life  : we  never hear  of  any  large  development  of  industry  or  commerce  in them.  The  inhabitants  of  the  villages  were  and  remained peasants,  tillers  of  the  soil,  hunters,  fishermen,  cattle-breeders.
 Their  internal  organization  was  tribal.  The  exchange  of  goods between  the  tribes  took  the  form  of  seasonal  fairs,  which  are still  the  chief  feature  of  the  commercial  life  of  many  Slavonic peoples.'®
@@ -4294,7 +4449,8 @@ This  man  received  the  title  of  quinquennalis  and  probably had  the  duty
 
 The  same  type  of  organization  developed  in  the  territories of  the  native  tribes.  Here  also  the  Roman  citizens,  who  were mostly  veterans  and  immigrants  from  the  other  Danube provinces,  played  an  important  part  in  the  life  of  the  village communities.  These  new  settlers  were,  of  course,  the  chief Romanizing  influences,  but  in  fact  they  never  succeeded  in absorbing  the  native  population  and  thoroughly  Romanizing it.  With  a few  wealthier  natives,  who  had  assimilated  Roman culture,  they  formed  a small  minority  of  well-to-do  landowners  amid  the  mass  of  peasants  and  tenants  who  worked the  land  for  them.®®
 
-On  the  south  of  Moesia  Inferior,  in  the  hilly  and  mountainous land  of  the  modern  Bulgarians,  the  Thracians,  who had  been  subjects  of  the  Odrysian  dynasty  but  from  the  time of  Claudius  were  incorporated  in  the  Roman  province  of Thrace,  retained  for  about  a century  their  ancient  organization and  their  tribal  and  village  life.®®  Hundreds  of  villages were  scattered  over  the  hills,  mountains,  valleys,  and  plains.
+On  the  south  of  Moesia  Inferior,  in  the  hilly  and  mountainous land  of  the  modern  Bulgarians,  the  Thracians,  who had  been  subjects  of  the  Odrysian  dynasty  but  from  the  time of  Claudius  were  incorporated  in  the  Roman  province  of
+Thrace,  retained  for  about  a century  their  ancient  organization and  their  tribal  and  village  life.®®  Hundreds  of  villages were  scattered  over  the  hills,  mountains,  valleys,  and  plains.
 Their  inhabitants  were  hard-working  peasants,  tillers  of  the soil,  shepherds,  gardeners,  hunters,  just  as  they  are  to-day.
 To  the  Roman  army  they  furnished  sturdy  and  brave  footsoldiers  and  excellent  horse.  For  the  sake  of  an  abundant supply  of  these  soldiers  to  serve  in  the  numerous  cohorts  of Thracians,  the  Roman  government  left  the  internal  organization of  the  country  as  it  had  been  under  the  kings.  The  main unit  was  the  village  ; a certain  number  of  villages  formed a ‘ komarchy  ’ (Kcojjbapxia) ; all  the  villages  of  a tribe  or,  in  other words,  an  aggregate  of  ‘ komarchies  ’ represented  the  administrative and  territorial  unit  of  a tribe  Finally,  one  or
 
@@ -4306,7 +4462,8 @@ VI
 
 City  and  Country  in  Thrace  233
 
-Aenus,  Maroneia,  Abdera  on  the  Aegean)  brought  wealth  to  the Thracian  peasants.  Their  old  tribal  market-places,  where the  seasonal  fairs  {ifnropca)  were  held,  gradually  developed into  real  towns.  Some  new  market-places  like  the  i/xTropiov of  Pizus,  the  nuclei  of  future  cities,  were  created  by  the  Roman government.®®  Roman  citizens  went  to  settle  down  in  the richest  regions.  For  a time  the  Roman  government  remained somewhat  passive  and  did  not  make  any  strong  effort  to develop  city  life  in  Thrace  ; neither  did  it  interfere  with  the life  of  the  few  old  Greek  cities  of  the  interior  (Philippopolis and  Pautalia).  One  Roman  colony  was  planted  under Claudius,  three  under  the  Flavians.  The  first  serious  attempt to  foster  the  growth  of  cities  was  made  by  Trajan  in  connexion with  his  military  operations  on  the  Danube  and  in  the  East.
+Aenus,  Maroneia,  Abdera  on  the  Aegean)  brought  wealth  to  the Thracian  peasants.  Their  old  tribal  market-places,  where the  seasonal  fairs  {ifnropca)  were  held,  gradually  developed into  real  towns.  Some  new  market-places  like  the  i/xTropiov of  Pizus,  the  nuclei  of  future  cities,  were  created  by  the  Roman government.®®  Roman  citizens  went  to  settle  down  in  the richest  regions.  For  a time  the  Roman  government  remained somewhat  passive  and  did  not  make  any  strong  effort  to develop  city  life  in  Thrace  ; neither  did  it  interfere  with  the life  of  the  few  old  Greek  cities  of  the  interior  (Philippopolis and  Pautalia).  One  Roman  colony  was  planted  under
+Claudius,  three  under  the  Flavians.  The  first  serious  attempt to  foster  the  growth  of  cities  was  made  by  Trajan  in  connexion with  his  military  operations  on  the  Danube  and  in  the  East.
 To  exercise  more  effective  control  over  the  life  of  the  province he  needed  larger  and  better  organized  centres.  New  cities (Trajanopolis,  Plotinopolis,  Traiana  Augusta  or  Beroea,  and Nicopolis)  were  created,  and  municipal  organization  and municipal  rights  were  granted  to  certain  villages  like  Serdica which  became  large  and  prosperous  settlements.  Hadrian continued  his  predecessor's  policy.  The  well-known  and beautiful  city  of  Hadrianopolis  still  exists  under  its  old  name.
 
 Did  this  policy  produce  a real  diffusion  of  city  life  ?
@@ -4318,7 +4475,8 @@ HI*
 
 234  Flavians  a?id  %Antonines  ■ chap.
 
-and  the  lands  of  the  Adriatic  shore  with  Dyrrhachium  and Apollonia)  was  never  a land  of  intensive  urbanization, apart  from  its  Eastern  coast.  The  strength  of  the  Macedonian kingdom  was  based  on  the  Macedonian  peasantry,  on  the villages.  During  the  Macedonian  wars  the  country  suffered heavy  losses.  Under  the  rule  of  the  Roman  Republic  it experienced  many  disastrous  invasions  of  barbarians.  Then it  became,  with  Thessaly,  the  main  battle-field  of  the  Roman generals  during  the  civil  wars.  It  was  no  wonder  that  this fertile  land  was  less  densely  populated  than  it  had  been under  its  kings.  The  decline  of  population  and  the  strategic importance  of  the  land — through  which  passed  the  great road  from  Italy  across  the  Balkan  peninsula,  by  w^ay  of Egnatia,  to  the  East — induced  Augustus  to  attempt  to Romanize  at  least  one  portion  of  the  province  by  sending  out colonies,  partly  of  veterans,  partly  of  civilians,  to  many important  places  (Dyrrhachium,  Philippi,  Dium,  Pella,  Cassandrea,  Byblis)  and  by  granting  to  others  the  rights  of a Roman  immicipium,  as,  for  instance,  to  Beroea,  the  capital, to  Thessalonica,  the  chief  harbour,  to  Stobi  in  the  land  of the  Paeonians.  The  numbers  of  the  Romans  were  large enough  to  prevent  their  absorption  by  the  more  or  less  Hellenized  population  of  the  Macedonian  cities  and  to  enable  the emperors  to  recruit  a considerable  number  of  praetorians  from among  the  Romans  in  the  province . The  new  settlers,  as  usual, became  mostly  landowners  and  played  an  important  part  in the  life  not  only  of  the  cities  but  also  of  the  villages.  Many senatorial  families  possessed  large  estates  in  Macedonia.
+and  the  lands  of  the  Adriatic  shore  with  Dyrrhachium  and Apollonia)  was  never  a land  of  intensive  urbanization, apart  from  its  Eastern  coast.  The  strength  of  the  Macedonian kingdom  was  based  on  the  Macedonian  peasantry,  on  the villages.  During  the  Macedonian  wars  the  country  suffered heavy  losses.  Under  the  rule  of  the  Roman  Republic  it experienced  many  disastrous  invasions  of  barbarians.  Then it  became,  with  Thessaly,  the  main  battle-field  of  the  Roman generals  during  the  civil  wars.  It  was  no  wonder  that  this fertile  land  was  less  densely  populated  than  it  had  been under  its  kings.  The  decline  of  population  and  the  strategic importance  of  the  land — through  which  passed  the  great road  from  Italy  across  the  Balkan  peninsula,  by  w^ay  of Egnatia,  to  the  East — induced  Augustus  to  attempt  to
+Romanize  at  least  one  portion  of  the  province  by  sending  out colonies,  partly  of  veterans,  partly  of  civilians,  to  many important  places  (Dyrrhachium,  Philippi,  Dium,  Pella,  Cassandrea,  Byblis)  and  by  granting  to  others  the  rights  of a Roman  immicipium,  as,  for  instance,  to  Beroea,  the  capital, to  Thessalonica,  the  chief  harbour,  to  Stobi  in  the  land  of the  Paeonians.  The  numbers  of  the  Romans  were  large enough  to  prevent  their  absorption  by  the  more  or  less  Hellenized  population  of  the  Macedonian  cities  and  to  enable  the emperors  to  recruit  a considerable  number  of  praetorians  from among  the  Romans  in  the  province . The  new  settlers,  as  usual, became  mostly  landowners  and  played  an  important  part  in the  life  not  only  of  the  cities  but  also  of  the  villages.  Many senatorial  families  possessed  large  estates  in  Macedonia.
 Nevertheless  the  impression  one  gains  is  that  the  economic backbone  of  the  country  continued  to  be  the  native  tribes  and the  numerous  villages,  particularly  the  mountain  villages,  of peasants  and  shepherds.®^
 
 On  the  social  and  economic  conditions  which  prevailed in  Greece  (the  province  of  Achaia)  in  the  imperial  period  it is  unnecessary  to  dwell  at  length.  The  general  picture  is familiar.  It  is  a picture  of  poverty  and  gradual  depopulation.
@@ -4338,7 +4496,8 @@ That  Greece  had  gone  for  ever.®**
 
 234  Flavians  and  ^ntonines  - chap.
 
-and  the  lands  of  the  Adriatic  shore  with  Dyrrhachium  and Apollonia)  was  never  a land  of  intensive  urbanization, apart  from  its  Eastern  coast.  The  strength  of  the  Macedonian kingdom  was  based  on  the  Macedonian  peasantry,  on  the villages.  During  the  Macedonian  wars  the  country  suffered heavy  losses.  Under  the  rule  of  the  Roman  Republic  it experienced  many  disastrous  invasions  of  barbarians.  Then it  became,  with  Thessaly,  the  main  battle-field  of  the  Roman generals  during  the  civil  wars.  It  was  no  wonder  that  this fertile  land  was  less  densely  populated  than  it  had  been under  its  kings.  The  decline  of  population  and  the  strategic importance  of  the  land — through  which  passed  the  great road  from  Italy  across  the  Balkan  peninsula,  by  way  of Egnatia,  to  the  East— induced  Augustus  to  attempt  to Romanize  at  least  one  portion  of  the  province  by  sending  out colonies,  partly  of  veterans,  partly  of  civilians,  to  many important  places  (Dyrrhachium,  Philippi,  Dium,  Pella,  Cassandrea,  Byblis)  and  by  granting  to  others  the  rights  of a Roman  mmiicipium,  as,  for  instance,  to  Bei'oea,  the  capital, to  Thessalonica,  the  chief  harbour,  to  Stobi  in  the  land  of the  Paeonians.  The  numbers  of  the  Romans  were  large enough  to  prevent  their  absorption  by  the  more  or  less  Hellenized  population  of  the  Macedonian  cities  and  to  enable  the emperors  to  recruit  a considerable  number  of  praetorians  from among  the  Romans  in  the  province.  The  new  settlers,  as  usual, became  mostly  landowners  and  played  an  important  part  in the  life  not  only  of  the  cities  but  also  of  the  villages.  Many senatorial  families  possessed  large  estates  in  Macedonia.
+and  the  lands  of  the  Adriatic  shore  with  Dyrrhachium  and Apollonia)  was  never  a land  of  intensive  urbanization, apart  from  its  Eastern  coast.  The  strength  of  the  Macedonian kingdom  was  based  on  the  Macedonian  peasantry,  on  the villages.  During  the  Macedonian  wars  the  country  suffered heavy  losses.  Under  the  rule  of  the  Roman  Republic  it experienced  many  disastrous  invasions  of  barbarians.  Then it  became,  with  Thessaly,  the  main  battle-field  of  the  Roman generals  during  the  civil  wars.  It  was  no  wonder  that  this fertile  land  was  less  densely  populated  than  it  had  been under  its  kings.  The  decline  of  population  and  the  strategic importance  of  the  land — through  which  passed  the  great road  from  Italy  across  the  Balkan  peninsula,  by  way  of Egnatia,  to  the  East— induced  Augustus  to  attempt  to
+Romanize  at  least  one  portion  of  the  province  by  sending  out colonies,  partly  of  veterans,  partly  of  civilians,  to  many important  places  (Dyrrhachium,  Philippi,  Dium,  Pella,  Cassandrea,  Byblis)  and  by  granting  to  others  the  rights  of a Roman  mmiicipium,  as,  for  instance,  to  Bei'oea,  the  capital, to  Thessalonica,  the  chief  harbour,  to  Stobi  in  the  land  of the  Paeonians.  The  numbers  of  the  Romans  were  large enough  to  prevent  their  absorption  by  the  more  or  less  Hellenized  population  of  the  Macedonian  cities  and  to  enable  the emperors  to  recruit  a considerable  number  of  praetorians  from among  the  Romans  in  the  province.  The  new  settlers,  as  usual, became  mostly  landowners  and  played  an  important  part  in the  life  not  only  of  the  cities  but  also  of  the  villages.  Many senatorial  families  possessed  large  estates  in  Macedonia.
 Nevertheless  the  impression  one  gains  is  that  the  economic backbone  of  the  country  continued  to  be  the  native  tribes  and the  numerous  villages,  particularly  the  mountain  villages,  of peasants  and  shepherds.®-
 
 On  the  social  and  economic  conditions  which  prevailed in  Greece  (the  province  of  Achaia)  in  the  imperial  period  it is  unnecessary  to  dwell  at  length.  The  general  picture  is familiar.  It  is  a picture  of  poverty  and  gradual  depopulation.
@@ -4357,11 +4516,14 @@ That  Greece  had  gone  for  ever.®®
 
 VII
 
-THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS AND  THE  ANTONINES
+THE  ROMAN  EMPIRE  UNDER  THE  FLAVIANS
+AND  THE  ANTONINES
 
-The  City  and  the  Country  in  the  Asiatic  and  the African  Provinces  of  Rome
+The  City  and  the  Country  in  the  Asiatic  and  the
+African  Provinces  of  Rome
 
-When  we  cross  the  Aegean  Sea  or  the  straits  from  the West,  we  come  to  a different  world,  the  world  of  an  age-old Oriental  civilization  characterized  by  a peculiar  social  and economic  organization.  Islands  of  Hellenic  culture  set  in an  ocean  of  an  Oriental  population  were  unable  thoroughly to  transform  the  aspect  of  these  lands,  and  in  the  time  of  the Empire  we  find  here  precisely  the  same  contrast  between Greek  life  in  the  cities  and  Oriental  life  in  the  country  as had  been  so  marked  a feature  of  the  Hellenistic  period.  The contrast  was  less  pronounced  in  Africa  where  the  development of  city  life  was  due  not  to  the  Greeks  but  to  the  Phoenicians, and  after  them  to  the  Romans.
+When  we  cross  the  Aegean  Sea  or  the  straits  from  the
+West,  we  come  to  a different  world,  the  world  of  an  age-old Oriental  civilization  characterized  by  a peculiar  social  and economic  organization.  Islands  of  Hellenic  culture  set  in an  ocean  of  an  Oriental  population  were  unable  thoroughly to  transform  the  aspect  of  these  lands,  and  in  the  time  of  the Empire  we  find  here  precisely  the  same  contrast  between Greek  life  in  the  cities  and  Oriental  life  in  the  country  as had  been  so  marked  a feature  of  the  Hellenistic  period.  The contrast  was  less  pronounced  in  Africa  where  the  development of  city  life  was  due  not  to  the  Greeks  but  to  the  Phoenicians, and  after  them  to  the  Romans.
 
 The  Roman  provinces  of  Asia  Minor  were  rich  and  prosperous lands.  Their  economic  and  social  conditions  need  not be  treated  at  length,  as  they  have  already  been  discussed  by the  present  writer  in  a special  volume.^  It  will  be  enough brie%  to  recapitulate  the  conclusions  reached  in  that  book and  to  discuss  the  new  evidence  that  has  come  to  light  in  the last  fifteen  years.  In  the  provinces  of  Asia  Minor  there existed  many  types  of  land-tenure.  The  first  was  the system  of  small  and  large  ownership  which  prevailed  in  the territories  of  the  Greek  cities,  whether  of  ancient  or  of  recent origin,  and  was  recognized  by  the  Romans.  Land  owned  in this  way  was  cultivated  either  by  the  owner  himself  or  by  his slaves  or  tenants.  What  proportion  of  the  city  territories  was so  cultivated  we  do  not  know.  Some  late  documents  show that  in  the  cities  near  the  sea  this  method  of  cultivation  was widely  spread.®  Besides  the  land  which  was  divided  among the  citizens  (/cX-^poi),  many  of  the  ancient  Greek  cities  pos-
 
@@ -4486,11 +4648,14 @@ R2
 
 244  Flavians  and  >iAntonines  chap.
 
-economic  life  in  the  Syrian  lands.  To  begin  with,  a warning must  be  uttered  against  generalizing  and  speaking  of  the Syrian  lands  as  a single  unit.  We  must  sharply  discriminate between  the  Aramaean  North-Syrian  lands  bordering  on Asia  Minor,  the  Phoenician  coast-land,  Palestine,  and  the lands  bordering  on  the  desert,  including  the  great  oases, particularly  those  of  Damascus  and  Palmyra.  The  lands  to the  East  of  the  river  Jordan,  the  so-called  Decapolis  (the modem  Hauran  and  the  Ledjah)  and  Arabia  Petraea,  formed a unit  by  themselves.  Recent  archaeological  investigation, especially  in  North  Syria,  the  Hauran,  and  Arabia  Petraea, has  brought  to  light  new  and  valuable  material  which helps  us  to  form  a conception  of  the  social  and  economic aspect  of  these  lands,  where  remains  of  ancient  life,  ruins of  cities,  villages,  villas,  and  farms,  exist  in  great  abundance.
+economic  life  in  the  Syrian  lands.  To  begin  with,  a warning must  be  uttered  against  generalizing  and  speaking  of  the Syrian  lands  as  a single  unit.  We  must  sharply  discriminate between  the  Aramaean  North-Syrian  lands  bordering  on
+Asia  Minor,  the  Phoenician  coast-land,  Palestine,  and  the lands  bordering  on  the  desert,  including  the  great  oases, particularly  those  of  Damascus  and  Palmyra.  The  lands  to the  East  of  the  river  Jordan,  the  so-called  Decapolis  (the modem  Hauran  and  the  Ledjah)  and  Arabia  Petraea,  formed a unit  by  themselves.  Recent  archaeological  investigation, especially  in  North  Syria,  the  Hauran,  and  Arabia  Petraea, has  brought  to  light  new  and  valuable  material  which helps  us  to  form  a conception  of  the  social  and  economic aspect  of  these  lands,  where  remains  of  ancient  life,  ruins of  cities,  villages,  villas,  and  farms,  exist  in  great  abundance.
 We  must  bear  in  mind  that  the  Roman  period  was  only  a short episode  in  the  life  of  those  regions,  which  extended  over  many centuries  before  and  after  the  Roman  domination.  Rome had  neither  the  time  nor  the  strength  radically  to  transform or  even  to  modify  the  life  of  the  country;  she  confined  herself to  some  slight  and  inessential  changes.  A complete  picture of  the  social  and  economic  constitution  of  Roman  Syria  (in the  large  sense  of  the  term)  cannot  be  given  without  adequate information  about  pre-Roman  conditions,  which  in  fact  is very  scanty  except  for  Palestine.  The  following  sketch, therefore,  is  far  from  complete,  but  it  may  suffice  for  our present  purpose.^
 
-The  North  Syrian  lands  consisted  mainly  of  the  territories of  four  large  cities,  which  were  foundations  of  the  Hellenistic period— Antiochia  with  her  harbour  Seleucia,  Apamea,  and Laodicea,  sometimes  together  called  the  Syrian  Tetrapolis.
-None  of  these  cities  has  been  excavated  and  none  has  wellpreserved  ruins  to  show.  Our  epigraphical  and  archaeological evidence  is,  therefore,  very  meagre  save  for  the  district  north of  Antioch,  which  teems  with  beautiful  ruins  mostly  of  the late  Roman  period.  On  the  other  hand,  our  literary  evidence is  unusually  good,  at  least  for  Antioch  and  especially  for  the fourth  century  a.d.  Her  citizens  Libanius  and  St.  John Chrysostom  and,  later,  Malalas  give  us  illuminating  pictures of  the  life  of  the  fair  city ; the  Emperor  Julian  also  in  his Misopogon  and  some  other  works  furnishes  excellent  sketches.
+The  North  Syrian  lands  consisted  mainly  of  the  territories of  four  large  cities,  which  were  foundations  of  the  Hellenistic period— Antiochia  with  her  harbour  Seleucia,  Apamea,  and
+Laodicea,  sometimes  together  called  the  Syrian  Tetrapolis.
+None  of  these  cities  has  been  excavated  and  none  has  wellpreserved  ruins  to  show.  Our  epigraphical  and  archaeological evidence  is,  therefore,  very  meagre  save  for  the  district  north of  Antioch,  which  teems  with  beautiful  ruins  mostly  of  the late  Roman  period.  On  the  other  hand,  our  literary  evidence is  unusually  good,  at  least  for  Antioch  and  especially  for  the fourth  century  a.d.  Her  citizens  Libanius  and  St.  John
+Chrysostom  and,  later,  Malalas  give  us  illuminating  pictures of  the  life  of  the  fair  city ; the  Emperor  Julian  also  in  his Misopogon  and  some  other  works  furnishes  excellent  sketches.
 
 Antioch,  the  capital  of  the  Syrian  kingdom  of  the  Seleucids
 
@@ -4515,7 +4680,8 @@ The  sarcophagus  was  found  intact  in  one  of  the  hypomea  of  Sidon.  The
 
 iSi
 
-'i'  '\X^'“\.K*’^ ‘r,  ■'‘-■■'c'C'“  :>■■%*; ,:
+'i'  '\X^'“\.K*’^
+‘r,  ■'‘-■■'c'C'“  :>■■%*; ,:
 
 '-„  ’•  > ' n
 
@@ -4532,13 +4698,17 @@ they  had  no  share  in  the  life  of  the  city  and  could  not  even dream 
 It  may  safely  be  assumed  that  the  same  conditions  prevailed in  the  territories  of  the  other  cities  of  North  Syria.
 Besides  the  city  territories,  North  Syria  included  some  halfindependent temple  lands.  One  type  is  represented  by  the temple  of  Baitocaece,  which  owned  a large  village  and  was attached  to  the  city  of  Apamea.  A Greco-Latin  inscription enables  us  to  follow  its  destinies  from  the  Hellenistic  age  to the  time  of  Valerian.  Throughout  this  long  period  the  conditions remained  almost  unchanged.  The  temple  enjoyed full  immunity.  It  owned  the  land  and  collected  the  revenues.
 Its  ‘inmates’,  the  ko-toxoi,  supervised  the  annual  fair  which was  connected  with  the  temple,  and  they  represented  the temple  in  its  dealings  with  the  city  authorities.  The  latter  in their  turn  forwarded  the  complaints  of  the  temple  to  the higher  authorities  up  to  the  emperor  himself.  Similar  privileges, we  may  assume,  were  enjoyed  by  scores  of  other  sanctuaries, such  as  the  famous  temple  of  lupiter  Dolichenus  at Doliche,  another  village  in  North  Syria,  or  that  of  Baalbek.
-Some  temple  territories  were  still  more  independent.  The Ituraeans  in  the  districts  of  Abila  and  Chalcis  in  the  Lebanon region  formed  vassal  states  as  late  as  the  reigns  of  Claudius and  Trajan  respectively.  We  may  suppose  that  here  the cities  were  no  more  than  chefs-lieux  of  large  agricultural territories,  which  continued  to  live  their  ancient  rustic  life.®® The  territories  of  the  great  commercial  cities  such  as Damascus,  Emesa,  and  Palmyra — to  say  nothing  of  those  of cities  like  Edessa  in  Osrhoene,  which  was  never  fully  incorporated in  the  Roman  Empire  and  retained  for  centuries  its native  dynasty — bore  a greater  resemblance  to  the  Bosporan kingdom  with  Panticapaeum  as  its  capital  than  to  the  lands of  Roman  provincial  cities.  We  have  already  dealt  with Palmyra.  The  rule  of  the  city  extended  over  a large  region covered  with  villages  as  well  as  over  some  nomadic  tribes.
+Some  temple  territories  were  still  more  independent.  The Ituraeans  in  the  districts  of  Abila  and  Chalcis  in  the  Lebanon region  formed  vassal  states  as  late  as  the  reigns  of  Claudius and  Trajan  respectively.  We  may  suppose  that  here  the cities  were  no  more  than  chefs-lieux  of  large  agricultural territories,  which  continued  to  live  their  ancient  rustic  life.®® The  territories  of  the  great  commercial  cities  such  as
+Damascus,  Emesa,  and  Palmyra — to  say  nothing  of  those  of cities  like  Edessa  in  Osrhoene,  which  was  never  fully  incorporated in  the  Roman  Empire  and  retained  for  centuries  its native  dynasty — bore  a greater  resemblance  to  the  Bosporan kingdom  with  Panticapaeum  as  its  capital  than  to  the  lands of  Roman  provincial  cities.  We  have  already  dealt  with
+Palmyra.  The  rule  of  the  city  extended  over  a large  region covered  with  villages  as  well  as  over  some  nomadic  tribes.
 These  villages,  which  were  sometimes  identical  with  the estates  of  the  rich  merchants  of  Palmyra,  are  mentioned  in the  well-known  Palmyrene  tariff.  The  villages  and  the  tribes
 
 248  Flavians  and  ijlntQnines  chap.
 
 no  doubt  furnished  the  excellent  archers  and  camel-riders {dfomedarii)  for  the  Palmyrene  militia  and  the  Roman  army.
-Some  places,  like  Doura,  lying  on  the  frontiers  of  the  Palmyrene territory  and  commanding  the  military  and  trade  routes leading  into  Parthia,  developed  into  prosperous  cities  with a military  fort  as  their  centre.^^  The  same  picture  applies probably  to  Damascus,  whose  territory  bordered  that  of Sidon.^  Emesa,  as  is  well  known,  was  ruled  by  its  native aristocracy  of  priest-kings  throughout  the  period  of  Roman rule.  As  in  Palmyra  and  Damascus,  this  nobility  entered for  a short  time  the  ranks  of  the  imperial  aristocracy  and took  an  active  part  in  the  administration  of  the  Empire,  even before  two  members  of  it  ascended  the  imperial  throne.  In the  third  century  a scion  of  the  old  house  of  Sampsigeramus appears  again  as  ruler  of  the  Emesene  land  and,  like  the  kings of  Palmyra  and  the  Abgari  of  Edessa,  leads  his  subjects against  the  Parthians."®  The  conditions  which  produced Oriental  feudalism  in  Syria  never  disappeared  completely, and  the  cities  of  Emesa,  Damascus,  Palmyra,  and  Edessa remained  what  they  had  been,  the  residences  of  priest-kings  r they  never  became  regular  Greek  cities,  like  Antioch.  These states  continued  to  be  based,  as  of  old,  on  the  religious  awe felt  by  Oriental  peasants  towards  the  representatives  of  god on  earth,  the  prelate-princes.
+Some  places,  like  Doura,  lying  on  the  frontiers  of  the  Palmyrene territory  and  commanding  the  military  and  trade  routes leading  into  Parthia,  developed  into  prosperous  cities  with a military  fort  as  their  centre.^^  The  same  picture  applies probably  to  Damascus,  whose  territory  bordered  that  of
+Sidon.^  Emesa,  as  is  well  known,  was  ruled  by  its  native aristocracy  of  priest-kings  throughout  the  period  of  Roman rule.  As  in  Palmyra  and  Damascus,  this  nobility  entered for  a short  time  the  ranks  of  the  imperial  aristocracy  and took  an  active  part  in  the  administration  of  the  Empire,  even before  two  members  of  it  ascended  the  imperial  throne.  In the  third  century  a scion  of  the  old  house  of  Sampsigeramus appears  again  as  ruler  of  the  Emesene  land  and,  like  the  kings of  Palmyra  and  the  Abgari  of  Edessa,  leads  his  subjects against  the  Parthians."®  The  conditions  which  produced
+Oriental  feudalism  in  Syria  never  disappeared  completely, and  the  cities  of  Emesa,  Damascus,  Palmyra,  and  Edessa remained  what  they  had  been,  the  residences  of  priest-kings  r they  never  became  regular  Greek  cities,  like  Antioch.  These states  continued  to  be  based,  as  of  old,  on  the  religious  awe felt  by  Oriental  peasants  towards  the  representatives  of  god on  earth,  the  prelate-princes.
 
 Of  the  cities  of  Phoenicia  in  the  imperial  age  we  know very  little  save  for  the  part  they  played  in  the  commercial and  industrial  life  of  the  Empire,  of  which  we  have  spoken before.  As  regards  Palestine,  we  must  sharply  distinguish from  the  rest  of  the  land  the  old  Greco-Philistine  cities  of  the coast  (Gaza,  Anthedon,  Askalon,  Joppa,  Ptolemais-Ace),  the new  foundations  of  Herod  on  the  coast  and  inland,  especially Caesarea  on  the  sea,  Tiberias,  Sebaste  (Samaria),  and  the later  Roman  city  of  Neapolis.  It  would  be  out  of  place  here to  trace  the  evolution  of  the  ‘ heathen  ’ , that  is  to  say,  the Hellenized  cities  of  Palestine.  There  was  probably  no  very great  difference  between  them  and  the  cities  of  Syria  and Phoenicia.  They  all  had  a large  territory  peopled  by  natives and  they  lived  to  a large  extent  on  their  labour.  But  the largest  part  of  Judaea,  Galilee,  and  Samaria  remained,  as before,  a land  of  villages  and  peasants.  It  is  sufficient  to  read the  Gospels  from  this  point  of  view  to  realize  the  extent  to which  Palestine  was  an  agricultural  land  and  how  rustic  was
 
@@ -4562,7 +4732,8 @@ The  realistic,  bas-reliefs  of  the  bowl'  represent  various scenes  of  rus
 Behind  him  comes  another  Persian  with  a stick  in  his  left hand  and  a spherical  bowl  in  his  right.  Our  bowi  seems  to be  a bowl  for  sacrifice,  sacrifice  performed  for  the  safety  of  the men  and  the  animals,  and  for  the  fertility  of  the  fields.
 
 Pdzard  appears  to  me  to  be  right  in  thinking  that  these and  similar  bowls  belong  to  the  Ill-IVth  cent.  a.  d.  I am inclined  to  attribute  them  to  the  late  Parthian  art,  as  the style  is  very  similar  to  the  few  extant  Parthian  sculptures and  to  some  frescoes  in  the  graves  of  Panticapaeum.  Compare the  bronze  statuette  in  the  British  Museum,  H.  B.  Waiters, Cal  of  Bronzes,  p.  22,  No.  222  and  pi.  Ill  (from  Cameiros),  a prototype  of  the  Parthian  art,  and  F.  Sarre,  Die  Kumsi  des cdten  Bersien,  pp.  27  ff.  and  59,  pis.  LXIV,  LXV,  and  CXLVII.
-The  bowl  is  an  illustration  of  life  in  the  Iranian  part  of  the ancient  world  during  the  period  of  the  Empire.  In  the  neighbourhood of  Palmyra  life  w^as  probably  not  very  different : see the  documents  of  Auroman  and  Doura  quoted  in  Ch.  V, note  50.  Other  pots  of  the  same  series  illustrate  various  sides of  Parthian  life,  especially  religion  and  cult.  Compare M.  P6zard,  ' Pottery  that  reveals  people  in  Internationa!
+The  bowl  is  an  illustration  of  life  in  the  Iranian  part  of  the ancient  world  during  the  period  of  the  Empire.  In  the  neighbourhood of  Palmyra  life  w^as  probably  not  very  different : see the  documents  of  Auroman  and  Doura  quoted  in  Ch.  V, note  50.  Other  pots  of  the  same  series  illustrate  various  sides of  Parthian  life,  especially  religion  and  cult.  Compare
+M.  P6zard,  ' Pottery  that  reveals  people  in  Internationa!
 Studio,  75  (1922},  p.  225.  (For  this  reference  I am  indebted  to M,  Dimand,  Assistant  Curator  of  the  Metropolitan  Museum.)
 
 vn
@@ -4570,7 +4741,8 @@ vn
 City  and  Country  in  Syria  251
 
 kings  at  the  head  of  the  communities.  With  the  advent  of Roman  rule  a new  era  opened  in  the  life  of  these  regions.
-As  in  many  parts  of  Asia  Minor,  the  Roman  emperors  entrusted the  work  of  civilization  to  enlightened  representatives of  Greco-Roman  life — the  Hellenized  Idumaeans  of  Palestine, Herod  the  Great  and  his  successors.  Strabo  and  Josephus give  a striking  picture  of  the  gradual  Hellenization  of  the fertile  lands  of  Trachonitis  as  the  result  of  repeated  efforts to  colonize  them  with  a settled  agricultural  population  and to  subjugate  and  swamp  the  old  stock  of  native  (mostly Arabian)  shepherds  and  robbers.  When  the  Roman  government, especially  after  the  annexation  of  Arabia  Petraea, established  peace  and  security  in  the  Hauran  and  in  the adjacent  stretches  of  cultivable  land  bordering  on  the  desert, and  when  good  Roman  roads  replaced  the  ancient  caravan tracks  and  the  most  vital  places  on  these  roads,  the  water stations,  were  fortified  and  garrisoned  by  Roman  soldiers, a new  life  blossomed  in  the  Transjordanian  region.  The  old cities  became  centres  of  a brisk  trade,  and  grew  rich  and prosperous.  The  ruins  of  Bostra,  Gerasa,  Philadelphia, Canatha,  and  of  many  flourishing  villages  still  testify  to  the splendour  of  the  new  buildings  which  vied  with  the  best edifices  in  the  Herodian  cities  of  Palestine.  Protected  by the  Roman  troops,  the  inhabitants  of  the  country  turned definitely  to  a settled  agricultural  life,  and  many  Arabian tribes  transformed  their  tents  into  stone  houses  and  their pastures  into  rich  corn-fields.  Some,  of  course,  adhered  to their  old  nomadic  life,  but  they  gave  up  their  habits  of  pillage and  robbery.  ‘ The  stationary  population,’  says  Dussaud,
+As  in  many  parts  of  Asia  Minor,  the  Roman  emperors  entrusted the  work  of  civilization  to  enlightened  representatives of  Greco-Roman  life — the  Hellenized  Idumaeans  of  Palestine, Herod  the  Great  and  his  successors.  Strabo  and  Josephus give  a striking  picture  of  the  gradual  Hellenization  of  the fertile  lands  of  Trachonitis  as  the  result  of  repeated  efforts to  colonize  them  with  a settled  agricultural  population  and to  subjugate  and  swamp  the  old  stock  of  native  (mostly Arabian)  shepherds  and  robbers.  When  the  Roman  government, especially  after  the  annexation  of  Arabia  Petraea, established  peace  and  security  in  the  Hauran  and  in  the adjacent  stretches  of  cultivable  land  bordering  on  the  desert, and  when  good  Roman  roads  replaced  the  ancient  caravan tracks  and  the  most  vital  places  on  these  roads,  the  water stations,  were  fortified  and  garrisoned  by  Roman  soldiers, a new  life  blossomed  in  the  Transjordanian  region.  The  old cities  became  centres  of  a brisk  trade,  and  grew  rich  and prosperous.  The  ruins  of  Bostra,  Gerasa,  Philadelphia,
+Canatha,  and  of  many  flourishing  villages  still  testify  to  the splendour  of  the  new  buildings  which  vied  with  the  best edifices  in  the  Herodian  cities  of  Palestine.  Protected  by the  Roman  troops,  the  inhabitants  of  the  country  turned definitely  to  a settled  agricultural  life,  and  many  Arabian tribes  transformed  their  tents  into  stone  houses  and  their pastures  into  rich  corn-fields.  Some,  of  course,  adhered  to their  old  nomadic  life,  but  they  gave  up  their  habits  of  pillage and  robbery.  ‘ The  stationary  population,’  says  Dussaud,
 
 ‘ protected  against  surprises  and  relieved  of  the  heavy  tribute imposed  by  their  nomadic  neighbours,  pushed  back  the  limits of  the  desert  by  utilizing  all  the  cultivable  land.  Numerous villages,  now  in  ruins,  sheltered  a motley  population  of Syrians  and  Arabs,  who  developed  a lively  commerce  with the  nomads,  cultivated  the  olive-tree,  the  vine,  and  cereals,  and devoted  themselves  to  the  manufacture  of  woollen  stuffs.’
 
@@ -4667,7 +4839,8 @@ merit  of  this  land  for  the  king  was  a profitable  and  attractive occupa
 And  so  it  remained.  The  artisans  in  the  various  industries worked  in  the  first  instance,  and  sometimes  exclusively,  for the  king.  Here  again  organization  and  supervision  were required.  Trade  and  transportation  were  managed  in  the same  way.  All  the  traders  and  all  the  transporters,  great and  sniall,  in  the  country  (with  the  possible  exception  of Alexandria)  were  concessionaires  of  the  state,  and  most  of them  were  Greeks.
 
 If  we  realize  the  vastness  of  the  field  thus  opened  to  the activity  of  the  Greeks  in  this  land  of  centralization  and nationalization  (etatisation) , and  the  numberless  opportunities of  enrichment,  quite  apart  from  regular  salaries,  we  shall  not be  surprised  that  a well-to-do  Greek  bourgeoisie  gradually grew  up  all  over  the  country,  a bourgeoisie  of  officials  and tax-farmers.  The  humble  occupation  of  retail-traders  or artisans  was,  of  course,  left  to  the  natives.  In  Alexandria another  rich  bourgeoisie  was  created  by  the  steadily  developing trade  and  industry  of  the  capital  of  the  Hellenistic  world.
-Along  with  the  members  of  the  royal  court  and  the  king himself  and  his  family,  the  merchants  and  exporters  of Alexandria  formed  the  wealthiest  class  in  Egypt.  Without doubt  most  of  the  royal  agents  who  stood  nearest  to  the  king were  at  the  same  time  engaged  in  carrying  on  the  foreign  trade
+Along  with  the  members  of  the  royal  court  and  the  king himself  and  his  family,  the  merchants  and  exporters  of
+Alexandria  formed  the  wealthiest  class  in  Egypt.  Without doubt  most  of  the  royal  agents  who  stood  nearest  to  the  king were  at  the  same  time  engaged  in  carrying  on  the  foreign  trade
 
 : S 2
 
@@ -4694,7 +4867,8 @@ CHAP.
 
 residents  but  permanent  settlers  in  the  land.  With  this  change a new  era  began  in  the  economic  life  of  the  country.  The notion  of  land-ownership  was  almost  foreign  to  Egypt  in  the pre-Macedonian  age.  There  may  have  been  attempts  to create  private  property  in  the  Saitic  period.  But  in  fact  there had  been  only  two  types  of  landed  proprietors  in  Egypt — the king  aiid  the  gods.  Now  a third  type  came  into  existence  when Greek  foreigners  became  not  tillers  of  the  soil  (yeopyo'i),  but landowners  (yeoSxoi),  like  the  king  and  the  gods.  The rtolemies,  however,  did  not  carry  out  this  reform  to  its lo^cal  (inclusion.  Property  in  land  was  confined  to  house and  garden  land,  and  even  so  with  some  restrictions  which mea^nt  that  the  ownership  was  a temporary  privilege  which might  be  withdrawn  by  the  Government.
 
-The  gradual  growth  of  the  Greek  population  produced new  phenomena  in  the  life  of  Egypt.  The  Ptolemies  certainlv never  intended  to  Hellenize  the  country  thoroughly  The Greeks  were,  and  were  intended  to  remain,  a ruling  minority in  an  Egyptian  land.  No  Greek  would  toil  and  travail  for ■ a natives  did.  This  was  the  reason  why  the
+The  gradual  growth  of  the  Greek  population  produced new  phenomena  in  the  life  of  Egypt.  The  Ptolemies  certainlv never  intended  to  Hellenize  the  country  thoroughly  The
+Greeks  were,  and  were  intended  to  remain,  a ruling  minority in  an  Egyptian  land.  No  Greek  would  toil  and  travail  for ■ a natives  did.  This  was  the  reason  why  the
 
 influx  of  Greeks  did  not  lead  to  the  natural  result  of  such a penetration  the  urbanization  of  the  land.  No  cities  were built  by  the  Ptolemies  for  the  Greeks,  with  the  exception  of Alexandria  and  of  Ptolemais  in  Upper  Egypt.  It  is  probable that  the  original  idea  of  Alexander  in  creating  Alexandria and  in  maintaining  Naucratis  and  perhaps  Paraetonium,  and the  idea  of  the  first  Ptolemy  in  creating  Ptolemais,  was  gradually to  urbanize  and  Hellenize  the  land,  as  was  done  in  Asia Minor  and  Syria.  But  the  attempt  was  shortlived  : no  other cities  were  founded  by  Ptolemy  Soter  and  his  successors.
 And  even  Alexandria  and  Ptolemais  were  not  normal  Greek 1,  j a Greek  residence  of  Greek  kings.
@@ -4720,7 +4894,8 @@ City  and  Country  in  Egypt  263
 must  have  their  own  organization  and  maintain  the  peculiarities of  their  life.  In  these  efforts  they  were  supported  by the  kings,  except  in  the  matter  of  municipal  self-government.
 The  form  of  organization  which  they  finally  achieved  was singular  enough.  Not  cities  (7roX.e(,s)  but  communes  {iToXiTev-/^ara)  of  fellow  countrymen  were  established  throughout  the country,  a species  of  clubs  or  associations  whose  function  it was  to  maintain  the  Greek  nationality  of  their  members  and to  secure  a Greek  education  for  the  younger  generation.  As the  richest  men  in  Egypt,  conscious  of  their  superiority  over the  Egyptians,  the  Greeks  maintained  their  nationality  and their  civilization  with  fair  success.  In  the  lai'ger  villages  and in  the  capitals  of  the  provinces  they  established  Greek  quarters with  the  usual  Greek  buildings,  surrounded  by  an  Egyptian village— Greek  islands  in  an  Egyptian  sea.
 
-The  endeavours  of  the  first  Ptolemies  to  attract  a thrifty Greek  population  to  Egypt  and  to  attach  it  to  the  land  by economic  ties  were  not  unsuccessful.  Large  areas  of  land  were reclaimed  in  the  Fayum  and  in  the  Delta.  Thousands  of  new Greek  households — based  on  gardening,  on  the  culture  of  vine and  olive,  and  on  the  scientific  breeding  of  cattle  and  poultry- — appeared  as  oases  of  individualistic  capitalism  in  the  desert of  Egyptian  nationalization,  and  some  of  them  prospered  and throve.  Greek-speaking  people  became  a common  feature  of Egyptian  life  everywhere.  But  the  results  were  not  so  brilliant as  they  seemed  to  be.  The  new  Greek  settlers  were  landowners,  not  tillers  of  the  soil : labour  was  supplied  by  the natives.  It  soon  appeared  that  such  a system  was  not  sound nor  profitable  in  the  long  run.  Moreover,  the  internal  conditions of  Egypt  grew  steadily  worse.  The  first  able  kings were  replaced  by  epigonoi,  who  had  neither  energy  nor  ability.
+The  endeavours  of  the  first  Ptolemies  to  attract  a thrifty Greek  population  to  Egypt  and  to  attach  it  to  the  land  by economic  ties  were  not  unsuccessful.  Large  areas  of  land  were reclaimed  in  the  Fayum  and  in  the  Delta.  Thousands  of  new Greek  households — based  on  gardening,  on  the  culture  of  vine and  olive,  and  on  the  scientific  breeding  of  cattle  and  poultry- — appeared  as  oases  of  individualistic  capitalism  in  the  desert of  Egyptian  nationalization,  and  some  of  them  prospered  and throve.  Greek-speaking  people  became  a common  feature  of
+Egyptian  life  everywhere.  But  the  results  were  not  so  brilliant as  they  seemed  to  be.  The  new  Greek  settlers  were  landowners,  not  tillers  of  the  soil : labour  was  supplied  by  the natives.  It  soon  appeared  that  such  a system  was  not  sound nor  profitable  in  the  long  run.  Moreover,  the  internal  conditions of  Egypt  grew  steadily  worse.  The  first  able  kings were  replaced  by  epigonoi,  who  had  neither  energy  nor  ability.
 The  international  prestige  of  Egypt  sank.  Wars  swallowed  up large  sums  of  money.  The  administration  became  inefficient and  corrupt.  The  natives  were  ground  down.  The  position  of the  Greeks  was  no  better.  Revolts  of  the  Greeks  in  Alexandria and  of  the  natives  in  the  country  shattered  the  enfeebled state.  The  corporations  of  priests,  speculating  on  the  weakness of  the  kings  and  on  their  own  influence  over  the  population, became  more  and  more  arrogant  and  constantly  demanded, mostly  with  success,  new  concessions,  such  as  the  right  of asylum  or  grants  of  land.  In  these  circumstances  land  which had  been  reclaimed  by  the  first  Ptolemies  was  lost.  Wide
 
 264  Flavians  and  jlntonines  chap.
@@ -4736,7 +4911,8 @@ VII  City  and  Country  in  Egypt  265
 of  the  landed  property  of  the  priests,  a nationalization  of  the church  such  as  had  been  already  attempted  and  almost  carried out  by  Ptolemy  Philadelphus,  although  dropped  by  the  later Ptolemies.  The  result  of  Augustus’  reorganization  was  that the  temples  and  priests,  while  left  unhampered  in  their religious  activities,  were  entirely  deprived  of  their  economic grip  over  the  population.  Their  lands  and  their  revenue  in general  became  one  of  the  departments  of  the  financial administration  of  Egypt,  managed  and  controlled  by  the state  like  other  departments.  The  money  necessary  for  the maintenance  of  public  worship  and  of  the  clergy  was  now in  the  last  resort  furnished  by  the  state.'*”
 
 In  the  sphere  of  administration  no  radical  changes  were introduced.  The  Ptolemaic  system  was  kept  almost  intact.
-The  only  change  was  that  the  material  responsibility  of  the agents  of  the  government  for  the  management  of  their  job  was emphasized,  and  this  gradually  led  (as  we  shall  see  in  the next  chapter)  to  the  transformation  of  officials  and  taxfarmers  into  agents  of  the  state,  responsible  to  it  but  not remunerated  by  it  (Xeirovpyoi).  In  fact,  however,  the  decisive steps  towards  this  transformation  were  taken  not  by Augustus  but  by  his  successors  at  the  end  of  the  first  century and  the  beginning  of  the  second.  The  administration  of Egypt  remained  Greek.  Only  the  highest  officials,  the  Prefect who  represented  the  new  ruler — the  heir  of  the  Ptolemies— his chief  assistants,  and  the  govemors-general  of  provinces  were drawn  from  the  ranks  of  Romans.  All  the  other  posts,  from that  of  governor  of  the  nome  downwards,  were  filled  by Greeks  who  lived  in  the  country.  The  official  language  of Egypt  also  remained  Greek,  Latin  being  used  only  in  dealing with  the  Roman  elements  of  the  population.**  But  Augustus directed  his  efforts  mainly  towards  the  restoration  of  the economic  strength  of  the  country.  Here  again  he  had  recourse to  methods  which  almost  coincided  with  those  that were  first  introduced  by  Ptolemy  Philadelphus.  The  system of  taxation  and  the  economic  and  financial  organization  remained as  they  were.  The  mainstay  of  the  country  continued to  be  the  work  done  by  the  natives  in  agriculture,  industry,  and transportation.  As  before,  they  had  no  share  in  administration and  were  regarded  simply  as  organized  labour-units — peasants,  artisans,  drivers,  sailors,  and  so  forth.  As  before, they  were  not  landowners  but  lessees  of  the  state,  who  culti-
+The  only  change  was  that  the  material  responsibility  of  the agents  of  the  government  for  the  management  of  their  job  was emphasized,  and  this  gradually  led  (as  we  shall  see  in  the next  chapter)  to  the  transformation  of  officials  and  taxfarmers  into  agents  of  the  state,  responsible  to  it  but  not remunerated  by  it  (Xeirovpyoi).  In  fact,  however,  the  decisive steps  towards  this  transformation  were  taken  not  by Augustus  but  by  his  successors  at  the  end  of  the  first  century and  the  beginning  of  the  second.  The  administration  of
+Egypt  remained  Greek.  Only  the  highest  officials,  the  Prefect who  represented  the  new  ruler — the  heir  of  the  Ptolemies— his chief  assistants,  and  the  govemors-general  of  provinces  were drawn  from  the  ranks  of  Romans.  All  the  other  posts,  from that  of  governor  of  the  nome  downwards,  were  filled  by Greeks  who  lived  in  the  country.  The  official  language  of Egypt  also  remained  Greek,  Latin  being  used  only  in  dealing with  the  Roman  elements  of  the  population.**  But  Augustus directed  his  efforts  mainly  towards  the  restoration  of  the economic  strength  of  the  country.  Here  again  he  had  recourse to  methods  which  almost  coincided  with  those  that were  first  introduced  by  Ptolemy  Philadelphus.  The  system of  taxation  and  the  economic  and  financial  organization  remained as  they  were.  The  mainstay  of  the  country  continued to  be  the  work  done  by  the  natives  in  agriculture,  industry,  and transportation.  As  before,  they  had  no  share  in  administration and  were  regarded  simply  as  organized  labour-units — peasants,  artisans,  drivers,  sailors,  and  so  forth.  As  before, they  were  not  landowners  but  lessees  of  the  state,  who  culti-
 
 266  Flavians  and  tAntonines  chap.
 
@@ -4751,7 +4927,8 @@ Thus  the  development  of  the  landowning  class,  which
 
 VII  City  and  Country  in  Egypt  267
 
-had  been  arrested  in  the  last  years  of  the  Ptolemaic  regime, started  afresh.  The  most  interesting  new  feature  of  this development  was  the  rapid  growth  of  large  estates  in  the hands  of  Roman  capitalists,  which  corresponds  closely  to  the extension  of  Sapeai  under  Ptolemy  Philadelphus,  and  was encouraged  by  Augustus  with  the  same  purpose  of  attracting new  capital  and  fresh  energy  to  Egypt,  and  of  introducing more  modern  methods  of  capitalistic  economy  into  the stagnant  agricultural  life  of  the  ancient  land.  The  growth of  new  Scopeaf  or  ovaiaL,  as  they  were  now  called,  is  one  of the  striking  features  of  Egyptian  life  in  the  first  century  a.  d., and  especially  in  the  time  of  Augustus  and  Tiberius.  The first  to  acquire  large  estates  in  Egypt  were  the  members  of  the imperial  family.  It  is  probable  that  Drusus,  the  stepson  of Augustus,  was  one  of  the  earliest  of  the  great  Roman  landowners  there.  His  estate  was  inherited  by  his  wife  Antonia  and by  his  sons  Germanicus  and  the  Emperor  Claudius.  Another estate  was  owned  jointly  or  successively  by  Livia,  the  wife of  Augustus,  and  her  grandson  Germanicus,  and  still  another, and  a very  large  one,  by  Germanicus  alone.  The  elder Agrippa,  or  his  youngest  son  Agrippa  Postumus,  is  also recorded  as  a proprietor,  and  the  Emperor  Gains  and  his uncle  Claudius  are  found  as  joint  owners.  Finally,  Livia  (the wife  of  Drusus,  son  of  Tiberius)  and  her  children,  the  children of  Claudius  by  his  first  marriage  and  Antonia,  the  offspring of  his  second  marriage,  as  well  as  Messalina  and  Agrippina  (the first  or  the  second  ?)  occur  in  contemporary  or  later  documents as  owners  of  large  estates.  It  is  worthy  of  note  that none  of  the  reigning  emperors  appears  in  this  list,  except  Gains, who  probably  inherited  his  estate  from  his  father.  Occasionally we  hear  also  of  confiscated  ovaiai  owned  by  reigning emperors  (Tiberius,  Claudius,  and  especially  Nero).  I am inclined,  however,  to  believe  that  the  emperors  before  Vespasian did  not  retain  these  estates  but  gave  them  away  to other  holders  of  the  type  above  described.  Another  interesting feature  is  the  predominance  of  women  and  minors  in  the post-Augustan  period.  In  the  first  case  the  explanation may  be  that  Egypt  was  anyhow  the  property  of  the  emperor as  the  successor  of  the  kings,  in  the  second  that  the  emperors legitimately  feared  to  permit  members  of  the  ruling  family  to obtain  a hold  on  the  land,  the  free  disposal  of  which  was  one of  the  arcana  imperii  of  the  J ulio-Claudian  dynasty.  Certainly
+had  been  arrested  in  the  last  years  of  the  Ptolemaic  regime, started  afresh.  The  most  interesting  new  feature  of  this development  was  the  rapid  growth  of  large  estates  in  the hands  of  Roman  capitalists,  which  corresponds  closely  to  the extension  of  Sapeai  under  Ptolemy  Philadelphus,  and  was encouraged  by  Augustus  with  the  same  purpose  of  attracting new  capital  and  fresh  energy  to  Egypt,  and  of  introducing more  modern  methods  of  capitalistic  economy  into  the stagnant  agricultural  life  of  the  ancient  land.  The  growth of  new  Scopeaf  or  ovaiaL,  as  they  were  now  called,  is  one  of the  striking  features  of  Egyptian  life  in  the  first  century  a.  d., and  especially  in  the  time  of  Augustus  and  Tiberius.  The first  to  acquire  large  estates  in  Egypt  were  the  members  of  the imperial  family.  It  is  probable  that  Drusus,  the  stepson  of Augustus,  was  one  of  the  earliest  of  the  great  Roman  landowners  there.  His  estate  was  inherited  by  his  wife  Antonia  and by  his  sons  Germanicus  and  the  Emperor  Claudius.  Another estate  was  owned  jointly  or  successively  by  Livia,  the  wife of  Augustus,  and  her  grandson  Germanicus,  and  still  another, and  a very  large  one,  by  Germanicus  alone.  The  elder
+Agrippa,  or  his  youngest  son  Agrippa  Postumus,  is  also recorded  as  a proprietor,  and  the  Emperor  Gains  and  his uncle  Claudius  are  found  as  joint  owners.  Finally,  Livia  (the wife  of  Drusus,  son  of  Tiberius)  and  her  children,  the  children of  Claudius  by  his  first  marriage  and  Antonia,  the  offspring of  his  second  marriage,  as  well  as  Messalina  and  Agrippina  (the first  or  the  second  ?)  occur  in  contemporary  or  later  documents as  owners  of  large  estates.  It  is  worthy  of  note  that none  of  the  reigning  emperors  appears  in  this  list,  except  Gains, who  probably  inherited  his  estate  from  his  father.  Occasionally we  hear  also  of  confiscated  ovaiai  owned  by  reigning emperors  (Tiberius,  Claudius,  and  especially  Nero).  I am inclined,  however,  to  believe  that  the  emperors  before  Vespasian did  not  retain  these  estates  but  gave  them  away  to other  holders  of  the  type  above  described.  Another  interesting feature  is  the  predominance  of  women  and  minors  in  the post-Augustan  period.  In  the  first  case  the  explanation may  be  that  Egypt  was  anyhow  the  property  of  the  emperor as  the  successor  of  the  kings,  in  the  second  that  the  emperors legitimately  feared  to  permit  members  of  the  ruling  family  to obtain  a hold  on  the  land,  the  free  disposal  of  which  was  one of  the  arcana  imperii  of  the  J ulio-Claudian  dynasty.  Certainly
 
 268  Flavians  and  Jlntonines  chap.
 
@@ -4761,17 +4938,20 @@ Next  to  the  emperors  came  the  landed  proprietors  of  the senatorial  and
 Maecenas  and  C.  Petronius,  the  two  friends  of  Augustus,  both of  the  equestrian  class.  Along  with  them  we  meet  many prominent  senatorial  families — the  Aponii,  the  Atinii,  the Gallii,  the  Lurii,  the  Norbani.  To  the  same  class  belong a certain  Severus  and  a lucundus  Grypianus.  It  is  again  to be  noted  that  some  of  the  owners  were  women  (Gallia  Polla and  Norbana  Clara),  probably  because  it  was  difficult  for men  of  the  senatorial  class  to  buy  land  in  Egypt.  The  last of  the  series  is  the  famous  L.  Annaeus  Seneca,  the  philosopher and  educator  of  the  Emperor  Nero.
 
 Senators  and  knights  were  rivalled  by  the  freedman favourites  of  the  reigning  emperors,  of  whom  Narcissus,  the well-known  freedman  of  Claudius,  and  Doryphorus,  the powerful  secretary  of  petitions  in  Nero’s  reign,  are  recorded as  landowners.  To  the  class  of  imperial  favourites  belong also  the  members  of  the  J ewish  royal  family  C.  Julius  Alexander and  Julia  Berenice.  And,  finally,  a group  of  rich  members of  the  outstanding  Alexandrian  families — C.  Julius  Theon, Theon  son  of  Theon,  M.  Julius  Asclepiades,  Asclepiades  son of  Ptolemaeus — may  be  identified  with  prominent  Alexandrians who  figure  in  our  literary  tradition.  I am  convinced that  noble  Alexandrians  are  to  be  recognized  in  Lycarion  and his  daughter  Thermutharion,  in  C.  Julius  Athenodorus,  Ti.
-Calpumius  Tryphon,  Euander  son  of  Ptolemaeus,  Onesimus, Apion,  Dionysodorus,  Theoninus,  Philodamus,  and  Anthus, who  are  all  mentioned  in  documents,  mostly  of  the  first century,  as  owners  of  Egyptian  ouortat.^®
+Calpumius  Tryphon,  Euander  son  of  Ptolemaeus,  Onesimus,
+Apion,  Dionysodorus,  Theoninus,  Philodamus,  and  Anthus, who  are  all  mentioned  in  documents,  mostly  of  the  first century,  as  owners  of  Egyptian  ouortat.^®
 
 Most  of  these  estates  were  created  by  purchases  of  land which  had  formerly  belonged  to  military  settlers  of  the  Ptolemaic period.  Legally,  therefore,  they  belonged  to  the  category of  yrj  Khqpovxi^Kij  or  KaTObKLKH].  Some  of  them  may  have enjoyed  freedom  from  taxation  or  a reduced  rate  of  taxes (aTekaa  or  Kov^oreXeia).  The  majority,  however,  were
 
 VII  City  and  Country  in  Egypt  269
 
-subject  to  the  taxes  usually  paid  by  the  category  of  land created  by  Augustus  which  bore  the  name  of  ‘ purchased  ’ land,  777  icovrjfjiivr).  As  far  as  the  evidence  goes,  a large  part of  this  land  was  cultivated  as  vineyards,  gardens,  and  olivegroves  ; there  is  abundant  evidence  showing  that  many  new plantations  were  laid  out  by  the  new  proprietors.  The Alexandrians  invested  heavily  in  this  ‘purchased’  land:  it is  sufficient  to  read  the  passages  of  the  edict  of  Ti.  Julius Alexander  referring  to  it,  and  addressed  to  the  Alexandrians, to  realize  how  anxious  they  were,  to  keep  these  properties when  an  attack  on  them  was  launched  by  the  imperial administration,  an  attack  which  ended  in  their  almost  total disappearance.^
+subject  to  the  taxes  usually  paid  by  the  category  of  land created  by  Augustus  which  bore  the  name  of  ‘ purchased  ’ land,  777  icovrjfjiivr).  As  far  as  the  evidence  goes,  a large  part of  this  land  was  cultivated  as  vineyards,  gardens,  and  olivegroves  ; there  is  abundant  evidence  showing  that  many  new plantations  were  laid  out  by  the  new  proprietors.  The
+Alexandrians  invested  heavily  in  this  ‘purchased’  land:  it is  sufficient  to  read  the  passages  of  the  edict  of  Ti.  Julius Alexander  referring  to  it,  and  addressed  to  the  Alexandrians, to  realize  how  anxious  they  were,  to  keep  these  properties when  an  attack  on  them  was  launched  by  the  imperial administration,  an  attack  which  ended  in  their  almost  total disappearance.^
 
 The  efforts  of  Augustus  and  of  his  immediate  successors met  with  fair  success.  Much  land  was  reclaimed,  and  many new  estates  gave  safe  and  good  returns  to  their  owners.  But this  is  only  the  first  chapter  of  the  story.  Under  the  reign  of Nero,  and  still  more  in  the  time  of  the  Flavians,  the  policy of  the  emperors  abruptly  changed.  It  was  not  that  the emperors  ceased  to  favour  the  formation  of  new  private estates  : as  before,  they  gave  every  facility  to  the  purchasers of  abandoned  or  waste  lands.*®  What  they  desired  was  that the  buyers  should  be  residents  in  the  country,  not  influential men  from  Rome,  not  members  of  the  imperial  house  nor  of the  senatorial  or  equestrian  aristocracy,  nor  imperial  favourites of  the  freedman  class,  nor  even  wealthy  Alexandrians.  They desired  the  purchasers  to  be  the  local  Greek  and  Roman bourgeoisie,  men  whose  whole  life  was  connected  with  the land.  The  explanation  of  this  change  of  policy  is  simple.
 It  was  not  an  easy  task  for  the  local  administration  of  Eg5q)t, or  even  for  the  prefects,  to  exact  from  the  noble  landowners and  their  agents  a strict  obedience  to  the  laws  in  respect  of the  payment  of  taxes  and  the  fulfilment  of  the  obligations owed  to  the  state  by  the  workmen  and  lessees  of  the estates.  For  the  state  and  for  the  administration  the  ova-iai were,  therefore,  a nuisance.  Besides,  the  Roman  nobles  and Alexandrians  who  owned  them  lived  their  own  life  and  had their  own  interests.  It  was  impossible  to  force  them  to  take part  in  the  local  ‘ liturgies’  which  from  this  time  onwards became  the  pivot  of  the  financial  administration  of  Egypt.
-Furthermore,  the  whole  policy  of  the  Flavians  and  the Antonines  was  based  on  the  provincial  bourgeoisie  and  not
+Furthermore,  the  whole  policy  of  the  Flavians  and  the
+Antonines  was  based  on  the  provincial  bourgeoisie  and  not
 
 2/0  Flavians  and  tAntonines  chap.
 
@@ -4795,7 +4975,8 @@ Another  source  of  enrichment  for  the  local  gentry  of  the second  centur
 
 Thus  in  Egypt,  as  in  the  other  provinces  of  the  Roman Empire,  the  second  century  a.  d.  was  a prosperous  time  for  the class  which  corresponded  to  that  of  the  municipal  bourgeoisie in  the  other  provinces.  It  was  indeed,  in  Egypt  also,  a municipal  bourgeoisie  in  all  but  name.  The  second  century witnessed  a brilliant  development  of  cities  all  over  the  land.
 They  were  not  cities  as  regards  constitution,  for  the  emperors of  that  century  adhered  to  the  ancient  practice  of  the  Ptolemies and  of  Augustus  and  refrained  from  granting  municipal rights  to  Egyptian  towns.  Even  Alexandria,  despite  renewed efforts,  did  not  succeed  in  obtaining  a ^ovXtj  from  the  emperors. The  ‘ cities  ’ of  Egypt  remained  legally  metropoleis, administrative  chefs-lieux,  but  they  were  cities  from  the  social and  economic  point  of  view.  The  new  landed  gentry  did  not live  as  a rule  in  the  villages  to  which  their  properties  were attached.  In  fact  their  estates,  like  the  ovcriai  of  the  first century,  were  scattered  over  one  nome  or  even  over  many.
-Most  of  them  took  up  residence  in  a metropolis,  whence  it was  easier  for  them  to  supervise  their  scattered  parcels  of land.  Thus  the  population  of  a district  town  came  to  be  more than  a mere  collection  of  officials  and  tax-farmers,  shopkeepers, artisans,  and  retail-traders.  The  majority  of  its residents  were  landowners,  yeov^ot.  They  were  Greeks,  some of  them  being  Roman  citizens ; a certain  number  were Hellenized  Romans,  many  were  Hellenized  Egyptians,  the most  thrifty  and  energetic  of  the  natives,  who  succeeded  in accumulating  a fortune  and  in  entering  the  ranks  of  the Egyptian  Greeks  by  the  purchase  of  land,  by  intermarriage, and  so  forth.  The  second  century  was  the  climax  of  the
+Most  of  them  took  up  residence  in  a metropolis,  whence  it was  easier  for  them  to  supervise  their  scattered  parcels  of land.  Thus  the  population  of  a district  town  came  to  be  more than  a mere  collection  of  officials  and  tax-farmers,  shopkeepers, artisans,  and  retail-traders.  The  majority  of  its residents  were  landowners,  yeov^ot.  They  were  Greeks,  some of  them  being  Roman  citizens ; a certain  number  were
+Hellenized  Romans,  many  were  Hellenized  Egyptians,  the most  thrifty  and  energetic  of  the  natives,  who  succeeded  in accumulating  a fortune  and  in  entering  the  ranks  of  the Egyptian  Greeks  by  the  purchase  of  land,  by  intermarriage, and  so  forth.  The  second  century  was  the  climax  of  the
 
 DESCRIPTION  OF  PLATE  XLIII
 
@@ -4897,7 +5078,8 @@ The  liquidation  of  the  Gracchan  reforms  by  the  senate  produced a genera
 
 Meanwhile  Africa  became  a land  of  Roman  colonization, carried  out  not  by  the  state  but  by  the  Italians  on  their  own account.  Italians  went  to  settle  both  among  the  stipendiarii of  Africa  and  in  the  Punic  cities,  chiefly  as  merchants  and money-lenders.  Cirta,  the  capital  of  the  Numidian  kings, became  one  of  the  favourite  centres  of  Roman  business  men.
 They  established  themselves  in  hundreds  and  thousands  in this  flourishing  city,  just  as  they  did  in  Gaul,  in  Dalmatia, and  in  the  East,  and  in  smaller  numbers  in  various  cities of  Numidia  and  Africa  Proconsularis.  They  either  invested their  money  in  the  fertile  African  land  or  acquired  landed property  in  other  ways,  mostly  in  the  new  Roman  province.
-Colonization  proceeded  apace  during  the  civil  wars.  We  hear incidentally  that  Marius  settled  his  veterans  in  at  least  two African  cities,  and  it  is  well  known  that  both  Caesar  and  the Pompeians  were  supported  in  Africa  by  large  numbers  of Roman  citizens.  The  Caesarians  were  led  by  a shrewd  and energetic  adventurer  P.  Sittius,  who  ‘ since  the  days  of Catilina  had  been  pursuing  the  career  of  a soldier  of  fortune in  Africa  at  the  head  of  a band  of  free-lances  whom  he  had raised  in  Spain  ’ . How  he  seized  Cirta  and  handed  it  over  to Caesar  is  a familiar  story.®®
+Colonization  proceeded  apace  during  the  civil  wars.  We  hear incidentally  that  Marius  settled  his  veterans  in  at  least  two African  cities,  and  it  is  well  known  that  both  Caesar  and  the Pompeians  were  supported  in  Africa  by  large  numbers  of
+Roman  citizens.  The  Caesarians  were  led  by  a shrewd  and energetic  adventurer  P.  Sittius,  who  ‘ since  the  days  of Catilina  had  been  pursuing  the  career  of  a soldier  of  fortune in  Africa  at  the  head  of  a band  of  free-lances  whom  he  had raised  in  Spain  ’ . How  he  seized  Cirta  and  handed  it  over  to Caesar  is  a familiar  story.®®
 
 With  Caesar  a new  chapter  opened  in  the  history  of  Africa.
 After  his  campaign  there  the  leading  part  was  played  by  the
@@ -4913,7 +5095,8 @@ yii  City  and  Country  in  \Africa  281
 
 the  work  of  urbanization  proceeded  after  the  completion  of Agrippa’ s statistics  and  that  new  colonies  and  other  centres  of city  life  were  established  by  Augustus.  His  chief  motives  were partly  of  a military  character,  as  in  the  case  of  the  foundation of  at  least  eleven  colonies  in  Mauretania  which  were  real military  fortresses,  partly  the  desire  to  accommodate  not  only veterans  of  his  army  but  also  many  residents  in  Italy  who  had lost  their  land  through  his  own  confiscations  and  purchases.®
 
-In  this  way  arose  the  peculiar  political  creations  of  Augustus in  Africa.  They  were  of  three  kinds,  (i)  Some  were  colonies where,  along  with  the  Roman  settlers,  there  lived  large numbers  of  natives  organized  as  a civitas  with  their  own magistrates.  To  this  class  belonged,  for  example,  Carthage, Thuburbo  Majus,  and  probably  Hadrumetum  and  Hippo Diarrhytus.®  (2)  There  were  mixed  communes  where,  along with  the  native  civitas,  the  Roman  settlers  had  their  own territory  and  their  own  organization  as  a pagus.  Such  were Uchi  Majus  and  Thibaris,  where  the  settlers  of  the  Caesarian and  Augustan  times  met  the  former  colonists  of  the  times  of Marius.  Such  also  were  Thugga,  Numlulis,  Civitas  Avensensis,  Masculula,  Sua,  Thignica,  Tipasa,  Sutunurca,  Medeli, &c.  In  one  place  at  least  we  know  that  the  pagus  diA  not consist  exclusively  of  veterans.  These  pagi  h&A  sometimes very  characteristic  names  like  pagus  Fortunalis  and  pagus Mercurialis  : the  new  settlers  had,  of  course,  in  mind  the great  goddess  Fortuna  Redux  and  the  beneficent  god  Mercury who  had  come  down  from  heaven  in  the  person  of  Augustus. {3)  Lastly,  there  were  such  large  colonies  as  Sicca  or  ‘ the  new Cirta’,  which  received  as  large  a territory,  studded  with villages  and  castella,  as  Carthage  and  the  old  Cirta.®  In  some places,  as  might  be  expected,  we  have  no  records  of  Romans  : there  the  former  Punic  cities  developed  their  own  life,  often on  old  Punic  models,  with  magistrates  who  still  bore  the ancient  Punic  names.  Such  cities  were  numerous,  and  it would  be  useless  to  name  them  all : a very  good  example is  the  city  of  Gales  in  the  proconsular  province  {CIL,  viii,
+In  this  way  arose  the  peculiar  political  creations  of  Augustus in  Africa.  They  were  of  three  kinds,  (i)  Some  were  colonies where,  along  with  the  Roman  settlers,  there  lived  large numbers  of  natives  organized  as  a civitas  with  their  own magistrates.  To  this  class  belonged,  for  example,  Carthage, Thuburbo  Majus,  and  probably  Hadrumetum  and  Hippo
+Diarrhytus.®  (2)  There  were  mixed  communes  where,  along with  the  native  civitas,  the  Roman  settlers  had  their  own territory  and  their  own  organization  as  a pagus.  Such  were Uchi  Majus  and  Thibaris,  where  the  settlers  of  the  Caesarian and  Augustan  times  met  the  former  colonists  of  the  times  of Marius.  Such  also  were  Thugga,  Numlulis,  Civitas  Avensensis,  Masculula,  Sua,  Thignica,  Tipasa,  Sutunurca,  Medeli, &c.  In  one  place  at  least  we  know  that  the  pagus  diA  not consist  exclusively  of  veterans.  These  pagi  h&A  sometimes very  characteristic  names  like  pagus  Fortunalis  and  pagus Mercurialis  : the  new  settlers  had,  of  course,  in  mind  the great  goddess  Fortuna  Redux  and  the  beneficent  god  Mercury who  had  come  down  from  heaven  in  the  person  of  Augustus. {3)  Lastly,  there  were  such  large  colonies  as  Sicca  or  ‘ the  new Cirta’,  which  received  as  large  a territory,  studded  with villages  and  castella,  as  Carthage  and  the  old  Cirta.®  In  some places,  as  might  be  expected,  we  have  no  records  of  Romans  : there  the  former  Punic  cities  developed  their  own  life,  often on  old  Punic  models,  with  magistrates  who  still  bore  the ancient  Punic  names.  Such  cities  were  numerous,  and  it would  be  useless  to  name  them  all : a very  good  example is  the  city  of  Gales  in  the  proconsular  province  {CIL,  viii,
 23833,23834).
 
 The  demand  for  land  seems  to  have  been  considerable in  the  reigns  of  Augustus  and  Tiberius.  To  meet  it,  both emperors  undertook  the  difficult  task  of  extending  Roman rule  to  the  South,  which  led  to  a long  war  with  the  native tribes  and  their  chief  Tacfarinas.  In  the  train  of  the  advancing
@@ -4939,7 +5122,8 @@ Our  third  example  is  the  tribe  of  the  Nybgenii  in  the southern  part  
 
 DESCRIPTION  OF  PLATE  XLV
 
-THE  FUNERAL  MONUMENT  OF  GHIRZA  AND  ITS SCULPTURAL  DECORATIONS.  The  monument  was  discovered and  photographed  by  H.  Mehier  de  Mathuisieulx, and  described  by  him  in  Nouv,  arch.  d.  miss,  scient.,  11-12 (1903-5),  pp.  24  if.,  pL  VI,  2 ; pi.  VIII ; pL  IX,  2 ; pis.  X and  XI,  I.  Our  illustrations  are  taken  from  this  publication ,
+THE  FUNERAL  MONUMENT  OF  GHIRZA  AND  ITS
+SCULPTURAL  DECORATIONS.  The  monument  was  discovered and  photographed  by  H.  Mehier  de  Mathuisieulx, and  described  by  him  in  Nouv,  arch.  d.  miss,  scient.,  11-12 (1903-5),  pp.  24  if.,  pL  VI,  2 ; pi.  VIII ; pL  IX,  2 ; pis.  X and  XI,  I.  Our  illustrations  are  taken  from  this  publication ,
 
 The  greater  part  of  the  rich  sculptural  adornment  of  the funeral  temple  lies  scattered  round  the  ruins  of  the  building and  is  in  a bad  state  of  preservation.  Most  of  the  bas-reliefs depict  scenes  from  the  daily  life  of  the  landowning  family  to which  the  monument  belonged.  A long  epitaph,  giving many  names  (ail  native),  is  also  preserved.  The  four  fragments reproduced  on  this  plate  portray  life  on  the  fields  of the  estate.  The  reliefs  show  how  unsafe  life  was  on  the borders  of  the  desert ; compare  our  pi.  XXXVI,  illustrating life  in  the  steppes  of  the  Crimea.  The  first  fragment  represents the  ploughing  of  the  fields  by  means  of  camels  and oxen ; the  second  a combat  with  natives ; the  third  a battle  with  wild  beasts  ; the  fourth  the  reaping  of  corn  and the  carrying  of  the  grain  in  baskets.  The  monument  cannot be  earlier  than  the  IVth  cent,  of  our  era.
 
@@ -5100,7 +5284,8 @@ vii  Conclusions  297
 
 centration  of  land  in  the  hands  of  a few  proprietors  who  lived in  the  cities  or  belonged  to  the  highest  ranks  of  the  imperial aristocracy,  with  the  emperor  himself  at  the  head.  What had  formerly  been  a characteristic  feature  of  Italy  and  Greece only,  is  now  found  in  every  province;  the  land  was  owned  by men  who  were  not  themselves  experts  in  agriculture  but  were townsmen  for  whom  land  was  a form  of  investment.  On  the other  hand,  by  the  force  of  circumstances,  land  became  more and  more  the  property  of  the  state,  withdrawn  from  the market  and  concentrated  in  the  hands  of  the  emperors, a development  which  gradually  brought  about  a reversion to  the  forms  of  landownership  which  had  prevailed  in  some monarchical  states  of  the  Hellenistic  period  and  in  the  Oriental monarchies.
 
-Parallel  to  this  concentration  of  land  in  the  hands  of  the city  bourgeoisie,  the  imperial  aristocracy,  and  the  state,  we observe  the  gradual  disappearance  aU  over  the  Roman Empire  of  small  independent  landowners  living  a free  life in  their  tribal,  rural,  or  city  communities.  In  Italy  and Greece  former  proprietors  were  degraded  to  tenants  and formed  a socially  inferior  class.  In  Italy  they  were  Roman citizens,  but  economically  and  socially  they  occupied  a very modest  position.  In  Gaul  those  who  had  been  clients  of  the wealthy  aristocracy  were  regarded  and  treated  as  a lower  class, which  had  no  right  to  take  any  part  in  the  public  life  of  the community  ; in  the  cities  as  in  the  villages  this  right  was reserved  for  the  wealthier  landowners.  The  same  is  true of  the  Danube  lands,  though  here  we  have  considerable groups  of  flourishing  village  communities,  where  the  peasants tilled  land  owned  by  themselves  and  not  rented  from  a rich landowner  of  the  city.  In  Asia  Minor  the  vast  majority  of the  tillers  of  the  soil  were  either  second-class  citizens  of  the Greek  cities,  who  mostly  held  tenancies  from  proprietors resident  in  the  cities  or  from  the  cities  themselves  (which had  their  public  land),  or  they  were  half-serfs  of  the  imperial estates  and  temple  domains.  Some  mountain  tribes,  as  well  as the  inhabitants  of  most  of  the  Syrian  and  Palestinian  villages, were  in  a better  position.  In  Egypt,  despite  a notable  development of  private  property  in  land,  which  was,  however,  confined almost  exclusively  to  the  Greek  and  Roman  section  of  the population,  the  fellahin  remained,  what  they  had  been  under the  Ptolemies,  half-serfs  and  half-tenants,  the  latter  status
+Parallel  to  this  concentration  of  land  in  the  hands  of  the city  bourgeoisie,  the  imperial  aristocracy,  and  the  state,  we observe  the  gradual  disappearance  aU  over  the  Roman
+Empire  of  small  independent  landowners  living  a free  life in  their  tribal,  rural,  or  city  communities.  In  Italy  and Greece  former  proprietors  were  degraded  to  tenants  and formed  a socially  inferior  class.  In  Italy  they  were  Roman citizens,  but  economically  and  socially  they  occupied  a very modest  position.  In  Gaul  those  who  had  been  clients  of  the wealthy  aristocracy  were  regarded  and  treated  as  a lower  class, which  had  no  right  to  take  any  part  in  the  public  life  of  the community  ; in  the  cities  as  in  the  villages  this  right  was reserved  for  the  wealthier  landowners.  The  same  is  true of  the  Danube  lands,  though  here  we  have  considerable groups  of  flourishing  village  communities,  where  the  peasants tilled  land  owned  by  themselves  and  not  rented  from  a rich landowner  of  the  city.  In  Asia  Minor  the  vast  majority  of the  tillers  of  the  soil  were  either  second-class  citizens  of  the Greek  cities,  who  mostly  held  tenancies  from  proprietors resident  in  the  cities  or  from  the  cities  themselves  (which had  their  public  land),  or  they  were  half-serfs  of  the  imperial estates  and  temple  domains.  Some  mountain  tribes,  as  well  as the  inhabitants  of  most  of  the  Syrian  and  Palestinian  villages, were  in  a better  position.  In  Egypt,  despite  a notable  development of  private  property  in  land,  which  was,  however,  confined almost  exclusively  to  the  Greek  and  Roman  section  of  the population,  the  fellahin  remained,  what  they  had  been  under the  Ptolemies,  half-serfs  and  half-tenants,  the  latter  status
 
 Fldvittfis  Hfid  tA-'ntoninss
 
@@ -5213,8 +5398,10 @@ To  my  mind  the  explanation  should  be  sought  in  the general  social  and
 2 04  Flavians  and  <u4ntonines  chap.
 
 period  seems  to  have  been  the  lack  of  real  competition,  and this  lack  depended  entirely  on  the  character,  number,  and buying  capacity  of  the  customers.  The  advance  made  in the  Greek  and  Hellenistic  periods  in  the  sphere  of  industry, both  in  the  matter  of  technique  and  division  of  labour  and in  mass  production  for  an  indefinite  market,  was  due  to a constant  increase  in  the  demand  for  manufactured  goods.
-Besides  the  requirements  of  the  Greek  cities  themselves,  the few  centres  of  industrial  production  in  Greece  during  the  fifth and  fourth  centuries  b.  c.  met  the  demands  of  a steadily expanding  Greek  and  non-Greek  market  in  Italy,  Gaui, Spain,  on  the  shores  of  the  Black  Sea,  and  in  other  regions.
-The  buyers,  apart  from  the  Greek  colonies,  were  the  countless half-barbarian  inhabitants  of  these  countries,  who  gradually became  more  and  more  Hellenized  in  their  tastes  and  habits  : the  graves  of  the  natives  of  Italy  and  South  Russia  are  full of  the  products  of  Athenian  and  Hellenistic  industry.  In  the Hellenistic  period  the  number  both  of  industrial  centres  and of  consumers  rapidly  increased.  The  East  was  opened  to Greek  industry  and  commerce,  and  through  Carthage  Greek industrial  centres  came  into  contact  with  Africa,  Spain, Britain,  and  the  Northern  lands  in  general.  The  Greek  manufacturers knew  how  to  adapt  themselves  to  the  requirements of  their  new  customers  and  how  to  attract  buyers.  A keen competition  arose  between  the  different  centres  of  industry.
+Besides  the  requirements  of  the  Greek  cities  themselves,  the few  centres  of  industrial  production  in  Greece  during  the  fifth and  fourth  centuries  b.  c.  met  the  demands  of  a steadily expanding  Greek  and  non-Greek  market  in  Italy,  Gaui,
+Spain,  on  the  shores  of  the  Black  Sea,  and  in  other  regions.
+The  buyers,  apart  from  the  Greek  colonies,  were  the  countless half-barbarian  inhabitants  of  these  countries,  who  gradually became  more  and  more  Hellenized  in  their  tastes  and  habits  : the  graves  of  the  natives  of  Italy  and  South  Russia  are  full of  the  products  of  Athenian  and  Hellenistic  industry.  In  the Hellenistic  period  the  number  both  of  industrial  centres  and of  consumers  rapidly  increased.  The  East  was  opened  to
+Greek  industry  and  commerce,  and  through  Carthage  Greek industrial  centres  came  into  contact  with  Africa,  Spain, Britain,  and  the  Northern  lands  in  general.  The  Greek  manufacturers knew  how  to  adapt  themselves  to  the  requirements of  their  new  customers  and  how  to  attract  buyers.  A keen competition  arose  between  the  different  centres  of  industry.
 The  number  of  customers  of  good  purchasing  power  was growing  apace  when  Rome  came  into  contact  with  the  Hellenistic world.  The  destructive  work  done  by  the  Romans  in the  East  was  not  of  serious  moment,  though  temporarily  it had  very  injurious  effects  by  steadily  reducing  the  buying capacity  of  large  numbers  of  the  prosperous  population.  Much more  important  was  the  fact  that  Rome  succeeded  in  transforming the  whole  of  the  ancient  world  into  one  Empire, incorporating  in  a single  state  almost  all  the  flourishing  and more  or  less  advanced  peoples  of  the  Mediterranean  basin.
 After  the  transitory  period  of  conquest  and  civil  wars,  which was  more  destructive  than  constructive,  the  victory  of  Augustus restored  peace  and  normal  conditions.  An  economic  revival followed.  The  industrial  centres  awoke  to  new  life,  and  the number  of  consumers  increased.  But  the  question  is,  To  what extent  and  for  how  long  ?
 
@@ -5232,7 +5419,8 @@ No  new  lands  were  acquired.  The  Romanization,  or  partial urbanization,  
 
 X
 
-THE  ECONOMIC  AND  SOCIAL  POLICY  OF  THE FLAVIANS  AND  ANTONINES
+THE  ECONOMIC  AND  SOCIAL  POLICY  OF  THE
+FLAVIANS  AND  ANTONINES
 
 After  Augustus  had  concluded  his  great  wars  on  the  Rhine and  the  Danube  and  completed  the  pacification  of  Spain  and Africa,  the  Roman  Empire  was  not  disturbed  by  foreign  wars of  importance  for  about  a century.  Claudius’  annexations  of Britain,  Mauretania,  and  Thrace,  the  ambitious  projects of  Nero  in  the  East,  and  the  Jewish  war  in  the  time  of  Vespasian were  local  ‘ colonial  ’ wars  which  did  not  affect  the Empire  as  a whole.  Her  dangerous  neighbours  and  rivals, the  Germans  and  the  Sarmatians  in  the  North  and  North-east and  the  Parthians  in  the  South-east,  remained  more  or  less quiet.  The  only  serious  shock  was  the  civil  war  of  a.d.  6g, in  Italy,  followed  by  some  complications  on  the  Rhine  frontier.
 Little  wonder  that  under  such  circumstances  the  fabric  of the  Roman  Empire  appeared  solid  and  everlasting,  and  that economic  life  steadily  progressed  despite  the  personal  extravagances and  the  follies  of  some  of  the  emperors.  We  must bear  in  mind  that  the  colonial  wars  just  mentioned,  resulting as  they  did  in  the  annexation  of  comparatively  rich  and civilized  lands,  added  to  the  prosperity  of  the  Empire  by opening  fresh  markets  for  Roman  commerce  and  industry and  providing  new  and  excellent  recruiting  areas.
@@ -5244,7 +5432,8 @@ VIII
 
 Economic  and  Social  ^Policy  307
 
-of  the  German  tribes  were,  indeed,  diverted  by  the  Roman barrier  towards  the  South-east,  into  the  region  of  the  Dnieper  ; but  this  outlet  was  not  large  enough  nor  safe  enough  to  satisfy them,  in  view  of  the  strength  of  the  Sarmatian  peoples  who were  masters  of  the  Russian  steppes.  A similar  migratory movement  westwards  was  also  a marked  tendency  of  the Sarmatian  tribes.  Well  armed  and  well  organized,  living  at constant  feud  with  their  neighbours  who  pressed  on  them from  behind — Germans  on  the  North  and  other  Sarmatian tribes  on  the  East — the  Sarmatians  of  the  West,  the  lazyges and  the  Roxalani,  were  eager  to  settle  down  on  the  Danube in  the  immediate  vicinity  of  the  Roman  limes.  The  Parthians, finally,  never  gave  up  their  claims  to  the  S5n'ian  lands  and  to Armenia,  and  had  never  suffered  a blow  crushing  enough  to have  reduced  them  to  lasting  impotence.  On  the  contrary, they  were  well  aware  that  the  Syrian  legions  of  Rome  were not  an  obstacle  which  could  prevent  them  from  attempting again  the  invasion  of  the  ancient  dominions  of  the  Persian Empire.
+of  the  German  tribes  were,  indeed,  diverted  by  the  Roman barrier  towards  the  South-east,  into  the  region  of  the  Dnieper  ; but  this  outlet  was  not  large  enough  nor  safe  enough  to  satisfy them,  in  view  of  the  strength  of  the  Sarmatian  peoples  who were  masters  of  the  Russian  steppes.  A similar  migratory movement  westwards  was  also  a marked  tendency  of  the
+Sarmatian  tribes.  Well  armed  and  well  organized,  living  at constant  feud  with  their  neighbours  who  pressed  on  them from  behind — Germans  on  the  North  and  other  Sarmatian tribes  on  the  East — the  Sarmatians  of  the  West,  the  lazyges and  the  Roxalani,  were  eager  to  settle  down  on  the  Danube in  the  immediate  vicinity  of  the  Roman  limes.  The  Parthians, finally,  never  gave  up  their  claims  to  the  S5n'ian  lands  and  to Armenia,  and  had  never  suffered  a blow  crushing  enough  to have  reduced  them  to  lasting  impotence.  On  the  contrary, they  were  well  aware  that  the  Syrian  legions  of  Rome  were not  an  obstacle  which  could  prevent  them  from  attempting again  the  invasion  of  the  ancient  dominions  of  the  Persian Empire.
 
 It  would  be  out  of  place  to  deal  here  with  the  foreign policy  of  the  Roman  Empire.  It  must  suffice  to  say  that  in the  time  of  Domitian  and  Trajan  the  far-seeing  politicians and  generals  of  Rome,  who  were  acquainted  with  the  conditions on  the  frontiers,  felt  the  necessity  of  renewing  the policy  of  Augustus,  of  starting  another  victorious  advance into  the  lands  of  their  enemies,  unless  Rome  were  to  be confronted  with  the  task  of  defending  her  Empire  from serious  attacks  in  the  North,  the  East,  and  the  South.  The necessity  was  fully  realized  by  Domitian,  though  his  expeditions were  not  very  successful  and  led  to  some  grave  disasters. His  efforts  were  renewed  by  Trajan  with  more  consistency and  with  better  success.  It  is  well  known  that  in two  expeditions  Trajan  annexed  the  last  half-civilized  and well-organized  state  on  the  Danube,  a buffer  state  between the  Roman  Empire  and  the  German  and  Iranian  tribes — the  Dacian,  that  is,  the  Thracian  kingdom  of  Decebalus.
 The  Roman  Empire  now  faced  directly  the  two  waves of  invaders,  the  Germans  coming  from  the  North  and  the Iranians  coming  from  the  East.  Our  knowledge  of  the conditions  which  existed  on  the  lower  Danube  and  of  the relations  between  the  Dacian  state  and  Rome  is  too  slight to  permit  us  to  judge  whether  the  attack  of  Trajan  was
@@ -5278,9 +5467,12 @@ VIII
 JEjConomic  and  Social  Policy  309
 
 justified  by  the  policy  of  Decebalus,  and  whether  it  was really  easier  to  deal  with  the  Germans  and  the  Sarmatians direct.  But  it  is  clear  that  the  annexation  of  Dacia  required a more  intensive  military  occupation  of  the  Danube  lands, the  Roman  frontier  being  now  much  more  complicated.
-Furthermore,  the  Empire  had  to  furnish  the  conquered land  with  a new  population,  whose  special  task  was  to  carry out  the  work  of  urbanizing  Dacia.  The  same  policy  of annexation  was  adopted  by  Trajan  in  the  South  and  the South-east,  in  Parthia,  Arabia,  and  Africa.  Africa  and Syria  gained  enormously.  A fresh  start  was  given  to  the colonization  of  fertile  lands  and  to  the  establishment  of  city life  in  vast  areas  that  were  formerly  waste.  How  far  the annexation  of  Mesopotamia,  which  provoked  a strong  and dangerous  outburst  of  national  feeling  among  the  peoples of  the  East,  was  a real  gain  from  the  military  and  political point  of  view  is  still  a matter  of  discussion.^
+Furthermore,  the  Empire  had  to  furnish  the  conquered land  with  a new  population,  whose  special  task  was  to  carry out  the  work  of  urbanizing  Dacia.  The  same  policy  of annexation  was  adopted  by  Trajan  in  the  South  and  the
+South-east,  in  Parthia,  Arabia,  and  Africa.  Africa  and
+Syria  gained  enormously.  A fresh  start  was  given  to  the colonization  of  fertile  lands  and  to  the  establishment  of  city life  in  vast  areas  that  were  formerly  waste.  How  far  the annexation  of  Mesopotamia,  which  provoked  a strong  and dangerous  outburst  of  national  feeling  among  the  peoples of  the  East,  was  a real  gain  from  the  military  and  political point  of  view  is  still  a matter  of  discussion.^
 
-The  successes  of  Trajan  were  won  at  the  cost  of  a severe strain  on  the  whole  Empire,  The  military  operations  required levy  after  levy  and  the  burden  of  them  fell  almost wholly  on  the  Roman  and  Romanized  areas,  including  the cities  of  Italy,  which  furnished  the  praetorian  guard  and  the officers.  The  men  who  went  to  the  new  lands  in  the  East and  South  rarely  returned  to  their  homes  : many  were  killed, and  large  numbers  were  utilized  to  colonize  and  urbanize the  newly  acquired  provinces.  We  have  already  mentioned Trajan’s  strenuous  effort  to  develop  town-life  in  the  Danube lands  and  so  to  create  another  Gaul  in  the  rear  of  the  Danube limes.  We  know,  too,  that  he  founded  many  colonies  in  Africa and  that  under  his  rule  the  urbanization  of  some  districts  in Syria  was  rapid  and  effective.  All  this  was  done  at  the expense  of  the  older  and  more  Romanized  (or  Hellenized) Roman  provinces — Spain,  Gaul,  Dalmatia,  and  Asia  Minor.
+The  successes  of  Trajan  were  won  at  the  cost  of  a severe strain  on  the  whole  Empire,  The  military  operations  required levy  after  levy  and  the  burden  of  them  fell  almost wholly  on  the  Roman  and  Romanized  areas,  including  the cities  of  Italy,  which  furnished  the  praetorian  guard  and  the officers.  The  men  who  went  to  the  new  lands  in  the  East and  South  rarely  returned  to  their  homes  : many  were  killed, and  large  numbers  were  utilized  to  colonize  and  urbanize the  newly  acquired  provinces.  We  have  already  mentioned
+Trajan’s  strenuous  effort  to  develop  town-life  in  the  Danube lands  and  so  to  create  another  Gaul  in  the  rear  of  the  Danube limes.  We  know,  too,  that  he  founded  many  colonies  in  Africa and  that  under  his  rule  the  urbanization  of  some  districts  in Syria  was  rapid  and  effective.  All  this  was  done  at  the expense  of  the  older  and  more  Romanized  (or  Hellenized) Roman  provinces — Spain,  Gaul,  Dalmatia,  and  Asia  Minor.
 It  is  not  surprising  that  the  cities  of  Spain  became  alarmed and  protested  against  the  ever-recurring  levies.^
 
 The  time  was  past  when  Roman  wars  paid  for  themselves and  when  victories  enriched  the  conquerors.  The  war  booty of  Dacia  and  of  the  Mesopotamian  lands  was  not  enough  to cover  the  heavy  expense  of  military  operations  systematically carried  on  year  after  year  by  huge  armies  in  far  ^stant  fields.
@@ -5358,7 +5550,8 @@ VIII  Economic  and  Social  Eolicy  315
 
 by  appointing  special  curators  to  help  them  to  manage their  property  more  efficiently  and  to  reduce  the  expense of  making  city  life  easier  and  more  comfortable.  The  ruin of  the  cities  meant  the  ruin  of  the  state,  as  they  were  responsible for  the  payment  of  the  taxes  due  from  their  residents and  from  the  inhabitants  of  the  territories  attached  to  them.’
 Such  half-measures,  however,  did  not  save  the  situation.
-When  Trajan  died  on  his  way  back  from  Mesopotamia  tb Rome,  the  position  of  the  Empire  was  extremely  critical.  His victories  had  failed  to  stop  the  attacks  of  her  most  dangerous neighbours.  Both  the  lazyges  on  the  Theiss  and  the  Roxalani  on  the  lower  Danube  resumed  their  threatening  movements against  the  provinces,  which  had  been  arrested  for a time  by  the  conquest  of  Dacia.  Another  war  broke  out in  Britain,  still  another  in  Mauretania.  The  Jews  in  Mesopotamia, Palestine,  Egypt,  and  Gyrenaica  started  dangerous  and bloody  revolts,  the  last  of  which  almost  entirely  depopulated Gyrenaica.  The  cities  of  Italy  and  the  provinces  were  unable to  bear  the  cost  of  the  fresh  series  of  wars  which  seemed inevitable.®
+When  Trajan  died  on  his  way  back  from  Mesopotamia  tb
+Rome,  the  position  of  the  Empire  was  extremely  critical.  His victories  had  failed  to  stop  the  attacks  of  her  most  dangerous neighbours.  Both  the  lazyges  on  the  Theiss  and  the  Roxalani  on  the  lower  Danube  resumed  their  threatening  movements against  the  provinces,  which  had  been  arrested  for a time  by  the  conquest  of  Dacia.  Another  war  broke  out in  Britain,  still  another  in  Mauretania.  The  Jews  in  Mesopotamia, Palestine,  Egypt,  and  Gyrenaica  started  dangerous  and bloody  revolts,  the  last  of  which  almost  entirely  depopulated Gyrenaica.  The  cities  of  Italy  and  the  provinces  were  unable to  bear  the  cost  of  the  fresh  series  of  wars  which  seemed inevitable.®
 
 The  perilous  situation  of  the  Empire  explains  the  policy of  Trajan’s  successor,  Hadrian.  It  is  idle  to  say  that  Hadrian displayed  a lack  of  understanding  and  of  energy  in  abandoning his  predecessor’s  conquests  in  Mesopotamia  and  in  making, after  some  successful  military  operations,  certain  concessions to  the  Sarmatians.  Hadrian  was  a man  of  great  energy  and great  intellect.  His  acts  showed  both.  There  was  no  emperor so  popular  with  the  soldiers  as  he,  though  he  maintained  the strictest  military  discipline.  No  emperor,  as  we  shall  see, had  such  a thorough  appreciation  of  the  needs  of  the  Empire.
 If  he  desisted  from  the  aggressive  policy  of  Trajan,  it  was because  he  realized  that  such  a policy  could  not  be  carried out,  that  the  resources  of  the  Roman  Empire  were  not  ample enough  to  support  a policy  of  further  conquests.  The  first task  of  a prudent  ruler  of  the  Empire  was  to  establish  strong and  true  foundations  before  proceeding  to  embark  on  farreaching  military  conquests,  and  that  was  Hadrian’s  policy.
@@ -5373,7 +5566,8 @@ Sculpture,  &c.,  iii  (1904),  p.  158,  No.  1897.
 a,  AUREUS  OF  TRAJAN.  Obv.  imp.  traiaho  avg.  ger.  dac. p.  M.  TR.  p.  Bust  of  Trajan  to  r.  with  laurel  crown.  Rev.  ALiM(enta) iTAL(iae).  cos.  v.  p.  p.  s,  p.  q.  r.  optimo  PRiNcm.  Trajan  standing to  1.  in  civil  dress  distributing  money  to  two  children.  Ua.  A.  d.  107.
 Cp,  Cohen,  ii,  p.  19,  No.  15.
 
-b/ DENARIUS  OF  HADRIAN.  Obv.  imp.  caes.  traianvs HADRiANVS  AVG.  Bust  of  Hadrian  to  r.  with  laurel  crown.  Rev.
+b/ DENARIUS  OF  HADRIAN.  Obv.  imp.  caes.  traianvs
+HADRiANVS  AVG.  Bust  of  Hadrian  to  r.  with  laurel  crown.  Rev.
 LiB(ertas)  pvB(lica).  p.  m.  tr.  p.  cos.  hi.  The  goddess  Libertas seated  to  1.  Ca.  a.  d.  120.  Cp.  Cohen,  ii,  p.  184,  No.  948.
 
 c.  AUREUS  OF  HADRIAN.  Obv.  imp.  caesar  traian.
@@ -5396,7 +5590,8 @@ i.  DITTO.  Obv.  hadrianvs  avgvstvs.  Bust  of  Hadrian  to  r.
 Rev.  TRANQViLLiTAS  AVG.  COS.  III.  p.  p.  The  goddess  standing  to  1.
 Ca.  A.  d.  133.  Cp.  Cohen,  ii,  p.  225,  No.  1440.
 
-j.  DITTO.  Obv.  hadrianvs  avg.  cos.  hi.  p.  p.  Head  of Hadrian  to  r.  with  laurel  crown.  Rev.  annona  avg.  Modius  with four  ears  of  com  and  two  poppies.  Ca.  a.  d.  135.  Cohen,  ii,  p.  118, No.  170.
+j.  DITTO.  Obv.  hadrianvs  avg.  cos.  hi.  p.  p.  Head  of
+Hadrian  to  r.  with  laurel  crown.  Rev.  annona  avg.  Modius  with four  ears  of  com  and  two  poppies.  Ca.  a.  d.  135.  Cohen,  ii,  p.  118, No.  170.
 
 k.  DITTO.  Obv.  HADRIANVS  AVG.  COS.  III.  Head  of  Hadrian to  1.  Rev.  FiDES  pvBLiCA.  The  goddess  standing  to  L,  liead  to  r., with  com-ears  and  fruit  basket.  Ca.  a.  d.  136.  Cohen,  ii,  p.  168, No.  218.
 
@@ -5438,11 +5633,13 @@ The  peasants  in  Egypt,  especially  after  the  Jewish  war, complained  bitt
 
 the  misdeeds  of  the  farmers-general  and  the  imperial  officials and  about  the  heavy  burden  of  their  rent  and  their  compulsory work.  He  wanted  good  gardeners  and  vine-dressers,  holders {‘possessof'es)  of  land  in  place  of  tenants,  and  he  acted  in  accordance with  his  ideal.
 
-Certain  documents  found  in  Egypt  show  that  Hadrian transfomied  some  of  the  royal  land  into  holdings  similar  to those  which  were  held  as  private  property.  The  name  for this  new  class  of  land  was  ^acriXtfoj  IBlcotlk^  Sikuiw CTt/cparov/ieVTj  or  yr}  iu  rd^ei  lBlokt'^tov  duaypaAoaeid.
+Certain  documents  found  in  Egypt  show  that  Hadrian transfomied  some  of  the  royal  land  into  holdings  similar  to those  which  were  held  as  private  property.  The  name  for this  new  class  of  land  was  ^acriXtfoj  IBlcotlk^  Sikuiw
+CTt/cparov/ieVTj  or  yr}  iu  rd^ei  lBlokt'^tov  duaypaAoaeid.
 
 The  change,  which  was  effected  as  early  as  a.  d.  117,  was prompted  by  the  serious  decay  of  agriculture  in  some  parts  of Egypt,  due  in  part  to  the  J ewish  war ; and  the  intention  was,  by lowering^  the  rent  and  by  guaranteeing  to  the  holders  a long tenure  similar  to  that  of  private  property,  to  stimulate  the energy  of  the  royal  tenants  and  induce  them  to  bring  greater skill  to  bear  on  their  agricultural  work.  There  is  no  evidence as  to  the  scale  on  which  Hadrian’s  reform  was  carried  out.
 The  fact  that  petitions  for  a reduction  of  taxation,  which probably  meant  the  transformation  of  some  parcels  of  depreciated royal  land  into  the  new  category  of  royal  private  land, are  confined  to  his  reign,  and  that  the  new  class  of  land  rarely appears  in  the  land-surveys  of  the  later  period  indicates  that  in this  country  of  ancient  traditions  Hadrian’s  reform  was  shortlived and  had  no  lasting  effects.^"  It  is  worth  while  mentionmg  in  this  connexion  another  document  which  shows  Hadrian’s mterest  in  the  needs  of  Egyptian  landholders  and  illustrates his  relief  methods  in  Egypt.  In  two  recently  found  papyri, both  containing  copies  of  the  same  document,  we  have  an edict  of  a much  later  date  than  his  first  attempt  to  better  the agricultural  situation  of  Egypt  (a.d.  i35~^)'  He  had  grown old  and  probably  more  conservative.  He  went  to  Egypt  in 130  and  became  thoroughly  acquainted  with  the  peculfarities of  Egyptian  life.  ^ He  was  no  longer  ready  to  embark  on  radical reforms.  A series  of  bad  years  had  induced  the  Egyptian peasants  (yewpyoi)  to  ask  for  a reduction  of  their  payments.
-Encouraged  by  a good  year  which  followed  the  bad  ones Hadrian  answers  the  petition  in  his  peculiar  pious  and sarcastic  way.  He  flatly  declines  a general  reduction:  the ffivme  Nile  and  the  laws  of  nature  shall  help  the  tillers.
+Encouraged  by  a good  year  which  followed  the  bad  ones
+Hadrian  answers  the  petition  in  his  peculiar  pious  and sarcastic  way.  He  flatly  declines  a general  reduction:  the ffivme  Nile  and  the  laws  of  nature  shall  help  the  tillers.
 However,  he  makes  a concession  and  allows  the  arrears  of the  money  payments  to  be  distributed  over  five  or  four  or
 
 vin  Fjconomic  and  Social  T^olicy  321
@@ -5564,7 +5761,8 @@ Economic  and  Social  Policy  327
 
 Hand  in  hand  with  the  steadily  increasing  demands  of the  state  for  men  and  for  money,  discontent  was  growing  and assuming  very  dangerous  forms  throughout  the  provinces.
 Spain  again  refused  to  send  soldiers  to  the  army,  and  the emperor  had  to  yield.^®  Gaul  and  Spain  were  full  of  deserters, who  pillaged  and  robbed  and  became  so  numerous  that under  Commodus  a certain  Maternus  was  able  to  start  a regular war  against  the  government.^’  The  numbers  of  those  who fled  from  the  villages  of  Egypt  to  the  swamps  of  the  Delta to  escape  the  burden  of  levies,  compulsory  work,  and  taxes became  so  large  that  the  fugitives  (who  were  called  ^ovkoKol), under  the  leadership  of  a priest,  could  challenge  the  imperial government.^®  We  need  not  be  surprised  that  under  the pressure  of  these  circumstances  Commodus,  the  son  of  M.
-Aurelius,  who  inherited  his  father’s  power  but  not  his  energy, resolution,  sense  of  duty,  and  influence  over  the  soldiers, decided  in  spite  of  the  silent  protest  and  the  hot  indignation of  the  senate,  which  realized  the  fatal  results  of  the  step,  to abandon  the  military  operations  against  the  Germans  and end  the  war  by  a treaty  which  was  branded  by  the  senatorial opposition  with  the  epithet  ‘ ignominious  ’ . The  answer  of Commodus  was  a new  Terror,  and  the  developments  of Domitian’s  reign  were  repeated.  Of  these  we  shall  speak  in the  next  chapter.
+Aurelius,  who  inherited  his  father’s  power  but  not  his  energy, resolution,  sense  of  duty,  and  influence  over  the  soldiers, decided  in  spite  of  the  silent  protest  and  the  hot  indignation of  the  senate,  which  realized  the  fatal  results  of  the  step,  to abandon  the  military  operations  against  the  Germans  and end  the  war  by  a treaty  which  was  branded  by  the  senatorial opposition  with  the  epithet  ‘ ignominious  ’ . The  answer  of Commodus  was  a new  Terror,  and  the  developments  of
+Domitian’s  reign  were  repeated.  Of  these  we  shall  speak  in the  next  chapter.
 
 Despite  the  pressure  of  war,  plague,  poverty,  and  rebellion, the  rule  of  M.  Aurelius  showed  the  same  features  which  had characterized  the  government  of  his  predecessors.  He  was forced  to  resort  to  hard  measures  in  times  of  emergency,  and these  measures  aroused  an  ever-growing  discontent,  but  he did  his  best  to  mitigate  their  effects  and  to  come  to  the  rescue of  the  oppressed.  One  of  the  most  interesting  features  of  his rule  is  the  attention  he  paid  to  the  position  of  slaves  and freedmen  and  the  measures  he  took  to  make  their  life  easier and  more  human.  For  these  the  reader  must  be  referred  to the  special  treatises  on  the  subject.^
 
@@ -5660,7 +5858,8 @@ The  evil  of  this  system  was  felt  by  the  emperors : the edict  of  Claud
 
 special  guilds  of  owners  of  draught  animals  were  supposed to  work  on  behalf  both  of  the  state  and  of  other  customers.
 Organizations  of  the  same  kind  existed  in  some  cities  of  the Roman  Empire.  But  these  institutions  never  developed  into anything  comparable  even  to  the  associations  of  sea  merchants and  shipowners,  not  to  speak  of  modem  transport  companies.
-Thus,  in  Egypt  as  well  as  in  the  other  provinces,  land  transport was  always  based  on  compulsory  service.  One  part of  the  problem — the  forwarding  of  state  messages  and  the conveyance  of  state  officials,  the  cufsus  puhlicus — was  tackled by  Nerva  and  Hadrian  and  later  by  Antoninus  Pius  and Septimius  Severus.  The  idea  was  to  take  over  the  institution and  to  organize  it  as  a state  service.  Something  may  have been  achieved  in  the  way  of  a further  development  of  this branch  of  administration  on  bureaucratic  lines.  But  it  seems very  doubtful  whether  a real  state  service,  with  masses  of men  and  animals  solely  and  entirely  employed  for  the  purpose, was  ever  organized.  The  basis  of  the  system  remained,  as it  did  for  centuries  in  Russia,  the  compulsory  service  of the  population  which  lived  near  the  roads  ; and,  even  if the  cursus  fublicus  was  managed  by  the  state,  the  transmission of  goods  and  the  provision  of  means  of  transport  for  the armies  were  certainly  based  wholly  on  compulsory  work.®® This,  however,  is  only  one  part  of  the  picture.  The  idea of  liturgy  was  not  alien  to  the  organization  of  the  city-state.
+Thus,  in  Egypt  as  well  as  in  the  other  provinces,  land  transport was  always  based  on  compulsory  service.  One  part of  the  problem — the  forwarding  of  state  messages  and  the conveyance  of  state  officials,  the  cufsus  puhlicus — was  tackled by  Nerva  and  Hadrian  and  later  by  Antoninus  Pius  and
+Septimius  Severus.  The  idea  was  to  take  over  the  institution and  to  organize  it  as  a state  service.  Something  may  have been  achieved  in  the  way  of  a further  development  of  this branch  of  administration  on  bureaucratic  lines.  But  it  seems very  doubtful  whether  a real  state  service,  with  masses  of men  and  animals  solely  and  entirely  employed  for  the  purpose, was  ever  organized.  The  basis  of  the  system  remained,  as it  did  for  centuries  in  Russia,  the  compulsory  service  of the  population  which  lived  near  the  roads  ; and,  even  if the  cursus  fublicus  was  managed  by  the  state,  the  transmission of  goods  and  the  provision  of  means  of  transport  for  the armies  were  certainly  based  wholly  on  compulsory  work.®® This,  however,  is  only  one  part  of  the  picture.  The  idea of  liturgy  was  not  alien  to  the  organization  of  the  city-state.
 Its  citizens,  as  is  well  known,  were  expected  to  assist  the state  in  critical  times  both  with  their  material  resources  and with  their  labour.  Yet  compulsory  labour  always  remained exceptional  in  the  life  of  a city  community,  being  resorted to  only  in  cases  of  emergency.  More  firmly  established  was  the custom  of  requiring  from  the  richer  citizens  supplementary contributions,  under  the  name  of  liturgies,  to  meet  vital  needs of  the  community — contributions  towards  the  feeding  of the  population  in  time  of  famine,  compulsory  loans  for  the payment  of  war  debts  and  the  like,  money  for  building  ships  or for  training  the  choruses  for  the  games,  and  so  on.  In  Hellenistic and  Roman  times  there  was  a great  development  of municipal  life,  and  the  more  the  leading  role  in  civic  life became  the  privilege  of  the  propertied  classes,  the  more they  were  expected  to  contribute  out  of  their  own  pockets towards  the  needs  of  the  cities.  Gradually  the  difference between  and  Xeirovpytat,  corresponding  to  that  between
 
 VIII  Economic  and  Social  Eolicy  3 39
@@ -5672,7 +5871,8 @@ The  situation  was  aggravated  by  the  part  which  the  cities had  to  play
 340  Flavians  and  iAntonines  chap.
 
 capitalists  was  extended  to  other  fields.  The  collection  of indirect  taxes  remained  for  a while  in  the  hands  of  companies of  tax-farmers.  But  the  emperors  kept  a watchful  eye  on them.  The  imperial  procurators  were  there  to  protect  the interests  both  of  the  Treasury  and  of  the  taxpayers.  Their rights  in  this  respect,  including  even  a certain  amount  of jurisdiction,  were  steadily  increased,  especially  under  Claudius.
-Nevertheless  the  collection  of  indirect  taxes  remained  a weak point  in  the  financial  administration  of  the  Empire.  The constant  complaints  of  the  public  seem  to  have  been  the reason  why  Nero  in  a characteristic  fit  of  benevolence  contemplated the  abolition  of  the  indirect  taxes ; but  they were  retained  and  the  system  of  farming  them  out  as well.  The  only  change — it  was  inaugurated  probably  by Vespasian,  whose  father  had  himself  been  a tax-farmer,  and fully  developed  by  Hadrian — was  to  eliminate  the  companies, which  in  any  case  were  dying  out,  and  to  replace  them  by  rich men  holding  a sort  of  intermediate  position  between  taxfarmers  and  procurators.  The  most  important  feature  of the  position  of  these  new  tax-farmers,  the  conductores,  was their  responsibility  for  the  full  collection  of  a given  tax.  As the  office  in  itself  was  not  very  remunerative  and  the  responsibility was  very  heavy,  the  state  had  more  and  more  difficulty in  obtaining  men  to  fill  it,  and  it  gradually  began  to  resort  to compulsion  and  to  regard  tax-collection  as  a burden,  a liturgy, a munus.  The  practice  was  not  entirely  new,  as  it  had  been already  adopted  by  the  Ptolemies,  but  it  was  never  before applied  so  consistently.  I am  inclined  to  think  that  it  was at  the  same  time — ^that  is,  after  Vespasian  and  especially  under Hadrian — ^that  the  system  of  leasing  the  large  imperial estates  to  farmers-general  {conductores)  took  firm  root,  inasmuch as  these  farmers  were  regarded  chiefly  as  agents  who collected  the  rent  (including  the  land  tax)  of  the  small  tenants on  behalf  of  the  emperor.
+Nevertheless  the  collection  of  indirect  taxes  remained  a weak point  in  the  financial  administration  of  the  Empire.  The constant  complaints  of  the  public  seem  to  have  been  the reason  why  Nero  in  a characteristic  fit  of  benevolence  contemplated the  abolition  of  the  indirect  taxes ; but  they were  retained  and  the  system  of  farming  them  out  as well.  The  only  change — it  was  inaugurated  probably  by
+Vespasian,  whose  father  had  himself  been  a tax-farmer,  and fully  developed  by  Hadrian — was  to  eliminate  the  companies, which  in  any  case  were  dying  out,  and  to  replace  them  by  rich men  holding  a sort  of  intermediate  position  between  taxfarmers  and  procurators.  The  most  important  feature  of the  position  of  these  new  tax-farmers,  the  conductores,  was their  responsibility  for  the  full  collection  of  a given  tax.  As the  office  in  itself  was  not  very  remunerative  and  the  responsibility was  very  heavy,  the  state  had  more  and  more  difficulty in  obtaining  men  to  fill  it,  and  it  gradually  began  to  resort  to compulsion  and  to  regard  tax-collection  as  a burden,  a liturgy, a munus.  The  practice  was  not  entirely  new,  as  it  had  been already  adopted  by  the  Ptolemies,  but  it  was  never  before applied  so  consistently.  I am  inclined  to  think  that  it  was at  the  same  time — ^that  is,  after  Vespasian  and  especially  under Hadrian — ^that  the  system  of  leasing  the  large  imperial estates  to  farmers-general  {conductores)  took  firm  root,  inasmuch as  these  farmers  were  regarded  chiefly  as  agents  who collected  the  rent  (including  the  land  tax)  of  the  small  tenants on  behalf  of  the  emperor.
 
 )The  responsibility  of  individuals  for  the  collection  of  taxes and,  as  in  the  case  of  the  contractors  of  the  imperial  estates, for  the  performance  of  compulsory  work  by  the  small  tenants was  a new  feature  in  the  relations  between  the  state  and  the bourgeoisie.  Its  introduction  may  have  been  suggested  by the  experience  of  the  emperors  in  Egypt,  where  the  principle of  the  personal  responsibility  of  the  well-to-do  for  those  who were  economically  weak  had  prevailed  from  the  most  ancient
 
@@ -5744,7 +5944,8 @@ IX  'The  ^dilitary  ^Monarchy  345
 
 however,  as  Marcus  lived,  his  personal  authority  was  too high  to  permit  of  any  opposition  to  him.  Commodus  had  not his  father’s  authority,  and  his  first  acts  aroused  the  indignation of  the  senate.  The  hasty  conclusion  of  peace— against  the opinion  of  the  best  generals  of  the  day  and  the  definite  plans of  his  father,  in  the  midst  of  military  operations  which  had not  achieved  lasting  results — his  readiness  to  purchase  an ignominious  peace  if  necessary,  his  splendid  triumph  after such  a peace,  his  lavish  gifts  to  the  soldiers  when  the  finances of  the  Empire  were  in  a critical  state,  his  life  of  pleasure  and amusement  before,  during,  and  after  the  triumph,  were  not calculated  to  establish  good  relations  between  the  emperor and  the  senate.^
 
-We  refrain  from  relating  once  more  all  the  events  of Commodus’  reign.  The  fact  was  that  he  had  not  the  slightest desire  to  find  a modus  vivendi  with  the  senate.  At  once  he became  violent,  and  instituted  a regime  of  favourites.  The reply  of  the  senate  was  a conspiracy  against  his  life.  Its failure  opened  the  period  of  terror  which  marked  the  following years  of  his  rule.  Like  Domitian,  Commodus  began  a resolute  war  against  the  senate.  In  doing  so,  he  was  bound to  look  for  support  elsewhere,  and  he  naturally  turned  to  the soldiers  of  the  praetorian  guard  and  the  provincial  armies.
+We  refrain  from  relating  once  more  all  the  events  of
+Commodus’  reign.  The  fact  was  that  he  had  not  the  slightest desire  to  find  a modus  vivendi  with  the  senate.  At  once  he became  violent,  and  instituted  a regime  of  favourites.  The reply  of  the  senate  was  a conspiracy  against  his  life.  Its failure  opened  the  period  of  terror  which  marked  the  following years  of  his  rule.  Like  Domitian,  Commodus  began  a resolute  war  against  the  senate.  In  doing  so,  he  was  bound to  look  for  support  elsewhere,  and  he  naturally  turned  to  the soldiers  of  the  praetorian  guard  and  the  provincial  armies.
 The  struggle  for  the  support  of  the  praetorians  is  best  illustrated by  the  repeated  executions  and  dismissals  of  their commanding  ofl&cers,  which  gradually  took  the  form  of  a veritable danse  macabre — Patemus,  Perennis,  a long  series  of prefects  between  Perennis  and  Cleander,  Clean der  himself, Julianus,  Regillus,  Laetus,  of  whom  all  but  the  last  fell victims  to  the  emperor’s  suspicious  mood.  To  secure  the allegiance  of  the  praetorians  and  of  the  provincial  armies,  he  repeatedly gave  congiaria  and  raised  the  pay  of  the  soldiers at  the  end  of  his  reign  without  any  apparent  necessity.®  The natural  result  of  the  terror  was  a series  of  conspiracies,  which further  aggravated  the  situation.  How  far  the  grave  disturbances in  Spain,  Gaul,  and  Africa  may  be  ascribed  to political  propaganda,  is  uncertain.  It  is  more  probable  that they  were  due  to  the  general  exhaustion  of  the  provinces, to  the  pressure  of  taxation  and  of  conscription,  and  to Gie  slackening  of  discipline  among  the  soldiers  and  the imperial  officers  alike.®  There  is  some  reason  to  suppose  that the  disturbances  in  Africa  were  connected  with  abnormal
 
 DESCRIPTION  OF  PLATE  LIII
@@ -5819,7 +6020,9 @@ IX  The  ^dllitary  Monarchy  3 51
 in  Rome,  in  the  person  of  the  stem  general  and  influential member  of  the  senate,  P.  Helvius  Pertinax.  His  reign  was short.  He  was  not  the  candidate  of  the  praetorians  and  they got  rid  of  him  as  soon  as  possible.  As  they  had  no  candidate of  their  own,  they  took  the  next  best,  the  man  who  made the  highest  bid  for  their  support,  Didius  Julianus.  The shameful  auction  aroused  a storm  of  indignation  in  the  provincial armies,  and  one  after  another  they  proclaimed  their leaders  emperors  : L.  Septimius  Severus  in  Pannonia,  C.
 Pescennius  Niger  in  Syria,  D.  Clodius  Albinus  in  Britain.
 
-It  would  be  out  of  place  here  to  tell  the  full  story  of  the contest  for  the  imperial  power  which  followed  the  murder  of Pertinax  and<i»the  accession  of  Didius  Julianus,  but  we  may emphasize  the  fact  that  it  was  a longer  and  more  bitter struggle  than  that  which  followed  the  death  of  Nero.  It  had a political  complexion,  each  army  endeavouring  to  advance its  leader  to  the  imperial  throne.  No  separatist  tendencies  are noticeable.  But  in  fact  the  three  armies  recruited  in  the  three main  portions  of  the  Empire,  the  Celto-Roman  army  of Albinus,  the  Illyrian  and  Thracian  army  of  Sevems,  and the  Asiatic  (Syrian  and  Arabian)  and  Egyptian  army  of  Niger had  each  of  them  its  special  character  and  its  special  aspirations, and  the  bitterness  of  the  struggle  reflected  this  diversity and  foreshadowed  the  later  division  of  the  Empire  into  its Celto-German,  Slavonic,  and  Oriental  parts.  Another  important feature  of  the  wars  of  succession  was  the  hopeless weakness  of  Italy.  The  praetorians  who  fought  so  valiantly for  Otho  were  no  longer  able  or  willing  to  fight  for  their  own candidate,  whoever  he  might  be.  They  yielded  to  the  provincial soldiers  and  asked  for  mercy.  Furthermore,  a noteworthy peculiarity  of  the  wars  after  Commodus’  death  is the  fact  that  they  affected  not  only  Italy  but  the  whole Empire  and  ruined  its  most  prosperous  areas,  Gaul  and Asia  Minor,  economically  the  most  flourishing  and  the  most progressive  provinces.  And,  finally,  it  was  no  accident  that the  victors  were  the  free  peasants  of  Germany,  Thrace,  and Illyria,  the  inhabitants  of  the  most  recent  Roman  provinces.
+It  would  be  out  of  place  here  to  tell  the  full  story  of  the contest  for  the  imperial  power  which  followed  the  murder  of Pertinax  and<i»the  accession  of  Didius  Julianus,  but  we  may emphasize  the  fact  that  it  was  a longer  and  more  bitter struggle  than  that  which  followed  the  death  of  Nero.  It  had a political  complexion,  each  army  endeavouring  to  advance its  leader  to  the  imperial  throne.  No  separatist  tendencies  are noticeable.  But  in  fact  the  three  armies  recruited  in  the  three main  portions  of  the  Empire,  the  Celto-Roman  army  of
+Albinus,  the  Illyrian  and  Thracian  army  of  Sevems,  and the  Asiatic  (Syrian  and  Arabian)  and  Egyptian  army  of  Niger had  each  of  them  its  special  character  and  its  special  aspirations, and  the  bitterness  of  the  struggle  reflected  this  diversity and  foreshadowed  the  later  division  of  the  Empire  into  its Celto-German,  Slavonic,  and  Oriental  parts.  Another  important feature  of  the  wars  of  succession  was  the  hopeless weakness  of  Italy.  The  praetorians  who  fought  so  valiantly for  Otho  were  no  longer  able  or  willing  to  fight  for  their  own candidate,  whoever  he  might  be.  They  yielded  to  the  provincial soldiers  and  asked  for  mercy.  Furthermore,  a noteworthy peculiarity  of  the  wars  after  Commodus’  death  is the  fact  that  they  affected  not  only  Italy  but  the  whole Empire  and  ruined  its  most  prosperous  areas,  Gaul  and
+Asia  Minor,  economically  the  most  flourishing  and  the  most progressive  provinces.  And,  finally,  it  was  no  accident  that the  victors  were  the  free  peasants  of  Germany,  Thrace,  and Illyria,  the  inhabitants  of  the  most  recent  Roman  provinces.
 They  proved  themselves  stronger  and  better  supporters  of their  general  than  the  tenants  of  Gaul  or  the  serfs  and peasants  of  Asia  and  Egypt.®
 
 The  rule  of  Septimius  Severus,  of  his  Oriental  wife,  and of  his  half-Oriental  children  is  of  high  importance  in  the
@@ -5891,8 +6094,10 @@ The  J^iUtary  31  on  arc  hy  359
 Ulpian  and  later  Arcadius  Charisius  and  Hermogenian  are the  first  to  record  its  transformation  into  one  of  the  most important  municipal  muner a,  axid  it  is  not  till  Caracalla’s reign  that  the  inscriptions  of  Asia  Minor  reflect  the  change.
 Some  time,  too,  in  the  third  century  the  decaproty  was introduced  into  the  new  municipal  life  of  Egypt ; about  the middle  of  the  century  it  had  become  one  of  the  most  important institutions  in  the  financial  life  of  the  country.^*
 
-It  is  certain  also  that  more  systematic  pressure  was exercised  by  Septimius  and  his  successors  on  the  associations and  corporations  which  served  the  state.  The  fact  that Callistratus,  in  speaking  of  the  organization  of  the  munera  in municipal  life,  devotes  so  much  attention  to  the  corporations, shows  that  Septimius,  following  the  lead  of  his  predecessors, particularly  Hadrian,  M.  Aurelius,  and  Commodus,  minutely regulated  the  relations  between  the  corporations  and  the cities.  Specially  important  were  the  navicularii  and  the merchants,  and  to  them  is  devoted  the  largest  part  of  the excerpt  from  Callistratus  which  is  preserved  in  the  Digest.
-It  is  significant  of  the  position  of  these  corporations  that Callistratus  emphasizes  the  assistance  of  the  merchants  and the  service  of  the  shipowners,  and  that  he  insists  upon  the point  that  both  are  performing  a munus  publicum.  That explains  his  collection  of  all  the  earlier  rules  which  had regulated  the  activity  of  these  corporations  and  his  further development  of  them.'^®  In  the  preceding  chapter  it  has  been pointed  out  that  the  special  care  of  Septimius  for  the  corporations of  merchants  and  shipowners  was  probably  dictated  by the  constant  complaints  of  these  corporations,  provoked  by the  regular  use  which  he  made  of  them  during  the  civil  and the  Eastern  wars.  The  navicularii  of  Arelate,  who  probably transported  men  and  supplies  from  Gaul  to  the  East  during the  second  Parthian  expedition  and  during  the  stay  of Septimius  and  Caracalla  in  the  East,  bitterly  complained in  a petition  of  a.d.  201,  a copy  of  which  was  found  not  very long  ago  at  Berytus,  of  the  vexations  and  exactions  to  which they  were  subjected  in  performing  their  service  to  the  state.
+It  is  certain  also  that  more  systematic  pressure  was exercised  by  Septimius  and  his  successors  on  the  associations and  corporations  which  served  the  state.  The  fact  that
+Callistratus,  in  speaking  of  the  organization  of  the  munera  in municipal  life,  devotes  so  much  attention  to  the  corporations, shows  that  Septimius,  following  the  lead  of  his  predecessors, particularly  Hadrian,  M.  Aurelius,  and  Commodus,  minutely regulated  the  relations  between  the  corporations  and  the cities.  Specially  important  were  the  navicularii  and  the merchants,  and  to  them  is  devoted  the  largest  part  of  the excerpt  from  Callistratus  which  is  preserved  in  the  Digest.
+It  is  significant  of  the  position  of  these  corporations  that Callistratus  emphasizes  the  assistance  of  the  merchants  and the  service  of  the  shipowners,  and  that  he  insists  upon  the point  that  both  are  performing  a munus  publicum.  That explains  his  collection  of  all  the  earlier  rules  which  had regulated  the  activity  of  these  corporations  and  his  further development  of  them.'^®  In  the  preceding  chapter  it  has  been pointed  out  that  the  special  care  of  Septimius  for  the  corporations of  merchants  and  shipowners  was  probably  dictated  by the  constant  complaints  of  these  corporations,  provoked  by the  regular  use  which  he  made  of  them  during  the  civil  and the  Eastern  wars.  The  navicularii  of  Arelate,  who  probably transported  men  and  supplies  from  Gaul  to  the  East  during the  second  Parthian  expedition  and  during  the  stay  of
+Septimius  and  Caracalla  in  the  East,  bitterly  complained in  a petition  of  a.d.  201,  a copy  of  which  was  found  not  very long  ago  at  Berytus,  of  the  vexations  and  exactions  to  which they  were  subjected  in  performing  their  service  to  the  state.
 It  is  likely  that  their  insistent  complaints,  which  were  coupled with  threats  of  a strike,  induced  Septimius  to  revise  and complete,  and  even  to  extend,  some  of  the  privileges  which were  granted  to  them.  One  of  the  most  important  was  exemption from  municipal  burdens.®^
 
 360  The  d^ilitary  J^onarchy  chap.
@@ -6015,7 +6220,8 @@ Now  it  lost  its  social  importance  as  well.  It  is  difficult  to  tell w
 
 The  principal  facts  concerning  the  political  and  military events  of  the  short  reign  of  Caracalla  need  not  be  retold  here.
 After  some  military  successes  in  Germany  and  a short  stay  on the  Danube  frontier,  he  started  a great  expedition  against  the Parthians.  It  was  evident  that  the  Parthian  question  had  not been  settled  by  Septimius,  and  that  the  agony  of  the  Parthian dynasty  afforded  Caracalla  a good  opportunity  of  achieving lasting  results.  We  are  ill  informed  about  the  expedition.
-Before  anything  of  importance  was  achieved,  the  emperor  was killed  by  one  of  his  officers  at  the  instigation  of  the  prefect  of the  guard  M.  Opellius  Macrinus.  A short  civil  war  followed the  proclamation  of  Macrinus  as  emperor.  Indulged  by Caracalla  and  full  of  confidence  in  the  benevolence  of  the family  of  the  Severi,  the  army  was  not  very  willing  to  recognize an  outsider  as  emperor  of  Rome  and  to  keep  its  allegiance to  him.  As  soon  as  a rival  appeared  in  the  person  of  a nephew of  Caracalla,  the  young  Bassianus,  surnamed  Elagabal  (or Heliogabalus),  chief  priest  of  the  god  of  Emesa,  the  soldiers preferred  him  to  the  unknown  Macrinus,  whose  first  steps and  whose  dealings  with  the  senate  had  not  been  welcome  to the  soldiers.®®  Elagabal’ s rule  was  brief  and  full  of  incident.
+Before  anything  of  importance  was  achieved,  the  emperor  was killed  by  one  of  his  officers  at  the  instigation  of  the  prefect  of the  guard  M.  Opellius  Macrinus.  A short  civil  war  followed the  proclamation  of  Macrinus  as  emperor.  Indulged  by
+Caracalla  and  full  of  confidence  in  the  benevolence  of  the family  of  the  Severi,  the  army  was  not  very  willing  to  recognize an  outsider  as  emperor  of  Rome  and  to  keep  its  allegiance to  him.  As  soon  as  a rival  appeared  in  the  person  of  a nephew of  Caracalla,  the  young  Bassianus,  surnamed  Elagabal  (or Heliogabalus),  chief  priest  of  the  god  of  Emesa,  the  soldiers preferred  him  to  the  unknown  Macrinus,  whose  first  steps and  whose  dealings  with  the  senate  had  not  been  welcome  to the  soldiers.®®  Elagabal’ s rule  was  brief  and  full  of  incident.
 His  religious  experiments  are  well  known.  His  attempt  to achieve  by  them  the  creation  of  a world-religion  acceptable to  everybody  and  a consecration  of  the  power  of  the  emperor, as  the  representative  of  the  God  on  earth,  was  abortive.  But he  nevertheless  succeeded  in  arousing  the  indignation  of all  honest  Romans  throughout  the  Empire  and  of  some soldiers.  The  result  was  that  two  of  the  three  clever  Syrian women  who  had  arranged  his  accession  and  ruled  in  his  name, Julia  Maesa  and  Julia  Mammaea,  replaced  him  against  the  will of  his  mother  J ulia  Soaemias  by  another  Bassianus,  his  cousin, who  received  the  name  of  Severus  Alexander.®®
 
 We  need  not  dwell  on  the  political  aspect  of  the  rule  of Alexander.  Dio  and,  to  a certain  extent,  Herodian  praised it  as  an  almost  complete  return  to  the  principles  of  the  enlightened monarchy.  There  may  be  some  truth  in  this  view
@@ -6065,7 +6271,9 @@ These  villages  now  became  the  main  support  of  the  imperial power,  the 
 
 tenants  of  the  imperial  estates  in  particular ; and  we  have shown  that  these  feelings  were  based  on  the  sincere  efforts  of Septimius  to  improve  the  position  of  this  class  as  a whole, and  especially  that  of  the  imperial  tenants,  by  raising  them to  the  status  of  landowners  on  the  largest  possible  scale,  in full  accord  with  the  policy  of  Hadrian.
 
-Another  aspect  of  the  same  policy  is  revealed  by  some inscriptions  lately  found  in  the  region  of  Sitifis  and  brilliantly elucidated  by  J.  Carcopino  in  two  special  articles."*^  The region  of  Sitifis  was,  or  became  under  Septimius,  one  vast imperial  estate,  cultivated  by  tenants  who  were  partly Romanized  people,  partly  natives.  When  in  the  time  of Septimius  {a.  D.  202)  this  region  was  deprived  of  its  garrison of  Roman  troops,  probably  under  the  pressure  of  urgent military  necessities,  there  began  a process  of  concentrating the  agricultural  population  in  fortified  castella,  a process certainly  started  and  encouraged  by  the  emperors.  This concentration  meant  a considerable  urbanization  of  the  life of  the  peasants,  and  it  involved  also  a certain,  probably a large,  amount  of  self-government  in  the  shape  of  a halfmunicipal organization  with  a strong  military  flavour,  which was  natural,  since  the  concentration  had  a purely  military purpose.  The  tenants  of  these  fortified  villages  certainly received  many  privileges  besides  the  quasi-municipal  organization. They  became,  like  the  inhabitants  of  the  free  villages of  Thrace  and  Syria,  the  main  foundation  of  the  army  of  the Severi,  and  consequently  they  were  probably  treated,  from the  economic  point  of  view,  as  landowners  and  not  as  tenants.
+Another  aspect  of  the  same  policy  is  revealed  by  some inscriptions  lately  found  in  the  region  of  Sitifis  and  brilliantly elucidated  by  J.  Carcopino  in  two  special  articles."*^  The region  of  Sitifis  was,  or  became  under  Septimius,  one  vast imperial  estate,  cultivated  by  tenants  who  were  partly
+Romanized  people,  partly  natives.  When  in  the  time  of
+Septimius  {a.  D.  202)  this  region  was  deprived  of  its  garrison of  Roman  troops,  probably  under  the  pressure  of  urgent military  necessities,  there  began  a process  of  concentrating the  agricultural  population  in  fortified  castella,  a process certainly  started  and  encouraged  by  the  emperors.  This concentration  meant  a considerable  urbanization  of  the  life of  the  peasants,  and  it  involved  also  a certain,  probably a large,  amount  of  self-government  in  the  shape  of  a halfmunicipal organization  with  a strong  military  flavour,  which was  natural,  since  the  concentration  had  a purely  military purpose.  The  tenants  of  these  fortified  villages  certainly received  many  privileges  besides  the  quasi-municipal  organization. They  became,  like  the  inhabitants  of  the  free  villages of  Thrace  and  Syria,  the  main  foundation  of  the  army  of  the Severi,  and  consequently  they  were  probably  treated,  from the  economic  point  of  view,  as  landowners  and  not  as  tenants.
 Without  doubt  their  numbers  were  increased  by  the  establishment from  time  to  time  of  new  settlers  who  received  land  in the  imperial  defensiones  and  definitiones  * and,  though  in  name tenants  (coloni),  were  practically  small  militarized  landowners.^ The  policy  of  Septimius  was  carried  on  both  by Caracalla  and  by  Alexander.  The  numbers  of  the  castella constantly  increased,  their  earth-walls  were  replaced  by  stone fortifications,  public  buildings  were  constructed,  and  so  on.
 Numerous  inscriptions  attest  this  policy  of  the  Severi  in the  borderlands  of  Africa.  As  has  been  said,  it  implied a special  protection  of  this  section  of  the  population,  the  last warlike  elements  which  survived  in  the  Empire.  The  phenomenon was  too  conspicuous  to  be  passed  over  even  by  our
 
@@ -6112,10 +6320,12 @@ X
 
 THE  MILITARY  ANARCHY
 
-The  period  between  the  death  of  Alexander  Severus  and the  accession  of  Diocletian  is  one  of  the  darkest  in  the  history of  the  Roman  Empire.  So  long  as  we  have  the  work  of Herodian  and  the  fragments  of  Cassius  Dio,  which  enable us  to  check  the  statements  of  the  Latin  biographies  of  the emperors,  and  so  long  as  these  biographies  are  based  on  a more or  less  reliable  and  well-informed  source,  we  are  able  not  only to  trace  the  general  lines  of  the  political  development  of  the Empire,  but  also,  with  the  help  of  the  juridical  sources  and the  documentary  material,  to  recognize  the  main  features  of its  social  and  economic  evolution.  With  Alexander  Severus the  history  of  Cassius  Dio  ends,  and  his  continuator,  known to  us  by  some  fragments,  is  not  so  well  informed  as  the  great senator  of  the  time  of  the  Severi.  Herodian  narrates  the history  down  to  Maximinus  and  the  Gordians,  giving  in  his seventh  book  a splendid  picture  of  these  troubled  years,  and stops  there.  For  the  following  period  we  have  nothing  similar to  these  substantial  and  well-composed  accounts.
+The  period  between  the  death  of  Alexander  Severus  and the  accession  of  Diocletian  is  one  of  the  darkest  in  the  history of  the  Roman  Empire.  So  long  as  we  have  the  work  of
+Herodian  and  the  fragments  of  Cassius  Dio,  which  enable us  to  check  the  statements  of  the  Latin  biographies  of  the emperors,  and  so  long  as  these  biographies  are  based  on  a more or  less  reliable  and  well-informed  source,  we  are  able  not  only to  trace  the  general  lines  of  the  political  development  of  the Empire,  but  also,  with  the  help  of  the  juridical  sources  and the  documentary  material,  to  recognize  the  main  features  of its  social  and  economic  evolution.  With  Alexander  Severus the  history  of  Cassius  Dio  ends,  and  his  continuator,  known to  us  by  some  fragments,  is  not  so  well  informed  as  the  great senator  of  the  time  of  the  Severi.  Herodian  narrates  the history  down  to  Maximinus  and  the  Gordians,  giving  in  his seventh  book  a splendid  picture  of  these  troubled  years,  and stops  there.  For  the  following  period  we  have  nothing  similar to  these  substantial  and  well-composed  accounts.
 
 The  only  literary  sources  for  the  second  half  of  the  third century,  the  period  of  the  great  social  revolution  and  the thorough  reconstruction  of  the  Empire,  are  on  the  one  hand the  Latin  biographies  of  the  emperors,  the  second  part  of the  so-called  Scriptores  Historiae  Augustae  (with  a gap  from 244  to  253,  covering  the  reigns  of  the  Decii,  Hostilianus, Callus,  Volusianus,  Aemilianus,  and  the  beginning  of  the  rule of  the  Valerian!,  and  another  gap  at  the  end  extending  over the  reign  of  Carinus),  and  on  the  other  hand  the  short  and meagre  Breviaries  and  Chronicles,  both  Latin  and  Greek.
-The  Latin  compendious  histories  are  those  of  Eutropius, Aurelius  Victor,  and  the  author  of  the  so-called  Epitome  de Caesafibus,  wrongly  ascribed  to  Aurelius  Victor.  All  of  these date  from  the  second  half  of  the  fourth  century.  With  the exception  of  the  fragments  of  the  well-known  sophist  Eunapios,
+The  Latin  compendious  histories  are  those  of  Eutropius,
+Aurelius  Victor,  and  the  author  of  the  so-called  Epitome  de Caesafibus,  wrongly  ascribed  to  Aurelius  Victor.  All  of  these date  from  the  second  half  of  the  fourth  century.  With  the exception  of  the  fragments  of  the  well-known  sophist  Eunapios,
 
 .^.•.■>.4..  - .'i- '
 
@@ -6186,7 +6396,8 @@ There  is  another  question  concerning  the toriae  Augustae  not  less  impor
 
 sources  of  the  biographies.  the
 
-the  biographies  were  compiled  and  published,  and personality  of  their  authors  or  author.  According  to  the Narratives  themselves,  the  cross-references,  f hev  were  compiled  by  six  authors,  three  of  them  Aeim N^tolinus,  Trebellius  PoUio,  and  Flavius  Vopiscus  Syracusius
+the  biographies  were  compiled  and  published,  and personality  of  their  authors  or  author.  According  to  the Narratives  themselves,  the  cross-references,  f hev  were  compiled  by  six  authors,  three  of  them  Aeim
+N^tolinus,  Trebellius  PoUio,  and  Flavius  Vopiscus  Syracusius
 
 X T'he  Military  Anarchy  38  5
 
@@ -6213,9 +6424,11 @@ As  all  these  sources,  except  the  inscriptions  and  the  papyri, give  ver
 
 Before  endeavouring  to  recover  the  main  features  of the  social  and  economic  development  of  the  Empire  after  the death  of  Alexander,  and  prior  to  the  accession  of  Diocletian, it  will  be  well  to  give  a short  sketch  of  the  political  events  of this  troubled  period,  a survey  of  the  internal  and  external  wars which  ravaged  the  Empire”®  After  the  treacherous  murder of  Alexander  (a.  d.  235)  the  soldiers  proclaimed  as  emperor one  of  their  leaders,  a man  of  low  origin,  a Thracian  peasant who  was  an  officer  of  no  very  high  rank,  but  a brave,  able,  and strong  soldier,  who  knew  the  army  and  the  mood  and  aspirations of  the  common  soldiers,  C.  Julius  Verus  Maximinus.
 
-His  brief  rule  was  an  unbroken  period  of  external  war  and civil  strife.  Maximinus  probably  never  asked  to  be  recognized by  the  senate,  and  he  never  appeared  in  Rome.  He  was  a real soldiers’  emperor.  A good  general  and  a man  whom  the army  obeyed,  he  gained  some  important  successes  on  the Rhine  and  Danube  frontiers  (a.  d.  236),  but  he  succumbed  to a strong  resistance,  offered  chiefly  in  Italy  but  also  in  Africa, to  the  principles  on  which  his  rule  was  based  (a.  d.  238).  Of these  we  shall  speak  later.  In  Africa  an  old  senator,  at  the time  governor  of  the  province  of  Africa  Proconsularis,  M.
+His  brief  rule  was  an  unbroken  period  of  external  war  and civil  strife.  Maximinus  probably  never  asked  to  be  recognized by  the  senate,  and  he  never  appeared  in  Rome.  He  was  a real soldiers’  emperor.  A good  general  and  a man  whom  the army  obeyed,  he  gained  some  important  successes  on  the
+Rhine  and  Danube  frontiers  (a.  d.  236),  but  he  succumbed  to a strong  resistance,  offered  chiefly  in  Italy  but  also  in  Africa, to  the  principles  on  which  his  rule  was  based  (a.  d.  238).  Of these  we  shall  speak  later.  In  Africa  an  old  senator,  at  the time  governor  of  the  province  of  Africa  Proconsularis,  M.
 Antonius  Gordianus,  was  proclaimed  emperor  and  was  supported by  the  upper  classes  of  the  population.  He  and  his son  perished  in  the  struggle  against  the  regular  army  of Africa,  which  was  led  by  Capellianus,  the  legate  of  Numidia.
-After  their  death  the  senate,  which  had  recognized  Gordian as  the  rightful  ruler,  elected  in  his  place  two  senators, M.  Clodius  Pupienus  Maximus  and  D.  Caelius  Calvinus Balbinus,  who  with  the  help  of  a special  committee  of  twenty senators  organized  the  defence  of  Italy  against  Maximinus.
+After  their  death  the  senate,  which  had  recognized  Gordian as  the  rightful  ruler,  elected  in  his  place  two  senators, M.  Clodius  Pupienus  Maximus  and  D.  Caelius  Calvinus
+Balbinus,  who  with  the  help  of  a special  committee  of  twenty senators  organized  the  defence  of  Italy  against  Maximinus.
 Maximinus,  contrary  to  his  own  expectation  and  that  of everybody  else,  was  unable  to  obtain  access  to  Italy,  and perished  under  the  walls  of  Aquileia,  which  barred  his  way to  Rome.
 
 About  a month  after  his  death  the  praetorian  guard  got rid  of  the  two  senatorial  emperors  by  a couf  de  main,  and recognized  as  sole  emperor  the  grandson  of  the  elder  Gordian, the  young  boy  Gordian  III,  whom  Pupienus  and  Balbinus were  forced  to  associate  with  themselves  in  the  Empire  before the  final  catastrophe  (a.  d.  238).  The  reign  of  Gordian  III  was as  disturbed  as  those  of  his  predecessors.  The  situation  ix)th in  the  North-east  and  in  the  East  became  extremely  grave.
@@ -6224,23 +6437,29 @@ X The  .!MiIitary  Anarchy  389
 
 In  the  North-east  the  Goths,  who  in  the  second  half  of  the second  century  had  formed  a strong  state  in  the  prairies  of South  Russia,  invaded  the  Danube  provinces,  in  alliance  with some  Iranian  tribes  and  the  Thracian  Carpi ; in  the  East  the new  king  of  Persia,  Shapur  I,  took  possession  of  the  Syrian dominions  of  Rome.  The  peril  was  averted  on  the  Danube by  the  strong  hand  of  Tullius  Menophilus,  the  defender  of Aquileia ; in  the  East  by  the  emperor  himself,  who  under  the guidance  of  his  father-in-law,  C.  Furius  Sabinius  Aquila Timesitheus,  defeated  the  Persians  and  liberated  Syria.  When the  army  was  ready  to  enter  the  enemy’s  land,  Timesitheus died,  and  Gordian  III  was  killed  by  the  soldiers  in  a breadriot,  caused  by  lack  of  supplies,  probably  at  the  instigation of  Timesitheus’  successor  in  the  command  of  the  imperial  guard, the  son  of  an  Arabian  sheikh  of  the  Hauran,  M.  Julius  Philippus  (a.  d.  244).'*
 
-Philip  hastened  to  put  an  end  to  the  Persian  war  by making  large  concessions  to  the  Persians  and  evacuating Mesopotamia,  and  hurried  to  Rome.  On  his  way  thither  he defeated  some  German  tribes  and  almost  annihilated  the Thracian  Carpi  on  the  Danube.  While  in  Rome,  he  celebrated the  thousandth  anniversary  of  the  foundation  of  the city  (a.  D.  248)  ; but  meanwhile  the  legions  of  the  Danube revolted,  after  a disastrous  invasion  of  Moesia  by  a handful of  Goths,  and  proclaimed  one  of  their  non-commissioned officers,  Ti.  Claudius  Marinus  Pacatianus,  emperor.  Another usurper  lotapianus  arose  in  the  East.  Philip  dispatched against  Pacatianus  his  best  general,  C.  Messius  Quintus  Trajanus  Decius,  a native  of  Pannonia,  and  at  the  time  governor of  Moesia.  Marinus  was  slain  by  his  own  troops  (a.  d.  249),  but Decius  was  forced  by  his  soldiers,  who  threatened  to  kill  him in  case  of  refusal,  to  become  emperor  and  to  march  against Philip,  whom  he  defeated  near  Verona  (a.  d.  249).®  Installed as  sole  ruler,  Decius  hastened  to  the  Danube  to  beat  off a new  and  formidable  invasion  of  the  Goths.  They  passed through  Moesia  and  overran  Thrace,  besieged  Philippopolis, the  capital  of  Thrace,  and  defeated  the  emperor,  who  went  to the  rescue  of  the  rich  and  prosperous  city.  Through  the  treason of  Priscus,  the  commander  of  the  garrison  of  Philippopolis, who  aspired  to  ascend  the  throne  with  the  help  of  the  foe, Philippopolis  was  taken  and  plundered  by  the  Goths.  On  their way  back,  they  were  intercepted  by  Decius  with  a new  army,  but
+Philip  hastened  to  put  an  end  to  the  Persian  war  by making  large  concessions  to  the  Persians  and  evacuating
+Mesopotamia,  and  hurried  to  Rome.  On  his  way  thither  he defeated  some  German  tribes  and  almost  annihilated  the
+Thracian  Carpi  on  the  Danube.  While  in  Rome,  he  celebrated the  thousandth  anniversary  of  the  foundation  of  the city  (a.  D.  248)  ; but  meanwhile  the  legions  of  the  Danube revolted,  after  a disastrous  invasion  of  Moesia  by  a handful of  Goths,  and  proclaimed  one  of  their  non-commissioned officers,  Ti.  Claudius  Marinus  Pacatianus,  emperor.  Another usurper  lotapianus  arose  in  the  East.  Philip  dispatched against  Pacatianus  his  best  general,  C.  Messius  Quintus  Trajanus  Decius,  a native  of  Pannonia,  and  at  the  time  governor of  Moesia.  Marinus  was  slain  by  his  own  troops  (a.  d.  249),  but Decius  was  forced  by  his  soldiers,  who  threatened  to  kill  him in  case  of  refusal,  to  become  emperor  and  to  march  against Philip,  whom  he  defeated  near  Verona  (a.  d.  249).®  Installed as  sole  ruler,  Decius  hastened  to  the  Danube  to  beat  off a new  and  formidable  invasion  of  the  Goths.  They  passed through  Moesia  and  overran  Thrace,  besieged  Philippopolis, the  capital  of  Thrace,  and  defeated  the  emperor,  who  went  to the  rescue  of  the  rich  and  prosperous  city.  Through  the  treason of  Priscus,  the  commander  of  the  garrison  of  Philippopolis, who  aspired  to  ascend  the  throne  with  the  help  of  the  foe, Philippopolis  was  taken  and  plundered  by  the  Goths.  On  their way  back,  they  were  intercepted  by  Decius  with  a new  army,  but
 
 390  The  3diUtary  \Anarchj  chap.
 
-he  was  defeated  again  and  fell  in  the  battle  together  with  his son  (a.  d.  251).®  The  Goths  returned  safely  to  their  own land,  laden  with  booty.  The  Roman  troops  proclaimed C.  Vibius  Trebonianus  Gallus  emperor.  Under  the  pressure of  a disastrous  plague,  which  broke  out  in  the  Danube  provinces, Gallus  bought  peace  from  the  barbarians  and  left  for Rome.  After  his  departure  the  governor  of  Lower  Moesia, M,  Aemilius  Aemilianus,  a Moor  born  in  Mauretania,  succeeded in  defeating  the  Goths  and  was  proclaimed  emperor by  his  troops  (a.  d.  253).  In  the  struggle  between  the  two emperors,  Gallus  and  Aemilianus,  the  former  was  killed  in a battle  near  Interamna  in  Italy,  and  the  latter  was  murdered by  his  own  soldiers  at  Spoletium.  P.  Licinius  Valerianus,  the governor  of  Raetia,  who  marched  from  the  Rhine  to  Italy to  aid  Gallus,  was  proclaimed  emperor  and  was  recognized by  the  senate.
+he  was  defeated  again  and  fell  in  the  battle  together  with  his son  (a.  d.  251).®  The  Goths  returned  safely  to  their  own land,  laden  with  booty.  The  Roman  troops  proclaimed
+C.  Vibius  Trebonianus  Gallus  emperor.  Under  the  pressure of  a disastrous  plague,  which  broke  out  in  the  Danube  provinces, Gallus  bought  peace  from  the  barbarians  and  left  for Rome.  After  his  departure  the  governor  of  Lower  Moesia, M,  Aemilius  Aemilianus,  a Moor  born  in  Mauretania,  succeeded in  defeating  the  Goths  and  was  proclaimed  emperor by  his  troops  (a.  d.  253).  In  the  struggle  between  the  two emperors,  Gallus  and  Aemilianus,  the  former  was  killed  in a battle  near  Interamna  in  Italy,  and  the  latter  was  murdered by  his  own  soldiers  at  Spoletium.  P.  Licinius  Valerianus,  the governor  of  Raetia,  who  marched  from  the  Rhine  to  Italy to  aid  Gallus,  was  proclaimed  emperor  and  was  recognized by  the  senate.
 
-As  soon  as  Valerian  reached  Rome  he  associated  with himself  in  the  imperial  power  his  son  P.  Licinius  Egnatius Gallienus.’  The  situation  of  the  Empire  on  the  Rhine,  the Danube,  and  the  Persian  frontier  was  almost  desperate.  The Franks  and  the  Alemanni  broke  through  the  Rhine  frontier and  invaded  Gaul.  Though  the  Goths  were  stopped  on  the Danube  frontier  by  some  able  generals  of  the  Danubian armies,  they  and  the  Borani  used  the  resources  of  the  rich kingdom  of  Bosporus,  which  became  their  vassal,  to  assemble a fleet  of  Greek  ships,  crossed  the  Black  Sea  to  the  shores  of the  Caucasus  and  to  Trapezus  (Trebizond),  and  afterwards coasted  along  to  the  rich  province  of  Bithynia.  No  Roman navy  worth  mention  existed  at  the  time  and  piracy  reigned on  the  seas,  so  that  the  Goths  had  every  opportunity  to  carry out  their  daring  raid  successMly.  Still  worse  was  the  situation in  the  East.  The  Persians  invaded  Syria  and  threatened Asia  Minor.  Valerian  moved  against  them.  Near  Edessa  he was  utterly  defeated  and  captured  by  the  enemy  (a.  d.  260).
+As  soon  as  Valerian  reached  Rome  he  associated  with himself  in  the  imperial  power  his  son  P.  Licinius  Egnatius Gallienus.’  The  situation  of  the  Empire  on  the  Rhine,  the Danube,  and  the  Persian  frontier  was  almost  desperate.  The Franks  and  the  Alemanni  broke  through  the  Rhine  frontier and  invaded  Gaul.  Though  the  Goths  were  stopped  on  the Danube  frontier  by  some  able  generals  of  the  Danubian armies,  they  and  the  Borani  used  the  resources  of  the  rich kingdom  of  Bosporus,  which  became  their  vassal,  to  assemble a fleet  of  Greek  ships,  crossed  the  Black  Sea  to  the  shores  of the  Caucasus  and  to  Trapezus  (Trebizond),  and  afterwards coasted  along  to  the  rich  province  of  Bithynia.  No  Roman navy  worth  mention  existed  at  the  time  and  piracy  reigned on  the  seas,  so  that  the  Goths  had  every  opportunity  to  carry out  their  daring  raid  successMly.  Still  worse  was  the  situation in  the  East.  The  Persians  invaded  Syria  and  threatened
+Asia  Minor.  Valerian  moved  against  them.  Near  Edessa  he was  utterly  defeated  and  captured  by  the  enemy  (a.  d.  260).
 Asia  Minor  and  Syria  were  rescued,  the  former  by  Callistus a Roman  general,  who  drove  the  Persians  out,  and  the  latter by  the  sheikh  of  Palmyra,  Odenathus,  who  defeated  the invaders  when  they  tried  to  cross  the  Euphrates  on  their  way back  to  Persia.
 
 At  this  critical  moment  the  Roman  Empire  was  saved by  the  energy  and  persistency  of  Gallienus.  He  was  forced to  evacuate  a part  of  Gaul,  but  he  succeeded  with  his  German
 
 X T’he  3dilitary  \Anarchy  391
 
-and  British  soldiers  in  saving  Italy  from  a German  invasion, and  in  defeating  on  the  Danube  two  usurpers,  Ingenuus  and Regalianus,  who  had  been  proclaimed  emperors  one  after the  other  (a.  d.  258).  On  the  other  hand,  the  provinces  seem to  have  realized  the  great  danger  which  threatened  them  and took  their  salvation  into  their  own  hands.  In  Gaul  the  troops and  the  people  of  the  province  proclaimed  as  their  emperor M.  Cassianius  Latinius  Postumus,  the  restihitor  Galliarum and  the  founder  of  the  imperium  Galliarum,  and  succeeded  in driving  the  Germans  out  of  the  province  (a.  d.  259).  On the  Euphrates  similar  success  was  achieved  by  Odenathus  of Palmyra  against  the  Persians  and  two  Roman  pretenders, Ballista  and  Macrianus,  who  after  assisting  in  the  expulsion of  the  Persians  from  Asia  Minor  had  established  in  Syria  the joint  rule  of  the  two  sons  of  the  latter,  Macrianus  and  Quietus.
+and  British  soldiers  in  saving  Italy  from  a German  invasion, and  in  defeating  on  the  Danube  two  usurpers,  Ingenuus  and Regalianus,  who  had  been  proclaimed  emperors  one  after the  other  (a.  d.  258).  On  the  other  hand,  the  provinces  seem to  have  realized  the  great  danger  which  threatened  them  and took  their  salvation  into  their  own  hands.  In  Gaul  the  troops and  the  people  of  the  province  proclaimed  as  their  emperor M.  Cassianius  Latinius  Postumus,  the  restihitor  Galliarum and  the  founder  of  the  imperium  Galliarum,  and  succeeded  in driving  the  Germans  out  of  the  province  (a.  d.  259).  On the  Euphrates  similar  success  was  achieved  by  Odenathus  of Palmyra  against  the  Persians  and  two  Roman  pretenders,
+Ballista  and  Macrianus,  who  after  assisting  in  the  expulsion of  the  Persians  from  Asia  Minor  had  established  in  Syria  the joint  rule  of  the  two  sons  of  the  latter,  Macrianus  and  Quietus.
 Odenathus  was  recognized  by  Gallienus,  and  ruled  over  Syria and  part  of  Asia  Minor  with  the  title  of  Imferator  until  he was  killed  in  a.  d.  266-7,  when  he  was  succeeded  by  his  son Vaballathus,  in  whose  name  the  government  was  carried  on by  his  mother,  Queen  Zenobia.®
 
-Gallienus  meanwhile  was  still  engaged  in  fighting  the pretenders  and  the  barbarians,  and  in  endeavouring  to defend  Africa  (against  a Moorish  king  Faraxen),  Gaul,  Italy, and  the  Danube  lands.  Despite  some  successes  against Postumus,  he  was  finally  forced  to  recognize  him  as  de facto  ruler  of  the  Gallic  provinces,  being  handicapped  by a great  inroad  of  the  Goths  by  land  and  sea  and  by  repeated attempts  of  pretenders  to  seize  the  throne.  Plague  also  raged in  the  Empire,  and  a severe  earthquake  destroyed  many flourishing  cities  of  Asia  Minor  (a.  d.  262).  Further,  insubordination of  the  troops  caused  grave  damage : Byzantium, for  example,  was  plundered  by  her  own  garrison.  A renewed invasion  of  the  Goths  laid  waste  the  Balkan  lands  and Greece  a second  time,  and  when  these  devastations  were  at their  worst,  one  of  Gallienus’  best  generals,  Aureolus,  to  whom he  had  entrusted  the  command  of  a strong  force  of  cavalry regiments  destined  to  fight  Postumus,  turned  his  arms  against his  master.  Gallienus  rushed  from  the  Danube  to  Italy, defeated  and  besieged  Aureolus  in  Milan,  but  was  killed  by his  own  soldiers,  who  proclaimed  as  emperor  M.  Aurelius Claudius,  an  officer  of  the  Danubian  army  and  an  Illyrian  by birth  (a.  d.  263).  With  Claudius  begins  a series  of  Roman
+Gallienus  meanwhile  was  still  engaged  in  fighting  the pretenders  and  the  barbarians,  and  in  endeavouring  to defend  Africa  (against  a Moorish  king  Faraxen),  Gaul,  Italy, and  the  Danube  lands.  Despite  some  successes  against
+Postumus,  he  was  finally  forced  to  recognize  him  as  de facto  ruler  of  the  Gallic  provinces,  being  handicapped  by a great  inroad  of  the  Goths  by  land  and  sea  and  by  repeated attempts  of  pretenders  to  seize  the  throne.  Plague  also  raged in  the  Empire,  and  a severe  earthquake  destroyed  many flourishing  cities  of  Asia  Minor  (a.  d.  262).  Further,  insubordination of  the  troops  caused  grave  damage : Byzantium, for  example,  was  plundered  by  her  own  garrison.  A renewed invasion  of  the  Goths  laid  waste  the  Balkan  lands  and Greece  a second  time,  and  when  these  devastations  were  at their  worst,  one  of  Gallienus’  best  generals,  Aureolus,  to  whom he  had  entrusted  the  command  of  a strong  force  of  cavalry regiments  destined  to  fight  Postumus,  turned  his  arms  against his  master.  Gallienus  rushed  from  the  Danube  to  Italy, defeated  and  besieged  Aureolus  in  Milan,  but  was  killed  by his  own  soldiers,  who  proclaimed  as  emperor  M.  Aurelius Claudius,  an  officer  of  the  Danubian  army  and  an  Illyrian  by birth  (a.  d.  263).  With  Claudius  begins  a series  of  Roman
 
 392  The  ^Military  ^Anarchy  chap.
 
@@ -6248,7 +6467,8 @@ emperors,  mostly  brave  generals  of  the  Roman  army,  Danubians  by  origin
 
 We  must  content  ourselves  with  a very  brief  sketch  of the  complicated  and  dramatic  history  of  the  last  thirty  years of  the  third  century.  The  rule  of  Claudius  ® was  distinguished by  exploits  in  Germany  and  on  the  Danube,  where  he  finally crushed  the  forces  of  the  Goths  and  stopped  their  advance towards  Italy  for  more  than  a century.  He  fully  deserves the  surname  of  Gothicus  under  which  he  is  known  to  history.
 He  had,  however,  no  time  to  reunite  with  the  Roman  Empire the  independent  Gallic  Empire,  though  it  was  in  a state  of internal  dissolution,  one  emperor  succeeding  another  in  rapid succession  after  the  death  of  Postumus  (Ulpius  Cornelius Laelianus,  M.  Aurelius  Marius,  M.  Piavonius  Victorinus).
-More  prosperous  and  better  consolidated  was  the  Eastern Empire  of  Palmyra  under  the  rule  of  Zenobia  and  her  young son  Vaballathus.  Gradually  Zenobia  formed  the  idea  of creating  an  independent  Eastern  Roman  Empire  with  an independent  Augustus  as  its  ruler.
+More  prosperous  and  better  consolidated  was  the  Eastern
+Empire  of  Palmyra  under  the  rule  of  Zenobia  and  her  young son  Vaballathus.  Gradually  Zenobia  formed  the  idea  of creating  an  independent  Eastern  Roman  Empire  with  an independent  Augustus  as  its  ruler.
 
 In  270  Claudius  perished  on  the  Danube,  a victim  of  the plague  which  again  ravaged  the  ranks  both  of  Romans  and of  barbarians.  His  brother  M.  Aurelius  Claudius  Quintillus was  proclaimed  emperor  in  the  West  and  was  reco^ized  by the  senate,  but  he  was  nnable  to  maintain  himself  against L.  Domitius  Aurelianus,  the  ablest  of  the  generals  of  Claudius,
 
@@ -6265,7 +6485,9 @@ Apparently,  even  the  army,  accustomed  as  it  was  to  create and  depose  
 
 The  senate  elected  its  princeps,  the  first  on  the  list  of  senators, M.  Claudius  Tacitus,  the  last  ruler  who  endeavoured  to  restore the  co-operation  of  emperor  and  senate  on  equal  terms.
 Called  by  an  invasion  of  the  Goths  to  Asia  Minor,  Tacitus took  the  field  against  them  and  routed  them,  but  in the  hour  of  victory  fell  by  the  hand  of  conspirators.”  The Eastern  army  elected  M.  Aurelius  Probus  in  his  stead ; the West  recognized  as  its  emperor  the  brother  of  Tacitus,  M.
-Annius  Florianus.  A new  civil  war  broke  out.  Near  Tarsus the  rivals  met,  but  Florianus  was  slain  by  his  own  troops before  a battle  took  place.  The  rule  of  Probus  shows  the same  features  which  marked  all  the  reigns  of  the  last  half  of the  third  century.  Not  only  had  he  the  heavy  task  of  fighting the  barbarians  both  in  Syria  and  in  Gaul,  which  was  overrun in  276  by  the  Germans,  who  pitilessly  destroyed  the  flourishing cities  and  the  fertile  fields  of  the  province.  He  had  also to  combat  rivals  or  usurpers,  Bonosus  and  Proculus  in  Gaul, Satuminus  in  Syria.  While  preparing  for  an  expedition against  the  Persians,  he  was  killed  in  a.  d.  282  by  his  own soldiers  at  Sirmium,  his  birthplace. His  successor  was M.  Aurelius  Carus,  another  Danubian,^^  whose  main  exploit was  a successful  expedition  against  the  Persians  while  his  son Carinus  ruled  the  West.  During  the  Persian  expedition Carus  died,  and  his  second  son  Numerianus  was  assassinated  in Asia  Minor  on  his  return  journey  from  the  East  by  his  fatherin-law  Arrius  Aper,  who  hoped  to  succeed  to  the  throne.
+Annius  Florianus.  A new  civil  war  broke  out.  Near  Tarsus the  rivals  met,  but  Florianus  was  slain  by  his  own  troops before  a battle  took  place.  The  rule  of  Probus  shows  the same  features  which  marked  all  the  reigns  of  the  last  half  of the  third  century.  Not  only  had  he  the  heavy  task  of  fighting the  barbarians  both  in  Syria  and  in  Gaul,  which  was  overrun in  276  by  the  Germans,  who  pitilessly  destroyed  the  flourishing cities  and  the  fertile  fields  of  the  province.  He  had  also to  combat  rivals  or  usurpers,  Bonosus  and  Proculus  in  Gaul, Satuminus  in  Syria.  While  preparing  for  an  expedition against  the  Persians,  he  was  killed  in  a.  d.  282  by  his  own soldiers  at  Sirmium,  his  birthplace. His  successor  was
+M.  Aurelius  Carus,  another  Danubian,^^  whose  main  exploit was  a successful  expedition  against  the  Persians  while  his  son Carinus  ruled  the  West.  During  the  Persian  expedition
+Carus  died,  and  his  second  son  Numerianus  was  assassinated  in Asia  Minor  on  his  return  journey  from  the  East  by  his  fatherin-law  Arrius  Aper,  who  hoped  to  succeed  to  the  throne.
 Aper,  however,  was  not  elected  emperor.  The  officers  of  the army  proclaimed  C.  Aurelius  Valerius  Diocletianus,  and  he was  at  once  recognized  by  the  East.  In  the  civil  war  which followed  between  Carinus  and  Diocletianus,  Carinus  w'as defeated  and  slain,  and  Diocletianus  remained  sole  emperor.
 Contrary  to  all  expectation,  Diocletian  was  able  to  maintain his  position  as  emperor  unopposed  and  unchallenged  for  the whole  of  his  reign.  He  was  no  worse  and  no  better  than  his predecessors,  and  if  he  succeeded  in  the  task  in  which  they had  failed,  it  was  because  the  time  was  ripe  and  the  measure of  suffering  was  full.  The  Roman  Empire  bitterly  needed peace  and  was  ready  to  accept  it  from  the  emperor  at  any price.
 
@@ -6301,8 +6523,11 @@ It  is  no  easy  task  to  sketch  the  development  of  this system  in  the  
 
 of  Aristides.  On  the  other  hand,  its  negative  portion,  which was  intended  to  present  a contrast  to  the  endeavours  of  Philip and  to  the  aspirations  of  the  educated  classes,  gives  a true  and perfectly  trustworthy  picture  of  the  conditions  which  prevailed in  the  Empire  before  Philip’s  accession.  This  picture  agrees in  all  its  details  with  that  given  by  Herodian  and  Dexippus.
 
-The  question  whether  Maximinus,  after  the  murder  of Alexander,  endeavoured  to  obtain  confirmation  of  his  power by  the  senate  is  not  of  great  moment.^®  His  activity  after his  accession  and  after  his  first  victories  over  the  Germans, when  he  was  in  urgent  need  of  money  and  full  of  hatred towards  the  better  classes  of  the  population,  is  much  more important  as  an  indication  of  his  real  attitude  and  aspirations.
-His  rule  began  and  ended  with  a regime  of  terror.  ‘ What was  the  use’,  says  Herodian,  ‘ of  barbarians  being  annihilated  ’ — an  allusion  to  the  military  successes  of  Maximinus  in  Germany— ‘ when  greater  slaughter  took  place  in  Rome  itself  and in  the  provinces  ? ’ And  the  Latin  biographer  says  more specifically ; ‘ People  heard  in  Rome  how  some  men  were crucified,  others  sewn  into  the  bodies  of  animals  freshly  killed, others  thrown  to  wild  beasts,  others  beaten  with  cudgels, and  all  this  without  any  discrimination  of  their  standing.’  We may  believe  or  disbelieve  in  the  statement  that  he  ruthlessly exterminated  all  the  higher  officials  of  Alexander  Severus, yet  there  is  not  a shadow  of  doubt  that  his  reign  opened with  a relentless  extermination  of  his  enemies,  which  never ceased.^’  The  fact  is  not  only  stated  by  Herodian  and  the Latin  biographer  but  is  also  expressly  affirmed  in  the  speech Els  ^axrCkia.  In  speaking  of  the  accession  of  Philip,  the  author says ; ‘ Those  others  began  their  rule  ’—he  is  alluding,  of  course, specially  to  Maximinus — ‘with  wars  and  many  murders,  destroying numbers  of  the  officials  and  bringing  on  a multitude  of others  irremediable  calamities,  so  that  many  provincial  cities were  desolated,  much  land  was  laid  waste,  and  manv  human beings  perished.’  When  the  revolt  against  Maximinus  in Africa  was  suppressed  by  his  legate  Capellianus  with  the help  of  the  African  army,  wholesale  murder  raged  all  over the  country.  For  evidence  we  have  not  only  the  assertions  of Herodian  and  the  Latin  biographer  but  also  a touching inscription  found  in  Africa : ‘ Sacred  to  the  memory  of L.  Aemilius  Severinus,  called  also  Phillyrio,  who  lived  for about  sixty-six  years  and  died  for  his  love  of  the  Romans,
+The  question  whether  Maximinus,  after  the  murder  of
+Alexander,  endeavoured  to  obtain  confirmation  of  his  power by  the  senate  is  not  of  great  moment.^®  His  activity  after his  accession  and  after  his  first  victories  over  the  Germans, when  he  was  in  urgent  need  of  money  and  full  of  hatred towards  the  better  classes  of  the  population,  is  much  more important  as  an  indication  of  his  real  attitude  and  aspirations.
+His  rule  began  and  ended  with  a regime  of  terror.  ‘ What was  the  use’,  says  Herodian,  ‘ of  barbarians  being  annihilated  ’ — an  allusion  to  the  military  successes  of  Maximinus  in  Germany— ‘ when  greater  slaughter  took  place  in  Rome  itself  and in  the  provinces  ? ’ And  the  Latin  biographer  says  more specifically ; ‘ People  heard  in  Rome  how  some  men  were crucified,  others  sewn  into  the  bodies  of  animals  freshly  killed, others  thrown  to  wild  beasts,  others  beaten  with  cudgels, and  all  this  without  any  discrimination  of  their  standing.’  We may  believe  or  disbelieve  in  the  statement  that  he  ruthlessly exterminated  all  the  higher  officials  of  Alexander  Severus, yet  there  is  not  a shadow  of  doubt  that  his  reign  opened with  a relentless  extermination  of  his  enemies,  which  never ceased.^’  The  fact  is  not  only  stated  by  Herodian  and  the Latin  biographer  but  is  also  expressly  affirmed  in  the  speech Els  ^axrCkia.  In  speaking  of  the  accession  of  Philip,  the  author says ; ‘ Those  others  began  their  rule  ’—he  is  alluding,  of  course, specially  to  Maximinus — ‘with  wars  and  many  murders,  destroying numbers  of  the  officials  and  bringing  on  a multitude  of others  irremediable  calamities,  so  that  many  provincial  cities were  desolated,  much  land  was  laid  waste,  and  manv  human beings  perished.’  When  the  revolt  against  Maximinus  in
+Africa  was  suppressed  by  his  legate  Capellianus  with  the help  of  the  African  army,  wholesale  murder  raged  all  over the  country.  For  evidence  we  have  not  only  the  assertions  of Herodian  and  the  Latin  biographer  but  also  a touching inscription  found  in  Africa : ‘ Sacred  to  the  memory  of
+L.  Aemilius  Severinus,  called  also  Phillyrio,  who  lived  for about  sixty-six  years  and  died  for  his  love  of  the  Romans,
 
 X The  ^Military  ^Anarchy  399
 
@@ -6346,7 +6571,8 @@ X 'The  ^Military  tAnarchy  403
 of  murder  and  confiscation.  Capellianus  first  executed  all the  aristocracy  of  Carthage  and  confiscated  both  their  private fortunes  and  the  money  belonging  to  the  city  and  the  temples.
 He  then  proceeded  to  do  the  same  in  the  other  cities,  ‘ killing the  prominent  men,  exiling  the  common  citizens,  and  ordering the  soldiers  to  bum  and  pillage  the  estates  and  the  villages’
 
-Meanwhile  Gordian  had  been  recognized  at  Rome,  and  the Romans,  even  after  his  death,  persisted  in  their  revolt  against Maximinus.  The  revolt  spread  quickly  all  over  Italy  and assumed  the  same  form  as  the  revolt  of  Africa : it  was a desperate  fight  of  the  city  bourgeoisie  against  the  soldiers and  their  leader,  the  soldier-emperor.  The  task  of  the  senate was  to  organize  and  lead  this  bourgeoisie.  Pupienus  formed an  army,  which  consisted  of  recruits  collected  in  Rome  and Italy  and  which  was  supplied  and  supported  by  the  city  population throughout  the  peninsula.  That  the  emperors  elected  by ” the  senate  had  the  full  support  of  the  cities,  is  proved  by  the behaviour  of  the  people  of  Emona,  who  thoroughly  devastated their  own  territory  in  order  to  deprive  Maximinus  of  supplies, and  by  the  valiant  and  heroic  resistance  of  the  city  of  Aquileia, which  decided  the  fate  of  Maximinus.  The  victory  of  Pupienus and  Balbinus  was  thus  a temporary  victory  of  the bourgeoisie.^^
+Meanwhile  Gordian  had  been  recognized  at  Rome,  and  the
+Romans,  even  after  his  death,  persisted  in  their  revolt  against Maximinus.  The  revolt  spread  quickly  all  over  Italy  and assumed  the  same  form  as  the  revolt  of  Africa : it  was a desperate  fight  of  the  city  bourgeoisie  against  the  soldiers and  their  leader,  the  soldier-emperor.  The  task  of  the  senate was  to  organize  and  lead  this  bourgeoisie.  Pupienus  formed an  army,  which  consisted  of  recruits  collected  in  Rome  and Italy  and  which  was  supplied  and  supported  by  the  city  population throughout  the  peninsula.  That  the  emperors  elected  by ” the  senate  had  the  full  support  of  the  cities,  is  proved  by  the behaviour  of  the  people  of  Emona,  who  thoroughly  devastated their  own  territory  in  order  to  deprive  Maximinus  of  supplies, and  by  the  valiant  and  heroic  resistance  of  the  city  of  Aquileia, which  decided  the  fate  of  Maximinus.  The  victory  of  Pupienus and  Balbinus  was  thus  a temporary  victory  of  the bourgeoisie.^^
 
 In  fighting  Maximinus,  the  cities  fought  against  the  new system  of  administration  introduced  by  Septimius.  Their enemy  was  the  military  monarchy,  and  their  ideal  was  the enlightened  monarchy  of  the  Antonines  based  on  the  city bourgeoisie.  This  is  shown  by  the  fact  that  after  the  death of  Maximinus  no  attempt  was  made  to  restore  the  Republican form  of  government.  The  election  of  Pupienus  and  Balbinus emphasized  the  senate’s  point  of  view  that  the  emperor  should be  the  best  representative  of  the  senatorial  class,  and  not a nominee  of  the  soldiers.  The  same  view  that  the  best  man should  be  emperor  permeates  the  speech  in  honour  of  Philip, of  which  we  have  frequently  spoken.  In  its  main  ideas  the speech  reproduces  the  ideal  picture  of  an  emperor  given  in the  speeches  of  Dio,  and  it  is  not  an  accident  that  the  iyKcofiiov of  Philip  bears  the  title  Ets  ^aa-tkea.  By  /3acriX,eus  the  author meant,  of  course,  the  Stoic  holder  of  supreme  power.  Another remarkable  coincidence  may  be  noted  between  this  speech and  thg_  edict  of  Alexander  Severus  on  the  aurum  coronarium, referred  to  in  the  preceding  chapter,  which  contains  a
 
@@ -6377,7 +6603,8 @@ all  the  Stoic  virtues.®  Still  more  explicit  is  the  speech  Ets Sao-iXc
 
 and  foremost,  the'  King’  is  praised  as  a man  who  has  received
 
-the  imperial  power,  not  like  the  others  by  opposing  force  to justice  and  not  ‘ as  though  to  save  the  regular  sequence  and Accession  in  one  family ' . but  by  the  vome  of  public  opinion bv  the  general  consent  of  the  population  of  the  Roman Empire  The  orator  proceeds  to  set  forth  the  mam  featurp of  Dilip’s  rule  and  praises  the  emperor  as  oo-ios  and  euo-e^ijs, as  TrpSos  and  aoKios,  and  above  all  as  a-dfpmv,SUaio?,  iyKpar^, and%\dvepw7ro^.  In  every  field  of  activity  his  policy  is  the direct  opposite  of  that  of  the  military  monarchy  : he  puts  no trust  in  spies  and  informers,  he  does  not  rob  his  subjects,  he is  a good  g^eral,  but,  more  than  all,  he  is  a successful  politician and^diplomat,  and  he  is  not  the  slave  but soldiers.  Is  not  this  precisely  the  Stoic and  wise  king  which  was  applied  to  Trajan  by  Dio  . D does
+the  imperial  power,  not  like  the  others  by  opposing  force  to justice  and  not  ‘ as  though  to  save  the  regular  sequence  and Accession  in  one  family ' . but  by  the  vome  of  public  opinion bv  the  general  consent  of  the  population  of  the  Roman
+Empire  The  orator  proceeds  to  set  forth  the  mam  featurp of  Dilip’s  rule  and  praises  the  emperor  as  oo-ios  and  euo-e^ijs, as  TrpSos  and  aoKios,  and  above  all  as  a-dfpmv,SUaio?,  iyKpar^, and%\dvepw7ro^.  In  every  field  of  activity  his  policy  is  the direct  opposite  of  that  of  the  military  monarchy  : he  puts  no trust  in  spies  and  informers,  he  does  not  rob  his  subjects,  he is  a good  g^eral,  but,  more  than  all,  he  is  a successful  politician and^diplomat,  and  he  is  not  the  slave  but soldiers.  Is  not  this  precisely  the  Stoic and  wise  king  which  was  applied  to  Trajan  by  Dio  . D does
 
 4o6  The  ^Military  ^Anarchy  chap.
 
@@ -6396,7 +6623,8 @@ The  equestrian  career  was  now  in  fact  a purely  military career,  the  ci
 
 The  rule  of  Aurelian,  short  as  it  was,  seems  to  have  been another  stage  in  the  same  process.  The  Empire  presents  to us  the  appearance  of  a beleaguered  country,  where  a state  of siege  reigns  and  where  all  the  cities  are  merely  so  many fortresses  ready  to  repulse  the  attacks  of  the  enemy.  The same  is  true  of  many  villages  and  of  the  great  villas,  the centres  of  large  private  estates.  It  is  unfortunate  that  our evidence  on  the  important  reign  of  Aurelian  is  so  meagre  and that  the  few  data  which  we  have  very  often  refer  to  subsidiary matters  and  to  local  measures  of  very  little  importance.
 It  is  generally  assumed  that  Aurelian  took  the  last  and decisive  step  in  transforming  the  imperial  power  into  a pure military  autocracy,  based  on  religious  sanction.  On  this  view the  emperor  is  now  king  ‘ by  the  grace  of  God’,  and  God  is the  almighty  Sun,  the  supreme  god  of  the  Illyrian  troops.
-There  is  no  doubt  that  Sol  was  the  god  of  Aurelian’ s predilection, and  that  in  his  time  the  cult  played  a part  in  the  city of  Rome  similar  to  that  played  by  the  cult  of  the  Syrian Elagabal  during  the  rule  of  his  chief  priest.  It  is  certain  also that  a kind  of  solar  monotheism  was  supreme  among  the Danubian  troops  before  and  under  Aurelian.®®  How  far, however,  we  may  rely  upon  the  testimony  of  the  continuator of  Cassius  Dio  (Petrus  Patricius),  who  affirms  that  during
+There  is  no  doubt  that  Sol  was  the  god  of  Aurelian’ s predilection, and  that  in  his  time  the  cult  played  a part  in  the  city of  Rome  similar  to  that  played  by  the  cult  of  the  Syrian Elagabal  during  the  rule  of  his  chief  priest.  It  is  certain  also that  a kind  of  solar  monotheism  was  supreme  among  the
+Danubian  troops  before  and  under  Aurelian.®®  How  far, however,  we  may  rely  upon  the  testimony  of  the  continuator of  Cassius  Dio  (Petrus  Patricius),  who  affirms  that  during
 
 4o8  The  ^dilitary  jlnarchy  chap.
 
@@ -6432,7 +6660,8 @@ The  city  bourgeoisie  never  recovered  its  position  as  the leading  class 
 
 much  to  the  resources  accumulated  by  the  past.  We  shall come  back  to  this  problem  in  the  next  chapter.
 
-To  sum  up  what  has  been  said.  In  the  period  after Alexander  Severus  we  see  the  emperors  under  the  constant pressure  of  the  army  completing  the  process  begun  by  Septimius.  The  real  diarchy  of  the  age  of  the  enlightened monarchy,  the  diarchy  of  the  central  government  and  the self-government  of  the  cities,  came  to  an  end.  The  senatorial and  the  ancient  equestrian  classes,  which  represented  the municipal  bourgeoisie,  gradually  lost  their  social  and  political privileges  and  disappeared.  The  municipal  aristocracy  was still  employed  by  the  government  and  kept  some  of  its  social privileges,  but  was  enslaved  : it  no  longer  enjoyed  initiative and  freedom.  Its  members  acted  on  behalf  of  the  state  in  the capacity  of  servants,  who  closely  resembled  slaves.  The  new system  of  government  was  based  on  the  emperor  and  on  a new militarized  bureaucracy,  supported  by  the  army.  This  was the  last  phase  of  the  development  and  the  main  result  of  the long  years  of  military  anarchy.
+To  sum  up  what  has  been  said.  In  the  period  after
+Alexander  Severus  we  see  the  emperors  under  the  constant pressure  of  the  army  completing  the  process  begun  by  Septimius.  The  real  diarchy  of  the  age  of  the  enlightened monarchy,  the  diarchy  of  the  central  government  and  the self-government  of  the  cities,  came  to  an  end.  The  senatorial and  the  ancient  equestrian  classes,  which  represented  the municipal  bourgeoisie,  gradually  lost  their  social  and  political privileges  and  disappeared.  The  municipal  aristocracy  was still  employed  by  the  government  and  kept  some  of  its  social privileges,  but  was  enslaved  : it  no  longer  enjoyed  initiative and  freedom.  Its  members  acted  on  behalf  of  the  state  in  the capacity  of  servants,  who  closely  resembled  slaves.  The  new system  of  government  was  based  on  the  emperor  and  on  a new militarized  bureaucracy,  supported  by  the  army.  This  was the  last  phase  of  the  development  and  the  main  result  of  the long  years  of  military  anarchy.
 
 Was  this  development  the  ideal  of  the  emperors  of  the  third century  ? We  have  tried  to  show  that  the  policy  was  forced upon  Septimius  by  his  usurpation  of  power.  His  real  ideal was  the  enlightened  monarchy  of  the  Antonines.  As  often as  the  emperors  were  allowed  by  circumstances  to  show  their true  colours,  they  appeared  as  supporters  of  the  ancient ideology.  With  the  exception  of  Maximinus,  who  cordially hated  the  old  regime,  they  all  proceeded  reluctantly  and without  enthusiasm  on  the  path  which  led  through  the development  of  a militarized  bureaucracy  to  the  destruction of  the  ancient  foundations  of  the  Roman  Empire.  It  is evident  that  they  did  so  because  they  were  forced,  and  because they  saw  that  the  ideals  of  the  second  century  became  more and  more  a sorrowful  anachronism.  The  master  of  the  state was  the  army,  and  the  emperors  had  to  adjust  themselves and  the  structure  of  the  state  to  this  bitter  reality.  The  army showed  with  perfect  clearness  that  it  was  not  prepared  to tolerate  any  preponderance  of  the  old  privileged  classes,  and the  emperors  had  no  alternative  but  to  comply  with  its demand.  By  complying  gradually  and,  as  far  as  possible, without  excesses,  they  showed  a real  understanding  of  the situation  and  a real  patriotism.  Their  chief  aim  was,  not  the destruction  of  the  ancient  social  structure  and  the  establish-
 
@@ -6462,7 +6691,8 @@ completely  Romanized  and  absorbed  by  the  population.  Its Romanized  eleme
 
 XI
 
-THE  ROMAN  EMPIRE  DURING  THE  PERIOD OF  MILITARY  ANARCHY
+THE  ROMAN  EMPIRE  DURING  THE  PERIOD
+OF  MILITARY  ANARCHY
 
 We  possess  no  general  description  of  the  Roman  Empire in  the  third  century  comparable  to  that  of  Aelius  Aristides, but  the  misery  of  the  times  is  frequently  expressed  by  contemporaries and  is  reflected  in  all  the  documents  of  the  period.
 Any  one  who  reads  attentively  the  speech  Els  ^acrikea, which  has  been  repeatedly  quoted  in  the  preceding  chapter, and  compares  it  with  the  speeches  of  Dio  and  Pliny  on  the one  hand  and  of  Aristides  on  the  other,  will  realize  the  enormous difference  not  only  in  the  actual  conditions  but  also  in the  mood  of  the  population  as  a whole  and  of  the  highest classes  in  particular.  No  less  impressive  is  the  tone  of  the Latin  biographies  of  the  third-century  emperors,  as  contrasted with  those  of  the  second  century.  We  may  believe  that  these biographies  were  written  in  the  fourth  century  and  that  they reflect  the  interests  and  the  attitude  of  the  upper  classes  of Theodosius’  time,  but  we  cannot  deny  that  even  the  writer (or  the  writers)  of  the  fourth  century,  with  contemporary sources  before  them,  would  unconsciously  reflect  not  only their  own  feelings  but  also  those  which  they  found  in  their sources.
@@ -6533,7 +6763,8 @@ The  Empire  during  the  tAnarchy  419
 
 was  not  checked  even  by  the  reforms  of  Claudius  II  and Aureiian  (who  introduced  the  new  currency,  Ka.wQv  vofiurfia, as  it  was  called  in  Egypt),  though  these  reformers  definitely broke  with  the  ancient  practice  of  issuing  real  money,  with a real  commercial  value  corresponding  to  the  quantity  and purity  of  the  metal,  and  introduced  a new  system  of  fiduciary money,  which  had  almost  no  real  value  at  all  and  was  only accepted  and  circulated  because  of  its  recognition  by  the  state!"
 
-The  depreciation  of  money  was  closely  connected  with the  rise  in  the  prices  of  products  of  prime  necessity.  No statistics  are  available,  but  the  investigation  of  thousands  of papyri  shows  clearly,  at  least  for  Egypt,  how  ruinous  was  the rise  in  prices  in  the  third  century  and  how  unstable  they  were all  through  the  century,  and  especially  during  the  second  half of  it,  as  compared  with  the  relatively  stable  prices  of  the second  century.  It  is  sufficient  to  refer  the  reader  to  the  facts recently  produced  by  F.  Oertel,  who  intends  to  publish  in the  near  future  a full  survey  of  the  evidence  of  papyri  on  the .subject,  and  to  the  valuable,  though  incomplete,  lists  of A.  Segre.  But  one  or  two  examples  may  be  given  here.  The price  of  wheat  in  Egypt  was  surprisingly  steady  in  the  first  and second  centuries,  especially  in  the  second : it  amounted  to  7 or 8 drachmae  for  one  artaba.  In  the  difficult  times  at  the  end of  the  .second  century  it  was  18  to  20  drachmae,  almost a famine  price,  and  in  the  first  half  of  the  third  it  varied between  12  and  20  drachmae.  The  depreciation  of  money and  the  rise  in  prices  continued,  with  the  result  that  in  the time  of  Diocletian  one  artaba  cost  20  talents  or  120,000 drachmae.  Of  course  the  coins  were  now  fiduciary  currency, but  the  leap  is  amazing.  Unfortunately  we  have  no  data for  the  period  between  Gallienus  and  Diocletian.  A similar variation  occurred  in  the  rate  of  wages.  An  adult  male unskilled  workman  received  in  the  first  two  centuries  a.d. wages  amounting  to  4-6  obols  a day,  a sum  which  corresponded to  2-3  artahac  of  grain  a month  and  was  hardly  sufficient to  keep  a family  alive.  We  must  bear  in  mind,  however,  that we  can  hardly  presume  the  existence  of  a specific  wage-earning class  of  labourers  in  Egypt.  The  majority  of  wage-earners worked  occasionally  and  had  another  permanent  occupation (most  of  them  being  peasants) ; moreover,  women  and  children worked  along  with  the  men.  The  position  of  labour  in industry  is  almost  unknown.  In  the  first  half  of  the  third
+The  depreciation  of  money  was  closely  connected  with the  rise  in  the  prices  of  products  of  prime  necessity.  No statistics  are  available,  but  the  investigation  of  thousands  of papyri  shows  clearly,  at  least  for  Egypt,  how  ruinous  was  the rise  in  prices  in  the  third  century  and  how  unstable  they  were all  through  the  century,  and  especially  during  the  second  half of  it,  as  compared  with  the  relatively  stable  prices  of  the second  century.  It  is  sufficient  to  refer  the  reader  to  the  facts recently  produced  by  F.  Oertel,  who  intends  to  publish  in the  near  future  a full  survey  of  the  evidence  of  papyri  on  the .subject,  and  to  the  valuable,  though  incomplete,  lists  of A.  Segre.  But  one  or  two  examples  may  be  given  here.  The price  of  wheat  in  Egypt  was  surprisingly  steady  in  the  first  and second  centuries,  especially  in  the  second : it  amounted  to  7 or 8 drachmae  for  one  artaba.  In  the  difficult  times  at  the  end of  the  .second  century  it  was  18  to  20  drachmae,  almost a famine  price,  and  in  the  first  half  of  the  third  it  varied between  12  and  20  drachmae.  The  depreciation  of  money and  the  rise  in  prices  continued,  with  the  result  that  in  the time  of  Diocletian  one  artaba  cost  20  talents  or  120,000 drachmae.  Of  course  the  coins  were  now  fiduciary  currency, but  the  leap  is  amazing.  Unfortunately  we  have  no  data for  the  period  between  Gallienus  and  Diocletian.  A similar variation  occurred  in  the  rate  of  wages.  An  adult  male unskilled  workman  received  in  the  first  two  centuries  a.d. wages  amounting  to  4-6  obols  a day,  a sum  which  corresponded to  2-3  artahac  of  grain  a month  and  was  hardly  sufficient to  keep  a family  alive.  We  must  bear  in  mind,  however,  that we  can  hardly  presume  the  existence  of  a specific  wage-earning class  of  labourers  in  Egypt.  The  majority  of  wage-earners worked  occasionally  and  had  another  permanent  occupation
+(most  of  them  being  peasants) ; moreover,  women  and  children worked  along  with  the  men.  The  position  of  labour  in industry  is  almost  unknown.  In  the  first  half  of  the  third
 
 JE  0 . .
 
@@ -6561,7 +6792,8 @@ CHAP.
 
 422  The  Empire  during  the  jlnarchy
 
-to  the  other  Danubian  provinces.  Even  in  those  cities  which had  not  been  pillaged  and  destroyed  by  the  Goths  we  observe a rapid  and  disastrous  decay.  A good  example  is  Panticapaeum  in  the  Crimea,  which  was  in  vassalage  to  the  Goths from  the  middle  of  the  third  century.  The  city  was  not destroyed,  like  Oibia,  but  the  conditions  of  life,  as  revealed by  excavation  and  by  its  coinage,  changed  quite  suddenly  ; poverty  and  oppression  now  reigned  supreme.'*  In  Asia Minor  and  Syria  things  were  no  better.  While  the  advance of  the  Persians  was  arrested  by  the  dynasts  of  PalmjTa,  the cities  of  Asia  Minor  frequently  suffered  from  Gothic  invasions by  sea,  while  native  tribes,  like  the  Isaurians,  resumed  their old  habits  of  pillage  and  devastation  : Probus  indeed  was forced  to  carry  on  a regular  war  against  them.“  In  Syria  the energy  of  the  Palmyrenes  helped  the  country  only  for  a short time  : the  brilliant  victories  of  Aiirelian  over  Zenobia,  which restored  the  unity  of  the  Empire,  undermined  the  vital  forces of  this  flourishing  city,  which  never  recovered  from  his  blows.
+to  the  other  Danubian  provinces.  Even  in  those  cities  which had  not  been  pillaged  and  destroyed  by  the  Goths  we  observe a rapid  and  disastrous  decay.  A good  example  is  Panticapaeum  in  the  Crimea,  which  was  in  vassalage  to  the  Goths from  the  middle  of  the  third  century.  The  city  was  not destroyed,  like  Oibia,  but  the  conditions  of  life,  as  revealed by  excavation  and  by  its  coinage,  changed  quite  suddenly  ; poverty  and  oppression  now  reigned  supreme.'*  In  Asia
+Minor  and  Syria  things  were  no  better.  While  the  advance of  the  Persians  was  arrested  by  the  dynasts  of  PalmjTa,  the cities  of  Asia  Minor  frequently  suffered  from  Gothic  invasions by  sea,  while  native  tribes,  like  the  Isaurians,  resumed  their old  habits  of  pillage  and  devastation  : Probus  indeed  was forced  to  carry  on  a regular  war  against  them.“  In  Syria  the energy  of  the  Palmyrenes  helped  the  country  only  for  a short time  : the  brilliant  victories  of  Aiirelian  over  Zenobia,  which restored  the  unity  of  the  Empire,  undermined  the  vital  forces of  this  flourishing  city,  which  never  recovered  from  his  blows.
 Egypt  was  quieter  but  suffered  also  from  repeated  invasions of  the  Blemmyes,  especially  under  Probus.“  And,  finally, the  prosperous  land  of  Africa  experienced  serious  attacks  at the  hands  of  Libyan  and  Moorish  tribes.  The  insurrection of  253,  the  invasion  of  the  Bavares  and  of  the  Quinquegentanei with  the  help  of  Faraxen  in  258-60,  and  the  war  with  the Baquates  and  their  king  Nuffusis  followed  each  on  the  heels of  the  other.  Although  it  is  not  mentioned  by  our  literary sources,  the  last  was  important  enough  to  engage  the  attention of  the  Emperor  Probus,  who  probaWy  made  important  concessions to  Nuffusis.^^  There  is  no  doubt  that  the  condition of  Spain  was  equally  bad.  The  only  exception  seems  to  have been  Britain,  where  the  third  century  appears  to  have  been a time  of  peace  and  prosperity.^®
 
 Still  more  disastrous  were  the  constant  wars  between  the rival  emperors.  The  real  evil  was  not  the  loss  of  some thousands  of  lives  in  battle,  a loss  which  could  readily  be  made good,  but  the  utter  impossibility  of  establishing  under  such conditions  any  semblance  of  an  orderly  and  legal  administration. Every  pretender,  every  emperor,  needed  first  and  foremost money,  food,  clothes,  arms,  and  so  forth  for  his  army, and  no  one  had  either  the  time  or  the  desire  to  act  in  a legal manner  and  confine  himself  to  the  regular  income  of  the  state.
@@ -6601,7 +6833,8 @@ the  spread  of  malaria,  which  gradually  became  one  of  the most  terrible
 The  process  of  decline  could  not  be  arrested  by  such  de\dces  : the  productivity  of  the  Empire  steadily  fell,  and  the  government found  itself  forced  to  resort  with  increasing  energy  to violence  and  compulsion.®^
 
 Such  in  broad  outline  was  the  general  situation  of  the Empire.  If  we  proceed  to  seek  for  specific  evidence  about individual  provinces,  we  find  that  it  is  exceedingly  .scanty.
-Nevertheless  it  is  possible  to  draw  a more  detailed  picture at  least  of  Asia  Minor  and  Egypt.  In  Asia  Minor,  as  well  as in  Syria,  one  of  the  leading  features  of  life  was  the  gradual reversion  to  the  feudal  system.  ■ We  have  already  described how  the  local  dynasts  of  Palmyra  became  for  a while  rulers  of the  Eastern  part  of  the  Empire,  and  we  have  spoken  of  the revival  of  the  dynasty  of  the  Sampsigerami  in  Emesa.®®  The so-called  revolt  of  the  Isaurians  in  Asia  Minor  is  another symptom  of  the  same  tendency  towards  the  formation  of almost  independent  states  within  the  Empire.®®  Still  more characteristic  of  the  conditions  of  the  third  century  is  an inscription  of  Termessus  in  Lycia  belonging  to  the  time  of Valerian  (a.d.  253).  Here  a man  with  a good  Roman  name, Valerius  Statilius  Castus,  appears  with  the  strange  title KpdricrTOv  SejSaoTiSy,  that  is,  egfCgius  socius Augustomm.  He  is  commander  of  the  local  detachments  of soldiers,  no  doubt  a local  militia,  and  he  is  praised  for  having established  peace  on  land  and  sea.  He  took  an  active  part  in the  life  of  the  city,  though  he  did  not  reside  in  it,  and  showed his  respect  and  loyalty  to  the  emperors.  It  is  evident  that  we
+Nevertheless  it  is  possible  to  draw  a more  detailed  picture at  least  of  Asia  Minor  and  Egypt.  In  Asia  Minor,  as  well  as in  Syria,  one  of  the  leading  features  of  life  was  the  gradual reversion  to  the  feudal  system.  ■ We  have  already  described how  the  local  dynasts  of  Palmyra  became  for  a while  rulers  of the  Eastern  part  of  the  Empire,  and  we  have  spoken  of  the revival  of  the  dynasty  of  the  Sampsigerami  in  Emesa.®®  The so-called  revolt  of  the  Isaurians  in  Asia  Minor  is  another symptom  of  the  same  tendency  towards  the  formation  of almost  independent  states  within  the  Empire.®®  Still  more characteristic  of  the  conditions  of  the  third  century  is  an inscription  of  Termessus  in  Lycia  belonging  to  the  time  of Valerian  (a.d.  253).  Here  a man  with  a good  Roman  name, Valerius  Statilius  Castus,  appears  with  the  strange  title KpdricrTOv  SejSaoTiSy,  that  is,  egfCgius  socius
+Augustomm.  He  is  commander  of  the  local  detachments  of soldiers,  no  doubt  a local  militia,  and  he  is  praised  for  having established  peace  on  land  and  sea.  He  took  an  active  part  in the  life  of  the  city,  though  he  did  not  reside  in  it,  and  showed his  respect  and  loyalty  to  the  emperors.  It  is  evident  that  we
 
 CHAP.
 
@@ -6610,12 +6843,14 @@ CHAP.
 have  here,  as  at  Palmyra  and  Emesa,  an  instance  of  the  selfdefence  of  a Roman  province  against  marauding  bands  of Persians  and  against  pirates,  who  were  natives  as  well  as  (loths.
 Here,  too,  it  takes  the  form  of  the  establishment  of  an  almost independent  vassal  state  under  the  leadership  of  a strong  man, who  was  probably  a descendant  of  a local  Romanized  noble family  of  former  dynasts  of  the  land.'^'*  A good  parallel  to these"  Lycians  and  Syrians  is  furnished  by  the  usurper  Proculus,  a man  of  Ligurian  origin  and  one  of  the  chiefs  of  the tribe  of  Ingauni  (modem  Albenga  near  Genoa),  who  specialized in  robbery,  became  rich  and  influential,  formed  a little army  of  2,000  men,  and  with  its  help  aspired  to  the  throne  of the  Roman  Empire.^“
 
-Another  side  of  life  in  Asia  Minor  is  illustrated  by  a wellknown  document  recording  a petition  made  by  a certain Aurelius  Eclectus  in  the  name  of  a group  of  imperial  tenants, and  presented  to  the  Emperor  Philip  through  an  intermediary named  Didymus,  who  was  a member  of  tlie  military  police {fnmmitarius)  of  high  rank  {centenarius).  The  peasants’ complaint  is  as  follows  :
+Another  side  of  life  in  Asia  Minor  is  illustrated  by  a wellknown  document  recording  a petition  made  by  a certain
+Aurelius  Eclectus  in  the  name  of  a group  of  imperial  tenants, and  presented  to  the  Emperor  Philip  through  an  intermediary named  Didymus,  who  was  a member  of  tlie  military  police {fnmmitarius)  of  high  rank  {centenarius).  The  peasants’ complaint  is  as  follows  :
 
 ‘ While  in  the  most  happy  times  of  your  rule,  most  pious  and  most blessed  of  all  kings  that  ever  have  been,  all  other  men  live  a peaceful and  undisturbed  life,  since  wickedness  and  exactions  have  wholly ceased,  we  alone  are  suffering  misfortunes  out  of  keeping  with  your  most happy  times.  We,  therefore,  forward  to  you  the  foUowdng  petition.
 We  are  your  estate,  most  holy  emperors,  a whole  community,  and as  such  we  appeal  and  make  supplication  to  your  majesty.  We  are most  atrociously  oppressed  and  squeezed  by  those  whose  duty  it  is to  protect  the  people.  ...  These  men — officers,  soldiers,  city  notables holding  authority  (magistrates),  and  your  subordinate  agents—  . . . come  to  our  village  and  take  us  away  from  our  work  and  requisition our  plough-oxen,  exacting  from  us  what  is  not  due  to  them,  so  that w'e  are  suffering  no  ordinary  injustice  and  extortion.’
 
-We  see  that  conditions,  far  from  improving  since  the  time of  Septimius,  have  become  much  worse.  The  peasants  of Arague  may  praise  the  happy  time  of  Philip’s  reign,  but  their own  situation  is  no  better  than  it  was.  As  a matter  of  fact, the  chief  offenders  are  the  same  as  under  Septimius,  and  so are  the  methods  of  oppression.  A contemporary  and  almost identical  petition  to  Gordian  III  (a.  d.  238),  presented  to  the emperor  by  a soldier  named  Pyrrhus  and  supplemented  by a statement  of  a lawyer  (?),  Diogenes  of  Tyre  {defensor  of  the village  ?),  depicts  almost  the  same  conditions  as  prevailing  in
+We  see  that  conditions,  far  from  improving  since  the  time of  Septimius,  have  become  much  worse.  The  peasants  of
+Arague  may  praise  the  happy  time  of  Philip’s  reign,  but  their own  situation  is  no  better  than  it  was.  As  a matter  of  fact, the  chief  offenders  are  the  same  as  under  Septimius,  and  so are  the  methods  of  oppression.  A contemporary  and  almost identical  petition  to  Gordian  III  (a.  d.  238),  presented  to  the emperor  by  a soldier  named  Pyrrhus  and  supplemented  by a statement  of  a lawyer  (?),  Diogenes  of  Tyre  {defensor  of  the village  ?),  depicts  almost  the  same  conditions  as  prevailing  in
 
 XI
 
@@ -6625,7 +6860,8 @@ Skaptopare,  a Thracian  village  in  the  territory  of  Pautalia.
 The  petitioners  are  not  tenants  of  the  emperor,  but  owners  of land  and  houses  (otKoSecrTroTat).  Their  grievance  is,  again,  the exactions  and  extortions  of  soldiers,  minor  agents  of  the emperors,  and  other  people.  The  village  had  the  misfortune to  be  situated  near  a health  resort  and  near  an  important market-place  with  a great  seasonal  fair.  Under  normal conditions  that  would  have  been  a blessing,  and  so  it  had  been for  a long  time,  but  in  the  third  century  it  became  a real  plague for  the  villagers.  The  numerous  visitors  to  the  health  resort and  the  fair,  and  other  travellers,  used  the  village  as  a suitable resting-place  on  their  Joumey  and  as  a source  of  supplies.
 They  demanded  quarters  and  food  without  payment,  and gradually  reduced  the  place  to  such  poverty  and  misery  that the  number  of  its  inhabitants  steadily  decreased.  The  villagers beg  for  help,  failing  which  they  threaten  to  flee  from  their ancestral  homes,  thus  depriving  the  imperial  treasury  of  their payments  and  other  services.^’
 
-We  pass  to  Eg5rpt.  Papyri  of  the  time  after  Alexander Severus  are  not  very  frequent,  compared  with  those  of  the second  century  and  the  first  thirty  years  of  the  third.  Yet they  give  a very  good,  though  incomplete,  picture  of  conditions in  the  third  century.  An  excellent  bird’s-eye  view  of  the chief  preoccupations  of  average  residents  of  different  classes in  Egypt  is  furnished  by  a list  of  questions  addressed  to  an Oracle.  They  were  probably  typical  of  the  questions  which  were commonly  asked,  and  so  they  were  catalogued  by  some  one who  either  wanted  to  ask  some  of  them  or  more  likely  had  to answer  them.  Some  of  them  are  of  a neutral  character,  like the  questions  commonly  asked  in  the  second  century,  ‘ Shall I marry  ? ’ or  ‘ Is  the  prospect  of  doing  business  good  ? ' But  of  the  twenty-one  questions  preserved  in  the  papyrus eight  at  least  are  peculiar  to  this  particular  time  (the  end  of the  third  century),  and  reflect  its  special  interests.  ‘ Shall  I be sold  up  ? ’ is  an  inquiry  which  clearly  refers  to  confiscation of  property.  The  same  question  is  put  in  a different  form,
+We  pass  to  Eg5rpt.  Papyri  of  the  time  after  Alexander
+Severus  are  not  very  frequent,  compared  with  those  of  the second  century  and  the  first  thirty  years  of  the  third.  Yet they  give  a very  good,  though  incomplete,  picture  of  conditions in  the  third  century.  An  excellent  bird’s-eye  view  of  the chief  preoccupations  of  average  residents  of  different  classes in  Egypt  is  furnished  by  a list  of  questions  addressed  to  an Oracle.  They  were  probably  typical  of  the  questions  which  were commonly  asked,  and  so  they  were  catalogued  by  some  one who  either  wanted  to  ask  some  of  them  or  more  likely  had  to answer  them.  Some  of  them  are  of  a neutral  character,  like the  questions  commonly  asked  in  the  second  century,  ‘ Shall I marry  ? ’ or  ‘ Is  the  prospect  of  doing  business  good  ? ' But  of  the  twenty-one  questions  preserved  in  the  papyrus eight  at  least  are  peculiar  to  this  particular  time  (the  end  of the  third  century),  and  reflect  its  special  interests.  ‘ Shall  I be sold  up  ? ’ is  an  inquiry  which  clearly  refers  to  confiscation of  property.  The  same  question  is  put  in  a different  form,
 
 ‘ Is  my  property  to  be  sold  by  auction  ? ’ Other  typical questions  are  : ‘ Am  I to  become  a beggar  ? ’ ‘ Shall  I take to  flight  ? ’ ‘ Shall  I become  an  envoy  ? ’ ‘ Am  I to  become a member  of  the  municipal  council  ? ’ * Shall  my  flight  come to  an  end  ? ’ ‘ Shall  I receive  my  salary  ? ’ and  so  on.^  One sees  what  were  the  great  perils  that  threatened  a man’s
 
@@ -6845,9 +7081,11 @@ XII
 
 V
 
-THE  ORIENTAL  DESPOTISM  AND  THE  PROBLEM OF  THE  DECAY  OF  ANCIENT  CIVILIZATION
+THE  ORIENTAL  DESPOTISM  AND  THE  PROBLEM
+OF  THE  DECAY  OF  ANCIENT  CIVILIZATION
 
-At  the  end  of  the  third  century,  after  a bloody  and  cruel civil  and  social  war  which  had  lasted  for  scores  of  years,  the general  situation  was  very  similar  to  what  it  had  been  at  the end  of  the  civil  war  of  the  first  century  b.  c.  The  people, including  a large  part  of  the  soldiers,  were  wearied  and  disgusted and  craved  for  peace  and  order ; the  fighting  temper of  large  groups  of  the  population  had  passed  away  and  everyone was  ready  to  accept,  or  to  submit  to,  any  conditions  that should  guarantee  the  security  of  life  and  the  possibility  of resuming  daily  work  without  the  daily  apprehension  of  a new convulsion,  a new  wave  of  war  and  destruction.  But  the Roman  Empire  of  the  third  century  a.  d.  was  very  different from  the  Roman  Empire  of  the  first  century  b.  c.  The  civil war  of  the  first  century  was  ultimately  a fight  against  the domination  of  a small  group  of  families,  and  an  attempt  to remodel  the  structure  of  the  state  in  accordance  with  the changed  conditions  of  its  life,  to  adapt  the  constitution  of  the city-state  of  Rome  to  the  needs  of  the  Roman  Empire.  After  a period  of  transition,  inaugurated  by  the  .reforms  of  Augustus — a period  when  the  struggle  against  the  old  senatorial  class, representing  the  ancient  ruling  families  of  Rome,  was  brought to  a close  and  the  new  structure  of  the  state  was  gradually consolidated  and  accepted  by  the  population  (as  was  shown in  the  crisis  of  69) — the  constitutional  Empire  of  Rome,  based on  the  cities  and  on  the  city  bourgeoisie,  enjoyed  a period  of calm  and  of  peaceful  development.  The  civil  war  and  its sequel,  the  military  tyranny,  did  not  affect  the  most  vital forces  of  the  Empire  and  of  the  ancient  world  in  general.  It left  intact  the  most  important  institution  of  the  ancient  world, with  which  ancient  civilization  stood  and  fell — the  city-state.
+At  the  end  of  the  third  century,  after  a bloody  and  cruel civil  and  social  war  which  had  lasted  for  scores  of  years,  the general  situation  was  very  similar  to  what  it  had  been  at  the end  of  the  civil  war  of  the  first  century  b.  c.  The  people, including  a large  part  of  the  soldiers,  were  wearied  and  disgusted and  craved  for  peace  and  order ; the  fighting  temper of  large  groups  of  the  population  had  passed  away  and  everyone was  ready  to  accept,  or  to  submit  to,  any  conditions  that should  guarantee  the  security  of  life  and  the  possibility  of resuming  daily  work  without  the  daily  apprehension  of  a new convulsion,  a new  wave  of  war  and  destruction.  But  the
+Roman  Empire  of  the  third  century  a.  d.  was  very  different from  the  Roman  Empire  of  the  first  century  b.  c.  The  civil war  of  the  first  century  was  ultimately  a fight  against  the domination  of  a small  group  of  families,  and  an  attempt  to remodel  the  structure  of  the  state  in  accordance  with  the changed  conditions  of  its  life,  to  adapt  the  constitution  of  the city-state  of  Rome  to  the  needs  of  the  Roman  Empire.  After  a period  of  transition,  inaugurated  by  the  .reforms  of  Augustus — a period  when  the  struggle  against  the  old  senatorial  class, representing  the  ancient  ruling  families  of  Rome,  was  brought to  a close  and  the  new  structure  of  the  state  was  gradually consolidated  and  accepted  by  the  population  (as  was  shown in  the  crisis  of  69) — the  constitutional  Empire  of  Rome,  based on  the  cities  and  on  the  city  bourgeoisie,  enjoyed  a period  of calm  and  of  peaceful  development.  The  civil  war  and  its sequel,  the  military  tyranny,  did  not  affect  the  most  vital forces  of  the  Empire  and  of  the  ancient  world  in  general.  It left  intact  the  most  important  institution  of  the  ancient  world, with  which  ancient  civilization  stood  and  fell — the  city-state.
 It  seemed  as  if,  after  long  efforts,  a constitutional  arrangement had  been  found  by  which  the  city-state  was  made  the  basis  of  a
 
 2354-2  G g
@@ -6951,7 +7189,8 @@ I*
 
 XU  The  Oriental  ‘Despotism  457
 
-Empire.  It  now  resembled  the  Persian  monarchy  of  the Sassanidae  and  its  predecessors  in  the  East,  the  Oriental monarchies  of  Babylonia,  Assyria,  Egypt,  and  the  rest.  It was  based  at  once  on  force  and  compulsion  and  on  religion.
+Empire.  It  now  resembled  the  Persian  monarchy  of  the
+Sassanidae  and  its  predecessors  in  the  East,  the  Oriental monarchies  of  Babylonia,  Assyria,  Egypt,  and  the  rest.  It was  based  at  once  on  force  and  compulsion  and  on  religion.
 Individual  emperors  might  fall  victims  to  military  conspiracies and  court-plots.  The  imperial  power  was  eternal like  the  church,  which  supported  it,  and  it  was  a world-power as  the  church  was  a world-church.  The  work  of  simplification was  thus  accomplished  and  the  new  supreme  power  was acceptable  at  least  to  that  part  of  the  population  which  was prepared  resolutely  to  reject  any  other  solution.  Gradually the  Christian  minority  became,  with  the  help  of  the  state, a strong  majority  and  imposed  itself  on  those  who  never  were able  nor  prepared  to  fight  and  to  make  sacrifices  for  their religious  creed.  Even  to  them  Christianity  brought  in  the main  a satisfactory  solution  of  their  religious  aspirations.'^
 
 I Second  in  importance  to  the  question  of  the  imperial  power, and  intimately  connected  with  it,  wa^  the  problem  of  the reorganization  of  the  imperial  army\  Our  last  chapter showed  how  critical  this  problem  was  for  the  Empire.  In view  of  the  grave  foreign  wars  and  the  repeated  inroads  of  the tribes  bordering  on  the  Empire,  the  army  had  to  be  increased in  numbers  and  its  discipline  and  technique  maintained  at  the level  reached  under  Trajan,  Hadrian,  and  M.  Aurelius.  On the  other  hand,  an  army  levied,  as  the  existing  army  was,  by conscription  from  the  ranks  of  the  peasants — a militia  composed of  the  poorer  peasants  with  a long  term  of  service — was  an instrument  both  inefficient  and  dangerous.  The  only  way  out of  this  difficulty  was  to  return  to  the  more  primitive  and simpler  military  system  of  the  Hellenistic  and  the  Oriental monarchies.  1
@@ -7214,7 +7453,8 @@ of  the  Empire,  the  fields  and  gardens  began  to  yield  the  same harvest
 (3)1  The  rapid  progress  of  medicine  and  td'  ])iologica! .science  has  had  its  influence  on  the  problem  of  the  deca\'  (jf ancient  civilization.  A biological  solution  has  been  often suggested,  and  the  theories  of  degeneration  and  race-suicidt* have  been  applied  to  the  ancient  world.  The  biological  theoiy supplies  us  with  an  apparently  exhaustive  explanation  of the  decline  of  the  assimilative  forces  of  the  civilized  upper
 classes.  | |They  gradually  degenerated  and  had  not  the  power
 to  assimilate  the  lower  classes  but  were  absorbed  by  them.
-According  to  Seeck,*®  the  cause  of  their  degeneration  and  of their  numerical  decline  was  the  ‘ extermination  of  tlie  best  * b}' foreign  and  civil  wars.  Others,  like  Tenney  Frank,’"  think  of the  contamination  of  higher  races  by  an  admixture  of  the blood  of  inferior  races.  Others,  again,  regard  degeneration as  a natural  process  common  to  all  civilized  communities  : the  best  are  neither  exterminated  nor  contaminated,  but  they commit  systematic  suicide  by  not  reproducing  and  by  letting the  inferior  type  of  mankind  breed  freely.”  I am  not  competent to  sit  in  judgement  on  the  problem  of  degeneratit>n from  the  biological  and  physiological  point  of  view.  From the  historical  point  of  view,  I v'enture  to  remark  against Seeck  that  in  wars  and  revolutions  it  is  not  only  the  best that  are  exterminated.  On  the  other  hand,  revolutions  do not  always  prevent  the  succeeding  period  from  being  a period of  great  bloom.  Against  Frank  I may  suggest  that  I see  no criterion  for  distinguishing  between  inferior  and  superior races.  Why  are  the  Greek  and  Latin  races  considered  the only  superior  races  in  the  Roman  Empire  ? Some  of  the  races which  ‘ contaminated  ’ the  ruling  races,  for  instance,  the pre-Indo-European  and  pre-Semitic  race  or  races  of  the Mediterranean,  had  created  great  civilizations  in  the  past (the  Egyptian,  the  Minoan,  the  Iberian,  the  Etruscan,  the civilizations  of  Asia  Minor),  and  the  same  is  true  of  the  Semitic
+According  to  Seeck,*®  the  cause  of  their  degeneration  and  of their  numerical  decline  was  the  ‘ extermination  of  tlie  best  * b}' foreign  and  civil  wars.  Others,  like  Tenney  Frank,’"  think  of the  contamination  of  higher  races  by  an  admixture  of  the blood  of  inferior  races.  Others,  again,  regard  degeneration as  a natural  process  common  to  all  civilized  communities  : the  best  are  neither  exterminated  nor  contaminated,  but  they commit  systematic  suicide  by  not  reproducing  and  by  letting the  inferior  type  of  mankind  breed  freely.”  I am  not  competent to  sit  in  judgement  on  the  problem  of  degeneratit>n from  the  biological  and  physiological  point  of  view.  From the  historical  point  of  view,  I v'enture  to  remark  against Seeck  that  in  wars  and  revolutions  it  is  not  only  the  best that  are  exterminated.  On  the  other  hand,  revolutions  do not  always  prevent  the  succeeding  period  from  being  a period of  great  bloom.  Against  Frank  I may  suggest  that  I see  no criterion  for  distinguishing  between  inferior  and  superior races.  Why  are  the  Greek  and  Latin  races  considered  the only  superior  races  in  the  Roman  Empire  ? Some  of  the  races which  ‘ contaminated  ’ the  ruling  races,  for  instance,  the pre-Indo-European  and  pre-Semitic  race  or  races  of  the
+Mediterranean,  had  created  great  civilizations  in  the  past (the  Egyptian,  the  Minoan,  the  Iberian,  the  Etruscan,  the civilizations  of  Asia  Minor),  and  the  same  is  true  of  the  Semitic
 
 1;
 
@@ -8224,7 +8464,8 @@ Mm2
 
 S3^  ^ ^otes:  Chapter  V
 
-Ko^urjp  Km  dK(i))iVTOp  dix(porfpots  rrjv  dir oKavaiP  t<T€or0au  Cp*  Aristid.,  ccs?  'Pct)jUJ7i/  (26  K, 14  D),  12:  ixrdriras  Bh  (S  Ba^vXanvlovs  Kot  rovs  €k  rrjs  irremmi  ^ap^dpav  Kmrpov^  wokv
+Ko^urjp  Km  dK(i))iVTOp  dix(porfpots  rrjv  dir oKavaiP  t<T€or0au  Cp*  Aristid.,  ccs?  'Pct)jUJ7i/  (26  K,
+14  D),  12:  ixrdriras  Bh  (S  Ba^vXanvlovs  Kot  rovs  €k  rrjs  irremmi  ^ap^dpav  Kmrpov^  wokv
 TrXetow  re  khI  paov  €l(ra(f>tKvovp€Vovs  ff  el  eic  Na|ov  ^ Kudwi;  *ABr}mC  eB€i  Karapm  rmp
 
 eVe£  « (j>€poPTas,  * It  is  worthy  of  note  that  Palmyra  was  never  practically  a Roman provincial  city,  not  even  after  Hadrian  and  L.  Verus,  nor  indeed  even  after Septimms  Severus^  when  it  received  the  title  of  a colony  (cp.  the  Capitol  on  the coins  of  Panticapaeum).  It  always  had  a good  deal  of  autonomy.  Like  the kingdom  of  Bosporus,  the  city  with  her  territory  was  rather  a vassal  state  of the  Empire,  The  Roman  state,  however,  included  the  city  of  Palmyra  in  the sphere  of  its  military  protection,  as  it  had  included  the  Crimea  and  the  territory of  the  city  of  Chersonesus,  though  the  garrison  of  the  city  and  of  the  fortresses which  defended  the  territory  of  the  city  against  the  Parthians—unlike  the troops  which  defended  the  Crimea—consisted  (as  in  the  kingdom  of  Bosporus) of  auxiliaries  recruited  in  the  city  and  in  the  Palmyrene  territory.  These  detachments of  course  belonged,  especially  after  Septimius  Severiis,  to  the  Roman army  and  were  commanded  by  Roman  officers  (the  commander  of  the  Roman garrison  was  probably  the  6 cV  IlaX/xupoi?  reraypevos  mentioned  in  the  tariff  of Palmyra),  but  they  jealously  kept  their  national  character  and  their  national religious  beliefs,  see  the  frescoes  of  Salihiyeh  discovered  by  Breasted  and  Cumont (quoted  in  Ch.  Ill,  note  15).  It  is  probable  that  the  city  paid  tribute  to  Rome,  as is  shown  by  the  part  played  by  Roman  procurators  in  the  organization  of  the  taxation of  Palmyra,  especially  the  customs-duties:  see  my  discussion  in  GeschicMe  der Staaispacht,  p.  405  ff.  ; O.  Hirschfeld,  K,  Verwalfungsb.,  p.  90,  note  i.  It  is  very likely  that  the  tribute  consisted  of  part  of  the  customs-duties,  and  was  used for  the  maintenance  of  the  garrisons  of  the  city  and  of  the  fortresses  in  her territory.  Similar  conditions  prevailed  in  Chersonesus  in  the  Crimea  under M.  Aurelius  and  Commodus,  as  is  proved  by  the  interesting  series  of  documents published  by  the  city  of  Chersonesus,  C/i..,  iii,  13750 ; B.  Latyshev,  Inscr,  orae sept.  Ponti  Euxini,  vol.  i,  ed.  2, 404 ; cp.  my  article  in  Bull,  of  the  Arch,  Commission^ vol.  60,  p.  63  ff'.  (in  Russian).  The  soldiers  who  were  stationed  in  the  Crimea and  had  their  head-quarters  at  Chersonesus  participated  in  the  collection  of  the rcAos  TToppiKov  (veciigal  lenocinii)  and  probably  received  part  of  the  revenue  of this  tax,  the  other  part  being  retained  by  the  city.  On  the  trade  with  Arabia through  Bostra  and  Petra  and  the  cities  of  the  East-Jordan  land,  which  were all  enormously  enriched  by  it  after  the  annexation  of  Arabia  Petraea  by  Trajan, see  H.  Guthe,  ‘Die  griechisch-romischen  Stadte  des  Ostjordanlandes,’  in  Das Land  der  Bibel,  voL  li,  5,  1918,  p.  36  ff. ; cp.  H.  Tiersch,  An  den  Rdndern  des romischen  Reiches^  p.  29  ff. ; M.  P.  Charlesworth,  1. 1.,  p.  53  f.
@@ -8422,7 +8663,8 @@ On  the  collegia  temiiorum  see  the  works  quoted  in  note  22;  cp.  F.  F
 
 etd'aprlsent^\g2.^,g,N]^‘
 
-VI.  The  Roman  Empire  under  the  Flavians  and  the  Antonines.  The  City  and  the  Country  in  Italy  and  in  the European  Provinces  of  Rome.
+VI.  The  Roman  Empire  under  the  Flavians  and  the  Antonines.  The  City  and  the  Country  in  Italy  and  in  the
+European  Provinces  of  Rome.
 
 ^ Persistence  of  the  native  languages  in  Asia  Minor:  K.  Holl,  ‘ Das  Fortleben der  Volkssprachen  in  Kleinasien  in  nachchristlicher  Zeit,’  in  Hermes,  43  (1908), p.  24off. ; W.  M.  Ramsay,  in  Jahresh.,  1905,  p.  79  ff.,  W.  M.  Calder,  iny.  ri.  S,,  31, p.  161  if.  (Phrygia);  J.  G.  C.  Anderson  in  /.  //.  5.,  19  (1899),  p.  314 Sir  W.  M.  Ramsay,  Hist  Comm,  to  Galatians,  1900,  p.  147  ff.,  F.  Staehelin,  Gesch, kkinas,  Galater,  1907,  p.  104  (Galatia) ; F.  Cumont  in  Anatolian  Studies,  &c.,  i,  p.  115, note  1 (Armenia) ; in  Celtic  lands : F.  Haverfleld,  Romanimiton  of  Roman  Britain, ed.  4,  p.  18;  F.  Cumont,  Comment  la  Belgique  fut  romanisie,  p.  95;  C.  Juilian, Histoire  de  la  Gaule,  vol.  iii,  p.  521 ; in  the  Illyrian  regions : C.  Patsch,  ‘ Historische Wanderungen  im  Karst  und  an  der  Adria.  1.  Herzegowina  einst  und  jetzt,'  in Osten  und  Orient,  Zw.  R.,  vol.  i,  1922,  Wien,  p.  95  (Hieronymus,  Comment,  vii in  Isaiam,  19,  292) ; in  Africa:  W.  I.  Snellmann,  De  interpretibus Romanorum,  &c., 1914,  vol.  i,  p.  47  ff  (on  Apuleius,  Septimius  Severus,  and  Augustinus),  cp.  p.  50 ; vol,  ii,  pp.  io3,  no,  112,  1 13,  119,  120,  129,  140,  cp.  A.  Schulten,  Das  romische Africa,  pp.  12,  25  ff , 98 ; S.  Gsell,  Khamissa,  1914)  P-  3X  ff ; and  Ch.  V,  note  55.
 The  persistence  of  Syrian  and  Arabic  in  the  Near  East  and  of  the  native  language in  Egypt  is  proved  by  the  well-known  Syrian,  Arabian,  and  Coptic  renaissance as  soon  as  the  Roman  domination  was  nearing  its  end  ; on  the  Coptic  renaissance see  L.  Wenger,  ‘Ueber  Papyri  und  Gesetzesrecht,'  in  Sitzb.  Munch.  Akad.,  1914, P-  17*
@@ -8818,7 +9060,8 @@ Notes:  Chapter  VI
 
 was  the  great  games,  and  they  were  supported  and  financed by  the  presidents and  members  of  the  council  (arwetpot)  of  the  Panhellenion.  It  is  noteworthy  that in  the  list  of  these  presidents  and  crvveBpfn  or  JIapeX'k7}pss  (compiled  by  Tod,  1.  L, p.  177)  the  leading  part  was  played  by  rich  men  from  Greece  Proper,  who probably  lived  mostly  on  the  income  from  their  lands.  It  seems  likely  that  the improvement  was  due,  at  least  in  part,  to  the  efforts  of  the  emperors  of  the  2nd cent.,  Trajan  and  especially  Hadrian,  see  Ch.  VIIL
 
-VII.  The  Roman  Empire  under  the  Flavians  and  the Antonines.  The  City  and  the  Country  in  the  Asiatic  and the  African  Provinces  of  Rome.
+VII.  The  Roman  Empire  under  the  Flavians  and  the
+Antonines.  The  City  and  the  Country  in  the  Asiatic  and the  African  Provinces  of  Rome.
 
 ' Studien  z.  Gesch.  d.  rom.  Kol,  1910,  p.  283  ff.  New  documents  and  valuable observations  bearing  on  the  social  and  economic  conditions  of  Lydia  in  imperial times  have  recently  been  contributed  byj.  Keil  and  A.  von  Premerstein,  ‘ Bericht tiber  eine  III.  Reise  in  Lydien/  in  Denkschr,  Wien.  Akad.,  57  (1914) ; cp.  the inscriptions  of  Lydia  in  /.  & R.  R.,  vol.  iv.
 
@@ -9248,7 +9491,9 @@ note  69)  and  were  called  coloniae  conlributacy  but  the  evidence  for  C
 
 of  the  Africans  in  their  own  country.  Carthage  is  now  the  capital^  overshadowing Rome.  ■ ■ ■
 
-' Pliny,  N.  M;  v.  r-30.  On  the  coloniae  luUm  in  Africa,  E.  Korneiiiann, ‘ Colonla/  in  Pauly- Wissowa.  On  the  colonies  in  Mauretania,  J.  Carcopino  In BuiL  arch,  du  Com*  d,  irm,  hisL,
+' Pliny,  N.  M;  v.  r-30.  On  the  coloniae  luUm  in  Africa,  E.  Korneiiiann,
+‘ Colonla/  in  Pauly- Wissowa.  On  the  colonies  in  Mauretania,  J.  Carcopino  In
+BuiL  arch,  du  Com*  d,  irm,  hisL,
 
 The  colony  of  Thiiburbo  founded  by  Augustus  existed  for  a time  side  by side  with  the  civitas'  of  natives.  The  civitas  was  granted  the  rights  of  a munkipium by  Hadrian.  Finally,  in  the  time  of  Commodus  the  two  bodies  coalesced  into onecolonia  Aurelia  Commoda  or  Julia  Aurelia  Commoda^  see  L.  Poinssot  in  C.  R* Acad,  Inscr.y  igi^,  p.  4ff, ; A.  Merlin,  Le  forum  de  Thuburbo  Majus^  1922,  p.  13.
 On  Carthage  see  W.  Barthel,  Zur  Geschichie  der  romischen  Siddte  in  Africa,  1904, p.  ipff.  On  Hadrumetum,  CIL,,  viii,  Suppl,  p.  2319.  On  Hippo,  ibid.,  25417, cp.  H.  Dessau  in  KHo,  8 (1908),  p.  457  if.  Note  that  both  Hadrumetum  and  Hippo were  not  cmtates  but  oppfda  libera,  and  yet  colonies  were  sent  to  these  places.
@@ -10500,9 +10745,12 @@ sLatov,  mravras  8]1«  fori  rav  VLaurapiav&v  ov  ra
 =ls  Km  oil  papa  t[i7I'  olSov  KaroiKovpres. .. .
 -e  lines,  below  which  the  stone  is  fractured.)
 
-■ new  suggestions  which  I have  introduced m the  new  reading  which  I have  suggested neniciriufn).  It  follows  exactly  the  facsimile The  title  cmknarius  applied  to  a.  frummtarms e 4th  cent,  it  is  commonly  applied  to  the mtes  in  rebus.  On  the  fmmmtani  see Kl.  Schr.,  pp.  588  and  59^  1 D-  yaglieri if.;  Fiebiger  in  Pauly-Wissowa,
+■ new  suggestions  which  I have  introduced m the  new  reading  which  I have  suggested neniciriufn).  It  follows  exactly  the  facsimile
+The  title  cmknarius  applied  to  a.  frummtarms e 4th  cent,  it  is  commonly  applied  to  the mtes  in  rebus.  On  the  fmmmtani  see
+Kl.  Schr.,  pp.  588  and  59^  1 D-  yaglieri if.;  Fiebiger  in  Pauly-Wissowa,
 
-J.  R.  S.,  13  (1923.  publ-  in  1925)1 and  Ch.  IX,  note  7-  On  the  agen/es O.  Hirschfeld,  ‘Die  agentes
+J.  R.  S.,  13  (1923.  publ-  in  1925)1 and  Ch.  IX,  note  7-  On  the  agen/es
+O.  Hirschfeld,  ‘Die  agentes
 
 libellllo  complcxi  est![s,  ad  procos.  misimi quereil[is  locus  sit],  ipaS!,  mv  ovBtv  o^J ffOT3t]!87Kf»’  '‘"7"
 
@@ -10512,9 +10760,12 @@ TvvAvta  8»[n<r]«'<(r[dm  Koi  ra  ripirepa  as  avrovs^  , .
 
 Kdi  avfaarara  yiypeaSat-  paroyam  yap]  [TV7X“f«>^«J'
 
-(There  follow  a few  remains  of  two  ir  — '-,,^0 In  this  short  note  I cannot  defend  t into  the  text,  but  a word  may  be  sail in  1.2:  mihitem)  mi{tenarmm) Jrun given  in  Anderson’s  second  article, is  new  for  the  3rd  cent,  a.d.,  but  u successors  of  the  frurneniorii.  the O.  Hirschfeld,  ‘ Sicherheitspolizei,  m in  de  Ruggiero,  Diz.  Epigr-^yn  {1903),  p.  221 v"i  (mi2),  p.  12^  ff.;  P.  K.  Baill  e Reynolds  in pp-h??  and  i83ff.;  cp.  Ch.  VIII,  note  lo,  1 in  rebus  and  the  title  cenienarms  applied  to ^hem^cp. in  rebus,’  in  Kl  Schr.,  p.  624  if,  especially  p.  626  ft.
+(There  follow  a few  remains  of  two  ir  — '-,,^0
+In  this  short  note  I cannot  defend  t into  the  text,  but  a word  may  be  sail in  1.2:  mihitem)  mi{tenarmm) Jrun given  in  Anderson’s  second  article, is  new  for  the  3rd  cent,  a.d.,  but  u successors  of  the  frurneniorii.  the
+O.  Hirschfeld,  ‘ Sicherheitspolizei,  m in  de  Ruggiero,  Diz.  Epigr-^yn  {1903),  p.  221 v"i  (mi2),  p.  12^  ff.;  P.  K.  Baill  e Reynolds  in pp-h??  and  i83ff.;  cp.  Ch.  VIII,  note  lo,  1 in  rebus  and  the  title  cenienarms  applied  to ^hem^cp. in  rebus,’  in  Kl  Schr.,  p.  624  if,  especially  p.  626  ft.
 
-Dittenberger,  Syll?,  no.  888;  CJL.,  iii,  ^^^3^ F.  Preisigke,  ‘^ie  Inschrift  von  Skaptopare  in  il lichen  Kanzlei  in  Rom,’  in  Schr.  d.  fViss.
+Dittenberger,  Syll?,  no.  888;  CJL.,  iii,  ^^^3^
+F.  Preisigke,  ‘^ie  Inschrift  von  Skaptopare  in  il lichen  Kanzlei  in  Rom,’  in  Schr.  d.  fViss.
 
 M.  RostovtzefF  in  J.  R-  S.,  8 (1918),  m 33>  • ^
 
@@ -10524,7 +10775,8 @@ D.  I ff.  In  the  early  4th  cent,  the  police  agents  r fhey  used  to  be
 
 W\s  inv.  s6.  I owe  a transcription  ot  the  text  to  ine
 5.  Laird  of  the  University  of  Wisconsin.  On  the  terri-
-. M.  Rostovtzeir,  A Large  Estate,  p.  i3h I P R k8  (a.d.  265/6)  from  Hermupolis  Ma^a,  col.  ii,
+. M.  Rostovtzeir,  A Large  Estate,  p.  i3h
+I P R k8  (a.d.  265/6)  from  Hermupolis  Ma^a,  col.  ii,
 
 ioviSbartvXM  -1  lr]«^  [•  •]  • «»7«T?  ">^.^17^::
 
@@ -10532,7 +10784,8 @@ cipiov  yepaov  rroWrjp  mi  ^pu[oj']  ; cp.  col.  Ill,  1.  4 .
 
 ZZaapep  airh  pjp  [KeipePOP  S]Xo..  h m l . • ] Km  axpr,<rrop elLknown  P.  Rain.,  fn  Mitteis,  Chre^->J-^ R 86  (a.  d.  330)  of  Hermupolis,  and  my  ^tMten
 
-the  defcriUn  ^one  p^t  of  the  estate  is  as  follows, Sras  eyei.  aimeKimP  X<PpioP  two  reXows  (apovpap)  , t7  , A/3  ,
+the  defcriUn  ^one  p^t  of  the  estate  is  as  follows,
+Sras  eyei.  aimeKimP  X<PpioP  two  reXows  (apovpap)  , t7  , A/3  ,
 ripL  (SpTvpa)  K Srrapra  pvpl  | .’v  X^P-f  T
 Zov  yei.n^op  eeiovpLp  pi,Xvnop,  SaoP  icr.P  apovprfiov  1 Km 7ZpIp)78  rtir  ^aaap  x^P'^op  mi  STrropop  rnp  ep  ajn-
 
@@ -10853,7 +11106,8 @@ Lucius  Verus  (L.  Ceionius  CommcMdus  Verus,  after  his  adoption L.  Aelius
 
 Aurelius  Verus  Augustus  . . . . , . 161-169
 
-Commodus  (Imp.  Caesar  L.  Aelius  or  L.  {or  M.)  Aurelius  Commodus Antoninus  Augustus). — Imp.  Caesar  M.  Aurelius Commodus  Antoninus  Augustus  .....  176-192
+Commodus  (Imp.  Caesar  L.  Aelius  or  L.  {or  M.)  Aurelius  Commodus Antoninus  Augustus). — Imp.  Caesar  M.  Aurelius
+Commodus  Antoninus  Augustus  .....  176-192
 
 Pertinax. — Imp.  Caesar  P.  Helvius  Pertinax  Augustus  . . 193
 
@@ -10938,7 +11192,8 @@ Galiienus. — Imp.  Caesar  P.  Licinius  Egnatius  Gallienus  Augustus
 Claudius  II,  Gothicus. — Imp.  Caesar  M.  Aurelius  Claudius
 Augustus  . . . . . . . . .
 
-Quintilius. — Imp.  Caesar  M.  Aurelius  Claudius  Quintillus Augustus  . . . . . . . » .
+Quintilius. — Imp.  Caesar  M.  Aurelius  Claudius  Quintillus
+Augustus  . . . . . . . » .
 
 Aurelian. — Imp.  Caesar  Domitius  Aurelianus  Augustus  .
 Tacitus.^ — Imp.  Caesar  M.  Claudius  Tacitus  Augustus
@@ -10952,11 +11207,13 @@ Augustus  . . . . . . .
 
 Diocletian. — Imp.  Caesar  C.  Aurelius  Valerius  Diocletianus Augustus  . . , . *
 
-Maximianus. — Imp.  Caesar  M.  Aurelius  Valerius  Maximianus Augustus
+Maximianus. — Imp.  Caesar  M.  Aurelius  Valerius  Maximianus
+Augustus
 
 Constantius  I. — Imp.  Caesar  M.  (or  C.)  Flavius  Valerius  Constantius  Augustus  . . . . ...
 
-Galerius. — Imp.  Caesar  C.  Galerius  Valerius  Maximianus Augustus
+Galerius. — Imp.  Caesar  C.  Galerius  Valerius  Maximianus
+Augustus
 
 Constantine  I. — Imp.  Caesar  Flavius  Valerius  Constantii^us Augustus  .........
 
@@ -11013,7 +11270,8 @@ Actium,  battle  of,  29,  39,  498.
 
 Actores,  440,  497,  563.
 
-Acts  of  Appianus,  522,  596 ; of  the Heathen  Martyrs,  112,  368, 519,  520.
+Acts  of  Appianus,  522,  596 ; of  the
+Heathen  Martyrs,  112,  368, 519,  520.
 
 Actuaria  (ship),  154.
 
@@ -11026,7 +11284,10 @@ Adlectiy  518.
 Administration,  imperial,  48,  78,  81,
 105,  118,  128,  149,  168;  176,  212,
 225,  269,  333,  344,  356,  395, 396, 409,
-410,  413,  420,  422,  437, 453,  459*  474* 591  ; corruption  of,  469  ; equestrianizing  of,  598  ; freedmen  in,  see Freedmen  ; militarization  of,  354, 395,  406-408 ; provincializing  of, 355  ; slaves  in,  94  ; source  of  new aristocracy,  175,  185  ; system  of,  79, 397,  403,  440,  441,  460  ; of  the  city of  Rome,  79,  80 ; municipal,  see City  and  Municipal ; provincial,  see Provinces.  See  also  Africa,  Carthage, and  Egypt,
+410,  413,  420,  422,  437, 453,  459*  474* 591  ; corruption  of,  469  ; equestrianizing  of,  598  ; freedmen  in,  see
+Freedmen  ; militarization  of,  354, 395,  406-408 ; provincializing  of, 355  ; slaves  in,  94  ; source  of  new aristocracy,  175,  185  ; system  of,  79, 397,  403,  440,  441,  460  ; of  the  city of  Rome,  79,  80 ; municipal,  see
+City  and  Municipal ; provincial,  see
+Provinces.  See  also  Africa,  Carthage, and  Egypt,
 
 Administrative  centres,  133  ; law,  543.
 
@@ -11053,7 +11314,9 @@ Aelia,  municipia,  319.
 
 Aelii,  557  ; Marcelli,  556.
 
-Aelius,  Aristides,  see  Aristides  ; Capitolinus,  see  Capitolinus;  Gallus,  53, 91  Geminius  Macedo,  T.,  560  ;
+Aelius,  Aristides,  see  Aristides  ; Capi-
+tolinus,  see  Capitolinus;  Gallus,  53,
+91  Geminius  Macedo,  T.,  560  ;
 Marcellus,  L.,  558  ; Marcianus,  603  ;
 Timininus,  L.,  292.
 
@@ -11092,7 +11355,8 @@ Etruria,  10  ; in  the  lireek  cities  on the  Black  Sea,  241  ; in  Illyria
 535  ; m Latiiini,  j i ; in  Xoricum,.
 296  : in  Palestine,  248  ; iii  Thrace,
 230.  See  aiso  Africa,  Asia  Minor,
-Britain,  Campania,  Carthage,  Dalmatia, E^ypt,  Caul,  Germany, Greece,  Siciiy,  and  Spain.
+Britain,  Campania,  Carthage,  Dalmatia, E^ypt,  Caul,  Germany,
+Greece,  Siciiy,  and  Spain.
 
 Agrii,  553.
 
@@ -11163,7 +11427,8 @@ Gentral,  66  ; Proconsidar is,  154,  272,  ;
 579.  591  ; South,  536.
 
 African  aristocracy,  185,  277,  291-293  ;
-army,  104,  398,  402,  444  ; castella, 379  ; coast,  275,  600 ; fleet,  288  ; corn  fieet,  347,  380,  595  ; lamps, 538,  539  : Latin,  544  ; legion,  285  ; mosaics,  276,  404,  476  ; villas,  see Villas.
+army,  104,  398,  402,  444  ; castella, 379  ; coast,  275,  600 ; fleet,  288  ; corn  fieet,  347,  380,  595  ; lamps, 538,  539  : Latin,  544  ; legion,  285  ; mosaics,  276,  404,  476  ; villas,  see
+Villas.
 
 Aga  Bey,  petition  of,  360,  364,  602.
 Agedincum  (Sens),  144^^  164,  206.
@@ -11171,10 +11436,12 @@ Agellius  Apollonides,  C.,  594.
 
 Agenks  in  rebus,  460,  623.
 
-Agents,  of  the  emperor,  42,  50,  81, 99,  see  Procurators ; police,  see Police.
+Agents,  of  the  emperor,  42,  50,  81, 99,  see  Procurators ; police,  see
+Police.
 
 Ager  Campanus,  493  ; censorius,  2yB  ;
-privatus  vectigalisque,  279  ; publims Populi  Romani,  194,  278,  508,  547,
+privatus  vectigalisque,  279  ; publims
+Populi  Romani,  194,  278,  508,  547,
 
 * 555  ; Romaniis,  14,  15.
 
@@ -11189,7 +11456,9 @@ big  concerns,  209,  211,  212,  290,  363, 549,  61 1 ; districts,  133  ; fac
 Agriculture,  491  ; capitalistic,  3,  14,
 19.  23,  30,  61,  63,  90,  93.  ^82,  183,
 187,  203,  209,  212,  213,  218,  277,
-296,  489  ; crisis,  453  r decay  of, 484,  485  ; divine  protectors  of,  224, 242  ; Hellenistic  patterns  of,  30  ; intensive,  215  ; labour  in,  see Labour ; markets  for,  see  Markets  ; progressive  forms  of,  550  ; scientific, 19,  61,  63,  90,  94,  182, 183,  186,  187^
+296,  489  ; crisis,  453  r decay  of, 484,  485  ; divine  protectors  of,  224, 242  ; Hellenistic  patterns  of,  30  ; intensive,  215  ; labour  in,  see
+Labour ; markets  for,  see  Markets  ;
+progressive  forms  of,  550  ; scientific, 19,  61,  63,  90,  94,  182, 183,  186,  187^
 190, 192,  203, 218,  277,  290,  296,  298,
 
 Index  of  Names  and  Subjects
@@ -11441,7 +11710,8 @@ Aristocracy,  Carthaginian,  492  ; equestrian ; Etruscan,  ii  ; imperial : con
 
 Index  of  Names  and  Subjects  639
 
-zation  by  Augustus,  40-43  ; Oriental charicter  of,’  617  ; of  peasants,  me Peasant^ ; permanent,  39  ; political role  of,  26-“28,  75,  84,  86,  127,  371  ; private,  31  ; professional,  25-27,  41, 42  ; provincial,  55,  75,  84,  85,  loi,
+zation  by  Augustus,  40-43  ; Oriental charicter  of,’  617  ; of  peasants,  me
+Peasant^ ; permanent,  39  ; political role  of,  26-“28,  75,  84,  86,  127,  371  ; private,  31  ; professional,  25-27,  41, 42  ; provincial,  55,  75,  84,  85,  loi,
 121,  124,  343,  348,  330,  331,  333,
 
 * 413,  414,  458,  598;  provinciaiiza-
@@ -11468,7 +11738,11 @@ supplies  for,  9,  17,  67,  95,  102,  138,
 625  ; Arabian,  351,  567,  617  ;
 
 Armenian,  557  ; Cappadocian,  557  ;
-German,  603  ; Illyrian,  351,  382  ; of Judaea,  624  ; Oriental,  586 ; Palmyrene, 532,  567  ; Thracian,  351  ; see also  Africa,  Britain,  Danube,  Egypt, Hellenistic,  Rhine,  and  Syria.
+German,  603  ; Illyrian,  351,  382  ; of
+Judaea,  624  ; Oriental,  586 ; Palmy-
+rene, 532,  567  ; Thracian,  351  ; see
+also  Africa,  Britain,  Danube,  Egypt,
+Hellenistic,  Rhine,  and  Syria.
 
 Arnea,  594.
 
@@ -11499,7 +11773,8 @@ Artemis,  temple  of,  541.
 
 Artisans,  36,  51,  72,  271,  478,  506,  515, 538  ; associations  of,  168,  432,  515  ; emigration  of,  229  ; enslavement  of, 264,  469,  470,  473  ; free,  19,  33,  47  ; influx  from  the  East,  21  ; local,  165, 166,  168,  203  ; slaves,  515  ; social
 
-I standing  of,  177,  265,  273,  286,  293, I 298,  535;  taxes  paid  by,  379,  466,
+I standing  of,  177,  265,  273,  286,  293,
+I 298,  535;  taxes  paid  by,  379,  466,
 
 * 469  ; village,  249,  255  ; working  for
 
@@ -11522,7 +11797,8 @@ agriculture  of,  139,  148,  189  ; bondage in,  466 ; cities  of,  7,  8,  ii,
 colonization  of,  35  ; commerce  of,
 67,  146,  157,  241,  495,  503,  536,  540  ;
 
-; discontent  in,  121 ; earthquakes  in, S9,  391,  503  ; economic  conditions in,  22,  187,  188,  236,  237,  239,  326, 426,  493,  512,  590;  fairs  in,  559  ; famines  in,  528  ; feudal  system  in, 425 ; Hellenistic  culture,  6 ; imperial estates  in,  199,  201,  357 ; industry  in,  73,  74,  161,  167-169, 506,  507,  539  ; invasions  of,  390, 391,  394,  411,  422;  languages  of, i 182,  299,  544  ; laws  in,  173  ; liturgies in,  336,  341,  342,  359,  374,  437  ; mines  in,  294-296  ; monuments  of, 143  ; natives  of,  in  Egypt,  261  ; policy  of  Hadrian  in,  322  ; pretenders in,  113,  423;  religion  in, 126,  238 ; road  system  in,  150 ; robbers  in,  620 ; ruin  of,  351  ; slaves  from,  21  ; class  war,  448  ; social  structure  of,  176,  185,  193,
+; discontent  in,  121 ; earthquakes  in,
+S9,  391,  503  ; economic  conditions in,  22,  187,  188,  236,  237,  239,  326, 426,  493,  512,  590;  fairs  in,  559  ; famines  in,  528  ; feudal  system  in, 425 ; Hellenistic  culture,  6 ; imperial estates  in,  199,  201,  357 ; industry  in,  73,  74,  161,  167-169, 506,  507,  539  ; invasions  of,  390, 391,  394,  411,  422;  languages  of, i 182,  299,  544  ; laws  in,  173  ; liturgies in,  336,  341,  342,  359,  374,  437  ; mines  in,  294-296  ; monuments  of, 143  ; natives  of,  in  Egypt,  261  ; policy  of  Hadrian  in,  322  ; pretenders in,  113,  423;  religion  in, 126,  238 ; road  system  in,  150 ; robbers  in,  620 ; ruin  of,  351  ; slaves  from,  21  ; class  war,  448  ; social  structure  of,  176,  185,  193,
 236,  237,  239,  297,  301,  351,  362,
 563,  594,  601,  627  ; urbanization  of, 51,  262,  319,  331  ; villages  in,  564, 589  ; wars  in,  8,  9,  489,  491 ; Province of,  8,  274,  360,  526,  540,  564, 597'i
 
@@ -11548,7 +11824,10 @@ lf$d€X  Numbs  uud  Subjicts
 
 Greeks  in  Egypt,  263  ; of  the  cross-  j roads,  517;  of  indiistnaiists,  379;  ;
 
-^ of  merchants,  Merchants  ; mm-  ^ ing,  295;  professional,  Profes-  ,• sional;  religions,  140,  286,  558;  of  ; shipowners,  see  Shipowners ; of  shopowners,  168,  178,  474;  of  trans-  . porters,  159 1 of  wwkmen,  see Workmen ; of  young  men,  see  : luvefies.  See  ulso  CoUegt<^»  Ck>rn-  ; panics,  and  Corporations.
+^ of  merchants,  Merchants  ; mm-  ^ ing,  295;  professional,  Profes-  ,• sional;  religions,  140,  286,  558;  of  ; shipowners,  see  Shipowners ; of  shopowners,  168,  178,  474;  of  trans-  . porters,  159 1 of  wwkmen,  see
+Workmen ; of  young  men,  see  :
+luvefies.  See  ulso  CoUegt<^»  Ck>rn-  ;
+panics,  and  Corporations.
 
 Assos,  126,  133.  i43»  527.  530.
 
@@ -11558,7 +11837,8 @@ Asturians,  201,
 
 Asturica,  132.
 
-Assyria,  173,  457- Atelia,  559.  ,
+Assyria,  173,  457-
+Atelia,  559.  ,
 
 Athena,  513  ; temple  of,  563.
 Athenaides,  577.  . , ,
@@ -11632,7 +11912,9 @@ inances,  55,  57,  79,  105*,  339,  542,
 ' X08,  174,  lySt  37^»  449.  dio  ; opposi:
 tion  to,  108  ; pacification,  30,  53,  56, loi,  463  ; popularity,  43  ; portrait,
 
-■ 46  ; power,  39,  77  ; private  fortune,  • 55 1 propaganda,  44 ; provincial policy.  4S-51,  82.  1 19,  195,  546:  in Africa,  280-282,  285,  286,  580  : in Egypt,  264-269,  271.  273.  57^*  572»
+■ 46  ; power,  39,  77  ; private  fortune,  • 55 1 propaganda,  44 ; provincial policy.  4S-51,  82.  1 19,  195,  546:  in
+Africa,  280-282,  285,  286,  580  : in
+Egypt,  264-269,  271.  273.  57^*  572»
 
 578  ; reforms,  38.  43,  95»  452*
 
@@ -11673,20 +11955,23 @@ Aurelius  Adelphius,  447  ; Claudianus .,434;  Eclectus,  426;  Heracleius,
 
 : 625,  626  ; Hermias,  435^  606,  626
 
-I Horion,  607  ; Serenus,  alias  Saraj pioHs,  440,  626,  627 ; Victor,  see I Victor.
+I Horion,  607  ; Serenus,  alias  Saraj pioHs,  440,  626,  627 ; Victor,  see
+I Victor.
 
 I Aureolus,  391.
 
 Aurifices,  representation  of,  96.
 Auroman,  250.
 
-Auvufft  covouaf'iunt  and  iivoHtcuM,  see Taxes.
+Auvufft  covouaf'iunt  and  iivoHtcuM,  see
+Taxes.
 
 Ausonius,  475,  485,  544*  ^^9*
 
 ' Auxiliary  regiments,  12 1, 201, 222, 247,
 
-I 287,  458  ; , numeri,  s^7  1 soldiei I 201,  228,  553  ; troops,  41,  43f  4
+I 287,  458  ; , numeri,  s^7  1 soldiei
+I 201,  228,  553  ; troops,  41,  43f  4
 
 641
 
@@ -11749,7 +12034,8 @@ Bankers,  37,  169,  170,  172,  186,  21 1, 323,  420,  540,  541,  590  ; repr
 
 Banking,  3,  31,  36,  58,  155,  170,  171, 203,  21 1,  498,  499,  541  ; companies, 171  concerns,  temples  as, 541,  542  ; slaves  in,  94.
 
-Banks,  170-172,  541,  542,  representation of,  206  ; of  exchange,  manager of  (Ko'K'kv^taTiKal  Tga7T€^ai),  420 ; local, 21 1 ; municipal,  170;  national,  of Palestine,  249 ; state,  542  ; state land,  606.
+Banks,  170-172,  541,  542,  representation of,  206  ; of  exchange,  manager of  (Ko'K'kv^taTiKal  Tga7T€^ai),  420 ; local, 21 1 ; municipal,  170;  national,  of
+Palestine,  249 ; state,  542  ; state land,  606.
 
 Banquets,  public,  80,  14 1 ; see  Distributions.
 
@@ -11780,7 +12066,8 @@ Basilicae,  132,  135.
 
 Bassaeus  Rufus,  523.
 
-Bassianus,  see  Alexander  Severus Elagabalus.
+Bassianus,  see  Alexander  Severus
+Elagabalus.
 
 Bastarnai,  342.
 
@@ -12004,13 +12291,15 @@ Byblos,  513.
 
 563.
 
-Byzacena,  283,  286,  580,  581,  59J-Byzantine  Chronicles,  613  ; cml  law%
+Byzacena,  283,  286,  580,  581,  59J-
+Byzantine  Chronicles,  613  ; cml  law%
 
 Index  of  Names  and  Subjects
 
 643
 
-173;  codices,  173,  174 ; Empire,.- 478,  630  ; ^period,  421,  476  ; rule  in Africa, .275.
+173;  codices,  173,  174 ; Empire,.- 478,  630  ; ^period,  421,  476  ; rule  in
+Africa, .275.
 
 Byzaiitiinn,  iii,  132,  310,  358,  391,
 444;  526.
@@ -12116,7 +12405,8 @@ Capellianus,  388,  398,  399,  402,  403.
 
 I Capita,  466.
 
-I Capital,  343V  363»  453»  543  ; accumula-I tion  of,  3,  23;  of  the  cities,  342  *
+I Capital,  343V  363»  453»  543  ; accumula-
+I tion  of,  3,  23;  of  the  cities,  342  *
 
 I concentration  in  Roma  of,  16,  17  ;
 
@@ -12345,7 +12635,8 @@ Chiniava,  580.
 
 Chinithi,  285,  292,  581.
 
-Christian  church,  456,  457,  473,  479* Christianity,  479,  486.
+Christian  church,  456,  457,  473,  479*
+Christianity,  479,  486.
 
 Christians,  453,  456,  457,  567,  603.
 Chronicles,  381,  383,  384,  387.
@@ -12423,11 +12714,13 @@ Civitates,  122,  195-197,  208,  2x2,  217,
 
 Clans,  194,  201,  202,  221,  253,  547, 554 ; see  Tribes.
 
-Class  war,  I,  2,  8,  24,  25,  448,  481  ; see Social  revolution.
+Class  war,  I,  2,  8,  24,  25,  448,  481  ; see
+Social  revolution.
 
 Classis  Africana  Commodiana  Herculea,  595  ; Fla  via  Moesica,  557.
 
-Claudia  Athenais,  270,  577  ; Bassa, 563;  Eupatoris  Mandane  Aticilla, Ti.  Claudia,  577 ; Isidora,  alias  Apia, 440,  577»  627.
+Claudia  Athenais,  270,  577  ; Bassa, 563;  Eupatoris  Mandane  Aticilla,
+Ti.  Claudia,  577 ; Isidora,  alias  Apia, 440,  577»  627.
 
 ! Claudianus  Artemidoriis,  560.
 
@@ -12439,7 +12732,8 @@ economic  policy,  186,  274,  336,  337, 592  ; foreign  policy,  230,  306,  5
 
 Claudius  II,  Gothicus,  M.  Aurelius, emperor,  391,  392,  418,  419,  445.
 
-Claudius  Atticus,  Ti.,  529 ; Bassus Capitolinus,  563  ; Diognetes,  610  ;
+Claudius  Atticus,  Ti.,  529 ; Bassus
+Capitolinus,  563  ; Diognetes,  610  ;
 Eutychides,  271  ; Eutychus,  Ti., 497;  Firmus,  433;  Irenaeus,  Ti., 578  ; Julianus,  592,  610  ; Marcellus, 626;  Theopompus,  Ti.,  559.
 
 Clay,  163.
@@ -12477,7 +12771,8 @@ Cocceia,  Julia,  558.
 
 646  ' Index  (f  Names  and  Subjects
 
-Cocceiws,  Eiius,  558 ; Nerva,  505  ; 55S.  ^ Codex  Jmiinmms,  173,  448  ; TModosianus,  173,  448,  467,  605.  .
+Cocceiws,  Eiius,  558 ; Nerva,  505  ; 55S.  ^
+Codex  Jmiinmms,  173,  448  ; TModosianus,  173,  448,  467,  605.  .
 
 Coelios  Halys,  C.,  552.  ' :
 
@@ -12510,7 +12805,8 @@ Coloni,  35,  63,  65,  245,  430,  472,  493,  ;
 coloni,  representations  of,  290,  430  ; |
 see  Tenants.  ;
 
-Colonia  Agrippinensis,  132,  208,  213;  j Claudia  Aequum,  223  ; lulia  Vienna  ;
+Colonia  Agrippinensis,  132,  208,  213;  j
+Claudia  Aequum,  223  ; lulia  Vienna  ;
 (S.  Romain  en  Gal),  204  ; Uipia  !
 Traiana,  208,  213.  j
 
@@ -12548,7 +12844,8 @@ Comites  Augusti,  354.
 
 , Cpmitiana,  546.  ■ ’•  - ^ „
 
-Cbmmagene,  237,  239,  52^#^' 5^4*'' ■' Commander  of  the  army,  26,  39,  40^
+Cbmmagene,  237,  239,  52^#^' 5^4*'' ■'
+Commander  of  the  army,  26,  39,  40^
 
 ■"''"•4:3']^ ettraordinary ' ' 'military,:  2'y/,
 
@@ -12574,8 +12871,15 @@ Commerce,  54,  58,  61,  b7-‘7.|,'i5ih  165,
 174*  ^5^,  379*  .50^*  537*  543  :
 
 nationalization  of,  54,  259,  408 ;
-policy  of  the  central  government toward,  54,  138,  139 ; river,  133,' 537,*  ruin  of,  41 1,  018;  slaves  in, see  Slaves  ; source  of  large  fortunes, 145,  161  ; wholesale,  58,  148,  153, 184,  209,  538  ; world,  145,  4t)9  ; of Arabia,  251,  513  ; of  the  Hellenistic monarchies,  5 ; of  Histria,  534  ; of Ostia,  151  ; of  Palestine,  368  .;  of the  Punic  cities,  10 ; see  Africa, Alexandria,  Aquileia,  Asia  Minor, Britain,  Campania,  Carthage,  Dalmatia, Danube  provinces,  Egypt, Gaul,  Germany,  Greece,  Greek  cities, Palmyra,  Russia,  Spain,  Syria ; see also  Merchants  and  Trade.
-Commercial  activity,  16,  65  ; buildings, 507  ; capitalism,  see  Capitalism ; cities,  66,  133 ; class,  471  ; concerns,  514;  fleet,  337,  380,  see Fleet ; legislation,  543 ; money, 513  ; practice,  543.
+policy  of  the  central  government toward,  54,  138,  139 ; river,  133,' 537,*  ruin  of,  41 1,  018;  slaves  in, see  Slaves  ; source  of  large  fortunes, 145,  161  ; wholesale,  58,  148,  153, 184,  209,  538  ; world,  145,  4t)9  ; of
+Arabia,  251,  513  ; of  the  Hellenistic monarchies,  5 ; of  Histria,  534  ; of
+Ostia,  151  ; of  Palestine,  368  .;  of the  Punic  cities,  10 ; see  Africa,
+Alexandria,  Aquileia,  Asia  Minor,
+Britain,  Campania,  Carthage,  Dalmatia, Danube  provinces,  Egypt,
+Gaul,  Germany,  Greece,  Greek  cities,
+Palmyra,  Russia,  Spain,  Syria ; see also  Merchants  and  Trade.
+Commercial  activity,  16,  65  ; buildings, 507  ; capitalism,  see  Capitalism ; cities,  66,  133 ; class,  471  ; concerns,  514;  fleet,  337,  380,  see
+Fleet ; legislation,  543 ; money, 513  ; practice,  543.
 
 Commodus,  emperor,  117,  119,  120, 355*  362,  481,  598,  614  ; army,  121, ^23*  345*  34^*  350*  375*  443*  445  7 economic  pokey,  347-^3 5<^*  356,  359, 373*  4<^»  600,  61 1 ; opposition
 
@@ -12714,7 +13018,8 @@ tions, 312,  374,  528  ; storage,  62, 529 ; supply,  282,  347,  of  the armie
 
 Corn-ears,  representation  of,  272.
 
-Cornelius  Felix  Italus,  P.,  528  ; Pronto, M.,  529 ; Marcellus,  510 ; Primogenes,  L.,  92.
+Cornelius  Felix  Italus,  P.,  528  ; Pronto,
+M.,  529 ; Marcellus,  510 ; Primogenes,  L.,  92.
 
 Corporations,  168,  359,  361,  380,  397,
 409,  474,  515.  539.  540.  602,  612,
@@ -12790,7 +13095,8 @@ Cupids,  92,  96,  98.
 
 Cupido  (horse),  154.
 
-Cumtores,  561,  582,  588 ; frumenti Alexandrini,  625;  of  provincial cities  (Koyiorrm),  315,  317,  34I,  342, 467,  588  ; kahndarii,  342  ; special, 431  ; summiis  (treasurer),  577  ;
+Cumtores,  561,  582,  588 ; frumenti
+Alexandrini,  625;  of  provincial cities  (Koyiorrm),  315,  317,  34I,  342, 467,  588  ; kahndarii,  342  ; special, 431  ; summiis  (treasurer),  577  ;
 If iarum,  528,  591.
 
 Curiae,  135,  287,  470,  473  ; iiinionim,
@@ -12801,7 +13107,8 @@ Ciiriales,  448,  468,  470-474.
 Currency,  169--171  ; depreciation  of,
 380,  417,  420,  421,  453,  463,  464,
 626  ; fiduciary,  419  ; gold,  421  ;
-imperial,  420,  421  ; new  (Kaipov v6fiL(Tixa),  419  ; private,  542  ; regulation of,  408  ; small,  542  ; stabilization of,  3 ; wine  as,  439.  See Money.
+imperial,  420,  421  ; new  (Kaipov v6fiL(Tixa),  419  ; private,  542  ; regulation of,  408  ; small,  542  ; stabilization of,  3 ; wine  as,  439.  See
+Money.
 
 Cursiis  publicus  (postal  service),  78, ^^8  so8  boo.
 
@@ -12874,7 +13181,8 @@ Delicatessen,  shops,  68.
 Delimitation,  225,  279,  282,  283,  289,
 322,  554,  561,  567,  569.
 
-Deliveries  of  goods,  466,  599,  61 1 ; of vestments  for  the  temple,  435  ; see Compulsory  deliveries,  Payments, and  Taxes,
+Deliveries  of  goods,  466,  599,  61 1 ; of vestments  for  the  temple,  435  ; see
+Compulsory  deliveries,  Payments, and  Taxes,
 
 Delminium,  222,  534,  553.
 
@@ -12911,7 +13219,8 @@ Diana,  308.
 Didius  Julianus,  emperor,  351,  610.
 Didymus,  policeman,  426.
 
-Digest,  173,  358,  359,  363- Dijon,  156.
+Digest,  173,  358,  359,  363-
+Dijon,  156.
 
 Dio,  Cassius,  89,  108,  124,  365,  367-
 369,  371;  381,  407,  408,  542,  596,
@@ -13037,7 +13346,8 @@ Durostorum,  231.
 
 Dusares,  god,  242.  ' ■ _
 
-Dyed  stuffs,  73,  74,  98,  148,  158,  161, Dykes,  259,  260,  429,  431.
+Dyed  stuffs,  73,  74,  98,  148,  158,  161,
+Dykes,  259,  260,  429,  431.
 
 Dyrrhachium,  234,  536,  560,
 
@@ -13180,7 +13490,10 @@ Equestrian  aristocracy,  269,  518 ;
 
 bourgeoisie,  100,  530 ; class  : in  the administration,  48, 107, 175, 176,407, 586 ; in  the  army,  41,  43,  48,  121, 35 3 > 37-2  ; disappearance  of,  372, 412,  447,  458,  472 ; economic
 
-activity  of,  17,  18,  55,  58,  199,  317, 491  ; increase  of,  177  ; morale,  118  ; new,  399  ; political  role  of,  107,  501  ; wealth  of,  223,  268,  291,  574  ; see Knights ; cursus  honor um,  617  ; nobility,  99 ; offices,  395,  543 ; officials,  354.
+activity  of,  17,  18,  55,  58,  199,  317, 491  ; increase  of,  177  ; morale,  118  ; new,  399  ; political  role  of,  107,  501  ; wealth  of,  223,  268,  291,  574  ; see
+Knights ; cursus  honor um,  617  ;
+nobility,  99 ; offices,  395,  543 ;
+officials,  354.
 
 Equites  singulares,  349,  353.
 
@@ -13210,11 +13523,13 @@ border  lands,  284,  608  ; confiscation of,  see  Land  ; doopeat,  267  ; emi
 
 197,  215,  2x8,  276,  289,  290,  293,  302, 313,  447»  4^9,  502,  504,  505,  534,  549, 55S>  577»  629  ; industry  on,  166,  219, 514  539  ; labour  on,  36,  63,  191-
 1931 199,  229,  237,  245,  277,  283,  285,
-286,  291,  294,  566 ; of  local  bourgeoisie in  Egypt,  269-271 ; management of,  21,  190,  298,  439,  440,  516, 549,  552,  563  i managers  of,  see Managers ; mines  in,  295  ; olcriai,  94,
+286,  291,  294,  566 ; of  local  bourgeoisie in  Egypt,  269-271 ; management of,  21,  190,  298,  439,  440,  516, 549,  552,  563  i managers  of,  see
+Managers ; mines  in,  295  ; olcriai,  94,
 267-269,  271,  438,  439,  516,  572,
 573,  575-57^,  627;  policy  of  the emperors  towards,  269,  270  ; private currency  used  on,  542  , of  senatorial families,  234,  289  ; source  of  income, 58,  190,  292  ; taxation  of, 465,  466  ; tenants  of,  see  Tenants  ; villages  on,  247,  286,  289,  581  ; wine-producing,  504,  505.
 
-Estates,  medium-sized,  61,  63,  186, 219,  282,  429,  516,  518 ; of  the Roman  state,  16-18,  36,  48,  196, 197,  237,  278  ; royal,  241,  266,  274  ; small,  186,  236,  313,  429,  549.
+Estates,  medium-sized,  61,  63,  186, 219,  282,  429,  516,  518 ; of  the
+Roman  state,  16-18,  36,  48,  196, 197,  237,  278  ; royal,  241,  266,  274  ; small,  186,  236,  313,  429,  549.
 
 Etatisation,  see  Nationalization.
 
@@ -13388,7 +13703,8 @@ Foundations,  141-143,  172,  189,  286, 374,  400,  421,  615  ; see  Benefacto
 
 France,  166,  205.
 
-Franchise,  of  city,  see  City ; Latin, 299,  see  Latin  rights ; Roman,  82, 112,  219,  231,  299,  494,  510;  see Citizenship.
+Franchise,  of  city,  see  City ; Latin, 299,  see  Latin  rights ; Roman,  82, 112,  219,  231,  299,  494,  510;  see
+Citizenship.
 
 Franks,  390.
 
@@ -13430,7 +13746,9 @@ Furniture,  158,  166.
 
 Furs,  66,  146.
 
-i Gaius,  238;  Caesar,  grandson  of I Augustus,  53,  610. j Gabinius,  499  ; Quir.  Datus,  A.,  582.
+i Gaius,  238;  Caesar,  grandson  of
+I Augustus,  53,  610.
+j Gabinius,  499  ; Quir.  Datus,  A.,  582.
 
 I Galatia,  229,  31 1,  500,  526,  528,  544,
 
@@ -13513,7 +13831,8 @@ financial  management,  55  ; indnstry, 67,  91,  157,  163-167,  203,  538;  in
 language,  182;  law,  173 ; mines, 67,  225,  294-296;  over-population, 205  ; pacification,  52  ; policy  of  the emperors  towards,  195,  309,  501  ; pretenders,  423 ; revolts,  85,  327,
 
 345-  349-  353-  35S-  39i-  393-  424- 595;  roads,  150;  robbers,  363;
-Romanization,  498 ; social  struc-  i ture,  142,  143,  185,  202,  205,  208, 212,  215,  29^  301,  511,  564,  629;  ; transportation,  359 ; tribes,  10,  j 501  ; urbanization,  50,  51,  90,  106, 123,  198,  279,  445,  524,  609  ; see Gallia  and  Gallic.
+Romanization,  498 ; social  struc-  i ture,  142,  143,  185,  202,  205,  208, 212,  215,  29^  301,  511,  564,  629;  ; transportation,  359 ; tribes,  10,  j 501  ; urbanization,  50,  51,  90,  106, 123,  198,  279,  445,  524,  609  ; see
+Gallia  and  Gallic.
 
 Gauls,  13,  16,  203,
 
@@ -13529,7 +13848,8 @@ Gems,  engraved,  see  Stones.
 
 Geneatae,  561.
 
-Genii,  98,  204,  272,  366,  382,  508  ; of Rome,  152.
+Genii,  98,  204,  272,  366,  382,  508  ; of
+Rome,  152.
 
 Gens  Augusta,  see  Augusta.  !
 
@@ -13541,7 +13861,11 @@ George,  St.,  233.
 
 Gerasa,  132,  147,  251,  526,  569,  594.
 
-German  invasions,  26,  391  ; limes,  212, 213  ; markets,  91  ; parts  of  the Empire,  218 ; population,  549 ; settlers,  21 1 ; soldiers,  390,  450  ; tribes,  42,  122,  208,  326,  389,  393  ; villas,  see  Villas.
+German  invasions,  26,  391  ; limes,  212, 213  ; markets,  91  ; parts  of  the
+Empire,  218 ; population,  549 ;
+settlers,  21 1 ; soldiers,  390,  450  ;
+tribes,  42,  122,  208,  326,  389,  393  ;
+villas,  see  Villas.
 
 Germanicus,  75,  267,  334,  573.
 
@@ -13556,7 +13880,8 @@ Germany,  114,  213,  219,  328,  548,  550, 554  ; "agriculture,  209,  296  ; 
 187,  208,  211,  212,  513,  530,  531  ;
 conquest,  207 ; economic  conditions, 512  ; industry,  163,  209,  212,
 
-. ■ 53^»  539  i Lower  iGenmmia  Inferior), 205,  207,  548 ; revolts,  84, 85,  595;  robbers,  363,  1)20  ; social .structure,  122,  205,  215,  253,  351, 378,  608,  609 ; Upper  (Germania Superior),  205,  207,  213,  215,  2iC>, 377-  551  i urbanization,  .106  ; wars,
+. ■ 53^»  539  i Lower  iGenmmia  Inferior), 205,  207,  548 ; revolts,  84, 85,  595;  robbers,  363,  1)20  ; social .structure,  122,  205,  215,  253,  351, 378,  608,  609 ; Upper  (Germania
+Superior),  205,  207,  213,  215,  2iC>, 377-  551  i urbanization,  .106  ; wars,
 
 53. 326. 371. 37^.  39^.  398.
 
@@ -13572,7 +13897,9 @@ Ghirza,  284,  608.
 
 Gifts  to  citiei,  141-143,  176,  18S,  286, 326,  35S,  400,  417,  421,  453,  522,
 528,  529,  547,  560,  585.  595,  613 :
-to  cities  by  emperors,  542  ; to citizens  by  emperors,  324  ; to  emperors, 368  ; of  land  by  emperors, 94,  95,  261  ; to  soldiers,  42,  79,  345, 353,  598  ; to  the  state,  586  ; see Compulsory,  .Distributions,  and Foundations.
+to  cities  by  emperors,  542  ; to citizens  by  emperors,  324  ; to  emperors, 368  ; of  land  by  emperors, 94,  95,  261  ; to  soldiers,  42,  79,  345, 353,  598  ; to  the  state,  586  ; see
+Compulsory,  .Distributions,  and
+Foundations.
 
 Gigarteni  de  vico  Sidoniorum,  567.
 
@@ -13678,7 +14005,12 @@ II,  139,  483^  527 1 families,
 
 188  ; industry,  37»  ibS,  304  ; revolts, 169  ,*  self-government,  50 ; social
 
-structure,  176,  236,  237,  297,  331, 332,  528,  557,  561,  563  ; system  of law,  173  ; wars,  1-3,  6,  7,  9 ; of Gaul,  21,  35.  90;  of  Egypt,  130; of  Illyria,  221  ; of  the  shores  of  the Black  Sea,  146,  228,  230-232,  239, 241,  243  ; of  Sicily,  10,  194,  195. 493,  546  ; of  South  Italy,  9,  10,  14, 22,  329,  490,  493  ; of  Spain,  35  ; of Syria,  248  ; of  Thrace,  233,  559  ; of  Transjordania,  249.  Half-Greek cities,  158,  241,  243,  253.
+structure,  176,  236,  237,  297,  331, 332,  528,  557,  561,  563  ; system  of law,  173  ; wars,  1-3,  6,  7,  9 ; of
+Gaul,  21,  35.  90;  of  Egypt,  130;
+of  Illyria,  221  ; of  the  shores  of  the
+Black  Sea,  146,  228,  230-232,  239, 241,  243  ; of  Sicily,  10,  194,  195. 493,  546  ; of  South  Italy,  9,  10,  14, 22,  329,  490,  493  ; of  Spain,  35  ; of
+Syria,  248  ; of  Thrace,  233,  559  ;
+of  Transjordania,  249.  Half-Greek cities,  158,  241,  243,  253.
 
 Greek  city-state,  50,  128,  129,  274,  33c,
 331.  480,  481-483.  541-  ^ „
@@ -13829,7 +14161,8 @@ gna,  270,  428,  429,  437,  Hostiiianus,  emperor,  381.
 
 of,  239.  Home  production.
 
-, 568,;  the  Great,  248,  Houses,  507,  514,  515,  548;  apartment-, 136  ; country-,  33  ; owners Atticus,  141,  143,  529,  of,  17,  31,  58,  427,  514 ; peasants’,
+, 568,;  the  Great,  248,  Houses,  507,  514,  515,  548;  apartment-, 136  ; country-,  33  ; owners
+Atticus,  141,  143,  529,  of,  17,  31,  58,  427,  514 ; peasants’,
 
 504*  549  1 letting  of,  31  ; represen-, 520.  tation  of,  62,  254,  290  ; residential,
 
@@ -13846,9 +14179,11 @@ Index  of  Names  and  Subjects
 Hmniliores,  323,  364,  369,  374,  435,
 443.  590.  599.  600.
 
-Hungary,  230 Hunters,  2*30,  232,  233.
+Hungary,  230
+Hunters,  2*30,  232,  233.
 
-Hunting,  296  ; grounds,  255,  330. ' Hyginns,  274.
+Hunting,  296  ; grounds,  255,  330. '
+Hyginns,  274.
 
 Hypmmematogmphos  of  Alexandria,
 
@@ -13899,7 +14234,8 @@ court,  517,  612  ; cult,  49,  77,  83,
 household  (domus),  see  Domus ;
 slaves,  see  Slaves.
 
-Imperium  Romanum,  25,  38,  490, Imports,  21,  67-69,  137,  146-148,  151,
+Imperium  Romanum,  25,  38,  490,
+Imports,  21,  67-69,  137,  146-148,  151,
 157,  158,  168,  182,  188,  208,  209,
 231,  243,  379,  495.  53i»  536.  550.
 
@@ -13926,7 +14262,8 @@ Indulgentia,^  316.
 
 Indus,  147.
 
-Industrial  buildings,  507  ; capitalism, see  Capitalism;  centres,  37,  66,  71, 133,  170,  176,  304 ; collegia,  168  ; concerns,  19,  32,  165,  166,  168,  209, 211,  363,  471,  514,  538,  539;  production, 3,  495 ; productivity  of Italy,  68 ; products,  69,  379  ;
+Industrial  buildings,  507  ; capitalism, see  Capitalism;  centres,  37,  66,  71, 133,  170,  176,  304 ; collegia,  168  ; concerns,  19,  32,  165,  166,  168,  209, 211,  363,  471,  514,  538,  539;  production, 3,  495 ; productivity  of
+Italy,  68 ; products,  69,  379  ;
 
 technique,  37..
 
@@ -13939,10 +14276,14 @@ Industrialization,  72,  73,  96,  305,  495,
 
 Industry,  306,  491,  498,  505,  535,  537  ;
 capitalistic,  3,  19,  302,  303,  305,  515  ;
-competition  in,  304  ; concessions  to, 5 ; decay  of,  303,  425,  453,  462, 471,  478  ; decentralization  of,  91, 153,  x6i,  163,  165-167,  539,  621  ; development  of,  37,  176,  305,  482  ; house-,  73  ; of  Italy,  development, 69,  71,  72, 74, 150,  534  ; decline,  161, 163,  183,  187,  190,  379  ; investment in,  18,  19,  161,  515  ; labour  in,  see Labour ; on  large  estates,  166,  219, 516,  539;  local,  161,  165,  223; manuals  for,  19 ; metallic,  67; mining,  199  ; organization  of,  72, 168,  169,  506,  507 ; policy  of  the government  towards,  163,  164;
+competition  in,  304  ; concessions  to, 5 ; decay  of,  303,  425,  453,  462, 471,  478  ; decentralization  of,  91, 153,  x6i,  163,  165-167,  539,  621  ; development  of,  37,  176,  305,  482  ; house-,  73  ; of  Italy,  development, 69,  71,  72, 74, 150,  534  ; decline,  161, 163,  183,  187,  190,  379  ; investment in,  18,  19,  161,  515  ; labour  in,  see
+Labour ; on  large  estates,  166,  219, 516,  539;  local,  161,  165,  223; manuals  for,  19 ; metallic,  67; mining,  199  ; organization  of,  72, 168,  169,  506,  507 ; policy  of  the government  towards,  163,  164;
 
 revival  of,  19,  61  ; ruin  of,  41 1 ;
-slaves  in,  see  Slaves ; source  of wealth,  145,  161,  474  ; state  control over,  434 ; supervisors  of,  258 ; taxation  of,  54  ; technique  of,  304  ; weakness  of,  302  ; of  Africa,  163, 167  ; of  Britain,  163,  166,  550  ; of Carthage,  163  ; of  Dacia,  230  ; of ancient  Egypt  and  Babylon,  483  ; of  Etruria,  10  ; of  the  Far  East,  305  ; of  Histria,  534  ; of  Noricum,  551  ; of  Palestine,  568;  of  Spain,  167, 199  ; see  also  Alexandria,  Aquileia, Asia  Minor,  Campania,  Egypt,  Gaul, Germany,  Greece,  Greek  cities,  Pompeii, Syria.
+slaves  in,  see  Slaves ; source  of wealth,  145,  161,  474  ; state  control over,  434 ; supervisors  of,  258 ; taxation  of,  54  ; technique  of,  304  ; weakness  of,  302  ; of  Africa,  163, 167  ; of  Britain,  163,  166,  550  ; of
+Carthage,  163  ; of  Dacia,  230  ; of ancient  Egypt  and  Babylon,  483  ; of  Etruria,  10  ; of  the  Far  East,  305  ; of  Histria,  534  ; of  Noricum,  551  ; of  Palestine,  568;  of  Spain,  167, 199  ; see  also  Alexandria,  Aquileia,
+Asia  Minor,  Campania,  Egypt,  Gaul,
+Germany,  Greece,  Greek  cities,  Pompeii, Syria.
 
 Ingauni,  426,’
 
@@ -14071,7 +14412,8 @@ John  Chrysostom,  St.,  244'  245,  446,
 
 Joppa,  24.8.
 
-r Jordan,  river,  244,  249,  5% ; East Jordan  land,  532,
+r Jordan,  river,  244,  249,  5% ; East
+Jordan  land,  532,
 
 ; Josephus,  Flavius,  iji,  249,  251,  568,
 
@@ -14120,7 +14462,9 @@ Jurors,  48.
 
 Jury-system,  543,
 
-Justinian,  emperor,  448  ; codex  of,  173, Justitia,  308,  316. luthungi.  30^.
+Justinian,  emperor,  448  ; codex  of,  173,
+Justitia,  308,  316.
+luthungi.  30^.
 
 Juvenal,-.  131,  142,  183,  530,  537,  544,
 
@@ -14132,7 +14476,8 @@ Kama,  river,  69.
 
 Karalar,  564.
 
-Katoikoi,  266 ; see  * By-dwellers  t Kedrenos,  383.
+Katoikoi,  266 ; see  * By-dwellers  t
+Kedrenos,  383.
 
 Kerch,  peninsula  of,  241  ; straits  of,
 24L.243.
@@ -14179,7 +14524,8 @@ Laberii,  290,  . ,
 
 289  ; in  industry,  32,  100,  168,  169,
 
-^55»  303»  419,  49^»  539  ; see  Slaves, Workmen  ; menial  forced,  335  ; in mines,  199,  225,  295,  539  ; in  Palestine, 248;  in  public  works,  498  ; question  of,  74,  97,  420,  465  ; relations to  capital,  2 ; requisition  of,  9,
+^55»  303»  419,  49^»  539  ; see  Slaves,
+Workmen  ; menial  forced,  335  ; in mines,  199,  225,  295,  539  ; in  Palestine, 248;  in  public  works,  498  ; question  of,  74,  97,  420,  465  ; relations to  capital,  2 ; requisition  of,  9,
 
 363,  426  ; shortage  of,  94,  330,  591  ;
 slave-,  see  Slaves.
@@ -14284,11 +14630,13 @@ waste,  18,  189,  190,  234,  264,  266,
 Landowners,  absentee,  19,  36,  61,  90,
 169, 190, 193,  203,  223,  235,  245,  297,
 
-298,  301,  302,  444,  503,  567;  m Africa,  277,  278,  282,  283,  285,  286, 2^9,  291,  293,  321,  322,  582,  584  ;
+298,  301,  302,  444,  503,  567;  m
+Africa,  277,  278,  282,  283,  285,  286, 2^9,  291,  293,  321,  322,  582,  584  ;
 
 Latobicl,  555*
 
-Laifoms,  5#- Lanriacum,  225,  555*  •
+Laifoms,  5#-
+Lanriacum,  225,  555*  •
 
 Lavan,  valley  of,  217.
 
@@ -14316,7 +14664,8 @@ Legates,  388,  402,  555.
 Leges  sumptu&fim/j^.
 
 Legionary  army,  103,  104  ; fortresses, 222,  see  Fortresses;  soldiers,  121, 122,  510  ; representation  of,  102.
-Legions,  41,  51,  307,  353.  354^  45^1  534» 606  ';  camps  of,  285  ; food-supply  of, ,433:;,.  land  of,  226,  227,  308,  553- 555  * ■ recruitment  of,  42,  87,  88,  103,
+Legions,  41,  51,  307,  353.  354^  45^1  534»
+606  ';  camps  of,  285  ; food-supply  of, ,433:;,.  land  of,  226,  227,  308,  553- 555  * ■ recruitment  of,  42,  87,  88,  103,
 
 ; 106, 201, 222,  223, 247,  287, 500,  513
 
@@ -14367,7 +14716,8 @@ Lillebonne  Quliobona,  Caleti),  156.
 Limes,  African,  -319  ; British,  213  ;
 Danube,  see  Danube  ; Eastern,  567  ’
 
-antagonism  between  them  and  the peasants,  301, 443, 444»  44^>»  447»453; in  the  army,  23,  25,  103,  122*  123  ; banking  operations  of,  541  ; in  the Bospoian  kingdom,  241  ; in  Britain, 213,  215,  216  ; class  of,  97,  410,  41 1, 440,  471,  475.  477^  592  1 credit  to,
+antagonism  between  them  and  the peasants,  301, 443, 444»  44^>»  447»453; in  the  army,  23,  25,  103,  122*  123  ; banking  operations  of,  541  ; in  the
+Bospoian  kingdom,  241  ; in  Britain, 213,  215,  216  ; class  of,  97,  410,  41 1, 440,  471,  475.  477^  592  1 credit  to,
 172,  187,  311,  313.  542,
 
 Egypt,  262-264,  266-271,  300,  320,
@@ -14377,17 +14727,24 @@ Egypt,  262-264,  266-271,  300,  320,
 628;  in  Etruria,  ii,  14;  exploitation of  estates  by,  61,  71,  i97»
 
 213,  298,  516,  534,  55^.  see  Estates ;
-feudal,  478  ; free,  192,  21 1,  234,  320*- 322»  356.  374»  37^*  472^  559  I freemen as,  518  ; m Gaul,  297  half-, 589  ■; ' increase  of, activity,  515,  539 Latin,  ii
+feudal,  478  ; free,  192,  21 1,  234,  320*- 322»  356.  374»  37^*  472^  559  I freemen as,  518  ; m Gaul,  297  half-, 589  ■; ' increase  of, activity,  515,  539
+Latin,  ii
 429.  43  J
 donia
 
-industrial  J -5;  539  ;"ltaMan,  93“-95  1 ^ Mtur^es  of,  232,  336,  361,  : see  Liturgies  ■ in^Mace-  ; 560,  561;  mobilization,  of,  ■; 431  ; oppression  of,  427,  616  ; in Palestine,  568;  policy  of,  21,  90,  165, 275,  313,  492  ; profiteering  of,  139, 566  ; responsibility  of,  429,  434,  438, 439,  624,. 627  .;  revolt  of,' 402  .ruling ■'  class '©.f,  22,  36,:  176,  249,,  332  ■;  'Scy-,
+industrial  J -5;  539  ;"ltaMan,  93“-95  1 ^
+Mtur^es  of,  232,  336,  361,  :
+see  Liturgies  ■ in^Mace-  ;
+560,  561;  mobilization,  of,  ■;
+431  ; oppression  of,  427,  616  ; in
+Palestine,  568;  policy  of,  21,  90,  165, 275,  313,  492  ; profiteering  of,  139, 566  ; responsibility  of,  429,  434,  438, 439,  624,. 627  .;  revolt  of,' 402  .ruling ■'  class '©.f,  22,  36,:  176,  249,,  332  ■;  'Scy-,
 
 ..  thian,  243 in  Sicily,  195*  '^9^»  497 , sm.all,  13, 19, 3r,  34, • '74; '^^5,. 203,. 2 13, ' ,239,  .'245,  253, '291, ■,.297,  298, 322. 443, ■,.472,  473,  498,.  516,  546,  ,567. 'b27  ;.
 
 ^ taxation  232,  36S,  ,4,2'8,  458,'  466,
 
-■ 533»  see  '.Tax'CS  ; ; tenants  of,  ,31,  35* ' igi,  192,  498,  566,  584, -sea  Tenants.;', well-to-do,  190, 2'2. 1 ,497,498, 553^»  558* Landi,ng' places,:  228,,  434 .Harbours.
+■ 533»  see  '.Tax'CS  ; ; tenants  of,  ,31,  35* ' igi,  192,  498,  566,  584, -sea  Tenants.;', well-to-do,  190, 2'2. 1 ,497,498, 553^»  558*
+Landi,ng' places,:  228,,  434 .Harbours.
 Lantemari,  527.
 
 Laodicea,  244  ; ad  Lycum,  539,  559-
@@ -14637,9 +14994,11 @@ Maiissa,  537,
 
 Maritime  law,  Rhodian,  3.  ^
 
-Marius,  25,  27,  35,  39i  279,  281,  451, 452,  609 ; M.  Aurelius,  Gallic  emperor, 392  ; Maximus,  596, Market-places,  135,  i37»
+Marius,  25,  27,  35,  39i  279,  281,  451, 452,  609 ; M.  Aurelius,  Gallic  emperor, 392  ; Maximus,  596,
+Market-places,  135,  i37»
 
-253,  302,  420,  435 ; (emporm),  see Fairs.
+253,  302,  420,  435 ; (emporm),  see
+Fairs.
 
 Markets  for  agriculture,  commerce,  and industry,  3,  21,  65,  91,  94,  95»  ^37*
 138,  150,  157,  158,  163, 165,  187,  213,
@@ -14689,7 +15048,8 @@ Maximinus,  C.  Julius  Verus,  emperor,
 410-412, 423, 433, 442. 444, 511,
 613-616.
 
-Meadows,  61,  63,  163,  215,  226,  296, Meat,  148,  149,  374,  624.
+Meadows,  61,  63,  163,  215,  226,  296,
+Meat,  148,  149,  374,  624.
 
 Medeli,  281,  580.
 
@@ -14712,7 +15072,8 @@ export-,  243';  in  foreign  trade,  53,
 91.  3:33.  34^.  ^47.  159.  53f>.  537  i
 Greek,  229,  232,  241,  243;  Italian,
 17.  35.  3d.  5G  ^53*  15S,  I59.  221,
-279,  493,  503  ; Oriental,  158,  159, 229,  536  ; of  I^alestine,  249  ; ^ of Palmyra,  160,  247,  536,  537  ; policy of  the  government  towards,  93,  159, 165,  513 ; representation  of,  156, 164  ; retail,  see  Retail ; maritime, 536 ; wholesale,  148,  155,  157,  159. 186,  408  ; Dealers  and  Megotm” tores.
+279,  493,  503  ; Oriental,  158,  159, 229,  536  ; of  I^alestine,  249  ; ^ of
+Palmyra,  160,  247,  536,  537  ; policy of  the  government  towards,  93,  159, 165,  513 ; representation  of,  156, 164  ; retail,  see  Retail ; maritime, 536 ; wholesale,  148,  155,  157,  159. 186,  408  ; Dealers  and  Megotm” tores.
 
 Mercury,  44,  92,  98,  126,  152,  238,  508,
 514.
@@ -14930,7 +15291,8 @@ Naval  stations,  93.
 
 Ncmale,  308.
 
-Navalia  (river  harbours),  152 ; see Harbours.
+Navalia  (river  harbours),  152 ; see
+Harbours.
 
 Naves  tesserariae,  288.
 
@@ -14938,7 +15300,8 @@ N avicularii,  see  Shipowners.
 
 Navigius,  163.
 
-Navy,  48,  65,  153,  243,  390,  424  ; see Fleet.
+Navy,  48,  65,  153,  243,  390,  424  ; see
+Fleet.
 
 Nazaieni,  567.
 
@@ -14952,7 +15315,8 @@ Nedinum,  553.
 
 Neetum,  546,
 
-Negoiiaiores,  148,  491,  550,  579,  582, 595  I see  Merchants.
+Negoiiaiores,  148,  491,  550,  579,  582,
+595  I see  Merchants.
 
 Neighbours,  see  Vicini.
 
@@ -15055,7 +15419,8 @@ Numidia,  35,  51,  90,  132--134,  146,  274,
 277,  279,  280,  282,  283,  294,  388,  529,
 555.  591-
 
-Numidian  kingdom,  274  ; legatus,  402, Numlulis,  281.
+Numidian  kingdom,  274  ; legatus,  402,
+Numlulis,  281.
 
 Nummular  ius,  representation  of,  184.
 Nundinae,  see  Fairs.
@@ -15080,7 +15445,8 @@ Obultronius  Sabinus,  510.
 
 Ooeta',  154.  •
 
-Oclatianus  Adventus,  596, Octavian(Octavianus),  28, 29, 195,  451 ;
+Oclatianus  Adventus,  596,
+Octavian(Octavianus),  28, 29, 195,  451 ;
 
 see  Augustus.
 
@@ -15174,7 +15540,8 @@ Orestis,  561.
 
 Oriental  aristocracy,  518 ; armies, 586 ; character  of  the  army,  617  ; civilization,  6,  236,  479,  487  ^ potism,  86,  355,  387,  441  ; . feudalism, 248;  goods,  158;  imperial dress,  450  ; kings,  466  ; kingship, 29;  legions,  500;  markets,  503  ; merchants,  159,  229, 536  ; monarchical system,  334  ; monarchies,  5,  39,
 
-1 16,  128,  297,  330,  331,  457^  461,  465, 483,  541;  mounted. god,  560;  nationalism, 614  ; part  of  the  Empire, 351;  senators,  518;  states,  478; systems  of  law,  173  > trade,  91,  15^, 158  ; troops,  85  ; wars,  16,  25,  494- Orientalization  of  the  Empire,  478.
+1 16,  128,  297,  330,  331,  457^  461,  465, 483,  541;  mounted. god,  560;  nationalism, 614  ; part  of  the  Empire, 351;  senators,  518;  states,  478; systems  of  law,  173  > trade,  91,  15^, 158  ; troops,  85  ; wars,  16,  25,  494-
+Orientalization  of  the  Empire,  478.
 Orientals,  35,  100,  107,  158,  159,  218, 331,  598.  j
 
 Oyigo{tbin),  4651  468,  601;  5^^  Bondage.
@@ -15212,7 +15579,8 @@ Paeonia,  233,  560.
 
 Paeonians,  234.
 
-Pagmn,  47,  180, 192,  193,  54^,  580  , see Peasants.
+Pagmn,  47,  180, 192,  193,  54^,  580  , see
+Peasants.
 
 Index  of  Names  and  Subjects
 
@@ -15383,7 +15751,8 @@ Penestae,  556.
 
 Pensioners  of  the  state,  80.
 
-Pensions  for  soldiers,  79/  ^72/  367* Peparethus,  601.
+Pensions  for  soldiers,  79/  ^72/  367*
+Peparethus,  601.
 
 Peregrine  city,  369.
 
@@ -15416,7 +15785,8 @@ Persia,  250,  389,  390,  479,  48^  _
 Persian,  334  ; domination  m t-gypt,  5 .
 dress,  450;  einpire,  307.  47»:
 
-frontier,  390  ; gods,  617  : gulf,  ?i , kings,  237  ; monarchy,  457  > penod, 564  ; traditions,  536  ; war,  389,  394- Pemians,  250,  372,  379,  389-391.  393.
+frontier,  390  ; gods,  617  : gulf,  ?i , kings,  237  ; monarchy,  457  > penod, 564  ; traditions,  536  ; war,  389,  394-
+Pemians,  250,  372,  379,  389-391.  393.
 
 394,  422,  426.
 
@@ -15433,7 +15803,10 @@ Peg’  ■«.  53..  560.
 
 Petronii,  574.
 
-Petronius,  56,  58,  89,  242,  282,  495, 502,  511,  537;  C.,  268,  573/  574  ** Mamertinus,  M.,  592  ; P*,  574- Petrus  Patricius,  407,  445,  618.
+Petronius,  56,  58,  89,  242,  282,  495,
+502,  511,  537;  C.,  268,  573/  574  **
+Mamertinus,  M.,  592  ; P*,  574-
+Petrus  Patricius,  407,  445,  618.
 
 Phaenae,  569.
 
@@ -15443,7 +15816,8 @@ Pharaohs,  257,  258.
 
 Pharmacy,  156.
 
-Philadelphia  (Arabia),  251  ; (Asia Minor),  564  ; (Egypt),  77,  428,  576  /' territory  of,  623.
+Philadelphia  (Arabia),  251  ; (Asia
+Minor),  564  ; (Egypt),  77,  428,  576  /' territory  of,  623.
 
 Philadelphian  farmers,  438.
 
@@ -15456,13 +15830,15 @@ Philip  of  Gamala,  son  of  Jakimus,  249,
 568.  o z:
 
 Philippi,  battle  of,  30,  234,  498,  560.
-Philippopolis  (Thrace),  233,  389*  4^1  i (Arabia),  253,  569.
+Philippopolis  (Thrace),  233,  389*  4^1  i
+(Arabia),  253,  569.
 
 Philo,  13 1.
 
 Philodamus,  268,  575.
 
-Philosophers,  109,  no,  114,  120,  347, 510,  519,  520,  523,  535*  508,  595. 596  ; of  the  streets,  no— 113* Philosophiana,  546.
+Philosophers,  109,  no,  114,  120,  347, 510,  519,  520,  523,  535*  508,  595. 596  ; of  the  streets,  no— 113*
+Philosophiana,  546.
 
 Philosophic  opposition,  io8-no.
 Philostratus,  529.
@@ -15474,7 +15850,8 @@ Phocaeans,  198,  547.
 Phoenicia,  74,  248,  358,  378,  490.
 Phoenician  cities,  277,  498,  5^2  ; coastland  244 ; communities,  51 ; dominions  in  Africa,  278  ; glass  mdustry,  540  ; imports,  21  ; industry, 161 ; landowners,  277,  278 ; language, 299  ; part  of  Sicily,  194 » ships,  246  ; shores,  147.
 
-Phoenicians,  151 182, 198/  236, 275*  277* Phoenix,  316.
+Phoenicians,  151 182, 198/  236, 275*  277*
+Phoenix,  316.
 
 Phosphorus,  581.
 
@@ -15482,7 +15859,9 @@ Phrygia,  237,  238,  520,  526,  528,  53^*
 
 536,  544*  563*  594-  , .
 
-Phrygian  imperial  estates,  384  , kings, 237  ; language,  299  ; peasants,  102, Piavonius  Victorinus,  M.,  emperor,  392.
+Phrygian  imperial  estates,  384  , kings,
+237  ; language,  299  ; peasants,  102,
+Piavonius  Victorinus,  M.,  emperor,  392.
 Picenum,  14,  3^*  59*
 
 Picture  galleries,  135.
@@ -15497,7 +15876,8 @@ Pilai,  531.
 
 Pinara,  563.
 
-Hns,  safety,  69,  163,  215,  506- Piquentum,  219,  552.
+Hns,  safety,  69,  163,  215,  506-
+Piquentum,  219,  552.
 
 Piracy,  9,  138,  380,  390/  424.  47°*
 
@@ -15554,7 +15934,8 @@ Po  valley,  31,  49,  191,  329,  528.  i
 
 Podolia,  506.  {
 
-Poetovio,'  225-~227,  534,  554,  555.  617.  j Pogla,  607,
+Poetovio,'  225-~227,  534,  554,  555.  617.  j
+Pogla,  607,
 
 Pola,  132,  218-220,  525,  534»  549»  55*»  I
 
@@ -15629,9 +16010,12 @@ Possess^res,  194,  203,  274,  320,  322,
 see  Landowners.
 
 Postal  service  ; see  Cursus  pubiicus.
-Postumus,  M.  Cassianius  Latinius, emperor  of  Cl, ml,  391,  392,  6x4, Poienti&res,  323,  Ck>o,
+Postumus,  M.  Cassianius  Latinius,
+emperor  of  Cl, ml,  391,  392,  6x4,
+Poienti&res,  323,  Ck>o,
 
-Pottery,  10,"  21,  37,  68,  71,  146,  148, 161, 166,  208,  215,  216,  302,  4«i8,  512, 537-539  ; factory,  538  ; kilns,  166, 539  : red-glazed,  67,  69,  163, Poultry,  263,  290,  292,^430,  629.
+Pottery,  10,"  21,  37,  68,  71,  146,  148, 161, 166,  208,  215,  216,  302,  4«i8,  512, 537-539  ; factory,  538  ; kilns,  166, 539  : red-glazed,  67,  69,  163,
+Poultry,  263,  290,  292,^430,  629.
 Pmedm  Popuii  Romani,  16. ,
 
 PrmfecU  annonm,  see  AnfM}na  ;■ dis  iairociniiS:,  620;  of  oasMia,  377, 579 ; of  colonies,  377,  60^ ; of empofia,  377,  609 ; immtutis,  287, 582  ; of  Mesopotamia,  613  ; tirommi, 582,  610 ; of  tribes  (gentium),  227,  ■ 283,  554,  555,  581,  see  Sheikhs.
@@ -15686,13 +16070,15 @@ Primems,  trade  in,  68.
 
 PrimipiUf  598.
 
-Prinapes  Ubertimrum,  96 ; loci,  224, 229,  558J  peregfinorum,  596;  of tribes,  223,  283,  554,  5^^* Prmfecii,
+Prinapes  Ubertimrum,  96 ; loci,  224, 229,  558J  peregfinorum,  596;  of tribes,  223,  283,  554,  5^^*
+Prmfecii,
 
 Priscus,  3B9  ; C.  Julius,  613.
 
 Prisons,  135.  , .
 
-Privileges  to  associations,  see  Associations ; to  soldiers,  350,  353,  354*  ^4- Probus,  M.  Aurelius,  emperor,  189,  394* 416-418,  422,  423,  43U  545*  bi8, 619,
+Privileges  to  associations,  see  Associations ; to  soldiers,  350,  353,  354*  ^4-
+Probus,  M.  Aurelius,  emperor,  189,  394* 416-418,  422,  423,  43U  545*  bi8, 619,
 621.  Q
 
 Proconsuls,  354,  402,  522,  579*  59«-
@@ -15713,7 +16099,8 @@ Professiones,  509.
 
 Professors,  109.
 
-Profiteering,  9.  ^39.  171.  ^89.  420.  590- Proletariate,  33.  177-179.  193.  243.
+Profiteering,  9.  ^39.  171.  ^89.  420.  590-
+Proletariate,  33.  177-179.  193.  243.
 245.  305.  313.  370.  453.  466.  472.  473.
 482,  517,  sbb  ; in  the  army,  25*  27,
 29,  42,  88,  100,  103,  123,  414,  500  ;
@@ -15738,7 +16125,8 @@ Quartering  of  soldiers,  310,  375,  5S6.
 Quarters,  9,  310,  336,  337,  363,  375,
 427,  607.
 
-Quietus,  391,  420,  619- Quinquegentami,  422, guinqmnmiis,  224,  232.
+Quietus,  391,  420,  619-
+Quinquegentami,  422, guinqmnmiis,  224,  232.
 
 Quintilliis,  M.  Aurelius  Claudius,  eml^ror,  392.
 
@@ -15746,7 +16134,8 @@ Quintilliis,  M.  Aurelius  Claudius,  eml^ror,  392.
 
 Race  suicide,  97,  107,  175,  177,  424,
 
-the  bmrgeome,  339,  340,  361,  362, 4687  of  the  cities,  310,^15.  432-434, 43^»  '459»  461,  462,  620*  624  ; collective, ,342  ; of  the  comdMckms,  340  ; of  the  decapmim,  342,  434,  436,^594, 626  I of  tne  laiKlowners;  434,  437J, 624,  627  ; of  the  miinicipai  nriagistrates,  sm  Municipal ; of  the  iiai;ic«- iarih  602,  625  ; personal,  35S,  593  ; of  the  richer  for  the  poorer,  333,  340,
+the  bmrgeome,  339,  340,  361,  362, 4687  of  the  cities,  310,^15.  432-434, 43^»  '459»  461,  462,  620*  624  ; collective, ,342  ; of  the  comdMckms,  340  ; of  the  decapmim,  342,  434,  436,^594,
+626  I of  tne  laiKlowners;  434,  437J, 624,  627  ; of  the  miinicipai  nriagistrates,  sm  Municipal ; of  the  iiai;ic«- iarih  602,  625  ; personal,  35S,  593  ; of  the  richer  for  the  poorer,  333,  340,
 
 ■ 34 343*  374»  396.  4-24*  437*  467* of  the  rural  population,  362.
 
@@ -15771,7 +16160,8 @@ I Rhetors,  595.
 
 I 209,  225,  510,  536,  612  ; banking,
 
-I 541;  cities,  153,  155,  20«i;^  com-I merce,  531  ; forts,  609  ; frontier,  55,
+I 541;  cities,  153,  155,  20«i;^  com-
+I merce,  531  ; forts,  609  ; frontier,  55,
 
 I 306,  319,  388,  390 ; funeral  monui ments,  534, 535,  538  ; industry,  163  ; lands,  172,  207,  21 1,  213.  538,  548, 55^»  55^*  617;  limes,  see  Limes; provinces,  122  ; settlements  of i soldiers,  517  of  veterans,  .130,  619  ;
 
@@ -15969,7 +16359,8 @@ Salvium,  municipium,  553.
 
 Samaria,  248,  249,  358,  378.
 
-Samnite  aristocracy,  5^  > aspect  of Campania,  16 ; cities,  14 ; period, 495,  516 ; tribes,  25  ; war,  13.
+Samnite  aristocracy,  5^  > aspect  of
+Campania,  16 ; cities,  14 ; period, 495,  516 ; tribes,  25  ; war,  13.
 
 Samnites,  ii,  535.
 
@@ -16279,7 +16670,8 @@ Soada,  242.
 
 Soap,  153,  156.
 
-Social  revolution,  2,  3,  8,  24,  50,  in, X3B,  139.  X69,  356,  381,  394,  444,  449,
+Social  revolution,  2,  3,  8,  24,  50,  in,
+X3B,  139.  X69,  356,  381,  394,  444,  449,
 454,  460, 461, 477,  480,  489, 519,  520 ;
 see  Antagonism  and  Class  war.
 
@@ -16371,7 +16763,9 @@ Stables  {stabulum),  62,  504  ; representation of,  275,  290,  430.
 
 Standardized  goods,  166,  16B.
 
-State  agents,  see  Government  and Officials  ; control,  see  Control ; income, 4,  57,  78  ; pressure  on  the people,  330;  property,  432,  542, see  Land ; transportation  of,  see Transportation;  revenues,  17;  servants, 432,  468  ; services  due  to, see  Compulsory  work,  Liturgies ; slave-,  441,  477;  supremacy  of,  330, 33L  333.  461,  4^3.  592.
+State  agents,  see  Government  and
+Officials  ; control,  see  Control ; income, 4,  57,  78  ; pressure  on  the people,  330;  property,  432,  542, see  Land ; transportation  of,  see
+Transportation;  revenues,  17;  servants, 432,  468  ; services  due  to, see  Compulsory  work,  Liturgies ; slave-,  441,  477;  supremacy  of,  330, 33L  333.  461,  4^3.  592.
 
 Statii,  72.
 
@@ -16441,7 +16835,8 @@ Strikes,  169,  256,  301,  303,  327,  349,
 359,  360,  396,  420,  523,  540,  578,
 584,  592,  602 ; see  Anackoresis,
 
-Stuffs,  37,  67,  72-74,  158,  251  ; see Cloths  and  Dyed  stulfs.
+Stuffs,  37,  67,  72-74,  158,  251  ; see
+Cloths  and  Dyed  stulfs.
 
 Sua,  281,  580.
 
@@ -16575,7 +16970,8 @@ Tauromenium,  132,  196,  505,  546.
 
 Taurus,  239.
 
-Tax  collectors  [<riToX6yoi),  573,*.  (re-Xcovat),  249 ; farmers  (puhlicanif  5,
+Tax  collectors  [<riToX6yoi),  573,*.  (re-
+Xcovat),  249 ; farmers  (puhlicanif  5,
 258,  259,  261,  264-266,  270,  271:,
 29S  335.  340.  360,  467,  501 ; companies of,  3X,  35.  49.  3:59,  160,  339,
 340.  593  / agents  of,  35;  half-
@@ -16585,7 +16981,8 @@ farmers, half-officials,  593  ; payers,
 
 Taxation,  49,  54.  137,  211,  319,  333.
 345.  369.  370.  396,  401.  453.  461-
-469,  472,  475,  494,  510,  604 ; in Sgypt.  259,  260,  265,  268,  300,  462, 464,  466,  579,  611 ; in  Hellenistic states,  5 ; in  JPalmyra,  532.
+469,  472,  475,  494,  510,  604 ; in
+Sgypt.  259,  260,  265,  268,  300,  462, 464,  466,  579,  611 ; in  Hellenistic states,  5 ; in  JPalmyra,  532.
 
 Taxes,  89,  159,  235,  241,  301,  310,  319,
 326,  327,  334,  337.  343.  362,  396,
@@ -16622,7 +17019,8 @@ OHly,  49,  54  J special,  326,  342?
 279.  532,  54«>-
 ieaAers,  177,  17B,  5«}5' reclinical  iiweRtioii,  57^*. .
 
-Icchnique,  cieca^*  of,  idO,  i^»7,  3^3  *» Greek,  kj  ; indiistriak  37,  3*^4  5 military,  41  ; secrets  of,  259.
+Icchnique,  cieca^*  of,  idO,  i^»7,  3^3  *»
+Greek,  kj  ; indiistriak  37,  3*^4  5 military,  41  ; secrets  of,  259.
 
 Xegea,  78.
 
@@ -16670,7 +17068,8 @@ Terrorism,  30,  33,  352.  353.  39b.  398-
 
 Tertuiiian,  596,  600.
 
-Tesserae,  172,  542  ; mimm.iiiafme,  499* Tesserafim  (ship),  154.
+Tesserae,  172,  542  ; mimm.iiiafme,  499*
+Tesserafim  (ship),  154.
 
 Testaccio,  Monte,  203,  532,  548.
 Tetrapolis,  Syrian,  244.
@@ -16699,7 +17098,8 @@ Gaul,  205  ; in  Syria,  569. ,
 
 Theiss,  river,  315.
 
-Thelepte,  283 Themistocies,  235.
+Thelepte,  283
+Themistocies,  235.
 
 Theodoric,  palace  of,  476,
 
@@ -16837,9 +17237,14 @@ Trachonitis,  251,  296,  568,  584.
 
 Tractus  of  Hippo,  582.
 
-Trade  in  articles  of  prime  necessity, see  Necessities  of  life  ; in  clothes, 144,  155;  companies,  159,  160  ; in corn,  see  Corn ; in  foodstufls,  see Foodstuffs ; freedom  of,  54,  138, 1 59  ; in  oil,  see  Oil ; passive,  93  ; in  primeurs,  68 ; prominence  of Italy  in,  68 ; retail,  435,  471  ; routes,  see  Routes ; in  slaves,  see Slaves  ,*  speculative,  305  ; supervisors of,  258  ; transit,  148  ; transportation, 625  ; in  wine,  see  Wine  ; see  Commerce.
+Trade  in  articles  of  prime  necessity, see  Necessities  of  life  ; in  clothes, 144,  155;  companies,  159,  160  ; in corn,  see  Corn ; in  foodstufls,  see
+Foodstuffs ; freedom  of,  54,  138, 1 59  ; in  oil,  see  Oil ; passive,  93  ; in  primeurs,  68 ; prominence  of
+Italy  in,  68 ; retail,  435,  471  ;
+routes,  see  Routes ; in  slaves,  see
+Slaves  ,*  speculative,  305  ; supervisors of,  258  ; transit,  148  ; transportation, 625  ; in  wine,  see  Wine  ; see  Commerce.
 
-Traders,  see  Merchants,  Dealers,  and Retail  traders.
+Traders,  see  Merchants,  Dealers,  and
+Retail  traders.
 
 Trades,  building,  541 ; of  Campania, 96 ; marks,  163,  515  ; organization of,  137.  506,  507,  540 ; of  Pompeii, 98,  514  ; secrets,  168.
 
@@ -16854,7 +17259,8 @@ policy,  172,  187,  189,  196,  308,  311,
 562,  582  ; foreign  policy,  307,  309, 315,  532  ; internal  policy,  313,  323, 355*  518,  519,  554*  598  ; opposition to.  III  ,*  revolts  under,  12 1,  301  ; urbanization,  129,  233,  287,  313, 318,  319,  329,  559 ; wars,  118,  146,
 147,  152,  207,  229,  310,  311,  325,
 336.  374.  393.  529 ; arch  of,  at
-Beneventum,  see  Beneventum ; at Timgad,  134 ; column  of,  102,  228, 312,  535.  585*  5S6.
+Beneventum,  see  Beneventum ; at
+Timgad,  134 ; column  of,  102,  228, 312,  535.  585*  5S6.
 
 Trajanopolis,  129,  233.
 
@@ -17031,7 +17437,8 @@ Ulpiana,  227,  229.
 Ulpii,  557.
 
 Uipius,  Aelianus  Papianus,  T.,  562  ;
-Appuleius  Eurycles,  M.,  530 ; Cornelius Laelianus,  392 ; Longinus,
+Appuleius  Eurycles,  M.,  530 ; Cor-
+nelius Laelianus,  392 ; Longinus,
 M.,558.
 
 Umbria,  14,  31,  59,  620.
@@ -17064,7 +17471,9 @@ hidex  of  Names  and  Subjects
 299.  305.  313.  318,  319,  328,  331-
 333.  336.  376-378.  494.  509,  512,
 
-609,  617  of  the  Alpine  provinces, 217;  of  Britain,  106;  of  Dacia, 309  ; of.  Dalmatia,  222,  223,  554 ; of  the  East,  50  ; of  Eg3rpt,  262,  273  ; of  Germany,  106  ; of  Greece,  509  ; of  Italy,  14,  22,  616  ; of  Macedonia, 234  ; of  Sicily,  196  ; of  Thrace,  233  ; of  the  West,  51 ; see  also  Africa, Asia  Minor,  Danube  lands,  Gaul, Spain,  Syria.
+609,  617  of  the  Alpine  provinces, 217;  of  Britain,  106;  of  Dacia, 309  ; of.  Dalmatia,  222,  223,  554 ; of  the  East,  50  ; of  Eg3rpt,  262,  273  ; of  Germany,  106  ; of  Greece,  509  ; of  Italy,  14,  22,  616  ; of  Macedonia, 234  ; of  Sicily,  196  ; of  Thrace,  233  ; of  the  West,  51 ; see  also  Africa,
+Asia  Minor,  Danube  lands,  Gaul,
+Spain,  Syria.
 
 Urgulanilla,  573.
 
@@ -17098,7 +17507,8 @@ Valens,  emperor,  562,  614.
 Vaientia,  547.
 
 Valeria  Atticilla,  580  ; Gai,  578.
-Valerian  (P.  Licinius  Valerianus),  emperor, 247,  390,  425,  568,  613.
+Valerian  (P.  Licinius  Valerianus),  em-
+peror, 247,  390,  425,  568,  613.
 Valeriana,  381.
 
 Valerius  Statilius  Castus,  425 ; C.,
@@ -17116,12 +17526,14 @@ Varciani,  555,
 
 Varius  Marcellus,  604.
 
-Varro,30,62,  63, 193, 495.  49b,  504»537- Varus,  53.
+Varro,30,62,  63, 193, 495.  49b,  504»537-
+Varus,  53.
 
 Vases,  71,  91  ; factory  of,  163,  538.
 Vecilius  Verecundus,  M,,  98.
 
-Vectigai  279  ; lenooinn,  532  ; vicesimae (probably  libertatis),  540.
+Vectigai  279  ; lenooinn,  532  ; vicesimae
+(probably  libertatis),  540.
 
 Vectigalia,  548,  593,  61 1.
 
@@ -17139,7 +17551,8 @@ Venidius  Rufus,  606.
 
 Venta  Silurum,  133,  213.
 
-Venus,  152,  238,  418,  508;  Augusta, 593  ; Genetrix,  76 ; Pompeiana, 98  ; temple  of,  at  Eryx,  194- Veranius  Philagrus,  Q.,  530.
+Venus,  152,  238,  418,  508;  Augusta, 593  ; Genetrix,  76 ; Pompeiana, 98  ; temple  of,  at  Eryx,  194-
+Veranius  Philagrus,  Q.,  530.
 
 Vercellae,  534.  *
 
@@ -17177,7 +17590,9 @@ Veterans,  auxiliaries,  201  ; barbarization  of,  395  ; city  aristocracy,  1
 28,  30,  31,  33,  58,  86,  498,  579 ;
 colonies,  see  Colonies ; liturgies, 607  ; native  aristocracy,  222,  253  ; owners  of  land  in  Egypt,  55,  266,
 270,  438,  502,  572,  577,  610,  626,
-627;  privileges  for,  354;  religion  of, 560;  Romanizing  influence,  232  ; settlement  of,  51,  in  Africa,  279, 280,  580-582,  in  the  border  lands, 458,  601,  619,  near  forts,  211,  in Germany,  205,  212,  in  Italy  by Trajan,  308,  31 1,  587,  in  Palestine, 568  ; village  aristocracy,  446,  569, 570;  well-to-do  landowners,  71,
+627;  privileges  for,  354;  religion  of, 560;  Romanizing  influence,  232  ; settlement  of,  51,  in  Africa,  279, 280,  580-582,  in  the  border  lands, 458,  601,  619,  near  forts,  211,  in
+Germany,  205,  212,  in  Italy  by
+Trajan,  308,  31 1,  587,  in  Palestine, 568  ; village  aristocracy,  446,  569, 570;  well-to-do  landowners,  71,
 176,  213,  215,  229,  577.
 
 Vetidius  Juvenalis,  Q.,  292.
@@ -17223,7 +17638,8 @@ representation  of,  272,  290.
 Vineyards,  249,  504  ; capitalistic,  30  ;
 dekruction  of,  2,  21,  278  ; divine protector  of,  242  ; implements  for work  in,  64  ; investment  of  money in,  22,  23  ; labour  in,  191,  245,  566  ; model,  61  ; preponderance  of,  on private  estates  in  Egypt,  439,  440,
 
-■ 576,  577,  623,  627  ; private  property In  -Egypt,  261  ; protection  of,  568  ;
+■ 576,  577,  623,  627  ; private  property
+In  -Egypt,  261  ; protection  of,  568  ;
 
 ^ representations  of,  184,  430 ; on waste  land,  545.
 
@@ -17289,13 +17705,15 @@ merchants,  see  Merchants.
 Wild  beasts,  import  of,  69.
 
 "Wine,-  for  the  army,  153,  208,  209;
-; ,,  business  in,  92,  184 ; aS'  currency ^ I f ,'.4Sbrf  dealers  in,  152*  210,  380,  532  ;
+; ,,  business  in,  92,  184 ; aS'  currency ^
+I f ,'.4Sbrf  dealers  in,  152*  210,  380,  532  ;
 
 mill 548,  564.
 
 Vicibr,  Arriiis,  599;  Aurelius,  381, 383,  613,  618,  O21.
 
-Victorinas,  miied  aisa  Verota,  399- Victory,  44,  7b,  134,  3S2,  418,  450.
+Victorinas,  miied  aisa  Verota,  399-
+Victory,  44,  7b,  134,  3S2,  418,  450.
 Victualling  of  the  army,  sm  Army  ;
 of  the  cities,  139,  4^^,  424,  435,
 
@@ -17325,7 +17743,10 @@ industrial  concerns  in,  166,  209, 53S,  539  ; luxurious,  30  ; Pompeian, s
 rusticae,  31, 62, 63,  298,  495-497» 514-516  ; Sardinia,  547  ; Syka,  244,
 245,  566.
 
-Villas,  d'Anth6e,  166,  539  ; of  Boliendorf,  549 ; Camilliana,  575 ; of Chedworth,  214,  538  ; of  Chiragan, 203,  538,  548  ; of  Darenth,  538  ; of Dautenheim,  549  ; of  Otrang,  549  ; of  Pforzheim,  549  ; of  Stahl,  549.
+Villas,  d'Anth6e,  166,  539  ; of  Boliendorf,  549 ; Camilliana,  575 ; of
+Chedworth,  214,  538  ; of  Chiragan, 203,  538,  548  ; of  Darenth,  538  ; of
+Dautenheim,  549  ; of  Otrang,  549  ;
+of  Pforzheim,  549  ; of  Stahl,  549.
 Viminacium,  143,  226,  554.
 Vindemitores,  504.
 
@@ -17425,7 +17846,8 @@ S ' . . ..  . • 575  ■
 
 1083  ■ . . . » 5'^
 
-P.  Br.  Mus.— Greek  Papyri  im  the BfUish  M useiim.  Catalogue  with
+P.  Br.  Mus.— Greek  Papyri  im  the
+BfUish  M useiim.  Catalogue  with
 
 ' . TeMs,  i-v,  iS93“^9I7‘
 
@@ -17451,7 +17873,8 @@ iii.  No.  900,  p.  89  . . 574f  575
 
 p,  — Papyrus  Caitamth  edited  by
 
-Grenfell  and  Hunt,  ArcMv  fur Papynisfofsckung,  iii,  55
+Grenfell  and  Hunt,  ArcMv  fur
+Papynisfofsckung,  iii,  55
 
 CoL  II,  1-7  . . . 599
 
@@ -17537,8 +17960,10 @@ scrits  et  publics  par  J.  Nicole,
 
 I . . . . p.  607
 
-P.  .Class,  Phil  — A . Group  " of  Greek  ' Papyrus  Texis,  edited  by  E.  J.
-Goodspeed.  Classical  Philology , i,  1906,
+P.  .Class,  Phil  — A . Group  " of  Greek  '
+Papyrus  Texis,  edited  by  E.  J.
+Goodspeed.  Classical  Philology ,
+i,  1906,
 
 p,  168  . . . • 574
 
@@ -17554,7 +17979,8 @@ p,  p. — Corpus  Papyrorum  Raineri, hrsg.  von  C.  Wessely,  1895.
 
 P.Fay.  — Fayum  Towns  and  their
 
-' Papyri,  edited  by  Grenfell, Hunt,  and  Hogarth,  1900.
+' Papyri,  edited  by  Grenfell,
+Hunt,  and  Hogarth,  1900.
 
 20  - • • •
 
@@ -17701,11 +18127,13 @@ P.  Hamb.  — Griechische  Papyrusurkunden  der  Hamburger  Stadthibliothek,  h
 626
 606  <
 
-P.  Hih.—The  Hibeh  Papyri,  edited  by Grenfell  and  Hunt,  1906.
+P.  Hih.—The  Hibeh  Papyri,  edited  by
+Grenfell  and  Hunt,  1906.
 
 67  . . . • ^24
 
-P.  Lips.  — Griechische  Urkunden,  der Papyrussammlung  ^ zu  Leipzig, hrsg.  von  L.  Mitteis,  1906.
+P.  Lips.  — Griechische  Urkunden,  der
+Papyrussammlung  ^ zu  Leipzig, hrsg.  von  L.  Mitteis,  1906.
 
 45  . . . ■ 624
 
@@ -17776,7 +18204,10 @@ i68i  . . . . 57^
 
 1829  ■ ....  t>3c->
 
-P,  Ryl.-—Caialogm  of  ihe  Greek  Papyri in  ihe  John  ’ Eyiands  Libniry, Manchester,  vof.  ii,  edited  6y J ohnsoii,  Ma  rt  i ii , a nd  H unt,  1 913.
+P,  Ryl.-—Caialogm  of  ihe  Greek  Papyri
+in  ihe  John  ’ Eyiands  Libniry,
+Manchester,  vof.  ii,  edited  6y
+J ohnsoii,  Ma  rt  i ii , a nd  H unt,  1 913.
 
 75  ■ • • ■
 
@@ -17800,7 +18231,8 @@ ff.  . . . 574-57<>
 
 • 574
 
-p. — K.  ThuneU,  Siiologen-Papyri (i*ap.  Berl.  Inv.,  Nos.  ii537»
+p. — K.  ThuneU,  Siiologen-Papyri
+(i*ap.  Berl.  Inv.,  Nos.  ii537»
 11540, 11541. 11545).
 i . . . . 573-575
 
@@ -17875,7 +18307,10 @@ p.  57^ 577*579
 
 626
 
-P.  Sirassb. — Griechische  Papyrus  der Universitdts-  und  Landeshiblioihek  zu  Strasshurgy  lirsg.  von F.  Preisigke,  1912.
+P.  Sirassb. — Griechische  Papyrus  der
+Universitdts-  und  Landeshiblio-
+ihek  zu  Strasshurgy  lirsg.  von
+F.  Preisigke,  1912.
 
 30  •
 
@@ -17925,7 +18360,8 @@ iished).
 
 Inv.  No.  56  . . . 623,  626
 
-H.  I.  Bell,  Jews  and  Christians  in Egypiy  3:924*
+H.  I.  Bell,  Jews  and  Christians  in
+Egypiy  3:924*
 
 Letter  of  the  Emperor
 
@@ -17939,9 +18375,12 @@ No.  76,  p.  95  • • 5t>9,
 
 84,  p.  201  . .5^9
 
-I P.  Jouguet,  ' Un  edit  d^Hadrien  ^ in Rev.  it.gr.,  33  {1920). p.  375  . p.  589
+I P.  Jouguet,  ' Un  edit  d^Hadrien  ^ in
+Rev.  it.gr.,  33  {1920).
+p.  375  . p.  589
 
-P.  M.  Meyer,  Jurist.  Pap.  (Juristische Papyri.  Erkldrung  von  Urkunden  zur  Einfuhning  in  die juristische  Papyruskunde,  igao).
+P.  M.  Meyer,  Jurist.  Pap.  (Juristische
+Papyri.  Erkldrung  von  Urkunden  zur  Einfuhning  in  die juristische  Papyruskunde,  igao).
 No.  X . . ■ ■ . ■ ■ ' . 584  :
 
 ■ 51  . . 540' ' .
@@ -17958,7 +18397,10 @@ No.  69  . , . 623
 
 375  • • * 606, 625
 
-F.  Preisigke,  P.  Cairo. — Griechische Ui^unden  des  aegypUschen  Museums zu  Kairo,  hrsg.  von Preisigke,  1911.
+F.  Preisigke,  P.  Cairo. — Griechische
+Ui^unden  des  aegypUschen  Mu-
+seums zu  Kairo,  hrsg.  von
+Preisigke,  1911.
 
 4 . . . . 628
 
@@ -17974,14 +18416,17 @@ F.  Preisigke,  S.  B. — Sammelbuch  griechischer  Urkunden  aus  A egypten, i
 
 5670  . . • » 573
 
-Stud.  Pal. — Studien  zur  Palaeographie und  Papyruskunde,  hrsg.  von Wessely,  i-xvii,  1901-1917. i.  No.  34  . . 625
+Stud.  Pal. — Studien  zur  Palaeographie und  Papyruskunde,  hrsg.  von
+Wessely,  i-xvii,  1901-1917.
+i.  No.  34  . . 625
 
 xvii.  p.  29  ff.  . . 577
 
 W.  Weber  in  Hermes,  50  (1915).
 p.  47  ff.  . . ' . 519
 
-C.  Wessely,  Catal.  P.  R. — Catalogus Papyrorum  Rainer i in  Stud.  Pal,, vols.  XX,  xxii.
+C.  Wessely,  Catal.  P.  R. — Catalogus
+Papyrorum  Rainer i in  Stud.  Pal,, vols.  XX,  xxii.
 
 i.  35  . . . . 605
 
@@ -18315,7 +18760,8 @@ C/,  J",
 , 8021
 ' ■ 8060
 
-■ 8112 '8169
+■ 8112
+'8169
 
 8197
 
@@ -18930,7 +19376,8 @@ xiL  2459-2460
 
 5874  „ •
 
-p.  160  ff.  ♦ xiii  3652 ' 4228
+p.  160  ff.  ♦ xiii  3652
+' 4228
 5010
 ' , 6211 .^358
 . : , ,6618
@@ -19061,7 +19508,8 @@ iMscr.—ami
 830  , . . 533
 
 R.  R. — insfripiiinies  Gmtcm  ad res  Romanus  pvriiuenies,  I fed.
-R.  Cagnat.  !.  Toiitain,  !■*.  JougiietK  ' iii-iv  (ed,  R.  Cagnat, C.T.  Lafaye).
+R.  Cagnat.  !.  Toiitain,  !■*.  JougiietK  ' iii-iv  (ed,  R.  Cagnat,
+C.T.  Lafaye).
 
 .421  » . • 533
 
@@ -19079,7 +19527,8 @@ S84  . . • * .
 
 1262  . * . . 527
 
-Faults, ed.  7.~C.  G.  Bruns,  Fonies  iuris Romani  aniiqui  {7th  ed,  by
+Faults, ed.  7.~C.  G.  Bruns,  Fonies  iuris
+Romani  aniiqui  {7th  ed,  by
 
 O,  Grademvitz),  1909.
 p.  129  ff.  No.  28  . . 54^
@@ -19098,7 +19547,8 @@ p.  302  116,3  . 545
 
 p.  300  ff.  185,  3 , 545
 
-Gf,  BiaL  Inschr,  — Sammkmg  dei grieckisoken  Dialekiinschrifien hrsg.  von  H.  Collitz  unci  F Becbtel,  i~iv,  1884-1915.
+Gf,  BiaL  Inschr,  — Sammkmg  dei grieckisoken  Dialekiinschrifien hrsg.  von  H.  Collitz  unci  F
+Becbtel,  i~iv,  1884-1915.
 
 ^ 3632,  . , ' . • 5^7
 
@@ -19216,7 +19666,8 @@ S'
 
 509, 580 1
 
-L.  Al. — Inscriptions  Laiines  de VAlgirie,  eel.  S.  Gsell,  i,  1922.
+L.  Al. — Inscriptions  Laiines  de
+VAlgirie,  eel.  S.  Gsell,  i,  1922.
 
 89
 
@@ -19292,7 +19743,8 @@ L.  Al. — Inscriptions  Laiines  de VAlgirie,  eel.  S.  Gsell,  i,  1922.
 
 582
 
-Lm  imeripUans  d*Uchi  Majm^  par A.  Merlin  et  L.  Poinssot*  1908.
+Lm  imeripUans  d*Uchi  Majm^  par
+A.  Merlin  et  L.  Poinssot*  1908.
 
 P 3;
 
@@ -19304,7 +19756,8 @@ P-  5*
 
 583
 
-Jnschriften  mn  Magnesia.  — Die  ■ inschrifien  von  Magnesia  mu Maemder,  lirsg.  vcm  O.  Kern.
+Jnschriften  mn  Magnesia.  — Die  ■ inschrifien  von  Magnesia  mu
+Maemder,  lirsg.  vcm  O.  Kern.
 
 1900.
 
@@ -19312,7 +19765,8 @@ No.  114  . • 'P‘ 51^^
 
 B.  Latyshev,  L O.  S.  P.  ii.  — in-
 
-scripiioms  Orae  Sepieniritmaiis  Fonii  Euxini  uraecae  ri  • Latinae,  ed.  B.  LatysciKfv, vol.  i,  ed.  2,  1916  ; vesi.  ii, ed.  I,  1885;  vol.  IV,  ed.  1,
+scripiioms  Orae  Sepieniritmaiis  Fonii  Euxini  uraecae  ri  •
+Latinae,  ed.  B.  LatysciKfv, vol.  i,  ed.  2,  1916  ; vesi.  ii, ed.  I,  1885;  vol.  IV,  ed.  1,
 
 1901,
 
@@ -19544,7 +19998,8 @@ itiij.  p ihh
 
 tiiilh  p.  35-
 
-p.  iii;  ft, p.  4ji»  fi KM.p  p,  i8  .
+p.  iii;  ft, p.  4ji»  fi
+KM.p  p,  i8  .
 p,  ri/  if.
 p.  /7  tf.
 
@@ -19554,7 +20009,8 @@ ii.  No.  19  .
 
 ■ 28  .
 
-■ , ■ . 60 61  “^^3 64  ff.
+■ , ■ . 60
+61  “^^3 64  ff.
 
 iii.  No.  I€>~i2
 
@@ -19673,7 +20129,8 @@ p,  20,  No.  30  ■ . . 3S5
 
 ■ ■■p..i75*  ' ‘ ■ * • 535
 
-Hisiria  {V.  Firvaii,  111 Rfmidtr),
+Hisiria  {V.  Firvaii,  111
+Rfmidtr),
 
 iv.  p.  101  ff.,  No.  3?)
 
@@ -19940,7 +20397,8 @@ Index  of  Tapyri.
 
 C.  Patm,  ■ Sandschak  in
 
-•Albanien  , m Schr.  d.  Baimn Komm.  ,
+•Albanien  , m Schr.  d.  Baimn
+Komm.  ,
 
 3 (1904)1  P- • . <P'03o
 
@@ -19968,4 +20426,5 @@ P-  50.  Xo.  10.5,
 
 'ig-  45
 
-Pnmui  in  Bnslmdrn  Oxroitn  Un.vEKsuv By  Ji,hH  Johmofu  Pfinier  io  Ike  Unmrsity
+Pnmui  in  Bnslmdrn  Oxroitn  Un.vEKsuv
+By  Ji,hH  Johmofu  Pfinier  io  Ike  Unmrsity

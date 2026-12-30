@@ -44,15 +44,18 @@ CHAPTER III
 WHEREIN IS RELATED THE DROLL WAY IN WHICH DON QUIXOTE HAD HIMSELF
 DUBBED A KNIGHT
 
-CHAPTER IV OF WHAT HAPPENED TO OUR KNIGHT WHEN HE LEFT THE INN
+CHAPTER IV
+OF WHAT HAPPENED TO OUR KNIGHT WHEN HE LEFT THE INN
 
-CHAPTER V IN WHICH THE NARRATIVE OF OUR KNIGHT’S MISHAP IS CONTINUED
+CHAPTER V
+IN WHICH THE NARRATIVE OF OUR KNIGHT’S MISHAP IS CONTINUED
 
 CHAPTER VI
 OF THE DIVERTING AND IMPORTANT SCRUTINY WHICH THE CURATE AND THE
 BARBER MADE IN THE LIBRARY OF OUR INGENIOUS GENTLEMAN
 
-CHAPTER VII OF THE SECOND SALLY OF OUR WORTHY KNIGHT DON QUIXOTE OF LA MANCHA
+CHAPTER VII
+OF THE SECOND SALLY OF OUR WORTHY KNIGHT DON QUIXOTE OF LA MANCHA
 
 CHAPTER VIII
 OF THE GOOD FORTUNE WHICH THE VALIANT DON QUIXOTE HAD IN THE
@@ -67,9 +70,11 @@ CHAPTER X
 OF THE PLEASANT DISCOURSE THAT PASSED BETWEEN DON QUIXOTE AND HIS
 SQUIRE SANCHO PANZA
 
-CHAPTER XI OF WHAT BEFELL DON QUIXOTE WITH CERTAIN GOATHERDS
+CHAPTER XI
+OF WHAT BEFELL DON QUIXOTE WITH CERTAIN GOATHERDS
 
-CHAPTER XII OF WHAT A GOATHERD RELATED TO THOSE WITH DON QUIXOTE
+CHAPTER XII
+OF WHAT A GOATHERD RELATED TO THOSE WITH DON QUIXOTE
 
 CHAPTER XIII
 IN WHICH IS ENDED THE STORY OF THE SHEPHERDESS MARCELA, WITH OTHER
@@ -119,7 +124,8 @@ CHAPTER XXIII
 OF WHAT BEFELL DON QUIXOTE IN THE SIERRA MORENA, WHICH WAS ONE OF
 THE RAREST ADVENTURES RELATED IN THIS VERACIOUS HISTORY
 
-CHAPTER XXIV IN WHICH IS CONTINUED THE ADVENTURE OF THE SIERRA MORENA
+CHAPTER XXIV
+IN WHICH IS CONTINUED THE ADVENTURE OF THE SIERRA MORENA
 
 CHAPTER XXV
 WHICH TREATS OF THE STRANGE THINGS THAT HAPPENED TO THE STOUT
@@ -151,18 +157,22 @@ CHAPTER XXXI
 OF THE DELECTABLE DISCUSSION BETWEEN DON QUIXOTE AND SANCHO PANZA,
 HIS SQUIRE, TOGETHER WITH OTHER INCIDENTS
 
-CHAPTER XXXII WHICH TREATS OF WHAT BEFELL DON QUIXOTE’S PARTY AT THE INN
+CHAPTER XXXII
+WHICH TREATS OF WHAT BEFELL DON QUIXOTE’S PARTY AT THE INN
 
-CHAPTER XXXIII IN WHICH IS RELATED THE NOVEL OF “THE ILL-ADVISED CURIOSITY”
+CHAPTER XXXIII
+IN WHICH IS RELATED THE NOVEL OF “THE ILL-ADVISED CURIOSITY”
 
-CHAPTER XXXIV IN WHICH IS CONTINUED THE NOVEL OF “THE ILL-ADVISED CURIOSITY”
+CHAPTER XXXIV
+IN WHICH IS CONTINUED THE NOVEL OF “THE ILL-ADVISED CURIOSITY”
 
 CHAPTER XXXV
 WHICH TREATS OF THE HEROIC AND PRODIGIOUS BATTLE DON QUIXOTE HAD
 WITH CERTAIN SKINS OF RED WINE, AND BRINGS THE NOVEL OF “THE
 ILL-ADVISED CURIOSITY” TO A CLOSE
 
-CHAPTER XXXVI WHICH TREATS OF MORE CURIOUS INCIDENTS THAT OCCURRED AT THE INN
+CHAPTER XXXVI
+WHICH TREATS OF MORE CURIOUS INCIDENTS THAT OCCURRED AT THE INN
 
 CHAPTER XXXVII
 IN WHICH IS CONTINUED THE STORY OF THE FAMOUS PRINCESS MICOMICONA,
@@ -172,11 +182,14 @@ CHAPTER XXXVIII
 WHICH TREATS OF THE CURIOUS DISCOURSE DON QUIXOTE DELIVERED ON
 ARMS AND LETTERS
 
-CHAPTER XXXIX WHEREIN THE CAPTIVE RELATES HIS LIFE AND ADVENTURES
+CHAPTER XXXIX
+WHEREIN THE CAPTIVE RELATES HIS LIFE AND ADVENTURES
 
-CHAPTER XL IN WHICH THE STORY OF THE CAPTIVE IS CONTINUED.
+CHAPTER XL
+IN WHICH THE STORY OF THE CAPTIVE IS CONTINUED.
 
-CHAPTER XLI IN WHICH THE CAPTIVE STILL CONTINUES HIS ADVENTURES
+CHAPTER XLI
+IN WHICH THE CAPTIVE STILL CONTINUES HIS ADVENTURES
 
 CHAPTER XLII
 WHICH TREATS OF WHAT FURTHER TOOK PLACE IN THE INN, AND OF
@@ -186,7 +199,8 @@ CHAPTER XLIII
 WHEREIN IS RELATED THE PLEASANT STORY OF THE MULETEER, TOGETHER
 WITH OTHER STRANGE THINGS THAT CAME TO PASS IN THE INN
 
-CHAPTER XLIV IN WHICH ARE CONTINUED THE UNHEARD-OF ADVENTURES OF THE INN
+CHAPTER XLIV
+IN WHICH ARE CONTINUED THE UNHEARD-OF ADVENTURES OF THE INN
 
 CHAPTER XLV
 IN WHICH THE DOUBTFUL QUESTION OF MAMBRINO’S HELMET AND THE
@@ -317,7 +331,8 @@ As before, the Dey tried to force him to name his accomplices. Everything was ma
 
 The poverty-stricken Cervantes family had been all this time trying once more to raise the ransom money, and at last a sum of three hundred ducats was got together and entrusted to the Redemptorist Father Juan Gil, who was about to sail for Algiers. The Dey, however, demanded more than double the sum offered, and as his term of office had expired and he was about to sail for Constantinople, taking all his slaves with him, the case of Cervantes was critical. He was already on board heavily ironed, when the Dey at length agreed to reduce his demand by one-half, and Father Gil by borrowing was able to make up the amount, and on September 19, 1580, after a captivity of five years all but a week, Cervantes was at last set free. Before long he discovered that Blanco de Paz, who claimed to be an officer of the Inquisition, was now concocting on false evidence a charge of misconduct to be brought against him on his return to Spain. To checkmate him Cervantes drew up a series of twenty-five questions, covering the whole period of his captivity, upon which he requested Father Gil to take the depositions of credible witnesses before a notary. Eleven witnesses taken from among the principal captives in Algiers deposed to all the facts above stated and to a great deal more besides. There is something touching in the admiration, love, and gratitude we see struggling to find expression in the formal language of the notary, as they testify one after another to the good deeds of Cervantes, how he comforted and helped the weak-hearted, how he kept up their drooping courage, how he shared his poor purse with this deponent, and how “in him this deponent found father and mother.”
 
-On his return to Spain he found his old regiment about to march for Portugal to support Philip’s claim to the crown, and utterly penniless now, had no choice but to rejoin it. He was in the expeditions to the Azores in 1582 and the following year, and on the conclusion of the war returned to Spain in the autumn of 1583, bringing with him the manuscript of his pastoral romance, the “Galatea,” and probably also, to judge by internal evidence, that of the first portion of “Persiles and Sigismunda.” He also brought back with him, his biographers assert, an infant daughter, the offspring of an amour, as some of them with great circumstantiality inform us, with a Lisbon lady of noble birth, whose name, however, as well as that of the street she lived in, they omit to mention. The sole foundation for all this is that in 1605 there certainly was living in the family of Cervantes a Dona Isabel de Saavedra, who is described in an official document as his natural daughter, and then twenty years of age.
+On his return to Spain he found his old regiment about to march for Portugal to support Philip’s claim to the crown, and utterly penniless now, had no choice but to rejoin it. He was in the expeditions to the Azores in 1582 and the following year, and on the conclusion of the war returned to Spain in the autumn of 1583, bringing with him the manuscript of his pastoral romance, the “Galatea,” and probably also, to judge by internal evidence, that of the first portion of “Persiles and
+Sigismunda.” He also brought back with him, his biographers assert, an infant daughter, the offspring of an amour, as some of them with great circumstantiality inform us, with a Lisbon lady of noble birth, whose name, however, as well as that of the street she lived in, they omit to mention. The sole foundation for all this is that in 1605 there certainly was living in the family of Cervantes a Dona Isabel de Saavedra, who is described in an official document as his natural daughter, and then twenty years of age.
 
 With his crippled left hand promotion in the army was hopeless, now that Don John was dead and he had no one to press his claims and services, and for a man drawing on to forty life in the ranks was a dismal prospect; he had already a certain reputation as a poet; he made up his mind, therefore, to cast his lot with literature, and for a first venture committed his “Galatea” to the press. It was published, as Salva y Mallen shows conclusively, at Alcala, his own birth-place, in 1585 and no doubt helped to make his name more widely known, but certainly did not do him much good in any other way.
 
@@ -421,7 +436,8 @@ His development in this respect is as remarkable as in any other. In the First P
 
 In the Second Part it is the spirit rather than the incidents of the chivalry romances that is the subject of the burlesque. Enchantments of the sort travestied in those of Dulcinea and the Trifaldi and the cave of Montesinos play a leading part in the later and inferior romances, and another distinguishing feature is caricatured in Don Quixote’s blind adoration of Dulcinea. In the romances of chivalry love is either a mere animalism or a fantastic idolatry. Only a coarse-minded man would care to make merry with the former, but to one of Cervantes’ humour the latter was naturally an attractive subject for ridicule. Like everything else in these romances, it is a gross exaggeration of the real sentiment of chivalry, but its peculiar extravagance is probably due to the influence of those masters of hyperbole, the Provencal poets. When a troubadour professed his readiness to obey his lady in all things, he made it incumbent upon the next comer, if he wished to avoid the imputation of tameness and commonplace, to declare himself the slave of her will, which the next was compelled to cap by some still stronger declaration; and so expressions of devotion went on rising one above the other like biddings at an auction, and a conventional language of gallantry and theory of love came into being that in time permeated the literature of Southern Europe, and bore fruit, in one direction in the transcendental worship of Beatrice and Laura, and in another in the grotesque idolatry which found exponents in writers like Feliciano de Silva. This is what Cervantes deals with in Don Quixote’s passion for Dulcinea, and in no instance has he carried out the burlesque more happily. By keeping Dulcinea in the background, and making her a vague shadowy being of whose very existence we are left in doubt, he invests Don Quixote’s worship of her virtues and charms with an additional extravagance, and gives still more point to the caricature of the sentiment and language of the romances.
 
-One of the great merits of “Don Quixote,” and one of the qualities that have secured its acceptance by all classes of readers and made it the most cosmopolitan of books, is its simplicity. There are, of course, points obvious enough to a Spanish seventeenth century audience which do not immediately strike a reader now-a-days, and Cervantes often takes it for granted that an allusion will be generally understood which is only intelligible to a few. For example, on many of his readers in Spain, and most of his readers out of it, the significance of his choice of a country for his hero is completely lost. It would be going too far to say that no one can thoroughly comprehend “Don Quixote” without having seen La Mancha, but undoubtedly even a glimpse of La Mancha will give an insight into the meaning of Cervantes such as no commentator can give. Of all the regions of Spain it is the last that would suggest the idea of romance. Of all the dull central plateau of the Peninsula it is the dullest tract. There is something impressive about the grim solitudes of Estremadura; and if the plains of Leon and Old Castile are bald and dreary, they are studded with old cities renowned in history and rich in relics of the past. But there is no redeeming feature in the Manchegan landscape; it has all the sameness of the desert without its dignity; the few towns and villages that break its monotony are mean and commonplace, there is nothing venerable about them, they have not even the picturesqueness of poverty; indeed, Don Quixote’s own village, Argamasilla, has a sort of oppressive respectability in the prim regularity of its streets and houses; everything is ignoble; the very windmills are the ugliest and shabbiest of the windmill kind.
+One of the great merits of “Don Quixote,” and one of the qualities that have secured its acceptance by all classes of readers and made it the most cosmopolitan of books, is its simplicity. There are, of course, points obvious enough to a Spanish seventeenth century audience which do not immediately strike a reader now-a-days, and Cervantes often takes it for granted that an allusion will be generally understood which is only intelligible to a few. For example, on many of his readers in Spain, and most of his readers out of it, the significance of his choice of a country for his hero is completely lost. It would be going too far to say that no one can thoroughly comprehend “Don Quixote” without having seen La Mancha, but undoubtedly even a glimpse of La Mancha will give an insight into the meaning of Cervantes such as no commentator can give. Of all the regions of Spain it is the last that would suggest the idea of romance. Of all the dull central plateau of the Peninsula it is the dullest tract. There is something impressive about the grim solitudes of Estremadura; and if the plains of Leon and Old Castile are bald and dreary, they are studded with old cities renowned in history and rich in relics of the past. But there is no redeeming feature in the Manchegan landscape; it has all the sameness of the desert without its dignity; the few towns and villages that break its monotony are mean and commonplace, there is nothing venerable about them, they have not even the picturesqueness of poverty; indeed, Don Quixote’s own village,
+Argamasilla, has a sort of oppressive respectability in the prim regularity of its streets and houses; everything is ignoble; the very windmills are the ugliest and shabbiest of the windmill kind.
 
 To anyone who knew the country well, the mere style and title of “Don Quixote of La Mancha” gave the key to the author’s meaning at once. La Mancha as the knight’s country and scene of his chivalries is of a piece with the pasteboard helmet, the farm-labourer on ass-back for a squire, knighthood conferred by a rascally ventero, convicts taken for victims of oppression, and the rest of the incongruities between Don Quixote’s world and the world he lived in, between things as he saw them and things as they were.
 
@@ -512,7 +528,8 @@ Win the attention of the wise,
 Whoso indites frivolities,
     Will but by simpletons be sought.
 
-AMADIS OF GAUL To Don Quixote of la Mancha
+AMADIS OF GAUL
+To Don Quixote of la Mancha
 
 SONNET
 
@@ -527,10 +544,12 @@ Off the bare earth and on earth’s fruits didst dine;
 Live thou, of thine eternal glory sure.
     So long as on the round of the fourth sphere
     The bright Apollo shall his coursers steer,
-In thy renown thou shalt remain secure, Thy country’s name in story shall endure,
+In thy renown thou shalt remain secure,
+Thy country’s name in story shall endure,
     And thy sage author stand without a peer.
 
-DON BELIANIS OF GREECE To Don Quixote of la Mancha
+DON BELIANIS OF GREECE
+To Don Quixote of la Mancha
 
 SONNET
 
@@ -549,7 +568,8 @@ Yet—though above yon horned moon enthroned
         My fortune seems to sit—great Quixote, still
     Envy of thy achievements fills my soul.
 
-THE LADY OF ORIANA To Dulcinea del Toboso
+THE LADY OF ORIANA
+To Dulcinea del Toboso
 
 SONNET
 
@@ -568,7 +588,8 @@ As led thee gentle Quixote to dismiss!
     None would I envy, all would envy me,
         And happiness be mine without alloy.
 
-GANDALIN, SQUIRE OF AMADIS OF GAUL, To Sancho Panza, squire of Don Quixote
+GANDALIN, SQUIRE OF AMADIS OF GAUL,
+To Sancho Panza, squire of Don Quixote
 
 SONNET
 
@@ -617,7 +638,8 @@ A trick I learned from Lazaril—,
 When with a piece of straw so neat—
 The blind man of his wine he cheat—.
 
-ORLANDO FURIOSO To Don Quixote of La Mancha
+ORLANDO FURIOSO
+To Don Quixote of La Mancha
 
 SONNET
 
@@ -655,7 +677,8 @@ But, Gothic Quixote, happier thou dost prove,
         For thou dost live in Dulcinea’s name,
     And famous, honoured, wise, she lives in thee.
 
-FROM SOLISDAN To Don Quixote of La Mancha
+FROM SOLISDAN
+To Don Quixote of La Mancha
 
 SONNET
 
@@ -674,7 +697,8 @@ If the fair Dulcinea, your heart’s queen,
 That Sancho was a sorry go-between:
         A booby he, hard-hearted she, and you no lover.
 
-DIALOGUE Between Babieca and Rocinante
+DIALOGUE
+Between Babieca and Rocinante
 
 SONNET
 
@@ -718,11 +742,13 @@ _Non bene pro toto libertas venditur auro;_
 
 and then refer in the margin to Horace, or whoever said it; or, if you allude to the power of death, to come in with--
 
-_Pallida mors Aequo pulsat pede pauperum tabernas, Regumque turres._
+_Pallida mors Aequo pulsat pede pauperum tabernas,
+Regumque turres._
 
 “If it be friendship and the love God bids us bear to our enemy, go at once to the Holy Scriptures, which you can do with a very small amount of research, and quote no less than the words of God himself: Ego autem dico vobis: diligite inimicos vestros. If you speak of evil thoughts, turn to the Gospel: De corde exeunt cogitationes malae. If of the fickleness of friends, there is Cato, who will give you his distich:
 
-_Donec eris felix multos numerabis amicos, Tempora si fuerint nubila, solus eris._
+_Donec eris felix multos numerabis amicos,
+Tempora si fuerint nubila, solus eris._
 
 “With these and such like bits of Latin they will take you for a grammarian at all events, and that now-a-days is no small honour and profit.
 
@@ -784,11 +810,13 @@ At this moment it so happened that a swineherd who was going through the stubble
 
 The incomprehensible language and the unpromising looks of our cavalier only increased the ladies’ laughter, and that increased his irritation, and matters might have gone farther if at that moment the landlord had not come out, who, being a very fat man, was a very peaceful one. He, seeing this grotesque figure clad in armour that did not match any more than his saddle, bridle, lance, buckler, or corselet, was not at all indisposed to join the damsels in their manifestations of amusement; but, in truth, standing in awe of such a complicated armament, he thought it best to speak him fairly, so he said, “Señor Caballero, if your worship wants lodging, bating the bed (for there is not one in the inn) there is plenty of everything else here.” Don Quixote, observing the respectful bearing of the Alcaide of the fortress (for so innkeeper and inn seemed in his eyes), made answer, “Sir Castellan, for me anything will suffice, for
 
-‘My armour is my only wear, My only rest the fray.’”
+‘My armour is my only wear,
+My only rest the fray.’”
 
 The host fancied he called him Castellan because he took him for a “worthy of Castile,” though he was in fact an Andalusian, and one from the strand of San Lucar, as crafty a thief as Cacus and as full of tricks as a student or a page. “In that case,” said he,
 
-“‘Your bed is on the flinty rock, Your sleep to watch alway;’
+“‘Your bed is on the flinty rock,
+Your sleep to watch alway;’
 
 and if so, you may dismount and safely reckon upon any quantity of sleeplessness under this roof for a twelvemonth, not to say for a single night.” So saying, he advanced to hold the stirrup for Don Quixote, who got down with great difficulty and exertion (for he had not broken his fast all day), and then charged the host to take great care of his horse, as he was the best bit of flesh that ever ate bread in this world. The landlord eyed him over but did not find him as good as Don Quixote said, nor even half as good; and putting him up in the stable, he returned to see what might be wanted by his guest, whom the damsels, who had by this time made their peace with him, were now relieving of his armour. They had taken off his breastplate and backpiece, but they neither knew nor saw how to open his gorget or remove his make-shift helmet, for he had fastened it with green ribbons, which, as there was no untying the knots, required to be cut. This, however, he would not by any means consent to, so he remained all the evening with his helmet on, the drollest and oddest figure that can be imagined; and while they were removing his armour, taking the baggages who were about it for ladies of high degree belonging to the castle, he said to them with great sprightliness:
 
@@ -839,7 +867,8 @@ Day was dawning when Don Quixote quitted the inn, so happy, so gay, so exhilarat
 
 He had not gone far, when out of a thicket on his right there seemed to come feeble cries as of some one in distress, and the instant he heard them he exclaimed, “Thanks be to heaven for the favour it accords me, that it so soon offers me an opportunity of fulfilling the obligation I have undertaken, and gathering the fruit of my ambition. These cries, no doubt, come from some man or woman in want of help, and needing my aid and protection;” and wheeling, he turned Rocinante in the direction whence the cries seemed to proceed. He had gone but a few paces into the wood, when he saw a mare tied to an oak, and tied to another, and stripped from the waist upwards, a youth of about fifteen years of age, from whom the cries came. Nor were they without cause, for a lusty farmer was flogging him with a belt and following up every blow with scoldings and commands, repeating, “Your mouth shut and your eyes open!” while the youth made answer, “I won’t do it again, master mine; by God’s passion I won’t do it again, and I’ll take more care of the flock another time.”
 
-Seeing what was going on, Don Quixote said in an angry voice, “Discourteous knight, it ill becomes you to assail one who cannot defend himself; mount your steed and take your lance” (for there was a lance leaning against the oak to which the mare was tied), “and I will make you know that you are behaving as a coward.” The farmer, seeing before him this figure in full armour brandishing a lance over his head, gave himself up for dead, and made answer meekly, “Sir Knight, this youth that I am chastising is my servant, employed by me to watch a flock of sheep that I have hard by, and he is so careless that I lose one every day, and when I punish him for his carelessness and knavery he says I do it out of niggardliness, to escape paying him the wages I owe him, and before God, and on my soul, he lies.”
+Seeing what was going on, Don Quixote said in an angry voice,
+“Discourteous knight, it ill becomes you to assail one who cannot defend himself; mount your steed and take your lance” (for there was a lance leaning against the oak to which the mare was tied), “and I will make you know that you are behaving as a coward.” The farmer, seeing before him this figure in full armour brandishing a lance over his head, gave himself up for dead, and made answer meekly, “Sir Knight, this youth that I am chastising is my servant, employed by me to watch a flock of sheep that I have hard by, and he is so careless that I lose one every day, and when I punish him for his carelessness and knavery he says I do it out of niggardliness, to escape paying him the wages I owe him, and before God, and on my soul, he lies.”
 
 “Lies before me, base clown!” said Don Quixote. “By the sun that shines on us I have a mind to run you through with this lance. Pay him at once without another word; if not, by the God that rules us I will make an end of you, and annihilate you on the spot; release him instantly.”
 
@@ -964,7 +993,8 @@ The first that Master Nicholas put into his hand was “The four books of Amadis
 
 “Then verily,” said the curate, “the merit of the father must not be put down to the account of the son. Take it, mistress housekeeper; open the window and fling it into the yard and lay the foundation of the pile for the bonfire we are to make.”
 
-The housekeeper obeyed with great satisfaction, and the worthy “Esplandian” went flying into the yard to await with all patience the fire that was in store for him.
+The housekeeper obeyed with great satisfaction, and the worthy
+“Esplandian” went flying into the yard to await with all patience the fire that was in store for him.
 
 “Proceed,” said the curate.
 
@@ -1051,7 +1081,8 @@ He put it aside with extreme satisfaction, and the barber went on, “These that
 
 “If there were not so many of them,” said the curate, “they would be more relished: this book must be weeded and cleansed of certain vulgarities which it has with its excellences; let it be preserved because the author is a friend of mine, and out of respect for other more heroic and loftier works that he has written.”
 
-“This,” continued the barber, “is the ‘Cancionero’ of Lopez de Maldonado.”
+“This,” continued the barber, “is the ‘Cancionero’ of Lopez de
+Maldonado.”
 
 “The author of that book, too,” said the curate, “is a great friend of mine, and his verses from his own mouth are the admiration of all who hear them, for such is the sweetness of his voice that he enchants when he chants them: it gives rather too much of its eclogues, but what is good was never yet plentiful: let it be kept with those that have been set apart. But what book is that next it?”
 
@@ -1059,7 +1090,10 @@ He put it aside with extreme satisfaction, and the barber went on, “These that
 
 “That Cervantes has been for many years a great friend of mine, and to my knowledge he has had more experience in reverses than in verses. His book has some good invention in it, it presents us with something but brings nothing to a conclusion: we must wait for the Second Part it promises: perhaps with amendment it may succeed in winning the full measure of grace that is now denied it; and in the mean time do you, señor gossip, keep it shut up in your own quarters.”
 
-“Very good,” said the barber; “and here come three together, the ‘Araucana’ of Don Alonso de Ercilla, the ‘Austriada’ of Juan Rufo, Justice of Cordova, and the ‘Montserrate’ of Christobal de Virues, the Valencian poet.”
+“Very good,” said the barber; “and here come three together, the
+‘Araucana’ of Don Alonso de Ercilla, the ‘Austriada’ of Juan Rufo,
+Justice of Cordova, and the ‘Montserrate’ of Christobal de Virues, the
+Valencian poet.”
 
 “These three books,” said the curate, “are the best that have been written in Castilian in heroic verse, and they may compare with the most famous of Italy; let them be preserved as the richest treasures of poetry that Spain possesses.”
 
@@ -1394,7 +1428,8 @@ Put thy neck beneath the yoke, dear;
   Mine will follow, thou wilt see.
 
 Else--and once for all I swear it
-  By the saint of most renown-- If I ever quit the mountains,
+  By the saint of most renown--
+If I ever quit the mountains,
   ‘T will be in a friar’s gown.
 
 Here the goatherd brought his song to an end, and though Don Quixote entreated him to sing more, Sancho had no mind that way, being more inclined for sleep than for listening to songs; so said he to his master, “Your worship will do well to settle at once where you mean to pass the night, for the labour these good men are at all day does not allow them to spend the night in singing.”
@@ -1940,7 +1975,8 @@ Don Quixote turned to look and found that it was true, and rejoicing exceedingly
 
 They did so, and placed themselves on a rising ground from which the two droves that Don Quixote made armies of might have been plainly seen if the clouds of dust they raised had not obscured them and blinded the sight; nevertheless, seeing in his imagination what he did not see and what did not exist, he began thus in a loud voice:
 
-“That knight whom thou seest yonder in yellow armour, who bears upon his shield a lion crowned crouching at the feet of a damsel, is the valiant Laurcalco, lord of the Silver Bridge; that one in armour with flowers of gold, who bears on his shield three crowns argent on an azure field, is the dreaded Micocolembo, grand duke of Quirocia; that other of gigantic frame, on his right hand, is the ever dauntless Brandabarbaran de Boliche, lord of the three Arabias, who for armour wears that serpent skin, and has for shield a gate which, according to tradition, is one of those of the temple that Samson brought to the ground when by his death he revenged himself upon his enemies. But turn thine eyes to the other side, and thou shalt see in front and in the van of this other army the ever victorious and never vanquished Timonel of Carcajona, prince of New Biscay, who comes in armour with arms quartered azure, vert, white, and yellow, and bears on his shield a cat or on a field tawny with a motto which says Miau, which is the beginning of the name of his lady, who according to report is the peerless Miaulina, daughter of the duke Alfeniquen of the Algarve; the other, who burdens and presses the loins of that powerful charger and bears arms white as snow and a shield blank and without any device, is a novice knight, a Frenchman by birth, Pierres Papin by name, lord of the baronies of Utrique; that other, who with iron-shod heels strikes the flanks of that nimble parti-coloured zebra, and for arms bears azure vair, is the mighty duke of Nerbia, Espartafilardo del Bosque, who bears for device on his shield an asparagus plant with a motto in Castilian that says, Rastrea mi suerte.”
+“That knight whom thou seest yonder in yellow armour, who bears upon his shield a lion crowned crouching at the feet of a damsel, is the valiant Laurcalco, lord of the Silver Bridge; that one in armour with flowers of gold, who bears on his shield three crowns argent on an azure field, is the dreaded Micocolembo, grand duke of Quirocia; that other of gigantic frame, on his right hand, is the ever dauntless Brandabarbaran de Boliche, lord of the three Arabias, who for armour wears that serpent skin, and has for shield a gate which, according to tradition, is one of those of the temple that Samson brought to the ground when by his death he revenged himself upon his enemies. But turn thine eyes to the other side, and thou shalt see in front and in the van of this other army the ever victorious and never vanquished Timonel of Carcajona, prince of New Biscay, who comes in armour with arms quartered azure, vert, white, and yellow, and bears on his shield a cat or on a field tawny with a motto which says Miau, which is the beginning of the name of his lady, who according to report is the peerless Miaulina, daughter of the duke Alfeniquen of the Algarve; the other, who burdens and presses the loins of that powerful charger and bears arms white as snow and a shield blank and without any device, is a novice knight, a Frenchman by birth, Pierres Papin by name, lord of the baronies of Utrique; that other, who with iron-shod heels strikes the flanks of that nimble parti-coloured zebra, and for arms bears azure vair, is the mighty duke of Nerbia,
+Espartafilardo del Bosque, who bears for device on his shield an asparagus plant with a motto in Castilian that says, Rastrea mi suerte.”
 And so he went on naming a number of knights of one squadron or the other out of his imagination, and to all he assigned off-hand their arms, colours, devices, and mottoes, carried away by the illusions of his unheard-of craze; and without a pause, he continued, “People of divers nations compose this squadron in front; here are those that drink of the sweet waters of the famous Xanthus, those that scour the woody Massilian plains, those that sift the pure fine gold of Arabia Felix, those that enjoy the famed cool banks of the crystal Thermodon, those that in many and various ways divert the streams of the golden Pactolus, the Numidians, faithless in their promises, the Persians renowned in archery, the Parthians and the Medes that fight as they fly, the Arabs that ever shift their dwellings, the Scythians as cruel as they are fair, the Ethiopians with pierced lips, and an infinity of other nations whose features I recognise and descry, though I cannot recall their names. In this other squadron there come those that drink of the crystal streams of the olive-bearing Betis, those that make smooth their countenances with the water of the ever rich and golden Tagus, those that rejoice in the fertilising flow of the divine Genil, those that roam the Tartesian plains abounding in pasture, those that take their pleasure in the Elysian meadows of Jerez, the rich Manchegans crowned with ruddy ears of corn, the wearers of iron, old relics of the Gothic race, those that bathe in the Pisuerga renowned for its gentle current, those that feed their herds along the spreading pastures of the winding Guadiana famed for its hidden course, those that tremble with the cold of the pineclad Pyrenees or the dazzling snows of the lofty Apennine; in a word, as many as all Europe includes and contains.”
 
 Good God! what a number of countries and nations he named! giving to each its proper attributes with marvellous readiness; brimful and saturated with what he had read in his lying books! Sancho Panza hung upon his words without speaking, and from time to time turned to try if he could see the knights and giants his master was describing, and as he could not make out one of them he said to him:
@@ -2404,7 +2440,8 @@ Don Quixote went on and asked another what his crime was, and the man answered w
 
 This one was in the dress of a student, and one of the guards said he was a great talker and a very elegant Latin scholar.
 
-Behind all these there came a man of thirty, a very personable fellow, except that when he looked, his eyes turned in a little one towards the other. He was bound differently from the rest, for he had to his leg a chain so long that it was wound all round his body, and two rings on his neck, one attached to the chain, the other to what they call a “keep-friend” or “friend’s foot,” from which hung two irons reaching to his waist with two manacles fixed to them in which his hands were secured by a big padlock, so that he could neither raise his hands to his mouth nor lower his head to his hands. Don Quixote asked why this man carried so many more chains than the others. The guard replied that it was because he alone had committed more crimes than all the rest put together, and was so daring and such a villain, that though they marched him in that fashion they did not feel sure of him, but were in dread of his making his escape.
+Behind all these there came a man of thirty, a very personable fellow, except that when he looked, his eyes turned in a little one towards the other. He was bound differently from the rest, for he had to his leg a chain so long that it was wound all round his body, and two rings on his neck, one attached to the chain, the other to what they call a
+“keep-friend” or “friend’s foot,” from which hung two irons reaching to his waist with two manacles fixed to them in which his hands were secured by a big padlock, so that he could neither raise his hands to his mouth nor lower his head to his hands. Don Quixote asked why this man carried so many more chains than the others. The guard replied that it was because he alone had committed more crimes than all the rest put together, and was so daring and such a villain, that though they marched him in that fashion they did not feel sure of him, but were in dread of his making his escape.
 
 “What crimes can he have committed,” said Don Quixote, “if they have not deserved a heavier punishment than being sent to the galleys?”
 
@@ -2804,7 +2841,8 @@ Are ye aweary of the woe
   That this poor aching bosom crushes?
 If it disturb you, and I owe
     Some reparation, it may be a
-Defence for me to let you know Don Quixote’s tears are on the flow,
+Defence for me to let you know
+Don Quixote’s tears are on the flow,
     And all for distant Dulcinea
                          Del Toboso.
 
@@ -3496,7 +3534,8 @@ No eye was there to see him, well he knew,
     Yet he himself was to himself a shame;
 Exposed to all men’s gaze, or screened from view,
     A noble heart will feel the pang the same;
-A prey to shame the sinning soul will be, Though none but heaven and earth its shame can see.
+A prey to shame the sinning soul will be,
+Though none but heaven and earth its shame can see.
 
 Thus by keeping it secret thou wilt not escape thy sorrow, but rather thou wilt shed tears unceasingly, if not tears of the eyes, tears of blood from the heart, like those shed by that simple doctor our poet tells us of, that tried the test of the cup, which the wise Rinaldo, better advised, refused to do; for though this may be a poetic fiction it contains a moral lesson worthy of attention and study and imitation.
 Moreover by what I am about to say to thee thou wilt be led to see the great error thou wouldst commit.
@@ -3909,11 +3948,13 @@ My family had its origin in a village in the mountains of Leon, and nature had b
 
 Having called upon me as the eldest to answer, I, after urging him not to strip himself of his property but to spend it all as he pleased, for we were young men able to gain our living, consented to comply with his wishes, and said that mine were to follow the profession of arms and thereby serve God and my king. My second brother having made the same proposal, decided upon going to the Indies, embarking the portion that fell to him in trade. The youngest, and in my opinion the wisest, said he would rather follow the church, or go to complete his studies at Salamanca. As soon as we had come to an understanding, and made choice of our professions, my father embraced us all, and in the short time he mentioned carried into effect all he had promised; and when he had given to each his share, which as well as I remember was three thousand ducats apiece in cash (for an uncle of ours bought the estate and paid for it down, not to let it go out of the family), we all three on the same day took leave of our good father; and at the same time, as it seemed to me inhuman to leave my father with such scanty means in his old age, I induced him to take two of my three thousand ducats, as the remainder would be enough to provide me with all a soldier needed. My two brothers, moved by my example, gave him each a thousand ducats, so that there was left for my father four thousand ducats in money, besides three thousand, the value of the portion that fell to him which he preferred to retain in land instead of selling it. Finally, as I said, we took leave of him, and of our uncle whom I have mentioned, not without sorrow and tears on both sides, they charging us to let them know whenever an opportunity offered how we fared, whether well or ill. We promised to do so, and when he had embraced us and given us his blessing, one set out for Salamanca, the other for Seville, and I for Alicante, where I had heard there was a Genoese vessel taking in a cargo of wool for Genoa.
 
-It is now some twenty-two years since I left my father’s house, and all that time, though I have written several letters, I have had no news whatever of him or of my brothers; my own adventures during that period I will now relate briefly. I embarked at Alicante, reached Genoa after a prosperous voyage, and proceeded thence to Milan, where I provided myself with arms and a few soldier’s accoutrements; thence it was my intention to go and take service in Piedmont, but as I was already on the road to Alessandria della Paglia, I learned that the great Duke of Alva was on his way to Flanders. I changed my plans, joined him, served under him in the campaigns he made, was present at the deaths of the Counts Egmont and Horn, and was promoted to be ensign under a famous captain of Guadalajara, Diego de Urbina by name. Some time after my arrival in Flanders news came of the league that his Holiness Pope Pius V of happy memory, had made with Venice and Spain against the common enemy, the Turk, who had just then with his fleet taken the famous island of Cyprus, which belonged to the Venetians, a loss deplorable and disastrous. It was known as a fact that the Most Serene Don John of Austria, natural brother of our good king Don Philip, was coming as commander-in-chief of the allied forces, and rumours were abroad of the vast warlike preparations which were being made, all which stirred my heart and filled me with a longing to take part in the campaign which was expected; and though I had reason to believe, and almost certain promises, that on the first opportunity that presented itself I should be promoted to be captain, I preferred to leave all and betake myself, as I did, to Italy; and it was my good fortune that Don John had just arrived at Genoa, and was going on to Naples to join the Venetian fleet, as he afterwards did at Messina. I may say, in short, that I took part in that glorious expedition, promoted by this time to be a captain of infantry, to which honourable charge my good luck rather than my merits raised me; and that day--so fortunate for Christendom, because then all the nations of the earth were disabused of the error under which they lay in imagining the Turks to be invincible on sea--on that day, I say, on which the Ottoman pride and arrogance were broken, among all that were there made happy (for the Christians who died that day were happier than those who remained alive and victorious) I alone was miserable; for, instead of some naval crown that I might have expected had it been in Roman times, on the night that followed that famous day I found myself with fetters on my feet and manacles on my hands.
+It is now some twenty-two years since I left my father’s house, and all that time, though I have written several letters, I have had no news whatever of him or of my brothers; my own adventures during that period I will now relate briefly. I embarked at Alicante, reached Genoa after a prosperous voyage, and proceeded thence to Milan, where I provided myself with arms and a few soldier’s accoutrements; thence it was my intention to go and take service in Piedmont, but as I was already on the road to Alessandria della Paglia, I learned that the great Duke of Alva was on his way to Flanders. I changed my plans, joined him, served under him in the campaigns he made, was present at the deaths of the Counts Egmont and Horn, and was promoted to be ensign under a famous captain of
+Guadalajara, Diego de Urbina by name. Some time after my arrival in Flanders news came of the league that his Holiness Pope Pius V of happy memory, had made with Venice and Spain against the common enemy, the Turk, who had just then with his fleet taken the famous island of Cyprus, which belonged to the Venetians, a loss deplorable and disastrous. It was known as a fact that the Most Serene Don John of Austria, natural brother of our good king Don Philip, was coming as commander-in-chief of the allied forces, and rumours were abroad of the vast warlike preparations which were being made, all which stirred my heart and filled me with a longing to take part in the campaign which was expected; and though I had reason to believe, and almost certain promises, that on the first opportunity that presented itself I should be promoted to be captain, I preferred to leave all and betake myself, as I did, to Italy; and it was my good fortune that Don John had just arrived at Genoa, and was going on to Naples to join the Venetian fleet, as he afterwards did at Messina. I may say, in short, that I took part in that glorious expedition, promoted by this time to be a captain of infantry, to which honourable charge my good luck rather than my merits raised me; and that day--so fortunate for Christendom, because then all the nations of the earth were disabused of the error under which they lay in imagining the Turks to be invincible on sea--on that day, I say, on which the Ottoman pride and arrogance were broken, among all that were there made happy (for the Christians who died that day were happier than those who remained alive and victorious) I alone was miserable; for, instead of some naval crown that I might have expected had it been in Roman times, on the night that followed that famous day I found myself with fetters on my feet and manacles on my hands.
 
 It happened in this way: El Uchali, the king of Algiers, a daring and successful corsair, having attacked and taken the leading Maltese galley (only three knights being left alive in it, and they badly wounded), the chief galley of John Andrea, on board of which I and my company were placed, came to its relief, and doing as was bound to do in such a case, I leaped on board the enemy’s galley, which, sheering off from that which had attacked it, prevented my men from following me, and so I found myself alone in the midst of my enemies, who were in such numbers that I was unable to resist; in short I was taken, covered with wounds; El Uchali, as you know, sirs, made his escape with his entire squadron, and I was left a prisoner in his power, the only sad being among so many filled with joy, and the only captive among so many free; for there were fifteen thousand Christians, all at the oar in the Turkish fleet, that regained their longed-for liberty that day.
 
-They carried me to Constantinople, where the Grand Turk, Selim, made my master general at sea for having done his duty in the battle and carried off as evidence of his bravery the standard of the Order of Malta. The following year, which was the year seventy-two, I found myself at Navarino rowing in the leading galley with the three lanterns. There I saw and observed how the opportunity of capturing the whole Turkish fleet in harbour was lost; for all the marines and janizzaries that belonged to it made sure that they were about to be attacked inside the very harbour, and had their kits and pasamaques, or shoes, ready to flee at once on shore without waiting to be assailed, in so great fear did they stand of our fleet. But Heaven ordered it otherwise, not for any fault or neglect of the general who commanded on our side, but for the sins of Christendom, and because it was God’s will and pleasure that we should always have instruments of punishment to chastise us. As it was, El Uchali took refuge at Modon, which is an island near Navarino, and landing forces fortified the mouth of the harbour and waited quietly until Don John retired. On this expedition was taken the galley called the Prize, whose captain was a son of the famous corsair Barbarossa. It was taken by the chief Neapolitan galley called the She-wolf, commanded by that thunderbolt of war, that father of his men, that successful and unconquered captain Don Alvaro de Bazan, Marquis of Santa Cruz; and I cannot help telling you what took place at the capture of the Prize.
+They carried me to Constantinople, where the Grand Turk, Selim, made my master general at sea for having done his duty in the battle and carried off as evidence of his bravery the standard of the Order of Malta. The following year, which was the year seventy-two, I found myself at Navarino rowing in the leading galley with the three lanterns. There I saw and observed how the opportunity of capturing the whole Turkish fleet in harbour was lost; for all the marines and janizzaries that belonged to it made sure that they were about to be attacked inside the very harbour, and had their kits and pasamaques, or shoes, ready to flee at once on shore without waiting to be assailed, in so great fear did they stand of our fleet. But Heaven ordered it otherwise, not for any fault or neglect of the general who commanded on our side, but for the sins of
+Christendom, and because it was God’s will and pleasure that we should always have instruments of punishment to chastise us. As it was, El Uchali took refuge at Modon, which is an island near Navarino, and landing forces fortified the mouth of the harbour and waited quietly until Don John retired. On this expedition was taken the galley called the Prize, whose captain was a son of the famous corsair Barbarossa. It was taken by the chief Neapolitan galley called the She-wolf, commanded by that thunderbolt of war, that father of his men, that successful and unconquered captain Don Alvaro de Bazan, Marquis of Santa Cruz; and I cannot help telling you what took place at the capture of the Prize.
 
 The son of Barbarossa was so cruel, and treated his slaves so badly, that, when those who were at the oars saw that the She-wolf galley was bearing down upon them and gaining upon them, they all at once dropped their oars and seized their captain who stood on the stage at the end of the gangway shouting to them to row lustily; and passing him on from bench to bench, from the poop to the prow, they so bit him that before he had got much past the mast his soul had already got to hell; so great, as I said, was the cruelty with which he treated them, and the hatred with which they hated him.
 
@@ -3921,7 +3962,8 @@ We returned to Constantinople, and the following year, seventy-three, it became 
 At length the Goletta fell, and the fort fell, before which places there were seventy-five thousand regular Turkish soldiers, and more than four hundred thousand Moors and Arabs from all parts of Africa, and in the train of all this great host such munitions and engines of war, and so many pioneers that with their hands they might have covered the Goletta and the fort with handfuls of earth. The first to fall was the Goletta, until then reckoned impregnable, and it fell, not by any fault of its defenders, who did all that they could and should have done, but because experiment proved how easily entrenchments could be made in the desert sand there; for water used to be found at two palms depth, while the Turks found none at two yards; and so by means of a quantity of sandbags they raised their works so high that they commanded the walls of the fort, sweeping them as if from a cavalier, so that no one was able to make a stand or maintain the defence.
 
 It was a common opinion that our men should not have shut themselves up in the Goletta, but should have waited in the open at the landing-place; but those who say so talk at random and with little knowledge of such matters; for if in the Goletta and in the fort there were barely seven thousand soldiers, how could such a small number, however resolute, sally out and hold their own against numbers like those of the enemy? And how is it possible to help losing a stronghold that is not relieved, above all when surrounded by a host of determined enemies in their own country?
-But many thought, and I thought so too, that it was special favour and mercy which Heaven showed to Spain in permitting the destruction of that source and hiding place of mischief, that devourer, sponge, and moth of countless money, fruitlessly wasted there to no other purpose save preserving the memory of its capture by the invincible Charles V; as if to make that eternal, as it is and will be, these stones were needed to support it. The fort also fell; but the Turks had to win it inch by inch, for the soldiers who defended it fought so gallantly and stoutly that the number of the enemy killed in twenty-two general assaults exceeded twenty-five thousand. Of three hundred that remained alive not one was taken unwounded, a clear and manifest proof of their gallantry and resolution, and how sturdily they had defended themselves and held their post. A small fort or tower which was in the middle of the lagoon under the command of Don Juan Zanoguera, a Valencian gentleman and a famous soldier, capitulated upon terms. They took prisoner Don Pedro Puertocarrero, commandant of the Goletta, who had done all in his power to defend his fortress, and took the loss of it so much to heart that he died of grief on the way to Constantinople, where they were carrying him a prisoner. They also took the commandant of the fort, Gabrio Cerbellon by name, a Milanese gentleman, a great engineer and a very brave soldier.
+But many thought, and I thought so too, that it was special favour and mercy which Heaven showed to Spain in permitting the destruction of that source and hiding place of mischief, that devourer, sponge, and moth of countless money, fruitlessly wasted there to no other purpose save preserving the memory of its capture by the invincible Charles V; as if to make that eternal, as it is and will be, these stones were needed to support it. The fort also fell; but the Turks had to win it inch by inch, for the soldiers who defended it fought so gallantly and stoutly that the number of the enemy killed in twenty-two general assaults exceeded twenty-five thousand. Of three hundred that remained alive not one was taken unwounded, a clear and manifest proof of their gallantry and resolution, and how sturdily they had defended themselves and held their post. A small fort or tower which was in the middle of the lagoon under the command of Don Juan Zanoguera, a Valencian gentleman and a famous soldier, capitulated upon terms. They took prisoner Don Pedro
+Puertocarrero, commandant of the Goletta, who had done all in his power to defend his fortress, and took the loss of it so much to heart that he died of grief on the way to Constantinople, where they were carrying him a prisoner. They also took the commandant of the fort, Gabrio Cerbellon by name, a Milanese gentleman, a great engineer and a very brave soldier.
 In these two fortresses perished many persons of note, among whom was Pagano Doria, knight of the Order of St. John, a man of generous disposition, as was shown by his extreme liberality to his brother, the famous John Andrea Doria; and what made his death the more sad was that he was slain by some Arabs to whom, seeing that the fort was now lost, he entrusted himself, and who offered to conduct him in the disguise of a Moor to Tabarca, a small fort or station on the coast held by the Genoese employed in the coral fishery. These Arabs cut off his head and carried it to the commander of the Turkish fleet, who proved on them the truth of our Castilian proverb, that “though the treason may please, the traitor is hated;” for they say he ordered those who brought him the present to be hanged for not having brought him alive.
 
 Among the Christians who were taken in the fort was one named Don Pedro de Aguilar, a native of some place, I know not what, in Andalusia, who had been ensign in the fort, a soldier of great repute and rare intelligence, who had in particular a special gift for what they call poetry. I say so because his fate brought him to my galley and to my bench, and made him a slave to the same master; and before we left the port this gentleman composed two sonnets by way of epitaphs, one on the Goletta and the other on the fort; indeed, I may as well repeat them, for I have them by heart, and I think they will be liked rather than disliked.
@@ -3984,7 +4026,8 @@ From its hard bosom purer souls than these,
 The sonnets were not disliked, and the captive was rejoiced at the tidings they gave him of his comrade, and continuing his tale, he went on to say:
 
 The Goletta and the fort being thus in their hands, the Turks gave orders to dismantle the Goletta--for the fort was reduced to such a state that there was nothing left to level--and to do the work more quickly and easily they mined it in three places; but nowhere were they able to blow up the part which seemed to be the least strong, that is to say, the old walls, while all that remained standing of the new fortifications that the Fratin had made came to the ground with the greatest ease. Finally the fleet returned victorious and triumphant to Constantinople, and a few months later died my master, El Uchali, otherwise Uchali Fartax, which means in Turkish “the scabby renegade;” for that he was; it is the practice with the Turks to name people from some defect or virtue they may possess; the reason being that there are among them only four surnames belonging to families tracing their descent from the Ottoman house, and the others, as I have said, take their names and surnames either from bodily blemishes or moral qualities. This “scabby one” rowed at the oar as a slave of the Grand Signor’s for fourteen years, and when over thirty-four years of age, in resentment at having been struck by a Turk while at the oar, turned renegade and renounced his faith in order to be able to revenge himself; and such was his valour that, without owing his advancement to the base ways and means by which most favourites of the Grand Signor rise to power, he came to be king of Algiers, and afterwards general-on-sea, which is the third place of trust in the realm. He was a Calabrian by birth, and a worthy man morally, and he treated his slaves with great humanity. He had three thousand of them, and after his death they were divided, as he directed by his will, between the Grand Signor (who is heir of all who die and shares with the children of the deceased) and his renegades. I fell to the lot of a Venetian renegade who, when a cabin boy on board a ship, had been taken by Uchali and was so much beloved by him that he became one of his most favoured youths. He came to be the most cruel renegade I ever saw: his name was Hassan Aga, and he grew very rich and became king of Algiers.
-With him I went there from Constantinople, rather glad to be so near Spain, not that I intended to write to anyone about my unhappy lot, but to try if fortune would be kinder to me in Algiers than in Constantinople, where I had attempted in a thousand ways to escape without ever finding a favourable time or chance; but in Algiers I resolved to seek for other means of effecting the purpose I cherished so dearly; for the hope of obtaining my liberty never deserted me; and when in my plots and schemes and attempts the result did not answer my expectations, without giving way to despair I immediately began to look out for or conjure up some new hope to support me, however faint or feeble it might be.
+With him I went there from Constantinople, rather glad to be so near Spain, not that I intended to write to anyone about my unhappy lot, but to try if fortune would be kinder to me in Algiers than in
+Constantinople, where I had attempted in a thousand ways to escape without ever finding a favourable time or chance; but in Algiers I resolved to seek for other means of effecting the purpose I cherished so dearly; for the hope of obtaining my liberty never deserted me; and when in my plots and schemes and attempts the result did not answer my expectations, without giving way to despair I immediately began to look out for or conjure up some new hope to support me, however faint or feeble it might be.
 
 In this way I lived on immured in a building or prison called by the Turks a bano in which they confine the Christian captives, as well those that are the king’s as those belonging to private individuals, and also what they call those of the Almacen, which is as much as to say the slaves of the municipality, who serve the city in the public works and other employments; but captives of this kind recover their liberty with great difficulty, for, as they are public property and have no particular master, there is no one with whom to treat for their ransom, even though they may have the means. To these banos, as I have said, some private individuals of the town are in the habit of bringing their captives, especially when they are to be ransomed; because there they can keep them in safety and comfort until their ransom arrives. The king’s captives also, that are on ransom, do not go out to work with the rest of the crew, unless when their ransom is delayed; for then, to make them write for it more pressingly, they compel them to work and go for wood, which is no light labour.
 
@@ -4473,7 +4516,8 @@ While Don Quixote was talking in this strain, the curate was endeavouring to per
 
 “For all that,” said the curate, “you must not take him away this time, nor will he, it is my opinion, let himself be taken away.”
 
-In short, the curate used such arguments, and Don Quixote did such mad things, that the officers would have been more mad than he was if they had not perceived his want of wits, and so they thought it best to allow themselves to be pacified, and even to act as peacemakers between the barber and Sancho Panza, who still continued their altercation with much bitterness. In the end they, as officers of justice, settled the question by arbitration in such a manner that both sides were, if not perfectly contented, at least to some extent satisfied; for they changed the pack-saddles, but not the girths or head-stalls; and as to Mambrino’s helmet, the curate, under the rose and without Don Quixote’s knowing it, paid eight reals for the basin, and the barber executed a full receipt and engagement to make no further demand then or thenceforth for evermore, amen. These two disputes, which were the most important and gravest, being settled, it only remained for the servants of Don Luis to consent that three of them should return while one was left to accompany him whither Don Fernando desired to take him; and good luck and better fortune, having already begun to solve difficulties and remove obstructions in favour of the lovers and warriors of the inn, were pleased to persevere and bring everything to a happy issue; for the servants agreed to do as Don Luis wished; which gave Dona Clara such happiness that no one could have looked into her face just then without seeing the joy of her heart. Zoraida, though she did not fully comprehend all she saw, was grave or gay without knowing why, as she watched and studied the various countenances, but particularly her Spaniard’s, whom she followed with her eyes and clung to with her soul. The gift and compensation which the curate gave the barber had not escaped the landlord’s notice, and he demanded Don Quixote’s reckoning, together with the amount of the damage to his wine-skins, and the loss of his wine, swearing that neither Rocinante nor Sancho’s ass should leave the inn until he had been paid to the very last farthing. The curate settled all amicably, and Don Fernando paid; though the Judge had also very readily offered to pay the score; and all became so peaceful and quiet that the inn no longer reminded one of the discord of Agramante’s camp, as Don Quixote said, but of the peace and tranquillity of the days of Octavianus: for all which it was the universal opinion that their thanks were due to the great zeal and eloquence of the curate, and to the unexampled generosity of Don Fernando.
+In short, the curate used such arguments, and Don Quixote did such mad things, that the officers would have been more mad than he was if they had not perceived his want of wits, and so they thought it best to allow themselves to be pacified, and even to act as peacemakers between the barber and Sancho Panza, who still continued their altercation with much bitterness. In the end they, as officers of justice, settled the question by arbitration in such a manner that both sides were, if not perfectly contented, at least to some extent satisfied; for they changed the pack-saddles, but not the girths or head-stalls; and as to Mambrino’s helmet, the curate, under the rose and without Don Quixote’s knowing it, paid eight reals for the basin, and the barber executed a full receipt and engagement to make no further demand then or thenceforth for evermore, amen. These two disputes, which were the most important and gravest, being settled, it only remained for the servants of Don Luis to consent that three of them should return while one was left to accompany him whither Don Fernando desired to take him; and good luck and better fortune, having already begun to solve difficulties and remove obstructions in favour of the lovers and warriors of the inn, were pleased to persevere and bring everything to a happy issue; for the servants agreed to do as Don Luis wished; which gave Dona Clara such happiness that no one could have looked into her face just then without seeing the joy of her heart. Zoraida, though she did not fully comprehend all she saw, was grave or gay without knowing why, as she watched and studied the various countenances, but particularly her Spaniard’s, whom she followed with her eyes and clung to with her soul. The gift and compensation which the curate gave the barber had not escaped the landlord’s notice, and he demanded Don Quixote’s reckoning, together with the amount of the damage to his wine-skins, and the loss of his wine, swearing that neither Rocinante nor Sancho’s ass should leave the inn until he had been paid to the very last farthing. The curate settled all amicably, and Don Fernando paid; though the Judge had also very readily offered to pay the score; and all became so peaceful and quiet that the inn no longer reminded one of the discord of Agramante’s camp, as Don Quixote said, but of the peace and tranquillity of the days of
+Octavianus: for all which it was the universal opinion that their thanks were due to the great zeal and eloquence of the curate, and to the unexampled generosity of Don Fernando.
 
 Finding himself now clear and quit of all quarrels, his squire’s as well as his own, Don Quixote considered that it would be advisable to continue the journey he had begun, and bring to a close that great adventure for which he had been called and chosen; and with this high resolve he went and knelt before Dorothea, who, however, would not allow him to utter a word until he had risen; so to obey her he rose, and said, “It is a common proverb, fair lady, that ‘diligence is the mother of good fortune,’ and experience has often shown in important affairs that the earnestness of the negotiator brings the doubtful case to a successful termination; but in nothing does this truth show itself more plainly than in war, where quickness and activity forestall the devices of the enemy, and win the victory before the foe has time to defend himself. All this I say, exalted and esteemed lady, because it seems to me that for us to remain any longer in this castle now is useless, and may be injurious to us in a way that we shall find out some day; for who knows but that your enemy the giant may have learned by means of secret and diligent spies that I am going to destroy him, and if the opportunity be given him he may seize it to fortify himself in some impregnable castle or stronghold, against which all my efforts and the might of my indefatigable arm may avail but little? Therefore, lady, let us, as I say, forestall his schemes by our activity, and let us depart at once in quest of fair fortune; for your highness is only kept from enjoying it as fully as you could desire by my delay in encountering your adversary.”
 
@@ -4792,7 +4836,8 @@ Of his end and death he could learn no particulars, nor would he have ascertaine
         HOC SCRIPSERUNT
 MONICONGO, ACADEMICIAN OF ARGAMASILLA,
 
-ON THE TOMB OF DON QUIXOTE EPITAPH
+ON THE TOMB OF DON QUIXOTE
+EPITAPH
 
 The scatterbrain that gave La Mancha more
   Rich spoils than Jason’s; who a point so keen
@@ -4855,7 +4900,8 @@ Doth Brillador and Bayard far exceed;
 As mettled steeds compared with Rocinante,
 The reputation they have won is scanty.
 
-BURLADOR, ACADEMICIAN OF ARGAMASILLA, ON SANCHO PANZA
+BURLADOR, ACADEMICIAN OF ARGAMASILLA,
+ON SANCHO PANZA
 
 SONNET
 
@@ -4889,7 +4935,8 @@ By the side of the knight is laid
 Was not in the esquire trade.
 
             TIQUITOC,
-   ACADEMICIAN OF ARGAMASILLA, ON THE TOMB OF DULCINEA DEL TOBOSO
+   ACADEMICIAN OF ARGAMASILLA,
+ON THE TOMB OF DULCINEA DEL TOBOSO
 
            EPITAPH
 Here Dulcinea lies.

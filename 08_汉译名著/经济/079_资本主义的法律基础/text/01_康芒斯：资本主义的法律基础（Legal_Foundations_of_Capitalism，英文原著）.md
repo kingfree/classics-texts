@@ -43,35 +43,41 @@ LEGAL FOUNDATIONS OF CAPITALISM
 
 THE MACMILLAN COMPANY
 
-NEW YORK - BOSTON - CHICAGO + DALLAS ATLANTA + SAN FRANCISCO
+NEW YORK - BOSTON - CHICAGO + DALLAS
+ATLANTA + SAN FRANCISCO
 
 MACMILLAN & CO., LimitED
 
-LONDON + BOMBAY + CALCUTTA MELBOURNE
+LONDON + BOMBAY + CALCUTTA
+MELBOURNE
 
 THE MACMILLAN CO. OF CANADA, Lt.
 TORONTO
 
-LEGAL FOUNDATIONS OF CAPITALISM
+LEGAL FOUNDATIONS
+OF CAPITALISM
 
 BY
 JOHN R. COMMONS
 
 PROFESSOR OF ECONOMICS IN THE UNIVERSITY OF WISCONSIN
 
-Nem York THE MACMILLAN COMPANY
+Nem York
+THE MACMILLAN COMPANY
 
 1924
 
 All rights reserved
 
-CopyricHt, 1924 By THE MACMILLAN COMPANY
+CopyricHt, 1924
+By THE MACMILLAN COMPANY
 
 Set up and electrotyped. Published January, 1924.
 
 Printed in the United States of America
 
-To My FRIEND CHARLES R. CRANE
+To My FRIEND
+CHARLES R. CRANE
 
 Digitized by the Internet Archive in 2026
 
@@ -177,7 +183,8 @@ Se, COM CONCETE W ALUE¢ yo ace os anatase amine 195
 
 GmUneompensatedsServicese. jae aarti: 203
 
-CHAPTER VI. THE RENT BARGAIN—FEUDALISM AND USE-VALUE.... 214 CHAPTER VII. THE Price BARGAIN—CAPITALISM AND EXCHANGE-
+CHAPTER VI. THE RENT BARGAIN—FEUDALISM AND USE-VALUE.... 214
+CHAPTER VII. THE Price BARGAIN—CAPITALISM AND EXCHANGE-
 
 VEA TUE eerie fees Net ley ere ose cet cer our py bveRar Sa touaionn st 225
 
@@ -185,17 +192,31 @@ x TABLE OF CONTENTS
 
 PAGE
 
-II. Incorporeal Property—Encumbrances..........- 235 Toe PTOMISES a oeeeee eh ar eee ee ey een 235
+II. Incorporeal Property—Encumbrances..........- 235
+Toe PTOMISES a oeeeee eh ar eee ee ey een 235
 
 oe Legal el end ergata nee 240
 
-III. Intangible Property—Opportunities........... 246 LayNevotiabilitys nye ee cei sees arrest 246
+III. Intangible Property—Opportunities........... 246
+LayNevotiabilitys nye ee cei sees arrest 246
 
 2. Commodity Tickets and Price Tickets... .. 254
 
 2.) GoodwilltandsPriviles @aeanants tee 261
 
-4a Copynichtsandi Patents se cee eee 274 CHAPTER VIII. THE WAGE BARGAIN—INDUSTRIALISM.........-.-.. 283 ieindividualiBarsaining a= aes eet tere ete 283 II. Associated Persons and Associated Property.... 288 Li Customband Wawa wae ec ce ee eee 208 LVeeindustnalkGoyernmen tae eee 306 CHAPTER LX; PURLIC)PURPOSE Ba paee eh aoe eo eee cee eee 313 1 Concernstand PositionSeee mses aoe 213 Ie Glassifi cations oe acca tctstae mio es oceans ane ens 321 III. The Working Rules of Going Concerns........ 331 Ves Due Erocesston eDbinlem goa eee ee 342 Ves Discreton Sane emacs ee creer rae et teen ere Bog VI. Economic Theory of Going Concerns.......... 359
+4a Copynichtsandi Patents se cee eee 274
+CHAPTER VIII. THE WAGE BARGAIN—INDUSTRIALISM.........-.-.. 283
+ieindividualiBarsaining a= aes eet tere ete 283
+II. Associated Persons and Associated Property.... 288
+Li Customband Wawa wae ec ce ee eee 208
+LVeeindustnalkGoyernmen tae eee 306
+CHAPTER LX; PURLIC)PURPOSE Ba paee eh aoe eo eee cee eee 313
+1 Concernstand PositionSeee mses aoe 213
+Ie Glassifi cations oe acca tctstae mio es oceans ane ens 321
+III. The Working Rules of Going Concerns........ 331
+Ves Due Erocesston eDbinlem goa eee ee 342
+Ves Discreton Sane emacs ee creer rae et teen ere Bog
+VI. Economic Theory of Going Concerns.......... 359
 
 ST. OLAF COLLEGE LIBRARY,
 NORTHFIELD, MINN.
@@ -205,7 +226,8 @@ LEGAL FOUNDATIONS OF CAPITALISM
 
 LEGAL FOUNDATIONS OF CAPITALISM
 
-CHAPTER I MECHANISM, SCARCITY, WORKING RULES
+CHAPTER I
+MECHANISM, SCARCITY, WORKING RULES
 
 Economic theory deals with two concepts, Value and Economy.
 Abstract reasoning regarding these concepts rests ultimately on mathematical concepts of quantity, time and energy. The three are inseparable, for quantity and time are dimensions of energy. The quantity relationships of energy, usually termed “statics,” turn on the probiem of the relation of the parts to the whole, while the time relationships, usually termed ‘‘dynamics,” are the relations of a process that connects past, present and future.
@@ -225,7 +247,8 @@ ital and management is a going concern. Wages are a sum of money paid for period
 The concept of good or bad economy is so self-evident, and its psychological equivalent, the sense of fitness or unfitness, which is “common sense,” or “good sense,” or merely habit and approved custom, is so continually present in every act that, in the history of economic thought, good economy, which is merely a good proportioning of the parts, has often been either taken for granted or erected into an entity existing outside or above the parts. For, is it not an astonishing and blessed thing that the whole should be greater than the sum of its parts? And, how can the parts be greater than their sum unless a benevolent deity or “law of nature” organize them harmoniously? But a mark of the progress that has occurred in economic theory, from the time of Quesnay and Adam Smith, has been the emergence of the concept of good or bad political economy out of mythical entities such as nature’s harmony, natural law, natural order, natural rights, divine providence, over-soul, invisible hand, social will, social-labor power, social value, tendency towards equilibrium of forces, and the like, into its proper place as the good or bad, right or wrong, wise or unwise proportioning by man himself of those human faculties and natural resources which are limited in supply and complementary to each other.
 
 An accompanying mark of progress in economic theory is indicated by changing views as to the Time dimensions of value and economy. Early economists found the “cause” and “ substance ” of value in the stored-up energy of the past, either Quesnay’s vital forces of nature, or Ricardo’s and Marx’s stored-up labor power.
-Then followed the hedonic economists who found value in the pains and pleasures of the present, aided perhaps by a calculating mechanism of the future, while the later theories find value in the hopes, fears, probabilities and lapse of time of the future, depending on the will of persons existing in the present. The progress has been from “efficient causes” flowing from the past into the present, to “final causes” originating in the purposes and plans for the future and guiding the behavior of the present. While the earlier theories were
+Then followed the hedonic economists who found value in the pains and pleasures of the present, aided perhaps by a calculating mechanism of the future, while the later theories find value in the hopes, fears, probabilities and lapse of time of the future, depending on the will of persons existing in the present. The progress has been from
+“efficient causes” flowing from the past into the present, to “final causes” originating in the purposes and plans for the future and guiding the behavior of the present. While the earlier theories were
 
 MECHANISM, SCARCITY, WORKING RULES 3
 
@@ -233,16 +256,19 @@ quantity theories of value and economy, the later are expectancy theories.
 
 These changes in concepts of quantity and time have accompanied changes in the concept of the energy itself which is the “substance” of value and the “cause” of economy. Early theories attempted to get away from the human will, since that was conceived to be internal, Capricious, not subject to law, and therefore economics should be reduced to one of the nature sciences, analogous to chemistry, physics, or physiology. It should be a theory of commodities or mechanisms, not a theory of the will. But a larger knowledge of the human will, derived from the human-nature sciences of psychology, ethics, law and politics, begins to find the will, not in an unknowable caprice, but merely in human behavior, and this behavior begins to be formulated into natural laws of its own.
 
-These many sciences of human nature furnish increasingly a foundation for economic theory, which is concerned with both physical nature and human nature. In one direction economy is a relation of man to nature, in another it is a relation of man to man. The first is Engineering Economy; the second is Business Economy and Political Economy. The first has given us theories of Production, Exchange and Consumption of Wealth, while Business Economy and Political Economy give usa variety of theories specialized in different branches of learning. Theories of Psychology deal with the relations both of man to nature and man to man—his feelings, intellect and will, his persuasions and coercions, his commands and obedience.
+These many sciences of human nature furnish increasingly a foundation for economic theory, which is concerned with both physical nature and human nature. In one direction economy is a relation of man to nature, in another it is a relation of man to man. The first is Engineering Economy; the second is Business Economy and Political Economy. The first has given us theories of Production, Exchange and Consumption of Wealth, while Business Economy and
+Political Economy give usa variety of theories specialized in different branches of learning. Theories of Psychology deal with the relations both of man to nature and man to man—his feelings, intellect and will, his persuasions and coercions, his commands and obedience.
 These are inseparable from Morals, or Ethics, which deals with the good or bad, virtuous or vicious, right or wrong, uses that man makes either of nature or of other persons. This leads to Jurisprudence which concerns itself with both the rights, duties and liberties of Property and the powers and responsibilities of Sovereignty, which, again, are relations of man to man. And, finally, Politics deals with the mass movements and mass psychologies which define, enact and enforce private rights and official responsibilities according to notions pertaining to ethics, politics and economics.
 
-Thus economic theory runs into other theories of man and nature, or else assumes certain common-sense notions regarding them. Early economists, whose outstanding theorists were Quesnay, Smith, Ricardo, Karl Marx and Proudhon, started with man’s relation to nature, or engineering economy, in the form of commodities which
+Thus economic theory runs into other theories of man and nature, or else assumes certain common-sense notions regarding them. Early economists, whose outstanding theorists were Quesnay, Smith,
+Ricardo, Karl Marx and Proudhon, started with man’s relation to nature, or engineering economy, in the form of commodities which
 
 4 LEGAL FOUNDATIONS OF CAPITALISM
 
 are produced, exchanged and consumed. But these commodities involved certain notions, express or implied, of human nature, of use-value, utility, scarcity, exchange-value, labor, saving, expectation, private property, liberty, government and economy, which split these physical or technological economists into the several schools of Physiocrats, Classical Economists, Socialists and Anarchists.
 
-They were followed or accompanied by a school of Hedonists, or Hedonic Economists, whose outstanding names are Bentham, Senior, Gossen, Jevons, Menger, Walras, Bohm-Bawerk, Clark, and these concerned themselves with the subjective side of economic theory. Instead of a commodity their starting point was a feeling of pleasure or pain, of satisfaction or sacrifice, but these feelings turned out to be commodities after all. And while the later hedonists, by the device of diminishing and marginal utility, were able to interpret the concept of value as a function of economy, yet their individualistic point of approach required certain notions, express or implied, of ethics, law, private property, liberty, society, government, which the hedonists either took for granted without investigation, or avoided as being ‘‘non-economic”’ or “‘anti-economic,”’ or erected into an entity such as “social value” or “fund of value.”
+They were followed or accompanied by a school of Hedonists, or Hedonic Economists, whose outstanding names are Bentham,
+Senior, Gossen, Jevons, Menger, Walras, Bohm-Bawerk, Clark, and these concerned themselves with the subjective side of economic theory. Instead of a commodity their starting point was a feeling of pleasure or pain, of satisfaction or sacrifice, but these feelings turned out to be commodities after all. And while the later hedonists, by the device of diminishing and marginal utility, were able to interpret the concept of value as a function of economy, yet their individualistic point of approach required certain notions, express or implied, of ethics, law, private property, liberty, society, government, which the hedonists either took for granted without investigation, or avoided as being ‘‘non-economic”’ or “‘anti-economic,”’ or erected into an entity such as “social value” or “fund of value.”
 
 These two classes of theories we designate mechanistic theories of value and cost, since they look to the physical sciences for their models of economic theory, and they work out their solutions on what may be designated the Principle of Mechanism. Finally, another class of theories, which we designate Volitional Theories, whose initial thinkers are Hume, Malthus, Carey, Bastiat, Cassel, Anderson, but especially the Supreme Court of the United States, start, not with a commodity or with a feeling, but with the purposes of the future, revealing themselves in rules of conduct governing transactions which give rise to rights, duties, liberties, private property, governments and associations. ‘These are the reciprocal promises and threats, express or implied, of man to man which determine the limits of human behavior in its social and economic transactions.
 Instead of a commodity or a feeling, their unit of observation becomes a Transaction between two or more persons looking towards the future. Theirs becomes a theory of the human will-in-action, and of value and economy as a relation, partly of man to nature but mainly of man to man; partly of quantities and partly of expectancies depending on future quantities.
@@ -254,7 +280,8 @@ Psychology is becoming ‘“behavioristic,” philosophy and_ ethics “realist
 
 Thus economic theory began with a Commodity as its ultimate scientific unit, then shifted to a Feeling, in order to explain a Transaction which is its practical problem.
 
-Underlying all of these concepts of commodities, feelings and transactions have been certain principles of explanation, which the theorists either avowedly assumed or took for granted out of the prevailing habits of mind or ways of thinking of the time when they wrote. These may be distinguished as the Principle of Mechanism, the Principle of Scarcity and the Principle of Working Rules of Going Concerns. The principle of mechanism, established by Sir Isaac Newton, became the principle of explanation not only for all physical sciences, but also for biology, physiology and.the human sciences of psychology, ethics, law, economics and politics. Gradually, however, the principle of scarcity, always taken for granted but not always definitely incorporated, began to be pointed out along with the principle of mechanism, first by David Hume and Robert Malthus, then was generalized by Darwin for biology and by Gossen, Jevons and the hedonic economists for psychology and economics.
+Underlying all of these concepts of commodities, feelings and transactions have been certain principles of explanation, which the theorists either avowedly assumed or took for granted out of the prevailing habits of mind or ways of thinking of the time when they wrote. These may be distinguished as the Principle of Mechanism, the Principle of Scarcity and the Principle of Working Rules of Going Concerns. The principle of mechanism, established by Sir Isaac
+Newton, became the principle of explanation not only for all physical sciences, but also for biology, physiology and.the human sciences of psychology, ethics, law, economics and politics. Gradually, however, the principle of scarcity, always taken for granted but not always definitely incorporated, began to be pointed out along with the principle of mechanism, first by David Hume and Robert Malthus, then was generalized by Darwin for biology and by Gossen, Jevons and the hedonic economists for psychology and economics.
 
 The principle of scarcity did not materially change the habit of mind that relied on principles of mechanism, but rather gave to the latter a more precise formulation in the theories of marginal utility.
 
@@ -262,7 +289,8 @@ The principle of scarcity did not materially change the habit of mind that relie
 
 This was because commodities and feelings were concepts related to the wants and efforts of individuals rather than groups or associations of individuals, and the theories could be worked out on Adam Smith’s mechanical principles of individualism, selfishness, division of labor, exchange of commodities, equality, fluidity, liberty and that divine providence which led individuals to benefit each other without intending to do so.
 
-But later theories have had to account for the incoming of corporations, trade unions, voluntary associations of all kinds, said to number 25,000 in America in the field of business alone, as well as the interference of government through taxes, the police power, and the legal tender power. Consequently later theories have concerned themselves with what may broadly be named the Working Rules of Going Concerns, taking many forms and names, such as the common law, statute law, shop rules, business ethics, business methods, norms of conduct, and so on, which these governing or regulating groups of associated individuals have laid down for the guidance of transactions.
+But later theories have had to account for the incoming of corporations, trade unions, voluntary associations of all kinds, said to number 25,000 in America in the field of business alone, as well as the interference of government through taxes, the police power, and the legal tender power. Consequently later theories have concerned themselves with what may broadly be named the Working
+Rules of Going Concerns, taking many forms and names, such as the common law, statute law, shop rules, business ethics, business methods, norms of conduct, and so on, which these governing or regulating groups of associated individuals have laid down for the guidance of transactions.
 
 Consequently, it is not only principles of mechanism and scarcity conceived as working themselves out automatically and beneficently, through commodities, feelings and individual selfishness, but also principles of the collective control of transactions through associations and governments, placing limits on selfishness, that are more recently included in economic theory. For a working rule lays down four verbs for the guidance and restraint of individuals in their transactions. It tells what the individuals must or must not do (compulsion or duty), what they may do without interference from other individuals (permission or liberty), what they can do with the aid of the collective power (capacity or right), and what they cannot expect the collective power to do in their behalf (incapacity or exposure). In short, the working rules of associations and governments, when looked at from the private standpoint of the individual, are the source of his rights, duties and liberties, as well as his exposures to the protected liberties of other individuals.
 
@@ -325,7 +353,8 @@ CHAPTER II
 PROPERTY, LIBERTY AND VALUE
 I. USE-VALUE AND EXCHANGE-VALUE
 
-In the year 1872 the Supreme Court of the United States was called upon, in the Slaughter House Cases,! to interpret the meanings of the words Property and Liberty as used in the Constitution of the United States. The Thirteenth Amendment to the Federal Constitution, adopted in 1865, prohibited slavery and involuntary servitude except as punishment for crime, and the Fourteenth Amendment, adopted three years later, prohibited a state from depriving any person of “‘life, liberty, or property” without ‘due process of law,” and gave to the federal courts jurisdiction. The legislature _of Louisiana had granted to a corporation a monopoly to maintain slaughtering places for stock in the city of New Orleans, and had regulated the charges to be made to other butchers who used these facilities. The latter, through their attorneys, contended that the statute deprived them of both their property and their liberty without due process of law. The Supreme Court divided. If the court should hold that property meant exchange-value, then the federal court would take jurisdiction under the Amendments. But if property meant only the use-value of physical things, then the court would not interfere with the legislature of Louisiana. Justice Miller, for the majority, declared that the act was not a deprivation of property or liberty as the terms were used in the Thirteenth and Fourteenth Amendments. The term “liberty,” he said, should be construed with reference to the well-known purpose of those Amendments, namely, to establish freedom from slavery or personal servitude.
+In the year 1872 the Supreme Court of the United States was called upon, in the Slaughter House Cases,! to interpret the meanings of the words Property and Liberty as used in the Constitution of the United States. The Thirteenth Amendment to the Federal
+Constitution, adopted in 1865, prohibited slavery and involuntary servitude except as punishment for crime, and the Fourteenth Amendment, adopted three years later, prohibited a state from depriving any person of “‘life, liberty, or property” without ‘due process of law,” and gave to the federal courts jurisdiction. The legislature _of Louisiana had granted to a corporation a monopoly to maintain slaughtering places for stock in the city of New Orleans, and had regulated the charges to be made to other butchers who used these facilities. The latter, through their attorneys, contended that the statute deprived them of both their property and their liberty without due process of law. The Supreme Court divided. If the court should hold that property meant exchange-value, then the federal court would take jurisdiction under the Amendments. But if property meant only the use-value of physical things, then the court would not interfere with the legislature of Louisiana. Justice Miller, for the majority, declared that the act was not a deprivation of property or liberty as the terms were used in the Thirteenth and Fourteenth Amendments. The term “liberty,” he said, should be construed with reference to the well-known purpose of those Amendments, namely, to establish freedom from slavery or personal servitude.
 Even conceding that the term “liberty,” as popularly used, might mean ‘‘civil liberty” or the right to buy and sell, yet that aspect of liberty was not included in the meaning of the term as used in the Amendments. Prior to the adoption of these amendments the liberty of citizens, whether personal, civil or economic, was, for the
 
 176 Wall. 36 (1872).
@@ -333,7 +362,8 @@ ats
 
 12 LEGAL FOUNDATIONS OF CAPITALISM
 
-most part, in the keeping of the states. The Thirteenth and Fourteenth Amendments only transferred from the states to the federal government the protection of such fraction of the total concept of liberty as was comprehended in freedom from personal slavery.
+most part, in the keeping of the states. The Thirteenth and
+Fourteenth Amendments only transferred from the states to the federal government the protection of such fraction of the total concept of liberty as was comprehended in freedom from personal slavery.
 All other aspects of liberty were left, as they had been, to the keeping of the states.1_ And as to the meaning of the term “property,” as used in the Fourteenth Amendment, he held that the term retained its common-law meaning of physical things held exclusively for one’s own use. Property, according to the Fourteenth Amendment meant use-value, not exchange-value. “Under no construction of that provision that we have ever seen,” he said, “can the restraint imposed by the state of Louisiana upon the exercise of their trade by the butchers of New Orleans be held to be a deprivation of property within the meaning of that provision.” ? The state of Louisiana had not deprived the butchers of the use-value of their property— it had deprived them of its exchange-value.
 
 The minority of the court, however, contended that the police power (which they admitted, of course, might justly deprive a person of liberty or property for public purposes without compensation), could have been exercised in this case without resorting to a monopoly, by merely regulating all of the butchers alike in the interest of public health, but that the monopoly feature of the law deprived the other butchers of their liberty and property and turned it over to the monopolist. They then went on to define the property and liberty which was thus unjustly taken away, not by a proper exercise of the police power, but by a special privilege granted to the slaughter-house monopolist. A man’s “calling,” his “occupation,” his “trade,” his “labor,” was property, as well as the physical things which he might own; and “liberty” included his “right of choice,” his right to choose a calling, to choose an occupation or trade, to choose the direction in which he would exercise his labor. Justice Bradley, of the minority, for example, declared that the “right to choose one’s calling is an essential part of that liberty which it is the object of government to protect; and a calling, when chosen, is a man’s property and right. . . . Their right of choice is a portion of their liberty; their occupation is their property.” (116, 122.) Justice Field, also of the minority, desired to change the meaning of “slavery” from physical coercion to economic coercion. He said, “A person
@@ -394,7 +424,8 @@ But Justice Bradley, who in the Slaughter House Cases had agreed with Justice Fi
 But there is no such clause in the Constitution of the United States.”
 (465.) ‘There was,” he said, “in truth, no deprivation of property in these cases at all. There was merely a regulation as to the enjoyment of property, made by a strictly competent authority, in a matter entirely within its jurisdiction.” (466.) In this respect he, like the Illinois court in the Munn Case, continued to adhere to the primitive definition of property as the mere exclusive holding of objects for one’s own use, a kind of property that is not taken from the owner unless he is deprived of its title and possession, for which he is entitled to just compensation.
 
-The majority, however, now held, as they had not held in the Munn Case, that not merely physical things are objects of property, but the expected earning power of those things is property; and property is taken from the owner, not merely under the power of eminent domain which takes title and possession, but also under the police power which takes its exchange-value. To deprive the owners of the exchange-value of their property is equivalent to depriving them of their property. Hence, differently from the Munn Case decision, they now held that, under the Fourteenth Amendment, it is the province of the court and not the legislature, to determine the extent to which that “taking” of the value of property might go and yet not pass beyond the point of confiscation. They thus extended to the exercise of the police power the judicial authority to ascertain just compensation which the judiciary had exercised over the power of eminent domain.!
+The majority, however, now held, as they had not held in the
+Munn Case, that not merely physical things are objects of property, but the expected earning power of those things is property; and property is taken from the owner, not merely under the power of eminent domain which takes title and possession, but also under the police power which takes its exchange-value. To deprive the owners of the exchange-value of their property is equivalent to depriving them of their property. Hence, differently from the Munn Case decision, they now held that, under the Fourteenth Amendment, it is the province of the court and not the legislature, to determine the extent to which that “taking” of the value of property might go and yet not pass beyond the point of confiscation. They thus extended to the exercise of the police power the judicial authority to ascertain just compensation which the judiciary had exercised over the power of eminent domain.!
 
 Thus the transition in the definition of property from physical objects to exchange-value was completed. “ Title and possession” of physical property could be taken from its owner for public purposes under the power of eminent domain, but only on condition
 
@@ -404,7 +435,8 @@ PROPERTY, LIBERTY AND VALUE 17
 
 that equivalent value should be paid, such that the owners’ assets should not be reduced; and this equivalent value, or just compensation, is a judicial question. Now it is enlarged to read: The exchangevalue of property may be taken from its owners under the police power, but only to the extent that they retain sufficient bargaining power to maintain the same exchange-value that they had, and this also is a judicial question. The definition of property is changed from physical things to the exchange-value of anything, and the federal courts now take jurisdiction.
 
-Evidently, however, the exchange-value of property has no existence if either the owner or expected purchasers are forbidden access to markets where they can sell and buy the property. Hence liberty of access to markets is essential to the definition of exchangevalue. This attribute was finally added seven years after the Minnesota Rate Case, in the Allgeyer Case, and the minority definition of liberty in 1872 became the unanimous definition of liberty in 1897.1 The court new said: “The liberty mentioned in that Amendment [Fourteenth] means not only the right of the citizen to be free from physical restraint of his person, but the term is deemed to embrace the right of the citizen to be free in the enjoyment of all his faculties; to be free to use them in all lawful ways; to live and work where he will; to earn his livelihood by any lawful calling; to pursue any livelihood or avocation, and for that purpose to enter into all contracts which may be proper, necessary, and essential to his carrying out to a successful conclusion the purposes above mentioned... .
+Evidently, however, the exchange-value of property has no existence if either the owner or expected purchasers are forbidden access to markets where they can sell and buy the property. Hence liberty of access to markets is essential to the definition of exchangevalue. This attribute was finally added seven years after the Minnesota Rate Case, in the Allgeyer Case, and the minority definition of liberty in 1872 became the unanimous definition of liberty in 1897.1 The court new said: “The liberty mentioned in that Amendment
+[Fourteenth] means not only the right of the citizen to be free from physical restraint of his person, but the term is deemed to embrace the right of the citizen to be free in the enjoyment of all his faculties; to be free to use them in all lawful ways; to live and work where he will; to earn his livelihood by any lawful calling; to pursue any livelihood or avocation, and for that purpose to enter into all contracts which may be proper, necessary, and essential to his carrying out to a successful conclusion the purposes above mentioned... .
 His enjoyment upon terms of equality with all others in similar circumstances of the privilege of pursuing an ordinary calling or trade, and of acquiring, holding, and selling property is an essential part of liberty and property as guaranteed by the Fourteenth Amendment.” ”
 
 Furthermore, while liberty of access to markets on the part of an owner is essential to the exchange-value of property, too much liberty of access on the part of would-be competitors is destructive of that exchange-value. During the past three hundred years this
@@ -425,7 +457,9 @@ One is physical objects, the other is marketable assets.
 
 Thus it is that “corporeal property,” in the original meaning of the term, has disappeared, or, rather, has been relegated to what may be described as the internal “economy” of a going concern or
 
-National Telephone News Co. v. Western Union Tel. Co., 119 Fed. 294, 299 (1902), by Justice Grosscup. 2 Gleason v. Thaw, 185 Fed. 345, 347 (1011).
+National Telephone News Co. v. Western Union Tel. Co., 119 Fed. 294, 299 (1902), by
+Justice Grosscup.
+2 Gleason v. Thaw, 185 Fed. 345, 347 (1011).
 
 PROPERTY, LIBERTY AND VALUE 19
 
@@ -634,7 +668,8 @@ Previously it was only the grant of a special privilege that gave to the soverei
 
 Where the decisions that followed the minority in the Slaughter House Cases enlarged property at the expense of sovereignty, the police power enlarges sovereignty at the expense of property. The citizen himself, since the Munn decision, now takes the initiative without waiting for the sovereign to act, and of his own free will grants to the sovereign the authority to regulate his prices, because he no longer uses his property only for his own use and enjoyment, but he devotes it to the use of other citizens who necessarily depend upon it for the prices that give value to their liberty and property. Liberty is no longer defined merely by the dimensions of choice of opportunity, as was done by the minority in the Slaughter House Cases. It is now defined also by the dimension of economic power.
 
-This dimension was not conceded by the minority in the Munn Case. Had that case been one of a railroad with a franchise to operate a highway, the minority would doubtless not have dissented, for such a franchise is a special grant of sovereign power. But the case was that of a warehouse without a public franchise, and the minority could not see that mere property as such, when not aided by a franchise, could possess a similar kind of power. If, however, property, as perceived by the majority, did possess this similar kind of power, it followed, by a stretch of the implied powers of sovereignty, that the sovereign should have power to restrain the owner of that property.
+This dimension was not conceded by the minority in the Munn
+Case. Had that case been one of a railroad with a franchise to operate a highway, the minority would doubtless not have dissented, for such a franchise is a special grant of sovereign power. But the case was that of a warehouse without a public franchise, and the minority could not see that mere property as such, when not aided by a franchise, could possess a similar kind of power. If, however, property, as perceived by the majority, did possess this similar kind of power, it followed, by a stretch of the implied powers of sovereignty, that the sovereign should have power to restrain the owner of that property.
 This the majority affirmed, and in doing so, enlarged the definition of the “police power”’ beyond the mere control of the use and enjoyment of property where prejudicial to health or comfort, to the control of the bargaining power of property where prejudicial to the bargaining power of others. The police power was thus extended from use-value to exchange-value, from physical things to business assets.?
 
 1 See Justice Field’s criticism that the police power had never before been extended to the compensation for the use of property except where “some right or privilege’? was con-
@@ -735,9 +770,11 @@ PROPERTY, LIBERTY AND VALUE 43
 
 part of the total wealth. Capital is productive, labor is productive, managers are productive, investors are productive, not because they physically do any particular thing, but because they are limiting and complementary factors. Each is productive simply because it is a necessary part of the whole. But if it is badly proportioned to the others, the excess is unproductive. Each is productive in limited quantities, and production of wealth is not the mere production of things—it is a good proportioning of all limiting and complementary factors.
 
-It is this good proportioning that gives rise to the phenomena of value. None of the factors of production produce value unless they produce things in limited quantities. Restriction of physical production is as necessary as expansion of physical production. The important purpose of each of the economic factors is, not the production of things, but the production of values. And this is accomplished by the principle of Economy. Hence the two concepts, Value and Economy, are the basic concepts of economic theory.
+It is this good proportioning that gives rise to the phenomena of value. None of the factors of production produce value unless they produce things in limited quantities. Restriction of physical production is as necessary as expansion of physical production. The important purpose of each of the economic factors is, not the production of things, but the production of values. And this is accomplished by the principle of Economy. Hence the two concepts,
+Value and Economy, are the basic concepts of economic theory.
 
-It will thus be seen that, in passing from the economy to the expansion of the individual we are moving upward to a still higher economy in that ascending scale which we have previously noted. Economy is the inward, self-centered, aspect of behavior; expansion is the outward aspect that comes into contact with the world and other persons. Yet this outward aspect may itself be a correlation of opposing individuals within a higher unity which we distinguish as a greater or less degree of Reciprocity.’ This lower, self-centered economy we may name Private Economy; the higher is Political Economy. The lower is the proportioning of opportunities and powers by the individual, the family, or the business concern, for their private purposes. The higher is the proportioning of that same behavior of individuals, families, or other concerns, by the State for public purposes. And, just as there may be a good or a poor, an economical or wasteful, a virtuous or vicious, private economy and private expansion, so there may be a good or a poor, an economical or wasteful, a just or unjust, political economy and political expansion.
+It will thus be seen that, in passing from the economy to the expansion of the individual we are moving upward to a still higher economy in that ascending scale which we have previously noted. Economy is the inward, self-centered, aspect of behavior; expansion is the outward aspect that comes into contact with the world and other persons. Yet this outward aspect may itself be a correlation of opposing individuals within a higher unity which we distinguish as a greater or less degree of Reciprocity.’ This lower, self-centered economy we may name Private Economy; the higher is Political
+Economy. The lower is the proportioning of opportunities and powers by the individual, the family, or the business concern, for their private purposes. The higher is the proportioning of that same behavior of individuals, families, or other concerns, by the State for public purposes. And, just as there may be a good or a poor, an economical or wasteful, a virtuous or vicious, private economy and private expansion, so there may be a good or a poor, an economical or wasteful, a just or unjust, political economy and political expansion.
 
 Liberty, then, has this fourth meaning or content, the absence of restraint, compulsion, or duty, in proportioning one’s opportunities, powers and forbearances, according to one’s own scheme of
 
@@ -782,11 +819,13 @@ Lastly, (4) for opposing persons, one economy is the adverse of another, and one
 Consequently, the term “opposite” or “opposition” of interests, will necessarily be used in four meanings depending on the context.
 (1) Waste and economy are opposite in the sense of the inverse fortunes of the same person, in that one is poor or bad, the other is good. (2) Economy and expansion are opposite in the sense that they are the obverse relations of the same person in the same transaction, in that one is inward, the other outward. (3) Contraction and expansion, conflict and reciprocity are the reverse relations of the same person, in that contraction or conflict is a reduction of his opportunities and powers, expansion and reciprocity is an enlargement. (4) Contraction and expansion are opposite in the sense that they are the adverse experiences of opposing persons in the same transaction, such that the contraction of one is the expansion of the other. Yet each may be better off than without the society of the other, depending on the degree of reciprocity.
 
-CHAPTER III PHYSICAL, ECONOMIC, AND MORAL POWER
+CHAPTER III
+PHYSICAL, ECONOMIC, AND MORAL POWER
 
 Modern economic theory started with the Industrial Revolution of the 18th and roth centuries. The steam engine was invented by John Watt in the same year that his friend, Adam Smith, published the Wealth of Nations. This coincidence of wealth and machinery explains, in part, the prominence of physical things in the form of commodities, rather than legal relations in the form of transactions, which dominated economic theory for a hundred years.
 
-But the economic theories of the Supreme Court go back to the business revolution of the 17th century. It was that revolution, which, from the close of Elizabeth’s reign to the Act of Settlement of 1700, displaced Feudalism by Capitalism. The dissenting opinions in the Slaughter House Cases went back to the time of Elizabeth, James and Charles, where they discovered the precedents for their definitions of economic liberty. Justice Field cited the Case of Monopolies, decided in 1602,! where a grant by the Crown to a private citizen of the sole right to import, manufacture and sell playing cards within the realm was declared void as against the common law and acts of Parliament. Also, he cited the case of Davenant v. Hurdis, decided three years earlier,” in which a gild of merchant tailors operating under a charter granted by the Crown, had attempted to restrict the trade of cloth-worker to members of the gild, but the by-law was declared void by the court. Likewise, the Statute of Monopolies, enacted in 1624, which declared void all grants of the Crown for “the sole buying, selling, making, working, or using of anything” within the realm, except patents for new inventions, for printing, and for the manufacture of certain implements of war.
+But the economic theories of the Supreme Court go back to the business revolution of the 17th century. It was that revolution, which, from the close of Elizabeth’s reign to the Act of Settlement of 1700, displaced Feudalism by Capitalism. The dissenting opinions in the Slaughter House Cases went back to the time of Elizabeth, James and Charles, where they discovered the precedents for their definitions of economic liberty. Justice Field cited the Case of Monopolies, decided in 1602,! where a grant by the Crown to a private citizen of the sole right to import, manufacture and sell playing cards within the realm was declared void as against the common law and acts of Parliament. Also, he cited the case of
+Davenant v. Hurdis, decided three years earlier,” in which a gild of merchant tailors operating under a charter granted by the Crown, had attempted to restrict the trade of cloth-worker to members of the gild, but the by-law was declared void by the court. Likewise, the Statute of Monopolies, enacted in 1624, which declared void all grants of the Crown for “the sole buying, selling, making, working, or using of anything” within the realm, except patents for new inventions, for printing, and for the manufacture of certain implements of war.
 
 Justice Bradley went back still further, to the year 1215, and claimed that the right to economic liberty was asserted in Magna Carta where it was declared, “No freeman shall be taken, or impris-
 
@@ -839,7 +878,8 @@ Justice Field’s reference is at 16 Wall. 47.
 
 PHYSICAL, ECONOMIC, AND MORAL POWER 51
 
-warrant for every legal principle of his own day, misled generations of commentators.” + Specifically, Coke, commenting on the term “liberties” (de libertatibus) as used in Magna Carta, declared that all monopolies were against the Great Charter, because “they are against the liberty and freedom of the subjects and against the law of the land.” In this error, says McKechnie, Coke “has been assiduously followed.”’ ? The error, however, was made in a good cause, for, says McKechnie (133) “if the vague and inaccurate words of Coke have obscured the bearing of many chapters of Magna Carta and diffused false notions of the development of English law, the service these very errors have done to the cause of constitutional progress is measureless.”’
+warrant for every legal principle of his own day, misled generations of commentators.” + Specifically, Coke, commenting on the term
+“liberties” (de libertatibus) as used in Magna Carta, declared that all monopolies were against the Great Charter, because “they are against the liberty and freedom of the subjects and against the law of the land.” In this error, says McKechnie, Coke “has been assiduously followed.”’ ? The error, however, was made in a good cause, for, says McKechnie (133) “if the vague and inaccurate words of Coke have obscured the bearing of many chapters of Magna Carta and diffused false notions of the development of English law, the service these very errors have done to the cause of constitutional progress is measureless.”’
 
 Thus the so-called “liberties” of Magna Carta on which the dissenting justices in the Slaughter House Cases relied in order to attach the notion of liberty of choice to the definition of property were exactly the opposite of liberty and property, for they were not only not property-rights but were a denial of rights of property and liberty in the hands of subjects other than those who held the original “liberties.”
 The monopolies which came to the front with the expansion of industry in the time of Elizabeth were but what had been the unquestioned exercise of prerogative in granting to subjects the enjoyment of sovereign powers over other subjects. When, in Magna Carta, the barons claimed their “‘liberties” they were claiming personal privileges, or the right to exercise the powers of sovereignty. They were claiming, not liberty or property, but an advantageous position in government based on the personal relations of superior and inferior, of dominion and submission, which characterize the relation of sovereign power to privileged persons, and what Magna Carta asserted was that the barons should not be deprived by the King of these personal sovereign privileges. They were claims to the privileges of monopoly supported by the personal favor and superior power of the sovereign, and not claims to the equal liberty of all subjects to own and buy and sell property. In short, “liberty” meant, not liberty nor property, but political privilege.
@@ -851,7 +891,8 @@ The historical error of Coke in the definition of liberty was repeated by the mi
 
 52 LEGAL FOUNDATIONS OF CAPITALISM
 
-Minnesota Rate Case, as we have noted,! had been changing also the definition of power from physical power to economic power. The Constitution of the United States as well as the Fourteenth Amendment, as contended by the majority in the Slaughter House Cases, had been framed on the principles of the common law, in which the term property signifies physical objects, whether chattels or lands, held by one citizen for his own use against other citizens, and the term liberty signified freedom from slavery, as against other persons.
+Minnesota Rate Case, as we have noted,! had been changing also the definition of power from physical power to economic power. The
+Constitution of the United States as well as the Fourteenth Amendment, as contended by the majority in the Slaughter House Cases, had been framed on the principles of the common law, in which the term property signifies physical objects, whether chattels or lands, held by one citizen for his own use against other citizens, and the term liberty signified freedom from slavery, as against other persons.
 
 At the same time, under American conditions, the ancient prerogative of the King had become the police power of the legislature. Afterwards, in the Munn case the majority changed the definition of power.
 The prerogative, that is, the police power, is the physical power of the sovereign over subjects; whereas the kind of power recognized in the Munn Case was the economic power of citizen over citizen. Here, again, the two meanings of power coalesce, just as the two meanings of liberty had coalesced, for a legal monopoly or franchise, based, as it is, on direct participation in the physical power of the sovereign preventing competition, is economically similar to the power of such private property as a grain elevator in Chicago, whose owners have power to charge for their services more than they cost, owing to superior location but without legally preventing competition. In the one case competition is physically prevented; in the other case competition is economically prevented. In the one case the monopolist is favored by the sovereign as against the equal competitive liberty of others; in the other case the owner is favored by his economic situation while the sovereign treats his property and liberty equally with all others.
@@ -1060,7 +1101,8 @@ There hangs over from early theories a notion of the individual will which may b
 
 The notion of the will as a potency still remains, however, in legal and ethical doctrine, as John Locke formulated it, just as it is, in fact, the most intimate and personal of all the notions which one can have of himself. We naturally consider our will as something different from ourselves in action. We will to do one thing and actually do something else.
 
-Yet is our actual will anything but what we actually do? The concept of the will-in-vacuo arises from a process of introspection. But introspection can give us only that small part of our will which rises above the threshhold of the unconscious or physiological. John Locke’s concept of power was the equivalent of this unconscious or physiological part of the will, undiscoverable in the attempt to explain the will in terms of introspection. The great unconscious part, with its potential feelings, emotions and ideas, coming from heredity, habit, custom and past willings, rises up and takes its part in shaping the act at the moment of action. We do not even know ourselves fully until
+Yet is our actual will anything but what we actually do? The concept of the will-in-vacuo arises from a process of introspection. But introspection can give us only that small part of our will which rises above the threshhold of the unconscious or physiological. John
+Locke’s concept of power was the equivalent of this unconscious or physiological part of the will, undiscoverable in the attempt to explain the will in terms of introspection. The great unconscious part, with its potential feelings, emotions and ideas, coming from heredity, habit, custom and past willings, rises up and takes its part in shaping the act at the moment of action. We do not even know ourselves fully until
 
 1Lockr, JoHN, An Essay concerning Human Understanding, Chapter on “Power,” (1696).
 
@@ -1124,7 +1166,8 @@ On the other hand, a “positive” right signifies the correlative duty of a se
 
 Lastly, in addition to ‘‘acts” and “‘omissions,”’ certain legal writers introduce a third class of acts, namely, “forbearances,” or rather, they subdivide omissions into ‘‘omissions” and “‘forbearances.’’ This is done, however, as already suggested, not in order to obtain a physical dimension of the omission, but in order to go back of the omission and to distinguish whether it was intentional or unintentional.
 
-Thus, Salmond, following Austin, distinguishes omission as an “unintentional negative act,” and ‘‘forebearance”’ as an “intentional negative act.” “If I fail to keep an appointment through forgetfulness, my act is unintentional and negative; that is to say, an omission.
+Thus, Salmond, following Austin, distinguishes omission as an
+“unintentional negative act,” and ‘‘forebearance”’ as an “intentional negative act.” “If I fail to keep an appointment through forgetfulness, my act is unintentional and negative; that is to say, an omission.
 But if I remember the appointment, and resolve ot to keep it, my act is intentional and negative; that is to say, a forbearance.” ! Terry,
 
 1Salmond, Jur. 324 (6th ed., 1920), following Austin, Lect. XIV, XIX.
@@ -1253,7 +1296,8 @@ For a right is a compendious term for a complicated set of wishes and fears ente
 
 TRANSACTIONS 85
 
-Ficure II ““ABSOLUTE”’ RIGHT AND DUTY
+Ficure II
+““ABSOLUTE”’ RIGHT AND DUTY
 
 Action | Reaction
 
@@ -1394,7 +1438,9 @@ The primary criticism made by Kocourek against Hohfeld’s classification turns 
 
 But instead of rejecting Hohfeld’s analysis, its logic and accuracy will be retained if we substitute the quantitative term “limits” for the indeterminate ‘“‘opposites.”’ The terms positive and negative, as well as the term opposite, as we have previously observed,! have not only the dialectic meaning of Yes and No, but also the quantitative meaning of more or less, much or little, plus and minus. Hence, by substituting the term “limits” we have the outside limits of a transaction consisting in the powers and opportunities of the parties, and the inside limits where right-duty ends and no-right—no-duty begins. Hence instead of the contradictory negative of the preceding diagram (Figure V) we have the limiting negative, as follows, where there is both an outside limit of power and opportunity and an inside limit to the degree of power or choice of opportunities permitted or required:
 
-FicurE VI AUTHORIZED TRANSACTIONS CORRELATIVES
+FicurE VI
+AUTHORIZED TRANSACTIONS
+CORRELATIVES
 L | Opportunity
 i
 m | Right ie 1B B’ Duty
@@ -1409,7 +1455,10 @@ No-right |r S SY No-duty
 
 It happens, that Hohfeld finds a legal term which he can use for the “negative” of duty, namely, “privilege.” Substituting this term for the term “‘no-duty” we have the following scheme:
 
-Ficure VII AUTHORIZED TRANSACTIONS aa CORRELATIVES—— Right Opportunity Duty
+Ficure VII
+AUTHORIZED TRANSACTIONS
+aa CORRELATIVES——
+Right Opportunity Duty
 
 L
 i 2 133 B’
@@ -1445,9 +1494,15 @@ define it as the “limit”’ or deduction from the scope of the behavior indi
 The foregoing applies to liberty, or privilege, when one is used with the same meaning as the other. There is, however, an historical reason why we should substitute the term liberty for the term privilege.
 Privilege, historically and popularly employed, signifies a special privilege not permitted to others under similar circumstances, and we shall have occasion to use the term privilege in this sense of unequal liberty, contrasted with the concept of goodwill which is that of equal and unprivileged liberty. Furthermore, the term “privilege” is used in the Constitution of the United States as identical with the term “power” employed by Hohfeld; while the term liberty, in the Slaughter House and succeeding cases is given specifically the meaning of free choice of opportunities." Making this substitution of liberty for privilege in Hohfeld’s scheme we have the following:
 
-Ficure VIII AUTHORIZED TRANSACTIONS
+Ficure VIII
+AUTHORIZED TRANSACTIONS
 
-ae OORT ACEN VES Opportunity i] Right P Duty ‘ ® Is B’ He oe w t e
+ae OORT ACEN VES
+Opportunity
+i] Right P Duty
+‘ ® Is B’
+He oe w
+t e
 Si sNowght | s Ss! Liberty
 
 1 Fourteenth Amendment: ‘No state shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any state deprive any person of life, liberty, or property,”’ etc.
@@ -1456,7 +1511,10 @@ TRANSACTIONS 97
 
 A similar observation applies to Hohfeld’s term “no-right,” used by him to signify the absence of right. But the absence of right may be either Kocourek’s dialectical denial of a right i toto, or a limit placed on the quantity of behavior claimed as a right. The former meaning (denial, negation) is appropriate when we speak of an “absolute” right as no-right at all, a concept of nothing, in that it refers to the relation of man to nature, and, of course, therefore contains no ethical dimensions. The latter meaning (limitation) is intended when we speak of a right which positively does exist in the actual transaction, but which is limited at a certain point. For this reason, we shall substitute the behavioristic term “‘exposure’’ for the dialectical term “no-right”” employed by Hohfeld, and our correlation of rights and duties, exposures and liberties, will appear as follows:
 
-Ficure IX AUTHORIZED TRANSACTIONS CORRELATIVES Opportunity
+Ficure IX
+AUTHORIZED TRANSACTIONS
+CORRELATIVES
+Opportunity
 L | Right Eges B’ Duty
 i ) m Ww i e
 t | Exposure jr S Ss’ Liberty
@@ -1471,7 +1529,8 @@ This “exposure” is equivalent to one sense of the word “‘liability,”
 employed by Hohfeld. But the term “liability” has a different meaning when correlated with “legal power,” where it signifies accountability, responsibility, or subjection toa superior person. For our present purpose the term liability signifies that the person who has “no-right”’ is exposed, as far as the protection granted by the working rules is concerned, to the unrestrained or uncompelled behavior of him who, to the same extent, is bound by no duty towards him. Salmond mentions the following examples of liabilities correlative to liberties (privileges), or, as we should say, examples of “exposures” correlative to “liberties,” namely: the “liability of a trespasser to be forcibly ejected; that of a defaulting tenant to have his goods seized for rent; and that of the owner of a building to have his windows darkened or his foundations weakened by the buildings or excavations of his neighbors.”’ 1 To these we shall add all of the exposures to which any person is liable on account of the liberty of action of other persons. Thus when the duty to pay a debt was formerly unlimited, in the sense that the debtor could be imprisoned for debt, the creditor had a relatively unlimited right enforced by the power of the state.
 But when imprisonment for debt was abolished, the increase in liberty of the debtor signified just that much additional exposure of the creditor to the chance of not having the debt paid. The same is true of that great field of “free competition” where injury may lawfully be inflicted upon competitors. It is the field of damnum absque injuria, the field of possible damage without legal wrong, remedy or protection. Hence our term “‘exposure”’ includes all of the possibilities of damage to which one is exposed without remedy through the operations of free competition in buying and selling. The liberty of others to buy or sell is correlative to the exactly equal exposure to damage without remedy of him who wishes to sell or buy.
 
-This itemization of its applications will enable us to point out the exact difference between “liberty” and “‘exposure.”’ Each is a corollary flowing from the principle of working rules addressed by a going concern to the conduct of its member’s transactions. But where “liberty” is a corollary that tells what a person may do with the aid of the concern in compelling others to avoid interference, “exposure” tells what a person cannot expect the group to do towards protecting him against interference or damage. It follows then, that liberty and exposure are exactly equal and correlative in any given transaction.
+This itemization of its applications will enable us to point out the exact difference between “liberty” and “‘exposure.”’ Each is a corollary flowing from the principle of working rules addressed by a going concern to the conduct of its member’s transactions. But where
+“liberty” is a corollary that tells what a person may do with the aid of the concern in compelling others to avoid interference, “exposure” tells what a person cannot expect the group to do towards protecting him against interference or damage. It follows then, that liberty and exposure are exactly equal and correlative in any given transaction.
 
 10p. cit. SALMOND, 195.
 
@@ -1510,7 +1569,8 @@ FIGURE X
 ABSOLUTE POWER
 William Subjects & Tenants
 
-Military and Power economic Liability behavior
+Military and
+Power economic Liability behavior
 
 The unlimited legal power of William was equal to, rather was identical with, the unlimited liability of any subject to have that power used against him. Psychologically the absolute monarch might not choose to go beyond a certain limit, and, physically, he might not be able to go. He must command through their will to obey. But juristically he might go to any limit, because he could not be cited to appear in court. Psychologically and physically they might be safe; juristically they were exposed. Their exposure was their subjection, which, more accurately, is named their liability, to his exercise of the collective compulsion which he commanded.
 
@@ -1526,7 +1586,8 @@ UNCORRELATED
 
 William Subjects & Tenants
 
-Political Power Liability
+Political
+Power Liability
 
 Economic
 
@@ -1577,7 +1638,8 @@ courts which decided the disputes between private citizens.1 By this arrangement
 
 These various devices had been worked out through experiment and then consolidated and clinched in the Act of Settlement, so that what was attempted in Magna Carta by way of provision for civil war was now effected by placing limits on the agents of the King in their exercise of the collective power. In America this arrangement was carried still further, and the Justices of the Supreme Court were given authority to limit even the power of legislatures by disabilities, as well as the power of executives, and besides, to determine the disabilities that limited their own powers as judges.
 
-It will thus be noticed, that the device of Official Responsibility introduced an arrangement, not clearly contemplated in Magna Carta, which may be designated Reciprocity. Officials have reciprocal powers, liabilities, disabilities and immunities in their relations to each other, and, most important, the will of the citizen can take advantage of these reciprocal relations in order to assert for himself a share in sovereignty and thus be able to bring the collective power to the support of what he deems to be his own rights and liberties and the corresponding duties and exposures of others.
+It will thus be noticed, that the device of Official Responsibility introduced an arrangement, not clearly contemplated in Magna
+Carta, which may be designated Reciprocity. Officials have reciprocal powers, liabilities, disabilities and immunities in their relations to each other, and, most important, the will of the citizen can take advantage of these reciprocal relations in order to assert for himself a share in sovereignty and thus be able to bring the collective power to the support of what he deems to be his own rights and liberties and the corresponding duties and exposures of others.
 
 Thus it will have been noted, in al! cases of constitutional law upon which we have based our analysis, that citizens brought suit not against other citizens but against officials. Holden brought suit against Hardy the sheriff; Munn brought suit against the State of Illinois, that is, against all of the pertinent officials of that state.
 Having obtained a decision as to the powers, immunities, liabilities and disabilities of officials, Holden, Munn and others obtained thereby a decision as to their own rights, liberties, duties and exposures.
@@ -1600,7 +1662,9 @@ Power Liability
 R
 
 e B BY | —————__
-in  & - i i Disability Immunity map im 1 5 Gl @ Sac Immunity S s! Disability
+in  & - i i Disability Immunity map im 1
+5 Gl @
+Sac Immunity S s! Disability
 
 a
 
@@ -1618,7 +1682,8 @@ There is no bargaining between citizen and official, no power to withhold servic
 It will be seen that here we have a measuring off of degrees of power pertaining to the physical dimensions of performance, avoidance and forbearance similar to that in the case of authorized transactions.
 The collective physical power which the official brings against the citizen is limited by certain deductions, first, negatively by his disability, or absence of official power, and second, positively, by his responsibility, that is, liability to compulsion if he does not bring the power of the concern to the aid of the citizen. But this liability is itself limited by his official immunity, wherein he is not to be held to answer for any discretionary use which he may have made of the collective power exercised by him.
 
-These collective powers, exercised by officials on behalf of citizens, are likely to be called into action upon two different kinds of contingencies, and to them may be given the names of Remedial and Substantive powers. Remedial powers may be employed on occasion of wrongful acts of other persons, substantive powers on occasion of rightful acts of self. These two types of legal power are neither separable nor unlimited, but are determined in the extent to which they may be exercised by what may, therefore, be distinguished as
+These collective powers, exercised by officials on behalf of citizens, are likely to be called into action upon two different kinds of contingencies, and to them may be given the names of Remedial and
+Substantive powers. Remedial powers may be employed on occasion of wrongful acts of other persons, substantive powers on occasion of rightful acts of self. These two types of legal power are neither separable nor unlimited, but are determined in the extent to which they may be exercised by what may, therefore, be distinguished as
 
 1 Below, Chap. IX.
 
@@ -1761,14 +1826,16 @@ The combined scheme of substantive and remedial powers is presented herewith. Th
 
 118 LEGAL FOUNDATIONS OF CAPITALISM
 
-Ficure XVI SUBSTANTIVE AND REMEDIAL POWERS
+Ficure XVI
+SUBSTANTIVE AND REMEDIAL POWERS
 
 CORRELATIVES AND EQUIVALENTS——
 
 Power Right Duty Liability
 
 (power) (liability) | (responsi-
-bility) Remedial,
+bility)
+Remedial,
 L |Substantive B B’ Remedial,
 i Substantive
 
@@ -1838,7 +1905,8 @@ the relations between citizens themselves. These determining powers are not only
 
 It is these determining powers of individual wills within the limits set by other wills, which, when fully portrayed, give a complete scheme of legal correlatives, equivalents, limits and reciprocals accompanying every transaction, as follows:
 
-Ficure XVII CORRELATIVES, EQUIVALENTS, LIMITS, RECIPROCALS
+Ficure XVII
+CORRELATIVES, EQUIVALENTS, LIMITS, RECIPROCALS
 
 CORRELATIVES AND EQUIVALENTS
 
@@ -1874,7 +1942,8 @@ Instead of bringing suit against the “state,” Holden brought suit against Ha
 
 These illusions naturally arise from the hopes and fears of mankind which substitute wishes for behavior. We conceive that what we wish is the reality, the real thing. Thus rights and duties also, like the state, are given the illusion of a reality existing apart from the conduct of officials.
 
-The illusion is concealed in double and even treble meanings of words. The word “right” has one meaning when contrasted with “wrong” and another when contrasted with “duty,” and the latter has both an ethical and a legal meaning. Yet the several meanings are merged. Right and wrong, right and duty, are each matters of opinion and differ with different persons, different ages, different civilizations. Right and duty are but an assertion of one person’s wishes against another person, guided by opinions of right and wrong.
+The illusion is concealed in double and even treble meanings of words. The word “right” has one meaning when contrasted with
+“wrong” and another when contrasted with “duty,” and the latter has both an ethical and a legal meaning. Yet the several meanings are merged. Right and wrong, right and duty, are each matters of opinion and differ with different persons, different ages, different civilizations. Right and duty are but an assertion of one person’s wishes against another person, guided by opinions of right and wrong.
 Right and wrong are opposite qualities; right and duty are opposite persons, and both are ideals, rather than realities, a compass rather than the ocean. The reality is the probability of human conduct— the ideal is the hoped-for conduct.
 
 Now the distinction between ethical rights and duties and legal rights and duties is the distinction between two classes of probability respecting human conduct. Legal rights and duties are none other than the probability that officials will act in a certain way respecting the claims that citizens make against each other. The statute law prohibits the manufacture and sale of intoxicating liquors. The common law enforces contracts. The “law” is there. It seems to be an entity existing apart from the conduct of courts, juries and sheriffs. Rather is the law a compass pointing to an ideal in the midst of uncertain probabilities. It is an ethical ideal constructed and registered by a majority that has been brought together accord-
@@ -1904,7 +1973,8 @@ Thus a definition of the will-in-action is a description of purposein-action. It
 
 reason of purpose, chooses lines of greater and greatest resistance, while placing its own limits on the power it will exert in overcoming resistance.
 
-“As to the nature of the will and of the control exercised by it,” says Salmond, “‘it is not for lawyers to dispute, this being a problem of psychology and physiology, not of jurisprudence.”+ But the “nature of the will’ is the problem of the economist and of the Supreme Court in matters of constitutional law. A trial court, with which Salmond was wholly concerned, may take the will for granted since it has before it the evidence of a particular act of will which it may properly define as “positive” or “negative,” the one being the act in question, the other being the “omission” of that act.
+“As to the nature of the will and of the control exercised by it,” says Salmond, “‘it is not for lawyers to dispute, this being a problem of psychology and physiology, not of jurisprudence.”+ But the
+“nature of the will’ is the problem of the economist and of the Supreme Court in matters of constitutional law. A trial court, with which Salmond was wholly concerned, may take the will for granted since it has before it the evidence of a particular act of will which it may properly define as “positive” or “negative,” the one being the act in question, the other being the “omission” of that act.
 But, from the standpoint of “the nature of the will” itself, there is no such thing as an “omission.” An omission is a not-act. But the will cannot help acting. It must act. And it was this very fact of “the nature of the will” that led Justice Field in the Slaughter House Cases, and all the justices in the Allgeyer Case, to change the definition of “liberty” from absence of physical coercion to absence of economic alternatives. It is a “condition of servitude,” says Justice Field, if a person is ‘‘allowed to pursue only one trade or calling and only in one locality of the country.” 7 Thus “‘servitude” was defined as economic coercion, while “slavery”? was physical coercion. What the court did in changing this definition was to enlarge the purpose of the law from the prevention of physical coercion to the prevention of economic coercion, in order that citizens might act according to what they deemed to be “‘the nature of the will.”
 
 But the will not only performs while avoiding, it also chooses between exercising a greater or less degree of power in its performance.
@@ -2067,9 +2137,11 @@ First the stage of ignorance and confidence, wherein faith, loyalty or submissio
 
 The foregoing is what might be named the constitutional development of working rules. But a revolutionary development may possibly occur, as in the case of the tyrannies of the Greek cities, of the Roman Empire, and similar dictatorships of later times in politics and industry, wherein the old working rules are wholly overthrown and supplanted by a different set of rules and without the stages of publicity, participation, or independent judiciary.
 
-CHAPTER V GOING CONCERNS
+CHAPTER V
+GOING CONCERNS
 
-I. WorKING RULES OF POLITICAL, INDUSTRIAL, AND CULTURAL CONCERNS
+I. WorKING RULES OF POLITICAL, INDUSTRIAL, AND CULTURAL
+CONCERNS
 
 The law books distinguish a “natural person” from an artificial person, the former a human being who exists as a product of nature, the latter a collection of individuals existing only “in contemplation of law.” But the natural person is also artificial in contemplation of law, and the artificial person is as natural, in law, as the natural person. Each is a personification and each is a psychological process.
 Government finds individuals and associations of individuals, each existing prior to, or at least independent of, any act of law. Indeed, it finds them inseparable, for no individual grows out of the animal into the human except through various forms of association with others and various degrees of submission to, and power over, the wills of others. If the individual lives without rights he is, not a person, but a thing, that can be captured, bred, owned and killed without violating any duty towards him. If an association has no rights, it too is an outlaw and its members may be penalized on the ground of conspiracy. What the state does for each is to personify it by granting and imposing rights, duties, liberties, exposures, and if to do this for an association is to create an artificial being so also is it an artificial process to do the same for an individual. It is a process of thinking, and thinking is “artificial.” The child grows into the man by a natural process, but government thinks him into acitizen. Even an alien isa part-citizen to the extent that government grants the rights and liberties of citizens. Men associate in families, partnerships, communities, unions, nations, but the law imputes to their association as a unit many of the legal relations that it attributes to natural persons.
@@ -2153,7 +2225,8 @@ Thus there are three types of persons, the citizen, the private concern and the 
 GOING CONCERNS 151
 
 to the distribution of rights and duties. They have their internal economy of proportioning transactions; their external relations of opportunity and power; their expectations of the future. The citizen is a person who is a member of many concerns, and his transactions with other citizens constitute, on the one hand, his personality, property, liberty and citizenship, and, on the other hand, his share in the going business and public business of all concerns and of the state.
-There is therefore this much of truth in the seventeenth and eighteenth century notions of a corporation, or of the state, as an artificial creature existing only in contemplation of law. Its working rules are likely to leave it in the predicament of an outlaw or conspiracy unless the courts select and give effect to its good rules and reject its bad practices. Marshall took his definition of a corporation from Sir Edward Coke, and Coke along with the common-law lawyers of the Commonwealth, perceived that a corporation existed only as a franchise to be and to act, granted out of the prerogative of the King. It continued to exist only while the King’s court continued to recognize the grant of sovereign power and the King’s executives to enforce the privileges granted. It existed only in “contemplation of law.” So with their notion of the state and the commonwealth. The state also was but a sum total of all individuals, who, in their collective capacity, constituted an abstract entity “the public,” or the “general will”’; while the commonwealth was but the sum total of all private wealth.
+There is therefore this much of truth in the seventeenth and eighteenth century notions of a corporation, or of the state, as an artificial creature existing only in contemplation of law. Its working rules are likely to leave it in the predicament of an outlaw or conspiracy unless the courts select and give effect to its good rules and reject its bad practices. Marshall took his definition of a corporation from Sir Edward Coke, and Coke along with the common-law lawyers of the
+Commonwealth, perceived that a corporation existed only as a franchise to be and to act, granted out of the prerogative of the King. It continued to exist only while the King’s court continued to recognize the grant of sovereign power and the King’s executives to enforce the privileges granted. It existed only in “contemplation of law.” So with their notion of the state and the commonwealth. The state also was but a sum total of all individuals, who, in their collective capacity, constituted an abstract entity “the public,” or the “general will”’; while the commonwealth was but the sum total of all private wealth.
 This doctrine of individual liberty and of the individual as the unit of society served, at a later time in the hands of the economists, to split up the state, as well as the corporation, into units of persons and units of wealth which then were added together to constitute the whole, and, for this purpose, could be tied together only by an abstract entity existing only in contemplation of thought. From Coke, in the beginning of the seventeenth century, to John Locke, at the close of that century, from Rousseau and Adam Smith in the eighteenth century down to Herbert Spencer, in the nineteenth century, flowed this individualistic notion of the state as a mere sum total of individuals, on the one hand, and an abstract entity, on the other. And when Spencer destroyed this metaphysical entity there was nothing left for him to hold the parts together except to substitute another entity in the form of an analogy to a biological organism. There was no collective will at all—merely an abstract formula of individual rights by which individuals might hold each other off while a biological
 
 152 LEGAL FOUNDATIONS OF CAPITALISM
@@ -2166,7 +2239,9 @@ Even the iconoclast Thomas Hobbes, who broke down this religious entity, had to 
 Meanwhile, there has been growing up, through the decisions of the courts on cases as they actually arise, the theory of a going concern.
 This theory has been aided, indeed, by the theory of an artificial entity existing only in contemplation of the mind, and that entity has helped to bridge over the three centuries since Coke and his contemporaries began to shatter the divine right of Kings with their ‘‘liberty of the subject”’ and to shatter corporations and guilds as mere ‘‘monopolies” based on privileges enforced by the King’s officials. But the going concern is more than an entity, it is collective action; it is mass movement and mass psychology; it is the working rules that decide disputes and keep the mass together in support of the rules. The working out of the theory by inclusion and exclusion of transactions that had to be judicated in the decision of disputes has been necessary in order to do justice to those who had associated themselves together, had built up a business, had assumed responsibilities, had trusted to the credit
 
-1 Cp. FREEMANTLE, W. H., The World as the Subject of Redemption, 1888. 2 Cp. Ficcis, J. N., The Theory of the Divine Right of Kings, (1806). 3 Cp. Horrpinc, H., A History of Modern Philosophy, 2:108 (1900).
+1 Cp. FREEMANTLE, W. H., The World as the Subject of Redemption, 1888.
+2 Cp. Ficcis, J. N., The Theory of the Divine Right of Kings, (1806).
+3 Cp. Horrpinc, H., A History of Modern Philosophy, 2:108 (1900).
 
 GOING CONCERNS 153
 
@@ -2184,7 +2259,8 @@ The terms used by the judges, however, may comprehend either a business or a job
 
 property with which they worked, working with their own hands and with their employees, buying their materials and selling their products, and consequently the terms “occupation,” “trade,” “calling,” and “labor” included both the business activity of buying and selling by merchants or employers, and the laboring activity of producing a product or otherwise acting for wages under the direction of the merchant or employer. Carrying the analysis thus forward, as it has been developed in business organizations and recognized in the law of principal and agent, master and servant, employer and employee, we distinguish the buying and selling transaction as a “business” from the employee or agency activity as a “job” or “position.”
 
-Either a business or a job, in its own field, is a whole-opportunity, and the term “occupation” seems properly to apply to each. An “occupation”’ is something “‘occupied,’”’ something “taken and held” for one’s own use. Originally applied in Roman law to physical things, such as lands or chattels, which, being found or obtained by conquest, were thus “occupied,” the term was then broadened out until it signified any intangible or incorporeal thing held for one’s own use, and, naturally enough, when one has prepared himself for a trade, a profession, or a business, the term ‘‘occupation”’ is further enlarged, although the thing now referred to is but his own faculties, abilities, or capacities to engage in a line of business or to work at a job or filla position.
+Either a business or a job, in its own field, is a whole-opportunity, and the term “occupation” seems properly to apply to each. An
+“occupation”’ is something “‘occupied,’”’ something “taken and held” for one’s own use. Originally applied in Roman law to physical things, such as lands or chattels, which, being found or obtained by conquest, were thus “occupied,” the term was then broadened out until it signified any intangible or incorporeal thing held for one’s own use, and, naturally enough, when one has prepared himself for a trade, a profession, or a business, the term ‘‘occupation”’ is further enlarged, although the thing now referred to is but his own faculties, abilities, or capacities to engage in a line of business or to work at a job or filla position.
 
 The above opinions of the court, however, distinguished, though indistinctly, between what has come to be known as a “‘going business” and what may be described as an intended business. Those who “had already adopted” the prohibited pursuits in the Slaughter House Cases were engaged in a “going business.’”’ They already occupied the whole-opportunity, and to restrain them was to deprive them of a right to continue in business. Theirs was a peculiarly strong kind of property, in much the original sense of ‘‘occupation,” for it was a whole-opportunity already occupied and it needed not the additional right of liberty in order to start the business. Nevertheless they were deprived “as well” of their liberty, in the sense, however, of their liberty to choose the part-opportunities, the particular transactions, necessary to carry on the business as a whole, that is, to “continue in business.”
 
@@ -2416,7 +2492,9 @@ Net Operating Income 100,000 per year $1,000,000 (@10%) }
 
 2. APPORTIONMENT
 
-EXPECTANCY CAPITALIZATION "30,000, to) bondholderse. asta ieee $ 400,000 (@ 5%) Crewetorew voters Matolelay 35 chapedduagarotes 600,000 (@ 1314%) $760,000 Meh INCOM aque fae tae mere tne $1,000,000 (@ 10%)
+EXPECTANCY CAPITALIZATION
+"30,000, to) bondholderse. asta ieee $ 400,000 (@ 5%)
+Crewetorew voters Matolelay 35 chapedduagarotes 600,000 (@ 1314%) $760,000 Meh INCOM aque fae tae mere tne $1,000,000 (@ 10%)
 
 3. ImpuTATION
 
@@ -2489,7 +2567,8 @@ of physical property operated as a physical unit, and it was this physical unity
 
 But a new situation arose in the Express Company Case. That company, in the State of Ohio, had neither a franchise to be nor a franchise to do, since it was neither incorporated in that state nor did it occupy a stretch of territory in the state. It was but an ordinary private business distinct from the railway corporations over which it operated. To meet this situation the court enlarged the meaning of the “franchise to do” so that it became no longer a special grant or a privilege to operate over a designated stretch of territory, but became also “a combination of franchises, embracing all things which a corporation is given power to do.” (166 U. S. 224.) This means, of course, all the things which any individual does in conducting any ordinary business without any special grant of power. In other words, the “franchise to do” becomes the usual rights and liberties open to any individual, except that the individual is now an association of individuals acting asa unit. Both the franchise to be and the franchise to do become identical with a going business of a going concern, as will appear from two of the cases already cited.
 
-The transition in meaning was begun in the State Railway Tax Cases, in 1875. There the court held that the sztus of personal property, including the franchise, for purposes of taxation, did not necessarily follow the domicile, or main office, of the corporation, but might be distributed by the legislature to all localities where the business was conducted.! This territorial diffusion of situs was approved in the Adams Express Company Case, so that the residence of a corporation, for this purpose, at least, is no longer the spot occupied by a supposed entity, the soul of the corporation, but the corporation resides wherever it transacts its business. The shift is made from entities to transactions, and going concerns repeat the individual psychology. The philosopher Descartes located the soul of man in the pineal gland but modern psychology locates the soul in what the body does; so the lawyers formerly located the situs of a corporation in the state which created it, but now the courts locate it wherever the corporation does its business.
+The transition in meaning was begun in the State Railway Tax
+Cases, in 1875. There the court held that the sztus of personal property, including the franchise, for purposes of taxation, did not necessarily follow the domicile, or main office, of the corporation, but might be distributed by the legislature to all localities where the business was conducted.! This territorial diffusion of situs was approved in the Adams Express Company Case, so that the residence of a corporation, for this purpose, at least, is no longer the spot occupied by a supposed entity, the soul of the corporation, but the corporation resides wherever it transacts its business. The shift is made from entities to transactions, and going concerns repeat the individual psychology. The philosopher Descartes located the soul of man in the pineal gland but modern psychology locates the soul in what the body does; so the lawyers formerly located the situs of a corporation in the state which created it, but now the courts locate it wherever the corporation does its business.
 
 Thus it is that, after the “franchise to be” has widened out from a
 
@@ -2497,7 +2576,8 @@ Thus it is that, after the “franchise to be” has widened out from a
 
 178 LEGAL FOUNDATIONS OF CAPITALISM
 
-special act of incorporation into a universal right of association allowed to all persons through general corporation laws, the “franchise to do” also begins to be whittled down from a special grant of privilege not open to all corporations, and a contrary expansion occurs until it becomes the ordinary going business of any going concern. The “going concern,” as we have seen, is all of the persons associated and organized in the concern. The “going business” is the unity and proportioning of all transactions of the concern. The goodwill is the expectation of reciprocal benefits to be derived from the transactions.
+special act of incorporation into a universal right of association allowed to all persons through general corporation laws, the “franchise to do” also begins to be whittled down from a special grant of privilege not open to all corporations, and a contrary expansion occurs until it becomes the ordinary going business of any going concern. The
+“going concern,” as we have seen, is all of the persons associated and organized in the concern. The “going business” is the unity and proportioning of all transactions of the concern. The goodwill is the expectation of reciprocal benefits to be derived from the transactions.
 Thus going concerns are the persons going along together, going business is their transactions, goodwill is the social psychology that keeps them going.
 
 The explanation of this evolution of the “franchise to be” the “ franchise to do” and the “going business” is to be found in the two sources from which they were derived, namely, the King’s prerogative and the common law. From the prerogative came the articles of incorporation, the “franchise to be” a going concern and to act asa unit. From the prerogative also came the special privilege of conducting a business, the “franchise to do” what others were not permitted to do.
@@ -2513,7 +2593,8 @@ over of the King’s prerogative by the legislature and with the incoming of gen
 
 Not so with the “franchise to do,” which might be granted to an individual as well as a corporation, and was so granted originally. It retained its privileged character, for it required a special permit, such as a privilege to operate a public utility, like a bank, an insurance company, a tollroad, a railroad, canal or municipal undertaking, with the privilege of making charges or taking tolls not open to business in general. In many of these cases this franchise retained its privileged character on account of physical conditions which prevented access by competitors. Finally, however, even this franchise, in the Adams Express Company Case, is merged into the “going business”’ of the common law and becomes identical with that “unity of use” which we find is none else than the goodwill of a going business.
 
-SOURCES OF THE LAW OF GOING CONCERNS Prerogative—Special privileges to be and do.
+SOURCES OF THE LAW OF GOING CONCERNS
+Prerogative—Special privileges to be and do.
 
 —Business Law—General Incorporation Laws
 
@@ -2570,7 +2651,8 @@ The Congress of the United States had authorized the purchase, by condemnation p
 
 GOING CONCERNS 183
 
-the river should not be considered or estimated in making compensation to the Company for. its property. The Supreme Court, by Justice Brewer, held that this proviso of the act deprived the Company of its property without just compensation, since the property of the Company was not merely its physical property but also its franchise to take tolls for the use of that property. “The franchise,” said the court, “is a vested right. The state has power to grant it.
+the river should not be considered or estimated in making compensation to the Company for. its property. The Supreme Court, by
+Justice Brewer, held that this proviso of the act deprived the Company of its property without just compensation, since the property of the Company was not merely its physical property but also its franchise to take tolls for the use of that property. “The franchise,” said the court, “is a vested right. The state has power to grant it.
 It may retake it, as it may other private property, for public uses, upon the payment of just compensation. . . . but it can no more take the franchise which the state has given than it can any private property belonging to an individual.” (341.)
 
 The court proceeded to notice that the government of the United States in condeming the property, was acquiring the “ right ” to exact the same prices for service which the navigation company had been receiving. “‘It would seem strange,” the opinion proceeds, “that if by asserting its right to take the property, the government could strip it largely of its value, destroying all that value which comes from the receipt of tolls, and having taken the property at this reduced valuation, immediately possess and enjoy all the profits from the collection of the same tolls. In other words, by the contention this element of value exists before and after taking, and disappears only during the very moment and process of taking.” (337, 338.)
@@ -2583,7 +2665,8 @@ ning in 1599, declared these patents void, and the parliament, in 1624, abolishe
 
 But a proper distinction would have recognized two values, depending on the opposite person with whom the owner is dealing. As against other private persons, a special privilege has a value determined by what private citizens can earn through ownership of the special privilege; but as against the public, which, under the common law, retains the power to regulate the prices and has granted the franchise only on condition, express or implied, that the prices be reasonable, the franchise has no value.
 
-The constitution of the United States prohibits the taking of private property for public purposes without just compensation. Just compensation is determined as the amount at which a willing buyer and a willing seller would value the property at the time on the existing markets. Thus the Constitution makes the voluntary transactions of private persons the standard of reasonable measurement of value to be used in the compulsory transaction of taking private property under the power of eminent domain. When the constitution was framed the current definition of property was physical things such as lands and physical chattels. A different clause of the constitution prohibited the impairment of the obligation of contracts, which was the only form of “incorporeal property” then known. The “intangible property,” consisting of rights to buy and sell were not known as property in the constitutional sense, until after the Slaughter House Cases. And the Slaughter House Cases, both in the majority and minority opinions, as we have noticed, denied that a grant of a monopoly was private property. The majority opinion
+The constitution of the United States prohibits the taking of private property for public purposes without just compensation. Just compensation is determined as the amount at which a willing buyer and a willing seller would value the property at the time on the existing markets. Thus the Constitution makes the voluntary transactions of private persons the standard of reasonable measurement of value to be used in the compulsory transaction of taking private property under the power of eminent domain. When the constitution was framed the current definition of property was physical things such as lands and physical chattels. A different clause of the constitution prohibited the impairment of the obligation of contracts, which was the only form of “incorporeal property” then known. The “intangible property,” consisting of rights to buy and sell were not known as property in the constitutional sense, until after the
+Slaughter House Cases. And the Slaughter House Cases, both in the majority and minority opinions, as we have noticed, denied that a grant of a monopoly was private property. The majority opinion
 
 1 Above, Chap. III, p. 47.
 
@@ -2594,7 +2677,8 @@ held that it was justified only as a police regulation which might be revoked wi
 But Justice Brewer, in 1892, made this further extension of the definition of intangible property. Now it becomes not only the property which one gets by his own efforts in private transactions, but also the property which he gets by the very grant of sovereign power to operate a monopoly which had been refused the name of property in the Slaughter House Cases, and had been justified only as a revocable exercise of the police power. The franchise in the Monongahela Case ? did not carry the legal power to take excessive tolls, and, if the tolls were reasonable, as the common law required, there would have been no value in the franchise as against the public. The public is not to be presumed to have granted a privilege of extortion.
 It was, indeed, different when the King granted a franchise—it was a grant of his private power to tax. But this is not to be presumed when the franchise is granted by the public itself. This was evidently the opinion of Congress when the proviso was added that the franchise should not be considered or estimated. Congress was supposed to be the public granting a power to tax itself, in consideration of a service to be rendered to itself.
 
-In support of his opinion, Justice Brewer cited the Dartmouth College Case where it was held that the franchise of a corporation was a contract which could not be set aside by either party to it.* But the Dartmouth College Case had to do with a “franchise to be” and not a “franchise to do.” It was a grant of power of self-
+In support of his opinion, Justice Brewer cited the Dartmouth
+College Case where it was held that the franchise of a corporation was a contract which could not be set aside by either party to it.* But the Dartmouth College Case had to do with a “franchise to be” and not a “franchise to do.” It was a grant of power of self-
 
 1 Above, Chap. I, p. 11.
 2 Op. cit., 148 U.S. 312.
@@ -2636,7 +2720,8 @@ Indeed, this primitive notion of physical property held for one’s own use reta
 
 3. Lawfulness and Unlawfulness
 
-While Justice Brewer, in the Monongahela and Kansas City Cases, carried over physical concepts into bargaining concepts, Justice Savage, of the Supreme Court of Maine, gave to the doctrine the legal setting which has been followed by other courts. In the
+While Justice Brewer, in the Monongahela and Kansas City
+Cases, carried over physical concepts into bargaining concepts, Justice Savage, of the Supreme Court of Maine, gave to the doctrine the legal setting which has been followed by other courts. In the
 
 GOING CONCERNS 189
 
@@ -2670,7 +2755,8 @@ It was this physico-legal compound of Justice Brewer’s going plant with its ph
 
 4. Goodwill and Privilege
 
-In the Consolidated Gas Case, “going-concern-value” appeared under the name of “goodwill value.”” The municipality of New York had attempted to reduce the price of gas, and the company set up a claim for both franchise value and goodwill value. Justice Hough’s reasoning in the lower federal court, where this case first appeared,” was the first behavioristic analysis of the distinction between a franchise and goodwill, in this class of cases. Regarding the franchise he said: “Return can be expected only from investment, and he that invests must part with something in the act of investing. ... It [the company] did not invest in its franchise because it did not pay for it. ... The investment of property was made, not in the franchise, but under the franchise, and on the faith thereof.
+In the Consolidated Gas Case, “going-concern-value” appeared under the name of “goodwill value.”” The municipality of New
+York had attempted to reduce the price of gas, and the company set up a claim for both franchise value and goodwill value. Justice Hough’s reasoning in the lower federal court, where this case first appeared,” was the first behavioristic analysis of the distinction between a franchise and goodwill, in this class of cases. Regarding the franchise he said: “Return can be expected only from investment, and he that invests must part with something in the act of investing. ... It [the company] did not invest in its franchise because it did not pay for it. ... The investment of property was made, not in the franchise, but under the franchise, and on the faith thereof.
 The franchise is but a part of the power or privilege of sovereignty, allotted to a private person for the benefit of all, and only incidentally given for private emolument.... The franchise has added no producing power to the realty or personalty. It has but authorized their employment in a particular way, and protected the owners while so employing them. ... I can imagine no more than three
 
 1P. 376. See also his analysis in a preceding case, Kennebec Water District v. Water-
@@ -2682,7 +2768,8 @@ ville, 97 Me. 185, 220 (1902).
 
 ways in which the value of a franchise can be stated. It is valuable (1) because it authorizes the gainful use of private property in a particular manner; (2) because once obtained it is often difficult or impossible to get another like it; (3) because it may be used to injure or hinder another enterprise, although itself conferring or securing nothing of value. The third method of statement has been accurately, though colloquially, described as ‘nuisance value,’ and is so obviously illegitimate as to require no discussion. The second method of statement, when carefully considered, asserts that because the sovereign has deemed it advisable to intrust a public work to one citizen or body of citizens, such quasi-monopolistic grant confers the right to charge for the service more than would be just or lawful were the occupation open to all. On every private sale of franchise property the price paid is so much money lost to the public by official incompetence or worse, and such sale can confer on the vendee no right to compel the consumer to repay him a price which should have been paid to the state. For these reasons I believe that, on principle, a franchise should be held to have no value except that arising from its use as a shield to protect those investing their property upon the faith thereof, and that, considered alone and apart from the property which it renders fruitful, it possesses no more economic value for the investor than does an actual shield possess fighting value, apart from the soldier who bears it.” (872, 873, 874.)
 Justice Hough also excluded the alleged goodwill of consumers from valuation against themselves as an element in the price which they should pay for gas. Accepting the definition of goodwill found in an earlier case! as “all that good disposition which customers entertain towards a house of business identified by a particular name or firm, and which may induce them to continue giving their custom to it,” he exclaimed, “I cannot perceive how this complainant can possess a goodwill answering that description... . It is required by law to furnish gas to all demanding it within a certain distance of the mains, service pipes and meters. What induces a customer to remain with this company? <A desire to avoid the ‘nuisance of street digging’ and the ‘beneficially monopolistic character’ of the defendant’s present occupancy of the streets.” (871, 872.)
-From the testimony it appeared that what the company meant by goodwill was that same “going-concern-value” which we have ' Washburn v. National Wall Paper Co., 81 Fed. 20 (1897).
+From the testimony it appeared that what the company meant by goodwill was that same “going-concern-value” which we have
+' Washburn v. National Wall Paper Co., 81 Fed. 20 (1897).
 
 GOING CONCERNS 193
 
@@ -2716,7 +2803,8 @@ But, while the Consolidated Gas Cases disposed of goodwill value and franchise v
 
 The first purchase case, following the Consolidated Gas Case, was that of the purchase by the City of Omaha of the property of the Omaha Water Works Company.'
 
-Here the Supreme Court, by Justice Lurton, expressly stated that the Consolidated Gas Case was a rate case, and “did not concern the ascertainment of value under contracts of sale.” (203.) This distinction had not previously been made. Indeed, in the same year with the Monongahela purchase case, the Supreme Court, led by Justice Brewer’s reasoning, had contended that the value for ratemaking purposes should be the market value of a railroad’s property, the same as for purchase cases.”_ The state of Texas had created a commission to make a valuation of the railroads in that state, and to fix the freight and passenger rates so as to yield a return on that
+Here the Supreme Court, by Justice Lurton, expressly stated that the Consolidated Gas Case was a rate case, and “did not concern the ascertainment of value under contracts of sale.” (203.) This distinction had not previously been made. Indeed, in the same year with the Monongahela purchase case, the Supreme Court, led by
+Justice Brewer’s reasoning, had contended that the value for ratemaking purposes should be the market value of a railroad’s property, the same as for purchase cases.”_ The state of Texas had created a commission to make a valuation of the railroads in that state, and to fix the freight and passenger rates so as to yield a return on that
 
 1Qmaha v. Omaha Water Co., 218 U. S. 180 (1910).
 2 Reagan v. Farmers’ Loan and Trust Co., 154 U.S. 362 (1894).
@@ -2725,7 +2813,8 @@ Here the Supreme Court, by Justice Lurton, expressly stated that the Consolidate
 
 value. The commission excluded franchises, and valued only the physical property at what it would cost to reproduce it as a going plant. The Supreme Court, by Justice Brewer, said (410), “If the state were to seek to acquire the title to these roads, under its power of eminent domain, is there any doubt that constitutional provisions would require the payment to the corporation of just compensation, that compensation being the value of the property as it stood in the markets of the world, and not as prescribed by an act of the legislature? Is it any less a departure from the obligations of justice to seek to take not the title but the use for the public benefit at less than its market value? ” !
 
-The same view was taken by Justice Brewer when, in the lower federal court, he overruled an act of the Nebraska legislature regulating railway rates.2 There he cited the Reagan Case and said that even greater damage was perpetrated in case of regulation than in case of condemnation. When this case came before the Supreme Court,® that court unanimously sustained Justice Brewer, although Justice Harlan, in the opinion, added that the “apparent value (7. e., market value) of the property and franchises used by the corporation, as represented by its stocks, bonds and obligations,” were not ‘‘alone to be considered when determining the rates that may be reasonably charged.” (544.)
+The same view was taken by Justice Brewer when, in the lower federal court, he overruled an act of the Nebraska legislature regulating railway rates.2 There he cited the Reagan Case and said that even greater damage was perpetrated in case of regulation than in case of condemnation. When this case came before the Supreme
+Court,® that court unanimously sustained Justice Brewer, although Justice Harlan, in the opinion, added that the “apparent value (7. e., market value) of the property and franchises used by the corporation, as represented by its stocks, bonds and obligations,” were not ‘‘alone to be considered when determining the rates that may be reasonably charged.” (544.)
 
 Evidently Justice Brewer was reasoning in a circle. The market value is the present value of the expected rates. If the rates are unreasonable, so is the market value. Both the rates and the market value depend on the franchise, and if the franchise is valueless, the rates that give value to it are excessive. When it came to the Omaha purchase case, in 1910,* the court, having just previously excluded franchise-value from rate cases, now drew the distinction between rate and purchase cases, and created the entity the “going concern value” of Justices Brewer and Savage in place of the franchise-value.
 The City of Omaha had an option to purchase the plant of the company at the end of twenty years, but with the express proviso in the contract that nothing should be paid for the unexpired franchise of the company. The appraisers fixed the value at $6,263,295 includ-
@@ -2814,7 +2903,8 @@ GOING CONCERNS 203
 
 served, destroys both its earning-value and its market-value. If, however, private property is not destroyed, but only its arbitrary power to exact unlawful prices is sought to be abolished, then the essence of private property remains in the imputed valuations that would be obtained on an alternative free and equal market where the buyer is not coerced, since he is free to build or buy an equally good property at existing prices on existing markets, rather than take the one that is offered at the value of its privileged earning power.
 
-This, then, is the issue as regards going-concern-value. Justice Savage, in justifying it, was compelled to rely upon the very earningvalue which, for ethical and political reasons, is called in question. As franchise-value, he eliminated it, since it then would appear to spring from unlawful earning value. But as going-concern-value, he restored it, since, of course, it must have earning-value in order to have market value. We have seen, too, how the Supreme Court, in the Knoxville, Cedar Rapids and Des Moines Cases, correctly but temporarily excluded the privileged earning-value of a franchise, and accepted the imputed alternative market-value of the “overhead” as the full allowance for what was claimed as a going-concern-value. But in the later rate cases and in all the purchase cases, the court added a goingconcern-value, based on earning power, to the construction overhead, based on alternative cost of reproduction. This allowance was not, indeed, the actual market-value at existing rates, as Justice Brewer had contended it should be, but was admittedly an imputed value constructed out of a curious corapound, partly an earning power which if excessive would be unlawful, partly Justice Brewer’s physical connections which the company had not paid for, partly Justice Savage’s privileged lawfulness contrasted with outlawfulness instead of equal lawfulness.
+This, then, is the issue as regards going-concern-value. Justice Savage, in justifying it, was compelled to rely upon the very earningvalue which, for ethical and political reasons, is called in question. As franchise-value, he eliminated it, since it then would appear to spring from unlawful earning value. But as going-concern-value, he restored it, since, of course, it must have earning-value in order to have market value. We have seen, too, how the Supreme Court, in the
+Knoxville, Cedar Rapids and Des Moines Cases, correctly but temporarily excluded the privileged earning-value of a franchise, and accepted the imputed alternative market-value of the “overhead” as the full allowance for what was claimed as a going-concern-value. But in the later rate cases and in all the purchase cases, the court added a goingconcern-value, based on earning power, to the construction overhead, based on alternative cost of reproduction. This allowance was not, indeed, the actual market-value at existing rates, as Justice Brewer had contended it should be, but was admittedly an imputed value constructed out of a curious corapound, partly an earning power which if excessive would be unlawful, partly Justice Brewer’s physical connections which the company had not paid for, partly Justice Savage’s privileged lawfulness contrasted with outlawfulness instead of equal lawfulness.
 
 6. Uncompensated Service
 
@@ -2878,7 +2968,8 @@ A more accurate arrival at what the investors actually expected in the past is t
 In short, the net installation cost, or original cost less depreciation, measures historically the goodwill of investors as it actually moved from day to day and year to year in their then attitude toward the business.
 
 10p. cit., BAUER, 582, 583.
-2 U.S. Statutes, An Act to Regulate Commerce, Sec. 19a (1913). 3 BAUER, oP. cit., 583.
+2 U.S. Statutes, An Act to Regulate Commerce, Sec. 19a (1913).
+3 BAUER, oP. cit., 583.
 
 GOING CONCERNS 209
 
@@ -2938,7 +3029,8 @@ It is an asset depending on expected service. The more precise method, consisten
 
 1 Cp. Sliding scale systems described in Civic Federation Report on Municipal and Private Operation of Public Utilities, 1:24 (1907).
 
-CHAPTER VI THE RENT BARGAIN—FEUDALISM AND USE-VALUE
+CHAPTER VI
+THE RENT BARGAIN—FEUDALISM AND USE-VALUE
 
 Mr. Orth has conveniently assembled many of the legal definitions of property, going to show a bewildering variety. Among them are the “right to improve, use, hold, enjoy and dispose of a thing”’; the “right to protect one’s property by all lawful means”’; “every valuable right or interest”; ““everything to which the right of ownership can be attached, no matter how insignificant”; “everything that has exchange value,’ whether “corporeal or incorporeal,” “tangible or intangible,” “visible or invisible,” “real or personal,” including “labor and right to labor,” “easements and franchises,” “mortgages,” “mining claims”; “every right and title to realty,” “liens and options on real property,” “money, goods, chattels,” “fire insurance applications,” “insurance policies,” ‘choses in action,” “solvent credits,” “shares of stock,” “patents” and “products of the mind.” ?
 
@@ -3015,7 +3107,8 @@ Above all was the sole landlord and sovereign.
 
 By gradual stages the governmental rent was extracted from the economic rent, by the process of changing from use-values to exchange values through the introduction of money. As between the chief tenants and the King, the process consisted in depriving them of their armies of retainers and creating a King’s standing army; and in taking over by the King’s courts from their baronial courts the determination of the customary rents of their tenants, as well as all other civil and criminal jurisdiction.
 
-Having taken over the army the King required funds for the support of the army and the government. These were obtained in various ways from the chief tenants, often under the form of more or less arbitrary payments under the name of “aids,’”’ “benevolences,” “reliefs,” ‘“‘wardships”’ of infants and women, compensation on occasion of marriage or sale of the land, etc. Various efforts were made to commute these arbitrary incidents of the rent bargain into fixed and regular payments of money. The attempt was made in 1610, by the proposed “great contract,” to buy up and commute these arbitrary payments into cash, but King James proposed a cash rental which was unsatisfactory to the landlords.” Finally, the parliament of 1660, controlled by the landlords, proceeded to abolish the military tenures,
+Having taken over the army the King required funds for the support of the army and the government. These were obtained in various ways from the chief tenants, often under the form of more or less arbitrary payments under the name of “aids,’”’ “benevolences,”
+“reliefs,” ‘“‘wardships”’ of infants and women, compensation on occasion of marriage or sale of the land, etc. Various efforts were made to commute these arbitrary incidents of the rent bargain into fixed and regular payments of money. The attempt was made in 1610, by the proposed “great contract,” to buy up and commute these arbitrary payments into cash, but King James proposed a cash rental which was unsatisfactory to the landlords.” Finally, the parliament of 1660, controlled by the landlords, proceeded to abolish the military tenures,
 
 1 JENKS, 32.
 2 JENKS, 237; GARDINER, History of England, 2:106; DowELL, Taxation, 1:187.
@@ -3049,7 +3142,8 @@ Lastly, were the villeins, later become copyholders, the great bulk of the worke
 
 particular tenure . . . the lords were compelled to respect the customs of the manor and the terms of the tenure.” 1 Even the customs themselves were refused recognition if they seemed to the judges to be oppressive and servile. In this way the common law gradually assimilated the law of copyhold tenure to the law of free tenure, and the tenure of copyhold became, like free tenure, a form of land-ownership without servile taint.2 So that, when Coke wrote his ‘‘Compleate Copyholder”’ in the early years of the seventeenth century he could say, “But now copiholders stand upon a sure ground, now they weigh not their Lord’s displeasure, they shake not at every suddaine blast of wind, they eate, drinke, and sleepe securely; onely drawing a speciall care of the maine chance (viz.) to performe carefully what duties and services soever their Tenure doth exact, and Custome doth require; then let Lord frowne, the Copy holder cares not, knowing himselfe safe and not within any danger, for if the lord’s anger grow to expulsion, the Law hath provided severall weapons of remedy; for it is at his election either to sue a Subpena or an Action of Trespasse against the Lord. Time hath dealt very favorably with Copy holders in divers respects.” ®
 
-Thus, in the end, the common-law courts were able to become the people’s courts, protecting the free and even the servile tenant against his landlord in his possession of land and his rent bargain, so that in the reign of Elizabeth it was possible for her great secretary and ambassador, Sir Thomas Smith, to describe England as a “Common Wealth”’ (res publica) rather than a “‘host of men,” or as instruments for the will of one man. ‘A common wealth,” he said, “‘is called a society or common doing of a multitude of free men collected together and united by common accord and covenauntes among themselves, for the conservation of themselves as well in peace as in warre. For properly an host of men is not called a common wealth but abusively, because they are collected but for a time and for a fact: which done, each divideth himselfe from others as they were before. And if one man had as some of the old Romanes had (if it be true that is written) V. thousande or X. thousande bondmen whom he ruled well, though they dwelled all in one citie, or were distributed into divers villages, yet that were no common wealth: for the bondman hath no communion
+Thus, in the end, the common-law courts were able to become the people’s courts, protecting the free and even the servile tenant against his landlord in his possession of land and his rent bargain, so that in the reign of Elizabeth it was possible for her great secretary and ambassador, Sir Thomas Smith, to describe England as a “Common
+Wealth”’ (res publica) rather than a “‘host of men,” or as instruments for the will of one man. ‘A common wealth,” he said, “‘is called a society or common doing of a multitude of free men collected together and united by common accord and covenauntes among themselves, for the conservation of themselves as well in peace as in warre. For properly an host of men is not called a common wealth but abusively, because they are collected but for a time and for a fact: which done, each divideth himselfe from others as they were before. And if one man had as some of the old Romanes had (if it be true that is written) V. thousande or X. thousande bondmen whom he ruled well, though they dwelled all in one citie, or were distributed into divers villages, yet that were no common wealth: for the bondman hath no communion
 
 1 HOLDSWORTH, 3:178.
 2 Tbid., 179.
@@ -3060,7 +3154,8 @@ THE RENT BARGAIN 223
 with his master, the wealth of the Lord is onely sought for, and not the profit of the slave or bondman. . . . A bondmanor a slave is as it were (saving life and humane reason) but the instrument of his Lord, as the axe, the sawe, the chessyll and gowge is of the charpenter. . . . And though one husbandman had a great number of all those and looked well to them, it made no common wealth and could not so be called.
 For private wealth of the husbandmen is onely regarded, and there is no mutual societie or portion, no law or pleading betweene thone and thother. . . . Wherefore except there be other orders and administrations amongst the Turks, if the prince of the Turks (as it is written of him) do repute all other his bondmen and slaves (him selfe and his sonnes onely freemen) a man may doubt whether his administration be to be accompted a common wealth or a Kingdome, or rather to be reputed onely as one that hath under him an infinite number of slaves or bondmen among whom there is no right, law nor common wealth compact, but onely the will of the Lorde and segnior.”’ ?
 
-And Thomas Smith divided this Common Wealth of agricultural England among four classes of people, three of whom participated in it and one did not. The three participating classes were the ‘“‘barons or estate of Lordes;” the “‘Knightes, Esquires and simpely gentlemen,” who “live idly without manuall labor;”’ and the ‘‘ yeomanrie.” ?
+And Thomas Smith divided this Common Wealth of agricultural
+England among four classes of people, three of whom participated in it and one did not. The three participating classes were the ‘“‘barons or estate of Lordes;” the “‘Knightes, Esquires and simpely gentlemen,” who “live idly without manuall labor;”’ and the ‘‘ yeomanrie.” ?
 
 The yeomen are they who “have the greatest charge and doings in the common wealth, or rather are more travailed to serve in it than all the rest.” They are the farmers—the “‘fermors unto gentlemen” who, by agriculture, “get both their own living and parte of their maisters.” * They are the “tenauntes of their Lorde,” the archers and footmen who excelled the horsemen, for, in the wars, the Kings of England fought always amongst them, rather than among the horsemen, thereby showing, “as a man may guess, where he thought his strength did consist.” 4
 
@@ -3084,7 +3179,8 @@ Thus, in the time of Elizabeth, the common law, springing from the customs of th
 
 CHAPTER VII
 
-THE PRICE BARGAIN—CAPITALISM AND EXCHANGE-VALUE
+THE PRICE BARGAIN—CAPITALISM AND EXCHANGE-
+VALUE
 
 I. The Commonwealth
 
@@ -3104,7 +3200,8 @@ Thus the gilds were the spots, here and there, where capitalism had its origin. 
 
 Beginning in 1599, by that line of notable decisions referred to by Justice Field in the Slaughter House Cases,’ the highest court of the common law, the King’s Bench, deprived them of their closed-shop privileges in so far as those privileges depended on enforcement of penalties by the King’s executives. In France they were abolished by the Revolution; in Germany they lived over to the nineteenth century; in England they lived on as voluntary organizations but without sovereign power physically to enforce their rules.
 
-In 1599 the Merchant Tailors of London were the first to lose their legalized closed shop. The King’s Bench, in that year, declared that a by-law of the Tailor’s Society was unlawful in requiring every “brother” of the society to give to another brother who “exercised the art of clothworker,” at least as much of his cloth to be worked up as he might give to any clothworker not a member of the society, upon pain of forfeiting ten shillings, and providing enforcement upon his goods.
+In 1599 the Merchant Tailors of London were the first to lose their legalized closed shop. The King’s Bench, in that year, declared that a by-law of the Tailor’s Society was unlawful in requiring every
+“brother” of the society to give to another brother who “exercised the art of clothworker,” at least as much of his cloth to be worked up as he might give to any clothworker not a member of the society, upon pain of forfeiting ten shillings, and providing enforcement upon his goods.
 This by-law, although authorized in the charter granted from early times to the Society and confirmed by successive Kings and Parliament, was nevertheless adjudged against the “common right and public good,” and “against the common law,” because, being a monopoly, it was “against the liberty of the subject,” and “against the commonwealth.” ? :
 
 This argument was even more clearly and forcibly made in the Case of Monopolies, in 1602, at the close of Elizabeth’s reign. This case concerned but one of the many patent monopolies which Elizabeth had granted for the upbuilding of the country, for the development of new resources and the encouragement of new importations from
@@ -3134,7 +3231,8 @@ Other similar decisions were given during this critical period. In 1519 Henry VI
 
 228 LEGAL FOUNDATIONS OF CAPITALISM
 
-incorporation, confirmed later by Parliament, giving to them authority to pass upon the qualifications of physicians within the city and suburbs, and to prohibit the unqualified from practicing, on penalty of fine and imprisonment, prosecuted before the governors and censors of this company of physicians. Under this authority Dr. Bonham, in 1608, was imprisoned by agents of the company, and brought his action of false imprisonment. The court, Coke being then Chief Justice, decided that the censors and wardens had not that power, and, in this case he went to the extreme point of squarely overruling an act of parliament. For, said he, “in many cases the common law will controul acts of parliament and sometimes adjudge them to be utterly void: for when an act of parliament is against common right and reason, or repugnant, or impossible to be performed, the common law will controul it, and adjudge such act to be void.” ?
+incorporation, confirmed later by Parliament, giving to them authority to pass upon the qualifications of physicians within the city and suburbs, and to prohibit the unqualified from practicing, on penalty of fine and imprisonment, prosecuted before the governors and censors of this company of physicians. Under this authority Dr. Bonham, in 1608, was imprisoned by agents of the company, and brought his action of false imprisonment. The court, Coke being then Chief
+Justice, decided that the censors and wardens had not that power, and, in this case he went to the extreme point of squarely overruling an act of parliament. For, said he, “in many cases the common law will controul acts of parliament and sometimes adjudge them to be utterly void: for when an act of parliament is against common right and reason, or repugnant, or impossible to be performed, the common law will controul it, and adjudge such act to be void.” ?
 
 This was followed by the Ipswich Tailors in 1615.” This society had been incorporated by Henry VII and confirmed by parliament in the year 1504, with power to make and enforce ordinances. The company brought an action in debt against a tailor who came to the town and practiced his trade without proof that he had served an apprenticeship for seven years, and without being admitted by the master and wardens as a sufficient workman. It was resolved by the court that, at common law, “no man could be prohibited from working in any lawful trade;” that the youth ought “to learn lawful sciences and trades which are profitable to the common-wealth;” that the restraint was “against the liberty and freedom of the subject,” and “all this is against the common law, and the common-wealth.”
 
@@ -3169,10 +3267,12 @@ merchants. The common law became the law of property, liberty and business.
 
 But neither business expectations nor the expectations aroused by the law of property and liberty could expand as long as the prerogative of the monarch was above the common law. The struggle, begun with Magna Carta, did not reach its crisis until the rise of protestantism and commerce. The former asserted a new right, the right to equality, liberty and security of worship, the latter the right to equality, liberty and security of business. Business could not be free and secure while the prerogative exercised capricious control, especially over currency, franchises and rents.
 
-Arbitrary alterations of the currency were not repeated after Edward VI,! and money thenceforth became a comparatively reliable standard of value and medium of exchange, a universal representative of the value of products, a trusted instrument of inducement and compensation, and therefore a solid foundation for the credit system.
+Arbitrary alterations of the currency were not repeated after
+Edward VI,! and money thenceforth became a comparatively reliable standard of value and medium of exchange, a universal representative of the value of products, a trusted instrument of inducement and compensation, and therefore a solid foundation for the credit system.
 Franchises were not taken from the personal control of the monarch until the victory of parliament in the civil wars and not completely until the Act of Settlement in 1700, which confirmed the Case of Monopolies of 1602 and the Statute of Monopolies of 1624. Taxes were not made certain until, after 1689, they could be levied only by consent of Parliament. By these measures business, based on predictable prices, was permitted to develop unhampered by arbitrary interference of the sovereign.
 
-Even these stabilizing reforms of currency, franchises and rents, which prepared the way for a business economy based on prices, could not be rendered permanently secure until the Revolution of 1689, and especially the Act of Settlement of 1700, which took from the monarch the power to remove the justices of the courts. When James I succeeded Elizabeth, in 1603, the prerogative, besides including the power to appoint judges of the common-law courts and of the highest of those courts, the King’s Bench, included also a number of other courts, or rather a number of other agents of the King appointed and removed at his pleasure. Greatest was the Star Chamber, the personal council of the King sitting as a court in the Star Chamber, exercising civil, criminal and political jurisdiction wherever great questions of state or great and powerful personages, or violations of the King’s prerogative, were called in question or litigated. The most
+Even these stabilizing reforms of currency, franchises and rents, which prepared the way for a business economy based on prices, could not be rendered permanently secure until the Revolution of 1689, and especially the Act of Settlement of 1700, which took from the monarch the power to remove the justices of the courts. When
+James I succeeded Elizabeth, in 1603, the prerogative, besides including the power to appoint judges of the common-law courts and of the highest of those courts, the King’s Bench, included also a number of other courts, or rather a number of other agents of the King appointed and removed at his pleasure. Greatest was the Star Chamber, the personal council of the King sitting as a court in the Star Chamber, exercising civil, criminal and political jurisdiction wherever great questions of state or great and powerful personages, or violations of the King’s prerogative, were called in question or litigated. The most
 
 1 CUNNINGHAM, Growth of English Industry and Commerce, 2:127 (1903).
 
@@ -3182,7 +3282,8 @@ significant function of the Star Chamber was its position as an administrative c
 
 The parliament of 1640 and the revolution that followed abolished these prerogative courts or limited them, while the Act of Settlement in 1700° made the judges as well as the chancellor independent of the King and appointed for life. Henceforth came about that peculiar and outstanding feature of Anglo-American law, the subjection of officials as well as citizens to the jurisdiction of the ordinary courts of law. It was this that made it possible for Francis Lieber, in 1853, to say ‘The guaranty of the supremacy of the law leads to a principle which, so far as I know, it has never been attempted to transplant from the soil inhabited by Anglican people, and which, nevertheless, has been in our system of liberty, the natural production of a thorough government of law as contra-distinguished to a government of functionaries,” © and for English and American courts to say, ours is a “government of laws, and not of men.” It is such because officials and citizens are each subject to the same courts, interpreting the same due process of law.
 
-But the American constitutions went much further. While the Act of Settlement made the judges independent, yet parliament retained the power to overrule the courts. But in America, as is
+But the American constitutions went much further. While the
+Act of Settlement made the judges independent, yet parliament retained the power to overrule the courts. But in America, as is
 
 1 HoitpswortH, History of English Law, 1:276.
 
@@ -3199,9 +3300,12 @@ But the American constitutions went much further. While the Act of Settlement ma
 
 THE PRICE BARGAIN 233
 
-well known, under written constitutions, the Supreme Courts are the final interpreters of the constitution and of the powers and responsibilities of officials, as well as the rights and duties of citizens. In this respect, as is brought out by Haines,! America went back to the doctrine of Sir Edward Coke, who would have made parliament, as well as the King, subordinate to the common-law court of King’s Bench over which he presided as Chief Justice. But with a difference. Coke would have made the King and parliament subject to the common law. The supreme courts of the United States make legislatures, executives and judges subject to the common law and equity. The common law is historic custom, precedent, and the ancient law of the land; equity is conscience, reason, and the law of God or nature. The two are in fact inseparable. King James had said that “he thought the ‘law’ was founded upon reason, and that he and others had reason, as well as the judges.” “True,” said Coke, “God had endowed his Majesty with excellent science and great endowments of nature. But his Majesty was not learned in the laws of his realm of England, and causes which concern the life, or inheritance, or goods, or fortunes of his subjects, are not to be decided by natural reason, but by the artificial reason and judgment of law, which law is an act which requires long study and experience, before that a man can attain to the cognizance of it.” The King ought not, indeed, to be under any man, but under “God and law”—yet not God’s law, as James and the Church contended, but the common law.” Furthermore, contended Coke, when an act, even of parliament, “is against common right and reason, or repugnant or impossiple to be performed, the common law will control it, and adjudge such act to be void.” ? Thus Coke interpreted the common law as not only the customs and precedents of ancient law but also as the rule of “right and reason,” interpreted by the common-law judge. In this respect he distinguished it from equity, which at that time was the arbitrary power of the sovereign, and agreed with his great contemporary, John Selden, who likened equity to the Chancellor’s foot.
+well known, under written constitutions, the Supreme Courts are the final interpreters of the constitution and of the powers and responsibilities of officials, as well as the rights and duties of citizens. In this respect, as is brought out by Haines,! America went back to the doctrine of Sir Edward Coke, who would have made parliament, as well as the King, subordinate to the common-law court of King’s Bench over which he presided as Chief Justice. But with a difference. Coke would have made the King and parliament subject to the common law. The supreme courts of the United States make legislatures, executives and judges subject to the common law and equity. The common law is historic custom, precedent, and the ancient law of the land; equity is conscience, reason, and the law of God or nature. The two are in fact inseparable. King James had said that “he thought the ‘law’ was founded upon reason, and that he and others had reason, as well as the judges.” “True,” said Coke, “God had endowed his Majesty with excellent science and great endowments of nature. But his Majesty was not learned in the laws of his realm of England, and causes which concern the life, or inheritance, or goods, or fortunes of his subjects, are not to be decided by natural reason, but by the artificial reason and judgment of law, which law is an act which requires long study and experience, before that a man can attain to the cognizance of it.” The King ought not, indeed, to be under any man, but under “God and law”—yet not God’s law, as James and the
+Church contended, but the common law.” Furthermore, contended
+Coke, when an act, even of parliament, “is against common right and reason, or repugnant or impossiple to be performed, the common law will control it, and adjudge such act to be void.” ? Thus Coke interpreted the common law as not only the customs and precedents of ancient law but also as the rule of “right and reason,” interpreted by the common-law judge. In this respect he distinguished it from equity, which at that time was the arbitrary power of the sovereign, and agreed with his great contemporary, John Selden, who likened equity to the Chancellor’s foot.
 
-Meanwhile, the common law also, under the influence of Lord Mansfield in the eighteenth century, had itself widened out with principles of natural justice drawn from Roman law and from equity,*
+Meanwhile, the common law also, under the influence of Lord
+Mansfield in the eighteenth century, had itself widened out with principles of natural justice drawn from Roman law and from equity,*
 
 1 Hares, C. G., The American Doctrine of Judicial Supremacy 25 ff. (r914). 2 Prohibitions del Roy, 12 Co. 64-65 (1608); Hatnes, 28.
 
@@ -3336,7 +3440,8 @@ THE PRICE BARGAIN 243
 
 custom of the community in making their decisions is simply the universal fact of the common law which consists in selecting the good and approved customs and eliminating bad practices in the decision of disputes.
 
-This custom of courts led to the next stage when conquest or federation had brought together tribes under a sovereign with many local courts and many private coiners and minters of money. Ethelstan, Edgar and Canute, in Anglo-Saxon times, issued proclamations condemning and threatening punishment of those who corrupted the coinage; Edward I proclaimed that “no subject should be compelled to take in buying or selling or other payment any money made but only of lawful metal, silver or gold”; and Henry II is said to have selected the coins of a set of foreign merchants from Flanders, the Esterlings, and proclaimed their “ sterling ” alloy to be the standard for all goldsmiths, coiners,’ and obviously also for the itinerant justices whom Henry was the first to send out on the circuits. Thus it came to be settled, at common law, that the King, “by his absolute prerogative” might make foreign or any coin “lawful money” in England,” and that an obstinate creditor had no remedy by the common law to have payment “ because it shall be accounted his own folly that he refused the money when a lawful tender of it was made to him.” * The records of the pie poudre court at St. Ives in the year 1300 contain a decision by merchants requiring a fellow merchant to pay in “lawful money”’—legali moneta—since the “crocards and pollards” in which he promised to make payment had meanwhile been “prohibited by the lord King throughout all England.” 4
+This custom of courts led to the next stage when conquest or federation had brought together tribes under a sovereign with many local courts and many private coiners and minters of money. Ethelstan, Edgar and Canute, in Anglo-Saxon times, issued proclamations condemning and threatening punishment of those who corrupted the coinage; Edward I proclaimed that “no subject should be compelled to take in buying or selling or other payment any money made but only of lawful metal, silver or gold”; and Henry II is said to have selected the coins of a set of foreign merchants from Flanders, the Esterlings, and proclaimed their “ sterling ” alloy to be the standard for all goldsmiths, coiners,’ and obviously also for the itinerant justices whom Henry was the first to send out on the circuits. Thus it came to be settled, at common law, that the King, “by his absolute prerogative” might make foreign or any coin “lawful money” in
+England,” and that an obstinate creditor had no remedy by the common law to have payment “ because it shall be accounted his own folly that he refused the money when a lawful tender of it was made to him.” * The records of the pie poudre court at St. Ives in the year 1300 contain a decision by merchants requiring a fellow merchant to pay in “lawful money”’—legali moneta—since the “crocards and pollards” in which he promised to make payment had meanwhile been “prohibited by the lord King throughout all England.” 4
 
 Evidently the King was directly concerned in stabilizing the coinage, since by impairing the coins the King lost his revenues, forfeitures and subsidies, the coercive debts of his subjects. Then when the modern banking system arose, with its bills, notes and deposits, the expectation of what the judges will do in deciding disputes becomes the all-important standard for all private transactions. The “customs ”’ of business men and bankers are still the foundations of money, but these private practices must conform to the customs of the courts if business promises are to be secure. It is this legal tender
 
@@ -3350,7 +3455,8 @@ Evidently the King was directly concerned in stabilizing the coinage, since by i
 
 244 LEGAL FOUNDATIONS OF CAPITALISM
 
-medium of payments, including governmental paper money, the “‘oreenbacks,” ! required by the custom of courts which, in American practice, is known as “lawful money,” the common-law term that goes back to Anglo-Saxon times.
+medium of payments, including governmental paper money, the
+“‘oreenbacks,” ! required by the custom of courts which, in American practice, is known as “lawful money,” the common-law term that goes back to Anglo-Saxon times.
 
 There is thus always a public purpose in every system of money, even the most primitive, as soon as there is an authoritative decision of disputes respecting the means of payment. The public purpose develops along with the growth of population, the practices of the people, the form of government and the motives of the governor. In early times it might go no further than the purpose of keeping the peace; but soon it becomes the purpose of obtaining a revenue for the sovereign; then, with the development of modern capitalism and the predominance of business in the counsels of government, it became Adam Smith’s purpose of providing “the great wheel of circulation,” truly ‘‘an organ of the economic commonwealth.”
 
@@ -3486,7 +3592,8 @@ enforcement of the customs of merchants. “The great advantage,” he said, “
 2. Commodity Tickets and Price Tickets
 
 This remarkable innovation of negotiability, which took an entire century for its accomplishment from the first decision on bills of exchange in 1603 to the parliamentary reversal of Lord Chief Justice Holt in 1704, while it established modern capitalism, yet introduced the most disturbing confusion between primitive notions of physical commodities and the new notion of a promise acting like a commodity.
-Stock-jobbing frenzies for the first time seized upon the minds of Englishmen in 1792, the Mississippi Bubble and the South Sea Bubble overwhelmed France in 1716 and England in 1718, and a recurring cycle of inflation and contraction, prosperity and depression set in for two hundred years so regularly that learned men ascribed it to the sun, to Venus, to human nature, to human depravity, until, in more recent times, it is seen to be the workings of the clever invention of negotiability of promises. What negotiability actually introduced was the phenomena of two opposite markets, two opposite classes of legal claims to commodities or services, and two opposing concepts of value. The two markets are the commodity markets and the money markets; the two classes of legal claims may be contrasted as commodity tickets and price tickets, and the
+Stock-jobbing frenzies for the first time seized upon the minds of Englishmen in 1792, the Mississippi Bubble and the South Sea
+Bubble overwhelmed France in 1716 and England in 1718, and a recurring cycle of inflation and contraction, prosperity and depression set in for two hundred years so regularly that learned men ascribed it to the sun, to Venus, to human nature, to human depravity, until, in more recent times, it is seen to be the workings of the clever invention of negotiability of promises. What negotiability actually introduced was the phenomena of two opposite markets, two opposite classes of legal claims to commodities or services, and two opposing concepts of value. The two markets are the commodity markets and the money markets; the two classes of legal claims may be contrasted as commodity tickets and price tickets, and the
 
 1Macautay, T. B., History of England, 4:256. (1856).
 
@@ -3500,7 +3607,8 @@ These are the commodity markets and labor markets of the country, and the operat
 
 But the business of creating, buying, selling, offsetting and cancelling the promises to pay the prices which are negotiated on the commodity markets is conducted at commercial banks which are the money markets of the country. The “going business” of any concern connects its commodity market and its money market, for it is the business on the commodity markets, of buying and selling, hiring and hiring out, renting and leasing, and the business on the money market of borrowing and lending, discounting and depositing promises to pay the prices of commodities in lawful money within 24 hours to go days.
 
-Historically the legal transition is the transition from bailments, which are commodity tickets, to debts, which are price tickets. The Bank of Amsterdam and the Goldsmiths of London began their “banking” business as warehouses for the storage of gold and silver and the issue of warehouse certificates to depositors for the amount of the commodity, gold or silver, which they had stored. The survival of that warehouse business is seen in the American gold and silver “certificates.” Latterly, finding that all of this commodity in storage was not called for at any one moment, they violated their pledge of
+Historically the legal transition is the transition from bailments, which are commodity tickets, to debts, which are price tickets. The Bank of Amsterdam and the Goldsmiths of London began their
+“banking” business as warehouses for the storage of gold and silver and the issue of warehouse certificates to depositors for the amount of the commodity, gold or silver, which they had stored. The survival of that warehouse business is seen in the American gold and silver “certificates.” Latterly, finding that all of this commodity in storage was not called for at any one moment, they violated their pledge of
 
 256 LEGAL FOUNDATIONS OF CAPITALISM
 
@@ -3631,7 +3739,8 @@ Thus the two cornerstones of the law of goodwill were laid, in 1580 and 1620, in
 
 Likewise in the Case of the Merchant Tailors of London (1599) the by-law requiring members to share their bargains with fellow-members was adjudged a monopoly and void under the common law, although the by-law was authorized under a charter long before granted by the King. *
 
-These decisions from the King’s Bench established, against the King’s prerogative, a common-law rule against monopolies and charters in restraint of trade, on the ground, partly, of the power of oppressing the public, that is, “the common wealth,” which the King thereby had placed in private hands. With these privileged restraints cleared away it became possible to clear the air for the en-
+These decisions from the King’s Bench established, against the
+King’s prerogative, a common-law rule against monopolies and charters in restraint of trade, on the ground, partly, of the power of oppressing the public, that is, “the common wealth,” which the King thereby had placed in private hands. With these privileged restraints cleared away it became possible to clear the air for the en-
 
 1 Above, Sec. II, p. 230.
 
@@ -3698,7 +3807,9 @@ Labor and Administration, 2t9 (1913); Doc. History Amer. Industrial Society, Vol
 
 or benefit which is acquired by an establishment, beyond the mere value of the capital stock, funds, or property employed therein, in consequence of the general public patronage and encouragement which it receives from constant or habitual customers, on account of its local position, or common celebrity, or reputation for skill or affluence, or punctuality, or from other accidental circumstances, or necessities, or even from ancient partialities or prejudices.’’!
 
-In one respect Justice Story went too far when he included the “necessity” of the customer as one of the factors in goodwill, if by necessity is meant the absence of costless alternatives. Under modern conditions of industry, developed since the time of Justice Story, with the growth of great public service corporations occupying limited and strategic positions for the sale of their products, location goodwill has taken on a new importance and has dissolved business goodwill into monopoly privilege, and the freedom of customers into their necessities. When, in 1907, the Consolidated Gas Company of New York, claimed the right to charge its customers a price high enough to earn interest on ‘‘ goodwill and franchises,”’ Justice Hough in the federal court disallowed the claim as respects goodwill, on the ground that the company enjoyed a monopoly in fact, and the customer had no choice except to remain with the company. And the Supreme Court adopted this view, saying, ‘‘The complainant has a monopoly in fact, and a consumer must take gas from it or go without. He will resort to the ‘old stand’ because he cannot get gas anywhere else.” ?
+In one respect Justice Story went too far when he included the
+“necessity” of the customer as one of the factors in goodwill, if by necessity is meant the absence of costless alternatives. Under modern conditions of industry, developed since the time of Justice Story, with the growth of great public service corporations occupying limited and strategic positions for the sale of their products, location goodwill has taken on a new importance and has dissolved business goodwill into monopoly privilege, and the freedom of customers into their necessities. When, in 1907, the Consolidated Gas Company of New York, claimed the right to charge its customers a price high enough to earn interest on ‘‘ goodwill and franchises,”’ Justice Hough in the federal court disallowed the claim as respects goodwill, on the ground that the company enjoyed a monopoly in fact, and the customer had no choice except to remain with the company. And the
+Supreme Court adopted this view, saying, ‘‘The complainant has a monopoly in fact, and a consumer must take gas from it or go without. He will resort to the ‘old stand’ because he cannot get gas anywhere else.” ?
 
 And Justice Savage, of the Supreme Court of Maine, in a case where a water company had set up a valuation of the goodwill of customers as a valuable asset, said, “ Goodwill is inappropriate where there can be no choice. So far as the defendants’ system is ‘practically exclusive’ the element of goodwill should not be considered.” ? And similarly the Wisconsin court excluded goodwill as assets in the case of a monopoly like that of a water supply.‘
 
@@ -3784,7 +3895,9 @@ What almost happened in these cases was an extension into perpetuity, by merely 
 
 That which Mansfield appealed to, first of all, was the sense of justice, and in this he introduced the theory of John Locke, first pro-
 
-1 Donaldson ». Beckett, 2 Bro. P. C. 129, 4 Burr. 2408 (1774). 2 Jefferson's Works, 2:487. 3 Wheaton ». Peters, 8 Pet. 593, 655 (1834).
+1 Donaldson ». Beckett, 2 Bro. P. C. 129, 4 Burr. 2408 (1774).
+2 Jefferson's Works, 2:487.
+3 Wheaton ». Peters, 8 Pet. 593, 655 (1834).
 
 THE PRICE BARGAIN 277
 
@@ -3849,7 +3962,8 @@ In other words, the old distinction between the possession of physical property 
 
 1 Ropinson, W. C., Law of Patents, secs. 24-40 (18090).
 
-CHAPTER VIII THE WAGE BARGAIN—INDUSTRIALISM
+CHAPTER VIII
+THE WAGE BARGAIN—INDUSTRIALISM
 
 I. INDIVIDUAL BARGAINING
 
@@ -3907,7 +4021,8 @@ THE WAGE BARGAIN 287
 
 as a means of acquisition. And, likewise, if one is privileged and the other unprivileged, in that the one is not dependent on the goodwill of the other but only on the other’s absence of alternatives, then the one is merely the owner of privileged, the other of unprivileged property.
 
-Sometimes the legal language seems to imply that the laborer’s “product” is his property. But the wage-earner’s product is not his property. By virtue of the understanding on which they operate, his product is his employer’s property—he works in his employer’s plant, with his employer’s machinery, and on his employer’s raw material—he merely adds use-value to the employer’s property.
+Sometimes the legal language seems to imply that the laborer’s
+“product” is his property. But the wage-earner’s product is not his property. By virtue of the understanding on which they operate, his product is his employer’s property—he works in his employer’s plant, with his employer’s machinery, and on his employer’s raw material—he merely adds use-value to the employer’s property.
 
 Again it is sometimes implied that the laborer’s “wages” are his property. These are, indeed, his property, but they are “incorporeal property.”’ The laborer goes to work on Monday morning and is paid his wages on Saturday night. During the interval the relation between him and his employer is the “intangible property” of liberty and exposure. Neither possesses any encumbrance on the future behavior of the other requiring the relationship to continue. But during the week an accrual of indebtedness in consideration of an accrual of product transferred to the employer, takes place. The laborer adds use-value to the employer’s plant or product, and the employer adds a stipulated debt in terms of money to his other liabilities. Even where there is no agreement as to his compensation, ‘‘the law implies a promise from the employer to the workman that he will pay him for his services as much as he may deserve or merit,” that is, as much as similar labor would be paid on the labor: market at the time.
 
@@ -4001,7 +4116,8 @@ their consent, if necessary, to act as a unit with the majority. It relieves ind
 
 If, now, this expanding unit of property retains the primitive meaning of property it is but an empty title to possession of physical objects devoid of value for business. Even if it is enlarged to include that liberty of passive choice of opportunities contended for by Coke in the Case of Monopolies in 1602, and by the minority in the Slaughter House Cases in 1872, it is even yet ineffective. But when the meaning enlarges to that exercise of economic power revealed in the Munn Case in 1876, the Holden-Hardy Case in 1898, the Bunting and Stettler Cases in 1916 and 1917, it is because this child of privilege has become a privileged association of men.
 
-That this expanding meaning of property should have halted in the Adair and Coppage Cases seems to be owing to the circumstance that in these cases the Congress and the legislature proposed to set up an agency, the labor union, to accomplish what in the other cases was made the duty of governmental factory inspectors. Justice Pitney could see no public purpose in a labor organization. ‘They are not public institutions, charged by law with public or governmental duties, such as would render the maintenance of their membership a matter of direct concern to the general welfare.”! Distinguishing Holden v. Hardy and similar cases, he said that in those cases there was a public purpose, such as health, safety, morals, or public welfare “beyond the supposed desirability of leveling inequalities of fortune by depriving one who has property of some part of what is characterized as his ‘financial independence’... . The mere restriction of liberty or of property right cannot of itself be denominated ‘public welfare’ and treated as a legitimate object of the police power; for such restriction is the very thing that is inhibited by the Amendment.”
+That this expanding meaning of property should have halted in the Adair and Coppage Cases seems to be owing to the circumstance that in these cases the Congress and the legislature proposed to set up an agency, the labor union, to accomplish what in the other cases was made the duty of governmental factory inspectors. Justice
+Pitney could see no public purpose in a labor organization. ‘They are not public institutions, charged by law with public or governmental duties, such as would render the maintenance of their membership a matter of direct concern to the general welfare.”! Distinguishing Holden v. Hardy and similar cases, he said that in those cases there was a public purpose, such as health, safety, morals, or public welfare “beyond the supposed desirability of leveling inequalities of fortune by depriving one who has property of some part of what is characterized as his ‘financial independence’... . The mere restriction of liberty or of property right cannot of itself be denominated ‘public welfare’ and treated as a legitimate object of the police power; for such restriction is the very thing that is inhibited by the Amendment.”
 
 1 Coppage v. Kansas, 236 U. S. 1, 16 (1915). 2 Tbid., 18, 10.
 
@@ -4058,13 +4174,16 @@ In other words, an employer, in order to effectuate the closing of his shop to u
 ployer an economic need—labor—until he assents to make it. In a legal sense an agreement entered into, under such circumstances, is voluntarily entered into.” (271, 272.)
 
 This being the case, the preference is given by the court to that association of persons deemed to be of the greater public importance.
-The corporate franchise, with its powers and immunities, is granted to the coal company because the public, as consumers, is interested in the mining of abundance of coal. Whether or not the increased bargaining power in dealings with labor, that goes with the franchise, is also a public purpose depends on the relative importance attached to unions of capitalists and unions of laborers. The majority opinion saw no public purpose subserved by the labor union in the Hitchman Case, as they had seen no such purpose in the Coppage Case. The minority saw a public purpose in strengthening the bargaining power of labor. The purpose of interfering with the employees of the Hitchman Company who were employed at will, said the minority, “was confessedly in order to strengthen the union, in the belief that thereby the condition of workmen engaged in mining would be improved; the bargaining power of the individual workingman was to be strengthened by collective bargaining; and collective bargaining was to be insured by obtaining the union agreement.
+The corporate franchise, with its powers and immunities, is granted to the coal company because the public, as consumers, is interested in the mining of abundance of coal. Whether or not the increased bargaining power in dealings with labor, that goes with the franchise, is also a public purpose depends on the relative importance attached to unions of capitalists and unions of laborers. The majority opinion saw no public purpose subserved by the labor union in the Hitchman Case, as they had seen no such purpose in the Coppage Case. The minority saw a public purpose in strengthening the bargaining power of labor. The purpose of interfering with the employees of the
+Hitchman Company who were employed at will, said the minority,
+“was confessedly in order to strengthen the union, in the belief that thereby the condition of workmen engaged in mining would be improved; the bargaining power of the individual workingman was to be strengthened by collective bargaining; and collective bargaining was to be insured by obtaining the union agreement.
 It should not, at this day, be doubted that to induce workingmen to leave or not to enter an employment in order to advance such a purpose is justifiable when the workmen are not bound by contract to remain in such employment.” (273.) But it is doubted, not as a matter of logic but as a matter of beliefs and this belief is none other than the habitual wish of the judge who decides and who, in three hundred years since the beginning of the business revolution, can always find precedents and logic to back up what he wishes.
 It is the judge who believes in the law and custom of business and not the judge who believes in the law and custom of labor, that decides.
 
 III. Custom anp Law
 
-Two apparently opposite theories of law have been formulated, the one tracing its lineage through Hobbes and Bentham to John Austin.! The other through Coke and Blackstone to its American statement by James C. Carter.” According to the one view law is
+Two apparently opposite theories of law have been formulated, the one tracing its lineage through Hobbes and Bentham to John
+Austin.! The other through Coke and Blackstone to its American statement by James C. Carter.” According to the one view law is
 
 1 Austin, Lectures on Jurisprudence; Brown, W.J., The Austinian Theory of Law (1906). 2 Carter, J. C., Law; Its Origin, Growth and Function (1907) -
 
@@ -4087,7 +4206,8 @@ Customs are, indeed, the raw material out of which justice is con-
 structed. But customs differ, customs change, customs are good and bad, and customs conflict. They are uncertain, complex, contradictory, and confusing. A choice must be made. Somebody must choose which customs to authorize and which to condemn or let alone. Carter maintains his thesis only by distinguishing ‘‘custom” from “bad practice.” (255.) ‘‘Custom” is good custom; “‘bad practice” is bad custom. Who shall say? Is it the voice of God?
 Is it the law of Nature? Is it universal reason, or the vox populi?
 Carter criticised the Supreme Court because, in a railroad consolidation case it did not authorize the modern custom of business in consolidating corporations and eliminating competition. (210-213.)
-Apparently that custom is the voice of God. Others approve the Supreme Court when it condemns the modern custom of labor organizations in boycotting employers whom they deem unfair. Apparently that custom is not the voice of God.
+Apparently that custom is the voice of God. Others approve the
+Supreme Court when it condemns the modern custom of labor organizations in boycotting employers whom they deem unfair. Apparently that custom is not the voice of God.
 
 Somebody must choose between customs. Whoever chooses is the lawgiver. The policeman chooses certain customs, rejects others, and, within his limits of power and immunity, he is the prerogative in action. He both finds the law and makes it—jinds it by choosing the desirable customs of his bailiwick and rejecting the undesirable customs; makes it by choosing the direction in which the power of the state shall be brought against those who violate the desired custom, or practice the undesired one. The court does the same in a larger field of power and immunity. And the legislature, in its field, finds bad customs which it penalizes, good ones to which it lends the power of the state, and indifferent ones which it lets alone. This is discretion, and official discretion is choice of customs.
 
@@ -4179,7 +4299,9 @@ This elasticity of equity is seen in its enlargement towards the prevention of c
 
 In many cases this unlawfulness, in the case of strikes, is patent, since it is accompanied with violence or threats of violence. Under such circumstances the court, as in the Debs Case,! responded to the appeal of the executive to issue an injunction and thereby to order what it was the duty of the executive to do anyhow. In other cases the unlawfulness depends mainly upon the judge’s opinion of the public policy involved in the case, for where there is no “compulsion of violence,”’ the only influence which a union can have in a strike towards inducing an employer to agree to its terms is that “compulsion of motive”? through the economic power of inflicting pecuniary loss on the employer. If the judge feels, in such a case, that the public importance of the property interests to which the employer belongs is greater than that of the organized employees, he grants the injunction. If he feels that the public importance of the union is greater than that of the employer he refuses the injunction. In either case a damage is about to be inflicted, either by the union on the business of the employer, or by the employer on the jobs of the employees. And the judge, acting for the state, chooses the damage which he considers less, in the interest of the public, and enjoins that which he considers greater or more obnoxious.
 
-This conclusion was reached by Justice Holmes in one of the early cases, where the majority of the Massachusetts Supreme Court approved an injunction prohibiting the union from employing any “scheme or conspiracy ”’ whatever to bring pressure on other workmen to keep them from entering the employment, whereas Justice Holmes would have enjoined them only from using violence or threats of violence. Said Justice Holmes, in that case:
+This conclusion was reached by Justice Holmes in one of the early cases, where the majority of the Massachusetts Supreme Court approved an injunction prohibiting the union from employing any
+“scheme or conspiracy ”’ whatever to bring pressure on other workmen to keep them from entering the employment, whereas Justice
+Holmes would have enjoined them only from using violence or threats of violence. Said Justice Holmes, in that case:
 
 “In numberless instances the law warrants the intentional infliction of temporal damage because it regards it as justified. . . . The true grounds of decision are considerations of policy and of social advantage, and it is vain to suppose that solutions can be attained merely by logic and the
 
@@ -4244,7 +4366,8 @@ law of labor is constructed by selecting the reasonable practices and rejecting 
 
 1 Commons and Associates, Industrial Government, chapter on “Due Process of Law,” by Matcoitm SHARP (1921).
 
-CHAPTER IX PUBLIC PURPOSE
+CHAPTER IX
+PUBLIC PURPOSE
 
 I. CONCERNS AND POSITIONS
 
@@ -4306,7 +4429,8 @@ into opportunities.
 
 318 LEGAL FOUNDATIONS OF CAPITALISM
 
-It will be seen, in this historical sketch, that the distinction between property and contract has been merged into that of property, promises, and opportunities. Property, in its original sense of physical possession, refers to physical things; promises are the restraints on liberty agreed to by the parties; opportunities are the alternatives present when the agreements are made. The constitution of the United States forbids any state to enforce a law “impairing the obligation of contracts.’ This prohibition is largely nullified by the law of freedom, which prevents the enforcement of promises in so far as they impose involuntary servitude. So with laws forbidding imprisonment for debt, and with the many wage-exemptions, homestead exemption and insolvency laws. They prevent the complete enforcement of the obligation of contracts, by liberating the debtor from a part or the whole of his debt. So with public utility regulations.
+It will be seen, in this historical sketch, that the distinction between property and contract has been merged into that of property, promises, and opportunities. Property, in its original sense of physical possession, refers to physical things; promises are the restraints on liberty agreed to by the parties; opportunities are the alternatives present when the agreements are made. The constitution of the
+United States forbids any state to enforce a law “impairing the obligation of contracts.’ This prohibition is largely nullified by the law of freedom, which prevents the enforcement of promises in so far as they impose involuntary servitude. So with laws forbidding imprisonment for debt, and with the many wage-exemptions, homestead exemption and insolvency laws. They prevent the complete enforcement of the obligation of contracts, by liberating the debtor from a part or the whole of his debt. So with public utility regulations.
 The rates charged may be changed by the legislature even in apparent conflict with promises previously entered into either between the state and the corporation, or between the corporation and patrons.
 When these and similar cases arose, the court held that no obligation of contract can defeat lawful governmental authority, or conflict with public policy. Hence, because the strict enforcement of obligations of contract is deemed to restrain liberty where liberty is deemed to be the more important, there the liberty to violate contracts is substituted for the duty to fulfill contracts.
 
@@ -4321,7 +4445,8 @@ external objects, even though they are human beings, are not deemed to have any 
 It is different at the point where these things are deemed to have a will protected by rules or principles of ethics or law, for then they begin to have those relationships of rights, duties, liberties, and exposures which constitute what we have distinguished as encumbrances and opportunities, thus constituting a going business. Since these encumbrances and opportunities are determined by a higher authority whose will is superior to that of the parties concerned, it is this superior authority that transforms engineering economy, business economy, and scientific management into political economy.
 
 What has happened to the notion of property, can now be seen.
-To the original notion of holding physical things for self is first added the enforcement of mere promises, and thus, in the early Sixteenth Century, the law of contract, or positive encumbrances on others, starts its modern career. Then, in the early Seventeenth Century, the law of opportunity or negative encumbrance, springing partly from contract, partly from tort, begins to be added. Meanwhile the mere arbitrary prerogative and capricious will of the monarch is in process of being stabilized under the form of constitutional government, or working rules that declare the collective will of the state, completed by the Act of Settlement at the beginning of the Eighteenth Century, and thereupon the courts are free to develop the law of contract and tort, with the help of equity, in its modern shape of encumbrances and opportunities. Finally, by the middle of the Nineteenth Century, this stabilized prerogative completes the development of that special privilege, a corporate franchise, and opens up, by general corporation laws, to all comers, the privilege of binding themselves together by contract into a going concern.
+To the original notion of holding physical things for self is first added the enforcement of mere promises, and thus, in the early Sixteenth Century, the law of contract, or positive encumbrances on others, starts its modern career. Then, in the early Seventeenth Century, the law of opportunity or negative encumbrance, springing partly from contract, partly from tort, begins to be added. Meanwhile the mere arbitrary prerogative and capricious will of the monarch is in process of being stabilized under the form of constitutional government, or working rules that declare the collective will of the state, completed by the Act of Settlement at the beginning of the Eighteenth Century, and thereupon the courts are free to develop the law of contract and tort, with the help of equity, in its modern shape of encumbrances and opportunities. Finally, by the middle of the
+Nineteenth Century, this stabilized prerogative completes the development of that special privilege, a corporate franchise, and opens up, by general corporation laws, to all comers, the privilege of binding themselves together by contract into a going concern.
 
 With these delegations of sovereign power, property expands into an industrial government of its own, treated as a unit and even a person, although it is not a person but an industrial government.
 The economic power of this government begins to be recognized by the highest court in the latter part of the Nineteenth Century in the
@@ -4426,7 +4551,8 @@ that is useful or disuseful to the public. The owners have devoted their propert
 It is only by way of historical accident that these businesses have been sorted out as public business distinguished from private business.
 At the beginning of modern market development, as shown by Adler,' every person who held himself out ‘‘to deal with persons indifferently for profit,’ as distinguished from those who followed their occupation for their own use or the use of a particular landlord or patron, was considered as devoting his skill or occupation to the use of the public, and therefore subjecting himself to duties to the public. The term “common employment” meant employed by “‘persons indifferently, ” that is, by the public; “common” meant simply “business” as distinguished from production for self or landlord or master; and the term “‘private business” is a ‘‘contradiction in terms.” The person engaged in business requires new and enlarged assistance of the collective power, as against the assistance needed to follow his occupation for private use, and this carries reciprocal new and enlarged duties to the public which assists him. Not until the time of Adam Smith did this notion of duty give way to liberty, not perceiving that liberty carried exposure with it, and it has required another hundred years to swing back again from liberty to duty.
 
-But the public need not be all of the public. It may bea particular individual. The Supreme Court declared that a single farmer in Utah might exercise the power of eminent domain to carry enough water for his use alone.” But he was granted that power not as an individual—he was granted it on account of the expected public purpose he would serve, by augmenting the national resources.
+But the public need not be all of the public. It may bea particular individual. The Supreme Court declared that a single farmer in
+Utah might exercise the power of eminent domain to carry enough water for his use alone.” But he was granted that power not as an individual—he was granted it on account of the expected public purpose he would serve, by augmenting the national resources.
 He was granted it as a class of individuals, though he happened to be the only member of the class
 
 The public is not any particular individual, it is a classification of
@@ -4502,7 +4628,8 @@ PUBLIC PURPOSE 335
 
 unsuited to the civil and political condition in this country by inquiring whether they had been acted upon by the colonists after the settlement of this country and even after the adoption of the constitution. This method has been more or less followed, the court saying in 1896, ‘Whether the mode of proceeding, prescribed by this statute, and followed in this case, was due process of law, depends upon the question whether it was in substantial accord with the law and usage in England before the Declaration of Independence, and in this country since it became a nation, in similar cases.” ! But in 1876, the court had foreshadowed a different view when it said that, while the common law furnishes forms of procedure, ‘‘a person has no property, no vested interest, in any rule of the common law. That is only one of the forms of municipal law, and is no more sacred than any other.” ”
 
-But in the case of Hurtado v. California, in 1884, the question was whether a state legislature could dispense with the grand jury selected from the people, the most important feature of the common law in protecting the citizen against arbitrary action of officials, and could allow a prosecution for murder to be made on a mere information filed by a prosecuting attorney. Here the court enlarged the meaning of due process to include procedure not found in the “settled usage” of England or this country. In explaining away Murray’s Lessees v. Hoboken, Justice Matthews said that although the procedure in that case was exceptional, ‘‘as tested by definitions and principles of ordinary procedure,” nevertheless it had been “‘immemorially the law of the land and, therefore, is due process of law.”’ But, said the court, “‘it by no means follows that nothing else can be due process of law.” Grand juries are by name specifically required in the federal courts by the Fifth and Sixth Amendments, and the question in the Hurtado Case, was whether they were required in state courts under the due process clause of the Fourteenth Amendment.
+But in the case of Hurtado v. California, in 1884, the question was whether a state legislature could dispense with the grand jury selected from the people, the most important feature of the common law in protecting the citizen against arbitrary action of officials, and could allow a prosecution for murder to be made on a mere information filed by a prosecuting attorney. Here the court enlarged the meaning of due process to include procedure not found in the “settled usage” of England or this country. In explaining away Murray’s
+Lessees v. Hoboken, Justice Matthews said that although the procedure in that case was exceptional, ‘‘as tested by definitions and principles of ordinary procedure,” nevertheless it had been “‘immemorially the law of the land and, therefore, is due process of law.”’ But, said the court, “‘it by no means follows that nothing else can be due process of law.” Grand juries are by name specifically required in the federal courts by the Fifth and Sixth Amendments, and the question in the Hurtado Case, was whether they were required in state courts under the due process clause of the Fourteenth Amendment.
 The court, in the opinion rendered by Justice Matthews, reached the following conclusions: *
 
 1st. If we follow the immemorial usages and customs of England back to the earliest times, we find that they then justified practices which now would be considered cruel and superstitious. ‘It is
@@ -4544,7 +4671,8 @@ Yet, notwithstanding Justice Harlan’s protest, the great and important change 
 to be more important, at other points personal rights, and the difference of opinions between justices is largely a difference as to which, in the particular case, is the more important for the due purpose of law. This distinction will appear in the following majority and minority opinions.
 
 What the court decided in the Hurtado Case was that the requirement of a grand jury in federal courts does not apply to state courts.
-Under the Seventh Amendment no person may be tried for felony in a federal court except on indictment by a grand jury. This, in so many words, incorporated the common-law procedure into the federal constitution. The Fourteenth Amendment would have made the same procedure mandatory on the states had the court defined due process of law as due procedure. Defining it, however, as due purpose, the states are free to abolish or modify the common-law procedure, although the national legislature is not thus free. Following the Hurtado Case, Justice Harlan’s prediction has been fulfilled. The court had already, in 1875, prepared the way by holding that the Fourteenth Amendment did not require the first ten amendments (which had to do with procedure and constituted the Federal Bill of Rights taken over from the common law) to apply to the states. The Seventh Amendment guarantees the right of trial by jury in federal courts, but in that year the Supreme Court held that it did not apply to civil cases in state courts. The ‘‘states are left to regulate trials in their own courts in their own way.” 4
+Under the Seventh Amendment no person may be tried for felony in a federal court except on indictment by a grand jury. This, in so many words, incorporated the common-law procedure into the federal constitution. The Fourteenth Amendment would have made the same procedure mandatory on the states had the court defined due process of law as due procedure. Defining it, however, as due purpose, the states are free to abolish or modify the common-law procedure, although the national legislature is not thus free. Following the Hurtado Case, Justice Harlan’s prediction has been fulfilled. The court had already, in 1875, prepared the way by holding that the Fourteenth Amendment did not require the first ten amendments
+(which had to do with procedure and constituted the Federal Bill of Rights taken over from the common law) to apply to the states. The Seventh Amendment guarantees the right of trial by jury in federal courts, but in that year the Supreme Court held that it did not apply to civil cases in state courts. The ‘‘states are left to regulate trials in their own courts in their own way.” 4
 
 The right to trial by a jury was the right to trial by a jury of twelve persons and this was so held in federal cases under the Seventh Amendment. But in 1goo, the court declared that a conviction and eighteen years’ imprisonment decided in a state court on information filed by the prosecuting attorney and a finding made by a jury of eight persons, instead of twelve, did not deprive the defendant of equal protection of the law and due process of law.” To this, again, Justice Harlan dissented. “Tf,” he said, “prior to the adoption of the Fourteenth Amendment it was one of the privileges and immunities of citizens of the United States . . . how can it be that a citizen of the United States may now be tried . . . by eight jurors when the amendment expressly says, ‘No state shall make or enforce any law which shall abridge the privileges or immunities of citizens of the
 
@@ -4743,7 +4871,8 @@ cations, valuations and behavior, due process of thinking, which is due process 
 It is only by means of this concept of due process of thinking that mankind, as well as judges, is able to get away, on the one hand, from that solipsism, or absolute egoism, which makes the universe exist only for each individual as he thinks it exists, and, on the other hand, from its opposite extreme which makes the universe a substance, a set of entities, souls, wills, or nowmena, a ding an sich, apart from the phenomena which each individual experiences differently from every other individual. The first makes each individual a law unto himself, makes value the pleasures and pains of the individual, makes the will caprice. The second makes law an unknowable entity, makes value intrinsic, makes the will universal reason, or universal force irrespective of individuals.
 
 But the concept of due process of thinking, to be derived from the reasoning of the courts because they deal with actual cases as they arise and at the same time seek to explain and justify their opinions in the public interest, is neither a concept of caprice nor of universal reason. It is the truly pragmatic process of inclusion and exclusion of facts as they arise, of classifying the facts as they themselves and other judges have classified them, of investigating and valuing all of the facts through listening to arguments of interested parties.
-In short, due process of law is the collective reasoning of the past and the present, a process of reasoning to which the just judge feels himself as firmly bound as though it were a superior bodily presence commanding him. Even when he changes the definitions of words, by new inclusions and exclusions to meet new conditions, he laboriously searches the precedents and the books and is convinced that he finds, not his own capricious will, but the collective judgment of those who command confidence. It was a fine remark of Lord Eldon, who had spent his judicial life in stabilizing the rules and principles of equity in the Court of Chancery, when he referred to what John Seldon had said, two hundred years before, in the reign of King James. “Equity,” said Seldon, “is a roguish thing... .
+In short, due process of law is the collective reasoning of the past and the present, a process of reasoning to which the just judge feels himself as firmly bound as though it were a superior bodily presence commanding him. Even when he changes the definitions of words, by new inclusions and exclusions to meet new conditions, he laboriously searches the precedents and the books and is convinced that he finds, not his own capricious will, but the collective judgment of those who command confidence. It was a fine remark of Lord
+Eldon, who had spent his judicial life in stabilizing the rules and principles of equity in the Court of Chancery, when he referred to what John Seldon had said, two hundred years before, in the reign of King James. “Equity,” said Seldon, “is a roguish thing... .
 For /aw we have a measure... . Equity is according to the con-
 
 PUBLIC PURPOSE 353
@@ -5006,7 +5135,8 @@ latter field of transactions, a strictly behavioristic theory starts and ends wi
 It is this that we distinguish as the difference between a “ behavioristic” and a “volitional” theory of value. A behavioristic theory takes account of aij the factors of a moving mechanism on the principle of multiple hypotheses, and endeavors to ascertain the part played by each factor in producing the total behavior observed, without regard to any purpose or force that may be supposed to guide the behavior towards any given direction. A behavioristic theory, in other words, is physical science. It reaches its terminus when all the moving factors of a mechanism can be stated in terms of numbers and equations. If the equations turn out, on experiment, to fit the facts, that is the end of it.
 
 An illustration may be found in that science which has most nearly reached the mathematical form, astronomy.! Sir Isaac Newton assumed a divine will operating through space and keeping the stars and planets in order according to the principles of the Euclidean geometry and his own differential calculus invented for the occasion.
-Clerk Maxwell eliminated the divine will by substituting a cosmic ether as the communicating substance through which to explain “action at a distance.” Each assumed, however, that the scientist himself was located at a fixed point in the universe, and Einstein, then, by noticing that the scientist himself is moving through space, introduced the doctrine of relativity of motion, but retained the ghost, as it were, of the cosmic ether in the hypothesis of its waves.
+Clerk Maxwell eliminated the divine will by substituting a cosmic ether as the communicating substance through which to explain
+“action at a distance.” Each assumed, however, that the scientist himself was located at a fixed point in the universe, and Einstein, then, by noticing that the scientist himself is moving through space, introduced the doctrine of relativity of motion, but retained the ghost, as it were, of the cosmic ether in the hypothesis of its waves.
 The final stage is reached when neither divine will, cosmic ether nor the ghost of ether is retained, and the mathematician states, in terms of mere numbers, equations, correlations and lags what actually happens. He gives a “description” and not an “explanation.”
 If, then, by testing his equations in the laboratory, he finds that they fit the facts, he has reached the end of the matter, for he has reduced
 
@@ -5179,7 +5309,8 @@ Adair v. U. S. (208 U. S. 161), 288.
 
 Adams, Brooks, 382.
 
-Adams Express Co. 2. Ohio (165 U.S. 194, 166 U.S. 185), 172, 200-
+Adams Express Co. 2. Ohio (165 U.S. 194,
+166 U.S. 185), 172, 200-
 
 Adkins ». Children’s Hospital (43 Sup. Ct.
 304), 63.
@@ -5198,7 +5329,8 @@ Allegeyer 2. Louisiana (165 U. S. 578), 175
 
 Allison, James, 207-
 
-Amer. St. & W. Co. 2. Wire Drawers’ Union (oo Fed. 598), 310-
+Amer. St. & W. Co. 2. Wire Drawers’
+Union (oo Fed. 598), 310-
 
 Ames, James Barr, 239, 246.
 
@@ -5225,7 +5357,8 @@ Artificial, versus natural, 375ff.
 A. T. R. Co. 2. Matthews (174 U. S. 096),
 346.
 
-Assets, 10, 28, 31, 273; and liabilities, 157f-See Exchange Value.
+Assets, 10, 28, 31, 273; and liabilities, 157f-
+See Exchange Value.
 
 Association, right of, 178, 288f.
 
@@ -5239,11 +5372,13 @@ Avoidance, 6o0ff.
 
 B
 
-Bacon v. Hooker (177 Mass. 335), 247- Bailments, 2554.
+Bacon v. Hooker (177 Mass. 335), 247-
+Bailments, 2554.
 
 Banking, 251ff.
 
-Barbies v. Connolly (113 U. S. 27), 345- Bargaining, 54-
+Barbies v. Connolly (113 U. S. 27), 345-
+Bargaining, 54-
 
 Bastiat, F., 65-
 
@@ -5291,7 +5426,8 @@ Cause and Effect, 2, 377i.
 
 Caution, a psychological principle, 370f.
 
-Cedar Rapids Gas Co. ?. Cedar Rapids (223 U.S. 655), 108.
+Cedar Rapids Gas Co. ?. Cedar Rapids
+(223 U.S. 655), 108.
 
 C., B. & Q. R. Co. 2 Chi. (166 U. S. 226),
 230, 341.
@@ -5324,7 +5460,8 @@ Closed shop, 216ff., 207ff.
 Clyatt v. U. S. (197 U.S. 207), 284.
 
 Coercion, economic, 12, 14, 128, 200ff.;
-physical, 12; distinguished from duress, 5 Off.
+physical, 12; distinguished from duress,
+5 Off.
 
 Coffeyville v. Perry (69 Kan. 297), 280.
 
@@ -5354,11 +5491,13 @@ Compensation, inadequacy of, 56ff.
 
 Competition, 18, 23.
 
-Cons. Gas Co. v. City of New York (157 Fed. 849), 191.
+Cons. Gas Co. v. City of New York (157
+Fed. 849), 191.
 
 Constitutional government, rogff.; 215ff.
 
-Contract, 301ff.; and property, 318. See Promises.
+Contract, 301ff.; and property, 318. See
+Promises.
 
 Cook, W. W., 91, 280, 201.
 
@@ -5373,7 +5512,8 @@ Corbin, A. L., go.
 
 Corporations, 143ff.; 178ff.; 2orff.
 
-Correlation, meanings of the term, 45, Soff.; 131ff.
+Correlation, meanings of the term, 45,
+Soff.; 131ff.
 
 Cost, original, 208; of reproduction, 184ff.,
 212.
@@ -5403,7 +5543,8 @@ Denver v. Denver Union Water Co. (246
 U. S. 178), 108.
 Depreciation, 170.
 
-Des Moines Gas Co. v. Des Moines (238 U.S. 153), 198, 202.
+Des Moines Gas Co. v. Des Moines (238
+U.S. 153), 198, 202.
 
 Determining Powers, 121ff., 326.
 
@@ -5421,7 +5562,8 @@ Distribution, functional and personal, 367.
 
 Donaldson v. Beckett (4 Burr. 2408), 275.
 
-Due Process of Law, 71, 107, 331ff. See Public Purpose.
+Due Process of Law, 71, 107, 331ff. See
+Public Purpose.
 
 Dundee v. Connor (46 N. J. Eq. 576), 58.
 
@@ -5486,7 +5628,8 @@ Foreman, C. J., 272.
 
 Foster and Catchings, 261.
 
-Fourteenth Amendment, 7, 11, 60, 96n., IIQ, 130.
+Fourteenth Amendment, 7, 11, 60, 96n.,
+IIQ, 130.
 
 Franchise, corporate, 176ff.
 
@@ -5508,7 +5651,8 @@ G
 
 Galusha v. Sherman (105 Wis., 263), 57.
 
-Galveston Elec. Co. v. City of Galveston (272 Fed. 147, 42 Sup. Ct. 351), 207.
+Galveston Elec. Co. v. City of Galveston
+(272 Fed. 147, 42 Sup. Ct. 351), 207.
 
 Gardiner, S. R., 219, 229.
 
@@ -5586,7 +5730,8 @@ Holmes, Justice, 73, 124, 125, 247, 280,
 
 Holt, Chief Justice, 251, 250, 300.
 
-Hopkins 2. Oxley Stave Co. (83 Fed. 912), Chae
+Hopkins 2. Oxley Stave Co. (83 Fed. 912),
+Chae
 
 Hough, Justice, 191.
 
@@ -5629,9 +5774,11 @@ K
 
 Kant, Immanuel, 361, 371.
 
-Kennebeck Water Dist. »v. Waterville (97 Me. 185), 271.
+Kennebeck Water Dist. »v. Waterville
+(97 Me. 185), 271.
 
-Knoxville v. Knoxville Water Co. (212 U.S. 2), 108.
+Knoxville v. Knoxville Water Co. (212
+U.S. 2), 108.
 
 Kocourek, Albert, orff.
 
@@ -5653,7 +5800,8 @@ Liberty, 6, 11, 17, 22, 133, 147, 272; distinguished from economy, 36; from “l
 
 Lieber, Francis, 105, 232.
 
-Limiting and Complementary Factors, 2, 38. See Economy, Proportioning the Factors, Scarcity.
+Limiting and Complementary Factors, 2, 38. See Economy, Proportioning the
+Factors, Scarcity.
 
 Locke, John, 60, 78, 151, 187, 244, 277.
 
@@ -5706,7 +5854,8 @@ Millar v. Taylor (4 Burr. 2503), 275.
 
 Miller, Justice, 11, 14.
 
-Wiley (Shes 12 We Be So IK (Clo cs I I (Om (136 Wis. 146), 357.
+Wiley (Shes 12 We Be So IK (Clo cs I I (Om
+(136 Wis. 146), 357.
 
 Mitchell v. Reynolds (1 P. Wms. 185), 266.
 
@@ -5731,9 +5880,11 @@ Murray's Lessees 2. Hoboken (18 How.
 
 N
 
-National Tel. News Co. v. Western Union Tel. Co. (x19 Fed. 2094), 18.
+National Tel. News Co. v. Western Union
+Tel. Co. (x19 Fed. 2094), 18.
 
-National W. W. Co. v. Kansas City (62 Fed. 853), 186.
+National W. W. Co. v. Kansas City (62
+Fed. 853), 186.
 
 Natural law, 2, 89, 136, 204, 241, 306, 376.
 
@@ -5803,7 +5954,8 @@ Pittsburgh Ry. Co. v. Backus (154 U. S.
 
 Police Power, 14, 33, 52, 278.
 
-Political Economy, 3; distinguished from Expansion, 42; defined, 387, 388.
+Political Economy, 3; distinguished from
+Expansion, 42; defined, 387, 388.
 
 Political Expansion. See Political Economy.
 
@@ -5987,7 +6139,8 @@ Time Dimensions of Value, 2.
 
 Timeliness, a psychological principle, 37off.
 
-Tol. A. A. & N. M. Ry. Co. v. Penna. Co., (54 Fed. 746), 311.
+Tol. A. A. & N. M. Ry. Co. v. Penna. Co.,
+(54 Fed. 746), 311.
 
 Transactions, 4, 7, 65ff., 261; legal distinguished from economic, r2tn.
 
@@ -6025,7 +6178,9 @@ V
 
 Valuation, 165ff., 176.
 
-Value, and economy, 1, 8, 43; exchange, It, 15, 157ff., 225ff., nominal, 8, 381; psychological, 8, 380; real, 8, 313, 380, 381; reasonable, 9, 211, 356ff.;
+Value, and economy, 1, 8, 43; exchange,
+It, 15, 157ff., 225ff., nominal, 8, 381;
+psychological, 8, 380; real, 8, 313, 380, 381; reasonable, 9, 211, 356ff.;
 MISE PET Ok A CON st Ss
 
 Van Allen v. Assessors (3 Wall. 573), 174.
@@ -6049,7 +6204,8 @@ Walker v. Sauvinet (92 U. S. 90), 338.
 
 Wage Bargain, 283ff.
 
-Washburn 2. Natl. Wall Paper Co. (81 Fed. 20), 192.
+Washburn 2. Natl. Wall Paper Co. (81
+Fed. 20), 192.
 
 Water District v. Water Co. (99 Me. 371),
 180.
@@ -6113,7 +6269,8 @@ BORROWER'S NAME ie
 =
 | DATE DUE
 
-ST. OLAF COLLEGE HB501 .C65
+ST. OLAF COLLEGE
+HB501 .C65
 
 Commons, John R - Legal foundations of capitalism,
 

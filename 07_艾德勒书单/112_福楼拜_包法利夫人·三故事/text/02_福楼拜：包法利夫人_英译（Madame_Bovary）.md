@@ -1602,7 +1602,8 @@ What drudgery!” Then, when he was at the door, “By the way, do you know the 
 
 “What news?”
 
-“That it is very likely,” Homais went on, raising his eyebrows and assuming one of his most serious expression, “that the agricultural meeting of the Seine-Inferieure will be held this year at Yonville-l’Abbaye. The rumour, at all events, is going the round. This morning the paper alluded to it. It would be of the utmost importance for our district. But we’ll talk it over later on. I can see, thank you;
+“That it is very likely,” Homais went on, raising his eyebrows and assuming one of his most serious expression, “that the agricultural meeting of the Seine-Inferieure will be held this year at
+Yonville-l’Abbaye. The rumour, at all events, is going the round. This morning the paper alluded to it. It would be of the utmost importance for our district. But we’ll talk it over later on. I can see, thank you;
 Justin has the lantern.”
 
 Chapter Seven
@@ -2137,7 +2138,8 @@ Then he spoke of the condition of the peasants. Certainly the Government was doi
 
 When he came to the distribution of the prizes, he painted the joy of the prize-winners in dithyrambic strophes. “The father embraced the son, the brother the brother, the husband his consort. More than one showed his humble medal with pride; and no doubt when he got home to his good housewife, he hung it up weeping on the modest walls of his cot.
 
-“About six o’clock a banquet prepared in the meadow of Monsieur Leigeard brought together the principal personages of the fete. The greatest cordiality reigned here. Divers toasts were proposed: Monsieur Lieuvain, the King; Monsieur Tuvache, the Prefect; Monsieur Derozerays, Agriculture; Monsieur Homais, Industry and the Fine Arts, those twin sisters; Monsieur Leplichey, Progress. In the evening some brilliant fireworks on a sudden illumined the air. One would have called it a veritable kaleidoscope, a real operatic scene; and for a moment our little locality might have thought itself transported into the midst of a dream of the ‘Thousand and One Nights.’ Let us state that no untoward event disturbed this family meeting.” And he added “Only the absence of the clergy was remarked. No doubt the priests understand progress in another fashion. Just as you please, messieurs the followers of Loyola!”
+“About six o’clock a banquet prepared in the meadow of Monsieur Leigeard brought together the principal personages of the fete. The greatest cordiality reigned here. Divers toasts were proposed: Monsieur
+Lieuvain, the King; Monsieur Tuvache, the Prefect; Monsieur Derozerays, Agriculture; Monsieur Homais, Industry and the Fine Arts, those twin sisters; Monsieur Leplichey, Progress. In the evening some brilliant fireworks on a sudden illumined the air. One would have called it a veritable kaleidoscope, a real operatic scene; and for a moment our little locality might have thought itself transported into the midst of a dream of the ‘Thousand and One Nights.’ Let us state that no untoward event disturbed this family meeting.” And he added “Only the absence of the clergy was remarked. No doubt the priests understand progress in another fashion. Just as you please, messieurs the followers of Loyola!”
 
 Chapter Nine
 
@@ -2211,7 +2213,8 @@ And as she objected that she had no horse, Monsieur Rodolphe offered one. She re
 
 “Ah! very good! I thank you.”
 
-And as soon as they were alone, “Why don’t you accept Monsieur Boulanger’s kind offer?”
+And as soon as they were alone, “Why don’t you accept Monsieur
+Boulanger’s kind offer?”
 
 She assumed a sulky air, invented a thousand excuses, and finally declared that perhaps it would look odd.
 
@@ -2823,7 +2826,8 @@ But with that superior critical judgment that belongs to him who, in no matter w
 [15] Off-handedly.
 
 By the mere effect of her love Madame Bovary’s manners changed.
-Her looks grew bolder, her speech more free; she even committed the impropriety of walking out with Monsieur Rodolphe, a cigarette in her mouth, “as if to defy the people.” At last, those who still doubted doubted no longer when one day they saw her getting out of the “Hirondelle,” her waist squeezed into a waistcoat like a man; and Madame Bovary senior, who, after a fearful scene with her husband, had taken refuge at her son’s, was not the least scandalised of the women-folk.
+Her looks grew bolder, her speech more free; she even committed the impropriety of walking out with Monsieur Rodolphe, a cigarette in her mouth, “as if to defy the people.” At last, those who still doubted doubted no longer when one day they saw her getting out of the
+“Hirondelle,” her waist squeezed into a waistcoat like a man; and Madame Bovary senior, who, after a fearful scene with her husband, had taken refuge at her son’s, was not the least scandalised of the women-folk.
 Many other things displeased her. First, Charles had not attended to her advice about the forbidding of novels; then the “ways of the house” annoyed her; she allowed herself to make some remarks, and there were quarrels, especially one on account of Félicité.
 
 Madame Bovary senior, the evening before, passing along the passage, had surprised her in company of a man--a man with a brown collar, about forty years old, who, at the sound of her step, had quickly escaped through the kitchen. Then Emma began to laugh, but the good lady grew angry, declaring that unless morals were to be laughed at one ought to look after those of one’s servants.
@@ -3762,7 +3766,8 @@ And the lumbering machine set out. It went down the Rue Grand-Pont, crossed the 
 
 “Go on,” cried a voice that came from within.
 
-The cab went on again, and as soon as it reached the Carrefour Lafayette, set off down-hill, and entered the station at a gallop.
+The cab went on again, and as soon as it reached the Carrefour
+Lafayette, set off down-hill, and entered the station at a gallop.
 
 “No, straight on!” cried the same voice.
 
@@ -3776,7 +3781,8 @@ But suddenly it turned with a dash across Quatremares, Sotteville, La Grande-Cha
 
 And at once resuming its course, it passed by Saint-Sever, by the Quai’des Curandiers, the Quai aux Meules, once more over the bridge, by the Place du Champ de Mars, and behind the hospital gardens, where old men in black coats were walking in the sun along the terrace all green with ivy. It went up the Boulevard Bouvreuil, along the Boulevard Cauchoise, then the whole of Mont-Riboudet to the Deville hills.
 
-It came back; and then, without any fixed plan or direction, wandered about at hazard. The cab was seen at Saint-Pol, at Lescure, at Mont Gargan, at La Rougue-Marc and Place du Gaillardbois; in the Rue Maladrerie, Rue Dinanderie, before Saint-Romain, Saint-Vivien, Saint-Maclou, Saint-Nicaise--in front of the Customs, at the “Vieille Tour,” the “Trois Pipes,” and the Monumental Cemetery. From time to time the coachman, on his box cast despairing eyes at the public-houses.
+It came back; and then, without any fixed plan or direction, wandered about at hazard. The cab was seen at Saint-Pol, at Lescure, at Mont Gargan, at La Rougue-Marc and Place du Gaillardbois; in the Rue Maladrerie, Rue Dinanderie, before Saint-Romain, Saint-Vivien,
+Saint-Maclou, Saint-Nicaise--in front of the Customs, at the “Vieille Tour,” the “Trois Pipes,” and the Monumental Cemetery. From time to time the coachman, on his box cast despairing eyes at the public-houses.
 He could not understand what furious desire for locomotion urged these individuals never to wish to stop. He tried to now and then, and at once exclamations of anger burst forth behind him. Then he lashed his perspiring jades afresh, but indifferent to their jolting, running up against things here and there, not caring if he did, demoralised, and almost weeping with thirst, fatigue, and depression.
 
 And on the harbour, in the midst of the drays and casks, and in the streets, at the corners, the good folk opened large wonder-stricken eyes at this sight, so extraordinary in the provinces, a cab with blinds drawn, and which appeared thus constantly shut more closely than a tomb, and tossing about like a vessel.
@@ -4616,7 +4622,8 @@ That same evening she urged Bovary to write to his mother, to ask her to send as
 
 Then Madame Bovary sent in accounts to two or three patients, and she made large use of this method, which was very successful. She was always careful to add a postscript: “Do not mention this to my husband; you know how proud he is. Excuse me. Yours obediently.” There were some complaints; she intercepted them.
 
-To get money she began selling her old gloves, her old hats, the old odds and ends, and she bargained rapaciously, her peasant blood standing her in good stead. Then on her journey to town she picked up nick-nacks secondhand, that, in default of anyone else, Monsieur Lheureux would certainly take off her hands. She bought ostrich feathers, Chinese porcelain, and trunks; she borrowed from Félicité, from Madame Lefrancois, from the landlady at the Croix-Rouge, from everybody, no matter where.
+To get money she began selling her old gloves, her old hats, the old odds and ends, and she bargained rapaciously, her peasant blood standing her in good stead. Then on her journey to town she picked up nick-nacks secondhand, that, in default of anyone else, Monsieur Lheureux would certainly take off her hands. She bought ostrich feathers, Chinese porcelain, and trunks; she borrowed from Félicité, from Madame
+Lefrancois, from the landlady at the Croix-Rouge, from everybody, no matter where.
 
 With the money she at last received from Barneville she paid two bills; the other fifteen hundred francs fell due. She renewed the bills, and thus it was continually.
 
@@ -5461,7 +5468,8 @@ At last Monsieur Lariviere was about to leave, when Madame Homais asked for a co
 
 And, smiling a little at his unnoticed joke, the doctor opened the door. But the chemist’s shop was full of people; he had the greatest difficulty in getting rid of Monsieur Tuvache, who feared his spouse would get inflammation of the lungs, because she was in the habit of spitting on the ashes; then of Monsieur Binet, who sometimes experienced sudden attacks of great hunger; and of Madame Caron, who suffered from tinglings; of Lheureux, who had vertigo; of Lestiboudois, who had rheumatism; and of Madame Lefrancois, who had heartburn. At last the three horses started; and it was the general opinion that he had not shown himself at all obliging.
 
-Public attention was distracted by the appearance of Monsieur Bournisien, who was going across the market with the holy oil.
+Public attention was distracted by the appearance of Monsieur
+Bournisien, who was going across the market with the holy oil.
 
 Homais, as was due to his principles, compared priests to ravens attracted by the odour of death. The sight of an ecclesiastic was personally disagreeable to him, for the cassock made him think of the shroud, and he detested the one from some fear of the other.
 
@@ -5611,7 +5619,8 @@ The church clock struck two. They could hear the loud murmur of the river flowin
 
 Charles once gone, the chemist and the cure recommenced their discussions.
 
-“Read Voltaire,” said the one, “read D’Holbach, read the ‘Encyclopaedia’!”
+“Read Voltaire,” said the one, “read D’Holbach, read the
+‘Encyclopaedia’!”
 
 “Read the ‘Letters of some Portuguese Jews,’” said the other; “read ‘The Meaning of Christianity,’ by Nicolas, formerly a magistrate.”
 
@@ -5846,7 +5855,9 @@ That was his phrase. Homais was digging and delving; he was becoming dangerous.
 
 However, he was stifling in the narrow limits of journalism, and soon a book, a work was necessary to him. Then he composed “General Statistics of the Canton of Yonville, followed by Climatological Remarks.” The statistics drove him to philosophy. He busied himself with great questions: the social problem, moralisation of the poorer classes, pisciculture, caoutchouc, railways, etc. He even began to blush at being a bourgeois. He affected the artistic style, he smoked. He bought two chic Pompadour statuettes to adorn his drawing-room.
 
-He by no means gave up his shop. On the contrary, he kept well abreast of new discoveries. He followed the great movement of chocolates; he was the first to introduce “cocoa” and “revalenta” into the Seine-Inferieure. He was enthusiastic about the hydro-electric Pulvermacher chains; he wore one himself, and when at night he took off his flannel vest, Madame Homais stood quite dazzled before the golden spiral beneath which he was hidden, and felt her ardour redouble for this man more bandaged than a Scythian, and splendid as one of the Magi.
+He by no means gave up his shop. On the contrary, he kept well abreast of new discoveries. He followed the great movement of chocolates; he was the first to introduce “cocoa” and “revalenta” into the
+Seine-Inferieure. He was enthusiastic about the hydro-electric
+Pulvermacher chains; he wore one himself, and when at night he took off his flannel vest, Madame Homais stood quite dazzled before the golden spiral beneath which he was hidden, and felt her ardour redouble for this man more bandaged than a Scythian, and splendid as one of the Magi.
 
 He had fine ideas about Emma’s tomb. First he proposed a broken column with some drapery, next a pyramid, then a Temple of Vesta, a sort of rotunda, or else a “mass of ruins.” And in all his plans Homais always stuck to the weeping willow, which he looked upon as the indispensable symbol of sorrow.
 

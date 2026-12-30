@@ -17,7 +17,8 @@ src_sha256: "4bffaabc5893c4c92fcffebb97774aa11d4930a7a8a39df6a69f7484484da5d0"
 
 Produced by David Widger
 
-THE CONFESSIONS OF JEAN JACQUES ROUSSEAU (In 12 books)
+THE CONFESSIONS OF JEAN JACQUES ROUSSEAU
+(In 12 books)
 
 Privately Printed for the Members of the Aldus Society
 
@@ -215,7 +216,8 @@ He said, "How many parts will you take?  I will do these six."  I had not yet be
 
 I now touch on the moment that binds my past existence to the present, some friendships of that period, prolonged to the present time, being very dear to me, have frequently made me regret that happy obscurity, when those who called themselves my friends were really so; loved me for myself, through pure good will, and not from the vanity of being acquainted with a conspicuous character, perhaps for the secret purpose of finding more occasions to injure him.
 
-From this time I date my first acquaintance with my old friend Gauffecourt, who, notwithstanding every effort to disunite us, has still remained so.--Still remained so!--No, alas!  I have just lost him!--but his affection terminated only with his life--death alone could put a period to our friendship.  Monsieur de Gauffecourt was one of the most amiable men that ever existed; it was impossible to see him without affection, or to live with him without feeling a sincere attachment.
+From this time I date my first acquaintance with my old friend
+Gauffecourt, who, notwithstanding every effort to disunite us, has still remained so.--Still remained so!--No, alas!  I have just lost him!--but his affection terminated only with his life--death alone could put a period to our friendship.  Monsieur de Gauffecourt was one of the most amiable men that ever existed; it was impossible to see him without affection, or to live with him without feeling a sincere attachment.
 In my life I never saw features more expressive of goodness and serenity, or that marked more feeling, more understanding, or inspired greater confidence.  However reserved one might be, it was impossible even at first sight to avoid being as free with him as if he had been an acquaintance of twenty years; for myself, who find so much difficulty to be at ease among new faces, I was familiar with him in a moment.
 His manner, accent, and conversation, perfectly suited his features: the sound of his voice was clear, full and musical; it was an agreeable and expressive bass, which satisfied the ear, and sounded full upon the heart.  It was impossible to possess a more equal and pleasing vivacity, or more real and unaffected gracefulness, more natural talents, or cultivated with greater taste; join to all these good qualities an affectionate heart, but loving rather too diffusively, and bestowing his favors with too little caution; serving his friends with zeal, or rather making himself the friend of every one he could serve, yet contriving very dexterously to manage his own affairs, while warmly pursuing the interests of others.
 

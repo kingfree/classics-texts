@@ -2222,21 +2222,45 @@ But even as Noah, that holy man, to whom we are so much beholding, bound, and ob
 From them are descended the ballocks of Lorraine, which never dwell in codpieces, but fall down to the bottom of the breeches.  Others grew in the legs, and to see them you would have said they had been cranes, or the reddish-long-billed-storklike-scrank-legged sea-fowls called flamans, or else men walking upon stilts or scatches.  The little grammar-school boys, known by the name of Grimos, called those leg-grown slangams Jambus, in allusion to the French word jambe, which signifieth a leg.  In others, their nose did grow so, that it seemed to be the beak of a limbeck, in every part thereof most variously diapered with the twinkling sparkles of crimson blisters budding forth, and purpled with pimples all enamelled with thickset wheals of a sanguine colour, bordered with gules; and such have you seen the Canon or Prebend Panzoult, and Woodenfoot, the physician of Angiers.  Of which race there were few that looked the ptisane, but all of them were perfect lovers of the pure Septembral juice.  Naso and Ovid had their extraction from thence, and all those of whom it is written, Ne reminiscaris.  Others grew in ears, which they had so big that out of one would have been stuff enough got to make a doublet, a pair of breeches, and a jacket, whilst with the other they might have covered themselves as with a Spanish cloak:  and they say that in Bourbonnois this race remaineth yet.
 Others grew in length of body, and of those came the Giants, and of them Pantagruel.
 
-And the first was Chalbroth, Who begat Sarabroth, Who begat Faribroth, Who begat Hurtali, that was a brave eater of pottage, and reigned
+And the first was Chalbroth,
+Who begat Sarabroth,
+Who begat Faribroth,
+Who begat Hurtali, that was a brave eater of pottage, and reigned
   in the time of the flood;
-Who begat Nembroth, Who begat Atlas, that with his shoulders kept the sky from falling;
-Who begat Goliah, Who begat Erix, that invented the hocus pocus plays of legerdemain;
-Who begat Titius, Who begat Eryon, Who begat Polyphemus, Who begat Cacus, Who begat Etion, the first man that ever had the pox, for not drinking
+Who begat Nembroth,
+Who begat Atlas, that with his shoulders kept the sky from falling;
+Who begat Goliah,
+Who begat Erix, that invented the hocus pocus plays of legerdemain;
+Who begat Titius,
+Who begat Eryon,
+Who begat Polyphemus,
+Who begat Cacus,
+Who begat Etion, the first man that ever had the pox, for not drinking
   fresh in summer, as Bartachin witnesseth;
-Who begat Enceladus, Who begat Ceus, Who begat Tiphaeus, Who begat Alaeus, Who begat Othus, Who begat Aegeon, Who begat Briareus, that had a hundred hands;
-Who begat Porphyrio, Who begat Adamastor, Who begat Anteus, Who begat Agatho, Who begat Porus, against whom fought Alexander the Great;
-Who begat Aranthas, Who begat Gabbara, that was the first inventor of the drinking of
+Who begat Enceladus,
+Who begat Ceus,
+Who begat Tiphaeus,
+Who begat Alaeus,
+Who begat Othus,
+Who begat Aegeon,
+Who begat Briareus, that had a hundred hands;
+Who begat Porphyrio,
+Who begat Adamastor,
+Who begat Anteus,
+Who begat Agatho,
+Who begat Porus, against whom fought Alexander the Great;
+Who begat Aranthas,
+Who begat Gabbara, that was the first inventor of the drinking of
   healths;
-Who begat Goliah of Secondille, Who begat Offot, that was terribly well nosed for drinking at the
+Who begat Goliah of Secondille,
+Who begat Offot, that was terribly well nosed for drinking at the
   barrel-head;
-Who begat Artachaeus, Who begat Oromedon, Who begat Gemmagog, the first inventor of Poulan shoes, which are
+Who begat Artachaeus,
+Who begat Oromedon,
+Who begat Gemmagog, the first inventor of Poulan shoes, which are
   open on the foot and tied over the instep with a lachet;
-Who begat Sisyphus, Who begat the Titans, of whom Hercules was born;
+Who begat Sisyphus,
+Who begat the Titans, of whom Hercules was born;
 Who begat Enay, the most skilful man that ever was in matter of
   taking the little worms (called cirons) out of the hands;
 Who begat Fierabras, that was vanquished by Oliver, peer of France
@@ -2244,15 +2268,33 @@ Who begat Fierabras, that was vanquished by Oliver, peer of France
 Who begat Morgan, the first in the world that played at dice with
   spectacles;
 Who begat Fracassus, of whom Merlin Coccaius hath written, and of
-  him was born Ferragus, Who begat Hapmouche, the first that ever invented the drying of
+  him was born Ferragus,
+Who begat Hapmouche, the first that ever invented the drying of
   neat’s tongues in the chimney; for, before that, people salted
   them as they do now gammons of bacon;
-Who begat Bolivorax, Who begat Longis, Who begat Gayoffo, whose ballocks were of poplar, and his pr... of
+Who begat Bolivorax,
+Who begat Longis,
+Who begat Gayoffo, whose ballocks were of poplar, and his pr... of
   the service or sorb-apple-tree;
-Who begat Maschefain, Who begat Bruslefer, Who begat Angoulevent, Who begat Galehaut, the inventor of flagons;
-Who begat Mirelangaut, Who begat Gallaffre, Who begat Falourdin, Who begat Roboast, Who begat Sortibrant of Conimbres, Who begat Brushant of Mommiere, Who begat Bruyer that was overcome by Ogier the Dane, peer of
+Who begat Maschefain,
+Who begat Bruslefer,
+Who begat Angoulevent,
+Who begat Galehaut, the inventor of flagons;
+Who begat Mirelangaut,
+Who begat Gallaffre,
+Who begat Falourdin,
+Who begat Roboast,
+Who begat Sortibrant of Conimbres,
+Who begat Brushant of Mommiere,
+Who begat Bruyer that was overcome by Ogier the Dane, peer of
   France;
-Who begat Mabrun, Who begat Foutasnon, Who begat Haquelebac, Who begat Vitdegrain, Who begat Grangousier, Who begat Gargantua, Who begat the noble Pantagruel, my master.
+Who begat Mabrun,
+Who begat Foutasnon,
+Who begat Haquelebac,
+Who begat Vitdegrain,
+Who begat Grangousier,
+Who begat Gargantua,
+Who begat the noble Pantagruel, my master.
 
 I know that, reading this passage, you will make a doubt within yourselves, and that grounded upon very good reason, which is this--how it is possible that this relation can be true, seeing at the time of the flood all the world was destroyed, except Noah and seven persons more with him in the ark, into whose number Hurtali is not admitted.  Doubtless the demand is well made and very apparent, but the answer shall satisfy you, or my wit is not rightly caulked.  And because I was not at that time to tell you anything of my own fancy, I will bring unto you the authority of the Massorets, good honest fellows, true ballockeering blades and exact Hebraical bagpipers, who affirm that verily the said Hurtali was not within the ark of Noah, neither could he get in, for he was too big, but he sat astride upon it, with one leg on the one side and another on the other, as little children use to do upon their wooden horses; or as the great bull of Berne, which was killed at Marinian, did ride for his hackney the great murdering piece called the canon-pevier, a pretty beast of a fair and pleasant amble without all question.
 
@@ -4811,7 +4853,8 @@ Chapter 3.LI.
 
 Why it is called Pantagruelion, and of the admirable virtues thereof.
 
-By such-like means of attaining to a denomination--the fabulous ways being only from thence excepted, for the Lord forbid that we should make use of any fables in this a so veritable history--is this herb called Pantagruelion, for Pantagruel was the inventor thereof.  I do not say of the plant itself, but of a certain use which it serves for, exceeding odious and hateful to thieves and robbers, unto whom it is more contrarious and hurtful than the strangle-weed and chokefitch is to the flax, the cats-tail to the brakes, the sheave-grass to the mowers of hay, the fitches to the chickney-pease, the darnel to barley, the hatchet-fitch to the lentil pulse, the antramium to the beans, tares to wheat, ivy to walls, the water-lily to lecherous monks, the birchen rod to the scholars of the college of Navarre in Paris, colewort to the vine-tree, garlic to the loadstone, onions to the sight, fern-seed to women with child, willow-grain to vicious nuns, the yew-tree shade to those that sleep under it, wolfsbane to wolves and libbards, the smell of fig-tree to mad bulls, hemlock to goslings, purslane to the teeth, or oil to trees.  For we have seen many of those rogues, by virtue and right application of this herb, finish their lives short and long, after the manner of Phyllis, Queen of Thracia, of Bonosus, Emperor of Rome, of Amata, King Latinus’s wife, of Iphis, Autolycus, Lycambe, Arachne, Phaedra, Leda, Achius, King of Lydia, and many thousands more, who were chiefly angry and vexed at this disaster therein, that, without being otherwise sick or evil-disposed in their bodies, by a touch only of the Pantagruelion they came on a sudden to have the passage obstructed, and their pipes, through which were wont to bolt so many jolly sayings and to enter so many luscious morsels, stopped, more cleverly than ever could have done the squinancy.
+By such-like means of attaining to a denomination--the fabulous ways being only from thence excepted, for the Lord forbid that we should make use of any fables in this a so veritable history--is this herb called
+Pantagruelion, for Pantagruel was the inventor thereof.  I do not say of the plant itself, but of a certain use which it serves for, exceeding odious and hateful to thieves and robbers, unto whom it is more contrarious and hurtful than the strangle-weed and chokefitch is to the flax, the cats-tail to the brakes, the sheave-grass to the mowers of hay, the fitches to the chickney-pease, the darnel to barley, the hatchet-fitch to the lentil pulse, the antramium to the beans, tares to wheat, ivy to walls, the water-lily to lecherous monks, the birchen rod to the scholars of the college of Navarre in Paris, colewort to the vine-tree, garlic to the loadstone, onions to the sight, fern-seed to women with child, willow-grain to vicious nuns, the yew-tree shade to those that sleep under it, wolfsbane to wolves and libbards, the smell of fig-tree to mad bulls, hemlock to goslings, purslane to the teeth, or oil to trees.  For we have seen many of those rogues, by virtue and right application of this herb, finish their lives short and long, after the manner of Phyllis, Queen of Thracia, of Bonosus, Emperor of Rome, of Amata, King Latinus’s wife, of Iphis, Autolycus, Lycambe, Arachne, Phaedra, Leda, Achius, King of Lydia, and many thousands more, who were chiefly angry and vexed at this disaster therein, that, without being otherwise sick or evil-disposed in their bodies, by a touch only of the Pantagruelion they came on a sudden to have the passage obstructed, and their pipes, through which were wont to bolt so many jolly sayings and to enter so many luscious morsels, stopped, more cleverly than ever could have done the squinancy.
 
 Others have been heard most woefully to lament, at the very instant when Atropos was about to cut the thread of their life, that Pantagruel held them by the gorge.  But, well-a-day, it was not Pantagruel; he never was an executioner.  It was the Pantagruelion, manufactured and fashioned into an halter; and serving in the place and office of a cravat.  In that, verily, they solecized and spoke improperly, unless you would excuse them by a trope, which alloweth us to posit the inventor in the place of the thing invented, as when Ceres is taken for bread, and Bacchus put instead of wine.  I swear to you here, by the good and frolic words which are to issue out of that wine-bottle which is a-cooling below in the copper vessel full of fountain water, that the noble Pantagruel never snatched any man by the throat, unless it was such a one as was altogether careless and neglective of those obviating remedies which were preventive of the thirst to come.
 
@@ -5471,7 +5514,8 @@ Chapter 4.XXV.
 
 How, after the storm, Pantagruel went on shore in the islands of the Macreons.
 
-Immediately after we went ashore at the port of an island which they called the island of the Macreons.  The good people of the place received us very honourably.  An old Macrobius (so they called their eldest elderman) desired Pantagruel to come to the town-house to refresh himself and eat something, but he would not budge a foot from the mole till all his men were landed.  After he had seen them, he gave order that they should all change clothes, and that some of all the stores in the fleet should be brought on shore, that every ship’s crew might live well; which was accordingly done, and God wot how well they all toped and caroused.  The people of the place brought them provisions in abundance.  The Pantagruelists returned them more; as the truth is, theirs were somewhat damaged by the late storm.  When they had well stuffed the insides of their doublets, Pantagruel desired everyone to lend their help to repair the damage; which they readily did.  It was easy enough to refit there; for all the inhabitants of the island were carpenters and all such handicrafts as are seen in the arsenal at Venice.  None but the largest island was inhabited, having three ports and ten parishes; the rest being overrun with wood and desert, much like the forest of Arden.  We entreated the old Macrobius to show us what was worth seeing in the island; which he did; and in the desert and dark forest we discovered several old ruined temples, obelisks, pyramids, monuments, and ancient tombs, with divers inscriptions and epitaphs; some of them in hieroglyphic characters; others in the Ionic dialect; some in the Arabic, Agarenian, Slavonian, and other tongues; of which Epistemon took an exact account.  In the interim, Panurge said to Friar John, Is this the island of the Macreons?  Macreon signifies in Greek an old man, or one much stricken in years.  What is that to me? said Friar John; how can I help it?  I was not in the country when they christened it.
+Immediately after we went ashore at the port of an island which they called the island of the Macreons.  The good people of the place received us very honourably.  An old Macrobius (so they called their eldest elderman) desired Pantagruel to come to the town-house to refresh himself and eat something, but he would not budge a foot from the mole till all his men were landed.  After he had seen them, he gave order that they should all change clothes, and that some of all the stores in the fleet should be brought on shore, that every ship’s crew might live well; which was accordingly done, and God wot how well they all toped and caroused.  The people of the place brought them provisions in abundance.  The
+Pantagruelists returned them more; as the truth is, theirs were somewhat damaged by the late storm.  When they had well stuffed the insides of their doublets, Pantagruel desired everyone to lend their help to repair the damage; which they readily did.  It was easy enough to refit there; for all the inhabitants of the island were carpenters and all such handicrafts as are seen in the arsenal at Venice.  None but the largest island was inhabited, having three ports and ten parishes; the rest being overrun with wood and desert, much like the forest of Arden.  We entreated the old Macrobius to show us what was worth seeing in the island; which he did; and in the desert and dark forest we discovered several old ruined temples, obelisks, pyramids, monuments, and ancient tombs, with divers inscriptions and epitaphs; some of them in hieroglyphic characters; others in the Ionic dialect; some in the Arabic, Agarenian, Slavonian, and other tongues; of which Epistemon took an exact account.  In the interim, Panurge said to Friar John, Is this the island of the Macreons?  Macreon signifies in Greek an old man, or one much stricken in years.  What is that to me? said Friar John; how can I help it?  I was not in the country when they christened it.
 Now I think on’t, quoth Panurge, I believe the name of mackerel (Motteux adds, between brackets,--‘that’s a Bawd in French.’) was derived from it; for procuring is the province of the old, as buttock-riggling is that of the young.  Therefore I do not know but this may be the bawdy or Mackerel Island, the original and prototype of the island of that name at Paris.
 Let’s go and dredge for cock-oysters.  Old Macrobius asked, in the Ionic tongue, How, and by what industry and labour, Pantagruel got to their port that day, there having been such blustering weather and such a dreadful storm at sea.  Pantagruel told him that the Almighty Preserver of mankind had regarded the simplicity and sincere affection of his servants, who did not travel for gain or sordid profit, the sole design of their voyage being a studious desire to know, see, and visit the Oracle of Bacbuc, and take the word of the Bottle upon some difficulties offered by one of the company; nevertheless this had not been without great affliction and evident danger of shipwreck.  After that, he asked him what he judged to be the cause of that terrible tempest, and if the adjacent seas were thus frequently subject to storms; as in the ocean are the Ratz of Sammaieu, Maumusson, and in the Mediterranean sea the Gulf of Sataly, Montargentan, Piombino, Capo Melio in Laconia, the Straits of Gibraltar, Faro di Messina, and others.
 
@@ -6949,7 +6993,8 @@ Chapter 5.XII.
 
 How Gripe-men-all propounded a riddle to us.
 
-When we were sat, Gripe-men-all, in the middle of his furred cats, called to us in a hoarse dreadful voice, Well, come on, give me presently--an answer.  Well, come on, muttered Panurge between his teeth, give, give me presently--a comforting dram.  Hearken to the court, continued Gripe-men-all.
+When we were sat, Gripe-men-all, in the middle of his furred cats, called to us in a hoarse dreadful voice, Well, come on, give me presently--an answer.  Well, come on, muttered Panurge between his teeth, give, give me presently--a comforting dram.  Hearken to the court, continued
+Gripe-men-all.
 
                 An Enigma.
 
@@ -8001,7 +8046,8 @@ Chapter 5.XXXVII.
 
 How the temple gates in a wonderful manner opened of themselves.
 
-After we were got down the steps, we came to a portal of fine jasper, of Doric order, on whose front we read this sentence in the finest gold, EN OINO ALETHEIA--that is, In wine truth.  The gates were of Corinthian-like brass, massy, wrought with little vine-branches, finely embossed and engraven, and were equally joined and closed together in their mortise without padlock, key-chain, or tie whatsoever.  Where they joined, there hanged an Indian loadstone as big as an Egyptian bean, set in gold, having two points, hexagonal, in a right line; and on each side, towards the wall, hung a handful of scordium (garlic germander).
+After we were got down the steps, we came to a portal of fine jasper, of Doric order, on whose front we read this sentence in the finest gold, EN OINO ALETHEIA--that is, In wine truth.  The gates were of
+Corinthian-like brass, massy, wrought with little vine-branches, finely embossed and engraven, and were equally joined and closed together in their mortise without padlock, key-chain, or tie whatsoever.  Where they joined, there hanged an Indian loadstone as big as an Egyptian bean, set in gold, having two points, hexagonal, in a right line; and on each side, towards the wall, hung a handful of scordium (garlic germander).
 
 There our noble lantern desired us not to take it amiss that she went no farther with us, leaving us wholly to the conduct of the priestess Bacbuc; for she herself was not allowed to go in, for certain causes rather to be concealed than revealed to mortals.  However, she advised us to be resolute and secure, and to trust to her for the return.  She then pulled the loadstone that hung at the folding of the gates, and threw it into a silver box fixed for that purpose; which done, from the threshold of each gate she drew a twine of crimson silk about nine feet long, by which the scordium hung, and having fastened it to two gold buckles that hung at the sides, she withdrew.
 

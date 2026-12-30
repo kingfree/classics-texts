@@ -25,7 +25,8 @@ Translated by Jean Paul Richter
 
 PREFACE.
 
-A singular fatality has ruled the destiny of nearly all the most famous of Leonardo da Vinci's works. Two of the three most important were never completed, obstacles having arisen during his life-time, which obliged him to leave them unfinished; namely the Sforza Monument and the Wall-painting of the Battle of Anghiari, while the third--the picture of the Last Supper at Milan--has suffered irremediable injury from decay and the repeated restorations to which it was recklessly subjected during the XVIIth and XVIIIth centuries. Nevertheless, no other picture of the Renaissance has become so wellknown and popular through copies of every description.
+A singular fatality has ruled the destiny of nearly all the most famous of Leonardo da Vinci's works. Two of the three most important were never completed, obstacles having arisen during his life-time, which obliged him to leave them unfinished; namely the Sforza
+Monument and the Wall-painting of the Battle of Anghiari, while the third--the picture of the Last Supper at Milan--has suffered irremediable injury from decay and the repeated restorations to which it was recklessly subjected during the XVIIth and XVIIIth centuries. Nevertheless, no other picture of the Renaissance has become so wellknown and popular through copies of every description.
 
 Vasari says, and rightly, in his Life of Leonardo, "that he laboured much more by his word than in fact or by deed", and the biographer evidently had in his mind the numerous works in Manuscript which have been preserved to this day. To us, now, it seems almost inexplicable that these valuable and interesting original texts should have remained so long unpublished, and indeed forgotten. It is certain that during the XVIth and XVIIth centuries their exceptional value was highly appreciated. This is proved not merely by the prices which they commanded, but also by the exceptional interest which has been attached to the change of ownership of merely a few pages of Manuscript.
 
@@ -40,14 +41,25 @@ Added to this, more than half of the five thousand manuscript pages which now re
 
 What this final arrangement was to be, Leonardo has in most cases indicated with considerable completeness. In other cases this authoritative clue is wanting, but the difficulties arising from this are not insuperable; for, as the subject of the separate paragraphs is always distinct and well defined in itself, it is quite possible to construct a well-planned whole, out of the scattered materials of his scientific system, and I may venture to state that I have devoted especial care and thought to the due execution of this responsible task.
 
-The beginning of Leonardo's literary labours dates from about his thirty-seventh year, and he seems to have carried them on without any serious interruption till his death. Thus the Manuscripts that remain represent a period of about thirty years. Within this space of time his handwriting altered so little that it is impossible to judge from it of the date of any particular text. The exact dates, indeed, can only be assigned to certain note-books in which the year is incidentally indicated, and in which the order of the leaves has not been altered since Leonardo used them. The assistance these afford for a chronological arrangement of the Manuscripts is generally self evident. By this clue I have assigned to the original Manuscripts now scattered through England, Italy and France, the order of their production, as in many matters of detail it is highly important to be able to verify the time and place at which certain observations were made and registered. For this purpose the Bibliography of the Manuscripts given at the end of Vol. II, may be regarded as an Index, not far short of complete, of all Leonardo s literary works now extant. The consecutive numbers (from 1 to 1566) at the head of each passage in this work, indicate their logical sequence with reference to the subjects; while the letters and figures to the left of each paragraph refer to the original Manuscript and number of the page, on which that particular passage is to be found. Thus the reader, by referring to the List of Manuscripts at the beginning of Volume I, and to the Bibliography at the end of Volume II, can, in every instance, easily ascertain, not merely the period to which the passage belongs, but also exactly where it stood in the original document. Thus, too, by following the sequence of the numbers in the Bibliographical index, the reader may reconstruct the original order of the Manuscripts and recompose the various texts to be found on the original sheets--so much of it, that is to say, as by its subject-matter came within the scope of this work. It may, however, be here observed that Leonardo s Manuscripts contain, besides the passages here printed, a great number of notes and dissertations on Mechanics, Physics, and some other subjects, many of which could only be satisfactorily dealt with by specialists. I have given as complete a review of these writings as seemed necessary in the Bibliographical notes.
+The beginning of Leonardo's literary labours dates from about his thirty-seventh year, and he seems to have carried them on without any serious interruption till his death. Thus the Manuscripts that remain represent a period of about thirty years. Within this space of time his handwriting altered so little that it is impossible to judge from it of the date of any particular text. The exact dates, indeed, can only be assigned to certain note-books in which the year is incidentally indicated, and in which the order of the leaves has not been altered since Leonardo used them. The assistance these afford for a chronological arrangement of the Manuscripts is generally self evident. By this clue I have assigned to the original Manuscripts now scattered through England, Italy and France, the order of their production, as in many matters of detail it is highly important to be able to verify the time and place at which certain observations were made and registered. For this purpose the
+Bibliography of the Manuscripts given at the end of Vol. II, may be regarded as an Index, not far short of complete, of all Leonardo s literary works now extant. The consecutive numbers (from 1 to 1566) at the head of each passage in this work, indicate their logical sequence with reference to the subjects; while the letters and figures to the left of each paragraph refer to the original
+Manuscript and number of the page, on which that particular passage is to be found. Thus the reader, by referring to the List of
+Manuscripts at the beginning of Volume I, and to the Bibliography at the end of Volume II, can, in every instance, easily ascertain, not merely the period to which the passage belongs, but also exactly where it stood in the original document. Thus, too, by following the sequence of the numbers in the Bibliographical index, the reader may reconstruct the original order of the Manuscripts and recompose the various texts to be found on the original sheets--so much of it, that is to say, as by its subject-matter came within the scope of this work. It may, however, be here observed that Leonardo s
+Manuscripts contain, besides the passages here printed, a great number of notes and dissertations on Mechanics, Physics, and some other subjects, many of which could only be satisfactorily dealt with by specialists. I have given as complete a review of these writings as seemed necessary in the Bibliographical notes.
 
-In 1651, Raphael Trichet Dufresne, of Paris, published a selection from Leonardo's writings on painting, and this treatise became so popular that it has since been reprinted about two-and-twenty times, and in six different languages. But none of these editions were derived from the original texts, which were supposed to have been lost, but from early copies, in which Leonardo's text had been more or less mutilated, and which were all fragmentary. The oldest and on the whole the best copy of Leonardo's essays and precepts on Painting is in the Vatican Library; this has been twice printed, first by Manzi, in 1817, and secondly by Ludwig, in 1882. Still, this ancient copy, and the published editions of it, contain much for which it would be rash to hold Leonardo responsible, and some portions--such as the very important rules for the proportions of the human figure--are wholly wanting; on the other hand they contain passages which, if they are genuine, cannot now be verified from any original Manuscript extant. These copies, at any rate neither give us the original order of the texts, as written by Leonardo, nor do they afford any substitute, by connecting them on a rational scheme; indeed, in their chaotic confusion they are anything rather than satisfactory reading. The fault, no doubt, rests with the compiler of the Vatican copy, which would seem to be the source whence all the published and extensively known texts were derived; for, instead of arranging the passages himself, he was satisfied with recording a suggestion for a final arrangement of them into eight distinct parts, without attempting to carry out his scheme. Under the mistaken idea that this plan of distribution might be that, not of the compiler, but of Leonardo himself, the various editors, down to the present day, have very injudiciously continued to adopt this order--or rather disorder.
+In 1651, Raphael Trichet Dufresne, of Paris, published a selection from Leonardo's writings on painting, and this treatise became so popular that it has since been reprinted about two-and-twenty times, and in six different languages. But none of these editions were derived from the original texts, which were supposed to have been lost, but from early copies, in which Leonardo's text had been more or less mutilated, and which were all fragmentary. The oldest and on the whole the best copy of Leonardo's essays and precepts on
+Painting is in the Vatican Library; this has been twice printed, first by Manzi, in 1817, and secondly by Ludwig, in 1882. Still, this ancient copy, and the published editions of it, contain much for which it would be rash to hold Leonardo responsible, and some portions--such as the very important rules for the proportions of the human figure--are wholly wanting; on the other hand they contain passages which, if they are genuine, cannot now be verified from any original Manuscript extant. These copies, at any rate neither give us the original order of the texts, as written by Leonardo, nor do they afford any substitute, by connecting them on a rational scheme; indeed, in their chaotic confusion they are anything rather than satisfactory reading. The fault, no doubt, rests with the compiler of the Vatican copy, which would seem to be the source whence all the published and extensively known texts were derived; for, instead of arranging the passages himself, he was satisfied with recording a suggestion for a final arrangement of them into eight distinct parts, without attempting to carry out his scheme. Under the mistaken idea that this plan of distribution might be that, not of the compiler, but of Leonardo himself, the various editors, down to the present day, have very injudiciously continued to adopt this order--or rather disorder.
 
-I, like other enquirers, had given up the original Manuscript of the Trattato della Pittura for lost, till, in the beginning of 1880, I was enabled, by the liberality of Lord Ashburnham, to inspect his Manuscripts, and was so happy as to discover among them the original text of the best-known portion of the Trattato in his magnificent library at Ashburnham Place. Though this discovery was of a fragment only--but a considerable fragment--inciting me to further search, it gave the key to the mystery which had so long enveloped the first origin of all the known copies of the Trattato. The extensive researches I was subsequently enabled to prosecute, and the results of which are combined in this work, were only rendered possible by the unrestricted permission granted me to investigate all the Manuscripts by Leonardo dispersed throughout Europe, and to reproduce the highly important original sketches they contain, by the process of "photogravure". Her Majesty the Queen graciously accorded me special permission to copy for publication the Manuscripts at the Royal Library at Windsor. The Commission Centrale Administrative de l'Institut de France, Paris, gave me, in the most liberal manner, in answer to an application from Sir Frederic Leighton, P. R. A., Corresponding member of the Institut, free permission to work for several months in their private collection at deciphering the Manuscripts preserved there. The same favour which Lord Ashburnham had already granted me was extended to me by the Earl of Leicester, the Marchese Trivulsi, and the Curators of the Ambrosian Library at Milan, by the Conte Manzoni at Rome and by other private owners of Manuscripts of Leonardo's; as also by the Directors of the Louvre at Paris; the Accademia at Venice; the Uffizi at Florence; the Royal Library at Turin; and the British Museum, and the South Kensington Museum. I am also greatly indebted to the Librarians of these various collections for much assistance in my labours; and more particularly to Monsieur Louis Lalanne, of the Institut de France, the Abbate Ceriani, of the Ambrosian Library, Mr. Maude Thompson, Keeper of Manuscripts at the British Museum, Mr. Holmes, the Queens Librarian at Windsor, the Revd Vere Bayne, Librarian of Christ Church College at Oxford, and the Revd A.
+I, like other enquirers, had given up the original Manuscript of the Trattato della Pittura for lost, till, in the beginning of 1880, I was enabled, by the liberality of Lord Ashburnham, to inspect his Manuscripts, and was so happy as to discover among them the original text of the best-known portion of the Trattato in his magnificent library at Ashburnham Place. Though this discovery was of a fragment only--but a considerable fragment--inciting me to further search, it gave the key to the mystery which had so long enveloped the first origin of all the known copies of the Trattato. The extensive researches I was subsequently enabled to prosecute, and the results of which are combined in this work, were only rendered possible by the unrestricted permission granted me to investigate all the
+Manuscripts by Leonardo dispersed throughout Europe, and to reproduce the highly important original sketches they contain, by the process of "photogravure". Her Majesty the Queen graciously accorded me special permission to copy for publication the
+Manuscripts at the Royal Library at Windsor. The Commission Centrale Administrative de l'Institut de France, Paris, gave me, in the most liberal manner, in answer to an application from Sir Frederic
+Leighton, P. R. A., Corresponding member of the Institut, free permission to work for several months in their private collection at deciphering the Manuscripts preserved there. The same favour which Lord Ashburnham had already granted me was extended to me by the Earl of Leicester, the Marchese Trivulsi, and the Curators of the Ambrosian Library at Milan, by the Conte Manzoni at Rome and by other private owners of Manuscripts of Leonardo's; as also by the Directors of the Louvre at Paris; the Accademia at Venice; the
+Uffizi at Florence; the Royal Library at Turin; and the British Museum, and the South Kensington Museum. I am also greatly indebted to the Librarians of these various collections for much assistance in my labours; and more particularly to Monsieur Louis Lalanne, of the Institut de France, the Abbate Ceriani, of the Ambrosian
+Library, Mr. Maude Thompson, Keeper of Manuscripts at the British Museum, Mr. Holmes, the Queens Librarian at Windsor, the Revd Vere Bayne, Librarian of Christ Church College at Oxford, and the Revd A.
 Napier, Librarian to the Earl of Leicester at Holkham Hall.
 
-In correcting the Italian text for the press, I have had the advantage of valuable advice from the Commendatore Giov. Morelli, Senatore del Regno, and from Signor Gustavo Frizzoni, of Milan. The translation, under many difficulties, of the Italian text into English, is mainly due to Mrs. R. C. Bell; while the rendering of several of the most puzzling and important passages, particularly in the second half of Vol. I, I owe to the indefatigable interest taken in this work by Mr. E. J. Poynter R. A. Finally I must express my thanks to Mr. Alfred Marks, of Long Ditton, who has most kindly assisted me throughout in the revision of the proof sheets.
+In correcting the Italian text for the press, I have had the advantage of valuable advice from the Commendatore Giov. Morelli, Senatore del Regno, and from Signor Gustavo Frizzoni, of Milan. The translation, under many difficulties, of the Italian text into
+English, is mainly due to Mrs. R. C. Bell; while the rendering of several of the most puzzling and important passages, particularly in the second half of Vol. I, I owe to the indefatigable interest taken in this work by Mr. E. J. Poynter R. A. Finally I must express my thanks to Mr. Alfred Marks, of Long Ditton, who has most kindly assisted me throughout in the revision of the proof sheets.
 
 The notes and dissertations on the texts on Architecture in Vol. II I owe to my friend Baron Henri de Geymuller, of Paris.
 
@@ -73,19 +85,27 @@ II.
 
 LINEAR PERSPECTIVE
 
-General remarks on perspective (40--41).--The elements of perspective:--of the point (42--46).--Of the line (47--48).--The nature of the outline (49).--Definition of perspective (50).--The perception of the object depends on the direction of the eye (51).--Experimental proof of the existence of the pyramid of sight (52--55).--The relations of the distance point to the vanishing point (55--56).--How to measure the pyramid of vision (57).--The production of the pyramid of vision (58--64).--Proof by experiment (65--66).--General conclusions (67).--That the contrary is impossible (68).--A parallel case (69).--The function of the eye, as explained by the camera obscura (70--71).--The practice of perspective (72--73).--Refraction of the rays falling upon the eye (74--75).--The inversion of the images (76).--The intersection of the rays (77--82).--Demonstration of perspective by means of a vertical glass plane (83--85.)--The angle of sight varies with the distance (86--88).--Opposite pyramids in juxtaposition (89).--On simple and complex perspective (90).--The proper distance of objects from the eye (91--92).--The relative size of objects with regard to their distance from the eye (93--98).--The apparent size of objects denned by calculation (99--106).--On natural perspective (107--109).
+General remarks on perspective (40--41).--The elements of perspective:--of the point (42--46).--Of the line (47--48).--The nature of the outline (49).--Definition of perspective (50).--The perception of the object depends on the direction of the eye
+(51).--Experimental proof of the existence of the pyramid of sight (52--55).--The relations of the distance point to the vanishing point (55--56).--How to measure the pyramid of vision (57).--The production of the pyramid of vision (58--64).--Proof by experiment (65--66).--General conclusions (67).--That the contrary is impossible (68).--A parallel case (69).--The function of the eye, as explained by the camera obscura (70--71).--The practice of perspective (72--73).--Refraction of the rays falling upon the eye (74--75).--The inversion of the images (76).--The intersection of the rays (77--82).--Demonstration of perspective by means of a vertical glass plane (83--85.)--The angle of sight varies with the distance (86--88).--Opposite pyramids in juxtaposition (89).--On simple and complex perspective (90).--The proper distance of objects from the eye (91--92).--The relative size of objects with regard to their distance from the eye (93--98).--The apparent size of objects denned by calculation (99--106).--On natural perspective (107--109).
 
 III.
 
 SIX BOOKS ON LIGHT AND SHADE
 
-GENERAL INTRODUCTION.--Prolegomena (110).--Scheme of the books on light and shade (111).--Different principles and plans of treatment (112--116).--Different sorts of light (117--118).--Definition of the nature of shadows (119--122).--Of the various kinds of shadows (123--125).--Of the various kinds of light (126--127).--General remarks (128--129).--FIRST BOOK ON LIGHT AND SHADE.--On the nature of light (130--131).--The difference between light and lustre (132--135).--The relations of luminous to illuminated bodies (136). --Experiments on the relation of light and shadow within a room (137--140).--Light and shadow with regard to the position of the eye (141--145).--The law of the incidence of light (146--147).--SECOND BOOK ON LIGHT AND SHADE.--Gradations of strength in the shadows (148--149).--On the intensity of shadows as dependent on the distance from the light (150--152).--On the proportion of light and shadow (153--157).--THIRD BOOK ON LIGHT AND SHADE.--Definition of derived shadow (158--159).--Different sorts of derived shadows (160--162).--On the relation of derived and primary shadow (163--165).--On the shape of derived shadows (166--174).--On the relative intensity of derived shadows (175--179).--Shadow as produced by two lights of different size (180--181).--The effect of light at different distances (182).--Further complications in the derived shadows (183--187).--FOURTH BOOK ON LIGHT AND SHADE.--On the shape of cast shadows (188--191).--On the outlines of cast shadows (192--195).--On the relative size of cast shadows (196. 197).--Effects on cast shadows by the tone of the back ground (198).--A disputed proposition (199).--On the relative depth of cast shadows (200--202).--FIFTH BOOK ON LIGHT AND SHADE.--Principles of reflection (203. 204).--On reverberation (205).--Reflection on water (206. 207).--Experiments with the mirror (208--210).--Appendix:--On shadows in movement (211--212).--SIXTH BOOK ON LIGHT AND SHADE.--The effect of rays passing through holes (213. 214).--On gradation of shadows (215. 216).--On relative proportion of light and shadows (216--221).
+GENERAL INTRODUCTION.--Prolegomena (110).--Scheme of the books on light and shade (111).--Different principles and plans of treatment (112--116).--Different sorts of light (117--118).--Definition of the nature of shadows (119--122).--Of the various kinds of shadows (123--125).--Of the various kinds of light (126--127).--General remarks (128--129).--FIRST BOOK ON LIGHT AND SHADE.--On the nature of light (130--131).--The difference between light and lustre
+(132--135).--The relations of luminous to illuminated bodies (136). --Experiments on the relation of light and shadow within a room (137--140).--Light and shadow with regard to the position of the eye (141--145).--The law of the incidence of light
+(146--147).--SECOND BOOK ON LIGHT AND SHADE.--Gradations of strength in the shadows (148--149).--On the intensity of shadows as dependent on the distance from the light (150--152).--On the proportion of light and shadow (153--157).--THIRD BOOK ON LIGHT AND
+SHADE.--Definition of derived shadow (158--159).--Different sorts of derived shadows (160--162).--On the relation of derived and primary shadow (163--165).--On the shape of derived shadows (166--174).--On the relative intensity of derived shadows (175--179).--Shadow as produced by two lights of different size (180--181).--The effect of light at different distances (182).--Further complications in the derived shadows (183--187).--FOURTH BOOK ON LIGHT AND SHADE.--On the shape of cast shadows (188--191).--On the outlines of cast shadows (192--195).--On the relative size of cast shadows (196. 197).--Effects on cast shadows by the tone of the back ground
+(198).--A disputed proposition (199).--On the relative depth of cast shadows (200--202).--FIFTH BOOK ON LIGHT AND
+SHADE.--Principles of reflection (203. 204).--On reverberation
+(205).--Reflection on water (206. 207).--Experiments with the mirror (208--210).--Appendix:--On shadows in movement (211--212).--SIXTH BOOK ON LIGHT AND SHADE.--The effect of rays passing through holes (213. 214).--On gradation of shadows (215. 216).--On relative proportion of light and shadows (216--221).
 
 IV.
 
 PERSPECTIVE OF DISAPPEARANCE
 
-Definition (222. 223).--An illustration by experiment (224).--A guiding rule (225).---An experiment (226).--On indistinctness at short distances (227--231).--On indistinctness at great distances (232--234).--The importance of light and shade in the Prospettiva de' perdimenti (235--239).--The effect of light or dark backgrounds on the apparent size of objects (240--250).--Propositions on Prospettiva de' perdimenti from MS. C. (250--262).
+Definition (222. 223).--An illustration by experiment (224).--A guiding rule (225).---An experiment (226).--On indistinctness at short distances (227--231).--On indistinctness at great distances (232--234).--The importance of light and shade in the Prospettiva de' perdimenti (235--239).--The effect of light or dark backgrounds on the apparent size of objects (240--250).--Propositions on
+Prospettiva de' perdimenti from MS. C. (250--262).
 
 V.
 
@@ -104,7 +124,15 @@ VII.
 
 ON THE PROPORTIONS AND ON THE MOVEMENTS OF THE HUMAN FIGURE
 
-Preliminary observations (308. 309).--Proportions of the head and face (310--318).--Proportions of the head seen in front (319--321).--Proportions of the foot (322--323).--Relative proportions of the hand and foot (324).--Relative proportions of the foot and of the face (325--327).--Proportions of the leg (328--331).--On the central point of the whole body (332).--The relative proportions of the torso and of the whole figure (333).--The relative proportions of the head and of the torso (334).--The relative proportions of the torso and of the leg (335. 336).--The relative proportions of the torso and of the foot (337).--The proportions of the whole figure (338--341).--The torso from the front and back (342).--Vitruvius' scheme of proportions (343).--The arm and head (344).--Proportions of the arm (345--349).--The movement of the arm (350--354).--The movement of the torso (355--361).--The proportions vary at different ages (362--367).--The movement of the human figure (368--375).--Of walking up and down (375--379).--On the human body in action (380--388).--On hair falling down in curls (389).--On draperies
+Preliminary observations (308. 309).--Proportions of the head and face (310--318).--Proportions of the head seen in front
+(319--321).--Proportions of the foot (322--323).--Relative proportions of the hand and foot (324).--Relative proportions of the foot and of the face (325--327).--Proportions of the leg
+(328--331).--On the central point of the whole body (332).--The relative proportions of the torso and of the whole figure
+(333).--The relative proportions of the head and of the torso
+(334).--The relative proportions of the torso and of the leg (335. 336).--The relative proportions of the torso and of the foot
+(337).--The proportions of the whole figure (338--341).--The torso from the front and back (342).--Vitruvius' scheme of proportions (343).--The arm and head (344).--Proportions of the arm
+(345--349).--The movement of the arm (350--354).--The movement of the torso (355--361).--The proportions vary at different ages
+(362--367).--The movement of the human figure (368--375).--Of walking up and down (375--379).--On the human body in action
+(380--388).--On hair falling down in curls (389).--On draperies
 
 (390--392).
 
@@ -112,19 +140,31 @@ VIII.
 
 BOTANY FOR PAINTERS, AND ELEMENTS OF LANDSCAPE PAINTING
 
-Classification of trees (393).--The relative thickness of the branches to the trunk (394--396).--The law of proportion in the growth of the branches (397--402).--The direction of growth (403--407).--The forms of trees (408--411).--The insertion of the leaves (412--419).--Light on branches and leaves (420--422).--The proportions of light and shade in a leaf (423--426).--Of the transparency of leaves (427--429).--The gradations of shade and colour in leaves (430--434).--A classification of trees according to their colours (435).--The proportions of light and shade in trees (436--440).--The distribution of light and shade with reference to the position of the spectator (441--443).--The effects of morning light (444--448).--The effects of midday light (449).--The appearance of trees in the distance (450--451).--The cast shadow of trees (452. 453).--Light and shade on groups of trees (454--457).--On the treatment of light for landscapes (458--464).--On the treatment of light for views of towns (465--469).--The effect of wind on trees (470--473).--Light and shade on clouds (474--477).--On images reflected in water (478).--Of rainbows and rain (479. 480).--Of flower seeds (481).
+Classification of trees (393).--The relative thickness of the branches to the trunk (394--396).--The law of proportion in the growth of the branches (397--402).--The direction of growth
+(403--407).--The forms of trees (408--411).--The insertion of the leaves (412--419).--Light on branches and leaves (420--422).--The proportions of light and shade in a leaf (423--426).--Of the transparency of leaves (427--429).--The gradations of shade and colour in leaves (430--434).--A classification of trees according to their colours (435).--The proportions of light and shade in trees (436--440).--The distribution of light and shade with reference to the position of the spectator (441--443).--The effects of morning light (444--448).--The effects of midday light (449).--The appearance of trees in the distance (450--451).--The cast shadow of trees (452. 453).--Light and shade on groups of trees
+(454--457).--On the treatment of light for landscapes
+(458--464).--On the treatment of light for views of towns
+(465--469).--The effect of wind on trees (470--473).--Light and shade on clouds (474--477).--On images reflected in water (478).--Of rainbows and rain (479. 480).--Of flower seeds (481).
 
 IX.
 
 THE PRACTICE OF PAINTING
 
-I. MORAL PRECEPTS FOR THE STUDENT OF PAINTING.--How to ascertain the dispositions for an artistic career (482).--The course of instruction for an artist (483--485).--The study of the antique (486. 487).--The necessity of anatomical knowledge (488. 489).--How to acquire practice (490).--Industry and thoroughness the first conditions (491--493.)--The artist's private life and choice of company (493. 494).--The distribution of time for studying (495-- 497).--On the productive power of minor artists (498--501).--A caution against one-sided study (502).--How to acquire universality (503--506).--Useful games and exercises (507. 508).--II. THE ARTIST'S STUDIO.--INSTRUMENTS AND HELPS FOR THE APPLICATION OF PERSPECTIVE.--ON JUDGING OF A PICTURE.--On the size of the studio (509).--On the construction of windows (510--512).--On the best light for painting (513--520).--On various helps in preparing a picture (521--530).--On the management of works (531. 532).--On the limitations of painting (533--535).--On the choice of a position (536. 537).--The apparent size of figures in a picture (538. 539).--The right position of the artist, when painting and of the spectator (540--547).--III. THE PRACTICAL METHODS OF LIGHT AND SHADE AND AERIAL PERSPECTIVE.--Gradations of light and shade (548).--On the choice of light for a picture (549--554).--The distribution of light and shade (555--559).--The juxtaposition of light and shade (560. 561).--On the lighting of the background (562--565).--On the lighting of white objects (566).--The methods of aerial perspective (567--570).--IV. OF PORTRAIT AND FIGURE PAINTING.--Of sketching figures and portraits (571. 572).--The position of the head (573).--Of the light on the face (574--576).--General suggestions for historical pictures (577--581).--How to represent the differences of age and sex (582. 583).--Of representing the emotions (584).--Of representing imaginary animals (585).--The selection of forms (586--591).--How to pose figures (592).--Of appropriate gestures (593--600).--V. SUGGESTIONS FOR COMPOSITIONS.--Of painting battle-pieces (601--603).--Of depicting night-scenes (604).--Of depicting a tempest (605. 606).--Of representing the deluge (607--609).--Of depicting natural phenomena (610. 611).--VI. THE ARTIST'S MATERIALS.--Of chalk and paper (612--617).--On the preparation and use of colours (618--627).--Of preparing the panel (628).--The preparation of oils (629--634).--On varnishes (635-- 637).--On chemical _materials (638--650).--VII. PHILOSOPHY AND HISTORY OF THE ART OF PAINTING.--The relation of art and nature (651. 652).--Painting is superior to poetry (653. 654).--Painting is superior to sculpture (655. 656).--Aphorisms (657--659).--On the history of painting (660. 661).--The painter's scope (662).
+I. MORAL PRECEPTS FOR THE STUDENT OF PAINTING.--How to ascertain the dispositions for an artistic career (482).--The course of instruction for an artist (483--485).--The study of the antique (486. 487).--The necessity of anatomical knowledge (488. 489).--How to acquire practice (490).--Industry and thoroughness the first conditions (491--493.)--The artist's private life and choice of company (493. 494).--The distribution of time for studying (495-- 497).--On the productive power of minor artists (498--501).--A caution against one-sided study (502).--How to acquire universality (503--506).--Useful games and exercises (507. 508).--II. THE
+ARTIST'S STUDIO.--INSTRUMENTS AND HELPS FOR THE APPLICATION OF
+PERSPECTIVE.--ON JUDGING OF A PICTURE.--On the size of the studio (509).--On the construction of windows (510--512).--On the best light for painting (513--520).--On various helps in preparing a picture (521--530).--On the management of works (531. 532).--On the limitations of painting (533--535).--On the choice of a position (536. 537).--The apparent size of figures in a picture (538. 539).--The right position of the artist, when painting and of the spectator (540--547).--III. THE PRACTICAL METHODS OF LIGHT AND SHADE AND AERIAL PERSPECTIVE.--Gradations of light and shade (548).--On the choice of light for a picture (549--554).--The distribution of light and shade (555--559).--The juxtaposition of light and shade (560. 561).--On the lighting of the background (562--565).--On the lighting of white objects (566).--The methods of aerial perspective (567--570).--IV. OF PORTRAIT AND FIGURE PAINTING.--Of sketching figures and portraits (571. 572).--The position of the head
+(573).--Of the light on the face (574--576).--General suggestions for historical pictures (577--581).--How to represent the differences of age and sex (582. 583).--Of representing the emotions (584).--Of representing imaginary animals (585).--The selection of forms (586--591).--How to pose figures (592).--Of appropriate gestures (593--600).--V. SUGGESTIONS FOR COMPOSITIONS.--Of painting battle-pieces (601--603).--Of depicting night-scenes (604).--Of depicting a tempest (605. 606).--Of representing the deluge
+(607--609).--Of depicting natural phenomena (610. 611).--VI. THE ARTIST'S MATERIALS.--Of chalk and paper (612--617).--On the preparation and use of colours (618--627).--Of preparing the panel (628).--The preparation of oils (629--634).--On varnishes (635-- 637).--On chemical _materials (638--650).--VII. PHILOSOPHY AND
+HISTORY OF THE ART OF PAINTING.--The relation of art and nature (651. 652).--Painting is superior to poetry (653. 654).--Painting is superior to sculpture (655. 656).--Aphorisms (657--659).--On the history of painting (660. 661).--The painter's scope (662).
 
 X.
 
 STUDIES AND SKETCHES FOR PICTURES AND DECORATIONS
 
-On pictures of the Madonna (663).--Bernardo di Bandino's portrait (664).--Notes on the Last Supper (665--668).--On the battle of Anghiari (669).--Allegorical representations referring to the duke of Milan (670--673).--Allegorical representations (674--678).--Arrangement of a picture (679).--List of drawings (680).--Mottoes and Emblems (681--702).
+On pictures of the Madonna (663).--Bernardo di Bandino's portrait (664).--Notes on the Last Supper (665--668).--On the battle of
+Anghiari (669).--Allegorical representations referring to the duke of Milan (670--673).--Allegorical representations
+(674--678).--Arrangement of a picture (679).--List of drawings
+(680).--Mottoes and Emblems (681--702).
 
 The author's intention to publish his MSS.
 
@@ -132,7 +172,8 @@ The author's intention to publish his MSS.
 
 How by a certain machine many may stay some time under water. And how and wherefore I do not describe my method of remaining under water and how long I can remain without eating. And I do not publish nor divulge these, by reason of the evil nature of men, who would use them for assassinations at the bottom of the sea by destroying ships, and sinking them, together with the men in them. Nevertheless I will impart others, which are not dangerous because the mouth of the tube through which you breathe is above the water, supported on air sacks or cork.
 
-[Footnote: The leaf on which this passage is written, is headed with the words _Casi_ 39, and most of these cases begin with the word '_Come_', like the two here given, which are the 26th and 27th. 7. _Sughero_. In the Codex Antlanticus 377a; 1170a there is a sketch, drawn with the pen, representing a man with a tube in his mouth, and at the farther end of the tube a disk. By the tube the word '_Channa_' is written, and by the disk the word '_sughero_'.]
+[Footnote: The leaf on which this passage is written, is headed with the words _Casi_ 39, and most of these cases begin with the word '_Come_', like the two here given, which are the 26th and 27th. 7. _Sughero_. In the Codex Antlanticus 377a; 1170a there is a sketch, drawn with the pen, representing a man with a tube in his mouth, and at the farther end of the tube a disk. By the tube the word
+'_Channa_' is written, and by the disk the word '_sughero_'.]
 
 The preparation of the MSS. for publication.
 
@@ -155,7 +196,8 @@ The disorder in the MSS.
 Begun at Florence, in the house of Piero di Braccio Martelli, on the 22nd day of March 1508. And this is to be a collection without order, taken from many papers which I have copied here, hoping to arrange them later each in its place, according to the subjects of which they may treat. But I believe that before I am at the end of this [task] I shall have to repeat the same things several times; for which, O reader! do not blame me, for the subjects are many and memory cannot retain them [all] and say: 'I will not write this because I wrote it before.' And if I wished to avoid falling into this fault, it would be necessary in every case when I wanted to copy [a passage] that, not to repeat myself, I should read over all that had gone before; and all the more since the intervals are long between one time of writing and the next.
 
 [Footnote: 1. In the history of Florence in the early part of the XVIth century _Piero di Braccio Martelli_ is frequently mentioned as _Commissario della Signoria_. He was famous for his learning and at his death left four books on Mathematics ready for the press; comp.
-LITTA, _Famiglie celebri Italiane_, _Famiglia Martelli di Firenze_.--In the Official Catalogue of MSS. in the Brit. Mus., New Series Vol. I., where this passage is printed, _Barto_ has been wrongly given for Braccio.
+LITTA, _Famiglie celebri Italiane_, _Famiglia Martelli di
+Firenze_.--In the Official Catalogue of MSS. in the Brit. Mus., New Series Vol. I., where this passage is printed, _Barto_ has been wrongly given for Braccio.
 
 2. _addi 22 di marzo 1508_. The Christian era was computed in
 Florence at that time from the Incarnation (Lady day, March 25th).
@@ -194,7 +236,8 @@ Seeing that I can find no subject specially useful or pleasing--since the men wh
 
 INTRODUCTION.
 
-I know that many will call this useless work [Footnote: 3. questa essere opera inutile. By opera we must here understand libro di pittura and particularly the treatise on Perspective.]; and they will be those of whom Demetrius [Footnote: 4. Demetrio. "With regard to the passage attributed to Demetrius", Dr. H. MÜLLER STRÜBING writes, "I know not what to make of it. It is certainly not Demetrius Phalereus that is meant and it can hardly be Demetrius Poliorcetes. Who then can it be--for the name is a very common one?
+I know that many will call this useless work [Footnote: 3. questa essere opera inutile. By opera we must here understand libro di pittura and particularly the treatise on Perspective.]; and they will be those of whom Demetrius [Footnote: 4. Demetrio. "With regard to the passage attributed to Demetrius", Dr. H. MÜLLER STRÜBING writes, "I know not what to make of it. It is certainly not
+Demetrius Phalereus that is meant and it can hardly be Demetrius Poliorcetes. Who then can it be--for the name is a very common one?
 It may be a clerical error for Demades and the maxim is quite in the spirit of his writings I have not however been able to find any corresponding passage either in the 'Fragments' (C. MULLER, _Orat.
 Att._, II. 441) nor in the Supplements collected by DIETZ (_Rhein.
 Mus._, vol. 29, p. 108)."
@@ -206,10 +249,14 @@ For so much more worthy as the soul is than the body, so much more noble are the
 
 INTRODUCTION.
 
-I am fully concious that, not being a literary man, certain presumptuous persons will think that they may reasonably blame me; alleging that I am not a man of letters. Foolish folks! do they not know that I might retort as Marius did to the Roman Patricians [Footnote 21: _Come Mario disse ai patriti Romani_. "I am unable to find the words here attributed by Leonardo to Marius, either in Plutarch's Life of Marius or in the Apophthegmata (_Moralia_, p.202). Nor do they occur in the writings of Valerius Maximus (who frequently mentions Marius) nor in Velleius Paterculus (II, 11 to 43), Dio Cassius, Aulus Gellius, or Macrobius. Professor E.
-MENDELSON of Dorpat, the editor of Herodian, assures me that no such passage is the found in that author" (communication from Dr. MULLER STRUBING). Leonardo evidently meant to allude to some well known incident in Roman history and the mention of Marius is the result probably of some confusion. We may perhaps read, for Marius, Menenius Agrippa, though in that case it is true we must alter Patriti to Plebei. The change is a serious one. but it would render the passage perfectly clear.] by saying: That they, who deck themselves out in the labours of others will not allow me my own.
+I am fully concious that, not being a literary man, certain presumptuous persons will think that they may reasonably blame me; alleging that I am not a man of letters. Foolish folks! do they not know that I might retort as Marius did to the Roman Patricians
+[Footnote 21: _Come Mario disse ai patriti Romani_. "I am unable to find the words here attributed by Leonardo to Marius, either in Plutarch's Life of Marius or in the Apophthegmata (_Moralia_, p.202). Nor do they occur in the writings of Valerius Maximus (who frequently mentions Marius) nor in Velleius Paterculus (II, 11 to 43), Dio Cassius, Aulus Gellius, or Macrobius. Professor E.
+MENDELSON of Dorpat, the editor of Herodian, assures me that no such passage is the found in that author" (communication from Dr. MULLER STRUBING). Leonardo evidently meant to allude to some well known incident in Roman history and the mention of Marius is the result probably of some confusion. We may perhaps read, for Marius,
+Menenius Agrippa, though in that case it is true we must alter
+Patriti to Plebei. The change is a serious one. but it would render the passage perfectly clear.] by saying: That they, who deck themselves out in the labours of others will not allow me my own.
 They will say that I, having no literary skill, cannot properly express that which I desire to treat of [Footnote 26: _le mie cose .... che d'altra parola_. This can hardly be reconciled with Mons.
-RAVAISSON'S estimate of L. da Vinci's learning. "_Leonard de Vinci etait un admirateur et un disciple des anciens, aussi bien dans l'art que dans la science et il tenait a passer pour tel meme aux yeux de la posterite._" _Gaz. des Beaux arts. Oct. 1877.]; but they do not know that my subjects are to be dealt with by experience rather than by words [Footnote 28: See Footnote 26]; and [experience] has been the mistress of those who wrote well. And so, as mistress, I will cite her in all cases.
+RAVAISSON'S estimate of L. da Vinci's learning. "_Leonard de Vinci etait un admirateur et un disciple des anciens, aussi bien dans l'art que dans la science et il tenait a passer pour tel meme aux yeux de la posterite._" _Gaz. des Beaux arts. Oct. 1877.]; but they do not know that my subjects are to be dealt with by experience rather than by words [Footnote 28: See Footnote 26]; and
+[experience] has been the mistress of those who wrote well. And so, as mistress, I will cite her in all cases.
 
 11.
 
@@ -225,7 +272,8 @@ Many will think they may reasonably blame me by alleging that my proofs are oppo
 
 13.
 
-Among all the studies of natural causes and reasons Light chiefly delights the beholder; and among the great features of Mathematics the certainty of its demonstrations is what preeminently (tends to) elevate the mind of the investigator. Perspective, therefore, must be preferred to all the discourses and systems of human learning. In this branch [of science] the beam of light is explained on those methods of demonstration which form the glory not so much of Mathematics as of Physics and are graced with the flowers of both [Footnote: 5. Such of Leonardo's notes on Optics or on Perspective as bear exclusively on Mathematics or Physics could not be included in the arrangement of the _libro di pittura_ which is here presented to the reader. They are however but few.]. But its axioms being laid down at great length, I shall abridge them to a conclusive brevity, arranging them on the method both of their natural order and of mathematical demonstration; sometimes by deduction of the effects from the causes, and sometimes arguing the causes from the effects; adding also to my own conclusions some which, though not included in them, may nevertheless be inferred from them. Thus, if the Lord--who is the light of all things--vouchsafe to enlighten me, I will treat of Light; wherefore I will divide the present work into 3 Parts [Footnote: 10. In the middle ages--for instance, by ROGER BACON, by VITELLONE, with whose works Leonardo was certainly familiar, and by all the writers of the Renaissance Perspective and Optics were not regarded as distinct sciences. Perspective, indeed, is in its widest application the science of seeing. Although to Leonardo the two sciences were clearly separate, it is not so as to their names; thus we find axioms in Optics under the heading Perspective. According to this arrangement of the materials for the theoretical portion of the _libro di pittura_ propositions in Perspective and in Optics stand side by side or occur alternately. Although this particular chapter deals only with Optics, it is not improbable that the words _partirò la presente opera in 3 parti_ may refer to the same division into three sections which is spoken of in chapters 14 to 17.].
+Among all the studies of natural causes and reasons Light chiefly delights the beholder; and among the great features of Mathematics the certainty of its demonstrations is what preeminently (tends to) elevate the mind of the investigator. Perspective, therefore, must be preferred to all the discourses and systems of human learning. In this branch [of science] the beam of light is explained on those methods of demonstration which form the glory not so much of
+Mathematics as of Physics and are graced with the flowers of both [Footnote: 5. Such of Leonardo's notes on Optics or on Perspective as bear exclusively on Mathematics or Physics could not be included in the arrangement of the _libro di pittura_ which is here presented to the reader. They are however but few.]. But its axioms being laid down at great length, I shall abridge them to a conclusive brevity, arranging them on the method both of their natural order and of mathematical demonstration; sometimes by deduction of the effects from the causes, and sometimes arguing the causes from the effects; adding also to my own conclusions some which, though not included in them, may nevertheless be inferred from them. Thus, if the Lord--who is the light of all things--vouchsafe to enlighten me, I will treat of Light; wherefore I will divide the present work into 3 Parts [Footnote: 10. In the middle ages--for instance, by ROGER BACON, by VITELLONE, with whose works Leonardo was certainly familiar, and by all the writers of the Renaissance Perspective and Optics were not regarded as distinct sciences. Perspective, indeed, is in its widest application the science of seeing. Although to Leonardo the two sciences were clearly separate, it is not so as to their names; thus we find axioms in Optics under the heading Perspective. According to this arrangement of the materials for the theoretical portion of the _libro di pittura_ propositions in Perspective and in Optics stand side by side or occur alternately. Although this particular chapter deals only with Optics, it is not improbable that the words _partirò la presente opera in 3 parti_ may refer to the same division into three sections which is spoken of in chapters 14 to 17.].
 
 The plan of the book on Painting (14--17).
 
@@ -261,7 +309,8 @@ ON THE SECTIONS OF [THE BOOK ON] PAINTING.
 The first thing in painting is that the objects it represents should appear in relief, and that the grounds surrounding them at different distances shall appear within the vertical plane of the foreground of the picture by means of the 3 branches of Perspective, which are: the diminution in the distinctness of the forms of the objects, the diminution in their magnitude; and the diminution in their colour.
 And of these 3 classes of Perspective the first results from [the structure of] the eye, while the other two are caused by the atmosphere which intervenes between the eye and the objects seen by it. The second essential in painting is appropriate action and a due variety in the figures, so that the men may not all look like brothers, &c.
 
-[Footnote: This and the two foregoing chapters must have been written in 1513 to 1516. They undoubtedly indicate the scheme which Leonardo wished to carry out in arranging his researches on Perspective as applied to Painting. This is important because it is an evidence against the supposition of H. LUDWIG and others, that Leonardo had collected his principles of Perspective in one book so early as before 1500; a Book which, according to the hypothesis, must have been lost at a very early period, or destroyed possibly, by the French (!) in 1500 (see H. LUDWIG. L. da Vinci: _Das Buch van der Malerei_. Vienna 1882 III, 7 and 8).]
+[Footnote: This and the two foregoing chapters must have been written in 1513 to 1516. They undoubtedly indicate the scheme which Leonardo wished to carry out in arranging his researches on
+Perspective as applied to Painting. This is important because it is an evidence against the supposition of H. LUDWIG and others, that Leonardo had collected his principles of Perspective in one book so early as before 1500; a Book which, according to the hypothesis, must have been lost at a very early period, or destroyed possibly, by the French (!) in 1500 (see H. LUDWIG. L. da Vinci: _Das Buch van der Malerei_. Vienna 1882 III, 7 and 8).]
 
 The use of the book on Painting.
 
@@ -303,7 +352,8 @@ In so small a space it can be reproduced and rearranged in its whole expanse. De
 
 OF THE 10 ATTRIBUTES OF THE EYE, ALL CONCERNED IN PAINTING.
 
-Painting is concerned with all the 10 attributes of sight; which are:--Darkness, Light, Solidity and Colour, Form and Position, Distance and Propinquity, Motion and Rest. This little work of mine will be a tissue [of the studies] of these attributes, reminding the painter of the rules and methods by which he should use his art to imitate all the works of Nature which adorn the world.
+Painting is concerned with all the 10 attributes of sight; which are:--Darkness, Light, Solidity and Colour, Form and Position,
+Distance and Propinquity, Motion and Rest. This little work of mine will be a tissue [of the studies] of these attributes, reminding the painter of the rules and methods by which he should use his art to imitate all the works of Nature which adorn the world.
 
 24.
 
@@ -699,7 +749,8 @@ All the images of objects which pass through a window [glass pane] from the free
 
 THE PRINCIPLE ON WHICH THE IMAGES OF BODIES PASS IN BETWEEN THE MARGINS OF THE OPENINGS BY WHICH THEY ENTER.
 
-What difference is there in the way in which images pass through narrow openings and through large openings, or in those which pass by the sides of shaded bodies? By moving the edges of the opening through which the images are admitted, the images of immovable objects are made to move. And this happens, as is shown in the 9th which demonstrates: [Footnote 11: _per la 9a che dicie_. When Leonardo refers thus to a number it serves to indicate marginal diagrams; this can in some instances be distinctly proved. The ninth sketch on the page W. L. 145 b corresponds to the middle sketch of the three reproduced.] the images of any object are all everywhere, and all in each part of the surrounding air. It follows that if one of the edges of the hole by which the images are admitted to a dark chamber is moved it cuts off those rays of the image that were in contact with it and gets nearer to other rays which previously were remote from it &c.
+What difference is there in the way in which images pass through narrow openings and through large openings, or in those which pass by the sides of shaded bodies? By moving the edges of the opening through which the images are admitted, the images of immovable objects are made to move. And this happens, as is shown in the 9th which demonstrates: [Footnote 11: _per la 9a che dicie_. When
+Leonardo refers thus to a number it serves to indicate marginal diagrams; this can in some instances be distinctly proved. The ninth sketch on the page W. L. 145 b corresponds to the middle sketch of the three reproduced.] the images of any object are all everywhere, and all in each part of the surrounding air. It follows that if one of the edges of the hole by which the images are admitted to a dark chamber is moved it cuts off those rays of the image that were in contact with it and gets nearer to other rays which previously were remote from it &c.
 
 OF THE MOVEMENT OF THE EDGE AT THE RIGHT OR LEFT, OR THE UPPER, OR LOWER EDGE.
 
@@ -825,7 +876,8 @@ No surface can be seen exactly as it is, if the eye that sees it is not equally 
 
 92.
 
-WHY WHEN AN OBJECT IS PLACED CLOSE TO THE EYE ITS EDGES ARE INDISTINCT.
+WHY WHEN AN OBJECT IS PLACED CLOSE TO THE EYE ITS EDGES ARE
+INDISTINCT.
 
 When an object opposite the eye is brought too close to it, its edges must become too confused to be distinguished; as it happens with objects close to a light, which cast a large and indistinct shadow, so is it with an eye which estimates objects opposite to it; in all cases of linear perspective, the eye acts in the same way as the light. And the reason is that the eye has one leading line (of vision) which dilates with distance and embraces with true discernment large objects at a distance as well as small ones that are close. But since the eye sends out a multitude of lines which surround this chief central one and since these which are farthest from the centre in this cone of lines are less able to discern with accuracy, it follows that an object brought close to the eye is not at a due distance, but is too near for the central line to be able to discern the outlines of the object. So the edges fall within the lines of weaker discerning power, and these are to the function of the eye like dogs in the chase which can put up the game but cannot take it. Thus these cannot take in the objects, but induce the central line of sight to turn upon them, when they have put them up.
 Hence the objects which are seen with these lines of sight have confused outlines.
@@ -890,7 +942,8 @@ OF LINEAR PERSPECTIVE.
 
 Linear Perspective deals with the action of the lines of sight, in proving by measurement how much smaller is a second object than the first, and how much the third is smaller than the second; and so on by degrees to the end of things visible. I find by experience that if a second object is as far beyond the first as the first is from the eye, although they are of the same size, the second will seem half the size of the first and if the third object is of the same size as the 2nd, and the 3rd is as far beyond the second as the 2nd from the first, it will appear of half the size of the second; and so on by degrees, at equal distances, the next farthest will be half the size of the former object. So long as the space does not exceed the length of 20 braccia. But, beyond 20 braccia figures of equal size will lose 2/4 and at 40 braccia they will lose 9/10, and 19/20 at 60 braccia, and so on diminishing by degrees. This is if the picture plane is distant from you twice your own height. If it is only as far off as your own height, there will be a great difference between the first braccia and the second.
 
-[Footnote: This chapter is included in DUFRESNE'S and MANZI'S editions of the Treatise on Painting. H. LUDWIG, in his commentary, calls this chapter "_eines der wichtigsten im ganzen Tractat_", but at the same time he asserts that its substance has been so completely disfigured in the best MS. copies that we ought not to regard Leonardo as responsible for it. However, in the case of this chapter, the old MS. copies agree with the original as it is reproduced above. From the chapters given later in this edition, which were written at a subsequent date, it would appear that Leonardo corrected himself on these points.]
+[Footnote: This chapter is included in DUFRESNE'S and MANZI'S editions of the Treatise on Painting. H. LUDWIG, in his commentary, calls this chapter "_eines der wichtigsten im ganzen Tractat_", but at the same time he asserts that its substance has been so completely disfigured in the best MS. copies that we ought not to regard Leonardo as responsible for it. However, in the case of this chapter, the old MS. copies agree with the original as it is reproduced above. From the chapters given later in this edition, which were written at a subsequent date, it would appear that
+Leonardo corrected himself on these points.]
 
 100.
 
@@ -976,7 +1029,8 @@ _Linear Perspective cannot be immediately followed by either the_ "prospettiva d
 _We have various plans suggested by Leonardo for the arrangement of the mass of materials treating of this subject. Among these I have given the preference to a scheme propounded in No._ III, _because, in all probability, we have here a final and definite purpose expressed. Several authors have expressed it as their opinion that the Paris Manuscript_ C _is a complete and finished treatise on Light and Shade. Certainly, the Principles of Light and Shade form by far the larger portion of this MS. which consists of two separate parts; still, the materials are far from being finally arranged. It is also evident that he here investigates the subject from the point of view of the Physicist rather than from that of the Painter._
 
 _The plan of a scheme of arrangement suggested in No._ III _and adopted by me has been strictly adhered to for the first four Books.
-For the three last, however, few materials have come down to us; and it must be admitted that these three Books would find a far more appropriate place in a work on Physics than in a treatise on Painting. For this reason I have collected in Book V all the chapters on Reflections, and in Book VI I have put together and arranged all the sections of MS._ C _that belong to the book on Painting, so far as they relate to Light and Shade, while the sections of the same MS. which treat of the_ "Prospettiva de' perdimenti" _have, of course, been excluded from the series on Light and Shade._
+For the three last, however, few materials have come down to us; and it must be admitted that these three Books would find a far more appropriate place in a work on Physics than in a treatise on
+Painting. For this reason I have collected in Book V all the chapters on Reflections, and in Book VI I have put together and arranged all the sections of MS._ C _that belong to the book on Painting, so far as they relate to Light and Shade, while the sections of the same MS. which treat of the_ "Prospettiva de' perdimenti" _have, of course, been excluded from the series on Light and Shade._
 
 [Footnote III: This text has already been published with some slight variations in Dozio's pamphlet _Degli scritti e disegni di Leonardo da Vinci_, Milan 1871, pp. 30--31. Dozio did not transcribe it from the original MS. which seems to have remained unknown to him, but from an old copy (MS. H. 227 in the Ambrosian Library).]
 
@@ -996,7 +1050,8 @@ INTRODUCTION.
 
 [Having already treated of the nature of shadows and the way in which they are cast [Footnote 2: _Avendo io tractato._--We may suppose that he here refers to some particular MS., possibly Paris C.], I will now consider the places on which they fall; and their curvature, obliquity, flatness or, in short, any character I may be able to detect in them.]
 
-Shadow is the obstruction of light. Shadows appear to me to be of supreme importance in perspective, because, without them opaque and solid bodies will be ill defined; that which is contained within their outlines and their boundaries themselves will be ill-understood unless they are shown against a background of a different tone from themselves. And therefore in my first proposition concerning shadow I state that every opaque body is surrounded and its whole surface enveloped in shadow and light. And on this proposition I build up the first Book. Besides this, shadows have in themselves various degrees of darkness, because they are caused by the absence of a variable amount of the luminous rays; and these I call Primary shadows because they are the first, and inseparable from the object to which they belong. And on this I will found my second Book. From these primary shadows there result certain shaded rays which are diffused through the atmosphere and these vary in character according to that of the primary shadows whence they are derived. I shall therefore call these shadows Derived shadows because they are produced by other shadows; and the third Book will treat of these. Again these derived shadows, where they are intercepted by various objects, produce effects as various as the places where they are cast and of this I will treat in the fourth Book. And since all round the derived shadows, where the derived shadows are intercepted, there is always a space where the light falls and by reflected dispersion is thrown back towards its cause, it meets the original shadow and mingles with it and modifies it somewhat in its nature; and on this I will compose my fifth Book.
+Shadow is the obstruction of light. Shadows appear to me to be of supreme importance in perspective, because, without them opaque and solid bodies will be ill defined; that which is contained within their outlines and their boundaries themselves will be ill-understood unless they are shown against a background of a different tone from themselves. And therefore in my first proposition concerning shadow I state that every opaque body is surrounded and its whole surface enveloped in shadow and light. And on this proposition I build up the first Book. Besides this, shadows have in themselves various degrees of darkness, because they are caused by the absence of a variable amount of the luminous rays; and these I call Primary shadows because they are the first, and inseparable from the object to which they belong. And on this I will found my second Book. From these primary shadows there result certain shaded rays which are diffused through the atmosphere and these vary in character according to that of the primary shadows whence they are derived. I shall therefore call these shadows
+Derived shadows because they are produced by other shadows; and the third Book will treat of these. Again these derived shadows, where they are intercepted by various objects, produce effects as various as the places where they are cast and of this I will treat in the fourth Book. And since all round the derived shadows, where the derived shadows are intercepted, there is always a space where the light falls and by reflected dispersion is thrown back towards its cause, it meets the original shadow and mingles with it and modifies it somewhat in its nature; and on this I will compose my fifth Book.
 Besides this, in the sixth Book I will investigate the many and various diversities of reflections resulting from these rays which will modify the original [shadow] by [imparting] some of the various colours from the different objects whence these reflected rays are derived. Again, the seventh Book will treat of the various distances that may exist between the spot where the reflected rays fall and that where they originate, and the various shades of colour which they will acquire in falling on opaque bodies.
 
 Different principles and plans of treatment (112--116).
@@ -1134,7 +1189,8 @@ The reason by which we know that a light radiates from a single centre is this: 
 
 Why, when you estimate the direction of an object with two sights the nearer appears confused. I say that the eye projects an infinite number of lines which mingle or join those reaching it which come to it from the object looked at. And it is only the central and sensible line that can discern and discriminate colours and objects; all the others are false and illusory. And if you place 2 objects at half an arm's length apart if the nearer of the two is close to the eye its form will remain far more confused than that of the second; the reason is that the first is overcome by a greater number of false lines than the second and so is rendered vague.
 
-Light acts in the same manner, for in the effects of its lines (=rays), and particularly in perspective, it much resembles the eye; and its central rays are what cast the true shadow. When the object in front of it is too quickly overcome with dim rays it will cast a broad and disproportionate shadow, ill defined; but when the object which is to cast the shadow and cuts off the rays near to the place where the shadow falls, then the shadow is distinct; and the more so in proportion as the light is far off, because at a long distance the central ray is less overcome by false rays; because the lines from the eye and the solar and other luminous rays passing through the atmosphere are obliged to travel in straight lines. Unless they are deflected by a denser or rarer air, when they will be bent at some point, but so long as the air is free from grossness or moisture they will preserve their direct course, always carrying the image of the object that intercepts them back to their point of origin. And if this is the eye, the intercepting object will be seen by its colour, as well as by form and size. But if the intercepting plane has in it some small perforation opening into a darker chamber--not darker in colour, but by absence of light--you will see the rays enter through this hole and transmitting to the plane beyond all the details of the object they proceed from both as to colour and form; only every thing will be upside down. But the size [of the image] where the lines are reconstructed will be in proportion to the relative distance of the aperture from the plane on which the lines fall [on one hand] and from their origin [on the other]. There they intersect and form 2 pyramids with their point meeting [a common apex] and their bases opposite. Let _a b_ be the point of origin of the lines, _d e_ the first plane, and _c_ the aperture with the intersection of the lines; _f g_ is the inner plane. You will find that _a_ falls upon the inner plane below at _g_, and _b_ which is below will go up to the spot _f_; it will be quite evident to experimenters that every luminous body has in itself a core or centre, from which and to which all the lines radiate which are sent forth by the surface of the luminous body and reflected back to it; or which, having been thrown out and not intercepted, are dispersed in the air.
+Light acts in the same manner, for in the effects of its lines
+(=rays), and particularly in perspective, it much resembles the eye; and its central rays are what cast the true shadow. When the object in front of it is too quickly overcome with dim rays it will cast a broad and disproportionate shadow, ill defined; but when the object which is to cast the shadow and cuts off the rays near to the place where the shadow falls, then the shadow is distinct; and the more so in proportion as the light is far off, because at a long distance the central ray is less overcome by false rays; because the lines from the eye and the solar and other luminous rays passing through the atmosphere are obliged to travel in straight lines. Unless they are deflected by a denser or rarer air, when they will be bent at some point, but so long as the air is free from grossness or moisture they will preserve their direct course, always carrying the image of the object that intercepts them back to their point of origin. And if this is the eye, the intercepting object will be seen by its colour, as well as by form and size. But if the intercepting plane has in it some small perforation opening into a darker chamber--not darker in colour, but by absence of light--you will see the rays enter through this hole and transmitting to the plane beyond all the details of the object they proceed from both as to colour and form; only every thing will be upside down. But the size [of the image] where the lines are reconstructed will be in proportion to the relative distance of the aperture from the plane on which the lines fall [on one hand] and from their origin [on the other]. There they intersect and form 2 pyramids with their point meeting [a common apex] and their bases opposite. Let _a b_ be the point of origin of the lines, _d e_ the first plane, and _c_ the aperture with the intersection of the lines; _f g_ is the inner plane. You will find that _a_ falls upon the inner plane below at _g_, and _b_ which is below will go up to the spot _f_; it will be quite evident to experimenters that every luminous body has in itself a core or centre, from which and to which all the lines radiate which are sent forth by the surface of the luminous body and reflected back to it; or which, having been thrown out and not intercepted, are dispersed in the air.
 
 131.
 
@@ -1452,7 +1508,8 @@ When the light of the atmosphere is restricted [by an opening] and illuminates b
 
 These bodies standing apart in a room lighted by a single window will have derivative shadows more or less short according as they are more or less opposite to the window. Among the shadows cast by bodies of equal mass but at unequal distances from the opening by which they are illuminated, that shadow will be the longest of the body which is least in the light. And in proportion as one body is better illuminated than another its shadow will be shorter than another. The proportion _n m_ and _e v k_ bear to _r t_ and _v x_ corresponds with that of the shadow _x_ to 4 and _y_.
 
-The reason why those bodies which are placed most in front of the middle of the window throw shorter shadows than those obliquely situated is:--That the window appears in its proper form and to the obliquely placed ones it appears foreshortened; to those in the middle, the window shows its full size, to the oblique ones it appears smaller; the one in the middle faces the whole hemisphere that is _e f_ and those on the side have only a strip; that is _q r_ faces _a b_; and _m n_ faces _c d_; the body in the middle having a larger quantity of light than those at the sides is lighted from a point much below its centre, and thus the shadow is shorter. And the pyramid _g_ 4 goes into _l y_ exactly as often as _a b_ goes into _e f_. The axis of every derivative shadow passes through 6 1/2 [Footnote 31: _passa per_ 6 1/2 (passes through 6 1/2). The meaning of these words is probably this: Each of the three axes of the derived shadow intersects the centre (_mezzo_) of the primary shadow (_ombra originale_) and, by prolongation upwards crosses six lines.
+The reason why those bodies which are placed most in front of the middle of the window throw shorter shadows than those obliquely situated is:--That the window appears in its proper form and to the obliquely placed ones it appears foreshortened; to those in the middle, the window shows its full size, to the oblique ones it appears smaller; the one in the middle faces the whole hemisphere that is _e f_ and those on the side have only a strip; that is _q r_ faces _a b_; and _m n_ faces _c d_; the body in the middle having a larger quantity of light than those at the sides is lighted from a point much below its centre, and thus the shadow is shorter. And the pyramid _g_ 4 goes into _l y_ exactly as often as _a b_ goes into _e f_. The axis of every derivative shadow passes through 6 1/2
+[Footnote 31: _passa per_ 6 1/2 (passes through 6 1/2). The meaning of these words is probably this: Each of the three axes of the derived shadow intersects the centre (_mezzo_) of the primary shadow (_ombra originale_) and, by prolongation upwards crosses six lines.
 
 This is self evident only in the middle diagram; but it is equally true of the side figures if we conceive of the lines 4 _f_, _x n v m_, _y l k v_, and 4 _e_, as prolonged beyond the semicircle of the horizon.] and is in a straight line with the centre of the primary shadow, with the centre of the body casting it and of the derivative light and with the centre of the window and, finally, with the centre of that portion of the source of light which is the celestial hemisphere, _y h_ is the centre of the derived shade, _l h_ of the primary shadow, _l_ of the body throwing it, _l k_ of the derived light, _v_ is the centre of the window, _e_ is the final centre of the original light afforded by that portion of the hemisphere of the sky which illuminates the solid body.
 
@@ -1551,7 +1608,8 @@ The next less deep shadow is the derived shadow _e f n_; and in this the shadow 
 
 This is uniform in natural tone because it is lighted throughout by one only of the two luminous bodies [10]. But it varies with the conditions of shadow, inasmuch as the farther it is away from the light the less it is illuminated by it [13].
 
-The third degree of depth is the middle shadow [Footnote 15: We gather from what follows that _q g r_ here means _ombra media_ (the middle shadow).]. But this is not uniform in natural tone; because the nearer it gets to the simple derived shadow the deeper it is [Footnote 18: Compare lines 10-13], and it is the uniformly gradual diminution by increase of distance which is what modifies it [Footnote 20: See Footnote 18]: that is to say the depth of a shadow increases in proportion to the distance from the two lights.
+The third degree of depth is the middle shadow [Footnote 15: We gather from what follows that _q g r_ here means _ombra media_ (the middle shadow).]. But this is not uniform in natural tone; because the nearer it gets to the simple derived shadow the deeper it is [Footnote 18: Compare lines 10-13], and it is the uniformly gradual diminution by increase of distance which is what modifies it
+[Footnote 20: See Footnote 18]: that is to say the depth of a shadow increases in proportion to the distance from the two lights.
 
 The fourth is the shadow _k r s_ and this is all the darker in natural tone in proportion as it is nearer to _k s_, because it gets less of the light _a o_, but by the accident [of distance] it is rendered less deep, because it is nearer to the light _c d_, and thus is always exposed to both lights.
 
@@ -1648,7 +1706,8 @@ WHY A SHADOW LARGER THAN THE BODY THAT PRODUCES IT BECOMES OUT OF PROPORTION.
 
 The disproportion of a shadow which is larger than the body producing it, results from the light being smaller than the body, so that it cannot be at an equal distance from the edges of the body [Footnote 11: H. LUDWIG in his edition of the old copies, in the Vatican library--in which this chapter is included under Nos. 612, 613 and 614 alters this passage as follows: _quella parte ch'e piu propinqua piu cresce che le distanti_, although the Vatican copy agrees with the original MS. in having _distante_ in the former and _propinque_ in the latter place. This supposed amendment seems to me to invert the facts. Supposing for instance, that on Pl. XXXI No. 3. _f_ is the spot where the light is that illuminates the figure there represented, and that the line behind the figure represents a wall on which the shadow of the figure is thrown. It is evident, that in that case the nearest portion, in this case the under part of the thigh, is very little magnified in the shadow, and the remoter parts, for instance the head, are more magnified.]; and the portions which are most remote are made larger than the nearer portions for this reason [Footnote 12: See Footnote 11].
 
-WHY A SHADOW WHICH IS LARGER THAN THE BODY CAUSING IT HAS ILL-DEFINED OUTLINES.
+WHY A SHADOW WHICH IS LARGER THAN THE BODY CAUSING IT HAS
+ILL-DEFINED OUTLINES.
 
 The atmosphere which surrounds a light is almost like light itself for brightness and colour; but the farther off it is the more it loses this resemblance. An object which casts a large shadow and is near to the light, is illuminated both by that light by the luminous atmosphere; hence this diffused light gives the shadow ill-defined edges.
 
@@ -1906,7 +1965,8 @@ A guiding rule.
 
 225.
 
-OF THE ATMOSPHERE THAT INTERPOSES BETWEEN THE EYE AND VISIBLE OBJECTS.
+OF THE ATMOSPHERE THAT INTERPOSES BETWEEN THE EYE AND VISIBLE
+OBJECTS.
 
 An object will appear more or less distinct at the same distance, in proportion as the atmosphere existing between the eye and that object is more or less clear. Hence, as I know that the greater or less quantity of the air that lies between the eye and the object makes the outlines of that object more or less indistinct, you must diminish the definiteness of outline of those objects in proportion to their increasing distance from the eye of the spectator.
 
@@ -1984,7 +2044,8 @@ When you represent in your work shadows which you can only discern with difficul
 
 OF PAINTING.
 
-You will observe in drawing that among the shadows some are of undistinguishable gradation and form, as is shown in the 3rd [proposition] which says: Rounded surfaces display as many degrees of light and shade as there are varieties of brightness and darkness reflected from the surrounding objects.
+You will observe in drawing that among the shadows some are of undistinguishable gradation and form, as is shown in the 3rd
+[proposition] which says: Rounded surfaces display as many degrees of light and shade as there are varieties of brightness and darkness reflected from the surrounding objects.
 
 238.
 
@@ -2056,7 +2117,8 @@ An opaque body will appear smaller when it is surrounded by a highly luminous ba
 
 ON LIGHT BETWEEN SHADOWS
 
-When you are drawing any object, remember, in comparing the grades of light in the illuminated portions, that the eye is often deceived by seeing things lighter than they are. And the reason lies in our comparing those parts with the contiguous parts. Since if two [separate] parts are in different grades of light and if the less bright is conterminous with a dark portion and the brighter is conterminous with a light background--as the sky or something equally bright--, then that which is less light, or I should say less radiant, will look the brighter and the brighter will seem the darker.
+When you are drawing any object, remember, in comparing the grades of light in the illuminated portions, that the eye is often deceived by seeing things lighter than they are. And the reason lies in our comparing those parts with the contiguous parts. Since if two
+[separate] parts are in different grades of light and if the less bright is conterminous with a dark portion and the brighter is conterminous with a light background--as the sky or something equally bright--, then that which is less light, or I should say less radiant, will look the brighter and the brighter will seem the darker.
 
 248.
 
@@ -2064,7 +2126,8 @@ Of objects equally dark in themselves and situated at a considerable and equal d
 
 249.
 
-TO PROVE HOW IT IS THAT LUMINOUS BODIES APPEAR LARGER, AT A DISTANCE, THAN THEY ARE.
+TO PROVE HOW IT IS THAT LUMINOUS BODIES APPEAR LARGER, AT A
+DISTANCE, THAN THEY ARE.
 
 If you place two lighted candles side by side half a braccio apart, and go from them to a distance 200 braccia you will see that by the increased size of each they will appear as a single luminous body with the light of the two flames, one braccio wide.
 
@@ -2141,7 +2204,8 @@ _V._
 
 _Theory of colours._
 
-_Leonardo's theory of colours is even more intimately connected with his principles of light and shade than his Perspective of Disappearance and is in fact merely an appendix or supplement to those principles, as we gather from the titles to sections_ 264, 267_, and _276_, while others again_ (_Nos._ 281, 282_) are headed_ Prospettiva.
+_Leonardo's theory of colours is even more intimately connected with his principles of light and shade than his Perspective of
+Disappearance and is in fact merely an appendix or supplement to those principles, as we gather from the titles to sections_ 264, 267_, and _276_, while others again_ (_Nos._ 281, 282_) are headed_ Prospettiva.
 
 _A very few of these chapters are to be found in the oldest copies and editions of the Treatise on Painting, and although the material they afford is but meager and the connection between them but slight, we must still attribute to them a special theoretical value as well as practical utility--all the more so because our knowledge of the theory and use of colours at the time of the Renaissance is still extremely limited._
 
@@ -2218,7 +2282,8 @@ The shadow caused by the light _e_, which is yellow, has a blue tinge, because t
 
 Shadows of various colours, as affected by the lights falling on them. That light which causes the shadow does not face it.
 
-[Footnote: In the original diagram we find in the circle _e_ "_giallo_" (yellow) and the cirle _d_ "_azurro"_ (blue) and also under the circle of shadow to the left "_giallo_" is written and under that to the right "_azurro_".
+[Footnote: In the original diagram we find in the circle _e_
+"_giallo_" (yellow) and the cirle _d_ "_azurro"_ (blue) and also under the circle of shadow to the left "_giallo_" is written and under that to the right "_azurro_".
 
 In the second diagram where four circles are placed in a row we find written, beginning at the left hand, "_giallo_" (yellow), "_azurro_" (blue), "_verde_" (green), "_rosso_" (red).]
 
@@ -2431,11 +2496,13 @@ The practice of the prospettiva de colori.
 
 294.
 
-HOW A PAINTER SHOULD CARRY OUT THE PERSPECTIVE OF COLOUR IN PRACTICE.
+HOW A PAINTER SHOULD CARRY OUT THE PERSPECTIVE OF COLOUR IN
+PRACTICE.
 
 In order to put into practice this perspective of the variation and loss or diminution of the essential character of colours, observe at every hundred braccia some objects standing in the landscape, such as trees, houses, men and particular places. Then in front of the first tree have a very steady plate of glass and keep your eye very steady, and then, on this plate of glass, draw a tree, tracing it over the form of that tree. Then move it on one side so far as that the real tree is close by the side of the tree you have drawn; then colour your drawing in such a way as that in colour and form the two may be alike, and that both, if you close one eye, seem to be painted on the glass and at the same distance. Then, by the same method, represent a second tree, and a third, with a distance of a hundred braccia between each. And these will serve as a standard and guide whenever you work on your own pictures, wherever they may apply, and will enable you to give due distance in those works. [14] But I have found that as a rule the second is 4/5 of the first when it is 20 braccia beyond it.
 
-[Footnote: This chapter is one of those copied in the Manuscript of the Vatican library Urbinas 1270, and the original text is rendered here with no other alterations, but in the orthography. H. LUDWIG, in his edition of this copy translates lines 14 and 15 thus: "_Ich finde aber als Regel, dass der zweite um vier Funftel des ersten abnimmt, wenn er namlich zwanzig Ellen vom ersten entfernt ist (?)"_. He adds in his commentary: "_Das Ende der Nummer ist wohl jedenfalls verstummelt_". However the translation given above shows that it admits of a different rendering.]
+[Footnote: This chapter is one of those copied in the Manuscript of the Vatican library Urbinas 1270, and the original text is rendered here with no other alterations, but in the orthography. H. LUDWIG, in his edition of this copy translates lines 14 and 15 thus: "_Ich finde aber als Regel, dass der zweite um vier Funftel des ersten abnimmt, wenn er namlich zwanzig Ellen vom ersten entfernt ist
+(?)"_. He adds in his commentary: "_Das Ende der Nummer ist wohl jedenfalls verstummelt_". However the translation given above shows that it admits of a different rendering.]
 
 The rules of aerial perspective (295--297).
 
@@ -2443,7 +2510,8 @@ The rules of aerial perspective (295--297).
 
 OF AERIAL PERSPECTIVE.
 
-There is another kind of perspective which I call Aerial Perspective, because by the atmosphere we are able to distinguish the variations in distance of different buildings, which appear placed on a single line; as, for instance, when we see several buildings beyond a wall, all of which, as they appear above the top of the wall, look of the same size, while you wish to represent them in a picture as more remote one than another and to give the effect of a somewhat dense atmosphere. You know that in an atmosphere of equal density the remotest objects seen through it, as mountains, in consequence of the great quantity of atmosphere between your eye and them--appear blue and almost of the same hue as the atmosphere itself [Footnote 10: _quado il sole e per leuante_ (when the sun is in the East). Apparently the author refers here to morning light in general. H. LUDWIG however translates this passage from the Vatican copy "_wenn namlich die Sonne (dahinter) im Osten steht_".] when the sun is in the East [Footnote 11: See Footnote 10]. Hence you must make the nearest building above the wall of its real colour, but the more distant ones make less defined and bluer. Those you wish should look farthest away you must make proportionately bluer; thus, if one is to be five times as distant, make it five times bluer. And by this rule the buildings which above a [given] line appear of the same size, will plainly be distinguished as to which are the more remote and which larger than the others.
+There is another kind of perspective which I call Aerial
+Perspective, because by the atmosphere we are able to distinguish the variations in distance of different buildings, which appear placed on a single line; as, for instance, when we see several buildings beyond a wall, all of which, as they appear above the top of the wall, look of the same size, while you wish to represent them in a picture as more remote one than another and to give the effect of a somewhat dense atmosphere. You know that in an atmosphere of equal density the remotest objects seen through it, as mountains, in consequence of the great quantity of atmosphere between your eye and them--appear blue and almost of the same hue as the atmosphere itself [Footnote 10: _quado il sole e per leuante_ (when the sun is in the East). Apparently the author refers here to morning light in general. H. LUDWIG however translates this passage from the Vatican copy "_wenn namlich die Sonne (dahinter) im Osten steht_".] when the sun is in the East [Footnote 11: See Footnote 10]. Hence you must make the nearest building above the wall of its real colour, but the more distant ones make less defined and bluer. Those you wish should look farthest away you must make proportionately bluer; thus, if one is to be five times as distant, make it five times bluer. And by this rule the buildings which above a [given] line appear of the same size, will plainly be distinguished as to which are the more remote and which larger than the others.
 
 296.
 
@@ -2466,7 +2534,8 @@ And if you turn to the East, the atmosphere will appear darker as you look lower
 
 OF THE MODE OF TREATING REMOTE OBJECTS IN PAINTING.
 
-It is easy to perceive that the atmosphere which lies closest to the level ground is denser than the rest, and that where it is higher up, it is rarer and more transparent. The lower portions of large and lofty objects which are at a distance are not much seen, because you see them along a line which passes through a denser and thicker section of the atmosphere. The summits of such heights are seen along a line which, though it starts from your eye in a dense atmosphere, still, as it ends at the top of those lofty objects, ceases in a much rarer atmosphere than exists at their base; for this reason the farther this line extends from your eye, from point to point the atmosphere becomes more and more rare. Hence, O Painter! when you represent mountains, see that from hill to hill the bases are paler than the summits, and in proportion as they recede beyond each other make the bases paler than the summits; while, the higher they are the more you must show of their true form and colour.
+It is easy to perceive that the atmosphere which lies closest to the level ground is denser than the rest, and that where it is higher up, it is rarer and more transparent. The lower portions of large and lofty objects which are at a distance are not much seen, because you see them along a line which passes through a denser and thicker section of the atmosphere. The summits of such heights are seen along a line which, though it starts from your eye in a dense atmosphere, still, as it ends at the top of those lofty objects, ceases in a much rarer atmosphere than exists at their base; for this reason the farther this line extends from your eye, from point to point the atmosphere becomes more and more rare. Hence, O
+Painter! when you represent mountains, see that from hill to hill the bases are paler than the summits, and in proportion as they recede beyond each other make the bases paler than the summits; while, the higher they are the more you must show of their true form and colour.
 
 On the colour of the atmosphere (300-307).
 
@@ -2523,7 +2592,8 @@ _VII._
 
 _On the Proportions and on the Movements of the Human Figure._
 
-_Leonardo's researches on the proportions and movements of the human figure must have been for the most part completed and written before the year_ 1498; _for LUCA PACIOLO writes, in the dedication to Ludovico il Moro, of his book_ Divina Proportione, _which was published in that year:_ "Leonardo da venci ... hauedo gia co tutta diligetia al degno libro de pictura e movimenti humani posto fine".
+_Leonardo's researches on the proportions and movements of the human figure must have been for the most part completed and written before the year_ 1498; _for LUCA PACIOLO writes, in the dedication to
+Ludovico il Moro, of his book_ Divina Proportione, _which was published in that year:_ "Leonardo da venci ... hauedo gia co tutta diligetia al degno libro de pictura e movimenti humani posto fine".
 
 _The selection of Leonardo's axioms contained in the Vatican copy attributes these words to the author:_ "e il resto si dira nella universale misura del huomo". (_MANZI, p. 147; LUDWIG, No. 264_). _LOMAZZO, again, in his_ Idea del Tempio della Pittura Milano 1590, cap. IV, _says:_ "Lionardo Vinci ... dimostro anco in figura tutte le proporzioni dei membri del corpo umano".
 
@@ -3112,7 +3182,8 @@ The first thing a man does in mounting steps is to relieve the leg he is about t
 
 I ask the weight [pressure] of this man at every degree of motion on these steps, what weight he gives to _b_ and to _c_.
 
-[Footnote 8: These lines are, in the original, written in ink] Observe the perpendicular line below the centre of gravity of the man.
+[Footnote 8: These lines are, in the original, written in ink]
+Observe the perpendicular line below the centre of gravity of the man.
 
 [Footnote: See Pl. XXIII, No. 2.]
 
@@ -3209,7 +3280,8 @@ EXAMPLE.
 
 Therefore, _b_ being farthest from _a_ and _c_ in the fold _a b c_ it will be wider there than anywhere else.
 
-[Footnote: See Pl. XXVIII, No. 6, and compare the drawing from Windsor Pl. XXX for farther illustration of what is here stated.]
+[Footnote: See Pl. XXVIII, No. 6, and compare the drawing from
+Windsor Pl. XXX for farther illustration of what is here stated.]
 
 391.
 
@@ -3236,7 +3308,8 @@ _There can be no doubt that Leonardo, in laying down these rules, did not intend
 
 _The original materials are principally derived from MS._ G, _in which we often find this subject treated on several pages in succession without any of that intermixture of other matters, which is so frequent in Leonardo's writings. This MS., too, is one of the latest; when it was written, the great painter was already more than sixty years of age, so we can scarcely doubt that he regarded all he wrote as his final views on the subject. And the same remark applies to the chapters from MSS._ E _and_ M _which were also written between_ 1513--15.
 
-_For the sake of clearness, however, it has been desirable to sacrifice--with few exceptions--the original order of the passages as written, though it was with much reluctance and only after long hesitation that I resigned myself to this necessity. Nor do I mean to impugn the logical connection of the author's ideas in his MS.; but it will be easily understood that the sequence of disconnected notes, as they occurred to Leonardo and were written down from time to time, might be hardly satisfactory as a systematic arrangement of his principles. The reader will find in the Appendix an exact account of the order of the chapters in the original MS. and from the data there given can restore them at will. As the materials are here arranged, the structure of the tree as regards the growth of the branches comes first_ (394-411) _and then the insertion of the leaves on the stems_ (412-419). _Then follow the laws of Light and Shade as applied, first, to the leaves (420-434), and, secondly, to the whole tree and to groups of trees_ (435-457). _After the remarks on the Light and Shade in landscapes generally_ (458-464), _we find special observations on that of views of towns and buildings_ (465-469). _To the theory of Landscape Painting belong also the passages on the effect of Wind on Trees_ (470-473) _and on the Light and Shade of Clouds_ (474-477), _since we find in these certain comparisons with the effect of Light and Shade on Trees_ (e. g.: _in No._ 476, 4. 5; _and No._ 477, 9. 12). _The chapters given in the Appendix Nos._ 478 _and_ 481 _have hardly any connection with the subjects previously treated._
+_For the sake of clearness, however, it has been desirable to sacrifice--with few exceptions--the original order of the passages as written, though it was with much reluctance and only after long hesitation that I resigned myself to this necessity. Nor do I mean to impugn the logical connection of the author's ideas in his MS.; but it will be easily understood that the sequence of disconnected notes, as they occurred to Leonardo and were written down from time to time, might be hardly satisfactory as a systematic arrangement of his principles. The reader will find in the Appendix an exact account of the order of the chapters in the original MS. and from the data there given can restore them at will. As the materials are here arranged, the structure of the tree as regards the growth of the branches comes first_ (394-411) _and then the insertion of the leaves on the stems_ (412-419). _Then follow the laws of Light and Shade as applied, first, to the leaves (420-434), and, secondly, to the whole tree and to groups of trees_ (435-457). _After the remarks on the Light and Shade in landscapes generally_ (458-464), _we find special observations on that of views of towns and buildings_
+(465-469). _To the theory of Landscape Painting belong also the passages on the effect of Wind on Trees_ (470-473) _and on the Light and Shade of Clouds_ (474-477), _since we find in these certain comparisons with the effect of Light and Shade on Trees_ (e. g.: _in No._ 476, 4. 5; _and No._ 477, 9. 12). _The chapters given in the Appendix Nos._ 478 _and_ 481 _have hardly any connection with the subjects previously treated._
 
 Classification of trees.
 
@@ -3639,7 +3712,8 @@ If the sun is in the East the verdure of the meadows and of other small plants i
 
 OF THE 4 POINTS OF THE COMPASS [IN LANDSCAPES].
 
-When the sun is in the East all the portions of plants lighted by it are of a most lively verdure, and this happens because the leaves lighted by the sun within the half of the horizon that is the Eastern half, are transparent; and within the Western semicircle the verdure is of a dull hue and the moist air is turbid and of the colour of grey ashes, not being transparent like that in the East, which is quite clear and all the more so in proportion as it is moister.
+When the sun is in the East all the portions of plants lighted by it are of a most lively verdure, and this happens because the leaves lighted by the sun within the half of the horizon that is the
+Eastern half, are transparent; and within the Western semicircle the verdure is of a dull hue and the moist air is turbid and of the colour of grey ashes, not being transparent like that in the East, which is quite clear and all the more so in proportion as it is moister.
 
 The shadows of the trees to the East cover a large portion of them and are darker in proportion as the foliage of the trees is thicker.
 
@@ -3747,7 +3821,8 @@ That part of a tree which has shadow for background, is all of one tone, and whe
 
 457.
 
-In the composition of leafy trees be careful not to repeat too often the same colour of one tree against the same colour of another [behind it]; but vary it with a lighter, or a darker, or a stronger green.
+In the composition of leafy trees be careful not to repeat too often the same colour of one tree against the same colour of another
+[behind it]; but vary it with a lighter, or a darker, or a stronger green.
 
 On the treatment of light for landscapes (458-464).
 
@@ -3814,7 +3889,8 @@ Of the houses of a town, in which the divisions between the houses may be distin
 
 467.
 
-OF TOWNS OR OTHER BUILDINGS SEEN IN THE EVENING OR THE MORNING THROUGH THE MIST.
+OF TOWNS OR OTHER BUILDINGS SEEN IN THE EVENING OR THE MORNING
+THROUGH THE MIST.
 
 Of buildings seen at a great distance in the evening or the morning, as in mist or dense atmosphere, only those portions are seen in brightness which are lighted up by the sun which is near the horizon; and those portions which are not lighted up by the sun remain almost of the same colour and medium tone as the mist.
 
@@ -3888,7 +3964,8 @@ Again, the rounded forms of the clouds that face the sun, show their edges dark 
 
 477.
 
-OF CLOUDS, SMOKE AND DUST AND THE FLAMES OF A FURNACE OR OF A BURNING KILN.
+OF CLOUDS, SMOKE AND DUST AND THE FLAMES OF A FURNACE OR OF A
+BURNING KILN.
 
 The clouds do not show their rounded forms excepting on the sides which face the sun; on the others the roundness is imperceptible because they are in the shade. [Footnote: The text of this chapter is given in facsimile on Pls. XXXVI and XXXVII. The two halves of the leaf form but one in the original. On the margin close to lines 4 and 5 is the note: _rossore d'aria inverso l'orizonte_--(of the redness of the atmosphere near the horizon). The sketches on the lower portion of the page will be spoken of in No. 668.]
 
@@ -3961,7 +4038,9 @@ The course of instruction for an artist (483-485).
 
 The youth should first learn perspective, then the proportions of objects. Then he may copy from some good master, to accustom himself to fine forms. Then from nature, to confirm by practice the rules he has learnt. Then see for a time the works of various masters. Then get the habit of putting his art into practice and work.
 
-[Footnote: The Vatican copy and numerous abridgements all place this chapter at the beginning of the _Trattato_, and in consequence DUFRESNE and all subsequent editors have done the same. In the Vatican copy however all the general considerations on the relation of painting to the other arts are placed first, as introductory.]
+[Footnote: The Vatican copy and numerous abridgements all place this chapter at the beginning of the _Trattato_, and in consequence
+DUFRESNE and all subsequent editors have done the same. In the
+Vatican copy however all the general considerations on the relation of painting to the other arts are placed first, as introductory.]
 
 484.
 
@@ -3987,8 +4066,10 @@ Which is best, to draw from nature or from the antique? and which is more diffic
 
 It is better to imitate [copy] the antique than modern work.
 
-[Footnote 486, 487: These are the only two passages in which Leonardo alludes to the importance of antique art in the training of an artist. The question asked in No. 486 remains unanswered by him and it seems to me very doubtful whether the opinion stated in No. 487 is to be regarded as a reply to it. This opinion stands in the MS. in a connection--as will be explained later on--which seems to require us to limit its application to a single special case. At any rate we may suspect that when Leonardo put the question, he felt some hesitation as to the answer. Among his very numerous drawings I have not been able to find a single study from the antique, though a drawing in black chalk, at Windsor, of a man on horseback (PI.
-LXXIII) may perhaps be a reminiscence of the statue of Marcus Aurelius at Rome. It seems to me that the drapery in a pen and ink drawing of a bust, also at Windsor, has been borrowed from an antique model (Pl. XXX). G. G. Rossi has, I believe, correctly interpreted Leonardo's feeling towards the antique in the following note on this passage in manzi's edition, p. 501: "Sappiamo dalla storia, che i valorosi artisti Toscani dell'età dell'oro dell'arte studiarono sugli antichi marmi raccolti dal Magnifico LORENZO DE' MEDICI. Pare che il Vinci a tali monumenti non si accostasse. Quest' uomo sempre riconosce per maestra la natura, e questo principio lo stringeva alla sola imitazione dì essa"--Compare No. 10, 26--28 footnote.]
+[Footnote 486, 487: These are the only two passages in which
+Leonardo alludes to the importance of antique art in the training of an artist. The question asked in No. 486 remains unanswered by him and it seems to me very doubtful whether the opinion stated in No. 487 is to be regarded as a reply to it. This opinion stands in the MS. in a connection--as will be explained later on--which seems to require us to limit its application to a single special case. At any rate we may suspect that when Leonardo put the question, he felt some hesitation as to the answer. Among his very numerous drawings I have not been able to find a single study from the antique, though a drawing in black chalk, at Windsor, of a man on horseback (PI.
+LXXIII) may perhaps be a reminiscence of the statue of Marcus
+Aurelius at Rome. It seems to me that the drapery in a pen and ink drawing of a bust, also at Windsor, has been borrowed from an antique model (Pl. XXX). G. G. Rossi has, I believe, correctly interpreted Leonardo's feeling towards the antique in the following note on this passage in manzi's edition, p. 501: "Sappiamo dalla storia, che i valorosi artisti Toscani dell'età dell'oro dell'arte studiarono sugli antichi marmi raccolti dal Magnifico LORENZO DE' MEDICI. Pare che il Vinci a tali monumenti non si accostasse. Quest' uomo sempre riconosce per maestra la natura, e questo principio lo stringeva alla sola imitazione dì essa"--Compare No. 10, 26--28 footnote.]
 
 The necessity of anatomical knowledge (488. 489).
 
@@ -4021,7 +4102,8 @@ Industry and thoroughness the first conditions (491-493.)
 
 WHAT RULES SHOULD BE GIVEN TO BOYS LEARNING TO PAINT.
 
-We know for certain that sight is one of the most rapid actions we can perform. In an instant we see an infinite number of forms, still we only take in thoroughly one object at a time. Supposing that you, Reader, were to glance rapidly at the whole of this written page, you would instantly perceive that it was covered with various letters; but you could not, in the time, recognise what the letters were, nor what they were meant to tell. Hence you would need to see them word by word, line by line to be able to understand the letters. Again, if you wish to go to the top of a building you must go up step by step; otherwise it will be impossible that you should reach the top. Thus I say to you, whom nature prompts to pursue this art, if you wish to have a sound knowledge of the forms of objects begin with the details of them, and do not go on to the second [step] till you have the first well fixed in memory and in practice.
+We know for certain that sight is one of the most rapid actions we can perform. In an instant we see an infinite number of forms, still we only take in thoroughly one object at a time. Supposing that you, Reader, were to glance rapidly at the whole of this written page, you would instantly perceive that it was covered with various letters; but you could not, in the time, recognise what the letters were, nor what they were meant to tell. Hence you would need to see them word by word, line by line to be able to understand the letters. Again, if you wish to go to the top of a building you must go up step by step; otherwise it will be impossible that you should reach the top. Thus I say to you, whom nature prompts to pursue this art, if you wish to have a sound knowledge of the forms of objects begin with the details of them, and do not go on to the second
+[step] till you have the first well fixed in memory and in practice.
 And if you do otherwise you will throw away your time, or certainly greatly prolong your studies. And remember to acquire diligence rather than rapidity.
 
 492.
@@ -4036,7 +4118,8 @@ The artist's private life and choice of company (493-494).
 
 OF THE LIFE OF THE PAINTER IN THE COUNTRY.
 
-A painter needs such mathematics as belong to painting. And the absence of all companions who are alienated from his studies; his brain must be easily impressed by the variety of objects, which successively come before him, and also free from other cares [Footnote 6: Leonardo here seems to be speaking of his own method of work as displayed in his MSS. and this passage explains, at least in part, the peculiarities in their arrangement.]. And if, when considering and defining one subject, a second subject intervenes--as happens when an object occupies the mind, then he must decide which of these cases is the more difficult to work out, and follow that up until it becomes quite clear, and then work out the explanation of the other [Footnote 11: Leonardo here seems to be speaking of his own method of work as displayed in his MSS. and this passage explains, at least in part, the peculiarities in their arrangement.]. And above all he must keep his mind as clear as the surface of a mirror, which assumes colours as various as those of the different objects. And his companions should be like him as to their studies, and if such cannot be found he should keep his speculations to himself alone, so that at last he will find no more useful company [than his own].
+A painter needs such mathematics as belong to painting. And the absence of all companions who are alienated from his studies; his brain must be easily impressed by the variety of objects, which successively come before him, and also free from other cares
+[Footnote 6: Leonardo here seems to be speaking of his own method of work as displayed in his MSS. and this passage explains, at least in part, the peculiarities in their arrangement.]. And if, when considering and defining one subject, a second subject intervenes--as happens when an object occupies the mind, then he must decide which of these cases is the more difficult to work out, and follow that up until it becomes quite clear, and then work out the explanation of the other [Footnote 11: Leonardo here seems to be speaking of his own method of work as displayed in his MSS. and this passage explains, at least in part, the peculiarities in their arrangement.]. And above all he must keep his mind as clear as the surface of a mirror, which assumes colours as various as those of the different objects. And his companions should be like him as to their studies, and if such cannot be found he should keep his speculations to himself alone, so that at last he will find no more useful company [than his own].
 
 [Footnote: In the title line Leonardo had originally written _del pictore filosofo_ (the philosophical painter), but he himself struck out_filosofo_. Compare in No. 363 _pictora notomista_ (anatomical painter). The original text is partly reproduced on Pl. CI.]
 
@@ -4263,7 +4346,8 @@ HOW TO LEARN TO PLACE YOUR FIGURES CORRECTLY.
 If you want to acquire a practice of good and correct attitudes for your figures, make a square frame or net, and square it out with thread; place this between your eye and the nude model you are drawing, and draw these same squares on the paper on which you mean to draw the figure, but very delicately. Then place a pellet of wax on a spot of the net which will serve as a fixed point, which, whenever you look at your model, must cover the pit of the throat; or, if his back is turned, it may cover one of the vertebrae of the neck. Thus these threads will guide you as to each part of the body which, in any given attitude will be found below the pit of the throat, or the angles of the shoulders, or the nipples, or hips and other parts of the body; and the transverse lines of the net will show you how much the figure is higher over the leg on which it is posed than over the other, and the same with the hips, and the knees and the feet. But always fix the net perpendicularly so that all the divisions that you see the model divided into by the net work correspond with your drawing of the model on the net work you have sketched. The squares you draw may be as much smaller than those of the net as you wish that your figure should be smaller than nature.
 Afterwards remember when drawing figures, to use the rule of the corresponding proportions of the limbs as you have learnt it from the frame and net. This should be 3 braccia and a half high and 3 braccia wide; 7 braccia distant from you and 1 braccio from the model.
 
-[Footnote: Leonardo is commonly credited with the invention of the arrangement of a plate of glass commonly known as the "vertical plane." Professor E. VON BRUCKE in his _"Bruchstucke aus der Theorie der bildenden Kunste,"_ Leipzig 1877, pg. 3, writes on this contrivance. _"Unsere Glastafel ist die sogenannte Glastafel des Leonardo da Vinci, die in Gestalt einer Glastafel vorgestellte Bildflache."_]
+[Footnote: Leonardo is commonly credited with the invention of the arrangement of a plate of glass commonly known as the "vertical plane." Professor E. VON BRUCKE in his _"Bruchstucke aus der Theorie der bildenden Kunste,"_ Leipzig 1877, pg. 3, writes on this contrivance. _"Unsere Glastafel ist die sogenannte Glastafel des Leonardo da Vinci, die in Gestalt einer Glastafel vorgestellte
+Bildflache."_]
 
 524.
 
@@ -4282,7 +4366,8 @@ Leonardo a du les ecrire par distraction"_ But _'nel mezzo'_ is clearly legible 
 
 526.
 
-TO DRAW A FIGURE ON A WALL 12 BRACCIA HIGH WHICH SHALL LOOK 24 BRACCIA HIGH.
+TO DRAW A FIGURE ON A WALL 12 BRACCIA HIGH WHICH SHALL LOOK 24
+BRACCIA HIGH.
 
 If you wish to draw a figure or any other object to look 24 braccia high you must do it in this way. First, on the surface _m r_ draw half the man you wish to represent; then the other half; then put on the vault _m n_ [the rest of] the figure spoken of above; first set out the vertical plane on the floor of a room of the same shape as the wall with the coved part on which you are to paint your figure.
 Then, behind it, draw a figure set out in profile of whatever size you please, and draw lines from it to the point _f_ and, as these lines cut _m n_ on the vertical plane, so will the figure come on the wall, of which the vertical plane gives a likeness, and you will have all the [relative] heights and prominences of the figure. And the breadth or thickness which are on the upright wall _m n_ are to be drawn in their proper form, since, as the wall recedes the figure will be foreshortened by itself; but [that part of] the figure which goes into the cove you must foreshorten, as if it were standing upright; this diminution you must set out on a flat floor and there must stand the figure which is to be transferred from the vertical plane _r n_[Footnote 17: _che leverai dalla pariete r n_. The letters refer to the larger sketch, No. 3 on Pl. XXXI.] in its real size and reduce it once more on a vertical plane; and this will be a good method [Footnote 18: Leonardo here says nothing as to how the image foreshortened by perspective and thus produced on the vertical plane is to be transferred to the wall; but from what is said in Nos. 525 and 523 we may conclude that he was familiar with the process of casting the enlarged shadow of a squaring net on the surface of a wall to guide him in drawing the figure.
@@ -4348,7 +4433,8 @@ WHY A PAINTING CAN NEVER APPEAR DETACHED AS NATURAL OBJECTS DO.
 Painters often fall into despair of imitating nature when they see their pictures fail in that relief and vividness which objects have that are seen in a mirror; while they allege that they have colours which for brightness or depth far exceed the strength of light and shade in the reflections in the mirror, thus displaying their own ignorance rather than the real cause, because they do not know it.
 It is impossible that painted objects should appear in such relief as to resemble those reflected in the mirror, although both are seen on a flat surface, unless they are seen with only one eye; and the reason is that two eyes see one object behind another as _a_ and _b_ see _m_ and _n_. _m_ cannot exactly occupy [the space of] _n_ because the base of the visual lines is so broad that the second body is seen beyond the first. But if you close one eye, as at _s_ the body _f_ will conceal _r_, because the line of sight proceeds from a single point and makes its base in the first body, whence the second, of the same size, can never be seen.
 
-[Footnote: This passage contains the solution of the problem proposed in No. 29, lines 10-14. Leonardo was evidently familiar with the law of optics on which the construction of the stereoscope depends. Compare E. VON BRUCKE, _Bruchstucke aus der Theorie der bildenden Kunste_, pg. 69: "_Schon Leonardo da Vinci wusste, dass ein noch so gut gemaltes Bild nie den vollen Eindruck der Korperlichkeit geben kann, wie ihn die Natur selbst giebt. Er erklart dies auch in Kap. LIII und Kap. CCCXLI_ (ed. DU FRESNE) _des_ 'Trattato' _in sachgemasser Weise aus dem Sehen mit beiden Augen_."
+[Footnote: This passage contains the solution of the problem proposed in No. 29, lines 10-14. Leonardo was evidently familiar with the law of optics on which the construction of the stereoscope depends. Compare E. VON BRUCKE, _Bruchstucke aus der Theorie der bildenden Kunste_, pg. 69: "_Schon Leonardo da Vinci wusste, dass ein noch so gut gemaltes Bild nie den vollen Eindruck der
+Korperlichkeit geben kann, wie ihn die Natur selbst giebt. Er erklart dies auch in Kap. LIII und Kap. CCCXLI_ (ed. DU FRESNE) _des_ 'Trattato' _in sachgemasser Weise aus dem Sehen mit beiden Augen_."
 
 Chap. 53 of DU FRESNE'S edition corresponds to No. 534 of this work.]
 
@@ -4465,7 +4551,8 @@ Gradations of light and shade.
 
 548.
 
-OF PAINTING: OF THE DARKNESS OF THE SHADOWS, OR I MAY SAY, THE BRIGHTNESS OF THE LIGHTS.
+OF PAINTING: OF THE DARKNESS OF THE SHADOWS, OR I MAY SAY, THE
+BRIGHTNESS OF THE LIGHTS.
 
 Although practical painters attribute to all shaded objects--trees, fields, hair, beards and skin--four degrees of darkness in each colour they use: that is to say first a dark foundation, secondly a spot of colour somewhat resembling the form of the details, thirdly a somewhat brighter and more defined portion, fourthly the lights which are more conspicuous than other parts of the figure; still to me it appears that these gradations are infinite upon a continuous surface which is in itself infinitely divisible, and I prove it thus:--[Footnote 7: See Pl. XXXI, No. 1; the two upper sketches.]
 Let _a g_ be a continuous surface and let _d_ be the light which illuminates it; I say--by the 4th [proposition] which says that that side of an illuminated body is most highly lighted which is nearest to the source of light--that therefore _g_ must be darker than _c_ in proportion as the line _d g_ is longer than the line _d c_, and consequently that these gradations of light--or rather of shadow, are not 4 only, but may be conceived of as infinite, because _c d_ is a continuous surface and every continuous surface is infinitely divisible; hence the varieties in the length of lines extending between the light and the illuminated object are infinite, and the proportion of the light will be the same as that of the length of the lines between them; extending from the centre of the luminous body to the surface of the illuminated object.
@@ -4600,7 +4687,8 @@ We see quite plainly that all the images of visible objects that lie before us, 
 
 WHY A MAN SEEN AT A CERTAIN DISTANCE IS NOT RECOGNISABLE.
 
-The perspective of diminution shows us that the farther away an object is the smaller it looks. If you look at a man at a distance from you of an arrow's flight, and hold the eye of a small needle close to your own eye, you can see through it several men whose images are transmitted to the eye and will all be comprised within the size of the needle's eye; hence, if the man who is at the distance of an arrow's flight can send his whole image to your eye, occupying only a small space in the needle's eye how can you [expect] in so small a figure to distinguish or see the nose or mouth or any detail of his person? and, not seeing these you cannot recognise the man, since these features, which he does not show, are what give men different aspects.
+The perspective of diminution shows us that the farther away an object is the smaller it looks. If you look at a man at a distance from you of an arrow's flight, and hold the eye of a small needle close to your own eye, you can see through it several men whose images are transmitted to the eye and will all be comprised within the size of the needle's eye; hence, if the man who is at the distance of an arrow's flight can send his whole image to your eye, occupying only a small space in the needle's eye how can you
+[expect] in so small a figure to distinguish or see the nose or mouth or any detail of his person? and, not seeing these you cannot recognise the man, since these features, which he does not show, are what give men different aspects.
 
 568.
 
@@ -4665,7 +4753,8 @@ Let _f_ be the light, the head will be the object illuminated by it and that sid
 
 575.
 
-THE PROOF AND REASON WHY AMONG THE ILLUMINATED PARTS CERTAIN PORTIONS ARE IN HIGHER LIGHT THAN OTHERS.
+THE PROOF AND REASON WHY AMONG THE ILLUMINATED PARTS CERTAIN
+PORTIONS ARE IN HIGHER LIGHT THAN OTHERS.
 
 Since it is proved that every definite light is, or seems to be, derived from one single point the side illuminated by it will have its highest light on the portion where the line of radiance falls perpendicularly; as is shown above in the lines _a g_, and also in _a h_ and in _l a_; and that portion of the illuminated side will be least luminous, where the line of incidence strikes it between two more dissimilar angles, as is seen at _b c d_. And by this means you may also know which parts are deprived of light as is seen at _m k_.
 
@@ -4723,7 +4812,8 @@ Old women should be represented with eager, swift and furious gestures, like inf
 
 Little children, with lively and contorted movements when sitting, and, when standing still, in shy and timid attitudes.
 
-[Footnote: _bracci raccolte_. Compare Pl. XXXIII. This drawing, in silver point on yellowish tinted paper, the lights heightened with white, represents two female hands laid together in a lap. Above is a third finished study of a right hand, apparently holding a veil from the head across the bosom. This drawing evidently dates from before 1500 and was very probably done at Florence, perhaps as a preparatory study for some picture. The type of hand with its slender thin forms is more like the style of the _Vierge aux Rochers_ in the Louvre than any later works--as the Mona Lisa for instance.]
+[Footnote: _bracci raccolte_. Compare Pl. XXXIII. This drawing, in silver point on yellowish tinted paper, the lights heightened with white, represents two female hands laid together in a lap. Above is a third finished study of a right hand, apparently holding a veil from the head across the bosom. This drawing evidently dates from before 1500 and was very probably done at Florence, perhaps as a preparatory study for some picture. The type of hand with its slender thin forms is more like the style of the _Vierge aux
+Rochers_ in the Louvre than any later works--as the Mona Lisa for instance.]
 
 Of representing the emotions.
 
@@ -5150,7 +5240,8 @@ And since varnish [powder] is the resin of juniper, if you distil juniper you ca
 
 VARNISH [OR POWDER].
 
-Notch a juniper tree and give it water at the roots, mix the liquor which exudes with nut-oil and you will have a perfect varnish [powder], made like amber varnish [powder], fine and of the best quality make it in May or April.
+Notch a juniper tree and give it water at the roots, mix the liquor which exudes with nut-oil and you will have a perfect varnish
+[powder], made like amber varnish [powder], fine and of the best quality make it in May or April.
 
 637.
 
@@ -5292,7 +5383,8 @@ On the history of painting (660. 661).
 
 660.
 
-THAT PAINTING DECLINES AND DETERIORATES FROM AGE TO AGE, WHEN PAINTERS HAVE NO OTHER STANDARD THAN PAINTING ALREADY DONE.
+THAT PAINTING DECLINES AND DETERIORATES FROM AGE TO AGE, WHEN
+PAINTERS HAVE NO OTHER STANDARD THAN PAINTING ALREADY DONE.
 
 Hence the painter will produce pictures of small merit if he takes for his standard the pictures of others. But if he will study from natural objects he will bear good fruit; as was seen in the painters after the Romans who always imitated each other and so their art constantly declined from age to age. After these came Giotto the Florentine who--not content with imitating the works of Cimabue his master--being born in the mountains and in a solitude inhabited only by goats and such beasts, and being guided by nature to his art, began by drawing on the rocks the movements of the goats of which he was keeper. And thus he began to draw all the animals which were to be found in the country, and in such wise that after much study he excelled not only all the masters of his time but all those of many bygone ages. Afterwards this art declined again, because everyone imitated the pictures that were already done; thus it went on from century to century until Tomaso, of Florence, nicknamed Masaccio, showed by his perfect works how those who take for their standard any one but nature--the mistress of all masters--weary themselves in vain. And, I would say about these mathematical studies that those who only study the authorities and not the works of nature are descendants but not sons of nature the mistress of all good authors.
 Oh! how great is the folly of those who blame those who learn from nature [Footnote 22: _lasciando stare li autori_. In this observation we may detect an indirect evidence that Leonardo regarded his knowledge of natural history as derived from his own investigations, as well as his theories of perspective and optics.
@@ -5312,11 +5404,13 @@ _X.
 
 Studies and Sketches for Pictures and Decorations.
 
-An artist's manuscript notes can hardly be expected to contain any thing more than incidental references to those masterpieces of his work of which the fame, sounded in the writings of his contemporaries, has left a glorious echo to posterity. We need not therefore be surprised to find that the texts here reproduced do not afford us such comprehensive information as we could wish. On the other hand, the sketches and studies prepared by Leonardo for the two grandest compositions he ever executed: The Fresco of the Last Supper in the Refectory of Santa Maria delle Grazie at Milan, and the Cartoon of the Battle of Anghiari, for the Palazzo della Signoria at Florence--have been preserved; and, though far from complete, are so much more numerous than the manuscript notes, that we are justified in asserting that in value and interest they amply compensate for the meagerness of the written suggestions.
+An artist's manuscript notes can hardly be expected to contain any thing more than incidental references to those masterpieces of his work of which the fame, sounded in the writings of his contemporaries, has left a glorious echo to posterity. We need not therefore be surprised to find that the texts here reproduced do not afford us such comprehensive information as we could wish. On the other hand, the sketches and studies prepared by Leonardo for the two grandest compositions he ever executed: The Fresco of the Last Supper in the Refectory of Santa Maria delle Grazie at Milan, and the Cartoon of the Battle of Anghiari, for the Palazzo della
+Signoria at Florence--have been preserved; and, though far from complete, are so much more numerous than the manuscript notes, that we are justified in asserting that in value and interest they amply compensate for the meagerness of the written suggestions.
 
 The notes for the composition of the Last Supper, which are given under nos._ 665 _and_ 666 _occur in a MS. at South Kensington, II2, written in the years_ 1494-1495. _This MS. sketch was noted down not more than three or four years before the painting was executed, which justifies the inference that at the time when it was written the painter had not made up his mind definitely even as to the general scheme of the work; and from this we may also conclude that the drawings of apostles' heads at Windsor, in red chalk, must be ascribed to a later date. They are studies for the head of St.
 Matthew, the fourth figure on Christ's left hand--see Pl. XL VII, the sketch (in black chalk) for the head of St. Philip, the third figure on the left hand--see Pl. XL VIII, for St. Peter's right arm--see Pl. XLIX, and for the expressive head of Judas which has unfortunately somewhat suffered by subsequent restoration of outlines,--see Pl. L. According to a tradition, as unfounded as it is improbable, Leonardo made use of the head of Padre Bandelli, the prior of the convent, as the prototype of his Judas; this however has already been contradicted by Amoretti "Memorie storiche" cap.
-XIV. The study of the head of a criminal on Pl. LI has, it seems to me, a better claim to be regarded as one of the preparatory sketches for the head of Judas. The Windsor collection contains two old copies of the head of St. Simon, the figure to the extreme left of Christ, both of about equal merit (they are marked as Nos._ 21 _and_ 36_)--the second was reproduced on Pl. VIII of the Grosvenor Gallery Publication in_ 1878. _There is also at Windsor a drawing in black chalk of folded hands (marked with the old No._ 212; _No. LXI of the Grosvenor Gallery Publication) which I believe to be a copy of the hands of St. John, by some unknown pupil. A reproduction of the excellent drawings of heads of Apostles in the possession of H.
+XIV. The study of the head of a criminal on Pl. LI has, it seems to me, a better claim to be regarded as one of the preparatory sketches for the head of Judas. The Windsor collection contains two old copies of the head of St. Simon, the figure to the extreme left of Christ, both of about equal merit (they are marked as Nos._ 21 _and_ 36_)--the second was reproduced on Pl. VIII of the Grosvenor
+Gallery Publication in_ 1878. _There is also at Windsor a drawing in black chalk of folded hands (marked with the old No._ 212; _No. LXI of the Grosvenor Gallery Publication) which I believe to be a copy of the hands of St. John, by some unknown pupil. A reproduction of the excellent drawings of heads of Apostles in the possession of H.
 R. H. the Grand Duchess of Weimar would have been out of my province in this work, and, with regard to them, I must confine myself to pointing out that the difference in style does not allow of our placing the Weimar drawings in the same category as those here reproduced. The mode of grouping in the Weimar drawings is of itself sufficient to indicate that they were not executed before the picture was painted, but, on the contrary, afterwards, and it is, on the face of it, incredible that so great a master should thus have copied from his own work.
 
 The drawing of Christ's head, in the Brera palace at Milan was perhaps originally the work of Leonardo's hand; it has unfortunately been entirely retouched and re-drawn, so that no decisive opinion can be formed as to its genuineness.
@@ -5333,15 +5427,21 @@ I cannot here enter into the remarkable history of this work; I can only give an
 
 I may here remind the reader that Leonardo prepared the cartoon in the Sala del Papa of Santa Maria Novella at Florence and worked there from the end of October 1503 till February 1504, and then was busied with the painting in the Sala del Consiglio in the Palazzo della Signoria, till the work was interrupted at the end of May
 1506. (See Milanesi's note to Vasari pp. 43--45 Vol. IV ed. 1880.)
-Vasari, as is well known, describes only one scene or episode of the cartoon--the Battle for the Standard in the foreground of the composition, as it would seem; and this only was ever finished as a mural decoration in the Sala del Consiglio. This portion of the composition is familiar to all from the disfigured copy engraved by Edelinck. Mariette had already very acutely observed that Edelinck must surely have worked from a Flemish copy of the picture. There is in the Louvre a drawing by Rubens (No. 565) which also represents four horsemen fighting round a standard and which agrees with Edelinck's engraving, but the engraving reverses the drawing. An earlier Flemish drawing, such as may have served as the model for both Rubens and Edelinck, is in the Uffizi collection (see Philpots's Photograph, No. 732). It seems to be a work of the second half of the XVIth century, a time when both the picture and the cartoon had already been destroyed. It is apparently the production of a not very skilled hand. Raphael Trichet du Fresne, 1651, mentions that a small picture by Leonardo himself of the Battle of the Standard was then extant in the Tuileries; by this he probably means the painting on panel which is now in the possession of Madame Timbal in Paris, and which has lately been engraved by Haussoullier as a work by Leonardo. The picture, which is very carefully painted, seems to me however to be the work of some unknown Florentine painter, and probably executed within the first ten years of the XVIth century. At the same time, it would seem to be a copy not from Leonardo's cartoon, but from his picture in the Palazzo della Signoria; at any rate this little picture, and the small Flemish drawing in Florence are the oldest finished copies of this episode in the great composition of the Battle of Anghiari.
+Vasari, as is well known, describes only one scene or episode of the cartoon--the Battle for the Standard in the foreground of the composition, as it would seem; and this only was ever finished as a mural decoration in the Sala del Consiglio. This portion of the composition is familiar to all from the disfigured copy engraved by Edelinck. Mariette had already very acutely observed that Edelinck must surely have worked from a Flemish copy of the picture. There is in the Louvre a drawing by Rubens (No. 565) which also represents four horsemen fighting round a standard and which agrees with
+Edelinck's engraving, but the engraving reverses the drawing. An earlier Flemish drawing, such as may have served as the model for both Rubens and Edelinck, is in the Uffizi collection (see
+Philpots's Photograph, No. 732). It seems to be a work of the second half of the XVIth century, a time when both the picture and the cartoon had already been destroyed. It is apparently the production of a not very skilled hand. Raphael Trichet du Fresne, 1651, mentions that a small picture by Leonardo himself of the Battle of the Standard was then extant in the Tuileries; by this he probably means the painting on panel which is now in the possession of Madame Timbal in Paris, and which has lately been engraved by Haussoullier as a work by Leonardo. The picture, which is very carefully painted, seems to me however to be the work of some unknown Florentine painter, and probably executed within the first ten years of the XVIth century. At the same time, it would seem to be a copy not from Leonardo's cartoon, but from his picture in the Palazzo della
+Signoria; at any rate this little picture, and the small Flemish drawing in Florence are the oldest finished copies of this episode in the great composition of the Battle of Anghiari.
 
 In his Life of Raphael, Vasari tells us that Raphael copied certain works of Leonardo's during his stay in Florence. Raphael's first visit to Florence lasted from the middle of October 1504 till July 1505, and he revisited it in the summer of 1506. The hasty sketch, now in the possession of the University of Oxford and reproduced on page 337 also represents the Battle of the Standard and seems to have been made during his first stay, and therefore not from the fresco but from the cartoon; for, on the same sheet we also find, besides an old man's head drawn in Leonardo's style, some studies for the figure of St. John the Martyr which Raphael used in 1505 in his great fresco in the Church of San Severo at Perugia.
 
 Of Leonardo's studies for the Battle of Anghiari I must in the first place point to five, on three of which--Pl. LII 2, Pl. LIII, Pl.
-LVI--we find studies for the episode of the Standard. The standard bearer, who, in the above named copies is seen stooping, holding on to the staff across his shoulder, is immediately recognisable as the left-hand figure in Raphael's sketch, and we find it in a similar attitude in Leonardo's pen and ink drawing in the British Museum--Pl. LII, 2--the lower figure to the right. It is not difficult to identify the same figure in two more complicated groups in the pen and ink drawings, now in the Accademia at Venice--Pl.
+LVI--we find studies for the episode of the Standard. The standard bearer, who, in the above named copies is seen stooping, holding on to the staff across his shoulder, is immediately recognisable as the left-hand figure in Raphael's sketch, and we find it in a similar attitude in Leonardo's pen and ink drawing in the British
+Museum--Pl. LII, 2--the lower figure to the right. It is not difficult to identify the same figure in two more complicated groups in the pen and ink drawings, now in the Accademia at Venice--Pl.
 LIII, and Pl. LIV--where we also find some studies of foot soldiers fighting. On the sheet in the British Museum--Pl. LII, 2--we find, among others, one group of three horses galloping forwards: one horseman is thrown and protects himself with his buckler against the lance thrusts of two others on horseback, who try to pierce him as they ride past. The same action is repeated, with some variation, in two sketches in pen and ink on a third sheet, in the Accademia at Venice, Pl. LV; a coincidence which suggests the probability of such an incident having actually been represented on the cartoon. We are not, it is true, in a position to declare with any certainty which of these three dissimilar sketches may have been the nearest to the group finally adopted in executing the cartoon.
 
-With regard, however, to one of the groups of horsemen it is possible to determine with perfect certainty not only which arrangement was preferred, but the position it occupied in the composition. The group of horsemen on Pl. LVII is a drawing in black chalk at Windsor, which is there attributed to Leonardo, but which appears to me to be the work of Cesare da Sesto, and the Commendatore Giov. Morelli supports me in this view. It can hardly be doubted that da Sesto, as a pupil of Leonardo's, made this drawing from his master's cartoon, if we compare it with the copy made by Raphael--here reproduced, for just above the fighting horseman in Raphael's copy it is possible to detect a horse which is seen from behind, going at a slower pace, with his tail flying out to the right and the same horse may be seen in the very same attitude carrying a dimly sketched rider, in the foreground of Cesare da Sesto's drawing._
+With regard, however, to one of the groups of horsemen it is possible to determine with perfect certainty not only which arrangement was preferred, but the position it occupied in the composition. The group of horsemen on Pl. LVII is a drawing in black chalk at Windsor, which is there attributed to Leonardo, but which appears to me to be the work of Cesare da Sesto, and the
+Commendatore Giov. Morelli supports me in this view. It can hardly be doubted that da Sesto, as a pupil of Leonardo's, made this drawing from his master's cartoon, if we compare it with the copy made by Raphael--here reproduced, for just above the fighting horseman in Raphael's copy it is possible to detect a horse which is seen from behind, going at a slower pace, with his tail flying out to the right and the same horse may be seen in the very same attitude carrying a dimly sketched rider, in the foreground of
+Cesare da Sesto's drawing._
 
 _If a very much rubbed drawing in black chalk at Windsor--Pl.
 LVI--is, as it appears to be, the reversed impression of an original drawing, it is not difficult to supplement from it the portions drawn by Cesare da Sesto. Nay, it may prove possible to reconstruct the whole of the lost cartoon from the mass of materials we now have at hand which we may regard as the nucleus of the composition. A large pen and ink drawing by Raphael in the Dresden collection, representing three horsemen fighting, and another, by Cesare da Sesto, in the Uffizi, of light horsemen fighting are a further contribution which will help us to reconstruct it._
@@ -5360,7 +5460,8 @@ _There are yet a few original drawings by Leonardo which might be mentioned here
 _With regard to the colours and other materials used by Leonardo the reader may be referred to the quotations from the accounts for the picture in question given by Milanesi in his edition of Vasari (Vol.
 IV, p. 44, note) where we find entries of a similar character to those in Leonardo's note books for the year 1505; S. K. M. 12 (see No. 636)._
 
-_That Leonardo was employed in designing decorations and other preparations for high festivals, particularly for the court of Milan, we learn not only from the writings of his contemporaries but from his own incidental allusions; for instance in MS. C. l5b (1), l. 9. In the arrangement of the texts referring to this I have placed those first, in which historical personages are named--Nos. 670-674. Among the descriptions of Allegorical subjects two texts lately found at Oxford have been included, Nos. 676 and 677. They are particularly interesting because they are accompanied by large sketches which render the meaning of the texts perfectly clear. It is very intelligible that in other cases, where there are no illustrative sketches, the notes must necessarily remain obscure or admit of various interpretations. The literature of the time affords ample evidence of the use of such allegorical representations, particularly during the Carnival and in Leonardo's notes we find the Carnival expressly mentioned--Nos. 685 and 704. Vasari in his Life of Pontormo, particularly describes that artist's various undertakings for Carnival festivities. These very graphic descriptions appear to me to throw great light in more ways than one on the meaning of Leonardo's various notes as to allegorical representations and also on mottoes and emblems--Nos. 681-702. In passing judgment on the allegorical sketches and emblems it must not be overlooked that even as pictures they were always accompanied by explanations in words. Several finished drawings of allegorical compositions or figures have been preserved, but as they have no corresponding explanation in the MSS. they had no claim to be reproduced here. The female figure on Pl. XXVI may perhaps be regarded as a study for such an allegorical painting, of which the purport would have been explained by an inscription._
+_That Leonardo was employed in designing decorations and other preparations for high festivals, particularly for the court of
+Milan, we learn not only from the writings of his contemporaries but from his own incidental allusions; for instance in MS. C. l5b (1), l. 9. In the arrangement of the texts referring to this I have placed those first, in which historical personages are named--Nos. 670-674. Among the descriptions of Allegorical subjects two texts lately found at Oxford have been included, Nos. 676 and 677. They are particularly interesting because they are accompanied by large sketches which render the meaning of the texts perfectly clear. It is very intelligible that in other cases, where there are no illustrative sketches, the notes must necessarily remain obscure or admit of various interpretations. The literature of the time affords ample evidence of the use of such allegorical representations, particularly during the Carnival and in Leonardo's notes we find the Carnival expressly mentioned--Nos. 685 and 704. Vasari in his Life of Pontormo, particularly describes that artist's various undertakings for Carnival festivities. These very graphic descriptions appear to me to throw great light in more ways than one on the meaning of Leonardo's various notes as to allegorical representations and also on mottoes and emblems--Nos. 681-702. In passing judgment on the allegorical sketches and emblems it must not be overlooked that even as pictures they were always accompanied by explanations in words. Several finished drawings of allegorical compositions or figures have been preserved, but as they have no corresponding explanation in the MSS. they had no claim to be reproduced here. The female figure on Pl. XXVI may perhaps be regarded as a study for such an allegorical painting, of which the purport would have been explained by an inscription._
 
 On Madonna pictures.
 
@@ -5371,7 +5472,8 @@ On Madonna pictures.
 [Footnote: Photographs of this page have been published by BRAUN, No. 439, and PHILPOT, No. 718.
 
 1. _Incominciai_. We have no other information as to the two
-pictures of the Madonna here spoken of. As Leonardo here tells us that he had begun two Madonnas at the same time, the word '_incominciai_' may be understood to mean that he had begun at the same time preparatory studies for two pictures to be painted later.
+pictures of the Madonna here spoken of. As Leonardo here tells us that he had begun two Madonnas at the same time, the word
+'_incominciai_' may be understood to mean that he had begun at the same time preparatory studies for two pictures to be painted later.
 If this is so, the non-existence of the pictures may be explained by supposing that they were only planned and never executed. I may here mention a few studies for pictures of the Madonna which probably belong to this early time; particularly a drawing in silver-point on bluish tinted paper at Windsor--see Pl. XL, No. 3--, a drawing of which the details have almost disappeared in the original but have been rendered quite distinct in the reproduction; secondly a slight pen and ink sketch in, the Codex VALLARDI, in the Louvre, fol. 64, No. 2316; again a silver point drawing of a Virgin and child drawn over again with the pen in the His de la Salle collection also in the Louvre, No. 101. (See Vicomte BOTH DE TAUZIA, _Notice des dessins de la collection His de la Salle, exposes au Louvre_. Paris 1881, pp. 80, 81.) This drawing is, it is true, traditionally ascribed to Raphael, but the author of the catalogue very justly points out its great resemblance with the sketches for Madonnas in the British Museum which are indisputably Leonardo's. Some of these have been published by Mr. HENRY WALLIS in the Art Journal, New Ser.
 No. 14, Feb. 1882. If the non-existence of the two pictures here alluded to justifies my hypothesis that only studies for such pictures are meant by the text, it may also be supposed that the drawings were made for some comrade in VERROCCHIO'S atelier. (See VASARI, Sansoni's ed. Florence 1880. Vol. IV, p. 564): "_E perche a Lerenzo piaceva fuor di modo la maniera di Lionardo, la seppe cosi bene imitare, che niuno fu che nella pulitezza e nel finir l'opere con diligenza l'imitasse più di lui_." Leonardo's notes give me no opportunity of discussing the pictures executed by him in Florence, before he moved to Milan. So the studies for the unfinished picture of the Adoration of the Magi--in the Uffizi, Florence--cannot be described here, nor would any discussion about the picture in the Louvre "_La Vierge aux Rochers_" be appropriate in the absence of all allusion to it in the MSS. Therefore, when I presently add a few remarks on this painting in explanation of the Master's drawings for it, it will be not merely with a view to facilitate critical researches about the picture now in the National Gallery, London, which by some critics has been pronounced to be a replica of the Louvre picture, but also because I take this opportunity of publishing several finished studies of the Master's which, even if they were not made in Florence but later in Milan, must have been prior to the painting of the Last Supper. The original picture in Paris is at present so disfigured by dust and varnish that the current reproductions in photography actually give evidence more of the injuries to which the picture has been exposed than of the original work itself. The wood-cut given on p. 344, is only intended to give a general notion of the composition. It must be understood that the outline and expression of the heads, which in the picture is obscured but not destroyed, is here altogether missed. The facsimiles which follow are from drawings which appear to me to be studies for "_La Vierge aux Rochers_."
 
@@ -5387,9 +5489,11 @@ The original is at Windsor, No. 223. The reproduction Pl. XLIII is defective in 
 the Windsor collection (Pl. XLIV). The well-known silver-point drawing on pale green paper, in the Louvre, of a boy's head (No. 363 in REISET, _Notice des dessins, Ecoles d'Italie_) seems to me to be a slightly altered copy, either from the original picture or from this red chalk study.
 
 4. A silver-point study on greenish paper, for the head of John the
-Baptist, reproduced on p. 342. This was formerly in the Codex Vallardi and is now exhibited among the drawings in the Louvre. The lights are, in the original, heightened with white; the outlines, particularly round the head and ear, are visibly restored.
+Baptist, reproduced on p. 342. This was formerly in the Codex
+Vallardi and is now exhibited among the drawings in the Louvre. The lights are, in the original, heightened with white; the outlines, particularly round the head and ear, are visibly restored.
 
-There is a study of an outstretched hand--No. 288 in the Windsor collection--which was published in the Grosvenor Gallery Publication, 1878, simply under the title of: "No. 72 Study of a hand, pointing" which, on the other hand, I regard as a copy by a pupil. The action occurs in the kneeling angel of the Paris picture and not in the London copy.
+There is a study of an outstretched hand--No. 288 in the Windsor collection--which was published in the Grosvenor Gallery
+Publication, 1878, simply under the title of: "No. 72 Study of a hand, pointing" which, on the other hand, I regard as a copy by a pupil. The action occurs in the kneeling angel of the Paris picture and not in the London copy.
 
 These four genuine studies form, I believe, a valuable substitute in the absence of any MS. notes referring to the celebrated Paris picture.]
 
@@ -5399,11 +5503,17 @@ Bernardo di Bandino's Portrait.
 
 A tan-coloured small cap, A doublet of black serge, A black jerkin lined A blue coat lined, with fur of foxes' breasts, and the collar of the jerkin covered with black and white stippled velvet Bernardo di Bandino Baroncelli; black hose.
 
-[Footnote: These eleven lines of text are by the side of the pen and ink drawing of a man hanged--Pl. LXII, No. 1. This drawing was exhibited in 1879 at the _Ecole des Beaux-Arts_ in Paris and the compilers of the catalogue amused themselves by giving the victim's name as follows: "_Un pendu, vetu d'une longue robe, les mains liées sur le dos ... Bernardo di Bendino Barontigni, marchand de pantalons_" (see _Catalogue descriptif des Dessins de Mailres anciens exposes a l'Ecole des Beaux Arts_, Paris 1879; No. 83, pp. 9-10). Now, the criminal represented here, is none other than Bernardino di Bandino Baroncelli the murderer of Giuliano de'Medici, whose name as a coadjutor in the conspiracy of the Pazzi has gained a melancholy notoriety by the tragedy of the 26th April 1478.
+[Footnote: These eleven lines of text are by the side of the pen and ink drawing of a man hanged--Pl. LXII, No. 1. This drawing was exhibited in 1879 at the _Ecole des Beaux-Arts_ in Paris and the compilers of the catalogue amused themselves by giving the victim's name as follows: "_Un pendu, vetu d'une longue robe, les mains liées sur le dos ... Bernardo di Bendino Barontigni, marchand de pantalons_" (see _Catalogue descriptif des Dessins de Mailres anciens exposes a l'Ecole des Beaux Arts_, Paris 1879; No. 83, pp. 9-10). Now, the criminal represented here, is none other than
+Bernardino di Bandino Baroncelli the murderer of Giuliano de'Medici, whose name as a coadjutor in the conspiracy of the Pazzi has gained a melancholy notoriety by the tragedy of the 26th April 1478.
 Bernardo was descended from an ancient family and the son of the man who, under King Ferrante, was President of the High Court of Justice in Naples. His ruined fortunes, it would seem, induced him to join the Pazzi; he and Francesco Pazzi were entrusted with the task of murdering Giuliano de'Medici on the fixed day. Their victim not appearing in the cathedral at the hour when they expected him, the two conspirators ran to the palace of the Medici and induced him to accompany them. Giuliano then took his place in the chancel of the Cathedral, and as the officiating priest raised the Host--the sign agreed upon--Bernardo stabbed the unsuspecting Giuliano in the breast with a short sword; Giuliano stepped backwards and fell dead.
-The attempt on Lorenzo's life however, by the other conspirators at the same moment, failed of success. Bernardo no sooner saw that Lorenzo tried to make his escape towards the sacristy, than he rushed upon him, and struck down Francesco Nori who endeavoured to protect Lorenzo. How Lorenzo then took refuge behind the brazen doors of the sacristy, and how, as soon as Giuliano's death was made known, the further plans of the conspirators were defeated, while a terrible vengeance overtook all the perpetrators and accomplices, this is no place to tell. Bernardo Bandini alone seemed to be favoured by fortune; he hid first in the tower of the Cathedral, and then escaped undiscovered from Florence. Poliziano, who was with Lorenzo in the Cathedral, says in his 'Conjurationis Pactianae Commentarium': "_Bandinus fugitans in Tiphernatem incidit, a quo in aciem receptus Senas pervenit_." And Gino Capponi in summing up the reports of the numerous contemporary narrators of the event, says:
+The attempt on Lorenzo's life however, by the other conspirators at the same moment, failed of success. Bernardo no sooner saw that Lorenzo tried to make his escape towards the sacristy, than he rushed upon him, and struck down Francesco Nori who endeavoured to protect Lorenzo. How Lorenzo then took refuge behind the brazen doors of the sacristy, and how, as soon as Giuliano's death was made known, the further plans of the conspirators were defeated, while a terrible vengeance overtook all the perpetrators and accomplices, this is no place to tell. Bernardo Bandini alone seemed to be favoured by fortune; he hid first in the tower of the Cathedral, and then escaped undiscovered from Florence. Poliziano, who was with Lorenzo in the Cathedral, says in his 'Conjurationis Pactianae
+Commentarium': "_Bandinus fugitans in Tiphernatem incidit, a quo in aciem receptus Senas pervenit_." And Gino Capponi in summing up the reports of the numerous contemporary narrators of the event, says:
 "_Bernardo Bandini ricoverato in Costantinopoli, fu per ordine del Sultano preso e consegnato a un Antonio di Bernardino dei Medici, che Lorenzo aveva mandato apposta in Turchia: così era grande la potenza di quest' uomo e grande la voglia di farne mostra e che non restasse in vita chi aveagli ucciso il fratello, fu egli applicato appena giunto_" (_Storia della Republica di Firenze II_, 377, 378).
-Details about the dates may be found in the _Chronichetta di Belfredello Strinati Alfieri_: "_Bernardo di Bandino Bandini sopradetto ne venne preso da Gostantinopoti a dì 14. Dicembre 1479 e disaminato, che fu al Bargello, fu impiccato alle finestre di detto Bargello allato alla Doana a dì 29. Dicembre MCCCCLXXIX che pochi dì stette_." It may however be mentioned with reference to the mode of writing the name of the assassin that, though most of his contemporaries wrote Bernardo Bandini, in the _Breve Chronicon Caroli Petri de Joanninis_ he is called Bernardo di Bandini Baroncelli; and, in the _Sententiae Domini Matthaei de Toscana_, Bernardus Joannis Bandini de Baroncellis, as is written on Leonardo's drawing of him when hanged. Now VASARI, in the life of _Andrea del Castagno_ (Vol. II, 680; ed. Milanesi 1878), tells us that in 1478 this painter was commissioned by order of the Signoria to represent the members of the Pazzi conspiracy as traitors, on the facade of the Palazzo del Podestà--the Bargello. This statement is obviously founded on a mistake, for Andrea del Castagno was already dead in 1457. He had however been commissioned to paint Rinaldo degli Albizzi, when declared a rebel and exiled in 1434, and his adherents, as hanging head downwards; and in consequence he had acquired the nickname of Andrea degl' Impiccati. On the 21st July 1478 the Council of Eight came to the following resolution: "_item servatis etc. deliberaverunt et santiaverunt Sandro Botticelli pro ejus labore in pingendo proditores flor. quadraginta largos_" (see G. MILANESI, _Arch. star. VI_ (1862) p. 5 note.)
+Details about the dates may be found in the _Chronichetta di
+Belfredello Strinati Alfieri_: "_Bernardo di Bandino Bandini sopradetto ne venne preso da Gostantinopoti a dì 14. Dicembre 1479 e disaminato, che fu al Bargello, fu impiccato alle finestre di detto Bargello allato alla Doana a dì 29. Dicembre MCCCCLXXIX che pochi dì stette_." It may however be mentioned with reference to the mode of writing the name of the assassin that, though most of his contemporaries wrote Bernardo Bandini, in the _Breve Chronicon
+Caroli Petri de Joanninis_ he is called Bernardo di Bandini
+Baroncelli; and, in the _Sententiae Domini Matthaei de Toscana_, Bernardus Joannis Bandini de Baroncellis, as is written on
+Leonardo's drawing of him when hanged. Now VASARI, in the life of _Andrea del Castagno_ (Vol. II, 680; ed. Milanesi 1878), tells us that in 1478 this painter was commissioned by order of the Signoria to represent the members of the Pazzi conspiracy as traitors, on the facade of the Palazzo del Podestà--the Bargello. This statement is obviously founded on a mistake, for Andrea del Castagno was already dead in 1457. He had however been commissioned to paint Rinaldo degli Albizzi, when declared a rebel and exiled in 1434, and his adherents, as hanging head downwards; and in consequence he had acquired the nickname of Andrea degl' Impiccati. On the 21st July 1478 the Council of Eight came to the following resolution: "_item servatis etc. deliberaverunt et santiaverunt Sandro Botticelli pro ejus labore in pingendo proditores flor. quadraginta largos_" (see G. MILANESI, _Arch. star. VI_ (1862) p. 5 note.)
 
 As has been told, Giuliano de' Medici was murdered on the 26th April 1478, and we see by this that only three months later Botticelli was paid for his painting of the "_proditores_". We can however hardly suppose that all the members of the conspiracy were depicted by him in fresco on the facade of the palace, since no fewer than eighty had been condemned to death. We have no means of knowing whether, besides Botticelli, any other painters, perhaps Leonardo, was commissioned, when the criminals had been hanged in person out of the windows of the Palazzo del Podestà to represent them there afterwards in effigy in memory of their disgrace. Nor do we know whether the assassin who had escaped may at first not have been provisionally represented as hanged in effigy. Now, when we try to connect the historical facts with this drawing by Leonardo reproduced on Pl. LXII, No. I, and the full description of the conspirator's dress and its colour on the same sheet, there seems to be no reasonable doubt that Bernardo Bandini is here represented as he was actually hanged on December 29th, 1479, after his capture at Constantinople. The dress is certainly not that in which he committed the murder. A long furred coat might very well be worn at Constantinople or at Florence in December, but hardly in April. The doubt remains whether Leonardo described Bernardo's dress so fully because it struck him as remarkable, or whether we may not rather suppose that this sketch was actually made from nature with the intention of using it as a study for a wall painting to be executed.
 It cannot be denied that the drawing has all the appearance of having been made for this purpose. Be this as it may, the sketch under discussion proves, at any rate, that Leonardo was in Florence in December 1479, and the note that accompanies it is valuable as adding one more characteristic specimen to the very small number of his MSS. that can be proved to have been written between 1470 and
@@ -5456,10 +5566,13 @@ Philip, Simon, Matthew, Thomas, James the Greater, Peter, Philip, Andrew, Bartho
                          Messer  Rinaldo   degli
                                       Albizzi
 
-Begin with the address of Niccolo Piccinino to the soldiers and the banished Florentines among whom are Messer Rinaldo degli Albizzi and other Florentines. Then let it be shown how he first mounted on horseback in armour; and the whole army came after him--40 squadrons of cavalry, and 2000 foot soldiers went with him. Very early in the morning the Patriarch went up a hill to reconnoitre the country, that is the hills, fields and the valley watered by a river; and from thence he beheld Niccolo Picinino coming from Borgo San Sepolcro with his people, and with a great dust; and perceiving them he returned to the camp of his own people and addressed them. Having spoken he prayed to God with clasped hands, when there appeared a cloud in which Saint Peter appeared and spoke to the Patriarch.--500 cavalry were sent forward by the Patriarch to hinder or check the rush of the enemy. In the foremost troop Francesco the son of Niccolo Piccinino [24] was the first to attack the bridge which was held by the Patriarch and the Florentines. Beyond the bridge to his left he sent forward some infantry to engage ours, who drove them back, among whom was their captain Micheletto [29] whose lot it was to be that day at the head of the army. Here, at this bridge there is a severe struggle; our men conquer and the enemy is repulsed.
+Begin with the address of Niccolo Piccinino to the soldiers and the banished Florentines among whom are Messer Rinaldo degli Albizzi and other Florentines. Then let it be shown how he first mounted on horseback in armour; and the whole army came after him--40 squadrons of cavalry, and 2000 foot soldiers went with him. Very early in the morning the Patriarch went up a hill to reconnoitre the country, that is the hills, fields and the valley watered by a river; and from thence he beheld Niccolo Picinino coming from Borgo San
+Sepolcro with his people, and with a great dust; and perceiving them he returned to the camp of his own people and addressed them. Having spoken he prayed to God with clasped hands, when there appeared a cloud in which Saint Peter appeared and spoke to the Patriarch.--500 cavalry were sent forward by the Patriarch to hinder or check the rush of the enemy. In the foremost troop Francesco the son of
+Niccolo Piccinino [24] was the first to attack the bridge which was held by the Patriarch and the Florentines. Beyond the bridge to his left he sent forward some infantry to engage ours, who drove them back, among whom was their captain Micheletto [29] whose lot it was to be that day at the head of the army. Here, at this bridge there is a severe struggle; our men conquer and the enemy is repulsed.
 Here Guido and Astorre, his brother, the Lord of Faenza with a great number of men, re-formed and renewed the fight, and rushed upon the Florentines with such force that they recovered the bridge and pushed forward as far as the tents. But Simonetto advanced with 600 horse, and fell upon the enemy and drove them back once more from the place, and recaptured the bridge; and behind him came more men with 2000 horse soldiers. And thus for a long time they fought with varying fortune. But then the Patriarch, in order to divert the enemy, sent forward Niccolo da Pisa [44] and Napoleone Orsino, a beardless lad, followed by a great multitude of men, and then was done another great feat of arms. At the same time Niccolo Piccinino urged forward the remnant of his men, who once more made ours give way; and if it had not been that the Patriarch set himself at their head and, by his words and deeds controlled the captains, our soldiers would have taken to flight. The Patriarch had some artillery placed on the hill and with these he dispersed the enemy's infantry; and the disorder was so complete that Niccolo began to call back his son and all his men, and they took to flight towards Borgo. And then began a great slaughter of men; none escaped but the foremost of those who had fled or who hid themselves. The battle continued until sunset, when the Patriarch gave his mind to recalling his men and burying the dead, and afterwards a trophy was erected.
 
-[Footnote: 669. This passage does not seem to me to be in Leonardo's hand, though it has hitherto been generally accepted as genuine. Not only is the writing unlike his, but the spelling also is quite different. I would suggest that this passage is a description of the events of the battle drawn up for the Painter by order of the Signoria, perhaps by some historian commissioned by them, to serve as a scheme or programme of the work. The whole tenor of the style seems to me to argue in favour of this theory; and besides, it would be in no way surprising that such a document should have been preserved among Leonardo's autographs.]
+[Footnote: 669. This passage does not seem to me to be in Leonardo's hand, though it has hitherto been generally accepted as genuine. Not only is the writing unlike his, but the spelling also is quite different. I would suggest that this passage is a description of the events of the battle drawn up for the Painter by order of the
+Signoria, perhaps by some historian commissioned by them, to serve as a scheme or programme of the work. The whole tenor of the style seems to me to argue in favour of this theory; and besides, it would be in no way surprising that such a document should have been preserved among Leonardo's autographs.]
 
 Allegorical representations referring to the duke of Milan
 (670-673).
@@ -5488,7 +5601,8 @@ Of tricks [_or_ of magpies] and of burlesque poems [_or_ of starlings].
 
 Those who trust themselves to live near him, and who will be a large crowd, these shall all die cruel deaths; and fathers and mothers together with their families will be devoured and killed by cruel creatures.
 
-[Footnote: 1--10 have already been published by _Amoretti_ in _Memorie Storiche_ cap. XII. He adds this note with regard to Gualtieri: "_A questo M. Gualtieri come ad uomo generoso e benefico scrive il Bellincioni un Sonetto (pag, 174) per chiedergli un piacere; e 'l Tantio rendendo ragione a Lodovico il Moro, perche pubblicasse le Rime del Bellincioni; ciò hammi imposto, gli dice: l'humano fidele, prudente e sollicito executore delli tuoi comandamenti Gualtero, che fa in tutte le cose ove tu possi far utile, ogni studio vi metti._" A somewhat mysterious and evidently allegorical composition--a pen and ink drawing--at Windsor, see PL LVIII, contains a group of figures in which perhaps the idea is worked out which is spoken of in the text, lines 1-5.]
+[Footnote: 1--10 have already been published by _Amoretti_ in _Memorie Storiche_ cap. XII. He adds this note with regard to
+Gualtieri: "_A questo M. Gualtieri come ad uomo generoso e benefico scrive il Bellincioni un Sonetto (pag, 174) per chiedergli un piacere; e 'l Tantio rendendo ragione a Lodovico il Moro, perche pubblicasse le Rime del Bellincioni; ciò hammi imposto, gli dice: l'humano fidele, prudente e sollicito executore delli tuoi comandamenti Gualtero, che fa in tutte le cose ove tu possi far utile, ogni studio vi metti._" A somewhat mysterious and evidently allegorical composition--a pen and ink drawing--at Windsor, see PL LVIII, contains a group of figures in which perhaps the idea is worked out which is spoken of in the text, lines 1-5.]
 
 673.
 
@@ -5623,7 +5737,8 @@ List of drawings.
 
 [Footnote: 680. This has already been published by AMORETTI _Memorie storiche_ cap. XVI. His reading varies somewhat from that here given, _e. g._ l. 5 and 6. _Certi Sangirolami in su d'una figura_; and instead of I. 13. _Un San Bastiano_.]
 
-[Footnote: 680. 9. _Molti disegni di gruppi_. VASARI in his life of Leonardo (IV, 21, ed. MILANESI 1880) says: "_Oltreché perse tempo fino a disegnare_ gruppi _di corde fatti con ordine, e che da un capo seguissi tutto il resto fino all' altro, tanto che s'empiessi un tondo; che se ne vede in istampa uno difficilissimo e molto bello, e nel mezzo vi sono queste parole: Leonardus Vinci Accademia_". _Gruppi_ must here be understood as a technical expression for those twisted ornaments which are well known through wood cuts. AMORETTI mentions six different ones in the Ambrosian Library. I am indebted to M. DELABORDE for kindly informing me that the original blocks of these are preserved in his department in the Bibliothèque Nationale in Paris. On the cover of these volumes is a copy from one of them. The size of the original is 23 1/2 centimetres by 26 1/4. The centre portion of another is given on p.
+[Footnote: 680. 9. _Molti disegni di gruppi_. VASARI in his life of Leonardo (IV, 21, ed. MILANESI 1880) says: "_Oltreché perse tempo fino a disegnare_ gruppi _di corde fatti con ordine, e che da un capo seguissi tutto il resto fino all' altro, tanto che s'empiessi un tondo; che se ne vede in istampa uno difficilissimo e molto bello, e nel mezzo vi sono queste parole: Leonardus Vinci
+Accademia_". _Gruppi_ must here be understood as a technical expression for those twisted ornaments which are well known through wood cuts. AMORETTI mentions six different ones in the Ambrosian Library. I am indebted to M. DELABORDE for kindly informing me that the original blocks of these are preserved in his department in the Bibliothèque Nationale in Paris. On the cover of these volumes is a copy from one of them. The size of the original is 23 1/2 centimetres by 26 1/4. The centre portion of another is given on p.
 361. G. Govi remarks on these ornaments (_Saggio_ p. 22): "_Codesti
 gruppi eran probabilmente destinati a servir di modello a ferri da rilegatori per adornar le cartelle degli scolari (?). Fregi somigliantissimi a questi troviamo infatti impressi in oro sui cartoni di vari volumi contemporanei, e li vediam pur figurare nelle lettere iniziali di alcune edizioni del tempo._"
 
@@ -5847,7 +5962,8 @@ A DRESS FOR THE CARNIVAL.
 To make a beautiful dress cut it in thin cloth and give it an odoriferous varnish, made of oil of turpentine and of varnish in grain, with a pierced stencil, which must be wetted, that it may not stick to the cloth; and this stencil may be made in a pattern of knots which afterwards may be filled up with black and the ground with white millet.[Footnote 7: The grains of black and white millet would stick to the varnish and look like embroidery.]
 
 [Footnote: Ser Giuliano, da Vinci the painter's brother, had been commissioned, with some others, to order and to execute the garments of the Allegorical figures for the Carnival at Florence in 1515--16;
-VASARI however is incorrect in saying of the Florentine Carnival of 1513: "_equelli che feciono ed ordinarono gli abiti delle figure furono Ser Piero da Vinci, padre di Lonardo, e Bernardino di Giordano, bellissimi ingegni_" (See MILANESI'S ed. Voi. VI, pg.
+VASARI however is incorrect in saying of the Florentine Carnival of 1513: "_equelli che feciono ed ordinarono gli abiti delle figure furono Ser Piero da Vinci, padre di Lonardo, e Bernardino di
+Giordano, bellissimi ingegni_" (See MILANESI'S ed. Voi. VI, pg.
 251.)]
 
 705.
@@ -5873,18 +5989,25 @@ There is less cause for surprise at finding that the equestrian statue of France
 
 In arranging these notes on sculpture I have given the precedence to those which treat of the casting of the monument, not merely because they are the fullest, but more especially with a view to reconstructing the monument, an achievement which really almost lies within our reach by combining and comparing the whole of the materials now brought to light, alike in notes and in sketches.
 
-A good deal of the first two passages, Nos. 710 and 711, which refer to this subject seems obscure and incomprehensible; still, they supplement each other and one contributes in no small degree to the comprehension of the other. A very interesting and instructive commentary on these passages may be found in the fourth chapter of Vasari's Introduzione della Scultura under the title "Come si fanno i modelli per fare di bronzo le figure grandi e picciole, e come le forme per buttarle; come si armino di ferri, e come si gettino di metallo," &c. Among the drawings of models of the moulds for casting we find only one which seems to represent the horse in the act of galloping--No. 713. All the other designs show the horse as pacing quietly and as these studies of the horse are accompanied by copious notes as to the method of casting, the question as to the position of the horse in the model finally selected, seems to be decided by preponderating evidence. "Il cavallo dello Sforza"--C. Boito remarks very appositely in the Saggio on page 26, "doveva sembrare fratello al cavallo del Colleoni. E si direbbe che questo fosse figlio del cavallo del Gattamelata, il quale pare figlio di uno dei quattro cavalli che stavano forse sull' Arco di Nerone in Roma" (now at Venice). The publication of the Saggio also contains the reproduction of a drawing in red chalk, representing a horse walking to the left and supported by a scaffolding, given here on Pl. LXXVI, No. 1. It must remain uncertain whether this represents the model as it stood during the preparations for casting it, or whether--as seems to me highly improbable--this sketch shows the model as it was exhibited in 1493 on the Piazza del Castello in Milan under a triumphal arch, on the occasion of the marriage of the Emperor Maximilian to Bianca Maria Sforza. The only important point here is to prove that strong evidence seems to show that, of the numerous studies for the equestrian statue, only those which represent the horse pacing agree with the schemes of the final plans.
+A good deal of the first two passages, Nos. 710 and 711, which refer to this subject seems obscure and incomprehensible; still, they supplement each other and one contributes in no small degree to the comprehension of the other. A very interesting and instructive commentary on these passages may be found in the fourth chapter of Vasari's Introduzione della Scultura under the title "Come si fanno i modelli per fare di bronzo le figure grandi e picciole, e come le forme per buttarle; come si armino di ferri, e come si gettino di metallo," &c. Among the drawings of models of the moulds for casting we find only one which seems to represent the horse in the act of galloping--No. 713. All the other designs show the horse as pacing quietly and as these studies of the horse are accompanied by copious notes as to the method of casting, the question as to the position of the horse in the model finally selected, seems to be decided by preponderating evidence. "Il cavallo dello Sforza"--C. Boito remarks very appositely in the Saggio on page 26, "doveva sembrare fratello al cavallo del Colleoni. E si direbbe che questo fosse figlio del cavallo del Gattamelata, il quale pare figlio di uno dei quattro cavalli che stavano forse sull' Arco di Nerone in Roma" (now at Venice). The publication of the Saggio also contains the reproduction of a drawing in red chalk, representing a horse walking to the left and supported by a scaffolding, given here on Pl. LXXVI, No. 1. It must remain uncertain whether this represents the model as it stood during the preparations for casting it, or whether--as seems to me highly improbable--this sketch shows the model as it was exhibited in 1493 on the Piazza del Castello in Milan under a triumphal arch, on the occasion of the marriage of the Emperor
+Maximilian to Bianca Maria Sforza. The only important point here is to prove that strong evidence seems to show that, of the numerous studies for the equestrian statue, only those which represent the horse pacing agree with the schemes of the final plans.
 
 The second group of preparatory sketches, representing the horse as galloping, must therefore be considered separately, a distinction which, in recapitulating the history of the origin of the monument seems justified by the note given under No. 720.
 
-Galeazza Maria Sforza was assassinated in 1476 before his scheme for erecting a monument to his father Francesco Sforza could be carried into effect. In the following year Ludovico il Moro the young aspirant to the throne was exiled to Pisa, and only returned to Milan in 1479 when he was Lord (Governatore) of the State of Milan, in 1480 after the minister Cecco Simonetta had been murdered. It may have been soon after this that Ludovico il Moro announced a competition for an equestrian statue, and it is tolerably certain that Antonio del Pollajuolo took part in it, from this passage in Vasari's Life of this artist: "E si trovo, dopo la morte sua, il disegno e modello che a Lodovico Sforza egli aveva fatto per la statua a cavallo di Francesco Sforza, duca di Milano; il quale disegno e nel nostro Libro, in due modi: in uno egli ha sotto Verona; nell'altro, egli tutto armato, e sopra un basamento pieno di battaglie, fa saltare il cavallo addosso a un armato; ma la cagione perche non mettesse questi disegni in opera, non ho gia potuto sapere." One of Pollajuolo's drawings, as here described, has lately been discovered by Senatore Giovanni Morelli in the Munich Pinacothek. Here the profile of the horseman is a portrait of Francesco Duke of Milan, and under the horse, who is galloping to the left, we see a warrior thrown and lying on the ground; precisely the same idea as we find in some of Leonardo's designs for the monument, as on Pl. LXVI, LXVII, LXVIII, LXIX and LXXII No. 1; and, as it is impossible to explain this remarkable coincidence by supposing that either artist borrowed it from the other, we can only conclude that in the terms of the competition the subject proposed was the Duke on a horse in full gallop, with a fallen foe under its hoofs.
+Galeazza Maria Sforza was assassinated in 1476 before his scheme for erecting a monument to his father Francesco Sforza could be carried into effect. In the following year Ludovico il Moro the young aspirant to the throne was exiled to Pisa, and only returned to Milan in 1479 when he was Lord (Governatore) of the State of Milan, in 1480 after the minister Cecco Simonetta had been murdered. It may have been soon after this that Ludovico il Moro announced a competition for an equestrian statue, and it is tolerably certain that Antonio del Pollajuolo took part in it, from this passage in Vasari's Life of this artist: "E si trovo, dopo la morte sua, il disegno e modello che a Lodovico Sforza egli aveva fatto per la statua a cavallo di Francesco Sforza, duca di Milano; il quale disegno e nel nostro Libro, in due modi: in uno egli ha sotto
+Verona; nell'altro, egli tutto armato, e sopra un basamento pieno di battaglie, fa saltare il cavallo addosso a un armato; ma la cagione perche non mettesse questi disegni in opera, non ho gia potuto sapere." One of Pollajuolo's drawings, as here described, has lately been discovered by Senatore Giovanni Morelli in the Munich
+Pinacothek. Here the profile of the horseman is a portrait of
+Francesco Duke of Milan, and under the horse, who is galloping to the left, we see a warrior thrown and lying on the ground; precisely the same idea as we find in some of Leonardo's designs for the monument, as on Pl. LXVI, LXVII, LXVIII, LXIX and LXXII No. 1; and, as it is impossible to explain this remarkable coincidence by supposing that either artist borrowed it from the other, we can only conclude that in the terms of the competition the subject proposed was the Duke on a horse in full gallop, with a fallen foe under its hoofs.
 
 Leonardo may have been in the competition there and then, but the means for executing the monument do not seem to have been at once forthcoming. It was not perhaps until some years later that Leonardo in a letter to the Duke (No. 719) reminded him of the project for the monument. Then, after he had obeyed a summons to Milan, the plan seems to have been so far modified, perhaps in consequence of a remonstrance on the part of the artist, that a pacing horse was substituted for one galloping, and it may have been at the same time that the colossal dimensions of the statue were first decided on.
-The designs given on Pl. LXX, LXXI, LXXII, 2 and 3, LXXIII and LXXIV and on pp. 4 and 24, as well as three sketches on Pl. LXIX may be studied with reference to the project in its new form, though it is hardly possible to believe that in either of these we see the design as it was actually carried out. It is probable that in Milan Leonardo worked less on drawings, than in making small models of wax and clay as preparatory to his larger model. Among the drawings enumerated above, one in black chalk, Pl. LXXIII--the upper sketch on the right hand side, reminds us strongly of the antique statue of Marcus Aurelius. If, as it would seem, Leonardo had not until then visited Rome, he might easily have known this statue from drawings by his former master and friend Verrocchio, for Verrocchio had been in Rome for a long time between 1470 and 1480. In 1473 Pope Sixtus IV had this antique equestrian statue restored and placed on a new pedestal in front of the church of San Giovanni in Luterano.
-Leonardo, although he was painting independently as early as in 1472 is still spoken of as working in Verrocchio's studio in 1477. Two years later the Venetian senate decided on erecting an equestrian statue to Colleoni; and as Verrocchio, to whom the work was entrusted, did not at once move from Florence to Venice--where he died in 1488 before the casting was completed--but on the contrary remained in Florence for some years, perhaps even till 1485, Leonardo probably had the opportunity of seeing all his designs for the equestrian statue at Venice and the red chalk drawing on Pl.
+The designs given on Pl. LXX, LXXI, LXXII, 2 and 3, LXXIII and LXXIV and on pp. 4 and 24, as well as three sketches on Pl. LXIX may be studied with reference to the project in its new form, though it is hardly possible to believe that in either of these we see the design as it was actually carried out. It is probable that in Milan
+Leonardo worked less on drawings, than in making small models of wax and clay as preparatory to his larger model. Among the drawings enumerated above, one in black chalk, Pl. LXXIII--the upper sketch on the right hand side, reminds us strongly of the antique statue of Marcus Aurelius. If, as it would seem, Leonardo had not until then visited Rome, he might easily have known this statue from drawings by his former master and friend Verrocchio, for Verrocchio had been in Rome for a long time between 1470 and 1480. In 1473 Pope Sixtus IV had this antique equestrian statue restored and placed on a new pedestal in front of the church of San Giovanni in Luterano.
+Leonardo, although he was painting independently as early as in 1472 is still spoken of as working in Verrocchio's studio in 1477. Two years later the Venetian senate decided on erecting an equestrian statue to Colleoni; and as Verrocchio, to whom the work was entrusted, did not at once move from Florence to Venice--where he died in 1488 before the casting was completed--but on the contrary remained in Florence for some years, perhaps even till 1485,
+Leonardo probably had the opportunity of seeing all his designs for the equestrian statue at Venice and the red chalk drawing on Pl.
 LXXIV may be a reminiscence of it.
 
-The pen and ink drawing on Pl. LXXII, No. 3, reminds us of Donatello's statue of Gattamelata at Padua. However it does not appear that Leonardo was ever at Padua before 1499, but we may conclude that he took a special interest in this early bronze statue and the reports he could procure of it, form an incidental remark which is to be found in C. A. 145a; 432a, and which will be given in Vol. II under Ricordi or Memoranda. Among the studies--in the widest sense of the word--made in preparation statue we may include the Anatomy of the Horse which Lomazzo and Vas mention; the most important parts of this work still exist in the Queen's Li Windsor.
+The pen and ink drawing on Pl. LXXII, No. 3, reminds us of
+Donatello's statue of Gattamelata at Padua. However it does not appear that Leonardo was ever at Padua before 1499, but we may conclude that he took a special interest in this early bronze statue and the reports he could procure of it, form an incidental remark which is to be found in C. A. 145a; 432a, and which will be given in Vol. II under Ricordi or Memoranda. Among the studies--in the widest sense of the word--made in preparation statue we may include the Anatomy of the Horse which Lomazzo and Vas mention; the most important parts of this work still exist in the Queen's Li Windsor.
 It was beyond a doubt compiled by Leonardo when at Milan; only interesting records to be found among these designs are reproduced in Nos. 716a but it must be pointed out that out of 40 sheets of studies of the movements of the belonging to that treatise, a horse in full gallop occurs but once.
 
 If we may trust the account given by Paulus Jovius--about l527-- Leonardo's horse was represented as "vehementer incitatus et anhelatus". Jovius had probably seen the model exhibited at Milan; but, need we, in fact, infer from this description that the horse was galloping? Compare Vasari's description of the Gattamelata monument at Padua: "Egli [Donatello] vi ando ben volentieri, e fece il cavallo di bronzo, che e in sulla piazza di Sant Antonio, nel quale si dimostra lo sbuffamento ed il fremito del cavallo, ed il grande animo e la fierezza vivacissimamente espressa dall'arte nella figura che lo cavalca".
@@ -5897,7 +6020,8 @@ I must in these remarks confine myself strictly to the task in hand and give no 
 LXXVI No. 1 is in the MS. C. A. (see No. 7l2) and the fragmentary pen and ink drawing on page 4 is in the Ambrosian Library. The drawings from Windsor on Pl. LXVI have undergone a trifling reduction from the size of the originals.
 
 There can no longer be the slightest doubt that the well-known engraving of several horsemen (Passavant, Le Peintre-Graveur, Vol.
-V, p. 181, No. 3) is only a copy after original drawings by Leonardo, executed by some unknown engraver; we have only to compare the engraving with the facsimiles of drawings on Pl. LXV, No. 2, Pl.
+V, p. 181, No. 3) is only a copy after original drawings by
+Leonardo, executed by some unknown engraver; we have only to compare the engraving with the facsimiles of drawings on Pl. LXV, No. 2, Pl.
 LXVII, LXVIII and LXIX which, it is quite evident, have served as models for the engraver.
 
 On Pl. LXV No. 1, in the larger sketch to the right hand, only the base is distinctly visible, the figure of the horseman is effaced.
@@ -5910,10 +6034,15 @@ strictly constitutes the pedestal of the horse. The lower portion of the aedicul
 On looking over the numerous studies in which the horse is not galloping but merely walking forward, we find only one drawing for the pedestal, and this, to accord with the altered character of the statue, is quieter and simpler in style (Pl. LXXIV). It rises almost vertically from the ground and is exactly as long as the pacing horse. The whole base is here arranged either as an independent baldaquin or else as a projecting canopy over a recess in which the figure of the deceased Duke is seen lying on his sarcophagus; in the latter case it was probably intended as a tomb inside a church.
 Here, too, it was intended to fill the angles with trophies or captive warriors. Probably only No. 724 in the text refers to the work for the base of the monument.
 
-If we compare the last mentioned sketch with the description of a plan for an equestrian monument to Gian Giacomo Trivulzio (No. 725) it seems by no means impossible that this drawing is a preparatory study for the very monument concerning which the manuscript gives us detailed information. We have no historical record regarding this sketch nor do the archives in the Trivulzio Palace give us any information. The simple monument to the great general in San Nazaro Maggiore in Milan consists merely of a sarcophagus placed in recess high on the wall of an octagonal chapel. The figure of the warrior is lying on the sarcophagus, on which his name is inscribed; a piece of sculpture which is certainly not Leonardo's work. Gian Giacomo Trivulzio died at Chartres in 1518, only five months before Leonardo, and it seems to me highly improbable that this should have been the date of this sketch; under these circumstances it would have been done under the auspices of Francis I, but the Italian general was certainly not in favour with the French monarch at the time. Gian Giacomo Trivulzio was a sworn foe to Ludovico il Moro, whom he strove for years to overthrow. On the 6th September 1499 he marched victorious into Milan at the head of a French army. In a short time, however, he was forced to quit Milan again when Ludovico il Moro bore down upon the city with a force of Swiss troops. On the 15th of April following, after defeating Lodovico at Novara, Trivulzio once more entered Milan as a Conqueror, but his hopes of becoming _Governatore_ of the place were soon wrecked by intrigue.
+If we compare the last mentioned sketch with the description of a plan for an equestrian monument to Gian Giacomo Trivulzio (No. 725) it seems by no means impossible that this drawing is a preparatory study for the very monument concerning which the manuscript gives us detailed information. We have no historical record regarding this sketch nor do the archives in the Trivulzio Palace give us any information. The simple monument to the great general in San Nazaro Maggiore in Milan consists merely of a sarcophagus placed in recess high on the wall of an octagonal chapel. The figure of the warrior is lying on the sarcophagus, on which his name is inscribed; a piece of sculpture which is certainly not Leonardo's work. Gian Giacomo Trivulzio died at Chartres in 1518, only five months before
+Leonardo, and it seems to me highly improbable that this should have been the date of this sketch; under these circumstances it would have been done under the auspices of Francis I, but the Italian general was certainly not in favour with the French monarch at the time. Gian Giacomo Trivulzio was a sworn foe to Ludovico il Moro, whom he strove for years to overthrow. On the 6th September 1499 he marched victorious into Milan at the head of a French army. In a short time, however, he was forced to quit Milan again when Ludovico il Moro bore down upon the city with a force of Swiss troops. On the 15th of April following, after defeating Lodovico at Novara,
+Trivulzio once more entered Milan as a Conqueror, but his hopes of becoming _Governatore_ of the place were soon wrecked by intrigue.
 This victory and triumph, historians tell us, were signalised by acts of vengeance against the dethroned Sforza, and it might have been particularly flattering to him that the casting and construction of the Sforza monument were suspended for the time.
 
-It must have been at this moment--as it seems to me--that he commissioned the artist to prepare designs for his own monument, which he probably intended should find a place in the Cathedral or in some other church. He, the husband of Margherita di Nicolino Colleoni, would have thought that he had a claim to the same distinction and public homage as his less illustrious connection had received at the hands of the Venetian republic. It was at this very time that Trivulzio had a medal struck with a bust portrait of himself and the following remarkable inscription on the reverse:_ DEO FAVENTE--1499--DICTVS--10--IA--EXPVLIT--LVDOVICV--SF-- (Sfortiam) DVC-- (ducem) MLI (Mediolani)--NOIE (nomine)--REGIS--FRANCORVM--EODEM--ANN --(anno) RED'T (redit)--LVS (Ludovicus)--SVPERATVS ET CAPTVS--EST--AB--EO. _In the Library of the Palazzo Trivulzio there is a MS. of Callimachus Siculus written at the end of the XVth or beginning of the XVIth century. At the beginning of this MS. there is an exquisite illuminated miniature of an equestrian statue with the name of the general on the base; it is however very doubtful whether this has any connection with Leonardo's design.
+It must have been at this moment--as it seems to me--that he commissioned the artist to prepare designs for his own monument, which he probably intended should find a place in the Cathedral or in some other church. He, the husband of Margherita di Nicolino Colleoni, would have thought that he had a claim to the same distinction and public homage as his less illustrious connection had received at the hands of the Venetian republic. It was at this very time that Trivulzio had a medal struck with a bust portrait of himself and the following remarkable inscription on the reverse:_ DEO FAVENTE--1499--DICTVS--10--IA--EXPVLIT--LVDOVICV--SF--
+(Sfortiam) DVC-- (ducem) MLI (Mediolani)--NOIE
+(nomine)--REGIS--FRANCORVM--EODEM--ANN --(anno) RED'T (redit)--LVS (Ludovicus)--SVPERATVS ET CAPTVS--EST--AB--EO. _In the Library of the Palazzo Trivulzio there is a MS. of Callimachus Siculus written at the end of the XVth or beginning of the XVIth century. At the beginning of this MS. there is an exquisite illuminated miniature of an equestrian statue with the name of the general on the base; it is however very doubtful whether this has any connection with
+Leonardo's design.
 
 Nos. 731-740, which treat of casting bronze, have probably a very indirect bearing on the arrangements made for casting the equestrian statue of Francesco Sforza. Some portions evidently relate to the casting of cannon. Still, in our researches about Leonardo's work on the monument, we may refer to them as giving us some clue to the process of bronze casting at that period.
 
@@ -5941,7 +6070,8 @@ Degree--point--minute--minim.
 
 Sculptured figures which appear in motion, will, in their standing position, actually look as if they were falling forward.
 
-[Footnote: _figure di rilievo_. Leonardo applies this term exclusively to wholly detached figures, especially to those standing free. This note apparently refers to some particular case, though we have no knowledge of what that may have been. If we suppose it to refer to the first model of the equestrian statue of Francesco Sforza (see the introduction to the notes on Sculpture) this observation may be regarded as one of his arguments for abandoning the first scheme of the Sforza Monument, in which the horse was to be galloping (see page 2). It is also in favour of this theory that the note is written in a manuscript volume already completed in
+[Footnote: _figure di rilievo_. Leonardo applies this term exclusively to wholly detached figures, especially to those standing free. This note apparently refers to some particular case, though we have no knowledge of what that may have been. If we suppose it to refer to the first model of the equestrian statue of Francesco
+Sforza (see the introduction to the notes on Sculpture) this observation may be regarded as one of his arguments for abandoning the first scheme of the Sforza Monument, in which the horse was to be galloping (see page 2). It is also in favour of this theory that the note is written in a manuscript volume already completed in
 1492. Leonardo's opinions as to the shortcomings of plastic works
 when compared with paintings are given under No. 655 and 656.]
 
@@ -6310,7 +6440,8 @@ OF LUTING THE FURNACE WITHIN.
 
 The furnace must be luted before you put the metal in it, with earth from Valenza, and over that with ashes.
 
-[Footnote 1. 2.: _Terra di Valenza_.--Valenza is north of Alessandria on the Po.]
+[Footnote 1. 2.: _Terra di Valenza_.--Valenza is north of
+Alessandria on the Po.]
 
 OF RESTORING THE METAL WHEN IT IS BECOMING COOL.
 
@@ -6342,7 +6473,8 @@ _Until now very little has been known regarding Leonardo's labours in the domain
 
 _Leonardo's writings on Architecture are dispersed among a large number of MSS., and it would be scarcely possible to master their contents without the opportunity of arranging, sorting and comparing the whole mass of materials, so as to have some comprehensive idea of the whole. The sketches, when isolated and considered by themselves, might appear to be of but little value; it is not till we understand their general purport, from comparing them with each other, that we can form any just estimate of their true worth._
 
-_Leonardo seems to have had a project for writing a complete and separate treatise on Architecture, such as his predecessors and contemporaries had composed--Leon Battista Alberti, Filarete, Francesco di Giorgio and perhaps also Bramante. But, on the other hand, it cannot be denied that possibly no such scheme was connected with the isolated notes and researches, treating on special questions, which are given in this work; that he was merely working at problems in which, for some reason or other he took a special interest._
+_Leonardo seems to have had a project for writing a complete and separate treatise on Architecture, such as his predecessors and contemporaries had composed--Leon Battista Alberti, Filarete,
+Francesco di Giorgio and perhaps also Bramante. But, on the other hand, it cannot be denied that possibly no such scheme was connected with the isolated notes and researches, treating on special questions, which are given in this work; that he was merely working at problems in which, for some reason or other he took a special interest._
 
 _A great number of important buildings were constructed in Lombardy during the period between 1472 and 1499, and among them there are several by unknown architects, of so high an artistic merit, that it is certainly not improbable that either Bramante or Leonardo da Vinci may have been, directly or indirectly, concerned in their erection._
 
@@ -6406,7 +6538,8 @@ _II. Plans for canals and streets in a town.
 
 Pl. LXXIX, 1. and 2, (MS. B, 37b, see No. 745, and MS. B. 36a, see No. 746). A Plan for streets and canals inside a town, by which the cellars of the houses are made accessible in boats.
 
-The third text given under No. 747 refers to works executed by Leonardo in France._
+The third text given under No. 747 refers to works executed by
+Leonardo in France._
 
 745.
 
@@ -6428,7 +6561,8 @@ The main underground channel does not receive turbid water, but that water runs 
 
 Lines 1-11 are written to the right of the plan lines 11-13 underneath it. J. P. R.]
 
-[Footnote 10: _Romolontino_ is Romorantin, South of Orleans in France.]
+[Footnote 10: _Romolontino_ is Romorantin, South of Orleans in
+France.]
 
 _III. Castles and Villas.
 
@@ -6483,7 +6617,9 @@ The mezzanines should be vaulted, and the vaults will be stronger in proportion 
 The ties of oak must be enclosed in the walls in order to be protected from fire.
 
 [Footnote: The remarks accompanying the plan reproduced on Pl.
-LXXXI, No. 2 are as follows: Above, to the left: "_in_ a _angholo stia la guardia de la sstalla_" (in the angle _a_ may be the keeper of the stable). Below are the words "_strada dabosa_" (road to Amboise), parallel with this "_fossa br 40_" (the moat 40 braccia) fixing the width of the moat. In the large court surrounded by a portico "_in terre No.--Largha br.80 e lugha br 120_." To the right of the castle is a large basin for aquatic sports with the words "_Giostre colle nave cioe li giostra li stieno sopra le na_" (Jousting in boats that is the men are to be in boats). J. P. R.]
+LXXXI, No. 2 are as follows: Above, to the left: "_in_ a _angholo stia la guardia de la sstalla_" (in the angle _a_ may be the keeper of the stable). Below are the words "_strada dabosa_" (road to
+Amboise), parallel with this "_fossa br 40_" (the moat 40 braccia) fixing the width of the moat. In the large court surrounded by a portico "_in terre No.--Largha br.80 e lugha br 120_." To the right of the castle is a large basin for aquatic sports with the words "_Giostre colle nave cioe li giostra li stieno sopra le na_"
+(Jousting in boats that is the men are to be in boats). J. P. R.]
 
 The privies must be numerous and going one into the other in order that the stench may not penetrate into the dwellings., and all their doors must shut off themselves with counterpoises.
 
@@ -6505,9 +6641,11 @@ The pavilion in the garden of the Duchess of Milan.
 
 The plan of the pavilion which is in the middle of the labyrinth of the Duke of Milan.
 
-[Footnote: This passage was first published by AMORETTI in _Memorie Storiche_ Cap. X: Una sua opera da riportarsi a quest' anno fu il bagno fatto per la duchessa Beatrice nel parco o giardino del Castello. Lionardo non solo ne disegno il piccolo edifizio a foggia di padiglione, nel cod. segnato Q. 3, dandone anche separatamente la pianta; ma sotto vi scrisse: Padiglione del giardino della duchessa; e sotto la pianta: Fondamento del padiglione ch'e nel mezzo del labirinto del duca di Milano; nessuna data e presso il padiglione, disegnato nella pagina 12, ma poco sopra fra molti circoli intrecciati vedesi = 10 Luglio 1492 = e nella pagina 2 presso ad alcuni disegni di legumi qualcheduno ha letto Settembre 1482 in vece di 1492, come dovea scriverevi, e probabilmente scrisse Lionardo.
+[Footnote: This passage was first published by AMORETTI in _Memorie Storiche_ Cap. X: Una sua opera da riportarsi a quest' anno fu il bagno fatto per la duchessa Beatrice nel parco o giardino del
+Castello. Lionardo non solo ne disegno il piccolo edifizio a foggia di padiglione, nel cod. segnato Q. 3, dandone anche separatamente la pianta; ma sotto vi scrisse: Padiglione del giardino della duchessa; e sotto la pianta: Fondamento del padiglione ch'e nel mezzo del labirinto del duca di Milano; nessuna data e presso il padiglione, disegnato nella pagina 12, ma poco sopra fra molti circoli intrecciati vedesi = 10 Luglio 1492 = e nella pagina 2 presso ad alcuni disegni di legumi qualcheduno ha letto Settembre 1482 in vece di 1492, come dovea scriverevi, e probabilmente scrisse Lionardo.
 
-The original text however hardly bears the interpretation put upon it by AMORETTI. He is mistaken as to the mark on the MS. as well as in his statements as to the date, for the MS. in question has no date; the date he gives occurs, on the contrary, in another note-book. Finally, it appears to me quite an open question whether Leonardo was the architect who carried out the construction of the dome-like Pavilion here shown in section, or of the ground plan of the Pavilion drawn by the side of it. Must we, in fact, suppose that "_il duca di Milano_" here mentioned was, as has been generally assumed, Ludovico il Moro? He did not hold this title from the Emperor before 1494; till that date he was only called _Governatore_ and Leonardo in speaking of him, mentions him generally as "_il Moro_" even after 1494. On January 18, 1491, he married Beatrice d'Este the daughter of Ercole I, Duke of Ferrara. She died on the 2nd January 1497, and for the reasons I have given it seems improbable that it should be this princess who is here spoken of as the "_Duchessa di Milano_". From the style of the handwriting it appears to me to be beyond all doubt that the MS. B, from which this passage is taken, is older than the dated MSS. of 1492 and 1493. In that case the Duke of Milan here mentioned would be Gian Galeazzo (1469-1494) and the Duchess would be his wife Isabella of Aragon, to whom he was married on the second February 1489. J. P. R.]
+The original text however hardly bears the interpretation put upon it by AMORETTI. He is mistaken as to the mark on the MS. as well as in his statements as to the date, for the MS. in question has no date; the date he gives occurs, on the contrary, in another note-book. Finally, it appears to me quite an open question whether Leonardo was the architect who carried out the construction of the dome-like Pavilion here shown in section, or of the ground plan of the Pavilion drawn by the side of it. Must we, in fact, suppose that "_il duca di Milano_" here mentioned was, as has been generally assumed, Ludovico il Moro? He did not hold this title from the
+Emperor before 1494; till that date he was only called _Governatore_ and Leonardo in speaking of him, mentions him generally as "_il Moro_" even after 1494. On January 18, 1491, he married Beatrice d'Este the daughter of Ercole I, Duke of Ferrara. She died on the 2nd January 1497, and for the reasons I have given it seems improbable that it should be this princess who is here spoken of as the "_Duchessa di Milano_". From the style of the handwriting it appears to me to be beyond all doubt that the MS. B, from which this passage is taken, is older than the dated MSS. of 1492 and 1493. In that case the Duke of Milan here mentioned would be Gian Galeazzo (1469-1494) and the Duchess would be his wife Isabella of Aragon, to whom he was married on the second February 1489. J. P. R.]
 
 752.
 
@@ -6545,13 +6683,16 @@ This subject has been more extensively treated by Leonardo in drawings than in w
 In these sketches Leonardo seems to have exhausted every imaginable combination. [Footnote 1: In MS. B, 32b (see Pl. C III, No. 2) we find eight geometrical patterns, each drawn in a square; and in MS.
 C.A., fol. 87 to 98 form a whole series of patterns done with the same intention.] The results of some of these problems are perhaps not quite satisfactory; still they cannot be considered to give evidence of a want of taste or of any other defect in Leonardo s architectural capacity. They were no doubt intended exclusively for his own instruction, and, before all, as it seems, to illustrate the features or consequences resulting from a given principle._
 
-_I have already, in another place,_ [Footnote 1: Les Projets Primitifs pour la Basilique de St. Pierre de Rome, par Bramante, Raphael etc.,Vol. I, p. 2.] _pointed out the law of construction for buildings crowned by a large dome: namely, that such a dome, to produce the greatest effect possible, should rise either from the centre of a Greek cross, or from the centre of a structure of which the plan has some symmetrical affinity to a circle, this circle being at the same time the centre of the whole plan of the building.
+_I have already, in another place,_ [Footnote 1: Les Projets
+Primitifs pour la Basilique de St. Pierre de Rome, par Bramante, Raphael etc.,Vol. I, p. 2.] _pointed out the law of construction for buildings crowned by a large dome: namely, that such a dome, to produce the greatest effect possible, should rise either from the centre of a Greek cross, or from the centre of a structure of which the plan has some symmetrical affinity to a circle, this circle being at the same time the centre of the whole plan of the building.
 
 Leonardo's sketches show that he was fully aware, as was to be expected, of this truth. Few of them exhibit the form of a Latin cross, and when this is met with, it generally gives evidence of the determination to assign as prominent a part as possible to the dome in the general effect of the building.
 
-While it is evident, on the one hand, that the greater number of these domes had no particular purpose, not being designed for execution, on the other hand several reasons may be found for Leonardo's perseverance in his studies of the subject.
+While it is evident, on the one hand, that the greater number of these domes had no particular purpose, not being designed for execution, on the other hand several reasons may be found for
+Leonardo's perseverance in his studies of the subject.
 
-Besides the theoretical interest of the question for Leonardo and his_ Trattato _and besides the taste for domes prevailing at that time, it seems likely that the intended erection of some building of the first importance like the Duomos of Pavia and Como, the church of Sta. Maria delle Grazie at Milan, and the construction of a Dome or central Tower_ (Tiburio) _on the cathedral of Milan, may have stimulated Leonardo to undertake a general and thorough investigation of the subject; whilst Leonardo's intercourse with Bramante for ten years or more, can hardly have remained without influence in this matter. In fact now that some of this great Architect's studies for S. Peter's at Rome have at last become known, he must be considered henceforth as the greatest master of Dome-Architecture that ever existed. His influence, direct or indirect even on a genius like Leonardo seems the more likely, since Leonardo's sketches reveal a style most similar to that of Bramante, whose name indeed, occurs twice in Leonardo's manuscript notes. It must not be forgotten that Leonardo was a Florentine; the characteristic form of the two principal domes of Florence, Sta.
+Besides the theoretical interest of the question for Leonardo and his_ Trattato _and besides the taste for domes prevailing at that time, it seems likely that the intended erection of some building of the first importance like the Duomos of Pavia and Como, the church of Sta. Maria delle Grazie at Milan, and the construction of a Dome or central Tower_ (Tiburio) _on the cathedral of Milan, may have stimulated Leonardo to undertake a general and thorough investigation of the subject; whilst Leonardo's intercourse with Bramante for ten years or more, can hardly have remained without influence in this matter. In fact now that some of this great
+Architect's studies for S. Peter's at Rome have at last become known, he must be considered henceforth as the greatest master of Dome-Architecture that ever existed. His influence, direct or indirect even on a genius like Leonardo seems the more likely, since Leonardo's sketches reveal a style most similar to that of Bramante, whose name indeed, occurs twice in Leonardo's manuscript notes. It must not be forgotten that Leonardo was a Florentine; the characteristic form of the two principal domes of Florence, Sta.
 Maria del Fiore and the Battisterio, constantly appear as leading features in his sketches.
 
 The church of San Lorenzo at Milan, was at that time still intact.
@@ -6627,9 +6768,11 @@ In b) The chapels are dissimilar; those which terminate the principal axes being
 a. First Class.
 
 The Chapel_ "degli Angeli," _at Florence, built only to a height of about 20 feet by Brunellesco, may be considered as the prototype of this group; and, indeed it probably suggested it. The fact that we see in MS. B. 11b (Pl. XCIV, No. 3) by the side of Brunellesco's plan for the Basilica of Sto. Spirito at Florence, a plan almost identical with that of the_ Capella degli Angeli, _confirms this supposition. Only two small differences, or we may say improvements, have been introduced by Leonardo. Firstly the back of the chapels contains a third niche, and each angle of the Octagon a folded pilaster like those in Bramante's_ Sagrestia di S. M. presso San Satiro _at Milan, instead of an interval between the two pilasters as seen in the Battistero at Florence and in the Sacristy of Sto.
-Spirito in the same town and also in the above named chapel by Brunellesco.
+Spirito in the same town and also in the above named chapel by
+Brunellesco.
 
-The first set of sketches which come under consideration have at first sight the appearance of mere geometrical studies. They seem to have been suggested by the plan given on page 44 Fig. 2 (MS. B, 55a) in the centre of which is written_ "Santa Maria in perticha da Pavia", _at the place marked A on the reproduction.
+The first set of sketches which come under consideration have at first sight the appearance of mere geometrical studies. They seem to have been suggested by the plan given on page 44 Fig. 2 (MS. B, 55a) in the centre of which is written_ "Santa Maria in perticha da
+Pavia", _at the place marked A on the reproduction.
 
 a) (MS. B, 34b, page 44 Fig. 3). In the middle of each side a column is added, and in the axes of the intercolumnar spaces a second row of columns forms an aisle round the octagon. These are placed at the intersection of a system of semicircles, of which the sixteen columns on the sides of the octagon are the centres.
 
@@ -6661,7 +6804,8 @@ C. by octagonal chapels:
 
 a) MS. B, 21a; Pl. LXXXVIII, No. 4.
 
-b) No. 2 on the same plate. Underneath there is the remark:_ "quest'e come le 8 cappele ano a essere facte" _(this is how the eight chapels are to be executed).
+b) No. 2 on the same plate. Underneath there is the remark:_
+"quest'e come le 8 cappele ano a essere facte" _(this is how the eight chapels are to be executed).
 
 c) Pl. LXXXVIII, No. 5. Elevation to the plans on the same sheet, it is accompanied by the note:_ "ciasscuno de' 9 tiburi no'uole - passare l'alteza - di - 2 - quadri" _(neither of the 9 domes must exceed the height of two squares).
 
@@ -6752,7 +6896,8 @@ Suggested by San Lorenzo at Milan.
 
 In MS. C. A. 266 IIb, 8l2b there is a plan almost identical with that of San Lorenzo. The diagonal sides of the irregular octagon are not indicated.
 
-If it could be proved that the arches which, in the actual church, exist on these sides in the first story, were added in 1574 by Martimo Bassi, then this plan and the following section would be still nearer the original state of San Lorenzo than at present. A reproduction of this slightly sketched plan has not been possible.
+If it could be proved that the arches which, in the actual church, exist on these sides in the first story, were added in 1574 by
+Martimo Bassi, then this plan and the following section would be still nearer the original state of San Lorenzo than at present. A reproduction of this slightly sketched plan has not been possible.
 It may however be understood from Pl. LXXXVIII No. 3, by suppressing the four pillars corresponding to the apses.
 
 Pl. LXXXVII No. 1 shows the section in elevation corresponding with the above-named plan. The recessed chapels are decorated with large shells in the halfdomes like the arrangement in San Lorenzo, but with proportions like those of Bramante's Sacristy of Santa Maria presso S. Satiro.
@@ -6764,7 +6909,8 @@ Pl. XCI No. 1. Plan showing a type deprived of aisles and comprised in a square 
 
 756.
 
-This edifice is inhabited [accessible] below and above, like San Sepolcro, and it is the same above as below, except that the upper story has the dome _c d_; and the [Footnote: The church of San Sepolcro at Milan, founded in 1030 and repeatedly rebuilt after the middle of the XVIth century, still stands over the crypt of the original structure.] lower has the dome _a b_, and when you enter into the crypt, you descend 10 steps, and when you mount into the upper you ascend 20 steps, which, with 1/3 braccio for each, make 10 braccia, and this is the height between one floor of the church and the other.
+This edifice is inhabited [accessible] below and above, like San Sepolcro, and it is the same above as below, except that the upper story has the dome _c d_; and the [Footnote: The church of San
+Sepolcro at Milan, founded in 1030 and repeatedly rebuilt after the middle of the XVIth century, still stands over the crypt of the original structure.] lower has the dome _a b_, and when you enter into the crypt, you descend 10 steps, and when you mount into the upper you ascend 20 steps, which, with 1/3 braccio for each, make 10 braccia, and this is the height between one floor of the church and the other.
 
 _Above the plan on the same sheet is a view of the exterior. By the aid of these two figures and the description, sections of the edifice may easily be reconstructed. But the section drawn on the left side of the building seems not to be in keeping with the same plan, notwithstanding the explanatory note written underneath it:
 "dentro il difitio di sopra" (interior of the edifice above)[Footnote 1: _The small inner dome corresponds to_ a b _on the plan--it rises from the lower church into the upper-- above, and larger, rises the dome_ c d. _The aisles above and below thus correspond_ (e di sopra come di sotto, salvoche etc.). _The only difference is, that in the section Leonardo has not taken the trouble to make the form octagonal, but has merely sketched circular lines in perspective._ J. P. R._].
@@ -6840,14 +6986,18 @@ The section of a gallery given in the sketch to the right below shows the roof t
 
 The construction of the vaults resembles those in the galleries of some etruscan tumuli, for instance the Regulini Galeassi tomb at Cervetri (lately discovered) and also that of the chamber and passages of the pyramid of Cheops and of the treasury of Atreus at Mycenae.
 
-The upper cone displays not only analogies with the monuments mentioned in the note, but also with Etruscan tumuli, such as the Cocumella tomb at Vulci, and the Regulini Galeassi tomb_[Footnote 1: _See_ FERSGUSON, _Handbook of Architecture, I,_ 291.]. _The whole scheme is one of the most magnificent in the history of Architecture.
+The upper cone displays not only analogies with the monuments mentioned in the note, but also with Etruscan tumuli, such as the Cocumella tomb at Vulci, and the Regulini Galeassi tomb_[Footnote 1: _See_ FERSGUSON, _Handbook of Architecture, I,_ 291.]. _The whole scheme is one of the most magnificent in the history of
+Architecture.
 
-It would be difficult to decide as to whether any monument he had seen suggested this idea to Leonardo, but it is worth while to enquire, if any monument, or group of monuments of an earlier date may be supposed to have done so._[Footnote 2: _There are, in Algiers, two Monuments, commonly called_ "Le Madracen" _and_ "Le tombeau de la Chretienne," _which somewhat resemble Leonardo's design. They are known to have served as the Mausolea of the Kings of Mauritania. Pomponius Mela, the geographer of the time of the Emperor Claudius, describes them as having been_ "Monumentum commune regiae gentis." _See_ Le Madracen, Rapport fait par M. le Grand Rabbin AB. CAHEN, Constantine 1873--Memoire sur les fouilles executees au Madras'en .. par le Colonel BRUNON, Constantine l873.--Deux Mausolees Africains, le Madracen et le tombeau de la Chretienne par M. J. DE LAURIERE, Tours l874.--Le tombeau de la Chretienne, Mausolee des rois Mauritaniens par M. BERBRUGGER, Alger 1867.--_I am indebted to M. LE BLANC, of the Institut, and M. LUD, LALANNE, Bibliothecaire of the Institut for having first pointed out to me the resemblance between these monuments; while M. ANT. HERON DE VlLLEFOSSE of the Louvre was kind enough to place the abovementioned rare works at my disposal. Leonardo's observations on the coast of Africa are given later in this work. The Herodium near Bethlehem in Palestine_ (Jebel el Fureidis, _the Frank Mountain) was, according to the latest researches, constructed on a very similar plan. See_ Der Frankenberg, von Baurath C. SCHICK in Jerusalem, Zeitschrift des Deutschen Palastina-Vereins, _Leipzag_ 1880, _Vol. III, pages_ 88-99 _and Plates IV and V._ J. P. R.]
+It would be difficult to decide as to whether any monument he had seen suggested this idea to Leonardo, but it is worth while to enquire, if any monument, or group of monuments of an earlier date may be supposed to have done so._[Footnote 2: _There are, in
+Algiers, two Monuments, commonly called_ "Le Madracen" _and_ "Le tombeau de la Chretienne," _which somewhat resemble Leonardo's design. They are known to have served as the Mausolea of the Kings of Mauritania. Pomponius Mela, the geographer of the time of the Emperor Claudius, describes them as having been_ "Monumentum commune regiae gentis." _See_ Le Madracen, Rapport fait par M. le Grand Rabbin AB. CAHEN, Constantine 1873--Memoire sur les fouilles executees au Madras'en .. par le Colonel BRUNON, Constantine l873.--Deux Mausolees Africains, le Madracen et le tombeau de la Chretienne par M. J. DE LAURIERE, Tours l874.--Le tombeau de la Chretienne, Mausolee des rois Mauritaniens par M. BERBRUGGER, Alger 1867.--_I am indebted to M. LE BLANC, of the Institut, and M. LUD, LALANNE, Bibliothecaire of the Institut for having first pointed out to me the resemblance between these monuments; while M. ANT. HERON DE VlLLEFOSSE of the Louvre was kind enough to place the abovementioned rare works at my disposal. Leonardo's observations on the coast of Africa are given later in this work. The Herodium near Bethlehem in Palestine_ (Jebel el Fureidis, _the Frank Mountain) was, according to the latest researches, constructed on a very similar plan. See_ Der Frankenberg, von Baurath C. SCHICK in
+Jerusalem, Zeitschrift des Deutschen Palastina-Vereins, _Leipzag_ 1880, _Vol. III, pages_ 88-99 _and Plates IV and V._ J. P. R.]
 
 _E. Studies for the Central Tower, or Tiburio of Milan Cathedral.
 
 Towards the end of the fifteenth century the Fabbricceria del Duomo had to settle on the choice of a model for the crowning and central part of this vast building. We learn from a notice published by G.
-L. Calvi [Footnote: G. L. CALVI, Notizie sulla vita e sulle opere dei principali architetti scultori e pittori che fiorirono in Milano, Part III, 20. See also: H. DE GEYMULLER, Les projets primitifs etc. I, 37 and 116-119.--The Fabbricceria of the Duomo has lately begun the publication of the archives, which may possibly tell us more about the part taken by Leonardo, than has hitherto been known.] that among the artists who presented models in the year 1488 were: Bramante, Pietro da Gorgonzola, Luca Paperio (Fancelli), and Leonardo da Vinci.--
+L. Calvi [Footnote: G. L. CALVI, Notizie sulla vita e sulle opere dei principali architetti scultori e pittori che fiorirono in
+Milano, Part III, 20. See also: H. DE GEYMULLER, Les projets primitifs etc. I, 37 and 116-119.--The Fabbricceria of the Duomo has lately begun the publication of the archives, which may possibly tell us more about the part taken by Leonardo, than has hitherto been known.] that among the artists who presented models in the year 1488 were: Bramante, Pietro da Gorgonzola, Luca Paperio (Fancelli), and Leonardo da Vinci.--
 
 Several sketches by Leonardo refer to this important project:
 
@@ -6902,7 +7052,8 @@ _F. The Project for lifting up the Battistero of Florence and setting it on a ba
 
 _Among the very few details Vasari gives as to the architectural studies of Leonardo, we read: "And among these models and designs there was one by way of which he showed several times to many ingenious citizens who then governed Florence, his readiness to lift up without ruining it, the church of San Giovanni in Florence (the Battistero, opposite the Duomo) in order to place under it the missing basement with steps; he supported his assertions with reasons so persuasive, that while he spoke the undertaking seemed feasable, although every one of his hearers, when he had departed, could see by himself the impossibility of so vast an undertaking."_
 
-[Footnote: _This latter statement of Vasari's must be considered to be exaggerated. I may refer here to some data given by_ LIBRI, Histoire des sciences mathematiques en Italie (II, 216, 217): "On a cru dans ces derniers temps faire un miracle en mecanique en effectuant ce transport, et cependant des l'annee 1455, Gaspard Nadi et Aristote de Fioravantio avaient transporte, a une distance considerable, la tour de la Magione de Bologne, avec ses fondements, qui avait presque quatre-vingts pieds de haut. Le continuateur de la chronique de Pugliola dit que le trajet fut de 35 pieds et que durant le transport auquel le chroniqueur affirme avoir assiste, il arriva un accident grave qui fit pencher de trois pieds la tour pendant qu'elle etait suspendue, mais que cet accident fut promptement repare (Muratori, Scriptores rer. ital. Tom. XVIII, col. 717, 718). Alidosi a rapporte une note ou Nadi rend compte de ce transport avec une rare simplicite. D'apres cette note, on voit que les operations de ce genre n'etaient pas nouvelles. Celle-ci ne couta que 150 livres (monnaie d'alors) y compris le cadeau que le Legat fit aux deux mecaniciens. Dans la meme annee, Aristote redressa le clocher de Cento, qui penchait de plus de cinq pieds (Alidosi, instruttione p. 188-- Muratori, Scriptores rer. ital., tom. XXIII, col. 888.--Bossii, chronica Mediol., 1492, in-fol. ad ann. 1455). On ne concoit pas comment les historiens des beaux-arts ont pu negliger de tels hommes." J. P. R.]
+[Footnote: _This latter statement of Vasari's must be considered to be exaggerated. I may refer here to some data given by_ LIBRI,
+Histoire des sciences mathematiques en Italie (II, 216, 217): "On a cru dans ces derniers temps faire un miracle en mecanique en effectuant ce transport, et cependant des l'annee 1455, Gaspard Nadi et Aristote de Fioravantio avaient transporte, a une distance considerable, la tour de la Magione de Bologne, avec ses fondements, qui avait presque quatre-vingts pieds de haut. Le continuateur de la chronique de Pugliola dit que le trajet fut de 35 pieds et que durant le transport auquel le chroniqueur affirme avoir assiste, il arriva un accident grave qui fit pencher de trois pieds la tour pendant qu'elle etait suspendue, mais que cet accident fut promptement repare (Muratori, Scriptores rer. ital. Tom. XVIII, col. 717, 718). Alidosi a rapporte une note ou Nadi rend compte de ce transport avec une rare simplicite. D'apres cette note, on voit que les operations de ce genre n'etaient pas nouvelles. Celle-ci ne couta que 150 livres (monnaie d'alors) y compris le cadeau que le Legat fit aux deux mecaniciens. Dans la meme annee, Aristote redressa le clocher de Cento, qui penchait de plus de cinq pieds (Alidosi, instruttione p. 188-- Muratori, Scriptores rer. ital., tom. XXIII, col. 888.--Bossii, chronica Mediol., 1492, in-fol. ad ann. 1455). On ne concoit pas comment les historiens des beaux-arts ont pu negliger de tels hommes." J. P. R.]
 
 _In the MS. C. A. fol. 293, there are two sketches which possibly might have a bearing on this bold enterprise. We find there a plan of a circular or polygonal edifice surrounded by semicircular arches in an oblique position. These may be taken for the foundation of the steps and of the new platform. In the perspective elevation the same edifice, forming a polygon, is shown as lifted up and resting on a circle of inverted arches which rest on an other circle of arches in the ordinary position, but so placed that the inverted arches above rest on the spandrels of the lower range._
 
@@ -6922,9 +7073,12 @@ _V. Palace architecture.
 
 But a small number of Leonardo's drawings refer to the architecture of palaces, and our knowledge is small as to what style Leonardo might have adopted for such buildings.
 
-Pl. CII No. 1 (W. XVIII). A small portion of a facade of a palace in two stories, somewhat resembling Alberti's Palazzo Rucellai.--Compare with this Bramante's painted front of the Casa Silvestri, and a painting by Montorfano in San Pietro in Gessate at Milan, third chapel on the left hand side and also with Bramante's palaces at Rome. The pilasters with arabesques, the rustica between them, and the figures over the window may be painted or in sgraffito. The original is drawn in red chalk.
+Pl. CII No. 1 (W. XVIII). A small portion of a facade of a palace in two stories, somewhat resembling Alberti's Palazzo
+Rucellai.--Compare with this Bramante's painted front of the Casa Silvestri, and a painting by Montorfano in San Pietro in Gessate at Milan, third chapel on the left hand side and also with Bramante's palaces at Rome. The pilasters with arabesques, the rustica between them, and the figures over the window may be painted or in sgraffito. The original is drawn in red chalk.
 
-Pl. LXXXI No. 1 (MS. Tr. 42). Sketch of a palace with battlements and decorations, most likely graffiti; the details remind us of those in the Castello at Vigevano._ [Footnote 1: _Count GIULIO PORRO, in his valuable contribution to the_ Archivio Storico Lombardo, Anno VIII, Fasc. IV (31 Dec. 1881): Leonardo da Vinci, Libro di Annotazioni e Memorie, _refers to this in the following note:_ "Alla pag. 41 vi e uno schizzo di volta ed accanto scrisse: 'il pilastro sara charicho in su 6' e potrebbe darsi che si riferisse alla cupola della chiesa delle Grazie tanto piu che a pag. 42 vi e un disegno che rassomiglia assai al basamento che oggi si vede nella parte esterna del coro di quella chiesa." _This may however be doubted. The drawing, here referred to, on page 41 of the same manuscript, is reproduced on Pl. C No. 4 and described on page 61 as being a study for the cupola of the Duomo of Milan._ J. P. R.]
+Pl. LXXXI No. 1 (MS. Tr. 42). Sketch of a palace with battlements and decorations, most likely graffiti; the details remind us of those in the Castello at Vigevano._ [Footnote 1: _Count GIULIO
+PORRO, in his valuable contribution to the_ Archivio Storico
+Lombardo, Anno VIII, Fasc. IV (31 Dec. 1881): Leonardo da Vinci, Libro di Annotazioni e Memorie, _refers to this in the following note:_ "Alla pag. 41 vi e uno schizzo di volta ed accanto scrisse: 'il pilastro sara charicho in su 6' e potrebbe darsi che si riferisse alla cupola della chiesa delle Grazie tanto piu che a pag. 42 vi e un disegno che rassomiglia assai al basamento che oggi si vede nella parte esterna del coro di quella chiesa." _This may however be doubted. The drawing, here referred to, on page 41 of the same manuscript, is reproduced on Pl. C No. 4 and described on page 61 as being a study for the cupola of the Duomo of Milan._ J. P. R.]
 
 _MS. Mz. 0", contains a design for a palace or house with a loggia in the middle of the first story, over which rises an attic with a Pediment reproduced on page 67. The details drawn close by on the left seem to indicate an arrangement of coupled columns against the wall of a first story.
 
@@ -6989,7 +7143,8 @@ B toro superiore  .  .  .  .  .    toro superiore
 5B toro iferiore  .  .  .  .  .  .  toro iferiore
 6B latastro    .  .  .  .  .  .  .   .    plintho
 
-[Footnote: No explanation can be offered of the meaning of the letter B, which precedes each name. It may be meant for _basa_ (base). Perhaps it refers to some author on architecture or an architect (Bramante?) who employed the designations, thus marked for the mouldings. 3. _troclea._ Philander: _Trochlea sive trochalia aut rechanum._ 6. _Laterculus_ or _latastrum_ is the Latin name for _Plinthus_ (pi lambda Xiv) but Vitruvius adopted this Greek name and "latastro" seems to have been little in use. It is to be found besides the text given above, as far as I am aware, only two drawings of the Uffizi Collection, where in one instance, it indicates the _abacus_ of a Doric capital.]
+[Footnote: No explanation can be offered of the meaning of the letter B, which precedes each name. It may be meant for _basa_
+(base). Perhaps it refers to some author on architecture or an architect (Bramante?) who employed the designations, thus marked for the mouldings. 3. _troclea._ Philander: _Trochlea sive trochalia aut rechanum._ 6. _Laterculus_ or _latastrum_ is the Latin name for _Plinthus_ (pi lambda Xiv) but Vitruvius adopted this Greek name and "latastro" seems to have been little in use. It is to be found besides the text given above, as far as I am aware, only two drawings of the Uffizi Collection, where in one instance, it indicates the _abacus_ of a Doric capital.]
 
 765.
 
@@ -7046,7 +7201,8 @@ _XIII.
 
 Theoretical writings on Architecture.
 
-Leonardo's original writings on the theory of Architecture have come down to us only in a fragmentary state; still, there seems to be no doubt that he himself did not complete them. It would seem that Leonardo entertained the idea of writing a large and connected book on Architecture; and it is quite evident that the materials we possess, which can be proved to have been written at different periods, were noted down with a more or less definite aim and purpose. They might all be collected under the one title: "Studies on the Strength of Materials". Among them the investigations on the subject of fissures in walls are particularly thorough, and very fully reported; these passages are also especially interesting, because Leonardo was certainly the first writer on architecture who ever treated the subject at all. Here, as in all other cases Leonardo carefully avoids all abstract argument. His data are not derived from the principles of algebra, but from the laws of mechanics, and his method throughout is strictly experimental.
+Leonardo's original writings on the theory of Architecture have come down to us only in a fragmentary state; still, there seems to be no doubt that he himself did not complete them. It would seem that Leonardo entertained the idea of writing a large and connected book on Architecture; and it is quite evident that the materials we possess, which can be proved to have been written at different periods, were noted down with a more or less definite aim and purpose. They might all be collected under the one title: "Studies on the Strength of Materials". Among them the investigations on the subject of fissures in walls are particularly thorough, and very fully reported; these passages are also especially interesting, because Leonardo was certainly the first writer on architecture who ever treated the subject at all. Here, as in all other cases
+Leonardo carefully avoids all abstract argument. His data are not derived from the principles of algebra, but from the laws of mechanics, and his method throughout is strictly experimental.
 
 Though the conclusions drawn from his investigations may not have that precision which we are accustomed to find in Leonardo's scientific labours, their interest is not lessened. They prove at any rate his deep sagacity and wonderfully clear mind. No one perhaps, who has studied these questions since Leonardo, has combined with a scientific mind anything like the artistic delicacy of perception which gives interest and lucidity to his observations.
 
@@ -7123,7 +7279,8 @@ L. 41-46 are partly written over the sketch No. 3 to which they refer.]
 
 773.
 
-OF THE CAUSES OF FISSURES IN [THE WALLS OF] PUBLIC AND PRIVATE BUILDINGS.
+OF THE CAUSES OF FISSURES IN [THE WALLS OF] PUBLIC AND PRIVATE
+BUILDINGS.
 
 The walls give way in cracks, some of which are more or less vertical and others are oblique. The cracks which are in a vertical direction are caused by the joining of new walls, with old walls, whether straight or with indentations fitting on to those of the old wall; for, as these indentations cannot bear the too great weight of the wall added on to them, it is inevitable that they should break, and give way to the settling of the new wall, which will shrink one braccia in every ten, more or less, according to the greater or smaller quantity of mortar used between the stones of the masonry, and whether this mortar is more or less liquid. And observe, that the walls should always be built first and then faced with the stones intended to face them. For, if you do not proceed thus, since the wall settles more than the stone facing, the projections left on the sides of the wall must inevitably give way; because the stones used for facing the wall being larger than those over which they are laid, they will necessarily have less mortar laid between the joints, and consequently they settle less; and this cannot happen if the facing is added after the wall is dry.
 
@@ -7285,7 +7442,8 @@ The column _c b_, being charged with an equal weight, [on each side] will be mos
 
 Arches which depend on chains for their support will not be very durable.
 
-THAT ARCH WILL BE OF LONGER DURATION WHICH HAS A GOOD ABUTMENT OPPOSED TO ITS THRUST.
+THAT ARCH WILL BE OF LONGER DURATION WHICH HAS A GOOD ABUTMENT
+OPPOSED TO ITS THRUST.
 
 The arch itself tends to fall. If the arch be 30 braccia and the interval between the walls which carry it be 20, we know that 30 cannot pass through the 20 unless 20 becomes likewise 30. Hence the arch being crushed by the excess of weight, and the walls offering insufficient resistance, part, and afford room between them, for the fall of the arch.
 
@@ -7361,17 +7519,23 @@ Remarks on the style of Leonardo's architecture.
 
 A few remarks may here be added on the style of Leonardo's architectural studies. However incomplete, however small in scale, they allow us to establish a certain number of facts and probabilities, well worthy of consideration.
 
-When Leonardo began his studies the great name of Brunellesco was still the inspiration of all Florence, and we cannot doubt that Leonardo was open to it, since we find among his sketches the plan of the church of Santo Spirito[Footnote 1: See Pl. XCIV, No. 2. Then only in course of erection after the designs of Brunellesco, though he was already dead; finished in 1481.] and a lateral view of San Lorenzo (Pl. XCIV No. 1), a plan almost identical with the chapel Degli Angeli, only begun by him (Pl. XCIV, No. 3) while among Leonardo's designs for domes several clearly betray the influence of Brunellesco's Cupola and the lantern of Santa Maria del Fiore[Footnote 2: A small sketch of the tower of the Palazzo della Signoria (MS. C.A. 309) proves that he also studied mediaeval monuments.]
+When Leonardo began his studies the great name of Brunellesco was still the inspiration of all Florence, and we cannot doubt that Leonardo was open to it, since we find among his sketches the plan of the church of Santo Spirito[Footnote 1: See Pl. XCIV, No. 2. Then only in course of erection after the designs of Brunellesco, though he was already dead; finished in 1481.] and a lateral view of San Lorenzo (Pl. XCIV No. 1), a plan almost identical with the chapel Degli Angeli, only begun by him (Pl. XCIV, No. 3) while among
+Leonardo's designs for domes several clearly betray the influence of Brunellesco's Cupola and the lantern of Santa Maria del
+Fiore[Footnote 2: A small sketch of the tower of the Palazzo della Signoria (MS. C.A. 309) proves that he also studied mediaeval monuments.]
 
 The beginning of the second period of modern Italian architecture falls during the first twenty years of Leonardo's life. However the new impetus given by Leon Battista Alberti either was not generally understood by his contemporaries, or those who appreciated it, had no opportunity of showing that they did so. It was only when taken up by Bramante and developed by him to the highest rank of modern architecture that this new influence was generally felt. Now the peculiar feature of Leonardo's sketches is that, like the works of Bramante, they appear to be the development and continuation of Alberti's.
 
-_But a question here occurs which is difficult to answer. Did Leonardo, till he quitted Florence, follow the direction given by the dominant school of Brunellesco, which would then have given rise to his "First manner", or had he, even before he left Florence, felt Alberti's influence--either through his works (Palazzo Ruccellai, and the front of Santa Maria Novella) or through personal intercourse? Or was it not till he went to Milan that Alberti's work began to impress him through Bramante, who probably had known Alberti at Mantua about 1470 and who not only carried out Alberti's views and ideas, but, by his designs for St. Peter's at Rome, proved himself the greatest of modern architects. When Leonardo went to Milan Bramante had already been living there for many years. One of his earliest works in Milan was the church of Santa Maria presso San Satiro, Via del Falcone[Footnote 1: Evidence of this I intend to give later on in a Life of Bramante, which I have in preparation.].
+_But a question here occurs which is difficult to answer. Did
+Leonardo, till he quitted Florence, follow the direction given by the dominant school of Brunellesco, which would then have given rise to his "First manner", or had he, even before he left Florence, felt Alberti's influence--either through his works (Palazzo Ruccellai, and the front of Santa Maria Novella) or through personal intercourse? Or was it not till he went to Milan that Alberti's work began to impress him through Bramante, who probably had known
+Alberti at Mantua about 1470 and who not only carried out Alberti's views and ideas, but, by his designs for St. Peter's at Rome, proved himself the greatest of modern architects. When Leonardo went to Milan Bramante had already been living there for many years. One of his earliest works in Milan was the church of Santa Maria presso San Satiro, Via del Falcone[Footnote 1: Evidence of this I intend to give later on in a Life of Bramante, which I have in preparation.].
 
 Now we find among Leonardos studies of Cupolas on Plates LXXXIV and LXXXV and in Pl. LXXX several sketches which seem to me to have been suggested by Bramante's dome of this church.
 
 The MSS. B and Ash. II contain the plans of S. Sepolcro, the pavilion in the garden of the duke of Milan, and two churches, evidently inspired by the church of San Lorenzo at Milan.
 
-MS. B. contains besides two notes relating to Pavia, one of them a design for the sacristy of the Cathedral at Pavia, which cannot be supposed to be dated later than 1492, and it has probably some relation to Leonardo's call to Pavia June 21, 1490[Footnote 2: The sketch of the plan of Brunellesco's church of Santo Spirito at Florence, which occurs in the same Manuscript, may have been done from memory.]. These and other considerations justify us in concluding, that Leonardo made his studies of cupolas at Milan, probably between the years 1487 and 1492 in anticipation of the erection of one of the grandest churches of Italy, the Cathedral of Pavia. This may explain the decidedly Lombardo-Bramantesque tendency in the style of these studies, among which only a few remind us of the forms of the cupolas of S. Maria del Fiore and of the Baptistery of Florence. Thus, although when compared with Bramante's work, several of these sketches plainly reveal that master's influence, we find, among the sketches of domes, some, which show already Bramante's classic style, of which the Tempietto of San Pietro in Montorio, his first building executed at Rome, is the foremost example[Footnote 3: It may be mentioned here, that in 1494 Bramante made a similar design for the lantern of the Cupola of the Church of Santa Maria delle Grazie.].
+MS. B. contains besides two notes relating to Pavia, one of them a design for the sacristy of the Cathedral at Pavia, which cannot be supposed to be dated later than 1492, and it has probably some relation to Leonardo's call to Pavia June 21, 1490[Footnote 2: The sketch of the plan of Brunellesco's church of Santo Spirito at
+Florence, which occurs in the same Manuscript, may have been done from memory.]. These and other considerations justify us in concluding, that Leonardo made his studies of cupolas at Milan, probably between the years 1487 and 1492 in anticipation of the erection of one of the grandest churches of Italy, the Cathedral of Pavia. This may explain the decidedly Lombardo-Bramantesque tendency in the style of these studies, among which only a few remind us of the forms of the cupolas of S. Maria del Fiore and of the Baptistery of Florence. Thus, although when compared with Bramante's work, several of these sketches plainly reveal that master's influence, we find, among the sketches of domes, some, which show already
+Bramante's classic style, of which the Tempietto of San Pietro in Montorio, his first building executed at Rome, is the foremost example[Footnote 3: It may be mentioned here, that in 1494 Bramante made a similar design for the lantern of the Cupola of the Church of Santa Maria delle Grazie.].
 
 On Plate LXXXIV is a sketch of the plan of a similar circular building; and the Mausoleum on Pl. XCVIII, no less than one of the pedestals for the statue of Francesco Sforza (Pl. LXV), is of the same type.
 
@@ -7391,7 +7555,8 @@ _The architectural forms preferred by Leonardo are pilasters coupled (Pl. LXXXII
 The drum (tamburo) of these cupolas is generally octagonal, as in the cathedral of Florence, and with similar round windows in its sides. In Pl. LXXXVII No. 2 it is circular like the model actually carried out by Michael Angelo at St. Peter's.
 
 The cupola itself is either hidden under a pyramidal roof, as in the Baptistery of Florence, San Lorenzo of Milan and most of the Lombard churches (Pl. XCI No. 1 and Pl. XCII No. 1); but it more generally suggests the curve of Sta Maria del Fiore (Pl. LXXXVIII No. 5; Pl.
-XC No. 2; Pl. LXXXIX, M; Pl XC No. 4, Pl. XCVI No. 2). In other cases (Pl. LXXX No. 4; Pl. LXXXIX; Pl. XC No. 2) it shows the sides of the octagon crowned by semicircular pediments, as in Brunellesco's lantern of the Cathedral and in the model for the Cathedral of Pavia.
+XC No. 2; Pl. LXXXIX, M; Pl XC No. 4, Pl. XCVI No. 2). In other cases (Pl. LXXX No. 4; Pl. LXXXIX; Pl. XC No. 2) it shows the sides of the octagon crowned by semicircular pediments, as in
+Brunellesco's lantern of the Cathedral and in the model for the Cathedral of Pavia.
 
 Finally, in some sketches the cupola is either semicircular, or as in Pl. LXXXVII No. 2, shows the beautiful line, adopted sixty years later by Michael Angelo for the existing dome of St. Peter's.
 
@@ -7409,7 +7574,8 @@ _In addition to all these qualities he propably stood alone in his day in one de
 _As an application of these studies the plan of a semicircular vault (Pl. CIII No. 2) may be mentioned here, disposed so as to produce no thrust on the columns on which it rests:_ volta i botte e non ispignie ifori le colone. _Above the geometrical patterns on the same sheet, close to a circle inscribed in a square is the note:_ la ragio d'una volta cioe il terzo del diamitro della sua ... del tedesco in domo.
 
 _There are few data by which to judge of Leonardo's style in the treatment of detail. On Pl. LXXXV No. 10 and Pl. CIII No. 3, we find some details of pillars; on Pl. CI No. 3 slender pillars designed for a fountain and on Pl. CIII No. 1 MS. B, is a pen and ink drawing of a vase which also seems intended for a fountain. Three handles seem to have been intended to connect the upper parts with the base.
-There can be no doubt that Leonardo, like Bramante, but unlike Michael Angelo, brought infinite delicacy of motive and execution to bear on the details of his work._
+There can be no doubt that Leonardo, like Bramante, but unlike
+Michael Angelo, brought infinite delicacy of motive and execution to bear on the details of his work._
 
 _XIV._
 
@@ -7427,9 +7593,11 @@ _Only a very small selection from the mass of anatomical drawings left by Leonar
 William Hunter, the great surgeon--a competent judge--who had an opportunity in the time of George III. of seeing the originals in the King's Library, has thus recorded his opinion: "I expected to see little more than such designs in Anatomy as might be useful to a painter in his own profession. But I saw, and indeed with astonishment, that Leonardo had been a general and deep student.
 When I consider what pains he has taken upon every part of the body, the superiority of his universal genius, his particular excellence in mechanics and hydraulics, and the attention with which such a man would examine and see objects which he has to draw, I am fully persuaded that Leonardo was the best Anatomist, at that time, in the world ... Leonardo was certainly the first man, we know of, who introduced the practice of making anatomical drawings" (Two introductory letters. London 1784, pages 37 and 39).
 
-The illustrious German Naturalist Johan Friedrich Blumenback esteemed them no less highly; he was one of the privileged few who, after Hunter, had the chance of seeing these Manuscripts. He writes: _Der Scharfblick dieses grossen Forschers und Darstellers der Natur hat schon auf Dinge geachtet, die noch Jahrhunderte nachher unbemerkt geblieben sind_" (see _Blumenbach's medicinische Bibliothek_, Vol. 3, St. 4, 1795. page 728).
+The illustrious German Naturalist Johan Friedrich Blumenback esteemed them no less highly; he was one of the privileged few who, after Hunter, had the chance of seeing these Manuscripts. He writes: _Der Scharfblick dieses grossen Forschers und Darstellers der Natur hat schon auf Dinge geachtet, die noch Jahrhunderte nachher unbemerkt geblieben sind_" (see _Blumenbach's medicinische
+Bibliothek_, Vol. 3, St. 4, 1795. page 728).
 
-These opinions were founded on the drawings alone. Up to the present day hardly anything has been made known of the text, and, for the reasons I have given, it is my intention to reproduce here no more than a selection of extracts which I have made from the originals at Windsor Castle and elsewhere. In the Bibliography of the Manuscripts, at the end of this volume a short review is given of the valuable contents of these Anatomical note books which are at present almost all in the possession of her Majesty the Queen of England. It is, I believe, possible to assign the date with approximate accuracy to almost all the fragments, and I am thus led to conclude that the greater part of Leonardo's anatomical investigations were carried out after the death of della Torre.
+These opinions were founded on the drawings alone. Up to the present day hardly anything has been made known of the text, and, for the reasons I have given, it is my intention to reproduce here no more than a selection of extracts which I have made from the originals at Windsor Castle and elsewhere. In the Bibliography of the
+Manuscripts, at the end of this volume a short review is given of the valuable contents of these Anatomical note books which are at present almost all in the possession of her Majesty the Queen of England. It is, I believe, possible to assign the date with approximate accuracy to almost all the fragments, and I am thus led to conclude that the greater part of Leonardo's anatomical investigations were carried out after the death of della Torre.
 
 Merely in reading the introductory notes to his various books on Anatomy which are here printed it is impossible to resist the impression that the Master's anatomical studies bear to a very great extent the stamp of originality and independent thought.
 
@@ -7448,9 +7616,11 @@ I wish to work miracles;--it may be that I shall possess less than other men of 
 And you, who say that it would be better to watch an anatomist at work than to see these drawings, you would be right, if it were possible to observe all the things which are demonstrated in such drawings in a single figure, in which you, with all your cleverness, will not see nor obtain knowledge of more than some few veins, to obtain a true and perfect knowledge of which I have dissected more than ten human bodies, destroying all the other members, and removing the very minutest particles of the flesh by which these veins are surrounded, without causing them to bleed, excepting the insensible bleeding of the capillary veins; and as one single body would not last so long, since it was necessary to proceed with several bodies by degrees, until I came to an end and had a complete knowledge; this I repeated twice, to learn the differences [59].
 
 [Footnote: Lines 1-59 and 60-89 are written in two parallel columns.
-When we here find Leonardo putting himself in the same category as the Alchemists and Necromancers, whom he elsewhere mocks at so bitterly, it is evidently meant ironically. In the same way Leonardo, in the introduction to the Books on Perspective sets himself with transparent satire on a level with other writers on the subject.]
+When we here find Leonardo putting himself in the same category as the Alchemists and Necromancers, whom he elsewhere mocks at so bitterly, it is evidently meant ironically. In the same way
+Leonardo, in the introduction to the Books on Perspective sets himself with transparent satire on a level with other writers on the subject.]
 
-And if you should have a love for such things you might be prevented by loathing, and if that did not prevent you, you might be deterred by the fear of living in the night hours in the company of those corpses, quartered and flayed and horrible to see. And if this did not prevent you, perhaps you might not be able to draw so well as is necessary for such a demonstration; or, if you had the skill in drawing, it might not be combined with knowledge of perspective; and if it were so, you might not understand the methods of geometrical demonstration and the method of the calculation of forces and of the strength of the muscles; patience also may be wanting, so that you lack perseverance. As to whether all these things were found in me or not [Footnote 84: Leonardo frequently, and perhaps habitually, wrote in note books of a very small size and only moderately thick; in most of those which have been preserved undivided, each contains less than fifty leaves. Thus a considerable number of such volumes must have gone to make up a volume of the bulk of the '_Codex Atlanticus_' which now contains nearly 1200 detached leaves. In the passage under consideration, which was evidently written at a late period of his life, Leonardo speaks of his Manuscript note-books as numbering 12O; but we should hardly be justified in concluding from this passage that the greater part of his Manuscripts were now missing (see _Prolegomena_, Vol. I, pp. 5-7).], the hundred and twenty books composed by me will give verdict Yes or No. In these I have been hindered neither by avarice nor negligence, but simply by want of time. Farewell [89].
+And if you should have a love for such things you might be prevented by loathing, and if that did not prevent you, you might be deterred by the fear of living in the night hours in the company of those corpses, quartered and flayed and horrible to see. And if this did not prevent you, perhaps you might not be able to draw so well as is necessary for such a demonstration; or, if you had the skill in drawing, it might not be combined with knowledge of perspective; and if it were so, you might not understand the methods of geometrical demonstration and the method of the calculation of forces and of the strength of the muscles; patience also may be wanting, so that you lack perseverance. As to whether all these things were found in me or not [Footnote 84: Leonardo frequently, and perhaps habitually, wrote in note books of a very small size and only moderately thick; in most of those which have been preserved undivided, each contains less than fifty leaves. Thus a considerable number of such volumes must have gone to make up a volume of the bulk of the '_Codex
+Atlanticus_' which now contains nearly 1200 detached leaves. In the passage under consideration, which was evidently written at a late period of his life, Leonardo speaks of his Manuscript note-books as numbering 12O; but we should hardly be justified in concluding from this passage that the greater part of his Manuscripts were now missing (see _Prolegomena_, Vol. I, pp. 5-7).], the hundred and twenty books composed by me will give verdict Yes or No. In these I have been hindered neither by avarice nor negligence, but simply by want of time. Farewell [89].
 
 Plans and suggestions for the arrangement of materials (797-802).
 
@@ -7484,7 +7654,8 @@ THE ORDER OF THE BOOK.
 This depicting of mine of the human body will be as clear to you as if you had the natural man before you; and the reason is that if you wish thoroughly to know the parts of man, anatomically, you--or your eye--require to see it from different aspects, considering it from below and from above and from its sides, turning it about and seeking the origin of each member; and in this way the natural anatomy is sufficient for your comprehension. But you must understand that this amount of knowledge will not continue to satisfy you; seeing the very great confusion that must result from the combination of tissues, with veins, arteries, nerves, sinews, muscles, bones, and blood which, of itself, tinges every part the same colour. And the veins, which discharge this blood, are not discerned by reason of their smallness. Moreover integrity of the tissues, in the process of the investigating the parts within them, is inevitably destroyed, and their transparent substance being tinged with blood does not allow you to recognise the parts covered by them, from the similarity of their blood-stained hue; and you cannot know everything of the one without confusing and destroying the other. Hence, some further anatomy drawings become necessary. Of which you want three to give full knowledge of the veins and arteries, everything else being destroyed with the greatest care.
 And three others to display the tissues; and three for the sinews and muscles and ligaments; and three for the bones and cartilages; and three for the anatomy of the bones, which have to be sawn to show which are hollow and which are not, which have marrow and which are spongy, and which are thick from the outside inwards, and which are thin. And some are extremely thin in some parts and thick in others, and in some parts hollow or filled up with bone, or full of marrow, or spongy. And all these conditions are sometimes found in one and the same bone, and in some bones none of them. And three you must have for the woman, in which there is much that is mysterious by reason of the womb and the foetus. Therefore by my drawings every part will be known to you, and all by means of demonstrations from three different points of view of each part; for when you have seen a limb from the front, with any muscles, sinews, or veins which take their rise from the opposite side, the same limb will be shown to you in a side view or from behind, exactly as if you had that same limb in your hand and were turning it from side to side until you had acquired a full comprehension of all you wished to know. In the same way there will be put before you three or four demonstrations of each limb, from various points of view, so that you will be left with a true and complete knowledge of all you wish to learn of the human figure[Footnote 35: Compare Pl. CVII. The original drawing at Windsor is 28 1/2 X 19 1/2 centimetres. The upper figures are slightly washed with Indian ink. On the back of this drawing is the text No. 1140.].
 
-Thus, in twelve entire figures, you will have set before you the cosmography of this lesser world on the same plan as, before me, was adopted by Ptolemy in his cosmography; and so I will afterwards divide them into limbs as he divided the whole world into provinces; then I will speak of the function of each part in every direction, putting before your eyes a description of the whole form and substance of man, as regards his movements from place to place, by means of his different parts. And thus, if it please our great Author, I may demonstrate the nature of men, and their customs in the way I describe his figure.
+Thus, in twelve entire figures, you will have set before you the cosmography of this lesser world on the same plan as, before me, was adopted by Ptolemy in his cosmography; and so I will afterwards divide them into limbs as he divided the whole world into provinces; then I will speak of the function of each part in every direction, putting before your eyes a description of the whole form and substance of man, as regards his movements from place to place, by means of his different parts. And thus, if it please our great
+Author, I may demonstrate the nature of men, and their customs in the way I describe his figure.
 
 And remember that the anatomy of the nerves will not give the position of their ramifications, nor show you which muscles they branch into, by means of bodies dissected in running water or in lime water; though indeed their origin and starting point may be seen without such water as well as with it. But their ramifications, when under running water, cling and unite--just like flat or hemp carded for spinning--all into a skein, in a way which makes it impossible to trace in which muscles or by what ramification the nerves are distributed among those muscles.
 
@@ -7882,7 +8053,8 @@ King of the animals--as thou hast described him--I should rather say king of the
 
 [Footnote: We are led to believe that Leonardo himself was a vegetarian from the following interesting passage in the first of Andrea Corsali's letters to Giuliano de'Medici: _Alcuni gentili chiamati Guzzarati non si cibano di cosa, alcuna che tenga sangue, ne fra essi loro consentono che si noccia ad alcuna cosa animata, come il nostro Leonardo da Vinci_.
 
-5-18. Amerigo Vespucci, with whom Leonardo was personally acquainted, writes in his second letter to Pietro Soderini, about the inhabitants of the Canary Islands after having stayed there in 1503: "_Hanno una scelerata liberta di viuere; ... si cibano di carne humana, di maniera che il padre magia il figliuolo, et all'incontro il figliuolo il padre secondo che a caso e per sorte auiene. Io viddi un certo huomo sceleratissimo che si vantaua, et si teneua a non piccola gloria di hauer mangiato piu di trecento huomini. Viddi anche vna certa citta, nella quale io dimorai forse ventisette giorni, doue le carni humane, hauendole salate, eran appicate alli traui, si come noi alli traui di cucina_ _appicchiamo le carni di cinghali secche al sole o al fumo, et massimamente salsiccie, et altre simil cose: anzi si marauigliauano gradem ete che noi non magiaissimo della carne de nemici, le quali dicono muouere appetito, et essere di marauiglioso sapore, et le lodano come cibi soaui et delicati (Lettere due di Amerigo Vespucci Fiorentino drizzate al magnifico Pietro Soderini, Gonfaloniere della eccelsa Republica di Firenze_; various editions).]
+5-18. Amerigo Vespucci, with whom Leonardo was personally acquainted, writes in his second letter to Pietro Soderini, about the inhabitants of the Canary Islands after having stayed there in 1503: "_Hanno una scelerata liberta di viuere; ... si cibano di carne humana, di maniera che il padre magia il figliuolo, et all'incontro il figliuolo il padre secondo che a caso e per sorte auiene. Io viddi un certo huomo sceleratissimo che si vantaua, et si teneua a non piccola gloria di hauer mangiato piu di trecento huomini. Viddi anche vna certa citta, nella quale io dimorai forse ventisette giorni, doue le carni humane, hauendole salate, eran appicate alli traui, si come noi alli traui di cucina_ _appicchiamo le carni di cinghali secche al sole o al fumo, et massimamente salsiccie, et altre simil cose: anzi si marauigliauano gradem ete che noi non magiaissimo della carne de nemici, le quali dicono muouere appetito, et essere di marauiglioso sapore, et le lodano come cibi soaui et delicati (Lettere due di Amerigo Vespucci
+Fiorentino drizzate al magnifico Pietro Soderini, Gonfaloniere della eccelsa Republica di Firenze_; various editions).]
 
 845.
 
@@ -7924,7 +8096,8 @@ Make them give you the definition and remedies for the case ... and you will see
 
 852.
 
-A remedy for scratches taught me by the Herald to the King of France. 4 ounces of virgin wax, 4 ounces of colophony, 2 ounces of incense. Keep each thing separate; and melt the wax, and then put in the incense and then the colophony, make a mixture of it and put it on the sore place.
+A remedy for scratches taught me by the Herald to the King of
+France. 4 ounces of virgin wax, 4 ounces of colophony, 2 ounces of incense. Keep each thing separate; and melt the wax, and then put in the incense and then the colophony, make a mixture of it and put it on the sore place.
 
 853.
 
@@ -7953,9 +8126,11 @@ _Astronomy_.
 
 _Ever since the publication by Venturi in_ 1797 _and Libri in_ 1840 _of some few passages of Leonardo's astronomical notes, scientific astronomers have frequently expressed the opinion, that they must have been based on very important discoveries, and that the great painter also deserved a conspicuous place in the history of this science. In the passages here printed, a connected view is given of his astronomical studies as they lie scattered through the manuscripts, which have come down to us. Unlike his other purely scientific labours, Leonardo devotes here a good deal of attention to the opinions of the ancients, though he does not follow the practice universal in his day of relying on them as authorities; he only quotes them, as we shall see, in order to refute their arguments. His researches throughout have the stamp of independent thought. There is nothing in these writings to lead us to suppose that they were merely an epitome of the general learning common to the astronomers of the period. As early as in the XIVth century there were chairs of astronomy in the universities of Padua and Bologna, but so late as during the entire XVIth century Astronomy and Astrology were still closely allied._
 
-_It is impossible now to decide whether Leonardo, when living in Florence, became acquainted in his youth with the doctrines of Paolo Toscanelli the great astronomer and mathematician (died_ 1482_), of whose influence and teaching but little is now known, beyond the fact that he advised and encouraged Columbus to carry out his project of sailing round the world. His name is nowhere mentioned by Leonardo, and from the dates of the manuscripts from which the texts on astronomy are taken, it seems highly probable that Leonardo devoted his attention to astronomical studies less in his youth than in his later years. It was evidently his purpose to treat of Astronomy in a connected form and in a separate work (see the beginning of Nos._ 866 _and_ 892_; compare also No._ 1167_). It is quite in accordance with his general scientific thoroughness that he should propose to write a special treatise on Optics as an introduction to Astronomy (see Nos._ 867 _and_ 877_). Some of the chapters belonging to this Section bear the title "Prospettiva" _(see Nos._ 869 _and_ 870_), this being the term universally applied at the time to Optics as well as Perspective (see Vol. I, p._ 10, _note to No._ 13, _l._ 10_)_.
+_It is impossible now to decide whether Leonardo, when living in Florence, became acquainted in his youth with the doctrines of Paolo Toscanelli the great astronomer and mathematician (died_ 1482_), of whose influence and teaching but little is now known, beyond the fact that he advised and encouraged Columbus to carry out his project of sailing round the world. His name is nowhere mentioned by Leonardo, and from the dates of the manuscripts from which the texts on astronomy are taken, it seems highly probable that Leonardo devoted his attention to astronomical studies less in his youth than in his later years. It was evidently his purpose to treat of
+Astronomy in a connected form and in a separate work (see the beginning of Nos._ 866 _and_ 892_; compare also No._ 1167_). It is quite in accordance with his general scientific thoroughness that he should propose to write a special treatise on Optics as an introduction to Astronomy (see Nos._ 867 _and_ 877_). Some of the chapters belonging to this Section bear the title "Prospettiva" _(see Nos._ 869 _and_ 870_), this being the term universally applied at the time to Optics as well as Perspective (see Vol. I, p._ 10, _note to No._ 13, _l._ 10_)_.
 
-_At the beginning of the XVIth century the Ptolemaic theory of the universe was still universally accepted as the true one, and Leonardo conceives of the earth as fixed, with the moon and sun revolving round it, as they are represented in the diagram to No._
+_At the beginning of the XVIth century the Ptolemaic theory of the universe was still universally accepted as the true one, and
+Leonardo conceives of the earth as fixed, with the moon and sun revolving round it, as they are represented in the diagram to No._
 897. _He does not go into any theory of the motions of the planets;
 with regard to these and the fixed stars he only investigates the phenomena of their luminosity. The spherical form of the earth he takes for granted as an axiom from the first, and he anticipates Newton by pointing out the universality of Gravitation not merely in the earth, but even in the moon. Although his acute research into the nature of the moon's light and the spots on the moon did not bring to light many results of lasting importance beyond making it evident that they were a refutation of the errors of his contemporaries, they contain various explanations of facts which modern science need not modify in any essential point, and discoveries which history has hitherto assigned to a very much later date_.
 
@@ -8069,7 +8244,8 @@ Read in the margin.
 But the images of the objects conveyed to the pupil of the eye are distributed to the pupil exactly as they are distributed in the air: and the proof of this is in what follows; that when we look at the starry sky, without gazing more fixedly at one star than another, the sky appears all strewn with stars; and their proportions to the eye are the same as in the sky and likewise the spaces between them
 [61].
 
-[Footnote: 9. 32. _in margine:_ lines 34-61 are, in the original, written on the margin and above them is the diagram to which Leonardo seems to refer here.]
+[Footnote: 9. 32. _in margine:_ lines 34-61 are, in the original, written on the margin and above them is the diagram to which
+Leonardo seems to refer here.]
 
 870.
 
@@ -8470,8 +8646,10 @@ Cicero says in [his book] De Divinatione that Astrology has been practised five 
 
 57000.
 
-[Footnote: The statement that CICERO, _De Divin._ ascribes the discovery of astrology to a period 57000 years before the Trojan war I believe to be quite erroneous. According to ERNESTI, _Clavis Ciceroniana,_ CH. G. SCHULZ (_Lexic. Cicer._) and the edition of _De Divin._ by GIESE the word Astrologia occurs only twice in CICERO: _De Divin. II_, 42. _Ad Chaldaeorum monstra veniamus, de quibus Eudoxus, Platonis auditor, in astrologia judicio doctissimorum hominum facile princeps, sic opinatur (id quod scriptum reliquit):
-Chaldaeis in praedictione et in notatione cujusque vitae ex natali die minime esse credendum._" He then quotes the condemnatory verdict of other philosophers as to the teaching of the Chaldaeans but says nothing as to the antiquity and origin of astronomy. CICERO further notes _De oratore_ I, 16 that Aratus was "_ignarus astrologiae_" but that is all. So far as I know the word occurs nowhere else in CICERO; and the word _Astronomia_ he does not seem to have used at all. (H. MULLER-STRUBING.)]
+[Footnote: The statement that CICERO, _De Divin._ ascribes the discovery of astrology to a period 57000 years before the Trojan war I believe to be quite erroneous. According to ERNESTI, _Clavis
+Ciceroniana,_ CH. G. SCHULZ (_Lexic. Cicer._) and the edition of _De Divin._ by GIESE the word Astrologia occurs only twice in CICERO: _De Divin. II_, 42. _Ad Chaldaeorum monstra veniamus, de quibus Eudoxus, Platonis auditor, in astrologia judicio doctissimorum hominum facile princeps, sic opinatur (id quod scriptum reliquit):
+Chaldaeis in praedictione et in notatione cujusque vitae ex natali die minime esse credendum._" He then quotes the condemnatory verdict of other philosophers as to the teaching of the Chaldaeans but says nothing as to the antiquity and origin of astronomy. CICERO further notes _De oratore_ I, 16 that Aratus was "_ignarus astrologiae_" but that is all. So far as I know the word occurs nowhere else in
+CICERO; and the word _Astronomia_ he does not seem to have used at all. (H. MULLER-STRUBING.)]
 
 Of time and its divisions (916-918).
 
@@ -8493,9 +8671,11 @@ _XVI.
 
 Physical Geography.
 
-Leonardo's researches as to the structure of the earth and sea were made at a time, when the extended voyages of the Spaniards and Portuguese had also excited a special interest in geographical questions in Italy, and particularly in Tuscany. Still, it need scarcely surprise us to find that in deeper questions, as to the structure of the globe, the primitive state of the earth's surface, and the like, he was far in advance of his time.
+Leonardo's researches as to the structure of the earth and sea were made at a time, when the extended voyages of the Spaniards and
+Portuguese had also excited a special interest in geographical questions in Italy, and particularly in Tuscany. Still, it need scarcely surprise us to find that in deeper questions, as to the structure of the globe, the primitive state of the earth's surface, and the like, he was far in advance of his time.
 
-The number of passages which treat of such matters is relatively considerable; like almost all Leonardo's scientific notes they deal partly with theoretical and partly with practical questions. Some of his theoretical views of the motion of water were collected in a copied manuscript volume by an early transcriber, but without any acknowledgment of the source whence they were derived. This copy is now in the Library of the Barberini palace at Rome and was published under the title: "De moto e misura dell'acqua," by FRANCESCO CARDINALI, Bologna_ 1828. _In this work the texts are arranged under the following titles:_ Libr. I. Della spera dell'acqua; Libr. II.
+The number of passages which treat of such matters is relatively considerable; like almost all Leonardo's scientific notes they deal partly with theoretical and partly with practical questions. Some of his theoretical views of the motion of water were collected in a copied manuscript volume by an early transcriber, but without any acknowledgment of the source whence they were derived. This copy is now in the Library of the Barberini palace at Rome and was published under the title: "De moto e misura dell'acqua," by FRANCESCO
+CARDINALI, Bologna_ 1828. _In this work the texts are arranged under the following titles:_ Libr. I. Della spera dell'acqua; Libr. II.
 Del moto dell'acqua; Libr. III. Dell'onda dell'acqua; Libr. IV. Dei retrosi d'acqua; Libr. V. Dell'acqua cadente; Libr. VI. Delle rotture fatte dall'acqua; Libr. VII Delle cose portate dall'acqua;
 Libr. VIII. Dell'oncia dell'acqua e delle canne; Libr. IX. De molini e d'altri ordigni d'acqua.
 
@@ -8503,7 +8683,9 @@ _The large number of isolated observations scattered through the manuscripts, ac
 
 _As I have not made it any part of this undertaking to print the passages which refer to purely physical principles, it has also been necessary to exclude those practical researches which, in accordance with indications given in_ 920, _ought to come in as Books_ 13, 14 _and_ 15. _I can only incidentally mention here that Leonardo--as it seems to me, especially in his youth--devoted a great deal of attention to the construction of mills. This is proved by a number of drawings of very careful and minute execution, which are to be found in the Codex Atlanticus. Nor was it possible to include his considerations on the regulation of rivers, the making of canals and so forth (No._ 920, _Books_ 10, 11 _and_ 12_); but those passages in which the structure of a canal is directly connected with notices of particular places will be found duly inserted under section XVII (Topographical notes). In Vol. I, No._ 5 _the text refers to canal-making in general._
 
-_On one point only can the collection of passages included under the general heading of Physical Geography claim to be complete. When comparing and sorting the materials for this work I took particular care not to exclude or omit any text in which a geographical name was mentioned even incidentally, since in all such researches the chief interest, as it appeared to me, attached to the question whether these acute observations on the various local characteristics of mountains, rivers or seas, had been made by Leonardo himself, and on the spot. It is self-evident that the few general and somewhat superficial observations on the Rhine and the Danube, on England and Flanders, must have been obtained from maps or from some informants, and in the case of Flanders Leonardo himself acknowledges this (see No._ 1008_). But that most of the other and more exact observations were made, on the spot, by Leonardo himself, may be safely assumed from their method and the style in which he writes of them; and we should bear it in mind that in all investigations, of whatever kind, experience is always spoken of as the only basis on which he relies. Incidentally, as in No._ 984, _he thinks it necessary to allude to the total absence of all recorded observations._
+_On one point only can the collection of passages included under the general heading of Physical Geography claim to be complete. When comparing and sorting the materials for this work I took particular care not to exclude or omit any text in which a geographical name was mentioned even incidentally, since in all such researches the chief interest, as it appeared to me, attached to the question whether these acute observations on the various local characteristics of mountains, rivers or seas, had been made by
+Leonardo himself, and on the spot. It is self-evident that the few general and somewhat superficial observations on the Rhine and the Danube, on England and Flanders, must have been obtained from maps or from some informants, and in the case of Flanders Leonardo himself acknowledges this (see No._ 1008_). But that most of the other and more exact observations were made, on the spot, by
+Leonardo himself, may be safely assumed from their method and the style in which he writes of them; and we should bear it in mind that in all investigations, of whatever kind, experience is always spoken of as the only basis on which he relies. Incidentally, as in No._ 984, _he thinks it necessary to allude to the total absence of all recorded observations._
 
 I.
 
@@ -8844,7 +9026,8 @@ The ocean does not penetrate under the earth, and this we learn from the many an
 
 Which weighs most, water when frozen or when not frozen?
 
-FRESH WATER PENETRATES MORE AGAINST SALT WATER THAN SALT WATER AGAINST FRESH WATER.
+FRESH WATER PENETRATES MORE AGAINST SALT WATER THAN SALT WATER
+AGAINST FRESH WATER.
 
 That fresh water penetrates more against salt water, than salt water against fresh is proved by a thin cloth dry and old, hanging with the two opposite ends equally low in the two different waters, the surfaces of which are at an equal level; and it will then be seen how much higher the fresh water will rise in this piece of linen than the salt; by so much is the fresh lighter than the salt.
 
@@ -8907,17 +9090,21 @@ OF THE FLOW AND EBB.
 
 All seas have their flow and ebb in the same period, but they seem to vary because the days do not begin at the same time throughout the universe; in such wise as that when it is midday in our hemisphere, it is midnight in the opposite hemisphere; and at the Eastern boundary of the two hemispheres the night begins which follows on the day, and at the Western boundary of these hemispheres begins the day, which follows the night from the opposite side.
 Hence it is to be inferred that the above mentioned swelling and diminution in the height of the seas, although they take place in one and the same space of time, are seen to vary from the above mentioned causes. The waters are then withdrawn into the fissures which start from the depths of the sea and which ramify inside the body of the earth, corresponding to the sources of rivers, which are constantly taking from the bottom of the sea the water which has flowed into it. A sea of water is incessantly being drawn off from the surface of the sea. And if you should think that the moon, rising at the Eastern end of the Mediterranean sea must there begin to attract to herself the waters of the sea, it would follow that we must at once see the effect of it at the Eastern end of that sea.
-Again, as the Mediterranean sea is about the eighth part of the circumference of the aqueous sphere, being 3000 miles long, while the flow and ebb only occur 4 times in 24 hours, these results would not agree with the time of 24 hours, unless this Mediterranean sea were six thousand miles in length; because if such a superabundance of water had to pass through the straits of Gibraltar in running behind the moon, the rush of the water through that strait would be so great, and would rise to such a height, that beyond the straits it would for many miles rush so violently into the ocean as to cause floods and tremendous seething, so that it would be impossible to pass through. This agitated ocean would afterwards return the waters it had received with equal fury to the place they had come from, so that no one ever could pass through those straits. Now experience shows that at every hour they are passed in safety, but when the wind sets in the same direction as the current, the strong ebb increases [Footnote 23: In attempting to get out of the Mediterranean, vessels are sometimes detained for a considerable time; not merely by the causes mentioned by Leonardo but by the constant current flowing eastwards through the middle of the straits of Gibraltar.]. The sea does not raise the water that has issued from the straits, but it checks them and this retards the tide; then it makes up with furious haste for the time it has lost until the end of the ebb movement.
+Again, as the Mediterranean sea is about the eighth part of the circumference of the aqueous sphere, being 3000 miles long, while the flow and ebb only occur 4 times in 24 hours, these results would not agree with the time of 24 hours, unless this Mediterranean sea were six thousand miles in length; because if such a superabundance of water had to pass through the straits of Gibraltar in running behind the moon, the rush of the water through that strait would be so great, and would rise to such a height, that beyond the straits it would for many miles rush so violently into the ocean as to cause floods and tremendous seething, so that it would be impossible to pass through. This agitated ocean would afterwards return the waters it had received with equal fury to the place they had come from, so that no one ever could pass through those straits. Now experience shows that at every hour they are passed in safety, but when the wind sets in the same direction as the current, the strong ebb increases [Footnote 23: In attempting to get out of the
+Mediterranean, vessels are sometimes detained for a considerable time; not merely by the causes mentioned by Leonardo but by the constant current flowing eastwards through the middle of the straits of Gibraltar.]. The sea does not raise the water that has issued from the straits, but it checks them and this retards the tide; then it makes up with furious haste for the time it has lost until the end of the ebb movement.
 
 959.
 
 That the flow and ebb are not general; for on the shore at Genoa there is none, at Venice two braccia, between England and Flanders 18 braccia. That in the straits of Sicily the current is very strong because all the waters from the rivers that flow into the Adriatic pass there.
 
-[Footnote: A few more recent data may be given here to facilitate comparison. In the Adriatic the tide rises 2 and 1/2 feet, at Terracina 1 1/4. In the English channel between Calais and Kent it rises from 18 to 20 feet. In the straits of Messina it rises no more than 2 1/2 feet, and that only in stormy weather, but the current is all the stronger. When Leonardo accounts for this by the southward flow of all the Italian rivers along the coasts, the explanation is at least based on a correct observation; namely that a steady current flows southwards along the coast of Calabria and another northwards, along the shores of Sicily; he seems to infer, from the direction of the fust, that the tide in the Adriatic is caused by it.]
+[Footnote: A few more recent data may be given here to facilitate comparison. In the Adriatic the tide rises 2 and 1/2 feet, at
+Terracina 1 1/4. In the English channel between Calais and Kent it rises from 18 to 20 feet. In the straits of Messina it rises no more than 2 1/2 feet, and that only in stormy weather, but the current is all the stronger. When Leonardo accounts for this by the southward flow of all the Italian rivers along the coasts, the explanation is at least based on a correct observation; namely that a steady current flows southwards along the coast of Calabria and another northwards, along the shores of Sicily; he seems to infer, from the direction of the fust, that the tide in the Adriatic is caused by it.]
 
 960.
 
-In the West, near to Flanders, the sea rises and decreases every 6 hours about 20 braccia, and 22 when the moon is in its favour; but 20 braccia is the general rule, and this rule, as it is evident, cannot have the moon for its cause. This variation in the increase and decrease of the sea every 6 hours may arise from the damming up of the waters, which are poured into the Mediterranean by the quantity of rivers from Africa, Asia and Europe, which flow into that sea, and the waters which are given to it by those rivers; it pours them to the ocean through the straits of Gibraltar, between Abila and Calpe [Footnote 5: _Abila_, Lat. _Abyla_, Gr. , now Sierra _Ximiera_ near Ceuta; _Calpe_, Lat. _Calpe_. Gr., now Gibraltar. Leonardo here uses the ancient names of the rocks, which were known as the Pillars of Hercules.]. That ocean extends to the island of England and others farther North, and it becomes dammed up and kept high in various gulfs. These, being seas of which the surface is remote from the centre of the earth, have acquired a weight, which as it is greater than the force of the incoming waters which cause it, gives this water an impetus in the contrary direction to that in which it came and it is borne back to meet the waters coming out of the straits; and this it does most against the straits of Gibraltar; these, so long as this goes on, remain dammed up and all the water which is poured out meanwhile by the aforementioned rivers, is pent up [in the Mediterranean]; and this might be assigned as the cause of its flow and ebb, as is shown in the 21st of the 4th of my theory.
+In the West, near to Flanders, the sea rises and decreases every 6 hours about 20 braccia, and 22 when the moon is in its favour; but 20 braccia is the general rule, and this rule, as it is evident, cannot have the moon for its cause. This variation in the increase and decrease of the sea every 6 hours may arise from the damming up of the waters, which are poured into the Mediterranean by the quantity of rivers from Africa, Asia and Europe, which flow into that sea, and the waters which are given to it by those rivers; it pours them to the ocean through the straits of Gibraltar, between Abila and Calpe [Footnote 5: _Abila_, Lat. _Abyla_, Gr. , now
+Sierra _Ximiera_ near Ceuta; _Calpe_, Lat. _Calpe_. Gr., now
+Gibraltar. Leonardo here uses the ancient names of the rocks, which were known as the Pillars of Hercules.]. That ocean extends to the island of England and others farther North, and it becomes dammed up and kept high in various gulfs. These, being seas of which the surface is remote from the centre of the earth, have acquired a weight, which as it is greater than the force of the incoming waters which cause it, gives this water an impetus in the contrary direction to that in which it came and it is borne back to meet the waters coming out of the straits; and this it does most against the straits of Gibraltar; these, so long as this goes on, remain dammed up and all the water which is poured out meanwhile by the aforementioned rivers, is pent up [in the Mediterranean]; and this might be assigned as the cause of its flow and ebb, as is shown in the 21st of the 4th of my theory.
 
 III.
 
@@ -8962,7 +9149,8 @@ OF SPRINGS OF WATER ON THE TOPS OF MOUNTAINS.
 
 It is quite evident that the whole surface of the ocean--when there is no storm--is at an equal distance from the centre of the earth, and that the tops of the mountains are farther from this centre in proportion as they rise above the surface of that sea; therefore if the body of the earth were not like that of man, it would be impossible that the waters of the sea--being so much lower than the mountains--could by their nature rise up to the summits of these mountains. Hence it is to be believed that the same cause which keeps the blood at the top of the head in man keeps the water at the summits of the mountains.
 
-[Footnote: This conception of the rising of the blood, which has given rise to the comparison, was recognised as erroneous by Leonardo himself at a later period. It must be remembered that the MS. A, from which these passages are taken, was written about twenty years earlier than the MS. Leic. (Nos. 963 and 849) and twenty-five years before the MS. W. An. IV.
+[Footnote: This conception of the rising of the blood, which has given rise to the comparison, was recognised as erroneous by
+Leonardo himself at a later period. It must be remembered that the MS. A, from which these passages are taken, was written about twenty years earlier than the MS. Leic. (Nos. 963 and 849) and twenty-five years before the MS. W. An. IV.
 
 There is, in the original a sketch with No. 968 which is not reproduced. It represents a hill of the same shape as that shown at No. 982. There are veins, or branched streams, on the side of the hill, like those on the skull Pl. CVIII, No. 4]
 
@@ -9017,7 +9205,8 @@ When the fulness of rivers is diminished, then the acute angles formed at the ju
 
 WATER.
 
-OF THE MOVEMENT OF A SUDDEN RUSH MADE BY A RIVER IN ITS BED PREVIOUSLY DRY.
+OF THE MOVEMENT OF A SUDDEN RUSH MADE BY A RIVER IN ITS BED
+PREVIOUSLY DRY.
 
 In proportion as the current of the water given forth by the draining of the lake is slow or rapid in the dry river bed, so will this river be wider or narrower, or shallower or deeper in one place than another, according to this proposition: the flow and ebb of the sea which enters the Mediterranean from the ocean, and of the rivers which meet and struggle with it, will raise their waters more or less in proportion as the sea is wider or narrower.
 
@@ -9120,15 +9309,18 @@ That marine shells could not go up the mountains.
 
 OF THE DELUGE AND OF MARINE SHELLS.
 
-If you were to say that the shells which are to be seen within the confines of Italy now, in our days, far from the sea and at such heights, had been brought there by the deluge which left them there, I should answer that if you believe that this deluge rose 7 cubits above the highest mountains-- as he who measured it has written--these shells, which always live near the sea-shore, should have been left on the mountains; and not such a little way from the foot of the mountains; nor all at one level, nor in layers upon layers. And if you were to say that these shells are desirous of remaining near to the margin of the sea, and that, as it rose in height, the shells quitted their first home, and followed the increase of the waters up to their highest level; to this I answer, that the cockle is an animal of not more rapid movement than the snail is out of water, or even somewhat slower; because it does not swim, on the contrary it makes a furrow in the sand by means of its sides, and in this furrow it will travel each day from 3 to 4 braccia; therefore this creature, with so slow a motion, could not have travelled from the Adriatic sea as far as Monferrato in Lombardy [Footnote: _Monferrato di Lombardia_. The range of hills of Monferrato is in Piedmont, and Casale di Monferrato belonged, in Leonardo's time, to the Marchese di Mantova.], which is 250 miles distance, in 40 days; which he has said who took account of the time. And if you say that the waves carried them there, by their gravity they could not move, excepting at the bottom. And if you will not grant me this, confess at least that they would have to stay at the summits of the highest mountains, in the lakes which are enclosed among the mountains, like the lakes of Lario, or of Como and il Maggiore [Footnote: _Lago di Lario._ Lacus Larius was the name given by the Romans to the lake of Como. It is evident that it is here a slip of the pen since the the words in the MS. are: _"Come Lago di Lario o'l Magare e di Como,"_ In the MS. after line 16 we come upon a digression treating of the weight of water; this has here been omitted. It is 11 lines long.] and of Fiesole, and of Perugia, and others.
+If you were to say that the shells which are to be seen within the confines of Italy now, in our days, far from the sea and at such heights, had been brought there by the deluge which left them there, I should answer that if you believe that this deluge rose 7 cubits above the highest mountains-- as he who measured it has written--these shells, which always live near the sea-shore, should have been left on the mountains; and not such a little way from the foot of the mountains; nor all at one level, nor in layers upon layers. And if you were to say that these shells are desirous of remaining near to the margin of the sea, and that, as it rose in height, the shells quitted their first home, and followed the increase of the waters up to their highest level; to this I answer, that the cockle is an animal of not more rapid movement than the snail is out of water, or even somewhat slower; because it does not swim, on the contrary it makes a furrow in the sand by means of its sides, and in this furrow it will travel each day from 3 to 4 braccia; therefore this creature, with so slow a motion, could not have travelled from the Adriatic sea as far as Monferrato in
+Lombardy [Footnote: _Monferrato di Lombardia_. The range of hills of Monferrato is in Piedmont, and Casale di Monferrato belonged, in Leonardo's time, to the Marchese di Mantova.], which is 250 miles distance, in 40 days; which he has said who took account of the time. And if you say that the waves carried them there, by their gravity they could not move, excepting at the bottom. And if you will not grant me this, confess at least that they would have to stay at the summits of the highest mountains, in the lakes which are enclosed among the mountains, like the lakes of Lario, or of Como and il Maggiore [Footnote: _Lago di Lario._ Lacus Larius was the name given by the Romans to the lake of Como. It is evident that it is here a slip of the pen since the the words in the MS. are: _"Come Lago di Lario o'l Magare e di Como,"_ In the MS. after line 16 we come upon a digression treating of the weight of water; this has here been omitted. It is 11 lines long.] and of Fiesole, and of Perugia, and others.
 
-And if you should say that the shells were carried by the waves, being empty and dead, I say that where the dead went they were not far removed from the living; for in these mountains living ones are found, which are recognisable by the shells being in pairs; and they are in a layer where there are no dead ones; and a little higher up they are found, where they were thrown by the waves, all the dead ones with their shells separated, near to where the rivers fell into the sea, to a great depth; like the Arno which fell from the Gonfolina near to Monte Lupo [Footnote: _Monte Lupo_, compare 970, 13; it is between Empoli and Florence.], where it left a deposit of gravel which may still be seen, and which has agglomerated; and of stones of various districts, natures, and colours and hardness, making one single conglomerate. And a little beyond the sandstone conglomerate a tufa has been formed, where it turned towards Castel Florentino; farther on, the mud was deposited in which the shells lived, and which rose in layers according to the levels at which the turbid Arno flowed into that sea. And from time to time the bottom of the sea was raised, depositing these shells in layers, as may be seen in the cutting at Colle Gonzoli, laid open by the Arno which is wearing away the base of it; in which cutting the said layers of shells are very plainly to be seen in clay of a bluish colour, and various marine objects are found there. And if the earth of our hemisphere is indeed raised by so much higher than it used to be, it must have become by so much lighter by the waters which it lost through the rift between Gibraltar and Ceuta; and all the more the higher it rose, because the weight of the waters which were thus lost would be added to the earth in the other hemisphere. And if the shells had been carried by the muddy deluge they would have been mixed up, and separated from each other amidst the mud, and not in regular steps and layers-- as we see them now in our time.
+And if you should say that the shells were carried by the waves, being empty and dead, I say that where the dead went they were not far removed from the living; for in these mountains living ones are found, which are recognisable by the shells being in pairs; and they are in a layer where there are no dead ones; and a little higher up they are found, where they were thrown by the waves, all the dead ones with their shells separated, near to where the rivers fell into the sea, to a great depth; like the Arno which fell from the
+Gonfolina near to Monte Lupo [Footnote: _Monte Lupo_, compare 970, 13; it is between Empoli and Florence.], where it left a deposit of gravel which may still be seen, and which has agglomerated; and of stones of various districts, natures, and colours and hardness, making one single conglomerate. And a little beyond the sandstone conglomerate a tufa has been formed, where it turned towards Castel Florentino; farther on, the mud was deposited in which the shells lived, and which rose in layers according to the levels at which the turbid Arno flowed into that sea. And from time to time the bottom of the sea was raised, depositing these shells in layers, as may be seen in the cutting at Colle Gonzoli, laid open by the Arno which is wearing away the base of it; in which cutting the said layers of shells are very plainly to be seen in clay of a bluish colour, and various marine objects are found there. And if the earth of our hemisphere is indeed raised by so much higher than it used to be, it must have become by so much lighter by the waters which it lost through the rift between Gibraltar and Ceuta; and all the more the higher it rose, because the weight of the waters which were thus lost would be added to the earth in the other hemisphere. And if the shells had been carried by the muddy deluge they would have been mixed up, and separated from each other amidst the mud, and not in regular steps and layers-- as we see them now in our time.
 
 The marine shells were not produced away from the sea.
 
 988.
 
-As to those who say that shells existed for a long time and were born at a distance from the sea, from the nature of the place and of the cycles, which can influence a place to produce such creatures--to them it may be answered: such an influence could not place the animals all on one line, except those of the same sort and age; and not the old with the young, nor some with an operculum and others without their operculum, nor some broken and others whole, nor some filled with sea-sand and large and small fragments of other shells inside the whole shells which remained open; nor the claws of crabs without the rest of their bodies; nor the shells of other species stuck on to them like animals which have moved about on them; since the traces of their track still remain, on the outside, after the manner of worms in the wood which they ate into. Nor would there be found among them the bones and teeth of fish which some call arrows and others serpents' tongues, nor would so many [Footnote: I. Scilla argued against this hypothesis, which was still accepted in his days; see: _La vana Speculazione, Napoli_ 1670.] portions of various animals be found all together if they had not been thrown on the sea shore. And the deluge cannot have carried them there, because things that are heavier than water do not float on the water. But these things could not be at so great a height if they had not been carried there by the water, such a thing being impossible from their weight. In places where the valleys have not been filled with salt sea water shells are never to be seen; as is plainly visible in the great valley of the Arno above Gonfolina; a rock formerly united to Monte Albano, in the form of a very high bank which kept the river pent up, in such a way that before it could flow into the sea, which was afterwards at its foot, it formed two great lakes; of which the first was where we now see the city of Florence together with Prato and Pistoia, and Monte Albano. It followed the rest of its bank as far as where Serravalle now stands. >From the Val d'Arno upwards, as far as Arezzo, another lake was formed, which discharged its waters into the former lake. It was closed at about the spot where now we see Girone, and occupied the whole of that valley above for a distance of 40 miles in length.
+As to those who say that shells existed for a long time and were born at a distance from the sea, from the nature of the place and of the cycles, which can influence a place to produce such creatures--to them it may be answered: such an influence could not place the animals all on one line, except those of the same sort and age; and not the old with the young, nor some with an operculum and others without their operculum, nor some broken and others whole, nor some filled with sea-sand and large and small fragments of other shells inside the whole shells which remained open; nor the claws of crabs without the rest of their bodies; nor the shells of other species stuck on to them like animals which have moved about on them; since the traces of their track still remain, on the outside, after the manner of worms in the wood which they ate into. Nor would there be found among them the bones and teeth of fish which some call arrows and others serpents' tongues, nor would so many
+[Footnote: I. Scilla argued against this hypothesis, which was still accepted in his days; see: _La vana Speculazione, Napoli_ 1670.] portions of various animals be found all together if they had not been thrown on the sea shore. And the deluge cannot have carried them there, because things that are heavier than water do not float on the water. But these things could not be at so great a height if they had not been carried there by the water, such a thing being impossible from their weight. In places where the valleys have not been filled with salt sea water shells are never to be seen; as is plainly visible in the great valley of the Arno above Gonfolina; a rock formerly united to Monte Albano, in the form of a very high bank which kept the river pent up, in such a way that before it could flow into the sea, which was afterwards at its foot, it formed two great lakes; of which the first was where we now see the city of Florence together with Prato and Pistoia, and Monte Albano. It followed the rest of its bank as far as where Serravalle now stands. >From the Val d'Arno upwards, as far as Arezzo, another lake was formed, which discharged its waters into the former lake. It was closed at about the spot where now we see Girone, and occupied the whole of that valley above for a distance of 40 miles in length.
 This valley received on its bottom all the soil brought down by the turbid waters. And this is still to be seen at the foot of Prato Magno; it there lies very high where the rivers have not worn it away. Across this land are to be seen the deep cuts of the rivers that have passed there, falling from the great mountain of Prato Magno; in these cuts there are no vestiges of any shells or of marine soil. This lake was joined with that of Perugia [Footnote:
 See PI. CXIII.]
 
@@ -9228,7 +9420,9 @@ _XVII._
 _Topographical Notes._
 
 _A large part of the texts published in this section might perhaps have found their proper place in connection with the foregoing chapters on Physical Geography. But these observations on Physical Geography, of whatever kind they may be, as soon as they are localised acquire a special interest and importance and particularly as bearing on the question whether Leonardo himself made the observations recorded at the places mentioned or merely noted the statements from hearsay. In a few instances he himself tells us that he writes at second hand. In some cases again, although the style and expressions used make it seem highly probable that he has derived his information from others-- though, as it seems to me, these cases are not very numerous--we find, on the other hand, among these topographical notes a great number of observations, about which it is extremely difficult to form a decided opinion. Of what the Master's life and travels may have been throughout his sixty-seven years of life we know comparatively little; for a long course of time, and particularly from about 1482 to 1486, we do not even know with certainty that he was living in Italy. Thus, from a biographical point of view a very great interest attaches to some of the topographical notes, and for this reason it seemed that it would add to their value to arrange them in a group by themselves.
-Leonardo's intimate knowledge with places, some of which were certainly remote from his native home, are of importance as contributing to decide the still open question as to the extent of Leonardo's travels. We shall find in these notes a confirmation of the view, that the MSS. in which the Topographical Notes occur are in only a very few instances such diaries as may have been in use during a journey. These notes are mostly found in the MSS. books of his later and quieter years, and it is certainly remarkable that Leonardo is very reticent as to the authorities from whom he quotes his facts and observations: For instance, as to the Straits of Gibraltar, the Nile, the Taurus Mountains and the Tigris and Euphrates. Is it likely that he, who declared that in all scientific research, his own experience should be the foundation of his statements (see XIX Philosophy No. 987--991,) should here have made an exception to this rule without mentioning it?_
+Leonardo's intimate knowledge with places, some of which were certainly remote from his native home, are of importance as contributing to decide the still open question as to the extent of Leonardo's travels. We shall find in these notes a confirmation of the view, that the MSS. in which the Topographical Notes occur are in only a very few instances such diaries as may have been in use during a journey. These notes are mostly found in the MSS. books of his later and quieter years, and it is certainly remarkable that Leonardo is very reticent as to the authorities from whom he quotes his facts and observations: For instance, as to the Straits of
+Gibraltar, the Nile, the Taurus Mountains and the Tigris and
+Euphrates. Is it likely that he, who declared that in all scientific research, his own experience should be the foundation of his statements (see XIX Philosophy No. 987--991,) should here have made an exception to this rule without mentioning it?_
 
 _As for instance in the discussion as to the equilibrium of the mass of water in the Mediterranean Sea--a subject which, it may be observed, had at that time attracted the interest and study of hardly any other observer. The acute remarks, in Nos. 985--993, on the presence of shells at the tops of mountains, suffice to prove--as it seems to me--that it was not in his nature to allow himself to be betrayed into wide generalisations, extending beyond the limits of his own investigations, even by such brilliant results of personal study._
 
@@ -9241,7 +9435,8 @@ _That Florence, and its neighbourhood, where Leonardo spent his early years, sho
 _The notes on some towns of Central Italy which Leonardo visited in 1502, when in the service of Cesare Borgia, are reproduced here in the same order as in the note book used during these travels (MS.
 L., Institut de France). These notes have but little interest in themselves excepting as suggesting his itinerary. The maps of the districts drawn by Leonardo at the time are more valuable (see No. 1054 note). The names on these maps are not written from right to left, but in the usual manner, and we are permitted to infer that they were made in obedience to some command, possibly for the use of Cesare Borgia himself; the fact that they remained nevertheless in Leonardo's hands is not surprising when we remember the sudden political changes and warlike events of the period. There can be no doubt that these maps, which are here published for the first time, are original in the strictest sense of the word, that is to say drawn from observations of the places themselves; this is proved by the fact--among others--that we find among his manuscripts not only the finished maps themselves but the rough sketches and studies for them. And it would perhaps be difficult to point out among the abundant contributions to geographical knowledge published during the XVIth century, any maps at all approaching these in accuracy and finish._
 
-_The interesting map of the world, so far as it was then known, which is among the Leonardo MSS. at Windsor (published in the_ 'Archaeologia' _Vol. XI) cannot be attributed to the Master, as the Marchese Girolamo d'Adda has sufficiently proved; it has not therefore been reproduced here._
+_The interesting map of the world, so far as it was then known, which is among the Leonardo MSS. at Windsor (published in the_
+'Archaeologia' _Vol. XI) cannot be attributed to the Master, as the Marchese Girolamo d'Adda has sufficiently proved; it has not therefore been reproduced here._
 
 _Such of Leonardo's observations on places in Italy as were made before or after his official travels as military engineer to Cesare Borgia, have been arranged in alphabetical order, under Nos. 1034-1054. The most interesting are those which relate to the Alps and the Appenines, Nos. 1057-1068._
 
@@ -9259,7 +9454,8 @@ CANAL OF FLORENCE.
 
 Sluices should be made in the valley of la Chiana at Arezzo, so that when, in the summer, the Arno lacks water, the canal may not remain dry: and let this canal be 20 braccia wide at the bottom, and at the top 30, and 2 braccia deep, or 4, so that two of these braccia may flow to the mills and the meadows, which will benefit the country; and Prato, Pistoia and Pisa, as well as Florence, will gain two hundred thousand ducats a year, and will lend a hand and money to this useful work; and the Lucchese the same, for the lake of Sesto will be navigable; I shall direct it to Prato and Pistoia, and cut through Serravalle and make an issue into the lake; for there will be no need of locks or supports, which are not lasting and so will always be giving trouble in working at them and keeping them up.
 
-And know that in digging this canal where it is 4 braccia deep, it will cost 4 dinari the square braccio; for twice the depth 6 dinari, if you are making 4 braccia [Footnote: This passage is illustrated by a slightly sketched map, on which these places are indicated from West to East: Pisa, Luccha, Lago, Seravalle, Pistoja, Prato, Firenze.] and there are but 2 banks; that is to say one from the bottom of the trench to the surface of the edges of it, and the other from these edges to the top of the ridge of earth which will be raised on the margin of the bank. And if this bank were of double the depth only the first bank will be increased, that is 4 braccia increased by half the first cost; that is to say that if at first 4 dinari were paid for 2 banks, for 3 it would come to 6, at 2 dinari the bank, if the trench measured 16 braccia at the bottom; again, if the trench were 16 braccia wide and 4 deep, coming to 4 lire for the work, 4 Milan dinari the square braccio; a trench which was 32 braccia at the bottom would come to 8 dinari the square braccio.
+And know that in digging this canal where it is 4 braccia deep, it will cost 4 dinari the square braccio; for twice the depth 6 dinari, if you are making 4 braccia [Footnote: This passage is illustrated by a slightly sketched map, on which these places are indicated from West to East: Pisa, Luccha, Lago, Seravalle, Pistoja, Prato,
+Firenze.] and there are but 2 banks; that is to say one from the bottom of the trench to the surface of the edges of it, and the other from these edges to the top of the ridge of earth which will be raised on the margin of the bank. And if this bank were of double the depth only the first bank will be increased, that is 4 braccia increased by half the first cost; that is to say that if at first 4 dinari were paid for 2 banks, for 3 it would come to 6, at 2 dinari the bank, if the trench measured 16 braccia at the bottom; again, if the trench were 16 braccia wide and 4 deep, coming to 4 lire for the work, 4 Milan dinari the square braccio; a trench which was 32 braccia at the bottom would come to 8 dinari the square braccio.
 
 1002.
 
@@ -9276,7 +9472,8 @@ By guiding the Arno above and below a treasure will be found in each acre of gro
 The wall of the old houses runs towards the gate of San Nicolo.
 
 [Footnote: By the side of this text there is an indistinct sketch, resembling that given under No.973. On the bank is written the word _Casace_. There then follows in the original a passage of 12 lines in which the consequences of the windings of the river are discussed. A larger but equally hasty diagram on the same page represents the shores of the Arno inside Florence as in two parallel lines. Four horizontal lines indicate the bridges. By the side these measures are stated in figures: I. (at the Ponte alla Carraja): _230--largho br. 12 e 2 di spoda e 14 di pile e a 4 pilastri;_ 2.
-(at the Ponte S. Trinita); _l88--largho br. 15 e 2 di spode he 28 di pilastri for delle spode e pilastri so 2;_ 3. (at the Ponte vecchio); _pote lung br. 152 e largo;_ 4. (at the Ponte alle Grazie): _290 ellargo 12 e 2 di spode e 6 di pili._
+(at the Ponte S. Trinita); _l88--largho br. 15 e 2 di spode he 28 di pilastri for delle spode e pilastri so 2;_ 3. (at the Ponte vecchio); _pote lung br. 152 e largo;_ 4. (at the Ponte alle
+Grazie): _290 ellargo 12 e 2 di spode e 6 di pili._
 
 There is, in MS. W. L. 2l2b, a sketched plan of Florence, with the following names of gates: _Nicholo--Saminiato--Giorgo--Ghanolini--Porta San Fredian --Prato--Faenza--Ghallo--Pinti--Giustitia_.]
 
@@ -9292,7 +9489,8 @@ They do not know why the Arno will never remain in a channel. It is because the 
 
 [Footnote: This passage is written by the side of a map washed in Indian ink, of the course of the Arno; it is evidently a sketch for a completer map.
 
-These investigations may possibly be connected with the following documents. _Francesco Guiducci alla Balia di Firenze. Dal Campo contro Pisa_ 24 _Luglio_ 1503 (_Archivio di Stato, Firenze, Lettere alla Balia_; published by J. GAYE, _Carteggio inedito d'Artisti, Firenze_ 1840, _Tom. II_, p. 62): _Ex Castris, Franciscus Ghuiduccius,_ 24. _Jul._ 1503. _Appresso fu qui hieri con una di V.
+These investigations may possibly be connected with the following documents. _Francesco Guiducci alla Balia di Firenze. Dal Campo contro Pisa_ 24 _Luglio_ 1503 (_Archivio di Stato, Firenze, Lettere alla Balia_; published by J. GAYE, _Carteggio inedito d'Artisti, Firenze_ 1840, _Tom. II_, p. 62): _Ex Castris, Franciscus
+Ghuiduccius,_ 24. _Jul._ 1503. _Appresso fu qui hieri con una di V.
 Signoria Alexandro degli Albizi insieme con Leonardo da Vinci et certi altri, et veduto el disegno insieme con el ghovernatore, doppo molte discussioni et dubii conclusesi che l'opera fussi molto al proposito, o si veramente Arno volgersi qui, o restarvi con un canale, che almeno vieterebbe che le colline da nemici non potrebbono essere offese; come tucto referiranno loro a bocha V. S._
 
 And, _Archivio di Stato, Firenze, Libro d'Entrata e Uscita di cassa de' Magnifici Signori di luglio e agosto_
@@ -9369,9 +9567,13 @@ Notes on buildings in Milan (1016-1019)
 
 Indicate the centre of Milan.
 
-Moforte--porta resa--porta nova--strada nova--navilio--porta cumana--barco--porta giovia--porta vercellina--porta sco Anbrogio--porta Tesinese--torre dell' Imperatore-- porta Lodovica--acqua.
+Moforte--porta resa--porta nova--strada nova--navilio--porta
+cumana--barco--porta giovia--porta vercellina--porta sco
+Anbrogio--porta Tesinese--torre dell' Imperatore-- porta
+Lodovica--acqua.
 
-[Footnote: See Pl. CIX. The original sketch is here reduced to about half its size. The gates of the town are here named, beginning at the right hand and following the curved line. In the bird's eye view of Milan below, the cathedral is plainly recognisable in the middle; to the right is the tower of San Gottardo. The square, above the number 9147, is the Lazzaretto, which was begun in 1488. On the left the group of buildings of the _'Castello'_ will be noticed. On the sketched Plan of Florence (see No. 1004 note) Leonardo has written on the margin the following names of gates of Milan: Vercellina --Ticinese--Ludovica--Romana--Orientale-- Nova--Beatrice--Cumana--Compare too No. 1448, 11. 5, 12.]
+[Footnote: See Pl. CIX. The original sketch is here reduced to about half its size. The gates of the town are here named, beginning at the right hand and following the curved line. In the bird's eye view of Milan below, the cathedral is plainly recognisable in the middle; to the right is the tower of San Gottardo. The square, above the number 9147, is the Lazzaretto, which was begun in 1488. On the left the group of buildings of the _'Castello'_ will be noticed. On the sketched Plan of Florence (see No. 1004 note) Leonardo has written on the margin the following names of gates of Milan: Vercellina --Ticinese--Ludovica--Romana--Orientale--
+Nova--Beatrice--Cumana--Compare too No. 1448, 11. 5, 12.]
 
 1017.
 
@@ -9401,7 +9603,8 @@ To place the mass _v r_ in the...
 
 [Footnote: On this passage AMORETTI remarks _(Memorie Storiche_ chap. IX): _Nell'anno stesso lo veggiamo formare un congegno di carucole e di corde, con cui trasportare in piu venerabile e piu sicuro luogo, cioe nell'ultima arcata della nave di mezzo della metropolitana, la sacra reliquia del Santo Chiodo, che ivi ancor si venera. Al fol. 15 del codice segnato Q. R. in 16, egli ci ha lasciata di tal congegno una doppia figura, cioe una di quattro carucole, e una di tre colle rispettive corde, soggiugnandovi: in Domo alla carucola del Chiodo della Croce._
 
-AMORETTI'S views as to the mark on the MS, and the date when it was written are, it may be observed, wholly unfounded. The MS. L, in which it occurs, is of the year 1502, and it is very unlikely that Leonardo was in Milan at that time; this however would not prevent the remark, which is somewhat obscure, from applying to the Cathedral at Milan.]
+AMORETTI'S views as to the mark on the MS, and the date when it was written are, it may be observed, wholly unfounded. The MS. L, in which it occurs, is of the year 1502, and it is very unlikely that Leonardo was in Milan at that time; this however would not prevent the remark, which is somewhat obscure, from applying to the
+Cathedral at Milan.]
 
 1020.
 
@@ -9496,7 +9699,8 @@ Valtellina, as it is called, is a valley enclosed in high and terrible mountains
 
 At BORMIO.
 
-At Bormio are the baths;--About eight miles above Como is the Pliniana, which increases and ebbs every six hours, and its swell supplies water for two mills; and its ebbing makes the spring dry up; two miles higher up there is Nesso, a place where a river falls with great violence into a vast rift in the mountain. These excursions are to be made in the month of May. And the largest bare rocks that are to be found in this part of the country are the mountains of Mandello near to those of Lecco, and of Gravidona towards Bellinzona, 30 miles from Lecco, and those of the valley of Chiavenna; but the greatest of all is that of Mandello, which has at its base an opening towards the lake, which goes down 200 steps, and there at all times is ice and wind.
+At Bormio are the baths;--About eight miles above Como is the
+Pliniana, which increases and ebbs every six hours, and its swell supplies water for two mills; and its ebbing makes the spring dry up; two miles higher up there is Nesso, a place where a river falls with great violence into a vast rift in the mountain. These excursions are to be made in the month of May. And the largest bare rocks that are to be found in this part of the country are the mountains of Mandello near to those of Lecco, and of Gravidona towards Bellinzona, 30 miles from Lecco, and those of the valley of Chiavenna; but the greatest of all is that of Mandello, which has at its base an opening towards the lake, which goes down 200 steps, and there at all times is ice and wind.
 
 IN VAL SASINA.
 
@@ -9515,7 +9719,8 @@ The lake of Annone is 22 braccia higher at the surface of its water than the sur
 
 At Santa Maria in the Valley of Ravagnate [Footnote 2: _Ravagnate_ (Leonardo writes _Ravagna_) in the Brianza is between Oggiono and Brivio, South of the lake of Como. M. Ravaisson avails himself of this note to prove his hypothesis that Leonardo paid two visits to France. See Gazette des Beaux Arts, 1881 pag. 528:
 
-_Au recto du meme feuillet, on lit encore une note relative a une vallee "nemonti brigatia"; il me semble qu'il s'agit bien des monts de Briancon, le Brigantio des anciens. Briancon est sur la route de Lyon en Italie. Ce fut par le mont Viso que passerent, en aout 1515, les troupes francaises qui allaient remporter la victoire de Marignan.
+_Au recto du meme feuillet, on lit encore une note relative a une vallee "nemonti brigatia"; il me semble qu'il s'agit bien des monts de Briancon, le Brigantio des anciens. Briancon est sur la route de Lyon en Italie. Ce fut par le mont Viso que passerent, en aout 1515, les troupes francaises qui allaient remporter la victoire de
+Marignan.
 
 Leonard de Vinci, ingenieur de Francois Ier, comme il l'avait ete de Louis XII, aurait-il ete pour quelque chose dans le plan du celebre passage des Alpes, qui eut lieu en aout 1515, et a la suite duquel on le vit accompagner partout le chevaleresque vainqueur? Auraitil ete appele par le jeune roi, de Rome ou l'artiste etait alors, des son avenement au trone?_] in the mountains of Brianza are the rods of chestnuts of 9 braccia and one out of an average of 100 will be 14 braccia.
 
@@ -9619,12 +9824,14 @@ Faenza, as regards Imola lies exactly half way between the East and South East a
 
 Bertinoro is seen from Imola two points from the East towards the South East at a distance of 27 miles.
 
-[Footnote: Leonardo inserted this passage on the margin of the circular plan, in water colour, of Imola--see Pl. CXI No. 1.--In the original the fields surrounding the town are light green; the moat, which surrounds the fortifications and the windings of the river Santerno, are light blue. The parts, which have come out blackish close to the river are yellow ochre in the original. The dark groups of houses inside the town are red. At the four points of the compass drawn in the middle of the town Leonardo has written (from right to left): _Mezzodi_ (South) at the top; to the left _Scirocho_ (South east), _levante_ (East), _Greco_ (North East), _Septantrione_ (North), _Maesstro_ (North West), _ponente_ (West) _Libecco_ (South West). The arch in which the plan is drawn is, in the original, 42 centimetres across.
+[Footnote: Leonardo inserted this passage on the margin of the circular plan, in water colour, of Imola--see Pl. CXI No. 1.--In the original the fields surrounding the town are light green; the moat, which surrounds the fortifications and the windings of the river Santerno, are light blue. The parts, which have come out blackish close to the river are yellow ochre in the original. The dark groups of houses inside the town are red. At the four points of the compass drawn in the middle of the town Leonardo has written (from right to left): _Mezzodi_ (South) at the top; to the left _Scirocho_ (South east), _levante_ (East), _Greco_ (North East), _Septantrione_
+(North), _Maesstro_ (North West), _ponente_ (West) _Libecco_ (South West). The arch in which the plan is drawn is, in the original, 42 centimetres across.
 
 At the beginning of October 1502 Cesare Borgia was shut up in Imola by a sudden revolt of the Condottieri, and it was some weeks before he could release himself from this state of siege (see Gregorovius, _Geschichte der Stadt Rom im Mittelalter_, Vol. VII, Book XIII, 5,
 5).
 
-Besides this incident Imola plays no important part in the history of the time. I therefore think myself fully justified in connecting this map, which is at Windsor, with the siege of 1502 and with Leonardo's engagements in the service of Cesare Borgia, because a comparison of these texts, Nos. 1050 and 1051, raise, I believe, the hypothesis to a certainty.]
+Besides this incident Imola plays no important part in the history of the time. I therefore think myself fully justified in connecting this map, which is at Windsor, with the siege of 1502 and with
+Leonardo's engagements in the service of Cesare Borgia, because a comparison of these texts, Nos. 1050 and 1051, raise, I believe, the hypothesis to a certainty.]
 
 1052.
 
@@ -9766,11 +9973,13 @@ The Rhone issues from the lake of Geneva and flows first to the West and then to
 
 1073.
 
-_c d_ is the garden at Blois; _a b_ is the conduit of Blois, made in France by Fra Giocondo, _b c_ is what is wanting in the height of that conduit, _c d_ is the height of the garden at Blois, _e f_ is the siphon of the conduit, _b c_, _e f_, _f g_ is where the siphon discharges into the river. [Footnote: The tenor of this note (see lines 2 and 3) seems to me to indicate that this passage was not written in France, but was written from oral information. We have no evidence as to when this note may have been written beyond the circumstance that Fra Giocondo the Veronese Architect left France not before the year 1505. The greater part of the magnificent Chateau of Blois has now disappeared. Whether this note was made for a special purpose is uncertain. The original form and extent of the Chateau is shown in Androvet, _Les plus excellents Bastiments de France, Paris MDCVII,_ and it may be observed that there is in the middle of the garden a Pavilion somewhat similar to that shown on Pl. LXXXVIII No. 7.
+_c d_ is the garden at Blois; _a b_ is the conduit of Blois, made in France by Fra Giocondo, _b c_ is what is wanting in the height of that conduit, _c d_ is the height of the garden at Blois, _e f_ is the siphon of the conduit, _b c_, _e f_, _f g_ is where the siphon discharges into the river. [Footnote: The tenor of this note (see lines 2 and 3) seems to me to indicate that this passage was not written in France, but was written from oral information. We have no evidence as to when this note may have been written beyond the circumstance that Fra Giocondo the Veronese Architect left France not before the year 1505. The greater part of the magnificent
+Chateau of Blois has now disappeared. Whether this note was made for a special purpose is uncertain. The original form and extent of the Chateau is shown in Androvet, _Les plus excellents Bastiments de France, Paris MDCVII,_ and it may be observed that there is in the middle of the garden a Pavilion somewhat similar to that shown on Pl. LXXXVIII No. 7.
 
 See S. DE LA SAUSSAYE, _Histoire du Chateau de Blois 4eme edition Blois et Paris_ p. 175: _En mariant sa fille ainee a Francois, comte d'Angouleme, Louis XII lui avait constitue en dot les comtes de Blois, d'Asti, de Coucy, de Montfort, d'Etampes et de Vertus. Une ordonnance de Francois I. lui laissa en_ 1516 _l'administration du comte de Blois.
 
-Le roi fit commencer, dans la meme annee, les travaux de celle belle partie du chateau, connue sous le nom d'aile de Francois I, et dont nous avons donne la description au commencement de ce livre. Nous trouvons en effet, dans les archives du Baron de Foursanvault, une piece qui en fixe parfaitement la date. On y lit: "Je, Baymon Philippeaux, commis par le Roy a tenir le compte et fair le payement des bastiments, ediffices et reparacions que le dit seigneur fait faire en son chastu de Blois, confesse avoir eu et receu ... la somme de trois mille livres tournois ... le cinquieme jour de juillet, l'an mil cinq cent et seize._ P. 24: _Les jardins avaient ete decores avec beaucoup de luxe par les differents possesseurs du chateau. Il ne reste de tous les batiments qu'ils y eleverent que ceux des officiers charges de l'ad_ministration et de la culture des jardins, et un pavilion carre en pierre et en brique flanque de terrasses a chacun de ses angles. Quoique defigure par des mesures elevees sur les terrasses, cet edifice est tris-digne d'interet par l'originalite du plan, la decoration architecturale et le souvenir d'Anne de Bretagne qui le fit construire._ Felibien describes the garden as follows: _Le jardin haut etait fort bien dresse par grands compartimens de toutes sortes de figures, avec des allees de meuriers blancs et des palissades de coudriers. Deux grands berceaux de charpenterie separoient toute la longueur et la largeur du jardin, et dans les quatres angles des allees, ou ces berceaux se croissent, il y auoit 4 cabinets, de mesme charpenterie ... Il y a pas longtemps qu'il y auoit dans ce mesme jardin, a l'endroit ou se croissent les allees du milieu, un edifice de figure octogone, de plus de 7 thoises de diametre et de plus de neuf thoises de haut; avec 4 enfoncements en forme de niches dans les 4 angles des allies.
+Le roi fit commencer, dans la meme annee, les travaux de celle belle partie du chateau, connue sous le nom d'aile de Francois I, et dont nous avons donne la description au commencement de ce livre. Nous trouvons en effet, dans les archives du Baron de Foursanvault, une piece qui en fixe parfaitement la date. On y lit: "Je, Baymon
+Philippeaux, commis par le Roy a tenir le compte et fair le payement des bastiments, ediffices et reparacions que le dit seigneur fait faire en son chastu de Blois, confesse avoir eu et receu ... la somme de trois mille livres tournois ... le cinquieme jour de juillet, l'an mil cinq cent et seize._ P. 24: _Les jardins avaient ete decores avec beaucoup de luxe par les differents possesseurs du chateau. Il ne reste de tous les batiments qu'ils y eleverent que ceux des officiers charges de l'ad_ministration et de la culture des jardins, et un pavilion carre en pierre et en brique flanque de terrasses a chacun de ses angles. Quoique defigure par des mesures elevees sur les terrasses, cet edifice est tris-digne d'interet par l'originalite du plan, la decoration architecturale et le souvenir d'Anne de Bretagne qui le fit construire._ Felibien describes the garden as follows: _Le jardin haut etait fort bien dresse par grands compartimens de toutes sortes de figures, avec des allees de meuriers blancs et des palissades de coudriers. Deux grands berceaux de charpenterie separoient toute la longueur et la largeur du jardin, et dans les quatres angles des allees, ou ces berceaux se croissent, il y auoit 4 cabinets, de mesme charpenterie ... Il y a pas longtemps qu'il y auoit dans ce mesme jardin, a l'endroit ou se croissent les allees du milieu, un edifice de figure octogone, de plus de 7 thoises de diametre et de plus de neuf thoises de haut; avec 4 enfoncements en forme de niches dans les 4 angles des allies.
 Ce bastiment.... esloit de charpente mais d'un extraordinairement bien travaille. On y voyait particulierement la cordiliere qui regnati tout autour en forme de cordon. Car la Reyne affectait de la mettre nonseulement a ses armes et a ses chiffres mais de la faire representer en divers manieres dans tous les ouvrages qu'on lui faisait pour elle ... le bastiment estati couvert en forme de dome qui dans son milieu avait encore un plus petit dome, ou lanterne vitree au-dessus de laquelle estait une figure doree representant Saint Michel. Les deux domes estoient proprement couvert d'ardoise et de plomb dore par dehors; par dedans ils esloient lambrissez d'une menuiserie tres delicate. Au milieu de ce Salon il y avait un grand bassin octogone de marbre blanc, dont toutes les faces estoient enrichies de differentes sculptures, avec les armes et les chiffres du Roy Louis XII et de la Reine Anne, Dans ce bassin il y en avait un autre pose sur un piedestal lequel auoit sept piedz de diametre. Il estait de figure ronde a godrons, avec des masques et d'autres ornements tres scauamment taillez. Du milieu de ce deuxiesme bassin s'y levoit un autre petit piedestal qui portait un troisiesme bassin de trois pieds de diametre, aussy parfaitement bien taille; c'estoit de ce dernier bassin que jallissoit l'eau qui se rependoit en suitte dans les deux autres bassins. Les beaux ouvrages faits d'un marbre esgalement blanc et poli, furent brisez par la pesanteur de tout l'edifice, que les injures de l'air renverserent de fond en comble.]
 
 1074.
@@ -9781,7 +9990,8 @@ The river is higher within the bank _b d_ than outside that bank.
 
 The island where there is a part of Amboise.
 
-This is the river that passes through Amboise; it passes at _a b c d_, and when it has passed the bridge it turns back, against the original current, by the channel _d e_, _b f_ in contact with the bank which lies between the two contrary currents of the said river, _a b_, _c d_, and _d e_, _b f_. It then turns down again by the channel _f l_, _g h_, _n m_, and reunites with the river from which it was at first separated, which passes by _k n_, which makes _k m_, _r t_. But when the river is very full it flows all in one channel passing over the bank _b d_. [Footnote: See Pl. CXV. Lines 1-7 are above, lines 8-10 in the middle of the large island and the word _Isola_ is written above _d_ in the smaller island; _a_ is written on the margin on the bank of the river above 1. I; in the reproduction it is not visible. As may be seen from the last sentence, the observation was made after long study of the river's course, when Leonardo had resided for some time at, or near, Amboise.]
+This is the river that passes through Amboise; it passes at _a b c d_, and when it has passed the bridge it turns back, against the original current, by the channel _d e_, _b f_ in contact with the bank which lies between the two contrary currents of the said river, _a b_, _c d_, and _d e_, _b f_. It then turns down again by the channel _f l_, _g h_, _n m_, and reunites with the river from which it was at first separated, which passes by _k n_, which makes _k m_, _r t_. But when the river is very full it flows all in one channel passing over the bank _b d_. [Footnote: See Pl. CXV. Lines 1-7 are above, lines 8-10 in the middle of the large island and the word _Isola_ is written above _d_ in the smaller island; _a_ is written on the margin on the bank of the river above 1. I; in the reproduction it is not visible. As may be seen from the last sentence, the observation was made after long study of the river's course, when Leonardo had resided for some time at, or near,
+Amboise.]
 
 1075.
 
@@ -9815,7 +10025,9 @@ I would test the level of that channel which is to lead from the Loire to Romora
 
 [Footnote: Lines 6-18 are partly reproduced in the facsimile on p. 254, and the whole of lines 19-25.
 
-The following names are written along the rivers on the larger sketch, _era f_ (the Loire) _scier f_ (the Cher) three times. _Pote Sodro_ (bridge of the Soudre). _Villa francha_ (Villefranche) _banco_ (sandbank) _Sodro_ (Soudre). The circle below shows the position of Romorantin. The words '_orologio del sole_' written below do not belong to the map of the rivers. The following names are written by the side of the smaller sketch-map:--_tors_ (Tours), _Abosa_ (Amboise) _bres_--for Bles (Blois) _mo rica_ (Montrichard). _Lione_ (Lyons). This map was also published in the 'Saggio' (Milano, 1872) Pl. XXII, and the editors remark: _Forse la linia retta che va da Amboise a Romorantin segna l'andamento proposto d'un Canale, che poi rembra prolungarsi in giu fin dove sta scritto Lione._
+The following names are written along the rivers on the larger sketch, _era f_ (the Loire) _scier f_ (the Cher) three times. _Pote Sodro_ (bridge of the Soudre). _Villa francha_ (Villefranche) _banco_ (sandbank) _Sodro_ (Soudre). The circle below shows the position of Romorantin. The words '_orologio del sole_' written below do not belong to the map of the rivers. The following names are written by the side of the smaller sketch-map:--_tors_ (Tours), _Abosa_ (Amboise) _bres_--for Bles (Blois) _mo rica_ (Montrichard). _Lione_ (Lyons). This map was also published in the 'Saggio'
+(Milano, 1872) Pl. XXII, and the editors remark: _Forse la linia retta che va da Amboise a Romorantin segna l'andamento proposto d'un Canale, che poi rembra prolungarsi in giu fin dove sta scritto
+Lione._
 
 M. Ravaisson has enlarged on this idea in the Gazette des Beaux Arts (1881 p. 530): _Les traces de Leonard permettent d'entrevoir que le canal commencant soit aupres de Tours, soit aupres de Blois et passant par Romorantin, avec port d'embarquement a Villefranche, devait, au dela de Bourges, traverser l'Allier au-dessous des affluents de la Dore et de la Sioule, aller par Moulins jusqu' a Digoin; enfin, sur l'autre rive de la Loire, depasser les monts du Charolais et rejoindre la Saone aupres de Macon._ It seems to me rash, however, to found so elaborate an hypothesis on these sketches of rivers. The slight stroke going to _Lione_ is perhaps only an indication of the direction.--With regard to the Loire compare also No. 988. l. 38.]
 
@@ -9906,7 +10118,9 @@ The Levantine Sea.
 
 1090.
 
-On the shores of the Mediterranean 300 rivers flow, and 40, 200 ports. And this sea is 3000 miles long. Many times has the increase of its waters, heaped up by their backward flow and the blowing of the West winds, caused the overflow of the Nile and of the rivers which flow out through the Black Sea, and have so much raised the seas that they have spread with vast floods over many countries. And these floods take place at the time when the sun melts the snows on the high mountains of Ethiopia that rise up into the cold regions of the air; and in the same way the approach of the sun acts on the mountains of Sarmatia in Asia and on those in Europe; so that the gathering together of these three things are, and always have been, the cause of tremendous floods: that is, the return flow of the sea with the West wind and the melting of the snows. So every river will overflow in Syria, in Samaria, in Judea between Sinai and the Lebanon, and in the rest of Syria between the Lebanon and the Taurus mountains, and in Cilicia, in the Armenian mountains, and in Pamphilia and in Lycia within the hills, and in Egypt as far as the Atlas mountains. The gulf of Persia which was formerly a vast lake of the Tigris and discharged into the Indian Sea, has now worn away the mountains which formed its banks and laid them even with the level of the Indian ocean. And if the Mediterranean had continued its flow through the gulf of Arabia, it would have done the same, that is to say, would have reduced the level of the Mediterranean to that of the Indian Sea.
+On the shores of the Mediterranean 300 rivers flow, and 40, 200 ports. And this sea is 3000 miles long. Many times has the increase of its waters, heaped up by their backward flow and the blowing of the West winds, caused the overflow of the Nile and of the rivers which flow out through the Black Sea, and have so much raised the seas that they have spread with vast floods over many countries. And these floods take place at the time when the sun melts the snows on the high mountains of Ethiopia that rise up into the cold regions of the air; and in the same way the approach of the sun acts on the mountains of Sarmatia in Asia and on those in Europe; so that the gathering together of these three things are, and always have been, the cause of tremendous floods: that is, the return flow of the sea with the West wind and the melting of the snows. So every river will overflow in Syria, in Samaria, in Judea between Sinai and the
+Lebanon, and in the rest of Syria between the Lebanon and the Taurus mountains, and in Cilicia, in the Armenian mountains, and in
+Pamphilia and in Lycia within the hills, and in Egypt as far as the Atlas mountains. The gulf of Persia which was formerly a vast lake of the Tigris and discharged into the Indian Sea, has now worn away the mountains which formed its banks and laid them even with the level of the Indian ocean. And if the Mediterranean had continued its flow through the gulf of Arabia, it would have done the same, that is to say, would have reduced the level of the Mediterranean to that of the Indian Sea.
 
 The Red Sea. (1091. 1092).
 
@@ -9919,7 +10133,8 @@ Hercules [Footnote 9: Leonardo seems here to mention Hercules half jestingly and
 
 The surface of the Red Sea is on a level with the ocean.
 
-A mountain may have fallen and closed the mouth of the Red Sea and prevented the outlet of the Mediterranean, and the Mediterranean Sea thus overfilled had for outlet the passage below the mountains of Gades; for, in our own times a similar thing has been seen [Footnote 6: Compare also No. 1336, ll. 30, 35 and 36.-- Paolo Giovio, the celebrated historian (born at Como in 1483) reports that in 1513 at the foot of the Alps, above Bellinzona, on the road to Switzerland, a mountain fell with a very great noise, in consequence of an earthquake, and that the mass of rocks, which fell on the left (Western) side blocked the river Breno (T. I p. 218 and 345 of D.
+A mountain may have fallen and closed the mouth of the Red Sea and prevented the outlet of the Mediterranean, and the Mediterranean Sea thus overfilled had for outlet the passage below the mountains of Gades; for, in our own times a similar thing has been seen [Footnote 6: Compare also No. 1336, ll. 30, 35 and 36.-- Paolo Giovio, the celebrated historian (born at Como in 1483) reports that in 1513 at the foot of the Alps, above Bellinzona, on the road to Switzerland, a mountain fell with a very great noise, in consequence of an earthquake, and that the mass of rocks, which fell on the left
+(Western) side blocked the river Breno (T. I p. 218 and 345 of D.
 Sauvage's French edition, quoted in ALEXIS PERCY, _Memoire des tremblements de terre de la peninsule italique; Academie Royale de Belgique._ T. XXII).--]; a mountain fell seven miles across a valley and closed it up and made a lake. And thus most lakes have been made by mountains, as the lake of Garda, the lakes of Como and Lugano, and the Lago Maggiore. The Mediterranean fell but little on the confines of Syria, in consequence of the Gaditanean passage, but a great deal in this passage, because before this cutting was made the Mediterranean sea flowed to the South East, and then the fall had to be made by its run through the Straits of Gades.
 
 At _a_ the water of the Mediterranean fell into the ocean.
@@ -9934,7 +10149,8 @@ And its greatest height is in Outer Mauritania and it has a course of ten thousa
 
 That is 3000 miles for the Mediterranean, 3000 for the Nile, as far as discovered and 3000 for the Nile which flows to the East, &c.
 
-[Footnote: See Pl. CXI 2, a sketch of the shores of the Mediterranean Sea, where lines 11 to 16 may be seen. The large figures 158 are not in Leonardo's writing. The character of the writing leads us to conclude that this text was written later than the foregoing. A slight sketch of the Mediterranean is also to be found in MS. I', 47a.]
+[Footnote: See Pl. CXI 2, a sketch of the shores of the
+Mediterranean Sea, where lines 11 to 16 may be seen. The large figures 158 are not in Leonardo's writing. The character of the writing leads us to conclude that this text was written later than the foregoing. A slight sketch of the Mediterranean is also to be found in MS. I', 47a.]
 
 The Nile (1093-1098).
 
@@ -9993,7 +10209,8 @@ Rhodes (1101. 1102).
 
 In [fourteen hundred and] eighty nine there was an earthquake in the sea of Atalia near Rhodes, which opened the sea--that is its bottom--and into this opening such a torrent of water poured that for more than three hours the bottom of the sea was uncovered by reason of the water which was lost in it, and then it closed to the former level.
 
-[Footnote: _Nello ottanto_ 9. It is scarcely likely that Leonardo should here mean 89 AD. Dr. H. MULLER- STRUBING writes to me as follows on this subject: "With reference to Rhodes Ross says (_Reise auf den Griechischen Inseln, III_ 70 _ff_. 1840), that ancient history affords instances of severe earthquakes at Rhodes, among others one in the second year of the 138th Olympiad=270 B. C.; a remarkably violent one under Antoninus Pius (A. D. 138-161) and again under Constantine and later. But Leonardo expressly speaks of an earthquake "_nel mar di Atalia presso a Rodi_", which is singular. The town of Attalia, founded by Attalus, which is what he no doubt means, was in Pamphylia and more than 150 English miles East of Rhodes in a straight line. Leake and most other geographers identify it with the present town of Adalia. Attalia is rarely mentioned by the ancients, indeed only by Strabo and Pliny and no earthquake is spoken of. I think therefore you are justified in assuming that Leonardo means 1489". In the elaborate catalogue of earthquakes in the East by Sciale Dshelal eddin Sayouthy (an unpublished Arabic MS. in the possession of Prof. SCHEFER, (Membre de l'Institut, Paris) mention is made of a terrible earthquake in the year 867 of the Mohamedan Era corresponding to the year 1489, and it is there stated that a hundred persons were killed by it in the fortress of Kerak. There are three places of this name. Kerak on the sea of Tiberias, Kerak near Tahle on the Libanon, which I visited in the summer of l876--but neither of these is the place alluded to. Possibly it may be the strongly fortified town of Kerak=Kir Moab, to the West of the Dead Sea. There is no notice about this in ALEXIS PERCY, _Memoire sur les tremblements de terres ressentis dans la peninsule turco- hellenique et en Syrie (Memoires couronnes et memoires des savants etrangers, Academie Royale de Belgique, Tome XXIII)._]
+[Footnote: _Nello ottanto_ 9. It is scarcely likely that Leonardo should here mean 89 AD. Dr. H. MULLER- STRUBING writes to me as follows on this subject: "With reference to Rhodes Ross says (_Reise auf den Griechischen Inseln, III_ 70 _ff_. 1840), that ancient history affords instances of severe earthquakes at Rhodes, among others one in the second year of the 138th Olympiad=270 B. C.; a remarkably violent one under Antoninus Pius (A. D. 138-161) and again under Constantine and later. But Leonardo expressly speaks of an earthquake "_nel mar di Atalia presso a Rodi_", which is singular. The town of Attalia, founded by Attalus, which is what he no doubt means, was in Pamphylia and more than 150 English miles East of Rhodes in a straight line. Leake and most other geographers identify it with the present town of Adalia. Attalia is rarely mentioned by the ancients, indeed only by Strabo and Pliny and no earthquake is spoken of. I think therefore you are justified in assuming that Leonardo means 1489". In the elaborate catalogue of earthquakes in the East by Sciale Dshelal eddin Sayouthy (an unpublished Arabic MS. in the possession of Prof. SCHEFER, (Membre de l'Institut, Paris) mention is made of a terrible earthquake in the year 867 of the Mohamedan Era corresponding to the year 1489, and it is there stated that a hundred persons were killed by it in the fortress of Kerak. There are three places of this name. Kerak on the sea of Tiberias, Kerak near Tahle on the Libanon, which I visited in the summer of l876--but neither of these is the place alluded to. Possibly it may be the strongly fortified town of
+Kerak=Kir Moab, to the West of the Dead Sea. There is no notice about this in ALEXIS PERCY, _Memoire sur les tremblements de terres ressentis dans la peninsule turco- hellenique et en Syrie (Memoires couronnes et memoires des savants etrangers, Academie Royale de Belgique, Tome XXIII)._]
 
 1102.
 
@@ -10035,7 +10252,8 @@ The sea of Azov.
 
 1107.
 
-Hence it follows that the sea of Azov is the highest part of the Mediterranean sea, being at a distance of 3500 miles from the Straits of Gibraltar, as is shown by the map for navigation; and it has 3500 braccia of descent, that is, one mile and 1/6; therefore it is higher than any mountains which exist in the West.
+Hence it follows that the sea of Azov is the highest part of the Mediterranean sea, being at a distance of 3500 miles from the
+Straits of Gibraltar, as is shown by the map for navigation; and it has 3500 braccia of descent, that is, one mile and 1/6; therefore it is higher than any mountains which exist in the West.
 
 [Footnote: The passage before this, in the original, treats of the exit of the waters from Lakes in general.]
 
@@ -10051,7 +10269,8 @@ Constantinople.
 
 The bridge of Pera at Constantinople, 40 braccia wide, 70 braccia high above the water, 600 braccia long; that is 400 over the sea and 200 on the land, thus making its own abutments.
 
-[Footnote: See Pl. CX No. 1. In 1453 by order of Sultan Mohamed II. the Golden Horn was crossed by a pontoon bridge laid on barrels (see Joh. Dukas' History of the Byzantine Empire XXXVIII p. 279). --The biographers of Michelangelo, Vasari as well as Condivi, relate that at the time when Michelangelo suddenly left Rome, in 1506, he entertained some intention of going to Constantinople, there to serve the Sultan, who sought to engage him, by means of certain Franciscan Monks, for the purpose of constructing a bridge to connect Constantinople with Pera. See VASARI, _Vite_ (ed. Sansoni VII, 168): _Michelangelo, veduto questa furia del papa, dubitando di lui, ebbe, secondo che si dice, voglia di andarsene in Gostantinopoli a servire il Turco, per mezzo di certi frati di San Francesco, che desiderava averlo per fare un ponte che passassi da Gostantinopoli a Pera._ And CONDIVI, _Vita di M. Buonaroti chap._ 30_; Michelangelo allora vedendosi condotto a questo, temendo dell'ira del papa, penso d'andarsene in Levante; massimamente essendo stato dal Turco ricercato con grandissime promesse per mezzo di certi frati di San Francesco, per volersene servire in fare un ponte da Costantinopoli a Pera ed in altri affari._ Leonardo's plan for this bridge was made in 1502. We may therefore conclude that at about that time the Sultan Bajazet II. had either announced a competition in this matter, or that through his agents Leonardo had first been called upon to carry out the scheme.]
+[Footnote: See Pl. CX No. 1. In 1453 by order of Sultan Mohamed II. the Golden Horn was crossed by a pontoon bridge laid on barrels (see Joh. Dukas' History of the Byzantine Empire XXXVIII p. 279). --The biographers of Michelangelo, Vasari as well as Condivi, relate that at the time when Michelangelo suddenly left Rome, in 1506, he entertained some intention of going to Constantinople, there to serve the Sultan, who sought to engage him, by means of certain Franciscan Monks, for the purpose of constructing a bridge to connect Constantinople with Pera. See VASARI, _Vite_ (ed. Sansoni VII, 168): _Michelangelo, veduto questa furia del papa, dubitando di lui, ebbe, secondo che si dice, voglia di andarsene in
+Gostantinopoli a servire il Turco, per mezzo di certi frati di San Francesco, che desiderava averlo per fare un ponte che passassi da Gostantinopoli a Pera._ And CONDIVI, _Vita di M. Buonaroti chap._ 30_; Michelangelo allora vedendosi condotto a questo, temendo dell'ira del papa, penso d'andarsene in Levante; massimamente essendo stato dal Turco ricercato con grandissime promesse per mezzo di certi frati di San Francesco, per volersene servire in fare un ponte da Costantinopoli a Pera ed in altri affari._ Leonardo's plan for this bridge was made in 1502. We may therefore conclude that at about that time the Sultan Bajazet II. had either announced a competition in this matter, or that through his agents Leonardo had first been called upon to carry out the scheme.]
 
 The Euphrates.
 
@@ -10078,12 +10297,14 @@ _XVIII._
 
 _Naval Warfare.--Mechanical Appliances.--Music._
 
-_Such theoretical questions, as have been laid before the reader in Sections XVI and XVII, though they were the chief subjects of Leonardo's studies of the sea, did not exclusively claim his attention. A few passages have been collected at the beginning of this section, which prove that he had turned his mind to the practical problems of navigation, and more especially of naval warfare. What we know for certain of his life gives us no data, it is true, as to when or where these matters came under his consideration; but the fact remains certain both from these notes in his manuscripts, and from the well known letter to Ludovico il Moro (No._ 1340_), in which he expressly states that he is as capable as any man, in this very department._
+_Such theoretical questions, as have been laid before the reader in Sections XVI and XVII, though they were the chief subjects of
+Leonardo's studies of the sea, did not exclusively claim his attention. A few passages have been collected at the beginning of this section, which prove that he had turned his mind to the practical problems of navigation, and more especially of naval warfare. What we know for certain of his life gives us no data, it is true, as to when or where these matters came under his consideration; but the fact remains certain both from these notes in his manuscripts, and from the well known letter to Ludovico il Moro (No._ 1340_), in which he expressly states that he is as capable as any man, in this very department._
 
 _The numerous notes as to the laws and rationale of the flight of birds, are scattered through several note-books. An account of these is given in the Bibliography of the manuscripts at the end of this work. It seems probable that the idea which led him to these investigations was his desire to construct a flying or aerial machine for man. At the same time it must be admitted that the notes on the two subjects are quite unconnected in the manuscripts, and that those on the flight of birds are by far the most numerous and extensive. The two most important passages that treat of the construction of a flying machine are those already published as Tav.
 XVI, No._ 1 _and Tav. XVIII in the_ "Saggio delle opere di Leonardo da Vinci" _(Milan_ 1872_). The passages--Nos._ 1120-1125--_here printed for the first time and hitherto unknown--refer to the same subject and, with the exception of one already published in the Saggio-- No._ 1126--_they are, so far as I know, the only notes, among the numerous observations on the flight of birds, in which the phenomena are incidentally and expressly connected with the idea of a flying machine._
 
-_The notes on machines of war, the construction of fortifications, and similar matters which fall within the department of the Engineer, have not been included in this work, for the reasons given on page_ 26 _of this Vol. An exception has been made in favour of the passages Nos._ 1127 _and_ 1128, _because they have a more general interest, as bearing on the important question: whence the Master derived his knowledge of these matters. Though it would be rash to assert that Leonardo was the first to introduce the science of mining into Italy, it may be confidently said that he is one of the earliest writers who can be proved to have known and understood it; while, on the other hand, it is almost beyond doubt that in the East at that time, the whole science of besieging towns and mining in particular, was far more advanced than in Europe. This gives a peculiar value to the expressions used in No._ 1127.
+_The notes on machines of war, the construction of fortifications, and similar matters which fall within the department of the
+Engineer, have not been included in this work, for the reasons given on page_ 26 _of this Vol. An exception has been made in favour of the passages Nos._ 1127 _and_ 1128, _because they have a more general interest, as bearing on the important question: whence the Master derived his knowledge of these matters. Though it would be rash to assert that Leonardo was the first to introduce the science of mining into Italy, it may be confidently said that he is one of the earliest writers who can be proved to have known and understood it; while, on the other hand, it is almost beyond doubt that in the East at that time, the whole science of besieging towns and mining in particular, was far more advanced than in Europe. This gives a peculiar value to the expressions used in No._ 1127.
 
 _I have been unable to find in the manuscripts any passage whatever which throws any light on Leonardo's great reputation as a musician.
 Nothing therein illustrates VASARPS well-known statement:_ Avvenne che morto Giovan Galeazze duca di Milano, e creato Lodovico Sforza nel grado medesimo anno 1494, fu condotto a Milano con gran riputazione Lionardo al duca, il quale molto si dilettava del suono della lira, perche sonasse; e Lionardo porto quello strumento ch'egli aveva di sua mano fabbricato d'argento gran parte, in forma d'un teschio di cavallo, cosa bizzarra e nuova, acciocche l'armonia fosse con maggior tuba e piu sonora di voce; laonde supero tutti i musici che quivi erano concorsi a sonare.
@@ -10204,7 +10425,8 @@ Again, this fire, stuck at the top of a long plank which has one braccio length 
 Again throw vessels of glass full of pitch on to the enemy's ships when the men in them are intent on the battle; and then by throwing similar burning balls upon them you have it in your power to burn all their ships.
 
 [Footnote: Venturi has given another short text about the Greek fire in a French translation (Essai Section XIV). He adds that the original text is to be found in MS. B. 30 (?). Libri speaks of it in a note as follows (_Histoire des sciences mathematiques en Italie Vol. II_ p. 129): _La composition du feu gregeois est une des chases qui ont ete les plus cherchees et qui sont encore les plus douteuses. On dit qu'il fut invente au septieme siecle de l'ere chretienne par l'architecte Callinique (Constantini Porphyrogenetae opera, Lugd. Batav._ 1617,-- _in-_8vo; p. 172, _de admin, imper. exp._ 48_), et il se trouve souvent mentionne par les Historiens Byzantins. Tantot on le langait avec des machines, comme on lancerait une banche, tantot on le soufflait avec de longs tubes, comme on soufflerait un gaz ou un liquide enflamme (Annae Comnenae Alexias_, p. 335, _lib. XI.--Aeliani et Leonis, imperatoris tactica, Lugd.-Bat._ 1613, _in_-4. part. 2 a, p. 322, _Leonis tact. cap._ l9.--_Joinville, histoire du Saint Louis collect. Petitot tom. II,_ p. 235). _Les ecrivains contemporains disent que l'eau ne pouvait pas eteindre ce feu, mais qu'avec du vinaigre et du sable on y parvenait. Suivant quelques historiens le feu gregeois etait compose de soufre et de resine. Marcus Graecus (Liber ignium, Paris,_ 1804, _in_-40_) donne plusieurs manieres de le faire qui ne sont pas tres intelligibles, mais parmi lesquelles on trouve la composition de la poudre a canon. Leonard de Vinci (MSS. de Leonard de Vinci, vol. B. f. 30,) dit qu'on le faisait avec du charbon de saule, du salpetre, de l'eau de vie, de la resine, du soufre, de la poix et du camphre.
-Mais il est probable que nous ne savons pas qu'elle etait sa composition, surtout a cause du secret qu'en faisaient les Grecs. En effet, l'empereur Constantin Porphyrogenete recommende a son fils de ne jamais en donner aux Barbares, et de leur repondre, s'ils en demandaient, qu'il avait ete apporti du ciel par un ange et que le secret en avait ete confie aux Chretiens (Constantini Porphyrogennetae opera,_ p. 26-27, _de admin. imper., cap. _12_)._]
+Mais il est probable que nous ne savons pas qu'elle etait sa composition, surtout a cause du secret qu'en faisaient les Grecs. En effet, l'empereur Constantin Porphyrogenete recommende a son fils de ne jamais en donner aux Barbares, et de leur repondre, s'ils en demandaient, qu'il avait ete apporti du ciel par un ange et que le secret en avait ete confie aux Chretiens (Constantini
+Porphyrogennetae opera,_ p. 26-27, _de admin. imper., cap. _12_)._]
 
 Of Music (1129. 1130).
 
@@ -10249,18 +10471,23 @@ _Philosophical Maxims. Morals. Polemics and Speculations_.
 _Vasari indulges in severe strictures on Leonardo's religious views.
 He speaks, among other things, of his_ "capricci nel filosofar delle cose naturali" _and says on this point:_ "Per il che fece nell'animo un concetto si eretico che e' non si accostava a qualsi voglia religione, stimando per avventura assai piu lo esser filosofo che cristiano" _(see the first edition of_ 'Le Vite'_). But this accusation on the part of a writer in the days of the Inquisition is not a very serious one--and the less so, since, throughout the manuscripts, we find nothing to support it._
 
-_Under the heading of "Philosophical Maxims" I have collected all the passages which can give us a clear comprehension of Leonardo's ideas of the world at large. It is scarcely necessary to observe that there is absolutely nothing in them to lead to the inference that he was an atheist. His views of nature and its laws are no doubt very unlike those of his contemporaries, and have a much closer affinity to those which find general acceptance at the present day. On the other hand, it is obvious from Leonardo's will (see No._ 1566_) that, in the year before his death, he had professed to adhere to the fundamental doctrines of the Roman Catholic faith, and this evidently from his own personal desire and impulse._
+_Under the heading of "Philosophical Maxims" I have collected all the passages which can give us a clear comprehension of Leonardo's ideas of the world at large. It is scarcely necessary to observe that there is absolutely nothing in them to lead to the inference that he was an atheist. His views of nature and its laws are no doubt very unlike those of his contemporaries, and have a much closer affinity to those which find general acceptance at the present day. On the other hand, it is obvious from Leonardo's will (see No._ 1566_) that, in the year before his death, he had professed to adhere to the fundamental doctrines of the Roman
+Catholic faith, and this evidently from his own personal desire and impulse._
 
-_The incredible and demonstrably fictitious legend of Leonardo's death in the arms of Francis the First, is given, with others, by Vasari and further embellished by this odious comment:_ "Mostrava tuttavia quanto avea offeso Dio e gli uomini del mondo, non avendo operato nell'arte come si conveniva." _This last accusation, it may be remarked, is above all evidence of the superficial character of the information which Vasari was in a position to give about Leonardo. It seems to imply that Leonardo was disdainful of diligent labour. With regard to the second, referring to Leonardo's morality and dealings with his fellow men, Vasari himself nullifies it by asserting the very contrary in several passages. A further refutation may be found in the following sentence from the letter in which Melsi, the young Milanese nobleman, announces the Master's death to Leonardo's brothers:_ Credo siate certificati della morte di Maestro Lionardo fratello vostro, e mio quanto optimo padre, per la cui morte sarebbe impossibile che io potesse esprimere il dolore che io ho preso; e in mentre che queste mia membra si sosterranno insieme, io possedero una perpetua infelicita, e meritamente perche sviscerato et ardentissimo amore mi portava giornalmente. E dolto ad ognuno la perdita di tal uomo, quale non e piu in podesta della natura, ecc.
+_The incredible and demonstrably fictitious legend of Leonardo's death in the arms of Francis the First, is given, with others, by Vasari and further embellished by this odious comment:_ "Mostrava tuttavia quanto avea offeso Dio e gli uomini del mondo, non avendo operato nell'arte come si conveniva." _This last accusation, it may be remarked, is above all evidence of the superficial character of the information which Vasari was in a position to give about
+Leonardo. It seems to imply that Leonardo was disdainful of diligent labour. With regard to the second, referring to Leonardo's morality and dealings with his fellow men, Vasari himself nullifies it by asserting the very contrary in several passages. A further refutation may be found in the following sentence from the letter in which Melsi, the young Milanese nobleman, announces the Master's death to Leonardo's brothers:_ Credo siate certificati della morte di Maestro Lionardo fratello vostro, e mio quanto optimo padre, per la cui morte sarebbe impossibile che io potesse esprimere il dolore che io ho preso; e in mentre che queste mia membra si sosterranno insieme, io possedero una perpetua infelicita, e meritamente perche sviscerato et ardentissimo amore mi portava giornalmente. E dolto ad ognuno la perdita di tal uomo, quale non e piu in podesta della natura, ecc.
 
 _It is true that, in April_ 1476, _we find the names of Leonardo and Verrocchio entered in the_ "Libro degli Uffiziali di notte e de' Monasteri" _as breaking the laws; but we immediately after find the note_ "Absoluti cum condizione ut retamburentur" (Tamburini _was the name given to the warrant cases of the night police). The acquittal therefore did not exclude the possibility of a repetition of the charge. It was in fact repeated, two months later, and on this occasion the Master and his pupil were again fully acquitted.
 Verrocchio was at this time forty and Leonardo four-and-twenty. The documents referring to this affair are in the State Archives of Florence; they have been withheld from publication, but it seemed to me desirable to give the reader this brief account of the leading facts of the story, as the vague hints of it, which have recently been made public, may have given to the incident an aspect which it had not in reality, and which it does not deserve._
 
 _The passages here classed under the head "Morals" reveal Leonardo to us as a man whose life and conduct were unfailingly governed by lofty principles and aims. He could scarcely have recorded his stern reprobation and unmeasured contempt for men who do nothing useful and strive only for riches, if his own life and ambitions had been such as they have so often been misrepresented._
 
-_At a period like that, when superstition still exercised unlimited dominion over the minds not merely of the illiterate crowd, but of the cultivated and learned classes, it was very natural that Leonardo's views as to Alchemy, Ghosts, Magicians, and the like should be met with stern reprobation whenever and wherever he may have expressed them; this accounts for the argumentative tone of all his utterances on such subjects which I have collected in Subdivision III of this section. To these I have added some passages which throw light on Leonardo's personal views on the Universe. They are, without exception, characterised by a broad spirit of naturalism of which the principles are more strictly applied in his essays on Astronomy, and still more on Physical Geography._
+_At a period like that, when superstition still exercised unlimited dominion over the minds not merely of the illiterate crowd, but of the cultivated and learned classes, it was very natural that
+Leonardo's views as to Alchemy, Ghosts, Magicians, and the like should be met with stern reprobation whenever and wherever he may have expressed them; this accounts for the argumentative tone of all his utterances on such subjects which I have collected in
+Subdivision III of this section. To these I have added some passages which throw light on Leonardo's personal views on the Universe. They are, without exception, characterised by a broad spirit of naturalism of which the principles are more strictly applied in his essays on Astronomy, and still more on Physical Geography._
 
-_To avoid repetition, only such notes on Philosophy, Morals and Polemics, have been included in this section as occur as independent texts in the original MSS. Several moral reflections have already been given in Vol. I, in section "Allegorical representations, Mottoes and Emblems". Others will be found in the following section.
+_To avoid repetition, only such notes on Philosophy, Morals and Polemics, have been included in this section as occur as independent texts in the original MSS. Several moral reflections have already been given in Vol. I, in section "Allegorical representations,
+Mottoes and Emblems". Others will be found in the following section.
 Nos._ 9 _to_ 12, _Vol. I, are also passages of an argumentative character. It did not seem requisite to repeat here these and similar passages, since their direct connection with the context is far closer in places where they have appeared already, than it would be here._
 
 I.
@@ -10700,7 +10927,8 @@ Oh! speculators on things, boast not of knowing the things that nature ordinaril
 
 1206.
 
-Oh! speculators on perpetual motion how many vain projects of the like character you have created! Go and be the companions of the searchers for gold. [Footnote: Another short passage in MS. I, referring also to speculators, is given by LIBRI (_Hist, des Sciences math._ III, 228): _Sicche voi speculatori non vi fidate delli autori che anno sol col immaginatione voluto farsi inter*preti tra la natura e l'omo, ma sol di quelli che non coi cienni della natura, ma cogli effetti delle sue esperienze anno esercitati i loro ingegni._]
+Oh! speculators on perpetual motion how many vain projects of the like character you have created! Go and be the companions of the searchers for gold. [Footnote: Another short passage in MS. I, referring also to speculators, is given by LIBRI (_Hist, des
+Sciences math._ III, 228): _Sicche voi speculatori non vi fidate delli autori che anno sol col immaginatione voluto farsi inter*preti tra la natura e l'omo, ma sol di quelli che non coi cienni della natura, ma cogli effetti delle sue esperienze anno esercitati i loro ingegni._]
 
 Against alchemists (1207. 1208).
 
@@ -10828,7 +11056,8 @@ _I have prefixed to these quaint writings the 'Studies on the life and habits of
 
 _In No._ 1293 _lines_ 1-10, _we have a sketch of a scheme for grouping the Prophecies. I have not however availed myself of it as a clue to their arrangement here because, in the first place, the texts are not so numerous as to render the suggested classification useful to the reader, and, also, because in reading the long series, as they occur in the original, we may follow the author's mind; and here and there it is not difficult to see how one theme suggested another. I have however regarded Leonardo's scheme for the classification of the Prophecies as available for that of the Fables and Jests, and have adhered to it as far as possible._
 
-_Among the humourous writings I might perhaps have included the_ 'Rebusses', _of which there are several in the collection of Leonardo's drawings at Windsor; it seems to me not likely that many or all of them could be solved at the present day and the MSS. throw no light on them. Nor should I be justified if I intended to include in the literary works the well-known caricatures of human faces attributed to Leonardo-- of which, however, it may be incidentally observed, the greater number are in my opinion undoubtedly spurious.
+_Among the humourous writings I might perhaps have included the_ 'Rebusses', _of which there are several in the collection of
+Leonardo's drawings at Windsor; it seems to me not likely that many or all of them could be solved at the present day and the MSS. throw no light on them. Nor should I be justified if I intended to include in the literary works the well-known caricatures of human faces attributed to Leonardo-- of which, however, it may be incidentally observed, the greater number are in my opinion undoubtedly spurious.
 Two only have necessarily been given owing to their presence in text, which it was desired to reproduce: Vol. I page_ 326, _and Pl.
 CXXII. It can scarcely be doubted that some satirical intention is conveyed by the drawing on Pl. LXIV (text No. _688_).
 
@@ -11643,7 +11872,8 @@ Many who hold the faith of the Son only build temples in the name of the Mother.
 
 1294.
 
-[Of Funeral Rites, and Processions, and Lights, and Bells, and Followers.]
+[Of Funeral Rites, and Processions, and Lights, and Bells, and
+Followers.]
 
 The greatest honours will be paid to men, and much pomp, without their knowledge.
 
@@ -11731,7 +11961,8 @@ Then many of the men who will remain alive, will throw the victuals they have pr
 
 *( Of the Rains, which, by making the Rivers muddy, wash away the Land. )*
 
-[Footnote 81: Compare No. 945.] Something will fall from the sky which will transport a large part of Africa which lies under that sky towards Europe, and that of Europe towards Africa, and that of the Scythian countries will meet with tremendous revolutions [Footnote 84: Compare No. 945.].
+[Footnote 81: Compare No. 945.] Something will fall from the sky which will transport a large part of Africa which lies under that sky towards Europe, and that of Europe towards Africa, and that of the Scythian countries will meet with tremendous revolutions
+[Footnote 84: Compare No. 945.].
 
 *( Of Wood that burns. )*
 
@@ -11805,7 +12036,8 @@ Men will be seen so deeply ungrateful that they will turn upon that which has ha
 
 Those who nourish them will be killed by them and afflicted by merciless deaths.
 
-*(Of the Reflection of Walls of Cities in the Water of their Ditches.)*
+*(Of the Reflection of Walls of Cities in the Water of their
+Ditches.)*
 
 The high walls of great cities will be seen up side down in their ditches.
 
@@ -12035,7 +12267,8 @@ The works of men's hands will occasion their death. (Swords and Spears.)
 
 Men out of fear will cling to the thing they most fear. (That is they will be miserable lest they should fall into misery.)
 
-Things that are separate shall be united and acquire such virtue that they will restore to man his lost memory; that is papyrus [sheets] which are made of separate strips and have preserved the memory of the things and acts of men.
+Things that are separate shall be united and acquire such virtue that they will restore to man his lost memory; that is papyrus
+[sheets] which are made of separate strips and have preserved the memory of the things and acts of men.
 
 The bones of the Dead will be seen to govern the fortunes of him who moves them. (By Dice.)
 
@@ -12346,7 +12579,9 @@ TRICKS OF DIVIDING.
 
 Take any number less than 12 that you please; then take of mine enough to make up the number 12, and that which remains to me is the number which you at first had; because when I said, take any number less than 12 as you please, I took 12 into my hand, and of that 12 you took such a number as made up your number of 12; and what you added to your number, you took from mine; that is, if you had 8 to go as far as to 12, you took of my 12, 4; hence this 4 transferred from me to you reduced my 12 to a remainder of 8, and your 8 became 12; so that my 8 is equal to your 8, before it was made 12.
 
-[Footnote: G. Govi _says in the_ 'Saggio' p. 22: _Si dilett* Leonarda, di giuochi di prestigi e molti (?) ne descrisse, che si leggono poi riportati dal Paciolo nel suo libro:_ de Viribus Quantitatis, _e che, se non tutti, sono certo in gran parte invenzioni del Vinci._]
+[Footnote: G. Govi _says in the_ 'Saggio' p. 22: _Si dilett*
+Leonarda, di giuochi di prestigi e molti (?) ne descrisse, che si leggono poi riportati dal Paciolo nel suo libro:_ de Viribus
+Quantitatis, _e che, se non tutti, sono certo in gran parte invenzioni del Vinci._]
 
 1335.
 
@@ -12358,11 +12593,13 @@ _Letters. Personal Records. Dated Notes._
 
 _When we consider how superficial and imperfect are the accounts of Leonardo's life written some time after his death by Vasari and others, any notes or letters which can throw more light on his personal circumstances cannot fail to be in the highest degree interesting. The texts here given as Nos._ 1351--1353, _set his residence in Rome in quite a new aspect; nay, the picture which irresistibly dwells in our minds after reading these details of his life in the Vatican, forms a striking contrast to the contemporary life of Raphael at Rome._
 
-_I have placed foremost of these documents the very remarkable letters to the Defterdar of Syria. In these Leonardo speaks of himself as having staid among the mountains of Armenia, and as the biographies of the master tell nothing of any such distant journeys, it would seem most obvious to treat this passage as fiction, and so spare ourselves the onus of proof and discussion. But on close examination no one can doubt that these documents, with the accompanying sketches, are the work of Leonardo's own hand. Not merely is the character of the handwriting his, but the spelling and the language are his also. In one respect only does the writing betray any marked deviation from the rest of the notes, especially those treating on scientific questions; namely, in these observations he seems to have taken particular pains to give the most distinct and best form of expression to all he had to say; we find erasures and emendations in almost every line. He proceeded, as we shall see, in the same way in the sketches for letters to Giuliano de' Medici, and what can be more natural, I may ask, than to find the draft of a letter thus altered and improved when it is to contain an account of a definite subject, and when personal interests are in the scale? The finished copies as sent off are not known to exist; if we had these instead of the rough drafts, we might unhesitatingly have declared that some unknown Italian engineer must have been, at that time, engaged in Armenia in the service of the Egyptian Sultan, and that Leonardo had copied his documents. Under this hypothesis however we should have to state that this unknown writer must have been so far one in mind with Leonardo as to use the same style of language and even the same lines of thought. This explanation might--as I say--have been possible, if only we had the finished letters. But why should these rough drafts of letters be regarded as anything else than what they actually and obviously are? If Leonardo had been a man of our own time, we might perhaps have attempted to account for the facts by saying that Leonardo, without having been in the East himself, might have undertaken to write a Romance of which the scene was laid in Armenia, and at the desire of his publisher had made sketches of landscape to illustrate the text.
+_I have placed foremost of these documents the very remarkable letters to the Defterdar of Syria. In these Leonardo speaks of himself as having staid among the mountains of Armenia, and as the biographies of the master tell nothing of any such distant journeys, it would seem most obvious to treat this passage as fiction, and so spare ourselves the onus of proof and discussion. But on close examination no one can doubt that these documents, with the accompanying sketches, are the work of Leonardo's own hand. Not merely is the character of the handwriting his, but the spelling and the language are his also. In one respect only does the writing betray any marked deviation from the rest of the notes, especially those treating on scientific questions; namely, in these observations he seems to have taken particular pains to give the most distinct and best form of expression to all he had to say; we find erasures and emendations in almost every line. He proceeded, as we shall see, in the same way in the sketches for letters to
+Giuliano de' Medici, and what can be more natural, I may ask, than to find the draft of a letter thus altered and improved when it is to contain an account of a definite subject, and when personal interests are in the scale? The finished copies as sent off are not known to exist; if we had these instead of the rough drafts, we might unhesitatingly have declared that some unknown Italian engineer must have been, at that time, engaged in Armenia in the service of the Egyptian Sultan, and that Leonardo had copied his documents. Under this hypothesis however we should have to state that this unknown writer must have been so far one in mind with Leonardo as to use the same style of language and even the same lines of thought. This explanation might--as I say--have been possible, if only we had the finished letters. But why should these rough drafts of letters be regarded as anything else than what they actually and obviously are? If Leonardo had been a man of our own time, we might perhaps have attempted to account for the facts by saying that Leonardo, without having been in the East himself, might have undertaken to write a Romance of which the scene was laid in Armenia, and at the desire of his publisher had made sketches of landscape to illustrate the text.
 
 I feel bound to mention this singular hypothesis as it has actually been put forward (see No. 1336 note 5); and it would certainly seem as though there were no other possible way of evading the conclusion to which these letters point, and their bearing on the life of the master,--absurd as the alternative is. But, if, on a question of such importance, we are justified in suggesting theories that have no foundation in probability, I could suggest another which, as compared with that of a Fiction by Leonardo, would be neither more nor less plausible; it is, moreover the only other hypothesis, perhaps, which can be devised to account for these passages, if it were possible to prove that the interpretation that the documents themselves suggest, must be rejected a priori; viz may not Leonardo have written them with the intention of mystifying those who, after his death, should try to decipher these manuscripts with a view to publishing them? But if, in fact, no objection that will stand the test of criticism can be brought against the simple and direct interpretation of the words as they stand, we are bound to regard Leonardo's travels in the East as an established fact. There is, I believe nothing in what we know of his biography to negative such a fact, especially as the details of his life for some few years are wholly unknown; nor need we be at a loss for evidence which may serve to explain--at any rate to some extent--the strangeness of his undertaking such a journey. We have no information as to Leonardo's history between 1482 and 1486; it cannot be proved that he was either in Milan or in Florence. On the other hand the tenor of this letter does not require us to assume a longer absence than a year or two. For, even if his appointment_ (offitio) _as Engineer in Syria had been a permanent one, it might have become untenable--by the death perhaps of the Defterdar, his patron, or by his removal from office--, and Leonardo on his return home may have kept silence on the subject of an episode which probably had ended in failure and disappointment.
 
->From the text of No. 1379 we can hardly doubt that Leonardo intended to make an excursion secretly from Rome to Naples, although so far as has hitherto been known, his biographers never allude to it. In another place (No. 1077) he says that he had worked as an Engineer in Friuli. Are we to doubt this statement too, merely because no biographer has hitherto given us any information on the matter? In the geographical notes Leonardo frequently speaks of the East, and though such passages afford no direct proof of his having been there, they show beyond a doubt that, next to the Nile, the Euphrates, the Tigris and the Taurus mountains had a special interest in his eyes. As a still further proof of the futility of the argument that there is nothing in his drawings to show that he had travelled in the East, we find on Pl. CXX a study of oriental heads of Armenian type,--though of course this may have been made in Italy.
+>From the text of No. 1379 we can hardly doubt that Leonardo intended to make an excursion secretly from Rome to Naples, although so far as has hitherto been known, his biographers never allude to it. In another place (No. 1077) he says that he had worked as an Engineer in Friuli. Are we to doubt this statement too, merely because no biographer has hitherto given us any information on the matter? In the geographical notes Leonardo frequently speaks of the East, and though such passages afford no direct proof of his having been there, they show beyond a doubt that, next to the Nile, the
+Euphrates, the Tigris and the Taurus mountains had a special interest in his eyes. As a still further proof of the futility of the argument that there is nothing in his drawings to show that he had travelled in the East, we find on Pl. CXX a study of oriental heads of Armenian type,--though of course this may have been made in Italy.
 
 If the style of these letters were less sober, and the expressions less strictly to the point throughout, it miglit be possible to regard them as a romantic fiction instead of a narrative of fact.
 Nay, we have only to compare them with such obviously fanciful passages as No. 1354, Nos. 670-673, and the Fables and Prophecies.
@@ -12375,7 +12612,8 @@ Drafts of Letters and Reports referring to Armenia (1336. 1337).
 
 1336.
 
-TO THE DEVATDAR OF SYRIA, LIEUTENANT OF THE SACRED SULTAN OF BABYLON.
+TO THE DEVATDAR OF SYRIA, LIEUTENANT OF THE SACRED SULTAN OF
+BABYLON.
 
 [*3] The recent disaster in our Northern parts which I am certain will terrify not you alone but the whole world, which
 
@@ -12383,23 +12621,36 @@ TO THE DEVATDAR OF SYRIA, LIEUTENANT OF THE SACRED SULTAN OF BABYLON.
 
 1. _Diodario._ This word is not to be found in any Italian
 dictionary, and for a long time I vainly sought an explanation of it. The youthful reminiscences of my wife afforded the desired clue.
-The chief town of each Turkish Villayet, or province --such as Broussa, for instance, in Asia Minor, is the residence of a Defterdar, who presides over the financial affairs of the province. _Defterdar hane_ was, in former times, the name given to the Ministry of Finance at Constantinople; the Minister of Finance to the Porte is now known as the _Mallie-Nazri_ and the _Defterdars_ are his subordinates. A _Defterdar_, at the present day is merely the head of the finance department in each Provincial district. With regard to my suggestion that Leonardo's _Diodario_ might be identical with the Defterdar of former times, the late M. C.
+The chief town of each Turkish Villayet, or province --such as
+Broussa, for instance, in Asia Minor, is the residence of a
+Defterdar, who presides over the financial affairs of the province. _Defterdar hane_ was, in former times, the name given to the
+Ministry of Finance at Constantinople; the Minister of Finance to the Porte is now known as the _Mallie-Nazri_ and the _Defterdars_ are his subordinates. A _Defterdar_, at the present day is merely the head of the finance department in each Provincial district. With regard to my suggestion that Leonardo's _Diodario_ might be identical with the Defterdar of former times, the late M. C.
 DEFREMERIE, Arabic Professor, and Membre de l'Institut de France wrote to me as follows: _Votre conjecture est parfaitement fondee; diodario est Vequivalent de devadar ou plus exactement devatdar, titre d'une importante dignite en Egypt'e, sous les Mamlouks._
 
 The word however is not of Turkish, but of Perso-Arabie derivation.
-[Defter written in arab?]* literally _Defter_ (Arabic) meaning _folio_; for _dar_ (Persian) Bookkeeper or holder is the English equivalent; and the idea is that of a deputy in command. During the Mamelook supremacy over Syria, which corresponded in date with Leonardo's time, the office of Defterdar was the third in importance in the State.
+[Defter written in arab?]* literally _Defter_ (Arabic) meaning _folio_; for _dar_ (Persian) Bookkeeper or holder is the English equivalent; and the idea is that of a deputy in command. During the Mamelook supremacy over Syria, which corresponded in date with
+Leonardo's time, the office of Defterdar was the third in importance in the State.
 
-_Soltano di Babilonia_. The name of Babylon was commonly applied to Cairo in the middle ages. For instance BREIDENBACH, _Itinerarium Hierosolyma_ p. 218 says: "At last we reached Babylon. But this is not that Babylon which stood on the further shore of the river Chober, but that which is called the Egyptian Babylon. It is close by Cairo and the twain are but one and not two towns; one half is called Cairo and the other Babylon, whence they are called together Cairo-Babylon; originally the town is said to have been named Memphis and then Babylon, but now it is called Cairo." Compare No.
+_Soltano di Babilonia_. The name of Babylon was commonly applied to Cairo in the middle ages. For instance BREIDENBACH, _Itinerarium Hierosolyma_ p. 218 says: "At last we reached Babylon. But this is not that Babylon which stood on the further shore of the river
+Chober, but that which is called the Egyptian Babylon. It is close by Cairo and the twain are but one and not two towns; one half is called Cairo and the other Babylon, whence they are called together Cairo-Babylon; originally the town is said to have been named
+Memphis and then Babylon, but now it is called Cairo." Compare No.
 1085, 6.
 
-Egypt was governed from 1382 till 1517 by the Borgite or Tcherkessian dynasty of the Mamelook Sultans. One of the most famous of these, Sultan Kait Bey, ruled from 1468-1496 during whose reign the Gama (or Mosque) of Kait Bey and tomb of Kait Bey near the Okella Kait Bey were erected in Cairo, which preserve his name to this day. Under the rule of this great and wise prince many foreigners, particularly Italians, found occupation in Egypt, as may be seen in the 'Viaggio di Josaphat Barbaro', among other travellers. "Next to Leonardo (so I learn from Prof. Jac. Burckhardt of Bale) Kait Bey's most helpful engineer was a German who in about 1487, superintended the construction of the Mole at Alexandria.
+Egypt was governed from 1382 till 1517 by the Borgite or
+Tcherkessian dynasty of the Mamelook Sultans. One of the most famous of these, Sultan Kait Bey, ruled from 1468-1496 during whose reign the Gama (or Mosque) of Kait Bey and tomb of Kait Bey near the
+Okella Kait Bey were erected in Cairo, which preserve his name to this day. Under the rule of this great and wise prince many foreigners, particularly Italians, found occupation in Egypt, as may be seen in the 'Viaggio di Josaphat Barbaro', among other travellers. "Next to Leonardo (so I learn from Prof. Jac. Burckhardt of Bale) Kait Bey's most helpful engineer was a German who in about 1487, superintended the construction of the Mole at Alexandria.
 Felix Fabri knew him and mentions him in his _Historia Suevorum_, written in 1488."] shall be related to you in due order, showing first the effect and then the cause. [Footnote 4: The text here breaks off. The following lines are a fresh beginning of a letter, evidently addressed to the same person, but, as it would seem, written at a later date than the previous text. The numerous corrections and amendments amply prove that it is not a copy from any account of a journey by some unknown person; but, on the contrary, that Leonardo was particularly anxious to choose such words and phrases as might best express his own ideas.]
 
 Finding myself in this part of Armenia [Footnote 5: _Parti d'Erminia_. See No. 945, note. The extent of Armenia in Leonardo's time is only approximately known. In the XVth century the Persians governed the Eastern, and the Arabs the Southern portions. Arabic authors--as, for instance Abulfeda--include Cilicia and a part of Cappadocia in Armenia, and Greater Armenia was the tract of that country known later as Turcomania, while Armenia Minor was the territory between Cappadocia and the Euphrates. It was not till 1522, or even 1574 that the whole country came under the dominion of the Ottoman Turks, in the reign of Selim I.
 
-The Mamelook Sultans of Egypt seem to have taken a particular interest in this, the most Northern province of their empire, which was even then in danger of being conquered by the Turks. In the autumn of 1477 Sultan Kait Bey made a journey of inspection, visiting Antioch and the valleys of the Tigris and Euphrates with a numerous and brilliant escort. This tour is briefly alluded to by _Moodshireddin_ p. 561; and by WEIL, _Geschichte der Abbasiden_ V, p. 358. An anonymous member of the suite wrote a diary of the expedition in Arabic, which has been published by R. V. LONZONE (_'Viaggio in Palestina e Soria di Kaid Ba XVIII sultano della II dinastia mamelucca, fatto nel 1477. Testo arabo. Torino 1878'_, without notes or commentary). Compare the critique on this edition, by J. GILDEMEISTER in _Zeitschrift des Deutschen Palaestina Vereins_ (Vol. Ill p. 246--249). Lanzone's edition seems to be no more than an abridged copy of the original. I owe to Professor Sche'fer, Membre de l'Institut, the information that he is in possession of a manuscript in which the text is fuller, and more correctly given.
-The Mamelook dynasty was, as is well known, of Circassian origin, and a large proportion of the Egyptian Army was recruited in Circassia even so late as in the XVth century. That was a period of political storms in Syria and Asia Minor and it is easy to suppose that the Sultan's minister, to whom Leonardo addresses his report as his superior, had a special interest in the welfare of those frontier provinces. Only to mention a few historical events of Sultan Kait Bey's reign, we find that in 1488 he assisted the Circassians to resist the encroachments of Alaeddoulet, an Asiatic prince who had allied himself with the Osmanli to threaten the province; the consequence was a war in Cilicia by sea and land, which broke out in the following year between the contending powers.
-Only a few years earlier the same province had been the scene of the so-called Caramenian war in which the united Venetian, Neapolitan and Sclavonic fleets had been engaged. (See CORIALANO CIPPICO, _Della guerra dei Veneziani nell' Asia dal_ 1469--1474. Venezia 1796, p. 54) and we learn incidentally that a certain Leonardo Boldo, Governor of Scutari under Sultan Mahmoud,--as his name would indicate, one of the numerous renegades of Italian birth--played an important part in the negotiations for peace.
+The Mamelook Sultans of Egypt seem to have taken a particular interest in this, the most Northern province of their empire, which was even then in danger of being conquered by the Turks. In the autumn of 1477 Sultan Kait Bey made a journey of inspection, visiting Antioch and the valleys of the Tigris and Euphrates with a numerous and brilliant escort. This tour is briefly alluded to by _Moodshireddin_ p. 561; and by WEIL, _Geschichte der Abbasiden_ V, p. 358. An anonymous member of the suite wrote a diary of the expedition in Arabic, which has been published by R. V. LONZONE (_'Viaggio in Palestina e Soria di Kaid Ba XVIII sultano della II dinastia mamelucca, fatto nel 1477. Testo arabo. Torino 1878'_, without notes or commentary). Compare the critique on this edition, by J. GILDEMEISTER in _Zeitschrift des Deutschen Palaestina Vereins_ (Vol. Ill p. 246--249). Lanzone's edition seems to be no more than an abridged copy of the original. I owe to Professor Sche'fer,
+Membre de l'Institut, the information that he is in possession of a manuscript in which the text is fuller, and more correctly given.
+The Mamelook dynasty was, as is well known, of Circassian origin, and a large proportion of the Egyptian Army was recruited in
+Circassia even so late as in the XVth century. That was a period of political storms in Syria and Asia Minor and it is easy to suppose that the Sultan's minister, to whom Leonardo addresses his report as his superior, had a special interest in the welfare of those frontier provinces. Only to mention a few historical events of
+Sultan Kait Bey's reign, we find that in 1488 he assisted the
+Circassians to resist the encroachments of Alaeddoulet, an Asiatic prince who had allied himself with the Osmanli to threaten the province; the consequence was a war in Cilicia by sea and land, which broke out in the following year between the contending powers.
+Only a few years earlier the same province had been the scene of the so-called Caramenian war in which the united Venetian, Neapolitan and Sclavonic fleets had been engaged. (See CORIALANO CIPPICO, _Della guerra dei Veneziani nell' Asia dal_ 1469--1474. Venezia 1796, p. 54) and we learn incidentally that a certain Leonardo
+Boldo, Governor of Scutari under Sultan Mahmoud,--as his name would indicate, one of the numerous renegades of Italian birth--played an important part in the negotiations for peace.
 
 _Tu mi mandasti_. The address _tu_ to a personage so high in office is singular and suggests personal intimacy; Leonardo seems to have been a favourite with the Diodario. Compare lines 54 and 55.
 
@@ -12418,12 +12669,14 @@ _"Quanto alle notizie sul monte Tauro, sull'Armenia e sull' Asia minore che si c
 
 fantastici. (See Transunti della Reale Accademia dei Lincei Voi. V Ser. 3).
 
-It is hardly necessary to point out that Prof. Govi omits to name the sources from which Leonardo could be supposed to have drawn his information, and I may leave it to the reader to pronounce judgment on the anomaly which is involved in the hypothesis that we have here a fragment of a Romance, cast in the form of a correspondence. At the same time, I cannot but admit that the solution of the difficulties proposed by Prof. Govi is, under the circumstances, certainly the easiest way of dealing with the question. But we should then be equally justified in supposing some more of Leonardo's letters to be fragments of such romances; particularly those of which the addresses can no longer be named. Still, as regards these drafts of letters to the Diodario, if we accept the Romance theory, as pro- posed by Prof. Govi, we are also compelled to assume that Leonardo purposed from the first to illustrate his tale; for it needs only a glance at the
+It is hardly necessary to point out that Prof. Govi omits to name the sources from which Leonardo could be supposed to have drawn his information, and I may leave it to the reader to pronounce judgment on the anomaly which is involved in the hypothesis that we have here a fragment of a Romance, cast in the form of a correspondence. At the same time, I cannot but admit that the solution of the difficulties proposed by Prof. Govi is, under the circumstances, certainly the easiest way of dealing with the question. But we should then be equally justified in supposing some more of
+Leonardo's letters to be fragments of such romances; particularly those of which the addresses can no longer be named. Still, as regards these drafts of letters to the Diodario, if we accept the Romance theory, as pro- posed by Prof. Govi, we are also compelled to assume that Leonardo purposed from the first to illustrate his tale; for it needs only a glance at the
 
 sketches on PI. CXVI to CXIX to perceive that they are connected with the texts; and of course the rest of Leonardo's numerous notes on matters pertaining to the East, the greater part of which are here published for the first time, may also be some- how connected with this strange romance.
 
 7. _Citta de Calindra (Chalindra)_. The position of this city is so
-exactly determined, between the valley of the Euphrates and the Taurus range that it ought to be possible to identify it. But it can hardly be the same as the sea port of Cilicia with a somewhat similar name Celenderis, Kelandria, Celendria, Kilindria, now the Turkish Gulnar. In two Catalonian Portulans in the Bibliotheque Natio- nale in Paris-one dating from the XV'h century, by Wilhelm von Soler, the other by Olivez de Majorca, in l584-I find this place called Calandra. But Leonardo's Calindra must certainly have lain more to the North West, probably somewhere in Kurdistan. The fact that the geographical position is so care- fully determined by Leonardo seems to prove that it was a place of no great importance and little known. It is singular that the words first written in 1. 8 were divisa dal lago (Lake Van?), altered afterwards to dall'Eitfrates.
+exactly determined, between the valley of the Euphrates and the Taurus range that it ought to be possible to identify it. But it can hardly be the same as the sea port of Cilicia with a somewhat similar name Celenderis, Kelandria, Celendria, Kilindria, now the Turkish Gulnar. In two Catalonian Portulans in the Bibliotheque Natio- nale in Paris-one dating from the XV'h century, by Wilhelm von Soler, the other by Olivez de Majorca, in l584-I find this place called Calandra. But Leonardo's Calindra must certainly have lain more to the North West, probably somewhere in Kurdistan. The fact that the geographical position is so care- fully determined by
+Leonardo seems to prove that it was a place of no great importance and little known. It is singular that the words first written in 1. 8 were divisa dal lago (Lake Van?), altered afterwards to dall'Eitfrates.
 
 Nostri confini, and in 1. 6 proposito nostro. These refer to the frontier and to the affairs of the Mamelook Sultan, Lines 65 and 66 throw some light on the purpose of Leonardo's mission.
 
@@ -12434,7 +12687,8 @@ CXVI-CXVIII. So long as it is im- possible to identify the situation of Calindra
 
 THE DIVISIONS OF THE BOOK [Footnote 19: The next 33 lines are evidently the contents of a connected Report or Book, but not of one which he had at hand; more probably, indeed, of one he purposed writing.].
 
-The praise and confession of the faith [Footnote 20: _Persuasione di fede_, of the Christian or the Mohammedan faith? We must suppose the latter, at the beginning of a document addressed to so high a Mohammedan official. _Predica_ probably stands as an abbreviation for _predicazione_ (lat. _praedicatio_) in the sense of praise or glorification; very probably it may mean some such initial doxology as we find in Mohammedan works. (Comp. 1. 40.)].
+The praise and confession of the faith [Footnote 20: _Persuasione di fede_, of the Christian or the Mohammedan faith? We must suppose the latter, at the beginning of a document addressed to so high a
+Mohammedan official. _Predica_ probably stands as an abbreviation for _predicazione_ (lat. _praedicatio_) in the sense of praise or glorification; very probably it may mean some such initial doxology as we find in Mohammedan works. (Comp. 1. 40.)].
 
 The sudden inundation, to its end.
 
@@ -12476,14 +12730,17 @@ I am not to be accused, Oh Devatdar, of idleness, as your chidings seem to hint;
 
 ***Is the following footnote from previous page?*** Syouthy, the following statement occurs: "In the year 889 (1484 A.D.) there were six shocks of earthquake at Aleppo. They were excessively violent and threw the inhabitants into consternation." I owe this communication to the kindness of Prof. Ch. Schefer, Membre de l'Institut, to whom this unpublished Arabic MS. belongs. The foregoing entries refer to two earthquakes in Cairo, in 1476 and 1481: the following ones indicate a time at which Leonardo was, certainly, living in Milan.
 
-***Where does this footnote belong?*** 36. _Tagliata di Monte Tauro_. The Euphrates flows through the Taurus range near the influx of the Kura Shai; it rushes through a rift in the wildest cliffs from 2000 to 3000 feet high and runs on for 90 miles in 300 falls or rapids till it reaches Telek, near which at a spot called Gleikash, or the Hart's leap, it measures only 35 paces across. Compare the map on Pl. CXIX and the explanation fo* it on p. 391.
+***Where does this footnote belong?*** 36. _Tagliata di Monte
+Tauro_. The Euphrates flows through the Taurus range near the influx of the Kura Shai; it rushes through a rift in the wildest cliffs from 2000 to 3000 feet high and runs on for 90 miles in 300 falls or rapids till it reaches Telek, near which at a spot called Gleikash, or the Hart's leap, it measures only 35 paces across. Compare the map on Pl. CXIX and the explanation fo* it on p. 391.
 
-***Where does this footnote belong?*** 54. The foregoing sketch of a letter, lines 5. 18, appears to have remained a fragment when Leonardo received pressing orders which caused
+***Where does this footnote belong?*** 54. The foregoing sketch of a letter, lines 5. 18, appears to have remained a fragment when
+Leonardo received pressing orders which caused
 
 [Footnote 59: This passage was evidently intended as an improvement on that immediately preceding it. The purport of both is essentially the same, but the first is pitched in a key of ill-disguised annoyance which is absent from the second. I do not see how these two versions can be reconciled with the romance-theory held by Prof.
 Govi.] Do not be aggrieved, O Devatdar, by my delay in responding to your pressing request, for those things which you require of me are of such a nature that they cannot be well expressed without some lapse of time; particularly because, in order to explain the cause of so great an effect, it is necessary to describe with accuracy the nature of the place; and by this means I can afterwards easily satisfy your above-mentioned request. [Footnote 62: This passage was evidently intended as an improvement on that immediately preceding it. The purport of both is essentially the same, but the first is pitched in a key of ill-disguised annoyance which is absent from the second. I do not see how these two versions can be reconciled with the romance-theory held by Prof. Govi.]
 
-I will pass over any description of the form of Asia Minor, or as to what seas or lands form the limits of its outline and extent, because I know that by your own diligence and carefulness in your studies you have not remained in ignorance of these matters [*65]; and I will go on to describe the true form of the Taurus Mountain which is the cause of this stupendous and harmful marvel, and which will serve to advance us in our purpose [*66]. This Taurus is that mountain which, with many others is said to be the ridge of Mount Caucasus; but wishing to be very clear about it, I desired to speak to some of the inhabitants of the shores of the Caspian sea, who give evidence that this must be the true Caucasus, and that though their mountains bear the same name, yet these are higher; and to confirm this in the Scythian tongue Caucasus means a very high [Footnote 68: Caucasus; Herodot *Kaoxaais; Armen. Kaukaz.] peak, and in fact we have no information of there being, in the East or in the West, any mountain so high. And the proof of this is that the inhabitants of the countries to the West see the rays of the sun illuminating a great part of its summit for as much as a quarter of the longest night. And in the same way, in those countries which lie to the East.
+I will pass over any description of the form of Asia Minor, or as to what seas or lands form the limits of its outline and extent, because I know that by your own diligence and carefulness in your studies you have not remained in ignorance of these matters [*65]; and I will go on to describe the true form of the Taurus Mountain which is the cause of this stupendous and harmful marvel, and which will serve to advance us in our purpose [*66]. This Taurus is that mountain which, with many others is said to be the ridge of Mount Caucasus; but wishing to be very clear about it, I desired to speak to some of the inhabitants of the shores of the Caspian sea, who give evidence that this must be the true Caucasus, and that though their mountains bear the same name, yet these are higher; and to confirm this in the Scythian tongue Caucasus means a very high
+[Footnote 68: Caucasus; Herodot *Kaoxaais; Armen. Kaukaz.] peak, and in fact we have no information of there being, in the East or in the West, any mountain so high. And the proof of this is that the inhabitants of the countries to the West see the rays of the sun illuminating a great part of its summit for as much as a quarter of the longest night. And in the same way, in those countries which lie to the East.
 
 OF THE STRUCTURE AND SIZE OF MOUNT TAURUS.
 
@@ -12496,7 +12753,8 @@ OF THE STRUCTURE AND SIZE OF MOUNT TAURUS.
 
 shadow extends as far as the borders of Sarmatia, twelve days off; and in the middle of December it extends as far as the Hyperborean mountains, which are at a month's journey to the North [*75]. And the side which faces the wind is always free from clouds and mists, because the wind which is parted in beating on the rock, closes again on the further side of that rock, and in its motion carries with it the clouds from all quarters and leaves them where it strikes. And it is always full of thunderbolts from the great quantity of clouds which accumulate there, whence the rock is all riven and full of huge debris [Footnote 77: Sudden storms are equally common on the heights of Ararat. It is hardly necessary to observe that Ararat cannot be meant here. Its summit is formed like the crater of Vesuvius. The peaks sketched on Pl. CXVI-CXVIII are probably views of the same mountain, taken from different sides.
 Near the solitary peak, Pl. CXVIII these three names are written _goba, arnigasar, caruda_, names most likely of different peaks. Pl.
-CXVI and CXVII are in the original on a single sheet folded down the middle, 30 centimetres high and 43 1/2 wide. On the reverse of one half of the sheet are notes on _peso_ and _bilancia_ (weight and balance), on the other are the 'prophecies' printed under Nos. 1293 and 1294. It is evident from the arrangement that these were written subsequently, on the space which had been left blank. These pages are facsimiled on Pl. CXVIII. In Pl. CXVI-CXVIII the size is smaller than in the original; the map of Armenia, Pl. CXVIII, is on Pl. CXIX slightly enlarged. On this map we find the following names, beginning from the right hand at the top: _pariardes mo_ (for Paryadres Mons, Arm. Parchar, now Barchal or Kolai Dagh; Trebizond is on its slope).
+CXVI and CXVII are in the original on a single sheet folded down the middle, 30 centimetres high and 43 1/2 wide. On the reverse of one half of the sheet are notes on _peso_ and _bilancia_ (weight and balance), on the other are the 'prophecies' printed under Nos. 1293 and 1294. It is evident from the arrangement that these were written subsequently, on the space which had been left blank. These pages are facsimiled on Pl. CXVIII. In Pl. CXVI-CXVIII the size is smaller than in the original; the map of Armenia, Pl. CXVIII, is on Pl. CXIX slightly enlarged. On this map we find the following names, beginning from the right hand at the top: _pariardes mo_ (for
+Paryadres Mons, Arm. Parchar, now Barchal or Kolai Dagh; Trebizond is on its slope).
 
 _Aquilone_ --North, _Antitaurus Antitaurus \\\\* psis mo_ (probably meant for Thospitis = Lake Van, Arm. Dgov Vanai, Tospoi, and the Mountain range to the South); _Gordis mo_ (Mountains of Gordyaea), the birth place of the Tigris; _Oriente_ --East; _Tigris_, and then, to the left, _Eufrates_. Then, above to the left _Argeo mo_ (now Erdshigas, an extinct volcano, 12000 feet high); _Celeno mo_ (no doubt Sultan Dagh in Pisidia). Celeno is the Greek town of *KeAouvat-- see Arian I, 29, I--now the ruins of Dineir); _oriente_ --East; _africo libezco_ (for libeccio--South West). In the middle of the Euphrates river on this small map we see a shaded portion surrounded by mountains, perhaps to indicate the inundation mentioned in l. 35. The affluent to the Euphrates shown as coming with many windings from the high land of 'Argeo' on the West, is the Tochma Su, which joins the main river at Malatie. I have not been able to discover any map of Armenia of the XVth or XVIth century in which the course of the Euphrates is laid down with any thing like the correctness displayed in this sketch. The best I have seen is the Catalonian Portulan of Olivez de Majorca, executed in 1584, and it is far behind Leonardo's.]. This mountain, at its base, is inhabited by a very rich population and is full of most beautiful springs and rivers, and is fertile and abounding in all good produce, particularly in those parts which face to the South. But after mounting about three miles we begin to find forests of great fir trees, and beech and other similar trees; after this, for a space of three more miles, there are meadows and vast pastures; and all the rest, as far as the beginning of the Taurus, is eternal snows which never disappear at any time, and extend to a height of about fourteen miles in all. From this beginning of the Taurus up to the height of a mile the clouds never pass away; thus we have fifteen miles, that is, a height of about five miles in a straight line; and the summit of the peaks of the Taurus are as much, or about that. There, half way up, we begin to find a scorching air and never feel a breath of wind; but nothing can live long there; there nothing is brought forth save a few birds of prey which breed in the high fissures of Taurus and descend below the clouds to seek their prey. Above the wooded hills all is bare rock, that is, from the clouds upwards; and the rock is the purest white. And it is impossible to walk to the high summit on account of the rough and perilous ascent.
 
@@ -12548,7 +12806,8 @@ Nor when the inflamed caverns of Mount Etna **[Footnote 13:
 Mongibello is a name commonly given in Sicily to Mount Etna (from Djebel, Arab.=mountain). Fr. FERRARA, _Descrizione dell' Etna con la storia delle *eruzioni_ (Palermo, 1818, p. 88) tells us, on the authority of the _Cronaca del Monastero Benedettino di Licordia_ of an eruption of the Volcano with a great flow of lava on Sept. 21,
 1447. The next records of the mountain are from the years 1533 and
 1536. A. Percy neither does mention any eruptions of Etna during the
-years to which this note must probably refer _Memoire des tremblements de terre de la peninsule italique, Vol. XXII des Memoires couronnees et Memoires des savants etrangers. Academie Royal de Belgique_).
+years to which this note must probably refer _Memoire des tremblements de terre de la peninsule italique, Vol. XXII des
+Memoires couronnees et Memoires des savants etrangers. Academie Royal de Belgique_).
 
 A literal interpretation of the passage would not, however, indicate an allusion to any great eruption; particularly in the connection with Stromboli, where the periodical outbreaks in very short intervals are very striking to any observer, especially at night time, when passing the island on the way from Naples to Messina.], rejecting the ill-restained element vomit it forth, back to its own region, driving furiously before it every obstacle that comes in the way of its impetuous rage ...
 
@@ -12561,7 +12820,8 @@ Drafts of Letters to Lodovico il Moro (1340-1345).
 Most illustrious Lord, Having now sufficiently considered the specimens of all those who proclaim themselves skilled contrivers of instruments of war, and that the invention and operation of the said instruments are nothing different to those in common use: I shall endeavour, without prejudice to any one else, to explain myself to your Excellency showing your Lordship my secrets, and then offering them to your best pleasure and approbation to work with effect at opportune moments as well as all those things which, in part, shall be briefly noted below.
 
 [Footnote: The numerous corrections, the alterations in the figures (l. 18) and the absence of any signature prove that this is merely the rough draft of a letter to Lodovico il Moro. It is one of the very few manuscripts which are written from left to right--see the facsimile of the beginning as here reproduced. This is probably the final sketch of a document the clean of which copy was written in the usual manner. Leonardo no doubt very rarely wrote so, and this is probably the reason of the conspicuous dissimilarity in the handwriting, when he did. (Compare Pl. XXXVIII.) It is noteworthy too that here the orthography and abbreviations are also exceptional. But such superficial peculiarities are not enough to stamp the document as altogether spurious. It is neither a forgery nor the production of any artist but Leonardo himself. As to this point the contents leave us no doubt as to its authenticity, particularly l. 32 (see No. 719, where this passage is repeated).
-But whether the fragment, as we here see it, was written from Leonardo's dictation--a theory favoured by the orthography, the erasures and corrections--or whether it may be a copy made for or by Melzi or Mazenta is comparatively unimportant. There are in the Codex Atlanticus a few other documents not written by Leonardo himself, but the notes in his own hand found on the reverse pages of these leaves amply prove that they were certainly in Leonardo's possession. This mark of ownership is wanting to the text in question, but the compilers of the Codex Atlanticus, at any rate, accepted it as a genuine document.
+But whether the fragment, as we here see it, was written from
+Leonardo's dictation--a theory favoured by the orthography, the erasures and corrections--or whether it may be a copy made for or by Melzi or Mazenta is comparatively unimportant. There are in the Codex Atlanticus a few other documents not written by Leonardo himself, but the notes in his own hand found on the reverse pages of these leaves amply prove that they were certainly in Leonardo's possession. This mark of ownership is wanting to the text in question, but the compilers of the Codex Atlanticus, at any rate, accepted it as a genuine document.
 
 With regard to the probable date of this projected letter see Vol.
 II, p. 3.]
@@ -12622,7 +12882,8 @@ There are here, my Lord, many gentlemen who will undertake this expense among th
 
 I am greatly vexed to be in necessity, but I still more regret that this should be the cause of the hindrance of my wish which is always disposed to obey your Excellency.
 
-Perhaps your Excellency did not give further orders to Messer Gualtieri, believing that I had money enough.
+Perhaps your Excellency did not give further orders to Messer
+Gualtieri, believing that I had money enough.
 
 I am greatly annoyed that you should have found me in necessity, and that my having to earn my living should have hindered me ...
 
@@ -12653,7 +12914,8 @@ Draft of letter to be sent to Piacenza (1346. 1347).
 
 Magnificent Commissioners of Buildings I, understanding that your Magnificencies have made up your minds to make certain great works in bronze, will remind you of certain things: first that you should not be so hasty or so quick to give the commission, lest by this haste it should become impossible to select a good model and a good master; and some man of small merit may be chosen, who by his insufficiency may cause you to
 
-**[Footnote: **1346. 1347. Piacenza belonged to Milan. The Lord spoken of in this letter, is no doubt Lodovico il Moro. One may infer from the concluding sentence (No. 1346, l. 33. 34 and No. 1347), that Leonardo, who no doubt compiled this letter, did not forward it to Piacenza himself, but gave it to some influential patron, under whose name and signature a copy of it was sent to the Commission.] be abused by your descendants, judging that this age was but ill supplied with men of good counsel and with good masters; seeing that other cities, and chiefly the city of the Florentines, has been as it were in these very days, endowed with beautiful and grand works in bronze; among which are the doors of their Baptistery. And this town of Florence, like Piacenza, is a place of intercourse, through which many foreigners pass; who, seeing that the works are fine and of good quality, carry away a good impression, and will say that that city is well filled with worthy inhabitants, seeing the works which bear witness to their opinion; and on the other hand, I say seeing so much metal expended and so badly wrought, it were less shame to the city if the doors had been of plain wood; because, the material, costing so little, would not seem to merit any great outlay of skill...
+**[Footnote: **1346. 1347. Piacenza belonged to Milan. The Lord spoken of in this letter, is no doubt Lodovico il Moro. One may infer from the concluding sentence (No. 1346, l. 33. 34 and No. 1347), that Leonardo, who no doubt compiled this letter, did not forward it to Piacenza himself, but gave it to some influential patron, under whose name and signature a copy of it was sent to the Commission.] be abused by your descendants, judging that this age was but ill supplied with men of good counsel and with good masters; seeing that other cities, and chiefly the city of the Florentines, has been as it were in these very days, endowed with beautiful and grand works in bronze; among which are the doors of their
+Baptistery. And this town of Florence, like Piacenza, is a place of intercourse, through which many foreigners pass; who, seeing that the works are fine and of good quality, carry away a good impression, and will say that that city is well filled with worthy inhabitants, seeing the works which bear witness to their opinion; and on the other hand, I say seeing so much metal expended and so badly wrought, it were less shame to the city if the doors had been of plain wood; because, the material, costing so little, would not seem to merit any great outlay of skill...
 
 Now the principal parts which are sought for in cities are their cathedrals, and of these the first things which strike the eye are the doors, by which one passes into these churches.
 
@@ -12676,9 +12938,14 @@ Most Illustrious and most Reverend Lord.
 I arrived from Milan but a few days since and finding that my elder brother refuses to
 
 **[Footnote: This letter addressed to the Cardinal Ippolito d'Este is here given from Marchese G. CAMPORI'S publication: _Nuovi documenti per la Vita di Leonardo da Vinci. Atti e Memorie delle R.
-R. Deputazioni di Storia patria per la provincie modenesi e par-_menesi, Vol. III._ It is the only text throughout this work which I have not myself examined and copied from the original. The learned discoverer of this letter--the only letter from Leonardo hitherto known as having been sent--adds these interesting remarks: _Codesto Cardinale nato ad Ercole I. nel 1470, arcivescovo di Strigonia a sette anni, poi d'Agra, aveva conseguito nel 1497 la pingue ed ambita cattedra di Milano, la dove avra conosciuto il Vinci, sebbene il poco amore ch'ei professava alle arti lasci credere che le proteste di servitu di Leonardo piu che a gratitudine per favori ricevuti e per opere a lui allogate, accennino a speranza per un favore che si aspetta. Notabile e ancora in questo prezioso documento la ripetuta signatura del grande artista 'che si scrive Vincio e Vincius, non da Vinci come si tiene comunemente, sebbene l'una e l'altra possano valere a significare cosi il casato come il paese; restando a sapere se il nome del paese di Vinci fosse assunto a cognome della famiglia di Leonardo nel qual supposto piu propriamento avrebbe a chiamarsi Leonardo Vinci, o Vincio (latinamente Vincius) com'egli stesso amo segnarsi in questa lettera, e come scrissero parecchi contenporanei di lui, il Casio, il Cesariano, Geoffrey Tory, il Gaurico, il Bandello, Raffaelle Maffei, il Paciolo. Per ultimo non lascero d'avvertire come la lettera del Vinci e assai ben conservata, di nitida e larga scrittura in forma pienemente corrispondente a quella dei suoi manoscritti, vergata all'uso comune da sinistra a destra, anziche contrariamente come fu suo costume; ma indubbiamente autentica e fornita della menzione e del suggello che fresca ancora conserva l'impronta di una testa di profilo da un picciolo antico cammeo._ (Compare No. 1368, note.)]
+R. Deputazioni di Storia patria per la provincie modenesi e par-_menesi, Vol. III._ It is the only text throughout this work which I have not myself examined and copied from the original. The learned discoverer of this letter--the only letter from Leonardo hitherto known as having been sent--adds these interesting remarks: _Codesto Cardinale nato ad Ercole I. nel 1470, arcivescovo di Strigonia a sette anni, poi d'Agra, aveva conseguito nel 1497 la pingue ed ambita cattedra di Milano, la dove avra conosciuto il Vinci, sebbene il poco amore ch'ei professava alle arti lasci credere che le proteste di servitu di Leonardo piu che a gratitudine per favori ricevuti e per opere a lui allogate, accennino a speranza per un favore che si aspetta. Notabile e ancora in questo prezioso documento la ripetuta signatura del grande artista 'che si scrive Vincio e Vincius, non da Vinci come si tiene comunemente, sebbene l'una e l'altra possano valere a significare cosi il casato come il paese; restando a sapere se il nome del paese di Vinci fosse assunto a cognome della famiglia di Leonardo nel qual supposto piu propriamento avrebbe a chiamarsi Leonardo Vinci, o Vincio
+(latinamente Vincius) com'egli stesso amo segnarsi in questa lettera, e come scrissero parecchi contenporanei di lui, il Casio, il Cesariano, Geoffrey Tory, il Gaurico, il Bandello, Raffaelle Maffei, il Paciolo. Per ultimo non lascero d'avvertire come la lettera del Vinci e assai ben conservata, di nitida e larga scrittura in forma pienemente corrispondente a quella dei suoi manoscritti, vergata all'uso comune da sinistra a destra, anziche contrariamente come fu suo costume; ma indubbiamente autentica e fornita della menzione e del suggello che fresca ancora conserva l'impronta di una testa di profilo da un picciolo antico cammeo._ (Compare No. 1368, note.)]
 
-carry into effect a will, made three years ago when my father died--as also, and no less, because I would not fail in a matter I esteem most important--I cannot forbear to crave of your most Reverend Highness a letter of recommendation and favour to Ser Raphaello Hieronymo, at present one of the illustrious members of the Signoria before whom my cause is being argued; and more particularly it has been laid by his Excellency the Gonfaloniere into the hands of the said Ser Raphaello, that his Worship may have to decide and end it before the festival of All Saints. And therefore, my Lord, I entreat you, as urgently as I know how and am able, that your Highness will write a letter to the said Ser Raphaello in that admirable and pressing manner which your Highness can use, recommending to him Leonardo Vincio, your most humble servant as I am, and shall always be; requesting him and pressing him not only to do me justice but to do so with despatch; and I have not the least doubt, from many things that I hear, that Ser Raphaello, being most affectionately devoted to your Highness, the matter will issue _ad votum_. And this I shall attribute to your most Reverend Highness' letter, to whom I once more humbly commend myself. _Et bene valeat_.
+carry into effect a will, made three years ago when my father died--as also, and no less, because I would not fail in a matter I esteem most important--I cannot forbear to crave of your most
+Reverend Highness a letter of recommendation and favour to Ser
+Raphaello Hieronymo, at present one of the illustrious members of the Signoria before whom my cause is being argued; and more particularly it has been laid by his Excellency the Gonfaloniere into the hands of the said Ser Raphaello, that his Worship may have to decide and end it before the festival of All Saints. And therefore, my Lord, I entreat you, as urgently as I know how and am able, that your Highness will write a letter to the said Ser
+Raphaello in that admirable and pressing manner which your Highness can use, recommending to him Leonardo Vincio, your most humble servant as I am, and shall always be; requesting him and pressing him not only to do me justice but to do so with despatch; and I have not the least doubt, from many things that I hear, that Ser
+Raphaello, being most affectionately devoted to your Highness, the matter will issue _ad votum_. And this I shall attribute to your most Reverend Highness' letter, to whom I once more humbly commend myself. _Et bene valeat_.
 
 Florence XVIIIa 7bris 1507. E. V. R. D.
 
@@ -12688,7 +12955,9 @@ Draft of Letter to the Governor of Milan.
 
 1349.
 
-I am afraid lest the small return I have made for the great benefits, I have received from your Excellency, have not made you somewhat angry with me, and that this is why to so many letters which I have written to your Lordship I have never had an answer. I now send Salai to explain to your Lordship that I am almost at an end of the litigation I had with my brother; that I hope to find myself with you this Easter, and to carry with me two pictures of two Madonnas of different sizes. These were done for our most Christian King, or for whomsoever your Lordship may please. I should be very glad to know on my return thence where I may have to reside, for I would not give any more trouble to your Lordship. Also, as I have worked for the most Christian King, whether my salary is to continue or not. I wrote to the President as to that water which the king granted me, and which I was not put in possession of because at that time there was a dearth in the canal by reason of the great droughts and because [Footnote:Compare Nos. 1009 and 1010. Leonardo has noted the payment of the pension from the king in 1505.] its outlets were not regulated; but he certainly promised me that when this was done I should be put in possession. Thus I pray your Lordship that you will take so much trouble, now that these outlets are regulated, as to remind the President of my matter; that is, to give me possession of this water, because on my return I hope to make there instruments and other things which will greatly please our most Christian King. Nothing else occurs to me. I am always yours to command. [Footnote:1349. Charles d'Amboise, Marechal de Chaumont, was Governor of Milan under Louis XII. Leonardo was in personal communication with him so early as in 1503. He was absent from Milan in the autumn of 1506 and from October l5l0--when he besieged Pope Julius II. in Bologna--till his death, which took place at Correggio, February 11, 1511. Francesco Vinci, Leonardo's uncle, died--as Amoretti tells us--in the winter of l5l0-11 (or according to Uzielli in 1506?), and Leonardo remained in Florence for business connected with his estate. The letter written with reference to this affair, No. 1348, is undoubtedly earlier than the letters Nos. 1349 and 1350. Amoretti tells us, _Memorie Storiche_, ch. II, that the following note existed on the same leaf in MS. C.
+I am afraid lest the small return I have made for the great benefits, I have received from your Excellency, have not made you somewhat angry with me, and that this is why to so many letters which I have written to your Lordship I have never had an answer. I now send Salai to explain to your Lordship that I am almost at an end of the litigation I had with my brother; that I hope to find myself with you this Easter, and to carry with me two pictures of two Madonnas of different sizes. These were done for our most
+Christian King, or for whomsoever your Lordship may please. I should be very glad to know on my return thence where I may have to reside, for I would not give any more trouble to your Lordship. Also, as I have worked for the most Christian King, whether my salary is to continue or not. I wrote to the President as to that water which the king granted me, and which I was not put in possession of because at that time there was a dearth in the canal by reason of the great droughts and because [Footnote:Compare Nos. 1009 and 1010. Leonardo has noted the payment of the pension from the king in 1505.] its outlets were not regulated; but he certainly promised me that when this was done I should be put in possession. Thus I pray your
+Lordship that you will take so much trouble, now that these outlets are regulated, as to remind the President of my matter; that is, to give me possession of this water, because on my return I hope to make there instruments and other things which will greatly please our most Christian King. Nothing else occurs to me. I am always yours to command. [Footnote:1349. Charles d'Amboise, Marechal de Chaumont, was Governor of Milan under Louis XII. Leonardo was in personal communication with him so early as in 1503. He was absent from Milan in the autumn of 1506 and from October l5l0--when he besieged Pope Julius II. in Bologna--till his death, which took place at Correggio, February 11, 1511. Francesco Vinci, Leonardo's uncle, died--as Amoretti tells us--in the winter of l5l0-11 (or according to Uzielli in 1506?), and Leonardo remained in Florence for business connected with his estate. The letter written with reference to this affair, No. 1348, is undoubtedly earlier than the letters Nos. 1349 and 1350. Amoretti tells us, _Memorie Storiche_, ch. II, that the following note existed on the same leaf in MS. C.
 A. I have not however succeeded in finding it. The passage runs thus: _Jo sono quasi al fine del mio letizio che io o con mie fratetgli ... Ancora ricordo a V. Excia la facenda che o cum Ser Juliana mio Fratello capo delli altri fratelli ricordandoli come se offerse di conciar le cose nostre fra noi fratelli del comune della eredita de mio Zio, e quelli costringa alla expeditione, quale conteneva la lettera che lui me mando._]
 
 C. A. 364b; 1138b]
@@ -12701,7 +12970,8 @@ Magnificent President, I am sending thither Salai, my pupil, who is the bearer o
 
 Magnificent President, I...
 
-Magnificent President:--Having ofttimes remembered the proposals made many times to me by your Excellency, I take the liberty of writing to remind your Lordship of the promise made to me at my last departure, that is the possession of the twelve inches of water granted to me by the most Christian King. Your Lordship knows that I did not enter into possession, because at that time when it was given to me there was a dearth of water in the canal, as well by reason of the great drought as also because the outlets were not regulated; but your Excellency promised me that as soon as this was done, I should have my rights. Afterwards hearing that the canal was complete I wrote several times to your Lordship and to Messer Girolamo da Cusano,who has in his keeping the deed of this gift; and so also I wrote to Corigero and never had a reply. I now send thither Salai, my pupil, the bearer of this, to whom your Lordship may tell by word of mouth all that happened in the matter about which I petition your Excellency. I expect to go thither this Easter since I am nearly at the end of my lawsuit, and I will take with me two pictures of our Lady which I have begun, and at the present time have brought them on to a very good end; nothing else occurs to me.
+Magnificent President:--Having ofttimes remembered the proposals made many times to me by your Excellency, I take the liberty of writing to remind your Lordship of the promise made to me at my last departure, that is the possession of the twelve inches of water granted to me by the most Christian King. Your Lordship knows that I did not enter into possession, because at that time when it was given to me there was a dearth of water in the canal, as well by reason of the great drought as also because the outlets were not regulated; but your Excellency promised me that as soon as this was done, I should have my rights. Afterwards hearing that the canal was complete I wrote several times to your Lordship and to Messer
+Girolamo da Cusano,who has in his keeping the deed of this gift; and so also I wrote to Corigero and never had a reply. I now send thither Salai, my pupil, the bearer of this, to whom your Lordship may tell by word of mouth all that happened in the matter about which I petition your Excellency. I expect to go thither this Easter since I am nearly at the end of my lawsuit, and I will take with me two pictures of our Lady which I have begun, and at the present time have brought them on to a very good end; nothing else occurs to me.
 
 My Lord the love which your Excellency has always shown me and the benefits that I have constantly received from you I have hitherto...
 
@@ -12721,7 +12991,8 @@ Dear Messer Francesco. I am sending thither Salai to learn from His Magnificence
 
 I was so greatly rejoiced, most illustrious Lord, by the desired restoration of your health, that it almost had the effect that [my own health recovered]--[I have got through my illness]--my own illness left me-- --of your Excellency's almost restored health. But I am extremely vexed that I have not been able completely to satisfy the wishes of your Excellency, by reason of the wickedness of that deceiver, for whom I left nothing undone which could be done for him by me and by which I might be of use to him; and in the first place his allowances were paid to him before the time, which I believe he would willingly deny, if I had not the writing signed by myself and the interpreter. And I, seeing that he did not work for me unless he had no work to do for others, which he was very careful in solliciting, invited him to dine with me, and to work afterwards near me, because, besides the saving of expense, he
 
-*1351. 1353.[Footnote: It is clear from the contents of this notes that they refer to Leonardo's residence in Rome in 1513-1515. Nor can there be any doubt that they were addressed to Leonardo's patron at the time: Giuliano de' Medici, third son of Lorenzo the Magnificent and brother of Pope Leo X (born 1478). In 1512 he became the head of the Florentine Republic. The Pope invited him to Rome, where he settled; in 1513 he was named patrician with much splendid ceremonial. The medal struck in honour of the event bears the words MAG. IVLIAN. MEDICES. Leonardo too uses the style "Magnifico", in his letter. Compare also No. 1377.
+*1351. 1353.[Footnote: It is clear from the contents of this notes that they refer to Leonardo's residence in Rome in 1513-1515. Nor can there be any doubt that they were addressed to Leonardo's patron at the time: Giuliano de' Medici, third son of Lorenzo the
+Magnificent and brother of Pope Leo X (born 1478). In 1512 he became the head of the Florentine Republic. The Pope invited him to Rome, where he settled; in 1513 he was named patrician with much splendid ceremonial. The medal struck in honour of the event bears the words MAG. IVLIAN. MEDICES. Leonardo too uses the style "Magnifico", in his letter. Compare also No. 1377.
 
 GlNO CAPPONI (_Storia della Repubblica di Firenze_, Vol. III, p.
 139) thus describes the character of Giuliano de' Medici, who died
@@ -12754,7 +13025,8 @@ Draft of letter written at Rome.
 
 1353.
 
-This other hindered me in anatomy, blaming it before the Pope; and likewise at the hospital; and he has filled [*4] this whole Belvedere with workshops for mirrors; and he did the same thing in Maestro Giorgio's room. He said that he had been promised [*7] eight ducats every month, beginning with the first day, when he set out, or at latest when he spoke with you; and that you agreed.
+This other hindered me in anatomy, blaming it before the Pope; and likewise at the hospital; and he has filled [*4] this whole
+Belvedere with workshops for mirrors; and he did the same thing in Maestro Giorgio's room. He said that he had been promised [*7] eight ducats every month, beginning with the first day, when he set out, or at latest when he spoke with you; and that you agreed.
 
 Seeing that he seldom stayed in the workshop, and that he ate a great deal, I sent him word that, if he liked I could deal with him separately for each thing that he might make, and would give him what we might agree to be a fair valuation. He took counsel with his neighbour and gave up his room, selling every thing, and went to find...
 
@@ -12864,7 +13136,8 @@ Notes bearing Dates (1369--1378).
 
 The day of Santa Maria _della Neve_ [of the Snows] August the 2nd
 1473. [Footnote: *W. An. I. 1368. 1369. This date is on a drawing of
-a rocky landscape. See _Chronique des Arts_ 1881 no. 23: _Leonard de Vinci a-t-il ete au Righi le 5 aout 1473_? letter by H. de Geymuller. The next following date in the MSS. is 1478 (see No.
+a rocky landscape. See _Chronique des Arts_ 1881 no. 23: _Leonard de Vinci a-t-il ete au Righi le 5 aout 1473_? letter by H. de
+Geymuller. The next following date in the MSS. is 1478 (see No.
 663).
 
 1370.
@@ -12880,13 +13153,15 @@ C. A. 103a; 325a]
 1371.
 
 On the ist of August 1499, I wrote here of motion and of weight.
-[Footnote:1371. _Scrissi qui_. Leonardo does not say where; still we may assume that it was not in Milan. Amoretti writes, _Memorie Storiche_, chap. XIX: _Sembra pertanto che non nel 1499 ma nel 1500, dopo il ritorno e la prigionia del duca, sia da qui partito Lionardo per andare a Firenze; ed e quindi probabile, che i mesi di governo nuovo e incerto abbia passati coll' amico suo Francesco Melzi a Vaprio, ove meglio che altrove studiar potea la natura, e soprattutta le acque, e l'Adda specialmente, che gia era stato l'ogetto delle sue idrostatiche ricerche_. At that time Melzi was only six years of age. The next date is 1502; to this year belong No. 1034, 1040, 1042, 1048 and 1053. The note No. 1525 belongs to the year 1503.]
+[Footnote:1371. _Scrissi qui_. Leonardo does not say where; still we may assume that it was not in Milan. Amoretti writes, _Memorie
+Storiche_, chap. XIX: _Sembra pertanto che non nel 1499 ma nel 1500, dopo il ritorno e la prigionia del duca, sia da qui partito Lionardo per andare a Firenze; ed e quindi probabile, che i mesi di governo nuovo e incerto abbia passati coll' amico suo Francesco Melzi a Vaprio, ove meglio che altrove studiar potea la natura, e soprattutta le acque, e l'Adda specialmente, che gia era stato l'ogetto delle sue idrostatiche ricerche_. At that time Melzi was only six years of age. The next date is 1502; to this year belong No. 1034, 1040, 1042, 1048 and 1053. The note No. 1525 belongs to the year 1503.]
 
 1372.
 
 On the 9th of July 1504, Wednesday, at seven o'clock, died Ser Piero da Vinci, notary at the Palazzo del Podest*a, my father, --at seven o'clock, being eighty years old, leaving behind ten sons and two daughters.
 
-[Footnote: This statement of Ser Piero's age contradicts that of the _Riassunto della portata di Antonio da Vinci_ (Leonardo's grandfather), who speaks of Ser Piero as being thirty years old in 1457; and that of the _Riassunto della portata di Ser Piero e Francesco_, sons of Antonia da Vinci, where Ser Piero is mentioned as being forty in 1469. These documents were published by G.
+[Footnote: This statement of Ser Piero's age contradicts that of the _Riassunto della portata di Antonio da Vinci_ (Leonardo's grandfather), who speaks of Ser Piero as being thirty years old in 1457; and that of the _Riassunto della portata di Ser Piero e
+Francesco_, sons of Antonia da Vinci, where Ser Piero is mentioned as being forty in 1469. These documents were published by G.
 UZIELLI, _Ricerche intorno a L. da Vinci, Firenze_, 1872, pp. 144 and 146. Leonardo was, as is well known, a natural son. His mother 'La Catarina' was married in 1457 to Acchattabriga di Piero del Vaccha da Vinci. She died in 1519. Leonardo never mentions her in the Manuscripts. In the year of Leonardo's birth Ser Piero married Albiera di Giovanni Amadoci, and after her death at the age of thirty eight he again married, Francesca, daughter of Ser Giovanni Lanfredi, then only fifteen. Their children were Leonardo's halfbrothers, Antonio (b. 1476), Ser Giuliano (b. 1479), Lorenzo (b. 1484), a girl, Violante (b. 1485), and another boy Domenico (b. 1486); Domenico's descendants still exist as a family. Ser Piero married for the third time Lucrezia di Guglielmo Cortigiani by whom he had six children: Margherita (b. 1491), Benedetto (b. 1492), Pandolfo (b. 1494), Guglielmo (b. 1496), Bartolommeo (b. 1497), and Giovanni) date of birth unknown). Pierino da Vinci the sculptor (about 1520-1554) was the son of Bartolommeo, the fifth of these children. The dates of their deaths are not known, but we may infer from the above passage that they were all still living in 1505.]
 
 1373.
@@ -12940,7 +13215,8 @@ Archimedes is the sole exception, and Leonardo frankly owns his admiration for t
 
 _The passages next in order contain accounts and inventories principally of household property. The publication of these--often very trivial entries--is only justifiable as proving that the wealth, the splendid mode of life and lavish expenditure which have been attributed to Leonardo are altogether mythical; unless we put forward the very improbable hypothesis that these notes as to money in hand, outlay and receipts, refer throughout to an exceptional state of his affairs, viz. when he was short of money._
 
-_The memoranda collected at the end (No. 1505--1565) are, in the original, in the usual writing, from left to right. Besides, the style of the handwriting is at variance with what we should expect it to be, if really Leonardo himself had written these notes. Most of them are to be found in juxtaposition with undoubtedly authentic writing of his. But this may be easily explained, if we take into account the fact, that Leonardo frequently wrote on loose sheets. He may therefore have occasionally used paper on which others had made short memoranda, for the most part as it would seem, for his use. At the end of all I have given Leonardo's will from the copy of it preserved in the Melzi Library. It has already been printed by Amoretti and by Uzielli. It is not known what has become of the original document._
+_The memoranda collected at the end (No. 1505--1565) are, in the original, in the usual writing, from left to right. Besides, the style of the handwriting is at variance with what we should expect it to be, if really Leonardo himself had written these notes. Most of them are to be found in juxtaposition with undoubtedly authentic writing of his. But this may be easily explained, if we take into account the fact, that Leonardo frequently wrote on loose sheets. He may therefore have occasionally used paper on which others had made short memoranda, for the most part as it would seem, for his use. At the end of all I have given Leonardo's will from the copy of it preserved in the Melzi Library. It has already been printed by
+Amoretti and by Uzielli. It is not known what has become of the original document._
 
 Memoranda before 1500 (1379-l413).
 
@@ -12970,10 +13246,15 @@ B. 50b]
 
 NAMES OF ENGINEERS.
 
-Callias of Rhodes, Epimachus the Athenian, Diogenes, a philosopher, of Rhodes, Calcedonius of Thrace, Febar of Tyre, Callimachus the architect, a master of fires.
-[Footnote: Callias, Architect of Aradus, mentioned by Vitruvius (X, 16, 5).--Epimachus, of Athens, invented a battering-enginee for Demetrius Poliorketes (Vitruvius X, 16, 4).--Callimachus, the inventor of the Corinthian capital (Vitr. IV, I, 9), and of the
+Callias of Rhodes, Epimachus the Athenian,
+Diogenes, a philosopher, of Rhodes,
+Calcedonius of Thrace, Febar of Tyre,
+Callimachus the architect, a master of fires.
+[Footnote: Callias, Architect of Aradus, mentioned by Vitruvius (X, 16, 5).--Epimachus, of Athens, invented a battering-enginee for Demetrius Poliorketes
+(Vitruvius X, 16, 4).--Callimachus, the inventor of the Corinthian capital (Vitr. IV, I, 9), and of the
 
-method of boring marble (Paus. I, 26, 7), was also famous for his casts in bronze (Plin. XXXIV, 8, 19). He invented a lamp for the temple of Athene Polias, on the Acropolis of Athens (Paus.
+method of boring marble (Paus. I, 26, 7), was also famous for his casts in bronze (Plin. XXXIV, 8, 19). He invented a lamp for the temple of
+Athene Polias, on the Acropolis of Athens (Paus.
 I, 26, 7)--The other names, here mentioned, cannot be identified.]
 
 Ash. II. 13b]
@@ -12987,10 +13268,12 @@ F1. Uff.]
 
 1383.
 
-... at Pistoja, Fioravante di Domenico at Florence is my most beloved friend, as though he were my [brother].
+... at Pistoja, Fioravante di Domenico at
+Florence is my most beloved friend, as though he were my [brother].
 [Footnote: On the same sheet is the text No. 663.]
 
-*** from previous page?*** II. 'De Ponderibus'. A large number of Leonardo's notes bear this superscription. Compare No. 1436, 3.
+*** from previous page?***
+II. 'De Ponderibus'. A large number of Leonardo's notes bear this superscription. Compare No. 1436, 3.
 
  S.K.M. III. 1b]
 
@@ -13002,9 +13285,11 @@ Caterina came on 16th day of July, 1493.
 
 Messer Mariolo's Morel the Florentin, has a big horse with a fine neck and a beautiful head.
 
-The white stallion belonging to the falconer has fine hind quarters; it is behind the Comasina Gate.
+The white stallion belonging to the falconer has fine hind quarters; it is behind the
+Comasina Gate.
 
-The big horse of Cermonino, of Signor Giulio.
+The big horse of Cermonino, of Signor
+Giulio.
 [Footnote: Compare Nos. 1522 and 1517. Caterina seems to have been his housekeeper.]
 
 S.K.M. III. 30a]
@@ -13020,8 +13305,10 @@ S.K.M. III. 55a]
 
 1386.
 
-Maestro Giuliano da Marliano has a fine herbal. He lives opposite to Strami the Carpenters.
-[Footnote: Compare No. 616, note. 4. legnamiere (milanese dialect) = legnajuolo.]
+Maestro Giuliano da Marliano has a fine herbal. He lives opposite to Strami the
+Carpenters.
+[Footnote: Compare No. 616, note. 4. legnamiere
+(milanese dialect) = legnajuolo.]
 
 S.K.M. III. 94a]
 
@@ -13063,7 +13350,8 @@ S.K.M.II.2 7a]
 
 1392.
 
-Messer Gian Domenico Mezzabarba and Messer Giovanni Franceso Mezzabarba. By the side of Messer Piero d'Anghiera.
+Messer Gian Domenico Mezzabarba and
+Messer Giovanni Franceso Mezzabarba. By the side of Messer Piero d'Anghiera.
 
 S.K.M. II.2 7b]
 
@@ -13083,7 +13371,8 @@ S.K.M. II.2 20a]
 1395.
 
 Paul was snatched up to heaven.
-[Footnote: See the facsimile of this note on Pl.XXIII No. 2.]
+[Footnote: See the facsimile of this note on
+Pl.XXIII No. 2.]
 
 S.K.M. II.2 22a]
 
@@ -13157,7 +13446,8 @@ A perch contains 1936 square braccia, or 1944.
 The road of Messer Mariolo is 13 1/4 braccia wide; the House of Evangelista is 75.
 
 It enters 7'/2 braccia in the house of Mariolo.
-[Footnote: On this page and that which faces it, MS.I2 7la, are two diagrams with numerous reference numbers, evidently relating to the measurements of a street.]
+[Footnote: On this page and that which faces it,
+MS.I2 7la, are two diagrams with numerous reference numbers, evidently relating to the measurements of a street.]
 
 I.2 72b]
 
@@ -13171,14 +13461,16 @@ I.2 87a]
 
 1408.
 
-Antonio de' Risi is at the council of Justice.
+Antonio de' Risi is at the council of
+Justice.
 
 I.1 28a]
 
 1409.
 
 Paolo said that no machine that moves another ...[Footnote: The passage, of which, the beginning is here given, deals with questions in mechanics.
-The instances in which Leonardo quotes the opinions of his contemporaries on scientific matters are so rare as to be worth noticing. Compare No. 901. ]
+The instances in which Leonardo quotes the opinions of his contemporaries on scientific matters are so rare as to be worth noticing. Compare
+No. 901. ]
 
  W.P.7.]
 
@@ -13191,7 +13483,8 @@ W.A.II.5b]
 
 1411.
 
-Pulleys,--nails,--rope,--mercury,--cloth, Monday.
+Pulleys,--nails,--rope,--mercury,--cloth,
+Monday.
 
 W.A.II.202b]
 
@@ -13205,8 +13498,11 @@ W.X.]
 
 1413.
 
-Near to Cordusio is Pier Antonio da Tossano and his brother Serafino.
-[Footnote: This note is written between lines 23 and 24 of the text No. 710. Corduso, Cordusio (curia ducis) = Cordus in the Milanese dialect, is the name of a Piazza between the Via del Broletto and the Piazza de' Mercanti at Milan.. In the time of il Moro it was the centre of the town. The persons here named were members of the noble Milanese family de'Fossani; Ambrogio da Possano, the contemporary painter, had no connection with them.]
+Near to Cordusio is Pier Antonio da
+Tossano and his brother Serafino.
+[Footnote: This note is written between lines 23 and 24 of the text No. 710. Corduso, Cordusio (curia ducis) = Cordus in the Milanese dialect, is the name of a Piazza between the Via del Broletto and the
+Piazza de' Mercanti at Milan.. In the time of il
+Moro it was the centre of the town. The persons here named were members of the noble Milanese family de'Fossani; Ambrogio da Possano, the contemporary painter, had no connection with them.]
 
 1414.
 L. o']
@@ -13231,7 +13527,10 @@ Giovanni della Rosa deprived of his money.
 
 The Duke has lost the state, property and liberty and none of his entreprises was carried out by him.
 
-[Footnote 1: 4--10 This passage evidently refers to events in Milan at the time of the overthrow of Ludovico il Moro. Amoretti published it in the 'Memorie Storiche' and added copious notes.]
+[Footnote 1: 4--10 This passage evidently refers to
+events in Milan at the time of the overthrow of
+Ludovico il Moro. Amoretti published it in the
+'Memorie Storiche' and added copious notes.]
 
  L. Ia]
 
@@ -13243,7 +13542,9 @@ L. Ib]
 
 1416.
 
-Piece of tapestry,-pair of compasses,-- Tommaso's book,--the book of Giovanni Benci,--the box in the custom-house,--to cut the cloth,--the sword-belt,--to sole the boots, --a light hat,--the cane from the ruined houses,--the debt for the table linen, --swimming-belt,--a book of white paper for drawing,--charcoal.--How much is a florin .... a leather bodice.
+Piece of tapestry,-pair of compasses,--
+Tommaso's book,--the book of Giovanni
+Benci,--the box in the custom-house,--to cut the cloth,--the sword-belt,--to sole the boots, --a light hat,--the cane from the ruined houses,--the debt for the table linen, --swimming-belt,--a book of white paper for drawing,--charcoal.--How much is a florin .... a leather bodice.
 
 L.2a]
 
@@ -13295,11 +13596,13 @@ W. An. III 217a (G)]
 1423.
 
 The room in the tower of Vaneri.
-[Footnote:  This note is written inside the sketch of a plan of a house. On the same page is the date 1513 (see No. 1376).]
+[Footnote:  This note is written inside the sketch of a plan of a house. On the same page is the date
+1513 (see No. 1376).]
 
   1424.
 
-The figures you will have to reserve for the last book on shadows that they may appear in the study of Gerardo the illuminator at San Marco at Florence.
+The figures you will have to reserve for the last book on shadows that they may appear in the study of Gerardo the illuminator at San
+Marco at Florence.
 
 [Go to see Melzo, and the Ambassador, and Maestro Bernardo].
 
@@ -13333,7 +13636,8 @@ The great bird will take its first flight;-- on the back of his great swan,--fil
 
 This stratagem was used by the Gauls against the Romans, and so great a mortality ensued that all Rome was dressed in mourning.
 
-[Footnote: Leonardo perhaps alludes to the Gauls under Brennus, who laid his sword in the scale when the tribute was weighed.]
+[Footnote: Leonardo perhaps alludes to the Gauls under
+Brennus, who laid his sword in the scale when the tribute was weighed.]
  1430.
 
 Alberto da Imola;--Algebra, that is, the demonstration of the equality of one thing to another.
@@ -13348,7 +13652,8 @@ Ask the wife of Biagio Crivelli how the capon nurtures and hatches the eggs of t
 
 1433.
 
-The book on Water to Messer Marco Antonio.
+The book on Water to Messer Marco
+Antonio.
 
 [Footnote: Possibly Marc-Antonio della Torre, see p. 97.]
 
@@ -13358,7 +13663,9 @@ Have Avicenna's work on useful inventions translated; spectacles with the case, 
 
 Boots,--gloves, socks, combs, papers, towels, shirts,.... shoe-tapes,--..... shoes, penknife, pens. A skin for the chest.
 
-[Footnote: 4. Lapis. Compare Condivi, _Vita di Michelagnolo Buonarotti_, Chap. XVIII.: _Ma egli_ (Michelangelo) _non avendo che mostrare, prese una penna (percioche in quel tempo il lapis non era in uso) e con tal leggiadria gli dipinse una mano ecc._ The incident is of the year l496.--Lapis means pencil, and chalk (_matita_). Between lines 7 and 8 are the texts given as Nos. 819 and No. 7.]
+[Footnote: 4. Lapis. Compare Condivi, _Vita di Michelagnolo
+Buonarotti_, Chap. XVIII.: _Ma egli_ (Michelangelo) _non avendo che mostrare, prese una penna (percioche in quel tempo il lapis non era in uso) e con tal leggiadria gli dipinse una mano ecc._ The incident is of the year l496.--Lapis means pencil, and chalk
+(_matita_). Between lines 7 and 8 are the texts given as Nos. 819 and No. 7.]
 
 Undated memoranda
 (1435-1457).
@@ -13385,11 +13692,15 @@ Giovanni Fabre,--Lazaro del Volpe,-- the common,--Ser Piero.
 
 1438.
 
-[Lactantius], [the book of Benozzo], groups, to bind the book,--a lantern,--Ser Pecantino,--Pandolfino.--[Rosso]--a square, --small knives,--carriages,--curry combs-- cup.
+[Lactantius], [the book of Benozzo], groups, to bind the book,--a lantern,--Ser
+Pecantino,--Pandolfino.--[Rosso]--a square, --small knives,--carriages,--curry combs-- cup.
 
 1439.
 
-Quadrant of Carlo Marmocchi,--Messer Francesco Araldo,--Ser Benedetto d'Accie perello,--Benedetto on arithmetic,--Maestro Paulo, physician,--Domenico di Michelino,-- ...... of the Alberti,--Messer Giovanni Argimboldi.
+Quadrant of Carlo Marmocchi,--Messer
+Francesco Araldo,--Ser Benedetto d'Accie perello,--Benedetto on arithmetic,--Maestro
+Paulo, physician,--Domenico di Michelino,-- ...... of the Alberti,--Messer Giovanni
+Argimboldi.
  1440.
 
 Colours, formula,--Archimedes,--Marcantonio.
@@ -13404,18 +13715,24 @@ See the shop that was formerly Bartolommeo's, the stationer.
 
 1442.
 
-The first book is by Michele di Francesco Nabini; it treats on science.
+The first book is by Michele di Francesco
+Nabini; it treats on science.
 
 1443.
 
 Messer Francesco, physician of Lucca, with the Cardinal Farnese.
 
-[Footnote: _Alessandro Farnese_, afterwards Pope Paul III was created in 1493 Cardinal di San Cosimo e San Damiano, by Alexander VI.]
+[Footnote: _Alessandro Farnese_, afterwards Pope Paul III was created in 1493 Cardinal di San Cosimo e San
+Damiano, by Alexander VI.]
 
 1444.
 
-Pandolfino's book [Footnote 1: _Pandolfino, Agnolo_, of Florence. It is to this day doubtful whether he or L. B. Alberti was the author of the famous work '_Del Governo della Famiglia_'. It is the more probable that Leonardo should have meant this work by the words _il libro_, because no other book is known to have been written by Pandolfino. This being the case this allusion of Leonardo's is an important evidence in favour of Pandolfino's authorship (compare No. 1454, line 3).],--knives,--a pen for ruling,--to have the vest dyed,--The library at St.-Mark's,--The library at Santo Spirito,--Lactantius of the Daldi [Footnote 7: The works of Lactantius were published very often in Italy during Leonardo's lifetime. The first edition published in 1465 "_in monastero sublacensi_" was also the first book printed in Italy.],--Antonio Covoni,--A book by Maestro Paolo Infermieri, --Boots, shoes and hose,--(Shell)lac, --An apprentice to do the models for me.
-Grammar, by Lorenzo de Medici,--Giovanni del Sodo,--Sansovino, [Footnote 15: _Sansovino_, Andrea--the _sculptor_; 1460-1529.]--a ruler,--a very sharp knife,--Spectacles,--fractions...., --repair.........,--Tomaso's book,-- Michelagnolo's little chain; Learn the multiplication of roots from Maestro Luca;--my map of the world which Giovanni Benci has [Footnote 25: Leonardo here probably alludes to the map, not executed by him (See p. 224), which is with the collection of his MSS. at Windsor, and was published in the _Archaeologia_ Vol. XI (see p. 224).];-Socks,--clothes from the customhouse --officier,--Red Cordova leather,--The map of the world, of Giovanni Benci,--a print, the districts about Milan--Market book.
+Pandolfino's book [Footnote 1: _Pandolfino, Agnolo_, of Florence. It is to this day doubtful whether he or L. B. Alberti was the author of the famous work '_Del Governo della
+Famiglia_'. It is the more probable that Leonardo should have meant this work by the words _il libro_, because no other book is known to have been written by Pandolfino. This being the case this allusion of Leonardo's is an important evidence in favour of Pandolfino's authorship (compare No. 1454, line 3).],--knives,--a pen for ruling,--to have the vest dyed,--The library at St.-Mark's,--The library at Santo Spirito,--Lactantius of the Daldi [Footnote 7: The works of Lactantius were published very often in Italy during Leonardo's lifetime. The first edition published in 1465 "_in monastero sublacensi_" was also the first book printed in
+Italy.],--Antonio
+Covoni,--A book by Maestro Paolo Infermieri, --Boots, shoes and hose,--(Shell)lac, --An apprentice to do the models for me.
+Grammar, by Lorenzo de Medici,--Giovanni del Sodo,--Sansovino, [Footnote 15: _Sansovino_, Andrea--the _sculptor_; 1460-1529.]--a ruler,--a very sharp knife,--Spectacles,--fractions...., --repair.........,--Tomaso's book,--
+Michelagnolo's little chain; Learn the multiplication of roots from Maestro Luca;--my map of the world which Giovanni Benci has [Footnote 25: Leonardo here probably alludes to the map, not executed by him (See p. 224), which is with the collection of his MSS. at Windsor, and was published in the _Archaeologia_ Vol. XI (see p. 224).];-Socks,--clothes from the customhouse --officier,--Red Cordova leather,--The map of the world, of Giovanni Benci,--a print, the districts about Milan--Market book.
  1445.
 
 In that at Pavia the movement is more to be admired than any thing else.
@@ -13428,11 +13745,14 @@ The trot is almost the nature of the free horse.
 
 Where natural vivacity is lacking it must be supplied by art.
 
-[Footnote: Quel di Pavia_. _Pavia_ is possibly a clerical error for _Padua_, and if so the meaning of the passage is easily arrived at: _Quel di Padua_ would be the bronze equestrian statue of Gattamelata, on the Piazza del Santo at Padua executed by Donatelle in 1443 (see pp. 2 and 3).]
+[Footnote: Quel di Pavia_. _Pavia_ is possibly a clerical error for _Padua_, and if so the meaning of the passage is easily arrived at: _Quel di Padua_ would be the bronze equestrian statue of Gattamelata, on the
+Piazza del Santo at Padua executed by Donatelle in
+1443 (see pp. 2 and 3).]
 
 1446.
 
-Salvadore, the matress maker, lives on the Piazza di Sant' Andrea, you enter by the furrier's.
+Salvadore, the matress maker, lives on the
+Piazza di Sant' Andrea, you enter by the furrier's.
 
 1447.
 
@@ -13448,7 +13768,8 @@ On the bone which penetrates, Gian Giacomo of Bellinzona, to draw out the nail w
 
 The measurement of Boccalino,--
 
-The measurement of Milan and the suburbs, [Footnote 5: *21. See Pl. CIX and No. 1016.]--
+The measurement of Milan and the suburbs,
+[Footnote 5: *21. See Pl. CIX and No. 1016.]--
 
 A book, treating of Milan and its churches which is to be had at the last stationer's on the way to Corduso [Footnote 6: _Corduso_, see No. 1413, note.],--
 
@@ -13458,13 +13779,16 @@ The measurement of the Castle,--
 
 Get the master of arithmetic to show you how to square a....,--
 
-Get Messer Fazio to show you [the book] on proportion,-- Get the Friar di Brera to show you [the book] '_de Ponderibus_' [*11],--
+Get Messer Fazio to show you [the book] on proportion,--
+ Get the Friar di Brera to show you [the book] '_de Ponderibus_' [*11],--
 
 Of the measurement of San Lorenzo,--
 
-I lent certain groups to Fra Filippo de Brera, [*13]--
+I lent certain groups to Fra Filippo de
+Brera, [*13]--
 
-Memorandum: to ask Maestro Giovannino as to the mode in which the tower of Ferrara is walled without loopholes,--
+Memorandum: to ask Maestro Giovannino as to the mode in which the tower of
+Ferrara is walled without loopholes,--
 
 Ask Maestro Antonio how mortars are placed on bastions by day or by night,--
 
@@ -13476,7 +13800,8 @@ The measurement of the sun, promised me by Maestro Giovanni, the Frenchman,--
 
 The cross bow of Maestro Gianetto,--
 
-The book by Giovanni Taverna that Messer Fazio,--
+The book by Giovanni Taverna that
+Messer Fazio,--
 
 You will draw Milan [21],--
 
@@ -13490,7 +13815,11 @@ The book on celestial phenomena by Aristoteles, in Italian [Footnote 25: _Meteor
 
 Try to get Vitolone, which is in the library at Pavia [Footnote 26: _Vitolone_ see No. 1506, note.
 
-_Libreria di Pavia_. One of the most famous of Italian libraries. After the victory of Novara in April 1500, Louis XII had it conveyed to France, '_come trofeo di vittoria_'!] and which treats of Mathematics,--He had a master [learned] in waterworks and get him to explain the repairs and the costs, and a lock and a canal and a mill in the Lombard fashion.
+_Libreria di Pavia_. One of the most famous of
+Italian libraries. After the victory of Novara in
+April 1500, Louis XII had it conveyed to France,
+'_come trofeo di vittoria_'!] and which treats of
+Mathematics,--He had a master [learned] in waterworks and get him to explain the repairs and the costs, and a lock and a canal and a mill in the Lombard fashion.
 
 A grandson of Gian Angelo's, the painter has a book on water which was his fathers.
 
@@ -13501,7 +13830,8 @@ Paolino Scarpellino, called Assiolo has great knowledge of water works.
 Francesco d'Antonio at Florence.
 
 11. 13. [Footnote: _Brera_, now _Palazzo delle Scienze ed Arti.
-Until 1571 it was the monastery of the order of the Umiliati and afterwards of the Jesuits.
+Until 1571 it was the monastery of the order of the
+Umiliati and afterwards of the Jesuits.
 
 _De ponderibus_, compare No. 1436, 3.]
 
@@ -13514,16 +13844,26 @@ _De ponderibus_, compare No. 1436, 3.]
 families of Florence.]
  1450.
 
-Giuliano Condi[*1],--Tomaso Ridolf1,-- Tomaso Paganelli,--Nicolo delNero,--Simone Zasti,--Nasi,--the heir of Lionardo Manelli, --Guglielmo di Ser Martino,--Bartolomeo del Tovaglia,--Andrea Arrigucci,-- Nicolo Capponi,--Giovanni Portinari.
+Giuliano Condi[*1],--Tomaso Ridolf1,--
+Tomaso Paganelli,--Nicolo delNero,--Simone
+Zasti,--Nasi,--the heir of Lionardo Manelli,
+--Guglielmo di Ser Martino,--Bartolomeo
+del Tovaglia,--Andrea Arrigucci,--
+Nicolo Capponi,--Giovanni Portinari.
 
-[Footnote: I. _Guiliano Gondi_. Ser Piero da Vinci, Leonardo's father, lived till 1480, in a house belonging to Giuliano Gondi. In 1498 this was pulled down to make room for the fine Palazzo built on the Piazza San Firenze by Giuliano di San Gallo, which still exists. In the _Riassunto del Catasto di Ser Piero da Vinci_, 1480, Leonardo is not mentioned; it is evident therefore that he was living elsewhere. It may be noticed incidentally that in the _Catasto di Giuliano Gondi_ of the same year the following mention is made of his four eldest sons:
+[Footnote: I. _Guiliano Gondi_. Ser Piero da Vinci,
+Leonardo's father, lived till 1480, in a house belonging to Giuliano Gondi. In 1498 this was pulled down to make room for the fine Palazzo built on the Piazza San Firenze by Giuliano di San Gallo, which still exists. In the _Riassunto del Catasto di Ser
+Piero da Vinci_, 1480, Leonardo is not mentioned; it is evident therefore that he was living elsewhere. It may be noticed incidentally that in the _Catasto di
+Giuliano Gondi_ of the same year the following mention is made of his four eldest sons:
 
 _Lionardo mio figliuolo d'eta d'anni 29, non fa nulla,
 Giovambatista d'eta d'anni 28 in Ghostantinopoli,
 Billichozo d'eta d'anni 24 a Napoli,
 Simone d'eta d'anni 23 in Ungheria.
 
-He himself was a merchant of gold filigree (_facciamo lavorare una bottegha d'arte di seta ... facciamo un pocho di trafico a Napoli_}, As he was 59 years old in 1480, he certainly would not have been alive at the time of Leonardo's death. But Leonardo must have been on intimate terms with the family till the end of his life, for in a letter dated June 1. 1519, in which Fr. Melzi, writing from Amboise, announces Leonardo's death to Giuliano da Vinci at Florence (see p. 284), he says at the end "_Datemene risposta per i Gondi_" (see UZIELLI, _Ricerche_, passim).
+He himself was a merchant of gold filigree (_facciamo lavorare una bottegha d'arte di seta ... facciamo un pocho di trafico a Napoli_}, As he was 59 years old in 1480, he certainly would not have been alive at the time of Leonardo's death. But Leonardo must have been on intimate terms with the family till the end of his life, for in a letter dated June 1. 1519, in which Fr. Melzi, writing from Amboise, announces
+Leonardo's death to Giuliano da Vinci at Florence
+(see p. 284), he says at the end "_Datemene risposta per i Gondi_" (see UZIELLI, _Ricerche_, passim).
 
 Most of the other names on the list are those of well-known Florentine families.]
 
@@ -13541,12 +13881,23 @@ Vespuccio will give me a book of Geometry.
 
 Marcantonio Colonna at Santi Apostoli.
 
-[Footnote: In July 1506 Pope Julius II gave Donna Lucrezia della Rovere, the daughter of his sister Lucchina, in marriage to the youthful Marcantonio Colonna, who, like his brothers Prospero and Fabrizio, became one of the most famous Captains of his family. He gave to him Frascati and made him a present of the palazzo he had built, when Cardinal, near the church of Santi Apostoli which is now known as the Palazzo Colonna (see GREGOROVIUS, _Gesch. der Stadt Rom._ Vol. VIII, book XIV I, 3. And COPPI, _Mem. Colonnesi p. 251).]
+[Footnote: In July 1506 Pope Julius II gave Donna
+Lucrezia della Rovere, the daughter of his sister
+Lucchina, in marriage to the youthful Marcantonio
+Colonna, who, like his brothers Prospero and
+Fabrizio, became one of the most famous Captains of his family. He gave to him Frascati and made him a present of the palazzo he had built, when Cardinal, near the church of Santi Apostoli which is now known as the Palazzo Colonna
+(see GREGOROVIUS, _Gesch. der Stadt Rom._
+Vol. VIII, book XIV I, 3. And COPPI, _Mem. Colonnesi p. 251).]
 
 1454.
 
-A box, a cage,-- A square, to make the bird [Footnote 2:
-Vasari states that Leonardo invented mechanical birds which moved through the air. Compare No. 703.],-- Pandolfino's book, mortar [?],-- Small knives, Venieri for the
+A box, a cage,--
+A square, to make the bird [Footnote 2:
+Vasari states that Leonardo invented mechanical
+birds which moved through the air. Compare
+No. 703.],--
+Pandolfino's book, mortar [?],--
+Small knives, Venieri for the
 
 *1454. [Footnote: Much of No. 1444 is repeated in this memorandum.] *Pen for ruling, stone,--star,--
 
@@ -13554,9 +13905,11 @@ To have the vest dyed, Alfieri's tazza,--
 
 The Libraries, the book on celestial phenomena,--
 
-Lactantius of the go to the house of Daldi,-- the Pazzi,
+Lactantius of the go to the house of
+Daldi,-- the Pazzi,
 
-Book from Maestro small box,-- Paolo Infermieri,--
+Book from Maestro small box,--
+Paolo Infermieri,--
 
 Boots, shoes and small gimlet,-- hose,
 
@@ -13571,15 +13924,22 @@ for...,--the broken
 
 Sansovino, the....
 
-Piero di Cosino [Footnote 16: _Pier di Cosimo_ the well known Florentine painter 1462-1521. See VASARI, _Vite_ (Vol. IV, p. 134 ed. Sansoni 1880) about Leonardo's influence on Piero di Cosimo's style of painting.], the wings,--
+Piero di Cosino [Footnote 16: _Pier di Cosimo_ the well known Florentine painter 1462-1521. See VASARI, _Vite_ (Vol. IV, p. 134 ed. Sansoni 1880) about Leonardo's influence on
+Piero di Cosimo's style of painting.], the wings,--
 
 Filippo and Lorenzo [Footnote 17: _Filippo e Lorenzo_;
-probably the painters Filippino Lippi and Lorenzo di Credi. L. di Credi's pictures and Vasari's history of that painter bear ample evidence to his intimate relations with Leonardo.],--A ruler-,-- Spectacles,--to do the..... again,--Tomaso's book,--Michelagnolo's chain,--The multiplication of roots,--Of the bow and strinch,--The map of the world from Benci,-- Socks,--The clothes from the custom-house officier,--Cordova leather,--Market books,
+probably the painters Filippino
+Lippi and Lorenzo di Credi. L. di Credi's pictures and Vasari's history of that painter bear ample evidence to his intimate relations with Leonardo.],--A ruler-,--
+Spectacles,--to do the..... again,--Tomaso's book,--Michelagnolo's chain,--The multiplication of roots,--Of the bow and strinch,--The map of the world from Benci,--
+Socks,--The clothes from the custom-house officier,--Cordova leather,--Market books,
 
 --waters of Cronaca,--waters of Tanaglino...,
 
---the caps,--Rosso's mirror; to see him make it,--1/3 of which I have 5/6,--on the celestial phenomena, by Aristotle [Footnote 36: _Meteora_. See No. 1448, 25.],--boxes of Lorenzo di Pier Francesco [Footnote 37: _Lorenzo di Pier Francesco_ and his brother _Giovanni_ were a lateral branch of the _Medici_ family and changed their name for that of Popolani.],--Maestro Piero of the Borgo,--To have my book bound,--Show the book to Serigatto,-- and get the rule of the clock [Footnote 41:
-Possibly this refers to the clock on the tower of the Palazzo Vecchio at Florence. In February 1512 it had been repaired, and so arranged as to indicate the hours after the French manner (twelve hours a. m. and as many p. m.).],-- ring,--nutmeg,--gum,--the square,--Giovan' Batista at the piazza, de' Mozzi,--Giovanni Benci has my book and jaspers,--brass for the spectacles.
+--the caps,--Rosso's mirror; to see him make it,--1/3 of which I have 5/6,--on the celestial phenomena, by Aristotle [Footnote 36: _Meteora_. See No. 1448, 25.],--boxes of Lorenzo di Pier Francesco [Footnote 37: _Lorenzo di Pier Francesco_ and his brother _Giovanni_ were a lateral branch of the _Medici_ family and changed their name for that of Popolani.],--Maestro
+Piero of the Borgo,--To have my book bound,--Show the book to Serigatto,-- and get the rule of the clock [Footnote 41:
+Possibly this refers to the clock on the tower of the Palazzo Vecchio at Florence. In February 1512 it had been repaired, and so arranged as to indicate the hours after the French manner (twelve hours a. m. and as many p. m.).],-- ring,--nutmeg,--gum,--the square,--Giovan'
+Batista at the piazza, de' Mozzi,--Giovanni
+Benci has my book and jaspers,--brass for the spectacles.
 
 1455.
 
@@ -13597,7 +13957,11 @@ Bernardo da Ponte ... Val di Lugano ... many veins for anatomical demonstration.
 Paolo of Tavechia, to see the marks in the German stones.
 
 [Footnote: This note occurs on a pen and ink drawing made by Leonardo as a sketch for the celebrated large cartoon in the possession of the Royal Academy of Arts, in London. This cartoon is commonly supposed to be identical with that described and lauded by Vasari, which was exhibited in Florence at the time and which now seems to be lost.
-Mr. Alfred Marks, of Long Ditton, in his valuable paper (read before the Royal Soc. of Literature, June 28, 1882) "On the St. Anne of Leonardo da Vinci", has adduced proof that the cartoon now in the Royal Academy was executed earlier at Milan. The note here given, which is written on the sheet containing the study for the said cartoon, has evidently no reference to the drawing on which it is written but is obviously of the same date. Though I have not any opening here for discussing this question of the cartoon, it seemed to me important to point out that the character of the writing in this note does not confirm the opinion hitherto held that the Royal Academy cartoon was the one described by Vasari, but, on the contrary, supports the hypothesis put forward by Mr. Marks.]
+Mr. Alfred Marks, of Long Ditton, in his valuable paper (read before the Royal Soc. of Literature,
+June 28, 1882) "On the St. Anne of Leonardo da
+Vinci", has adduced proof that the cartoon now in the
+Royal Academy was executed earlier at Milan. The note here given, which is written on the sheet containing the study for the said cartoon, has evidently no reference to the drawing on which it is written but is obviously of the same date. Though I have not any opening here for discussing this question of the cartoon, it seemed to me important to point out that the character of the writing in this note does not confirm the opinion hitherto held that the Royal
+Academy cartoon was the one described by Vasari, but, on the contrary, supports the hypothesis put forward by Mr. Marks.]
 
 Notes on
 pupils
@@ -13605,24 +13969,32 @@ pupils
 
 1458.
 
-Giacomo came to live with me on St.-Mary Magdalen's[*1] day, 1490, aged 10 years. The second day I had two shirts cut out for him, a pair of hose, and a jerkin, and when I put aside some money to pay for these things he stole 4 _lire_ the money out of the purse; and I could never make him confess, though I was quite certain of the fact.--Thief, liar, obstinate, glutton.
+Giacomo came to live with me on St.-Mary
+Magdalen's[*1] day, 1490, aged 10 years. The second day I had two shirts cut out for him, a pair of hose, and a jerkin, and when I put aside some money to pay for these things he stole 4 _lire_ the money out of the purse; and I could never make him confess, though I was quite certain of the fact.--Thief, liar, obstinate, glutton.
 
-The day after, I went to sup with Giacomo Andrea, and the said Giacomo supped for two and did mischief for four; for he brake 3 cruets, spilled the wine, and after this came to sup where I....
+The day after, I went to sup with Giacomo
+Andrea, and the said Giacomo supped for two and did mischief for four; for he brake 3 cruets, spilled the wine, and after this came to sup where I....
 
 Item: on the 7th day of September he stole a silver point of the value of 22 soldi from Marco [Footnote 6: _Marco_, probably Leonardo's pupil Marco d'Oggionno; 1470 is supposed to be the date of his birth and 1540 of his death.
 
 _Che stava con meco._ We may infer from this that he left the master shortly after this, his term of study having perhaps expired.] who was living with me, 4 _lire_ this being of silver; and he took it from his studio, and when the said Marco had searched for it a long while he found it hidden in the said Giacomo's box 4 _lire_.
 
 [Footnote: _Il di della Maddalena._ July 22.]
- Item: on the 26th January following, I, being in the house of Messer Galeazzo da San Severino [Footnote 9: Galeazza. See No. 718 note.], was arranging the festival for his jousting, and certain footmen having undressed to try on some costumes of wild men for the said festival, Giacomo went to the purse of one of them which lay on the bed with other clothes, 2 lire 4 S, and took out such money as was in it.
+ Item: on the 26th January following,
+I, being in the house of Messer Galeazzo da San Severino [Footnote 9: Galeazza. See No. 718 note.], was arranging the festival for his jousting, and certain footmen having undressed to try on some costumes of wild men for the said festival, Giacomo went to the purse of one of them which lay on the bed with other clothes, 2 lire 4 S, and took out such money as was in it.
 
-Item: when I was in the same house, Maestro Agostino da Pavia gave to me a Turkish hide to have 2 lire. a pair of short boots made of it; this Giacomo stole it of me within a month and sold it to a cobbler for 20 soldi, with which money, by his own confession, he bought anise comfits.
+Item: when I was in the same house,
+Maestro Agostino da Pavia gave to me a
+Turkish hide to have 2 lire.
+a pair of short boots made of it; this
+Giacomo stole it of me within a month and sold it to a cobbler for 20 soldi, with which money, by his own confession, he bought anise comfits.
 
 Item: again, on the 2nd April, Giovan Antonio [Footnote 16:Giovan Antonio, probably Beltraffio, 1467 to 1516.] having left a silver point on a drawing of his, Giacomo stole it, and this was of the value of 24 soldi 1 lira 4 S.
 
 The first year-
 
-A cloak, 2 lire, 6 shirts, 4 lire, 3 jerkins, 6 lire, 4 pairs of hose, 7 lire 8 soldi, 1 lined doublet, 5 lire, 24 pairs of shoes, 6 lire 5 soldi, A cap, l lira, laces, 1 lira.
+A cloak, 2 lire, 6 shirts, 4 lire, 3 jerkins, 6 lire, 4 pairs of hose, 7 lire 8 soldi, 1 lined doublet, 5 lire, 24 pairs of shoes, 6 lire 5 soldi,
+A cap, l lira, laces, 1 lira.
 [Footnote: Leonardo here gives a detailed account not only of the loss he and others incurred through Giacomo but of the wild tricks of the youth, and we may therefore assume that the note was not made merely as a record for his own use, but as a report to be forwarded to the lad's father or other responsible guardian.]
 
 S.K.M. III. Ia]
@@ -13631,23 +14003,30 @@ S.K.M. III. Ia]
 
 On the last day but one of September;
 
-Thursday the 27th day of September Maestro Tommaso came back and worked for himself until the last day but one of February.
-On the 18th day of March, 1493, Giulio, a German, came to live with me,--Lucia, Piero, Leonardo.
+Thursday the 27th day of September
+Maestro Tommaso came back and worked for
+himself until the last day but one of February.
+On the 18th day of March, 1493, Giulio, a
+German, came to live with me,--Lucia, Piero,
+Leonardo.
 
 On the 6th day of October.
 
  1460.
 
 1493.
-On the 1st day of November we settled accounts. Giulio had to pay 4 months; and Maestro Tommaso 9 months; Maestro Tommaso afterwards made 6 candlesticks, 10 days' work; Giulio some fire-tongs 15 days work. Then he worked for himself till the 27th May, and worked for me at a lever till the 18th July; then for himself till the 7th of August, and for one day, on the fifteenth, for a lady. Then again for me at 2 locks until the 20th of August.
+On the 1st day of November we settled accounts. Giulio had to pay 4 months; and Maestro Tommaso 9 months; Maestro
+Tommaso afterwards made 6 candlesticks, 10 days' work; Giulio some fire-tongs 15 days work. Then he worked for himself till the 27th May, and worked for me at a lever till the 18th July; then for himself till the 7th of August, and for one day, on the fifteenth, for a lady. Then again for me at 2 locks until the 20th of August.
 
 1461.
 
-On the 23rd day of August, 12 lire from Pulisona. On the 14th of March 1494, Galeazzo came to live with me, agreeing to pay 5 lire a month for his cost paying on the l4th day of each month.
+On the 23rd day of August, 12 lire from
+Pulisona. On the 14th of March 1494, Galeazzo came to live with me, agreeing to pay 5 lire a month for his cost paying on the l4th day of each month.
 
 His father gave me 2 Rhenish florins.
 
-On the l4th of July, I had from Galeazze 2 Rhenish florins.
+On the l4th of July, I had from Galeazze
+2 Rhenish florins.
 
 1462.
 
@@ -13655,7 +14034,8 @@ On the l5th day of September Giulio began the lock of my studio 1494.
 
 1463.
 
-Saturday morning the 3rd of August 1504 Jacopo the German came to live with me in the house, and agreed with me that I should charge him a carlino a day.
+Saturday morning the 3rd of August 1504
+Jacopo the German came to live with me in the house, and agreed with me that I should charge him a carlino a day.
 
 1464.
 
@@ -13666,7 +14046,8 @@ his leg; he must rest 40 days.
 [Footnote: This note refers possibly to Beltraffio.]
  1465.
 
-I left Milan for Rome on the 24th day of September, 1513, with Giovanni [*2], Francesco di Melzi [*3], Salai, Lorenzo and il Fanfoia.
+I left Milan for Rome on the 24th day of
+September, 1513, with Giovanni [*2], Francesco di Melzi [*3], Salai, Lorenzo and il Fanfoia.
 
 1466.
 
@@ -13697,15 +14078,20 @@ Nos. 1350.
 
 4. _Lorenzo_. See No. 1351, l. 10 (p. 408). Amoretti
 gives the following note in _Mem. Stor. XXIII:_ 1505.
-_Martedi-sera a di 14 d'aprile. Venne Lorenzo a stare con mecho: disse essere d'eta d'anni 17 .. a di 15 del detto aprile ebbi scudi 25 d'oro dal chamerlingo di Santa Maria nuova._ This, he asserts is derived from a MS. marked S, in quarto. This MS. seems to have vanished and left no trace behind; Amoretti himself had not seen it, but copied from a selection of extracts made by Oltrocchi before the Leonardo MSS. were conveyed to Paris on the responsibility of the first French Republic. Lorenzo, by this, must have been born in 1487. The sculptor Lorenzetto was born in 1490. Amoretti has been led by the above passage to make the following absurd observations:
+_Martedi-sera a di 14 d'aprile. Venne Lorenzo a stare con mecho: disse essere d'eta d'anni 17 .. a di 15 del detto aprile ebbi scudi 25 d'oro dal chamerlingo di Santa
+Maria nuova._ This, he asserts is derived from a MS.
+marked S, in quarto. This MS. seems to have vanished and left no trace behind; Amoretti himself had not seen it, but copied from a selection of extracts made by Oltrocchi before the Leonardo
+MSS. were conveyed to Paris on the responsibility of the first French Republic. Lorenzo, by this, must have been born in 1487. The sculptor Lorenzetto was born in 1490. Amoretti has been led by the above passage to make the following absurd observations:
 
 _Cotesto Lorenzo, che poi gli fu sempre compagno, almeno sin che stette in Italia, sarebb' egli Lorenzo Lotto bergamasco? Sappiamo essere stato questo valente dipintore uno de' bravi scolari del Vinci_ (?).
 
-_Il Fafoia_, perhaps a nickname. Cesare da Sesto, Leonardo's pupil, seems to have been in Rome in these years, as we learn from a drawing by him in the Louvre.
+_Il Fafoia_, perhaps a nickname. Cesare da Sesto,
+Leonardo's pupil, seems to have been in Rome in these years, as we learn from a drawing by him in the Louvre.
 
 1466. This seems to be an account for two assistants.
 The name of the second is scarcely legible.
-The year is not given. The note is nevertheless of chronological value. The first line tells us the date when the note was registered, January 3d, and the* C.A.F. 279a; 855a]
+The year is not given. The note is nevertheless of chronological value. The first line tells us the date when the note was registered, January 3d, and the*
+ C.A.F. 279a; 855a]
 
 1468.
 
@@ -13721,53 +14107,81 @@ Quotations and notes on books and authors
 
 1469.
 
-Book on Arithmetic [Footnote 1: "La nobel opera de arithmethica ne la qual se tracta tute cosse amercantia pertinente facta & compilata per Piero borgi da Veniesia", in-40. In fine: "Nela inclita cita di Venetia a corni. 2 augusto. 1484. fu imposto fine ala presente opera." Segn. a--p. quaderni. V'ha pero
+Book on Arithmetic [Footnote 1: "La nobel opera de arithmethica ne la qual se tracta tute cosse amercantia pertinente facta & compilata per
+Piero borgi da Veniesia", in-40. In fine: "Nela inclita cita di Venetia a corni. 2 augusto. 1484. fu imposto fine ala presente opera." Segn. a--p. quaderni. V'ha pero
 
-un' altra opera simile di Filippo Calandro, 1491. E da consultarsi su quest' ultimo, Federici: Memorie Trevigiane, Fiore di virtu: pag. 73. "Libricciuolo composto di bello stile verso il 1320 e piu volte impresso nel secolo XV (ristampato poi anche piu tardi). Gli accademici della Crusca lo ammettono nella serie dei testi di lingua. Vedasi Gamba, Razzolini, Panzer, Brunet, Lechi, ecc. (G. D'A.)] 'Flowers of Virtue',
+un' altra opera simile di Filippo Calandro, 1491. E da consultarsi su quest' ultimo, Federici: Memorie Trevigiane,
+Fiore di virtu: pag. 73. "Libricciuolo composto di bello stile verso il 1320 e piu volte impresso nel secolo XV (ristampato poi anche piu tardi). Gli accademici della Crusca lo ammettono nella serie dei testi di lingua. Vedasi Gamba,
+Razzolini, Panzer, Brunet, Lechi, ecc. (G. D'A.)] 'Flowers of Virtue',
 
-Pliny, [Footnote 2: "Historia naturale di C. Plinio Secondo, tradocta di lingua latina in fiorentina per Christophoro Laudino & Opus Nicolai Jansonis gallici imp. anno salutis M. CCCC.LXXVI.Venetiis" in-fol.-Diogene Laertio.
+Pliny, [Footnote 2: "Historia naturale di C. Plinio Secondo, tradocta di
+lingua latina in fiorentina per Christophoro Laudino &
+Opus Nicolai Jansonis gallici imp. anno salutis
+M. CCCC.LXXVI.Venetiis" in-fol.-Diogene Laertio.
 Incomincia: "El libro de la vita de philosophi etc.:
-Impressum Venetiis" per Bernardinum Celerium de Luere, 1480", in-40(G. D'A.).] 'Lives of the Philosophers',
+Impressum Venetiis" per Bernardinum Celerium de Luere,
+1480", in-40(G. D'A.).] 'Lives of the Philosophers',
 
-The Bible, [Footnote 3:"La Bibia volgare historiata (per Nicolo di Mallermi) Venecia ... M.CCCC.LXXI in kalende di Augusto (per Vindelino de Spira)" 2 vol. in-fol. a 2 col. di 50 lin,; od altra ediz. della stessa versione del Mallermi, Venetia 1471, e sempre: "Venecia per Gabriel de Piero 1477," in-fol.; 2 vol.; Ottavio Scotto da Modoetia 1481," "Venetia 1487 per Joan Rosso Vercellese," "1490 Giovanni Ragazo di Monteferato a instantia di Luchanthonio di Giunta, ecc."--Lapidario Teofrasto? Mandebille: "Le grand lapidaire," versioneitaliana ms.?... Giorgio Agricola non puo essere, perche nato nel 1494, forse Alberto Magno: de mineralibus. * Potrebbe essere una traduzione del poema latino (Liber lapidum seu de gemmis) di Marbordio Veterio di Rennes (morto nel II23 da lui stesso tradotto in francese dal greco di Evao re d'Arabia celebre medico che l'aveva composto per l'imperatore Tiberio. Marbodio scrisse il suo prima per Filippo Augusto re di Francia. Vi sono anche traduzioni in prosa. "Il lapidario o la forza e la virtu delle pietre preziose, delle Erbe e degli Animali."
+The Bible, [Footnote 3:"La Bibia volgare historiata (per Nicolo di Mallermi) Venecia ... M.CCCC.LXXI in kalende di Augusto (per Vindelino de Spira)" 2 vol. in-fol. a 2 col. di 50 lin,; od altra ediz. della stessa versione del
+Mallermi, Venetia 1471, e sempre: "Venecia per Gabriel de
+Piero 1477," in-fol.; 2 vol.; Ottavio Scotto da Modoetia 1481," "Venetia 1487 per Joan Rosso Vercellese," "1490
+Giovanni Ragazo di Monteferato a instantia di Luchanthonio di Giunta, ecc."--Lapidario Teofrasto? Mandebille: "Le grand lapidaire," versioneitaliana ms.?... Giorgio Agricola non puo essere, perche nato nel 1494, forse Alberto Magno: de mineralibus. * Potrebbe essere una traduzione del poema latino (Liber lapidum seu de gemmis) di Marbordio Veterio di Rennes (morto nel II23 da lui stesso tradotto in francese dal greco di Evao re d'Arabia celebre medico che l'aveva composto per l'imperatore Tiberio. Marbodio scrisse il suo prima per Filippo Augusto re di Francia. Vi sono anche traduzioni in prosa. "Il lapidario o la forza e la virtu delle pietre preziose, delle Erbe e degli Animali."
 (G. D'A.)] 'Lapidary',
 
 'On warfare' [Footnote 4:Il Vegezio?... Il Frontino?,.. Il Cornazzano?...
 Noi crediamo piuttosto il Valturio. Questo libro doveva essere uno de'favoriti di Leonardo poiche libro di scienza e d'arte nel tempo stesso.]'Epistles of Filelfo',
 
-[Footnote: The late Marchese Girolamo d'Adda published a highly valuable and interesting disquisition on this passage under the title: Leonardo da Vinci e la sua Libreria, note di un bibliofilo (Milano 1873. Ed. di soli 75 esemplari; privately printed). In the autumn of 1880 the Marchese d'Adda showed me a considerable mass of additional notes prepared for a second edition. This, as he then intended, was to come out after the publication of this work of mine. After the much regretted death of the elder Marchese, his son, the Marchese Gioachino d'Adda was so liberal as to place these MS. materials at my disposal for the present work, through the kind intervention of Signor Gustavo Frizzoni. The following passages, with the initials G. d'A. are prints from the valuable notes in that publication, the MS. additions I have marked*. I did not however think myself justified in reproducing here the acute and interesting observations on the contents of most of the rare books here enumerated.]
+[Footnote: The late Marchese Girolamo d'Adda published a highly valuable and interesting disquisition on this passage under the title: Leonardo da Vinci e la sua
+Libreria, note di un bibliofilo (Milano 1873. Ed. di soli 75 esemplari; privately printed). In the autumn of 1880 the Marchese d'Adda showed me a considerable mass of additional notes prepared for a second edition. This, as he then intended, was to come out after the publication of this work of mine. After the much regretted death of the elder Marchese, his son, the Marchese Gioachino d'Adda was so liberal as to place these MS. materials at my disposal for the present work, through the kind intervention of
+Signor Gustavo Frizzoni. The following passages, with the initials G. d'A. are prints from the valuable notes in that publication, the MS. additions I have marked*. I did not however think myself justified in reproducing here the acute and interesting observations on the contents of most of the rare books here enumerated.]
 
 ****below must belong to previous page's footnotes*** observations that follow refer to events of the previous month 'of last year' (dell' anno passato). Leonardo cannot therefore have written thus in Florence where the year was, at that period, calculated as beginning in the month of March (see Vol. I, No. 4, note 2).
-He must then have been in Milan. What is more important is that we thus learn how to date the beginning of the year in all the notes written at Milan. This clears up Uzielli's doubts: A Milano facevasi cominciar l'anno ab incarnatione, cioe il 25 Marzo e a nativitate, cioe il 25 Decembre. Ci sembra probabile che Leonardo dovesse prescegliere lo stile che era in uso a Firenze. (Ricerche, p. 84, note.)
+He must then have been in Milan. What is more important is that we thus learn how to date the beginning of the year in all the notes written at
+Milan. This clears up Uzielli's doubts: A Milano facevasi cominciar l'anno ab incarnatione, cioe il 25
+Marzo e a nativitate, cioe il 25 Decembre. Ci sembra probabile che Leonardo dovesse prescegliere lo stile che era in uso a Firenze. (Ricerche, p. 84, note.)
 
 1467. 5. See No. 1465, 2.
 ****Above must belong to previous page's footnotes***
 
- The first decade, [5] 'On the preservation of health', The third decade, [6] Ciecho d'Ascoli, The fourth decade, [7] Albertus Magnus, Guido, [8] New treatise on rhetorics, Piero Crescentio, [9] Cibaldone, 'Quadriregio', [10] AEsop,
+ The first decade, [5] 'On the preservation of health',
+The third decade, [6] Ciecho d'Ascoli,
+The fourth decade, [7] Albertus Magnus,
+Guido, [8] New treatise on rhetorics,
+Piero Crescentio, [9] Cibaldone,
+'Quadriregio', [10] AEsop,
 
 *** IGNORE FOOTNOTES FOR THIS PAGE - Project Manager *** Donato, [Footnote 11:
-"_Donatus latine & italice: Impressum Venetiis impensis Johannis Baptistae de Sessa anno_ 1499, _in_-4°*".-- "El Psalterio de David in lingua volgare (da Malermi Venetia nel M.CCCC.LXXVI," in-fol. s. n._ (G. D'A.)]
+"_Donatus latine & italice: Impressum Venetiis impensis
+Johannis Baptistae de Sessa anno_ 1499, _in_-4°*".--
+"El Psalterio de David in lingua volgare (da Malermi
+Venetia nel M.CCCC.LXXVI," in-fol. s. n._ (G. D'A.)]
 Psalms,
 
 Justinus, [Footnote 12:
-Compare No. 1210, 48.--_La versione di Girolamo Squarzafico: "Il libro di Justino posto diligentemente in materna lingua. Venetia ale spesse (sic) di Johane de Colonia & Johane Gheretze_ ... l477," _in-fol._--"_Marsilii Ficini, Theologia platonica, sive de animarum immortalitate, Florentine, per Ant. Misconimum_ 1482," _in-fol., ovvero qualche versione italiana di questo stesso libro, ms._ (G. D'A.)] 'On the immortality of the soul,
+Compare No. 1210, 48.--_La versione di Girolamo
+Squarzafico: "Il libro di Justino posto diligentemente in materna lingua. Venetia ale spesse (sic) di Johane de Colonia & Johane Gheretze_ ... l477," _in-fol._--"_Marsilii Ficini, Theologia platonica, sive de animarum immortalitate, Florentine, per Ant. Misconimum_ 1482," _in-fol., ovvero qualche versione italiana di questo stesso libro, ms._ (G. D'A.)] 'On the immortality of the soul,
 
 Guido [Footnote 13:
-_Forse "la Historia Trojana Guidonis" od il "manipulus" di "Guido da Monterocherii" ma piu probabilmente "Guido d'Arezzo" il di cui libro: "Micrologus, seu disciplina artis musicae" poteva da Leonardo aversi ms.; di questi ne esistono in molto biblioteche, e fu poi impresso nel 1784 dal Gerbert._
+_Forse "la Historia Trojana Guidonis" od il "manipulus" di "Guido da Monterocherii" ma piu probabilmente
+"Guido d'Arezzo" il di cui libro: "Micrologus, seu disciplina artis musicae" poteva da Leonardo aversi ms.; di questi ne esistono in molto biblioteche, e fu poi impresso nel 1784 dal Gerbert._
 
-_Molte sono le edizione dei sonetti di Burchiello Fiorentino, impresse nel secolo XV. La prima e piu rara e recercata: "Incominciano li sonetti, ecc. (per Christoforo Arnaldo)", in_-4°* _senza numeri, richiami o segnature, del_ 1475, _e fors' anche del_ 1472, _secondo Morelli e Dibdin, ecc._ (G. D'A.)]
+_Molte sono le edizione dei sonetti di Burchiello Fiorentino, impresse nel secolo XV. La prima e piu rara e recercata: "Incominciano li sonetti, ecc. (per Christoforo
+Arnaldo)", in_-4°* _senza numeri, richiami o segnature, del_ 1475, _e fors' anche del_ 1472, _secondo Morelli e Dibdin, ecc._ (G. D'A.)]
 Burchiello,
 
 'Doctrinale' [Footnote 14:
 _Versione italiana det "Doctrinal de Sapience" di Guy de Roy, e foris'anche l'originale in lingua francese.--_
 
-_Di Pulci Luigi, benche nell' edizione:_ "_Florentiae_ 1479" _in_-4°* si dica: "Il Driadeo composto in rima octava per Lucio Pulcro" Altre ediz, del secolo XV, "Florentie Miscomini_ 1481, _in_-40*, _Firenze, apud S. Jacob, de Ripoli,_ 1483," _in_-4°* _e "Antoni de Francesco,_ 1487," _in_-4°* _e Francesco di Jacopo_ 1489,_in_-4°* _ed altre ancora di Venezia e senza alcuna nota ecc._ (G. D'A.)]
+_Di Pulci Luigi, benche nell' edizione:_ "_Florentiae_ 1479" _in_-4°* si dica: "Il Driadeo composto in rima octava per
+Lucio Pulcro" Altre ediz, del secolo XV, "Florentie Miscomini_ 1481, _in_-40*, _Firenze, apud S. Jacob, de Ripoli,_ 1483," _in_-4°* _e "Antoni de Francesco,_ 1487," _in_-4°* _e Francesco di Jacopo_ 1489,_in_-4°* _ed altre ancora di Venezia e senza alcuna nota ecc._ (G. D'A.)]
 Driadeo,
 
 Morgante [Footnote 15:
-_Una delle edizioni del Morgante impresse nel secolo XV, ecc.--_
+_Una delle edizioni del Morgante impresse nel secolo
+XV, ecc.--_
 
-_Quale delle opere di Francesco Petrarca, sarebbe malagevole l'indovinare, ma probabilmente il Canzoniere._ (G. D'A.)]
+_Quale delle opere di Francesco Petrarca, sarebbe malagevole l'indovinare, ma probabilmente il Canzoniere._
+(G. D'A.)]
 Petrarch.
 
 John de Mandeville [Footnote 16:
@@ -13775,27 +14189,41 @@ _Sono i viaggi del cavaliere_ "_Mandeville_" _gentiluomo inglese. Scrisse il suo
 Fu stampato replicatamente nel secolo XV in francese, in inglese ed in italiano * ed in tedesco; del secolo XV ne annoverano forse piu di 27 edizioni, di cui ne conosciamo_ 8 _in francese, quattro in latino, sei in tedesco e molte altre in volgare._ (G. D'A.)]
 
 'On honest recreation' [Footnote 17:
-_Il Platina (Bartolomeo Sacchi) la versione italiana_ "_de la honesta voluptate, & valetudine (& de li obsonnii) Venetia (senza nome di tipografo)_ 1487," _piccolo in_-4°* _gotico._ (G. D'A.)--Compare No. 844, 21.]
+_Il Platina (Bartolomeo Sacchi) la versione italiana_
+"_de la honesta voluptate, & valetudine (& de li obsonnii)
+Venetia (senza nome di tipografo)_ 1487," _piccolo in_-4°* _gotico._ (G. D'A.)--Compare No. 844, 21.]
 
 Manganello, [Footnote 18:
-_Il Manganello: Satira eccessivamente vivace contro le donne ad imitazione della Sesta di Giovenale. Manganello non e soltanto il titolo del libricino, sua ben anche il nome dell'autore ch'era un_ "_milanese_". _Di questo libercolo rarissimo, che sembra impresso a Venezia dallo Zoppino (Nicolo d'Aristotile detto il), senza data, ma dei primissimi anni del secolo XVI, e forse piu antico, come vedremo in appresso, non se ne conoscono fra biblioteche pubbliche e private che due soli esemplari in Europa._ (G. D'A.)]
+_Il Manganello: Satira eccessivamente vivace contro le donne ad imitazione della Sesta di Giovenale. Manganello non e soltanto il titolo del libricino, sua ben anche il nome dell'autore ch'era un_ "_milanese_". _Di questo libercolo rarissimo, che sembra impresso a Venezia dallo
+Zoppino (Nicolo d'Aristotile detto il), senza data, ma dei primissimi anni del secolo XVI, e forse piu antico, come vedremo in appresso, non se ne conoscono fra biblioteche pubbliche e private che due soli esemplari in Europa._
+(G. D'A.)]
 
 The Chronicle of Isidoro, [Footnote 19:
-"_Cronica desidero_", _sembra si deggia leggere piuttosto_ "_cronico disidoro_"_; ed in questo caso s'intenderebbe la_ "_cronica d'Isidoro_" _tanto in voga a quel tempo_ "_Comenza la Cronica di Sancto Isidoro menore con alchune additione cavate del testo & istorie de la Bibia & del libro di Paulo Oroso .... Impresso in Ascoli in casa del reverendo misser Pascale ..... per mano di Guglielmo de Linis de Alamania M.CCCC.LXXVII_" _in_-40* _di_ 157 _ff. E il primo libro impresso ad Ascoli e l'edizione principe di questa cronica in oggi assai rara. Non lo e meno l'edizione di Cividal del Friuli_, 1480, _e quella ben anche di Aquila_, 1482, _sempre in-_40. _Vedasi Panzer, Hain, Brunet e P. Dechamps._ (G. D'A.)]
+"_Cronica desidero_", _sembra si deggia leggere piuttosto_
+"_cronico disidoro_"_; ed in questo caso s'intenderebbe la_
+"_cronica d'Isidoro_" _tanto in voga a quel tempo_ "_Comenza la Cronica di Sancto Isidoro menore con alchune additione cavate del testo & istorie de la Bibia & del libro di Paulo
+Oroso .... Impresso in Ascoli in casa del reverendo misser Pascale ..... per mano di Guglielmo de Linis de Alamania M.CCCC.LXXVII_" _in_-40* _di_ 157 _ff. E il primo libro impresso ad Ascoli e l'edizione principe di questa cronica in oggi assai rara. Non lo e meno l'edizione di Cividal del Friuli_, 1480, _e quella ben anche di
+Aquila_, 1482, _sempre in-_40. _Vedasi Panzer, Hain, Brunet e P. Dechamps._ (G. D'A.)]
 
 The Epistles of Ovid, [Footnote 20:
-"_Le pistole di Ovidio tradotte in prosa. Napoli Sixt. Riessinger_", _in_-40*, _oppure:_ "_Epistole volgarizzate_ 1489," _in_-40* _a due col._ "_impresse ne la cita (sic) di Bressa per pre: Baptista de Farfengo,_" _(in ottave) o:_ "_El libro dele Epistole di Ovidio in rima volgare per messere Dominico de Monticelli toschano. Brescia Farfengo_," _in_-4°* _got. (in rima volgare)_, 1491, _ed anche la versione di Luca Pulci. Firenze, Mischomini_, 1481, _in_-4°*. (G. D'A.) ]
+"_Le pistole di Ovidio tradotte in prosa. Napoli
+Sixt. Riessinger_", _in_-40*, _oppure:_ "_Epistole volgarizzate_ 1489," _in_-40* _a due col._ "_impresse ne la cita (sic) di Bressa per pre: Baptista de Farfengo,_" _(in ottave) o:_ "_El libro dele Epistole di Ovidio in rima volgare per messere Dominico de Monticelli toschano. Brescia Farfengo_," _in_-4°* _got. (in rima volgare)_, 1491, _ed anche la versione di Luca
+Pulci. Firenze, Mischomini_, 1481, _in_-4°*. (G. D'A.) ]
 
 Epistles of Filelfo, [Footnote 21: See l. 4.]
 
-Sphere, [Footnote 22: "_Jo: de Sacrobusto_," _o_ "_Goro Dati_," _o_ "_Tolosano da Colle_" _di cui molteplici edizioni del secolo XV._ (G. D'A.)]
+Sphere, [Footnote 22: "_Jo: de Sacrobusto_," _o_ "_Goro Dati_," _o_ "_Tolosano da
+Colle_" _di cui molteplici edizioni del secolo XV._ (G. D'A.)]
 
 *_nello da Streno,_ 1497, _in_-4°*, _ecc., o piu probabilmente:
-"Aesopi" vita & fabula' latine cum versione italica & allegoriis Fr. Tuppi impressae, Napoli,_ 1483," _in-fol., rara edizione ornata di belle vignette incise in legno. Questo Esopo e anche libro di novelle. Nel Catalogo Cicognara abbiamo una minuta descrizione di questo rarissimo volume._ (G. D'A.) The Jests of Poggio [Footnote 23: _Tre edizioni delle facezie del Poggio abbiamo in lingua italiana della fine del secolo XV, tutte senza data._ "_Facetie de Poggio fiorentino traducte de latino in vulgare ornatissimo,_" _in_-4°*, _segn. a--e in caratteri romani; l'altra:
+"Aesopi" vita & fabula' latine cum versione italica & allegoriis Fr. Tuppi impressae, Napoli,_ 1483," _in-fol., rara edizione ornata di belle vignette incise in legno. Questo
+Esopo e anche libro di novelle. Nel Catalogo Cicognara abbiamo una minuta descrizione di questo rarissimo volume._ (G. D'A.) The Jests of Poggio [Footnote 23: _Tre edizioni delle facezie del Poggio abbiamo in lingua italiana della fine del secolo XV, tutte senza data._
+"_Facetie de Poggio fiorentino traducte de latino in vulgare ornatissimo,_" _in_-4°*, _segn. a--e in caratteri romani; l'altra:
 "_Facetie traducte de latino in vulgare,_" _in_-4°*, _caratteri gotici, ecc._ (G. D'A.)
 ]
 Chiromancy, [Footnote 24:
-*"_Die Kunst Cyromantia etc, in tedesco._ 26 _ff. di testo e figure il tutte eseguito su tavole di legno verso la fine del secolo XV da Giorgio Schapff_". _Dibdin, Heinecken, Sotheby e Chatto ne diedero una lunga descrizione; i primi tre accompagnati da fac-simili. La data_ 1448 _che si legge alla fine del titolo si riferisce al periodo della composizione del testo, non a quello della stampa del volume benche tabellario. Altri molti libri di Chiromanzia si conoscono di quel tempo e sarebbe opera vana il citarli tutti._ (G. D'A.)]
+*"_Die Kunst Cyromantia etc, in tedesco._ 26 _ff. di testo e figure il tutte eseguito su tavole di legno verso la fine del secolo XV da Giorgio Schapff_". _Dibdin, Heinecken,
+Sotheby e Chatto ne diedero una lunga descrizione; i primi tre accompagnati da fac-simili. La data_ 1448 _che si legge alla fine del titolo si riferisce al periodo della composizione del testo, non a quello della stampa del volume benche tabellario. Altri molti libri di Chiromanzia si conoscono di quel tempo e sarebbe opera vana il citarli tutti._ (G. D'A.)]
 
 Formulary of letters, [Footnote 25:
 _Miniatore Bartolomeo._ "_Formulario de epistole vulgare missive e responsive, & altri fiori de ornali parlamenti al principe Hercule d'Esti ecc. composto ecc. Bologna per Ugo di Rugerii,_" _in_-4°*, _del secolo XV, Altra edizione di "Venetia Bernardino di Novara_, 1487" _e _"_Milano per Joanne Angelo Scinzenzeler_ 1500," _in_-4°*. (G. D'A.)
@@ -13807,17 +14235,26 @@ Five books out of this list are noted by Leonardo in another MS. (Tr. 3): _donat
 
 Nonius Marcellus, Festus Pompeius, Marcus Varro.
 
-[Footnote: Nonius Marcellus and Sextus Pompeius Festus were Roman grammarians of about the fourth century A. D. Early publications of the works of Marcellus are: _De proprietate sermonis, Romae_ (about 1470), and 1471 (place of publication unknown). _Compendiosa doctrina, ad filium, de proprietate sermonum._ Venice,
+[Footnote: Nonius Marcellus and Sextus Pompeius Festus were Roman grammarians of about the fourth century
+A. D. Early publications of the works of Marcellus are: _De proprietate sermonis, Romae_ (about 1470), and 1471 (place of publication unknown). _Compendiosa doctrina, ad filium, de proprietate sermonum._ Venice,
 1476. BRUNET, _Manuel du libraire_ (IV, p. 97)
-notes: _Le texte de cet ancien grammairien a ete reimprime plusieurs fois a la fin du XVe siecle, avec ceux de Pomponius Festus et de Terentius Varro. La plus ancienne edition qui reunisse ces trois auteurs est celle de Parme_, 1480 ... _Celles de Venise_, 1483, 1490, 1498, _et de Milan_, 1500, _toutes in-fol,, ont peli de valeur._]
+notes: _Le texte de cet ancien grammairien a ete reimprime plusieurs fois a la fin du XVe siecle, avec ceux de Pomponius
+Festus et de Terentius Varro. La plus ancienne edition qui reunisse ces trois auteurs est celle de Parme_, 1480 ... _Celles de Venise_, 1483, 1490, 1498, _et de
+Milan_, 1500, _toutes in-fol,, ont peli de valeur._]
 
 1471.
 
-Map of Elephanta in India which Antonello Merciaio has from maestro Maffeo;--there for seven years the earth rises and for seven years it sinks;--Enquire at the stationers about Vitruvius.
+Map of Elephanta in India which Antonello
+Merciaio has from maestro Maffeo;--there for seven years the earth rises and for seven years it sinks;--Enquire at the stationers about Vitruvius.
 
 1472.
 
-See 'On Ships' Messer Battista, and Frontinus 'On Acqueducts' [Footnote 2: 2. _Vitruvius de Arch., et Frontinus de Aquedoctibus._ Florence, l5l3.--This is the earliest edition of Frontinus.--The note referring to this author thus suggests a solution of the problem of the date of the Leicester Manuscript.].
+See 'On Ships' Messer Battista, and Frontinus
+'On Acqueducts' [Footnote 2: 2. _Vitruvius de Arch., et Frontinus de Aquedoctibus._
+Florence, l5l3.--This is the earliest edition of
+Frontinus.--The note referring to this author thus
+suggests a solution of the problem of the date of
+the Leicester Manuscript.].
 
 [Footnote: Compare No. 1113, 25.]
 
@@ -13831,12 +14268,14 @@ The Archimedes belonging to the Bishop of Padua.
 
 1475-
 
-Archimedes gave the quadrature of a polygonal figure, but not of the circle. Hence Archimedes never squared any figure with curved sides. He squared the circle minus the smallest portion that the intellect can conceive, that is the smallest point visible.
+Archimedes gave the quadrature of a polygonal figure, but not of the circle. Hence
+Archimedes never squared any figure with curved sides. He squared the circle minus the smallest portion that the intellect can conceive, that is the smallest point visible.
 
 1476.
 
 If any man could have discovered the utmost powers of the cannon, in all its various forms and have given such a secret to the Romans, with what rapidity would they have conquered every country and have vanquished every army, and what reward could have been great enough for such a service!
-Archimedes indeed, although he had greatly damaged the Romans in the siege of Syracuse, nevertheless did not fail of being offered great rewards from these very Romans; and when Syracuse was taken, diligent search was made for Archimedes; and he being found dead greater lamentation was made for him by the Senate and people of Rome than if they had lost all their army; and they did not fail to honour him with burial and with a statue. At their head was Marcus Marcellus. And after the second destruction of Syracuse, the sepulchre of Archimedes was found again by Cato[25], in the ruins of a temple. So Cato had the temple restored and the sepulchre he so highly honoured....
+Archimedes indeed, although he had greatly damaged the Romans in the siege of Syracuse, nevertheless did not fail of being offered great rewards from these very Romans; and when Syracuse was taken, diligent search was made for Archimedes; and he being found dead greater lamentation was made for him by the Senate and people of Rome than if they had lost all their army; and they did not fail to honour him with burial and with a statue. At their head was Marcus
+Marcellus. And after the second destruction of Syracuse, the sepulchre of Archimedes was found again by Cato[25], in the ruins of a temple. So Cato had the temple restored and the sepulchre he so highly honoured....
 Whence it is written that Cato said that he was not so proud of any thing he had done as of having paid such honour to Archimedes.
 
 1474. See No. 1421, 1. 3, 6 and Vol. I, No. 343.
@@ -13854,7 +14293,8 @@ tronito e una macchina di fino rame, invenzlon d* Archimede (see 'Saggiol, p. 20
 
 1477.
 
-Aristotle, Book 3 of the Physics, and Albertus Magnus, and Thomas Aquinas and the others on the rebound of bodies, in the 7th on Physics, on heaven and earth.
+Aristotle, Book 3 of the Physics, and
+Albertus Magnus, and Thomas Aquinas and the others on the rebound of bodies, in the 7th on Physics, on heaven and earth.
 
 M. 62a]
 
@@ -13881,7 +14321,8 @@ K.2 3b]
 On the increase of the Nile, a small book by Aristotle.
 [Footnote: _De inundatione Nili_, is quoted here and by others as a work of Aristotle. The Greek original is lost, but a Latin version of the beginning exists (Arist. Opp. IV p. 213 ed. Did. Par.).
 
-In his quotations from Aristotle Leonardo possibly refers to one of the following editions: _Aristotelis libri IV de coelo et mundo; de anima libri III; libri VIII physicorum; libri de generatione et corruptione; de sensu et sensato... omnia latine, interprete Averroe, Venetiis 1483_ (first Latin edition). There is also a separate edition of _Liber de coelo et mundo_, dated 1473.]
+In his quotations from Aristotle Leonardo possibly refers to one of the following editions: _Aristotelis libri IV de coelo et mundo; de anima libri III; libri VIII physicorum; libri de generatione et corruptione; de sensu et sensato... omnia latine, interprete Averroe, Venetiis 1483_
+(first Latin edition). There is also a separate edition of _Liber de coelo et mundo_, dated 1473.]
 
 W.A. IV.151b]
 
@@ -13908,7 +14349,10 @@ C.A. 139b; 419b]
 1485.
 
 Cleomedes the philosopher.
-[Footnote: Cleomede. A Greek mathematician of the IVth century B. C. We have a Cyclic theory of Meteorica by him. His works were not published before Leonardo's death.]
+[Footnote: Cleomede. A Greek mathematician of the
+IVth century B. C. We have a Cyclic theory of
+Meteorica by him. His works were not published before
+Leonardo's death.]
 
 Tr. 4]
 
@@ -13919,7 +14363,8 @@ CORNELIUS CELSUS.
 The highest good is wisdom, the chief evil is suffering in the body. Because, as we are composed of two things, that is soul and body, of which the first is the better, the body is the inferior; wisdom belongs to the better part, and the chief evil belongs to the worse part and is the worst of all.
 As the best thing of all in the soul is wisdom, so the worst in the body is suffering. Therefore just as bodily pain is the chief evil, wisdom is the chief good of the soul, that is with the wise man; and nothing else can be compared with it.
 [Footnote: Aulus Cornelius Celsus, a Roman physician, known as the Roman Hippocrates, probably contemporary with Augustus. Only his eight Books 'De Medicina", are preserved. The earliest editions are:
-Cornelius Celsus, de medicina libr. VIII., Milan 1481 Venice 1493 and 1497.]
+Cornelius Celsus, de medicina libr. VIII., Milan 1481
+Venice 1493 and 1497.]
 
 Tr. 57]
 
@@ -13961,7 +14406,8 @@ Hippocrates says that the origin of men's sperm derives from the brain, and from
 
 1492.
 
-Lucretius in his third [book] 'De Rerum Natura'. The hands, nails and teeth were (165) the weapons of ancient man.
+Lucretius in his third [book] 'De Rerum
+Natura'. The hands, nails and teeth were (165) the weapons of ancient man.
 
 They also use for a standard a bunch of grass tied to a pole (167).
 [Footnote: Lucretius, de rerum natura libri VI were printed first about 1473, at Verona in 1486, at Brescia in 1495, at Venice in 1500 and in 1515, and at Florence in 1515. The numbers 165 and 167 noted by Leonardo at the end of the two passages seem to indicate pages, but if so, none of the editions just mentioned can here be meant, nor do these numbers refer to the verses in the poems of Lucretius.]
@@ -13985,7 +14431,9 @@ Mundini praestantissimorum doctorum almi studit ticiensis (sic) cura diligentiss
 "Bononiae Johan. de Noerdlingen, 1482," in-fol.; "Padova
 
 per Mattheum Cerdonis de Vuindischgretz, 1484," in-40;
-"Lipsia, 1493," in-40; "Venezia, 1494," in-40 e ivi "1498," con fig. Queste figure per altro non sono, come si e preteso, le prime che fossero introdotte in un trattato di Notamia. Nel 'fasciculus Medicinae' di Giovanni Ketham, che riproduce F'Anatomia' del Mundinus, impresso pure a Venezia da J. e G. de Gregoriis, 1491, in-fol., contengosi intagli in legno (si vogliono disegnati non gia incisi da Andrea Mantegna) di grande dimensione, e che furono piu volte riprodotti negli anni successivi. Quest' edizione del "fasciculus" del 1491, sta fra nostri libri e potrebbe benissimo essere il volume d'Anatomia notato da Leonardo.
+"Lipsia, 1493," in-40; "Venezia, 1494," in-40 e ivi
+"1498," con fig. Queste figure per altro non sono, come si e preteso, le prime che fossero introdotte in un trattato di Notamia. Nel 'fasciculus Medicinae' di Giovanni Ketham, che riproduce F'Anatomia' del Mundinus, impresso pure a
+Venezia da J. e G. de Gregoriis, 1491, in-fol., contengosi intagli in legno (si vogliono disegnati non gia incisi da Andrea Mantegna) di grande dimensione, e che furono piu volte riprodotti negli anni successivi. Quest' edizione del "fasciculus" del 1491, sta fra nostri libri e potrebbe benissimo essere il volume d'Anatomia notato da Leonardo.
 (G. D'A.)]
 
 G. 8a]
@@ -14007,7 +14455,8 @@ The catapult, as we are told by Nonius and Pliny, is a machine devised by those 
 
 1498.
 
-I have found in a history of the Spaniards that in their wars with the English Archimedes of Syracuse who at that time was living at the court of Ecliderides, King of the Cirodastri. And in maritime warfare he ordered that the ships should have tall masts, and that on their tops there should be a spar fixed [Footnote 6: Compare No. 1115.] of 40 feet long and one third of a foot thick. At one end of this was a small grappling iron and at the other a counterpoise; and there was also attached 12 feet of chain; and, at the end of this chain, as much rope as would reach from the chain to the base of the top, where it was fixed with a small rope; from this base it ran down to the bottom of the mast where a very strong spar was attached and to this was fastened the end of the rope. But to go on to the use of his machine; I say that below this grappling iron was a fire [Footnote 14: Compare No. 1128.] which, with tremendous noise, threw down its rays and a shower of burning pitch; which, pouring down on the [enemy's] top, compelled the men who were in it to abandon the top to which the grappling-iron had clung. This was hooked on to the edges of the top and then suddenly the cord attached at the base of the top to support the cord which went from the grappling iron, was cut, giving way and drawing in the enemy's ship; and if the anchor--was cast ...
+I have found in a history of the Spaniards that in their wars with the English Archimedes of Syracuse who at that time was living at the court of Ecliderides, King of the
+Cirodastri. And in maritime warfare he ordered that the ships should have tall masts, and that on their tops there should be a spar fixed [Footnote 6: Compare No. 1115.] of 40 feet long and one third of a foot thick. At one end of this was a small grappling iron and at the other a counterpoise; and there was also attached 12 feet of chain; and, at the end of this chain, as much rope as would reach from the chain to the base of the top, where it was fixed with a small rope; from this base it ran down to the bottom of the mast where a very strong spar was attached and to this was fastened the end of the rope. But to go on to the use of his machine; I say that below this grappling iron was a fire [Footnote 14: Compare No. 1128.] which, with tremendous noise, threw down its rays and a shower of burning pitch; which, pouring down on the [enemy's] top, compelled the men who were in it to abandon the top to which the grappling-iron had clung. This was hooked on to the edges of the top and then suddenly the cord attached at the base of the top to support the cord which went from the grappling iron, was cut, giving way and drawing in the enemy's ship; and if the anchor--was cast ...
 [Footnote: Archimedes never visited Spain, and the names here mentioned cannot be explained. Leonardo seems to quote here from a book, perhaps by some questionable mediaeval writer. Prof. C. Justi writes to me from Madrid, that Spanish savants have no knowledge of the sources from which this story may have been derived.] Leic. 14b
 
 1499.
@@ -14026,7 +14475,8 @@ K.3 29b]
 
 1501.
 
-Messer Vincenzio Aliprando, who lives near the Inn of the Bear, has Giacomo Andrea's Vitruvius.
+Messer Vincenzio Aliprando, who lives near the Inn of the Bear, has Giacomo
+Andrea's Vitruvius.
 
 L. 53b]
 
@@ -14045,7 +14495,8 @@ of double the diameter cannot be moved by double the exertion, because the super
 
 1504.
 
-OF SQUARING THE CIRCLE, AND WHO IT WAS THAT FIRST DISCOVERED IT BY ACCIDENT.
+OF SQUARING THE CIRCLE, AND WHO IT WAS
+THAT FIRST DISCOVERED IT BY ACCIDENT.
 
 Vitruvius, measuring miles by means of the repeated revolutions of the wheels which move vehicles, extended over many Stadia the lines of the circumferences of the circles of these wheels. He became aware of them by the animals that moved the vehicles. But he did not discern that this was a means of finding a square equal to a circle. This was first done by Archimedes of Syracuse, who by multiplying the second diameter of a circle by half its circumference produced a rectangular quadrilateral equal figure to the circle.
 [Footnote: Vitruvius, see also Nos. 1113 and 343.
@@ -14058,17 +14509,23 @@ Virgil says that a blank shield is devoid of merit because among the people of A
 
 1506.
 
-In Vitolone there are 805 conclusions [problems] in perspective.
-[Footnote: _(Witelo, Vitellion, Vitellon) Vitellione. *E da vedersi su questo ottico prospettico del secolo XIII Luca Pacioli, Paolo Lomazzo, Leonardo da Vinci, ecc. e fra i moderni il Graesse, il Libri, il Brunet, e le Memorie pubblicate dal principe Boncompagni, e 'Sur l' orthographe du nom et sur la patrie de Witelo (Vitellion) note de Maximilien Curtze, professeur *a Thorn', ove sono descritti i molti codici esistenti nelle biblioteche d' Europa. Bernardino Baldi nelle sue 'Vite de'matematici', manoscritto presso il principe Boncompagni, ha una biografia del Vitellione.
+In Vitolone there are 805 conclusions
+[problems] in perspective.
+[Footnote: _(Witelo, Vitellion, Vitellon) Vitellione. *E da vedersi su questo ottico prospettico del secolo XIII Luca
+Pacioli, Paolo Lomazzo, Leonardo da Vinci, ecc. e fra i moderni il Graesse, il Libri, il Brunet, e le Memorie pubblicate dal principe Boncompagni, e 'Sur l' orthographe du nom et sur la patrie de Witelo (Vitellion) note de
+Maximilien Curtze, professeur *a Thorn', ove sono descritti i molti codici esistenti nelle biblioteche d' Europa. Bernardino Baldi nelle sue 'Vite de'matematici', manoscritto presso il principe Boncompagni, ha una biografia del Vitellione.
 Questo scritto del Baldi reca la data 25 agosto 1588.
-Discorsero poi di lui Federigo Risnerio e Giovanni di Monteregio nella prefazione dell' Alfagrano, Giovanni Boteone, Girolamo Cardano, 'De subtilitate', che nota gli errori di Vitellione. Visse, secondo il Baldi, intorno all' anno 1269, ma secondo il Reinoldo fioriva nel 1299, avendo dedicata la sua opera ad un frate Guglielmo di Monteca, che visse di que' tempi.
+Discorsero poi di lui Federigo Risnerio e Giovanni di Monteregio nella prefazione dell' Alfagrano, Giovanni Boteone,
+Girolamo Cardano, 'De subtilitate', che nota gli errori di
+Vitellione. Visse, secondo il Baldi, intorno all' anno 1269, ma secondo il Reinoldo fioriva nel 1299, avendo dedicata la sua opera ad un frate Guglielmo di Monteca, che visse di que' tempi.
 
 Intorno ad un manoscritto dell' ottica di Vitellione, citato da Luca Pacioli v' ha un secondo esemplare del Kurlz, con aggiunte del principe Boncompagni, e le illustrazioni del cav. Enrico Narducci. Nel 'Catalogo di manoscritti' posseduti da D. Baldassare de' principi Boncompagni, compilato da esso Narducci, Roma, 1862, sotto al n. 358, troviamo citato: Vitellio, 'Perspectiva', manoscritto del secolo XIV. La 'Prospettiva di Vitelleone' (sic) Thuringo-poloni *e citata due volte da Paolo Lomazzo nel Trattato dell' arte della pittura. Vitellio o Vitello o Witelo. Il suo libro fu impresso in foglio a Norimberga nel 1535; la secondo edizione *e del 1551, sempre di Norimberga, ed una terza di Basilea, 1572._ (See _Indagini Storiche ... sulla Libreria--Visconteo--Sforzesca del Castello di Pavia ... per cura di G. D'A., Milano 1879. P. I. Appendice p. 113. 114).]
 
 1507.
 
 Vitolone, at Saint Mark's.
-[Footnote: _Altro codice di cotesta 'Prospettiva' del Vitolone troviamo notato nel 'Canone bibliographico di Nicol*o V', conservato alla, Magliabecchiana, in copia dell' originale verosimilmente inviato dal Parentucelli a Cosimo de' Medici (Magliab. cod. segn. 1 VII, 30 carte da 193 a 198).
+[Footnote: _Altro codice di cotesta 'Prospettiva' del Vitolone troviamo notato nel 'Canone bibliographico di Nicol*o V', conservato alla, Magliabecchiana, in copia dell' originale verosimilmente inviato dal Parentucelli a Cosimo de' Medici
+(Magliab. cod. segn. 1 VII, 30 carte da 193 a 198).
 Proviene dal Convento di San Marco e lo aveva trascritto frate Leonardo Scruberti fiorentino, dell' ordine dei predicatori che fu anche bibliotecario della Medicea pubblica in San Marco_ (See _Indagini Storiche ... per cura di G. D'A. Parte I, p. 97).] K.2 12b}
 
 1508.
@@ -14086,7 +14543,8 @@ and accounts
 1509.
 
 On the 28th day of April I received from the Marchesino 103 lire and 12 dinari.
-[Footnote: Instead of the indication of the year there is a blank space after d'aprile.--Marchesino Stange was one of Lodovico il Moro's officials.--Campare No. 1388.]
+[Footnote: Instead of the indication of the year there is a blank space after d'aprile.--Marchesino Stange was one of Lodovico il Moro's officials.--Campare
+No. 1388.]
 
 Ash. I. Ia]
 
@@ -14139,7 +14597,8 @@ The philosophers 10 lire
 
 the pilasters, one ounce of blue 10 soldi
 
-for gold 15 soldi Total 2 and 1/2 lire.
+for gold 15 soldi
+Total 2 and 1/2 lire.
 
 1515.
 
@@ -14162,7 +14621,8 @@ How large is the hall?
 How large is the garland?
 30 ducats.
 
-On the 29th day of January, 1494 cloth for hose lire 4 S 3 lining S 16 making S 8 to Salai S 3 a jasper ring S 13 a sparkling stone S 11 to Caterina S 10 to Caterina S 10 H.2 33a]
+On the 29th day of January, 1494 cloth for hose lire 4 S 3 lining S 16 making S 8 to Salai S 3 a jasper ring S 13 a sparkling stone S 11 to Caterina S 10 to Caterina S 10
+ H.2 33a]
 
 1518.
 
@@ -14182,7 +14642,8 @@ Parsley   10 parts
 mint       1 part
 thyme      1 part
 Vinegar ... and a little salt two pieces of canvas for Salai.
-[Footnote: This note, of about the year 1494, is the earliest mention of Salai, and the last is of the year 1513 (see No. 1465, 3). From the various notes in the MSS. he seems to have been Leonardo's assistant and keeper only, and scarcely himself a painter. At any rate no signed or otherwise authenticated picture by him is known to exist. Vasari speaks somewhat doubtfully on this point.]
+[Footnote: This note, of about the year 1494, is the earliest mention of Salai, and the last is of the year
+1513 (see No. 1465, 3). From the various notes in the MSS. he seems to have been Leonardo's assistant and keeper only, and scarcely himself a painter. At any rate no signed or otherwise authenticated picture by him is known to exist. Vasari speaks somewhat doubtfully on this point.]
 
 S.K.M. II.I o"]
 
@@ -14190,7 +14651,8 @@ S.K.M. II.I o"]
 
 On Tuesday I bought wine for morning [drinking];
 on Friday the 4th day of September the same.
-[Footnote: This note enables us to fix the date of the Manuscript, in which it is to be found. In 1495 the 4th of September fell on a Friday; the contents of the Manuscript do not permit us to assign it to a much earlier or later date (Compare No. 1522, and Note).]
+[Footnote: This note enables us to fix the date of the
+Manuscript, in which it is to be found. In 1495 the 4th of September fell on a Friday; the contents of the Manuscript do not permit us to assign it to a much earlier or later date (Compare No. 1522, and Note).]
 
 S.K.M. II.I 94b]
 
@@ -14223,7 +14685,8 @@ Sugar and candles                 __ 12 S
  1523.
 
 Salai's cloak, the 4th of April 1497.
-4 braccia of silver cloth l. 15 S 4 green velvet to trim it l. 9 S -- binding l.-- S 9 loops l.-- S 12 the making l. 1 S 5 binding for the front l.-- S 5 stitching _________ here are 13 grossoni of his l. 26 S 5 Salai stole the soldi.
+4 braccia of silver cloth l. 15 S 4 green velvet to trim it l. 9 S -- binding l.-- S 9 loops l.-- S 12 the making l. 1 S 5 binding for the front l.-- S 5 stitching _________ here are 13 grossoni of his l. 26 S 5
+Salai stole the soldi.
 
 1524.
 
@@ -14231,18 +14694,27 @@ On Monday I bought 4 braccia of cloth lire 13 S 14 1/2 on the 17th of, October 1
 
 1525.
 
-Memorandum. That on the 8th day of April 1503, I, Leonardo da Vinci, lent to Vante, miniature painter 4 gold ducats, in gold. Salai carried them to him and gave them into his own hand, and he said he would repay within the space of 40 days.
+Memorandum. That on the 8th day of
+April 1503, I, Leonardo da Vinci, lent to
+Vante, miniature painter 4 gold ducats, in gold. Salai carried them to him and gave them into his own hand, and he said he would repay within the space of 40 days.
 
 Memorandum. That on the same day I paid to Salai 3 gold ducats which he said he wanted for a pair of rose-coloured hose with their trimming; and there remain 9 ducats due to him-excepting that he owes me 20 ducats, that is 17 I lent him at Milan, and 3 at Venice.
 
 Memorandum. That I gave Salai 21 braccia of cloth to make a shirt, at io soldi the braccio, which I gave him on the 20th day of April 1503.
 
-[Footnote: With regard to Vante or Attavante, the miniature painter (not Nanni as I formerly deciphered this name, which is difficult to read; see _Zeitschrift fur Bild. Kunst_, 1879, p. 155), and Vasari, Lives of Frate Giovanni da Fiesole, of Bartolommeo della Gatta, and of Gherardo, _miniatore._ He, like Leonardo, was one of the committee of artists who, in 1503, considered the erection and placing of Michel Angelo's David.
-The date of his death is not known; he was of the same age as Leonardo. Further details will be found in '_Notizie di Attavante miniatore, e di alcuni suoi lavori_' (Milanese's ed. of Vasari, III, 231-235).]
+[Footnote: With regard to Vante or Attavante, the miniature painter (not Nanni as I formerly deciphered this name, which is difficult to read; see _Zeitschrift fur Bild. Kunst_, 1879, p. 155), and Vasari, Lives of Frate
+Giovanni da Fiesole, of Bartolommeo della Gatta, and of Gherardo, _miniatore._ He, like Leonardo, was one of the committee of artists who, in 1503, considered the erection and placing of Michel Angelo's David.
+The date of his death is not known; he was of the same age as Leonardo. Further details will be found in '_Notizie di Attavante miniatore, e di alcuni suoi lavori_'
+(Milanese's ed. of Vasari, III, 231-235).]
 
 1526.
 
-On the morning of San Peter's day, June 29th, 1504, I took io ducats, of which I gave one to Tommaso my servant to spend. On Monday morning 1 florin to Salai to spend on the house.
+On the morning of San Peter's day,
+June 29th, 1504, I took io ducats, of which
+I gave one to Tommaso my servant to
+spend.
+ On Monday morning 1 florin to Salai to
+spend on the house.
 
 On Thursday I took 1 florin for my own spending.
 
@@ -14256,7 +14728,8 @@ Thursday to Salai i florin less 10 soldi.
 
 For a jerkin, 1 florin.
 
-For a jerkin And a cap 2 florins.
+For a jerkin
+And a cap 2 florins.
 
 To the hosier, 1 florin.
 
@@ -14264,7 +14737,8 @@ To Salai, 1 florin.
 
 Friday morning, the 19th of July, 1 florin, less 6 soldi. I have 7 fl. left, and 22 in the box.
 
-Tuesday, the 23th day of July, 1 florin to Tommaso.
+Tuesday, the 23th day of July, 1 florin to
+Tommaso.
 
 Monday morning, to Tommaso 1 florin.
 
@@ -14280,11 +14754,13 @@ Friday, the pth day of August 1504, I took 10 ducats out of the box.
 
 1504.
 On the 9th day of August, 1504, I took 10 florins in gold[*2] .... [*3] on Friday the 9th day of August fifteen grossoni that is fl. 5 S 5 .... given to me 1 florin in gold on the l2th day of August [*4] ..... on the 14th of August, 32 grossoni to Tommaso. On the l8th of the same 5 grossoni to Salai.
-On the 8th of September 6 grossoni to the workman to spend; that is on the day of our Lady's birth. On the 16th day of September I gave 4 grossoni to Tommaso: on a Sunday.
+On the 8th of September 6 grossoni to the workman to spend; that is on the day of our Lady's birth. On the 16th day of September
+I gave 4 grossoni to Tommaso: on a Sunday.
 
 [Footnote: In the original, the passage given as No. 1463 is written between lines 2 and 3 of this text, and it is possible that the entries in lines 3 and 4 refer to the payments of Jacopo Tedesco, who is there mentioned. The first words of these lines are very illegible.
 
-*7. _Al fattore._ Il Fattore, was, as is well known, the nick-name of Giovanni Franceso Penni, born in Florence in 1486, and subsequently a pupil of Raphael's.
+*7. _Al fattore._ Il Fattore, was, as is well known, the nick-name of Giovanni Franceso Penni, born in
+Florence in 1486, and subsequently a pupil of Raphael's.
 According to Vasari he was known by it even as a boy. Whether he is spoken of in this passage, or whether the word Fattore should be translated literally, I will not undertake to decide. The latter seems to me more probably right. Section Title: Inventories and accounts.
 
 1528.
@@ -14298,7 +14774,8 @@ Memorandum of the money I have had from the King as my salary from July 1508 til
 
 1530.
 
-Saturday the 2nd day of March I had from Santa Maria Novella 5 gold ducats, leaving
+Saturday the 2nd day of March I had from
+Santa Maria Novella 5 gold ducats, leaving
 450. Of these I gave 2 the same day to
 Salai, who had lent them to me.
 [Footnote: See _'Conto corrente di Leonardo da Vinci con lo Spedale di S. Maria Nuova' [1500 a 1507, 1513--1520]_ published by G. UZIELLI, _Ricerche intorno a Leonardo da Vinci, Firenze,_ 1872, pp. 164, 165, 218 and 219.
@@ -14315,7 +14792,8 @@ To Salai 4 grossoni, and for one braccio of velvet, 5 lire, and 1/2; viz. 10 sol
 
 1533.
 
-I gave to Salai 93 lire 6 soldi, of which I have had 67 lire and there remain 26 lire 6 soldi.
+I gave to Salai 93 lire 6 soldi, of which
+I have had 67 lire and there remain 26 lire 6 soldi.
  1534.
 
 To Salai S 42
@@ -14332,7 +14810,8 @@ a sword and knife S 21
 
 to the barber S 11
 
-to Paolo for a.... S 20 For having his fortune told S 6
+to Paolo for a.... S 20
+For having his fortune told S 6
 
 1535.
 
@@ -14432,7 +14911,8 @@ glasses 1
 
 fuel 3 6
 
-a lock 1 Section title: Miscellaneous Notes.
+a lock 1
+ Section title: Miscellaneous Notes.
 
 1543.
 
@@ -14492,21 +14972,25 @@ vegetables   S  8
 
 Ash.I. 18b]
 
-Notes by unknown persons among the MSS.
+Notes by unknown persons among the
+MSS.
 (1546--1565).
 
 1546.
 
 Miseracione divina sacro sancte Romane ecclesie tituli n cardinalis 2wulgariter nuncupatus venerabili religioso fratri Johanni Mair d'Nustorf 3ordinis praedicatorum provintie teutonie (?) conventus Wiennensis capellano 4 nostro commensali salutem in dno sempiternam Religione zelus rite ac in [ferite?] 5honestas aliarumque laudabilium probitatis et virtutum merita quibus apud nos fide 6digno commendationis testimonio Magistri videlicet ordinis felicis recordacionis Leonardi de 7Mansuetis de Perusio sigillo suo ... us dans tibi ad ... opera virtutum comen(salem)? 8 locum et tempus success(ores) cujus similiter officium ministratus qui praedecessoris sui donum (?) 9confirmavit et de novo dedit aliorumque plurima [laudatis] qui opera tua laudant 10nos inducunt ut tibi (?) reddamus ad gratiam liberalem hinc est quod nos cupientes.
-[Footnote: The meaning of this document, which is very difficult to decipher, and is written in unintelligible Latin, is, that Leonardo di Mansuetis recommends the Rev. Mair of Nusdorf, chaplain at Vienna, to some third person; and says also that something, which had to be proved, has been proved. The rest of the passages on the same leaf are undoubtedly in Leonardo's hand. (Nos. 483, 661, 519, 578, 392, 582, 887 and 894.)]
+[Footnote: The meaning of this document, which is very difficult to decipher, and is written in unintelligible
+Latin, is, that Leonardo di Mansuetis recommends the Rev. Mair of Nusdorf, chaplain at Vienna, to some third person; and says also that something, which had to be proved, has been proved. The rest of the passages on the same leaf are undoubtedly in Leonardo's hand. (Nos. 483, 661, 519, 578, 392, 582, 887 and 894.)]
 
 W. XIIb]
 
 1547.
 
-Johannes Antonius di Johannes Ambrosius de Bolate. He who lets time pass and does not grow in virtue, the more I think of it the more I grieve. No man has it in him to be virtuous who will give up honour for gain. Good fortune is valueless to him who knows not toil. The man becomes happy who follows Christ. There is no perfect gift without great suffering. Our glories and our triumphs pass away. Foul lust, and dreams, and luxury, and sloth have banished every virtue from the world; so that our Nature, wandering and perplexed, has almost lost the old and better track. Henceforth it were well to rouse thyself from sleep. The master said that lying in down will not bring thee to Fame; nor staying beneath the quilts.
+Johannes Antonius di Johannes Ambrosius de Bolate. He who lets time pass and does not grow in virtue, the more I think of it the more I grieve. No man has it in him to be virtuous who will give up honour for gain. Good fortune is valueless to him who knows not toil. The man becomes happy who follows Christ. There is no perfect gift without great suffering. Our glories and our triumphs pass away. Foul lust, and dreams, and luxury, and sloth have banished every virtue from the world; so that our
+Nature, wandering and perplexed, has almost lost the old and better track. Henceforth it were well to rouse thyself from sleep. The master said that lying in down will not bring thee to Fame; nor staying beneath the quilts.
 He who, without Fame, burns his life to waste, leaves no more vestige of himself on earth than wind-blown smoke, or the foam upon the sea.
-[Footnote: From the last sentence we may infer that this text is by the hand of a pupil of Leonardo's.-- On the same sheet are the notes Nos.1175 and 715 in Leonardo's own handwriting.] Section Title: Miscellaneous notes.
+[Footnote: From the last sentence we may infer that this text is by the hand of a pupil of Leonardo's.--
+On the same sheet are the notes Nos.1175 and 715 in Leonardo's own handwriting.] Section Title: Miscellaneous notes.
 
 1548.
 
@@ -14584,7 +15068,8 @@ Apostoli.
 
 1553.
 
-Having become anxious.......... Bernardo di Simone, Silvestro di Stefano, Bernardo di Jacopo, Francesco di Matteo Bonciani, Antonio di Giovanni Ruberti, Antonio da Pistoia.... Antonio; He who has time and waits for time, will lose his friends and his money.
+Having become anxious.......... Bernardo di Simone, Silvestro di Stefano, Bernardo di Jacopo, Francesco di Matteo Bonciani,
+Antonio di Giovanni Ruberti, Antonio da Pistoia.... Antonio; He who has time and waits for time, will lose his friends and his money.
 
 1554.
 
@@ -14605,7 +15090,8 @@ C.A. 94b; 271b]
 1557.
 
 Either you say Hesperia alone, and it will mean Italy, or you add ultima, and it will mean Spain. Umbria, part of Tuscany.
-[Footnote: AMORETTI, Mem. Stor. XXIV, quotes the first three lines of this letter as by Leonardo. The character of the writing however does not favour this hypothesis, and still less the contents. I should regard it rather a rough draft of a letter by young Melzi. I have not succeeded in deciphering completely the 13 lines of this text. Amoretti reads at the beginning Canonica di Vaprio, but Vaprio seems to me a very doubtful reading.]
+[Footnote: AMORETTI, Mem. Stor. XXIV, quotes the first three lines of this letter as by Leonardo. The character of the writing however does not favour this hypothesis, and still less the contents. I should regard it rather a rough draft of a letter by young
+Melzi. I have not succeeded in deciphering completely the 13 lines of this text. Amoretti reads at the beginning Canonica di Vaprio, but Vaprio seems to me a very doubtful reading.]
 [Footnote: The notes in Greek, Nos. 1557, 1558 and 1562 stand in close connection with each other, but the meaning of some words is very doubtful, and a translation is thus rendered impossible.]
 
 C.A. 121b; 376b]
@@ -14613,14 +15099,17 @@ C.A. 121b; 376b]
 1558.
 
 **IlavTcov avTKX[AcpXt(uv Suo soostai smataupovTou; 2irptoo[Aiaaai w avepu>uo? 'Ae7]vac ToT?
-Qs.oi<; 8sj(o[j-ai.** [Footnote: The notes in Greek, Nos. 1557, 1558 and 1562 stand in close connection with each other, but the meaning of some words is very doubtful, and a translation is thus rendered impossible.]
+Qs.oi<; 8sj(o[j-ai.**
+[Footnote: The notes in Greek, Nos. 1557, 1558 and 1562 stand in close connection with each other, but the meaning of some words is very doubtful, and a translation is thus rendered impossible.]
 
 C.A.130a; 397a]
 
 1559.
 
 Canonica of ... on the 5th of July 1507;
-my dearly beloved mother, sisters and cousin I herewith inform you that thanks to God I am ... about the sword which I ... bring it to Maso at the piazza ... and I will settle the business of Piero so that ...
+my dearly beloved mother, sisters and cousin
+I herewith inform you that thanks to God
+I am ... about the sword which I ... bring it to Maso at the piazza ... and I will settle the business of Piero so that ...
 
 C.A. 164b; 490b]
 
@@ -14630,7 +15119,8 @@ C.A. 164b; 490b]
     Vincius, ut tribuit cetera  sic animam 
   Noluit ut similis magis haec foret: altera sic est:
     Possidet illius Maurus amans animam.
-[Footnote 1560: These three epigrams on the portrait of Lucrezia Crivelli, a picture by Leonardo which must have been lost at a very early date, seem to have been dedicated to Leonardo by the poet. Leonardo used the reverse of the sheet for notes on geometry.]
+[Footnote 1560: These three epigrams on the portrait of
+Lucrezia Crivelli, a picture by Leonardo which must have been lost at a very early date, seem to have been dedicated to Leonardo by the poet. Leonardo used the reverse of the sheet for notes on geometry.]
 
  [Footnote: The notes in Greek, Nos. 1557, 1558 and 1562 stand in close connection with each other, but the meaning of some words is very doubtful, and a translation is thus rendered impossible.]
 
@@ -14649,7 +15139,10 @@ Quae spatio fuerat deperitura brevi.
 Egidius Romanus on the formation of the human body in the mother's womb [Footnote 1: _Liber magistri Egidii de pulsibus matrice conipositus (cum commentario Gentilis de Fulgineo)_ published in 1484 at Padova, in 1494 and in 1514 at Venice, and in 1505 at Lyons.].
 
 [Footnote 2:2. This text appears to be in a handwriting different from that in the note, l. 1. Here the reading is not so simple as AMORETTI gave it, _Mem. Star. XXV:
-A Monsieur Lyonard Peintre du Roy pour Amboyse_. He says too that this address is of the year 1509, and Mr. Ravaisson remarks: "_De cette suscription il semble qu'on peut inferer que Leonard etait alors en France, a la cour de Louis XII ... Pour conclure je crois qu'il n'est pas prouve que Leonard de Vinci n'ait pas fait un voyage de quelques mois en France sous Louis XII, entre le printemps de 1509 et l'automne de 1510_."--I must confess that I myself have not succeeded in deciphering completely this French writing of which two words remain to me doubtful. But so much seems to be quite evident that this is not an address of a letter at all, but a certificate or note. _Amboise_[l. 6] I believe to be the signature of Charles d'Amboise the Governor of Milan. If this explanation is the right one, it can be easily explained by the contents of Nos. 1350 and 1529. The note, line 1, was perhaps added later by another hand; and Leonardo himself wrote afterwards on the same sheet some geometrical explanations. I must also point out that the statement that this sheet belongs to the year 1509 has absolutely no foundation in fact. There is no clue whatever for giving a precise date to this note.]
+A Monsieur Lyonard Peintre du Roy pour Amboyse_. He says too that this address is of the year 1509, and
+Mr. Ravaisson remarks: "_De cette suscription il semble qu'on peut inferer que Leonard etait alors en France, a la cour de Louis XII ... Pour conclure je crois qu'il n'est pas prouve que Leonard de Vinci n'ait pas fait un voyage de quelques mois en France sous Louis XII, entre le printemps de 1509 et l'automne de 1510_."--I must confess that I myself have not succeeded in deciphering completely this French writing of which two words remain to me doubtful. But so much seems to be quite evident that this is not an address of a letter at all, but a certificate or note. _Amboise_[l. 6] I believe to be the signature of Charles d'Amboise the
+Governor of Milan. If this explanation is the right one, it can be easily explained by the contents of
+Nos. 1350 and 1529. The note, line 1, was perhaps added later by another hand; and Leonardo himself wrote afterwards on the same sheet some geometrical explanations. I must also point out that the statement that this sheet belongs to the year 1509 has absolutely no foundation in fact. There is no clue whatever for giving a precise date to this note.]
 To Monsieur le Vinci,--the horses of the king's equerry.... Continue the payment to Ms. Lyonard, Painter to the King.
 
 [6] Amboise.
@@ -14664,7 +15157,8 @@ Memorandum to Maestro Lionardo to have ... the state of Florence.
 
 1564.
 
-To remind your Excellency that Ridolfo Manini brought to Florence a quantity of crystal besides other stones such as are ...
+To remind your Excellency that Ridolfo
+Manini brought to Florence a quantity of crystal besides other stones such as are ...
  1565.
 
 XVIo* C. 6 de Ciuitate Dei, 2*se Antipodes.
@@ -14673,15 +15167,21 @@ XVIo* C. 6 de Ciuitate Dei, 2*se Antipodes.
 
 1566.
 
-Leonardo's Will.
+Leonardo's
+Will.
 
-Be it known to all persons, present and to come that at the court of our Lord the King at Amboise before ourselves in person, Messer Leonardo da Vinci painter to the King, at present staying at the place known as Cloux near Amboise, duly considering the certainty of death and the uncertainty of its time, has acknowledged and declared in the said court and before us that he has made, according to the tenor of these presents, his testament and the declaration of his last will, as follows. And first he commends his soul to our Lord, Almighty God, and to the Glorious Virgin Mary, and to our lord Saint Michael, to all the blessed Angels and Saints male and female in Paradise.
+Be it known to all persons, present and to come that at the court of our Lord the
+King at Amboise before ourselves in person,
+Messer Leonardo da Vinci painter to the King, at present staying at the place known as Cloux near Amboise, duly considering the certainty of death and the uncertainty of its time, has acknowledged and declared in the said court and before us that he has made, according to the tenor of these presents, his testament and the declaration of his last will, as follows. And first he commends his soul to our Lord, Almighty God, and to the Glorious Virgin Mary, and to our lord Saint Michael, to all the blessed Angels and Saints male and female in Paradise.
 
 Item. The said Testator desires to be buried within the church of Saint Florentin at Amboise, and that his body shall be borne thither by the chaplains of the church.
 
-Item. That his body may be followed from the said place to the said church of Saint Florentin by the _collegium_ of the said church, that is to say by the rector and the prior, or by their vicars and chaplains of the church of Saint Denis of Amboise, also the lesser friars of the place, and before his body shall be carried to the said church this Testator desires, that in the said church of Saint Florentin three grand masses shall be celebrated by the deacon and sub-deacon and that on the day when these three high masses are celebrated, thirty low masses shall also be performed at Saint Gregoire.
+Item. That his body may be followed from the said place to the said church of
+Saint Florentin by the _collegium_ of the said church, that is to say by the rector and the prior, or by their vicars and chaplains of the church of Saint Denis of Amboise, also the lesser friars of the place, and before his body shall be carried to the said church this Testator desires, that in the said church of Saint
+Florentin three grand masses shall be celebrated by the deacon and sub-deacon and that on the day when these three high masses are celebrated, thirty low masses shall also be performed at Saint Gregoire.
 
-Item. That in the said church of Saint Denis similar services shall be performed, as above.
+Item. That in the said church of Saint
+Denis similar services shall be performed, as above.
 
 Item. That the same shall be done in the church of the said friars and lesser brethren.
 
@@ -14690,26 +15190,42 @@ Item. The aforesaid Testator gives and bequeaths to Messer Francesco da Melzo, n
 [Footnote: See page 420.]
  and all of the books the Testator is at present possessed of, and the instruments and portraits appertaining to his art and calling as a painter.
 
-Item. The same Testator gives and bequeaths henceforth for ever to Battista de Vilanis his servant one half, that is the moity, of his garden which is outside the walls of Milan, and the other half of the same garden to Salai his servant; in which garden aforesaid Salai has built and constructed a house which shall be and remain henceforth in all perpetuity the property of the said Salai, his heirs and successors; and this is in remuneration for the good and kind services which the said de Vilanis and Salai, his servants have done him in past times until now.
+Item. The same Testator gives and bequeaths henceforth for ever to Battista de Vilanis his servant one half, that is the moity, of his garden which is outside the walls of Milan, and the other half of the same garden to
+Salai his servant; in which garden aforesaid
+Salai has built and constructed a house which shall be and remain henceforth in all perpetuity the property of the said Salai, his heirs and successors; and this is in remuneration for the good and kind services which the said de Vilanis and Salai, his servants have done him in past times until now.
 
-Item. The said Testator gives to Maturina his waiting woman a cloak of good black cloth lined with fur, a..... of cloth and two ducats paid once only; and this likewise is in remuneration for good service rendered to him in past times by the said Maturina.
+Item. The said Testator gives to Maturina his waiting woman a cloak of good black cloth lined with fur, a..... of cloth and two ducats paid once only; and this likewise is in remuneration for good service rendered to him in past times by the said
+Maturina.
 
 Item. He desires that at his funeral sixty tapers shall be carried which shall be borne by sixty poor men, to whom shall be given money for carrying them; at the discretion of the said Melzo, and these tapers shall be distributed among the four above mentioned churches.
 
 Item. The said Testator gives to each of the said churches ten lbs. of wax in thick tapers, which shall be placed in the said churches to be used on the day when those said services are celebrated.
 
-Item. That alms shall be given to the poor of the Hotel-Dieu, to the poor of Saint Lazare d'Amboise and, to that end, there shall be given and paid to the treasurers of that same fraternity the sum and amount of seventy soldi of Tours.
+Item. That alms shall be given to the poor of the Hotel-Dieu, to the poor of Saint
+Lazare d'Amboise and, to that end, there shall be given and paid to the treasurers of that same fraternity the sum and amount of seventy soldi of Tours.
 
 Item. The said Testator gives and bequeaths to the said Messer Francesco Melzo, being present and agreeing, the remainder of his pension and the sums of money which are owing to him from the past time till the day of his death by the receiver or treasurer-general M. Johan Sapin, and each and every sum of money that he has already received from the aforesaid Sapin of his said pension, and in case he should die before the said Melzo and not otherwise; which moneys are at present in the possession of the said Testator in the said place called Cloux, as he says. And he likewise gives and bequeaths to the said Melzo all and each of his clothes which he at present possesses at the said place of Cloux, and all in remuneration for the good and kind services done by him in past times till now, as well as in payment for the trouble and annoyance he may incur with regard to the execution of this present testament, which however, shall all be at the expense of the said Testator.
 
-And he orders and desires that the sum of four hundred scudi del Sole, which he has deposited in the hands of the treasurer of Santa Maria Nuova in the city of Florence, may be given to his brothers now living in Florence with all the interest and usufruct that may have accrued up to the present time, and be due from the aforesaid treasurer to the aforesaid Testator on account of the said four hundred crowns, since they were given and consigned by the Testator to the said treasurers.
+And he orders and desires that the sum of four hundred scudi del Sole, which he has deposited in the hands of the treasurer of Santa Maria Nuova in the city of Florence, may be given to his brothers now living in Florence with all the interest and usufruct that may have accrued up to the present time, and be due from the aforesaid treasurer to the aforesaid
+Testator on account of the said four hundred crowns, since they were given and consigned by the Testator to the said treasurers.
 
 Item. He desires and orders that the said Messer Francesco de Melzo shall be and remain the sole and only executor of the said will of the said Testator; and that the said testament shall be executed in its full and complete meaning and according to that which is here narrated and said, to have, hold, keep and observe, the said Messer Leonardo da Vinci, constituted Testator, has obliged and obliges by these presents the said his heirs and successors with all his goods moveable and immoveable present and to come, and has renounced and expressly renounces by these presents all and each of the things which to that are contrary.
-Given at the said place of Cloux in the presence of Magister Spirito Fieri vicar, of the church of Saint Denis at Amboise, of M. Guglielmo Croysant priest and chaplain, of Magister Cipriane Fulchin, Brother Francesco de Corion, and of Francesco da Milano, a brother of the Convent of the Minorites at Amboise, witnesses summoned and required to that end by the indictment of the said court in the presence of the aforesaid M. Francesco de Melze who accepting and agreeing to the same has promised by his faith and his oath which he has administered to us personally and has sworn to us never to do nor say nor act in any way to the contrary.
-And it is sealed by his request with the royal seal apposed to legal contracts at Amboise, and in token of good faith.
+Given at the said place of Cloux in the presence of Magister Spirito Fieri vicar, of the church of Saint Denis at Amboise, of
+M. Guglielmo Croysant priest and chaplain, of Magister Cipriane Fulchin, Brother Francesco de Corion, and of Francesco da Milano, a brother of the Convent of the Minorites at Amboise, witnesses summoned and required to that end by the indictment of the said court in the presence of the aforesaid
+M. Francesco de Melze who accepting and agreeing to the same has promised by his faith and his oath which he has administered to us personally and has sworn to us never to do nor say nor act in any way to the contrary.
+And it is sealed by his request with the royal seal apposed to legal contracts at
+Amboise, and in token of good faith.
 
-Given on the XXIIIrd day of April MDXVIII, before Easter.
+Given on the XXIIIrd day of April
+MDXVIII, before Easter.
 
-And on the XXIIIrd day of this month of April MDXVIII, in the presence of M. Guglielmo Borian, Royal notary in the court of the bailiwick of Amboise, the aforesaid M. Leonardo de Vinci gave and bequeathed, by his last will and testament, as aforesaid, to the said M. Baptista de Vilanis, being present and agreeing, the right of water which the King Louis XII, of pious memory lately deceased gave to this same de Vinci, the stream of the canal of Santo Cristoforo in the duchy of Milan, to belong to the said Vilanis for ever in such wise and manner that the said gentleman made him this gift in the presence of M. Francesco da Melzo, gentleman, of Milan and in mine.
+And on the XXIIIrd day of this month of
+April MDXVIII, in the presence of M. Guglielmo
+Borian, Royal notary in the court of the bailiwick of Amboise, the aforesaid
+M. Leonardo de Vinci gave and bequeathed, by his last will and testament, as aforesaid, to the said M. Baptista de Vilanis, being present and agreeing, the right of water which the King Louis XII, of pious memory lately deceased gave to this same de Vinci, the stream of the canal of Santo Cristoforo in the duchy of Milan, to belong to the said
+Vilanis for ever in such wise and manner that the said gentleman made him this gift in the presence of M. Francesco da Melzo, gentleman, of Milan and in mine.
 
-And on the aforesaid day in the said month of April in the said year MDXVIII the same M. Leonardo de Vinci by his last will and testament gave to the aforesaid M. Baptista de Vilanis, being present and agreeing, each and all of the articles of furniture and utensils of his house at present at the said place of Cloux, in the event of the said de Vilanis surviving the aforesaid M. Leonardo de Vinci, in the presence of the said M. Francesco Melzo and of me Notary &c. Borean.
+And on the aforesaid day in the said month of April in the said year MDXVIII the same M. Leonardo de Vinci by his last will and testament gave to the aforesaid
+M. Baptista de Vilanis, being present and agreeing, each and all of the articles of furniture and utensils of his house at present at the said place of Cloux, in the event of the said de Vilanis surviving the aforesaid
+M. Leonardo de Vinci, in the presence of the said M. Francesco Melzo and of me
+Notary &c. Borean.

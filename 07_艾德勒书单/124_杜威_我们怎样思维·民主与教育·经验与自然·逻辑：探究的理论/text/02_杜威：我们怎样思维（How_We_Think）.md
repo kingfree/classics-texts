@@ -15,7 +15,8 @@ src_sha256: "41d5cd4fec8c3afc493543d9208fa151d37e042163451148147e1eaac9b8f4e3"
 
 # 杜威：我们怎样思维（How We Think）
 
-Produced by Juliet Sutherland, Cathy Maxam and the Online Distributed Proofreading Team at http://www.pgdp.net
+Produced by Juliet Sutherland, Cathy Maxam and the Online
+Distributed Proofreading Team at http://www.pgdp.net
 
   TRANSCRIBER'S NOTE: Minor inconsistencies in hyphenated words have
   been adjusted to correspond with the author's most frequent usage.
@@ -1778,7 +1779,8 @@ Instruction in subject-matter that does not fit into any problem already stirrin
 
 [Sidenote: and to prior systems of experience]
 
-Another way of stating the same principle is that material furnished by communication must be such as to enter into some existing system or organization of experience. All students of psychology are familiar with the principle of apperception--that we assimilate new material with what we have digested and retained from prior experiences. Now the "apperceptive basis" of material furnished by teacher and text-book should be found, as far as possible, in what the learner has derived from more direct forms of his own experience. There is a tendency to connect material of the schoolroom simply with the material of prior school lessons, instead of linking it to what the pupil has acquired in his out-of-school experience. The teacher says, "Do you not remember what we learned from the book last week?"--instead of saying, "Do you not recall such and such a thing that you have seen or heard?" As a result, there are built up detached and independent systems of school knowledge that inertly overlay the ordinary systems of experience instead of reacting to enlarge and refine them. Pupils are taught to live in two separate worlds, one the world of out-of-school experience, the other the world of books and lessons.
+Another way of stating the same principle is that material furnished by communication must be such as to enter into some existing system or organization of experience. All students of psychology are familiar with the principle of apperception--that we assimilate new material with what we have digested and retained from prior experiences. Now the
+"apperceptive basis" of material furnished by teacher and text-book should be found, as far as possible, in what the learner has derived from more direct forms of his own experience. There is a tendency to connect material of the schoolroom simply with the material of prior school lessons, instead of linking it to what the pupil has acquired in his out-of-school experience. The teacher says, "Do you not remember what we learned from the book last week?"--instead of saying, "Do you not recall such and such a thing that you have seen or heard?" As a result, there are built up detached and independent systems of school knowledge that inertly overlay the ordinary systems of experience instead of reacting to enlarge and refine them. Pupils are taught to live in two separate worlds, one the world of out-of-school experience, the other the world of books and lessons.
 
 CHAPTER FIFTEEN
 

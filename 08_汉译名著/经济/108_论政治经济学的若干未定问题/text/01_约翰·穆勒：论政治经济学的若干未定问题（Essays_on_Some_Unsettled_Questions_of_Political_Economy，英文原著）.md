@@ -53,7 +53,8 @@ On Profits, and Interest
 
 ESSAY V.
 
-On the Definition of Political Economy; and on the Method of Investigation proper to it
+On the Definition of Political Economy; and on the Method of
+Investigation proper to it
 
 ESSAY I.
 
@@ -818,7 +819,8 @@ NOTE:
 
 ESSAY V.
 
-ON THE DEFINITION OF POLITICAL ECONOMY; AND ON THE METHOD OF INVESTIGATION PROPER TO IT.
+ON THE DEFINITION OF POLITICAL ECONOMY; AND ON THE METHOD OF
+INVESTIGATION PROPER TO IT.
 
 It might be imagined, on a superficial view of the nature and objects of definition, that the definition of a science would occupy the same place in the chronological which it commonly does in the didactic order. As a treatise on any science usually commences with an attempt to express, in a brief formula, what the science is, and wherein it differs from other sciences, so, it might be supposed, did the framing of such a formula naturally precede the successful cultivation of the science.
 

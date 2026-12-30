@@ -39,11 +39,13 @@ CAPITAL
 
 CAPITAL:
 
-A CRITICAL  ANALYSIS  OF  CAPITALIST PRODUCTION
+A CRITICAL  ANALYSIS  OF  CAPITALIST
+PRODUCTION
 
 By  KARL  MARX
 
-TRANSLATED  FROM  THE  THIRD  GERMAN  EDITION,  BY SAMUEL  MOORE  AND  EDWARD  AVELINQ
+TRANSLATED  FROM  THE  THIRD  GERMAN  EDITION,  BY
+SAMUEL  MOORE  AND  EDWARD  AVELINQ
 
 ^ AND  EDITED  BY
 
@@ -53,7 +55,8 @@ VOL.  I
 
 LONDON:
 
-SWAN  SONNENSCHEIN,  LOWREY  & CO., PATERNOSTER  SQUARE.
+SWAN  SONNENSCHEIN,  LOWREY  & CO.,
+PATERNOSTER  SQUARE.
 
 1887.
 
@@ -61,7 +64,8 @@ A facsimile  of  the  title  page  to  the  first  English  edition  of CAPITAL 
 
 CAPITAL
 
-A CRITICAL  ANALYSIS  OF  CAPITALIST PRODUCTION
+A CRITICAL  ANALYSIS  OF  CAPITALIST
+PRODUCTION
 
 by
 
@@ -83,7 +87,8 @@ changes  made  by  Engels in  the  fourth  German  edition
 
 Engels’  Prefaces  to
 
-the  fourth  and  third  German  editions,  with Marx’s  Preface  to  the  French  edition notes  on  the  English  edition
+the  fourth  and  third  German  editions,  with
+Marx’s  Preface  to  the  French  edition notes  on  the  English  edition
 
 edited  and  translated  by
 
@@ -93,13 +98,16 @@ GEORGE  ALLEN  Gf  UNWIN  LTD
 
 This  particular  edition  of  Capital^  Volume  One,  was first  produced  in  1 938.  It  was  a photo-offset  or  facsimile reprint  of  the  stereotyped  edition  of  1 889.  A further  facsimile  reprint  was  made  in  1943.  It  was entirely  re-set  in  1946  in  more  readable  type  but page  for  page  from  the  1889  edition  so  that  no references  were  disturbed.  Apart  from  tlie  elimination of  a few  printer’s  errors  transmitted  from  the stereotype  of  1889,  no  change  whatever  was  made  in the  text,  which  was  carefully  checked  both  by  the printer  and  by  the  editor.
 
-For  the  1946  reprint,  the  Appendices  and  Indexes were  revised  and  somewhat  enlarged,  and  footnotes (with  the  date  1946)  were  added  to  indicate  the passages  in  the  text  where  alterations  were  made  in the  4th  German  edition.
+For  the  1946  reprint,  the  Appendices  and  Indexes were  revised  and  somewhat  enlarged,  and  footnotes
+(with  the  date  1946)  were  added  to  indicate  the passages  in  the  text  where  alterations  were  made  in the  4th  German  edition.
 
-ALL  RldHfS  RESERVED PRINTED  IN  GREAT  BRITAIN
+ALL  RldHfS  RESERVED
+PRINTED  IN  GREAT  BRITAIN
 
 in  ii^Totnt  Old  Face  Type
 
-BY  UNWIN  BROTHERS  LIMITED WOKING
+BY  UNWIN  BROTHERS  LIMITED
+WOKING
 
 Contents
 
@@ -461,7 +469,8 @@ Works  and  Authors  quoted  in  " Capital  ” goi
 
 Editor  s Preface
 
-The  publication  of  an  English  version  of  “ Das Kapital  ” needs  no  apology.  On  the  contrary,  an explanation  might  be  expected  why  this  English  version has  been  delayed  until  now,  seeing  that  for  some  years  past the  theories  advocated  in  this  book  have  been  constantly referred  to,  attacked  and  defended,  interpreted  and  misinterpreted, in  the  periodical  press  and  the  current literature  of  both  England  and  America.
+The  publication  of  an  English  version  of  “ Das
+Kapital  ” needs  no  apology.  On  the  contrary,  an explanation  might  be  expected  why  this  English  version has  been  delayed  until  now,  seeing  that  for  some  years  past the  theories  advocated  in  this  book  have  been  constantly referred  to,  attacked  and  defended,  interpreted  and  misinterpreted, in  the  periodical  press  and  the  current literature  of  both  England  and  America.
 
 When,  soon  after  the  author’s  death  in  1883,  it  became evident  that  an  English  edition  of  the  work  was really  required,  Mr.  Samuel  Moore,  for  many  years  a friend  of  Marx  and  of  the  present  writer,  and  than whom,  perhaps,  no  one  is  more  conversant  with  the book  itself,  consented  to  undertake  the  translation  which the  literary  executors  of  Marx  were  anxious  to  lay  before the  public.  It  was  understood  that  I should  compare the  MS.  with  the  original  work,  and  suggest  such alterations  as  I might  deem  advisable.  When,  by  and by,  it  was  found  that  Mr.  Moore’s  professional  occupations prevented  him  from  finishing  the  translation  as quickly  as  we  all  desired,  we  gladly  accepted  Dr.  Aveling’s offer  to  undertake  a portion  of  the  work;  at  the-  same time  Mrs.  Aveling,  Marx’s  youngest  daughter,  offered  to check  the  quotations  and  to  restore  the  original  text  of
 
@@ -469,12 +478,18 @@ X
 
 Editor's  Prejace
 
-the  numerous  passages  taken  from  English  authors  and Blue  books  and  translated  by  Marx  into  German.  This has  been  done  .throughout,  with  but  a few  unavoidable exceptions.
+the  numerous  passages  taken  from  English  authors  and
+Blue  books  and  translated  by  Marx  into  German.  This has  been  done  .throughout,  with  but  a few  unavoidable exceptions.
 
-The  following  portions  of  this  book  have  been  translated by  Dr.  Aveling;  (i)  Chapters  X.  (The  Working Day),  and  XI.  (Rate  and  Mass  of  Surplus-Value);  (2) Part  VI.  (Wages,  comprising  Chapters  XIX.  to' XXII.);
-(3)  from  Chapter  XXIV,  Section  4 (Circumstances  that &c.)  to  the  end  of  the  book,  comprising  the  latter  part of  Chapter  XXIV.,  Chapter  XXV.,  and  the  whole  of Part  VIII.  (Chapters  XXVI.  to  XXXIII.);  (4)  the  two Author’s  prefaces.  All  the  rest  of  the  book  has  been done  by  Mr.  Moore.  While,  thus,  each  of  the  translators is  responsible  for  his  share  of  the  work  only,  I bear  a joint  responsibility  for  the  whole.
+The  following  portions  of  this  book  have  been  translated by  Dr.  Aveling;  (i)  Chapters  X.  (The  Working
+Day),  and  XI.  (Rate  and  Mass  of  Surplus-Value);  (2)
+Part  VI.  (Wages,  comprising  Chapters  XIX.  to' XXII.);
+(3)  from  Chapter  XXIV,  Section  4 (Circumstances  that &c.)  to  the  end  of  the  book,  comprising  the  latter  part of  Chapter  XXIV.,  Chapter  XXV.,  and  the  whole  of
+Part  VIII.  (Chapters  XXVI.  to  XXXIII.);  (4)  the  two
+Author’s  prefaces.  All  the  rest  of  the  book  has  been done  by  Mr.  Moore.  While,  thus,  each  of  the  translators is  responsible  for  his  share  of  the  work  only,  I bear  a joint  responsibility  for  the  whole.
 
-The  third  German  edition,  which  has  been  made the  basis  of  our  work  throughout,  was  prepared  by me,  in  1883,  with  the  assistance  of  notes  left  by  the author,  indicating  the  passages  of  the  second  edition to  be  replaced  by  designated  passages,  from  the French  text  published  in  1873.1  The  alterations  thus effected  in  the  text  of  the  second  edition  generally  coincided with  changes  prescribed  by  Marx  in  a set  of  MS. instructions  for  an  English  translation  that  was  planned^ about  ten  years  ago,  in  America,  but  abandoned  chiefly  for want  of  a fit  and  proper  translator.  This  MS.  was  placed at  our  disposal  by  our  old  friend  Mr.  F.  A.  Sorge  of Hoboken  N.J.  It  designates  some  further  interpolations from  the  French  edition;  but,  being  so  many  years  older
+The  third  German  edition,  which  has  been  made the  basis  of  our  work  throughout,  was  prepared  by me,  in  1883,  with  the  assistance  of  notes  left  by  the author,  indicating  the  passages  of  the  second  edition to  be  replaced  by  designated  passages,  from  the
+French  text  published  in  1873.1  The  alterations  thus effected  in  the  text  of  the  second  edition  generally  coincided with  changes  prescribed  by  Marx  in  a set  of  MS. instructions  for  an  English  translation  that  was  planned^ about  ten  years  ago,  in  America,  but  abandoned  chiefly  for want  of  a fit  and  proper  translator.  This  MS.  was  placed at  our  disposal  by  our  old  friend  Mr.  F.  A.  Sorge  of Hoboken  N.J.  It  designates  some  further  interpolations from  the  French  edition;  but,  being  so  many  years  older
 
 ' “ Le  Capital,”  par  Karl  Marx.  Traduction  de  M.  J.  Roy,  entierement  revisde  par  I’auteur.  Paris.  Lachatre.”  This  translation,  especially  in the  latter  part  of  the  book,  contains  considerable  alterations  in  and  additions to  the  text  of  the  second  German  edition.
 
@@ -485,7 +500,8 @@ Editor*s  Prejace
 than  the  final  instructions  for  the  third  edition,  I did  not consider  myself  at  liberty  to  make  use  of  it  otherwise than  sparingly,  and  chiefly  in  cases  where  it  helped  us over  difficulties.  In  the  same  way,  the  French  text  has been  -referred  to  in  most  of  the  difficult  passages,  as  an indicator  of  what  the  author  himself  was  prepared  to sacrifice  wherever  something  of  the  full  import  of  the original  had  to  be  sacrificed  in  the  rendering.
 
 There  is,  however,  one  difficulty  we  could  not  spare the  reader;  the  use  of  certain  terms  in  a sense  different from  what  they  have,  not  only  in  common  life,  but  in ordinary  political  economy.  But  this  was  unavoidable.
-Every  new  aspect  of  a science  involves  a revolution  in the  technical  terms  of  that  science.  This  is  best  shown  by chemistry,  where  the  whole  of  the  terminology  is  radically changed  about  once  in  twenty  years,  and  where  you  will hardly  find  a single  organic  compound  that  has  not  gone through  a whole  series  of  different  names.  Political Economy  has  generally  been  content  to  take,  just  as  they were,  the  terms  of  commercial  and  ii\dustrial  life,  and  to operate  with  them,  entirely  failing  to  see  that  by  so  doing, it  confined  itself  within  the  narrow  circle  of  ideas expressed  by  those  terms.  Thus,  though  perfectly  aware that  both  profits  and  rent  are  but  sub-divisions,  fragments of  that  unpaid  part  of  the  product  which  the labourer  has  to  supply  to  his  employer  (its  first  appropriator,  though  not  its  ultimate  exclusive  owner),  yet even  classical  Political  Economy  never  went  beyond the  received  notions  of  profit  and  rent,  never  examined this  unpaid  part  of  the  product  (called  by  Marx  surplusproduct)  in  its  integrity  as  a whole,  and  therefore  never arrived  at  a clear  comprehension,  either  of  its  origin  and nature,  or  of  the  laws  that  regulate  the  subsequent  distribution of  its  value.  Similarly  all  industry,  not  agricultural
+Every  new  aspect  of  a science  involves  a revolution  in the  technical  terms  of  that  science.  This  is  best  shown  by chemistry,  where  the  whole  of  the  terminology  is  radically changed  about  once  in  twenty  years,  and  where  you  will hardly  find  a single  organic  compound  that  has  not  gone through  a whole  series  of  different  names.  Political
+Economy  has  generally  been  content  to  take,  just  as  they were,  the  terms  of  commercial  and  ii\dustrial  life,  and  to operate  with  them,  entirely  failing  to  see  that  by  so  doing, it  confined  itself  within  the  narrow  circle  of  ideas expressed  by  those  terms.  Thus,  though  perfectly  aware that  both  profits  and  rent  are  but  sub-divisions,  fragments of  that  unpaid  part  of  the  product  which  the labourer  has  to  supply  to  his  employer  (its  first  appropriator,  though  not  its  ultimate  exclusive  owner),  yet even  classical  Political  Economy  never  went  beyond the  received  notions  of  profit  and  rent,  never  examined this  unpaid  part  of  the  product  (called  by  Marx  surplusproduct)  in  its  integrity  as  a whole,  and  therefore  never arrived  at  a clear  comprehension,  either  of  its  origin  and nature,  or  of  the  laws  that  regulate  the  subsequent  distribution of  its  value.  Similarly  all  industry,  not  agricultural
 
 xii  Editor^ s Prejace
 
@@ -495,14 +511,19 @@ A word  respecting  the  author’s  method  of  quoting may  not  be  out  of  
 This  is  done  in  cases  where  the  proposition  quoted  is  of  importance as  being  a more  or  less  adequate  expression  of  the conditions  of  social  production  and  exchange  prevalent at  the  time,  and  quite  irrespective  of  Marx’s  recognition, or  otherwise,  of  its  general  validity.  These  quotations, therefore,  supplement  the  text  by  a running  commentary taken  from  the  history  of  the  science.
 
 Our  translation  comprises  the  first  book  of  the  work only.  But  this  first  book  is  in  a great  measure  a whole in  itself,  and  has  for  twenty  years  ranked  as  an  independent work.  The  second  book,  edited  in  German by  me,  in  1885,  is  decidedly  incomplete  without  the  third, which  cannot  be  published  before  the  end  of  1887.
-When  Book  III.  has  been  brought  out  in  the  original German,  it  will  then ' be  soon  enough  to  think  about preparing  an  English  edition  of  both.
+When  Book  III.  has  been  brought  out  in  the  original
+German,  it  will  then ' be  soon  enough  to  think  about preparing  an  English  edition  of  both.
 
 Xlll
 
 Editor's  Preface
 
-“ Das  Kapital  ” is  often  called,  on  the  Continent, “ the  Bible  of  the  working  class.”  That  the  conclusions arrived  at  in  this  work  are  daily  more  and  more  becoming the  fundamental  principles  of  the  great  working  class movement,  not  only  in  Germany  and  Switzerland,  but  in France,  in  Holland  and  Bdgium,  in  America,  and  even in  Italy  and  Spain;  that  everywhere  the  working  class more  and  more  recognises,  in  these  conclusions,  the  most adequate  expression  of  its  condition  and  of  its  aspirations, nobody  acquainted  with  that  movement  will  deny.
-And  in  England,  too,  the  theories  of  Marx,  even  at  this moment,  exercise  a powerful  influence  upon  the  socialist movement  which  is  spreading  in  the  ranks  of  “cultured” people  no  less  than  in  those  of  the  working  class.  But that  is  not  all.  The  time  is  rapidly  approaching  when a thorough  examination . of  England’s  economic  position will  impose  itself  as  an  irresistible  national  necessity.  The working  of  the  industrial  system  of  this  country,  impossible without  a constant  and  rapid  extension  of  production, and  therefore  of  markets,  is  coming  to  a dead stop.  Free  trade  has  exhausted  its  resources;  even Manchester  doubts  this  its  quondam  economic  gospel.^ Foreign  industry,  rapidly  developing,  stares  English  production in  the  face  everywhere,  not  only  in  protected,  but also  in  neutral  markets,  and  even  on  this  side  of  the Channel.  While  the  productive  -power  increases  in  a geometric,  the  extension  of  markets  proceeds  at  best  in an  arithmetic  ratio.  The  decennial  cycle  of  stagnation,
+“ Das  Kapital  ” is  often  called,  on  the  Continent,
+“ the  Bible  of  the  working  class.”  That  the  conclusions arrived  at  in  this  work  are  daily  more  and  more  becoming the  fundamental  principles  of  the  great  working  class movement,  not  only  in  Germany  and  Switzerland,  but  in
+France,  in  Holland  and  Bdgium,  in  America,  and  even in  Italy  and  Spain;  that  everywhere  the  working  class more  and  more  recognises,  in  these  conclusions,  the  most adequate  expression  of  its  condition  and  of  its  aspirations, nobody  acquainted  with  that  movement  will  deny.
+And  in  England,  too,  the  theories  of  Marx,  even  at  this moment,  exercise  a powerful  influence  upon  the  socialist movement  which  is  spreading  in  the  ranks  of  “cultured” people  no  less  than  in  those  of  the  working  class.  But that  is  not  all.  The  time  is  rapidly  approaching  when a thorough  examination . of  England’s  economic  position will  impose  itself  as  an  irresistible  national  necessity.  The working  of  the  industrial  system  of  this  country,  impossible without  a constant  and  rapid  extension  of  production, and  therefore  of  markets,  is  coming  to  a dead stop.  Free  trade  has  exhausted  its  resources;  even
+Manchester  doubts  this  its  quondam  economic  gospel.^
+Foreign  industry,  rapidly  developing,  stares  English  production in  the  face  everywhere,  not  only  in  protected,  but also  in  neutral  markets,  and  even  on  this  side  of  the Channel.  While  the  productive  -power  increases  in  a geometric,  the  extension  of  markets  proceeds  at  best  in an  arithmetic  ratio.  The  decennial  cycle  of  stagnation,
 
 ' At  the  quarterly  meeting  of  the  Manchester  Chamber  of  Commerce, held  this  afternoon,  a warm  discussion  took  place  on  the  subject  of  Free Trade.  A resolution  was  moved  to  the  effect  that  “ having  waited  in  vain 40  years  for  other  nations  to  follow  the  Free  Trade  example  of  England this  Chamber  thinks  the  time  has  now  arrived  to  reconsider  that  position.”
 The  resolution  was  rejected  by  a majority  of  one  only,  the  figures  being 21  for,  and  22  against. — Evening  Standard,  Nov.  i,  1886.
@@ -521,7 +542,8 @@ Author' s Prefaces
 
 I. -TO  THE  FIRST  EDITION
 
-The  work,  the  first  volume  of  which  I now  submit to  the  public,  forms  the  continuation  of  my  “ Zur Kritik  der  Politischen  Oekonomie  ” (A  contribution  to the  criticism  of  Political  Economy)  published  in  1859.
+The  work,  the  first  volume  of  which  I now  submit to  the  public,  forms  the  continuation  of  my  “ Zur
+Kritik  der  Politischen  Oekonomie  ” (A  contribution  to the  criticism  of  Political  Economy)  published  in  1859.
 The  long  pause  between  the  first  part  and  the  continuation is  due  to  an  illness  of  many  years’  duration  that again  and  again  interrupted  my  work.
 
 The  substance  of  that  earlier  work  is  spmiyiarised  in the  first  three  chapters  of  this  volume.  This  is  done not  merely  for  the  sake  of  connection  and  completeness.
@@ -570,9 +592,11 @@ In  the  jdomain  of  Political  Economy,  free  scientific enquiry  meets  not 
 
 XX  Author^ s Prejaces
 
-ing  Industrial  Questions  and  Trades’  Unions.  The representatives  of  the  English  Crown  in  foreign  countries there  declare  in  so  many  words  that  in  Germany,  in France,  to  be  brief,  in  all  the  civilised  states  of  the European  continent,  a radical  change  in  the  existing relations  between  capital  and  labour  is  as  evident  and inevitable  as  in  England.  At  the  same  time,  on  the other  side  of  the  Atlantic  Ocean,  Mr.  Wade,  vice-presi" dent  of  the  United  States,  declared  in  public  meetings that,  after  the  abolition  of  slavery,  a radical  change  of the  relations  of  capital  and  of  property  in  land  is  next upon  the  order  of  the  day.  These  are  signs  of  the times,  not  to  be  hidden  by  purple  mantles  or  black cassocks.  They  do  not  signify  that  to-morrow  a miracle will  happen.  They  show  that,  within  the  ruling-classes themselves,  a foreboding'  is  dawning,  that  the  present society  is  no  solid  crystal,  but  an  organism  capable  of change,  and  is  constantly  changing.
+ing  Industrial  Questions  and  Trades’  Unions.  The representatives  of  the  English  Crown  in  foreign  countries there  declare  in  so  many  words  that  in  Germany,  in
+France,  to  be  brief,  in  all  the  civilised  states  of  the European  continent,  a radical  change  in  the  existing relations  between  capital  and  labour  is  as  evident  and inevitable  as  in  England.  At  the  same  time,  on  the other  side  of  the  Atlantic  Ocean,  Mr.  Wade,  vice-presi" dent  of  the  United  States,  declared  in  public  meetings that,  after  the  abolition  of  slavery,  a radical  change  of the  relations  of  capital  and  of  property  in  land  is  next upon  the  order  of  the  day.  These  are  signs  of  the times,  not  to  be  hidden  by  purple  mantles  or  black cassocks.  They  do  not  signify  that  to-morrow  a miracle will  happen.  They  show  that,  within  the  ruling-classes themselves,  a foreboding'  is  dawning,  that  the  present society  is  no  solid  crystal,  but  an  organism  capable  of change,  and  is  constantly  changing.
 
-The  second  volume  of  this  work  will  treat  of  the  process of  the  circulation  of  capital^  (Book  II.),  and  of  the varied  forms  assumed  by  capital  in  the  course  of  its development  (Book  III.),  the  third  and  la3t  volume (Book  IV.),  the  history  of  the  theory.
+The  second  volume  of  this  work  will  treat  of  the  process of  the  circulation  of  capital^  (Book  II.),  and  of  the varied  forms  assumed  by  capital  in  the  course  of  its development  (Book  III.),  the  third  and  la3t  volume
+(Book  IV.),  the  history  of  the  theory.
 
 Every  opinion  based  on  scientific  criticism  I welcome.
 As  to  the  prejudices  of  so-called  public  opinion,  to  which I have  never  made  concessions,  now  as  aforetime  the maxim  of  the  great  Florentine  is  mine:
@@ -591,8 +615,11 @@ Author* s Prejaces  xxi
 
 II. TO  THE  SECOND  EDITION. i
 
-To  the  present  moment  Political  Economy,  in  Germany, is  a foreign  science.  Gustav  von  Gulich  in  his “ Historical  description  of  Commerce,  Industry,”  &c.,* especially  in- the  two  first  volumes  published  in  1830, has  examined  at  length  the  historical  circumstances  that prevented,  in  Germany,  the  development  of  the  capitalist mode  of  production,  and  consequently  the  development, in  that  country,  of  modern  bourgeois  society.  Thus  the soil  whence  Political  Economy  springs  was  wanting.
-This  “ science  ” had  ^to  be  imported  from  England  and France  as  a ready-ma^e  article;  its  German  professors remained  schoolboys.  The  theoretical  expression  of  a foreign  reality  was  turned,  in  their  hands,  into  a collection of  dogmas,  interpreted  by  them  in  terms  of  the petty  trading  world  around  them,  and  therefore  misinterpreted. The  feeling  of  scientific  impotence,  a feeling  not  wholly  to  be  repressed,  and  the  uneasy  consciousness of  having  to  touch  a subject  in  reality  foreign to  them,  was  but  imperfectly  concealed,  either  under  a parade  of  literary  and  historical  erudition,  or  by  an admixture  of  extraneous  material,  borrowed  from  the  socalled  ” Kameral  ” sciences,  a medley  of  smatterings, through  whose  purgatory  the  hopeless  candidate  for  the German  bureaucracy  has  to  pass.
+To  the  present  moment  Political  Economy,  in  Germany, is  a foreign  science.  Gustav  von  Gulich  in  his
+“ Historical  description  of  Commerce,  Industry,”  &c.,* especially  in- the  two  first  volumes  published  in  1830, has  examined  at  length  the  historical  circumstances  that prevented,  in  Germany,  the  development  of  the  capitalist mode  of  production,  and  consequently  the  development, in  that  country,  of  modern  bourgeois  society.  Thus  the soil  whence  Political  Economy  springs  was  wanting.
+This  “ science  ” had  ^to  be  imported  from  England  and
+France  as  a ready-ma^e  article;  its  German  professors remained  schoolboys.  The  theoretical  expression  of  a foreign  reality  was  turned,  in  their  hands,  into  a collection of  dogmas,  interpreted  by  them  in  terms  of  the petty  trading  world  around  them,  and  therefore  misinterpreted. The  feeling  of  scientific  impotence,  a feeling  not  wholly  to  be  repressed,  and  the  uneasy  consciousness of  having  to  touch  a subject  in  reality  foreign to  them,  was  but  imperfectly  concealed,  either  under  a parade  of  literary  and  historical  erudition,  or  by  an admixture  of  extraneous  material,  borrowed  from  the  socalled  ” Kameral  ” sciences,  a medley  of  smatterings, through  whose  purgatory  the  hopeless  candidate  for  the
+German  bureaucracy  has  to  pass.
 
 Since  1848  capitalist  production  has  developed  rapidly in  Germany,  and  at  the  present  time  it  is  in  the  full bloom  of  speculation  and  swindling.  But  fate  is  still unpropitious  to  our  professional  economists.  At  the time  when  they  were  able  to  deal  with  Political  Economy in  a straightforward  fashion,  modern  economic  conditions
 
@@ -616,7 +643,8 @@ Author^ s Prejaces  xxiii
 Ricardo  already  serves,  in  exceptional  cases,  as  a weapon of  attack  upon  bourgeois  economy — is  explained  by  the circumstances  of  the  time.  On  the  one  hand,  modern industry  itself  was  only  just  emerging  from  the  age  of childhood,  as  is  shown  by  the  fact  that  with  the  crisis of  1825  it  for  the  first  time  opens  the  periodic  cycle  of its  modern  life.  On  the  other  hand,  the  class-struggle between  capital  and  labour  is  forced  into  the  background, politically  by  the  discord  between  the  governments  and the  feudal  aristocracy  gathered  around  the  Holy  Alliance on  the  one  hand,  and  the  popular  masses,  led  by  the  bourgeoisie on  the  other;  economically  by  the  quarrel  between industrial  capital  and  aristocratic  landed  property — a quarrel  that  in  France  was  concealed  by  the  opposition between  small  and  large  landed  property,  and  that in  England  broke  out  bpenly  after  the  Corn  Laws.  The literature  of  Political  Economy  in  England  at  this  time calls  to  mind  the  stormy  forward  movement  in  France after  Dr.  Quesnay’s  death,  but  only  as  a Saint  Martin’s summer  reminds  us  of  spring.  With  the  year  1830 came  the  decisive  crisis.
 
 In  France  and  in  England  the  bourgeoisie  had  conquered political  power.  Thenceforth,  the  class-struggle, practically  as  well  as  theoretically,  took  on  more  and more  outspoken  and  threatening  forms.  It  sounded  the knell  of  scientific  bourgeois  economy.  It  was  thehceforth no  longer  a question,  whether  this  theorem  or  that  was true,  but  whether  it  was  useful  to  capital  or  harmful^ expedient  or  inexpedient,  politically  dangerous  .or  not.
-In  place  of  disinterested  enquirers,  there  were  hired  prizefighters; in  place  of  genuine  scientific  research,  the  bad conscience  and  the  evil  intent  of  apologetic.  Still,  even the  obtrusive  pamphlets  with  which  the  Anti-Corn  Law League,  led  by  the  manufacturers  Cobden  and  Bright,
+In  place  of  disinterested  enquirers,  there  were  hired  prizefighters; in  place  of  genuine  scientific  research,  the  bad conscience  and  the  evil  intent  of  apologetic.  Still,  even the  obtrusive  pamphlets  with  which  the  Anti-Corn  Law
+League,  led  by  the  manufacturers  Cobden  and  Bright,
 
 xxiv  Author's  Prejaces
 
@@ -627,7 +655,8 @@ Hence  a shallow  syncretism,  of  which  John  Stuart  Mill is  the  best  repr
 
 In  Germany,  therefore,  the  capitalist  mode  of  production came  to  a head,  after  its  antagonistic  character  had already,  in  France  and  England)  shown  itself  in  a fierce strife  of  classes.  And  meanwhile,  moreover,  the  German proletariat  had  attained  a much  more  clear  class-consciousness than  the  German  bourgeoisie.  Thus,  at  the very  moment  when  a bourgeoisie  science  of  political economy  seemed  at  last  possible  in  Germany,  it  had  in reality  again  become  impossible.
 
-Under  these  circumstances  its  professors  fell  into  two groups.  The  one  set,  prudent,  practical  business  folk, flocked  to  the  banner  of  Bastiat,  the  most  superficial and  therefore  the  most  adequate  representative  of  the apologetic  of  vulgar  economy;  the  other,  proud  of  the professorial  dignity  of  their  science,  followed  John Stuart  Mill  in  his  attempt  to  reconcile  irreconcilables.
+Under  these  circumstances  its  professors  fell  into  two groups.  The  one  set,  prudent,  practical  business  folk, flocked  to  the  banner  of  Bastiat,  the  most  superficial and  therefore  the  most  adequate  representative  of  the apologetic  of  vulgar  economy;  the  other,  proud  of  the professorial  dignity  of  their  science,  followed  John
+Stuart  Mill  in  his  attempt  to  reconcile  irreconcilables.
 Just  as  in  the  classical  time  of  bourgeois  economy,  so
 
 Author^ s Prejaces  xxv
@@ -645,16 +674,22 @@ the  style  of  my  book.  No  one  can  feel  the  literary  shortcomings  in  
 
 xxvi  Author's  Prejaces
 
-peared  in  the  spring  of  1872.  The  edition  of copies  is  already  nearly  exhausted.  As  early  as  1871, A.  Sieber,  Professor  of  Political  Economy  in  the  University of  Kiev,  in  his  work  “ David  Ricardo’s  Theory  of Value  and  Capital,”  referred  to  my  theory  of  value,  of money  and  capital,  as  in  its  fundamentals  a necessary sequel  to  the  teaching  of  Smith  and  Ricardo.  That which  astonishes  the  Western  European  in  the  reading of  this  excellent  work,  is  the  author’s  consistent  and  firm grasp  of  the  purely  theoretical  position.
+peared  in  the  spring  of  1872.  The  edition  of copies  is  already  nearly  exhausted.  As  early  as  1871,
+A.  Sieber,  Professor  of  Political  Economy  in  the  University of  Kiev,  in  his  work  “ David  Ricardo’s  Theory  of
+Value  and  Capital,”  referred  to  my  theory  of  value,  of money  and  capital,  as  in  its  fundamentals  a necessary sequel  to  the  teaching  of  Smith  and  Ricardo.  That which  astonishes  the  Western  European  in  the  reading of  this  excellent  work,  is  the  author’s  consistent  and  firm grasp  of  the  purely  theoretical  position.
 
 That  the  method  employed  in  “ Das  Kapital  ” has been  little  understood,  is  shown  by  the  various  conceptions, contradictory  one  to  another,  that  have  been formed  of  it.
 
 Thus  the  Paris  Revue  Positivtste  reproaches  me  in  that, on  the  one  hand,  I treat  economics  metaphysically,  and on  the  other  hand— imagine! — confine  myself  to  the mere  critical  analysis  of  actual  facts,  instead  of  writing receipts  (Comtist  ones?)  for  the  cook-shops  of  the  future.
-In  answer  to  the  reproach  in  re  metaphysics.  Professor Sieber  has  it:  ” In  so  far  as  it  deals  with  actual  theory, the  method  of  Marx  is  the  deductive  method  of  the whole  English  school,  a school  whose  failings  and  virtues are  common  to  the  best  theoretic  economists.”  M.  Block — “ Les  theoriciens  du  socialisme  en  Allemagne,  Extrait du  Journal  des  Economistes,  Juillet  et  Aoht  1872 makes  the  discovery  that  my  method  is  analytic  and says:  ‘‘Par  cet  ouvrage  M.  Marx  se  classe  parmi  les esprits  analytiques  les  plus  ^minents.”  German  reviews, of  course,  shriek  out  at  “ Hegelian  sophistics.”  The European  Messenger  of  St.  Petersburg,  in  an  article  dealing exclusively  with  the  method  of  ‘‘  Das  Kapital  ” (May  number,  1872,  pp.  427-436),  finds  my  method  of inquiry  severely  realistic,  but  my  method  of  presentation.
+In  answer  to  the  reproach  in  re  metaphysics.  Professor
+Sieber  has  it:  ” In  so  far  as  it  deals  with  actual  theory, the  method  of  Marx  is  the  deductive  method  of  the whole  English  school,  a school  whose  failings  and  virtues are  common  to  the  best  theoretic  economists.”  M.  Block — “ Les  theoriciens  du  socialisme  en  Allemagne,  Extrait du  Journal  des  Economistes,  Juillet  et  Aoht  1872 makes  the  discovery  that  my  method  is  analytic  and says:  ‘‘Par  cet  ouvrage  M.  Marx  se  classe  parmi  les esprits  analytiques  les  plus  ^minents.”  German  reviews, of  course,  shriek  out  at  “ Hegelian  sophistics.”  The
+European  Messenger  of  St.  Petersburg,  in  an  article  dealing exclusively  with  the  method  of  ‘‘  Das  Kapital  ”
+(May  number,  1872,  pp.  427-436),  finds  my  method  of inquiry  severely  realistic,  but  my  method  of  presentation.
 
 Author^ s Prejaces  xxvii
 
-unfortunately,  German-dialectical.  It  says:  “At  first sight,  if  the  judgment  is  based  on  the  external  form  of the  presentation  of  the  subject,  Marx  is  the  most  ideal of  ideal  philosophers,  always  in  the  German,  /.<?.,  the bad  sense  of  the  word.  But  in  point  of  fact  he  is infinitely  more  realistic  than  all  his  fore-runners  in  the work  of  economic  criticism.  He  can  in  no  sense  be called  an  idealist.”  I cannot  answer  the  writer  better than  by  aid  of  a few  extracts  from  his  own  criticism, which  may  interest  some  of  my  readers  to  whom  the Russian  original  is  inaccessible.
+unfortunately,  German-dialectical.  It  says:  “At  first sight,  if  the  judgment  is  based  on  the  external  form  of the  presentation  of  the  subject,  Marx  is  the  most  ideal of  ideal  philosophers,  always  in  the  German,  /.<?.,  the bad  sense  of  the  word.  But  in  point  of  fact  he  is infinitely  more  realistic  than  all  his  fore-runners  in  the work  of  economic  criticism.  He  can  in  no  sense  be called  an  idealist.”  I cannot  answer  the  writer  better than  by  aid  of  a few  extracts  from  his  own  criticism, which  may  interest  some  of  my  readers  to  whom  the
+Russian  original  is  inaccessible.
 
 After  a quotation  from  the  preface  to  my  “ Criticism of  Political  Economy,”  Berlin,  1859,  pp.  4-7,  where  I discuss the  materialistic  basis  of  my  method,  the  writer  goes on:  “ The  one  thing  which  is  of  moment  to  Marx  is  to find  the  law  of  the  phenomena  with  whose  investigation  he is  concerned;  and  not  only  is  that  law  of  moment  to  him which  governs  these  phenomena,  in  so  far  as  they  have a definite  form  and  mutual  connection  within  a given historical  period.  Of  still  greater  moment  to  him  is the  law  of  their  variation,  of  their  development,  of their  transition  from  one  form  into  another,  from  one series  of  connections  into  a different  one.  This  law  once discovered,  he  investigates  in  detail  the  effects  in  which It  manifests  itself  in  social  life.  Consequently,  Marx only  troubles  himself  about  one  thing;  to  show,  by rigid  scientific  investigation,  the  necessity  of  successive determinate  orders  of  social  conditions,  and  to  establish, as  impartially  as  possible,  the  facts  that  serve  him  for fundamental  starting  points.  For  this  it  is  quite  enough, if  he  proves,  at  the  same  time,  both  the  necessity  of the  present  order  of  things,  and  the  necessity  of  another order  into  which  the  first  must  inevitably  pass  over; and  this  all  the  same,  whether  men  believe  or  do  not
 
@@ -680,12 +715,15 @@ Author  s Prejaces
 
 mirror,  then  it  may  appear  as  if  we  had  before  us  a mert  a priori  construction.
 
-My  dialectic  method  is  not  only  different  from  the Hegelian,  but  is  its  direct  opposite.  To  Hegel,  the life-process  of  the  human  brain,  /.<?.,  the  process  of thinking,  which,  under  the  name  of  “ the  Idea,”  he even  transforms  into  an  independent  subject,  is  the demiurgos  of  the  real  world,  and  the  real  world  is  only the  external,  phenomenal  form  of  “ the  Idea.”  With me,  on  the  contrary,  the  ideal  is  nothing  else  than  the material  world  reflected  by  the  human  mind,  and  translated into  forms  of  thought.
+My  dialectic  method  is  not  only  different  from  the
+Hegelian,  but  is  its  direct  opposite.  To  Hegel,  the life-process  of  the  human  brain,  /.<?.,  the  process  of thinking,  which,  under  the  name  of  “ the  Idea,”  he even  transforms  into  an  independent  subject,  is  the demiurgos  of  the  real  world,  and  the  real  world  is  only the  external,  phenomenal  form  of  “ the  Idea.”  With me,  on  the  contrary,  the  ideal  is  nothing  else  than  the material  world  reflected  by  the  human  mind,  and  translated into  forms  of  thought.
 
-The  mystifying  side  of  Hegelian  dialectic  I criticised nearly  thirty  years  ago,  at  a time  when  it  was  still  the fashion.  But  just  as  I was  working  at  the  first  volume of  “ Das  Kapital,”  it  was  the  good  pleasure  of  the peevish,  arrogant,  mediocre  Emyovot  who  now  talk  large in  cultured  Germany,  to  treat  Hegel  in  the  same  way  as the  brave  Moses  Mendelssohn  in  Lessing’s  time  treated Spinoza,  i.e.,  as  a “dead  dog.”  I therefore  openly avowed  myself  the  pupil  of  that  mighty  thinker,  and even  here  and  there,  in  the  chapter  on  the  theory  of  value, coquetted  with  the  modes  of  expression  peculiar  to  him.
+The  mystifying  side  of  Hegelian  dialectic  I criticised nearly  thirty  years  ago,  at  a time  when  it  was  still  the fashion.  But  just  as  I was  working  at  the  first  volume of  “ Das  Kapital,”  it  was  the  good  pleasure  of  the peevish,  arrogant,  mediocre  Emyovot  who  now  talk  large in  cultured  Germany,  to  treat  Hegel  in  the  same  way  as the  brave  Moses  Mendelssohn  in  Lessing’s  time  treated
+Spinoza,  i.e.,  as  a “dead  dog.”  I therefore  openly avowed  myself  the  pupil  of  that  mighty  thinker,  and even  here  and  there,  in  the  chapter  on  the  theory  of  value, coquetted  with  the  modes  of  expression  peculiar  to  him.
 The  mystification  which  dialectic  suflFers  in  Hegel’s  hands, by  no  means  prevents  him  from  being  the  first  to  present its  general  form  of  working  in  a comprehensive  and  conscious manner.  With  him  it  is  standing  on  its  head.  It must  be  turned  right  side  up  again,  if  you  would  discover the  rational  kernel  within  the  mystical  shell.
 
-In  its  mystified  form,  dialectic  became  the  fashion  in Germany,  because  it  seemed  to  transfigure  and  to  glorify the  existing  state  of  things.  In  its  rational,  form  it  is  a scandal  and  abomination  to  bourgeoisdom  and  its  doctrinaire professors,  because  it  includes  in  its  comprehen-
+In  its  mystified  form,  dialectic  became  the  fashion  in
+Germany,  because  it  seemed  to  transfigure  and  to  glorify the  existing  state  of  things.  In  its  rational,  form  it  is  a scandal  and  abomination  to  bourgeoisdom  and  its  doctrinaire professors,  because  it  includes  in  its  comprehen-
 
 XXXI
 
@@ -693,7 +731,8 @@ Author^  Prefaces
 
 sion  and  affirmative  recognition  of  the  existing  state  of things,  at  the  same  time,  also,  the  recognition  of  the negation  of  that  state,  of  its  inevitable  breaking  up; because  it  regards  every  historically  developed  social  form as  in  fluid  movement,  and  therefore  takes  into  account its  transient  nature  not  less  than  its  momentary  existence; because  it  lets  nothing  impose  upon  it,  and  is  in its  essence  critical  and  revolutionary.
 
-The  contradictions  inherent  in  the  movement  of capitalist  society  impress  themselves  upon  the  practical bourgeois  most  strikingly  in  the  changes  of  the  periodic cycle,  through  which  modern  industry  runs,  and  whose crowning  point  is  the  universal  crisis.  That  crisis  is  once again  approaching,  although  as  yet  but  in  its  preliminary stage;  and  by  the  universality  of  its  theatre  and  the intensity  of  its  action  it  will  drum  dialectics  even  into the  heads  of  the  mushroom-upstarts  of  the  new,  holy Pfusso-German  empire.
+The  contradictions  inherent  in  the  movement  of capitalist  society  impress  themselves  upon  the  practical bourgeois  most  strikingly  in  the  changes  of  the  periodic cycle,  through  which  modern  industry  runs,  and  whose crowning  point  is  the  universal  crisis.  That  crisis  is  once again  approaching,  although  as  yet  but  in  its  preliminary stage;  and  by  the  universality  of  its  theatre  and  the intensity  of  its  action  it  will  drum  dialectics  even  into the  heads  of  the  mushroom-upstarts  of  the  new,  holy
+Pfusso-German  empire.
 
 KARL  MARX
 
@@ -821,7 +860,8 @@ Such  are  air,  virgin  soil,  natural  meadows,  &c.  A thing  can
 
 be  useful,  and  the  product  of  human  labour,  without  being  a commodity.  Whoever  directly  satisfies  his  wants  with  the produce  of  his  own  labour,  creates,  indeed,  use-values,  but  not commodities.  In  order  to  produce  the  latter,  he  must  not  only produce  use-values,  but  use-values  for  others,  social  use-values.* Lastly,  nothing  can  have  value,  without  being  an  object  of utility.  If  the  thing  is  useless,  so  is  the  labour  contained  in it;  the  labour  does  not  count  as  labour,  and  therefore  creates no  value.
 
-SECTION  2.— THE  TWOFOLD  CHARACTER  OF  THE  LABOUR EMBODIED  IN  COMMODITIES
+SECTION  2.— THE  TWOFOLD  CHARACTER  OF  THE  LABOUR
+EMBODIED  IN  COMMODITIES
 
 At  first  sight  a commodity  presented  itself  to  us  as  a complex of  two  things — use- value  and  exchange-value.  Later  on,  we saw  also  that  labour,  too,  possesses  the  same  two-fold  nature; for,  so  far  as  it  finds  expression  in  value,  it  does  not  possess  the same  characteristics  that  belong  to  it  as  a creator  of  use-values.
 I was  the  first  to  point  out  and  to  examine  critically  this  twofold nature  of  the  labour  contained  in  commodities.  As  this point  is  the  pivot  on  which  a clear  comprehension  of  political economy  turns,  we  must  go  more  into  detail.
@@ -931,7 +971,9 @@ Hence  the  relation  between  the  values  of  two  commodities  supplies us  w
 
 A.  Elementary  or  Accidental  Form  of  Value.
 
-X commodity  A y commodity  B,  or X commodity  A is  worth  y commodity  B. 20  yards  of  linen  i coat,  or 20  yards  of  linen  are  worth  i coat.
+X commodity  A y commodity  B,  or
+X commodity  A is  worth  y commodity  B.
+20  yards  of  linen  i coat,  or 20  yards  of  linen  are  worth  i coat.
 
 I.  The  two  poles  of  the  expression  of  value:  Relative  form  and
 
@@ -1313,9 +1355,12 @@ The  particular  commodity,  with  whose  bodily  form  the equivalent  form  is
 
 Z).  The  Money  form.
 
-20  yards  of  linen I coat
+20  yards  of  linen
+I coat
 
-lo  lb.  of  tea 40  lb.  of  coffee I qr.  of  corn ^ a ton  of  iron X commodity  A
+lo  lb.  of  tea 40  lb.  of  coffee
+I qr.  of  corn ^ a ton  of  iron
+X commodity  A
 
 = 2 ounces  of  gold.
 
@@ -1336,7 +1381,8 @@ The  elementary  expression  of  the  relative  value  of  a single commodity,  
 The  difficulty  in  forming  a concept  of  the  money  form,  consists in  clearly  comprehending  the  universal  equivalent  form, and  as  a necessary  corollary,  the  general  form  of  value,  form  C.
 The  latter  is  deducible  from  form  B,  the  expanded  form  of value,  the  essential  component  element  of  which,  we  saw,  is form  A,  20  yards  of  linen  — i coat  or  x commodity  A = y commodity  B.  The  simple  commodity  form  is  therefore  the germ  of  the  money  form.
 
-SECTION  4.— THE  FETISHISM  OF  COMMODITIES AND  THE  SECRET  THEREOF
+SECTION  4.— THE  FETISHISM  OF  COMMODITIES
+AND  THE  SECRET  THEREOF
 
 A commodity  appears,  at  first  sight,  a very  trivial  thing,  and easily  understood.  Its  analysis  shows  that  it  is,  in  reality,  a very  queer  thing,  abounding  in  metaphysical  subtleties  and theological  niceties.  So  far  as  it  is  a value  in  use,  there  is nothing  mysterious  about  it,  whether  we  consider  it  from  the point  of  view  that  by  its  properties  it  is  capable  of  satisfying human  wants,  or  from  the  point  that  those  properties  are  the product  of  human  labour.  It  is  as  clear  as  noon-day,  that  man, by  his  industry,  changes  the  forms  of  the  materials  furnished by  nature,  in  such  a way  as  to  make  them  useful  to  him.  The form  of  wood,  for  instance,  is  altered,  by  making  a table  out  of it.  Yet,  for  all  that,  the  table  continues  to  be  that  common.
 
@@ -1536,7 +1582,8 @@ Both  are  uses  of  the  sandal,  for  even  he  who  exchanges  the  sandal  f
 
 him  simply  a private  transaction.  On  the  other  hand,  he  desires to  realise  the  value  of  his  commodity,  to  convert  it  into any  other  suitable  commodity  of  equal  value,  irrespective  of whether  his  own  commodity  has  or  has  not  any  use-value  for the  owner  of  the  other.  From  this  point  of  view,  exchange  is for  him  a social  transaction  of  a general  character.  But  one and  the  same  act  of  transactions  cannot  be  simultaneously  for all  owners  of  commodities  both  exclusively  private  and  exclusively social  and  general.
 
-Let  us  look  at  the  matter  a little  closer.  To  the  owner  of  a commodity,  every  other  commodity  is,  in  regard  to  his  own,  a particular  equivalent,  and  consequently  his  own  commodity  is the  universal  equivalent  for  all  the  others.  But  since  this applies  to  every  owner,  there  is,  in  fact,  no  commodity  acting as  universal  equivalent,  and  the  relative  value  of  commodities possesses  no  general  form  under  which  they  can  be  equated  as values  and  have  the  magnitude  of  their  values  compared.  So far,  therefore,  they  do  not  confront  each  other  as  commodities, but  only  as  products  or  use-values.  In  their  difficulties  our commodity-owners  think  like  Faust:  “ Im  Anfang  war  die That.”  They  therefore  acted  and  transacted  before  they thought.  Instinctively  they  conform  to  the  laws  imposed  by the  nature  of  commodities.  They  cannot  bring  their  commodities into  relation  as  values,  and  therefore  as  commodities, except  by  comparing  them  with  some  one  other  commodity as  the  universal  equivalent.  That  we  saw  from  the  analysis of  a commodity.  But  a particular  commodity  cannot  become the  universal  equivalent  except  by  a social  act.  The  social action  therefore  of  all  other  commodities,  sets  apart  the  particular commodity  in  which  they  all  represent  their  values.
+Let  us  look  at  the  matter  a little  closer.  To  the  owner  of  a commodity,  every  other  commodity  is,  in  regard  to  his  own,  a particular  equivalent,  and  consequently  his  own  commodity  is the  universal  equivalent  for  all  the  others.  But  since  this applies  to  every  owner,  there  is,  in  fact,  no  commodity  acting as  universal  equivalent,  and  the  relative  value  of  commodities possesses  no  general  form  under  which  they  can  be  equated  as values  and  have  the  magnitude  of  their  values  compared.  So far,  therefore,  they  do  not  confront  each  other  as  commodities, but  only  as  products  or  use-values.  In  their  difficulties  our commodity-owners  think  like  Faust:  “ Im  Anfang  war  die
+That.”  They  therefore  acted  and  transacted  before  they thought.  Instinctively  they  conform  to  the  laws  imposed  by the  nature  of  commodities.  They  cannot  bring  their  commodities into  relation  as  values,  and  therefore  as  commodities, except  by  comparing  them  with  some  one  other  commodity as  the  universal  equivalent.  That  we  saw  from  the  analysis of  a commodity.  But  a particular  commodity  cannot  become the  universal  equivalent  except  by  a social  act.  The  social action  therefore  of  all  other  commodities,  sets  apart  the  particular commodity  in  which  they  all  represent  their  values.
 Thereby  the  bodily  form  of  this  commodity  becomes  the  form of  the  socially  recognised  universal  equivalent.  To  be  the universal  equivalent,  becomes,  by  this,  social  process,  the specific  function  of  the  commodity  thus  excluded  by  the  rest.
 Thus  it  becomes — money.  “ Illi  unum  consilium  habent  et virtutem  et  potestatem  suam  bestiae  tradunt.  Et  ne  quis possit  emere  aut  vendere,  nisi  qui  habet  characterem  aut nomen  bestiae,  aut  numerum  nominis  ejus.”  {Apocalypsei)
 
@@ -1639,7 +1686,8 @@ Capitalist  Production
 
 CHAPTER  III
 
-MONEY,  OR  THE  CIRCULATION  OF COMMODITIES
+MONEY,  OR  THE  CIRCULATION  OF
+COMMODITIES
 
 SECTION  I.— THE  MEASURE  OF  VALUES
 
@@ -1772,7 +1820,8 @@ shown  by  his  fight  in  the  desert  with  the  handsome  women  of  his  ima
 
 side  by  side  with  its  actual  form  (iron,  for  instance),  take  in our  imagination  the  form  of  gold,  yet  it  cannot  at  one  and the  same  time  actually  be  both  iron  and  gold.  To  fix  its  price, it  suffices  to  equate  it  to  gold  in  imagination.  But  to  enable  it  to render  to  its  owner  the  service  of  a universal  equivalent,  it must  actually  be  replaced  by  gold.  If  the  owner  of  the  iron were  to  go  to  the  owner  of  some  other  commodity  offered  for exchange,  and  were  to  refer  him  to  the  price  of  the  iron  as proof  that  it  was  already  money,  he  would  get  the  same answer  as  St.  Peter  gave  in  heaven  to  Dante,  when  the  latter recited  the  creed —
 
-“ Assai  bene  h trascorsa D’esta  moneta  gik  la  lega  e’l  peso,
+“ Assai  bene  h trascorsa
+D’esta  moneta  gik  la  lega  e’l  peso,
 
 Ma  dimmi  se  tu  Thai  nella  tua  borsa.”
 
@@ -2227,7 +2276,8 @@ A commodity,  in  its  capacity  of  a use-value,  satisfies  a particular  want
 But  the  value  of  a commodity  measures  the  degree  of  its attraction  for  all  other  elements  of  material  wealth,  and  therefore measures  the  social  wealth  of  its  owner.  To  a barbarian owner  of  commodities,  and  even  to  a West-European  peasant, value  is  the  same  as  value-form,  and  therefore,  to  him’  the increase  in  his  hoard  of  gold  and  silver  is  an  increase  in  value.
 It  is  true  that  the  value  of  money  varies,  at  one  time  in  consequence of  a variation  in  its  own  value,  at  another,  in consequence  of  a change  in  the  values  of  commodities.  But this,  on  the  one  hand,  does  not  prevent  200  ounces  of  gold  from still  containing  more  value  than  100  ounces,  nor,  on  the  other hand,  does  it  hinder  the  actual  metallic  form  of  this  article from  continuing  to  be  the  universal  equivalent  form  of  all  other commodities,’  and  the  immediate  social  incarnation  of  all human  labour.  The  desire  after  hoarding  is  in  its  very  nature unsatiable.  In  its  qualitative  aspect,  or  formally  considered, money  has  no  bounds  to  its  efficacy,  i.e,,  it  is  the  universal  representative of  material  wealth,  because  it  is  directly  convertible into  any  other  commodity.  But,  at  the  same  time,  every  actual sum  of  money  is  limited  in  amount,  and,  therefore,  as  a means
 
-• “Ovdev  yap  dvOpmTToiaiv  olov  dpyvpoq KaKdv  vdfiiofia  rovro  /cat  TroAetj
+• “Ovdev  yap  dvOpmTToiaiv  olov  dpyvpoq
+KaKdv  vdfiiofia  rovro  /cat  TroAetj
 
 Tlopdel  r6d'  dvdpag  e^avlarrjcnv  ddfidov.
 
@@ -2562,7 +2612,8 @@ characteristic  form  of  circulation,  not  only  of  merchants’  capital,  b
 
 The  General  Formula  jor  Capital  129
 
-end  with  the  same  thing,  money,  exchange- value;  and  thereby the  movement  becomes  interminable.  No  doubt,  M becomes M -1“  A M,  ;^ioo  become  ,^110.  But  when  viewed  in  their qualitative  aspect  alone,  £,110  are  the  same  as  £100^  namely money;  and  considered  quantitatively,  ;^iio  is,  like  ;^ioo,  a sum  of  definite  and  limited  value.  If  now,  the  ;^i  10  be  spent as  money,  they  cease  to  play  their  part.  They  are  no  longer capital.  Withdrawn  from  circulation,  they  become  petrified into  a hoard,  and  though  they  remained  in  that  stato  till doomsday,  not  a single  farthing  would  accrue  to  them.  If, then,  the  expansion  of  value  is  once  aimed  at,  there  is  just  the same  inducement  to  augment  the  value  of  the  ,^1 10  as  that  of the  ;{^ioo;  for  both  are  but  limited  expressions  for  exchangevalue,  and  therefore  both  have  the  same  vocation  to  approach, by  quantitative  increase,  as  near  as  possible  to  absolute  wealth.
+end  with  the  same  thing,  money,  exchange- value;  and  thereby the  movement  becomes  interminable.  No  doubt,  M becomes
+M -1“  A M,  ;^ioo  become  ,^110.  But  when  viewed  in  their qualitative  aspect  alone,  £,110  are  the  same  as  £100^  namely money;  and  considered  quantitatively,  ;^iio  is,  like  ;^ioo,  a sum  of  definite  and  limited  value.  If  now,  the  ;^i  10  be  spent as  money,  they  cease  to  play  their  part.  They  are  no  longer capital.  Withdrawn  from  circulation,  they  become  petrified into  a hoard,  and  though  they  remained  in  that  stato  till doomsday,  not  a single  farthing  would  accrue  to  them.  If, then,  the  expansion  of  value  is  once  aimed  at,  there  is  just  the same  inducement  to  augment  the  value  of  the  ,^1 10  as  that  of the  ;{^ioo;  for  both  are  but  limited  expressions  for  exchangevalue,  and  therefore  both  have  the  same  vocation  to  approach, by  quantitative  increase,  as  near  as  possible  to  absolute  wealth.
 Momentarily,  indeed,  the  value  originally  advanced,  the  ;^ioo, is  distinguishable  from  the  surplus  value  of  ,^10  that  is  annexed to  it  during  circulation;  but  the  distinction  vanishes immediately.  At  the  end  of  the  process,  we  do  not  receive with  one.  hand  the  original  ;^ioo,  and  with  the  other,  the surplus-value  of  j^io.  We  simply  get  a value  of  ,^1 10,  which is  in  exactly  the  same  condition  and  fitness  for  commencing the  expanding  process,  as  the  original  £\oo  was.  Money  ends the  movement  only  to  begin  it  again. ^ Therefore,  the  final result  of  every  separate  circuit,  in  which  a purchase  and  consequent sale  are  completed,  forms  of  itself  the  starting  point of  a new  circuit.  The  simple  circulation  of  commodities — selling  in  order  to  buy — is  a means  of  carrying  out  a purpose unconnected  with  circulation,  namely,  the  appropriation  of use-values,  the  satisfaction  of  wants.  The  circulation  of  money as  capital  is,  on  the  contrary,  an  end  in  itself,  for  the  expansion of  value  takes  place  only  within  this  constantly  renewed movement.  The  circulation  of  capital  has  therefore  no  limits. ^
 
 * “ Capital  is  divisible  . . . into  the  original  capital  and  the  profit,  the  increment
@@ -2623,7 +2674,8 @@ M — C — M'  is  therefore  in  reality  the  general  formula  of capital  a
 
 CHAPTER  V
 
-CONTRADICTIONS  IN  THE  GENERAL FORMULA  OF  CAPITAL
+CONTRADICTIONS  IN  THE  GENERAL
+FORMULA  OF  CAPITAL
 
 The  form  which  circulation  takes  when  money  becomes capital,  is  opposed  to  all  the  laws  we  have  hitherto  investigated bearing  on  the  nature  of  commodities,  value  and  money,  and even  of  circulation  itself.  What  distinguishes  this  form  from that  of  the  simple  circulation  of  commodities,  is  the  inverted order  of  succession  of  the  two  antithetical  processes,  sale  and purchase.  How  can  this  purely  formal  distinction  between these  processes  change  their  character  as  it  were  by  magic.^
 
@@ -2722,7 +2774,8 @@ p.  66.)
 
 is  only  to  say  in  other  words:  The  owner  of  commodities  possesses, as  a seller,  the  privilege  of  selling  too  dear.  The  seller has  himself  produced  the  commodities  or  represents  their  producer, but  the  buyer  had  to  no  less  extent  produced  the  commodities represented  by  his  money,  or  represents  their  producer. The  distinction  between  them  is,  that  one  buys  and the  other  sells.  The  fact  that  the  owner  of  the  commodities, under  the  designation  of  producer,  sells  them  over  their  value, and  under  the  designation  of  consumer,  pays  too  much  for them,  does  not  carry  us  a single  step  further.^
 
-To  be  consistent  therefore,  the  upholders  of  the  delusion  that surplus-value'  has  its  origin  in  a nominal  rise  of  prices  or  in  the privilege  which  the  seller  has  of  selling  too  dear,  must  assume the  existence  of  a class  that  only  buys  and  does  not  sell,  i.e.^ only  consumes  and  does  not  produce.  The  existence  of  such  a class  is  inexplicable  from  the  standpoint  we  have  so  far  reached, viz.,  that  of  simple  circulation.  But  let  us  anticipate.  The money  with  which  such  a class  is  constantly  making  purchases, must  constantly  flow  into  their  pockets,  without  any  exchange, gratis,  by  might  or  right,  from  the  pockets  of  the  commodityowners  themselves.  To  sell  commodities  above  their  value  to such  a class,  is  only  to  crib  back  again  a part  of  the  money previously  given  to  it.^  The  towns  of  Asia  Minor  thus  paid  a yearly  money  tribute  to  ancient  Rome.  With  this  money Rome  purchased  from  them  commodities,  and  purchased  them too  dear.  The  provincials  cheated  the  Romans,  and  thus  got back  from  their  conquerors,  in  the  course  of  trade,  a portion  of the  tribute.  Yet,  for  all  that,  the  conquered  were  the  really cheated.  Their  goods  were  still  paid  for  with  their  own  money.
+To  be  consistent  therefore,  the  upholders  of  the  delusion  that surplus-value'  has  its  origin  in  a nominal  rise  of  prices  or  in  the privilege  which  the  seller  has  of  selling  too  dear,  must  assume the  existence  of  a class  that  only  buys  and  does  not  sell,  i.e.^ only  consumes  and  does  not  produce.  The  existence  of  such  a class  is  inexplicable  from  the  standpoint  we  have  so  far  reached, viz.,  that  of  simple  circulation.  But  let  us  anticipate.  The money  with  which  such  a class  is  constantly  making  purchases, must  constantly  flow  into  their  pockets,  without  any  exchange, gratis,  by  might  or  right,  from  the  pockets  of  the  commodityowners  themselves.  To  sell  commodities  above  their  value  to such  a class,  is  only  to  crib  back  again  a part  of  the  money previously  given  to  it.^  The  towns  of  Asia  Minor  thus  paid  a yearly  money  tribute  to  ancient  Rome.  With  this  money
+Rome  purchased  from  them  commodities,  and  purchased  them too  dear.  The  provincials  cheated  the  Romans,  and  thus  got back  from  their  conquerors,  in  the  course  of  trade,  a portion  of the  tribute.  Yet,  for  all  that,  the  conquered  were  the  really cheated.  Their  goods  were  still  paid  for  with  their  own  money.
 That  is  not  the  way  to  get  rich  or  to  create  surplus-value.
 
 Let  us  therefore  keep  within  the  bounds  of  exchange  where
@@ -2939,11 +2992,13 @@ The  one  with  an  air  of  importance,  smirking,  intent  on  business, the  
 
 PART  III
 
-The  Production  of  Absolute Surpl us~  a I ue
+The  Production  of  Absolute
+Surpl us~  a I ue
 
 CHAPTER  VII
 
-THE  LABOUR-PROCESS  AND  THE  PROCESS  OF PRODUCING  SURPLUS-VALUE
+THE  LABOUR-PROCESS  AND  THE  PROCESS  OF
+PRODUCING  SURPLUS-VALUE
 
 SECTION  1.— THE  LABOUR-PROCESS  OR  THE  PRODUCTION  OF
 
@@ -3355,7 +3410,9 @@ While  productive  labour  is  changing  the  means  of  production into  consti
 
 As  regards  the  means  of  production,  what  is  really  consumed is  their  use-value,  and  the  consumption  of  this  use-value  by
 
-the  enjoyment  of  it,  for  which  he  demands,  e.g.,  interest.”  (].  c.)  How  very “ skilful  ” is  this  “ anatomico-physiological  method  ” of  political  economy,  which, “ indeed,”  converts  a mere  desire  ” after  all  ” into  a source  of  value.
+the  enjoyment  of  it,  for  which  he  demands,  e.g.,  interest.”  (].  c.)  How  very
+“ skilful  ” is  this  “ anatomico-physiological  method  ” of  political  economy,  which,
+“ indeed,”  converts  a mere  desire  ” after  all  ” into  a source  of  value.
 
 * “ Of  all  the  instruments  of  the  farmers’  trade,  the  labour  of  man  ...  is  that  on
 which  he  is  most  to  rely  for  the  repayment  of  his  capital.  The  other  two  . . . the  working stock  of  the  cattle  and  the  . . . carts,  ploughs,  spades,  and  so  forth,  without  a given  portion  of  the  first,  are  nothing  at  all.”  (Edmund  Burke  : “ Thoughts  and  Details on  Scarcity,  originally  presented  to  the  Right  Hon.  W.  Pitt,  in  the  month  of November  1795,”  Edit.  London,  1800,  p.  10.)
@@ -3447,7 +3504,8 @@ This  being  so,  let  us  return  to  the  formula  C = c + v,  which we  saw  
 
 196  Capitalist  Production
 
-1^410  const.  + ;^9o  var.  + ^^90  surpl.;  but  v + s or  /I90 var.  + 1^90  surpl.  not  ^^590  but  ;^i8o.  If  c = o,  or  in  other words,  if  there  were  branches  of  industry  in  which  the  capitalist could  dispense  with  all  means  of  production  made  by  previous labour,  whether  they  be  raw  material,  auxiliary  material,  or instruments  of  labour,  employing  only  labour-power  and materials  supplied  by  Nature,  in  that  case,  there  would  be  no constant  capital  to  transfer  to  the  product.  This  component of  the  value  of  the  product,  i.c.y  the  ;^4io  in  our  example, would  be  eliminated,  but  the  sum  of  /[180,  the  amount  of  new value  created,  or  the  value  produced,  which  contains  ^^90  of surplus-value,  would  remain  just  as  great  as  if  c represented the  highest  value  imaginable.  We  should  have  C = (o  -f-  v) — V or  C'  the  expanded  capital  = v + s and  therefore C'  — C — s as  before.  On  the  other  hand,  if  s = o,  or  in other  words,  if  the  labour-power,  whose  value  is  advanced  in the  form  of  variable  capital,  were  to  produce  only  its  equivalent, we  should  have  C c -1-  v or  C'  the  value  of  the  product ==  (c  -f  v)  -f-  o or  C = C.  The  capital  advanced  would,  in this  case,  not  have  expanded  its  value.
+1^410  const.  + ;^9o  var.  + ^^90  surpl.;  but  v + s or  /I90 var.  + 1^90  surpl.  not  ^^590  but  ;^i8o.  If  c = o,  or  in  other words,  if  there  were  branches  of  industry  in  which  the  capitalist could  dispense  with  all  means  of  production  made  by  previous labour,  whether  they  be  raw  material,  auxiliary  material,  or instruments  of  labour,  employing  only  labour-power  and materials  supplied  by  Nature,  in  that  case,  there  would  be  no constant  capital  to  transfer  to  the  product.  This  component of  the  value  of  the  product,  i.c.y  the  ;^4io  in  our  example, would  be  eliminated,  but  the  sum  of  /[180,  the  amount  of  new value  created,  or  the  value  produced,  which  contains  ^^90  of surplus-value,  would  remain  just  as  great  as  if  c represented the  highest  value  imaginable.  We  should  have  C = (o  -f-  v) — V or  C'  the  expanded  capital  = v + s and  therefore
+C'  — C — s as  before.  On  the  other  hand,  if  s = o,  or  in other  words,  if  the  labour-power,  whose  value  is  advanced  in the  form  of  variable  capital,  were  to  produce  only  its  equivalent, we  should  have  C c -1-  v or  C'  the  value  of  the  product ==  (c  -f  v)  -f-  o or  C = C.  The  capital  advanced  would,  in this  case,  not  have  expanded  its  value.
 
 From  what  has  gone  before,  we  know  that  surplus-value  is purely  the  result  of  a variation  in  the  value  of  v,  of  that  portion of  the  capital  which  is  transformed  into  labour-power;  consequently, V -1-  s = V -i-  V or  V plus  an  increment  of  v.  But the  fact  that  it  is  v alone  that  varies,  and  the  conditions  of  that variation,  are  obscured  by  the  circumstance  that  in  consequence of  the  increase  in  the  variable  component  of  the  capital,  there is  also  an  increase  in  the  sum  total  of  the  advanced  capital.  It was  originally  and  becomes  ;^590.  Therefore  in  order
 
@@ -3835,7 +3893,8 @@ Good ! I will,  like  a sensible  saving  owner,  husband  my  sole wealth,  lab
 I will  each  day  spend,  set  in  motion,  put  into  action  only  as much  of  it  as  is  compatible  with  its  normal  duration,  and healthy  development.  By  an  unlimited  extension  of  the working  .day,  you  may  in  one  day  use  up  a quantity  of  labourpower  greater  than  I can  restore  in  three.  What  you  gain  in labour  I lose  in  substance.  The  use  of  my  labour-power  and the  spoliation  of  it  are  quite  different  things.  If  the  average time  that  (doing  a reasonable  amount  of  work)  an  average labourer  can  live,  is  30  years,  the  value  of  my  labour-power, which  you  pay  me  from  day  to  day  is  3 65 ^x~3 o loaso  of  its total  value.  But  if  you  consume  it  in  10  years,  you  pay  me daily  instead  of  ^^f  its  total  value,  z’.e.,  only  ^ of  its
 
 daily  value,  and  you  rob  me,  therefore,  every  day  of  ^ of  the value  of  my  commodity.  You  pay  me  for  one  day’s  labourpower,  whilst  you  use  that  of  3 days.  That  is  against  our  contract and  the  law  of  exchanges.  I demand,  therefore,  a working day  of  normal  length,  and  I demand  it  without  any  appeal to  your  heart,  for  in  money  matters  sentiment  is  out  of  place.
-You  may  be  a model  citizen,  perhaps  a member  of  the Society  for  the  Prevention  of  Cruelty  to  Animals,  and  in  the odour  of  sanctity  to  boot;  but  the  thing  that  you  represent  face to  face  with  me  has  no  heart  in  its  breast.  That  which  seems to  throb  there  is  my  own  heart-beating.  I demand  the  normal
+You  may  be  a model  citizen,  perhaps  a member  of  the
+Society  for  the  Prevention  of  Cruelty  to  Animals,  and  in  the odour  of  sanctity  to  boot;  but  the  thing  that  you  represent  face to  face  with  me  has  no  heart  in  its  breast.  That  which  seems to  throb  there  is  my  own  heart-beating.  I demand  the  normal
 
 21 8 Capitalist  Production
 
@@ -3865,7 +3924,8 @@ The  Working  Day
 economic  formation  of  society,  where  not  the  exchange-value but  the  use-value  of  the  product  predominated,  surplus-labour will  be  limited  by  a given  set  of  wants  which  may  be  greater  or less,  and  that  here  no  boundless  thirst  for  surplus-labour  arises from  the  nature  of  the  production  itself.  Hence  in  antiquity overwork  becomes  horrible  only  when  the  object  is  to  obtain exchange- value  in  its  specific  independent  money-form;  in  the production  of  gold  and  silver.  Compulsory  working  to  death is  here  the  recognised  form  of  over-work.  Only  read  Diodorus Siculus.*  Still  these  are  exceptions  in  antiquity.  But  as  soon as  people,  whose  production  still  moves  within  the  lower  forms of  slave-labour,  corvee-labour,  &c.,  are  drawn  into  the  whirlpool of  an  international  market  dominated  by  the  capitalistic mode  of  production,  the  sale  of  their  products  for  export  becoming their  principal  interest,  the  civilized  horrors  of  over-work are  grafted  on  the  barbaric  horrors  of  slavery,  serfdom,  &c.
 Hence  the  negro  labour  in  the  Southern  States  of  the  American Union  preserved  something  of  a patriarchal  character,  so long  as  production  was  chiefly  directed  to  immediate  local  consumption. But  in  proportion,  as  the  export  of  cotton  became of  vital  interest  to  these  states,  the  over-working  of  the  negro and  sometimes  the  using  up  of  his  life  in  7 years’  of  labour became  a factor  in  a calculated  and  calculating  system.  It  was no  longer  a question  of  obtaining  from  him  a certain  quantity  of useful  products.  It  was  now  a question  of  production  of surplus-labour  itself.  So  was  it  also  with  the  corvee,  e.g-,  in the  Danubian  Principalities  (now  Roumania).
 
-The  comparison  of  the  greed  for  surplus-labour  in  the Danubian  Principalities  with  the  same  greed  in  English  factories has  a special  interest,  because  surplus-labour  in  the corvde  has  an  independent  and  palpable  form.
+The  comparison  of  the  greed  for  surplus-labour  in  the
+Danubian  Principalities  with  the  same  greed  in  English  factories has  a special  interest,  because  surplus-labour  in  the corvde  has  an  independent  and  palpable  form.
 
 Suppose  the  working  day  consists  of  6 hours  of  necessary labour,  and  6 hours  of  surplus-labour.  Then  the  free  labourer
 
@@ -4036,7 +4096,8 @@ The  Working  Day
 
 227
 
-SECTION  3.— BRANCHES  OF  ENGLISH  INDUSTRY  WITHOUT LEGAL  LIMITS  TO  EXPLOITATION.
+SECTION  3.— BRANCHES  OF  ENGLISH  INDUSTRY  WITHOUT
+LEGAL  LIMITS  TO  EXPLOITATION.
 
 We  have  hitherto  considered  the  tendency  to  the  extension  of the  working  day,  the  were-wolf’s  hunger  for  surplus-labour  in a department  where  the  monstrous  exactions,  not  surpassed, says  an  English  bourgeois  economist,  by  the  cruelties  of  the Spaniards  to  the  American  red-skins, ^ caused  capital  at  last  to be  bound  by  the  chains  of  legal  regulations.  Now,  let  us  cast a glance  at  certain  branches  of  production  in  which  the  exploitation of  labour  is  either  free  from  fetters  to  this  day,  or  was  so yesterday.
 
@@ -4190,9 +4251,11 @@ production  in  this  trade,  of  the  unlimited  extension  of  the working  da
 
 After  what  has  just  been  said,  it  will  be  understood  that  the Report  of  the  Commission  classes  journeymen  bakers  among the  short-lived  labourers,  who,  having  by  good  luck  escaped  the normal  decimation  of  the  children  of  the  working-class,  rarely reach  the  age  of  42.  Nevertheless,  the  baking  trade  is  always overwhelmed  with  applicants.  The  sources  of  the  supply  of these  labour-powers  to  London  are  Scotland,  the  western  agricultural districts  of  England,  and  Germany.
 
-In  the  years  1858-60,  the  journeymen  bakers  in  Ireland organised  at  their  own  expense  great  meetings  to  agitate against  night  and  Sunday  work.  The  public — e.g.^  at  the Dublin  meeting  in  May,  i860 — took  their  part  with  Irish warmth.  As  result  of  this  movement,  day  labour  alone  was successfully  established  in  Wexford,  Kilkenny,  Clonmel, Waterford,  &c.  “ In  Limerick,  where  the  grievances  of  the
+In  the  years  1858-60,  the  journeymen  bakers  in  Ireland organised  at  their  own  expense  great  meetings  to  agitate against  night  and  Sunday  work.  The  public — e.g.^  at  the Dublin  meeting  in  May,  i860 — took  their  part  with  Irish warmth.  As  result  of  this  movement,  day  labour  alone  was successfully  established  in  Wexford,  Kilkenny,  Clonmel,
+Waterford,  &c.  “ In  Limerick,  where  the  grievances  of  the
 
-journeymen  are  demonstrated  to  be  excessive,  the  movement has  been  defeated  by  the  opposition  of  the  master  bakers,  the miller  bakers  being  the  greatest  opponents.  The  example  of Limerick  led  to  a retrogression  in  Ennis  and  Tipperary.  In Cork,  where  the  strongest  possible  demonstration  of  feeling took  place,  the  masters,  by  exercising  their  power  of  turning  the men  out  of  employment,  have  defeated  the  movement.  In Dublin,  the  master  bakers  have  offered  the  most  determined opposition  to  the  movement,  and  by  discountenancing  as  much as  possible  the  journeymen  promoting  it,  have  succeeded  in leading  the  men  into  acquiescence  in  Sunday  work  and  night work,  contrary  to  the  convictions  of  the  men.”*
+journeymen  are  demonstrated  to  be  excessive,  the  movement has  been  defeated  by  the  opposition  of  the  master  bakers,  the miller  bakers  being  the  greatest  opponents.  The  example  of Limerick  led  to  a retrogression  in  Ennis  and  Tipperary.  In Cork,  where  the  strongest  possible  demonstration  of  feeling took  place,  the  masters,  by  exercising  their  power  of  turning  the men  out  of  employment,  have  defeated  the  movement.  In
+Dublin,  the  master  bakers  have  offered  the  most  determined opposition  to  the  movement,  and  by  discountenancing  as  much as  possible  the  journeymen  promoting  it,  have  succeeded  in leading  the  men  into  acquiescence  in  Sunday  work  and  night work,  contrary  to  the  convictions  of  the  men.”*
 
 The  Committee  of  the  English  Government,  which  Government, in  Ireland,  is  armed  to  the  teeth,  and  generally  knows how  to  show  it,  remonstrates  in  mild,  though  funereal,  tones
 
@@ -4517,7 +4580,8 @@ slow  progress  and  require  much  longer  time  wherein  to  reach the  perfec
 
 Still,  during  the  greater  part  of  the  1 8th  century,  up  to  the epoch  of  Modern  Industry  and  machinism,  capital  in  England had  not  succeeded  in  seizing  for  itself,  by  the  payment  of  the weekly  value  of  labour-power,  the  whole  week  of  the  labourer, with  the  exception,  however,  of  the  agricultural  labourers.
 The  fact  that  they  could  live  for  a whole  week  on  the  wage  of four  days,  did  not  appear  to  the  labourers  a sufficient  reason that  they  should  work  the  other  two  days  for  the  capitalist.
-One  party  of  English  economists,  in  the  interest  of  capital,  denounces this  obstinacy  in  the  most  violent  manner,  another party  defends  the  labourers.  Let  us  listen,  e.g.^  to  the  contest between  Postlethwayt  whose  Dictionary  of  Trade  then  had  the same  reputation  as  the  kindred  works  of  M'Culloch  and M'Gregor  to-day,  and  the  author  (already  quoted)  of  the ” Essay  on  Trade  and  Commerce.”*
+One  party  of  English  economists,  in  the  interest  of  capital,  denounces this  obstinacy  in  the  most  violent  manner,  another party  defends  the  labourers.  Let  us  listen,  e.g.^  to  the  contest between  Postlethwayt  whose  Dictionary  of  Trade  then  had  the same  reputation  as  the  kindred  works  of  M'Culloch  and
+M'Gregor  to-day,  and  the  author  (already  quoted)  of  the ” Essay  on  Trade  and  Commerce.”*
 
 ' “ A Discourse  on  the  necessity  of  encouraging  Mechanick  Industry,”  London, 1689,  p.  13."  Macaulay,  who  has  falsified  English  history  in  the  interests  of  the  Whigs and  the  bourgeoisie,  declares  as  follows : “ The  practice  of  setting  children  prematurely to  work  ....  prevailed  in  the  17th  century  to  an  extent  which,  when  compared with  the  extent  of  the  manufacturing  system,  seems  almost  incredible.  At  Norwich, the  chief  seat  of  the  clothing  trade,  a little  creature  of  six  years  old  was  thought  fit for  labour.  Several  writers  of  that  time,  and  among  them  some  who  were  considered as  eminently  benevolent,  mention  with  exultation  the  fact  that  in  that  single  city, boys  and  girls  of  very  tender  age  create  wealth  exceeding  what  was  necessary  for their  own  subsistence  by  twelve  thousand  pounds  a year.  The  more  carefully  we examine  the  history  of  the  past,  the  more  reason  shall  we  find  to  dissent  from  those
 
@@ -4781,7 +4845,8 @@ specters  in  the  coolest  manner  that  they  should  place  themselves above 
 
 All  these  shifts  naturally  were  of  no  avail.  The  Factory Inspectors  appealed  to  the  Law  Courts.  But  soon  such  a cloud of  dust  in  the  way  of  petitions  from  the  masters  overwhelmed the  Home  Secretary,  Sir  George  Grey,  that  in  a circular  of August  5th,  1848,  he  recommends  the  inspectors  not  ” to  lay informations  against  mill-owners  for  a breach  of  the  letter  of the  Act,  or  for  employment  of  young  persons  by  relays  in  cases in  which  there  is  no  reason  to  believe  that  such  young  persons have  been  actually  employed  for  a longer  period  than  that sanctioned  by  law.”  Hereupon,  Factory  Inspector  J.  Stuart allowed  the  so-called  relay  system  during  the  15  hours  of  the factory  day  throughout  Scotland,  where  it  soon  flourished  again as  of  old.  The  English  Factory  Inspectors,  on  the  other  hand, declared  that  the  Home  Secretary  had  no  power  dictatorially to  suspend  the  law,  and  continued  their  legal  proceedings against  the  pro-slavery  rebellion.
 
-But  what  was  the  good  of  summoning  the  capitalists  when the  Courts,  in  this  case  the  country  magistrates — Cobbett’s ” Great  Unpaid  ” — acquitted  them.  In  these  tribunals,  the masters  sat  in  judgment  on  themselves.  An  example.  One Eskrigge,  cotton-spinner,  of  the  firm  of  Kershaw,  Leese  & Co.,  had  laid  before  the  Factory  Inspector  of  his  district  the scheme  of  a relay  system  intended  for  his  mill.  Receiving  a refusal, he  at  first  kept  quiet.  A few  months  later,  an  individual named  Robinson,  also  a cotton-spinner,  and  if  not  his  Man
+But  what  was  the  good  of  summoning  the  capitalists  when the  Courts,  in  this  case  the  country  magistrates — Cobbett’s ” Great  Unpaid  ” — acquitted  them.  In  these  tribunals,  the masters  sat  in  judgment  on  themselves.  An  example.  One
+Eskrigge,  cotton-spinner,  of  the  firm  of  Kershaw,  Leese  & Co.,  had  laid  before  the  Factory  Inspector  of  his  district  the scheme  of  a relay  system  intended  for  his  mill.  Receiving  a refusal, he  at  first  kept  quiet.  A few  months  later,  an  individual named  Robinson,  also  a cotton-spinner,  and  if  not  his  Man
 
 ' Thus,  among  others,  Philanthropist  Ashworth  to  Leonard  Horner,  in  a disgusting Quaker  letter.  (Reports,  &c.,  April,  1849,  p.  4.)  » 1.  c.,  p.  140.
 
@@ -4815,7 +4880,8 @@ that  no  system  of  supervision  could,  under  this  relay  system, prevent  
 
 10  hours’  agitation,  the  masters  cried  out  that  the  working  mob petitioned  in  the  hope  of  obtaining  12  hours’  wages  for  10 hours’  work.  Now  they  reversed  the  medal.  They  paid  10 hours’  wages  for  12  or  15  hours*  lordship  over  labour-power.* This  was  the  gist  of  the  matter,  this  the  masters’  interpretation of  the  10  hours’  law!  These  were  the  same  unctuous  freetraders, perspiring  with  the  love  of  humanity,  who  for  full  10 years,  during  the  Anti-Corn  Law  agitation,  had  preached  to the  operatives,  by  a reckoning  of  pounds,  shillings,  and  pence, that  with  free  importation  of  corn,  and  with  the  means  possessed by  English  industry,  10  hours’  labour  would  be  quite enough  to  enrich  the  capitalists. ^ This  revolt  of  capital,  after two  years,  was  at  last  crowned  with  victory  by  a decision  of one  of  the  four  highest  Courts  of  Justice  in  England,  the Court  of  Exchequer,  which  in  a case  brought  before  it  on February  8 th,  1850,  decided  that  the  manufacturers  were certainly  acting  against  the  sense  of  the  Act  of  1844,  but  that this  Act  itself  contained  certain  words  that  rendered  it  meaningless. “ By  this  decision,  the  Ten  Hours’  Act  was  abolished. ”3  A crowd  of  masters,  who  until  then  had  been  afraid of  using  the  relay-system  for  young  persons  and  women,  now took  it  up  heart  and  soul.4
 
-But  on  this  apparently  decisive  victory  of  capital,  followed at  once  a revulsion.  The  workpeople  had  hitherto  offered  a passive,  although  inflexible  and  unremitting  resistance.  They now  protested  in  Lancashire  and  Yorkshire  in  threatening meetings.  The  pretended  Ten  Hours’  Act,  was  thus  simple humbug,  parliamentary  cheating,  had  never  existed!  The Factory  Inspectors  urgently  warned  the  Government  that  the antagonism  of  classes  had  arrived  at  an  incredible  tension.
+But  on  this  apparently  decisive  victory  of  capital,  followed at  once  a revulsion.  The  workpeople  had  hitherto  offered  a passive,  although  inflexible  and  unremitting  resistance.  They now  protested  in  Lancashire  and  Yorkshire  in  threatening meetings.  The  pretended  Ten  Hours’  Act,  was  thus  simple humbug,  parliamentary  cheating,  had  never  existed!  The
+Factory  Inspectors  urgently  warned  the  Government  that  the antagonism  of  classes  had  arrived  at  an  incredible  tension.
 Some  of  the  masters  themselves  murmured:  “ On  account  of
 
 • See  Reports,  &c.,  for  30th  April,  1849,  p.  6,  and  the  detailed  explanation  of  the “ shifting  system,”  by  Factory  Inspectors  Howell  and  Saunders,  in  “ Reports,  See.,  for 31st  October,  1848.”  See  also  the  petition  to  the  Queen  from  the  clergy  of  Ashton and  vicinity,  in  the  spring  of  1849,  against  the  “ shift  system.”
@@ -4860,13 +4926,17 @@ I I longer  than  6^  hours  a day.  But  it  secured  to  them,  on  the other 
 
 3 1.  c.,  p.  27.  On  the  whole  the  working  population,  subject  to  the  Factory  Act, has  greatly  improved  physically.  All  medical  testimony  agrees  on  this  point,  and personal  observation  at  different  times  has  convinced  me  of  it.  Nevertheless,  and exclusive  of  the  terrible  death-rate  of  children  in  the  first  years  of  their  life,  the official  reports  of  Dr.  Greenhow  show  the  unfavourable  health  condition  of  the  manufacturing districts  as  compared  with  “ agricultural  districts  of  normal  health.”  As evidence,  take  the  following  table  from  his  1861  report : —
 
-Percentage of  Adult Males  engaged in manufactures
+Percentage of  Adult
+Males  engaged in manufactures
 
 Death-rate
 
 from
 
-Pulmonary Afiections per  100,000 Males.
+Pulmonary
+Afiections
+per  100,000
+Males.
 
 Name  of  Distnct.
 
@@ -4874,11 +4944,16 @@ Death-rate
 
 from
 
-Pulmonary Affection per  100,000 Females
+Pulmonary
+Affection
+per  100,000
+Females
 
-Percentage of  Adult Females  engaged in manufactures
+Percentage of  Adult
+Females  engaged in manufactures
 
-Kind  of  Female Occupation.
+Kind  of  Female
+Occupation.
 
 14-9
 
@@ -5024,7 +5099,8 @@ tory of  Prices.”  Is  it  a scientific  advance  to  make  cowardly  concessi
 
 The  fV or  king  Day  283
 
-In  consequence  of  the  first  report  of  the  Commission  on  the employment  of  children  (1863),  the  same  fate  was  shared  by the  manufacturers  of  all  earthenwares  (not  merely  pottery), lucifer-matches,  percussion-caps,  cartridges,  carpets,  fustiancutting,  and  many  processes  included  under  the  name  of “ finishing.”  In  the  year  1863  bleaching  in  the  open  air^  and
+In  consequence  of  the  first  report  of  the  Commission  on  the employment  of  children  (1863),  the  same  fate  was  shared  by the  manufacturers  of  all  earthenwares  (not  merely  pottery), lucifer-matches,  percussion-caps,  cartridges,  carpets,  fustiancutting,  and  many  processes  included  under  the  name  of
+“ finishing.”  In  the  year  1863  bleaching  in  the  open  air^  and
 
 1862,  p.  14-15.)  Thus  defeated  by  the  very  work-people,  in  whose  name  it  pretended to  speak,  Capital  discovered,  with  the  help  of  lawyer  spectacles,  that  the  Act  of  i860, drawn  up,  like  all  the  Acts  of  Parliament  for  the  “ protection  of  labour,”  in  equivocal phrases,  gave  them  a pietext  to  exclude  from  its  working  the  calenderers  and  finishers. English  jurisprudence,  ever  the  faithful  servant  of  capital,  sanctioned  in  the Court  of  Common  Pleas  this  piece  of  pettifogging.  “ The  operatives  have  been greatly  disappointed  . . . they  have  complained  of  overwork,  and  it  is  greatly  to  be regretted  that  the  clear  intention  of  the  legislature  should  have  failed  by  reason  of  a faulty  definition.”  (1.  c.,  p.  18.)
 
@@ -5263,7 +5339,8 @@ of  this  kind,  but  also  the  surplus-labour  which  they  help  to pump  out
 
 PJRT  IV
 
-Production  of  Relative Surplus-  Value
+Production  of  Relative
+Surplus-  Value
 
 CHAPTER  XII
 
@@ -5689,7 +5766,8 @@ Tools  of  the  same  kind,  such  as  knives,  drills,  gimlets,  hammers, &c.,
 
 Division  oj  Labour  and  Manujaciure
 
-in  a singJc  process.  But a labour-process  arc  disi each  fractional  operation "acquires  m tbe  bands  of  ibe  deiaW  labourer  a suitable  and peculiar  form,  alterations  become  necessary  in  tbe  implements that  previously  served  more  than  one  purpose.  The  direction taken  by  this  change  is  determined  by  the  difficulties  experienced in  consequence  of  the  unchanged  form  of  the  implement. Manufacture  is  characterized  by  the  differentiation  of the  instruments  of  labour — a differentiation  whereby  implements of  a given  sort  acquire  fixed  shapes,  adapted  to  each particular  application,  and  by  the  specialisation  of  those  instruments, giving  to  each  special  implement  its  full  play  only in  the  hands  of  a specific  detail  labourer.  In  Birmingham alone  j'oo  varieties  of  hammers  are  produced,  and  not  only  is each  adapted  to  one  particular  process,  but  several  varieties often  serve  exclusively  for  the  different  operations  in  one  and the  same  process.  The  manufacturing  period  simplifies,  improves, 'and  multiplies  the  implements  of  labour,  by  adapting them  to  the  exclusively  special  functions  of  each  detail  labourer. * It  thus  creates  at  the  same  time  one  of  the  material conditions  for  the  existence  of  machinery,  which  consists  of  a combination  of  simple  Instruments.
+in  a singJc  process.  But a labour-process  arc  disi each  fractional  operation
+"acquires  m tbe  bands  of  ibe  deiaW  labourer  a suitable  and peculiar  form,  alterations  become  necessary  in  tbe  implements that  previously  served  more  than  one  purpose.  The  direction taken  by  this  change  is  determined  by  the  difficulties  experienced in  consequence  of  the  unchanged  form  of  the  implement. Manufacture  is  characterized  by  the  differentiation  of the  instruments  of  labour — a differentiation  whereby  implements of  a given  sort  acquire  fixed  shapes,  adapted  to  each particular  application,  and  by  the  specialisation  of  those  instruments, giving  to  each  special  implement  its  full  play  only in  the  hands  of  a specific  detail  labourer.  In  Birmingham alone  j'oo  varieties  of  hammers  are  produced,  and  not  only  is each  adapted  to  one  particular  process,  but  several  varieties often  serve  exclusively  for  the  different  operations  in  one  and the  same  process.  The  manufacturing  period  simplifies,  improves, 'and  multiplies  the  implements  of  labour,  by  adapting them  to  the  exclusively  special  functions  of  each  detail  labourer. * It  thus  creates  at  the  same  time  one  of  the  material conditions  for  the  existence  of  machinery,  which  consists  of  a combination  of  simple  Instruments.
 
 The  detail  labourer  and  his  implements  are  the  simplest elements  of  manufacture.  Let  us  now  turn  to  its  aspect  as  a whole.  V
 
@@ -5824,7 +5902,8 @@ ulations,  which  every  man  is  capable  of  doing.  They  too are  now  sever
 law  holds  good  whenever  the  decomposition  of  the  labourprocess  begets  new  and  comprehensive  functions,  that  either had  no  place  at  all,  or  only  a very  modest  one,  in  handicrafts.
 The  fall'  in  the  value  of  labour-power,  caused  by  the  disappearance or  diminution  of  the  expenses  of  apprenticeship,  implies a direct  increase  of  surplus-value  for  the  benefit  of capital;  for  everything  that  shortens  the  necessary  labourtime required  for  the  reproduction  of  labour-power,  extends the  domain  of  surplus-labour.
 
-SECTION  4.— DIVISION  OF  LABOUR  IN  MANUFACTURE, AND  DIVISION  OF  LABOUR  IN  SOCIETY.
+SECTION  4.— DIVISION  OF  LABOUR  IN  MANUFACTURE,
+AND  DIVISION  OF  LABOUR  IN  SOCIETY.
 
 We  first  considered  the  origin  of  Manufacture,  then  its simple  elements,  then  the  detail  labourer  and  his  implements, and  finally,  the  totality  of  the  mechanism.  We  shall  now lightly  touch  upon  the  relation  between  the  division  of  labour in  manufacture,  and  the  social  division  of  labour,  which  forms the  foundation  of  all  production  of  commodities.
 
@@ -5939,7 +6018,8 @@ founded  new  guWds  by  the  side  of  the  old  ones;  all  this,  however, wi
 
 While  division  of  labour  in  society  at  large,  whether  such division  be  brought  about  or  not  by  exchange  of  commodities, is  common  to  economical  formations  of  society  the  most  diverse, division  of  labour  in  the  workshop,  as  practised  by  manufacture, is  a special  creation  of  the  capitalist  mode  of  production alone.
 
-SECTION  5.— THE  CAPITALISTIC  CHARACTER  OF MANUFACTURE.
+SECTION  5.— THE  CAPITALISTIC  CHARACTER  OF
+MANUFACTURE.
 
 An  increased  number  of  labourers  under  the  control  of  one capitalist  is  the  natural  starting-point,  as  well  of  co-operation generally,  as  of  manufacture  in  particular.  But  the  division  of labour  in  manufacture  makes  this  increase  in  the  number  of workmen  a technical  necessity.  The  minimum  number  that any  given  capitalist  is  bound  to  employ  is  here  prescribed  by the  previously  established  division  of  labour.  On  the  other hand,  the  advantages  of  further  division  are  obtainable  only by  adding  to  the  number  of  workmen,  and  this  can  be  done only  by  adding  multiples  of  the  various  detail  groups.  But an  increase  in  the  variable  component  of  the  capital  employed necessitates  an  increase  in  its  constant  component,  too,  in  the workshops,  implements,  &c.,  and,  in  particular,  in  the  raw material,  the  call  for  which  grows  quicker  than  the  number  of workmen.  The  quantity  of  it  consumed  in  a given  time,  by  a given  amount  of  labour,  increases  in  the  same  ratio  as  does  the productive  power  of  that  labour  in  consequence  of  its  division.
 Hence,  it  is  a law,  based  on  the  very  nature  of  manufacture,
@@ -5982,7 +6062,8 @@ In  manufacture,  in  order  to  make  the  collective  labourer, and  through  
 “ Ignorance  is  the  mother  of  industry  as  well  as  of  superstition.
 Reflection  and  fancy  are  subject  to  err;  but  a habit  of  moving the  hand  or  the  foot  is  independent  of  either.  Manufactures, accordingly,  prosper  most  where  the  mind  is  least  consulted, and  where  the  workshop  may  ...  be  considered  as  an  engine, the  parts  of  which  are  men.”*  As  a matter  of  fact,  some few  manufacturers  in  the  middle  of  the  1 8th  century  preferred, for  certain  operations  that  were  trade  secrets,  to  employ  halfidiotic  persons. 2
 
-“ The  understandings  of  the  greater  part  of  men,”  says Adam  Smith,  “ are  necessarily  formed  by  their  ordinary  employments. The  man  whose  whole  life  is  spent  in  performing  a few  simple  operations  . . . has  no  occasion  to  exert  his  understanding  He  generally  becomes  as  stupid  and  ignorant  as
+“ The  understandings  of  the  greater  part  of  men,”  says
+Adam  Smith,  “ are  necessarily  formed  by  their  ordinary  employments. The  man  whose  whole  life  is  spent  in  performing  a few  simple  operations  . . . has  no  occasion  to  exert  his  understanding  He  generally  becomes  as  stupid  and  ignorant  as
 
 it  is  possible  for  a human  creature  to  become.”  After  describing the  stupidity  of  the  detail  labourer  he  goes  on : ” The  uniformity of  his  stationary  life  naturally  corrupts  the  courage  of
 
@@ -6103,7 +6184,8 @@ CAPITALIST  PRODUCTION
 
 PART  IF. — {Continued)
 
-Production  of  Relative Surplus-  Calue
+Production  of  Relative
+Surplus-  Calue
 
 CHAPTER  XV
 
@@ -6111,7 +6193,8 @@ MACHINERY  AND  MODERN  INDUSTRY
 
 SECTION  I.— THE  DEVELOPMENT  OF  MACHINERY
 
-John  Stuart  Mill  says  in  his  Principles  of  Political Economy:  “ It  is  questionable  if  all  the  mechanical  inventions yet  made  have  lightened  the  day’s  toil  of  any  human being. That  is,  however,  by  no  means  the  aim  of  the  capitalistic application  of  machinery.  Like  every  other  increase in  the  productiveness  of  labour,  machinery  is  intended  to cheapen  commodities,  and,  by  shortening  that  portion  of  the workipg-day,  in  which  the  labourer  works  for  himself,  to
+John  Stuart  Mill  says  in  his  Principles  of  Political
+Economy:  “ It  is  questionable  if  all  the  mechanical  inventions yet  made  have  lightened  the  day’s  toil  of  any  human being. That  is,  however,  by  no  means  the  aim  of  the  capitalistic application  of  machinery.  Like  every  other  increase in  the  productiveness  of  labour,  machinery  is  intended  to cheapen  commodities,  and,  by  shortening  that  portion  of  the workipg-day,  in  which  the  labourer  works  for  himself,  to
 
 I Mill  should  have  said,  “ of  any  human  being  not  fed  by  other  people’s  labour,” for,  without  doubt,  machinery  has  greatly  increased  the  number  of  well-to-do  idlers.
 
@@ -6282,7 +6365,8 @@ In  Manufacture,  the  organisation  of  the  social  labour-process  is purely 
 Machinery,  with  a few  exceptions  to  be  mentioned  later,  operates only  by  means  of  associated  labour,  or  labour  in  common.
 Hence  the  co-operative  character  of  the  labour-process  is,  in the  latter  case,  a technical  necessity  dictated  by  the  instrument of  labour  itself.
 
-SECTION  2.— THE  VALUE  TRANSFERRED  BY  MACHINERY TO  THE  PRODUCT.
+SECTION  2.— THE  VALUE  TRANSFERRED  BY  MACHINERY
+TO  THE  PRODUCT.
 
 We  saw  that  the  productive  forces  resulting  from  co-operation and  division  of  labour  cost  capital  nothing.  They  are natural  forces  of  social  labour.  So  also  physical  forces,  like steam,  water,  &c.,  when  .appropriated  to  productive  processes cost  nothing.  But  just  as  a man  requires  lungs  to  breathe  with, so  he  requires  something  that  is  work  of  man’s  hand,  in  order to  consume  physical  forces  productively.  A water-wheel  is necessary  to  exploit  the  force  of  water,  and  a steam  engine  to
 
@@ -6396,7 +6480,8 @@ Machinery  and  Modern  Industry  391
 had  recourse  to  machinery.  The  Yankees  have  invented  a stonebreaking  machine.  The  English  do  not  make  use  of  it, because  the  “ wretch  who  does  this  work  gets  paid  for  such a small  portion  of  his  labour,  that  machinery  would  increase  the cost  of  production  to  the  capitalist.^  In  England  women  are still  occasionally  used  instead  of  horses  for  hauling  canal  boats, 3 because  the  labour  required  to  produce  horses  and  machines  is an  accurately  known  quantity,  while  that  required  to  maintain the  women  of  the  surplus  population  is  below  all  calculation.
 Hence  nowhere  do  we  find  a more  shameful  squandering  of human  labour-power  for  the  most  despicable  purposes  than  in England,  the  land  of  machinery.
 
-SECTION  3.— THE  PROXIMATE  EFFECTS  OF  MACHINERY ON  THE  WORKMAN
+SECTION  3.— THE  PROXIMATE  EFFECTS  OF  MACHINERY
+ON  THE  WORKMAN
 
 The  Starting  point  of  Modern  Industry  is,  as  we  have  shown, the  revolution  in  the  instruments  of  labour,  and  this  revolution attains  its  most  highly  developed  form  in  the  organised  system of  machinery  in  a factory.  Before  we  inquire  how  human material  is  incorporated  with  this  objective  organism,  let  us Consider  some  general  effects  of  this  revolutipn  on  the  labourer himself.
 
@@ -6700,7 +6785,8 @@ In  the  face  of  this  remarkable  intensity  of  labour  which  had already  
 
 Machinery  and  Moderrt  Industry  4 1 3
 
-duction.  The  apparent  correctness  of  their  reasons  will  be best  shown  by  the  following  contemporary  statement  by Leonard  Horner,  the  factory  inspector,  their  ever  watchful censor.
+duction.  The  apparent  correctness  of  their  reasons  will  be best  shown  by  the  following  contemporary  statement  by
+Leonard  Horner,  the  factory  inspector,  their  ever  watchful censor.
 
 “ Now,  as  the  quantity  produced  must,  in  the  main,  be  regulated by  the  speed  of  the  machinery,  it  must  be  the  interest  of the  mill  owner  to  drive  it  at  the  utmost  rate  of  speed  consistent with  these  following  conditions,  viz.,  the  preservation of  the  machinery  from  too  rapid  deterioration ; the  preservation of  the  quality  of  the  article  manufactured;  and  the  capability of  the  workman  to  follow  the  motion  without  a greater  exertion than  he  can  sustain  for  a constancy.  One  of  the  most important  problems,  therefore,  which  the  owner  of  a factory has  to  solve  is  to  find  out  the  maximum  speed  at  which  he  can run,  with  a due  regard  to  the  above  conditions.  It  frequently happens  that  he  finds  he  has  gone  too  fast,  that  breakages  and bad  work  more  than  counterbalance  the  increased  speed,  and that  he  is  obliged  to  slacken  his  pace.  I therefore  concluded, that  as  an  active  and  intelligent  millowner  would  find  out  the safe  maximum,  it  would  not  be  possible  to  produce  as  much  in eleven  hours  as  in  twelve.  I further  assumed  that  the  operative paid  by  piece  work,  would  exert  himself  to  the  utmost consistent  with  the  power  of  continuing  at  the  same  rate.”* Horner,  therefore,  came  to  the  conclusion  that  a reduction of  the  working  hours  below  twelve  would  necessarily  diminish production. 2 He  himself,  ten  years  later,  cites  his  opinion  of 1 843  in  proof  of  how  much  he  under-estimated  in  that  year the  elasticity  of  machinery,  and  of  man’s  labour-power,  both  of which  are  simultaneously  stretched  to  an  extreme  by  the compulsory  shortening  of  the  working  day.
 
@@ -6770,13 +6856,17 @@ yet  they  admit  that  the  shortening  of  the  hours  of  labour  has already
 
 3 The  following  few  figures  indicate  the  increase  in  the  " factories  ” of  the  United Kingdom  since  1848:
 
-Quantity Exported,  1848
+Quantity
+Exported,  1848
 
-Quantity Exported,  1851
+Quantity
+Exported,  1851
 
-Quantity Exported.  z8Co
+Quantity
+Exported.  z8Co
 
-Quantity Exported.  1865
+Quantity
+Exported.  1865
 
 COTTON .
 
@@ -7153,7 +7243,8 @@ manufacturers  against  the  Clauses  in  the  Factory  Acts  that  protect  the
 
 Machinery  and  Modern  Industry  427
 
-SECTION  5.— THE  STRIFE  BETWEEN  WORKMAN  AND MACHINE.
+SECTION  5.— THE  STRIFE  BETWEEN  WORKMAN  AND
+MACHINE.
 
 The  contest  between  the  capitalist  and  the  wage-labourer dates  back  to  the  very  origin  of  capital.  It  raged  on  throughout the  whole  manufacturing  period.*  But  only  since  the introduction  of  machinery  has  the  workman  fought  against  the instrument  of  labour  itself,  the  material  embodiment  of  capital.
 He  revolts  against  this  particular  form  of  the  means  of  production, as  being  the  material  basis  of  the  capitalist  mode of  production.
@@ -7174,11 +7265,13 @@ invention  might  throw  a large  number  of  workmen  on  the streets,  caused 
 In  Hamburg  it  was  burnt  in  public  by  order  of  the  Senate.
 The  Emperor  Charles  VI.,  on  9th  Feb.,  1719,  renewed  the  edict of  1685,  and  not  till  1765  was  its  use  openly  allowed  in  the Electorate  of  Saxony.  This  machine,  which  shook  Europe  to its  foundations,  was  in  fact  the  precursor  of  the  mule  and  the power-loom,  and  of  the  industrial  revolution  of  the  i8th  century. It  enabled  a totally  inexperienced  boy,  to  set  the  whole loom  with  all  its  shuttles  in  motion,  by  simply  moving  a rod backwards  and  forwards,  and  in  its  improved  form  produced from  40  to  50  pieces  at  once.
 
-About  1630,  a wind-sawmill,  erected  near  London  by  a Dutchman,  succumbed  to  the  excesses  of  the  populace.  Even as  late  as  the  beginning  of  the  i8th  century,  sawmills  driven by  water  overcame  the  opposition  of  the  people,  supported  as it  was  by  parliament,  only  with  great  difficulty.  No  sooner had  Everet  in  1758  erected  the  first  wool-shearing  machine that  was  driven  by  water-power,  than  it  was  set  on  fire  by 100,000  people  who  had  been  thrown  out  of  work.  Fifty thousand  workpeople,  who  had  previously  lived  by  carding wool,  petitioned  parliament  against  Arkwright’s  scribbling
+About  1630,  a wind-sawmill,  erected  near  London  by  a
+Dutchman,  succumbed  to  the  excesses  of  the  populace.  Even as  late  as  the  beginning  of  the  i8th  century,  sawmills  driven by  water  overcame  the  opposition  of  the  people,  supported  as it  was  by  parliament,  only  with  great  difficulty.  No  sooner had  Everet  in  1758  erected  the  first  wool-shearing  machine that  was  driven  by  water-power,  than  it  was  set  on  fire  by 100,000  people  who  had  been  thrown  out  of  work.  Fifty thousand  workpeople,  who  had  previously  lived  by  carding wool,  petitioned  parliament  against  Arkwright’s  scribbling
 
 Machinery  and  Modern  Industry  429
 
-mills  and  carding  engines.  The  enormous  destruction  of machinery  that  occurred  in  the  English  manufacturing  districts during  the  first  1 5 years  of  this  century,  chiefly  caused by  the  employment  of  the  power-loom,  and  known  as  the Luddite  movement,  gave  the  anti-jacobin  governments  of  a Sidmouth,  a Castlereagh,  and  the  like,  a pretext  for  the  most re-actionary  and  forcible  measures.  It  took  both  time  and experience  before  the  workpeople  learnt  to  distinguish  between machinery  and  its  employment  by  capital,  and  to  direct  their attacks,  not  against  the  material  instruments  of  production, but  against  the  mode  in  which  they  are  used.*
+mills  and  carding  engines.  The  enormous  destruction  of machinery  that  occurred  in  the  English  manufacturing  districts during  the  first  1 5 years  of  this  century,  chiefly  caused by  the  employment  of  the  power-loom,  and  known  as  the
+Luddite  movement,  gave  the  anti-jacobin  governments  of  a Sidmouth,  a Castlereagh,  and  the  like,  a pretext  for  the  most re-actionary  and  forcible  measures.  It  took  both  time  and experience  before  the  workpeople  learnt  to  distinguish  between machinery  and  its  employment  by  capital,  and  to  direct  their attacks,  not  against  the  material  instruments  of  production, but  against  the  mode  in  which  they  are  used.*
 
 The  contests  about  wages  in  Manufacture,  presuppose  manfacture,  and  are  in  no  sense  directed  against  its  existence.  The opposition  against  the  establishment  of  new  manufactures,  proceeds from  the  guilds  and  privileged  towns,  not  from  the  workpeople. Hence  the  writers  of  the  manufacturing  period  treat the  division  of  labour  chiefly  as  a means  of  virtually  supplying a deficiency  of  labourers,  and  not  as  a means  of  actually  displacing those  in  work.  This  distinction  is  self-evident.  If  it  be said  that  100  millions  of  people  would  be  required  in  England to  spin  with  the  old  spinning-wheel  the  cotton  that  is  now  spun with  mules  by  500,000  people,  this  does  not  mean  that  the mules  took  the  place  of  those  millions  who  never  existed.  It means  only  this,  that  many  millions  of  workpeople  would  be  required to  replace  the  spinning  machinery.  If,  on  the  other hand,  we  say,  that  in  England  the  power-loom  threw  800,000 weavers  on  the  streets,  we  do  not  refer  to  existing  machinery, that  would  have  to  be  replaced  by  a definite  number  of  workpeople, but  to  a number  of  weavers  in  existence  who  were actually  replaced  or  displaced  by  the  looms.  During  the  manufacturing period,  handicraft  labour,  altered  though  it  was  by division  of  labour,  was  yet  the  basis.  The  demands  of  the new  colonial  markets  could  not  be  satisfied  owing  to  the relatively  small  number  of  town  operatives  handed  down  from the  middle  ages,  and  the  manufactures  proper  opened  out  new
 
@@ -7259,7 +7352,8 @@ English  manufacturers,  immediately  after  the  termination  of  the  American
 
 Machinery  and  Modern  Industry  435
 
-The  following  table  shows  the  total  result  of  the  mechanical improvements  in  the  English  cotton  industry  due  to  the American  Civil  War.
+The  following  table  shows  the  total  result  of  the  mechanical improvements  in  the  English  cotton  industry  due  to  the
+American  Civil  War.
 
 NUMBER  OF  FACTORIES.
 
@@ -7456,7 +7550,8 @@ capitalists  sought  deliverance  from  this  intolerable  bondage  ” [namely 
 
 improvements  in  machinery  are  gradual.”  “ It  ” (improvement in  machinery)  “ is  said  to  lower  the  rate  of  earnings  of adults  by  displacing  a portion  of  them,  and  thus  rendering  their number  superabundant  as  compared  with  the  demand  for  their labour.  It  certainly  augments  the  demand  for  the  labour  of children  and  increases  the  rate  of  their  wages.”  On  the other  hand,  this  sarne  dispenser  of  consolation  defends  the lowness  of  the  children’s  wages  on  the  ground  that  it  prevents parents  from  sending  their  children  at  too  early  an  age into  the  factory.  The  whole  of  his  book  is  a vindication  of  a working  day  of  unrestricted  length;  that  Parliament  should forbid  children  of  13  years  to  be  exhausted  by  working  12 hours  a day,  reminds  his  liberal  soul  of  the  darkest  days  of  the middle  ages.  This  does  not  prevent  him  from  calling  upon the  factory  operatives  to  thank  Providence,  who  by  means  of machinery  has  given  them  the  leisure  to  think  of  their ” immortal  interests.
 
-SECTION  6.— THE  THEORY  OF  COMPENSATION  AS  REGARDS THE  WORKPEOPLE  DISPLACED  BY  MACHINERY.
+SECTION  6.— THE  THEORY  OF  COMPENSATION  AS  REGARDS
+THE  WORKPEOPLE  DISPLACED  BY  MACHINERY.
 
 James  Mill,  MacCulloch,  Torrens,  Senior,  John  Stuart  Mill, and  a whole  series  besides,  of  bourgeois  political  economists, insist  that  all  machinery  that  displaces  workmen,  simultaneously and  necessarily  sets  free  an  amo;jnt  of  capital adequate  to  employ  the  same  identical  workmen. ^
 
@@ -7576,13 +7671,15 @@ If  we  deduct  from  this  population  all  who  are  too  old  or  too young  
 
 PERSONS
 
-Agricultural  labourers  (including  shepherds, farm  servants,  and  maidservants living  in  the  houses  of  farmers)  1,098,261 All  who  are  employed  in  cotton,  woollen, worsted,  flax,  hemp,  silk,  and jute  factories,  in  stocking  making and  lace  making  by  machinery  . 642,607^
+Agricultural  labourers  (including  shepherds, farm  servants,  and  maidservants living  in  the  houses  of  farmers)  1,098,261
+All  who  are  employed  in  cotton,  woollen, worsted,  flax,  hemp,  silk,  and jute  factories,  in  stocking  making and  lace  making  by  machinery  . 642,607^
 
 All  who  are  employed  in  coal  mines
 
 and  metal  mines  ....  565,835
 
-All  who  are  employed  in  metal  works (blast-furnaces,  rolling  mills,  &c.), and  metal  manufactures  of  every  kind  396,998^
+All  who  are  employed  in  metal  works
+(blast-furnaces,  rolling  mills,  &c.), and  metal  manufactures  of  every  kind  396,998^
 
 The  servant  class  ....  1,208,648^
 
@@ -7650,7 +7747,8 @@ So  long  as,  in  a given  branch  of  industry,  the  factory  system extends 
 
 Machinery  and  Modern  Industry  453
 
-being  constantly  created,  and  is  ever  on  the  look-out  for  new investments.  The  special  advantages  of  this  first  period  of  fast and  furious  activity  are  felt  in  every  branch  of  production that  machinery  invades.  So  soon,  however,  as  the  factory system  has  gained  a certain  breadth  of  footing  and  a definite degree  of  maturity,  and,  especially,  so  soon  as  its  technical basis,  machinery,  is  itself  produced  by  machinery;  so  soon  as coal  mining  and  iron  mining,  the  metal  industries,  and  the means  of  transport  have  been  revolutionised,  so  soon,  in  short, as  the  general  conditions  requisite  for  production  by  the modern  industrial  system  have  been  established,  this  mode of  production  acquires  an  elasticity,  a capacity  for  sudden extension  by  leaps  and  bounds  that  finds  no  hindrance  except in  the  supply  of  raw  material  and  in  the  disposal  of  the  produce. On  the  one  hand,  the  immediate  effect  of  machinery  is to  increase  the  supply  of  raw  material  in  the  same  way,  for example,  as  the  cotton  gin  augmented  the  production  of cotton. I On  the  other  hand,  the  cheapness  of  the  articles  produced by  machinery,  and  the  improved  means  of  transport and  communication  furnish  the  weapons  for  conquering  foreign markets.  By  ruining  handicraft  production  in  other  countries, machinery  forcibly  converts  them  into  fields  for  the  supply  of its  raw  material.  In  this  way  East  India  was  compelled  to produce  cotton,  wool,  hemp,  jute,  and  indigo  for  Great Britain. 2 By  constantly  making  a part  of  the  hands  “ supernumerary,” modern  industry,  in  all  countries  where  it  has taken  root,  gives  a spur  to  emigration  and  to  the  colonization of  foreign  lands,  which  are  thereby  converted  into  settlements for  growing  the  raw  material  of  the  mother  country;  just  as Australia,  for  example,  was  converted  into  a colony  for  growing W00I.3  A new  and  international  division  of  labour,  a division
+being  constantly  created,  and  is  ever  on  the  look-out  for  new investments.  The  special  advantages  of  this  first  period  of  fast and  furious  activity  are  felt  in  every  branch  of  production that  machinery  invades.  So  soon,  however,  as  the  factory system  has  gained  a certain  breadth  of  footing  and  a definite degree  of  maturity,  and,  especially,  so  soon  as  its  technical basis,  machinery,  is  itself  produced  by  machinery;  so  soon  as coal  mining  and  iron  mining,  the  metal  industries,  and  the means  of  transport  have  been  revolutionised,  so  soon,  in  short, as  the  general  conditions  requisite  for  production  by  the modern  industrial  system  have  been  established,  this  mode of  production  acquires  an  elasticity,  a capacity  for  sudden extension  by  leaps  and  bounds  that  finds  no  hindrance  except in  the  supply  of  raw  material  and  in  the  disposal  of  the  produce. On  the  one  hand,  the  immediate  effect  of  machinery  is to  increase  the  supply  of  raw  material  in  the  same  way,  for example,  as  the  cotton  gin  augmented  the  production  of cotton. I On  the  other  hand,  the  cheapness  of  the  articles  produced by  machinery,  and  the  improved  means  of  transport and  communication  furnish  the  weapons  for  conquering  foreign markets.  By  ruining  handicraft  production  in  other  countries, machinery  forcibly  converts  them  into  fields  for  the  supply  of its  raw  material.  In  this  way  East  India  was  compelled  to produce  cotton,  wool,  hemp,  jute,  and  indigo  for  Great
+Britain. 2 By  constantly  making  a part  of  the  hands  “ supernumerary,” modern  industry,  in  all  countries  where  it  has taken  root,  gives  a spur  to  emigration  and  to  the  colonization of  foreign  lands,  which  are  thereby  converted  into  settlements for  growing  the  raw  material  of  the  mother  country;  just  as Australia,  for  example,  was  converted  into  a colony  for  growing W00I.3  A new  and  international  division  of  labour,  a division
 
 > Other  ways  in  which  machinery  affects  the  production  of  raw  material  will  be
 mentioned  in  the  third  book.
@@ -7755,13 +7853,15 @@ EXPORT  OF  COTTON  FROM  THE  UNITED  STATES  TO  GREAT  BRITAIN.
 
 EXPORT  OF  CORN,  &C.,  FROM  THE  UNITED  STATES  TO  GREAT  BRITAIN.
 
-Wheat,  cwts.  .., Barley,  „
+Wheat,  cwts.  ..,
+Barley,  „
 
 Oats,  „
 
 Rye,  „
 
-Flour,  „ Buckwheat,  cwts.
+Flour,  „
+Buckwheat,  cwts.
 
 1850
 
@@ -7969,7 +8069,8 @@ Between  1815  and  1830  the  competition  with  the  continent  of Europe  and
 
 Capitalist  Production
 
-SECTION  8.— REVOLUTION  EFFECTED  IN  MANUFACTURE,  HANDI-CRAFTS, AND  DOMESTIC  INDUSTRY  BY  MODERN  INDUSTRY
+SECTION  8.— REVOLUTION  EFFECTED  IN  MANUFACTURE,  HANDI-
+CRAFTS, AND  DOMESTIC  INDUSTRY  BY  MODERN  INDUSTRY
 
 a.  Overthrow  of  Co-operation  based  on  Handicraft  and  on  the Division  of  Labour.
 
@@ -7994,7 +8095,8 @@ This  circumstance  formed  a great  hindrance  to  the  establishment of  steel
 
 factory  system  supplies  them  to  the  trade  at  from  as,  to  6ci the  gross. ^
 
-L Re-action  oj  the  Factory  System  on  Manujacture  and Domestic  Industries.
+L Re-action  oj  the  Factory  System  on  Manujacture  and
+Domestic  Industries.
 
 Along  with  the  development  of  the  factory  system  and  of the  revolution  in  agriculture  that  accompanies  it,  production in  all  the  other  branches  of  industry  not  only  extends,  but alters  its  character.  The  principle,  carried  out  in  the  factory system,  of  analysing  the  process  of  production  into  its  constituent phases,  and  of  solving  the  problems  thus  proposed  by the  application  of  mechanics,  of  chemistry,  and  of  the  whole range  of  the  natural  sciences,  becomes  the  determining  principle everywhere.  Hence,  machinery  squeezes  itself  into  the manufacturing  industries  first  for  one  detail  process,  then  for another.  Thus  the  solid  crystal  of  their  organisation,  based  on the  old  division  of  labour,  becomes  dissolved,  and  makes  way for  constant  changes.  Independently  of  this,  a radical  change takes  place  in  the  composition  of  the  collective  labourer,  a change  of  the  persons  working  in  combination.  In  contrast with  the  manufacturing  period,  the  division  of  labour  is  thenceforth based,  wherever  possible,  on  the  employment  of  women, of  children  of  all  ages,  and  of  unskilled  labourers,  in  one  word, on  cheap  labour,  as  it  is  characteristically  called  in  England.
 This  is  the  case  not  only  with  all  production  on  a large  scale, whether  employing  machinery  or  not,  but  also  with  the  socalled  domestic  industry,  whether  carried  on  in  the  houses  of the  workpeople  or  in  small  workshops.  This  modern  so-called domestic  industry  has  nothing,  except  the  name,  in  common with  the  old-fashioned  domestic  industry,  the  existence  of which  presupposes  independent  urban  handicrafts,  independent peasant  farming,  and  above  all,  a dwelling-house  for  the
@@ -8165,7 +8267,10 @@ The  latter,  as  soon  as  they  are  grown  up,  do  not  care  a farthing, an
 
 Wages  in  the  above  industries,  miserable  as  they  are  (the maximum  wages  of  a child  in  the  straw-plait  schools  rising  in rare  cases  to  3 shillings),  are  reduced  far  below  their  nominal amount  by  the  prevalence  of  the  truck  system  everywhere,  but especially  in  the  lace  districts.*
 
-<?,  Passage  of  modern  Manufacture^  and  Domestic  Industry  into Modern  Mechanical  Industry.  The  hastening  of  this  revolution by  the  application  of  the  Factory  Acts  to  those Industries.
+<?,  Passage  of  modern  Manufacture^  and  Domestic  Industry  into
+Modern  Mechanical  Industry.  The  hastening  of  this  revo-
+lution by  the  application  of  the  Factory  Acts  to  those
+Industries.
 
 The  cheapening  of  labour-power,  by  sheer  abuse  of  the labour  of  women  and  children,  by  sheer  robbery  of  every  normal condition  requisite  for  working  and  living,  and  by  the sheer  brutality  of  over-work  and  night-work,  meets  at  last with  natural  obstacles  that  cannot  be  overstepped.  So  also, when  based  on  these  methods,  do  the  cheapening  of  commodities and  capitalist  exploitation  in  general.  So  soon  as this  point  is  at  last  reached — and  it  takes  many  years — the hour  has  struck  for  the  introduction  of  machinery,  and  for  the thenceforth  rapid  conversion  of  the  scattered  domestic  industries and  also  of  manufactures  into  factory  industries.
 
@@ -8513,7 +8618,8 @@ The  social  conditions  having  undergone  a change,  Parliament could  not  ve
 sion of  1862,  as  it  had  done  those  of  the  Commission  of  1840.
 Hence  in  1864,  when  the  Commission  had  not  yet  published more  than  a part  of  its  reports,  the  earthenware  industries (including  the  potteries),  makers  of  paper-hangings,  matches, cartridges,  and  caps,  and  fustian  cutters  were  made  subject  to the  Acts  in  force  in  the  textile  industries.  In  the  speech  from the  Throne,  on  5th  February,  1867,  the  Tory  Cabinet  of  the day  announced  the  introduction  of  Bills,*  founded  on  the final  recommendations  of  the  Commission,  which  had  completed its  labours  in  1866.
 
-On  the  15th  August,  1867,  the  Factory  Acts  Extension Act,  and  on  the  21st  August,  the  Workshops’  Regulation  Act received  the  Royal  Assent;  the  former  Act  having  reference  to large  industries,  the  latter  to  small.
+On  the  15th  August,  1867,  the  Factory  Acts  Extension
+Act,  and  on  the  21st  August,  the  Workshops’  Regulation  Act received  the  Royal  Assent;  the  former  Act  having  reference  to large  industries,  the  latter  to  small.
 
 The  former  applies  to  blast-furnaces,  iron  and  copper  mills, foundries,  machine  shops,  metal  manufactories,  gutta-percha works,  paper  mills,  glass  works,  tobacco  manufactories,  letterpress  printing  (including  newspapers),  book-binding,  in  short
 
@@ -8564,8 +8670,10 @@ It  is  a thick  folio  volume  in  which  the  Report  itself  occupies only  f
 
 The  mode  of  examining  the  witnesses  reminds  one  of  the cross-examination  of  witnesses  in  English  courts  of  justice, where  the  advocate  tries,  by  means  of  impudent,  unexpected, equivocal  and  involved  questions,  put  without  connexion,  to intimidate,  surprise,  and  confound  the  witness,  and  to  give  a forced  meaning  to  the  answers  extorted  from  him.  In  this inquiry  the  members  of  the  committee  themselves  are  the cross-examiners,  and  among  them  are  to  be  found  both  mine owners  and  mine  exploiters;  the  witnesses  are  mostly  working coalminers.  The  whole  farce  is  too  characteristic  of  the  spirit of  capital,  not  to  call  for  a few  extracts  from  this  Report.  For the  sake  of  conciseness  I have  classified  them.  I may  also add  that  every  question  and  its  answer  are  numbered  in  the English  Blue  Books.*
 
-I.  EMPLOYMENT  IN  MINES  OF  BOYS  OF  lO  YEARS  AND  UP-WARDS. In  the  mines  the  work,  inclusive  of  going  and  returning, usually  lasts  14  or  15  hours,  sometimes  even  from  3, 4,  and  5 o’clock  a.m.,  till  5 and  6 o’clock  p.m.,  (n.  6,  452,  83).
-The  adults  work  in  two  shifts,  of  eight  hours  each;  but  there is  no  alteration  with  the  boys,  on  account  of  the  expense (n.  80,  203,  204).  The  younger  boys  are  chiefly  employed  in opening  and  shutting  the  ventilating  doors  in  the  various  parts of  the  mine;  the  older  ones  are  employed  on  heavier  work,  in carrying  coal,  &c.  (n.  122,  739,  1747).  They  work  these  long hours  underground  until  their  i8th  or  22nd  year,  when  they are  put  to  miner’s  work  proper,  (n.  1 6 1 .)  Children  and  young persons  are  at  present  worse  treated,  and  harder  worked  than at  any  previous  period  (n.  1663-1667).  And  now  Hussey Vivian  (himself  an  exploiter  of  mines)  asks : “ Would  not  the opinion  of  the  workman  depend  upon  the  poverty  of  the workman’s  family.?”  Mr.  Bruce;  “Do  you  not  think  it  would  be a very  hard  case,  where  a parent  had  been  injured,  or  where
+I.  EMPLOYMENT  IN  MINES  OF  BOYS  OF  lO  YEARS  AND  UP-
+WARDS. In  the  mines  the  work,  inclusive  of  going  and  returning, usually  lasts  14  or  15  hours,  sometimes  even  from  3, 4,  and  5 o’clock  a.m.,  till  5 and  6 o’clock  p.m.,  (n.  6,  452,  83).
+The  adults  work  in  two  shifts,  of  eight  hours  each;  but  there is  no  alteration  with  the  boys,  on  account  of  the  expense (n.  80,  203,  204).  The  younger  boys  are  chiefly  employed  in opening  and  shutting  the  ventilating  doors  in  the  various  parts of  the  mine;  the  older  ones  are  employed  on  heavier  work,  in carrying  coal,  &c.  (n.  122,  739,  1747).  They  work  these  long hours  underground  until  their  i8th  or  22nd  year,  when  they are  put  to  miner’s  work  proper,  (n.  1 6 1 .)  Children  and  young persons  are  at  present  worse  treated,  and  harder  worked  than at  any  previous  period  (n.  1663-1667).  And  now  Hussey
+Vivian  (himself  an  exploiter  of  mines)  asks : “ Would  not  the opinion  of  the  workman  depend  upon  the  poverty  of  the workman’s  family.?”  Mr.  Bruce;  “Do  you  not  think  it  would  be a very  hard  case,  where  a parent  had  been  injured,  or  where
 
 * For  pp.  501-511  here,  cf.  4th  German  edition,  p.  810.  {Note  to  reprint,  ig-fS.)
 
@@ -8775,7 +8883,8 @@ not  wish  to  answer  such  a question  as  that  with  respect  to  the person
 
 Machinery  and  Modern  Industry  5 1 1
 
-In  the  year  1865  there  were  3217  coal  mines  in  Great Britain,  and  12  inspectors.  A Yorkshire  mine  owner  himself calculates  (“  Times,”  26th  January,  1867),  that  putting  on  one side  their  office  work,  which  absorbs  all  their  time,  each  mine can  be  visited  but  once  in  ten  years  by  an  inspector.  No wonder  that  explosions  have  increased  progressively,  both  in number  and  extent  (sometimes  with  a loss  of  200—300  men), during  the  last  ten  years.
+In  the  year  1865  there  were  3217  coal  mines  in  Great
+Britain,  and  12  inspectors.  A Yorkshire  mine  owner  himself calculates  (“  Times,”  26th  January,  1867),  that  putting  on  one side  their  office  work,  which  absorbs  all  their  time,  each  mine can  be  visited  but  once  in  ten  years  by  an  inspector.  No wonder  that  explosions  have  increased  progressively,  both  in number  and  extent  (sometimes  with  a loss  of  200—300  men), during  the  last  ten  years.
 
 The  very  defective  Act,  passed  in  1872,  is  the  first  that regulates  the  hours  of  labour  of  the  children  employed  m mines,  and  makes  exploiters  and  owners,  to  a certain  extent, responsible  for  so-called  accidents.
 
@@ -8842,7 +8951,8 @@ In  Book  IV.  which  treats  of  the  history  of  the  theory,  it  will be  m
 
 5 1 8 Capitalist  Production
 
-their  definition  of  a productive  labourer  changes  with  their comprehension  of  the  nature  of  surplus-value.  Thus  the Physiocrats  insist  that  only  agricultural  labour  is  productive, since  that  alone,  they  say,  yields  a surplus-value.  And  they say  so  because,  with  them,  surplus-value  has  no  existence except  in  the  form  of  rent.
+their  definition  of  a productive  labourer  changes  with  their comprehension  of  the  nature  of  surplus-value.  Thus  the
+Physiocrats  insist  that  only  agricultural  labour  is  productive, since  that  alone,  they  say,  yields  a surplus-value.  And  they say  so  because,  with  them,  surplus-value  has  no  existence except  in  the  form  of  rent.
 
 The  prolongation  of  the  working  day  beyond  the  point  at which  the  labourer  would  have  produced  just  an  equivalent for  the  value  of  his  labour-power,  and  the  appropriation  of that  surplus-labour  by  capital,  this  is  production  of  absolute surplus-value.  It  forms  the  general  groundwork  of  the  capitalist system,  and  the  starting  point  for  the  production  of  relative surplus-value.  The  latter  presupposes  that  the  working  day  is already  divided  into  two  parts,  necessary  labour,  and  surpluslabour.  In  order  to  prolong  the  surplus-labour,  the  necessary labour  is  shortened  by  methods  whereby  the  equivalent  for the  wages  is  produced  in  less  time.  The  production  of  absolute surplus-value  turns  exclusively  upon  the  length  of  the working  day;  the  production  of  relative  surplus- value,  revolutionises out  and  out  the  technical  processes  of  labour,  and  the composition  of  society.  It  therefore  presupposes  a specific mode,  the  capitalist  mode  of  production,  a mode  whichj  along with  its  methods,  means,  and  conditions,  arises  and  developes itself  spontaneously  on  the  foundation  afforded  by  the  formal subjection  of  labour  to  capital.  In  the  course  of  this  development, the  formal  subjection  is  replaced  by  the  real  subjection of  labour  to  capital.
 
@@ -8954,7 +9064,8 @@ After  thus  proving  clearly,  that  even  if  capitalist  production had  no  
 
 CHAPTER  XVII
 
-CHANGES  OF  MAGNITUDE  IN  THE  PRICE  OF LABOUR-POWER  AND  IN  SURPLUS-VALUE
+CHANGES  OF  MAGNITUDE  IN  THE  PRICE  OF
+LABOUR-POWER  AND  IN  SURPLUS-VALUE
 
 The  value  of  labour-power  is  determined  by  the  value  of  the necessaries  of  life  habitually  required  by  the  average  labourer.
 The  quantity  of  these  necessaries  is  known  at  any  given  epoch of  a given  society,  and  can  therefore  be  treated  as  a constant magnitude.  What  changes,  is  the  value  of  this  quantity.
@@ -9128,7 +9239,8 @@ Various  Formula  for  the  Fate  of  Surplus-Value  541
 
 CHAPTER  XVIII
 
-VARIOUS  FORMUI,;E  FOR  THE  RATE  OF SURPLUS-VALUE
+VARIOUS  FORMUI,;E  FOR  THE  RATE  OF
+SURPLUS-VALUE
 
 We  have  seen  that  the  rate  of  surplus-value  is  represented  by the  following  formulae.
 
@@ -9144,9 +9256,11 @@ Surplus-labour
 
 Working-day
 
-Surplus-value Value  of  the  Product
+Surplus-value
+Value  of  the  Product
 
-Surplus-product Total  Product
+Surplus-product
+Total  Product
 
 One  and  the  same  ratio  is  here  expressed  as  a ratio  of labour-times,  of  the  values  in  which  those  labour-times  are embodied,  and  of  the  products  in  which  those  values  exist.  It is  of  course  understood  that,  by  “ Value  of  the  Product,”  is meant  only  the  value  newly  created  in  a working-day,  the constant  part  of  the  value  of  the  product  being  excluded.
 
@@ -9174,7 +9288,8 @@ it,  is  divided  between  capitalist  and  labourer.  If  they  are  to be  tre
 the  surplus-labour  is  only  an  aliquot  part  of  the  working-day, or  since  surplus-value  is  only  an  aliquot  part  of  the  value created,  the  surplus-labour  must  necessarily  be  always  less than  the  working-day,  or  the  surplus-value  always  less  than the  total  value  created.  In  order,  however,  to  attain  the ratio  of  lOo:  lOO  they  must  be  equal.  In  order  that  the
 
 surplus-labour  may  absorb  the  whole  day  an  average  day of  any  week  or  year),  the  necessary  labour  must  sink  to  zero.
-But  if  the  necessary  labour  vanish,  so  too  does  the  surpluslabour,  since  it  is  only  a function  of  the  former.  The  ratio O'-  rarSS  can  therefore  never  reach  the  linvit  of Still  less  rise  to  But  not  so  the  rate  of  surplus-
+But  if  the  necessary  labour  vanish,  so  too  does  the  surpluslabour,  since  it  is  only  a function  of  the  former.  The  ratio O'-  rarSS  can  therefore  never  reach  the  linvit  of
+Still  less  rise  to  But  not  so  the  rate  of  surplus-
 
 value,  the  real  degree  of  exploitation  of  labour.  Take,  e.g.^  the
 
@@ -9203,7 +9318,8 @@ Moreover,  the  formulae  II.  can  at  any  time  be  reconverted into  formula
 
 the  necessary  labour-time  being  12  hours  less  the  surpluslabour  of  6 hours,  we  get  the  following  result.
 
-Surplus-labour  of  6 hours  loo Necessary  labour  of  6 hours  loo
+Surplus-labour  of  6 hours  loo
+Necessary  labour  of  6 hours  loo
 
 There  is  a third  formula  which  1 have  occasionally  already anticipated",  it  is
 
@@ -9217,11 +9333,13 @@ Value  of  labour-power  Necessary  labour  Paid  labour
 
 After  the  investigations  we  have  given  above,  it  is  no  longer possible  to  be  misled,  by  the  formula
 
-Unpaid  labour Paid  labour  )
+Unpaid  labour
+Paid  labour  )
 
 into  con-
 
-cluding, that  the  capitalist  pays  for  labour  and  not  for  labourpower.  This  formula  is  only  a popular  expression  for The  capitalist  pays  the  value,  so  far  as  price  coincides  with  value,  of  the  labour-power,  and  receives  in  exchange the  disposal  of  the  living  labour-power  itself.  His usufruct  is  spread  over  two  periods.  During  one  the  labourer produces  a value  that  is  only  equal  to  the  value  of  his  labourpower:  he  produces  its  equivalent.  Thus  the  capitalist  receives in  return  for  his  advance  of  the  price  of  the  labourpower,  a product  of  the  same  price.  It  is  the  same  as  if  he had  bought  the  product  ready  made  in  the  market.  During the  other  period,  the  period  of  surplus-labour,  the  usufruct  of the  labour-power  creates  a value  for  the  capitalist,  that  costs him  no  equivalent.^  This  expenditure  of  labour-power comes  to  him  gratis.  In  this  sense  it  is  that  surplus-labour can  be  called  unpaid  labour.
+cluding, that  the  capitalist  pays  for  labour  and  not  for  labourpower.  This  formula  is  only  a popular  expression  for
+The  capitalist  pays  the  value,  so  far  as  price  coincides  with  value,  of  the  labour-power,  and  receives  in  exchange the  disposal  of  the  living  labour-power  itself.  His usufruct  is  spread  over  two  periods.  During  one  the  labourer produces  a value  that  is  only  equal  to  the  value  of  his  labourpower:  he  produces  its  equivalent.  Thus  the  capitalist  receives in  return  for  his  advance  of  the  price  of  the  labourpower,  a product  of  the  same  price.  It  is  the  same  as  if  he had  bought  the  product  ready  made  in  the  market.  During the  other  period,  the  period  of  surplus-labour,  the  usufruct  of the  labour-power  creates  a value  for  the  capitalist,  that  costs him  no  equivalent.^  This  expenditure  of  labour-power comes  to  him  gratis.  In  this  sense  it  is  that  surplus-labour can  be  called  unpaid  labour.
 
 Capital,  therefore,  is  not  only,  as  Adam  Smith  says,  the  command over  labour.  It  is  essentially  the  command  over  unpaid labour.  All  surplus-value,  whatever  particular  form  (profit, interest,  or  rent),  it  may  subsequently  crystallise  into,  is  in  substance the  materialisation  of  unpaid  labour.  The  secret  of  the self-expansion  of  capital  resolves  itself  into  having  the  disposal of  a definite  quantity  of  other  people's  unpaid  labour.
 
@@ -9234,7 +9352,8 @@ Wages
 
 CHAPTER  XIX
 
-THE  TRANSFORMATION  OF  THE  VALUE (AND  RESPECTIVELY  THE  PRICE)
+THE  TRANSFORMATION  OF  THE  VALUE
+(AND  RESPECTIVELY  THE  PRICE)
 
 OF  LABOUR-POWER  INTO  WAGES
 
@@ -9590,7 +9709,8 @@ of  Coventry.  I Piece-wage  is  finally  one  of  the  chief  supports
 of  the  hour-system  described  in  the  preceding  chapter.®
 
 From  what  has  been  shown  so  far,  it  follows  that  piece-wage is  the  form  of  wages  most  in  harmony  with  the  capitalist mode  of  production.  Although  by  no  means  new — it  figures side  by  side  with  time-wages  officially  in  the  French  and English  labour  statutes  of  the  14th  century — it  only  conquers a larger  field  for  action  during  the  period  of  Manufacture, properly  so-called.  In  the  stormy  youth  of  Modern  Industry, especially  from  1797  to  18 if",  it  served  as  a lever  for  the lengthening  of  the  working  day,  and  ^he  lowering  of  wages.
-Very  important  materials  for  the  fluctuation  of  wages  during that  period  are  to  be  found  in  the  Blue-books : “ Report  and Evidence  from  the  Select  Committee  on  Petitions  respecting the  Corn  Laws,”  (Parliamentary  Session  of  1813—14),  and “ Report  from  the  Lords’  Committee,  on  the  state  of  the Growth,  Commerce,  and  Consumption  of  Grain,  and  all  Laws relating  thereto,”  (Session  of  1814-15).  Here  we  find  documentary evidence  of  the  constant  lowering  of  the  price  of labour  from  the  beginning  of  the  Anti-Jacobin  War.  In  the
+Very  important  materials  for  the  fluctuation  of  wages  during that  period  are  to  be  found  in  the  Blue-books : “ Report  and Evidence  from  the  Select  Committee  on  Petitions  respecting the  Corn  Laws,”  (Parliamentary  Session  of  1813—14),  and
+“ Report  from  the  Lords’  Committee,  on  the  state  of  the Growth,  Commerce,  and  Consumption  of  Grain,  and  all  Laws relating  thereto,”  (Session  of  1814-15).  Here  we  find  documentary evidence  of  the  constant  lowering  of  the  price  of labour  from  the  beginning  of  the  Anti-Jacobin  War.  In  the
 
 * “ Le  travail  des  Compagnons-artisans  sera  r^gle  k la  journ&  ou  k la  pifece  . . .
 Ces  tnaltres-artisans  savent  k peu  pr4s  cotnbien  d’ouvrage  un  compagnon-artisan  pcut faire  par  jour  dans  chaque  mdtier,  et  les  payent  souvent  k proportion  de  I’ouvrage qu’ils  fontj  ainsi  ces  compagnons  travaillent  autant  qu’ils  peu  vent,  pour  leur  propre intdrfit,  sans  autre  inspection."  (Cantillon,  Essai  sur  la  Nature  du  Commerce cn  g^n^ral,  Amst.  Ed.,  1756,  pp.  185  and  202.  The  first  edition  appeared  m 1755.)
@@ -9959,7 +10079,8 @@ Simple  'Reproduction  587
 
 mechanics  employed  in  machine  making  was,  in  England,  forbidden, under  grievous  pains  and  penalties.
 
-The  reproduction  of  the  working  class  carries  with  it  the accumulation  of  skill,  that  is  handed  down  from  one  generation to  another. I To  what  extent  the  capitalist  reckons  the  existence of  such  a skilled  class  among  the  factors  of  production that  belong  to  him  by  right,  and  to  what  extent  he  actually regards  it  as  the  reality  of  his  variable  capital,  is  seen  so  soon as  a crisis  threatens  him  with  its  loss.  In  consequence  of  the civil  war  in  the  United  States  and  of  the  accompanying  cotton famine,  the  majority  of  the  cotton  operatives  in  Lancashire were,  as  is  well  known,  thrown  out  of  work.  Both  from  the working-class  itself,  and  from  other  ranks  of  society,  there  arose a cry  for  State  aid,  or  for  voluntary  national  subscriptions,  in order  to  enable  the  “ superfluous  ” hands  to  emigrate  to  the colonies  or  to  the  United  States.  Thereupon,  the  “ Times  ” published  on  the  24th  March,  1863,  a letter  from  Edmund Potter,  a former  president  of  the  Manchester  Chamber  of Commerce.  This  letter  was  rightly  called  in  the  House  of Commons,  the  manufacturers’  manifesto. ^ We  cull  here  a few characteristic  passages,  in  which  the  proprietary  rights  of capital  over  labour-power  are  unblushingly  asserted.
+The  reproduction  of  the  working  class  carries  with  it  the accumulation  of  skill,  that  is  handed  down  from  one  generation to  another. I To  what  extent  the  capitalist  reckons  the  existence of  such  a skilled  class  among  the  factors  of  production that  belong  to  him  by  right,  and  to  what  extent  he  actually regards  it  as  the  reality  of  his  variable  capital,  is  seen  so  soon as  a crisis  threatens  him  with  its  loss.  In  consequence  of  the civil  war  in  the  United  States  and  of  the  accompanying  cotton famine,  the  majority  of  the  cotton  operatives  in  Lancashire were,  as  is  well  known,  thrown  out  of  work.  Both  from  the working-class  itself,  and  from  other  ranks  of  society,  there  arose a cry  for  State  aid,  or  for  voluntary  national  subscriptions,  in order  to  enable  the  “ superfluous  ” hands  to  emigrate  to  the colonies  or  to  the  United  States.  Thereupon,  the  “ Times  ” published  on  the  24th  March,  1863,  a letter  from  Edmund Potter,  a former  president  of  the  Manchester  Chamber  of
+Commerce.  This  letter  was  rightly  called  in  the  House  of Commons,  the  manufacturers’  manifesto. ^ We  cull  here  a few characteristic  passages,  in  which  the  proprietary  rights  of capital  over  labour-power  are  unblushingly  asserted.
 
 “ He  ” (the  man  out  of  work)  “ may  be  told  the  supply  of cotton-workers  is  too  large  ....  and  ....  must  ....  in fact  be  reduced  by  a third,  perhaps,  and  that  then  there  will  be a healthy  demand  for  the  remaining  two-thirds  ....  Public opinion  ....  urges  emigration  ....  The  master  cannot willingly  see  his  labour  supply  being  removed;  he  may  think and  perhaps  justly,  that  it  is  both  wrong  and  unsound  ....
 But  if  the  public  funds  are  to  be  devoted  to  assist  emigration, he  has  a right  to  be  heard,  and  perhaps  to  protest.”  Mr.
@@ -10016,7 +10137,8 @@ They  are  let  to  the  labourers  in  consideration  of  certain  feudal  serv
 
 CHAPTER  XXIV
 
-CONVERSION  OF  SURPLUS-VALUE  INTO CAPITAL
+CONVERSION  OF  SURPLUS-VALUE  INTO
+CAPITAL
 
 SECTION  I.— CAPITALIST  PRODUCTION  ON  A PROGRESSIVELY
 INCREASING  SCALE.  TRANSITION  OF  THE  LAWS  OF
@@ -10110,7 +10232,8 @@ We  have  seen  that  even  in  the  case  of  simple  reproduction, all  capita
 
 of  expressing  the  same  thing  to  say  that  all  existing  capital  is accumulated  or  capitalised  interest,  for  interest  is  a mere fragment  of  surplus- value.4
 
-SECTION  2.— ERRONEOUS  CONCEPTION  BY  POLITICAL  ECONOMY OF  REPRODUCTION  ON  A PROGRESSIVELY  INCREASING  SCALE
+SECTION  2.— ERRONEOUS  CONCEPTION  BY  POLITICAL  ECONOMY
+OF  REPRODUCTION  ON  A PROGRESSIVELY  INCREASING  SCALE
 
 Before  we  further  investigate  accumulation  or  the  recon ver-
 
@@ -10169,7 +10292,8 @@ production  in  the  shape  in  which  it  is  presented  to  us  after passing 
 
 For  the  rest,  it  is  a matter  of  course,  that  political  economy, acting  in  the  interests  of  the  capitalist  class,  has  not  failed  to exploit  the  doctrine  of  Adam  Smith,  viz.,  that  the  whole  of  that part  of  the  surplus  product  which  is  converted  into  capital, is  consumed  by  the  working  class.
 
-SECTION  3.— SEPARATION  OF  SURPLUS-VALUE  INTO  CAPITAL AND  REVENUE.  THE  ABSTINENCE  THEORY
+SECTION  3.— SEPARATION  OF  SURPLUS-VALUE  INTO  CAPITAL
+AND  REVENUE.  THE  ABSTINENCE  THEORY
 
 In  the  last  preceding  chapter,  we  treated  surplus-value  (or  the surplus  product)  solely  as  a fund  for  supplying  the  individual consumption  of  the  capitalist.  In  this  chapter  we  have,  so  far, treated  it  solely  as  a fund  for  accumulation.  It  is,  however, neither  the  one  nor  the  other,  but  is  both  together.  One  portion is  consumed  by  the  capitalist  as  revenue,*  the  other  is employed  as  capital,  is  accumulated.
 
@@ -10469,7 +10593,8 @@ The  General  Law  of  Capitalist  Accumulation  625
 
 CHAPTER  XXV
 
-THE  GENERAL  LAW  OF  CAPITALIST ACCUMULATION
+THE  GENERAL  LAW  OF  CAPITALIST
+ACCUMULATION
 
 SECTION  I.— THE  INCREASED  DEMAND  FOR  LABOUR-POWER
 THAT  ACCOMPANIES  ACCUMULATION,  THE  COMPOSITION
@@ -10872,7 +10997,8 @@ Poor  Law]  tends  to  destroy  the  harmony  and  beauty,  the symmetry  and  o
 
 “ The  progress  of  social  wealth,”  says  Storch,  “ begets  this useful  class  of  society  . . . which  performs  the  most  wearisome, the  vilest,  the  most  disgusting  functions,  which  takes,  in a word,  on  its  shoulders  all  that  is  disagreeable  and  servile  in life,  and  procures  thus  for  other  classes  leisure,  serenity  of mind  and  conventional  [c’est  bon!]  dignity  of  character.”^ Storch  asks  himself  in  what  then  really  consist  the  progress of  this  capitalistic  civilization  with  its  misery  and  its  degradation of  the  masses,  as  compared  with  barbarism.  He  finds but  one  answer:  security!
 
-” Thanks  to  the  advance  of  industry  and  science,”  says Sismondi,  ” every  labourer  can  produce  every  day  much  more than  his  consumption  requires.  But  at  the  same  time,  whilst his  labour  produces  wealth,  that  wealth  would,  were  he  called on  to  consume  it  himself,  make  him  less  fit  for  labour.”  According to  him,  ” nfen  ” [h^.,  non-workers]  ” would  probably prefer  to  do  without  all  artistic  perfection,  and  all  the  enjoyments that  manufactures  procure  for  us,  if  it  were  necessary that  all  should  buy  them  by  constant  toil  like  that  of  the
+” Thanks  to  the  advance  of  industry  and  science,”  says
+Sismondi,  ” every  labourer  can  produce  every  day  much  more than  his  consumption  requires.  But  at  the  same  time,  whilst his  labour  produces  wealth,  that  wealth  would,  were  he  called on  to  consume  it  himself,  make  him  less  fit  for  labour.”  According to  him,  ” nfen  ” [h^.,  non-workers]  ” would  probably prefer  to  do  without  all  artistic  perfection,  and  all  the  enjoyments that  manufactures  procure  for  us,  if  it  were  necessary that  all  should  buy  them  by  constant  toil  like  that  of  the
 
 ’ A Dissertation  on  the  Poor  Laws.  By  a Well-wisher  of  Mankind.  (The  Rev.  J.
 Townsend)  1786,  republished  Lond.  1817,  pp.  ry,  39,  41.  This  “ delicate  ” parson, from  whose  work  just  quoted,  as  well  as  from  his  “ Journey  through  Spain,’’ Malthus  often  copies  whole  pages,  himself  borrowed  the  greater  part  of  his  doctrine from  Sir  James  Steuart,  whom  he  however  alters  in  the  borrowing.  E.g.,  when Steuart  says : “ Here,  in  slavery,  was  a forcible  method  of  making  mankind  diligent,” [for  the  non- workers]  ...  “ Men  were  then  forced  to  work  ” [i.e.,  to  work  gratis
@@ -10887,7 +11013,8 @@ labourer,  . . . Exertion  to-day  is  separated  from  its  recompense; it  is 
 
 Finally  Destutt  de  Tracy,  the  fish-blooded  bourgeois doctrinaire,  blurts  out  brutally:  “ In  poor  nations  the  people are  comfortable,  in  rich  nations  they  are  generally  poor.”*
 
-SECTION  5.— ILLUSTRATIONS  OF  THE  GENERAL  LAW  OF CAPITALIST  ACCUMULATION
+SECTION  5.— ILLUSTRATIONS  OF  THE  GENERAL  LAW  OF
+CAPITALIST  ACCUMULATION
 
 (al)  England  from  1846—1866.
 
@@ -11144,9 +11271,11 @@ Smith,  and  with  the  food-allowance  of  the  cotton  operatives during  the 
 
 Both  Sexes
 
-Average  Weekly Carbon
+Average  Weekly
+Carbon
 
-Average  Weekly NiCTogen
+Average  Weekly
+NiCTogen
 
 Five  in-door  occupations  - - -
 
@@ -11637,7 +11766,8 @@ Capitalist  Production
 
 evident  that,  under  these  circumstances,  the  meagre  comforts that  Eden  still  found  in  the  cottage  of  the  agricultural  labourer, had  vanished  by  1814.’  Of  all  the  animals  kept  by  the farmer,  the  labourer,  the  instrumentum  vacate,  was,  thenceforth, the  most  oppressed,  the  worst  nourished,  the  most  brutally treated.
 
-The  same  state  of  things  went  on  quietly  until  “ the  Swing riots,  in  1830,  revealed  to  us  [/'.<?.,  the  ruling  classes]  by  the light  of  blazing  corn-stacks,  that  misery  and  black  mutinous discontent  smouldered  quite  as  fiercely  under  the  surface  of agricultural  as  of  manufacturing  England.  At  this  time, Sadler,  in  the  House  of  Commons,  christened  the  agricultural labourers  “ white  slaves,”  and  a Bishop  echoed  the  epithet  in the  Upper  House.  The  most  notable  political  economist  of that  period — E.  G.  Wakefield — says;  “The  peasant  of  the South  of  England  ...  is  not  a freeman,  nor  is  he  a slave ; he  is  a pauper.  ”3
+The  same  state  of  things  went  on  quietly  until  “ the  Swing riots,  in  1830,  revealed  to  us  [/'.<?.,  the  ruling  classes]  by  the light  of  blazing  corn-stacks,  that  misery  and  black  mutinous discontent  smouldered  quite  as  fiercely  under  the  surface  of agricultural  as  of  manufacturing  England.  At  this  time,
+Sadler,  in  the  House  of  Commons,  christened  the  agricultural labourers  “ white  slaves,”  and  a Bishop  echoed  the  epithet  in the  Upper  House.  The  most  notable  political  economist  of that  period — E.  G.  Wakefield — says;  “The  peasant  of  the South  of  England  ...  is  not  a freeman,  nor  is  he  a slave ; he  is  a pauper.  ”3
 
 The  time  just  before  the  repeal  of  the  Corn  Laws  threw new  light  on  the  condition  of  the  agricultural  labourers.  On the  one  hand,  it  was  to  the  interest  of  the  middle-class  agitators to  prove  how  little  the  Corn  Laws  protected  the  actual  producers of  the  corn.  On  the  other  hand,  the  industrial  bourgeoisie foamed  with  sullen  rage  at  the  denunciations  of  the  factory system  by  the  landed  aristocracy,  at  the  pretended  sympathy with  the  woes  of  the  factory  operatives,  of  those  utterly corrupt,  heartless,  and  genteel  loafers,  and  at  their  “diplomatic zeal  ” for  factory  legislation.  It  is  an  old  English  proverb that  “ when  thieves  fall  out,  honest  men  come  by  their own,”  and,  in  fact,  the  noisy,  passionate  quarrel  between  the two  fractions  of  the  ruling  class  about  the  question,  which  of the  two  exploited  the  labourers  the  more  shamefully,  was  on each  hand  the  midwife  of  the  truth.  Earl  Shaftesbury,  then Lord  Ashley,  was  commander-in-chief  in  the  aristocratic  philanthropic, anti-factory  campaign.  He  was,  therefore,  in  1 845,  a favourite  subject  in  the  revelations  of  the  “Morning  Chronicle” on  the  condition  of  the  agricultural  labourers.  This  journal,
 
@@ -11671,9 +11801,11 @@ Children
 Income  of.  the
 Whole  Family
 
-(/)  Weekly Rent
+(/)  Weekly
+Rent
 
-(g)  Total Weekly  W'age after  Deduction of  Rent
+(g)  Total
+Weekly  W'age after  Deduction of  Rent
 
 (*)  Weekly
 Income  per
@@ -11887,15 +12019,18 @@ t
 
 (d)  Weekly
 
-W age  of  the Children
+W age  of  the
+Children
 
 1
 
 1
 
-(r)  Weekly Income  of  the \\  hole  Family
+(r)  Weekly
+Income  of  the \\  hole  Family
 
-(/)  Weekly Kent
+(/)  Weekly
+Kent
 
 (g)  Total
 
@@ -12017,9 +12152,13 @@ Qn.intity  of
 Nitrogenous
 Ingredients
 
-Quantity of  Non-Nitrogenous Ingredients
+Quantity
+of  Non-
+Nitrogenous
+Ingredients
 
-Quantity of  Mineral Matter
+Quantity of  Mineral
+Matter
 
 'lotal
 
@@ -12264,7 +12403,8 @@ In  Basilden,  in  1851,  157  persons  lived  on  1827  acres,  in  35
 
 7 1 o Capitalist  Production
 
-houses;  at  the  end  of  ten  years,  i8o  persons  in  27  houses.  In the  parishes  of  Fingringhoe,  South  Farnbridge,  Widford, Basilden,  and  Ramsden  Crags,  in  1851,  1392  persons  were living  on  8449  acres  in  316  houses;  in  1861,  on  the  same area,  1473  persons  in  249  houses.
+houses;  at  the  end  of  ten  years,  i8o  persons  in  27  houses.  In the  parishes  of  Fingringhoe,  South  Farnbridge,  Widford,
+Basilden,  and  Ramsden  Crags,  in  1851,  1392  persons  were living  on  8449  acres  in  316  houses;  in  1861,  on  the  same area,  1473  persons  in  249  houses.
 
 (6.)  Herefordshire.
 
@@ -12502,7 +12642,8 @@ at  the  end  of  March,  1867.  It  deals  solely  with  the  agricultural.
 
 The  General  Law  oj  Capitalist  Accumulation  71  5
 
-The  gang-system  obtains  almost  exclusively  in  the  counties of  Lincoln,  Huntingdon,  Cambridge,  Norfolk,  Suffolk,  and Nottingham,  here  and  there  in  the  neighbouring  counties  of Northampton,  Bedford,  and  Rutland.  Lincolnshire  will  serve us  as  an  example.  A large  part  of  this  county  is  new  land, marsh  formerly,  or  even,  as  in  others  of  the  eastern  counties  just named,  won  lately  from  the  sea.  The  steam-engine  has  worked wonders  in  the  way  of  drainage.  What  were  once  fens  and sandbanks,  bear  now  a luxuriant  sea  of  corn  and  the  highest of  rents.  The  same  thing  holds  of  the  alluvial  lands  won  by human  endeavour,  as  in  the  island  of  Axholme  and  other parishes  on  the  banks  of  the  Trent.  In  proportion  as  the  new farms  arose,  not  only  were  no  new  cottages  built:  old  ones were  demolished,  and  the  supply  of  labour  had  to  come  from open  villages,  miles  away,  by  long  roads  that  wound  along  the sides  of  the  hills.  There  alone  had  the  population  formerly found  shelter  from  the  incessant  floods  of  the  winter-time.
+The  gang-system  obtains  almost  exclusively  in  the  counties of  Lincoln,  Huntingdon,  Cambridge,  Norfolk,  Suffolk,  and
+Nottingham,  here  and  there  in  the  neighbouring  counties  of Northampton,  Bedford,  and  Rutland.  Lincolnshire  will  serve us  as  an  example.  A large  part  of  this  county  is  new  land, marsh  formerly,  or  even,  as  in  others  of  the  eastern  counties  just named,  won  lately  from  the  sea.  The  steam-engine  has  worked wonders  in  the  way  of  drainage.  What  were  once  fens  and sandbanks,  bear  now  a luxuriant  sea  of  corn  and  the  highest of  rents.  The  same  thing  holds  of  the  alluvial  lands  won  by human  endeavour,  as  in  the  island  of  Axholme  and  other parishes  on  the  banks  of  the  Trent.  In  proportion  as  the  new farms  arose,  not  only  were  no  new  cottages  built:  old  ones were  demolished,  and  the  supply  of  labour  had  to  come  from open  villages,  miles  away,  by  long  roads  that  wound  along  the sides  of  the  hills.  There  alone  had  the  population  formerly found  shelter  from  the  incessant  floods  of  the  winter-time.
 The  labourers  that  dwell  on  the  farms  of  400--1000  acres  (they are  called  “ confined  labourers  ”)  are  solely  employed  on  such kinds  of  agricultural  work  as  is  permanent,  difficult,  and  carried on  by  aid  of  horses.  For  every  100  acres  there  is,  on  an average,  scarcely  one  cottage.  A fen  farmer,  e.g.^  gave  evidence before  the  Commission  of  Inquiry:  “I  farm  320  acres,  all  arable land.  I have  not  one  cottage  on  my  farm.  1 have  only  one labourer  on  my  farm  now.  I have  four  horsemen  lodging about.  We  get  light  work  done  by  gangs.”*  The  soil  requires much  light  field  labour,  such  as  weeding,  hoeing,  certain  processes of  manuring,  removing  of  stones,  &c.  . This  is  done  by the  gangs,  or  organised  bands  that  dwell  in  the  open  villages.
 
 The  gang  consists  of  10  to  40  or  50  persons,  women,  young persons  of  both  sexes  (13—18  years  of  age,  although  the  boys are  for  the  most  part  eliminated  at  the  age  of  13),  and children  of  both  sexes  (6—13  years  of  age).  At  the  head  is  the gang-master,  always  an  ordinary  agricultural  labourer,  generally what  is  called  a bad  lot,  a scapegrace,  unsteady,  drunken,  but with  a dash  of  enterprise  and  savoir  faire.  He  is  the  recruiting-sergeant for  the  gang,  which  works  under  him,  not  under • “ Child.  Emp.  Comm.,  VI.  Report.”  Evidence  173,  p.537.
@@ -12762,7 +12903,8 @@ include  wheat,  oats,  barley,  rye,  beans,  and  peas;  the  Green Crops,  po
 
 Table  B.
 
-INCREASE  OR  DECREASE  IN  THE  AREA  UNDER  CROPS  AND GRASS  IN  ACREAGE,
+INCREASE  OR  DECREASE  IN  THE  AREA  UNDER  CROPS  AND
+GRASS  IN  ACREAGE,
 
 Year
 
@@ -12774,7 +12916,8 @@ Green
 
 Crops.
 
-Grass  and Clover.
+Grass  and
+Clover.
 
 Fi.ax
 
@@ -13195,7 +13338,8 @@ From  the  movement  of  population  and  the  agricultural  produce of  Ireland
 
 Table  D.
 
-THE  INCOME-TAX  ON  THE  SUBJOINED  INCOMES  IN POUNDS  STERLING.
+THE  INCOME-TAX  ON  THE  SUBJOINED  INCOMES  IN
+POUNDS  STERLING.
 
 i860.
 
@@ -13422,7 +13566,8 @@ Average  Weekly  Cost  per  Head.
 
 Year  ended
 
-Provisions  and Necessaries
+Provisions  and
+Necessaries
 
 Clothing
 
@@ -13614,14 +13759,16 @@ The  General  Law  oj  Capitalist  Accumulation  735
 
 Like  all  good  things  in  this  bad  world,  this  profitable  method has  its  drawbacks.  With  the  accumulation  of  rents  in  Ireland, the  accumulation  of  the  Irish  in  America  keeps  pace.  The Irishman,  banished  by  sheep  and  ox,  reappears  on  the  other side  of  the  ocean  as  a Fenian,  and  face  to  face  with  the  old  queen of  the  seas  rises,  threatening  and  more  threatening,  the  young giant  Republic :
 
-Acerba  fata  Romanos  agunt Scelusque  fraternae  necis.
+Acerba  fata  Romanos  agunt
+Scelusque  fraternae  necis.
 
 suddenly  removed.  Apart  from  all  other  circumstances,  this  event  alone  was  sufficient to  give  a great  impulse  to  the  turning  of  Irish  arable  into  pasture  land,  to  the concentration  of  farms,  and  to  the  eviction  of  small  cultivators.  After  the  fruitfulness of  the  Irish  soil  had  been  praised  from  1815  to  1846,  and  proclaimed  loudly  as  by Nature  herself  destined  for  the  cultivation  of  wheat,  English  agronomists,  economists, politicians,  discover  suddenly  that  it  is  good  for  nothing  but  to  produce  forage.  M.
 L^once  de  Lavergne  has  hastened  to  repeat  this  on  the  other  side  of  the  Channel.  It takes  a “ serious  ” man,  li  la  Lavergne,  to  be  caught  by  such  childishness.
 
 PylRT  Fill
 
-The  So-Called  Primitive Accumulation
+The  So-Called  Primitive
+Accumulation
 
 CHAPTER  XXVI
 
@@ -13667,7 +13814,8 @@ Capitalist  Production
 
 CHAPTER  XXVII
 
-EXPROPRIATION  OF  THE  AGRICULTURAL POPULATION  FROM  THE  LAND
+EXPROPRIATION  OF  THE  AGRICULTURAL
+POPULATION  FROM  THE  LAND
 
 In  England,  serfdom  had  practically  disappeared  in  the  last part  of  the  14th  century.  The  immense  majority  of  the population!  consisted  then,  and  to  a still  larger  extent,  in  the 15th  century,  of  free  peasant  proprietors,  whatever  was  the feudal  title  under  which  their  right  of  property  was  hidden.
 In  the  larger  seignorial  domains,  the  old  bailiff,  himself  a serf, was  displaced  by  the  free  farmer.  The  wage-labourers  of agriculture  consisted  partly  of  peasants,  who  utilised  their leisure  time  by  working  on  the  large  estates,  partly  of  an independent  special  class  of  wage-labourers,  relatively  and absolutely  few  in  numbers.  The  latte, r also  were  practically at  the  same  time  peasant  farmers,  since,  besides  their  wages, they  had  alloted  to  them  arable  land  to  the  extent  of  4 or  more acres,  together  with  their  cottages.  Besides  they,  with  the rest  of  the  peasants,  enjoyed  the  usufruct  of  the  common land,  which  gave  pasture  to  their  cattle,  furnished  them  with timber,  fire-wood,  turf,  &c.*  In  all  countries  of  Europe,
@@ -13703,7 +13851,8 @@ wisdom  was  admirable,  and  the  parliament’s  at  that  time  .... they  to
 'Expropriation  of  Agricultural  Population
 
 depopulating  pasturage.”  An  Act  of  Henry  VII.,  1489,  cap. 19,  forbad  the  destruction  of  all  “ houses  of  husbandry  ” to which  at  least  20  acres  of  land  belonged.  By  an  Act,  25  Henry VIII.,  the  same  law  was  renewed.  It  recites,  among  other things,  that  many  farms  and  large  flocks  of  cattle,  especially  of sheep,  are  concentrated  in  the  hands  of  a few  men,  whereby the  rent  of  land  has  much  risen  and  tillage  has  fallen  off, churches  and  houses  have  been  pulled  down,  and  marvellous numbers  of  people  have  been  deprived  of  the  means  wherewith to  maintain  themselves  and  their  families.  The  Act,  therefore, ordains  the  rebuilding  of  the  decayed  farm-steads,  and fixes  a proportion  between  corn  land  and  pasture  land,  &c.
-An  Act  of  1533  recites  that  some  owners  possess  24,000 sheep,  and  limits  the  number  to  be  owned  to  2000. ^ The  cry of  the  people  and  the  legislation  directed,  for  150  years  after Henry  VII.,  against  the  expropriation  of  the  small  farmers  and peasants,  were  alike  fruitless.  The  secret  of  their  inefficiency Bacon,  without  knowing  it,  reveals  to  us.  “ The  device  of King  HenryVII.,”saysBacon,inhis“Essays,  Civil  and  Moral,” Essay  29,  ‘‘was  profound  and  admirable,  in  making  farms  and houses  of  husbandry  of  a standard;  that  is,  maintained  with such  a proportion  of  land  unto  them  as  may  breed  a subject  to live  in  convenient  plenty,  and  no  servile  condition,  and  to  keep the  plough  in  the  hands  of  the  owners  and  not  mere  hirelings.”*
+An  Act  of  1533  recites  that  some  owners  possess  24,000 sheep,  and  limits  the  number  to  be  owned  to  2000. ^ The  cry of  the  people  and  the  legislation  directed,  for  150  years  after Henry  VII.,  against  the  expropriation  of  the  small  farmers  and peasants,  were  alike  fruitless.  The  secret  of  their  inefficiency Bacon,  without  knowing  it,  reveals  to  us.  “ The  device  of King  HenryVII.,”saysBacon,inhis“Essays,  Civil  and  Moral,”
+Essay  29,  ‘‘was  profound  and  admirable,  in  making  farms  and houses  of  husbandry  of  a standard;  that  is,  maintained  with such  a proportion  of  land  unto  them  as  may  breed  a subject  to live  in  convenient  plenty,  and  no  servile  condition,  and  to  keep the  plough  in  the  hands  of  the  owners  and  not  mere  hirelings.”*
 
 • In  his  “ Utopia,”  Thomas  More  says,  that  in  England  ” your  shepe  that  were wont  to  be  so  meke  and  tame,  and  so  smal  eaters,  now,  as  I heare  saye,  be  become  so great  devourers  and  so  wylde  that  they  eate  up,  and  swallow  downe,  the  very  men themselfes.”  “ Utopia,”  transl.  by  Robinson,  ed.  Arber,  Lond.,  1869,  p.  41.
 
@@ -14156,7 +14305,8 @@ Capital  CC*
 ful  in  plantation-colonies  destined  for  export  trade  only,  such as  the  West  Indies,  and  in  rich  and  well-populated  countries, such  as  Mexico  and  India,  that  were  given  oyer  to  plunder.
 But  even  in  the  colonies  properly  so-called,  the  Christian character  of  primitive  accumulation  did  not  belie  itself.  Those sober  virtuosi  of  Protestantism,  the  Puritans  of  New  England, in  1 703,  by  decrees  of  their  assembly  set  a premium  of  ,^40  on every  Indian  scalp  and  every  captured  red-skin:  in  1720  a premium  of  ,^100  on  every  scalp;  in  1 744,  after  Massachusetts-Bay  had  proclaimed  a certain  tribe  as  rebels,  the  following prices:  for  a male  scalp  of  12  years  and  upwards  £\oq  (new currency),  for  a male  prisoner  ;(^io5,  for  women  and  children prisoners  ,^50,  for  scalps  of  women  and  children  Some
 
-decades  later,  the  colonial  system  took  its  revenge  on  the  descendants of  the  pious  pilgrim  fathers,  who  had  grown seditious  in  the  meantime.  At  English  instigation  and  for English  pay  they  were  tomahawked  by  red-skins.  The British  Parliament  proclaimed  blood-hounds  and  scalping  as “ means  that  God  and  Nature  had  given  into  its  hand.”
+decades  later,  the  colonial  system  took  its  revenge  on  the  descendants of  the  pious  pilgrim  fathers,  who  had  grown seditious  in  the  meantime.  At  English  instigation  and  for English  pay  they  were  tomahawked  by  red-skins.  The
+British  Parliament  proclaimed  blood-hounds  and  scalping  as “ means  that  God  and  Nature  had  given  into  its  hand.”
 
 The  colonial  system  ripened,  like  a hot-house,  trade  'and navigation.  The  “ societies  Monopolia  ” of  Luther  were powerful  levers  for  concentration  of  capital.  The  colonies  secured a market  for  the  budding  manufactures,  and,  through the  monopoly  of  the  market,  an  increased  accumulation.  The treasures  captured  outside  Europe  by  undisguised  looting, enslavement,  and  murder,  floated  back  to  the  mother-country and  were  there  turned  into  capital.  Holland,  which  first  fully developed  the  colonial  system,  in  1648  stood  already  in  the acme  of  its  commercial  greatness.  It  was  “ in  almost  exclusive possession  of  the  East  Indian  trade  and  the  commerce  between the  south-east  and  north-west  of  Europe.  Its  fisheries, marine,  manufactures,  surpassed  those  of  any  other  country.
 The  total  capital  of  the  Republic  was  probably  more  important than  that  of  all  the  rest  of  Europe  put  together.”  Giilich  forgets to  add  that  by  1648,  the  people  of  Holland  were  more overworked,  poorer  and  more  brutally  oppressed  than  those  of all  the  rest  of  Europe  put  together.
@@ -14223,11 +14373,14 @@ When  Sii  R.  Peel,  (father  of  the  “ minister  of  plausibility  ”),  b
 Genesis  oj  the  Industrial  Capitalist  785
 
 to  capitalistic  accumulation.  Read,  e.g.^  the  naive  Annals  of Commerce  of  the  worthy  A.  Anderson.  Here  it  is  trumpeted forth  as  a triumph  of  English  statecraft  that  at  the  Peace  of Utrecht,  England  extorted  from  the  Spaniards  by  the  Asiento Treaty  the  privilege  of  being  allowed  to  ply  the  negro-trade, until  then  only  carried  on  between  Africa  and  the  English West  Indies,  between  Africa  and  Spanish  America  as  well.
-England  thereby  acquired  the  right  of  supplying  Spanish America  until  1743  with  4800  negroes  yearly.  This  threw,  at the  same  time,  an  official  cloak  over  British  smuggling.  Liverpool waxed  fat  on  the  slave-trade.  This  was  its  method  of primitive  accumulation.  And,  even  to  the  present  day,  Liverpool “respectability”  is  the  Pindar  of  the  slave-trade  which — compare  the  work  of  Aikin  [1795]  already  quoted — “has  coincided with  that  spirit  of  bold  adventure  which  has  characterised the  trade  of  Liverpool  and  rapidly  carried  it  to  its  present  state of  prosperity;  has  occasioned  vast  employment  for  shipping  and sailors,  and  greatly  augmented  the  demand  for  the  manufactures of  the  country  ” (p.  339).  Liverpool  employed  in  the slave  trade,  in  1730,  15  ships;  in  1751,  53;  in  1760,  74;  in 1770,  96;  and  in  1792,  132.
+England  thereby  acquired  the  right  of  supplying  Spanish
+America  until  1743  with  4800  negroes  yearly.  This  threw,  at the  same  time,  an  official  cloak  over  British  smuggling.  Liverpool waxed  fat  on  the  slave-trade.  This  was  its  method  of primitive  accumulation.  And,  even  to  the  present  day,  Liverpool “respectability”  is  the  Pindar  of  the  slave-trade  which — compare  the  work  of  Aikin  [1795]  already  quoted — “has  coincided with  that  spirit  of  bold  adventure  which  has  characterised the  trade  of  Liverpool  and  rapidly  carried  it  to  its  present  state of  prosperity;  has  occasioned  vast  employment  for  shipping  and sailors,  and  greatly  augmented  the  demand  for  the  manufactures of  the  country  ” (p.  339).  Liverpool  employed  in  the slave  trade,  in  1730,  15  ships;  in  1751,  53;  in  1760,  74;  in 1770,  96;  and  in  1792,  132.
 
-Whilst  the  cotton  industry  introduced  child-slavery  in England,  it  gave  in  the  United  States  a stimulus  to  the  transformation of  the  earlier,  more  or  less  patriarchal  slavery,  into  a system  of  commercial  exploitation.  In  fact,  the  veiled  slavery of  the  wage-workers  in  Europe  needed,  for  its  pedestal,  slavery pure  and  simple  in  the  new  world. ^
+Whilst  the  cotton  industry  introduced  child-slavery  in
+England,  it  gave  in  the  United  States  a stimulus  to  the  transformation of  the  earlier,  more  or  less  patriarchal  slavery,  into  a system  of  commercial  exploitation.  In  fact,  the  veiled  slavery of  the  wage-workers  in  Europe  needed,  for  its  pedestal,  slavery pure  and  simple  in  the  new  world. ^
 
-Tantae  molis  erat,  to  establish  the  “ eternal  laws  of Nature  ” of  the  capitalist  mode  of  production,  to  complete the  process  of  separation  between  labourers  and  conditions of  labour,  to  transform,  at  one  pole,  the  social  means  of production  and  subsistence  into  capital,  at  the  opposite  pole, the  mass  of  the  population  into  wage-labourers,  into  “ free labouring  poor,”  that  artificial  product  of  modern  society.*  If
+Tantae  molis  erat,  to  establish  the  “ eternal  laws  of
+Nature  ” of  the  capitalist  mode  of  production,  to  complete the  process  of  separation  between  labourers  and  conditions of  labour,  to  transform,  at  one  pole,  the  social  means  of production  and  subsistence  into  capital,  at  the  opposite  pole, the  mass  of  the  population  into  wage-labourers,  into  “ free labouring  poor,”  that  artificial  product  of  modern  society.*  If
 
 ‘ In  1790,  there  were  in  the  English  West  Indies  ten  slaves  for  one  free  man,  in the  French  fourteen  for  one,  in  the  Dutch  twenty-three  for  one.  (Henry  Brougham ;
 An  Inquiry  into  the  Colonial  Policy  of  the  European  Powers.  Edin.  1803,  vol.  II.
@@ -14241,7 +14394,8 @@ money,  according  to  Augier,*  “comes  into  the  world  with  a congenital 
 
 CHAPTER  XXXII
 
-HISTORICAL  TENDENCY  OF  CAPITALIST ACCUMULATION
+HISTORICAL  TENDENCY  OF  CAPITALIST
+ACCUMULATION
 
 What  does  the  primitive  accumulation  of  capital,  i.e.^  its  historical genesis,  resolve  itself  into?  In  so  far  as  it  is  not  immediate transformation  of  slaves  and  serfs  into  wage-labourers,  and therefore  a mere  change  of  form,  it  only  means  the  expropriation of  the  immediate  producers,  i.e.,  the  dissolution  of  private property  based  on  the  labour  of  its  owner.  Private  property, as  the  antithesis  to  social,  collective  property,  exists  only  where
 
@@ -14302,7 +14456,8 @@ I We  treat  here  of  real  Colonies,  virgin  soils,  colonised  by  free  imm
 The  Modern  Theory  oj  Colonisation  791
 
 the  sycophant  of  capital,  the  political  economist,  in  the  mothercountry,  to  proclaim  the  theoretical  identity  of  the  capitalist mode  of  production  with  its  contrary,  that  same  interest  compels him  in  the  colonies  to  make  a clean  breast  of  it,  and  to proclaim  aloud  the  antagonism  of  the  two  modes  of  production.
-To  this  end  he  proves  how  the  development  of  the  social productive  power  of  labour,  co-operation,  division  of  labour, use  of  machinery  on  a large  scale,  &c.,  are  impossible  without the  expropriation  of  the  labourers,  and  the  corresponding  transformation of  their  means  of  production  into  capital.  In  the interest  of  the  so-called  national  wealth,  he  seeks  for  artificial means  to  ensure  the  poverty  of  the  people.  Here  his  apologetic armour  crumbles  off,  bit  by  bit,  like  rotten  touchwood.  It  is the  great  merit  of  E.  G.  Wakefield  to  have  discovered,  not  anything new  about  the  Colonies,*  but  to  have  discovered  in  the Colonies  the  truth  as  to  the  conditions  of  capitalist  production in  the  mother-country.  As  the  system  of  protection  at  its origin*  attempted  to  manufacture  capitalists  artificially  in  the mother-country,  so  Wakefield’s  colonisation  theory,  which England  tried  for  a time  to  enforce  by  Acts  of  Parliament, attempted  to  effect  the  manufacture  of  wage-workers  in  the Colonies.  This  he  calls  “ systematic  colonisation.”
+To  this  end  he  proves  how  the  development  of  the  social productive  power  of  labour,  co-operation,  division  of  labour, use  of  machinery  on  a large  scale,  &c.,  are  impossible  without the  expropriation  of  the  labourers,  and  the  corresponding  transformation of  their  means  of  production  into  capital.  In  the interest  of  the  so-called  national  wealth,  he  seeks  for  artificial means  to  ensure  the  poverty  of  the  people.  Here  his  apologetic armour  crumbles  off,  bit  by  bit,  like  rotten  touchwood.  It  is the  great  merit  of  E.  G.  Wakefield  to  have  discovered,  not  anything new  about  the  Colonies,*  but  to  have  discovered  in  the Colonies  the  truth  as  to  the  conditions  of  capitalist  production in  the  mother-country.  As  the  system  of  protection  at  its origin*  attempted  to  manufacture  capitalists  artificially  in  the mother-country,  so  Wakefield’s  colonisation  theory,  which
+England  tried  for  a time  to  enforce  by  Acts  of  Parliament, attempted  to  effect  the  manufacture  of  wage-workers  in  the Colonies.  This  he  calls  “ systematic  colonisation.”
 
 First  of  all,  Wakefield  discovered  that  in  the  Colonies, property  in  money,  means  of  subsistence,  machines,  and  other means  of  production,  does  not  as  yet  stamp  a man  as  a capitalist if  there  be  wanting  the  correlative — the  wage-worker,  the other  man  who  is  compelled  to  sell  himself  of  his  own  free-will.
 He  discovered  that  capital  is  not  a thing,  but  a social  relation between  persons,  established  by  the  instrumentality  of things.3  Mr.  Peel,  he  moans,  took  with  him  from  England  to Swan  River,  West  Australia,  means  of  subsistence  and  of  pro-
@@ -14336,7 +14491,8 @@ The  Modern  Theory  oj  Colonisation  793
 
 conditions  of  labour,  i.e.^  the  co-existence  of  capital  and  wagelabour,  brought  about?  By  a social  contract  of  a quite original  kind.  “ Mankind  have  adopted  a . . . . simple  contrivance for  promoting  the  accumulation  of  capital,”  which,  of course,  since  the  time  of  Adam,  floated  in  their  imagination  as the  sole  and  final  end  of  their  existence;  “ they  have  divided themselves  into  owners  of  capital  and  owners  of  labour  ....
 This  division  was  the  result  of  concert  and  combination.”!  In one  word : the  mass  of  mankind  expropriated  itself  in  honour of  the  “accumulation  of  capital.”  Now,  one  would  think,  that this  instinct  of  self-denying  fanaticism  would  give  itself  full fling  especially  in  the  Colonies,  where  alone  exist  the  men  and conditions  that  could  turn  a social  contract  from  a dream  to  a reality.  But  why,  then,  should  “systematic  colonisation”  be called  in  to  replace  its  opposite,  spontaneous,  unregulated  colonisation ? But — but — “In  the  Northern  States  of  the  American Union,  it  may  be  doubted  whether  so  many  as  a tenth  of  the people  would  fall  under  the  description  of  hired  labourers.  . . .
-In  England  ....  the  labouring  class  compose  the  bulk  of  the people. ”2  Nay,  the  impulse  to  self-expropriation,  on  the  part of  labouring  humanity,  for  the  glory  of  capital,  exists  so  little, that  slavery,  according  to  Wakefield  himself,  is  the  sole  natural basis  of  Colonial  wealth.  His  systematic  colonisation  is  a mere ■pis  aller^  since  he  unfortunately  has  to  do  with  free  men,  not with  slaves,  “The  first  Spanish  settlers  in  Saint  Domingo  did not  obtain  labourers  from  Spain.  But,  without  labourers,  their capital  must  have  perished,  or,  at  least,  must  soon  have  been diminished  to  that  small  amount  which  each  individual  could employ  with  his  own  hands.  This  has  actually  occurred  in the  last  Colony  founded  by  Englishmen — the  Swan  River Settlement — ^where  a great  mass  of  capital,  of  seeds,  implements, and  cattle,  has  perished  for  want  of  labourers  to  use  it, and  where  no  settler  has  preserved  much  more  capital  than  he can  employ  with  his  own  hands. ”3
+In  England  ....  the  labouring  class  compose  the  bulk  of  the people. ”2  Nay,  the  impulse  to  self-expropriation,  on  the  part of  labouring  humanity,  for  the  glory  of  capital,  exists  so  little, that  slavery,  according  to  Wakefield  himself,  is  the  sole  natural basis  of  Colonial  wealth.  His  systematic  colonisation  is  a mere ■pis  aller^  since  he  unfortunately  has  to  do  with  free  men,  not with  slaves,  “The  first  Spanish  settlers  in  Saint  Domingo  did not  obtain  labourers  from  Spain.  But,  without  labourers,  their capital  must  have  perished,  or,  at  least,  must  soon  have  been diminished  to  that  small  amount  which  each  individual  could employ  with  his  own  hands.  This  has  actually  occurred  in the  last  Colony  founded  by  Englishmen — the  Swan  River
+Settlement — ^where  a great  mass  of  capital,  of  seeds,  implements, and  cattle,  has  perished  for  want  of  labourers  to  use  it, and  where  no  settler  has  preserved  much  more  capital  than  he can  employ  with  his  own  hands. ”3
 
 We  have  seen  that  the  expropriation  of  the  mass  of  the  people from  the  soil  forms  the  basis  of  the  capitalist  mode  of  production.
 The  essence  of  a free  colony,  on  the  contrary,  consists  in  this — • 1.  c.,  vol.  i.,  p.  i8.  ! I.  c.,  pp.  42,  43,  44.  3 1.  c.,  vol.  ii.,  p.  5.
@@ -14367,7 +14523,8 @@ Few,  even  of  those  whose  lives  are  unusually  long,  can  accumu-
 
 796  Capitalist  Production
 
-late  great  masses  of  wealth.”^  The  labourers  most  distinctly decline  to  allow  the  capitalist  to  abstain  from  the  payment  of the  greater  part  of  their  labour.  It  avails  him  nothing,  if  he is  so  cunning  as  to  import  from  Europe,  with  his  own  capital, his  own  wage-workers.  They  soon  “ cease  ...  to  be  labourers for  hire ; they  . . . become  independent  landowners,  if  not  competitors with  their  former  masters  in  the  labour  market. ”2 Think  of  the  horror!  The  excellent  capitalist  has  imported bodily  from  Europe,  with  his  own  good  money,  his  own competitors!  The  end  of  the  world  has  come!  No  wonder Wakefield  laments  the  absence  of  all  dependence  and  of  all sentiment  of  dependence  on  the  part  of  the  wage-workers in  the  colonies.  On  account  of  the  high  wages,  says  his disciple,  Merivale,  there  is  in  the  colonies  “ the  urgent  desire for  cheaper  and  more  subservient  labourers — for  a class  to whom  the  capitalist  might  dictate  terms,  instead  of  being dictated  to  by  them.  ...  In  ancient  civilized  countries  the labourer,  though  free,  is  by  a law  of  nature  dependent  on capitalists;  in  colonies  this  dependence  must  be  created  by artificial  means. ”3
+late  great  masses  of  wealth.”^  The  labourers  most  distinctly decline  to  allow  the  capitalist  to  abstain  from  the  payment  of the  greater  part  of  their  labour.  It  avails  him  nothing,  if  he is  so  cunning  as  to  import  from  Europe,  with  his  own  capital, his  own  wage-workers.  They  soon  “ cease  ...  to  be  labourers for  hire ; they  . . . become  independent  landowners,  if  not  competitors with  their  former  masters  in  the  labour  market. ”2 Think  of  the  horror!  The  excellent  capitalist  has  imported bodily  from  Europe,  with  his  own  good  money,  his  own competitors!  The  end  of  the  world  has  come!  No  wonder
+Wakefield  laments  the  absence  of  all  dependence  and  of  all sentiment  of  dependence  on  the  part  of  the  wage-workers in  the  colonies.  On  account  of  the  high  wages,  says  his disciple,  Merivale,  there  is  in  the  colonies  “ the  urgent  desire for  cheaper  and  more  subservient  labourers — for  a class  to whom  the  capitalist  might  dictate  terms,  instead  of  being dictated  to  by  them.  ...  In  ancient  civilized  countries  the labourer,  though  free,  is  by  a law  of  nature  dependent  on capitalists;  in  colonies  this  dependence  must  be  created  by artificial  means. ”3
 
 What  is  now,  according  to  Wakefield,  the  consequence  of
 
@@ -14409,7 +14566,8 @@ The  Modern  Theory  of  Colonisation
 owners  until  others  had  followed  to  take  their  place. This “sufficient  price  for  the  land”  is  nothing  but  a euphemistic  circumlocution for  the  ransom  which  the  labourer  pays  to  the capitalist  for  leave  to  retire  from  the  wage-labour  market  to  the land.  First,  he  must  create  for  the  capitalist  “capital,”  with which  the  latter  may  be  able  to  exploit  more  labourers;  then  he must  place,  at  his  own  expense,  a locum  tenens  on  the  labour market,  whom  the  Government  forwards  across  the  sea  for  the benefit  of  his  old  master,  the  capitalist.
 
 It  is  very  characteristic  that  the  English  Government  for years  practised  this  method  of  “primitive  accumulation,”  prescribed by  Mr.  Wakefield  expressly  for  the  use  of  the  colonies.
-The  fiasco  was,  of  course,  as  complete  as  that  of  Sir  Robert Peel’s  Bank  Act.  The  stream  of  emigration  was  only  diverted from  the  English  colonies  to  the  United  States.  Meanwhile, the  advance  of  capitalistic  production  in  Europe,  accompanied by  increasing  Government  pressure,  has  rendered  Wakefield’s recipe  superfluous.  On  the  one  hand,  the  enormous  and  ceaseless stream  of  men,  year  after  year  driven  upon  America,  leaves behind  a stationary  sediment  in  the  east  of  the  United  States, the  wave  of  immigration  from  Europe  throwing  men  on  the labour  market  there  more  rapidly  than  the  wave  of  emigration westwards  can  wash  them  away.  On  the  other  hand,  the American  Civil  War  brought  in  its  train  a colossal  national debt,  and,  with  it,  pressure  of  taxes,  the  rise  of  the  vilest financial  aristocracy,  the  squandering  of  a huge  part  of  the public  land  on  speculative  companies  for  the  exploitation  of railways,  mines,  &c.,  in  brief,  the  most  rapid  centralisation  of capital.  The  great  republic  has,  therefore,  ceased  to  be  the promised  land  for  emigrant  labourers.  Capitalistic  production advances  there  with  giant  strides,  even  though  the  lowering  of wages  and  the  dependence  of  the  wage-worker  are  yet  far  from being  brought  down  to  the  normal  European  level.  The shameless  lavishing  of  uncultivated  colonial  land  on  aristocrats and  capitalists  by  the  Government,  so  loudly  denounced  even by  Wakefield,  has  produced,  especially  in  Australia, * in  con-
+The  fiasco  was,  of  course,  as  complete  as  that  of  Sir  Robert Peel’s  Bank  Act.  The  stream  of  emigration  was  only  diverted from  the  English  colonies  to  the  United  States.  Meanwhile, the  advance  of  capitalistic  production  in  Europe,  accompanied by  increasing  Government  pressure,  has  rendered  Wakefield’s recipe  superfluous.  On  the  one  hand,  the  enormous  and  ceaseless stream  of  men,  year  after  year  driven  upon  America,  leaves behind  a stationary  sediment  in  the  east  of  the  United  States, the  wave  of  immigration  from  Europe  throwing  men  on  the labour  market  there  more  rapidly  than  the  wave  of  emigration westwards  can  wash  them  away.  On  the  other  hand,  the
+American  Civil  War  brought  in  its  train  a colossal  national debt,  and,  with  it,  pressure  of  taxes,  the  rise  of  the  vilest financial  aristocracy,  the  squandering  of  a huge  part  of  the public  land  on  speculative  companies  for  the  exploitation  of railways,  mines,  &c.,  in  brief,  the  most  rapid  centralisation  of capital.  The  great  republic  has,  therefore,  ceased  to  be  the promised  land  for  emigrant  labourers.  Capitalistic  production advances  there  with  giant  strides,  even  though  the  lowering  of wages  and  the  dependence  of  the  wage-worker  are  yet  far  from being  brought  down  to  the  normal  European  level.  The shameless  lavishing  of  uncultivated  colonial  land  on  aristocrats and  capitalists  by  the  Government,  so  loudly  denounced  even by  Wakefield,  has  produced,  especially  in  Australia, * in  con-
 
 * 1.  c.,  p.  45.
 
@@ -14427,7 +14585,8 @@ THE  END.
 
 Supplement  ip^8
 
-Edited  with  Translations  and  Notes  by DONA  TORR
+Edited  with  Translations  and  Notes  by
+DONA  TORR
 
 Appendix  I
 
@@ -14435,7 +14594,8 @@ Changes  and  additions  made  by  Engels  to  the 4th  German  edition,  1890
 
 Appendix  II
 
-Engels’  Preface  to  the  4th  German  edition  of Capital  1890.  With  Notes,  including  extracts from  correspondence  published  by  Eleanor  Marx in  To-day
+Engels’  Preface  to  the  4th  German  edition  of
+Capital  1890.  With  Notes,  including  extracts from  correspondence  published  by  Eleanor  Marx in  To-day
 
 Appendix  III
 
@@ -14444,11 +14604,14 @@ Marx’s  Preface,  etc.  With  Notes  on  the  Russian edition  and  on  the  2
 
 Appendix  IV
 
-Engels’  Preface  to  the  3rd  German  edition Appendix  V
+Engels’  Preface  to  the  3rd  German  edition
+Appendix  V
 
-The  English  edition  of  Capital  1887.  With quotations  from  the  Letters  of  Engels,  (i)  The Background.  (2)  Capital
+The  English  edition  of  Capital  1887.  With quotations  from  the  Letters  of  Engels,  (i)  The
+Background.  (2)  Capital
 
-Index  of  Authorities  Quoted  in  “Capital,”  Vol.  I Subject  Index
+Index  of  Authorities  Quoted  in  “Capital,”  Vol.  I
+Subject  Index
 
 Capital  DD
 
@@ -14468,7 +14631,8 @@ PAGE
 
 APPENDIX  I
 
-CHANGES  AND  ADDITIONS  MADE  BY  ENGELS  IN THE  FOURTH  GERMAN  EDITION  OF  “CAPITAL”
+CHANGES  AND  ADDITIONS  MADE  BY  ENGELS  IN
+THE  FOURTH  GERMAN  EDITION  OF  “CAPITAL”
 
 The  changes  made  in  the  4th  German  edition  are  described by  Engels  in  his  Preface  (Appendix  II).  Those  which  follow here  are  those  he  enumerates,  with  his  additional  notes.  Three further  additions  have  been  taken  from  the  edition  of  the Marx-Engels-Lenin  Institute.  Except  in  these  and  in  one  or two  other  cases,  the  passages  which  follow  have  generally,  in different  translations,  been  incorporated  in  the  texts  and  notes of  the  other  existing  English  versions  of  Capital.  The  present edition  alone  gives  the  original  English  text  unaltered.  The most  important  additions  are  pp.  812  seq.  and  820  seq.  On  the text,  etc.,  see  also  pp.  824,  842,  858.
 
@@ -14479,7 +14643,8 @@ The  pages  of  the  present  edition  on  which  changes  occur  are:
 Pages,  8,  80,  90,  120,  121,  328,  425,  430,  454,  499,
 502-11,  512,  526,  598,  610,  636,  641,  645,  667.
 
-In  the  numbering  of  the  chapters  there  are  the  following differences  between  the  English  edition  and  the  4th  German edition:  The  German  edition  has  twenty-five  chapters,  the English  thirty-three:  because  (i)  the  German  edition  treats Part  II  {^he  Transformation  of  Money  into  Capital)  as  a single chapter  (Chapter  IV),  whilst  in  the  English  edition  the  three sections  became  chapters  (Chapters  IV-VI);  (2)  the  German dition  treats  our  Part  VIII  {Primitive  Accumulation)  as  a single chapter  (Chapter  XXIV)  with  the  exception  of  the  last  section {The  Modern  Theory  of  Colonization)^  which  becomes  Chapter XXV.  Thus,  after  Chapter  IV  (English  edition),  the  German chapter  numbers  are  always  “two  behind”  the  English  numbers until  the  final  section  {Primitive  Accumulation)  is  reached,  when the  English  Chapters  XXVI— XXXIII  correspond  to  the German  XXIV  and  XXV.  Part  VII  of  the  German  edition includes  Part  VIII  of  the  English  edition.
+In  the  numbering  of  the  chapters  there  are  the  following differences  between  the  English  edition  and  the  4th  German edition:  The  German  edition  has  twenty-five  chapters,  the English  thirty-three:  because  (i)  the  German  edition  treats Part  II  {^he  Transformation  of  Money  into  Capital)  as  a single chapter  (Chapter  IV),  whilst  in  the  English  edition  the  three sections  became  chapters  (Chapters  IV-VI);  (2)  the  German dition  treats  our  Part  VIII  {Primitive  Accumulation)  as  a single chapter  (Chapter  XXIV)  with  the  exception  of  the  last  section {The  Modern  Theory  of  Colonization)^  which  becomes  Chapter XXV.  Thus,  after  Chapter  IV  (English  edition),  the  German chapter  numbers  are  always  “two  behind”  the  English  numbers until  the  final  section  {Primitive  Accumulation)  is  reached,  when the  English  Chapters  XXVI— XXXIII  correspond  to  the
+German  XXIV  and  XXV.  Part  VII  of  the  German  edition includes  Part  VIII  of  the  English  edition.
 
 Page  8,  line  5 (Va,  p.  45).
 
@@ -14511,7 +14676,8 @@ After  ''^currency  of  money."  Delete  next  sentence:  “The twofold  change
 Alterations  and  Additions  made  by  Angels  805
 
 C-M,  the  money  form,  then  becomes  the  first  term of  its  last  metamorphosis  M— C,  its  re-conversion into  the  Bible.  But  each  of  these  changes  of  form is  accomplished  by  an  exchange  between  commodity and  money,  by  their  reciprocal  displacement.
-The  same  coins  which  come  into  the  seller’s  hand as  the  alienated  jorm  oj  the  commodity  leave  his  hand as  the  absolutely  alienable  jorm  oj  the  commodity.^ They  are  displaced  twice.  The  first  metamorphosis of  the  linen  puts  these  coins  into  the  weaver’s pocket,  the  second  fetches  them  out  again.  The  two inverse  changes  of  form  undergone  by  the  same  commodity are  thus  reflected  in  the  displacement  of  the same  coin,  twice  repeated,  but  in  opposite  directions.
+The  same  coins  which  come  into  the  seller’s  hand as  the  alienated  jorm  oj  the  commodity  leave  his  hand as  the  absolutely  alienable  jorm  oj  the  commodity.^
+They  are  displaced  twice.  The  first  metamorphosis of  the  linen  puts  these  coins  into  the  weaver’s pocket,  the  second  fetches  them  out  again.  The  two inverse  changes  of  form  undergone  by  the  same  commodity are  thus  reflected  in  the  displacement  of  the same  coin,  twice  repeated,  but  in  opposite  directions.
 
 If,  on  the  contrary,  commodities  only  go  through one  phase  of  the  metamorphosis,  if  there  are  only sales  or  only  purchases  (no  matter  which),  then  the same  money  also  changes  its  place  only  once.
 Its  second  change  of  place  always  expresses  the second  metamorphosis  of  the  commodity,  its  reconversion from  money.  The  frequently  repeated displacement  of  the  same  coins  reflects  not  only  the series  of  metamorphoses  undergone  by  a single commodity,  but  also  the  interconnexion  of  the innumerable  metamorphoses  in  the  world  of  commodities in  general.  It  is,  of  course,  obvious  that all  -this  applies  only  to  the  simple  circulation  of commodities,  the  form  we  are  here  considering.”
@@ -14554,7 +14720,8 @@ Page  425  (Va,  p.  447),  line  14.  r • • ■ r ^
 
 After  the  sentence  ending  highest  courts  oj  justice  in  Condon Engels  adds:
 
-“This  is  now  done  away  with.  Except  in  a few cases — e.g.  the  public  gasworks — the  worker  in England  has  now  been  placed  on  the  same  level as  the  employer  where  breach  of  contract  is  concerned, and  can  only  be  proceeded  against  by  civil law.i— F.  E.”
+“This  is  now  done  away  with.  Except  in  a few cases — e.g.  the  public  gasworks — the  worker  in
+England  has  now  been  placed  on  the  same  level as  the  employer  where  breach  of  contract  is  concerned, and  can  only  be  proceeded  against  by  civil law.i— F.  E.”
 
 Page  430  (Va,  p.  453).
 
@@ -14572,7 +14739,8 @@ Page  499  (Va,  pp.  518,  519).
 
 Delete  first  paragraph  and  read:
 
-“The  Tory  Cabinet  announced  in  the  Queen’s Speech  of  February  5,  1867,  that  it  had  framed  the proposals  of  the  Industrial  Commission  into  Bills.
+“The  Tory  Cabinet  announced  in  the  Queen’s
+Speech  of  February  5,  1867,  that  it  had  framed  the proposals  of  the  Industrial  Commission  into  Bills.
 Another  twenty  years  of  experiment  upon  the  lightly valued  bodies  of  the  working  class  had  been  required before  this  stage  was  reached.  , Already  in
 
 • The  Master  and  Servant  Act,  under  which  breach  of  contract  could  be  treated as  a criminal  offence  punishable  by  three  months’  imprisonment,  was  repealed  in
@@ -14593,7 +14761,8 @@ I shall  return  to  these  Acts  and  to  the  new  Mines  Ac} of  1872  in  th
 
 Page  499  (Va,  p.  519),  i ith  line  from  bottom  of  page:
 
-For  “announced  the  introduction  of  Bills”  read “announced  the  introduction  of  further  Bills.”
+For  “announced  the  introduction  of  Bills”  read
+“announced  the  introduction  of  further  Bills.”
 
 » Senior,  Social  Science  Congress,  1863,  pp.  55-58.
 
@@ -14618,7 +14787,8 @@ Page  51 1 (Va,  p.  528),  line  8,  after  “the  last  ten  years” add:
 
 Page  512  (Va,  p.  529),  Footnote.  At  the  end  of  the  footnote add:
 
-Sfth  edition.  “The  fresh  tangle  of  confusion  created  by the  English  legislation, ^ owing  to  the  mutual  contradictions of  the  Factory  Acts,  Factory  Acts  Extension  Act  and Workshop  Act,  at  .last  became  intolerable  and  resulted  in the  Factory  and  Workshop  Act  of  1878,  which  consolidated
+Sfth  edition.  “The  fresh  tangle  of  confusion  created  by the  English  legislation, ^ owing  to  the  mutual  contradictions of  the  Factory  Acts,  Factory  Acts  Extension  Act  and
+Workshop  Act,  at  .last  became  intolerable  and  resulted  in the  Factory  and  Workshop  Act  of  1878,  which  consolidated
 * Cf.  p.  286. — Translator’s  Note.
 
 Alterations  and  Additions  made  by  Angels  8ii
@@ -14697,7 +14867,9 @@ If  worker  B is  employed  by  the  surplus  value  which worker  A produced,  
 
 8 1 6 Capitalist  Production
 
-right  to  claim  is  that  the  capitalist  should  pay  him the  value  of  his  labour-power.  ‘Both  were  still gainers ; the  worker  because  he  got  advanced  him the  fruits  of  his  labour’  (read : ot  the  unpaid  labour of  other  workers)  ‘before  the  work  was  finished’ (read : before  his  own  labour  had  borne  fruit)  ; ‘the  employer,  because  the  labour  of  this  worker was  worth  more  than  his  wages’  (read : produced value  greater  than  the  value  of  his  wages).  (Sismondi,
+right  to  claim  is  that  the  capitalist  should  pay  him the  value  of  his  labour-power.  ‘Both  were  still gainers ; the  worker  because  he  got  advanced  him the  fruits  of  his  labour’  (read : ot  the  unpaid  labour of  other  workers)  ‘before  the  work  was  finished’
+(read : before  his  own  labour  had  borne  fruit)  ;
+‘the  employer,  because  the  labour  of  this  worker was  worth  more  than  his  wages’  (read : produced value  greater  than  the  value  of  his  wages).  (Sismondi,
 
 I.C.,  p.  135).
 
@@ -14736,9 +14908,11 @@ lanes  15-16,  “ij  an  expression  of  the  growing  productiveness oj  labou
 
 Alterations  and  Additions  made  by  Engels  819
 
-labour,  so  that  the  size  of  the  furnaces  which  he  tends remains  limited  by  his  personal  capacity,  and  this limitation  is  at  present  checking  the  wonderful  development which  the  metal  industry  has  undergone  since 1780  [4],  when  puddling  was  invented.
+labour,  so  that  the  size  of  the  furnaces  which  he  tends remains  limited  by  his  personal  capacity,  and  this limitation  is  at  present  checking  the  wonderful  development which  the  metal  industry  has  undergone  since
+1780  [4],  when  puddling  was  invented.
 
-‘The  fact  is,’  exclaims  Engineerings  one  of  the organs  of  the  English  engineering  trade,  ‘that  the old  process  of  hand-puddling  is  little  better  than  a barbarism  . . . the  whole  tendency  of  our  iron industry  is  towards  dealing,  in  every  stage  of  the manufacture,  with  larger  and  larger  quantities  of materials.  Thus  almost  every  year  witnesses  the introduction  of  larger  blast  furnaces,  heavier  steam hammers,  more  powerful  rolling-mill  machinery  and larger  and  more  powerful  tools  for  dealing  with  the manufactured  material  in  the  workshop.  Amidst all  this  growth’  (a  growth  of  the  means  of  production in  relation  to  the  quantity  of  labour  applied) ‘one  stage  only — that  of  puddling — has  remained practically  stationary’  (and  is  imposing  at  the  present time  intolerable  fetters  upon  industrial  development.
+‘The  fact  is,’  exclaims  Engineerings  one  of  the organs  of  the  English  engineering  trade,  ‘that  the old  process  of  hand-puddling  is  little  better  than  a barbarism  . . . the  whole  tendency  of  our  iron industry  is  towards  dealing,  in  every  stage  of  the manufacture,  with  larger  and  larger  quantities  of materials.  Thus  almost  every  year  witnesses  the introduction  of  larger  blast  furnaces,  heavier  steam hammers,  more  powerful  rolling-mill  machinery  and larger  and  more  powerful  tools  for  dealing  with  the manufactured  material  in  the  workshop.  Amidst all  this  growth’  (a  growth  of  the  means  of  production in  relation  to  the  quantity  of  labour  applied)
+‘one  stage  only — that  of  puddling — has  remained practically  stationary’  (and  is  imposing  at  the  present time  intolerable  fetters  upon  industrial  development.
 Hence  attempts  are  now  being  made  to  replace  it in  all  the  big  works  by  furnaces  with  mechanical puddling  apparatus  capable  of  dealing  with  huge masses  of  material  in  the  furnace,  which  are  entirely beyond  the  scope  of  manual  labour). ^
 
 Thus,  after  the  process  of  puddling  had  revolutionized the  iron  industry  and  caused  a great extension  in  the  instruments  of  labour  and  in  the amount  of  material  which,  could  be  worked  by  a given  amount  of  labour,  it  became,  as  accumulation
@@ -14805,17 +14979,23 @@ At  the  end  of  Note  (i)  add:
 
 NOTE
 
-The  foregoing  Appendix  does  not  include  “small  alterations of  a purely  technical  nature”  (p.  825).  Of  the  changes made  in  the  4th  German  edition  (1890),  a large  number  were corrections  in  the  German  rendering  of  English  quotations; some  of  the  others  had  been  made  first  in  the  English  edition (1887).  One  footnote,  deemed  antiquated  and  deleted  by Engels  from  the  English  edition  is  retained  in  the  German (Va,  p.  530).  On  the  text  in  general,  see  pp.  ix-xi,  842, Sj'S;  and  the  Preface  (1932)  to  the  Volhausgabe.
+The  foregoing  Appendix  does  not  include  “small  alterations of  a purely  technical  nature”  (p.  825).  Of  the  changes made  in  the  4th  German  edition  (1890),  a large  number  were corrections  in  the  German  rendering  of  English  quotations; some  of  the  others  had  been  made  first  in  the  English  edition (1887).  One  footnote,  deemed  antiquated  and  deleted  by
+Engels  from  the  English  edition  is  retained  in  the  German (Va,  p.  530).  On  the  text  in  general,  see  pp.  ix-xi,  842, Sj'S;  and  the  Preface  (1932)  to  the  Volhausgabe.
 
 APPENDIX  II
 
-PREFACE  TO  THE  FOURTH  GERMAN  EDITION OF  “CAPITAL”  (1890)
+PREFACE  TO  THE  FOURTH  GERMAN  EDITION
+OF  “CAPITAL”  (1890)
 
 by  FRIEDRICH  ENGELS
 
 For  the  4th  edition  it  was  necessary  that  I should establish  as  nearly  as  possible  the  definitive  form  of the  text  and  notes.  The  following  brief  explanation will  show  how  I have  discharged  this  task.
 
-After  again  comparing  both  the  French  edition and  Marx’s  manuscript  notes  I have  made  some further  additions  to  the  German  text  from  the French  edition.  They  will  be  found  on  p.  80  (3rd edition,  p.  88),  pp.  458-60  (3rd  edition,  pp.  509-10), PP;  , 547-5 1 (3rd  edition,  p.  600),  pp.  591-93  (3rd edition,  p.  644)  and  p.  596  (3rd  edition,  p.  648)  in Note  79.  I have  also  followed  the  example  of  the French  and  English  editions  by  putting  the  long footnote  on  the  miners  into  the  text  (3rd  edition, pp.  509-15;  4th  edition,  pp.  461-67).!  Other  small alterations  are  of  a purely  technical  nature.
+After  again  comparing  both  the  French  edition and  Marx’s  manuscript  notes  I have  made  some further  additions  to  the  German  text  from  the
+French  edition.  They  will  be  found  on  p.  80  (3rd edition,  p.  88),  pp.  458-60  (3rd  edition,  pp.  509-10),
+PP;  , 547-5 1 (3rd  edition,  p.  600),  pp.  591-93  (3rd edition,  p.  644)  and  p.  596  (3rd  edition,  p.  648)  in
+Note  79.  I have  also  followed  the  example  of  the
+French  and  English  editions  by  putting  the  long footnote  on  the  miners  into  the  text  (3rd  edition, pp.  509-15;  4th  edition,  pp.  461-67).!  Other  small alterations  are  of  a purely  technical  nature.
 
 Further,  I have  made  some  additional  explanatory notes,  especially  where  changed  historical  conditions appeared  to  demand  this.  All  these  additional notes  are  enclosed  in  square  brackets  and  marked either  with  my  initials  or  with  “D.  H.”^
 
@@ -14846,7 +15026,12 @@ Here,  however,  I am  obliged  to  revert  to  an  old story.
 I only  know  of  one  case  in  which  the  accuracy  of a quotation  made  by  Marx  has  been  called  in  question.
 But  as  the  issue  in  this  case  has  extended  beyond  his lifetime  I cannot  well  ignore  it  here.
 
-On  March  7,  1872,  there  appeared  in  the  Berlin Concordia^  the  organ  of  the  German  Manufacturers’ Association,  an  anonymous  article : “How Karl  Marx  Quotes.”  It  was  here  asserted,  with a lavish  expenditure  of  moral  indignation  and  unparliamentary language,  that  the  quotation  from Gladstone’s  Budget  speech  of  April  16,  1863  (in  the Inaugural  Address  of  the  International  Workingmen’s  Association,  1864,  and  repeated  in  Capital^ Vol.  I,  p.  617,  4th  edition;  p.  671,  3rd  edition), i was  a fabrication.  Not  a single  word  of  the  sentence :
+On  March  7,  1872,  there  appeared  in  the  Berlin
+Concordia^  the  organ  of  the  German  Manufacturers’ Association,  an  anonymous  article : “How
+Karl  Marx  Quotes.”  It  was  here  asserted,  with a lavish  expenditure  of  moral  indignation  and  unparliamentary language,  that  the  quotation  from
+Gladstone’s  Budget  speech  of  April  16,  1863  (in  the
+Inaugural  Address  of  the  International  Workingmen’s  Association,  1864,  and  repeated  in  Capital^
+Vol.  I,  p.  617,  4th  edition;  p.  671,  3rd  edition), i was  a fabrication.  Not  a single  word  of  the  sentence :
 “this  intoxicating  augmentation  of  wealth  and  power . . . is  . . . entirely  confined  to  classes  possessed of  property”  was  to  be  found  in  the  (semi-official) stenographic  report  in  Hansard.  “But  this  sentence is  nowhere  to  be  found  in  Gladstone’s  speech.
 Exactly  the  opposite  is  stated  there.”  (fiimphasized in  type)  ; "'This  sentence^  both  in  form  and  substance, is  a lie  inserted  by  MarxT
 
@@ -14862,12 +15047,17 @@ first  the  equivalent  quotation  from  two  English publications,  and  then  
 
 “That  is  the  state  of  the  case  as  regards  the  wealth  of  this country.  I must  say  for  one,  I should  look  almost  with  apprehension and  with  pain  upon  this  intoxicating  augmentation  of wealth  and  power  if  it  were  my  belief  that  it  was  confined  to classes  who  are  in  easy  circumstances.  This  takes  no  cognizance at  all  of  the  condition  of  the  labouring  population.  The augmentation  I have  described  and  which  is  founded,  I think, upon  accurate  returns,  is  an  augmentation  entirely  confined  to classes  possessed  of  property.”*
 
-Thus  Gladstone  says  here  that  he  would  be  sorry if  it  were  so,  but  it  is  so  : this  intoxicating  augmentation of  wealth  and  power  is  entirely  confined  to classes  of  property.  And  as  to  the  semi-official Hansard,  Marx  goes  on  to  say : “In  the  version which  he  tinkered  to  rights  afterwards  Mr.  Gladstone was  astute  enough  to  conjure  away  this passage,  which,  coming  from  the  lips  of  an  English Chancellor  of  the  Exchequer,  was  certainly  a compromising one.  This,  by  the  way,  is  a usual custom  in  the  English  parliament  and  not  the sort  of  invention  little  Lasker  devises  against Bebel.”  (2)
+Thus  Gladstone  says  here  that  he  would  be  sorry if  it  were  so,  but  it  is  so  : this  intoxicating  augmentation of  wealth  and  power  is  entirely  confined  to classes  of  property.  And  as  to  the  semi-official
+Hansard,  Marx  goes  on  to  say : “In  the  version which  he  tinkered  to  rights  afterwards  Mr.  Gladstone was  astute  enough  to  conjure  away  this passage,  which,  coming  from  the  lips  of  an  English
+Chancellor  of  the  Exchequer,  was  certainly  a compromising one.  This,  by  the  way,  is  a usual custom  in  the  English  parliament  and  not  the sort  of  invention  little  Lasker  devises  against
+Bebel.”  (2)
 
 The  anonymous  writer  gets  angrier  and  angrier.
 In  his  answer  in  Concordia^  4^^,  he  sweeps
 
-aside  second-hand  sources  and  demurely  suggests that  it  is  the  “custom”  to  quote  parliamentary speeches  from  the  stenographic  report ; adding, however,  that  The  Times  report  (which  includes  the “fabricated”  sentence)  and  the  Hansard  report (which  omits  it)  are  “substantially  in  complete agreement,”  while  The  Times  report  also  contains
+aside  second-hand  sources  and  demurely  suggests that  it  is  the  “custom”  to  quote  parliamentary speeches  from  the  stenographic  report ; adding, however,  that  The  Times  report  (which  includes  the
+“fabricated”  sentence)  and  the  Hansard  report
+(which  omits  it)  are  “substantially  in  complete agreement,”  while  The  Times  report  also  contains
 
 ‘ The  Ttmes,  April  17,  1863.  The  quotation  is  given  in  its  full  context  in note  4,  p.  834.
 
@@ -14876,13 +15066,20 @@ Engels^  Preface  to  the  \th  German  Edition  829
 “the  exact  opposite  to  that  notorious  passage  in the  Inaugural  Address."  He  thus  carefully  suppresses the  fact  that  The  Times  report  explicitly  includes just  that  very  same  “notorious  passage”  together with  its  alleged  “opposite.”  Despite  all  this,  however, the  anonymous  one  feels  that  he  is  in  a hole and  that  only  some  new  dodge  can  save  him.
 Consequently,  whilst  his  article  (which,  as  we  have just  shown,  itself  bristles  with  “impudent  mendacity”) is  interlarded  by  him  with  such  edifying terms  of  abuse  as  “bad  faith,”  “dishonesty,”  “lying allegation,”  “that  spurious  quotation,”  “impudent mendacity,”  “a  quotation  entirely  fabricated,”  “this fabrication,”  “simply  infamous,”  etc.,  he  finds  it necessary  to  divert  the  issue  to  another  sphere  and therefore  promises  “to  explain  in  a second  article the  meaning  which  we  (the  non-mendacious  anonymous one)  attribute  to  the  content  of  Gladstone’s words.”  As  if  his  particular  opinion  had  anything whatever  to  do  with  the  matter.  This  second article  appeared  in  Concordia  on  July  i ith.
 
-Marx  replied  again  in  the  Volkstaat  of  August  7th and  now  also  gave  the  reports  of  the  passage  in question  from  the  Morning  Star  and  from  the Morning  Advertiser  of  April  17,  1863.  According  to both  reports  Gladstone  said  that  he  would  look with  apprehension,  etc.,  on  this  intoxicating  augmentation of  wealth  and  power  if  he  believed  it  to be  confined  to  “classes  in  easy  circumstances.”  But this  augmentation  was  entirely  confined  to  “classes possessed  of  property.”  (3)  So  these  reports  also reproduced  the  allegedly  “fabricated”  sentence  word for  word.  By  comparing  The  Times  and  the  Hansard texts  (4)  Marx  further  demonstrated  once  more
+Marx  replied  again  in  the  Volkstaat  of  August  7th and  now  also  gave  the  reports  of  the  passage  in question  from  the  Morning  Star  and  from  the
+Morning  Advertiser  of  April  17,  1863.  According  to both  reports  Gladstone  said  that  he  would  look with  apprehension,  etc.,  on  this  intoxicating  augmentation of  wealth  and  power  if  he  believed  it  to be  confined  to  “classes  in  easy  circumstances.”  But this  augmentation  was  entirely  confined  to  “classes possessed  of  property.”  (3)  So  these  reports  also reproduced  the  allegedly  “fabricated”  sentence  word for  word.  By  comparing  The  Times  and  the  Hansard texts  (4)  Marx  further  demonstrated  once  more
 
 830  Capitalist  Production
 
-that  this  sentence  (which  three  synonymous  newspaper reports,  appearing  independently  of  one  another at  three  o’clock  the  next  morning,  proved to  have  been  really  uttered)  was  missing  from  the Hansard  report,  revised  according  to  the  familiar “custom,”  and  that  Gladstone,  to  use  Marx’s  words, “had  afterwards  sneaked  it  away.”  Marx  concludes by  announcing  that  he  has  no  time  for  further intercourse  with  the  anonymous  one.  The  latter  also seems  to  have  had  enough,  at  any  rate  Marx  received no  further  numbers  of  Concordia.
+that  this  sentence  (which  three  synonymous  newspaper reports,  appearing  independently  of  one  another at  three  o’clock  the  next  morning,  proved to  have  been  really  uttered)  was  missing  from  the
+Hansard  report,  revised  according  to  the  familiar
+“custom,”  and  that  Gladstone,  to  use  Marx’s  words,
+“had  afterwards  sneaked  it  away.”  Marx  concludes by  announcing  that  he  has  no  time  for  further intercourse  with  the  anonymous  one.  The  latter  also seems  to  have  had  enough,  at  any  rate  Marx  received no  further  numbers  of  Concordia.
 
-With  this  the  matter  appeared  to  be  dead  and buried.  True,  once  or  twice  later  on  there  reached us,  from  persons  in  touch  with  the  University  of Cambridge,  mysterious  rumours  of  an  unspeakable literary  crime  which  Marx  was  supposed  to  have committed  in  Capital ; but  despite  all  investigations nothing  more  definite  could  be  learned.  Then,  on November  29,  1883,  eight  months  after  Marx’s  death, there  appeared  in  The  Times  a letter  dated  from Trinity  College,  Cambridge,  and  signed  Sedley  Taylor, in  which  this  little  man,  who  dabbles  in  the  mildest sort  of  would-be  co-operation  ' seizing  upon  a chance  pretext,  at  least  enlightened  us,  not  only regarding  .the  Cambridge  rumours,  but  also  as  to the  anonymous  writer  in  Concordia.
+With  this  the  matter  appeared  to  be  dead  and buried.  True,  once  or  twice  later  on  there  reached us,  from  persons  in  touch  with  the  University  of
+Cambridge,  mysterious  rumours  of  an  unspeakable literary  crime  which  Marx  was  supposed  to  have committed  in  Capital ; but  despite  all  investigations nothing  more  definite  could  be  learned.  Then,  on
+November  29,  1883,  eight  months  after  Marx’s  death, there  appeared  in  The  Times  a letter  dated  from
+Trinity  College,  Cambridge,  and  signed  Sedley  Taylor, in  which  this  little  man,  who  dabbles  in  the  mildest sort  of  would-be  co-operation  ' seizing  upon  a chance  pretext,  at  least  enlightened  us,  not  only regarding  .the  Cambridge  rumours,  but  also  as  to the  anonymous  writer  in  Concordia.
 
 “What  appears  extremely  singular,”  says  the  little  Trinity College  man,  “is  that  it  was  reserved  for  Professor  Brentano (then  of  the  University  of  Breslau,  now  of  that  of  Strasburg) to  expose,  eight  years  later  in  a German  newspaper,  the  bad faith  which  had  manifestly  dictated  the  citation  made  from Mr.  Gladstone’s  speech  in  the  Address.  Herr  Karl  Marx,  who, as  the  acknowledged  author  of  the  address,  attempted  to  defend the  citation,  had  the  hardihood,  in  the  deadly  shifts  to  which Brentano’s  masterly  conduct  of  the  attack  speedily  reduced him,  to  assert  that  Mr.  Gladstone  had  ‘manipulated’  (zurecht-
 
@@ -14891,16 +15088,23 @@ Angels'  Preface  to  the  \th  German  Edition  831
 gestumperi)  the  report  of  his  speech  in  The  Times  of  April  1 7, 1863,  before  it  appeared  in  Hansard,  in  order  to  ‘obliterate’ (wegzupfuschen)  a passage  which  ‘was  certainly  compromising for  an  English  Chancellor  of  the  Exchequer.’  On  Brentano’s showing,  by  a detailed  comparison  of  texts,  that  the  reports of  The  Times  and  of  Hansard  agreed  in  utterly  excluding  the meaning  which  craftily  isolated  quotation  had  put  upon  Mr.
 Gladsone’s  words,  Marx  withdrew  from  further  controversy under  the  plea  of  ‘want  of  time.’  ” (5)
 
-So  this  was  the  bottom  of  the  affair.  And  thus was  the  anonymous  campaign  of  Herr  Brentano  in Concordia  glorified  by  its  reflexion  in  the  productively co-operating  Cambridge  imagination.  Thus  was  he ranged  and  thus  did  he  wield  his  blade  in  “masterly conduct  of  the  attack,”  this  St.  George  of  the German  Manufacturers’  Association,  whilst  the  infernal dragon  Marx,  “in  deadly  shifts,”  “speedily” expired  at  his  feet.
+So  this  was  the  bottom  of  the  affair.  And  thus was  the  anonymous  campaign  of  Herr  Brentano  in
+Concordia  glorified  by  its  reflexion  in  the  productively co-operating  Cambridge  imagination.  Thus  was  he ranged  and  thus  did  he  wield  his  blade  in  “masterly conduct  of  the  attack,”  this  St.  George  of  the
+German  Manufacturers’  Association,  whilst  the  infernal dragon  Marx,  “in  deadly  shifts,”  “speedily” expired  at  his  feet.
 
 All  this  Ariostian  battle-picture,  however,  only serves  to  conceal  the  tricks  of  our  St.  George.
-Here  already  there  is  no  more  talk  of  “lying  insertion” or  “fabrication,’’  but  of  “craftily-isolated quotation.”  The  whole  issue  was  changed,  and St.  George  and  his  Cambridge  squire  very  well knew  why.
+Here  already  there  is  no  more  talk  of  “lying  insertion” or  “fabrication,’’  but  of  “craftily-isolated quotation.”  The  whole  issue  was  changed,  and
+St.  George  and  his  Cambridge  squire  very  well knew  why.
 
-Eleanor  Marx  replied  in  the  monthly  Journal To-day  (February  1884),  as  The  Times  refused  to publish  her  letter.  (6)  She  brought  the  debate  back to  the  sole  point  at  issue : had  Marx  “lyingly  added” that  sentence  or  not?  To  this  Mr.  Sedley  Taylor answered  that  “the  question  whether  a particular sentence  did  or  did  not  occur  in  Mr.  Gladstone’s speech”  had  been,  in  his  opinion,  “of  very  subordinate importance”  in  the  Brentano-Marx  controversy, “compared  to  the  issue  whether  the  quotation  in dispute  was  made  with  the  intention  of  conveying.
+Eleanor  Marx  replied  in  the  monthly  Journal
+To-day  (February  1884),  as  The  Times  refused  to publish  her  letter.  (6)  She  brought  the  debate  back to  the  sole  point  at  issue : had  Marx  “lyingly  added” that  sentence  or  not?  To  this  Mr.  Sedley  Taylor answered  that  “the  question  whether  a particular sentence  did  or  did  not  occur  in  Mr.  Gladstone’s speech”  had  been,  in  his  opinion,  “of  very  subordinate importance”  in  the  Brentano-Marx  controversy,
+“compared  to  the  issue  whether  the  quotation  in dispute  was  made  with  the  intention  of  conveying.
 
 832  Capitalist  production
 
-or  of  perverting  Mr.  Gladstone’s  meaning.”  ^ He  then admits  that  The  Times  report  contains  “a  verbal contrariety” ; but,  the  context  rightly  interpreted, i.e.  in  the  Gladstonian  Liberal  sense,  shows  what Mr.  Gladstone  meant  to  say.  (7)  The  most  comic point  here  is  that  our  little  Cambridge  man  now insists  upon  quoting  the  speech,  not  from  Hansard, as,  according  to  the  anonymous  Brentano,  it  is “customary”  to  do,  but  from  The  Times  report  which the  same  Brentano  had  characterized  as  “necessarily bungling.”  For  in  Hansard,  of  course,  the  fatal  sentence is  missing.
+or  of  perverting  Mr.  Gladstone’s  meaning.”  ^ He  then admits  that  The  Times  report  contains  “a  verbal contrariety” ; but,  the  context  rightly  interpreted, i.e.  in  the  Gladstonian  Liberal  sense,  shows  what
+Mr.  Gladstone  meant  to  say.  (7)  The  most  comic point  here  is  that  our  little  Cambridge  man  now insists  upon  quoting  the  speech,  not  from  Hansard, as,  according  to  the  anonymous  Brentano,  it  is
+“customary”  to  do,  but  from  The  Times  report  which the  same  Brentano  had  characterized  as  “necessarily bungling.”  For  in  Hansard,  of  course,  the  fatal  sentence is  missing.
 
 Eleanor  Marx  had  no  difficulty  (in  the  same  number of  To-day)  in  dissolving  all  this  argumentation into  thin  air.  Either  Mr.  Taylor  had  read  the  controversy of  1872,  in  which  case  he  was  now  making not  only  “lying  additions”  but  also  “lying”  suppressions ; or  he  had  not  read  it  and  should  remain silent.  In  either  case  it  was  certain  that  he  did  not dare  to  maintain  for  a moment  the  accusation  of his  friend  Brentano  that  Marx  had  made  a “lying” addition.  On  the  contrary,  Marx,  it  now  seems,  had not  lyingly  added  but  had  lyingly  suppressed  an important  sentence.  But  this  same  sentence  is quoted  on  page  5 of  the  Inaugural  Address^  a few lines  from  the  alleged  “lying  addition.”  (8)  And  as to  the  alleged  “contrariety”  in  Gladstone’s  speech, is  it  not  Marx  himself,  who  in  Capital^  p.  618  (3rd edition,  p.  672),  note  1052  refers  to  “the  continual crying  contradictions  in  Mr.  Gladstone’s  Budget speeches”  ? Only  he  does  not  undertake  after  the fashion  of  Mr.  Sedley  Taylor  to  resolve  these contradictions  into  smooth  Liberal  sentiments.  (9)
 
@@ -14912,9 +15116,11 @@ Engels'  Prejace  to  the  \th  German  Edition  833
 
 Eleanor  Marx,  in  concluding  her  reply,  finally  sums up  the  matter :
 
-“Marx  has  not  suppressed  anything  worth  quoting,  neither has  he  ‘lyingly’  added  anything.  But  he  has  restored,  rescued from  oblivion,  a particular  sentence  of  one  of  Mr.  Gladstone’s speeches,  a sentence  which  had  indubitably  been  pronounced, but  which  somehow  or  other  had  found  its  way — out  of Hansard.”
+“Marx  has  not  suppressed  anything  worth  quoting,  neither has  he  ‘lyingly’  added  anything.  But  he  has  restored,  rescued from  oblivion,  a particular  sentence  of  one  of  Mr.  Gladstone’s speeches,  a sentence  which  had  indubitably  been  pronounced, but  which  somehow  or  other  had  found  its  way — out  of
+Hansard.”
 
-With  that  Mr.  Sedley  Taylor  had  also  had  enough, and  the  result  of  this  whole  professorial  entanglement, spun  out  over  two  decades  and  two  great countries,  is  that  nobody  has  dared  to  make  any other  aspersion  upon  Marx’s  literary  honesty ; whilst Mr.  Sedley  Taylor,  no  doubt,  has  since  then  placed as  little  confidence  in  the  literary  war  communiques of  Herr  Brentano  as  Herr  Brentano  will  place  in  the papal  infallibility  of  Hansard.  (10)
+With  that  Mr.  Sedley  Taylor  had  also  had  enough, and  the  result  of  this  whole  professorial  entanglement, spun  out  over  two  decades  and  two  great countries,  is  that  nobody  has  dared  to  make  any other  aspersion  upon  Marx’s  literary  honesty ; whilst
+Mr.  Sedley  Taylor,  no  doubt,  has  since  then  placed as  little  confidence  in  the  literary  war  communiques of  Herr  Brentano  as  Herr  Brentano  will  place  in  the papal  infallibility  of  Hansard.  (10)
 
 F.  Engels
 
@@ -14922,9 +15128,11 @@ London,  June  25,  1890.
 
 NOTES
 
-(1)  The  Vo  Iks  tacit,  edited  (1869—75)  by  Wilhelm  Liebknecht, was  the  organ  of  the  German  Social  Democratic  Workers’ Party,  the  party  founded  at  Eisenach  (i  869)  by  Liebknecht  and Bebel,  who  later  (1875)  ^nhed  it  with  the  Lassallean  General Association  of  German  Workers  in  order  to  bring  into  being  a single  national  working-class  party,  the  German  Social  Democratic Party.  After  this  unification  the  V olkstaat  was  superseded (1876)  by  Vorwarts,  of  which  Liebknecht  became  the  first editor.  In  March  1872,  when  the  attack  on  Marx  appeared  in Concordia,  Liebknecht  and  Bebel  were  on  trial  at  Leipzig  for high  treason;  they  were  sentenced  to  two  years’  imprisonment in  a fortress  and  Bebel  to  an  additional  nine  months  for  lesemajeste.  They  continued,  however,  a considerable  amount  of their  work.
+(1)  The  Vo  Iks  tacit,  edited  (1869—75)  by  Wilhelm  Liebknecht, was  the  organ  of  the  German  Social  Democratic  Workers’
+Party,  the  party  founded  at  Eisenach  (i  869)  by  Liebknecht  and Bebel,  who  later  (1875)  ^nhed  it  with  the  Lassallean  General Association  of  German  Workers  in  order  to  bring  into  being  a single  national  working-class  party,  the  German  Social  Democratic Party.  After  this  unification  the  V olkstaat  was  superseded (1876)  by  Vorwarts,  of  which  Liebknecht  became  the  first editor.  In  March  1872,  when  the  attack  on  Marx  appeared  in Concordia,  Liebknecht  and  Bebel  were  on  trial  at  Leipzig  for high  treason;  they  were  sentenced  to  two  years’  imprisonment in  a fortress  and  Bebel  to  an  additional  nine  months  for  lesemajeste.  They  continued,  however,  a considerable  amount  of their  work.
 
-(2)  Eduard  Lasker  (1829-84),  a revolutionary  in  1848 (Vienna),  became  one  of  the  founders  of  the  German  National
+(2)  Eduard  Lasker  (1829-84),  a revolutionary  in  1848
+(Vienna),  became  one  of  the  founders  of  the  German  National
 
 Capital  EE
 
@@ -14957,7 +15165,8 @@ But  we  have  this  profound,  and,  I must  say,  inestimable consolation,  th
 
 (5)  Mr  Sedley  Taylor’s  letter  to  The  Times  began  thus:
 
-“Sir — I ask  leave  to  point  out  in  The  Times  that  the origin  of  the  misleading  quotation  from  Mr.  Gladstone’s Budget  speech  of  April  16,  1863,  which  so  eminent  a publicist  as  Professor  Emile  de  Laveleye  has  been  led  to reproduce  through  reliance  on  German  sources,  and  with respect  to  which  he  inserts  a correction  in  The  Times  of this  day,  is  to  be  found  as  far  back  as  1864  in  an  address issued  by  the  council  of  the  famous  International  Working Men’s  Association.”
+“Sir — I ask  leave  to  point  out  in  The  Times  that  the origin  of  the  misleading  quotation  from  Mr.  Gladstone’s
+Budget  speech  of  April  16,  1863,  which  so  eminent  a publicist  as  Professor  Emile  de  Laveleye  has  been  led  to reproduce  through  reliance  on  German  sources,  and  with respect  to  which  he  inserts  a correction  in  The  Times  of this  day,  is  to  be  found  as  far  back  as  1864  in  an  address issued  by  the  council  of  the  famous  International  Working Men’s  Association.”
 
 Next  follows  the  paragraph  quoted  by  Engels.  Sedley  Taylor then  concludes:
 
@@ -14985,7 +15194,8 @@ London,  November  30,  1883.”
 (7)  Sedley  Taylor’s  new  indictment  {To-day,  March  1884) showed  where  the  real  heart  of  the  affair  lay,  both  for  him, a minor  combatant,  and  for  the  leading  protagonist,  Brentano.
 The  essential  point  they  were  concerned  to  maintain  was
 
-• “that  on  evidence  independent  of  that  obtained  from  the income-tax  returns,  Mr.  Gladstone  recognized  as  indubitable an  extraordinary  and  almost  unexampled  improvement in  the  average  condition  of  the  British  labourer” (Sedley  Taylor).
+• “that  on  evidence  independent  of  that  obtained  from  the income-tax  returns,  Mr.  Gladstone  recognized  as  indubitable an  extraordinary  and  almost  unexampled  improvement in  the  average  condition  of  the  British  labourer”
+(Sedley  Taylor).
 
 Marx,  however,  by  an  “arbitrarily  constructed  mosaic,”  had suggested  that  Mr.  Gladstone’s  words
 
@@ -15008,11 +15218,14 @@ On  the  contrary,  he  continues  (according  to  The  Times')'. ‘Now  the  a
 
 838  Capitalist  Production
 
-(8)  “Here  is  a man  who  dates  his  letters  from  Trinity College,  Cambridge,  who  goes  out  of  his  way  to  assail  my father’s  literary  honesty  . . . who  makes  this  charge  upon the  strength  of  a literary  controversy  dating  as  far  back as  1872  . . . who  describes  in  glowing  terms  the  ‘masterly conduct’  in  which  St.  George  Brentano  led  his  attack  . . . who  can  give  us  all  particulars  of  the  crushing  results obtained  by  the  said  St.  George  ‘by  a detailed  comparison of  texts’ ; and  who,  after  all,  puts  me  into  this  delicate position  that  I am  in  charity  bound  to  assume  that  he  has never  read  a line  of  what  he  is  speaking  about.  ...  Is  it as  impossible  to  get  a reference  to  original  sources  out  of him  as  it  was  to  get  reasons  out  of  Dogberry  ?’’  (To-day^ March  1884).
+(8)  “Here  is  a man  who  dates  his  letters  from  Trinity
+College,  Cambridge,  who  goes  out  of  his  way  to  assail  my father’s  literary  honesty  . . . who  makes  this  charge  upon the  strength  of  a literary  controversy  dating  as  far  back as  1872  . . . who  describes  in  glowing  terms  the  ‘masterly conduct’  in  which  St.  George  Brentano  led  his  attack  . . . who  can  give  us  all  particulars  of  the  crushing  results obtained  by  the  said  St.  George  ‘by  a detailed  comparison of  texts’ ; and  who,  after  all,  puts  me  into  this  delicate position  that  I am  in  charity  bound  to  assume  that  he  has never  read  a line  of  what  he  is  speaking  about.  ...  Is  it as  impossible  to  get  a reference  to  original  sources  out  of him  as  it  was  to  get  reasons  out  of  Dogberry  ?’’  (To-day^ March  1884).
 
 (9)  “Here  we  are  plainly  on  theological  ground,’’  wrote Eleanor  Marx.  “It  is  the  well-known  style  of  orthodox interpretation  of  the  Bible.  The  passage,  it  is  true,  is  in itself  contradictory,  but  if  interpreted  according  to  the true  faith  of  a believer,  you  will  find  that  it  will  bear  out a meaning  not  in  contradiction  with  that  true  faith.  If Mr.  Taylor  interprets  Mr.  Gladstone  as  Mr.  Gladstone interprets  the  Bible,  he  must  not  expect  any  but  the orthodox  to  follow  him”  (To-day^  March  1884).
 
-To-day  (1883—89),  originally  a miscellany  of  anonymous contributions  (January— September  1883),  was  restarted  by Belfort  Bax  and  J.  L.  Joynes  in  January  i 884  as  “the  exponent of  scientific  socialism.”  Throughout  1884  Eleanor  Marx  contributed her  valuable  monthly  survey  of  the  “international popular  movement,”  including  her  account  of  the  first  joint commemoration,  at  Highgate  Cemetery,  of  the  anniversaries of  Marx’s  death  and  of  the  Paris  Commune.  Other  contributors that  year  included  George  Bernard  Shaw,  William  Morris,  Paul Lafargue,  Edward  Aveling,  Edward  Carpenter,  Belfort  Bax, H.  M.  Hyndham,  Michael  Davitt,  Stepniak,  Lloyd  Jones, Henry  Salt  and  the  Rev.  Stewart  Headlam.  Here  (October I 884)  P.  H.  Wicksteed  opened  the  attack  on  the  theory  of  value which  he  continued  in  April  1885;  Shaw  first  opposed  Wicksteed (January  1885),  but  was  then  converted  by  the  disciples of  Jevons  (p.  850).  In  January  1885  To-day  published  the Manifesto  of  the  Social  Democratic  Federation,  The  Meaning of  Socialism.  After  falling  out  of  Bax’s  hands  into  Hyndman’s, To-day  became  Fabian  and  was  edited  (April  1886  onwards)  by Hubert  Bland.  Eleanor  Marx  and  Edward  Aveling  occasionally contributed  to  it  (fThe  Chicago  Anarchists^  November  1887, Shelley  and  Socialism^  April  1888).
+To-day  (1883—89),  originally  a miscellany  of  anonymous contributions  (January— September  1883),  was  restarted  by Belfort  Bax  and  J.  L.  Joynes  in  January  i 884  as  “the  exponent of  scientific  socialism.”  Throughout  1884  Eleanor  Marx  contributed her  valuable  monthly  survey  of  the  “international popular  movement,”  including  her  account  of  the  first  joint commemoration,  at  Highgate  Cemetery,  of  the  anniversaries of  Marx’s  death  and  of  the  Paris  Commune.  Other  contributors that  year  included  George  Bernard  Shaw,  William  Morris,  Paul Lafargue,  Edward  Aveling,  Edward  Carpenter,  Belfort  Bax,
+H.  M.  Hyndham,  Michael  Davitt,  Stepniak,  Lloyd  Jones,
+Henry  Salt  and  the  Rev.  Stewart  Headlam.  Here  (October I 884)  P.  H.  Wicksteed  opened  the  attack  on  the  theory  of  value which  he  continued  in  April  1885;  Shaw  first  opposed  Wicksteed (January  1885),  but  was  then  converted  by  the  disciples of  Jevons  (p.  850).  In  January  1885  To-day  published  the Manifesto  of  the  Social  Democratic  Federation,  The  Meaning of  Socialism.  After  falling  out  of  Bax’s  hands  into  Hyndman’s, To-day  became  Fabian  and  was  edited  (April  1886  onwards)  by Hubert  Bland.  Eleanor  Marx  and  Edward  Aveling  occasionally contributed  to  it  (fThe  Chicago  Anarchists^  November  1887, Shelley  and  Socialism^  April  1888).
 
 Engels'  Preface  to  the  \th  German  Edition  839
 
@@ -15063,7 +15276,8 @@ The  French  edition  first  appeared  in  penny  parts  (10  centimes); or  ten
 The  second  German  edition  appeared  in  ten  parts,  1872—73.
 Marx  had  meant  only  to  make  the  same  changes  in  both editions,  but  he  ended  by  practically  re-writing  the  French edition.
 
-“As  for  an  English  edition,  it  is  no  doubt  a certainty  as  a result  of  the  F'rench  edition.  But  I look  forward  to  it  with  some  anxiety.  The  revision of  the  French  translation  gives  me  more  work  than I should  have  had  if  I had  made  the  whole  translation myself.”  (To  Bolte,  February  12,  1873.)
+“As  for  an  English  edition,  it  is  no  doubt  a certainty  as  a result  of  the  F'rench  edition.  But  I look  forward  to  it  with  some  anxiety.  The  revision of  the  French  translation  gives  me  more  work  than
+I should  have  had  if  I had  made  the  whole  translation myself.”  (To  Bolte,  February  12,  1873.)
 
 “I  have  to  re-write  a tremendous  lot  which  has
 been  too  literally  translated.”  (To  Sorge,  May  27,
@@ -15085,7 +15299,8 @@ he  has  scrupulously  fulfilled  his  task.  But  his  very conscientiousness  
 
 These  revisions,  made  from  day  to  day  as  the  book was  published  in  parts,  were  carried  out  with  varying degrees  of  care  and  must  have  produced  a lack  of harmony  in  the  style.
 
-Having  once  undertaken  this  work  of  revision, I was  led  to  apply  it  also  to  the  basis  of  the  original text  (the  German  edition)  , to  simplify  some  arguments, to  complete  others,  to  give  additional historical  or  statistical  material,  to  add  critical estimates,  etc.  Hence,  whatever  may  be  the  'literary shortcomings  of  this  French  edition,  it  possesses a scientific  value  independent  of  the  original  and should  be  consulted  even  by  readers  familiar  with the  German  language.
+Having  once  undertaken  this  work  of  revision,
+I was  led  to  apply  it  also  to  the  basis  of  the  original text  (the  German  edition)  , to  simplify  some  arguments, to  complete  others,  to  give  additional historical  or  statistical  material,  to  add  critical estimates,  etc.  Hence,  whatever  may  be  the  'literary shortcomings  of  this  French  edition,  it  possesses a scientific  value  independent  of  the  original  and should  be  consulted  even  by  readers  familiar  with the  German  language.
 
 Karl  Marx.
 
@@ -15099,7 +15314,8 @@ The  remainder  of  the  Postscript  forms  the  Preface  on  p.  xxi.  See  als
 
 APPENDIX  IV
 
-PREFACE  TO  THE  THIRD  GERMAN  EDITION OF  “CAPITAL”  (1883)
+PREFACE  TO  THE  THIRD  GERMAN  EDITION
+OF  “CAPITAL”  (1883)
 
 by  FRIEDERICH  ENGELS
 
@@ -15116,9 +15332,12 @@ I Marx  died  just  as  his  work  was  gaining  wide  recognition;  he  had  wr
 
 844  Capitalist  Production
 
-references  to  the  French  edition  ; there  was  also  a copy of  the  French  edition  in  which  he  had  indicated  exactly, the  passages  to  be  used.  With  a few  exceptions,  these alterations  and  additions  are  confined  to  the  last  part  of the  book,  the  section  on  “The  Accumulation  of Capital.”"  Here  the  text  had  hitherto  remained  closer to  the  original  draft,  whilst  the  earlier  sections  had  been more  thoroughly  revised.  Consequently  the  style  of  this last  part  was  livelier  and  more  uniform  in  character, — but  it  was  also  more  careless,  strewn  with  Anglicisms and  in  places  not  clear  ; gaps  occurred  here  and  there  in the  sequence  of  development,  where  important  stages were  merely  suggested.
+references  to  the  French  edition  ; there  was  also  a copy of  the  French  edition  in  which  he  had  indicated  exactly, the  passages  to  be  used.  With  a few  exceptions,  these alterations  and  additions  are  confined  to  the  last  part  of the  book,  the  section  on  “The  Accumulation  of
+Capital.”"  Here  the  text  had  hitherto  remained  closer to  the  original  draft,  whilst  the  earlier  sections  had  been more  thoroughly  revised.  Consequently  the  style  of  this last  part  was  livelier  and  more  uniform  in  character, — but  it  was  also  more  careless,  strewn  with  Anglicisms and  in  places  not  clear  ; gaps  occurred  here  and  there  in the  sequence  of  development,  where  important  stages were  merely  suggested.
 
-As  to  the  style,  Marx  himself  had  thoroughly  revised several  subsections,  thus  furnishing  me,  in  addition  to indications  frequently  given  in  conversation,  with  the means  of  judging  to  what  extent  I should  be  justified  in eliminating  English  technical  expressions  and  other Anglicisms.  Marx  would  undoubtedly  have  revised again  the  additions  and  supplementary  matter  in  the French  edition,  substituting  for  the  smooth  French  his own  condensed  and  forceful  German.  I have  had  to content  myself  by  bringing  the  emendations  into  as  close a connection  as  possible  with  the  original  text.
+As  to  the  style,  Marx  himself  had  thoroughly  revised several  subsections,  thus  furnishing  me,  in  addition  to indications  frequently  given  in  conversation,  with  the means  of  judging  to  what  extent  I should  be  justified  in eliminating  English  technical  expressions  and  other
+Anglicisms.  Marx  would  undoubtedly  have  revised again  the  additions  and  supplementary  matter  in  the
+French  edition,  substituting  for  the  smooth  French  his own  condensed  and  forceful  German.  I have  had  to content  myself  by  bringing  the  emendations  into  as  close a connection  as  possible  with  the  original  text.
 
 In  this  third  edition,  then,  not  a single  word  has  been altered  unless  I was  certain  that  the  author  himself  would have  altered  it.  It  would  never  occur  to  me  to  introduce into  Capital  the  current  jargon  in  which  German economists  are  accustomed  to  express  themselves — the gibberish  where,  for  instance,  someone  who  gets  other people’s  work  given  to  him  in  exchange  for  ready  money is  called  a “ work-giver  ” {Arbeit geber),  whilst  someone whose  work  is  taken  off  him  in  exchange  for  a wage  is
 
@@ -15167,12 +15386,18 @@ Capital  was  published  six  months  after  the  election  in which  the  old  
 
 848  Capitalist  Production
 
-For  many  minds  the  period  was  one  of  deep  disillusionment. Tory  Jingoism  or  Gladstone  allied  with  “Holy” Russia  in  the  Near  East;  Gordon  and  Egypt;  the  Afghan War;  the  Zulu  War;  the  first  Boer  War;  railway  building at  the  expense  of  famine-racked  India;  Irish  revolt  and Irish  Coercion  Acts — all  this  welter  .of  emerging  imperialism perturbed  liberal  thinkers,  who,  when  they  turned  their eyes  to  England,  saw,  or  experienced  in  their  own  bodies, the  hideous  realities  which  the  Fabians  were  to  tabulate in  their  Facu  for  Socialists.  The  two  phases  of  the  long economic  crisis  shook  to  its  foundations  the  gospel  of majestic  material  progress,  self-help,  “let-be,”  and  the survival  of  the  fittest.  Were  there  social  evils  which  thrift and  abstinence,  virtue  and  manly  independence  could not  solve
+For  many  minds  the  period  was  one  of  deep  disillusionment. Tory  Jingoism  or  Gladstone  allied  with  “Holy”
+Russia  in  the  Near  East;  Gordon  and  Egypt;  the  Afghan
+War;  the  Zulu  War;  the  first  Boer  War;  railway  building at  the  expense  of  famine-racked  India;  Irish  revolt  and Irish  Coercion  Acts — all  this  welter  .of  emerging  imperialism perturbed  liberal  thinkers,  who,  when  they  turned  their eyes  to  England,  saw,  or  experienced  in  their  own  bodies, the  hideous  realities  which  the  Fabians  were  to  tabulate in  their  Facu  for  Socialists.  The  two  phases  of  the  long economic  crisis  shook  to  its  foundations  the  gospel  of majestic  material  progress,  self-help,  “let-be,”  and  the survival  of  the  fittest.  Were  there  social  evils  which  thrift and  abstinence,  virtue  and  manly  independence  could not  solve
 
 The  first  light  had  dawned  with  Henry  George’s  Progress and  Poverty.  Effectively  attacking  the  Malthusianism  which the  crisis  had  revived,  he  pointed  to  one  foe — land  monopoly.
 Half  his  arguments  were  long  ago  familiar  to  Cobbett  and the  Chartists;  his  “cure,”  the  land-tax,  was  derived  from a far  different  era  and  could  never,  as  Engels  said,  suffice “for  the  greatest  industrial  country  in  the  world.”  But  by insisting  on  a feature  of  the  existing  property  system  as a root  of  evil  to  be  destroyed  he  liberated  thousands  of minds  from  the  superstition  of  an  iron,  immutable  order of  things — from  the  prison-house  ideology  of  man  powerless of  change  the  world.  Himself  no  socialist,  he  opened  the gate  to  socialism.
 
-“Numbers  of  young  men,  pupils  of  Mill,  Spencer, Comte  and  Darwin,  roused  by  Mr.  Henry  George’s Progress  and  Poverty^  left  aside  evolution  and  freethought;  took  to  insurrectionary  economics;  studied Karl  Marx;  and  were  so  convinced  that  Socialism  had only  to  be  put  clearly  before  the  working  classes  to concentrate  the  power  of  their  immense  numbers  in one  irresistible  organization,  that  the  Revolution was  fixed  for  1889 — the  anniversary  of  the  French Revolution — at  latest”  (George  Bernard  Shaw).’'
+“Numbers  of  young  men,  pupils  of  Mill,  Spencer,
+Comte  and  Darwin,  roused  by  Mr.  Henry  George’s
+Progress  and  Poverty^  left  aside  evolution  and  freethought;  took  to  insurrectionary  economics;  studied
+Karl  Marx;  and  were  so  convinced  that  Socialism  had only  to  be  put  clearly  before  the  working  classes  to concentrate  the  power  of  their  immense  numbers  in one  irresistible  organization,  that  the  Revolution was  fixed  for  1889 — the  anniversary  of  the  French
+Revolution — at  latest”  (George  Bernard  Shaw).’'
 
 ' Transitton.  Address  to  the  Economic  Section  of  the  British  Association,  1888 (Fahian  Essavs,  1889).
 
@@ -15180,11 +15405,17 @@ The  Knglish  Tdition  oJ^^CapitaF'  849
 
 And  Mr.  A.  J.  Balfour,  who,  as  Chief  Secretary,  went to  operate  coercion  in  Ireland  in  the  year  the  English edition  of  Capital  was  published,  had  remarked  in  1885, in  objecting  to  George’s  attack  on  landowners:
 
-“To  compare  the  work  of  such  men  as  Mr.  Henry George  with  that  of  such  men,  for  instance,  as  Karl Marx,  either  in  respect  of  its  intellectual  force,  its consistency,  its  command  of  reasoning  in  general or  of  its  economic  reasoning  in  particular,  seems  to me  absurd.” I
+“To  compare  the  work  of  such  men  as  Mr.  Henry
+George  with  that  of  such  men,  for  instance,  as  Karl
+Marx,  either  in  respect  of  its  intellectual  force,  its consistency,  its  command  of  reasoning  in  general or  of  its  economic  reasoning  in  particular,  seems  to me  absurd.” I
 
-The  intellectuals  of  the  day  had  read  Capital  in  the French  edition;  their  attitude  to  it  was  noticeably  different from  that  of  the  following  generation,  who,  without  reading too  much,  were  always  sure  that  Marx  was  “all  wrong  about surplus  value,”  that  in  general,  he  scarcely  knew  what  he meant  himself  and  needed  someone  from  an  English  or American  University  to  explain  it  for  him,  and  that,  in  any case,  his  ideas  were  long  since  out  of  date.  The  reason  for this  difference,  however,  lay  in  the  development  of  the working-class  movement,  which  had  made  it  impossible  for Marxism  to  be  approached  any  longer  from  a purely intellectual  point  of  view.  But  it  remains  a remarkable  fact that  the  first  reviewer  of  the  English  Capital,  in  the  leading literary  journal  of  the  day,  the  Athenaeum,  had  thoroughly read  this  book. 2
+The  intellectuals  of  the  day  had  read  Capital  in  the
+French  edition;  their  attitude  to  it  was  noticeably  different from  that  of  the  following  generation,  who,  without  reading too  much,  were  always  sure  that  Marx  was  “all  wrong  about surplus  value,”  that  in  general,  he  scarcely  knew  what  he meant  himself  and  needed  someone  from  an  English  or
+American  University  to  explain  it  for  him,  and  that,  in  any case,  his  ideas  were  long  since  out  of  date.  The  reason  for this  difference,  however,  lay  in  the  development  of  the working-class  movement,  which  had  made  it  impossible  for Marxism  to  be  approached  any  longer  from  a purely intellectual  point  of  view.  But  it  remains  a remarkable  fact that  the  first  reviewer  of  the  English  Capital,  in  the  leading literary  journal  of  the  day,  the  Athenaeum,  had  thoroughly read  this  book. 2
 
-The  same  seriousness  had  characterized  the  article  by John  Rae  on  The  Socialism  of  Karl  Marx  and  the  Toung Hegelians,  in  the  Contemporary  Review  of  October  1881, in  which  he  remarked  that  “English  is  probably  the  only one  of  the  greatest  languages  of  the  civilized  world  into which  this  work  {Capital)  has  not  been  translated.”
+The  same  seriousness  had  characterized  the  article  by
+John  Rae  on  The  Socialism  of  Karl  Marx  and  the  Toung
+Hegelians,  in  the  Contemporary  Review  of  October  1881, in  which  he  remarked  that  “English  is  probably  the  only one  of  the  greatest  languages  of  the  civilized  world  into which  this  work  {Capital)  has  not  been  translated.”
 
 Of  Marx  he  said:
 
@@ -15198,8 +15429,10 @@ the  organization  of  a consentaneous  international movement  among  the  prol
 
 Unfortunately,  when  a Marxist  organization  had  at  last come  into  being  in  England,  its  leader,  Hyndman,  was  too superficial  a thinker  to  deal  effectively  with  the  Jevonian arguments  put  up  by  P.  H.  Wicksteed  and  the  Fabians; what  he  had  grasped  of  Marxist  theory  he  treated  as  dogma, not  as  a guide  to  thought  and  action.  The  Fabians  had some  justification  for  their  boast  that  they  had  broken  “the spell  of  Marxism.”
 
-To  Engels,  the  little  knots  of  intellectuals  grouped  in  the Fabian  Society,  or  with  a few  individual  workers  in  the Social  Democratic  Federation  or  the  Socialist  League,  were still  nothing  but  a “sham”  movement.  Members  of  the Social  Democratic  Federation  and  the  Socialist  League were  carrying  out  the  first  propaganda  of  scientific  socialism in  Britain;  very  often  with  heroic  persistence  and  devotion.
-Their  pamphlets  were  sold  by  the  thousand  What  more did  he  want.^  Only  two  things.  First,  a mass  movement of  the  workers  themselves,  made  by  themselves  and  felt to  be  their  own;  second,  a working-class  party  with  leaders theoretically  equipped  as  leaders  of  action.  “There  is  still nothing  here,”  he  reiterates  to  one  friend  after  another during  the  very  period  described  by  Shaw.  But  by  January 1886  he  knew  that  the  mass  movement  could  “not  be  long delayed”;  and  it  is  this  that  gives  the  note  of  urgency  to his  references  to  the  work  on  Capital'.  “It  will  clarify  things enormously.”  After  the  split  in  the  Social  Democratic Federation  he  had  hoped  that  the  Socialist  League  would prove  the  training-ground  for  “a  nucleus”  of  leaders,  of “people  who  understand  the  thing  theoretically,”  but again  he  was  disappointed.  Neither  the  brilliance  and enthusiasm  of  Bax,  nor  the  passionate,  penetrating  vision and  noble  work  of  William  Morris  altered  the  fact  that they  remained  withdrawn  from  the  arena  of  industrial  and political  action.  Only  Eleanor  Marx  and  Aveling  mixed in  politics  in  the  East  End.
+To  Engels,  the  little  knots  of  intellectuals  grouped  in  the Fabian  Society,  or  with  a few  individual  workers  in  the Social  Democratic  Federation  or  the  Socialist  League,  were still  nothing  but  a “sham”  movement.  Members  of  the
+Social  Democratic  Federation  and  the  Socialist  League were  carrying  out  the  first  propaganda  of  scientific  socialism in  Britain;  very  often  with  heroic  persistence  and  devotion.
+Their  pamphlets  were  sold  by  the  thousand  What  more did  he  want.^  Only  two  things.  First,  a mass  movement of  the  workers  themselves,  made  by  themselves  and  felt to  be  their  own;  second,  a working-class  party  with  leaders theoretically  equipped  as  leaders  of  action.  “There  is  still nothing  here,”  he  reiterates  to  one  friend  after  another during  the  very  period  described  by  Shaw.  But  by  January 1886  he  knew  that  the  mass  movement  could  “not  be  long delayed”;  and  it  is  this  that  gives  the  note  of  urgency  to his  references  to  the  work  on  Capital'.  “It  will  clarify  things enormously.”  After  the  split  in  the  Social  Democratic
+Federation  he  had  hoped  that  the  Socialist  League  would prove  the  training-ground  for  “a  nucleus”  of  leaders,  of “people  who  understand  the  thing  theoretically,”  but again  he  was  disappointed.  Neither  the  brilliance  and enthusiasm  of  Bax,  nor  the  passionate,  penetrating  vision and  noble  work  of  William  Morris  altered  the  fact  that they  remained  withdrawn  from  the  arena  of  industrial  and political  action.  Only  Eleanor  Marx  and  Aveling  mixed in  politics  in  the  East  End.
 
 Nevertheless,  the  socialist  movement  had  been  born.
 
@@ -15210,7 +15443,8 @@ Whatever  its  limitations,  the  socialism  which  first  came  in the  ’eigh
 In  1886,  as  the  work  on  Capital  neared  completion,  “the beginning  of  a movement  is  also  becoming  noticeable.  . . .
 But  it  will  still  take  some  time  before  the  masses  get  into motion  and  this  is  good,  so  that  there  may  still  be  time for  proper  leaders  to  develop.”^
 
-1886  and  1887  were  the  years  of  the  rising  movement among  the  Radical  Clubs  in  the  East  End,  which  owed  so much  to  the  work  of  Eleanor  Marx  and  Aveling;  of  the first  unemployed  march  in  the  West  End;  the  first  beginnings of  Ben  Tillett’s  Union  of  Tea  Coopers  and  General Labourers  (nucleus  of  the  dockers’  union);  the  struggle for  the  rights  of  meeting  in  Trafalgar  Square — “Bloody Sunday” — the  victim,  Alfred  Linnell;  the  mass  funeral march :
+1886  and  1887  were  the  years  of  the  rising  movement among  the  Radical  Clubs  in  the  East  End,  which  owed  so much  to  the  work  of  Eleanor  Marx  and  Aveling;  of  the first  unemployed  march  in  the  West  End;  the  first  beginnings of  Ben  Tillett’s  Union  of  Tea  Coopers  and  General Labourers  (nucleus  of  the  dockers’  union);  the  struggle for  the  rights  of  meeting  in  Trafalgar  Square — “Bloody
+Sunday” — the  victim,  Alfred  Linnell;  the  mass  funeral march :
 
 “Here  lies  the  sign  that  we  shall  break  our  prison.”
 
@@ -15222,7 +15456,8 @@ Engels  lived  to  hail  with  joy  the  great  dock  strike  of 1889,  led  by 
 
 852  Capitalist  Production
 
-workers  and  that  first  great  May  Day  demonstration  in Hyde  Park  when  he  saw  “the  grandsons  of  the  old  Chartists enter  the  line  of  battle.”  But  when,  in  1893,  the  I.L.P., the  new  political  party  of  the  English  working  class,  at  last came  into  being,  it  was  not  as  a Marxist  party.  The  movement had  taken  the  “zigzag”  which  Engels  had  foreseen to  be  likely  in  our  historic  conditions.  The  rest  is  another story.
+workers  and  that  first  great  May  Day  demonstration  in
+Hyde  Park  when  he  saw  “the  grandsons  of  the  old  Chartists enter  the  line  of  battle.”  But  when,  in  1893,  the  I.L.P., the  new  political  party  of  the  English  working  class,  at  last came  into  being,  it  was  not  as  a Marxist  party.  The  movement had  taken  the  “zigzag”  which  Engels  had  foreseen to  be  likely  in  our  historic  conditions.  The  rest  is  another story.
 
 The  essence  of  the  socialism  reborn  in  Britain  in  the ’eighties  was  the  challenge  to  the  “law”  that  the  growth and  prosperity  of  capitalism  bring  peace  and  prosperity to  the  worker.  The  challenge  was  based  on  a new  science, the  science  outlined  by  Marx  in  Capital  and  the  Communist Manifesto.  In  the  light  of  that  challenge  the  old  story  about “what  Gladstone  said,”  etc.,  told  in  Appendix  II,  retains some  significance.  “For,  indeed,”  William  Morris  used  to tell  his  audiences  in  those  days,
 
@@ -15241,7 +15476,9 @@ Engels  introduced  Marx  to  the  English  Radical  economists and  to  Robert 
 
 “The  English  factory  workers  were  the  champions, not  only  of  the  English,  but  of  the  modern  working class  generally,  as  their  theorists  were  the  first  to throw  down  the  gauntlet  to  the  theory  of  capital” {Capital^  pp.  285-6).
 
-Marx  had  hoped  for  an  earlier  English  edition,  and  even before  the  first  edition  of  Capital  was  through  the  press m 1867  Sam  Moore  had  been  named  as  the  translator.^ Moore,  one  of  Engels’  greatest  friends  in  Manchester,  was, like  him,  a business  man  against  his  inclination.  He  had taken  a mathematics  degree  at  Cambridge  and  was  greatly interested  in  mathematics  and  the  natural  sciences.  When his  business  failed  he  studied  law  and  in  1889  went  to Nigeria  as  a district  magistrate.  “Sam  Moore  is  the  best translator  I know,”  said  Engels.*  Engels  regarded  the Communist  Manifesto  as  “hopelessly  difficult”  to  translate :3 “there  is  only  one  person  who  can  do  this,  namely,  Sam Moore,  and  he  is  at  it  now. ”4
+Marx  had  hoped  for  an  earlier  English  edition,  and  even before  the  first  edition  of  Capital  was  through  the  press m 1867  Sam  Moore  had  been  named  as  the  translator.^
+Moore,  one  of  Engels’  greatest  friends  in  Manchester,  was, like  him,  a business  man  against  his  inclination.  He  had taken  a mathematics  degree  at  Cambridge  and  was  greatly interested  in  mathematics  and  the  natural  sciences.  When his  business  failed  he  studied  law  and  in  1889  went  to Nigeria  as  a district  magistrate.  “Sam  Moore  is  the  best translator  I know,”  said  Engels.*  Engels  regarded  the
+Communist  Manifesto  as  “hopelessly  difficult”  to  translate :3 “there  is  only  one  person  who  can  do  this,  namely,  Sam Moore,  and  he  is  at  it  now. ”4
 
 Engels  and  Moore  together  did  the  pioneer  work  of fixing  the  English  terminology  for  the  new  science  (see Preface,  p.  xi).  Moore,  as  can  be  seen  from  page  x,  translated the  hardest  scientific  sections,  whilst  Aveling,  a
 
@@ -15255,7 +15492,8 @@ was  published  by  Henry  Reeves  in  1888:  “translated  by  Moore,  revised
 
 8 54  Capitalist  Production
 
-Fellow  of  University  College,  London,  and  Doctor  of Science,  took  the  chief  historical  and  narrative  parts.
+Fellow  of  University  College,  London,  and  Doctor  of
+Science,  took  the  chief  historical  and  narrative  parts.
 Eleanor  worked  in  the  British  Museum  revising  the  notes.
 Engels’  part  will  be  seen  from  his  preface  and  from  the extracts  from  his  letters  given  below.
 
@@ -15286,7 +15524,8 @@ January  29,  1886.  To  Sorge.
 
 “At  last  I have  got  the  whole  MS.  of  the  English  translation in  my  house  and  am  going  to  start  on  it  next  week.
 As  soon  as  I know  about  how  long  the  revision  will  take . . . I shall  make  a definite  agreement  with  the  publisher.”
-[Asks  Sorge  for  the  special  memorandum  drawn  up  by Marx  on  the  text  to  be  used  for  an  English  edition.  (See Preface,  p.  x.)  It  is  all  the  more  necessary  to  hasten  on as  a very  bad  translation  is  appearing  in  To-dayy\
+[Asks  Sorge  for  the  special  memorandum  drawn  up  by
+Marx  on  the  text  to  be  used  for  an  English  edition.  (See Preface,  p.  x.)  It  is  all  the  more  necessary  to  hasten  on as  a very  bad  translation  is  appearing  in  To-dayy\
 
 February  25,  1886.  To  Florence  Kelley  Wischnewetsky
 
@@ -15315,7 +15554,8 @@ March  18,  1886.  To  Rebel.
 
 London.^  April  29,  1886.  To  Sorge.
 
-“I  think  the  printing  of  the  English  translation  of Capital.,  Vol.  I,  will  begin  in  a fortnight  or  three  weeks.
+“I  think  the  printing  of  the  English  translation  of
+Capital.,  Vol.  I,  will  begin  in  a fortnight  or  three  weeks.
 I have  not  nearly  finished  the  revision,  but  300  pages  are quite  .ready  for  the  press  and  another  100  nearly  ready.”
 August  3,  1886;  “The  manuscript  translation  will  be
 
@@ -15343,14 +15583,18 @@ The  English  Edition  oj  ^'Capitar  857
 
 until  the  MS.  of  the  translation  of  T)as  Kapital  was  finally ready  for  the  printer.  . . .
 
-“Unless  the  trade  arrangements  are  very  different  in America  from  those  in  Europe,  the  booksellers  will  not deal  in  works  published  by  outside  establishments  belonging to  a working  men’s  party.  This  is  why  Chartist  and  Owenite publications  are  nowhere  preserved  and  nowhere  to  be  had, not  even  in  the  British  Museum;  and  why  all  our  German party  publications  are — and  were  long  before  the  Socialist Law — not  to  be  had  through  the  trade,  and  remained unknown  to  the  public  outside  the  party.  That  is  a state of  things  which  sometimes  cannot  be  avoided,  but  ought to  be  avoided  wherever  possible.  And  you  will  not  blame me  if  I wish  to  avoid  it  for  the  English  translations  of  my writings,  having  suffered  from  it  in  Germany  for  more than  forty  years.  The  state  of  things  in  England  is  such that  publishers  can  be  got — either  now  or  in  the  near future — for  Socialist  works.
+“Unless  the  trade  arrangements  are  very  different  in
+America  from  those  in  Europe,  the  booksellers  will  not deal  in  works  published  by  outside  establishments  belonging to  a working  men’s  party.  This  is  why  Chartist  and  Owenite publications  are  nowhere  preserved  and  nowhere  to  be  had, not  even  in  the  British  Museum;  and  why  all  our  German party  publications  are — and  were  long  before  the  Socialist Law — not  to  be  had  through  the  trade,  and  remained unknown  to  the  public  outside  the  party.  That  is  a state of  things  which  sometimes  cannot  be  avoided,  but  ought to  be  avoided  wherever  possible.  And  you  will  not  blame me  if  I wish  to  avoid  it  for  the  English  translations  of  my writings,  having  suffered  from  it  in  Germany  for  more than  forty  years.  The  state  of  things  in  England  is  such that  publishers  can  be  got — either  now  or  in  the  near future — for  Socialist  works.
 
-[Engels  insisted  that  the  first  work  of  the  socialist organizations  was  to  get  out  good  and  simple  propaganda pamphlets  and  that  neither  Capital  nor  the  Communist Manifesto  was  suitable  for  people  just  coming  into  the movement]  , . . “lighter,  more  popular  literature  for  real propaganda”  was  required  first.  (To  F.  K.  Wischnewetsky, August  13,  1886.)
+[Engels  insisted  that  the  first  work  of  the  socialist organizations  was  to  get  out  good  and  simple  propaganda pamphlets  and  that  neither  Capital  nor  the  Communist
+Manifesto  was  suitable  for  people  just  coming  into  the movement]  , . . “lighter,  more  popular  literature  for  real propaganda”  was  required  first.  (To  F.  K.  Wischnewetsky, August  13,  1886.)
 
 “A  very  good  bit  of  work  would  be  a series  of  pamphlets stating  in  popular  language  the  contents  of  Das  Kapital.
-The  theory  of  surplus  value;  Co-operation,  Manufacture, Modern  Industry,  No.  2;  Accumulation  and  the  history  of primitive  accumulation.  No.  3;  the  development  of  surplusvalue-making  in  Colonies  (last  chapter).  No.  4.” — (Ibid.)
+The  theory  of  surplus  value;  Co-operation,  Manufacture,
+Modern  Industry,  No.  2;  Accumulation  and  the  history  of primitive  accumulation.  No.  3;  the  development  of  surplusvalue-making  in  Colonies  (last  chapter).  No.  4.” — (Ibid.)
 
-“The  first  immediate  start  must  be  made  with  practice, and  for  that  a whole  new  literature  is  required.”  “Once people  have  got  on  to  something  like  right  lines,  the Manifesto  will  not  fail  to  make  its  impression.”  (To  Sorge, March  10,  1887.)
+“The  first  immediate  start  must  be  made  with  practice, and  for  that  a whole  new  literature  is  required.”  “Once people  have  got  on  to  something  like  right  lines,  the
+Manifesto  will  not  fail  to  make  its  impression.”  (To  Sorge, March  10,  1887.)
 
 > Written  in  EngJish.
 
@@ -15395,7 +15639,9 @@ London.  29,  1886.  To  Sorge.
 
 January  ii,  1887.  To  Sorge.
 
-The  English  translation  of  Capital  is  going  off  to  you by  registered  post  herewith.  Last  week  one  parcel — two Commonweals.,  one  To-day,  etc.  . . . Capital  is  going  with a rush  here,  arrangements  have  been  made  for  export  to America.  This  will  soon  make  the  point  of  view  clear  to the  Yankees.”
+The  English  translation  of  Capital  is  going  off  to  you by  registered  post  herewith.  Last  week  one  parcel — two
+Commonweals.,  one  To-day,  etc.  . . . Capital  is  going  with a rush  here,  arrangements  have  been  made  for  export  to
+America.  This  will  soon  make  the  point  of  view  clear  to the  Yankees.”
 
 February  12,  1887.
 
@@ -15434,7 +15680,8 @@ mastered  this  conception  of  value  and  that  other  one  of  Labour force, 
 
 Engels  in  his  Preface  (p.  xiv)  refers  to  Marx’s  view  (in
 1871)  of  the  possibility  of  “peaceful  and  legal”  social
-revolution  in  England,  with  a “pro-slavery  rebellion”  of the  ruling  class  as  its  consequence.  Thirty  years  later,  when monopoly  capital,  state  power,  state  bureaucracy  and militarism  had  established  their  grip,  Lenin,  the  successor of  Marx  and  Engels,  basing  his  argument  on  the  theory of  the  State  which  they  had  developed,  showed,  in  his book  State  and  Revolution  (1917),  why  England  was  no longer  the  one  possible  exception  to  the  rule  that  “the working-class  cannot  simply  lay  hold  of  the  ready  made State  machinery  and  wield  it  for  its  own  purposes. Lenin left  the  last  chapter  of  his  book  unwritten  when,  in  October 1917,  he  led  the  first  victorious  proletarian  revolution.
+revolution  in  England,  with  a “pro-slavery  rebellion”  of the  ruling  class  as  its  consequence.  Thirty  years  later,  when monopoly  capital,  state  power,  state  bureaucracy  and militarism  had  established  their  grip,  Lenin,  the  successor of  Marx  and  Engels,  basing  his  argument  on  the  theory of  the  State  which  they  had  developed,  showed,  in  his book  State  and  Revolution  (1917),  why  England  was  no longer  the  one  possible  exception  to  the  rule  that  “the working-class  cannot  simply  lay  hold  of  the  ready  made
+State  machinery  and  wield  it  for  its  own  purposes. Lenin left  the  last  chapter  of  his  book  unwritten  when,  in  October 1917,  he  led  the  first  victorious  proletarian  revolution.
 
 Note  on  the  19)8  reprint.  The  present  reprint  and  supplement provide  such  primary  essentials  as  the  original  English text  (cf.  p.  803),  the  chief  later  additions,  a subject  index,  an indexed  list  of  authorities,  etc.  But  our  English  text  still  requires: (i)  Some  technical  revision  (quotations  and  references);
 (2)  comparison  with  the  recently  revised  German  text  (1932); and  (3)  despite  the  great  permanent  value  of  the  translation,  a reconsideration  of  some  points  in  it.  Engels  himself,  who  demanded very  high  standards  from  translators,  was  rarely  satisfied. Meanwhile,  fifty  years  after  he  gave  us  the  English  Capital^ Volume  I,  we  possess  no  trustworthy  translation  of  Volumes II  and  III,  and  no  translation  at  all  of  Volume  IV.
@@ -15481,7 +15728,8 @@ ANDERSON,  Adam  An  Historical  and  Chronological  Deduction  of  the  Origin 
 ANDERSON,  James  Observations  on  the  means  of  exciting  a spirit  of  National  Industry, chief y intended  to  promote  the  Agriculture,  Commerce,  Manufactures,  and Fisheries  of  Scotland." — In  a senes  of  letters,  to  a friend  "written  in  the  year
 1773.  Edinburgh,  1777 —572, 75J.
 
-The  Bee.  18  vols  Edinburgh,  1791  Vol  III. — 6jl APPiAN  of  Alexandria  Roman  Civil  IVars  — 750
+The  Bee.  18  vols  Edinburgh,  1791  Vol  III. — 6jl
+APPiAN  of  Alexandria  Roman  Civil  IVars  — 750
 
 ARBUTHNOT,  J An  Inquiry,  etc  (1773). — anrfer  anonymous.' — 874.
 
@@ -15664,7 +15912,8 @@ DE  TRACY,  Destutt.  “Klements  d’IdcSologie."  VoU.  IV  and  V : Trait(  
 DIODORUS  SICULUS  “Historisches  Bibliothek,"  'VoU.  I,  III  Stuttgart,  1828  —
 219,331,361,522
 
-DUCPETiAUx,  Ed  Budgets  iconomtques  des  classes  ouvrteres  en  Belgique  Suisis/ances, salaires,  fofulation.  Brussels,  1855. — 689— 9I DUFFY,  Gavan  The  hand  La<w  of  rtctona  London,  1862  — 800.
+DUCPETiAUx,  Ed  Budgets  iconomtques  des  classes  ouvrteres  en  Belgique  Suisis/ances, salaires,  fofulation.  Brussels,  1855. — 689— 9I
+DUFFY,  Gavan  The  hand  La<w  of  rtctona  London,  1862  — 800.
 
 DUNNING,  T.  I Trades'  Unions  and  Strikes:  thttr  Phslosofhy  and  Intention.  London,
 1 860  — 562,  565,  566,  786
@@ -15681,7 +15930,8 @@ London,  1797.— 22y,  613,  628,  629,  693,  694,  745,  748,  751,  782,
 
 ENGELS,  Friedrich  Outlines  of  a Criticism  of  Political  Economy,  “Deutsch-franzosische  JahrbOcher.”  Pans,  1844- — 46,129,142,648.
 
-Condition  of  the  IVorktng  Class  in  England  tn  1844.  Leipzig,  1845. — 22J,  228, 239,  ^53,  4^2, 424, 446, 618,  670 The  English  Ten  Hours  Bill  — 278,  288
+Condition  of  the  IVorktng  Class  in  England  tn  1844.  Leipzig,  1845. — 22J,  228, 239,  ^53,  4^2, 424, 446, 618,  670
+The  English  Ten  Hours  Bill  — 278,  288
 
 ENSOR,  George,  ain  enquiry  concerning  the  Population  of  Nations  containing a refutation  of  Air.  Malthus's  Essay  on  Population.  London,  1818
 
@@ -15737,7 +15987,8 @@ Index  of  Authorities
 
 GENOvEsr,  Antonio.  T^ziont  dt  Economta  Ctvile  In  “Scrittori  Classici  Italian!
 
-di  Economia  Pohtica.  Parte  Moderna.’*  Vol  VIII.  Milano* 1803  JJO.
+di  Economia  Pohtica.  Parte  Moderna.’*  Vol  VIII.  Milano*
+1803  JJO.
 
 GISBORNE,  Thomas  Enquiry  into  the  Duties  of  Aien  in  the  Higher  Rank  and  Afiddle Claisei  of  Society  in  Great  Britain.  Vol.  II.  I79S  — '7^4*
 
@@ -15857,7 +16108,8 @@ Die  Chemie,  etc.  7th  edition,  1863  — 223,  314
 UNGUET,  N Theorie  des  Lois  Civiles  ou  Principes  fondamentaux  de  la  SocUte.  Vol.
 II  London,  1767  — 2l6,  323,  627,762
 
-LOCKE,  John.  Some  Considerations  on  the  Consequences  of  the  Louoenng  of  Interest and  raising  the  -value  of  money  (1691)  “Works,”  Vol  II  8th  edition London,  1777  ■ — 2,  63,  lOO LUCRETIUS.  De  Rerum  Naturae  — ig8.
+LOCKE,  John.  Some  Considerations  on  the  Consequences  of  the  Louoenng  of  Interest and  raising  the  -value  of  money  (1691)  “Works,”  Vol  II  8th  edition London,  1777  ■ — 2,  63,  lOO
+LUCRETIUS.  De  Rerum  Naturae  — ig8.
 
 LUTHER,  Martin  [Against  Usury ) An  die  Pfarrherren  uvider  den  ff'ucher  xu predigen  Wittenberg,  1540. — 173,276,  604 MACAULAY,  Thomas  Babington.  History  of  England  from  the  Accession  of  fames  the Second  loth  edition  London,  1854 — 237,740 maclaren,  James.  A Sketch  of  the  History  of  the  Currency  London,  1858.
 — -67.
@@ -16070,7 +16322,10 @@ London,  1821  —47,  52,  55,  roo,  1 44,  145,  iSy,  jSq,  2Sg,  3gi,  406,
 RICHARDSON,  B W “Work  and  Overwork,”  Social  Science  Re'utenu^  July  1863.
 London  — 2J9,  241
 
-ROBERTS,  George  The  Social  History  of  the  People  of  the  Southern  Countie.,  of  England in  past  centuries  London,  1856 — -744 RODBERTUS-JAGEFZOW,  Karl  SoouiiU  Briefe  1851  — 542 Brtefe,  etc  1 8 8 t — 542
+ROBERTS,  George  The  Social  History  of  the  People  of  the  Southern  Countie.,  of  England
+in  past  centuries  London,  1856 — -744
+RODBERTUS-JAGEFZOW,  Karl  SoouiiU  Briefe  1851  — 542
+Brtefe,  etc  1 8 8 t — 542
 
 ROGERS,  James  E Thorold  A History  of  Agriculture  and  Prices  in  England from  the  year  after  the  Oxford  Parliament  (.125^)  to  the  Commencement of  the  Continental  fVar — iy^3.  Vol.  I.  Oxford,  1866 — 692,
 
@@ -16123,7 +16378,8 @@ Outlines  of  Political  Econon^  London,  1836  — 212,  boS
 
 Letters  on  the  Factory  Act,  as  it  affects  the  Cotton  Manufacture.  London,  1837.
 
-— 207, 208, 2og,  210, 212, 404 Speech,  October  i863.. — 488, 48g,4gg
+— 207, 208, 2og,  210, 212, 404
+Speech,  October  i863.. — 488, 48g,4gg
 
 yournals.  Conversations  and  Essays  relating  to  Ireland.  London,  i868 — 734r
 
@@ -16131,7 +16387,8 @@ yournals.  Conversations  and  Essays  relating  to  Ireland.  London,  i868 —
 
 SHAKESPEARE.  Henry  IV. 75
 
-T he  Merchant  of  r mice. — 274, 493 Timen  of  Athens  — 108
+T he  Merchant  of  r mice. — 274, 493
+Timen  of  Athens  — 108
 
 siEBER,  A.  On  Ricardo  (Russian)  Kiev,  1871  — xrvi.
 
@@ -16172,7 +16429,8 @@ STRANGE,  W.  Health.  1864 — 242
 
 STRYPE,  John.  Annals  of  the  Reformation  and  Establishment  of  Religion  and  other various  Occurrences  ,n  the  Church  of  England  during  Queen  Ehssabeth’s Happy  Reign  2nd  edition  1725  —760.
 
-THIERS,  Adolphe.  De  la  Propriety,  Pans,  1848  — 443 THOMPSON,  Benjamin  See  Rumford
+THIERS,  Adolphe.  De  la  Propriety,  Pans,  1848  — 443
+THOMPSON,  Benjamin  See  Rumford
 
 THOMPSON,  William  Inquiry  into  the  Principles  of  the  Distribution  of  IFealth,  most ctnducive  to  Human  Happiness,  applied  to  the  nevuly  proposed  system  of  voluntary equality  of  JVealth  London,  1824  — 355- THORNTON,  William  TRomas.  Over-Population  and  its  Remedy.  London,  1846. —
 
@@ -16263,7 +16521,8 @@ WILSON,  James, — 213.  See  also  Murray.
 
 WRIGHT,  Thomai  A Short  AJdress  to  the  Public  on  the  Monopoly  of  large  Farms.
 
-London,  1779  — '749- XENOPHON.  Cyropaedta. — j6o,  361.
+London,  1779  — '749-
+XENOPHON.  Cyropaedta. — j6o,  361.
 
 YOUNG,  Arthur.  Polttical  Arithmetic^  containing  obser'i'attons  on  the  present  state of  Great  Britain,  and  the  Principles  of  her  Policy  in  the  encouragement  of Agriculture.  London,  1774. — 08,213,260,692 A Tour  of  Ireland,  •with  general  obser-vations  on  the  present  state  of  that  Kingdom, made  in  the  years  J776,  J777  and  1938  and  brought  dotvn  to  the  end  of  X779. 2nd  edition  London,  1780 — yoo
 
@@ -16409,11 +16668,13 @@ January  7,  1867  — 686  seg.
 
 New  Tork  Daily  Tribune,  February  9,  1853. — 75^
 
-The  Observer,  London,  April  24,  1864  — 1 16 Reynolds  Newspaper,  January  1866  — 2j8.
+The  Observer,  London,  April  24,  1864  — 1 16
+Reynolds  Newspaper,  January  1866  — 2j8.
 
 February  4,  1866. — 238.
 
-January  20,  1867  —686 Saturday  Review  • — itxv.
+January  20,  1867  —686
+Saturday  Review  • — itxv.
 
 Social  Science  Review,  July  18,  1863  — 23g.
 
@@ -16438,7 +16699,8 @@ November  29,  1883  — 830,833
 To~day,  February  1884  — '^31,832,833,836-38,831
 Workman's  Advocate,  January  13,  1866 — 23y,
 
-IV.  PARLIAMENTARY  REPORTS  AND  OTHER OFFICIAL  PUBLICATIONS
+IV.  PARLIAMENTARY  REPORTS  AND  OTHER
+OFFICIAL  PUBLICATIONS
 
 Adulteration  of  Bread  Report  of  Select  Committee.  London,  1855.' — ’ZJJ.
 Adulteration  of  Food  Report  of  Select  Committee  London,  1855 — -613
@@ -16575,7 +16837,8 @@ For  1866  — 665,  72J.
 
 Master  Spinners'  and  Manufacturers'  Defence  Fund,  Report  of  the  Committee.  Manchester, 1854.-^423
 
-Mines,  Report  of  the  Select  Committee  on. — 8^1—11 Royal  Commission  on  1864  — 683.
+Mines,  Report  of  the  Select  Committee  on. — 8^1—11
+Royal  Commission  on  1864  — 683.
 
 Miscellaneous  Statistics  of  the  XJ.K  Part  VI.  1866  • — 668 Parliamentary  Returns;  1839,  1850,  1856,  1862  — 414,  484-36.
 
@@ -16595,15 +16858,26 @@ Social  Science  Congress,  Report  of.  Edinburgh,  October  1863  — 39/.
 
 Statistical  Abstracts  for  the  UK.  London,  1861,  1866. — 418.
 
-Statistics  See  Miscellaneous  Statistics Statutes  of  Labourers  (1349  and  1496)  — 257 Statutes  of  Massachusetts. — 23q. of  New  fersey  ■ — 257 of  Rhode  Island  — 257
+Statistics  See  Miscellaneous  Statistics
+Statutes  of  Labourers  (1349  and  1496)  — 257
+Statutes  of  Massachusetts. — 23q.
+of  New  fersey  ■ — 257 of  Rhode  Island  — 257
 
 Subject  Index
 
 Absolu  te —
 
-rent,  see  Ground  rent surplus  value,  see  Surplus  value Abstinence  of  the  capitalist,  i72-74>
+rent,  see  Ground  rent
+surplus  value,  see  Surplus  value
+Abstinence  of  the  capitalist,  i72-74>
 599,  604-25,  815
-Abstract,  see  Labour,  Value,  etc Abstract  and  Concrete  Labour,  14, See  Labour Abstraction,  xvi Accidental  Relation,  591,  816 Accidfntal  Value,  16,  128 Accidents,  industrial,  237-38,  426,
+Abstract,  see  Labour,  Value,  etc
+Abstract  and  Concrete  Labour,  14,
+See  Labour
+Abstraction,  xvi
+Accidental  Relation,  591,  816
+Accidfntal  Value,  16,  128
+Accidents,  industrial,  237-38,  426,
 
 507,  508
 
@@ -16615,13 +16889,16 @@ See  Centralization,  Eeeropriation, etc
 
 Adulteration —
 
-of  commodity  production,  817 of  food,  153  n,  232,  233,  235,  613 Agrarian  Revolu  tion — in  England,  430,  739-52 in  Scotland,  752-57 in  Ireland,  719-35 in  Italy,  739  n
+of  commodity  production,  817 of  food,  153  n,  232,  233,  235,  613
+Agrarian  Revolu  tion — in  England,  430,  739-52 in  Scotland,  752-57 in  Ireland,  719-35 in  Italy,  739  n
 
 Agricultural  Labourers,  691  sej
 
 expropriated  peasants,  739  seq , 748, , 752,  761,  772,  etc
 
-food  of,  671,  698-700 gang  system,  715-18 housing  of,  710-13 Irish,  726-32 and  machinery,  653 numbers  of,  697 reserve  army  of,  653,  713 wages  of,  652,  692-93,  697,  etc Agriculture —
+food  of,  671,  698-700 gang  system,  715-18 housing  of,  710-13
+Irish,  726-32 and  machinery,  653 numbers  of,  697 reserve  army  of,  653,  713 wages  of,  652,  692-93,  697,  etc
+Agriculture —
 
 capiuhst,  5i3-‘+>  734.  747-5>*
 766—68
@@ -16635,7 +16912,9 @@ and  handicraft  industry,  3So-5*»  77'>> • 772-74. 794  ^
 in  India,  350-5*.
 in  Ireland,  720-27,  733-35
 
-Agriculture,  contd  — in  Italy,  739  n in  Japan,  1 18,  741  n and  law  of  diminishing  returns,  514-15 and  machinery,  512 and  manufacture,  5 1 3 and  repeal  of  Corn  Laws,  696 transforms  animals  and  plants,  I 58—6 1 See  Town  and  Countrv Alienation,  S9-61,  81,  87,  146  1,
+Agriculture,  contd  — in  Italy,  739  n in  Japan,  1 18,  741  n and  law  of  diminishing  returns,  514-15 and  machinery,  512 and  manufacture,  5 1 3 and  repeal  of  Corn  Laws,  696 transforms  animals  and  plants,  I 58—6 1
+See  Town  and  Countrv
+Alienation,  S9-61,  81,  87,  146  1,
 
 153.  597.  805
 
@@ -16643,9 +16922,11 @@ American  Civil  War — 24011 and  centralized  capital,  799 and  8 hour  agit
 
 35.  5*7-90
 
-tocsin  for  European  proletariat,  xviii Ancient  Societv—
+tocsin  for  European  proletariat,  xviii
+Ancient  Societv—
 
-See  Antiquity  (,,las8ical).  Primitive Society
+See  Antiquity  (,,las8ical).  Primitive
+Society
 
 Antagonism  between  exploiter  and  exploited, basis  of,  32 1
 
@@ -16653,7 +16934,12 @@ Antiquity  (classical),  world  of,  5',
 112,  146  n,  219,  J16,  324.  325
 360-61,  521-22
 
-See  also  Aristotle,  Slave-Economy Apphenticeshif  Laws,  362,  763-64 Appropriation,  capitalist  mode  of,  789 See  Expropriation,  Primitive  Accumulation, etc Aristotle  —
+See  also  Aristotle,  Slave-Economy
+Apphenticeshif  Laws,  362,  763-64
+Appropriation,  capitalist  mode  of,  789
+See  Expropriation,  Primitive  Accu-
+mulation, etc
+Aristotle  —
 
 his  concept  of  value,  28—29 on  machinery,  406 on  man,  316  and  note on  moneylenders,  142-43 on  use  value  and  exchange  value,
 570,129-300
@@ -16667,7 +16953,8 @@ Bakers,  153  n.  *32-37.  *84.
 Banks,  53  n,  780
 See  also
 
-Crkdit  System National  Debt
+Crkdit  System
+National  Debt
 
 ER,  59-6'.  64.
 
@@ -16679,7 +16966,8 @@ Capitalist  Production
 
 Bentham,  Jeremy —
 
-“Freedom,  equality,  property,  and Bentham,”  155
+“Freedom,  equality,  property,  and
+Bentham,”  155
 
 a purely  English  phenomenon,  622 and  labour  fund,  622—24.
 
@@ -16687,9 +16975,13 @@ Birmingham,  industry  in,  333,  34.6,
 
 464,  466
 
-Blacksmiths,  240—41 Bondage,  591  and  note Bourgeoisie,  role  of,  603  rey  , 789 and  note
+Blacksmiths,  240—41
+Bondage,  591  and  note
+Bourgeoisie,  role  of,  603  rey  , 789
+and  note
 
-Bread,  see  Adulteration Brickmakers,  467
+Bread,  see  Adulteration
+Brickmakers,  467
 
 Capital  by  Karl  Mara —
 
@@ -16747,12 +17039,18 @@ Centralization  of  capital,  639,  640, 733-34>  749.  7^8,  789,  797,
 
 821-24
 
-Charlemagne,  751 n Chartism,  267,  269,  271 Chemistry,  i6t,  295  n,  514 Child  Ladour,  228-32,  243-47,  ^S6.
+Charlemagne,  751 n
+Chartism,  267,  269,  271
+Chemistry,  i6t,  295  n,  514
+Child  Ladour,  228-32,  243-47,  ^S6.
 259,  264-84,  391-400, 466—74,481,
 495,  497,  502-05,  809,  81 1
-Government  Reports  on,  876 China,  69  n,  103  n,  618 Circulation —
+Government  Reports  on,  876
+China,  69  n,  103  n,  618
+Circulation —
 
-of  capital,  576  seq  , 623 of  commodities,  76-1 19 of  money,  1 1 2—22 and  "wage  fund,”  623-24 Class  Struggles,  xxiii
+of  capital,  576  seq  , 623 of  commodities,  76-1 19 of  money,  1 1 2—22 and  "wage  fund,”  623-24
+Class  Struggles,  xxiii
 
 in  antiquity  and  Middle  Ages,  112 under  merchant  capital,  430 under  capitalism,  256,  266,  270-172,
 430,  789
@@ -16772,7 +17070,8 @@ Commodities,  and  abstract  labour,  5,  14,
 accidental  value  of,  16,  iz8 and  average  social  labour,  see  Labour circulation  of,  66—100 equivalent  and  relative  value  of,  16-38 fetishism  of,  41-55 metamorphosis  of,  76  seq and  money,  39—66 twofold  character  of,  8 seq  , 44  seq. value  of,  how  determine,  5,  18,  19,
 37.  47
 
-See  Labour,  Labour  Time,  'Use Value,  Value,  etc.
+See  Labour,  Labour  Time,  'Use
+Value,  Value,  etc.
 
 Commodity  Production,  Simple,  9—12, 50,  54,  88,  91,  127-28,  145-SS. 59*
 
@@ -16782,35 +17081,47 @@ Index
 
 88i
 
-Common  Lands,  74.7-754.,  767 Compensation,  Theory  of  (workers displaced  by  machinery),  438,  654 Competition — ■
+Common  Lands,  74.7-754.,  767
+Compensation,  Theory  of  (workers
+displaced  by  machinery),  438,  654
+Competition — ■
 
-of  capitalists,  305,  497,  641,  821 of  workers,  559,  612-13,  ^55 Composition  of  Capital,  defined,  191-
+of  capitalists,  305,  497,  641,  821 of  workers,  559,  612-13,  ^55
+Composition  of  Capital,  defined,  191-
 92,  652
 See  Capital
 
 Concentration  of  capital,  639-45,  734,
 788,  821
 
-Concrete  (labour),  14 See  Labour
+Concrete  (labour),  14
+See  Labour
 
 Constant  and  Variable  capital,  180-85,
 580—81,  6240,  625,  635  eeq  , 820,
 823-24
 
-defined,  191—92,  625 Consumption — feudal,  599
+defined,  191—92,  625
+Consumption — feudal,  599
 
-individual,  90,  583-86,  609 productive,  163,  164,  581-86,  600 of  surplus  product,  600-602 Co-OPERATION,  simple,  311-316
+individual,  90,  583-86,  609 productive,  163,  164,  581-86,  600 of  surplus  product,  600-602
+Co-OPERATION,  simple,  311-316
 
 basic  form  of  capitalistic  production,
 
 316
 
-necessary,  382,  517 See  Division  of  Labour Corn  Laws,  repeal  of,  267,  269,  457,
+necessary,  382,  517
+See  Division  of  Labour
+Corn  Laws,  repeal  of,  267,  269,  457,
 461,  694
 
-and  English  agriculture,  696 and  Irish  agriculture,  7 34  n Corvee,  tlie  feudal  labour-form,  218-22,
+and  English  agriculture,  696
+and  Irish  agriculture,  7 34  n
+Corvee,  tlie  feudal  labour-form,  218-22,
 550,  804
-Cost  Price,  548 Cotton  Gin,  388
+Cost  Price,  548
+Cotton  Gin,  388
 
 Cotton  Industry,  252-53,  450,  456-61,
 571-74,  785
@@ -16819,24 +17130,35 @@ effect  of  American  Civil  War  on,
 
 434-3 S ^ „
 
-Credit  system,  1 16—18,  153,780,820 Crises,  88,  115,  455-61,  631-35,  646, 651—56,  685  ieq monetary,  1 1 5
+Credit  system,  1 16—18,  153,780,820
+Crises,  88,  115,  455-61,  631-35,  646, 651—56,  685  ieq monetary,  1 1 5
 
 Currency  of  Money,  88  eeq  , 97-99*
 1 16
 
-Darwin,  Charles,  367  n,  861 Day’s  Work,  as  unit  of  measure,  42  n (c/.  journal,  journeyman) Death-rates,  229,  239-41,  395,  469,
+Darwin,  Charles,  367  n,  861
+Day’s  Work,  as  unit  of  measure,  42  n
+(c/.  journal,  journeyman)
+Death-rates,  229,  239-41,  395,  469,
 476,  657
 Debt,  public
 
-See  National  Debt Debtors  and  Creditors,  112 Depopulation,  255,  703,  719,  734,  754 Dialectic,  14-17,  39  note,  76-88, 91,  156  sey.,  296-97,  S97-9®*
+See  National  Debt
+Debtors  and  Creditors,  112
+Depopulation,  255,  703,  719,  734,  754
+Dialectic,  14-17,  39  note,  76-88,
+91,  156  sey.,  296-97,  S97-9®*
 
 786-89,  805,  ■817-18,  XXIX,  XXX
 
 Diamonds,  7
 
-Dictatorship  of  the  Proletariat,  789 Diet,  see  Food
+Dictatorship  of  the  Proletariat,  789
+Diet,  see  Food
 
-Diminishing  Returns,  Law  of,  514-15 Division  of  Labour — in  antiquity,  316,  360-61 and  capitalism,  352-63,  770 and  the  family,  49,  344 and  manufacture,  327  seq  , 336,  342, 343  "?.  354-63
+Diminishing  Returns,  Law  of,  514-15
+Division  of  Labour — in  antiquity,  316,  360-61 and  capitalism,  352-63,  770 and  the  family,  49,  344 and  manufacture,  327  seq  , 336,  342,
+343  "?.  354-63
 
 in  primitive  communities,  9,  325,
 
@@ -16859,11 +17181,18 @@ Domestic  Tndustry^ — ■
 under  capitalism,  239,  285,  461-66,
 469-79,  497,  498
 
-primitive,  285,  350-52,  770,  772,  794 Don  Quixote,  54  n
+primitive,  285,  350-52,  770,  772,  794
+Don  Quixote,  54  n
 
-Economy,  classical,  vulgar,  etc See  Political  Economy Education,  2440,  357,  397-400,  488,
+Economy,  classical,  vulgar,  etc
+See  Political  Economy
+Education,  2440,  357,  397-400,  488,
 489,  494,  499,  503-05,  517
-and  Robert  Owen,  286  n,  489 Egypt,  521-23 Eight-Hour  Day,  287,  288 Emigration,  2540,  586,  587-90,  713, 7>9.  726,  735,  753
+and  Robert  Owen,  286  n,  489
+Egypt,  521-23
+Eight-Hour  Day,  287,  288
+Emigration,  2540,  586,  587-90,  713,
+7>9.  726,  735,  753
 
 See  also  Colonial  Exploitation  (790, etc )
 
@@ -16876,10 +17205,12 @@ EgUALlTY —
 
 between  capitalists,  394,  497 between  sellers  and  buyers  of  labour power,  394,  597,  %iz  seq and  force,  218
 
-as  social  character  of  labour,  45 freedom,  equality,  and  Bentham,  155 EguiVALENT  Form,  24-29,  33,  38,  39,
+as  social  character  of  labour,  45 freedom,  equality,  and  Bentham,  155
+EguiVALENT  Form,  24-29,  33,  38,  39,
 60-61
 
-Exchange,  56-65,  86,  344-45 See  Value
+Exchange,  56-65,  86,  344-45
+See  Value
 
 Exploiting  and  Exploited  Countries,
 
@@ -16895,23 +17226,27 @@ Expropriators  Expropriated,  789
 
 882  Capitalist  Production
 
-Factory  Acts,  256-88,  513-14.,  42611, 494-502  (808-12),  51 1-12,  512  n ^neral  effects  of,  513-14 Factory  System,  263,  363,  3750,
+Factory  Acts,  256-88,  513-14.,  42611, 494-502  (808-12),  51 1-12,  512  n ^neral  effects  of,  513-14
+Factory  System,  263,  363,  3750,
 
 418  ieq  , 449  seq  , 464  ieq  , 51 1— 12, 512  n
 
 Family,  the,  49,  344,  391-94,  495-96.
 661
 
-See  also  Child  Labour Farmer,  the —
+See  also  Child  Labour
+Farmer,  the —
 
 English,  295  n,  691,  693,  697,  766—
 68,  772,  774
-Irish,  723,  727,  733,  734 Faust  (Goethe’s) —
+Irish,  723,  727,  733,  734
+Faust  (Goethe’s) —
 
 “In  the  beginning  was  the  deed,”
 48
 
-Faustian  conflict,  604-05 Feudalism,  48-49,  113,  218-22,  323, 425  n,  550,  599,  738-41,  744,
+Faustian  conflict,  604-05
+Feudalism,  48-49,  113,  218-22,  323, 425  n,  550,  599,  738-41,  744,
 
 747.  757.  758.  804
 
@@ -16923,14 +17258,17 @@ Food  of  working  class,  585  and  note,
 adulteration  of,  153  n,  232,  233,  235,
 613
 
-Force,  430,  739,  766,  776,  788,  789 determines  working  day,  218 “Free  Labourers —
+Force,  430,  739,  766,  776,  788,  789 determines  working  day,  218
+“Free  Labourers —
 
 See  Proletariat
 
 Free  Trade,  30,  155,  267,  269,  270,  575,
 664,  697
 
-Freedom,  155,  350,  551 French  Revolutions — of  1789,  765-66 of  1830  (July),  608,  264  n in  1848  (February),  286,  2640 June  insurrection,  1848,  272
+Freedom,  155,  350,  551
+French  Revolutions — of  1789,  765-66 of  1830  (July),  608,  264  n in  1848  (February),  286,  2640
+June  insurrection,  1848,  272
 
 Gang  Labour,  396,  715—18
 Gilds,  295,  329,  331,  352-53,  429,  738,
@@ -16962,7 +17300,13 @@ Handicraft  Industry  contd. —
 
 and  micliinery,  363,  431—32,  452-53, 461,  462  seq
 
-and  manufacture,  327-41,  358 See  Co-operation,  Division  of  Labour Handloom  Weavers,  6,  431-32,  445-46 Health,  see  Death-rates,  also  Public Health  Reports,  878 Hegel,  G F , xxx,  1 1 n,  26,  63  n,  146  n, 1580,  2470,  296,  3580,  599;  see
+and  manufacture,  327-41,  358
+See  Co-operation,  Division  of  Labour
+Handloom  Weavers,  6,  431-32,  445-46
+Health,  see  Death-rates,  also  Public
+Health  Reports,  878
+Hegel,  G F , xxx,  1 1 n,  26,  63  n,  146  n,
+1580,  2470,  296,  3580,  599;  see
 867
 
 Historical  Materialism,  51-53,  59- 65,  261  n,  284-88,  350-63,  513- 15,  521-24,  6290,  744,  745  n.
@@ -16985,11 +17329,13 @@ Ideas,  xvi,  xxx,  26  n,  46,  47,  51,  560,
 
 155.  350
 
-See  Historical  Materialism Ignorance,  628
+See  Historical  Materialism
+Ignorance,  628
 
 India,  9,  331-32,  350-5*.  43‘-3*» 443  o,  453.  610
 
-Industrial  Pathology,  357 Industrial  Reserve  Army,  254-55,
+Industrial  Pathology,  357
+Industrial  Reserve  Army,  254-55,
 493,  642-55,  655-64
 Industrial  Revolution,  the,  366,  367, 368  seq  , 476,  479
 
@@ -17004,7 +17350,8 @@ Intensity  of  Labour,  307,  407—17,
 
 533-40
 
-Interest,  143,  386  n,  577,  598 International  Workingmen’s  Association, 287
+Interest,  143,  386  n,  577,  598
+International  Workingmen’s  Association, 287
 
 Inventions,  341,  367,  370,  436-38,  823
 Ireland,  236,  254  n,  719-735
@@ -17051,7 +17398,8 @@ and  compensation  theory,  430  seq  ,
 
 as  constant  capital,  186,  188 development  of,  34^»  363—62 and  domestic  industry,  469  seq  ,
 
-Labour  Aristocracy — effect  of  crises  on,  689  seq See  also  Labour,  Skilled  and  Unskilled
+Labour  Aristocracy — effect  of  crises  on,  689  seq
+See  also  Labour,  Skilled  and  Unskilled
 
 Labour  Form — ■ as  bondage,  59*
 
@@ -17078,24 +17426,31 @@ sale  of,  155,  394-591.  597-9*.  *‘5 value  of,  149-55.  ‘69,  17".  >7^
 
 544,  545-53  ,
 
-See  aha  Surplus  Labour Labour  Process,  the,  156  seq,  180-200,
+See  aha  Surplus  Labour
+Labour  Process,  the,  156  seq,  180-200,
 
 297,  3H-i^.  3^7-4.  5"6-‘9.  5^®-
 24,  615-21
 
-Labour  Rent,  218-22,  550,  580,  804 Labour,  Skilled  and  Unskilled,  169, 179  and  note,  343 See  Labour  (average  social)
+Labour  Rent,  218-22,  550,  580,  804
+Labour,  Skilled  and  Unskilled,  169,
+179  and  note,  343
+See  Labour  (average  social)
 
 Labour  Time,  13,  46,  i99.  *"3,  S"’®" 308,  337,.S*3-H necessary  defined,  199 overtime,  561 under  Socialism,  539—4®
 
-See  Labour  (average  social) Lace-making,  469  seq.
+See  Labour  (average  social)
+Lace-making,  469  seq.
 
 Land—
 
 as  medium  of  exchange,  o i property  in,  123,  740  seq.
 
-See  also  Agrarian  Revolution Agriculture
+See  also  Agrarian  Revolution
+Agriculture
 
-Leisure,  214-18,  249,  25®.  5*4 See  Education,  Working  Dav
+Leisure,  214-18,  249,  25®.  5*4
+See  Education,  Working  Dav
 
 474  s^q
 
@@ -17121,24 +17476,38 @@ as  tool  or  working-machine,  300-o» as  weapon  against  workers,  433  43^
 
 38, 652-53
 
-workers’  struggle  against  it,  427  seq Malthusianism,  607,  629  n,  648,  725 Management,  wages  of,  322-23 Manufacture,  327-63,  429 effect  of  machinery  on,  462-85 Market —
+workers’  struggle  against  it,  427  seq
+Malthusianism,  607,  629  n,  648,  725
+Management,  wages  of,  322-23
+Manufacture,  327-63,  429
+effect  of  machinery  on,  462-85
+Market —
 
-home,  770,  771-74.  794 world,  122,  455 Marx,  Eleanor,  826—38 Match-making,  230 Materialist  Conception  of  History $€€  Historical  Materialism Means  of  Production,  160,  180-94,
+home,  770,  771-74.  794 world,  122,  455
+Marx,  Eleanor,  826—38
+Match-making,  230
+Materialist  Conception  of  History $€€  Historical  Materialism
+Means  of  Production,  160,  180-94,
 31 5,  620
 
 See  Instruments  of  Labour
 Labour  Process
 Mercantilists,  izo,  133^
 
-Merchant  Capital,  see  Capital Metamorphosis  of  commodities,  76  seq., see  Dialectic Mexico,  146
+Merchant  Capital,  see  Capital
+Metamorphosis  of  commodities,  76  seq.,
+see  Dialectic
+Mexico,  146
 
 Middle  Ages,  48-49.  5 "9
 
 See  Feudalism
 
-Mills,  341  h>  367.  369 Milliners,  239-4®
+Mills,  341  h>  367.  369
+Milliners,  239-4®
 
-Miners,  501-11,  585  n,  591  n,  810 Modern  Industry,  w Industry
+Miners,  501-11,  585  n,  591  n,  810
+Modern  Industry,  w Industry
 
 884  Capitalist  Production
 
@@ -17146,11 +17515,16 @@ Monetary  Crises,  i i 5
 Money  (form  of  commodities),  40,
 105-06
 
-capital,  123-33,  775 coin,  100 currency,  88 means  of  payment,  in measure  of  value,  66 medium  of  circulation,  76 quantity  in  circulation,  97-99,  116 See  Gold  and  Silver Money  Capital,  123-33,  775 Moneylenders’  capital —
+capital,  123-33,  775 coin,  100 currency,  88 means  of  payment,  in measure  of  value,  66 medium  of  circulation,  76 quantity  in  circulation,  97-99,  116
+See  Gold  and  Silver
+Money  Capital,  123-33,  775
+Moneylenders’  capital —
 
-See  Capital Usury
+See  Capital
+Usury
 
-Monopoly  Capitalism,  404,  789,  820—24 Motive  Power,  367—73
+Monopoly  Capitalism,  404,  789,  820—24
+Motive  Power,  367—73
 
 National  Debt,  its  role,  779-82
 Natural  Wants,  521
@@ -17163,7 +17537,8 @@ changed  by  man  in  changing  himself,
 
 participates  in  labour  process,  10, 156^1
 
-when  too  lavish,  522 worship  of,  5 1 Needles,  462
+when  too  lavish,  522 worship  of,  5 1
+Needles,  462
 
 Negation  op  Negation,  789
 Nomad  Population  in  Britain,  681
@@ -17185,12 +17560,22 @@ Pauperism,  659,  669,  670,  702,  713
 See  Population,  Poor  Law
 Peasantry,  430,  772  seq
 
-See  Agricultural  Labourers Feudalism Primitive  Society Pens,  steel,  463,  464 Peonage,  146  note  2 Petty  Bourgeois  Socialism,  39  n,  59  n,
+See  Agricultural  Labourers
+Feudalism
+Primitive  Society
+Pens,  steel,  463,  464
+Peonage,  146  note  2
+Petty  Bourgeois  Socialism,  39  n,  59  n,
 820
 
-Physiocrats,  518,  548,  601,  602 Plato’s  Republic,  360-61
+Physiocrats,  518,  548,  601,  602
+Plato’s  Republic,  360-61
 
-Political  Kconomy  of  antiquity,  1290 (quality  and  use-value),  57  n,  359-60 Aristotle  and  equivalence,  28-29 Plato's  Republic,  360—61 See  Aristotle
+Political  Kconomy  of  antiquity,  1290
+(quality  and  use-value),  57  n,  359-60
+Aristotle  and  equivalence,  28-29
+Plato's  Republic,  360—61
+See  Aristotle
 
 Political  Economy,  bourgeois  classical
 (including  Smith  and  Ricardo),
@@ -17204,16 +17589,19 @@ as  science,  ev,  xvii,  xxi  teq  , 359,  553,
 Political  F.conomy,  vulgar,  230,  52 note  2-53,  88,  131  n,  136,  137,
 139.  *55.  16411,  172,  188  n,
 
-207  ley,  449,  551,  607-609,  622, 623  n,  630  n,  652,  790  seq  , 797,  799 Poor  Law,  the,  252-53,  262,  613-14,
+207  ley,  449,  551,  607-609,  622, 623  n,  630  n,  652,  790  seq  , 797,  799
+Poor  Law,  the,  252-53,  262,  613-14,
 693,  702-4,  745
 Population —
 
 absolute  and  relative  growth,  664 no  abstract  law  of,  634,  645 relative  surplus  of,  254-55,  648  seq.,
 653-64
 
-and  social  capital,  294 See  also  Depopulation
+and  social  capital,  294
+See  also  Depopulation
 
-Industrial  Reserve Pauperism
+Industrial  Reserve
+Pauperism
 
 Potteries,  228-30,  255  n
 
@@ -17223,17 +17611,26 @@ Price  (form  of  value),  41,  74-76,  80-82,
 
 and  circulating  medium,  92-99 and  cost  price,  548 of  labour,  54.8
 
-of  labour  power,  525-27,  528-40,  532, 544-53,  625-35,  651-55  {see  also Wages)
+of  labour  power,  525-27,  528-40,  532, 544-53,  625-35,  651-55  {see  also
+Wages)
 
-and  surplus  value,  135— 144,  528 Primitive  Accumulation,  736-800 basis  of,  739
+and  surplus  value,  135— 144,  528
+Primitive  Accumulation,  736-800 basis  of,  739
 
-colonial  system,  775-79,  785,  799 definition  of,  738 historic  tendency  of,  786  seq and  merchant  capital,  774  seq and  national  debt,  779—8 1 Primitive  Society,  9,  59,  325,  350-52,
+colonial  system,  775-79,  785,  799 definition  of,  738 historic  tendency  of,  786  seq and  merchant  capital,  774  seq and  national  debt,  779—8 1
+Primitive  Society,  9,  59,  325,  350-52,
 610
 
-Printing  Machines,  490 Production  Process,  295-98,  820,  822 See  Labour  Process Means  of  Production Productivity  of  labour,  189,  303-304,
+Printing  Machines,  490
+Production  Process,  295-98,  820,  822
+See  Labour  Process
+Means  of  Production
+Productivity  of  labour,  189,  303-304,
 309,  324-25,  520-24,  528,  533-34,
 616-20,  636,  820,  823
-See  also  Intensity  of  Labour Labour  Process Relative  Surplus  Value
+See  also  Intensity  of  Labour
+Labour  Process
+Relative  Surplus  Value
 
 Index
 
@@ -17243,11 +17640,13 @@ Profit,  203  leq , 209,  255,  306-10,
 386-91,  525
 rate  of,  533
 
-See  Price,  Surplus  Value Proletariat,  739,  769,  789
+See  Price,  Surplus  Value
+Proletariat,  739,  769,  789
 
 as  “free”  labourers,  146-48,  475,  487,
 591,  653,  655,  741,  769,  787,  819
-as  I.umpenproletariat,  659 as  revolutionary  class,  789  n Property,  capitahst  and  private,  597,
+as  I.umpenproletariat,  659 as  revolutionary  class,  789  n
+Property,  capitahst  and  private,  597,
 789,  814-18
 See  EQU^L1TY
 
@@ -17258,7 +17657,8 @@ Protestantism,  51,  261  n,  744,  745  n
 
 Quantity  becomes  quality,  296
 
-Railwaymen,  237-38 Rate  of  Surplus  Value,  194  seq  , 300, 5J3-39
+Railwaymen,  237-38
+Rate  of  Surplus  Value,  194  seq  , 300, 5J3-39
 
 and  mass,  289-99,  541-44
 Raw  Materials,  160-63,  185
@@ -17273,9 +17673,13 @@ Value
 
 Relative  Surplus  Value,  300-11,  321,
 522-24,  528-44
-See  Intensity  op  Labour Working  Day Relay  System,  241  seq Religious  World,  51-53,  261  and
+See  Intensity  op  Labour
+Working  Day
+Relay  System,  241  seq
+Religious  World,  51-53,  261  and
 
-note,  634-35,  744,  745  n Rent —
+note,  634-35,  744,  745  n
+Rent —
 
 See  Ground  Rent
 Labour  Rent
@@ -17284,7 +17688,8 @@ Reproduction —
 simple,  577  seq  , 591,  598,  600-602,
 814,  815,  823
 
-extended,  6og,  635  seq  , 815,  823 Reserve  Army —
+extended,  6og,  635  seq  , 815,  823
+Reserve  Army —
 
 See  Industrial  Reserve  Army
 Revenue,  599,  600,  602  seq  , 610  seq.
@@ -17293,13 +17698,21 @@ French  Revolutions,  Industrial
 Revolution
 Ricardo,  David —
 
-See  Political  Economy,  also  Index  of Authorii  ies,  87  I Rights  of  Man,  288 Robinson  Crusoe,  47-48 Roman  Empire,  117,  146,  149,  586, 750  n.
+See  Political  Economy,  also  Index  of
+Authorii  ies,  87  I
+Rights  of  Man,  288
+Robinson  Crusoe,  47-48
+Roman  Empire,  117,  146,  149,  586,
+750  n.
 
-Sabbath,  the,  237,  250 Science,  841
+Sabbath,  the,  237,  250
+Science,  841
 
 and  capitalism,  355
 
-of  political  economy,  the,  xv,  xvn, XXI  seq,  39,45,  359,  553 Scotland,  236,  237,  2550,  491  n,  752-
+of  political  economy,  the,  xv,  xvn,
+XXI  seq,  39,45,  359,  553
+Scotland,  236,  237,  2550,  491  n,  752-
 57
 
 Senior’s  “Last  Hour,”  207,  872
@@ -17307,9 +17720,11 @@ Serfdom,  218-22,  550,  580,  739,  804
 Sewing  Machine,  the,  476—78
 Shoemaking,  456  n.
 
-Silk  Factories,  264,  279-81 Skilled  Labour —
+Silk  Factories,  264,  279-81
+Skilled  Labour —
 
-See  Labour,  Skilled  and  Unskilled and  Labour  Aristocracy Slave-F.conomy,  61,146,149,200,  219, ^52-52.  322-23,  325,445,  552,  586,
+See  Labour,  Skilled  and  Unskilled and  Labour  Aristocracy
+Slave-F.conomy,  61,146,149,200,  219, ^52-52.  322-23,  325,445,  552,  586,
 
 785
 
@@ -17321,14 +17736,24 @@ See  Political  Economy,  also  Index  of
 Authorities,  872
 Socialism —
 
-and  expropriation,  789 and  machinery,  390  n and  modern  industry,  512 and  necessary  labour  time,  539—40 the  negation  of  negation,  789 and  religion,  51—52 transforms  capitalistic  property,  789 See  Petty  Bourgeois  Socialism Sophists,  233
+and  expropriation,  789 and  machinery,  390  n and  modern  industry,  512 and  necessary  labour  time,  539—40 the  negation  of  negation,  789 and  religion,  51—52 transforms  capitalistic  property,  789
+See  Petty  Bourgeois  Socialism
+Sophists,  233
 
 S TATE —
 
-intervention,  see  Factory  Acts as  organ  of  force,  766,  776 Statuies  of  Labourers,  256,  257,  762,
+intervention,  see  Factory  Acts as  organ  of  force,  766,  776
+Statuies  of  Labourers,  256,  257,  762,
 763
 
-Steel,  see  Iron  and  Sti  el Straw  Plaiting,  473  seq Strikes,  218  n,  237  n,  436 Sunday  Work,  see  Sabbath Supply  and  Demand,  655 Surplus  Labour,  200,  218—22,  226,  227, 520,  523-24,  541-44,  55°.  580, 648  seq  , 823,  824
+Steel,  see  Iron  and  Sti  el
+Straw  Plaiting,  473  seq
+Strikes,  218  n,  237  n,  436
+Sunday  Work,  see  Sabbath
+Supply  and  Demand,  655
+Surplus  Labour,  200,  218—22,  226,  227,
+520,  523-24,  541-44,  55°.  580,
+648  seq  , 823,  824
 
 Surplus  Value,  137-41,  144,  171-72,
 176-77,  322,  544,  561,  577
@@ -17349,14 +17774,25 @@ Taxation,  117-18,  781-82
 
 886  Capitalist  Production
 
-Technical  Composition  of  capital,  191— 92,  625,  635  seq  , 822,  823 Technology,  515 Ten  Hours  Act,  267-84,  413 Tool  or  Working  Machine,  366—68 Town  and  Country,  345,  5 1 3,  772 Trade  Unions,  287,  570  n,  763,  765,
+Technical  Composition  of  capital,  191—
+92,  625,  635  seq  , 822,  823
+Technology,  515
+Ten  Hours  Act,  267-84,  413
+Tool  or  Working  Machine,  366—68
+Town  and  Country,  345,  5 1 3,  772
+Trade  Unions,  287,  570  n,  763,  765,
 766
 
-co-opcration  between  employed  and unemployed,  655 Truck  System,  153— 54- Trusts,  822  n.
+co-opcration  between  employed  and
+unemployed,  655
+Truck  System,  153— 54-
+Trusts,  822  n.
 
-Unemployed  (in  East  End),  686-89 Une  mplo  y me  nt —
+Unemployed  (in  East  End),  686-89
+Une  mplo  y me  nt —
 
-See  Industrial  Reserve  Army U S.A.,  the,  454,  461,  463  n,  587
+See  Industrial  Reserve  Army
+U S.A.,  the,  454,  461,  463  n,  587
 
 See  American  Civil  War,  Slave
 Economy,  Slave  Trade
@@ -17364,7 +17800,8 @@ Use  Value,  1-114,  166,  169,  184-86,
 
 551
 
-Usury,  142-43,  604-05,  774-75 Value —
+Usury,  142-43,  604-05,  774-75
+Value —
 
 accidental  form  of,  16 capitalist  unconcerned  with,  309 m constant  and  variable  capital,  1 84-86,
 191-92,  314
@@ -17406,7 +17843,22 @@ Women’s  Labour,  239—40,  361,  390—91,
 396,  448-49,  470,  474-79,  506,
 716-18
 
-effect  of  machinery  on,  391,  393 Wool  Manufacture,  375,  450,  618,  773 Work  and  Labour,  166  n Workhouses,  262—63 Working  Day,  the,  214-88,  518 character  defined,  214-18 determined  by  force,  218 and  intensity  of  labour,  528-44 limited  by  Nature,  240-41,  255,  292 Magna  Charta  of  legal  limitation,  288 See  Factory  Acts Labour-Time Relative  Surplus  Value Relay  System Ten  Hours  Act World  Market,  122,  455
+effect  of  machinery  on,  391,  393
+Wool  Manufacture,  375,  450,  618,  773
+Work  and  Labour,  166  n
+Workhouses,  262—63
+Working  Day,  the,  214-88,  518
+character  defined,  214-18
+determined  by  force,  218
+and  intensity  of  labour,  528-44
+limited  by  Nature,  240-41,  255,  292
+Magna  Charta  of  legal  limitation,  288
+See  Factory  Acts
+Labour-Time
+Relative  Surplus  Value
+Relay  System
+Ten  Hours  Act
+World  Market,  122,  455
 
 TI^lT  SRmR
 

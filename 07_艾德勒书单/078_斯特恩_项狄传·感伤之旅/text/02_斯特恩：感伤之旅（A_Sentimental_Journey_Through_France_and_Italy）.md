@@ -143,7 +143,8 @@ Even so it fares with the Poor Traveller, sailing and posting through the polite
 
 Knowledge and improvements are to be got by sailing and posting for that purpose; but whether useful knowledge and real improvements is all a lottery;—and even where the adventurer is successful, the acquired stock must be used with caution and sobriety, to turn to any profit:—but, as the chances run prodigiously the other way, both as to the acquisition and application, I am of opinion, That a man would act as wisely, if he could prevail upon himself to live contented without foreign knowledge or foreign improvements, especially if he lives in a country that has no absolute want of either;—and indeed, much grief of heart has it oft and many a time cost me, when I have observed how many a foul step the Inquisitive Traveller has measured to see sights and look into discoveries; all which, as Sancho Panza said to Don Quixote, they might have seen dry-shod at home.  It is an age so full of light, that there is scarce a country or corner in Europe whose beams are not crossed and interchanged with others.—Knowledge in most of its branches, and in most affairs, is like music in an Italian street, whereof those may partake who pay nothing.—But there is no nation under heaven—and God is my record (before whose tribunal I must one day come and give an account of this work)—that I do not speak it vauntingly,—but there is no nation under heaven abounding with more variety of learning,—where the sciences may be more fitly woo’d, or more surely won, than here,—where art is encouraged, and will so soon rise high,—where Nature (take her altogether) has so little to answer for,—and, to close all, where there is more wit and variety of character to feed the mind with:—Where then, my dear countrymen, are you going?—
 
-We are only looking at this chaise, said they.—Your most obedient servant, said I, skipping out of it, and pulling off my hat.—We were wondering, said one of them, who, I found was an _Inquisitive Traveller_,—what could occasion its motion.—’Twas the agitation, said I, coolly, of writing a preface.—I never heard, said the other, who was a _Simple Traveller_, of a preface wrote in a _désobligeant_.—It would have been better, said I, in a _vis-a-vis_.
+We are only looking at this chaise, said they.—Your most obedient servant, said I, skipping out of it, and pulling off my hat.—We were wondering, said one of them, who, I found was an _Inquisitive
+Traveller_,—what could occasion its motion.—’Twas the agitation, said I, coolly, of writing a preface.—I never heard, said the other, who was a _Simple Traveller_, of a preface wrote in a _désobligeant_.—It would have been better, said I, in a _vis-a-vis_.
 
 —_As an Englishman does not travel to see Englishmen_, I retired to my room.
 
@@ -368,7 +369,8 @@ When La Fleur entered the room, after every discount I could make for my soul, t
 
 Now poor La Fleur could do nothing in the world but beat a drum, and play a march or two upon the fife.  I was determined to make his talents do; and can’t say my weakness was ever so insulted by my wisdom as in the attempt.
 
-La Fleur had set out early in life, as gallantly as most Frenchmen do, with _serving_ for a few years; at the end of which, having satisfied the sentiment, and found, moreover, That the honour of beating a drum was likely to be its own reward, as it open’d no further track of glory to him,—he retired _à ses terres_, and lived _comme il plaisoit à Dieu_;—that is to say, upon nothing.
+La Fleur had set out early in life, as gallantly as most Frenchmen do, with _serving_ for a few years; at the end of which, having satisfied the sentiment, and found, moreover, That the honour of beating a drum was likely to be its own reward, as it open’d no further track of glory to him,—he retired _à ses terres_, and lived _comme il plaisoit à
+Dieu_;—that is to say, upon nothing.
 
 —And so, quoth Wisdom, you have hired a drummer to attend you in this tour of yours through France and Italy!—Psha! said I, and do not one half of our gentry go with a humdrum _compagnon du voyage_ the same round, and have the piper and the devil and all to pay besides?  When man can extricate himself with an _équivoque_ in such an unequal match,—he is not ill off.—But you can do something else, La Fleur? said I.—_O qu’oui_! he could make spatterdashes, and play a little upon the fiddle.—Bravo! said Wisdom.—Why, I play a bass myself, said I;—we shall do very well.  You can shave, and dress a wig a little, La Fleur?—He had all the dispositions in the world.—It is enough for heaven! said I, interrupting him,—and ought to be enough for me.—So, supper coming in, and having a frisky English spaniel on one side of my chair, and a French valet, with as much hilarity in his countenance as ever Nature painted in one, on the other,—I was satisfied to my heart’s content with my empire; and if monarchs knew what they would be at, they might be as satisfied as I was.
 
@@ -1211,7 +1213,8 @@ It is a story, _Monsieur le Notaire_, said the gentleman, which will rouse up ev
 
 —And where is the rest of it, La Fleur? said I, as he just then enter’d the room.
 
-THE FRAGMENT, AND THE BOUQUET. {648} PARIS.
+THE FRAGMENT, AND THE BOUQUET. {648}
+PARIS.
 
 WHEN La Fleur came up close to the table, and was made to comprehend what I wanted, he told me there were only two other sheets of it, which he had wrapped round the stalks of a bouquet to keep it together, which he had presented to the demoiselle upon the boulevards.—Then prithee, La Fleur, said I, step back to her to the Count de B—’s hotel, and see if thou canst get it.—There is no doubt of it, said La Fleur;—and away he flew.
 

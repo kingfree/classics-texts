@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "pdftotext -layout + scripts/06_现代汇流/extract_turing.mjs"
 note: "另一份扫描的 OCR 文字层，可与 01 交叉校对；公式与上下标同样有识别错误"
 cleaned: "2026-12-30"
-clean_ops: "ctrl,html,wiki,reflow"
+clean_ops: "ctrl,html,wiki,reflow,emend"
 src_sha256: "985f8e61333b139c9ba23679b8d6a1dc8ea6ea1b57bebb69130e19c8743fef7b"
 ---
 
@@ -28,18 +28,18 @@ ON COMPUTABLE NUMBERS, WITH AN APPLICATION TO
 numbers whose expressions as a decimal are calculable by finite means.
 Although the subject of this paper is ostensibly the computable numbers. it is almost equally easy to define and investigate computable functions of an integral variable or a real or computable variable, computable predicates, and so forth. The fundamental problems involved are, however, the same in each case, and I have chosen the computable numbers for explicit treatment as involving the least cumbrous technique. I hope shortly to give an account of the relations of the computable numbers, functions, and so forth to one another. This will include a development of the theory of functions of a real variable expressed in terms of computable numbers. According to my definition, a number is computable if its decimal can be written down by a machine.
 
-    In �� 9, 10 I give some arguments with the intention of showing that the
+    In §§ 9, 10 I give some arguments with the intention of showing that the
 computable numbers include all numbers which could naturally be regarded as computable. In particular, I show that certain large classes of numbers are computable. They include, for instance, the real parts of all algebraic numbers, the real parts of the zeros of the Bessel functions, the numbers IT, e, etc. The computable numbers do not, however, include all definable numbers, and an example is given of a definable number which is not computable.
 
     Although the class of computable numbers is so great, and in many
 Avays similar to the class of real numbers, it is nevertheless enumerable.
-In � 81 examine certain arguments which would seem to prove the contrary.
+In § 8 I examine certain arguments which would seem to prove the contrary.
 By the correct application of one of these arguments, conclusions are reached which are superficially similar to those of Gbdelf. These results
 
      f Godel, " Uber formal unentscheidbare Satze der Principia Mathematica und ver-
 �vvandter Systeme, I " . Monatsheftc Math. Phys., 38 (1931), 173-198. 1936.]  ON COMPUTABLE NUMBERS.  231
 
-have valuable applications. In particular, it is shown (�11) that the Hilbertian Entscheidungsproblem can have no solution.
+have valuable applications. In particular, it is shown (§11) that the Hilbertian Entscheidungsproblem can have no solution.
 
     In a recent paper Alonzo Church f has introduced an idea of "effective
 calculability", which is equivalent to my "computability", but is very differently defined. Church also reaches similar conclusions about the EntscheidungsproblemJ. The proof of equivalence between "computability" and "effective calculability" is outlined in an appendix to the present paper.
@@ -47,7 +47,7 @@ calculability", which is equivalent to my "computability", but is very different
                                  1. Computing machines.
 
     We have said that the computable numbers are those whose decimals
-are calculable by finite means. This requires rather more explicit definition. No real attempt will be made to justify the definitions given until we reach � 9. For the present I shall only say that the justification lies in the fact that the human memory is necessarily limited.
+are calculable by finite means. This requires rather more explicit definition. No real attempt will be made to justify the definitions given until we reach § 9. For the present I shall only say that the justification lies in the fact that the human memory is necessarily limited.
 
     We may compare a man in the process of computing a real number to ;i
 machine which is only capable of a finite number of conditions q1: q2. .... qI; which will be called " m-configurations ". The machine is supplied with a " t a p e " (the analogue of paper) running through it, and divided into sections (called "squares") each capable of bearing a "symbol". At any moment there is just one square, say the r-th, bearing the symbol <2>(r) which is "in the machine". We may call this square the "scanned square ". The symbol on the scanned square may be called the " scanned symbol". The "scanned symbol" is the only one of which the machine is, so to speak, "directly aware". However, by altering its m-configuration the machine can effectively remember some of the symbols which it has "seen" (scanned) previously. The possible behaviour of the machine at any moment is determined by the ra-configuration qn and the scanned symbol <S (r). This pair qn, � (r) will be called the * configuration*: thus the configuration determines the possible behaviour of the machine.
@@ -69,11 +69,11 @@ in the computation of a number. The defence of this contention will be easier wh
 
      Automatic machines.
 
-    If at each stage the motion of a machine (in the sense of � 1) is completely
+    If at each stage the motion of a machine (in the sense of § 1) is completely
 determined by the configuration, we shall call the machine an "automatic machine" (or a-machine).
 
     .For some purposes we might use machines (choice machines or
-c-manhines) whose motion is onty partially determined by the configuration (hence the use of the word "possible" in �1). When such a machine reaches one of these ambiguous configurations, it cannot go on until some arbitrary choice has been made by an external operator. This would be the case if we were using machines to deal with axiomatic systems. In this paper I deal only with automatic machines, and will therefore often omit the prefix a-.
+c-manhines) whose motion is onty partially determined by the configuration (hence the use of the word "possible" in §1). When such a machine reaches one of these ambiguous configurations, it cannot go on until some arbitrary choice has been made by an external operator. This would be the case if we were using machines to deal with axiomatic systems. In this paper I deal only with automatic machines, and will therefore often omit the prefix a-.
 
     Computing machines.
 
@@ -93,7 +93,7 @@ of symbols of the first kind, it will be called circular. Otherwise it is said t
 
     A machine will be circular if it reaches a configuration from which there
 is no possible move, or if it goes on moving, and possibly printing symbols of the second kind, but cannot print any more symbols of the first kind.
-The significance of the term "circular" will be explained in �8.
+The significance of the term "circular" will be explained in §8.
 
     Computable sequences and numbers.
 
@@ -121,7 +121,7 @@ The machine is to have the four m-configurations " b " , " c " , " � " , "c:> 
         I          None
 234                      A. M. TURING                      [NOV. 12,
 
-    If (contrary to the description in � 1) we allow the letters L, R to appear
+    If (contrary to the description in § 1) we allow the letters L, R to appear
 more than once in the operations column we can simplify the table considerably.
 
      m-config.           symbol  operations       final m-config.
@@ -389,7 +389,7 @@ None
 which computes y. Thus the sequence 001011011101111... is determined by the table on p. 234, and, in fact, any computable sequence is capable of being described in terms of such a table.
 
     It will be useful to put these tables into a kind of standard form. In the
-first place let us suppose that the table is given in the same form as the first table, for example, I on p. 233. That is to say, that the entry in the operations column is always of one ofthe forms E :E,R:E,L:Pa: Pa, R: Pa, L:R:L: or no entry at all. The table can always be put into this form by introducing more m-configurations. Now let us give numbers to the w-configurations, calling them qx, ..., qR, as in �1. The initial m-configuration is always to be called qv We also give numbers to the symbols #]_,....., Sm
+first place let us suppose that the table is given in the same form as the first table, for example, I on p. 233. That is to say, that the entry in the operations column is always of one ofthe forms E :E,R:E,L:Pa: Pa, R: Pa, L:R:L: or no entry at all. The table can always be put into this form by introducing more m-configurations. Now let us give numbers to the w-configurations, calling them qx, ..., qR, as in §1. The initial m-configuration is always to be called qv We also give numbers to the symbols #]_,....., Sm
 240                        A. M. TUBING          [Nov. 12,
 
 and, in particular, blank = 80, 0 = Slt 1 = S2.  The hnes of the table are now of form
@@ -437,7 +437,7 @@ machine uniquely. The machine whose D.N is n may be described as
     To each computable sequence there corresponds at least one description
 number, while to no description number does there correspond more than one computable sequence. The computable sequences and numbers are therefore enumerable.
 
-    Let us find a description number for the machine I of � 3. When we
+    Let us find a description number for the machine I of § 3. When we
 rename the m-configurations its table becomes:
 
         q-L                 ^o    *b1} K  q2
@@ -465,7 +465,7 @@ and so is
 
     3133253117311335311173111332253111173111133531731323253117
     A number which is a description number of a circle-free machine will be
-called a satisfactory number. In � 8 it is shown that there can be no general process for determining whether a given number is satisfactory or not.
+called a satisfactory number. In § 8 it is shown that there can be no general process for determining whether a given number is satisfactory or not.
 
             6. The universal computing machine.
 
@@ -478,9 +478,9 @@ any computable sequence. If this machine M is supplied with a tape on the beginn
 then 'It will compute the same sequence as i t . In this section I explain in outline the behaviour of the machine. The next section is devoted to giving the complete table for U.
 
     Let us first suppose that we have a machine i t ' which will write down on
-the .F-squares the successive complete configurations of i t . These might be expressed in the same form as on p. 235, using the second description, (C), with all symbols on one line. Or, better, we could transform this description (as in �5) by replacing each ra-configuration by " D " followed by "A" repeated the appropriate number of times, and by replacing each symbol by " D " followed by "C" repeated the appropriate number of times. The numbers ofletters* A " and* C " are to agree with the numbers chosen in �5, so that, in particular, " 0 " is replaced by "DC", " 1 " by "DCC", and the blanks by " D " . These substitutions are to be made after the complete configurations have been put together, as in (C). Difficulties arise if we do the substitution first. In each complete configuration the blanks would all have to be replaced by " D ", so that the complete configuration would not be expressed as a finite sequence of symbols.
+the .F-squares the successive complete configurations of i t . These might be expressed in the same form as on p. 235, using the second description, (C), with all symbols on one line. Or, better, we could transform this description (as in §5) by replacing each ra-configuration by " D " followed by "A" repeated the appropriate number of times, and by replacing each symbol by " D " followed by "C" repeated the appropriate number of times. The numbers ofletters* A " and* C " are to agree with the numbers chosen in §5, so that, in particular, " 0 " is replaced by "DC", " 1 " by "DCC", and the blanks by " D " . These substitutions are to be made after the complete configurations have been put together, as in (C). Difficulties arise if we do the substitution first. In each complete configuration the blanks would all have to be replaced by " D ", so that the complete configuration would not be expressed as a finite sequence of symbols.
 
-    If in the description of the machine II of � 3 we replace " o " by " DA A ",
+    If in the description of the machine II of § 3 we replace " o " by " DA A ",
 " a " by "DCCC", " q " by "DAAA", then the sequence (C) becomes:
 
 DA .DCCCDCCCDAADCDDC.DCCCDCCCDAAADCDDC:... (CJ
@@ -500,7 +500,7 @@ the necessary "rough work", but this is, in fact, the case.
 
     The sequences of letters between the colons in expressions such as
 (Cj) may be used as standard descriptions of the complete configurations.
-When the letters are replaced by figures, as in � 5, we shall have a numerical
+When the letters are replaced by figures, as in § 5, we shall have a numerical
 1936.]          ON COMPUTABLE NUMBERS.                         243
 
 �description of the complete configuration, which may be called its description number.
@@ -777,7 +777,7 @@ machine). We combine V' with I' and obtain a new machine, Xj. In the
 
 motion of (, first > is used to write down the S.D of -U, and then t tests
 
-it.: o: iy written if it is found that � 11 never prints 0; then ^ writes the S.D
+it.: o: iy written if it is found that § 11 never prints 0; then ^ writes the S.D
 
 of � II2, and this is tested.. : 0 : being printed if and only if � Ux never prints 0)
 
@@ -831,7 +831,7 @@ The real question at issue is " What are the possible processes which can be car
     Once it is granted that computable numbers are all c: computable"".
 several other propositions of the same character follow. In particular, it follows that, if there is a general process for determining whether a formula of the Hilbert function calculus is provable, then the determination can bo carried out by a machine.
 
-    I. [Type (a)]. This argument is only an elaboration of the ideas of � 1.
+    I. [Type (a)]. This argument is only an elaboration of the ideas of § 1.
 
     Computing is normally done by writing certain symbols on paper. "We
 may suppose this paper is divided into squares like a child's arithmetic book.
@@ -888,7 +888,7 @@ In particular, they determine the state of mind of the computer after the operat
 each state of mind of the computer corresponds an " m-configuration " of the machine. The machine scans B squares corresponding to the B squares observed by the computer. In any move the machine can change a symbol on a scanned square or can change any one of the scanned squares to another square distant not more than L squares from one of the other scanned
 252               A. M. TURING               [NOV. 12.
 
-squares. The move which is done, and the succeeding configuration, are determined by the scanned symbol and the m-configuration. The machines just described do not differ very essentially from computing machines as defined in � 2, and corresponding to any machine of this type a computing machine can be constructed to compute the same sequence, that is to say the sequence computed by the computer.
+squares. The move which is done, and the succeeding configuration, are determined by the scanned symbol and the m-configuration. The machines just described do not differ very essentially from computing machines as defined in § 2, and corresponding to any machine of this type a computing machine can be constructed to compute the same sequence, that is to say the sequence computed by the computer.
 
     II. [Type (6)].
 
@@ -915,7 +915,7 @@ where FTM stands for F{u, u') & F(u', u") & ... F^-v, uTM).
      f The expression "the functional calculus" is used throughout to mean the restricted
 Hilbert functional calculus.
 
-     + It is most natural to construct first a choice machine (� 2) to do this. But it is
+     + It is most natural to construct first a choice machine (§ 2) to do this. But it is
 then easy to construct the required automatic machine. We can suppose that the choice3 are always choices between two possibilities 0 and 1. Each proof will then be determined by a sequence of choices ilt i2, ..., �?�,, (ix = 0 or 1, u = 0 or 1, ..., in = 0 or 1), and hence the number 2" + i1 2"~^-\-i22"---\-...-\-in completely determines the proof. The automatic machine carries out successively proof 1, proof 2, proof 3, ....
 
      � The author has found a description of such a machine.
@@ -934,7 +934,7 @@ of axioms include all the computable numbers. This is done by describing computi
 
     It must be remembered that we have attached rather a special meaning
 to the phrase " 21 defines a ". The computable numbers do not include all.
-(in the ordinary sense) definable numbers. Let 8 be a sequence whose n-th figure is 1 or 0 according as n is or is not satisfactory. It is an immediate consequence of the theorem of � 8 that 8 is not computable. It is (so far as we know at present) possible that any assigned number of figures of 8 can be calculated, but not by a uniform process. When sufficiently many figures of 8 have been calculated, an essentially new method is necessaiy in order to obtain more figures.
+(in the ordinary sense) definable numbers. Let 8 be a sequence whose n-th figure is 1 or 0 according as n is or is not satisfactory. It is an immediate consequence of the theorem of § 8 that 8 is not computable. It is (so far as we know at present) possible that any assigned number of figures of 8 can be calculated, but not by a uniform process. When sufficiently many figures of 8 have been calculated, an essentially new method is necessaiy in order to obtain more figures.
 
     III. This may be regarded as a modification of I or as a corollary of II.
 
@@ -1141,7 +1141,7 @@ initial m-configuration is c, and the initial scanned symbol is the second a.
 
                  11. Application to the Entscheidungsproblem.
 
-    The results of � 8 have some important applications. In particular, they
+    The results of § 8 have some important applications. In particular, they
 can be used to show that the Hilbert Entscheidungsproblem can have no solution. For the present I shall confine myself to proving this particular theorem. For the formulation of this problem I must refer the reader to Hilbert and Ackermann's Grundziige der Theoretischen Logik (Berlin, 1931), chapter 3.
 
     I propose, therefore, to show that there can be no general process for
@@ -1189,7 +1189,7 @@ m-configuration is qm.
                     Inst {q{ 8, Sk R qt} and Inst {qt 8j Sk N q{]
 
 are to be abbreviations for other similarly constructed expressions.
-    Let us put the description of .11 into the first standard form of � 6. This
+    Let us put the description of .11 into the first standard form of § 6. This
 
 description consists of a number of expressions such as "q{ 8i Sk Lqt" (or with ROT N substituted for L). Let us form all the corresponding expressions such as Inst {qt $3- Sk L qt} and take their logical sum. This we call Des(.U).
 
@@ -1212,7 +1212,7 @@ Un(.U) has the interpretation "in some complete configuration of M, S-^ (i.e. 0)
 Un(U) is provable.
 
     (b) If Un (� U) is provable, then 8X appears on the tape in some complete
-configuration of � 11.
+configuration of § 11.
 
     When this has been done, the remainder of the theorem is trivial.
 1936.]     ON COMPUTABLE NUMBERS.                                         261
@@ -1299,7 +1299,7 @@ complete configuration of M.
 a provable formula, we obtain a true proposition. In particular, if we substitute the meanings tabulated on pp. 259-260 in Un(^U), we obtain a true proposition with the meaning " S1 appears somewhere on the tape in some complete configuration of .M".
 
     We are now in a position to show that the Entscheidungsproblem cannot
-be solved. Let us suppose the contrary. Then there is a general (mechanical) process for determining whether Un(.tl) is provable. By Lemmas 1 and 2, this implies that there is a process for determining whether .41 ever prints 0, and this is impossible, by �8. Hence the Entscheidungsproblem cannot be solved.
+be solved. Let us suppose the contrary. Then there is a general (mechanical) process for determining whether Un(.tl) is provable. By Lemmas 1 and 2, this implies that there is a process for determining whether .41 ever prints 0, and this is impossible, by §8. Hence the Entscheidungsproblem cannot be solved.
 
     In view of the large number of particular cases of solutions of the
 Entscheidungsproblem for formulae with restricted systems of quantors, it
@@ -1335,7 +1335,7 @@ This alteration consists in using x, x', x", ... as variables instead of a, b, c
 
 into which M is convertible (cf. foot-note p. 252). The machine �> includes ^2 a s a Par^. The motion of the machine X when supplied with the formula My is divided into sections of which the n-th. is devoted to finding the n-th figure of y. The first stage in this n-th. section
 
-is the formation of {My} {Nn). This formula is then supplied to the machine �2, which converts it successively into various other formulae.
+is the formation of {My} {Nn). This formula is then supplied to the machine §2, which converts it successively into various other formulae.
 Each formula into which it is convertible eventually appears, and each, as
 
 it is found, is compared with
@@ -1350,7 +1350,7 @@ show how to find a formula My such that, for all integers n,
                                    {My}(Nn)c(mvN1+<j)y{n).
 
     Let .11 be a machine which computes y and let us take some description
-of the complete configurations of -U by means of numbers, e.g. we may take the D.N of the complete configuration as described in �6. Let �(n) be the D.N of the w-th complete configuration of M. The table for the machine .U gives us a relation between �(n-\-l) and �(n) of the form
+of the complete configurations of -U by means of numbers, e.g. we may take the D.N of the complete configuration as described in §6. Let �(n) be the D.N of the w-th complete configuration of M. The table for the machine .U gives us a relation between �(n-\-l) and �(n) of the form
 
 where py is a function of very restricted, although not usually very simple, form : it is determined by the table for. U. py is A-defmable (I omit the proof of this), i.e. there is a W.F.F. Ay such that, for all integers n,
 

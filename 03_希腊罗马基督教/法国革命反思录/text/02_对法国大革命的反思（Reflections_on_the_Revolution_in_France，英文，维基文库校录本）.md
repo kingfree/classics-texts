@@ -15,7 +15,8 @@ src_sha256: "77afd5ee8e23ef419d3c94fedce09600d3753e5930574e19129a40eb03904b99"
 
 # 对法国大革命的反思（Reflections on the Revolution in France，英文，维基文库校录本）
 
-Category:Political philosophy Category:Forms of government category:Political tracts
+Category:Political philosophy
+Category:Forms of government category:Political tracts
 
 IT MAY NOT BE UNNECESSARY to inform the reader that the following Reflections had their origin in a correspondence between the Author and a very young gentleman at Paris, who did him the honor of desiring his opinion upon the important transactions which then, and ever since, have so much occupied the attention of all men. An answer was written some time in the month of October 1789, but it was kept back upon prudential considerations. That letter is alluded to in the beginning of the following sheets. It has been since forwarded to the person to whom it was addressed.
 The reasons for the delay in sending it were assigned in a short letter to the same gentleman. This produced on his part a new and pressing application for the Author's sentiments.

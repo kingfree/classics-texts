@@ -186,15 +186,18 @@ _Illustrative Works_:
 
 BOETHIUS
 
-THE THEOLOGICAL TRACTATES AND THE CONSOLATION OF PHILOSOPHY
+THE THEOLOGICAL TRACTATES
+AND THE CONSOLATION OF PHILOSOPHY
 
-ANICII MANLII SEVERINI BOETHII V.C. ET INL. EXCONS. ORD. PATRICII
+ANICII MANLII SEVERINI BOETHII
+V.C. ET INL. EXCONS. ORD. PATRICII
 
 INCIPIT LIBER QVOMODO
 TRINITAS VNVS DEVS
 AC NON TRES DII
 
-AD Q. AVRELIVM MEMMIVM SYMMACHVM V.C. ET INL. EXCONS. ORD. ATQVE PATRICIVM SOCERVM
+AD Q. AVRELIVM MEMMIVM SYMMACHVM
+V.C. ET INL. EXCONS. ORD. ATQVE PATRICIVM SOCERVM
 
 Investigatam diutissime quaestionem, quantum nostrae mentis igniculum lux diuina dignata est, formatam rationibus litterisque mandatam offerendam uobis communicandamque curaui tam uestri cupidus iudicii quam nostri studiosus inuenti. Qua in re quid mihi sit animi quotiens stilo cogitata commendo, tum ex ipsa materiae difficultate tum ex eo quod raris id est uobis tantum conloquor, intellegi potest. Neque enim famae iactatione et inanibus uulgi clamoribus excitamur; sed si quis est fructus exterior, hic non potest aliam nisi materiae similem sperare sententiam. Quocumque igitur a uobis deieci oculos, partim ignaua segnities partim callidus liuor occurrit, ut contumeliam uideatur diuinis tractatibus inrogare qui talibus hominum monstris non agnoscenda haec potius quam proculcanda proiecerit.
 Idcirco stilum breuitate contraho et ex intimis sumpta philosophiae disciplinis nouorum uerborum significationibus uelo, ut haec mihi tantum uobisque, si quando ad ea conuertitis oculos, conloquantur; ceteros uero ita submouimus, ut qui capere intellectu nequiuerint ad ea etiam legenda uideantur indigni. Sane[7] tantum a nobis quaeri oportet quantum humanae rationis intuitus ad diuinitatis ualet celsa conscendere. Nam ceteris quoque artibus idem quasi quidam finis est constitutus, quousque potest uia rationis accedere. Neque enim medicina aegris semper affert salutem; sed nulla erit culpa medentis, si nihil eorum quae fieri oportebat omiserit.
@@ -702,7 +705,8 @@ Sed de proposita quaestione satis dictum est. Nunc uestri normam iudicii exspect
   [26] Cf. _Cons._ v. pr. 4 and 5, especially in pr. 5 the passage "quare
   in illius summae intellegentiae acumen si possumus erigamur."
 
-ANICII MANLII SEVERINI BOETHII V.C. ET INL. EXCONS. ORD. PATRICII
+ANICII MANLII SEVERINI BOETHII
+V.C. ET INL. EXCONS. ORD. PATRICII
 
 AD IOHANNEM DIACONVM
 
@@ -798,7 +802,8 @@ Quod si personae diuisae sunt, substantia uero indiuisa sit, necesse est quod uo
 
   [29] _Vide supra_, Introduction, p. xii.
 
-ITEM EIVSDEM AD EVNDEM
+ITEM EIVSDEM
+AD EVNDEM
 
 QVOMODO SVBSTANTIAE IN EO QVOD
 SINT BONAE SINT CVM NON SINT
@@ -1348,11 +1353,14 @@ Diffunditur ergo per mundum caelestis illa doctrina, adunantur populi, instituun
   suspecta... laboribus premebatur," Aug. _De Ciu. Dei_, 18. 7. For other
   coincidences see Rand, _op. cit._ pp. 423 ff.
 
-ANICII MANLII SEVERINI BOETHII V.C. ET INL. EXCONS. ORD. PATRICII
+ANICII MANLII SEVERINI BOETHII
+V.C. ET INL. EXCONS. ORD. PATRICII
 
-INCIPIT LIBER CONTRA EVTYCHEN ET NESTORIVM
+INCIPIT LIBER
+CONTRA EVTYCHEN ET NESTORIVM
 
-DOMINO SANCTO AC VENERABILI PATRI IOHANNI DIACONO BOETHIVS FILIVS
+DOMINO SANCTO AC VENERABILI PATRI IOHANNI DIACONO
+BOETHIVS FILIVS
 
 Anxie te quidem diuque sustinui, ut de ea quae in conuentu mota est quaestione loqueremur. Sed quoniam et tu quominus uenires occupatione distractus es et ego in crastinum constitutis negotiis implicabor, mando litteris quae coram loquenda seruaueram. Meministi enim, cum in concilio legeretur epistola, recitatum Eutychianos ex duabus naturis Christum consistere confiteri, in duabus negare: catholicos uero utrique dicto fidem praebere, nam et ex duabus eum naturis consistere et in duabus apud uerae fidei sectatores aequaliter credi. Cuius dicti nouitate percussus harum coniunctionum quae ex duabus naturis uel in duabus consisterent differentias inquirebam, multum scilicet referre ratus nec inerti neglegentia praetereundum, quod episcopus scriptor epistolae tamquam ualde necessarium praeterire noluisset. Hic omnes apertam esse differentiam nec quicquam in eo esse caliginis inconditum confusumque strepere nec ullus in tanto tumultu qui leuiter attingeret quaestionem, nedum qui expediret inuentus est.
 
@@ -4776,7 +4784,8 @@ VIII.
 Nihil igitur dubium est quin hae ad beatitudinem uiae deuia quaedam sint nec perducere quemquam eo ualeant ad quod se perducturas esse promittunt.
 Quantis uero implicitae malis sint, breuissime monstrabo. Quid enim?
 Pecuniamne congregare conaberis? Sed eripies habenti. Dignitatibus fulgere uelis? Danti supplicabis et qui praeire ceteros honore cupis, poscendi humilitate uilesces. Potentiamne desideras? Subiectorum insidiis obnoxius periculis subiacebis. Gloriam petas? Sed per aspera quaeque distractus securus esse desistis. Voluptariam uitam degas? Sed quis non spernat atque abiciat uilissimae fragilissimaeque rei corporis seruum? Iam uero qui bona prae se corporis ferunt, quam exigua, quam fragili possessione nituntur!
-Num enim elephantos mole, tauros robore superare poteritis, num tigres uelocitate praeibitis? Respicite caeli spatium, firmitudinem, celeritatem et aliquando desinite uilia mirari. Quod quidem caelum non his potius est quam sua qua regitur ratione mirandum. Formae uero nitor ut rapidus est, ut uelox et uernalium florum mutabilitate fugacior! Quod si, ut Aristoteles[130] ait, Lynceis oculis homines uterentur, ut eorum uisus obstantia penetraret, nonne introspectis uisceribus illud Alcibiadis superficie pulcherrimum corpus turpissimum uideretur? Igitur te pulchrum uideri non tua natura sed oculorum spectantium reddit infirmitas. Sed aestimate quam uultis nimio corporis bona, dum sciatis hoc quodcumque miramini triduanae febris igniculo posse dissolui!  Ex quibus omnibus illud redigere in summam licet, quod haec quae nec praestare quae pollicentur bona possunt nec omnium bonorum congregatione perfecta sunt, ea nec ad beatitudinem quasi quidam calles ferunt nec beatos ipsa perficiunt.
+Num enim elephantos mole, tauros robore superare poteritis, num tigres uelocitate praeibitis? Respicite caeli spatium, firmitudinem, celeritatem et aliquando desinite uilia mirari. Quod quidem caelum non his potius est quam sua qua regitur ratione mirandum. Formae uero nitor ut rapidus est, ut uelox et uernalium florum mutabilitate fugacior! Quod si, ut
+Aristoteles[130] ait, Lynceis oculis homines uterentur, ut eorum uisus obstantia penetraret, nonne introspectis uisceribus illud Alcibiadis superficie pulcherrimum corpus turpissimum uideretur? Igitur te pulchrum uideri non tua natura sed oculorum spectantium reddit infirmitas. Sed aestimate quam uultis nimio corporis bona, dum sciatis hoc quodcumque miramini triduanae febris igniculo posse dissolui!  Ex quibus omnibus illud redigere in summam licet, quod haec quae nec praestare quae pollicentur bona possunt nec omnium bonorum congregatione perfecta sunt, ea nec ad beatitudinem quasi quidam calles ferunt nec beatos ipsa perficiunt.
 
 [130] Probably from the lost _Protrepticus_ of Aristotle. See Bywater,
 _Journal of Philology_, ii. (1869), 59, and Hartlich, _Leipz. Stud._ xi.
@@ -7715,7 +7724,8 @@ Antoninus (Caracalla).
 Apollodorus.
 Apuleius.
 Arcturus.
-Arians Aristotle,
+Arians
+Aristotle,
   on nature;
   _De physicis_;
   _Protrepticus_;

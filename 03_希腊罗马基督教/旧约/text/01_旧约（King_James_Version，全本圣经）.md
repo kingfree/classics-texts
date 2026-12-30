@@ -275,7 +275,8 @@ And Cain was very wroth, and his countenance fell.
 
 5:12 And Cainan lived seventy years and begat Mahalaleel: 5:13 And Cainan lived after he begat Mahalaleel eight hundred and forty years, and begat sons and daughters: 5:14 And all the days of Cainan were nine hundred and ten years: and he died.
 
-5:15 And Mahalaleel lived sixty and five years, and begat Jared: 5:16 And Mahalaleel lived after he begat Jared eight hundred and thirty years, and begat sons and daughters: 5:17 And all the days of Mahalaleel were eight hundred ninety and five years: and he died.
+5:15 And Mahalaleel lived sixty and five years, and begat Jared: 5:16 And Mahalaleel lived after he begat Jared eight hundred and thirty years, and begat sons and daughters: 5:17 And all the days of
+Mahalaleel were eight hundred ninety and five years: and he died.
 
 5:18 And Jared lived an hundred sixty and two years, and he begat Enoch: 5:19 And Jared lived after he begat Enoch eight hundred years, and begat sons and daughters: 5:20 And all the days of Jared were nine hundred sixty and two years: and he died.
 
@@ -459,7 +460,8 @@ And Cain was very wroth, and his countenance fell.
 
 10:3 And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah.
 
-10:4 And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.
+10:4 And the sons of Javan; Elishah, and Tarshish, Kittim, and
+Dodanim.
 
 10:5 By these were the isles of the Gentiles divided in their lands; every one after his tongue, after their families, in their nations.
 
@@ -677,7 +679,9 @@ And Cain was very wroth, and his countenance fell.
 
 15:17 And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces.
 
-15:18 In the same day the LORD made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates: 15:19 The Kenites, and the Kenizzites, and the Kadmonites, 15:20 And the Hittites, and the Perizzites, and the Rephaims, 15:21 And the Amorites, and the Canaanites, and the Girgashites, and the Jebusites.
+15:18 In the same day the LORD made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates: 15:19 The Kenites, and the
+Kenizzites, and the Kadmonites, 15:20 And the Hittites, and the Perizzites, and the Rephaims, 15:21 And the Amorites, and the
+Canaanites, and the Girgashites, and the Jebusites.
 
 16:1 Now Sarai Abram’s wife bare him no children: and she had an handmaid, an Egyptian, whose name was Hagar.
 
@@ -786,7 +790,8 @@ And he said, Nay; but thou didst laugh.
 
 18:23 And Abraham drew near, and said, Wilt thou also destroy the righteous with the wicked? 18:24 Peradventure there be fifty righteous within the city: wilt thou also destroy and not spare the place for the fifty righteous that are therein? 18:25 That be far from thee to do after this manner, to slay the righteous with the wicked: and that the righteous should be as the wicked, that be far from thee: Shall not the Judge of all the earth do right? 18:26 And the LORD said, If I find in Sodom fifty righteous within the city, then I will spare all the place for their sakes.
 
-18:27 And Abraham answered and said, Behold now, I have taken upon me to speak unto the LORD, which am but dust and ashes: 18:28 Peradventure there shall lack five of the fifty righteous: wilt thou destroy all the city for lack of five? And he said, If I find there forty and five, I will not destroy it.
+18:27 And Abraham answered and said, Behold now, I have taken upon me to speak unto the LORD, which am but dust and ashes: 18:28
+Peradventure there shall lack five of the fifty righteous: wilt thou destroy all the city for lack of five? And he said, If I find there forty and five, I will not destroy it.
 
 18:29 And he spake unto him yet again, and said, Peradventure there shall be forty found there. And he said, I will not do it for forty’s sake.
 
@@ -859,7 +864,8 @@ Oh, let me escape thither, (is it not a little one?) and my soul shall live.
 
 20:1 And Abraham journeyed from thence toward the south country, and dwelled between Kadesh and Shur, and sojourned in Gerar.
 
-20:2 And Abraham said of Sarah his wife, She is my sister: and Abimelech king of Gerar sent, and took Sarah.
+20:2 And Abraham said of Sarah his wife, She is my sister: and
+Abimelech king of Gerar sent, and took Sarah.
 
 20:3 But God came to Abimelech in a dream by night, and said to him, Behold, thou art but a dead man, for the woman which thou hast taken; for she is a man’s wife.
 
@@ -983,7 +989,8 @@ Oh, let me escape thither, (is it not a little one?) and my soul shall live.
 
 22:19 So Abraham returned unto his young men, and they rose up and went together to Beersheba; and Abraham dwelt at Beersheba.
 
-22:20 And it came to pass after these things, that it was told Abraham, saying, Behold, Milcah, she hath also born children unto thy brother Nahor; 22:21 Huz his firstborn, and Buz his brother, and Kemuel the father of Aram, 22:22 And Chesed, and Hazo, and Pildash, and Jidlaph, and Bethuel.
+22:20 And it came to pass after these things, that it was told
+Abraham, saying, Behold, Milcah, she hath also born children unto thy brother Nahor; 22:21 Huz his firstborn, and Buz his brother, and Kemuel the father of Aram, 22:22 And Chesed, and Hazo, and Pildash, and Jidlaph, and Bethuel.
 
 22:23 And Bethuel begat Rebekah: these eight Milcah did bear to Nahor, Abraham’s brother.
 
@@ -999,7 +1006,8 @@ Oh, let me escape thither, (is it not a little one?) and my soul shall live.
 
 23:7 And Abraham stood up, and bowed himself to the people of the land, even to the children of Heth.
 
-23:8 And he communed with them, saying, If it be your mind that I should bury my dead out of my sight; hear me, and intreat for me to Ephron the son of Zohar, 23:9 That he may give me the cave of Machpelah, which he hath, which is in the end of his field; for as much money as it is worth he shall give it me for a possession of a buryingplace amongst you.
+23:8 And he communed with them, saying, If it be your mind that I should bury my dead out of my sight; hear me, and intreat for me to Ephron the son of Zohar, 23:9 That he may give me the cave of
+Machpelah, which he hath, which is in the end of his field; for as much money as it is worth he shall give it me for a possession of a buryingplace amongst you.
 
 23:10 And Ephron dwelt among the children of Heth: and Ephron the Hittite answered Abraham in the audience of the children of Heth, even of all that went in at the gate of his city, saying, 23:11 Nay, my lord, hear me: the field give I thee, and the cave that is therein, I give it thee; in the presence of the sons of my people give I it thee: bury thy dead.
 
@@ -1149,7 +1157,8 @@ Nahor, Abraham’s brother, with her pitcher upon her shoulder.
 
 25:8 Then Abraham gave up the ghost, and died in a good old age, an old man, and full of years; and was gathered to his people.
 
-25:9 And his sons Isaac and Ishmael buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, which is before Mamre; 25:10 The field which Abraham purchased of the sons of Heth: there was Abraham buried, and Sarah his wife.
+25:9 And his sons Isaac and Ishmael buried him in the cave of
+Machpelah, in the field of Ephron the son of Zohar the Hittite, which is before Mamre; 25:10 The field which Abraham purchased of the sons of Heth: there was Abraham buried, and Sarah his wife.
 
 25:11 And it came to pass after the death of Abraham, that God blessed his son Isaac; and Isaac dwelt by the well Lahairoi.
 
@@ -1502,7 +1511,8 @@ And I said, Here am I.
 
 31:16 For all the riches which God hath taken from our father, that is ours, and our children’s: now then, whatsoever God hath said unto thee, do.
 
-31:17 Then Jacob rose up, and set his sons and his wives upon camels; 31:18 And he carried away all his cattle, and all his goods which he had gotten, the cattle of his getting, which he had gotten in Padanaram, for to go to Isaac his father in the land of Canaan.
+31:17 Then Jacob rose up, and set his sons and his wives upon camels; 31:18 And he carried away all his cattle, and all his goods which he had gotten, the cattle of his getting, which he had gotten in
+Padanaram, for to go to Isaac his father in the land of Canaan.
 
 31:19 And Laban went to shear his sheep: and Rachel had stolen the images that were her father’s.
 
@@ -1908,7 +1918,8 @@ Lotan, and Shobal, and Zibeon, and Anah, 36:21 And Dishon, and Ezer, and Dishan:
 
 38:11 Then said Judah to Tamar his daughter in law, Remain a widow at thy father’s house, till Shelah my son be grown: for he said, Lest peradventure he die also, as his brethren did. And Tamar went and dwelt in her father’s house.
 
-38:12 And in process of time the daughter of Shuah Judah’s wife died; and Judah was comforted, and went up unto his sheepshearers to Timnath, he and his friend Hirah the Adullamite.
+38:12 And in process of time the daughter of Shuah Judah’s wife died; and Judah was comforted, and went up unto his sheepshearers to
+Timnath, he and his friend Hirah the Adullamite.
 
 38:13 And it was told Tamar, saying, Behold thy father in law goeth up to Timnath to shear his sheep.
 
@@ -2331,11 +2342,13 @@ And they came near. And he said, I am Joseph your brother, whom ye sold into Egy
 Zarah: but Er and Onan died in the land of Canaan. And the sons of
 Pharez were Hezron and Hamul.
 
-46:13 And the sons of Issachar; Tola, and Phuvah, and Job, and Shimron.
+46:13 And the sons of Issachar; Tola, and Phuvah, and Job, and
+Shimron.
 
 46:14 And the sons of Zebulun; Sered, and Elon, and Jahleel.
 
-46:15 These be the sons of Leah, which she bare unto Jacob in Padanaram, with his daughter Dinah: all the souls of his sons and his daughters were thirty and three.
+46:15 These be the sons of Leah, which she bare unto Jacob in
+Padanaram, with his daughter Dinah: all the souls of his sons and his daughters were thirty and three.
 
 46:16 And the sons of Gad; Ziphion, and Haggi, Shuni, and Ezbon, Eri, and Arodi, and Areli.
 
@@ -2649,7 +2662,8 @@ And they were grieved because of the children of Israel.
 
 3:6 Moreover he said, I am the God of thy father, the God of Abraham, the God of Isaac, and the God of Jacob. And Moses hid his face; for he was afraid to look upon God.
 
-3:7 And the LORD said, I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows; 3:8 And I am come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land unto a good land and a large, unto a land flowing with milk and honey; unto the place of the Canaanites, and the Hittites, and the Amorites, and the Perizzites, and the Hivites, and the Jebusites.
+3:7 And the LORD said, I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows; 3:8 And I am come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land unto a good land and a large, unto a land flowing with milk and honey; unto the place of the Canaanites, and the
+Hittites, and the Amorites, and the Perizzites, and the Hivites, and the Jebusites.
 
 3:9 Now therefore, behold, the cry of the children of Israel is come unto me: and I have also seen the oppression wherewith the Egyptians oppress them.
 
@@ -2941,7 +2955,8 @@ I will let the people go, that they may do sacrifice unto the LORD.
 
 9:10 And they took ashes of the furnace, and stood before Pharaoh; and Moses sprinkled it up toward heaven; and it became a boil breaking forth with blains upon man, and upon beast.
 
-9:11 And the magicians could not stand before Moses because of the boils; for the boil was upon the magicians, and upon all the Egyptians.
+9:11 And the magicians could not stand before Moses because of the boils; for the boil was upon the magicians, and upon all the
+Egyptians.
 
 9:12 And the LORD hardened the heart of Pharaoh, and he hearkened not unto them; as the LORD had spoken unto Moses.
 
@@ -3037,7 +3052,8 @@ I will let the people go, that they may do sacrifice unto the LORD.
 
 11:2 Speak now in the ears of the people, and let every man borrow of his neighbour, and every woman of her neighbour, jewels of silver and jewels of gold.
 
-11:3 And the LORD gave the people favour in the sight of the Egyptians.
+11:3 And the LORD gave the people favour in the sight of the
+Egyptians.
 
 Moreover the man Moses was very great in the land of Egypt, in the sight of Pharaoh’s servants, and in the sight of the people.
 
@@ -4089,7 +4105,8 @@ And Moses told the words of the people unto the LORD.
 
 31:1 And the LORD spake unto Moses, saying, 31:2 See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah: 31:3 And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship, 31:4 To devise cunning works, to work in gold, and in silver, and in brass, 31:5 And in cutting of stones, to set them, and in carving of timber, to work in all manner of workmanship.
 
-31:6 And I, behold, I have given with him Aholiab, the son of Ahisamach, of the tribe of Dan: and in the hearts of all that are wise hearted I have put wisdom, that they may make all that I have commanded thee; 31:7 The tabernacle of the congregation, and the ark of the testimony, and the mercy seat that is thereupon, and all the furniture of the tabernacle, 31:8 And the table and his furniture, and the pure candlestick with all his furniture, and the altar of incense, 31:9 And the altar of burnt offering with all his furniture, and the laver and his foot, 31:10 And the cloths of service, and the holy garments for Aaron the priest, and the garments of his sons, to minister in the priest’s office, 31:11 And the anointing oil, and sweet incense for the holy place: according to all that I have commanded thee shall they do.
+31:6 And I, behold, I have given with him Aholiab, the son of
+Ahisamach, of the tribe of Dan: and in the hearts of all that are wise hearted I have put wisdom, that they may make all that I have commanded thee; 31:7 The tabernacle of the congregation, and the ark of the testimony, and the mercy seat that is thereupon, and all the furniture of the tabernacle, 31:8 And the table and his furniture, and the pure candlestick with all his furniture, and the altar of incense, 31:9 And the altar of burnt offering with all his furniture, and the laver and his foot, 31:10 And the cloths of service, and the holy garments for Aaron the priest, and the garments of his sons, to minister in the priest’s office, 31:11 And the anointing oil, and sweet incense for the holy place: according to all that I have commanded thee shall they do.
 
 31:12 And the LORD spake unto Moses, saying, 31:13 Speak thou also unto the children of Israel, saying, Verily my sabbaths ye shall keep: for it is a sign between me and you throughout your generations; that ye may know that I am the LORD that doth sanctify you.
 
@@ -4163,7 +4180,8 @@ And Moses told the words of the people unto the LORD.
 
 32:35 And the LORD plagued the people, because they made the calf, which Aaron made.
 
-33:1 And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it: 33:2 And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite: 33:3 Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way.
+33:1 And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it: 33:2 And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the
+Hittite, and the Perizzite, the Hivite, and the Jebusite: 33:3 Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way.
 
 33:4 And when the people heard these evil tidings, they mourned: and no man did put on him his ornaments.
 
@@ -5644,7 +5662,8 @@ It shall be a statute for ever in your generations: ye shall celebrate it in the
 
 24:9 And it shall be Aaron’s and his sons’; and they shall eat it in the holy place: for it is most holy unto him of the offerings of the LORD made by fire by a perpetual statute.
 
-24:10 And the son of an Israelitish woman, whose father was an Egyptian, went out among the children of Israel: and this son of the Israelitish woman and a man of Israel strove together in the camp; 24:11 And the Israelitish woman’s son blasphemed the name of the Lord, and cursed. And they brought him unto Moses: (and his mother’s name was Shelomith, the daughter of Dibri, of the tribe of Dan:) 24:12 And they put him in ward, that the mind of the LORD might be shewed them.
+24:10 And the son of an Israelitish woman, whose father was an
+Egyptian, went out among the children of Israel: and this son of the Israelitish woman and a man of Israel strove together in the camp; 24:11 And the Israelitish woman’s son blasphemed the name of the Lord, and cursed. And they brought him unto Moses: (and his mother’s name was Shelomith, the daughter of Dibri, of the tribe of Dan:) 24:12 And they put him in ward, that the mind of the LORD might be shewed them.
 
 24:13 And the LORD spake unto Moses, saying, 24:14 Bring forth him that hath cursed without the camp; and let all that heard him lay their hands upon his head, and let all the congregation stone him.
 
@@ -5686,7 +5705,8 @@ It shall be a statute for ever in your generations: ye shall celebrate it in the
 
 25:13 In the year of this jubile ye shall return every man unto his possession.
 
-25:14 And if thou sell ought unto thy neighbour, or buyest ought of thy neighbour’s hand, ye shall not oppress one another: 25:15 According to the number of years after the jubile thou shalt buy of thy neighbour, and according unto the number of years of the fruits he shall sell unto thee: 25:16 According to the multitude of years thou shalt increase the price thereof, and according to the fewness of years thou shalt diminish the price of it: for according to the number of the years of the fruits doth he sell unto thee.
+25:14 And if thou sell ought unto thy neighbour, or buyest ought of thy neighbour’s hand, ye shall not oppress one another: 25:15
+According to the number of years after the jubile thou shalt buy of thy neighbour, and according unto the number of years of the fruits he shall sell unto thee: 25:16 According to the multitude of years thou shalt increase the price thereof, and according to the fewness of years thou shalt diminish the price of it: for according to the number of the years of the fruits doth he sell unto thee.
 
 25:17 Ye shall not therefore oppress one another; but thou shalt fear thy God: for I am the LORD your God.
 
@@ -6148,7 +6168,8 @@ Libni, and Shimei.
 
 4:34 And Moses and Aaron and the chief of the congregation numbered the sons of the Kohathites after their families, and after the house of their fathers, 4:35 From thirty years old and upward even unto fifty years old, every one that entereth into the service, for the work in the tabernacle of the congregation: 4:36 And those that were numbered of them by their families were two thousand seven hundred and fifty.
 
-4:37 These were they that were numbered of the families of the Kohathites, all that might do service in the tabernacle of the congregation, which Moses and Aaron did number according to the commandment of the LORD by the hand of Moses.
+4:37 These were they that were numbered of the families of the
+Kohathites, all that might do service in the tabernacle of the congregation, which Moses and Aaron did number according to the commandment of the LORD by the hand of Moses.
 
 4:38 And those that were numbered of the sons of Gershon, throughout their families, and by the house of their fathers, 4:39 From thirty years old and upward even unto fifty years old, every one that entereth into the service, for the work in the tabernacle of the congregation, 4:40 Even those that were numbered of them, throughout their families, by the house of their fathers, were two thousand and six hundred and thirty.
 
@@ -6246,7 +6267,8 @@ LORD by the hand of Moses.
 
 7:30 On the fourth day Elizur the son of Shedeur, prince of the children of Reuben, did offer: 7:31 His offering was one silver charger of the weight of an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: 7:32 One golden spoon of ten shekels, full of incense: 7:33 One young bullock, one ram, one lamb of the first year, for a burnt offering: 7:34 One kid of the goats for a sin offering: 7:35 And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
 
-7:36 On the fifth day Shelumiel the son of Zurishaddai, prince of the children of Simeon, did offer: 7:37 His offering was one silver charger, the weight whereof was an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: 7:38 One golden spoon of ten shekels, full of incense: 7:39 One young bullock, one ram, one lamb of the first year, for a burnt offering: 7:40 One kid of the goats for a sin offering: 7:41 And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Shelumiel the son of Zurishaddai.
+7:36 On the fifth day Shelumiel the son of Zurishaddai, prince of the children of Simeon, did offer: 7:37 His offering was one silver charger, the weight whereof was an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: 7:38 One golden spoon of ten shekels, full of incense: 7:39 One young bullock, one ram, one lamb of the first year, for a burnt offering: 7:40 One kid of the goats for a sin offering: 7:41 And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Shelumiel the son of
+Zurishaddai.
 
 7:42 On the sixth day Eliasaph the son of Deuel, prince of the children of Gad, offered: 7:43 His offering was one silver charger of the weight of an hundred and thirty shekels, a silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: 7:44 One golden spoon of ten shekels, full of incense: 7:45 One young bullock, one ram, one lamb of the first year, for a burnt offering: 7:46 One kid of the goats for a sin offering: 7:47 And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Eliasaph the son of Deuel.
 
@@ -7185,7 +7207,8 @@ Gileadites.
 
 26:34 These are the families of Manasseh, and those that were numbered of them, fifty and two thousand and seven hundred.
 
-26:35 These are the sons of Ephraim after their families: of Shuthelah, the family of the Shuthalhites: of Becher, the family of the Bachrites: of Tahan, the family of the Tahanites.
+26:35 These are the sons of Ephraim after their families: of
+Shuthelah, the family of the Shuthalhites: of Becher, the family of the Bachrites: of Tahan, the family of the Tahanites.
 
 26:36 And these are the sons of Shuthelah: of Eran, the family of the Eranites.
 
@@ -7226,7 +7249,8 @@ These are the sons of Joseph after their families.
 
 26:57 And these are they that were numbered of the Levites after their families: of Gershon, the family of the Gershonites: of Kohath, the family of the Kohathites: of Merari, the family of the Merarites.
 
-26:58 These are the families of the Levites: the family of the Libnites, the family of the Hebronites, the family of the Mahlites, the family of the Mushites, the family of the Korathites. And Kohath begat Amram.
+26:58 These are the families of the Levites: the family of the
+Libnites, the family of the Hebronites, the family of the Mahlites, the family of the Mushites, the family of the Korathites. And Kohath begat Amram.
 
 26:59 And the name of Amram’s wife was Jochebed, the daughter of Levi, whom her mother bare to Levi in Egypt: and she bare unto Amram Aaron and Moses, and Miriam their sister.
 
@@ -7475,7 +7499,8 @@ Israel.
 
 32:33 And Moses gave unto them, even to the children of Gad, and to the children of Reuben, and unto half the tribe of Manasseh the son of Joseph, the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land, with the cities thereof in the coasts, even the cities of the country round about.
 
-32:34 And the children of Gad built Dibon, and Ataroth, and Aroer, 32:35 And Atroth, Shophan, and Jaazer, and Jogbehah, 32:36 And Bethnimrah, and Bethharan, fenced cities: and folds for sheep.
+32:34 And the children of Gad built Dibon, and Ataroth, and Aroer, 32:35 And Atroth, Shophan, and Jaazer, and Jogbehah, 32:36 And
+Bethnimrah, and Bethharan, fenced cities: and folds for sheep.
 
 32:37 And the children of Reuben built Heshbon, and Elealeh, and Kirjathaim, 32:38 And Nebo, and Baalmeon, (their names being changed,) and Shibmah: and gave other names unto the cities which they builded.
 
@@ -7519,7 +7544,8 @@ Israel.
 
 33:16 And they removed from the desert of Sinai, and pitched at Kibrothhattaavah.
 
-33:17 And they departed from Kibrothhattaavah, and encamped at Hazeroth.
+33:17 And they departed from Kibrothhattaavah, and encamped at
+Hazeroth.
 
 33:18 And they departed from Hazeroth, and pitched in Rithmah.
 
@@ -7583,7 +7609,8 @@ Israel.
 
 33:48 And they departed from the mountains of Abarim, and pitched in the plains of Moab by Jordan near Jericho.
 
-33:49 And they pitched by Jordan, from Bethjesimoth even unto Abelshittim in the plains of Moab.
+33:49 And they pitched by Jordan, from Bethjesimoth even unto
+Abelshittim in the plains of Moab.
 
 33:50 And the LORD spake unto Moses in the plains of Moab by Jordan near Jericho, saying, 33:51 Speak unto the children of Israel, and say unto them, When ye are passed over Jordan into the land of Canaan; 33:52 Then ye shall drive out all the inhabitants of the land from before you, and destroy all their pictures, and destroy all their molten images, and quite pluck down all their high places: 33:53 And ye shall dispossess the inhabitants of the land, and dwell therein: for I have given you the land to possess it.
 
@@ -7620,7 +7647,8 @@ Israel.
 
 34:24 And the prince of the tribe of the children of Ephraim, Kemuel the son of Shiphtan.
 
-34:25 And the prince of the tribe of the children of Zebulun, Elizaphan the son of Parnach.
+34:25 And the prince of the tribe of the children of Zebulun,
+Elizaphan the son of Parnach.
 
 34:26 And the prince of the tribe of the children of Issachar, Paltiel the son of Azzan.
 
@@ -7722,9 +7750,11 @@ The Fifth Book of Moses: Called Deuteronomy
 
 1:18 And I commanded you at that time all the things which ye should do.
 
-1:19 And when we departed from Horeb, we went through all that great and terrible wilderness, which ye saw by the way of the mountain of the Amorites, as the LORD our God commanded us; and we came to Kadeshbarnea.
+1:19 And when we departed from Horeb, we went through all that great and terrible wilderness, which ye saw by the way of the mountain of the Amorites, as the LORD our God commanded us; and we came to
+Kadeshbarnea.
 
-1:20 And I said unto you, Ye are come unto the mountain of the Amorites, which the LORD our God doth give unto us.
+1:20 And I said unto you, Ye are come unto the mountain of the
+Amorites, which the LORD our God doth give unto us.
 
 1:21 Behold, the LORD thy God hath set the land before thee: go up and possess it, as the LORD God of thy fathers hath said unto thee; fear not, neither be discouraged.
 
@@ -8773,7 +8803,8 @@ Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali.
 
 28:45 Moreover all these curses shall come upon thee, and shall pursue thee, and overtake thee, till thou be destroyed; because thou hearkenedst not unto the voice of the LORD thy God, to keep his commandments and his statutes which he commanded thee: 28:46 And they shall be upon thee for a sign and for a wonder, and upon thy seed for ever.
 
-28:47 Because thou servedst not the LORD thy God with joyfulness, and with gladness of heart, for the abundance of all things; 28:48 Therefore shalt thou serve thine enemies which the LORD shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
+28:47 Because thou servedst not the LORD thy God with joyfulness, and with gladness of heart, for the abundance of all things; 28:48
+Therefore shalt thou serve thine enemies which the LORD shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 28:49 The LORD shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand; 28:50 A nation of fierce countenance, which shall not regard the person of the old, nor shew favour to the young: 28:51 And he shall eat the fruit of thy cattle, and the fruit of thy land, until thou be destroyed: which also shall not leave thee either corn, wine, or oil, or the increase of thy kine, or flocks of thy sheep, until he have destroyed thee.
 
@@ -9029,7 +9060,8 @@ Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali.
 
 34:9 And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.
 
-34:10 And there arose not a prophet since in Israel like unto Moses, whom the LORD knew face to face, 34:11 In all the signs and the wonders, which the LORD sent him to do in the land of Egypt to Pharaoh, and to all his servants, and to all his land, 34:12 And in all that mighty hand, and in all the great terror which Moses shewed in the sight of all Israel.
+34:10 And there arose not a prophet since in Israel like unto Moses, whom the LORD knew face to face, 34:11 In all the signs and the wonders, which the LORD sent him to do in the land of Egypt to
+Pharaoh, and to all his servants, and to all his land, 34:12 And in all that mighty hand, and in all the great terror which Moses shewed in the sight of all Israel.
 
 The Book of Joshua
 
@@ -9127,7 +9159,8 @@ The Book of Joshua
 
 3:14 And it came to pass, when the people removed from their tents, to pass over Jordan, and the priests bearing the ark of the covenant before the people; 3:15 And as they that bare the ark were come unto Jordan, and the feet of the priests that bare the ark were dipped in the brim of the water, (for Jordan overfloweth all his banks all the time of harvest,) 3:16 That the waters which came down from above stood and rose up upon an heap very far from the city Adam, that is beside Zaretan: and those that came down toward the sea of the plain, even the salt sea, failed, and were cut off: and the people passed over right against Jericho.
 
-3:17 And the priests that bare the ark of the covenant of the LORD stood firm on dry ground in the midst of Jordan, and all the Israelites passed over on dry ground, until all the people were passed clean over Jordan.
+3:17 And the priests that bare the ark of the covenant of the LORD stood firm on dry ground in the midst of Jordan, and all the
+Israelites passed over on dry ground, until all the people were passed clean over Jordan.
 
 4:1 And it came to pass, when all the people were clean passed over Jordan, that the LORD spake unto Joshua, saying, 4:2 Take you twelve men out of the people, out of every tribe a man, 4:3 And command ye them, saying, Take you hence out of the midst of Jordan, out of the place where the priests’ feet stood firm, twelve stones, and ye shall carry them over with you, and leave them in the lodging place, where ye shall lodge this night.
 
@@ -9159,7 +9192,8 @@ The Book of Joshua
 
 4:23 For the LORD your God dried up the waters of Jordan from before you, until ye were passed over, as the LORD your God did to the Red sea, which he dried up from before us, until we were gone over: 4:24 That all the people of the earth might know the hand of the LORD, that it is mighty: that ye might fear the LORD your God for ever.
 
-5:1 And it came to pass, when all the kings of the Amorites, which were on the side of Jordan westward, and all the kings of the Canaanites, which were by the sea, heard that the LORD had dried up the waters of Jordan from before the children of Israel, until we were passed over, that their heart melted, neither was there spirit in them any more, because of the children of Israel.
+5:1 And it came to pass, when all the kings of the Amorites, which were on the side of Jordan westward, and all the kings of the
+Canaanites, which were by the sea, heard that the LORD had dried up the waters of Jordan from before the children of Israel, until we were passed over, that their heart melted, neither was there spirit in them any more, because of the children of Israel.
 
 5:2 At that time the LORD said unto Joshua, Make thee sharp knives, and circumcise again the children of Israel the second time.
 
@@ -9495,15 +9529,18 @@ Israel.
 
 12:6 Them did Moses the servant of the LORD and the children of Israel smite: and Moses the servant of the LORD gave it for a possession unto the Reubenites, and the Gadites, and the half tribe of Manasseh.
 
-12:7 And these are the kings of the country which Joshua and the children of Israel smote on this side Jordan on the west, from Baalgad in the valley of Lebanon even unto the mount Halak, that goeth up to Seir; which Joshua gave unto the tribes of Israel for a possession according to their divisions; 12:8 In the mountains, and in the valleys, and in the plains, and in the springs, and in the wilderness, and in the south country; the Hittites, the Amorites, and the Canaanites, the Perizzites, the Hivites, and the Jebusites: 12:9 The king of Jericho, one; the king of Ai, which is beside Bethel, one; 12:10 The king of Jerusalem, one; the king of Hebron, one; 12:11 The king of Jarmuth, one; the king of Lachish, one; 12:12 The king of Eglon, one; the king of Gezer, one; 12:13 The king of Debir, one; the king of Geder, one; 12:14 The king of Hormah, one; the king of Arad, one; 12:15 The king of Libnah, one; the king of Adullam, one; 12:16 The king of Makkedah, one; the king of Bethel, one; 12:17 The king of Tappuah, one; the king of Hepher, one; 12:18 The king of Aphek, one; the king of Lasharon, one; 12:19 The king of Madon, one; the king of Hazor, one; 12:20 The king of Shimronmeron, one; the king of Achshaph, one; 12:21 The king of Taanach, one; the king of Megiddo, one; 12:22 The king of Kedesh, one; the king of Jokneam of Carmel, one; 12:23 The king of Dor in the coast of Dor, one; the king of the nations of Gilgal, one; 12:24 The king of Tirzah, one: all the kings thirty and one.
+12:7 And these are the kings of the country which Joshua and the children of Israel smote on this side Jordan on the west, from Baalgad in the valley of Lebanon even unto the mount Halak, that goeth up to Seir; which Joshua gave unto the tribes of Israel for a possession according to their divisions; 12:8 In the mountains, and in the valleys, and in the plains, and in the springs, and in the wilderness, and in the south country; the Hittites, the Amorites, and the
+Canaanites, the Perizzites, the Hivites, and the Jebusites: 12:9 The king of Jericho, one; the king of Ai, which is beside Bethel, one; 12:10 The king of Jerusalem, one; the king of Hebron, one; 12:11 The king of Jarmuth, one; the king of Lachish, one; 12:12 The king of Eglon, one; the king of Gezer, one; 12:13 The king of Debir, one; the king of Geder, one; 12:14 The king of Hormah, one; the king of Arad, one; 12:15 The king of Libnah, one; the king of Adullam, one; 12:16 The king of Makkedah, one; the king of Bethel, one; 12:17 The king of Tappuah, one; the king of Hepher, one; 12:18 The king of Aphek, one; the king of Lasharon, one; 12:19 The king of Madon, one; the king of Hazor, one; 12:20 The king of Shimronmeron, one; the king of Achshaph, one; 12:21 The king of Taanach, one; the king of Megiddo, one; 12:22 The king of Kedesh, one; the king of Jokneam of Carmel, one; 12:23 The king of Dor in the coast of Dor, one; the king of the nations of Gilgal, one; 12:24 The king of Tirzah, one: all the kings thirty and one.
 
 13:1 Now Joshua was old and stricken in years; and the LORD said unto him, Thou art old and stricken in years, and there remaineth yet very much land to be possessed.
 
 13:2 This is the land that yet remaineth: all the borders of the Philistines, and all Geshuri, 13:3 From Sihor, which is before Egypt, even unto the borders of Ekron northward, which is counted to the Canaanite: five lords of the Philistines; the Gazathites, and the Ashdothites, the Eshkalonites, the Gittites, and the Ekronites; also the Avites: 13:4 From the south, all the land of the Canaanites, and Mearah that is beside the Sidonians unto Aphek, to the borders of the Amorites: 13:5 And the land of the Giblites, and all Lebanon, toward the sunrising, from Baalgad under mount Hermon unto the entering into Hamath.
 
-13:6 All the inhabitants of the hill country from Lebanon unto Misrephothmaim, and all the Sidonians, them will I drive out from before the children of Israel: only divide thou it by lot unto the Israelites for an inheritance, as I have commanded thee.
+13:6 All the inhabitants of the hill country from Lebanon unto
+Misrephothmaim, and all the Sidonians, them will I drive out from before the children of Israel: only divide thou it by lot unto the Israelites for an inheritance, as I have commanded thee.
 
-13:7 Now therefore divide this land for an inheritance unto the nine tribes, and the half tribe of Manasseh, 13:8 With whom the Reubenites and the Gadites have received their inheritance, which Moses gave them, beyond Jordan eastward, even as Moses the servant of the LORD gave them; 13:9 From Aroer, that is upon the bank of the river Arnon, and the city that is in the midst of the river, and all the plain of Medeba unto Dibon; 13:10 And all the cities of Sihon king of the Amorites, which reigned in Heshbon, unto the border of the children of Ammon; 13:11 And Gilead, and the border of the Geshurites and Maachathites, and all mount Hermon, and all Bashan unto Salcah; 13:12 All the kingdom of Og in Bashan, which reigned in Ashtaroth and in Edrei, who remained of the remnant of the giants: for these did Moses smite, and cast them out.
+13:7 Now therefore divide this land for an inheritance unto the nine tribes, and the half tribe of Manasseh, 13:8 With whom the Reubenites and the Gadites have received their inheritance, which Moses gave them, beyond Jordan eastward, even as Moses the servant of the LORD gave them; 13:9 From Aroer, that is upon the bank of the river Arnon, and the city that is in the midst of the river, and all the plain of Medeba unto Dibon; 13:10 And all the cities of Sihon king of the Amorites, which reigned in Heshbon, unto the border of the children of Ammon; 13:11 And Gilead, and the border of the Geshurites and
+Maachathites, and all mount Hermon, and all Bashan unto Salcah; 13:12 All the kingdom of Og in Bashan, which reigned in Ashtaroth and in Edrei, who remained of the remnant of the giants: for these did Moses smite, and cast them out.
 
 13:13 Nevertheless the children of Israel expelled not the Geshurites, nor the Maachathites: but the Geshurites and the Maachathites dwell among the Israelites until this day.
 
@@ -9511,7 +9548,8 @@ Israel.
 
 13:15 And Moses gave unto the tribe of the children of Reuben inheritance according to their families.
 
-13:16 And their coast was from Aroer, that is on the bank of the river Arnon, and the city that is in the midst of the river, and all the plain by Medeba; 13:17 Heshbon, and all her cities that are in the plain; Dibon, and Bamothbaal, and Bethbaalmeon, 13:18 And Jahaza, and Kedemoth, and Mephaath, 13:19 And Kirjathaim, and Sibmah, and Zarethshahar in the mount of the valley, 13:20 And Bethpeor, and Ashdothpisgah, and Bethjeshimoth, 13:21 And all the cities of the plain, and all the kingdom of Sihon king of the Amorites, which reigned in Heshbon, whom Moses smote with the princes of Midian, Evi, and Rekem, and Zur, and Hur, and Reba, which were dukes of Sihon, dwelling in the country.
+13:16 And their coast was from Aroer, that is on the bank of the river Arnon, and the city that is in the midst of the river, and all the plain by Medeba; 13:17 Heshbon, and all her cities that are in the plain; Dibon, and Bamothbaal, and Bethbaalmeon, 13:18 And Jahaza, and Kedemoth, and Mephaath, 13:19 And Kirjathaim, and Sibmah, and
+Zarethshahar in the mount of the valley, 13:20 And Bethpeor, and Ashdothpisgah, and Bethjeshimoth, 13:21 And all the cities of the plain, and all the kingdom of Sihon king of the Amorites, which reigned in Heshbon, whom Moses smote with the princes of Midian, Evi, and Rekem, and Zur, and Hur, and Reba, which were dukes of Sihon, dwelling in the country.
 
 13:22 Balaam also the son of Beor, the soothsayer, did the children of Israel slay with the sword among them that were slain by them.
 
@@ -9567,7 +9605,8 @@ Israel.
 
 15:5 And the east border was the salt sea, even unto the end of Jordan.
 
-And their border in the north quarter was from the bay of the sea at the uttermost part of Jordan: 15:6 And the border went up to Bethhogla, and passed along by the north of Betharabah; and the border went up to the stone of Bohan the son of Reuben: 15:7 And the border went up toward Debir from the valley of Achor, and so northward, looking toward Gilgal, that is before the going up to Adummim, which is on the south side of the river: and the border passed toward the waters of Enshemesh, and the goings out thereof were at Enrogel: 15:8 And the border went up by the valley of the son of Hinnom unto the south side of the Jebusite; the same is Jerusalem: and the border went up to the top of the mountain that lieth before the valley of Hinnom westward, which is at the end of the valley of the giants northward: 15:9 And the border was drawn from the top of the hill unto the fountain of the water of Nephtoah, and went out to the cities of mount Ephron; and the border was drawn to Baalah, which is Kirjathjearim: 15:10 And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Bethshemesh, and passed on to Timnah: 15:11 And the border went out unto the side of Ekron northward: and the border was drawn to Shicron, and passed along to mount Baalah, and went out unto Jabneel; and the goings out of the border were at the sea.
+And their border in the north quarter was from the bay of the sea at the uttermost part of Jordan: 15:6 And the border went up to
+Bethhogla, and passed along by the north of Betharabah; and the border went up to the stone of Bohan the son of Reuben: 15:7 And the border went up toward Debir from the valley of Achor, and so northward, looking toward Gilgal, that is before the going up to Adummim, which is on the south side of the river: and the border passed toward the waters of Enshemesh, and the goings out thereof were at Enrogel: 15:8 And the border went up by the valley of the son of Hinnom unto the south side of the Jebusite; the same is Jerusalem: and the border went up to the top of the mountain that lieth before the valley of Hinnom westward, which is at the end of the valley of the giants northward: 15:9 And the border was drawn from the top of the hill unto the fountain of the water of Nephtoah, and went out to the cities of mount Ephron; and the border was drawn to Baalah, which is Kirjathjearim: 15:10 And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Bethshemesh, and passed on to Timnah: 15:11 And the border went out unto the side of Ekron northward: and the border was drawn to Shicron, and passed along to mount Baalah, and went out unto Jabneel; and the goings out of the border were at the sea.
 
 15:12 And the west border was to the great sea, and the coast thereof.
 
@@ -9592,7 +9631,8 @@ And he gave her the upper springs, and the nether springs.
 
 15:63 As for the Jebusites the inhabitants of Jerusalem, the children of Judah could not drive them out; but the Jebusites dwell with the children of Judah at Jerusalem unto this day.
 
-16:1 And the lot of the children of Joseph fell from Jordan by Jericho, unto the water of Jericho on the east, to the wilderness that goeth up from Jericho throughout mount Bethel, 16:2 And goeth out from Bethel to Luz, and passeth along unto the borders of Archi to Ataroth, 16:3 And goeth down westward to the coast of Japhleti, unto the coast of Bethhoron the nether, and to Gezer; and the goings out thereof are at the sea.
+16:1 And the lot of the children of Joseph fell from Jordan by
+Jericho, unto the water of Jericho on the east, to the wilderness that goeth up from Jericho throughout mount Bethel, 16:2 And goeth out from Bethel to Luz, and passeth along unto the borders of Archi to Ataroth, 16:3 And goeth down westward to the coast of Japhleti, unto the coast of Bethhoron the nether, and to Gezer; and the goings out thereof are at the sea.
 
 16:4 So the children of Joseph, Manasseh and Ephraim, took their inheritance.
 
@@ -9606,7 +9646,8 @@ And he gave her the upper springs, and the nether springs.
 
 17:1 There was also a lot for the tribe of Manasseh; for he was the firstborn of Joseph; to wit, for Machir the firstborn of Manasseh, the father of Gilead: because he was a man of war, therefore he had Gilead and Bashan.
 
-17:2 There was also a lot for the rest of the children of Manasseh by their families; for the children of Abiezer, and for the children of Helek, and for the children of Asriel, and for the children of Shechem, and for the children of Hepher, and for the children of Shemida: these were the male children of Manasseh the son of Joseph by their families.
+17:2 There was also a lot for the rest of the children of Manasseh by their families; for the children of Abiezer, and for the children of Helek, and for the children of Asriel, and for the children of
+Shechem, and for the children of Hepher, and for the children of Shemida: these were the male children of Manasseh the son of Joseph by their families.
 
 17:3 But Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, had no sons, but daughters: and these are the names of his daughters, Mahlah, and Noah, Hoglah, Milcah, and Tirzah.
 
@@ -9657,7 +9698,8 @@ Luz, which is Bethel, southward; and the border descended to
 Atarothadar, near the hill that lieth on the south side of the nether
 Bethhoron.
 
-18:14 And the border was drawn thence, and compassed the corner of the sea southward, from the hill that lieth before Bethhoron southward; and the goings out thereof were at Kirjathbaal, which is Kirjathjearim, a city of the children of Judah: this was the west quarter.
+18:14 And the border was drawn thence, and compassed the corner of the sea southward, from the hill that lieth before Bethhoron southward; and the goings out thereof were at Kirjathbaal, which is
+Kirjathjearim, a city of the children of Judah: this was the west quarter.
 
 18:15 And the south quarter was from the end of Kirjathjearim, and the border went out on the west, and went out to the well of waters of Nephtoah: 18:16 And the border came down to the end of the mountain that lieth before the valley of the son of Hinnom, and which is in the valley of the giants on the north, and descended to the valley of Hinnom, to the side of Jebusi on the south, and descended to Enrogel, 18:17 And was drawn from the north, and went forth to Enshemesh, and went forth toward Geliloth, which is over against the going up of Adummim, and descended to the stone of Bohan the son of Reuben, 18:18 And passed along toward the side over against Arabah northward, and went down unto Arabah: 18:19 And the border passed along to the side of Bethhoglah northward: and the outgoings of the border were at the north bay of the salt sea at the south end of Jordan: this was the south coast.
 
@@ -9671,7 +9713,10 @@ Bethhoron.
 
 19:9 Out of the portion of the children of Judah was the inheritance of the children of Simeon: for the part of the children of Judah was too much for them: therefore the children of Simeon had their inheritance within the inheritance of them.
 
-19:10 And the third lot came up for the children of Zebulun according to their families: and the border of their inheritance was unto Sarid: 19:11 And their border went up toward the sea, and Maralah, and reached to Dabbasheth, and reached to the river that is before Jokneam; 19:12 And turned from Sarid eastward toward the sunrising unto the border of Chislothtabor, and then goeth out to Daberath, and goeth up to Japhia, 19:13 And from thence passeth on along on the east to Gittahhepher, to Ittahkazin, and goeth out to Remmonmethoar to Neah; 19:14 And the border compasseth it on the north side to Hannathon: and the outgoings thereof are in the valley of Jiphthahel: 19:15 And Kattath, and Nahallal, and Shimron, and Idalah, and Bethlehem: twelve cities with their villages.
+19:10 And the third lot came up for the children of Zebulun according to their families: and the border of their inheritance was unto Sarid: 19:11 And their border went up toward the sea, and Maralah, and reached to Dabbasheth, and reached to the river that is before
+Jokneam; 19:12 And turned from Sarid eastward toward the sunrising unto the border of Chislothtabor, and then goeth out to Daberath, and goeth up to Japhia, 19:13 And from thence passeth on along on the east to Gittahhepher, to Ittahkazin, and goeth out to Remmonmethoar to Neah; 19:14 And the border compasseth it on the north side to
+Hannathon: and the outgoings thereof are in the valley of Jiphthahel: 19:15 And Kattath, and Nahallal, and Shimron, and Idalah, and
+Bethlehem: twelve cities with their villages.
 
 19:16 This is the inheritance of the children of Zebulun according to their families, these cities with their villages.
 
@@ -9916,7 +9961,8 @@ Mephaath with her suburbs; four cities.
 
 24:29 And it came to pass after these things, that Joshua the son of Nun, the servant of the LORD, died, being an hundred and ten years old.
 
-24:30 And they buried him in the border of his inheritance in Timnathserah, which is in mount Ephraim, on the north side of the hill of Gaash.
+24:30 And they buried him in the border of his inheritance in
+Timnathserah, which is in mount Ephraim, on the north side of the hill of Gaash.
 
 24:31 And Israel served the LORD all the days of Joshua, and all the days of the elders that overlived Joshua, and which had known all the works of the LORD, that he had done for Israel.
 
@@ -9952,7 +9998,8 @@ The Book of Judges
 
 1:16 And the children of the Kenite, Moses’ father in law, went up out of the city of palm trees with the children of Judah into the wilderness of Judah, which lieth in the south of Arad; and they went and dwelt among the people.
 
-1:17 And Judah went with Simeon his brother, and they slew the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah.
+1:17 And Judah went with Simeon his brother, and they slew the
+Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah.
 
 1:18 Also Judah took Gaza with the coast thereof, and Askelon with the coast thereof, and Ekron with the coast thereof.
 
@@ -9978,9 +10025,11 @@ The Book of Judges
 
 1:30 Neither did Zebulun drive out the inhabitants of Kitron, nor the inhabitants of Nahalol; but the Canaanites dwelt among them, and became tributaries.
 
-1:31 Neither did Asher drive out the inhabitants of Accho, nor the inhabitants of Zidon, nor of Ahlab, nor of Achzib, nor of Helbah, nor of Aphik, nor of Rehob: 1:32 But the Asherites dwelt among the Canaanites, the inhabitants of the land: for they did not drive them out.
+1:31 Neither did Asher drive out the inhabitants of Accho, nor the inhabitants of Zidon, nor of Ahlab, nor of Achzib, nor of Helbah, nor of Aphik, nor of Rehob: 1:32 But the Asherites dwelt among the
+Canaanites, the inhabitants of the land: for they did not drive them out.
 
-1:33 Neither did Naphtali drive out the inhabitants of Bethshemesh, nor the inhabitants of Bethanath; but he dwelt among the Canaanites, the inhabitants of the land: nevertheless the inhabitants of Bethshemesh and of Bethanath became tributaries unto them.
+1:33 Neither did Naphtali drive out the inhabitants of Bethshemesh, nor the inhabitants of Bethanath; but he dwelt among the Canaanites, the inhabitants of the land: nevertheless the inhabitants of
+Bethshemesh and of Bethanath became tributaries unto them.
 
 1:34 And the Amorites forced the children of Dan into the mountain: for they would not suffer them to come down to the valley: 1:35 But the Amorites would dwell in mount Heres in Aijalon, and in Shaalbim: yet the hand of the house of Joseph prevailed, so that they became tributaries.
 
@@ -10038,7 +10087,8 @@ Gaash.
 
 3:9 And when the children of Israel cried unto the LORD, the LORD raised up a deliverer to the children of Israel, who delivered them, even Othniel the son of Kenaz, Caleb’s younger brother.
 
-3:10 And the Spirit of the LORD came upon him, and he judged Israel, and went out to war: and the LORD delivered Chushanrishathaim king of Mesopotamia into his hand; and his hand prevailed against Chushanrishathaim.
+3:10 And the Spirit of the LORD came upon him, and he judged Israel, and went out to war: and the LORD delivered Chushanrishathaim king of Mesopotamia into his hand; and his hand prevailed against
+Chushanrishathaim.
 
 3:11 And the land had rest forty years. And Othniel the son of Kenaz died.
 
@@ -10096,7 +10146,8 @@ Israel.
 
 4:5 And she dwelt under the palm tree of Deborah between Ramah and Bethel in mount Ephraim: and the children of Israel came up to her for judgment.
 
-4:6 And she sent and called Barak the son of Abinoam out of Kedeshnaphtali, and said unto him, Hath not the LORD God of Israel commanded, saying, Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun? 4:7 And I will draw unto thee to the river Kishon Sisera, the captain of Jabin’s army, with his chariots and his multitude; and I will deliver him into thine hand.
+4:6 And she sent and called Barak the son of Abinoam out of
+Kedeshnaphtali, and said unto him, Hath not the LORD God of Israel commanded, saying, Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun? 4:7 And I will draw unto thee to the river Kishon Sisera, the captain of Jabin’s army, with his chariots and his multitude; and I will deliver him into thine hand.
 
 4:8 And Barak said unto her, If thou wilt go with me, then I will go: but if thou wilt not go with me, then I will not go.
 
@@ -10108,7 +10159,8 @@ Israel.
 
 4:12 And they shewed Sisera that Barak the son of Abinoam was gone up to mount Tabor.
 
-4:13 And Sisera gathered together all his chariots, even nine hundred chariots of iron, and all the people that were with him, from Harosheth of the Gentiles unto the river of Kishon.
+4:13 And Sisera gathered together all his chariots, even nine hundred chariots of iron, and all the people that were with him, from
+Harosheth of the Gentiles unto the river of Kishon.
 
 4:14 And Deborah said unto Barak, Up; for this is the day in which the LORD hath delivered Sisera into thine hand: is not the LORD gone out before thee? So Barak went down from mount Tabor, and ten thousand men after him.
 
@@ -10197,7 +10249,8 @@ Asher continued on the sea shore, and abode in his breaches.
 
 6:7 And it came to pass, when the children of Israel cried unto the LORD because of the Midianites, 6:8 That the LORD sent a prophet unto the children of Israel, which said unto them, Thus saith the LORD God of Israel, I brought you up from Egypt, and brought you forth out of the house of bondage; 6:9 And I delivered you out of the hand of the Egyptians, and out of the hand of all that oppressed you, and drave them out from before you, and gave you their land; 6:10 And I said unto you, I am the LORD your God; fear not the gods of the Amorites, in whose land ye dwell: but ye have not obeyed my voice.
 
-6:11 And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abiezrite: and his son Gideon threshed wheat by the winepress, to hide it from the Midianites.
+6:11 And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abiezrite: and his son Gideon threshed wheat by the winepress, to hide it from the
+Midianites.
 
 6:12 And the angel of the LORD appeared unto him, and said unto him, The LORD is with thee, thou mighty man of valour.
 
@@ -10294,9 +10347,11 @@ LORD face to face.
 
 7:21 And they stood every man in his place round about the camp; and all the host ran, and cried, and fled.
 
-7:22 And the three hundred blew the trumpets, and the LORD set every man’s sword against his fellow, even throughout all the host: and the host fled to Bethshittah in Zererath, and to the border of Abelmeholah, unto Tabbath.
+7:22 And the three hundred blew the trumpets, and the LORD set every man’s sword against his fellow, even throughout all the host: and the host fled to Bethshittah in Zererath, and to the border of
+Abelmeholah, unto Tabbath.
 
-7:23 And the men of Israel gathered themselves together out of Naphtali, and out of Asher, and out of all Manasseh, and pursued after the Midianites.
+7:23 And the men of Israel gathered themselves together out of
+Naphtali, and out of Asher, and out of all Manasseh, and pursued after the Midianites.
 
 7:24 And Gideon sent messengers throughout all mount Ephraim, saying, come down against the Midianites, and take before them the waters unto Bethbarah and Jordan. Then all the men of Ephraim gathered themselves together, and took the waters unto Bethbarah and Jordan.
 
@@ -10356,7 +10411,8 @@ Then their anger was abated toward him, when he had said that.
 
 8:31 And his concubine that was in Shechem, she also bare him a son, whose name he called Abimelech.
 
-8:32 And Gideon the son of Joash died in a good old age, and was buried in the sepulchre of Joash his father, in Ophrah of the Abiezrites.
+8:32 And Gideon the son of Joash died in a good old age, and was buried in the sepulchre of Joash his father, in Ophrah of the
+Abiezrites.
 
 8:33 And it came to pass, as soon as Gideon was dead, that the children of Israel turned again, and went a whoring after Baalim, and made Baalberith their god.
 
@@ -10547,7 +10603,8 @@ And in like manner they sent unto the king of Moab: but he would not consent: an
 
 12:3 And when I saw that ye delivered me not, I put my life in my hands, and passed over against the children of Ammon, and the LORD delivered them into my hand: wherefore then are ye come up unto me this day, to fight against me? 12:4 Then Jephthah gathered together all the men of Gilead, and fought with Ephraim: and the men of Gilead smote Ephraim, because they said, Ye Gileadites are fugitives of Ephraim among the Ephraimites, and among the Manassites.
 
-12:5 And the Gileadites took the passages of Jordan before the Ephraimites: and it was so, that when those Ephraimites which were escaped said, Let me go over; that the men of Gilead said unto him, Art thou an Ephraimite? If he said, Nay; 12:6 Then said they unto him, Say now Shibboleth: and he said Sibboleth: for he could not frame to pronounce it right. Then they took him, and slew him at the passages of Jordan: and there fell at that time of the Ephraimites forty and two thousand.
+12:5 And the Gileadites took the passages of Jordan before the
+Ephraimites: and it was so, that when those Ephraimites which were escaped said, Let me go over; that the men of Gilead said unto him, Art thou an Ephraimite? If he said, Nay; 12:6 Then said they unto him, Say now Shibboleth: and he said Sibboleth: for he could not frame to pronounce it right. Then they took him, and slew him at the passages of Jordan: and there fell at that time of the Ephraimites forty and two thousand.
 
 12:7 And Jephthah judged Israel six years. Then died Jephthah the Gileadite, and was buried in one of the cities of Gilead.
 
@@ -10708,7 +10765,8 @@ And she said unto him, The Philistines be upon thee, Samson. And he brake the wi
 
 16:13 And Delilah said unto Samson, Hitherto thou hast mocked me, and told me lies: tell me wherewith thou mightest be bound. And he said unto her, If thou weavest the seven locks of my head with the web.
 
-16:14 And she fastened it with the pin, and said unto him, The Philistines be upon thee, Samson. And he awaked out of his sleep, and went away with the pin of the beam, and with the web.
+16:14 And she fastened it with the pin, and said unto him, The
+Philistines be upon thee, Samson. And he awaked out of his sleep, and went away with the pin of the beam, and with the web.
 
 16:15 And she said unto him, How canst thou say, I love thee, when thine heart is not with me? thou hast mocked me these three times, and hast not told me wherein thy great strength lieth.
 
@@ -10962,7 +11020,8 @@ Then the man took her up upon an ass, and the man rose up, and gat him unto his 
 
 20:47 But six hundred men turned and fled to the wilderness unto the rock Rimmon, and abode in the rock Rimmon four months.
 
-20:48 And the men of Israel turned again upon the children of Benjamin, and smote them with the edge of the sword, as well the men of every city, as the beast, and all that came to hand: also they set on fire all the cities that they came to.
+20:48 And the men of Israel turned again upon the children of
+Benjamin, and smote them with the edge of the sword, as well the men of every city, as the beast, and all that came to hand: also they set on fire all the cities that they came to.
 
 21:1 Now the men of Israel had sworn in Mizpeh, saying, There shall not any of us give his daughter unto Benjamin to wife.
 
@@ -11311,7 +11370,8 @@ I pray thee hide it not from me: God do so to thee, and more also, if thou hide 
 
 4:2 And the Philistines put themselves in array against Israel: and when they joined battle, Israel was smitten before the Philistines: and they slew of the army in the field about four thousand men.
 
-4:3 And when the people were come into the camp, the elders of Israel said, Wherefore hath the LORD smitten us to day before the Philistines? Let us fetch the ark of the covenant of the LORD out of Shiloh unto us, that, when it cometh among us, it may save us out of the hand of our enemies.
+4:3 And when the people were come into the camp, the elders of Israel said, Wherefore hath the LORD smitten us to day before the
+Philistines? Let us fetch the ark of the covenant of the LORD out of Shiloh unto us, that, when it cometh among us, it may save us out of the hand of our enemies.
 
 4:4 So the people sent to Shiloh, that they might bring from thence the ark of the covenant of the LORD of hosts, which dwelleth between the cherubims: and the two sons of Eli, Hophni and Phinehas, were there with the ark of the covenant of God.
 
@@ -11371,7 +11431,8 @@ And they understood that the ark of the LORD was come into the camp.
 
 5:10 Therefore they sent the ark of God to Ekron. And it came to pass, as the ark of God came to Ekron, that the Ekronites cried out, saying, They have brought about the ark of the God of Israel to us, to slay us and our people.
 
-5:11 So they sent and gathered together all the lords of the Philistines, and said, Send away the ark of the God of Israel, and let it go again to his own place, that it slay us not, and our people: for there was a deadly destruction throughout all the city; the hand of God was very heavy there.
+5:11 So they sent and gathered together all the lords of the
+Philistines, and said, Send away the ark of the God of Israel, and let it go again to his own place, that it slay us not, and our people: for there was a deadly destruction throughout all the city; the hand of God was very heavy there.
 
 5:12 And the men that died not were smitten with the emerods: and the cry of the city went up to heaven.
 
@@ -11387,7 +11448,8 @@ And they understood that the ark of the LORD was come into the camp.
 
 6:6 Wherefore then do ye harden your hearts, as the Egyptians and Pharaoh hardened their hearts? when he had wrought wonderfully among them, did they not let the people go, and they departed? 6:7 Now therefore make a new cart, and take two milch kine, on which there hath come no yoke, and tie the kine to the cart, and bring their calves home from them: 6:8 And take the ark of the LORD, and lay it upon the cart; and put the jewels of gold, which ye return him for a trespass offering, in a coffer by the side thereof; and send it away, that it may go.
 
-6:9 And see, if it goeth up by the way of his own coast to Bethshemesh, then he hath done us this great evil: but if not, then we shall know that it is not his hand that smote us: it was a chance that happened to us.
+6:9 And see, if it goeth up by the way of his own coast to
+Bethshemesh, then he hath done us this great evil: but if not, then we shall know that it is not his hand that smote us: it was a chance that happened to us.
 
 6:10 And the men did so; and took two milch kine, and tied them to the cart, and shut up their calves at home: 6:11 And they laid the ark of the LORD upon the cart, and the coffer with the mice of gold and the images of their emerods.
 
@@ -11405,7 +11467,8 @@ And they understood that the ark of the LORD was come into the camp.
 
 6:19 And he smote the men of Bethshemesh, because they had looked into the ark of the LORD, even he smote of the people fifty thousand and threescore and ten men: and the people lamented, because the LORD had smitten many of the people with a great slaughter.
 
-6:20 And the men of Bethshemesh said, Who is able to stand before this holy LORD God? and to whom shall he go up from us? 6:21 And they sent messengers to the inhabitants of Kirjathjearim, saying, The Philistines have brought again the ark of the LORD; come ye down, and fetch it up to you.
+6:20 And the men of Bethshemesh said, Who is able to stand before this holy LORD God? and to whom shall he go up from us? 6:21 And they sent messengers to the inhabitants of Kirjathjearim, saying, The
+Philistines have brought again the ark of the LORD; come ye down, and fetch it up to you.
 
 7:1 And the men of Kirjathjearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill, and sanctified Eleazar his son to keep the ark of the LORD.
 
@@ -11427,7 +11490,8 @@ And they understood that the ark of the LORD was come into the camp.
 
 7:10 And as Samuel was offering up the burnt offering, the Philistines drew near to battle against Israel: but the LORD thundered with a great thunder on that day upon the Philistines, and discomfited them; and they were smitten before Israel.
 
-7:11 And the men of Israel went out of Mizpeh, and pursued the Philistines, and smote them, until they came under Bethcar.
+7:11 And the men of Israel went out of Mizpeh, and pursued the
+Philistines, and smote them, until they came under Bethcar.
 
 7:12 Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Ebenezer, saying, Hitherto hath the LORD helped us.
 
@@ -11562,7 +11626,8 @@ Now therefore present yourselves before the LORD by your tribes, and by your tho
 
 10:27 But the children of Belial said, How shall this man save us? And they despised him, and brought no presents. But he held his peace.
 
-11:1 Then Nahash the Ammonite came up, and encamped against Jabeshgilead: and all the men of Jabesh said unto Nahash, Make a covenant with us, and we will serve thee.
+11:1 Then Nahash the Ammonite came up, and encamped against
+Jabeshgilead: and all the men of Jabesh said unto Nahash, Make a covenant with us, and we will serve thee.
 
 11:2 And Nahash the Ammonite answered them, On this condition will I make a covenant with you, that I may thrust out all your right eyes, and lay it for a reproach upon all Israel.
 
@@ -11659,7 +11724,8 @@ Philistines. And the people were called together after Saul to Gilgal.
 
 13:10 And it came to pass, that as soon as he had made an end of offering the burnt offering, behold, Samuel came; and Saul went out to meet him, that he might salute him.
 
-13:11 And Samuel said, What hast thou done? And Saul said, Because I saw that the people were scattered from me, and that thou camest not within the days appointed, and that the Philistines gathered themselves together at Michmash; 13:12 Therefore said I, The Philistines will come down now upon me to Gilgal, and I have not made supplication unto the LORD: I forced myself therefore, and offered a burnt offering.
+13:11 And Samuel said, What hast thou done? And Saul said, Because I saw that the people were scattered from me, and that thou camest not within the days appointed, and that the Philistines gathered themselves together at Michmash; 13:12 Therefore said I, The
+Philistines will come down now upon me to Gilgal, and I have not made supplication unto the LORD: I forced myself therefore, and offered a burnt offering.
 
 13:13 And Samuel said to Saul, Thou hast done foolishly: thou hast not kept the commandment of the LORD thy God, which he commanded thee: for now would the LORD have established thy kingdom upon Israel for ever.
 
@@ -11681,7 +11747,8 @@ Philistines. And the people were called together after Saul to Gilgal.
 
 14:1 Now it came to pass upon a day, that Jonathan the son of Saul said unto the young man that bare his armour, Come, and let us go over to the Philistines’ garrison, that is on the other side. But he told not his father.
 
-14:2 And Saul tarried in the uttermost part of Gibeah under a pomegranate tree which is in Migron: and the people that were with him were about six hundred men; 14:3 And Ahiah, the son of Ahitub, Ichabod’s brother, the son of Phinehas, the son of Eli, the LORD’s priest in Shiloh, wearing an ephod. And the people knew not that Jonathan was gone.
+14:2 And Saul tarried in the uttermost part of Gibeah under a pomegranate tree which is in Migron: and the people that were with him were about six hundred men; 14:3 And Ahiah, the son of Ahitub,
+Ichabod’s brother, the son of Phinehas, the son of Eli, the LORD’s priest in Shiloh, wearing an ephod. And the people knew not that Jonathan was gone.
 
 14:4 And between the passages, by which Jonathan sought to go over unto the Philistines’ garrison, there was a sharp rock on the one side, and a sharp rock on the other side: and the name of the one was Bozez, and the name of the other Seneh.
 
@@ -11750,7 +11817,8 @@ And all the people brought every man his ox with him that night, and slew them t
 
 14:36 And Saul said, Let us go down after the Philistines by night, and spoil them until the morning light, and let us not leave a man of them. And they said, Do whatsoever seemeth good unto thee. Then said the priest, Let us draw near hither unto God.
 
-14:37 And Saul asked counsel of God, Shall I go down after the Philistines? wilt thou deliver them into the hand of Israel? But he answered him not that day.
+14:37 And Saul asked counsel of God, Shall I go down after the
+Philistines? wilt thou deliver them into the hand of Israel? But he answered him not that day.
 
 14:38 And Saul said, Draw ye near hither, all the chief of the people: and know and see wherein this sin hath been this day.
 
@@ -11919,7 +11987,8 @@ And he sanctified Jesse and his sons, and called them to the sacrifice.
 
 17:12 Now David was the son of that Ephrathite of Bethlehemjudah, whose name was Jesse; and he had eight sons: and the man went among men for an old man in the days of Saul.
 
-17:13 And the three eldest sons of Jesse went and followed Saul to the battle: and the names of his three sons that went to the battle were Eliab the firstborn, and next unto him Abinadab, and the third Shammah.
+17:13 And the three eldest sons of Jesse went and followed Saul to the battle: and the names of his three sons that went to the battle were Eliab the firstborn, and next unto him Abinadab, and the third
+Shammah.
 
 17:14 And David was the youngest: and the three eldest followed Saul.
 
@@ -12236,7 +12305,8 @@ And Doeg the Edomite turned, and he fell upon the priests, and slew on that day 
 
 23:3 And David’s men said unto him, Behold, we be afraid here in Judah: how much more then if we come to Keilah against the armies of the Philistines? 23:4 Then David enquired of the LORD yet again. And the LORD answered him and said, Arise, go down to Keilah; for I will deliver the Philistines into thine hand.
 
-23:5 So David and his men went to Keilah, and fought with the Philistines, and brought away their cattle, and smote them with a great slaughter. So David saved the inhabitants of Keilah.
+23:5 So David and his men went to Keilah, and fought with the
+Philistines, and brought away their cattle, and smote them with a great slaughter. So David saved the inhabitants of Keilah.
 
 23:6 And it came to pass, when Abiathar the son of Ahimelech fled to David to Keilah, that he came down with an ephod in his hand.
 
@@ -12280,7 +12350,8 @@ And Doeg the Edomite turned, and he fell upon the priests, and slew on that day 
 
 23:27 But there came a messenger unto Saul, saying, Haste thee, and come; for the Philistines have invaded the land.
 
-23:28 Wherefore Saul returned from pursuing after David, and went against the Philistines: therefore they called that place Selahammahlekoth.
+23:28 Wherefore Saul returned from pursuing after David, and went against the Philistines: therefore they called that place
+Selahammahlekoth.
 
 23:29 And David went up from thence, and dwelt in strong holds at Engedi.
 
@@ -12404,7 +12475,8 @@ And Doeg the Edomite turned, and he fell upon the priests, and slew on that day 
 
 26:1 And the Ziphites came unto Saul to Gibeah, saying, Doth not David hide himself in the hill of Hachilah, which is before Jeshimon? 26:2 Then Saul arose, and went down to the wilderness of Ziph, having three thousand chosen men of Israel with him, to seek David in the wilderness of Ziph.
 
-26:3 And Saul pitched in the hill of Hachilah, which is before Jeshimon, by the way. But David abode in the wilderness, and he saw that Saul came after him into the wilderness.
+26:3 And Saul pitched in the hill of Hachilah, which is before
+Jeshimon, by the way. But David abode in the wilderness, and he saw that Saul came after him into the wilderness.
 
 26:4 David therefore sent out spies, and understood that Saul was come in very deed.
 
@@ -12448,7 +12520,8 @@ And now see where the king’s spear is, and the cruse of water that was at his 
 
 27:2 And David arose, and he passed over with the six hundred men that were with him unto Achish, the son of Maoch, king of Gath.
 
-27:3 And David dwelt with Achish at Gath, he and his men, every man with his household, even David with his two wives, Ahinoam the Jezreelitess, and Abigail the Carmelitess, Nabal’s wife.
+27:3 And David dwelt with Achish at Gath, he and his men, every man with his household, even David with his two wives, Ahinoam the
+Jezreelitess, and Abigail the Carmelitess, Nabal’s wife.
 
 27:4 And it was told Saul that David was fled to Gath: and he sought no more again for him.
 
@@ -12460,7 +12533,8 @@ And now see where the king’s spear is, and the cruse of water that was at his 
 
 27:9 And David smote the land, and left neither man nor woman alive, and took away the sheep, and the oxen, and the asses, and the camels, and the apparel, and returned, and came to Achish.
 
-27:10 And Achish said, Whither have ye made a road to day? And David said, Against the south of Judah, and against the south of the Jerahmeelites, and against the south of the Kenites.
+27:10 And Achish said, Whither have ye made a road to day? And David said, Against the south of Judah, and against the south of the
+Jerahmeelites, and against the south of the Kenites.
 
 27:11 And David saved neither man nor woman alive, to bring tidings to Gath, saying, Lest they should tell on us, saying, So did David, and so will be his manner all the while he dwelleth in the country of the Philistines.
 
@@ -12529,7 +12603,8 @@ And the woman said unto Saul, I saw gods ascending out of the earth.
 
 30:4 Then David and the people that were with him lifted up their voice and wept, until they had no more power to weep.
 
-30:5 And David’s two wives were taken captives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.
+30:5 And David’s two wives were taken captives, Ahinoam the
+Jezreelitess, and Abigail the wife of Nabal the Carmelite.
 
 30:6 And David was greatly distressed; for the people spake of stoning him, because the soul of all the people was grieved, every man for his sons and for his daughters: but David encouraged himself in the LORD his God.
 
@@ -12721,7 +12796,8 @@ But Asahel would not turn aside from following of him.
 
 3:15 And Ishbosheth sent, and took her from her husband, even from Phaltiel the son of Laish.
 
-3:16 And her husband went with her along weeping behind her to Bahurim.
+3:16 And her husband went with her along weeping behind her to
+Bahurim.
 
 Then said Abner unto him, Go, return. And he returned.
 
@@ -12814,7 +12890,8 @@ Abner. And king David himself followed the bier.
 
 5:19 And David enquired of the LORD, saying, Shall I go up to the Philistines? wilt thou deliver them into mine hand? And the LORD said unto David, Go up: for I will doubtless deliver the Philistines into thine hand.
 
-5:20 And David came to Baalperazim, and David smote them there, and said, The LORD hath broken forth upon mine enemies before me, as the breach of waters. Therefore he called the name of that place Baalperazim.
+5:20 And David came to Baalperazim, and David smote them there, and said, The LORD hath broken forth upon mine enemies before me, as the breach of waters. Therefore he called the name of that place
+Baalperazim.
 
 5:21 And there they left their images, and David and his men burned them.
 
@@ -12822,7 +12899,8 @@ Abner. And king David himself followed the bier.
 
 5:23 And when David enquired of the LORD, he said, Thou shalt not go up; but fetch a compass behind them, and come upon them over against the mulberry trees.
 
-5:24 And let it be, when thou hearest the sound of a going in the tops of the mulberry trees, that then thou shalt bestir thyself: for then shall the LORD go out before thee, to smite the host of the Philistines.
+5:24 And let it be, when thou hearest the sound of a going in the tops of the mulberry trees, that then thou shalt bestir thyself: for then shall the LORD go out before thee, to smite the host of the
+Philistines.
 
 5:25 And David did so, as the LORD had commanded him; and smote the Philistines from Geba until thou come to Gazer.
 
@@ -12928,7 +13006,8 @@ Abner. And king David himself followed the bier.
 
 8:15 And David reigned over all Israel; and David executed judgment and justice unto all his people.
 
-8:16 And Joab the son of Zeruiah was over the host; and Jehoshaphat the son of Ahilud was recorder; 8:17 And Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were the priests; and Seraiah was the scribe; 8:18 And Benaiah the son of Jehoiada was over both the Cherethites and the Pelethites; and David’s sons were chief rulers.
+8:16 And Joab the son of Zeruiah was over the host; and Jehoshaphat the son of Ahilud was recorder; 8:17 And Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were the priests; and Seraiah was the scribe; 8:18 And Benaiah the son of Jehoiada was over both the
+Cherethites and the Pelethites; and David’s sons were chief rulers.
 
 9:1 And David said, Is there yet any that is left of the house of Saul, that I may shew him kindness for Jonathan’s sake? 9:2 And there was of the house of Saul a servant whose name was Ziba. And when they had called him unto David, the king said unto him, Art thou Ziba? And he said, Thy servant is he.
 
@@ -13017,7 +13096,8 @@ And Uriah departed out of the king’s house, and there followed him a mess of m
 
 11:17 And the men of the city went out, and fought with Joab: and there fell some of the people of the servants of David; and Uriah the Hittite died also.
 
-11:18 Then Joab sent and told David all the things concerning the war; 11:19 And charged the messenger, saying, When thou hast made an end of telling the matters of the war unto the king, 11:20 And if so be that the king’s wrath arise, and he say unto thee, Wherefore approached ye so nigh unto the city when ye did fight? knew ye not that they would shoot from the wall? 11:21 Who smote Abimelech the son of Jerubbesheth? did not a woman cast a piece of a millstone upon him from the wall, that he died in Thebez? why went ye nigh the wall? then say thou, Thy servant Uriah the Hittite is dead also.
+11:18 Then Joab sent and told David all the things concerning the war; 11:19 And charged the messenger, saying, When thou hast made an end of telling the matters of the war unto the king, 11:20 And if so be that the king’s wrath arise, and he say unto thee, Wherefore approached ye so nigh unto the city when ye did fight? knew ye not that they would shoot from the wall? 11:21 Who smote Abimelech the son of
+Jerubbesheth? did not a woman cast a piece of a millstone upon him from the wall, that he died in Thebez? why went ye nigh the wall? then say thou, Thy servant Uriah the Hittite is dead also.
 
 11:22 So the messenger went, and came and shewed David all that Joab had sent him for.
 
@@ -13202,7 +13282,8 @@ Then all the king’s sons arose, and every man gat him up upon his mule, and fl
 
 14:22 And Joab fell to the ground on his face, and bowed himself, and thanked the king: and Joab said, To day thy servant knoweth that I have found grace in thy sight, my lord, O king, in that the king hath fulfilled the request of his servant.
 
-14:23 So Joab arose and went to Geshur, and brought Absalom to Jerusalem.
+14:23 So Joab arose and went to Geshur, and brought Absalom to
+Jerusalem.
 
 14:24 And the king said, Let him turn to his own house, and let him not see my face. So Absalom returned to his own house, and saw not the king’s face.
 
@@ -13254,7 +13335,8 @@ Then all the king’s sons arose, and every man gat him up upon his mule, and fl
 
 15:17 And the king went forth, and all the people after him, and tarried in a place that was far off.
 
-15:18 And all his servants passed on beside him; and all the Cherethites, and all the Pelethites, and all the Gittites, six hundred men which came after him from Gath, passed on before the king.
+15:18 And all his servants passed on beside him; and all the
+Cherethites, and all the Pelethites, and all the Gittites, six hundred men which came after him from Gath, passed on before the king.
 
 15:19 Then said the king to Ittai the Gittite, Wherefore goest thou also with us? return to thy place, and abide with the king: for thou art a stranger, and also an exile.
 
@@ -13514,7 +13596,8 @@ And the words of the men of Judah were fiercer than the words of the men of Isra
 
 20:6 And David said to Abishai, Now shall Sheba the son of Bichri do us more harm than did Absalom: take thou thy lord’s servants, and pursue after him, lest he get him fenced cities, and escape us.
 
-20:7 And there went out after him Joab’s men, and the Cherethites, and the Pelethites, and all the mighty men: and they went out of Jerusalem, to pursue after Sheba the son of Bichri.
+20:7 And there went out after him Joab’s men, and the Cherethites, and the Pelethites, and all the mighty men: and they went out of
+Jerusalem, to pursue after Sheba the son of Bichri.
 
 20:8 When they were at the great stone which is in Gibeon, Amasa went before them. And Joab’s garment that he had put on was girded unto him, and upon it a girdle with a sword fastened upon his loins in the sheath thereof; and as he went forth it fell out.
 
@@ -13683,7 +13766,8 @@ Philistines: and David waxed faint.
 
 23:6 But the sons of Belial shall be all of them as thorns thrust away, because they cannot be taken with hands: 23:7 But the man that shall touch them must be fenced with iron and the staff of a spear; and they shall be utterly burned with fire in the same place.
 
-23:8 These be the names of the mighty men whom David had: The Tachmonite that sat in the seat, chief among the captains; the same was Adino the Eznite: he lift up his spear against eight hundred, whom he slew at one time.
+23:8 These be the names of the mighty men whom David had: The
+Tachmonite that sat in the seat, chief among the captains; the same was Adino the Eznite: he lift up his spear against eight hundred, whom he slew at one time.
 
 23:9 And after him was Eleazar the son of Dodo the Ahohite, one of the three mighty men with David, when they defied the Philistines that were there gathered together to battle, and the men of Israel were gone away: 23:10 He arose, and smote the Philistines until his hand was weary, and his hand clave unto the sword: and the LORD wrought a great victory that day; and the people returned after him only to spoil.
 
@@ -13693,7 +13777,8 @@ Philistines: and David waxed faint.
 
 23:13 And three of the thirty chief went down, and came to David in the harvest time unto the cave of Adullam: and the troop of the Philistines pitched in the valley of Rephaim.
 
-23:14 And David was then in an hold, and the garrison of the Philistines was then in Bethlehem.
+23:14 And David was then in an hold, and the garrison of the
+Philistines was then in Bethlehem.
 
 23:15 And David longed, and said, Oh that one would give me drink of the water of the well of Bethlehem, which is by the gate! 23:16 And the three mighty men brake through the host of the Philistines, and drew water out of the well of Bethlehem, that was by the gate, and took it, and brought it to David: nevertheless he would not drink thereof, but poured it out unto the LORD.
 
@@ -13713,13 +13798,15 @@ Philistines: and David waxed faint.
 
 24:1 And again the anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah.
 
-24:2 For the king said to Joab the captain of the host, which was with him, Go now through all the tribes of Israel, from Dan even to Beersheba, and number ye the people, that I may know the number of the people.
+24:2 For the king said to Joab the captain of the host, which was with him, Go now through all the tribes of Israel, from Dan even to
+Beersheba, and number ye the people, that I may know the number of the people.
 
 24:3 And Joab said unto the king, Now the LORD thy God add unto the people, how many soever they be, an hundredfold, and that the eyes of my lord the king may see it: but why doth my lord the king delight in this thing? 24:4 Notwithstanding the king’s word prevailed against Joab, and against the captains of the host. And Joab and the captains of the host went out from the presence of the king, to number the people of Israel.
 
 24:5 And they passed over Jordan, and pitched in Aroer, on the right side of the city that lieth in the midst of the river of Gad, and toward Jazer: 24:6 Then they came to Gilead, and to the land of Tahtimhodshi; and they came to Danjaan, and about to Zidon, 24:7 And came to the strong hold of Tyre, and to all the cities of the Hivites, and of the Canaanites: and they went out to the south of Judah, even to Beersheba.
 
-24:8 So when they had gone through all the land, they came to Jerusalem at the end of nine months and twenty days.
+24:8 So when they had gone through all the land, they came to
+Jerusalem at the end of nine months and twenty days.
 
 24:9 And Joab gave up the sum of the number of the people unto the king: and there were in Israel eight hundred thousand valiant men that drew the sword; and the men of Judah were five hundred thousand men.
 
@@ -13785,7 +13872,8 @@ The Third Book of the Kings
 
 1:15 And Bathsheba went in unto the king into the chamber: and the king was very old; and Abishag the Shunammite ministered unto the king.
 
-1:16 And Bathsheba bowed, and did obeisance unto the king. And the king said, What wouldest thou? 1:17 And she said unto him, My lord, thou swarest by the LORD thy God unto thine handmaid, saying, Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne.
+1:16 And Bathsheba bowed, and did obeisance unto the king. And the king said, What wouldest thou? 1:17 And she said unto him, My lord, thou swarest by the LORD thy God unto thine handmaid, saying,
+Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne.
 
 1:18 And now, behold, Adonijah reigneth; and now, my lord the king, thou knowest it not: 1:19 And he hath slain oxen and fat cattle and sheep in abundance, and hath called all the sons of the king, and Abiathar the priest, and Joab the captain of the host: but Solomon thy servant hath he not called.
 
@@ -13857,7 +13945,8 @@ And he came and bowed himself to king Solomon: and Solomon said unto him, Go to 
 
 2:7 But shew kindness unto the sons of Barzillai the Gileadite, and let them be of those that eat at thy table: for so they came to me when I fled because of Absalom thy brother.
 
-2:8 And, behold, thou hast with thee Shimei the son of Gera, a Benjamite of Bahurim, which cursed me with a grievous curse in the day when I went to Mahanaim: but he came down to meet me at Jordan, and I sware to him by the LORD, saying, I will not put thee to death with the sword.
+2:8 And, behold, thou hast with thee Shimei the son of Gera, a
+Benjamite of Bahurim, which cursed me with a grievous curse in the day when I went to Mahanaim: but he came down to meet me at Jordan, and I sware to him by the LORD, saying, I will not put thee to death with the sword.
 
 2:9 Now therefore hold him not guiltless: for thou art a wise man, and knowest what thou oughtest to do unto him; but his hoar head bring thou down to the grave with blood.
 
@@ -13989,11 +14078,13 @@ And they told Shimei, saying, Behold, thy servants be in Gath.
 4:2 And these were the princes which he had; Azariah the son of Zadok the priest, 4:3 Elihoreph and Ahiah, the sons of Shisha, scribes;
 Jehoshaphat the son of Ahilud, the recorder.
 
-4:4 And Benaiah the son of Jehoiada was over the host: and Zadok and Abiathar were the priests: 4:5 And Azariah the son of Nathan was over the officers: and Zabud the son of Nathan was principal officer, and the king’s friend: 4:6 And Ahishar was over the household: and Adoniram the son of Abda was over the tribute.
+4:4 And Benaiah the son of Jehoiada was over the host: and Zadok and Abiathar were the priests: 4:5 And Azariah the son of Nathan was over the officers: and Zabud the son of Nathan was principal officer, and the king’s friend: 4:6 And Ahishar was over the household: and
+Adoniram the son of Abda was over the tribute.
 
 4:7 And Solomon had twelve officers over all Israel, which provided victuals for the king and his household: each man his month in a year made provision.
 
-4:8 And these are their names: The son of Hur, in mount Ephraim: 4:9 The son of Dekar, in Makaz, and in Shaalbim, and Bethshemesh, and Elonbethhanan: 4:10 The son of Hesed, in Aruboth; to him pertained Sochoh, and all the land of Hepher: 4:11 The son of Abinadab, in all the region of Dor; which had Taphath the daughter of Solomon to wife: 4:12 Baana the son of Ahilud; to him pertained Taanach and Megiddo, and all Bethshean, which is by Zartanah beneath Jezreel, from Bethshean to Abelmeholah, even unto the place that is beyond Jokneam: 4:13 The son of Geber, in Ramothgilead; to him pertained the towns of Jair the son of Manasseh, which are in Gilead; to him also pertained the region of Argob, which is in Bashan, threescore great cities with walls and brasen bars: 4:14 Ahinadab the son of Iddo had Mahanaim: 4:15 Ahimaaz was in Naphtali; he also took Basmath the daughter of Solomon to wife: 4:16 Baanah the son of Hushai was in Asher and in Aloth: 4:17 Jehoshaphat the son of Paruah, in Issachar: 4:18 Shimei the son of Elah, in Benjamin: 4:19 Geber the son of Uri was in the country of Gilead, in the country of Sihon king of the Amorites, and of Og king of Bashan; and he was the only officer which was in the land.
+4:8 And these are their names: The son of Hur, in mount Ephraim: 4:9 The son of Dekar, in Makaz, and in Shaalbim, and Bethshemesh, and Elonbethhanan: 4:10 The son of Hesed, in Aruboth; to him pertained Sochoh, and all the land of Hepher: 4:11 The son of Abinadab, in all the region of Dor; which had Taphath the daughter of Solomon to wife: 4:12 Baana the son of Ahilud; to him pertained Taanach and Megiddo, and all Bethshean, which is by Zartanah beneath Jezreel, from
+Bethshean to Abelmeholah, even unto the place that is beyond Jokneam: 4:13 The son of Geber, in Ramothgilead; to him pertained the towns of Jair the son of Manasseh, which are in Gilead; to him also pertained the region of Argob, which is in Bashan, threescore great cities with walls and brasen bars: 4:14 Ahinadab the son of Iddo had Mahanaim: 4:15 Ahimaaz was in Naphtali; he also took Basmath the daughter of Solomon to wife: 4:16 Baanah the son of Hushai was in Asher and in Aloth: 4:17 Jehoshaphat the son of Paruah, in Issachar: 4:18 Shimei the son of Elah, in Benjamin: 4:19 Geber the son of Uri was in the country of Gilead, in the country of Sihon king of the Amorites, and of Og king of Bashan; and he was the only officer which was in the land.
 
 4:20 Judah and Israel were many, as the sand which is by the sea in multitude, eating and drinking, and making merry.
 
@@ -14424,7 +14515,8 @@ So she turned and went to her own country, she and her servants.
 
 11:25 And he was an adversary to Israel all the days of Solomon, beside the mischief that Hadad did: and he abhorred Israel, and reigned over Syria.
 
-11:26 And Jeroboam the son of Nebat, an Ephrathite of Zereda, Solomon’s servant, whose mother’s name was Zeruah, a widow woman, even he lifted up his hand against the king.
+11:26 And Jeroboam the son of Nebat, an Ephrathite of Zereda,
+Solomon’s servant, whose mother’s name was Zeruah, a widow woman, even he lifted up his hand against the king.
 
 11:27 And this was the cause that he lifted up his hand against the king: Solomon built Millo, and repaired the breaches of the city of David his father.
 
@@ -14470,7 +14562,8 @@ So she turned and went to her own country, she and her servants.
 
 12:17 But as for the children of Israel which dwelt in the cities of Judah, Rehoboam reigned over them.
 
-12:18 Then king Rehoboam sent Adoram, who was over the tribute; and all Israel stoned him with stones, that he died. Therefore king Rehoboam made speed to get him up to his chariot, to flee to Jerusalem.
+12:18 Then king Rehoboam sent Adoram, who was over the tribute; and all Israel stoned him with stones, that he died. Therefore king Rehoboam made speed to get him up to his chariot, to flee to
+Jerusalem.
 
 12:19 So Israel rebelled against the house of David unto this day.
 
@@ -14606,7 +14699,8 @@ So she turned and went to her own country, she and her servants.
 
 15:3 And he walked in all the sins of his father, which he had done before him: and his heart was not perfect with the LORD his God, as the heart of David his father.
 
-15:4 Nevertheless for David’s sake did the LORD his God give him a lamp in Jerusalem, to set up his son after him, and to establish Jerusalem: 15:5 Because David did that which was right in the eyes of the LORD, and turned not aside from any thing that he commanded him all the days of his life, save only in the matter of Uriah the Hittite.
+15:4 Nevertheless for David’s sake did the LORD his God give him a lamp in Jerusalem, to set up his son after him, and to establish Jerusalem: 15:5 Because David did that which was right in the eyes of the LORD, and turned not aside from any thing that he commanded him all the days of his life, save only in the matter of Uriah the
+Hittite.
 
 15:6 And there was war between Rehoboam and Jeroboam all the days of his life.
 
@@ -14927,7 +15021,8 @@ And he said unto him, Go back again: for what have I done to thee? 19:21 And he 
 
 20:32 So they girded sackcloth on their loins, and put ropes on their heads, and came to the king of Israel, and said, Thy servant Benhadad saith, I pray thee, let me live. And he said, Is he yet alive? he is my brother.
 
-20:33 Now the men did diligently observe whether any thing would come from him, and did hastily catch it: and they said, Thy brother Benhadad. Then he said, Go ye, bring him. Then Benhadad came forth to him; and he caused him to come up into the chariot.
+20:33 Now the men did diligently observe whether any thing would come from him, and did hastily catch it: and they said, Thy brother
+Benhadad. Then he said, Go ye, bring him. Then Benhadad came forth to him; and he caused him to come up into the chariot.
 
 20:34 And Benhadad said unto him, The cities, which my father took from thy father, I will restore; and thou shalt make streets for thee in Damascus, as my father made in Samaria. Then said Ahab, I will send thee away with this covenant. So he made a covenant with him, and sent him away.
 
@@ -15020,7 +15115,8 @@ I will give thee the vineyard of Naboth the Jezreelite.
 
 22:11 And Zedekiah the son of Chenaanah made him horns of iron: and he said, Thus saith the LORD, With these shalt thou push the Syrians, until thou have consumed them.
 
-22:12 And all the prophets prophesied so, saying, Go up to Ramothgilead, and prosper: for the LORD shall deliver it into the king’s hand.
+22:12 And all the prophets prophesied so, saying, Go up to
+Ramothgilead, and prosper: for the LORD shall deliver it into the king’s hand.
 
 22:13 And the messenger that was gone to call Micaiah spake unto him, saying, Behold now, the words of the prophets declare good unto the king with one mouth: let thy word, I pray thee, be like the word of one of them, and speak that which is good.
 
@@ -15089,7 +15185,8 @@ And he said, Thou shalt persuade him, and prevail also: go forth, and do so.
 
 22:51 Ahaziah the son of Ahab began to reign over Israel in Samaria the seventeenth year of Jehoshaphat king of Judah, and reigned two years over Israel.
 
-22:52 And he did evil in the sight of the LORD, and walked in the way of his father, and in the way of his mother, and in the way of Jeroboam the son of Nebat, who made Israel to sin: 22:53 For he served Baal, and worshipped him, and provoked to anger the LORD God of Israel, according to all that his father had done.
+22:52 And he did evil in the sight of the LORD, and walked in the way of his father, and in the way of his mother, and in the way of
+Jeroboam the son of Nebat, who made Israel to sin: 22:53 For he served Baal, and worshipped him, and provoked to anger the LORD God of Israel, according to all that his father had done.
 
 The Second Book of the Kings
 
@@ -15103,7 +15200,8 @@ The Fourth Book of the Kings
 
 1:3 But the angel of the LORD said to Elijah the Tishbite, Arise, go up to meet the messengers of the king of Samaria, and say unto them, Is it not because there is not a God in Israel, that ye go to enquire of Baalzebub the god of Ekron? 1:4 Now therefore thus saith the LORD, Thou shalt not come down from that bed on which thou art gone up, but shalt surely die. And Elijah departed.
 
-1:5 And when the messengers turned back unto him, he said unto them, Why are ye now turned back? 1:6 And they said unto him, There came a man up to meet us, and said unto us, Go, turn again unto the king that sent you, and say unto him, Thus saith the LORD, Is it not because there is not a God in Israel, that thou sendest to enquire of Baalzebub the god of Ekron? therefore thou shalt not come down from that bed on which thou art gone up, but shalt surely die.
+1:5 And when the messengers turned back unto him, he said unto them, Why are ye now turned back? 1:6 And they said unto him, There came a man up to meet us, and said unto us, Go, turn again unto the king that sent you, and say unto him, Thus saith the LORD, Is it not because there is not a God in Israel, that thou sendest to enquire of
+Baalzebub the god of Ekron? therefore thou shalt not come down from that bed on which thou art gone up, but shalt surely die.
 
 1:7 And he said unto them, What manner of man was he which came up to meet you, and told you these words? 1:8 And they answered him, He was an hairy man, and girt with a girdle of leather about his loins. And he said, It is Elijah the Tishbite.
 
@@ -15196,7 +15294,9 @@ And Jehoram reigned in his stead in the second year of Jehoram the son of Jehosh
 
 3:9 So the king of Israel went, and the king of Judah, and the king of Edom: and they fetched a compass of seven days’ journey: and there was no water for the host, and for the cattle that followed them.
 
-3:10 And the king of Israel said, Alas! that the LORD hath called these three kings together, to deliver them into the hand of Moab! 3:11 But Jehoshaphat said, Is there not here a prophet of the LORD, that we may enquire of the LORD by him? And one of the king of Israel’s servants answered and said, Here is Elisha the son of Shaphat, which poured water on the hands of Elijah.
+3:10 And the king of Israel said, Alas! that the LORD hath called these three kings together, to deliver them into the hand of Moab! 3:11 But Jehoshaphat said, Is there not here a prophet of the LORD, that we may enquire of the LORD by him? And one of the king of
+Israel’s servants answered and said, Here is Elisha the son of
+Shaphat, which poured water on the hands of Elijah.
 
 3:12 And Jehoshaphat said, The word of the LORD is with him. So the king of Israel and Jehoshaphat and the king of Edom went down to him.
 
@@ -15513,7 +15613,8 @@ Then Libnah revolted at the same time.
 9:1 And Elisha the prophet called one of the children of the prophets, and said unto him, Gird up thy loins, and take this box of oil in thine hand, and go to Ramothgilead: 9:2 And when thou comest thither, look out there Jehu the son of Jehoshaphat the son of Nimshi, and go in, and make him arise up from among his brethren, and carry him to an inner chamber; 9:3 Then take the box of oil, and pour it on his head, and say, Thus saith the LORD, I have anointed thee king over Israel.
 Then open the door, and flee, and tarry not.
 
-9:4 So the young man, even the young man the prophet, went to Ramothgilead.
+9:4 So the young man, even the young man the prophet, went to
+Ramothgilead.
 
 9:5 And when he came, behold, the captains of the host were sitting; and he said, I have an errand to thee, O captain. And Jehu said, Unto which of all us? And he said, To thee, O captain.
 
@@ -16046,7 +16147,8 @@ Ahaz came from Damascus.
 
 19:8 So Rabshakeh returned, and found the king of Assyria warring against Libnah: for he had heard that he was departed from Lachish.
 
-19:9 And when he heard say of Tirhakah king of Ethiopia, Behold, he is come out to fight against thee: he sent messengers again unto Hezekiah, saying, 19:10 Thus shall ye speak to Hezekiah king of Judah, saying, Let not thy God in whom thou trustest deceive thee, saying, Jerusalem shall not be delivered into the hand of the king of Assyria.
+19:9 And when he heard say of Tirhakah king of Ethiopia, Behold, he is come out to fight against thee: he sent messengers again unto
+Hezekiah, saying, 19:10 Thus shall ye speak to Hezekiah king of Judah, saying, Let not thy God in whom thou trustest deceive thee, saying, Jerusalem shall not be delivered into the hand of the king of Assyria.
 
 19:11 Behold, thou hast heard what the kings of Assyria have done to all lands, by destroying them utterly: and shalt thou be delivered? 19:12 Have the gods of the nations delivered them which my fathers have destroyed; as Gozan, and Haran, and Rezeph, and the children of Eden which were in Thelasar? 19:13 Where is the king of Hamath, and the king of Arpad, and the king of the city of Sepharvaim, of Hena, and Ivah? 19:14 And Hezekiah received the letter of the hand of the messengers, and read it: and Hezekiah went up into the house of the LORD, and spread it before the LORD.
 
@@ -16126,7 +16228,8 @@ LORD, Set thine house in order; for thou shalt die, and not live.
 
 20:19 Then said Hezekiah unto Isaiah, Good is the word of the LORD which thou hast spoken. And he said, Is it not good, if peace and truth be in my days? 20:20 And the rest of the acts of Hezekiah, and all his might, and how he made a pool, and a conduit, and brought water into the city, are they not written in the book of the chronicles of the kings of Judah? 20:21 And Hezekiah slept with his fathers: and Manasseh his son reigned in his stead.
 
-21:1 Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name was Hephzibah.
+21:1 Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name was
+Hephzibah.
 
 21:2 And he did that which was evil in the sight of the LORD, after the abominations of the heathen, whom the LORD cast out before the children of Israel.
 
@@ -16152,7 +16255,8 @@ LORD, Set thine house in order; for thou shalt die, and not live.
 
 21:17 Now the rest of the acts of Manasseh, and all that he did, and his sin that he sinned, are they not written in the book of the chronicles of the kings of Judah? 21:18 And Manasseh slept with his fathers, and was buried in the garden of his own house, in the garden of Uzza: and Amon his son reigned in his stead.
 
-21:19 Amon was twenty and two years old when he began to reign, and he reigned two years in Jerusalem. And his mother’s name was Meshullemeth, the daughter of Haruz of Jotbah.
+21:19 Amon was twenty and two years old when he began to reign, and he reigned two years in Jerusalem. And his mother’s name was
+Meshullemeth, the daughter of Haruz of Jotbah.
 
 21:20 And he did that which was evil in the sight of the LORD, as his father Manasseh did.
 
@@ -16279,7 +16383,8 @@ And all the people stood to the covenant.
 
 24:11 And Nebuchadnezzar king of Babylon came against the city, and his servants did besiege it.
 
-24:12 And Jehoiachin the king of Judah went out to the king of Babylon, he, and his mother, and his servants, and his princes, and his officers: and the king of Babylon took him in the eighth year of his reign.
+24:12 And Jehoiachin the king of Judah went out to the king of
+Babylon, he, and his mother, and his servants, and his princes, and his officers: and the king of Babylon took him in the eighth year of his reign.
 
 24:13 And he carried out thence all the treasures of the house of the LORD, and the treasures of the king’s house, and cut in pieces all the vessels of gold which Solomon king of Israel had made in the temple of the LORD, as the LORD had said.
 
@@ -16299,7 +16404,8 @@ And all the people stood to the covenant.
 
 25:1 And it came to pass in the ninth year of his reign, in the tenth month, in the tenth day of the month, that Nebuchadnezzar king of Babylon came, he, and all his host, against Jerusalem, and pitched against it; and they built forts against it round about.
 
-25:2 And the city was besieged unto the eleventh year of king Zedekiah.
+25:2 And the city was besieged unto the eleventh year of king
+Zedekiah.
 
 25:3 And on the ninth day of the fourth month the famine prevailed in the city, and there was no bread for the people of the land.
 
@@ -16319,7 +16425,8 @@ And all the people stood to the covenant.
 
 25:12 But the captain of the guard left of the poor of the land to be vinedressers and husbandmen.
 
-25:13 And the pillars of brass that were in the house of the LORD, and the bases, and the brasen sea that was in the house of the LORD, did the Chaldees break in pieces, and carried the brass of them to Babylon.
+25:13 And the pillars of brass that were in the house of the LORD, and the bases, and the brasen sea that was in the house of the LORD, did the Chaldees break in pieces, and carried the brass of them to
+Babylon.
 
 25:14 And the pots, and the shovels, and the snuffers, and the spoons, and all the vessels of brass wherewith they ministered, took they away.
 
@@ -16442,7 +16549,8 @@ These are the dukes of Edom.
 
 2:9 The sons also of Hezron, that were born unto him; Jerahmeel, and Ram, and Chelubai.
 
-2:10 And Ram begat Amminadab; and Amminadab begat Nahshon, prince of the children of Judah; 2:11 And Nahshon begat Salma, and Salma begat Boaz, 2:12 And Boaz begat Obed, and Obed begat Jesse, 2:13 And Jesse begat his firstborn Eliab, and Abinadab the second, and Shimma the third, 2:14 Nethaneel the fourth, Raddai the fifth, 2:15 Ozem the sixth, David the seventh: 2:16 Whose sisters were Zeruiah, and Abigail. And the sons of Zeruiah; Abishai, and Joab, and Asahel, three.
+2:10 And Ram begat Amminadab; and Amminadab begat Nahshon, prince of the children of Judah; 2:11 And Nahshon begat Salma, and Salma begat Boaz, 2:12 And Boaz begat Obed, and Obed begat Jesse, 2:13 And Jesse begat his firstborn Eliab, and Abinadab the second, and Shimma the third, 2:14 Nethaneel the fourth, Raddai the fifth, 2:15 Ozem the sixth, David the seventh: 2:16 Whose sisters were Zeruiah, and
+Abigail. And the sons of Zeruiah; Abishai, and Joab, and Asahel, three.
 
 2:17 And Abigail bare Amasa: and the father of Amasa was Jether the Ishmeelite.
 
@@ -16474,7 +16582,8 @@ These are the dukes of Edom.
 
 2:31 And the sons of Appaim; Ishi. And the sons of Ishi; Sheshan. And the children of Sheshan; Ahlai.
 
-2:32 And the sons of Jada the brother of Shammai; Jether, and Jonathan: and Jether died without children.
+2:32 And the sons of Jada the brother of Shammai; Jether, and
+Jonathan: and Jether died without children.
 
 2:33 And the sons of Jonathan; Peleth, and Zaza. These were the sons of Jerahmeel.
 
@@ -16508,9 +16617,11 @@ Achsa.
 
 2:52 And Shobal the father of Kirjathjearim had sons; Haroeh, and half of the Manahethites.
 
-2:53 And the families of Kirjathjearim; the Ithrites, and the Puhites, and the Shumathites, and the Mishraites; of them came the Zareathites, and the Eshtaulites, 2:54 The sons of Salma; Bethlehem, and the Netophathites, Ataroth, the house of Joab, and half of the Manahethites, the Zorites.
+2:53 And the families of Kirjathjearim; the Ithrites, and the Puhites, and the Shumathites, and the Mishraites; of them came the Zareathites, and the Eshtaulites, 2:54 The sons of Salma; Bethlehem, and the Netophathites, Ataroth, the house of Joab, and half of the
+Manahethites, the Zorites.
 
-2:55 And the families of the scribes which dwelt at Jabez; the Tirathites, the Shimeathites, and Suchathites. These are the Kenites that came of Hemath, the father of the house of Rechab.
+2:55 And the families of the scribes which dwelt at Jabez; the
+Tirathites, the Shimeathites, and Suchathites. These are the Kenites that came of Hemath, the father of the house of Rechab.
 
 3:1 Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess: 3:2 The third, Absalom the son of Maachah the daughter of Talmai king of Geshur: the fourth, Adonijah the son of Haggith: 3:3 The fifth, Shephatiah of Abital: the sixth, Ithream by Eglah his wife.
 
@@ -16541,7 +16652,8 @@ Hattush, and Igeal, and Bariah, and Neariah, and Shaphat, six.
 
 3:23 And the sons of Neariah; Elioenai, and Hezekiah, and Azrikam, three.
 
-3:24 And the sons of Elioenai were, Hodaiah, and Eliashib, and Pelaiah, and Akkub, and Johanan, and Dalaiah, and Anani, seven.
+3:24 And the sons of Elioenai were, Hodaiah, and Eliashib, and
+Pelaiah, and Akkub, and Johanan, and Dalaiah, and Anani, seven.
 
 4:1 The sons of Judah; Pharez, Hezron, and Carmi, and Hur, and Shobal.
 
@@ -16551,7 +16663,8 @@ Hattush, and Igeal, and Bariah, and Neariah, and Shaphat, six.
 
 4:5 And Ashur the father of Tekoa had two wives, Helah and Naarah.
 
-4:6 And Naarah bare him Ahuzam, and Hepher, and Temeni, and Haahashtari.
+4:6 And Naarah bare him Ahuzam, and Hepher, and Temeni, and
+Haahashtari.
 
 These were the sons of Naarah.
 
@@ -16685,7 +16798,8 @@ Jaanai, and Shaphat in Bashan.
 
 6:32 And they ministered before the dwelling place of the tabernacle of the congregation with singing, until Solomon had built the house of the LORD in Jerusalem: and then they waited on their office according to their order.
 
-6:33 And these are they that waited with their children. Of the sons of the Kohathites: Heman a singer, the son of Joel, the son of Shemuel, 6:34 The son of Elkanah, the son of Jeroham, the son of Eliel, the son of Toah, 6:35 The son of Zuph, the son of Elkanah, the son of Mahath, the son of Amasai, 6:36 The son of Elkanah, the son of Joel, the son of Azariah, the son of Zephaniah, 6:37 The son of Tahath, the son of Assir, the son of Ebiasaph, the son of Korah, 6:38 The son of Izhar, the son of Kohath, the son of Levi, the son of Israel.
+6:33 And these are they that waited with their children. Of the sons of the Kohathites: Heman a singer, the son of Joel, the son of
+Shemuel, 6:34 The son of Elkanah, the son of Jeroham, the son of Eliel, the son of Toah, 6:35 The son of Zuph, the son of Elkanah, the son of Mahath, the son of Amasai, 6:36 The son of Elkanah, the son of Joel, the son of Azariah, the son of Zephaniah, 6:37 The son of Tahath, the son of Assir, the son of Ebiasaph, the son of Korah, 6:38 The son of Izhar, the son of Kohath, the son of Levi, the son of Israel.
 
 6:39 And his brother Asaph, who stood on his right hand, even Asaph the son of Berachiah, the son of Shimea, 6:40 The son of Michael, the son of Baaseiah, the son of Malchiah, 6:41 The son of Ethni, the son of Zerah, the son of Adaiah, 6:42 The son of Ethan, the son of Zimmah, the son of Shimei, 6:43 The son of Jahath, the son of Gershom, the son of Levi.
 
@@ -16704,7 +16818,8 @@ Ethan the son of Kishi, the son of Abdi, the son of Malluch, 6:45 The son of Has
 
 6:56 But the fields of the city, and the villages thereof, they gave to Caleb the son of Jephunneh.
 
-6:57 And to the sons of Aaron they gave the cities of Judah, namely, Hebron, the city of refuge, and Libnah with her suburbs, and Jattir, and Eshtemoa, with their suburbs, 6:58 And Hilen with her suburbs, Debir with her suburbs, 6:59 And Ashan with her suburbs, and Bethshemesh with her suburbs: 6:60 And out of the tribe of Benjamin;
+6:57 And to the sons of Aaron they gave the cities of Judah, namely, Hebron, the city of refuge, and Libnah with her suburbs, and Jattir, and Eshtemoa, with their suburbs, 6:58 And Hilen with her suburbs, Debir with her suburbs, 6:59 And Ashan with her suburbs, and
+Bethshemesh with her suburbs: 6:60 And out of the tribe of Benjamin;
 Geba with her suburbs, and Alemeth with her suburbs, and Anathoth with her suburbs. All their cities throughout their families were thirteen cities.
 
 6:61 And unto the sons of Kohath, which were left of the family of that tribe, were cities given out of the half tribe, namely, out of the half tribe of Manasseh, by lot, ten cities.
@@ -16723,9 +16838,11 @@ Geba with her suburbs, and Alemeth with her suburbs, and Anathoth with her subur
 
 6:71 Unto the sons of Gershom were given out of the family of the half tribe of Manasseh, Golan in Bashan with her suburbs, and Ashtaroth with her suburbs: 6:72 And out of the tribe of Issachar; Kedesh with her suburbs, Daberath with her suburbs, 6:73 And Ramoth with her suburbs, and Anem with her suburbs: 6:74 And out of the tribe of Asher; Mashal with her suburbs, and Abdon with her suburbs, 6:75 And Hukok with her suburbs, and Rehob with her suburbs: 6:76 And out of the tribe of Naphtali; Kedesh in Galilee with her suburbs, and Hammon with her suburbs, and Kirjathaim with her suburbs.
 
-6:77 Unto the rest of the children of Merari were given out of the tribe of Zebulun, Rimmon with her suburbs, Tabor with her suburbs: 6:78 And on the other side Jordan by Jericho, on the east side of Jordan, were given them out of the tribe of Reuben, Bezer in the wilderness with her suburbs, and Jahzah with her suburbs, 6:79 Kedemoth also with her suburbs, and Mephaath with her suburbs: 6:80 And out of the tribe of Gad; Ramoth in Gilead with her suburbs, and Mahanaim with her suburbs, 6:81 And Heshbon with her suburbs, and Jazer with her suburbs.
+6:77 Unto the rest of the children of Merari were given out of the tribe of Zebulun, Rimmon with her suburbs, Tabor with her suburbs: 6:78 And on the other side Jordan by Jericho, on the east side of Jordan, were given them out of the tribe of Reuben, Bezer in the wilderness with her suburbs, and Jahzah with her suburbs, 6:79
+Kedemoth also with her suburbs, and Mephaath with her suburbs: 6:80 And out of the tribe of Gad; Ramoth in Gilead with her suburbs, and Mahanaim with her suburbs, 6:81 And Heshbon with her suburbs, and Jazer with her suburbs.
 
-7:1 Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimrom, four.
+7:1 Now the sons of Issachar were, Tola, and Puah, Jashub, and
+Shimrom, four.
 
 7:2 And the sons of Tola; Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel, heads of their father’s house, to wit, of Tola: they were valiant men of might in their generations; whose number was in the days of David two and twenty thousand and six hundred.
 
@@ -16769,13 +16886,15 @@ Alameth. All these are the sons of Becher.
 
 7:23 And when he went in to his wife, she conceived, and bare a son, and he called his name Beriah, because it went evil with his house.
 
-7:24 (And his daughter was Sherah, who built Bethhoron the nether, and the upper, and Uzzensherah.) 7:25 And Rephah was his son, also Resheph, and Telah his son, and Tahan his son.
+7:24 (And his daughter was Sherah, who built Bethhoron the nether, and the upper, and Uzzensherah.) 7:25 And Rephah was his son, also
+Resheph, and Telah his son, and Tahan his son.
 
 7:26 Laadan his son, Ammihud his son, Elishama his son.
 
 7:27 Non his son, Jehoshuah his son.
 
-7:28 And their possessions and habitations were, Bethel and the towns thereof, and eastward Naaran, and westward Gezer, with the towns thereof; Shechem also and the towns thereof, unto Gaza and the towns thereof: 7:29 And by the borders of the children of Manasseh, Bethshean and her towns, Taanach and her towns, Megiddo and her towns, Dor and her towns. In these dwelt the children of Joseph the son of Israel.
+7:28 And their possessions and habitations were, Bethel and the towns thereof, and eastward Naaran, and westward Gezer, with the towns thereof; Shechem also and the towns thereof, unto Gaza and the towns thereof: 7:29 And by the borders of the children of Manasseh,
+Bethshean and her towns, Taanach and her towns, Megiddo and her towns, Dor and her towns. In these dwelt the children of Joseph the son of Israel.
 
 7:30 The sons of Asher; Imnah, and Isuah, and Ishuai, and Beriah, and Serah their sister.
 
@@ -16831,7 +16950,8 @@ Baal, and Nadab, 8:31 And Gedor, and Ahio, and Zacher.
 
 8:35 And the sons of Micah were, Pithon, and Melech, and Tarea, and Ahaz.
 
-8:36 And Ahaz begat Jehoadah; and Jehoadah begat Alemeth, and Azmaveth, and Zimri; and Zimri begat Moza, 8:37 And Moza begat Binea:
+8:36 And Ahaz begat Jehoadah; and Jehoadah begat Alemeth, and
+Azmaveth, and Zimri; and Zimri begat Moza, 8:37 And Moza begat Binea:
 Rapha was his son, Eleasah his son, Azel his son: 8:38 And Azel had six sons, whose names are these, Azrikam, Bocheru, and Ishmael, and Sheariah, and Obadiah, and Hanan. All these were the sons of Azel.
 
 8:39 And the sons of Eshek his brother were, Ulam his firstborn, Jehush the second, and Eliphelet the third.
@@ -16852,7 +16972,8 @@ Rapha was his son, Eleasah his son, Azel his son: 8:38 And Azel had six sons, wh
 
 9:10 And of the priests; Jedaiah, and Jehoiarib, and Jachin, 9:11 And Azariah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, the ruler of the house of God; 9:12 And Adaiah the son of Jeroham, the son of Pashur, the son of Malchijah, and Maasiai the son of Adiel, the son of Jahzerah, the son of Meshullam, the son of Meshillemith, the son of Immer; 9:13 And their brethren, heads of the house of their fathers, a thousand and seven hundred and threescore; very able men for the work of the service of the house of God.
 
-9:14 And of the Levites; Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, of the sons of Merari; 9:15 And Bakbakkar, Heresh, and Galal, and Mattaniah the son of Micah, the son of Zichri, the son of Asaph; 9:16 And Obadiah the son of Shemaiah, the son of Galal, the son of Jeduthun, and Berechiah the son of Asa, the son of Elkanah, that dwelt in the villages of the Netophathites.
+9:14 And of the Levites; Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, of the sons of Merari; 9:15 And
+Bakbakkar, Heresh, and Galal, and Mattaniah the son of Micah, the son of Zichri, the son of Asaph; 9:16 And Obadiah the son of Shemaiah, the son of Galal, the son of Jeduthun, and Berechiah the son of Asa, the son of Elkanah, that dwelt in the villages of the Netophathites.
 
 9:17 And the porters were, Shallum, and Akkub, and Talmon, and Ahiman, and their brethren: Shallum was the chief; 9:18 Who hitherto waited in the king’s gate eastward: they were porters in the companies of the children of Levi.
 
@@ -16972,7 +17093,8 @@ These things did these three mightiest.
 
 11:21 Of the three, he was more honourable than the two; for he was their captain: howbeit he attained not to the first three.
 
-11:22 Benaiah the son of Jehoiada, the son of a valiant man of Kabzeel, who had done many acts; he slew two lionlike men of Moab: also he went down and slew a lion in a pit in a snowy day.
+11:22 Benaiah the son of Jehoiada, the son of a valiant man of
+Kabzeel, who had done many acts; he slew two lionlike men of Moab: also he went down and slew a lion in a pit in a snowy day.
 
 11:23 And he slew an Egyptian, a man of great stature, five cubits high; and in the Egyptian’s hand was a spear like a weaver’s beam; and he went down to him with a staff, and plucked the spear out of the Egyptian’s hand, and slew him with his own spear.
 
@@ -16980,7 +17102,11 @@ These things did these three mightiest.
 
 11:25 Behold, he was honourable among the thirty, but attained not to the first three: and David set him over his guard.
 
-11:26 Also the valiant men of the armies were, Asahel the brother of Joab, Elhanan the son of Dodo of Bethlehem, 11:27 Shammoth the Harorite, Helez the Pelonite, 11:28 Ira the son of Ikkesh the Tekoite, Abiezer the Antothite, 11:29 Sibbecai the Hushathite, Ilai the Ahohite, 11:30 Maharai the Netophathite, Heled the son of Baanah the Netophathite, 11:31 Ithai the son of Ribai of Gibeah, that pertained to the children of Benjamin, Benaiah the Pirathonite, 11:32 Hurai of the brooks of Gaash, Abiel the Arbathite, 11:33 Azmaveth the Baharumite, Eliahba the Shaalbonite, 11:34 The sons of Hashem the Gizonite, Jonathan the son of Shage the Hararite, 11:35 Ahiam the son of Sacar the Hararite, Eliphal the son of Ur, 11:36 Hepher the Mecherathite, Ahijah the Pelonite, 11:37 Hezro the Carmelite, Naarai the son of Ezbai, 11:38 Joel the brother of Nathan, Mibhar the son of Haggeri, 11:39 Zelek the Ammonite, Naharai the Berothite, the armourbearer of Joab the son of Zeruiah, 11:40 Ira the Ithrite, Gareb the Ithrite, 11:41 Uriah the Hittite, Zabad the son of Ahlai, 11:42 Adina the son of Shiza the Reubenite, a captain of the Reubenites, and thirty with him, 11:43 Hanan the son of Maachah, and Joshaphat the Mithnite, 11:44 Uzzia the Ashterathite, Shama and Jehiel the sons of Hothan the Aroerite, 11:45 Jediael the son of Shimri, and Joha his brother, the Tizite, 11:46 Eliel the Mahavite, and Jeribai, and Joshaviah, the sons of Elnaam, and Ithmah the Moabite, 11:47 Eliel, and Obed, and Jasiel the Mesobaite.
+11:26 Also the valiant men of the armies were, Asahel the brother of Joab, Elhanan the son of Dodo of Bethlehem, 11:27 Shammoth the
+Harorite, Helez the Pelonite, 11:28 Ira the son of Ikkesh the Tekoite, Abiezer the Antothite, 11:29 Sibbecai the Hushathite, Ilai the
+Ahohite, 11:30 Maharai the Netophathite, Heled the son of Baanah the Netophathite, 11:31 Ithai the son of Ribai of Gibeah, that pertained to the children of Benjamin, Benaiah the Pirathonite, 11:32 Hurai of the brooks of Gaash, Abiel the Arbathite, 11:33 Azmaveth the
+Baharumite, Eliahba the Shaalbonite, 11:34 The sons of Hashem the Gizonite, Jonathan the son of Shage the Hararite, 11:35 Ahiam the son of Sacar the Hararite, Eliphal the son of Ur, 11:36 Hepher the
+Mecherathite, Ahijah the Pelonite, 11:37 Hezro the Carmelite, Naarai the son of Ezbai, 11:38 Joel the brother of Nathan, Mibhar the son of Haggeri, 11:39 Zelek the Ammonite, Naharai the Berothite, the armourbearer of Joab the son of Zeruiah, 11:40 Ira the Ithrite, Gareb the Ithrite, 11:41 Uriah the Hittite, Zabad the son of Ahlai, 11:42 Adina the son of Shiza the Reubenite, a captain of the Reubenites, and thirty with him, 11:43 Hanan the son of Maachah, and Joshaphat the Mithnite, 11:44 Uzzia the Ashterathite, Shama and Jehiel the sons of Hothan the Aroerite, 11:45 Jediael the son of Shimri, and Joha his brother, the Tizite, 11:46 Eliel the Mahavite, and Jeribai, and Joshaviah, the sons of Elnaam, and Ithmah the Moabite, 11:47 Eliel, and Obed, and Jasiel the Mesobaite.
 
 12:1 Now these are they that came to David to Ziklag, while he yet kept himself close because of Saul the son of Kish: and they were among the mighty men, helpers of the war.
 
@@ -16988,7 +17114,8 @@ These things did these three mightiest.
 
 12:3 The chief was Ahiezer, then Joash, the sons of Shemaah the Gibeathite; and Jeziel, and Pelet, the sons of Azmaveth; and Berachah, and Jehu the Antothite.
 
-12:4 And Ismaiah the Gibeonite, a mighty man among the thirty, and over the thirty; and Jeremiah, and Jahaziel, and Johanan, and Josabad the Gederathite, 12:5 Eluzai, and Jerimoth, and Bealiah, and Shemariah, and Shephatiah the Haruphite, 12:6 Elkanah, and Jesiah, and Azareel, and Joezer, and Jashobeam, the Korhites, 12:7 And Joelah, and Zebadiah, the sons of Jeroham of Gedor.
+12:4 And Ismaiah the Gibeonite, a mighty man among the thirty, and over the thirty; and Jeremiah, and Jahaziel, and Johanan, and Josabad the Gederathite, 12:5 Eluzai, and Jerimoth, and Bealiah, and
+Shemariah, and Shephatiah the Haruphite, 12:6 Elkanah, and Jesiah, and Azareel, and Joezer, and Jashobeam, the Korhites, 12:7 And Joelah, and Zebadiah, the sons of Jeroham of Gedor.
 
 12:8 And of the Gadites there separated themselves unto David into the hold to the wilderness men of might, and men of war fit for the battle, that could handle shield and buckler, whose faces were like the faces of lions, and were as swift as the roes upon the mountains; 12:9 Ezer the first, Obadiah the second, Eliab the third, 12:10 Mishmannah the fourth, Jeremiah the fifth, 12:11 Attai the sixth, Eliel the seventh, 12:12 Johanan the eighth, Elzabad the ninth, 12:13 Jeremiah the tenth, Machbanai the eleventh.
 
@@ -17054,9 +17181,11 @@ Zilthai, captains of the thousands that were of Manasseh.
 
 13:4 And all the congregation said that they would do so: for the thing was right in the eyes of all the people.
 
-13:5 So David gathered all Israel together, from Shihor of Egypt even unto the entering of Hemath, to bring the ark of God from Kirjathjearim.
+13:5 So David gathered all Israel together, from Shihor of Egypt even unto the entering of Hemath, to bring the ark of God from
+Kirjathjearim.
 
-13:6 And David went up, and all Israel, to Baalah, that is, to Kirjathjearim, which belonged to Judah, to bring up thence the ark of God the LORD, that dwelleth between the cherubims, whose name is called on it.
+13:6 And David went up, and all Israel, to Baalah, that is, to
+Kirjathjearim, which belonged to Judah, to bring up thence the ark of God the LORD, that dwelleth between the cherubims, whose name is called on it.
 
 13:7 And they carried the ark of God in a new cart out of the house of Abinadab: and Uzza and Ahio drave the cart.
 
@@ -17080,7 +17209,8 @@ Israel.
 
 14:3 And David took more wives at Jerusalem: and David begat more sons and daughters.
 
-14:4 Now these are the names of his children which he had in Jerusalem; Shammua, and Shobab, Nathan, and Solomon, 14:5 And Ibhar, and Elishua, and Elpalet, 14:6 And Nogah, and Nepheg, and Japhia, 14:7 And Elishama, and Beeliada, and Eliphalet.
+14:4 Now these are the names of his children which he had in
+Jerusalem; Shammua, and Shobab, Nathan, and Solomon, 14:5 And Ibhar, and Elishua, and Elpalet, 14:6 And Nogah, and Nepheg, and Japhia, 14:7 And Elishama, and Beeliada, and Eliphalet.
 
 14:8 And when the Philistines heard that David was anointed king over all Israel, all the Philistines went up to seek David. And David heard of it, and went out against them.
 
@@ -17110,7 +17240,8 @@ Israel.
 
 15:4 And David assembled the children of Aaron, and the Levites: 15:5 Of the sons of Kohath; Uriel the chief, and his brethren an hundred and twenty: 15:6 Of the sons of Merari; Asaiah the chief, and his brethren two hundred and twenty: 15:7 Of the sons of Gershom; Joel the chief and his brethren an hundred and thirty: 15:8 Of the sons of Elizaphan; Shemaiah the chief, and his brethren two hundred: 15:9 Of the sons of Hebron; Eliel the chief, and his brethren fourscore: 15:10 Of the sons of Uzziel; Amminadab the chief, and his brethren an hundred and twelve.
 
-15:11 And David called for Zadok and Abiathar the priests, and for the Levites, for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and Amminadab, 15:12 And said unto them, Ye are the chief of the fathers of the Levites: sanctify yourselves, both ye and your brethren, that ye may bring up the ark of the LORD God of Israel unto the place that I have prepared for it.
+15:11 And David called for Zadok and Abiathar the priests, and for the Levites, for Uriel, Asaiah, and Joel, Shemaiah, and Eliel, and
+Amminadab, 15:12 And said unto them, Ye are the chief of the fathers of the Levites: sanctify yourselves, both ye and your brethren, that ye may bring up the ark of the LORD God of Israel unto the place that I have prepared for it.
 
 15:13 For because ye did it not at the first, the LORD our God made a breach upon us, for that we sought him not after the due order.
 
@@ -17122,7 +17253,9 @@ Israel.
 
 15:17 So the Levites appointed Heman the son of Joel; and of his brethren, Asaph the son of Berechiah; and of the sons of Merari their brethren, Ethan the son of Kushaiah; 15:18 And with them their brethren of the second degree, Zechariah, Ben, and Jaaziel, and Shemiramoth, and Jehiel, and Unni, Eliab, and Benaiah, and Maaseiah, and Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, the porters.
 
-15:19 So the singers, Heman, Asaph, and Ethan, were appointed to sound with cymbals of brass; 15:20 And Zechariah, and Aziel, and Shemiramoth, and Jehiel, and Unni, and Eliab, and Maaseiah, and Benaiah, with psalteries on Alamoth; 15:21 And Mattithiah, and Elipheleh, and Mikneiah, and Obededom, and Jeiel, and Azaziah, with harps on the Sheminith to excel.
+15:19 So the singers, Heman, Asaph, and Ethan, were appointed to sound with cymbals of brass; 15:20 And Zechariah, and Aziel, and
+Shemiramoth, and Jehiel, and Unni, and Eliab, and Maaseiah, and Benaiah, with psalteries on Alamoth; 15:21 And Mattithiah, and
+Elipheleh, and Mikneiah, and Obededom, and Jeiel, and Azaziah, with harps on the Sheminith to excel.
 
 15:22 And Chenaniah, chief of the Levites, was for song: he instructed about the song, because he was skilful.
 
@@ -17274,7 +17407,8 @@ Furthermore I tell thee that the LORD will build thee an house.
 19:5 Then there went certain, and told David how the men were served.
 And he sent to meet them: for the men were greatly ashamed. And the king said, Tarry at Jericho until your beards be grown, and then return.
 
-19:6 And when the children of Ammon saw that they had made themselves odious to David, Hanun and the children of Ammon sent a thousand talents of silver to hire them chariots and horsemen out of Mesopotamia, and out of Syriamaachah, and out of Zobah.
+19:6 And when the children of Ammon saw that they had made themselves odious to David, Hanun and the children of Ammon sent a thousand talents of silver to hire them chariots and horsemen out of
+Mesopotamia, and out of Syriamaachah, and out of Zobah.
 
 19:7 So they hired thirty and two thousand chariots, and the king of Maachah and his people; who came and pitched before Medeba. And the children of Ammon gathered themselves together from their cities, and came to battle.
 
@@ -17573,7 +17707,8 @@ Nethaneel the fifth.
 
 26:31 Among the Hebronites was Jerijah the chief, even among the Hebronites, according to the generations of his fathers. In the fortieth year of the reign of David they were sought for, and there were found among them mighty men of valour at Jazer of Gilead.
 
-26:32 And his brethren, men of valour, were two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.
+26:32 And his brethren, men of valour, were two thousand and seven hundred chief fathers, whom king David made rulers over the
+Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.
 
 27:1 Now the children of Israel after their number, to wit, the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course were twenty and four thousand.
 
@@ -17593,19 +17728,26 @@ Nethaneel the fifth.
 
 27:9 The sixth captain for the sixth month was Ira the son of Ikkesh the Tekoite: and in his course were twenty and four thousand.
 
-27:10 The seventh captain for the seventh month was Helez the Pelonite, of the children of Ephraim: and in his course were twenty and four thousand.
+27:10 The seventh captain for the seventh month was Helez the
+Pelonite, of the children of Ephraim: and in his course were twenty and four thousand.
 
-27:11 The eighth captain for the eighth month was Sibbecai the Hushathite, of the Zarhites: and in his course were twenty and four thousand.
+27:11 The eighth captain for the eighth month was Sibbecai the
+Hushathite, of the Zarhites: and in his course were twenty and four thousand.
 
-27:12 The ninth captain for the ninth month was Abiezer the Anetothite, of the Benjamites: and in his course were twenty and four thousand.
+27:12 The ninth captain for the ninth month was Abiezer the
+Anetothite, of the Benjamites: and in his course were twenty and four thousand.
 
-27:13 The tenth captain for the tenth month was Maharai the Netophathite, of the Zarhites: and in his course were twenty and four thousand.
+27:13 The tenth captain for the tenth month was Maharai the
+Netophathite, of the Zarhites: and in his course were twenty and four thousand.
 
 27:14 The eleventh captain for the eleventh month was Benaiah the Pirathonite, of the children of Ephraim: and in his course were twenty and four thousand.
 
-27:15 The twelfth captain for the twelfth month was Heldai the Netophathite, of Othniel: and in his course were twenty and four thousand.
+27:15 The twelfth captain for the twelfth month was Heldai the
+Netophathite, of Othniel: and in his course were twenty and four thousand.
 
-27:16 Furthermore over the tribes of Israel: the ruler of the Reubenites was Eliezer the son of Zichri: of the Simeonites, Shephatiah the son of Maachah: 27:17 Of the Levites, Hashabiah the son of Kemuel: of the Aaronites, Zadok: 27:18 Of Judah, Elihu, one of the brethren of David: of Issachar, Omri the son of Michael: 27:19 Of Zebulun, Ishmaiah the son of Obadiah: of Naphtali, Jerimoth the son of Azriel: 27:20 Of the children of Ephraim, Hoshea the son of Azaziah: of the half tribe of Manasseh, Joel the son of Pedaiah: 27:21 Of the half tribe of Manasseh in Gilead, Iddo the son of Zechariah: of Benjamin, Jaasiel the son of Abner: 27:22 Of Dan, Azareel the son of Jeroham. These were the princes of the tribes of Israel.
+27:16 Furthermore over the tribes of Israel: the ruler of the
+Reubenites was Eliezer the son of Zichri: of the Simeonites,
+Shephatiah the son of Maachah: 27:17 Of the Levites, Hashabiah the son of Kemuel: of the Aaronites, Zadok: 27:18 Of Judah, Elihu, one of the brethren of David: of Issachar, Omri the son of Michael: 27:19 Of Zebulun, Ishmaiah the son of Obadiah: of Naphtali, Jerimoth the son of Azriel: 27:20 Of the children of Ephraim, Hoshea the son of Azaziah: of the half tribe of Manasseh, Joel the son of Pedaiah: 27:21 Of the half tribe of Manasseh in Gilead, Iddo the son of Zechariah: of Benjamin, Jaasiel the son of Abner: 27:22 Of Dan, Azareel the son of Jeroham. These were the princes of the tribes of Israel.
 
 27:23 But David took not the number of them from twenty years old and under: because the LORD had said he would increase Israel like to the stars of the heavens.
 
@@ -17651,7 +17793,8 @@ Nethaneel the fifth.
 
 29:4 Even three thousand talents of gold, of the gold of Ophir, and seven thousand talents of refined silver, to overlay the walls of the houses withal: 29:5 The gold for things of gold, and the silver for things of silver, and for all manner of work to be made by the hands of artificers. And who then is willing to consecrate his service this day unto the LORD? 29:6 Then the chief of the fathers and princes of the tribes of Israel and the captains of thousands and of hundreds, with the rulers of the king’s work, offered willingly, 29:7 And gave for the service of the house of God of gold five thousand talents and ten thousand drams, and of silver ten thousand talents, and of brass eighteen thousand talents, and one hundred thousand talents of iron.
 
-29:8 And they with whom precious stones were found gave them to the treasure of the house of the LORD, by the hand of Jehiel the Gershonite.
+29:8 And they with whom precious stones were found gave them to the treasure of the house of the LORD, by the hand of Jehiel the
+Gershonite.
 
 29:9 Then the people rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD: and David the king also rejoiced with great joy.
 
@@ -18033,7 +18176,8 @@ There was not the like made in any kingdom.
 
 10:17 But as for the children of Israel that dwelt in the cities of Judah, Rehoboam reigned over them.
 
-10:18 Then king Rehoboam sent Hadoram that was over the tribute; and the children of Israel stoned him with stones, that he died. But king Rehoboam made speed to get him up to his chariot, to flee to Jerusalem.
+10:18 Then king Rehoboam sent Hadoram that was over the tribute; and the children of Israel stoned him with stones, that he died. But king Rehoboam made speed to get him up to his chariot, to flee to
+Jerusalem.
 
 10:19 And Israel rebelled against the house of David unto this day.
 
@@ -18067,7 +18211,8 @@ There was not the like made in any kingdom.
 
 12:1 And it came to pass, when Rehoboam had established the kingdom, and had strengthened himself, he forsook the law of the LORD, and all Israel with him.
 
-12:2 And it came to pass, that in the fifth year of king Rehoboam Shishak king of Egypt came up against Jerusalem, because they had transgressed against the LORD, 12:3 With twelve hundred chariots, and threescore thousand horsemen: and the people were without number that came with him out of Egypt; the Lubims, the Sukkiims, and the Ethiopians.
+12:2 And it came to pass, that in the fifth year of king Rehoboam Shishak king of Egypt came up against Jerusalem, because they had transgressed against the LORD, 12:3 With twelve hundred chariots, and threescore thousand horsemen: and the people were without number that came with him out of Egypt; the Lubims, the Sukkiims, and the
+Ethiopians.
 
 12:4 And he took the fenced cities which pertained to Judah, and came to Jerusalem.
 
@@ -18237,7 +18382,8 @@ Abijah and Jeroboam.
 
 17:9 And they taught in Judah, and had the book of the law of the LORD with them, and went about throughout all the cities of Judah, and taught the people.
 
-17:10 And the fear of the LORD fell upon all the kingdoms of the lands that were round about Judah, so that they made no war against Jehoshaphat.
+17:10 And the fear of the LORD fell upon all the kingdoms of the lands that were round about Judah, so that they made no war against
+Jehoshaphat.
 
 17:11 Also some of the Philistines brought Jehoshaphat presents, and tribute silver; and the Arabians brought him flocks, seven thousand and seven hundred rams, and seven thousand and seven hundred he goats.
 
@@ -18275,7 +18421,8 @@ Abijah and Jeroboam.
 
 18:10 And Zedekiah the son of Chenaanah had made him horns of iron, and said, Thus saith the LORD, With these thou shalt push Syria until they be consumed.
 
-18:11 And all the prophets prophesied so, saying, Go up to Ramothgilead, and prosper: for the LORD shall deliver it into the hand of the king.
+18:11 And all the prophets prophesied so, saying, Go up to
+Ramothgilead, and prosper: for the LORD shall deliver it into the hand of the king.
 
 18:12 And the messenger that went to call Micaiah spake to him, saying, Behold, the words of the prophets declare good to the king with one assent; let thy word therefore, I pray thee, be like one of theirs, and speak thou good.
 
@@ -18439,7 +18586,8 @@ Howbeit they buried him in the city of David, but not in the sepulchres of the k
 
 22:4 Wherefore he did evil in the sight of the LORD like the house of Ahab: for they were his counsellors after the death of his father to his destruction.
 
-22:5 He walked also after their counsel, and went with Jehoram the son of Ahab king of Israel to war against Hazael king of Syria at Ramothgilead: and the Syrians smote Joram.
+22:5 He walked also after their counsel, and went with Jehoram the son of Ahab king of Israel to war against Hazael king of Syria at
+Ramothgilead: and the Syrians smote Joram.
 
 22:6 And he returned to be healed in Jezreel because of the wounds which were given him at Ramah, when he fought with Hazael king of Syria. And Azariah the son of Jehoram king of Judah went down to see Jehoram the son of Ahab at Jezreel, because he was sick.
 
@@ -18469,7 +18617,8 @@ Howbeit they buried him in the city of David, but not in the sepulchres of the k
 
 23:8 So the Levites and all Judah did according to all things that Jehoiada the priest had commanded, and took every man his men that were to come in on the sabbath, with them that were to go out on the sabbath: for Jehoiada the priest dismissed not the courses.
 
-23:9 Moreover Jehoiada the priest delivered to the captains of hundreds spears, and bucklers, and shields, that had been king David’s, which were in the house of God.
+23:9 Moreover Jehoiada the priest delivered to the captains of hundreds spears, and bucklers, and shields, that had been king
+David’s, which were in the house of God.
 
 23:10 And he set all the people, every man having his weapon in his hand, from the right side of the temple to the left side of the temple, along by the altar and the temple, by the king round about.
 
@@ -18494,7 +18643,8 @@ Then Athaliah rent her clothes, and said, Treason, Treason.
 
 23:21 And all the people of the land rejoiced: and the city was quiet, after that they had slain Athaliah with the sword.
 
-24:1 Joash was seven years old when he began to reign, and he reigned forty years in Jerusalem. His mother’s name also was Zibiah of Beersheba.
+24:1 Joash was seven years old when he began to reign, and he reigned forty years in Jerusalem. His mother’s name also was Zibiah of
+Beersheba.
 
 24:2 And Joash did that which was right in the sight of the LORD all the days of Jehoiada the priest.
 
@@ -18518,7 +18668,8 @@ Then Athaliah rent her clothes, and said, Treason, Treason.
 
 24:13 So the workmen wrought, and the work was perfected by them, and they set the house of God in his state, and strengthened it.
 
-24:14 And when they had finished it, they brought the rest of the money before the king and Jehoiada, whereof were made vessels for the house of the LORD, even vessels to minister, and to offer withal, and spoons, and vessels of gold and silver. And they offered burnt offerings in the house of the LORD continually all the days of Jehoiada.
+24:14 And when they had finished it, they brought the rest of the money before the king and Jehoiada, whereof were made vessels for the house of the LORD, even vessels to minister, and to offer withal, and spoons, and vessels of gold and silver. And they offered burnt offerings in the house of the LORD continually all the days of
+Jehoiada.
 
 24:15 But Jehoiada waxed old, and was full of days when he died; an hundred and thirty years old was he when he died.
 
@@ -18810,7 +18961,8 @@ So the service of the house of the LORD was set in order.
 
 30:17 For there were many in the congregation that were not sanctified: therefore the Levites had the charge of the killing of the passovers for every one that was not clean, to sanctify them unto the LORD.
 
-30:18 For a multitude of the people, even many of Ephraim, and Manasseh, Issachar, and Zebulun, had not cleansed themselves, yet did they eat the passover otherwise than it was written. But Hezekiah prayed for them, saying, The good LORD pardon every one 30:19 That prepareth his heart to seek God, the LORD God of his fathers, though he be not cleansed according to the purification of the sanctuary.
+30:18 For a multitude of the people, even many of Ephraim, and
+Manasseh, Issachar, and Zebulun, had not cleansed themselves, yet did they eat the passover otherwise than it was written. But Hezekiah prayed for them, saying, The good LORD pardon every one 30:19 That prepareth his heart to seek God, the LORD God of his fathers, though he be not cleansed according to the purification of the sanctuary.
 
 30:20 And the LORD hearkened to Hezekiah, and healed the people.
 
@@ -19034,7 +19186,8 @@ Then Manasseh knew that the LORD he was God.
 
 35:17 And the children of Israel that were present kept the passover at that time, and the feast of unleavened bread seven days.
 
-35:18 And there was no passover like to that kept in Israel from the days of Samuel the prophet; neither did all the kings of Israel keep such a passover as Josiah kept, and the priests, and the Levites, and all Judah and Israel that were present, and the inhabitants of Jerusalem.
+35:18 And there was no passover like to that kept in Israel from the days of Samuel the prophet; neither did all the kings of Israel keep such a passover as Josiah kept, and the priests, and the Levites, and all Judah and Israel that were present, and the inhabitants of
+Jerusalem.
 
 35:19 In the eighteenth year of the reign of Josiah was this passover kept.
 
@@ -19191,7 +19344,8 @@ Ezra
 
 2:42 The children of the porters: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai, in all an hundred thirty and nine.
 
-2:43 The Nethinims: the children of Ziha, the children of Hasupha, the children of Tabbaoth, 2:44 The children of Keros, the children of Siaha, the children of Padon, 2:45 The children of Lebanah, the children of Hagabah, the children of Akkub, 2:46 The children of Hagab, the children of Shalmai, the children of Hanan, 2:47 The children of Giddel, the children of Gahar, the children of Reaiah, 2:48 The children of Rezin, the children of Nekoda, the children of Gazzam, 2:49 The children of Uzza, the children of Paseah, the children of Besai, 2:50 The children of Asnah, the children of Mehunim, the children of Nephusim, 2:51 The children of Bakbuk, the children of Hakupha, the children of Harhur, 2:52 The children of Bazluth, the children of Mehida, the children of Harsha, 2:53 The children of Barkos, the children of Sisera, the children of Thamah, 2:54 The children of Neziah, the children of Hatipha.
+2:43 The Nethinims: the children of Ziha, the children of Hasupha, the children of Tabbaoth, 2:44 The children of Keros, the children of Siaha, the children of Padon, 2:45 The children of Lebanah, the children of Hagabah, the children of Akkub, 2:46 The children of Hagab, the children of Shalmai, the children of Hanan, 2:47 The children of Giddel, the children of Gahar, the children of Reaiah, 2:48 The children of Rezin, the children of Nekoda, the children of Gazzam, 2:49 The children of Uzza, the children of Paseah, the children of Besai, 2:50 The children of Asnah, the children of
+Mehunim, the children of Nephusim, 2:51 The children of Bakbuk, the children of Hakupha, the children of Harhur, 2:52 The children of Bazluth, the children of Mehida, the children of Harsha, 2:53 The children of Barkos, the children of Sisera, the children of Thamah, 2:54 The children of Neziah, the children of Hatipha.
 
 2:55 The children of Solomon’s servants: the children of Sotai, the children of Sophereth, the children of Peruda, 2:56 The children of Jaalah, the children of Darkon, the children of Giddel, 2:57 The children of Shephatiah, the children of Hattil, the children of Pochereth of Zebaim, the children of Ami.
 
@@ -19235,7 +19389,8 @@ And all the people shouted with a great shout, when they praised the LORD, becau
 
 3:12 But many of the priests and Levites and chief of the fathers, who were ancient men, that had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice; and many shouted aloud for joy: 3:13 So that the people could not discern the noise of the shout of joy from the noise of the weeping of the people: for the people shouted with a loud shout, and the noise was heard afar off.
 
-4:1 Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the LORD God of Israel; 4:2 Then they came to Zerubbabel, and to the chief of the fathers, and said unto them, Let us build with you: for we seek your God, as ye do; and we do sacrifice unto him since the days of Esarhaddon king of Assur, which brought us up hither.
+4:1 Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the LORD God of Israel; 4:2 Then they came to Zerubbabel, and to the chief of the fathers, and said unto them, Let us build with you: for we seek your God, as ye do; and we do sacrifice unto him since the days of
+Esarhaddon king of Assur, which brought us up hither.
 
 4:3 But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the LORD God of Israel, as king Cyrus the king of Persia hath commanded us.
 
@@ -19389,7 +19544,8 @@ And I was strengthened as the hand of the LORD my God was upon me, and I gathere
 
 8:12 And of the sons of Azgad; Johanan the son of Hakkatan, and with him an hundred and ten males.
 
-8:13 And of the last sons of Adonikam, whose names are these, Eliphelet, Jeiel, and Shemaiah, and with them threescore males.
+8:13 And of the last sons of Adonikam, whose names are these,
+Eliphelet, Jeiel, and Shemaiah, and with them threescore males.
 
 8:14 Of the sons also of Bigvai; Uthai, and Zabbud, and with them seventy males.
 
@@ -19428,7 +19584,8 @@ Elnathan, men of understanding.
 
 8:36 And they delivered the king’s commissions unto the king’s lieutenants, and to the governors on this side the river: and they furthered the people, and the house of God.
 
-9:1 Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
+9:1 Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the
+Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
 
 9:2 For they have taken of their daughters for themselves, and for their sons: so that the holy seed have mingled themselves with the people of those lands: yea, the hand of the princes and rulers hath been chief in this trespass.
 
@@ -19490,7 +19647,8 @@ Elnathan, men of understanding.
 
 10:21 And of the sons of Harim; Maaseiah, and Elijah, and Shemaiah, and Jehiel, and Uzziah.
 
-10:22 And of the sons of Pashur; Elioenai, Maaseiah, Ishmael, Nethaneel, Jozabad, and Elasah.
+10:22 And of the sons of Pashur; Elioenai, Maaseiah, Ishmael,
+Nethaneel, Jozabad, and Elasah.
 
 10:23 Also of the Levites; Jozabad, and Shimei, and Kelaiah, (the same is Kelita,) Pethahiah, Judah, and Eliezer.
 
@@ -19547,13 +19705,15 @@ Then I was very sore afraid, 2:3 And said unto the king, Let the king live for e
 
 2:9 Then I came to the governors beyond the river, and gave them the king’s letters. Now the king had sent captains of the army and horsemen with me.
 
-2:10 When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
+2:10 When Sanballat the Horonite, and Tobiah the servant, the
+Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
 2:11 So I came to Jerusalem, and was there three days.
 
 2:12 And I arose in the night, I and some few men with me; neither told I any man what my God had put in my heart to do at Jerusalem: neither was there any beast with me, save the beast that I rode upon.
 
-2:13 And I went out by night by the gate of the valley, even before the dragon well, and to the dung port, and viewed the walls of Jerusalem, which were broken down, and the gates thereof were consumed with fire.
+2:13 And I went out by night by the gate of the valley, even before the dragon well, and to the dung port, and viewed the walls of
+Jerusalem, which were broken down, and the gates thereof were consumed with fire.
 
 2:14 Then I went on to the gate of the fountain, and to the king’s pool: but there was no place for the beast that was under me to pass.
 
@@ -19597,7 +19757,8 @@ Next unto him also repaired Hananiah the son of one of the apothecaries, and the
 
 3:14 But the dung gate repaired Malchiah the son of Rechab, the ruler of part of Bethhaccerem; he built it, and set up the doors thereof, the locks thereof, and the bars thereof.
 
-3:15 But the gate of the fountain repaired Shallun the son of Colhozeh, the ruler of part of Mizpah; he built it, and covered it, and set up the doors thereof, the locks thereof, and the bars thereof, and the wall of the pool of Siloah by the king’s garden, and unto the stairs that go down from the city of David.
+3:15 But the gate of the fountain repaired Shallun the son of
+Colhozeh, the ruler of part of Mizpah; he built it, and covered it, and set up the doors thereof, the locks thereof, and the bars thereof, and the wall of the pool of Siloah by the king’s garden, and unto the stairs that go down from the city of David.
 
 3:16 After him repaired Nehemiah the son of Azbuk, the ruler of the half part of Bethzur, unto the place over against the sepulchres of David, and to the pool that was made, and unto the house of the mighty.
 
@@ -19720,7 +19881,8 @@ And I set a great assembly against them.
 
 6:5 Then sent Sanballat his servant unto me in like manner the fifth time with an open letter in his hand; 6:6 Wherein was written, It is reported among the heathen, and Gashmu saith it, that thou and the Jews think to rebel: for which cause thou buildest the wall, that thou mayest be their king, according to these words.
 
-6:7 And thou hast also appointed prophets to preach of thee at Jerusalem, saying, There is a king in Judah: and now shall it be reported to the king according to these words. Come now therefore, and let us take counsel together.
+6:7 And thou hast also appointed prophets to preach of thee at
+Jerusalem, saying, There is a king in Judah: and now shall it be reported to the king according to these words. Come now therefore, and let us take counsel together.
 
 6:8 Then I sent unto him, saying, There are no such things done as thou sayest, but thou feignest them out of thine own heart.
 
@@ -19748,12 +19910,14 @@ And I set a great assembly against them.
 
 7:1 Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed, 7:2 That I gave my brother Hanani, and Hananiah the ruler of the palace, charge over Jerusalem: for he was a faithful man, and feared God above many.
 
-7:3 And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar them: and appoint watches of the inhabitants of Jerusalem, every one in his watch, and every one to be over against his house.
+7:3 And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar them: and appoint watches of the inhabitants of
+Jerusalem, every one in his watch, and every one to be over against his house.
 
 7:4 Now the city was large and great: but the people were few therein, and the houses were not builded.
 
 7:5 And my God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy.
-And I found a register of the genealogy of them which came up at the first, and found written therein, 7:6 These are the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city; 7:7 Who came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. The number, I say, of the men of the people of Israel was this; 7:8 The children of Parosh, two thousand an hundred seventy and two.
+And I found a register of the genealogy of them which came up at the first, and found written therein, 7:6 These are the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city; 7:7 Who came with Zerubbabel, Jeshua, Nehemiah, Azariah,
+Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. The number, I say, of the men of the people of Israel was this; 7:8 The children of Parosh, two thousand an hundred seventy and two.
 
 7:9 The children of Shephatiah, three hundred seventy and two.
 
@@ -19839,7 +20003,8 @@ And I found a register of the genealogy of them which came up at the first, and 
 
 7:62 The children of Delaiah, the children of Tobiah, the children of Nekoda, six hundred forty and two.
 
-7:63 And of the priests: the children of Habaiah, the children of Koz, the children of Barzillai, which took one of the daughters of Barzillai the Gileadite to wife, and was called after their name.
+7:63 And of the priests: the children of Habaiah, the children of Koz, the children of Barzillai, which took one of the daughters of
+Barzillai the Gileadite to wife, and was called after their name.
 
 7:64 These sought their register among those that were reckoned by genealogy, but it was not found: therefore were they, as polluted, put from the priesthood.
 
@@ -19898,11 +20063,13 @@ For all the people wept, when they heard the words of the law.
 
 9:4 Then stood up upon the stairs, of the Levites, Jeshua, and Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani, and cried with a loud voice unto the LORD their God.
 
-9:5 Then the Levites, Jeshua, and Kadmiel, Bani, Hashabniah, Sherebiah, Hodijah, Shebaniah, and Pethahiah, said, Stand up and bless the LORD your God for ever and ever: and blessed be thy glorious name, which is exalted above all blessing and praise.
+9:5 Then the Levites, Jeshua, and Kadmiel, Bani, Hashabniah,
+Sherebiah, Hodijah, Shebaniah, and Pethahiah, said, Stand up and bless the LORD your God for ever and ever: and blessed be thy glorious name, which is exalted above all blessing and praise.
 
 9:6 Thou, even thou, art LORD alone; thou hast made heaven, the heaven of heavens, with all their host, the earth, and all things that are therein, the seas, and all that is therein, and thou preservest them all; and the host of heaven worshippeth thee.
 
-9:7 Thou art the LORD the God, who didst choose Abram, and broughtest him forth out of Ur of the Chaldees, and gavest him the name of Abraham; 9:8 And foundest his heart faithful before thee, and madest a covenant with him to give the land of the Canaanites, the Hittites, the Amorites, and the Perizzites, and the Jebusites, and the Girgashites, to give it, I say, to his seed, and hast performed thy words; for thou art righteous: 9:9 And didst see the affliction of our fathers in Egypt, and heardest their cry by the Red sea; 9:10 And shewedst signs and wonders upon Pharaoh, and on all his servants, and on all the people of his land: for thou knewest that they dealt proudly against them. So didst thou get thee a name, as it is this day.
+9:7 Thou art the LORD the God, who didst choose Abram, and broughtest him forth out of Ur of the Chaldees, and gavest him the name of Abraham; 9:8 And foundest his heart faithful before thee, and madest a covenant with him to give the land of the Canaanites, the Hittites, the Amorites, and the Perizzites, and the Jebusites, and the
+Girgashites, to give it, I say, to his seed, and hast performed thy words; for thou art righteous: 9:9 And didst see the affliction of our fathers in Egypt, and heardest their cry by the Red sea; 9:10 And shewedst signs and wonders upon Pharaoh, and on all his servants, and on all the people of his land: for thou knewest that they dealt proudly against them. So didst thou get thee a name, as it is this day.
 
 9:11 And thou didst divide the sea before them, so that they went through the midst of the sea on the dry land; and their persecutors thou threwest into the deeps, as a stone into the mighty waters.
 
@@ -19948,7 +20115,8 @@ For all the people wept, when they heard the words of the law.
 
 10:1 Now those that sealed were, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah, 10:2 Seraiah, Azariah, Jeremiah, 10:3 Pashur, Amariah, Malchijah, 10:4 Hattush, Shebaniah, Malluch, 10:5 Harim, Meremoth, Obadiah, 10:6 Daniel, Ginnethon, Baruch, 10:7 Meshullam, Abijah, Mijamin, 10:8 Maaziah, Bilgai, Shemaiah: these were the priests.
 
-10:9 And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel; 10:10 And their brethren, Shebaniah, Hodijah, Kelita, Pelaiah, Hanan, 10:11 Micha, Rehob, Hashabiah, 10:12 Zaccur, Sherebiah, Shebaniah, 10:13 Hodijah, Bani, Beninu.
+10:9 And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel; 10:10 And their brethren, Shebaniah,
+Hodijah, Kelita, Pelaiah, Hanan, 10:11 Micha, Rehob, Hashabiah, 10:12 Zaccur, Sherebiah, Shebaniah, 10:13 Hodijah, Bani, Beninu.
 
 10:14 The chief of the people; Parosh, Pahathmoab, Elam, Zatthu, Bani, 10:15 Bunni, Azgad, Bebai, 10:16 Adonijah, Bigvai, Adin, 10:17 Ater, Hizkijah, Azzur, 10:18 Hodijah, Hashum, Bezai, 10:19 Hariph, Anathoth, Nebai, 10:20 Magpiash, Meshullam, Hezir, 10:21 Meshezabeel, Zadok, Jaddua, 10:22 Pelatiah, Hanan, Anaiah, 10:23 Hoshea, Hananiah, Hashub, 10:24 Hallohesh, Pileha, Shobek, 10:25 Rehum, Hashabnah, Maaseiah, 10:26 And Ahijah, Hanan, Anan, 10:27 Malluch, Harim, Baanah.
 
@@ -19966,9 +20134,11 @@ For all the people wept, when they heard the words of the law.
 
 11:2 And the people blessed all the men, that willingly offered themselves to dwell at Jerusalem.
 
-11:3 Now these are the chief of the province that dwelt in Jerusalem: but in the cities of Judah dwelt every one in his possession in their cities, to wit, Israel, the priests, and the Levites, and the Nethinims, and the children of Solomon’s servants.
+11:3 Now these are the chief of the province that dwelt in Jerusalem: but in the cities of Judah dwelt every one in his possession in their cities, to wit, Israel, the priests, and the Levites, and the
+Nethinims, and the children of Solomon’s servants.
 
-11:4 And at Jerusalem dwelt certain of the children of Judah, and of the children of Benjamin. Of the children of Judah; Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of Shephatiah, the son of Mahalaleel, of the children of Perez; 11:5 And Maaseiah the son of Baruch, the son of Colhozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of Shiloni.
+11:4 And at Jerusalem dwelt certain of the children of Judah, and of the children of Benjamin. Of the children of Judah; Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of
+Shephatiah, the son of Mahalaleel, of the children of Perez; 11:5 And Maaseiah the son of Baruch, the son of Colhozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of Shiloni.
 
 11:6 All the sons of Perez that dwelt at Jerusalem were four hundred threescore and eight valiant men.
 
@@ -19984,7 +20154,8 @@ For all the people wept, when they heard the words of the law.
 
 11:12 And their brethren that did the work of the house were eight hundred twenty and two: and Adaiah the son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashur, the son of Malchiah.
 
-11:13 And his brethren, chief of the fathers, two hundred forty and two: and Amashai the son of Azareel, the son of Ahasai, the son of Meshillemoth, the son of Immer, 11:14 And their brethren, mighty men of valour, an hundred twenty and eight: and their overseer was Zabdiel, the son of one of the great men.
+11:13 And his brethren, chief of the fathers, two hundred forty and two: and Amashai the son of Azareel, the son of Ahasai, the son of Meshillemoth, the son of Immer, 11:14 And their brethren, mighty men of valour, an hundred twenty and eight: and their overseer was
+Zabdiel, the son of one of the great men.
 
 11:15 Also of the Levites: Shemaiah the son of Hashub, the son of Azrikam, the son of Hashabiah, the son of Bunni; 11:16 And Shabbethai and Jozabad, of the chief of the Levites, had the oversight of the outward business of the house of God.
 
@@ -20140,7 +20311,8 @@ The Book of Esther
 1:18 Likewise shall the ladies of Persia and Media say this day unto all the king’s princes, which have heard of the deed of the queen.
 Thus shall there arise too much contempt and wrath.
 
-1:19 If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she.
+1:19 If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king
+Ahasuerus; and let the king give her royal estate unto another that is better than she.
 
 1:20 And when the king’s decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small.
 
@@ -20435,7 +20607,8 @@ The Book of Job
 
 2:10 But he said unto her, Thou speakest as one of the foolish women speaketh. What? shall we receive good at the hand of God, and shall we not receive evil? In all this did not Job sin with his lips.
 
-2:11 Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come to mourn with him and to comfort him.
+2:11 Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the
+Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come to mourn with him and to comfort him.
 
 2:12 And when they lifted up their eyes afar off, and knew him not, they lifted up their voice, and wept; and they rent every one his mantle, and sprinkled dust upon their heads toward heaven.
 
@@ -21218,7 +21391,8 @@ God shall cast them out of his belly.
 
 27:7 Let mine enemy be as the wicked, and he that riseth up against me as the unrighteous.
 
-27:8 For what is the hope of the hypocrite, though he hath gained, when God taketh away his soul? 27:9 Will God hear his cry when trouble cometh upon him? 27:10 Will he delight himself in the Almighty? will he always call upon God? 27:11 I will teach you by the hand of God: that which is with the Almighty will I not conceal.
+27:8 For what is the hope of the hypocrite, though he hath gained, when God taketh away his soul? 27:9 Will God hear his cry when trouble cometh upon him? 27:10 Will he delight himself in the
+Almighty? will he always call upon God? 27:11 I will teach you by the hand of God: that which is with the Almighty will I not conceal.
 
 27:12 Behold, all ye yourselves have seen it; why then are ye thus altogether vain? 27:13 This is the portion of a wicked man with God, and the heritage of oppressors, which they shall receive of the Almighty.
 
@@ -23825,7 +23999,8 @@ Selah.
 
 68:26 Bless ye God in the congregations, even the Lord, from the fountain of Israel.
 
-68:27 There is little Benjamin with their ruler, the princes of Judah and their council, the princes of Zebulun, and the princes of Naphtali.
+68:27 There is little Benjamin with their ruler, the princes of Judah and their council, the princes of Zebulun, and the princes of
+Naphtali.
 
 68:28 Thy God hath commanded thy strength: strengthen, O God, that which thou hast wrought for us.
 
@@ -24420,7 +24595,8 @@ Selah.
 
 81:6 I removed his shoulder from the burden: his hands were delivered from the pots.
 
-81:7 Thou calledst in trouble, and I delivered thee; I answered thee in the secret place of thunder: I proved thee at the waters of Meribah.
+81:7 Thou calledst in trouble, and I delivered thee; I answered thee in the secret place of thunder: I proved thee at the waters of
+Meribah.
 
 Selah.
 
@@ -28716,7 +28892,8 @@ The Song of Solomon
 
 1:7 Tell me, O thou whom my soul loveth, where thou feedest, where thou makest thy flock to rest at noon: for why should I be as one that turneth aside by the flocks of thy companions? 1:8 If thou know not, O thou fairest among women, go thy way forth by the footsteps of the flock, and feed thy kids beside the shepherds’ tents.
 
-1:9 I have compared thee, O my love, to a company of horses in Pharaoh’s chariots.
+1:9 I have compared thee, O my love, to a company of horses in
+Pharaoh’s chariots.
 
 1:10 Thy cheeks are comely with rows of jewels, thy neck with chains of gold.
 
@@ -28856,7 +29033,8 @@ The Song of Solomon
 
 6:10 Who is she that looketh forth as the morning, fair as the moon, clear as the sun, and terrible as an army with banners? 6:11 I went down into the garden of nuts to see the fruits of the valley, and to see whether the vine flourished and the pomegranates budded.
 
-6:12 Or ever I was aware, my soul made me like the chariots of Amminadib.
+6:12 Or ever I was aware, my soul made me like the chariots of
+Amminadib.
 
 6:13 Return, return, O Shulamite; return, return, that we may look upon thee. What will ye see in the Shulamite? As it were the company of two armies.
 
@@ -29208,7 +29386,8 @@ Then said the LORD to me, Call his name Mahershalalhashbaz.
 
 10:7 Howbeit he meaneth not so, neither doth his heart think so; but it is in his heart to destroy and cut off nations not a few.
 
-10:8 For he saith, Are not my princes altogether kings? 10:9 Is not Calno as Carchemish? is not Hamath as Arpad? is not Samaria as Damascus? 10:10 As my hand hath found the kingdoms of the idols, and whose graven images did excel them of Jerusalem and of Samaria; 10:11 Shall I not, as I have done unto Samaria and her idols, so do to Jerusalem and her idols? 10:12 Wherefore it shall come to pass, that when the Lord hath performed his whole work upon mount Zion and on Jerusalem, I will punish the fruit of the stout heart of the king of Assyria, and the glory of his high looks.
+10:8 For he saith, Are not my princes altogether kings? 10:9 Is not Calno as Carchemish? is not Hamath as Arpad? is not Samaria as
+Damascus? 10:10 As my hand hath found the kingdoms of the idols, and whose graven images did excel them of Jerusalem and of Samaria; 10:11 Shall I not, as I have done unto Samaria and her idols, so do to Jerusalem and her idols? 10:12 Wherefore it shall come to pass, that when the Lord hath performed his whole work upon mount Zion and on Jerusalem, I will punish the fruit of the stout heart of the king of Assyria, and the glory of his high looks.
 
 10:13 For he saith, By the strength of my hand I have done it, and by my wisdom; for I am prudent: and I have removed the bounds of the people, and have robbed their treasures, and I have put down the inhabitants like a valiant man: 10:14 And my hand hath found as a nest the riches of the people: and as one gathereth eggs that are left, have I gathered all the earth; and there was none that moved the wing, or opened the mouth, or peeped.
 
@@ -29822,7 +30001,8 @@ And he answered and said, Babylon is fallen, is fallen; and all the graven image
 
 29:24 They also that erred in spirit shall come to understanding, and they that murmured shall learn doctrine.
 
-30:1 Woe to the rebellious children, saith the LORD, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin: 30:2 That walk to go down into Egypt, and have not asked at my mouth; to strengthen themselves in the strength of Pharaoh, and to trust in the shadow of Egypt! 30:3 Therefore shall the strength of Pharaoh be your shame, and the trust in the shadow of Egypt your confusion.
+30:1 Woe to the rebellious children, saith the LORD, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin: 30:2 That walk to go down into Egypt, and have not asked at my mouth; to strengthen themselves in the strength of Pharaoh, and to trust in the shadow of Egypt! 30:3
+Therefore shall the strength of Pharaoh be your shame, and the trust in the shadow of Egypt your confusion.
 
 30:4 For his princes were at Zoan, and his ambassadors came to Hanes.
 
@@ -30042,7 +30222,8 @@ Judah, and took them.
 
 36:18 Beware lest Hezekiah persuade you, saying, the LORD will deliver us.
 
-Hath any of the gods of the nations delivered his land out of the hand of the king of Assyria? 36:19 Where are the gods of Hamath and Arphad? where are the gods of Sepharvaim? and have they delivered Samaria out of my hand? 36:20 Who are they among all the gods of these lands, that have delivered their land out of my hand, that the LORD should deliver Jerusalem out of my hand? 36:21 But they held their peace, and answered him not a word: for the king’s commandment was, saying, Answer him not.
+Hath any of the gods of the nations delivered his land out of the hand of the king of Assyria? 36:19 Where are the gods of Hamath and
+Arphad? where are the gods of Sepharvaim? and have they delivered Samaria out of my hand? 36:20 Who are they among all the gods of these lands, that have delivered their land out of my hand, that the LORD should deliver Jerusalem out of my hand? 36:21 But they held their peace, and answered him not a word: for the king’s commandment was, saying, Answer him not.
 
 36:22 Then came Eliakim, the son of Hilkiah, that was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah with their clothes rent, and told him the words of Rabshakeh.
 
@@ -30845,7 +31026,8 @@ I hid me, and was wroth, and he went on frowardly in the way of his heart.
 
 60:17 For brass I will bring gold, and for iron I will bring silver, and for wood brass, and for stones iron: I will also make thy officers peace, and thine exactors righteousness.
 
-60:18 Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls Salvation, and thy gates Praise.
+60:18 Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls
+Salvation, and thy gates Praise.
 
 60:19 The sun shall be no more thy light by day; neither for brightness shall the moon give light unto thee: but the LORD shall be unto thee an everlasting light, and thy God thy glory.
 
@@ -30935,7 +31117,8 @@ I hid me, and was wroth, and he went on frowardly in the way of his heart.
 
 64:9 Be not wroth very sore, O LORD, neither remember iniquity for ever: behold, see, we beseech thee, we are all thy people.
 
-64:10 Thy holy cities are a wilderness, Zion is a wilderness, Jerusalem a desolation.
+64:10 Thy holy cities are a wilderness, Zion is a wilderness,
+Jerusalem a desolation.
 
 64:11 Our holy and our beautiful house, where our fathers praised thee, is burned up with fire: and all our pleasant things are laid waste.
 
@@ -31188,7 +31371,8 @@ Behold, we come unto thee; for thou art the LORD our God.
 
 4:14 O Jerusalem, wash thine heart from wickedness, that thou mayest be saved. How long shall thy vain thoughts lodge within thee? 4:15 For a voice declareth from Dan, and publisheth affliction from mount Ephraim.
 
-4:16 Make ye mention to the nations; behold, publish against Jerusalem, that watchers come from a far country, and give out their voice against the cities of Judah.
+4:16 Make ye mention to the nations; behold, publish against
+Jerusalem, that watchers come from a far country, and give out their voice against the cities of Judah.
 
 4:17 As keepers of a field, are they against her round about; because she hath been rebellious against me, saith the LORD.
 
@@ -31821,7 +32005,8 @@ Behold, I will bring upon this city and upon all her towns all the evil that I h
 
 20:16 And let that man be as the cities which the LORD overthrew, and repented not: and let him hear the cry in the morning, and the shouting at noontide; 20:17 Because he slew me not from the womb; or that my mother might have been my grave, and her womb to be always great with me.
 
-20:18 Wherefore came I forth out of the womb to see labour and sorrow, that my days should be consumed with shame? 21:1 The word which came unto Jeremiah from the LORD, when king Zedekiah sent unto him Pashur the son of Melchiah, and Zephaniah the son of Maaseiah the priest, saying, 21:2 Enquire, I pray thee, of the LORD for us; for Nebuchadrezzar king of Babylon maketh war against us; if so be that the LORD will deal with us according to all his wondrous works, that he may go up from us.
+20:18 Wherefore came I forth out of the womb to see labour and sorrow, that my days should be consumed with shame? 21:1 The word which came unto Jeremiah from the LORD, when king Zedekiah sent unto him Pashur the son of Melchiah, and Zephaniah the son of Maaseiah the priest, saying, 21:2 Enquire, I pray thee, of the LORD for us; for
+Nebuchadrezzar king of Babylon maketh war against us; if so be that the LORD will deal with us according to all his wondrous works, that he may go up from us.
 
 21:3 Then said Jeremiah unto them, Thus shall ye say to Zedekiah: 21:4 Thus saith the LORD God of Israel; Behold, I will turn back the weapons of war that are in your hands, wherewith ye fight against the king of Babylon, and against the Chaldeans, which besiege you without the walls, and I will assemble them into the midst of this city.
 
@@ -31891,7 +32076,8 @@ Behold, I will bring upon this city and upon all her towns all the evil that I h
 
 23:5 Behold, the days come, saith the LORD, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.
 
-23:6 In his days Judah shall be saved, and Israel shall dwell safely: and this is his name whereby he shall be called, THE LORD OUR RIGHTEOUSNESS.
+23:6 In his days Judah shall be saved, and Israel shall dwell safely: and this is his name whereby he shall be called, THE LORD OUR
+RIGHTEOUSNESS.
 
 23:7 Therefore, behold, the days come, saith the LORD, that they shall no more say, The LORD liveth, which brought up the children of Israel out of the land of Egypt; 23:8 But, The LORD liveth, which brought up and which led the seed of the house of Israel out of the north country, and from all countries whither I had driven them; and they shall dwell in their own land.
 
@@ -32048,7 +32234,8 @@ Behold, I will feed them with wormwood, and make them drink the water of gall: f
 
 27:1 In the beginning of the reign of Jehoiakim the son of Josiah king of Judah came this word unto Jeremiah from the LORD, saying, 27:2 Thus saith the LORD to me; Make thee bonds and yokes, and put them upon thy neck, 27:3 And send them to the king of Edom, and to the king of Moab, and to the king of the Ammonites, and to the king of Tyrus, and to the king of Zidon, by the hand of the messengers which come to Jerusalem unto Zedekiah king of Judah; 27:4 And command them to say unto their masters, Thus saith the LORD of hosts, the God of Israel; Thus shall ye say unto your masters; 27:5 I have made the earth, the man and the beast that are upon the ground, by my great power and by my outstretched arm, and have given it unto whom it seemed meet unto me.
 
-27:6 And now have I given all these lands into the hand of Nebuchadnezzar the king of Babylon, my servant; and the beasts of the field have I given him also to serve him.
+27:6 And now have I given all these lands into the hand of
+Nebuchadnezzar the king of Babylon, my servant; and the beasts of the field have I given him also to serve him.
 
 27:7 And all nations shall serve him, and his son, and his son’s son, until the very time of his land come: and then many nations and great kings shall serve themselves of him.
 
@@ -32070,7 +32257,9 @@ Behold, I will feed them with wormwood, and make them drink the water of gall: f
 
 27:19 For thus saith the LORD of hosts concerning the pillars, and concerning the sea, and concerning the bases, and concerning the residue of the vessels that remain in this city.
 
-27:20 Which Nebuchadnezzar king of Babylon took not, when he carried away captive Jeconiah the son of Jehoiakim king of Judah from Jerusalem to Babylon, and all the nobles of Judah and Jerusalem; 27:21 Yea, thus saith the LORD of hosts, the God of Israel, concerning the vessels that remain in the house of the LORD, and in the house of the king of Judah and of Jerusalem; 27:22 They shall be carried to Babylon, and there shall they be until the day that I visit them, saith the LORD; then will I bring them up, and restore them to this place.
+27:20 Which Nebuchadnezzar king of Babylon took not, when he carried away captive Jeconiah the son of Jehoiakim king of Judah from
+Jerusalem to Babylon, and all the nobles of Judah and Jerusalem; 27:21 Yea, thus saith the LORD of hosts, the God of Israel, concerning the vessels that remain in the house of the LORD, and in the house of the king of Judah and of Jerusalem; 27:22 They shall be carried to
+Babylon, and there shall they be until the day that I visit them, saith the LORD; then will I bring them up, and restore them to this place.
 
 28:1 And it came to pass the same year, in the beginning of the reign of Zedekiah king of Judah, in the fourth year, and in the fifth month, that Hananiah the son of Azur the prophet, which was of Gibeon, spake unto me in the house of the LORD, in the presence of the priests and of all the people, saying, 28:2 Thus speaketh the LORD of hosts, the God of Israel, saying, I have broken the yoke of the king of Babylon.
 
@@ -32124,7 +32313,8 @@ Behold, I will feed them with wormwood, and make them drink the water of gall: f
 
 29:27 Now therefore why hast thou not reproved Jeremiah of Anathoth, which maketh himself a prophet to you? 29:28 For therefore he sent unto us in Babylon, saying, This captivity is long: build ye houses, and dwell in them; and plant gardens, and eat the fruit of them.
 
-29:29 And Zephaniah the priest read this letter in the ears of Jeremiah the prophet.
+29:29 And Zephaniah the priest read this letter in the ears of
+Jeremiah the prophet.
 
 29:30 Then came the word of the LORD unto Jeremiah, saying, 29:31 Send to all them of the captivity, saying, Thus saith the LORD concerning Shemaiah the Nehelamite; Because that Shemaiah hath prophesied unto you, and I sent him not, and he caused you to trust in a lie: 29:32 Therefore thus saith the LORD; Behold, I will punish Shemaiah the Nehelamite, and his seed: he shall not have a man to dwell among this people; neither shall he behold the good that I will do for my people, saith the LORD; because he hath taught rebellion against the LORD.
 
@@ -32273,7 +32463,8 @@ Then I knew that this was the word of the LORD.
 
 32:25 And thou hast said unto me, O Lord GOD, Buy thee the field for money, and take witnesses; for the city is given into the hand of the Chaldeans.
 
-32:26 Then came the word of the LORD unto Jeremiah, saying, 32:27 Behold, I am the LORD, the God of all flesh: is there any thing too hard for me? 32:28 Therefore thus saith the LORD; Behold, I will give this city into the hand of the Chaldeans, and into the hand of Nebuchadrezzar king of Babylon, and he shall take it: 32:29 And the Chaldeans, that fight against this city, shall come and set fire on this city, and burn it with the houses, upon whose roofs they have offered incense unto Baal, and poured out drink offerings unto other gods, to provoke me to anger.
+32:26 Then came the word of the LORD unto Jeremiah, saying, 32:27 Behold, I am the LORD, the God of all flesh: is there any thing too hard for me? 32:28 Therefore thus saith the LORD; Behold, I will give this city into the hand of the Chaldeans, and into the hand of
+Nebuchadrezzar king of Babylon, and he shall take it: 32:29 And the Chaldeans, that fight against this city, shall come and set fire on this city, and burn it with the houses, upon whose roofs they have offered incense unto Baal, and poured out drink offerings unto other gods, to provoke me to anger.
 
 32:30 For the children of Israel and the children of Judah have only done evil before me from their youth: for the children of Israel have only provoked me to anger with the work of their hands, saith the LORD.
 
@@ -32329,7 +32520,8 @@ Then I knew that this was the word of the LORD.
 
 33:25 Thus saith the LORD; If my covenant be not with day and night, and if I have not appointed the ordinances of heaven and earth; 33:26 Then will I cast away the seed of Jacob and David my servant, so that I will not take any of his seed to be rulers over the seed of Abraham, Isaac, and Jacob: for I will cause their captivity to return, and have mercy on them.
 
-34:1 The word which came unto Jeremiah from the LORD, when Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth of his dominion, and all the people, fought against Jerusalem, and against all the cities thereof, saying, 34:2 Thus saith the LORD, the God of Israel; Go and speak to Zedekiah king of Judah, and tell him, Thus saith the LORD; Behold, I will give this city into the hand of the king of Babylon, and he shall burn it with fire: 34:3 And thou shalt not escape out of his hand, but shalt surely be taken, and delivered into his hand; and thine eyes shall behold the eyes of the king of Babylon, and he shall speak with thee mouth to mouth, and thou shalt go to Babylon.
+34:1 The word which came unto Jeremiah from the LORD, when
+Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth of his dominion, and all the people, fought against Jerusalem, and against all the cities thereof, saying, 34:2 Thus saith the LORD, the God of Israel; Go and speak to Zedekiah king of Judah, and tell him, Thus saith the LORD; Behold, I will give this city into the hand of the king of Babylon, and he shall burn it with fire: 34:3 And thou shalt not escape out of his hand, but shalt surely be taken, and delivered into his hand; and thine eyes shall behold the eyes of the king of Babylon, and he shall speak with thee mouth to mouth, and thou shalt go to Babylon.
 
 34:4 Yet hear the word of the LORD, O Zedekiah king of Judah; Thus saith the LORD of thee, Thou shalt not die by the sword: 34:5 But thou shalt die in peace: and with the burnings of thy fathers, the former kings which were before thee, so shall they burn odours for thee; and they will lament thee, saying, Ah lord! for I have pronounced the word, saith the LORD.
 
@@ -32347,7 +32539,8 @@ Then I knew that this was the word of the LORD.
 
 34:17 Therefore thus saith the LORD; Ye have not hearkened unto me, in proclaiming liberty, every one to his brother, and every man to his neighbour: behold, I proclaim a liberty for you, saith the LORD, to the sword, to the pestilence, and to the famine; and I will make you to be removed into all the kingdoms of the earth.
 
-34:18 And I will give the men that have transgressed my covenant, which have not performed the words of the covenant which they had made before me, when they cut the calf in twain, and passed between the parts thereof, 34:19 The princes of Judah, and the princes of Jerusalem, the eunuchs, and the priests, and all the people of the land, which passed between the parts of the calf; 34:20 I will even give them into the hand of their enemies, and into the hand of them that seek their life: and their dead bodies shall be for meat unto the fowls of the heaven, and to the beasts of the earth.
+34:18 And I will give the men that have transgressed my covenant, which have not performed the words of the covenant which they had made before me, when they cut the calf in twain, and passed between the parts thereof, 34:19 The princes of Judah, and the princes of
+Jerusalem, the eunuchs, and the priests, and all the people of the land, which passed between the parts of the calf; 34:20 I will even give them into the hand of their enemies, and into the hand of them that seek their life: and their dead bodies shall be for meat unto the fowls of the heaven, and to the beasts of the earth.
 
 34:21 And Zedekiah king of Judah and his princes will I give into the hand of their enemies, and into the hand of them that seek their life, and into the hand of the king of Babylon’s army, which are gone up from you.
 
@@ -32355,7 +32548,8 @@ Then I knew that this was the word of the LORD.
 
 35:1 The word which came unto Jeremiah from the LORD in the days of Jehoiakim the son of Josiah king of Judah, saying, 35:2 Go unto the house of the Rechabites, and speak unto them, and bring them into the house of the LORD, into one of the chambers, and give them wine to drink.
 
-35:3 Then I took Jaazaniah the son of Jeremiah, the son of Habaziniah, and his brethren, and all his sons, and the whole house of the Rechabites; 35:4 And I brought them into the house of the LORD, into the chamber of the sons of Hanan, the son of Igdaliah, a man of God, which was by the chamber of the princes, which was above the chamber of Maaseiah the son of Shallum, the keeper of the door: 35:5 And I set before the sons of the house of the Rechabites pots full of wine, and cups, and I said unto them, Drink ye wine.
+35:3 Then I took Jaazaniah the son of Jeremiah, the son of Habaziniah, and his brethren, and all his sons, and the whole house of the
+Rechabites; 35:4 And I brought them into the house of the LORD, into the chamber of the sons of Hanan, the son of Igdaliah, a man of God, which was by the chamber of the princes, which was above the chamber of Maaseiah the son of Shallum, the keeper of the door: 35:5 And I set before the sons of the house of the Rechabites pots full of wine, and cups, and I said unto them, Drink ye wine.
 
 35:6 But they said, We will drink no wine: for Jonadab the son of Rechab our father commanded us, saying, Ye shall drink no wine, neither ye, nor your sons for ever: 35:7 Neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents; that ye may live many days in the land where ye be strangers.
 
@@ -32426,7 +32620,8 @@ Baruch the scribe and Jeremiah the prophet: but the LORD hid them.
 
 36:31 And I will punish him and his seed and his servants for their iniquity; and I will bring upon them, and upon the inhabitants of Jerusalem, and upon the men of Judah, all the evil that I have pronounced against them; but they hearkened not.
 
-36:32 Then took Jeremiah another roll, and gave it to Baruch the scribe, the son of Neriah; who wrote therein from the mouth of Jeremiah all the words of the book which Jehoiakim king of Judah had burned in the fire: and there were added besides unto them many like words.
+36:32 Then took Jeremiah another roll, and gave it to Baruch the scribe, the son of Neriah; who wrote therein from the mouth of
+Jeremiah all the words of the book which Jehoiakim king of Judah had burned in the fire: and there were added besides unto them many like words.
 
 37:1 And king Zedekiah the son of Josiah reigned instead of Coniah the son of Jehoiakim, whom Nebuchadrezzar king of Babylon made king in the land of Judah.
 
@@ -32438,11 +32633,13 @@ Baruch the scribe and Jeremiah the prophet: but the LORD hid them.
 
 37:5 Then Pharaoh’s army was come forth out of Egypt: and when the Chaldeans that besieged Jerusalem heard tidings of them, they departed from Jerusalem.
 
-37:6 Then came the word of the LORD unto the prophet Jeremiah saying, 37:7 Thus saith the LORD, the God of Israel; Thus shall ye say to the king of Judah, that sent you unto me to enquire of me; Behold, Pharaoh’s army, which is come forth to help you, shall return to Egypt into their own land.
+37:6 Then came the word of the LORD unto the prophet Jeremiah saying, 37:7 Thus saith the LORD, the God of Israel; Thus shall ye say to the king of Judah, that sent you unto me to enquire of me; Behold,
+Pharaoh’s army, which is come forth to help you, shall return to Egypt into their own land.
 
 37:8 And the Chaldeans shall come again, and fight against this city, and take it, and burn it with fire.
 
-37:9 Thus saith the LORD; Deceive not yourselves, saying, The Chaldeans shall surely depart from us: for they shall not depart.
+37:9 Thus saith the LORD; Deceive not yourselves, saying, The
+Chaldeans shall surely depart from us: for they shall not depart.
 
 37:10 For though ye had smitten the whole army of the Chaldeans that fight against you, and there remained but wounded men among them, yet should they rise up every man in his tent, and burn this city with fire.
 
@@ -32450,7 +32647,8 @@ Baruch the scribe and Jeremiah the prophet: but the LORD hid them.
 
 37:13 And when he was in the gate of Benjamin, a captain of the ward was there, whose name was Irijah, the son of Shelemiah, the son of Hananiah; and he took Jeremiah the prophet, saying, Thou fallest away to the Chaldeans.
 
-37:14 Then said Jeremiah, It is false; I fall not away to the Chaldeans.
+37:14 Then said Jeremiah, It is false; I fall not away to the
+Chaldeans.
 
 But he hearkened not to him: so Irijah took Jeremiah, and brought him to the princes.
 
@@ -32460,11 +32658,13 @@ But he hearkened not to him: so Irijah took Jeremiah, and brought him to the pri
 
 37:18 Moreover Jeremiah said unto king Zedekiah, What have I offended against thee, or against thy servants, or against this people, that ye have put me in prison? 37:19 Where are now your prophets which prophesied unto you, saying, The king of Babylon shall not come against you, nor against this land? 37:20 Therefore hear now, I pray thee, O my lord the king: let my supplication, I pray thee, be accepted before thee; that thou cause me not to return to the house of Jonathan the scribe, lest I die there.
 
-37:21 Then Zedekiah the king commanded that they should commit Jeremiah into the court of the prison, and that they should give him daily a piece of bread out of the bakers’ street, until all the bread in the city were spent.
+37:21 Then Zedekiah the king commanded that they should commit
+Jeremiah into the court of the prison, and that they should give him daily a piece of bread out of the bakers’ street, until all the bread in the city were spent.
 
 Thus Jeremiah remained in the court of the prison.
 
-38:1 Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words that Jeremiah had spoken unto all the people, saying, 38:2 Thus saith the LORD, He that remaineth in this city shall die by the sword, by the famine, and by the pestilence: but he that goeth forth to the Chaldeans shall live; for he shall have his life for a prey, and shall live.
+38:1 Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of
+Malchiah, heard the words that Jeremiah had spoken unto all the people, saying, 38:2 Thus saith the LORD, He that remaineth in this city shall die by the sword, by the famine, and by the pestilence: but he that goeth forth to the Chaldeans shall live; for he shall have his life for a prey, and shall live.
 
 38:3 Thus saith the LORD, This city shall surely be given into the hand of the king of Babylon’s army, which shall take it.
 
@@ -32472,7 +32672,8 @@ Thus Jeremiah remained in the court of the prison.
 
 38:5 Then Zedekiah the king said, Behold, he is in your hand: for the king is not he that can do any thing against you.
 
-38:6 Then took they Jeremiah, and cast him into the dungeon of Malchiah the son of Hammelech, that was in the court of the prison: and they let down Jeremiah with cords. And in the dungeon there was no water, but mire: so Jeremiah sunk in the mire.
+38:6 Then took they Jeremiah, and cast him into the dungeon of
+Malchiah the son of Hammelech, that was in the court of the prison: and they let down Jeremiah with cords. And in the dungeon there was no water, but mire: so Jeremiah sunk in the mire.
 
 38:7 Now when Ebedmelech the Ethiopian, one of the eunuchs which was in the king’s house, heard that they had put Jeremiah in the dungeon; the king then sitting in the gate of Benjamin; 38:8 Ebedmelech went forth out of the king’s house, and spake to the king saying, 38:9 My lord the king, these men have done evil in all that they have done to Jeremiah the prophet, whom they have cast into the dungeon; and he is like to die for hunger in the place where he is: for there is no more bread in the city.
 
@@ -32507,7 +32708,8 @@ And Jeremiah did so.
 
 38:28 So Jeremiah abode in the court of the prison until the day that Jerusalem was taken: and he was there when Jerusalem was taken.
 
-39:1 In the ninth year of Zedekiah king of Judah, in the tenth month, came Nebuchadrezzar king of Babylon and all his army against Jerusalem, and they besieged it.
+39:1 In the ninth year of Zedekiah king of Judah, in the tenth month, came Nebuchadrezzar king of Babylon and all his army against
+Jerusalem, and they besieged it.
 
 39:2 And in the eleventh year of Zedekiah, in the fourth month, the ninth day of the month, the city was broken up.
 
@@ -32531,13 +32733,15 @@ And Jeremiah did so.
 
 39:13 So Nebuzaradan the captain of the guard sent, and Nebushasban, Rabsaris, and Nergalsharezer, Rabmag, and all the king of Babylon’s princes; 39:14 Even they sent, and took Jeremiah out of the court of the prison, and committed him unto Gedaliah the son of Ahikam the son of Shaphan, that he should carry him home: so he dwelt among the people.
 
-39:15 Now the word of the LORD came unto Jeremiah, while he was shut up in the court of the prison, saying, 39:16 Go and speak to Ebedmelech the Ethiopian, saying, Thus saith the LORD of hosts, the God of Israel; Behold, I will bring my words upon this city for evil, and not for good; and they shall be accomplished in that day before thee.
+39:15 Now the word of the LORD came unto Jeremiah, while he was shut up in the court of the prison, saying, 39:16 Go and speak to
+Ebedmelech the Ethiopian, saying, Thus saith the LORD of hosts, the God of Israel; Behold, I will bring my words upon this city for evil, and not for good; and they shall be accomplished in that day before thee.
 
 39:17 But I will deliver thee in that day, saith the LORD: and thou shalt not be given into the hand of the men of whom thou art afraid.
 
 39:18 For I will surely deliver thee, and thou shalt not fall by the sword, but thy life shall be for a prey unto thee: because thou hast put thy trust in me, saith the LORD.
 
-40:1 The word that came to Jeremiah from the LORD, after that Nebuzaradan the captain of the guard had let him go from Ramah, when he had taken him being bound in chains among all that were carried away captive of Jerusalem and Judah, which were carried away captive unto Babylon.
+40:1 The word that came to Jeremiah from the LORD, after that
+Nebuzaradan the captain of the guard had let him go from Ramah, when he had taken him being bound in chains among all that were carried away captive of Jerusalem and Judah, which were carried away captive unto Babylon.
 
 40:2 And the captain of the guard took Jeremiah, and said unto him, The LORD thy God hath pronounced this evil upon this place.
 
@@ -32553,7 +32757,8 @@ And Jeremiah did so.
 
 40:9 And Gedaliah the son of Ahikam the son of Shaphan sware unto them and to their men, saying, Fear not to serve the Chaldeans: dwell in the land, and serve the king of Babylon, and it shall be well with you.
 
-40:10 As for me, behold, I will dwell at Mizpah, to serve the Chaldeans, which will come unto us: but ye, gather ye wine, and summer fruits, and oil, and put them in your vessels, and dwell in your cities that ye have taken.
+40:10 As for me, behold, I will dwell at Mizpah, to serve the
+Chaldeans, which will come unto us: but ye, gather ye wine, and summer fruits, and oil, and put them in your vessels, and dwell in your cities that ye have taken.
 
 40:11 Likewise when all the Jews that were in Moab, and among the Ammonites, and in Edom, and that were in all the countries, heard that the king of Babylon had left a remnant of Judah, and that he had set over them Gedaliah the son of Ahikam the son of Shaphan; 40:12 Even all the Jews returned out of all places whither they were driven, and came to the land of Judah, to Gedaliah, unto Mizpah, and gathered wine and summer fruits very much.
 
@@ -32738,7 +32943,8 @@ Egypt.
 
 47:2 Thus saith the LORD; Behold, waters rise up out of the north, and shall be an overflowing flood, and shall overflow the land, and all that is therein; the city, and them that dwell therein: then the men shall cry, and all the inhabitants of the land shall howl.
 
-47:3 At the noise of the stamping of the hoofs of his strong horses, at the rushing of his chariots, and at the rumbling of his wheels, the fathers shall not look back to their children for feebleness of hands; 47:4 Because of the day that cometh to spoil all the Philistines, and to cut off from Tyrus and Zidon every helper that remaineth: for the LORD will spoil the Philistines, the remnant of the country of Caphtor.
+47:3 At the noise of the stamping of the hoofs of his strong horses, at the rushing of his chariots, and at the rumbling of his wheels, the fathers shall not look back to their children for feebleness of hands; 47:4 Because of the day that cometh to spoil all the Philistines, and to cut off from Tyrus and Zidon every helper that remaineth: for the LORD will spoil the Philistines, the remnant of the country of
+Caphtor.
 
 47:5 Baldness is come upon Gaza; Ashkelon is cut off with the remnant of their valley: how long wilt thou cut thyself? 47:6 O thou sword of the LORD, how long will it be ere thou be quiet? put up thyself into thy scabbard, rest, and be still.
 
@@ -32920,7 +33126,8 @@ Moab also shall wallow in his vomit, and he also shall be in derision.
 
 50:16 Cut off the sower from Babylon, and him that handleth the sickle in the time of harvest: for fear of the oppressing sword they shall turn every one to his people, and they shall flee every one to his own land.
 
-50:17 Israel is a scattered sheep; the lions have driven him away: first the king of Assyria hath devoured him; and last this Nebuchadrezzar king of Babylon hath broken his bones.
+50:17 Israel is a scattered sheep; the lions have driven him away: first the king of Assyria hath devoured him; and last this
+Nebuchadrezzar king of Babylon hath broken his bones.
 
 50:18 Therefore thus saith the LORD of hosts, the God of Israel;
 Behold, I will punish the king of Babylon and his land, as I have punished the king of Assyria.
@@ -33074,7 +33281,8 @@ One of Israel.
 
 51:53 Though Babylon should mount up to heaven, and though she should fortify the height of her strength, yet from me shall spoilers come unto her, saith the LORD.
 
-51:54 A sound of a cry cometh from Babylon, and great destruction from the land of the Chaldeans: 51:55 Because the LORD hath spoiled Babylon, and destroyed out of her the great voice; when her waves do roar like great waters, a noise of their voice is uttered: 51:56 Because the spoiler is come upon her, even upon Babylon, and her mighty men are taken, every one of their bows is broken: for the LORD God of recompences shall surely requite.
+51:54 A sound of a cry cometh from Babylon, and great destruction from the land of the Chaldeans: 51:55 Because the LORD hath spoiled
+Babylon, and destroyed out of her the great voice; when her waves do roar like great waters, a noise of their voice is uttered: 51:56 Because the spoiler is come upon her, even upon Babylon, and her mighty men are taken, every one of their bows is broken: for the LORD God of recompences shall surely requite.
 
 51:57 And I will make drunk her princes, and her wise men, her captains, and her rulers, and her mighty men: and they shall sleep a perpetual sleep, and not wake, saith the King, whose name is the LORD of hosts.
 
@@ -33110,7 +33318,9 @@ One of Israel.
 
 52:11 Then he put out the eyes of Zedekiah; and the king of Babylon bound him in chains, and carried him to Babylon, and put him in prison till the day of his death.
 
-52:12 Now in the fifth month, in the tenth day of the month, which was the nineteenth year of Nebuchadrezzar king of Babylon, came Nebuzaradan, captain of the guard, which served the king of Babylon, into Jerusalem, 52:13 And burned the house of the LORD, and the king’s house; and all the houses of Jerusalem, and all the houses of the great men, burned he with fire: 52:14 And all the army of the Chaldeans, that were with the captain of the guard, brake down all the walls of Jerusalem round about.
+52:12 Now in the fifth month, in the tenth day of the month, which was the nineteenth year of Nebuchadrezzar king of Babylon, came
+Nebuzaradan, captain of the guard, which served the king of Babylon, into Jerusalem, 52:13 And burned the house of the LORD, and the king’s house; and all the houses of Jerusalem, and all the houses of the great men, burned he with fire: 52:14 And all the army of the
+Chaldeans, that were with the captain of the guard, brake down all the walls of Jerusalem round about.
 
 52:15 Then Nebuzaradan the captain of the guard carried away captive certain of the poor of the people, and the residue of the people that remained in the city, and those that fell away, that fell to the king of Babylon, and the rest of the multitude.
 
@@ -33584,7 +33794,8 @@ The Book of the Prophet Ezekiel
 
 5:6 And she hath changed my judgments into wickedness more than the nations, and my statutes more than the countries that are round about her: for they have refused my judgments and my statutes, they have not walked in them.
 
-5:7 Therefore thus saith the Lord GOD; Because ye multiplied more than the nations that are round about you, and have not walked in my statutes, neither have kept my judgments, neither have done according to the judgments of the nations that are round about you; 5:8 Therefore thus saith the Lord GOD; Behold, I, even I, am against thee, and will execute judgments in the midst of thee in the sight of the nations.
+5:7 Therefore thus saith the Lord GOD; Because ye multiplied more than the nations that are round about you, and have not walked in my statutes, neither have kept my judgments, neither have done according to the judgments of the nations that are round about you; 5:8
+Therefore thus saith the Lord GOD; Behold, I, even I, am against thee, and will execute judgments in the midst of thee in the sight of the nations.
 
 5:9 And I will do in thee that which I have not done, and whereunto I will not do any more the like, because of all thine abominations.
 
@@ -33909,7 +34120,8 @@ Repent, and turn yourselves from your idols; and turn away your faces from all y
 
 14:23 And they shall comfort you, when ye see their ways and their doings: and ye shall know that I have not done without cause all that I have done in it, saith the Lord GOD.
 
-15:1 And the word of the LORD came unto me, saying, 15:2 Son of man, what is the vine tree more than any tree, or than a branch which is among the trees of the forest? 15:3 Shall wood be taken thereof to do any work? or will men take a pin of it to hang any vessel thereon? 15:4 Behold, it is cast into the fire for fuel; the fire devoureth both the ends of it, and the midst of it is burned. Is it meet for any work? 15:5 Behold, when it was whole, it was meet for no work: how much less shall it be meet yet for any work, when the fire hath devoured it, and it is burned? 15:6 Therefore thus saith the Lord GOD; As the vine tree among the trees of the forest, which I have given to the fire for fuel, so will I give the inhabitants of Jerusalem.
+15:1 And the word of the LORD came unto me, saying, 15:2 Son of man, what is the vine tree more than any tree, or than a branch which is among the trees of the forest? 15:3 Shall wood be taken thereof to do any work? or will men take a pin of it to hang any vessel thereon? 15:4 Behold, it is cast into the fire for fuel; the fire devoureth both the ends of it, and the midst of it is burned. Is it meet for any work? 15:5 Behold, when it was whole, it was meet for no work: how much less shall it be meet yet for any work, when the fire hath devoured it, and it is burned? 15:6 Therefore thus saith the Lord GOD; As the vine tree among the trees of the forest, which I have given to the fire for fuel, so will I give the inhabitants of
+Jerusalem.
 
 15:7 And I will set my face against them; they shall go out from one fire, and another fire shall devour them; and ye shall know that I am the LORD, when I set my face against them.
 
@@ -34198,7 +34410,8 @@ Are ye polluted after the manner of your fathers? and commit ye whoredom after t
 
 21:18 The word of the LORD came unto me again, saying, 21:19 Also, thou son of man, appoint thee two ways, that the sword of the king of Babylon may come: both twain shall come forth out of one land: and choose thou a place, choose it at the head of the way to the city.
 
-21:20 Appoint a way, that the sword may come to Rabbath of the Ammonites, and to Judah in Jerusalem the defenced.
+21:20 Appoint a way, that the sword may come to Rabbath of the
+Ammonites, and to Judah in Jerusalem the defenced.
 
 21:21 For the king of Babylon stood at the parting of the way, at the head of the two ways, to use divination: he made his arrows bright, he consulted with images, he looked in the liver.
 
@@ -34252,7 +34465,8 @@ Are ye polluted after the manner of your fathers? and commit ye whoredom after t
 
 22:17 And the word of the LORD came unto me, saying, 22:18 Son of man, the house of Israel is to me become dross: all they are brass, and tin, and iron, and lead, in the midst of the furnace; they are even the dross of silver.
 
-22:19 Therefore thus saith the Lord GOD; Because ye are all become dross, behold, therefore I will gather you into the midst of Jerusalem.
+22:19 Therefore thus saith the Lord GOD; Because ye are all become dross, behold, therefore I will gather you into the midst of
+Jerusalem.
 
 22:20 As they gather silver, and brass, and iron, and lead, and tin, into the midst of the furnace, to blow the fire upon it, to melt it; so will I gather you in mine anger and in my fury, and I will leave you there, and melt you.
 
@@ -34396,7 +34610,8 @@ Are ye polluted after the manner of your fathers? and commit ye whoredom after t
 
 25:6 For thus saith the Lord GOD; Because thou hast clapped thine hands, and stamped with the feet, and rejoiced in heart with all thy despite against the land of Israel; 25:7 Behold, therefore I will stretch out mine hand upon thee, and will deliver thee for a spoil to the heathen; and I will cut thee off from the people, and I will cause thee to perish out of the countries: I will destroy thee; and thou shalt know that I am the LORD.
 
-25:8 Thus saith the Lord GOD; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen; 25:9 Therefore, behold, I will open the side of Moab from the cities, from his cities which are on his frontiers, the glory of the country, Bethjeshimoth, Baalmeon, and Kiriathaim, 25:10 Unto the men of the east with the Ammonites, and will give them in possession, that the Ammonites may not be remembered among the nations.
+25:8 Thus saith the Lord GOD; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen; 25:9
+Therefore, behold, I will open the side of Moab from the cities, from his cities which are on his frontiers, the glory of the country, Bethjeshimoth, Baalmeon, and Kiriathaim, 25:10 Unto the men of the east with the Ammonites, and will give them in possession, that the Ammonites may not be remembered among the nations.
 
 25:11 And I will execute judgments upon Moab; and they shall know that I am the LORD.
 
@@ -34822,7 +35037,8 @@ Behold, I am against the shepherds; and I will require my flock at their hand, a
 
 36:1 Also, thou son of man, prophesy unto the mountains of Israel, and say, Ye mountains of Israel, hear the word of the LORD: 36:2 Thus saith the Lord GOD; Because the enemy hath said against you, Aha, even the ancient high places are ours in possession: 36:3 Therefore prophesy and say, Thus saith the Lord GOD; Because they have made you desolate, and swallowed you up on every side, that ye might be a possession unto the residue of the heathen, and ye are taken up in the lips of talkers, and are an infamy of the people: 36:4 Therefore, ye mountains of Israel, hear the word of the Lord GOD; Thus saith the Lord GOD to the mountains, and to the hills, to the rivers, and to the valleys, to the desolate wastes, and to the cities that are forsaken, which became a prey and derision to the residue of the heathen that are round about; 36:5 Therefore thus saith the Lord GOD; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
-36:6 Prophesy therefore concerning the land of Israel, and say unto the mountains, and to the hills, to the rivers, and to the valleys, Thus saith the Lord GOD; Behold, I have spoken in my jealousy and in my fury, because ye have borne the shame of the heathen: 36:7 Therefore thus saith the Lord GOD; I have lifted up mine hand, Surely the heathen that are about you, they shall bear their shame.
+36:6 Prophesy therefore concerning the land of Israel, and say unto the mountains, and to the hills, to the rivers, and to the valleys, Thus saith the Lord GOD; Behold, I have spoken in my jealousy and in my fury, because ye have borne the shame of the heathen: 36:7
+Therefore thus saith the Lord GOD; I have lifted up mine hand, Surely the heathen that are about you, they shall bear their shame.
 
 36:8 But ye, O mountains of Israel, ye shall shoot forth your branches, and yield your fruit to my people of Israel; for they are at hand to come.
 
@@ -35403,7 +35619,8 @@ Joseph shall have two portions.
 
 47:17 And the border from the sea shall be Hazarenan, the border of Damascus, and the north northward, and the border of Hamath. And this is the north side.
 
-47:18 And the east side ye shall measure from Hauran, and from Damascus, and from Gilead, and from the land of Israel by Jordan, from the border unto the east sea. And this is the east side.
+47:18 And the east side ye shall measure from Hauran, and from
+Damascus, and from Gilead, and from the land of Israel by Jordan, from the border unto the east sea. And this is the east side.
 
 47:19 And the south side southward, from Tamar even to the waters of strife in Kadesh, the river to the great sea. And this is the south side southward.
 
@@ -35517,7 +35734,8 @@ The Book of Daniel
 
 1:17 As for these four children, God gave them knowledge and skill in all learning and wisdom: and Daniel had understanding in all visions and dreams.
 
-1:18 Now at the end of the days that the king had said he should bring them in, then the prince of the eunuchs brought them in before Nebuchadnezzar.
+1:18 Now at the end of the days that the king had said he should bring them in, then the prince of the eunuchs brought them in before
+Nebuchadnezzar.
 
 1:19 And the king communed with them; and among them all was found none like Daniel, Hananiah, Mishael, and Azariah: therefore stood they before the king.
 
@@ -35525,7 +35743,8 @@ The Book of Daniel
 
 1:21 And Daniel continued even unto the first year of king Cyrus.
 
-2:1 And in the second year of the reign of Nebuchadnezzar Nebuchadnezzar dreamed dreams, wherewith his spirit was troubled, and his sleep brake from him.
+2:1 And in the second year of the reign of Nebuchadnezzar
+Nebuchadnezzar dreamed dreams, wherewith his spirit was troubled, and his sleep brake from him.
 
 2:2 Then the king commanded to call the magicians, and the astrologers, and the sorcerers, and the Chaldeans, for to shew the king his dreams. So they came and stood before the king.
 
@@ -35568,7 +35787,8 @@ Destroy not the wise men of Babylon: bring me in before the king, and I will she
 
 2:25 Then Arioch brought in Daniel before the king in haste, and said thus unto him, I have found a man of the captives of Judah, that will make known unto the king the interpretation.
 
-2:26 The king answered and said to Daniel, whose name was Belteshazzar, Art thou able to make known unto me the dream which I have seen, and the interpretation thereof? 2:27 Daniel answered in the presence of the king, and said, The secret which the king hath demanded cannot the wise men, the astrologers, the magicians, the soothsayers, shew unto the king; 2:28 But there is a God in heaven that revealeth secrets, and maketh known to the king Nebuchadnezzar what shall be in the latter days. Thy dream, and the visions of thy head upon thy bed, are these; 2:29 As for thee, O king, thy thoughts came into thy mind upon thy bed, what should come to pass hereafter: and he that revealeth secrets maketh known to thee what shall come to pass.
+2:26 The king answered and said to Daniel, whose name was
+Belteshazzar, Art thou able to make known unto me the dream which I have seen, and the interpretation thereof? 2:27 Daniel answered in the presence of the king, and said, The secret which the king hath demanded cannot the wise men, the astrologers, the magicians, the soothsayers, shew unto the king; 2:28 But there is a God in heaven that revealeth secrets, and maketh known to the king Nebuchadnezzar what shall be in the latter days. Thy dream, and the visions of thy head upon thy bed, are these; 2:29 As for thee, O king, thy thoughts came into thy mind upon thy bed, what should come to pass hereafter: and he that revealeth secrets maketh known to thee what shall come to pass.
 
 2:30 But as for me, this secret is not revealed to me for any wisdom that I have more than any living, but for their sakes that shall make known the interpretation to the king, and that thou mightest know the thoughts of thy heart.
 
@@ -35670,7 +35890,8 @@ Destroy not the wise men of Babylon: bring me in before the king, and I will she
 
 4:7 Then came in the magicians, the astrologers, the Chaldeans, and the soothsayers: and I told the dream before them; but they did not make known unto me the interpretation thereof.
 
-4:8 But at the last Daniel came in before me, whose name was Belteshazzar, according to the name of my God, and in whom is the spirit of the holy gods: and before him I told the dream, saying, 4:9 O Belteshazzar, master of the magicians, because I know that the spirit of the holy gods is in thee, and no secret troubleth thee, tell me the visions of my dream that I have seen, and the interpretation thereof.
+4:8 But at the last Daniel came in before me, whose name was
+Belteshazzar, according to the name of my God, and in whom is the spirit of the holy gods: and before him I told the dream, saying, 4:9 O Belteshazzar, master of the magicians, because I know that the spirit of the holy gods is in thee, and no secret troubleth thee, tell me the visions of my dream that I have seen, and the interpretation thereof.
 
 4:10 Thus were the visions of mine head in my bed; I saw, and behold a tree in the midst of the earth, and the height thereof was great.
 
@@ -35680,9 +35901,11 @@ Destroy not the wise men of Babylon: bring me in before the king, and I will she
 
 4:17 This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
-4:18 This dream I king Nebuchadnezzar have seen. Now thou, O Belteshazzar, declare the interpretation thereof, forasmuch as all the wise men of my kingdom are not able to make known unto me the interpretation: but thou art able; for the spirit of the holy gods is in thee.
+4:18 This dream I king Nebuchadnezzar have seen. Now thou, O
+Belteshazzar, declare the interpretation thereof, forasmuch as all the wise men of my kingdom are not able to make known unto me the interpretation: but thou art able; for the spirit of the holy gods is in thee.
 
-4:19 Then Daniel, whose name was Belteshazzar, was astonied for one hour, and his thoughts troubled him. The king spake, and said, Belteshazzar, let not the dream, or the interpretation thereof, trouble thee. Belteshazzar answered and said, My lord, the dream be to them that hate thee, and the interpretation thereof to thine enemies.
+4:19 Then Daniel, whose name was Belteshazzar, was astonied for one hour, and his thoughts troubled him. The king spake, and said,
+Belteshazzar, let not the dream, or the interpretation thereof, trouble thee. Belteshazzar answered and said, My lord, the dream be to them that hate thee, and the interpretation thereof to thine enemies.
 
 4:20 The tree that thou sawest, which grew, and was strong, whose height reached unto the heaven, and the sight thereof to all the earth; 4:21 Whose leaves were fair, and the fruit thereof much, and in it was meat for all; under which the beasts of the field dwelt, and upon whose branches the fowls of the heaven had their habitation: 4:22 It is thou, O king, that art grown and become strong: for thy greatness is grown, and reacheth unto heaven, and thy dominion to the end of the earth.
 
@@ -35744,7 +35967,8 @@ Destroy not the wise men of Babylon: bring me in before the king, and I will she
 
 5:27 TEKEL; Thou art weighed in the balances, and art found wanting.
 
-5:28 PERES; Thy kingdom is divided, and given to the Medes and Persians.
+5:28 PERES; Thy kingdom is divided, and given to the Medes and
+Persians.
 
 5:29 Then commanded Belshazzar, and they clothed Daniel with scarlet, and put a chain of gold about his neck, and made a proclamation concerning him, that he should be the third ruler in the kingdom.
 
@@ -35908,7 +36132,8 @@ Destroy not the wise men of Babylon: bring me in before the king, and I will she
 
 8:27 And I Daniel fainted, and was sick certain days; afterward I rose up, and did the king’s business; and I was astonished at the vision, but none understood it.
 
-9:1 In the first year of Darius the son of Ahasuerus, of the seed of the Medes, which was made king over the realm of the Chaldeans; 9:2 In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the LORD came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of Jerusalem.
+9:1 In the first year of Darius the son of Ahasuerus, of the seed of the Medes, which was made king over the realm of the Chaldeans; 9:2 In the first year of his reign I Daniel understood by books the number of the years, whereof the word of the LORD came to Jeremiah the prophet, that he would accomplish seventy years in the desolations of
+Jerusalem.
 
 9:3 And I set my face unto the Lord God, to seek by prayer and supplications, with fasting, and sackcloth, and ashes: 9:4 And I prayed unto the LORD my God, and made my confession, and said, O Lord, the great and dreadful God, keeping the covenant and mercy to them that love him, and to them that keep his commandments; 9:5 We have sinned, and have committed iniquity, and have done wickedly, and have rebelled, even by departing from thy precepts and from thy judgments: 9:6 Neither have we hearkened unto thy servants the prophets, which spake in thy name to our kings, our princes, and our fathers, and to all the people of the land.
 
@@ -36566,7 +36791,8 @@ Hath this been in your days, or even in the days of your fathers? 1:3 Tell ye yo
 
 3:11 Assemble yourselves, and come, all ye heathen, and gather yourselves together round about: thither cause thy mighty ones to come down, O LORD.
 
-3:12 Let the heathen be wakened, and come up to the valley of Jehoshaphat: for there will I sit to judge all the heathen round about.
+3:12 Let the heathen be wakened, and come up to the valley of
+Jehoshaphat: for there will I sit to judge all the heathen round about.
 
 3:13 Put ye in the sickle, for the harvest is ripe: come, get you down; for the press is full, the fats overflow; for their wickedness is great.
 
@@ -36658,7 +36884,8 @@ Amos
 
 4:10 I have sent among you the pestilence after the manner of Egypt: your young men have I slain with the sword, and have taken away your horses; and I have made the stink of your camps to come up unto your nostrils: yet have ye not returned unto me, saith the LORD.
 
-4:11 I have overthrown some of you, as God overthrew Sodom and Gomorrah, and ye were as a firebrand plucked out of the burning: yet have ye not returned unto me, saith the LORD.
+4:11 I have overthrown some of you, as God overthrew Sodom and
+Gomorrah, and ye were as a firebrand plucked out of the burning: yet have ye not returned unto me, saith the LORD.
 
 4:12 Therefore thus will I do unto thee, O Israel: and because I will do this unto thee, prepare to meet thy God, O Israel.
 
@@ -36919,7 +37146,8 @@ Micah
 
 1:4 And the mountains shall be molten under him, and the valleys shall be cleft, as wax before the fire, and as the waters that are poured down a steep place.
 
-1:5 For the transgression of Jacob is all this, and for the sins of the house of Israel. What is the transgression of Jacob? is it not Samaria? and what are the high places of Judah? are they not Jerusalem? 1:6 Therefore I will make Samaria as an heap of the field, and as plantings of a vineyard: and I will pour down the stones thereof into the valley, and I will discover the foundations thereof.
+1:5 For the transgression of Jacob is all this, and for the sins of the house of Israel. What is the transgression of Jacob? is it not Samaria? and what are the high places of Judah? are they not
+Jerusalem? 1:6 Therefore I will make Samaria as an heap of the field, and as plantings of a vineyard: and I will pour down the stones thereof into the valley, and I will discover the foundations thereof.
 
 1:7 And all the graven images thereof shall be beaten to pieces, and all the hires thereof shall be burned with the fire, and all the idols thereof will I lay desolate: for she gathered it of the hire of an harlot, and they shall return to the hire of an harlot.
 
@@ -37420,7 +37648,8 @@ Consider your ways.
 
 2:20 And again the word of the LORD came unto Haggai in the four and twentieth day of the month, saying, 2:21 Speak to Zerubbabel, governor of Judah, saying, I will shake the heavens and the earth; 2:22 And I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the heathen; and I will overthrow the chariots, and those that ride in them; and the horses and their riders shall come down, every one by the sword of his brother.
 
-2:23 In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant, the son of Shealtiel, saith the LORD, and will make thee as a signet: for I have chosen thee, saith the LORD of hosts.
+2:23 In that day, saith the LORD of hosts, will I take thee, O
+Zerubbabel, my servant, the son of Shealtiel, saith the LORD, and will make thee as a signet: for I have chosen thee, saith the LORD of hosts.
 
 Zechariah
 
@@ -37610,7 +37839,8 @@ Zechariah
 
 9:8 And I will encamp about mine house because of the army, because of him that passeth by, and because of him that returneth: and no oppressor shall pass through them any more: for now have I seen with mine eyes.
 
-9:9 Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.
+9:9 Rejoice greatly, O daughter of Zion; shout, O daughter of
+Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.
 
 9:10 And I will cut off the chariot from Ephraim, and the horse from Jerusalem, and the battle bow shall be cut off: and he shall speak peace unto the heathen: and his dominion shall be from sea even to sea, and from the river even to the ends of the earth.
 
@@ -37759,7 +37989,8 @@ Then he shall answer, Those with which I was wounded in the house of my friends.
 
 14:19 This shall be the punishment of Egypt, and the punishment of all nations that come not up to keep the feast of tabernacles.
 
-14:20 In that day shall there be upon the bells of the horses, HOLINESS UNTO THE LORD; and the pots in the LORD’s house shall be like the bowls before the altar.
+14:20 In that day shall there be upon the bells of the horses,
+HOLINESS UNTO THE LORD; and the pots in the LORD’s house shall be like the bowls before the altar.
 
 14:21 Yea, every pot in Jerusalem and in Judah shall be holiness unto the LORD of hosts: and all they that sacrifice shall come and take of them, and seethe therein: and in that day there shall be no more the Canaanite in the house of the LORD of hosts.
 
@@ -37882,7 +38113,8 @@ The Gospel According to Saint Matthew
 
 1:24 Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife: 1:25 And knew her not till she had brought forth her firstborn son: and he called his name JESUS.
 
-2:1 Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, 2:2 Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.
+2:1 Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to
+Jerusalem, 2:2 Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.
 
 2:3 When Herod the king had heard these things, he was troubled, and all Jerusalem with him.
 
@@ -37957,7 +38189,8 @@ Then he suffered him.
 
 4:11 Then the devil leaveth him, and, behold, angels came and ministered unto him.
 
-4:12 Now when Jesus had heard that John was cast into prison, he departed into Galilee; 4:13 And leaving Nazareth, he came and dwelt in Capernaum, which is upon the sea coast, in the borders of Zabulon and Nephthalim: 4:14 That it might be fulfilled which was spoken by Esaias the prophet, saying, 4:15 The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles; 4:16 The people which sat in darkness saw great light; and to them which sat in the region and shadow of death light is sprung up.
+4:12 Now when Jesus had heard that John was cast into prison, he departed into Galilee; 4:13 And leaving Nazareth, he came and dwelt in Capernaum, which is upon the sea coast, in the borders of Zabulon and Nephthalim: 4:14 That it might be fulfilled which was spoken by Esaias the prophet, saying, 4:15 The land of Zabulon, and the land of
+Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles; 4:16 The people which sat in darkness saw great light; and to them which sat in the region and shadow of death light is sprung up.
 
 4:17 From that time Jesus began to preach, and to say, Repent: for the kingdom of heaven is at hand.
 
@@ -38225,7 +38458,8 @@ Follow me. And he arose, and followed him.
 
 9:20 And, behold, a woman, which was diseased with an issue of blood twelve years, came behind him, and touched the hem of his garment: 9:21 For she said within herself, If I may but touch his garment, I shall be whole.
 
-9:22 But Jesus turned him about, and when he saw her, he said, Daughter, be of good comfort; thy faith hath made thee whole. And the woman was made whole from that hour.
+9:22 But Jesus turned him about, and when he saw her, he said,
+Daughter, be of good comfort; thy faith hath made thee whole. And the woman was made whole from that hour.
 
 9:23 And when Jesus came into the ruler’s house, and saw the minstrels and the people making a noise, 9:24 He said unto them, Give place: for the maid is not dead, but sleepeth. And they laughed him to scorn.
 
@@ -38584,11 +38818,13 @@ But wisdom is justified of her children.
 
 14:33 Then they that were in the ship came and worshipped him, saying, Of a truth thou art the Son of God.
 
-14:34 And when they were gone over, they came into the land of Gennesaret.
+14:34 And when they were gone over, they came into the land of
+Gennesaret.
 
 14:35 And when the men of that place had knowledge of him, they sent out into all that country round about, and brought unto him all that were diseased; 14:36 And besought him that they might only touch the hem of his garment: and as many as touched were made perfectly whole.
 
-15:1 Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying, 15:2 Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.
+15:1 Then came to Jesus scribes and Pharisees, which were of
+Jerusalem, saying, 15:2 Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.
 
 15:3 But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition? 15:4 For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death.
 
@@ -38874,7 +39110,8 @@ And they were exceeding sorry.
 
 20:34 So Jesus had compassion on them, and touched their eyes: and immediately their eyes received sight, and they followed him.
 
-21:1 And when they drew nigh unto Jerusalem, and were come to Bethphage, unto the mount of Olives, then sent Jesus two disciples, 21:2 Saying unto them, Go into the village over against you, and straightway ye shall find an ass tied, and a colt with her: loose them, and bring them unto me.
+21:1 And when they drew nigh unto Jerusalem, and were come to
+Bethphage, unto the mount of Olives, then sent Jesus two disciples, 21:2 Saying unto them, Go into the village over against you, and straightway ye shall find an ass tied, and a colt with her: loose them, and bring them unto me.
 
 21:3 And if any man say ought unto you, ye shall say, The Lord hath need of them; and straightway he will send them.
 
@@ -39828,7 +40065,8 @@ And she said, The head of John the Baptist.
 
 6:52 For they considered not the miracle of the loaves: for their heart was hardened.
 
-6:53 And when they had passed over, they came into the land of Gennesaret, and drew to the shore.
+6:53 And when they had passed over, they came into the land of
+Gennesaret, and drew to the shore.
 
 6:54 And when they were come out of the ship, straightway they knew him, 6:55 And ran through that whole region round about, and began to carry about in beds those that were sick, where they heard he was.
 
@@ -40346,7 +40584,8 @@ And immediately he received his sight, and followed Jesus in the way.
 
 14:43 And immediately, while he yet spake, cometh Judas, one of the twelve, and with him a great multitude with swords and staves, from the chief priests and the scribes and the elders.
 
-14:44 And he that betrayed him had given them a token, saying, Whomsoever I shall kiss, that same is he; take him, and lead him away safely.
+14:44 And he that betrayed him had given them a token, saying,
+Whomsoever I shall kiss, that same is he; take him, and lead him away safely.
 
 14:45 And as soon as he was come, he goeth straightway to him, and saith, Master, master; and kissed him.
 
@@ -40566,7 +40805,8 @@ The Gospel According to Saint Luke
 
 1:38 And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.
 
-1:39 And Mary arose in those days, and went into the hill country with haste, into a city of Juda; 1:40 And entered into the house of Zacharias, and saluted Elisabeth.
+1:39 And Mary arose in those days, and went into the hill country with haste, into a city of Juda; 1:40 And entered into the house of
+Zacharias, and saluted Elisabeth.
 
 1:41 And it came to pass, that, when Elisabeth heard the salutation of
 Mary, the babe leaped in her womb; and Elisabeth was filled with the
@@ -41456,7 +41696,8 @@ And Jesus rebuked the unclean spirit, and healed the child, and delivered him ag
 
 13:1 There were present at that season some that told him of the Galilaeans, whose blood Pilate had mingled with their sacrifices.
 
-13:2 And Jesus answering said unto them, Suppose ye that these Galilaeans were sinners above all the Galilaeans, because they suffered such things? 13:3 I tell you, Nay: but, except ye repent, ye shall all likewise perish.
+13:2 And Jesus answering said unto them, Suppose ye that these
+Galilaeans were sinners above all the Galilaeans, because they suffered such things? 13:3 I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
 13:4 Or those eighteen, upon whom the tower in Siloam fell, and slew them, think ye that they were sinners above all men that dwelt in Jerusalem? 13:5 I tell you, Nay: but, except ye repent, ye shall all likewise perish.
 
@@ -42346,7 +42587,8 @@ Philip called thee, when thou wast under the fig tree, I saw thee.
 
 2:12 After this he went down to Capernaum, he, and his mother, and his brethren, and his disciples: and they continued there not many days.
 
-2:13 And the Jews’ passover was at hand, and Jesus went up to Jerusalem.
+2:13 And the Jews’ passover was at hand, and Jesus went up to
+Jerusalem.
 
 2:14 And found in the temple those that sold oxen and sheep and doves, and the changers of money sitting: 2:15 And when he had made a scourge of small cords, he drove them all out of the temple, and the sheep, and the oxen; and poured out the changers’ money, and overthrew the tables; 2:16 And said unto them that sold doves, Take these things hence; make not my Father’s house an house of merchandise.
 
@@ -42488,7 +42730,8 @@ Philip called thee, when thou wast under the fig tree, I saw thee.
 
 4:45 Then when he was come into Galilee, the Galilaeans received him, having seen all the things that he did at Jerusalem at the feast: for they also went unto the feast.
 
-4:46 So Jesus came again into Cana of Galilee, where he made the water wine. And there was a certain nobleman, whose son was sick at Capernaum.
+4:46 So Jesus came again into Cana of Galilee, where he made the water wine. And there was a certain nobleman, whose son was sick at
+Capernaum.
 
 4:47 When he heard that Jesus was come out of Judaea into Galilee, he went unto him, and besought him that he would come down, and heal his son: for he was at the point of death.
 
@@ -43069,7 +43312,8 @@ Abraham is dead, and the prophets; and thou sayest, If a man keep my saying, he 
 
 11:42 And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.
 
-11:43 And when he thus had spoken, he cried with a loud voice, Lazarus, come forth.
+11:43 And when he thus had spoken, he cried with a loud voice,
+Lazarus, come forth.
 
 11:44 And he that was dead came forth, bound hand and foot with graveclothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go.
 
@@ -43909,7 +44153,8 @@ The Acts of the Apostles
 
 5:33 When they heard that, they were cut to the heart, and took counsel to slay them.
 
-5:34 Then stood there up one in the council, a Pharisee, named Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space; 5:35 And said unto them, Ye men of Israel, take heed to yourselves what ye intend to do as touching these men.
+5:34 Then stood there up one in the council, a Pharisee, named
+Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space; 5:35 And said unto them, Ye men of Israel, take heed to yourselves what ye intend to do as touching these men.
 
 5:36 For before these days rose up Theudas, boasting himself to be somebody; to whom a number of men, about four hundred, joined themselves: who was slain; and all, as many as obeyed him, were scattered, and brought to nought.
 
@@ -43931,7 +44176,8 @@ The Acts of the Apostles
 
 6:4 But we will give ourselves continually to prayer, and to the ministry of the word.
 
-6:5 And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch: 6:6 Whom they set before the apostles: and when they had prayed, they laid their hands on them.
+6:5 And the saying pleased the whole multitude: and they chose
+Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch: 6:6 Whom they set before the apostles: and when they had prayed, they laid their hands on them.
 
 6:7 And the word of God increased; and the number of the disciples multiplied in Jerusalem greatly; and a great company of the priests were obedient to the faith.
 
@@ -44097,7 +44343,8 @@ And he answered and said, I believe that Jesus Christ is the Son of God.
 
 9:7 And the men which journeyed with him stood speechless, hearing a voice, but seeing no man.
 
-9:8 And Saul arose from the earth; and when his eyes were opened, he saw no man: but they led him by the hand, and brought him into Damascus.
+9:8 And Saul arose from the earth; and when his eyes were opened, he saw no man: but they led him by the hand, and brought him into
+Damascus.
 
 9:9 And he was three days without sight, and neither did eat nor drink.
 
@@ -44400,7 +44647,8 @@ Jerusalem.
 
 13:49 And the word of the Lord was published throughout all the region.
 
-13:50 But the Jews stirred up the devout and honourable women, and the chief men of the city, and raised persecution against Paul and Barnabas, and expelled them out of their coasts.
+13:50 But the Jews stirred up the devout and honourable women, and the chief men of the city, and raised persecution against Paul and
+Barnabas, and expelled them out of their coasts.
 
 13:51 But they shook off the dust of their feet against them, and came unto Iconium.
 
@@ -44620,7 +44868,9 @@ And he came out the same hour.
 
 17:34 Howbeit certain men clave unto him, and believed: among the which was Dionysius the Areopagite, and a woman named Damaris, and others with them.
 
-18:1 After these things Paul departed from Athens, and came to Corinth; 18:2 And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that Claudius had commanded all Jews to depart from Rome:) and came unto them.
+18:1 After these things Paul departed from Athens, and came to
+Corinth; 18:2 And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that
+Claudius had commanded all Jews to depart from Rome:) and came unto them.
 
 18:3 And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.
 
@@ -44811,7 +45061,8 @@ Timotheus; and of Asia, Tychicus and Trophimus.
 
 21:6 And when we had taken our leave one of another, we took ship; and they returned home again.
 
-21:7 And when we had finished our course from Tyre, we came to Ptolemais, and saluted the brethren, and abode with them one day.
+21:7 And when we had finished our course from Tyre, we came to
+Ptolemais, and saluted the brethren, and abode with them one day.
 
 21:8 And the next day we that were of Paul’s company departed, and came unto Caesarea: and we entered into the house of Philip the evangelist, which was one of the seven; and abode with him.
 
@@ -44823,7 +45074,8 @@ Timotheus; and of Asia, Tychicus and Trophimus.
 
 21:12 And when we heard these things, both we, and they of that place, besought him not to go up to Jerusalem.
 
-21:13 Then Paul answered, What mean ye to weep and to break mine heart? for I am ready not to be bound only, but also to die at Jerusalem for the name of the Lord Jesus.
+21:13 Then Paul answered, What mean ye to weep and to break mine heart? for I am ready not to be bound only, but also to die at
+Jerusalem for the name of the Lord Jesus.
 
 21:14 And when he would not be persuaded, we ceased, saying, The will of the Lord be done.
 
@@ -44915,7 +45167,8 @@ Timotheus; and of Asia, Tychicus and Trophimus.
 
 23:2 And the high priest Ananias commanded them that stood by him to smite him on the mouth.
 
-23:3 Then said Paul unto him, God shall smite thee, thou whited wall: for sittest thou to judge me after the law, and commandest me to be smitten contrary to the law? 23:4 And they that stood by said, Revilest thou God’s high priest? 23:5 Then said Paul, I wist not, brethren, that he was the high priest: for it is written, Thou shalt not speak evil of the ruler of thy people.
+23:3 Then said Paul unto him, God shall smite thee, thou whited wall: for sittest thou to judge me after the law, and commandest me to be smitten contrary to the law? 23:4 And they that stood by said,
+Revilest thou God’s high priest? 23:5 Then said Paul, I wist not, brethren, that he was the high priest: for it is written, Thou shalt not speak evil of the ruler of thy people.
 
 23:6 But when Paul perceived that the one part were Sadducees, and the other Pharisees, he cried out in the council, Men and brethren, I am a Pharisee, the son of a Pharisee: of the hope and resurrection of the dead I am called in question.
 
@@ -45100,7 +45353,8 @@ Then Paul stretched forth the hand, and answered for himself: 26:2 I think mysel
 
 27:1 And when it was determined that we should sail into Italy, they delivered Paul and certain other prisoners unto one named Julius, a centurion of Augustus’ band.
 
-27:2 And entering into a ship of Adramyttium, we launched, meaning to sail by the coasts of Asia; one Aristarchus, a Macedonian of Thessalonica, being with us.
+27:2 And entering into a ship of Adramyttium, we launched, meaning to sail by the coasts of Asia; one Aristarchus, a Macedonian of
+Thessalonica, being with us.
 
 27:3 And the next day we touched at Sidon. And Julius courteously entreated Paul, and gave him liberty to go unto his friends to refresh himself.
 
@@ -45194,7 +45448,8 @@ And so it came to pass, that they escaped all safe to land.
 
 28:12 And landing at Syracuse, we tarried there three days.
 
-28:13 And from thence we fetched a compass, and came to Rhegium: and after one day the south wind blew, and we came the next day to Puteoli: 28:14 Where we found brethren, and were desired to tarry with them seven days: and so we went toward Rome.
+28:13 And from thence we fetched a compass, and came to Rhegium: and after one day the south wind blew, and we came the next day to
+Puteoli: 28:14 Where we found brethren, and were desired to tarry with them seven days: and so we went toward Rome.
 
 28:15 And from thence, when the brethren heard of us, they came to meet us as far as Appii forum, and The three taverns: whom when Paul saw, he thanked God, and took courage.
 
@@ -46140,7 +46395,8 @@ The First Epistle of Paul the Apostle to the Corinthians
 
 10:27 If any of them that believe not bid you to a feast, and ye be disposed to go; whatsoever is set before you, eat, asking no question for conscience sake.
 
-10:28 But if any man say unto you, This is offered in sacrifice unto idols, eat not for his sake that shewed it, and for conscience sake: for the earth is the Lord’s, and the fulness thereof: 10:29 Conscience, I say, not thine own, but of the other: for why is my liberty judged of another man’s conscience? 10:30 For if I by grace be a partaker, why am I evil spoken of for that for which I give thanks? 10:31 Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God.
+10:28 But if any man say unto you, This is offered in sacrifice unto idols, eat not for his sake that shewed it, and for conscience sake: for the earth is the Lord’s, and the fulness thereof: 10:29
+Conscience, I say, not thine own, but of the other: for why is my liberty judged of another man’s conscience? 10:30 For if I by grace be a partaker, why am I evil spoken of for that for which I give thanks? 10:31 Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God.
 
 10:32 Give none offence, neither to the Jews, nor to the Gentiles, nor to the church of God: 10:33 Even as I please all men in all things, not seeking mine own profit, but the profit of many, that they may be saved.
 
@@ -46448,7 +46704,8 @@ Jesus is the Lord, but by the Holy Ghost.
 
 16:15 I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and that they have addicted themselves to the ministry of the saints,) 16:16 That ye submit yourselves unto such, and to every one that helpeth with us, and laboureth.
 
-16:17 I am glad of the coming of Stephanas and Fortunatus and Achaicus: for that which was lacking on your part they have supplied.
+16:17 I am glad of the coming of Stephanas and Fortunatus and
+Achaicus: for that which was lacking on your part they have supplied.
 
 16:18 For they have refreshed my spirit and yours: therefore acknowledge ye them that are such.
 
@@ -46458,7 +46715,8 @@ Jesus is the Lord, but by the Holy Ghost.
 
 16:21 The salutation of me Paul with mine own hand.
 
-16:22 If any man love not the Lord Jesus Christ, let him be Anathema Maranatha.
+16:22 If any man love not the Lord Jesus Christ, let him be
+Anathema Maranatha.
 
 16:23 The grace of our Lord Jesus Christ be with you.
 
@@ -46482,7 +46740,8 @@ The Second Epistle of Paul the Apostle to the Corinthians
 
 1:13 For we write none other things unto you, than what ye read or acknowledge; and I trust ye shall acknowledge even to the end; 1:14 As also ye have acknowledged us in part, that we are your rejoicing, even as ye also are ours in the day of the Lord Jesus.
 
-1:15 And in this confidence I was minded to come unto you before, that ye might have a second benefit; 1:16 And to pass by you into Macedonia, and to come again out of Macedonia unto you, and of you to be brought on my way toward Judaea.
+1:15 And in this confidence I was minded to come unto you before, that ye might have a second benefit; 1:16 And to pass by you into
+Macedonia, and to come again out of Macedonia unto you, and of you to be brought on my way toward Judaea.
 
 1:17 When I therefore was thus minded, did I use lightness? or the things that I purpose, do I purpose according to the flesh, that with me there should be yea yea, and nay nay? 1:18 But as God is true, our word toward you was not yea and nay.
 
@@ -46973,7 +47232,8 @@ Christ.
 
 4:24 Which things are an allegory: for these are the two covenants; the one from the mount Sinai, which gendereth to bondage, which is Agar.
 
-4:25 For this Agar is mount Sinai in Arabia, and answereth to Jerusalem which now is, and is in bondage with her children.
+4:25 For this Agar is mount Sinai in Arabia, and answereth to
+Jerusalem which now is, and is in bondage with her children.
 
 4:26 But Jerusalem which is above is free, which is the mother of us all.
 
@@ -47098,7 +47358,8 @@ The Epistle of Paul the Apostle to the Ephesians
 
 2:19 Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God; 2:20 And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone; 2:21 In whom all the building fitly framed together groweth unto an holy temple in the Lord: 2:22 In whom ye also are builded together for an habitation of God through the Spirit.
 
-3:1 For this cause I Paul, the prisoner of Jesus Christ for you Gentiles, 3:2 If ye have heard of the dispensation of the grace of God which is given me to you-ward: 3:3 How that by revelation he made known unto me the mystery; (as I wrote afore in few words, 3:4 Whereby, when ye read, ye may understand my knowledge in the mystery of Christ) 3:5 Which in other ages was not made known unto the sons of men, as it is now revealed unto his holy apostles and prophets by the Spirit; 3:6 That the Gentiles should be fellowheirs, and of the same body, and partakers of his promise in Christ by the gospel: 3:7 Whereof I was made a minister, according to the gift of the grace of God given unto me by the effectual working of his power.
+3:1 For this cause I Paul, the prisoner of Jesus Christ for you Gentiles, 3:2 If ye have heard of the dispensation of the grace of God which is given me to you-ward: 3:3 How that by revelation he made known unto me the mystery; (as I wrote afore in few words, 3:4
+Whereby, when ye read, ye may understand my knowledge in the mystery of Christ) 3:5 Which in other ages was not made known unto the sons of men, as it is now revealed unto his holy apostles and prophets by the Spirit; 3:6 That the Gentiles should be fellowheirs, and of the same body, and partakers of his promise in Christ by the gospel: 3:7 Whereof I was made a minister, according to the gift of the grace of God given unto me by the effectual working of his power.
 
 3:8 Unto me, who am less than the least of all saints, is this grace given, that I should preach among the Gentiles the unsearchable riches of Christ; 3:9 And to make all men see what is the fellowship of the mystery, which from the beginning of the world hath been hid in God, who created all things by Jesus Christ: 3:10 To the intent that now unto the principalities and powers in heavenly places might be known by the church the manifold wisdom of God, 3:11 According to the eternal purpose which he purposed in Christ Jesus our Lord: 3:12 In whom we have boldness and access with confidence by the faith of him.
 
@@ -47340,7 +47601,8 @@ The Epistle of Paul the Apostle to the Philippians
 
 4:17 Not because I desire a gift: but I desire fruit that may abound to your account.
 
-4:18 But I have all, and abound: I am full, having received of Epaphroditus the things which were sent from you, an odour of a sweet smell, a sacrifice acceptable, wellpleasing to God.
+4:18 But I have all, and abound: I am full, having received of
+Epaphroditus the things which were sent from you, an odour of a sweet smell, a sacrifice acceptable, wellpleasing to God.
 
 4:19 But my God shall supply all your need according to his riches in glory by Christ Jesus.
 
@@ -47465,7 +47727,8 @@ Christ.
 
 1:7 So that ye were ensamples to all that believe in Macedonia and Achaia.
 
-1:8 For from you sounded out the word of the Lord not only in Macedonia and Achaia, but also in every place your faith to God-ward is spread abroad; so that we need not to speak any thing.
+1:8 For from you sounded out the word of the Lord not only in
+Macedonia and Achaia, but also in every place your faith to God-ward is spread abroad; so that we need not to speak any thing.
 
 1:9 For they themselves shew of us what manner of entering in we had unto you, and how ye turned to God from idols to serve the living and true God; 1:10 And to wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come.
 
@@ -47581,7 +47844,8 @@ Christ.
 
 The Second Epistle of Paul the Apostle to the Thessalonians
 
-1:1 Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ: 1:2 Grace unto you, and peace, from God our Father and the Lord Jesus Christ.
+1:1 Paul, and Silvanus, and Timotheus, unto the church of the
+Thessalonians in God our Father and the Lord Jesus Christ: 1:2 Grace unto you, and peace, from God our Father and the Lord Jesus Christ.
 
 1:3 We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth; 1:4 So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure: 1:5 Which is a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer: 1:6 Seeing it is a righteous thing with God to recompense tribulation to them that trouble you; 1:7 And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels, 1:8 In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ: 1:9 Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power; 1:10 When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.
 
@@ -47929,7 +48193,8 @@ The Epistle of Paul the Apostle to Titus
 
 1:10 For there are many unruly and vain talkers and deceivers, specially they of the circumcision: 1:11 Whose mouths must be stopped, who subvert whole houses, teaching things which they ought not, for filthy lucre’s sake.
 
-1:12 One of themselves, even a prophet of their own, said, The Cretians are alway liars, evil beasts, slow bellies.
+1:12 One of themselves, even a prophet of their own, said, The
+Cretians are alway liars, evil beasts, slow bellies.
 
 1:13 This witness is true. Wherefore rebuke them sharply, that they may be sound in the faith; 1:14 Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
 
@@ -48128,7 +48393,8 @@ But now we see not yet all things put under him.
 
 6:16 For men verily swear by the greater: and an oath for confirmation is to them an end of all strife.
 
-6:17 Wherein God, willing more abundantly to shew unto the heirs of promise the immutability of his counsel, confirmed it by an oath: 6:18 That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us: 6:19 Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil; 6:20 Whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of Melchisedec.
+6:17 Wherein God, willing more abundantly to shew unto the heirs of promise the immutability of his counsel, confirmed it by an oath: 6:18 That by two immutable things, in which it was impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us: 6:19 Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil; 6:20 Whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of
+Melchisedec.
 
 7:1 For this Melchisedec, king of Salem, priest of the most high God, who met Abraham returning from the slaughter of the kings, and blessed him; 7:2 To whom also Abraham gave a tenth part of all; first being by interpretation King of righteousness, and after that also King of Salem, which is, King of peace; 7:3 Without father, without mother, without descent, having neither beginning of days, nor end of life; but made like unto the Son of God; abideth a priest continually.
 
@@ -48347,7 +48613,8 @@ But now we see not yet all things put under him.
 
 12:17 For ye know how that afterward, when he would have inherited the blessing, he was rejected: for he found no place of repentance, though he sought it carefully with tears.
 
-12:18 For ye are not come unto the mount that might be touched, and that burned with fire, nor unto blackness, and darkness, and tempest, 12:19 And the sound of a trumpet, and the voice of words; which voice they that heard intreated that the word should not be spoken to them any more: 12:20 (For they could not endure that which was commanded, And if so much as a beast touch the mountain, it shall be stoned, or thrust through with a dart: 12:21 And so terrible was the sight, that Moses said, I exceedingly fear and quake:) 12:22 But ye are come unto mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, 12:23 To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect, 12:24 And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel.
+12:18 For ye are not come unto the mount that might be touched, and that burned with fire, nor unto blackness, and darkness, and tempest, 12:19 And the sound of a trumpet, and the voice of words; which voice they that heard intreated that the word should not be spoken to them any more: 12:20 (For they could not endure that which was commanded, And if so much as a beast touch the mountain, it shall be stoned, or thrust through with a dart: 12:21 And so terrible was the sight, that Moses said, I exceedingly fear and quake:) 12:22 But ye are come unto mount Sion, and unto the city of the living God, the heavenly
+Jerusalem, and to an innumerable company of angels, 12:23 To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect, 12:24 And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel.
 
 12:25 See that ye refuse not him that speaketh. For if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven: 12:26 Whose voice then shook the earth: but now he hath promised, saying, Yet once more I shake not the earth only, but also heaven.
 
@@ -49080,7 +49347,8 @@ The Revelation of Saint John the Divine
 
 2:5 Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place, except thou repent.
 
-2:6 But this thou hast, that thou hatest the deeds of the Nicolaitanes, which I also hate.
+2:6 But this thou hast, that thou hatest the deeds of the
+Nicolaitanes, which I also hate.
 
 2:7 He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life, which is in the midst of the paradise of God.
 
@@ -49094,7 +49362,8 @@ The Revelation of Saint John the Divine
 
 2:14 But I have a few things against thee, because thou hast there them that hold the doctrine of Balaam, who taught Balac to cast a stumblingblock before the children of Israel, to eat things sacrificed unto idols, and to commit fornication.
 
-2:15 So hast thou also them that hold the doctrine of the Nicolaitanes, which thing I hate.
+2:15 So hast thou also them that hold the doctrine of the
+Nicolaitanes, which thing I hate.
 
 2:16 Repent; or else I will come unto thee quickly, and will fight against them with the sword of my mouth.
 

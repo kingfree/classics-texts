@@ -33,7 +33,8 @@ Bonbon
 
 HENRY    FROWDE
 
-Oxford  University  Press  Warehouse Amen  Corner,  E.G.
+Oxford  University  Press  Warehouse
+Amen  Corner,  E.G.
 
 ({lew  ^crft
 
@@ -90,7 +91,8 @@ TO
 
 FREDERIC   SEEBOHM
 
-AUTHOR  OF  'the  OXFORD  REFORMERS* AND  TO
+AUTHOR  OF  'the  OXFORD  REFORMERS*
+AND  TO
 
 FREDERICK  W.  WALKER,  M.A.
 
@@ -115,7 +117,8 @@ I    have   endeavoured   to   illustrate   the   bearing   of  the
 viii  PREFACE.
 
 Utopia  on  some  of  the  great  questions  of  the  day,  by studying  the  circumstances  amidst  which  it  was  composed.
-It  is  now  the  fashion,  in  some  quarters,  to  try  to  detach More  as  far  as  possible  from  the  great  movement  known as  the  Humanist.  And  certainly,  if  the  only  accredited representatives  of  that  movement  were  such  men  as Poggio  and  Filelfo,  or  even  as  Politian  and  Valla,  More could  have  had  but  small  sympathy  with  it.  But  that great  tide  of  reawakening  thought  and  energy  flowed  in many  channels.  Many  others  besides  those  mentioned drank  of  its  streams,  and  found  them  not  Circean.  And  if it  is  fair  to  cite  More's  later  writings  to  prove  that  he never  could  have  really  held  some  of  the  opinions  which he  seems  to  advocate  in  the  Utopia,  it  is  at  least  as  fair  to la}^  stress  on  the  time  and  circumstances  of  its  origin.  It was  written — the  greater  part  of  it,  at  least — at  Antwerp, a  city  than  which  no  other  in  the  Netherlands,  according to  Ullmann,  was  more  deeply  imbued  with  the  spirit  of  the Reformation.  If  it  was  not  a  true  child  of  the  Renaissance, it  was  ushered  into  the  world  with  all  the  credentials of  such  a  birth.  It  had  commendatory  verses  hung about  it  by  Cornehus  Schreiber  of  Alst,  who  five  years later  was  in  prison  at  Brussels  for  heresy ;  and  by  Gerhard Geldenhaur  of  Nimeguen,  who  had  already  published what  More  calls  biting  satires  upon  the  religious  orders, and  who,  after  being  himself  a  monk,  embraced  the  reformed faith,  and  died  a  married  layman.  On  its  second appearance,  the  Utopia  was  prefaced  by  a  long  letter  from Bude,  the  restorer  of  Greek  learning  in  France ;  who,  as such,  was  suspected  by  many  of  a  leaning  to  heretical opinions ;  and  who  had  at  any  rate  inserted,  in  a  work preceding  More's  by  a  year  or  two,  a  very  bitter,  and  not very  generous,  invective  on  the  lately  deceased  Pontiff, Julius  II.
+It  is  now  the  fashion,  in  some  quarters,  to  try  to  detach More  as  far  as  possible  from  the  great  movement  known as  the  Humanist.  And  certainly,  if  the  only  accredited representatives  of  that  movement  were  such  men  as
+Poggio  and  Filelfo,  or  even  as  Politian  and  Valla,  More could  have  had  but  small  sympathy  with  it.  But  that great  tide  of  reawakening  thought  and  energy  flowed  in many  channels.  Many  others  besides  those  mentioned drank  of  its  streams,  and  found  them  not  Circean.  And  if it  is  fair  to  cite  More's  later  writings  to  prove  that  he never  could  have  really  held  some  of  the  opinions  which he  seems  to  advocate  in  the  Utopia,  it  is  at  least  as  fair  to la}^  stress  on  the  time  and  circumstances  of  its  origin.  It was  written — the  greater  part  of  it,  at  least — at  Antwerp, a  city  than  which  no  other  in  the  Netherlands,  according to  Ullmann,  was  more  deeply  imbued  with  the  spirit  of  the Reformation.  If  it  was  not  a  true  child  of  the  Renaissance, it  was  ushered  into  the  world  with  all  the  credentials of  such  a  birth.  It  had  commendatory  verses  hung about  it  by  Cornehus  Schreiber  of  Alst,  who  five  years later  was  in  prison  at  Brussels  for  heresy ;  and  by  Gerhard Geldenhaur  of  Nimeguen,  who  had  already  published what  More  calls  biting  satires  upon  the  religious  orders, and  who,  after  being  himself  a  monk,  embraced  the  reformed faith,  and  died  a  married  layman.  On  its  second appearance,  the  Utopia  was  prefaced  by  a  long  letter  from Bude,  the  restorer  of  Greek  learning  in  France ;  who,  as such,  was  suspected  by  many  of  a  leaning  to  heretical opinions ;  and  who  had  at  any  rate  inserted,  in  a  work preceding  More's  by  a  year  or  two,  a  very  bitter,  and  not very  generous,  invective  on  the  lately  deceased  Pontiff, Julius  II.
 
 That  this  setting,  so  to  call  it,  of  the   Utopia  may  be
 
@@ -134,8 +137,11 @@ X  PREFACE.
 
 these  transcripts,  the  only  alteration  permitted  has  been expanding  the  contractions,  and  occasionally  readjusting the  division  of  sentences.
 
-No  student  of  the  period  of  English  history  in  which More  lived  can  fail  to  own  his  obligations  to  the Calendars  of  Letters  and  Papers  of  Henry  the  Eighth's reign  made  by  the  late  Professor  Brewer,  and  to  the  valuable Introductions  prefixed  to  them.  For  my  special subject  I  havC;  besides  these,  found  great  assistance  in Dr.  Lumby's  excellent  edition  of  the  Utopia^  and  in  the bibliographical  Introduction  to  Professor  Arber's  reprint.
-Both  of  these,  however,  deal  only  with  the  English translation.  To  Mr.  Seebohm's  Oxford  Reformers  I  am much  indebted,  not  now  for  the  first  time.  The  edition I  have  used  of  it  is  the  second.  I  have  also  derived much  benefit  from  Father  Bridgett's  recently  published Lfe  and  Writings  of  Sir  Thomas  More,  It  is  the  work of  one  w^ell  acquainted  with  his  subject,  and  is  pervaded by  a  candid  spirit.  I  could  wish  that  the  chapter  on
+No  student  of  the  period  of  English  history  in  which
+More  lived  can  fail  to  own  his  obligations  to  the
+Calendars  of  Letters  and  Papers  of  Henry  the  Eighth's reign  made  by  the  late  Professor  Brewer,  and  to  the  valuable Introductions  prefixed  to  them.  For  my  special subject  I  havC;  besides  these,  found  great  assistance  in Dr.  Lumby's  excellent  edition  of  the  Utopia^  and  in  the bibliographical  Introduction  to  Professor  Arber's  reprint.
+Both  of  these,  however,  deal  only  with  the  English translation.  To  Mr.  Seebohm's  Oxford  Reformers  I  am much  indebted,  not  now  for  the  first  time.  The  edition I  have  used  of  it  is  the  second.  I  have  also  derived much  benefit  from  Father  Bridgett's  recently  published
+Lfe  and  Writings  of  Sir  Thomas  More,  It  is  the  work of  one  w^ell  acquainted  with  his  subject,  and  is  pervaded by  a  candid  spirit.  I  could  wish  that  the  chapter  on
 the   Utopia  had  been  fuller.
 
 For  the  loan  of  scarce  books  my  thanks  are  due  in several  quarters.  The  use  of  a  copy  of  the  rare  folio edition  of  More's  English  Works  has  been  allowed  me  by the  kindness  of  the  Master  of  the  Library  of  Gray's  Inn, John  Archibald  Russell,  Esq.,  Q.C.  For  the  like  use  of a  copy  of  Robynson's  second  edition,  and  of  the  Paris edition  of  1517,  I  am  indebted  to  the  kindness  of  Professor John  E.  B.  Mayor,  and  the  Librarian  of  my  own  College, Mr.  J.  Bass  Mullinger.  Through  the  courtesy  of  the  late Dr.  Sieber  and  his  assistants,  I  had  the  privilege,  in  the autumn  of  1891,  of  inspecting  some  early  copies  of  the Utopia  in  the  University  Library  at  Basle ;  among  them being  one  that  had  belonged  to  Froben's  old  masters  in his  craft,  the  Amerbachs,  bearing  their  autographs  and
@@ -220,7 +226,8 @@ CONTENTS.
 
 THE   UTOPIA.
 
-The  Fyrste  Boke The  Second  Boke
+The  Fyrste  Boke
+The  Second  Boke
 
 Chapter  I.     Introductor}'
 
@@ -245,7 +252,8 @@ Of  Scyences,  Craftes  and  Occupatyons
 
 Of  their  Lyuing  and  mutuall  Conuersation together
 
-Of  their  lorneying  or  trauaylynge  a  brode, W3'th  dyuers  other  matters  cunnyngly reasoned  &.  wittilie  discussed
+Of  their  lorneying  or  trauaylynge  a  brode,
+W3'th  dyuers  other  matters  cunnyngly reasoned  &.  wittilie  discussed
 
 Of  Bondemen,  Sicke  Persons,  Wedlocke, and  diners  other  Matters  ....
 
@@ -403,7 +411,8 @@ Augustine's   De  Civitate  Dei,   in  the  church  of  St.   Lawrence,
 
 Jewry.  The  subject  and  the  place  aUke  (though  his  old  tutor, Grocyn,  was  rector  of  the  parish)  have  seemed  unusual  for a  young  student  of  an  Inn  of  Court  to  choose.  If  we  connect it  with  More's  former  studies  at  Oxford,  and  with  the  tidings ever  pouring  in  of  discoveries  in  a  new  world,  we  may  perhaps discern  more  reasons  for  the  choice.  The  subject  of  an  ideal commonwealth  was  doubtless  working  in  More's  mind  years before  the  Utopia  took  form.
 
-After  his  call  to  the  Bar,  More  was  made  'reader'  at Furnivall's  Inn  for  three  years  or  longer;  and  it  must  have been  about  this  time  that  he  passed  through  a  period  of suspense  and  inward  struggle,  as  to  his  ultimate  choice  of a  profession.  His  success  in  legal  studies,  no  less  than  his father's  strong  wish,  might  seem  to  have  already  decided  this for  him.  But  it  is  no  uncommon  experience  for  a  season  of doubt  and  unsettlement  to  ensue,  when  the  excitement  is  over of  working  for  a  high  degree  at  the  University,  or  surmounting the  first  barriers  of  a  learned  profession.  At  any  rate.  More was  now  strongly  drawn  to  the  priesthood,  and  for  '  about  four years,'  Roper  tells  us,  lived  as  a  sort  of  unprofessed  brother of  the  London  Charterhouse.  He  had  thoughts  of  being ordained,  Stapleton  tells  us,  along  with  his  friend  Lily  \  What diverted  both  the  friends  from  this  course,  we  can  only  conjecture. Colet,  we  are  expressly  told,  advised  More  to  marry.
+After  his  call  to  the  Bar,  More  was  made  'reader'  at
+Furnivall's  Inn  for  three  years  or  longer;  and  it  must  have been  about  this  time  that  he  passed  through  a  period  of suspense  and  inward  struggle,  as  to  his  ultimate  choice  of a  profession.  His  success  in  legal  studies,  no  less  than  his father's  strong  wish,  might  seem  to  have  already  decided  this for  him.  But  it  is  no  uncommon  experience  for  a  season  of doubt  and  unsettlement  to  ensue,  when  the  excitement  is  over of  working  for  a  high  degree  at  the  University,  or  surmounting the  first  barriers  of  a  learned  profession.  At  any  rate.  More was  now  strongly  drawn  to  the  priesthood,  and  for  '  about  four years,'  Roper  tells  us,  lived  as  a  sort  of  unprofessed  brother of  the  London  Charterhouse.  He  had  thoughts  of  being ordained,  Stapleton  tells  us,  along  with  his  friend  Lily  \  What diverted  both  the  friends  from  this  course,  we  can  only  conjecture. Colet,  we  are  expressly  told,  advised  More  to  marry.
 His  own  feelings,  Erasmus  tells  us,  prompted  him  to  that  as the  wiser  and  safer,  though  not  the  ideally  loftier,  course.
 And  so  m  1505  he  married  Jane  Colt,  of  Newhall,  in  Essex.
 Lily  also  married,  probably  before  his  friend  ^.
@@ -433,17 +442,26 @@ The  tangible  form  it  took  was  the  composition  of  epigrams, and  the  tr
 But  More's  selection  from  the  old  Greek  satirist  was  probably made  with  a  deeper  object.  The  very  titles  of  two  of  the  three dialogues  chosen  are  suggestive :  Cynicus  and  Philopseudes.
 His  attraction  to  the  first  of  these  he  justifies  by  the  example of  St.  Chrysostom,  who  had  incorporated  a  large  portion  of it  in  a  homily  on  St.  John.  The  second  he  commends  as specially  useful  for  his  own  generation.  '  This  profit,  at  any rate,'  he  says  in  his  dedicatory  letter  to  Ruthall,  afterwards Bishop  of  Durham^,  'the  Dialogue  will  bring  us,  that  we  shall
 
-p.  416,  points  out  that  no  parliament was  held  in  1502,  the  year  in  which More  is  sometimes  said  to  have opposed  the  demand  in  question.  As the  grant  was  actually  made  in  1504, he  thinks  that  More  'probably  was instrumental  in  limiting  the  sum.'
+p.  416,  points  out  that  no  parliament was  held  in  1502,  the  year  in  which
+More  is  sometimes  said  to  have opposed  the  demand  in  question.  As the  grant  was  actually  made  in  1504, he  thinks  that  More  'probably  was instrumental  in  limiting  the  sum.'
 
 ^  See  Bridgett's  Life,  p.  44.
 
 2  These  were  printed  at  Paris,  '  in aedibus  Ascensianis,'  in  the  following year,  1506,  under  the  title  of  Luciani
 compluria    otusciila,     &c.       See    the
 
-Bihliotheca  Erasmtatia,  now  being compiled  by  M.  Vander  Haeghen, Librarian  of  the  University  of  Ghent.
-They  were  reprinted  in  1512  and 15 16.  The  first  edition  of  Erasmus's Epigiamniata  was  also  in  1506,  at Strasbourg.
+Bihliotheca  Erasmtatia,  now  being
+compiled  by  M.  Vander  Haeghen,
+Librarian  of  the  University  of  Ghent.
+They  were  reprinted  in  1512  and
+15 16.  The  first  edition  of  Erasmus's
+Epigiamniata  was  also  in  1506,  at
+Strasbourg.
 
-^  The  letter  is  included  in  the Lucnhrationes,  1563,  pp.  273-7.  Bishop Ruthall  was  the  founder  of  Cirencester school.
+^  The  letter  is  included  in  the
+Lucnhrationes,  1563,  pp.  273-7.  Bishop
+Ruthall  was  the  founder  of  Ciren-
+cester school.
 
 §  i]  MORE'S  EARLY  LIFE.  xxiii
 
@@ -596,21 +614,32 @@ But  popular  passions  were  too  strong.
 
 In  1518,  if  not  before,  he  was  made  Master  of  Requests,  and sworn  of  the  Privy  Council ;  in  1520  he  attended  the  King  to the  Field  of  the  Cloth  of  Gold  \  where  he  would  have  abundant opportunity  for  recalling  some  of  the  sentiments  expressed  in his  romance ;  in  1521  he  was  knighted  '^  and  made  Under-Treasurer ;  in  1523  he  removed  to  his  final  home  at  Chelsea, where  he  lived  the  almost  Utopian  life  that  Erasmus  has  so charmingly  described  ^ ;  the  same  year  he  was  made  Speaker  of the  House  of  Commons  ;  in  1529  (Oct.  29)  he  was  made  Lord High  Chancellor,  an  office  which  he  resigned  in  1532  (May  6)  ; in  1534  came  his  refusal  of  the  Oath  of  Supremacy,  and  committal to  the  Tower ;  and  in  1535  his  trial  and  execution (July  6)*,  an  act  which  will  ever  be  a  stain  on  the  memory  of Henry  VIII.
 
-'  See  the  Rutland  Papers  ^Camden Society's  Publications),  1842,  p.  33, where  Mere's  name  comes  among  the Esquires.  On  June  6, 1522  {tb.  p.  95 n.), he  is  '  one  Sir  Thomas  More,  Kmg/it, and  well  learned.'
+'  See  the  Rutland  Papers  ^Camden
+Society's  Publications),  1842,  p.  33, where  Mere's  name  comes  among  the
+Esquires.  On  June  6, 1522  {tb.  p.  95 n.), he  is  '  one  Sir  Thomas  More,  Kmg/it, and  well  learned.'
 
-^  For  the  date,  which  has  often been  incorrectly  given,  see  the  correspondence in  Notes  and  Queries, July  18,  1891,  p.  46;  and  also  the preceding  note.
+^  For  the  date,  which  has  often been  incorrectly  given,  see  the  correspondence in  Notes  and  Queries,
+July  18,  1891,  p.  46;  and  also  the preceding  note.
 
-^  The  date  of  Erasmus's  letter  to Bude,  in  which  this  description  occurs, is  given  as  1521  (Jortin,  i.  260;  iii. 68).  This,  if  correct,  would  make  the letter  too  early  to  refer  to  Chelsea.
+^  The  date  of  Erasmus's  letter  to
+Bude,  in  which  this  description  occurs, is  given  as  1521  (Jortin,  i.  260;  iii. 68).  This,  if  correct,  would  make  the letter  too  early  to  refer  to  Chelsea.
 But  a  date  two  years  later  would  remove the  difficulty  caused  by  calling young  John  More  a  boy  of  'about thirteen.' — See  Bridgett's  Life,  p.  114 n.  The  description  of  Judge  More as  '  non  minorem  annis  octoginta,'
 while    in   any   case    an   exaggeration,
 
 would  suit  the  later  date  better  than the  earlier.
 
-For  the  subsequent  history  of  More's house,  see  Beaver's  Memorials  of  Old Chelsea,  1892,  pp.  1 18-140,  and  Mr.
-Sidney  Lee's  article  in  the  Dictionary of  National  Biography.  The  grounds extended  across  the  line  of  the  present Beaufort  Street,  formerly  Beaufort Row.
+For  the  subsequent  history  of  More's house,  see  Beaver's  Memorials  of  Old
+Chelsea,  1892,  pp.  1 18-140,  and  Mr.
+Sidney  Lee's  article  in  the  Dictionary of  National  Biography.  The  grounds extended  across  the  line  of  the  present
+Beaufort  Street,  formerly  Beaufort
+Row.
 
 *  I  do  not  remember  to  have  seen
-quoted,  on  this  subject,  a  letter  of Tielman  Gravius,  or  a  Fossa,  dated 16  Cal.  Sep.  (August  17),  1535  It  is at  p.  xxiii.  of  Burscher's  Spicilegia, 1784-1802.  After  giving  some  particulars of  the  death  of  Fisher  and More,  the  writer  adds  :  '  Nee  tutum est  percontari  in  toto  regno  quam  ob causam  boni  illi  Viri  capitis  supplicio affecti  sunt.'  His  informant  was  Arnold Birckmann,  who  was  in  England  at  the time,  and  in  part  an  eye-witness.
+quoted,  on  this  subject,  a  letter  of
+Tielman  Gravius,  or  a  Fossa,  dated
+16  Cal.  Sep.  (August  17),  1535  It  is at  p.  xxiii.  of  Burscher's  Spicilegia, 1784-1802.  After  giving  some  particulars of  the  death  of  Fisher  and
+More,  the  writer  adds  :  '  Nee  tutum est  percontari  in  toto  regno  quam  ob causam  boni  illi  Viri  capitis  supplicio affecti  sunt.'  His  informant  was  Arnold
+Birckmann,  who  was  in  England  at  the time,  and  in  part  an  eye-witness.
 
 §2.1        EVENTS  LEADING  TO  THE  UTOPIA,      xxix
 
@@ -1029,7 +1058,8 @@ and  Papers^  ii.  pt.  i.  p.  cclxix.  P-27.
 
 describe  this  strange  country  and  its  ways  minutely  to  them  ; and  to  this  Hythloday  consented.  But  as  it  was  now  midday, they  would  adjourn  to  dinner,  and  after  that  the  relation  should begin.
 
-This  relation  forms  the  Second  Book,  already  written.  The setting  to  it,  just  described,  forms  the  First  Book,  probably composed  by  More,  when  back  again  in  London,  in  the  spring or  summer  of  1516.  In  the  mystification  which  his  Swift-like verisimilitude  produced,  More  was  well  assisted  by  two  or three  friends.  Chief  of  these  was  Giles,  who,  as  he  tells  us himself^  contributed,  besides  a  commendatory  letter  to  Busleyden,  the  Utopian  alphabet,  the  'meter  of  iiii.  verses  in  the Utopian  tongue,'  and  some  of  the  marginal  notes  which  appeared in  the  second  edition.  In  fact,  Giles's  account^  of  the accident  which  prevented  him  from  catching  what  Hythloday said  about  the  exact  situation  of  Utopia,  is  conceived  in  the same  spirit,  though  not  so  artistically  worked  up,  as  the masterly  touches  of  More  himself,  where  he  professes  to  want settled  a  point  in  dispute  with  John  Clement,  as  to  the  exact width  of  the  bridge  over  the  Anyder.  Other  helpers  in  the first  edition  were  Gerhard  of  Nimeguen,  and  Cornelius Grapheus,  or  Schreiber,  of  Alst ;  an  account  of  whom  will be  found  in  its  proper  place  below  ^.
+This  relation  forms  the  Second  Book,  already  written.  The setting  to  it,  just  described,  forms  the  First  Book,  probably composed  by  More,  when  back  again  in  London,  in  the  spring or  summer  of  1516.  In  the  mystification  which  his  Swift-like verisimilitude  produced,  More  was  well  assisted  by  two  or three  friends.  Chief  of  these  was  Giles,  who,  as  he  tells  us himself^  contributed,  besides  a  commendatory  letter  to  Busleyden,  the  Utopian  alphabet,  the  'meter  of  iiii.  verses  in  the Utopian  tongue,'  and  some  of  the  marginal  notes  which  appeared in  the  second  edition.  In  fact,  Giles's  account^  of  the accident  which  prevented  him  from  catching  what  Hythloday said  about  the  exact  situation  of  Utopia,  is  conceived  in  the same  spirit,  though  not  so  artistically  worked  up,  as  the masterly  touches  of  More  himself,  where  he  professes  to  want settled  a  point  in  dispute  with  John  Clement,  as  to  the  exact width  of  the  bridge  over  the  Anyder.  Other  helpers  in  the first  edition  were  Gerhard  of  Nimeguen,  and  Cornelius
+Grapheus,  or  Schreiber,  of  Alst ;  an  account  of  whom  will be  found  in  its  proper  place  below  ^.
 
 §  4. — Comparison  of  the  Utopia  with  Other  Ideal
 
@@ -1056,7 +1086,8 @@ All  these  are  subject  to  annual  election,  but  the  Tranibores  are not  
 
 §4-]         OTHER  IDEAL  COMMONWEALTHS.  xlv
 
-Syphograunts.  These  elect  the  Prince  \  anciently  called Barzanes,  now  Ademus,  out  of  four  candidates  sent  up  to them,  one  from  each  of  the  four  quarters  or  wards,  by  the inhabitants  at  large.  The  election  is  secret,  and  the  office  is held  for  life;  '  unless  he  be  deposed  or  put  down  for  suspicion of  tyranny.'  The  municipal  council  of  each  city  is  formed  of the  Tranibores,  with  the  '  Prince '  or  mayor ;  two  Syphograunts (fresh  ones  at  each  meeting)  being  summoned  to  their  deliberations. These  municipal  councils  are  held  every  third  day,  or oftener  if  need  be.  The  national  council  of  the  island  meets once  a  year  at  Amaurote,  and  consists  of  representatives,  three in  number,  from  each  of  the  cities.
+Syphograunts.  These  elect  the  Prince  \  anciently  called
+Barzanes,  now  Ademus,  out  of  four  candidates  sent  up  to them,  one  from  each  of  the  four  quarters  or  wards,  by  the inhabitants  at  large.  The  election  is  secret,  and  the  office  is held  for  life;  '  unless  he  be  deposed  or  put  down  for  suspicion of  tyranny.'  The  municipal  council  of  each  city  is  formed  of the  Tranibores,  with  the  '  Prince '  or  mayor ;  two  Syphograunts (fresh  ones  at  each  meeting)  being  summoned  to  their  deliberations. These  municipal  councils  are  held  every  third  day,  or oftener  if  need  be.  The  national  council  of  the  island  meets once  a  year  at  Amaurote,  and  consists  of  representatives,  three in  number,  from  each  of  the  cities.
 
 The  great  principle  on  which  the  life  of  the  Utopians  is  based, is  community  of  goods.  There  is  no  private  property ;  no  use of  money,  except  as  a  means  of  commercial  intercourse  with other  nations.  In  this,  More  seems  to  have  taken  his  idea from  what  he  had  read  of  Solon  or  Lycurgus.  At  intervals along  each  street  the  traveller  would  come  to  a  'great  hall,' in  which  dwelt  the  Syphograunt  and  his  wife.  Hither,  for the  daily  meals,  would  resort  the  members  of  the  thirty families  attached  to  each,  as  the  members  of  the  City  Companies in  London  might  have  resorted  to  their  Halls.  More draws  the  picture  of  the  social  gathering,  as  it  might  often  have presented  itself  to  his  eye  in  the  Hall  of  his  own  Guild,  or  in that  of  Lincoln's  Inn.  There  is  the  high  table  'overthwart the  over  end  of  the  hall.'  At  every  table  they  sit  '  four  in a  mess.'  The  Syphograunt  and  his  wife — for  there  the  women attend  as  well  as  the  men — are  in  the  place  of  honour,  supported on  either  side  by  two  of  the  'auncientest  and  eldest.'
 Due  provision  is  made  for  the  young  people,  for  children,  for
@@ -1243,7 +1274,8 @@ liv  INTRODUCTION.  [§4.
 of  priests  altogether  is  very  few;  but  still  they  are  eligible  with the  men.
 
 It  would  be  idle  to  connect  this  with  any  approval  or  disapproval by  More  of  the  state  of  the  Christian  Church  in  his own  time.  It  is  simply  a  touch  of  paganism  which  he  introduces, to  illustrate  better  his  own  views  on  the  education  of women.  He  was  giving  his  own  daughters  a  learned  education.
-The  'Moricae/  like  the  '  Bilibaldicae,'  soon  became  known  as scholars  with  whom  an  Erasmus  might  correspond.  In  the Utopia  he  shadows  forth,  of  course  with  some  humorous  exaggeration, the  parts  such  women  might  come  to  play  in  a  state.
+The  'Moricae/  like  the  '  Bilibaldicae,'  soon  became  known  as scholars  with  whom  an  Erasmus  might  correspond.  In  the
+Utopia  he  shadows  forth,  of  course  with  some  humorous  exaggeration, the  parts  such  women  might  come  to  play  in  a  state.
 If  he  could  have  foreseen  the  mighty  power  for  good  or  evil two  daughters  of  his  own  sovereign,  reared  on  the  same  mental food  as  his  own  Margaret,  would  come  to  wield  in  the  state, he  might  perhaps  have  stayed  his  hand  \
 
 Imitations  of  the  Republic  by  writers  later  than  More  have only  a  comparatively  slight  interest  for  us.  But  it  may  be well  to  notice  a  few  of  them,  if  only  to  see  how  far  they  fall short  of  his  standard.
@@ -1595,12 +1627,15 @@ Ad  lectorem.
 
 HABES     CANDIDE      LECTOR
 
-opusculum  illud  vere  aureu  Thomas Mori  no  min^  vtile  ^  elegas  de  Optimo reipublic^  statu,  deq3  noua  Insula Vtopia,  iam  iterCi,  sed  multo  correcti^ q  pri^,  hac  Enchiridij  forma  vt  vides multoR  tu  senatoru  tu  alioru  grauissimoru  viroR  suasu  aeditu.  quod  sane  tibi  f  discedum  no  modo  in  manib^  quo
+opusculum  illud  vere  aureu  Thomas
+Mori  no  min^  vtile  ^  elegas  de  Optimo reipublic^  statu,  deq3  noua  Insula
+Vtopia,  iam  iterCi,  sed  multo  correcti^ q  pri^,  hac  Enchiridij  forma  vt  vides multoR  tu  senatoru  tu  alioru  grauissimoru  viroR  suasu  aeditu.  quod  sane  tibi  f  discedum  no  modo  in  manib^  quo
 tidie  habendCi  ceseo.   Cui  quide  ab
 innumeris  medis  vndequaq^  pur gatio^  "^pter  Erasmi  annotatioes ac  Budaei  eptam  :viroru  sane qui  hoc  saeculo  nostro  extra omne  ingenij  aleam  po siti  sunt  :  addita  est
 etia    ipsius     Mo-
 ri epla   eru-
-ditissima Vale.
+ditissima
+Vale.
 
 +
 C  Cum  gratia  &  priuilegio.
@@ -1952,7 +1987,8 @@ DE  OPTI
 
 MO    REIP.STATV   DEQ^VE
 
-noua  infula  Vtopia  Iibellus  uer re  aureus,  nee  minus  falutaris quam  fefl:iuus,clanffimi  difertif fimiq^uiriTHOMAE  MORI  in dyt^  duitatis  Londincnfisciuis KVicecomms»
+noua  infula  Vtopia  Iibellus  uer re  aureus,  nee  minus  falutaris quam  fefl:iuus,clanffimi  difertif fimiq^uiriTHOMAE  MORI  in dyt^  duitatis  Londincnfisciuis
+KVicecomms»
 
 EPIGRAMMATA   clariflimi
 
@@ -2107,23 +2143,33 @@ meapte  ipse  sponte  magnopere  exoptaturus  eram,  ut  Thomae  Linacri, medici
 
 Maur.  When  so  occupied,  he  loved, says  his  biographer  (in  Batesii  Vitae, p.  234\  in  words  that  will  illustrate  an expression  in  his  letter,  '  cursu  corpus fatigare.'
 
-As,  besides  these  country  villas,  he purchased  a  house  in  the  Rue  Saint-Martin,  then  accounted  the  best  part of  Paris,  which  he  pulled  down  and rebuilt  from  top  to  bottom,  and  lived in  such  style  there  that  Vives,  the Spanish  scholar,  when  he  paid  him a  visit,  '  fut  ebloui  du  train  que  menait I'illustre  helleniste,'  it  is  obvious  that his  invectives  against  private  property must  be  taken  with  some  qualification.
+As,  besides  these  country  villas,  he purchased  a  house  in  the  Rue  Saint-
+Martin,  then  accounted  the  best  part of  Paris,  which  he  pulled  down  and rebuilt  from  top  to  bottom,  and  lived in  such  style  there  that  Vives,  the
+Spanish  scholar,  when  he  paid  him a  visit,  '  fut  ebloui  du  train  que  menait
+I'illustre  helleniste,'  it  is  obvious  that his  invectives  against  private  property must  be  taken  with  some  qualification.
 
-How  far,  or  whether  at  all,  Bude was  inclined  to  the  principles  of  the Reformation,  has  been  much  disputed.
+How  far,  or  whether  at  all,  Bude was  inclined  to  the  principles  of  the
+Reformation,  has  been  much  disputed.
 He  appears  to  be  very  guarded  in  respect of  anything  said  about  doctrine.
 But  in  the  Epistolae  Posteriorcs  he animadverts,  as  bitterly  as  Erasmus might  have  done,  upon  the  obstructiveness  of  the  haters  of  the  new  learning.
-His  great  treatise  De  Asse,  1514,  was judged  by  the  Spanish  Inquisition  to require  expurgation  (Tribbechovius, De  Dodoribus  Scholasticis,  17 19,  p.  89)  ; and  we  can  hardly  wonder  at  this, after  reading  the  fierce  attack  i^fol.  xci
+His  great  treatise  De  Asse,  1514,  was judged  by  the  Spanish  Inquisition  to require  expurgation  (Tribbechovius,
+De  Dodoribus  Scholasticis,  17 19,  p.  89)  ;
+and  we  can  hardly  wonder  at  this, after  reading  the  fierce  attack  i^fol.  xci
 vers.)   upon   the  late   pope,  Julius   H.
 
-It  is  certain  that,  after  his  death,  his widow  and  some  of  his  many  children migrated  to  Geneva,  and  made  profession of  the  reformed  faith.  And some  not  unnaturally  thought,  as  Melanchthon  tells  us,  that  this  pointed  to counsel  given  in  that  direction  by Bude,  before  his  death. — See  Bayle, i.  p.  751,  note  L,  and  the  monograph
+It  is  certain  that,  after  his  death,  his widow  and  some  of  his  many  children migrated  to  Geneva,  and  made  profession of  the  reformed  faith.  And some  not  unnaturally  thought,  as  Melanchthon  tells  us,  that  this  pointed  to counsel  given  in  that  direction  by
+Bude,  before  his  death. — See  Bayle, i.  p.  751,  note  L,  and  the  monograph
 by  M.  Rebitte,  1846   p.  147.
 
-^  Thomas  Linacre  (?  1460-1524), the  founder  of  the  Royal  College  of Physicians,  had  for  some  time  been engaged  in  translating-  treatises  of Galen  into  Latin.  His  version  of  the six  books  De  sanitate  tneiida  was  first printed  at  Paris  by  Guillaume  Rube  in 1517- — See  Johnson's  Life  of  Linacre, 1835,  p.  208.
+^  Thomas  Linacre  (?  1460-1524), the  founder  of  the  Royal  College  of
+Physicians,  had  for  some  time  been engaged  in  translating-  treatises  of
+Galen  into  Latin.  His  version  of  the six  books  De  sanitate  tneiida  was  first printed  at  Paris  by  Guillaume  Rube  in 1517- — See  Johnson's  Life  of  Linacre, 1835,  p.  208.
 
 ''■  In  the  Latin  a  nice  distinction  is drawn  between  the  two  constructions of  donare  :  donare  aliquid  alicitij  and donare  aliquein  aliqita  re.  As  Valla points  out,  the  latter  has  more  the notion  of  supplying  a  deficiency,  or giving  a  '  consolation  prize,'  as  in  the well-known  line  of  Virgil  :
 
 Nemo  ex  hoc  numero  mihi  non donatus  abibit.
-The  former  more  expresses  a  voluntary or  complimentary  gift.  See  the De  linguae  Latinae  elegantia,  1529, leaf  87  vers.
+The  former  more  expresses  a  voluntary or  complimentary  gift.  See  the
+De  linguae  Latinae  elegantia,  1529, leaf  87  vers.
 
 Ixxxii  BUD£   to  \
 
@@ -2346,7 +2392,8 @@ LUPSET.  Ixxxix
 
 all,  and  the  golden  age  of  Saturn  would  return.  In  Utopia  one might  verily  suppose  that  there  is  a  risk  of  Aratus  and  the  early poets  having  been  mistaken  in  their  opinion,  when  they  made Justice  depart  from  earth,  and  placed  her  in  the  Zodiac'.  For, if  we  are  to  believe  Hythloday,  she  must  needs  have  stayed behind  in  that  island,  and  not  yet  made  her  way  to  heaven.
 
-But  in  truth  I  have  ascertained  by  full  inquiry,  that Utopia  lies  outside  the  bounds  of  the  known  world.  It  is  in fact  one  of  the  Fortunate  Isles,  perhaps  very  close  to  the Elysian  Fields  ;  for  More  himself  testifies  that  Hythloday  has not  yet  stated  its  position  definitely.  It  is  itself  divided  into a  number  of  cities,  but  all  uniting  or  confederating  into  one state,  named  Hagnopolis  %•  a  state  contented  with  its  own customs,  its  own  goods,  blest  with  innocence,  leading  a  kind of  heavenly  life,  on  a  lower  level  indeed  than  heaven,  but above  the  defilements  of  this  world  we  know',  v^^hich  amid  the
+But  in  truth  I  have  ascertained  by  full  inquiry,  that
+Utopia  lies  outside  the  bounds  of  the  known  world.  It  is  in fact  one  of  the  Fortunate  Isles,  perhaps  very  close  to  the Elysian  Fields  ;  for  More  himself  testifies  that  Hythloday  has not  yet  stated  its  position  definitely.  It  is  itself  divided  into a  number  of  cities,  but  all  uniting  or  confederating  into  one state,  named  Hagnopolis  %•  a  state  contented  with  its  own customs,  its  own  goods,  blest  with  innocence,  leading  a  kind of  heavenly  life,  on  a  lower  level  indeed  than  heaven,  but above  the  defilements  of  this  world  we  know',  v^^hich  amid  the
 endless  pursuits  of  mankind,   as  empty  and  vain  as  they  are
 
 Saturniumque  rediret.  Hie  enimuero  periculum  esse  quispiam autumarit,  ne  forte  Aratus  et  poetae  prisci  opinione  falsi  faerint ;  qui iusticiam  e  terris  decedentem  in  signifero  circulo  collocauerunt ; restitisse  enini  earn  in  Vtopia  insula  necesse  est,  si  Hythlodaeo credimus,  necdum  in  coelum  peruenisse.
@@ -2558,7 +2605,8 @@ Haue  shaped  for  man  a  philosophicall  citie.
 As  myne  I  am  nothinge  daungerous'^  to  imparte,
 So  better  to  receaue  I  am  readie  with  al  my  harte.
 
-HORVM  VERSVVM  AD  VERBVM  HAEC EST  SENTENTIA.
+HORVM  VERSVVM  AD  VERBVM  HAEC
+EST  SENTENTIA.
 
 Vtopus  me  dux  ex  non  insula  fecit  insulam.
 Vna  ego  terrarum  omnium  absque  philosophia
@@ -2611,7 +2659,8 @@ Bat^ol  he       maglomi  baccati
 G0D9LS   GO  AC98LAQ    eOOOOJ
 foma         gymnofophaon
 
-BLAO  SBAJLBLrGOU-Agrama  gymnofbphon  labarem
+BLAO  SBAJLBLrGOU-
+Agrama  gymnofbphon  labarem
 
 OSDOAO   SBAJLBLrGU    SOeODOA
 bacha  bodamilomm
@@ -3044,7 +3093,8 @@ to  Peter  ®iles*  5
 
 yt  ys  verye  littell,  and  yet  somwhat  it  is,  therfore  haue I  ones  at  the  last,  thoughe  it  be  longe  first,  finished Vtopia,  and  haue  sent  it  to  you,  frende  Peter,  to  reade  and peruse  ;  to  the  intent  that  if  anye  thynge  haue  escaped me,  you  might  putte  me  in  remembraunce  of  it.  For though  in  this  behalf  I  do  not  greatly  mistruste  meself (whiche  woulde  God  I  were  somewhat  in  witte  and  learnyng,  as  ^  I  am  not  all  of  the  worste  and  dullest  memory), yet  haue  I  not  so  great  trust  and  confidence  in  it,  that I  thinke  nothing  could  fall  out  of  my  mynde.
 
-For  John  Clement^  my  boye,  who  as  yow  knowe  was there  present  with  vs,  whome  I  suffer  to  be  awaye  from no  talke,  wherin  may  be  anye  profit  or  goodnes  (for  out of  this  yong  bladed  and  newe  shotte  vp  corne,  whiche hath  alredy  begonne  to  sprynge  vp  bothe  in  Latine  and Greke  learnynge,  I  looke  for  plentiful  increase  at  length
+For  John  Clement^  my  boye,  who  as  yow  knowe  was there  present  with  vs,  whome  I  suffer  to  be  awaye  from no  talke,  wherin  may  be  anye  profit  or  goodnes  (for  out of  this  yong  bladed  and  newe  shotte  vp  corne,  whiche hath  alredy  begonne  to  sprynge  vp  bothe  in  Latine  and
+Greke  learnynge,  I  looke  for  plentiful  increase  at  length
 
 absumit  ferme  dimidium.  At  mihi  hoc  solum  temporis  adquiro,  quod somno  ciboque  suffuror,  quod  quoniam  parcum  est,  lente,  quia  tamen aliquid,  aliquando  perfeci,  atque  ad  te,  mi  Petre,  transmisi  Vtopiam,  ut
 o  legeres,  et  si  quid  ef|fugisset  nos,  uti  tu  admoneres.  Quanquam  enim
@@ -3414,14 +3464,21 @@ tue,  antJ  f)onoure.
 
 A  T'Pon  a  tyme^,  when  tidynges  came  too  the  citie  of ^  Corinthe  that  kyng  Phihppe,  father  to  Alexander surnamed  the  Great,  was  comming  thetherwarde  with  an armie  royall  to  lay  siege  to  the  citie  ;  the  Corinthians, being  forth  with  stryken  with  greate  feare,  beganne  busilie and  earnestly  to  looke  aboute  them,  and  to  falle  to  worke  of
 
-^  William  Cecil,  afterwards  Lord Burghley,  was  born  in  1520,  being  the only  son  of  Richard  Cecil  of  Burleigh in  Northamptonshire.  He  was  educated at  Stamford  and  Grantham Schools,  and  afterwards  at  St.  John's College,  Cambridge,  then  at  the  height of  its  reputation.  Owing  to  a  romantic attachment  to  a  sister  of  John  Cheke, he  was  taken  from  the  Univ^ersity before  obtaining  a  degree,  and  was entered  at  Gray's  Inn,  where  his portrait  still  hangs  in  the  Hall.  •  He was  knighted  in  October,  1551  ;  made
+^  William  Cecil,  afterwards  Lord
+Burghley,  was  born  in  1520,  being  the only  son  of  Richard  Cecil  of  Burleigh in  Northamptonshire.  He  was  educated at  Stamford  and  Grantham
+Schools,  and  afterwards  at  St.  John's
+College,  Cambridge,  then  at  the  height of  its  reputation.  Owing  to  a  romantic attachment  to  a  sister  of  John  Cheke, he  was  taken  from  the  Univ^ersity before  obtaining  a  degree,  and  was entered  at  Gray's  Inn,  where  his portrait  still  hangs  in  the  Hall.  •  He was  knighted  in  October,  1551  ;  made
 Secretary  of    State,    Nov.    20,    1558,
 
 three  days  after  Elizabeth  s  accession  ;
-Baron  of  Burghley,  Feb.  25,  1571,  and Lord  High  Treasurer  in  July,  1572.
-He  died  in  1598.  See  Dr.  Jessopp's article  in  the  Diet,  of  National  Biography, and,  for  his  connection  with Robynson,  the  Introduction,  above, p.  Ixxi.
+Baron  of  Burghley,  Feb.  25,  1571,  and
+Lord  High  Treasurer  in  July,  1572.
+He  died  in  1598.  See  Dr.  Jessopp's article  in  the  Diet,  of  National  Biography, and,  for  his  connection  with
+Robynson,  the  Introduction,  above, p.  Ixxi.
 
-^  The  story  which  follows  is  taken from  Lucian's  Quomodo  liistoria  conscrihenda  sit,  §  3.  The  readers  of  Sir Walter  Scott  will  remember  the  description in  JFaz/^r/^y  of  David  Gellatly, '  idle  as  Diogenes  at  Sinope,  while  his countrymen  were  preparing  for  a  siege.'
+^  The  story  which  follows  is  taken from  Lucian's  Quomodo  liistoria  conscrihenda  sit,  §  3.  The  readers  of  Sir
+Walter  Scott  will  remember  the  description in  JFaz/^r/^y  of  David  Gellatly,
+'  idle  as  Diogenes  at  Sinope,  while  his countrymen  were  preparing  for  a  siege.'
 
 1 6  CI)e  OBpistle  of
 
@@ -3480,7 +3537,8 @@ C  2
 
 20         Cf)e  Cpistle  of  tf)e  Cranslatout.
 
-natiue  goodnes  and  gentelnes,  will  accept  in  good  parte this  poore  gift,  as  an  argument  or  token  that  mine  old good  wil  and  hartye  affection  towardes  you  is  not,  by reason  of  long  tract  of  time  and  separrtion  of  our  bodies, any  thinge  at  all  quayled  and  diminished,  but  rather (I  assuer  you)  much  augmented  and  increased.
+natiue  goodnes  and  gentelnes,  will  accept  in  good  parte this  poore  gift,  as  an  argument  or  token  that  mine  old good  wil  and  hartye  affection  towardes  you  is  not,  by reason  of  long  tract  of  time  and  separrtion  of  our  bodies, any  thinge  at  all  quayled  and  diminished,  but  rather
+(I  assuer  you)  much  augmented  and  increased.
 
 This  verely  is  the  chieffe  cause,  that  hath  incouraged me  to  be  so  bolde  with  youre  maistershippe.  Els  truelye this  my  poore  present  is  of  such  simple  and  meane  sort, that  it  is  neyther  able  to  recompense  the  least  portion  of your  great  gentelnes  to  me,  of  my  part  vndeserued,  both in  the  time  of  our  olde  acquayntance,  and  also  now  lately again  bountifully  shewed  ;  neither  yet  fitte  and  mete,  for the  very  basenes  of  it,  to  be  offered  to  one  so  worthy  as you  be.  But  almighty  god  (who  therfore  euer  be  thanked) hath  auaunced  you  to  such  fortune  and  dignity,  that  you be  of  hability  to  accept  thankefully  aswell  a  mans  good will  as  his  gift.  The  same  god  graunte  you  and  all  yours long  and  joyfully  to
 
@@ -3494,7 +3552,9 @@ nynge  the  best  state  of  a  commen
 
 wealthe.
 
-THe  moste  vyctoryous  and  tryumphante  Kynge  of Englande,  Henry  the  ight  of  that  name,  in  all  royal vertues  Prince  moste  peerlesse,  hadde  of  late  in  contrauersie  with  '^  the  right  hyghe  and  myghtie  king  of  Castell  ^ weight3^e  matters,  and  of  greate  importaunce ;  for  the debatement  and  final  determination  wherof  the  kinges Maieste  sent  me  Ambassadour  into  flaunders,  ioined  in
+THe  moste  vyctoryous  and  tryumphante  Kynge  of
+Englande,  Henry  the  ight  of  that  name,  in  all  royal vertues  Prince  moste  peerlesse,  hadde  of  late  in  contrauersie  with  '^  the  right  hyghe  and  myghtie  king  of  Castell  ^ weight3^e  matters,  and  of  greate  importaunce ;  for  the debatement  and  final  determination  wherof  the  kinges
+Maieste  sent  me  Ambassadour  into  flaunders,  ioined  in
 
 *  with  Charles.
 
@@ -3537,18 +3597,29 @@ et  collegam  uiri  incomparabilis  Cuthberti  Tunstalli,  quern  sacris  * scri
 
 '^  om.  A.
 
-'  Cuthbert  Tunstall,  brother  of  the Sir  Brian  Tunstall  who  fell  at  Flodden,  and  uncle  of  the  famous  Bernard Gilpin,  was  born  at  Hackforth  in Yorkshire,  1474.  After  studying  at both  the  Enghsh  Universities  and  in Padua,  and  holding  various  ecclesiastical preferments,  he  was  made Master  of  the  Rolls,  May  16,  1516 (Brewer :  Letters  and  Papers^  vol.  i. no.  1882'.  Hence  the  words  of  More in  the  text,  quern  .  .  .  nuper,  See, should  be  rendered  not  '  did  preferre,' but  '  hath  lately  preferred.'  Tunstall was  not  yet  Master  of  the  Rolls  at  the time  of  the  embassy.  For  the  amount of  public  business  that  passed  through his  hands  as  ambassador  on  various occasions,  see  the  reference  given above,  p.  xxvii,  n.  In  1516  he  was  again in  Flanders,  and  on  that  occasion stood  godfather  to  Peter  Giles'  infant daughter  (Erasm.  Episf.,  ed.  1642,
+'  Cuthbert  Tunstall,  brother  of  the
+Sir  Brian  Tunstall  who  fell  at  Flodden,  and  uncle  of  the  famous  Bernard
+Gilpin,  was  born  at  Hackforth  in
+Yorkshire,  1474.  After  studying  at both  the  Enghsh  Universities  and  in
+Padua,  and  holding  various  ecclesiastical preferments,  he  was  made
+Master  of  the  Rolls,  May  16,  1516
+(Brewer :  Letters  and  Papers^  vol.  i.
+no.  1882'.  Hence  the  words  of  More in  the  text,  quern  .  .  .  nuper,  See, should  be  rendered  not  '  did  preferre,' but  '  hath  lately  preferred.'  Tunstall was  not  yet  Master  of  the  Rolls  at  the time  of  the  embassy.  For  the  amount of  public  business  that  passed  through his  hands  as  ambassador  on  various occasions,  see  the  reference  given above,  p.  xxvii,  n.  In  1516  he  was  again in  Flanders,  and  on  that  occasion stood  godfather  to  Peter  Giles'  infant daughter  (Erasm.  Episf.,  ed.  1642,
 p.  400).     He  was  an  attached  friend
 
-of  Erasmus  as  well  as  of  More,  and shared  their  liberal  sentiments.  In 1522  he  was  made  Bishop  of  London, and  in  1530  Bishop  of  Durham.  He accepted  the  oath  of  supremacy  to Henry  VIII,  but  drew  back,  like  many other  good  men,  from  the  sweeping  reforms under  Edward  VI.  After  being deprived  of  his  see  in  that  reign,  and restored  under  Queen  Mary,  he  finally refused  to  take  the  oath,  on  Elizabeth's accession,  and  was  again  deprived  in
+of  Erasmus  as  well  as  of  More,  and shared  their  liberal  sentiments.  In 1522  he  was  made  Bishop  of  London, and  in  1530  Bishop  of  Durham.  He accepted  the  oath  of  supremacy  to
+Henry  VIII,  but  drew  back,  like  many other  good  men,  from  the  sweeping  reforms under  Edward  VI.  After  being deprived  of  his  see  in  that  reign,  and restored  under  Queen  Mary,  he  finally refused  to  take  the  oath,  on  Elizabeth's accession,  and  was  again  deprived  in
 1559.  The  short  remainder  of  his  life
-he  spent  at  Lambeth,  under  the  kindly charge  of  Archbishop  Parker.  High praise  is  given  to  one  of  his  works, the  De  arte  suppntandi,  1522,  by  a critic  not  very  lavish  of  praise — the late  Professor  De  Morgan  '^Arithmetical Books,  1847,  p.  13).  To  his  honour  it is  stated  that  no  one  suffered  death for  heresy  in  his  diocese,  during  his administration.
+he  spent  at  Lambeth,  under  the  kindly charge  of  Archbishop  Parker.  High praise  is  given  to  one  of  his  works, the  De  arte  suppntandi,  1522,  by  a critic  not  very  lavish  of  praise — the late  Professor  De  Morgan  '^Arithmetical
+Books,  1847,  p.  13).  To  his  honour  it is  stated  that  no  one  suffered  death for  heresy  in  his  diocese,  during  his administration.
 
 of  mom.  23
 
 seme  to  shew  and  set  furth  the  brightenes  of  the  sonne wyth  a  candell,  as  the  Prouerbe  sayth  \
 
-There  met  vs  at  Bruges  (for  thus  3^t  was  before  agreed) they  whome  theire  prince  hadde  for  that  matter  appoynted commyssyoners,  excellente  men  all.  The  chiefe  and  the head  of  them  was  the  Marcgraue  (as  they  cal  him)  of Bruges,  a  right  honorable  man :  but  the  wisest  and  the best  spoken  of  them  was  George  Temsice,  prouoste  of Casselles  - ;  a  man  not  onlye  by  lernyng  but  also  by nature  of  singuler  eloquence,  and  in  the  lawes  profoundelye  lerned ;  but  in  reasonynge,  and  debatynge  of  matters, what  by  his  naturall  witte,  and  what  by  daylye  exercise, suerlye  he  hadde  fewe  fellowes.  After  that  we  hadde ones  or  twise  mette,  and  vpon  certeyne  poyntes  or  artycles could  not  fully  and  throughlye  agre ;  they  for  a  certeyne space  toke  their  leaue  of  vs,  and  departed  to  Bruxelle,
+There  met  vs  at  Bruges  (for  thus  3^t  was  before  agreed) they  whome  theire  prince  hadde  for  that  matter  appoynted commyssyoners,  excellente  men  all.  The  chiefe  and  the head  of  them  was  the  Marcgraue  (as  they  cal  him)  of
+Bruges,  a  right  honorable  man :  but  the  wisest  and  the best  spoken  of  them  was  George  Temsice,  prouoste  of
+Casselles  - ;  a  man  not  onlye  by  lernyng  but  also  by nature  of  singuler  eloquence,  and  in  the  lawes  profoundelye  lerned ;  but  in  reasonynge,  and  debatynge  of  matters, what  by  his  naturall  witte,  and  what  by  daylye  exercise, suerlye  he  hadde  fewe  fellowes.  After  that  we  hadde ones  or  twise  mette,  and  vpon  certeyne  poyntes  or  artycles could  not  fully  and  throughlye  agre ;  they  for  a  certeyne space  toke  their  leaue  of  vs,  and  departed  to  Bruxelle,
 there  to  knowe  theire  princes  pleasure.     I  in  the  meane
 
 quam    ut    debeat,    nisi    uideri    uelim    solem    lucerna,    quod    aiunt,
@@ -3828,14 +3899,17 @@ Haec  ubi  narrauit  Petrus,  actis  ei  gratiis  quod  tarn  officiosus  in  me
 
 ^  That  is,  hailed,  or  greeted      The
 
-spelling  of  the  word  recalls  its  connexion with  the  Scandinavian  forms heilsa,  Iielsa,  and  Iiilse ;  on  which  see Professor  Skeat.
+spelling  of  the  word  recalls  its  connexion with  the  Scandinavian  forms heilsa,  Iielsa,  and  Iiilse ;  on  which  see
+Professor  Skeat.
 
 *  In  the  edition  of  1518  there  is
 a  woodcut  (p.  25)  representing  this garden  scene.  The  artist  seems  to have  taken  the  '  bench  covered  with green  torves '  to  be  a  kind  of  crate stuffed  with  turf.  I  cannot  realize  to myself  what  More's  description  meant.
 
 30  Cf)e  fpwte  TBofee
 
-There  he  tolde  vs  howe  that,  after  the  departynge  of vespuce,  he  and  hys  fellowes,  that  tarryed  behynde  in Gulyke,  beganne  by  lytle  and  lytle,  thoroughe  fayre  and gentle  speche,  to  winne  the  loue  and  fauour  of  the  people of  that  contreye  ;  in  so  muche  that  within  shorte  space, theye  dydde  dwell  amonges  them  not  onlye  harmelese, but  also  occupyed  ^  wyth  them  verye  famylyerly.  He  tolde vs  also  that  they  were  in  hyghe  reputatyon  and  fauoure wyth  a  certeyne  greate  man  (whose  name  and 'contreye ys  nowe  quyte  owte  of  my  remembraunce),  which  of  hys mere  lyberalytye  dyd  beare  the  costes  and  charges  of  hym and  his  fyue  companions,  and  besydes  that  gaue  them a  trustye  guyde,  to  conducte  them  in  theyre  iorney (whyche  by  water  was  in  botys  and  by  lande  in  wagains), and  to  bring  them  to  other  princes  withe  verye  frindlye commendatyons.  Thus  after  manye  dayes  iourneis,  he sayd  they  found  townys  and  cytyes,  and  weale  publyques full  of  people,  gouerned  by  good  and  holsom  lawes.
+There  he  tolde  vs  howe  that,  after  the  departynge  of vespuce,  he  and  hys  fellowes,  that  tarryed  behynde  in
+Gulyke,  beganne  by  lytle  and  lytle,  thoroughe  fayre  and gentle  speche,  to  winne  the  loue  and  fauour  of  the  people of  that  contreye  ;  in  so  muche  that  within  shorte  space, theye  dydde  dwell  amonges  them  not  onlye  harmelese, but  also  occupyed  ^  wyth  them  verye  famylyerly.  He  tolde vs  also  that  they  were  in  hyghe  reputatyon  and  fauoure wyth  a  certeyne  greate  man  (whose  name  and 'contreye ys  nowe  quyte  owte  of  my  remembraunce),  which  of  hys mere  lyberalytye  dyd  beare  the  costes  and  charges  of  hym and  his  fyue  companions,  and  besydes  that  gaue  them a  trustye  guyde,  to  conducte  them  in  theyre  iorney
+(whyche  by  water  was  in  botys  and  by  lande  in  wagains), and  to  bring  them  to  other  princes  withe  verye  frindlye commendatyons.  Thus  after  manye  dayes  iourneis,  he sayd  they  found  townys  and  cytyes,  and  weale  publyques full  of  people,  gouerned  by  good  and  holsom  lawes.
 
 For  vnder  the  lyne  equynoctyall  and  of  bothe  ^  sydes  of the  same,  as  farre  as  the  sonne  doth  extend  hys  course,
 lyeth  (quod  he)  greate  and  wyde  desertes   and  wylder-
@@ -3972,7 +4046,8 @@ of  23topia*  35
 
 (quod  he),  'I  wondere  greatlye  whie  you  gette  you  not into  some  Kinges  courte ;  for  I  am  sewre  there  is  no prynce  lyuynge  that  wolde  not  be  very  gladde  of  yowe  ; as  a  man  not  onlye  able  hyghelye  to  delyte  hym  wyth youre  profounde  lernynge,  and  thys  youre  knowledge  of contreis  and  peoples,  but  also  are  ^  meat  to  instructe  him with  examples,  and  helpe  hym  wyth  counsell.  And  thus doynge  yowe  shal  bring  yowre  selfe  in  a  verye  good  case, and  also  be  in  ^  habylytye  to  helpe  all  youre  frindes  and kynsfolke  ^'
 
-'As  concernyng  my  fryndes  and  kynsfolke'  (quod  he), '  I  passe  not  greatly  for  them  :  for  I  think  I  haue  sufifycyentlye  done  my  parte  towardes  them  all  readye.  For thies  thinges  that  other  men  doo  not  depart  from  vntyll they  be  olde  and  sicke,  yea,  which  they  be  then  verye lothe  to  leaue  when  they  can  no  lenger  kepe,  those  verye same  thynges  dyd  I,  beynge  not  onlye  lustye  and  in  good helth,  but  also  in  the  flowere  of  my  youthe,  deuyde  among my  fryndes  and  kynsfolkes  ;  which  I  think  wyth  thys  my liberalytye  owghte  to  holde  them  contentyd,  and  not  to
+'As  concernyng  my  fryndes  and  kynsfolke'  (quod  he),
+'  I  passe  not  greatly  for  them  :  for  I  think  I  haue  sufifycyentlye  done  my  parte  towardes  them  all  readye.  For thies  thinges  that  other  men  doo  not  depart  from  vntyll they  be  olde  and  sicke,  yea,  which  they  be  then  verye lothe  to  leaue  when  they  can  no  lenger  kepe,  those  verye same  thynges  dyd  I,  beynge  not  onlye  lustye  and  in  good helth,  but  also  in  the  flowere  of  my  youthe,  deuyde  among my  fryndes  and  kynsfolkes  ;  which  I  think  wyth  thys  my liberalytye  owghte  to  holde  them  contentyd,  and  not  to
 
 "  are  omitted,  b  q^
 
@@ -3994,7 +4069,8 @@ requyre  nor  to  looke  that  besydes  thys  I  shoulde  for theyre  sakes  gyw
 '  Naye  god  forbedde  ^' '  (quod  peter),  '  it  is  not  my mynd  that  you  shoulde  be  in  bondage  to  kynges,  but  as a  retaynoure  to  them  at  youre  pleasure ;  whyche  sewrelye I  thynke  ys  the  nygheste  waye  that  you  can  deuyse  \ howe  to  bestowe  youre  tyme  frutefullye,  not  onlye  for  the pryuate  commoditye  of  your  fryndes  and  for  the  general proffytte  of  all  sortes  of  people,  but  also  for  the  auauncemente  of  your  selfe  to  a  muche  welthier  state  and  cond}^- tyon  then  you  be  nowe  in.'
 
 *  To  a  welthyer  condition '  (quod  Raphael),  '  by  that
-meanes  that  my  mynde  standethe  cleane  agaynst  ?  Nowe I  lyue  at  lybertye,  after  myn  owne  mynde  and  pleasure ; whiche  I  thynke  verye  fewe  of  thes  greate  states  and
+meanes  that  my  mynde  standethe  cleane  agaynst  ?  Nowe
+I  lyue  at  lybertye,  after  myn  owne  mynde  and  pleasure ; whiche  I  thynke  verye  fewe  of  thes  greate  states  and
 peeres  of  realmes  can  saye.     Yea,  and  there  be  ynowe  of
 
 •^  vnto.  ^  forbyd  that.
@@ -4048,7 +4124,8 @@ uero  tam  absoluta  doctrina  est,  ut  uel  citra  magnum   rerum  usum,
 
 agayne  so  greate  experyence,  that  wythoute  anye  lernynge  ; yowe  maye  well  be  anny  kinges  councellour/
 
-'  Yow  be  tW3^se  deceaued,  maister  More '  (quod  he), 'fyrste  in  me,  and  agayne  in  the  thing  it  selfe.  For nother  is  in  me  thaf^  habilitye  that  yowe  force  vpon me  ;  and  yf  it  were  neuer  so  muche,  yet  in  dysquieting myne  owne  quietnes  I  should  nothing  further  the  weale publique.  For,  fyrst  of  all,  the  moste  parte  of  all  princes haue  more  delyte  in  warlike  matters  and  feates  of  cheualrie (the  knowlege  wherof  I  nother  haue  nor  desire),  than  in the  good  feates  of  peace ;  and  employe  muche  more  study howe  by  right  or  by  wrong  to  enlarge  their  dominions, than  howe  well  and  peaceablie  to  rule  and  gouerne  that they  haue  all  redie.  Moreouer,  they  that  be  counsellours to  kinges,  euery  one  of  them  eyther  is  of  him  selfe  so wyse  in  dede,  that  he  nede  ^  not,  or  elles  he  thinketh  him self  so  wise,  that  he  will  not  allowe  an  other  mans  councell;  sauing  that  they  do  shamefully^  and  flatteringly  geue
+'  Yow  be  tW3^se  deceaued,  maister  More '  (quod  he),
+'fyrste  in  me,  and  agayne  in  the  thing  it  selfe.  For nother  is  in  me  thaf^  habilitye  that  yowe  force  vpon me  ;  and  yf  it  were  neuer  so  muche,  yet  in  dysquieting myne  owne  quietnes  I  should  nothing  further  the  weale publique.  For,  fyrst  of  all,  the  moste  parte  of  all  princes haue  more  delyte  in  warlike  matters  and  feates  of  cheualrie (the  knowlege  wherof  I  nother  haue  nor  desire),  than  in the  good  feates  of  peace ;  and  employe  muche  more  study howe  by  right  or  by  wrong  to  enlarge  their  dominions, than  howe  well  and  peaceablie  to  rule  and  gouerne  that they  haue  all  redie.  Moreouer,  they  that  be  counsellours to  kinges,  euery  one  of  them  eyther  is  of  him  selfe  so wyse  in  dede,  that  he  nede  ^  not,  or  elles  he  thinketh  him self  so  wise,  that  he  will  not  allowe  an  other  mans  councell;  sauing  that  they  do  shamefully^  and  flatteringly  geue
 
 "^  the.  ^  nedeth.
 
@@ -4145,18 +4222,28 @@ uultus   quem   reuereare,   non   horreas.     in   congressu   non   difficili
 Flammock  an  attorney,  and  others, there  was,  as  More  says,  a  '  pitiful slaughter'  on  the  field  of  battle.
 
 ^  John  Morton,  afterwards  Cardinal, was  born  in  Dorsetshire,  at  Bere  Regis, as  is  commonly  said,  about  1420.
-After  studying  at  Balliol  College,  he practised  for  some  years  as  an  ecclesiastical lawyer.  In  that  capacity  he came  under  the  favourable  notice  of Archbishop  Bourchier,  then  Chancellor, and  rose  to  various  preferments in  the  Church.  His  attachment  to  the House  of  Lancaster  brought  him  to Towton  in  1461,  whence  he  narrowly escaped  with  his  life.  He  followed the  fortunes  of  the  exiled  queen,  but on  his  submission  after  Tewkesbury was  kindly  treated  by  Edward  IV,  who made  him  Master  of  the  Rolls  in  1473, and  Bishop  of  Ely  in  1479.  Shakspeare  has  made  us  familiar  with  the scene  in  which  he  took  part  under
+After  studying  at  Balliol  College,  he practised  for  some  years  as  an  ecclesiastical lawyer.  In  that  capacity  he came  under  the  favourable  notice  of
+Archbishop  Bourchier,  then  Chancellor, and  rose  to  various  preferments in  the  Church.  His  attachment  to  the
+House  of  Lancaster  brought  him  to
+Towton  in  1461,  whence  he  narrowly escaped  with  his  life.  He  followed the  fortunes  of  the  exiled  queen,  but on  his  submission  after  Tewkesbury was  kindly  treated  by  Edward  IV,  who made  him  Master  of  the  Rolls  in  1473, and  Bishop  of  Ely  in  1479.  Shakspeare  has  made  us  familiar  with  the scene  in  which  he  took  part  under
 Richard   III.     To  the  timely  warning
 
 he  sent,  Henry  of  Richmond  probably owed  his  escape  from  the  machinations of  that  king.  In  i486,  as  a  reward for  his  faithful  services  to  Henry  VII, he  was  raised  to  the  see  of  Canterbury.
-In  1487  he  was  made  Lord  Chancellor, and  afterwards,  by  much  solicitation on  the  king's  part,  a  Cardinal.  He died  in  1500.  The  circumstance  of More,  as  a  youth,  having  been  brought up  in  his  household,  has  been  mentioned before  (Introd.  §  i).  He  is naturally  introduced  here,  in  connexion with  the  Cornish  rising  ;  as  one  of  the demands  of  the  insurgents  was  the punishment  of  the  king's  ministers, Morton  and  Sir  Reginald  Gray.  The character  of  him  given  by  Sir  Francis Bacon  is  not  so  favourable  as  More's. — See  Gairdner's  Henry  the  Seventh, 1892,  p.  41 ;  Campbell's  Lives  of  the Lord  Chancellors,  1845,  i.  p.  425  ;  and the  article  by  Mr.  Archbold  in  the Did.  of  National  Biography.
+In  1487  he  was  made  Lord  Chancellor, and  afterwards,  by  much  solicitation on  the  king's  part,  a  Cardinal.  He died  in  1500.  The  circumstance  of
+More,  as  a  youth,  having  been  brought up  in  his  household,  has  been  mentioned before  (Introd.  §  i).  He  is naturally  introduced  here,  in  connexion with  the  Cornish  rising  ;  as  one  of  the demands  of  the  insurgents  was  the punishment  of  the  king's  ministers,
+Morton  and  Sir  Reginald  Gray.  The character  of  him  given  by  Sir  Francis
+Bacon  is  not  so  favourable  as  More's.
+— See  Gairdner's  Henry  the  Seventh, 1892,  p.  41 ;  Campbell's  Lives  of  the
+Lord  Chancellors,  1845,  i.  p.  425  ;  and the  article  by  Mr.  Archbold  in  the
+Did.  of  National  Biography.
 
 42       .  Cf)e  fgt0te  TBofee
 
 beholde  ^.  Gentell  in  communycatyon,  yet  earneste  and sage.  He  had  greate  delyte  manye  tymes  wyth  roughe speche  to  hys  sewters  to  proue,  but  wythowte  harme,  what prompte  wytte  and  what  bolde  sprite  were  in  euery  man.
 In  the  which,  as  in  a  vertue  much  agreinge  with  his nature,  so  that  therewyth  were  not  ioyned  impudency, he  toke  greate  delectatyon ;  and  the  same  person,  as  apte and  mete  to  haue  an  administratyon  in  the  weale  publique, he  dyd  louingly  enbrace.  In  hys  speche  he  was  fyne, eloquent,  and  pythye.  In  the  lawe  he  had  profounde knowledge  ;  in  witte  he  was  incomparable ;  and  in  memory wonderfull  excellent.  Thies  qualytyes,  whych  in  hym were  by  nature  S3mguler,  he  by  learnynge  and  vse  had made  perfytte.
 
-'  The  Kynge  putt  muche  truste  in  hys  councell :  the weale  publyque  also  in  a  maner  leaned  vnto  hym,  when I  was  there.  For  euen  in  the  chiefe  of  hys  youth  ^  he was  taken  from  schole  into  the  Courte,  and  there  passyd all  hys  tyme  in  muche  trouble  and  busynes,  and  was* contynually  troubled  and  tossed  with  ^  dyuers  mysfortunes
+'  The  Kynge  putt  muche  truste  in  hys  councell :  the weale  publyque  also  in  a  maner  leaned  vnto  hym,  when
+I  was  there.  For  euen  in  the  chiefe  of  hys  youth  ^  he was  taken  from  schole  into  the  Courte,  and  there  passyd all  hys  tyme  in  muche  trouble  and  busynes,  and  was* contynually  troubled  and  tossed  with  ^  dyuers  mysfortunes
 and  aduersytyes.     And  so  by  many  and  greate  daungers
 
 *  being.  ^  tumbled  and  tossed  in  the  wanes  of.
@@ -4288,9 +4375,13 @@ Tantus  est  ergo  nobilium  numerus,  qui  non  ipsi  modo  degant  ociosi, tan
 
 *  See  the  note  above,  p.  40.
 
-^  The  intervention  of  Henry  VII  in the  affairs  of  France  was  partl3''  due to  his  personal  obligations  to  the  Duke of  Brittany.  When  Francis  of  Brittany died,  at  the  end  of  1488.  and  his territory  was  being  overrun  by  the French,  Henry  promised  the  aid  of  an Enghsh  force  to  the  orphan  princess, Anne.  When  she  had  been  coerced into  a  marriage  with  the  French  kins:.
+^  The  intervention  of  Henry  VII  in the  affairs  of  France  was  partl3''  due to  his  personal  obligations  to  the  Duke of  Brittany.  When  Francis  of  Brittany died,  at  the  end  of  1488.  and  his territory  was  being  overrun  by  the
+French,  Henry  promised  the  aid  of  an
+Enghsh  force  to  the  orphan  princess,
+Anne.  When  she  had  been  coerced into  a  marriage  with  the  French  kins:.
 
-Charles  VIII,  Henry,  by  way  of  reprisals, in  October,  1492,  landed  at Calais,  and  invested  Boulogne.  But he  was  secretly  in  treaty  with  Charles, and  the  expedition  ended  in  a  money payment.
+Charles  VIII,  Henry,  by  way  of  reprisals, in  October,  1492,  landed  at
+Calais,  and  invested  Boulogne.  But he  was  secretly  in  treaty  with  Charles, and  the  expedition  ended  in  a  money payment.
 
 ^  That  is,  drones.    See  the  Glossary.
 
@@ -4423,7 +4514,8 @@ of  23topia.  49
 
 And  therfore  they  must  be  fayne*  to  seke  for  warre,  to thende  they  maye  euer  haue  practysed  souldyours  and cunnynge  mansleers ;  leaste  that  (as  it  is  pretilie  sayde of  Saluste^)  their  handes  and  their  myndes  thoroughe ydylnes  or  lacke  of  exercyse  shoulde  waxe  dull.
 
-'  '*  But  howe  pernycyous  and  pestylente  a  thynge  it  is  to maynteyne  suche  beastes,  the  Frenche  men  by  there  owne harmes  haue  learned;  and  the  examples  of  the  Romaynes, Carthaginiens,  Siriens  and  of  many  other  contreys,  do manyfestly  declare  ^  For  not  only  the  empire,  but  also the  fieldys  and  cityes  of  all  thies,  by  diuers  occasyons haue  bene  ouerrunned  and  destroyed  of  their  owne  armies before  hand  had  in  a  reddines^.  Now  how  vnnecessary a  thynge  thys  is,  hereby  it  maye  appere  :  that  the  Frenche souldiours,  whyche  from  their  youthe  haue  byne  practysed and  vrede''  in  feates  of  armes,  doo  not  cracke  nor auaunce  them  selfes  to  haue  verye  often  gotte  the  vpperhande  and  masterye  of  your  newe  made  and  vnpractysed
+'  '*  But  howe  pernycyous  and  pestylente  a  thynge  it  is  to maynteyne  suche  beastes,  the  Frenche  men  by  there  owne harmes  haue  learned;  and  the  examples  of  the  Romaynes,
+Carthaginiens,  Siriens  and  of  many  other  contreys,  do manyfestly  declare  ^  For  not  only  the  empire,  but  also the  fieldys  and  cityes  of  all  thies,  by  diuers  occasyons haue  bene  ouerrunned  and  destroyed  of  their  owne  armies before  hand  had  in  a  reddines^.  Now  how  vnnecessary a  thynge  thys  is,  hereby  it  maye  appere  :  that  the  Frenche souldiours,  whyche  from  their  youthe  haue  byne  practysed and  vrede''  in  feates  of  armes,  doo  not  cracke  nor auaunce  them  selfes  to  haue  verye  often  gotte  the  vpperhande  and  masterye  of  your  newe  made  and  vnpractysed
 
 "  forced.  b  inured.
 
@@ -4594,7 +4686,8 @@ swallowed  up   too  little  of  the   Land'  great  landlords.     It  is  easy
 
 ofSJtopia*  53
 
-'  "Therfore,that  one  couetous  andvnsatiable  cormaraunte and  verye  plage  of  his  natyue  contrey  may  compasse abowte  and  inclose  many  thousand  acres  of  grounde  to gather  within  one  pale  or  hedge,  the  husbandmen  be thrust  owte  of  their  owne  ;  orels  other  by  coueyne  or  fraude, or  by  v^^olent  oppression,  they  be  put  besydes  it,  or  by wronges  and  iniuries  they  be  so  weried  that  they  be  compelled to  sell  all.  By  one  meanes  therfore  or  by  other, other  by  howke  or  crooke,  they  must  nedes  departe  awaye, pore,  sylie,  wretched  soules ;  men,  women,  husbandes, W3^ues,  fatherles  chyldren,  widdowes,  wofull  mothers  with their  yonge  babes,  and  their  hole  housholde  smal  in  substaunce,  and  much  in  nombre,  as  husbandrie  requireth many  handes.  Awaye  they  trudge,  I  say,  out  of  their knowen  and  accustomed  howses,  fyndyng  no  places  to  rest in.  All  their  housholde  stuffe,  whiche  is  verye  lytle  worth, though  it  myght  well  abyde  the  sale  \  yet  beyng  sodeynelye thrust  out,  they  be  constrayned  to  sell  it  for  a  thyng  of
+'  "Therfore,that  one  couetous  andvnsatiable  cormaraunte and  verye  plage  of  his  natyue  contrey  may  compasse abowte  and  inclose  many  thousand  acres  of  grounde  to gather  within  one  pale  or  hedge,  the  husbandmen  be thrust  owte  of  their  owne  ;  orels  other  by  coueyne  or  fraude, or  by  v^^olent  oppression,  they  be  put  besydes  it,  or  by wronges  and  iniuries  they  be  so  weried  that  they  be  compelled to  sell  all.  By  one  meanes  therfore  or  by  other, other  by  howke  or  crooke,  they  must  nedes  departe  awaye, pore,  sylie,  wretched  soules ;  men,  women,  husbandes,
+W3^ues,  fatherles  chyldren,  widdowes,  wofull  mothers  with their  yonge  babes,  and  their  hole  housholde  smal  in  substaunce,  and  much  in  nombre,  as  husbandrie  requireth many  handes.  Awaye  they  trudge,  I  say,  out  of  their knowen  and  accustomed  howses,  fyndyng  no  places  to  rest in.  All  their  housholde  stuffe,  whiche  is  verye  lytle  worth, though  it  myght  well  abyde  the  sale  \  yet  beyng  sodeynelye thrust  out,  they  be  constrayned  to  sell  it  for  a  thyng  of
 nought.     i\nd  when  they  haue,  wanderynge  about,  sone
 
 Ergo  ut  unus  helluo,  inexplebilis  ac  dira  pestis  patriae,  continuatis agris,  aliquot  millia  iugerum  uno  circumdet  septo,  eiiciuntur  coloni quidam.  suis  etiam  aut  circumscripti  fraude  aut  ui  oppressi  exuuntur, aut  fatigati  iniuriis  adiguntur  ad  uenditionem.  Itaque  quoquo  pacto emigrant  miseri,  uiri,  mulieres,  mariti,  uxores,  orbi,  uiduae,  parentes cum  paruis  liberis,  et  numerosa  magis  quam  diuite  familia,  ut  multis opus  habet  manibus  res  rustica ;  emigrant,  inquam,  e  notis  atque assuetis  laribus,  nee  inueniunt  quo  se  recipiant ;  supellectilem  omnem, baud  magno  uendibilem  etiam  si  manere  possit  emptorem,  quum
@@ -4834,7 +4927,9 @@ itself  is  neither  just  nor  convenient.'  there.
 
 of  ffltopia,  59
 
-'  Nowe  as  I  was  thus  speakynge,  the  Lawier  beganne  to make  hym  selfe  readye  to  aunswere,  and  was  determyned wyth  hym  selfe  to  vse  the  common  fassyon  and  trade  of disputers,  whyche  be  more  dylygent  in  rehersynge  then aunswer3mge,  as  thynking  the  memorye  worthye  of  the chiefe  prayse.  ''  In  dede  syr  "  (quod  he)  "  yow  haue  sayd well,  beinge  but  a  straunger,  and  one  that  myght  rather here  somme  thynge  of  thyes  matters,  then  haue  anye  exacte or  perfecte  knowledge  of  the  same,  as  I  will  incontinent by  open  proffe  make  manifest  and  playn.  For  firste I  wyll  reherse  in  ordre  all  that  yow  haue  sayde  ;  then I  wyll  declare  in  what  thynge  ^  yowe  be  deceaued,  through lacke  of  knowledge,  in  all  our  fassions,  maners  and  customes  ;  and  laste  of  all  I  wyll  aunswere  to  ^  your  argumentes,  and  confute  them  euery  one.  Fyrste  therfore I  wyll  begynne  where  I  promysed.  Foure  thynges  yowe semed  to  me ''—"  Hold  your  peace  "  (quod  the  Cardynall '), "  for  by  lyke «  yowe  wyll  make  no  shorte  aunswere,  whiche make  such  a  begynning ;  wherfore  at  thys  tyme  yowe
+'  Nowe  as  I  was  thus  speakynge,  the  Lawier  beganne  to make  hym  selfe  readye  to  aunswere,  and  was  determyned wyth  hym  selfe  to  vse  the  common  fassyon  and  trade  of disputers,  whyche  be  more  dylygent  in  rehersynge  then aunswer3mge,  as  thynking  the  memorye  worthye  of  the chiefe  prayse.  ''  In  dede  syr  "  (quod  he)  "  yow  haue  sayd well,  beinge  but  a  straunger,  and  one  that  myght  rather here  somme  thynge  of  thyes  matters,  then  haue  anye  exacte or  perfecte  knowledge  of  the  same,  as  I  will  incontinent by  open  proffe  make  manifest  and  playn.  For  firste
+I  wyll  reherse  in  ordre  all  that  yow  haue  sayde  ;  then I  wyll  declare  in  what  thynge  ^  yowe  be  deceaued,  through lacke  of  knowledge,  in  all  our  fassions,  maners  and  customes  ;  and  laste  of  all  I  wyll  aunswere  to  ^  your  argumentes,  and  confute  them  euery  one.  Fyrste  therfore
+I  wyll  begynne  where  I  promysed.  Foure  thynges  yowe semed  to  me ''—"  Hold  your  peace  "  (quod  the  Cardynall '), "  for  by  lyke «  yowe  wyll  make  no  shorte  aunswere,  whiche make  such  a  begynning ;  wherfore  at  thys  tyme  yowe
 shall  not  take  the  paynes  to  make  you  re  aunswere,   but
 
 "  wherin.  '^  to  omitted.  c  jt  appeareth  that.
@@ -5077,7 +5172,8 @@ of  23topia,  67
 
 charges  in  all  places  of  the  land  is  not  borne  a  lyke.
 For  in  some  partes  that*  is  bestowed  vpon  them  is gathered  of  almes.  And  though  that  way e  be  vncerteyn, yet  the  people  be  so  full  of  mercye  and  pytie,  that  none is  fownde  more  profytable  or  plentyfull.  In  some  places certeyn  landis  ^  be  appoynted  here  vnto  ;  of  the  reuenewes wherof  they  be  fownde^.  And  in  some  places  euery  man geuyth  a  certeyne  trybute  for  the  same  vse  and  purpose.
-Agayne  in  some  partes  of  the  lande  thies  seruyng  men (for  so  be  thies  damned  persons  called  ^),  do  no  common worke ;  but,  as  euery  priuate  man  nedeth  laborours,  so  he Cometh  into  the  markette  place  •\  and  there  hiereth  some of  them  for  meate  and  drynke,  and  a  certeyne  limityd wayges  by  the  daye,  sumwhat  cheper  then  he  shoulde hire  a  free  man.  It  is  also  lawfull  for  them  tO'  chastyce the  slowth  of  thies  seruynge  men  wyth  stryp^s.
+Agayne  in  some  partes  of  the  lande  thies  seruyng  men
+(for  so  be  thies  damned  persons  called  ^),  do  no  common worke ;  but,  as  euery  priuate  man  nedeth  laborours,  so  he Cometh  into  the  markette  place  •\  and  there  hiereth  some of  them  for  meate  and  drynke,  and  a  certeyne  limityd wayges  by  the  daye,  sumwhat  cheper  then  he  shoulde hire  a  free  man.  It  is  also  lawfull  for  them  tO'  chastyce the  slowth  of  thies  seruynge  men  wyth  stryp^s.
 
 ' ''  By  thys  meanes  they  neuer  lacke  woorke  ;  and  besydes their  meate  and  dryncke  euery  one  of  them  bryngeth
 dayly  sum  thynge  into  the  common  treasoury  *.     All  and
@@ -5479,7 +5575,8 @@ his  judgment  of  theyn.  no  authority.
 
 of  ajtopia.  79
 
-'  I  ensure  you,  maister  Raphael '  (quod  I),  '  I  toke  great delectation  in  hearing  you:  all  thinges  that  yow  sayde were  spoken  so  wittily  and  so  pleasauntly.  And  me thought  my  self  to  be  in  the  meane  time  not  only  at  home in  my  countrey,  but  also,  throughe  the  pleasaunt  remembraunce  of  the  Cardinall,  in  whose  housse  I  was  brought vp  of  a  child  \  to  waxe  a  childe  agayne.  And,  frend Raphaell,  though  I  did  beare  verye  greate  loue  towardes you  before,  yet  seynge  yow  do  so  earnestly  fauour  thys man,  yow  wyll  not  beleue  howe  muche  my  loue  towardes yow  is  nowe  increased.  But  yet,  all  this  notwithstanding, I  can  by  no  meanes  chaunge  my  mind,  but  that  I  must needys  beleue  that  you,  if  you  be  disposed,  and  can  find  in youre  harte  to  followe  some  prynces  courte,  shall  with your  good  cownselles  gr-eatly  healpe  and  further  the  commen  wealthe.  Wherefore  there  is  nothynge  more  apperteynynge  to  your  dewty ;  that  is  to  say,  to  the  dewty  of
+'  I  ensure  you,  maister  Raphael '  (quod  I),  '  I  toke  great delectation  in  hearing  you:  all  thinges  that  yow  sayde were  spoken  so  wittily  and  so  pleasauntly.  And  me thought  my  self  to  be  in  the  meane  time  not  only  at  home in  my  countrey,  but  also,  throughe  the  pleasaunt  remembraunce  of  the  Cardinall,  in  whose  housse  I  was  brought vp  of  a  child  \  to  waxe  a  childe  agayne.  And,  frend
+Raphaell,  though  I  did  beare  verye  greate  loue  towardes you  before,  yet  seynge  yow  do  so  earnestly  fauour  thys man,  yow  wyll  not  beleue  howe  muche  my  loue  towardes yow  is  nowe  increased.  But  yet,  all  this  notwithstanding, I  can  by  no  meanes  chaunge  my  mind,  but  that  I  must needys  beleue  that  you,  if  you  be  disposed,  and  can  find  in youre  harte  to  followe  some  prynces  courte,  shall  with your  good  cownselles  gr-eatly  healpe  and  further  the  commen  wealthe.  Wherefore  there  is  nothynge  more  apperteynynge  to  your  dewty ;  that  is  to  say,  to  the  dewty  of
 a  good  man.     For  where  as  youre  Plato-  Judgethe  that
 
 Profecto,  mi  Raphael,  inquam,  magna  m^e  affecisti  uoluptate,  ita sunt  abs  te  dicta  prudenter  simul  et  lepide  omnia,  praeterea  uisus mihi  interim  sum,  non  solum  in  patria  uersari,  uerum  etiam  repuerascere  quodammodo  iucunda  recordatione  Cardinalis  illius,  in cuius  aula  puer  sum  educatus.  cuius  uiri  memoriae  quod  tu  tam impense  faues,  non  credas,  mi  Raphael,  quanto  mihi  sis  effectus  hoc nomine  charior,  cum  esses  alioqui  charissimius.  Caeterum  non  possum adhuc  ullo  pacto  meam  demutare  sententiam,  quin  te  plane putem,  si  animum  inducas  tuum,  uti  ne  ab  aulis  principum  abhorreas, in  publicum  posse  te  tuis  consiliis  plurimum  boni  conferre.  quare nihil  magis  incumbit  tuo,  hoc  est  boni  uiri,  officio.  Si  quidem  cum tuus  censeat  Plato,  respublicas  ita  demum  futuras  esse  felices,  si  aut
@@ -5548,7 +5645,8 @@ of  ajtopia.  8  r
 
 the  pernitious  originall  causes  of  vice  and  noughtenes, thynke  you  not  that  I  shoulde  furthe  with  other  be  dryuen awaye,  or  elles  made  a  laughynge  stocke  ?
 
-'  Goo  to,  suppose  that  I  were  ^  with  the  Frenche  kynge, and  there  syttynge  in  hys  counsell,  whyles  that  in  ^  that moste  secrete  consultation,  the  kyng  hym  self  there beynge  present  in  hys  owne  persone,  they  beat  their bra3mes,  and  serche  the  verye  bottomes  of  theyr  wittes  to discusse  by  what  crafte  and  meanes  the  kyng  maye  styll kepe  Myllayne  and  drawe  to  hym  agayne  fugatyue Naples ' ;  and  then  howe  to  conquere  the  Venetians^,  and
+'  Goo  to,  suppose  that  I  were  ^  with  the  Frenche  kynge, and  there  syttynge  in  hys  counsell,  whyles  that  in  ^  that moste  secrete  consultation,  the  kyng  hym  self  there beynge  present  in  hys  owne  persone,  they  beat  their bra3mes,  and  serche  the  verye  bottomes  of  theyr  wittes  to discusse  by  what  crafte  and  meanes  the  kyng  maye  styll kepe  Myllayne  and  drawe  to  hym  agayne  fugatyue
+Naples ' ;  and  then  howe  to  conquere  the  Venetians^,  and
 howe   to  bryng  vnder  his  Jurisdiction  all  Italye  ^•   then
 
 "■  Well,  suppose  I  were.  i  whyles  in.
@@ -6187,7 +6285,8 @@ of  ajtopia.  97
 
 the  lawe  was  made.  An  other  cause  was  this.  He thought  that  by  thys  prouision  his  people  shuld  not  lacke money,  wherewith  to  maynteyne  their  dayly  occupieng and  chaffayre.  And  seynge  the-kynge  coulde  not  chewse but  laye  owt  and  bestowe  all  that  came  in  aboue  the prescript  some  of  his  stocke,  he  thought  he  woulde  seke no  occasions  to  doo  hys  subiectes  iniurie.  Suche  a  kynge shalbe  feared  of  euell  men,  and  loued  of  good  men.  Thies and  suche  other  informatyons  yf  I  should  vse  emonge men  holy  enclined  and  geuen  to  the  contrarye  part,  how deaffe  hearers,  thyncke  you,  should  I  haue  ^  ?'
 
-'Deaffe  hearers  douteles'  (quod  I),  'and  in  good  faith no  marueyle.  And  to  speake  as  I  thynke,  truelye  I  can not  a  lowe  that  such  communicatyon  shall  be  vsed,  or suche  cownsell  geuen,  as  you  be  suere  shall  neuer  be regarded  nor  receaued.  For  how  can  so  straunge  informations be  profitable,  or  how  can  they  be  beaten  into  their headdes,  whose  myndes  be  all  reddye  preuented  with cleane  contrarye  persuasyons  ?  Thys  schole '  philosophic IS  not  vnpleasaunte  emonge  fryndes  in  famylier  communi-
+'Deaffe  hearers  douteles'  (quod  I),  'and  in  good  faith no  marueyle.  And  to  speake  as  I  thynke,  truelye  I  can not  a  lowe  that  such  communicatyon  shall  be  vsed,  or suche  cownsell  geuen,  as  you  be  suere  shall  neuer  be regarded  nor  receaued.  For  how  can  so  straunge  informations be  profitable,  or  how  can  they  be  beaten  into  their headdes,  whose  myndes  be  all  reddye  preuented  with cleane  contrarye  persuasyons  ?  Thys  schole '  philosophic
+IS  not  vnpleasaunte  emonge  fryndes  in  famylier  communi-
 cation;    but  in   the  counselles  of  kynges,   where   greate
 
 causa  fuit:  proxima,  quod  sic  prospectum  putauit,  ne  desit  pecunia, quae  m  quotidiana  ciuium  commutatione  uersetur,  et  quum  regi necesse  est  erogare,  quicquid  thesauro  supra  legitimum  accreuit modum,  non  quaesiturum  censuit  occasionem  iniuriae :  talis  rex  et mails  erit  formidini,  et  a  bonis  amabitur,-haec  ergo  atque  huiusmodi si  ingererem  apud  homines  in  contrariam  partem  uehementerinclinatos,  quam  surdis  essem  narraturus  fabulam  ?
@@ -6484,7 +6583,9 @@ of  2Jtopm,  105
 and  almoste  impossyble  that  there  the  weale  publyque maye  iustelye  be  gouerned  and  prosperouslye  floryshe.
 Onles  you  thynke  thus :  that  lustyce  is  there  executed, wher  all  thynges  come  into  the  handes  of  euell  men ;  or that  prosperytye  their  floryssheth,  where  all  is  deuyded amonge  a  fewe ;  whyche  fewe  neuerthelesse  do  not  leade then-  lyues  very  wealthely,  and  the  resydewe  lyue  myserablye,  wretchedlye,  and  beggerlye.
 
-'  Wherefore  when  I  consyder  wyth  my  selfe,  and  weye m  my  mynde,  the  wyse  and  godlye  ordynaunces  of  the Vtopyans,  amonge  whome  wyth  verye  fewe  lawes  all thynges  be  so  well  and  wealthelye  ordered,  that  vertue IS  had  in  pryce  and  estimatyon  ;  and  yet,  all  thynges beynge  ther  common  \  euery  man  ha(t)h  abundaunce  of euery  thynge  :  agayne,  on  the  other  part,  when  I  compare wyth  them  so  manye  natyons  euer  makyng  new  lawes,  yet none  of  them  all  well  and  suffycyentlye  furnysshed  wyth lawes ;  where  euery  man  calleth  that  he  hath  gotten  h3^s
+'  Wherefore  when  I  consyder  wyth  my  selfe,  and  weye m  my  mynde,  the  wyse  and  godlye  ordynaunces  of  the
+Vtopyans,  amonge  whome  wyth  verye  fewe  lawes  all thynges  be  so  well  and  wealthelye  ordered,  that  vertue
+IS  had  in  pryce  and  estimatyon  ;  and  yet,  all  thynges beynge  ther  common  \  euery  man  ha(t)h  abundaunce  of euery  thynge  :  agayne,  on  the  other  part,  when  I  compare wyth  them  so  manye  natyons  euer  makyng  new  lawes,  yet none  of  them  all  well  and  suffycyentlye  furnysshed  wyth lawes ;  where  euery  man  calleth  that  he  hath  gotten  h3^s
 owne  proper  and  pryuate  goodes ;   where  so  many  newe
 
 omnia  pecuniis  metiuntur,  ibi  uix  unquam  posse  fieri  ut  cum  Republica mste  agatur  aut  prospere,  nisi  uel  ibi  sentias  agi  iuste,  ubi  optima quaeque  perueniunt  ad  pessimos,  uel  ibi  feliciter,  ubi  omnia  diuiduntur in  paucissimos  ;  nee  illos  habitos  undecunque  commode,  caeteris  uero plane  miseris.
@@ -6663,7 +6764,8 @@ root  of  all  economy-that  what    one  collected  there  by  Mr.  Reynolds
 
 no  Cf)e  fgtste  TSofie
 
-of  his  owne  gaines  driueth  not  to  woorke,  and  ^  the  hoope that  he  hath  in  other  mens  trauayles  maketh  hym  slowthfull.  Then  when  they  be  prycked  with  pouertye,  and  yet no  man  can  by  any  law  or  right  defend  that  for  his  owne, which  he  hath  gotten  wyth  the  laboure  of  his  owne handes,  shall  not  ther  of  necessitie  be  continuall  sedition and  bloodshede  ?  specially  the  authoritie  and  reuerende  of magistrates  being  taken  away ;  which  what  place  it  maye haue  wyth  suche  men,  amonge  whome  is  no  difference, I  can  not  deuise/  '  I  maruell  not '  (quod  he)  '  that  you be  of  this  opinion.  For  you  conceaue  in  your  mynde other  none  at  all,  or  els  a  very  false  ymage  and  symylitude  of  thys  thynge  \  But  yf  yow  hadde  bene  wyth  me in  Vtopia,  and  hadde  presently  sene  their  fasshions  and lawes,  as  I  dyd,  whiche  lined  ther  .v.  yeares  and  moore, and  wolde  neuer  haue  commen  thence,  but  only  to  make
+of  his  owne  gaines  driueth  not  to  woorke,  and  ^  the  hoope that  he  hath  in  other  mens  trauayles  maketh  hym  slowthfull.  Then  when  they  be  prycked  with  pouertye,  and  yet no  man  can  by  any  law  or  right  defend  that  for  his  owne, which  he  hath  gotten  wyth  the  laboure  of  his  owne handes,  shall  not  ther  of  necessitie  be  continuall  sedition and  bloodshede  ?  specially  the  authoritie  and  reuerende  of magistrates  being  taken  away ;  which  what  place  it  maye haue  wyth  suche  men,  amonge  whome  is  no  difference,
+I  can  not  deuise/  '  I  maruell  not '  (quod  he)  '  that  you be  of  this  opinion.  For  you  conceaue  in  your  mynde other  none  at  all,  or  els  a  very  false  ymage  and  symylitude  of  thys  thynge  \  But  yf  yow  hadde  bene  wyth  me in  Vtopia,  and  hadde  presently  sene  their  fasshions  and lawes,  as  I  dyd,  whiche  lined  ther  .v.  yeares  and  moore, and  wolde  neuer  haue  commen  thence,  but  only  to  make
 that  new  lande  knowen  here  ;   then  dowteles  you  wold
 
 «^  but.
@@ -6815,7 +6917,8 @@ FINIS*.
 
 «  Addunt  A.  et  B.  sequitur  secundus.
 
-^  This  may  have  been  suggested  by the  way  in  which  Cicero  introduces the  discourse,  in  the  early  part  of  his Brutus,  §  24  :  '  Sed  quo  facilius  sermo
+^  This  may  have  been  suggested  by the  way  in  which  Cicero  introduces the  discourse,  in  the  early  part  of  his
+Brutus,  §  24  :  '  Sed  quo  facilius  sermo
 
 explicetur,  sedentes,  si  videtur,  agamus.
 Quum  idem  placuisset  iUis,  tum  in pratulo  propter  Platonis  statuam  consedimus.'
@@ -6942,12 +7045,16 @@ Locus  natura tutus  unico  praesidio defenditur.
 
 Stratageina  ex mutatis  signis.
 
-the  Sea  comes  in  eleven  Miles  broad, and  spreads  itself  into  a  great  Bay, which  is  environed  with  Land  to  the Compass  of  about  five  Hundred  Miles, and  is  well  secured  from  Winds  :  In this  Bay  there  is  no  great  Current ; the  whole  Coast  is,  as  it  were,  one continued  Harbour,  which  gives  all that  live  in  the  Island  great  Convenience for  mutual  Commerce  :  But  the Entry  into  the  Bay,  occasioned  by Rocks  on  the  one  hand,  and  Shallows on  the  other,  is  ver^^  dangerous.'
+the  Sea  comes  in  eleven  Miles  broad, and  spreads  itself  into  a  great  Bay, which  is  environed  with  Land  to  the
+Compass  of  about  five  Hundred  Miles, and  is  well  secured  from  Winds  :  In this  Bay  there  is  no  great  Current ; the  whole  Coast  is,  as  it  were,  one continued  Harbour,  which  gives  all that  live  in  the  Island  great  Convenience for  mutual  Commerce  :  But  the
+Entry  into  the  Bay,  occasioned  by
+Rocks  on  the  one  hand,  and  Shallows on  the  other,  is  ver^^  dangerous.'
 
 *  Still  used  provincially  for  *  and,'
 ^  That  is,  transferring,  or  changing.
 The  word  is  still  used  in  its  literal sense  of  changes  in  episcopal  sees.
-The  reader  will  be  inclined  to  apostrophize the  one  poor  Latin  term, translatis,  in  the  words  of  Quince  to Bottom,  as  he  marks  how  Robynson struggles  with  it.
+The  reader  will  be  inclined  to  apostrophize the  one  poor  Latin  term, translatis,  in  the  words  of  Quince  to
+Bottom,  as  he  marks  how  Robynson struggles  with  it.
 
 ^  On  this  and  other  repellent  features of  the  Utopian  character,  as  drawn by  More,  see  the  Introduction,  §  4, p.  xlvii.
 
@@ -7046,7 +7153,8 @@ making  thirteen  ;    and  the   county  of  made  up.
 
 1 20  Cf)e  seconti  TBofee  lch.  i.
 
-debate  of  the  common  matters  of  the  lande.  For  thys cytie  (because  it  standeth  iust  in  the  myddes  of  the Ilande,  and  is  therfore  moste  mete  for  the  embassadours of  all  partes  of  the  realme)  is  taken  for  the  chiefe  and  head cytie.  The  precinctes  and  boundes  of  the  shieres  be  so commodiously  appoynted  out,  and  set  furth  for  the  cyties, that  neuer  a  one  ^  of  them  all  hath  of  anye  syde  lesse  then XX.  myles  of  grounde,  and  of  som  syde  also  muche  more\ as  of  that  part  where  the  cyties  be  of  farther  distaunce a  sonder.  None  of  the  cities  desire  to  enlarge  the  boundes and  lymites  of  their  shieres  I  For  they  count  them  selfes rather  the  good  husbandes,  then  the  owners  of  their landes.
+debate  of  the  common  matters  of  the  lande.  For  thys cytie  (because  it  standeth  iust  in  the  myddes  of  the
+Ilande,  and  is  therfore  moste  mete  for  the  embassadours of  all  partes  of  the  realme)  is  taken  for  the  chiefe  and  head cytie.  The  precinctes  and  boundes  of  the  shieres  be  so commodiously  appoynted  out,  and  set  furth  for  the  cyties, that  neuer  a  one  ^  of  them  all  hath  of  anye  syde  lesse  then XX.  myles  of  grounde,  and  of  som  syde  also  muche  more\ as  of  that  part  where  the  cyties  be  of  farther  distaunce a  sonder.  None  of  the  cities  desire  to  enlarge  the  boundes and  lymites  of  their  shieres  I  For  they  count  them  selfes rather  the  good  husbandes,  then  the  owners  of  their landes.
 
 They  haue  in  the  countrey  in  all  partes  of  the  shiere howses  or  fermes  buylded,  wel  appointed  and  furnyshed with  all  sortes  of  instrumentes  and  tooles  belongyng  to husbandrie.  Thies  houses  be  inhabited  of  the  cytezens,
 whiche  cum  thyther  to  dwel  by  course.     No  howsholde
@@ -7319,10 +7427,14 @@ Amauroti  pn-  .       .  .  .  .
 mariae  Vtopien-  dignior  est,  quippe  cui  senatus  gratia  reliquae  defesiumurbis  runt  ^,  uec  ulla  mihi  notior,  ut  in  qua  annos  quinque
 descnptio.         perpetuo  uixerim.
 
-'  The  name  is  evidently  derived from  cifxavpos, '  dim,'  whence  dfiavpoooi^, '  obscuration/  &c.  Baumstark,  in  his Thomas  Morus,  1879,  p.  90,  oddly interprets  the  word  by  '  mauerlos,'
+'  The  name  is  evidently  derived from  cifxavpos, '  dim,'  whence  dfiavpoooi^,
+'  obscuration/  &c.  Baumstark,  in  his
+Thomas  Morus,  1879,  p.  90,  oddly interprets  the  word  by  '  mauerlos,'
 *  without  walls,'  though  he  adds  just
-after  that  '  die  Stadt  ist  mit  Thiirmen, Bollwerken  und  Mauern  befestigt.'
-A  passage  in  Mr.  John  Watney's Account  of  the  Hospital  of  St.  Thomas
+after  that  '  die  Stadt  ist  mit  Thiirmen,
+Bollwerken  und  Mauern  befestigt.'
+A  passage  in  Mr.  John  Watney's
+Account  of  the  Hospital  of  St.  Thomas
 of  Aeons,   1892,    p.    115,   shows   that
 
 London  in  More's  time,  as  now,  was subject  to  fogs ;  and  possibly  there may  have  been  some  thought  of  this in  the  author's  mind,  as  his  Amaurotum is  evidently  drawn  with  reminiscences of  London.  But  most  likely  the  name was  only  meant  to  convey  the  same impression  of  vagueness  or  non-existence as  Utopia  itself
@@ -7335,7 +7447,8 @@ ch.  II.]  Of  Otopia.  127
 
 The  cytie  of  Amaurote  standeth  vpon  the  syde  of  a  low hill,  in  fashion  almoste  four  square.  For  the  bredeth  of it  begynneth  a  litle  benethe  the  toppe  of  the  hyll,  and  styll contyneweth  by  the  space  of  twoo  miles  vntyll  it  cum  to the  ryuer  of  Anyder.  The  lenghte  of  it  whiche  lyeth  by the  ryuers  syde  is  sumwhat  more.
 
-The  ryuere  of  Anyder  ^  rysethe  .xxiii.  myles  aboue Amaurote  owte  of  a  lytle  sprynge.  But  beynge  increasede by  other  small  floodes^  and  broukes  that  runne  into  yt, and  amonge  othere  .ii.  sumwhat  bygge  ons,  before  the cytye  yt  ys  halfe  a  myle  brode,  and  farther  broder.  And .Ix.'^  myles  beyonde  the  citye  yt  falleth  into  the  Ocean sea.  By  al  that  space  that  lyethe  betwene  the  sea  and the  cytye,  and  a  good  sorte  of  ^  myles  also  aboue  the  cytye, the  water  ebbethe  and  flowethe  .vi.  houres  togethere  wyth a  swyfte  tyde.  Whan  the  sea  flowethe  in  for  the  lenghte of  XXX.  myles,  yt  fyllethe  all  the  Anyder  wyth  salte  water,
+The  ryuere  of  Anyder  ^  rysethe  .xxiii.  myles  aboue
+Amaurote  owte  of  a  lytle  sprynge.  But  beynge  increasede by  other  small  floodes^  and  broukes  that  runne  into  yt, and  amonge  othere  .ii.  sumwhat  bygge  ons,  before  the cytye  yt  ys  halfe  a  myle  brode,  and  farther  broder.  And .Ix.'^  myles  beyonde  the  citye  yt  falleth  into  the  Ocean sea.  By  al  that  space  that  lyethe  betwene  the  sea  and the  cytye,  and  a  good  sorte  of  ^  myles  also  aboue  the  cytye, the  water  ebbethe  and  flowethe  .vi.  houres  togethere  wyth a  swyfte  tyde.  Whan  the  sea  flowethe  in  for  the  lenghte of  XXX.  myles,  yt  fyllethe  all  the  Anyder  wyth  salte  water,
 
 "  riuers.  ^  fortie.  c  and  certen.
 
@@ -7660,9 +7773,11 @@ archus  dictus,  praencitur.
 
 Syphogranti  omnes,  qui  sunt  ducenti,  iurati  lectures  sese  quern
 
-'  As  the  old  language  of  the  Utopians is  here  contrasted  with  the  new, in  which  the  names  of  the  magistrates are  of  Greek  formation,  it  might  be natural  to  suppose  that  such  words  as Syphogranti  and  Tranihori  were  meant to  be  simply  unintelligible  jargon,  like the  specimen  of  Utopian  speech  given above  (p.  xciv).  But  as  More  tells  us later  on,  that  the  Utopian  language, though  in  other  respects  not  unlike the  Persian,  'keepeth  dyuers  signes and  tokens  of  the  Greke  langage  in the  names  of  their  cityes  and  of theire  magistrates'  (p.  214^,  we  are encouraged  to  look  for  a  Greek  origin
+'  As  the  old  language  of  the  Utopians is  here  contrasted  with  the  new, in  which  the  names  of  the  magistrates are  of  Greek  formation,  it  might  be natural  to  suppose  that  such  words  as
+Syphogranti  and  Tranihori  were  meant to  be  simply  unintelligible  jargon,  like the  specimen  of  Utopian  speech  given above  (p.  xciv).  But  as  More  tells  us later  on,  that  the  Utopian  language, though  in  other  respects  not  unlike the  Persian,  'keepeth  dyuers  signes and  tokens  of  the  Greke  langage  in the  names  of  their  cityes  and  of theire  magistrates'  (p.  214^,  we  are encouraged  to  look  for  a  Greek  origin
 
-in  the  words  now  before  us.  And  it must  be  admitted  that  while  one  of them  has  a  suspicious  resemblance to  OpavL^opoi  'bench-eaters,'  the  first part,  at  any  rate,  of  the  other  recalls aixpoi  '  a  sty.'  Can  More  have  been thinking  of  the  Benchers  and  Steward (Sty- ward)  of  his  old  Inn  ?  It  may seem  an  idle  guessing  of  riddles.  But it  is  certain  that  in  his  account  of  the public  meals  of  the  Utopians  there  are reminiscences  of  his  old  life  at  an  Inn of  Court.  See  below,  p.  164,  where the  dining  together  in  '  messes  '  of  four is  described.
+in  the  words  now  before  us.  And  it must  be  admitted  that  while  one  of them  has  a  suspicious  resemblance to  OpavL^opoi  'bench-eaters,'  the  first part,  at  any  rate,  of  the  other  recalls aixpoi  '  a  sty.'  Can  More  have  been thinking  of  the  Benchers  and  Steward
+(Sty- ward)  of  his  old  Inn  ?  It  may seem  an  idle  guessing  of  riddles.  But it  is  certain  that  in  his  account  of  the public  meals  of  the  Utopians  there  are reminiscences  of  his  old  life  at  an  Inn of  Court.  See  below,  p.  164,  where the  dining  together  in  '  messes  '  of  four is  described.
 
 •^  See  the  preceding  note.
 
@@ -7753,11 +7868,13 @@ cito  loquerctur.
 
 um,  ef  vvktI /SouAjj  2.
 
-1  The  Latin  means  hterally  'deficient in  foresight.'  Halliwell  illustrates  this use  of  '  overseen '  in  the  sense  of '  deceived '  by  a  passage  from  Terence in  English,  1614  :  '  where  if  thou  be overseene  in  anything,  be  it  never  so little,  I  shall  utterly  perish.'
+1  The  Latin  means  hterally  'deficient in  foresight.'  Halliwell  illustrates  this use  of  '  overseen '  in  the  sense  of
+'  deceived '  by  a  passage  from  Terence in  English,  1614  :  '  where  if  thou  be overseene  in  anything,  be  it  never  so little,  I  shall  utterly  perish.'
 
 *  Erasmus  gives  the  proverb  under
 
-the  heading  '  In  nocte  consilium ' {Adag.  ed.  1629,  p.  199  b).  See  also Herod,  vii.  12.  Erasmus  shows  the application  of  the  saying  to  be  against rashness  or  precipitancy;  so  that  this marginal  note  should  rather  be  attached to  the  words  '  sed  infrequentem senatum  differatur.'
+the  heading  '  In  nocte  consilium ' {Adag.  ed.  1629,  p.  199  b).  See  also
+Herod,  vii.  12.  Erasmus  shows  the application  of  the  saying  to  be  against rashness  or  precipitancy;  so  that  this marginal  note  should  rather  be  attached to  the  words  '  sed  infrequentem senatum  differatur.'
 
 ch.  IV.]  Of  Qtopia*  139
 
@@ -7802,7 +7919,8 @@ and  partly  by  being  /akat  out,  as   in  the  first  place,  as  the  manuf
 
 I40  Ci)e  seconti  TBofee  lc».  iv.
 
-scyence.  For  there  is  none  other  occupacyon  that  anye numbre  to  speke  of  doth  vse  there.  For  their  garmentes, whyche  through  owte  all  the  Ilande  be  of  one  fassion, (sauynge  that  there  is  a  difference  betwene  the  mans garmente  and  the  womans,  betwene  the  maried  and  the unmaryed),  and  this  one  continueth  for  euer  more  unchaunged,  semely  and  comely  to  the  eye,  no  let  to  the mouynge  and  weldynge  of  the  bodie,  also  fitte  bothe  for winter  and  summer :  as  for  thies  garmentes  (I  saye),  euery familye  maketh  theire  owne  \  But  of  the  other  foreseyde craftes  euerye  man  learneth  one ;  and  not  only  the  men, but  also  the  women.  But  the  women,  as  the  weaker  sorte, be  put  to  the  easere  craftes.  They^-^  worke  wuU  and  flaxe.
+scyence.  For  there  is  none  other  occupacyon  that  anye numbre  to  speke  of  doth  vse  there.  For  their  garmentes, whyche  through  owte  all  the  Ilande  be  of  one  fassion,
+(sauynge  that  there  is  a  difference  betwene  the  mans garmente  and  the  womans,  betwene  the  maried  and  the unmaryed),  and  this  one  continueth  for  euer  more  unchaunged,  semely  and  comely  to  the  eye,  no  let  to  the mouynge  and  weldynge  of  the  bodie,  also  fitte  bothe  for winter  and  summer :  as  for  thies  garmentes  (I  saye),  euery familye  maketh  theire  owne  \  But  of  the  other  foreseyde craftes  euerye  man  learneth  one ;  and  not  only  the  men, but  also  the  women.  But  the  women,  as  the  weaker  sorte, be  put  to  the  easere  craftes.  They^-^  worke  wuU  and  flaxe.
 The  other''  more  laborsome  sciences  be  committed  to  the
 men.     For  the  moste  parte  euerye  man  is  brought  vp  in
 
@@ -7903,7 +8021,8 @@ seven   and   eight   of  the   clock  in  the
 evening  .  .  .  and  that,  from  the  midst of  September  to  the  midst  of  March, every  artificer  and  labourer  be  at  their work  in  the  springing  of  the  day,  and
 
 depart  not  till  night  of  the  same  day.'
-See  Eden's  State  of  the  Poor,  1797, i.  p.  75,  and  Cunningham's  Groivth  of English  Industry,  1890,  p.  476.  In 15 14  an  act  was  passed,  almost  identical in  terms  with  tnis  of  1495  ;  but  a special  exemption  had  to  be  made  in it  in  respect  of  London,  where  a  higher rate  of  wages  prevailed.  The  subject, as  we  may  thus  see,  had  been very  recently  brought  under  More's notice.
+See  Eden's  State  of  the  Poor,  1797, i.  p.  75,  and  Cunningham's  Groivth  of
+English  Industry,  1890,  p.  476.  In 15 14  an  act  was  passed,  almost  identical in  terms  with  tnis  of  1495  ;  but  a special  exemption  had  to  be  made  in it  in  respect  of  London,  where  a  higher rate  of  wages  prevailed.  The  subject, as  we  may  thus  see,  had  been very  recently  brought  under  More's notice.
 
 ^  This  would  make  four  o'clock  the
 
@@ -7979,7 +8098,10 @@ quae  uitia  quibus  se  uirtutibus  opponant,  quibus  uiribus  aperte oppugnen
 
 ^  More  is  here  almost  describing  by anticipation  the  life  of  his  own  household at  Chelsea.  '  It  was  one  of  the necessities  of  his  dignity  at  court  that he  should  have  several  attendants when  he  went  out.  When  they  were not  engaged  in  this  service  he  would not  allow  them  to  remain  idle.  He divided  his  garden  into  portions,  to each  of  which  he  assigned  one  of  his men  as  its  cultivator.  Some  learnt  to sing,  others  to  play  on  the  organ  ;  but he  absolutely  forbade  games  of  cards or  dice,  even  to  the  young  gentlemen in  his  house.' — Bridgctt's  Life,  p.  139.
 
-^  '  Playing  at  Vertues '  is  the  heading of  one  game  for  maidens  in  The French  Garden  for  English  Ladies  and Gentlewomen,  1621,  quoted  in  Brand's Popular  Antiquities  The  '  battell  of nombers,'  at  which  one  'makes  booty of  {pracdatur)  another,'  might  answer to  more  than  one  still-familiar  game.
+^  '  Playing  at  Vertues '  is  the  heading of  one  game  for  maidens  in  The
+French  Garden  for  English  Ladies  and
+Gentlewomen,  1621,  quoted  in  Brand's
+Popular  Antiquities  The  '  battell  of nombers,'  at  which  one  'makes  booty of  {pracdatur)  another,'  might  answer to  more  than  one  still-familiar  game.
 Playing  at  odd  and  even'  is  mentioned by  Plato ;  Lysis,  §  206  E,  and commentators  on  the  Republic,  §  422 {sub  fin.),  tell  us  that  there  was  'a game  called  "  Cities  "  played  with counters.'  See  Da  vies  and  Vaughan, as  before,  p,  121  n.
 
 ch.iv.]  Of  Otopia*  145
@@ -8436,7 +8558,8 @@ which  could  hardly  have  occurred  to  thousands.
 
 ^«•^•1  ofCItopm.  159
 
-Moreouer  euerye  strete  hath  certeyne  great  large  halles sett  in  equal  distaunce  one  from  an  other,  euerye  one knowne  by  a  seuerall  name.  In  thies  halles  dwell  the Syphograuntes  \  And  to  euery  one  of  the  same  halles be  apoynted  xxx.  families,  of-  ether  side  xv.  The  stewardes of  euery  halle  at  a  certayn  houre  come  in  to  the  meate markettes,  where  they  receyue  meate  accordinge  to  the numbre  of  their  halles  I
+Moreouer  euerye  strete  hath  certeyne  great  large  halles sett  in  equal  distaunce  one  from  an  other,  euerye  one knowne  by  a  seuerall  name.  In  thies  halles  dwell  the
+Syphograuntes  \  And  to  euery  one  of  the  same  halles be  apoynted  xxx.  families,  of-  ether  side  xv.  The  stewardes of  euery  halle  at  a  certayn  houre  come  in  to  the  meate markettes,  where  they  receyue  meate  accordinge  to  the numbre  of  their  halles  I
 
 But  first  and  chieflie  of  all,  respect  is  had  to  the  sycke that  be  cured  ^  in  the  hospitalles.  For  in  the  circuite  of the  citie,  a  litle  without  the  walles,  they  haue  .iiii.  hospitalles  ; so  bygge,  so  wyde,  so  ample,  and  so  lardge^  that  they may  seme  .iiii.  litle  townes ;  which  were  deuised  of  that bygnes,  partely  to  thintent  the  sycke,  be  they  neuer  so many  in  numbre,  shuld  not  lye  to  thronge  or  strayte,  and therfore  uneasely  and  incomodiously ;  and  partely' that they  which  were  taken  and  holden  with  contagious diseases,  suche  as  be  wonte  by  infection  to  crepe  from  one to  an  other,  myght  be  laid  a  part  farre  from  the  company
 
@@ -9110,7 +9233,8 @@ signia,    and    to    deck   with    gold    the  the  Latin  semel  for  simu
 
 ch.vi.1  ofOtopia»  177
 
-polish  them.  And  therwith  they  decke  their  yonge  infanntes.  Which,  hke  as  in  the  first  yeares  of  their  childhod  they  make  much  and  be  fond  and  proud  of  such ornamentes,  so  when  they  be  a  litle  more  growen  in 3^eares  and  discretion,  perceiuing  that  none  but  children do  were  such  toies  and  trifeles,  they  lay  them  awaye euen  of  theyre  owne  shamefastenes,  wythowte  annye biddyng  of  there  parentes  :  euen  as  oure  chyldren,  when they  waxe  bygge,  doo  caste  awaye  nuttes,  brouches,  and puppettes  \  Therfore  thyes  lawes  and  customes,  whych be  so  farre  dyfferente  from  all  othere  natyons,  howe  diuers fanseys  also  and  myndes  they  doo  cause,  dydde  I  neuer so  playnlye  perceaue,  as  in  the  Ambassadoures  of  the Anemolians  ^.
+polish  them.  And  therwith  they  decke  their  yonge  infanntes.  Which,  hke  as  in  the  first  yeares  of  their  childhod  they  make  much  and  be  fond  and  proud  of  such ornamentes,  so  when  they  be  a  litle  more  growen  in 3^eares  and  discretion,  perceiuing  that  none  but  children do  were  such  toies  and  trifeles,  they  lay  them  awaye euen  of  theyre  owne  shamefastenes,  wythowte  annye biddyng  of  there  parentes  :  euen  as  oure  chyldren,  when they  waxe  bygge,  doo  caste  awaye  nuttes,  brouches,  and puppettes  \  Therfore  thyes  lawes  and  customes,  whych be  so  farre  dyfferente  from  all  othere  natyons,  howe  diuers fanseys  also  and  myndes  they  doo  cause,  dydde  I  neuer so  playnlye  perceaue,  as  in  the  Ambassadoures  of  the
+Anemolians  ^.
 
 Thyes  Ambassadoures  came  to  Amaurote  whyles  I  was there.  And  bycause  they  came  to  entreat  of  greate  and weighty  matters,  those  .iii.  citizeins  a  pece  out  of  euery
 city^  were    commen    thether   before   them.      But   al   the
@@ -9155,7 +9279,8 @@ N
 
 1 78  Cf)e  seconli  IBokz  lch.  vi.
 
-Ambassadours  of  the  next  contreis,  which  had  bene there  before,  and  knewe  the  fassions  and  maners  of  the Vtopians,  amonge  whome  they  perceaued  no  honoure geuen  to  sumptuous  and  costelye-''  apparrell,  silkes  to be  contemned,  golde  also  to  be  enfamed  and  reprochefull,  were  wont  to  come  thether  in  very  homely  and simple  apparrell  ^  But  the  Anemolianes,  bicause  they dwell  farre  thence,  and  had  verye  litle  acquaintaunce with  them,  hearinge  that  they  were  al  apparelled  a  like, and  that  verye  rudelye  and  homelye,  thynkynge  them not  to  haue  the  thynges  whyche  they  dydde  not  weare, beynge  therefore  more  proud  then  wise,  determined  in the  gorgiousnes  of  their  apparel  to  represent  very  goddes, and  wyth  the  bright  shynynge  and  glisteringe  of  their gaye  clothinge  to  dasell  the  eyes  of  the  silie  poore vtopains.  So  ther  came  in  iii.  Ambassadours  with  C. seruauntes  all  apparelled  in  chaungeable  colours ;  the moost  of  them  in  silkes ;  the  Ambassadours  themselfes (for  at  home  in  their  owne  countrey  they  were  noble men)  in  cloth  of  gold,  with  great  cheines  of  gold,  with
+Ambassadours  of  the  next  contreis,  which  had  bene there  before,  and  knewe  the  fassions  and  maners  of  the Vtopians,  amonge  whome  they  perceaued  no  honoure geuen  to  sumptuous  and  costelye-''  apparrell,  silkes  to be  contemned,  golde  also  to  be  enfamed  and  reprochefull,  were  wont  to  come  thether  in  very  homely  and simple  apparrell  ^  But  the  Anemolianes,  bicause  they dwell  farre  thence,  and  had  verye  litle  acquaintaunce with  them,  hearinge  that  they  were  al  apparelled  a  like, and  that  verye  rudelye  and  homelye,  thynkynge  them not  to  haue  the  thynges  whyche  they  dydde  not  weare, beynge  therefore  more  proud  then  wise,  determined  in the  gorgiousnes  of  their  apparel  to  represent  very  goddes, and  wyth  the  bright  shynynge  and  glisteringe  of  their gaye  clothinge  to  dasell  the  eyes  of  the  silie  poore vtopains.  So  ther  came  in  iii.  Ambassadours  with  C. seruauntes  all  apparelled  in  chaungeable  colours ;  the moost  of  them  in  silkes ;  the  Ambassadours  themselfes
+(for  at  home  in  their  owne  countrey  they  were  noble men)  in  cloth  of  gold,  with  great  cheines  of  gold,  with
 
 '^  and  costel^'^e  omitted.  ^  araie.
 
@@ -9233,7 +9358,8 @@ Mirantur  item  aurum  suapte  natura  tam  inutile  nunc  ubique  gen-
 
 ^  An  anticipation  of  the  familiar  lines  of  Dr.  Watts  :
 
-'  When  the  poor  sheep  and  silkworm  wore That  very  clothing  long  belore.'
+'  When  the  poor  sheep  and  silkworm  wore
+That  very  clothing  long  belore.'
 
 1 82  Cl)e  seconD  T5ofee  cch.  vi.
 
@@ -9375,23 +9501,32 @@ Porro  secundas  intentiones  tam  longe  abest  ut  inuestigare  suffecerint,
 
 ^  The  marginal  note  gives  a  hint  of the  irony  that  is  coming.
 
-2  The  name  of  '  Parva  Logicalia ' (so  called,  More  says  laughingly  in his  letter  to  Dorp,  because  they  have little  logic  in  them)  was  given  to  the last  treatise  in  the  Summulae  of Petrus  Hispanus  (Spanheym;,  afterwards Pope  John  XXI.  He  died  in
+2  The  name  of  '  Parva  Logicalia '
+(so  called,  More  says  laughingly  in his  letter  to  Dorp,  because  they  have little  logic  in  them)  was  given  to  the last  treatise  in  the  Summulae  of
+Petrus  Hispanus  (Spanheym;,  afterwards Pope  John  XXI.  He  died  in
 1277.  According  to  Mansel,  his  Sum-
 mulae Logicales   may  be  regarded  as
 
 *  the  earliest  scholastic  treatise  on
 Logic  which  professes  to  be  anything more  than  an  abridgement  of,  or  commentary on,  portions  of  the  Organon.'
-The  last  treatise  of  the  work,  according to  the  same  writer,  *  contains  sundry additions  to  the  text  of  Aristotle,  in the  form  of  dissertations  on  supposition ampliatio,  restridio,  exponible  propositions, and  other  subtleties,  more  ingenious than  useful,  and  belonging rather  to  Grammar  than  to  Logic' There  are  frequent  allusions  to  the Parva  Logicalia  in  the  Epistolae  Obscurorum  Virorum  (ed.  1557,  leaf  A  9 of  the  Concil.  Theolog.,  &c.),  and  the subject  is  not  forgotten  in  the  Encomiutn  Moriae  (ed.  i668,  p.  182).  It  is amusing  to  find  Listrius,  who  joined in  the  laugh  with  Erasmus  at  these
+The  last  treatise  of  the  work,  according to  the  same  writer,  *  contains  sundry additions  to  the  text  of  Aristotle,  in the  form  of  dissertations  on  supposition ampliatio,  restridio,  exponible  propositions, and  other  subtleties,  more  ingenious than  useful,  and  belonging rather  to  Grammar  than  to  Logic'
+There  are  frequent  allusions  to  the
+Parva  Logicalia  in  the  Epistolae  Obscurorum  Virorum  (ed.  1557,  leaf  A  9 of  the  Concil.  Theolog.,  &c.),  and  the subject  is  not  forgotten  in  the  Encomiutn  Moriae  (ed.  i668,  p.  182).  It  is amusing  to  find  Listrius,  who  joined in  the  laugh  with  Erasmus  at  these
 
 *  plusquam    scholasticas    nugas,'    pre-
 
-paring an  edition  of  the  Summulae, which  appeared  in  1520.  See  Gesner's Bibliotheca,  1545,  leaf  274  vers.,  and Hansel's  Artis  Logicae  Rudimenia, 1852,  p.  xxxiii.
+paring an  edition  of  the  Summulae, which  appeared  in  1520.  See  Gesner's
+Bibliotheca,  1545,  leaf  274  vers.,  and
+Hansel's  Artis  Logicae  Rudimenia, 1852,  p.  xxxiii.
 
-^  Of  this  reall}'  important  conception in  logic,  which  formed  a  chief  subject of  dispute  between  the  Thomists  and Scotists,  Mr.  Mullinger  gives  a  clear account  in  his  University  of  Cambridge, i.  p.  181 :  '  The  intellect,  as  it  directs itself  {intendens  se)  towards  external objects,  discerns,  for  example,  Socrates in  his  pure  individuality,  and  the  impression thus  received  is  to  be  distinguished as  the  intentio  prima.  But when  the  existence  of  Socrates  has thus  been  apprehended,  the  reflective faculty  comes  into  play ;  Socrates,  by a  secondary  process,  is  recognized  as a  philosopher  or  as  an  animal ;  he  is assigned  to  genus  and  species.  The conception  thus  formed  constitutes the  intentio  sccunda.  But  the  intentio secunda  exists  only  in  i-elation  to  the human  intellect,  and  hence  cannot  be ranked  among  real  existences  ;  while the  objects  of  the  external  world,  and Universals  which  have  their  existence in  the  Divine  mind,  would  exist  even if  man  were  not.'
+^  Of  this  reall}'  important  conception in  logic,  which  formed  a  chief  subject of  dispute  between  the  Thomists  and
+Scotists,  Mr.  Mullinger  gives  a  clear account  in  his  University  of  Cambridge, i.  p.  181 :  '  The  intellect,  as  it  directs itself  {intendens  se)  towards  external objects,  discerns,  for  example,  Socrates in  his  pure  individuality,  and  the  impression thus  received  is  to  be  distinguished as  the  intentio  prima.  But when  the  existence  of  Socrates  has thus  been  apprehended,  the  reflective faculty  comes  into  play ;  Socrates,  by a  secondary  process,  is  recognized  as a  philosopher  or  as  an  animal ;  he  is assigned  to  genus  and  species.  The conception  thus  formed  constitutes the  intentio  sccunda.  But  the  intentio secunda  exists  only  in  i-elation  to  the human  intellect,  and  hence  cannot  be ranked  among  real  existences  ;  while the  objects  of  the  external  world,  and
+Universals  which  have  their  existence in  the  Divine  mind,  would  exist  even if  man  were  not.'
 
 1 86  Cf)e  seconti  TBofee  [ch.  ^i.
 
-man  hymselfe  in  commen,  as  they  call  hym  ^ ;  thoughe  he be  (as  yow  knowe)  bygger  then  euer  was  annye  gyaunte, yea,  and  poynted  to  of  vs  euen  wyth  our  fynger.  But they  be  in  the  course  of  the  starres,  and  the  mouynges of  the  heauenlye  spheres,  verye  expert  and  cunnynge^ They  haue  also  wyttelye  excogytated  and  diuised  instruinentes  of  diuers  fassyons,  wherin  is  exactly  comprehended and  conteyned  the  mouynges  and  sytuatyons  of  the  sonne, the  moone,  and  of  all  the  other  starres  which  appere  in theyre  horyzon.  But  as  for  the  amityes  and  dissentyons of  the  pianettes,  and  all  that  deceytefuU  diuynatyon  by  the starres  ^,  they  neuer  asmuch  as  dreamed  therof.  Raynes, windes,  and  other  courses  of  tempestes  they  knowe  before
+man  hymselfe  in  commen,  as  they  call  hym  ^ ;  thoughe  he be  (as  yow  knowe)  bygger  then  euer  was  annye  gyaunte, yea,  and  poynted  to  of  vs  euen  wyth  our  fynger.  But they  be  in  the  course  of  the  starres,  and  the  mouynges of  the  heauenlye  spheres,  verye  expert  and  cunnynge^
+They  haue  also  wyttelye  excogytated  and  diuised  instruinentes  of  diuers  fassyons,  wherin  is  exactly  comprehended and  conteyned  the  mouynges  and  sytuatyons  of  the  sonne, the  moone,  and  of  all  the  other  starres  which  appere  in theyre  horyzon.  But  as  for  the  amityes  and  dissentyons of  the  pianettes,  and  all  that  deceytefuU  diuynatyon  by  the starres  ^,  they  neuer  asmuch  as  dreamed  therof.  Raynes, windes,  and  other  courses  of  tempestes  they  knowe  before
 
 ut   nee   hominem   ipsum   in   eommuni,  quern  uocant,  quanquam  (ut
 
@@ -9491,7 +9626,8 @@ to  our  euell   deades  punyshementes.      Though  thies   be
 
 uoluptate metiuntur.
 
-uidentur  in  factionem  uoluptatis  assertricem,  ut  qua uel  totam,  uel  potissimam  felicitatis  humanae  partem definiant.  Et  quo  magis  mireris,  ab  religione  quoque (quae  grauis  et  seuera  est  fereque  tristis  et  rigida) petunt  tamen  sententiae  tam  delicatae  patrocinium.
+uidentur  in  factionem  uoluptatis  assertricem,  ut  qua uel  totam,  uel  potissimam  felicitatis  humanae  partem definiant.  Et  quo  magis  mireris,  ab  religione  quoque
+(quae  grauis  et  seuera  est  fereque  tristis  et  rigida) petunt  tamen  sententiae  tam  delicatae  patrocinium.
 Neque  enim  de  felicitate  disceptant  unquam,  quin principia  quaedam  ex  religione  deprompta  turn  ^  philosophia  quae  rationibus  utitur,  coniungant ;  sine  quibus  ad  uerae  felicitatis  inuestigationem  mancam  atque imbecillam  per  se  rationem  putant.  Ea  principia  sunt huiusmodi :  animam  esse  immortalem,  ac  dei  beneficentia  ad  felicitatem  natam  :  uirtutibus  ac  benefactis  nostris  prae-
 mia  post   banc   uitam,   flagitiis   destinata   supplicia.      Haec   tametsi
 
@@ -9523,7 +9659,8 @@ disputant.''
 
 ^  The  insertion  of  this  word  spoils
 
-the  sense.  The  religion  of  the Utopians  was  not  '  sharpe,  bytter  and rygorous.'  Burnet's  rendering  is better :  '  and,  what  may  seem  more strange,  they  make  use  of  arguments even  from  religion,  notwithstanding its  severity  and  roughness,  for  the support  of  that  opinion,  so  indulgent to  pleasure.'
+the  sense.  The  religion  of  the
+Utopians  was  not  '  sharpe,  bytter  and rygorous.'  Burnet's  rendering  is better :  '  and,  what  may  seem  more strange,  they  make  use  of  arguments even  from  religion,  notwithstanding its  severity  and  roughness,  for  the support  of  that  opinion,  so  indulgent to  pleasure.'
 
 ch.  VI.]  Of  Otopia»  189
 
@@ -9834,7 +9971,8 @@ ch.vi.]  Of  Otopia.  199
 shoulde  chaunce  to  bee  stoolen,  and  thou,  ignoraunt  of the  thefte,  shouldest  dye  tenne  yeares  after;  all  that tenne  yeares  space  that  thou  lyuedest,  after  thy  money was  stolen,  what  matter  was  it  to  the  whether  it  hadde bene  taken  a  waye,  or  els  sauffe  as  thou  lefteste  it?
 Truelye  bothe  wayes  lyke  proffyt  came  to  the.
 
-To  thyes  so  foolyshe  pleasures  they  ioyne  dycers ', whoes  madnes  they  knowe  by  heare  say  and  not  by  vse  ; hunters  also,  and  hawkers.  For  what  pleasure  is  there (saye  they)  in  castynge  the  dice  vpon  a  table;  which thu  *  hast  done  so  often,  that  if  theire  were  anye  pleasure in  it,  yet  the  ofte  vse  myghte  make  the  werye  therof?
+To  thyes  so  foolyshe  pleasures  they  ioyne  dycers ', whoes  madnes  they  knowe  by  heare  say  and  not  by  vse  ; hunters  also,  and  hawkers.  For  what  pleasure  is  there
+(saye  they)  in  castynge  the  dice  vpon  a  table;  which thu  *  hast  done  so  often,  that  if  theire  were  anye  pleasure in  it,  yet  the  ofte  vse  myghte  make  the  werye  therof?
 Or  what  delite  can  there  be,  and  not  rather  dyspleasure,
 in  hearynge   the   barkynge  and   howlynge   of  dogges^?
 
@@ -10134,7 +10272,8 @@ tory  is  won.     Tennyson   showed   his  conclusion  from  what  goes  before
 ch.  VI.]  Of  CItopia.  207
 
 them  they  cownte  the  chiefist  and  most  principall  of  all.
-The  cheyfe  parte  of  them  they  thinke  doth  come  of  ttie exercise  of  vertue,  and  conscience  of  good  lyffe.  Of  thies pleasures  that  the  boddye  ministreth  they  geue  the  preemynence  to  helth.  For  the  delyte  of  eating  and  drincking, and  whatsoeuer  hath  anny  like  pleasauntnes,  they  determyne  to  be  pleasures  muche  to  be  desiered,  but  no  other wayes  than  for  healthes  sake.  For  suche  thynges  of theyre  owne  propre  nature  be  not""  pleasaunte,  but  in that  they  res3^ste  syckenes  preuelye  stealynge  one  \ Therefore,  lyke  as  yt  ys  a  wyse  mans  parte  rather  to auoyde  syckenes,  then  to  wyshe  for  medycynes,  and rather  to  dryue  away  and  put  to  flyghte  carefull  greyffes^, then  to  call  for  comforte ;  so  yt  ys  much  better  not  to neade  thys  kynde  of  pleasure,  then  in  sealynge  ^  the  contrarye  greyffe  to  be  eased  of  the  same^  The  whyche k3mde  of  pleasure  yf  annye  man  take  for  hys  felycytye, that  man  muste  nedes  graunte,  that  then  he  shall  be  in
+The  cheyfe  parte  of  them  they  thinke  doth  come  of  ttie exercise  of  vertue,  and  conscience  of  good  lyffe.  Of  thies pleasures  that  the  boddye  ministreth  they  geue  the  preemynence  to  helth.  For  the  delyte  of  eating  and  drincking, and  whatsoeuer  hath  anny  like  pleasauntnes,  they  determyne  to  be  pleasures  muche  to  be  desiered,  but  no  other wayes  than  for  healthes  sake.  For  suche  thynges  of theyre  owne  propre  nature  be  not""  pleasaunte,  but  in that  they  res3^ste  syckenes  preuelye  stealynge  one  \
+Therefore,  lyke  as  yt  ys  a  wyse  mans  parte  rather  to auoyde  syckenes,  then  to  wyshe  for  medycynes,  and rather  to  dryue  away  and  put  to  flyghte  carefull  greyffes^, then  to  call  for  comforte ;  so  yt  ys  much  better  not  to neade  thys  kynde  of  pleasure,  then  in  sealynge  ^  the  contrarye  greyffe  to  be  eased  of  the  same^  The  whyche k3mde  of  pleasure  yf  annye  man  take  for  hys  felycytye, that  man  muste  nedes  graunte,  that  then  he  shall  be  in
 
 °-  not  so.  ^  [then  in  . . .  same]  then  thereby  to  be  eased  of  the  contrarie
 
@@ -10369,7 +10508,8 @@ stc.
 
 Vtilitas  linguae graecae.
 
-Docilitas Vtopiensium.»
+Docilitas
+Vtopiensium.»
 
 (nam  in  latinis  praeter  historias  ac  poetas  nihil  erat  quod  uidebantur  magnopere  probaturi)  mirum  quanto  studio contenderunt,  ut  eas  liceret  ipsis  nostra  interpretatione  perdiscere.  Coepimus  ergo  legere,  magis adeo  primum,  ne  recusare  laborem  uideremur,  quam
 116  quod   I   fructum   eius    aliquem    speraremus.      At   ubi
@@ -10378,7 +10518,8 @@ paulum  processimus,  ipsorum  diligentia  fecit  ut  nostram  baud  frustra imp
 
 ^  Addit  B.  mira.
 
-earn  quae  summopere  sit  cum  ab  uniuersis  mortalibus,  turn  uero  seorsum a  Christianis  amplectenda,  utpote a  qua  et  omnes  disciplinae  reliquae, et  Nouum  Testamentum  fere  totum nobis  foelicissime  successit.'  He  urges Dorp,  even  though  late  in  the  day, to  learn  it.  Lucubrationes,  p.  415.
+earn  quae  summopere  sit  cum  ab  uniuersis  mortalibus,  turn  uero  seorsum a  Christianis  amplectenda,  utpote a  qua  et  omnes  disciplinae  reliquae, et  Nouum  Testamentum  fere  totum nobis  foelicissime  successit.'  He  urges
+Dorp,  even  though  late  in  the  day, to  learn  it.  Lucubrationes,  p.  415.
 Alberto  Pio,  on  the  other  hand,  rebutting the  attacks  of  Erasmus,  the champion  of  bonae  literae,  wishes  devoutly that  those  bonae  literae  had never  found  their  way  across  the  Alps.
 *  Quanto   salubrius,'  he   exclaims,   '  ut
 
@@ -10491,7 +10632,11 @@ Of  the  Poettes  they  haue  Aristophanes,  Homer,  Euripides, and  Sophocles  
 
 rum  enim  non  aduexi  mecum,  nee  dietionarium  ^  aliquem  praeter Hesyehium  ae  Dioseoridem.  Plutarehi  libellos  habent  eharissimos, et  Lueiani  qiioque  faeetiis  ae  lepore  eapiuntur.  Ex  poetis  habent Aristophanem,  Homerum  atque  Euripidem,  turn  Sophoelem  minusculis  Aldi  formulis;  ex  historicis  Thucydidem  atque  Herodotum, necnon  Herodianum.  Quin  in  re  medica  quoque  sodalis  mens  Tricius Apinatus  aduexerat  secum  parua  quaedam  Hippocratis  opuscula,  ae
 
-^  The  Glossarium  Graecuvn  of  Hesychius  had  only  recently  been  issued from  the  press  when  More  wrote  ;  the first  edition  being  that  brought  out under  the  care  of  Musurus  at  Venice, in  1514.  Pedanius  Dioscorides,  of Anazarbus  near  Tarsus,  was  a  medical writer  in  the  time  of  Nero.  Vives,  in his  De  tradendis  disciplinis  (ed.  1636, P-  553),  mentions  his  De  Herbis  as  a treatise  to  be  studied,  along  with Theophrastus's  De  stirpibiis,  named  by More  just  above.  The  works  of  Dioscorides had  been  printed  at  Venice in  1499.
+^  The  Glossarium  Graecuvn  of  Hesychius  had  only  recently  been  issued from  the  press  when  More  wrote  ;  the first  edition  being  that  brought  out under  the  care  of  Musurus  at  Venice, in  1514.  Pedanius  Dioscorides,  of
+Anazarbus  near  Tarsus,  was  a  medical writer  in  the  time  of  Nero.  Vives,  in his  De  tradendis  disciplinis  (ed.  1636,
+P-  553),  mentions  his  De  Herbis  as  a treatise  to  be  studied,  along  with
+Theophrastus's  De  stirpibiis,  named  by
+More  just  above.  The  works  of  Dioscorides had  been  printed  at  Venice in  1499.
 
 No  special  notice  is  needed  of  the common  authors  that  are  next  mentioned in  the  text,  who,  as  it  will  be observed,  are  all  Greek.  It  may  be remarked,  however,  that  Herodian was  a  very  favourite  author  after  the revival  of  letters.  He  and  Sallust are  among  those  most  frequently  prescribed in  the  statutes  of  early  grammar schools  in  this  country.  Vives  {ubi sup.  p.  530)  says  that  the  student  '  ad historiam  pracleget  Herodianum,  ut cum  versione  conferat  Angeli  Politiani.
 
@@ -10506,7 +10651,9 @@ So  also  in  I.  cxiv.  i,  2 :
 quondam,
 
 Apinasque  nostras;'
-lines  which  More  may  often  have  had in  his  mind,  as  reflecting  youthful occupations  of  his  own.  Perotti  in  his Cornucopiae,  15 13,  col.  466,  gives  the explanation  of  the  phrase.  Apina  and Trica,  he  says,  were  two  small  towns in  Apulia,  captured  according  to  Pliny) by  Diomede;  the  names  of  which passed  into  a  proverb  for  anything trivial— mere  bagatelles.  Much  to  the same  effect  Erasmus  in  his  Adagia, 1629,  p.  134.
+lines  which  More  may  often  have  had in  his  mind,  as  reflecting  youthful occupations  of  his  own.  Perotti  in  his
+Cornucopiae,  15 13,  col.  466,  gives  the explanation  of  the  phrase.  Apina  and
+Trica,  he  says,  were  two  small  towns in  Apulia,  captured  according  to  Pliny) by  Diomede;  the  names  of  which passed  into  a  proverb  for  anything trivial— mere  bagatelles.  Much  to  the same  effect  Erasmus  in  his  Adagia, 1629,  p.  134.
 
 ^  A  late  Latin  word  ior  glossarium , though  that  is  not  much  better.
 
@@ -10998,7 +11145,8 @@ quippe  longis  domiti  |  malis  si  earn  poenitentiam  prae  se  ferant,  qua
 
 CH.VII.]  of  Otopia.  23
 
-myseries,  yf  then  they  shewe  suche  repentaunce,  wherebyeMt  maye  be  perceaued  that  they  be  soryer  for  theire offence  then  for  theire  punyshemente,  sumtymes  by  the Prynces  prerogatyue,  and  sumtymes  by  the  voyce  and consent  of  the  people,  theire  bondage  other  is  mitigated,  or els  cleane  remytted  and  forgeuen^  He  that  moueth  to^ aduoutrye  is  in  no  lesse  daunger  and  ieoperdie,  then  yf  he hadde  committed  aduoutrye  in  dede.  For  in  all  offences they  counte  the  intente  and  pretensed  purpose  as  euell  as the  acte  or  dede  it  selfe  \  For  they  thynke  ^  that  no  lette owghte  to  excuse  hym,  that  dyd  hys  beste  too  haue  no  lette.
+myseries,  yf  then  they  shewe  suche  repentaunce,  wherebyeMt  maye  be  perceaued  that  they  be  soryer  for  theire offence  then  for  theire  punyshemente,  sumtymes  by  the
+Prynces  prerogatyue,  and  sumtymes  by  the  voyce  and consent  of  the  people,  theire  bondage  other  is  mitigated,  or els  cleane  remytted  and  forgeuen^  He  that  moueth  to^ aduoutrye  is  in  no  lesse  daunger  and  ieoperdie,  then  yf  he hadde  committed  aduoutrye  in  dede.  For  in  all  offences they  counte  the  intente  and  pretensed  purpose  as  euell  as the  acte  or  dede  it  selfe  \  For  they  thynke  ^  that  no  lette owghte  to  excuse  hym,  that  dyd  hys  beste  too  haue  no  lette.
 They  sette  greate  store  by«  fooles^  And  as  it  is^ greate  reproche  to  do  to  ^  annye  of  them  hurte  or  iniury, so  they  prohibite  not  to  take  pleasure  of  foolyshnes.  For that,  they  thynke,  doth  muche  good  to  the  fooles.  And if  any  man  be  so  sadde  and  sterne,  that  he  cannot  laughe nother  at  their  wordes  nor  at  their  dedes,  none  of  them
 
 a  as  therebye.  "  Thinking.
@@ -11216,7 +11364,8 @@ rursus  in  patriam  reuehunt.    Atque  hi  quidem  populi  optime  profecto
 
 CH.vii.]  of  Otopia,  237
 
-nations  haue  vndowtedl^^e  verye  well  and  holsomlye  prouyded  for  theire  common  wealthes.  For  seynge  that bothe  the  makyng  and  the  marrynge  of  the  weale  pub-Hque  doth  depende  and  hange  of^  the  maners  of  the rulers  and  magistrates,  what  officers  coulde  they  more wyselye  haue  chosen,  then  thoes  whiche  cannot  be  ledde from  honestye  by  brybes  ^  (for  to  them  that  shortlye after  shall  departe  thens  into  theyre  owne  countre3^e money  shoulde  be  vnprofytable) ;  nor  3^et  be  moiied  other with  fauour  or  malyce  towardes  annye  man,  as  beynge straungers  and  vnaquainted  with  the  people  ?  The  which twoo  vices  of  affection  ^  and  auryce  where  they  take  place in  iudgementes,  incontynente  they  breake  iustice,  the strongeste  and  suereste  bonde  of  a  common  wealthe^.
+nations  haue  vndowtedl^^e  verye  well  and  holsomlye  prouyded  for  theire  common  wealthes.  For  seynge  that bothe  the  makyng  and  the  marrynge  of  the  weale  pub-
+Hque  doth  depende  and  hange  of^  the  maners  of  the rulers  and  magistrates,  what  officers  coulde  they  more wyselye  haue  chosen,  then  thoes  whiche  cannot  be  ledde from  honestye  by  brybes  ^  (for  to  them  that  shortlye after  shall  departe  thens  into  theyre  owne  countre3^e money  shoulde  be  vnprofytable) ;  nor  3^et  be  moiied  other with  fauour  or  malyce  towardes  annye  man,  as  beynge straungers  and  vnaquainted  with  the  people  ?  The  which twoo  vices  of  affection  ^  and  auryce  where  they  take  place in  iudgementes,  incontynente  they  breake  iustice,  the strongeste  and  suereste  bonde  of  a  common  wealthe^.
 Thies  peoples,  whiche  fetche  theire  officers  and  rulers from  them,  the  Vtopians  cal  theire  fellow^es ;  and  other, to  whome  they  haue  bene  beneficiall,  they  call  theire frendes.
 
 "  vpon.
@@ -11357,7 +11506,8 @@ up  a  parcel,  which  in  such  hands  can  •*  That  is,  sinks.     See  th
 
 ch.vil]  Of  Otopia,  241
 
-Thies  maners  of  princes  (as  I  sayde)  whiche  be  there  ^ so  euyll  kepers  of  leagues  cause  the  Vtopians,  as  I  suppose, to  make  no  leagues  at  all :  whiche  perchaunce woulde  chaunge  theire  mynde  if  they  lyued  here.  Howebeit  they  thynke  that  thoughe  leagues  be  neuer  so  faythfully  obserued  and  kept,  yet  the  custome  of  makinge leagues  was  verye  euel  begonne.  For  this  causeth  men (as  though  nations  which  be  separate  a  sondre  by  the space  of  a  lytle  hyl  or  a  ryuer,  were  coupled  together  by no  societe  or  bonde  of  nature),  to  thynke  them  selfes borne  aduersaryes  and  enemyes  one  to  an  other;  and  that it  is "  lawfull  for  the  one  to  seke  the  death  and  destruction of  the  other,  if  leagues  were  not ;  yea,  and  that,  after  the leagues  be  accorded,  fryndeshyppe  dothe  not  growe  and encrease  ;  but  the  lycence  of  robbynge  and  stealynge  doth styll  remayne,  as  farfurthe  as,  for  lacke  of  forsight  and aduisement  in  writinge  the  woordes  of  the  league,  anny sentence  or  clause  to  the  contrary  is  not  therin  suffycyentlye  comprehended.  But  they  be  of  a  contrary
+Thies  maners  of  princes  (as  I  sayde)  whiche  be  there  ^ so  euyll  kepers  of  leagues  cause  the  Vtopians,  as  I  suppose, to  make  no  leagues  at  all :  whiche  perchaunce woulde  chaunge  theire  mynde  if  they  lyued  here.  Howebeit  they  thynke  that  thoughe  leagues  be  neuer  so  faythfully  obserued  and  kept,  yet  the  custome  of  makinge leagues  was  verye  euel  begonne.  For  this  causeth  men
+(as  though  nations  which  be  separate  a  sondre  by  the space  of  a  lytle  hyl  or  a  ryuer,  were  coupled  together  by no  societe  or  bonde  of  nature),  to  thynke  them  selfes borne  aduersaryes  and  enemyes  one  to  an  other;  and  that it  is "  lawfull  for  the  one  to  seke  the  death  and  destruction of  the  other,  if  leagues  were  not ;  yea,  and  that,  after  the leagues  be  accorded,  fryndeshyppe  dothe  not  growe  and encrease  ;  but  the  lycence  of  robbynge  and  stealynge  doth styll  remayne,  as  farfurthe  as,  for  lacke  of  forsight  and aduisement  in  writinge  the  woordes  of  the  league,  anny sentence  or  clause  to  the  contrary  is  not  therin  suffycyentlye  comprehended.  But  they  be  of  a  contrary
 opinion  :    that   is,  that   no  man  ought  to  be  counted  an
 
 Hos  mores,  ut  dixi,  principum  illic  foedera  tarn  male  seruantium puto  in  causa  esse  ne  ulla  feriant  Vtopienses,  mutaturi  fortasse  sententiam  si  hie  uiuerent.  Quanquam  illis  uidetur,  ut  optime  seruentur, male  tamen  inoleuisse  foederis  omnino  sanciendi  consuetudinem  ;  qua fit  ut  (perinde  ac  si  populum  populo,  quos  exiguo  spacio  collis  tantum
@@ -11493,7 +11643,8 @@ ch.  viii.i  Of  Otopia»  245
 
 Nephelogete  marchaunte  men,  as  the  vtopians  thought, suffred  wrong  of  the  Alaopohtanes,  vnder  the  pretence  of righte.  But  whether  it  were  righte  or  wrong,  it  was  with so  cruell  and  mortal  warre  reuenged,  the  countreis  round about  ioyning  their  healpe  and  powre  to  the  puisaunce  and mahce  of  bothe  parties,  that  most  florishing  and  wealthie peoples  beyng  some  of  them  shrewedely  shaken,  and  some of  them  sharpely  beaten,  the  mischeues  were  not  finished nor  ended,  untill  the  Alaopohtanes  at  the  last  were  yelded vp  as  bondmen  into  the  iurisdiction  of  the  Nephelogetes.
 For  the  vtopians  foughte  not  this  warre  for  themselfes.
-And  yet  the  Nephelogetes  before  the  warre,  when  the Alaopohtanes  flourished  in  wealth,  were  nothyng  to  be compared  with  them.
+And  yet  the  Nephelogetes  before  the  warre,  when  the
+Alaopohtanes  flourished  in  wealth,  were  nothyng  to  be compared  with  them.
 
 So  egerly  the  Vtopians  prosequute  the  iniuries  done  to ther  frindes,  yea,  in  money  matters ;  and  not  their  owne likewise.  For  if  they  by  coueyne  or  gyle  be  wiped  beside their  gooddes  \  so  that  no  violence  be  done  to  their  bodies, they  wreake  their  anger  by  absteining  from  occupieng
 with  that  nation,  untill  they  haue  made  satisfaction.     Not
@@ -11769,9 +11920,11 @@ Thys  ys  onely  the  crafte  that^  they  haue  to  gette  theyre lyuynge  by. 
 uestitus  indiligens,  pecorum  duntaxat  curam  habent.  Magna  ex  parte uenatu  et  raptu  uiuunt,  ad  solum  bellum  nati,  cuius  gerendi  facultatem studiose  quaerunt,  repertam  cupide  amplectuntur,  et  magno  numero egressi  cuiuis  requirenti  milites  uili  semet  offerunt.  Hanc  unam  uitae artem  nouerunt,  qua  mors  quaeritur.  Sub  quibus  merent,acriter  pro iis  et  incorrupta  fide  dimicant.  Verum  in  nullum  certum  diem  sese obstringunt,  sed  ea  lege  in  partes  ueniunt,  ut  posteriore  die  uel  ab hostibus  oblato  inaiore  stipendio  sint  staturi  ;  iidem  perendie  rursus
 inuitati  plusculo  remigrant.     Rarum  oritur  bellum,  in  quo  non  bona
 
-'  It  will  be  noticed  how  much  space More  devotes  to  the  ways  and  doings of  this  people.  This  may  have  been due  to  the  prominent  part  played  by the  Swiss  in  European  affairs  about the  time  he  wrote.  At  the  great  battle of  Marignano,  in  October.  1515.  they fought  on  the  side  of  Ferdinand  and the  Pope  against  the  King  of  France, and  were  defeated.  In  that  same year  More's  fi  iend  Richard  Pace,  was sent  to  Zurich,  to  negotiate  for  their
+'  It  will  be  noticed  how  much  space
+More  devotes  to  the  ways  and  doings of  this  people.  This  may  have  been due  to  the  prominent  part  played  by the  Swiss  in  European  affairs  about the  time  he  wrote.  At  the  great  battle of  Marignano,  in  October.  1515.  they fought  on  the  side  of  Ferdinand  and the  Pope  against  the  King  of  France, and  were  defeated.  In  that  same year  More's  fi  iend  Richard  Pace,  was sent  to  Zurich,  to  negotiate  for  their
 
-help.  His  letter  to  Wolsey  is  dated at  the  end  of  November,  1515,  and gives  a  striking  picture  of  the  state of  the  country,  and  the  exorbitant demands  of  the  Swiss  mercenaries The  letter  is  preserved  in  Cotton  MSB..
+help.  His  letter  to  Wolsey  is  dated at  the  end  of  November,  1515,  and gives  a  striking  picture  of  the  state of  the  country,  and  the  exorbitant demands  of  the  Swiss  mercenaries
+The  letter  is  preserved  in  Cotton  MSB..
 Vitell.  B.  xviii.  p.  222,  from  which  it was  printed  in  Planta's  History  of the  Helvetic  Confederacy,  1807,  ii.  pp. 424-434.  See  also  Brewer:  Letters and  Papers^  vol.  ii.  pt.  i.,  p.  liii,  and no.  553.
 
 254                 Cf)e  seconti  TBolie              [CH.vm.  \
@@ -12432,16 +12585,23 @@ be  one  religion  whiche  alone  is  trewe,  and  all  other  vayne and  supers
 
 caeterae  omnes  uanae,  facile  tamen  praeuidit  (modo  cum  ratione  ac modestia  res  agatur)  futurum  denique  ut  ipsa  per  se  ueri  uis  emergat
 
-shows  that,  with  the  spread  of '  heretical '  opinions  fully  before  his  eyes, he  at  least  doubted  the  wisdom  of suppression  of  them  by  force.  'Troth it  is  indeed,  son  Roper,'  said  More (referring  to  the  outward  security  of the  Church  in  England  at  the  time)  ;
+shows  that,  with  the  spread  of '  heretical '  opinions  fully  before  his  eyes, he  at  least  doubted  the  wisdom  of suppression  of  them  by  force.  'Troth it  is  indeed,  son  Roper,'  said  More
+(referring  to  the  outward  security  of the  Church  in  England  at  the  time)  ;
 *  and  yet,  son  Roper,  I  pray  God,  said
 he,  that  some  of  us,  as  high  as  we seem  to  sit  upon  the  mountains  treading heretics  under  our  feet  like  ants, live  not  the  day  that  we  gladly  would wish  to  be  at  league  and  composition with  them,  to  let  them  have  their churches  quietly  to  themselves,  so that  they  would  be  contented  to  let us  have  ours  quietly  to  ourselves.'
 And  on  these  tolerant  principles  More himself,  in  the  day  of  his  power — if we  accept  his  own  statement — would seem  to  have  acted.  '  Dyuers  of theym,'  he  says  in  one  place,  referring to  Protestants,  '  haue  saide  that of  suche  as  were  in  my  house,  while  I was  chauncellour,  I  vsed  to  examine theym  with  tormentes,  causinge  theym to  bee  bounden  to  a  tree  in  my  gardeine,  and  their  pituously  beaten.'
-But  after  explaining  the  cases  (two only)  which  gave  any  shadow  of  justification to  these  reports,  he  declares emphatically  that  '  of  al  that  euer  came in  my  hand  for  heresye,  as  helpe  me God,  sauing  as  I  said  the  sure  keeping of  them,  and  yet  not  so  sure  neither but  that  George  Constantine  could stele  awaye  :  els  had  neuer  any  of them  any  stripe  or  stroke  giuen  them, so  muche  as  a  fylyppe  on  the  forehead '  {English  Works,  p.  901).
+But  after  explaining  the  cases  (two only)  which  gave  any  shadow  of  justification to  these  reports,  he  declares emphatically  that  '  of  al  that  euer  came in  my  hand  for  heresye,  as  helpe  me
+God,  sauing  as  I  said  the  sure  keeping of  them,  and  yet  not  so  sure  neither but  that  George  Constantine  could stele  awaye  :  els  had  neuer  any  of them  any  stripe  or  stroke  giuen  them, so  muche  as  a  fylyppe  on  the  forehead '  {English  Works,  p.  901).
 
 So   far,    all    would    be    consistent.
 
-But  this  picture  of  More  has  to  be brought  into  harmony  with  another, and  seemingly  very  different  one.  In his  epitaph,  composed  by  himself,  he is  described  as  '  furibus,  homicidis, haereticisque  molestus.'  Erasmus testifies  that  he  fully  bore  out  this description.  While  he  himself  professed {Works,  p.  925)  to  hate  only the  vice  of  heresy,  and  not  the  persons of  heretics,  his  language  towards  these is  harsh  and  violent,  and  betokens  the strongest  personal  antipathy.  {lb., PP-  348,  361,  C.D.,  366  c,  423,  &c.).
-As  regards  the  special  cases  of  Bainham  and  Tewksbury,  alleged  by  some against  More  (Foxe  :  Acts  and  Monuments, ed.  1846,  iv.  p.  698  ,  I  for  one could  not  discredit  More's  solemn asseveration,  quoted  above.  But when  his  biographer  pleads  that  '  in the  administration  of  those  laws  ' (against  heresy)  '  he  was  not  only rigidly  upright,  but  as  tender  and merciful  as  is  compatible  with  the character  and  office  of  a  judge,'  while yet  affirming  that,  '  he  held  strongly that  the  dogmatizing  heretics  of  those days,  in  the  then  circumstances  of England  and  Christendom,  should  be forcibly  repressed,  and,  if  necessary punished  even  by  death,  according  to the  existing  laws '  (^Bridgett  :  Life, p.  271)  —  many  people  will  feel  a difficulty  in  harmonizing  the  two  pictures. The  description  of  England  as 'a  country  hitherto  in  perfect  peace and  unity  in  religious  matters '  \ib. 263),  is  too  imaginary  a  one  to  contribute much  to  our  enlightenment. — See,  for  further  views  of  the  subject,
+But  this  picture  of  More  has  to  be brought  into  harmony  with  another, and  seemingly  very  different  one.  In his  epitaph,  composed  by  himself,  he is  described  as  '  furibus,  homicidis, haereticisque  molestus.'  Erasmus testifies  that  he  fully  bore  out  this description.  While  he  himself  professed {Works,  p.  925)  to  hate  only the  vice  of  heresy,  and  not  the  persons of  heretics,  his  language  towards  these is  harsh  and  violent,  and  betokens  the strongest  personal  antipathy.  {lb.,
+PP-  348,  361,  C.D.,  366  c,  423,  &c.).
+As  regards  the  special  cases  of  Bainham  and  Tewksbury,  alleged  by  some against  More  (Foxe  :  Acts  and  Monuments, ed.  1846,  iv.  p.  698  ,  I  for  one could  not  discredit  More's  solemn asseveration,  quoted  above.  But when  his  biographer  pleads  that  '  in the  administration  of  those  laws  '
+(against  heresy)  '  he  was  not  only rigidly  upright,  but  as  tender  and merciful  as  is  compatible  with  the character  and  office  of  a  judge,'  while yet  affirming  that,  '  he  held  strongly that  the  dogmatizing  heretics  of  those days,  in  the  then  circumstances  of
+England  and  Christendom,  should  be forcibly  repressed,  and,  if  necessary punished  even  by  death,  according  to the  existing  laws '  (^Bridgett  :  Life, p.  271)  —  many  people  will  feel  a difficulty  in  harmonizing  the  two  pictures. The  description  of  England  as
+'a  country  hitherto  in  perfect  peace and  unity  in  religious  matters '  \ib. 263),  is  too  imaginary  a  one  to  contribute much  to  our  enlightenment. —
+See,  for  further  views  of  the  subject,
 
 2  74  Cf)e  seconD  IBolie  [ch.ix.
 
@@ -12559,7 +12719,8 @@ to  disputing,  &c.  3  jhat  is,  'they  all.'
 
 CH.IX.]  of  23topia-  277
 
-in  dyspayre  and  vexed  in  conscience,  through  some  preuy and  secret  forefeilyng  ^  of  the  punnishment  now  at  hande, were  aferde  to  depart.  And  they  thinke  he  shall  not  be welcome  to  God,  whyche,  when  he  ys  called,  runneth not  2  to  hym  gladly,  but  ys  drawen  by  force  and  sore agaynste  hys  wyll.  They  therfore  that  see  thys  kynde  of deathe  doo  abhorre  it,  and  them  that  so  die  they  burye wyth  sorrow  and  silence.  And  when  they  haue  prayed God  to  be  mercifull  to  the  sowle,  and  mercifully  to  pardon
+in  dyspayre  and  vexed  in  conscience,  through  some  preuy and  secret  forefeilyng  ^  of  the  punnishment  now  at  hande, were  aferde  to  depart.  And  they  thinke  he  shall  not  be welcome  to  God,  whyche,  when  he  ys  called,  runneth not  2  to  hym  gladly,  but  ys  drawen  by  force  and  sore agaynste  hys  wyll.  They  therfore  that  see  thys  kynde  of deathe  doo  abhorre  it,  and  them  that  so  die  they  burye wyth  sorrow  and  silence.  And  when  they  haue  prayed
+God  to  be  mercifull  to  the  sowle,  and  mercifully  to  pardon
 the   infirmities  therof,  they  couer  the  dead    coorpe  with
 
 earth  e.
@@ -12879,14 +13040,17 @@ simae.     Neque  enim  ulli  apud  Vtopienses  magistratui  maior  habetur
 
 Foeminae sacerdotes.
 
-^  It  would  be  hard  to  say  whether this  is  a  mere  jeu  d' esprit^  or  whether More  had  any  more  serious  thought  in making  women  eligible  for  the  priesthood in  Utopia.  He  may  have  had  in his  mind  the  greater  natural  devoutness  of  their  sex,  as  Cicero  had  when he  wrote  to  Terentia  :  '  Neque  dii, quos  tu  castissime  coluisti,  neque homines,  quibus  ego  semper  servivi, nobis  gratiam  retulerunt.'  {Epp.  ad Div.  xiv.  4).  Or  perhaps,  with  daughters educated  as  were  his  own,  often discussing  at  home  the  homilies  they heard  in  church,  it  may  have  been jestingly  remarked  that  one  of  them would  be  better  qualified  to  discharge the  teaching  office,  at  least,  of  the priesthood  than  some  of  the  preachers on  whom  he  is  occasionally  so  severe.
+^  It  would  be  hard  to  say  whether this  is  a  mere  jeu  d' esprit^  or  whether
+More  had  any  more  serious  thought  in making  women  eligible  for  the  priesthood in  Utopia.  He  may  have  had  in his  mind  the  greater  natural  devoutness  of  their  sex,  as  Cicero  had  when he  wrote  to  Terentia  :  '  Neque  dii, quos  tu  castissime  coluisti,  neque homines,  quibus  ego  semper  servivi, nobis  gratiam  retulerunt.'  {Epp.  ad
+Div.  xiv.  4).  Or  perhaps,  with  daughters educated  as  were  his  own,  often discussing  at  home  the  homilies  they heard  in  church,  it  may  have  been jestingly  remarked  that  one  of  them would  be  better  qualified  to  discharge the  teaching  office,  at  least,  of  the priesthood  than  some  of  the  preachers on  whom  he  is  occasionally  so  severe.
 But  when  he  thought  that  a  playful suggestion  was  in  danger  of  being advocated  in  earnest.  More  could become  bitterly  contemptuous.  '  For
 hys  heresye,'  he  writes,   referring  to
 
 Tyndall,  '  rekeneth  euerye  woman  a prest,  and  as  able  to  say  masse  as euer  was  saynte  Peter.  And  in  good faythe,  as  for  suche  masses  as  he woulde  haue  sayde  ...  I  wene  a woman  were  in  dede  a  more  mete priest  than  saynt  Peter.' — Fifth  Book
 of  the  Confutacion  :    Works,  p.  623.
 
-^  In  the  Supplicacion  of  Soules (Works,  p.  308),  when  writing  of  the existing  priesthood  of  the  Church, bound  to  celibacy,  More's  language  is in  violent  contrast  to  that  used  in  the text.  The  marginal  note  :  '  The mariage  of  priestes  is  incestuouse,' is  a  ver}'  mild  summary  of  the  passage.
+^  In  the  Supplicacion  of  Soules
+(Works,  p.  308),  when  writing  of  the existing  priesthood  of  the  Church, bound  to  celibacy,  More's  language  is in  violent  contrast  to  that  used  in  the text.  The  marginal  note  :  '  The mariage  of  priestes  is  incestuouse,' is  a  ver}'  mild  summary  of  the  passage.
 Elsewhere  {ib.  p.  485),  speaking  of the  celibacy  of  priests  as  an  abstract principle,  he  admits  that  *  the  churche both  knoweth  and  confesseth,  that wedlocke  and  priesthod  be  not  repugnant but  compatible  of  their  nature, and  that  wedded  men  haue  been made  priestes  and  kept  styll  theyr wiues.'
 
 286
@@ -12908,7 +13072,8 @@ sacerdotes  et  tam  pauci  et  tanta  cum  cura  deliguntur.  Nam  neque  temer
 natura     mutabilis,    tamen    qua    sunt    paucitate,    nee    ulla    praeter
 
 '  We  may  infer  from  this,  which side  More  would  have  been  likely  to take  in  the  great  controversy  lately stirred  between  the  two  parties  of which  Standish  and  Kidderminster were  the  representatives.  The  text noh  tangere  Christos  meos  expressed the  view  of  the  Abbot  of  Winchcombe.
-See  Brewer's  Keign  of  Henry  VIII, i.  p.  250.  Colet,  in  his  Convocation Sermon,  delivered  in  15 12,  gives  a guarded  assent  to  the  same  view  : —
+See  Brewer's  Keign  of  Henry  VIII, i.  p.  250.  Colet,  in  his  Convocation
+Sermon,  delivered  in  15 12,  gives  a guarded  assent  to  the  same  view  : —
 *  Ye  wyll  haue  the  churches  liberte/
 he  says  to  the  assembled  clergy  '  and nat  be  drawen  afore  secular  iuges  :
 and  that  also  is  ryght.      For  hit  is  in
@@ -13162,7 +13327,9 @@ elargitus,  ut  uiuerent.    Thus  incendunt  et  aha  item  odoramenta.    ad
 
 "  LeiT.  considant.
 
-mon  practice  in  his  own  time,  More may  have  noticed  the  allusion  to  it  in St.  Augustine,  when  lecturing  on  the De  Civitale  (Lib.  II.  c.  28): — 'quia populi  confluunt  ad  ecclesias  casta celebritate,  honesta  utriusque  sexus discretione.'
+mon  practice  in  his  own  time,  More may  have  noticed  the  allusion  to  it  in
+St.  Augustine,  when  lecturing  on  the
+De  Civitale  (Lib.  II.  c.  28): — 'quia populi  confluunt  ad  ecclesias  casta celebritate,  honesta  utriusque  sexus discretione.'
 
 ^  That  is,  provided  for.
 
@@ -13190,7 +13357,10 @@ S.  Simpson's  Registriun  Statntoruni, p.  74.  Their  plenty  may  have  been 
 ^  More's  selection  of  this  fanciful apparel  for  his  priests  may  have  been in  pure  whim,  or  in  the  endeavour  to
 
 find  something  totally  different  from existing  customs.  But  the  thought may  possibly  have  been  suggested  to him  by  the  study  of  his  favourite  Plato.
-In  the  Timaeus  the  race  of  birds  is created  out  of  'innocent,  light-minded men,  who  thought  to  pursue  the  study of  the  heavens  by  sight :  these  were transformed  into  birds,  and  grew feathers  instead  of  hair.' — See  Professor Jowett's  Introduction  to  the Timaeus  {Plato,  187 1,  ii.  p.  502).  What Socrates  says  also  in  the  Phaedo,  §  85. about  birds  having  a  prophetic  gift from  Apollo,  and  singing  for  joy  but never  for  sorrow,  deserves  to  be  compared.
+In  the  Timaeus  the  race  of  birds  is created  out  of  'innocent,  light-minded men,  who  thought  to  pursue  the  study of  the  heavens  by  sight :  these  were transformed  into  birds,  and  grew feathers  instead  of  hair.' — See  Professor Jowett's  Introduction  to  the
+Timaeus  {Plato,  187 1,  ii.  p.  502).  What
+Socrates  says  also  in  the  Phaedo,  §  85.
+about  birds  having  a  prophetic  gift from  Apollo,  and  singing  for  joy  but never  for  sorrow,  deserves  to  be  compared.
 
 ch.  IX.]  Of  otopia.  295
 
@@ -13392,7 +13562,8 @@ lasciviis  quas  docet  otiositas,  turn  quia  fol.  206  B. dies  operabiles  
 oo  Cf)e  seconti  IBoU  [ch.ix.    j
 
 stored.  For  there  nothynge  is  distrybuted  after  a  nyggyshe sorte,  nother  there  is  any  poore  man  or  begger.  And though  no  man  haue  any  thynge,  yet  euerye  man  is  ryche.
-For  what  can  be  more  ryche  then  to  lyue  ioyfullye  and merylye  without  all  griefe  and  pensifenes  ;  not  caryng  for hys  owne  lyuing,  nor  vexed  or  trowbled  with  hys  wyfes importunate  complayntes,  not^  drydynge  pouertie  to  his Sonne,  nor  sorrowyng  for  his  dowghters  dowrey?  Yea, they  take  no  care  at  all  for  the  lyuyng  and  wealthe  of themsefes  ^  and  all  theirs ;  of  theire  wyfes,  theire  chyldren,  theire  nephewes'-^,  theire  childrens  chyldren,  and  all the  succession  that  euer  shall  followe  in  theire  posteritie.
+For  what  can  be  more  ryche  then  to  lyue  ioyfullye  and merylye  without  all  griefe  and  pensifenes  ;  not  caryng  for hys  owne  lyuing,  nor  vexed  or  trowbled  with  hys  wyfes importunate  complayntes,  not^  drydynge  pouertie  to  his
+Sonne,  nor  sorrowyng  for  his  dowghters  dowrey?  Yea, they  take  no  care  at  all  for  the  lyuyng  and  wealthe  of themsefes  ^  and  all  theirs ;  of  theire  wyfes,  theire  chyldren,  theire  nephewes'-^,  theire  childrens  chyldren,  and  all the  succession  that  euer  shall  followe  in  theire  posteritie.
 And  yet,  besydes  thys,  there  is  no  lesse  prouision  for them  that  were  ones  labourers,  and  be  nowe  weake  and impotent,  then  for  them  that  do  nowe  laboure  and  take payne.
 
 Heere  nowe  woulde  I  see  yf  anye  man  dare  be  so  bolde, as  to  compare  with  thys  equytie  the  iustice  of  other  nations.
@@ -13941,7 +14112,8 @@ others,  above,  p.  49.  ;
 
 to  Cf)omas  s^oxt.  319
 
-Meanwhile  farewell.  Go  on  and  prosper,  ever  devising, carrying  out  and  perfecting  something,  the  bestowal  of which  on  your  country  may  give  it  long  continuance  and yourself  immortality.  Farewell,  learned  and  courteous More,  glory  of  your  island,  and  ornament  of  this  world  of
+Meanwhile  farewell.  Go  on  and  prosper,  ever  devising, carrying  out  and  perfecting  something,  the  bestowal  of which  on  your  country  may  give  it  long  continuance  and yourself  immortality.  Farewell,  learned  and  courteous
+More,  glory  of  your  island,  and  ornament  of  this  world  of
 
 ours.
 
@@ -13965,7 +14137,8 @@ ST.    MICHAEL'S       \  -"^
 c  (Setartie  ii3ouiomage '  of filtopia.
 
 DOth  pleasure  please  ?    then  place  the  here,  and  well
-the  rest, Most  pleasaunt  pleasures  thou  shalte  finde  here.
+the  rest,
+Most  pleasaunt  pleasures  thou  shalte  finde  here.
 Doeth  profit  ease?  then  here  arriue,  this  yle  is  best.
 For  passinge  profettes  do  here  appeare.
 
@@ -13975,7 +14148,14 @@ DE   VTOPIA.
 Dulcia  lector  amas?   sunt  hie  duleissima  quaeque.
 Vtile  si  quaeris,  nil  legis  utilius.
 
-^  Gerhard  Geldenhaur,  commonly called,  from- the  place  of  his  birth, Gerardus  Noviomagus,  was  a  native of  Nimeguen  in  Guelderland.  His father  bore  the  same  name.  He studied  at  Deventer,  and  afterwards at  LoLivain,  where  he  made  such  proficiency in  philosophy  that  he  became a  teacher  of  that  subject  in  the  University. After  passing  some  time  at Antwerp,  probably  a  few  years  before More's  visit,  he  was  called  to  the service  of  Charles  of  Austria  as  Court Chaplain.  He  then  became  secretary to  PhiHp  of  Burgundy,  Bishop  of Utrecht  (Horawitz,  Erasmus  von Rotterdam  und  Martiniis  Lipsius, 1882,  p.  112).  After  a  while  he  was sent,  m  1526,  to  visit  the  schools  of Wittenberg.  What  he  there  saw, strengthening,  no  doubt,  some  previous inclination  that  way,  made  him  embrace
+^  Gerhard  Geldenhaur,  commonly called,  from- the  place  of  his  birth,
+Gerardus  Noviomagus,  was  a  native of  Nimeguen  in  Guelderland.  His father  bore  the  same  name.  He studied  at  Deventer,  and  afterwards at  LoLivain,  where  he  made  such  proficiency in  philosophy  that  he  became a  teacher  of  that  subject  in  the  University. After  passing  some  time  at
+Antwerp,  probably  a  few  years  before
+More's  visit,  he  was  called  to  the service  of  Charles  of  Austria  as  Court
+Chaplain.  He  then  became  secretary to  PhiHp  of  Burgundy,  Bishop  of
+Utrecht  (Horawitz,  Erasmus  von
+Rotterdam  und  Martiniis  Lipsius, 1882,  p.  112).  After  a  while  he  was sent,  m  1526,  to  visit  the  schools  of
+Wittenberg.  What  he  there  saw, strengthening,  no  doubt,  some  previous inclination  that  way,  made  him  embrace
 
 the  reformed   faith.      He  removed  to
 Worms,  where,  like  Luther,   he  laid
@@ -14014,9 +14194,11 @@ Be  thankful  now,  and  thankes  where  thankes  be  due
 
 Geue  to  Thomas  More  Londons  immortal  glor3^e.
 
-Siue  utrunque  uoles,  utroque  haec  insula  abundat, Quo  linguam  ornes^,  quo  doceas  animum.
+Siue  utrunque  uoles,  utroque  haec  insula  abundat,
+Quo  linguam  ornes^,  quo  doceas  animum.
 
-Hie  fontes  aperit  recti  prauique  disertus Morus,  Londini  gloria  prima  sui.
+Hie  fontes  aperit  recti  prauique  disertus
+Morus,  Londini  gloria  prima  sui.
 
 "  exornes,  B.,  rede.
 
@@ -14063,12 +14245,16 @@ NIVM  MENSE  MARTIOl
 
 AN.    M.  D.  XVIII.
 
-^  A  full  account  of  Cornelius  Grapheus  (Schreiber)  of  Alst  is  given  in the  Appendix  to  vol.  I.  of  Ullmann's Reformers  before  the  Reformation,  tr. by  Menzies,-i855,  pp.  397  416.  Grapheus  died  Dec.  19,  1558,  having survived  his  friend  Erasmus  twentytwo  years.  In  1521  he  came  under the  grasp  of  a  severe  penal  law enacted  against  heresy  in  the  Nether-
+^  A  full  account  of  Cornelius  Grapheus  (Schreiber)  of  Alst  is  given  in the  Appendix  to  vol.  I.  of  Ullmann's
+Reformers  before  the  Reformation,  tr.
+by  Menzies,-i855,  pp.  397  416.  Grapheus  died  Dec.  19,  1558,  having survived  his  friend  Erasmus  twentytwo  years.  In  1521  he  came  under the  grasp  of  a  severe  penal  law enacted  against  heresy  in  the  Nether-
 lands by  Charles  V,   and  after  being
 
 imprisoned  in  Brussels  for  a  considerable time,  he  recanted  and  was  released, March  25,  1522.  Erasmus always  retained  a  kindly  feeling  for him,  and  left  him  a  legacy  in  his  will.
 
-^  The  immediate  reference  is  to Utopia ;  but  probably  in  the  Latin, nouo  orbe,  there  is  a  suggestion  of the  wider  range  of  discoveries  in  the New  World.
+^  The  immediate  reference  is  to
+Utopia ;  but  probably  in  the  Latin, nouo  orbe,  there  is  a  suggestion  of the  wider  range  of  discoveries  in  the
+New  World.
 
 '"  For  the  date,  see  the  Introd.  p.  Ixx.
 
@@ -14078,7 +14264,9 @@ GLOSSARY
 
 A.
 
-A  (prep.),  a  worn  form  of '  on,'  as  in '  set  a  worke.'  Comp.  '  on  Hue  ' (p.  255)  =  alive.
+A  (prep.),  a  worn  form  of '  on,'  as  in
+'  set  a  worke.'  Comp.  '  on  Hue  '
+(p.  255)  =  alive.
 
 A  brode,  abroad.
 
@@ -14098,7 +14286,8 @@ avoictrie,  Lat.  adidterium.
 
 Aduoyded,  avoided.  For  the  inserted d  see  *  aduisement.'
 
-Aferd,  afraid.  So  used  in  the Homilies  of  1563.
+Aferd,  afraid.  So  used  in  the
+Homilies  of  1563.
 
 Affection.     See  p.  237  n.
 
@@ -14161,7 +14350,8 @@ Y  2
 
 GLOSSARY.
 
-newer  declaration'  is  quoted  from Clarendon  in  the  New  Engl.  Diet.
+newer  declaration'  is  quoted  from
+Clarendon  in  the  New  Engl.  Diet.
 
 Assone,  as  soon.
 
@@ -14170,7 +14360,8 @@ Auale,  to,  to  lower,  or  debase  (pp.
 
 Auaunce,  to,  to  advance,  move forward.  For  the  ^,  comp.  'aduisement.'
 
-Auauneement,  furtherance,  promotion. Comp.  the  title  of Bacon's  treatise  :  The  Adiiaiiceiiient  of  Learning.
+Auauneement,  furtherance,  promotion. Comp.  the  title  of
+Bacon's  treatise  :  The  Adiiaiiceiiient  of  Learning.
 
 Auaylable,  serviceable,  efficacious.
 
@@ -14183,13 +14374,19 @@ ancestres,  Lat.  antecessores  ;  with the  Latin  termination  retained.
 
 Auneient.     See  p.  271  n.
 
-Auneyetnes,  ancientness,  antiquity ;  also  priority.  In  the  New Engl.  Diet.  Coke  On  Littleton  is quoted :  '  And  then  all  other Bishops  of  both  Provinces  after their  ancientnesse.'
+Auneyetnes,  ancientness,  antiquity ;  also  priority.  In  the  New
+Engl.  Diet.  Coke  On  Littleton  is quoted :  '  And  then  all  other
+Bishops  of  both  Provinces  after their  ancientnesse.'
 
 Aunters,  in,  in  adventure  (comp.
 'peradventure''),  in  case  that.
-Stratmann  quotes  Robert  of Gloucester's  C/ironiele,  ed.  18 10, p.  65  :  'to  do  his  lif  an  auntre ' (in  adventure).
+Stratmann  quotes  Robert  of
+Gloucester's  C/ironiele,  ed.  18 10,
+p.  65  :  'to  do  his  lif  an  auntre '
+(in  adventure).
 
-A  veyleable,  available.  See Auaylable.
+A  veyleable,  available.  See
+Auaylable.
 
 Ayere,  air.  So  spelt  by  Hawes,
 1509.
@@ -14234,9 +14431,12 @@ Bronte,  brunt.
 Bryde,  Bryed,  to,  to  breed.
 
 Busily,  eagerly,  importunately.
-The  New  Engl.  Diet,  quotes  the Towneley  Myst.  26  :  '  Pray  for me  besele.'
+The  New  Engl.  Diet,  quotes  the
+Towneley  Myst.  26  :  '  Pray  for
+me  besele.'
 
-By  and  by,  immediately.  So  in St.  Luke  xxi.  9.
+By  and  by,  immediately.  So  in
+St.  Luke  xxi.  9.
 
 Bycause  that,  in  order  that.  Still often  so  used  by  uneducated people.  The  New  Engl.  Diet. quotes  Burton,  Anal,  of  Melaihr eholy,^d.  1651,  i.  p.  525  :  'Anointing the  doors  and  hinges  with oyl,  because  they  should  not creak.'
 
@@ -14269,7 +14469,8 @@ Charges,  expense  :  the  plural  form used  as  a  singular.
 
 Cheualrye,  chivalry,  used  co-extensively  with  res  ^nilitaris.
 
-Cheuse,  to,  to  choose.  More  uses both  '  chese  '  and  '  chuse  '  in  his English  Works.
+Cheuse,  to,  to  choose.  More  uses both  '  chese  '  and  '  chuse  '  in  his
+English  Works.
 
 Children.     See  p.  235  7i.
 
@@ -14278,7 +14479,8 @@ used  (p.  235)  for  all  that  wraps up  and  obscures  the  truth.
 
 Circumuertions,  a  word  formed like  '  perversions,'  to  express  distortions of  the  truth  (p.  235).
 
-Cleped,  called.  '  Clepe  '  is  used  by Shakspere.
+Cleped,  called.  '  Clepe  '  is  used  by
+Shakspere.
 
 Cleyme,  to,  to  claim.  '  Cleimed theim  quit  of  ther  servise'  is quoted  by  Stratm.ann  from  Manning's Hist,  of  England.
 
@@ -14299,13 +14501,16 @@ Conductyon,  leading.
 Condytyons,  terms.
 
 Conningly,  cunningly,  skilfully.
-Comp.  the  *  cunning  work '  of Exod.  xxxi.  4.
-Conueiaunce,  conveyance,  cunning management.  The  New
+Comp.  the  *  cunning  work '  of
+Exod.  xxxi.  4.
+Conueiaunce,  conveyance,  cun-
+ning management.  The  New
 Engl.    Did.    quotes     from     Sir
 
 Thomas  Elyot :  *  If  they  be  taken with  any  crafty  conueiaunce.'
 
-Conuersation,  way  of  living,  as  in 2  Pet.  iii.  II.
+Conuersation,  way  of  living,  as  in
+2  Pet.  iii.  II.
 
 Coorpe,  corpse.  Lat.  corpus.  The form  corp  is  quoted  from  Middleton.
 
@@ -14316,10 +14521,13 @@ Couch,  to,  to  lie.     Fr.  se  coiicher.
 
 Couett,  to,  to  covet.
 
-Coueyne,  Couyne,  covin,  fraudulent action.  Late  Lat.  conve?iiwn.
-The  word  occurs  in  Fabyan's Chrojiicle.
+Coueyne,  Couyne,  covin,  fraudu-
+lent action.  Late  Lat.  conve?iiwn.
+The  word  occurs  in  Fabyan's
+Chrojiicle.
 
-Couraghe,  courage,  in  its  original sense  of  '  heart.'  Low  Lat.  coraticiim.  So  used  in  Chaucer's Prologue.
+Couraghe,  courage,  in  its  original sense  of  '  heart.'  Low  Lat.  coraticiim.  So  used  in  Chaucer's
+Prologue.
 
 Cowardyshe,  cowardly.
 
@@ -14389,28 +14597,37 @@ Distaunces,  intervals  (in  music), p.  209.
 
 Domme,  dumb.  The  form  '  dom  ' is  found  in  Rolle's  Pricke  of  Conscience.
 
-Dorres,  drones.  A  'dor'  was a  drone  beetle,  as  in  Ben  Jonson's Cynthia's  Revels,  iii.  3  (quoted  by Wright) :  '  What  should  I  care
+Dorres,  drones.  A  'dor'  was a  drone  beetle,  as  in  Ben  Jonson's
+Cynthia's  Revels,  iii.  3  (quoted  by
+Wright) :  '  What  should  I  care
 what  every  dor  doth  buzz  |  hi
 credulous  ears  ? '
 
 Dote,  to,  to  be  foolish.  Comp.
 'dotage.'
 
-Dreuell,  a  drudge,  bond-servant (Stratmannj.  According  to  Skeat, from  'drab,'  a  slut.  Used  as a  word  of  contempt  (p.  182)  to translate  nebulo.
+Dreuell,  a  drudge,  bond-servant
+(Stratmannj.  According  to  Skeat, from  'drab,'  a  slut.  Used  as a  word  of  contempt  (p.  182)  to translate  nebulo.
 
 Drydynge,  dreading.
 
 Dytty,  song  or  poem.  Old  Fr.
-dite  or  dicte,  Lat.  dictatum, Comp.  Ps.  xlv.  I  :  '  My  heart  is inditing  a  good  matter."
+dite  or  dicte,  Lat.  dictatum,
+Comp.  Ps.  xlv.  I  :  '  My  heart  is inditing  a  good  matter."
 
 E.
 
 Easere,  easier.
 
 Edition,  putting  forth,  publishing.
-The  New  Engl.  Diet,  quotes Bullinger's  Decades  (1592),  in  : 'Touching  the  proclamation  or first  edition  of  the  ten  Commaundements.'
+The  New  Engl.  Diet,  quotes
+Bullinger's  Decades  (1592),  in  :
+'Touching  the  proclamation  or
+first  edition  of  the  ten  Com-
+maundements.'
 
-Eftsones,  soon,  presently ;  lit.  'soon after,'  '  eft '  being  '  afterwards  '  in Cower  and  other  early  writers.
+Eftsones,  soon,  presently ;  lit.  'soon after,'  '  eft '  being  '  afterwards  '  in
+Cower  and  other  early  writers.
 
 Egal,  equal.  Fr.  egal.  Chaucer uses  'egall.'
 
@@ -14434,7 +14651,8 @@ Enfamed.     See  Infamed.
 
 Ensure,  to,  to  assure.
 
-Enterteynement,  occupation,  way of  spending  (time).  Shaksp., Love's  Labour's  Lost,  v.  i.  126  :
+Enterteynement,  occupation,  way of  spending  (time).  Shaksp.,
+Love's  Labour's  Lost,  v.  i.  126  :
 
 GLOSSARY.
 
@@ -14461,11 +14679,18 @@ Expresslye,  openly,  aloud.
 
 F.
 
-False,  wrong  (p.  214),  as  in  a '  false  note.'
+False,  wrong  (p.  214),  as  in  a
+'  false  note.'
 
-Falshed,  falsehood.  The  Anglo-Saxon  had  denoted  state  or quality.
+Falshed,  falsehood.  The  Anglo-
+Saxon  had  denoted  state  or quality.
 
-Fanglenes,  used  in  the  phrase '  newe  fanglenes'  (p.  57).  We still  use  'newfangled.'  The  root of  'fangle'  is  the  same  as  of '  fang,'  so  that  the  word  means '  readiness  to  catch  at  (news).'
+Fanglenes,  used  in  the  phrase
+'  newe  fanglenes'  (p.  57).  We
+still  use  'newfangled.'  The  root
+of  'fangle'  is  the  same  as  of
+'  fang,'  so  that  the  word  means
+'  readiness  to  catch  at  (news).'
 
 Fantasy,  to,  to  fancy,  imagine.
 The  form  '  phantasie'  is  used  by
@@ -14478,15 +14703,20 @@ Farfurth,  far  forth  ;  used  in  the phrase  '  in  so  far  forth  as,'  in 
 Fassyon,  fashion.  Fr.  fago?i,  Lat.
 faciioneiJt.
 
-Fauour,  look,  countenance,  as  in 'well-favoured.'  So  used  by Shakspere.
+Fauour,  look,  countenance,  as  in
+'well-favoured.'  So  used  by
+Shakspere.
 
 Fawt,  fault.
 
 Fealnige  (p.  224),  a  misprint  in the  original  for  '  fealinge.'
 
-Feare,  to,  to  frighten,  deter.  Hence 'afeared,'  afraid.
+Feare,  to,  to  frighten,  deter.  Hence
+'afeared,'  afraid.
 
-Feat,  anything  done.  Fr.  fait, Lat.  factum.  '  Feat  of  armes  ' (p.  243),  used  to  translate  discipiina  inilitaris,  '  military  training.'
+Feat,  anything  done.  Fr.  fait,
+Lat.  factum.  '  Feat  of  armes  '
+(p.  243),  used  to  translate  discipiina  inilitaris,  '  military  training.'
 
 FerefuU, formidable.  See  to  Feare.
 
@@ -14500,13 +14730,15 @@ Filde,  field.
 Flowringe,  flowering,  in  its  prime.
 
 Flowtynge,  flouting,  mocking.
-Ace.  to  Skeat,  the  root  is  the same  as  that  of  '  to  flute,'  Du. fuyte?t.  The  word  occurs  (p.  10) in  the  phrase  '  lowtynge  and flowtynge,'  used  to  render  the Lat.  capellicio  uellicantesy  an unusual  expression,  apparently meant  for  'plucking  by  the hair.'
+Ace.  to  Skeat,  the  root  is  the same  as  that  of  '  to  flute,'  Du. fuyte?t.  The  word  occurs  (p.  10) in  the  phrase  '  lowtynge  and flowtynge,'  used  to  render  the
+Lat.  capellicio  uellicantesy  an unusual  expression,  apparently meant  for  'plucking  by  the hair.'
 
 Fond,  foolish,  as  in  '  When  men were  fond,  I  smiled.' — Measure for  Measure,  ii.  2.
 
 Forby.     See  p.  128  n.
 
-Forestalle,  to,  to  buy  up  beforehand;  joined  with  'ingrossing' (p.  57).  See  Jacob's  Law  Dictionary for  the  nature  of  the offence  implied  in  each  term.
+Forestalle,  to,  to  buy  up  beforehand;  joined  with  'ingrossing'
+(p.  57).  See  Jacob's  Law  Dictionary for  the  nature  of  the offence  implied  in  each  term.
 
 Forsothe,  forsooth,  in  truth.
 
@@ -14537,8 +14769,11 @@ G.
 
 Gage,  pledge.     Fr.  o-ao-e.
 Gallawnte,  fine,  gay.     Fr.  ^a/a/z^,
-originally  partic.  of  £-a/er,  to  rejoice.
-Gallons,  gibbet.  '  Callous  wretche,' Lat.  fiaxifer,  one  who  deserves hanging.
+originally  partic.  of  £-a/er,  to  re-
+joice.
+Gallons,  gibbet.  '  Callous  wretche,'
+Lat.  fiaxifer,  one  who  deserves
+hanging.
 Gallymalfreye,    used    (p.   99)    to
 express  an  incongruous  medley.
 For  its  use  to  denote  a  dish  of
@@ -14546,10 +14781,14 @@ various    meats    mixed   together,
 Halliwell   quotes    Cotgrave  s.  v.
 Hachis,   and    Lilly's    Six   Court
 Comedies,    1632,    sig.    T.       The
-French  Schoolmaster,  1636,  gives '  a  gallimaufrey,  ttne  fricassee!
+French  Schoolmaster,  1636,  gives
+'  a  gallimaufrey,  ttne  fricassee!
 Garnishing,  furnishing.
 Gawl,  gall.     As  used  at  p.  75,  the
-word  has  no  reference  to  gall  in the  sense  of  bile,  but  is  the  Old Fr.  galle,  Lat.  callus,  in  the  sense of  a  sore  place.
+word  has  no  reference  to  gall  in
+the  sense  of  bile,  but  is  the  Old
+Fr.  galle,  Lat.  callus,  in  the  sense
+of  a  sore  place.
 Geanyng,  gaining.
 Geaste    wyse,    guestvvise,    as    a
 
@@ -14567,7 +14806,8 @@ Giues,  gyves.
 
 Gorgious,  gorgeous,  with  the  notion of  a  certain  pompousness.  Lit. 'swelling  out  the  throat'  (Fr. gorge).
 
-Graniercye,originally^r^;2,/;;^^;K^/^ 'many  thanks.'  Then  used  for the  obtaining  anything  for  mere thanks,  gratuitously.  Shakspere uses  it  in  the  former  sense.
+Graniercye,originally^r^;2,/;;^^;K^/^
+'many  thanks.'  Then  used  for the  obtaining  anything  for  mere thanks,  gratuitously.  Shakspere uses  it  in  the  former  sense.
 
 Greiffe,  grief,  in  the  sense  of trouble;  lit.  'burden'  (Lat. gravis).
 
@@ -14594,7 +14834,8 @@ Hable,  able.  Fr.  habile,  Lat.
 habilis.
 
 Handsome,  handy,  manageable.
-Skeat  cites  the  Dutch  handzaam, '  tractable.'
+Skeat  cites  the  Dutch  handzaam,
+'  tractable.'
 
 Hapt,  wrapt.  '  Happing '  is  used in  the  Vor^  Mysteries  for  wrapping.
 
@@ -14610,7 +14851,8 @@ Haylsede.     See  p.  29  n.
 
 Heard  man,  herdsman.
 
-Heare,  hair;  spelt  heer  in  the Pro7Jipt.  Parvuloriwt.
+Heare,  hair;  spelt  heer  in  the
+Pro7Jipt.  Parvuloriwt.
 
 Hether,  hither.
 
@@ -14628,7 +14870,8 @@ Holy,  Holye,  wholly.
 
 Honeste,  honourable.  Lat.  honesties,
 
-Howke,  hook.  Used  (p.  53)  in the  phrase  '  by  howke  or  crooke,' 'by  hook  or  by  crook,'  by  one means  or  another.
+Howke,  hook.  Used  (p.  53)  in the  phrase  '  by  howke  or  crooke,'
+'by  hook  or  by  crook,'  by  one means  or  another.
 
 GLOSSARY.
 
@@ -14643,7 +14886,8 @@ lauell,  a  vagabond,  worthless  person. Halliwell  quotes  from  Lansdowne  MS
 
 leopardye,  jeopardy.  Old  Fr.  jeii parti,  a  game  in  which  the  hazard was  equally  divided.
 
-lette,  to,  to  strut.  Lat.  iactare (comp.  '  jetty ').  Wright  quotes from  Rowlands,  Knave  of  Hearts, 1613  :  'Along  the  streetes  as  he
+lette,  to,  to  strut.  Lat.  iactare
+(comp.  '  jetty ').  Wright  quotes from  Rowlands,  Knave  of  Hearts, 1613  :  'Along  the  streetes  as  he
 doth  jetting  passe  |  His  outside
 showes  him  for  an  inward  asse.'
 
@@ -14706,7 +14950,8 @@ Kipe,  to,  to  keep.
 
 Knowledge,  to,  to  acknowledge.
 Wright  quotes  from  Gascoigne  :
-'  Mine  owne  deere  nimphes,  which knowledge  me  your  queene.'
+'  Mine  owne  deere  nimphes,  which
+knowledge  me  your  queene.'
 
 Kyeles,  keels.  Skeat  compares the  Dutch  Kiel.
 
@@ -14778,7 +15023,8 @@ Make,   'to   make  to'   (p.  205),  to
 contribute  to.
 Manfully,  twice  used  (pp.  46,  247)
 
-to  translate  stre7tnue  {stremce), '  resolutely,'  '  courageously.'
+to  translate  stre7tnue  {stremce),
+'  resolutely,'  '  courageously.'
 
 Mansleers,  manslayers,  homicides.
 
@@ -14798,7 +15044,8 @@ Meruellyng,  marvelling.  Comp.
 Fr.  merveille.
 
 Mery,  merry,  cheerful.  The  word could  formerly  be  applied  to  the weather,  or  to  clean  and  cheerful towns,  conveying  the  notion of  quieter  gladness  than  now.
-Hence  even  '  Glad  homage  pay with  awful  mirth,'  in  the  New Version  of  the  Hundredth  Psalm.
+Hence  even  '  Glad  homage  pay with  awful  mirth,'  in  the  New
+Version  of  the  Hundredth  Psalm.
 
 Methe,  mead.     See  p.  124  71.
 
@@ -14847,13 +15094,16 @@ Nemblenes,  nimbleness.  The  e appears  in  the  German  nehmen, which  is  aki
 
 Next,  nighest,  nearest.
 
-Nigeshe,  niggardly,  stingy.  The adj.  nig\'s>  quoted  from  old  writers by  Stratmann.  Hence  '  niggard  ' (with  French  termination).
+Nigeshe,  niggardly,  stingy.  The adj.  nig\'s>  quoted  from  old  writers by  Stratmann.  Hence  '  niggard  '
+(with  French  termination).
 
 Nother,  neither.  The  spelling with  o  preserves  the  true  form  of the  negative.
 
-Noughtenes,  naughtiness,  as  in St.  James  i.  21  :  'all  superfluity of  naughtiness.'
+Noughtenes,  naughtiness,  as  in
+St.  James  i.  21  :  'all  superfluity of  naughtiness.'
 
-Nourceis,  nurses.  Fr.  nourrtces, Lat.  iiutrices.
+Nourceis,  nurses.  Fr.  nourrtces,
+Lat.  iiutrices.
 
 Noyinge,  injuring.  We  retain  the compound,  '  annoy.'  The  simple verb  to  'noy'  is  quoted  by  Halliwell  from  North  and  Becon.
 
@@ -14892,7 +15142,8 @@ P.
 
 Parasite,  a  sycophant.  Lit.  '  one who  dines  beside  another  at  his table  ' ;  hence  a  hanger-on,
 
-Parcell,  part.  Comp.  our  phrase '  part  and  parcel  of.'  The  form is  a  diminutive.
+Parcell,  part.  Comp.  our  phrase
+'  part  and  parcel  of.'  The  form is  a  diminutive.
 
 Parloure,  a  room  in  a  house.  Fr.
 parloir,  lit.  'a  room  to  talk  in.'
@@ -14909,7 +15160,8 @@ calm.     Comp.  the  Fr.  paiie72ter.
 
 Peerles,  pearls.
 
-Pennyfathers,  misers,  penurious persons.  Wright  quotes  from Harrington  :  '  Cosmus  has  ever been  a  penny-father.'
+Pennyfathers,  misers,  penurious persons.  Wright  quotes  from
+Harrington  :  '  Cosmus  has  ever been  a  penny-father.'
 
 Pensifenes,  (anxious)  thought,  soli-
 citude.    Fr.  pensif.
@@ -14976,7 +15228,8 @@ Propriety,  property.
 
 Prouoke,  to,  to  challenge,  invite.
 
-Prouost,  provost,  the  head  of  a college,  and  the  like.  I^-aX.  pj'aepositiis.  For  the  office  of  provost see  The  Inmates  of  Beverley Minster ^hy  Arthur  Leach,F.S.A., p.  II.
+Prouost,  provost,  the  head  of  a college,  and  the  like.  I^-aX.  pj'aepositiis.  For  the  office  of  provost see  The  Inmates  of  Beverley
+Minster ^hy  Arthur  Leach,F.S.A., p.  II.
 
 Pryestes,  priests.
 
@@ -14984,7 +15237,8 @@ Puisaunce,  power.     Yx.  pidssance.
 
 Pulleyne,  poultry.    Comp.  '  pullet '
 
-and  Fr.  pottle.  Wright  quotes Beaumont  and  Fletcher's  Scornful Lady  ^v.  2  :  '  She  . .  knows  how pulien  should  be  cramm'd.'
+and  Fr.  pottle.  Wright  quotes
+Beaumont  and  Fletcher's  Scornful Lady  ^v.  2  :  '  She  . .  knows  how pulien  should  be  cramm'd.'
 
 Puppettes,  dolls.     Yx.  poupees.
 
@@ -14994,11 +15248,14 @@ Pylled,  plundered.  For  to  pill., sometimes  confused  with  peel, comp.  Yx.
 
 Q.
 
-Quayled,  quelled.  '  Quell '  and '  quail '  are  related  to  each  other as  active  (or  causal)  and  passive.
+Quayled,  quelled.  '  Quell '  and
+'  quail '  are  related  to  each  other as  active  (or  causal)  and  passive.
 
 Quicke,  living.
 
-Quod,  quoth,  saith.  One  of  More's Dialogues  was  popularly  known as  Qtcod  he  and  Quod  /,  from  the frequent  recurrence  in  it  of  those two  sentences.  See  Bridgett's Lfe,  p.  283.
+Quod,  quoth,  saith.  One  of  More's
+Dialogues  was  popularly  known as  Qtcod  he  and  Quod  /,  from  the frequent  recurrence  in  it  of  those two  sentences.  See  Bridgett's
+Lfe,  p.  283.
 
 Quyte,  quit,  discharged.
 
@@ -15006,7 +15263,8 @@ Qweynes,  queans,  immodest  women. Not  necessarily  in  a  bad sense  by  deri
 
 K.
 
-Rampiere,  to,  to  fortify.  The forms  *  rampire  '  and  '  ramper  ' are  closely  akin  to  Fr.  reniparer (Lat.  re-em-par  are).  Hence  the modern  'rampart.'
+Rampiere,  to,  to  fortify.  The forms  *  rampire  '  and  '  ramper  ' are  closely  akin  to  Fr.  reniparer
+(Lat.  re-em-par  are).  Hence  the modern  'rampart.'
 
 Eauin,  to,  to  devour,  plunder.
 Comp.  Gen.  xlix.  27  :  '  Benjamin shall  ravin  as  a  wolf.'
@@ -15023,7 +15281,9 @@ GLOSSARY.
 
 ?>?>?>
 
-Rehersynge,  repeating.  Used (P-  59)  ^o  translate  the  Lat. repetimt.
+Rehersynge,  repeating.  Used
+(P-  59)  ^o  translate  the  Lat.
+repetimt.
 
 Reken,  to,  to  reckon.
 
@@ -15144,7 +15404,8 @@ Slowth,  sloth,  slowness.
 
 Smacke,  a  taste.
 
-Smugge,  neat,  trim,  used  disparagingly, p.  II,  in  the  same  collocation as  by  Davies,  Scourge  of Folly  (1611)  :  'And  makes  the same  to  look  most  smooth  and smugge.'  Comp.  the  German schmuck.
+Smugge,  neat,  trim,  used  disparagingly, p.  II,  in  the  same  collocation as  by  Davies,  Scourge  of
+Folly  (1611)  :  'And  makes  the same  to  look  most  smooth  and smugge.'  Comp.  the  German schmuck.
 
 Socour,  to,  to  succour.
 
@@ -15167,15 +15428,18 @@ Soone,  sun.
 
 Sorte  (a  good),  a  good  number  or
 quantity.     *  We  were  set  upon  |
-By  a  sort  of  country  fellows.' — Ben  Jonson,  Tale  of  a  Tub,  ii.  2.
+By  a  sort  of  country  fellows.' —
+Ben  Jonson,  Tale  of  a  Tub,  ii.  2.
 Speces,  spices.     Lat.  species.
 
 Spill,  to,  to  spoil,  ruin.  Halliwell quotes  from  MS.  Cantab.  Ff.  ii. -^Z  :  '  Alias  !  sche  seyde,  now  am y  spylte.'
-States,  men  of  high  rank,  like Estates.  St.  Mark  vi.  21  :  'Herod made  a  supper  to  his  chief estates.''
+States,  men  of  high  rank,  like
+Estates.  St.  Mark  vi.  21  :  'Herod made  a  supper  to  his  chief estates.''
 
 Stiele,  to,  to  steal.
 
-Stomaekes,  tempers,  inclinations, Hen.  V,  iv.  3  :  '  Which  have  no stomach  to  this  fight.'
+Stomaekes,  tempers,  inclinations,
+Hen.  V,  iv.  3  :  '  Which  have  no stomach  to  this  fight.'
 
 Stonde,  to,  to  stand.
 
@@ -15198,7 +15462,8 @@ Stynte,  to,  to  stint.
 
 Subiect,  placed  under.  Lat.  subiectus.
 
-Subleuation,  elevation.  Applied (p.  xcix)  to  the  latitude  of  a  place measured  from  the  equator.
+Subleuation,  elevation.  Applied
+(p.  xcix)  to  the  latitude  of  a  place measured  from  the  equator.
 
 Suete,  suit.
 
@@ -15221,7 +15486,8 @@ The  (p.  221),  they.
 
 Then,  than.
 
-There  selfes,  themselves.  See Self.
+There  selfes,  themselves.  See
+Self.
 
 Throng,  crowded.
 
@@ -15294,11 +15560,13 @@ Vnweldye,  unwieldly,  awkward, unmanageable.  Used  of  impotent persons,  and 
 
 Vplandishe,     rustic,     countryfied.
 
-Wright  quotes  from  Tales  and Quicke Answers:  '  an  upiandisshe man  nourysshed  in  the  woodes.'
+Wright  quotes  from  Tales  and
+Quicke Answers:  '  an  upiandisshe man  nourysshed  in  the  woodes.'
 
 Vpryght,  right.  Comp.  'uprightness,' in  the  sense  of 'rectitude.'
 
-Vred,  used.  We  retain  the  compound '  inured.'  '  Ure  '  is  not from  the  same  root  as  '  use,'  but is  akin  to  the  French  ceiivre^ Lat.  opej^a,  as  in  inanoeiivre.
+Vred,  used.  We  retain  the  compound '  inured.'  '  Ure  '  is  not from  the  same  root  as  '  use,'  but is  akin  to  the  French  ceiivre^
+Lat.  opej^a,  as  in  inanoeiivre.
 
 Vtter,  to,  to  publish.  We  speak of  '  uttering  counterfeit  coin.'
 
@@ -15308,7 +15576,8 @@ Vtter,  to,  to  publish.  We  speak of  '  uttering  counterfeit  coin.'
 
 Wantonly,  unrestrainedly.
 
-Ware,  merchandise ;  then,  like '  gear,'  of  other  matters.
+Ware,  merchandise ;  then,  like
+'  gear,'  of  other  matters.
 
 Wayde,  weighed.
 
@@ -15339,11 +15608,15 @@ Wipe  beside,  to.     See  p.  245  11.
 
 Woll,  wool.
 
-Wonders,  used  adverbially,  as  in '  wonders  gladde.'
+Wonders,  used  adverbially,  as  in
+'  wonders  gladde.'
 
-Wonte,  accustomed.  Originally past  ptcp.  of  won  '  to  dwell ' (Germ,  wohjiefi),  from  which Chaucer  uses  waning.
+Wonte,  accustomed.  Originally past  ptcp.  of  won  '  to  dwell '
+(Germ,  wohjiefi),  from  which
+Chaucer  uses  waning.
 
-Wordle,  a  variety,  occurring  several times  (as  at  pp.  184,  306)  for world.  Stratmann  gives  the  form 'wordle'  from  William  de  Shoreham,  circ.  131 5,  and  from  various other  early  writers.
+Wordle,  a  variety,  occurring  several times  (as  at  pp.  184,  306)  for world.  Stratmann  gives  the  form
+'wordle'  from  William  de  Shoreham,  circ.  131 5,  and  from  various other  early  writers.
 
 ?>?>^
 
@@ -15424,7 +15697,8 @@ meaning  of  name,  127  n. ;  described, 127.
 
 Aragon,  king  of,  83.
 
-Arber,  Professor,  x,  Ixiv  /2.,  Ixxv, Ixxvi  7t.
+Arber,  Professor,  x,  Ixiv  /2.,  Ixxv,
+Ixxvi  7t.
 
 Archbold,  W.  A.  J.,  xxv  ;?.,  41  n.
 
@@ -15455,7 +15729,8 @@ Augustus,  story  of,  177  n.
 
 B.
 
-Bacon,  Sir  Francis,  liv  ;  advises James  I  as  to  Sutton's  endowment, lix  ;  his  New  Atlantis^  Ix.
+Bacon,  Sir  Francis,  liv  ;  advises
+James  I  as  to  Sutton's  endowment, lix  ;  his  New  Atlantis^  Ix.
 
 Bainham,  James,  case  of,  273  ji.
 
@@ -15505,7 +15780,8 @@ Brewer,  J.  S.,  xxvii  «.,  and  often.
 Bribery,  108,  109.
 Brittany,    Royal    house    of,   xxxiii,
 
-45  ^^' Bruges,  description  of,  xxix,  23.
+45  ^^'
+Bruges,  description  of,  xxix,  23.
 
 Brute  beasts,  souls  of,  276.
 
@@ -15594,7 +15870,11 @@ Coinage,  tampering  with  the,  88  n.
 
 Coke,  Sir  Anthony,  liv  n.
 
-Colet,  John,  advice  of,  to  More, xxi  ;  a  member  of  the  Mercers' Company,  xxv  ;  preaches  against the  French  w^ars,  xxxi ;  saying  of, Ixiv ;  on  codes  of  law,  Ixxxiv  n. ; supposed  severity  of,  44  n. ; quoted,  62  71.,  286  ;/.,  292  n., 293  n. ;  Erasmus's  Life  of,  165  n.
+Colet,  John,  advice  of,  to  More, xxi  ;  a  member  of  the  Mercers'
+Company,  xxv  ;  preaches  against the  French  w^ars,  xxxi ;  saying  of,
+Ixiv ;  on  codes  of  law,  Ixxxiv  n. ;
+supposed  severity  of,  44  n. ;
+quoted,  62  71.,  286  ;/.,  292  n., 293  n. ;  Erasmus's  Life  of,  165  n.
 
 Colt,  Jane,  More's  first  wife,  xxi ;
 dies,  xxiv.
@@ -15637,7 +15917,8 @@ proper  punishment  for  theft,
 
 Deventer,  Erasmus  at  school  at, 280  n.
 
-Dibdin,  Thomas,  his  edition  of  the Utopia^  Ixxv.
+Dibdin,  Thomas,  his  edition  of  the
+Utopia^  Ixxv.
 
 Dice-play,  prevalence  of,  57 ;  forbidden in  Utopia,  144  ;  madness of,  199;  Erasmus  on,  ib.  7i.
 
@@ -15650,7 +15931,8 @@ Dionysius  the  Areopagite,  293  n.
 
 Dioscorides,  216.
 
-Discourse  of  the  Coimnon  Weal  of E7tg/aml  [by  ]ohn  Hales  ?),  108  ;z., 140  n.
+Discourse  of  the  Coimnon  Weal  of
+E7tg/aml  [by  ]ohn  Hales  ?),  108  ;z., 140  n.
 
 Divorce,  restrictions  upon,  228.
 
@@ -15702,7 +15984,10 @@ writes  the  Praise  of  Folly ^  xxvi ;
 
 INDEX.
 
-letter  of,  to  Froben,  Ixvii ;  to  the Abbot  of  St.  Bertin,  247  n. ;  his Adagia  quoted,  10  ;?.,  23  ;?.,  and often  ;  on  Enghsh  church  music, 296  11.^  297  71.  ;  feeling  of,  towards Geldenhaur  and  Schreiber,  320;^, 321  n.
+letter  of,  to  Froben,  Ixvii ;  to  the
+Abbot  of  St.  Bertin,  247  n. ;  his
+Adagia  quoted,  10  ;?.,  23  ;?.,  and often  ;  on  Enghsh  church  music, 296  11.^  297  71.  ;  feeling  of,  towards
+Geldenhaur  and  Schreiber,  320;^, 321  n.
 
 Euripides,  216.
 
@@ -15774,7 +16059,8 @@ Gerardus.
 Gerardus   Noviomagus.     See   Gel-
 denhaur.
 Germans,  the,  as  mercenaries,  82.
-Giles,  Peter,  of  Antwerp,  xlii ;  contributions of,  to  the  Utopia,  xliii,
+Giles,  Peter,  of  Antwerp,  xlii ;  con-
+tributions of,  to  the  Utopia,  xliii,
 
 xcviii  ;    Bude's    opinion    of,   xci ;
 
@@ -15815,7 +16101,8 @@ of  name,  28  7i.
 H.
 
 Hagnopolis,  Ixxxix.
-Hall,  Bishop,  his  Mimdiis  alter  et idem,  liv  ;  account  of  the  work,  Iv.
+Hall,  Bishop,  his  Mimdiis  alter  et
+idem,  liv  ;  account  of  the  work,  Iv.
 Halls,  common,  in  Utopia,  143,  159.
 Happiness,  in  what  consisting,  187.
 
@@ -15854,14 +16141,16 @@ Holy  days,  in  Utopia,  289.
 
 Homer,  216.
 
-Hook,  Dean,  his  conception  of  the Utopia^  xli  n.
+Hook,  Dean,  his  conception  of  the
+Utopia^  xli  n.
 
 Horawitz,  Dr.  Adalbert,  320  n.
 
 Horses,  limited  use  of,  in  Utopia,
 123.
 
-Hospitals,  in  Utopia,  159;  in London,  160  7i.
+Hospitals,  in  Utopia,  159;  in
+London,  160  7i.
 
 Hounds,  folly  of  keeping,  199.
 
@@ -15898,7 +16187,8 @@ J-
 
 James  IV,  king  of  Scotland,  xxxiii.
 
-Jessopp,  Dr.,  article  on  Cecil,  Lord Burghley,  15  ;/.
+Jessopp,  Dr.,  article  on  Cecil,  Lord
+Burghley,  15  ;/.
 
 Judges,  pressure  put  upon,  90  ;  preferred by  More  to  juries,  235  71.
 
@@ -15924,7 +16214,8 @@ Labourers,  hardships  of,  301.
 
 Lactantius,  quoted,  266  7t.
 
-Land,  enclosures  of,  in  More's  time, XXXV  ;  legislation  for,  108.
+Land,  enclosures  of,  in  More's  time,
+XXXV  ;  legislation  for,  108.
 
 Lascaris,  215.
 
@@ -16075,18 +16366,29 @@ Moors,  expulsion  of  the,  from  Spain,
 
 XX.
 
-More,  John  (judge),  xvii  ;  fined  by Henry  VII,  xxii.
+More,  John  (judge),  xvii  ;  fined  by
+Henry  VII,  xxii.
 
-More,  Sir  Thomas,  early  life  of, xvii ;  statue  of,  xviii  /z.,  233  n.  ; in  Morton's  household,  xix  ;  at Oxford,  ib. ;  University  studies of,  ib, ;  at  New  Inn  and  Lincoln's Inn,  XX ;  lectures  on  St.  Augustine, ib.,  xlii ;  called  to  the  bar, xxi ;  inclined  to  the  priesthood, ib. ;  marries,  ib. ;  home  in  Bucklersbury,  ib. ;  called  to  parliament, xxii  ;  visits  the  Continent, ib.,  Ixviii  n. ;  translates  Lucian, xxii ;  inveighs  against  prevalent superstition,  xxiii ;  left  a  widower, xxiv  ;  second  marriage  of,  ib.  ;
-Under  Sheriff,  xxiv  n. ;  made  a Bencher  of  Lincoln's  Inn,  xxv ; translates  Richard  I  J  I,  ib.',  made a  Mercer,  xxv ;  resides  at  Crosby Place,  xxvi  ;  sent  on  an  embassy into  Flanders,  ib.,  xxix,  21  ;  tries to  allay  the  riot  of  15 17,  xxvii ; sworn  of  the  Privy  Council,  xxviii ; refutes  the  Oath  of  Supremacy, ib. ;  executed,  ib. ;  his  home  at Chelsea,  ib.  n. ;  his  house,  ib.  n. ; reluctant  to  enter  tKe  Court,  xxxi, 35«.;  epigrams  of,  quoted,  xxxii;?., xxxiv,  z^on.,  ()2n.,  96/2.,  i86?z.,  233 «.,319«.;  ironyof,  xli;  letter  of,  to Peter  Giles,  i  ;  his  many  occupations, 3  ;  Latinity  of,  17  n.',  habit of  wearing  his  gown  awry,  25  «,  ;
+More,  Sir  Thomas,  early  life  of, xvii ;  statue  of,  xviii  /z.,  233  n.  ; in  Morton's  household,  xix  ;  at
+Oxford,  ib. ;  University  studies of,  ib, ;  at  New  Inn  and  Lincoln's
+Inn,  XX ;  lectures  on  St.  Augustine, ib.,  xlii ;  called  to  the  bar, xxi ;  inclined  to  the  priesthood, ib. ;  marries,  ib. ;  home  in  Bucklersbury,  ib. ;  called  to  parliament, xxii  ;  visits  the  Continent, ib.,  Ixviii  n. ;  translates  Lucian, xxii ;  inveighs  against  prevalent superstition,  xxiii ;  left  a  widower, xxiv  ;  second  marriage  of,  ib.  ;
+Under  Sheriff,  xxiv  n. ;  made  a
+Bencher  of  Lincoln's  Inn,  xxv ;
+translates  Richard  I  J  I,  ib.',  made a  Mercer,  xxv ;  resides  at  Crosby
+Place,  xxvi  ;  sent  on  an  embassy into  Flanders,  ib.,  xxix,  21  ;  tries to  allay  the  riot  of  15 17,  xxvii ; sworn  of  the  Privy  Council,  xxviii ; refutes  the  Oath  of  Supremacy, ib. ;  executed,  ib. ;  his  home  at
+Chelsea,  ib.  n. ;  his  house,  ib.  n. ;
+reluctant  to  enter  tKe  Court,  xxxi, 35«.;  epigrams  of,  quoted,  xxxii;?., xxxiv,  z^on.,  ()2n.,  96/2.,  i86?z.,  233 «.,319«.;  ironyof,  xli;  letter  of,  to
+Peter  Giles,  i  ;  his  many  occupations, 3  ;  Latinity  of,  17  n.',  habit of  wearing  his  gown  awry,  25  «,  ;
 
 extemporizing  parts  for  himself, 99  ?i.  ;  an  eqties  aiirahis,  1 76  71.  ; fond  of  astronomy,  but  a  despiser of  astrology,  186  ;  early  verses  of, 199  /2. ;  his  office  as  a  narrator, 211;  his  fondness  for  Greek,  212; his  pet  monkey,  215  ;  his  fool, 231  ;  his  views  of  religious  toleration, 271  71.,  272  71. ;  charge  of cruelty  against,  273  71.  ;  Busleyden's  praise  of,  314.
 
-Moricae  (More's  daughters),  liv, Ixiv.
+Moricae  (More's  daughters),  liv,
+Ixiv.
 
 Morris,  William,  Ixiii,  Ixxv,  ill  71.
 
-Morton,  Cardinal,  has  More  in  his household,  xix  ;  sends  him  to Oxford,  ib. ;  Lord  Campbell's opinion  of,  ib.  7i.  ;  Lord  Chancellor, 41  ;  More's  character  of, ib.  ;  account  of  41  71.;  habit  of, 59  71. ;  tries  to  calm  angry  disputants, 'jd.
+Morton,  Cardinal,  has  More  in  his household,  xix  ;  sends  him  to
+Oxford,  ib. ;  Lord  Campbell's opinion  of,  ib.  7i.  ;  Lord  Chancellor, 41  ;  More's  character  of, ib.  ;  account  of  41  71.;  habit  of, 59  71. ;  tries  to  calm  angry  disputants, 'jd.
 
 Mountjoy,  Lord,  264  71.
 
@@ -16135,7 +16437,8 @@ O.
 
 Old  age,  provision  for,  302.
 Owen,  Robert,  Ixiii.
-Oxen,  preferred  to  horses  for  ploughing, 123.
+Oxen,  preferred  to  horses  for  plough-
+ing, 123.
 
 P.
 
@@ -16145,7 +16448,8 @@ Painting,  of  the  face,  232.
 
 Paley,  quoted,  225  n.
 
-Paludanus,Ioannes(Van  derBroek), Ixvi  71.,  Ixx  n.
+Paludanus,Ioannes(Van  derBroek),
+Ixvi  71.,  Ixx  n.
 
 Parliament,  the  Utopian,  137,  169-
 70.
@@ -16168,7 +16472,8 @@ Philosophy,  treasures  of,  in  Greek, not  Latin,  27 ;  speculative,  97 ; po
 
 Phylarch,  what,  xliv,  121,  124,  135.
 
-Physicians,  foundation  of  the College  of,  \6on,
+Physicians,  foundation  of  the
+College  of,  \6on,
 
 Pico,  Giovanni  (Count),  More's translation  from,  xxiv.
 
@@ -16190,7 +16495,8 @@ in  what  consisting,  194;  counterfeit, 195 ;  bodily,  203, 209;  mental,
 
 Plutarch,  216.
 
-Pole,  afterwards  Cardinal,  xxxv, xxxvi ;  made  the  exponent  of Starkey's  views  on  relieving  the poor,  43  71.,  on  punishment  of crime,  64  n.
+Pole,  afterwards  Cardinal,  xxxv, xxxvi ;  made  the  exponent  of
+Starkey's  views  on  relieving  the poor,  43  71.,  on  punishment  of crime,  64  n.
 
 Polylerites,  the,  1,  65.
 
@@ -16206,7 +16512,8 @@ Precious  metals,  value  attached  to, in  Utopia,  175  ;  precious  stones, 1
 
 Prelates,  martial,  288  7i.
 
-Prescott,  W.  H.,  Fef'di7ia7id  a7id Isabella,  quoted,  81  71.,  and  often.
+Prescott,  W.  H.,  Fef'di7ia7id  a7id
+Isabella,  quoted,  81  71.,  and  often.
 
 Pride,  More's  detestation  of,  306.
 
@@ -16221,7 +16528,8 @@ Proctors,  234.
 
 Property,  private,  104,  106.
 
-Punishment,  object  of,  69 ;  experiments in,  71-2  ;  for  theft,  severity of,  43  ;  capital,  when  inflicted  in Utopia,  230.
+Punishment,  object  of,  69 ;  experiments in,  71-2  ;  for  theft,  severity of,  43  ;  capital,  when  inflicted  in
+Utopia,  230.
 
 R.
 
@@ -16245,7 +16553,8 @@ Republic,  the,  of  Plato,  compared with  the  Utopia,  li  ;  analysis  of, h
 
 Retainers,  number  of,  46,  146.
 
-Rhenanus,  Beatus,  Ixvi  n.,  Ixix  ?/., Ixxvii  7t.
+Rhenanus,  Beatus,  Ixvi  n.,  Ixix  ?/.,
+Ixxvii  7t.
 
 Riches  and  poverty,  Latimer  on, 107  n.
 
@@ -16435,10 +16744,13 @@ Peter  Giles's  infant  child,  ib.
 
 U.
 
-Utopia,  island  of,  where  situated, xl,  Ixxxix,  7  ;  name  of,  not  grammatically formed,  xl  7t. ;  how varied,  xl ;  originally  a  peninsula, xliii ;  states  of,  xliv,  1 19  ;  government of,  not  a  monarchy,  xlv  ;z., 136  ;  religions  in,  liii ;  woodcut of,  Ixv  (facsimile  facing  p.  115) ; description  of,  115;  alphabet  of, Ixv  (facsimile  facing  p.  xciv) ; verses  on,  xciii,  xciv  ;  missions  to, 8;  shipwreck  on  coast  of,  112; anciently  called  Abraxa,  118; antiquity  of,  132;  language  of, 135,  148,  184,  214;  climate  and soil  of,  211.
+Utopia,  island  of,  where  situated, xl,  Ixxxix,  7  ;  name  of,  not  grammatically formed,  xl  7t. ;  how varied,  xl ;  originally  a  peninsula, xliii ;  states  of,  xliv,  1 19  ;  government of,  not  a  monarchy,  xlv  ;z., 136  ;  religions  in,  liii ;  woodcut of,  Ixv  (facsimile  facing  p.  115) ; description  of,  115;  alphabet  of,
+Ixv  (facsimile  facing  p.  xciv) ;
+verses  on,  xciii,  xciv  ;  missions  to, 8;  shipwreck  on  coast  of,  112; anciently  called  Abraxa,  118; antiquity  of,  132;  language  of, 135,  148,  184,  214;  climate  and soil  of,  211.
 
 UTOPIA,  the,  Second  Book  of, composed  first, xxvii,  xli,xhii;  suggested by  Vespucci's  discoveries, xl ;  First  Book,  when  written,  xliii ; artistic  touches  in,  ib. ;  suggestions borrowed  from  Plutarch, xlv,  167  71. ;  interest  of,  Ixiii ; early  editions  of,  Ixiv-lxxi ;  English translations  of,  Ixxiii-lxxvi ;
-French  translation  of,  27  7i. ;  titlepage  of  edition  of  15 18  (facsimile facing  p.  Ixxvi)  ;  contributions  of Peter  Giles  to,  xcviii ;  expurgated edition  of,  73  ti.
+French  translation  of,  27  7i. ;  titlepage  of  edition  of  15 18  (facsimile facing  p.  Ixxvi)  ;  contributions  of
+Peter  Giles  to,  xcviii ;  expurgated edition  of,  73  ti.
 
 Utopians,  less  pleasant  traits  in their  character,  xlvii,  117  (comp. 248-251);  dress  of  the,  140,  150;
 
@@ -16457,7 +16769,8 @@ Valla,  Laurentius,  Ixxxi  n.
 
 Vander  Haeghen,  M.,  xxii  n.
 
-Varnhagen,  M.  F.  A.  de,  account  of Vespucci,  xxxix  71.
+Varnhagen,  M.  F.  A.  de,  account  of
+Vespucci,  xxxix  71.
 
 Vasco  de  Gama,  29  n.
 
@@ -16491,7 +16804,8 @@ Warner,  Dr.  F.,  Ixxvi.
 
 Watney,  John,  xxv  7t.,  126  7i.
 
-Wedlock.  See  Marriages  and Matrimony.
+Wedlock.  See  Marriages  and
+Matrimony.
 
 Wesley,  John,  276  7t.
 
@@ -16505,7 +16819,8 @@ Windows,  glazing  of,  133.
 Wives,  community  of,  225  7t. ;
 chastised  by  their  husbands,  230.
 
-Wolsey,  tries  to  draw  More  into  the King's  service,  35  7t.
+Wolsey,  tries  to  draw  More  into  the
+King's  service,  35  7t.
 
 Women,  education  of,  liii  ;  admitted in  Utopia  to  the  priesthood, 285  ;  to  the  army,  257  ; naturally  devout,  285  7t.
 

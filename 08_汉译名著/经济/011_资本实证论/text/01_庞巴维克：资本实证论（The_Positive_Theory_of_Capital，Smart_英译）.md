@@ -49,7 +49,8 @@ G.  E.  STECHERT  A CO.
 
 NFAV-YOHK
 
-Digitized  by  the  Internet  Archive in  2017  with  funding  from Duke  University  Libraries
+Digitized  by  the  Internet  Archive in  2017  with  funding  from
+Duke  University  Libraries
 
 https://archive.org/details/positivetheoryof01bohm
 
@@ -294,7 +295,8 @@ AUTHOE’S  PREFACE
 
 It  has  taken  me  longer  than  I expected  to  foUow  up  the publication  of  my  Geschichte  und  Kritik  der  Kapitalzins-Theorieen by  the  present  work.  The  heavy  part  of  The  Positive  Theory  \ of  Capital  hes  in  the  theory  of  Interest.  In  the  other  portions ! of  the  subject  I was  able,  at  least  on  the  whole,  to  follow  in the  footsteps  of  previous  theorists,  but  for  the  phenomena  of interest  I had  to  put  forward  an  explanation  which  breaks entirely  new  ground.
 
-I make  this  latter  statement  with  some  confidence.  It  is ' quite  true  that  mv  explanation  of  interest  rests  on  certain important  idens  previously  put  forward  by  Jevons.  But Jevons  did  not  give  them  that  special  application  which  might have  made  them  serviceable  towards  the  explanation  of  interest — if  they  had  been  taken  in  connection  with  certain  other lines  of  thought  not  then  familiar  to  Jevons.  Thus  it  is  that, in  his  interest  theory,  Jevons  remained  under  the  spell  of  the old  classical  opinions-,  notwithstanding  these  new  lights  which came  to  him  from  another  quarter  and  were  applied  to  other ends.  And,  moreover,  as  the  ideas  common  to  both  of  us  were not  borrowed  by  me  from  Jevons.  but  discovered  in  entire independence — indeed  long  before  I became  acquainted  with Jevons’s  writings — I feel  bound  to  take  on  myself,  for  good  or ill  as  events  may  prove,  the  entire  and  imdivided  responsibility for  the  interest  theory  now  put  forward.
+I make  this  latter  statement  with  some  confidence.  It  is ' quite  true  that  mv  explanation  of  interest  rests  on  certain important  idens  previously  put  forward  by  Jevons.  But
+Jevons  did  not  give  them  that  special  application  which  might have  made  them  serviceable  towards  the  explanation  of  interest — if  they  had  been  taken  in  connection  with  certain  other lines  of  thought  not  then  familiar  to  Jevons.  Thus  it  is  that, in  his  interest  theory,  Jevons  remained  under  the  spell  of  the old  classical  opinions-,  notwithstanding  these  new  lights  which came  to  him  from  another  quarter  and  were  applied  to  other ends.  And,  moreover,  as  the  ideas  common  to  both  of  us  were not  borrowed  by  me  from  Jevons.  but  discovered  in  entire independence — indeed  long  before  I became  acquainted  with Jevons’s  writings — I feel  bound  to  take  on  myself,  for  good  or ill  as  events  may  prove,  the  entire  and  imdivided  responsibility for  the  interest  theory  now  put  forward.
 
 As  regards  the  way  in  which  I have  treated  the  subject, I may  be  allowed  to  make  two  remarks.
 
@@ -619,7 +621,8 @@ pp.  403—412
 Chapter  V.  The  Market  for  Capital  in  its  Full  Development  {continued). To  look  now  at  the  struggle  between  immediate  consumption and  accumulation.  In  good  economical  management  present  and  future will  be  alike  considered,  and  provision  made  that  the  present  consumption shall  not  reduce  the  level  of  future  enjoyment.  Thus  parent  wealth  should be  saved,  and  even  some  portion  of  income.  The  two  great  deviations from  economic  conduct  are  due  (1)  to  the  perspective  undervaluation  of the  futme  and  (2)  to  the  neglect  of  exact  calculation  of  the  future’s  claims.
 Differences  between  our  theory  and  that  of  the  Wage  Fund.  Finally,  the actual  market  for  capital  is  not  one  gi'eat  undivided  market,  hut  a great number  of  part  markets  all  communicating  and  arbitrating  each  other’s prices.  Conclusion  .......  pp.  413 — 424
 
-Appendix  to  page  327 Index  of  Authors  mentioned  .
+Appendix  to  page  327
+Index  of  Authors  mentioned  .
 
 . pp.  425-:-426 . pp.  427 — 428
 
@@ -860,7 +863,8 @@ This  is  the  most  direct  way ; satisfaction  follows  hnmediately on  exerti
 Second,  he  may  take  a log  of  wood,  hollow  it  out  into  a kind of  pail,  and  pprry  hi.^  da,v’R  .'^upplv  from  the  spring  to  his cottage.  The  advantage  is  obvious,  but  it  necessitates  a roundabout  way  of  considerable  length.  The  man  must  spend, perhaps,  a day  in  cutting  out  the  pail ; before  doing  so  he must  have  felled  a tree  in  the  forest ; to  do  this,  again,  he must  have  made  an  axe,  and  so  on.  But  there  is  still  a third ' way ; instead  of  felling  one  tree  he  fells  a number  of  ti’ees,  sphts and  hollows  them,  lays  them  end  for  end,  and  so  constructs a runnel  or  rhone  which  brings  a full  head  of  water  to  his cottage.  Here,  obviously,  between  the  expenditure  of  the labour  and  the  obtaining  of  the  water  we  have  a very  roundabout way,  but,  then,  the  result  is  ever  so  much  greater.  Our peasant  needs  no  longer  take  his  weary  way  from  house  to  well with  the  heavy  pail  on  his  shoulder,  and  yet  he  has  a constant and  full  supply  of  the  freshest  water  at  his  very  door.
 
 Another  example.  I reqtrire  stone  for  building  a house.
-There  is  a rich  vein  of  excellent  sandstone  in  a neighbouring hill.  How  is  it  to  be  got  out  ? First,  I may  work  the  lon.qp. ^stones  back  and  forward  with  my  bare  fingers,  and  break  off what  can  be  broken  off.  This  is  the  most  direct,  but  also the  least  productive  way.  Second.  Lmgay-Aake  a piece  of ' irorr  ma.ke  a hammer  and  chisel  out  of.  it,  and  use  them  on the  hard  stone — a roundabout  way,  which,  of  course,  leads  to
+There  is  a rich  vein  of  excellent  sandstone  in  a neighbouring hill.  How  is  it  to  be  got  out  ? First,  I may  work  the  lon.qp. ^stones  back  and  forward  with  my  bare  fingers,  and  break  off what  can  be  broken  off.  This  is  the  most  direct,  but  also the  least  productive  way.  Second.  Lmgay-Aake  a piece  of
+' irorr  ma.ke  a hammer  and  chisel  out  of.  it,  and  use  them  on the  hard  stone — a roundabout  way,  which,  of  course,  leads  to
 
 CHAP.  II
 
@@ -995,8 +999,10 @@ ditfereiices  there  are  between  goods  and  goods.  It  was  no
 * less  a man  than  Adam  Smith  who  changed  and  rectified
 /lurgot’s  definition.  The  “ saved  ” stocks,  he  said,  must  be. / distinguished  as  containing  two  parts.^  One  portion  is { destined  for  immediate  consumption,  and  gives  off  no  kind  of income ; the  other  portion  is  destined  to  hriiig  in  a.n  in  come  to its  owner,  and  this  part  alone  rightly  bears  the  name  of Capital.
 
-With  this  distinction,  however,  Adam  Smith  connected another  consideration,  which  was  destined  to  have  very  serious consequences  on  the  development  of  the  conception.  He I remarked  that  his  use  of  the  term  was  applicable.  -as__well ‘ to  the  case  of  individuals  as  to  that  of  a whole  community^;
-I only,  with  this  shifting  of  the  standpoint,  the  group  of  things embraced  by  the  conception  was  also  somewhat  changed, Tndi\dduals,  that  is  to  say,  can  make  a gain,  not  only  by  the production  of  goods,  but  also  by  lending  to  other  individuals for  a consideration  goods  which  are  destined  in  themselves  to
+With  this  distinction,  however,  Adam  Smith  connected another  consideration,  which  was  destined  to  have  very  serious consequences  on  the  development  of  the  conception.  He
+I remarked  that  his  use  of  the  term  was  applicable.  -as__well ‘ to  the  case  of  individuals  as  to  that  of  a whole  community^;
+I only,  with  this  shifting  of  the  standpoint,  the  group  of  things embraced  by  the  conception  was  also  somewhat  changed,
+Tndi\dduals,  that  is  to  say,  can  make  a gain,  not  only  by  the production  of  goods,  but  also  by  lending  to  other  individuals for  a consideration  goods  which  are  destined  in  themselves  to
 
 immediate  consumption,  such  as  houses,  masquerade  dresses, furniture,  etc.  But  the  community,  as  a whole,  cannot  enrich itself  otherwise  than  bv  the  production  of  new  goods.  Bor
 
@@ -1214,7 +1220,8 @@ In  view  of  these  rules  I would  suggest  the  following  as the  most  adeq
 
 Capital  in  general  we  shall  call  a group  of  Products  which
 
-serve  as  means  to  the  Acquisition  of  Goods.  Under  this general  conception  we  shall  put  that  of  Social  Capital  as narrower  conception.  Social  Capital  we  shall  caU  a group  of products,  which  serve  as  means  to  the  socio- economical Acquisition  of  Goods ; or,  as  this  acquisition  is  only  possible through  production,  we  shall  call  it  a group  of  products destined  to  serve  towards  further  -production ; or,  briefly,  a group  of  Intermediate  Products.  Synonymous  with  the  wider of  the  two  conceptions,  the  term  Acquisitive  Capital  may  be very  suitably  used,  or,  less  suitably  but  more  in  accordance with  usage,  the  term  Private  Capital.  Social  Capital  again, the  narrower  of  the  two  conceptions,  may  be  well  and  concisely called  Productive  Capital.  The  following  are  my  reasons  for this  classiflcation.
+serve  as  means  to  the  Acquisition  of  Goods.  Under  this general  conception  we  shall  put  that  of  Social  Capital  as narrower  conception.  Social  Capital  we  shall  caU  a group  of products,  which  serve  as  means  to  the  socio- economical
+Acquisition  of  Goods ; or,  as  this  acquisition  is  only  possible through  production,  we  shall  call  it  a group  of  products destined  to  serve  towards  further  -production ; or,  briefly,  a group  of  Intermediate  Products.  Synonymous  with  the  wider of  the  two  conceptions,  the  term  Acquisitive  Capital  may  be very  suitably  used,  or,  less  suitably  but  more  in  accordance with  usage,  the  term  Private  Capital.  Social  Capital  again, the  narrower  of  the  two  conceptions,  may  be  well  and  concisely called  Productive  Capital.  The  following  are  my  reasons  for this  classiflcation.
 
 Capital  in  its  wider  sense,  and  capital  in  its  nai  rower
 
@@ -1370,7 +1377,8 @@ That  point  of  time  may  not  be  far  away ; it  may,  perhaps,  be the  nex
 
 but  Wealth.;  and  his  conception  of  capital  coincides  with  the ordinary  conception  of  wealth.
 
-If  Knies  had  actually  contemplated  this,  it  would  not  be difficult  to  pronounce  upon  his  conception  of  capital  We should  have  to  accuse  him  of  waste  of  terminology.  It  would evidently  be  a highly  inappropriate  duphcation  of  terms  to use  the  word  capital  as  a synonymous  expression  for  the familiar  conception  which  already  bears  the  name  of  wealth. while  other  weighty  conceptions — as,  for  instance,  certain groups  of  acquisitive  instruments — have  no  name.^  Ept Knies  had  no  thought  of  any  such  identification.  Indeed,  he repeatedly  and  emphatically  says  that  his  conception  embraces only  a part  of  the  total  possession  of  goods,  and  he  opposes  to it,  as  the  second  member  of  his  division,  those  goods  that  serve for  the  satisfaction  of  “current  present  want.”  This  classification obviously  assiimes  that  the  word  “ present  ” is  not  to  be  taken altogether  hteraUy.  For  if  by  the  “ present  ” were  to  be understood  strictly  that  point  of  time  which  divides  the  past from  the  future,  the  goods  which  entered  into  employment  in that  moment  of  time  would,  of  course,  represent  so  insignificant an  amount  that  it  would  not  be  worth  while  to  speak  of  them, to  say  nothing  of  basing  a scientific  classification  and  a new conception  on  their  short  lease  of  hfe.  If  the  second  member of  Knies’s  classification  is  to  be  anything  at  aU,  the  “ present  ” must  be  extended  from  a point  of  time  to  a period  of  time,
+If  Knies  had  actually  contemplated  this,  it  would  not  be difficult  to  pronounce  upon  his  conception  of  capital  We should  have  to  accuse  him  of  waste  of  terminology.  It  would evidently  be  a highly  inappropriate  duphcation  of  terms  to use  the  word  capital  as  a synonymous  expression  for  the familiar  conception  which  already  bears  the  name  of  wealth. while  other  weighty  conceptions — as,  for  instance,  certain groups  of  acquisitive  instruments — have  no  name.^  Ept
+Knies  had  no  thought  of  any  such  identification.  Indeed,  he repeatedly  and  emphatically  says  that  his  conception  embraces only  a part  of  the  total  possession  of  goods,  and  he  opposes  to it,  as  the  second  member  of  his  division,  those  goods  that  serve for  the  satisfaction  of  “current  present  want.”  This  classification obviously  assiimes  that  the  word  “ present  ” is  not  to  be  taken altogether  hteraUy.  For  if  by  the  “ present  ” were  to  be understood  strictly  that  point  of  time  which  divides  the  past from  the  future,  the  goods  which  entered  into  employment  in that  moment  of  time  would,  of  course,  represent  so  insignificant an  amount  that  it  would  not  be  worth  while  to  speak  of  them, to  say  nothing  of  basing  a scientific  classification  and  a new conception  on  their  short  lease  of  hfe.  If  the  second  member of  Knies’s  classification  is  to  be  anything  at  aU,  the  “ present  ” must  be  extended  from  a point  of  time  to  a period  of  time,
 
 and  this,  naturally,  can  only  be  done  at  the  expense  of  thq
 
@@ -1445,7 +1453,8 @@ INCLUSION  OF  LABOUR
 
 51
 
-rival  conception  is  very  important  and  has  no  other  name  but capital.  Even  were  the  question,  then,  in  other  respects  an entirely  open  one,  wp._  should,  on  the  ground  of  economy  of terms,  decide  against  the  use  of  the  word  capital  for  the  totality of  acquisitive  instruments.  But  it  is  not  an  open  question ; it is  already  prejudiced  by  universal  usage.  In  political  economy and  in  practical  life  generally  we  have  long  been  accustomed to  treat  of  certain  great  social  problems  as  problems  of  capital, and  in  doing  so  we  have  had  in  our  minds,  not  a conception which  embraced  labour,  but  a conception  that  opposed  capital to  kbmir.  Capital  and  Labour,  Capitalism  and  Socialism, Interest  on  capital  and  Wages  of  labour,  are  certainly  not harmless  synonyms ; they  express  the  strongest  conceivable social  and  economical  contrasts.
+rival  conception  is  very  important  and  has  no  other  name  but capital.  Even  were  the  question,  then,  in  other  respects  an entirely  open  one,  wp._  should,  on  the  ground  of  economy  of terms,  decide  against  the  use  of  the  word  capital  for  the  totality of  acquisitive  instruments.  But  it  is  not  an  open  question ; it is  already  prejudiced  by  universal  usage.  In  political  economy and  in  practical  life  generally  we  have  long  been  accustomed to  treat  of  certain  great  social  problems  as  problems  of  capital, and  in  doing  so  we  have  had  in  our  minds,  not  a conception which  embraced  labour,  but  a conception  that  opposed  capital to  kbmir.  Capital  and  Labour,  Capitalism  and  Socialism,
+Interest  on  capital  and  Wages  of  labour,  are  certainly  not harmless  synonyms ; they  express  the  strongest  conceivable social  and  economical  contrasts.
 
 ISTow  what  would  be  the  consequence  if  people  began  all  at
 
@@ -2103,7 +2112,8 @@ Where  I have  spoken  above  of  extension  or  prolongation of  the  roundabou
 
 ;^The  length  or  the  shortness  of  the  process,  its  extension  or  its. curtailment,  is  not  to  be  measured  by  the  absolute  duration  of
 
-tJip.  period  that  lies  between  the  expenditure  of  the  first  atom of  labour  and  the  last — otherwise  the  cracking  of  nuts  with  a liammer  which  might  chance  to  be  made  of  iron  brought  from a mine  opened  by  the  Eomans  would  perhaps  be  the  most “ capitalistic  ” kind  of  production.  Nor  is  it  to  be  measured
+tJip.  period  that  lies  between  the  expenditure  of  the  first  atom of  labour  and  the  last — otherwise  the  cracking  of  nuts  with  a liammer  which  might  chance  to  be  made  of  iron  brought  from a mine  opened  by  the  Eomans  would  perhaps  be  the  most
+“ capitalistic  ” kind  of  production.  Nor  is  it  to  be  measured
 
 the  number  of  independent  intermediate  members  which the  production  process  embraces — otherwise  when,  by  means of  the  three  intermediate  products,  twig,  hme,  and  bird-lime, a boy  catches  birds  on  the  same  day  as  he  commences  making these  three  forms  of  capital,  his  bird-catching  would  be  more capitalistic  than  the  far-back  labour  of  the  miner  who  devotes years  to  the  sinking  of  a shaft.  KBut  it  is  to  be  measured  bv the  average  period  which  lies  between  the  successive  expenditure in  labour  and  uses  of  land  and  the  obtaining  of  the  final good.  It  is  only  in  methods'  of  production  where  the  expenditure in  original  powers  is  distributed  equally  over  the  whole production  period  that  the  absolute  length  of  the  process affords  at  the  same  time  the  proper  measure  for  the  degree  of capitalism.^
 
@@ -2278,7 +2288,8 @@ Ts  i>,  .<;nffip.ipnt  l.bpTi  for  tbp.  nriOTnatinn  nf  Piipital  that  it b
 
 and  this  can  only  be  done- as  we  shall  see,  through  saving_
 
-The  amoimt  of  original  productive  powers  which  our Crusoe  has  daily  at  his  command  is  equivalent  — leaving natural  gifts  out  of  account — to  one  day’s  labour,  which  we shall  assume  to  be  ten  hours  of  labour.  Suppose,  now,  that the  berries  within  reach  of  his  hut  are  so  scarce  that  a full day’.c!  Iflbnnr  nf  tp.n'hours  is  necessary  to  provide  as.jmuGb-food as  wEL  just  support  him  in  bare  life,  obviously  no  formation  of
+The  amoimt  of  original  productive  powers  which  our
+Crusoe  has  daily  at  his  command  is  equivalent  — leaving natural  gifts  out  of  account — to  one  day’s  labour,  which  we shall  assume  to  be  ten  hours  of  labour.  Suppose,  now,  that the  berries  within  reach  of  his  hut  are  so  scarce  that  a full day’.c!  Iflbnnr  nf  tp.n'hours  is  necessary  to  provide  as.jmuGb-food as  wEL  just  support  him  in  bare  life,  obviously  no  formation  of
 
 capital  is  possible.  There  is  no  use  advising  him  to  produce a bow  and  arrows.  Producing  requires  time  and  strength, and  all  the  time  and  strength  our  Crusoe  has  is  fully  claimed
 
@@ -2760,7 +2771,8 @@ ilAAAUlAAi)  .
 
 X
 
-CkVJlJ^ Ccrwr,
+CkVJlJ^
+Ccrwr,
 
 through  the  impulse  of  prices,  compels  the  undertakers  to  dispose of  the  productive  powers  differently ; fewer  powers  are put,  each  year,  at  the  service  of  the  present,  and  thereby is  increased  the  amount  of  those  productive  powers  whose produce  will  be  found  in  suspense  as  intermediate  products ; in other  words,  the  economical  capital  will  be  increased  with  a view  to  an  increased  consumption  in  the  future.
 
@@ -3190,7 +3202,8 @@ THE  AMOUNT  OF  VALUE
 
 BOOK  III
 
-class,  It  is  very  much  the  same  as  if  a geographer  were  one time  to  arrange  the  Alps,  Pyrenees,  and  Harz  by  their  height as  mountain  ranges,  and  another  time  were  to  arrange  their single  summits.  As  ranges  the  Alps  would,  of  course,  come before  the  Pyrenees,  and  the  Pyrenees  before  the  Harz.  But, in  comparing  individual  heights,  a great  many  of  the  Alpine summits  would  take  rank  below  individual  peaks  of  the Pyrenees,  some  even  below  hills  in  the  insignificant  Harz.
+class,  It  is  very  much  the  same  as  if  a geographer  were  one time  to  arrange  the  Alps,  Pyrenees,  and  Harz  by  their  height as  mountain  ranges,  and  another  time  were  to  arrange  their single  summits.  As  ranges  the  Alps  would,  of  course,  come before  the  Pyrenees,  and  the  Pyrenees  before  the  Harz.  But, in  comparing  individual  heights,  a great  many  of  the  Alpine summits  would  take  rank  below  individual  peaks  of  the
+Pyrenees,  some  even  below  hills  in  the  insignificant  Harz.
 
 And  now  the  question  is.  When  goods  have  to  be  valued. by  wbip.b  seale  shn11  wc  measure  the  importance  of  the  wants . they  siihserve — the  scale  of  kinds  or  the  scale  of  concrete
 
@@ -3884,7 +3897,8 @@ course  this  identity  is  not  absolute,  but  approximate ; ^,c-/j(/t5^we  ca
 partly  irregular,  partly  normal.
 fact  that  production  costs  time^
 
-identity  are  of  J.w.q  kinds Both  kinds  arise  from
+identity  are  of  J.w.q  kinds
+Both  kinds  arise  from
 
 the
 
@@ -5016,7 +5030,8 @@ DIFFERENCES  IN_WANT  AND  PRQYISIQN  FOR  WANT
 The  first  great  cause  of  diffftrftncfi  in  vain  ft  between  present and  future  goods  consists  in  the  different  circumstances  of want  and  provision  {Bednrf  v.vd  fiprkvm.^)  in  present  and future.  Present  goods,  as  we  knovr,  receive  their  value  from^ the  circumstances  of  want  and  provision  in  the  present : future goods  from  the  same  circumstances  in  those  future  periods  of time  when  they  will  come  into  our  disposal.  If  a person  is badly  in  want  of  certain  goods,  or  of  goods  in  general,  while he  has  reason  to  hope  that,  at  a future  period,  he  will  be better  off,  he  will  always  value  a given  quantity  of  immediately available  goods  at  a higher  figure  than  the  same  quantity  of future  goods  In  economic  life  this  occui’s  very  frequently, and  may  be  considered  as  typical  in  the  two  following  cases.
 Fir.g.t.  in  all  pagpg  nf  immediate  distress  and  nep.e.s.qity.  A
 
-peasant  who  has  had  a bad  harvest,  or  sustained  loss  by  fire, an  artisan  who  has  had  heavy  expenses  through  illness  or death  in  his  family,  a labourer  who  is  starving;  all  these agree  in  valuing  the  present  shilling,  which  lifts  them  out  of direst  need,  ever  so  much  more  than  the  future  shilling, — the  proof  being,  the  usuripjas  conditions  to  which  such  people often  submit  in  order  to  raise  money  at  the  moment.^ Seoond,  in  the  case  of  persons  who  hnve  reason  to  look
+peasant  who  has  had  a bad  harvest,  or  sustained  loss  by  fire, an  artisan  who  has  had  heavy  expenses  through  illness  or death  in  his  family,  a labourer  who  is  starving;  all  these agree  in  valuing  the  present  shilling,  which  lifts  them  out  of direst  need,  ever  so  much  more  than  the  future  shilling, — the  proof  being,  the  usuripjas  conditions  to  which  such  people often  submit  in  order  to  raise  money  at  the  moment.^
+Seoond,  in  the  case  of  persons  who  hnve  reason  to  look
 
 forward  to  economical  circumstances  of  increasing  comfort.
 
@@ -5389,13 +5404,17 @@ unit  of  product — ^taking  into  account  his  special  circumstances of  pr
 
 A MONTH’S  LABOUR  AVAILABLE  IN  1888  YIELDS
 
-For  the  Economic Period.
+For  the  Economic
+Period.
 
-Units  of Product.
+Units  of
+Product.
 
-True  Marginal Utility  of  Unit.
+True  Marginal
+Utility  of  Unit.
 
-Marginal Utility  reduced in  Perspective.
+Marginal
+Utility  reduced in  Perspective.
 
 Amount  of
 Value  of  Entire
@@ -5489,11 +5508,13 @@ INVESTED  IN  VARIOUS  PERIODS
 
 A MONTH’S  LABOUR  AVAILABLE  IN  18S9  YIELDS
 
-For  Economic PerioA
+For  Economic
+PerioA
 
 Units.
 
-True  Marginal Utility.
+True  Marginal
+Utility.
 
 Reduced  Marginal Utility.
 
@@ -5579,11 +5600,13 @@ A MONTH’S  LABOUR  AVAILABLE  IN  1890
 
 YIELDS
 
-For  Economic Period.
+For  Economic
+Period.
 
 Units.
 
-True  Marginal Utility.
+True  Marginal
+Utility.
 
 Reduced  Marginal Utility.
 
@@ -5665,11 +5688,13 @@ Value.
 
 A MONTH’S  LABOUR  AVAILABLE  IN  1891  YIELDS
 
-For  Economic Period.
+For  Economic
+Period.
 
 Units.
 
-True  Marginal Utility.
+True  Marginal
+Utility.
 
 Reduced  Marginal Utilit)'.
 
@@ -6224,7 +6249,8 @@ In  my  former  book,  Ca^pital  and  Interest,  I subjected  this singular  the
 
 I would  gladly  refrain  from  any  further  commentary here,  were  it  not  that,  quite  recently,  we  have  had  a new literary  pronouncement  in  favour  of  the  Use  theory  which  I opposed,  and  directed  against  the  Exchange  theory  which  I advocated ; and  were  it  not  that  this  revived  pronouncertient emanates  from  no  less  authority  than  Karl  Knies.
 
-In  1885  Knies  published  a second  edition  of  his  book Das  Geld.  In  it  he  replies  to  the  criticism  I made  on some  passages  of  his  first  edition,  and,  at  the  same  time, expressly  Tepee.ts  certain  positive  objections  he  had  made  to the  conception  of  the  loan  as  an  Exchange.,  On  both  counts I feel  bound  to  anSwer.
+In  1885  Knies  published  a second  edition  of  his  book
+Das  Geld.  In  it  he  replies  to  the  criticism  I made  on some  passages  of  his  first  edition,  and,  at  the  same  time, expressly  Tepee.ts  certain  positive  objections  he  had  made  to the  conception  of  the  loan  as  an  Exchange.,  On  both  counts I feel  bound  to  anSwer.
 
 It  is  unfortunate  that  Knies’s  reply  touches  only  one  of the  many  points  on  which  I attacked  his  Use  theory.  I had,
 
@@ -6292,7 +6318,8 @@ But  for  the  lasting  indirect  use  of  the  corn — the  use  which consist
 enjoyment  as  the  ground  of  a special  equivalent ; if  the subsequent  enjoyment  is  obviously  included  in  the  purchase prihe  of  the  good  transferred  into  the  buyer’s  possession  ; it  is inconceivable  that,  all  at  once,  in  the  case  of  the  loan  (where, too,  the  quarter  of  corn  passes  into  the  full  possession  of  the borrower,  and  justifies  him  in  drawing  all  the  uses  he  can from  it),  every  indirect  use  is  to  be  separately  paid  for.  And why,  again,  should  this  indirect  use  be  paid  for  only  during one,  five,  ten  years,  or  for  so  long  as  the  loan  runs  ? Is the  utility  of  sustained  life  not  enjoyed  so  long  as  life  lasts  ?
 Is  the  utility  of  preserved  labour  power  not  one  which  lasts so  long  as  we  can  work  ?
 
-In  Capital  and  Interest  I had  so  thoroughly  and,  in  my own  opinion  at  least,  so  clearly  laid  down  the  facts  about  the lasting  “ indirect  use.”  and  shown  the  impossibility  of  its  being the  ground  of  loan  interest,^  that  I really  did  not  expect  to see  the  thing  emerge  once  more  as  stay  and  support  of  the Use  theory.  Least  of  all  did  I expect  it  from  a writer  who knew  what  I had  said  on  the  subject,  and  that  without  a single word  of  explanation  being  vouchsafed  in  answer  to  the  objections I had  raised  meantime.  I cannot  but  express  my 1 P.  229,  and  pp.  235-239.
+In  Capital  and  Interest  I had  so  thoroughly  and,  in  my own  opinion  at  least,  so  clearly  laid  down  the  facts  about  the lasting  “ indirect  use.”  and  shown  the  impossibility  of  its  being the  ground  of  loan  interest,^  that  I really  did  not  expect  to see  the  thing  emerge  once  more  as  stay  and  support  of  the Use  theory.  Least  of  all  did  I expect  it  from  a writer  who knew  what  I had  said  on  the  subject,  and  that  without  a single word  of  explanation  being  vouchsafed  in  answer  to  the  objections I had  raised  meantime.  I cannot  but  express  my
+1 P.  229,  and  pp.  235-239.
 
 292
 
@@ -6418,7 +6445,8 @@ in  two  sums  of  goods,  which  are  entirely  similar  in  every other  respe
 
 CHAPTEE  II
 
-THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  PRINCIPLES OF  EXPLANATION
+THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  PRINCIPLES
+OF  EXPLANATION
 
 We  come  now  to  the  principal  form  assumed  by  the  interest
 
@@ -6658,7 +6686,8 @@ deduced  everything  from  the  general  proposition  that  pro-^ ductive  goods
 
 CHAPTEE  IV
 
-THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  LABOUR MARKET
+THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  LABOUR
+MARKET
 
 The  eyp-hanpf!  of  Mpjjns  nf  Prnrliip.tion  against  final  and  finished
 
@@ -6761,7 +6790,8 @@ To  get  to  the  root  of  the  matter  therefore,  before  considerj ing  isol
 
 CHAPTEE  V
 
-THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  GENERAL SUBSISTENCE  MARKET
+THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  GENERAL
+SUBSISTENCE  MARKET
 
 At  the  outset  we  must  enunciate  a proposition,  as  simple  as it  is  fundamental,  but  one  on  the  proper  understanding  of
 which  everything  depends : In  any  economical  p.nTr|prn,n{:t$rFFj>;’
@@ -6780,7 +6810,8 @@ If  we  look  at  the  uses  to  which  a country’s  accumulated wealth  is  d
 
 business  it  is,  directly  or  indirectly,  employed  in  giving
 
-advances  of  subsistence  to  labourers.  I say  directly  or /indirectly,  for  the  division  of  labour,  splitting  up,  as  it  does, the  one  united  work  of  production  into  a series  of  apparently independent  stages,  causes  an  important  distinction  in  form, although  it  does  not  affect  the  essence  of  the  matter.  If  the different  stages  of  one  and  the  same  production  process  were united  in  the  hand  of  one  and  the  same  undertaker,  he  would not  'buy  any  previous  product : all  previous  and  intermediate products  needed  would  be  made,  from  the  beginning,  by  the workers  in  his  employment.  Here,  therefore,  his  entire “ business  capital  ” would  evidently  be  directly  devoted  to advancing  subsistence  to  labourers.  As  it  is,  under  the division  of  labour,  he  gets  his  previous  products  made  by  other undertakers,  and  buys  them  from  these  other  undertakers.
+advances  of  subsistence  to  labourers.  I say  directly  or /indirectly,  for  the  division  of  labour,  splitting  up,  as  it  does, the  one  united  work  of  production  into  a series  of  apparently independent  stages,  causes  an  important  distinction  in  form, although  it  does  not  affect  the  essence  of  the  matter.  If  the different  stages  of  one  and  the  same  production  process  were united  in  the  hand  of  one  and  the  same  undertaker,  he  would not  'buy  any  previous  product : all  previous  and  intermediate products  needed  would  be  made,  from  the  beginning,  by  the workers  in  his  employment.  Here,  therefore,  his  entire
+“ business  capital  ” would  evidently  be  directly  devoted  to advancing  subsistence  to  labourers.  As  it  is,  under  the division  of  labour,  he  gets  his  previous  products  made  by  other undertakers,  and  buys  them  from  these  other  undertakers.
 This  amounts  to  saying  that,  by  this  purchase,  he  takes  upon himself  the  burden  of  the  advances  hitherto  borne  by  the  othe^-
 
 [y  undertakers,  and  thus  puts  them  again  in  a position  to  take upon  themselves  the  burden  of  advancing  subsistence  for the  following  period  of  production.  These  previous  and  intermediate products,  then,  thus  purchased,  he  gets  worked  up  by labourers  who  are  directly  in  his  pay.  In  this  way,  therefore, by  his  wage  payments  he  advances  subsistence  directly to  one  set  of  workers,  and  indirectly  by  his  “ outlays  ” to  a number  of  other  sets  (employed  in  the  preceding  stages).^
@@ -6917,7 +6948,8 @@ that,  for  half  what  we  have  called  the  “ stage  period  ” {i.e.  for
 
 production  are  monthly,  so  that  every  month  there  is  an  output of  finished  products,  the  stock  of  wealth  need  only  he such  as  will  last  years  -f  month.  To  put  it  in  general  terms yre  may  say : If  the  production  period  PTnhraooa  t.  stapp ' /periods  the  stock  of  wealth  must  always  he  sufficient  fnr_^l ^ ^tage  periods.  ~
 
-Obviously,  the  greater  x is,  the  smaller  is  the  difference between  this  exact  formula  and  the  rough  expression  of “ half  tire  production  period  ” ; while  x again  increases  with the  length  of  the  production  period  and  the  subdivision  of the  stages.  In  a two  years’  process  where  goods  are  turned out  once  a year,  the  production  period  embraces  two  stages  : the  value  of  the  exact  expression  is,  therefore,  years
+Obviously,  the  greater  x is,  the  smaller  is  the  difference between  this  exact  formula  and  the  rough  expression  of
+“ half  tire  production  period  ” ; while  x again  increases  with the  length  of  the  production  period  and  the  subdivision  of the  stages.  In  a two  years’  process  where  goods  are  turned out  once  a year,  the  production  period  embraces  two  stages  : the  value  of  the  exact  expression  is,  therefore,  years
 
 — that  is,  fully  50%  higher  than  the  rough  expression.  If, again,  the  process  takes  five  years,  and  the  goods  come  forward by  monthly  stages,  a:  = 60,  and  the  exact  expression  has  the value  -^=30^  months,  which  shows  very  little  difference
 from  “ half  the  production  period  ” of  .2|-  years.  And  if  the
@@ -6928,7 +6960,8 @@ All  the  same  the  above  formula  will  be  found  to  give  an  approximatel
 
 CHAPTEE  VI
 
-THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  GENERAL SUBSISTENCE  MARKET — {continued)
+THE  PROFIT  OF  CAPITALIST  UNDERTAKING.  THE  GENERAL
+SUBSISTENCE  MARKET — {continued)
 
 It  may  be  thought  that  in  the  disquisition  of  last  chapter we  have  wandered  entirely  from  our  subject,  the  subsistence market.  This,  however,  is  not  the  case.  We  are  here,  indeed, at  the  very  centre  of  the  question,  for  we  are  speaking  directly of  those  things  which  form  and  regulate  the  supply  anjd / demand  on  the  subsistence  market.  Who  are  the  people  ths^ require  to  get  subsistence  advanced- them  ? The  answer  is :
 Every  one  who  wishes  to  produce  in  capitalist  methods.^  How much  is  required  ?-^^^^^^AirSniount  proportioned  to  the  length  of the  production  process.  And  in  what  form  is  it  required  ? — Bv  instalments.  Again,  who  are  the  people  that  have  subsistence to  give  ? — All  owners  of  wealth  who  do  not  consume but  “ save  ” it.  How  much  can  they  give  ? — As  much  as  their stock  of  wealth  contains.  And  in  what  form  can  they  give — Similarly,  in  instalments — in  the  propoTt.ion  that  the unfinished  goods  contained  in  their  inventory  successively mature.  This  is  the  true  nature  of  what  occurs  in  our  market for  means  of  production  and  in  our  market  for  credit — over which,  I admit,  the  division  of  labour  and  the  use  of  money throw  a veil  very  difficult  to  penetrate.
@@ -6941,7 +6974,8 @@ Now  at  what  price  will  finished  present  goods  be  exchanged
 
 for  future  goods  on  thft  snhsist.p.nnft  ma  rl^  ? This  is  the question  in  which  our  whole  interest  peculiarly  centres.  To answer  it  we  must  describe,  with  more  care  than  hitherto, both  the  extent  and,  in  particular,  the  intensity  of  supply  and demand.  To-begin  with  Supply.^
 
-The  extent  of  the  supply  of  subsistence  we  have  already gone  into  with  sufficient  exactness.  It  is  represented  by  the toffil  stock  of  wealth  accumulated  in  a community,  exclusive / of  land,  and  after  deduction  of  those  amounts  which  are  con-L sumed  partly  by  owners  who  are  getting  poorer,  partly  by \ owners  producing  independently  and  spending  either  on I themselves  or  by  way  of  advances.
+The  extent  of  the  supply  of  subsistence  we  have  already gone  into  with  sufficient  exactness.  It  is  represented  by  the toffil  stock  of  wealth  accumulated  in  a community,  exclusive / of  land,  and  after  deduction  of  those  amounts  which  are  con-L sumed  partly  by  owners  who  are  getting  poorer,  partly  by \ owners  producing  independently  and  spending  either  on
+I themselves  or  by  way  of  advances.
 
 As  to  the  intensity  of  supply,  it  may  be  assumed  from what  was  said  on  p.  315  as  regards  modern  economic circumstances,  that,  to  the  capitahsts.  the  subjective  use  value of  present  goods  is  not  greater  than  that  of  future  goods.  In the  most  unfavourable  case,  then,  they  would  be  willing  to give  almost  20s.  present  money  for  20s.  obtainable  in  two years,  or,  what  is  the  same  thing,  for  one  week  of  labour  which would  bring  them  in  20s.  in  two  years.^
 
@@ -7063,7 +7097,8 @@ Speaking  generally,  the  importance  of  the  demonstration we  have  just  co
 oive  present  goods  the  superiority  in  value  over  future  goods.
 
 A few  chapters  back  I assented  to  one  feature  of  the  Socialist*^ interest  theory — that  which  explains  surplus  value  from  the  low price  at  which  productive  powers  are  purchased  I may  now add  wherein  the  theory  is  wrong.  It  is  wrong,  first,  in  explaining interest  by  the  cheap  purchase  of  lahour  only.  Interest is  got  as  much  by  the  cheap  purchase  of  uses  ot  land.
-Quantitatively,  of  course,  the  profit  from  buying  labour  bulks much  more  largely  in  importance.  The  profit  from  the “ cheap  ” purchase  of  intermediate  products  need  not  be mentioned  here ; it  is  explained  on  the  same  principles  as the  profit  from  the  purchase  of  the  original  productive  powers.
+Quantitatively,  of  course,  the  profit  from  buying  labour  bulks much  more  largely  in  importance.  The  profit  from  the
+“ cheap  ” purchase  of  intermediate  products  need  not  be mentioned  here ; it  is  explained  on  the  same  principles  as the  profit  from  the  purchase  of  the  original  productive  powers.
 
 Second-, as  I have  already  said  on  p.  301.  the  purchase  is  not so  cheap  as  it  seems  to  be.  because  the  object  of  purchase  is measured  in  (undervalued)  future  goods,  while  the  price  is measured  in  (full- valued)  present  goods.
 
@@ -7221,7 +7256,8 @@ The  “ Use  theory  ” appears,  at  first  sight  at  least,  better
 
 ^ If  the  year’s  service  can  be  obtained  only  at  the  year’s  end,  ths  figiirm  of the  valuation,  and  with  them  the  figures  of  the  interest,  will  be  altered,  hut  the principle  of  the  process,  and,  in  particular,  the  reduction  of  value  by  the  amount of  the  then  last  service,  remains  unchanged.  I shall  put  together  in  the  following tables  the  course  of  the  value  movement  for  one  such  case.  The  initial  value of  a good  which  will  last  six  years,  and  has  an  annual  utility,  obtainable  at  the end  of  the  year,  of  100,  is,  as  stated  above  (p.  343  in  note),  equal  to  95‘23  -f
 
-90-70  -f  86-38  + 82-27  -H  78-35  4-  74-62 Value  on  Value  on
+90-70  -f  86-38  + 82-27  -H  78-35  4-  74-62
+Value  on  Value  on
 
 Tear.  1st  Jan.  31st  Deo.
 
@@ -7231,7 +7267,8 @@ Gross
 
 Int.
 
-Wear  and Tear.
+Wear  and
+Tear.
 
 Net  Int.
 
@@ -7551,7 +7588,8 @@ CHAP.  IX  BALANCE  IN  FA  FOUR  OF  INTEREST
 
 But  we  must  live  somewhere^  and  so  we  make  our  choice  of the  place  where,  after  wise  consideration  of  all  the  circumstances, the  unavoidable  evils  seem  to  be  most  outweighed  by the  advantages.  And  in  the  same  way,  before  we  abolish interest  as  such,  we  must  first  draw  out  a balance-sheet  to show  whether  human  wellbeing  is  better  promoted  in  a society which  permits  gain  from  capital  and  recognises  it,  or  in  one which  permits  only  income  from  labour.
 
-In  making  this  calculation  it  wiU  n6t  be  overlooked  that the  institution  of  interest  has  its  manifold  uses : particularly as  the  prospect  of  interest  induces  saving  and  accumulation  of capital,  and  thus,  by  making  possible  the  adoption  of  more fruitful  methods  of  production,  becomes  the  cause  of  a more abundant  provision  for  the  whole  people.  In  this  connection the  much-used  and  much-abused  expression,  “ Eeward  of Abstinence,”  is  in  its  proper  place.  The  existence  of  interest cannot  be  theoretically  explained  by  it : one  cannot  hope  in using  it  to  say  anything  about  the  essential  nature  of  interest : every  one  knows  how  much  interest  is  simply  pocketed  without any  “abstinence”  that  deserves  reward.^  But,  just  as  interest sometimes  has  its  injurious  accompaniments,  so  in  its  train  it brings  others,  fortunately,  that  are  beneficent  and  useful ; and to  these  it  is  due  that  interest,  which  has  its  origin  in  quite different  causes,  acts,  a.mong  other  things,  as  a wage  and  as  an. inducement  to  save.  I know  very  well  that  private  saving is  not  the  only  possible  way  to  the  accumulation  of  capital,  and that,  even  in  the  Socialist  state,  capital  may  be  accumulated and  added  to.'"^  But  the  fact  remains  that  private  accumulation of  capital  is  a proved  fact,  while  socialist  accumulation is  not ; — and  there  are,  besides,  some  very  serious  a priori doubts  whether  it  can  be.
+In  making  this  calculation  it  wiU  n6t  be  overlooked  that the  institution  of  interest  has  its  manifold  uses : particularly as  the  prospect  of  interest  induces  saving  and  accumulation  of capital,  and  thus,  by  making  possible  the  adoption  of  more fruitful  methods  of  production,  becomes  the  cause  of  a more abundant  provision  for  the  whole  people.  In  this  connection the  much-used  and  much-abused  expression,  “ Eeward  of
+Abstinence,”  is  in  its  proper  place.  The  existence  of  interest cannot  be  theoretically  explained  by  it : one  cannot  hope  in using  it  to  say  anything  about  the  essential  nature  of  interest : every  one  knows  how  much  interest  is  simply  pocketed  without any  “abstinence”  that  deserves  reward.^  But,  just  as  interest sometimes  has  its  injurious  accompaniments,  so  in  its  train  it brings  others,  fortunately,  that  are  beneficent  and  useful ; and to  these  it  is  due  that  interest,  which  has  its  origin  in  quite different  causes,  acts,  a.mong  other  things,  as  a wage  and  as  an. inducement  to  save.  I know  very  well  that  private  saving is  not  the  only  possible  way  to  the  accumulation  of  capital,  and that,  even  in  the  Socialist  state,  capital  may  be  accumulated and  added  to.'"^  But  the  fact  remains  that  private  accumulation of  capital  is  a proved  fact,  while  socialist  accumulation is  not ; — and  there  are,  besides,  some  very  serious  a priori doubts  whether  it  can  be.
 
 Still  it  is  neither  my  purpose  nor  my  duty  to  inquire what  organisation  of  society  on  the  whole  is  best, — the  present
 
@@ -7990,7 +8028,8 @@ Assume  for  a moment  that  the  usual  wage  is  £30.  A capitalist  then  wi
 
 THE  RATE  IN  MARKET  TRANSACTIONS  tjook  vii
 
-TABLE  V Wage  £30.
+TABLE  V
+Wage  £30.
 
 /y \ Production
 
@@ -8152,7 +8191,8 @@ TABLE  II.
 
 Wage  £60.
 
-Production Period  in years.
+Production
+Period  in years.
 
 Annual
 
@@ -8320,7 +8360,8 @@ TABLE  III.
 
 Wage  £50.
 
-Production Period  in years.
+Production
+Period  in years.
 
 Annual
 
@@ -8580,7 +8621,8 @@ considerable  decline,  the  reason  of  which  is  very  easily  explained. 'Wh
 TABLE  IV.
 Wage  £42.
 
-Production Period  in years.
+Production
+Period  in years.
 
 Annual
 
@@ -9215,7 +9257,8 @@ Thus  it  would  be  if  the  principle  of  “ economical  conduct  ” were  
 
 want  and  the  future’s  provision — the  provision  which  the  future periods  when  they  come  will  make  for  themselves.  But  men have  merely  vague  conjectures  as  to  both  amounts.  Even  as to  the  momentous  question  of  how  many  future  periods  should in  general  be  provided  for,  the  uncertainty  of  human  life  makes them  grope  about  completely  in  the  dark — an  uncertainty whicli,  ifinust  be  said,  has  no  disUirbing  influence  f)n  the  economical transactions  of  that  very  large  class  who  are  anxious  to provide,  not  only  for  themselves,  but,  with  as  much  or  even more  devotion,  for  their  heirs.  All  the  more  sensibly,  however, is  economical  conduct  disturbed  by  the  familiar  psychological fact  that  almost  all  men,  in  greater  oi'  less  degree, underestimate  the  future  and  its  wants.
 
-Under  the  influence  of  the  circumstances  just  described ' the  economical  conduct  of  human  aflairs  suffers  a twofold deviation  from  the  ideal  of  economical  provision.  First : men provide  for  the  future,  on  the  average,  more  insufficiently  than they  should.  They  do  not  distribute  their  goods  between present  and  future  in  such  a way,  that  the  marginal  utility  of
+Under  the  influence  of  the  circumstances  just  described
+' the  economical  conduct  of  human  aflairs  suffers  a twofold deviation  from  the  ideal  of  economical  provision.  First : men provide  for  the  future,  on  the  average,  more  insufficiently  than they  should.  They  do  not  distribute  their  goods  between present  and  future  in  such  a way,  that  the  marginal  utility  of
 
 ' That  is  to  say  ; — the  utility  of  £105  in  the  future  is  equal  to  the  utility  of £100  now,  only  on  the  condition  that  the  community’s  wealth  is  increasing.  ,
 
@@ -9334,7 +9377,8 @@ And  nov/  to  finish.  On  a former  occasion,  at  the  end  of the  historica
 
 APPENDIX  TO  PAGE  327
 
-AMOUNT  OF  SUBSISTENCE  FUND  NECESSARY  BEFORE  ENTERING ON  A PRODUCTION  PERIOD  OF  GIVEN  LENGTH
+AMOUNT  OF  SUBSISTENCE  FUND  NECESSARY  BEFORE  ENTERING
+ON  A PRODUCTION  PERIOD  OF  GIVEN  LENGTH
 
 If  one  year  be  the  period  of  the  production  process  and  the  stage period  also  be  one  year,  so  that  no  new  goods,  finished  and ready  for  consumption,  are  turned  out  under  a year’s  time,  then, obviously,  before  beginning  sucb  a process,  there  must  be  on  hand a fund  of  subsistence  containing  sufficient  to  cover  the  entire  wants of  the  workers  for  one  year,  and  that  in  a finished  state.  If  we caU  the  Subsistence  Fund  S,  and  the  year’s  Want  Y,  then,  in  this case,  S = y.
 

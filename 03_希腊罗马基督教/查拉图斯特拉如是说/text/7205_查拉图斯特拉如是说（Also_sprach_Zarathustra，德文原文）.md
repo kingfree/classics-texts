@@ -197,7 +197,8 @@ Als Zarathustra aber allein war, sprach er also zu seinem Herzen: „Sollte es d
 
 3.
 
-Als Zarathustra in die nächste Stadt kam, die an den Wäldern liegt, fand er daselbst viel Volk versammelt auf dem Markte: denn es war verheissen worden, das man einen Seiltänzer sehen solle. Und Zarathustra sprach also zum Volke:
+Als Zarathustra in die nächste Stadt kam, die an den Wäldern liegt, fand er daselbst viel Volk versammelt auf dem Markte: denn es war verheissen worden, das man einen Seiltänzer sehen solle. Und
+Zarathustra sprach also zum Volke:
 
 Ich lehre euch den Übermenschen. Der Mensch ist Etwas, das überwunden werden soll. Was habt ihr gethan, ihn zu überwinden?
 
@@ -268,11 +269,13 @@ Zarathustra aber sahe das Volk an und wunderte sich. Dann sprach er also:
 
 Der Mensch ist ein Seil, geknüpft zwischen Thier und Übermensch,—ein Seil über einem Abgrunde.
 
-Ein gefährliches Hinüber, ein gefährliches Auf-dem-Wege, ein gefährliches Zurückblicken, ein gefährliches Schaudern und Stehenbleiben.
+Ein gefährliches Hinüber, ein gefährliches Auf-dem-Wege, ein gefährliches Zurückblicken, ein gefährliches Schaudern und
+Stehenbleiben.
 
 Was gross ist am Menschen, das ist, dass er eine Brücke und kein Zweck ist: was geliebt werden kann am Menschen, das ist, dass er ein _Übergang_ und ein _Untergang_ ist.
 
-Ich liebe Die, welche nicht zu leben wissen, es sei denn als Untergehende, denn es sind die Hinübergehenden.
+Ich liebe Die, welche nicht zu leben wissen, es sei denn als
+Untergehende, denn es sind die Hinübergehenden.
 
 Ich liebe die grossen Verachtenden, weil sie die grossen Verehrenden sind und Pfeile der Sehnsucht nach dem andern Ufer.
 
@@ -286,7 +289,8 @@ Ich liebe Den, welcher seine Tugend liebt: denn Tugend ist Wille zum Untergang u
 
 Ich liebe Den, welcher nicht einen Tropfen Geist für sich zurückbehält, sondern ganz der Geist seiner Tugend sein will: so schreitet er als Geist über die Brücke.
 
-Ich liebe Den, welcher aus seiner Tugend seinen Hang und sein Verhängniss macht: so will er um seiner Tugend willen noch leben und nicht mehr leben.
+Ich liebe Den, welcher aus seiner Tugend seinen Hang und sein
+Verhängniss macht: so will er um seiner Tugend willen noch leben und nicht mehr leben.
 
 Ich liebe Den, welcher nicht zu viele Tugenden haben will. Eine Tugend ist mehr Tugend, als zwei, weil sie mehr Knoten ist, an den sich das Verhängniss hängt.
 
@@ -318,7 +322,8 @@ Als Zarathustra diese Worte gesprochen hatte, sahe er wieder das Volk an und sch
 
 Muss man ihnen erst die Ohren zerschlagen, dass sie lernen, mit den Augen hören. Muss man rasseln gleich Pauken und Busspredigern? Oder glauben sie nur dem Stammelnden?
 
-Sie haben etwas, worauf sie stolz sind. Wie nennen sie es doch, was sie stolz macht? Bildung nennen sie’s, es zeichnet sie aus vor den Ziegenhirten.
+Sie haben etwas, worauf sie stolz sind. Wie nennen sie es doch, was sie stolz macht? Bildung nennen sie’s, es zeichnet sie aus vor den
+Ziegenhirten.
 
 Drum hören sie ungern von sich das Wort „Verachtung“. So will ich denn zu ihrem Stolze reden.
 
@@ -365,7 +370,8 @@ Man hat sein Lüstchen für den Tag und sein Lüstchen für die Nacht: aber man 
 
 „Wir haben das Glück erfunden“—sagen die letzten Menschen und blinzeln—
 
-Und hier endete die erste Rede Zarathustra’s, welche man auch „die Vorrede“ heisst: denn an dieser Stelle unterbrach ihn das Geschrei und die Lust der Menge. „Gieb uns diesen letzten Menschen, oh Zarathustra,—so riefen sie—mache uns zu diesen letzten Menschen! So schenken wir dir den Übermenschen!“ Und alles Volk jubelte und schnalzte mit der Zunge. Zarathustra aber wurde traurig und sagte zu seinem Herzen:
+Und hier endete die erste Rede Zarathustra’s, welche man auch „die Vorrede“ heisst: denn an dieser Stelle unterbrach ihn das Geschrei und die Lust der Menge. „Gieb uns diesen letzten Menschen, oh
+Zarathustra,—so riefen sie—mache uns zu diesen letzten Menschen! So schenken wir dir den Übermenschen!“ Und alles Volk jubelte und schnalzte mit der Zunge. Zarathustra aber wurde traurig und sagte zu seinem Herzen:
 
 Sie verstehen mich nicht: ich bin nicht der Mund für diese Ohren.
 
@@ -408,7 +414,8 @@ Dunkel ist die Nacht, dunkel sind die Wege Zarathustra’s. Komm, du kalter und 
 
 Als Zarathustra diess zu seinem Herzen gesagt hatte, lud er den Leichnam auf seinem Rücken und machte sich auf den Weg. Und noch nicht war er hundert Schritte gegangen, da schlich ein Mensch an ihn heran und flüsterte ihm in’s Ohr—und siehe! Der, welcher redete, war der Possenreisser vom Thurme. „Geh weg von dieser Stadt, oh Zarathustra, sprach er; es hassen dich hier zu Viele. Es hassen dich die Guten und Gerechten und sie nennen dich ihren Feind und Verächter; es hassen dich die Gläubigen des rechten Glaubens, und sie nennen dich die Gefahr der Menge. Dein Glück war es, dass man über dich lachte: und wahrlich, du redetest gleich einem Possenreisser. Dein Glück war es, dass du dich dem todten Hunde geselltest; als du dich so erniedrigtest, hast du dich selber für heute errettet. Geh aber fort aus dieser Stadt—oder morgen springe ich über dich hinweg, ein Lebendiger über einen Todten.“ Und als er diess gesagt hatte, verschwand der Mensch; Zarathustra aber gieng weiter durch die dunklen Gassen.
 
-Am Thore der Stadt begegneten ihm die Todtengräber: sie leuchteten ihm mit der Fackel in’s Gesicht, erkannten Zarathustra und spotteten sehr über ihn. „Zarathustra trägt den todten Hund davon: brav, dass Zarathustra zum Todtengräber wurde! Denn unsere Hände sind zu reinlich für diesen Braten. Will Zarathustra wohl dem Teufel seinen Bissen stehlen? Nun wohlan! Und gut Glück zur Mahlzeit! Wenn nur nicht der Teufel ein besserer Dieb ist, als Zarathustra! —er stiehlt die Beide, er frisst sie Beide!“ Und sie lachten mit einander und steckten die Köpfe zusammen.
+Am Thore der Stadt begegneten ihm die Todtengräber: sie leuchteten ihm mit der Fackel in’s Gesicht, erkannten Zarathustra und spotteten sehr über ihn. „Zarathustra trägt den todten Hund davon: brav, dass
+Zarathustra zum Todtengräber wurde! Denn unsere Hände sind zu reinlich für diesen Braten. Will Zarathustra wohl dem Teufel seinen Bissen stehlen? Nun wohlan! Und gut Glück zur Mahlzeit! Wenn nur nicht der Teufel ein besserer Dieb ist, als Zarathustra! —er stiehlt die Beide, er frisst sie Beide!“ Und sie lachten mit einander und steckten die Köpfe zusammen.
 
 Zarathustra sagte dazu kein Wort und gieng seines Weges. Als er zwei Stunden gegangen war, an Wäldern und Sümpfen vorbei, da hatte er zu viel das hungrige Geheul der Wölfe gehört, und ihm selber kam der Hunger. So blieb er an einem einsamen Hause stehn, in dem ein Licht brannte.
 
@@ -420,9 +427,11 @@ Und damit schlug Zarathustra an das Thor des Hauses. Ein alter Mann erschien; er
 
 „Ein Lebendiger und ein Todter, sagte Zarathustra. Gebt mir zu essen und zu trinken, ich vergass es am Tage. Der, welcher den Hungrigen speiset, erquickt seine eigene Seele: so spricht die Weisheit.“
 
-Der Alte gieng fort, kam aber gleich zurück und bot Zarathustra Brod und Wein. „Eine böse Gegend ist’s für Hungernde, sagte er; darum wohne ich hier. Thier und Mensch kommen zu mir, dem Einsiedler. Aber heisse auch deinen Gefährten essen und trinken, er ist müder als du.“ Zarathustra antwortete: „Todt ist mein Gefährte, ich werde ihn schwerlich dazu überreden.“ „Das geht mich Nichts an, sagte der Alte mürrisch; wer an meinem Hause anklopft, muss auch nehmen, was ich ihm biete. Esst und gehabt euch wohl!“—
+Der Alte gieng fort, kam aber gleich zurück und bot Zarathustra Brod und Wein. „Eine böse Gegend ist’s für Hungernde, sagte er; darum wohne ich hier. Thier und Mensch kommen zu mir, dem Einsiedler. Aber heisse auch deinen Gefährten essen und trinken, er ist müder als du.“
+Zarathustra antwortete: „Todt ist mein Gefährte, ich werde ihn schwerlich dazu überreden.“ „Das geht mich Nichts an, sagte der Alte mürrisch; wer an meinem Hause anklopft, muss auch nehmen, was ich ihm biete. Esst und gehabt euch wohl!“—
 
-Darauf gieng Zarathustra wieder zwei Stunden und vertraute dem Wege und dem Lichte der Sterne: denn er war ein gewohnter Nachtgänger und liebte es, allem Schlafenden in’s Gesicht zu sehn. Als aber der Morgen graute, fand sich Zarathustra in einem tiefen Walde, und kein Weg zeigte sich ihm mehr. Da legte er den Todten in einen hohlen Baum sich zu Häupten—denn er wollte ihn vor den Wölfen schützen—und sich selber auf den Boden und das Moos. Und alsbald schlief er ein, müden Leibes, aber mit einer unbewegten Seele.
+Darauf gieng Zarathustra wieder zwei Stunden und vertraute dem Wege und dem Lichte der Sterne: denn er war ein gewohnter Nachtgänger und liebte es, allem Schlafenden in’s Gesicht zu sehn. Als aber der Morgen graute, fand sich Zarathustra in einem tiefen Walde, und kein Weg zeigte sich ihm mehr. Da legte er den Todten in einen hohlen Baum sich zu
+Häupten—denn er wollte ihn vor den Wölfen schützen—und sich selber auf den Boden und das Moos. Und alsbald schlief er ein, müden Leibes, aber mit einer unbewegten Seele.
 
 8.
 
@@ -456,7 +465,8 @@ Aber ich scheide von dir, die Zeit ist um. Zwischen Morgenröthe und Morgenröth
 
 Nicht Hirt soll ich sein, nicht Todtengräber. Nicht reden einmal will ich wieder mit dem Volke; zum letzten Male sprach ich zu einem Todten.
 
-Den Schaffenden, den Erntenden, den Feiernden will ich mich zugesellen: den Regenbogen will ich ihnen zeigen und alle die Treppen des Übermenschen.
+Den Schaffenden, den Erntenden, den Feiernden will ich mich zugesellen: den Regenbogen will ich ihnen zeigen und alle die Treppen des
+Übermenschen.
 
 Den Einsiedlern werde ich mein Lied singen und den Zweisiedlern; und wer noch Ohren hat für Unerhörtes, dem will ich sein Herz schwer machen mit meinem Glücke.
 
@@ -633,7 +643,8 @@ Gut und böse und Lust und Leid und Ich und Du—farbiger Rauch dünkte mich’s
 
 Trunkne Lust ist’s dem Leidenden, wegzusehn von seinem Leiden und sich zu verlieren. Trunkne Lust Und Selbst-sich-Verlieren dünkte mich einst die Welt.
 
-Diese Welt, die ewig unvollkommene, eines ewigen Widerspruches Abbild und unvollkommnes Abbild—eine trunkne Lust ihrem unvollkommnen Schöpfer:—also dünkte mich einst die Welt.
+Diese Welt, die ewig unvollkommene, eines ewigen Widerspruches Abbild und unvollkommnes Abbild—eine trunkne Lust ihrem unvollkommnen
+Schöpfer:—also dünkte mich einst die Welt.
 
 Also warf auch ich einst meinen Wahn jenseits des Menschen, gleich allen Hinterweltlern. Jenseits des Menschen in Wahrheit?
 
@@ -647,7 +658,8 @@ Leiden wäre es mir jetzt und Qual dem Genesenen, solche Gespenster zu glauben: 
 
 Leiden war’s und Unvermögen—das schuf alle Hinterwelten; und jener kurze Wahnsinn des Glücks, den nur der Leidendste erfährt.
 
-Müdigkeit, die mit Einem Sprunge zum Letzten will, mit einem Todessprunge, eine arme unwissende Müdigkeit, die nicht einmal mehr wollen will: die schuf alle Götter und Hinterwelten.
+Müdigkeit, die mit Einem Sprunge zum Letzten will, mit einem
+Todessprunge, eine arme unwissende Müdigkeit, die nicht einmal mehr wollen will: die schuf alle Götter und Hinterwelten.
 
 Glaubt es mir, meine Brüder! Der Leib war’s, der am Leibe verzweifelte,—der tastete mit den Fingern des bethörten Geistes an die letzten Wände.
 
@@ -665,7 +677,8 @@ Und diess redlichste Sein, das Ich—das redet vom Leibe, und es will noch den L
 
 Immer redlicher lernt es reden, das Ich: und je mehr es lernt, um so mehr findet es Worte und Ehren für Leib und Erde.
 
-Einen neuen Stolz lehrte mich mein Ich, den lehre ich die Menschen:—nicht mehr den Kopf in den Sand der himmlischen Dinge zu stecken, sondern frei ihn zu tragen, einen Erden-Kopf, der der Erde Sinn schafft!
+Einen neuen Stolz lehrte mich mein Ich, den lehre ich die
+Menschen:—nicht mehr den Kopf in den Sand der himmlischen Dinge zu stecken, sondern frei ihn zu tragen, einen Erden-Kopf, der der Erde Sinn schafft!
 
 Einen neuen Willen lehre ich die Menschen: diesen Weg wollen, den blindlings der Mensch gegangen, und gut ihn heissen und nicht mehr von ihm bei Seite schleichen, gleich den Kranken und Absterbenden!
 
@@ -839,7 +852,8 @@ So spricht der rothe Richter: „was mordete doch dieser Verbrecher? Er wollte r
 
 Seine arme Vernunft aber begriff diesen Wahnsinn nicht und überredete ihn. „Was liegt an Blut! sprach sie; willst du nicht zum Mindesten einen Raub dabei machen? Eine Rache nehmen?“
 
-Und er horchte auf seine arme Vernunft: wie Blei lag ihre Rede auf ihm,—da raubte er, als er mordete. Er wollte sich nicht seines Wahnsinns schämen.
+Und er horchte auf seine arme Vernunft: wie Blei lag ihre Rede auf ihm,—da raubte er, als er mordete. Er wollte sich nicht seines
+Wahnsinns schämen.
 
 Und nun wieder liegt das Blei seiner Schuld auf ihm, und wieder ist seine arme Vernunft so steif, so gelähmt, so schwer.
 
@@ -1010,7 +1024,8 @@ Da sind die Fürchterlichen, welche in sich das Raubthier herumtragen und keine 
 
 Sie sind noch nicht einmal Menschen geworden, diese Fürchterlichen: mögen sie Abkehr predigen vom Leben und selber dahinfahren!
 
-Da sind die Schwindsüchtigen der Seele: kaum sind sie geboren, so fangen sie schon an zu sterben und sehnen sich nach Lehren der Müdigkeit und Entsagung.
+Da sind die Schwindsüchtigen der Seele: kaum sind sie geboren, so fangen sie schon an zu sterben und sehnen sich nach Lehren der
+Müdigkeit und Entsagung.
 
 Sie wollen gerne todt sein, und wir sollten ihren Willen gut heissen!
 Hüten wir uns, diese Todten zu erwecken und diese lebendigen Särge zu versehren!
@@ -1075,7 +1090,8 @@ Man kann nur schweigen und stillsitzen, wenn man Pfeil und Bogen hat: sonst schw
 
 Ihr sagt, die gute Sache sei es, die sogar den Krieg heilige? Ich sage euch: der gute Krieg ist es, der jede Sache heiligt.
 
-Der Krieg und der Muth haben mehr grosse Dinge gethan, als die Nächstenliebe. Nicht euer Mitleiden, sondern eure Tapferkeit rettete bisher die Verunglückten.
+Der Krieg und der Muth haben mehr grosse Dinge gethan, als die
+Nächstenliebe. Nicht euer Mitleiden, sondern eure Tapferkeit rettete bisher die Verunglückten.
 
 Was ist gut? fragt ihr. Tapfer sein ist gut. Lasst die kleinen Mädchen reden: „gut sein ist, was hübsch zugleich und rührend ist.“
 
@@ -1098,7 +1114,8 @@ Eure Liebe zum Leben sei Liebe zu eurer höchsten Hoffnung: und eure höchste Ho
 
 Euren höchsten Gedanken aber sollt ihr euch von mir befehlen lassen—und er lautet: der Mensch ist Etwas, das überwunden werden soll.
 
-So lebt euer Leben des Gehorsams und des Krieges! Was liegt am Lang-Leben! Welcher Krieger will geschont sein!
+So lebt euer Leben des Gehorsams und des Krieges! Was liegt am
+Lang-Leben! Welcher Krieger will geschont sein!
 
 Ich schone euch nicht, ich liebe euch von Grund aus, meine Brüder im Kriege!—
 
@@ -1389,13 +1406,15 @@ Nie verstand ein Nachbar den andern: stets verwunderte sich seine Seele ob des N
 
 Eine Tafel der Güter hängt über jedem Volke. Siehe, es ist seiner Überwindungen Tafel; siehe, es ist die Stimme seines Willens zur Macht.
 
-Löblich ist, was ihm schwer gilt; was unerlässlich und schwer, heisst gut, und was aus der höchsten Noth noch befreit, das Seltene, Schwerste,—das preist es heilig.
+Löblich ist, was ihm schwer gilt; was unerlässlich und schwer, heisst gut, und was aus der höchsten Noth noch befreit, das Seltene,
+Schwerste,—das preist es heilig.
 
 Was da macht, dass es herrscht und siegt und glänzt, seinem Nachbarn zu
 Grauen und Neide: das gilt ihm das Hohe, das Erste, das Messende, der
 Sinn aller Dinge.
 
-Wahrlich, mein Bruder, erkanntest du erst eines Volkes Noth und Land und Himmel und Nachbar: so erräthst du wohl das Gesetz seiner Überwindungen und warum es auf dieser Leiter zu seiner Hoffnung steigt.
+Wahrlich, mein Bruder, erkanntest du erst eines Volkes Noth und Land und Himmel und Nachbar: so erräthst du wohl das Gesetz seiner
+Überwindungen und warum es auf dieser Leiter zu seiner Hoffnung steigt.
 
 „Immer sollst du der Erste sein und den Andern vorragen: Niemanden soll deine eifersüchtige Seele lieben, es sei denn den Freund“—diess machte einem Griechen die Seele zittern: dabei gieng er seinen Pfad der Grösse.
 
@@ -1497,7 +1516,8 @@ Aber du willst den Weg deiner Trübsal gehen, welches ist der Weg zu dir selber?
 
 Bist du eine neue Kraft und ein neues Recht? Eine erste Bewegung? Ein aus sich rollendes Rad? Kannst du auch Sterne zwingen, dass sie um dich sich drehen?
 
-Ach, es giebt so viel Lüsternheit nach Höhe! Es giebt so viel Krämpfe der Ehrgeizigen! Zeige mir, dass du keiner der Lüsternen und Ehrgeizigen bist!
+Ach, es giebt so viel Lüsternheit nach Höhe! Es giebt so viel Krämpfe der Ehrgeizigen! Zeige mir, dass du keiner der Lüsternen und
+Ehrgeizigen bist!
 
 Ach, es giebt so viel grosse Gedanken, die thun nicht mehr als ein Blasebalg: sie blasen auf und machen leerer.
 
@@ -1532,7 +1552,8 @@ Ungerechtigkeit und Schmutz werfen sie nach dem Einsamen: aber, mein Bruder, wen
 
 Und hüte dich vor den Guten und Gerechten! Sie kreuzigen gerne Die, welche sich ihre eigne Tugend erfinden,—sie hassen den Einsamen.
 
-Hüte dich auch vor der heiligen Einfalt! Alles ist ihr unheilig, was nicht einfältig ist; sie spielt auch gerne mit dem Feuer—der Scheiterhaufen.
+Hüte dich auch vor der heiligen Einfalt! Alles ist ihr unheilig, was nicht einfältig ist; sie spielt auch gerne mit dem Feuer—der
+Scheiterhaufen.
 
 Und hüte dich auch vor den Anfällen deiner Liebe! Zu schnell streckt der Einsame Dem die Hand entgegen, der ihm begegnet.
 
@@ -1836,7 +1857,8 @@ Ihr zwingt alle Dinge zu euch und in euch, dass sie aus eurem Borne zurückströ
 
 Wahrlich, zum Räuber an allen Werthen muss solche schenkende Liebe werden; aber heil und heilig heisse ich diese Selbstsucht.
 
-Eine andre Selbstsucht giebt es, eine allzuarme, eine hungernde, die immer stehlen will, jene Selbstsucht der Kranken, die kranke Selbstsucht.
+Eine andre Selbstsucht giebt es, eine allzuarme, eine hungernde, die immer stehlen will, jene Selbstsucht der Kranken, die kranke
+Selbstsucht.
 
 Mit dem Auge des Diebes blickt sie auf alles Glänzende; mit der Gier des Hungers misst sie Den, der reich zu essen hat; und immer schleicht sie um den Tisch der Schenkenden.
 
@@ -1855,7 +1877,8 @@ Herold, Genoss und Wiederhall.
 
 Gleichnisse sind alle Namen von Gut und Böse: sie sprechen nicht aus, sie winken nur. Ein Thor, welcher von ihnen Wissen will!
 
-Achtet mir, meine Brüder, auf jede Stunde, wo euer Geist in Gleichnissen reden will: da ist der Ursprung eurer Tugend.
+Achtet mir, meine Brüder, auf jede Stunde, wo euer Geist in
+Gleichnissen reden will: da ist der Ursprung eurer Tugend.
 
 Erhöht ist da euer Leib und auferstanden; mit seiner Wonne entzückt er den Geist, dass er Schöpfer wird und Schätzer und Liebender und aller Dinge Wohlthäter.
 
@@ -1901,7 +1924,8 @@ Wissend reinigt sich der Leib; mit Wissen versuchend erhöht er sich; dem Erkenn
 
 Arzt, hilf dir selber: so hilfst du auch deinem Kranken noch. Das sei seine beste Hülfe, dass er Den mit Augen sehe, der sich selber heil macht.
 
-Tausend Pfade giebt es, die nie noch gegangen sind; tausend Gesundheiten und verborgene Eilande des Lebens. Unerschöpft und unentdeckt ist immer noch Mensch und Menschen-Erde.
+Tausend Pfade giebt es, die nie noch gegangen sind; tausend
+Gesundheiten und verborgene Eilande des Lebens. Unerschöpft und unentdeckt ist immer noch Mensch und Menschen-Erde.
 
 Wachet und horcht, ihr Einsamen! Von der Zukunft her kommen Winde mit heimlichem Flügelschlagen; und an feine Ohren ergeht gute Botschaft.
 
@@ -1974,7 +1998,8 @@ Meine Feinde sind mächtig worden und haben meiner Lehre Bildniss entstellt, als
 
 Verloren giengen mir meine Freunde; die Stunde kam mir, meine Verlornen zu suchen!—
 
-Mit diesen Worten sprang Zarathustra auf, aber nicht wie ein Geängstigter, der nach Luft sucht, sondern eher wie ein Seher und Sänger, welchen der Geist anfällt. Verwundert sahen sein Adler und seine Schlange auf ihn hin: denn gleich dem Morgenrothe lag ein kommendes Glück auf seinem Antlitze.
+Mit diesen Worten sprang Zarathustra auf, aber nicht wie ein
+Geängstigter, der nach Luft sucht, sondern eher wie ein Seher und Sänger, welchen der Geist anfällt. Verwundert sahen sein Adler und seine Schlange auf ihn hin: denn gleich dem Morgenrothe lag ein kommendes Glück auf seinem Antlitze.
 
 Was geschah mir doch, meine Thiere?—sagte Zarathustra. Bin ich nicht verwandelt! Kam mir nicht die Seligkeit wie ein Sturmwind?
 
@@ -2060,7 +2085,8 @@ Aber dass ich euch ganz mein Herz offenbare, ihr Freunde: _wenn_ es Götter gäb
 
 Wohl zog ich den Schluss; nun aber zieht er mich.—
 
-Gott ist eine Muthmaassung: aber wer tränke alle Qual dieser Muthmaassung, ohne zu sterben? Soll dem Schaffenden sein Glaube genommen sein und dem Adler sein Schweben in Adler-Fernen?
+Gott ist eine Muthmaassung: aber wer tränke alle Qual dieser
+Muthmaassung, ohne zu sterben? Soll dem Schaffenden sein Glaube genommen sein und dem Adler sein Schweben in Adler-Fernen?
 
 Gott ist ein Gedanke, der macht alles Gerade krumm und Alles, was steht, drehend. Wie? Die Zeit wäre hinweg, und alles Vergängliche nur Lüge?
 
@@ -2099,7 +2125,8 @@ Ach, ihr Menschen, im Steine schläft mir ein Bild, das Bild meiner Bilder! Ach,
 
 Nun wüthet mein Hammer grausam gegen sein Gefängniss. Vom Steine stäuben Stücke: was schiert mich das?
 
-Vollenden will ich’s: denn ein Schatten kam zu mir—aller Dinge Stillstes und Leichtestes kam einst zu mir!
+Vollenden will ich’s: denn ein Schatten kam zu mir—aller Dinge
+Stillstes und Leichtestes kam einst zu mir!
 
 Des Übermenschen Schönheit kam zu mir als Schatten. Ach, meine Brüder!
 Was gehen mich noch—die Götter an!—
@@ -2168,7 +2195,8 @@ Es ist schwer, mit Menschen zu leben, weil Schweigen so schwer ist.
 
 Und nicht gegen Den, der uns zuwider ist, sind wir am unbilligsten, sondern gegen Den, welcher uns gar Nichts angeht.
 
-Hast du aber einen leidenden Freund, so sei seinem Leiden eine Ruhestätte, doch gleichsam ein hartes Bett, ein Feldbett: so wirst du ihm am besten nützen.
+Hast du aber einen leidenden Freund, so sei seinem Leiden eine
+Ruhestätte, doch gleichsam ein hartes Bett, ein Feldbett: so wirst du ihm am besten nützen.
 
 Und thut dir ein Freund Übles, so sprich: „ich vergebe dir, was du mir thatest; dass du es aber _dir_ thatest,—wie könnte ich das vergeben!“
 
@@ -2176,7 +2204,8 @@ Also redet alle grosse Liebe: die überwindet auch noch Vergebung und Mitleiden.
 
 Man soll sein Herz festhalten; denn lässt man es gehn, wie bald geht Einem da der Kopf durch!
 
-Ach, wo in der Welt geschahen grössere Thorheiten, als bei den Mitleidigen? Und was in der Welt stiftete mehr Leid, als die Thorheiten der Mitleidigen?
+Ach, wo in der Welt geschahen grössere Thorheiten, als bei den
+Mitleidigen? Und was in der Welt stiftete mehr Leid, als die Thorheiten der Mitleidigen?
 
 Wehe allen Liebenden, die nicht noch eine Höhe haben, welche über ihrem Mitleiden ist!
 
@@ -2208,9 +2237,11 @@ Aber mein Blut ist mit dem ihren verwandt; und ich will mein Blut auch noch in d
 
 Und als sie vorüber gegangen waren, fiel Zarathustra der Schmerz an; und nicht lange hatte er mit seinem Schmerze gerungen, da hub er also an zu reden:
 
-Es jammert mich dieser Priester. Sie gehen mir auch wider den Geschmack; aber das ist mir das Geringste, seit ich unter Menschen bin.
+Es jammert mich dieser Priester. Sie gehen mir auch wider den
+Geschmack; aber das ist mir das Geringste, seit ich unter Menschen bin.
 
-Aber ich leide und litt mit ihnen: Gefangene sind es mir und Abgezeichnete. Der, welchen sie Erlöser nennen, schlug sie in Banden:—
+Aber ich leide und litt mit ihnen: Gefangene sind es mir und
+Abgezeichnete. Der, welchen sie Erlöser nennen, schlug sie in Banden:—
 
 In Banden falscher Werthe und Wahn-Worte! Ach dass Einer sie noch von ihrem Erlöser erlöste!
 
@@ -2251,7 +2282,8 @@ Wahrlich, ihre Erlöser selber kamen nicht aus der Freiheit und der Freiheit sie
 
 Aus Lücken bestand der Geist dieser Erlöser; aber in jede Lücke hatten sie ihren Wahn gestellt, ihren Lückenbüsser, den sie Gott nannten.
 
-In ihrem Mitleiden war ihr Geist ertrunken, und wenn sie schwollen und überschwollen von Mitleiden, schwamm immer obenauf eine grosse Thorheit.
+In ihrem Mitleiden war ihr Geist ertrunken, und wenn sie schwollen und überschwollen von Mitleiden, schwamm immer obenauf eine grosse
+Thorheit.
 
 Eifrig trieben sie und mit Geschrei ihre Heerde über ihren Steg: wie als ob es zur Zukunft nur Einen Steg gäbe! Wahrlich, auch diese Hirten gehörten noch zu den Schafen!
 
@@ -2392,7 +2424,8 @@ Und Mancher, der in die Wüste gieng und mit Raubthieren Durst litt, wollte nur 
 
 Und Mancher, der wie ein Vernichter daher kam und wie ein Hagelschlag allen Fruchtfeldern, wollte nur seinen Fuss dem Gesindel in den Rachen setzen und also seinen Schlund stopfen.
 
-Und nicht das ist der Bissen, an dem ich am meisten würgte, zu wissen, dass das Leben selber Feindschaft nöthig hat und Sterben und Marterkreuze:—
+Und nicht das ist der Bissen, an dem ich am meisten würgte, zu wissen, dass das Leben selber Feindschaft nöthig hat und Sterben und
+Marterkreuze:—
 
 Sondern ich fragte einst und erstickte fast an meiner Frage: wie? hat das Leben auch das Gesindel _nöthig_?
 
@@ -2456,7 +2489,8 @@ Also rede ich zu euch im Gleichniss, die ihr die Seelen drehend macht, ihr Predi
 
 Aber ich will eure Verstecke schon an’s Licht bringen: darum lache ich euch in’s Antlitz mein Gelächter der Höhe.
 
-Darum reisse ich an eurem Netze, dass eure Wuth euch aus eurer Lügen-Höhle locke, und eure Rache hervorspringe hinter eurem Wort „Gerechtigkeit.“
+Darum reisse ich an eurem Netze, dass eure Wuth euch aus eurer
+Lügen-Höhle locke, und eure Rache hervorspringe hinter eurem Wort „Gerechtigkeit.“
 
 Denn dass der Mensch erlöst werde von der Rache: das ist mir die Brücke zur höchsten Hoffnung und ein Regenbogen nach langen Unwettern.
 
@@ -2560,7 +2594,8 @@ Und mancher Mächtige, der gut fahren wollte mit dem Volke, spannte vor seine Ro
 
 Und nun wollte ich, ihr berühmten Weisen, ihr würfet endlich das Fell des Löwen ganz von euch!
 
-Das Fell des Raubthiers, das buntgefleckte, und die Zotten des Forschenden, Suchenden, Erobernden!
+Das Fell des Raubthiers, das buntgefleckte, und die Zotten des
+Forschenden, Suchenden, Erobernden!
 
 Ach, dass ich an eure „Wahrhaftigkeit“ glauben lerne, dazu müsstet ihr mir erst euren verehrenden Willen zerbrechen.
 
@@ -2600,7 +2635,8 @@ Ihr kennt nur des Geistes Funken: aber ihr seht den Ambos nicht, der er ist, und
 
 Wahrlich, ihr kennt des Geistes Stolz nicht! Aber noch weniger würdet ihr des Geistes Bescheidenheit ertragen, wenn sie einmal reden wollte!
 
-Und niemals noch durftet ihr euren Geist in eine Grube von Schnee werfen: ihr seid nicht heiss genug dazu! So kennt ihr auch die Entzückungen seiner Kälte nicht.
+Und niemals noch durftet ihr euren Geist in eine Grube von Schnee werfen: ihr seid nicht heiss genug dazu! So kennt ihr auch die
+Entzückungen seiner Kälte nicht.
 
 In Allem aber thut ihr mir zu vertraulich mit dem Geiste; und aus der
 Weisheit machtet ihr oft ein Armen- und Krankenhaus für schlechte
@@ -2628,7 +2664,8 @@ Nacht ist es: nun erst erwachen alle Lieder der Liebenden. Und auch meine Seele 
 
 Ein Ungestilltes, Unstillbares ist in mir; das will laut werden. Eine Begierde nach Liebe ist in mir, die redet selber die Sprache der Liebe.
 
-Licht bin ich: ach, dass ich Nacht wäre! Aber diess ist meine Einsamkeit, dass ich von Licht umgürtet bin.
+Licht bin ich: ach, dass ich Nacht wäre! Aber diess ist meine
+Einsamkeit, dass ich von Licht umgürtet bin.
 
 Ach, dass ich dunkel wäre und nächtig! Wie wollte ich an den Brüsten des Lichts saugen!
 
@@ -2652,7 +2689,8 @@ Solche Rache sinnt meine Fülle aus; solche Tücke quillt aus meiner Einsamkeit.
 
 Mein Glück im Schenken erstarb im Schenken, meine Tugend wurde ihrer selber müde an ihrem Überflusse!
 
-Wer immer schenkt, dessen Gefahr ist, dass er die Scham verliere; wer immer austheilt, dessen Hand und Herz hat Schwielen vor lauter Austheilen.
+Wer immer schenkt, dessen Gefahr ist, dass er die Scham verliere; wer immer austheilt, dessen Hand und Herz hat Schwielen vor lauter
+Austheilen.
 
 Mein Auge quillt nicht mehr über vor der Scham der Bittenden; meine Hand wurde zu hart für das Zittern gefüllter Hände.
 
@@ -2729,7 +2767,8 @@ Dass ich aber der Weisheit gut bin und oft zu gut: das macht, sie erinnert mich 
 
 Sie hat ihr Auge, ihr Lachen und sogar ihr goldnes Angelrüthchen: was kann ich dafür, dass die Beiden sich so ähnlich sehen?
 
-Und als mich einmal das Leben fragte: Wer ist denn das, die Weisheit?—da sagte ich eifrig: „Ach ja! die Weisheit!
+Und als mich einmal das Leben fragte: Wer ist denn das, die
+Weisheit?—da sagte ich eifrig: „Ach ja! die Weisheit!
 
 Man dürstet um sie und wird nicht satt, man blickt durch Schleier, man hascht durch Netze.
 
@@ -2836,7 +2875,8 @@ Ungeredet und unerlöst blieb mir die höchste Hoffnung! Und es starben mir alle
 
 Wie ertrug ich’s nur? Wie verwand und überwand ich solche Wunden? Wie erstand meine Seele wieder aus diesen Gräbern?
 
-Ja, ein Unverwundbares, Unbegrabbares ist an mir, ein Felsensprengendes: das heisst _mein Wille_. Schweigsam schreitet es und unverändert durch die Jahre.
+Ja, ein Unverwundbares, Unbegrabbares ist an mir, ein
+Felsensprengendes: das heisst _mein Wille_. Schweigsam schreitet es und unverändert durch die Jahre.
 
 Seinen Gang will er gehn auf meinen Füssen, mein alter Wille; herzenshart ist ihm der Sinn und unverwundbar.
 
@@ -2857,7 +2897,8 @@ Wille zur Denkbarkeit alles Seienden: also heisse _ich_ euren Willen!
 
 Alles Seiende wollt ihr erst denkbar _machen_: denn ihr zweifelt mit gutem Misstrauen, ob es schon denkbar ist.
 
-Aber es soll sich euch fügen und biegen! So will’s euer Wille. Glatt soll es werden und dem Geiste unterthan, als sein Spiegel und Widerbild.
+Aber es soll sich euch fügen und biegen! So will’s euer Wille. Glatt soll es werden und dem Geiste unterthan, als sein Spiegel und
+Widerbild.
 
 Das ist euer ganzer Wille, ihr Weisesten, als ein Wille zur Macht; und auch wenn ihr vom Guten und Bösen redet und von den Werthschätzungen.
 Schaffen wollt ihr noch die Welt, vor der ihr knien könnt: so ist es eure letzte Hoffnung und Trunkenheit.
@@ -2914,7 +2955,8 @@ Geheimniss.
 
 Lieber noch gehe ich unter, als dass ich diesem Einen absagte; und wahrlich, wo es Untergang giebt und Blätterfallen, siehe, da opfert sich Leben—um Macht!
 
-Dass ich Kampf sein muss und Werden und Zweck und der Zwecke Widerspruch: ach, wer meinen Willen erräth, erräth wohl auch, auf welchen _krummen_ Wegen er gehen muss!
+Dass ich Kampf sein muss und Werden und Zweck und der Zwecke
+Widerspruch: ach, wer meinen Willen erräth, erräth wohl auch, auf welchen _krummen_ Wegen er gehen muss!
 
 Was ich auch schaffe und wie ich’s auch liebe,—bald muss ich Gegner ihm sein und meiner Liebe: so will es mein Wille.
 
@@ -3010,7 +3052,8 @@ Mit lässigen Muskeln stehn und mit abgeschirrtem Willen: das ist das Schwerste 
 
 Wenn die Macht gnädig wird und herabkommt in’s Sichtbare: Schönheit heisse ich solches Herabkommen.
 
-Und von Niemandem will ich so als von dir gerade Schönheit, du Gewaltiger: deine Güte sei deine letzte Selbst- Überwältigung.
+Und von Niemandem will ich so als von dir gerade Schönheit, du
+Gewaltiger: deine Güte sei deine letzte Selbst- Überwältigung.
 
 Alles Böse traue ich dir zu: darum will ich von dir das Gute.
 
@@ -3030,7 +3073,8 @@ Vom Lande der Bildung
 
 Zu weit hinein flog ich in die Zukunft: ein Grauen überfiel mich.
 
-Und als ich um mich sah, siehe! da war die Zeit mein einziger Zeitgenosse.
+Und als ich um mich sah, siehe! da war die Zeit mein einziger
+Zeitgenosse.
 
 Da floh ich rückwärts, heimwärts—und immer eilender: so kam ich zu euch, ihr Gegenwärtigen, und in’s Land der Bildung.
 
@@ -3044,7 +3088,8 @@ Mit fünfzig Klexen bemalt an Gesicht und Gliedern: so sasset ihr da zu meinem S
 
 Und mit fünfzig Spiegeln um euch, die eurem Farbenspiele schmeichelten und nachredeten!
 
-Wahrlich, ihr könntet gar keine bessere Maske tragen, ihr Gegenwärtigen, als euer eignes Gesicht ist! Wer könnte euch—_erkennen_!
+Wahrlich, ihr könntet gar keine bessere Maske tragen, ihr
+Gegenwärtigen, als euer eignes Gesicht ist! Wer könnte euch—_erkennen_!
 
 Vollgeschrieben mit den Zeichen der Vergangenheit, und auch diese Zeichen überpinselt mit neuen Zeichen: also habt ihr euch gut versteckt vor allen Zeichendeutern!
 
@@ -3072,7 +3117,8 @@ Wirklichen!
 
 Alle Zeiten schwätzen wider einander in euren Geistern; und aller Zeiten Träume und Geschwätz waren wirklicher noch als euer Wachsein ist!
 
-Unfruchtbare seid ihr: _darum_ fehlt es euch an Glauben. Aber wer schaffen musste, der hatte auch immer seine Wahr-Träume und Stern-Zeichen—und glaubte an Glauben!—
+Unfruchtbare seid ihr: _darum_ fehlt es euch an Glauben. Aber wer schaffen musste, der hatte auch immer seine Wahr-Träume und
+Stern-Zeichen—und glaubte an Glauben!—
 
 Halboffne Thore seid ihr, an denen Todtengräber warten. Und das ist _eure_ Wirklichkeit: „Alles ist werth, dass es zu Grunde geht.“
 
@@ -3161,7 +3207,8 @@ Wer sich selber nicht glaubt, lügt immer.
 
 Eines Gottes Larve hängtet ihr um vor euch selber, ihr „Reinen“ : in eines Gottes Larve verkroch sich euer greulicher Ringelwurm.
 
-Wahrlich, ihr täuscht, ihr „Beschaulichen“ ! Auch Zarathustra war einst der Narr eurer göttlichen Häute; nicht errieth er das Schlangengeringel, mit denen sie gestopft waren.
+Wahrlich, ihr täuscht, ihr „Beschaulichen“ ! Auch Zarathustra war einst der Narr eurer göttlichen Häute; nicht errieth er das
+Schlangengeringel, mit denen sie gestopft waren.
 
 Eines Gottes Seele wähnte ich einst spielen zu sehn in euren Spielen, ihr Rein-Erkennenden! Keine bessere Kunst wähnte ich einst als eure Künste!
 
@@ -3263,7 +3310,8 @@ Müsste ich nicht ein Fass sein von Gedächtniss, wenn ich auch meine Gründe be
 
 Schon zuviel ist mir’s, meine Meinungen selber zu behalten; und mancher Vogel fliegt davon.
 
-Und mitunter finde ich auch ein zugezogenes Thier in meinem Taubenschlage, das mir fremd ist, und das zittert, wenn ich meine Hand darauf lege.
+Und mitunter finde ich auch ein zugezogenes Thier in meinem
+Taubenschlage, das mir fremd ist, und das zittert, wenn ich meine Hand darauf lege.
 
 Doch was sagte dir einst Zarathustra? Dass die Dichter zuviel lügen?—Aber auch Zarathustra ist ein Dichter.
 
@@ -3347,9 +3395,11 @@ Also sprach Zarathustra.
 
 Von grossen Ereignissen
 
-Es giebt eine Insel im Meere—unweit den glückseligen Inseln Zarathustra’s—auf welcher beständig ein Feuerberg raucht; von der sagt das Volk, und sonderlich sagen es die alten Weibchen aus dem Volke, dass sie wie ein Felsblock vor das Thor der Unterwelt gestellt sei: durch den Feuerberg selber aber führe der schmale Weg abwärts, der zu diesem Thore der Unterwelt geleite.
+Es giebt eine Insel im Meere—unweit den glückseligen Inseln
+Zarathustra’s—auf welcher beständig ein Feuerberg raucht; von der sagt das Volk, und sonderlich sagen es die alten Weibchen aus dem Volke, dass sie wie ein Felsblock vor das Thor der Unterwelt gestellt sei: durch den Feuerberg selber aber führe der schmale Weg abwärts, der zu diesem Thore der Unterwelt geleite.
 
-Um jene Zeit nun, als Zarathustra auf den glückseligen Inseln weilte, geschah es, dass ein Schiff an der Insel Anker warf, auf welcher der rauchende Berg steht; und seine Mannschaft gieng an’s Land, um Kaninchen zu schiessen. Gegen die Stunde des Mittags aber, da der Capitän und seine Leute wieder beisammen waren, sahen sie plötzlich durch die Luft einen Mann auf sich zukommen, und eine Stimme sagte deutlich: „es ist Zeit! Es ist die höchste Zeit!“ Wie die Gestalt ihnen aber am nächsten war—sie flog aber schnell gleich einem Schatten vorbei, in der Richtung, wo der Feuerberg lag—da erkannten sie mit grösster Bestürzung, dass es Zarathustra sei; denn sie hatten ihn Alle schon gesehn, ausgenommen der Capitän selber, und sie liebten ihn, wie das Volk liebt: also dass zu gleichen Theilen Liebe und Scheu beisammen sind.
+Um jene Zeit nun, als Zarathustra auf den glückseligen Inseln weilte, geschah es, dass ein Schiff an der Insel Anker warf, auf welcher der rauchende Berg steht; und seine Mannschaft gieng an’s Land, um
+Kaninchen zu schiessen. Gegen die Stunde des Mittags aber, da der Capitän und seine Leute wieder beisammen waren, sahen sie plötzlich durch die Luft einen Mann auf sich zukommen, und eine Stimme sagte deutlich: „es ist Zeit! Es ist die höchste Zeit!“ Wie die Gestalt ihnen aber am nächsten war—sie flog aber schnell gleich einem Schatten vorbei, in der Richtung, wo der Feuerberg lag—da erkannten sie mit grösster Bestürzung, dass es Zarathustra sei; denn sie hatten ihn Alle schon gesehn, ausgenommen der Capitän selber, und sie liebten ihn, wie das Volk liebt: also dass zu gleichen Theilen Liebe und Scheu beisammen sind.
 
 „Seht mir an! sagte der alte Steuermann, da fährt Zarathustra zur Hölle!“—
 
@@ -3357,7 +3407,8 @@ Um die gleiche Zeit, als diese Schiffer an der Feuerinsel landeten, lief das Ger
 
 Also entstand eine Unruhe; nach drei Tagen aber kam zu dieser Unruhe die Geschichte der Schiffsleute hinzu—und nun sagte alles Volk, dass der Teufel Zarathustra geholt habe. Seine jünger lachten zwar ob dieses Geredes; und einer von ihnen sagte sogar: „eher glaube ich noch, dass Zarathustra sich den Teufel geholt hat.“ Aber im Grunde der Seele waren sie Alle voll Besorgniss und Sehnsucht: so war ihre Freude gross, als am fünften Tage Zarathustra unter ihnen erschien.
 
-Und diess ist die Erzählung von Zarathustra’s Gespräch mit dem Feuerhunde.
+Und diess ist die Erzählung von Zarathustra’s Gespräch mit dem
+Feuerhunde.
 
 Die Erde, sagte er, hat eine Haut; und diese Haut hat Krankheiten. Eine dieser Krankheiten heisst zum Beispiel: „Mensch.“
 
@@ -3369,13 +3420,15 @@ Was es mit dem Feuerhund auf sich hat, weiss ich nun; und insgleichen mit all de
 
 Heraus mit dir, Feuerhund, aus deiner Tiefe! rief ich, und bekenne, wie tief diese Tiefe ist! Woher ist das, was du da heraufschnaubst?
 
-Du trinkst reichlich am Meere: das verräth deine versalzte Beredsamkeit! Fürwahr, für einen Hund der Tiefe nimmst du deine Nahrung zu sehr von der Oberfläche!
+Du trinkst reichlich am Meere: das verräth deine versalzte
+Beredsamkeit! Fürwahr, für einen Hund der Tiefe nimmst du deine Nahrung zu sehr von der Oberfläche!
 
 Höchstens für den Bauchredner der Erde halt’ ich dich: und immer, wenn ich Umsturz- und Auswurf-Teufel reden hörte, fand ich sie gleich dir: gesalzen, lügnerisch und flach.
 
 Ihr versteht zu brüllen und mit Asche zu verdunkeln! Ihr seid die besten Grossmäuler und lerntet sattsam die Kunst, Schlamm heiss zu sieden.
 
-Wo ihr seid, da muss stets Schlamm in der Nähe sein, und viel Schwammichtes, Höhlichtes, Eingezwängtes: das will in die Freiheit.
+Wo ihr seid, da muss stets Schlamm in der Nähe sein, und viel
+Schwammichtes, Höhlichtes, Eingezwängtes: das will in die Freiheit.
 
 „Freiheit“ brüllt ihr Alle am liebsten: aber ich verlernte den Glauben an „grosse Ereignisse,“ sobald viel Gebrüll und Rauch um sie herum ist.
 
@@ -3407,7 +3460,8 @@ Endlich wurde er stiller, und sein Keuchen liess nach; sobald er aber stille war
 
 „Du ärgerst dich, Feuerhund: also habe ich über dich Recht!
 
-Und dass ich auch noch Recht behalte, so höre von einem andern Feuerhunde: der spricht wirklich aus dem Herzen der Erde.
+Und dass ich auch noch Recht behalte, so höre von einem andern
+Feuerhunde: der spricht wirklich aus dem Herzen der Erde.
 
 Gold haucht sein Athem und goldigen Regen: so will’s das Herz ihm. Was ist ihm Asche und Rauch und heisser Schleim noch!
 
@@ -3467,7 +3521,8 @@ Hört mir doch den Traum, den ich träumte, ihr Freunde, und helft mir seinen Si
 
 Ein Räthsel ist er mir noch, dieser Traum; sein Sinn ist verborgen in ihm und eingefangen und fliegt noch nicht über ihn hin mit freien Flügeln.
 
-Allem Leben hatte ich abgesagt, so träumte mir. Zum Nacht- und Grabwächter war ich worden, dort auf der einsamen Berg-Burg des Todes.
+Allem Leben hatte ich abgesagt, so träumte mir. Zum Nacht- und
+Grabwächter war ich worden, dort auf der einsamen Berg-Burg des Todes.
 
 Droben hütete ich seine Särge: voll standen die dumpfen Gewölbe von solchen Siegeszeichen. Aus gläsernen Särgen blickte mich überwundenes Leben an.
 
@@ -3537,11 +3592,13 @@ Als Zarathustra eines Tags über die grosse Brücke gieng, umringten ihn die Kr�
 
 „Siehe, Zarathustra! Auch das Volk lernt von dir und gewinnt Glauben an deine Lehre: aber dass es ganz dir glauben soll, dazu bedarf es noch Eines—du musst erst noch uns Krüppel überreden! Hier hast du nun eine schöne Auswahl und wahrlich, eine Gelegenheit mit mehr als Einem Schopfe! Blinde kannst du heilen und Lahme laufen machen; und Dem, der zuviel hinter sich hat, könntest du wohl auch ein Wenig abnehmen:—das, meine ich, wäre die rechte Art, die Krüppel an Zarathustra glauben zu machen!“
 
-Zarathustra aber erwiderte Dem, der da redete, also: „Wenn man dem Bucklichten seinen Buckel nimmt, so nimmt man ihm seinen Geist—also lehrt das Volk. Und wenn man dem Blinden seine Augen giebt, so sieht er zuviel schlimme Dinge auf Erden: also dass er Den verflucht, der ihn heilte. Der aber, welcher den Lahmen laufen macht, der thut ihm den grössten Schaden an: denn kaum kann er laufen, so gehn seine Laster mit ihm durch—also lehrt das Volk über Krüppel. Und warum sollte Zarathustra nicht auch vom Volke lernen, wenn das Volk von Zarathustra lernt?
+Zarathustra aber erwiderte Dem, der da redete, also: „Wenn man dem Bucklichten seinen Buckel nimmt, so nimmt man ihm seinen Geist—also lehrt das Volk. Und wenn man dem Blinden seine Augen giebt, so sieht er zuviel schlimme Dinge auf Erden: also dass er Den verflucht, der ihn heilte. Der aber, welcher den Lahmen laufen macht, der thut ihm den grössten Schaden an: denn kaum kann er laufen, so gehn seine Laster mit ihm durch—also lehrt das Volk über Krüppel. Und warum sollte
+Zarathustra nicht auch vom Volke lernen, wenn das Volk von Zarathustra lernt?
 
 Das ist mir aber das Geringste, seit ich unter Menschen bin, dass ich sehe: „Diesem fehlt ein Auge und jenem ein Ohr und einem Dritten das Bein, und Andre giebt es, die verloren die Zunge oder die Nase oder den Kopf.“
 
-Ich sehe und sah Schlimmeres und mancherlei so Abscheuliches, dass ich nicht von Jeglichem reden und von Einigem nicht einmal schweigen möchte: nämlich Menschen, denen es an Allem fehlt, ausser dass sie Eins zuviel haben—Menschen, welche Nichts weiter sind als ein grosses Auge, oder ein grosses Maul oder ein grosser Bauch oder irgend etwas Grosses,—umgekehrte Krüppel heisse ich Solche.
+Ich sehe und sah Schlimmeres und mancherlei so Abscheuliches, dass ich nicht von Jeglichem reden und von Einigem nicht einmal schweigen möchte: nämlich Menschen, denen es an Allem fehlt, ausser dass sie Eins zuviel haben—Menschen, welche Nichts weiter sind als ein grosses Auge, oder ein grosses Maul oder ein grosser Bauch oder irgend etwas
+Grosses,—umgekehrte Krüppel heisse ich Solche.
 
 Und als ich aus meiner Einsamkeit kam und zum ersten Male über diese Brücke gieng: da traute ich meinen Augen nicht und sah hin, und wieder hin, und sagte endlich: „das ist ein Ohr! Ein Ohr, so gross wie ein Mensch!“ Ich sah noch besser hin: und wirklich, unter dem Ohre bewegte sich noch Etwas, das zum Erbarmen klein und ärmlich und schmächtig war.
 Und wahrhaftig, das ungeheure Ohr sass auf einem kleinen dünnen Stiele,—der Stiel aber war ein Mensch! Wer ein Glas vor das Auge nahm, konnte sogar noch ein kleines neidisches Gesichtchen erkennen; auch, dass ein gedunsenes Seelchen am Stiele baumelte. Das Volk sagte mir aber, das grosse Ohr sei nicht nur ein Mensch, sondern ein grosser Mensch, ein Genie. Aber ich glaubte dem Volke niemals, wenn es von grossen Menschen redete—und behielt meinen Glauben bei, dass es ein umgekehrter Krüppel sei, der an Allem zu wenig und an Einem zu viel habe.“
@@ -3550,7 +3607,8 @@ Als Zarathustra so zu dem Bucklichten geredet hatte und zu Denen, welchen er Mun
 
 „Wahrlich, meine Freunde, ich wandle unter den Menschen wie unter den Bruchstücken und Gliedmaassen von Menschen!
 
-Diess ist meinem Auge das Fürchterliche, dass ich den Menschen zertrümmert finde und zerstreuet wie über ein Schlacht- und Schlächterfeld hin.
+Diess ist meinem Auge das Fürchterliche, dass ich den Menschen zertrümmert finde und zerstreuet wie über ein Schlacht- und
+Schlächterfeld hin.
 
 Und flüchtet mein Auge vom Jetzt zum Ehemals: es findet immer das
 Gleiche: Bruchstücke und Gliedmaassen und grause Zufälle—aber keine
@@ -3713,7 +3771,8 @@ Auch unter Menschen giebt es schöne Brut heisser Sonne und viel Wunderwürdiges
 
 Zwar, wie eure Weisesten mir nicht gar so weise erschienen: so fand ich auch der Menschen Bosheit unter ihrem Rufe.
 
-Und oft fragte ich mit Kopfschütteln: Warum noch klappern, ihr Klapperschlangen?
+Und oft fragte ich mit Kopfschütteln: Warum noch klappern, ihr
+Klapperschlangen?
 
 Wahrlich, es giebt auch für das Böse noch eine Zukunft! Und der heisseste Süden ist noch nicht entdeckt für den Menschen.
 
@@ -3820,7 +3879,8 @@ Der Stolz der Jugend ist noch auf dir, spät bist du jung geworden: aber wer zum
 
 Und ich besann mich lange und zitterte. Endlich aber sagte ich, was ich zuerst sagte: „Ich will nicht.“
 
-Da geschah ein Lachen um mich. Wehe, wie diess Lachen mir die Eingeweide zerriss und das Herz aufschlitzte!
+Da geschah ein Lachen um mich. Wehe, wie diess Lachen mir die
+Eingeweide zerriss und das Herz aufschlitzte!
 
 Und es sprach zum letzten Male zu mir: „Oh Zarathustra, deine Früchte sind reif, aber du bist nicht reif für deine Früchte!
 
@@ -3884,7 +3944,8 @@ Von sich _absehn_ lernen ist nöthig, um _Viel_ zu sehn:—diese Härte thut jed
 
 Wer aber mit den Augen zudringlich ist als Erkennender, wie sollte der von allen Dingen mehr als ihre vorderen Gründe sehn!
 
-Du aber, oh Zarathustra, wolltest aller Dinge Grund schaun und Hintergrund: so musst du schon über dich selber steigen,—hinan, hinauf, bis du auch deine Sterne noch _unter_ dir hast!
+Du aber, oh Zarathustra, wolltest aller Dinge Grund schaun und
+Hintergrund: so musst du schon über dich selber steigen,—hinan, hinauf, bis du auch deine Sterne noch _unter_ dir hast!
 
 Ja! Hinab auf mich selber sehn und noch auf meine Sterne: das erst hiesse mir mein _Gipfel_, das blieb mir noch zurück als mein _letzter_ Gipfel!—“
 
@@ -3910,19 +3971,22 @@ Schlaftrunken und fremd blickt sein Auge nach mir.
 Aber es athmet warm, das fühle ich. Und ich fühle auch, dass es träumt.
 Es windet sieh träumend auf harten Kissen.
 
-Horch! Horch! Wie es stöhnt von bösen Erinnerungen! Oder bösen Erwartungen?
+Horch! Horch! Wie es stöhnt von bösen Erinnerungen! Oder bösen
+Erwartungen?
 
 Ach, ich bin traurig mit dir, du dunkles Ungeheuer, und mir selber noch gram um deinetwillen.
 
 Ach, dass meine Hand nicht Stärke genug hat! Gerne, wahrlich, möchte ich dich von bösen Träumen erlösen!—
 
-Und indem Zarathustra so sprach, lachte er mit Schwermuth und Bitterkeit über sich selber. „Wie! Zarathustra! sagte er, willst du noch dem Meere Trost singen?
+Und indem Zarathustra so sprach, lachte er mit Schwermuth und
+Bitterkeit über sich selber. „Wie! Zarathustra! sagte er, willst du noch dem Meere Trost singen?
 
 Ach, du liebreicher Narr Zarathustra, du Vertrauens-Überseliger! Aber so warst du immer: immer kamst du vertraulich zu allem Furchtbaren.
 
 Jedes Ungethüm wolltest du noch streicheln. Ein Hauch warmen Athems, ein Wenig weiches Gezottel an der Tatze—: und gleich warst du bereit, es zu lieben und zu locken.
 
-Die _Liebe_ ist die Gefahr des Einsamsten, die Liebe zu Allem, wenn es nur lebt! Zum Lachen ist wahrlich meine Narrheit und meine Bescheidenheit in der Liebe!“—
+Die _Liebe_ ist die Gefahr des Einsamsten, die Liebe zu Allem, wenn es nur lebt! Zum Lachen ist wahrlich meine Narrheit und meine
+Bescheidenheit in der Liebe!“—
 
 Also sprach Zarathustra und lachte dabei zum andern Male: da aber gedachte er seiner verlassenen Freunde—, und wie als ob er sich mit seinen Gedanken an ihnen vergangen habe, zürnte er sich ob seiner Gedanken. Und alsbald geschah es, dass der Lachende weinte:—vor Zorn und Sehnsucht weinte Zarathustra bitterlich.
 
@@ -3930,7 +3994,8 @@ Vom Gesicht und Räthsel
 
 1.
 
-Als es unter den Schiffsleuten ruchbar wurde, dass Zarathustra auf dem Schiffe sei,—denn es war ein Mann zugleich mit ihm an Bord gegangen, der von den glückseligen Inseln kam—da entstand eine grosse Neugierde und Erwartung. Aber Zarathustra schwieg zwei Tage und war kalt und taub vor Traurigkeit, also, dass er weder auf Blicke noch auf Fragen antwortete. Am Abende aber des zweiten Tages that er seine Ohren wieder auf, ob er gleich noch schwieg: denn es gab viel Seltsames und Gefährliches auf diesem Schiffe anzuhören, welches weither kam und noch weiterhin wollte. Zarathustra aber war ein Freund aller Solchen, die weite Reisen thun und nicht ohne Gefahr leben mögen. Und siehe! zuletzt wurde ihm im Zuhören die eigne Zunge gelöst, und das Eis seines Herzens brach: —da begann er also zu reden:
+Als es unter den Schiffsleuten ruchbar wurde, dass Zarathustra auf dem Schiffe sei,—denn es war ein Mann zugleich mit ihm an Bord gegangen, der von den glückseligen Inseln kam—da entstand eine grosse Neugierde und Erwartung. Aber Zarathustra schwieg zwei Tage und war kalt und taub vor Traurigkeit, also, dass er weder auf Blicke noch auf Fragen antwortete. Am Abende aber des zweiten Tages that er seine Ohren wieder auf, ob er gleich noch schwieg: denn es gab viel Seltsames und
+Gefährliches auf diesem Schiffe anzuhören, welches weither kam und noch weiterhin wollte. Zarathustra aber war ein Freund aller Solchen, die weite Reisen thun und nicht ohne Gefahr leben mögen. Und siehe! zuletzt wurde ihm im Zuhören die eigne Zunge gelöst, und das Eis seines Herzens brach: —da begann er also zu reden:
 
 Euch, den kühnen Suchern, Versuchern, und wer je sich mit listigen Segeln auf furchtbare Meere einschiffte,—
 
@@ -4023,7 +4088,8 @@ Als ich Kind war, in fernster Kindheit:
 Kopf nach Oben, zitternd, in stillster Mitternacht, wo auch Hunde an
 Gespenster glauben:
 
-—also dass es mich erbarmte. Eben nämlich gieng der volle Mond, todtschweigsam, über das Haus, eben stand er still, eine runde Gluth,—still auf flachem Dache, gleich als auf fremdem Eigenthume:—
+—also dass es mich erbarmte. Eben nämlich gieng der volle Mond, todtschweigsam, über das Haus, eben stand er still, eine runde
+Gluth,—still auf flachem Dache, gleich als auf fremdem Eigenthume:—
 
 darob entsetzte sich damals der Hund: denn Hunde glauben an Diebe und Gespenster. Und als ich wieder so heulen hörte, da erbarmte es mich abermals.
 
@@ -4041,7 +4107,8 @@ Meine Hand riss die Schlange und riss:—umsonst! sie riss die Schlange nicht au
 
 Den Kopf ab! Beiss zu!“—so schrie es aus mir, mein Grauen, mein Hass, mein Ekel, mein Erbarmen, all mein Gutes und Schlimmes schrie mit Einem Schrei aus mir.—
 
-Ihr Kühnen um mich! Ihr Sucher, Versucher, und wer von euch mit listigen Segeln sich in unerforschte Meere einschiffte! Ihr Räthsel-Frohen!
+Ihr Kühnen um mich! Ihr Sucher, Versucher, und wer von euch mit listigen Segeln sich in unerforschte Meere einschiffte! Ihr
+Räthsel-Frohen!
 
 So rathet mir doch das Räthsel, das ich damals schaute, so deutet mir doch das Gesicht des Einsamsten!
 
@@ -4091,7 +4158,8 @@ Dort, wo die Stürme hinab in’s Meer stürzen, und des Gebirgs Rüssel Wasser 
 
 Erkannt und geprüft soll er werden, darauf, ob er meiner Art und Abkunft ist,—ob er eines langen Willens Herr sei, schweigsam, auch wenn er redet, und nachgebend also, dass er im Geben _nimmt_:—
 
-—dass er einst mein Gefährte werde und ein Mitschaffender und Mitfeiernder Zarathustra’s—: ein Solcher, der mir meinen Willen auf meine Tafeln schreibt: zu aller Dinge vollerer Vollendung.
+—dass er einst mein Gefährte werde und ein Mitschaffender und
+Mitfeiernder Zarathustra’s—: ein Solcher, der mir meinen Willen auf meine Tafeln schreibt: zu aller Dinge vollerer Vollendung.
 
 Und um seinetwillen und seines Gleichen muss ich selber _mich_ vollenden: darum weiche ich jetzt meinem Glücke aus und biete mich allem Unglücke an—zu _meiner_ letzten Prüfung und Erkenntniss.
 
@@ -4107,7 +4175,8 @@ Aber brütend lag die Sonne meiner Liebe auf mir, im eignen Safte kochte Zarathu
 
 Nach Frost und Winter gelüstete mich schon: „oh dass Frost und Winter mich wieder knacken und knirschen machten!“ seufzte ich:—da stiegen eisige Nebel aus mir auf.
 
-Meine Vergangenheit brach ihm Gräber, manch lebendig begrabner Schmerz wachte auf—: ausgeschlafen hatte er sich nur, versteckt in Leichen-Gewänder.
+Meine Vergangenheit brach ihm Gräber, manch lebendig begrabner Schmerz wachte auf—: ausgeschlafen hatte er sich nur, versteckt in
+Leichen-Gewänder.
 
 Also rief mir Alles in Zeichen zu: „es ist Zeit!“—Aber ich—hörte nicht: bis endlich mein Abgrund sich rührte und mein Gedanke mich biss.
 
@@ -4116,7 +4185,8 @@ Ach, abgründlicher Gedanke, der du _mein_ Gedanke bist! Wann finde ich die Stä
 Bis zur Kehle hinauf klopft mir das Herz, wenn ich dich graben höre!
 Dein Schweigen noch will mich würgen, du abgründlich Schweigender!
 
-Noch wagte ich niemals, dich _herauf_ zu rufen: genug schon, dass ich dich mit mir—trug! Noch war ich nicht stark genug zum letzten Löwen-Übermuthe und -Muthwillen.
+Noch wagte ich niemals, dich _herauf_ zu rufen: genug schon, dass ich dich mit mir—trug! Noch war ich nicht stark genug zum letzten
+Löwen-Übermuthe und -Muthwillen.
 
 Genug des Furchtbaren war mir immer schon deine Schwere: aber einst soll ich noch die Stärke finden und die Löwen-Stimme, die dich herauf ruft!
 
@@ -4158,7 +4228,8 @@ Wir sind Freunde von Anbeginn: uns ist Gram und Grauen und Grund gemeinsam; noch
 
 Wir reden nicht zu einander, weil wir zu Vieles wissen—: wir schweigen uns an, wir lächeln uns unser Wissen zu.
 
-Bist du nicht das Licht zu meinem Feuer? Hast du nicht die Schwester-Seele zu meiner Einsicht?
+Bist du nicht das Licht zu meinem Feuer? Hast du nicht die
+Schwester-Seele zu meiner Einsicht?
 
 Zusammen lernten wir Alles; zusammen lernten wir über uns zu uns selber aufsteigen und wolkenlos lächeln:—
 
@@ -4202,7 +4273,8 @@ Diesen Übermuth und diese Narrheit stellte ich an die Stelle jenes Willens, als
 
 Ein _Wenig_ Vernunft zwar, ein Same der Weisheit zerstreut von Stern zu Stern,—dieser Sauerteig ist allen Dingen eingemischt: um der Narrheit willen ist Weisheit allen Dingen eingemischt!
 
-Ein Wenig Weisheit ist schon möglich; aber diese selige Sicherheit fand ich an allen Dingen: dass sie lieber noch auf den Füssen des Zufalls—_tanzen_.
+Ein Wenig Weisheit ist schon möglich; aber diese selige Sicherheit fand ich an allen Dingen: dass sie lieber noch auf den Füssen des
+Zufalls—_tanzen_.
 
 Oh Himmel über mir, du Reiner! Hoher! Das ist mir nun deine Reinheit, dass es keine ewige Vernunft-Spinne und -Spinnennetze giebt:—
 
@@ -4311,7 +4383,8 @@ Klug sind sie, ihre Tugenden haben kluge Finger. Aber ihnen fehlen die Fäuste, 
 
 Tugend ist ihnen das, was bescheiden und zahm macht: damit machten sie den Wolf zum Hunde und den Menschen selber zu des Menschen bestem Hausthiere.
 
-„Wir setzten unsern Stuhl in die _Mitte_—das sagt mir ihr Schmunzeln—und ebenso weit weg von sterbenden Fechtern wie von vergnügten Säuen.“
+„Wir setzten unsern Stuhl in die _Mitte_—das sagt mir ihr
+Schmunzeln—und ebenso weit weg von sterbenden Fechtern wie von vergnügten Säuen.“
 
 Diess aber ist—_Mittelmässigkeit_: ob es schon Mässigkeit heisst.—
 
@@ -4363,7 +4436,8 @@ Ach, dass ihr mein Wort verstündet: „thut immerhin, was ihr wollt,—aber sei
 
 Doch was rede ich, wo Niemand _meine_ Ohren hat! Es ist hier noch eine Stunde zu früh für mich.
 
-Mein eigner Vorläufer bin ich unter diesem Volke, mein eigner Hahnen-Ruf durch dunkle Gassen.
+Mein eigner Vorläufer bin ich unter diesem Volke, mein eigner
+Hahnen-Ruf durch dunkle Gassen.
 
 Aber _ihre_ Stunde kommt! Und es kommt auch die meine! Stündlich werden sie kleiner, ärmer, unfruchtbarer,—armes Kraut! armes Erdreich!
 
@@ -4421,7 +4495,8 @@ Mal thun!
 
 Ein gutes muthwilliges Ding ist auch das lange Schweigen und gleich dem Winter-Himmel blicken aus lichtem rundäugichten Antlitze:—
 
-—gleich ihm seine Sonne verschweigen und seinen unbeugsamen Sonnen-Willen: wahrlich, diese Kunst und diesen Winter-Muthwillen lernte ich _gut_!
+—gleich ihm seine Sonne verschweigen und seinen unbeugsamen
+Sonnen-Willen: wahrlich, diese Kunst und diesen Winter-Muthwillen lernte ich _gut_!
 
 Meine liebste Bosheit und Kunst ist es, dass mein Schweigen lernte, sich nicht durch Schweigen zu verrathen.
 
@@ -4496,9 +4571,11 @@ Sie sind kalt und suchen sich Wärme bei gebrannten Wassern; sie sind erhitzt un
 
 Alle Lüste und Laster sind hier zu Hause; aber es giebt hier auch Tugendhafte, es giebt viel anstellige angestellte Tugend:—
 
-Viel anstellige Tugend mit Schreibfingern und hartem Sitz- und Warte-Fleische, gesegnet mit kleinen Bruststernen und ausgestopften steisslosen Töchtern.
+Viel anstellige Tugend mit Schreibfingern und hartem Sitz- und
+Warte-Fleische, gesegnet mit kleinen Bruststernen und ausgestopften steisslosen Töchtern.
 
-Es giebt hier auch viel Frömmigkeit und viel gläubige Speichel-Leckerei, Schmeichel-Bäckerei vor dem Gott der Heerschaaren.
+Es giebt hier auch viel Frömmigkeit und viel gläubige
+Speichel-Leckerei, Schmeichel-Bäckerei vor dem Gott der Heerschaaren.
 
 „Von Oben“ her träufelt ja der Stern und der gnädige Speichel; nach Oben hin sehnt sich jeder sternenlose Busen.
 
@@ -4549,7 +4626,8 @@ Also sprach Zarathustra; und er blickte die grosse Stadt an, seufzte und schwieg
 
 Mich ekelt auch dieser grossen Stadt und nicht nur dieses Narren. Hier und dort ist Nichts zu bessern, Nichts zu bösern.
 
-Wehe dieser grossen Stadt!—Und ich wollte, ich sähe schon die Feuersäule, in der sie verbrannt wird!
+Wehe dieser grossen Stadt!—Und ich wollte, ich sähe schon die
+Feuersäule, in der sie verbrannt wird!
 
 Denn solche Feuersäulen müssen dem grossen Mittage vorangehn. Doch diess hat seine Zeit und sein eigenes Schicksal.—
 
@@ -4641,7 +4719,8 @@ Nachtwächtern.
 
 „Ja! Ja! Der Glaube macht ihn selig, der Glaube an ihn. Das ist so die Art alter Leute! So geht’s uns auch!“—
 
-—Also sprachen zu einander die zwei alten Nachtwächter und Lichtscheuchen, und tuteten darauf betrübt in ihre Hörner: so geschah’s gestern Nachts an der Garten-Mauer.
+—Also sprachen zu einander die zwei alten Nachtwächter und
+Lichtscheuchen, und tuteten darauf betrübt in ihre Hörner: so geschah’s gestern Nachts an der Garten-Mauer.
 
 Mir aber wand sich das Herz vor Lachen und wollte brechen und wusste nicht, wohin? und sank in’s Zwerchfell.
 
@@ -4681,9 +4760,11 @@ Hier aber bist du bei dir zu Heim und Hause; hier kannst du Alles hinausreden un
 
 Hier kommen alle Dinge liebkosend zu deiner Rede und schmeicheln dir: denn sie wollen auf deinem Rücken reiten. Auf jedem Gleichniss reitest du hier zu jeder Wahrheit.
 
-Aufrecht und aufrichtig darfst du hier zu allen Dingen reden: und wahrlich, wie Lob klingt es ihren Ohren, dass Einer mit allen Dingen—gerade redet!
+Aufrecht und aufrichtig darfst du hier zu allen Dingen reden: und wahrlich, wie Lob klingt es ihren Ohren, dass Einer mit allen
+Dingen—gerade redet!
 
-Ein Anderes aber ist Verlassensein. Denn, weisst du noch, oh Zarathustra? Als damals dein Vogel über dir schrie, als du im Walde standest, unschlüssig, wohin? unkundig, einem Leichnam nahe:—
+Ein Anderes aber ist Verlassensein. Denn, weisst du noch, oh
+Zarathustra? Als damals dein Vogel über dir schrie, als du im Walde standest, unschlüssig, wohin? unkundig, einem Leichnam nahe:—
 
 —als du sprachst: mögen mich meine Thiere führen! Gefährlicher fand ich’s unter Menschen, als unter Thieren:—_Das_ war Verlassenheit!
 
@@ -4703,7 +4784,8 @@ Denn offen ist es bei dir und hell; und auch die Stunden laufen hier auf leichte
 
 Hier springen mir alles Seins Worte und Wort-Schreine auf: alles Sein will hier Wort werden, alles Werden will hier von mir reden lernen.
 
-Da unten aber—da ist alles Reden umsonst! Da ist Vergessen und Vorübergehn die beste Weisheit: _Das_—lernte ich nun!
+Da unten aber—da ist alles Reden umsonst! Da ist Vergessen und
+Vorübergehn die beste Weisheit: _Das_—lernte ich nun!
 
 Wer Alles bei den Menschen begreifen wollte, der müsste Alles angreifen. Aber dazu habe ich zu reinliche Hände.
 
@@ -4721,7 +4803,8 @@ Alles bei ihnen redet, Nichts geräth mehr und kommt zu Ende. Alles gackert, abe
 
 Alles bei ihnen redet, Alles wird zerredet. Und was gestern noch zu hart war für die Zeit selber und ihren Zahn: heute hängt es zerschabt und zernagt aus den Mäulern der Heutigen.
 
-Alles bei ihnen redet, Alles wird verrathen. Und was einst Geheimniss hiess und Heimlichkeit tiefer Seelen, heute gehört es den Gassen-Trompetern und andern Schmetterlingen.
+Alles bei ihnen redet, Alles wird verrathen. Und was einst Geheimniss hiess und Heimlichkeit tiefer Seelen, heute gehört es den
+Gassen-Trompetern und andern Schmetterlingen.
 
 Oh Menschenwesen, du wunderliches! Du Lärm auf dunklen Gassen! Nun liegst du wieder hinter mir:—meine grösste Gefahr liegt hinter mir!
 
@@ -4741,7 +4824,8 @@ Sonderlich Die, welche sich „die Guten“  heissen, fand ich als die giftigste
 
 Wer unter den Guten lebt, den lehrt Mitleid lügen. Mitleid macht dumpfe Luft allen freien Seelen. Die Dummheit der Guten nämlich ist unergründlich.
 
-Mich selber verbergen und meinen Reichthum—_das_ lernte ich da unten: denn jeden fand ich noch arm am Geiste. Das war der Lug meines Mitleidens, dass ich bei jedem wusste,
+Mich selber verbergen und meinen Reichthum—_das_ lernte ich da unten: denn jeden fand ich noch arm am Geiste. Das war der Lug meines
+Mitleidens, dass ich bei jedem wusste,
 
 —dass ich jedem es ansah und anroch, was ihm Geistes _genug_ und was ihm schon Geistes _zuviel_ war!
 
@@ -4761,7 +4845,8 @@ Von den drei Bösen
 
 1.
 
-Im Traum, im letzten Morgentraume stand ich heut auf einem Vorgebirge,—jenseits der Welt, hielt eine Wage und _wog_ die Welt.
+Im Traum, im letzten Morgentraume stand ich heut auf einem
+Vorgebirge,—jenseits der Welt, hielt eine Wage und _wog_ die Welt.
 
 Oh dass zu früh mir die Morgenröthe kam: die glühte mich wach, die
 Eifersüchtige! Eifersüchtig ist sie immer auf meine
@@ -4833,7 +4918,8 @@ Herrschsucht: doch wer hiesse es _Sucht_, wenn das Hohe hinab nach
 Macht gelüstet! Wahrlich, nichts Sieches und Süchtiges ist an solchem
 Gelüsten und Niedersteigen!
 
-Dass die einsame Höhe sich nicht ewig vereinsame und selbst begnüge; dass der Berg zu Thale komme und die Winde der Höhe zu den Niederungen:—
+Dass die einsame Höhe sich nicht ewig vereinsame und selbst begnüge; dass der Berg zu Thale komme und die Winde der Höhe zu den
+Niederungen:—
 
 Oh wer fände den rechten Tauf- und Tugendnamen für solche Sehnsucht! „Schenkende Tugend“—so nannte das Unnennbare einst Zarathustra.
 
@@ -4857,7 +4943,8 @@ Das scheue Misstrauen gilt ihr gering, und Jeder, wer Schwüre statt Blicke und 
 
 Geringer noch gilt ihr der Schnell-Gefällige, der Hündische, der gleich auf dem Rücken liegt, der Demüthige; und auch Weisheit giebt es, die demüthig und hündisch und fromm und schnellgefällig ist.
 
-Verhasst ist ihr gar und ein Ekel, wer nie sich wehren will, wer giftigen Speichel und böse Blicke hinunterschluckt, der All-zu-Geduldige, Alles-Dulder, Allgenügsame: das nämlich ist die knechtische Art.
+Verhasst ist ihr gar und ein Ekel, wer nie sich wehren will, wer giftigen Speichel und böse Blicke hinunterschluckt, der
+All-zu-Geduldige, Alles-Dulder, Allgenügsame: das nämlich ist die knechtische Art.
 
 Ob Einer vor Göttern und göttlichen Fusstritten knechtisch ist, ob vor Menschen und blöden Menschen-Meinungen: _alle_ Knechts-Art speit sie an, diese selige Selbstsucht!
 
@@ -5015,7 +5102,8 @@ Wahrlich, gleich Busspredigern und Narrn schrie ich Zorn und Zeter über all ihr
 
 Meine weise Sehnsucht schrie und lachte also aus mir, die auf Bergen geboren ist, eine wilde Weisheit wahrlich!—meine grosse flügelbrausende Sehnsucht.
 
-Und oft riss sie mich fort und hinauf und hinweg und mitten im Lachen: da flog ich wohl schaudernd, ein Pfeil, durch sonnentrunkenes Entzücken:
+Und oft riss sie mich fort und hinauf und hinweg und mitten im Lachen: da flog ich wohl schaudernd, ein Pfeil, durch sonnentrunkenes
+Entzücken:
 
 —hinaus in ferne Zukünfte, die kein Traum noch sah, in heissere Süden, als je sich Bildner träumten: dorthin, wo Götter tanzend sich aller Kleider schämen:—
 
@@ -5061,7 +5149,8 @@ Der Sonne lernte ich Das ab, wenn sie hinabgeht, die Überreiche: Gold schüttet
 
 —also, dass der ärmste Fischer noch mit _goldenem_ Ruder rudert! Diess nämlich sah ich einst und wurde der Thränen nicht satt im Zuschauen.—
 
-Der Sonne gleich will auch Zarathustra untergehn: nun sitzt er hier und wartet, alte zerbrochne Tafeln um sich und auch neue Tafeln,—halbbeschriebene.
+Der Sonne gleich will auch Zarathustra untergehn: nun sitzt er hier und wartet, alte zerbrochne Tafeln um sich und auch neue
+Tafeln,—halbbeschriebene.
 
 4.
 
@@ -5195,7 +5284,8 @@ Nicht, dass euer Geschlecht an Höfen höfisch wurde, und ihr lerntet, bunt, ein
 
 Nicht auch, dass ein Geist, den sie heilig nennen, eure Vorfahren in gelobte Länder führte, die _ich_ nicht lobe: denn wo der schlimmste aller Bäume wuchs, das Kreuz,—an dem Lande ist Nichts zu loben!—
 
-—und wahrlich, wohin dieser „heilige Geist“ auch seine Ritter führte, immer liefen bei solchen Zügen—Ziegen und Gänse und Kreuz- und Querköpfe _voran_!—
+—und wahrlich, wohin dieser „heilige Geist“ auch seine Ritter führte, immer liefen bei solchen Zügen—Ziegen und Gänse und Kreuz- und
+Querköpfe _voran_!—
 
 Oh meine Brüder, nicht zurück soll euer Adel schauen, sondern _hinaus_!
 Vertriebene sollt ihr sein aus allen Vater- und Urväterländern!
@@ -5279,7 +5369,8 @@ Auch durch Mauern bläst mein freier Athem, und hinein in Gefängnisse und einge
 
 Wollen befreit: denn Wollen ist Schaffen: so lehre ich. Und _nur_ zum Schaffen sollt ihr lernen!
 
-Und auch das Lernen sollt ihr erst von mir _lernen_, das Gut-Lernen!—Wer Ohren hat, der höre!
+Und auch das Lernen sollt ihr erst von mir _lernen_, das
+Gut-Lernen!—Wer Ohren hat, der höre!
 
 17.
 
@@ -5287,7 +5378,8 @@ Da steht der Nachen,—dort hinüber geht es vielleicht in’s grosse Nichts.—
 
 Niemand von euch will in den Todes-Nachen einsteigen! Wieso wollt ihr dann _Welt-Müde_ sein!
 
-Weltmüde! Und noch nicht einmal Erd-Entrückte wurdet ihr! Lüstern fand ich euch immer noch nach Erde, verliebt noch in die eigne Erd-Müdigkeit!
+Weltmüde! Und noch nicht einmal Erd-Entrückte wurdet ihr! Lüstern fand ich euch immer noch nach Erde, verliebt noch in die eigne
+Erd-Müdigkeit!
 
 Nicht umsonst hängt euch die Lippe herab:—ein kleiner Erden-Wunsch sitzt noch darauf! Und im Auge—schwimmt da nicht ein Wölkchen unvergessner Erden-Lust?
 
@@ -5299,7 +5391,8 @@ Ihr Welt-Müden aber! Ihr Erden-Faulen! Euch soll man mit Ruthen streichen! Mit 
 
 Denn: seid ihr nicht Kranke und verlebte Wichte, deren die Erde müde ist, so seid ihr schlaue Faulthiere oder naschhafte verkrochene Lust-Katzen. Und wollt ihr nicht wieder lustig _laufen_, so sollt ihr—dahinfahren!
 
-An Unheilbaren soll man nicht Arzt sein wollen: also lehrt es Zarathustra:—so sollt ihr dahinfahren!
+An Unheilbaren soll man nicht Arzt sein wollen: also lehrt es
+Zarathustra:—so sollt ihr dahinfahren!
 
 Aber es gehört mehr _Muth_ dazu, ein Ende zu machen, als einen neuen Vers: das wissen alle Ärzte und Dichter.—
 
@@ -5311,7 +5404,8 @@ Seht hier diesen Verschmachtenden! Nur eine Spanne weit ist er noch von seinem Z
 
 Vor Müdigkeit gähnt er Weg und Erde und Ziel und sich selber an: keinen Schritt will er noch weiter thun,—dieser Tapfere!
 
-Nun glüht die Sonne auf ihn, und die Hunde lecken nach seinem Schweisse: aber er liegt da in seinem Trotze und will lieber verschmachten:—
+Nun glüht die Sonne auf ihn, und die Hunde lecken nach seinem
+Schweisse: aber er liegt da in seinem Trotze und will lieber verschmachten:—
 
 —eine Spanne weit von seinem Ziele verschmachten! Wahrlich, ihr werdet ihn noch an den Haaren in seinen Himmel ziehen müssen,—diesen Helden!
 
@@ -5321,7 +5415,8 @@ Lasst ihn liegen, bis er von selber wach wird, bis er von selber alle Müdigkeit
 
 Nur, meine Brüder, dass ihr die Hunde von ihm scheucht, die faulen Schleicher, und all das schwärmende Geschmeiss:—
 
-—all das schwärmende Geschmeiss der „Gebildeten“ , das sich am Schweisse jedes Helden—gütlich thut!—
+—all das schwärmende Geschmeiss der „Gebildeten“ , das sich am
+Schweisse jedes Helden—gütlich thut!—
 
 19.
 
@@ -5438,7 +5533,8 @@ Das Erdbeben macht neue Quellen offenbar. Im Erdbeben alter Völker brechen neue
 
 Und wer da ruft: „Siehe hier ein Brunnen für viele Durstige, Ein Herz für viele Sehnsüchtige, Ein Wille für viele Werkzeuge“ :—um den sammelt sich ein _Volk_, das ist: viel Versuchende.
 
-Wer befehlen kann, wer gehorchen muss—Das wird da versucht! Ach, mit welch langem Suchen und Rathen und Missrathen und Lernen und Neu-Versuchen!
+Wer befehlen kann, wer gehorchen muss—Das wird da versucht! Ach, mit welch langem Suchen und Rathen und Missrathen und Lernen und
+Neu-Versuchen!
 
 Die Menschen-Gesellschaft: die ist ein Versuch, so lehre ich’s,—ein langes Suchen: sie sucht aber den Befehlenden!—
 
@@ -5530,7 +5626,8 @@ Und deine letzte Grösse, mein Wille, spare dir für dein Letztes auf,—dass du
 
 Ach, wessen Auge dunkelte nicht in dieser trunkenen Dämmerung! Ach, wessen Fuss taumelte nicht und verlernte im Siege—stehen!—
 
-—Dass ich einst bereit und reif sei im grossen Mittage: bereit und reif gleich glühendem Erze, blitzschwangrer Wolke und schwellendem Milch-Euter:—
+—Dass ich einst bereit und reif sei im grossen Mittage: bereit und reif gleich glühendem Erze, blitzschwangrer Wolke und schwellendem
+Milch-Euter:—
 
 —bereit zu mir selber und zu meinem verborgensten Willen: ein Bogen brünstig nach seinem Pfeile, ein Pfeil brünstig nach seinem Sterne:—
 
@@ -5567,7 +5664,8 @@ Heil mir! Heran! Gieb die Hand—ha! lass! Haha!—Ekel, Ekel, Ekel—wehe mir!
 
 2.
 
-Kaum aber hatte Zarathustra diese Worte gesprochen, da stürzte er nieder gleich einem Todten und blieb lange wie ein Todter. Als er aber wieder zu sich kam, da war er bleich und zitterte und blieb liegen und wollte lange nicht essen noch trinken. Solches Wesen dauerte an ihm sieben Tage; seine Thiere verliessen ihn aber nicht bei Tag und Nacht, es sei denn, dass der Adler ausflog, Speise zu holen. Und was er holte und zusammenraubte, das legte er auf Zarathustra’s Lager: also dass Zarathustra endlich unter gelben und rothen Beeren, Trauben, Rosenäpfeln, wohlriechendem Krautwerke und Pinien-Zapfen lag. Zu seinen Füssen aber waren zwei Lämmer gebreitet, welche der Adler mit Mühe ihren Hirten abgeraubt hatte.
+Kaum aber hatte Zarathustra diese Worte gesprochen, da stürzte er nieder gleich einem Todten und blieb lange wie ein Todter. Als er aber wieder zu sich kam, da war er bleich und zitterte und blieb liegen und wollte lange nicht essen noch trinken. Solches Wesen dauerte an ihm sieben Tage; seine Thiere verliessen ihn aber nicht bei Tag und Nacht, es sei denn, dass der Adler ausflog, Speise zu holen. Und was er holte und zusammenraubte, das legte er auf Zarathustra’s Lager: also dass Zarathustra endlich unter gelben und rothen Beeren, Trauben,
+Rosenäpfeln, wohlriechendem Krautwerke und Pinien-Zapfen lag. Zu seinen Füssen aber waren zwei Lämmer gebreitet, welche der Adler mit Mühe ihren Hirten abgeraubt hatte.
 
 Endlich, nach sieben Tagen, richtete sich Zarathustra auf seinem Lager auf, nahm einen Rosenapfel in die Hand, roch daran und fand seinen Geruch lieblich. Da glaubten seine Thiere, die Zeit sei gekommen, mit ihm zu reden.
 
@@ -5620,7 +5718,8 @@ Wenn der grosse Mensch schreit—: flugs läuft der kleine hinzu; und die Zunge 
 
 Der kleine Mensch, sonderlich der Dichter—wie eifrig klagt er das Leben in Worten an! Hört hin, aber überhört mir die Lust nicht, die in allem Anklagen ist!
 
-Solche Ankläger des Lebens: die überwindet das Leben mit einem Augenblinzeln. „Du liebst mich? sagt die Freche; warte noch ein Wenig, noch habe ich für dich nicht Zeit.“
+Solche Ankläger des Lebens: die überwindet das Leben mit einem
+Augenblinzeln. „Du liebst mich? sagt die Freche; warte noch ein Wenig, noch habe ich für dich nicht Zeit.“
 
 Der Mensch ist gegen sich selber das grausamste Thier; und bei Allem, was sich „Sünder“ und „Kreuzträger“ und „Büsser“ heisst, überhört mir die Wollust nicht, die in diesem Klagen und Anklagen ist!
 
@@ -5682,7 +5781,8 @@ Du lehrst, dass es ein grosses Jahr des Werdens giebt, ein Ungeheuer von grossem
 
 Und wenn du jetzt sterben wolltest, oh Zarathustra: siehe, wir wissen auch, wie du da zu dir sprechen würdest:—aber deine Thiere bitten dich, dass du noch nicht sterbest!
 
-Du würdest sprechen und ohne Zittern, vielmehr aufathmend vor Seligkeit: denn eine grosse Schwere und Schwüle wäre von dir genommen, du Geduldigster!—
+Du würdest sprechen und ohne Zittern, vielmehr aufathmend vor
+Seligkeit: denn eine grosse Schwere und Schwüle wäre von dir genommen, du Geduldigster!—
 
 „Nun sterbe und schwinde ich, würdest du sprechen, und im Nu bin ich ein Nichts. Die Seelen sind so sterblich wie die Leiber.
 
@@ -5694,7 +5794,8 @@ Ich komme wieder, mit dieser Sonne, mit dieser Erde, mit diesem Adler, mit diese
 Grössten und auch im Kleinsten, dass ich wieder aller Dinge ewige
 Wiederkunft lehre,—
 
-—dass ich wieder das Wort spreche vom grossen Erden- und Menschen-Mittage, dass ich wieder den Menschen den Übermenschen künde.
+—dass ich wieder das Wort spreche vom grossen Erden- und
+Menschen-Mittage, dass ich wieder den Menschen den Übermenschen künde.
 
 Ich sprach mein Wort, ich zerbreche an meinem Wort: so will es mein ewiges Loos -, als Verkündiger gehe ich zu Grunde!
 
@@ -5889,7 +5990,8 @@ Also sprach Zarathustra.
     „—will tiefe, tiefe Ewigkeit!“
         Zwölf!
 
-Die sieben Siegel (Oder: das Ja- und Amen-Lied)
+Die sieben Siegel
+(Oder: das Ja- und Amen-Lied)
 
 1.
 
@@ -5941,7 +6043,8 @@ Denn ich liebe dich, oh Ewigkeit!
 
 4.
 
-Wenn ich je vollen Zuges trank aus jenem schäumenden Würz- und Mischkruge, in dem alle Dinge gut gemischt sind:
+Wenn ich je vollen Zuges trank aus jenem schäumenden Würz- und
+Mischkruge, in dem alle Dinge gut gemischt sind:
 
 Wenn meine Hand je Fernstes zum Nächsten goss und Feuer zu Geist und Lust zu Leid und Schlimmstes zum Gütigsten:
 
@@ -5975,7 +6078,8 @@ Denn ich liebe dich, oh Ewigkeit!
 
 Wenn meine Tugend eines Tänzers Tugend ist, und ich oft mit beiden Füssen in gold-smaragdenes Entzücken sprang:
 
-Wenn meine Bosheit eine lachende Bosheit ist, heimisch unter Rosenhängen und Lilien-Hecken:
+Wenn meine Bosheit eine lachende Bosheit ist, heimisch unter
+Rosenhängen und Lilien-Hecken:
 
 —im Lachen nämlich ist alles Böse bei einander, aber heilig- und losgesprochen durch seine eigne Seligkeit:—
 
@@ -6005,7 +6109,8 @@ Denn ich liebe dich, oh Ewigkeit!
 
 Vierter und letzter Theil
 
-Ach, wo in der Welt geschahen grössere Thorheiten, als bei den Mitleidigen? Und was in der Weit stiftete mehr Leid, als die Thorheiten der Mitleidigen?
+Ach, wo in der Welt geschahen grössere Thorheiten, als bei den
+Mitleidigen? Und was in der Weit stiftete mehr Leid, als die Thorheiten der Mitleidigen?
     Wehe allen Liebenden, die nicht noch eine Höhe haben, welche über
     ihrem Mitleiden ist!
     Also sprach der Teufel einst zu mir: „auch Gott hat seine Hölle:
@@ -6019,7 +6124,9 @@ Das Honig-Opfer
 
 —Und wieder liefen Monde und Jahre über Zarathustra’s Seele, und er achtete dessen nicht; sein Haar aber wurde weiss. Eines Tages, als er auf einem Steine vor seiner Höhle sass und still hinausschaute,—man schaut aber dort auf das Meer hinaus, und hinweg über gewundene Abgründe—da giengen seine Thiere nachdenklich um ihn herum und stellten sich endlich vor ihn hin.
 
-„Oh Zarathustra, sagten sie, schaust du wohl aus nach deinem Glücke?“—„Was liegt am Glücke! antwortete er, ich trachte lange nicht mehr nach Glücke, ich trachte nach meinem Werke.“—„Oh Zarathustra, redeten die Thiere abermals, Das sagst du als Einer, der des Guten übergenug hat. Liegst du nicht in einem himmelblauen See von Glück?“—„Ihr Schalks-Narren, antwortete Zarathustra und lächelte, wie gut wähltet ihr das Gleichniss! Aber ihr wisst auch, dass mein Glück schwer ist und nicht wie eine flüssige Wasserwelle: es drängt mich und will nicht von mir und thut gleich geschmolzenem Peche.“—
+„Oh Zarathustra, sagten sie, schaust du wohl aus nach deinem
+Glücke?“—„Was liegt am Glücke! antwortete er, ich trachte lange nicht mehr nach Glücke, ich trachte nach meinem Werke.“—„Oh Zarathustra, redeten die Thiere abermals, Das sagst du als Einer, der des Guten übergenug hat. Liegst du nicht in einem himmelblauen See von
+Glück?“—„Ihr Schalks-Narren, antwortete Zarathustra und lächelte, wie gut wähltet ihr das Gleichniss! Aber ihr wisst auch, dass mein Glück schwer ist und nicht wie eine flüssige Wasserwelle: es drängt mich und will nicht von mir und thut gleich geschmolzenem Peche.“—
 
 Da giengen die Thiere wieder nachdenklich um ihn herum und stellten sich dann abermals vor ihn hin. „Oh Zarathustra, sagten sie, _daher_ also kommt es, dass du selber immer gelber und dunkler wirst, obschon dein Haar weiss und flächsern aussehen will? Siehe doch, du sitzest in deinem Peche!“—„Was sagt ihr da, meine Thiere, sagte Zarathustra und lachte dazu, wahrlich, ich lästerte als ich von Peche sprach. Wie mir geschieht, so geht es allen Früchten, die reif werden. Es ist der _Honig_ in meinen Adern, der mein Blut dicker und auch meine Seele stiller macht.“—„So wird es sein, oh Zarathustra, antworteten die Thiere und drängten sich an ihn; willst du aber nicht heute auf einen hohen Berg steigen? Die Luft ist rein, und man sieht heute mehr von der Welt als jemals.“—„Ja, meine Thiere, antwortete er, ihr rathet trefflich und mir nach dem Herzen: ich will heute auf einen hohen Berg steigen! Aber sorgt, dass dort Honig mir zur Hand sei, gelber, weisser, guter, eisfrischer Waben-Goldhonig. Denn wisset, ich will droben das Honig-Opfer bringen.“—
 
@@ -6033,11 +6140,13 @@ Und als ich nach Honig begehrte, begehrte ich nur nach Köder und süssem Seime 
 
 —nach dem besten Köder, wie er Jägern und Fischfängern noththut. Denn wenn die Welt wie ein dunkler Thierwald ist und aller wilden Jäger Lustgarten, so dünkt sie mich noch mehr und lieber ein abgründliches reiches Meer,
 
-—ein Meer voll bunter Fische und Krebse, nach dem es auch Götter gelüsten möchte, dass sie an ihm zu Fischern würden und zu Netz-Auswerfern: so reich ist die Welt an Wunderlichem, grossem und kleinem!
+—ein Meer voll bunter Fische und Krebse, nach dem es auch Götter gelüsten möchte, dass sie an ihm zu Fischern würden und zu
+Netz-Auswerfern: so reich ist die Welt an Wunderlichem, grossem und kleinem!
 
 Sonderlich die Menschen-Welt, das Menschen-Meer:—nach _dem_ werfe ich nun meine goldene Angelruthe aus und spreche: thue dich auf, du Menschen-Abgrund!
 
-Thue dich auf und wirf mir deine Fische und Glitzer-Krebse zu! Mit meinem besten Köder ködere ich mir heute die wunderlichsten Menschen-Fische!
+Thue dich auf und wirf mir deine Fische und Glitzer-Krebse zu! Mit meinem besten Köder ködere ich mir heute die wunderlichsten
+Menschen-Fische!
 
 —mein Glück selber werfe ich hinaus in alle Weiten und Fernen, zwischen
 Aufgang, Mittag und Niedergang, ob nicht an meinem Glücke viele
@@ -6105,13 +6214,16 @@ Der Wahrsager aber antwortete nicht auf die Angst Zarathustra’s, sondern horch
 
 Aber wenn du auch vor mir tanzen wolltest und alle deine Seitensprünge springen: Niemand soll mir doch sagen dürfen: „Siehe, hier tanzt der letzte frohe Mensch!“
 
-Umsonst käme Einer auf diese Höhe, der den hier suchte: Höhlen fände er wohl und Hinter-Höhlen, Verstecke für Versteckte, aber nicht Glücks-Schachte und Schatzkammern und neue Glücks-Goldadern.
+Umsonst käme Einer auf diese Höhe, der den hier suchte: Höhlen fände er wohl und Hinter-Höhlen, Verstecke für Versteckte, aber nicht
+Glücks-Schachte und Schatzkammern und neue Glücks-Goldadern.
 
-Glück—wie fände man wohl das Glück bei solchen Vergrabenen und Einsiedlern! Muss ich das letzte Glück noch auf glückseligen Inseln suchen und ferne zwischen vergessenen Meeren?
+Glück—wie fände man wohl das Glück bei solchen Vergrabenen und
+Einsiedlern! Muss ich das letzte Glück noch auf glückseligen Inseln suchen und ferne zwischen vergessenen Meeren?
 
 Aber Alles ist gleich, es lohnt sich Nichts, es hilft kein Suchen, es giebt auch keine glückseligen Inseln mehr!“—
 
-Also seufzte der Wahrsager; bei seinem letzten Seufzer aber wurde Zarathustra wieder hell und sicher, gleich Einem, der aus einem tiefen Schlunde an’s Licht kommt. „Nein! Nein! Drei Mal Nein! rief er mit starker Stimme und strich sich den Bart—_Das_ weiss ich besser! Es giebt noch glückselige Inseln! Stille _davon_, du seufzender Trauersack!
+Also seufzte der Wahrsager; bei seinem letzten Seufzer aber wurde Zarathustra wieder hell und sicher, gleich Einem, der aus einem tiefen Schlunde an’s Licht kommt. „Nein! Nein! Drei Mal Nein! rief er mit starker Stimme und strich sich den Bart—_Das_ weiss ich besser! Es giebt noch glückselige Inseln! Stille _davon_, du seufzender
+Trauersack!
 
 Höre _davon_ auf zu plätschern, du Regenwolke am Vormittag! Stehe ich denn nicht schon da, nass von deiner Trübsal und begossen wie ein Hund?
 
@@ -6189,7 +6301,8 @@ Mit dem Schwerte dieses Wortes zerhaust du unsres Herzens dickste Finsterniss. D
 
 Es giebt kein härteres Unglück in allem Menschen-Schicksale, als wenn die Mächtigen der Erde nicht auch die ersten Menschen sind. Da wird Alles falsch und schief und ungeheuer.
 
-Und wenn sie gar die letzten sind und mehr Vieh als Mensch: da steigt und steigt der Pöbel im Preise, und endlich spricht gar die Pöbel-Tugend: „siehe, ich allein bin Tugend!“—
+Und wenn sie gar die letzten sind und mehr Vieh als Mensch: da steigt und steigt der Pöbel im Preise, und endlich spricht gar die
+Pöbel-Tugend: „siehe, ich allein bin Tugend!“—
 
 Was hörte ich eben? antwortete Zarathustra; welche Weisheit bei
 Königen! Ich bin entzückt, und, wahrlich, schon gelüstet’s mich, einen
@@ -6200,9 +6313,12 @@ Wohlauf!
 
 (Hier aber geschah es, dass auch der Esel zu Worte kam: er sagte aber deutlich und mit bösem Willen I-A.)
 
-Einstmals—ich glaub’, im Jahr des Heiles Eins— Sprach die Sibylle, trunken sonder Weins: „Weh, nun geht’s schief!
+Einstmals—ich glaub’, im Jahr des Heiles Eins—
+Sprach die Sibylle, trunken sonder Weins:
+„Weh, nun geht’s schief!
 Verfall! Verfall! Nie sank die Welt so tief!
-Rom sank zur Hure und zur Huren-Bude, Rom’s Caesar sank zum Vieh, Gott selbst—ward Jude!“
+Rom sank zur Hure und zur Huren-Bude,
+Rom’s Caesar sank zum Vieh, Gott selbst—ward Jude!“
 
 2.
 
@@ -6218,7 +6334,8 @@ Niemand sprach je so kriegerische Worte: „Was ist gut? Tapfer sein ist gut. De
 
 Oh Zarathustra, unsrer Väter Blut rührte sich bei solchen Worten in unserm Leibe: das war wie die Rede des Frühlings zu alten Weinfässern.
 
-Wenn die Schwerter durcheinander liefen gleich rothgefleckten Schlangen, da wurden unsre Väter dem Leben gut; alles Friedens Sonne dünkte sie flau und lau, der lange Frieden aber machte Scham.
+Wenn die Schwerter durcheinander liefen gleich rothgefleckten
+Schlangen, da wurden unsre Väter dem Leben gut; alles Friedens Sonne dünkte sie flau und lau, der lange Frieden aber machte Scham.
 
 Wie sie seufzten, unsre Väter, wenn sie an der Wand blitzblanke ausgedorrte Schwerter sahen! Denen gleich dürsteten sie nach Krieg. Ein Schwert nämlich will Blut trinken und funkelt vor Begierde.“—
 
@@ -6276,9 +6393,11 @@ Lieber Nichts wissen, als Vieles halb wissen! Lieber ein Narr sein auf eigne Fau
 
 —was liegt daran, ob er gross oder klein ist? Ob er Sumpf oder Himmel heisst? Eine Hand breit Grund ist mir genung: wenn er nur wirklich Grund und Boden ist!
 
-—eine Hand breit Grund: darauf kann man stehn. In der rechten Wissen-Gewissenschaft giebt es nichts Grosses und nichts Kleines.“
+—eine Hand breit Grund: darauf kann man stehn. In der rechten
+Wissen-Gewissenschaft giebt es nichts Grosses und nichts Kleines.“
 
-„So bist du vielleicht der Erkenner des Blutegels? fragte Zarathustra; und du gehst dem Blutegel nach bis auf die letzten Gründe, du Gewissenhafter?“
+„So bist du vielleicht der Erkenner des Blutegels? fragte Zarathustra; und du gehst dem Blutegel nach bis auf die letzten Gründe, du
+Gewissenhafter?“
 
 „Oh Zarathustra, antwortete der Getretene, das wäre ein Ungeheures, wie dürfte ich mich dessen unterfangen!
 
@@ -6423,8 +6542,10 @@ Oh komm zurück!
 All meine Thränen-Bäche laufen
 Zu dir den Lauf!
 
-Und meine letzte Herzens-Flamme— _Dir_ glüht sie auf!
-Oh komm zurück, Mein unbekannter Gott! Mein Schmerz!
+Und meine letzte Herzens-Flamme—
+_Dir_ glüht sie auf!
+Oh komm zurück,
+Mein unbekannter Gott! Mein Schmerz!
 Mein letztes Glück!
 
 2.
@@ -6485,7 +6606,8 @@ Aber sprich, was suchst du hier in _meinen_ Wäldern und Felsen? Und wenn du _mi
 
 Also sprach Zarathustra, und seine Augen funkelten. Der alte Zauberer schwieg eine Weile, dann sagte er: „Versuchte ich dich? Ich—suche nur.
 
-Oh Zarathustra, ich suche einen Ächten, Rechten, Einfachen, Eindeutigen, einen Menschen aller Redlichkeit, ein Gefäss der Weisheit, einen Heiligen der Erkenntniss, einen grossen Menschen!
+Oh Zarathustra, ich suche einen Ächten, Rechten, Einfachen,
+Eindeutigen, einen Menschen aller Redlichkeit, ein Gefäss der Weisheit, einen Heiligen der Erkenntniss, einen grossen Menschen!
 
 Weisst du es denn nicht, oh Zarathustra? Ich suche Zarathustra.“
 
@@ -6586,7 +6708,8 @@ Aber wohlan! So oder so, so und so—er ist dahin! Er gieng meinen Ohren und Aug
 
 Ich liebe Alles, was hell blickt und redlich redet. Aber er—du weisst es ja, du alter Priester, es war Etwas von deiner Art an ihm, von Priester-Art—er war vieldeutig.
 
-Er war auch undeutlich. Was hat er uns darob gezürnt, dieser Zornschnauber, dass wir ihn schlecht verstanden Aber warum sprach er nicht reinlicher?
+Er war auch undeutlich. Was hat er uns darob gezürnt, dieser
+Zornschnauber, dass wir ihn schlecht verstanden Aber warum sprach er nicht reinlicher?
 
 Und lag es an unsern Ohren, warum gab er uns Ohren, die ihn schlecht hörten? War Schlamm in unsern Ohren, wohlan! wer legte ihn hinein?
 
@@ -6628,9 +6751,11 @@ Auf dem ganzen Wege aber frohlockte er in seinem Herzen und war dankbar. „Welc
 
 An deren Worten will ich lange nun kauen gleich als an guten Körnern; klein soll mein Zahn sie mahlen und malmen, bis sie mir wie Milch in die Seele fliessen!“—
 
-Als aber der Weg wieder um einen Felsen bog, veränderte sich mit Einem Male die Landschaft, und Zarathustra trat in ein Reich des Todes. Hier starrten schwarze und rothe Klippen empor: kein Gras, kein Baum, keine Vogelstimme. Es war nämlich ein Thal, welches alle Thiere mieden, auch die Raubthiere-, nur dass eine Art hässlicher, dicker, grüner Schlangen, wenn sie alt wurden, hierher kamen, um zu sterben. Darum nannten diess Thal die Hirten: Schlangen-Tod.
+Als aber der Weg wieder um einen Felsen bog, veränderte sich mit Einem Male die Landschaft, und Zarathustra trat in ein Reich des Todes. Hier starrten schwarze und rothe Klippen empor: kein Gras, kein Baum, keine Vogelstimme. Es war nämlich ein Thal, welches alle Thiere mieden, auch die Raubthiere-, nur dass eine Art hässlicher, dicker, grüner
+Schlangen, wenn sie alt wurden, hierher kamen, um zu sterben. Darum nannten diess Thal die Hirten: Schlangen-Tod.
 
-Zarathustra aber versank in eine schwarze Erinnerung, denn ihm war, als habe er schon ein Mal in diesem Thal gestanden. Und vieles Schwere legte sich ihm über den Sinn: also, dass er langsam gieng und immer langsamer und endlich still stand. Da aber sahe er, als er die Augen aufthat, Etwas, das am Wege sass, gestaltet wie ein Mensch und kaum wie ein Mensch, etwas Unaussprechliches. Und mit Einem Schlage überfiel Zarathustra die grosse Scham darob, dass er so Etwas mit den Augen angesehn habe: erröthend bis hinauf an sein weisses Haar, wandte er den Blick ab und hob den Fuss, dass er diese schlimme Stelle verlasse. Da aber wurde die todte Öde laut: vom Boden auf nämlich quoll es gurgelnd und röchelnd, wie Wasser Nachts durch verstopfte Wasser-Röhren gurgelt und röchelt; und zuletzt wurde daraus eine Menschen-Stimme und Menschen-Rede:—die lautete also.
+Zarathustra aber versank in eine schwarze Erinnerung, denn ihm war, als habe er schon ein Mal in diesem Thal gestanden. Und vieles Schwere legte sich ihm über den Sinn: also, dass er langsam gieng und immer langsamer und endlich still stand. Da aber sahe er, als er die Augen aufthat, Etwas, das am Wege sass, gestaltet wie ein Mensch und kaum wie ein Mensch, etwas Unaussprechliches. Und mit Einem Schlage überfiel Zarathustra die grosse Scham darob, dass er so Etwas mit den Augen angesehn habe: erröthend bis hinauf an sein weisses Haar, wandte er den Blick ab und hob den Fuss, dass er diese schlimme Stelle verlasse. Da aber wurde die todte Öde laut: vom Boden auf nämlich quoll es gurgelnd und röchelnd, wie Wasser Nachts durch verstopfte Wasser-Röhren gurgelt und röchelt; und zuletzt wurde daraus eine Menschen-Stimme und
+Menschen-Rede:—die lautete also.
 
 „Zarathustra! Zarathustra! Rathe mein Räthsel! Sprich, sprich! Was ist _die Rache am Zeugen_?
 
@@ -6638,7 +6763,8 @@ Ich locke dich zurück, hier ist glattes Eis! Sieh zu, sieh zu, ob dein Stolz si
 
 Du dünkst dich weise, du stolzer Zarathustra! So rathe doch das Räthsel, du harter Nüsseknacker,—das Räthsel, das ich bin! So sprich doch—wer bin _ich_!“
 
-—Als aber Zarathustra diese Worte gehört hatte,—was glaubt ihr wohl, dass sich da mit seiner Seele zutrug? Das Mitleiden fiel ihn an; und er sank mit Einem Male nieder, wie ein Eichbaum, der lange vielen Holzschlägern widerstanden hat,—schwer, plötzlich, zum Schrecken selber für Die, welche ihn fällen wollten. Aber schon stand er wieder vom Boden auf, und sein Antlitz wurde hart.
+—Als aber Zarathustra diese Worte gehört hatte,—was glaubt ihr wohl, dass sich da mit seiner Seele zutrug? Das Mitleiden fiel ihn an; und er sank mit Einem Male nieder, wie ein Eichbaum, der lange vielen
+Holzschlägern widerstanden hat,—schwer, plötzlich, zum Schrecken selber für Die, welche ihn fällen wollten. Aber schon stand er wieder vom Boden auf, und sein Antlitz wurde hart.
 
 „Ich erkenne dich wohl, sprach er mit einer erzenen Stimme: du bist der Mörder Gottes! Lass mich gehn.
 
@@ -6656,7 +6782,8 @@ Sie verfolgen mich: nun bist _du_ meine letzte Zuflucht. _Nicht_ mit ihrem Hasse
 
 War nicht aller Erfolg bisher bei den Gut-Verfolgten? Und wer gut verfolgt, lernt leicht _folgen_:—ist er doch einmal—hinterher! Aber ihr _Mitleid_ ist’s—
 
-—ihr Mitleid ist’s, vor dem ich flüchte und dir zuflüchte. Oh Zarathustra, schütze mich, du meine letzte Zuflucht, du Einziger, der mich errieth:
+—ihr Mitleid ist’s, vor dem ich flüchte und dir zuflüchte. Oh
+Zarathustra, schütze mich, du meine letzte Zuflucht, du Einziger, der mich errieth:
 
 —du erriethest, wie Dem zu Muthe ist, welcher _ihn_ tödtete. Bleib! Und willst du gehn, du Ungeduldiger: geh nicht den Weg, den ich kam. _Der_ Weg ist schlecht.
 
@@ -6668,7 +6795,8 @@ Dass du aber an mir vorübergiengst, schweigend; dass du erröthetest, ich sah e
 
 Jedweder Andere hätte mir sein Almosen zugeworfen, sein Mitleiden, mit Blick und Rede. Aber dazu—bin ich nicht Bettler genug, das erriethest du—
 
-—dazu bin ich zu _reich_, reich an Grossem, an Furchtbarem, am Hässlichsten, am Unaussprechlichsten! Deine Scham, oh Zarathustra, _ehrte_ mich!
+—dazu bin ich zu _reich_, reich an Grossem, an Furchtbarem, am
+Hässlichsten, am Unaussprechlichsten! Deine Scham, oh Zarathustra, _ehrte_ mich!
 
 Mit Noth kam ich heraus aus dem Gedräng der Mitleidigen,—dass ich den
 Einzigen fände, der heute lehrt „Mitleiden ist zudringlich“—dich, oh
@@ -6714,7 +6842,8 @@ Er sah immer _mich_: an einem solchen Zeugen wollte ich Rache haben—oder selbe
 
 Der Gott, der Alles sah, _auch den Menschen_ dieser Gott musste sterben! Der Mensch _erträgt_ es nicht, dass solch ein Zeuge lebt.“
 
-Also, sprach der hässlichste Mensch. Zarathustra aber erhob sich und schickte sich an fortzugehn: denn ihn fröstelte bis in seine Eingeweide.
+Also, sprach der hässlichste Mensch. Zarathustra aber erhob sich und schickte sich an fortzugehn: denn ihn fröstelte bis in seine
+Eingeweide.
 
 „Du Unaussprechlicher, sagte er, du warntest mich vor deinem Wege. Zum
 Danke dafür lobe ich dir den meinen. Siehe, dort hinauf liegt die Höhle
@@ -6754,7 +6883,8 @@ Da sprang Zarathustra mit Eifer hinauf und drängte die Thiere auseinander, denn
 
 Dazu aber möchte ich von diesen Kühen lernen. Denn, weisst du wohl, einen halben Morgen schon rede ich ihnen zu, und eben wollten sie mir Bescheid geben. Warum doch störst du sie?
 
-So wir nicht umkehren und werden wie die Kühe, so kommen wir nicht in das Himmelreich. Wir sollten ihnen nämlich Eins ablernen: das Wiederkäuen.
+So wir nicht umkehren und werden wie die Kühe, so kommen wir nicht in das Himmelreich. Wir sollten ihnen nämlich Eins ablernen: das
+Wiederkäuen.
 
 Und wahrlich, wenn der Mensch auch die ganze Welt gewönne und lernte das Eine nicht, das Wiederkäuen: was hülfe es! Er würde nicht seine Trübsal los
 
@@ -6813,7 +6943,8 @@ Am weitesten freilich brachten es diese Kühe: die erfanden sich das Wiederkäue
 Siehe, dorthin führt der Weg zu meiner Höhle: sei diese Nacht ihr Gast.
 Und rede mit meinen Thieren vom Glück der Thiere,—
 
-—bis ich selber heimkomme. Denn jetzt ruft ein Nothschrei Mich eilig weg von dir. Auch findest du neuen Honig bei mir, eisfrischen Waben-Goldhonig: den iss!
+—bis ich selber heimkomme. Denn jetzt ruft ein Nothschrei Mich eilig weg von dir. Auch findest du neuen Honig bei mir, eisfrischen
+Waben-Goldhonig: den iss!
 
 Jetzt aber nimm flugs Abschied von deinen Kühen, du Wunderlicher!
 Lieblicher! ob es dir schon schwer werden mag. Denn es sind deine wärmsten Freunde und Lehrmeister!“—
@@ -6909,7 +7040,8 @@ Mittags
 
 —Und Zarathustra lief und lief und fand Niemanden mehr und war allein und fand immer wieder sich und genoss und schlürfte seine Einsamkeit und dachte an gute Dinge,—stundenlang. Um die Stunde des Mittags aber, als die Sonne gerade über Zarathustra’s Haupte stand, kam er an einem alten krummen und knorrichten Baume vorbei, der von der reichen Liebe eines Weinstocks rings umarmt und vor sich selber verborgen war: von dem hiengen gelbe Trauben in Fülle dem Wandernden entgegen. Da gelüstete ihn, einen kleinen Durst zu löschen und sich eine Traube abzubrechen; als er aber schon den Arm dazu ausstreckte, da gelüstete ihn etwas Anderes noch mehr: nämlich sich neben den Baum niederzulegen, um die Stunde des vollkommnen Mittags, und zu schlafen.
 
-Diess that Zarathustra; und sobald er auf dem Boden lag, in der Stille und Heimlichkeit des bunten Grases, hatte er auch schon seinen kleinen Durst vergessen und schlief ein. Denn, wie das Sprichwort Zarathustra’s sagt: Eins ist nothwendiger als das Andre. Nur dass seine Augen offen blieben:—sie wurden nämlich nicht satt, den Baum und die Liebe des Weinstocks zu sehn und zu preisen. Im Einschlafen aber sprach Zarathustra also zu seinem Herzen:
+Diess that Zarathustra; und sobald er auf dem Boden lag, in der Stille und Heimlichkeit des bunten Grases, hatte er auch schon seinen kleinen Durst vergessen und schlief ein. Denn, wie das Sprichwort Zarathustra’s sagt: Eins ist nothwendiger als das Andre. Nur dass seine Augen offen blieben:—sie wurden nämlich nicht satt, den Baum und die Liebe des Weinstocks zu sehn und zu preisen. Im Einschlafen aber sprach
+Zarathustra also zu seinem Herzen:
 
 Still! Still! Ward die Welt nicht eben vollkommen? Was geschieht mir doch?
 
@@ -6985,7 +7117,8 @@ Da sprang Zarathustra auf seine Höhle zu, und siehe! welches Schauspiel erwarte
 
 Diess Alles schaute Zarathustra mit grosser Verwunderung; dann prüfte er jeden Einzelnen seiner Gäste mit leutseliger Neugierde, las ihre Seelen ab und wunderte sich von Neuem. Inzwischen hatten sich die Versammelten von ihren Sitzen erhoben und warteten mit Ehrfurcht, dass Zarathustra reden werde. Zarathustra aber sprach also:
 
-„Ihr Verzweifelnden! Ihr Wunderlichen! Ich hörte also _euren_ Nothschrei? Und nun weiss ich auch, wo Der zu suchen ist, den ich umsonst heute suchte: der höhere Mensch—:
+„Ihr Verzweifelnden! Ihr Wunderlichen! Ich hörte also _euren_
+Nothschrei? Und nun weiss ich auch, wo Der zu suchen ist, den ich umsonst heute suchte: der höhere Mensch—:
 
 —in meiner eignen Höhle sitzt er, der höhere Mensch! Aber was wundere ich mich! Habe ich ihn nicht selber zu mir gelockt durch Honig-Opfer und listige Lockrufe meines Glücks?
 
@@ -7138,7 +7271,8 @@ Also sprach Zarathustra; der König zur Rechten aber entgegnete: „Seltsam! Ver
 
 Und wahrlich, das ist das Seltsamste an einem Weisen, wenn er zu alledem auch noch klug und kein Esel ist.“
 
-Also sprach der König zur Rechten und wunderte sich; der Esel aber sagte zu seiner Rede mit bösem Willen I-A. Diess aber war der Anfang von jener langen Mahlzeit, welche „das Abendmahl“ in den Historien-Büchern genannt wird. Bei derselben aber wurde von nichts Anderem geredet als _vom höheren Menschen_.
+Also sprach der König zur Rechten und wunderte sich; der Esel aber sagte zu seiner Rede mit bösem Willen I-A. Diess aber war der Anfang von jener langen Mahlzeit, welche „das Abendmahl“ in den
+Historien-Büchern genannt wird. Bei derselben aber wurde von nichts Anderem geredet als _vom höheren Menschen_.
 
 Vom höheren Menschen
 
@@ -7174,7 +7308,8 @@ Wohlan! Wohlauf! Ihr höheren Menschen! Nun erst kreisst der Berg der Menschen-Z
 
 Die Sorglichsten fragen heute: „wie bleibt der Mensch erhalten?“ Zarathustra aber fragt als der Einzige und Erste: „wie wird der Mensch _überwunden_?“
 
-Der Übermensch liegt mir am Herzen, _der_ ist mein Erstes und Einziges,—und _nicht_ der Mensch: nicht der Nächste, nicht der Ärmste, nicht der Leidendste, nicht der Beste—
+Der Übermensch liegt mir am Herzen, _der_ ist mein Erstes und
+Einziges,—und _nicht_ der Mensch: nicht der Nächste, nicht der Ärmste, nicht der Leidendste, nicht der Beste—
 
 Oh meine Brüder, was ich lieben kann am Menschen, das ist, dass er ein Übergang ist und ein Untergang. Und auch an euch ist vieles, das mich lieben und hoffen macht.
 
@@ -7311,7 +7446,8 @@ Geht in den Fusstapfen, wo schon eurer Väter Tugend gierig! Wie wolltet ihr hoc
 
 Wer aber Erstling sein will, sehe zu, dass er nicht auch Letztling werde! Und wo die Laster eurer Väter sind, darin sollt ihr nicht Heilige bedeuten wollen!
 
-Wessen Väter es mit Weibern hielten und mit starken Weinen und Wildschweinen: was wäre es, wenn Der von sich Keuschheit wollte?
+Wessen Väter es mit Weibern hielten und mit starken Weinen und
+Wildschweinen: was wäre es, wenn Der von sich Keuschheit wollte?
 
 Eine Narrheit wäre es! Viel, wahrlich, dünkt es mich für einen Solchen, wenn er Eines oder zweier oder dreier Weiber Mann ist.
 
@@ -7337,7 +7473,8 @@ Je höher von Art, je seltener geräth ein Ding. Ihr höheren Menschen hier, sei
 
 Seid guten Muths, was liegt daran! Wie Vieles ist noch möglich! Lernt über euch selber lachen, wie man lachen muss!
 
-Was Wunders auch, dass ihr missriethet und halb geriethet, ihr Halb-Zerbrochenen! Drängt und stösst sich nicht in euch—des Menschen _Zukunft_?
+Was Wunders auch, dass ihr missriethet und halb geriethet, ihr
+Halb-Zerbrochenen! Drängt und stösst sich nicht in euch—des Menschen _Zukunft_?
 
 Des Menschen Fernstes, Tiefstes, Sternen-Höchstes, seine ungeheure Kraft: schäumt Das nicht alles gegen einander in eurem Topfe?
 
@@ -7385,7 +7522,8 @@ Diese Krone des Lachenden, diese Rosenkranz-Krone: ich selber setzte mir diese K
 
 Zarathustra der Tänzer, Zarathustra der Leichte, der mit den Flügeln winkt, ein Flugbereiter, allen Vögeln zuwinkend, bereit und fertig, ein Selig-Leichtfertiger:—
 
-Zarathustra der Wahrsager, Zarathustra der Wahrlacher, kein Ungeduldiger, kein Unbedingter, Einer, der Sprünge und Seitensprünge liebt; ich selber setzte mir diese Krone auf!
+Zarathustra der Wahrsager, Zarathustra der Wahrlacher, kein
+Ungeduldiger, kein Unbedingter, Einer, der Sprünge und Seitensprünge liebt; ich selber setzte mir diese Krone auf!
 
 19.
 
@@ -7559,9 +7697,18 @@ An Rosen-Hängematten
 Hinsichelnd, bis sie sinken,
 Nacht-abwärts blass hinabsinken:
 
-So sank ich selber einstmals Aus meinem Wahrheits-Wahnsinne, Aus meinen Tages-Sehnsüchten, Des Tages müde, krank vom Lichte, —sank abwärts, abendwärts, schattenwärts:
-Von Einer Wahrheit Verbrannt und durstig:
-—gedenkst du noch, gedenkst du, heisses Herz, Wie da du durstetest?— Dass ich verbannt sei Von _aller_ Wahrheit, Nur Narr! Nur Dichter!
+So sank ich selber einstmals
+Aus meinem Wahrheits-Wahnsinne,
+Aus meinen Tages-Sehnsüchten,
+Des Tages müde, krank vom Lichte,
+—sank abwärts, abendwärts, schattenwärts:
+Von Einer Wahrheit
+Verbrannt und durstig:
+—gedenkst du noch, gedenkst du, heisses Herz,
+Wie da du durstetest?—
+Dass ich verbannt sei
+Von _aller_ Wahrheit,
+Nur Narr! Nur Dichter!
 
 Von der Wissenschaft
 
@@ -7571,7 +7718,8 @@ Du verfährst, du Falscher, Feiner, zu unbekannten Begierden und Wildnissen. Und
 
 Wehe allen freien Geistern, welche nicht vor _solchen_ Zauberern auf der Hut sind! Dahin ist es mit ihrer Freiheit: du lehrst und lockst zurück in Gefängnisse,—
 
-—du alter schwermüthiger Teufel, aus deiner Klage klingt eine Lockpfeife, du gleichst Solchen, welche mit ihrem Lobe der Keuschheit heimlich zu Wollüsten laden!“
+—du alter schwermüthiger Teufel, aus deiner Klage klingt eine
+Lockpfeife, du gleichst Solchen, welche mit ihrem Lobe der Keuschheit heimlich zu Wollüsten laden!“
 
 Also sprach der Gewissenhafte; der alte Zauberer aber blickte um sich, genoss seines Sieges und verschluckte darüber den Verdruss, welchen ihm der Gewissenhafte machte. „Sei still! sagte er mit bescheidener Stimme, gute Lieder wollen gut wiederhallen; nach guten Liedern soll man lange schweigen.
 
@@ -7653,7 +7801,8 @@ Damals liebte ich solcherlei Morgenland-Mädchen und andres blaues Himmelreich, 
 
 Ihr glaubt es nicht, wie artig sie dasassen, wenn sie nicht tanzten, tief, aber ohne Gedanken, wie kleine Geheimnisse, wie bebänderte Räthsel, wie Nachtisch-Nüsse—
 
-bunt und fremd fürwahr! aber ohne Wolken: Räthsel, die sich rathen lassen: solchen Mädchen zu Liebe erdachte ich damals einen Nachtisch-Psalm.“
+bunt und fremd fürwahr! aber ohne Wolken: Räthsel, die sich rathen lassen: solchen Mädchen zu Liebe erdachte ich damals einen
+Nachtisch-Psalm.“
 
 Also sprach der Wanderer und Schatten; und ehe Jemand ihm antwortete, hatte er schon die Harfe des alten Zauberers ergriffen, die Beine gekreuzt und blickte gelassen und weise um sich:—mit den Nüstern aber zog er langsam und fragend die Luft ein, wie Einer, der in neuen Ländern neue fremde Luft kostet. Darauf hob er mit einer Art Gebrüll zu singen an.
 
@@ -7831,7 +7980,8 @@ Dieser Tag ist ein Sieg: er weicht schon, er flieht, _der Geist der Schwere_, me
 
 Und enden _will_ er. Schon kommt der Abend: über das Meer her reitet er, der gute Reiter! Wie er sich wiegt, der Selige, Heimkehrende, in seinen purpurnen Sätteln!
 
-Der Himmel blickt klar dazu, die Welt liegt tief: oh all ihr Wunderlichen, die ihr zu mir kamt, es lohnt sich schon, bei mir zu leben!“
+Der Himmel blickt klar dazu, die Welt liegt tief: oh all ihr
+Wunderlichen, die ihr zu mir kamt, es lohnt sich schon, bei mir zu leben!“
 
 Also sprach Zarathustra. Und wieder kam da das Geschrei und Gelächter der höheren Menschen aus der Höhle: da begann er von Neuem.
 
@@ -7973,7 +8123,8 @@ Wie doch einem jeden von euch das Herz zappelte vor Lust und Bosheit, darob, das
 
 —dass ihr endlich wieder thatet wie Kinder thun, nämlich betetet, hände-faltetet und „lieber Gott“ sagtet!
 
-Aber nun lasst mir _diese_ Kinderstube, meine eigne Höhle, wo heute alle Kinderei zu Hause ist. Kühlt hier draussen euren heissen Kinder-Übermuth und Herzenslärm ab!
+Aber nun lasst mir _diese_ Kinderstube, meine eigne Höhle, wo heute alle Kinderei zu Hause ist. Kühlt hier draussen euren heissen
+Kinder-Übermuth und Herzenslärm ab!
 
 Freilich: so ihr nicht werdet wie die Kindlein, so kommt ihr nicht in _das_ Himmelreich. (Und Zarathustra zeigte mit den Händen nach Oben.)
 
@@ -7987,7 +8138,8 @@ Und noch einmal hob Zarathustra an zu reden. „Oh meine neuen Freunde, sprach e
 
 —ein kleiner tapferer Unsinn, irgend ein Gottesdienst und Eselsfest, irgend ein alter fröhlicher Zarathustra-Narr, ein Brausewind, der euch die Seelen hell bläst.
 
-Vergesst die Nacht und diess Eselsfest nicht, ihr höheren Menschen! _Das_ erfandet ihr bei mir, Das nehme ich als gutes Wahrzeichen,—Solcherlei erfinden nur Genesende!
+Vergesst die Nacht und diess Eselsfest nicht, ihr höheren Menschen! _Das_ erfandet ihr bei mir, Das nehme ich als gutes
+Wahrzeichen,—Solcherlei erfinden nur Genesende!
 
 Und feiert ihr es abermals, dieses Eselsfest, thut’s euch zu Liebe, thut’s auch mir zu Liebe! Und zu _meinem_ Gedächtniss!“
 
@@ -7997,7 +8149,8 @@ Das Nachtwandler-Lied
 
 1.
 
-Inzwischen aber war Einer nach dem Andern hinaus getreten, in’s Freie und in die kühle nachdenkliche Nacht; Zarathustra selber aber führte den hässlichsten Menschen an der Hand, dass er ihm seine Nacht-Welt und den grossen runden Mond und die silbernen Wasserstürze bei seiner Höhle zeige. Da standen sie endlich still bei einander, lauter alte Leute, aber mit einem getrösteten tapferen Herzen und verwundert bei sich, dass es ihnen auf Erden so wohl war; die Heimlichkeit der Nacht aber kam ihnen näher und näher an’s Herz. Und von Neuem dachte Zarathustra bei sich: „oh wie gut sie mir nun gefallen, diese höheren Menschen!“—aber er sprach es nicht aus, denn er ehrte ihr Glück und ihr Stillschweigen.—
+Inzwischen aber war Einer nach dem Andern hinaus getreten, in’s Freie und in die kühle nachdenkliche Nacht; Zarathustra selber aber führte den hässlichsten Menschen an der Hand, dass er ihm seine Nacht-Welt und den grossen runden Mond und die silbernen Wasserstürze bei seiner Höhle zeige. Da standen sie endlich still bei einander, lauter alte Leute, aber mit einem getrösteten tapferen Herzen und verwundert bei sich, dass es ihnen auf Erden so wohl war; die Heimlichkeit der Nacht aber kam ihnen näher und näher an’s Herz. Und von Neuem dachte Zarathustra bei sich: „oh wie gut sie mir nun gefallen, diese höheren
+Menschen!“—aber er sprach es nicht aus, denn er ehrte ihr Glück und ihr Stillschweigen.—
 
 Da aber geschah Das, was an jenem erstaunlichen langen Tage das Erstaunlichste war: der hässlichste Mensch begann noch ein Mal und zum letzten Mal zu gurgeln und zu schnauben, und als er es bis zu Worten gebracht hatte, siehe, da sprang eine Frage rund und reinlich aus seinem Munde, eine gute tiefe klare Frage, welche Allen, die ihm zuhörten, das Herz im Leibe bewegte.
 
@@ -8019,7 +8172,8 @@ Zarathustra aber, als sich diess mit dem hässlichsten Menschen zutrug, stand da
 
 —zwischen Vergangenem und Zukünftigem als schwere Wolke wandelnd.“ Allgemach aber, während ihn die höheren Menschen in den Armen hielten, kam er ein Wenig zu sich selber zurück und wehrte mit den Händen dem Gedränge der Verehrenden und Besorgten; doch sprach er nicht. Mit Einem Male aber wandte er schnell den Kopf, denn er schien Etwas zu hören: da legte er den Finger an den Mund und sprach: „Kommt!“
 
-Und alsbald wurde es rings still und heimlich; aus der Tiefe aber kam langsam der Klang einer Glocke herauf. Zarathustra horchte darnach, gleich den höheren Menschen; dann aber legte er zum andern Male den Finger an den Mund und sprach wiederum: „Kommt! Kommt! Es geht gen Mitternacht!“—und seine Stimme hatte sich verwandelt. Aber immer noch rührte er sich nicht von der Stelle: da wurde es noch stiller und heimlicher, und Alles horchte, auch der Esel, und Zarathustra’s Ehrenthiere, der Adler und die Schlange, insgleichen die Höhle Zarathustra’s und der grosse kühle Mond und die Nacht selber.
+Und alsbald wurde es rings still und heimlich; aus der Tiefe aber kam langsam der Klang einer Glocke herauf. Zarathustra horchte darnach, gleich den höheren Menschen; dann aber legte er zum andern Male den Finger an den Mund und sprach wiederum: „Kommt! Kommt! Es geht gen Mitternacht!“—und seine Stimme hatte sich verwandelt. Aber immer noch rührte er sich nicht von der Stelle: da wurde es noch stiller und heimlicher, und Alles horchte, auch der Esel, und Zarathustra’s Ehrenthiere, der Adler und die Schlange, insgleichen die Höhle
+Zarathustra’s und der grosse kühle Mond und die Nacht selber.
 Zarathustra aber legte zum dritten Male die Hand an den Mund und sprach:
 
 Kommt! Kommt! Kommt! Lasst uns jetzo wandeln! Es ist die Stunde: lasst uns in die Nacht wandeln!
@@ -8030,7 +8184,8 @@ Ihr höheren Menschen, es geht gen Mitternacht: da will ich euch Etwas in die Oh
 
 —so heimlich, so schrecklich, so herzlich, wie jene Mitternachts-Glocke zu mir es redet, die mehr erlebt hat als Ein Mensch:
 
-—welche schon eurer Väter Herzens-Schmerzens-Schläge abzählte—ach! ach! wie sie seufzt! wie sie im Traume lacht! die alte tiefe tiefe Mitternacht!
+—welche schon eurer Väter Herzens-Schmerzens-Schläge abzählte—ach! ach! wie sie seufzt! wie sie im Traume lacht! die alte tiefe tiefe
+Mitternacht!
 
 Still! Still! Da hört sich Manches, das am Tage nicht laut werden darf; nun aber, bei kühler Luft, da auch aller Lärm eurer Herzen stille ward,—
 
@@ -8074,11 +8229,13 @@ Süsse Leier! Süsse Leier! Ich liebe deinen Ton, deinen trunkenen Unken-Ton!—
 
 Du alte Glocke, du süsse Leier! Jeder Schmerz riss dir in’s Herz, Vaterschmerz, Väterschmerz, Urväterschmerz, deine Rede wurde reif,-
 
-—reif gleich goldenem Herbste und Nachmittage, gleich meinem Einsiedlerherzen - nun redest du: die Welt selber ward reif, die Traube bräunt,
+—reif gleich goldenem Herbste und Nachmittage, gleich meinem
+Einsiedlerherzen - nun redest du: die Welt selber ward reif, die Traube bräunt,
 
 —nun will sie sterben, vor Glück sterben. Ihr höheren Menschen, riecht ihr’s nicht? Es quillt heimlich ein Geruch herauf,
 
-—ein Duft und Geruch der Ewigkeit, ein rosenseliger, brauner Gold-Wein-Geruch von altem Glücke,
+—ein Duft und Geruch der Ewigkeit, ein rosenseliger, brauner
+Gold-Wein-Geruch von altem Glücke,
 
 von trunkenem Mitternachts-Sterbeglücke, welches singt: die Welt ist tief und tiefer als der Tag gedacht!
 
@@ -8176,10 +8333,15 @@ Singt mir nun selber das Lied, dess Name ist „Noch ein Mal“, dess Sinn ist �
 
 Oh Mensch! Gieb Acht!
 Was spricht die tiefe Mitternacht?
-„Ich schlief, ich schlief—, Aus tiefem Traum bin ich erwacht:— Die Welt ist tief, Und tiefer als der Tag gedacht.
-Tief ist ihr Weh—, Lust—tiefer noch als Herzeleid:
+„Ich schlief, ich schlief—,
+Aus tiefem Traum bin ich erwacht:—
+Die Welt ist tief,
+Und tiefer als der Tag gedacht.
+Tief ist ihr Weh—,
+Lust—tiefer noch als Herzeleid:
 Weh spricht: Vergeh!
-Doch alle Lust will Ewigkeit will tiefe, tiefe Ewigkeit!“
+Doch alle Lust will Ewigkeit
+will tiefe, tiefe Ewigkeit!“
 
 Das Zeichen
 

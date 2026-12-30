@@ -58,9 +58,11 @@ EDITED BY ΤΠ E. PAGE, c.H., ΕἸ Ὁ.
 
 eA. POST, M.A. E. H. WARMINGTON, .a., F.R.HIST.SOC.
 
-HIPPOCRATES VOL. I
+HIPPOCRATES
+VOL. I
 
-ea Υ τὰν - δι... ἐν ie Le 7 τς ᾿ WAT ἫΝ
+ea Υ τὰν - δι... ἐν ie Le 7 τς ᾿
+WAT ἫΝ
 
 HIPPOCRATES
 
@@ -70,7 +72,8 @@ BURSAR AND STEWARD OF 5. CATHARINE’S COLLEGE, CAMBRIDGE,
 CORRESPONDING MEMBER OF THE HISTORICAL SECTION
 OF THE ROYAL SOCIETY OF MEDICINE
 
-LONDON WILLIAM HEINEMANN LTD
+LONDON
+WILLIAM HEINEMANN LTD
 
 CAMBRIDGE, MASSACHUSETTS
 
@@ -78,7 +81,8 @@ HARVARD UNIVERSITY PRESS
 
 MOMLVII
 
-First printed 1923 Reprinted 1939, 1948, 1957
+First printed 1923
+Reprinted 1939, 1948, 1957
 
 Printed in Great Britain
 
@@ -90,7 +94,8 @@ ANCIENT MEDICINE wegen vet, Yelm κὸν ὦ Vie
 AIRS WATERS PLACES « . «© « «© « ὁ
 EPIDEMICS I AND III . .« .. « « .
 
-ΠΕ Η SOATH “6 0s “6 6 . 2 ὁ @ & ὦ PREORPTS te "es 0) e168 «) (a Sue (6 @
+ΠΕ Η SOATH “6 0s “6 6 . 2 ὁ @ & ὦ
+PREORPTS te "es 0) e168 «) (a Sue (6 @
 
 NGOTRIMENT Ὁ ¢ τ el οὖ δ᾽ ὁ: 8 | %
 
@@ -109,7 +114,8 @@ vii
 PREFACE
 
 the text permits, introducing as few novelties of my own as possible, and to add such comment as may bring out the permanent value of the various treatises.
-They are no longer useful as text-books, but all of us, whether medical or lay, may learn a lesson from the devotion to truth which marked the school of Cos, and from the blunders committed by theorizers who sought a short cut to knowledge without the labour of patient observation and careful experiment.
+They are no longer useful as text-books, but all of us, whether medical or lay, may learn a lesson from the devotion to truth which marked the school of
+Cos, and from the blunders committed by theorizers who sought a short cut to knowledge without the labour of patient observation and careful experiment.
 
 The present volume has been in preparation since 1910, and the actual writing has occupied all my leisure for the past three years. The time would have been longer, had it not been for the great kindness of Dr. E. T. Withington, whose name will probably appear on the title-page of one of the succeeding volumes.
 
@@ -122,7 +128,8 @@ viii
 GENERAL INTRODUCTION
 
 § 1. Greek Mepicine AND “ Hippocrates.”
-We have learned to associate, almost by instinct, the science of medicine with bacteria, with chemistry, with clinical thermometers, disinfectants, and all the apparatus of careful nursing. All such associations, if we wish even dimly to appreciate the work of Hippocrates and of his predecessors, we must endeavour to break ; we must unthink the greater part of those habits of thought which education has made second nature. The Greek knew that there were certain collections of morbid phenomena which he called diseases; that these diseases normally ran a certain course ; that their origin was not unconnected with geographical and atmospheric environment ; that the patient, in order to recover his health, must modify his ordinary mode of living. Beyond this he knew, and could know, nothing, and was compelled to fill up the blanks in his knowledge by having recourse to conjecture and hypothesis. In doing so he was obeying a human instinct which assures us that progress requires the use of stop-gaps where complete and accurate knowledge is unattainable, and that a working hypothesis, although wrong, is better than no hypothesis at all. System, an organized scheme, is of greater value than chaos. Yet however healthy such an instinct may be, it has
+We have learned to associate, almost by instinct, the science of medicine with bacteria, with chemistry, with clinical thermometers, disinfectants, and all the apparatus of careful nursing. All such associations, if we wish even dimly to appreciate the work of
+Hippocrates and of his predecessors, we must endeavour to break ; we must unthink the greater part of those habits of thought which education has made second nature. The Greek knew that there were certain collections of morbid phenomena which he called diseases; that these diseases normally ran a certain course ; that their origin was not unconnected with geographical and atmospheric environment ; that the patient, in order to recover his health, must modify his ordinary mode of living. Beyond this he knew, and could know, nothing, and was compelled to fill up the blanks in his knowledge by having recourse to conjecture and hypothesis. In doing so he was obeying a human instinct which assures us that progress requires the use of stop-gaps where complete and accurate knowledge is unattainable, and that a working hypothesis, although wrong, is better than no hypothesis at all. System, an organized scheme, is of greater value than chaos. Yet however healthy such an instinct may be, it has
 
 1x
 
@@ -134,7 +141,8 @@ Primitive man regards everything he cannot explain as the work of a god. To him 
 
 The fifth century B.c. witnessed the supreme effort of the Greeks to cast aside this incubus in all spheres of thought. They came to realize that to attribute an event to the action of a god leaves us just where we were, and that to call normal phenomena natural and abnormal divine is to introduce an unscientific dualism, in that what is divine (because mysterious) in one generation may be natural (because understood) in the next, while, on the other hand, however fully we may understand a phenomenon, there must always be a mysterious and unexplained element in it. All phenomena are equally divine and equally natural.
 
-But this realization did not come all at once, and in the science of medicine it was peculiarly slow. There is something arresting in the spread of an epidemic and in the onset of epilepsy or of a pernicious fever. It is hard for most minds, even scientific minds, not to see the working of a god in them. On the other hand, the efficacy of human means to relieve pain is so obvious that even in Homer, our first literary authority for Greek medicine, rational treatment is fully recognized.
+But this realization did not come all at once, and in the science of medicine it was peculiarly slow. There is something arresting in the spread of an epidemic and in the onset of epilepsy or of a pernicious fever. It is hard for most minds, even scientific minds, not to see the working of a god in them. On the other hand, the efficacy of human means to relieve pain is so obvious that even in
+Homer, our first literary authority for Greek medicine, rational treatment is fully recognized.
 
 As the divine origin of disease was gradually
 
@@ -145,13 +153,17 @@ GENERAL INTRODUCTION
 discarded, another element, equally disturbing, and equally opposed to the progress of scientific medicine, asserted itself. Philosophy superseded religion.
 Greek philosophy sought for uniformity in the multiplicity of phenomena, and the desire to find this uniformity led to guesswork and to neglect of fact in the attempt to frame a comprehensive theory.
 The same impulse which made Thales declare that all things are water led the writer of a treatise? in the Hippocratic Corpus to maintain that all diseases are caused by air. As Daremberg? says, “the philosophers tried to explain nature while shutting their eyes.” The first philosophers to take a serious interest in medicine were the Pythagoreans.
-Alemaeon® of Croton, although perhaps not strictly a Pythagorean, was closely connected with the sect, and appears to have exercised considerable influence upon the Hippocratic school. The founder of empirical psychology and a student of astronomy, he held that health consists of a state of balance between certain “opposites,” and disease an undue _preponderance of one of them.4 Philolaus, who flourished about 440 B.c., held that bile, blood, and phlegm were the causes of disease. In this case we have a Pythagorean philosopher who tried to include medical
+Alemaeon® of Croton, although perhaps not strictly a Pythagorean, was closely connected with the sect, and appears to have exercised considerable influence upon the Hippocratic school. The founder of empirical psychology and a student of astronomy, he held that health consists of a state of balance between certain “opposites,” and disease an undue _preponderance of one of them.4 Philolaus, who flourished about 440 B.c., held that bile, blood, and phlegm were the causes of disease. In this case we have a
+Pythagorean philosopher who tried to include medical
 
 1 The περὶ φυσῶν.
 
 2 Histoire des sciences médicales, p. 82.
 
-3 A young man in the old age of Pythagoras. See Aristotle Meta, A 986a 30. Alemaeon was more interested in medicine than in philosophy, but does not seem to have been a ‘* general pr actitioner.’
+3 A young man in the old age of Pythagoras. See Aristotle
+Meta, A 986a 30. Alemaeon was more interested in medicine
+than in philosophy, but does not seem to have been a
+‘* general pr actitioner.’
 
 4 ᾿Αλκμαίων τῆς μὲν ὑγιείας εἶναι συνεκτικὴν τὴν ἰσονομίαν τῶν δυνάμεων, ὑγροῦ, ξηροῦ, ψυχροῦ, θερμοῦ, πικροῦ, γλυκέος, καὶ τῶν λοιπῶν, τὴν δ᾽ ἐν αὐτοῖς μοναρχίαν νόσου ἀμ χυὰ φθορο- ποιὸν γὰρ ἑκατέρου μοναρχίαν. ---Αδὐῖπ5 V. 30.
 
@@ -161,9 +173,11 @@ GENERAL INTRODUCTION
 
 theory in his philosophical system.! Empedocles, who flourished somewhat earlier than Philolaus, was a “medicine-man” rather than a physician, though he is called by Galen the founder of the Italian school of medicine.?, The medical side of his teaching was partly magic and quackery.
 
-This combination of medicine and philosophy is clearly marked in the Hippocratic collection. There are some treatises which seek to explain medical phenomena by a priori assumptions, after the manner of the philosophers with their method of ὑποθέσεις or postulates; there are others which strongly oppose this method. The Roman Celsus in his preface? asserts that Hippocrates separated medicine from philosophy, and it is a fact that the best works of the Hippocratic school are as free from philosophic assumptions as they are from religious dogma. But before attempting to estimate the work of Hippocrates it is necessary to consider, not only the doctrine of the philosophers, but also the possibly pre-Hippocratic books in the Corpus. These are the Prenotions of Cos and the First Prorrhetic,4 and perhaps the treatise—in Latin and Arabic, the Greek original having mostly perished—on the number seven (περὶ ἑβδομάδων).
+This combination of medicine and philosophy is clearly marked in the Hippocratic collection. There are some treatises which seek to explain medical phenomena by a priori assumptions, after the manner of the philosophers with their method of ὑποθέσεις or postulates; there are others which strongly oppose this method. The Roman Celsus in his preface? asserts that Hippocrates separated medicine from philosophy, and it is a fact that the best works of the Hippocratic school are as free from philosophic assumptions as they are from religious dogma. But before attempting to estimate the work of Hippocrates it is necessary to consider, not only the doctrine of the philosophers, but also the possibly pre-Hippocratic books in the Corpus. These are the Prenotions of Cos and the First Prorrhetic,4 and perhaps the treatise—in
+Latin and Arabic, the Greek original having mostly perished—on the number seven (περὶ ἑβδομάδων).
 
-1 For the medical theories of Philolaus see the extracts from the recently discovered Jatrica of Menon, discussed by Diels in Hermes XXVIIL., p. 417 foll.
+1 For the medical theories of Philolaus see the extracts from the recently discovered Jatrica of Menon, discussed by
+Diels in Hermes XXVIIL., p. 417 foll.
 
 2 Galen X. 5.
 
@@ -175,7 +189,10 @@ xii
 
 GENERAL INTRODUCTION
 
-The Prenotions of Cos and the First Prorrhetic (the latter being the earlier, although both are supposed to be earlier than Hippocrates) show that in the medical school of Cos great attention was paid to the natural history of diseases, especially to the probability of a fatal or not fatal issue. The Treatise on Seven, with its marked Pythagorean characteristics, proves, if indeed it is as early as Roscher would have us believe, that even before Hippocrates disease was considered due to a disturbance in the balance of the humours, and health to a “coction” of them, while the supposed preponderance of seven doubtless exercised some influence on the later doctrine of critical days. The work may be taken to be typical of the Italian-Sicilian school of medicine, in which a priort assumptions of the “ philosophic” type were freely admitted. Besides these two schools there was also a famous one at Cnidos,! the doctrines of which are criticised in the Hippocratic treatise Regimen in Acute Diseases. The defects of this school seem to have been :-—
+The Prenotions of Cos and the First Prorrhetic (the latter being the earlier, although both are supposed to be earlier than Hippocrates) show that in the medical school of Cos great attention was paid to the natural history of diseases, especially to the probability of a fatal or not fatal issue. The Treatise on
+Seven, with its marked Pythagorean characteristics, proves, if indeed it is as early as Roscher would have us believe, that even before Hippocrates disease was considered due to a disturbance in the balance of the humours, and health to a “coction” of them, while the supposed preponderance of seven doubtless exercised some influence on the later doctrine of critical days. The work may be taken to be typical of the
+Italian-Sicilian school of medicine, in which a priort assumptions of the “ philosophic” type were freely admitted. Besides these two schools there was also a famous one at Cnidos,! the doctrines of which are criticised in the Hippocratic treatise Regimen in Acute
+Diseases. The defects of this school seem to have been :-—
 
 (1) the use of too few remedies ;
 (2) faulty or imperfect prognosis ;
@@ -183,7 +200,8 @@ The Prenotions of Cos and the First Prorrhetic (the latter being the earlier, al
 
 We may now attempt to summarize the com-
 
-1 There are several Cnidian treatises in the Corpus. See p. xxiii. The Cnidian point of view admits of defence, and their desire to classify was a really scientific instinct. I hope to treat of the Cnidians fully when I come to translate Regimen in Acute Diseases.
+1 There are several Cnidian treatises in the Corpus. See p. xxiii. The Cnidian point of view admits of defence, and their desire to classify was a really scientific instinct. I hope to treat of the Cnidians fully when I come to translate
+Regimen in Acute Diseases.
 
 2 The Coan school, on the other hand, sought for a unity in diseases. Its followers tried to combine, the Cnidians to distinguish and to note differences. See Littré 11. 202-204.
 
@@ -201,7 +219,8 @@ ponents of Greek medicine towards the end of the fifth century B.c.
 
 Now if we take the Hippocratic collection we find that in no treatise is there any superstition,' in many there is much “ philosophy’ with some sophistic rhetoric, and among the others some are merely technical handbooks, while others show signs of a great mind, dignified and reserved with all the severity of the Periclean period, which, without being distinctively original, transformed the best tendencies in Greek medicine into something which has ever since been the admiration of doctors and scientific men. It is with the last only that I am concerned at present.
 
-I shall make no attempt to fix with definite precision which treatises are to be included in this category, and 1 shall confine myself for the moment to three—Prognostic, Regimen in Acute Diseases, and Epidemics I. and 111. These show certain characteristics, which, although there is no internal clue to
+I shall make no attempt to fix with definite precision which treatises are to be included in this category, and 1 shall confine myself for the moment to three—Prognostic, Regimen in Acute Diseases, and
+Epidemics I. and 111. These show certain characteristics, which, although there is no internal clue to
 
 1 A possible exception is Decorwm, which 1 hope to discuss in Vol. II.
 
@@ -280,7 +299,9 @@ GENERAL INTRODUCTION
 In this rather rabid criticism there is a morsel of truth. The centre of interest in these treatises is certainly the disease rather than the patient. The writer is a cold observer of morbid phenomena, who has for a moment detached himself from pity for suffering. But this restraint is in reality a virtue; concentration on the subject under discussion is perhaps the first duty of a scientist. Moreover, we must not suppose that the fatally-stricken patients of the Epidemics received no treatment or nursing.
 Here and there the treatment is mentioned or hinted at,? but the writer assumes that the usual methods
 
-1 ἐς Attendre qu'il plaise ἃ la nature de nous délivrer de nos maux, ¢c’est laisser économie en proie a la douleur, c’est donner le temps aux altérations de dévorer nos viscéres, c’est, en un mot, nous conduire siirement ἃ la mort.”—Op. cit. p. 253. M. Houdart was but following the example of Asclepiades, the fashionable physician at Rome in the first century B.C., who called the Hippocratic treatment a ‘‘meditation upon death.”
+1 ἐς Attendre qu'il plaise ἃ la nature de nous délivrer de nos maux, ¢c’est laisser économie en proie a la douleur, c’est donner le temps aux altérations de dévorer nos viscéres, c’est, en un mot, nous conduire siirement ἃ la mort.”—Op. cit. p. 253. M. Houdart was but following the example of
+Asclepiades, the fashionable physician at Rome in the first century B.C., who called the Hippocratic treatment a
+‘‘meditation upon death.”
 
 2 ««Lisez les Epidémies. Si votre cceur résiste ἃ cette lecture, vous l’avez de bronze. Qui peut voir en effet de sang-froid cette foule d’infortunés conduits ἃ pas lents sur les bords de la tombe, οὰ ils finissent la plupart par tomber, apres avoir souffert durant trois ou quatre mois entiers les douleurs les plus variées et les plus aigués?”—Op. cit. p. 246.
 
@@ -292,7 +313,8 @@ GENERAL INTRODUCTION
 
 were followed, and does not mention them because they are irrelevant.
 
-The charge of callousness may be dismissed. More serious is the attack on the fundamental principle of Hippocratic medicine, that “ nature” alone can effect a cure, and that the only thing the physician can do is to allow nature a chance to work. Modern medical science has accepted this principle as an ultimate truth, but did the writer of the three treatises under discussion do his best to apply it? Did he really try to serve nature, and, by so doing, to conquer her? Houdart says that practically all the author of the Epidemics did was “to examine stools, urine, sweats, etc., to look therein for signs of coction, to announce crises and to pronounce sentences of death,” ! in other words that he looked on and did nothing. I have just pointed out that the silence of the Epzdemics on the subject of treatment must not be taken to mean that no treatment was given, but it remains to be considered whether all was done that could have been done. What remedies were used by the author of Regimen in Acule Diseases ?
+The charge of callousness may be dismissed. More serious is the attack on the fundamental principle of
+Hippocratic medicine, that “ nature” alone can effect a cure, and that the only thing the physician can do is to allow nature a chance to work. Modern medical science has accepted this principle as an ultimate truth, but did the writer of the three treatises under discussion do his best to apply it? Did he really try to serve nature, and, by so doing, to conquer her? Houdart says that practically all the author of the Epidemics did was “to examine stools, urine, sweats, etc., to look therein for signs of coction, to announce crises and to pronounce sentences of death,” ! in other words that he looked on and did nothing. I have just pointed out that the silence of the Epzdemics on the subject of treatment must not be taken to mean that no treatment was given, but it remains to be considered whether all was done that could have been done. What remedies were used by the author of Regimen in Acule Diseases ?
 They were :—
 
 (1) Purgatives and, probably, emetics.
@@ -315,7 +337,8 @@ GENERAL INTRODUCTION
 
 If we take into account the scientific knowledge of the time, it is difficult to see what more the physician could have done for the patient. Even nowadays a sufferer from measles or influenza can have no better advice than to keep warm and comfortable in bed, to take a purge, and to adopt a diet of slops. Within the last few years, indeed, chemistry has discovered febrifuges and anaesthetics, the micro. scope has put within our reach prophylactic vaccines, and the art of nursing has improved out of all recognition, but nearly all these things were as unknown to M. Houdart as they were in the fifth century B.c.
 
-This criticism of Hippocratic medicine has been considered, not because it is in itself worthy of prolonged attention, but because it shows that underlying the three treatises I have mentioned there is a fundamental principle, a unity, a positive characteristic implying either a united school of thought or else a great personality. All antiquity agreed that they were written by the greatest physician of ancient times— Hippocrates. Within the last hundred years, however, doubts have been expressed whether Hippocrates wrote anything. Early in the nineteenth century a doctor of Lille published a thesis intitled Dubitationes de Hippocratis vita, patria, genealogia, forsan mythologicis, et de quibusdam eius libris multo
+This criticism of Hippocratic medicine has been considered, not because it is in itself worthy of prolonged attention, but because it shows that underlying the three treatises I have mentioned there is a fundamental principle, a unity, a positive characteristic implying either a united school of thought or else a great personality. All antiquity agreed that they were written by the greatest physician of ancient times— Hippocrates. Within the last hundred years, however, doubts have been expressed whether Hippocrates wrote anything. Early in the nineteenth century a doctor of Lille published a thesis intitled
+Dubitationes de Hippocratis vita, patria, genealogia, forsan mythologicis, et de quibusdam eius libris multo
 
 1 It should be noticed that in all the Hippocratic collection no attention is paid to the pulse. The doctor judged whether a patient was feverish, and estimated the degree of fever, by the touch. I have not translated πυρετὸς ὀξύς by ‘high temperature,” but by ‘‘acute fever,’ because I wish to introduce as few anachronisms as possible.
 
@@ -323,12 +346,16 @@ XxX
 
 GENERAL INTRODUCTION
 
-antiquiortbus quam vulgo creditur. Wellmann and Wilamowitz hold similar views nowadays. As the Hippocratic writings are all anonymous, such a hypothesis is not difficult to maintain. But it is a matter of merely antiquarian interest whether or not the shadowy “ Hippocrates” of ancient tradition is really the writer of the Epidemics. The salient and important truth is that in the latter half of the fifth century works were written, probably by the same author, embodying a consistent doctrine of medical theory and practice, free from both superstition and philosophy, and setting forth rational empiricism of a strictly scientific character. If in future 1 call the spirit from which this doctrine emanated ‘ Hippocrates”’ it is for the sake of convenience, and not because I identify the author with the shadowy physician of tradition.
+antiquiortbus quam vulgo creditur. Wellmann and
+Wilamowitz hold similar views nowadays. As the
+Hippocratic writings are all anonymous, such a hypothesis is not difficult to maintain. But it is a matter of merely antiquarian interest whether or not the shadowy “ Hippocrates” of ancient tradition is really the writer of the Epidemics. The salient and important truth is that in the latter half of the fifth century works were written, probably by the same author, embodying a consistent doctrine of medical theory and practice, free from both superstition and philosophy, and setting forth rational empiricism of a strictly scientific character. If in future 1 call the spirit from which this doctrine emanated ‘ Hippocrates”’ it is for the sake of convenience, and not because I identify the author with the shadowy physician of tradition.
 
-Similar in style and in spirit to the three treatises discussed above are Aphorisms and Airs Waters Places, along with two surgical works, Fractures t and Wounds in the Head. The severely practical character of the last is particularly noteworthy, and makes the reader wonder to what heights Greek surgery would have risen had antiseptics been known. Aphorisms is a compilation, but a great part shows a close relationship to the Hippocratic group. The least scientific of all the seven treatises is Airs Waters Places, which, in spite of its sagacity and rejection of the supernatural, shows a tendency to facile and unwarranted generalization.
+Similar in style and in spirit to the three treatises discussed above are Aphorisms and Airs Waters Places, along with two surgical works, Fractures t and Wounds in the Head. The severely practical character of the last is particularly noteworthy, and makes the reader wonder to what heights Greek surgery would have risen had antiseptics been known. Aphorisms is a compilation, but a great part shows a close relationship to the Hippocratic group. The least scientific of all the seven treatises is Airs Waters
+Places, which, in spite of its sagacity and rejection of the supernatural, shows a tendency to facile and unwarranted generalization.
 
 1 With this should be joined the work Articulations, which is very closely allied to Fractures, and is supposed by Galen to have been originally combined with it as a single work.
-Instruments of Reduction appears to be a compendium of Articulations.
+Instruments of Reduction appears to be a compendium of
+Articulations.
 
 xxi
 
@@ -352,7 +379,8 @@ In the first place the heterogeneous character of the Corpus should be observed.
 
 (6) Note-books or scrap-books.
 
-Even single works often exhibit the most varied characteristics. It is as though loose sheets had been brought together without any attempt at coordination or redaction. Epidemics I., for instance, jumps with startling abruptness from a “ constitution” of the diseases prevalent at one period in Thasos to the function of the physician in an illness, passing on to a few disjointed remarks on pains in the head andneck. Then follows another “ constitution,” after which comes an elaborate classification of the
+Even single works often exhibit the most varied characteristics. It is as though loose sheets had been brought together without any attempt at coordination or redaction. Epidemics I., for instance, jumps with startling abruptness from a “ constitution” of the diseases prevalent at one period in
+Thasos to the function of the physician in an illness, passing on to a few disjointed remarks on pains in the head andneck. Then follows another “ constitution,” after which comes an elaborate classification of the
 
 XxX
 
@@ -360,9 +388,11 @@ GENERAL INTRODUCTION
 
 ordinary fevers, with their periods, paroxysms and crises. At the end come fourteen clinical histories,
 
-I have already mentioned a pre-Hippocratic group and a Hippocratic group, and it has been noticed that the main task of Greek medicine was to free science from superstition and from philosophic hypotheses. The Corpus contains two polemical works, On Epilepsy and Ancient Medicine, which attack respectively the “divine” origin of disease and the intrusion into medicine of the hypothetical speculation of philosophers.
+I have already mentioned a pre-Hippocratic group and a Hippocratic group, and it has been noticed that the main task of Greek medicine was to free science from superstition and from philosophic hypotheses. The Corpus contains two polemical works,
+On Epilepsy and Ancient Medicine, which attack respectively the “divine” origin of disease and the intrusion into medicine of the hypothetical speculation of philosophers.
 
-There is another group of works which, while they do not display to any marked degree the Hippocratic characteristics, are nevertheless practical handbooks of medicine, physiology or anatomy. The list is a long one, and includes works by different authors and of different schools :-—
+There is another group of works which, while they do not display to any marked degree the
+Hippocratic characteristics, are nevertheless practical handbooks of medicine, physiology or anatomy. The list is a long one, and includes works by different authors and of different schools :-—
 
 The Surgery.
 The Heart.
@@ -382,7 +412,8 @@ Hemorrhoids.
 
 1 Shows influence of Cnidian school. So possibly do other
 
-books, XXiil
+books,
+XXiil
 
 GENERAL INTRODUCTION
 
@@ -410,9 +441,11 @@ Super foetation.
 
 ΄------
 
-Regimen in Health2 Regimen IT. and III. with Dreams.
+Regimen in Health2
+Regimen IT. and III. with Dreams.
 
-Another most important group of works consists of those in which the philosophic element predominates over the scientific, the writers being anxious, not to advance the practice of medicine, but to bring medicine under the control of philosophic dogma, to achieve in fact the end attacked by the writer of Ancient Medicine. These works are Nutriment, Regimen I. and Airs. The first two are Heraclitean; the last is probably derived from Diogenes of Apollonia.
+Another most important group of works consists of those in which the philosophic element predominates over the scientific, the writers being anxious, not to advance the practice of medicine, but to bring medicine under the control of philosophic dogma, to achieve in fact the end attacked by the writer of
+Ancient Medicine. These works are Nutriment, Regimen I. and Airs. The first two are Heraclitean; the last is probably derived from Diogenes of Apollonia.
 
 1 Shows influence of Cnidian school. So possibly do other books. 2 Really a continuation of Nature of Man.
 
@@ -424,7 +457,8 @@ Regimen I., however, while strongly Heraclitean, is eclectic. Animals are said t
 
 (1) ἀπόλλυται μὲν οὖν οὐδὲν ἁπάντων χρημάτων, οὐδὲ γίνεται ὅτι μὴ καὶ πρόσθεν ἣν. ξυμμισγόμενα δὲ καὶ διακρινόμενα ἀλλοιοῦται. —Regimen I. τν.
 
-(2) οὐδὲν γὰρ χρῆμα γίνεται οὐδὲ ἀπόλλυται, ἀλλ᾽ ἀπὸ ἐόντων Renee Bera τε καὶ διακρίνεται.--- Anaxagoras, fr. 22 (Schaubach).
+(2) οὐδὲν γὰρ χρῆμα γίνεται οὐδὲ ἀπόλλυται, ἀλλ᾽ ἀπὸ ἐόντων Renee Bera τε καὶ διακρίνεται.---
+Anaxagoras, fr. 22 (Schaubach).
 
 To assign exact dates to these works is impossible, but they are probably much later than Heraclitus himself. The interesting fact remains that Heraclitus had followers who kept his doctrine alive, second-rate thinkers, perhaps, and unknown in the history of science, but hearty supporters of a creed, and ready to extend it to embrace all new know ledge as it was discovered. Particularly interesting is the work Nutriment. This not only adopts the theory of Heraclitus, but also mimics his sententious and mysterious manner of expression. A few examples may not be out of place.
 
@@ -442,7 +476,8 @@ XXV
 
 GENERAL INTRODUCTION
 
-ὁδὸς ἄνω καὶ κάτω pia καὶ ovtTy.—Heraclitus apud Hippolyt. IX. 10
+ὁδὸς ἄνω καὶ κάτω pia καὶ ovtTy.—Heraclitus apud
+Hippolyt. IX. 10
 
 πρός τι πάντα φλαῦρα Kal πάντα aoteta.—Nutriment
 XLV.
@@ -465,9 +500,11 @@ GENERAL INTRODUCTION
 > , / > ’ Ν > , «ε
 αἰσθήσιος ληφθέντων: ἐφαντασιώθη γὰρ ἐναργέως ἡ αἴσθησις, προπαθὴς καὶ ἀναπομπὸς ἐοῦσα εἰς διάνοιαν τῶν ὑποκειμένων .----Πγεοορί I,
 
-This definition of λογισμός is practically the same as that of the Epicurean πρόληψις given in Diogenes Laertius X. 33.
+This definition of λογισμός is practically the same as that of the Epicurean πρόληψις given in Diogenes
+Laertius X. 33.
 
-A few of the contents of the Corpus Hippocraticum remain unclassified. Of these, by far the most Hippocratic are Epidemics I1., 1V. VII, It is indeed remarkable that in antiquity they were not generally assigned to the “ great”’ Hippocrates. The clinical histories are invaluable, although they are not so severely pertinent as those of Epidemics I. and III., betraying sometimes an eye for picturesque but irrelevant detail.
+A few of the contents of the Corpus Hippocraticum remain unclassified. Of these, by far the most
+Hippocratic are Epidemics I1., 1V. VII, It is indeed remarkable that in antiquity they were not generally assigned to the “ great”’ Hippocrates. The clinical histories are invaluable, although they are not so severely pertinent as those of Epidemics I. and III., betraying sometimes an eye for picturesque but irrelevant detail.
 
 The treatise curiously misnamed Fleshes contains, amid a variety of interesting anatomical and _ physiological detail, traces of Pythagoreanism in the virtue attached to the number seven, and of Heracliteanism in the view put forward that warmth is the spirit that pervades the universe.
 
@@ -487,7 +524,8 @@ GENERAL INTRODUCTION
 The Hippocratic collection is a medley, with no inner bond of union except that all the works are written in the Ionic dialect and are connected more or less closely with medicine or one of its allied sciences. There are the widest possible divergences of style, and the sharpest possible contradictions in doctrine. The questions present themselves, why were they united, and when did the union occur ?
 
 Littré’s problem, “When was the Hippocratic collection published?”1 cannot be answered, for it is more than doubtful whether, as a whole, the collection was ever published at all. The publication of a modern work must in no way be compared with the circulation of a book in ancient times.
-Printing and the law of copyright have created a revolution. As soon as an ancient author let go out of his possession a single copy of his book, it was, to all intents and purposes, “published.” Copies might be multiplied without permission, and a popular and useful work was no doubt often circulated in this way. Now at least one hundred, perhaps three hundred, years separate the writing of the earliest work in the Corpus from the writing of the latest. Diocles knew the Aphorisms, Ctesias probably knew Articulations, and Menon certainly knew two or three treatises. Aristotle himself quotes from Nature of Man, though he ascribes it to Polybus. [Ὁ is surely impossible to suppose with Littré that there was anything approaching a publication of the Corpus by the Alexandrian librarians.
+Printing and the law of copyright have created a revolution. As soon as an ancient author let go out of his possession a single copy of his book, it was, to all intents and purposes, “published.” Copies might be multiplied without permission, and a popular and useful work was no doubt often circulated in this way. Now at least one hundred, perhaps three hundred, years separate the writing of the earliest work in the Corpus from the writing of the latest. Diocles knew the Aphorisms, Ctesias probably knew Articulations, and Menon certainly knew two or three treatises. Aristotle himself quotes from Nature of Man, though he ascribes it to Polybus. [Ὁ is surely impossible to suppose with
+Littré that there was anything approaching a publication of the Corpus by the Alexandrian librarians.
 Even if they had published for the first time only a large portion of the collection, such a momentous event would scarcely have passed unnoticed by the
 
 1 Vol. I., chap. xi.
@@ -498,7 +536,9 @@ GENERAL INTRODUCTION
 long series of commentators culminating in Galen.
 The librarians of Alexandria could not have done more than establish a canon, and if our present collection represents their work in this direction it was done very badly, as the most superficial critic would not fail to notice that a great part of its contents is neither by Hippocrates himself nor by his school.
 
-The Hippocratic collection is a library, or rather, the remains of a library. What hypothesis is more probable than that it represents the library of the Hippocratic school at Cos? The ancient biographies of Hippocrates relate a fable that he destroyed the library of the Temple of Health at Cnidos (or, according to another form of the fable, at Cos) in order to enjoy a monopoly of the knowledge it contained. The story shows, at least, that such libraries existed, and indeed a school of medicine, like that which had its home at Cos, could not well have done without one. And what would this library contain? The works of the greatest of the Asclepiads, whether published or not; valuable works, of various dates and of different schools, bearing on medicine and kindred subjects ; medical records and notes by distinguished professors of the school, for the most part unpublished ; various books, of no great interest or value, presented to the library or acquired by chance.
+The Hippocratic collection is a library, or rather, the remains of a library. What hypothesis is more probable than that it represents the library of the
+Hippocratic school at Cos? The ancient biographies of Hippocrates relate a fable that he destroyed the library of the Temple of Health at Cnidos (or, according to another form of the fable, at Cos) in order to enjoy a monopoly of the knowledge it contained. The story shows, at least, that such libraries existed, and indeed a school of medicine, like that which had its home at Cos, could not well have done without one. And what would this library contain? The works of the greatest of the
+Asclepiads, whether published or not; valuable works, of various dates and of different schools, bearing on medicine and kindred subjects ; medical records and notes by distinguished professors of the school, for the most part unpublished ; various books, of no great interest or value, presented to the library or acquired by chance.
 
 The Hippocratic collection actually corresponds to this description. This is nearly all the historian is justified in saying. Beyond is mere conjecture.
 We can omy guess when this library ceased to be the property of the Hippocratic school, and how it was transferred to one or other of the great libraries
@@ -509,7 +549,9 @@ GENERAL INTRODUCTION
 
 which were collected in Alexandrine times, to be re-copied and perhaps increased by volumes which did not belong to the original collection.
 
-It may be urged that if the Hippocratic Corpus were originally a library, it is improbable that all the treatises composing it would be writtenin Ionic. But it is by no means certain when Ionic ceased to be the normal medium for medical science; for all we know the dialect may have been in vogue until long after the κοινή established itself throughout the Greek world. Moreover, we do not know what levelling forces were at work among copyists and librarians, inducing them to assimilate the dialects of medical works to a recognized model. We do know, however, that as centuries passed more and more Ionisms, most of them spurious, were thrust upon the Hippocratic texts. The process we can trace in the later history of the text may well have been going on, in a different form, in the fourth and third centuries B.C.
+It may be urged that if the Hippocratic Corpus were originally a library, it is improbable that all the treatises composing it would be writtenin Ionic. But it is by no means certain when Ionic ceased to be the normal medium for medical science; for all we know the dialect may have been in vogue until long after the κοινή established itself throughout the
+Greek world. Moreover, we do not know what levelling forces were at work among copyists and librarians, inducing them to assimilate the dialects of medical works to a recognized model. We do know, however, that as centuries passed more and more
+Ionisms, most of them spurious, were thrust upon the Hippocratic texts. The process we can trace in the later history of the text may well have been going on, in a different form, in the fourth and third centuries B.C.
 
 It is because I regard the Hippocratic collection as merely a library that I do not consider it worth while to attempt an elaborate classification, like those of Littré, Greenhill, Ermerins, and Adams. A library is properly catalogued according to subject matter, date, and authorship ; it is of little use to view each separate volume in its relationship to a particular writer. The Hippocrates of tradition and the Hippocrates of the commentators may well be left buried in obscurity and uncertainty. What we do know, what must be our foundation stone, is that certain treatises in the Corpus are impressed with the marks of an outstanding genius, who inherited much but bequeathed much more. He stands for
 
@@ -547,9 +589,12 @@ of the pulse was unknown to the writers of the chief ’ Hippocratic treatises, 
 (c) The style of a treatise is sometimes a sure test and sometimes not. Sophistic rhetoric is of such a marked character in its most pronounced form that a treatise showing it is not likely to be much earlier than 427 B.c., nor much later than 400 z.c., when sophistic extravagances began to be modified under the influence of the Attic orators.
 But a work moderately sophistic in general style and sentence-structure may be much later.
 
-There is also a subtle quality about writings later than 300 B.c.,an unnatural verbosity and tortuousness of expression, a suspicion of the “baboo,” that is as unmistakable as it is impalpable. A few of the Hippocratic treatises display this characteristic.
+There is also a subtle quality about writings later than 300 B.c.,an unnatural verbosity and tortuousness of expression, a suspicion of the “baboo,” that is as unmistakable as it is impalpable. A few of the
+Hippocratic treatises display this characteristic.
 
-(d) In some respects grammar and diction are the surest tests of all. If the negative μή is markedly ousting ov it is a sure sign of post-Alexandrine date. A preference for compound words with abstract meaning, in cases where a simple expression would easily have sufficed, is a mark of later Greek prose. If any reader wishes for concrete evidence to support my rather vague generalisations, he has only to read Epidemics I,, then The Art or Regimen I., and finally Precepts or Decorum, and try to note the differences.
+(d) In some respects grammar and diction are the surest tests of all. If the negative μή is markedly ousting ov it is a sure sign of post-Alexandrine date. A preference for compound words with abstract meaning, in cases where a simple expression would easily have sufficed, is a mark of later
+Greek prose. If any reader wishes for concrete evidence to support my rather vague generalisations, he has only to read Epidemics I,, then The Art or
+Regimen I., and finally Precepts or Decorum, and try to note the differences.
 
 XXxli
 
@@ -579,13 +624,15 @@ Socrates. Do you think it possible, then, satisfactorily to comprehend the natur
 
 Phaedrus. Nay, if we are to believe Hippocrates, of the Asclepiad family, we cannot learn even about the body unless we follow this method of procedure.
 
-Socrates. Yes,my friend, and he is right. . Yet besides the doctrine of Hippocrates, we must examine our argument and see if it harmonizes
+Socrates. Yes,my friend, and he is right. . Yet besides the doctrine of
+Hippocrates, we must examine our argument and see if it harmonizes
 
 with it.
 Phaedrus. Yes.
 Socrates. Observe,
 
-then, what it is that both Hippocrates and correct
+then, what it is that both
+Hippocrates and correct
 
 It is as follows :—
 
@@ -610,19 +657,23 @@ Surely it is in the following way that we must inquire into the nature of anythi
 In the next place, if it be simple, we must inquire what power nature has given it of acting, and of acting upon what ; what power of being acted upon, and by what.
 If on the other hand it be complex, we must enumerate its parts, and note in the case of each what we noted in the case of the simple thing, through what natural power it acts, and upon what, or through what it is acted upon, and by what.
 
-Ν ΄ fee ἀληθὴς λόγος. ap’ οὐχ ὧδε δεῖ διανοεῖσθαι περὶ ὁτουοῦν φύσεως; πρῶτον , ε a aN ς 7 μέν, ἁπλοῦν ἢ πολυειὸές 3 e / ΄ ἐστιν, οὗ πέρι βουλησόμεθα Ss ‘ εἶναι αὐτοὶ τεχνικοὶ καὶ
+Ν ΄ fee ἀληθὴς λόγος. ap’ οὐχ ὧδε δεῖ διανοεῖσθαι περὶ ὁτουοῦν φύσεως; πρῶτον , ε a aN ς 7 μέν, ἁπλοῦν ἢ πολυειὸές 3 e / ΄ ἐστιν, οὗ πέρι βουλησόμεθα
+Ss ‘ εἶναι αὐτοὶ τεχνικοὶ καὶ
 + Q Ν a ΝΜ
 ἄλλον δυνατοὶ ποιεῖν, ἔπειτα δέ, ἐὰν wn A 4 σκοπεῖν τὴν δύναμιν αὐτοῦ, ΄΄ Ν ,ὔ ,ὔ 5 Ν τίνα πρὸς τί πέφυκεν εἰς τὸ Ν “ yo Ν ’ὔ δρᾶν ἔχον ἢ τίνα εἰς τὸ πα-
 
 XN € a 7 μὲν ἁπλοῦν Ἢ:
 
-“ ¢€ Ν ἴω oN Ν ΄ θεῖν ὑπὸ τοῦ ; ἐὰν δὲ πλείω 5», 3, a > / εἴδη ἔχῃ, ταῦτα ἀριθμησά- Ww S99! MeL, a μένον, ὅπερ ἐφ᾽ ἑνός, TOUT 5 ἡ 3 ) ε , a , ἰδεῖν ἐφ᾽ EKGOTOV, τῷ TL “ > Ν / ΕΝ a ποιεῖν αὐτὸ πέφυκεν ἢ TW / “ ε Ν 5
+“ ¢€ Ν ἴω oN Ν ΄ θεῖν ὑπὸ τοῦ ; ἐὰν δὲ πλείω 5», 3, a > / εἴδη ἔχῃ, ταῦτα ἀριθμησά-
+Ww S99! MeL, a μένον, ὅπερ ἐφ᾽ ἑνός, TOUT 5 ἡ 3 ) ε , a , ἰδεῖν ἐφ᾽ EKGOTOV, τῷ TL
+“ > Ν / ΕΝ a ποιεῖν αὐτὸ πέφυκεν ἢ TW / “ ε Ν 5
 
 τί παθεῖν ὑπὸ Tov ;—Phae-
 
 drus 210 C, D.
 
-It is obvious that if we could find passages in the Hippocratic collection which clearly maintain the doctrine propounded in this part of the Phaedrus we should be able to say with confidence that the
+It is obvious that if we could find passages in the
+Hippocratic collection which clearly maintain the doctrine propounded in this part of the Phaedrus we should be able to say with confidence that the
 
 XXXIV
 
@@ -630,24 +681,31 @@ GENERAL INTRODUCTION
 
 Hippocrates of history and tradition was the author of such and such a treatise.
 
-Galen maintains that Plato refers to the treatise Nature of Man. 1 believe that few readers of the latter will notice any striking resemblances between this work! and the doctrine outlined by Plato.
+Galen maintains that Plato refers to the treatise
+Nature of Man. 1 believe that few readers of the latter will notice any striking resemblances between this work! and the doctrine outlined by Plato.
 More plausible is the view of Littré, that Plato refers to Chapter XX of Ancient Medicine, which contains the following passage :—
 
 ἐπεὶ τοῦτό ΑΞ pet δοκεῖ a ἀναγκαῖον ety αι παντὶ ἰητρῷ περὶ φύσιος εἰδέναι, καὶ πάνυ σπουδάσαι ὡς εἴσεται, εἴπ Se τι μέλλει τῶν δεόντων 7 ποιήσειν, ὃ τί τέ ἐστιν ἄν θρωπος πρὸς τὰ ἐσθιόμενά τε καὶ πινόμενα, καὶ ὅ τι πρὸς τὰ ἄλλα ἐπιτηδεύ- ματα, καὶ ὅ τι ἀφ᾽ ἑκάστου ἑκάστῳ συμβήσεται.
 
-Here the resemblance is closer—close enough to show that the author of Ancient Medicine, if he be not the Hippocrates of history, at least held views similar to his. And here the question must be left. Few would maintain with Littré that the resemblance between the two passages is so striking that they must be connected; few again would deny that Plato was thinking of Antien! Medicine. Ignorance and uncertainty seem to be the final result of most of the interesting problems presented by the Hippocratic collection.
+Here the resemblance is closer—close enough to show that the author of Ancient Medicine, if he be not the Hippocrates of history, at least held views similar to his. And here the question must be left. Few would maintain with Littré that the resemblance between the two passages is so striking that they must be connected; few again would deny that
+Plato was thinking of Antien! Medicine. Ignorance and uncertainty seem to be the final result of most of the interesting problems presented by the Hippocratic collection.
 
-§ 5. Tue ComMMENTATORS AND OTHER ANCIENT AUTHORITIES,
+§ 5. Tue ComMMENTATORS AND OTHER ANCIENT
+AUTHORITIES,
 
-About the time of Nero a glossary of unusual Hippocratic terms was written by Erotian, which 1 ΤῸ my mind the closest resemblances are in Chapters
+About the time of Nero a glossary of unusual
+Hippocratic terms was written by Erotian, which 1 ΤῸ my mind the closest resemblances are in Chapters
 
-VII and VIII, which deal with the relations between the ‘four humours” and the four seasons.
+VII and VIII, which deal with the relations between the
+‘four humours” and the four seasons.
 
 XXXV
 
 GENERAL INTRODUCTION
 
-still survives. Erotian was not the first to compose such a work, nor was he the last, the most famous of his successors being Galen. An examination of this glossary, combined with testimony derived from Galen, throws some light on the history of the Hippocratic collection. It will be well to quote a passage from Erotian’s introduction, which contains a fairly complete list of commentators.
+still survives. Erotian was not the first to compose such a work, nor was he the last, the most famous of his successors being Galen. An examination of this glossary, combined with testimony derived from
+Galen, throws some light on the history of the
+Hippocratic collection. It will be well to quote a passage from Erotian’s introduction, which contains a fairly complete list of commentators.
 
 / cal Παρὰ ταύτην γέ τοι τὴν αἰτίαν πολλοὶ τῶν ἐλλογίμων lol / r οὐκ ἰατρῶν μόνον, ἀλλὰ Kal γραμματικῶν ἐσπούδασαν
 > / Νὴ A Ν Ν / SES ἊΝ ,
@@ -663,7 +721,12 @@ GENERAL INTRODUCTION
 
 ᾿Αριστοκλῆς Kat ᾿Αριστέας οἱ “Pddior. ἔτι δὲ ᾿Αρίσταρχος καὶ μετὰ πάντας ᾿Αντίγονος καὶ Δίδυμος οἱ ᾿Αλεξανδρεῖς .-- ΡΡ. 4, 5 (Nachmanson).
 
-A good account of the commentators is given by Littré, vol. I., pp. 83 [01]. Herophilus (about 300 B.c.) appears to have been the first; Bacchius his pupil edited Epidemics I1I., wrote notes on three other Hippocratic works, and compiled a glossary. A great number of short fragments of the works of Bacchius still survive. The most celebrated commentator, a medical man as well as a scholar, was Heraclides of Tarentum, who lived rather later than Bacchius.
+A good account of the commentators is given by
+Littré, vol. I., pp. 83 [01]. Herophilus (about 300 B.c.) appears to have been the first; Bacchius his pupil edited Epidemics I1I., wrote notes on three other
+Hippocratic works, and compiled a glossary. A great number of short fragments of the works of
+Bacchius still survive. The most celebrated commentator, a medical man as well as a scholar, was
+Heraclides of Tarentum, who lived rather later than
+Bacchius.
 
 Erotian in his introduction gives the following list of Hippocratic works :—
 
@@ -677,19 +740,25 @@ The actual glossary, however, refers to more works than these, as will appear fr
 
 XXXVli
 
-GENERAL INTRODUCTION LISTS OF THE HIPPOCRATIC COLLECTION
+GENERAL INTRODUCTION
+LISTS OF THE HIPPOCRATIC COLLECTION
 
 [Works known to the authors, not necessarily attributed by them to Hippocrates. ]
 
 pivere Name. Bacchius.| Celsus. | Erotian.
 
-] περὶ ἀρχαίης ἰητρικῇς Χ Xx περὶ ἀέρων ὑδάτων τόπων Χ x x Be προγνωστικόν.. x < x
+] περὶ ἀρχαίης ἰητρικῇς Χ Xx περὶ ἀέρων ὑδάτων τόπων Χ x x
+Be προγνωστικόν.. x < x
 * περὶ διαίτης ὀξέων xX x x
 ἊΝ ἐπιδημίαι 1. 5 x x x 3 ἐπιδημίαι 3 3 x< x x 53 περὶ τῶν ἐν κεφαλῇ τραυ-
 
-μάτων Χ Χ Χ 3 κατ᾽ intpetov . x x x 5 περὶ ἀγμῶν : 2 x x 4 περὶ apOp@y . ὦ Χ Χ Χ aA μοχλικόν x< x Se ἀφορισμοί x x x Aa ὕρκος . Η >< 55 νόμος Χ 5 ἐπιδημίαι ὃ. Ξ Χ x x ᾿ ᾿ς 4. x τ amen mite ΤῊ: x x 56 Ap Gee: Β Χ x is (ἢ Thine : x 3 περὶ χυμῶν. Χ x x
+μάτων Χ Χ Χ 3 κατ᾽ intpetov . x x x 5 περὶ ἀγμῶν : 2 x x 4 περὶ apOp@y . ὦ Χ Χ Χ aA μοχλικόν x< x
+Se ἀφορισμοί x x x
+Aa ὕρκος . Η >< 55 νόμος Χ 5 ἐπιδημίαι ὃ. Ξ Χ x x ᾿ ᾿ς 4. x τ amen mite ΤῊ: x x
+56 Ap Gee: Β Χ x is (ἢ Thine : x 3 περὶ χυμῶν. Χ x x
 - προρρητικὸν 1. XK <
-5: Κωακαὶ προγνώσεις. Χ 6 περὶ τέχνης - . Χ Χ Χ ap περὶ φύσιος ἀνθρώπου ὃς Ap περὶ διαίτης ὑγιεινῆς : x be περὶ φυσῶν. : 9 x x 29 περὶ χρήσιος ὑγρῶν. : x x » περὶ νούσων 1 ὃ Χ x X 50 περὶ παθῶν Χ Ἢ περὶ τόπων τῶν KAT
+5: Κωακαὶ προγνώσεις. Χ 6 περὶ τέχνης - . Χ Χ Χ ap περὶ φύσιος ἀνθρώπου ὃς
+Ap περὶ διαίτης ὑγιεινῆς : x be περὶ φυσῶν. : 9 x x 29 περὶ χρήσιος ὑγρῶν. : x x » περὶ νούσων 1 ὃ Χ x X 50 περὶ παθῶν Χ Ἢ περὶ τόπων τῶν KAT
 
 ἄνθρωπον . ὦ x x = περὶ ἱερῆς νούσου . x x ne περὶ ἑλκῶν . Ξ Χ an περὶ αἱμορροΐδων . x 33 περὶ συρίγγων 5 : x Xx
 
@@ -778,20 +847,27 @@ xx
 
 49
 
-Erotian knew also περὶ τραυμάτων καὶ βελῶν, now lost. — The double X X means “‘ by quotation, but not in the list.”
+Erotian knew also περὶ τραυμάτων καὶ βελῶν, now lost. —
+The double X X means “‘ by quotation, but not in the list.”
 
 XXKLX
 
 GENERAL. INTRODUCTION
 
-N.B.—The list of Bacchius is made by noting where in the Hippocratic collection occur the strange words upon which he commented; that of Celsus by a comparison of similar passages; that of Erotian from his list, by noting where occur the γλῶσσαι explained by him, and from fragments in scholia (see E. Nachmanson’s edition, pp. 99 foll.).
+N.B.—The list of Bacchius is made by noting where in the Hippocratic collection occur the strange words upon which he commented; that of
+Celsus by a comparison of similar passages; that of Erotian from his list, by noting where occur the γλῶσσαι explained by him, and from fragments in scholia (see E. Nachmanson’s edition, pp. 99 foll.).
 Of course the list of Celsus is dubious from its nature, and Bacchius may have known many more treatises than those we are sure he did know.
 
-The recently discovered history of medicine called Menon’s Jatrica! contains several references to Hippocrates. Diels is of opinion that they are very erroneous.”
+The recently discovered history of medicine called
+Menon’s Jatrica! contains several references to
+Hippocrates. Diels is of opinion that they are very
+erroneous.”
 
 In § V. the writer says that according to Hippocrates diseases are caused by “airs” (φῦσαι), a statement which seems to be taken from περὶ φυσών, VE 98 foll. Littré, and the doctrine is described in §§ V. and VI. In §VII. Hippocrates is said to hold doctrines which are taken from Nature of Man, VI. 52 foll.
-Littré. In ὃ VIII. occur references to Places in Man, VI. 276, 294 Littré, and Glands, VIII. 564 Littré.
-In ὃ XIX. occur references to Nature of Man, VI. 38 Littré, but the physician named is Polybus.
+Littré. In ὃ VIII. occur references to Places in Man,
+VI. 276, 294 Littré, and Glands, VIII. 564 Littré.
+In ὃ XIX. occur references to Nature of Man, VI. 38
+Littré, but the physician named is Polybus.
 
 Galen
 
@@ -835,7 +911,8 @@ Aphorisms.
 
 xli
 
-GENERAL INTRODUCTION Epidemics I., 11. II., VI.
+GENERAL INTRODUCTION
+Epidemics I., 11. II., VI.
 
 Fractures.
 
@@ -861,15 +938,22 @@ Diseases.
 
 A ffections.
 
-He also wrote (or promised to write) the following, none of which survive:—Anatomy of Hippocrates, Characters in Epidemics {{1., Dialect of Hippocrates, The Genuine Writings of the Physician of Cos.
+He also wrote (or promised to write) the following,
+none of which survive:—Anatomy of Hippocrates,
+Characters in Epidemics {{1., Dialect of Hippocrates,
+The Genuine Writings of the Physician of Cos.
 
-Galen also knew: Coan Prenotions, Epilepsy, Fistulae, Hemorrhoids, Airs, Places in Man, Regimen, Seven Months’ Child, Eight Months’ Child, Heart, Fleshes, Number Seven, Prorrhetic II., Glands, and probably Precepts.
+Galen also knew: Coan Prenotions, Epilepsy, Fistulae, Hemorrhoids, Airs, Places in Man, Regimen,
+Seven Months’ Child, Eight Months’ Child, Heart,
+Fleshes, Number Seven, Prorrhetic II., Glands, and probably Precepts.
 
-The most important of the Hippocratic treatises not mentioned by Galen are Ancient Medicine and The Art.
+The most important of the Hippocratic treatises not mentioned by Galen are Ancient Medicine and
+The Art.
 
 § 6. Lire or Hippocrates.
 
-We possess three ancient biographies of Hippocrates: one by Suidas, one by Tzetzes, and one by Soranus, a late writer of uncertain date.
+We possess three ancient biographies of Hippocrates: one by Suidas, one by Tzetzes, and one by
+Soranus, a late writer of uncertain date.
 
 1 These are supposed by the latest criticism not to be genuine.
 
@@ -877,13 +961,15 @@ xlii
 
 GENERAL INTRODUCTION
 
-From these we gather that Hippocrates was born in Cos in 460 8.6. ; 1 that he belonged to the guild of physicians called Asclepiadae; that his father was Heraclides, and his teachers were Herodicus and his own father; that he travelled all over Greece, and was a great friend of Democritus of Abdera; that his help was sought by Perdiccas king of Macedonia and by Artaxerxes king of Persia; that he stayed the plague at Athens and in other places; that his life was a long one but of uncertain length, the traditions making him live 85, 90, 104 or 109 years.
+From these we gather that Hippocrates was born in Cos in 460 8.6. ; 1 that he belonged to the guild of physicians called Asclepiadae; that his father was
+Heraclides, and his teachers were Herodicus and his own father; that he travelled all over Greece, and was a great friend of Democritus of Abdera; that his help was sought by Perdiccas king of Macedonia and by Artaxerxes king of Persia; that he stayed the plague at Athens and in other places; that his life was a long one but of uncertain length, the traditions making him live 85, 90, 104 or 109 years.
 
 In these accounts there is a certain amount of fable, but in the broad outline there is nothing improbable except the staying of the Athenian plague, which is directly contrary to the testimony of Thucydides, who expressly states that medical help was generally unsuccessful.
 
 The Epistles in the Hippocratic collection, and the so-called Decree of the Athenians, merely give, with fuller picturesqueness of detail, the same sort of information as is contained in the biographies.
 
-Plato refers to Hippocrates in two dialogues— the Protagoras? and the Phaedrus.2 The former passage tells us that Hippocrates was a Coan, an Asclepiad, and a professional trainer of medical students; the latter states as a fundamental principle of Hippocratic physiology the dogma that an understanding of the body is impossible without an understanding of nature as a whole, in modern
+Plato refers to Hippocrates in two dialogues— the Protagoras? and the Phaedrus.2 The former passage tells us that Hippocrates was a Coan, an
+Asclepiad, and a professional trainer of medical students; the latter states as a fundamental principle of Hippocratic physiology the dogma that an understanding of the body is impossible without an understanding of nature as a whole, in modern
 
 1 Aulus Gellius Δι 4. XVII. 21 says that he was older than Socrates. This statement, if true, would put his birth prior to 470 B.c.
 
@@ -897,9 +983,12 @@ language, physiology is inseparable from physics and chemistry.
 
 From Aristotle! we learn that Hippocrates was already known as “ the Great Hippocrates.”
 
-Such is the ancient account of Hippocrates, a name without writings, as Wilamowitz says. There is no quotation from any treatise in the Corpus before Aristotle,? and he assigns as the author not Hippocrates but Polybus. The Phaedrus passage, indeed, has been recognized by Littré as a reference to Ancient Medicine, but Galen is positive that it refers to Nature of Man.
+Such is the ancient account of Hippocrates, a name without writings, as Wilamowitz says. There is no quotation from any treatise in the Corpus before
+Aristotle,? and he assigns as the author not Hippocrates but Polybus. The Phaedrus passage, indeed, has been recognized by Littré as a reference to
+Ancient Medicine, but Galen is positive that it refers to Nature of Man.
 
-In fact the connexion between the great physician and the collection of writings which bears his name cannot with any confidence be carried further back than Ctesias the Cnidian,* Diocles of Carystus® and Menon,® the writer of the recently discovered Jatrica.
+In fact the connexion between the great physician and the collection of writings which bears his name cannot with any confidence be carried further back than Ctesias the Cnidian,* Diocles of Carystus® and
+Menon,® the writer of the recently discovered Jatrica.
 Ctesias and Diocles belong to the earlier half of the fourth century, and Menon was a pupil of Aristotle.
 
 § 7. THe AscLEPIADAE,
@@ -912,9 +1001,11 @@ Asclepiadae were. [05 difficulty is typical of several
 
 2 Who quotes from Nature of Man.
 
-3 See Littré VI. 58 and Aristotle Hist. Animal. 111. 3 (512 b), and compare Galen XV. 11.
+3 See Littré VI. 58 and Aristotle Hist. Animal. 111. 3
+(512 b), and compare Galen XV. 11.
 
-4 Ctesias appears to have known the treatise Articulations, Littré 1. 70.
+4 Ctesias appears to have known the treatise Articulations,
+Littré 1. 70.
 
 > Diocles criticises Aphorisms 11. 33. See Dietz Scholia in
 Hippocratem et Galenum 11. 326, and Littré I. 321-323.
@@ -927,9 +1018,12 @@ xliy
 
 Hippocratic problems. Certainty, even approximate certainty, is impossible owing to the scantiness of the evidence.
 
-The old view, discarded now by the most competent authorities, is that the Asclepiadae were the priests of the temples of Asclepius, combining the functions of priest and physician. This view implied that Hippocratic medicine had its origin in templepractice. For a thorough refutation of it see Dr. E. T. Withington’s excursus in my Malaria and Greek History and his own book Medical History from the Earliest Times.”
+The old view, discarded now by the most competent authorities, is that the Asclepiadae were the priests of the temples of Asclepius, combining the functions of priest and physician. This view implied that Hippocratic medicine had its origin in templepractice. For a thorough refutation of it see
+Dr. E. T. Withington’s excursus in my Malaria and
+Greek History and his own book Medical History from the Earliest Times.”
 
-Another view is that the Asclepiadae were a guild, supposed to have been founded by Asclepius, the members of which were bound by rules and swore the Hippocratic “Oath.” Such is the view of Dr. Withington himself. It is one which is free from all intrinsic objections, but it is supported by the scantiest of positive evidence.
+Another view is that the Asclepiadae were a guild, supposed to have been founded by Asclepius, the members of which were bound by rules and swore the Hippocratic “Oath.” Such is the view of
+Dr. Withington himself. It is one which is free from all intrinsic objections, but it is supported by the scantiest of positive evidence.
 
 It should be noticed that the term “ Asclepiadae”’ means literally “the family of Asclepius,”’ and it is at least possible that the Asclepiads were a clan of hereditary physicians who claimed to be descended from Asclepius. It would be very easy for such a family to develop into something like a guild by the admission, or rather adoption, of favoured outsiders.
 In this way the term might readily acquire the general meaning of medical practitioner, which it apparently has in 6. σ. Theognis 492 :—
@@ -941,13 +1035,16 @@ xlv
 
 GENERAL INTRODUCTION —
 
-I do not think that it has been noticed what an interesting parallel is afforded by the term “ Homeridae.”” A family of poets tracing their descent from Homer finally could give their name to any public reciter of the Homeric poems.!
+I do not think that it has been noticed what an interesting parallel is afforded by the term “ Homeridae.”” A family of poets tracing their descent from
+Homer finally could give their name to any public reciter of the Homeric poems.!
 
 § 8. THe Docrrine or Humours.
 
 The doctrine of the humours probably had _ its origin? in superficial deductions from obvious facts of physiology, but it was strongly coloured by philosophie speculation, in particular by the doctrine of opposites. Indeed it is impossible to keep distinct the various influences which acted and reacted upon one another in the spheres of philosophy and medicine; only the main tendencies can be clearly distinguished.
 
-Even the most superficial observer must notice (a) that the animal body requires air, fluid, and solid food; (6) that too great heat and cold are fatal to life, and that very many diseases are attended by fever; (c) that fluid is a necessary factor in digestion ;% (d) that blood is in a peculiar way connected with life and health.
+Even the most superficial observer must notice
+(a) that the animal body requires air, fluid, and solid food; (6) that too great heat and cold are fatal to life, and that very many diseases are attended by fever; (c) that fluid is a necessary factor in digestion ;%
+(d) that blood is in a peculiar way connected with life and health.
 
 These simple observations were reinforced by the speculations of philosophers, particularly when philosophy took a biological or physiological turn, and
 
@@ -955,7 +1052,8 @@ These simple observations were reinforced by the speculations of philosophers, p
 
 2 It is supposed by some that the humoral pathology originated in Egypt. See Sir Clifford Allbutt, Greek Medicine in Rome, p. 133.
 
-3 See Nutriment LV.: ὑγρασίη τροφῆς ὄχημα. See also Diseases IV., Littré VII. 568: τὸ σῶμα .. . ἀπὸ τῶν βρωτῶν καὶ τῶν ποτῶν τῆς ἰκμάδος ἐπαυρίσκεται,
+3 See Nutriment LV.: ὑγρασίη τροφῆς ὄχημα. See also
+Diseases IV., Littré VII. 568: τὸ σῶμα .. . ἀπὸ τῶν βρωτῶν καὶ τῶν ποτῶν τῆς ἰκμάδος ἐπαυρίσκεται,
 
 xlvi
 
@@ -963,11 +1061,15 @@ GENERAL INTRODUCTION
 
 became interested in the organs of man and their functions.!
 
-The second of the Greek philosophers, Anaximander,” taught that creation was made up of “opposites,” though it is not clear how many he conceived these opposites to be. Many later thinkers, working on lines similar to those of Anaximander, made them four in number—the hot, the cold, the moist and the dry. These were the essential qualities of the four elements, fire, air, water, earth.
+The second of the Greek philosophers, Anaximander,” taught that creation was made up of
+“opposites,” though it is not clear how many he conceived these opposites to be. Many later thinkers, working on lines similar to those of
+Anaximander, made them four in number—the hot, the cold, the moist and the dry. These were the essential qualities of the four elements, fire, air, water, earth.
 
-There was, however, no uniformity among thinkers as to the number of the opposites, and Alemaeon, a younger contemporary of Pythagoras and a native of Croton, postulated an indefinite number. Alemaeon was a physician rather than a philosopher, and asserted that health was an ἰσονομία of these opposites and disease a μοναρχία of one.4 This doctrine had a
+There was, however, no uniformity among thinkers as to the number of the opposites, and Alemaeon, a younger contemporary of Pythagoras and a native of
+Croton, postulated an indefinite number. Alemaeon was a physician rather than a philosopher, and asserted that health was an ἰσονομία of these opposites and disease a μοναρχία of one.4 This doctrine had a
 
-1 Empedocles, Philistion and Pausanias were the chief pioneers in this union of philosophy with medicine which the writer of Ancient Medicine so much deplores. See Burnet, Early Greek Philosophy, pp. 234, 235 (also Galen X. 5, of ἐκ τῆς Ἰταλίας ἰατροὶ Φιλιστίων τε καὶ EumedoxAjjs καὶ Παυσανίας καὶ οἱ τούτων ἑταῖροι.)
+1 Empedocles, Philistion and Pausanias were the chief pioneers in this union of philosophy with medicine which the writer of Ancient Medicine so much deplores. See Burnet,
+Early Greek Philosophy, pp. 234, 235 (also Galen X. 5, of ἐκ τῆς Ἰταλίας ἰατροὶ Φιλιστίων τε καὶ EumedoxAjjs καὶ Παυσανίας καὶ οἱ τούτων ἑταῖροι.)
 
 2 He was also interested in biology. See Burnet, pp. 72,
 73.
@@ -982,16 +1084,21 @@ GENERAL INTRODUCTION
 
 strong influence upon the Coan school of medicine, and indeed upon medical theory generally.
 
-But the opposites are not χυμοί: they are only δυνάμεις. The humoral pathology was not fully developed until for δυνάμεις were substituted fluid substances.! In tracing this development the historian is much helped by Ancient Medicine. ΤῈ is here insisted that the hot, the cold, the moist and the dry are not substances; they are only ‘‘ powers,” and, what is more, powers of merely secondary importance.?_ The body, it is maintained, has certain essential χυμοί, which χυμοί have properties or “powers” with greater influence upon health than temperature. The number of the χυμοί is left indefinite. If the body be composed of opposite humours, and if health be the harmonious mixture or blending (κρᾶσις) of them, we shall expect to see one or other “lording it over the others” (μοναρχία) in a state of disease. .
+But the opposites are not χυμοί: they are only δυνάμεις. The humoral pathology was not fully developed until for δυνάμεις were substituted fluid substances.! In tracing this development the historian is much helped by Ancient Medicine. ΤῈ is here insisted that the hot, the cold, the moist and the dry are not substances; they are only ‘‘ powers,” and, what is more, powers of merely secondary importance.?_ The body, it is maintained, has certain essential χυμοί, which χυμοί have properties or
+“powers” with greater influence upon health than temperature. The number of the χυμοί is left indefinite. If the body be composed of opposite humours, and if health be the harmonious mixture or blending (κρᾶσις) of them, we shall expect to see one or other “lording it over the others” (μοναρχία) in a state of disease. .
 
-The two commonest complaints in ancient Greece, chest troubles and malaria, suggested as chief of these humours four: phlegm, blood (suggested by hemorrhage in fevers), yellow bile and black bile (suggested by the vomits, etc., in remittent malaria),
+The two commonest complaints in ancient Greece, chest troubles and malaria, suggested as chief of these humours four: phlegm, blood (suggested by hemorrhage in fevers), yellow bile and black bile
+(suggested by the vomits, etc., in remittent malaria),
 
-That the humours are four is first clearly stated in Nature of Man, which Aristotle assigns to Polybus, though Menon quotes a portion of it as Hippocratic. .
+That the humours are four is first clearly stated in
+Nature of Man, which Aristotle assigns to Polybus,
+though Menon quotes a portion of it as Hippocratic. .
 The passage in question runs: τὸ δὲ σῶμα τοῦ ἀνθρώπου
 
 1 It is a pity that the treatise Humours tells us so little about the humours themselves. It is merely a series of notes for lectures, heads of discowrse to medical students.
 
-2 See especially Chapters XIV-XVII, in particular XVIL: GAA ἔστι καὶ πικρὺν καὶ θερμὸν τὸ αὐτό, καὶ ὀξὺ καὶ θερμόν, καὶ ἁλμυρὸν καὶ θερμόν . .. τὰ μὲν οὖν λυμαινόμενα ταῦτ᾽ ἐστί.
+2 See especially Chapters XIV-XVII, in particular
+XVIL: GAA ἔστι καὶ πικρὺν καὶ θερμὸν τὸ αὐτό, καὶ ὀξὺ καὶ θερμόν, καὶ ἁλμυρὸν καὶ θερμόν . .. τὰ μὲν οὖν λυμαινόμενα ταῦτ᾽ ἐστί.
 
 xl viii
 
@@ -999,7 +1106,9 @@ GENERAL INTRODUCTION
 
 ἔχει ἐν ἑωυτῷ αἷμα καὶ φλέγμα καὶ χολὴν ξανθήν τε καὶ μέλαιναν, καὶ ταῦτα ἐστὶν αὐτῷ ἡ φύσις ΝΟΣ ὑγιαίνει μὲν οὖν μάλιστα ὁκόταν μετρίως ἔχῃ ταῦτα τῆς πρὸς ἄλληλα κρήσιος καὶ δυνάμιος καὶ τοῦ πλήθεος, καὶ μάλιστα μεμιγς- μένα ἢ κιτιλ. (Littré VI. 38 and 40).
 
-Some thinkers, belonging to the school of Empedocles, and being more inclined towards philosophy than towards medicine, made the four chief opposites, materialized into fire, air, water and earth, the components of the body, and disease, or at any rate some of the chief diseases, an excess of one or other. We see this doctrine fairly plainly in Menon’s account of Philistion,! and it is copied by Plato in the Timaeus.?
+Some thinkers, belonging to the school of Empedocles, and being more inclined towards philosophy than towards medicine, made the four chief opposites, materialized into fire, air, water and earth, the components of the body, and disease, or at any rate some of the chief diseases, an excess of one or other. We see this doctrine fairly plainly in
+Menon’s account of Philistion,! and it is copied by
+Plato in the Timaeus.?
 
 The doctrines I have described admitted many variations, and in Menon’s Jairica, which is chiefly an account of the origins of disease as given by various physicians, the most diverse views are set forth, Petron of Aegina, while holding that the body is composed of the four opposites, stated that disease was due to faulty diet, and that bile was the result and not the cause of disease. Hippon thought that a suitable quantity of moisture was the cause of health; 4 Philolaus that disease was due to bile, blood and phlegm ;° Thrasymachus of Sardis that blood, differentiated by excess of cold or heat into phlegm, bile, or τὸ σεσηπός (matter or pus), was
 
@@ -1046,7 +1155,8 @@ Coction
 
 The course of our inquiry has brought us to the doctrine of “coction” (πέψις). Familiar as ἃ modern is with the difference between chemical blending and mechanical mixture, it is difficult for him to appreciate fairly theories put forward when this difference was unknown, and the human mind was struggling with phenomena it had not the power to analyse, and trying to express what was really beyond its reach. We must try to see things as the Greek physician saw them.
 
-We have in Chapters XVIII and XIX of Ancient Medicine the most complete account of coction as the ancient physician conceived of it. It is really the process which leads to κρᾶσις as its result. It is neither purely mechanical nor yet what we should call chemical ; it is the action which so combines the opposing humours that there results a perfect fusion of them all. No one is left in excess so as _ to cause trouble or pain to the human individual. The writer takes three types of illnesses—the common cold, ophthalmia and pneumonia—and shows that as they grow better the discharges become less acrid and thicker as the result of πέψις.
+We have in Chapters XVIII and XIX of Ancient
+Medicine the most complete account of coction as the ancient physician conceived of it. It is really the process which leads to κρᾶσις as its result. It is neither purely mechanical nor yet what we should call chemical ; it is the action which so combines the opposing humours that there results a perfect fusion of them all. No one is left in excess so as _ to cause trouble or pain to the human individual. The writer takes three types of illnesses—the common cold, ophthalmia and pneumonia—and shows that as they grow better the discharges become less acrid and thicker as the result of πέψις.
 
 In one respect the writer of Ancient Medicine is not a trustworthy guide to the common conception of πέψις. He attached but little importance to heat, and it can scarcely be doubted that the action of heat upon the digestibility of foods, and the heat which accompanies the process of digestion itself,
 
@@ -1075,7 +1185,8 @@ hii
 
 GENERAL INTRODUCTION
 
-sion might take place through any of the ordinary means of evacuation—mouth, bowels, urine, pores— and the evacuated matters were said to be concocted (πέπονα), that is to say, they presented signs that coction had taken place.
+sion might take place through any of the ordinary means of evacuation—mouth, bowels, urine, pores— and the evacuated matters were said to be concocted
+(πέπονα), that is to say, they presented signs that coction had taken place.
 
 But nature was not always able to use the ordinary means of evacuation. In this case there would be an abscession (ἀπόστασις). When the morbid residue failed to be normally evacuated, it was gathered together to one part of the body and eliminated, sometimes as an eruption or inflammation, sometimes as a gangrene or tumour, sometimes as a swelling at the joints.
 
@@ -1095,7 +1206,8 @@ To trace the course of a disease through its various stages, and to be able to s
 
 iii
 
-GENERAL INTRODUCTION Critical Days
+GENERAL INTRODUCTION
+Critical Days
 
 Crises took place on what were called critical days.
 It is a commonplace that a disease tends to reach a crisis on a fixed day from the commencement, although the day is not absolutely fixed, nor is it the same for all diseases. The writer of Prognostic and Epidemics I. lays it down as a general law that acute diseases have crises on one or more fixed days in a series.
@@ -1106,7 +1218,8 @@ In Epidemics I. xxvi. two series are given :—
 
 (a) diseases which have exacerbations on even days have crises on these even days: 4th, 6th, 8th, 10th, 14th, 20th, 24th, 30th, 40th, 60th, 80th, 120th.
 
-(6) diseases which have exacerbations on odd days have crises on these odd days: 3rd, 5th, 7th, 9th, Lith, 17th, 21st, 27th, 31st.
+(6) diseases which have exacerbations on odd days have crises on these odd days: 3rd, 5th, 7th, 9th,
+Lith, 17th, 21st, 27th, 31st.
 
 A crisis on any other than a normal day was supposed to indicate a probably fatal relapse.
 
@@ -1114,7 +1227,8 @@ Galen thought that Hippocrates was the first to discuss the critical days, and t
 
 What was the origin of this doctrine? Possibly it may in part be a survival of Pythagorean magic, numbers being supposed to have mystical powers, which affected medicine through the Sicilian-Italian
 
-1 On the other hand, critical days are not discussed at all in Coan Prenotions, the supposed repository of pre-Hippocratic Coan medicine.
+1 On the other hand, critical days are not discussed at all in Coan Prenotions, the supposed repository of pre-Hippocratic
+Coan medicine.
 
 liv
 
@@ -1123,7 +1237,8 @@ GENERAL INTRODUCTION
 school. But a man so free from superstition as the author of Epidemics [. was unlikely to be influenced by mysticism, particularly by a mysticism which left his contemporaries apparently untouched. More probably there is an effort to express a medical truth. In malarious countries, all diseases, and not malaria only, tend to grow more severe periodically ; latent malaria, in fact, colours all other complaints.
 May it not be that severe exacerbations and normal crises were sometimes confused by Hippocrates, or perhaps a series of malarial exacerbations attracted the crisis to one of the days composing it? The sentence in Epidemics I. xxvi. is very definitely to the effect that when exacerbations are on even days, crises are on even days; when exacerbations are on odd days, crises are on odd days. Evidently the critical days are not entirely independent of the periodicity of malaria.
 
-§ 9. Curer Diseases MENTIONED IN THE HippocraTICc COLLECTION.
+§ 9. Curer Diseases MENTIONED IN THE HippocraTICc
+COLLECTION.
 
 Diseases were classified by ancient physicians according to their symptoms; they are now classified according to the micro-organisms which cause them.
 Accordingly it often happens that no exact equivalent in Greek corresponds to an English medical term and vice versa. The name of a Greek disease denotes merely a syndrome of symptoms.
@@ -1137,7 +1252,8 @@ lv
 
 GENERAL INTRODUCTION
 
-medical writings in the Hippocratic collection are occupied almost entirely with endemic disease and do not describe plagues, not even the great plague at Athens. There is no mention of smallpox or measles; no certain reference occurs to diphtheria, scarlet fever, bubonic plague or syphilis. It is extremely doubtful whether typhoid was present in Greece, for although it is similar to severe cases of καῦσος and φρενῖτις, the latter were certainly in most cases pernicious malaria, which is often so like typhoid that only the microscope can distinguish them. It is expressly stated by pseudo-Aristotle ! that fevers were not infectious, and it is difficult to reconcile this statement with the prevalence of typhoid. The question must be left open, as the evidence is not clear enough to warrant a confident decision.?
+medical writings in the Hippocratic collection are occupied almost entirely with endemic disease and do not describe plagues, not even the great plague at Athens. There is no mention of smallpox or measles; no certain reference occurs to diphtheria, scarlet fever, bubonic plague or syphilis. It is extremely doubtful whether typhoid was present in
+Greece, for although it is similar to severe cases of καῦσος and φρενῖτις, the latter were certainly in most cases pernicious malaria, which is often so like typhoid that only the microscope can distinguish them. It is expressly stated by pseudo-Aristotle ! that fevers were not infectious, and it is difficult to reconcile this statement with the prevalence of typhoid. The question must be left open, as the evidence is not clear enough to warrant a confident decision.?
 
 Colds, “ with and without fever,’ * were common enough in ancient times, but whether influenza prevailed cannot be stated for certain. Its all too frequent result, pneumonia, was indeed well known, but it is puzzling that in the description of epidemic cough at Perinthus,? the nearest approach to an influenza wave in the Hippocratic collection, it is expressly stated that relapses into pneumonia were rare,®
 
@@ -1188,18 +1304,22 @@ GENERAL INTRODUCTION
 
 (Littré VII. 260 foll.), was in at least two cases a species of remittent malaria.
 
-In connexion with the question of malaria it should be noticed that malarial cachexia, the symptoms of which are anaemia, weakness, dark complexion and enlarged spleen, is often described in the Hippocratic collection. Especially vivid is the description in Airs Waters Places. This is further evidence of the malarious condition of the ancient Greek world.
+In connexion with the question of malaria it should be noticed that malarial cachexia, the symptoms of which are anaemia, weakness, dark complexion and enlarged spleen, is often described in the Hippocratic collection. Especially vivid is the description in
+Airs Waters Places. This is further evidence of the malarious condition of the ancient Greek world.
 
 μελαγχολία
 
-This word is closely connected both with the doctrine of the humours and with the prevalence of malaria. It is fully discussed in Malaria and Greek History, pp. 98-101. Generally it means our
+This word is closely connected both with the doctrine of the humours and with the prevalence of malaria. It is fully discussed in Malaria and
+Greek History, pp. 98-101. Generally it means our
 * melancholia,” but sometimes merely “ biliousness.”
-In popular speech μελαγχολία and its cognates sometimes approximate in meaning to “nervous breakdown.” Probably the name was given to any condition resembling the prostration, physical and mental, produced by malaria, one form of which (the quartan) was supposed to be caused by “ black bile”’ (μέλαινα χολή).
+In popular speech μελαγχολία and its cognates sometimes approximate in meaning to “nervous breakdown.” Probably the name was given to any condition resembling the prostration, physical and mental, produced by malaria, one form of which
+(the quartan) was supposed to be caused by “ black bile”’ (μέλαινα χολή).
 
 > 72
 ἐρυσίπελας
 
-See Foes’ Oeconomia, p. 148, where quotations are given which enable us to distinguish ἐρυσίπελας from φλεγμονή. Both exhibit swelling (ὄγκος) and heat (θερμασία), but whereas ἐρυσίπελας is superficial and yellowish, φλεγμονή is internal also and red.
+See Foes’ Oeconomia, p. 148, where quotations are given which enable us to distinguish ἐρυσίπελας from φλεγμονή. Both exhibit swelling (ὄγκος) and heat
+(θερμασία), but whereas ἐρυσίπελας is superficial and yellowish, φλεγμονή is internal also and red.
 
 διάρροια and δυσεντερία
 
@@ -1232,13 +1352,16 @@ Of class (1) ἐκμαίνομαι is obviously the most vigorous word, meaning 
 
 Pain
 
-There are two common words for pain in the Corpus, πόνος and ὀδύνη. They seem practically synonymous. Perhaps πόνος is more commonly used of violent pains, and ὀδύνη of dull, gnawing pains, but I think that no reader would care to pronounce a confident opinion on the matter.
+There are two common words for pain in the
+Corpus, πόνος and ὀδύνη. They seem practically synonymous. Perhaps πόνος is more commonly used of violent pains, and ὀδύνη of dull, gnawing pains, but I think that no reader would care to pronounce a confident opinion on the matter.
 
 Ague
 
-There are two words commonly used to describe the chilly feeling experienced in fevers, especially in malarial fevers. These are (a) ῥῖγος and its derivatives, and (6) φρίκη and its derivatives. The former lays stress upon the chilly feeling, the latter upon the shivering accompanying it. But in this case also it is possible to discriminate too finely; see e.g. in Epidemics 111. Case 11. (second series), φρικώδης is followed by μετὰ τὸ γενόμενον ῥῖγος, referring apparently to the same occasion.
+There are two words commonly used to describe the chilly feeling experienced in fevers, especially in malarial fevers. These are (a) ῥῖγος and its derivatives, and (6) φρίκη and its derivatives. The former lays stress upon the chilly feeling, the latter upon the shivering accompanying it. But in this case also it is possible to discriminate too finely; see e.g. in
+Epidemics 111. Case 11. (second series), φρικώδης is followed by μετὰ τὸ γενόμενον ῥῖγος, referring apparently to the same occasion.
 
-The reader should note the extreme care with which symptoms are described in the Hippocratic group of treatises. It has been pointed out, for instance, that in Epidemics I. Case 1., and Epidemics III. Case xv. (second series), there are possibly
+The reader should note the extreme care with which symptoms are described in the Hippocratic group of treatises. It has been pointed out, for instance, that in Epidemics I. Case 1., and Epidemics
+III. Case xv. (second series), there are possibly
 
 Ix
 
@@ -1266,12 +1389,14 @@ The case is somewhat similar with the word σμικρά.
 Used adverbially this word means “slightly,” “a little,’ more often than it does “ in small quantities.” σμικρὰ κατενόει is almost certainly “lucid intervals,” and σμικρὰ ἐκοιμήθη is “snatches of sleep,” but I do not feel sure that σμικρὰ παρέκρουσε Means more than “slight delirium,’ nor σμικρὰ ἐπύρεξε (Epid.
 III. xm.) more than “ slightly feverish.”
 
-§ 11. THe Ionic Diatecr or THE Hippocratic COLLECTION.
+§ 11. THe Ionic Diatecr or THE Hippocratic
+COLLECTION.
 
 The later MSS. of the Corpus exhibit a mass of pseudo-ionic forms which are not to be found, or are only rarely found, in the earlier MSS. The uncontracted forms, too, are more common in the later authorities. If we follow closely the earlier MSS. we have a text which is very like Attic, with a mild sprinkling of Ionic forms. These facts seem to show that, when Ionic became the medium of scientific prose, it lost touch gradually with the spoken speech and assimilated itself to the predominant Attic, and later on possibly to the κοινή. It retained just enough Ionic to keep up the tradition and to conform to convention. The later scribes, under the mistaken impression that the texts before them had been atticized, restored what they considered to be the ancient forms, often with disastrous results.
 Many of their ionisms are sheer monstrosities.
 
-In 1804 A. W. Smyth discussed the dialect of the Corpus in his work The Sounds and Inflections of the
+In 1804 A. W. Smyth discussed the dialect of the
+Corpus in his work The Sounds and Inflections of the
 
 )xii
 
@@ -1279,7 +1404,8 @@ GENERAL INTRODUCTION
 
 Greek Dialects: Jonic.1 He pointed out, however, that the labours of Littré 2 had left much to be done in this department of Hippocratic study, and that the material for a sound judgment was not yet available.
 
-The collection of this material is not yet complete, but a good start was made by Kiihlewein, who in Chapter III of the Prolegomena to the first volume of the Teubner Hippocrates (de dzalecto Hippocratica)* laid down the principles followed in the present edition.
+The collection of this material is not yet complete, but a good start was made by Kiihlewein, who in Chapter III of the Prolegomena to the first volume of the Teubner Hippocrates (de dzalecto
+Hippocratica)* laid down the principles followed in the present edition.
 
 § 12. Manuscripts.
 
@@ -1330,9 +1456,11 @@ R’ Paris 2165, Sixteenth century.
 
 ἹΒ Barberinus I. 5. Fifteenth century.
 
-δ 13. Cuter Epirions anp TraANsLATIONs, ETC., OF THE Hippocratic Corpus.
+δ 13. Cuter Epirions anp TraANsLATIONs, ETC., OF
+THE Hippocratic Corpus.
 
-1525 Hippocratis Coi medicorum longe principis octoginta volumina, quibus maxima ex parte annorum circiter duo millia latina caruit lingua, Graeci vero, Arabes et prisci nostri medici, plurimis tamen utilibus praetermissis, scripta sua illustrarunt, nunc tandem per M. Fabium Calvum, Rhavennatem, virum undecumque doctissimum, latinitate donata, Clementi VII pont. max. dicata, ac nune primum in lucem edita, quo nihil humano generi salubrius fieri potuit.
+1525 Hippocratis Coi medicorum longe principis octoginta volumina, quibus maxima ex parte annorum circiter duo millia latina caruit lingua, Graeci vero, Arabes et prisci nostri medici, plurimis tamen utilibus praetermissis, scripta sua illustrarunt, nunc tandem per M. Fabium Calvum, Rhavennatem, virum undecumque doctissimum, latinitate donata,
+Clementi VII pont. max. dicata, ac nune primum in lucem edita, quo nihil humano generi salubrius fieri potuit.
 
 Romae ex aedibus Francisci Minitii Calvi Novocomensis. 1 vol. fol.
 
@@ -1342,7 +1470,8 @@ Romae ex aedibus Francisci Minitii Calvi Novocomensis. 1 vol. fol.
 
 GENERAL INTRODUCTION
 
-Hippocratis. Venetiis in aedibus Aldi et Andreae Ansulani soceri. Fol.
+Hippocratis. Venetiis in aedibus Aldi et Andreae
+Ansulani soceri. Fol.
 
 1538 Ἱπποκράτους Kwov ἰατροῦ παλαιοτάτου πάντων ἄλλων κορυφαίου βιβλία ἅπαντα. Hippocratis Coi medici vetustissimi, et omnium aliorum principis, libri omnes ad vetustos codices summo studio collati et restaurati. Froben, Basileae. Fol.
 
@@ -1358,7 +1487,12 @@ Mercuriali Foroliviensi, Venetiis industria ac sumptibus Juntarum. Fol.
 
 1595 Tod μεγάλου Ἱπποκράτους πάντων τῶν ἰατρῶν κορυφαίου τὰ εὑρισκόμενα.
 
-Magni Hippocratis medicorum omnium facile principis opera omnia quae extant in VIII sectiones ex Krotiani mente distributa, nune recens latina interpretatione et annotationibus illustrata, Anutio Foesio Mediomatrico medico authore. Francofurti apud Andreae Wecheli haeredes. Fol.
+Magni Hippocratis medicorum omnium facile prin-
+cipis opera omnia quae extant in VIII sectiones ex
+Krotiani mente distributa, nune recens latina inter-
+pretatione et annotationibus illustrata, Anutio Foesio
+Mediomatrico medico authore. Francofurti apud
+Andreae Wecheli haeredes. Fol.
 
 Reprinted 1621, 1624, 1645 and at Geneva 1657.
 
@@ -1370,9 +1504,11 @@ Ixvi
 
 GENERAL INTRODUCTION
 
-ἀρχιατρῶν opera. Renatus Charterius Vindocinensis, plurima interpretatus, universa emendavit, instauravit, notavit, auxit . . . Lutetiae Parisiorum, apud Jacobum Villery. 13 vol. fol.
+ἀρχιατρῶν opera. Renatus Charterius Vindocinensis, plurima interpretatus, universa emendavit, instauravit, notavit, auxit . . . Lutetiae Parisiorum, apud
+Jacobum Villery. 13 vol. fol.
 
-1743 Ta Ἱπποκράτους ἅπαντα. . . studio et opera Stephani Mackii. Viennae. 2 vol. fol.
+1743 Ta Ἱπποκράτους ἅπαντα. . . studio et opera
+Stephani Mackii. Viennae. 2 vol. fol.
 
 1825 Tot μεγάλου Ἱπποκράτους ἅπαντα. Magni
 Hippocratis opera omnia. Editionem curavit D.
@@ -1384,11 +1520,13 @@ Dietz. 2 vols.
 1839-1861 Qiuvres completes d’Hippocrate, traduction nouvelle, avec le texte grec en regard .. .
 Par. E. Littré. Paris. 10 vol.
 
-1846 Article “ Hippocrates” in Smith’s Dictionary of Greek and Roman Biography and Mythology, by Dr. W.-A. Greenhill.
+1846 Article “ Hippocrates” in Smith’s Dictionary of Greek and Roman Biography and Mythology, by
+Dr. W.-A. Greenhill.
 
 1849 The genuine works of Hippocrates translated from the Greek with a preliminary Discourse and Annotations by Francis Adams. London. 2 vol.
 
-1859-1864 MHippocratis et aliorum medicorum veterum reliquiae. Edidit Franciscus Zacharias Ermerins. Trajecti ad Rhenum. 3 vol.
+1859-1864 MHippocratis et aliorum medicorum veterum reliquiae. Edidit Franciscus Zacharias
+Ermerins. Trajecti ad Rhenum. 3 vol.
 
 1864-1866 Ἱπποκράτης κομιδῇ Car. H. Th. Reinhold. ᾿Αθήνῃσι. 2 vol.
 
@@ -1400,36 +1538,45 @@ Recensuit Hugo Kihlewein. Prolegomena_ conscripserunt Ioannes Ilberg et Hugo Kii
 
 The second volume appeared in 1902.
 
-1913 Article ‘“ Hippokrates (16)” in Pauly-Wissowa Real-Encyclopidie der classischen Altertumsmissenscha ft.
+1913 Article ‘“ Hippokrates (16)” in Pauly-
+Wissowa Real-Encyclopidie der classischen Altertumsmissenscha ft.
 
 Ixvii
 
 GENERAL INTRODUCTION
 
-The early editions are learned but uncritical, being stronger on the medical side than in scholarship. Special mention should be made of the Oeconomia of Foes, a perfect mine of medical lore, and it is supplemented by the excellent notes in Foes’ edition. Such a work could have appeared only in an age when Hippocrates was a real force in medical practice.!
+The early editions are learned but uncritical, being stronger on the medical side than in scholarship. Special mention should be made of the
+Oeconomia of Foes, a perfect mine of medical lore, and it is supplemented by the excellent notes in
+Foes’ edition. Such a work could have appeared only in an age when Hippocrates was a real force in medical practice.!
 
-The first scholarly edition was that of Littré, and only those who have seriously studied the works of Hippocrates can appreciate the debt we owe to his diligence, or understand why the task occupied twenty-two years. Unfortunately Littré is diffuse, and not always accurate. His opinions, too, changed during the long period of preparation, and the additional notes in the later volumes must be consulted in order to correct the views expressed in the earlier.
+The first scholarly edition was that of Littré, and only those who have seriously studied the works of
+Hippocrates can appreciate the debt we owe to his diligence, or understand why the task occupied twenty-two years. Unfortunately Littré is diffuse, and not always accurate. His opinions, too, changed during the long period of preparation, and the additional notes in the later volumes must be consulted in order to correct the views expressed in the earlier.
 
 As a textual critic he shows much common sense, but his notes are awkward to read, and his knowledge was practically confined to the Paris MSS.
 
 He is at his best as a medical commentator, and he was the first to explain Hippocratic pathology by proving that the endemic diseases of the Hippocratic writings must be identified, not with the fevers of our climate, but with the remittent forms of malaria common in hot climates. It is not too much to say that without keeping this fact in view we cannot understand a great part of the Corpus.
 It is curious to note that Hippocrates was a medical text-book almost down to the time (about 1840)
 
-1 This is in a way a defect. Foes, like Galen, is not sufficiently “detached” from Hippocratic teaching to judge Hippocrates impartially. ;
+1 This is in a way a defect. Foes, like Galen, is not sufficiently “detached” from Hippocratic teaching to judge
+Hippocrates impartially. ;
 
 Ἰχν
 
 GENERAL INTRODUCTION
 
-when malaria ceased to be a real danger to northern Europe.
+when malaria ceased to be a real danger to northern
+Europe.
 
 The most useful critical edition of Hippocrates is that of Ermerins. He was a scholar with a lucid and precise mind, and his critical notes are a pleasure to read. The introductions, too, are stimulating, instructive and interesting, written in a style full of life and charm. As a philologist he was very deficient.
 
-The edition in the Teubner series, edited by Kiihlewein, of which two volumes have appeared, marks a distinct advance. Fresh manuscripts have been collated, and the text has been purged of the pseudo-ionisms which have so long disfigured it.
+The edition in the Teubner series, edited by
+Kiihlewein, of which two volumes have appeared, marks a distinct advance. Fresh manuscripts have been collated, and the text has been purged of the pseudo-ionisms which have so long disfigured it.
 
 A word should perhaps be said about Reinhold, whose two volumes of text give us more plausible conjectures than the work of any other scholar.
 
-Of the scholars who have worked at parts of the Corpus mention should be made of Gomperz and Wilamowitz, but especial praise is due to the remarkable acuteness of Coray, whose intellect was like a sword. He always instructs and inspires, even when the reader cannot accept his emendations.
+Of the scholars who have worked at parts of the
+Corpus mention should be made of Gomperz and
+Wilamowitz, but especial praise is due to the remarkable acuteness of Coray, whose intellect was like a sword. He always instructs and inspires, even when the reader cannot accept his emendations.
 
 Adams’ well-known translation is the work of a man of sense, who loved his author and was not without some of the qualifications of a scholar.
 The translation is literal and generally good, but is occasionally misleading. ‘The medical annotation is far superior to the scholarship displayed in the work,
@@ -1445,7 +1592,8 @@ any Pe nih eee lultihe ἢ ἐπα τῇ yt tel) αἴτέκος, κὰν et oF 
 
 in A Bios ital eae. eects τ ἤν οὐ ΠΝ ἀκα ia γα ἶ πον Ao ἀωρίᾳ το aay
 
-Cee ae ot me val te (ous He pial toW Aveh) oie wae Σ ἡ ἡ Pee Tee ee ‘ong
+Cee ae ot me val te (ous He pial toW Aveh) oie wae Σ ἡ ἡ
+Pee Tee ee ‘ong
 
 τνηποην δά 9h δὲ δίκσας μα Bah nas ΟΝ 1k not κάκ αν, παρῆν grin hie να, ὙΠ ΠΣ ia i choy toe ooh Ἐφ} ἢ aed 1] ραν ev εκ » του! anh
 
@@ -1455,7 +1603,8 @@ Libation aa ee ‘Nae εν aft κα ἡ toa φϑν μὲ at δνδήνγὐη! e
 —- ies ii | eo) ae aK
 oe eo then ie ;
 a < " προ να. με |
-4" δος ᾿ ᾿ τῷ Υ͵ EAR. ' ΞΕ
+4" δος ᾿ ᾿ τῷ Υ͵
+EAR. ' ΞΕ
 
 HIPPOCRATES
 
@@ -1473,7 +1622,8 @@ Thus the external evidence in support of the view that Hippocrates was the autho
 
 (3) He holds that medical science is founded on observation and reasoning, not on speculation.
 
-(4) He attaches great importance to the use of “slops’’ of various degrees of consistency.
+(4) He attaches great importance to the use of
+“slops’’ of various degrees of consistency.
 
 All these doctrines are in conformity with the views expounded in the works assigned to Hippocrates. On the other hand, no stress is laid upon prognosis, which Hippocrates considered of primary importance. Again, it would be impossible to show
 
@@ -1485,27 +1635,37 @@ from the works of Hippocrates that the father of
 
 INTRODUCTION
 
-medicine thought little of the power of heat and cold in producing health or disease; our author, however, rates them very low. Moreover, like the Pythagorean physician Alemaeon, he holds that there is an indefinite number of “opposites,” the harmony or crasis of which produces health. The historical Hippocrates is said to have reduced the number of the humours to four, although I can find no trace of this limitation to four in any treatise earlier than the one on the Nature of Man, which is not generally considered authentic.
+medicine thought little of the power of heat and cold in producing health or disease; our author, however, rates them very low. Moreover, like the
+Pythagorean physician Alemaeon, he holds that there is an indefinite number of “opposites,” the harmony or crasis of which produces health. The historical Hippocrates is said to have reduced the number of the humours to four, although I can find no trace of this limitation to four in any treatise earlier than the one on the Nature of Man, which is not generally considered authentic.
 
 It may be said that, were the external evidence stronger, the treatise would be accepted as an authentic work of Hippocrates.
 
-Littré! argues that the well-known passage in the Phaedrus,? where ‘ Hippocrates the Asclepiad’’ is mentioned as holding a theory that a knowledge of the human body is impossible without a knowledge of the universe—interpreted to mean an examination of the δύναμις (or δυνάμεις) of a body according to its inter-relations with other things —refers to Chapter XX of the περὶ ἀρχαίης ἰητρικῆς, and not, as Galen maintains, to the treatise On the Nature of Man. Littré also points out that a passage in our treatise * is very similar to one in Regimen in Acute Diseases, the authenticity of which is un-
+Littré! argues that the well-known passage in the
+Phaedrus,? where ‘ Hippocrates the Asclepiad’’ is mentioned as holding a theory that a knowledge of the human body is impossible without a knowledge of the universe—interpreted to mean an examination of the δύναμις (or δυνάμεις) of a body according to its inter-relations with other things —refers to Chapter XX of the περὶ ἀρχαίης ἰητρικῆς, and not, as Galen maintains, to the treatise On the
+Nature of Man. Littré also points out that a passage in our treatise * is very similar to one in Regimen in
+Acute Diseases, the authenticity of which is un-
 
 doubted.
 
 1 ij. pp. 294-310. Gomperz is inclined to support this view.
 
-2 270, C. D. Littré’s discussion of the sentence τὸ τοίνυν περὶ φύσεως σκόπει τί ποτε λέγει Ἱπποκράτης τε καὶ ὃ dpOds λόγος, to show that it does not refer to any actual words of Hippocrates, is, of course, quite beside the mark. The sentence means ‘‘what H. and right reason mean by περὶ φύσεως."
+2 270, C. D. Littré’s discussion of the sentence τὸ τοίνυν περὶ φύσεως σκόπει τί ποτε λέγει Ἱπποκράτης τε καὶ ὃ dpOds λόγος, to show that it does not refer to any actual words of
+Hippocrates, is, of course, quite beside the mark. The sentence means ‘‘what H. and right reason mean by περὶ φύσεως."
 
 3 pp. 314, 315, ¢ Chapter X.
 4
 
 INTRODUCTION
 
-Littré may have shown that there is a resemblance to our author in the Phaedrus passage. Resemblances, however, show merely that the writer was Hippocratic, not that he was Hippocrates.
+Littré may have shown that there is a resemblance to our author in the Phaedrus passage. Resemblances, however, show merely that the writer was
+Hippocratic, not that he was Hippocrates.
 
-The reference, in Chapter XV, to participation (kowvwetr) in εἴδη and to ‘ absolute existences’ (αὐτό τι ἐφ᾽ ἑωυτοῦ) might lead a critic to infer that the writer lived in the age of Plato. But there are two insuperable difficulties to this hypothesis. One is that in Chapter XX the word σοφιστής is used in its early sense of “philosopher,” which implies that the writer lived before Plato attached to the word the dishonourable meaning it has in later Greek.
-The other is that the writer attacks the intrusion of philosophic speculation into the science of medicine, and the speculation he has constantly in mind, as being, apparently, the most influential in his day, is that of Empedocles,t who is actually mentioned in Chapter XX as a typical writer περὶ φύσεως. There is a sentence in Chapter XIV which closely resembles, in both thought and diction, the fragments of Anaxagoras.2- It certainly looks as though the writer of Ancient Medicine was not unfamiliar with the works of this philosopher. All this evidence tends to fix the date as approximately 430-420 B.c., and to suggest as the writer either Hippocrates or a very capable supporter of the medical school of which Hippocrates was a contemporary member.
+The reference, in Chapter XV, to participation
+(kowvwetr) in εἴδη and to ‘ absolute existences’ (αὐτό τι ἐφ᾽ ἑωυτοῦ) might lead a critic to infer that the writer lived in the age of Plato. But there are two insuperable difficulties to this hypothesis. One is that in Chapter XX the word σοφιστής is used in its early sense of “philosopher,” which implies that the writer lived before Plato attached to the word the dishonourable meaning it has in later Greek.
+The other is that the writer attacks the intrusion of philosophic speculation into the science of medicine, and the speculation he has constantly in mind, as being, apparently, the most influential in his day, is that of Empedocles,t who is actually mentioned in
+Chapter XX as a typical writer περὶ φύσεως. There is a sentence in Chapter XIV which closely resembles, in both thought and diction, the fragments of Anaxagoras.2- It certainly looks as though the writer of
+Ancient Medicine was not unfamiliar with the works of this philosopher. All this evidence tends to fix the date as approximately 430-420 B.c., and to suggest as the writer either Hippocrates or a very capable supporter of the medical school of which
+Hippocrates was a contemporary member.
 
 The author of Ancient Medicine in Chapter II asserts
 
@@ -1520,12 +1680,14 @@ INTRODUCTION
 that empiric medicine was in his day an old art, and that the attempt to foist the method of philosophy upon it was comparatively modern. He is obviously correct. Hippocratic science must have been the ripe fruit of a long period of active inquiry ; philosophy began early in the sixth century B.c., and it was late in that century that medicine and philosophy were combined in the persons of prominent Pythagoreans.! It was only natural that, as the main interest of philosophy shifted from cosmology to biology, philosophy should occupy itself with medical problems. The union was closest in Empedocles, thinker, seer, and “ medicine-man, but by the end of the fifth century philosophy had discarded medicine, although to its great loss medicine did not discard philosophy.2
 
 Several recent critics, notably Professor A. E.
-Taylor,? have pointed out the importance of this little work in the history of thought. It has even been urged that it proves that the technical phrases, and perhaps the doctrine also, of the theory of Ideas, usually ascribed to Plato, were well-known to educated men a generation at least before Plato.
+Taylor,? have pointed out the importance of this little work in the history of thought. It has even been urged that it proves that the technical phrases, and perhaps the doctrine also, of the theory of
+Ideas, usually ascribed to Plato, were well-known to educated men a generation at least before Plato.
 The language used in Chapter XV_ is, indeed, strikingly like the terminology of Plato, far too much so to be a mere coincidence.
 
 However this may be, it is plain that in the fifth century B.c, there were thinkers, holding principles nearly akin to those of modern science, who were violently opposed to the application of philosophic
 
-1 See Burnet, Early Greek Philosophy, pp. 223-226 for Alemaeon, and pp. 339-341 for the later Pythagoreans,
+1 See Burnet, Early Greek Philosophy, pp. 223-226 for
+Alemaeon, and pp. 339-341 for the later Pythagoreans,
 
 2 See especially Burnet, op. cit. pp. 234-235.
 
@@ -1535,7 +1697,8 @@ However this may be, it is plain that in the fifth century B.c, there were think
 
 INTRODUCTION
 
-procedure to science. ‘This procedure the writer calls the method of ὑποθέσεις. The student of Plato is at once reminded of the Phaedo, Republic, and Sophist, in which dialogues a theory of knowledge is expounded which is stated to be the best possible method of inquiry until the Ideas have been apprehended. It should be noticed that a ὑπόθεσις is something very different from a modern scientific hypothesis. The latter is a summary of observed phenomena, intended to explain. them by pointing out their causal relationship. The former is not a summary of phenomena; it is a postulate, intended to be accepted, not as an explanation, but as a foundation (ὑπο-τίθημι) upon which to build a superstructure. An hypothesis must by tested by further appeals to sense-experience ; a ὑπόθεσις must not be so tested, it must be taken for granted as an obvious truth. Plato would have nothing to do with appeals to sense-experience. According to him, if a ὑπόθεσις is not accepted, it must be abandoned, and a more general ὑπόθεσις postulated, until one is reached to which the opponent agrees.1_ The writer of Ancient , Medicine suggests,? as the proper sphere of ὑποθέσεις, the celestial regions and those beneath the earth.
+procedure to science. ‘This procedure the writer calls the method of ὑποθέσεις. The student of Plato is at once reminded of the Phaedo, Republic, and
+Sophist, in which dialogues a theory of knowledge is expounded which is stated to be the best possible method of inquiry until the Ideas have been apprehended. It should be noticed that a ὑπόθεσις is something very different from a modern scientific hypothesis. The latter is a summary of observed phenomena, intended to explain. them by pointing out their causal relationship. The former is not a summary of phenomena; it is a postulate, intended to be accepted, not as an explanation, but as a foundation (ὑπο-τίθημι) upon which to build a superstructure. An hypothesis must by tested by further appeals to sense-experience ; a ὑπόθεσις must not be so tested, it must be taken for granted as an obvious truth. Plato would have nothing to do with appeals to sense-experience. According to him, if a ὑπόθεσις is not accepted, it must be abandoned, and a more general ὑπόθεσις postulated, until one is reached to which the opponent agrees.1_ The writer of Ancient , Medicine suggests,? as the proper sphere of ὑποθέσεις, the celestial regions and those beneath the earth.
 Here, among τὰ ἀφανέα τε καὶ ἀπορεόμενα, Where we have no means of applying a satisfactory test, where in fact sense-perception fails us, is the proper place for ὑποθέσει. He would exclude them all from medicine, but he is constantly suggesting what we moderns call “hypotheses.” The best examples of ὑποθέσεις are the axioms and postulates of geometry.
 
 1 Phaedo, 101 D, E.
@@ -1548,7 +1711,8 @@ INTRODUCTION
 
 These are not tested or proved; they are assumed, and upon the assumptions a whole science is built.
 
-In place of ὑποθέσεις the author of Ancient Medicine relies, asa modern scientific thinker relies, on careful observation and critical examination! of phenomena, hoping thereby to reach, not the complete and _ perfect knowledge Plato hoped to attain through his Ideas, but an approximation to truth.”
+In place of ὑποθέσεις the author of Ancient Medicine relies, asa modern scientific thinker relies, on careful observation and critical examination! of phenomena, hoping thereby to reach, not the complete and _ perfect knowledge Plato hoped to attain through his
+Ideas, but an approximation to truth.”
 
 So the two methods, that of Greek philosophy and that of modern science, stand face to face. The struggle between them was, for the time being, short.
 Medicine, almost the only branch of Greek science scientifically studied, was worsted in the fight, and medical science gradually degenerated from rational treatment to wild speculation and even quackery and superstition.* The transcendant genius of Plato, strong in that very power of persuasion the use of which he so much deprecated, won the day. The philosophic fervour which longed with passionate desire for unchangeable reality, that felt a lofty contempt for the material world with its ever-shifting phenomena, that aspired to rise to a heavenly region where changeless Ideas might be apprehended by pure. intelligence purged from every bodily taint, was more than a match for the humble researches of men who wished to relieve human suffering by a patient study of those very phenomena that Plato held of no account.
@@ -1557,7 +1721,8 @@ Medicine, almost the only branch of Greek science scientifically studied, was wo
 
 2 εἰ μὴ ἔχει περὶ πάντα ἀκρίβειαν, ἀλλὰ πολὺ μᾶλλον διὰ τὸ ἐγγὺς οἶμαι τοῦ ἀτρεκεστάτου δύνασθαι ἥκειν. Ibid. The fortytwo clinical histories, given in the Ypidemics of Hippocrates, are excellent examples of the observation which the Hippocratic school considered the only foundation of science.
 
-3 See Τὸ. Τὶ, Withington, in Mfalaria and Greek History, by W. H. S. Jones and E. T. Withington.
+3 See Τὸ. Τὶ, Withington, in Mfalaria and Greek History, by
+W. H. S. Jones and E. T. Withington.
 
 8
 
@@ -1565,13 +1730,15 @@ INTRODUCTION
 
 So for centuries philosophy flourished and science languished, in spite of Aristotle, Euclid and Archi-
 
-medes, ANALYSIS.
+medes,
+ANALYSIS.
 
 (1) The rejection of ὑποθέσεις and the defence of the old method in medicine (Ch. I-III).
 
 (2) The origin of medicine, and its connection with the art of dieting (111--Χ 11}.
 
-(3) The comparative unimportance of the four “‘ opposites” in health and disease (XIII-XV).
+(3) The comparative unimportance of the four
+“‘ opposites” in health and disease (XIII-XV).
 
 (4) The importance of certain secretions as compared with heat and cold (XVI-XIX).
 
@@ -1590,13 +1757,17 @@ In this edition I have kept closely to the spelling of Kihlewein, but the text i
 
 INTRODUCTION
 
-follows the MS. A very closely, but on several occasions I have accepted (with acknowledgements) the emendations of Coray, Reinhold, Ermerins, Littré, Diels and Kiihlewein. One passage I have rejected on my own authority, and in another I have presented a new combination of readings which I think restores sense out of nonsense. I have generally noted readings only when the choice makes a decided difference to the translation.
+follows the MS. A very closely, but on several occasions I have accepted (with acknowledgements) the emendations of Coray, Reinhold, Ermerins,
+Littré, Diels and Kiihlewein. One passage I have rejected on my own authority, and in another I have presented a new combination of readings which
+I think restores sense out of nonsense. I have generally noted readings only when the choice makes a decided difference to the translation.
 
-The translator is often perplexed how to render semi-technical words which belong to a time when the ideas underlying them were in a transition stage, or when ideas were current which the progress of time has destroyed. “ Hot” and “cold” were no longer bodies, but they were not yet qualities. As Professor Taylor! shows, the word εἶδος is most elusive, referring to the form, appearance, structure of a thing, the physique of persons, ete., and yet it is becoming capable of being applied to immaterial reality. There are about half a dozen words to describe the process which we describe by the single word “ digestion.’ 2. These nice distinctions must be lost in an English version. The most difficult word of all is perhaps δύναμις. Scientific thought in the fifth century Β.6. held that certain constituents of the body, and indeed of the material world generally, manifested themselves to our senses and feelings in certain ways. These are their δυνάμεις, “ powers,” or, as we may sometimes translate, “ properties,”
+The translator is often perplexed how to render semi-technical words which belong to a time when the ideas underlying them were in a transition stage, or when ideas were current which the progress of time has destroyed. “ Hot” and “cold” were no longer bodies, but they were not yet qualities. As
+Professor Taylor! shows, the word εἶδος is most elusive, referring to the form, appearance, structure of a thing, the physique of persons, ete., and yet it is becoming capable of being applied to immaterial reality. There are about half a dozen words to describe the process which we describe by the single word “ digestion.’ 2. These nice distinctions must be lost in an English version. The most difficult word of all is perhaps δύναμις. Scientific thought in the fifth century Β.6. held that certain constituents of the body, and indeed of the material world generally, manifested themselves to our senses and feelings in certain ways. These are their δυνάμεις, “ powers,” or, as we may sometimes translate, “ properties,”
 
 1 Loe. cit.
 
-2 In deference to authority I translate ἀπαλλάσσειν in Chapters X and XX ‘“‘ come off” well or ill, But Iam almost convinced that in both cases the word means ‘‘ to get rid of food,” ‘‘to digest.”” Compare Chapter III, p. 18, 1. 32.
+2 In deference to authority I translate ἀπαλλάσσειν in
+Chapters X and XX ‘“‘ come off” well or ill, But Iam almost convinced that in both cases the word means ‘‘ to get rid of food,” ‘‘to digest.”” Compare Chapter III, p. 18, 1. 32.
 
 Io
 
@@ -1633,7 +1804,8 @@ I. Att who, on attempting to speak or to write on medicine, have assumed for the
 
 ὑποθέσιος δεῖσθαι ὥσπερ τὰ ἀφανέα τε καὶ ἀπο- ρεόμενα, περὶ ὧν ἀνάγκη, ἤν τις ἐπιχειρῇ τι λέγειν, ὑποθέσει χρῆσθαι, οἷον περὶ τῶν μετεώρων ἢ τῶν ὑπὸ γῆν: ἃ el! τις λέγοι καὶ γινώσκοι ὡς ἔχει, οὔτ᾽ ἂν αὐτῷ τῷ λέγοντι οὔτε τοῖς ἀκούουσι δῆλα ἂν εἴη, εἴτε ἀληθέα ἐστὶν εἴτε μή. οὐ γὰρ ἔστι πρὸς ὅ τι χρὴ ἀνενέγκαντα εἰδέναι τὸ σαφές.
 
-IL. Ἰητρικῇ δὲ πάλαι πάντα ὑπάρχει, καὶ ἀρχὴ καὶ ὁδὸς εὑρημένη, καθ᾽ ἣν τὰ εὑρημένα πολλά τε καὶ καλῶς ἔχοντα εὕρηται ἐν πολλῷ χρόνῳ, καὶ τὰ λοιπὰ εὑρεθήσεται, ἤν τις ἱκανός τε ἐὼν καὶ τὰ εὑρημένα εἰδὼς ἐκ τούτων ὁρμώμενος ζητῇ. ὅστις δὲ ταῦτα ἀποβαλὼν καὶ ἀποδοκιμάσας πάντα, ἑτέρῃ ὁδῷ καὶ ἑτέρῳ σχήματι ἐπιχειρεῖ ζητεῖν, καί φησί τι ἐξευρηκέναι, ἐξηπάτηται Σ καὶ ἐξαπα- Tata: ἀδύνατον yap: δι᾽ ἃς δὲ ἀνάγκας ἀδύνατον, ἐγὼ πειρήσομαι ἐπιδεῖξαι, λέγων καὶ ἐπιδεικνύων τὴν τέχνην ὅ τι ἐστίν ἐκ δὲ τούτου καταφανὲς ἔσται ἀδύνατα ἐόντα ἄλλως πως τούτων εὑρί- σκεσθαι. μάλιστα δέ μοι δοκεῖ περὶ ταύτης δεῖν λέγοντα τῆς τέχνης γνωστὰ λέγειν τοῖσι δημότῃσι. οὐ γὰρ περὶ ἄλλων τινῶν οὔτε ζητεῖν οὔτε λέγειν προσήκει ἢ περὶ τῶν παθημάτων ὧν αὐτοὶ οὗτοι
+IL. Ἰητρικῇ δὲ πάλαι πάντα ὑπάρχει, καὶ ἀρχὴ καὶ ὁδὸς εὑρημένη, καθ᾽ ἣν τὰ εὑρημένα πολλά τε καὶ καλῶς ἔχοντα εὕρηται ἐν πολλῷ χρόνῳ, καὶ τὰ λοιπὰ εὑρεθήσεται, ἤν τις ἱκανός τε ἐὼν καὶ τὰ εὑρημένα εἰδὼς ἐκ τούτων ὁρμώμενος ζητῇ. ὅστις δὲ ταῦτα ἀποβαλὼν καὶ ἀποδοκιμάσας πάντα, ἑτέρῃ ὁδῷ καὶ ἑτέρῳ σχήματι ἐπιχειρεῖ ζητεῖν, καί φησί τι ἐξευρηκέναι, ἐξηπάτηται Σ καὶ ἐξαπα-
+Tata: ἀδύνατον yap: δι᾽ ἃς δὲ ἀνάγκας ἀδύνατον, ἐγὼ πειρήσομαι ἐπιδεῖξαι, λέγων καὶ ἐπιδεικνύων τὴν τέχνην ὅ τι ἐστίν ἐκ δὲ τούτου καταφανὲς ἔσται ἀδύνατα ἐόντα ἄλλως πως τούτων εὑρί- σκεσθαι. μάλιστα δέ μοι δοκεῖ περὶ ταύτης δεῖν λέγοντα τῆς τέχνης γνωστὰ λέγειν τοῖσι δημότῃσι. οὐ γὰρ περὶ ἄλλων τινῶν οὔτε ζητεῖν οὔτε λέγειν προσήκει ἢ περὶ τῶν παθημάτων ὧν αὐτοὶ οὗτοι
 
 1 ἃ εἴ suggested by Littré: ἀεί A.
 
@@ -1689,7 +1861,8 @@ Our present ways of living have, I think, been
 
 IIEPI ΑΡΧΑΙΗΣ ΤἸΗΤΡΙΚΗΣ
 
-πολλῷ χρόνῳ γεγενῆσθαί μου δοκεῖ. ὡς γὰρ ἔπασχον πολλά τε καὶ δεινὰ ὑ ὑπὸ ἰσχυρῆς τε καὶ θηριώδεος διαίτης ἀ ὠμά τε καὶ ἄκρητα καὶ μεγάλας δυνάμιας “ἔχοντα ἐσφερόμενοι. οἷά περ ἂν καὶ νῦν ὑπ᾽ αὐτῶν πάσχοιεν πόνοισί τε ἰσχυροῖσι καὶ νούσοις περιπίπτοντες καὶ διὰ τάχεος θανάτοισι. ἧσσον μὲν οὗν ταῦτα τότε εἰκὸς ἣν πάσχειν διὰ τὴν συνήθειαν, ἰσχυρῶς δὲ καὶ τότε. καὶ τοὺς μὲν πλείστους Te Kal ἀσθενεστέρην φύσιν ἐ ἔχοντας ἀπόλλυσθαι εἰκός, τοὺς δὲ τούτων ὑπερέχοντας πλείω χρόνον ἀντέχειν" ὥσπερ καὶ νῦν ἀπὸ τῶν ἰσχυρῶν βρωμάτων οἱ μὲν ῥηϊδίως ἀπαλλάσσονται, οἱ δὲ μετὰ πολλῶν πόνων τε καὶ κακῶν. διὰ δὴ ταύτην τὴν αἰτίην καὶ οὗτοί μοι δοκέουσι ζητῆσαι τροφὴν ἁρμόξουσαν τῇ φύσει καὶ εὑρεῖν ταύτην, ἣ νῦν χρεώμεθα. ἐκ μὲν οὖν τῶν πυρῶν βρέξαντές σφας καὶ πτίσαντες καὶ καταλέσαντές τε καὶ διασήσαντες καὶ φορύξαντες καὶ ὀπτήσαντες ἀπε- τέλεσαν ἄρτον, ἐκ δὲ τῶν κριθέων μᾶζαν: ἄλλα τε πολλὰ περὶ ταῦτα πρηγματευσάμενοι ἥψησάν τε καὶ ὦπτησαν καὶ ἔμιξαν, καὶ ἐκέρασαν τὰ ἰσχυρά τε καὶ ἄκρητα τοῖς ἀσθενεστέροις, πλάσσοντες πάντα πρὸς “τὴν τοῦ ἀνθρώπου φύσιν τε αὶ δύναμιν, ἡγεύμενοι, ὅσα μὲν ἂν ἰσχυρότερα 7) Rie δυνήσεται κρατεῖν ἡ φύσις, ἢν ἐμφέρηται, ἀπὸ τούτων δ᾽ αὐτῶν πόνους Te καὶ νούσους καὶ θανά- tous ἔσεσθαι, ὁπόσων δ᾽ ἂν δύνηται ἐπικρατεῖν, ἀπὸ τούτων τροφήν τε καὶ αὔξησιν καὶ ὑγιείην. τῷ δὲ εὑρήματι τούτῳ καὶ ζητήματι τί ἄν τις 1 So Littré, but he does not admit the conjecture into his
+πολλῷ χρόνῳ γεγενῆσθαί μου δοκεῖ. ὡς γὰρ ἔπασχον πολλά τε καὶ δεινὰ ὑ ὑπὸ ἰσχυρῆς τε καὶ θηριώδεος διαίτης ἀ ὠμά τε καὶ ἄκρητα καὶ μεγάλας δυνάμιας “ἔχοντα ἐσφερόμενοι. οἷά περ ἂν καὶ νῦν ὑπ᾽ αὐτῶν πάσχοιεν πόνοισί τε ἰσχυροῖσι καὶ νούσοις περιπίπτοντες καὶ διὰ τάχεος θανάτοισι. ἧσσον μὲν οὗν ταῦτα τότε εἰκὸς ἣν πάσχειν διὰ τὴν συνήθειαν, ἰσχυρῶς δὲ καὶ τότε. καὶ τοὺς μὲν πλείστους Te Kal ἀσθενεστέρην φύσιν ἐ ἔχοντας ἀπόλλυσθαι εἰκός, τοὺς δὲ τούτων ὑπερέχοντας πλείω χρόνον ἀντέχειν" ὥσπερ καὶ νῦν ἀπὸ τῶν ἰσχυρῶν βρωμάτων οἱ μὲν ῥηϊδίως ἀπαλλάσσονται, οἱ δὲ μετὰ πολλῶν πόνων τε καὶ κακῶν. διὰ δὴ ταύτην τὴν αἰτίην καὶ οὗτοί μοι δοκέουσι ζητῆσαι τροφὴν ἁρμόξουσαν τῇ φύσει καὶ εὑρεῖν ταύτην, ἣ νῦν χρεώμεθα. ἐκ μὲν οὖν τῶν πυρῶν βρέξαντές σφας καὶ πτίσαντες καὶ καταλέσαντές τε καὶ διασήσαντες καὶ φορύξαντες καὶ ὀπτήσαντες ἀπε- τέλεσαν ἄρτον, ἐκ δὲ τῶν κριθέων μᾶζαν: ἄλλα τε πολλὰ περὶ ταῦτα πρηγματευσάμενοι ἥψησάν τε καὶ ὦπτησαν καὶ ἔμιξαν, καὶ ἐκέρασαν τὰ ἰσχυρά τε καὶ ἄκρητα τοῖς ἀσθενεστέροις, πλάσσοντες πάντα πρὸς “τὴν τοῦ ἀνθρώπου φύσιν τε αὶ δύναμιν, ἡγεύμενοι, ὅσα μὲν ἂν ἰσχυρότερα 7) Rie δυνήσεται κρατεῖν ἡ φύσις, ἢν ἐμφέρηται, ἀπὸ τούτων δ᾽ αὐτῶν πόνους Te καὶ νούσους καὶ θανά- tous ἔσεσθαι, ὁπόσων δ᾽ ἂν δύνηται ἐπικρατεῖν, ἀπὸ τούτων τροφήν τε καὶ αὔξησιν καὶ ὑγιείην. τῷ δὲ εὑρήματι τούτῳ καὶ ζητήματι τί ἄν τις
+1 So Littré, but he does not admit the conjecture into his
 
 text. The MSS. showa great variety of readings, giving the same sense but irregular constructions,
 
@@ -1723,7 +1896,8 @@ could be given than medicine, seeing that it has been fiecovered with a view to 
 
 IV. That it is not commonly considered an art is not unnatural, for it is inappropriate to call anyone an artist in a craft in which none are laymen, but all possess knowledge through being compelled to use it. Nevertheless the discovery was a great one, implying much investigation and art. At any rate even at the present day those who study gymnastics and athletic exercises are constantly making some fresh discovery by investigating on the same metiod what food and what annie are best assimilated and make a man grow stronger.
 
-V. Let us donee: ΠΗ whether the acknowledged art of medicine, that was discovered for the treatment of the sick and has both a name and artists, has the same object as the other art, and what its origin was. In my opinion, as I said at the beginning, nobody would have even sought for Ἧτο χε if the same ways of life had suited youl the sick and those in health. At any rate even at the present day such as do not use medical science, foreigners and some Greeks, live as do those in lealth, just as they please, and would neither forgo nor restrict the satisfaction of any of their desires. But those who sought for and discovered medicine, having the same intention as the men I discussed Aleit in the first place, I think, lessened the bulk of the fancies and, without altering their character, greatly diminished their quantity. But they unde that this treatment was
+V. Let us donee: ΠΗ whether the acknowledged art of medicine, that was discovered for the treatment of the sick and has both a name and artists, has the same object as the other art, and what its origin was. In my opinion, as I said at the beginning, nobody would have even sought for Ἧτο χε if the same ways of life had suited youl the sick and those in health. At any rate even at the present day such as do not use medical science, foreigners and some Greeks, live as do those in lealth, just as they please, and would neither forgo nor restrict the satisfaction of any of their desires. But those who sought for and discovered medicine, having the same intention as the men I discussed Aleit in the first place,
+I think, lessened the bulk of the fancies and, without altering their character, greatly diminished their quantity. But they unde that this treatment was
 
 1 7.4. that of dieting in health. See Chapter VII.
 21
@@ -1815,7 +1989,8 @@ For most physicians seem to me to be in the same
 
 ΠΕΡῚ ΑΡΧΑΙΗΣ IHTPIKHS
 
-κυβερνήτῃσι πάσχειν. καὶ γὰρ ἐκεῖνοι ὅταν ἐν γαλήνῃ κυβερνῶντες ἁμαρτάνωσιν, οὐ καταφανέες εἰσίν" ὅταν δὲ αὐτοὺς κατάσχῃ χειμών τε μέγας καὶ ἄνεμος ἐξώστης, φανερῶς πᾶσιν ἤδη ἀνθρώ- ποις Ov ἀγνωσίην καὶ ἁμαρτίην δῆλοί εἰσιν ἀπο- λέσαντες τὴν ναῦν. οὕτω δὴ καὶ οἱ κακοί τε καὶ οἱ πλεῖστοι ἰητροί, ὅταν μὲν θεραπεύωσιν ἀνθρώ- πους μηδὲν δεινὸν ἔχοντας, ἐς ods ἄν τις τὰ μέγιστα ἐξαμαρτάνων. οὐδὲν δεινὸν ἐργάσαιτο-- πολλὰ δὲ τοιαῦτα νοσήματα καὶ πολλόν τι πλείω τῶν δεινῶν ἀνθρώποις συμβαένει---ἐν μὲν τοῖσι τοιούτοις ἁμαρτάνοντες οὐ καταφανέες εἰσὶν τοῖσιν ἰδιώτῃσιν" ὅταν δ᾽ ἐντύχωσιν μεγάλῳ τε καὶ ἰσχυρῷ καὶ ἐπισφαλεῖ νοσήματι, τότε σφέων τά Te ἁμαρτήματα καὶ ἡ ἀτεχνίη πᾶσι καταφανής" οὐ γὰρ ἐς μακρὸν αὐτῶν ἑκατέρου αἱ τιμωρίαι, ἀλλὰ διὰ τάχεος πάρεισιν.
+κυβερνήτῃσι πάσχειν. καὶ γὰρ ἐκεῖνοι ὅταν ἐν γαλήνῃ κυβερνῶντες ἁμαρτάνωσιν, οὐ καταφανέες εἰσίν" ὅταν δὲ αὐτοὺς κατάσχῃ χειμών τε μέγας καὶ ἄνεμος ἐξώστης, φανερῶς πᾶσιν ἤδη ἀνθρώ- ποις Ov ἀγνωσίην καὶ ἁμαρτίην δῆλοί εἰσιν ἀπο- λέσαντες τὴν ναῦν. οὕτω δὴ καὶ οἱ κακοί τε καὶ οἱ πλεῖστοι ἰητροί, ὅταν μὲν θεραπεύωσιν ἀνθρώ- πους μηδὲν δεινὸν ἔχοντας, ἐς ods ἄν τις τὰ μέγιστα ἐξαμαρτάνων. οὐδὲν δεινὸν ἐργάσαιτο-- πολλὰ δὲ τοιαῦτα νοσήματα καὶ πολλόν τι πλείω τῶν δεινῶν ἀνθρώποις συμβαένει---ἐν μὲν τοῖσι τοιούτοις ἁμαρτάνοντες οὐ καταφανέες εἰσὶν τοῖσιν ἰδιώτῃσιν" ὅταν δ᾽ ἐντύχωσιν μεγάλῳ τε καὶ ἰσχυρῷ καὶ ἐπισφαλεῖ νοσήματι, τότε σφέων τά
+Te ἁμαρτήματα καὶ ἡ ἀτεχνίη πᾶσι καταφανής" οὐ γὰρ ἐς μακρὸν αὐτῶν ἑκατέρου αἱ τιμωρίαι, ἀλλὰ διὰ τάχεος πάρεισιν.
 
 X. "OT 6 οὐδὲν ἐλάσσους ἀπὸ κενώσιος ἀκαίρου eae γίνονται TO ἀνθρώπῳ ἢ ἀπὸ πληρώ- σιος, καταμανθάνειν καλῶς ἔχει ἐπαναφέροντας mls Nabiac teh 7 othe Sif ἐπὶ τοὺς ὑγιαίνοντας. ἔστι yap οἷσιν αὐτῶν συμφέρει μονοσιτεῖν, καὶ τοῦτο διὰ τὸ συμφέρον οὕτως αὐτοὶ ἐτάξαντο, ἄλλοισι δὲ ᾿ἀριστῆν διὰ τὴν αὐτὴν ἀνάγκην" οὕτω γὰρ αὐτοῖσι συμφέρει. καὶ μὴν τοῦτ᾽ εἰσὶ oc) δι᾿ ἡδονὴν ἢ ἢ Ov ἄλλην τινὰ συγκυρίην ἐπετήδευσαν ὁπότερον αὐτῶν. τοῖς μὲν γὰρ πλείστοισι τῶν ἀνθρώπων οὐδὲν διαφέρει, ὁπότερον ἂν ἐπιτηδεύσωσιν, εἴτε μονοσιτεῖν εἴτε ἀριστῆν, τούτῳ τῷ ἔθει χρῆσθαι. εἰσὶ δέ τινες οἱ οὐκ ἂν δύναιντο ἔξω τοῦ συμφέροντος ποιέοντες ῥηϊδίως ἀπαλλάσσειν, ἀλλὰ συμβαίνει αὐτῶν
 
@@ -1840,8 +2015,11 @@ Others again, if they were to do anything outside what is beneficial, would not 
 
 ΠΕΡῚ ΑΡΧΑΙΗΣ IHTPIKH&
 
-VA / “ ἑκατέροισι παρ᾽ ἡμέρην μιαν καὶ ταύτην οὐχ ὅλην / (δ. \ / Ls \ \ μεταβάλλουσιν ὑπερφυὴς κακοπάθεια. οἱ μὲν yap \ / - / ἢν ἀριστήσωσιν μὴ συμφέροντος αὐτοῖσι, εὐθέως \ \ lal \ \ , Bapées καὶ νωθροὶ καὶ TO σῶμα καὶ THY γνώμην a NaN, / x χάσμης Te καὶ νυσταγμοῦ Kal δίψης πλήρεες" ἢν δὲ καὶ ἐπιδειπνήσωσι, καὶ φῦσα καὶ στρόφος καὶ ἡ κοιλίη καταρρήγνυται. καὶ πολλοῖσιν ἀρχὴ ΄ / \ νούσου αὕτη μεγάλης ἐγένετο, Kal ἢν τὰ σιτία, ἃ / le μεμαθήκεσαν ἅπαξ ἀναλίσκειν, ταῦτα δὶς προσ- \ / a SEK ενέγκωνται Kal μηδὲν πλείω. τοῦτο δέ, ἢν ἀρι- Qn ο [οἱ / στῆν μεμαθηκώς τις---καὶ οὕτως αὐτῷ συμφέρον lo / ¢ ἣν---μὴ ἀριστήσῃ, ὅταν τάχιστα παρέλθῃ ἡ ὥρη, 7). ᾽ ΄ὔ 7, , > ΄ SUN ΄ εὐθὺς ἀδυναμίη δεινή, τρόμος, ἀψυχίη" ἐπὶ τού- γ᾽ Ν lal s / \ τοις ὀφθαλμοὶ κοῖλοι, οὖρον χλωρότερον Kal / / θερμότερον, στόμα πικρόν, καὶ Ta σπλάγχνα an ε ΄ , , δοκεῖ of κρέμασθαι, σκοτοδινίη, δυσθυμίη, δυσερ- γείη. ταῦτα δὲ πάντα, καὶ ὅταν δειπνεῖν ἐπιχει- \ € a ΄ ρήσῃ, ἀηδέστερος μὲν ὁ σῖτος, ἀναλίσκειν δὲ οὐ ο , , / δύναται ὅσα ἀριστιζόμενος πρότερον ἐδείπνει.
-“ \ > \ \ / ἊΝ , ταῦτα δὲ αὐτὰ μετὰ στρόφου καὶ ψόφου κατα- \ 4 / / Baivovta συγκαίει THY κοιλίην, δυσκοιτέουσί τε , / \ , καὶ ἐνυπνιάζουσι τεταραγμένα τε Kal θορυβώδεα. an \ / ε A 4 , πολλοῖσι δὲ Kal τούτων αὕτη ἀρχὴ νούσου ἐγένετο. / lal ΧΙ. Σκέψασθαι δὲ χρή, διὰ τίνα αἰτίην αὐτοῖσιν nr fal 5 , ταῦτα συνέβη. τῷ μέν, οἶμαι, μεμαθηκότι μονο-
+VA / “ ἑκατέροισι παρ᾽ ἡμέρην μιαν καὶ ταύτην οὐχ ὅλην / (δ. \ / Ls \ \ μεταβάλλουσιν ὑπερφυὴς κακοπάθεια. οἱ μὲν yap \ / - / ἢν ἀριστήσωσιν μὴ συμφέροντος αὐτοῖσι, εὐθέως \ \ lal \ \ ,
+Bapées καὶ νωθροὶ καὶ TO σῶμα καὶ THY γνώμην a NaN, / x χάσμης Te καὶ νυσταγμοῦ Kal δίψης πλήρεες" ἢν δὲ καὶ ἐπιδειπνήσωσι, καὶ φῦσα καὶ στρόφος καὶ ἡ κοιλίη καταρρήγνυται. καὶ πολλοῖσιν ἀρχὴ ΄ / \ νούσου αὕτη μεγάλης ἐγένετο, Kal ἢν τὰ σιτία, ἃ / le μεμαθήκεσαν ἅπαξ ἀναλίσκειν, ταῦτα δὶς προσ- \ / a SEK ενέγκωνται Kal μηδὲν πλείω. τοῦτο δέ, ἢν ἀρι-
+Qn ο [οἱ / στῆν μεμαθηκώς τις---καὶ οὕτως αὐτῷ συμφέρον lo / ¢ ἣν---μὴ ἀριστήσῃ, ὅταν τάχιστα παρέλθῃ ἡ ὥρη, 7). ᾽ ΄ὔ 7, , > ΄ SUN ΄ εὐθὺς ἀδυναμίη δεινή, τρόμος, ἀψυχίη" ἐπὶ τού- γ᾽ Ν lal s / \ τοις ὀφθαλμοὶ κοῖλοι, οὖρον χλωρότερον Kal / / θερμότερον, στόμα πικρόν, καὶ Ta σπλάγχνα an ε ΄ , , δοκεῖ of κρέμασθαι, σκοτοδινίη, δυσθυμίη, δυσερ- γείη. ταῦτα δὲ πάντα, καὶ ὅταν δειπνεῖν ἐπιχει- \ € a ΄ ρήσῃ, ἀηδέστερος μὲν ὁ σῖτος, ἀναλίσκειν δὲ οὐ ο , , / δύναται ὅσα ἀριστιζόμενος πρότερον ἐδείπνει.
+“ \ > \ \ / ἊΝ , ταῦτα δὲ αὐτὰ μετὰ στρόφου καὶ ψόφου κατα- \ 4 / /
+Baivovta συγκαίει THY κοιλίην, δυσκοιτέουσί τε , / \ , καὶ ἐνυπνιάζουσι τεταραγμένα τε Kal θορυβώδεα. an \ / ε A 4 , πολλοῖσι δὲ Kal τούτων αὕτη ἀρχὴ νούσου ἐγένετο. / lal ΧΙ. Σκέψασθαι δὲ χρή, διὰ τίνα αἰτίην αὐτοῖσιν nr fal 5 , ταῦτα συνέβη. τῷ μέν, οἶμαι, μεμαθηκότι μονο-
 - ry \ / \ € ,
 σιτεῖν, OTL οὐκ ἀνέμεινεν τὸν χρόνον TOV ἱκανόν, fal nw fol , μέχρι αὐτοῦ ἡ κοιλίη τῶν TH TPOTEpaly προσενη- ΄ / νεγμένων σιτίων ἀπολαύσῃ τελέως καὶ ἐπικρα- ͵ \ A \ ς ΄ b ? SEIN, τήσῃ καὶ λαπαχθῇ TE καὶ ἡσυχάσῃ, ἀλλ᾽ ἐπὶ
 30
@@ -1871,18 +2049,22 @@ XI. It is necessary to inquire into the cause why such symptoms come to these me
 
 δὲ τοιαῦται κοιλίαι πολλῷ τε βραδύτερον πέσσουσι καὶ πλείονος δέονται ἀναπαύσιός τε καὶ ἡσυχίης. ὁ δὲ μεμαθηκὼς ἀριστίξεσθαι, διότι, ἐπειδὴ τάχιστα ἐδεήθη τὸ σῶμα τροφῆς καὶ τὰ πρότερα κατανάλωτο καὶ οὐκ εἶχεν οὐδεμίαν ἀπόλαυσιν, οὐκ εὐθέως αὐτῷ προσεγένετο καινὴ τροφή. φθίνει δὴ καὶ συντήκεται ὑπὸ λιμοῦ. πάντα γάρ, ἃ λέγω πάσχειν τὸν τοιοῦτον ἄνθρωπον, λιμῷ ἀνατίθημι. φημὶ δὲ καὶ τοὺς ἄλλους ἀνθρώ- πους ἅπαντας, οἵτινες ἂν ὑγιαίνοντες ἄσιτοι δύο ἡμέρας ἢ τρεῖς γένωνται, ταῦτα πείσεσθαι, οἱάπερ ἐπὶ τῶν ἀναρίστων γενομένων εἴρηκα.
 
-XII. Τὰς δὲ τοιαύτας φύσιας ἔγωγέ. φημι τὰς ταχέως τε καὶ ἰσχυρῶς τῶν ἁμαρτημάτων ἀπο- λαυούσας ἀσθενεστέρας εἶναι τῶν ἑτέρων. ἐγγύ- Tata δὲ τοῦ ἀσθενέοντός ἐστιν ὁ ἀσθενής, ἔτι δὲ ἀσθενέστερος ὁ ἀσθενέων, καὶ μᾶλλον αὐτῷ προσ- ἥκει ὅ TL ἂν τοῦ καιροῦ ἀποτυγχάνῃ πονεῖν. χαλεπτὸν de? "τοιαύτης ἀκριβείης ἐ ἐούσης περὶ τὴν τέχνην τυγχάνειν αἰεὶ τοῦ ἀτρεκεστάτου. πολλὰ δὲ εἴδεα κατ᾽ ἰητρικὴν ἐς τοσαύτην ἀκρίβειαν ἥ ἥκει, περὶ ὧν εἰρήσεται. οὔ φημι δὲ δεῖν διὰ τοῦτο τὴν τέχνην ὡς οὐκ ἐοῦσαν οὐδὲ καλῶς ξητεομένην τὴν ἀρχαίην ἀποβάλλεσθαι, εἰ μὴ ἔχει περὶ πάντα ἀκρίβειαν, ἀλλὰ πολὺ μᾶλλον διὰ τὸ ἐγγὺς οἶμαι τοῦ ἀτρεκεστάτου δύνασθαι ἥκειν λογισμῷ ἐκ πολλῆς ἀγνωσίης θαυμάζειν τὰ ἐξευρημένα, ὡς Hens καὶ ὀρθῶς ἐξεύρηται καὶ οὐκ ἀπὸ τύχης.
+XII. Τὰς δὲ τοιαύτας φύσιας ἔγωγέ. φημι τὰς ταχέως τε καὶ ἰσχυρῶς τῶν ἁμαρτημάτων ἀπο- λαυούσας ἀσθενεστέρας εἶναι τῶν ἑτέρων. ἐγγύ-
+Tata δὲ τοῦ ἀσθενέοντός ἐστιν ὁ ἀσθενής, ἔτι δὲ ἀσθενέστερος ὁ ἀσθενέων, καὶ μᾶλλον αὐτῷ προσ- ἥκει ὅ TL ἂν τοῦ καιροῦ ἀποτυγχάνῃ πονεῖν. χαλεπτὸν de? "τοιαύτης ἀκριβείης ἐ ἐούσης περὶ τὴν τέχνην τυγχάνειν αἰεὶ τοῦ ἀτρεκεστάτου. πολλὰ δὲ εἴδεα κατ᾽ ἰητρικὴν ἐς τοσαύτην ἀκρίβειαν ἥ ἥκει, περὶ ὧν εἰρήσεται. οὔ φημι δὲ δεῖν διὰ τοῦτο τὴν τέχνην ὡς οὐκ ἐοῦσαν οὐδὲ καλῶς ξητεομένην τὴν ἀρχαίην ἀποβάλλεσθαι, εἰ μὴ ἔχει περὶ πάντα ἀκρίβειαν, ἀλλὰ πολὺ μᾶλλον διὰ τὸ ἐγγὺς οἶμαι τοῦ ἀτρεκεστάτου δύνασθαι ἥκειν λογισμῷ ἐκ πολλῆς ἀγνωσίης θαυμάζειν τὰ ἐξευρημένα, ὡς
+Hens καὶ ὀρθῶς ἐξεύρηται καὶ οὐκ ἀπὸ τύχης.
 
 1 ἐπὶ ζέουσαν Zwinger: ἐπιζέουσαν MSS.
 2 Littré with some MSS. reads μὴ here.
-3 After λογισμῷ in a MS. now lost occurred the words προσίεσθαι καὶ.
+3 After λογισμῷ in a MS. now lost occurred the words
+προσίεσθαι καὶ.
 
 32
 
 ANCIENT MEDICINE, xr.—xu.
 
 food while the organs were still in a state of hot turmoil and ferment. Such organs digest much more slowly than others, and need longer rest and quiet.
-The man accustomed to take lunch, since no fresh nourishment was given him as soon as _ his body needed nourishment, when the previous meal was digested and there was nothing to sustain him, naturally wastes and pines away through want. For I put down to want all the symptoms which I have said such a man shows. And I assert furthermore that all other men besides, who when in good health fast for two or three days, will show the same symptoms as I have said those exhibit who do not take their lunch.
+The man accustomed to take lunch, since no fresh nourishment was given him as soon as _ his body needed nourishment, when the previous meal was digested and there was nothing to sustain him, naturally wastes and pines away through want. For
+I put down to want all the symptoms which I have said such a man shows. And I assert furthermore that all other men besides, who when in good health fast for two or three days, will show the same symptoms as I have said those exhibit who do not take their lunch.
 
 XII. Such constitutions, I contend, that rapidly and severely feel the effects of errors, are weaker than the others. A weak man is but one step removed from a sickly man, but a sickly man is weaker still, and is more apt to suffer distress whenever he misses the due season. And, while the art can admit of such nice exactness, it is difficult always to attain perfect accuracy. But many departments of medicine have reached such a pitch of exactness, and I will speak about them later. I declare, however, that we ought not to reject the ancient art as non-existent, or on the ground that its method of inquiry is faulty, just because it has not attained exactness in every detail, but much rather, because it has been able by reasoning to rise from deep ignorance to approximately perfect accuracy, I think we ought to admire the discoveries as the work, not of chance, but of inquiry rightly and correctly conducted.
 
@@ -1957,7 +2139,9 @@ And from such foods, when plentifully partaken of by a man, there arises no diso
 
 ΠΕΡῚ ΑΡΧΑΤΗΣ ἸΗΤΡΙΚΗΣ
 
-᾽ ’ v τε \ , :) lal XV. ᾿Απορέω δ᾽ ἔγωγε, οἱ τὸν λόγον ἐκεῖνον ͵ iol ς fa λέγοντες καὶ ἄγοντες ἐκ ταύτης τῆς ὁδοῦ ἐπὶ e / / / ὑπόθεσιν THY τέχνην τίνα ποτὲ τρόπον θεραπεύ- \ “ A ovat τοὺς ἀνθρώπους, ὥσπερ ὑποτίθενται. οὐ γάρ ἐστιν αὐτοῖς, οἶμαι, ἐξευρημένον αὐτό τι ἐφ᾽ ἑωυτοῦ θερμὸν ἢ ψυχρὸν ἢ ξηρὸν ἢ ὑγρὸν μηδενὶ ἄλλῳ εἴδει κοινωνέον. ἀλλ᾽ οἴομαι ἔγωγε ταὐτὰ βρώματα καὶ πόματα αὐτοῖσι ὑπάρχειν, οἷσι , / A πὴ πάντες χρεώμεθα. προστιθέασι δὲ τῷ μὲν εἶναι θερμῷ, τῷ δὲ ψυχρῷ, τῷ δὲ ξηρῷ, τῷ δὲ ὑγρῷ, ἐπεὶ ἐκεῖνό γε ἄπορον “προστάξαι τῷ κάμνοντι θερμόν τι προσενέγκασθαι. εὐθὺ γὰρ ἐρωτήσει" “ aA 3 ΄ A τί; ὥστε ληρεῖν ἀνάγκη ἢ ἐς τούτων TL τῶν γινω-
+᾽ ’ v τε \ , :) lal
+XV. ᾿Απορέω δ᾽ ἔγωγε, οἱ τὸν λόγον ἐκεῖνον ͵ iol ς fa λέγοντες καὶ ἄγοντες ἐκ ταύτης τῆς ὁδοῦ ἐπὶ e / / / ὑπόθεσιν THY τέχνην τίνα ποτὲ τρόπον θεραπεύ- \ “ A ovat τοὺς ἀνθρώπους, ὥσπερ ὑποτίθενται. οὐ γάρ ἐστιν αὐτοῖς, οἶμαι, ἐξευρημένον αὐτό τι ἐφ᾽ ἑωυτοῦ θερμὸν ἢ ψυχρὸν ἢ ξηρὸν ἢ ὑγρὸν μηδενὶ ἄλλῳ εἴδει κοινωνέον. ἀλλ᾽ οἴομαι ἔγωγε ταὐτὰ βρώματα καὶ πόματα αὐτοῖσι ὑπάρχειν, οἷσι , / A πὴ πάντες χρεώμεθα. προστιθέασι δὲ τῷ μὲν εἶναι θερμῷ, τῷ δὲ ψυχρῷ, τῷ δὲ ξηρῷ, τῷ δὲ ὑγρῷ, ἐπεὶ ἐκεῖνό γε ἄπορον “προστάξαι τῷ κάμνοντι θερμόν τι προσενέγκασθαι. εὐθὺ γὰρ ἐρωτήσει"
+“ aA 3 ΄ A τί; ὥστε ληρεῖν ἀνάγκη ἢ ἐς τούτων TL τῶν γινω-
 \
 σκομένων καταφεύγειν. εἰ δὲ δὴ τυγχάνει τι \ \ / » \ Χ 3N\ θερμὸν ἐὸν στρυφνόν, ἄλλο δὲ θερμὸν ἐὸν πλα- ἐφ ya \ \ ” ” » \ \ dapov, ἄλλο δὲ θερμὸν ἄραδον ἔχον --ἔστι yap Kal » \ \ \ » 7 ΄ » ἄλλα πολλὰ θερμὰ καὶ ἄλλας δυνάμιας ἔχοντα id lal e / n ἑωυτοῖς ὑπεναντίας --- ἢ διοίσει τὸ" αὐτῶν προσε- νεγκεῖν τὸ θερμὸν καὶ στρυφνὸν ἢ τὸ θερμὸν καὶ πλαδαρὸν ἣ ἢ ἅμα τὸ ψυχρὸν καὶ στρυφνόν- ἔστι γὰρ καὶ τοιοῦτο--ἢ τὸ ψυχρόν τε καὶ πλαδαρόν' ὥσπερ γὰρ ἐγὼ οἶδα, πᾶν τοὐναντίον ἀφ᾽ ἑκατέρου αὐτῶν ἀποβαίνει, οὐ μοῦνον ἐν ἀνθρώπῳ, ἀλλὰ \ ’ / \ 3 , ‘ > ” lal καὶ ἐν OKUTEL καὶ ἐν ξύλῳ καὶ ἐν ἄλλοις πολλοῖς, \ \ ἅ ἐστιν ἀνθρώπου ἀναισθητότερα. οὐ γὰρ τὸ θερμόν ἐστιν τὸ τὴν μεγάλην δύναμιν ἐ ἔχον, ἀλλὰ τὸ στρυφνὸν καὶ τὸ πλαδαρὸν καὶ τἄλλα ὅσα μοι εἴρηται καὶ ἐν τῷ ἀνθρώπῳ καὶ ἔξω τοῦ ἀνθρώπου, καὶ ἐσθιόμενα καὶ πινόμενα καὶ ἔξωθεν ἐπιχριό- μενά τε καὶ προσπλασσόμενα.
 
@@ -2010,7 +2194,8 @@ All who go afoot through snow or great cold, and become over-chilled in feet, ha
 
 ΠΕΡῚ ΑΡΧΑΙΗΣ IHTPIKHS
 
-πάσχουσιν ἐς τὴν νύκτα, ὅταν περισταλεωσί τε καὶ ἐν ἀλέῃ γένωνται ὑπὸ καύματος καὶ κνησμοῦ. καὶ ἔστιν οἷσι φλύκταιναι ἀνίστανται ὥσπερ τοῖς ἀπὸ πυρὸς κατακεκαυμένοις. καὶ οὐ πρότερον τοῦτο πάσχουσιν, πρὶν θερμανθέωσιν. οὕτως ἑτοίμως ἑκάτερον αὐτῶν ἐπὶ θάτερον παρα- γίνεται. μυρία δ᾽ ἂν καὶ ἄλλα ἔχοιμι εἰπεῖν. τὰ δὲ κατὰ τοὺς νοσέοντας, οὐχὶ ὅσοις ἂν ῥῖγος γένηται, τούτοις ὀξύτατος ὁ πυρετὸς ἐκλάμπει; καὶ οὐχὶ ὅπως ἰσχυρός, ἀλλὰ καὶ παυόμενος δι᾽ ὀλίγου, καὶ ἄλλως τὰ πολλὰ ἀσινὴς καὶ ὅσον ἂν χρόνον παρῇ διάθερμος; καὶ διεξιὼν διὰ παντὸς τελευτᾷ ἐς τοὺς πόδας μάλιστα, οὗπερ τὸ ῥῖγος καὶ ἡ ψύξις νεηνικωτάτη καὶ ἐπὶ πλεῖον ἐνεχρό- νισεν' πάλιν τε ὅταν ἱδρώσῃ τε καὶ ἀπαλλαγῇ ὁ TUPETOS, πολὺ μᾶλλον διέψυξε ἢ ἢ εἰ μὴ ἔλαβε τὴν ἀρχήν. ὧ οὖν διὰ τάχεος οὕτω παραγίνεται τὸ ἐναντιώτατόν τε καὶ ἀφαιρεόμενον τὴν δύναμιν ἀπὸ τωὐτομάτου, τί ἂν ἀπὸ τούτου μέγα ἢ δεινὸν γένοιτο; ἢ τί δεῖ πολλῆς ἐπὶ τούτῳ βοηθείης;
+πάσχουσιν ἐς τὴν νύκτα, ὅταν περισταλεωσί τε καὶ ἐν ἀλέῃ γένωνται ὑπὸ καύματος καὶ κνησμοῦ. καὶ ἔστιν οἷσι φλύκταιναι ἀνίστανται ὥσπερ τοῖς ἀπὸ πυρὸς κατακεκαυμένοις. καὶ οὐ πρότερον τοῦτο πάσχουσιν, πρὶν θερμανθέωσιν. οὕτως ἑτοίμως ἑκάτερον αὐτῶν ἐπὶ θάτερον παρα- γίνεται. μυρία δ᾽ ἂν καὶ ἄλλα ἔχοιμι εἰπεῖν. τὰ δὲ κατὰ τοὺς νοσέοντας, οὐχὶ ὅσοις ἂν ῥῖγος γένηται, τούτοις ὀξύτατος ὁ πυρετὸς ἐκλάμπει; καὶ οὐχὶ ὅπως ἰσχυρός, ἀλλὰ καὶ παυόμενος δι᾽ ὀλίγου, καὶ ἄλλως τὰ πολλὰ ἀσινὴς καὶ ὅσον ἂν χρόνον παρῇ διάθερμος; καὶ διεξιὼν διὰ παντὸς τελευτᾷ ἐς τοὺς πόδας μάλιστα, οὗπερ τὸ ῥῖγος καὶ ἡ ψύξις νεηνικωτάτη καὶ ἐπὶ πλεῖον ἐνεχρό- νισεν' πάλιν τε ὅταν ἱδρώσῃ τε καὶ ἀπαλλαγῇ ὁ
+TUPETOS, πολὺ μᾶλλον διέψυξε ἢ ἢ εἰ μὴ ἔλαβε τὴν ἀρχήν. ὧ οὖν διὰ τάχεος οὕτω παραγίνεται τὸ ἐναντιώτατόν τε καὶ ἀφαιρεόμενον τὴν δύναμιν ἀπὸ τωὐτομάτου, τί ἂν ἀπὸ τούτου μέγα ἢ δεινὸν γένοιτο; ἢ τί δεῖ πολλῆς ἐπὶ τούτῳ βοηθείης;
 XVII. Εἴποι ἄν τις" ἀλλ᾽ οἱ πυρεταίνοντες τοῖσι καὐσοισίτε καὶ περιπνευμονίῃσι καὶ ἄλλοισι ἰσχυροῖσι νοσήμασι οὐ ταχέως ἐκ τῆς θέρμης ἀπαλλάσσονται, οὐδὲ πάρεστιν ἐνταῦθα ἔτι τὸ θερμὸν ἢ ἢ τὸ “Ψυχρόν. ἐγὼ δέ μοι τοῦτο μέγιστον τεκμήριον ἡγεῦμαι εἶναι, ὅτι οὐ διὰ τὸ θερμὸν ἁπλῶς πυρεταίνουσιν οἱ ἄνθρωποι, οὐδὲ τοῦτο εἴη τὸ αἴτιον THs κακώσιος μοῦνον, ἀλλ᾽ ἔστι καὶ πικρὸν καὶ θερμὸν τὸ αὐτό, καὶ ὀξὺ καὶ θερμόν,
 
 1 οὐχὶ ὅπως Diels: οὐχὶ οὕτως A: οὐχ οὕτως Μ. 2 ἰσχυρὺς Coray: ἰσχυρῶς MSS.
@@ -2055,7 +2240,8 @@ XVIII. Δῆλα δὲ ταῦτα ὅτι ὧδε ἔχει ἐπὶ τῶνδ�
 
 ANCIENT MEDICINE, xvu.-xvut.
 
-hot, or salt and hot, with numerous other combinations, and cold again combines with other powers.} It is these things which cause the harm. Heat, too, is present, but merely as a concomitant, having the strength of the directing factor which is aggravated and increases with the other factor, but having no power” greater than that which properly belongs to it.
+hot, or salt and hot, with numerous other combinations, and cold again combines with other powers.}
+It is these things which cause the harm. Heat, too, is present, but merely as a concomitant, having the strength of the directing factor which is aggravated and increases with the other factor, but having no power” greater than that which properly belongs to it.
 
 XVIII. That this is so is plain if we consider the following pieces of evidence. First we have the more obvious symptoms, which all of us often experience and will continue so to do. In the first place, those of us who suffer from cold in the head, with discharge from the nostrils, generally find this discharge more acrid than that which previously formed there and daily passed from the nostrils; it makes the nose swell, and inflames it to an extremely fiery heat, as is shown if you put your hand upon it.3 And if the disease be present for an unusually long time, the part actually becomes ulcered, although it is without flesh and hard. But in some way the heat of the nostril ceases, not when the discharge takes place and the inflammation is present, but when the running becomes thicker and less acrid, being matured and more mixed than it was before, then it is that the heat finally ceases. But in cases where the evil obviously comes from cold alone, unaccompanied by anything else, there is always the same change, heat following chill and chill heat, and these supervene at once, and need no coction. In all other instances,
 
@@ -2081,7 +2267,8 @@ XIX “Ὅσα τε αὖ ἐπὶ τοὺς ὀφθαλμοὺς τρέπετα
 
 ANCIENT MEDICINE, χνπι.-- Χιχ.
 
-where acrid and unmixed humours come into play, I am confident that the cause is the same, and that restoration results from coction and mixture.
+where acrid and unmixed humours come into play,
+I am confident that the cause is the same, and that restoration results from coction and mixture.
 
 XIX. Again, such discharges as settle in the eyes, possessing powerful, acrid humours of all sorts, ulcerate the eyelids, and in some cases eat into the parts on to which they run, the cheeks and under the eyes; and they rupture and eat through the covering of the eyeball. But pains, burning and intense inflammation prevail until the discharges are concocted and become thicker, so that rheum is formed from them.
 This coction is the result of mixture, compounding and digestion. Secondly, the discharges that settle in the throat, giving rise to soreness, angina, erysipelas and pneumonia, all these at first emit salt, watery and acrid humours, whereby the diseases are strengthened. But when they become thicker and more matured, and throw off all trace of their acridness, then the fevers too subside with the other symptoms that distress the patient. We must surely consider the cause of each complaint to be those things the presence of which of necessity produces a complaint of a specific kind, which ceases when they change into another combination. All conditions, then, resulting from heat or cold pure and simple, with no other power! as a factor, must cease when heat changes into cold or cold into heat. This change takes place in the manner I have described above.
@@ -2116,7 +2303,8 @@ Moreover, all other complaints to which man is liable arise from powers. Thus, w
 ANCIENT MEDICINE, xix.
 
 bile, great nausea, burning and weakness prevail.
-When the patient gets rid of it, sometimes by purgation, either spontaneous or by medicine, if the purging be seasonable he manifestly gets rid both of the pains and of the heat. But so long as these bitter particles are undissolved, undigested and uncompounded, by no possible means can the pains and fevers be stayed. And those who are attacked by pungent and acrid acids suffer greatly from frenzy, from gnawings of the bowels and chest, and from restlessness.!. No relief from these symptoms is secured until the acidity is purged away, or calmed down and mixed with the other humours. But coction, alteration, thinning or thickening into the form of humours through other forms of all sorts (wherefrom crises also and fixing their periods derive great importance in cases of illness)—to all these things surely heat and cold are not in the least liable. For neither could either ferment or thicken. {For what shall we call it? Combinations of humours that exhibit a power? that varies with the various factors.*f Since the hot will give up its heat only when mixed with the cold, and the cold can be
+When the patient gets rid of it, sometimes by purgation, either spontaneous or by medicine, if the purging be seasonable he manifestly gets rid both of the pains and of the heat. But so long as these bitter particles are undissolved, undigested and uncompounded, by no possible means can the pains and fevers be stayed. And those who are attacked by pungent and acrid acids suffer greatly from frenzy, from gnawings of the bowels and chest, and from restlessness.!. No relief from these symptoms is secured until the acidity is purged away, or calmed down and mixed with the other humours. But coction, alteration, thinning or thickening into the form of humours through other forms of all sorts
+(wherefrom crises also and fixing their periods derive great importance in cases of illness)—to all these things surely heat and cold are not in the least liable. For neither could either ferment or thicken. {For what shall we call it? Combinations of humours that exhibit a power? that varies with the various factors.*f Since the hot will give up its heat only when mixed with the cold, and the cold can be
 
 but only of χυμοί. Hot and cold mixed produce only hot or cold, not a crasis. The sentence might be more relevantly placed at the end of Chapter XVIII, as an explanation of the process ἀποκαθίστασθαι πεφθέντα καὶ κρηθέντα. But transposition will not remove the other difficulties of the sentence. What is avté? Health or disease? If health, then there is but one crasis producing it, not ‘‘many, having various properties.” If disease, then it cannot be a crasis at all, but ἀκρασία. Finally, ἄλλην πρὸς ἄλληλα is dubious Greek. The whole sentence looks like an interpolation, though it is hard to say why it was introduced. The scribe of M seems to have felt the difficulties, for he wrote κρῆσις, πλὴν for ἄλλην, and ἔχουσα.
 
@@ -2145,11 +2333,14 @@ ANCIENT MEDICINE, χιχ.-- χχ.
 
 neutralized only by the hot. But all other components of man become milder and better the greater the number of other components with which they are mixed. A man is in the best possible condition when there is complete coction and rest, with no particular power! displayed. About this I think that I have given a full explanation.
 
-XX. Certain physicians and philosophers assert that nobody can know medicine who is ignorant what a man is; he who would treat patients properly must, they say, learn this. But the question they raise is one for philosophy; it is the province of those who, like Empedocles, have written on natural science,” what man is from the beginning, how he came into being at the first, and from what elements he was originally constructed. But my view is, first, that all that philosophers or physicians have said or written on natural science no more pertains to medicine than to painting. I also hold that clear knowledge about natural science can be acquired from medicine and from no other source, and that one can attain this knowledge when medicine itself has been properly comprehended, but till then it is quite impossible— I mean to possess this information, what man is, by what causes he is made, and similar points accurately. Since this at least I think a physician must know, and be at great pains to know, about natural science, if he is going to perform aught of his duty, what man is in relation to foods and drinks,
+XX. Certain physicians and philosophers assert that nobody can know medicine who is ignorant what a man is; he who would treat patients properly must, they say, learn this. But the question they raise is one for philosophy; it is the province of those who, like
+Empedocles, have written on natural science,” what man is from the beginning, how he came into being at the first, and from what elements he was originally constructed. But my view is, first, that all that philosophers or physicians have said or written on natural science no more pertains to medicine than to painting. I also hold that clear knowledge about natural science can be acquired from medicine and from no other source, and that one can attain this knowledge when medicine itself has been properly comprehended, but till then it is quite impossible—
+I mean to possess this information, what man is, by what causes he is made, and similar points accurately. Since this at least I think a physician must know, and be at great pains to know, about natural science, if he is going to perform aught of his duty, what man is in relation to foods and drinks,
 
 1 Or “‘ property.”
 
-2 About ‘‘nature,” how the universe was born and grew out of primal elements. We might almost translate φύσις by “ evolution.”
+2 About ‘‘nature,” how the universe was born and grew out of primal elements. We might almost translate φύσις by
+“ evolution.”
 
 8. Or, perhaps, “‘ pertains even less to medicine than to
 literature.”
@@ -2201,7 +2392,8 @@ ANCIENT MEDICINE, xx1.-xxu.
 administered. I am aware that most physicians, like laymen, if the patient has done anything unusual near the day of the disturbance—taken a bath or a walk, or eaten strange food, these things being all beneficial—nevertheless assign the cause to one of them, and, while ignorant of the real cause, stop what may have been of the greatest value. _Instead of so doing they ought to know what will be the result of a bath unseasonably taken or of fatigue.
 For the trouble caused by each of these things is also peculiar to each, and so with surfeit or such and such food. Whoever therefore fails to know how each of these particulars affects a man will be able neither to discover their consequences nor to use them properly.
 
-XXII. I hold that it is also necessary to know which diseased states arise from powers and which from structures. What I mean is roughly that a “ power”’ is an intensity and strength of the humours, while “structures” are the conformations to be found in the human body, some of which are hollow, tapering ὦ from wide to narrow; some are expanded, some hard and round, some broad and suspended, some stretched, some long, some close in texture, some loose in texture and fleshy, some spongy and porous. Now which structure is best adapted to draw and attract to itself fluid from the rest of the body, the hollow and expanded, the hard and round, or the hollow and tapering? I take it that the best adapted is the broad hollow that tapers. One should learn this thoroughly from unenclosed objects? that can be
+XXII. I hold that it is also necessary to know which diseased states arise from powers and which from structures. What I mean is roughly that a “ power”’ is an intensity and strength of the humours, while
+“structures” are the conformations to be found in the human body, some of which are hollow, tapering ὦ from wide to narrow; some are expanded, some hard and round, some broad and suspended, some stretched, some long, some close in texture, some loose in texture and fleshy, some spongy and porous. Now which structure is best adapted to draw and attract to itself fluid from the rest of the body, the hollow and expanded, the hard and round, or the hollow and tapering? I take it that the best adapted is the broad hollow that tapers. One should learn this thoroughly from unenclosed objects? that can be
 
 1 Or “contracting.”
 
@@ -2267,9 +2459,11 @@ IIEPI APXAIH= IHTPIKHS
 
 ,ὔ NEN ΄ , \ κοιλίαι μακραὶ ἢ oTpoyyuhat, θώρηκος καὶ πλεὺ- ρέων πλατύτητες ἢ στενότητες, ἄ ἄλλα μυρία, ἃ δεῖ πάντα εἰδέναι 7 διαφέρει, ὃ ὅπως τὰ αἴτια ἑκάστων εἰδὼς ὀρθῶς φυλάσσηται"
 
-tf rn rn XXIV. Περὶ δὲ δυναμίων χυμῶν αὐτῶν τε / a ἕκαστος ὅ TL δύναται ποιεῖν τὸν ἄνθρωπον b “ / ἐσκέφθαι, ὥσπερ καὶ πρότερον εἴρηται, καὶ τὴν Χ ΄ συγγένειαν ὡς ἔχουσι, πρὸς ἀλλήλους. λέγω δὲ τὸ τοιοῦτον" εἰ γλυκὺς χυμὸς ἐὼν μεταβάλλοι ἐς ἄλλο εἶδος, μὴ ἀπὸ συγκρήσιος, ἀλλὰ αὐτὸς al n
+tf rn rn
+XXIV. Περὶ δὲ δυναμίων χυμῶν αὐτῶν τε / a ἕκαστος ὅ TL δύναται ποιεῖν τὸν ἄνθρωπον b “ / ἐσκέφθαι, ὥσπερ καὶ πρότερον εἴρηται, καὶ τὴν Χ ΄ συγγένειαν ὡς ἔχουσι, πρὸς ἀλλήλους. λέγω δὲ τὸ τοιοῦτον" εἰ γλυκὺς χυμὸς ἐὼν μεταβάλλοι ἐς ἄλλο εἶδος, μὴ ἀπὸ συγκρήσιος, ἀλλὰ αὐτὸς al n
 
-ἐξιστάμενος, ποῖός τις ἂν πρῶτος γένοιτο, πικρὸς By id \ Xx Ν A 5) j? 3 ἿΩ , , ἢ ἁλμυρὸς ἢ στρυφνὸς ἢ ὀξύς; οἶμαι μέν, ὀξύς. ὁ ἄρα ὀξὺς χυμὸς ἀνεπιτήδειος προσφέρειν ἂν τῶν λοιπῶν εἴη μάλιστα, εἴπερ ὁ γλυκὺς τῶν γεπάντων ἀνεπιτηδείοτατος.: οὕτως εἴ τις δύναιτο ζητέων ἔξωθεν ἐπιτυγχάνειν, καὶ δύναιτο ἂν
+ἐξιστάμενος, ποῖός τις ἂν πρῶτος γένοιτο, πικρὸς
+By id \ Xx Ν A 5) j? 3 ἿΩ , , ἢ ἁλμυρὸς ἢ στρυφνὸς ἢ ὀξύς; οἶμαι μέν, ὀξύς. ὁ ἄρα ὀξὺς χυμὸς ἀνεπιτήδειος προσφέρειν ἂν τῶν λοιπῶν εἴη μάλιστα, εἴπερ ὁ γλυκὺς τῶν γεπάντων ἀνεπιτηδείοτατος.: οὕτως εἴ τις δύναιτο ζητέων ἔξωθεν ἐπιτυγχάνειν, καὶ δύναιτο ἂν
 
 / > / 3, δ \ / 7 πάντων ἐκλέγεσθαι αἰεὶ τὸ βέλτιστον. βέλτιστον
 
@@ -2297,7 +2491,8 @@ And the best is always that which is farthest removed from the unsuitable.
 
 (2) Sweet humour passes readily into acid ;
 
-(3) Therefore, when sweet is the least suitable as a remedy (there being an excess of it already), acid (which is likely to be reinforced from the sweet) is the next least suitable.
+(3) Therefore, when sweet is the least suitable as a remedy
+(there being an excess of it already), acid (which is likely to be reinforced from the sweet) is the next least suitable.
 
 Kiihlewein’s text makes sense only if we transpose ὀξύς and γλυκύς. If you want ὀξὺς χυμός for crasis you can get it best by adding ὀξύς, next best by adding γλυκύς, which naturally turns into ὀξύς.
 
@@ -2327,7 +2522,9 @@ INTRODUCTION
 
 No ancient critic appears to have doubted the authenticity of this work, and only Haller among the moderns has rejected it.
 
-It is divided roughly into two parts. The first (Chapters I-XI) deals chiefly with the effects of climate and situation upon health; the second (XII-XXIV) deals chiefly with the effects of climate upon character. At the end of XII a portion has been lost dealing with the Egyptians and Libyans.
+It is divided roughly into two parts. The first
+(Chapters I-XI) deals chiefly with the effects of climate and situation upon health; the second
+(XII-XXIV) deals chiefly with the effects of climate upon character. At the end of XII a portion has been lost dealing with the Egyptians and Libyans.
 
 The style of the book has the dignified restraint which we associate with the Hippocratic group of treatises. In tone it is strikingly dogmatic, conclusions being enunciated without the evidence upon which they are based. Modern physicians are sceptical about many of these conclusions while fully recognizing the value of the principle that geographical conditions and climate influence health.
 
@@ -2339,12 +2536,18 @@ INTRODUCTION
 
 MSS: ano EpiTions.
 
-Tue chief MSS. are V and ἽΒδ, the latter being a fifteenth-century MS. at Rome called Codex Barberinus. To these must be added the readings of a MS. called by Kiihlewein b, which is now lost, but its readings have been noted by Gadaldinus of Venice. There are two Paris MSS. worth noticing.
+Tue chief MSS. are V and ἽΒδ, the latter being a fifteenth-century MS. at Rome called Codex
+Barberinus. To these must be added the readings of a MS. called by Kiihlewein b, which is now lost, but its readings have been noted by Gadaldinus of
+Venice. There are two Paris MSS. worth noticing.
 One (2255 or E) divides the treatise into two parts, and the other (7027) is a Latin translation which sometimes helps in the reconstruction of the text.
 
-The work has often been edited. The earliest edition was published at Venice in 1497, and there were at least ten others during the sixteenth century.! The best edition is that of Coray (2 vols., Paris, 1800). Though verbose it is both scholarly and medically accurate, Coray being a Greek by birth, a medical man by training, and a scholar by inclination.
+The work has often been edited. The earliest edition was published at Venice in 1497, and there were at least ten others during the sixteenth century.! The best edition is that of Coray (2 vols.,
+Paris, 1800). Though verbose it is both scholarly and medically accurate, Coray being a Greek by birth, a medical man by training, and a scholar by inclination.
 
-There are English translations by Peter Low (London, 1597), John Moffat (London, 1788), Francis Clifton (London, 1734), and, of course, Francis Adams (London, 1849).
+There are English translations by Peter Low
+(London, 1597), John Moffat (London, 1788), Francis
+Clifton (London, 1734), and, of course, Francis
+Adams (London, 1849).
 
 The following table, taken from Aetius III. 164, may prove useful in determining the periods of the year mentioned in the Hippocratic writings.
 
@@ -2374,14 +2577,17 @@ November 6 at πληιάδες ἑῷαι δύνουσι (cosmic setting).
 
 December 29 τροπαὶ χειμεριναί.
 
-February 25 ἀρκτοῦρος ἑσπέριος ἐπιτέλλει καὶ (26) χελιδόνες πέτονται καὶ φαί νονται.
+February 25 ἀρκτοῦρος ἑσπέριος ἐπιτέλλει καὶ
+(26) χελιδόνες πέτονται καὶ φαί νονται.
 
 Spring began with the equinox, but was often popularly dated from the appearance of swallows and the acronychal rising of Arcturus in February.
-The heliacal rising of the Pleiades marked the beginning of summer, which ended with that of Arcturus, an event nearly coinciding with the autumnal equinox. Finally, winter began with the cosmic setting of the Pleiades.
+The heliacal rising of the Pleiades marked the beginning of summer, which ended with that of
+Arcturus, an event nearly coinciding with the autumnal equinox. Finally, winter began with the cosmic setting of the Pleiades.
 
 A star is said to rise heliacally when it gets far enough in front of the sun to be visible before dawn. It sets cosmically when it gets so much further in advance as to be first seen setting in the west before dawn. The acronychal is the evening rising of a star, when it is visible all night, and contrasts with the heliacal, or morning, rising, when it soon disappears in the sun’s rays.
 
-Galen, in his commentary on the third section of Aphorisms, implies that there are two meanings of μεταβολαὶ τῶν ὡρέων, acommon term in Azrs Waters
+Galen, in his commentary on the third section of
+Aphorisms, implies that there are two meanings of μεταβολαὶ τῶν ὡρέων, acommon term in Azrs Waters
 
 Places :
 
@@ -2398,7 +2604,8 @@ The reader should note the meanings of the following :
 
 (1) “ between the winter rising of the sun and the winter setting,” ὁ. 6. roughly E.S.E. ἴο ὟΥ.5.Ὁ0ν. ;
 
-(2) “between the summer setting and the summer rising,” ὁ. 6. roughly W.N.W. to E:N.E: 3
+(2) “between the summer setting and the summer rising,” ὁ. 6. roughly W.N.W. to
+E:N.E: 3
 
 (9) “between the summer and winter risings,”
 
@@ -2466,7 +2673,8 @@ III. I will now set forth clearly how each of the foregoing questions ought to b
 
 ἥτις μὲν πόλις πρὸς τὰ πνεύματα κεῖται τὰ θερμά -- ταῦτα δ᾽ ἐστὶ μεταξὺ τῆς τε χειμερινῆς ἀνα- τολῆς τοῦ ἡλίου καὶ τῶν δυσμέων τῶν χειμερινῶν —Kal αὐτῇ ταῦτα τὰ πνεύματά ἐστι σύννομα, τῶν δὲ ἀπὸ τῶν ἄρκτων πνευμάτων σκέπη, ἐν ταύτῃ τῇ πόλει ἐστὶ τά τε ὕδατα πολλὰ καὶ idhara,! καὶ ἀνάγκη εἶναι μετέωρα, τοῦ μὲν θέρεος θερμά, τοῦ δὲ χειμῶνος ψυχρά: τούς τε ἀνθρώ- πους τὰς κεφαλὰς ὑγρὰς ἔχειν καὶ φλεγματώδεας, τάς τε κοιλίας αὐτῶν πυκνὰ ἐκταράσσεσθαι ἀπὸ τῆς κεφαλῆς τοῦ φλέγματος ἐπικαταρρέοντος" τά
 τε εἴδεα ἐπὶ τὸ πλῆθος αὐτῶν GTOVOTEPA | εἶναι"
-ἐσθίειν δ᾽ οὐκ ἀγαθοὺς εἶναι οὐδὲ πίνειν. ὁκόσοι μὲν γὰρ κεφαλὰς ἀσθενέας ἐ ἔχουσιν, οὐκ ἂν εἴησαν ἀγαθοὶ πίνειν" ἡ γὰρ κραιπάλη μᾶλλον πιέξει. νοσήματά τε τάδε ἐπιχώρια εἶναι" πρῶτον μὲν τὰς γυναῖκας νοσερὰς καὶ ῥοώδεας εἶναι" ἔπειτα πολλὰς ἀτόκους ὑπὸ νούσου καὶ οὐ φύσει ἐκτιτρώ- σκεσθαί τε πυκνά' τοῖσί τε παιδίοισιν ἐ ἐπιπίπτειν σπασμούς τε καὶ ἄσθματα καὶ ἃ “Ψομίξζουσι τὸ παιδίον 5 ποιεῖν καὶ ἱερὴν νοῦσον εἶναι" τοῖσι δὲ ἀνδράσι δυσεντερίας καὶ διαρροίας καὶ ἠπιάλους καὶ πυρετοὺς πολυχρονίους χειμερινοὺς καὶ ἐπι- νυκτίδας πολλὰς καὶ αἱμορροΐδας ἐν τῇ ἕδρῃ. πλευρίτιδες δὲ καὶ περιπνευμονίαι καὶ καῦσοι καὶ ὁκόσα ὀξέα νοσήματα “νομίζονται εἶναι οὐκ ἐγγίνονται πολλά. οὐ γὰρ οἷόν τε, ὅκου ἂν κοιλίαι ὑγραὶ ἔωσι, τὰς νούσους ταύτας ἰσχύειν. ὀφθαλμίαι τε ἐγγίνονται ὑγραὶ καὶ οὐ χαλεπαί, 1 Perhaps one should read ὑφαλυκά.
+ἐσθίειν δ᾽ οὐκ ἀγαθοὺς εἶναι οὐδὲ πίνειν. ὁκόσοι μὲν γὰρ κεφαλὰς ἀσθενέας ἐ ἔχουσιν, οὐκ ἂν εἴησαν ἀγαθοὶ πίνειν" ἡ γὰρ κραιπάλη μᾶλλον πιέξει. νοσήματά τε τάδε ἐπιχώρια εἶναι" πρῶτον μὲν τὰς γυναῖκας νοσερὰς καὶ ῥοώδεας εἶναι" ἔπειτα πολλὰς ἀτόκους ὑπὸ νούσου καὶ οὐ φύσει ἐκτιτρώ- σκεσθαί τε πυκνά' τοῖσί τε παιδίοισιν ἐ ἐπιπίπτειν σπασμούς τε καὶ ἄσθματα καὶ ἃ “Ψομίξζουσι τὸ παιδίον 5 ποιεῖν καὶ ἱερὴν νοῦσον εἶναι" τοῖσι δὲ ἀνδράσι δυσεντερίας καὶ διαρροίας καὶ ἠπιάλους καὶ πυρετοὺς πολυχρονίους χειμερινοὺς καὶ ἐπι- νυκτίδας πολλὰς καὶ αἱμορροΐδας ἐν τῇ ἕδρῃ. πλευρίτιδες δὲ καὶ περιπνευμονίαι καὶ καῦσοι καὶ ὁκόσα ὀξέα νοσήματα “νομίζονται εἶναι οὐκ ἐγγίνονται πολλά. οὐ γὰρ οἷόν τε, ὅκου ἂν κοιλίαι ὑγραὶ ἔωσι, τὰς νούσους ταύτας ἰσχύειν. ὀφθαλμίαι τε ἐγγίνονται ὑγραὶ καὶ οὐ χαλεπαί,
+1 Perhaps one should read ὑφαλυκά.
 
 2 παιδίον MSS. : θεῖον Coray, who readsé for ἃ, and Zwinger in margin.
 
@@ -2478,7 +2686,8 @@ the tests to be applied. A city that lies exposed to the hot winds—these are t
 The heads of the inhabitants are moist and full of phlegm, and their digestive organs are frequently deranged from the phlegm that runs down into them from the head. Most of them have a rather flabby physique, and they are poor eaters and poor drinkers.
 For men with weak heads will be poor drinkers, as the after-effects are more distressing to them. The endemic diseases are these. In the first place, the women are unhealthy and subject to excessive fluxes. Then many are barren through disease and not by nature, while abortions are frequent. Children ave liable to convulsions and asthma, and to what they think causes the disease of childhood, and to be a sacred disease.2 Men suffer from dysentery, diarrhoea, ague, chronic fevers in winter, many attacks? of eczema, and from hemorrhoids. Cases of pleurisy, pneumonia, ardent fever, and of diseases considered acute, rarely occur. These diseases cannot prevail where the bowels are loose. Inflammations of the eyes occur with running, but are not
 
-1 μετέωρος ““ elevated,” both here and in Chapter XXIV, seems, when applied to springs, to mean the opposite of ‘*@eep,” 1. 6. rising from a point near the surface of the soil.
+1 μετέωρος ““ elevated,” both here and in Chapter XXIV, seems, when applied to springs, to mean the opposite of
+‘*@eep,” 1. 6. rising from a point near the surface of the soil.
 Contrast Chapter VII, where water ἐκ βαθυτάτων πηγέων is said to be warm in winter and cool in summer.
 
 2 That is, epilepsy. Coray’s reading means, ‘‘that affection which they think is caused by Heaven, and to be sacred.”
@@ -2512,7 +2721,8 @@ These are their endemic diseases, but besides, they are liable to any epidemic d
 IV. But the following is the condition of cities with the opposite situation, facing the cold winds that blow from between the summer setting and the summer rising of the sun, being habitually exposed to these winds, but Sheltered from the hot winds and from the south. First, the waters of the region are generally hard and cold. The natives must be sinewy and spare, and in most cases their digestive organs are costive and hard in their lower parts, but more relaxed in the upper. They must be bilious rather than phlegmatic. Their heads are healthy and hard, but they have in most cases a tendency to internal lacerations. Their endemic diseases are as follow. Pleurisies are common, likewise those diseases which are accounted acute. It must be so, since their digestive organs are hard, and the slightest cause inevitably produces in many patients abscesses, the result of a stiff body and hard digestive organs. For their dryness, combined with the coldness of the water, makes them liable to internal lacerations. Such
 
 2 aoa Peano: Coray: ὑπερβάλλωσι MSS.
-eT at Littré: γλυκαίνεται most MSS. : οὐ γλυκαίνεται Coray : καὶ ἁλυκὰ γίνεται Kiihlewein.
+eT at Littré: γλυκαίνεται most MSS. : οὐ γλυκαίνεται
+Coray : καὶ ἁλυκὰ γίνεται Kiihlewein.
 
 77
 
@@ -2544,7 +2754,8 @@ V. The effects of hot winds and of cold winds on these cities are such as I have
 
 ‘« Suppurating.”
 
-2 στερίφαι Coray: στεριφναὶ or atpipval MSS. : στιφραὶ Ermerins and Reinhold.
+2 στερίφαι Coray: στεριφναὶ or atpipval MSS. : στιφραὶ
+Ermerins and Reinhold.
 
 79
 
@@ -2592,7 +2803,8 @@ VI. Such are the conditions in these cities. Those that lie towards the settings
 
 ΠΕΡῚ AEPQN YAATON ΤΌΠΩΝ
 
-TOV πνευμάτων τῶν ἀπὸ τῆς ἠοῦς πνεόντων τά τε θερμὰ πνεύματα παραρρεῖ καὶ τὰ ψυχρὰ ἀπὸ τῶν ἄρκτων, ἀνάγκη ταύτας τὰς πόλιας θέσιν κεῖσθαι νοσερωτάτην. πρῶτον μὲν γὰρ τὰ ὕδατα οὐ λαμπρά" αἴτιον δέ, ὅτι ὁ ἠὴρ τὸ ἑωθινὸν κατέχει ὡς ἐπὶ τὸ πολύ, ὅστις τῷ ὕδατι ἐ ἐγκαταμιγνύμενος τὸ λαμπρὸν ἀφανίζει" ὁ γὰρ ἥλιος πρὶν ἄνω ἀρθῆναι οὐκ ἐπιλάμπει. τοῦ δὲ θέρεος ἕωθεν μὲν αὖραι ψυχραὶ πνέουσι καὶ δρόσοι πίπτουσι" τὸ δὲ λοιπὸν ἥλιος ἐγκαταδύνων ὥστε μάλιστα διέψει τοὺς ἀνθρώπους, διὸ καὶ ἀχρόους τε εἰκὸς εἶναι καὶ ἀρρώστους, τῶν τε νοσευμάτων πάντων μετ- έχειν μέρος τῶν προειρημένων" οὐδὲν γὰρ αὐτοῖς ἀποκέκριται. βαρυφώνους τε εἰκὸς εἶναι καὶ βραγχώδεας διὰ τὸν ἠέρα, ὅτε ἀκάθαρτος ὡς ἐπὶ τὸ πολὺ αὐτόθι γίνεται καὶ νοσώδης" οὔτε γὰρ ὑπὸ τῶν βορείων ἐ ἐκκρίνεται σφόδρα" οὐ γὰρ προσ- έχουσι͵ τὰ πνεύματα". ἅ τε προσέχουσιν αὐτοῖσι καὶ πρόσκεινται ὑδατεινότατά ἐ ἐστιν" ἐπεὶ τοιαῦτα Ta ἀπὸϊ τῆς ἑσπέρης πνεύματα" ἔοικέν τε μετ- οπώρῳ μάλιστα ἡ θέσις ἡ τοιαύτη τῆς πόλιος κατὰ τὰς τῆς ἡμέρης μεταβολάς, ὅτι πολὺ τὸ μέσον γίνεται τοῦ τε ἑωθινοῦ καὶ τοῦ πρὸς τὴν δείλην.
+TOV πνευμάτων τῶν ἀπὸ τῆς ἠοῦς πνεόντων τά τε θερμὰ πνεύματα παραρρεῖ καὶ τὰ ψυχρὰ ἀπὸ τῶν ἄρκτων, ἀνάγκη ταύτας τὰς πόλιας θέσιν κεῖσθαι νοσερωτάτην. πρῶτον μὲν γὰρ τὰ ὕδατα οὐ λαμπρά" αἴτιον δέ, ὅτι ὁ ἠὴρ τὸ ἑωθινὸν κατέχει ὡς ἐπὶ τὸ πολύ, ὅστις τῷ ὕδατι ἐ ἐγκαταμιγνύμενος τὸ λαμπρὸν ἀφανίζει" ὁ γὰρ ἥλιος πρὶν ἄνω ἀρθῆναι οὐκ ἐπιλάμπει. τοῦ δὲ θέρεος ἕωθεν μὲν αὖραι ψυχραὶ πνέουσι καὶ δρόσοι πίπτουσι" τὸ δὲ λοιπὸν ἥλιος ἐγκαταδύνων ὥστε μάλιστα διέψει τοὺς ἀνθρώπους, διὸ καὶ ἀχρόους τε εἰκὸς εἶναι καὶ ἀρρώστους, τῶν τε νοσευμάτων πάντων μετ- έχειν μέρος τῶν προειρημένων" οὐδὲν γὰρ αὐτοῖς ἀποκέκριται. βαρυφώνους τε εἰκὸς εἶναι καὶ βραγχώδεας διὰ τὸν ἠέρα, ὅτε ἀκάθαρτος ὡς ἐπὶ τὸ πολὺ αὐτόθι γίνεται καὶ νοσώδης" οὔτε γὰρ ὑπὸ τῶν βορείων ἐ ἐκκρίνεται σφόδρα" οὐ γὰρ προσ- έχουσι͵ τὰ πνεύματα". ἅ τε προσέχουσιν αὐτοῖσι καὶ πρόσκεινται ὑδατεινότατά ἐ ἐστιν" ἐπεὶ τοιαῦτα
+Ta ἀπὸϊ τῆς ἑσπέρης πνεύματα" ἔοικέν τε μετ- οπώρῳ μάλιστα ἡ θέσις ἡ τοιαύτη τῆς πόλιος κατὰ τὰς τῆς ἡμέρης μεταβολάς, ὅτι πολὺ τὸ μέσον γίνεται τοῦ τε ἑωθινοῦ καὶ τοῦ πρὸς τὴν δείλην.
 VII. Περὶ μὲν πνευμάτων, ἅ τέ ἐστιν ἐπιτήδεια καὶ ἀνεπιτήδεια, ὧδε ἔχει. περὶ δὲ τῶν λοιπῶν 5 ὑδάτων βούλομαι διηγήσασθαι, ἅ ἅ τέ ἐστι νοσώδεα καὶ ἃ ὑγιεινότατα, καὶ ὁκόσα ἀφ᾽ ὕδατος κακὰ εἰκὸς γίνεσθαι καὶ ὅσα ἀγαθά. πλεῖστον γὰρ
 
 1 ἐπεὶ τοιαῦτα τὰ ἀπὸ Coray: ἐπεὶ τὰ ἐπὶ most MSS. 2 χοιπῶν omitted by 7027 and Wilamowitz.
@@ -2606,7 +2818,8 @@ sheltered from the east winds, while the hot winds and the cold north winds blow
 VII. So much for winds, healthy and unhealthy.
 I wish now to treat of waters, those that bring disease or very good health, and of the ill or good that is likely to arise from water. For the influence
 
-1 αὐτοῖς may be either a dative of advantage or one of disadvantage. There can thus be two meanings :— (1) ‘‘for none are isolated to their advantage,” ὁ. 6. they are exempt from none ;
+1 αὐτοῖς may be either a dative of advantage or one of disadvantage. There can thus be two meanings :—
+(1) ‘‘for none are isolated to their advantage,” ὁ. 6. they are exempt from none ;
 
 (2) ‘‘for none are isolated to their disadvantage,” 7. e. they have no disease peculiar to themselves. I have taken the latter meaning, with Littré, but a
 
@@ -2619,14 +2832,16 @@ good case could be made out for the former.
 
 ΠΕΡῚ AEPQN YAATOQN ΤΌΠΩΝ
 
-μέρος συμβάλλεται ἐς τὴν ὑγιείην. ὁκόσα μὲν οὖν ἐστιν ἑλώδεα καὶ στάσιμα καὶ λεμναῖα, ταῦτα ἀνάγκη τοῦ μὲν θέρεος. εἶναι θερμὰ καὶ παχέα καὶ ὀδμὴν ἔχοντα, ἅτε οὐκ ἀπόρρυτα ἐόντα" ἀλλὰ τοῦ τε ὀμβρίου͵ ὕδατος ἐπιφερομένου * αἰεὶ νέου τοῦ τε ἡλίου καίοντος ἀνάγκη ἄχροά τε εἶναι καὶ πονηρὰ καὶ χολώδεα, τοῦ δὲ χειμῶνος παγετώδεά τε καὶ ψυχρὰ καὶ τεθολωμένα ὑπό πε χιόνος καὶ παγετῶν, ὥστε φλεγματωδέστατα εἶναι καὶ βραγ- χωδέστατα. τοῖσι δὲ πίνουσι σπλῆνας μὲν αἰεὶ μεγάλους εἶναι καὶ μεμυωμένους καὶ τὰς γαστέρας σκληράς τε καὶ λεπτὰς καὶ θερμάς, τοὺς δὲ ὥμους καὶ τὰς κληῖδας καὶ τὸ πρόσωπον καταλελε- πτύσθαι: ἐς γὰρ τὸν σπλῆνα αἱ σάρκες συντήκον- ται, διότι ἰσχνοί εἰσιν" ἐδωδούς τε εἶναι τοὺς τοιούτους καὶ διψηρούς" τ is τε κοιλίας ξηροτάτας Te Kal (Oeppotatas Kal τὰς ἄνω καὶ τὰς κάτω ἔχειν, ὥστε τῶν φαρμάκων ἰσχυροτέρων δεῖσθαι. τοῦτο μὲν τὸ νόσημα αὐτοῖσι σύντροφόν ἐστι καὶ θέρεος καὶ χειμῶνος. πρὸς δὲ τούτοισιν οἱ ὕδρωπες πλεῖστοί τε γίνονται καὶ θανατωδέστατοι. τοῦ γὰρ θέρεος δυσεντερίαι τε πολλαὶ ἐμπίπτουσι καὶ διάρροιαι καὶ πυρετοὶ τεταρταῖοι πολυχρό- νιοι. ταῦτα δὲ τὰ νοσεύματα μηκυνθέντα τὰς τοιαύτας φύσιας ἐς ὕδρωπας καθίστησι καὶ ἀπο- κτείνει. ταῦτα μὲν αὐτοῖσι τοῦ θέρεος γίνεται. τοῦ δὲ χειμῶνος τοῖσι νεωτέροισι μὲν περιπνευ- μονίαι τε καὶ μανιώδεα νοσεύματα, τοῖσι δὲ πρεσβυτέροισι καῦσοι διὰ τὴν τῆς κοιλίης σκλη- ρότητα. τῆσι δὲ γυναιξὶν οἰδήματα ἐγγίνεται καὶ φλέγμα λευκόν, καὶ ἐν γαστρὶ ἴσχουσι μόλις καὶ τίκτουσι χαλεπῶς" μεγάλα τε τὰ ἔμβρνα καὶ
+μέρος συμβάλλεται ἐς τὴν ὑγιείην. ὁκόσα μὲν οὖν ἐστιν ἑλώδεα καὶ στάσιμα καὶ λεμναῖα, ταῦτα ἀνάγκη τοῦ μὲν θέρεος. εἶναι θερμὰ καὶ παχέα καὶ ὀδμὴν ἔχοντα, ἅτε οὐκ ἀπόρρυτα ἐόντα" ἀλλὰ τοῦ τε ὀμβρίου͵ ὕδατος ἐπιφερομένου * αἰεὶ νέου τοῦ τε ἡλίου καίοντος ἀνάγκη ἄχροά τε εἶναι καὶ πονηρὰ καὶ χολώδεα, τοῦ δὲ χειμῶνος παγετώδεά τε καὶ ψυχρὰ καὶ τεθολωμένα ὑπό πε χιόνος καὶ παγετῶν, ὥστε φλεγματωδέστατα εἶναι καὶ βραγ- χωδέστατα. τοῖσι δὲ πίνουσι σπλῆνας μὲν αἰεὶ μεγάλους εἶναι καὶ μεμυωμένους καὶ τὰς γαστέρας σκληράς τε καὶ λεπτὰς καὶ θερμάς, τοὺς δὲ ὥμους καὶ τὰς κληῖδας καὶ τὸ πρόσωπον καταλελε- πτύσθαι: ἐς γὰρ τὸν σπλῆνα αἱ σάρκες συντήκον- ται, διότι ἰσχνοί εἰσιν" ἐδωδούς τε εἶναι τοὺς τοιούτους καὶ διψηρούς" τ is τε κοιλίας ξηροτάτας
+Te Kal (Oeppotatas Kal τὰς ἄνω καὶ τὰς κάτω ἔχειν, ὥστε τῶν φαρμάκων ἰσχυροτέρων δεῖσθαι. τοῦτο μὲν τὸ νόσημα αὐτοῖσι σύντροφόν ἐστι καὶ θέρεος καὶ χειμῶνος. πρὸς δὲ τούτοισιν οἱ ὕδρωπες πλεῖστοί τε γίνονται καὶ θανατωδέστατοι. τοῦ γὰρ θέρεος δυσεντερίαι τε πολλαὶ ἐμπίπτουσι καὶ διάρροιαι καὶ πυρετοὶ τεταρταῖοι πολυχρό- νιοι. ταῦτα δὲ τὰ νοσεύματα μηκυνθέντα τὰς τοιαύτας φύσιας ἐς ὕδρωπας καθίστησι καὶ ἀπο- κτείνει. ταῦτα μὲν αὐτοῖσι τοῦ θέρεος γίνεται. τοῦ δὲ χειμῶνος τοῖσι νεωτέροισι μὲν περιπνευ- μονίαι τε καὶ μανιώδεα νοσεύματα, τοῖσι δὲ πρεσβυτέροισι καῦσοι διὰ τὴν τῆς κοιλίης σκλη- ρότητα. τῆσι δὲ γυναιξὶν οἰδήματα ἐγγίνεται καὶ φλέγμα λευκόν, καὶ ἐν γαστρὶ ἴσχουσι μόλις καὶ τίκτουσι χαλεπῶς" μεγάλα τε τὰ ἔμβρνα καὶ
 
 84
 
 AIRS WATERS PLACES, vn.
 
 of water upon health is very great. Such as are marshy, standing and stagnant must in summer be hot, thick and stinking, because there is no outflow ; and as fresh rain-water is always flowing in and the sun heats them, they must be of bad colour, unhealthy and bilious. In winter they must be frosty, cold and turbid through the snow and frosts, so as to be very conducive to phlegm and sore throats.
-Those who drink it have always large, stiff spleens, and hard, thin, hot stomachs, while their shoulders, collar-bones and faces are emaciated; the fact is that their flesh dissolves to feed the spleen, so that they are lean. With such a constitution they eat and drink heavily. Their digestive organs, upper and lower, are very dry and very hot, so that they need more powerful drugs. This malady is endemic both in summer and in winter. In addition the dropsies that occur are very numerous and very fatal. For in the summer there are epidemics of dysentery, diarrhoea and long quartan fever, which diseases when prolonged cause constitutions such as I have described to develop dropsies that result in death. These are their maladies in summer. In winter young people suffer from pneumonia and illnesses attended by delirium, the older, through the hardness of their digestive organs, from ardent fever. Among the women occur swellings and leucophlegmasia; they conceive hardly and are delivered with difficulty. The babies are big and swollen, and
+Those who drink it have always large, stiff spleens, and hard, thin, hot stomachs, while their shoulders, collar-bones and faces are emaciated; the fact is that their flesh dissolves to feed the spleen, so that they are lean. With such a constitution they eat and drink heavily. Their digestive organs, upper and lower, are very dry and very hot, so that they need more powerful drugs. This malady is endemic both in summer and in winter. In addition the dropsies that occur are very numerous and very fatal. For in the summer there are epidemics of dysentery, diarrhoea and long quartan fever, which diseases when prolonged cause constitutions such as
+I have described to develop dropsies that result in death. These are their maladies in summer. In winter young people suffer from pneumonia and illnesses attended by delirium, the older, through the hardness of their digestive organs, from ardent fever. Among the women occur swellings and leucophlegmasia; they conceive hardly and are delivered with difficulty. The babies are big and swollen, and
 
 1 ἐπιφερομένου b: ἐπιτρεφυμένου most MSS.
 
@@ -2645,12 +2860,14 @@ Those who drink it have always large, stiff spleens, and hard, thin, hot stomach
 
 AIRS WATERS PLACES, vir.
 
-then, as they are nursed, they pvecome emaciated ! and miserable. The discharge after childbirth is bad. Children are very subject to hernia and men to enlarged veins and to ulcers on the legs, so that such constitutions cannot be long-lived but must grow prematurely old. Moreover, the women appear to be with child, yet, when the time of delivery comes, the fullness of the womb disappears, this being caused by dropsy in that organ. Such waters I hold to be absolutely bad. The next worst will be those whose springs are from rocks—for they must be hard—or from earth where there are hot waters, or iron is to be found, or copper, or silver, or gold, or sulphur, or alum, or bitumen, or 5044. For all these result from the violence of the heat. So from such earth good waters cannot come, but hard, heating waters, difficult to pass and causing constipation.
+then, as they are nursed, they pvecome emaciated ! and miserable. The discharge after childbirth is bad. Children are very subject to hernia and men to enlarged veins and to ulcers on the legs, so that such constitutions cannot be long-lived but must grow prematurely old. Moreover, the women appear to be with child, yet, when the time of delivery comes, the fullness of the womb disappears, this being caused by dropsy in that organ. Such waters
+I hold to be absolutely bad. The next worst will be those whose springs are from rocks—for they must be hard—or from earth where there are hot waters, or iron is to be found, or copper, or silver, or gold, or sulphur, or alum, or bitumen, or 5044. For all these result from the violence of the heat. So from such earth good waters cannot come, but hard, heating waters, difficult to pass and causing constipation.
 The best are those that flow from high places and earthy hills. By themselves they are sweet and clear, and the wine they can stand is but little. In winter they are warm, in summer cold. They would naturally be so, coming from very deep springs. I commend especially those whose flow breaks forth towards the rising—by preference the summer rising—of the sun. For they must be brighter, sweet-smelling and light; while all that are salt, harsh and hard are not good to drink, though there are some constitutions and some diseases which are benefited by drinking such waters, concerning which I will speak
 
 1 Or ‘‘ consumptive.”
 
-1 εἶεν so most MSS.: εἴην V: εἰσὶν Reinhold (unnecessarily, for the ‘‘vague” opt. without ἂν is not rare in the Hippocratic writings). However, 7027 reads suit.
+1 εἶεν so most MSS.: εἴην V: εἰσὶν Reinhold (unnecessarily, for the ‘‘vague” opt. without ἂν is not rare in the
+Hippocratic writings). However, 7027 reads suit.
 
 87
 
@@ -2762,7 +2979,8 @@ es eek inen aanenO Desens 2 ee ΕΞ: ΞΞ ΕἸΞευ Ξ ἘΞῚῈΞ
 
 AIRS WATERS PLACES, νπῖι.--ἰχ.
 
-melt best; if, when it is dissolved, you measure it again you will find it much Ἐπ ΔΝ ΥΞ This shows that freezing dries up and causes to disappear the lightest and finest part, not the heaviest and coarsest, to do which it has no power. Inthis way, therefore, I am of opinion that such waters, derived from snow or ice, and waters similar to these, are the worst for all purposes.
+melt best; if, when it is dissolved, you measure it again you will find it much Ἐπ ΔΝ ΥΞ This shows that freezing dries up and causes to disappear the lightest and finest part, not the heaviest and coarsest, to do which it has no power. Inthis way, therefore,
+I am of opinion that such waters, derived from snow or ice, and waters similar to these, are the worst for all purposes.
 
 IX. Such are the properties of rain waters, and of those from snow and ice. Stone, kidney disease, strangury and sciatica are very apt to attack people, and ruptures occur, when they drink water of very many different kinds, or from large rivers, into which other rivers flow, or from a lake fed by many streams of various sorts, and whenever they use foreign waters coming from a great, not a short, distance. For one water cannot be like another; some are sweet, others are impregnated with salt and alum, others flow from hot springs. These when mixed up together disagree, and the strongest always prevails.
 But the strongest is not always ce same; sometimes it is one, sometimes another, according to the winds.
@@ -2821,7 +3039,8 @@ AIRS WATERS PLACES, ιχ.-- ν᾿
 urethra. For it opens directly into the privy parts, which is not so with males, nor is their urethra wide.
 And they drink more than boys do,
 
-X. This, or something very like this, is the truth concerning these matters. As to the seasons, a consideration of the following points will make it possible to decide whether the year will prove unhealthy or healthy. If the signs prove normal when the stars set and rise; if there be rains in autumn, if the winter be moderate, neither too mild nor unseasonably cold, and if the rains be seasonable in spring and in summer, the year is likely to be very healthy. If, on the other hand, the winter prove dry and northerly, the spring rainy and southerly, the summer cannot fail to be feverladen, causing ophthalmia and dysenteries. For whenever the great heat comes on suddenly while the earth is soaked by reason of the spring rains and the south wind, the heat cannot fail to be doubled, coming from the hot, sodden earth and the burning sun; men’s bowels not being braced nor their brain dried—for when spring is such the body and its flesh must necessarily be flabby— the fevers that attack are of the acutest type in all cases, especially among the phlegmatic. Dysenteries are also likely to come upon women and the most humid constitutions. If at the rising of the Dog Star stormy rain occurs and the Etesian winds blow, there is hope that the distempers will cease and that the autumn will be healthy. Otherwise there is danger lest deaths
+X. This, or something very like this, is the truth concerning these matters. As to the seasons, a consideration of the following points will make it possible to decide whether the year will prove unhealthy or healthy. If the signs prove normal when the stars set and rise; if there be rains in autumn, if the winter be moderate, neither too mild nor unseasonably cold, and if the rains be seasonable in spring and in summer, the year is likely to be very healthy. If, on the other hand, the winter prove dry and northerly, the spring rainy and southerly, the summer cannot fail to be feverladen, causing ophthalmia and dysenteries. For whenever the great heat comes on suddenly while the earth is soaked by reason of the spring rains and the south wind, the heat cannot fail to be doubled, coming from the hot, sodden earth and the burning sun; men’s bowels not being braced nor their brain dried—for when spring is such the body and its flesh must necessarily be flabby— the fevers that attack are of the acutest type in all cases, especially among the phlegmatic. Dysenteries are also likely to come upon women and the most humid constitutions. If at the rising of the Dog Star stormy rain occurs and the
+Etesian winds blow, there is hope that the distempers will cease and that the autumn will be healthy. Otherwise there is danger lest deaths
 
 99
 
@@ -2833,7 +3052,8 @@ X. This, or something very like this, is the truth concerning these matters. As 
 
 ΠΕΡῚ AEPQN YAATQN TOIION
 
-Suvos θανάτους τε γενέσθαι τοῖσι παιδίοισι Kal τῆσι γυναιξίν, τοῖσι δὲ πρεσβύτῃσιν ἥκιστα, τούς τε “περιγενομένους ἐς τεταρταίους ἀποτελευτᾶν καὶ ἐκ τῶν τεταρταίων ἐς ὕδρωπας. ἢν δ᾽ ὁ μὲν ειμὼν νότιος γένηται, καὶ ἔπομβρος καὶ εὔδιος, τὸ δὲ ἣρ βόρειόν τε καὶ αὐχμηρὸν καὶ χειμέριον, πρῶτον μὲν τὰς γυναῖκας, ὁκόσαι ἂν τύχωσιν ἐν γαστρὶ ἔχουσαι καὶ ὁ τόκος αὐτῇσιν ἢ πρὸς τὸ ἦρ. ἐκτιτρώσκεσθαι: ὁκόσαι δ᾽ ἂν καὶ τέκωσιν, ἀκρατέα τὰ παιδία τίκτειν καὶ νοσώδεα, ὥστε ἢ αὐτίκα ἀπόλλυσθαι, ἢ ζῶσι λεπτά τε ἐόντα καὶ ἀσθενέα καὶ ee ταῦτα μὲν τῇσι γυναιξί: τοῖσι δὲ λοιποῖσι δυσεντερίας καὶ ὀφθαλμίας ξηρὰς καὶ ἐνίοισι καταρρόους ἀπὸ τῆς κεφαλῆς ἐπὶ τὸν πνεύμονα. τοῖσι μὲν οὖν φλεγματίῃσι τὰς δυσεντερίας εἰκὸς γίνεσθαι καὶ τῆσι γυναιξὶ φλέγματος ἐπικαταρρυέντος ἀπὸ τοῦ ἐγκεφάλου διὰ τὴν ὑγρότητα τῆς φύσιος" τοῖσι δὲ χολώδεσιν ὀφθαλμίας ξηρὰς διὰ τὴν θερμότητα καὶ ξηρότητα τῆς σαρκός" τοῖσι δὲ πρεσβύτῃσι καταρρόους διὰ τὴν ἀραιότητα καὶ τὴν ἔκτηξιν τῶν φλεβῶν, ὥστε ἐξαίφνης τοὺς μὲν ἀπόλλυσθαι, τοὺς δὲ παραπλήκτους γίνεσθαι τὰ δεξιὰ ἢ ἢ τὰ ἀριστερά. ὁκόταν yap τοῦ χειμῶνος ἐόντος νοτίου καὶ θερμοῦ τοῦ σώματος μὴ συνιστῆται ὁ ἐγκέφαλος μηδὲ i φλέβες, τοῦ ἦρος ἐπιγενομένου βορείου καὶ Foe μὴ μοῦ καὶ ψυχροῦ ὁ ἐγκέφαλος, ὁπηνίκα αὐτὸν ἔδει ἅμα Kal} τῷ ἦρι διαλύεσθαι καὶ καθαί- ρεσθαι ὑπό τε κορύζης καὶ βράγχων, τηνικαῦτα πήγνυταί τε καὶ συνίσταται, ὥστε ἐξαίφνης τοῦ θέρεος ἐπιγενομένου καὶ τοῦ καύματος καὶ τῆς
+Suvos θανάτους τε γενέσθαι τοῖσι παιδίοισι Kal τῆσι γυναιξίν, τοῖσι δὲ πρεσβύτῃσιν ἥκιστα, τούς τε “περιγενομένους ἐς τεταρταίους ἀποτελευτᾶν καὶ ἐκ τῶν τεταρταίων ἐς ὕδρωπας. ἢν δ᾽ ὁ μὲν ειμὼν νότιος γένηται, καὶ ἔπομβρος καὶ εὔδιος, τὸ δὲ ἣρ βόρειόν τε καὶ αὐχμηρὸν καὶ χειμέριον, πρῶτον μὲν τὰς γυναῖκας, ὁκόσαι ἂν τύχωσιν ἐν γαστρὶ ἔχουσαι καὶ ὁ τόκος αὐτῇσιν ἢ πρὸς τὸ ἦρ. ἐκτιτρώσκεσθαι: ὁκόσαι δ᾽ ἂν καὶ τέκωσιν, ἀκρατέα τὰ παιδία τίκτειν καὶ νοσώδεα, ὥστε ἢ αὐτίκα ἀπόλλυσθαι, ἢ ζῶσι λεπτά τε ἐόντα καὶ ἀσθενέα καὶ ee ταῦτα μὲν τῇσι γυναιξί: τοῖσι δὲ λοιποῖσι δυσεντερίας καὶ ὀφθαλμίας ξηρὰς καὶ ἐνίοισι καταρρόους ἀπὸ τῆς κεφαλῆς ἐπὶ τὸν πνεύμονα. τοῖσι μὲν οὖν φλεγματίῃσι τὰς δυσεντερίας εἰκὸς γίνεσθαι καὶ τῆσι γυναιξὶ φλέγματος ἐπικαταρρυέντος ἀπὸ τοῦ ἐγκεφάλου διὰ τὴν ὑγρότητα τῆς φύσιος" τοῖσι δὲ χολώδεσιν ὀφθαλμίας ξηρὰς διὰ τὴν θερμότητα καὶ ξηρότητα τῆς σαρκός" τοῖσι δὲ πρεσβύτῃσι καταρρόους διὰ τὴν ἀραιότητα καὶ τὴν ἔκτηξιν τῶν φλεβῶν, ὥστε ἐξαίφνης τοὺς μὲν ἀπόλλυσθαι, τοὺς δὲ παραπλήκτους γίνεσθαι τὰ δεξιὰ ἢ ἢ τὰ ἀριστερά. ὁκόταν yap τοῦ χειμῶνος ἐόντος νοτίου καὶ θερμοῦ τοῦ σώματος μὴ συνιστῆται ὁ ἐγκέφαλος μηδὲ i φλέβες, τοῦ ἦρος ἐπιγενομένου βορείου καὶ
+Foe μὴ μοῦ καὶ ψυχροῦ ὁ ἐγκέφαλος, ὁπηνίκα αὐτὸν ἔδει ἅμα Kal} τῷ ἦρι διαλύεσθαι καὶ καθαί- ρεσθαι ὑπό τε κορύζης καὶ βράγχων, τηνικαῦτα πήγνυταί τε καὶ συνίσταται, ὥστε ἐξαίφνης τοῦ θέρεος ἐπιγενομένου καὶ τοῦ καύματος καὶ τῆς
 
 60 μεταβολῆς ἐπιγινομένης ταῦτα τὰ νοσεύματα
 
@@ -2890,7 +3110,8 @@ XII. Περὶ μὲν τούτων οὕτως ἔχει. βούλομαι \ \ 
 
 3 n /
 
-πολὺς ἂν εἴη λόγος, περὶ δὲ τῶν μεγίστων Kal πλεῖστον διαφερόντων ἐρέω ὥς μοι δοκεῖ ἔχειν. τὴν J / lal / \ “ > , Ασίην πλεῖστον διαφέρειν φημὶ τῆς Εὐρώπης
+πολὺς ἂν εἴη λόγος, περὶ δὲ τῶν μεγίστων Kal πλεῖστον διαφερόντων ἐρέω ὥς μοι δοκεῖ ἔχειν. τὴν
+J / lal / \ “ > , Ασίην πλεῖστον διαφέρειν φημὶ τῆς Εὐρώπης
 
 104
 
@@ -2901,7 +3122,8 @@ thickest and most acrid part is left, and similarly with the blood. Consequently
 XI. By studying and observing after this fashion one may foresee most of the consequences of the changes. One should be especially on one’s guard against the most violent changes of the seasons, and unless compelled one should neither purge, nor apply cautery or knife to the bowels, before at least ten days are past. ‘The following are the four most violent changes and the most dangerous :—both solstices, especially the summer solstice, both the equinoxes, so reckoned, especially the autumnal.
 One must also guard against the risings of the stars, especially of the Dog Star, then of Arcturus, and also of the setting of the Pleiades. For it is especially at these times that diseases come to a crisis. Some prove fatal, some come to an end, all others change to another form and another constitution.
 
-XII. So much for the changes of the seasons, Now I intend to compare Asia! and Europe, and to show how they differ in every respect, and how the nations of the one differ entirely in physique from those of the other. It would take too long to describe them all, so I will set forth my views about the most important and the greatest differences. 1 hold that Asia differs very widely from Europe in the
+XII. So much for the changes of the seasons,
+Now I intend to compare Asia! and Europe, and to show how they differ in every respect, and how the nations of the one differ entirely in physique from those of the other. It would take too long to describe them all, so I will set forth my views about the most important and the greatest differences. 1 hold that Asia differs very widely from Europe in the
 
 1 That is, Asia Minor.
 1 αἵδε αἱ τέσσαρες Kiithlewein: ai τέσσαρες JB: οἱ δέκα :
@@ -2927,7 +3149,8 @@ XII. So much for the changes of the seasons, Now I intend to compare Asia! and E
 AIRS WATERS PLACES, x11.
 
 nature of all its inhabitants and of all its vegetation.
-For everything in Asia grows to far greater beauty and size; the one region is less wild than the other, the character of the inhabitants is milder and more gentle. The cause of this is the temperate climate, because it lies towards the east midway between the risings! of the sun, and farther away than is Europe from the cold, Growth and freedom from wildness are most fostered when nothing is forcibly predominant, but equality in every respect: prevails.
+For everything in Asia grows to far greater beauty and size; the one region is less wild than the other, the character of the inhabitants is milder and more gentle. The cause of this is the temperate climate, because it lies towards the east midway between the risings! of the sun, and farther away than is
+Europe from the cold, Growth and freedom from wildness are most fostered when nothing is forcibly predominant, but equality in every respect: prevails.
 Asia, however, is not everywhere uniform; the region, however, situated midway between the heat and the cold is very fruitful, very wooded and very mild; it has splendid water, whether from rain or from springs. While it is not burnt up with the heat nor dried up by drought and want of water, it is not oppressed with cold, nor yet damp and wet with excessive rains and snow. Here the harvests are likely to be plentiful, both those from seed and those which the earth bestows of her own accord, the fruit of which men use, turning wild to cultivated and transplanting them to a suitable soil. The cattle too reared there are likely to flourish, and especially to bring forth the sturdiest young and rear them to be very fine creatures.2~ The men will be well nourished, of very fine physique and very tall, differing from one another but little either in physique or stature. This region, both in character and in the mildness of its seasons, might fairly be said to bear a close resemblance to spring
 
 1 That is, the winter rising and the summer rising. 2 Or, if πυκνότατα and κάλλιστα be adverbs, ‘‘they are very prolific and the best of mothers.”
@@ -2942,9 +3165,11 @@ Asia, however, is not everywhere uniform; the region, however, situated midway b
 
 ΠΕΡῚ AEPON YAATON ΤΌΠΩΝ
 
-πωρονΐ καὶ τὸ ἔμπονον Kal τὸ θυμοειδὲς οὐκ ἂν δύναιτο ἐν τοιαύτῃ φύσει ἐγγίνεσθαι οὔτε 3 ὁμο- φύλου οὔτε Σ ἀλλοφύλου, ἀλλὰ τὴν ἡδονὴν ἀνάγκη KpaTew...... διότι πολύμορφα γίνεται τὰ ἐν τοῖς θηρίοις.
+πωρονΐ καὶ τὸ ἔμπονον Kal τὸ θυμοειδὲς οὐκ ἂν δύναιτο ἐν τοιαύτῃ φύσει ἐγγίνεσθαι οὔτε 3 ὁμο- φύλου οὔτε Σ ἀλλοφύλου, ἀλλὰ τὴν ἡδονὴν ἀνάγκη
+KpaTew...... διότι πολύμορφα γίνεται τὰ ἐν τοῖς θηρίοις.
 
-XIII. Περὶ μὲν οὖν Αἰγυπτίων καὶ Λιβύων οὕτως ἔχειν μοι δοκεῖ. “περὶ δὲ τῶν ἐν δεξιῇ τοῦ ἡλίου τῶν ἀνατολέων τῶν θερινῶν 3 μέχρι Μαιώ- TLOOS λίμνης.---οὗτος γὰρ ὅρος τῆς ᾿ὐρώπης καὶ τῆς ᾿Ασίης---ὧδε ἔχει περὶ αὐτῶν" τὰ δὲ ἔθνεα ταῦτα ταύτῃ ἢ διάφορα αὐτὰ ἑωυτῶν μᾶλλόν ἐστι τῶν προδιηγημένων διὰ τὰς μεταβολὰς τῶν ὡρέων καὶ τῆς χώρης τὴν φύσιν. ἔχει δὲ καὶ κατὰ τὴν γῆν ὁμοίως ἅπερ καὶ κατὰ τοὺς ἄλλους ἀνθρώπους. ὅκου γὰρ αἱ ὧραι μεγίστας μετα- βολὰς ποιέονται καὶ πυκνοτάτας, ἐκεῖ καὶ ἡ χώρη ἀγριωτάτη καὶ ἀνωμαλωτάτη ἐστί, καὶ εὑρήσεις ὄρεα τε πλεῖστα καὶ δάσεα καὶ πεδία καὶ λειμῶνας ἐόντας. ὅκου δὲ αἱ ὧραι μὴ μέγα ἀλλάσσουσιν, ἐκείνοις ἡ χώρη ὁμαλωτάτη ἐστίν. οὕτω δὲ ἔχει καὶ περὶ τῶν ἀνθρώπων, εἴ τις βούλεται ἐνθυμεῖσθαι. εἰσὶ γὰρ φύσιες αἱ μὲν ὄρεσιν ἐοικυῖαι δενδρώδεσί τε καὶ ἐφύδροισιν, αἱ δὲ λεπτοῖσί τε καὶ ἀνύδροις, αἱ δὲ λειμακεστέροις τε καὶ ἑλώδεσι, ai δὲ πεδίῳ τε καὶ ψιλῇ καὶ ξηρῇ γῇ. αἱ γὰρ ὧραι αἱ μεταλλάσσουσαι τῆς μορφῆς τὴν φύσινδ εἰσὶ διάφοροι. ἢν δὲ
+XIII. Περὶ μὲν οὖν Αἰγυπτίων καὶ Λιβύων οὕτως ἔχειν μοι δοκεῖ. “περὶ δὲ τῶν ἐν δεξιῇ τοῦ ἡλίου τῶν ἀνατολέων τῶν θερινῶν 3 μέχρι Μαιώ-
+TLOOS λίμνης.---οὗτος γὰρ ὅρος τῆς ᾿ὐρώπης καὶ τῆς ᾿Ασίης---ὧδε ἔχει περὶ αὐτῶν" τὰ δὲ ἔθνεα ταῦτα ταύτῃ ἢ διάφορα αὐτὰ ἑωυτῶν μᾶλλόν ἐστι τῶν προδιηγημένων διὰ τὰς μεταβολὰς τῶν ὡρέων καὶ τῆς χώρης τὴν φύσιν. ἔχει δὲ καὶ κατὰ τὴν γῆν ὁμοίως ἅπερ καὶ κατὰ τοὺς ἄλλους ἀνθρώπους. ὅκου γὰρ αἱ ὧραι μεγίστας μετα- βολὰς ποιέονται καὶ πυκνοτάτας, ἐκεῖ καὶ ἡ χώρη ἀγριωτάτη καὶ ἀνωμαλωτάτη ἐστί, καὶ εὑρήσεις ὄρεα τε πλεῖστα καὶ δάσεα καὶ πεδία καὶ λειμῶνας ἐόντας. ὅκου δὲ αἱ ὧραι μὴ μέγα ἀλλάσσουσιν, ἐκείνοις ἡ χώρη ὁμαλωτάτη ἐστίν. οὕτω δὲ ἔχει καὶ περὶ τῶν ἀνθρώπων, εἴ τις βούλεται ἐνθυμεῖσθαι. εἰσὶ γὰρ φύσιες αἱ μὲν ὄρεσιν ἐοικυῖαι δενδρώδεσί τε καὶ ἐφύδροισιν, αἱ δὲ λεπτοῖσί τε καὶ ἀνύδροις, αἱ δὲ λειμακεστέροις τε καὶ ἑλώδεσι, ai δὲ πεδίῳ τε καὶ ψιλῇ καὶ ξηρῇ γῇ. αἱ γὰρ ὧραι αἱ μεταλλάσσουσαι τῆς μορφῆς τὴν φύσινδ εἰσὶ διάφοροι. ἢν δὲ
 
 1 ταλαίπωρον Littré: ἀταλαίπωρον MSS.
 
@@ -2961,7 +3186,9 @@ AIRS WATERS PLACES, xu.—xin.
 
 Courage, endurance, industry and high spirit could not arise in such conditions either among the natives or among immigrants,! but pleasure must be supreme . . .? wherefore in the beasts they are of many shapes,
 
-XIII. Such in my opinion is the condition of the Egyptians and Libyans. As to the dwellers on the right of the summer risings of the sun up to Lake Maeotis, which is the boundary between Europe and Asia, their condition is as follows. These nations are less homogeneous than those I have described, because of the changes of the seasons and the character of the region. The land is affected by them exactly as human beings in general are affected. For where the seasons experience the most violent and the most frequent changes,’ the land too is very wild and very uneven; you will find there many wooded mountains, plains and meadows. But where the seasons do not alter much, the land is very even. So it is too with the inhabitants, if you will examine the matter. Some physiques resemble wooded, well-watered mountains, others light, dry land, others marshy meadows, others a plain of bare, parched earth. For the seasons which modify a physical frame differ; if the
+XIII. Such in my opinion is the condition of the
+Egyptians and Libyans. As to the dwellers on the right of the summer risings of the sun up to Lake
+Maeotis, which is the boundary between Europe and Asia, their condition is as follows. These nations are less homogeneous than those I have described, because of the changes of the seasons and the character of the region. The land is affected by them exactly as human beings in general are affected. For where the seasons experience the most violent and the most frequent changes,’ the land too is very wild and very uneven; you will find there many wooded mountains, plains and meadows. But where the seasons do not alter much, the land is very even. So it is too with the inhabitants, if you will examine the matter. Some physiques resemble wooded, well-watered mountains, others light, dry land, others marshy meadows, others a plain of bare, parched earth. For the seasons which modify a physical frame differ; if the
 
 1 The writer is thinking of Asiatic natives and the Greek colonists on the coast of Asia Minor.
 
@@ -2987,7 +3214,8 @@ AIRS WATERS PLACES, χαι.--χιν.
 
 differences be great, the more too are the differences in the shapes.
 
-XIV. The races that differ but little from one another I will omit, and describe the condition only of those which differ greatly, whether it be through nature or through custom. I will begin with the Longheads.!. There is no other race at all with heads like theirs. Originally custom was chiefly responsible for the length of the head, but now custom is reinforced by nature. Those that have the longest heads they consider the noblest, and their custom is as follows. As soon as a child is born they remodel its head with their hands, while it is still soft and the body tender, and force it to increase in length by applying bandages and suitable appliances, which spoil the roundness of the head and increase its length. Custom originally so acted that through force such a nature came into being; but as time went on the process became natural, so that custom no longer exercised compulsion. For the seed comes from all parts of the body, healthy seed from healthy parts, diseased seed from diseased parts. If, therefore, bald parents have for the most part bald children, grey-eyed parents grey-eyed children, squinting parents squinting children, and so on with other physical peculiarities, what prevents a long-headed parent having a longheaded child?2 At the present time long-headedness is less common than it was, for owing to intercourse with other men the custom is less prevalent.
+XIV. The races that differ but little from one another I will omit, and describe the condition only of those which differ greatly, whether it be through nature or through custom. I will begin with the
+Longheads.!. There is no other race at all with heads like theirs. Originally custom was chiefly responsible for the length of the head, but now custom is reinforced by nature. Those that have the longest heads they consider the noblest, and their custom is as follows. As soon as a child is born they remodel its head with their hands, while it is still soft and the body tender, and force it to increase in length by applying bandages and suitable appliances, which spoil the roundness of the head and increase its length. Custom originally so acted that through force such a nature came into being; but as time went on the process became natural, so that custom no longer exercised compulsion. For the seed comes from all parts of the body, healthy seed from healthy parts, diseased seed from diseased parts. If, therefore, bald parents have for the most part bald children, grey-eyed parents grey-eyed children, squinting parents squinting children, and so on with other physical peculiarities, what prevents a long-headed parent having a longheaded child?2 At the present time long-headedness is less common than it was, for owing to intercourse with other men the custom is less prevalent.
 
 1 Practically nothing more is told us about this race by our other authorities, Pliny, Harpocration and Suidas. But see Littré 1V., xi. and xii.
 
@@ -3030,7 +3258,8 @@ Before Badice: Coray inserts τῇ, probably rightly. of added by Coray.
 
 ΠΕΡῚ AEPQN YAATON ΤΌΠΩΝ
 
-TOUTO TO πνεῦμα. ὁ δὲ βορέης οὐ σφόδρα ἀφ- LKVELTaL’ ὁκόταν δὲ πνέῃ, ἀσθενὴς καὶ βληχρός.
+TOUTO TO πνεῦμα. ὁ δὲ βορέης οὐ σφόδρα ἀφ-
+LKVELTaL’ ὁκόταν δὲ πνέῃ, ἀσθενὴς καὶ βληχρός.
 XVI. Kai περὶ μὲν τῆς φύσιος τῆς διαφορῆς καὶ τῆς μορφῆς τῶν ἐν τῇ Actin καὶ τῇ Εὐρώπῃ οὕτως ἔχει. περὶ δὲ τῆς ἀϑυμίης τῶν ἀνθρώπων καὶ τῆς ἀνανδρείης, ὅ ὅτι ἀπολεμώτεροί, εἰσι τῶν ᾿ Εὐρωπαίων οἱ ᾿Ασιηνοὶ καὶ ἡμερώτεροι τὰ ἤθεα αἱ ὧραι αἴτιαι μάλιστα, οὐ μεγάλας τὰς μεταβολὰς ποιεύμεναι οὔτε ἐπὶ τὸ θερμὸν οὔτε ἐπὶ τὸ ψυχρόν, ἀλλὰ παραπλησίως." οὐ γὰρ γίνονται ἐκπλήξιες τῆς γνώμης οὔτε μετάστασις ἰσχυρὴ τοῦ σώματος, ἀφ᾽ ὅτων εἰκὸς τὴν ὀργὴν ἀγριοῦσθαί τε καὶ τοῦ ἀγνώμονος καὶ θυμοειδέος “μετέχειν μᾶλλον ἢ ἐν τῷ αὐτῷ αἰεὶ ἐόντα. αἱ γὰρ μεταβολαί εἰσι τῶν πάντων αἱ ἐπεγείρουσαι τὴν γνώμην τῶν ἀνθ- ρώπων καὶ οὐκ ἐῶσαι ἀτρεμίζξειν. διὰ ταύτας ἐμοὶ δοκεῖ τὰς προφάσιας ἄναλκες εἶναι τὸ γένος τὸ ᾿Ασιηνὸν καὶ προσέτι διὰ τοὺς νόμους. τῆς γὰρ ᾿Δσίης τὰ πολλὰ βασιλεύεται. ὅκου δὲ μὴ αὐτοὶ ἑωυτῶν εἰσι καρτεροὶ οἱ ἄνθρωποι μηδὲ αὐτόνομοι, ἀλλὰ δεσπόξζονται, οὐ περὶ τούτου αὐτοῖσιν ὁ λόγος ἐστίν, ὅκως τὰ πολέμια ἀσκή- σωσιν, ἀλλ᾽ ὅκως μὴ δόξωσι μάχιμοι εἶναι. Ol γὰρ κίνδυνοι οὐχ ὁμοῖοί εἰσι. τοὺς μὲν γὰρ στρα- τεύεσθαι εἰκὸς καὶ ταλαιπωρεῖν καὶ ἀποθνήσκειν ἐξ ἀνάγκης ὑπὲρ τῶν δεσποτέων ἀπό τε παιδίων καὶ γυναικὸς ἐόντας καὶ τῶν λοιπῶν φίλων. καὶ ὁκόσα μὲν ἂν “χρηστὰ καὶ ἀνδρεῖα ἐ ἐργάσωνται, οἱ δεσπόται ἀπ᾽ αὐτῶν αὔξονταί τε καὶ ἐκφύονται, τοὺς δὲ κινδύνους καὶ θανάτους αὐτοὶ καρποῦνται.
 ETL δὲ πρὸς τούτοισι τῶν τοιούτων ἀνθρώπων
 
@@ -3076,7 +3305,8 @@ You will find that Asiatics also differ from one another, some being superior, o
 XVII. Such is the condition of the inhabitants of Asia. And in Europe is a Scythian race, dwelling round Lake Maeotis, which differs from the other races. Their name is Sauromatae. Their women, so long as they are virgins, ride, shoot, throw the javelin while mounted, and fight with their enemies.
 They do not lay aside their virginity until they have killed three of their enemies, and they do not marry before they have performed the traditional sacred rites. A woman who takes to herself a husband no longer rides, unless she is compelled to do so by a general expedition. They have no right breast ; for while they are yet babies their mothers make
 
-1 Or, reading ἡμεροῦσθαι τὴν ὀργὴν ὑπό τε ἀπολεμίων K.T-A., ‘the temper of men like these must be gentle, because they are unwarlike and inactive.”
+1 Or, reading ἡμεροῦσθαι τὴν ὀργὴν ὑπό τε ἀπολεμίων K.T-A.,
+‘the temper of men like these must be gentle, because they are unwarlike and inactive.”
 
 P14
 
@@ -3104,7 +3334,9 @@ AIRS WATERS PLACES, xvu.—xvim.
 
 red-hot a bronze instrument constructed for this very purpose and apply it to the right breast and cauterise it, so that its growth is arrested, and all its strength and bulk are diverted to the right shoulder and right arm.
 
-XVIII. As to the physique of the other Scythians, in that they are like one another and not at all like others, the same remark applies to them as to the Egyptians, only the latter are distressed by the heat, the former by the cold.!_ What is called the Scythian desert is level grassland, without trees,? and fairl well-watered. For there are large rivers which drain the water from the plains. There too live the Seythians who are called Nomads because they have no houses but live in wagons. The smallest have four wheels, others six wheels. They are covered over with felt and are constructed, like houses, sometimes in two compartments and sometimes in three, which are proof against rain, snow and wind.
+XVIII. As to the physique of the other Scythians, in that they are like one another and not at all like others, the same remark applies to them as to the
+Egyptians, only the latter are distressed by the heat, the former by the cold.!_ What is called the Scythian desert is level grassland, without trees,? and fairl well-watered. For there are large rivers which drain the water from the plains. There too live the
+Seythians who are called Nomads because they have no houses but live in wagons. The smallest have four wheels, others six wheels. They are covered over with felt and are constructed, like houses, sometimes in two compartments and sometimes in three, which are proof against rain, snow and wind.
 The wagons are drawn by two or by three yoke of hornless oxen. They have no horns because of the cold. Now in these wagons live the women, while the men ride alone on horseback, followed by the sheep they have, their cattle and their horses. They remain in the same place just as long as there is sufficient fodder for their animals; when it gives out they migrate. They themselves eat boiled
 
 1 Both people are of peculiar physique, and the cause of the peculiarity is in the one case extreme heat, and in the other extreme cold.
@@ -3115,7 +3347,8 @@ The wagons are drawn by two or by three yoke of hornless oxen. They have no horn
 
 ΠΕΡῚ ΑΕΡΩΝ YAATON ΤΟΠΩΝ
 
-/ ΄ “ \ « / , TTLVOVOL γάλα ὙΠ ΤΟ: καὶ ὑππακὴν τρωγοῦσιε"
+/ ΄ “ \ « / ,
+TTLVOVOL γάλα ὙΠ ΤΟ: καὶ ὑππακὴν τρωγοῦσιε"
 
 27 τοῦτο ὃ ἐστὶ τυρὸς ἵππων.
 
@@ -3184,7 +3417,8 @@ IIEPI AEPON YAATON ΤΌΠΩΝ
 
 TOU ὑγροῦ, καὶ ἐντονώτερα μάλλον γίνεται καὶ τροφιμώτερα καὶ ἠρθρωμένα τὰ σώματα μᾶλλον. ῥοϊκὰ δὲ γίνεται, καὶ πλατέα, πρῶτον μὲν ὅτι οὐ σπαργανοῦνται ὥσπερ ἐν Αἰγύπτῳ οὐδὲ νομίζουσι! διὰ τὴν ἱππασίην, ὅκως ἂν εὔεδροι ἔωσιν" ἔπειτα δὲ διὰ τὴν ἕδρην' τά τε γὰρ ἄρσενα, ἕως ἂν οὐχ οἷά τε ἐφ᾽ ἵππου ὀχεῖσθαι, τὸ πολὺ τοῦ χρόνου κάθηνται ἐν τῇ ἁμάξῃ καὶ βραχὺ τῇ βαδίσει χρέονται διὰ τὰς μεταναστάσιας καὶ ,περιελάσιας" τὰ δὲ θήλεα θαυμαστὸν οἷον ῥοϊκά ἑστι τε καὶ βραδέα 3 τὰ εἴδεα. πυρρὸν δὲ τὸ γένος ἐστὶ τὸ Σκυθικὸν διὰ τὸ ψῦχος, οὐκ ἐπιγινομένου ὀξέος τοῦ ἡλίου. ὑπὸ δὲ τοῦ ψύχεος ἡ λευκότης ἐπι- καίεται καὶ γίνεται πυρρή.
 
-XXI. Πολύγονον δὲ οὐχ οἷόν τε εἶναι φύσιν τοιαύτην. οὔτε γὰρ τῷ ἀνδρὶ ἡ ἐπιθυμίη τῆς μείξιος γίνεται πολλὴ διὰ τὴν ὑγρότητα τῆς φύσιος καὶ τῆς κοιλίης τὴν μαλθακότητά τε καὶ τὴν ψυχρότητα, ἀφ᾽ ὅτων ἥκιστα εἰκὸς ἄνδρα οἷόν τε λαγνεύειν" καὶ ἔτι ὑπὸ τῶν ἵππων αἰεὶ κοπτόμενοι ἀσθενέες γίνονται ἐς τὴν μείξιν. τοῖσι μὲν ἀνδράσιν αὗται αἱ προφάσιες γίνονται, τῇσι δὲ γυναιξὶν ἡ ἥ τε πιότης τῆς σαρκὸς καὶ ὑγρότης" οὐ γὰρ δύνανται ἔ ἔτι συναρπάξειν αἱ μῆτραι τὸν γόνον" οὔτε γὰρ ἐπιμήνιος κάθαρσις αὐτῇσι γί- νεται ὡς χρεών ἐστιν, ἀλλ᾽ ὀλίγον καὶ διὰ χρόνου, τό τε στόμα τῶν μητρέων ὑπὸ πιμελῆς συγκλεί- ETAL καὶ οὐχ ὑποδέχεται τὸν γόνον" αὐταί τε ἀταλαίπωροι καὶ πίεραι καὶ αἱ κοιλίαι ψυχραὶ
+XXI. Πολύγονον δὲ οὐχ οἷόν τε εἶναι φύσιν τοιαύτην. οὔτε γὰρ τῷ ἀνδρὶ ἡ ἐπιθυμίη τῆς μείξιος γίνεται πολλὴ διὰ τὴν ὑγρότητα τῆς φύσιος καὶ τῆς κοιλίης τὴν μαλθακότητά τε καὶ τὴν ψυχρότητα, ἀφ᾽ ὅτων ἥκιστα εἰκὸς ἄνδρα οἷόν τε λαγνεύειν" καὶ ἔτι ὑπὸ τῶν ἵππων αἰεὶ κοπτόμενοι ἀσθενέες γίνονται ἐς τὴν μείξιν. τοῖσι μὲν ἀνδράσιν αὗται αἱ προφάσιες γίνονται, τῇσι δὲ γυναιξὶν ἡ ἥ τε πιότης τῆς σαρκὸς καὶ ὑγρότης" οὐ γὰρ δύνανται ἔ ἔτι συναρπάξειν αἱ μῆτραι τὸν γόνον" οὔτε γὰρ ἐπιμήνιος κάθαρσις αὐτῇσι γί- νεται ὡς χρεών ἐστιν, ἀλλ᾽ ὀλίγον καὶ διὰ χρόνου, τό τε στόμα τῶν μητρέων ὑπὸ πιμελῆς συγκλεί-
+ETAL καὶ οὐχ ὑποδέχεται τὸν γόνον" αὐταί τε ἀταλαίπωροι καὶ πίεραι καὶ αἱ κοιλίαι ψυχραὶ
 
 1 Ts there a gap in the text after νομίζουσι ὃ οὐδὲ νομίζουσι
 
@@ -3195,7 +3429,8 @@ adds nothing to οὐ σπαργανοῦνται, and requires an infinitive or
 AIRS WATERS PLACES, xx.--xx1.
 
 dries up from their joints. and their bodies become more braced, more nourished and better articulated.
-Their bodies grow relaxed and squat, firstly because, unlike the Egyptians, they do not use swaddling clothes, of which they have not the habit,! for the sake of their riding, that they may sit a horse well; secondly, through their sedentary lives. For the boys, until they can ride, sit the greater part of the time in the wagon, and because of the migrations and wanderings ‘rarely walk on foot; while the girls are wonder fully flabby and torpid in physique. The Scythians are a ruddy race because of the cold, not through any fierceness in the sun’s heat. It is the cold that burns their white skin and turns it ruddy.
+Their bodies grow relaxed and squat, firstly because, unlike the Egyptians, they do not use swaddling clothes, of which they have not the habit,! for the sake of their riding, that they may sit a horse well; secondly, through their sedentary lives. For the boys, until they can ride, sit the greater part of the time in the wagon, and because of the migrations and wanderings ‘rarely walk on foot; while the girls are wonder fully flabby and torpid in physique. The
+Scythians are a ruddy race because of the cold, not through any fierceness in the sun’s heat. It is the cold that burns their white skin and turns it ruddy.
 XXI. A constitution of this kind prevents fertility.
 The men have no great desire for intercourse because of the moistness of their constitution and the softness and chill of their abdomen, which are the greatest checks on venery. Moreover, the constant jolting on their horses unfits them for intercourse. Such are the causes of barrenness in the men; in the women they are the fatness and moistness of their flesh, which are such that the womb cannot absorb the seed. For neither is their monthly purging as it should be, but scanty and late, while the mouth of the womb is closed by fat and does not admit the seed. They are personally fat and lazy, and their
 
@@ -3226,7 +3461,8 @@ AIRS WATERS PLACES, xx1.—xx.
 
 abdomen is cold and soft. These are the causes which make the Scythian race unfertile. A clear proof is afforded by their slave-girls. These, because of their activity and leanness of body, no sooner go to a man than they are with child.
 
-XXII. Moreover, the great majority among the Scythians become impotent, do women’s work, live like women and converse accordingly. Such men they call Anaries. Now the natives put the blame onto Heaven,and respect and worship these creatures, each fearing for himself. I too think that these diseases are divine, and so are all others, no one being more divine or more human than any other ; all are alike, and all divine. Each of them has a nature of its own, and none arises without its natural cause. How, in my opinion, this disease arises I will explain. The habit of riding causes swellings at the joints,! because they are always astride their horses ; in severe cases follow lameness and sores on the hips. They cure themselves in the following way.
+XXII. Moreover, the great majority among the
+Scythians become impotent, do women’s work, live like women and converse accordingly. Such men they call Anaries. Now the natives put the blame onto Heaven,and respect and worship these creatures, each fearing for himself. I too think that these diseases are divine, and so are all others, no one being more divine or more human than any other ; all are alike, and all divine. Each of them has a nature of its own, and none arises without its natural cause. How, in my opinion, this disease arises I will explain. The habit of riding causes swellings at the joints,! because they are always astride their horses ; in severe cases follow lameness and sores on the hips. They cure themselves in the following way.
 At the beginning of the disease they cut the vein behind each ear. When the blood has ceased to flow faintness comes over them and they sleep.
 Afterwards they get up, some cured and some not.
 Now, in my opinion, by this treatment the seed is destroyed. For by the side of the ear are veins, to
@@ -3255,7 +3491,8 @@ Now, in my opinion, by this treatment the seed is destroyed. For by the side of 
 
 AIRS WATERS PLACES, χχηι.
 
-cut which causes impotence, and I believe that these are the veins which they cut. After this treatment, when the Scythians approach a woman but cannot have intercourse, at first they take no notice and think no more about it. But when two, three or even more attempts are attended with no better success, thinking that they have sinned against Heaven they attribute thereto the cause, and put on women’s clothes, holding that they have lost their manhood. So they play the woman, and with the women do the same work as women do.
+cut which causes impotence, and I believe that these are the veins which they cut. After this treatment, when the Scythians approach a woman but cannot have intercourse, at first they take no notice and think no more about it. But when two, three or even more attempts are attended with no better success, thinking that they have sinned against
+Heaven they attribute thereto the cause, and put on women’s clothes, holding that they have lost their manhood. So they play the woman, and with the women do the same work as women do.
 
 This affliction affects the rich Scythians because of their riding, not the lower classes but the upper, who possess the most strength; the poor, who do not ride, suffer less. But, if we suppose this disease to be more divine than any other, it ought to have attacked, not the highest and richest classes only of the Scythians, but all classes equally—or rather the poor especially, if indeed the gods are pleased to receive from men respect and worship, and repay these with favours. For naturally the rich, having great wealth, make many sacrifices to the gods, and offer many votive offerings, and honour them, all of which things the poor, owing to their poverty, are less able to do; besides, they blame the gods for not giving them wealth, so that the penalties for such sins are likely to be paid by the poor rather than by the rich. But the truth is, as I said above, these affections are neither more nor less divine than any others, and all and each are natural. Such a disease arises
 
@@ -3286,13 +3523,15 @@ there the majority are attacked by swellings at the joints, sciatica and gout, a
 These complaints come upon the Scythians, and they are the most impotent of men, for the reasons I have given, and also because they always wear trousers and spend most of their time on their horses, so that they do not handle the parts, but owing to ΠΤ fatigue forget about sexual passion, “losing their virility before any impulse is felt.
 
 XXIII. Such is the condition of the Scythians.
-The other people of Europe differ from one another both in stature and in shape, because of the changes of the seasons, which are violent and frequent, while there are severe heat waves, severe winters, copious rains and then long droughts, and winds, causing many changes of various kinds. Wherefore 1015 natural to realize that generation too varies in the coagulation of the seed, 1 and is not the same for the same seed in summer as in winter nor in rain asin drought. It is for this reason, I think, that the physique of Europeans varies more than that of Asiatics, and that their stature differs very widely in each city. For there arise more corruptions in the coagulation of the seed when the changes of the sea-
+The other people of Europe differ from one another both in stature and in shape, because of the changes of the seasons, which are violent and frequent, while there are severe heat waves, severe winters, copious rains and then long droughts, and winds, causing many changes of various kinds. Wherefore 1015 natural to realize that generation too varies in the coagulation of the seed, 1 and is not the same for the same seed in summer as in winter nor in rain asin drought. It is for this reason, I think, that the physique of Europeans varies more than that of
+Asiatics, and that their stature differs very widely in each city. For there arise more corruptions in the coagulation of the seed when the changes of the sea-
 
 1 7. ¢. ‘‘in the formation of the foetus.”
 
 2 Coray, withat least one MS., would read ἀνδρωθῆναι, that is, ‘‘ attempt no sexual act before they recover their virility.”
 
-3 αἰσθάνεσθαι Kiithlewein would delete, as interpolated from Chapter X: συνίστασθαι Wilamowitz.
+3 αἰσθάνεσθαι Kiithlewein would delete, as interpolated from
+Chapter X: συνίστασθαι Wilamowitz.
 
 4 ἄλλοτε added (with καὶ preceding) by Coray.
 
@@ -3316,7 +3555,9 @@ AIRS WATERS PLACES, xxut—xxiv.
 
 sons are frequent than when they are similar or alike.
 The same reasoning applies also to character. In such a climate arise wildness, unsociability and spirit.
-For the frequent shocks to the mind impart wildness, destroying tameness and gentleness. For this reason, I think, Europeans are also more courageous than Asiatics.‘” For uniformity engenders slackness, while variation fosters endurance in both body and soul; rest and slackness are food for cowardice, endurance and exertion for bravery. Wherefore Europeans are more warlike, and also because of their institutions, not being under kings as are Asiatics. For, as I said above, where there are kings, there must be the greatest cowards. For men’s souls are enslaved, and refuse to run risks readily and recklessly to increase the power of somebody else. But independent people, taking risks on their own behalf and not on behalf of others, are willing and eager to go into danger, for they themselves enjoy the prize of victory. So institutions contribute a great deal to the formation of courageousness.
+For the frequent shocks to the mind impart wildness, destroying tameness and gentleness. For this reason, I think, Europeans are also more courageous than Asiatics.‘” For uniformity engenders slackness, while variation fosters endurance in both body and soul; rest and slackness are food for cowardice, endurance and exertion for bravery. Wherefore
+Europeans are more warlike, and also because of their institutions, not being under kings as are
+Asiatics. For, as I said above, where there are kings, there must be the greatest cowards. For men’s souls are enslaved, and refuse to run risks readily and recklessly to increase the power of somebody else. But independent people, taking risks on their own behalf and not on behalf of others, are willing and eager to go into danger, for they themselves enjoy the prize of victory. So institutions contribute a great deal to the formation of courageousness.
 
 XXIV. Such, in outline and in general, is the character of Europe and of Asia. In Europe too there are tribes differing one from another in stature, in shape and in courage. The differences are due to the same causes as I mentioned above, which I will now describe more clearly. Inhabitants of a region which is mountainous, rugged, high, and watered,
 
@@ -3379,7 +3620,8 @@ INTRODUCTION
 
 Tuesk two books manifestly form one work, and that the most remarkable product of Greek science.
 
-Pretensions to literary form it has none, yet no Greek writer, with the possible exception of Thucydides, has used language with better effect. Often ungrammatical, sometimes a series of disconnected words, the narrative is always to the point, and always conveys the impression that the writer’s sole object is to express observed facts in the fittest and shortest way.
+Pretensions to literary form it has none, yet no
+Greek writer, with the possible exception of Thucydides, has used language with better effect. Often ungrammatical, sometimes a series of disconnected words, the narrative is always to the point, and always conveys the impression that the writer’s sole object is to express observed facts in the fittest and shortest way.
 
 The composition shows violent dislocations. There come first two “ constitutions,’ ! then two short paragraphs on the duty of the physician and on certain symptoms respectively, then another constitution, then a few paragraphs on fevers, then fourteen clinical histories. The third book begins with twelve more histories, which are followed by a fourth constitution, at the end of which is another disconnected paragraph, and the book closes with sixteen histories.
 
@@ -3407,16 +3649,19 @@ INTRODUCTION
 
 and each medical reader will enjoy the task of diagnosing them for himself. Several cases are difficult, but the section on Hippocratic diseases in the General Introduction should enable even a layman to identify many. Perhaps the most fascinating problem is whether the constitution in Book III refers to the plague year of Thucydides If.
 
-Another interesting point is the cleniéle of the writer and the scenes of his practice.1 The latter have already been referred to; the names of the patients, and their position in life, are worth a moment's consideration.2 None of the clinical histories has a date, but most give the name and address of the sick person, Occasionally the name is given without the address, or the address is given without the name. In a few instances at the end of Book III the town is named but neither the patient nor his address is specified. In two cases (I, case 12, and III, case 4, of second series) name, address and locality are all omitted. The patients are sometimes householders, sometimes members of their families, sometimes slaves. Several seem to have been lodgers.*
+Another interesting point is the cleniéle of the writer and the scenes of his practice.1 The latter have already been referred to; the names of the patients, and their position in life, are worth a moment's consideration.2 None of the clinical histories has a date, but most give the name and address of the sick person, Occasionally the name is given without the address, or the address is given without the name. In a few instances at the end of Book III the town is named but neither the patient nor his address is specified. In two cases
+(I, case 12, and III, case 4, of second series) name, address and locality are all omitted. The patients are sometimes householders, sometimes members of their families, sometimes slaves. Several seem to have been lodgers.*
 
 The variety in the descriptions of patients seems to show that the writer attached no importance to them, but simply wrote in his note-book enough to
 
-1 Tt is worth noticing that Greek physicians, like the Sophists, often passed from city to city, staying a longer or shorter period according to the demand for their services.
+1 Tt is worth noticing that Greek physicians, like the
+Sophists, often passed from city to city, staying a longer or shorter period according to the demand for their services.
 It was for such mepianeeral that dirs Waters Places was written, to enable them to know what diseases were likely to occur in a city they had never visited before.
 
 2 See Littré, VIII. vii-xxix, where Meineke is considered.
 
-3 See on these points Littré, X. pp. xxix—xxxii, where Rossignol’s views are given and criticised. There seem to have been large boarding-houses in some places.
+3 See on these points Littré, X. pp. xxix—xxxii, where
+Rossignol’s views are given and criticised. There seem to have been large boarding-houses in some places.
 
 143
 
@@ -3428,15 +3673,18 @@ If the clinical histories are rough notes of this character it becomes plain why
 
 But the most striking feature of this work is its devotion to truth. The constitutions are strictly limited to descriptions of the weather which preceded or accompanied certain epidemics ; the clinical histories are confined to the march of diseases to a favourable or a fatal issue. Nothing irrelevant is mentioned ; everything relevant is included.
 
-Of the forty-two cases, twenty-five end in death, very nearly 60 per cent. The writer's aim is not to show how to cure—treatment is very rarely mentioned —hbut to discover the sequences of symptoms, to set down the successes and failures of Nature in her efforts to expel the disease. The physician is acting, not qua physician but qua scientist; he has laid aside the part of healer to be for a time a spectator looking down on the arena, exercising that θεωρία which a Greek held to be the highest human activity.
+Of the forty-two cases, twenty-five end in death, very nearly 60 per cent. The writer's aim is not to show how to cure—treatment is very rarely mentioned —hbut to discover the sequences of symptoms, to set down the successes and failures of Nature in her efforts to expel the disease. The physician is acting, not qua physician but qua scientist; he has laid aside the part of healer to be for a time a spectator looking down on the arena, exercising that θεωρία which a
+Greek held to be the highest human activity.
 
-MSS. anv Epitions The chief MSS. for Epidemics I. are A and V, and for Epidemics III., V and D, supplemented for
+MSS. anv Epitions
+The chief MSS. for Epidemics I. are A and V, and for Epidemics III., V and D, supplemented for
 
 144
 
 INTRODUCTION
 
-both books by the ihteresting commentaries οἵ Galen.
+both books by the ihteresting commentaries οἵ
+Galen.
 
 Editions were common in the sixteenth, seventeenth, and eighteenth centuries,! but none are of outstanding merit. There is an English translation of no merit by Samuel Farr (London, 1780), and the books are included in Adams’ first volume,
 
@@ -3458,7 +3706,8 @@ to be used indifferently with acc., gen., or dat. There are probably differences
 
 ΕΠΙΔΗΜΙΩΝ A
 
-/ , KATACTACLS TT P@T?)
+/ ,
+KATACTACLS TT P@T?)
 
 I. Ἔν Θάσῳ φθινοπώρου περὶ ἰσημερίην καὶ ὑπὸ πληϊάδα ὕδατα πολλά, συνεχέα μαλθακῶς, ἐν νοτίοις. χειμὼν νότιος, σμικρὰ βόρεια, αὐχμοί: τὸ σύνολον ἔς γε χειμῶνα οἷον ἔαρ γίνεται. ἔαρ δὲ νότιον Ψψυχεινόν, σμικρὰ ὕσματα. θέρος ὡς ἐπὶ τὸ πολὺ ἐπινέφελον. ἀνυδρίαι. ἐτησίαι ὀλίγα, σμικρά, διεσπασμένως ἔπνευσαν.
 
@@ -3468,7 +3717,8 @@ I. Ἔν Θάσῳ φθινοπώρου περὶ ἰσημερίην καὶ �
 
 transposed and placed after αὐχμῶν. ‘‘ The whole year was southerly, after a period which was the opposite.”
 
-1 ὑπὸ in expressions denoting time seems in Hippocrates to mean ‘‘about” or ‘‘during.” The period is roughly from September 21 to November 8,
+1 ὑπὸ in expressions denoting time seems in Hippocrates to mean ‘‘about” or ‘‘during.” The period is roughly from
+September 21 to November 8,
 
 146
 
@@ -3500,7 +3750,8 @@ Many had swellings beside one ear, or both ears, in most cases unattended with f
 
 II. Πρωὶ δὲ τοῦ θέρεος ἀρξάμενοι διὰ θέρεος καὶ κατὰ χειμῶνα πολλοὶ τῶν ἤδη πολὺν χρόνον ὑποφερομένων φθινώδεες κατεκλίνησαν, ἐπεὶ καὶ τοῖς ἐνδοιαστῶς ἔχουσι πολλοῖσιν ἐβεβαίωσε τότε. ἔστι δ᾽ οἷσιν ἤρξατο πρῶτον τότε, οἷσιν ἔρρεπεν ἡ φύσις ἐπὶ τὸ φθινῶδες. ἀπέθανον δὲ πολλοὶ καὶ πλεῖστοι τούτων, καὶ τῶν κατα- κλινέντων οὐκ οἶδα εἴ TLS OVO εἰ μέτριον χρόνον περιεγένετο. ἀπέθνῃσκον. δὲ ὀξυτέρως ἢ ὡς εἴθισται διάγειν τὰ τοιαῦτα: ὡς τά γε ἄλλα καὶ μακρότερα καὶ ἐν πυρετοῖσιν ἐόντα εὐφόρως ἤνεγκαν καὶ οὐκ ἀπέθνῃσκον, περὶ ὧν γεγράψεται. μοῦνον γὰρ καὶ μέγιστον τῶν γενομένων νοση- μάτων τοὺς πολλοὺς τὸ φθινῶδες ἔκτεινεν.
 
-Ην δὲ τοῖς πλείστοισιν αὐτῶν τὰ παθήματα τοιάδε" φρικώδεες πυρετοί, συνεχέες, ὀξέες, τὸ μὲν ὅλον οὐ διαλείποντες" ὁ δὲ τρόπος ἡμιτρι- Talos: μίαν κουφότεροι, τῇ ἑτέρῃ παροξυνόμενοι, καὶ τὸ ὅλον ἐπὶ τὸ ὀξύτερον ἐπιδιδόντες. ἱδρῶτες
+Ην δὲ τοῖς πλείστοισιν αὐτῶν τὰ παθήματα τοιάδε" φρικώδεες πυρετοί, συνεχέες, ὀξέες, τὸ μὲν ὅλον οὐ διαλείποντες" ὁ δὲ τρόπος ἡμιτρι-
+Talos: μίαν κουφότεροι, τῇ ἑτέρῃ παροξυνόμενοι, καὶ τὸ ὅλον ἐπὶ τὸ ὀξύτερον ἐπιδιδόντες. ἱδρῶτες
 
 1 That is, with no symptoms indicative of a crisis. 2 That is, nobody was ill enough to make a visit to the physician’s surgery (intpeiov) necessary.
 
@@ -3527,9 +3778,15 @@ EIMAHMION A
 
 hats τον ΄.- αἰεί, ov δι’ ὅλου: ψύξις ἀκρέων πολλὴ καὶ μόγις
 /
-ἀναθερμαινόμενα. κοιλίαι ταραχώδεες χολώδεσιν, , [4 2 “ \ ὀλίγοις, ἀκρήτοισι, λεπτοῖσι, δακνώδεσι' πυκνὰ ΄ 3 \ , ἀνίσταντο. οὖρα ἢ λεπτὰ καὶ ἄχρω καὶ ἄπεπτα AY , x N 4 καὶ ὀλίγα ἢ πάχος ἔχοντα καὶ σμικρὴν ὑπόστασιν, r / ’ “ οὐ καλῶς καθιστάμενα, ἀλλ᾽ ὠμῇ τινι καὶ ἀκαίρῳ ὑποστάσει. ἔβησσον δὲ σμικρά, πυκνά, πέπονα, 5: ΄ 5. ὅν. - \ , κατ᾽ ὀλίγα μόγις ἀνάγοντες. οἷσι δὲ τὰ βιαιότατα / 3 ᾽ 5 > / ΑΝ vv > \ συμπίπτοι, OVO ἐς ὀλίγον πεπασμὸν ἤει, ἀλλὰ \ ΄ ΄ διετέλεον ὠμὰ πτύοντες. φάρυγγες δὲ τοῖσι / / 5 5 fal XN \ / πλείστοισι τούτων ἐξ ἀρχῆς καὶ διὰ τέλεος 5 / 3 με \ tee ς ΄ ἐπώδυνοι" εἶχον ἔρευθος μετὰ φλεγμονῆς" ῥεύ- / " ματα σμικρά, λεπτά, δριμέα: ταχὺ τηκόμενοι rf / / καὶ κακούμενοι, ἀπόσιτοι πάντων γευμάτων διὰ \ ΄ τέλεος, ἄδιψοι: καὶ παράληροι πολλοὶ περὶ θάνα- \ ,ὔ nr Tov. περὶ μὲν τὰ φθινώδεα ταῦτα. \ \ 7] III. Κατὰ δὲ θέρος ἤδη καὶ φθινόπωρον πυρετοὶ 7 ’ὔ \ πολλοὶ συνεχέες οὐ βιαίως, μακρὰ δὲ νοσέουσιν ΘΝ \ Ne pe I / Saas < οὐδὲ περὶ TA ἄλλα δυσφόρως διάγουσιν ἐγένοντο i Ν a ie ΄ κοιλίαι τε yap! τοῖσι πλείστοισι πάνυ εὐφόρως \ 2Q\ YA ΄ , = ΄ καὶ οὐδὲν ἄξιον λόγου προσέβλαπτον. οὗὖρά τε nr / XN τοῖσι πλείστοισιν εὔχρω μὲν καὶ καθαρά, λεπτὰ wv / x ΄ [ἢ δὲ καὶ μετὰ χρόνον περὶ κρίσιν πεπαινόμενα. , ᾽ ΄, ΣῸΝ \ , ͵ βηχώδεες οὐ λίην. οὐδὲ τὰ βησσόμενα δυσκόλως" PND] 5 4 5 \ \ ’ ΄ 5 / οὐδ᾽ ἀπόσιτοι, ἀλλὰ καὶ διδόναι πάνυ ἐνεδέχετο. \ \ ee e ih 9 > \ / ΄ τὸ μὲν ὅλον ὑπενόσεον," οὐ τὸν φθινώδεα τρόπον 1 γὰρ most MSS.: ταραχώδεες V.
+ἀναθερμαινόμενα. κοιλίαι ταραχώδεες χολώδεσιν, , [4 2 “ \ ὀλίγοις, ἀκρήτοισι, λεπτοῖσι, δακνώδεσι' πυκνὰ ΄ 3 \ , ἀνίσταντο. οὖρα ἢ λεπτὰ καὶ ἄχρω καὶ ἄπεπτα
+AY , x N 4 καὶ ὀλίγα ἢ πάχος ἔχοντα καὶ σμικρὴν ὑπόστασιν, r / ’ “ οὐ καλῶς καθιστάμενα, ἀλλ᾽ ὠμῇ τινι καὶ ἀκαίρῳ ὑποστάσει. ἔβησσον δὲ σμικρά, πυκνά, πέπονα, 5: ΄ 5. ὅν. - \ , κατ᾽ ὀλίγα μόγις ἀνάγοντες. οἷσι δὲ τὰ βιαιότατα / 3 ᾽ 5 > / ΑΝ vv > \ συμπίπτοι, OVO ἐς ὀλίγον πεπασμὸν ἤει, ἀλλὰ \ ΄ ΄ διετέλεον ὠμὰ πτύοντες. φάρυγγες δὲ τοῖσι / / 5 5 fal XN \ / πλείστοισι τούτων ἐξ ἀρχῆς καὶ διὰ τέλεος 5 / 3 με \ tee ς ΄ ἐπώδυνοι" εἶχον ἔρευθος μετὰ φλεγμονῆς" ῥεύ- / " ματα σμικρά, λεπτά, δριμέα: ταχὺ τηκόμενοι rf / / καὶ κακούμενοι, ἀπόσιτοι πάντων γευμάτων διὰ \ ΄ τέλεος, ἄδιψοι: καὶ παράληροι πολλοὶ περὶ θάνα- \ ,ὔ nr
+Tov. περὶ μὲν τὰ φθινώδεα ταῦτα.
+\ \ 7]
+III. Κατὰ δὲ θέρος ἤδη καὶ φθινόπωρον πυρετοὶ 7 ’ὔ \ πολλοὶ συνεχέες οὐ βιαίως, μακρὰ δὲ νοσέουσιν ΘΝ \ Ne pe I / Saas < οὐδὲ περὶ TA ἄλλα δυσφόρως διάγουσιν ἐγένοντο i Ν a ie ΄ κοιλίαι τε yap! τοῖσι πλείστοισι πάνυ εὐφόρως \ 2Q\ YA ΄ , = ΄ καὶ οὐδὲν ἄξιον λόγου προσέβλαπτον. οὗὖρά τε nr / XN τοῖσι πλείστοισιν εὔχρω μὲν καὶ καθαρά, λεπτὰ wv / x ΄ [ἢ δὲ καὶ μετὰ χρόνον περὶ κρίσιν πεπαινόμενα. , ᾽ ΄, ΣῸΝ \ , ͵ βηχώδεες οὐ λίην. οὐδὲ τὰ βησσόμενα δυσκόλως"
+PND] 5 4 5 \ \ ’ ΄ 5 / οὐδ᾽ ἀπόσιτοι, ἀλλὰ καὶ διδόναι πάνυ ἐνεδέχετο. \ \ ee e ih 9 > \ / ΄ τὸ μὲν ὅλον ὑπενόσεον," οὐ τὸν φθινώδεα τρόπον 1 γὰρ most MSS.: ταραχώδεες V.
 
-2 After ὑπενόσεον the MSS. have of φθίνοντες, which Kihlewein deletes.
+2 After ὑπενόσεον the MSS. have of φθίνοντες, which
+Kihlewein deletes.
 
 150
 
@@ -3592,7 +3849,8 @@ ENIAHMIQN A
 
 λαπώδης καὶ ἐπινέφελος. ταῦτα δὲ συνέτεινε
 ’
-καὶ οὐκ ἀνίει μέχρι ἰσημερίης. ἔαρ δὲ ψυχρόν, a / βόρειον, ὑδατῶδες, ἐπινέφελον. θέρος ov λίην lal / καυματῶδες ἐγένετο' ἐτησίαι συνεχέες ἔπνευσαν. ταχὺ δὲ περὶ ἀρκτοῦρον ἐν βορείοισι πολλὰ πάλιν ὕδατα. Υ. Γενομένου δὲ τοῦ ἔτεος ὅλου ὑγροῦ καὶ cal Ν lal lal ψυχροῦ καὶ βορείου κατὰ χειμῶνα μὲν ὑγιηρῶς εἶχον τὰ πλεῖστα, πρωὶ δὲ τοῦ pos πολλοί τινες καὶ οἱ πλεῖστοι διῆγον ἐπινόσως. ἤρξαντο μὲν 5 \ an ’ ΄, « / 5) , οὖν τὸ πρῶτον ὀφθαλμίαι ῥοώδεες, ὀδυνώδεες, \ / ὑγραὶ ἀπέπτως: σμικρὰ λημία δυσκόλως πολ- λοῖσιν ἐκρηγνύμενα: τοῖσι πλείστοισιν ὑπέ- J I 2 Ν \ \ , στρεφον: ἀπέλιπον ove πρὸς τὸ φθινόπωρον. κατὰ δὲ θέρος καὶ φθινόπωρον δυσεντεριώδεες καὶ τεινεσμοὶ καὶ λειεντεριώδεες. καὶ διάρροιαι χολώδεες, πολλοῖσι λεπτοῖσιν, ὠμοῖσι καὶ δακνώ- δεσιν, ἔστι δ᾽ οἷσι καὶ ὑδατώδεες. πολλοῖσι δὲ
+καὶ οὐκ ἀνίει μέχρι ἰσημερίης. ἔαρ δὲ ψυχρόν, a / βόρειον, ὑδατῶδες, ἐπινέφελον. θέρος ov λίην lal / καυματῶδες ἐγένετο' ἐτησίαι συνεχέες ἔπνευσαν. ταχὺ δὲ περὶ ἀρκτοῦρον ἐν βορείοισι πολλὰ πάλιν ὕδατα. Υ. Γενομένου δὲ τοῦ ἔτεος ὅλου ὑγροῦ καὶ cal Ν lal lal ψυχροῦ καὶ βορείου κατὰ χειμῶνα μὲν ὑγιηρῶς εἶχον τὰ πλεῖστα, πρωὶ δὲ τοῦ pos πολλοί τινες καὶ οἱ πλεῖστοι διῆγον ἐπινόσως. ἤρξαντο μὲν 5 \ an ’ ΄, « / 5) , οὖν τὸ πρῶτον ὀφθαλμίαι ῥοώδεες, ὀδυνώδεες, \ / ὑγραὶ ἀπέπτως: σμικρὰ λημία δυσκόλως πολ- λοῖσιν ἐκρηγνύμενα: τοῖσι πλείστοισιν ὑπέ-
+J I 2 Ν \ \ , στρεφον: ἀπέλιπον ove πρὸς τὸ φθινόπωρον. κατὰ δὲ θέρος καὶ φθινόπωρον δυσεντεριώδεες καὶ τεινεσμοὶ καὶ λειεντεριώδεες. καὶ διάρροιαι χολώδεες, πολλοῖσι λεπτοῖσιν, ὠμοῖσι καὶ δακνώ- δεσιν, ἔστι δ᾽ οἷσι καὶ ὑδατώδεες. πολλοῖσι δὲ
 \
 καὶ περίρροιαι μετὰ πόνου χολώδεες, ὑδατώδεες, / / , ξυσματώδεες, πυώδεες, στραγγουριώδεες: οὐ
 >
@@ -3621,10 +3879,18 @@ Sues in all cases much moisture over all the body. These complaints in many case
 
 EINAHMION A
 
-εἰ τὺ ν . a > , , 2 VI. Οἱ μὲν οὖν καῦσοι EXaXLoTOLCL τε ἐγένοντο a id eo: καὶ ἥκιστα TOV καμνόντων οὗτοι ἐπόνησαν. οὔτε \ « / > \ / \ ἈΠ Ν /, γὰρ ἡμορράγει, εἰ μὴ πάνυ σμικρὰ καὶ ὀλίγοισιν, », « , / ” / >) > , οὔτε οἱ Tapadnpol. Ta τε ἄλλα πάντ᾽ εὐφορως. ΄ lal ἔκρινε τούτοισι πάνυ εὐτάκτως, τοῖσι πλείστοισι A / « / σὺν τῇσι διαλειπούσῃσιν ἐν ἑπτακαίδεκα ἡμέρῃσιν γῸΝ Σ ͵ 207 3 ΄ , 950 Χ οὐδὲ ἀποθανόντα οὐδένα οἶδα τότε καύσῳ οὐδὲ \ / / - \ rn φρενιτικὰ τότε γενόμενα. οἱ δὲ τριταῖοι πλείους “- / \ 4 μὲν TOV καύσων Kal ἐπιπονώτεροι: εὐτάκτως δὲ / an » \ Qn , / τούτοισι πᾶσιν ἀπὸ τῆς πρώτης λήψιος τέσσαρας ͵ > ε \ δὲ l » ΥΩ περιόδους: ἐν ἑπτὰ δὲ τελέως ἔκριναν οὐδ e / ’ \ / fe \ rf ὑπέστρεψαν οὐδενὶ τούτων. οἱ δὲ τεταρταῖοι r A 5 5 fo ’ / , πολλοῖσι μὲν ἐξ ἀρχῆς ἐν τάξει τεταρταίου ὕ Ν e@ > ’ ’ὔ ἤρξαντο, ἔστι δὲ οἷς οὐκ ὀλίγοισιν ἐξ ἄλλων “- \ / ’ / a πυρετῶν Kal νοσημάτων ἀποστάσει τεταρταῖοι \ Nj \ ” ἐγένοντο' μακρὰ δὲ Kal ὡς εἴθισται τούτοισι / / , > Kal ἔτι μακρότερα συνέπιπτεν. ἀμφημερινοὶ δὲ \ Ν \ / a \ \ Kal νυκτερινοὶ καὶ πλάνητες πολλοῖσι πολλοι καὶ / > ᾿ πολὺν χρόνον παρέμενον ὀρθοστάδην τε καὶ ΄ lal he 7 κατακειμένοισι. τοῖσι πλείστοισι τούτων ὑπὸ “ J n ic \ , πληϊάδα Kal μέχρι χειμῶνος οἱ πυρετοὶ παρεί- \ a a / ποντο. σπασμοὶ δὲ πολλοῖσι, μᾶλλον δὲ παιδίοις, fol \ / \ \ lal ἐξ ἀρχῆς καὶ ὑπεπύρεσσον, καὶ ἐπὶ πυρετοῖσιν , \ lal , ἐγίνοντο oTacpmol’ χρόνια μὲν τοῖσι πλείστοισι / \ a Nees) nr τούτων, ἀβλαβέα δέ, εἰ μὴ τοῖσι Kal ἐκ τῶν ἄλλων
+εἰ τὺ ν . a > , , 2
+VI. Οἱ μὲν οὖν καῦσοι EXaXLoTOLCL τε ἐγένοντο a id eo: καὶ ἥκιστα TOV καμνόντων οὗτοι ἐπόνησαν. οὔτε \ « / > \ / \ ἈΠ Ν /, γὰρ ἡμορράγει, εἰ μὴ πάνυ σμικρὰ καὶ ὀλίγοισιν, », « , / ” / >) > , οὔτε οἱ Tapadnpol. Ta τε ἄλλα πάντ᾽ εὐφορως. ΄ lal ἔκρινε τούτοισι πάνυ εὐτάκτως, τοῖσι πλείστοισι
+A / « / σὺν τῇσι διαλειπούσῃσιν ἐν ἑπτακαίδεκα ἡμέρῃσιν γῸΝ Σ ͵ 207 3 ΄ , 950 Χ οὐδὲ ἀποθανόντα οὐδένα οἶδα τότε καύσῳ οὐδὲ \ / / - \ rn φρενιτικὰ τότε γενόμενα. οἱ δὲ τριταῖοι πλείους
+“- / \ 4 μὲν TOV καύσων Kal ἐπιπονώτεροι: εὐτάκτως δὲ / an » \ Qn , / τούτοισι πᾶσιν ἀπὸ τῆς πρώτης λήψιος τέσσαρας ͵ > ε \ δὲ l » ΥΩ περιόδους: ἐν ἑπτὰ δὲ τελέως ἔκριναν οὐδ e / ’ \ / fe \ rf ὑπέστρεψαν οὐδενὶ τούτων. οἱ δὲ τεταρταῖοι r A 5 5 fo ’ / , πολλοῖσι μὲν ἐξ ἀρχῆς ἐν τάξει τεταρταίου ὕ Ν e@ > ’ ’ὔ ἤρξαντο, ἔστι δὲ οἷς οὐκ ὀλίγοισιν ἐξ ἄλλων
+“- \ / ’ / a πυρετῶν Kal νοσημάτων ἀποστάσει τεταρταῖοι \ Nj \ ” ἐγένοντο' μακρὰ δὲ Kal ὡς εἴθισται τούτοισι / / , >
+Kal ἔτι μακρότερα συνέπιπτεν. ἀμφημερινοὶ δὲ \ Ν \ / a \ \
+Kal νυκτερινοὶ καὶ πλάνητες πολλοῖσι πολλοι καὶ / > ᾿ πολὺν χρόνον παρέμενον ὀρθοστάδην τε καὶ ΄ lal he 7 κατακειμένοισι. τοῖσι πλείστοισι τούτων ὑπὸ
+“ J n ic \ , πληϊάδα Kal μέχρι χειμῶνος οἱ πυρετοὶ παρεί- \ a a / ποντο. σπασμοὶ δὲ πολλοῖσι, μᾶλλον δὲ παιδίοις, fol \ / \ \ lal ἐξ ἀρχῆς καὶ ὑπεπύρεσσον, καὶ ἐπὶ πυρετοῖσιν , \ lal , ἐγίνοντο oTacpmol’ χρόνια μὲν τοῖσι πλείστοισι / \ a Nees) nr τούτων, ἀβλαβέα δέ, εἰ μὴ τοῖσι Kal ἐκ τῶν ἄλλων
 7
 πάντων ὀλεθρίως ἔχουσιν.
-e \ \ / \ ἈΝ «. \ b \ VII. Οἱ δὲ δὴ cuvexées μὲν TO ὅλον Kai οὐδὲν / x a , ἐκλείποντες, παροξυνόμενοι δὲ πᾶσι τριταιοφυέα
+e \ \ / \ ἈΝ «. \ b \
+VII. Οἱ δὲ δὴ cuvexées μὲν TO ὅλον Kai οὐδὲν / x a , ἐκλείποντες, παροξυνόμενοι δὲ πᾶσι τριταιοφυέα
 156
 
 EPIDEMICS I, vi.-vu.
@@ -3650,15 +3916,19 @@ EIMAHMION A
 /
 παροξυνόμενοι Kal ἀνάγοντες ἐπὶ TO κάκιον' \ / \ ‘ / > σμικρὰ diaxoudifovtes καὶ ταχὺ πάλιν ἐξ / / ἐπισχέσιος βιαιοτέρως παροξυνόμενοι, ἐν κρισί- \ \ cal μοις ὡς ἐπὶ TO πολὺ κακούμενοι. ῥίγεα δὲ πᾶσι
 \
-μὲν ἀτάκτως καὶ πεπλανημένως ἐγίνετο, ἐλάχιστα N MN “ , Ε 3 > N Le) ” δὲ καὶ ἥκιστα τούτοισιν, ἀλλ᾽ ἐπὶ τῶν ἄλλων fal / ὃ rn / ΄ \ πυρετῶν μέζω. ἱδρῶτες πολλοί, τούτοισι δὲ 4 7 > ἐλάχιστοι, κουφίζοντες οὐδέν, ἀλλ᾽ ὑπεναντίον / 7 βλάβας φερόντες. ψύξις δὲ πολλὴ τούτοισιν
+μὲν ἀτάκτως καὶ πεπλανημένως ἐγίνετο, ἐλάχιστα
+N MN “ , Ε 3 > N Le) ” δὲ καὶ ἥκιστα τούτοισιν, ἀλλ᾽ ἐπὶ τῶν ἄλλων fal / ὃ rn / ΄ \ πυρετῶν μέζω. ἱδρῶτες πολλοί, τούτοισι δὲ 4 7 > ἐλάχιστοι, κουφίζοντες οὐδέν, ἀλλ᾽ ὑπεναντίον / 7 βλάβας φερόντες. ψύξις δὲ πολλὴ τούτοισιν
 7
-ἀκρέων καὶ μόγις ἀναθερμαινόμενα. ἄγρυπνοι τὸ σύνολον καὶ μάλιστα οὗτοι καὶ πάλιν κωματώδεες. κοιλίαι δὲ πᾶσι μὲν ταραχώδεες καὶ κακαί, πολὺ Ἂ \ Ξ , δὲ τούτοισι κάκισται. οὗρα δὲ τοῖσι πλείστοισι Ν 5 Ν f τούτων ἢ λεπτὰ καὶ ὠμὰ καὶ ἄχρω Kal μετὰ \ , / χρόνον σμικρὰ πεπαινόμενα κρισίμως ἢ πάχος \ ” \ \ Ἂχ > \ ΄ 5 ’ μὲν ἔχοντα, θολερὰ δὲ καὶ οὐδὲν καθιστάμενα, οὐδ ὑφιστάμενα, ἢ σμικρὰ καὶ κακὰ καὶ ὠμὰ τὰ ὑφιστάμενα: κάκιστα δὲ ταῦτα πάντων. βῆχες δὲ παρείποντο μὲν τοῖς πυρετοῖσι, γράψαι δὲ οὐκ J ’ / \ ἔχω βλάβην οὐδ᾽ ὠφελείην γενομένην διὰ βηχὸς τότε.
-Te , \ 5 \ / \ / VIII. Χρόνια μὲν οὖν καὶ δυσχερέα καὶ πάνυ ἀτάκτως καὶ πεπλανημένως καὶ ἀκρίτως τὰ an / , “ πλεῖστα τούτων διετέλει γινόμενα καὶ τοῖσι πάνυ
+ἀκρέων καὶ μόγις ἀναθερμαινόμενα. ἄγρυπνοι τὸ σύνολον καὶ μάλιστα οὗτοι καὶ πάλιν κωματώδεες. κοιλίαι δὲ πᾶσι μὲν ταραχώδεες καὶ κακαί, πολὺ Ἂ \ Ξ , δὲ τούτοισι κάκισται. οὗρα δὲ τοῖσι πλείστοισι Ν 5 Ν f τούτων ἢ λεπτὰ καὶ ὠμὰ καὶ ἄχρω Kal μετὰ \ , / χρόνον σμικρὰ πεπαινόμενα κρισίμως ἢ πάχος \ ” \ \ Ἂχ > \ ΄ 5 ’ μὲν ἔχοντα, θολερὰ δὲ καὶ οὐδὲν καθιστάμενα, οὐδ ὑφιστάμενα, ἢ σμικρὰ καὶ κακὰ καὶ ὠμὰ τὰ ὑφιστάμενα: κάκιστα δὲ ταῦτα πάντων. βῆχες δὲ παρείποντο μὲν τοῖς πυρετοῖσι, γράψαι δὲ οὐκ
+J ’ / \ ἔχω βλάβην οὐδ᾽ ὠφελείην γενομένην διὰ βηχὸς τότε.
+Te , \ 5 \ / \ /
+VIII. Χρόνια μὲν οὖν καὶ δυσχερέα καὶ πάνυ ἀτάκτως καὶ πεπλανημένως καὶ ἀκρίτως τὰ an / , “ πλεῖστα τούτων διετέλει γινόμενα καὶ τοῖσι πάνυ
 158
 
 EPIDEMICS 1, vu.-viu.
 
-grew worse after the manner of semitertians, with remission during one day followed by exacerbation during the next, were the most severe of all the fevers which occurred at this time, the longest and the most painful. Beginning mildly, and on the whole increasing always, with exacerbation, and growing worse, they had slight remissions followed quickly after an abatement by more violent exacerbations, generally becoming worse on the critical days. All patients had irregular rigors that followed no fixed law, most rarely and least in the semitertians,! but more violent in the other fevers. Copious sweats, least copious in the semitertians; they brought no relief, but on the contrary caused harm. These patients suffered great chill in the extremities, which grew warm again with difficulty. Generally there was sleeplessness, especially with the semitertians, followed afterwards by coma. In all the bowels were disordered and in a bad state, but in the semitertians they were far the worst. In most of them urine either (a) thin, crude, colourless, after a time becoming slightly concocted with signs of crisis, or (6) thick enough but turbid, in no way settling or forming sediment, or (c) with small, bad, crude sediments, these being the worst of all. Coughs attended the fevers, but I cannot say that either harm or good resulted from the coughing on this occasion.
+grew worse after the manner of semitertians, with remission during one day followed by exacerbation during the next, were the most severe of all the fevers which occurred at this time, the longest and the most painful. Beginning mildly, and on the whole increasing always, with exacerbation, and growing worse, they had slight remissions followed quickly after an abatement by more violent exacerbations, generally becoming worse on the critical days. All patients had irregular rigors that followed no fixed law, most rarely and least in the semitertians,! but more violent in the other fevers. Copious sweats, least copious in the semitertians; they brought no relief, but on the contrary caused harm. These patients suffered great chill in the extremities, which grew warm again with difficulty. Generally there was sleeplessness, especially with the semitertians, followed afterwards by coma. In all the bowels were disordered and in a bad state, but in the semitertians they were far the worst. In most of them urine either (a) thin, crude, colourless, after a time becoming slightly concocted with signs of crisis, or (6) thick enough but turbid, in no way settling or forming sediment, or (c) with small, bad, crude sediments, these being the worst of all. Coughs attended the fevers, but
+I cannot say that either harm or good resulted from the coughing on this occasion.
 
 VIII. Now the greatest number of these symptoms continued to be protracted, troublesome, very disordered, very irregular, and without any critical signs, both in the case of those who came very near death
 
@@ -3779,14 +4049,18 @@ XIV. Ἂν τῇ καταστάσει ταύτῃ κατὰ χειμῶνα μ�
 
 EPIDEMICS I, x11.—x1v.
 
-slight, southerly rains. Winter northerly, droughts, cold periods, violent winds, snow. About the equinox very severe storms. Spring northerly, droughts, slight rains, periods of cold. About the summer solstice slight showers, periods of great cold until near the Dog Star. After the Dog Star, until Arcturus, hotsummer. Great heat, not intermittent but continuous and severe. No rain fell. The Etesian winds blew. About Arcturus southerly rains until the equinox.
+slight, southerly rains. Winter northerly, droughts, cold periods, violent winds, snow. About the equinox very severe storms. Spring northerly, droughts, slight rains, periods of cold. About the summer solstice slight showers, periods of great cold until near the Dog Star. After the Dog Star, until
+Arcturus, hotsummer. Great heat, not intermittent but continuous and severe. No rain fell. The
+Etesian winds blew. About Arcturus southerly rains until the equinox.
 
 XIV. In this constitution during winter began paralyses which attacked many, a few of whom quickly died. In fact, the disease was generally epidemic. In other respects the public health continued good. Early in spring began ardent fevers which continued until the equinox and on to summer. Now those who began to be ill at once, in spring or the beginning of summer, in most cases got well, though a few died; but when autumn and the rains came the cases were dangerous, and more died.
 
-As to the peculiarities of the ardent fevers, the most likely patients to survive were those who had a proper and copious bleeding from the nose, in fact I do not know of a single case in this constitution that proved fatal when a proper bleeding occurred, For Philiscus and Epaminon and Silenus, who died, had only a slight epistaxis on the fourth and fifth days.
+As to the peculiarities of the ardent fevers, the most likely patients to survive were those who had a proper and copious bleeding from the nose, in fact I do not know of a single case in this constitution that proved fatal when a proper bleeding occurred, For
+Philiscus and Epaminon and Silenus, who died, had only a slight epistaxis on the fourth and fifth days.
 Now the majority of the patients had rigors near the
 
-either is part of a gloss, or has replaced a verb meaning ‘* persisted.”
+either is part of a gloss, or has replaced a verb meaning
+‘* persisted.”
 
 * aiuoppaynoa Kihlewein: αἱμορραγῆσαι A V.
 
@@ -3821,7 +4095,8 @@ EPIDEMICS I, xtv.—xv.
 crisis, especially such as had no epistaxis, but these had sweats also as well as rigors.
 
 XV. Some had jaundice on the sixth day, but these were benefited by either a purging through the bladder or a disturbance of the bowels or a copious hemorrhage, as was the case with Heraclides, who lay sick at the house of Aristocydes.
-This patient, however, who had a crisis on the twentieth day, not only bled from the nose, but also experienced disturbance of the bowels and a purging through the bladder. Far otherwise was it with the servant of Phanagoras, who had none of these symptoms, and died. But the great majority had hemorrhage, especially youths and those in the prime of life, and of these the great majority who had no hemorrhage died. Older people had jaundice or disordered bowels, for example Bion, who lay sick at the house of Silenus. Dysenteries also were general in summer, and some too of those who had fallen ill, and also suffered from hemorrhage, finally had dysentery ; for example, the slave of Erato and Myllus, after copious hemorrhage, lapsed into dysentery. They recovered.
+This patient, however, who had a crisis on the twentieth day, not only bled from the nose, but also experienced disturbance of the bowels and a purging through the bladder. Far otherwise was it with the servant of Phanagoras, who had none of these symptoms, and died. But the great majority had hemorrhage, especially youths and those in the prime of life, and of these the great majority who had no hemorrhage died. Older people had jaundice or disordered bowels, for example Bion, who lay sick at the house of Silenus. Dysenteries also were general in summer, and some too of those who had fallen ill, and also suffered from hemorrhage, finally had dysentery ; for example, the slave of Erato and
+Myllus, after copious hemorrhage, lapsed into dysentery. They recovered.
 
 This humour,! then, especially was in great abundance, since even those who had no hemorrhage near the crisis, but swellings by the ears which disappeared—and after their disappearance there was a heaviness along the left flank up to the extremity of the hip—after the crisis had pain and passed thin urine, and then began to suffer slight hemorrhage about the twenty-fourth day, and
 
@@ -3842,7 +4117,8 @@ ENNIAHMION A
 
 αἱμορραγίην ἀποστάσιες" ᾿Αντιφῶντει Κριτο- βούλου ἀπεπαύσατο καὶ ἐκρίθη τελέως περὶ τεσσαρακοστήν.
 
-XVI. Γυναῖκες δὲ ἐνόσησαν μὲν πολλαί, éhac-σους δὲ ἢ ἄνδρες καὶ ἔθνῃσκον ἧσσον. ἐδυστόκεον δὲ αἱ πλεῖσται καὶ μετὰ τοὺς τόκους ἐπενόσεον, καὶ ἔθνησκον αὗται μάλιστα, οἷον ἣ Τελεβούλου θυγάτηρ ἀπέθανεν ἑκταίη ἐκ τόκου. τῇσι μὲν οὖν πλείστῃσιν ἐν τοῖσι πυρετοῖσι γυναικεῖα ἐπεφαίνετο καὶ παρθένοισι πολλῇσι τότε πρῶτον ἐγένετο" ἔστι δ᾽ How ἡμορράγησεν ἐκ ῥινῶν" 1 ἔστι δ᾽ ὅτε καὶ ἐκ ῥινῶν καὶ τὰ γυναικεῖα τῇσιν αὐτῇσιν ἐπεφαίνετο, οἷον τῇ Δαιθάρσεος θυγατρὶ παρθένῳ ἐπεφάνη τότε πρῶτον καὶ ἐκ ῥινῶν λάβρον ἐρρύη, καὶ οὐδεμίαν οἷδα ἀποθανοῦσαν, OL τούτων τι καλῶς γένοιτο. ἧσι δὲ συνεκύρησεν ἐν γαστρὶ ἐχούσῃσι νοσῆσαι, πᾶσαι ἀπέφθειραν, ἃς καὶ ἐγὼ οἶδα.
+XVI. Γυναῖκες δὲ ἐνόσησαν μὲν πολλαί, éhac-σους δὲ ἢ ἄνδρες καὶ ἔθνῃσκον ἧσσον. ἐδυστόκεον δὲ αἱ πλεῖσται καὶ μετὰ τοὺς τόκους ἐπενόσεον, καὶ ἔθνησκον αὗται μάλιστα, οἷον ἣ Τελεβούλου θυγάτηρ ἀπέθανεν ἑκταίη ἐκ τόκου. τῇσι μὲν οὖν πλείστῃσιν ἐν τοῖσι πυρετοῖσι γυναικεῖα ἐπεφαίνετο καὶ παρθένοισι πολλῇσι τότε πρῶτον ἐγένετο" ἔστι δ᾽ How ἡμορράγησεν ἐκ ῥινῶν" 1 ἔστι δ᾽ ὅτε καὶ ἐκ ῥινῶν καὶ τὰ γυναικεῖα τῇσιν αὐτῇσιν ἐπεφαίνετο, οἷον τῇ Δαιθάρσεος θυγατρὶ παρθένῳ ἐπεφάνη τότε πρῶτον καὶ ἐκ ῥινῶν λάβρον ἐρρύη, καὶ οὐδεμίαν οἷδα ἀποθανοῦσαν,
+OL τούτων τι καλῶς γένοιτο. ἧσι δὲ συνεκύρησεν ἐν γαστρὶ ἐχούσῃσι νοσῆσαι, πᾶσαι ἀπέφθειραν, ἃς καὶ ἐγὼ οἶδα.
 
 XVII. Odpa δὲ τοῖσι πλείστοισιν εὔχρω μέν, λεπτὰ δὲ καὶ ὑποστάσιας ὀλίγας ἔχοντα, κοιλίαι δὲ ταραχώδεες τοῖσι πλείστοισι διαχωρήμασι λεπτοῖσι καὶ χολώδεσι. πολλοῖσι δὲ τῶν ἄλλων κεκριμένων ἐς δυσεντερίας ἐτελεύτα, οἷον Ξενο- φάνει καὶ Κριτίᾳ. οὖρα δὲ ὑδατώδεα πολλὰ καθαρὰ καὶ λεπτὰ καὶ μετὰ κρίσιν καὶ ὑπο- στάσιος καλῆς γενομένης καὶ τῶν ἄλλων καλῶς κεκριμένων ἀναμνήσομαι οἷσιν See Βίωνι, ὃ ὃς κατέκειτο παρὰ Σιληνόν, Κράτιδι 3 τῇ παρὰ Ἐενοφάνεος, ᾿Αρέτωνος παιδί, Μνησιστράτου γυναικί. μετὰ δὲ δυσεντεριώδεες ἐγένοντο οὗτοι πάντες.
 
@@ -3855,7 +4131,8 @@ abscessions into hemorrhage occurred. In the case of Antipho, son of Critobulus,
 
 XVI. Though many women fell ill, they were fewer than the men and less frequently died. But the great majority had difficult childbirth, and after giving birth they would fall ill, and these especially died, as did the daughter of Telebulus on the sixth day after delivery. Now menstruation appeared during the fevers in most cases, and with many maidens it occurred then for the first time. Some bled from the nose. Sometimes both epistaxis and menstruation appeared together; for example, the maiden daughter of Daitharses had her first menstruation during fever and also a violent discharge from the nose. I know of no woman who died if any of these symptoms showed themselves properly, but all to my knowledge had abortions if they chanced to fall ill when with child.
 
-XVII. Urine in most cases was of good colour, but thin and with slight sediments, and the bowels of most were disordered with thin, bilious excretions. Many after a crisis of the other symptoms ended with dysentery,as did Xenophanes and Critias. I will mention cases in which was passed copious, watery, clear and thin urine, even after a crisis in other respects favourable, and a favourable sediment: Bion, who lay sick at the house of Silenus, Cratis, who lodged with Xenophanes, the slave of Areto,and the wife of Mnesistratus. Afterwards all these suffered from dysentery.
+XVII. Urine in most cases was of good colour, but thin and with slight sediments, and the bowels of most were disordered with thin, bilious excretions. Many after a crisis of the other symptoms ended with dysentery,as did Xenophanes and Critias. I will mention cases in which was passed copious, watery, clear and thin urine, even after a crisis in other respects favourable, and a favourable sediment: Bion, who lay sick at the house of Silenus, Cratis, who lodged with
+Xenophanes, the slave of Areto,and the wife of Mnesistratus. Afterwards all these suffered from dysentery.
 
 About the season of Arcturus many had crisis on
 
@@ -3898,7 +4175,8 @@ EIMAHMION A
 
 πρώτῳ χρόνῳ περὶ τὴν ἑβδόμην ἐς ὀξύτητα TO νόσημα μετέπεσεν.
 
-XIX. Πλῆθος μὲν οὖν τῶν νοσημάτων ἐγένετο. ἐκ δὲ τῶν καμνόντων ἀπέθνῃσκον μάλιστα μειράκια, νέοι, ἀκμάζοντες, λεῖοι, ὑπολευκόχρωτες, ἰθύτριχες, μελανότριχες, μελανόφθαλμοι, οἱ εἰκῇ καὶ ἐπὶ τὸ ῥάθυμον βεβιωκότες, ἰσχνόφωνοι, τρη- χύφωνοι, τραυλοί, ὀργίλοι. καὶ γυναῖκες πλεῖσται ἐκ τούτου τοῦ εἴδεος ἀπέθνῃσκον. ἐν δὲ ταύτη τῇ καταστάσει ἐπὶ σημείων μάλιστα τεσσάρων διεσώζοντο" οἷσι γὰρ ἢ διὰ ῥινῶν καλῶς alpop-ραγήῆσαι 1 ἢ κατὰ κύστιν οὖρα πολλὰ καὶ πολλὴν καὶ καλὴν ὑπόστασιν ἔχοντα ἔλθοι ἢ κατὰ κοιλίην ταραχώδεα χολώδεσιν ἐπικαίρως, ἢ δυσεντερικοὶ γενοίατο. πολλοῖσι δὲ συνέπιπτε μὴ ἐφ᾽ ἑνὸς κρίνεσθαι τῶν ὑπογεγραμμένων σημείων, ἀλλὰ διεξιέναι διὰ πάντων τοῖσι πλείστοισι καὶ δοκεῖν μὲν ἔχειν ὀχληροτέρως: διεσώζοντο δὲ πάντες, οἷσι ταῦτα συμπίπτοι. γυναιξὶ δὲ καὶ παρθένοισι συνέπιπτε μὲν καὶ τὰ ὑπογεγραμμένα σημεῖα πάντα, ἧσι δὲ ἢ τούτων τι καλῶς γένοιτο ἢ τὰ γυναικεῖα δαψιλέως ἐπιφανείη, διὰ τούτων ἐσῴ- ζοντο καὶ ἔκρινε, καὶ οὐδεμίαν οἶδα ἀπολομένην, Hol τούτων τι καλῶς γένοιτο. Φίλωνος γὰρ θυγάτηρ,3 ἐκ ῥινῶν λάβρον ἐρρύη, ἑβδομαίη ἐοῦσα ἐδείπνησεν ἀκαιροτέρως" ἀπέθανεν.
+XIX. Πλῆθος μὲν οὖν τῶν νοσημάτων ἐγένετο. ἐκ δὲ τῶν καμνόντων ἀπέθνῃσκον μάλιστα μειράκια, νέοι, ἀκμάζοντες, λεῖοι, ὑπολευκόχρωτες, ἰθύτριχες, μελανότριχες, μελανόφθαλμοι, οἱ εἰκῇ καὶ ἐπὶ τὸ ῥάθυμον βεβιωκότες, ἰσχνόφωνοι, τρη- χύφωνοι, τραυλοί, ὀργίλοι. καὶ γυναῖκες πλεῖσται ἐκ τούτου τοῦ εἴδεος ἀπέθνῃσκον. ἐν δὲ ταύτη τῇ καταστάσει ἐπὶ σημείων μάλιστα τεσσάρων διεσώζοντο" οἷσι γὰρ ἢ διὰ ῥινῶν καλῶς alpop-ραγήῆσαι 1 ἢ κατὰ κύστιν οὖρα πολλὰ καὶ πολλὴν καὶ καλὴν ὑπόστασιν ἔχοντα ἔλθοι ἢ κατὰ κοιλίην ταραχώδεα χολώδεσιν ἐπικαίρως, ἢ δυσεντερικοὶ γενοίατο. πολλοῖσι δὲ συνέπιπτε μὴ ἐφ᾽ ἑνὸς κρίνεσθαι τῶν ὑπογεγραμμένων σημείων, ἀλλὰ διεξιέναι διὰ πάντων τοῖσι πλείστοισι καὶ δοκεῖν μὲν ἔχειν ὀχληροτέρως: διεσώζοντο δὲ πάντες, οἷσι ταῦτα συμπίπτοι. γυναιξὶ δὲ καὶ παρθένοισι συνέπιπτε μὲν καὶ τὰ ὑπογεγραμμένα σημεῖα πάντα, ἧσι δὲ ἢ τούτων τι καλῶς γένοιτο ἢ τὰ γυναικεῖα δαψιλέως ἐπιφανείη, διὰ τούτων ἐσῴ- ζοντο καὶ ἔκρινε, καὶ οὐδεμίαν οἶδα ἀπολομένην,
+Hol τούτων τι καλῶς γένοιτο. Φίλωνος γὰρ θυγάτηρ,3 ἐκ ῥινῶν λάβρον ἐρρύη, ἑβδομαίη ἐοῦσα ἐδείπνησεν ἀκαιροτέρως" ἀπέθανεν.
 
 Οἷσιν ἐν πυρετοῖσιν ὀξέσι, μᾶλλον. δὲ καυσώ- δεσιν, ἀ ἀέκουσιν δάκρυα παραρρεῖ, τούτοισιν ἀπὸ ῥινῶν αἱμορραγίην προσδέχεσθαι, ἢν καὶ τἄλλα
 
@@ -3965,7 +4243,10 @@ EPIDEMICS I, xx.-xxu.
 
 those who recovered, so far as I know, failed to suffer the relapses which were normal in these cases, but all, so far 5.1 know, recovered if their relapses took place after this fashion. Further, I know of none who suffered a fresh relapse after going through the illness in the manner described above.
 
-XXI. In these diseases most died on the sixth day, as did Epaminondas, Silenus and Philiscus the son of Antagoras. Those who had the swellings by the ears had a crisis on the twentieth day, but these subsided in all cases without suppuration, being diverted to the bladder. There were two cases of suppuration, both fatal, Cratistonax, who lived near the temple of Heracles, and the serving-maid of Scymnus the fuller. When there was a crisis on the seventh day, with an intermission of nine days followed by a relapse, there was a second crisis on the fourth day after the relapse—in the case of Pantacles, for example, who lived by the temple of Dionysus. When there was a crisis on the seventh day, with an intermission of six days followed by a relapse, there was a second crisis on the seventh day after the relapse—in the case of Phanocritus, for example, who lay sick at the house of Gnathon the fuller.
+XXI. In these diseases most died on the sixth day, as did Epaminondas, Silenus and Philiscus the son of Antagoras. Those who had the swellings by the ears had a crisis on the twentieth day, but these subsided in all cases without suppuration, being diverted to the bladder. There were two cases of suppuration, both fatal, Cratistonax, who lived near the temple of Heracles, and the serving-maid of
+Scymnus the fuller. When there was a crisis on the seventh day, with an intermission of nine days followed by a relapse, there was a second crisis on the fourth day after the relapse—in the case of
+Pantacles, for example, who lived by the temple of
+Dionysus. When there was a crisis on the seventh day, with an intermission of six days followed by a relapse, there was a second crisis on the seventh day after the relapse—in the case of Phanocritus, for example, who lay sick at the house of Gnathon the fuller.
 
 XXII. During winter, near the time of the winter solstice, and continuing until the equinox, the ardent fevers and the phrenitis still caused many deaths, but their crises changed. Most cases had a crisis on the fifth day from the outset, then intermitted four days, relapsed, had a crisis on the fifth day after the relapse, that is, after thirteen days altogether. Mostly children experienced crises thus, but older people did so too. Some had a crisis
 
@@ -4045,7 +4326,8 @@ XXVI. Ta δὲ παροξυνόμενα ἐ ἐν ἀρτίῃσι κρίνετ�
 
 EPIDEMICS 1, xxv.—xxvi.
 
-into account when prescribing. Many other important symptoms there are which are akin to these, some of which I have described, while others I shall describe later. These must be duly weighed when considering and deciding who is suffering from one of these diseases in an acute, fatal form, or whether the patient may recover; who has a chronic, fatal illness, or one from which he may recover; who is to be prescribed for or not, what the prescription is to be, the quantity to be given and the time to give it.
+into account when prescribing. Many other important symptoms there are which are akin to these, some of which I have described, while others
+I shall describe later. These must be duly weighed when considering and deciding who is suffering from one of these diseases in an acute, fatal form, or whether the patient may recover; who has a chronic, fatal illness, or one from which he may recover; who is to be prescribed for or not, what the prescription is to be, the quantity to be given and the time to give it.
 
 XXVI. When the exacerbations are on even days, the crises areon even days. But the diseases exacerbated on odd days have their crises on odd days.
 The first period of diseases with crises on the even days is the fourth day, then the sixth, eighth, tenth, fourteenth, twentieth, twenty-fourth, thirtieth, fortieth, sixtieth, eightieth, hundred and twentieth.
@@ -4098,7 +4380,8 @@ time. The exacerbations on even days.
 
 Case II
 
-Silenus lived on Broadway near the place of Eualcidas. After over-exertion, drinking, and exer-
+Silenus lived on Broadway near the place of
+Eualcidas. After over-exertion, drinking, and exer-
 
 187
 
@@ -4110,7 +4393,8 @@ ENIIAHMION A
 
 γυμνασιων ἀκαίρων πῦρ ἔλαβεν. ἤρξατο δὲ πονεῖν κατ᾽ ὀσφῦν καὶ κεφαλῆς βάρος καὶ τραχήλου σύντασις. ἀπὸ δὲ κοιλίης τῇ πρώτῃ χολώδεα, ἄκρητα, ἔπαφρα, κατακορέα πολλὰ διῆλθεν: οὖρα μέλανα, μέλαιναν ὑπόστασιν ᾽ , eS Lge Shafi cors ἔχοντα, διψώδης, γλῶσσα ἐπίξηρος, νυκτὸς οὐδὲν ἐκοιμήθη. δευτέρῃ πυρετὸς ὀξύς, διαχωρήματα πλείω, λεπτότερα, ἔπαφρα, οὖρα μέλανα, νύκτα δυσφόρως, σμικρὰ παρέκρουσε. τρίτῃ πάντα παρωξύνθη ὑποχονδρίου σύντασις ἐξ ἀμφοτέρων παραμήκης πρὸς ὀμφαλόν, ὑπολάπαρος" δια- χωρήματα λεπτά, ὑπομέλανα, οὖρα θολερά, ὑπομέλανα, νυκτὸς οὐδὲν ἐκοιμήθη, λόγοι πολλοί, γέλως, ὠδή, κατέχειν οὐκ ἠδύνατο. τετάρτῃ διὰ τῶν αὐτῶν. πέμπτῃ διαχωρήματα ἄκρητα, χο- λώδεα, λεῖα, λιπαρά, οὖρα λεπτά, διαφανέα" σμικρὰ κατενόει. ἕκτῃ περὶ κεφαλὴν σμικρὰ ἐφίδρωσεν, ἄκρεα ψυχρά, πελιδνά, πολὺς βλη- στρισμός, ἀπὸ κοιλίης οὐδὲν διῆλθεν, οὖρα ἐπέστη, πυρετὸς ὀξύς. ἑβδόμῃ ἄφωνος, ἄκρεα οὐκέτι ἀνεθερμαίνετο, οὔρησεν οὐδέν. ὀγδόῃ ἵδρωσεν δι ὅλου ψυχρῷ: ἐξανθήματα μετὰ ἱδρῶτος ἐρυθρά, στρογγύλα, σμικρὰ οἷον ἴονθοι, παρέμενεν, οὐ καθίστατο᾽ ἀπὸ δὲ κοιλίης ἐρεθισμῷ σμικρῷ
 
-1 The word ὑπολάπαρος is often applied to σύντασις or ἔντασις of the hypochondria. Galen (see Littré on Epidemics III, Case τι, Vol. Ill, p. 34) says that it means ‘‘ without bulk,” or ‘‘ without swelling.” This is possible if the word is etymologically connected with λαπάζω. The translators are not very precise. Littré has ‘‘ sans beaucoup de rénitence,” ‘‘sans tumeur,” ‘sans gonflement,” ‘‘sans grand gonflement ; » Adams has ‘“‘empty,” ‘‘loose,” ‘‘softish.”
+1 The word ὑπολάπαρος is often applied to σύντασις or ἔντασις of the hypochondria. Galen (see Littré on Epidemics
+III, Case τι, Vol. Ill, p. 34) says that it means ‘‘ without bulk,” or ‘‘ without swelling.” This is possible if the word is etymologically connected with λαπάζω. The translators are not very precise. Littré has ‘‘ sans beaucoup de rénitence,” ‘‘sans tumeur,” ‘sans gonflement,” ‘‘sans grand gonflement ; » Adams has ‘“‘empty,” ‘‘loose,” ‘‘softish.”
 In Epidemics I, Case x11, occurs the phrase preypov) ὑπολά-
 
 188
@@ -4145,8 +4429,10 @@ Perhaps the word also suggests the tenderness often found in the hypochondria of
 
 ETNIAHMION A
 
-KoTpava λεπτά, ola ἄπεπτα, πολλὰ διήει μετὰ πόνου" οὔρει μετ᾽ ὀδύνης δακνώδεα" ἄκρεα σμικρὰ , ¢ , ἀνεθερμαίνετο, ὕπνοι NETTOL, κωματώδης, ἄφωνος, οὖρα λεπτὰ διαφανέα. ἐνάτῃ διὰ τῶν αὐτῶν. δεκάτῃ ποτὰ οὐκ ἐδέχετο, κωματώδης, ὕπνοι , Ν ¢ » λεπτοί ἀπὸ δὲ κοιλίης ὅμοια, οὔρησεν ἀθρόον ΄ , / ὑπόπαχυ" κειμένῳ ὑπόστασις κριμνώδης λευκή, " ΄ὕ ΄ € , > , , ἄκρεα πάλιν ψυχρά. ἑνδεκάτῃ ἀπέθανεν. ἐξ rn / fal ἀρχῆς τούτῳ καὶ διὰ τέλεος πνεῦμα ἀραιόν, μέγα. / \ ὑποχονδρίου παλμὸς συνεχής, ἡλικίη ὡς περὶ ἔτεα εἴκοσιν.
-(- “ \ 3 γ΄. Ἡροφῶντι πυρετὸς ὀξύς, ἀπὸ κοιλίης ὀλίγα, ͵ὔ 5 γ / \ τεινεσμώδεα κατ᾽ ἀρχάς, μετὰ δὲ λεπτὰ διήει , c , A 5 χολώδεα, UTocvyva: ὕπνοι οὐκ ἐνῆσαν, οὖρα μέλανα λεπτά. πέμπτῃ πρωὶ κώφωσις, παρ- ΄ὔ 4 \ > / id / ωὠξύνθη πάντα, σπλὴν ἐπήρθη, ὑποχονδρίου 7 Sn / ea, aA , σύντασις, ἀπὸ κοιλίης ολίγα διῆλθε μέλανα, παρ- Υ. “ > / τὸ / € La w; eppovnoev. ἕκτῃ ἐλήρει, ἐς νύκτα ἱδρώς, ψύξις, παράληρος παρέμενεν. ἑβδόμῃ περιέψυκτο, διψώδης, παρέκρουσε. νύκτα κατενόει, κατε-
+KoTpava λεπτά, ola ἄπεπτα, πολλὰ διήει μετὰ πόνου" οὔρει μετ᾽ ὀδύνης δακνώδεα" ἄκρεα σμικρὰ , ¢ , ἀνεθερμαίνετο, ὕπνοι NETTOL, κωματώδης, ἄφωνος, οὖρα λεπτὰ διαφανέα. ἐνάτῃ διὰ τῶν αὐτῶν. δεκάτῃ ποτὰ οὐκ ἐδέχετο, κωματώδης, ὕπνοι , Ν ¢ » λεπτοί ἀπὸ δὲ κοιλίης ὅμοια, οὔρησεν ἀθρόον ΄ , / ὑπόπαχυ" κειμένῳ ὑπόστασις κριμνώδης λευκή,
+" ΄ὕ ΄ € , > , , ἄκρεα πάλιν ψυχρά. ἑνδεκάτῃ ἀπέθανεν. ἐξ rn / fal ἀρχῆς τούτῳ καὶ διὰ τέλεος πνεῦμα ἀραιόν, μέγα. / \ ὑποχονδρίου παλμὸς συνεχής, ἡλικίη ὡς περὶ ἔτεα εἴκοσιν.
+(- “ \ 3 γ΄. Ἡροφῶντι πυρετὸς ὀξύς, ἀπὸ κοιλίης ὀλίγα, ͵ὔ 5 γ / \ τεινεσμώδεα κατ᾽ ἀρχάς, μετὰ δὲ λεπτὰ διήει , c , A 5 χολώδεα, UTocvyva: ὕπνοι οὐκ ἐνῆσαν, οὖρα μέλανα λεπτά. πέμπτῃ πρωὶ κώφωσις, παρ- ΄ὔ 4 \ > / id / ωὠξύνθη πάντα, σπλὴν ἐπήρθη, ὑποχονδρίου
+7 Sn / ea, aA , σύντασις, ἀπὸ κοιλίης ολίγα διῆλθε μέλανα, παρ- Υ. “ > / τὸ / € La w; eppovnoev. ἕκτῃ ἐλήρει, ἐς νύκτα ἱδρώς, ψύξις, παράληρος παρέμενεν. ἑβδόμῃ περιέψυκτο, διψώδης, παρέκρουσε. νύκτα κατενόει, κατε-
 > ΄ / r
 κοιμήθη. ὀγδόῃ ἐπύρεσσεν, σπλὴν ἐμειοῦτο, κατενόει πάντα, ἤλγησεν τὸ πρῶτον κατὰ a ὡς tee) x” \ ’ :) βουβῶνα, σπληνὸς κατ᾽ ἴξιν, ἔπειτα δὲ πόνοι ἐς ἀμφοτέρας κνήμας. νύκτα εὐφόρως, οὖρα εὐχρο- ώτερα, ὑπόστασιν εἶχε σμικρήν. ἐνάτῃ ἵδρωσεν,
 
@@ -4191,7 +4477,8 @@ IgI
 ἘΠΙΔΗΜΙΩΝ A
 
 > ΄ / / e t ΕῚ ’,
-ἐκρίθη, διέλιπεν. πέμπτῃ ὑπέστρεψεν. αὐτίκα \ , δὲ σπλὴν ἐπήρθη, πυρετὸς ὀξύς, κώφωσις πάλιν" N \ \ . \ / \ > na μετὰ δὲ THY ὑποστροφὴν τρίτῃ σπλὴν ἐμειοῦτο, Ἄ Φ' “ ’ / 4 / “ κώφωσις ἧσσον, σκέλεα ἐπωδύνως" νύκτα ἵδρωσεν. / s ἐκρίθη περὶ ἑπτακαιδεκάτην" οὐδὲ παρέκρουσεν ἐν τῇ ὑποστροφῇ. / > rf δ. Ἐν Θάσῳ Φιλίνου γυναῖκα θυγατέρα τεκοῦσαν κατὰ φύσιν καθάρσιος γενομένης καὶ τὰ ἄλλα κούφως διάγουσαν, τεσσαρεσκαίδεκα- / , An A \ , lal ” \ ταίην ἐοῦσαν μετὰ τὸν τόκον, πῦρ ἔλαβε μετὰ εἰν, fe yA \ » / , \ e ῥίγεος: Ayer δὲ ἀρχομένη καρδίην καὶ ὑπο- χόνδριον δεξιόν γυναικείων πόνοι" κάθαρσις 5 / a \ lal \ > / ἐπαύσατο. προσθεμένῃ δὲ ταῦτα μὲν ἐκουφίσθη, fol : / κεφαλῆς δὲ καὶ τραχήλου Kal ὀσφύος πόνοι Tapee > ’ rn ” 7 , ἔμενον, ὕπνοι οὐκ ἐνῆσαν, ἄκρεα ψυχρά, Sirwdns, / / N , i ΄ κοιλίη συνεκαύθη, σμικρὰ διήει, οὐρα λεπτά,
+ἐκρίθη, διέλιπεν. πέμπτῃ ὑπέστρεψεν. αὐτίκα \ , δὲ σπλὴν ἐπήρθη, πυρετὸς ὀξύς, κώφωσις πάλιν"
+N \ \ . \ / \ > na μετὰ δὲ THY ὑποστροφὴν τρίτῃ σπλὴν ἐμειοῦτο, Ἄ Φ' “ ’ / 4 / “ κώφωσις ἧσσον, σκέλεα ἐπωδύνως" νύκτα ἵδρωσεν. / s ἐκρίθη περὶ ἑπτακαιδεκάτην" οὐδὲ παρέκρουσεν ἐν τῇ ὑποστροφῇ. / > rf δ. Ἐν Θάσῳ Φιλίνου γυναῖκα θυγατέρα τεκοῦσαν κατὰ φύσιν καθάρσιος γενομένης καὶ τὰ ἄλλα κούφως διάγουσαν, τεσσαρεσκαίδεκα- / , An A \ , lal ” \ ταίην ἐοῦσαν μετὰ τὸν τόκον, πῦρ ἔλαβε μετὰ εἰν, fe yA \ » / , \ e ῥίγεος: Ayer δὲ ἀρχομένη καρδίην καὶ ὑπο- χόνδριον δεξιόν γυναικείων πόνοι" κάθαρσις 5 / a \ lal \ > / ἐπαύσατο. προσθεμένῃ δὲ ταῦτα μὲν ἐκουφίσθη, fol : / κεφαλῆς δὲ καὶ τραχήλου Kal ὀσφύος πόνοι Tapee > ’ rn ” 7 , ἔμενον, ὕπνοι οὐκ ἐνῆσαν, ἄκρεα ψυχρά, Sirwdns, / / N , i ΄ κοιλίη συνεκαύθη, σμικρὰ διήει, οὐρα λεπτά,
 > e /
 ἄχρω κατ᾽ ἀρχάς. ἑκταίη ἐς νύκτα παρέκρουσε \ , πολλὰ καὶ πάλιν κατενόει. ἑβδόμῃ διψώδης, / ’ , / , ’ / διαχωρήματα ὀλίγα χολώδεα κατακορέα. ὀγδόῃ ᾽ la \ ’ ͵ \ \ Ἂν ἐπερρίγωσεν, πυρετὸς ὀξύς, σπασμοὶ πολλοὶ μετὰ
 /
@@ -4309,7 +4596,8 @@ Eightteth day. Complete crisis with cessation ot fever.
 
 Case VI
 
-Cleanactides, who lay sick above the temple of Heracles, was seized by an irregular fever. He had
+Cleanactides, who lay sick above the temple of
+Heracles, was seized by an irregular fever. He had
 
 197
 
@@ -4319,11 +4607,15 @@ Cleanactides, who lay sick above the temple of Heracles, was seized by an irregu
 
 ἘΠΙΔΗΜΙΩ͂Ν A
 
-Ν > > “ \ \ > / \ κεφαλὴν ἐξ ἀρχῆς καὶ πλευρὸν ἀριστερόν, Kal lal , ΄ τῶν ἄλλων πόνοι κοπιώδεα τρόπον: οἱ πυρετοὶ / ’ / ar παροξυνόμενοι ἄλλοτ᾽ ἀλλοίως, ἀτάκτως" ἱδρῶτες ω ΄ “ ἊΣ » \ - ὅτε μέν, ὅτε δ᾽ οὔ τὰ μὲν πλεῖστα ἐπεσήμαινον οἱ παροξυσμοὶ ἐν κρισίμοις μάλιστα. περὶ δὲ “ la εἰκοστὴν τετάρτην χεῖρας ἄκρας ἐπόνησεν, ἷ ” , 7, ny Me eZ ἤμεσε χολώδεα ξανθά, ὑπόσυχνα, μετ᾽ ὀλίγον ’ ΄ / δὲ ἰώδεα: πάντων ἐκουφίσθη. περὶ δὲ τρια- κοστὴν ἐόντι ἤρξατο ἀπὸ ῥινῶν αἱμορραγεῖν ἐξ ἀμφοτέρων καὶ ταῦτα πεπλανημένως KAT ὀλίγον 72 7 > > f Oe ὃ γὃ ἈΝ μέχρι κρίσιος: οὐκ ἀπόσιτος οὐδὲ διψώδης παρὰ Ν ΄ ,’ 7 πάντα τὸν χρόνον οὐδ᾽ ἄγρυπνος" οὖρα δὲ λεπτά,
+Ν > > “ \ \ > / \ κεφαλὴν ἐξ ἀρχῆς καὶ πλευρὸν ἀριστερόν, Kal lal , ΄ τῶν ἄλλων πόνοι κοπιώδεα τρόπον: οἱ πυρετοὶ / ’ / ar παροξυνόμενοι ἄλλοτ᾽ ἀλλοίως, ἀτάκτως" ἱδρῶτες ω ΄ “ ἊΣ » \ - ὅτε μέν, ὅτε δ᾽ οὔ τὰ μὲν πλεῖστα ἐπεσήμαινον οἱ παροξυσμοὶ ἐν κρισίμοις μάλιστα. περὶ δὲ
+“ la εἰκοστὴν τετάρτην χεῖρας ἄκρας ἐπόνησεν, ἷ ” , 7, ny Me eZ ἤμεσε χολώδεα ξανθά, ὑπόσυχνα, μετ᾽ ὀλίγον ’ ΄ / δὲ ἰώδεα: πάντων ἐκουφίσθη. περὶ δὲ τρια- κοστὴν ἐόντι ἤρξατο ἀπὸ ῥινῶν αἱμορραγεῖν ἐξ ἀμφοτέρων καὶ ταῦτα πεπλανημένως KAT ὀλίγον 72 7 > > f Oe ὃ γὃ ἈΝ μέχρι κρίσιος: οὐκ ἀπόσιτος οὐδὲ διψώδης παρὰ Ν ΄ ,’ 7 πάντα τὸν χρόνον οὐδ᾽ ἄγρυπνος" οὖρα δὲ λεπτά,
 5) \
 οὐκ ἄχρω. περὶ δὲ τεσσαρακοστὴν ἐὼν οὔρησεν ig , e [4 \ > \ Μ ὑπέρυθρα ὑπόστασιν πολλὴν ἐρυθρὴν ἔχοντα"
 > / \ \ /- Ἂν lat ”
-ἐκουφίσθη. μετὰ δὲ ποικίλως τὰ τῶν οὔρων" “ Ι ? an ὅτε μὲν ὑπόστασιν εἶχεν, ὅτε δ᾽ οὔ. ἑξηκοστῇ ” t / \ \ \ \ / οὐὔὐροισιν vTooTacls πολλὴ καὶ λευκὴ καὶ λείη, συνέδωκε πάντα, πυρετοὶ διελιίπον, οὖρα δὲ πάλιν \ / 5» / lol ΄ λεπτὰ μέν, εὔχρω δέ. ἑβδομηκοστῇ πυρετός, / > A διέλειπεν3 ἡμέρας δέκα. ὀγδοηκοστῇ ἐρρίγωσε, πυρετὸς ὀξὺς ἔλαβεν ἵδρωσεν πολλῷ" οὔροισιν id / ’ / , / >’ / ὑπόστασις ἐρυθρή, λείη. τελέως ἐκρίθη. ζ΄. Μέτωνα πῦρ ἔλαβεν, ὀσφύος βάρος ἐπώ- / ε , δυνον. δευτέρῃ ὕδωρ πιόντι ὑπόσυχνον ἀπὸ an fol ’ὔ na κοιλίης καλῶς διῆλθε. τρίτῃ κεφαλῆς βάρος, δια- χωρήματα λεπτά, χολώδεα, ὑπέρυθρα. τετάρτῃ 1 For ἐπόνησεν V has ἐψύχετο. 2 For διέλειπεν V has διέλιπεν.
+ἐκουφίσθη. μετὰ δὲ ποικίλως τὰ τῶν οὔρων"
+“ Ι ? an ὅτε μὲν ὑπόστασιν εἶχεν, ὅτε δ᾽ οὔ. ἑξηκοστῇ ” t / \ \ \ \ / οὐὔὐροισιν vTooTacls πολλὴ καὶ λευκὴ καὶ λείη, συνέδωκε πάντα, πυρετοὶ διελιίπον, οὖρα δὲ πάλιν \ / 5» / lol ΄ λεπτὰ μέν, εὔχρω δέ. ἑβδομηκοστῇ πυρετός, / > A διέλειπεν3 ἡμέρας δέκα. ὀγδοηκοστῇ ἐρρίγωσε, πυρετὸς ὀξὺς ἔλαβεν ἵδρωσεν πολλῷ" οὔροισιν id / ’ / , / >’ / ὑπόστασις ἐρυθρή, λείη. τελέως ἐκρίθη. ζ΄. Μέτωνα πῦρ ἔλαβεν, ὀσφύος βάρος ἐπώ- / ε , δυνον. δευτέρῃ ὕδωρ πιόντι ὑπόσυχνον ἀπὸ an fol ’ὔ na κοιλίης καλῶς διῆλθε. τρίτῃ κεφαλῆς βάρος, δια- χωρήματα λεπτά, χολώδεα, ὑπέρυθρα. τετάρτῃ
+1 For ἐπόνησεν V has ἐψύχετο.
+2 For διέλειπεν V has διέλιπεν.
 
 198
 
@@ -4379,7 +4671,8 @@ aS A ” \ , ΄,
 ,
 Kal ἐπίκαιρα, φόβος, δυσφορίη. πέμπτῃ πρωὶ
 
-/ \ KATNPTNTO κατενόει πάντα" πολὺ δὲ πρὸ μέσου ἡμέρης ἐξεμάνη, κατέχειν οὐκ ἠδύνατο, ἄκρεα ψυχρὰ ὑποπέλια, οὖρα ἐπέστη" 5 ἀπέθανε περὶ ἡλίου δυσμάς. τούτῳ πυρετοὶ διὰ τέλεος σὺν e 4 ς / / , ἱδρῶτι, ὑποχόνδρια μετέωρα, σύντασις MET ὀδύνης" οὖρα μέλανα ἔχοντα ἐναιωρήματα στρογγύλα"
+/ \
+KATNPTNTO κατενόει πάντα" πολὺ δὲ πρὸ μέσου ἡμέρης ἐξεμάνη, κατέχειν οὐκ ἠδύνατο, ἄκρεα ψυχρὰ ὑποπέλια, οὖρα ἐπέστη" 5 ἀπέθανε περὶ ἡλίου δυσμάς. τούτῳ πυρετοὶ διὰ τέλεος σὺν e 4 ς / / , ἱδρῶτι, ὑποχόνδρια μετέωρα, σύντασις MET ὀδύνης" οὖρα μέλανα ἔχοντα ἐναιωρήματα στρογγύλα"
 > e / > Ν Ν if / / /
 οὐχ ἱδρύετο' ἀπὸ δὲ κοιλίης κόπρανα Sine Siva
 
@@ -4428,7 +4721,8 @@ In this patient the fever was throughout accompanied by sweat; the hypochondria 
 ,
 περιιόντι. κατεκλίνη αὐθημερόν, φρικώδης, ΄ \ ἀσώδης, σμικρὰ ὑποθερμαινόμενος, ἐς νύκτα t ὃ / ” eG? fa παρεφρόνησεν. δευτέρῃ οἴδημα δι’ ὅλου τοῦ Ν \ \ Ν ποδὸς καὶ περὶ σφυρὸν ὑπέρυθρον μετὰ συντάσιος, / \ φλυκταινίδια μέλανα, πυρετὸς ὀξύς, ἐξεμάνη: ἀπὸ / a / / , δὲ κοιλίης ἄκρητα, χολώδεα, ὑπόσυχνα. ἀπέθανεν ἀπὸ τῆς ἀρχῆς δευτεραῖος. \ 7 a ι. Tov Κλαξζομένιον, ὃς κατέκειτο παρὰ τὸ / / a Yj Φρυνιχίδεω φρέαρ, πῦρ ἔλαβε. ἤλγει δὲ κεφαλήν,
 
-, ᾽ A 3 ᾽ aA . 7 \ ΄ τράχηλον, ὀσφῦν ἐξ ἀρχῆς, αὐτίκα δὲ κώφωσις" “ > re sin \ 2 \ ” ς ὕπνοι οὐκ ἐνῆσαν, πυρετὸς ὀξὺς ἔλαβεν, ὑπο- χόνδριον ἐπῆρτο μετ᾽ ὄγκου οὐ λίην, σύντασις,
+, ᾽ A 3 ᾽ aA . 7 \ ΄ τράχηλον, ὀσφῦν ἐξ ἀρχῆς, αὐτίκα δὲ κώφωσις"
+“ > re sin \ 2 \ ” ς ὕπνοι οὐκ ἐνῆσαν, πυρετὸς ὀξὺς ἔλαβεν, ὑπο- χόνδριον ἐπῆρτο μετ᾽ ὄγκου οὐ λίην, σύντασις,
 
 lal / γλῶσσα ξηρή. τετάρτῃ ἐς νύκτα παρεφρόνει.
 
@@ -4482,7 +4776,8 @@ EIMNAHMION A
 ἤλγει, ἀμβλύτερον ἑώρα" κατέστη.
 r / a ια΄. Τὴν Δρομεάδεω γυναῖκα θυγατέρα τεκοῦσαν ω ” if \ Ἧ καὶ τῶν ἄλλων πάντων γενομένων κατὰ λόγον / na “-“ \ 5 δευτεραίην ἐοῦσαν ῥῖγος ἔλαβεν" πυρετὸς ὀξύς. \ a an \ ig , ἤρξατο δὲ πονεῖν τῇ πρώτῃ περὶ ὑποχόνδριον᾽
 > ,ὔ , > A \ \ > /
-ἀσώδης, φρικώδης, ἀλύουσα Kal Tas ἐχομένας ¢ lal ji / , οὐχ ὕπνωσε. πνεῦμα ἀραιόν, μέγα, αὐτίκα , / \ ἀνεσπασμένον. δευτέρῃ ad’ ἧς ἐρρίγωσεν, ἀπὸ », n lel 5 κοιλίης καλῶς κόπρανα διῆλθεν: οὖρα παχέα, λευκώ, θολερά, οἷα γίνεται ἐκ τῶν καθισταμένων, ὅταν avatapayOn κείμενα χρόνον πολύν οὐ ,ὔ / καθίστατο. νύκτα οὐκ ἐκοιμήθη. τρίτῃ περὶ , \ > / μέσον ἡμέρης ἐπερρίγωσε, πυρετὸς ὀξύς, ovpa ὅμοια, ὑποχονδρίου πόνος, ἀσώδης, νύκτα δυσ- , > 3 7 ied 5 “ a Popws, οὐκ ἐκοιμήθη: ἵδρωσε δι ὅλου ψυχρῷ, ταχὺ δὲ πάλιν ἀνεθερμάνθη. τετάρτῃ περὶ ὑπο-
+ἀσώδης, φρικώδης, ἀλύουσα Kal Tas ἐχομένας ¢ lal ji / , οὐχ ὕπνωσε. πνεῦμα ἀραιόν, μέγα, αὐτίκα , / \ ἀνεσπασμένον. δευτέρῃ ad’ ἧς ἐρρίγωσεν, ἀπὸ », n lel 5 κοιλίης καλῶς κόπρανα διῆλθεν: οὖρα παχέα, λευκώ, θολερά, οἷα γίνεται ἐκ τῶν καθισταμένων, ὅταν avatapayOn κείμενα χρόνον πολύν οὐ ,ὔ / καθίστατο. νύκτα οὐκ ἐκοιμήθη. τρίτῃ περὶ , \ > / μέσον ἡμέρης ἐπερρίγωσε, πυρετὸς ὀξύς, ovpa ὅμοια, ὑποχονδρίου πόνος, ἀσώδης, νύκτα δυσ- , > 3 7 ied 5 “ a
+Popws, οὐκ ἐκοιμήθη: ἵδρωσε δι ὅλου ψυχρῷ, ταχὺ δὲ πάλιν ἀνεθερμάνθη. τετάρτῃ περὶ ὑπο-
 
 1 As we might say, ‘‘ with a catch in it.”
 
@@ -4518,7 +4813,8 @@ Third day. At about mid-day rigor; acute fever ; urine similar; pain in the hypo
 
 ΕΠΙΠΔΉΜΙΩΝ A
 
-χόνδριον σμικρὰ ἐκουφίσθη, κεφαλῆς δὲ βάρος μετ᾽ ὀδύνης" ὑπεκαρώθη:" σμικρὰ ἀπὸ ῥινῶν ἔσταξε" lal » / 5 ΄ 3 \ \ γλῶσσα ἐπίξηρος" διψώδης: οὖρα σμικρὰ λεπτὰ 5 , \ > Vf / , ἐλαιώδεα: σμικρὰ ἐκοιμήθη. πέμπτῃ διψώδης, » (4 4 ef > \ / > / \ \ ἀσώδης, οὖρα ὅμοια, ἀπὸ κοιλίης οὐδέν, περὶ δὲ μέσον ἡμέρης πολλὰ παρέκρουσε καὶ πάλιν ταχὺ σμικρὰ κατενόει: ἀνισταμένη ὑπεκαρώθη, ψύξις σμικρά, νυκτὸς ἐκοιμήθη, παρέκρουσεν. ἕκτῃ πρωὶ ἐπερρίγωσεν, ταχὺ διεθερμάνθη, ἵδρωσε bv ὅλου: ἄκρεα ψυχρά, παρέκρουσεν, πνεῦμα μέγα, ἀραιόν" μετ᾽ ὀλίγον σπασμοὶ ἀπὸ κεφαλῆς ἤρξαντο, ταχὺ ἀπέθανεν. ι΄. "Ανθρωπος θερμαινόμενος ἐδείπνησεν καὶ ἔπιε πλέον. ἤμεσε πάντα νυκτός, πυρετὸς ὀξύς, c / a / WK / ὑποχονδρίου δεξιοῦ πόνος, φλεγμονὴ ὑπολάπαρος ἐκ τοῦ ἔσω μέρεος, νύκτα δυσφόρως" οὖρα δὲ κατ᾽ ἀρχὰς πάχος ἔχοντα, ἐρυθρά: κείμενα οὐ καθί- στατο' γλῶσσα ἐπίξηρος, οὐ λίην διψώδης. τετάρτῃ πυρετὸς ὀξύς, πόνοι πάντων. πέμπτῃ ΕΣ “ 9 “-“ “ Ν 5 ΄ A οὔρησε λεῖον ἐλαιῶδες πολύ: πυρετὸς ὀξύς. ἕκτῃ δείλης πολλὰ παρέκρουσεν. οὐδὲ νύκτα ἐκοιμήθη. € , ΄ / 3 “ / ἑβδόμῃ πάντα παρωξύνθη: οὖρα ὅμοια, λόγοι ’ὔ 4 > > / >? \ \ / TOXAOL, κατέχειν οὐκ ἠδύνατο: ἀπὸ δὲ κοιλίης
+χόνδριον σμικρὰ ἐκουφίσθη, κεφαλῆς δὲ βάρος μετ᾽ ὀδύνης" ὑπεκαρώθη:" σμικρὰ ἀπὸ ῥινῶν ἔσταξε" lal » / 5 ΄ 3 \ \ γλῶσσα ἐπίξηρος" διψώδης: οὖρα σμικρὰ λεπτὰ 5 , \ > Vf / , ἐλαιώδεα: σμικρὰ ἐκοιμήθη. πέμπτῃ διψώδης, » (4 4 ef > \ / > / \ \ ἀσώδης, οὖρα ὅμοια, ἀπὸ κοιλίης οὐδέν, περὶ δὲ μέσον ἡμέρης πολλὰ παρέκρουσε καὶ πάλιν ταχὺ σμικρὰ κατενόει: ἀνισταμένη ὑπεκαρώθη, ψύξις σμικρά, νυκτὸς ἐκοιμήθη, παρέκρουσεν. ἕκτῃ πρωὶ ἐπερρίγωσεν, ταχὺ διεθερμάνθη, ἵδρωσε bv ὅλου: ἄκρεα ψυχρά, παρέκρουσεν, πνεῦμα μέγα, ἀραιόν" μετ᾽ ὀλίγον σπασμοὶ ἀπὸ κεφαλῆς ἤρξαντο, ταχὺ ἀπέθανεν. ι΄. "Ανθρωπος θερμαινόμενος ἐδείπνησεν καὶ ἔπιε πλέον. ἤμεσε πάντα νυκτός, πυρετὸς ὀξύς, c / a / WK / ὑποχονδρίου δεξιοῦ πόνος, φλεγμονὴ ὑπολάπαρος ἐκ τοῦ ἔσω μέρεος, νύκτα δυσφόρως" οὖρα δὲ κατ᾽ ἀρχὰς πάχος ἔχοντα, ἐρυθρά: κείμενα οὐ καθί- στατο' γλῶσσα ἐπίξηρος, οὐ λίην διψώδης. τετάρτῃ πυρετὸς ὀξύς, πόνοι πάντων. πέμπτῃ ΕΣ “ 9 “-“ “ Ν 5 ΄ A οὔρησε λεῖον ἐλαιῶδες πολύ: πυρετὸς ὀξύς. ἕκτῃ δείλης πολλὰ παρέκρουσεν. οὐδὲ νύκτα ἐκοιμήθη. € , ΄ / 3 “ / ἑβδόμῃ πάντα παρωξύνθη: οὖρα ὅμοια, λόγοι ’ὔ 4 > > / >? \ \ /
+TOXAOL, κατέχειν οὐκ ἠδύνατο: ἀπὸ δὲ κοιλίης
 > a e \ , fol \ > yi
 ἐρεθισμῷ ὑγρὰ ταραχώδεα διῆλθεν μετὰ ἐλμίγ- γων. νύκτα ἐπιπόνως, πρωὶ δ᾽ ἐρρίγωσε. πυρετὸς » / “ a ” ” / > ὀξύς, ἵδρωσε θερμῷ, ἄπυρος ἔδοξε γενέσθαι" ov
 
@@ -4564,7 +4860,8 @@ uy’. Γυναῖκα, ἣ κατέκειτο ἐν ἀκτῇ, τρίμηνο�
 
 ἐπεταράχθη χολώδεσιν ἀκρήτοισιν ὀλίγοισιν.
 
-΄ a > \ 5 > 4 , TeTapTH γλῶσσα ἀσαφὴς ἣν, ἐλύθη, σπασμοί: πόνοι τῶν αὐτῶν παρέμενον, κατὰ ὑποχόνδριον ἔπαρμα σὺν ὀδύνῃ, οὐκ ἐκοιμᾶτο, παρέκρουσε πάντα, κοιλίη ταραχώδης, οὖρα λεπτά, οὐκ εὔχρω.
+΄ a > \ 5 > 4 ,
+TeTapTH γλῶσσα ἀσαφὴς ἣν, ἐλύθη, σπασμοί: πόνοι τῶν αὐτῶν παρέμενον, κατὰ ὑποχόνδριον ἔπαρμα σὺν ὀδύνῃ, οὐκ ἐκοιμᾶτο, παρέκρουσε πάντα, κοιλίη ταραχώδης, οὖρα λεπτά, οὐκ εὔχρω.
 
 ?
 
@@ -4573,16 +4870,19 @@ uy’. Γυναῖκα, ἣ κατέκειτο ἐν ἀκτῇ, τρίμηνο�
 \ be STA J ΄ , παρέμενε, τὰ δ᾽ ἄλλα διεκούφισεν, πάντα κατενόει.
 
 1 καὶ added by Blass.
-2 After κληῖδα the MSS. add χεῖρα. It is deleted by Kihlewein.
+2 After κληῖδα the MSS. add χεῖρα. It is deleted by
+Kihlewein.
 
 208
 
 EPIDEMICS I, cases xu.—xiu.
 
 little sleep, followed by chilliness; expectoration.
-In the evening much delirium, and shortly afterwards he vomited black, scanty, bilious vomits.
+In the evening much delirium, and shortly after-
+wards he vomited black, scanty, bilious vomits.
 Ninth day. Chill; much wandering ; no sleep.
-Tenth day. Legs painful; general exacerbation ; wandering.
+Tenth day. Legs painful; general exacerbation ;
+wandering.
 
 Eleventh day. Death.
 
@@ -4618,7 +4918,8 @@ ar / a € / i¢ / b] τρεῖς διέλιπεν ἄπυρος. ἑνδεκά�
 > , ὝΕΣ ᾿ SIO eo ΒΝ . A
 ἰσχυρός" αὐτίκα δὲ πυρετὸς ὀξὺς ἔλαβεν" γυναικεῖα
 
-/ ΄ δὲ σμικρὰ ἐπεφαίνετο: πόνοι τούτων πάντων 77 “ ΄ » UA ,
+/ ΄ δὲ σμικρὰ ἐπεφαίνετο: πόνοι τούτων πάντων
+77 “ ΄ » UA ,
 
 συνεχέες. ἕκτῃ κωματώδης, ἀσώδης, φρικώδης, » / ’ \ 4 \ / ε / ἐρύθημα ἐπὶ γνάθων, σμικρὰ παρέκρουσεν. ἑβδόμῃ ἵδρωσε, πυρετὸς διέλιπεν, οἱ πόνοι παρέμενον, ἘΞ “ γ᾽ 5 \ “ ὑπέστρεψεν, ὕπνοι σμικροί οὖρα διὰ τέλεος ” L \ hes ΄ ΄ εὔχρω μέν, λεπτὰ δέ' διαχωρήματα λεπτά, χολώδεα, δακνώδεα, ὀλίγα, μέλανα, δυσώδεα διῆλθεν, οὔροις ὑπόστασις λευκή, λείη" ἵδρωσεν.
 
@@ -4633,7 +4934,8 @@ relieved ; quite rational. For three days there was an intermission of fever.
 Eleventh day. Relapse ; rigor ; attack of fever.
 But about the fourteenth day the patient vomited bilious, yellow matter fairly frequently; sweated ; a crisis took off the fever.
 
-Case XIV Melidia, who lay sick by the temple of Hera,
+Case XIV
+Melidia, who lay sick by the temple of Hera,
 
 began to suffer violent pain in the head, neck and chest. Immediately she was attacked by acute fever, and there followed a slight menstrual flow.
 There were continuous pains in all these parts.
@@ -4646,21 +4948,28 @@ Eleventh day. Perfect crisis.
 
 211
 
-EPIDEMICS ΠῚ THE CHARACTERS
+EPIDEMICS ΠῚ
+THE CHARACTERS
 
-Some MSS., the most important being V, have certain characters at the end of the medical histories in Book III of the Epidemics. These characters were known to Galen, who wrote, or contemplated writing, a treatise about them. There is no doubt, therefore, that they are ancient; Galen indeed in his commentary tells us that his predecessors had been much exercised over them. Zeuxis, he says, had written a history of them in which they were traced back to Mnemon, who either added them to a manuscript in the Library at Alexandria or else brought to the Library a copy with the characters inserted.
+Some MSS., the most important being V, have certain characters at the end of the medical histories in Book III of the Epidemics. These characters were known to Galen, who wrote, or contemplated writing, a treatise about them. There is no doubt, therefore, that they are ancient; Galen indeed in his commentary tells us that his predecessors had been much exercised over them. Zeuxis, he says, had written a history of them in which they were traced back to Mnemon, who either added them to a manuscript in the Library at Alexandria or else brought to the
+Library a copy with the characters inserted.
 
 These characters are of no real value for the interpretation of the text, but they bear witness to the interest taken in the ‘“ medical histories”’ from very early times. Somebody or other invented a shorthand script in order to summarize these histories, or rather the main teaching of them. For some reason they were only applied to the histories of the third book, and Galen says that the older manuscripts of his time had no characters inserted until the seventh case (woman with angina).
 
 Galen gives the following explanation of the characters :-—
 
-e a Ν τα ε μὴ, ε ΄ \ Ν , Ἠγεῖται μὲν οὖν, ὡς ἔφην, ἁπάντων τὸ τὴν διάμετρον “ % “ γραμμὴν ἔχον I, σημαῖνον ἀεὶ τὸ πιθανόν. τελευταῖον δ᾽
+e a Ν τα ε μὴ, ε ΄ \ Ν , Ἠγεῖται μὲν οὖν, ὡς ἔφην, ἁπάντων τὸ τὴν διάμετρον
+“ % “ γραμμὴν ἔχον I, σημαῖνον ἀεὶ τὸ πιθανόν. τελευταῖον δ᾽
 
 212
 
 THE CHARACTERS
 
-ἤτοι τὸ Y γράμμα φαίνεται “γεγραμμένον ἢ τὸ Θ, τὸ “μὲν ὑγείαν, τὸ δὲ θάνατον σημαῖνον. ἔμπροσθεν δ᾽ αὐτῶν ὁ τῶν ἡμερῶν ἀριθμός, ἐν αἷς ἐνόσησεν ἢ ἀπέθανεν ὃ κάμνων. ε Ν > “ ‘\ ΄ὔ “ Ψ ΄ 3 οἱ δὲ ἐν τῷ μεταξὺ τούτων χαρακτῆρες ἅπαντες μέν εἶσι διὰ τῶν γραμμάτων, ἃ σημαίνει τὰ στοιχεῖα τῆς φωνῆς Ν A 4 > / / / Ν ΄, πλὴν τοῦ κάτωθεν ἀπεστιγμένου δέλτα. τίνα δὲ διάνοιαν r > lol . ἕκαστος αὐτῶν ἔχει, δηλώσω. μεμνημένων οὖν ἡμῶν, ὅτι τὰ πρὸ τοῦ τελευταίου τῶν χαρακτήρων, ὑφ᾽ οὗ θάνατον ἢ ὑγείαν ἔφαμεν δηλοῦσθαι, γεγραμμένα τὸν ἀριθμὸν τῶν ἡμερῶν σημαίνει, περὶ τῶν ἄλλων, ὅσα μεταξὺ τούτων τε καὶ τῆς ἀρχῆς γέγραπται, ποιήσομαι τὸν λόγον. τὸ μὲν A δηλοῖ ἀποφθοράν, ἀπώλειαν, τὸ δὲ Τ' γονοειδὲς οὖρον, τὸ δ᾽ ἀπεστιγμέιον, οἷάπερ ἔστιν ἃ κάτωθεν ἔχει, τρόπῳ cal > τοιῷδε γεγραμμένον A διαχωρούμενα δι᾿ ἱδρώτων καὶ διά,- ροιαν καὶ διαφόρησιν 2 καὶ συνελόντι φάναι κένωσιν ἧντι- ~ ,ὔ , A Ν 9 ΄ὔ 7 Ν Ν ναοῦν σημαίνειν βούλονται, τὸ δὲ E ἐποχήν, ἕδραν, τὸ δὲ Z ζήτημα, τὸ δὲ Θ θάνατον, ὡς προείρηται, τὸ δὲ I ἱδρῶτα UU fee ? ᾿ Ν ΩΝ / BS Ἂς ’, ‘ Ν 4 τὸ δὲ K κρίσιν ἢ κοιλιακὴν διάθεσιν, τὸ δὲ Μ μανίαν ἢ ,, Ν Ν evs Ν / Ν Ν ‘ μήτραν, τὸ δὲ N νεότητα καὶ νέκρωσιν, τὸ δὲ Ξ ξανθὴν χολὴν καὶ ξένον τι καὶ σπάνιον καὶ ξυσμὸν καὶ ξηρότητα, Ν Ν 9 x = μὲ , 9 3 ΄ τὸ δὲ Ο ὀδύνας ἢ οὖρον---ἔνιοι δέ φασιν, ὅταν ἐπικείμενον ΕΣ ει Ν ΄ ΄ τ > > ΄ ΄ ἄνωθεν ἔχῃ τὸ Ὗ, τότε σημαίνειν τὸ οὖρον αὐτό, γραφό- ἘΠΕ τον Ag , Ν ΡΝ a Ἂ μενον ὡς εἰώθασι τὸ οὕτως γράφειν---, τὸ δὲ Π πλῆθος ἢ πτύελον ἢ πυρὸν ὃ ἢ πυρετὸν ἢ πνεύμονος πάθος, τὸ [II] δ᾽ ἐν αὑτῷ μέσον ἔχον τὸ I, καθότι προείρηται, τὸ πιθανὸν δηλοῖ, τὸ δὲ P ῥύσιν ἢ ῥῖγος, τὸ δὲ Φ φρενῖτιν ἢ φθίσιν, ω) aA τὸ δὲ & σπασμὸν ἢ στομάχου κάκωσιν ἢ “στόματος, τὸ δὲ T τόκον, τὸ δὲ Y ὑγείαν ἢ ὑποχόνδριον, τὸ δὲ Χ χολὴν ἢ χολῶδες, τὸ δὲ Ψ ψύξιν, τὸ δὲ QO ὠμότητα.
+ἤτοι τὸ Y γράμμα φαίνεται “γεγραμμένον ἢ τὸ Θ, τὸ “μὲν ὑγείαν, τὸ δὲ θάνατον σημαῖνον. ἔμπροσθεν δ᾽ αὐτῶν ὁ τῶν ἡμερῶν ἀριθμός, ἐν αἷς ἐνόσησεν ἢ ἀπέθανεν ὃ κάμνων. ε Ν > “ ‘\ ΄ὔ “ Ψ ΄ 3 οἱ δὲ ἐν τῷ μεταξὺ τούτων χαρακτῆρες ἅπαντες μέν εἶσι διὰ τῶν γραμμάτων, ἃ σημαίνει τὰ στοιχεῖα τῆς φωνῆς Ν A 4 > / / / Ν ΄, πλὴν τοῦ κάτωθεν ἀπεστιγμένου δέλτα. τίνα δὲ διάνοιαν r > lol . ἕκαστος αὐτῶν ἔχει, δηλώσω. μεμνημένων οὖν ἡμῶν, ὅτι τὰ πρὸ τοῦ τελευταίου τῶν χαρακτήρων, ὑφ᾽ οὗ θάνατον ἢ ὑγείαν ἔφαμεν δηλοῦσθαι, γεγραμμένα τὸν ἀριθμὸν τῶν ἡμερῶν σημαίνει, περὶ τῶν ἄλλων, ὅσα μεταξὺ τούτων τε καὶ τῆς ἀρχῆς γέγραπται, ποιήσομαι τὸν λόγον. τὸ μὲν
+A δηλοῖ ἀποφθοράν, ἀπώλειαν, τὸ δὲ Τ' γονοειδὲς οὖρον, τὸ δ᾽ ἀπεστιγμέιον, οἷάπερ ἔστιν ἃ κάτωθεν ἔχει, τρόπῳ cal > τοιῷδε γεγραμμένον A διαχωρούμενα δι᾿ ἱδρώτων καὶ διά,- ροιαν καὶ διαφόρησιν 2 καὶ συνελόντι φάναι κένωσιν ἧντι- ~ ,ὔ , A Ν 9 ΄ὔ 7 Ν Ν ναοῦν σημαίνειν βούλονται, τὸ δὲ E ἐποχήν, ἕδραν, τὸ δὲ
+Z ζήτημα, τὸ δὲ Θ θάνατον, ὡς προείρηται, τὸ δὲ I ἱδρῶτα
+UU fee ? ᾿ Ν ΩΝ / BS Ἂς ’, ‘ Ν 4 τὸ δὲ K κρίσιν ἢ κοιλιακὴν διάθεσιν, τὸ δὲ Μ μανίαν ἢ ,, Ν Ν evs Ν / Ν Ν ‘ μήτραν, τὸ δὲ N νεότητα καὶ νέκρωσιν, τὸ δὲ Ξ ξανθὴν χολὴν καὶ ξένον τι καὶ σπάνιον καὶ ξυσμὸν καὶ ξηρότητα, Ν Ν 9 x = μὲ , 9 3 ΄ τὸ δὲ Ο ὀδύνας ἢ οὖρον---ἔνιοι δέ φασιν, ὅταν ἐπικείμενον ΕΣ ει Ν ΄ ΄ τ > > ΄ ΄ ἄνωθεν ἔχῃ τὸ Ὗ, τότε σημαίνειν τὸ οὖρον αὐτό, γραφό- ἘΠΕ τον Ag , Ν ΡΝ a Ἂ μενον ὡς εἰώθασι τὸ οὕτως γράφειν---, τὸ δὲ Π πλῆθος ἢ πτύελον ἢ πυρὸν ὃ ἢ πυρετὸν ἢ πνεύμονος πάθος, τὸ [II] δ᾽ ἐν αὑτῷ μέσον ἔχον τὸ I, καθότι προείρηται, τὸ πιθανὸν δηλοῖ, τὸ δὲ P ῥύσιν ἢ ῥῖγος, τὸ δὲ Φ φρενῖτιν ἢ φθίσιν, ω) aA τὸ δὲ & σπασμὸν ἢ στομάχου κάκωσιν ἢ “στόματος, τὸ δὲ
+T τόκον, τὸ δὲ Y ὑγείαν ἢ ὑποχόνδριον, τὸ δὲ Χ χολὴν ἢ χολῶδες, τὸ δὲ Ψ ψύξιν, τὸ δὲ QO ὠμότητα.
 
 Kiihn XVII, A 611-613.
 
@@ -4672,8 +4981,11 @@ Kiihn XVII, A 611-613.
 
 THE CHARACTERS
 
-Now the first character, as I said, is always the letter II with the intersecting line, meaning in all cases “probable.” At the end we see written either Y or ©, meaning “recovery”? and “death” respectively. Before them is the number of the days at the end of which the patient recovered or died.
-The characters in the middle are in all cases (except the delta with a mark below it) the letters indicating the elements of the word.! I will now state the meaning of each. Remember that the last character was said to signify recovery or death, and the last but one the number of the days, and [ will now give a list of the others written between the number and the beginning. A signifies “ miscarriage,’ “ destruction”; I “urine like semen”; the letter with the mark underneath,? written thus Δ, means “ evacuations by sweats,” “diarrhoea” and “ perspiration,” 3 and in general any evacuation; E “retention,” pseat < ὦ ‘“objectsot search ’*;.-@> “death,” asel said before; I “sweat”; K “crisis” or “ condition of the bowels”; M ‘‘madness”’ or “womb”; N “youth” or “mortification”; Ξ ‘“‘yellow bile,” “something strange and rare,” “irritation,” “dryness’’; O “pains” or “urine,” though some say it means urine only when it has the Y placed above, written as the word οὕτως is generally written; I means “ abundance,” “ sputum,” “ wheat,” 4 “ fever,”
+Now the first character, as I said, is always the letter II with the intersecting line, meaning in all cases “probable.” At the end we see written either
+Y or ©, meaning “recovery”? and “death” respectively. Before them is the number of the days at the end of which the patient recovered or died.
+The characters in the middle are in all cases (except the delta with a mark below it) the letters indicating the elements of the word.! I will now state the meaning of each. Remember that the last character was said to signify recovery or death, and the last but one the number of the days, and [ will now give a list of the others written between the number and the beginning. A signifies “ miscarriage,’ “ destruction”; I “urine like semen”; the letter with the mark underneath,? written thus Δ, means “ evacuations by sweats,” “diarrhoea” and “ perspiration,” 3 and in general any evacuation; E “retention,” pseat < ὦ ‘“objectsot search ’*;.-@> “death,” asel said before; I “sweat”; K “crisis” or “ condition of the bowels”; M ‘‘madness”’ or “womb”; N
+“youth” or “mortification”; Ξ ‘“‘yellow bile,”
+“something strange and rare,” “irritation,” “dryness’’; O “pains” or “urine,” though some say it means urine only when it has the Y placed above, written as the word οὕτως is generally written; I means “ abundance,” “ sputum,” “ wheat,” 4 “ fever,”
 
 1 That is, each middle character except one is a letter of the alphabet, and that letter is significant, being the initial of a word, or of several alternative words.
 
@@ -4687,14 +4999,18 @@ The characters in the middle are in all cases (except the delta with a mark belo
 
 THE CHARACTERS
 
-“affection of the lung”; with a vertical stroke in the centre it means as 1 said “probable” ; P means “flux,” “rigor”; ® “phrenitis”’ or “ consumption ” ;
+“affection of the lung”; with a vertical stroke in the centre it means as 1 said “probable” ; P means
+“flux,” “rigor”; ® “phrenitis”’ or “ consumption ” ;
 > “convulsion” or “morbid condition of oesophagus
-or mouth”’; T “delivery”; Y “recovery of health”’ or “hypochondrium”’; X “bile’’ or “bilious”; © ‘Cehill” 5, OS cruditye:
+or mouth”’; T “delivery”; Y “recovery of health”’ or “hypochondrium”’; X “bile’’ or “bilious”; ©
+‘Cehill” 5, OS cruditye:
 
-For more information about the characters see Littré, III. pp. 28-33, and various notes at the end of the cases, and also Ilberg in Ktihlewein’s edition, p. 245.
+For more information about the characters see
+Littré, III. pp. 28-33, and various notes at the end of the cases, and also Ilberg in Ktihlewein’s edition, p. 245.
 
 As might have been expected, there is considerable doubt as to the right readings of these characters.
-Thus in V the characters at the end of Case 1 (first series) are :—
+Thus in V the characters at the end of Case 1
+(first series) are :—
 
 ΠΙΖΣΜΟΝ
 
@@ -4860,13 +5176,16 @@ Ninth day. Rigor, acute fever; sweat; chill; delirium ; squinting of the right e
 
 ἘΠΙΔΉΜΙΩΝ Τ'
 
-δεκάτῃ περὶ τὰ αὐτά. ἑνδεκάτῃ κατενόει πάντα, " 5 ἄπυρος, ὕπνωσεν, οὖρα λεπτὰ περὶ κρίσιν. δύο 7 » 3 / / διέλιπεν ἄπυρος, ὑπέστρεψεν τεσσαρεσκαιδεκάτῃ,
+δεκάτῃ περὶ τὰ αὐτά. ἑνδεκάτῃ κατενόει πάντα,
+" 5 ἄπυρος, ὕπνωσεν, οὖρα λεπτὰ περὶ κρίσιν. δύο 7 » 3 / / διέλιπεν ἄπυρος, ὑπέστρεψεν τεσσαρεσκαιδεκάτῃ,
 7ὔ
-αὐτίκα δὲ νύκτα οὐκ ἐκοιμήθη, πάντα παρέκρουσεν. ΄ > , : 3 rn πεντεκαιδεκάτῃ οὖρον θολερόν, οἷον ἐκ τῶν καθε- στηκότων γίνεται, ὅταν ἀναταραχθῇ, πυρετὸς ὀξύς, πάντα παρέκρουσεν, οὐκ ἐκοιμήθη, γούνατα Ν ΄΄ ’ , “. > \ \ y Je Kal κνήμας ἐπώδυνα εἶχεν" ἀπὸ δὲ κοιλίης βάλανον , nr προσθεμένῳ μέλανα κόπρανα διῆλθεν. ἑξκαι- / 9S ’ a 5» / > / δεκάτῃ οὖρα λεπτά, εἶχεν ἐναιώρημα ἐπινέφελον, παρέκρουσεν. ἑπτακαιδεκάτῃ πρωὶ ἄκρεα ψυχρά,
+αὐτίκα δὲ νύκτα οὐκ ἐκοιμήθη, πάντα παρέκρουσεν. ΄ > , : 3 rn πεντεκαιδεκάτῃ οὖρον θολερόν, οἷον ἐκ τῶν καθε- στηκότων γίνεται, ὅταν ἀναταραχθῇ, πυρετὸς ὀξύς, πάντα παρέκρουσεν, οὐκ ἐκοιμήθη, γούνατα Ν ΄΄ ’ , “. > \ \ y Je
+Kal κνήμας ἐπώδυνα εἶχεν" ἀπὸ δὲ κοιλίης βάλανον , nr προσθεμένῳ μέλανα κόπρανα διῆλθεν. ἑξκαι- / 9S ’ a 5» / > / δεκάτῃ οὖρα λεπτά, εἶχεν ἐναιώρημα ἐπινέφελον, παρέκρουσεν. ἑπτακαιδεκάτῃ πρωὶ ἄκρεα ψυχρά,
 2
 περιεστέλλετο, πυρετὸς ὀξύς, ἵδρωσε δι᾿ ὅλου, ’ nr exoupia On, κατενόει μᾶλλον, οὐκ ἄπυρος, διψρώδης,
 > ‘ 7 ,
-ἤμεσε χολώδεα, EavOd, ὀλίγα, ἀπὸ δὲ κοιλίης , 4 / κόπρανα διῆλθε, pet ὀλίγον δὲ μέλανα, ὀλίγα, Υ - ΄ > ” ’ ΄ ANETTA οὖρα λεπτά, οὐκ εὔχρω. ὀκτωκαιδεκάτῃ οὐ κατενόει, κωματώδης. ἐννεακαιδεκάτῃ διὰ τῶν αὐτῶν. εἰκοστῇ ὕπνωσε, κατενόει πάντα, ἵδρωσεν, ἄπυρος, οὐκ ἐδίψη, οὖρα δὲ λεπτά. εἰκοστῇ πρώτῃ σμικρὰ παρέκρουσεν, ὑπεδίψη, ὑὕὑπο- χονδρίου πόνος καὶ περὶ ὀμφαλὸν παλμὸς διὰ τέλεος. εἰκοστῇ τετάρτῃ οὔροισιν ὑπόστασις, , 7) ’ A e / :) ’, -“ κατενόει πάντα. εἰκοστῇ ἑβδόμῃ ἰσχίου δεξιοῦ ’ / \ ’ » » >) / ” ὀδύνη, Ta δ᾽ ἄλλα ἔσχεν ἐπιεικέστατα, οὔροισιν e , \ \ > \ 4“: 7 ἢ rn ὑπόστασις. περὶ δὲ εἰκοστὴν ἐνάτην ὀφθαλμοῦ
+ἤμεσε χολώδεα, EavOd, ὀλίγα, ἀπὸ δὲ κοιλίης , 4 / κόπρανα διῆλθε, pet ὀλίγον δὲ μέλανα, ὀλίγα, Υ - ΄ > ” ’ ΄
+ANETTA οὖρα λεπτά, οὐκ εὔχρω. ὀκτωκαιδεκάτῃ οὐ κατενόει, κωματώδης. ἐννεακαιδεκάτῃ διὰ τῶν αὐτῶν. εἰκοστῇ ὕπνωσε, κατενόει πάντα, ἵδρωσεν, ἄπυρος, οὐκ ἐδίψη, οὖρα δὲ λεπτά. εἰκοστῇ πρώτῃ σμικρὰ παρέκρουσεν, ὑπεδίψη, ὑὕὑπο- χονδρίου πόνος καὶ περὶ ὀμφαλὸν παλμὸς διὰ τέλεος. εἰκοστῇ τετάρτῃ οὔροισιν ὑπόστασις, , 7) ’ A e / :) ’, -“ κατενόει πάντα. εἰκοστῇ ἑβδόμῃ ἰσχίου δεξιοῦ ’ / \ ’ » » >) / ” ὀδύνη, Ta δ᾽ ἄλλα ἔσχεν ἐπιεικέστατα, οὔροισιν e , \ \ > \ 4“: 7 ἢ rn ὑπόστασις. περὶ δὲ εἰκοστὴν ἐνάτην ὀφθαλμοῦ
 224
 
 EPIDEMICS III, case πὶ.
@@ -4907,7 +5226,9 @@ EIMAHMION Τ'
 
 a b] / 5 / a δεξιοῦ ὀδύνη, οὖρα λεπτά. τεσσαρακοστῇ διε- ΄ ΄ / ς , vA χώρησε φλεγματώδεα, λευκά, ὑπόσυχνα, ἵδρωσε πολλῷ δι᾽ ὅλου, τελέως ἐκρίθη.1
 1. τς rn /
-δ΄. “Ev Θάσῳ Φιλιστῆς 5 κεφαλὴν ἐπόνει χρόνον \ / \ id \ / > πολὺν καί ποτε Kal ὑποκαρωθεὶς κατεκλίθη" ἐκ n , ς 4 δὲ πότων πυρετῶν συνεχέων γενομένων ὁ πόνος N n παρωξύνθη. νυκτὸς ἐπεθερμάνθη τὸ πρῶτον. a ΄ » / >] / \ \ lal τῇ πρώτῃ ἤμεσε χολώδεα, ὀλίγα, ξανθὰ τὸ πρῶ- \ \ a 53). ἢ ΄ ᾽ \ \ , TOV, μετὰ δὲ ταῦτα ἰώδεα πλείω, ἀπὸ δὲ κοιλίης an / κόπρανα διῆλθε: νύκτα δυσφόρως. δευτέρῃ κώ- φωσις, πυρετὸς ὀξύς, ὑποχόνδριον δεξιὸν συν- / » > Nor, 5 , / ετάθη, ἔρρεπεν ἐς τὰ ἔσω' οὖρα λεπτά, διαφανέα,
+δ΄. “Ev Θάσῳ Φιλιστῆς 5 κεφαλὴν ἐπόνει χρόνον \ / \ id \ / > πολὺν καί ποτε Kal ὑποκαρωθεὶς κατεκλίθη" ἐκ n , ς 4 δὲ πότων πυρετῶν συνεχέων γενομένων ὁ πόνος
+N n παρωξύνθη. νυκτὸς ἐπεθερμάνθη τὸ πρῶτον. a ΄ » / >] / \ \ lal τῇ πρώτῃ ἤμεσε χολώδεα, ὀλίγα, ξανθὰ τὸ πρῶ- \ \ a 53). ἢ ΄ ᾽ \ \ ,
+TOV, μετὰ δὲ ταῦτα ἰώδεα πλείω, ἀπὸ δὲ κοιλίης an / κόπρανα διῆλθε: νύκτα δυσφόρως. δευτέρῃ κώ- φωσις, πυρετὸς ὀξύς, ὑποχόνδριον δεξιὸν συν- / » > Nor, 5 , / ετάθη, ἔρρεπεν ἐς τὰ ἔσω' οὖρα λεπτά, διαφανέα,
 > > , ΄ /
 εἶχεν ἐναιώρημα γονοειδές, σμικρόν: ἐξεμάνη / , περὶ μέσον ἡμέρης. τρίτῃ δυσφόρως. τετάρτῃ σπασμοί, παρωξύνθη. πέμπτῃ πρωὶ ἀπέθανεν. ΄ Ai , ἃ / ΝΥ ΟΣ 4 4 ε΄. Χαιρίωνα, ὃς κατέκειτο Tapa ΤΔημαινέτῳ,Ἷ fa He rn ἐκ πότου πῦρ ἔλαβεν. αὐτίκα δὲ κεφαλῆς βάρος ἐπώδυνον, οὐκ ἐκοιμᾶτο, κοιλίη ταραχώδης λεπτοῖ- Π ig {2 / Ν > 4 a civ, ὑποχολώδεσι. τρίτῃ πυρετὸς ὀξύς, κεφαλῆς τρόμος, μάλιστα δὲ χείλεος τοῦ κάτω: μετ᾽ ὀλίγον tn / δὲ ῥῖγος, σπασμοί, πάντα Tapéxpovce, νύκτα / , / δυσφόρως. τετάρτῃ Ov ἡσυχίης, σμικρὰ ἐκοιμήθη,
 
@@ -4967,7 +5288,8 @@ EMIAHMION Τὶ
 
 a lal / / τῶν αὐτῶν. ἑβδόμῃ ἐπερρίγωσε, πυρετὸς ὀξύς, δ \ ἵδρωσε δι’ ὅλου, ἐκρίθη. τούτῳ διὰ τέλεος ἀπὸ / / , 5 / ” κοιλίης διαχωρήματα χολώδεα, ὀλίγα, ἄκρητα" i / 3 1 ” > , bd / οὖρα λεπτά, ovK! εὔχρω, ἐναιώρημα ἐπινέφελον
 ls
-ἔχοντα. περὶ ὀγδόην οὔρησεν εὐχροώτερα, ἔχοντα ὑπόστασιν λευκὴν ὀλίγην, κατενόει, ἄπυρος" διέ- ’ / e , Ν \ Aurev. ἐνάτῃ ὑπέστρεψε. περὶ δὲ τεσσαρεσ-
+ἔχοντα. περὶ ὀγδόην οὔρησεν εὐχροώτερα, ἔχοντα ὑπόστασιν λευκὴν ὀλίγην, κατενόει, ἄπυρος" διέ- ’ / e , Ν \
+Aurev. ἐνάτῃ ὑπέστρεψε. περὶ δὲ τεσσαρεσ-
 /
 καιδεκάτην πυρετὸς ὀξύς. ἑκκαιδεκάτῃ ἤμεσε γὃ θ Ψ' e / e ὃ , χολώδεα, EavOd, ὑπόσυχνα. ἑπτακαιδεκάτῃ 7 δὴ uA tA ἐπερρίγωσε, πυρετὸς ὀξύς, ἵδρωσεν, ἄπυρος ἐκρίθη. οὖρα μετὰ ὑποστροφὴν καὶ κρίσιν εὔχρω, ὑπόστασιν ἔχοντα, οὐδὲ παρέκρουσεν ἐν τῇ ὑποστροφῇς ὀκτωκαιδεκάτῃ ἐθερμαίνετο σμικρά, ὑπεδίψη, οὖρα λεπτά, ἐναιώρημα ἐπινέ-
 /
@@ -5037,7 +5359,8 @@ The woman suffering from angina who lay sick in the house of Aristion began her 
 
 First day. Shivered, and grew hot.
 
-1 Here ῥεύματα πολλὰ must mean ‘‘ many fluxes,” but in ᾿ Bas + : ς( Ἵ ΕΣ Epidemics III. iv. it means ‘‘ copious fluxes.
+1 Here ῥεύματα πολλὰ must mean ‘‘ many fluxes,” but in ᾿ Bas + : ς( Ἵ ΕΣ
+Epidemics III. iv. it means ‘‘ copious fluxes.
 2. Or, with Galen’s reading, ‘‘she had a cough, but brought
 up no concocted sputum.”
 
@@ -5099,7 +5422,8 @@ The pains were also lower, in the region of the bowels. Constant tormina. No thi
 
 EIMAHMION Τ'
 
-» > ᾽ / / / ἄγρυπνος. οὖρα ὀλίγα, λεπτά. διαχωρήματα , / \ ’ ’, 3 lal > / > 4 ὠμά, AeTTTA, OALYA. ὠφελεῖν OUKETL ἠδύνατο, ἀπέθανεν. / a an an (. Γυναῖκα ἐξ ἀποφθορῆς νηπίου τῶν περὶ / an a rn Παντιμίδην τῇ πρώτῃ πῦρ ἔλαβε. γλῶσσα ἐπίξηρος, διψώδης, ἀσώδης, ἄγρυπνος. κοιλίη ταραχώδης λεπτοῖσι, πολλοῖσιν, ὠμοῖσι. δευτέρῃ
+» > ᾽ / / / ἄγρυπνος. οὖρα ὀλίγα, λεπτά. διαχωρήματα , / \ ’ ’, 3 lal > / > 4 ὠμά, AeTTTA, OALYA. ὠφελεῖν OUKETL ἠδύνατο, ἀπέθανεν. / a an an
+(. Γυναῖκα ἐξ ἀποφθορῆς νηπίου τῶν περὶ / an a rn Παντιμίδην τῇ πρώτῃ πῦρ ἔλαβε. γλῶσσα ἐπίξηρος, διψώδης, ἀσώδης, ἄγρυπνος. κοιλίη ταραχώδης λεπτοῖσι, πολλοῖσιν, ὠμοῖσι. δευτέρῃ
 > / \ 3 6 > ἮΝ / ͵7
 ἐπερρίγωσε, TUPETOS ὀξύς, ἀπὸ κοιλίης πολλά,
 «
@@ -5160,7 +5484,9 @@ a \ πολλοῖσιν ἀκαίροισι διὰ τέλεος" οὖρα ὀ�
 /
 πυρετὸς ὀξύς, δίψα, πολὺς βληστρισμός, περὶ δείλην ἵδρωσε δι’ ὅλου ψυχρῷ, ψύξις, ἄκρεα ψυχρά, οὐκέτι ἀνεθερμαίνετο" καὶ πάλιν ἐς νύκτα ἐπερρίγωσεν, ἄκρεα οὐκ ἀνεθερμαίνετο, οὐχ ¢ , ὕπνωσε, σμικρὰ παρέκρουσε, καὶ πάλιν ταχὺ / ΄ / κατενόει. ὀγδόῃ περὶ μέσον ἡμέρης ἀνεθερμάνθη, , » ’ διψώδης, κωματώδης, ἀσώδης, ἤμεσε χολώδεα ν oe , ΄ ͵ ᾽ ᾿ , σμικρὰ ὑπόξανθα. νύκτα δυσφόρως, οὐκ ἐκοιμήθη, ” Nees ! 5) > aA suas. / οὔρησε πολὺ ἀθρόον οὐκ εἰδυῖα. ἐνάτῃ συνέδωκε
 
-1 has here ΠΙΘΔΑΖΘ. Before the characters most MSS. have φρενιτιαία: φρενῖτις Galen. 2 After émepplywoe Galen adds γλῶσσα ξηρή.
+1 has here ΠΙΘΔΑΖΘ. Before the characters most
+MSS. have φρενιτιαία: φρενῖτις Galen.
+2 After émepplywoe Galen adds γλῶσσα ξηρή.
 
 236
 
@@ -5242,9 +5568,13 @@ II. The year was southerly and rainy, with no winds throughout. About the rising
 
 EMIAHMION I
 
-\ / y ἐξ / Ν \ σμικρὰ διεσπασμένως ἔπνευσαν' πάλιν δὲ περὶ rn “ ¢i ἀρκτοῦρον ἐν βορείοισιν ὕδατα πολλά. lal / n Γενομένου δὲ τοῦ ἔτεος νοτίου καὶ ὑγροῦ Kal la \ lal a fa μαλθακοῦ κατὰ μὲν χειμῶνα διῆγον ὑγιηρῶς πλὴν rn / ἈΝ ἐς τῶν φθινωδέων, περὶ ὧν γεγράψεται. \ \ n 4 ε an III. Πρωὶ δὲ τοῦ ἦρος ἅμα τοῖσι γενομένοισι A lal ψύχεσιν ἐρυσιπέλατα πολλά, τοῖσι μὲν μετὰ προφάσιος, τοῖσι δ᾽ οὔ, κακοήθεα" πολλοὺς ἔκτεινε, πολλοὶ φάρυγγας ἐπόνησαν" φωναὶ κακούμεναι, nr ΄ , καῦσοι, φρενιτικοί, στόματα ἀφθώδεα, αἰδοίοισι , , , ” , ΄ φύματα, ὀφθαλμίαι, ἄνθρακες, κοιλίαι ταραχώδεες, ͵ , .: ὦ» 5 5 ἀπόσιτοι, διψώδεες οἱ μέν, οἱ δ᾽ οὔ, οὖρα ταρα-
+\ / y ἐξ / Ν \ σμικρὰ διεσπασμένως ἔπνευσαν' πάλιν δὲ περὶ rn “ ¢i ἀρκτοῦρον ἐν βορείοισιν ὕδατα πολλά. lal / n Γενομένου δὲ τοῦ ἔτεος νοτίου καὶ ὑγροῦ Kal la \ lal a fa μαλθακοῦ κατὰ μὲν χειμῶνα διῆγον ὑγιηρῶς πλὴν rn / ἈΝ ἐς τῶν φθινωδέων, περὶ ὧν γεγράψεται. \ \ n 4 ε an
+III. Πρωὶ δὲ τοῦ ἦρος ἅμα τοῖσι γενομένοισι
+A lal ψύχεσιν ἐρυσιπέλατα πολλά, τοῖσι μὲν μετὰ προφάσιος, τοῖσι δ᾽ οὔ, κακοήθεα" πολλοὺς ἔκτεινε, πολλοὶ φάρυγγας ἐπόνησαν" φωναὶ κακούμεναι, nr ΄ , καῦσοι, φρενιτικοί, στόματα ἀφθώδεα, αἰδοίοισι , , , ” , ΄ φύματα, ὀφθαλμίαι, ἄνθρακες, κοιλίαι ταραχώδεες, ͵ , .: ὦ» 5 5 ἀπόσιτοι, διψώδεες οἱ μέν, οἱ δ᾽ οὔ, οὖρα ταρα-
 ’΄
-χώδεα, πολλά, κακά, κωματώδεες ἐπὶ πολὺ καὶ πάλιν ἄγρυπνοι, ἀκρισίαι πολλαί, δύσκριτα, “ ΄ / N \ > / ὕδρωπες, φθινώδεες πολλοί. τὰ μὲν ἐπιδημήσαντα νοσήματα ταῦτα. ἑκάστου δὲ τῶν ὑπογεγραμ- μένων εἰδέων ἧσαν οἱ κάμνοντες καὶ ἔθνῃσκον , ΄ 505. το Ἐν , - πολλοί. συνέπιπτε δ᾽ ἐφ᾽ ἑκάστοισι τούτων ὧδε. a Ν IV. Πολλοῖσι μὲν τὸ ἐρυσίπελας μετὰ προ- φάσιος ἐπὶ τοῖσι τυχοῦσι καὶ πάνυ ἐπὶ σμικροῖσι / 326 a , nr τρωματίοις ἐφ᾽ ὅλῳ TH σώματι, μάλιστα δὲ τοῖσι \ Υ περὶ ἑξήκοντα ἔτεα καὶ" περὶ κεφαλήν, εἰ καὶ \ ’ / an \ st > / σμικρὸν ἀμεληθείη. πολλοῖσι δὲ καὶ ἐν θεραπείῃ la) / \ €odar? μεγάλαι φλεγμοναὶ ἐγίνοντο, καὶ τὸ ἐρυσίπελας πολὺ ταχὺ πάντοθεν ἐπενέμετο. τοῖσι μὲν οὖν πλείστοισιν αὐτῶν ἀποστάσιες ἐς ἐμ- πυήματα συνέπιπτον: σαρκῶν καὶ νεύρων καὶ
+χώδεα, πολλά, κακά, κωματώδεες ἐπὶ πολὺ καὶ πάλιν ἄγρυπνοι, ἀκρισίαι πολλαί, δύσκριτα,
+“ ΄ / N \ > / ὕδρωπες, φθινώδεες πολλοί. τὰ μὲν ἐπιδημήσαντα νοσήματα ταῦτα. ἑκάστου δὲ τῶν ὑπογεγραμ- μένων εἰδέων ἧσαν οἱ κάμνοντες καὶ ἔθνῃσκον , ΄ 505. το Ἐν , - πολλοί. συνέπιπτε δ᾽ ἐφ᾽ ἑκάστοισι τούτων ὧδε. a Ν
+IV. Πολλοῖσι μὲν τὸ ἐρυσίπελας μετὰ προ- φάσιος ἐπὶ τοῖσι τυχοῦσι καὶ πάνυ ἐπὶ σμικροῖσι / 326 a , nr τρωματίοις ἐφ᾽ ὅλῳ TH σώματι, μάλιστα δὲ τοῖσι \ Υ περὶ ἑξήκοντα ἔτεα καὶ" περὶ κεφαλήν, εἰ καὶ \ ’ / an \ st > / σμικρὸν ἀμεληθείη. πολλοῖσι δὲ καὶ ἐν θεραπείῃ la) / \ €odar? μεγάλαι φλεγμοναὶ ἐγίνοντο, καὶ τὸ ἐρυσίπελας πολὺ ταχὺ πάντοθεν ἐπενέμετο. τοῖσι μὲν οὖν πλείστοισιν αὐτῶν ἀποστάσιες ἐς ἐμ- πυήματα συνέπιπτον: σαρκῶν καὶ νεύρων καὶ
 
 1 καὶ omitted by MSS., added by Littré from Galen. 2 Littré puts a comma at ἀμεληθείη and a colon at ἐοῦσι.
 
@@ -5277,7 +5607,8 @@ slight the neglect, and even when a patient was actually undergoing treatment. T
 
 ETMIAHMION IT
 
-ὀστέων ἐκπτώσιες μεγάλαι. VY δὲ Kal TO ῥεῦμα τὸ συνιστώμενον οὐ TUM ἴκελον, ἀλλὰ σηπεδών τις ἄλλη καὶ ῥεῦμα πολὺ καὶ ποικίλον. οἷσι μὲν οὖν περὶ κεφαλὴν τούτων τι συμπίπτοι γίνεσθαι, μάδησίς ΤΕ ὅλης τῆς κεφαλῆς ἐγίνετο καὶ τοῦ γενείου καὶ ὀστέων Ψιλώματα, καὶ ἐκπτώσιες καὶ πολλὰ ῥεύματα. ἐν πυρετοῖσί τε ταῦτα καὶ ἄνευ πυρετῶν. nv δὲ ταῦτα φοβερώτερα ἢ κακίω. οἷσι γὰρ ἐς ἐμπύημα ἤ τινα τοιοῦτον ἀφίκοιτο TET AT LOY," οἱ πλεῖστοι τούτων ἐσώζοντο. οἷσι δ᾽ ἡ μὲν φλεγμονὴ καὶ τὸ ἐρυσίπελας ἀπέλθοι, τοιαύτην δὲ ἀπόστασιν μηδεμίαν ποιήσαιτο, τούτων ἀπώλλυντο πολλοί. ὁμοίως δὲ καὶ εἴ πῃ ἄλλῃ τοῦ σώματος πλανηθείη, συνέπιπτε ταῦτα. πολλοῖσι μὲν γὰρ βραχίων καὶ πῆχυς ὅλος περιερρύη. οἷσι δ᾽ ἐπὶ τὰ πλευρά, ταῦτα ἐκα- κοῦτο ἢ τῶν ἔμπροσθέν τι ἢ τῶν ὄπισθεν. οἷσι δ᾽ ὅλος ὁ μηρὸς ἢ τὰ περὶ κνήμην ἀπεψιλοῦτο καὶ ποὺς ὅλος. ἦν δὲ πάντων ναλεπώτατα τῶν τοιούτων, ὅτε περὶ ἥβην καὶ αἰδοῖα γενοίατο. τὰ μὲν περὶ ἕλκεα καὶ μετὰ προφάσιος τοιαῦτα. πολλοῖσι δὲ ἐν πυρετοῖσι καὶ πρὸ πυρετοῦ καὶ ἐπὶ πυρετοῖσι συνέπιπτεν. ἦν δὲ καὶ τούτων, ὅσα μὲν ἀπόστασιν ποιήσαιτο, διὰ τοῦ ἐκπυῆσαι ἢ κατὰ κοιλίην ταραχή τίς ἐπίκαιρος ἢ χρηστῶν οὔρων διάδοσις γένοιτο, διὰ τούτων λελύσθαι, οἷσι δὲ μηδὲν τούτων συμπίπτοι, ἀσήμως δὲ ἀφανιξομένων, θανατώδεα γίνεσθαι. πολὺ μὲν οὖν πλείστοισι συνέπιπτε τὰ περὶ τὸ ἐρυσίπελας τοῦ ἦρος. παρείπετο δὲ καὶ διὰ τοῦ θέρεος καὶ ὑπὸ φθινόπωρον.
+ὀστέων ἐκπτώσιες μεγάλαι. VY δὲ Kal TO ῥεῦμα τὸ συνιστώμενον οὐ TUM ἴκελον, ἀλλὰ σηπεδών τις ἄλλη καὶ ῥεῦμα πολὺ καὶ ποικίλον. οἷσι μὲν οὖν περὶ κεφαλὴν τούτων τι συμπίπτοι γίνεσθαι, μάδησίς ΤΕ ὅλης τῆς κεφαλῆς ἐγίνετο καὶ τοῦ γενείου καὶ ὀστέων Ψιλώματα, καὶ ἐκπτώσιες καὶ πολλὰ ῥεύματα. ἐν πυρετοῖσί τε ταῦτα καὶ ἄνευ πυρετῶν. nv δὲ ταῦτα φοβερώτερα ἢ κακίω. οἷσι γὰρ ἐς ἐμπύημα ἤ τινα τοιοῦτον ἀφίκοιτο
+TET AT LOY," οἱ πλεῖστοι τούτων ἐσώζοντο. οἷσι δ᾽ ἡ μὲν φλεγμονὴ καὶ τὸ ἐρυσίπελας ἀπέλθοι, τοιαύτην δὲ ἀπόστασιν μηδεμίαν ποιήσαιτο, τούτων ἀπώλλυντο πολλοί. ὁμοίως δὲ καὶ εἴ πῃ ἄλλῃ τοῦ σώματος πλανηθείη, συνέπιπτε ταῦτα. πολλοῖσι μὲν γὰρ βραχίων καὶ πῆχυς ὅλος περιερρύη. οἷσι δ᾽ ἐπὶ τὰ πλευρά, ταῦτα ἐκα- κοῦτο ἢ τῶν ἔμπροσθέν τι ἢ τῶν ὄπισθεν. οἷσι δ᾽ ὅλος ὁ μηρὸς ἢ τὰ περὶ κνήμην ἀπεψιλοῦτο καὶ ποὺς ὅλος. ἦν δὲ πάντων ναλεπώτατα τῶν τοιούτων, ὅτε περὶ ἥβην καὶ αἰδοῖα γενοίατο. τὰ μὲν περὶ ἕλκεα καὶ μετὰ προφάσιος τοιαῦτα. πολλοῖσι δὲ ἐν πυρετοῖσι καὶ πρὸ πυρετοῦ καὶ ἐπὶ πυρετοῖσι συνέπιπτεν. ἦν δὲ καὶ τούτων, ὅσα μὲν ἀπόστασιν ποιήσαιτο, διὰ τοῦ ἐκπυῆσαι ἢ κατὰ κοιλίην ταραχή τίς ἐπίκαιρος ἢ χρηστῶν οὔρων διάδοσις γένοιτο, διὰ τούτων λελύσθαι, οἷσι δὲ μηδὲν τούτων συμπίπτοι, ἀσήμως δὲ ἀφανιξομένων, θανατώδεα γίνεσθαι. πολὺ μὲν οὖν πλείστοισι συνέπιπτε τὰ περὶ τὸ ἐρυσίπελας τοῦ ἦρος. παρείπετο δὲ καὶ διὰ τοῦ θέρεος καὶ ὑπὸ φθινόπωρον.
 
 242
 
@@ -5315,7 +5646,8 @@ VI. Now the ardent fevers and phrenitis began early in the spring after the cold
 These suffered acute and fatal symptoms. The constitution of the ardent fevers that occurred was as follows. At the beginning coma, nausea, shivering, acute fever, no great thirst, no delirium, slight epistaxis. The exacerbations in most cases on even days, and about the time of the exacerbations there was loss of memory with prostration and speechlessness. The feet and hands of these patients were always colder than usual, most especially about the times of exacerbation. Slowly and in no healthy manner they recovered their heat, becoming rational again and conversing. Either the coma held them continuously without sleep, or they were wakeful and in pain. Bowels disordered in the majority of these cases, with crude, thin, copious stools. Urine copious, thin, with no critical or favourable sign, nor did any other critical sign appear in these patients.
 For there occurred neither favourable hemorrhage
 
-1 The word so rendered has puzzled the commentators from very early times. See the full discussion of Littré ad loc. The ancients interpreted either ‘‘cooped up” or “altered,” ‘‘faussée” (Littré). See Erotian sub voce φωναὶ κατείλλουσαι. 1 think that H. used a strange word metaphorically on purpose to describe a strange alteration in the voice, which was as it were ‘‘imprisoned” or (to borrow a motoring expression) ‘ silenced.”
+1 The word so rendered has puzzled the commentators from very early times. See the full discussion of Littré ad loc. The ancients interpreted either ‘‘cooped up” or
+“altered,” ‘‘faussée” (Littré). See Erotian sub voce φωναὶ κατείλλουσαι. 1 think that H. used a strange word metaphorically on purpose to describe a strange alteration in the voice, which was as it were ‘‘imprisoned” or (to borrow a motoring expression) ‘ silenced.”
 
 245
 
@@ -5328,11 +5660,13 @@ LO
 LA Μ lal » , » ΄ Sees, οὔτε TLS ἄλλη τῶν εἰθισμένων ἀπόστασις ἐγένετο κρίσιμος. ἔθνῃσκόν τε ἕκαστος ὡς τύχοι, πεπλα- νημένως τὰ πολλά, περὶ τὰς κρίσιας, ἐκ πολλοῦ δέ τινες ἄφωνοι, ἱδρῶντες πολλοί. τοῖσι μὲν ὀλεθρίως “ἔχουσι συνέπιπτε ταῦτα" παραπλήσια δὲ καὶ τοῖσι φρενιτικοῖσιν. ἄδιψοι δὲ πάνυ οὗτοι ἧσαν, οὐδ᾽ ἐξεμάνη τῶν φρενιτικῶν οὐδείς, ὥσπερ ἐπ᾿ ἄλλοισιν, ἀλλ᾽ ἄλλῃ τινὶ καταφορῇ νωθρῇ καρηβαρέες ' ἀπώλλυντο.
 
 VII. Ἦσαν δὲ καὶ ἄλλοι πυρετοί, περὶ ὧν γε- γράψεται. στόματα πολλοῖσιν ἀφθώδεα, ἑλκώδεα. ῥεύματα περὶ αἰδοῖα πολλά, ἑλκώματα, φύματα ἔξωθεν, ἔσωθεν. τὰ περὶ βουβῶνας. ὀφθαλμίαι ὑγραί, μακροχρόνιοι μετὰ πόνων. ἐπιφύσιες βλεφά- ρων ἔξωθεν, ἔσωθεν, πολλῶν φθείροντα τὰς ὄψιας, ἃ σῦκα ἐπονομάζουσιν. ἐφύετο δὲ καὶ ἐπὶ τῶν ἄλλων ἑλκέων πολλὰ καὶ ἐν αἰδοίοισιν. ἄνθρακες πολλοὶ κατὰ θέρος καὶ ἄλλα, ἃ on καλεῖται. ἐκθύματα μεγάλα. ἕρπητες πολλοῖσι μεγάλοι.
-VIII. Τὰ δὲ κατὰ κοιλίην πολλοῖσι πολλὰ καὶ βλαβερὰ συνέβαινε. πρῶτον μὲν τεινεσμοὶ πολλοῖσιν ἐπιπόνως, πλείστοισι δὲ παιδίοισι, \ -“ Dee 38 ἈΝ ser. ‘ 5 ΄ Ν καὶ πᾶσιν 3 ὅσα ὃ πρὸ ἥβης, καὶ ἀπώλλυντο τὰ πλεῖστα τούτων. λειεντερικοὶ πολλοί. δυσεντε- ΄ x09 @ , ᾽ , \ \ , ριώδεες, οὐδ᾽ οὗτοι λίην ἐπιπόνως. τὰ δὲ χολώδεα \ \ \ \ \ id , “ καὶ λιπαρὰ καὶ λεπτὰ καὶ ὑδατώδεα' πολλοῖσι So Galen (XVI 579) καταφορῇ κακῇ νωθρῇ βαρέως MSS. πᾶσιν 1) and Galen: παισὶν V. ὅσα MSS.: ὅσοι most editions.
+VIII. Τὰ δὲ κατὰ κοιλίην πολλοῖσι πολλὰ καὶ βλαβερὰ συνέβαινε. πρῶτον μὲν τεινεσμοὶ πολλοῖσιν ἐπιπόνως, πλείστοισι δὲ παιδίοισι, \ -“ Dee 38 ἈΝ ser. ‘ 5 ΄ Ν καὶ πᾶσιν 3 ὅσα ὃ πρὸ ἥβης, καὶ ἀπώλλυντο τὰ πλεῖστα τούτων. λειεντερικοὶ πολλοί. δυσεντε- ΄ x09 @ , ᾽ , \ \ , ριώδεες, οὐδ᾽ οὗτοι λίην ἐπιπόνως. τὰ δὲ χολώδεα \ \ \ \ \ id , “ καὶ λιπαρὰ καὶ λεπτὰ καὶ ὑδατώδεα' πολλοῖσι
+So Galen (XVI 579) καταφορῇ κακῇ νωθρῇ βαρέως MSS. πᾶσιν 1) and Galen: παισὶν V. ὅσα MSS.: ὅσοι most editions.
 
 eo 1 μ᾿
 
-1 Possibly ‘‘ frequent,” ‘‘common.” So Littré. This is one of the most doubtful cases of those difficult words in a medical context, πολύς and ὀλίγος in the plural. See General Introduction, p. lxi.
+1 Possibly ‘‘ frequent,” ‘‘common.” So Littré. This is one of the most doubtful cases of those difficult words in a medical context, πολύς and ὀλίγος in the plural. See
+General Introduction, p. lxi.
 
 246
 
@@ -5363,7 +5697,8 @@ Stools bilious, greasy, thin and watery. In many
 
 1 ἐνόντων MSS. But should we not expect ἐνεόντων Ὁ I suggest μενόντων. Cf. my. suggestion on p. 320. 2 After καὶ MSS. have of. Blass omitted.
 
-1 Littré in a long and obscure note argues that only ἄνευ πυρετῶν and not ἐν πυρετοῖσι can belong to the preceding phrase, apparently because it is illogical to say that fever was present when the disease consisted merely of unhealthy stools. But the writer does not wish to exclude fever; he merely wishes to exclude from this class of patient tenesmus, lientery and dysentery. The commentary of Galen, πολλοῖς δέ φησιν αὐτὸ τοῦτο γενέσθαι τὸ νόσημα, τουτέστι τὸ διαχωρεῖν τὰ τοιαῦτα" καὶ γὰρ καὶ χωρὶς πυρετῶν ἐνίοις τοῦτο γενέσθαι φησί, does not, as Littré supposes, support his contention. The phrase καὶ χωρὶς πυρετῶν ἐνίοις τοῦτο γενέσθαι φησὶ implies καὶ ἐν πυρετοῖς τοῦτο ἐγένετο.
+1 Littré in a long and obscure note argues that only ἄνευ πυρετῶν and not ἐν πυρετοῖσι can belong to the preceding phrase, apparently because it is illogical to say that fever was present when the disease consisted merely of unhealthy stools. But the writer does not wish to exclude fever; he merely wishes to exclude from this class of patient tenesmus, lientery and dysentery. The commentary of Galen, πολλοῖς δέ φησιν αὐτὸ τοῦτο γενέσθαι τὸ νόσημα, τουτέστι τὸ διαχωρεῖν τὰ τοιαῦτα" καὶ γὰρ καὶ χωρὶς πυρετῶν ἐνίοις τοῦτο γενέσθαι φησί, does not, as
+Littré supposes, support his contention. The phrase καὶ χωρὶς πυρετῶν ἐνίοις τοῦτο γενέσθαι φησὶ implies καὶ ἐν πυρετοῖς τοῦτο ἐγένετο.
 
 2 It is hard to separate διέξοδοι from τῶν πολλῶν, yet the sense seems to require it. The next sentence states that these evacuations caused no relief, evidently because they
 
@@ -5375,7 +5710,9 @@ eases this condition of the bowels constituted the disease itself, fever being s
 
 IX. Loss of appetite, to a degree that I never met before, attended all the cases described above, but most especially the last, and of them, and of the others also, especially such as were fatally stricken.4
 
-did not clear the trouble from the bowel. Now if διέξοδοι be taken with τῶν πολλῶν, the only possible translation is ‘‘evacuations of the many contents which were retained there,” implying complete evacuation. Galen’s comment (Kihn XVII, PartI, p. 708) bears out the former interpretation: τὰς δὲ διεξόδους. τουτέστὶ τὰς κενώσεις, αὐτοῖς συμβῆναι, πολλῶν ἐνόντων καὶ ἐπισχόντων . . . .. καὶ διὰ τοῦτο μηδὲ τοὺς πόνους λύειν τὰ διεξιόντα. πῶς γὰρ οἷόν τε λύειν αὐτά, πολλῶν ἔτι τῶν ἐπεχομένων ὄντων ; It should be noticed that ἐπισχόντων is probably from ἐπίσχω (Galen’s ἐπεχομένων) and not from ἐπέχω, although I cannot find a parallel for intransitive ἐπίσχω in this sense.
+did not clear the trouble from the bowel. Now if διέξοδοι be taken with τῶν πολλῶν, the only possible translation is
+‘‘evacuations of the many contents which were retained there,” implying complete evacuation. Galen’s comment
+(Kihn XVII, PartI, p. 708) bears out the former interpretation: τὰς δὲ διεξόδους. τουτέστὶ τὰς κενώσεις, αὐτοῖς συμβῆναι, πολλῶν ἐνόντων καὶ ἐπισχόντων . . . .. καὶ διὰ τοῦτο μηδὲ τοὺς πόνους λύειν τὰ διεξιόντα. πῶς γὰρ οἷόν τε λύειν αὐτά, πολλῶν ἔτι τῶν ἐπεχομένων ὄντων ; It should be noticed that ἐπισχόντων is probably from ἐπίσχω (Galen’s ἐπεχομένων) and not from ἐπέχω, although I cannot find a parallel for intransitive ἐπίσχω in this sense.
 
 5. The writer has not expressed himself clearly in this
 chapter, which seems to be the roughest of rough notes. The last two sentences apparently mean :—
@@ -5418,7 +5755,8 @@ XII. Many other forms also of fever were epidemic :—tertians, quartans, night 
 Most of these cases were protracted, for the abscessions too which took place did not prove critical as in other cases; nay rather, in all cases all symptoms marked obscurity of crisis,? or absence of crisis, or protraction of the disease, but most especially in the patients last described. A few
 
 ? See the preceding note.
-Χ Ul ’ 9 3 For δύσκριτον see Foes’ Oeconomia, sub voce. It means that it was hard to see when a crisis took place, or that the crisis was not a marked one.
+Χ Ul ’ 9
+3 For δύσκριτον see Foes’ Oeconomia, sub voce. It means that it was hard to see when a crisis took place, or that the crisis was not a marked one.
 
 251
 
@@ -5477,7 +5815,8 @@ moist, frothy, which came from the head, were abundant. But by far the worst sym
 
 XIV. The physical characteristics of the consumptives were:—skin smooth, whitish, lentil-coloured, reddish ; bright eyes;! a leucophlegmatic ?  condition; shoulder-blades projecting like wings. Women too so. As to those with a melancholic? or a rather sanguine 2 complexion, they were attacked by ardent fevers, phrenitis and dysenteric troubles. Tenesmus affected young, phlegmatic? people; the chronic diarrhoea and acrid, greasy stools affected persons of a bilious? temperament.
 
-XV. In all the cases described spring was the worst enemy, and caused the most deaths; summer was the most favourable season, in which fewest died. In autumn and during the season of the Pleiades, on the other hand, there were again deaths, usually on the fourth day. And it seems to me natural that the coming on of summer should have been helpful. For the coming on of winter resolves the diseases of summer, and the coming on of summer removes those of winter. And yet in
+XV. In all the cases described spring was the worst enemy, and caused the most deaths; summer was the most favourable season, in which fewest died. In autumn and during the season of the
+Pleiades, on the other hand, there were again deaths, usually on the fourth day. And it seems to me natural that the coming on of summer should have been helpful. For the coming on of winter resolves the diseases of summer, and the coming on of summer removes those of winter. And yet in
 
 2 See General Introduction, p. xlvi-li, on the humours. ‘Bitter bile” was the same as that sometimes called ** vellow.”
 
@@ -5520,7 +5859,8 @@ But nevertheless the change from the other constitution proved beneficial.
 
 XVI. The power, too, to study correctly what has been written I consider to be an important part of the art of medicine. The man who has learnt these things and uses them will not, I think, make great mistakes in the art. And it is necessary to learn accurately each constitution of the seasons as well as the disease; what common element in the constitution or in the disease is good, and what common element in the constitution or in the disease is bad ; what malady is protracted and fatal, what is protracted and likely to end in recovery ; what acute illness is fatal, what acute illness is likely to end in recovery. With this knowledge it is easy to examine the order of the critical days, and to prognosticate therefrom. One who has knowledge of these matters can know whom he ought to treat, as well as the time and method of treatment.”
 
-SIXTEEN CASES CasE I
+SIXTEEN CASES
+CasE I
 
 XVII. In Thasos the Parian who lay sick beyond the temple of Artemis was seized with acute fever, which at the beginning was continuous and ardent.
 Thirst. At the beginning coma followed by sleeplessness. Bowels disordered at the beginning ; urine thin.
@@ -5604,7 +5944,8 @@ constipated with hot,! undigested stools. Urine throughout bad; mostly comatose;
 
 Cast II
 
-In Thasos the woman who lay sick by the Cold Water, on the third day after giving birth to a daughter without lochial discharge, was seized with acute fever accompanied by shivering. For a long time before her delivery she had suffered from fever, being confined to bed and averse to food. After the rigor that took place, the fevers were continuous, acute, and attended with shivering.
+In Thasos the woman who lay sick by the Cold
+Water, on the third day after giving birth to a daughter without lochial discharge, was seized with acute fever accompanied by shivering. For a long time before her delivery she had suffered from fever, being confined to bed and averse to food. After the rigor that took place, the fevers were continuous, acute, and attended with shivering.
 
 Eighth and following days. Much delirium, quickly followed by recovery of reason; bowels disturbed with copious, thin, watery and bilious stools; no thirst.
 
@@ -5687,7 +6028,8 @@ vy ” τ \ ἈΝ -“ > / ἄναυδος, ἄφωνος, ἐπὶ TO χεῖρ
 
 EPIDEMICS III, cases u1.-1v.
 
-speechless and voiceless; grew worse; recovered warmth after a time; black urine with a substance Hoating in it; night peaceful ; slept.
+speechless and voiceless; grew worse; recovered warmth after a time; black urine with a substance
+Hoating in it; night peaceful ; slept.
 
 Fifth day. Seemed to be relieved, but there was heaviness in the bowels with pain; thirst; painful night.
 
@@ -5771,15 +6113,19 @@ Third day. The fever went down ; abundance of urine, with concocted and copious 
 > ’ \ , ἃ ,
 ζ΄. “Ev ᾿Αβδήροισι τὴν παρθένον, ἣ κατέκειτο
 > δ an e n ς nr \ / o- a Ge
-ἐπὶ τῆς ἱρῆς ὁδοῦ, πυρετὸς Kavawdns ἔλαβεν" ἣν δὲ διψώδης καὶ ἄγρυπνος. κατέβη δὲ τὰ γυναικεῖα πρῶτον αὐτῇ. ἕκτῃ ἄση πολλή, ’ \ lol ἔρευθος, φρικώδης, ἀλύουσα. ἑβδόμῃ διὰ τῶν n = \ 4 > \ αὐτῶν, οὖρα λεπτὰ μέν, εὔχρω δέ, TA περὶ τὴν ’ > ’ / ’ / , Ν κοιλίην οὐκ ἠνώχλει. ὀγδόῃ κώφωσις, πυρετὸς Yes " Oh tee , , 5 ὀξύς, ἄγρυπνος, ἀσώδης, φρικώδης, κατενόει, οὖρα ὅμοια. ἐνάτῃ διὰ τῶν αὐτῶν' καὶ τὰς ἑπομένας
+ἐπὶ τῆς ἱρῆς ὁδοῦ, πυρετὸς Kavawdns ἔλαβεν" ἣν δὲ διψώδης καὶ ἄγρυπνος. κατέβη δὲ τὰ γυναικεῖα πρῶτον αὐτῇ. ἕκτῃ ἄση πολλή, ’ \ lol ἔρευθος, φρικώδης, ἀλύουσα. ἑβδόμῃ διὰ τῶν n = \ 4 > \ αὐτῶν, οὖρα λεπτὰ μέν, εὔχρω δέ, TA περὶ τὴν ’ > ’ / ’ / , Ν κοιλίην οὐκ ἠνώχλει. ὀγδόῃ κώφωσις, πυρετὸς
+Yes " Oh tee , , 5 ὀξύς, ἄγρυπνος, ἀσώδης, φρικώδης, κατενόει, οὖρα ὅμοια. ἐνάτῃ διὰ τῶν αὐτῶν' καὶ τὰς ἑπομένας
 ,
-οὕτως" ἡ κώφωσις παρέμενε. τεσσαρεσκαιδεκάτῃ fol ς τὰ τῆς γνώμης ταραχώδεα, ὁ πυρετὸς συνέδωκεν. € , SN «ς a“ > Ye VA {- , ETTAKALOEKATN διὰ ῥινῶν ἐρρύη πολύ, ἡ κώφωσις / \ \ / σμικρὰ συνέδωκε. Kal Tas ἑπομένας aon, a Ψ' ’ “ lol κωφότης᾽ ἐνῆν Kal παράληρος. εἰκοστῇ ποδῶν
+οὕτως" ἡ κώφωσις παρέμενε. τεσσαρεσκαιδεκάτῃ fol ς τὰ τῆς γνώμης ταραχώδεα, ὁ πυρετὸς συνέδωκεν. € , SN «ς a“ > Ye VA {- ,
+ETTAKALOEKATN διὰ ῥινῶν ἐρρύη πολύ, ἡ κώφωσις / \ \ / σμικρὰ συνέδωκε. Kal Tas ἑπομένας aon, a Ψ' ’ “ lol κωφότης᾽ ἐνῆν Kal παράληρος. εἰκοστῇ ποδῶν
 50. 7 a , ᾽ ͵ ς ΄
 ὀδύνη" κωφότης, παράληρος ἀπέλιπεν, ἡμορράγησε \ a 7 Y a σμικρὰ διὰ ῥινῶν, ispwoev, ἄπυρος. εἰκοστῇ « Ν ¢e / , τετάρτῃ ὁ πυρετὸς ὑπέστρεψε, κώφωσις πάλιν, an / , n ποδῶν ὀδύνη παρέμεινεν, παρακοπή. εἰκοστῇ lal ͵ ἑβδόμῃ ἵδρωσε πολλῷ, ἄπυρος, ἡ κώφωσις ἐξ- an lal / > έλιπεν, ἡ TOV ποδῶν ὑπέμενεν ὀδύνη, τὰ δ᾽ ἄλλα / 5 / 2 τελέως ἐκρίθη.
 ᾽
-η΄. Ἔν ᾿Αβδήροισιν ᾿Αναξίωνα, ὃς κατέκειτο “ / / 5 παρὰ τὰς Θρηϊκίας πύλας, πυρετὸς ὀξὺς ἔλαβε"
+η΄. Ἔν ᾿Αβδήροισιν ᾿Αναξίωνα, ὃς κατέκειτο
+“ / / 5 παρὰ τὰς Θρηϊκίας πύλας, πυρετὸς ὀξὺς ἔλαβε"
 
-1 V has here MIAIAYNAOIIBAY, 2 V has here WIOKZY.
+1 V has here MIAIAYNAOIIBAY,
+2 V has here WIOKZY.
 
 268
 
@@ -5789,7 +6135,8 @@ Fourth day, About mid-day a hot, violent sweating all over; no fever; crisis; no
 
 Case VII
 
-In Abdera the maiden who lay sick by the Sacred Way was seized with a fever of the ardent type. She was thirsty and sleepless. Menstruation occurred for the first time.
+In Abdera the maiden who lay sick by the Sacred
+Way was seized with a fever of the ardent type. She was thirsty and sleepless. Menstruation occurred for the first time.
 
 Stath day. Much nausea; redness; shivering; restlessness.
 
@@ -5829,9 +6176,12 @@ In Abdera Anaxion, who lay sick by the Thracian gate, was seized with acute feve
 
 1 αἵτε Littré: ἔτι MSS.
 
-2 After κρίσιν the MSS. have ἐκουφίσθη. Omitted by Littré. 3 V has here MIMAAAYT.
+2 After κρίσιν the MSS. have ἐκουφίσθη. Omitted by
+Littré.
+3 V has here MIMAAAYT.
 
-1 T am conscious of a slight change in diction and method in this part of the Epidemics. I mention four points :-— (1) The frequent use of πυρετὸς in the plural, which is unusual when it simply means ‘‘feverishness ” (Cases ΨΙΠΙ, ΤΧ, KUT ΧΙΠῚ.
+1 T am conscious of a slight change in diction and method in this part of the Epidemics. I mention four points :-—
+(1) The frequent use of πυρετὸς in the plural, which is unusual when it simply means ‘‘feverishness ” (Cases ΨΙΠΙ, ΤΧ, KUT ΧΙΠῚ.
 (2) Romana is used of evacuations (Cases VII, IX οὖρα... κατέβαινεν, XII).
 
 270
@@ -5886,7 +6236,8 @@ z ἀγωγῆς MSS.: ἀγορῆς Blass.
 
 EPIDEMICS III, case 1x.
 
-compelled to do so. He lived close to the Upper Road.! An acute, ardent fever seized him. Vomited at the beginning copious, bilious matters; thirst ; great discomfort ; urine thin and black, sometimes with, sometimes without, substances suspended in it. Painful night, with fever rising now in this way, now in that, but for the most part irregularly.
+compelled to do so. He lived close to the Upper
+Road.! An acute, ardent fever seized him. Vomited at the beginning copious, bilious matters; thirst ; great discomfort ; urine thin and black, sometimes with, sometimes without, substances suspended in it. Painful night, with fever rising now in this way, now in that, but for the most part irregularly.
 About the fourteenth day, deafness ; the fever grew worse ; urine the same.
 
 Twentieth day. Much delirium, also on the following days.
@@ -5904,7 +6255,8 @@ Hundred and twentieth day. Complete crisis.
 
 EMMIAHMION Τ'
 
-Ul ’ / U. Ἔν ᾿Αβδήροισι Νικόδημον ἐξ ἀφροδισίων \ / fal 57. » , 1 @ > , καὶ πότων πῦρ ἔλαβεν. ἀρχόμενος δὲ ἣν ἀσώδης καὶ καρδιαλγικός, διψώδης, γλῶσσα ἐπεκαύθη, \ ς οὖρα λεπτὰ μέλανα. δευτέρῃ ὁ πυρετὸς πα-
+Ul ’ /
+U. Ἔν ᾿Αβδήροισι Νικόδημον ἐξ ἀφροδισίων \ / fal 57. » , 1 @ > , καὶ πότων πῦρ ἔλαβεν. ἀρχόμενος δὲ ἣν ἀσώδης καὶ καρδιαλγικός, διψώδης, γλῶσσα ἐπεκαύθη, \ ς οὖρα λεπτὰ μέλανα. δευτέρῃ ὁ πυρετὸς πα-
 if
 ρωξύνθη, φρικώδης, ἀσώδης, οὐδὲν ἐκοιμήθη, ” , ΄ > ev ΄ , ἤμεσε χολώδεα ξανθά, οὖρα ὅμοια, νύκτα δι , ° a : ἡσυχίης, ὕπνωσε. τρίτῃ ὑφῆκε πάντα, ῥᾳστώνη: \ \ 4 / \ / e , sf περὶ δὲ ἡλίου δυσμὰς πάλιν ὑπεδυσφόρει, νύκτα / rc ἐπιπόνως. τετάρτῃ ῥῖγος, πυρετὸς πολύς, πόνοι πάντων, οὖρα λεπτά, ἐναιώρημα: νύκτα πάλιν bv ἡσυχίης. πέμπτῃ ἐνῆν μὲν πάντα, ῥᾳστώνη δὲ ἣν. ἕκτῃ τῶν αὐτῶν πόνοι πάντων, οὔροισιν , ΄ ἐναιώρημα, παρέκρουσε πολλά. ἑβδόμῃ ῥᾳστώνη.
 > 60 ἊΝ ” 1 LS / ὃ ἢ; Δ
@@ -6008,7 +6360,8 @@ Fourth day, Scanty, thin urine, with a substance
 
 uy’. ᾿Απολλώνιος ἐν ᾿Αβδήροισιν ὀρθοστάδην ὑπεφέρετο χρόνον πολύν. ἦν δὲ μεγαλόσπλαγ- χνος, καὶ περὶ ἧπαρ συνήθης ὀδύνη χρόνον πολὺν παρείπετο, καὶ δὴ τότε καὶ ἰκτερώδης ἐγένετο, φυσώδης, χροιῆς τῆς ὑπολεύκου. φαγὼν δὲ καὶ πιὼν ἀκαιρότερον βόειον ἐθερμάνθη σμικρὰ τὸ πρῶτον, κατεκλίθη. γάλαξι δὲ “χρησάμενος ἐφθοῖσι καὶ ὠμοῖσι πολλοῖσιν, αἰγείοισι καὶ μηλείοισι, καὶ διαίτῃ κακῇ πάντων, βλάβαι μεγάλαι: οἵ τε γὰρ πυρετοὶ παρωξύνθησαν, κοιλίη τε τῶν προσενεχθέντων οὐδὲν διέδωκεν ἄξιον λόγου, οὖρά τε λεπτὰ καὶ ὀλίγα διήει: ὕπνοι οὐκ ἐνῆσαν" ἐμφύσημα κακόν, πολὺ δίψος, κωματώδης, ὑποχονδρίου δεξιοῦ ἔπαρμα σὺν ὀδύνῃ, ἄκρεα πάντοθεν ὑπόψυχρα, σμικρὰ παρέλεγε, λήθη πάντων ὅ τι λέγοι, παρεφέρετο. περὶ δὲ τεσσα-
 
-1 φαγὼν according to this translation has no expressed object. Furthermore, βόειον is more naturally ‘‘ beef.” As the words stand the above version is the natural one, but 1 suspect that either βόειον should be transposed to between δὲ and καί, or else it is used ἀπὸ κοινοῦ and zeugmatically with both φαγὼν and my, ‘‘after eating beef and drinking cow’s milk.” So Littré and, apparently, from his translation, Calvus.
+1 φαγὼν according to this translation has no expressed object. Furthermore, βόειον is more naturally ‘‘ beef.” As the words stand the above version is the natural one, but 1 suspect that either βόειον should be transposed to between δὲ and καί, or else it is used ἀπὸ κοινοῦ and zeugmatically with both φαγὼν and my, ‘‘after eating beef and drinking cow’s milk.” So Littré and, apparently, from his translation,
+Calvus.
 
 278
 
@@ -6151,7 +6504,8 @@ Tenth day. Delirious but quiet, for he was orderly and silent;# skin dry and ten
 
 2 See note, p. 188.
 
-3 So Littré, following Galen. Perhaps, however, it means ‘theart,” ὁ. δ. there was violent palpitation.
+3 So Littré, following Galen. Perhaps, however, it means
+‘theart,” ὁ. δ. there was violent palpitation.
 
 * Said by Galen, followed by Littré (who reads ἥσυχος for
 σιγῶν), to refer to the character of the young man when well, which interpretation to modern minds is rather inconsistent with the first sentence. They would paraphrase, ‘the delirium was really serious, but appeared slight because the patient was naturally self-controlled and calm.” TI take the meaning to be that though delirious he remained quiet and comparatively silent.
@@ -6191,7 +6545,8 @@ Or all the Hippocratic writings the Oath, in spite of its shortness, is perhaps 
 Yet its exact relationship to the history of medicine is unknown, and apparently, in our present state of knowledge, unknowable. The student must, at every stage of the inquiry, confess his ignorance.
 What is the date of the Oath? Is it mutilated or interpolated?) Who took the oath, all practitioners or only those belonging to a guild? What binding force had it beyond its moral sanction? Above all, was it ever a reality or merely a “counsel of perfection”? To all these questions the honest inquirer can only say that for certain he knows nothing.
 
-Such being the case it is most important to realize clearly what actually is known. In the first place, the Oath was admitted to be genuinely Hippocratic by Erotian.
+Such being the case it is most important to realize clearly what actually is known. In the first place, the Oath was admitted to be genuinely
+Hippocratic by Erotian.
 
 As to internal evidence, the Oath, besides binding all who take it to certain moral rules of practice, makes them also promise to act in a certain manner towards co-practitioners.
 
@@ -6222,7 +6577,8 @@ THE OATH
 
 could never be enforced; if they could have been, and if a physician had one or two rich pupils, his financial position would have been enviable. <A share in the livelihood of rich men, relief when in need of money, free education for children—these advantages would make it superfluous, not to say unjust, to require any μισθός in addition.
 
-It may well be that the συγγραφή of ἄνευ μισθοῦ Kal συγγραφῆς was a private agreement between teacher and taught, quite distinct from the present document, in which case συγγραφὴν τήνδε will refer either to such an agreement appended to the Oath, or more probably to the Oath itself, which might be called ἃ συγγραφή. in the wider and vaguer sense of that term, though it is not precise enough for the legal indenture.
+It may well be that the συγγραφή of ἄνευ μισθοῦ
+Kal συγγραφῆς was a private agreement between teacher and taught, quite distinct from the present document, in which case συγγραφὴν τήνδε will refer either to such an agreement appended to the Oath, or more probably to the Oath itself, which might be called ἃ συγγραφή. in the wider and vaguer sense of that term, though it is not precise enough for the legal indenture.
 
 Some scholars regard the Oath as the test required by the Asclepiad Guild. The document, however, does not contain a single word which supports this contention. It binds the student to his master and his master’s family, not to a guild or corporation.
 But if the Hippocratic oath ever was a real force in the history of medicine, it must have had the united support of the most influential physicians.
@@ -6248,8 +6604,10 @@ forced back upon the view that the clause, even if not strictly speaking an inte
 
 Knowing as little as we do, it is perhaps permissible to use the constructive imagination to frame an hypothesis which in broad outline at least is not inconsistent with the dala before us.
 
-From the Protagoras we learn that Hippocrates himself was ready to train physicians for a fee, and there is no reason to suppose that the practice was unusual. Some sort of bond between teacher and taught would naturally be drawn up, and a set form of words would evolve itself embodying those clauses which had as their object the maintenance of medical probity and honour. These might well contain promises to the teacher couched in extravagant language if taken literally, but which were intended to be interpreted in the spirit rather than in the letter.! Such may have been the nucleus of the Hippocratic Oath, and a copy would not unnaturally be found in the library of the medical school at Cos.
-But there is nothing in the evidence to lead us to suppose that a stereotyped form was universal, or that clauses were not added or taken away at various places and at various times. One writer in the Corpus, the author of the work Nature of the Child, unblushingly violates the spirit, if not the letter, of the Oath by attempting to produce abortion in a
+From the Protagoras we learn that Hippocrates himself was ready to train physicians for a fee, and there is no reason to suppose that the practice was unusual. Some sort of bond between teacher and taught would naturally be drawn up, and a set form of words would evolve itself embodying those clauses which had as their object the maintenance of medical probity and honour. These might well contain promises to the teacher couched in extravagant language if taken literally, but which were intended to be interpreted in the spirit rather than in the letter.! Such may have been the nucleus of the
+Hippocratic Oath, and a copy would not unnaturally be found in the library of the medical school at Cos.
+But there is nothing in the evidence to lead us to suppose that a stereotyped form was universal, or that clauses were not added or taken away at various places and at various times. One writer in the
+Corpus, the author of the work Nature of the Child, unblushingly violates the spirit, if not the letter, of the Oath by attempting to produce abortion in a
 
 1 Compare modern interpretations of marriage vows.
 
@@ -6259,7 +6617,9 @@ THE OATH
 
 singular and disgusting manner.!_ So some physicians did not feel bound by all the clauses, and some may not have felt bound by any. We may suppose, however, that no respectable physician would act contrary to most of the Oath, even if he were ignorant of its existence. The clause forbidding operative surgery may be an addition of late but uncertain date.?
 
-But the interest of the Oath does not lie in its baffling problems. These may never be solved, but the little document is nevertheless a priceless possession. Here we have committed to writing those noble rules, loyal obedience to which has raised the calling of a physician to be the highest of all the professions. The writer, like other Hippocratics, uses to describe the profession a word which, in Greek philosophy, and especially in Plato, has a rather derogatory meaning. Medicine is “my art”’ (τέχνη) in the Oath; élsewhere, with glorious arrogance, it is “the art.” “The art is long; life is short,” says the first Aphorism. Many years later, the writer of Precepts declared that ‘‘ where the love of man is, there is the love of the art.” That medicine is an art (the thesis of The Art), a difficult art, and one inseparable from the highest morality and the love of humanity, is the great lesson to us of the Hippocratic writings. The true physician is vir bonus sanandi peritus.
+But the interest of the Oath does not lie in its baffling problems. These may never be solved, but the little document is nevertheless a priceless possession. Here we have committed to writing those noble rules, loyal obedience to which has raised the calling of a physician to be the highest of all the professions. The writer, like other Hippocratics, uses to describe the profession a word which, in
+Greek philosophy, and especially in Plato, has a rather derogatory meaning. Medicine is “my art”’
+(τέχνη) in the Oath; élsewhere, with glorious arrogance, it is “the art.” “The art is long; life is short,” says the first Aphorism. Many years later, the writer of Precepts declared that ‘‘ where the love of man is, there is the love of the art.” That medicine is an art (the thesis of The Art), a difficult art, and one inseparable from the highest morality and the love of humanity, is the great lesson to us of the Hippocratic writings. The true physician is vir bonus sanandi peritus.
 
 The chief MSS. containing the Oath are V and M.
 
@@ -6295,7 +6655,8 @@ Uj , \ ᾽ Ν Ὄμνυμι ᾿Απόλλωνα ἰητρὸν καὶ ᾿Ασκ
 /
 καὶ πάσας, ἵστορας ποιεύμενος, ἐπιτελέα ποιήσειν Ψ, oe / κατὰ δύναμιν Kal κρίσιν ἐμὴν ὅρκον τόνδε Kai \ / € / \ Ν / it? συγγραφὴν τήνδε: ἡγήσεσθαι μὲν τὸν διδάξαντά \ / / lal pe τὴν τέχνην ταύτην ἴσα γενέτῃσιν ἐμοῖς, / an oh καὶ βίου κοινώσεσθαι, καὶ χρεῶν χρηΐζοντι μετάδοσιν ποιήσεσθαι, καὶ γένος τὸ ἐξ αὐτοῦ
 > a » > a ya \ /
-ἀδελφοῖς ἴσον ἐπικρινεῖν ἄρρεσι, καὶ διδάξειν τὴν τέχνην ταύτην, ἢν χρηΐζωσι μανθάνειν, ἄνευ lal a / μισθοῦ καὶ συγγραφῆς, παραγγελίης τε Kai ἀκροήσιος καὶ τῆς λοίπης ἁπάσης μαθήσιος μετάδοσιν ποιήσεσθαι υἱοῖς τε ἐμοῖς καὶ τοῖς τοῦ ἐμὲ διδάξαντος, καὶ μαθητῇσι συγγεγραμμένοις ΄ [ an TE καὶ ὡρκισμένοις νόμῳ ἰητρικῷ, AAW δὲ οὐδενί. ΄ / διαιτήμασί τε χρήσομαι ἐπ᾽ ὠφελείῃ καμνόντων ΄ , κατὰ δύναμιν καὶ κρίσιν ἐμήν, ἐπὶ δηλήσει δὲ \ > / 4 ᾽ , \ > A ἣν, καὶ ἀδικίῃ εἴρξειν. οὐ δώσω δὲ οὐδὲ φάρμακον
+ἀδελφοῖς ἴσον ἐπικρινεῖν ἄρρεσι, καὶ διδάξειν τὴν τέχνην ταύτην, ἢν χρηΐζωσι μανθάνειν, ἄνευ lal a / μισθοῦ καὶ συγγραφῆς, παραγγελίης τε Kai ἀκροήσιος καὶ τῆς λοίπης ἁπάσης μαθήσιος μετάδοσιν ποιήσεσθαι υἱοῖς τε ἐμοῖς καὶ τοῖς τοῦ ἐμὲ διδάξαντος, καὶ μαθητῇσι συγγεγραμμένοις ΄ [ an
+TE καὶ ὡρκισμένοις νόμῳ ἰητρικῷ, AAW δὲ οὐδενί. ΄ / διαιτήμασί τε χρήσομαι ἐπ᾽ ὠφελείῃ καμνόντων ΄ , κατὰ δύναμιν καὶ κρίσιν ἐμήν, ἐπὶ δηλήσει δὲ \ > / 4 ᾽ , \ > A ἣν, καὶ ἀδικίῃ εἴρξειν. οὐ δώσω δὲ οὐδὲ φάρμακον
 > \ \ f Ε] Nene: /
 οὐδενὶ αὐτηθεὶς θανάσιμον, οὐδὲ ὑφηγήσομαι συμ- βουλίην τοιήνδε: ὁμοίως δὲ οὐδὲ γυναικὶ πεσσὸν φθόριον δώσω. ἁγνῶς δὲ καὶ ὁσίως διατηρήσω βίον τὸν ἐμὸν καὶ τέχνην τὴν ἐμήν. οὐ τεμέω δὲ οὐδὲ μὴν λιθιῶντας,; ἐκχωρήσω δὲ ἐργάτῃσιν
 
@@ -6307,7 +6668,8 @@ Uj , \ ᾽ Ν Ὄμνυμι ᾿Απόλλωνα ἰητρὸν καὶ ᾿Ασκ
 
 OAT
 
-1 swear by Apollo Physician, by Asclepius, by Health, by Panacea and by all the gods and goddesses, making them my witnesses, that I will carry out, according to my ability and judgment, this oath and this indenture. To hold my teacher in this art equal to my Own parents; to make him partner in my livelihood; when he is in need of money to share mine with him; to consider his family as my own brothers, and to teach them this art, if they want to learn it, without fee or indenture; to impart precept,! oral instruction, and all other instruction? to my own sons, the sons of my teacher, and to indentured pupils who have taken the physician’s oath, but to nobody else. I _will-use treatment to help the sick—aecording to my ability and judgment, but_never with a view to injury and wrong-doing. Neither will Tadminister a poison to anybody when asked to do so, nor will I suggest such a course. Similarly I will not give to a woman a pessary to cause abortion. But I will keep pure and holy both my life and my art. I will not use the knife, not even, verily, on sufferers from stone, but I will give place to such as are craftsmen
+1 swear by Apollo Physician, by Asclepius, by
+Health, by Panacea and by all the gods and goddesses, making them my witnesses, that I will carry out, according to my ability and judgment, this oath and this indenture. To hold my teacher in this art equal to my Own parents; to make him partner in my livelihood; when he is in need of money to share mine with him; to consider his family as my own brothers, and to teach them this art, if they want to learn it, without fee or indenture; to impart precept,! oral instruction, and all other instruction? to my own sons, the sons of my teacher, and to indentured pupils who have taken the physician’s oath, but to nobody else. I _will-use treatment to help the sick—aecording to my ability and judgment, but_never with a view to injury and wrong-doing. Neither will Tadminister a poison to anybody when asked to do so, nor will I suggest such a course. Similarly I will not give to a woman a pessary to cause abortion. But I will keep pure and holy both my life and my art. I will not use the knife, not even, verily, on sufferers from stone, but I will give place to such as are craftsmen
 
 1 Apparently the written rules of the art, examples of which are to be found in several Hippocratic treatises.
 These books were not published in the strict sense of the word, but copies would be circulated among the members of the ‘‘ physicians’ union.”’
@@ -6318,9 +6680,11 @@ These books were not published in the strict sense of the word, but copies would
 
 ΟΡΚΟΣ
 
->? / / A >) a2 ἢ \ e , XK ἀνδράσι πρήξιος τῆσδε. ἐς οἰκίας δὲ ὁκόσας ἂν ty 9 ΄ a9! 25) , ͵ ᾿ \ ἐσίω, ἐσελεύσομαι ET ὠφελείῃ καμνόντων, ἐκτὸς »\ / ’ lA ε 7 Ὁ / a ἐὼν πάσης ἀδικίης ἑκουσίης καὶ POopins, τῆς τε ” \ > I y 2) , , ἄλλης Kal ἀφροδισίων ἔργων ἐπί τε γυναικείων ΄, NO) ͵ > , \ ΄ σωμάτων καὶ ἀνδρῴων, ἐλευθέρων τε καὶ δούλων. a 3. oe > / a δὴ x > / x \ x a δ᾽ ἂν ἐν θεραπείῃ ἢ ἴδω ἢ ἀκούσω, ἢ Kal ἄνευ 7 \ , 5 ’, ἃ \ ΄ 80 θεραπείης κατὰ βίον ἀνθρώπων, ἃ μὴ χρή ποτε ᾽ rn »” ΄ ” e iA ἐκλαλεῖσθαι ἔξω, σιγήσομαι, ἄρρητα ἡγεύμενος 3 Ν n « , εἶναι τὰ τοιαῦτα. ὅρκον μὲν οὖν μοι τόνδε ἐπι- f / \ / 4 TENEA TOLEOVTL, καὶ μὴ συγχέοντι, εἴη ἐπαύρασθαι \ / nt ͵ὔ / \ “ καὶ βίου καὶ τέχνης δοξαζομένῳ παρὰ πᾶσιν i) , 5) \ / ἀνθρώποις ἐς τὸν αἰεὶ Ypovov' παραβαίνοντι δὲ
+>? / / A >) a2 ἢ \ e , XK ἀνδράσι πρήξιος τῆσδε. ἐς οἰκίας δὲ ὁκόσας ἂν ty 9 ΄ a9! 25) , ͵ ᾿ \ ἐσίω, ἐσελεύσομαι ET ὠφελείῃ καμνόντων, ἐκτὸς »\ / ’ lA ε 7 Ὁ / a ἐὼν πάσης ἀδικίης ἑκουσίης καὶ POopins, τῆς τε ” \ > I y 2) , , ἄλλης Kal ἀφροδισίων ἔργων ἐπί τε γυναικείων ΄, NO) ͵ > , \ ΄ σωμάτων καὶ ἀνδρῴων, ἐλευθέρων τε καὶ δούλων. a 3. oe > / a δὴ x > / x \ x a δ᾽ ἂν ἐν θεραπείῃ ἢ ἴδω ἢ ἀκούσω, ἢ Kal ἄνευ 7 \ , 5 ’, ἃ \ ΄ 80 θεραπείης κατὰ βίον ἀνθρώπων, ἃ μὴ χρή ποτε ᾽ rn »” ΄ ” e iA ἐκλαλεῖσθαι ἔξω, σιγήσομαι, ἄρρητα ἡγεύμενος 3 Ν n « , εἶναι τὰ τοιαῦτα. ὅρκον μὲν οὖν μοι τόνδε ἐπι- f / \ / 4
+TENEA TOLEOVTL, καὶ μὴ συγχέοντι, εἴη ἐπαύρασθαι \ / nt ͵ὔ / \ “ καὶ βίου καὶ τέχνης δοξαζομένῳ παρὰ πᾶσιν i) , 5) \ / ἀνθρώποις ἐς τὸν αἰεὶ Ypovov' παραβαίνοντι δὲ
 
-\ / / / 36 Kal ἐπιορκέοντι, τἀναντία τούτων.
+\ / / /
+36 Kal ἐπιορκέοντι, τἀναντία τούτων.
 
 300
 
@@ -6377,7 +6741,8 @@ No reader can fail to notice that, short as it is, the work is a cento with thre
 (1) Chapters I and II defend the principle that medicine must be based upon observed fact and not on any plausible but fallacious hypothesis (ἐκ πιθανῆς ἀναπλάσιος λόγου). The writer uses language remarkably similar to that attributed to Epicurus by Diogenes Laertius.
 I must quote two passages from the latter.
 
-Ν Ν ND 4 nA > Ν cal > , (a) καὶ yap καὶ ἐπίνοιαι πᾶσαι ἀπὸ τῶν αἰσθήσεων γεγόνασι κατά τε περίπτωσιν καὶ ἀναλογίαν καὶ τ , / cal ὁμοιότητα καὶ σύνθεσιν, συμβαλλομένου τι καὶ TOD λογισμοῦ. ... τὴν δὲ πρόληψιν λέγουσιν οἱονεὶ ,ὔ Ἃ , > ΄ Rog Xv Ν κατάληψιν, ἢ δόξαν ὀρθήν, ἢ ἔννοιαν, ἢ καθολικὴν , a? A νόησιν ἐναποκειμένην, TOUT ἐστι μνήμην τοῦ πολ- λάκις ἔξωθεν φανέντος.
+Ν Ν ND 4 nA > Ν cal > ,
+(a) καὶ yap καὶ ἐπίνοιαι πᾶσαι ἀπὸ τῶν αἰσθήσεων γεγόνασι κατά τε περίπτωσιν καὶ ἀναλογίαν καὶ τ , / cal ὁμοιότητα καὶ σύνθεσιν, συμβαλλομένου τι καὶ TOD λογισμοῦ. ... τὴν δὲ πρόληψιν λέγουσιν οἱονεὶ ,ὔ Ἃ , > ΄ Rog Xv Ν κατάληψιν, ἢ δόξαν ὀρθήν, ἢ ἔννοιαν, ἢ καθολικὴν , a? A νόησιν ἐναποκειμένην, TOUT ἐστι μνήμην τοῦ πολ- λάκις ἔξωθεν φανέντος.
 
 D. L., X. 20, 21, §§ 32, 33.
 
@@ -6399,7 +6764,8 @@ So the work as a whole shows no signs of a prearranged plan. It is disjointed an
 
 (1) This belongs to the theory of medicine, or rather to the theory of science generally.
 
-(2) This belongs on the whole to etiquette (εὐσχημοσύνη).
+(2) This belongs on the whole to etiquette
+(εὐσχημοσύνη).
 
 (3) This consists merely of a few disconnected hints. Littré justly says of it (IX. 248): “J’y vois done une de ces intercalations que les copistes se permettaient quelquefois ἃ la fin d'un traité, soit, comme dit Galien, pour grossir le volume, soit pour placer quelque fragment qu’on ne savait ol mettre, et qui, autrement, s’en allait perdu.”
 
@@ -6417,21 +6783,27 @@ I am ready to admit that a more perfect recension of the MSS. will prove that ce
 Chapter I. ἣν τὰ ἐπίχειρα ἐκομίζοντο.
 55 Il. μὴ εἴη ἐπαύρασθαι, “perhaps it is impossible to gain” (see Oath, p. 300,
 1. 33).
-5 IV. παραινέσιος δ᾽ ἂν καὶ τοῦτο ἐπιδεηθείη τῆς θεωρίης. νούσου γὰρ ταχυτὴς καιρὸν μὴ διδοῦσα K.T.A. τ VI. ἣν δὲ καιρὸς εἴη. ησθημένοι τὸ πάθος μὴ ἐὸν ἐν ἀσφαλείῃ. rs VII. μὴ ἐγκεχειρικότες, “because they have
+5 IV. παραινέσιος δ᾽ ἂν καὶ τοῦτο ἐπιδεηθείη τῆς θεωρίης. νούσου γὰρ ταχυτὴς καιρὸν μὴ διδοῦσα
+K.T.A.
+τ VI. ἣν δὲ καιρὸς εἴη.
+ησθημένοι τὸ πάθος μὴ ἐὸν ἐν ἀσφαλείῃ.
+rs VII. μὴ ἐγκεχειρικότες, “because they have
 
 not entrusted.”
 δεόμενοι τὴν ὑγιεινὴν διάθεσιν.
 » VIII. ἐπινέμησιν κέχρηνται [an emendation
 
 of Coray].
-a nN Pye we O av ερέεω.
+a nN Pye we
+O av ερέεω.
 τὸ IX. σὺν τῇ οὐσίῃ = τῆς οὐσίης.
 οὐ διαμαρτήσει (3rd person singular).
 a XIII. ὅποι ἂν καὶ ἐπιστατήσαιμι.
 
 Notice in particular that μή is ousting ov. This is a sure sign of late date.
 
-Words and expressions that occur only in late Greek, or are used in a strange sense, are fairly common, and there appear to be a few ἅπαξ λεγόμενα.
+Words and expressions that occur only in late
+Greek, or are used in a strange sense, are fairly common, and there appear to be a few ἅπαξ λεγόμενα.
 
 308
 
@@ -6458,7 +6830,8 @@ es XII. ἱστοριευμένην.
 συμπάθεια.
 ὑποπαραίτησις (if this reading be correct).
 
-The aphoristie style, which appears to have been popular among medical writers (Coan Prenotions, Prorrhetic I., Aphorisms, Nutriment) tended to become oracular and obscure. The writer of Precepts seems to have gone out of his way to wrap up his meaning in unusual diction, which is often almost unintelligible. He is fond of allusive, metaphorical language, which savours sometimes of the lyric poets.
+The aphoristie style, which appears to have been popular among medical writers (Coan Prenotions,
+Prorrhetic I., Aphorisms, Nutriment) tended to become oracular and obscure. The writer of Precepts seems to have gone out of his way to wrap up his meaning in unusual diction, which is often almost unintelligible. He is fond of allusive, metaphorical language, which savours sometimes of the lyric poets.
 
 In spite of his weaknesses as an author, and they are many, he is a man of sound common sense, I would note in particular his insisting upon reasoning
 
@@ -6483,7 +6856,8 @@ et francais des principales bibliothéeques de [ Europe, pp. 200-
 
 INTRODUCTION
 
-early authorship, we need conclude no more than that Chrysippus knew the originals from which the compilation was made—indeed he must have been well acquainted with the Epicurean original of Chapters [and II. There is nothing in the evidence to prevent our taking Precepts to be a cento from good sources made by a late writer not perfectly familiar with Greek. Somehow it became incorporated in a collection of Hippocratic writings, probably a little-known one, as none of the ancient *‘lists”” of Hippocratic works includes Precepts.
+early authorship, we need conclude no more than that Chrysippus knew the originals from which the compilation was made—indeed he must have been well acquainted with the Epicurean original of
+Chapters [and II. There is nothing in the evidence to prevent our taking Precepts to be a cento from good sources made by a late writer not perfectly familiar with Greek. Somehow it became incorporated in a collection of Hippocratic writings, probably a little-known one, as none of the ancient *‘lists”” of Hippocratic works includes Precepts.
 There was no generally accepted canon, and a work of unknown or uncertain authorship might easily find its way into the Hippocratic collection in one or other of the great libraries.
 
 Although linguistic difficulties obscure the details, the reader will be interested in the picture of medical practice in antiquity. The “late-learner” covering up his mistakes in a flood of medical jargon will suggest the doctors of Moliere. The public lectures, with quotations from poetry, are the exact counterpart of modern advertisements of patent medicines.
@@ -6573,7 +6947,8 @@ V. Kai τοι ἔνιοι νοσέοντες ἀξιοῦσι τὸ ξενο- π
 
 2 In the MSS. this sentence occurs after μισθαρίων. It was transposed by Coray.
 
-3 Here the MSS. have οὐκ, which is omitted by Coray, Littré and Ermerins. 4 ἢ Littré: καὶ MSS.
+3 Here the MSS. have οὐκ, which is omitted by Coray,
+Littré and Ermerins. 4 ἢ Littré: καὶ MSS.
 
 5 ὑποθήσεις MSS. : Coray emended to the middle.
 
@@ -6600,7 +6975,8 @@ Wherefore you must reasonably oppose them, as they are embarked upon a stormy se
 1 Because changes and turns are common in the early stages, to fix the proper treatment early is a complicated matter.
 
 * J. 6. from missed opportunities that have passed away
-while haggling over fees. It is possible that ἀναστροφή has here the sense of ἀναστρέφειν καρίδαν in Thucydides II. 49, ‘to upset.” An acute disease is not the time to upset a patient with financial worries.
+while haggling over fees. It is possible that ἀναστροφή has here the sense of ἀναστρέφειν καρίδαν in Thucydides II. 49,
+‘to upset.” An acute disease is not the time to upset a patient with financial worries.
 
 3 Or, if Coray’s emendation be adopted, ‘‘ to tease.”
 
@@ -6678,7 +7054,8 @@ ITAPATTEAIAI
 παντὶ σπάνει M (dittography) : οὐ πάντη σπάνει Littré.
 
 * So apparently some ancient commentators. See Erotian
-fr. 7 Nachmanson. φθεγγώδεα or φθογγώδεα MSS. : φθινώδεα Ibittres : φονώδεα Ermerins.
+fr. 7 Nachmanson. φθεγγώδεα or φθογγώδεα MSS. : φθινώδεα
+Ibittres : φονώδεα Ermerins.
 
 * ἐνόντες M, Littré: αἰνοῦντες most MSS. I suggest
 μένοντες, as we Should have expected ἐνεόντες. See p. 248. 5 αἰνέοντες μισοπονηρίην βοηθήσιος Ermerins. ἀνιώμενοι MSS. : ἀνιέμενοι Littré after Matthiae.
@@ -6700,7 +7077,8 @@ medicine, suddenly exalted yet needing good luck.
 For should wealthy men gain some remission of their trouble, these quacks win reputation through a double good fortune, and if a relapse occurs they stand upon their dignity, having neglected the irreproachable methods of the art, wherewith a good physician, a ‘brother of the art” as he is called, would be at his best. But he who accomplishes his cures easily without making a mistake would transgress none of these methods through want of power ;1 for he is not distrusted on the ground of wickedness. For quacks do not attempt treatment when they see an alarming? condition, and avoid calling in other physicians, because they wickedly hate help. And the patients in their pain drift on a sea of twofold wretchedness for not having intrusted themselves to the end to the fuller treatment that is given by the art. For a remission of a disease affords a sick man much relief. Wherefore wanting a healthy condition they do not wish always to submit to the same treatment, therein being in accord with a physician’s versatility. For the patients
 
 5 It is quite uncertain whether φλεβονώδεα is the correct reading, and equally uncertain what it means if it be correct.
-Erotian’s note recognises two ancient readings, φλεδονώδεα, explained as τὰ μετὰ φλυαρίας καὶ πνευματώδους ταραχῆς ἐκκρινόμενα, and φλεβονώδεα, explained as τὰ μετ᾽ ἀλγήματος οἰδήματα. But the general meaning must be ‘‘serious,” ‘‘alarming.”
+Erotian’s note recognises two ancient readings, φλεδονώδεα, explained as τὰ μετὰ φλυαρίας καὶ πνευματώδους ταραχῆς ἐκκρινόμενα, and φλεβονώδεα, explained as τὰ μετ᾽ ἀλγήματος οἰδήματα. But the general meaning must be ‘‘serious,”
+‘‘alarming.”
 
 3 The reader must suspect that in the words ἰητροῦ ποικιλίη is concealed an allusion to frequent changes of the medical attendant. ‘Changing their doctor every day.” The version in the text means that the patients frequently change their minds as do quacks, or as doctors must be ready to change their treatment at a moment’s notice.
 
@@ -6723,7 +7101,8 @@ Vii: Περὶ ΄σημασίης τοιαύτης ἅλις ἔστω" ἄνε�
 
 = a \ θαρρητέον ὃ οὖν ἐν καιρῷ τοιούτῳ" οὐδέποτε γὰρ a La Ὁ lal ¢ / ἐγὼ TO τοιοῦτο ὁριεῦμαι, STL ἡ τέχνη κέκριται
 
-1 So apparently all MSS.: πολυτελεῖς γὰρ ἀπορέουσιν ἐόντες Littré. Perhaps πολυτελείῃ should be read.
+1 So apparently all MSS.: πολυτελεῖς γὰρ ἀπορέουσιν ἐόντες
+Littré. Perhaps πολυτελείῃ should be read.
 
 2 προσκυνεῦντες MSS.: προσκυρεῦντες Littré. I suggest that οὐκ has fallen out after καί.
 
@@ -6734,7 +7113,8 @@ Vii: Περὶ ΄σημασίης τοιαύτης ἅλις ἔστω" ἄνε�
 ἀσχήμων MSS. : ἄσχημον Littré.
 τῷ παρέοντι omitted by Ermerins.
 
-θαρρητέον MSS. : μὴ θαρρητέον (sic) Martinus quoted by Foes. Perhaps οὐ θαρρητέον.
+θαρρητέον MSS. : μὴ θαρρητέον (sic) Martinus quoted by
+Foes. Perhaps οὐ θαρρητέον.
 
 oar Φ σι
 
@@ -6746,7 +7126,8 @@ PRECEPTS, vit.-vut.
 
 are in need through heavy expenditure, worshipping incompetence and showing no gratitude when they meet it ;1 when they have the power to be well off, they exhaust themselves about fees, really wishing to be well for the sake of managing their investments or farms, yet without a thought in these matters to receive anything.”
 
-VIII. So much for such recommendations. For remission and aggravation of a disease require respectively less or more medical assistance. A physician does not violate etiquette even if, being in difficulties on occasion over a patient and in the dark through inexperience, he should urge the calling in of others, in order to learn by consultation the truth about the case, and in order that there may be fellow-workers to afford abundant help. For when a diseased condition is stubborn and the evil grows, in the perplexity of the moment most things go wrong. So on such occasions one must be bold.® For never will I lay it down that the art has been
+VIII. So much for such recommendations. For remission and aggravation of a disease require respectively less or more medical assistance. A physician does not violate etiquette even if, being in difficulties on occasion over a patient and in the dark through inexperience, he should urge the calling in of others, in order to learn by consultation the truth about the case, and in order that there may be fellow-workers to afford abundant help. For when a diseased condition is stubborn and the evil grows, in the perplexity of the moment most things go wrong. So on such occasions one must be bold.®
+For never will I lay it down that the art has been
 
 2 The greater part of this chapter is hopeless. There seems to be no connexion between the quack doctors of the first part and the wayward patients of the latter part. I suspect that an incongruous passage has been inserted here by some compiler, just as chapter fourteen was so inserted.
 Perhaps there are gaps in the text, the filling up of which would clear away the difficulty. Probably there is one after εἵνεκεν. If the latter part be not an interpolation, the general meaning seems to be that when patients grow worse under quack treatment, they change their doctor and hire another quack. So they both grow worse and lose money.
@@ -6820,7 +7201,8 @@ XII. Ἤν δὲ καὶ εἵνεκεν ὁμίλου θέλῃς ἀκρόασ
 
 1 θρύψις conjecture of Triller: τρίψις vulgate.
 
-2 ἀξυνεσίην MSS. : ξεινοσύνην or ξενίην Triller : ἀσυνηθείην Kiihn and Littré.
+2 ἀξυνεσίην MSS. : ξεινοσύνην or ξενίην Triller : ἀσυνηθείην
+Kiihn and Littré.
 
 8 κεκτήσει My emendation: κέκτησαι Littré, without
 Et
@@ -6852,7 +7234,8 @@ For I forbid in medical practice an industry not pertinent to the art, and labor
 
 is very strange, and should mean, ‘‘in order to effect a cure.” 3 See p. 308. 4 See p. 308.
 
-Be AOS ae ee ae a ee ee ees 6 T suspect the form of this word, to which I can find no parallel. The meaning is that of ἱστορῶ. 7 ἔχουσαν Littré : ἐοῦσαν MSS. 8 So Littré after Weigel: MSS. apparently ἑτοιμοκοπίην.
+Be AOS ae ee ae a ee ee ees
+6 T suspect the form of this word, to which I can find no parallel. The meaning is that of ἱστορῶ. 7 ἔχουσαν Littré : ἐοῦσαν MSS. 8 So Littré after Weigel: MSS. apparently ἑτοιμοκοπίην.
 
 327
 
@@ -6868,13 +7251,16 @@ XIV. Συνεσταλμένης διαίτης μὴ μακρὴν
 
 2 διαζηλευομένων Zwinger : διαζηλευόμενον MSS. : διαζηλευο- μένου Littré.
 
-3 καταπορέω ξυνηθροισμένοι most MSS., the second hand of M having ξυνηθροισμένων : καταπορέωσιν ἠθροισμένοι Littré.
+3 καταπορέω ξυνηθροισμένοι most MSS., the second hand of
+M having ξυνηθροισμένων : καταπορέωσιν ἠθροισμένοι Littré.
 
 The text is a combination of Littré’s emendation and the reading of M.
 
-Ἔ βοηθείην my emendation (anticipated by Foes) : βοηθεῖν Littré: βούσθην MSS.
+Ἔ βοηθείην my emendation (anticipated by Foes) : βοηθεῖν
+Littré: βούσθην MSS.
 
-5 διεσπασμένη Ermerins: διεσπαρμένη MSS.: διεφθαρμένη Eire.
+5 διεσπασμένη Ermerins: διεσπαρμένη MSS.: διεφθαρμένη
+Eire.
 
 8 ue? ὑστέρησιν MSS.: μὴ τὴν τήρησιν Littré. The
 
@@ -6956,7 +7342,8 @@ ITAPATTEAIAI
 
 ὀχλεῦνται. καταύδησις λυπεῖ. φιλοπονίης κρα- ταιῆς ὑποπαραίτησις Ὁ {1 ἀλυώδης 73 τόπος ὀνησιφόρος.
 
-1 The textis here uncertain. Littré has φιλοπονίης κρατερῆς ὕπυ, παραίνεσις, ἀλέα, Gdn, τόπος ὀνησιφόρος, ‘‘ pour l’excés de travail, encouragement, chaleur du soleil, chant, lieu salutaire,” a not very plausible restoration, and could only mean “excess of diligence causes advice, etc.”
+1 The textis here uncertain. Littré has φιλοπονίης κρατερῆς ὕπυ, παραίνεσις, ἀλέα, Gdn, τόπος ὀνησιφόρος, ‘‘ pour l’excés de travail, encouragement, chaleur du soleil, chant, lieu salutaire,” a not very plausible restoration, and could only mean
+“excess of diligence causes advice, etc.”
 
 2 Foes apparently translated ἀλσώδης, perhaps rightly.
 
@@ -7042,27 +7429,35 @@ on,as it comes into contact with them. Air (breath) also is regarded as food, pa
 
 The aspect of nutrition which appeals most to the writer is the combination of unity and multiplicity which it exhibits. Food is one; yet it has the power of becoming many things. Similarly the animal organism is one, with many parts vitally connected with the whole, so that they act in complete sympathy with it and with one another.
 
-Food, says the writer, has “ power” (δύναμις), and sohasthe body. This “ power”’ seems to be the sum total of its properties, although these are not yet regarded as abstractions. It is one and many ; one in its essence, many in its manifestations. But “power” in its various forms is manifested only in relationship to other things; it is not independent, being latent until called into action by a suitable environment. In modern language, the author feels that qualities are relations. Wine is good (or bad) in certain circumstances; so is milk and all other foods. All things are good or bad πρός τι (Chapters XIX and XLIV).
+Food, says the writer, has “ power” (δύναμις), and sohasthe body. This “ power”’ seems to be the sum total of its properties, although these are not yet regarded as abstractions. It is one and many ; one in its essence, many in its manifestations. But
+“power” in its various forms is manifested only in relationship to other things; it is not independent, being latent until called into action by a suitable environment. In modern language, the author feels that qualities are relations. Wine is good (or bad) in certain circumstances; so is milk and all other foods. All things are good or bad πρός τι (Chapters
+XIX and XLIV).
 
-This theory of δύναμις with its insistence upon relativity helps in assigning a date to the document.
-A similar account of δύναμις is given in Ancient Medicine, the date of which is approximately 420 B.c.
+This theory of δύναμις with its insistence upon
+relativity helps in assigning a date to the document.
+A similar account of δύναμις is given in Ancient
+Medicine, the date of which is approximately 420 B.c.
 The theory of relativity, implied in the doctrine of
 
 338
 
 INTRODUCTION
 
-Heraclitus, was fully developed in one direction by Protagoras, who regarded knowledge as conditioned by (te. relative to) the percipient being. In Nutriment relativity is made to apply, not merely to the knowledge of properties, but to the properties themselves. Such an extension of the doctrine would probably be made somewhat later than the time of Protagoras,and we may with some confidence suppose that the author wrote about 400 B.c.
+Heraclitus, was fully developed in one direction by
+Protagoras, who regarded knowledge as conditioned by (te. relative to) the percipient being. In
+Nutriment relativity is made to apply, not merely to the knowledge of properties, but to the properties themselves. Such an extension of the doctrine would probably be made somewhat later than the time of Protagoras,and we may with some confidence suppose that the author wrote about 400 B.c.
 
 The first chapter of Nutriment distinguishes γένος from εἶδος after the Aristotelian manner. A similar distinction occurs in the Parmenides of Plato, and it need not prevent us from assigning a date as early as the end of the fifth century B.c.
 
-In Chapter XLVIII mention is made of pulses, supposed to be the first occasion of such mention in Greek literature.1 This fact, again, is no argument against an early date. The reference is quite general, and amounts to no more than the knowledge, to be found in several places in the Hippocratic Corpus? that violent pulsations (of the temples and so forth) are characteristic of certain acute diseases.
+In Chapter XLVIII mention is made of pulses, supposed to be the first occasion of such mention in
+Greek literature.1 This fact, again, is no argument against an early date. The reference is quite general, and amounts to no more than the knowledge, to be found in several places in the Hippocratic Corpus? that violent pulsations (of the temples and so forth) are characteristic of certain acute diseases.
 
 It should be noticed that the doctrine of δύναμις described above is inconsistent with a_post-Aristotelian date. Aristotle’s doctrine is obviously a development of it, and it is clear how the earlier doctrine prepares the way for the later.
 
 The Heraclitean love of anthithesis results in
 
-1 See Sir Clifford Allbutt, Greek Medicine in Rome, Chapter XIII, for the ancient doctrines about pulses. It is most remarkable that before about 340 B.c. their great importance was not realised.
+1 See Sir Clifford Allbutt, Greek Medicine in Rome, Chapter
+XIII, for the ancient doctrines about pulses. It is most remarkable that before about 340 B.c. their great importance was not realised.
 
 2 See Littré’s index, s.v. battements.
 
@@ -7073,10 +7468,14 @@ INTRODUCTION
 many purely verbal contrasts, which render more obscure the natural obscurities of this little tract.
 Indeed the reader is often forced to the conclusion that the writer wished so to express himself that more than one interpretation might legitimately be put upon his words. In my paraphrase I have tried to give the most obvious meaning, although I have often felt that other meanings are almost equally possible.!
 
-Nutriment is more important as a_ philosophical than as a medical document. The teaching of Heraclitus did not die out with his death; he had followers who emended and developed his theories, and one of these wrote Nutriment to bring a branch of physiology into the domain of philosophy. The tract is a striking proof of the difficulty of uniting philosophy and science, and of pursuing the latter on the methods of the former. Incidentally one may notice that it belongs to the period of eclecticism and reaction which followed the development of atomism.”
+Nutriment is more important as a_ philosophical than as a medical document. The teaching of
+Heraclitus did not die out with his death; he had followers who emended and developed his theories, and one of these wrote Nutriment to bring a branch of physiology into the domain of philosophy. The tract is a striking proof of the difficulty of uniting philosophy and science, and of pursuing the latter on the methods of the former. Incidentally one may notice that it belongs to the period of eclecticism and reaction which followed the development of atomism.”
 
-Nutriment was accepted as a genuine work of Hippocrates by Erotian, and a mutilated commentary on it passes under the name of Galen. Aulus Gellius (III. xvi), quotes it as a work of Hippocrates.
-There was another tradition in antiquity, referred to in two Paris MSS., that Nutriment was the work of Thessalus or of Herophilus. It is easy to understand how some found a difficulty in ascribing to the
+Nutriment was accepted as a genuine work of
+Hippocrates by Erotian, and a mutilated commentary on it passes under the name of Galen. Aulus
+Gellius (III. xvi), quotes it as a work of Hippocrates.
+There was another tradition in antiquity, referred to in two Paris MSS., that Nutriment was the work of
+Thessalus or of Herophilus. It is easy to understand how some found a difficulty in ascribing to the
 
 1 T wish to point out that Chapters I, III, V and VI are up to the present unsolved mysteries. Incidentally, I should like to mention that Chapter I shows that the history of the word εἶδος is not so simple as Professor A. E. Taylor makes
 
@@ -7087,7 +7486,8 @@ out in Varia Socratica.
 
 INTRODUCTION
 
-author of Epidemics such a dissimilar book ; indeed it is likely that the chief reason for assigning it to Hippocrates was its superficial likeness to Aphorisms.
+author of Epidemics such a dissimilar book ; indeed it is likely that the chief reason for assigning it to
+Hippocrates was its superficial likeness to Aphorisms.
 
 MSS. anv EpirTIons.
 
@@ -7097,7 +7497,8 @@ J. Bernays, Heraklitische Briefe.
 
 A. Patin, Quellenstudien zu Heraklit.
 
-See also Mewaldt in Hermes, xliv. 121, and, for Heracliteanism in the Corpus, C. Fredrich, Hippokratische Untersuchungen.
+See also Mewaldt in Hermes, xliv. 121, and, for Heracliteanism in the Corpus, C. Fredrich,
+Hippokratische Untersuchungen.
 
 341
 
@@ -7449,7 +7850,8 @@ XXXIX. Φύσιες πάντων ἀδίδακτοι.
 
 XL. Aiwa ἀλλότριον ὠφέλιμον, αἷμα ἴδιον ὠφέλιμον, αἷμα ἀλλότριον βλαβερόν, αἷμα ἴδιον βλαβερόν, χυμοὶ ἴδιοι BraBepoi, χυμοὶ ἀλλότριοι
 
-, \ > , , \ BraBepot, χυμοὶ ἀλλότριοι συμφέροντες, χυμοὶ ΕΣ / Ἂν ΄ 4 Ν ἴδιοι συμφέροντες, τὸ σύμφωνον διάφωνον, τὸ ΠῚ ΄ , ΄ > , by na olapwvov σύμφωνον, γάλα ἀλλότριον ἀστεῖον, γάλα ἴδιον φλαῦρον, γάλα ἀλλότριον βλαβερόν, γάλα ἴδιον ὠφέλεμον.
+, \ > , , \
+BraBepot, χυμοὶ ἀλλότριοι συμφέροντες, χυμοὶ ΕΣ / Ἂν ΄ 4 Ν ἴδιοι συμφέροντες, τὸ σύμφωνον διάφωνον, τὸ ΠῚ ΄ , ΄ > , by na olapwvov σύμφωνον, γάλα ἀλλότριον ἀστεῖον, γάλα ἴδιον φλαῦρον, γάλα ἀλλότριον βλαβερόν, γάλα ἴδιον ὠφέλεμον.
 
 ΧΙ]. Σιτίον νέοις ἀκροσαπές, γέρουσιν ἐς τέλος μεταβεβλημένον, ἀκμάζουσιν ἀμετάβλητον.
 
@@ -7457,7 +7859,8 @@ XLII. Ἐς τύπωσιν λε΄ ἠέλιοι, ἐς κίνησιν οἵ,
 > , / »,΄ > > / / > »
 ἐς τελειότητα aL ἄλλοι, ἐς ἰδέην με΄, ἐς κίνησιν ον ae Ἂν MR. ΕΙΣ ) a ς΄, ἐς ἔξοδον co: ἄλλοι, ν΄ és ἰδέην, ἐς πρῶτον «“ , > / , >’ fe , b] ἅλμα ρ΄, ἐς τελειότητα τ΄. ἐς διάκρισιν μ', ἐς μετάβασιν π΄, ἐς ἔκπτωσιν σμ΄. οὐκ ἔστι καὶ y / \ 9 vA \ ’ὔ Wee) / ἔστι. γίνεται δὲ ἐν τούτοις καὶ πλείω καὶ ἐλάσσω,
 
-\ "ὦ \ \ / > \ \ \ Kal καθ᾽ ὅλον Kal κατὰ μέρος, οὐ πολλὸν δὲ καὶ πλείω πλείω καὶ ἐλάσσω ἐλάσσω.
+\ "ὦ \ \ / > \ \ \
+Kal καθ᾽ ὅλον Kal κατὰ μέρος, οὐ πολλὸν δὲ καὶ πλείω πλείω καὶ ἐλάσσω ἐλάσσω.
 
 1 The MS. A mentions only three cases, as does Galen.
 Littré, however, gives the fourth case (that of the tenthmonth child) from the other MSS. and the reference in Aulus
@@ -7504,7 +7907,8 @@ XLVI. ᾿Αφαιρεῖ καὶ προστίθησιν ou: TWUTO, τῷ μὲν
 
 XLVIIL Φλεβῶν διασφύξιες καὶ ἀναπνοὴ πλεύμονος καθ᾽ ἡλικίην, καὶ σύμφωνα καὶ διά- φωνα, καὶ νούσου καὶ ὑγιείης σημεῖα, καὶ ὑγιείης μᾶλλον ἢ νούσου καὶ νούσου μᾶλλον ἢ ὑγιείης" τροφὴ γὰρ καὶ πνεῦμα.
 
-XLIX. Ὑγρὴ τροφὴ εὐμετάβλητος μᾶλλον ἢ Enpn: ξηρὴ τροφὴ εὐμετάβλητος μᾶλλον ἢ ὑγρή: ἡ δυσαλλοίωτος δυσεξανάλωτος, ἡ εὐπρόσθετος εὐεξανάλωτος.
+XLIX. Ὑγρὴ τροφὴ εὐμετάβλητος μᾶλλον ἢ
+Enpn: ξηρὴ τροφὴ εὐμετάβλητος μᾶλλον ἢ ὑγρή: ἡ δυσαλλοίωτος δυσεξανάλωτος, ἡ εὐπρόσθετος εὐεξανάλωτος.
 
 1 A omits τῷ μὲν. .. τωὐτό.
 
@@ -7593,15 +7997,25 @@ POSTSCRIPT
 
 The present volume is intended to be typical of the whole Hippocratic Corpus ; in it are included works belonging to the chief classes of which the collection iscomposed, Some are books of a severely scientific character, others are tracts in which medicine and philosophy are either blended or rigidly separated,
 
-In the next volume I hope to translate Prognostic, Regimen in Acute Diseases, scientific treatises of the strictest type, 716 Art, a demonstration by a sophist of the value of medicine, Epilepsy, an attack on superstition, The Lav, a slight tract similar to The Oath, and Decorum, a treatise similar to Precepls, There will also be essays on the Cnidian school of medicine and on the treatises supposed to be pre-Hippocratic, which will also, if possible, be translated.
+In the next volume I hope to translate Prognostic,
+Regimen in Acute Diseases, scientific treatises of the strictest type, 716 Art, a demonstration by a sophist of the value of medicine, Epilepsy, an attack on superstition, The Lav, a slight tract similar to The
+Oath, and Decorum, a treatise similar to Precepls,
+There will also be essays on the Cnidian school of medicine and on the treatises supposed to be pre-
+Hippocratic, which will also, if possible, be translated.
 
-In the interval between the publication of the two volumes I hope to form an independent opinion as to the mutual relationship of the chief MSS, At present I have nothing to add to the views of Ilberg and Kiihlewein as given in the Introduction to the Teubner edition.
+In the interval between the publication of the two volumes I hope to form an independent opinion as to the mutual relationship of the chief MSS, At present I have nothing to add to the views of Ilberg and Kiihlewein as given in the Introduction to the
+Teubner edition.
 
-I must add that in Philologus LX XVIII. 88-130 (1922) J. F. Bensel discusses the tract de medico (Physician) and connects it with Precepts and Decorum. It is hard to see where the connection lies, but I must reserve the question for Vol. II.
+I must add that in Philologus LX XVIII. 88-130
+(1922) J. F. Bensel discusses the tract de medico
+(Physician) and connects it with Precepts and
+Decorum. It is hard to see where the connection lies, but I must reserve the question for Vol. II.
 
-PRINTED IN GREAT BRITAIN BY RICHARD CLAY AND COMPANY, LTD., BUNGAY, SUFFOLK
+PRINTED IN GREAT BRITAIN BY RICHARD CLAY AND COMPANY, LTD.,
+BUNGAY, SUFFOLK
 
-THE LOEB CLASSICAL LIBRARY
+THE LOEB CLASSICAL
+LIBRARY
 
 VOLUMES ALREADY PUBLISHED
 
@@ -7645,7 +8059,8 @@ Hubbell. (3rd Imp.)
 
 [Cicero]: Ap HErEeNNIum. UH. Caplan.
 
-CicEro: pe Fatro; PAarRapoxa SrotcoruM; DE PARTITIONE Oratorta. H. Rackham (With De Oratore. Vol. II.)
+CicEro: pe Fatro; PAarRapoxa SrotcoruM; DE PARTITIONE
+Oratorta. H. Rackham (With De Oratore. Vol. II.)
 (2nd Imp.)
 
 Cicero: Dr Finrspus. H. Rackham. (4th Imp. revised.)
@@ -7673,21 +8088,26 @@ Louis E. Lord. (3rd Imp. revised.)
 Ciczro: Lrrrers to Atticus. E. O. Winstedt. 3 Vols.
 (Vol. 1. 7th Imp., Vols. II. and III. 4th Imp.)
 
-CicEro: Lretrrers to His Frrenps. W. Glynn Williams. 3 Vols. (Vols. I. and II. 37d Imp., Vol. 111. 2nd Imp. revised.)
+CicEro: Lretrrers to His Frrenps. W. Glynn Williams. 3
+Vols. (Vols. I. and II. 37d Imp., Vol. 111. 2nd Imp. revised.)
 
 Cicero: Puiuippics. W.C. A. Ker. (4th Imp. revised.)
 
-Cicero: Pro ArcHiA, Post RepirumM, DE Domo, DE HaArus-PIcUM RESpPoNSIS, Pro Piancro. N. H. Watts. (4th Imp.)
+Cicero: Pro ArcHiA, Post RepirumM, DE Domo, DE HaArus-
+PIcUM RESpPoNSIS, Pro Piancro. N. H. Watts. (4th Imp.)
 
-CicEROo: Pro Carctna, Pro LEGE Manitia, Pro CLUENTIO, Pro Rasrrio. H. Grose Hodge. (3rd Imp.)
+CicEROo: Pro Carctna, Pro LEGE Manitia, Pro CLUENTIO,
+Pro Rasrrio. H. Grose Hodge. (3rd Imp.)
 
-CicEROo: Pro Cartio, DE PROvINcIIS CONSULARIBUS, PRO Batso. J. H. Freese and R. Gardner.
+CicEROo: Pro Cartio, DE PROvINcIIS CONSULARIBUS, PRO
+Batso. J. H. Freese and R. Gardner.
 
 CicERO : Pro ΜΙΠΟΝΕ, IN PISONEM, PRO Scauro, Pro ΕὌΝΤΕΙΟ,
 Pro Raprrio Postumo, Pro Marcetito, Pro Licario, Pro
 Reece Detoraro. N. H. Watts. (3rd Imp.)
 
-CicErRO: Pro QutnctTio, Pro Roscio AMERINO, Pro Roscio ComMoEpDo, Contra Rutitum. J. H. Freese. (3rd Imp.)
+CicErRO: Pro QutnctTio, Pro Roscio AMERINO, Pro Roscio
+ComMoEpDo, Contra Rutitum. J. H. Freese. (3rd Imp.)
 
 CicERO: Pro SEstio, IN VatTtintum. J.H.Freeseand R. Gardner.
 
@@ -7698,7 +8118,8 @@ CIcERO: VERRINE Orations. L. H. G. Greenwood. 2 Vols.
 
 CiaupIAn. M. Platnauer. 2 Vols. (2nd Imp.)
 
-CoLUMELLA: Dr Re Rustica. DE Arsorisus. H. B. Ash, E. 8. Forster and E. Heffner. 3 Vols. (Vol. 1. 2nd Imp.)
+CoLUMELLA: Dr Re Rustica. DE Arsorisus. H. B. Ash,
+E. 8. Forster and E. Heffner. 3 Vols. (Vol. 1. 2nd Imp.)
 
 CurtIus, Q.: History oF ALEXANDER. J.C. Rolfe. 2 Vols.
 (2nd Imp.)
@@ -7706,7 +8127,8 @@ CurtIus, Q.: History oF ALEXANDER. J.C. Rolfe. 2 Vols.
 Firorus. Εἰ. 5. Forster and Cornrtius Nepos. J. C. Rolfe.
 (2nd Imp.)
 
-FRONTINUS: STRATAGEMS and AquEpucts. C. E. Bennett and M. B. McElwain. (Vol. I. 3rd Imp., Vol. 11. 2nd Imp.)
+FRONTINUS: STRATAGEMS and AquEpucts. C. E. Bennett and
+M. B. McElwain. (Vol. I. 3rd Imp., Vol. 11. 2nd Imp.)
 
 FRONTO : CORRESPONDENCE. C. R. Haines. 2 Vols. (3rd Imp.)
 
@@ -7733,9 +8155,13 @@ Lucretius. W.H.D. Rouse. (7th Imp. revised.)
 
 Martian. W.C. A. Ker. 2 Vols. (Vol. I. 5th Imp., Vok. II. 4th Imp. revised.)
 
-Minor Latin Ports: from PusLitius Syrus to Ruritius NAMATIANUS, including Grarrius, CALPURNIUS SICULUS, NEMESIANUS, AvIANUS, and others with “‘ Aetna ’”’ and the “Phoenix.” J. Wight Duff and Arnold M. Duff. (3rd Imp.)
+Minor Latin Ports: from PusLitius Syrus to Ruritius
+NAMATIANUS, including Grarrius, CALPURNIUS SICULUS,
+NEMESIANUS, AvIANUS, and others with “‘ Aetna ’”’ and the
+“Phoenix.” J. Wight Duff and Arnold M. Duff. (3rd Imp.)
 
-Ovip: THE Art or Love and OTHER Poems. J. H. Mozley (4th Imp.)
+Ovip: THE Art or Love and OTHER Poems. J. H. Mozley
+(4th Imp.)
 
 2
 
@@ -7743,7 +8169,8 @@ Ovip: Fasti. Sir James G. Frazer. (2nd Imp.)
 
 Ovip: HrrorpEs and AMoreEs. Grant Showerman. (6th Imp.)
 
-Ovip: MerramorpHosss. F. J. Miller. 2 Vols. (Vol. 1. 11th Imp., Vol. IL. 9th Imp.)
+Ovip: MerramorpHosss. F. J. Miller. 2 Vols. (Vol. 1. 11th
+Imp., Vol. IL. 9th Imp.)
 
 Ovip: Tristia and Ex Ponto. A. L. Wheeler. (3rd Imp.)
 
@@ -7757,7 +8184,9 @@ Piautus. Paul Nixon. 5Vols. (Vol. 1. 6th Imp., 11. 5th Imp.,
 
 Puixy: Lerrers. Melmoth’s Translation revised by W. Μ. L.
 Hutchinson. 2 Vols. (Vol. 1. 7th Imp., Vol. 11. 6th Imp.)
-Pruryy: Narurat History. H. Rackham and W. H. S. Jones. 10 Vols. Vols. I.-V. and IX. H. Rackham. Vols. VI. and VII. W. H. 5. Jones. (Vols. I.-III. 3rd Imp., Vol. IV. 2nd
+Pruryy: Narurat History. H. Rackham and W. H. S. Jones.
+10 Vols. Vols. I.-V. and IX. H. Rackham. Vols. VI. and
+VII. W. H. 5. Jones. (Vols. I.-III. 3rd Imp., Vol. IV. 2nd
 
 Imp.)
 
@@ -7765,10 +8194,13 @@ Propertius. H. E. Butler. (7th Imp.)
 
 PrupeEentius. H.J. Thomson. 2 Vols.
 
-QuintiniaAN. H.E. Butler. 4 Vols. (Vols. I. and IV. 4th Imp., Vols. IT. and III. 3rd Imp.)
+QuintiniaAN. H.E. Butler. 4 Vols. (Vols. I. and IV. 4th Imp.,
+Vols. IT. and III. 3rd Imp.)
 
 REMAINS OF OLp Latin. E. H. Warmington. 4 vols. Vol. 1.
-(ENNIus AND Caercittus.) Vol. II. (Livrus, Narvius, Pacuvius, Acctus.) Vol. III. (Luctitius and Laws or XII Tastes.) Vol. IV. (2nd Imp.) (ArcHAIc INSCRIPTIONS.)
+(ENNIus AND Caercittus.) Vol. II. (Livrus, Narvius,
+Pacuvius, Acctus.) Vol. III. (Luctitius and Laws or XII
+Tastes.) Vol. IV. (2nd Imp.) (ArcHAIc INSCRIPTIONS.)
 
 Satutust. J.C. Rolfe. (4th Imp. revised.)
 
@@ -7794,7 +8226,8 @@ Statius. J. H. Mozley. 2 Vols. (2nd Imp.)
 
 Suetonius. J. C. Rolfe. 2 Vols. (Vol. I. 7th Imp., Vol. II. 6th Imp. revised.)
 
-Tacitus: Dratocus. Sir Wm. Peterson. AGRICOLA and GERMANTA. Maurice Hutton. (6th Imp.)
+Tacitus: Dratocus. Sir Wm. Peterson. AGRICOLA and
+GERMANTA. Maurice Hutton. (6th Imp.)
 
 Tacitus: Hisrortrs aNnD ANNALS. C. H. Moore and J. Jackson. 4 Vols. (Vols. I. and 11. 4th Imp.. Vols. III. and IV. 3rd Imp.)
 
@@ -7818,7 +8251,8 @@ Greek Authors
 
 AcHILLES Tatius. S. Gaselee. (2nd Imp.)
 
-AENEAS TactTicus, ASCLEPIODOTUS and ONASANDER. The Illinois Greek Club. (2nd Imp.)
+AENEAS TactTicus, ASCLEPIODOTUS and ONASANDER. The
+Illinois Greek Club. (2nd Imp.)
 
 AxrscHINnes. C.D. Adams. (37rd Imp.)
 
@@ -7843,7 +8277,8 @@ ARISTOPHANES. Benjamin Bickley Rogers. 3 Vols. Verse trans. (Sth Imp.)
 
 ARISTOTLE : ART OF RHETORIC. J.H. Frecse. (3rd Imp.)
 
-ARISTOTLE: ATHENIAN CONSTITUTION, EuDEMIAN ETHICs, Vices AND VirruEs. H. Rackham. (3rd Imp.)
+ARISTOTLE: ATHENIAN CONSTITUTION, EuDEMIAN ETHICs,
+Vices AND VirruEs. H. Rackham. (3rd Imp.)
 
 ARISTOTLE : GENERATION OF ANIMALS. A. L. Peck. (2nd Imp.)
 
@@ -7851,7 +8286,11 @@ ARISTOTLE: Mrrapuysics. H. Tredennick. 2 Vols. (4th Imp.)
 
 ARISTOTLE: METEOROLOGIcA. H. D. P. Lee.
 
-ARISTOTLE: Minor Works. W. 8. Hett. On Colours, On Things Heard, On Physiognomies, On Plants, On Marvellous Things Heard, Mechanical Problems, On Indivisible Lines, On Situations and Names of Winds, On Melissus, Xenophanes, and Gorgias. (2nd Imp.)
+ARISTOTLE: Minor Works. W. 8. Hett. On Colours, On
+Things Heard, On Physiognomies, On Plants, On Marvellous
+Things Heard, Mechanical Problems, On Indivisible Lines,
+On Situations and Names of Winds, On Melissus, Xenophanes,
+and Gorgias. (2nd Imp.)
 
 ARISTOTLE : NICOMACHEAN Eruics. H. Rackham. (6th Imp. revised, )
 
@@ -7867,11 +8306,13 @@ Furley.
 ARISTOTLE: ON THE SouL, Parva NatTurAia, ON BREATH.
 W.S. Hett. (2nd Imp. revised.)
 
-ARISTOTLE : ORGANON, CATEGORIES: On Interpretation, Prior Analytics. H. P. Cooke and H. Tredennick. (3rd Imp.)
+ARISTOTLE : ORGANON, CATEGORIES: On Interpretation, Prior
+Analytics. H. P. Cooke and H. Tredennick. (3rd Imp.)
 
 4
 
-ARISTOTLE: Parts or Antmats. A. L. Peck; ΜΟΤΙΟΝ anp PROGRESSION OF ANIMALS. E.S. Forster. (4th Imp. revised.)
+ARISTOTLE: Parts or Antmats. A. L. Peck; ΜΟΤΙΟΝ anp
+PROGRESSION OF ANIMALS. E.S. Forster. (4th Imp. revised.)
 
 ARISTOTLE: PHysics. Rev. P. Wicksteed and I’. M. Cornford. 2 Vols. (Vol. 1. 2nd Imp., Vol. Il. 3rd Imp.)
 
@@ -7885,7 +8326,8 @@ ARISTOTLE: ProBptems. W.S. Hett. 2 Vols. (2nd Imp. revised.)
 ARISTOTLE: RurETORICA AD ALEXANDRUM (with PROBLEMS.
 Vol. II.). H. Rackham.
 
-ARRIAN: History OF ALEXANDER and [Nnpica. Rev. ἢ. Iliffe Robson. 2 Vols. (Vol. I. 3rd Imp., Vol. 11. 2nd Imp.)
+ARRIAN: History OF ALEXANDER and [Nnpica. Rev. ἢ. Iliffe
+Robson. 2 Vols. (Vol. I. 3rd Imp., Vol. 11. 2nd Imp.)
 
 ATHENAEUS: DEIPNOSOPHISTAE. C. B. Gulick. 7 Vols.
 (2nd Imp.)
@@ -7901,7 +8343,8 @@ CLEMENT OF ALEXANDRIA. Rev. G. W. Butterworth. (3rd Imp.)
 
 CoLtLutTHus. Cf. OPPIAN.
 
-DaPHNIS AND CHLOE. Thornley’s Translation revised by J. M. Edmonds; and PartTHeEeNtus. 38. Gaselee. (4th Imp.)
+DaPHNIS AND CHLOE. Thornley’s Translation revised by
+J. M. Edmonds; and PartTHeEeNtus. 38. Gaselee. (4th Imp.)
 
 DEMOSTHENES |: OLYNTHIACS, PHiLippics and MINorR Ora-
 tions. I.-XVII. αν XX. J.H. Vince. (2nd Imp.)
@@ -7909,7 +8352,8 @@ tions. I.-XVII. αν XX. J.H. Vince. (2nd Imp.)
 DrmMosTHENES II: Dr Corona and Dr Fatsa LEGATIONE.
 C. A. Vince and J. H. Vince. (37rd Imp. revised.)
 
-DerMosTHENES II1: Merpias, ANDROTION, ARISTOCRATES, TimocraTEs and ARIsTtoGEIToN, I ΑΝῸ II. J. H. Vince.
+DerMosTHENES II1: Merpias, ANDROTION, ARISTOCRATES,
+TimocraTEs and ARIsTtoGEIToN, I ΑΝῸ II. J. H. Vince.
 (2nd Imp.)
 
 DrEMOSTHENES 1V-VI: PrRivaTE OrRaTIons and IN NEAERAM.
@@ -7926,13 +8370,16 @@ Dioporus Sicutus. 12 Vols. Vols. I.-VI. C. H. Oldfather.
 Vol. VII. C. L. Sherman. Vols. IX. and X. R. M. Geer.
 Vol. XI. F. Walton. (Vols. 1.-τἰνν. 2nd Imp.)
 
-DiocENeEs Larertius. R. Ὁ. Hicks. 2 Vols. (Vol. 1. 4th Imp., Vol. 11. 3rd Imp.)
+DiocENeEs Larertius. R. Ὁ. Hicks. 2 Vols. (Vol. 1. 4th Imp.,
+Vol. 11. 3rd Imp.)
 
 Dionysius oF HALIcARNASSUS: ROMAN ANTIQUITIES. Spelman’s translation revised by E. Cary. 7 Vols. (Vols. I.-V. 2nd Imp.)
 
-Epictetus. W.A.Oldfather. 2 Vols. (Vol. 1. 3rd Imp., II. 2nd Imp.)
+Epictetus. W.A.Oldfather. 2 Vols. (Vol. 1. 3rd Imp., II. 2nd
+Imp.)
 
-Euripipes. A.8. Way. 4 Vols. (Vol. 1. 7th imp., Vol. II. 8th Imp., Vols. III. and LV. 6th Imp.) ᾿ Verse trans.
+Euripipes. A.8. Way. 4 Vols. (Vol. 1. 7th imp., Vol. II. 8th
+Imp., Vols. III. and LV. 6th Imp.) ᾿ Verse trans.
 
 EvusEpius: [EcciestasticAL History. Kirsopp Lake and
 J. Ἐς L. Oulton. 2 Vols. (Vol. I. 3rd Imp., Vol. II. 5th
@@ -7950,7 +8397,8 @@ Edmonds. 2 Vols. (Vol. I. 3rd Imp., Vol. 11. 2nd Imp.)
 THE GREEK Bucottc Ports (THEOcRITUS, Bion, Moscuus).
 J. M. Edmonds. (7th Imp. revised.)
 
-GREEK MATHEMATICAL WorKsS. Ivor Thomas. 2 Vols. (3rd Imp.)
+GREEK MATHEMATICAL WorKsS. Ivor Thomas. 2 Vols. (3rd
+Imp.)
 
 Herropes. Cf. THEOPHRASTUS: CHARACTERS.
 
@@ -7969,7 +8417,8 @@ Homer: Opyssgey. A. T. Murray. 2 Vols. (8th Imp.)
 
 Isarus. Εἰ W. Forster. (3rd Imp.)
 
-IsocratEes. George Norlin and LaRue Van Hook. 3Vols. (2nd Imp.)
+IsocratEes. George Norlin and LaRue Van Hook. 3Vols. (2nd
+Imp.)
 
 St. Joon DAMASCENE: BARLAAM AND JoasapH. Rev. G. R.
 Woodward and Harold Mattingly. (3rd Imp. revised.)
@@ -8010,15 +8459,19 @@ Vol. I. (Poetry). Ὁ. L. Page. (3rd Imp.)
 
 ParTHENIvs. Cf. DAPHNIS AND CHLOE.
 
-PAUSANIAS: DESCRIPTION OF GREECE. W. H. 5. Jones. ὃ Vols. and Companion Vol. arranged by R. E. Wycherley.
+PAUSANIAS: DESCRIPTION OF GREECE. W. H. 5. Jones. ὃ
+Vols. and Companion Vol. arranged by R. E. Wycherley.
 (Vols. I. and IIL. 3rd Imp., Vols. II., IV. and V. 2nd Imp.)
 
 6
 
 Puito. 10 Vols. Vols. 1.-V.; F. H. Colson and Rev. G. H.
-Whitaker. Vols. VI.-IX.; F. H. Colson. (Vols. I., ΠῚ. V., and VI. 3rd Imp., Vol. 1V. 4th Imp., Vols. I1., VIL.-IX. 2nd Imp.)
+Whitaker. Vols. VI.-IX.; F. H. Colson. (Vols. I., ΠῚ. V.,
+and VI. 3rd Imp., Vol. 1V. 4th Imp., Vols. I1., VIL.-IX. 2nd
+Imp.)
 
-PHILO: two supplementary Vols. (Translation only.) Ralph Marcus.
+PHILO: two supplementary Vols. (Translation only.) Ralph
+Marcus.
 
 PHILOSTRATUS: THE LIFE OF APPOLLONIUS OF TyANaA. F. C.
 Conybeare. 2 Vols. (Vol. 1. 4th Imp., Vol. 11. 5rd Imp.)
@@ -8035,7 +8488,8 @@ Puato: CHARMIDES, ALCIBIADES, HipparcHus, THE Lovers,
 TuHEaGeEes, Minos and Eprnomis. W. R. M. Lamb. (2nd
 Imp.)
 
-PLato: CRATYLUS, PARMENIDES, GREATER ΗἸΡΡΙΑΒ, LESSER Hiepras. H.N. Fowler. (4th Imp.)
+PLato: CRATYLUS, PARMENIDES, GREATER ΗἸΡΡΙΑΒ, LESSER
+Hiepras. H.N. Fowler. (4th Imp.)
 
 Prato: EutrHypHro, ApotoGcy, Criro, PHAEDO, PHAEDRUS.
 H. N. Fowler. (11th Imp.)
@@ -8045,9 +8499,11 @@ Lamb. (37d Imp. revised.)
 
 Puato: Laws. Rev. R.G. Bury. 2 Vols. (3rd Imp.)
 
-Prato: Lysis, Symposium, Gorcias. W. R. M. Lamb. (5th Imp. revised.)
+Prato: Lysis, Symposium, Gorcias. W. R. M. Lamb. (5th
+Imp. revised.)
 
-Prato: ReEprusuic. Paul Shorey. 2 Vols. (Vol. 1. δέ Imp., Vol. Il. 4th Imp.)
+Prato: ReEprusuic. Paul Shorey. 2 Vols. (Vol. 1. δέ Imp.,
+Vol. Il. 4th Imp.)
 
 Piato: STATESMAN, PHILEBUS. H.N. Fowler; Ion. W.R.M.
 Lamb. (4th Imp.)
@@ -8059,10 +8515,12 @@ Rev. R. G. Bury. (37d Imp.)
 
 PururarcH: Moratia. 14 Vols. Vols. 1.-V. F. C. Babbitt;
 Vol. VI. W. C. Helmbold: Vol. X. H. N. Fowler. Vol.
-XII. H.Cherniss and W.C. Helmbold. (Vols. I.—VI. and X. 2nd Imp.)
+XII. H.Cherniss and W.C. Helmbold. (Vols. I.—VI. and X.
+2nd Imp.)
 
 PuurarcH: THE PARALLEL Lives. B. Perrin. 11 Vols.
-(Vols. I., II., VI., VII., and XI. 3rd Imp. Vols. III.-V. and VIII.-X. 2nd Imp.)
+(Vols. I., II., VI., VII., and XI. 3rd Imp. Vols. III.-V. and
+VIII.-X. 2nd Imp.)
 
 Potysius. W.R. Paton. 6 Vols. (2nd Imp.)
 
@@ -8073,9 +8531,11 @@ ProLeMy : TETRABIBLOS. Cf. MANETHO.
 
 Quintus SMyrNaAEus. A. 8. Way. Verse trans. (37d Imp.)
 
-Sextus Emprricus. Rev. R. G. Bury. 4 Vols. (Vol. I. 4th Imp., Vels. 11. and 111. 2nd Imp.)
+Sextus Emprricus. Rev. R. G. Bury. 4 Vols. (Vol. I. 4th
+Imp., Vels. 11. and 111. 2nd Imp.)
 
-SopHoctes. F. Storr. 2 Vols. (Vol. 1. 10th Imp. Vol. 11. 6th Imp.) Verse trans.
+SopHoctes. F. Storr. 2 Vols. (Vol. 1. 10th Imp. Vol. 11. 6th
+Imp.) Verse trans.
 
 SrraBo: GEOGRAPHY. Horace L.Jones. 8Vols. (Vols. 1., V., and VIII. 3rd Imp., Vols. I1., III., 1V., VI., and VII. 2nd Imp.)
 
@@ -8083,14 +8543,16 @@ THEOPHRASTUS: CHARACTERS. J. M. Edmonds. Herropss, etc. A. ἢ. Knox. (3rd Imp.)
 
 ‘
 
-THEOPHRASTUS: EN@urry Into Puants. Sir Arthur Hort, Bart. 2 Vols. (2nd Imp.)
+THEOPHRASTUS: EN@urry Into Puants. Sir Arthur Hort,
+Bart. 2 Vols. (2nd Imp.)
 
 Trucypipes. C. F. Smith. 4 Vols. (Vol. I. 5th Imp., Vols.
 IL., III., and IV. 3rd Imp. revised)
 
 TryPHIopoBus. Cf. OPPIAN.
 
-XENOPHON: CyRroPpaEDIA. Walter Miller. 2 Vols. (Vol. I. 4th Imp., Vol. 11. 3rd Imp.)
+XENOPHON: CyRroPpaEDIA. Walter Miller. 2 Vols. (Vol. I. 4th
+Imp., Vol. 11. 3rd Imp.)
 
 XENOPHON : HELLENICA, ANABASIS, APOLOGY, and SyMPOSIUM.
 C. L. Brownson and O. J. Todd. 3 Vols. (Vols. I. and III. 3rd Imp., Vol. 11. 4th Imp.)
@@ -8114,7 +8576,8 @@ PHaEprRus. Ben E. Perry
 
 DESCRIPTIVE PROSPECTUS ON APPLICATION
 
-London WILLIAM HEINEMANN LTD Cambridge, Mass. HARVARD UNIVERSITY PRESS
+London WILLIAM HEINEMANN LTD
+Cambridge, Mass. HARVARD UNIVERSITY PRESS
 
 wy in δ ; ae a ἢ ee
 
@@ -8128,7 +8591,8 @@ iret tatters
 
 ΟΝ
 
-‘x 2 AS :
+‘x 2
+AS :
 eecrey acetone nea eerste tate
 
 oes

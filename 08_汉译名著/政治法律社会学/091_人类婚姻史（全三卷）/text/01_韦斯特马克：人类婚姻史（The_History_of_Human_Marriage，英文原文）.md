@@ -36,14 +36,18 @@ by
 
 EDWARD WESTERMARCK
 
-Lecturer on Sociology at the University of Finland, Helsingfors
+Lecturer on Sociology at the University of Finland,
+Helsingfors
 
-London Macmillan and Co., Limited New York: The Macmillan Company
+London
+Macmillan and Co., Limited
+New York: The Macmillan Company
 1901
 
 All rights reserved
 
-Richard Clay and Sons, Limited London and Bungay.
+Richard Clay and Sons, Limited
+London and Bungay.
 
 First Edition, 1891.
 Second Edition, 1894.
@@ -446,7 +450,8 @@ The cause of the winter maximum of conceptions, especially considerable among th
 I am far from venturing to express any definite opinion as to the cause of these particular phenomena, but it is not impossible that they also are effects of natural selection, although of a comparatively recent date. Considering that the September maximum of births (or December maximum of conceptions) in Europe becomes larger the farther north we go; that the agricultural peoples of Northern Europe have plenty of food in autumn and during the first part of winter, but often suffer a certain degree of want in spring; and, finally, that the winter cold does not affect the health of infants, the woods giving sufficient material for fuel,—it has occurred to me that children born in September may have a better chance of surviving than others. Indeed, Dr. Beukemann states that the number of still-born births is largest in winter or at the beginning of spring, and that “the children born in autumn possess the greatest vitality and resisting power against the dangers of earliest infancy.”[179] This would perhaps be an adequate explanation either of an increase of the sexual instinct or of greater disposition to impregnation in December. It is not impossible either, that the increase of the power of reproduction among the Hindus in December and January, which causes an increase of births in September and October—_i.e._, the end of the hot season and the beginning of winter—owes its origin to the fact that during the winter the granaries get filled and some of the conditions of life become more healthy. But it should be remarked that September itself, according to Mr. Hill, is a very unhealthy month.[180]
 
 Now it can be explained, I believe for the first time, how it happens that man, unlike the lower animals, is not limited to a particular period of the year in which to court the female.[181] The Darwinian theory of natural selection can, as it seems to me, account for the periodicity of the sexual instinct in such a rude race as the Western Australians, among whom the mortality of children is so enormous that the greater number of them do not survive even the first month after birth,[182] and who inhabit a land pre-eminently unproductive of animals and vegetables fitted to sustain human life, a land where, “during the summer seasons, the black man riots in comparative abundance, but during the rest of the year ... the struggle for existence becomes very severe.”[183] The more progress man makes in arts and inventions; the more he acquires the power of resisting injurious external influences; the more he rids himself of the necessity of freezing when it is cold, and starving when nature is less lavish with food; in short, the more independent he becomes of the changes of the seasons—the greater is the probability that children born at one time of the year will survive as well, or almost as well, as those born at any other. Variations as regards the pairing time, always likely to occur occasionally, will do so the more frequently on account of changed conditions of life, which directly or indirectly cause variability of every kind;[184] and these variations will be preserved and transmitted to following generations. Thus we can understand how a race has arisen, endowed with the ability to procreate children in any season. We can also understand how, even in such a rude race as the Yahgans in Tierra del Fuego, the seasonable distribution of births seems to be pretty equal, as there is, according to the Rev.
-T. Bridges, “such a variety of food in the various seasons that there is strictly no period of hardship, save such as is caused by accidents of weather.” We can explain, too, why the periodical fluctuation in the number of births, though comparatively inconsiderable in every civilized society, is greater in countries predominantly agricultural, such as Chili, than in countries predominantly industrial, as Saxony;[185] why it is greater in rural districts than in towns;[186] and why it was greater in Sweden in the middle of the last century than it is now.[187] For the more man has abandoned natural life out of doors, the more luxury has increased and his habits have got refined, the greater is the variability to which his sexual life has become subject, and the smaller has been the influence exerted upon it by the changes of the seasons.
+T. Bridges, “such a variety of food in the various seasons that there is strictly no period of hardship, save such as is caused by accidents of weather.” We can explain, too, why the periodical fluctuation in the number of births, though comparatively inconsiderable in every civilized society, is greater in countries predominantly agricultural, such as Chili, than in countries predominantly industrial, as
+Saxony;[185] why it is greater in rural districts than in towns;[186] and why it was greater in Sweden in the middle of the last century than it is now.[187] For the more man has abandoned natural life out of doors, the more luxury has increased and his habits have got refined, the greater is the variability to which his sexual life has become subject, and the smaller has been the influence exerted upon it by the changes of the seasons.
 
 Man has thus gone through the same transition as certain domestic animals. The he-goat[188] and the ass in southern countries,[189] for instance, rut throughout the whole year. The domestic pig pairs generally twice a year, while its wild ancestors had but one rutting season.[190] Dr. Hermann Müller has even observed a canary that laid eggs in autumn and winter.[191] Natural selection cannot, of course, account for such alterations: they fall under the law of variation.
 It is the limited pairing season that is a product of this powerful process, which acts with full force only under conditions free from civilization and domestication.
@@ -539,7 +544,8 @@ Schürmann chiefly from the nomenclature. Indeed, Mr. Curr, who has procured mor
 
 Many of the assertions made as to peoples living together promiscuously are evidently erroneous. Travellers are often apt to misapprehend the manners and customs of the peoples they visit, and we should therefore, if possible, compare the statements of different writers, especially when so delicate and private a matter as the relation between the sexes is concerned. Sir Edward Belcher’s statement about the Andamanese has been disproved by Mr. Man, who, after a very careful investigation of this people, says not only that they are strictly monogamous, but that divorce is unknown, and conjugal fidelity till death not the exception but the rule among them.[283] As regards the Bushmans, Sir John Lubbock does not indicate the source from which he has taken the statement that they are “entirely without marriage;” all the authorities I have consulted, unanimously assert the reverse. Burchell was told that even a second wife is never taken until the first has become old, and that the old wives remain with the husband on the same terms as before.[284] Barrow tells us almost the same.[285] Indeed, as we have already seen, the family is the chief social institution of this people.
 
-With reference to the Fuegians, Mr. Bridges, who has lived amongst them for thirty years, writes to me, “Admiral Fitzroy’s supposition concerning parties among the natives who lived promiscuously is false, and adultery and lewdness are condemned as evil, though through the strength of animal passions very generally indulged, but never with the consent of husbands or wives, or of parents.” From the description of Captain Jacobsen’s recent voyage to the North-Western Coast of North America, it appears that marriage exists among the Queen Charlotte Islanders also, although the husbands often prostitute their wives.[286] As for Professor Wilken’s statements about promiscuity among some peoples belonging to the Malay race, Professor Ratzel calls their accuracy in question. At least, among the Lubus, as Herr Van Ophuijsen assures us, a man has to buy his wife, just as among the other Malay peoples;[287] and Dr. Schwaner expressly says that all that we know about the Olo Ot depends on hearsay only.[288] But, according to him, they are not without marriage.[289]
+With reference to the Fuegians, Mr. Bridges, who has lived amongst them for thirty years, writes to me, “Admiral Fitzroy’s supposition concerning parties among the natives who lived promiscuously is false, and adultery and lewdness are condemned as evil, though through the strength of animal passions very generally indulged, but never with the consent of husbands or wives, or of parents.” From the description of Captain Jacobsen’s recent voyage to the North-Western Coast of North America, it appears that marriage exists among the Queen
+Charlotte Islanders also, although the husbands often prostitute their wives.[286] As for Professor Wilken’s statements about promiscuity among some peoples belonging to the Malay race, Professor Ratzel calls their accuracy in question. At least, among the Lubus, as Herr Van Ophuijsen assures us, a man has to buy his wife, just as among the other Malay peoples;[287] and Dr. Schwaner expressly says that all that we know about the Olo Ot depends on hearsay only.[288] But, according to him, they are not without marriage.[289]
 
 Some of Professor Bastian’s assertions are most astonishing. Any one who takes the trouble to read Richardson’s, Kirby’s, or Bancroft’s account of the Kutchin, will find that polygyny, but not promiscuity, is prevalent among them, the husbands being very jealous of their wives.[290] The same is stated by v. Martius about the Arawaks, whose blood-feuds are generally owing to jealousy and a desire to avenge violations of conjugal rights.[291] The occurrence of marriage among them has also been ascertained by Schomburgk and the Rev. W. H.
 Brett.[292] The Guaycurûs are said by Lozano to be monogamous,[293] and so, according to Captain Lewin, are as a rule the Chittagong Hill tribes, as we shall find later on. Touching the Keriahs, Colonel Dalton affirms only that they have no word for marriage in their own language, but he does not deny that marriage itself occurs among them; on the contrary, it appears that they buy their wives.[294] The Kurumbas are stated to be without the marriage ceremony, but not without marriage.[295] And Dapper’s assertion that certain negro tribes have their women in common, has never, so far as I know, been confirmed by more recent writers. Dr. Post has found no people in Africa living in a state of promiscuity;[296] and Mr. Ingham informs me, speaking of the Bakongo, that “they would be horrified at the idea of promiscuous intercourse.”
@@ -582,7 +588,8 @@ There is, further, no doubt that the licentiousness of many South Sea Islanders,
 
 Speaking of the tribes who once inhabited the Adelaide Plains of South Australia, Mr. Edward Stephens, who went to Australia about half a century ago, remarks, “Those who speak of the natives as a naturally degraded race, either do not speak from experience, or they judge them by what they have become when the abuse of intoxicants and contact with the most wicked of the white race have begun their deadly work. As a rule, to which there are no exceptions, if a tribe of blacks is found away from the white settlement, the more vicious of the white men are most anxious to make the acquaintance of the natives, and that, too, solely for purposes of immorality.... I saw the natives and was much with them before those dreadful immoralities were well known, ... and I say it fearlessly, that nearly all their evils they owed to the white man’s immorality and to the white man’s drink.”[354]
 
-The Rev. J. Sibree tells us that, among most of the tribes of Madagascar, the unchastity of girls does not give umbrage. But “there are some other tribes,” he says, “more isolated, as certain of the eastern peoples, where a higher standard of morality prevails, girls being kept scrupulously from any intercourse with the other sex until they are married.”[355]
+The Rev. J. Sibree tells us that, among most of the tribes of
+Madagascar, the unchastity of girls does not give umbrage. But “there are some other tribes,” he says, “more isolated, as certain of the eastern peoples, where a higher standard of morality prevails, girls being kept scrupulously from any intercourse with the other sex until they are married.”[355]
 
 Nowhere has chastity been more rigorously insisted upon than among the South Slavonians. A fallen girl among them has lost almost all chance of getting married. She is commonly despised and often punished in a very barbarous way; whilst, on the other hand, purity gives a girl a higher value than the greatest wealth. In some places, a father or a brother may even kill a man whom he finds with his daughter or sister.
 But Dr. Krauss assures us that this rigidity in their morals has gradually decreased, the more foreign civilization has got a footing among them.[356]
@@ -621,7 +628,8 @@ The _jus primae noctis_ granted to the friends of the bridegroom may, however, b
 Johnston, among the Wa-taïta in Eastern Central Africa, though the capture here is a symbol only. After the girl has been bought by the bridegroom, she runs away and affects to hide. Then she is sought out by him and three or four of his friends. When she is found, the men seize her and carry her off to the hut of her future husband, where she is placed at the disposal of her captors.[396] In such cases the _jus primae noctis_ is a reward for a good turn done, or perhaps, as Mr.
 McLennan suggests,[397] a common war-right, exercised by the captors of the woman. If we knew all the circumstances, this explanation might prove to hold good also with regard to the right granted to the wedding-guests in the cases we have mentioned. At any rate, it must be admitted that these strange customs may be interpreted in a much simpler way than that suggested by Sir John Lubbock.
 
-There are some instances of _jus primae noctis_ accorded to a particular person, a chief or a priest. Thus, among the Kinipetu-Eskimo, the Ankut, or high-priest has this right.[398] Among the Caribs, the bridegroom received his bride from the hand of the Piache, or medicine-man, and certainly not as a virgin.[399] A similar custom is met with among certain Brazilian tribes, though in some of these cases it is to the chief that the right in question belongs.[400] The Spanish nobleman Andagova states that, in Nicaragua, a priest living in the temple was with the bride during the night preceding her marriage.[401] And among the Tahus in Northern Mexico according to Castañeda, the _droit du seigneur_ was accorded to the cacique.[402]
+There are some instances of _jus primae noctis_ accorded to a particular person, a chief or a priest. Thus, among the
+Kinipetu-Eskimo, the Ankut, or high-priest has this right.[398] Among the Caribs, the bridegroom received his bride from the hand of the Piache, or medicine-man, and certainly not as a virgin.[399] A similar custom is met with among certain Brazilian tribes, though in some of these cases it is to the chief that the right in question belongs.[400] The Spanish nobleman Andagova states that, in Nicaragua, a priest living in the temple was with the bride during the night preceding her marriage.[401] And among the Tahus in Northern Mexico according to Castañeda, the _droit du seigneur_ was accorded to the cacique.[402]
 
 In descriptions of travel in the fifteenth century, the aboriginal inhabitants of Teneriffe are represented as having married no woman who had not previously spent a night with the chief, which was considered a great honour.[403] The same right, according to Dr. Barth, was presumably granted to the chief of Bagele in Adamáua;[404] and, according to Herodotus, to the king of the ancient Adyrmachidae.[405] Navarette tells us that, on the coast of Malabar, the bridegroom brought the bride to the king, who kept her eight days in his palace; and the man took it “as a great honour and favour that his king would make use of her.”[406] Again, according to Hamilton, a Samorin could not take his bride home for three nights, during which the chief priest had a claim to her company.[407] Sugenheim believes even that, in certain parts of France, a similar right was accorded to the higher clergy during the Middle Ages.[408]
 
@@ -638,7 +646,8 @@ But why may not the practice in question have been simply a consequence of might
 
 According to Dr. Zimmermann, it is a dogma among many Malays that the rajah has the entire disposal of the wives and children of his subjects.[420] In New Zealand, when a chief desires to take to himself a wife, he fixes his attention upon one and takes her, if need be by force, without consulting her feelings and wishes, or those of any one else.[421] In Tonga, the women of the lower people were at the disposal of the chiefs, who even used to shoot the husbands, if they made resistance;[422] whilst in Congo, as we are told by Mr. Reade, when the king takes a fresh concubine, her husband and all her lovers are put to death.[423]
 
-In the interesting ‘Notes of a Country Clergyman’ in _Russkaja Stariná_ (‘Russian Antiquity’), much light is thrown on the life of Russian landlords before the emancipation of the serfs. Here is what is said of one of them:—“Often N. I—tsch would stroll late in the evening about his village to admire the prosperous condition of his peasants; he would stop at some cottage, look in at the window, and tap on the pane with his finger. This tapping was well known to everybody, and in a moment the best-looking woman of the family went out to him....
+In the interesting ‘Notes of a Country Clergyman’ in _Russkaja
+Stariná_ (‘Russian Antiquity’), much light is thrown on the life of Russian landlords before the emancipation of the serfs. Here is what is said of one of them:—“Often N. I—tsch would stroll late in the evening about his village to admire the prosperous condition of his peasants; he would stop at some cottage, look in at the window, and tap on the pane with his finger. This tapping was well known to everybody, and in a moment the best-looking woman of the family went out to him....
 Another landlord, whenever he visited his estate, demanded from the manager, immediately after his arrival, a list of all the grown-up girls. Then,” the author continues, “the master took to his service each of the girls for three or four days, and as soon as the list was finished, he went off to another village. This occurred regularly every year.”[424]
 
 Here we have a collection of facts, belonging, as I think, to the same group as the _jus primae noctis_ is of a chief or a priest. And it is obvious that they have nothing to do with “communal marriage.” The privilege accorded to the priest, however, seems, in some cases, to have a purely religious origin. Thus, Egede informs us that the native women of Greenland thought themselves fortunate if an Angekokk, or prophet, honoured them with his caresses; and some husbands even paid him, because they believed that the child of such a holy man could not but be happier and better than others.[425] Von Martius thinks that the right granted to the medicine-man among the Brazilian aborigines is owing to savage ideas of woman’s impurity.[426] And on the coast of Malabar, Hamilton says, the bride was given to the chief priest, “because the first fruits of her nuptials must be a holy oblation to the god she worships.”[427]
@@ -669,13 +678,19 @@ From these systems of nomenclature Mr. Morgan draws very far-reaching conclusion
 It is needless here to consider whether the last conclusion holds good.
 I shall endeavour to prove that Mr. Morgan’s inference of a stage of promiscuous intercourse even within the prescribed limits is altogether untenable. All depends on the point whether the “classificatory system” is a system of blood-ties, the nomenclature having been founded on blood-relationship, as near as the parentage of individuals could be known. Mr. Morgan assumes this, instead of proving it.
 
-Yet in the terms themselves there is, generally, nothing which indicates that they imply an idea of consanguinity. Professor Buschmann has given us a very interesting list of the names for father and mother in many different languages.[444] The similarity of the terms is striking. “Pa,” “papa,” or “baba,” for instance, means father in several languages of the Old and New World, and “ma,” “mama,” means mother. The Tupis in Brazil have “paia” for father, and “maia” for mother;[445] the Uaraguaçú, respectively, “paptko” and “mamko.”[446] In other languages the terms for father are “ab,” “aba,” “apa,” “ada,” “ata,” “tata”; those for mother, “ama,” “emä,” “ana,” “ena,” &c. According to Buschmann, there are four typical forms of words for each of these ideas: for father, “pa,” “ta,” “ap,” “at”; for mother, “ma,” “na,” “am,” “an.” Sometimes, however, the meaning of the types is reversed. Thus, in Georgian,[447] as well as in the Mahaga language of Ysabel,[448] “mama” stands for father; whilst the Tuluvas in Southern India call the father “amme,” and the mother “appe.”[449]
+Yet in the terms themselves there is, generally, nothing which indicates that they imply an idea of consanguinity. Professor Buschmann has given us a very interesting list of the names for father and mother in many different languages.[444] The similarity of the terms is striking. “Pa,” “papa,” or “baba,” for instance, means father in several languages of the Old and New World, and “ma,” “mama,” means mother. The Tupis in Brazil have “paia” for father, and “maia” for mother;[445] the Uaraguaçú, respectively, “paptko” and “mamko.”[446] In other languages the terms for father are “ab,” “aba,” “apa,” “ada,” “ata,” “tata”; those for mother, “ama,” “emä,” “ana,”
+“ena,” &c. According to Buschmann, there are four typical forms of words for each of these ideas: for father, “pa,” “ta,” “ap,” “at”; for mother, “ma,” “na,” “am,” “an.” Sometimes, however, the meaning of the types is reversed. Thus, in Georgian,[447] as well as in the Mahaga language of Ysabel,[448] “mama” stands for father; whilst the Tuluvas in Southern India call the father “amme,” and the mother “appe.”[449]
 
 The terms used often fall outside of the types mentioned. In the Lifu tongue, for example, one term for father is “kaka;”[450] in the Duauru language of Baladea, “chicha”;[451] in the Maréan tongue, “chacha” or “cheche.”[452] Again, among the Chalcha Mongols and some related peoples, mother is “ekè.”[453] In the Kanúri language, of Central Africa, the mother is called “ya”;[454] while the Kechua in Brazil call the father “yaya.”[455] Among the Bakongo, as I am informed by Mr. Ingham, “se” means father; in Finnish, “isä.” Again, by the Brazilian Bakaĭri, the mother is called “ise”;[456] and, by the people of Aneiteum, New Hebrides, “risi.”[457]
 
-Similar terms are often used for other relationships. The Greek, “πάππος” signifies grandfather, and “μάμμα” grandmother. In the Kanúri language, “yaya” stands for elder brother;[458] and, in Lifuan, “mama” and “dhina” are terms for brother, whilst mother is “thine.”[459]
+Similar terms are often used for other relationships. The Greek,
+“πάππος” signifies grandfather, and “μάμμα” grandmother. In the
+Kanúri language, “yaya” stands for elder brother;[458] and, in
+Lifuan, “mama” and “dhina” are terms for brother, whilst mother is
+“thine.”[459]
 
-The origin of such terms is obvious. They are formed from the easiest sounds a child can produce. “‘Pa-pa,’ ‘ma-ma,‘ 'tata,’ and ‘apa,’ ‘ama,’ ‘ata,’” Professor Preyer says, “emerge originally spontaneously, the way of the breath being barred at the expiration, either by the lips (_p_, _m_), or by the tongue (_d_, _t_).”[460] Yet the different races vary considerably with regard to the ease with which they produce certain sounds. Thus the pronunciation of the labials is very difficult to many Indians,[461] on account of which their terms for father, mother, or other near kinsfolk, often differ much from the types given by Professor Buschmann.
+The origin of such terms is obvious. They are formed from the easiest sounds a child can produce. “‘Pa-pa,’ ‘ma-ma,‘ 'tata,’ and
+‘apa,’ ‘ama,’ ‘ata,’” Professor Preyer says, “emerge originally spontaneously, the way of the breath being barred at the expiration, either by the lips (_p_, _m_), or by the tongue (_d_, _t_).”[460] Yet the different races vary considerably with regard to the ease with which they produce certain sounds. Thus the pronunciation of the labials is very difficult to many Indians,[461] on account of which their terms for father, mother, or other near kinsfolk, often differ much from the types given by Professor Buschmann.
 
 It is evident that the terms borrowed from the children’s lips have no intrinsic meaning whatever. Hence, if a Bakaĭri child calls its father and father’s brother “tsogo,” its mother and mother’s sister “tsego”;[462] if a Macúsi names his paternal uncle “papa” as well as his father, and an Efatese names his father and all the tribe brothers of his father “ava” or “tama”;[463] if the Dacotahs apply the term “ahta” not only to the father, but also to the father’s brother, to the mother’s sister’s husband, to the father’s father’s brother’s son, &c., and the term “enah” not only to the mother, but also to the mother’s sister, to the mother’s mother’s sister’s daughter, &c.;[464] if, among the New Caledonians, an uncle, taking the place of a father, is called “baba” like the father himself, and an aunt is called “gnagna” like a mother;[465] if, as Archdeacon Hodgson of Zanzibar, writes to me, a native of Eastern Central Africa uses the words “baba” and “mama” not only for father and mother respectively, but also, very commonly, for “any near relationship or even external connection;” if, finally, the Semitic word for father, “ab” (“abu”), is not only used in a wide range of senses, but, to quote Professor Robertson Smith, “in all dialects is used in senses quite inconsistent with the idea that procreator is the radical meaning of the word,”[466]—we certainly must not, from these designations, infer anything as to early marriage customs.
 
@@ -694,10 +709,12 @@ In every language there are different designations for persons of different sexe
 A son is called “kaikee kana,” a daughter “kaikee waheena,” whilst “kana” alone is applied to husband, husband’s brother, and sister’s husband, and “waheena” to wife, wife’s sister, brother’s wife, &c.
 
 There are also separate terms in every language for relations belonging to different generations. Among the lower races especially, age, or, more exactly, the age of the person spoken to compared with that of the speaker, plays a very important part in the matter of denomination.
-According to Dr. Davy, the Veddahs appear to be without names; “a Veddah interrogated on the subject, said, ‘I am called a man: when young, I was called the little man: and when old, I shall be called the old man.’”[472] The Hawaiians, as we are informed by Judge Andrews, have no definite general word for brother in common use. But “kaikuaána” signifies any one of my brothers, or male cousins, older than myself, I being a male, and any one of my sisters, or female cousins, older than myself, I being a female; whilst “kaikaina” signifies a younger brother of a brother, or a younger sister of a sister.[473] Such distinguishing epithets applied to older and younger are, in fact, very frequently met with among uncivilized peoples. Thus, touching the Andamanese, Mr. Man states that “brothers and sisters speak of one another by titles that indicate relative age: that is, their words for brother and sister involve the distinction of elder or younger.” A like system is adopted by them in respect to half-brothers, half-sisters, cousins, brothers-in-law, and sisters-in-law.[474] In certain languages, too, there are special terms for an uncle on the father’s side older than the father, and for an uncle younger than he;[475] and in the Fulfúlde tongue, the age of the uncles is so minutely specified, that the first, second, third, fourth, and fifth uncle, on both the father’s and the mother’s side, are each called by a particular name.[476]
+According to Dr. Davy, the Veddahs appear to be without names; “a Veddah interrogated on the subject, said, ‘I am called a man: when young, I was called the little man: and when old, I shall be called the old man.’”[472] The Hawaiians, as we are informed by Judge
+Andrews, have no definite general word for brother in common use. But “kaikuaána” signifies any one of my brothers, or male cousins, older than myself, I being a male, and any one of my sisters, or female cousins, older than myself, I being a female; whilst “kaikaina” signifies a younger brother of a brother, or a younger sister of a sister.[473] Such distinguishing epithets applied to older and younger are, in fact, very frequently met with among uncivilized peoples. Thus, touching the Andamanese, Mr. Man states that “brothers and sisters speak of one another by titles that indicate relative age: that is, their words for brother and sister involve the distinction of elder or younger.” A like system is adopted by them in respect to half-brothers, half-sisters, cousins, brothers-in-law, and sisters-in-law.[474] In certain languages, too, there are special terms for an uncle on the father’s side older than the father, and for an uncle younger than he;[475] and in the Fulfúlde tongue, the age of the uncles is so minutely specified, that the first, second, third, fourth, and fifth uncle, on both the father’s and the mother’s side, are each called by a particular name.[476]
 
 The wider meaning in which many terms for kinship are used bear witness in the same direction. The Rev. J. Sibree states that, in Hova, “ray,” father, does not take the sense the corresponding word in many Semitic languages has, of “maker” of a thing, but it is used in a wide sense as an elder or superior; and “rény,” mother, is also used in a wide sense as a respectful way of addressing an elderly woman.[477] Mr. Swann writes to me that, among the Waguha, West Tanganyika, men advanced in years are termed “baba,” father, whilst, in other parts of Equatorial Africa, according to Mr. Reade, old men are addressed as “rera,” father, and old women as “ngwe,” mother.[478] The Russian “batushka” and “matushka,” as also the Swedish “far” and “mor,” are often used in a similar way. Again, Mr. Cousins asserts that, among the natives of Cis-Natalian Kafirland, the terms for father, mother, brother, and sister, are not restricted to them only, but are applied equally to other persons of a similar age, whether related or otherwise. “‘Bawo,’ father,” he says, “means elder or older, ‘bawo-kulu’ means a big-father, one older than father.” Probably “bawo,” as belonging to the type “pa,” was originally used as a term of address, from which the sense of elder or older was derived; but this does not interfere with the matter in question. The Rev. E.
-Casalis, writing of the Basutos, states that “in addressing a person older than one’s self, one says, ‘My father, my mother;’ to an equal, ‘My brother;’ and to inferiors, ‘My children.’”[479] The Finnish “isä” and the Votyak “ai,” father, the Lappish “Aja,” and the Esthonian “äi,” grandfather, are evidently related to, and probably the roots of, the Finnish “iso” and “äijä” which mean big.[480] The Chukchi use, besides “atta” for father and “mámang” for mother, “empynátchyo” and “émpyngau” respectively, which obviously have the same root as “émpytchin,” elder or older.[481] The Brazilian Uainumá call a father “paii,” but also “pechyry,” _i.e._, old.[482] “Les jeunes Australiens,” says Bishop Salvado, “ont coutume d’appeler ‘mama’ ou ‘maman’ (c’est-à-dire-père) tous les vieillards, comme aussi ‘N-angan’ (ou mère) les femmes avancées en âge.”[483] According to Nicolaus Damascenus, the Galactophagi denominated “all old men fathers; young men, sons; and those of equal age, brothers.”[484] In German, the parents are “die Eltern,” the older (“die Aelteren”), and they are also called familiarly “die Alten;” the father, “der Alte;” and the mother, “die Alte” or “Altsche.”[485] Again, among the North American Indians, old people are very commonly named grandfathers and grandmothers;[486] whilst the Finnish “ämmä” does not signify grandmother only, but old woman in general.[487] Among the Tsuishikari Ainos, the maternal grandfather and grandmother of a child are called both by _him_, and his _father_, “henki” and “unarabe” respectively.[488]
+Casalis, writing of the Basutos, states that “in addressing a person older than one’s self, one says, ‘My father, my mother;’ to an equal, ‘My brother;’ and to inferiors, ‘My children.’”[479] The Finnish “isä” and the Votyak “ai,” father, the Lappish “Aja,” and the
+Esthonian “äi,” grandfather, are evidently related to, and probably the roots of, the Finnish “iso” and “äijä” which mean big.[480] The Chukchi use, besides “atta” for father and “mámang” for mother, “empynátchyo” and “émpyngau” respectively, which obviously have the same root as “émpytchin,” elder or older.[481] The Brazilian Uainumá call a father “paii,” but also “pechyry,” _i.e._, old.[482] “Les jeunes Australiens,” says Bishop Salvado, “ont coutume d’appeler ‘mama’ ou ‘maman’ (c’est-à-dire-père) tous les vieillards, comme aussi ‘N-angan’ (ou mère) les femmes avancées en âge.”[483] According to Nicolaus Damascenus, the Galactophagi denominated “all old men fathers; young men, sons; and those of equal age, brothers.”[484] In German, the parents are “die Eltern,” the older (“die Aelteren”), and they are also called familiarly “die Alten;” the father, “der Alte;” and the mother, “die Alte” or “Altsche.”[485] Again, among the North American Indians, old people are very commonly named grandfathers and grandmothers;[486] whilst the Finnish “ämmä” does not signify grandmother only, but old woman in general.[487] Among the Tsuishikari Ainos, the maternal grandfather and grandmother of a child are called both by _him_, and his _father_, “henki” and “unarabe” respectively.[488]
 
 As to the collateral line, it should be observed that, in Ćagatai, an elder sister is called “egeći,” which actually means old woman “ege,” old, big; “eći,” woman, sister.[489] In Hungarian, where “bátya” stands for elder brother, an uncle is “nagybátya,” _i.e._, a big elder brother.[490] Among many Ural-Altaic peoples, the same term is applied to an elder brother as to an uncle, to an elder sister as to an aunt.[491] Were we to follow Mr. Morgan’s way of reasoning, we should, from this nomenclature, come to very curious conclusions as to the early marriage customs of the peoples in question.
 
@@ -706,7 +723,8 @@ George Bridgman states that, among the Mackay blacks of Queensland, the word for
 
 All those names, refer, as previously mentioned, not to the absolute, but to the relative, age of the person addressed. Often, too, there is a certain relativity in the use of words denominating sex. Mr. Dall remarks, for instance, that among the Eskimo, the form of the terms of relationship “appears to depend in some cases more on the sex of the speaker than on that of the person to whom the term refers.” In Eastern Central Africa, “if a man have a brother and a sister, he is called one thing by the brother, but quite a different thing by the sister.”[497] And several other instances of the same kind are to be found in Mr. Morgan’s tables.
 
-As for the third factor influencing the terms of address—_i.e._, the social relationship which exists between the addresser and the one addressed,—it is obvious that different designations are applied to enemies and friends, to strangers and members of the family-circle, nay, generally, to persons to whom one stands in an altogether different external relationship. The importance of this factor is evident from several statements. Thus, among the Hovas, according to Mr. Sibree, the words for brother and sister “are also used widely for any person whom one meets and desires to act towards in a friendly manner.”[498] The Fuegians says Mr. Bridges, form certain kinds of friendships, and “speak of aunts, uncles, brothers, sisters, cousins, nieces and nephews, &c., which are only so through the friendships established.”[499] Among the Waguha, strangers are called “ndugu,” brother, if of the same tribe;[500] and Mr. Hartshorne tells us that the Veddahs applied to him the term “hura,” or cousin.[501] We can understand, then, why the same name, as a rule, is used by the savage to denote just the persons of the same sex and of like age who belong to his own family-circle; and why, as a consequence, the nomenclature is rich or poor according as that circle is small or large. The Yahgans, for instance, who live in families rather than in tribes, have a very definite list of terms for kinsfolk. They have different appellations for nephews and nieces on the brother’s side, and nephews and nieces on the sister’s side, and their words for uncle and aunt differ according as this relationship is paternal or maternal. They have also special terms for father-, mother-, son-and daughter-, brother-and sister-in-law.[502] On the other hand, the larger, the body of kinsfolk that keep closely together, and the less it is differentiated, as regards the functions of its various members, the more comprehensive are generally the terms of address. The “classificatory system of relationship” must, therefore, have emerged at a time when the separate families had already united in larger bodies.
+As for the third factor influencing the terms of address—_i.e._, the social relationship which exists between the addresser and the one addressed,—it is obvious that different designations are applied to enemies and friends, to strangers and members of the family-circle, nay, generally, to persons to whom one stands in an altogether different external relationship. The importance of this factor is evident from several statements. Thus, among the Hovas, according to Mr. Sibree, the words for brother and sister “are also used widely for any person whom one meets and desires to act towards in a friendly manner.”[498] The Fuegians says Mr. Bridges, form certain kinds of friendships, and “speak of aunts, uncles, brothers, sisters, cousins, nieces and nephews, &c., which are only so through the friendships established.”[499] Among the Waguha, strangers are called “ndugu,” brother, if of the same tribe;[500] and Mr. Hartshorne tells us that the Veddahs applied to him the term “hura,” or cousin.[501] We can understand, then, why the same name, as a rule, is used by the savage to denote just the persons of the same sex and of like age who belong to his own family-circle; and why, as a consequence, the nomenclature is rich or poor according as that circle is small or large. The Yahgans, for instance, who live in families rather than in tribes, have a very definite list of terms for kinsfolk. They have different appellations for nephews and nieces on the brother’s side, and nephews and nieces on the sister’s side, and their words for uncle and aunt differ according as this relationship is paternal or maternal. They have also special terms for father-, mother-, son-and daughter-, brother-and sister-in-law.[502] On the other hand, the larger, the body of kinsfolk that keep closely together, and the less it is differentiated, as regards the functions of its various members, the more comprehensive are generally the terms of address. The
+“classificatory system of relationship” must, therefore, have emerged at a time when the separate families had already united in larger bodies.
 
 The same principle explains how it happens that a maternal uncle is almost always distinguished from a father by a separate term, whilst this is not the case with an uncle on the father’s side, the former generally living in another community from his nephew, and, besides, very frequently standing to him in a quite peculiar relationship through the rules of succession. It may be fairly assumed, too, that a mother’s sister much oftener than a father’s sister is called a mother, because sisters, among savages, keep as a rule, far more closely together, when married, than brothers and sisters; sometimes even, especially among the North American Indians, they are the wives of the same man. If we add to this that a father’s brother’s son and a mother’s sister’s son are more commonly addressed as brothers than as father’s sister’s son and a mother’s brother’s son, it becomes obvious to how great an extent the nomenclature is influenced by external relations. But as a certain kind of external relationship is invariably connected with a certain degree, or certain degrees, of blood-relationship, the designations given with reference to the former have been taken as terms for the latter.
 
@@ -793,7 +811,8 @@ It may perhaps be urged that the practice of polyandry prevails among several pe
 The strongest argument against ancient promiscuity is, however, to be derived from the psychical nature of man and other mammals. Mr. Darwin remarks that from what we know of the jealousy of all male quadrupeds, armed, as many of them are, with special weapons for battling with their rivals, promiscuous intercourse is utterly unlikely to prevail in a state of nature. “Therefore,” he continues, “looking far enough back in the stream of time, and judging from the social habits of man as he now exists, the most probable view is that he aboriginally lived in small communities, each with a single wife, or if powerful with several, whom he jealously guarded against all other men.”[624] Yet, according to the same naturalist, it seems certain, from the lines of evidence afforded by Mr. Morgan, Mr. McLennan, and Sir J. Lubbock, that almost promiscuous intercourse at a later time was extremely common throughout the world;[625] and a similar view is held by some other writers.[626] But if jealousy can be proved to be universally prevalent in the human race at the present day, it is impossible to believe that there ever was a time when man was devoid of that powerful feeling.
 Professor Giraud-Teulon[627] and Dr. Le Bon[628] assert, indeed, that it is unknown among almost all civilized peoples; but this assertion will be found to be groundless.
 
-Starting from the very lowest races of men: we are told that the Fuegians “are exceedingly jealous of their women, and will not allow any one, if they can help it, to enter their huts, particularly boys.”[629] Several writers assert the same as regards the Australians.[630] Thus, according to Sir George Grey, “a stern and vigilant jealousy is commonly felt by every married man;”[631] and Mr.
+Starting from the very lowest races of men: we are told that the Fuegians “are exceedingly jealous of their women, and will not allow any one, if they can help it, to enter their huts, particularly boys.”[629] Several writers assert the same as regards the
+Australians.[630] Thus, according to Sir George Grey, “a stern and vigilant jealousy is commonly felt by every married man;”[631] and Mr.
 Curr states that, in most tribes, a woman “is not allowed to converse or have any relations whatever with any adult male, save her husband.
 Even with a grown-up brother she is always forbidden to exchange a word.”[632] With reference to the Veddahs of Ceylon, Mr. Bailey says that, with the very smallest cause, the men are exceedingly jealous of their most unattractive wives, and are very careful to keep them apart from their companions.[633]
 
@@ -902,7 +921,8 @@ Among the Hebrews, celibacy was nearly unheard of, as it is among the Jews of ou
 
 The ancient nations of the Aryan stock, as M. Fustel de Coulanges and others have pointed out, regarded celibacy as an impiety and a misfortune: “an impiety, because one who did not marry put the happiness of the Manes of the family in peril; a misfortune, because he himself would receive no worship after his death.” A man’s happiness in the next world depended upon his having a continuous line of male descendants, whose duty it would be to make the periodical offerings for the repose of his soul.[822]
 
-Thus, according to the ‘Laws of Manu,’ marriage is the twelfth Sanskāra, and hence a religious duty incumbent upon all.[823] “Until he finds a wife, a man is only half of a whole,” we read in the ‘Brahmadharma’;[824] and, among the Hindus of the present day, a man who is not married is considered to be almost a useless member of society, and is, indeed, looked upon as beyond the pale of nature. It is also an established national rule, that women are designed for no other end than to be subservient to the wants and pleasures of men; consequently, all women without exception are obliged to marry, when husbands can be found for them, and those who cannot find a husband commonly fall into the state of concubinage.[825] Among the ancient Iranians, too, it was considered a matter of course that a girl should be married on reaching the years of puberty.[826]
+Thus, according to the ‘Laws of Manu,’ marriage is the twelfth
+Sanskāra, and hence a religious duty incumbent upon all.[823] “Until he finds a wife, a man is only half of a whole,” we read in the ‘Brahmadharma’;[824] and, among the Hindus of the present day, a man who is not married is considered to be almost a useless member of society, and is, indeed, looked upon as beyond the pale of nature. It is also an established national rule, that women are designed for no other end than to be subservient to the wants and pleasures of men; consequently, all women without exception are obliged to marry, when husbands can be found for them, and those who cannot find a husband commonly fall into the state of concubinage.[825] Among the ancient Iranians, too, it was considered a matter of course that a girl should be married on reaching the years of puberty.[826]
 
 The ancient Greeks regarded marriage as a matter not merely of private, but also of public interest. This was particularly the case at Sparta, where criminal proceedings might be taken against those who married too late, and against those who did not marry at all. In Solon’s legislation marriage was also placed under the inspection of the State, and, at Athens, persons who did not marry might be prosecuted, although the law seems to have grown obsolete in later times. But independently of public considerations, there were private reasons which made marriage an obligation.[827] Plato remarks that every individual is bound to provide for a continuance of representatives to succeed himself as ministers of the Divinity;[828] and Isaeus says, “All they who think their end approaching, look forward with a prudent care that their houses may not become desolate, but that there may be some person to attend to their funeral rites, and to perform the legal ceremonies at their tombs.”[829]
 
@@ -914,7 +934,8 @@ Again, the Germans, as described by Cæsar, accounted it in the highest degree s
 There are, however, even in savage life, circumstances which compel certain persons to live unmarried for a longer or shorter time. When a wife has to be bought, a man must of course have some fortune before he is able to marry. Thus, as regards the Zulus, Mr. Eyles writes to me that “young men who are without cattle have often to wait many years before getting married.”[840] When Major-General Campbell asked some of the Kandhs why they remained single, they replied that they did so because wives were too expensive.[841] Among the Munda Kols and Hos, in consequence of the high prices of brides, are to be found “what are probably not known to exist in other parts of India, respectable elderly maidens.”[842] In the New Britain Group, too, according to Mr.
 Romilly, the purchase sum is never fixed at too low a price, hence “it constantly happens that the intended husband is middle-aged before he can marry.”[843] Similar statements are made in a good many books of travels.[844]
 
-Polygyny, in connection with slavery and the unequal distribution of property, acts in the same direction. In Makin, one of the Kingsmill Islands, a great number of young men were unmarried owing to the majority of the women being monopolized by the wealthy and powerful.[845] Among the Bakongo, according to Mr. Ingham, as also among the Australians,[846] polygyny causes celibacy among the poorer and younger men; and Dr. Sims says the like of the Bateke, Mr. Cousins of the Kafirs, Mr. Radfield of the inhabitants of Lifu. Among the Kutchin Indians, according to Hardisty, there are but few young men who have wives—unless they can content themselves with some old cast-off widow—on account of all the chiefs, medicine men, and those who possess rank acquired by property having two, three, or more wives.[847] For the same reason many men of the lower classes of the Waganda are obliged to remain single, in spite of the large surplus of women.[848] In Micronesia, also, it is common for the poorer class and the slaves to be doomed to perpetual celibacy.[849] Among the Thlinkets, a slave cannot acquire property, nor marry, except by consent of his master, which is rarely given;[850] and in the Soudan the case seems to be the same.[851]
+Polygyny, in connection with slavery and the unequal distribution of property, acts in the same direction. In Makin, one of the
+Kingsmill Islands, a great number of young men were unmarried owing to the majority of the women being monopolized by the wealthy and powerful.[845] Among the Bakongo, according to Mr. Ingham, as also among the Australians,[846] polygyny causes celibacy among the poorer and younger men; and Dr. Sims says the like of the Bateke, Mr. Cousins of the Kafirs, Mr. Radfield of the inhabitants of Lifu. Among the Kutchin Indians, according to Hardisty, there are but few young men who have wives—unless they can content themselves with some old cast-off widow—on account of all the chiefs, medicine men, and those who possess rank acquired by property having two, three, or more wives.[847] For the same reason many men of the lower classes of the Waganda are obliged to remain single, in spite of the large surplus of women.[848] In Micronesia, also, it is common for the poorer class and the slaves to be doomed to perpetual celibacy.[849] Among the Thlinkets, a slave cannot acquire property, nor marry, except by consent of his master, which is rarely given;[850] and in the Soudan the case seems to be the same.[851]
 
 But we must not exaggerate the importance of these obstacles to marriage. When the man is not able to buy a wife for himself, he may, in many cases, acquire her by working for some time with her parents, or by eloping with her. Moreover, as Sir John Lubbock remarks, the price of a wife is generally regulated by the circumstances of the tribe, so that nearly every industrious young man is enabled to get one.[852] Speaking of the Sumatrans, Marsden observes that the necessity of purchasing does not prove such an obstacle to matrimony as is supposed, for there are few families who are not in possession of some small substance, and the purchase-money of the daughters serves also to provide wives for the sons.[853] Again, polygyny is, as we shall see further on, almost everywhere restricted to a small minority of the people, and is very often connected with the fact that there is a surplus of women. Thus, among the polygynous Waguha, as I am informed by Mr. Swann, unmarried grown-up men do not exist, the women being more numerous than the men. At any rate, we may conclude that at earlier stages of civilization, when polygyny was practised less extensively and women were less precious chattels than they afterwards became, celibacy was a much rarer exception than it is now among many of the lower races.
 
@@ -952,7 +973,8 @@ In what direction is the civilized world tending with regard to these matters? W
 
 Before this chapter is closed, it may be worth while to glance at the curious notion that there is something impure and sinful in marriage, as in sexual relations generally. The missionary Jellinghaus found this idea prevalent among the Munda Kols in Chota Nagpore. Once when he asked them, “May a dog sin?” the answer was, “If the dog did not sin how could he breed?”[877] In Efate, of the New Hebrides, according to Mr. Macdonald, sexual intercourse is regarded as something unclean;[878] and the Tahitians believed that, if a man refrained from all connection with women some months before death, he passed immediately into his eternal mansion without any purification.[879] It is perhaps for a similar reason that the Shawanese have a great respect for certain persons who observe celibacy,[880] and that, among the Californian Karok, a man who touches a woman within three days before going out hunting is believed to miss the quarry.[881] Among several peoples, as the Brazilian aborigines,[882] the Papuans of New Guinea,[883] certain tribes in Australia,[884] the Khyoungtha of the Chittagong Hills,[885] and the Khevsurs of the Caucasus,[886] continence is required from newly married people for some time after marriage. The same is the case with several peoples of Aryan origin; and Dr. v. Schroeder even believes that this custom can be traced back to the primitive times of the Indo-European race.[887] In ancient Mexico, the Mazatek bridegroom kept apart from the bride during the first fifteen days of his wedded life, both spending the time in fasting and penance.[888] In Greenland, according to Egede, if married couples had children before a year was past, or if they had large families, they were blamed, and compared to dogs.[889] In Fiji, husbands and wives do not usually spend the night together, except as it were by stealth; it is quite contrary to Fijian ideas of delicacy that they should sleep under the same roof. Thus a man spends the day with his family, but absents himself on the approach of night.[890] Speaking of certain American Indians, Lafitau remarks, “Ils n’osent aller dans les cabanes particulières où habitent leurs épouses, que durant l’obscurité de la nuit; ... ce seroit une action extraordinaire de s’y présenter de jour.”[891] Moreover, in spite of the great licentiousness of many savage races, a veil of modesty, however transparent, is generally drawn over the relations of the sexes.[892]
 
-The same notion of impurity doubtless explains the fact that certain persons devoted to religion have to live a single life. In the Marquesas Islands, no one could become a priest without having lived chastely for several years previously.[893] In Patagonia, according to Falkner, the male wizards were not allowed to marry,[894] and the same prohibition applied to the priests of the Mosquito Indians and the ancient Mexicans.[895] In Peru, there were virgins dedicated to the Sun, who lived in seclusion to the end of their lives; and besides the virgins who professed perpetual virginity in the monasteries, there were other women, of the blood royal, who led the same life in their own houses, having taken a vow of chastity. “These women,” says Garcilasso de la Vega, “were held in great veneration for their chastity and purity, and, as a mark of worship and respect, they were called ‘Occlo,’ which was a name held sacred in their idolatry.”[896] In Mexico, also, certain religious women were bound to chastity, although their profession was but for one year. Speaking of these nuns, the pious Father Acosta remarks, “The devil hath desired to be served by them that observe Virginitie, not that chastitie is pleasing unto him, for he is an uncleane spirite, but for the desire he hath to take from the great God, as much as in him lieth, this glory to be served with cleanness and integrity.”[897] Justinus tells us of Persian Sun priestesses, who, like the Roman vestals and certain Greek priestesses, were obliged to refrain from intercourse with men;[898] and according to Pomponius Mela, the nine priestesses of the oracle of a Gallic deity in Sena were devoted to perpetual virginity.[899]
+The same notion of impurity doubtless explains the fact that certain persons devoted to religion have to live a single life. In the
+Marquesas Islands, no one could become a priest without having lived chastely for several years previously.[893] In Patagonia, according to Falkner, the male wizards were not allowed to marry,[894] and the same prohibition applied to the priests of the Mosquito Indians and the ancient Mexicans.[895] In Peru, there were virgins dedicated to the Sun, who lived in seclusion to the end of their lives; and besides the virgins who professed perpetual virginity in the monasteries, there were other women, of the blood royal, who led the same life in their own houses, having taken a vow of chastity. “These women,” says Garcilasso de la Vega, “were held in great veneration for their chastity and purity, and, as a mark of worship and respect, they were called ‘Occlo,’ which was a name held sacred in their idolatry.”[896] In Mexico, also, certain religious women were bound to chastity, although their profession was but for one year. Speaking of these nuns, the pious Father Acosta remarks, “The devil hath desired to be served by them that observe Virginitie, not that chastitie is pleasing unto him, for he is an uncleane spirite, but for the desire he hath to take from the great God, as much as in him lieth, this glory to be served with cleanness and integrity.”[897] Justinus tells us of Persian Sun priestesses, who, like the Roman vestals and certain Greek priestesses, were obliged to refrain from intercourse with men;[898] and according to Pomponius Mela, the nine priestesses of the oracle of a Gallic deity in Sena were devoted to perpetual virginity.[899]
 
 The Buddhistic doctrine teaches that lust and ignorance are the two great causes of the misery of life, and that we should therefore suppress lust and remove ignorance. We read in the ‘Dhammika-Sutta’ that “a wise man should avoid married life as if it were a burning pit of live coals.”[900] Sensuality is altogether incompatible with wisdom and holiness. According to the legend, Buddha’s mother, who was the best and purest of the daughters of men, had no other sons, and her conception was due to supernatural causes.[901] And one of the fundamental duties of monastic life, by an infringement of which the guilty person brings about his inevitable expulsion from Buddha’s Order, is, that “an ordained monk may not have sexual intercourse, not even with an animal. The monk who has sexual intercourse is no longer a monk.”[902] Mr. Wilson, indeed, states that, in Tibet, some sects of the Lamas are allowed to marry; but those who do not are considered more holy. And in every sect the nuns must take a vow of absolute continence.[903] Again, the Chinese laws enjoin celibacy upon all priests, Buddhist or Taouist.[904]
 
@@ -1193,9 +1215,11 @@ THE LIBERTY OF CHOICE.
 
 It would be easy to adduce numerous instances of savage and barbarous tribes among whom a girl is far from having the entire disposal of her own hand. Being regarded as an object of property, she is treated accordingly.
 
-Among many peoples the female children are usually “engaged” in their earliest youth. Concerning the Eskimo to the north of Churchill, Franklin states that, “as soon as a girl is born, the young lad who wishes to have her for a wife goes to her father’s tent and proffers himself. If accepted, a promise is given which is considered binding, and the girl is delivered to her betrothed at the proper age.”[1286] Early betrothals are among the established customs of the Chippewyans,[1287] Columbians,[1288] Botocudos,[1289] Patagonians,[1290] and other American peoples.[1291] Among the African Marutse, the children “are often affianced at an early age, and the marriage is consummated as soon as the girl arrives at maturity.”[1292] The Negroes of the Gold Coast, according to Bosman, often arranged for the marriage of infants directly after birth;[1293] whilst, among the Bushmans, Bechuanas, and Ashantees, children are engaged when they are still in the womb, in the event of their proving to be girls.[1294]
+Among many peoples the female children are usually “engaged” in their earliest youth. Concerning the Eskimo to the north of
+Churchill, Franklin states that, “as soon as a girl is born, the young lad who wishes to have her for a wife goes to her father’s tent and proffers himself. If accepted, a promise is given which is considered binding, and the girl is delivered to her betrothed at the proper age.”[1286] Early betrothals are among the established customs of the Chippewyans,[1287] Columbians,[1288] Botocudos,[1289] Patagonians,[1290] and other American peoples.[1291] Among the African Marutse, the children “are often affianced at an early age, and the marriage is consummated as soon as the girl arrives at maturity.”[1292] The Negroes of the Gold Coast, according to Bosman, often arranged for the marriage of infants directly after birth;[1293] whilst, among the Bushmans, Bechuanas, and Ashantees, children are engaged when they are still in the womb, in the event of their proving to be girls.[1294]
 
-In Australia, too, girls are frequently promised in early youth, and sometimes before they are born.[1295] The same is the case in New Guinea,[1296] New Zealand,[1297] Tahiti,[1298] and many other islands of the South Sea, as also among several of the tribes inhabiting the Malay Archipelago.[1299] Mariner supposed that, in Tonga, about one-third of the married women had been thus betrothed.[1300] In British India infant-marriage has hitherto been a common custom; and all peoples of the Turkish stock, according to Professor Vámbéry, are in the habit of betrothing babies.[1301] So also are the Samoyedes[1302] and Tuski;[1303] and among the Jews of Western Russia, parents betroth the children whom they hope to have.[1304]
+In Australia, too, girls are frequently promised in early youth, and sometimes before they are born.[1295] The same is the case in New Guinea,[1296] New Zealand,[1297] Tahiti,[1298] and many other islands of the South Sea, as also among several of the tribes inhabiting the Malay Archipelago.[1299] Mariner supposed that, in Tonga, about one-third of the married women had been thus betrothed.[1300] In British India infant-marriage has hitherto been a common custom; and all peoples of the Turkish stock, according to Professor Vámbéry, are in the habit of betrothing babies.[1301] So also are the
+Samoyedes[1302] and Tuski;[1303] and among the Jews of Western Russia, parents betroth the children whom they hope to have.[1304]
 
 Among some peoples, it is the mother,[1305] brother,[1306] or maternal uncle,[1307] who has the chief power of giving a girl in marriage. In Timor-laut, Mr. Forbes says, “nothing can be done of such import as the disposal of a daughter without the advice, assistance, and witness of all the villagers, women and youths being admitted as freely to speak as the elder males;”[1308] and in West Australia, according to Mr. Oldfield, the consent of the whole tribe is necessary for a girl’s marriage.[1309] Yet such cases are no doubt rare exceptions, and give us no right to conclude that there ever was a time when children were generally considered the property of the tribe, or of their maternal kinsfolk.
 
@@ -1408,7 +1432,8 @@ Another peculiarity which characterizes the lower races of men is the lateral ju
 
 Professor Schaaffhausen has noticed that many peculiarities of the skull are coincident with arrested cerebral development and correlated to each other:—“The characters observed in the skulls of the lower races, namely, a narrow and low frontal bone, a short sagittal suture, a low temporal squama, a short occipital squama, the upper margin of which forms a flat arch, are therefore to be considered as approximations to the animal form, and they stand to each other in organic connection.”[1588] It seems as if stature and muscular force were in some way connected with the dolichocephalic and the brachycephalic forms of the skull, for Welcker found that short men and short races incline more to the latter, tall men and tall races to the former. Again, according to Fick, the muscles exercise a remarkable influence on the form of the bones in general, and particularly upon some cranial bones.[1589]
 
-The process of acclimatization affords opportunities for the study of the connection between organic structures and functions on the one hand, and surrounding nature on the other. At present, however, our knowledge of the subject is exceedingly scanty. It has been asserted that the curly hair of the European becomes straight in America,—like the hair of an Indian; that in North America, as in New South Wales, children of European parents are apt to become tall and lean, whilst there is a tendency among European colonists at the Cape to grow fat,—which reminds us of the steatopygy of the native women.[1590] Almost all that we know with certainty is that, in the process of acclimatization, man has to undergo a change, and that this change is often too great to be endurable. As Dr. Felkin observes, Europeans are almost incapable of forming colonies in the tropics;[1591] and, with few exceptions, they have been unable to rear a sound progeny there in marriage with white women.[1592] Colonel Hadden, who has spent sixteen years in India, informs me that it is a prevalent opinion among British officers in that country that an English regiment of a thousand men would, within thirteen years, from climate, disease, or other casualties, almost wholly die out. This statement well agrees with Professor Sprenger’s, that a regiment consisting of eight hundred men loses within ten years more than seven hundred.[1593] It is also, according to Colonel Hadden, a common report that, of a third generation of pure Europeans in India, children only are, occasionally, met with, and that they never reach the age of puberty.[1594] English parents, as a rule, send their children to Europe when five or six years old, as otherwise they would succumb.[1595] According to Mr. Squier, it is the concurrent testimony of all intelligent and observing men in Central America that the pure whites are there not only relatively but absolutely decreasing in numbers, whilst the pure Indians are rapidly increasing, and the Ladinos more and more approximating to the aboriginal type.[1596]
+The process of acclimatization affords opportunities for the study of the connection between organic structures and functions on the one hand, and surrounding nature on the other. At present, however, our knowledge of the subject is exceedingly scanty. It has been asserted that the curly hair of the European becomes straight in America,—like the hair of an Indian; that in North America, as in New South Wales, children of European parents are apt to become tall and lean, whilst there is a tendency among European colonists at the Cape to grow fat,—which reminds us of the steatopygy of the native women.[1590] Almost all that we know with certainty is that, in the process of acclimatization, man has to undergo a change, and that this change is often too great to be endurable. As Dr. Felkin observes, Europeans are almost incapable of forming colonies in the tropics;[1591] and, with few exceptions, they have been unable to rear a sound progeny there in marriage with white women.[1592] Colonel Hadden, who has spent sixteen years in India, informs me that it is a prevalent opinion among British officers in that country that an English regiment of a thousand men would, within thirteen years, from climate, disease, or other casualties, almost wholly die out. This statement well agrees with Professor Sprenger’s, that a regiment consisting of eight hundred men loses within ten years more than seven hundred.[1593] It is also, according to Colonel Hadden, a common report that, of a third generation of pure Europeans in India, children only are, occasionally, met with, and that they never reach the age of puberty.[1594] English parents, as a rule, send their children to Europe when five or six years old, as otherwise they would succumb.[1595] According to
+Mr. Squier, it is the concurrent testimony of all intelligent and observing men in Central America that the pure whites are there not only relatively but absolutely decreasing in numbers, whilst the pure Indians are rapidly increasing, and the Ladinos more and more approximating to the aboriginal type.[1596]
 
 The colour of the skin is justly considered one of the chief characteristics of race. Now it is quite impossible to assign any definite reason why one race is white, another black, brown, or yellow. Nobody has yet been able to prove that the colour of the skin is of any direct use to man, and it certainly is not the immediate result of long exposure to a certain climate. But we know that there exists an intimate connection between the colour of the skin and bodily constitution. “Les colorations diverses,” says M. Godron, “qui distinguent les différentes variétés de l’espèce humaine, tiennent beaucoup moins aux agents physiques, qu’aux phénomènes les plus intimes de l’organisation qui dans l’état actuel de la science, nous échappent et resteront peut-être toujours couverts d’un voile impénétrable.”[1597] Thus the alteration in the customary physiological functions called acclimatization, seems often to be connected with some change of colour not directly depending upon the influence of the sun. Dr. Mayer observed that a European at the tropics loses his rosy complexion, the difference in colour between arterial and venous blood being strikingly diminished on account of the smaller absorption of oxygen, which results from the feebler process of combustion.[1598] According to Dr. Tylor, it is asserted that the pure negro in the United States has undergone a change which has left him a shade lighter in complexion;[1599] whilst a long medical experience at New Orleans showed Dr. Visinié that the blood of the American negro has lost the excess of plasticity which it possessed in Africa.[1600] A negro boy brought to Germany by Gerhard Rohlfs, changed his colour after a residence of two years, from deep black to light brown.[1601] Klinkosch mentions the case of a negro who lost his blackness and became yellow; and Caldani declares that a negro, who was a shoemaker at Venice, was black when brought, during infancy, to that city, but became gradually lighter, and had the hue of a person suffering from a slight jaundice.[1602] In the ‘Philosophical Transactions,’ there is even a record of a negro who became as white as a European.[1603] On the other hand, we are told of an English gentleman Macnaughten by name, who long lived the life of a native in the jungle of Southern India, and acquired, even on the clothed portions of his body, a skin as brown as that of a Brahman.[1604] These statements, if true, certainly refer to exceedingly exceptional cases, but their accuracy cannot be _à priori_ denied. We know that certain organisms are much better able than others to undergo the change which constitutes acclimatization, and we have no positive reason to doubt that this power may, in abnormal cases, be extraordinarily great. At any rate, it is beyond doubt that a close connection exists between the colour of the skin and the physiological functions of the body, on the one hand, and between these and the conditions of life on the other. Disease is commonly accompanied by a change of colour. Mr. Wallace observes that, in many islands of the Malay Archipelago, species of widely different genera of butterflies differ in precisely the same way as to colour or form from allied species in other islands.[1605] The same thing occurs to a less degree in other parts of the world also. And Agassiz has pointed out that, in Asia and Africa, the large apes and the human races have the same colour of the skin.[1606]
 
@@ -1442,7 +1467,8 @@ CHAPTER XIII
 
 THE LAW OF SIMILARITY
 
-A powerful instinct keeps animals from pairing with individuals belonging to another species than their own. “L’animal,” says M. Duvernoy, “a l’instinct de se rapprocher de son espèce et de s’éloigner des autres, comme il a celui de choisir ses aliments et d’éviter les poisons.”[1629] Among Birds, there are found a small number of wild hybrids, nearly all of which are in the order of Gallinae, and most of which belong to the genus Tetrao.[1630] But among Insects, Fishes, and Mammals, living in a state of nature, hybridism is unknown or almost so.[1631] And, even among domesticated mammals, some tricks are often required to deceive the male, and so to conquer its aversion to a female of a different species. The stallion, for instance, who is to cover a she-ass, is frequently first excited by the presence of a mare, for which, at the proper moment, the she-ass is substituted.[1632]
+A powerful instinct keeps animals from pairing with individuals belonging to another species than their own. “L’animal,” says
+M. Duvernoy, “a l’instinct de se rapprocher de son espèce et de s’éloigner des autres, comme il a celui de choisir ses aliments et d’éviter les poisons.”[1629] Among Birds, there are found a small number of wild hybrids, nearly all of which are in the order of Gallinae, and most of which belong to the genus Tetrao.[1630] But among Insects, Fishes, and Mammals, living in a state of nature, hybridism is unknown or almost so.[1631] And, even among domesticated mammals, some tricks are often required to deceive the male, and so to conquer its aversion to a female of a different species. The stallion, for instance, who is to cover a she-ass, is frequently first excited by the presence of a mare, for which, at the proper moment, the she-ass is substituted.[1632]
 
 We may be sure that, were it not for this instinctive feeling, many more animal hybrids would be naturally produced than is the case. In the vegetable kingdom, where the play of instincts is altogether out of the question, bastards occur much more frequently;[1633] and in captivity a considerable number of animal hybrid forms are produced that are never met with in a state of nature.[1634] Yet, according to Mr. Darwin, there are good grounds for the doctrine of Pallas, that the conditions to which domesticated animals and cultivated plants have been subjected, generally eliminate the tendency towards mutual sterility, so that the domesticated descendants of species which in their natural state would have been in some degree sterile when crossed, become perfectly fertile.[1635]
 
@@ -1450,7 +1476,8 @@ The origin of this instinct, which helps to keep even closely allied species in 
 The number of species which have proved fertile together are very limited, and the fertility of the hybrid offspring is almost constantly diminished, often even to a very great extent. Of course, no one now talks of the sterility of hybrids as a moral necessity—hybrids being _animalia adulterina_,—or as the result of a special divine decree, that new species should not be multiplied indefinitely.[1636] M. Isidore Geoffroy has shown not only that hybrids may be fertile, but that “infertile” hybrids are, properly speaking, merely the hybrids which are most rarely fertile, their sterility never being absolute.[1637] Moreover, as has been pointed out by Mr. Wallace, in almost all the experiments that have hitherto been made in crossing distinct species, no care has been taken to avoid close interbreeding; hence these experiments cannot be held to prove that hybrids are in all cases infertile _inter se_.[1638] But looking to all the ascertained facts on the intercrossing of plants and animals, we may with Mr. Darwin conclude that some degree of sterility in hybrids is an extremely general result.[1639] This being the case with the hybrids of our domesticated animals, it must be so all the more with animals in a state of nature, which generally live under conditions less favourable to mutual fertility. It is easy to understand, then, that instincts leading to intercrossing of different species, even if appearing occasionally, never could be long-lived, as only those animals which preferred pairing with individuals of their own species, gave birth to an offspring endowed with a normal power of reproduction, and thus became the founders of numerous generations that inherited their instincts.
 
 The relative or absolute sterility characterizing first crosses and hybrids depends upon a biological law which might be called the “Law of Similarity.” The degree of sterility, in either case,[1640] runs, at least to a certain extent, parallel with the general affinity of the forms that are united. Thus, most animal hybrids are produced by individuals belonging to the same genus, whilst species belonging to distinct genera can rarely, and those belonging to distinct families perhaps never, be crossed.[1641] The parallelism, however, is not complete, for a multitude of closely allied species will not unite, or unite only with great difficulty, though other species, widely different from each other, can be crossed with facility. Hence Mr.
-Darwin infers that the difficulty or facility in crossing “apparently depends exclusively on the sexual constitution of the species which are crossed, or on their sexual elective affinity, _i.e._, the ‘Wahlverwandtschaft’ of Gärtner.” But as species rarely, or never, become modified in one character, without being at the same time modified in many, and as systematic affinity includes all visible resemblances and dissimilarities, any difference in sexual constitution between two species would naturally stand in more or less close relation with their systematic position.[1642]
+Darwin infers that the difficulty or facility in crossing “apparently depends exclusively on the sexual constitution of the species which are crossed, or on their sexual elective affinity, _i.e._, the
+‘Wahlverwandtschaft’ of Gärtner.” But as species rarely, or never, become modified in one character, without being at the same time modified in many, and as systematic affinity includes all visible resemblances and dissimilarities, any difference in sexual constitution between two species would naturally stand in more or less close relation with their systematic position.[1642]
 
 With regard to the instinct in question, man follows the general rule in the animal kingdom. Our notions of morality are closely connected with the instinctive feelings engraved in our nature; and bestiality is commonly looked upon as one of the most heinous crimes of which man can make himself guilty. Several passages both in ancient[1643] and modern writers[1644] prove the occasional occurrence of this crime, but always under circumstances analogous to those under which single birds sometimes form connections against nature,[1645] _i.e._, either because of isolation, or on account of vitiated instincts.[1646]
 
@@ -1537,7 +1564,8 @@ Speaking of the aborigines of the Melanesian islands, Dr. Codrington observes, �
 
 Among the Sea Dyaks, it is contrary to custom for a man to wed a first cousin, who is looked upon as a sister, and no marriage is allowed with aunt or niece. The Land Dyaks permit marriage between second cousins only after the payment of a fine of two jars, one being given by the woman to the relations of her lover, the other by the lover to her relation.[1784] In other tribes of the Malay Archipelago, according to Mr. Crawfurd, the union of near relatives is prohibited by the native laws, and, when such a marriage does take place, the parties are fined if within the third degree of consanguinity collaterally. In the ascending and descending line marriage is strictly forbidden.[1785] Among the Minahassers of Celebes, marriage was not permitted between ascendants and descendants, brothers and sisters, uncles and nieces, aunts and nephews, and cousins, or between kinsfolk connected by combinations of these relationships.[1786] The Malays of the uplands of Padang are forbidden to marry within the mother’s tribe; the Bataks of Sumatra, Alfura of Ceram and Buru, Niasians, and Timorese, within the father’s.[1787] Among the Italones of the Philippines, marriage between blood-relations is not allowed.[1788] The Bugis[1789] and Watubela Islanders[1790] prohibit the intermarriage of cousins, paternal and maternal; whilst, among the Orang-Banûwa of Malacca,[1791] the Macassars,[1792] and the natives of Aru, near New Guinea,[1793] children of brothers cannot intermarry, though children of sisters, or of brothers and sisters, can. Again, among the Lettis of the Serwatty Islands, marriage may take place between brothers’ children, and between brothers’ and sisters’ children, but not between children of two sisters;[1794] and, among the Bataks, Rejangs, and natives of Amboina, a sister’s son is allowed to marry a brother’s daughter, whereas a brother’s son must not marry a sister’s daughter.[1795] The penalty inflicted on incest is generally very severe in the Archipelago. Submersion is a common punishment;[1796] and, among the Bataka, the parties were killed and eaten.[1797]
 
-With reference to the Karens of Burma, Dr. Bunker informs me that, though they never marry outside their own tribe, they avoid marrying with near relations, their prohibited degrees being nearly the same as those of the ancient Hebrews. Among the Kukis, according to Lieutenant Stewart, “the most strict rules exist forbidding too close intermarriage in families; cousins cannot be so allied.”[1798] The Nagas never permit marriage within the same family;[1799] and, among the Chukmas, if near relatives, within certain prohibited degrees, fall in love with each other, it is usual for both of them to pay a fine of fifty rupees, corporal punishment being also administered.[1800] Among the Kandhs, “intermarriage between persons of the same tribe, however large or scattered, is considered incestuous and punishable with death.”[1801] The Santals make it a rule not to intermarry into the same tribe;[1802] and, among the Sakais, a man goes to a considerable distance for a wife, generally to a tribe speaking quite a different dialect.[1803] The Juángs, Hos, Mundas, and other peoples in India are divided into clans, and a man is not allowed to marry a girl of his own clan.[1804] Among the Garos, no one may take to wife a woman of the same “mahári,” or motherhood.[1805]
+With reference to the Karens of Burma, Dr. Bunker informs me that, though they never marry outside their own tribe, they avoid marrying with near relations, their prohibited degrees being nearly the same as those of the ancient Hebrews. Among the Kukis, according to
+Lieutenant Stewart, “the most strict rules exist forbidding too close intermarriage in families; cousins cannot be so allied.”[1798] The Nagas never permit marriage within the same family;[1799] and, among the Chukmas, if near relatives, within certain prohibited degrees, fall in love with each other, it is usual for both of them to pay a fine of fifty rupees, corporal punishment being also administered.[1800] Among the Kandhs, “intermarriage between persons of the same tribe, however large or scattered, is considered incestuous and punishable with death.”[1801] The Santals make it a rule not to intermarry into the same tribe;[1802] and, among the Sakais, a man goes to a considerable distance for a wife, generally to a tribe speaking quite a different dialect.[1803] The Juángs, Hos, Mundas, and other peoples in India are divided into clans, and a man is not allowed to marry a girl of his own clan.[1804] Among the Garos, no one may take to wife a woman of the same “mahári,” or motherhood.[1805]
 
 According to Lieutenant-Colonel Tod, no Rajput can marry in his own clan.[1806] “In all pure Hindu society,” Sir Alfred Lyall states, “the law which regulates the degrees within which marriage is interdicted, proceeds upon the theory that between agnatic relatives _connubium_ is impossible.”[1807] Hence it is unlawful for a Brahman to wed a woman whose clan-name is the same as his own, a prohibition which bars marriage among relatives in the male line indefinitely.
 But besides this, connections on the female side are also forbidden to take place within certain wide limits.[1808] In the ‘Laws of Manu’ we read that a damsel “who is neither a Sapindâ[1809] on the mother’s side, nor belongs to the same family on the father’s side, is recommended to twice-born men for wedlock and conjugal union.”[1810] Yet in the older literature marriage with the daughters of the mother’s brother, and sons of the father’s sister, is permitted.[1811] This still holds good among the Reddies of Southern India, and, as it seems, among other tribes belonging to the Hindu stock; whereas children of fathers’ brothers and mothers’ sisters are considered equal to brothers and sisters, and marriage with them is looked upon as highly incestuous.[1812]
@@ -1551,7 +1579,8 @@ Among the Kalmucks, no man can marry a relation on the father’s side; and so d
 Among the Bogos of Eastern Africa, persons related within the seventh degree may not intermarry, whether the relationship be on the paternal or maternal side.[1828] Some of the clans of the Somals, as we are informed by Sir R. F. Burton, refuse maidens of the same or even a consanguineous family.[1829] In Western Equatorial Africa and Uganda, marriages cannot take place within the clans, however remote the relationship may be.[1830] Among the Mpongwé, “every care is taken to avoid marriages of consanguinity.”[1831] With the Bateke, as Dr. Sims writes from Stanley Pool, marriages are prohibited between brothers and sisters of the same mother or father; between first cousins; between uncle and niece, or aunt and nephew. The Bakongo also, according to Mr.
 Ingham, hold all unions between near relatives, either on the father’s or mother’s side, in utter abomination.
 
-Mr. Cousins, to whom I am indebted for a valuable paper on the Cis-Natalian Kafirs, writes that, among them, marriages often take place within the tribe and village. But this is avoided, if possible; like their chiefs they generally endeavour to marry out of their own tribe. Among this people, however, there is some kind of class (clan?) division, which Mr. Cousins is not fully acquainted with, and members of the same class (clan?) do not seem to intermarry. At any rate, near relations, paternal and maternal, avoid marriage with each other. No penalty is attached to such a marriage, but custom is so strong on the point that the general rule is seldom broken.[1832] According to Mr. Shooter[1833] and Mr. Dugmore,[1834] a marriage is considered incestuous if the man and woman are of any known or remembered degree of relationship by common descent; and, if a man were to take a wife within the degrees prohibited by custom, he would be denounced as an “evildoer.”[1835] According to Mr. Brownlee, intercourse in such cases is punished, whether it be by marriage or without marriage.[1836] Again, with regard to the Zulus, Mr. Eyles states that there is no intermarriage between the inhabitants of the village, the members of which are, as a rule, related. All intermarrying with relations is prohibited by custom, and such a thing is neither heard of nor thought of. Even if the relationship is only traditional, the custom holds good.
+Mr. Cousins, to whom I am indebted for a valuable paper on the
+Cis-Natalian Kafirs, writes that, among them, marriages often take place within the tribe and village. But this is avoided, if possible; like their chiefs they generally endeavour to marry out of their own tribe. Among this people, however, there is some kind of class (clan?) division, which Mr. Cousins is not fully acquainted with, and members of the same class (clan?) do not seem to intermarry. At any rate, near relations, paternal and maternal, avoid marriage with each other. No penalty is attached to such a marriage, but custom is so strong on the point that the general rule is seldom broken.[1832] According to Mr. Shooter[1833] and Mr. Dugmore,[1834] a marriage is considered incestuous if the man and woman are of any known or remembered degree of relationship by common descent; and, if a man were to take a wife within the degrees prohibited by custom, he would be denounced as an “evildoer.”[1835] According to Mr. Brownlee, intercourse in such cases is punished, whether it be by marriage or without marriage.[1836] Again, with regard to the Zulus, Mr. Eyles states that there is no intermarriage between the inhabitants of the village, the members of which are, as a rule, related. All intermarrying with relations is prohibited by custom, and such a thing is neither heard of nor thought of. Even if the relationship is only traditional, the custom holds good.
 
 A somewhat different account of the Bantu race is given by Mr.
 McCall Theal. “A native of the coast region,” he says, “will not marry a girl whose relationship by blood to himself can be traced, no matter how distantly connected they may be. So scrupulous is he in this respect that he will not marry even a girl who belongs to another tribe, if she has the same family name as himself, though the relationship cannot be traced. He regards himself as the protector of those females whom he would term his cousins and second cousins, but for whom he has only the same name as for the daughters of his own parents, the endearing name of sister. In his opinion, union with one of them would be incestuous, something horrible, something unutterably disgraceful. The native of the mountains, almost as a rule, marries the daughter of his father’s brother.”[1837]
@@ -1620,7 +1649,8 @@ Of course I agree with Mr. Huth in thinking that there is no innate aversion to 
 
 The existence of an innate aversion of this kind has been taken by various writers as a psychological fact proved by common experience;[1904] and it seems impossible otherwise to explain the feeling which makes the relationships between parents and children, and brothers and sisters, so free from all sexual excitement. But the chief evidence is afforded by an abundance of ethnographical facts which prove that it is not, in the first place, by the degrees of consanguinity, but by the close living together that prohibitory laws against intermarriage are determined.
 
-Egede asserts that, among the Greenlanders, it would be reckoned uncouth and blamable, if a lad and a girl who had served and been educated in one family, desired to be married to one another;[1905] and, according to Dr. Nansen, it is preferred that the contracting parties should belong to different settlements.[1906] Colonel Macpherson states that, among the Kandhs, marriage cannot take place even with strangers who have been long adopted into, or domesticated with, a tribe.[1907] And Mr. Cousins writes to me that the Cis-Natalian Kafirs dislike marriage between persons who live very closely together, whether related or not. In the Northern New Hebrides, a girl betrothed in childhood is sometimes taken to her future father-in-law’s house and brought up there. Dr. Codrington says that “the boy often thinks she is his sister, and is much ashamed when he comes to know the relation in which he stands.”[1908]
+Egede asserts that, among the Greenlanders, it would be reckoned uncouth and blamable, if a lad and a girl who had served and been educated in one family, desired to be married to one another;[1905] and, according to Dr. Nansen, it is preferred that the contracting parties should belong to different settlements.[1906] Colonel
+Macpherson states that, among the Kandhs, marriage cannot take place even with strangers who have been long adopted into, or domesticated with, a tribe.[1907] And Mr. Cousins writes to me that the Cis-Natalian Kafirs dislike marriage between persons who live very closely together, whether related or not. In the Northern New Hebrides, a girl betrothed in childhood is sometimes taken to her future father-in-law’s house and brought up there. Dr. Codrington says that “the boy often thinks she is his sister, and is much ashamed when he comes to know the relation in which he stands.”[1908]
 
 Many peoples have a rule of exogamy that does not depend on kinship at all. Piedrahita relates of the Panches of Bogota that the men and women of one town did not intermarry, as they held themselves to be brothers and sisters, and the impediment of kinship was sacred to them; but such was their ignorance that, if a sister were born in a different town from her brother, he was not prevented from marrying her.[1909] The Yaméos, on the river Amazons, will not suffer an intermarriage between members of the same community, “as being friends in blood, though no real affinity between them can be proved.”[1910] The Uaupés, according to Mr. Wallace, “do not often marry with relations, or even neighbours, preferring those from a distance, or even from other tribes.”[1911] The Australian tribe, as Mr. Howitt points out, is organized in two ways. On the one hand, it is divided socially into phratries and clans; and, on the other hand, it is divided geographically into hordes. The two organizations are co-existent, but the divisions of the one do not correspond with those of the other.
 For while all the people who belong to any given local group are found in one locality alone, those who belong to any given social group are to be found distributed among many, if not among all, of the local groups. Now, in many tribes, local proximity by birth is quite an insuperable obstacle to marriage, a man being absolutely forbidden to marry, or have sexual intercourse with, a woman of the same horde or sub-horde. “However eligible she may be in other respects,” says Mr.
@@ -1785,7 +1815,8 @@ The objection will perhaps be made that the aversion to sexual intercourse betwe
 
        *       *       *       *       *
 
-Besides the horror of incest, there is another feeling to which reference may here be made. “L’amour,” says Bernardin de Saint-Pierre, “ ... ne résulte que des contrastes; et plus ils sont grands, plus il a d’énergie. C’est ce que je pourrois prouver par mille traits d’histoire.... L’influence des contrastes en amour est si certaine, qu’en voyant l’amant on peut faire le portrait de l’objet aimé sans l’avoir vu, pourvu qu’on sache seulement qu’il est affecté d’une forte passion.”[2055] Schopenhauer likewise observes that every person requires from the individual of the opposite sex a one-sidedness which is the opposite of his or her own. The most manly man will seek the most womanly woman, and _vice versa_. Weak or little men have a decided inclination for strong or big women, and strong or big women for weak or little men. Blondes prefer dark persons, or brunettes; snub-nosed persons, hook-nosed; persons with excessively slim, long bodies and limbs, those who are stumpy and short; and so on.[2056] A similar view is held by M. Prosper Lucas, Mr. Alexander Walker, Professor Mantegazza, Mr. Grant Allen, and other writers.[2057] “In the love of the sexes,” says Professor Bain, “the charm of disparity goes beyond the standing differences of sex; as in contrasts of complexion, and of stature.”[2058]
+Besides the horror of incest, there is another feeling to which reference may here be made. “L’amour,” says Bernardin de
+Saint-Pierre, “ ... ne résulte que des contrastes; et plus ils sont grands, plus il a d’énergie. C’est ce que je pourrois prouver par mille traits d’histoire.... L’influence des contrastes en amour est si certaine, qu’en voyant l’amant on peut faire le portrait de l’objet aimé sans l’avoir vu, pourvu qu’on sache seulement qu’il est affecté d’une forte passion.”[2055] Schopenhauer likewise observes that every person requires from the individual of the opposite sex a one-sidedness which is the opposite of his or her own. The most manly man will seek the most womanly woman, and _vice versa_. Weak or little men have a decided inclination for strong or big women, and strong or big women for weak or little men. Blondes prefer dark persons, or brunettes; snub-nosed persons, hook-nosed; persons with excessively slim, long bodies and limbs, those who are stumpy and short; and so on.[2056] A similar view is held by M. Prosper Lucas, Mr. Alexander Walker, Professor Mantegazza, Mr. Grant Allen, and other writers.[2057] “In the love of the sexes,” says Professor Bain, “the charm of disparity goes beyond the standing differences of sex; as in contrasts of complexion, and of stature.”[2058]
 
 Some writers have suggested that love thus excited by differences is favourable to fecundity, those marriages in which it exists being more prolific than others.[2059] Thus Mr. Andrew Knight, a most experienced breeder, remarks, “I am disposed to think that the most powerful human minds will be found offspring of parents of different hereditary constitutions. I prefer a male of a different colour from the breed of the female, where that can be obtained, and I think that I have seen fine children produced in more than one instance, where one family has been dark and the other fair. I am sure that I have witnessed the bad effects of marriages between two individuals very similar to each other in character and colour, and springing from ancestry of similar character. Such have appeared to me to be like marriages between brothers and sisters.”[2060]
 
@@ -1811,7 +1842,8 @@ The Hos are good husbands and wives, and although they have no terms in their ow
 Fawcett among the Savaras, Sir Spenser St. John among the Sea Dyaks, Mr. Man among the Andamanese.[2082] In New Caledonia, says M. Moncelon, “l’amour existe, et j’ai vu des suicides par amour.”[2083] In Samoa, stories of affectionate love between husband and wife are preserved in song.[2084] In Tonga, according to Mariner, most of the women were much attached to their husbands;[2085] and in Fiji, says Dr.
 Seemann, “even widowers, in the depth of their grief, have frequently terminated their existence, when deprived of a dearly beloved wife.”[2086] In several of the Australian tribes, married people are often much attached to each other, and continue to be so even when they grow old.[2087] Concerning the aborigines of Victoria, Daniel Bunce says it is an error to suppose that there exists no settled love or lasting affection between the sexes; among the Narrinyeri, Mr. Taplin has known as well-matched and loving couples as he has among Europeans; and, according to Mr. Bonney, husband and wife among the natives of the River Darling, rarely quarrel, and “they show much affection for each other in their own way.”[2088]
 
-Among the Eskimo of the north-east coast of North America, visited by Lyon, “young couples are frequently seen rubbing noses, their favourite mark of affection, with an air of tenderness.”[2089] The Tacullies, as Harman informs us, are remarkably fond of their wives.[2090] And Mr. Catlin goes even so far as to deny that the North American Indians are “in the least behind us in conjugal, in filial, and in paternal affection,”[2091]—a statement with which Mr.
+Among the Eskimo of the north-east coast of North America, visited by Lyon, “young couples are frequently seen rubbing noses, their favourite mark of affection, with an air of tenderness.”[2089]
+The Tacullies, as Harman informs us, are remarkably fond of their wives.[2090] And Mr. Catlin goes even so far as to deny that the North American Indians are “in the least behind us in conjugal, in filial, and in paternal affection,”[2091]—a statement with which Mr.
 Morgan does not agree. Mr. Brett asserts that, among the natives of Guiana, instances of conjugal attachment are very frequent.[2092] Azara and Mantegazza found tokens of it among some other South American tribes;[2093] and the rude Fuegians are said to “show a good deal of affection for their wives.”[2094]
 
 It is, indeed, impossible to believe that there ever was a time when conjugal affection was entirely wanting in the human race. Though originally of far less intensity than parental love, especially on the mother’s side, as being of less importance for the existence of the species, yet it seems, in its most primitive form, to have been as old as marriage itself. It must be a certain degree of affection that induces the male to defend the female during her period of pregnancy; but often it is the joint care of the offspring, more than anything else, that makes the married couple attached to each other. With reference to the Dacotahs, Mr. Prescott remarks that “as children increase, the parents appear to be more affectionate.”[2095]
@@ -1849,10 +1881,12 @@ Valentinian inflicted the penalty of death for such unions.[2130] Tacitus was of
 
 Among several peoples marriage very seldom, or never, takes place even outside the territory of the tribe or community. This is the case with many tribes of Guatemala,[2133] the Ahts,[2134] Navajos,[2135] and Pueblos.[2136] In the village of Schawill, in Southern Mexico, according to Mr. Stephens, “every member must marry within the rancho, and no such thing as a marriage out of it had ever occurred. They said it was impossible, it could not happen.... This was a thing so little apprehended that the punishment for it was not defined in their penal code; but being questioned, after some consultations, they said that the offender, whether man or woman, would be expelled.”[2137] Speaking of the Chaymas in New Andalusia, among whom marriages are contracted between the inhabitants of the same hamlet only,[2138] v. Humboldt says, “Savage nations are subdivided into an infinity of tribes, which, bearing a cruel hatred toward each other, form no intermarriages, even when their languages spring from the same root, and when only a small arm of a river, or a group of hills, separates their habitations.”[2139] This holds good especially for several of the Brazilian tribes.[2140] In ancient Peru it was not lawful for the natives of one province or village to marry those of another.[2141]
 
-In Equatorial Africa, according to Mr. Du Chaillu, the non-cannibal tribes do not intermarry with their cannibal neighbours, whose peculiar practices are held in abhorrence.[2142] Barrow states that the Hottentots always marry within their own kraal;[2143] and a Bushman woman would regard intercourse with any one out of the tribe, no matter how superior, as a degradation.[2144] Among the Hovas, the different tribes, clans, and even families as a rule do not intermarry, as Mr.
+In Equatorial Africa, according to Mr. Du Chaillu, the non-cannibal tribes do not intermarry with their cannibal neighbours, whose peculiar practices are held in abhorrence.[2142] Barrow states that the
+Hottentots always marry within their own kraal;[2143] and a Bushman woman would regard intercourse with any one out of the tribe, no matter how superior, as a degradation.[2144] Among the Hovas, the different tribes, clans, and even families as a rule do not intermarry, as Mr.
 Sibree says, “in order to keep landed property together, as well as from a strong clannish feeling.”[2145] Mr. Swann informs me that, among the Waguha, of West Tanganyika, marriages out of the tribe are avoided, though not prohibited; and Archdeacon Hodgson writes that this is very often the case in Eastern Central Africa.
 
-In India there are several instances of tribe-or clan-endogamy.[2146] The Tipperahs and Abors, for example, view with abhorrence the idea of their girls marrying out of their own clan,[2147] and Colonel Dalton was gravely assured that, “when one of the daughters of Pádam so demeans herself, the sun and the moon refuse to shine, and there is such a strife in the elements that all labour is necessarily suspended, till by sacrifice and oblation the stain is washed away.”[2148] The Ainos not only despise the Japanese as much as the Japanese despise them, but are not very sociable even among themselves: one village does not like to marry into another.[2149] The same may be said of the Sermatta Islanders;[2150] whilst the Minahassers,[2151] the Dyaks,[2152] and the natives of New Guinea[2153] and New Britain,[2154] as a general rule, marry within their own tribe. Among the New Zealanders, according to Mr. Yate, “great opposition is made to any one taking, except for some political purpose, a wife from another tribe,” and marriage generally takes place between relatives.[2155] In Australia there are groups of tribes, so-called associated tribes, generally speaking the same dialect, who are in the habit of uniting for common defence and other purposes. Marriage between the members of associated tribes is the rule,[2156] but many tribes are mostly endogamous.[2157]
+In India there are several instances of tribe-or clan-endogamy.[2146] The Tipperahs and Abors, for example, view with abhorrence the idea of their girls marrying out of their own clan,[2147] and Colonel Dalton was gravely assured that, “when one of the daughters of Pádam so demeans herself, the sun and the moon refuse to shine, and there is such a strife in the elements that all labour is necessarily suspended, till by sacrifice and oblation the stain is washed away.”[2148] The Ainos not only despise the Japanese as much as the Japanese despise them, but are not very sociable even among themselves: one village does not like to marry into another.[2149] The same may be said of the Sermatta Islanders;[2150] whilst the Minahassers,[2151] the Dyaks,[2152] and the natives of New Guinea[2153] and New Britain,[2154] as a general rule, marry within their own tribe. Among the New
+Zealanders, according to Mr. Yate, “great opposition is made to any one taking, except for some political purpose, a wife from another tribe,” and marriage generally takes place between relatives.[2155] In Australia there are groups of tribes, so-called associated tribes, generally speaking the same dialect, who are in the habit of uniting for common defence and other purposes. Marriage between the members of associated tribes is the rule,[2156] but many tribes are mostly endogamous.[2157]
 
 In ancient Wales, according to Mr. Lewis, marriage was to be within the clan.[2158] At Athens, at least in its later history, if an alien lived as a husband with an Athenian woman, he was liable to be sold as a slave, and to have his property confiscated; and, if an Athenian lived with a foreign woman, she was liable to like consequences, and he to a penalty of a thousand drachmæ.[2159] Marriage with foreign women was unlawful for all Spartans, and was made unlawful for the Heraclidæ by a separate rhetra.[2160] At Rome, any marriage of a citizen with a woman who was not herself a Roman citizen, or did not belong to a community possessing the privilege of _connubium_ with Rome—which was always expressly conferred—was invalid; no legitimate children could be born of such a marriage.[2161] In early times it was even customary for a father to seek, for his daughter, a husband from his own _gens_, marriage out of it being mentioned as an extraordinary thing.[2162]
 
@@ -1880,7 +1914,8 @@ It is mainly religion that has kept the Jews a relatively pure race.
 
 St. Paul indicates that a Christian was not allowed to marry a heathen,[2208] and Tertullian calls such an alliance fornication.[2209] In early times, the Church often encouraged marriages of this sort as a means of propagating Christianity, and it was only when its success was beyond doubt that it actually prohibited them.[2210] The Council of Elvira expressly forbade Christian parents to give their daughters in marriage to heathens, ordering that those who did so should be excommunicated.[2211]
 
-Even the adherents of different Christian confessions have been prohibited from intermarrying. In the Roman Church the prohibition of marriage with heathens and Jews (_impedimentum cultus disparitatis_) was soon followed by the prohibition of “mixed marriages” (_impedimentum mixtae religionis_); and the Protestants also originally forbade such unions. The Greek Church, on the other hand, made in this respect a distinction between _schismatici_, or those who dissent from the Church in non-essential points only, and _haeretici_, or those who dissent from its fundamental doctrines.[2212] Mixed marriages are not now contrary to the civil law either in Roman Catholic or in Protestant countries; but in countries belonging to the Orthodox Greek Church the ecclesiastical restrictions have been adopted by the State. In Russia, Greece, and Servia, Roman Catholics and Protestants are regarded as _schismatici_ but in the Turkish countries as _haeretici_.[2213] It is noteworthy that, in countries which are partly Roman Catholic, partly Protestant, mixed marriages form only a comparatively small percentage of the whole number of marriages.[2214]
+Even the adherents of different Christian confessions have been prohibited from intermarrying. In the Roman Church the prohibition of marriage with heathens and Jews (_impedimentum cultus disparitatis_) was soon followed by the prohibition of “mixed marriages”
+(_impedimentum mixtae religionis_); and the Protestants also originally forbade such unions. The Greek Church, on the other hand, made in this respect a distinction between _schismatici_, or those who dissent from the Church in non-essential points only, and _haeretici_, or those who dissent from its fundamental doctrines.[2212] Mixed marriages are not now contrary to the civil law either in Roman Catholic or in Protestant countries; but in countries belonging to the Orthodox Greek Church the ecclesiastical restrictions have been adopted by the State. In Russia, Greece, and Servia, Roman Catholics and Protestants are regarded as _schismatici_ but in the Turkish countries as _haeretici_.[2213] It is noteworthy that, in countries which are partly Roman Catholic, partly Protestant, mixed marriages form only a comparatively small percentage of the whole number of marriages.[2214]
 
 In no respect has modern civilization acted more beneficently than as a promoter of religious toleration. In our time difference of faith discourages sympathy to a much less extent than it did in former ages.
 Hence the number of mixed marriages everywhere tends to increase. In Bavaria, for instance, they amounted in 1835-1850 to 2·8 per cent. of the whole number of marriages, in 1850-1860 to 3·6 per cent., in 1860-1870 to 4·4 per cent., in 1870-1875 to 5·6 per cent., and in 1876-1877 to 6·6 per cent.[2215]
@@ -1892,7 +1927,9 @@ The latter of these processes has been one of vast importance in man’s history
 
 We have hitherto dealt only with the poetry of sexual selection—love; now something is to be said of its prose—dry calculation. And we may conveniently begin with man’s appreciation of woman’s fertility, as this has some of the characteristics of an instinct. Desire for offspring is universal in mankind. Abortion, indeed, is practised now and then, and infanticide frequently takes place among many savage peoples; but these facts do not disprove the general rule.
 
-Speaking of the Crees, Chippewyans, and other Indians on the eastern side of the Rocky Mountains, Harmon says that “all Indians are very desirous of having a numerous offspring.”[2216] Among the Ingaliks, “children are anxiously desired, even when women have no husbands.”[2217] Among the Mayas, disappointed couples prayed earnestly, and brought many offerings to propitiate the god whose anger was supposed to have deferred their hopes.[2218] “Be numerous in offspring and descendants,” is a frequent marriage benediction or salutation in Madagascar; for to die without posterity is looked upon as a great calamity, and is termed “dead as regards the eye.”[2219] A negro considers childlessness the greatest disaster which can happen to him;[2220] Bosman once asked one of the king’s captains in Fida how many children he had, and he answered, sighing, that he was so unhappy as not to have many—he could not pretend to have had above seventy, including those who were dead. Among the Waganda and Wanyoro, great rejoicings take place in the case of the birth of twins.[2221] The Shaman heathens of Siberia regarded an abundance of children and cattle as the most essential condition of a man’s happiness.[2222] “Honest people have many children,” a Japanese proverb says;[2223] the Chinese regard a large family of sons as a mark of the divine favour;[2224] and to become the father of a son is described in Indian poems as the greatest happiness which may fall to the share of a mortal.[2225] In Persia, childlessness is considered the most horrible calamity.[2226] One of the chief blessings that Moses in the name of God promised the Israelites was a numerous progeny; and the ancient Romans regarded the procreation of legitimate children as the real end of marriage.[2227] “He who has no children, has no happiness either,” the South Slavonians say;[2228] and German folk-lore compares a marriage without offspring with a world without sun.[2229]
+Speaking of the Crees, Chippewyans, and other Indians on the eastern side of the Rocky Mountains, Harmon says that “all Indians are very desirous of having a numerous offspring.”[2216] Among the
+Ingaliks, “children are anxiously desired, even when women have no husbands.”[2217] Among the Mayas, disappointed couples prayed earnestly, and brought many offerings to propitiate the god whose anger was supposed to have deferred their hopes.[2218] “Be numerous in offspring and descendants,” is a frequent marriage benediction or salutation in Madagascar; for to die without posterity is looked upon as a great calamity, and is termed “dead as regards the eye.”[2219] A negro considers childlessness the greatest disaster which can happen to him;[2220] Bosman once asked one of the king’s captains in Fida how many children he had, and he answered, sighing, that he was so unhappy as not to have many—he could not pretend to have had above seventy, including those who were dead. Among the Waganda and Wanyoro, great rejoicings take place in the case of the birth of twins.[2221] The Shaman heathens of Siberia regarded an abundance of children and cattle as the most essential condition of a man’s happiness.[2222] “Honest people have many children,” a Japanese proverb says;[2223] the Chinese regard a large family of sons as a mark of the divine favour;[2224] and to become the father of a son is described in Indian poems as the greatest happiness which may fall to the share of a mortal.[2225] In Persia, childlessness is considered the most horrible calamity.[2226] One of the chief blessings that Moses in the name of God promised the Israelites was a numerous progeny; and the ancient Romans regarded the procreation of legitimate children as the real end of marriage.[2227] “He who has no children, has no happiness either,” the South
+Slavonians say;[2228] and German folk-lore compares a marriage without offspring with a world without sun.[2229]
 
 A woman therefore is valued not only as a wife but as a mother.
 Nowhere has greater stress been laid on this idea than in ancient Lacedaemon. A husband, if he considered that the unfruitfulness of the marriage was owing to himself, gave his matrimonial rights to a younger man, whose child then belonged to the husband’s family; and to the wives of men who, for example, fell in battle before having children, other men, probably slaves, were assigned, that there might be heirs and successors to the deceased husband.[2230] Among many peoples the respect in which a woman is held is proportionate to her fecundity,[2231] and a barren wife is frequently despised as an unnatural and useless being.[2232] In Angola, according to Livingstone, in the native dances, “when any one may wish to deride another, in the accompanying song a line is introduced, 'So and so has no children, and never will get any.’” The offended woman feels the insult so keenly that it is not uncommon for her to rush away and commit suicide.[2233] Among the Creeks, a man always calls his wife his son’s mother;[2234] and, among the Todas, in addressing a man with the casual question, “Are you married?” the ordinary way of putting it would be to say, “Is there a son?”[2235]
@@ -1931,7 +1968,8 @@ Andersson remarks that, among the Bushmans, woman is only too often _belli teter
 According to a common belief, the Australian method of obtaining wives is capture in its most brutal form.[2269] But contrary to Mr.
 Howitt,[2270] Mr. Curr informs us that only on rare occasions is a wife captured from another tribe, and carried off.[2271] The possession of a stolen woman would lead to constant attacks, hence the tribes set themselves very generally against the practice.[2272] Even elopements, according to Mr. Mathew, are now usually more fictitious than real;[2273] but there are strong reasons for believing that formerly, when the continent was only partially occupied, elopements from within the tribe frequently occurred.[2274]
 
-In Tasmania the capture of women for wives from hostile and alien tribes was generally prevalent.[2275] Among the Maoris, the ancient and most general way of obtaining a wife was for the man to get together a party of his friends and carry off the woman by force, apparent or actual.[2276] A similar practice occurs on the larger islands of the Fiji Group,[2277] in Samoa,[2278] Tukopia,[2279] New Guinea,[2280] and extremely frequently in the Indian Archipelago,[2281] and among the wild tribes of India.[2282] Among the Arabs,[2283] Tartars,[2284] and other peoples of Central Asia, as also in European Russia,[2285] traces of capture occur in the marriage ceremony, whilst the Tangutans,[2286] Samoyedes,[2287] Votyaks,[2288] &c.,[2289] are still in the habit of stealing wives, or elope with their sweethearts, if the bridegroom cannot afford to pay the fixed purchase-sum. Among the Laplanders,[2290] Esthonians,[2291] and Finns,[2292] marriage by capture occurred in former days, and in some parts of Finland symbolical traces of it in the marriage ceremony have been found in modern times.[2293]
+In Tasmania the capture of women for wives from hostile and alien tribes was generally prevalent.[2275] Among the Maoris, the ancient and most general way of obtaining a wife was for the man to get together a party of his friends and carry off the woman by force, apparent or actual.[2276] A similar practice occurs on the larger islands of the Fiji Group,[2277] in Samoa,[2278] Tukopia,[2279] New Guinea,[2280] and extremely frequently in the Indian Archipelago,[2281] and among the wild tribes of India.[2282] Among the Arabs,[2283] Tartars,[2284] and other peoples of Central Asia, as also in European Russia,[2285] traces of capture occur in the marriage ceremony, whilst the
+Tangutans,[2286] Samoyedes,[2287] Votyaks,[2288] &c.,[2289] are still in the habit of stealing wives, or elope with their sweethearts, if the bridegroom cannot afford to pay the fixed purchase-sum. Among the Laplanders,[2290] Esthonians,[2291] and Finns,[2292] marriage by capture occurred in former days, and in some parts of Finland symbolical traces of it in the marriage ceremony have been found in modern times.[2293]
 
 The same practice prevailed among the peoples of the Aryan race.
 According to the ‘Laws of Manu,’ one of the eight legal forms of the marriage ceremony was the Râkshasa rite, _i.e._, “the forcible abduction of a maiden from her home, while she cries out and weeps, after her kinsmen have been slain or wounded, and their houses broken open.” This rite was permitted for the Kshatriyas by the sacred tradition.[2294] According to Dionysius of Halicarnassus, marriage by capture was at one time customary throughout ancient Greece;[2295] and, as Plutarch informs us, it was retained by the Spartans as an important symbol in the marriage ceremony.[2296] Even now, according to Sakellarios, capture of wives occasionally occurs in Greece.[2297] Among the Romans, the bride fled to the lap of her mother, and was carried off by force by the bridegroom and his friends.[2298] In the historical age this was a ceremony only, but at an earlier time the capture seems to have been a reality. “Les premiers Romains,” says M. Ortolan, “d’après leurs traditions héroïques, ont été obligés de recourir à la surprise et à la force pour enlever leurs premières femmes.”[2299] The ancient Teutons frequently captured women for wives.[2300] Speaking of the Scandinavian nations, Olaus Magnus says that they were continually at war with one another, “propter raptas virgines aut arripiendas.”[2301] Among the Welsh, on the morning of the wedding-day, the bridegroom, accompanied by his friends on horseback, carried off the bride.[2302] The Slavs in early times, according to Nestor, practised marriage by capture;[2303] and in the marriage ceremonies of the Russians and other Slavonian nations, reminiscences of this custom still survive.[2304] Indeed, among the South Slavonians, capture _de facto_ was in full force no longer ago than the beginning of the present century.[2305] According to Olaus Magnus, it prevailed in Muscovy, Lithuania, and Livonia;[2306] and, according to Seignior de Gaya, the symbol of it occurred in his time in Poland, Prussia, and Samogithia.[2307]
@@ -1965,11 +2003,13 @@ Among some peoples marriage may take place on credit, though, generally, the wif
 
 Marriage by exchange or purchase is not only generally prevalent among existing lower races; it occurs, or formerly occurred, among civilized nations as well. In Central America and Peru, a man had to serve for his bride.[2357] In China, a present is given by the father of the suitor, the amount of which is not left to the goodwill of the parties, as the term “present” would suggest, but is exactly stipulated for by the negotiators of the marriage; hence, as Mr. Jamieson remarks, it is no doubt a survival of the time when the transaction was one of ordinary bargain.[2358] In Japan, the proposed husband sends certain prescribed presents to his future bride, and this sending of presents forms one of the most important parts of the marriage ceremony. In fact, when once the presents have been sent and accepted, the contract is completed, and neither party can retract. Mr. Küchler says he has been unable to find out the exact meaning of these presents: the native books on marriage are silent on the subject, and the Japanese themselves have no other explanation to give than that the custom has been handed down from ancient times.[2359] But from the facts recorded in the next chapter it is evident that the sending of presents is a relic of a previous custom of marrying by purchase.
 
-In all branches of the Semitic race men had to buy or serve for their wives, the “mohar” or “mahr” being originally the same as a purchase-sum.[2360] In the Books of Ruth and Hosea, the bridegroom actually says that he has bought the bride;[2361] and the modern Jews, according to Michaelis, have a sham purchase among their marriage ceremonies, which is called “marrying by the penny.”[2362] In Mohammedan countries marriage differs but little from a real purchase.[2363] The same custom prevailed among the Chaldeans, Babylonians,[2364] and Assyrians.[2365]
+In all branches of the Semitic race men had to buy or serve for their wives, the “mohar” or “mahr” being originally the same as a purchase-sum.[2360] In the Books of Ruth and Hosea, the bridegroom actually says that he has bought the bride;[2361] and the modern Jews, according to Michaelis, have a sham purchase among their marriage ceremonies, which is called “marrying by the penny.”[2362] In Mohammedan countries marriage differs but little from a real purchase.[2363] The same custom prevailed among the Chaldeans,
+Babylonians,[2364] and Assyrians.[2365]
 
 Speaking of the ancient Finns, the Finnish philologist and traveller, Castrén, remarks, “There are many reasons for believing that a cap full of silver and gold was one of the best proxies in wooing among our ancestors.”[2366] Evident traces of marriage by purchase are, indeed, found in the ‘Kalevala’ and the ‘Kanteletar’;[2367] and, in parts of Finland, symbols of it are still left in the marriage ceremony.[2368] Among the East Finnish peoples, marriage by purchase exists even now, or did so till quite lately.[2369]
 
-Wife purchase, as Dr. Winternitz remarks, was the basis of Indo-European marriage before the separation of peoples took place.[2370] The Hindu bride, in Vedic times, had to be won by rich presents to the future father-in-law;[2371] and one of the eight forms of marriage mentioned, though disapproved of, by Manu—the Âsura form—was marriage by purchase. According to Dubois, to marry and to buy a wife are in India synonymous terms.[2372] Aristotle tells us that the ancient Greeks were in the habit of purchasing wives,[2373] and in the Homeric age a maid was called “ἀλφεσίβοια,” _i.e._, one “who yields her parents many oxen as presents from her suitor.”
+Wife purchase, as Dr. Winternitz remarks, was the basis of
+Indo-European marriage before the separation of peoples took place.[2370] The Hindu bride, in Vedic times, had to be won by rich presents to the future father-in-law;[2371] and one of the eight forms of marriage mentioned, though disapproved of, by Manu—the Âsura form—was marriage by purchase. According to Dubois, to marry and to buy a wife are in India synonymous terms.[2372] Aristotle tells us that the ancient Greeks were in the habit of purchasing wives,[2373] and in the Homeric age a maid was called “ἀλφεσίβοια,” _i.e._, one “who yields her parents many oxen as presents from her suitor.”
 Among the Thracians, according to Herodotus, marriage was contracted by purchase.[2374] So also throughout Teutonic antiquity.[2375] The ancient Scandinavians believed that even the gods had bought their wives.[2376] In Germany, the expression “to purchase a wife” was in use till the end of the Middle Ages, and we find the same term in Christian IV.'s Norwegian Law of 1604.[2377] As late as the middle of the sixteenth century the English preserved in their marriage ritual traces of this ancient legal procedure;[2378] whilst in Thuringia, according to Franz Schmidt, the betrothal ceremony even to this day indicates its former occurrence.[2379]
 
 Purchase, as Dr. Schrader remarks, cannot with equal certainty be established as the oldest form of marriage on Roman soil.[2380] But the symbolical process of _coemptio_—the form of marriage among the plebeians—preserved a reminiscence of the original custom in force if not at Rome, at least among the ancestors of the Romans.[2381] In Ireland and Wales, in ancient times, the bride-price consisted usually of articles of gold, silver, and bronze, sometimes even of land.[2382] The Slavs, also, used to buy their wives;[2383] and, among the South Slavonians, the custom of purchasing the bride still partially prevails, or recently did so. In Servia, at the beginning of the present century, the price of girls reached such a height that Black George limited it to one ducat.[2384]
@@ -2044,7 +2084,8 @@ CHAPTER XIX
 MARRIAGE CEREMONIES AND RITES
 
 Among primitive men marriage was, of course, contracted without any ceremony whatever; and this is still the case with many uncivilized peoples. Among the Eskimo, visited by Captain Hall, “there is no wedding ceremony at all, nor are there any rejoicings or festivities.
-The parties simply come together, and live in their own tupic or igloo.”[2528] The Bonaks of California, according to Mr. Johnston, have no marriage ceremony. The man simply speaks to the girl’s parents, and to the girl herself; and, if the couple live together for some time harmoniously, they are considered husband and wife.[2529] Among the Comanches, too, “there is no marriage ceremony of any description;”[2530] and the same is said of several other aboriginal tribes of America,[2531] as also of the Outanatas of New Guinea,[2532] the Solomon Islanders,[2533] and the Tasmanians.[2534] In Australia, wedding ceremonies are unknown in most tribes, but it is said that in some there are a few unimportant ones.[2535] In the Hill Tribes of North Aracan, marriage “is a simple contract unaccompanied by ceremony.”[2536] So also among the Khasias,[2537] Chalikata Mishmis,[2538] Aino,[2539] Negroes of Bondo,[2540] &c.
+The parties simply come together, and live in their own tupic or igloo.”[2528] The Bonaks of California, according to Mr. Johnston, have no marriage ceremony. The man simply speaks to the girl’s parents, and to the girl herself; and, if the couple live together for some time harmoniously, they are considered husband and wife.[2529] Among the Comanches, too, “there is no marriage ceremony of any description;”[2530] and the same is said of several other aboriginal tribes of America,[2531] as also of the Outanatas of New Guinea,[2532] the Solomon Islanders,[2533] and the Tasmanians.[2534] In Australia, wedding ceremonies are unknown in most tribes, but it is said that in some there are a few unimportant ones.[2535] In the Hill Tribes of North Aracan, marriage “is a simple contract unaccompanied by ceremony.”[2536] So also among the Khasias,[2537] Chalikata
+Mishmis,[2538] Aino,[2539] Negroes of Bondo,[2540] &c.
 
 Marriage ceremonies arose by degrees and in various ways. When the mode of contracting a marriage altered, the earlier mode, from having been a reality, survived as a ceremony. Thus, as we have seen, the custom of capture was transformed into a mere symbol, after purchase was introduced as the legal form of contracting a marriage. In other instances the custom of purchase has survived as a ceremony, after it has ceased to be a reality.
 
@@ -2117,7 +2158,8 @@ Among many savage peoples polygyny is developed to an extraordinary extent. In U
 
 It is a more noteworthy fact that among not a few uncivilized peoples, polygyny is almost unknown, or even prohibited. The Wyandots, according to Heriot, restricted themselves to one wife;[2670] and, among the Iroquois, polygyny was not permitted, nor did it ever become a practice.[2671] It is said that, among the Californian Kinkla and Yurok, no man has more than one wife.[2672] The Karok do not allow bigamy even to the chief; and, though a man may own as many women for slaves as he can purchase, he brings obloquy upon himself if he cohabits with more than one.[2673] Nor does polygyny occur among the Simas, the Coco-Maricopas, and several other tribes on the banks of the Gila and the Colorado;[2674] nor among the Moquis in New Mexico, and certain nations who inhabit the Isthmus of Tehuantepec.[2675] And, in several tribes of South America, the men are stated to have but one wife.[2676]
 
-The Guanches of the Canary Islands, except the inhabitants of Lancerote, lived in monogamy;[2677] and the same is the case with the Quissama tribe in Angola, the Touaregs, and the Beni-Mzab.[2678] Among all the Moorish tribes in the Western Sahara, Vincent did not meet a single man who had a plurality of wives.[2679]
+The Guanches of the Canary Islands, except the inhabitants of
+Lancerote, lived in monogamy;[2677] and the same is the case with the Quissama tribe in Angola, the Touaregs, and the Beni-Mzab.[2678] Among all the Moorish tribes in the Western Sahara, Vincent did not meet a single man who had a plurality of wives.[2679]
 
 In Asia we find many instances of strictly monogamous peoples. The Veddahs in Ceylon are so rigorous in this respect that infidelity never seems to occur among them.[2680] In the Andaman Islands, according to Mr. E. H. Man, “bigamy, polygamy, polyandry, and divorce are unknown;”[2681] and the Nicobar Islanders—at least those on the most northern island, Car Nicobar—“have but one wife, and look upon unchastity as a very deadly sin.”[2682] Among the Koch and Old Kukis, polygyny and concubinage are forbidden;[2683] whilst, among the Pádams, Mikris, and Munda Kols, a man, though not expressly forbidden to have many wives, is blamed if he has more than one.[2684] The Badagas of the Neilgherry Hills, the Nagas of Upper Assam, the Kisáns, and Meches confine themselves to one consort at the same time;[2685] and so do the Mrús and Toungtha, who do not consider it right for a master to take advantage of his position even with regard to the female slaves in his house.[2686] Among the Santals, says Mr. E. G. Man, a woman reigns alone in her husband’s wigwam, “as there is seldom, if ever, a second wife or concubine to divide his affections—polygamy, although not exactly prohibited, being not very popular with the tribe.”[2687] Among the Karens of Burma,[2688] and certain tribes of Indo-China, the Malay Peninsula, and the Indian Archipelago, polygyny is said either to be forbidden[2689] or unknown.[2690] The Igorrotes of Luzon are so strictly monogamous, that, in case of adultery, the guilty party can be compelled to leave the hut and the family for ever.[2691] The Hill Dyaks marry but one wife, and a chief who once broke through this custom lost all his influence; adultery is entirely unknown among them.[2692] The Alfura of Minahassa were formerly monogamists, and the occasional occurrence of polygyny in later times, according to Dr.
 Hickson, was a degeneration from the old customs, brought about perhaps by Mohammedan influence.[2693]
@@ -2142,7 +2184,8 @@ All the statements we have from the ancient world seem to indicate that polygyny
 
 Where polygyny occurs, it is modified, as a rule, in ways that tend towards monogamy: first, through the higher position granted to one of the wives, generally the first married; secondly, through the preference given by the husband to his favourite wife as regards sexual intercourse.
 
-Among the Greenlanders,[2744] Thlinkets,[2745] Kaniagmuts,[2746] Crees,[2747] and probably most of the North American tribes who practise polygyny,[2748] the first married wife is the mistress of the house. The Aleuts distinguish the first or real wife from the subsequent wives by a special name.[2749] Among the Ahts, the children of a chief’s extra wives have not the father’s rank.[2750] The Algonquins, says Heriot, permit two wives to one husband, but “the one is considered of a rank superior to the other, and her children alone are accounted legitimate.”[2751] Among the Mexicans,[2752] Mayas,[2753] Chibchas,[2754] and Peruvians,[2755] the first wife took precedence of the subsequent wives, or, strictly speaking, they had only one “true and lawful wife,” though as many concubines as they liked. In Nicaragua, bigamy, in the juridical sense of the term, was punished by exile and confiscation of property;[2756] and, in Mexico, neither the wives of “second rank” nor their children could inherit property.[2757] Among the Mosquitoes, Tamanacs, Uaupés, Mundrucûs,[2758] and other South American peoples,[2759] the first wife generally has superiority in domestic affairs. Among the Brazilian aborigines, however, no difference in rights exist between the children of different wives.[2760]
+Among the Greenlanders,[2744] Thlinkets,[2745] Kaniagmuts,[2746] Crees,[2747] and probably most of the North American tribes who practise polygyny,[2748] the first married wife is the mistress of the house. The Aleuts distinguish the first or real wife from the subsequent wives by a special name.[2749] Among the Ahts, the children of a chief’s extra wives have not the father’s rank.[2750] The
+Algonquins, says Heriot, permit two wives to one husband, but “the one is considered of a rank superior to the other, and her children alone are accounted legitimate.”[2751] Among the Mexicans,[2752] Mayas,[2753] Chibchas,[2754] and Peruvians,[2755] the first wife took precedence of the subsequent wives, or, strictly speaking, they had only one “true and lawful wife,” though as many concubines as they liked. In Nicaragua, bigamy, in the juridical sense of the term, was punished by exile and confiscation of property;[2756] and, in Mexico, neither the wives of “second rank” nor their children could inherit property.[2757] Among the Mosquitoes, Tamanacs, Uaupés, Mundrucûs,[2758] and other South American peoples,[2759] the first wife generally has superiority in domestic affairs. Among the Brazilian aborigines, however, no difference in rights exist between the children of different wives.[2760]
 
 The first wife is superior in authority to the others among the Western Victorians, Narrinyeri, Maoris,[2761] &c.[2762] In Samoa, a chief had, besides his wife, one, two, or three concubines;[2763] and in Tahiti, according to Ellis, it was rather a system of concubinage than a plurality of wives, that prevailed among the higher chiefs, the woman to whom the chief was first united in marriage, or whose rank was nearest his own, being generally considered his wife in the proper sense of the term, while the others held an inferior position.[2764]
 
@@ -2166,7 +2209,8 @@ Bigamy is the most common form of polygyny, and a multitude of wives is the luxu
 
        *       *       *       *       *
 
-Polyandry is a much rarer form of marriage than polygyny. In Oonalashka, one of the Aleutian Islands, according to v. Langsdorf, a woman sometimes lived with two husbands who agreed between themselves upon the conditions on which they were to share her.[2819] Among the Kaniagmuts, two or three men occasionally had a wife in common;[2820] and Veniaminoff tells us that in ancient times a Thlinket woman, besides her real husband, could have a legal paramour, who usually was the brother of the husband.[2821] Among the Eskimo also, “two men sometimes marry the same woman.”[2822] Father Lafitau writes, “Par une suite de la Gynécocratie, la polygamie, qui n’est pas permise aux hommes, l’est pourtant aux femmes chez les Iroquois Tsonnontouans, où il en est, lesquelles ont deux maris, qu’on regarde comme légitimes.”[2823] Among the Avanos and Maypurs, along the Orinoco, v.
+Polyandry is a much rarer form of marriage than polygyny. In
+Oonalashka, one of the Aleutian Islands, according to v. Langsdorf, a woman sometimes lived with two husbands who agreed between themselves upon the conditions on which they were to share her.[2819] Among the Kaniagmuts, two or three men occasionally had a wife in common;[2820] and Veniaminoff tells us that in ancient times a Thlinket woman, besides her real husband, could have a legal paramour, who usually was the brother of the husband.[2821] Among the Eskimo also, “two men sometimes marry the same woman.”[2822] Father Lafitau writes, “Par une suite de la Gynécocratie, la polygamie, qui n’est pas permise aux hommes, l’est pourtant aux femmes chez les Iroquois Tsonnontouans, où il en est, lesquelles ont deux maris, qu’on regarde comme légitimes.”[2823] Among the Avanos and Maypurs, along the Orinoco, v.
 Humboldt found that brothers often had but one wife;[2824] according to Mr. Brett, the Warraus do not consider the practice of one woman having two husbands to be bad; and he mentions an instance of a woman amongst them having even three.[2825]
 
 In Nukahiva, as we are told by Lisiansky, in rich families every woman had two husbands, of whom one might be called the assistant husband.[2826] In New Caledonia, according to M. Moncelon, polyandry does not seem to have been entirely unknown;[2827] and Mr. Radfield writes to me from Lifu that an old man knew of three cases of polyandrous marriage having occurred in that island, but the husbands were despised by the rest of the natives. In two of these cases the husbands were brothers, in the third they were unrelated. It is said that, among the Tasmanians, “polyandry, or something very like it, existed;”[2828] but this statement, if correct, refers to altogether exceptional cases.
@@ -2187,7 +2231,8 @@ Passing to ancient nations, we find indications of polyandry in a hymn in the �
 
 Among the peoples of America, Africa, and the Pacific Islands, just referred to, polyandry, in almost every case, is confined to a very small part of the population; and among the polyandrous nations of India and Central Asia it is by no means the exclusive form of marriage. Sir Emerson Tennent says that, in Ceylon, polyandry prevails chiefly among the wealthier classes, whilst, according to Dr. Davy, it is “more or less general among the high and low, the rich and poor,” other forms of marriage, however, being by no means excluded.[2863] Among the Todas, “any degree of complication in perfectly lawful wedded life may be met with, from the sample of the single man living with the single wife, to that of the group of relatives married to a group of wives.”[2864] Mr. Balfour says that “the practice of polyandry does not seem to have ever prevailed generally amongst the Nairs and many of the Teeyer of North Malabar, from Kurumbranad to Mangalore.”[2865] Among the Miris there are only a few instances of this custom.[2866] Of the Dophlas those who can afford it are polygynists.[2867] Among the Khasias, polyandry “can be said to prevail only among the poorer sort, with whom, too, it would often seem to mean rather facility of divorce than the simultaneous admission of a plurality of husbands.”[2868] Among the Santals, the wife of the eldest brother _may_ be at the same time a wife for the younger brothers also.[2869] The Sissee Abors have often as many wives as they can afford to buy;[2870] and in the Kunawar valley, polyandry is common only in the upper part of the valley, whilst polygyny prevails in the lower part.[2871] In the Kotegarh valley, according to Dr. Stulpnagel, the practice of polyandry is not universal; it can scarcely be said to be even very common. “If diligently searched for,” he observes, “single cases of polyandry will be found in the Kôtgadh parganâ, in Kulu, in the territory of the Rânâs of Komarsen and Kaneti, and in Bussahir.... Though common enough in Kunawar at the present day, it exists side by side with polygamy and monogamy.
 In one house there may be three brothers with one wife; in the next three brothers with four wives, all alike in common; in the next house there may be a man with three wives to himself; in the next a man with only one wife.”[2872] Among the Butias, or Botis, of Ladakh, according to Sir Alexander Cunningham, polyandry prevails “only among the poorer classes, for the rich, as in all Eastern countries, generally have two or three wives, according to their circumstances.”[2873] In the Jounsar and Bawah pargannahs, polyandry is almost universal, but it is apparently unknown in the hills of Garhwal on the east, or those of the Simla superintendency on the west.[2874] Nowhere, except perhaps in the Neilgherry Hills, has polyandry prevailed more extensively than in Tibet; but it is not the only form of marriage.
-According to Captain J. D. Cunningham, “even among the Lamaic Tibetans any casual influx of wealth, as from trade or other sources, immediately leads to the formation of separate establishments by the several members of a house.”[2875] We may thus take for granted that polyandry, although frequently practised in certain parts of India and Central Asia,[2876] nowhere excludes the simultaneous occurrence of other forms of marriage. The instances of ancient Aryan polyandry in India evidently form exceptions to the general rule among the people of the Vedic period. The father of Draupadi is represented by the compilers of the epic as shocked at the proposal of the princes to marry his daughter:—“You who know the law,” he says, “must not commit an unlawful act which is contrary to usage and the Vedas.” In the Râmâyana, the giant Virâdha attacks the two divine brothers Râma and Lakshmana and their wife Sítâ, saying, “Why do you two devotees remain with one woman? Why are you, O profligate wretches, corrupting the devout sages?”[2877] And in the ‘Aitareya Brâhmana’ we read that “one man has many wives, but one wife has not many husbands at the same time.”[2878] Indeed, with the exception of the Massagetæ, the account of whom cannot be critically checked, there is no people among whom polyandry is stated to be the only recognized form of marriage.
+According to Captain J. D. Cunningham, “even among the Lamaic
+Tibetans any casual influx of wealth, as from trade or other sources, immediately leads to the formation of separate establishments by the several members of a house.”[2875] We may thus take for granted that polyandry, although frequently practised in certain parts of India and Central Asia,[2876] nowhere excludes the simultaneous occurrence of other forms of marriage. The instances of ancient Aryan polyandry in India evidently form exceptions to the general rule among the people of the Vedic period. The father of Draupadi is represented by the compilers of the epic as shocked at the proposal of the princes to marry his daughter:—“You who know the law,” he says, “must not commit an unlawful act which is contrary to usage and the Vedas.” In the Râmâyana, the giant Virâdha attacks the two divine brothers Râma and Lakshmana and their wife Sítâ, saying, “Why do you two devotees remain with one woman? Why are you, O profligate wretches, corrupting the devout sages?”[2877] And in the ‘Aitareya Brâhmana’ we read that “one man has many wives, but one wife has not many husbands at the same time.”[2878] Indeed, with the exception of the Massagetæ, the account of whom cannot be critically checked, there is no people among whom polyandry is stated to be the only recognized form of marriage.
 
 Like polygyny, polandry is modified in directions tending towards monogamy. As one, usually the first married, wife in polygynous families is the chief wife, one, usually the first, husband in polyandrous families is the chief husband. This was the case with the Aleuts, among whom, according to Erman, the secondary husband was generally a hunter or wandering trader; and with the Kaniagmuts, among whom, as we have already seen, he acted as husband and master of the house during the absence of the true lord. Upon the latter’s return, the deputy not only yielded to him his place, but became in the meantime his servant.[2879] In Nukahiva, the subordinate partner sometimes was chosen after marriage, “but in general,” says Lisiansky, “two men present themselves to the same woman, who, if she approves their addresses, appoints one for the real husband, and the other as his auxiliary; the auxiliary is generally poor, but handsome and well-made.”[2880]
 
@@ -2236,7 +2281,8 @@ Moreover, there is a disproportion between the sexes at birth. Among some people
 
 In the interior of Australia, Mr. Sturt met with several smaller tribes in which the number of girls was considerably greater than the number of boys, though in other tribes the proportion of births is in favour of males.[2950] Sir. G. Grey drew up a list of 222 births, and of these 93 were females, 129 males.[2951] In Tasmania, where the men were more numerous than the women, female infanticide was very rare.[2952] The same is the case with the Sinhalese. They hold in abhorrence the crime of exposing children, says Dr. Davy; and it is never committed except in some of the wildest parts of the country, and even there only when the parents themselves are on the brink of starvation, and must either sacrifice a part of the family or die.[2953] Haeckel assures us that among this people there is a permanent disproportion between male and female births, ten boys being born, on the average, to eight or nine girls.[2954] Among the Todas, as we are informed by Mr. Marshall, the male children under fourteen years of age bear to the female children of the same period—ages estimated from their personal appearance—the ratio of 100 to 80·0,[2955] though female infanticide is never practised, having long since become extinct through the action of the British Government.[2956] Mr. Man’s inquiries tended to show that, among the Andamanese, there is a slight predominance of female over male births.[2957]
 
-Bruce observes, “From a diligent inquiry into the South and Scripture-part of Mesopotamia, Armenia, and Syria, from Mousul (or Nineveh) to Aleppo and Antioch, I find the proportion to be fully two women born to one man. There is indeed, a fraction over, but not a considerable one. From Latikea, Laodicea ad mare, down the coast of Syria to Sidon, the number is very nearly three, or two and three-fourths to one man. Through the Holy Land, the country called Horan, in the Isthmus of Suez, and the parts of the Delta, unfrequented by strangers, it is something less than three. But from Suez to the Straits of Babelmandeb, which contains the three Arabias, the portion is fully four women to one man, which, I have reason to believe, holds as far as the Line, and 30° beyond it.” The manner in which Bruce came to these conclusions he describes as follows:—“Whenever I went into a town, village, or inhabited place, dwelt long in a mountain, or travelled journeys with any set of people, I always made it my business to inquire how many children they had, or their fathers, their next neighbours, or acquaintance. This not being a captious question, or what any one would scruple to answer, there was no interest to deceive.... I say, therefore, that a medium of both sexes arising from three or four hundred families indiscriminately taken, shall be the proportion in which one differs from the other.”[2958]
+Bruce observes, “From a diligent inquiry into the South and
+Scripture-part of Mesopotamia, Armenia, and Syria, from Mousul (or Nineveh) to Aleppo and Antioch, I find the proportion to be fully two women born to one man. There is indeed, a fraction over, but not a considerable one. From Latikea, Laodicea ad mare, down the coast of Syria to Sidon, the number is very nearly three, or two and three-fourths to one man. Through the Holy Land, the country called Horan, in the Isthmus of Suez, and the parts of the Delta, unfrequented by strangers, it is something less than three. But from Suez to the Straits of Babelmandeb, which contains the three Arabias, the portion is fully four women to one man, which, I have reason to believe, holds as far as the Line, and 30° beyond it.” The manner in which Bruce came to these conclusions he describes as follows:—“Whenever I went into a town, village, or inhabited place, dwelt long in a mountain, or travelled journeys with any set of people, I always made it my business to inquire how many children they had, or their fathers, their next neighbours, or acquaintance. This not being a captious question, or what any one would scruple to answer, there was no interest to deceive.... I say, therefore, that a medium of both sexes arising from three or four hundred families indiscriminately taken, shall be the proportion in which one differs from the other.”[2958]
 
 This statement has been contradicted, but, so far as I know, it has not been proved to be wholly without foundation. It is to some extent made credible by what Dr. Churcher informs me regarding the disproportion of the sexes among the Moors of Morocco. As the result of his own observation, and that of a Mohammedan friend of his, he writes, “There is certainly a disproportion also at birth.... It would be safe to say that the female births are in the proportion of three females to one male; this partly accounts for the great rejoicing when a son is born.
 It reacts, however, in this way, that the people say, ‘Allah has given us more women than men, hence it is evident that polygamy is of God.’”
@@ -2434,7 +2480,9 @@ Milligan, “had no difficulty, and made no scruple, about a succession of wives
 
 Among uncivilized races, as a rule, and among many advanced peoples, a man may divorce his wife whenever he likes. The Aleuts used to exchange their wives for food and clothes.[3287] In Tonga, a husband divorces his wife by simply telling her that she may go.[3288] Among the Hovas of Madagascar, until the spread of Christianity, marriage was compared to a knot so lightly tied that it could be undone with the slightest possible touch.[3289] In Yucatan, a man might divorce his wife for the merest trifle, even though he had children by her.[3290] Among the ancient Hebrews,[3291] Greeks,[3292] Romans,[3293] and Germans,[3294] dislike was considered a sufficient reason for divorce, which was regarded as merely a private act.
 
-Nevertheless, among a great many peoples, although a husband may divorce his wife, he does so only under certain exceptional conditions, marriage, as a rule, being concluded for life.[3295] The Greenlanders seldom repudiate wives who have had children.[3296] Among the Californian Wintun, according to Mr. Powers, it is very uncommon for a man to expel his wife. “In a moment of passion he may strike her dead, or ... ignominiously slink away with another, but the idea of divorcing and sending away a wife does not occur to him.”[3297] Among the Naudowessies, divorce is so rare that Carver had no opportunity of learning how it is accomplished.[3298] Speaking of several tribes on the eastern side of the Rocky Mountains, Harmon remarks that separation between husband and wife is seldom permanent, the parties, after a few days’ absence from one another, generally having an inclination to come together again.[3299] The Iroquois, in ancient times, regarded separation as discreditable to both man and woman, hence it was not frequently practised.[3300] If an Uaupé takes a new wife, the elder one is never turned away, but remains the mistress of the house.[3301] Among the Charruas and Patagonians, marriage lasts, as a rule, during the whole of life, if there are children.[3302] And, concerning the Yahgans, Mr. Bridges writes that there have been many instances amongst them of husband and wife living together until separated by death. The same is the case in Lifu, as I am informed by Mr. Radfield. In Tonga, according to Mariner, more than half of the number of married women were parted from their husbands only by death.[3303] Among the Maoris[3304] and the Solomon Islanders,[3305] and in New Guinea,[3306] divorce is exceptional; and, even in Tahiti, the birth of children generally prevented the dissolution of marriage.[3307] In many of the islands of the Indian Archipelago, divorce may, by law or custom, be readily obtained, but Mr. Crawfurd says that it is very rarely sued for.[3308] The Garos, according to Colonel Dalton, “will not hastily make engagements, because, when they do make them, they intend to keep them.”[3309] Among the Karens, Dr.
+Nevertheless, among a great many peoples, although a husband may divorce his wife, he does so only under certain exceptional conditions, marriage, as a rule, being concluded for life.[3295] The Greenlanders seldom repudiate wives who have had children.[3296] Among the
+Californian Wintun, according to Mr. Powers, it is very uncommon for a man to expel his wife. “In a moment of passion he may strike her dead, or ... ignominiously slink away with another, but the idea of divorcing and sending away a wife does not occur to him.”[3297] Among the Naudowessies, divorce is so rare that Carver had no opportunity of learning how it is accomplished.[3298] Speaking of several tribes on the eastern side of the Rocky Mountains, Harmon remarks that separation between husband and wife is seldom permanent, the parties, after a few days’ absence from one another, generally having an inclination to come together again.[3299] The Iroquois, in ancient times, regarded separation as discreditable to both man and woman, hence it was not frequently practised.[3300] If an Uaupé takes a new wife, the elder one is never turned away, but remains the mistress of the house.[3301] Among the Charruas and Patagonians, marriage lasts, as a rule, during the whole of life, if there are children.[3302] And, concerning the Yahgans, Mr. Bridges writes that there have been many instances amongst them of husband and wife living together until separated by death. The same is the case in Lifu, as I am informed by Mr. Radfield. In Tonga, according to Mariner, more than half of the number of married women were parted from their husbands only by death.[3303] Among the Maoris[3304] and the Solomon Islanders,[3305] and in New Guinea,[3306] divorce is exceptional; and, even in
+Tahiti, the birth of children generally prevented the dissolution of marriage.[3307] In many of the islands of the Indian Archipelago, divorce may, by law or custom, be readily obtained, but Mr. Crawfurd says that it is very rarely sued for.[3308] The Garos, according to Colonel Dalton, “will not hastily make engagements, because, when they do make them, they intend to keep them.”[3309] Among the Karens, Dr.
 Bunker writes, separations, save by death, are rare. Mr. Ingham informs me that, among the Bakongo, there are plenty of instances of husband and wife living together till death. Archdeacon Hodgson states the same regarding the Eastern Central Africans, Mr. Swann regarding the Waguha, Mr. Eyles regarding the Zulus. Among the Cis-Natalian Kafirs, according to Mr. Cousins, marriage, in the majority of instances, is contracted for life.[3310] In the early days of Hebrew history, says Ewald, it was only in exceptional cases that husbands made an evil use of the right to divorce a wife.[3311] Among the Greeks of the Homeric age, divorce seems to have been almost unknown, though it afterwards became an everyday event in Greece;[3312] and in Rome, in the earliest times, it was probably very little used.[3313]
 
 Among many peoples custom or law has limited the husband’s power to dispose of his wife, permitting divorce only under certain conditions.
@@ -2498,7 +2546,8 @@ We defined marriage as a more or less durable connection between male and female
 Being a necessary requirement for the existence of certain species, it obviously owes its origin to an instinct developed through the powerful influence of natural selection. If, as seems probable, there was a human pairing season in early times, the continued excitement of the sexual instinct cannot have played a part in the origin of human marriage—assuming that the institution existed among primitive men.
 And it is highly probable that it did exist, as the marriage of the Primates seems to be due to the small number of young and the long period of infancy. Later on, when mankind became chiefly carnivorous, the assistance of an adult male became still more necessary for the subsistence of the children, as the chase everywhere devolves on the man. The suggestion that, in olden times, the natural guardian of the children was not the father, but the maternal uncle, has no foundation in fact; neither has the hypothesis that all the males of the tribe indiscriminately were their guardians. All the evidence we possess tends to show that among our earliest human ancestors the family, not the tribe, formed the nucleus of every social group, and, in many cases, was itself perhaps the only social group. The man-like apes are not gregarious, and the solitary life they generally lead is almost certainly due chiefly to the difficulty they experience in getting sufficient quantities of food. We may infer that our fruit-eating human or half-human ancestors were not more gregarious than they. Afterwards, when man passed beyond his frugivorous stage, he continued, as a rule, this solitary kind of life, as gregariousness is a disadvantage to all large animals who live chiefly on flesh. Even now there are savage peoples of the lowest type who live rather in separate families than in tribes, and facts indicate that the chief reason for this is want of sufficient food. The sociability of man, therefore, sprang in the main from progressive intellectual and material civilization, whilst the tie that kept together husband and wife, parents and children, was, if not the only, at least the principal factor in the earliest forms of man’s social life. Human marriage, in all probability, is an inheritance from some ape-like progenitor.
 
-Most anthropologists who have written on prehistoric customs believe, indeed, that man lived originally in a state of promiscuity or “communal marriage”; but we have found that this hypothesis is essentially unscientific. The evidence given for it consists of notices of some savage nations said to live promiscuously, and of some curious customs which are assumed to be survivals from a time when marriage did not exist. Many of the assertions made as to peoples living in promiscuous intercourse have, however, been shown to be erroneous, and the accuracy of the others is at least open to question. But even if some of the statements were true, it would be a mistake to infer that these quite exceptional cases represent a stage of development through which all mankind have passed; and it is certainly not among the lowest peoples that sexual relations most nearly approach to promiscuity.
+Most anthropologists who have written on prehistoric customs believe, indeed, that man lived originally in a state of promiscuity or
+“communal marriage”; but we have found that this hypothesis is essentially unscientific. The evidence given for it consists of notices of some savage nations said to live promiscuously, and of some curious customs which are assumed to be survivals from a time when marriage did not exist. Many of the assertions made as to peoples living in promiscuous intercourse have, however, been shown to be erroneous, and the accuracy of the others is at least open to question. But even if some of the statements were true, it would be a mistake to infer that these quite exceptional cases represent a stage of development through which all mankind have passed; and it is certainly not among the lowest peoples that sexual relations most nearly approach to promiscuity.
 Equally unwarranted is the inference of a primitive condition of “communal marriage” from the fact that in some parts of the world the sexes may cohabit freely before marriage. There are numerous savage and barbarous peoples among whom sexual intercourse out of wedlock is of rare occurrence, unchastity on the part of the woman being looked upon as a disgrace or a crime. Contact with a “higher culture” has proved pernicious to the morality of savage peoples; and we have some reason to believe that irregular connections between the sexes have, on the whole, exhibited a tendency to increase along with the progress of civilization. Moreover, free sexual intercourse previous to marriage is quite different from promiscuity, which involves a suppression of individual inclinations. The most general form of it is prostitution, which is rare among peoples living in a state of nature, untouched by foreign influence. Customs which have been interpreted as acts of expiation for individual marriage—a sort of religious prostitution found in the East; the _jus primae noctis_ granted to the friends of the bridegroom, or to all the guests at a marriage, or to a particular person, a chief or a priest; and the practice of lending wives to visitors—may be far more satisfactorily explained otherwise. This is true also of the fact that, among certain peoples, courtesans are held in greater estimation than women married to a single husband. Mr.
 Morgan’s view—that the former prevalence of “marriage in a group” and promiscuity are proved by the “classificatory system of relationship” in force among many peoples—presupposes that the nomenclature was founded on blood-relationship, as near as the parentage of individuals could be known. But it can scarcely be doubted that the terms for relationships were originally mere terms of address, given chiefly with reference to sex and age, as also to the external, or social, relationship in which the speaker stood to the person whom he or she addressed. It has been suggested that the system of “kinship through females only”— implying, chiefly, that children are named after their mothers, not after their fathers, and that property and rank succeed exclusively in the female line—is due to the uncertain paternity which resulted from early promiscuity. But the ties of blood have exercised a far less direct influence on this system than is generally assumed. We have seen that there may be several reasons for naming children after the mother rather than after the father, apart from any consideration of relationship. The custom in accordance with which, among many peoples, a man, on marrying, goes to live with his wife in the house of her father deserves special notice in this connection. It is probable that the causes which make children take their mother’s name have also directly influenced the rules of succession, but the power of the name itself seems to have been of even higher importance. Moreover, so far as we know, there is no general coincidence of what we consider moral and immoral habits with the prevalence of the male and female line among existing savages; and among various peoples the male line prevails, although paternity is often actually uncertain on account of their polyandrous marriage customs. Avowed recognition of kinship in the female line only, by no means implies an unconsciousness of male kinship. Finally, there are many rude peoples who exhibit no traces at all of a system of “kinship through females only.” Thus the facts put forward in support of the hypothesis of promiscuity do not entitle us to assume that promiscuity has ever been the prevailing form of sexual relations even among a single people, whilst the hypothesis is opposed to all the correct ideas we are able to form with regard to the early state of man. Promiscuous intercourse between the sexes tends to a pathological condition very unfavourable to fecundity; and the almost universal prevalence of jealousy among peoples unaffected by foreign influence, as well as among the lower mammals, makes it most unlikely that promiscuity ever prevailed at any stage of human development. As we have seen, the idea that a woman belongs exclusively to one man is so deeply rooted among various peoples that it has led to several revolting practices.
 
@@ -2533,7 +2582,8 @@ Marriage has thus been subject to evolution in various ways, though the course o
 
 AUTHORITIES QUOTED.[3405]
 
- Abercromby (John), ‘Marriage Customs of the Mordvins;’ in ‘Folk-Lore,’ vol. i. London, 1890.
+ Abercromby (John), ‘Marriage Customs of the Mordvins;’ in
+ ‘Folk-Lore,’ vol. i. London, 1890.
 
  ‘Äbo Tidningar.’ Äbo.
 
@@ -2592,7 +2642,8 @@ AUTHORITIES QUOTED.[3405]
 
  Apollodorus Atheniensis, ‘Βιβλωθήκη.’
 
- ‘Archiv für Anthropologie. Zeitschrift für Naturgeschichte und Urgeschichte des Menschen.’ Brunswick.
+ ‘Archiv für Anthropologie. Zeitschrift für Naturgeschichte und
+ Urgeschichte des Menschen.’ Brunswick.
 
  ‘Archivio per antropologia e la etnologia.’ Ed. by Paolo Mantegazza. Florence.
 
@@ -2645,9 +2696,11 @@ AUTHORITIES QUOTED.[3405]
 
  Barrow (John), ‘An Account of Travels into the Interior of Southern Africa, in the Years 1797 and 1798.’ 2 vols. London, 1801-04.
 
- Barth (Heinrich), ‘Reisen und Entdeckungen in Nord-und Central-Afrika.’ 5 vols. Gotha, 1857-58.
+ Barth (Heinrich), ‘Reisen und Entdeckungen in Nord-und
+ Central-Afrika.’ 5 vols. Gotha, 1857-58.
 
- —— ‘Sammlung und Bearbeitung central-afrikanischer Vokabularien.—Collection,‘ &c. Gotha, 1862.
+ —— ‘Sammlung und Bearbeitung central-afrikanischer
+ Vokabularien.—Collection,‘ &c. Gotha, 1862.
 
  Barth (Hermann von), ‘Ost-Afrika vom Limpopo bis zum Somalilande.’ Leipzig, 1875.
 
@@ -2685,7 +2738,8 @@ AUTHORITIES QUOTED.[3405]
 
  Beechey (F. W.), ‘Narrative of a Voyage to the Pacific and Behring’s Strait.’ 2 vols. London, 1831.
 
- Bell (Thomas), ‘The History of Improved Short-Horn, or Durham Cattle.’ Newcastle, 1871.
+ Bell (Thomas), ‘The History of Improved Short-Horn, or Durham
+ Cattle.’ Newcastle, 1871.
 
  Bellew (H. W.), ‘Kashmir and Kashghar.’ London, 1875.
 
@@ -2695,7 +2749,8 @@ AUTHORITIES QUOTED.[3405]
 
  Bent (J. T.), ‘The Cyclades.’ London, 1885.
 
- Bérenger-Féraud, ‘Le mariage chez les Nègres Sénégambiens;’ in ‘Revue d’Anthropologie,’ ser. ii., vol. vi. Paris, 1883.
+ Bérenger-Féraud, ‘Le mariage chez les Nègres Sénégambiens;’ in
+ ‘Revue d’Anthropologie,’ ser. ii., vol. vi. Paris, 1883.
 
  Bernhöft (Franz), ‘Verwandtschaftsnamen und Eheformen der nordamerikanischen Volksstämme.’ Rostock, 1888.
 
@@ -2707,7 +2762,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Natalité (démographie);’ in ‘Dict, encycl. sci. med.,’ ser. ii., vol. xi. Paris, 1875.
 
- Beukemann (Wilhelm), ‘Ein Beitrag zur Untersuchung über die Vertheilung der Geburten nach Monaten.’ Göttingen, 1881.
+ Beukemann (Wilhelm), ‘Ein Beitrag zur Untersuchung über die
+ Vertheilung der Geburten nach Monaten.’ Göttingen, 1881.
 
  Bickmore (A. S.), ‘Travels in the East Indian Archipelago.’ London,
  1868.
@@ -2718,7 +2774,8 @@ AUTHORITIES QUOTED.[3405]
 
  Blumentritt (Ferd.), ‘Versuch einer Ethnographic der Philippinen.’ Petermann’s ‘Mittheilungen,’ Ergänzungsheft, no. 67. Gotha, 1882.
 
- Bluntschli (J. C.), ‘Staats-und Rechtsgeschichte der Stadt und Landschaft Zürich.’ 2 vols. Zürich, 1838.
+ Bluntschli (J. C.), ‘Staats-und Rechtsgeschichte der Stadt und
+ Landschaft Zürich.’ 2 vols. Zürich, 1838.
 
  Bock (Carl), ‘The Head-Hunters of Borneo.’ London, 1881.
 
@@ -2791,7 +2848,8 @@ AUTHORITIES QUOTED.[3405]
 
  Burton (R. F.), ‘Abeokuta and the Camaroons Mountains.’ 2 vols. London, 1863.
 
- Burton (R. F.), ‘The City of the Saints and across the Rocky Mountains to California.’ London, 1861.
+ Burton (R. F.), ‘The City of the Saints and across the Rocky
+ Mountains to California.’ London, 1861.
 
  —— ‘First Footsteps in East Africa.’ London, 1856.
 
@@ -2823,11 +2881,13 @@ AUTHORITIES QUOTED.[3405]
 
  Campbell (John), ‘A Personal Narrative of Thirteen Years’ Service amongst the Wild Tribes of Khondistan.‘ London, 1864.
 
- Camper (Petrus), ‘Kleinere Schriften die Arzneykunst und Naturgeschichte betreffend.’ Trans. 3 vols. Leipzig, 1784-90.
+ Camper (Petrus), ‘Kleinere Schriften die Arzneykunst und
+ Naturgeschichte betreffend.’ Trans. 3 vols. Leipzig, 1784-90.
 
  Carpentier (Adrien), ‘Traité théoretique et pratique du divorce.’ Paris, 1885.
 
- Carr (William), ‘The History of the Rise and Progress of the Killerby, Studley, and Warlaby Herds of Shorthorns.’ London, 1867.
+ Carr (William), ‘The History of the Rise and Progress of the
+ Killerby, Studley, and Warlaby Herds of Shorthorns.’ London, 1867.
 
  Carver (J.), ‘Travels through the Interior Parts of North America.’ London, 1781.
 
@@ -2839,7 +2899,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Reseminnen;’ in ‘Helsingfors Morgonblad,’ 1843.
 
- Catlin (George), ‘Illustrations of the Manners, Customs, and Condition of the North American Indians.’ 2 vols. London, 1876.
+ Catlin (George), ‘Illustrations of the Manners, Customs, and
+ Condition of the North American Indians.’ 2 vols. London, 1876.
 
  —— ‘Last Rambles amongst the Indians of the Rocky Mountains and the Andes.’ Edinburgh and London, 1877.
 
@@ -2849,7 +2910,8 @@ AUTHORITIES QUOTED.[3405]
 
  Chapman (J.), ‘Travels in the Interior of South Africa.’ 2 vols. London, 1868.
 
- Chavanne (Josef), ‘Reisen und Forschungen im alten und neuen Kongostaate.’ Jena, 1887.
+ Chavanne (Josef), ‘Reisen und Forschungen im alten und neuen
+ Kongostaate.’ Jena, 1887.
 
  —— ‘Die Sahara.’ Vienna, Pest, and Leipzig, 1879.
 
@@ -2985,7 +3047,8 @@ AUTHORITIES QUOTED.[3405]
 
  Dubois (J. A.), ‘A Description of the Character, Manners, and Customs of the People of India.’ Trans. ed. by G. U.  Pope. Madras, 1862.
 
- Du Chaillu (P. B.), ‘Explorations and Adventures in Equatorial Africa.’ London, 1861.
+ Du Chaillu (P. B.), ‘Explorations and Adventures in Equatorial
+ Africa.’ London, 1861.
 
  —— ‘A Journey to Ashango-Land.’ London, 1867.
 
@@ -3047,7 +3110,8 @@ AUTHORITIES QUOTED.[3405]
  Küsten des Berings-Meeres;’ in ‘Zeitschr. f. Ethnol.,’ vol. iii.
  Berlin, 1871.
 
- Erskine (J. E.), ‘Journal of a Cruise among the Islands of the Western Pacific.’ London, 1853.
+ Erskine (J. E.), ‘Journal of a Cruise among the Islands of the
+ Western Pacific.’ London, 1853.
 
  Escayrac de Lauture (d'), ‘Die afrikanische Wüste.’ Trans. Leipzig,
  1867.
@@ -3095,7 +3159,8 @@ AUTHORITIES QUOTED.[3405]
 
  Forbes (F. E.), ‘Dahomey and the Dahomans.’ 2 vols. London, 1851.
 
- Forbes (H. O.), ‘A Naturalist’s Wanderings in the Eastern Archipelago.’ London, 1885.
+ Forbes (H. O.), ‘A Naturalist’s Wanderings in the Eastern
+ Archipelago.’ London, 1885.
 
  Foreman (John), ‘The Philippine Islands.’ London, 1890.
 
@@ -3120,7 +3185,8 @@ AUTHORITIES QUOTED.[3405]
 
  Friedberg (Emil), ‘Das Recht der Eheschliessung in seiner geschichtlichen Entwicklung.’ Leipzig, 1865.
 
- Friedrichs (Karl), ‘Ueber den Ursprung des Matriarchats;’ in ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. viii. Stuttgart, 1889.
+ Friedrichs (Karl), ‘Ueber den Ursprung des Matriarchats;’ in
+ ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. viii. Stuttgart, 1889.
 
  Fries (Th. M.), ‘Grönland, dess natur och innevånare.’ Upsal, 1872.
 
@@ -3217,7 +3283,8 @@ AUTHORITIES QUOTED.[3405]
 
  Gray (J. H.), ‘China: a History of the Laws, Manners, and Customs of the People.’ 2 vols. London, 1878.
 
- Grey (George), ‘Journals of Two Expeditions of Discovery in North-West and Western Australia.’ 2 vols. London, 1841.
+ Grey (George), ‘Journals of Two Expeditions of Discovery in
+ North-West and Western Australia.’ 2 vols. London, 1841.
 
  Griffis (W. E.), ‘The Mikado’s Empire.’ New York, 1883.
 
@@ -3247,7 +3314,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Indische Reisebriefe.’ Berlin, 1884.
 
- Hale (Horatio), ‘The Klamath Nation;’ in ‘Science: A Weekly Newspaper of all the Arts and Sciences,’ vol. xix. New York, 1892.
+ Hale (Horatio), ‘The Klamath Nation;’ in ‘Science: A Weekly
+ Newspaper of all the Arts and Sciences,’ vol. xix. New York, 1892.
 
  Hall (C. F.), ‘Arctic Researches and Life among the Esquimaux.’ New York, 1865.
 
@@ -3255,12 +3323,14 @@ AUTHORITIES QUOTED.[3405]
 
  Hamilton (Alex.), ‘A New Account of the East Indies;’ in Pinkerton, ‘Collection of Voyages and Travels,’ vol. viii. London, 1811.
 
- Hanotau (A.) and Letourneux (A.), ‘La Kabylie et les coutumes Kabyles.’ 3 vols. Paris, 1873.
+ Hanotau (A.) and Letourneux (A.), ‘La Kabylie et les coutumes
+ Kabyles.’ 3 vols. Paris, 1873.
 
  Hardisty (W. L.), ‘The Loucheux Indians;’ in ‘Smithsonian Report,’
  1866. Washington.
 
- Harkness (H.), ‘A Description of a Singular Aboriginal Race Inhabiting the Neilgherry Hills.’ London, 1832.
+ Harkness (H.), ‘A Description of a Singular Aboriginal Race
+ Inhabiting the Neilgherry Hills.’ London, 1832.
 
  Harmon (D. W.), ‘A Journal of Voyages and Travels in the Interior of North America.’ Andover, 1820.
 
@@ -3272,7 +3342,8 @@ AUTHORITIES QUOTED.[3405]
 
  Haushofer (Max), ‘Lehr-und Handbuch der Statistik.’ Vienna, 1882.
 
- Hawkesworth (John), ‘An Account of Voyages in the Southern Hemisphere.’ 3 vols. London, 1773.
+ Hawkesworth (John), ‘An Account of Voyages in the Southern
+ Hemisphere.’ 3 vols. London, 1773.
 
  Haxthausen (A. von), ‘The Russian Empire.’ Trans. 2 vols. London,
  1856.
@@ -3285,7 +3356,8 @@ AUTHORITIES QUOTED.[3405]
 
  Hearne (S.), ‘A Journey from Prince of Wales’s Fort to the Northern Ocean.’ Dublin, 1796.
 
- Heikel (A. O.), ‘Strapatser och etnografiska forskningar;’ in ‘Helsingfors Dagblad,’ 1881.
+ Heikel (A. O.), ‘Strapatser och etnografiska forskningar;’ in
+ ‘Helsingfors Dagblad,’ 1881.
 
  Hellwald (F. von), ‘Die menschliche Familie.’ Leipzig, 1889.
 
@@ -3343,11 +3415,13 @@ AUTHORITIES QUOTED.[3405]
 
  Houzeau (J. C.), ‘Études sur les facultés mentales des animaux comparées à celles de l’homme.’ 2 vols. Mons, 1872.
 
- Howitt (A. W.), ‘Australian Group Relations;’ in ‘Smithsonian Report,’ 1883. Washington.
+ Howitt (A. W.), ‘Australian Group Relations;’ in ‘Smithsonian
+ Report,’ 1883. Washington.
 
  Huc (E. R.), ‘Travels in Tartary, Thibet and China, during the Years 1844-1846.’ Trans. 2 vols. London [1852].
 
- Huebschmann (H.), ‘Ueber die persische Verwandtenheirath;’ in ‘Zeitschrift der Deutschen Morgenländischen Gesellschaft,’ vol. xliii. Leipzig, 1889.
+ Huebschmann (H.), ‘Ueber die persische Verwandtenheirath;’ in
+ ‘Zeitschrift der Deutschen Morgenländischen Gesellschaft,’ vol. xliii. Leipzig, 1889.
 
  Humboldt (A. von), ‘Personal Narrative of Travels to the Equinoctial Regions of the New Continent.’ Trans. 7 vols. London, 1814-1829.
 
@@ -3378,7 +3452,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘περὶ τοῦ Πυῤῥου κλήρου.’
 
- Jacobs (Friedrich), ‘Vermischte Schriften.’ 8 vols. Gotha and Leipzig, 1823-44.
+ Jacobs (Friedrich), ‘Vermischte Schriften.’ 8 vols. Gotha and
+ Leipzig, 1823-44.
 
  Jacobs (Joseph), ‘Studies in Jewish Statistics.’ London, 1891.
 
@@ -3411,7 +3486,8 @@ AUTHORITIES QUOTED.[3405]
 
  Josephus, ‘Ἰουδαῖκῆς ἁλωσεώς λόγοι ζ.’
 
- ‘Journal of the Anthropological Institute of Great Britain and Ireland (The).’ London.
+ ‘Journal of the Anthropological Institute of Great Britain and
+ Ireland (The).’ London.
 
  —— of the Asiatic Society of Bengal.’ Calcutta.
 
@@ -3493,7 +3569,8 @@ AUTHORITIES QUOTED.[3405]
 
  Kolben (Peter), ‘The Present State of the Cape of Good Hope.’ Trans. 2 vols. London, 1731.
 
- Koppenfels (Hugo von), ‘Meine Jagden auf Gorillas;’ in ‘Die Gartenlaube.’ Leipzig, 1877.
+ Koppenfels (Hugo von), ‘Meine Jagden auf Gorillas;’ in ‘Die
+ Gartenlaube.’ Leipzig, 1877.
 
  ‘Korân (The).’ Trans. by J. M.  Rodwell. London, 1876.
 
@@ -3524,7 +3601,8 @@ AUTHORITIES QUOTED.[3405]
 
  Krieger (Eduard), ‘Die Menstruation.’ Berlin, 1869.
 
- ‘Kritische Vierteljahresschrift für Gesetzgebung und Rechtswissenschaft.’ Munich and Leipzig.
+ ‘Kritische Vierteljahresschrift für Gesetzgebung und
+ Rechtswissenschaft.’ Munich and Leipzig.
 
  Kubray (J.), ‘Ethnographische Beiträge zur Kenntniss der
  Karolinischen Inselgruppe und Nachbarschaft. Heft I.: Die socialen
@@ -3578,7 +3656,8 @@ AUTHORITIES QUOTED.[3405]
 
  Lecky (W. E.  H. ), ‘History of European Morals from Augustus to Charlemagne.’ 2 vols. London, 1877.
 
- Leguével de Lacombe (B. F.), ‘Voyage à Madagascar et aux Iles Comores.’ 2 vols. Paris, 1840.
+ Leguével de Lacombe (B. F.), ‘Voyage à Madagascar et aux Iles
+ Comores.’ 2 vols. Paris, 1840.
 
  Le Mesurier (C. J.  R. ), ‘The Veddás of Ceylon;’ in ‘Jour. Roy. As. Soc. Ceylon Branch,’ vol. ix. Colombo, 1887.
 
@@ -3620,11 +3699,14 @@ AUTHORITIES QUOTED.[3405]
 
  Livingstone (David), ‘Missionary Travels and Researches in South Africa,’ London, 1857.
 
- Lobo (Jerome), ‘A Voyage to Abyssinia.’ Trans.; in Pinkerton, ‘Collection of Voyages and Travels,’ vol. xv. London, 1814.
+ Lobo (Jerome), ‘A Voyage to Abyssinia.’ Trans.; in Pinkerton,
+ ‘Collection of Voyages and Travels,’ vol. xv. London, 1814.
 
- Longford (J. H.), ‘A Summary of the Japanese Penal Codes;’ in ‘Trans. As. Soc. Japan,’ vol. v., pt. II. Yokohama, 1877.
+ Longford (J. H.), ‘A Summary of the Japanese Penal Codes;’ in
+ ‘Trans. As. Soc. Japan,’ vol. v., pt. II. Yokohama, 1877.
 
- Lord (J. K.), ‘The Naturalist in Vancouver Island and British Columbia.’ 2 vols. London, 1866.
+ Lord (J. K.), ‘The Naturalist in Vancouver Island and British
+ Columbia.’ 2 vols. London, 1866.
 
  Lovisato (Domenico), ‘Appunti etnografici con accenni geologici
  sulla Terra del Fuoco;’ in ‘Cosmos di Guida Cora,’ vol. viii. Turin,
@@ -3632,7 +3714,8 @@ AUTHORITIES QUOTED.[3405]
 
  Low (Hugh), ‘Sarawak.’ London, 1848.
 
- Lubbock (John), ‘The Origin of Civilisation and the Primitive Condition of Man.’ London, 1889.
+ Lubbock (John), ‘The Origin of Civilisation and the Primitive
+ Condition of Man.’ London, 1889.
 
  —— ‘Prehistoric Times.’ London, 1890.
 
@@ -3711,7 +3794,8 @@ AUTHORITIES QUOTED.[3405]
 
  ‘Manu, the Laws of.’ Trans by G. Bühler. Oxford, 1886.
 
- Marquardt (J.) and Mommsen (Th.), ‘Handbuch der römischen Alterthümer.’ 7 vols. Leipzig, 1871-82.
+ Marquardt (J.) and Mommsen (Th.), ‘Handbuch der römischen
+ Alterthümer.’ 7 vols. Leipzig, 1871-82.
 
  Marsden (W.), ‘The History of Sumatra.’ London, 1811.
 
@@ -3786,11 +3870,13 @@ AUTHORITIES QUOTED.[3405]
 
  Mitchell (T. L.), ‘Three Expeditions into the Interior of Eastern Australia.’ 2 vols. London, 1839.
 
- Mittermaier (C. J.  A. ), ‘Grundsätze des gemeinen deutschen Privatrechts.’ 2 vols. Regensburg, 1847.
+ Mittermaier (C. J.  A. ), ‘Grundsätze des gemeinen deutschen
+ Privatrechts.’ 2 vols. Regensburg, 1847.
 
  Modigliani (Elio), ‘Un viaggio a Nías.’ Milan, 1890.
 
- Mohnike (O.), ‘Die Affen auf den indischen Inseln;’ in ‘Das Ausland,’ 1872. Augsburg.
+ Mohnike (O.), ‘Die Affen auf den indischen Inseln;’ in ‘Das
+ Ausland,’ 1872. Augsburg.
 
  Möller (P.), Pagels (G.), and Gleerup (E.), ‘Tre år i Kongo.’ 2 vols. Stockholm, 1887-88.
 
@@ -3813,7 +3899,9 @@ AUTHORITIES QUOTED.[3405]
  Morgan (L. H.), ‘Ancient Society.’ London, 1877.
 
  —— ‘Houses and House-life of the American Aborigines.’
- ‘U. S. Geograph. and Geolog. Survey of the Rocky Mountain Region:—Contributions to North American Ethnology,’ vol. iv. Washington, 1881.
+ ‘U. S. Geograph. and Geolog. Survey of the Rocky Mountain
+ Region:—Contributions to North American Ethnology,’ vol. iv.
+ Washington, 1881.
 
  —— ‘League of the Ho-de'-no-sau-nee, or Iroquois.’ Rochester, 1851.
 
@@ -3874,13 +3962,15 @@ AUTHORITIES QUOTED.[3405]
 
  Nicolaus Damascenus, ‘Ἐθῶν συναγωγή.’
 
- Niebuhr (Carsten), ‘Travels in Arabia.’ Trans.; in Pinkerton, ‘Collection of Voyages and Travels,’ vol. x. London, 1811.
+ Niebuhr (Carsten), ‘Travels in Arabia.’ Trans.; in Pinkerton,
+ ‘Collection of Voyages and Travels,’ vol. x. London, 1811.
 
  Nieuhoff (Jan), ‘Voyages and Travels into Brazil.’ Trans.; in
  Pinkerton, ‘Collection of Voyages and Travels,’ vol. xiv. London,
  1813.
 
- Nordenskiöld (A. E.), ‘Den andra Dicksonska expeditionen till Grönland.’ Stockholm, 1885.
+ Nordenskiöld (A. E.), ‘Den andra Dicksonska expeditionen till
+ Grönland.’ Stockholm, 1885.
 
  —— ‘Vegas färd kring Asien och Europa.’ 2 vols. Stockholm, 1880-81.
 
@@ -3975,7 +4065,8 @@ AUTHORITIES QUOTED.[3405]
 
  Poole (F.), ‘Queen Charlotte Islands.’ London, 1872.
 
- Porthan (H. G.), ‘Anmärkningar rörande Finska Folkets läge och tillstånd;’ in ‘Kongliga Vitterhets, Historie och Antiquitets Academiens Handlingar,’ vol. iv. Stockholm, 1795.
+ Porthan (H. G.), ‘Anmärkningar rörande Finska Folkets läge och tillstånd;’ in ‘Kongliga Vitterhets, Historie och Antiquitets
+ Academiens Handlingar,’ vol. iv. Stockholm, 1795.
 
  Post (A H.), ‘Afrikanische Jurisprudenz.’ 2 vols. Oldenburg and Leipzig, 1887.
 
@@ -4003,7 +4094,8 @@ AUTHORITIES QUOTED.[3405]
 
  Prejevalsky (N.), ‘From Kulja, across the Tian Shan to Lob-nor.’ Trans. London, 1879.
 
- —— ‘Mongolia, the Tangut Country and the Solitudes of Northern Tibet.’ Trans. 2 vols. London, 1876.
+ —— ‘Mongolia, the Tangut Country and the Solitudes of Northern
+ Tibet.’ Trans. 2 vols. London, 1876.
 
  Prescott (W. H.), ‘History of the Conquest of Peru.’ London, 1878.
 
@@ -4049,11 +4141,13 @@ AUTHORITIES QUOTED.[3405]
 
  Reclus (Élisée), ‘Nouvelle géographie universelle.’ _In progress._ Paris, 1875, &c.
 
- Redhouse (J. W.), ‘Notes on Prof. E. B.  Tylor’s “Arabian Matriarchate.”‘ [London, 1884.]
+ Redhouse (J. W.), ‘Notes on Prof. E. B.  Tylor’s “Arabian
+ Matriarchate.”‘ [London, 1884.]
 
  'Registrar-General of Births, Deaths, and Marriages in England, Annual Report of the.’ London.
 
- Regnard (J. F.), ‘A Journey to Lapland.’ Trans.; in Pinkerton, ‘Collection of Voyages and Travels,’ vol. i. London, 1808.
+ Regnard (J. F.), ‘A Journey to Lapland.’ Trans.; in Pinkerton,
+ ‘Collection of Voyages and Travels,’ vol. i. London, 1808.
 
  Reich (Eduard), ‘Geschichte, Natur-und Gesundheitslehre des ehelichen Lebens.’ Cassel, 1864.
 
@@ -4091,7 +4185,8 @@ AUTHORITIES QUOTED.[3405]
 
  Ritter (Bernhard), ‘Philo und die Halacha.’ Leipzig, 1879.
 
- Ritter (Carl), ‘Die Erdkunde im Verhältniss zur Natur und zur Geschichte des Menschen, oder allgemeine vergleichende Geographie.’ 19 vols. Berlin, 1822-59.
+ Ritter (Carl), ‘Die Erdkunde im Verhältniss zur Natur und zur
+ Geschichte des Menschen, oder allgemeine vergleichende Geographie.’ 19 vols. Berlin, 1822-59.
 
  Rochon (A. M.), ‘A Voyage to Madagascar and the East Indies.’ Trans.;
  in Pinkerton, ‘Collection of Voyages and Travels,’ vol. xvi. London,
@@ -4202,7 +4297,9 @@ AUTHORITIES QUOTED.[3405]
 
  Schomburgk (Robert H.), ‘Journal of an Expedition from Pirara to the Upper Corentyne;’ in ‘Jour. Roy. Geo. Soc.,’ vol. xv. London, 1845.
 
- Schoolcraft (H. R.), ‘Historical and Statistical Information Respecting the History, Condition, and Prospects of the Indian Tribes of the United States’ (the title-pages of vols. iv.-vi. read: ‘Archives of Aboriginal Knowledge,’ &c.). 6 vols. Philadelphia,
+ Schoolcraft (H. R.), ‘Historical and Statistical Information
+ Respecting the History, Condition, and Prospects of the Indian
+ Tribes of the United States’ (the title-pages of vols. iv.-vi. read: ‘Archives of Aboriginal Knowledge,’ &c.). 6 vols. Philadelphia,
  1851-60.
 
  —— ‘The Indian in his Wigwam.’ New York, 1848.
@@ -4228,7 +4325,8 @@ AUTHORITIES QUOTED.[3405]
 
  ‘Science. An Illustrated Journal.’ Cambridge (Mass.).
 
- Sebright (J. S.), ‘The Art of Improving the Breeds of Domestic Animals.’ London, 1809.
+ Sebright (J. S.), ‘The Art of Improving the Breeds of Domestic
+ Animals.’ London, 1809.
 
  Seemann (B.), ‘Narrative of the Voyage of _Herald_ during the Years 1845-1851.’ 2 vols. London, 1853.
 
@@ -4302,11 +4400,13 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Observations on the Archaeology and Ethnology of Nicaragua;’ in ‘Trans. American Ethn. Soc.,’ vol. iii. pt. i. New York, 1853.
 
- Starcke (C. N.), ‘The Primitive Family in its Origin and Development.’ London, 1889.
+ Starcke (C. N.), ‘The Primitive Family in its Origin and
+ Development.’ London, 1889.
 
  Starkweather (G. B.), ‘The Law of Sex.’ London, 1883.
 
- Stavorinus (J. S.), ‘Account of Java and Batavia.’ Trans.; in Pinkerton, ‘Collection of Voyages and Travels,’ vol. xi. London, 1812.
+ Stavorinus (J. S.), ‘Account of Java and Batavia.’ Trans.; in
+ Pinkerton, ‘Collection of Voyages and Travels,’ vol. xi. London, 1812.
 
  Steele (Arthur), ‘The Law and Custom of Hindoo Castes.’ London, 1868.
 
@@ -4314,7 +4414,8 @@ AUTHORITIES QUOTED.[3405]
 
  Steller (G. W.), ‘Beschreibung von dem Lande Kamtschatka.’ Frankfurt and Leipzig, 1774.
 
- Stephens (Edward), ‘The Aborigines of Australia;’ in ‘Jour. & Proceed. Roy. Soc. N. S.  Wales,’ vol. xxiii. Sydney and London, 1889.
+ Stephens (Edward), ‘The Aborigines of Australia;’ in ‘Jour. &
+ Proceed. Roy. Soc. N. S.  Wales,’ vol. xxiii. Sydney and London, 1889.
 
  Stewart (R.), ‘Notes on Northern Cachar;’ in ‘Jour. As. Soc. Bengal,’ vol. xxiv. Calcutta, 1855.
 
@@ -4417,9 +4518,11 @@ AUTHORITIES QUOTED.[3405]
 
  Vancouver (G.), ‘A Voyage of Discovery to the North Pacific Ocean, and round the World.’ 3 vols. London, 1798.
 
- ‘Verhandlungen der Berliner Gesellschaft für Anthropologie, Ethnologie und Urgeschichte.’ Berlin.
+ ‘Verhandlungen der Berliner Gesellschaft für Anthropologie,
+ Ethnologie und Urgeschichte.’ Berlin.
 
- Virchow (Rudolf), ‘Untersuchungen über die Entwickelung des Schädelgrundes im gesunden und krankhaften Zustande.’ Berlin, 1857.
+ Virchow (Rudolf), ‘Untersuchungen über die Entwickelung des
+ Schädelgrundes im gesunden und krankhaften Zustande.’ Berlin, 1857.
 
  —— ‘The Veddás of Ceylon.’ Trans.; in ‘Jour. Roy. As. Soc. Ceylon Branch,’ vol. ix. Colombo, 1888.
 
@@ -4480,7 +4583,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Die deutschen Frauen in dem Mittelalter.’ 2 vols. Vienna, 1882.
 
- Weismann (Aug.), ‘Essays upon Heredity and Kindred Biological Problems.’ Trans. Oxford, 1889.
+ Weismann (Aug.), ‘Essays upon Heredity and Kindred Biological
+ Problems.’ Trans. Oxford, 1889.
 
  ‘Westgöta-Lagen. Codex Recentior;’ in H. S.  Collin and C. J.
  Schlyter, ‘Corpus Juris Sueo-Gotorum Antiqui,’ vol. i. Stockholm,
@@ -4505,7 +4609,8 @@ AUTHORITIES QUOTED.[3405]
 
  —— ‘Over de primitieve vormen van het huwelijk en den oorsprong van het gezin;’ in ‘De Indische Gids,’ 1880, vol. ii. and 1881, vol. ii. Amsterdam.
 
- Wilkens (Cl.), ‘Moralstatistiken og den frie Vilje;’ in ‘Nationalökonomist Tidsskrift,’ vol. xvi. Copenhagen, 1880.
+ Wilkens (Cl.), ‘Moralstatistiken og den frie Vilje;’ in
+ ‘Nationalökonomist Tidsskrift,’ vol. xvi. Copenhagen, 1880.
 
  Wilkes (Charles), ‘Narrative of the United States Exploring
  Expedition during the Years 1838-1842.’ 5 vols. Philadelphia and
@@ -4540,14 +4645,16 @@ AUTHORITIES QUOTED.[3405]
 
  Woldt (A.), ‘Capitain Jacobsen’s Reise an der Nordwestküste Amerikas 1881-1883.’ Leipzig, 1884.
 
- Wolkov (Théodore), ‘Rites et usages nuptiaux en Ukraine;’ in ‘L’Anthropologie,’ vols. ii.-iii. Paris.
+ Wolkov (Théodore), ‘Rites et usages nuptiaux en Ukraine;’ in
+ ‘L’Anthropologie,’ vols. ii.-iii. Paris.
 
  Wood (J. G.), ‘The Illustrated Natural History.’ 3 vols. London,
  1861-1863.
 
  —— ‘The Natural History of Man.’ 2 vols. London, 1868-70.
 
- Woods (J. D.), ‘The Native Tribes of South Australia with an Introductory Chapter by J. D.  W. Adelaide, 1879.
+ Woods (J. D.), ‘The Native Tribes of South Australia with an
+ Introductory Chapter by J. D.  W. Adelaide, 1879.
 
  Wright (Thomas), ‘Womankind in Western Europe, from the Earliest Times to the Seventeenth Century.’ London, 1869.
 
@@ -4567,9 +4674,11 @@ AUTHORITIES QUOTED.[3405]
 
  Zimmer (Heinrich), ‘Altindisches Leben.’ Berlin, 1879.
 
- Zimmermann (W. F.  A. ), ‘Die Inseln des indischen und Stillen Meeres.’ 3 vols. Berlin, 1863-65.
+ Zimmermann (W. F.  A. ), ‘Die Inseln des indischen und Stillen
+ Meeres.’ 3 vols. Berlin, 1863-65.
 
- Zmigrodzki (M. von), ‘Die Mutter bei den Völkern des arischen Stammes.’ Munich, 1886.
+ Zmigrodzki (M. von), ‘Die Mutter bei den Völkern des arischen
+ Stammes.’ Munich, 1886.
 
 INDEX
 
@@ -11078,9 +11187,11 @@ _René de Kérallain, in_ =Revue générale du Droit, de la Législation et de l
 
 “M. Westermarck s’est trouvé du coup écrire un livre qui s’est placé au premier rang du genre, qui a surpris ses contradicteurs et qui déjà fait autorité.... Selon nous, ce livre doit faire époque.”
 
-_Prof. Lujo Brentano, in_ =Zeitschrift für Social und Wirthschaftsgeschichte=, 1893.
+_Prof. Lujo Brentano, in_ =Zeitschrift für Social und
+Wirthschaftsgeschichte=, 1893.
 
-“Ein Werk von erstaunlicher Gelehrsamkeit und ungewöhnlichem Scharfsinn.... Voll und ganz stimme ich Alfred R. Wallace bei.”
+“Ein Werk von erstaunlicher Gelehrsamkeit und ungewöhnlichem
+Scharfsinn.... Voll und ganz stimme ich Alfred R. Wallace bei.”
 
 FOOTNOTES:
 
@@ -11184,7 +11295,8 @@ Hermann Müller’s ‘Am Neste.'
 
 [48] _Ibid._, pp. 218, 214.
 
-[49] v. Koppenfells, ‘Meine Jagden auf Gorillas,’ in ‘Die Gartenlaube,’ 1877, pp. 418, _et seq._
+[49] v. Koppenfells, ‘Meine Jagden auf Gorillas,’ in ‘Die
+Gartenlaube,’ 1877, pp. 418, _et seq._
 
 [50] Savage, ‘On _Troglodytes Niger_,’ in ‘Boston Journal of Natural History,’ vol. iv. p. 385.
 
@@ -11232,7 +11344,8 @@ Hermann Müller’s ‘Am Neste.'
 
 [71] Emerson Tennent, ‘Ceylon,’ vol. ii. p. 441.
 
-[72] Rosset, ‘On the Maldive Islands,’ in ‘Journal of the Anthropological Institute,’ vol. xvi. pp. 168, _et seq._
+[72] Rosset, ‘On the Maldive Islands,’ in ‘Journal of the
+Anthropological Institute,’ vol. xvi. pp. 168, _et seq._
 
 [73] Stewart, ‘Notes on Northern Cachar,’ in ‘Journal of the Asiatic Society of Bengal,’ vol. xxiv. p. 614.
 
@@ -11316,7 +11429,8 @@ Siebold, ‘Die Aino auf Yesso,’ p. 31. Gray, ‘China,’ vol. ii. p. 304.
 
 [110] Bock, ‘Temples and Elephants,’ p. 186.
 
-[111] Erman, ‘Ethnographische Wahmehmungen an den Küsden des Berings-Meeres,’ in ‘Zeitschrift für Ethnologie,’ vol. iii. p. 162.
+[111] Erman, ‘Ethnographische Wahmehmungen an den Küsden des
+Berings-Meeres,’ in ‘Zeitschrift für Ethnologie,’ vol. iii. p. 162.
 
 [112] Harkness, ‘The Neilgherry Hills,’ p. 116.
 
@@ -11328,27 +11442,33 @@ Siebold, ‘Die Aino auf Yesso,’ p. 31. Gray, ‘China,’ vol. ii. p. 304.
 
 [116] _Ibid._, p. 103.
 
-[117] St. John, ‘Wild Tribes of the North-West Coast of Borneo,’ in ‘Transactions of the Ethnological Society,’ new series, vol. ii. p.237. Low, ‘Sarawak,’ p. 195. Wilken, ‘Plechtigheden en gebruiken bij verlovingen en huwelijken bij de volken van den Indischen Archipel,’ in ‘Bijdragen tot de taal-, land-en volkenkunde van Nederlandsch-Indië,’ ser. v. vol. iv. p. 442.
+[117] St. John, ‘Wild Tribes of the North-West Coast of Borneo,’ in ‘Transactions of the Ethnological Society,’ new series, vol. ii. p.237. Low, ‘Sarawak,’ p. 195. Wilken, ‘Plechtigheden en gebruiken bij verlovingen en huwelijken bij de volken van den Indischen
+Archipel,’ in ‘Bijdragen tot de taal-, land-en volkenkunde van
+Nederlandsch-Indië,’ ser. v. vol. iv. p. 442.
 
 [118] Cook, ‘Voyage to the Pacific Ocean,’ vol. ii. p. 157.
 
 [119] Lewin, ‘Wild Races of South-Eastern India,’ p. 202.
 
-[120] v. Zmigrodzki, ‘Die Mutter bei den Völkern des arischen Stammes,’ pp. 246-248. _Cf._ Man, ‘On the Aboriginal Inhabitants of the Andaman Islands,’ in ‘Jour. Anthr. Inst.,’ vol. xii. p.81 (Andamanese).
+[120] v. Zmigrodzki, ‘Die Mutter bei den Völkern des arischen
+Stammes,’ pp. 246-248. _Cf._ Man, ‘On the Aboriginal Inhabitants of the Andaman Islands,’ in ‘Jour. Anthr. Inst.,’ vol. xii. p.81 (Andamanese).
 
 [121] Powers, _loc. cit._ p. 239.
 
 [122] Schoolcraft,‘Archives of Aboriginal Knowledge,’ vol. v. p.  272.
 
 [123] Wagner, ‘Handwörterbuch der Physiologie,’ vol. iv. p. 862.
-Gruenhagen, ‘Lehrbuch der Physiologie,’ vol. iii. p. 528. _Cf._ Haycraft, ‘Some Physiological Results of Temperature Variations,’ in ‘Transactions of the Royal Society of Edinburgh,’ vol. xxix. p. 130.
+Gruenhagen, ‘Lehrbuch der Physiologie,’ vol. iii. p. 528. _Cf._
+Haycraft, ‘Some Physiological Results of Temperature Variations,’ in
+‘Transactions of the Royal Society of Edinburgh,’ vol. xxix. p. 130.
 
 [124] Janke, ‘Die willkürliche Hervorbringung des Geschlechts,’ pp.
 220-222.
 
 [125] Gruenhagen, vol. iii. p. 528.
 
-[126] Thus, the bat pairs in January and February (Brehm, ‘Thierleben,’ vol. i. p.  299); the wild camel in the desert to the east of Lake Lob-nor from the middle of January nearly to the end of February (Prejevalsky ‘From Kulja to Lob-nor,’ p. 91); the _Canis Azarae_ and the Indian bison in winter (Rengger, _loc. cit._ p. 147).
+[126] Thus, the bat pairs in January and February (Brehm,
+‘Thierleben,’ vol. i. p.  299); the wild camel in the desert to the east of Lake Lob-nor from the middle of January nearly to the end of February (Prejevalsky ‘From Kulja to Lob-nor,’ p. 91); the _Canis Azarae_ and the Indian bison in winter (Rengger, _loc. cit._ p. 147).
 (Forsyth, ‘The Highlands of Central India,’ p. 108); the wild-cat and the fox, in February (Brehm, ‘Thierleben,’ vol. i. pp. 453, 662); the weasel, in March (_ibid._, vol. ii. p. 84); the kulan, from May to July (_ibid._, vol. iii. p. 19); the musk-ox, at the end of August (_ibid._, vol. iii. p. 377); the elk, in the Baltic provinces, at the end of August, and, in Asiatic Russia, in September or October (_ibid._, vol. iii. p. 111); the wild yak in Tibet, in September (Prejevalsky, ‘Mongolia,’ vol. ii. p. 192); the reindeer in Norway, at the end of September (Brehm, vol. iii. p. 123); the badger, in October (_ibid._, vol. ii. p. 149); the _Capra pyrenaica_, in November (_ibid._, vol. iii. p. 311); the chamois, the musk-deer, and the orongo-antelope, in November and December (_ibid._, vol. iii. pp. 274, 95. Prejevalsky, ‘Mongolia,’ vol. ii. p. 205); the wolf, from the end of December to the middle of February (Brehm, vol. i. p. 534).
 
 [127] Brehm, vol. iii. pp. 275, 302. Prejevalsky, ‘Mongolia,’ vol. ii. pp. 199, 206.
@@ -11469,7 +11589,8 @@ Wappäus, _loc. cit._ vol. i. p.  237.
 
 [183] Oldfield, in ‘Trans. Ethn. Soc.,’ N. S.  vol. iii. pp. 269, _et seq._
 
-[184] Darwin, ‘The Variation of Animals and Plants under Domestication,’ vol. ii. p. 255.
+[184] Darwin, ‘The Variation of Animals and Plants under
+Domestication,’ vol. ii. p. 255.
 
 [185] Wappäus, _loc. cit._ vol. i. p.  247.
 
@@ -11542,11 +11663,13 @@ _et seq._ Von Hellwald, ‘Die menschliche Familie,’ p. 207: ‘Was später de
 [218] Bailey, ‘The Wild Tribes of the Veddahs of Ceylon,’ in ‘Trans.
 Ethn. Soc.,’ N. S.  vol. ii. p. 281.
 
-[219] Stirling, ‘Residence in Tierra del Fuego,’ in ‘The South American Missionary Magazine,’ vol. iv. p. 11.
+[219] Stirling, ‘Residence in Tierra del Fuego,’ in ‘The South
+American Missionary Magazine,’ vol. iv. p. 11.
 
 [220] Wilkes, _loc. cit._ vol. i. p.  124.
 
-[221] Hyades, ‘Ethnographie des Fuégiens,’ in ‘Bulletins de la Société d’Anthropologie de Paris,’ ser. iii. vol. x. p.  333.
+[221] Hyades, ‘Ethnographie des Fuégiens,’ in ‘Bulletins de la
+Société d’Anthropologie de Paris,’ ser. iii. vol. x. p.  333.
 
 [222] Bove, ‘Patagonia, Terra del Fuoco,’ p. 134. Lovisato, ‘Appunti etnografici sulla Terra del Fuoco,’ in Guido Cora’s ‘Cosmos,’ vol. viii. p. 150.
 
@@ -11560,7 +11683,8 @@ Ethn. Soc.,’ N. S.  vol. ii. p. 281.
 
 [227] Fritsch, _loc. cit._ pp. 443, _et seq._
 
-[228] Thulié, ‘Instructions sur les Bochimans,’ in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. iv. pp. 409, _et seq._ Lichtenstein, ‘Travels in Southern Africa,’ vol. i. p.  48.
+[228] Thulié, ‘Instructions sur les Bochimans,’ in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. iv. pp. 409, _et seq._ Lichtenstein,
+‘Travels in Southern Africa,’ vol. i. p.  48.
 
 [229] Lichtenstein, _loc. cit._ vol. ii. p. 194.
 
@@ -11602,7 +11726,9 @@ Ethn. Soc.,’ N. S.  vol. ii. p. 281.
 [247] Lubbock, ‘The Development of Relationships,’ in ‘Jour. Anthr.
 Inst.,’ vol. i. p.  2.
 
-[248] Bachofen, ‘Das Mutterrecht,’ pp. xxi., xx., 10. _Idem_, ‘Antiquarische Briefe,’ pp. 20, _et seq._ McLennan, _loc. cit._ pp. 92, 95. Morgan, _loc. cit._ pp. 480, 487, _et seq._ _Idem_, ‘Ancient Society,’ pp. 418, 500-502. Lubbock _loc. cit._ pp. 86, 98, 104. Bastian, _loc. cit._ p. xviii. Giraud-Teulon, _loc. cit._ p. 70. Lippert, _loc. cit._ vol. ii. p. 7.  Post, ‘Die Geschlechtsgenossenschaft der Urzeit,’ pp. 16, _et seq._ _Idem_, ‘Die Grundlagen des Rechts,’ pp. 183, _et seq._ _Idem_, ‘Studien zur Entwickelungsgeschichte des Familienrechts,’ pp. 54, _et seq._ Wilken, ‘Over de primitieve vormen van het huwelijk en den oorsprong van het gezin,’ in ‘De Indische Gids,’ 1880, vol ii. p. 611. Kohler, in ‘Zeitschrift für vergleichende Rechtswissenschaft,’ vol. iv. p.
+[248] Bachofen, ‘Das Mutterrecht,’ pp. xxi., xx., 10. _Idem_,
+‘Antiquarische Briefe,’ pp. 20, _et seq._ McLennan, _loc. cit._ pp. 92, 95. Morgan, _loc. cit._ pp. 480, 487, _et seq._ _Idem_, ‘Ancient Society,’ pp. 418, 500-502. Lubbock _loc. cit._ pp. 86, 98, 104. Bastian, _loc. cit._ p. xviii. Giraud-Teulon, _loc. cit._ p. 70. Lippert, _loc. cit._ vol. ii. p. 7.  Post, ‘Die
+Geschlechtsgenossenschaft der Urzeit,’ pp. 16, _et seq._ _Idem_, ‘Die Grundlagen des Rechts,’ pp. 183, _et seq._ _Idem_, ‘Studien zur Entwickelungsgeschichte des Familienrechts,’ pp. 54, _et seq._ Wilken, ‘Over de primitieve vormen van het huwelijk en den oorsprong van het gezin,’ in ‘De Indische Gids,’ 1880, vol ii. p. 611. Kohler, in ‘Zeitschrift für vergleichende Rechtswissenschaft,’ vol. iv. p.
 267. Engels, ‘Der Ursprung der Familie, des Privateigenthums und des
 Staats,’ p. 17. Mr. Herbert Spencer, though inferring (‘The Principles of Sociology,’ vol. i. p.  635) that even in prehistoric times promiscuity was checked by the establishment of individual connections, thinks that in the earliest stages it was but in a small degree thus qualified.
 
@@ -11616,7 +11742,8 @@ Staats,’ p. 17. Mr. Herbert Spencer, though inferring (‘The Principles of So
 
 [253] Nicolaus Damascenus, ‘Ἐθῶν συναγω γή,’ §§ 3, 14.
 
-[254] Wolkov, ‘Rites et usages nuptiaux en Ukraine,’ in ‘L’Anthropologie,’ vol. ii. p. 164.
+[254] Wolkov, ‘Rites et usages nuptiaux en Ukraine,’ in
+‘L’Anthropologie,’ vol. ii. p. 164.
 
 [255] Garcilasso de la Vega, ‘The Royal Commentaries of the Yncas,’ vol. ii. p. 443.
 
@@ -11626,7 +11753,8 @@ Staats,’ p. 17. Mr. Herbert Spencer, though inferring (‘The Principles of So
 
 [258] Poole, ‘Queen Charlotte Islands,’ p. 312.
 
-[259] Baegert, ‘The Aboriginal Inhabitants of the Californian Peninsula,’ in ‘Smithsonian Report,’ 1863, p. 368.
+[259] Baegert, ‘The Aboriginal Inhabitants of the Californian
+Peninsula,’ in ‘Smithsonian Report,’ 1863, p. 368.
 
 [260] Lubbock, _loc. cit._ pp. 87, _et seq._
 
@@ -11638,7 +11766,8 @@ Staats,’ p. 17. Mr. Herbert Spencer, though inferring (‘The Principles of So
 
 [264] Shortt, in ‘Trans. Ethn. Soc.,’ N. S.  vol. vii. p. 240.
 
-[265] Fison and Howitt, _loc. cit._ pp. 36, 51, 53. Ridley, ‘Kámilarói,’ pp. 161, _et seq._
+[265] Fison and Howitt, _loc. cit._ pp. 36, 51, 53. Ridley,
+‘Kámilarói,’ pp. 161, _et seq._
 
 [266] Schürmann, ‘The Aboriginal Tribes of Port Lincoln,’ in Wood’s ‘The Native Tribes of South Australia,’ p. 223.
 
@@ -11658,7 +11787,8 @@ Staats,’ p. 17. Mr. Herbert Spencer, though inferring (‘The Principles of So
 
 [274] Ellis, ‘Polynesian Researches,’ vol. i. p.  239.
 
-[275] Lubbock, _loc. cit._ pp. 104, et seq. Morgan in his ‘Introduction’ to Fison and Howitt’s ‘Kamilaroi and Kurnai,’ p. 10.
+[275] Lubbock, _loc. cit._ pp. 104, et seq. Morgan in his
+‘Introduction’ to Fison and Howitt’s ‘Kamilaroi and Kurnai,’ p. 10.
 Kohler, ‘Ueber das Recht der Australneger,’ in ‘Zeitschr. f. vgl.
 Rechtswiss.,’ vol. vii. p. 344. Kovalevsky, ‘Tableau des origines de la famille,’ pp. 13, _et seq._
 
@@ -11682,7 +11812,8 @@ Rechtswiss.,’ vol. vii. p. 344. Kovalevsky, ‘Tableau des origines de la fami
 
 [285] Barrow, ‘Travels in the Interior of Southern Africa,’ vol. i. p.  276.
 
-[286] Woldt, ‘Capitain Jacobsen’s Reise an der Nordwestküste Amerikas,’ pp. 20, 21, 28, _et seq._
+[286] Woldt, ‘Capitain Jacobsen’s Reise an der Nordwestküste
+Amerikas,’ pp. 20, 21, 28, _et seq._
 
 [287] Ratzel, ‘Völkerkunde,’ vol. ii. p. 430.
 
@@ -11761,7 +11892,9 @@ Bancroft, _loc. cit._ vol. i. p.  131.
 
 [323] Kotzebue, _loc. cit._ vol. iii. p. 66.
 
-[324] Meyer, ‘Die Igorrotes von Luzon,’ in ‘Verhandlungen der Berliner Gesellschaft für Anthropologie, Ethnologie und Urgeschichte,’ 1883, pp. 384, _et seq._ Blumentritt, _loc. cit_. p. 27. For other tribes of the Indian Archipelago, see Marsden, ‘The History of Sumatra,’ p. 261; and Matthes, ‘Bijdragen tot de Ethnologie van Zuid-Celebes,’ p. 6.
+[324] Meyer, ‘Die Igorrotes von Luzon,’ in ‘Verhandlungen der
+Berliner Gesellschaft für Anthropologie, Ethnologie und Urgeschichte,’ 1883, pp. 384, _et seq._ Blumentritt, _loc. cit_. p. 27. For other tribes of the Indian Archipelago, see Marsden, ‘The History of
+Sumatra,’ p. 261; and Matthes, ‘Bijdragen tot de Ethnologie van Zuid-Celebes,’ p. 6.
 
 [325] Earl, ‘Papuans,’ p. 81. Waitz-Gerland, _loc. cit._ vol. vi. p.
 629. Finsch, ‘Neu-Guinea,’ pp. 77, 82, 92, 101.
@@ -11887,7 +12020,8 @@ Inst.,’ vol. xvi. p. 358.
 
 [383] McLennan, _loc. cit._ p. 341. The case stated by Garcilasso de la Vega must, however, be excepted.
 
-[384] Lubbock, _loc. cit._ p. 132. Post, ‘Die Geschlechtsgenossenschaft der Urzeit,’ pp. 34, _et seq._ Le Bon, ‘L’homme et les sociétés,’ vol. ii. p. 292. Lippert, _loc. cit._ vol. ii. p. 17. Kohler, in ‘Zeitschr. f. vgl. Rechtswiss,’ vol. vii. p. 327.
+[384] Lubbock, _loc. cit._ p. 132. Post, ‘Die
+Geschlechtsgenossenschaft der Urzeit,’ pp. 34, _et seq._ Le Bon, ‘L’homme et les sociétés,’ vol. ii. p. 292. Lippert, _loc. cit._ vol. ii. p. 17. Kohler, in ‘Zeitschr. f. vgl. Rechtswiss,’ vol. vii. p. 327.
 
 [385] It occurs among the Kafirs (v. Weber, ‘Vier Jahre in Afrika,’ vol. ii. p. 218), several Central African peoples (Reade, _loc. cit._ p. 262. Du Chaillu, _loc. cit._ p. 47. Merolla da Sorrento, ‘Voyage to Congo,’ in Pinkerton, ‘Collection of Voyages,’ vol. xvi. p. 272.
 Waitz, _loc. cit._ vol. ii. p. 114), the Aleuts (Dall, _loc. cit._ p.
@@ -11935,7 +12069,8 @@ Soc. N. S. Wales,’ vol. xxiii. p. 404.
 
 [405] Herodotus, _loc. cit._ book iv. ch. 168.
 
-[406] Navarette, ‘The Great Empire of China,’ in Awnsham and Churchill’s ‘Collection of Voyages and Travels,’ vol. i. p.  320.
+[406] Navarette, ‘The Great Empire of China,’ in Awnsham and
+Churchill’s ‘Collection of Voyages and Travels,’ vol. i. p.  320.
 
 [407] Hamilton, ‘New Account of the East Indies,’ in Pinkerton, ‘Collection of Voyages,’ vol. viii. p. 374.
 
@@ -11946,9 +12081,12 @@ Soc. N. S. Wales,’ vol. xxiii. p. 404.
 [410] See Professor Kohler’s criticism in ‘Zeitschr. f. vgl.
 Rechtswiss.,’ vol. iv. pp. 279-287.
 
-[411] Kulischer, ‘Die communale “Zeitehe,”‘ in ‘Archiv. für Anthropologie,’ vol. xi. pp. 228, _et seq._
+[411] Kulischer, ‘Die communale “Zeitehe,”‘ in ‘Archiv. für
+Anthropologie,’ vol. xi. pp. 228, _et seq._
 
-[412] Bachofen, ‘Das Mutterrecht,’ pp. 12, 13, 17, 18, &c. Giraud-Teulon, _loc. cit._ pp. 32, &c. Kulischer, in ‘Archiv für Anthropologie,’ vol. xi. p. 223. Post, ‘Die Geschlechtsgenossenschaft,’ p. 37. Lubbock, _loc. cit._ p. 537. Wilken, in ‘De Indische Gids,’ 1880, vol. ii. p. 1196. See Schmidt, ‘Das Streit über das jus primae noctis,’ in ‘Zeitschrift für Ethnologie,’ vol. xvi. pp. 44, _et seq._
+[412] Bachofen, ‘Das Mutterrecht,’ pp. 12, 13, 17, 18, &c. Giraud-Teulon, _loc. cit._ pp. 32, &c. Kulischer, in
+‘Archiv für Anthropologie,’ vol. xi. p. 223. Post, ‘Die
+Geschlechtsgenossenschaft,’ p. 37. Lubbock, _loc. cit._ p. 537. Wilken, in ‘De Indische Gids,’ 1880, vol. ii. p. 1196. See Schmidt, ‘Das Streit über das jus primae noctis,’ in ‘Zeitschrift für Ethnologie,’ vol. xvi. pp. 44, _et seq._
 
 [413] Holub, ‘Seven Years in South Africa,’ vol. ii. pp. 160, _et seq._
 
@@ -11989,7 +12127,8 @@ Burton, ‘Mission to Gelele, King of Dahome,’ vol. ii. p. 67.
 
 [431] McLennan, _loc. cit._ p. 343.
 
-[432] Juan and Ulloa, ‘Voyage to South America,’ in Pinkerton, ‘Collection of Voyages,’ vol. xiv. p. 521.
+[432] Juan and Ulloa, ‘Voyage to South America,’ in Pinkerton,
+‘Collection of Voyages,’ vol. xiv. p. 521.
 
 [433] Regnard, _loc. cit._ p. 166.
 
@@ -12065,7 +12204,8 @@ Burton, ‘Mission to Gelele, King of Dahome,’ vol. ii. p. 67.
 
 [468] Müller, ‘Comparative Mythology,’ in ‘Oxford Essays,’ 1856, pp. 14, _et seq._ _Idem_, ‘Biographies of Words,’ p. xvi.
 
-[469] Lubbock, _loc. cit._ p. 433. _Cf._ Sayce, ‘Principles of Comparative Philology,’ p. 211.
+[469] Lubbock, _loc. cit._ p. 433. _Cf._ Sayce, ‘Principles of
+Comparative Philology,’ p. 211.
 
 [470] _Cf._ McLennan, _loc. cit._ p. 259; Macdonald, ‘Oceania,’ p. 188.
 
@@ -12119,7 +12259,8 @@ Burton, ‘Mission to Gelele, King of Dahome,’ vol. ii. p. 67.
 
 [495] Brough Smyth, _loc. cit._ vol. i. pp. 91, _et seq._
 
-[496] Eyre, ‘Journals of Expeditions of Discovery into Central Australia,’ vol. ii. p. 214.
+[496] Eyre, ‘Journals of Expeditions of Discovery into Central
+Australia,’ vol. ii. p. 214.
 
 [497] Macdonald, ‘Africana,’ vol. i. p.  143.
 
@@ -12127,7 +12268,8 @@ Burton, ‘Mission to Gelele, King of Dahome,’ vol. ii. p. 67.
 
 [499] Bridges, in ‘A Voice for South America,’ vol. xiii. p. 212.
 
-[500] Mr. A. J.  Swann, in a letter dated Kavala Island, Lake Tanganyika, December 14th, 1888.
+[500] Mr. A. J.  Swann, in a letter dated Kavala Island, Lake
+Tanganyika, December 14th, 1888.
 
 [501] Hartshorne, in ‘The Indian Antiquary,’ vol. viii. p. 320.
 According to M. Le Mesurier (‘The Veddás of Ceylon,’ in Jour. Roy. As.
@@ -12146,7 +12288,9 @@ Rechtswiss.,’ vol. ix. p. 7), however, Professor Bernhöft admits that the act
 
 [507] McLennan, _loc. cit._ p. 88.
 
-[508] See, besides the works of Bachofen and McLennan, Lubbock, _loc. cit._ pp. 151-156; Giraud-Teulon, _loc. cit._ ch. vii.-x.; _Idem_, ‘La Mère chez certains peuples de l’antiquité;’ Bastian, ‘Rechtsverhältnisse,’ pp. 183, _et seq._; Lippert, ‘Die Geschichte der Familie,’ sec. i.; _Idem_, ‘Kulturgeschichte,’ vol. ii. ch. ii.; Dargun, ‘Mutterrecht und Raubehe,’ pp. 2-9; Post, ‘Geschlechtsgenossenschaft,’ pp. 93, _et seq._; _Idem_, ‘Der Ursprung des Rechts,’ pp. 37, _et seq._; _Idem_, ‘Baustiene,’ vol. i. pp. 77, _et seq._; Starcke, ‘The Primitive Family,’ sec. i. ch. i.-v.; Wilken, in ‘De Indische Gids,’ 1881, vol. li. pp. 244-254;
+[508] See, besides the works of Bachofen and McLennan, Lubbock, _loc. cit._ pp. 151-156; Giraud-Teulon, _loc. cit._ ch. vii.-x.; _Idem_, ‘La Mère chez certains peuples de l’antiquité;’ Bastian, ‘Rechtsverhältnisse,’ pp. 183, _et seq._; Lippert, ‘Die Geschichte der Familie,’ sec. i.; _Idem_, ‘Kulturgeschichte,’ vol. ii. ch. ii.; Dargun, ‘Mutterrecht und Raubehe,’ pp. 2-9; Post,
+‘Geschlechtsgenossenschaft,’ pp. 93, _et seq._; _Idem_, ‘Der
+Ursprung des Rechts,’ pp. 37, _et seq._; _Idem_, ‘Baustiene,’ vol. i. pp. 77, _et seq._; Starcke, ‘The Primitive Family,’ sec. i. ch. i.-v.; Wilken, in ‘De Indische Gids,’ 1881, vol. li. pp. 244-254;
 Friedrichs, ‘Ueber den Ursprung des Matriarchats,’ in ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. viii. pp. 382, _et seq._; Frazer, ‘Totemism,’ pp. 70-72; Letourneau, ‘L’évolution du mariage et de la famille,’ ch. xvi.-xviii.; Wake, ‘The Development of Marriage and Kinship,’ ch. viii., _et seq._
 
 [509] _Cf._ Hale, in ‘Science,’ vol. xix. p. 30.
@@ -12239,7 +12383,8 @@ Friedrichs, ‘Ueber den Ursprung des Matriarchats,’ in ‘Zeitschr. f. vgl. R
 
 [553] Emerson Tennent, _loc. cit._ vol. ii. p. 458. Dalton, _loc. cit._ pp. 54, 57, 63 (Jyntias, Khasias, Garos). Dargun, p. 5, note.
 
-[554] Waitz, _loc. cit._ vol. ii. p. 522. _Cf._ Burton, ‘First Footsteps in East Africa,’ p. 123.
+[554] Waitz, _loc. cit._ vol. ii. p. 522. _Cf._ Burton, ‘First
+Footsteps in East Africa,’ p. 123.
 
 [555] ‘Ymer,’ vol. v. p.  169.
 
@@ -12373,7 +12518,8 @@ Schoolcraft, ‘The Indian and his Wigwam,’ p. 72.
 
 [617] Wilson, ‘The Abode of Snow,’ p. 215.
 
-[618] Bancroft, _loc. cit._ vol. i. p.  82. _Cf._ Erman, in ‘Zeitschrift für Ethnologie,’ vol. iii. p. 163.
+[618] Bancroft, _loc. cit._ vol. i. p.  82. _Cf._ Erman, in
+‘Zeitschrift für Ethnologie,’ vol. iii. p. 163.
 
 [619] Lisiansky, ‘Voyage Round the World,’ p. 83.
 
@@ -12506,7 +12652,8 @@ Waitz-Gerland, vol. vi. p. 127.
 [679] Reade, _loc. cit._ p. 547. _Cf._ Waitz, vol. ii. p. 389;
 Nachtigal, _loc. cit._ vol. i. p.  740; Park, ‘Travels in the Interior of Africa,’ p. 221 (Mandingoes); Burckhardt, _loc. cit._ p. 151, note * (Arabs of Upper Egypt).
 
-[680] Waitz, _loc. cit._ vol. ii. p. 113. Post, ‘Afrikanische Jurisprudenz,’ vol. i. pp. 396, _et seq._ Johnston, ‘The People of Eastern Equatorial Africa,’ in ‘Jour. Anthr. Inst.,’ vol. xv. p. 11. _Cf._ Reade, _loc. cit._ p. 45.
+[680] Waitz, _loc. cit._ vol. ii. p. 113. Post, ‘Afrikanische
+Jurisprudenz,’ vol. i. pp. 396, _et seq._ Johnston, ‘The People of Eastern Equatorial Africa,’ in ‘Jour. Anthr. Inst.,’ vol. xv. p. 11. _Cf._ Reade, _loc. cit._ p. 45.
 
 [681] Grade, in ‘Aus. allen Welttheilen,’ vol. xx. p. 5.
 
@@ -12695,7 +12842,10 @@ and young to rear, would not take a second mate.
 
 [768] Wallace, ‘The Malay Archipelago,’ vol. i. p.  141.
 
-[769] Marsden, _loc. cit._ pp. 256, _et seq._ _Cf._ Schellong, ‘Familienleben und Gebräuche der Papuas,’ in ‘Zeitschrift für Ethnologie,’ vol. xxi. p. 17 (Papuans of Finschhafen, Kaiser Wilhelm Land).
+[769] Marsden, _loc. cit._ pp. 256, _et seq._ _Cf._ Schellong,
+‘Familienleben und Gebräuche der Papuas,’ in ‘Zeitschrift für
+Ethnologie,’ vol. xxi. p. 17 (Papuans of Finschhafen, Kaiser Wilhelm
+Land).
 
 [770] Crawfurd, _loc. cit._ vol. i. p.  86.
 
@@ -12856,7 +13006,8 @@ Hearn, _loc. cit._ p. 72.
 
 [843] Romilly, in ‘Proceed. Roy. Geo. Soc.,’ N. S.  vol. ix. p. 8.
 
-[844] Richardson, _loc. cit._ vol. i. p.  383 (Kutchin). Waitz-Gerland, _loc. cit._ vol. vi. p. 126 (Tahitians). Chavanne, ‘Reisen im Kongostaate,’ p. 399 (Bafióte tribes). Ross, _loc. cit._ p. 313 (Coreans). Ahlqvist, _loc. cit._ pp. 203, _et seq._ (Tartars). _Idem_, ‘Unter Wogulen und Ostjaken,’ in ‘Acta. Soc. Sci. Fennicæ,’ vol. xiv. p. 291 (Ostyaks).
+[844] Richardson, _loc. cit._ vol. i. p.  383 (Kutchin). Waitz-Gerland, _loc. cit._ vol. vi. p. 126 (Tahitians). Chavanne, ‘Reisen im
+Kongostaate,’ p. 399 (Bafióte tribes). Ross, _loc. cit._ p. 313 (Coreans). Ahlqvist, _loc. cit._ pp. 203, _et seq._ (Tartars). _Idem_, ‘Unter Wogulen und Ostjaken,’ in ‘Acta. Soc. Sci. Fennicæ,’ vol. xiv. p. 291 (Ostyaks).
 
 [845] Wilkes, _loc. cit._ vol. v. p.  102.
 
@@ -13050,7 +13201,8 @@ Rep. Reg.-Gen., p. viii. _Cf._ Wappäus, _loc. cit._ vol. ii. p. 216.
 
 [938] v. Martius, _loc. cit._ vol. i. pp. 412, 509.
 
-[939] Wilkes, _loc. cit._ vol. ii. p. 195. Bastian, ‘Rechtsverhältnisse,’ p. 176, note 1. Salvado, ‘Mémoires,’ p. 279.
+[939] Wilkes, _loc. cit._ vol. ii. p. 195. Bastian,
+‘Rechtsverhältnisse,’ p. 176, note 1. Salvado, ‘Mémoires,’ p. 279.
 
 [940] Lumholtz, _loc. cit._ p. 213.
 
@@ -13086,7 +13238,8 @@ Rep. Reg.-Gen., p. viii. _Cf._ Wappäus, _loc. cit._ vol. ii. p. 216.
 
 [956] Krauss, _loc. cit._ pp. 163, _et seq._
 
-[957] Young, ‘Tour in Ireland,’ in Pinkerton, ‘Collection of Voyages,’ vol. iii. p. 860.
+[957] Young, ‘Tour in Ireland,’ in Pinkerton, ‘Collection of
+Voyages,’ vol. iii. p. 860.
 
 [958] Darwin, ‘The Descent of Man,’ vol. ii. p. 257.
 
@@ -13285,7 +13438,9 @@ Inst.,’ vol. xv. p. 441.
 
 [1048] Sproat, _loc. cit._ p. 28.
 
-[1049] Azara, _loc. cit._ vol. ii. pp. 10, 127, _et seq._ (Charruas and Payaguas). Ploss, ‘Das Kind,’ vol. ii. p. 259 (Manáos and Tamayos). ‘Das Ausland,’ 1881, p. 45 (Zulus); &c.
+[1049] Azara, _loc. cit._ vol. ii. pp. 10, 127, _et seq._ (Charruas and
+Payaguas). Ploss, ‘Das Kind,’ vol. ii. p. 259 (Manáos and Tamayos).
+‘Das Ausland,’ 1881, p. 45 (Zulus); &c.
 
 [1050] Reade, _loc. cit._ p. 246.
 
@@ -13310,7 +13465,8 @@ Inst.,’ vol. xv. p. 441.
 [1060] Schadenberg, ‘Die Negritos der Philippinen,’ in ‘Zeitschr. f.
 Ethnol.,’ vol. xii. p. 136.
 
-[1061] Fijians (Wilkes, _loc. cit._ vol. iii. p. 355), Samoans (_ibid._, vol. ii. p. 141), Kingsmill Islanders (_ibid._, vol. v. p. 103), Tahitians (Ellis, ‘Polynesian Researches,’ vol. i. p.  262), natives of Eimeo (Montgomery, ‘Journal of Voyages and Travels,’ vol. i. p.  127), Tongans (Pritchard, _loc. cit._ p. 393), Nukahivans (v.
+[1061] Fijians (Wilkes, _loc. cit._ vol. iii. p. 355), Samoans
+(_ibid._, vol. ii. p. 141), Kingsmill Islanders (_ibid._, vol. v. p. 103), Tahitians (Ellis, ‘Polynesian Researches,’ vol. i. p.  262), natives of Eimeo (Montgomery, ‘Journal of Voyages and Travels,’ vol. i. p.  127), Tongans (Pritchard, _loc. cit._ p. 393), Nukahivans (v.
 Langsdorf, _loc. cit._ vol. i. p.  118), Gambier Islanders (Beechey, _loc. cit._ vol. i. p.  139).
 
 [1062] Waitz-Gerland, _loc. cit._ vol. vi. pp. 739, 785, 787.
@@ -13361,7 +13517,8 @@ Inst.,’ vol. xii. p. 331.
 
 [1083] Darwin, ‘Journal of Researches,’ pp. 481, _et seq._ Beechey, vol. i. p.  39.
 
-[1084] Waitz-Gerland, _loc. cit._ vol. vi. p. 573. Jones, ‘The Grammar of Ornament,’ p. 13, note. _Cf._ the tattooed circle round the mouth of the Jurís (Wallace, ‘Travels on the Amazon,’ p. 510) and the female Arecunas (Brett, _loc. cit._ p. 268); the rings round the eyes of the women in the Admiralty Islands (Moseley, in ‘Jour.
+[1084] Waitz-Gerland, _loc. cit._ vol. vi. p. 573. Jones, ‘The
+Grammar of Ornament,’ p. 13, note. _Cf._ the tattooed circle round the mouth of the Jurís (Wallace, ‘Travels on the Amazon,’ p. 510) and the female Arecunas (Brett, _loc. cit._ p. 268); the rings round the eyes of the women in the Admiralty Islands (Moseley, in ‘Jour.
 Anthr. Inst.,’ vol. vi. p. 401), of the Australians (Angas, ‘South Australia Illustrated’), and the Patagonians (King and Fitzroy, _loc. cit._ vol. ii. p. 135); the cicatrices like parallel ridges upon the chest, thighs, and shoulders of the Tasmanians (Bonwick, ‘Daily Life,’ p. 24); and the tattoos on the hands and feet of Egyptian women (Lane, _loc. cit._ vol. i. pp. 54, 57).
 
 [1085] After this chapter had been prepared for the press, I became acquainted with Herr Joest’s magnificent work on tattooing (‘Tätowiren, Narbenzeichnen und Körperbemalen’). Herr Joest, who is an experienced ethnographer, has come to the same conclusion as myself regarding the origin of this practice. He says that ‘der hauptsächliche Trieb, welcher beide Geschlechter bewegt, sich zu tätowiren, _der_ ist, ihre Reize in den Augen des andern Geschlechts zu erhöhen’ (p. 56). He also observes:—‘Je weniger sich ein Mensch bekleidet, desto mehr tätowirt er sich, und je mehr er sich bekleidet, desto weniger thut er letzteres’ (pp. 56, _et seq._).
@@ -13609,7 +13766,8 @@ Waitz-Gerland, vol. vi. p. 812.
 
 [1203] Casalis, _loc. cit._ p. 269.
 
-[1204] Waitz-Gerland, _loc. cit._ vol. vi. p. 42. Riedel, _loc. cit._ p. 463. Burton, ‘First Footsteps,’ p. 123. Möller, Pagels, and Gleerup, _loc. cit._ vol. i. p. 128. Reade, _loc. cit._ pp. 45, 245, _et seq._ Nachtigal, _loc. cit._ vol. i. p. 221. Chapman, _loc. cit._ vol. i. p.  36. Caillié, _loc. cit._ vol. i. p.  351. ‘Globus,’ vol. xli. p. 237.
+[1204] Waitz-Gerland, _loc. cit._ vol. vi. p. 42. Riedel, _loc. cit._ p. 463. Burton, ‘First Footsteps,’ p. 123. Möller, Pagels, and
+Gleerup, _loc. cit._ vol. i. p. 128. Reade, _loc. cit._ pp. 45, 245, _et seq._ Nachtigal, _loc. cit._ vol. i. p. 221. Chapman, _loc. cit._ vol. i. p.  36. Caillié, _loc. cit._ vol. i. p.  351. ‘Globus,’ vol. xli. p. 237.
 
 [1205] Angas, ‘Savage Life,’ vol. i. pp. 98, _et seq._ _Cf._ Bonney, ‘The Aborigines of the River Darling,’ in ‘Jour. Anthr. Inst.,’ vol. xiii. p. 127; Cameron, _ibid._, vol. xiv. p. 358; Bonwick, ‘The Australian Natives,’ _ibid._, vol. xvi. p. 209.
 
@@ -13625,7 +13783,8 @@ Waitz-Gerland, vol. vi. p. 812.
 
 [1211] _Ibid._, p. 192.
 
-[1212] Stricker, ‘Der Fuss der Chinesinnen,’ in ‘Archiv für Anthropologie,’ vol. iv. p. 243.
+[1212] Stricker, ‘Der Fuss der Chinesinnen,’ in ‘Archiv für
+Anthropologie,’ vol. iv. p. 243.
 
 [1213] Chavanne, ‘Die Sahara,’ pp. 477, _et seq._
 
@@ -13641,7 +13800,8 @@ Waitz-Gerland, vol. vi. p. 812.
 
 [1219] v. Martius, _loc. cit._ vol. i. p.  211.
 
-[1220] Atooi (Cook, ‘Voyage to the Pacific Ocean,’ vol. ii. pp. 192, 232), Tonga (Martin, _loc. cit._ vol. ii. p. 266), Samoa (Waitz-Gerland, _loc. cit._ vol. vi. p. 34), Vaitupu (_ibid._, vol. v. pt ii. p. 188), Fiji (Wilkes, _loc. cit._ vol iii. p. 355). The natives of Ponapé have their lower extremities most richly tattooed, and, to quote Dr. Finsch (‘Die Bewohner von Ponapé,’ in ‘Zeitschr. f. Ethnol.,’ vol. xii. pp. 311, 314), ‘als Bassis und Mittelpunkt der Zeichnung dieser Partien ist ein viereckiges Feld zu betrachten, welches die Gegend des Venusberges bedeckt und von der Behaarung unmittelbar beginnend, etwas über denselben hinausreicht.'
+[1220] Atooi (Cook, ‘Voyage to the Pacific Ocean,’ vol. ii. pp. 192, 232), Tonga (Martin, _loc. cit._ vol. ii. p. 266), Samoa
+(Waitz-Gerland, _loc. cit._ vol. vi. p. 34), Vaitupu (_ibid._, vol. v. pt ii. p. 188), Fiji (Wilkes, _loc. cit._ vol iii. p. 355). The natives of Ponapé have their lower extremities most richly tattooed, and, to quote Dr. Finsch (‘Die Bewohner von Ponapé,’ in ‘Zeitschr. f. Ethnol.,’ vol. xii. pp. 311, 314), ‘als Bassis und Mittelpunkt der Zeichnung dieser Partien ist ein viereckiges Feld zu betrachten, welches die Gegend des Venusberges bedeckt und von der Behaarung unmittelbar beginnend, etwas über denselben hinausreicht.'
 
 [1221] Riedel, _loc. cit._ p. 293. _Cf._ Zimmermann, _loc. cit._ vol. ii. pp. 189, _et seq._ (Papuans).
 
@@ -13675,7 +13835,8 @@ Waitz-Gerland, vol. vi. p. 812.
 
 [1236] Spencer, ‘Sociology,’ vol. ii. p. 67.
 
-[1237] Galton, ‘The Narrative of an Explorer in Tropical South Africa,’ pp. 192, _et seq._ Andersson, _loc. cit._ p. 465.
+[1237] Galton, ‘The Narrative of an Explorer in Tropical South
+Africa,’ pp. 192, _et seq._ Andersson, _loc. cit._ p. 465.
 
 [1238] Sibree, _loc. cit._ p. 160. Crawfurd, _loc. cit._ vol. i. p.  39.
 
@@ -13705,7 +13866,8 @@ Waitz-Gerland, vol. vi. p. 812.
 
 [1251] Finsch, in ‘Zeitschr. f. Ethnol.,’ vol. xii. p. 316.
 
-[1252] Abyssinians (Waitz, _loc. cit._ vol. ii. p. 504), Barea (Munzinger, _loc. cit._ p. 528), Negroes of Benin and Sierra Leone (Bosman, _loc. cit._ p. 526. Griffith, in ‘Jour. Anthr. Inst.,’ vol. xvi. p. 308, _et seq._), Mandingoes (Waitz, vol. ii. p. 111), Bechuanas (Holub, _loc. cit._ vol. i. p.  398), Kafirs (v. Weber, _loc. cit._ vol. ii. p. 218), Malays of Java (Ploss, ‘Das Weib,’ vol. i. p.  146), Indians of Peru (_ibid._, vol. i. p.  146).
+[1252] Abyssinians (Waitz, _loc. cit._ vol. ii. p. 504), Barea
+(Munzinger, _loc. cit._ p. 528), Negroes of Benin and Sierra Leone (Bosman, _loc. cit._ p. 526. Griffith, in ‘Jour. Anthr. Inst.,’ vol. xvi. p. 308, _et seq._), Mandingoes (Waitz, vol. ii. p. 111), Bechuanas (Holub, _loc. cit._ vol. i. p.  398), Kafirs (v. Weber, _loc. cit._ vol. ii. p. 218), Malays of Java (Ploss, ‘Das Weib,’ vol. i. p.  146), Indians of Peru (_ibid._, vol. i. p.  146).
 
 [1253] Ploss, vol. i. p.  143.
 
@@ -13916,7 +14078,8 @@ Man, _loc. cit._ p. 102; Hunter, ‘Rural Bengal,’ vol. i. pp. 205, _et seq._)
 204).
 
 [1347] Watt, in ‘Jour. Anthr. Inst.,’ vol. xvi. p. 355 (Kaupuis).
-Dalton, pp. 192, 299, _et seq._ (Hos, Boad Kandhs). Spencer, ‘Descriptive Sociology, Asiatic Races,’ p. 8 (Savaras of Jeypore).
+Dalton, pp. 192, 299, _et seq._ (Hos, Boad Kandhs). Spencer,
+‘Descriptive Sociology, Asiatic Races,’ p. 8 (Savaras of Jeypore).
 
 [1348] Lewin, _loc. cit._ p. 254.
 
@@ -13938,7 +14101,8 @@ Dalton, pp. 192, 299, _et seq._ (Hos, Boad Kandhs). Spencer, ‘Descriptive Soci
 
 [1357] Darwin, ‘The Descent of Man,’ vol. ii. p. 408. _Cf._ Reade, _loc. cit._ pp. 260, 390, 453, 554.
 
-[1358] Beecham, _loc. cit._ p. 125 (Ashantees). Soyaux, ‘Aus West-Afrika,’ pp. 152, 161 (Negroes of Loango). Merolla da Sorrento, _loc. cit._ p. 236 (Negroes of Sogno). Bosman, _loc. cit._ p. 419 (Negroes of the Gold Coast).
+[1358] Beecham, _loc. cit._ p. 125 (Ashantees). Soyaux, ‘Aus
+West-Afrika,’ pp. 152, 161 (Negroes of Loango). Merolla da Sorrento, _loc. cit._ p. 236 (Negroes of Sogno). Bosman, _loc. cit._ p. 419 (Negroes of the Gold Coast).
 
 [1359] Wilson and Felkin, _loc. cit._ vol. ii. p. 61.
 
@@ -13957,7 +14121,8 @@ Chapman, _loc. cit._ vol. i. p.  258.
 
 [1366] Herodotus, _loc. cit._ book i. ch. 93.
 
-[1367] v. Bohlen, _loc. cit._ vol. ii. pp. 148, 367, _et seq._ Klemm, ‘Die Frauen,’ vol. i. p.  281. Bachofen, ‘Das Mutterrecht,’ p. 196.
+[1367] v. Bohlen, _loc. cit._ vol. ii. pp. 148, 367, _et seq._ Klemm,
+‘Die Frauen,’ vol. i. p.  281. Bachofen, ‘Das Mutterrecht,’ p. 196.
 Grimm, _loc. cit._ p. 421, note *.
 
 [1368] ‘The Younger Edda,’ p. 158.
@@ -14046,7 +14211,8 @@ Soc.,’ vol. iii. pt. i. p.  127.
 
 [1408] Michaelis, _loc. cit._ vol. i. p.  444.
 
-[1409] ‘Genesis,’ ch. xxiv. v. 4; ch. xxviii. vv. 1, _et seq._ ‘Exodus,’ ch. xxxiv. v. 16. ‘Deuteronomy,’ ch. vii. v. 3.  ‘Judges,’ ch. xiv. vv. 1-3.
+[1409] ‘Genesis,’ ch. xxiv. v. 4; ch. xxviii. vv. 1, _et seq._
+‘Exodus,’ ch. xxxiv. v. 16. ‘Deuteronomy,’ ch. vii. v. 3.  ‘Judges,’ ch. xiv. vv. 1-3.
 
 [1410] Wilkinson, _loc. cit._ vol. i. p.  320.
 
@@ -14366,7 +14532,8 @@ Delaunay, ‘Sur la beauté,’ in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. v
 
 [1563] Macfie, _loc. cit._ p. 441. Heriot, _loc. cit._ p. 348. Catlin, ‘Last Rambles amongst the Indians,’ pp. 145, _et seq._
 
-[1564] Ellis, ‘Polynesian Researches,’ vol. i. p.  81. Angas, ‘Polynesia,’ p. 272. Waitz-Gerland, _loc. cit._ vol. vi. p. 27.
+[1564] Ellis, ‘Polynesian Researches,’ vol. i. p.  81. Angas,
+‘Polynesia,’ p. 272. Waitz-Gerland, _loc. cit._ vol. vi. p. 27.
 
 [1565] Marsden, _loc. cit._ pp. 44, _et seq._
 
@@ -14411,7 +14578,8 @@ Delaunay, ‘Sur la beauté,’ in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. v
 
 [1585] Lawrence, _loc. cit._ p. 400.
 
-[1586] Virchow, ‘Untersuchungen über die Entwickelung des Schädelgrundes,’ p. 121.
+[1586] Virchow, ‘Untersuchungen über die Entwickelung des
+Schädelgrundes,’ p. 121.
 
 [1587] Spencer, ‘Essays,’ vol. ii. pp. 153, _et seq._
 
@@ -14466,7 +14634,8 @@ Virchow, in ‘Verhandl. Berl. Ges. Anthr.,’ 1885, p. 213.
 
 [1612] Poiret, ‘Voyage en Barbarie,’ vol. i. p.  31.
 
-[1613] Mr. Wallace (‘Contributions to the Theory of Natural Selection,’ Essay ix.), so far as I know, is the only investigator who has tried to explain, by the principle of natural selection, the origin of human racial distinctions.
+[1613] Mr. Wallace (‘Contributions to the Theory of Natural
+Selection,’ Essay ix.), so far as I know, is the only investigator who has tried to explain, by the principle of natural selection, the origin of human racial distinctions.
 
 [1614] A negro child is not born black, but becomes so after some shorter or longer time (Darwin, ‘The Descent of Man,’ vol. ii. p. 342.
 Caillié, _loc. cit._ vol. i. p.  351). The children of dark races are usually fairer than the adults (Darwin, vol. ii. p. 342. Moseley, in ‘Jour. Anthr. Inst.,’ vol. vi. p. 385).
@@ -14515,7 +14684,8 @@ Caillié, _loc. cit._ vol. i. p.  351). The children of dark races are usually f
 [1635] Darwin, ‘Animals and Plants under Domestication,’ vol. ii. p.
 189.
 
-[1636] Geoffroy Saint-Hilaire, vol. iii. p. 208. Blumenbach, ‘Anthropological Treatises,’ p. 73.
+[1636] Geoffroy Saint-Hilaire, vol. iii. p. 208. Blumenbach,
+‘Anthropological Treatises,’ p. 73.
 
 [1637] Geoffroy Saint-Hilaire, vol. iii. pp. 213, _et seq._
 
@@ -14539,7 +14709,9 @@ Kraft-Ebing, ‘Psychopathia sexualis,’ pp. 135, _et seq._
 
 [1646] _Cf._ Blumenbach, _loc. cit._ pp. 80, _et seq._; Steller, _loc. cit._ p. 289, note.
 
-[1647] Périer, ‘Essai sur les croisements ethniques,’ in ‘Mémoires Soc. d’Anthr.,’ vol. i. p.  216. Jacquinot, in Dumont d’Urville, ‘Voyage au Pole Sud,’ Zoologie, vol. ii. p. 92.
+[1647] Périer, ‘Essai sur les croisements ethniques,’ in ‘Mémoires
+Soc. d’Anthr.,’ vol. i. p.  216. Jacquinot, in Dumont d’Urville,
+‘Voyage au Pole Sud,’ Zoologie, vol. ii. p. 92.
 
 [1648] Darwin, ‘Animals and Plants under Domestication,’ vol. ii. pp. 102, _et seq._
 
@@ -14615,7 +14787,8 @@ Lumholtz, _loc. cit._ p. 273.
 
 [1683] Ross, in ‘Smithsonian Report,’ 1866, p. 310.
 
-[1684] Wilken, ‘Verwantschap,’ &c., p. 22. _Idem_, in ‘Bijdragen,’ &c., ser. v. vol. i. p.  151. Riedel, quoted by Post, ‘Entwickelungsgeschichte des Familienrechts,’ p. 221. Garcilasso de la Vega, describing the Indians of Peru before the time of the Incas, says (_loc. cit._ vol. i. pp. 58, _et seq._), ‘In many nations they cohabited like beasts, without any special wife, but just as chance directed. Others followed their own desires, without excepting sisters, daughters, or mothers. Others excepted their mothers but none else.’
+[1684] Wilken, ‘Verwantschap,’ &c., p. 22. _Idem_, in
+‘Bijdragen,’ &c., ser. v. vol. i. p.  151. Riedel, quoted by Post, ‘Entwickelungsgeschichte des Familienrechts,’ p. 221. Garcilasso de la Vega, describing the Indians of Peru before the time of the Incas, says (_loc. cit._ vol. i. pp. 58, _et seq._), ‘In many nations they cohabited like beasts, without any special wife, but just as chance directed. Others followed their own desires, without excepting sisters, daughters, or mothers. Others excepted their mothers but none else.’
 It is said, according to Dr. Hickson (_loc. cit._ pp. 277, _et seq._), that in olden times, in the southern districts of Minahassa, in the neighbourhood of Tonsawang, father and daughter, mother and son, brother and sister, frequently lived together in bonds of matrimony.
 As regards the Chippewas, Mr. Keating states (_loc. cit._ vol. ii. p.
 170) that ‘incest is not unknown to them, but it is held in great
@@ -14709,7 +14882,9 @@ abhorrence.'
 
 [1727] The Rev. B. Danks mentions (‘Marriage Customs of the New Britain Group,’ in ‘Jour. Anthr. Inst.,’ vol. xviii. p. 283) that in the New Britain Group, where upon theoretical grounds a man may without law-breaking marry his niece, as belonging to another clan, there is, nevertheless, a great repugnance to such unions, among the natives, and in one case where such a union was brought about, the natives utterly condemned it.
 
-[1728] Tartars (Castrén, _loc. cit._ vol. ii. p. 298), Somals (Burton, ‘First Footsteps in East Africa,’ p. 120), Negroes of Bondo (‘Das Ausland,’ 1881, p. 1027).
+[1728] Tartars (Castrén, _loc. cit._ vol. ii. p. 298), Somals (Burton,
+‘First Footsteps in East Africa,’ p. 120), Negroes of Bondo (‘Das
+Ausland,’ 1881, p. 1027).
 
 [1729] v. Haxthausen, ‘Transcaucasia,’ p. 406.
 
@@ -14736,7 +14911,8 @@ abhorrence.'
 [1740] Burckhardt, _loc. cit._ p. 64. Robertson Smith, _loc. cit._ p.
 82.
 
-[1741] ‘The Marriage Customs of the Moors of Ceylon,’ in ‘The Folk-Lore Journal,’ vol. vi. p. 140.
+[1741] ‘The Marriage Customs of the Moors of Ceylon,’ in ‘The
+Folk-Lore Journal,’ vol. vi. p. 140.
 
 [1742] Kohler, in ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. vi. p. 406.
 
@@ -14907,7 +15083,8 @@ Tylor, ‘Early History of Mankind,’ p. 281.
 [1819] Medhurst, in ‘Trans. Roy. As. Soc. China Branch,’ vol. iv. p.
 27.
 
-[1820] Lubbock, ‘The Origin of Civilisation,’ p. 139. Bastian, ‘Rechtsverhältnisse,’ p. 171.
+[1820] Lubbock, ‘The Origin of Civilisation,’ p. 139. Bastian,
+‘Rechtsverhältnisse,’ p. 171.
 
 [1821] Bastian, p. 172.
 
@@ -14916,7 +15093,8 @@ Tylor, ‘Early History of Mankind,’ p. 281.
 
 [1823] Georgi, _loc. cit._ p. 31.
 
-[1824] Castrén, in ‘Litterära Soiréer,’ 1849, pp. 12, _et seq._ _Idem_, ‘Nordiska resor och forskningar,’ vol. ii. p. 168. de Quatrefages, ‘Hommes fossiles et hommes sauvages,’ p. 604.
+[1824] Castrén, in ‘Litterära Soiréer,’ 1849, pp. 12, _et seq._ _Idem_, ‘Nordiska resor och forskningar,’ vol. ii. p. 168. de
+Quatrefages, ‘Hommes fossiles et hommes sauvages,’ p. 604.
 
 [1825] v. Haxthausen, ‘Transcaucasia,’ p. 406, note.
 
@@ -14928,11 +15106,14 @@ Tylor, ‘Early History of Mankind,’ p. 281.
 
 [1829] Burton, ‘First Footsteps,’ p. 120.
 
-[1830] Du Chaillu, ‘The People of Western Equatorial Africa,’ in ‘Trans. Ethn. Soc.,’ N.S. vol. i. p.  307. Ashe, ‘Two Kings of Uganda,’ p. 285.
+[1830] Du Chaillu, ‘The People of Western Equatorial Africa,’ in
+‘Trans. Ethn. Soc.,’ N.S. vol. i. p.  307. Ashe, ‘Two Kings of
+Uganda,’ p. 285.
 
 [1831] Burton, ‘Gorilla Land,’ vol. i. p.  75.
 
-[1832] _Cf._ Fritsch, _loc. cit._ pp. 114, _et seq._; Bastian, ‘Ethnologische Forschungen,’ vol. i. p.  xxvii.; Holden, ‘The Past and Future of the Kaffir Races,’ p. 200.
+[1832] _Cf._ Fritsch, _loc. cit._ pp. 114, _et seq._; Bastian,
+‘Ethnologische Forschungen,’ vol. i. p.  xxvii.; Holden, ‘The Past and Future of the Kaffir Races,’ p. 200.
 
 [1833] Shooter, _loc. cit._ pp. 45, _et seq._
 
@@ -14962,7 +15143,8 @@ Tylor, ‘Early History of Mankind,’ p. 281.
 
 [1846] Man, in ‘Jour. Anthr. Inst.,’ vol. xii. p. 127.
 
-[1847] Lyon, _loc. cit._ p. 353. Holm, ‘Ethnologisk Skizze af Angmagsalikerne,’ in ‘Meddelelser om Grönland,’ vol. x. p.  96.
+[1847] Lyon, _loc. cit._ p. 353. Holm, ‘Ethnologisk Skizze af
+Angmagsalikerne,’ in ‘Meddelelser om Grönland,’ vol. x. p.  96.
 
 [1848] Daniell, in ‘Jour. Ethn. Soc. London,’ vol. iv. p. 14.
 
@@ -15003,7 +15185,8 @@ As. Soc. Japan,’ vol. v. pt. ii. p. 87.
 
 [1866] Powers, _loc. cit._ pp. 192, 271, 382. _Cf._ Waitz, _loc. cit._ vol. iii. p. 106.
 
-[1867] Schoolcraft, _loc. cit._ vol. iii. p. 243. Mackenzie, ‘Voyages,’ p. xcviii.
+[1867] Schoolcraft, _loc. cit._ vol. iii. p. 243. Mackenzie,
+‘Voyages,’ p. xcviii.
 
 [1868] Franklin, ‘Journey,’ p. 77.
 
@@ -15048,7 +15231,8 @@ as near of kin was derived from the same causes which made exogamy imperative,�
 [1886] Lubbock, ‘The Origin of Civilisation,’ pp. 135, _et seq_.
 Professor Wilken (in ‘De Indische Gids,’ 1880, vol. ii. p. 612) accepts this explanation of the origin of exogamy, and considers it certain (_ibid._, pp. 618, 619, 623) that prohibitions of close intermarriage have everywhere originated in true exogamy.
 
-[1887] McLennan, ‘Studies,’ &c., p. 345. Among the Australian Gournditch-mara, according to the Rev. J. H.  Stähle, the man who captured a woman in war never kept her himself, but was compelled to give her to some one else (Fison and Howitt, _loc. cit._ p. 276).
+[1887] McLennan, ‘Studies,’ &c., p. 345. Among the Australian
+Gournditch-mara, according to the Rev. J. H.  Stähle, the man who captured a woman in war never kept her himself, but was compelled to give her to some one else (Fison and Howitt, _loc. cit._ p. 276).
 
 [1888] Kohler, in ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. iii. pp. 361, _et seq._ Professor Kohler also thinks (‘Krit. Vierteljahrschr. f.
 Gesetzg.,’ N. S.  vol. iv. p. 181) that one of the chief causes of exogamy was the unpleasantly dependent position in which, in endogamous marriage, the husband stood to the family of his wife.
@@ -15159,7 +15343,8 @@ Anthr. Inst.,’ vol. xiii. p. 347. Wilken, ‘Verwantschap,’ p. 58.
 
 [1936] Hickson, _loc. cit._ p. 197.
 
-[1937] Buchanan, ‘Journey from Madras,’ p. 738. Bachofen, ‘Antiquarische Briefe,’ pp. 271, _et seq._ Starcke, _loc. cit._ p. 83.
+[1937] Buchanan, ‘Journey from Madras,’ p. 738. Bachofen,
+‘Antiquarische Briefe,’ pp. 271, _et seq._ Starcke, _loc. cit._ p. 83.
 
 [1938] Shooter, _loc. cit._ pp. 15, 47, 86. Nauhaus, in ‘Verhandl.
 Berl. Ges. Anthr.,’ 1882, p. 200.
@@ -15227,7 +15412,8 @@ Berl. Ges. Anthr.,’ 1882, p. 200.
 
 [1968] Curr, _loc. cit._ vol. i. p.  66.
 
-[1969] _Cf._ Robertson Smith, _loc. cit._ p. 169; Macdonald, ‘Oceania,’ pp. 184, 192, _et seq._
+[1969] _Cf._ Robertson Smith, _loc. cit._ p. 169; Macdonald,
+‘Oceania,’ pp. 184, 192, _et seq._
 
 [1970] Kubary, _loc. cit._ p. 62.
 
@@ -15261,11 +15447,13 @@ Antiquary,’ vol. viii. p. 320.
 [1983] Darwin, ‘Animals and Plants under Domestication,’ vol. ii. p.
 116.
 
-[1984] Sebright, ‘The Art of Improving the Breeds of Domestic Animals,’ pp. 12, _et seq._
+[1984] Sebright, ‘The Art of Improving the Breeds of Domestic
+Animals,’ pp. 12, _et seq._
 
 [1985] Wallace, ‘Darwinism,’ p. 161.
 
-[1986] Crampe, ‘Zuchtversuche mit zahmen Wanderratten,’ in ‘Landwirthschaftliche Jahrbücher,’ vol. xii. pp. 402, 409, 418; quoted by Düsing, ‘Die Regulierung des Geschlechtsverhältnisses bei der Vermehrung der Menschen, Tiere und Pflanzen,’ p. 246. ‘Die Kreuzungsproducte der Familien waren mit ihren Brüdern, Vätern, Grossvätern und Mestizen viel fruchtbarer, als die in Blutschande gezogenen Familien unter denselben Verhältnissen.'
+[1986] Crampe, ‘Zuchtversuche mit zahmen Wanderratten,’ in
+‘Landwirthschaftliche Jahrbücher,’ vol. xii. pp. 402, 409, 418; quoted by Düsing, ‘Die Regulierung des Geschlechtsverhältnisses bei der Vermehrung der Menschen, Tiere und Pflanzen,’ p. 246. ‘Die Kreuzungsproducte der Familien waren mit ihren Brüdern, Vätern, Grossvätern und Mestizen viel fruchtbarer, als die in Blutschande gezogenen Familien unter denselben Verhältnissen.'
 
 [1987] Huth, _loc. cit._ pp. 286, _et seq._
 
@@ -15288,7 +15476,8 @@ Antiquary,’ vol. viii. p. 320.
 
 [1996] Sebright, _loc. cit._ p. 12.
 
-[1997] Adam, ‘Consanguinity in Marriage,’ in ‘The Fortnightly Review,’ vol. iii. p. 81.
+[1997] Adam, ‘Consanguinity in Marriage,’ in ‘The Fortnightly
+Review,’ vol. iii. p. 81.
 
 [1998] Huth, _loc. cit._ p. 36.
 
@@ -15411,7 +15600,8 @@ Antiquary,’ vol. viii. p. 320.
 [2056] Schopenhauer, ‘The World as Will and Idea,’ vol. iii. pp.
 356-359.
 
-[2057] Lucas, ‘Traité de l’hérédité naturelle,’ vol. ii. p. 238; ‘La loi de l’amour est l’accord des contrastes.’ Walker, ‘Intermarriage,’ pp. 119-124. Mantegazza, ‘Die Hygieine der Liebe,’ p. 321. Allen, ‘Falling in Love,’ p. 5.  v. Hartmann, ‘Philosophy of the Unconscious,’ vol. i. pp. 237, _et seq._
+[2057] Lucas, ‘Traité de l’hérédité naturelle,’ vol. ii. p. 238; ‘La loi de l’amour est l’accord des contrastes.’ Walker, ‘Intermarriage,’ pp. 119-124. Mantegazza, ‘Die Hygieine der Liebe,’ p. 321. Allen, ‘Falling in Love,’ p. 5.  v. Hartmann, ‘Philosophy of the
+Unconscious,’ vol. i. pp. 237, _et seq._
 
 [2058] Bain, _loc. cit._ p. 136.
 
@@ -15505,7 +15695,8 @@ Anthr. Inst.,’ vol. xvi. p. 205. Waitz-Gerland, _loc. cit._ vol. vi. pp. 775, 
 
 [2102] Finck, ‘Romantic Love,’ p. 110.
 
-[2103] Palmblad, ‘Grekisk fornkunskap,’ vol. i. p.  252. ‘Das Ausland,’ 1875, p. 321.
+[2103] Palmblad, ‘Grekisk fornkunskap,’ vol. i. p.  252. ‘Das
+Ausland,’ 1875, p. 321.
 
 [2104] Katscher, _loc. cit._ pp. 71, 84. Hermann-Blümner, _loc. cit._ p. 261.
 
@@ -15515,7 +15706,8 @@ Anthr. Inst.,’ vol. xvi. p. 205. Waitz-Gerland, _loc. cit._ vol. vi. pp. 775, 
 
 [2107] Darwin, ‘The Descent of Man,’ vol. i. p.  215.
 
-[2108] _Cf._ Bain, _loc. cit._ p. 117; Sully, ‘Outlines of Psychology,’ p. 515.
+[2108] _Cf._ Bain, _loc. cit._ p. 117; Sully, ‘Outlines of
+Psychology,’ p. 515.
 
 [2109] Walker, ‘Intermarriage,’ pp. 113-115.
 
@@ -15703,7 +15895,8 @@ Soc. N.S. Wales,’ vol. xxiii. p. 398.
 [2196] Odhner, ‘Lärobok i Sveriges, Norges och Danmarks historia,’ p.
 241.
 
-[2197] Behrend, in v. Holtzendorff, ‘Encyclopädie der Rechtswissenschaft,’ pt. i. p.  478.
+[2197] Behrend, in v. Holtzendorff, ‘Encyclopädie der
+Rechtswissenschaft,’ pt. i. p.  478.
 
 [2198] Maine, ‘Early Law and Custom,’ pp. 224, _et seq._
 
@@ -15756,7 +15949,8 @@ Anthr. Inst.,’ vol. xv. p. 19.
 
 [2221] Wilson and Felkin, _loc. cit._ vol. i. p.  187; vol. ii. p. 49.
 
-[2222] Georgi, _loc. cit._ p. 382. For other instances, see ‘Science,’ vol. vii. p. 172 (Greenlanders); Munzinger, _loc. cit._ p. 387 (Kunáma); Low, _loc. cit._ p. 196 (Dyaks); Waitz-Gerland, vol vi. p. 135 (Nukahivans).
+[2222] Georgi, _loc. cit._ p. 382. For other instances, see ‘Science,’ vol. vii. p. 172 (Greenlanders); Munzinger, _loc. cit._ p. 387
+(Kunáma); Low, _loc. cit._ p. 196 (Dyaks); Waitz-Gerland, vol vi. p. 135 (Nukahivans).
 
 [2223] Rein, _loc. cit._ vol. i. p.  426.
 
@@ -15897,10 +16091,12 @@ Bombay,’ vol. i. p.  235).
 
 [2291] Willigerod, ‘Geschichte Ehstlands,’ p. 9.  v. Schroeder, _loc. cit._ p. 19.
 
-[2292] ‘Kanteletar,’ book iii. song 22. Topelius, ‘De modo matrimonia jungendi apud Fennos quondam vigente,’ pp. 28-30. Castrén, in ‘Litterära Soiréer,’ 1849, p. 13.
+[2292] ‘Kanteletar,’ book iii. song 22. Topelius, ‘De modo matrimonia jungendi apud Fennos quondam vigente,’ pp. 28-30. Castrén, in
+‘Litterära Soiréer,’ 1849, p. 13.
 
 [2293] ‘Tidningar utgifne af et Sällskap i Äbo,’ 1778, no. 148.
-Heikel, in ‘Helsingfors Dagblad,’ 1881, nos. 66, 91. Ahlqvist, ‘Kulturwörter,’ p. 204.
+Heikel, in ‘Helsingfors Dagblad,’ 1881, nos. 66, 91. Ahlqvist,
+‘Kulturwörter,’ p. 204.
 
 [2294] ‘The Laws of Manu,’ book iii. vv. 26, 33.
 
@@ -15938,7 +16134,8 @@ Heikel, in ‘Helsingfors Dagblad,’ 1881, nos. 66, 91. Ahlqvist, ‘Kulturwör
 
 [2311] Nansen, _loc. cit._ vol. ii. pp. 316, _et seq._
 
-[2312] Abercromby, ‘Marriage Customs of the Mordvins,’ in ‘Folk-Lore,’ vol. i. p.  454.
+[2312] Abercromby, ‘Marriage Customs of the Mordvins,’ in
+‘Folk-Lore,’ vol. i. p.  454.
 
 [2313] McLennan, ‘Studies,’ pp. 74, _et seq._
 
@@ -15984,7 +16181,8 @@ Dalton, _loc. cit._ p. 43 (Nagas). Borheck, ‘Erdbeschreiburg von Asien,’ vol
 
 [2331] Sproat, _loc. cit._ p. 97 (Ahts). Shooter, _loc. cit._ p. 50 (Kafirs). Nachtigal, _loc. cit._ vol. i. p.  448 (Tedâ); vol. ii. p. 177 (Baele). Munzinger, _loc. cit._ p. 240 (Marea). Burckhardt, _loc. cit._ p. 62 (Arabs of Syria). Georgi, _loc. cit._ p. 431 (Buriats).
 Neumann, ‘Russland und die Tscherkessen,’ p. 117 (Circassians).
-Rowlatt, in ‘Jour. As. Soc. Bengal,’ vol. xiv. pt. ii. p. 488 (Mishmis). Hickson, in ‘Jour. Anthr. Inst.,’ vol. xvi. p. 139 (Talauer Islanders). Wilkes, _loc. cit._ vol. ii. p. 138 (Samoans). Kotzebue, _loc. cit._ vol. iii. p. 210 (Caroline Islanders).
+Rowlatt, in ‘Jour. As. Soc. Bengal,’ vol. xiv. pt. ii. p. 488
+(Mishmis). Hickson, in ‘Jour. Anthr. Inst.,’ vol. xvi. p. 139 (Talauer Islanders). Wilkes, _loc. cit._ vol. ii. p. 138 (Samoans). Kotzebue, _loc. cit._ vol. iii. p. 210 (Caroline Islanders).
 
 [2332] Post, ‘Die Anfänge des Staats-und Rechtsleben,’ pp. 41, _et seq._
 
@@ -16000,7 +16198,8 @@ Rowlatt, in ‘Jour. As. Soc. Bengal,’ vol. xiv. pt. ii. p. 488 (Mishmis). Hic
 ‘Sketch of the Navajo Tribe of Indians,’ in ‘Smith. Rep.,’ 1855, p.
 294.
 
-[2338] Musters, in ‘Jour. Anthr. Inst.,’ vol. i. p.  201. Falkner, _loc. cit._ p. 124. _Cf._ Lewis and Clarke, _loc. cit._ p. 307 (Shoshones); Dobrizhoffer, _loc. cit._ vol. ii. p. 207 (Abipones).
+[2338] Musters, in ‘Jour. Anthr. Inst.,’ vol. i. p.  201. Falkner, _loc. cit._ p. 124. _Cf._ Lewis and Clarke, _loc. cit._ p. 307
+(Shoshones); Dobrizhoffer, _loc. cit._ vol. ii. p. 207 (Abipones).
 
 [2339] v. Weber, _loc. cit._ vol. ii. p. 215. Barrow, _loc. cit._ vol. i. p.  206.
 
@@ -16096,7 +16295,8 @@ Entwicklung,’ pp. 46, _et seq._
 
 [2383] Ewers, ‘Das älteste Recht der Russen,’ p. 226 (Russians).
 Macieiowski, _loc. cit._ vol. ii. p. 195 (Bohemians and Pomeranians).
-Krauss, _loc. cit._ p. 273 (South Slavonians). Kovalevsky, in ‘Folk-Lore,’ vol. i. pp. 478, _et seq._ Wolkov, in ‘L’Anthropologie,’ vol. ii. p. 168.
+Krauss, _loc. cit._ p. 273 (South Slavonians). Kovalevsky, in
+‘Folk-Lore,’ vol. i. pp. 478, _et seq._ Wolkov, in ‘L’Anthropologie,’ vol. ii. p. 168.
 
 [2384] Krauss, p. 275.
 
@@ -16250,13 +16450,15 @@ français,’ vol. iii. p. 156. Koenigswarter, ‘Études historiques,’ p.
 
 [2457] Olivecrona, p. 57.
 
-[2458] In Germany and Switzerland, the practice of presenting a morning gift has been kept up till the present time (Eichhorn, ‘Einleitung in das deutsche Privatrecht,’ p. 726. Bluntschli, ‘Staats-und Rechtsgeschichte der Stadt und Landschaft Zürich,’ vol. ii. pp. 164, _et seq._)
+[2458] In Germany and Switzerland, the practice of presenting a morning gift has been kept up till the present time (Eichhorn, ‘Einleitung in das deutsche Privatrecht,’ p. 726. Bluntschli, ‘Staats-und
+Rechtsgeschichte der Stadt und Landschaft Zürich,’ vol. ii. pp. 164, _et seq._)
 
 [2459] Schlyter, ‘Juridiska afhandlingar,’ vol. i. p.  201. Schlegel, ‘Om Morgongavens Oprindelse,’ in ‘Astræa,’ vol. ii. pp. 189, _et seq._ Koenigswarter, ‘Histoire de l’organisation de la famille,’ p.
 123. The old purchase-money which the husband was obliged to give to
 the bride, was also represented by the fictitious dowry preserved in the rituals of the Church till the sixteenth century. M. Martene mentions a ritual of the Church of Reims, of 1585, in which the bridegroom, at the moment of putting the nuptial ring on the finger of the bride, placed three _deniers_ in her hand (Koenigswarter, p. 174, note 4).
 
-[2460] Ginoulhiac, p. 202. Warnkoenig and Stein, ‘Französische Staats- und Rechtsgeschichte,’ vol. ii. p. 257.
+[2460] Ginoulhiac, p. 202. Warnkoenig and Stein, ‘Französische
+Staats- und Rechtsgeschichte,’ vol. ii. p. 257.
 
 [2461] ‘Ancient Laws of Ireland,’ vol. i. p.  155; vol. iv. p. 63.
 
@@ -16327,7 +16529,8 @@ Langsdorf, _loc. cit._ vol. i. p.  153).
 
 [2494] Cauvet, in ‘Revue de législation,’ vol. xxiv. p. 154.
 
-[2495] Cauvet, in ‘Revue de législation,’ vol. xxiv. p. 155. Meier and Schömann, ‘Der attische Process,’ pp. 518, _et seq._ Mayer, ‘Die Rechte der Israeliten,’ &c., vol. ii. pp. 345, _et seq._ Hermann-Blümner, _loc. cit._ p. 265. Smith, Wayte, and Marindin, _loc. cit._ vol. i. p.  692.
+[2495] Cauvet, in ‘Revue de législation,’ vol. xxiv. p. 155. Meier and Schömann, ‘Der attische Process,’ pp. 518, _et seq._ Mayer, ‘Die Rechte der Israeliten,’ &c., vol. ii. pp. 345, _et seq._
+Hermann-Blümner, _loc. cit._ p. 265. Smith, Wayte, and Marindin, _loc. cit._ vol. i. p.  692.
 
 [2496] Potter, ‘Archaeologia Graeca,’ vol. ii. p. 273.
 
@@ -16339,9 +16542,11 @@ Langsdorf, _loc. cit._ vol. i. p.  153).
 
 [2500] Maine, ‘Early History of Institutions,’ pp. 338.
 
-[2501] Eccius, in v. Holtzendorff, ‘Encyclopädie der Rechtswissenschaft,’ pt. ii. vol. i. pp. 412, _et seq._
+[2501] Eccius, in v. Holtzendorff, ‘Encyclopädie der
+Rechtswissenschaft,’ pt. ii. vol. i. pp. 412, _et seq._
 
-[2502] Weinhold, ‘Deutsche Frauen,’ vol. i. p.  331. _Idem_, ‘Altnordisches Leben,’ pp. 241, _et seq._
+[2502] Weinhold, ‘Deutsche Frauen,’ vol. i. p.  331. _Idem_,
+‘Altnordisches Leben,’ pp. 241, _et seq._
 
 [2503] Olivecrona, _loc. cit._ p. 51. Nordström, loc. _cit. vol._ ii. p. 50.
 
@@ -16357,7 +16562,8 @@ Langsdorf, _loc. cit._ vol. i. p.  153).
 
 [2509] Acosta, _loc. cit._ vol. ii. p. 370.
 
-[2510] Kenai (Richardson, _loc. cit._ vol. i. p.  407), Thlinkets (Holmberg, in ‘Acta Soc. Sci. Fennicæ,’ vol. iv. p. 315), Ahts (Bancroft, _loc. cit._ vol. i. p. 197), Creeks (Hawkins, in ‘Trans.
+[2510] Kenai (Richardson, _loc. cit._ vol. i. p.  407), Thlinkets (Holmberg, in ‘Acta Soc. Sci. Fennicæ,’ vol. iv. p. 315), Ahts
+(Bancroft, _loc. cit._ vol. i. p. 197), Creeks (Hawkins, in ‘Trans.
 American Ethn. Soc.,’ vol. iii. pt. i. p. 66), Kingsmill Islanders (Wilkes, _loc. cit._ vol. v. p.  101), Siamese (Moore, _loc. cit._ p. 169), Kukis (Lewin, _loc. cit._ p. 254), Abyssinians (Lobo, _loc. cit._ p. 26), people of Madagascar (Rochon, _loc. cit._ p. 747), Touaregs (Chavanne, ‘Die Sahara,’ p. 181).
 
 [2511] _Cf._ Heriot, _loc. cit._ p. 335 (North American Indians);
@@ -16388,7 +16594,8 @@ Martius, _loc. cit._ vol. i. p.  115 (Brazilian aborigines); Bove, _loc. cit._ p
 
 [2523] For _dos necessaria_ in Germany during the Middle Ages, see Mittermaier, ‘Grundsätze des gemeinen deutschen Privatrechts,’ vol. ii. p. 3.
 
-[2524] Eccius, in v. Holtzendorff, ‘Encyclopädie der Rechtswissenschaft,’ pt. ii. vol. i. p.  414.
+[2524] Eccius, in v. Holtzendorff, ‘Encyclopädie der
+Rechtswissenschaft,’ pt. ii. vol. i. p.  414.
 
 [2525] ‘Code Napoléon,’ art. 204.
 
@@ -16437,14 +16644,17 @@ Bancroft, _loc. cit._ vol. i. p.  92), Mahlemuts (Bancroft, vol. i. p. 81), Chip
 
 [2547] Post, ‘Die Grundlagen des Rechts,’ p. 240.
 
-[2548] Waitz, _loc. cit._ vol. iii. p. 105. See Lippert, ‘Kulturgeschichte,’ vol. ii. pp. 141, _et seq._; Mantegazza, ‘Geschlechtsverhältnisse des Menschen,’ ch. xiii.
+[2548] Waitz, _loc. cit._ vol. iii. p. 105. See Lippert,
+‘Kulturgeschichte,’ vol. ii. pp. 141, _et seq._; Mantegazza,
+‘Geschlechtsverhältnisse des Menschen,’ ch. xiii.
 
 [2549] Dalton, _loc. cit._ p. 216.
 
 [2550] Wilken, in ‘Bijdragen,’ &c., ser. v. vol. iv. p. 405.
 
 [2551] Sibree, _loc. cit._ p. 251. Dubois, _loc. cit._ p. 107. v.
-Schroeder, _loc. cit._ p. 82. Mantegazza, p. 287. de Gubernatis, ‘Storia comparata degli usi nuziali,’ p. 168.
+Schroeder, _loc. cit._ p. 82. Mantegazza, p. 287. de Gubernatis,
+‘Storia comparata degli usi nuziali,’ p. 168.
 
 [2552] v. Eschwege, ‘Journal von Brasilien,’ vol. i. p.  96.
 
@@ -16454,7 +16664,8 @@ Folk-Lore Congress, 1891,’ pp. 280, _et seq._; de Gubernatis, p. 168.
 
 [2554] v. Schroeder, p. 84.
 
-[2555] Winternitz, _loc. cit._ p. 282. _Cf._ Haas, ‘Die Heirathsgebräuche der alten Inder,’ in Weber, ‘Indische Studien,’ vol. v. pp. 310, _et seq._ (Hindus).
+[2555] Winternitz, _loc. cit._ p. 282. _Cf._ Haas, ‘Die
+Heirathsgebräuche der alten Inder,’ in Weber, ‘Indische Studien,’ vol. v. pp. 310, _et seq._ (Hindus).
 
 [2556] Wilken, in ‘Bijdragen,’ ser. v. vol. iv. p. 409.
 
@@ -16523,7 +16734,8 @@ Bock, ‘Temples and Elephants,’ p. 307 (Mussus); Turner, ‘Samoa,’ p. 276 
 
 [2588] Vámbéry, ‘Das Türkenvolk,’ pp. 339, 459, _et seq._
 
-[2589] Sinhalese (Davy, _loc. cit._ p. 285), Naickers (Kearns, ‘Kalyán’a Shat’anku,’ p. 54), Gonds and Korkús (Forsyth, _loc. cit._ p. 149), Khyoungtha (Lewin, _loc. cit._ pp. 126, _et seq._), Siamese (Bock, ‘Temples and Elephants,’ p. 183), Kalmucks (Georgi, _loc. cit._ p. 411), Chinese (Wells Williams, _loc. cit._ vol. i. p. 785), Japanese (Küchler, in ‘Trans. As. Soc. Japan,’ vol. xiii. p. 121), ancient Mexicans (Waitz, _loc. cit._ vol. iv. p. 132). In this connection should also be noticed the ‘lucky days,’ when matrimony in general is concluded under the best auspices. In China, these are especially marked in the almanacks (Montgomery, _loc. cit._ vol. ii. p. 268). The spring season and the last month in the year are regarded as the most fortunate nuptial periods in that country (Wells Williams, vol. i. p.  791), whereas the ninth month is considered very unpropitious (Gray, _loc. cit._ vol. i. p.  187). Among the Bedouins of Mount Sinai (Burckhardt, _loc. cit._ p. 152), the Egyptians (Lane, _loc. cit._ vol. i. pp. 222, _et seq._), and the Mohammedan negroes of Senegambia (Reade, _loc. cit._ p. 453), Friday is esteemed the most fortunate day for marriage; while the Copts generally marry on the night preceding Sunday (Lane, vol. ii. p. 331). In India, the month Phalguna was considered the luckiest period (v. Bohlen, _loc. cit._ vol. ii. p. 148), and in Morocco, as I am informed by Dr. Churcher, the month called Moolood (birth of Mohammed). Again, in Thuringia, marriages are generally contracted at the time of the full moon (Schmidt, ‘Sitten und Gebräuche in Thüringen,’ p. 28); whilst in Orkney and Esthonia, no couple would consent to marry except at the time of the crescent moon. The same superstition prevailed among the ancient Hindus, Greeks, and Germans (v. Schroeder, _loc. cit._ p. 50).
+[2589] Sinhalese (Davy, _loc. cit._ p. 285), Naickers (Kearns,
+‘Kalyán’a Shat’anku,’ p. 54), Gonds and Korkús (Forsyth, _loc. cit._ p. 149), Khyoungtha (Lewin, _loc. cit._ pp. 126, _et seq._), Siamese (Bock, ‘Temples and Elephants,’ p. 183), Kalmucks (Georgi, _loc. cit._ p. 411), Chinese (Wells Williams, _loc. cit._ vol. i. p. 785), Japanese (Küchler, in ‘Trans. As. Soc. Japan,’ vol. xiii. p. 121), ancient Mexicans (Waitz, _loc. cit._ vol. iv. p. 132). In this connection should also be noticed the ‘lucky days,’ when matrimony in general is concluded under the best auspices. In China, these are especially marked in the almanacks (Montgomery, _loc. cit._ vol. ii. p. 268). The spring season and the last month in the year are regarded as the most fortunate nuptial periods in that country (Wells Williams, vol. i. p.  791), whereas the ninth month is considered very unpropitious (Gray, _loc. cit._ vol. i. p.  187). Among the Bedouins of Mount Sinai (Burckhardt, _loc. cit._ p. 152), the Egyptians (Lane, _loc. cit._ vol. i. pp. 222, _et seq._), and the Mohammedan negroes of Senegambia (Reade, _loc. cit._ p. 453), Friday is esteemed the most fortunate day for marriage; while the Copts generally marry on the night preceding Sunday (Lane, vol. ii. p. 331). In India, the month Phalguna was considered the luckiest period (v. Bohlen, _loc. cit._ vol. ii. p. 148), and in Morocco, as I am informed by Dr. Churcher, the month called Moolood (birth of Mohammed). Again, in Thuringia, marriages are generally contracted at the time of the full moon (Schmidt, ‘Sitten und Gebräuche in Thüringen,’ p. 28); whilst in Orkney and Esthonia, no couple would consent to marry except at the time of the crescent moon. The same superstition prevailed among the ancient Hindus, Greeks, and Germans (v. Schroeder, _loc. cit._ p. 50).
 In Scotland, formerly, nearly all avoided contracting marriage in May, and the Lowlanders were disinclined to marry on Friday (Rogers, _loc. cit._ p. 112). The Romans considered May and the first half of June an unlucky period (Rossbach, _loc. cit._ p. 265). In Egypt, it is a common belief that, if any one make a marriage contract in the month of Moharram, the marriage will be unhappy and soon dissolved, hence few persons do so (Lane, vol. i. p.  219, note *). For ‘unlucky days’ among the tribes of the Indian Archipelago, see Wilken, in ‘Bijdragen,’ &c., ser. v. vol. i. p.  380.
 
 [2590] Acosta, _loc. cit._ vol. ii. p. 370.
@@ -16623,7 +16835,8 @@ Colebrooke, in ‘Asiatick Researches,’ vol. vii. pp. 288-310.
 
 [2635] ‘ii. Chronicles,’ ch. xi. vv. 21, 23.
 
-[2636] ‘Deuteronomy,’ ch. xxi. v. 15. Scheppig, in Spencer, ‘Descriptive Sociology,’ Hebrews and Phœnicians, p. 8.
+[2636] ‘Deuteronomy,’ ch. xxi. v. 15. Scheppig, in Spencer,
+‘Descriptive Sociology,’ Hebrews and Phœnicians, p. 8.
 
 [2637] Andree, _loc. cit._ p. 147.
 
@@ -16653,7 +16866,8 @@ Colebrooke, in ‘Asiatick Researches,’ vol. vii. pp. 288-310.
 
 [2650] Balfour, _loc. cit._ vol. iii. p. 252.
 
-[2651] Becker, _loc. cit._ vol. ii. pp. 438, _et seq._ Jacobs, ‘Vermischte Schriften,’ vol. iv. pp. 215, _et seq._
+[2651] Becker, _loc. cit._ vol. ii. pp. 438, _et seq._ Jacobs,
+‘Vermischte Schriften,’ vol. iv. pp. 215, _et seq._
 
 [2652] ‘The Iliad,’ book xxi. v. 88. Grote, ‘History of Greece,’ vol. ii. p. 25, note 2.
 
@@ -16810,7 +17024,9 @@ Forsyth, _loc. cit._ p. 148 (Gonds and Korkús). Fytche, _loc. cit._ vol. ii. p.
 
 [2723] Gray, _loc. cit._ vol. i. p.  184.
 
-[2724] Kirghiz (Finch, ‘Reise nach West-Sibirien,’ p. 167), Galchas (de Ujfalvy, ‘Le Kohistan,’ p. 16), Kalmucks (Pallas, ‘Merkwürdigkeiten der Morduanen, Kasaken, Kalmücken,’ &c., pp. 263, _et seq._), Tartars, Tunguses, Kamchadales (Georgi, _loc. cit._ pp. 103, 116, 118, 324, 341), Chukchi (Nordenskiöld, ‘Vergas färd kring Asien och Europa,’ vol. ii. p. 142), Samoyedes (‘Ymer,’ vol. iii. p. 144), Ostyaks (Latham, ‘Descriptive Ethnology,’ vol. i. p.  457), Mordvins and Cheremises (‘Äbo Tidningar,’ 1794, no. 51), Ossetes (v.
+[2724] Kirghiz (Finch, ‘Reise nach West-Sibirien,’ p. 167),
+Galchas (de Ujfalvy, ‘Le Kohistan,’ p. 16), Kalmucks (Pallas,
+‘Merkwürdigkeiten der Morduanen, Kasaken, Kalmücken,’ &c., pp. 263, _et seq._), Tartars, Tunguses, Kamchadales (Georgi, _loc. cit._ pp. 103, 116, 118, 324, 341), Chukchi (Nordenskiöld, ‘Vergas färd kring Asien och Europa,’ vol. ii. p. 142), Samoyedes (‘Ymer,’ vol. iii. p. 144), Ostyaks (Latham, ‘Descriptive Ethnology,’ vol. i. p.  457), Mordvins and Cheremises (‘Äbo Tidningar,’ 1794, no. 51), Ossetes (v.
 Haxthausen, ‘Transcaucasia,’ p. 402), &c.
 
 [2725] Crawfurd, _loc. cit._ vol. i. pp. 76, _et seq._
@@ -16834,7 +17050,8 @@ Anthr. Inst.,’ vol. iii. p. 22.
 
 [2732] New Guinea (Finsch, ‘Neu-Guinea,’ p. 82. Lawes, in ‘Proceed.
 Roy. Geo. Soc.,’ N. S.  vol. ii. p. 614. Stone, ‘A Few Months in New Guinea,’ p. 93. Thomson, ‘British New Guinea,’ p. 193. Bink, in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. xi. p. 396. Kohler, in ‘Zeitschr. f. vgl. Rechtswiss.,’ vol. vii. p. 370), New Hanover (Strauch, in ‘Zeitschr. f. Ethnol.,’ vol. ix. p. 62), New Ireland (‘Das Ausland,’ 1881, p. 29), Solomon Islands (Elton, in ‘Jour.
-Anthr. Inst.,’ vol. vii. p. 95), Tana of the New Hebrides (Turner, ‘Samoa,’ p. 317), Fiji (Zimmermann, _loc. cit._ vol. i. p.  400), Caroline Group (‘Deutsche Rundschau für Geographie und Statistik,’ vol. viii. p. 65), Pelew Islands (‘Ymer,’ vol. iv. p. 333), Tonga (Cook, ‘Voyage to the Pacific Ocean,’ vol. i. p.  401), Tahiti (_ibid._, vol. ii. p. 157), Nukahiva (v. Langsdorf, _loc. cit._ vol. i. p.  153), &c.
+Anthr. Inst.,’ vol. vii. p. 95), Tana of the New Hebrides (Turner, ‘Samoa,’ p. 317), Fiji (Zimmermann, _loc. cit._ vol. i. p.  400), Caroline Group (‘Deutsche Rundschau für Geographie und Statistik,’ vol. viii. p. 65), Pelew Islands (‘Ymer,’ vol. iv. p. 333), Tonga (Cook, ‘Voyage to the Pacific Ocean,’ vol. i. p.  401), Tahiti
+(_ibid._, vol. ii. p. 157), Nukahiva (v. Langsdorf, _loc. cit._ vol. i. p.  153), &c.
 
 [2733] Eskimo (Lyon, _loc. cit._ p. 352. Franklin, ‘Journey,’ p. 263.
 Cranz, _loc. cit._ vol. i. p.  147. Waitz, _loc. cit._ vol. iii. p. 308), Mahlemuts (Bancroft, _loc. cit._ vol. i. p.  81), Ingaliks (Dall, _loc. cit._ p. 196), Chippewyans (Richardson, _loc. cit._ vol. ii. p. 23), Tacullies (Bancroft, vol. i. p.  123), Ahts (Sproat, _loc. cit._ p. 98), Nutkas (Maine, ‘British Columbia and Vancouver Island,’ p. 276), Chinooks (Bancroft, vol. i. p.  241), Mandans (Catlin, _loc. cit._ vol. i. p.  119), other North American tribes (Heriot, _loc. cit._ pp. 551, _et seq._ Harmon, _loc. cit._ pp. 292, 339. Buchanan, ‘North American Indians,’ p. 338), Moxes (Heriot, p. 326), Mosquitoes (Bancroft, vol. i. p.  733, note 37), Indians of Guiana (Schomburgk, in ‘Jour. Ethn. Soc. London,’ vol. i. p.  270), Passés, Uaupés, Macusís (v. Martius, _loc. cit._ vol. i. p.  511, 600, 642), Coroados (Hensel, ‘Die Coroados der brasilianischen Provinz Rio Grande do Sul,’ in ‘Zeitschr. f. Ethnol.,’ vol. i. p. 130), Botocudos (v. Tschudi, _loc. cit._ vol. ii. p. 283), and other Brazilian tribes (v. Martius, vol. i. p.  104), Minuanes, Pampas, Guanas, Mbayas (Azara, loc. _cit. vol._ ii. pp. 33, 44, 95, 114), Abipones (Dobrizhoffer, _loc. cit._ vol. ii. p. 138), Patagonians (Musters, _loc. cit._ p. 187).
@@ -16873,7 +17090,8 @@ Soc.,’ vol iii. p. 339.
 
 [2747] Franklin, ‘Journey,’ p. 70.
 
-[2748] Eskimo, Chinooks (Waitz, _loc. cit._ vol. iii. pp. 308, 338), Ahts (Sproat, _loc. cit._ p. 98), Indians of Western Washington and North-Western Oregon (Gibbs, ‘Tribes of Western Washington and Northwestern Oregon,’ in ‘Contributions to North American Ethnology,’ vol. i. p.  198), &c.
+[2748] Eskimo, Chinooks (Waitz, _loc. cit._ vol. iii. pp. 308, 338), Ahts (Sproat, _loc. cit._ p. 98), Indians of Western Washington and North-Western Oregon (Gibbs, ‘Tribes of Western Washington and
+Northwestern Oregon,’ in ‘Contributions to North American Ethnology,’ vol. i. p.  198), &c.
 
 [2749] Erman, in ‘Zeitschr. f. Ethnol.,’ vol. iii. p. 162.
 
@@ -16977,7 +17195,8 @@ Cultur,’ p. 430.
 
 [2794] Burton, ‘The City of the Saints,’ p. 518.
 
-[2795] Ancient Hindus (‘The Laws of Manu,’ ch. iii. v. 12) and Persians (Spiegel, _loc. cit._ vol. iii. p. 679), Chinese (Gray, _loc. cit._ vol vi. pp. 212, _et seq._), Malays (Crawfurd, _loc. cit._ vol. i. p.  77).
+[2795] Ancient Hindus (‘The Laws of Manu,’ ch. iii. v. 12) and
+Persians (Spiegel, _loc. cit._ vol. iii. p. 679), Chinese (Gray, _loc. cit._ vol vi. pp. 212, _et seq._), Malays (Crawfurd, _loc. cit._ vol. i. p.  77).
 
 [2796] Waitz, _loc. cit._ vol. iii. p. 383.
 
@@ -17012,7 +17231,10 @@ Cultur,’ p. 430.
 
 [2811] Schomburgk, in Ralegh, ‘The Discovery of Guiana,’ p. 110, note.
 
-[2812] Chavanne, ‘Die Sahara,’ p. 397. Cook, ‘Voyage to the Pacific Ocean,’ vol. ii. p. 157. Vámbéry, ‘Das Türkenvolk,’ p. 248. ‘Das Ausland,’ 1881, p. 15. Munzinger, _loc. cit._ p. 246 (Marea). Thomson, ‘Through Masai Land,’ p. 260 (Masai).
+[2812] Chavanne, ‘Die Sahara,’ p. 397. Cook, ‘Voyage to the Pacific
+Ocean,’ vol. ii. p. 157. Vámbéry, ‘Das Türkenvolk,’ p. 248. ‘Das
+Ausland,’ 1881, p. 15. Munzinger, _loc. cit._ p. 246 (Marea). Thomson,
+‘Through Masai Land,’ p. 260 (Masai).
 
 [2813] King, in ‘Jour. Ethn. Soc. London,’ vol. i. p.  147. ‘Das Ausland,’ 1881, p. 698. Cranz, _loc. cit._ vol. i. p.  147.
 
@@ -17024,7 +17246,8 @@ Cultur,’ p. 430.
 
 [2817] Dalton, _loc. cit._ p. 8.
 
-[2818] Ewald, _loc. cit._ p. 196. Herzog-Schaff, ‘Religious Encyclopædia,’ vol. ii. p. 1415. For other instances, see Georgi, _loc. cit._ p. 182 (Votyaks); Steller, _loc. cit._ p. 347 (Kamchadales);
+[2818] Ewald, _loc. cit._ p. 196. Herzog-Schaff, ‘Religious
+Encyclopædia,’ vol. ii. p. 1415. For other instances, see Georgi, _loc. cit._ p. 182 (Votyaks); Steller, _loc. cit._ p. 347 (Kamchadales);
 Dall, _loc. cit._ p. 524 (Ainos of the Kuriles).
 
 [2819] v. Langsdorf, _loc. cit._ vol. ii. p. 47. Christianity has now extirpated this custom among the Aleuts (‘Das Ausland,’ 1881, p. 792).
@@ -17073,7 +17296,8 @@ Ethn. Soc. London,’ vol. i. p.  147. Waitz, _loc. cit._ vol. iii. p.
 
 [2839] Rowney, _loc. cit._ p. 158.
 
-[2840] Fischer, ‘Memoir of Sylhet, Kachar, and the Adjacent Districts,’ in ‘Jour. As. Soc. Bengal,’ vol. ix. pt. ii. p. 834.
+[2840] Fischer, ‘Memoir of Sylhet, Kachar, and the Adjacent
+Districts,’ in ‘Jour. As. Soc. Bengal,’ vol. ix. pt. ii. p. 834.
 
 [2841] Man, _loc. cit._ p. 100.
 
@@ -17266,7 +17490,8 @@ China Branch,’ vol. v. pp. 13, _et seq._
 
 [2931] Waitz, ‘Introduction to Anthropology,’ p. 112. Price, in ‘Jour. Anthr. Inst.,’ vol. i. p.  189.
 
-[2932] Laing, ‘Travels in the Timannee, Kooranko, and Soolima Countries,’ p. 59.
+[2932] Laing, ‘Travels in the Timannee, Kooranko, and Soolima
+Countries,’ p. 59.
 
 [2933] ‘Globus,’ vol. xli. p. 253.
 
@@ -17359,7 +17584,8 @@ Sadler, _loc. cit._ vol. ii. pp. 333, _et seq._
 
 [2975] Düsing, ‘Die Regulierung des Geschlechtsverhältnisses bei der Vermehrung der Menschen, Tiere und Pflanzen.'
 
-[2976] Ploss, ‘Ueber die das Geschlechtsverhältniss der Kinder bedingenden Ursachen,’ in ‘Monatsschrift für Geburtskunde und Frauenkrankheiten,’ vol. xii. pp. 321-360.
+[2976] Ploss, ‘Ueber die das Geschlechtsverhältniss der Kinder bedingenden Ursachen,’ in ‘Monatsschrift für Geburtskunde und
+Frauenkrankheiten,’ vol. xii. pp. 321-360.
 
 [2977] _Ibid._, vol. xii. p. 340.
 
@@ -17372,7 +17598,8 @@ In the region between 501 to 1,000 feet, which is the most fertile (_ibid._, p. 
 
 [2981] Davy, _loc. cit._ p. 107, note.
 
-[2982] Seemann, ‘Voyage of _Herald_,’ vol. ii. p. 66 (Western Eskimo). v. Humboldt, ‘Personal Narrative,’ vol. v. p.  548 (Avanos and Maypurs). Waitz-Gerland, _loc. cit._ vol. vi. p. 128 (Nukahivans).
+[2982] Seemann, ‘Voyage of _Herald_,’ vol. ii. p. 66 (Western Eskimo). v. Humboldt, ‘Personal Narrative,’ vol. v. p.  548 (Avanos and
+Maypurs). Waitz-Gerland, _loc. cit._ vol. vi. p. 128 (Nukahivans).
 Haeckel, ‘Indische Reisebriefe,’ p. 240 (Sinhalese). Marshall, _loc. cit._ p. 214; Shortt, in ‘Trans. Ethn. Soc.,’ N. S.  vol. vii. p. 240 (Todas). Dunlop, _loc. cit._ p. 181; Fraser, ‘Journal of a Tour through the Himālā Mountains,’ p. 208; Stulpnagel, in ‘The Indian Antiquary,’ vol. vii. p. 133 (Himalayans). Rémusat, _loc. cit._ vol. i. p.  245 (Massagetæ).
 
 [2983] Seemann, ‘Voyage of _Herald_,’ vol. ii. p. 66.
@@ -17387,7 +17614,8 @@ Haeckel, ‘Indische Reisebriefe,’ p. 240 (Sinhalese). Marshall, _loc. cit._ p
 
 [2988] Rockhill, _loc. cit._ p. 214, note.
 
-[2989] Koeppen, vol. i. pp. 476, _et seq._ note 2. Du Halde, ‘Description de la Chine,’ vol. iv. p. 572.
+[2989] Koeppen, vol. i. pp. 476, _et seq._ note 2. Du Halde,
+‘Description de la Chine,’ vol. iv. p. 572.
 
 [2990] Cunningham, in ‘Jour. As. Soc. Bengal,’ vol. xiii. pt. i. p.
 202.
@@ -17448,7 +17676,8 @@ Wilson, pp. 215, _et seq._
 
 [3017] Süssmilch, _loc. cit._ vol. ii. pp. 260, _et seq._
 
-[3018] Felkin, ‘Contribution to the Determination of Sex,’ in ‘Edinburgh Medical Journal,’ vol. xxxii. pt. i. pp. 233-236.
+[3018] Felkin, ‘Contribution to the Determination of Sex,’ in
+‘Edinburgh Medical Journal,’ vol. xxxii. pt. i. pp. 233-236.
 
 [3019] Jacobs, in ‘Jour. Anthr. Inst.,’ vol. xv. pp. 44, _et seq._
 
@@ -17494,7 +17723,8 @@ Stieda, in his ‘Eheschliessungen in Elsass-Lothringen’ (1872-1876), gives th
 
 [3039] Moore, _loc. cit._ p. 223.
 
-[3040] Thomson, ‘Notes on the Basin of the River Rovuma,’ in ‘Proceed. Roy. Geo. Soc.,’ N. S.  vol. iv. p. 75.
+[3040] Thomson, ‘Notes on the Basin of the River Rovuma,’ in
+‘Proceed. Roy. Geo. Soc.,’ N. S.  vol. iv. p. 75.
 
 [3041] Seemann, ‘Viti,’ p. 191.
 
@@ -17687,7 +17917,9 @@ Humboldt, ‘Personal Narrative,’ vol. v. p.  548 (Indians on Orinoco).
 
 [3128] Waitz, _loc. cit._ vol. ii. p. 109.
 
-[3129] Bancroft, _loc. cit._ vol. i. p.  512. Schadenberg, in ‘Zeitschr. f. Ethnol.,’ vol. xvii. p. 12. Le Bon, ‘La civilisation des Arabes,’ p. 424. _Cf._ Nansen, _loc. cit._ vol. ii. p. 321 (Greenlanders).
+[3129] Bancroft, _loc. cit._ vol. i. p.  512. Schadenberg, in
+‘Zeitschr. f. Ethnol.,’ vol. xvii. p. 12. Le Bon, ‘La civilisation des Arabes,’ p. 424. _Cf._ Nansen, _loc. cit._ vol. ii. p. 321
+(Greenlanders).
 
 [3130] Baker, ‘The Nile Tributaries,’ pp. 125-127.
 
@@ -17751,7 +17983,8 @@ Shooter, _loc. cit._ p. 78; v. Weber, _loc. cit._ vol. i. pp. 329, _et seq._; Ma
 
 [3158] Domenech, _loc. cit._ vol. ii. p. 306.
 
-[3159] Eastern Tinneh (Ross, in ‘Smith. Rep.,’ 1866, p. 310), Naudowessies (Carver, _loc. cit._ p. 367), Kaviaks (Dall, _loc. cit._ p. 138), Northern Indians (Hearne, _loc. cit._ pp. 129, _et seq._), Crees (Mackenzie, ‘Voyages,’ pp. xcvi. _et seq._), Indians of the Californian Peninsula (Baegert, in ‘Smith. Rep.,’ 1863, p. 368), Minnetarees and Mandans (Lewis and Clarke, _loc. cit._ p. 307), Caribs (Waitz, _loc. cit._ vol. iii. p. 383).
+[3159] Eastern Tinneh (Ross, in ‘Smith. Rep.,’ 1866, p. 310),
+Naudowessies (Carver, _loc. cit._ p. 367), Kaviaks (Dall, _loc. cit._ p. 138), Northern Indians (Hearne, _loc. cit._ pp. 129, _et seq._), Crees (Mackenzie, ‘Voyages,’ pp. xcvi. _et seq._), Indians of the Californian Peninsula (Baegert, in ‘Smith. Rep.,’ 1863, p. 368), Minnetarees and Mandans (Lewis and Clarke, _loc. cit._ p. 307), Caribs (Waitz, _loc. cit._ vol. iii. p. 383).
 
 [3160] Indians of Oregon (Bancroft, _loc. cit._ vol. i. p.  277.
 Schoolcraft, _loc. cit._ vol. v. p.  654), Crows (Bastian, ‘Der Papua des dunkeln Inselreichs,’ p. 128, note 8), Blackfeet (_Idem_, in ‘Zeitschr. f. Ethnol.,’ vol. vi. pp. 403, _et seq._, note).
@@ -17817,7 +18050,8 @@ Bastian, in ‘Zeitschr. f. Ethnol.,’ vol. vi. p. 388.
 
 [3189] Stulpnagel, in ‘The Indian Antiquary,’ vol. vii. p. 134. _Cf._ Davy, _loc. cit._ p. 287.
 
-[3190] Gordon Cumming, _loc. cit._ p. 406 (Tibetans). Beauregard, in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. v. pp. 264, _et seq._ (Massagetæ). See _ante_, p. 116.
+[3190] Gordon Cumming, _loc. cit._ p. 406 (Tibetans). Beauregard, in ‘Bull. Soc. d’Anthr.,’ ser. iii. vol. v. pp. 264, _et seq._
+(Massagetæ). See _ante_, p. 116.
 
 [3191] Emerson Tennent, _loc. cit._ vol. ii. p. 429.
 
@@ -17989,7 +18223,8 @@ Lumholtz, _loc. cit._ pp. 193, 213.
 
 [3270] Quoted by Pridham, _loc. cit._ vol. i. p.  253.
 
-[3271] Bourien, ‘The Wild Tribes of the Interior of the Malay Peninsula,’ in ‘Trans. Ethn. Soc.,’ N.S. vol. iii. p. 80.
+[3271] Bourien, ‘The Wild Tribes of the Interior of the Malay
+Peninsula,’ in ‘Trans. Ethn. Soc.,’ N.S. vol. iii. p. 80.
 
 [3272] Jellinghaus, in ‘Zeitschr. f. Ethnol.,’ vol. iii. p. 370. Yule, ‘Notes on the Kasia Hills,’ in ‘Jour. As. Soc. Bengal,’ vol. xiii. pt. ii. p. 624. Huc, _loc. cit._ vol. i. p.  186.
 

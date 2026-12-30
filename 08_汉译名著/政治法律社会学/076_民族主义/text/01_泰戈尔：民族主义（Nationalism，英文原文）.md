@@ -61,11 +61,13 @@ NATIONALISM
 
 MACMILLAN AND CO., LIMITED
 
-LONDON · BOMBAY · CALCUTTA · MADRAS MELBOURNE
+LONDON · BOMBAY · CALCUTTA · MADRAS
+MELBOURNE
 
 THE MACMILLAN COMPANY
 
-NEW YORK · BOSTON · CHICAGO DALLAS · SAN FRANCISCO
+NEW YORK · BOSTON · CHICAGO
+DALLAS · SAN FRANCISCO
 
 THE MACMILLAN CO. OF CANADA, LTD.
 
@@ -177,7 +179,8 @@ Of all things in Western civilization, those which this Western Nation has given
 
 On the other hand, our former governments were woefully lacking in many of the advantages of the modern government. But because those were not the governments by the Nation, their texture was loosely woven, leaving big gaps through which our own life sent its threads and imposed its designs. I am quite sure in those days we had things that were extremely distasteful to us. But we know that when we walk barefooted upon ground strewn with gravel, our feet come gradually to adjust themselves to the caprices of the inhospitable earth; while if the tiniest particle of gravel finds its lodgment inside our shoes we can never forget and forgive its intrusion. And these shoes are the government by the Nation,--it is tight, it regulates our steps with a closed-up system, within which our feet have only the slightest liberty to make their own adjustments. Therefore, when you produce your statistics to compare the number of gravels which our feet had to encounter in former days with the paucity in the present régime, they hardly touch the real points. It is not a question of the number of outside obstacles but the comparative powerlessness of the individual to cope with them. This narrowness of freedom is an evil which is more radical, not because of its quantity but because of its nature. And we cannot but acknowledge this paradox, that while the spirit of the West marches under its banner of freedom, the Nation of the West forges its iron chains of organization which are the most relentless and unbreakable that have ever been manufactured in the whole history of man.
 
-When the humanity of India was not under the government of the Organization, the elasticity of change was great enough to encourage men of power and spirit to feel that they had their destinies in their own hands. The hope of the unexpected was never absent, and a freer play of imagination, on the part both of the governor and the governed, had its effect in the making of history. We were not confronted with a future, which was a dead white wall of granite blocks eternally guarding against the expression and extension of our own powers, the hopelessness of which lies in the reason that these powers are becoming atrophied at their very roots by the scientific process of paralysis. For every single individual in the country of the No-Nation is completely in the grip of a whole nation,--whose tireless vigilance, being the vigilance of a machine, has not the human power to overlook or to discriminate. At the least pressing of its button the monster organization becomes all eyes, whose ugly stare of inquisitiveness cannot be avoided by a single person amongst the immense multitude of the ruled. At the least turn of its screw, by the fraction of an inch, the grip is tightened to the point of suffocation around every man, woman and child of a vast population, for whom no escape is imaginable in their own country, or even in any country outside their own.
+When the humanity of India was not under the government of the
+Organization, the elasticity of change was great enough to encourage men of power and spirit to feel that they had their destinies in their own hands. The hope of the unexpected was never absent, and a freer play of imagination, on the part both of the governor and the governed, had its effect in the making of history. We were not confronted with a future, which was a dead white wall of granite blocks eternally guarding against the expression and extension of our own powers, the hopelessness of which lies in the reason that these powers are becoming atrophied at their very roots by the scientific process of paralysis. For every single individual in the country of the No-Nation is completely in the grip of a whole nation,--whose tireless vigilance, being the vigilance of a machine, has not the human power to overlook or to discriminate. At the least pressing of its button the monster organization becomes all eyes, whose ugly stare of inquisitiveness cannot be avoided by a single person amongst the immense multitude of the ruled. At the least turn of its screw, by the fraction of an inch, the grip is tightened to the point of suffocation around every man, woman and child of a vast population, for whom no escape is imaginable in their own country, or even in any country outside their own.
 
 It is the continual and stupendous dead pressure of this inhuman upon the living human under which the modern world is groaning. Not merely the subject races, but you who live under the delusion that you are free, are every day sacrificing your freedom and humanity to this fetich of nationalism, living in the dense poisonous atmosphere of world-wide suspicion and greed and panic.
 

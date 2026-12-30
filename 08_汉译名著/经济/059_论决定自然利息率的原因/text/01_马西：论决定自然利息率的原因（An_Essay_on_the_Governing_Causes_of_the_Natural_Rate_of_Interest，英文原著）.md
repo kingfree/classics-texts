@@ -15,7 +15,8 @@ src_sha256: "607c3977107718ed966657a3930356b38c0e7b91d385d03b995ddedea078cb13"
 
 # 马西：论决定自然利息率的原因（An Essay on the Governing Causes of the Natural Rate of Interest，英文原著）
 
-2 —— * : - þ » III 4 ng - 256 * NR. FR. - 0 2 — me EPR En 43 2 *
+2 —— * : - þ » III 4 ng - 256 *
+NR. FR. - 0 2 — me EPR En 43 2 *
 * I 4
 
 m—_— N r
@@ -100,11 +101,15 @@ PREFACE.
 
 bane N Inquiry into Opinions which have
 
-been generally received and long NS eſtabliſhed, is an Undertaking that vll always be ſure to meet with Oppoſition and Cenſure; as it is not only the Author of ſuch Opinions, but many of thoſe who have concurr'd in them, that are apt to think
+been generally received and long
+NS eſtabliſhed, is an Undertaking that vll always be ſure to meet with
+Oppoſition and Cenſure; as it is not only the
+Author of ſuch Opinions, but many of thoſe who have concurr'd in them, that are apt to think
 themſelves affected by it. | |
 
 It is this Confideration, together with Mr.
-Locke's eminently diſtinguiſhed Abilities, and truly great Character, that makes me unwilling to call in Queſtion, ſo long after his Death, any part of what he has wrote, but as it is upon a Subject of general Concern, which cannot be too particularly con-ſidered; I hope, thoſe who have already approv'd of what that Gentleman has ſaid con-
+Locke's eminently diſtinguiſhed Abilities, and truly great Character, that makes me unwilling to call in Queſtion, ſo long after his
+Death, any part of what he has wrote, but as it is upon a Subject of general Concern, which cannot be too particularly con-ſidered; I hope, thoſe who have already approv'd of what that Gentleman has ſaid con-
 
 cerning Intereſt, all not diſapprove of what I
 
@@ -114,7 +119,8 @@ have wrote, unleſs it be for ſome. weightier Rea-
 
 with the candid Part of the World, will not,
 
-flatter myſelf, be looked upon as any want of Reſpect for his Memory; for there are few, if any, who have a greater Veneration for it,
+flatter myſelf, be looked upon as any want of
+Reſpect for his Memory; for there are few, if any, who have a greater Veneration for it,
 
 than
 
@@ -126,7 +132,8 @@ o
 
 1
 
-— 1 1 ” Wo =, Wn { hl — A — n — _ _— * * Be > — - -
+— 1 1 ”
+Wo =, Wn { hl — A — n — _ _— * * Be > — - -
 
 * — — -
 2 1 — . *
@@ -143,11 +150,17 @@ e
 
 — 2 > rs, 08
 
-"i If; and PN 2 _ agree with . bimi N Particular, yet I think, the greatoft Part of: what be has Said * Coin, and 27 Commerce, 10 unanſwerable. \. Every one who 15 acquainted TY Mr. _ . . Locke's Works muſt be ſatisfied, he iar too Prat 4 "Ever of Truth, to objett againſt un uiry into any J. bing he 4wrote ; and I hope une will think me wrong in taking @ Liberty . which he himſelf would bave allowed, had be been living ; as 1 have made no other Uſe of it,
+"i If; and PN 2 _ agree with . bimi N Particular, yet I think, the greatoft Part of: what be has Said * Coin, and
+27 Commerce, 10 unanſwerable.
+\. Every one who 15 acquainted TY Mr.
+_ . . Locke's Works muſt be ſatisfied, he iar too
+Prat 4 "Ever of Truth, to objett againſt un uiry into any J. bing he 4wrote ; and I hope une will think me wrong in taking @ Liberty . which he himſelf would bave allowed, had be been living ; as 1 have made no other Uſe of it,
 
 | - than that of endeauouring to find out what the |
 
-Rate of Intereſt depends on, which may polſibly be in ſome Degree uſeful or TatiefaBory at Klit Tame, .to thoſe who are inclined to employ.
+Rate of Intereſt depends on, which may polſi-
+bly be in ſome Degree uſeful or TatiefaBory at
+Klit Tame, .to thoſe who are inclined to employ.
 Pherr Wegen that as |
 
 "i
@@ -169,14 +182,18 @@ x. 6
 : . 4
 ” . , z : « : - 5
 * * . f 4
-3 8 8 8 f * , * 9 5 7 \ p " . 0 2 * . ” 13 # 1 e 65 8 F Mt 4 q A 8 — * , 1 " 4
+3 8 8 8 f * , * 9 5 7 \ p " . 0 2 * . ” 13 # 1 e 65 8 F Mt 4 q A 8 — * ,
+1 " 4
 1 4
 | Js
 - 1 e * 2
 1
 k ol 4 * > * * 4 F 3 % Y
 p ; L e . 4 . |
-6 * * * . * * 14 F # * 1 * * : v > , . . 4 2 ; . } 2. 4 ; p ; , l . HENS Vs 1 = i 18 — 7 * q ” 1488
+6 * * * . * * 14
+F # * 1 * * : v > , . . 4 2 ; . } 2.
+4 ; p ; , l . HENS
+Vs 1 = i 18 — 7 * q ” 1488
 +
 \
 *
@@ -191,11 +208,13 @@ of INTEREST, Sc.
 al FT ER Sir Willkam Petty and
 
 Mr. Locke have ſaid what governs |
-the Rate of Intereſt, any further EY Conſiderations on the Subject may perhaps be thought unneceſlary ;
+the Rate of Intereſt, any further
+EY Conſiderations on the Subject may perhaps be thought unneceſlary ;
 
 — —
 
-1 whether they really are ſo or not, 1 will not fay, but ſhall leave every one to judge for themſelves, when they have read the following Obſervations upon the Sentiments of thoſe Gen-
+1 whether they really are ſo or not, 1 will not fay, but ſhall leave every one to judge for themſelves, when they have read the following
+Obſervations upon the Sentiments of thoſe Gen-
 
 tlemen, which I have here collected, and ſhall
 
@@ -221,9 +240,11 @@ Thy, —u—.ũ3ᷓ—— — -
 
 66)
 
-Extracis from Sir William Petty's Political '" Arithmetick, and Mr. LORE s 7 reati iſe on ntergſt, cc. n
+Extracis from Sir William Petty's Political
+'" Arithmetick, and Mr. LORE s 7 reati iſe on ntergſt, cc. n
 
-Few Sir- W. Petty's Pilitical Aritbmerick, 8 bird 1 Edition, Printed i in the Year 1699.
+Few Sir- W. Petty's Pilitical Aritbmerick, 8 bird
+1 Edition, Printed i in the Year 1699.
 
 1 1 1. As to Money, the Intereſt thereof was
 * within this fifty Tears,“ at 101. per Cent.
@@ -235,7 +256,8 @@ But the natural Fall of Intereſt, is the Effect
 
 From Mr. Locke's T' reatiſe on Intereſt, .
 
-4 2. By natural Uſe, I mean that Rate of Money, which the preſent Scarcity of it makes
+4 2. By natural Uſe, I mean that Rate of
+Money, which the preſent Scarcity of it makes
 
 it naturally at, upon an equal Diſtribution of it.
 
@@ -251,7 +273,8 @@ ce. Money of a Country is but little, in Proportion to the Debts of the Inhabira
 
 | 46 over Twenty Thouſand 7 ounds, which they
 
-ee lent to the ſeveral Tradeſmen and Inhabitants CY of the Country, ho living above their Gains,
+ee lent to the ſeveral Tradeſmen and Inhabitants
+CY of the Country, ho living above their Gains,
 
 ® Tntereſt was reduced by Law from 10 to 8 per Cent. Aung 1623, 2nd from 8 to 6 per Cent. in 1660. had
 
@@ -307,7 +330,8 @@ cording as he wants it, and this Diſproportion is always felt. For, if Engliſb
 
 Price of Money would be raiſed, as it is of
 
-any other Commodity in a Market, where the Merchandize will not ſerve half the Cuſtomers, and there are two Buyers for one Seller.“
+any other Commodity in a Market, where the
+Merchandize will not ſerve half the Cuſtomers, and there are two Buyers for one Seller.“
 
 Page 6. |
 
@@ -391,14 +415,16 @@ VF
 * Time half an Ounce of Silver, that would the
 Tear before have bought fifteen Pounds of „ Lead, will {till buy the fame Quantity. So & that at the ſame Time Silver, in reſpect of % Wheat z is nine tenths leſs worth than it was, in % Reſpect of Oats two Thirds leſs worth, and
 * in Reſpect of Lead as much worth as before;
-«© The Fall, therefore, or. Riſe of Intereſt, ma-& king immediately, by its Change, neither more e nor leſs Land, Money, or any. Sort of Com-« modity in England, than there was before, <« alters not at all the Value of Money in Re-© ference to Commodities. Becauſe the Meaſure « of that is only the Quantity and Vent, which ce are not immediately changed by the Change of <* Intereſt. So far as the Change of Intereſt con-& duces, in Trade, to the bringing in, or carry-«© ing out Money, or Commodities, and ſo in « Time to the varying their De hap here in „England, from what it was before; ſo far the Change of Intereſt, as all other Things that % promote, or hinder Trade, may alter the Va-©. Jue of Money, in Reference to Commodities.“
+«© The Fall, therefore, or. Riſe of Intereſt, ma-& king immediately, by its Change, neither more e nor leſs Land, Money, or any. Sort of Com-« modity in England, than there was before, <« alters not at all the Value of Money in Re-© ference to Commodities. Becauſe the Meaſure « of that is only the Quantity and Vent, which ce are not immediately changed by the Change of <* Intereſt. So far as the Change of Intereſt con-& duces, in Trade, to the bringing in, or carry-«© ing out Money, or Commodities, and ſo in « Time to the varying their De hap here in „England, from what it was before; ſo far the
+Change of Intereſt, as all other Things that % promote, or hinder Trade, may alter the Va-©. Jue of Money, in Reference to Commodities.“
 
 Page 17. 1 5 | e
 
 9. Firſt, That the Value of Land conſiſts in
 <« this, that, by its conſtant Production of ſaleable % Commodities, it brings in a certain yearly In-
 * come. Secondly, The Value of Commodities
-<« conſiſts in this, that as portable and uſeful Things, they, by their Exchange or Conſump-<< tion, ſupply the Neceſſaries, or Conveniences of ﬆ* Life. Thirdly, In Money there is a double Value; <*© anſwering to both of theſe; 1. As it is capable, © by its Intereſt, to yield us ſuch a yearly In-% come: And in this it has the Nature of Land,
+<« conſiſts in this, that as portable and uſeful
+Things, they, by their Exchange or Conſump-<< tion, ſupply the Neceſſaries, or Conveniences of ﬆ* Life. Thirdly, In Money there is a double Value; <*© anſwering to both of theſe; 1. As it is capable, © by its Intereſt, to yield us ſuch a yearly In-% come: And in this it has the Nature of Land,
 * (the Income of one being called Rent, of the
 * other Uſe) Page 17, 18. 2. Money has a Va-
 
@@ -472,7 +498,8 @@ more than 6 per Cent. to the Borrower, as well as your Land, by the Labour of th
 
 “ 18
 
-new and profitable, and of value to Mankind; but Money is a barren Thing, and produces nothing,
+new and profitable, and of value to Mankind; but
+Money is a barren Thing, and produces nothing,
 
 which Inequality has the ſame Effect too upon
 
@@ -484,9 +511,12 @@ which Inequality has the ſame Effect too upon
 11. It being only the Change of the unt.
 ” 7 of Wheat to its Vent, ſuppoſing we have ill the ſame Sum of Money in the Kingdom;
 
-or elſe the Change of the Quantity of our Money in the Kingdom, ſuppoſing the Quantity s of Wheat, in Reſpect to its Vent be the ſame too, that makes the Change in the Price of Wheat. For if you alter the Quantity, or Vent, on either Side, you preſently alter the Price, „ but no other Way in the World.“ Page 214.
+or elſe the Change of the Quantity of our Money in the Kingdom, ſuppoſing the Quantity s of Wheat, in Reſpect to its Vent be the ſame too, that makes the Change in the Price of
+Wheat. For if you alter the Quantity, or Vent, on either Side, you preſently alter the Price, „ but no other Way in the World.“ Page 214.
 12. That, which raiſes the natural Intereſt of
-Money, is the ſame that raiſes the Rent of Land, i. e. its Aptneſs to bring in yearly to him that manages it, a greater Overplus of Income „ above his Rent, as a Reward to his Labour. 1 That, which cauſes this in Land, is the greater ; Quantity of its Product, in Proportion to the ſame Vent of that particular Fruit, or the ſame Quantity of Product, in Proportion to a great-
+Money, is the ſame that raiſes the Rent of
+Land, i. e. its Aptneſs to bring in yearly to him that manages it, a greater Overplus of Income „ above his Rent, as a Reward to his Labour. 1 That, which cauſes this in Land, is the greater ; Quantity of its Product, in Proportion to the ſame Vent of that particular Fruit, or the ſame
+Quantity of Product, in Proportion to a great-
 
 er Vent of that ſingle Commodity; but that,
 
@@ -498,7 +528,8 @@ er Vent of that ſingle Commodity; but that,
 
 4 . 1
 
-4 ** The natural Value of Money, as it is apt to k yield ſuch an yearly Income by Intereſt, depends ; on the whole Quantity of the then paſſing 5 Money of the Kingdom, in Proportion to the whole Trade of the Kingdom, i. e. the general Vent of all the Commodities. But the natural Value of Money, in exchanging for any one Commodity, is the Quantity of the trading Money of the Kingdom, deſigned for that . 2 „
+4 ** The natural Value of Money, as it is apt to k yield ſuch an yearly Income by Intereſt, depends ; on the whole Quantity of the then paſſing
+5 Money of the Kingdom, in Proportion to the whole Trade of the Kingdom, i. e. the general Vent of all the Commodities. But the natural Value of Money, in exchanging for any one Commodity, is the Quantity of the trading Money of the Kingdom, deſigned for that . 2 „
 
 .CC
 
@@ -544,7 +575,9 @@ Tf
 WY A
 
 ( 12.)
-Commodity, in Proportion to that ſingle Come modity and its Vent. For though any ſingle Man's Neceſſity: and Want, either of Mo-
+Commodity, in Proportion to that ſingle Come
+modity and its Vent. For though any ſingle
+Man's Neceſſity: and Want, either of Mo-
 
 * ney, or any Species of Commodity, being
 
@@ -557,7 +590,8 @@ lar Caſe, that does not at the ſame Time alter
 this conſtant and general Rule.“ Page 24.
 13. That ſuppoſing Wheat a ſtanding Mea-
 
-lure, that is, that there is conſtantly the ſame Quantity of it, in Proportion to its Vent, we ſhall
+lure, that is, that there is conſtantly the ſame
+Quantity of it, in Proportion to its Vent, we ſhall
 
 find Money to run the ſame Variety of Changes
 
@@ -568,14 +602,19 @@ Now that Wheat in England does come neareſt
 
 Wheat with other Commodities, Money, anc
 
-the 5 rly Income of Land, in Henry the Seventh's Time, and now. For ſuppoſing that Primo Hen. 7. N. let 100 2 of Land to A. for 6d Per Annum, per Acre, Rack-Rent, and to B. another 100 Acres of Land, of the lame Soil and yearly Worth with the former, for a Buſhel of Wheat per Acre, Rack-Rent, (a Buſhel of Wheat, about that Time, being probably fold for about 64.) it was then an equal Rent. It, therefore, theſe Leaſes were ſor Years yet to come, it is certain that he, that paid but 64. per Atre, would pay now gos. per Annum, and he that paid a Buſhei of Wheat per Acre, would pay now about 2 5/. per Annum
+the 5 rly Income of Land, in Henry the Seventh's Time, and now. For ſuppoſing that
+Primo Hen. 7. N. let 100 2 of Land to
+A. for 6d Per Annum, per Acre, Rack-Rent, and to B. another 100 Acres of Land, of the lame Soil and yearly Worth with the former, for a Buſhel of Wheat per Acre, Rack-Rent,
+(a Buſhel of Wheat, about that Time, being probably fold for about 64.) it was then an equal Rent. It, therefore, theſe Leaſes were ſor Years yet to come, it is certain that he, that paid but 64. per Atre, would pay now gos. per
+Annum, and he that paid a Buſhei of Wheat per Acre, would pay now about 2 5/. per Annum
 
 +, which would be near about the yearly Value of
 
 the Land, were it to be let now. The Reaſon
 
 * whereof is this, that there being ten Times as
-much Silver now in the World, (the Diſcove-FF of the Weſt-Indies having made the Plenty)
+much Silver now in the World, (the Diſcove-
+FF of the Weſt-Indies having made the Plenty)
 
 as there was then, it is nine Tenths leſs Worth
 
@@ -602,7 +641,8 @@ Page 24, 23. |
 
 14. For, ſuppoſing the Balance of Trade to
 * be equal between England and Holland, but that
-there is in Holland a greater Plenty of Money “than in England (which will appear by the Low-
+there is in Holland a greater Plenty of Money
+“than in England (which will appear by the Low-
 * neſs of the natural Uſe in Holland, and the
 + Heighth of the natural Uſe in England; &c.“
 
@@ -614,7 +654,8 @@ Land into Money, to make the greater Advantage: The Examples of it are ſo rare,
 ct are ſcarce of any Conſideration in the Number |
 of Sellers.
 
-„ This, I think, may be the Reaſon, why in " Queen Elizabeth's Days, (when Sobriety, Fru-<« gality, and Induſtry, brought in daily Increaſe < to the growing Wealth of the Kingdom) Land « kept up its Price, and ſold for more Years «_ Purchaſe, than correſponded to the Intereſt of « Money, then buſily employed in a thriving:
+„ This, I think, may be the Reaſon, why in
+" Queen Elizabeth's Days, (when Sobriety, Fru-<« gality, and Induſtry, brought in daily Increaſe < to the growing Wealth of the Kingdom) Land « kept up its Price, and ſold for more Years «_ Purchaſe, than correſponded to the Intereſt of « Money, then buſily employed in a thriving:
 
 5 Trade, which made the natural Intereſt much
 
@@ -630,9 +671,11 @@ of Sellers.
 
 „J rather think that our thriving Trade was the
 
-<« Cauſe of high Intereſt, every one craving Money T to employ in a profitable Commerce.” Pag. 34. „ 17. Indeed, I grant It would be well for Eug-
+<« Cauſe of high Intereſt, every one craving Money
+T to employ in a profitable Commerce.” Pag. 34. „ 17. Indeed, I grant It would be well for Eug-
 * land, and I wiſh it were fo, that the Plenty of
-Money were ſo great amongſt us, that every Man could borrow, as much as he- could uſe in & Trade, for 4 per Cent. nay, that Men could bor-
+Money were ſo great amongſt us, that every
+Man could borrow, as much as he- could uſe in & Trade, for 4 per Cent. nay, that Men could bor-
 
 % row as much as they could employ for 6 per Cent.
 
@@ -652,19 +695,24 @@ tO
 
 to the Trade of it; and that Sir William Petty-. makes it depend on the Quantity of Money alone; 1o they only differ in regard to Debts; for though
 
-they expreſs themſelves differently concerning Money, yet it is plain they mean one and the
+they expreſs themſelves differently concerning
+Money, yet it is plain they mean one and the
 
 ſame Thing. 4
 
-Mr. Locke alſo mentions the Profits of Trade as inſtrumental in raiſing Intereſt, for Extract 16, he accounts for the high Rate of Intereſt in Queen Elizabeth's Reign, by the Profits of Trade; but then he ſubjects them to the Proportion which the Quantity of Money bears to Trade : For
+Mr. Locke alſo mentions the Profits of Trade as inſtrumental in raiſing Intereſt, for Extract 16, he accounts for the high Rate of Intereſt in
+Queen Elizabeth's Reign, by the Profits of Trade; but then he ſubjects them to the Proportion which the Quantity of Money bears to Trade : For
 
 (Extract 12.) he ſays, © That which ' cauſes In-<« creaſe of Profit to the Borrower of Money, is
 
-«© the leſs Quantity of Money, in proportion to << Trade, or to the Vent of all Commodities taken © together, and vice verſa, &c. From whence it is evident he thought the Proportion which Money bore to Trade, not only governed Intereſt,
+«© the leſs Quantity of Money, in proportion to << Trade, or to the Vent of all Commodities taken © together, and vice verſa, &c. From whence it is evident he thought the Proportion which
+Money bore to Trade, not only governed Intereſt,
 but the Profits of Trade likewiſe. |
 
 * Theſe are the Sentiments of thoſe Gentlemen,
-and theſe would have been mine, had Experience even left the Matter doubtful :- But when I found Mr. Locke*s Poſition relating to the Proportion of Debts claſh*'d with Facts it ſhould have agreed with, and the principal Poſition, concerning the
+and theſe would have been mine, had Experience even left the Matter doubtful :- But when I found
+Mr. Locke*s Poſition relating to the Proportion of
+Debts claſh*'d with Facts it ſhould have agreed with, and the principal Poſition, concerning the
 
 Proportion of Money, contradicted by the ver
 
@@ -674,7 +722,8 @@ out as the beſt, I could not help differing from them, e
 
 On the Proportion of Debts.
 
-TOW IT think the Natural Intereſt of Money is raiſed two ways: Firſt, When the Money of a Country is but little, in Proportion to the Debts of the Inhabitants one ** amongſt another,” ( Extradt g.) If
+TOW IT think the Natural Intereſt of
+Money is raiſed two ways: Firſt, When the Money of a Country is but little, in Proportion to the Debts of the Inhabitants one ** amongſt another,” ( Extradt g.) If
 
 c
 cc
@@ -687,7 +736,8 @@ If Debts had fo conſiderable an Influence over
 
 Natural Intereſt, as Mr. Locke attributes to them,
 
-one might reaſonably 7 to have found the reſent Rate of it more than half what it was 150 Fears ago: For if the Debts which were then
+one might reaſonably 7 to have found the reſent Rate of it more than half what it was 150
+Fears ago: For if the Debts which were then
 
 owing by the Inhabitants of this Iſland, one among another, were a principal Cauſe of Intereſt being
 
@@ -695,7 +745,8 @@ owing by the Inhabitants of this Iſland, one among another, were a principal Ca
 
 which have ſince happened here in that Reſpect, as well in private as publick Affairs, are Arguments for its being above, and not below, Ta
 
-Rate. i 5 1 Luxury and Extravagance are much more general among private People now, than they were formerly; and theſe cannot increaſe, without pro-
+Rate. i 5 1
+Luxury and Extravagance are much more general among private People now, than they were formerly; and theſe cannot increaſe, without pro-
 
 ducing an Increaſe of Debts; and the State of the
 
@@ -707,7 +758,8 @@ defrayed the current Expences ; whereas now, by
 
 frequent Mortgages, the Publick is, and has been. for many Years, at leaſt twice as much Money in debt, as there ever was ſuppoſed Specie in the Nation at any one Time to pay; the greater Part of which is, no doubt, owing to the Inhabitants of
 
-this Country: So that if any Inference is to be made concerning the preſent Rate of Intereſt, from a Compariſon of the publick and private Debts of
+this Country: So that if any Inference is to be made concerning the preſent Rate of Intereſt, from a
+Compariſon of the publick and private Debts of
 
 this Age, with thoſe of our Anceſtors, it ſhould,
 
@@ -724,7 +776,11 @@ monſtrates how little the Debts of People, one
 amongſt
 
 (87; )
-another, have to do with the Rate of Intereſt in the Country wherein they live, for any conſiderable Tract of Time. Nor will taking the Poſition in a more limited Senſe, make much Difference ; for we ſee that notwithſtanding the national Debt has increaſed from forty-five to ſeventy- eight Millions fince the Year 1740, (according to a State of it lately publiſhed in 4 Pamphlet, entitled, Confiderations upon a Reduction of the Land-Tax) the Rate of Intereſt among private People in general, is now much the ſame as it was at that Time: It is indeed ſomewhat higher to the Government than it was ten Years ago, the Reaſon of which I ſhall endeavour to ſhew, when I come to ſpeak of publick Credit: At preſent I ſhall. only fay, that ſuddenly collectlng great Sums of Money does undoubtedly at the Time, raiſe the Rate of Intereſt with Numbers of private People ; juſt as buying great Quantities of Wheat raiſes the Price of That particular Commodity : And thus far I agree with Mr. Locke: But it is manifeſt from what has been ſaid, that when the Demands which occa-ſioned ſuch Riſe is ſatisfied, Intereſt ſoon returns to its natural Rate: For the Price which Money bears in Times of general Danger, or publick Neceſſity, cannot be call'd ſo, any more than the 3 Price which a Man agrees to give for Wheat can be called the natural Price for it, when the Seller takes an Advantage of the Buyer's Neceſſity, or 4 cannot have the Aſſiſtance of Law to oblige him
+another, have to do with the Rate of Intereſt in the Country wherein they live, for any conſiderable
+Tract of Time. Nor will taking the Poſition in a more limited Senſe, make much Difference ; for we ſee that notwithſtanding the national Debt has increaſed from forty-five to ſeventy- eight Millions fince the Year 1740, (according to a State of it lately publiſhed in 4 Pamphlet, entitled, Confiderations upon a Reduction of the Land-Tax) the Rate of
+Intereſt among private People in general, is now much the ſame as it was at that Time: It is indeed ſomewhat higher to the Government than it was ten Years ago, the Reaſon of which I ſhall endeavour to ſhew, when I come to ſpeak of publick Credit: At preſent I ſhall. only fay, that ſuddenly collectlng great Sums of Money does undoubtedly at the Time, raiſe the Rate of Intereſt with Numbers of private People ; juſt as buying great Quantities of Wheat raiſes the Price of
+That particular Commodity : And thus far I agree with Mr. Locke: But it is manifeſt from what has been ſaid, that when the Demands which occa-ſioned ſuch Riſe is ſatisfied, Intereſt ſoon returns to its natural Rate: For the Price which Money bears in Times of general Danger, or publick Neceſſity, cannot be call'd ſo, any more than the
+3 Price which a Man agrees to give for Wheat can be called the natural Price for it, when the Seller takes an Advantage of the Buyer's Neceſſity, or 4 cannot have the Aſſiſtance of Law to oblige him
 to pay for it. |
 It may poſlibly be remarked by ſome, that I have extended Mr. Locke's Poſition further than he deſigned, by bringing in publick Debts z but the Extention is only in Words, and not in Fact; for he ſays, ** The Debts of the Inhabirants one ** amongſt other; and what the Publick awes
 
@@ -734,9 +790,11 @@ Number of People en
 
 (1B)
 
-to private People here, or rather, what one Part jt the Nation owes to the other, is as much a Debt of this Sort, as any that can be named, and only differs from other Debts in having a great
+to private People here, or rather, what one Part jt the Nation owes to the other, is as much a
+Debt of this Sort, as any that can be named, and only differs from other Debts in having a great
 
-inſtead of one, or a few. NET As to the Suppolition which Mr. Locke has
+inſtead of one, or a few. NET
+As to the Suppolition which Mr. Locke has
 
 made to ſupport his Opinion, concerning the Influence of Debts in this Reſpect, I muſt beg Leave
 
@@ -755,22 +813,37 @@ ployed, they would ſend back one half of it to their Mother Country, or to ſom
 lions of ” Money at home, when only five of them
 
 are wanted, without lending the Overplus to Foreigners, as we know the Dutch and Swiſs do?
-Or where is the Merchant, Planter, Farmer, or Tradeſman, who having 2000 J. and can only find Employment for 1000 /. does not lend the other to ſome of his Neighbours, or lay it out in a Purchaſe? Certainly no Man can be thought to act ſo imprudently, much leſs any Number of Men, or
+Or where is the Merchant, Planter, Farmer, or
+Tradeſman, who having 2000 J. and can only find
+Employment for 1000 /. does not lend the other to ſome of his Neighbours, or lay it out in a Purchaſe? Certainly no Man can be thought to act ſo imprudently, much leſs any Number of Men, or
 
-a whole Nation, 1 5 But if theſe Planters ſhould act ſo contrary to their Intereſt, as to keep the whole 20, ooo J. in the Illand, it would be impoſſible for them to lend it all at Intereſt, unleſs the Inhabitants are to be ſuppoſed void of common Underſtanding, which ; is
+a whole Nation, 1 5
+But if theſe Planters ſhould act ſo contrary to their Intereſt, as to keep the whole 20, ooo J. in the Illand, it would be impoſſible for them to lend it all at Intereſt, unleſs the Inhabitants are to be ſuppoſed void of common Underſtanding, which ; is
 
 gaged for the Payment of it,
 
 0 2
 
-(eg) is what any Man muſt be who will pay Intereſt for 200 J. when he wants only 100 J. and yet this is what muſt be done in order to the whole 20,0007. being lent among the People of the Iſland: It is therefore morally impoſſible this Part of Mr.
-Locke's Suppoſition ſhould ever be the Caſe any where; nor is it agreeable to what he himſelf has in another Place mentioned : For he fays, (Extract 5.) ** That no Country borrows of its 1 *« Neighbours, but where there is Need of Money
+(eg) is what any Man muſt be who will pay Intereſt for
+200 J. when he wants only 100 J. and yet this is what muſt be done in order to the whole 20,0007. being lent among the People of the Iſland: It is therefore morally impoſſible this Part of Mr.
+Locke's Suppoſition ſhould ever be the Caſe any where; nor is it agreeable to what he himſelf has in another Place mentioned : For he fays,
+(Extract 5.) ** That no Country borrows of its 1 *« Neighbours, but where there is Need of Money
 | for Trade: No body will borrow more of a
 „Foreigner to let ic lie ſtil}.** And to this may be added, That no body will borrow of a Neighbour
 | to let it lie ſtill ; for borrowing or not borrowing,
-; depend not upon thoſe who are able lend, being Foreigners or of the ſame Country, but upon the Want of Money, which, when Men have occaſion for it, they will be glad to ger from Foreigners who can lend ; but they will not pay Intereſt for it to their Neighbours, unleſs they are under a Neceſſity of doing ſo. N It does not appear from the other Part of the Suppoſition concerning Extravagance, whether Mr. Locke means it of every individual Borrower of Money, or of only the greater Part of them ; 1 nor is it indeed very eſſential to know in which Senſe it was uſed, for though the Latter is moſt. 4 probable, becauſe it is the faireſt, yet in Reſpect 1 of the Concluſion it is much the fame, whether it 4 I be underſtood in the one Senſe or the other, I 4 I take it for granted therefore, that it is a general
+; depend not upon thoſe who are able lend, being
+Foreigners or of the ſame Country, but upon the
+Want of Money, which, when Men have occaſion for it, they will be glad to ger from Foreigners who can lend ; but they will not pay Intereſt for it to their Neighbours, unleſs they are under a Neceſſity of doing ſo. N
+It does not appear from the other Part of the Suppoſition concerning Extravagance, whether Mr. Locke means it of every individual Borrower of Money, or of only the greater Part of them ; 1 nor is it indeed very eſſential to know in which
+Senſe it was uſed, for though the Latter is moſt. 4 probable, becauſe it is the faireſt, yet in Reſpect 1 of the Concluſion it is much the fame, whether it 4
+I be underſtood in the one Senſe or the other, I 4
+I take it for granted therefore, that it is a general
 + - Extravagance, but not an univerſal one, which is
-there meant ; in this Senſe then let us inqure what Concluſions, concerning an Alteration in the Rate I of Intereſt, can be juſtly made from the Caſe ſup-3 poſed ; which is, that ten of the 20, ooo 1. before-3 mentioned, were ſpent and gone out of the _
+there meant ; in this Senſe then let us inqure what
+Concluſions, concerning an Alteration in the Rate
+I of Intereſt, can be juſtly made from the Caſe ſup-
+3 poſed ; which is, that ten of the 20, ooo 1. before-
+3 mentioned, were ſpent and gone out of the _
 E | Sod - 7
 
 8 een
@@ -792,7 +865,8 @@ Money, there would be a great Scarciry of
 cc
 cc
 
-Money, when that employed in Trade muſt be taken out of the Tradeſmens Hands to pay Debts; or elſe the Dehtors want Money, and be expoled to their Creditors, and 1o Intereſt will be high.“ That Money would be ſcarce among ſuch of theſe People as were called upon to
+Money, when that employed in Trade muſt be taken out of the Tradeſmens Hands to pay
+Debts; or elſe the Dehtors want Money, and be expoled to their Creditors, and 1o Intereſt will be high.“ That Money would be ſcarce among ſuch of theſe People as were called upon to
 
 «a
 
@@ -838,11 +912,15 @@ mitted into Account; and it is eaſy to fix what this is at all Times, when we k
 
 Bond or Note, (which I take to be the Standards
 
-for determining the Rates of Intereſt upon real and perſonal Securities) for we need only ſubſtract from the Rates paid by other People, the Rates paid by the Gentleman, Merchant, or Tradeſ- man, and the Remainders will be the Præmia of Riſque ; and when this Method has been taken with the Præmia paid by the Inhabitants of Ber-
+for determining the Rates of Intereſt upon real and perſonal Securities) for we need only ſubſtract from the Rates paid by other People, the Rates paid by the Gentleman, Merchant, or Tradeſ- man, and the Remainders will be the Præmia of
+Riſque ; and when this Method has been taken with the Præmia paid by the Inhabitants of Ber-
 
 mudas, we ſhall then have the true Rate of Intereſt.
 
-Suppoſe then, that the 20,000 J. brought there by the firſt ten Planters, was originally lent to the Tradeſmen and Inhabitants of the Country at 5 per Cent. per Annum. but that the Planters, upon calling for their Money, and finding half of it ſpent, and gone out of the Iſland, ſhould directly inſiſt upon having an additional Premium of 5 per Cent. from all thoſe People who had ſpent half, or more, of what they had borrowed ; would it be juſt to ſay Intereſt was raiſed to 10 per Cent.? Certainly not; the Contrary is evident, not only from what has been already ſaid, but alſo from the Rate at which the honeſt and prudent Part of the Inhabitants would ſtill be able to borrow Money; which is the old Rate of 5 per Cent. for if People's being in debt twice as much as they are able to pay, is to be aſſigned as a Reaſon for Intereſt riſing, this Riſe muſt certainly be confined to ſuch extravagant
+Suppoſe then, that the 20,000 J. brought there by the firſt ten Planters, was originally lent to the
+Tradeſmen and Inhabitants of the Country at 5 per
+Cent. per Annum. but that the Planters, upon calling for their Money, and finding half of it ſpent, and gone out of the Iſland, ſhould directly inſiſt upon having an additional Premium of 5 per Cent. from all thoſe People who had ſpent half, or more, of what they had borrowed ; would it be juſt to ſay Intereſt was raiſed to 10 per Cent.? Certainly not; the Contrary is evident, not only from what has been already ſaid, but alſo from the Rate at which the honeſt and prudent Part of the Inhabitants would ſtill be able to borrow Money; which is the old Rate of 5 per Cent. for if People's being in debt twice as much as they are able to pay, is to be aſſigned as a Reaſon for Intereſt riſing, this
+Riſe muſt certainly be confined to ſuch extravagant
 
 ; People,
 
@@ -852,13 +930,16 @@ Suppoſe then, that the 20,000 J. brought there by the firſt ten Planters, was 
 
 People, and cannot at all affect others, who have
 
-lived within their Gains, and are able to pay their Debts, though perhaps not without great Detriment to their Affairs: And therefore of this high
+lived within their Gains, and are able to pay their
+Debts, though perhaps not without great Detriment to their Affairs: And therefore of this high
 
-Præmium of x0 per Cent. paid for Money by the Extravagant, which, according to Mr. Locke is all
+Præmium of x0 per Cent. paid for Money by the
+Extravagant, which, according to Mr. Locke is all
 
 to be called Intereſt, there is only one half of it really ſo, the other half being a Premium of Riſque or Inſurance, and not of Uſe; and conſequently
 
-his Concluſion that Intereſt will be high in this Caſe, muſt be wrong. —
+his Concluſion that Intereſt will be high in this
+Caſe, muſt be wrong. —
 
 It cannot be right to argue about Intereſt, from
 
@@ -876,7 +957,8 @@ or may be, as many different Rates of it in a Country, at one and the ſame Time
 
 of being paid or not paid, between an abſolute
 
-Certainty of the one and the other; for by the ſame Rule that any one Degree of Extravagance is admitted into the Account, all others muſt; the Ab-
+Certainty of the one and the other; for by the ſame
+Rule that any one Degree of Extravagance is admitted into the Account, all others muſt; the Ab-
 
 ſurdity of which is obvious to every one.
 
@@ -903,11 +985,13 @@ Concluſion he has made. |
 
 If ſuch People as theſe, ſhould not be able to |
 
-borrow Money, as is moſt probable they would not, it cannot be right to ſuppoſe them doing what is not in their Power; and that borrowing of Mo-_ ney, or keeping longer the Remainder of what they had before borrowed, would be ſo, is evident from the general Practice of Mankind : For what Man will lend Money upon perſonal Security to any one, who-he knows has been ſo extravagant as to ſpend half of a Sum he had before. borrowed of another Perſon ?_ Or what Creditor who finds half of a Sum he has lent, ſquandered away by the Extragavance of a Borrower, will ſuffer himſelf to be amuſed
+borrow Money, as is moſt probable they would not, it cannot be right to ſuppoſe them doing what is not in their Power; and that borrowing of Mo-_ ney, or keeping longer the Remainder of what they had before borrowed, would be ſo, is evident from the general Practice of Mankind : For what Man will lend Money upon perſonal Security to any one, who-he knows has been ſo extravagant as to ſpend half of a Sum he had before. borrowed of another
+Perſon ?_ Or what Creditor who finds half of a Sum he has lent, ſquandered away by the Extragavance of a Borrower, will ſuffer himſelf to be amuſed
 
 with a Promiſe of being paid higher Intereſt, (if
 
-the Law did not forbid taking above 5 per Gent.) and not ſecure by the Help of Law, that half of his Money which is ſtill in his Power to get? Rea-. lon and Experience ſhew, there neither are, nor can be, any ſuch Men; or at leaſt, that there is not a Number of them ſufficient to juſtify quoting their Conduct as the general Practice of the World.
+the Law did not forbid taking above 5 per Gent.) and not ſecure by the Help of Law, that half of his Money which is ſtill in his Power to get? Rea-. lon and Experience ſhew, there neither are, nor can be, any ſuch Men; or at leaſt, that there is not a Number of them ſufficient to juſtify quoting their
+Conduct as the general Practice of the World.
 
 Much Borrowing and Lending among the Inhabitants of a Country, is not the Effect of a Want or Scarcity of Money, but of an unequal Diſtribution of it; when the Riches of a Country are collected into a few Hands, much borrowing na-
 
@@ -920,10 +1004,13 @@ moſt Men to think of Eaſe and Pleaſure z to procure which, inſtead of employ
 *
 1 8 — 2 — — 0 ch * . 8 — Aer ů — © —
 * * — = an ”y. — ——— — 25 2
-a; i 7 5 — —— n — — — . = : - — — > * * — r ———_ —ů — 2 . 8 * — — — * 4 — — BE ES EE ns. 2 Se es. E IT EI DE St Eo RR 2 * 5 —— 5 8 3 — a 5
+a; i 7 5 — —— n — — — . = : - — — > * * — r ———_ —ů — 2 . 8 * — — — * 4 — —
+BE ES EE ns. 2 Se es. E IT EI DE St Eo RR 2 * 5 —— 5 8 3 — a 5
 
 * a 2 -- 5 *
-5 E — 2 8 "> — : Ks : — £ N D * p 2 PII 0 —— * 2 1 r 2 A, om p A Feit 2 RY "IS 2 D 4 P ob IE 8 — — , 2 oe SIE . - \ k 2 8 = A — we ad a EET 0 2 * — = SM — —— — — 4
+5 E — 2 8 "> — : Ks : — £ N
+D * p 2 PII 0 —— * 2 1 r 2 A, om p A Feit 2 RY "IS 2 D 4
+P ob IE 8 — — , 2 oe SIE . - \ k 2 8 = A — we ad a EET 0 2 * — = SM — —— — — 4
 
 * - 8
 — n
@@ -948,7 +1035,8 @@ portion of the Profits ſo made: But when the Riches of a Country are diſperſe
 
 ay
 
-fo equally divided, as not to leave many People enough to maintain two Families, by employing it in Trade, there can be little borrowing ;. for 2000 J.
+fo equally divided, as not to leave many People enough to maintain two Families, by employing it in
+Trade, there can be little borrowing ;. for 2000 J.
 
 when it belongs to one Man, may be lent, becauſe the Intereſt of it will Keep a Family, but if it be-
 longs to ten Men, it cannot be lent, | becauſe the
@@ -990,17 +1078,21 @@ as private; whether — Apprehenſions were juſt or not, is by no means the Que
 
 imagined they were; and this, it is plain Neth bers did, from the Government* s having been able
 
-to borrow Money upon cheaper Terms, ſince the happy Defeat of the Rebels, than was done in the ' Year 1743, notwithſtanding the Continuance of War with France and Spain, and an Increaſe of national Debt. :
+to borrow Money upon cheaper Terms, ſince the happy Defeat of the Rebels, than was done in the
+' Year 1743, notwithſtanding the Continuance of
+War with France and Spain, and an Increaſe of national Debt. :
 
 If. from this low Ebb of publick Credit, we
 
 > a View of it in Time of ſettled: Peace, when
 
-both publick Safety, and the eſtabliſhed Government, are far removed from all Appearances of Danger, it will be found high above, as it was
+both publick Safety, and the eſtabliſhed Government, are far removed from all Appearances of
+Danger, it will be found high above, as it was
 
 before much below, private Credit: : The Govern-
 
-ment will then be able to raiſe Money upon cheaper Terms, than either the Gentleman or the Mer chant z not merely becauſe the Security is better, but partly becauſe it is far more extenſively known than the Security given by private People. The Inhabitants of this Country in general, and thoſe of many other Countries know, that publick Faith here has been kept ſacred, and that what they lend
+ment will then be able to raiſe Money upon cheaper Terms, than either the Gentleman or the Mer chant z not merely becauſe the Security is better, but partly becauſe it is far more extenſively known than the Security given by private People. The
+Inhabitants of this Country in general, and thoſe of many other Countries know, that publick Faith here has been kept ſacred, and that what they lend
 
 upon it, is as ſecure, if not more ſo, than it can
 
@@ -1031,7 +1123,8 @@ yo 2 = 2
 - „„ — a -
 Te — ̃ p —— —— — —— Koc *
 
-_— 3 2 _ FB £ — — 2 : r e
+_— 3 2 _
+FB £ — — 2 : r e
 * — ; Wt. 3 ol.
 T a on Egt — 7 * EY s. T7 — < —
 
@@ -1045,7 +1138,8 @@ dition on which their Bonds are iſſued *, contri-
 
 butes more than a little, for they may be eſteemed ready Caſh running at Intereſt, and conſequently are a great Convenience to Bankers, and many other monied Men, who cannot ſuffer, or do not
 
-chuſe, to have their Money engaged ſo as not to be able to command it immediately, or at a ſhort Notice: The Want of this Convenience would oblige ſuch People to keep large Sums by them
+chuſe, to have their Money engaged ſo as not to be able to command it immediately, or at a ſhort
+Notice: The Want of this Convenience would oblige ſuch People to keep large Sums by them
 
 in Specie unemployed, or might probably compel them, either to enter more into Trade than
 
@@ -1057,7 +1151,8 @@ eaſy Rates than they do at preſent: But how far
 
 this Conſideration may merit Attention at this
 
-Time, is not to my Purpoſe. 3 Now I am ſpeaking of the Government bor-
+Time, is not to my Purpoſe. 3
+Now I am ſpeaking of the Government bor-
 
 rowing Money, I cannot omit mentioning the
 
@@ -1065,11 +1160,16 @@ happy Effects which preſerving publick Faith inviolable, has produced: I think 
 
 leſs than ſaved the Nation from Ruin; for it ſeems
 
-difficult to conceive how the many Millions. of Money which have been borrowed to carry on the Wars of King William, Queen Anne, and his preſent Majeſty. could have been found, if the Dutch and others had not been able to lend, or how
+difficult to conceive how the many Millions. of
+Money which have been borrowed to carry on the
+Wars of King William, Queen Anne, and his
+preſent Majeſty. could have been found, if the
+Dutch and others had not been able to lend, or how
 
 they could have been borrowed upon Terms that
 
-would not have involved the Nation beyond a Poſſibility of recovering by juſt Meaſures, if In-
+would not have involved the Nation beyond a
+Poſſibility of recovering by juſt Meaſures, if In-
 
 - tereſt had not been much lower in Holland than it
 was here; which, in this Reſpect, muſt be allow-
@@ -1077,7 +1177,8 @@ was here; which, in this Reſpect, muſt be allow-
 ed
 
 * Th Eaft- India Company's Bonds are payable upon ſix
-Months Notice, and the Company receives them as Caſh in Payment for Goods bought at their Sales, when fix Months In-
+Months Notice, and the Company receives them as Caſh in
+Payment for Goods bought at their Sales, when fix Months In-
 
 tereſt is due upon them.
 
@@ -1096,25 +1197,36 @@ EP”
 .
 
 8
-ed to have been highly advantageous to Great” Britain, however diſadvantageous it may have been with Regard to our Commerce: And there is no Doubt to be made, but that acting with the ſame Equity will always ſecure to this Nation the like Aid from Foreigners upon any future Emergency, which is very well Worth conſidering; for if ever publick Neceſſity, and a Diſtruſt abroad, of this Government's bein able or willing to preſerve publick Faith, ſhould. make borrowing very. large Sums oi Money at Home, to carry on a foreign War, unavoidable it would cauſe ſuch a Confuſion. in the Affairs of the Nation, as, I hope, will never be ſeen here, and might at laſt fall ſhort of anſwering the pre-ſent Neceſlity. 1 RT
+ed to have been highly advantageous to Great”
+Britain, however diſadvantageous it may have been with Regard to our Commerce: And there is no Doubt to be made, but that acting with the ſame Equity will always ſecure to this Nation the like Aid from Foreigners upon any future Emergency, which is very well
+Worth conſidering; for if ever publick Neceſſity, and a Diſtruſt abroad, of this Government's bein able or willing to preſerve publick Faith, ſhould. make borrowing very. large Sums oi Money at
+Home, to carry on a foreign War, unavoidable it would cauſe ſuch a Confuſion. in the Affairs of the Nation, as, I hope, will never be ſeen here, and might at laſt fall ſhort of anſwering the pre-ſent Neceſlity. 1 RT
 
-But to return : I ſay it is owing to the beforementioned Cauſes, that the Government has at one Time been able to borrow Money at 2 per Cent. below the legal Rate of Intereſt; and-at another
+But to return : I ſay it is owing to the beforementioned Cauſes, that the Government has at one
+Time been able to borrow Money at 2 per Cent. below the legal Rate of Intereſt; and-at another
 | Time been obliged to pay as much above it, when
-N neither the landed Gentleman, Merchant, or Tradeſman (who are the People to determine natural Intereſt by) have at the ſame Time paid more, nor above 1 per Cent. leſs than the legal Rate; % and many People have paid invariably one and the ſame Rate, and this either one of thoſe laſt
+N neither the landed Gentleman, Merchant, or Tradeſman (who are the People to determine natural
+Intereſt by) have at the ſame Time paid more, nor above 1 per Cent. leſs than the legal Rate; % and many People have paid invariably one and the ſame Rate, and this either one of thoſe laſt
 mentioned, or {ome intermediate one for the whole {|
 Time; fo that no Inferences can juſtly be made 5 from the Rate which the Government at any Time 1
 pays, as it oftner differs than agrees with the na- |
 
 tural Rate of Intereſt here; nor is it poſſible they |
 ſhould keep Pace together, for a farmidable Re- |
-bellion, or a War which threatens a Change of 1 Government, will ſink publick Credit below that of private People, eſpecially when great Sums of Money lye in the Hands of a few Men ; as every I =. ITO One
+bellion, or a War which threatens a Change of 1
+Government, will ſink publick Credit below that of private People, eſpecially when great Sums of
+Money lye in the Hands of a few Men ; as every
+I =. ITO One
 
 CD...
-one who thinks at all about the Matter, natyrally makes this Concluſion within himſelf, that Government cannot ſubſiſt unleſs Men's private ; Rights are in ſome Degree preſerved; and that whatever Changes or Revolutions of Government
+one who thinks at all about the Matter, natyrally makes this Concluſion within himſelf, that
+Government cannot ſubſiſt unleſs Men's private ; Rights are in ſome Degree preſerved; and that whatever Changes or Revolutions of Government
 
 happen, his Eſtate or Fortune will never be taken
 
-from him, unleſs he has been very active on the loſing Side of the Queſtion; and conſequently, if he runs any Hazard of forfeiting his Eſtate, by lending the Governmeht Money, he will have a Premium of Riſque adequate to it, over and above his Intereſt. On the contrary .in Times of Peace, or when there is no dangerous War car-Tying on, and Intereſt is lower in Holland, &c. than here, the Government will always be able to borrow Money lower than the natural Rate of Intereſt in this Country, ſo long as publick Faith is preſerved inviolable, and the national Debt does not increaſe beyond a Probability of being diſ- charged by a frugal Management of the publick
+from him, unleſs he has been very active on the loſing Side of the Queſtion; and conſequently, if he runs any Hazard of forfeiting his Eſtate, by lending the Governmeht Money, he will have a
+Premium of Riſque adequate to it, over and above his Intereſt. On the contrary .in Times of Peace, or when there is no dangerous War car-
+Tying on, and Intereſt is lower in Holland, &c. than here, the Government will always be able to borrow Money lower than the natural Rate of Intereſt in this Country, ſo long as publick Faith is preſerved inviolable, and the national Debt does not increaſe beyond a Probability of being diſ- charged by a frugal Management of the publick
 
 Revenues, for theſe are both eſſential to, the Pre-
 
@@ -1122,7 +1234,8 @@ Revenues, for theſe are both eſſential to, the Pre-
 
 at Home and Abroad, equal to the Juſtneſs of its
 
-Intentions ; yet theſe will always gain or loſe Weight according as putting them in Execution becomes more or leſs eaſily practicable; for Men
+Intentions ; yet theſe will always gain or loſe
+Weight according as putting them in Execution becomes more or leſs eaſily practicable; for Men
 
 who lend, will be fatisfied about the Ability as well as the Integrity of a Borrower, before they
 
@@ -1141,11 +1254,13 @@ be: And this is a Conſideration, which, I am apt to think, will make ſome Peop
 
 ago, when the national Debt was above thirty
 
-illions leſs. 6. Ee I know there are ſome People who lay great
+illions leſs. 6. Ee
+I know there are ſome People who lay great
 
 Streſs upon the Payment of the national Debt, and
 
-ſay, if that was diſcharged it would make Intereſt much lower than it is at preſent, by bringing more Money into Trade; but if we conſider the Matter a little, it will be found, that paying the Debt of the Nation will, in all Probability, raiſe, and not lower, the Rate of Intereſt; and inſtead of bringing more Money into Trade, will carry all,
+ſay, if that was diſcharged it would make Intereſt much lower than it is at preſent, by bringing more
+Money into Trade; but if we conſider the Matter a little, it will be found, that paying the Debt of the Nation will, in all Probability, raiſe, and not lower, the Rate of Intereſt; and inſtead of bringing more Money into Trade, will carry all,
 
 or moſt of that which is already in Trade, out of
 
@@ -1158,7 +1273,8 @@ from other Countries that owe Money to this, for there is no other Way by which 
 * Suppoſe then, that twenty Millions of the na-
 tional Debt, due to the Dutch, Swiſs, &c. is to
 
-be paid in twenty Years ; this will not bring more Money into Trade, 'but take ſo much our of it, as there is little Reaſon to think the general Bal-
+be paid in twenty Years ; this will not bring more
+Money into Trade, 'but take ſo much our of it, as there is little Reaſon to think the general Bal-
 
 lance of Trade will anſwer the Deficiency of, eſpe-
 
@@ -1173,7 +1289,9 @@ leffening the national Debt, if it has any Depen- |
 dence on the Quantity of Money employed in
 
 Trade. ä 5 |
-Nor can I find there is any Reaſon to expect, that when this Part of the publick Debt is diſ- charged, the Payment of the other Part, due to People in Great Britain, will cauſe any Fall in the Rate of Intereſt ; for it cannot bring more Money _ into
+Nor can I find there is any Reaſon to expect, that when this Part of the publick Debt is diſ- charged, the Payment of the other Part, due to
+People in Great Britain, will cauſe any Fall in the
+Rate of Intereſt ; for it cannot bring more Money _ into
 
 138
 
@@ -1190,7 +1308,10 @@ N "I Re "
 2 n *
 88 1
 
-Quantity of thoſe Metals, ſufficient to pay what the publick owes to private People here, the Diſcharge of the national Debt would no doubt, bring more Money into Trade; but ſince the Government has no ſuch Mines, nor any Method of getting Money, but by Taxes, and Impoſts levied upon Land, or Commodities produced, or conſumed here, I cannot fee how it can poſſibly bring more
+Quantity of thoſe Metals, ſufficient to pay what the publick owes to private People here, the Diſcharge of the national Debt would no doubt, bring more
+Money into Trade; but ſince the Government has no ſuch Mines, nor any Method of getting
+Money, but by Taxes, and Impoſts levied upon
+Land, or Commodities produced, or conſumed here, I cannot fee how it can poſſibly bring more
 Money into Trade. |
 
 This Debt can be paid by no other Method,
@@ -1209,7 +1330,9 @@ Suppoſe then, that the State of the Nation was ſuch as to admit of a Million o
 
 8 have received their Debts can either lend their Money to others to trade with, or engage in Trade
 
-fthemſelves; for all the Difference which paying E& this Million of Money can make, is, a Change of & Hands in Trade: Had it not been levied and & conſequently not paid, the Trade of the Nation would have been ſtill carried on by the ſame People; but being paid, it will bring a Number of Men in Trade who were not engaged inft before; and there will be Room for them and their Money, 1 without depriving thoſe of a Livelihood * —_
+fthemſelves; for all the Difference which paying
+E& this Million of Money can make, is, a Change of & Hands in Trade: Had it not been levied and & conſequently not paid, the Trade of the Nation would have been ſtill carried on by the ſame People; but being paid, it will bring a Number of
+Men in Trade who were not engaged inft before; and there will be Room for them and their Money, 1 without depriving thoſe of a Livelihood * —_
 1 W | | 5 Qre
 
 _
@@ -1274,14 +1397,20 @@ found ſome better kind of Security for this helpleſs
 Part of Society. | 2
 From this Increaſe of Traders it may be thought,
 
-: the Payment of the publick Debt will lower the S Rate of Intereſt, though it does not bring more 7 Money into Trade; but if we conſider, how much cheaper a Reduction of Taxes, will make the Com-
+: the Payment of the publick Debt will lower the
+S Rate of Intereſt, though it does not bring more
+7 Money into Trade; but if we conſider, how much
+cheaper a Reduction of Taxes, will make the Com-
 | modities and Labour of this Country, than they
 | are at preſent, and conſequently how much greater
 the Demand will be for them abroad ; there will be
 | little Reaſon to apprehend a Fall in the Rate of In-
-tereſt; but on the contrary, rather a Rife, by increaſing the Trade of the Nation beyond what the Payment of the national Debt, will increaſe the
+tereſt; but on the contrary, rather a Rife, by increaſing the Trade of the Nation beyond what the
+Payment of the national Debt, will increaſe the
 Number of Traders. N |
-All Reaſoning about natural Intereſt from the Rate which the Government pays for Money, is, and unavoidably muſt be fallacious ; Experience f has ſhewn us, they neither have agreed, nor pre-= = ſerved a Correſpondence with each other; and Rea-= ſon tells us they never can; for the one has its Foundation in Profit, and the other in Neceſſity ; the former of which has Bounds, but the latter.
+All Reaſoning about natural Intereſt from the
+Rate which the Government pays for Money, is, and unavoidably muſt be fallacious ; Experience f has ſhewn us, they neither have agreed, nor pre-= = ſerved a Correſpondence with each other; and Rea-= ſon tells us they never can; for the one has its
+Foundation in Profit, and the other in Neceſſity ; the former of which has Bounds, but the latter.
 
 none: The Gentleman who borrows Money to
 
@@ -1289,7 +1418,8 @@ a | improve
 
 7 3 P E rr 29 7H Wy ——
 * C * ENS *
-T Mt os : n ve C 6 Wd FS :
+T Mt os : n ve C
+6 Wd FS :
 
 *
 
@@ -1297,20 +1427,24 @@ for it; but
 
 = (32) #
 - Improve his Land, and the Merchant or Tradeſ-
-man who borrow to carry on Trade, have Limits beyond which they will not go; if they can get 10 Per Cent. by Money, they may give 5g per Cent.
+man who borrow to carry on Trade, have Limits beyond which they will not go; if they can get 10
+Per Cent. by Money, they may give 5g per Cent.
 
-ey will not give 10; whereas he who borrows through Neceſſity, has nothing elſe to determine by, and'this admits of no Rule at all ; the Law cannot govern where it prevails; for if it
+ey will not give 10; whereas he who borrows through Neceſſity, has nothing elſe to determine by, and'this admits of no Rule at all ; the
+Law cannot govern where it prevails; for if it
 
 could, the Government would never have gone
 
-beyond the Rule which is preſcribed for private Men; but Neceffity, whether publick or private,
+beyond the Rule which is preſcribed for private
+Men; but Neceffity, whether publick or private,
 has no Law. | Vi
 
 From what has been ſaid, I think it is evident,
 
 that neither publick nor private Debts, have raiſed,
 
-or can raiſe, the natural Rate of Intereſt. The next Thing to be conſidered, is, whether the Pro-Portion which Money bears to Trade governs Intereſt : But previous to this, I cannot help remarking, that though Mr. Locke looks upon Debts as a principal governing Cauſe of the Rate of Inte-
+or can raiſe, the natural Rate of Intereſt. The next Thing to be conſidered, is, whether the Pro-
+Portion which Money bears to Trade governs Intereſt : But previous to this, I cannot help remarking, that though Mr. Locke looks upon Debts as a principal governing Cauſe of the Rate of Inte-
 
 reſt, he nevertheleſs has Recourſe to a Scarcity
 
@@ -1331,11 +1465,22 @@ for that, conſtantly cauſing more Borrowers
 de than there can be Lenders, will make Money % ſcarce, and conſequently Intereſt high.” Now if Debts have ſo great an Influence over the Rate of Intereſt as he attributes to them, what Occaſion is there for bringing in a Scarcity of 1 to their Aid ? Or if it be a Scarcity of Money which
 8 | | pro-
 
-. A. © produces the Riſe, and Debts have no other Concern in it, than as they contribute to produce a Scarcity of Money, why is that called Effential to the Riſe of Intereſt, which is not ſo? For Debt in this Caſe is not eſſential, ſince the ſame — of Money might have been, without any Increaſe of Debt: it is well known there are more Debts owing in Great-Britain and Holland, than there is Money to pay them with, and yet there is no Scarcity of Money in either Country; and it is obvious enough from. paſt Experience, that an open Trade with France would cauſe a Scarcity of Money here, and yet it would not produce an Increaſe of Debt, (at leaſt none that can be of Weight in this Caſe : ). For the French would take care to be paid for all this Nation had from them and it would be as much every Man's Care here, to be paid for what his Neighbours bought of him, as if there had been no ſuch open Trade; ſo that the Quantity of Debts in a Country cannot be an eſſential governing Cauſe of Intereſt; if, according to what Mr. Locke ſays, they raiſe the Rate of it, by making Money ſcarce 3 becauſe there may as well be much Money where there is much Debt, as little Money where there is little Debt, and conſequently, high or low Intereſt in
+. A. © produces the Riſe, and Debts have no other Concern in it, than as they contribute to produce a
+Scarcity of Money, why is that called Effential to the Riſe of Intereſt, which is not ſo? For Debt in this Caſe is not eſſential, ſince the ſame — of Money might have been, without any Increaſe of Debt: it is well known there are more Debts owing in Great-Britain and Holland, than there is
+Money to pay them with, and yet there is no
+Scarcity of Money in either Country; and it is obvious enough from. paſt Experience, that an open Trade with France would cauſe a Scarcity of
+Money here, and yet it would not produce an
+Increaſe of Debt, (at leaſt none that can be of
+Weight in this Caſe : ). For the French would take care to be paid for all this Nation had from them and it would be as much every Man's Care here, to be paid for what his Neighbours bought of him, as if there had been no ſuch open Trade; ſo that the Quantity of Debts in a Country cannot be an eſſential governing Cauſe of Intereſt; if, according to what Mr. Locke ſays, they raiſe the
+Rate of it, by making Money ſcarce 3 becauſe there may as well be much Money where there is much Debt, as little Money where there is little
+Debt, and conſequently, high or low Intereſt in
 either Caſe. 5 1 |
-Nor can I think the Scarcity of Money, which Mr. Locke has ſuppoſed to be in the Iſland of Bermudas, will admit of the Inference he has drawn from it, even though his Poſition was juſt; for though it be true that Money would be ſcarce there, yet, we muſt not miſtake a particular Scar-
+Nor can I think the Scarcity of Money, which
+Mr. Locke has ſuppoſed to be in the Iſland of Bermudas, will admit of the Inference he has drawn from it, even though his Poſition was juſt; for though it be true that Money would be ſcarce there, yet, we muſt not miſtake a particular Scar-
 
-City for a general one; for there is a vaſt Difference between only a Number of Borrowers wanting Money to pay their Creditors, and there being an univerſal Scarcity of Money among all Kinds of "— E People,
+City for a general one; for there is a vaſt Difference between only a Number of Borrowers wanting
+Money to pay their Creditors, and there being an univerſal Scarcity of Money among all Kinds of
+"— E People,
 
 3 mn
 
@@ -1357,7 +1502,9 @@ NEE er ory am rc Ione Then nat ira Et n P 4 TOES FTP. ˙ ES K |
 — * ET — — 2 . 3 —— " x6 8 2 * 2 _ - Pte ” * * = - $ - „ SE 2 2 — ISS 3 — > ————— 2 ap 9 co — _ — a -—— : * rr r N ah. Lea IO E wy a 3 — : * . — . 8 — ** = A > 25 . — —— —— I» _ 1 „ 5 * - — 1 Se —_ —. . — — . * 6 — * - 8 — - "ID... - a 0 ” 3 — —— —* 8 — — — —_ -
 
 (34)
-People, as well thoſe who are not Borrowers, as + thoſe who are. 3 it Ihe firſt kind of Scarcity is to be found in all Countries, and at all Times, where there is any borrowing at all; for Men don't borrow till they want, and conſequently, if what they borrow is ſuddenly called for again, they muſt find Money ſcarce when they are to pay their Debts : Becauſe by ſo doing, their Affairs will be again involved
+People, as well thoſe who are not Borrowers, as + thoſe who are. 3 it
+Ihe firſt kind of Scarcity is to be found in all
+Countries, and at all Times, where there is any borrowing at all; for Men don't borrow till they want, and conſequently, if what they borrow is ſuddenly called for again, they muſt find Money ſcarce when they are to pay their Debts : Becauſe by ſo doing, their Affairs will be again involved
 
 in that Contuſion and Diſtreſs; from which the
 
@@ -1365,8 +1512,10 @@ Uſe of the Money borrowed would in time have relieved them; or they be brought 
 
 ties, which, if they had not borrowed Money,
 
-they had never known; and conſequently Money being {carce with Borrowers, when they are ſudd:nly called upon to pay it, is no Argument for Intereſt being higher at one time than another.
-The ſecond kind of Scarcity is the only one which can be properly ſo called; for it would be unjuſt to ſay, there was a Scarcity of Money in Great-Britain, becauſe there are a Number of ex-
+they had never known; and conſequently Money being {carce with Borrowers, when they are ſudd:nly called upon to pay it, is no Argument for
+Intereſt being higher at one time than another.
+The ſecond kind of Scarcity is the only one which can be properly ſo called; for it would be unjuſt to ſay, there was a Scarcity of Money in
+Great-Britain, becauſe there are a Number of ex-
 
 travagant Borrowers in it, with whom Money is a
 
@@ -1378,7 +1527,9 @@ tul Year, becauſe a Number of People through
 
 Extravagance had not Bread to eat; and yet this
 
-is the kind of Scarcity which Mr. Locke ſays would raiſe the Rate of Intereſt; for he ſuppoſed, in the Caſe before- mentioned of Bermudas, that the 10,000 J. which remained in the Iſland, was ſuffi-Cient to carry on the Trade of it, and conſequently the Scarcity of Money muſt be confined to the extravagant Borrowers. : rats
+is the kind of Scarcity which Mr. Locke ſays would raiſe the Rate of Intereſt; for he ſuppoſed, in the
+Caſe before- mentioned of Bermudas, that the 10,000 J. which remained in the Iſland, was ſuffi-
+Cient to carry on the Trade of it, and conſequently the Scarcity of Money muſt be confined to the extravagant Borrowers. : rats
 
 Now by what means the Planters calling in this
 
@@ -1387,9 +1538,12 @@ Now by what means the Planters calling in this
 as would raiſe the Rate of” Intereſt (ſuppoſing it depended on the Quantity of Money) I am quite . 5 ad
 
 C TSF.
-at a Loſs to determine; for Men who call in their Money, don't let it lie idle ; but either lend it again to other People, or employ it in Trade them-ſelves z one of which the Planters muſt be ſup. poſed to do; and the Quantity of Money circulating in the Iſland, being the ſame after, as before the Recall ; it would be quite indifferent in reſpect of the Rate of Intereſt, whether Peter and James, or Richard and Thomas were the Perſons to whom
+at a Loſs to determine; for Men who call in their
+Money, don't let it lie idle ; but either lend it again to other People, or employ it in Trade them-ſelves z one of which the Planters muſt be ſup. poſed to do; and the Quantity of Money circulating in the Iſland, being the ſame after, as before the Recall ; it would be quite indifferent in reſpect of the Rate of Intereſt, whether Peter and James, or Richard and Thomas were the Perſons to whom
 
-it was lent ; or whether the ten Planters employed the greateſt Part of it in Trade themſelves : As it is not calling Money out of Peter's and James's Hands, and PREY it into Richard's and Thomas's, or taking it from a Borrower and returning it to a Lender, but taking it out of the Courſe of Circuee or out of a Country, which makes Money
+it was lent ; or whether the ten Planters employed the greateſt Part of it in Trade themſelves : As it is not calling Money out of Peter's and James's
+Hands, and PREY it into Richard's and Thomas's, or taking it from a Borrower and returning it to a
+Lender, but taking it out of the Courſe of Circuee or out of a Country, which makes Money
 
 On the Quantity of Money.
 
@@ -1397,7 +1551,9 @@ cc UT the natural Fall of Intereſt, is the wo Effect of the Increeaſe of Money
 *« Tra? 1.) | 8 | *
 cSecondly, That, which conſtantly raiſes the natural Intereſt of Money, is, when Money is:
 
-little, in proportion to the Trade of a Country, (Extraft 3.) ““ — L The natural Value of Money, as it is apt to yield ſuch an yearly Income by Intereſt, depends on the whole Quantity of the then paſſing Ma-
+little, in proportion to the Trade of a Country,
+(Extraft 3.) ““ — L
+The natural Value of Money, as it is apt to yield ſuch an yearly Income by Intereſt, depends on the whole Quantity of the then paſſing Ma-
 * ney of the Kingdom, in proportion to the
 * whole Trade of the Kingdom, 7. e. the general
 Vent of all the Commodities, (Extract. 12.)
@@ -1458,12 +1614,16 @@ orgs = IS. BG
 
 .
 - — x y
-mY = ge” "hg A's yo pl — — . - Ins - - 2 > bas -> * — - — — 2 — — p
+mY = ge”
+"hg A's yo pl — — . - Ins - - 2 > bas -> * — - — — 2 — — p
 *
 
 wo ad ˖ ·˖ 2 EE. HT:
 
-< ; 2 — ws 5 — 9 4 : — 2 2 EY — A ä N = N * > * — — _ x VT Ch * Bs 9 Wa; — "I, ad = + * —— A I. ”— — ” IO ei Gone ou bones r ES, IS 2 - - — — — >: rr * — „ * bs _— — — — "1 >
+< ; 2 — ws 5 — 9 4 : — 2 2 EY — A ä N =
+N * > * — — _ x VT Ch * Bs 9 Wa;
+— "I, ad = + * —— A I. ”— — ”
+IO ei Gone ou bones r ES, IS 2 - - — — — >: rr * — „ * bs _— — — — "1 >
 
 i A.
 Locke has introduced the Neceſſity of there being
@@ -1484,7 +1644,10 @@ ly Revenue, and one twentieth Part of the Brokers
 
 yearly Returns in ready Money, cannot well be
 
-thought ſufficient to drive the Trade of any Country.; but it cannot be imagined that leſs than one Moiety of this can be enough to move the ſeveral Wheels of Trade, and keep up Commerce in that Life and thriving Poſture it ſhould be, and how much the ready Caſh of anyCountry is ſhort of this proportion, fo much muſt the Trade be impaired
+thought ſufficient to drive the Trade of any Country.; but it cannot be imagined that leſs than one
+Moiety of this can be enough to move the ſeveral
+Wheels of Trade, and keep up Commerce in that
+Life and thriving Poſture it ſhould be, and how much the ready Caſh of anyCountry is ſhort of this proportion, fo much muſt the Trade be impaired
 
 and hindered for Want of Money.
 
@@ -1527,12 +1690,16 @@ Money which is to be determined by them, will vary alſo z and conſequently the
 
 The fiftieth Part of a Labourer's Wages, may
 at one Time be 1 5. 3 d. at another 25. 64, at a |
-third 5 5. and at a fourth 105. and ſo of the Landholder and Broker; and this or ſomething near it, has been the Caſe in this Country in different Ages, as appears by Biſhop Fleetwood's Chronicon
+third 5 5. and at a fourth 105. and ſo of the Landholder and Broker; and this or ſomething near it, has been the Caſe in this Country in different
+Ages, as appears by Biſhop Fleetwood's Chronicon
 
-Precioſum : If therefore, according to Mr. Locke's Rule, we are to make Inquiry what Sum of Money will be ſufficient 'to carry en the Trade of Great-Britain, the Anſwer will be, either two, four, eight, or ſixteen Millions of Money; ſuppoling that when the fiftieth Part of the Labourer's Wages was 15. 3 d. there were two Millions
+Precioſum : If therefore, according to Mr. Locke's
+Rule, we are to make Inquiry what Sum of
+Money will be ſufficient 'to carry en the Trade of Great-Britain, the Anſwer will be, either two, four, eight, or ſixteen Millions of Money; ſuppoling that when the fiftieth Part of the Labourer's Wages was 15. 3 d. there were two Millions
 of Money current here, and that the Number of |
 People, and Quantity of Trade were the ſame at all thoſe different Periods, which muſt be admit= 7 ted as well for him as me, though the Fact was „ hn 3077 2 PU I!
-Proportion and Diſproportion between the Money and Trade of a Country, are Things we may talk of, bur it is to very little Purpoſe : For the Value of Money as an .
+Proportion and Diſproportion between the
+Money and Trade of a Country, are Things we may talk of, bur it is to very little Purpoſe : For the Value of Money as an .
 
 ——
 
@@ -1544,12 +1711,22 @@ N * — n 2 A % - 5 2 * r „ Tag. — — _ 1 — — 5 — 13 >», IS G ck "6a
 
 N
 
-3 = dity, riſing and falling according as its Quantity —— a greater Sum of it will do nothing in = Payment of Labourer's Wages, Landholder's yearly Revenues, or Broker's trading, when Money is plenty, but what a leſſer Sum will do as well when it is ſcarce; and conſequently there is no ſaying where Proportion ends, or Diſproportion begins, in this Caſce. 18 A Gold and Silver would either feed or cloath Men, a certain and determinate Quantity of them would always be wanted; and if the ny to
+3 = dity, riſing and falling according as its Quantity —— a greater Sum of it will do nothing in =
+Payment of Labourer's Wages, Landholder's yearly Revenues, or Broker's trading, when
+Money is plenty, but what a leſſer Sum will do as well when it is ſcarce; and conſequently there is no ſaying where Proportion ends, or Diſproportion begins, in this Caſce. 18
+A Gold and Silver would either feed or cloath
+Men, a certain and determinate Quantity of them would always be wanted; and if the ny to
 
-be had differed from it, there would undoubtedly be a Diſproportion ; but Gold and Silver will neither do the one nor. the other, nor anſwer any Purpoſe as Money to which a certain Quantity of them is eſſential; a Farmer who now a Days receives four Shillings for a Buſhel of Wheat, has no Advantage from ſelling it at this Price, more than what a Farmer who lived two hundred Years ago, had from ſelling his Buſhel of Weat for two Shillings ; (ſuppoſing there was then ſo little Money in the Nation, as to make Wheat twa
+be had differed from it, there would undoubtedly be a Diſproportion ; but Gold and Silver will neither do the one nor. the other, nor anſwer any
+Purpoſe as Money to which a certain Quantity of them is eſſential; a Farmer who now a Days receives four Shillings for a Buſhel of Wheat, has no Advantage from ſelling it at this Price, more than what a Farmer who lived two hundred Years ago, had from ſelling his Buſhel of Weat for two
+Shillings ; (ſuppoſing there was then ſo little
+Money in the Nation, as to make Wheat twa
 
-Shillings a Buſhel) for at that Time, two Shillings would go as far, in paying Labourers Wages, Rent of Land, or in providing a Man with Meat, Drink, or Cloaths, as four Shillings will now.
-It cannot therefore be juſtly ſaid, there is no want of Money to carry on the Trade of the Nation at preſent, becauſe there is twice as much current now, as there was two hundred Years ago; or that there was a Want of Money then, becauſe there was only half as much current as there is now; the Truth is, that the then Inhabitants of = this Iſland either did, or might, carry on as much W home Trade with eight Millions of Money, as the
+Shillings a Buſhel) for at that Time, two Shillings would go as far, in paying Labourers Wages,
+Rent of Land, or in providing a Man with Meat,
+Drink, or Cloaths, as four Shillings will now.
+It cannot therefore be juſtly ſaid, there is no want of Money to carry on the Trade of the Nation at preſent, becauſe there is twice as much current now, as there was two hundred Years ago; or that there was a Want of Money then, becauſe there was only half as much current as there is now; the Truth is, that the then Inhabitants of = this Iſland either did, or might, carry on as much
+W home Trade with eight Millions of Money, as the
 
 E- preſent Inhabitants of it can now carry on with
 
@@ -1557,8 +1734,14 @@ E- preſent Inhabitants of it can now carry on with
 Vie Ed | | | tnat
 
 =_ 7 _— S that the Value of . — exchangable Commodity, is governed by its Quantity. N .
-As to r Trade, there is little occaſion for having Recourſe to it in an Inquiry of this Sort: ſince, according to Sir William Petty's Accounts the foreign Trade of this Nation ſcarcely makes a Sixth Part of its whole Trade; ſo that what is true of home Trade, may be ſaid to be true of the whole, as it is ſo of by far the greateſt Part; and upon Enquiry it will be found, that this Nation, with only eight Millions of Money, would have more foreign Trade than with ſixteen Millions; and whoever thinks otherwiſe, might, with as much Reaſon think that making our Commodities cheaper, would not increaſe the Demand for them abroad. ieh lee, The next Thing to be inquired into, is, whether the natural Rate of Intereſt in a Country, depends on the whole Quantity of the then paſſing Money in it, in Proportion to the whole Trade of it; or, in other Words, whether Intereſt does, and neceſfarily muſt, riſe and fall in a Country, in Proportion as the Quantity of current Money in ſuch: Country diminiſhes or increaſes in reſpect of the Trade of it; for this is what Mr. Locke in effect ſays, (Extract 12) in the following Words, But that which cauſes increaſe of Profit to the Bor-** rower of Money, is the leſs Quantity of Money in proportion of Trade, or to the Vent of all ** Commodities taken together, and vice verſa.”
-And this he lays down as a conſtant and general Rule; for in the ſame Extra# he ſays, ** That <<. though any ſingle Man's Neceſſity and Want of Money, being known, may make him pay dearer for it; yet this is but a particular Caſe, that does not at the ſame Time alter this con-*© ſtant and general Rule.”
+As to r Trade, there is little occaſion for having Recourſe to it in an Inquiry of this Sort: ſince, according to Sir William Petty's Accounts the foreign Trade of this Nation ſcarcely makes a
+Sixth Part of its whole Trade; ſo that what is true of home Trade, may be ſaid to be true of the whole, as it is ſo of by far the greateſt Part; and upon Enquiry it will be found, that this Nation, with only eight Millions of Money, would have more foreign Trade than with ſixteen Millions; and whoever thinks otherwiſe, might, with as much Reaſon think that making our Commodities cheaper, would not increaſe the Demand for them abroad. ieh lee,
+The next Thing to be inquired into, is, whether the natural Rate of Intereſt in a Country, depends on the whole Quantity of the then paſſing
+Money in it, in Proportion to the whole Trade of it; or, in other Words, whether Intereſt does, and neceſfarily muſt, riſe and fall in a Country, in
+Proportion as the Quantity of current Money in ſuch: Country diminiſhes or increaſes in reſpect of the Trade of it; for this is what Mr. Locke in effect ſays, (Extract 12) in the following Words, But that which cauſes increaſe of Profit to the Bor-** rower of Money, is the leſs Quantity of Money in proportion of Trade, or to the Vent of all ** Commodities taken together, and vice verſa.”
+And this he lays down as a conſtant and general
+Rule; for in the ſame Extra# he ſays, ** That <<. though any ſingle Man's Neceſſity and Want of
+Money, being known, may make him pay dearer for it; yet this is but a particular Caſe, that does not at the ſame Time alter this con-*© ſtant and general Rule.”
 
 The
 
@@ -1571,17 +1754,23 @@ for determining whether the Money in a Country = increaſes or diminiſhes in re
 
 . thinking is the beſt, for the Reaſons he has given
 
-(See Extract 11 and 13) and for another Reaſon _— has ftarted up ſince his Time, and this is, Increaſe of Taxes, which have very much the Prices of Commodities in general, but have — none leſs than the Price of Wheat, which .. neither has any immediate Tax on it, nor is much inſſuenced by the Taxes on other Commodities; and therefore is the moſt proper to ſhew how far the Quantity of Money in this Nation has altered with reſpect to the Trade of it; for there is no
+(See Extract 11 and 13) and for another Reaſon _— has ftarted up ſince his Time, and this is,
+Increaſe of Taxes, which have very much the Prices of Commodities in general, but have — none leſs than the Price of Wheat, which .. neither has any immediate Tax on it, nor is much inſſuenced by the Taxes on other Commodities; and therefore is the moſt proper to ſhew how far the Quantity of Money in this Nation has altered with reſpect to the Trade of it; for there is no
 
 other Commodity of ſuch general uſe as Wheat,
 
 | which has been ſo little altered by Taxes. But the
 = Misfortune is, that the Price of it has not been collected for ſo long a Series of Years as I could wiſh.
-Biſhop Fleetwood has given the true Market Price of it for only ſixty ſucceſſive Years, : commencing 1646, and ending 1705 : He has indeed -given the Prices of it at different Times for about 500 Years before that Interval; but whoever obferves the great Interruptions or Variations which = there are in them, will I believe conclude they = are of very little Service to the preſent Purpoſe :
-There is only one Part of them which can ſafely be uoted to fhew the then Value of Money by the Price of Wheat; and this for about ten Years between 1444 and 1460, in which it was neither very ſcarce nor very plentiful ; and though the Houſes of York and Lancaſter were then at War, and there are ſome Interruptions of Time, yet as they are but ſmall ones, I DES e be ad-
+Biſhop Fleetwood has given the true Market
+Price of it for only ſixty ſucceſſive Years, : commencing 1646, and ending 1705 : He has indeed -given the Prices of it at different Times for about
+500 Years before that Interval; but whoever obferves the great Interruptions or Variations which = there are in them, will I believe conclude they = are of very little Service to the preſent Purpoſe :
+There is only one Part of them which can ſafely be uoted to fhew the then Value of Money by the
+Price of Wheat; and this for about ten Years between 1444 and 1460, in which it was neither very ſcarce nor very plentiful ; and though the
+Houſes of York and Lancaſter were then at War, and there are ſome Interruptions of Time, yet as they are but ſmall ones, I DES e be ad-
 mitted into account. | 11
 
-it 41 )* The: Price: of Wheat for about twenty Years laft
+it 41 )*
+The: Price: of Wheat for about twenty Years laft
 
 paſt 1 have collected; it is not ſo correct as I could
 
@@ -1595,7 +1784,9 @@ which will be ſufficient, as all the Alterations which are known to have been i
 
 Intereſt in England come within that Term. .
 
-The Price ot Wheat per Quarter, at a medium, for ten years between 1444 and 1460 by Biſhop Fleetwood's Account, was fix Shillings and three pence; which ſum of the Money then coined, was intrinſically worth Twlve Shillings and one Penny. of our preſent Money, according to Martin Folkes Eſquire's Account, in his Table of Engliſh
+The Price ot Wheat per Quarter, at a medium, for ten years between 1444 and 1460 by Biſhop
+Fleetwood's Account, was fix Shillings and three pence; which ſum of the Money then coined, was intrinſically worth Twlve Shillings and one Penny. of our preſent Money, according to Martin
+Folkes Eſquire's Account, in his Table of Engliſh
 
 Silver Coins; who makes the Value of the then no-
 
@@ -1617,7 +1808,8 @@ laſt paſt, has been at a Medium rather 1els than
 
 1. 85. 6d. per Quarter.
 
-T * being the prices of Wheat for the ſeveral F Intervals
+T * being the prices of Wheat for the ſeveral
+F Intervals
 
 =
 |
@@ -1660,7 +1852,8 @@ F
 E % ͤ—“duh.. INT
 o
 
-— —— o „ " os * R tn ad Wop * rr — G —
+— —— o „ " os *
+R tn ad Wop * rr — G —
 *
 
 2— R vr
@@ -1759,12 +1952,14 @@ having paid the legal Rate, (I mean by Agree-
 
 ment, and not by the Force of Law, ) ſo that if we take it in general, one per Cent. Difference will
 
-be near the Truth, for the legal Rate has been made to follow the natural one. In this Table I have likewiſe inſerted the Rate at which natural Intereſt ſhould have been, if it had riſen and fallen in proportion as the Quantity of Money altered in
+be near the Truth, for the legal Rate has been made to follow the natural one. In this Table I have likewiſe inſerted the Rate at which natural
+Intereſt ſhould have been, if it had riſen and fallen in proportion as the Quantity of Money altered in
 
 | relpect of the Trade of the Nation. And I think
 it will be neceſſary here to mention, the reſult of
 
-an Inquiry I made, in order to know whether the decreaſe of Money i in proportion to IT rade, indicated by the Fall in the Price of Wheat, was confirmed by any other Commodity of conſtant and general Uſe, and little Influenced by Taxes; and I find it is confirmed by the ' Price of Barley, whic
+an Inquiry I made, in order to know whether the decreaſe of Money i in proportion to IT rade, indicated by the Fall in the Price of Wheat, was confirmed by any other Commodity of conſtant and general Uſe, and little Influenced by Taxes; and
+I find it is confirmed by the ' Price of Barley, whic
 
 + -
 
@@ -1772,11 +1967,13 @@ an Inquiry I made, in order to know whether the decreaſe of Money i in proporti
 
 which has decreaſed for a hundred Years laſt paſt, f
 
-and nearly in the ſame Proportion as that of Wheat has done; and this with what Mr. Locke has ſaid, appear to me ſufficient Reaſons for think-
+and nearly in the ſame Proportion as that of
+Wheat has done; and this with what Mr. Locke has ſaid, appear to me ſufficient Reaſons for think-
 
 ing this fall in the Price of Wheat is at leaſt prin- a cipally, if not intirely owing to a decreaſe in the
 
-Quantity of Current Money in proportion to Trade; which however unwilling any one may be
+Quantity of Current Money in proportion to
+Trade; which however unwilling any one may be
 
 to believe, I cannot ſee Reaſon to doubt; for if
 
@@ -1784,18 +1981,22 @@ it was owing to there being but little Money in the Nation, that Wheat ſold for
 
 Years at three, ſix, nine, and twelve Shillings 4
 
-Quarter, (which I never yet heard any one diſpute) it muſt be -owing to there being more Money a hundred years ago in proportion to Trade, that Wheat ſold dearer at that time, than it has ſince done; or the Value of Money as an exchangeable
+Quarter, (which I never yet heard any one diſpute) it muſt be -owing to there being more Money a hundred years ago in proportion to Trade, that
+Wheat ſold dearer at that time, than it has ſince done; or the Value of Money as an exchangeable
 
 Commodity cannot be governed by its Quantity;
 
-which I believe no one will aſſert, or ſay it is ſo in reſpe& of Wheat and Barley, when paſt experience has ſhewn, theſe Commodities as well as others, ſold dearer for ſeveral Hundred Years as as the Quantity of Money increaſed; and it ſhould be remember?'d that fo far as the Value of Wheat depends upon Labour, and the Expence of living, it ought to be dearer now than it was a Hundred Years ago, by as much as Taxes and Faſhion have
+which I believe no one will aſſert, or ſay it is ſo in reſpe& of Wheat and Barley, when paſt experience has ſhewn, theſe Commodities as well as others, ſold dearer for ſeveral Hundred Years as as the Quantity of Money increaſed; and it ſhould be remember?'d that fo far as the Value of Wheat depends upon Labour, and the Expence of living, it ought to be dearer now than it was a Hundred
+Years ago, by as much as Taxes and Faſhion have
 
 raiſed the Price of living to Labourers and Far-
 
 mers fince that Time, above what the Quantity of Money would make it. 4
 
 *
-W 1 * . — 1 2 — —— e ome went go on eh Ons A * 2 5 - * 2 — f * ©
+W 1 * . — 1 2 — ——
+e ome went go on eh Ons
+A * 2 5 - * 2 — f * ©
 
 — 5 3 * * — agree Ws He ner > GAA; R 5 N IR rd ary te W oP .
 S Fa a3 4
@@ -1838,20 +2039,25 @@ il — * — aifferent different | ſon why natural Inte-
 . to which the | preſent als. fit ſhould, according te
 1 Price is taken Money. Mr. Locle s Rule, havęg bo it a Medium. altered as follows.
 a : | J. 8. d. | : Suppoſed
-1 5 xot Exe be a-A to 1460 o 12 1 by Law. bout 10 9 2
+1 5 xot Exe be a-
+A to 1460 o 12 1 by Law. bout 10 9 2
 by : | 3s per Cent, a
 1646. 1665] 21754 8 | 7 Y
-Ui: 1666 1685! 2 633] 6 Ig" 27 A 10686 1705 2 593] 6 1:45. 55 © 1 bl 2222 n 2 4 1 3 "a From this Table it appears, that if the Propor-9 tion which Money here has borne to Trade for
+Ui: 1666 1685! 2 633] 6 Ig" 27
+A 10686 1705 2 593] 6 1:45. 55 © 1 bl 2222 n 2 4 1 3
+"a From this Table it appears, that if the Propor-9 tion which Money here has borne to Trade for
 
 twenty Years laſt paſt was the Reaſon why natural Intereſt has been four per Cert. the natural Rate of it for forty Years from 1666 to 1705 ought to have been only two and a half per Cent. according to the Proportion which Money bore to Trade for
 
 that Time, whereas it was double the Sum; by the
 
-ſame Rule, natural Intereſt from 1646 to 1665 ſhould have been only two per Cent. and it was in Fact about ſeven per Cent. From 1444 to 1460 it
+ſame Rule, natural Intereſt from 1646 to 1665 ſhould have been only two per Cent. and it was in
+Fact about ſeven per Cent. From 1444 to 1460 it
 
 - ought to have been nine and a half per Cent. which
 
-comes within half per Cent. of the ſuppoſed Rate of that Time, for it was never regulated by Law till the thirty ſeventh of Henry VIII. but this will not prove the Rule to be true, even though we admit ten or nine and a half per Cent, was the actual Rate of Intereſt during that Interval, for # 25
+comes within half per Cent. of the ſuppoſed Rate of that Time, for it was never regulated by Law till the thirty ſeventh of Henry VIII. but this will not prove the Rule to be true, even though we admit ten or nine and a half per Cent, was the actual
+Rate of Intereſt during that Interval, for # 25
 | ; then
 
 p
@@ -1869,7 +2075,9 @@ for a Hundred Years, whilſt the Proportion of Mo-
 
 to Trade was Decreaſing ; and inſtead of being double the Rate now, that it was a Hundred Years ago, it is only Aout half as much as it was then,
 
-and this I think undeniably proves Mr. Locke's Rule is wrong; and had he been as particular in his arguments to prove or ſupport it, as he has been in proving, that the Value of Money as an exchangable Commodity depends upon the Proportion its Quantity bears to Trade, he would have found his Rule
+and this I think undeniably proves Mr. Locke's
+Rule is wrong; and had he been as particular in his arguments to prove or ſupport it, as he has been in proving, that the Value of Money as an exchangable
+Commodity depends upon the Proportion its Quantity bears to Trade, he would have found his Rule
 
 contradicted by the Alterations in Money and In-
 
@@ -1980,9 +2188,19 @@ F
 W
 have given great Room to doubt the Truth of it,
 
-and this is, by inquiring what the Rate of Intereſt 1 Lag 91 468 * ſome Hundred Years * 5 E .wards, if it nded upon the Proportion o Money to Trade: for if the Quaſſity of Money which made Wheat 2 J. 17s 5d. per Quarter upon an Average of twenty Years, made natural Intereſt ſeven per Cent. it muſt have. been fourteen per Cent, when Wheat Sold for 1 J. 85. 8d. z per Quarter. At twenty eight per Cent, when Wheat 1old for J. 145. 4, ; and fifty fix per Cent, when Wheat was 75. 24. and a Hundred and twelve per Cent, when Wheat was 3 5. 7d, per Quarter; and it has ſold for leſs Money ſince the Conqueſt z and yet no one can imagine any Man ever paid 112 J. for the Uſe of 100 J. for a Year ; or that Intereſt was
+and this is, by inquiring what the Rate of Intereſt
+1 Lag 91 468 * ſome Hundred Years * 5
+E .wards, if it nded upon the Proportion o
+Money to Trade: for if the Quaſſity of Money which made Wheat 2 J. 17s 5d. per Quarter upon an Average of twenty Years, made natural Intereſt ſeven per Cent. it muſt have. been fourteen per
+Cent, when Wheat Sold for 1 J. 85. 8d. z per Quarter. At twenty eight per Cent, when Wheat 1old for J. 145. 4, ; and fifty fix per Cent, when Wheat was 75. 24. and a Hundred and twelve per Cent, when Wheat was 3 5. 7d, per Quarter; and it has ſold for leſs Money ſince the Conqueſt z and yet no one can imagine any Man ever paid 112 J. for the Uſe of 100 J. for a Year ; or that Intereſt was
 | 2 ſo high as fifty ſix or twenty eight ; per
-ent. . ee e Whether Mr. Locte would have applied this Rule in the manner I have here done, or not, I will not venture to ſay, but I cannot think of any other way to apply it, for he ſays, the Rate of Intereſt depends on the whole Quantity of current Money in Proportion to Trade; and if ſo, Intereſt muſt alter as this Proportion changes; and if it alters, it muſt either alter equally with Money as above; or elſe unequally, and then I would be glad to know, what the degree of Inequality is, and how it is found, as I cannot at preſent ſee any Reaſon for its _—_ more than another, But this is of no Conſequence here; as Experience has ſhewn, the natural Rate of Intereſt neither alters equally nor unequally with the Quantity of Money in reſpect of Trade, nor has any Dependance on the Proportion which the Money of a Country bears to the Debts of its Inhabitants one amongſt another, it will therefore be ce 1 : n
+ent. . ee e
+Whether Mr. Locte would have applied this
+Rule in the manner I have here done, or not, I will not venture to ſay, but I cannot think of any other way to apply it, for he ſays, the Rate of
+Intereſt depends on the whole Quantity of current
+Money in Proportion to Trade; and if ſo, Intereſt muſt alter as this Proportion changes; and if it alters, it muſt either alter equally with Money as above; or elſe unequally, and then I would be glad to know, what the degree of Inequality is, and how it is found, as I cannot at preſent ſee any
+Reaſon for its _—_ more than another, But this is of no Conſequence here; as Experience has ſhewn, the natural Rate of Intereſt neither alters equally nor unequally with the Quantity of Money in reſpect of Trade, nor has any Dependance on the Proportion which the Money of a
+Country bears to the Debts of its Inhabitants one amongſt another, it will therefore be ce 1 : n
 
 a
 "PR as —
@@ -2010,10 +2228,16 @@ As the Proprietor of any Commodity has un- -
 
 doubtly the ſame Right to all the Advantages it is
 
-capable of affording, as he has to the thing itſelf, it is certain, that whoever he transfers any of theſe Advantages to, is as much under an Obligation
+capable of affording, as he has to the thing itſelf, it is certain, that whoever he transfers any of theſe
+Advantages to, is as much under an Obligation
 
-to him, as if the Proprietor had given him the Commodity from whence they ariſe ; __ things are no otherwiſe Valuable, than as they 'ar Uſeful, and he who has Benefited by the Uſe or Poſſeſſion of any thing, may be juſtly ſaid to have received Part of the Value of it, and Conſequently to be in Debt on this Account to the Perſon to whom of Right the thing belongs.
-Thus, he who borrows 100 L. in Money of ls Neighbour for a Year, by the Ule of which in Trade or otherwiſe for that Time, his Neighbour could, and he may, make a Profit of g J. over and above paying for all the Trouble and Riſque ae thereby 3 is as much 1057. in his
+to him, as if the Proprietor had given him the
+Commodity from whence they ariſe ; __ things are no otherwiſe Valuable, than as they 'ar
+Uſeful, and he who has Benefited by the Uſe or
+Poſſeſſion of any thing, may be juſtly ſaid to have received Part of the Value of it, and Conſequently to be in Debt on this Account to the Perſon to whom of Right the thing belongs.
+Thus, he who borrows 100 L. in Money of ls
+Neighbour for a Year, by the Ule of which in
+Trade or otherwiſe for that Time, his Neighbour could, and he may, make a Profit of g J. over and above paying for all the Trouble and Riſque ae thereby 3 is as much 1057. in his
 | Neigh-
 
 « . — Fe — —— Alan" L '& , ;
@@ -2029,9 +2253,13 @@ other. |
 By the ſame Rule, if Peter borrows one tuniired
 | Quarters of Wheat from Fames for a Year; and Ul
 employs it in Trade or otherwiſe, with as much |
-Advantage as before-mentioned, he is as really one hundred and five Quarters of Wheat in Fame's Debt at the Year's End, as the other Man was
+Advantage as before-mentioned, he is as really one hundred and five Quarters of Wheat in Fame's
+Debt at the Year's End, as the other Man was
 ro51, in his Neighbour's Debt, tho* he borrow'd |
-only 1001. from him; nor would it make the j Claims of the Lenders for 1051. in Money, or one hundred five Quarters of Wheat, at all leſs juſt, if the Borrowers ſhould not be able to make f the ſuppoſed Profit, nor even any Profit at all by - the Money or the Wheat; for the Lenders having it actually, or at leaſt apparently, in their Power, to make a clear Profit of 5 per Cent. by thoſe Commodities, had a Right to demand ſuch a Præmium for them from the Borrowers, who, if they had got above 5 per cent. neither would, nor ought to have paid more than they agreed for, and therefore, though they ſhould not get ſo much, they ought nevertheleſs to abide by their Agreement.
+only 1001. from him; nor would it make the j
+Claims of the Lenders for 1051. in Money, or one hundred five Quarters of Wheat, at all leſs juſt, if the Borrowers ſhould not be able to make f the ſuppoſed Profit, nor even any Profit at all by - the Money or the Wheat; for the Lenders having it actually, or at leaſt apparently, in their Power, to make a clear Profit of 5 per Cent. by thoſe
+Commodities, had a Right to demand ſuch a
+Præmium for them from the Borrowers, who, if they had got above 5 per cent. neither would, nor ought to have paid more than they agreed for, and therefore, though they ſhould not get ſo much, they ought nevertheleſs to abide by their Agreement.
 What has been ſaid of Money and Wheat, is * applicable / to all other ö vhic
 
 8 3 N * G *
@@ -2053,7 +2281,8 @@ n
 —— —— —
 n
 
-9 n n Wy nf gr : 1 - PG 3 —_ 3 — — + ſewage: 2c) 51 —
+9 n n Wy nf gr : 1 -
+PG 3 —_ 3 — — + ſewage: 2c) 51 —
 
 3 7
 
@@ -2091,8 +2320,16 @@ F
 
 .- tad FR which- are capable of producing Profit to a Borrower, by the Conſumption, Ule, or Poſſeſſion of them; and. it is equally: applicable to thoſe who
 | borrow through Neceſſity, and without any View
-or Intention of Gain; for a Man's wanting Money or Wheat to feed his Extravagance, or ſupply his preſent Neceſſity, is not a Reaſon why they wha can provide him with either, are not to take Intereſt for them, any more than it is for their not having their Principal returned, as Lenders have the ſame Right to the one as the other ; for the Equitablenefs of taking Intereſt, depends not upon a Man's making or not making Profit by what he borrows, but upon its being capable of producing Profit if rightly employed. It cannot therefore be difficult to determine what the natural Rate of Intereſt immediately depends on; for, if that which Men pay as Intereſt for the Uſe of what they borrow, be a Part of the Profits it is capable of producing, this Intereſt muſt always be govern'd by thoſe Profits. 4s 3 And daily Experience ſhews is it ſo, for the, Queſtion which naturally ariſes in every Man's Breaſt, when he either lends or borrows, is, what can be got by the Thing lent or borrow'd ?
-If it be a great deal, Reaſon tells him he ought to receive or pay a high Rate of Intereſt for the Uſeof it; if only a little, that he ought to receive or pay only a low Rate of Intereſt for it: and the only Thing which any Man can, be in doubt about on this Occaſion, is, what Proportion of, theſe Profits do of Right belong to the Borrower, and what to the Lender; and this there is no other Method of determining, then by the Opinions of Borrowers and Lenders in general; for Right and Wrong in this Reſpect, are only what common Conſent makes ſo. Mr, Locke,
+or Intention of Gain; for a Man's wanting Money or Wheat to feed his Extravagance, or ſupply his preſent Neceſſity, is not a Reaſon why they wha can provide him with either, are not to take Intereſt for them, any more than it is for their not having their Principal returned, as Lenders have the ſame Right to the one as the other ; for the
+Equitablenefs of taking Intereſt, depends not upon a Man's making or not making Profit by what he borrows, but upon its being capable of producing
+Profit if rightly employed. It cannot therefore be difficult to determine what the natural Rate of
+Intereſt immediately depends on; for, if that which Men pay as Intereſt for the Uſe of what they borrow, be a Part of the Profits it is capable of producing, this Intereſt muſt always be govern'd by thoſe Profits. 4s 3
+And daily Experience ſhews is it ſo, for the,
+Queſtion which naturally ariſes in every Man's
+Breaſt, when he either lends or borrows, is, what can be got by the Thing lent or borrow'd ?
+If it be a great deal, Reaſon tells him he ought to receive or pay a high Rate of Intereſt for the
+ Uſeof it; if only a little, that he ought to receive or pay only a low Rate of Intereſt for it: and the only Thing which any Man can, be in doubt about on this Occaſion, is, what Proportion of, theſe Profits do of Right belong to the Borrower, and what to the Lender; and this there is no other Method of determining, then by the
+Opinions of Borrowers and Lenders in general; for Right and Wrong in this Reſpect, are only what common Conſent makes ſo. Mr, Locke,
 
 e * =
 
@@ -2117,13 +2354,15 @@ Man's being ſo ignorant of his Buſinefs, as not to be able to get above half t
 
 mon Rate of Intereſt ; remarkably great and ſmall
 
-Gains are the Rewards of Skill, and the Want of Underſtanding, which Lenders have nothing ar all
+Gains are the Rewards of Skill, and the Want of
+Underſtanding, which Lenders have nothing ar all
 
 to do with; for as they will not ſuffer by the
 
 one, they ought not to benefit by the other.
 
-What has been ſaid of particular Men in the ſame Buſineſs is applicable to particular Sorts of Buſineſs; if the Merchants or Tradeſmen em-
+What has been ſaid of particular Men in the ſame Buſineſs is applicable to particular Sorts of
+Buſineſs; if the Merchants or Tradeſmen em-
 
 ployed in any one Branch of. Trade, get more by what they borrow than the common Profits
 
@@ -2149,7 +2388,8 @@ o
 
 (823) | |
 
-ought not to receive more than that, whatever Advantages may be made by their Money, As it appears from the foregoing Copſidera-
+ought not to receive more than that, whatever Advantages may be made by their Money,
+As it appears from the foregoing Copſidera-
 
 -
 
@@ -2157,7 +2397,8 @@ tions, that Intereſt is founded -upon Profit, which common Conſent ſeems to h
 
 of, equally between Lenders and Borrowers z I
 
-think it may ſafely be laid down for a Rule, that, The natural Rate of Intereſt is e by, the Profits of Trade to Particulars.
+think it may ſafely be laid down for a Rule, that,
+The natural Rate of Intereſt is e by, the Profits of Trade to Particulars.
 
 And this I believe, will be found true in all
 civiliſed Ages and Countries; I make the Diſtincy |
@@ -2165,7 +2406,9 @@ tion of civiliſed, becauſe lending cannot ſubſiſt unleſs Men have a Confid
 
 this it is to be feared, would in general be very
 
-Nender, without the Help of Religion and Laws, the latter of which at leaſt, muſt be ſuppoſed to have their proper Force, or there can be little lending. If then it be aſked, why Intereſt wag 8 per cent. in England a hundred Years ago, and is now only 4 per cent. or why it has fallen nearly in the ſame Propartion in Holland, during that Interval, as it has done in England; the Anſwer to both is, that Merchants and Tradeſmen in general, as well there as here, did then get double the. Profits they now make. sf Rt ne Or, if itbe aſked, why Intereſt which is now about 4 per cent. in this Country, ſhould not be
+Nender, without the Help of Religion and Laws, the latter of which at leaſt, muſt be ſuppoſed to have their proper Force, or there can be little lending. If then it be aſked, why Intereſt wag 8 per cent. in England a hundred Years ago, and is now only 4 per cent. or why it has fallen nearly in the ſame Propartion in Holland, during that
+Interval, as it has done in England; the Anſwer to both is, that Merchants and Tradeſmen in general, as well there as here, did then get double the. Profits they now make. sf Rt ne
+Or, if itbe aſked, why Intereſt which is now about 4 per cent. in this Country, ſhould not be
 
 the ſame throughout all trading Countries, in-
 
@@ -2194,7 +2437,8 @@ portion to Trade, or to the Vent of all Come modities taken together, and vice v
 — * —
 
 ＋ — * i — 25 CP:
-b _ * Ne 1 * —
+b _ *
+Ne 1 * —
 
 Nr "IN
 FP
@@ -2255,15 +2499,18 @@ no Method untried to come at the Cauſe which produced nr”
 — ——
 e —— —
 
-men, who have been many Tears in Buſineſs, = how it happens that their Profits are leſs now 1 than they were when they firſt ſer out in the 1 World, and I believe all or moſt of them will
+men, who have been many Tears in Buſineſs, = how it happens that their Profits are leſs now 1 than they were when they firſt ſer out in the
+1 World, and I believe all or moſt of them will
 
 a Decreaſe of Trade, or to People in Trade lowering the Prices of their Commodities upon each
 
-Alterations. And when once a Commodity is ſolg for leſs than the cuſtomary Profit by a few, N whether
+Alterations. And when once a Commodity is ſolg for leſs than the cuſtomary Profit by a few,
+N whether
 
 are the Cauſes which immediately govern the
 * „ e. is the leſs Quantity of Money in Pro-
-i} EP for the Profits of Trade in England have been It muſt be owing to ſome other Reaſon than got 16 per cent. Profit by Trade one hundred
+i} EP for the Profits of Trade in England have been
+It muſt be owing to ſome other Reaſon than got 16 per cent. Profit by Trade one hundred
 - - Let us inquire then of Merchants and Tradeſ.
 
 ſay it is owing either to an Increaſe of Traders or
@@ -2275,11 +2522,14 @@ or through Avarice to get moſt, others who deal in it muſt either ſell for th
 
 | ther, a Maſter, or ſome other Perſon, muſt find
 
-out ſomething to induce People to. give him a Preference, and ſo muſt he alſo who graſps at more than his Share of Trade; and this is generally, ſelling ſome of the Goods they deal in, cheaper than they are Sold by others. And as ſome ſuch Avaritious Men muſt always be expected, and all Branches of Trade muſt have a conſtant Succeffion of young Beginners, and many of them have no Buſineſs but what they Gain from others by Underſellingthem ; it is. Plain, that this muſt have contributed much, towards Reducing the Profits of Trade in General to half what they were a Hundred Years ago; nor will it ceaſe to Influence them till they are Reduced to their loweſt Ebb. „ The general Profits of Trade are likewiſe liable to be altered by a Decreaſe of Trade, as well as by an Increaſe, or Change of Traders; for it is much the ſame which alters, if a different Proportion between the one and the other be produced by the Alteration, for it is this, and not a Propor- \ tional Increaſe or Decreaſe of both; which Railes or Lowers the Profits of Trade.
+out ſomething to induce People to. give him a
+Preference, and ſo muſt he alſo who graſps at more than his Share of Trade; and this is generally, ſelling ſome of the Goods they deal in, cheaper than they are Sold by others. And as ſome ſuch Avaritious Men muſt always be expected, and all Branches of Trade muſt have a conſtant Succeffion of young Beginners, and many of them have no Buſineſs but what they Gain from others by Underſellingthem ; it is. Plain, that this muſt have contributed much, towards Reducing the Profits of Trade in General to half what they were a Hundred Years ago; nor will it ceaſe to Influence them till they are Reduced to their loweſt Ebb. „
+The general Profits of Trade are likewiſe liable to be altered by a Decreaſe of Trade, as well as by an Increaſe, or Change of Traders; for it is much the ſame which alters, if a different Proportion between the one and the other be produced by the Alteration, for it is this, and not a Propor- \ tional Increaſe or Decreaſe of both; which Railes or Lowers the Profits of Trade.
 
 „
 
-How far a Decreaſe of Trade has contributed to reduce the Profits of Engliſh Merchants and Tradeſmen within the Time beforementioned cannot exactly be determined; but if we conſider, tha moſt of the foreign Trade in Europe a *
+How far a Decreaſe of Trade has contributed to reduce the Profits of Engliſh Merchants and
+Tradeſmen within the Time beforementioned cannot exactly be determined; but if we conſider, tha moſt of the foreign Trade in Europe a *
 
 : | ears
 
@@ -2412,7 +2662,8 @@ that they may have the leſs Occaſion for the Com-
 
 modities of other Countries, or be able to pur-
 
-r oy Theſe 1 take to be the chief Cauſes which have reduced the Profits of Trade in general within a
+r oy
+Theſe 1 take to be the chief Cauſes which have reduced the Profits of Trade in general within a
 
 chaſe them upon Terms leſs Diſadvantageous to
 
@@ -2445,29 +2696,50 @@ Money they parted with, yet the Eurapeans upon
 2 general Ballance with the Eaft-Indians are loſers ;
 ET. 7: i” 0 obs AGE
 
-L ( 5 5. E EN becauſe Zurope contributes more to the Trade af Ha, than Alia does to that of Europe; and the Difference is ſo much loft in the Quantity of Labour to the trading People of Europe, many of whom muſt by this means remain a burthen on their reſpective Countries; and the Labour ſa loſt be paid for in Specie to the Eaft-Indians likewiſe, which makes the Lofs double; and thus it ĩs that the Riches of the Vet- Indies, are by the tradi Nations of Europe carried to the Eaſt- Indies, without Producing any Advantages to the Trade of Europe in general, but on the contrary Diſadvantages: for every piece of Silk, or Stuff brought from Eaſt - India, more than what the Commodities ſent from Europe will purchafe, is fo much loſt to the Manufacturers of ſome trading Country; for ſhift it how you will, it will certainly fix on ſome of them, and by Decreafing the Proportion: of Trade muſt contribute to reduce the Profits of it ag
+L ( 5 5. E EN becauſe Zurope contributes more to the Trade af
+Ha, than Alia does to that of Europe; and the
+Difference is ſo much loft in the Quantity of Labour to the trading People of Europe, many of whom muſt by this means remain a burthen on their reſpective Countries; and the Labour ſa loſt be paid for in Specie to the Eaft-Indians likewiſe, which makes the Lofs double; and thus it ĩs that the Riches of the Vet- Indies, are by the tradi
+Nations of Europe carried to the Eaſt- Indies, without Producing any Advantages to the Trade of
+Europe in general, but on the contrary Diſadvantages: for every piece of Silk, or Stuff brought from Eaſt - India, more than what the Commodities ſent from Europe will purchafe, is fo much loſt to the Manufacturers of ſome trading Country; for ſhift it how you will, it will certainly fix on ſome of them, and by Decreafing the Proportion: of
+Trade muſt contribute to reduce the Profits of it ag
 beforementioned. | „FVG Y
-From what has been ſaid on this Head, I deduce . the following Rule; „ That the Profits of Trade in general, are go-
+From what has been ſaid on this Head, I deduce . the following Rule; „
+That the Profits of Trade in general, are go-
 
-verned by the Proportion which the Number of Traders bears to the Quantity of Trade.
+verned by the Proportion which the Number of
+Traders bears to the Quantity of Trade.
 
-And this is in general confirmed by the fall of Intereſt in the ſeveral trading Countries of Europe within the laſt Hundred Years, in which time the Number of Competitors for Foreign as well as Domeſtic Trade, has greatly increaſed, and by. lowering the Profits of it, has lowered the Rate of
+And this is in general confirmed by the fall of
+Intereſt in the ſeveral trading Countries of Europe
+within the laſt Hundred Years, in which time the
+Number of Competitors for Foreign as well as
+Domeſtic Trade, has greatly increaſed, and by.
+lowering the Profits of it, has lowered the Rate of
 | Intereſt; and if we look into the different Coun-
-tries of Europe, it will be found that the preſent Rates of Intercſt in them, and conſequently the
+tries of Europe, it will be found that the preſent
+Rates of Intercſt in them, and conſequently the
 
 Profits of Trade, correſpond with the Rule, for in
 Holland where the Number of People we” ns
 W 92 N
 
-E LOI - Trade, bears the greateſt Proportion to the whole
+E LOI -
+Trade, bears the greateſt Proportion to the whole
 | Number of Inhabitants, of any Country properly
 1 ſituated for Commerce, Intereſt is the loweſt; and
 Cl | in Great-Britain which comes neareſt to Holland in
-1 this reſpect, the Rate of Intereſt comes neareſt to = that of Holland; in France, Portugal, Germany, = and Spain, where there is leſs Trade in proportion 1 to the Numbers of People, Intereſt is higher than Wo it is here; and in Turkey, where the Diſproportion & is ſtill greater, Intereſt is higher than in any of the before- mentioned Countries. 301 200]
+1 this reſpect, the Rate of Intereſt comes neareſt to = that of Holland; in France, Portugal, Germany, = and Spain, where there is leſs Trade in proportion 1 to the Numbers of People, Intereſt is higher than
+Wo it is here; and in Turkey, where the Diſproportion & is ſtill greater, Intereſt is higher than in any of the before- mentioned Countries. 301 200]
 | As to the Rates of Intereſt received and paid in
-the different Colonies and Settlements in America, and in the Eaſt and Weſt-Indies, I did not think it Proper to mention them with thoſe already ſpoke of; not that they contradict the Rule laid down, but becauſe they are in general higher than the Rates of Intereſt in the different trading Countries of Europe; and the Reaſon why they are, and probably always will be ſo, I take to be this; their
+the different Colonies and Settlements in America, and in the Eaſt and Weſt-Indies, I did not think it
+Proper to mention them with thoſe already ſpoke of; not that they contradict the Rule laid down, but becauſe they are in general higher than the
+Rates of Intereſt in the different trading Countries of Europe; and the Reaſon why they are, and probably always will be ſo, I take to be this; their
 | Trade depends very much upon Europe, and con-
-W fequently is attended with greater Risks from the 1 Sea, or Change of Climate, or both, than the Trade between Countries which are not ſo far di-ſtant from each other, and therefore it muſt either produce greater Profit, or Merchants would not engage in it; but Intereſt has nevertheleſs fallen in thoſe Parts of the World, and will continue to do fo, as the general Trade of Europe is cloſer driven, though, for the Reaſon before-mentioned, I think Intereſt muſt always be higher in thoſe Colonies and Settlements than it is at the ſame time in the Countries of Europe to which they reſpeCtively belong.
+W fequently is attended with greater Risks from the
+1 Sea, or Change of Climate, or both, than the
+Trade between Countries which are not ſo far di-ſtant from each other, and therefore it muſt either produce greater Profit, or Merchants would not engage in it; but Intereſt has nevertheleſs fallen in thoſe Parts of the World, and will continue to do fo, as the general Trade of Europe is cloſer driven, though, for the Reaſon before-mentioned, I think
+Intereſt muſt always be higher in thoſe Colonies and
+Settlements than it is at the ſame time in the Countries of Europe to which they reſpeCtively belong.
 Having now ſhewn that the Profits of Trade are governed by the proportion which the Number of
 
 grep *
@@ -2500,11 +2772,13 @@ PF A ˙ W — -
 
 — 2 2 ¶ Ä — 2 » — —
 
-— — Oy” — ä —ę—-—- . — ——————2— „55 Po OTE —— 242
+— — Oy” — ä —ę—-—- . — ——————2— „55
+Po OTE —— 242
 
 | - l I Y K. wa apron —— —
 > — — . -
-—_ rr - - N A 8 — —
+—_ rr - - N
+A 8 — —
 * — > —
 5
 — — —
@@ -2548,9 +2822,12 @@ e
 
 (57)
 
-next be neceſſary to find out what governs the Proportion between Trade and Traders, and this I pprehend is to be done by conſidering what the Motives to Trading are. F Ys
+next be neceſſary to find out what governs the Proportion between Trade and Traders, and this I pprehend is to be done by conſidering what the
+Motives to Trading are. F Ys
 
-The firſt and greateſt Motive to trade is Neceſ- ſity; for Nature has diſtributed the Neceſſaries and Conveniences of Life in ſuch a manner, as makes it impoſſible for any Man to procure by his own Labour ſo many of them as are requiſite for his living conveniently and agreeably; and there is no
+The firſt and greateſt Motive to trade is Neceſ- ſity; for Nature has diſtributed the Neceſſaries and
+Conveniences of Life in ſuch a manner, as makes it impoſſible for any Man to procure by his own
+Labour ſo many of them as are requiſite for his living conveniently and agreeably; and there is no
 
 Method of remedying this Inconvenience without
 
@@ -2560,7 +2837,8 @@ may be, done; for Peter being able to procure by his own Induſtry, more of ſom
 
 tisfy their reſpective Wants: They have it equally
 
-in their Power to furniſh each other with what their Labour falls ſhort of procuring, by exchanging the Exceſs of ſuch Things as they have, for a Sufficiency of thoſe they want ; and this Inability to ſubſiſt conveniently by our own Labour, is the firſt and chief Motive to Trade.
+in their Power to furniſh each other with what their Labour falls ſhort of procuring, by exchanging the Exceſs of ſuch Things as they have, for a
+Sufficiency of thoſe they want ; and this Inability to ſubſiſt conveniently by our own Labour, is the firſt and chief Motive to Trade.
 
 But this is not the only Inducement which Men
 
@@ -2570,13 +2848,16 @@ Trade in every Nation in proportion to the Numbers of its Inhabitants, or to its
 
 _ ether with Idleneſs ; but the Difference ariſes from
 
-a lower Principle, it is Government, and not Nature, which makes Men thus to differ from each other : they labour for the preſent Day through Neceſſity, but where they extend their Cares to
+a lower Principle, it is Government, and not Nature, which makes Men thus to differ from each other : they labour for the preſent Day through
+Neceſſity, but where they extend their Cares to
 
 LY H | Futu-
 
-E. 63 A Futurity, it is from a Proſpect of enjoying here after the Fruits of their prefent Induſtry, which they have not in all Places; and this is the Reaſon why Men in one Country are very induftrious, in another very lazy, and in a third, neither remarkor dhe one nor the othrrt.
+E. 63 A
+Futurity, it is from a Proſpect of enjoying here after the Fruits of their prefent Induſtry, which they have not in all Places; and this is the Reaſon why Men in one Country are very induftrious, in another very lazy, and in a third, neither remarkor dhe one nor the othrrt.
 
-And agreeable to this, we find by the low Rate of Intereſt in Great- Britain and Holland, where Government is free, and Mens private Rights are beſt preſerved, that there are more Traders in Proportion to the Numbers of People thoſe Countries contain, than there are either in France, Portugal,
+And agreeable to this, we find by the low Rate of Intereſt in Great- Britain and Holland, where
+Government is free, and Mens private Rights are beſt preſerved, that there are more Traders in Proportion to the Numbers of People thoſe Countries contain, than there are either in France, Portugal,
 
 . Germany, Spain, or any other Countries in Europe,
 
@@ -2687,7 +2968,8 @@ nt a
 
 —
 
-9 — oy {A E ͤ ² AR HO
+9 — oy {A
+E ͤ ² AR HO
 
 da
 
@@ -2701,7 +2983,8 @@ Ei
 
 . = is much to be. doubted, whether there are any two
 
-Nations in Europe in which an equal Quantity of Labour would be required to enable a certain Number of People to live with the ſame Degree of Con-
+Nations in Europe in which an equal Quantity of
+Labour would be required to enable a certain Number of People to live with the ſame Degree of Con-
 
 venience, if they were to be confined to the Pro-
 
@@ -2709,19 +2992,23 @@ ductions of that Country alone, and not receive any
 
 Helps from others, which I believe every one will agree in, who confiders, there are no two Coun-
 
-tries which furniſh an equal Number of the Neceſſaries of Life in equal Plenty, and with the ſame Quantity of Labour; and that Mens Wants increaſe or diminiſh with the Severity or Temperateneſs of the Climate they live in: And conſequent-
+tries which furniſh an equal Number of the Neceſſaries of Life in equal Plenty, and with the ſame
+Quantity of Labour; and that Mens Wants increaſe or diminiſh with the Severity or Temperateneſs of the Climate they live in: And conſequent-
 
-ly, the Proportion of Trade which the Inhabitants of different Countries are oblig d to carry on through Neceſſity, cannot be the ſame, nor is it practicable to aſcertain the Degree of Variation further than by the Degrees of Heat and Cold; from whence
+ly, the Proportion of Trade which the Inhabitants of different Countries are oblig d to carry on through
+Neceſſity, cannot be the ſame, nor is it practicable to aſcertain the Degree of Variation further than by the Degrees of Heat and Cold; from whence
 
 may make this general Concluſion, that the
 
 Quantity of Labour vg rs for the Maintenance of
 
-a certain Number of People is greateſt in cold Climates, and leaſt in hot ones; for in the former, Men not only want more Cloaths, but the Earth more cultivating, than in the latter, where they have little Occaſion for Cloaths, and may often be ſaid to wear them more for Decency and Faſhion,
+a certain Number of People is greateſt in cold Climates, and leaſt in hot ones; for in the former,
+Men not only want more Cloaths, but the Earth more cultivating, than in the latter, where they have little Occaſion for Cloaths, and may often be ſaid to wear them more for Decency and Faſhion,
 
 than through Neceſſity: And where the voluntary
 
-Productions of Nature are ſo great, that the Cultivation of Land is much leſs neceſſary, Thus for Example, thoſe who live in the South Part of
+Productions of Nature are ſo great, that the Cultivation of Land is much leſs neceſſary, Thus for
+Example, thoſe who live in the South Part of
 
 Europe can ſupport themſelves with leſs Labour,
 
@@ -2838,7 +3125,8 @@ a =
 * * P * or o
 — * „ — — — D > — — —[— fo: ww AE —
 —— — — — 4 3 — 2
-© — err oe ad hy N — 3 — . — oy
+© — err oe ad hy
+N — 3 — . — oy
 — I .
 
 6 — — * 8 — po Oe Cr A —— — — — yo
@@ -2862,12 +3150,15 @@ one kind of Neceſſity which is peculiar to Holland, and this ariſes from the 
 
 ceſſity to trade greater than it is in any other Part of the habitable World. ; 22
 
-II. Of Liberty. The Influence which the Enjoyment of Liberty has over Commerce, may in general be ſeen by ſuch free Countries as are well ſituated for Commerce, having the moſt Trade in proportion to their Numbers of Inhabitants; but 0 would ſee its greateſt Effects, we muſt look into Holland, which, from the natural Quality of its Soil, and the Lowneſs, and conſequently Unhealthineſs of its Situation, is not a deſirable Country; and yet ſo ſweet is Liberty, that Men chuſe rather to live on this free Spot, and ſubmit to all the natural Inconveniences and Diſad vantages it lies un-187 than go where Nature, but not Liberty
+II. Of Liberty. The Influence which the Enjoyment of Liberty has over Commerce, may in general be ſeen by ſuch free Countries as are well ſituated for Commerce, having the moſt Trade in proportion to their Numbers of Inhabitants; but 0 would ſee its greateſt Effects, we muſt look into
+Holland, which, from the natural Quality of its
+Soil, and the Lowneſs, and conſequently Unhealthineſs of its Situation, is not a deſirable Country; and yet ſo ſweet is Liberty, that Men chuſe rather to live on this free Spot, and ſubmit to all the natural Inconveniences and Diſad vantages it lies un-187 than go where Nature, but not Liberty
 
 myes.: | „„
 
 III. Of the Preſervation of Men's private Rights.
-As this is the natural Conſequence of Liberty, dividing of them ſeems an unneceſſary Diſtinction, but it is not ſo in this Caſe; for there are are Countries where Government is arbitrary, which ſometimes carry on a much greater Proportion of Trade than Neceſſity requires; and this is owing to the perſonal Virtues or Policy of their Princes; who either from Principles of Juſtice and Humanity, or of Self- Intereſt, give that Protection to Subjects by their own Power, which in free Countries, is derived from Law, and this whilſt it continues is an Encouragement for Men to be induſtrious, and engage in Trade; but as their Security is *
+As this is the natural Conſequence of Liberty, dividing of them ſeems an unneceſſary Diſtinction, but it is not ſo in this Caſe; for there are are Countries where Government is arbitrary, which ſometimes carry on a much greater Proportion of Trade than Neceſſity requires; and this is owing to the perſonal Virtues or Policy of their Princes; who either from Principles of Juſtice and Humanity, or of Self- Intereſt, give that Protection to Subjects by their own Power, which in free Countries, is derived from Law, and this whilſt it continues is an
+Encouragement for Men to be induſtrious, and engage in Trade; but as their Security is *
 
 e & oo ona
 
@@ -2896,7 +3187,8 @@ nm Trade cannot thrive for any long Tract of Time, 10
 ve | of Liberty, and the Preſervation of Mens private
 to | | Rights is in ſome Meaſure applicable to publick,
 its | ny: For they are all Branches of one Tree, and
-1 contribute to produce the ſame Fruit, which is pri-F Io vate Safety: And this is what all Men have ſome De-8 gree of Confidence in, who trade further than Nea-. ceſſity obliges them; which they cannot have, n- when ſuperior Force from without, threatens a ge-
+1 contribute to produce the ſame Fruit, which is pri-
+F Io vate Safety: And this is what all Men have ſome De-8 gree of Confidence in, who trade further than Nea-. ceſſity obliges them; which they cannot have, n- when ſuperior Force from without, threatens a ge-
 
 ty ig neral Ravage and Devaſtation ; any more than they
 | can when Tyranny or Anarchy prevail at home.
@@ -2991,9 +3283,12 @@ k 6
 —_—_— 8 — — ps = — „ — —_ - —— — — — | "__ — — — — — — — — nr — —— * — 9 1
 . 6, 7 * ne —_——  — —
 — —
-” P 4 NO * — —_ —.— — = „* — — — " n » . * 4 ads — n 3 n * * my 1 — r r —— — 5 Sa > — — —— — > ——— — —ä—̃—— — ũ ·ͤ ——k-U I — — pe 3 — — — . ]—§⏑—ð . ⏑——— etoerrerer PS 1 he 6 — 3 8 —— — 2 (KKK —— — — . — ed £ hs 4 oh ” 6
+” P 4 NO * — —_ —.— — = „* — — —
+" n » . * 4 ads — n 3 n * * my 1 — r r —— — 5 Sa > — — —— — > ——— — —ä—̃—— — ũ ·ͤ ——k-U I — — pe 3 — — — . ]—§⏑—ð . ⏑——— etoerrerer PS 1 he 6 — 3 8 —— — 2 (KKK —— — — . — ed £ hs 4 oh ” 6
 * S a — - = pi uf 2 2 "Oats dc, Dp ** — A * * 8 — - — — 5 n ** 1 EPR RAT 3 *
 — > —_ — Sr — * e — * — „ p ]¶²—‚1 — 2 — — ES nrnrets ma rb roy ron «ns © 2 — —— 9 wy — | — — Þ
-— * 8 2 4 a 8 — _ > — — 6: p — * 7 = — * LEY FI o a 7 $2 " n —_— 2
+— * 8 2 4 a 8 — _ > — — 6: p — * 7 = — * LEY
+FI o a 7 $2 " n —_— 2
 
-. —— — K "II — 1 A ˙ EI
+. —— — K "II —
+1 A ˙ EI

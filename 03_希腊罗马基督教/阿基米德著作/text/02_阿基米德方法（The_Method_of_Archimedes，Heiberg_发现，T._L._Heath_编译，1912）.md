@@ -58,7 +58,8 @@ at the University Press _
 
 Price Two Shillings and Sixpence ek |
 
-THE METHOD OF ARCHIMEDES
+THE
+METHOD OF ARCHIMEDES
 
 CAMBRIDGE UNIVERSITY PRESS
 Hondon; FETTER LANE, E.C.
@@ -72,15 +73,18 @@ Bombay and Calcutta: MACMILLAN AND CO., Lrp.
 
 All rights reserved
 
-THE METHOD OF ARCHIMEDES
+THE
+METHOD OF ARCHIMEDES
 
 RECENTLY DISCOVERED BY HEIBERG
 
-OU PPLEMENT TO THE WORKS OF ARCHIMEDES 1897
+OU PPLEMENT TO THE WORKS
+OF ARCHIMEDES 1897
 
 EDEFED BY
 
-Sr THOMAS L. HEATH, © KC Ben SeD<  HiR:S.
+Sr THOMAS L. HEATH, ©
+KC Ben SeD<  HiR:S.
 
 SOMETIME FELLOW OF TRINITY COLLEGE, CAMBRIDGE
 
@@ -112,7 +116,9 @@ Heiberg has told the story of his discovery of this MS. and given a full descrip
 
 upon them in a different hand and with no division into columns.
 All the rest is tolerably legible with the aid of a magnifying glass.
-Of the treatises of Archimedes which are found in other MSS., the new MS. contains, in great part, the books On the Sphere and Cylinder, almost the whole of the work On Spirals, and some parts of the Measurement of a Circle and of the books On the Equilibrium of Planes. But the important fact is that it contains (1) a considerable proportion of the work On Floating Bodies which was formerly supposed to be lost so far as the Greek text is concerned and only to have survived in the translation by Wilhelm von Morbeke, and (2), most precious of all, the greater part of the book called, according to its own heading, “E¢odos and elsewhere, alternatively, “E@odiov or “Edodixov, meaning Method. The portion of this latter work contained in the MS. has already been published by Heiberg (1) in Greek* and (2) in a German translation with commentary by Zeuthen7. The treatise was formerly only known by an allusion to it in Suidas, who says that Theodosius wrote a commentary upon it; but the Metrica of Heron, newly discovered by R. Schone and published in 1903, quotes three propositions from 101, including the two main propositions enunciated by Archimedes at the beginning as theorems novel in character which the method furnished a means of investigating. Lastly the MS. contains two short propositions, in addition to the preface, of a work called Stomachion (as it might be “ Neck-Spiel” or “ Quél-Geist”) which treated of a sort of Chinese puzzle known afterwards by the name of “loculus Archimedius” ; it thus turns out that this puzzle, which Heiberg was formerly disinclined to attribute to Archimedes§, is really genuine.
+Of the treatises of Archimedes which are found in other MSS., the new MS. contains, in great part, the books On the Sphere and
+Cylinder, almost the whole of the work On Spirals, and some parts of the Measurement of a Circle and of the books On the Equilibrium of Planes. But the important fact is that it contains (1) a considerable proportion of the work On Floating Bodies which was formerly supposed to be lost so far as the Greek text is concerned and only to have survived in the translation by Wilhelm von
+Morbeke, and (2), most precious of all, the greater part of the book called, according to its own heading, “E¢odos and elsewhere, alternatively, “E@odiov or “Edodixov, meaning Method. The portion of this latter work contained in the MS. has already been published by Heiberg (1) in Greek* and (2) in a German translation with commentary by Zeuthen7. The treatise was formerly only known by an allusion to it in Suidas, who says that Theodosius wrote a commentary upon it; but the Metrica of Heron, newly discovered by R. Schone and published in 1903, quotes three propositions from 101, including the two main propositions enunciated by Archimedes at the beginning as theorems novel in character which the method furnished a means of investigating. Lastly the MS. contains two short propositions, in addition to the preface, of a work called Stomachion (as it might be “ Neck-Spiel” or “ Quél-Geist”) which treated of a sort of Chinese puzzle known afterwards by the name of “loculus Archimedius” ; it thus turns out that this puzzle, which Heiberg was formerly disinclined to attribute to Archimedes§, is really genuine.
 
 The Method, so happily recovered, is of the greatest interest for the following reason. Nothing is more characteristic of the classical works of the great geometers of Greece, or more tantalising, than the absence of any indication of the steps by which they worked their way to the discovery of their great theorems. As they have come down to us, these theorems are finished masterpieces which leave no traces of any rough-hewn stage, no hint of the method by which they were evolved. We cannot but suppose that the
 
@@ -151,7 +157,8 @@ k k
 
 4 nde = | αἰ de.
 
-h h Now the second integral is known because the area or volume of the figure B (say a triangle, a pyramid, a prism, a sphere, a cone, or a cylinder) is known, and it can be supposed to be applied as one mass at its centre of gravity, which is also known; the integral is equal to 6U, where ὦ is the distance of the centre of gravity from the point of suspension of the lever, and U is the area or content
+h h
+Now the second integral is known because the area or volume of the figure B (say a triangle, a pyramid, a prism, a sphere, a cone, or a cylinder) is known, and it can be supposed to be applied as one mass at its centre of gravity, which is also known; the integral is equal to 6U, where ὦ is the distance of the centre of gravity from the point of suspension of the lever, and U is the area or content
 
 of B. Hence
 
@@ -195,10 +202,12 @@ TO ERATOSTHENES
 
 “ Archimedes to Eratosthenes greeting.
 
-I sent you on a former occasion some of the theorems discovered by me, merely writing out the enunciations and inviting you to discover the proofs, which at the moment I did not give. The enunciations of the theorems which I sent were as follows.
+I sent you on a former occasion some of the theorems discovered by me, merely writing out the enunciations and inviting you to discover the proofs, which at the moment
+I did not give. The enunciations of the theorems which I sent were as follows.
 
 1. If in a right prism with a parallelogrammic base a
-cylinder be inscribed which has its bases in the opposite parallelograms*, and its sides [1e. four generators] on the remaining planes (faces) of the prism, and if through the centre of the circle which is the base of the cylinder and (through) one side of the square in the plane opposite to it a plane be drawn, the plane so drawn will cut off from the cylinder a segment which is bounded by two planes and the surface of the cylinder, one of the two planes being the plane which has been drawn and the other the plane in which the base of the cylinder is, and the surface being that which is between the said planes; and the segment cut off from the cylinder is one sixth part of the whole prism.
+cylinder be inscribed which has its bases in the opposite parallelograms*, and its sides [1e. four generators] on the remaining planes (faces) of the prism, and if through the centre of the circle which is the base of the cylinder and
+(through) one side of the square in the plane opposite to it a plane be drawn, the plane so drawn will cut off from the cylinder a segment which is bounded by two planes and the surface of the cylinder, one of the two planes being the plane which has been drawn and the other the plane in which the base of the cylinder is, and the surface being that which is between the said planes; and the segment cut off from the cylinder is one sixth part of the whole prism.
 
 2. If in a cube a cylinder be inscribed which has its
 bases in the opposite parallelograms}+ and touches with its surface the remaining four planes (faces), and if there also be inscribed in the same cube another cylinder which has its bases in other parallelograms and touches with its surface the remaining four planes (faces), then the figure bounded by the surfaces of the cylinders, which is within both cylinders, is two-thirds of the whole cube.
@@ -209,7 +218,11 @@ Now these theorems differ in character from those communicated before ; for we c
 
 THE METHOD 13
 
-conoids and spheroids and segments of them, in respect of size, with figures of cones and cylinders: but none of those figures have yet been found to be equal to a solid figure bounded by planes; whereas each of the present figures bounded by two planes and surfaces of cylinders is found to be equal to one of the solid figures which are bounded by planes. The proofs then of these theorems I have written in this book and now send to you. Seeing moreover in you, as I say, an earnest student, a man of considerable eminence in philosophy, and an admirer [of mathematical inquiry], I thought fit to write out for you and explain in detail in the same book the peculiarity of a certain method, by which it will be possible for you to get a start to enable you to investigate some of the problems in mathematics by means of mechanics. This procedure is, I am persuaded, no less useful even for the proof of the theorems themselves ; for certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards because their investigation by the said method did not furnish an actual demonstration. But it is of course easier, when we have previously acquired, by the method, some knowledge of the questions, to supply the proof than it is to find it without any previous knowledge. This is a reason why, in the case of the theorems the proof of which Kudoxus was the first to discover, namely that the cone is a third part of the cylinder, and the pyramid of the prism, having the same base and equal height, we should give no small share of the credit to Democritus who was the first to make the assertion with regard to the said figure* though he did not prove it. I am myself in the position of having first made the discovery of the theorem now to be published [by the method indicated], and I deem it necessary to expound the method partly because I have already spoken of 107 and I do not want to be thought to have uttered vain words, but
+conoids and spheroids and segments of them, in respect of size, with figures of cones and cylinders: but none of those figures have yet been found to be equal to a solid figure bounded by planes; whereas each of the present figures bounded by two planes and surfaces of cylinders is found to be equal to one of the solid figures which are bounded by planes. The proofs then of these theorems I have written in this book and now send to you. Seeing moreover in you, as I say, an earnest student, a man of considerable eminence in philosophy, and an admirer
+[of mathematical inquiry], I thought fit to write out for you and explain in detail in the same book the peculiarity of a certain method, by which it will be possible for you to get a start to enable you to investigate some of the problems in mathematics by means of mechanics. This procedure is, I am persuaded, no less useful even for the proof of the theorems themselves ; for certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards because their investigation by the said method did not furnish an actual demonstration. But it is of course easier, when we have previously acquired, by the method, some knowledge of the questions, to supply the proof than it is to find it without any previous knowledge. This is a reason why, in the case of the theorems the proof of which
+Kudoxus was the first to discover, namely that the cone is a third part of the cylinder, and the pyramid of the prism, having the same base and equal height, we should give no small share of the credit to Democritus who was the first to make the assertion with regard to the said figure* though he did not prove it. I am myself in the position of having first made the discovery of the theorem now to be published
+[by the method indicated], and I deem it necessary to expound the method partly because I have already spoken of 107 and
+I do not want to be thought to have uttered vain words, but
 
 * περὶ τοῦ εἰρημένου σχήματος, in the singular. Possibly Archimedes may
 
@@ -222,7 +235,8 @@ have thought of the case of the pyramid as being the more fundamental and as rea
 equally because I am persuaded that it will be of no little service to mathematics; for I apprehend that some, either of my contemporaries or of my successors, will, by means of the method when once established, be able to discover other theorems in addition, which have not yet occurred to me.
 First then I will set out the very first theorem which became known to me by means of mechanics, namely that
 
-Any segment of a section of a right-angled cone (1.e.a parabola) is four-thirds of the triangle which has the same base and equal height, and after this I will give each of the other theorems investigated by the same method. ‘Then, at the end of the book, I will give the geometrical [proofs of the propositions]...
+Any segment of a section of a right-angled cone (1.e.a parabola) is four-thirds of the triangle which has the same base and equal height, and after this I will give each of the other theorems investigated by the same method. ‘Then, at the end of the book,
+I will give the geometrical [proofs of the propositions]...
 
 [I premise the following propositions which I shall use in the course of the work.]
 
@@ -264,7 +278,10 @@ Let ABC be a segment of a parabola bounded by the straight line AC and the parab
 
 Then shall the segment ABC be 4 of the triangle ABC.
 
-From A draw AKF parallel to DEH, and let the tangent to the parabola at C meet DBH in HE and AKF in F. Produce CB to meet AF in K, and again produce CK to H, making KH equal to CK.
+From A draw AKF parallel to DEH, and let the tangent
+to the parabola at C meet DBH in HE and AKF in F. Produce
+CB to meet AF in K, and again produce CK to H, making
+KH equal to CK.
 
 * The problem of finding the centre of gravity of a cone is not solved in
 any extant work of Archimedes. It may have been solved either in a separate treatise, such as the περὶ ζυγῶν, which is lost, or perhaps in a larger mechanical work of which the extant books On the Equilibrium of Planes formed only a part.
@@ -273,12 +290,15 @@ any extant work of Archimedes. It may have been solved either in a separate trea
 
 Consider CH as the bar of a balance, K being its middle point.
 
-Let MO be any straight line parallel to HD, and let it meet CF, CK, AC in M, N, O and the curve in P.
+Let MO be any straight line parallel to HD, and let it meet
+CF, CK, AC in M, N, O and the curve in P.
 
-Now, since CE is a tangent to the parabola and CD the seml-ordinate, EB=BD;
+Now, since CE is a tangent to the parabola and CD the seml-ordinate,
+EB=BD;
 “for this is proved in the Elements [of Conics]*.”
 Since ΝΆ, MO are parallel to HD, it follows that ΚΞ ΚΑ, ΜΝ -ΝΟ.
-Now, by the property of the parabola, “ proved in a lemma,” MO:O0P=CA:AO [Cf. Quadrature of Parabola, Prop. 5] == OG KEN, [Ἐπ]. vi. 2] == ΗΑ: TEN,
+Now, by the property of the parabola, “ proved in a lemma,”
+MO:O0P=CA:AO [Cf. Quadrature of Parabola, Prop. 5] == OG KEN, [Ἐπ]. vi. 2] == ΗΑ: TEN,
 
 ΟΞ -ἰ
 
@@ -298,7 +318,8 @@ Therefore K is the centre of gravity of the whole system consisting (1) of all t
 
 And, since the triangle CF'A is made up of all the parallel lines like MO,
 
-and the segment CBA is made up of all the straight lines like PO within the curve,
+and the segment CBA is made up of all the straight lines like
+PO within the curve,
 
 it follows that the triangle, placed where it is in the figure, is in equilibrium about K with the segment CBA placed with its centre of gravity at H.
 
@@ -340,7 +361,8 @@ Let a circle be drawn about BD as diameter and in a plane perpendicular to AQ, a
 
 Let CH be regarded as the bar of a balance, A being its middle point.
 
-Draw any straight line MN in the plane of the circle ABCD and parallel to BD. Let MN meet the circle in O, P, the diameter AC in S, and the straight ines AH, AF in Q, R
+Draw any straight line MN in the plane of the circle
+ABCD and parallel to BD. Let MN meet the circle in O, P, the diameter AC in S, and the straight ines AH, AF in Q, R
 
 respectively. Join AO.
 
@@ -353,13 +375,15 @@ Through MN draw a plane at right angles to AC;
 
 this plane will cut the cylinder in a circle with diameter MN, the sphere in a circle with diameter OP, and the cone in a circle with diameter QR.
 
-Now, since MS= AC, and QS = AS, MS.SQ=CA.AS eee = OS’+ SQ?
+Now, since MS= AC, and QS = AS,
+MS.SQ=CA.AS eee = OS’+ SQ?
 
 ΙΗ
 
 And, since HA = AC, ia. as —CA: AS =MS:SQ = MS?: MS.SQ = MS? : (OS?+SQ?), from above, = MN? : (OP? + QR’) =(circle, diam. MI) : (circle, diam. OP
 + circle, diam. QF).
-That is, HA: AS = (circle in cylinder) : (circle in sphere + circle in cone).
+That is,
+HA: AS = (circle in cylinder) : (circle in sphere + circle in cone).
 Therefore the circle in the cylinder, placed where it is, is in equilibrium, about A, with the circle in the sphere together 2---ὦ
 
 20 ARCHIMEDES
@@ -408,7 +432,8 @@ If any spheroid be cut by a plane through the centre and at right angles to the 
 
 (9. the half of the spheroid).
 
-Let a plane through the axis of a spheroid cut its surface in the ellipse ABCD, the diameters (i.e. axes) of which are AC, BD; and let K be the centre.
+Let a plane through the axis of a spheroid cut its surface in the ellipse ABCD, the diameters (i.e. axes) of which are AC,
+BD; and let K be the centre.
 
 Draw a circle about BD as diameter and in a plane perpendicular to AC;
 
@@ -420,33 +445,44 @@ AC; produce CA to H, making AH equal to CA.
 
 Let HC be regarded as the bar of a balance, A being its middle point.
 
-In the parallelogram ZF draw any straight lmne MN parallel to HF meeting the ellipse in O, P and AH, AF, AC in Q, R, S respectively.
+In the parallelogram ZF draw any straight lmne MN parallel to HF meeting the ellipse in O, P and AH, AF, AC in
+Q, R, S respectively.
 
 * That is to say, Archimedes originally solved the problem of finding the
 solid content of a sphere before that of finding its surface, and he inferred the result of the latter problem from that of the former. Yet in On the Sphere and Cylinder 1. the surface is independently found (Prop. 33) and before the volume, which is found in Prop. 34: another illustration of the fact that the order of propositions in the treatises of the Greek geometers as finally elaborated does not necessarily follow the order of discovery.
 
 22 ARCHIMEDES :
 
-If now a plane be drawn through MW at right angles to AC, it will cut the cylinder in a circle with diameter MN, the spheroid in a circle with diameter OP, and the cone in a circle with diameter QR.
+If now a plane be drawn through MW at right angles to
+AC, it will cut the cylinder in a circle with diameter MN, the spheroid in a circle with diameter OP, and the cone in a circle with diameter QR.
 
-Since HA = AC, HA: AS=CA: AS SPU 2 ALL — ES : 50.
+Since HA = AC,
+HA: AS=CA: AS
+SPU 2 ALL
+— ES : 50.
 Therefore HA: AS=MS’*: MS. SQ.
 
 H
 
-But, by the property of the ellipse, ANS SC: SO-—= A Ke ane
+But, by the property of the ellipse,
+ANS SC: SO-—= A Ke ane
 
 = 45" : SQ’;
 therefore SQ’: SO?=AS? : AS. SC
 
 =8Q’ : SQ . QM, and accordingly SO’=SQ. QM.
 
-Add SQ’ to each side, and we have SO’? + 8Q’=SQ .SM.
-Therefore, from above, we have HA:AS= MS? : (SO? + SQ?) = MN’ : (OP? + QR?) =(circle, diam. MN ):(circle, diam. OP + circle,diam. QR)
+Add SQ’ to each side, and we have
+SO’? + 8Q’=SQ .SM.
+Therefore, from above, we have
+HA:AS= MS? : (SO? + SQ?)
+= MN’ : (OP? + QR?)
+=(circle, diam. MN ):(circle, diam. OP + circle,diam. QR)
 
 THE METHOD 23
 
-That is, HA:AS= (circle in cylinder) : (circle in spheroid + circle in cone).
+That is,
+HA:AS= (circle in cylinder) : (circle in spheroid + circle in cone).
 Therefore the circle in the cylinder, in the place where it is, is in equilibrium, about A, with the circle in the spheroid and the circle in the cone together, if both the latter circles are placed with their centres of gravity at ZH.
 
 Similarly for the three corresponding sections made by a plane perpendicular to AC and passing through any other straight line in the parallelogram LF parallel to EF.
@@ -485,7 +521,8 @@ Imagine that HD is the bar of a balance, A being its middle point.
 
 The base of the segment being the circle on BC as diameter and in a plane perpendicular to AD,
 
-imagine (1) a cone drawn with the latter circle as base and A as vertex, and (2) a cylinder with the same circle as base and AD as axis.
+imagine (1) a cone drawn with the latter circle as base and A as vertex, and (2) a cylinder with the same circle as base and
+AD as axis.
 
 In the parallelogram £C let any straight line MN be drawn parallel to BC, and through MW let a plane be drawn at right angles to AD; this plane will cut the cylinder*in a circle with diameter MN and the paraboloid in a circle with diameter OP.
 
@@ -493,7 +530,12 @@ In the parallelogram £C let any straight line MN be drawn parallel to BC, and t
 
 THE METHOD 25
 
-Now, BAC being a parabola and BD, OS ordinates, DA AS = BD? = OS", ΤῊ ΗΑ: AS = MS? : 80" Therefore HA : AS=(circle, rad. MS) : (circle, rad. OS) =(circle in cylinder) : (circle in paraboloid).
+Now, BAC being a parabola and BD, OS ordinates,
+DA AS = BD? = OS",
+ΤῊ ΗΑ: AS = MS? : 80"
+Therefore
+HA : AS=(circle, rad. MS) : (circle, rad. OS)
+=(circle in cylinder) : (circle in paraboloid).
 
 Therefore the circle in the cylinder, in the place where it is, will be in equilibrium, about A, with the circle in the paraboloid, if the latter is placed with its centre of gravity at H.
 
@@ -509,7 +551,8 @@ And cylinder = 3 (cone ABC); [Eucl. xir. 10] therefore segment = 3 (cone ABC).
 
 Proposition 5.
 
-The centre of gravity of a segment of a right-angled conoid (i.e. a paraboloid of revolution) cut off by a plane at right angles to the axis is on the straight line which is the amis of the segment, and divides the said straight line in such a way that the portion of it adjacent to the vertex 1s double of the remaining portion.
+The centre of gravity of a segment of a right-angled conoid
+(i.e. a paraboloid of revolution) cut off by a plane at right angles to the axis is on the straight line which is the amis of the segment, and divides the said straight line in such a way that the portion of it adjacent to the vertex 1s double of the remaining portion.
 
 This can be investigated by the method, as follows.
 
@@ -529,11 +572,13 @@ H
 
 B D Cc
 
-Now, from the property of the parabola, JID OS δά 2 ΑΚ
+Now, from the property of the parabola,
+JID OS δά 2 ΑΚ
 
 = Βὴ 3 OS = BD’: BD. QS.
 Therefore OS’? = BD. QS, or ΒΒ: Οδξε Ο : οὗ, whence BD : QS = OS’: QS’.
-But BD: QS=AD: AS SCAR AUS:
+But BD: QS=AD: AS
+SCAR AUS:
 
 Therefore ΠΑ: TAS 0 Sen) Se = (ORs Ne,
 
@@ -573,11 +618,13 @@ The latter plane will cut the sphere in a circle on BD as diameter.
 Imagine a cone with the latter circle as base and A as vertex.
 Produce C'A to H, making AH equal to CA, and let HC be regarded as the bar of a balance, A being its middle point.
 
-In the semicircle BAD, let any straight line OP be drawn parallel to BD and cutting AC in # and the two generators AB, AD of the cone in Q, R respectively. Join AO.
+In the semicircle BAD, let any straight line OP be drawn parallel to
+BD and cutting AC in # and the two generators AB, AD of the cone in Q, R respectively. Join AO.
 
 Through OP let a plane be drawn at right angles to AC; this plane will cut the hemisphere in a circle with diameter OP and the cone in a circle with diameter QR.
 
-Now HA:AK=AC:AE
+Now
+HA:AK=AC:AE
 
 = AGEs 25"
 
@@ -601,7 +648,8 @@ the circle with diameter QR placed with its centre of gravity at ΗΠ.
 
 A similar relation holds for all the other sets of circular sections made by other planes passing through points on AG and at right angles to AG.
 
-Taking then all the circles which fill up the hemisphere BAD and the cone ABD respectively, we find that the hemisphere BAD and the cone ABD, in the places where they are, together balance, about A, a cone equal to ABD placed with its centre of gravity at ἢ.
+Taking then all the circles which fill up the hemisphere
+BAD and the cone ABD respectively, we find that the hemisphere BAD and the cone ABD, in the places where they are, together balance, about A, a cone equal to ABD placed with its centre of gravity at ἢ.
 
 Let the cylinder + NV be equal to the cone ABD.
 
@@ -625,7 +673,8 @@ But the hemisphere BAD = twice the cone ABD;
 
 Therefore De Bit Al eA. W.
 
-=2AG: AW, whence 4 W=8AG, so that W divides AG in such a way that AW: WG=5:3.]
+=2AG: AW, whence 4 W=8AG, so that W divides AG in such a way that
+AW: WG=5:3.]
 
 30 ARCHIMEDES
 
@@ -648,7 +697,8 @@ In the same way as before [cf. Prop. 2] we can prove that the circle with diamet
 
 THE METHOD 91
 
-equilibrium about A with the two circles with diameters OP, QF if these circles are both moved and placed with their centres of gravity at ἢ.
+equilibrium about A with the two circles with diameters OP,
+QF if these circles are both moved and placed with their centres of gravity at ἢ.
 
 The same thing can be proved of all sets of three circles in which the cylinder, the segment of the sphere, and the cone with the common height AG are all cut by any plane perpendicular to AC.
 
@@ -666,9 +716,14 @@ Since, now, the bodies are in equilibrium as described,
 
 [The rest of the proof is lost; but it can easily be supplied thus.
 
-We have (cone AHF +segmt. BAD) : (cylinder) = AW: AC =e We Ae ees But (cylinder) : (cone AHF) = AC? : 4#G? = AC?: 14."
+We have
+(cone AHF +segmt. BAD) : (cylinder) = AW: AC =e We Ae ees
+But (cylinder) : (cone AHF) = AC? : 4#G?
+= AC?: 14."
 
-Therefore, ea aequali, (cone AHF +segmt.BAD):(cone AEF)=AW.AC:14AG? =4AC: 1AG, whence (segmt. BAD): (cone AFF) =(4AC—1 AG): 44G.
+Therefore, ea aequali,
+(cone AHF +segmt.BAD):(cone AEF)=AW.AC:14AG?
+=4AC: 1AG, whence (segmt. BAD): (cone AFF) =(4AC—1 AG): 44G.
 Again (cone AEF) : (cone ABD) = EG? : DG?
 Ξ- 463: 46. 66
 ΞΟ
@@ -676,17 +731,20 @@ Again (cone AEF) : (cone ABD) = EG? : DG?
 
 9.2 ARCHIMEDES
 
-Therefore, ex aequalt, (segment BAD) : (cone ABD) =($AC —4 AG) : τσ = (3A4C0-— AG): GC = (406 + GC): GC.
+Therefore, ex aequalt,
+(segment BAD) : (cone ABD) =($AC —4 AG) : τσ = (3A4C0-— AG): GC = (406 + GC): GC.
 Q.E.D. |
 Proposition 8.
 
 [The enunciation, the setting-out, and a few words of the construction are missing.
 
-The enunciation however can be supplied from that of Prop. 9, with which it must be identical except that it cannot refer to “any segment,” and the presumption therefore is that the proposition was enunciated with reference to one kind of segment only, 1.6. either a segment greater than a hemisphere or a segment less than a hemisphere.
+The enunciation however can be supplied from that of
+Prop. 9, with which it must be identical except that it cannot refer to “any segment,” and the presumption therefore is that the proposition was enunciated with reference to one kind of segment only, 1.6. either a segment greater than a hemisphere or a segment less than a hemisphere.
 
 Heiberg’s figure corresponds to the case of a segment greater than a hemisphere. The segment investigated is of course the segment BAD. The settingout and construction are selfevident from the figure.]
 
-Produce AC to H, O, making HA equal to AC and CO equal to the radius of the sphere ;
+Produce AC to H, O, making
+HA equal to AC and CO equal to the radius of the sphere ;
 
 and let HC be regarded as the bar of a balance, the middle point being A.
 
@@ -729,11 +787,20 @@ N at Η is in equilibrium with the “segment ABD of the sphere in the place whe
 Now (segment ABD of sphere) : (cone ABD) = (OG 2 GU:
 “for this is already proved” [Cf On the Sphere and Cylinder
 1. 2 Cor. as well as Prop. 7 ante].
-And (cone ABD): (cone AEF) = (circle, diam. BD) : (circle, diam. HF) = BD EB = Βα": GE? = (WG! (GA) 3 CrP = OG 3 GAL Therefore, ex aequali, (segment ABD of sphere) : (cone AHF’) ΞΞΟ ΤΟΣ Take a point W on AG such that AW: WG=(GA + 4GC) : (GA + 260}.
-We have then, inversely, GW: WA=(2GC + GA): (466 + GA), and, componendo, GA :AW = (6GC + 2GA) : (4GC + GA).
+And (cone ABD): (cone AEF) = (circle, diam. BD) : (circle, diam. HF) = BD EB = Βα": GE? = (WG! (GA) 3 CrP = OG 3 GAL
+Therefore, ex aequali,
+(segment ABD of sphere) : (cone AHF’) ΞΞΟ ΤΟΣ
+Take a point W on AG such that
+AW: WG=(GA + 4GC) : (GA + 260}.
+We have then, inversely,
+GW: WA=(2GC + GA): (466 + GA), and, componendo,
+GA :AW = (6GC + 2GA) : (4GC + GA).
 But GO =4(6GC+2GA), [for GO—-GC=4 (CG+GA)] and CV =} (460+ GA); therefore GAT AWS 0G Gs and, alternately and ‘inversely, Οα -Ο4 Ξ- ΑΥ̓͂ : ἹΥΔ4.
-It follows, from above, that (segment ABD of sphere) : (cone AE F)=CV: WA.
-Now, since the cylinder M with its centre of gravity at H is in equilibrium about A with the cone AHF with its centre of gravity at V, (cone A/F) : (cylinder M)= HA: AV =CA:AV; and, since the cone AHF =the cylinder M+WN, we have, dividendo and invertendo,
+It follows, from above, that
+(segment ABD of sphere) : (cone AE F)=CV: WA.
+Now, since the cylinder M with its centre of gravity at H is in equilibrium about A with the cone AHF with its centre of gravity at V,
+(cone A/F) : (cylinder M)= HA: AV =CA:AV;
+and, since the cone AHF =the cylinder M+WN, we have, dividendo and invertendo,
 
 (cylinder M7) : (cylinder N)= AV: CV,
 
@@ -742,8 +809,12 @@ THE METHOD 35
 Hence, componendo, —
 
 ELE AEF) : (cylinder Ν᾽ ye ΟἿ Cie = HA: CV.
-But it was proved that (segment ABD of sphere): (cone AFF)=CV: WA; therefore, ex aequalt, (segment ABD of sphere) : (cylinder V)= HA: AW.
-And it was above proved that the cylinder V at Π is in equilibrium about A with the segment ABD, in the place where it is; therefore, since H is the centre of gravity of the cylinder Ν, W is the centre of gravity of the segment ABD of the sphere.
+But it was proved that
+(segment ABD of sphere): (cone AFF)=CV: WA;
+therefore, ex aequalt,
+(segment ABD of sphere) : (cylinder V)= HA: AW.
+And it was above proved that the cylinder V at Π is in equilibrium about A with the segment ABD, in the place where it is; therefore, since H is the centre of gravity of the cylinder Ν,
+W is the centre of gravity of the segment ABD of the sphere.
 
 Proposition 9.
 
@@ -755,7 +826,8 @@ The centre of gravity of any segment of a sphere is on the straight line which i
 in any case. |
 
 Proposition 10.
-By this method too we can investigate the theorem that [A segment of an obtuse-angled conoid (1.6. a hyperboloid of revolution) has to the cone which has] the same base [as the
+By this method too we can investigate the theorem that
+[A segment of an obtuse-angled conoid (1.6. a hyperboloid of revolution) has to the cone which has] the same base [as the
 
 * Archimedes arrives at this result in a very roundabout way, seeing that it
 could have been obtained at once convertendo. Cf. Kuclid x. 14.
@@ -764,7 +836,9 @@ could have been obtained at once convertendo. Cf. Kuclid x. 14.
 
 90 ARCHIMEDES
 
-segment and equal height the same ratio as the sum of the axis of the segment and three times] the “annex to the axis” (1.6. half the transverse axis of the hyperbolic section through the axis of the hyperboloid or, in other words, the distance between the vertex of the segment and the vertex of the enveloping cone) has to the sum of the axis of the segment and double of the “annex” * [this is the theorem proved in On Conoids and Spherovds, Prop. 25], “and also many other theorems, which, as the method has been made clear by means of the foregoing examples, I will omit, in order that I may now proceed to compass the proofs of the theorems mentioned above.”
+segment and equal height the same ratio as the sum of the axis of the segment and three times] the “annex to the axis” (1.6. half the transverse axis of the hyperbolic section through the axis of the hyperboloid or, in other words, the distance between the vertex of the segment and the vertex of the enveloping cone) has to the sum of the axis of the segment and double of the “annex” *
+[this is the theorem proved in On Conoids and Spherovds,
+Prop. 25], “and also many other theorems, which, as the method has been made clear by means of the foregoing examples, I will omit, in order that I may now proceed to compass the proofs of the theorems mentioned above.”
 
 Proposition 11.
 
@@ -789,7 +863,8 @@ D B portion of the cylinder; let this plane make, as section, the parallelogram 
 
 pendicular to AB) in the straight line BC.
 
-Let CD be the axis of the prism and cylinder, let HF’ bisect it at right angles, and through EF Ἰοὺ a plane be drawn at right angles to CD; this plane will cut the prism in a square and the cylinder in a circle.
+Let CD be the axis of the prism and cylinder, let HF’ bisect it at right angles, and through
+EF Ἰοὺ a plane be drawn at right angles to CD; this plane will cut the prism in a square and the cylinder in a circle.
 
 Let MN be the square and OPQR the circle, and let the circle touch the sides of the square in O, P, Q, R [F, F in the first figure are identical with O, Q respectively]. Let H be the centre of the circle.
 
@@ -866,7 +941,8 @@ Similarly for the corresponding parallelograms.
 
 Taking all the parallelogrammic elements in the half cylinder and prism respectively, we find that the half cylinder PQA and the prism GHW, in the places where they are respectively, balance about ἢ.
 
-From this result and that of Prop. 11 we can at once deduce the volume of the portion cut off from the cylinder. For in Prop. 11 the portion of the cylinder, placed with its centre of gravity at O, is shown to balance (about H) the half-cylinder in the place where it is. By Prop. 12 we may substitute for the half-cylinder in the place where it is the prism GHM of that proposition turned the opposite way relatively to RP.
+From this result and that of Prop. 11 we can at once deduce the volume of the portion cut off from the cylinder. For in
+Prop. 11 the portion of the cylinder, placed with its centre of gravity at O, is shown to balance (about H) the half-cylinder in the place where it is. By Prop. 12 we may substitute for the half-cylinder in the place where it is the prism GHM of that proposition turned the opposite way relatively to RP.
 The centre of gravity of the prism as thus placed is at a point (say Z) on HQ such that HZ = 2HQ.
 
 Therefore, assuming the prism to be applied at its centre of gravity, we have
@@ -890,22 +966,28 @@ Let there be a right prism with square bases, one of which is ABCD;
 
 in the prism let a cylinder be ~
 
-inscribed, the base of which is the circle HFGH touching the sides of the square ABCD in Ε΄ E, F, 6, Η.
+inscribed, the base of which is the circle HFGH touching the sides of the square ABCD in Ε΄
+E, F, 6, Η.
 Through the centre and through the side corresponding to CD in the square face opposite to ABCD let a plane be drawn;
 
 this will cut off a prism equal to + of the original prism and formed by three parallelograms and two triangles, the triangles forming opposite faces.
 
-In the semicircle HFG describe the parabola which has FK for axis and passes through £, G;
+In the semicircle HFG describe the parabola which has
+FK for axis and passes through £, G;
 
 draw MN parallel to KF meeting GH in M, the parabola in LJ, the semicircle in O and CD in N.
 
-Then MNT EN Nee “for this is clear.” [Cf. Apollonius, Conies τ. 11] [The parameter is of course equal to GK or KF]
+Then MNT EN Nee
+“for this is clear.” [Cf. Apollonius, Conies τ. 11]
+[The parameter is of course equal to GK or KF]
 
 Therefore MN: NE =GR aT S”
 
 Through WN draw a plane at right angles to HG;
 
-this will produce as sections (1) in the prism cut off from the whole prism a right-angled triangle, the base of which is MN, while the perpendicular is perpendicular at NV to the plane ABCD and equal to the axis of the cylinder, and the hypotenuse is in the plane cutting the cylinder, and (2) in the portion of the cylinder cut off a right-angled triangle the base of which is MO, while the perpendicular is the generator of the cylinder perpendicular at O to the, plane KW, and the My POLCNUSE) 18-2 τ 150. τι τος τοῦτες
+this will produce as sections (1) in the prism cut off from the whole prism a right-angled triangle, the base of which is MN, while the perpendicular is perpendicular at NV to the plane
+ABCD and equal to the axis of the cylinder, and the hypotenuse is in the plane cutting the cylinder, and (2) in the portion of the cylinder cut off a right-angled triangle the base of which is MO, while the perpendicular is the generator of the cylinder perpendicular at O to the, plane KW, and the
+My POLCNUSE) 18-2 τ 150. τι τος τοῦτες
 
 Pere Ξ er |
 
@@ -913,13 +995,20 @@ Pere Ξ er |
 
 [There is a lacuna here, to be supplied as follows.
 Since ΜΝ: NL=GK?: LS?
-= MN? LS* it follows that MN: MZ=MWN?: (MN? —- LS?) = MN?: (MN? —- MK") = MN?: MO” But the triangle (1) in the prism is to the triangle (2) in the portion of the cylinder in the ratio of MN? : MO* Therefore .
+= MN? LS* it follows that MN: MZ=MWN?: (MN? —- LS?) = MN?: (MN? —- MK") = MN?: MO”
+But the triangle (1) in the prism is to the triangle (2) in the portion of the cylinder in the ratio of MN? : MO*
+Therefore .
 (A in prism) : (A in portion of cylinder) =MN:ML = (straight line m rect. DG) : (straight line in parabola).
-We now take all the corresponding elements in the prism, the portion of the cylinder, the rectangle DG and the parabola EFG respectively ;] and it will follow that (all the As in prism) : (all the As in portion of cylinder) = (all the str. lines in 7 DG) : (all the straight lines between parabola and EG).
-But the prism is made up of the triangles in the prism, [the portion of the cylinder is made up of the triangles in it], the parallelogram DG of the straight lines in it parallel to KF, and the parabolic segment of the straight lines parallel to AF intercepted between its circumference and EG ; therefore (prism) : (portion of cylinder) = (7 GD): (parabolic segment HFG).
+We now take all the corresponding elements in the prism, the portion of the cylinder, the rectangle DG and the parabola
+EFG respectively ;]
+and it will follow that
+(all the As in prism) : (all the As in portion of cylinder) = (all the str. lines in 7 DG) : (all the straight lines between parabola and EG).
+But the prism is made up of the triangles in the prism,
+[the portion of the cylinder is made up of the triangles in it], the parallelogram DG of the straight lines in it parallel to KF, and the parabolic segment of the straight lines parallel to AF intercepted between its circumference and EG ; therefore (prism) : (portion of cylinder) = (7 GD): (parabolic segment HFG).
 But 7 GD = 3 (parabolic segment HFG) ;
 “for this is proved in my earlier treatise.”
-[Quadrature of Parabola] Therefore prism = 3 (portion of cylinder).
+[Quadrature of Parabola]
+Therefore prism = 3 (portion of cylinder).
 If then we denote the portion of the cylinder by 2, the prism is 3, and the original prism circumscribing the cylinder is 12 (being 4 times the other prism) ; :
 
 therefore the portion of the cylinder = 4 (original prism).
@@ -943,7 +1032,8 @@ But it was proved that
 
 (prism cut off by oblique plane)
 
-< 3 (figure inscribed in portion of cylinder), Now
+< 3 (figure inscribed in portion of cylinder),
+Now
 
 (prism cut off) : (inscribed figure) = (7 DG : (Ls inscribed in parabolic segment) ; therefore 47 DG « ὃ ((75 in parabolic segment) : which is impossible, since “it has been proved elsewhere” that the parallelogram DG is 3 of the parabolic segment.
 
@@ -959,13 +1049,15 @@ And (all the prisms in prism cut off) : (all prisms in circumser. figure) =(all 
 
 (prism cut off) : (igure circumscr. about portion of cylinder) =( DG): (figure circumscr. about parabolic segment).
 
-But the prism cut off by the oblique plane is > 2 of the solid figure circumscribed about the portion of the VAIO ET seein sas ree oe
+But the prism cut off by the oblique plane is > 2 of the solid figure circumscribed about the portion of the
+VAIO ET seein sas ree oe
 
 i eC ee ee ----
 
 [There are large gaps in the exposition of this geometrical proof, but the way in which the method of exhaustion was applied, and the parallelism between this and other applications of it, are clear. The first fragment shows that solid figures made up of prisms were circumscribed and inscribed to the portion of the cylinder. The parallel triangular faces of these prisms were perpendicular to G# in the figure of Prop. 13; they divided GE into equal portions of the requisite smallness ; each section of the portion of the cylinder by such a plane was a triangular face common to an inscribed and a circumscribed right prism. The planes also produced prisms in the prism cut off by the same oblique plane as cuts off the portion of the cylinder and standing on GD as base.
 
-The number of parts into which the parallel planes divided GE was made great enough to secure that the circumscribed figure exceeded the inscribed figure by less than a small assigned magnitude.
+The number of parts into which the parallel planes divided
+GE was made great enough to secure that the circumscribed figure exceeded the inscribed figure by less than a small assigned magnitude.
 
 The second part of the proof began with the assumption that the portion of the cylinder is > 2 of the prism cut off; and this was proved to be impossible, by means of the use of the auxiliary parabola and the proportion
 
@@ -979,9 +1071,11 @@ In the accompanying figure are represented (1) the first
 
 C’ N’ D’
 
-element-prism circumscribed to the portion of the cylinder, (2) two element-prisms adjacent to the ordinate OM, of which that on the left is circumscribed and ¢ that on the right (equal to the other) inscribed, (3) the corresponding elementprisms forming part of the prism cut off (CC’G EDD’) which is 3 of the original prism.
+element-prism circumscribed to the portion of the cylinder,
+(2) two element-prisms adjacent to the ordinate OM, of which that on the left is circumscribed and ¢ that on the right (equal to the other) inscribed, (3) the corresponding elementprisms forming part of the prism cut off (CC’G EDD’) which is 3 of the original prism.
 
-In the second figure are shown , element-rectangles circumscribed and inscribed to the auxiliary parabola, which rectangles correspond exactly to the circumscribed and inscribed elementprisms represented in the first figure (the length of GM is the same in both figures, and the breadths of the elementrectangles are the same as the heights of the element-prisms) ;
+In the second figure are shown , element-rectangles circumscribed and inscribed to the auxiliary parabola, which rectangles correspond exactly to the circumscribed and inscribed elementprisms represented in the first figure
+(the length of GM is the same in both figures, and the breadths of the elementrectangles are the same as the heights of the element-prisms) ;
 
 E 1D)
 
@@ -1024,8 +1118,13 @@ It follows that Σ {el. prism (V)} : Σ {el. prism (0)} = > {el. rect. (V)} : Σ
 Therefore
 
 (prism cut off) : (figure inser. in portion of cyl.) =(rect. GD) : (fig. inser. in parabola).
-But it was proved above that (prism cut off) < 3 (fig. inser. in portion of cyl.) ; therefore (rect. GD) < 3 (fig. inser. in parabola), and, a fortiore, (rect. GD) < 3 (parabolic segmt.): which is impossible, since (rect. GD) = 3 (parabolic segmt.).
-Therefore (portion of cyl.) is not greater than 2 (prism cut off).
+But it was proved above that
+(prism cut off) < 3 (fig. inser. in portion of cyl.) ; therefore (rect. GD) < 3 (fig. inser. in parabola), and, a fortiore,
+(rect. GD) < 3 (parabolic segmt.):
+which is impossible, since
+(rect. GD) = 3 (parabolic segmt.).
+Therefore
+(portion of cyl.) is not greater than 2 (prism cut off).
 
 (2) In the second lacuna must have come the beginning of the next reductio ad absurdum demolishing the other possible assumption that the portion of the cylinder is < 2 of the prism cut off.
 
@@ -1040,8 +1139,13 @@ and we circumscribe and inscribe figures made up of elementprisms, such that
 
 We now consider the element-prisms in the prism cut off and in the circumscribed figure respectively, and the same argument as above gives
 
-(prism cut off) : (fig. circumser. about portion of cyl.) = (rect. GD) : (fig. cireumser. about parabola), whence it follows that (rect. GD) > 3 (fig. circumscribed about parabola), and, a fortiori, (rect. GD) > 3 (parabolic segment) : which is impossible, since (rect. GD) = 3 (parabolic segmt.).
-Therefore (portion of cyl.) is not less than 2 (prism cut off).
+(prism cut off) : (fig. circumser. about portion of cyl.) = (rect. GD) : (fig. cireumser. about parabola), whence it follows that
+(rect. GD) > 3 (fig. circumscribed about parabola), and, a fortiori,
+(rect. GD) > 3 (parabolic segment) :
+which is impossible, since
+(rect. GD) = 3 (parabolic segmt.).
+Therefore
+(portion of cyl.) is not less than 2 (prism cut off).
 
 But it was also proved that neither is it greater; therefore (portion of cyl.) = 2 (prism cut off)
 
@@ -1053,7 +1157,8 @@ But it was also proved that neither is it greater; therefore (portion of cyl.) =
 
 Zeuthen has shown how the mechanical method can be applied to this case*.
 
-In the accompanying figure VWYX is a section of the cube by a plane (that of the paper) passing through the axis BD of one of the cylinders inscribed in the cube and parallel to two opposite faces.
+In the accompanying figure VWYX is a section of the cube by a plane (that of the paper) passing through the axis
+BD of one of the cylinders inscribed in the cube and parallel to two opposite faces.
 
 The same plane gives the circle ABCD as the section of the other inscribed cylinder with axis perpendicular to the
 
@@ -1069,7 +1174,8 @@ Join AB, AD and produce them to meet the tangent at C to the circle in Α΄, F.
 
 Then £C = CF=CA.
 
-Let LG be the tangent at A, and complete the rectangle EFGL.
+Let LG be the tangent at A, and complete the rectangle
+EFGL.
 
 H
 
@@ -1085,11 +1191,14 @@ This plane cuts—
 
 (1) the solid included by the two cylinders in a square with side equal to OP,
 
-(2) the prism in a square with side equal to MN, and (3) the pyramid in a square with side equal to QR.
+(2) the prism in a square with side equal to MN, and
+(3) the pyramid in a square with side equal to QR.
 
-Produce CA to H, making HA equal to AC, and imagine HC to be the bar of a balance.
+Produce CA to H, making HA equal to AC, and imagine
+HC to be the bar of a balance.
 
-Now, as in Prop. 2, since MS = AC, QS = AS, MIS, SIO = GAL AUS
+Now, as in Prop. 2, since MS = AC, QS = AS,
+MIS, SIO = GAL AUS
 
 =A
 = OS? + SQ?
@@ -1117,7 +1226,8 @@ There is no doubt that Archimedes proceeded to, and completed, the rigorous geom
 
 As observed by Prof. C. Juel (Zeuthen l.c.), the solid in the present proposition is made up of 8 pieces of cylinders of the type of that treated in the preceding proposition. As however the two propositions are separately stated, there is no doubt that Archimedes’ proofs of them were. distinct.
 
-In this case AC would be divided into a very large number of equal parts and planes would be drawn through the points of division perpendicular to AC. These planes cut the solid, and also the cube VY, in square sections.. Thus we can inscribe and circumscribe to the solid the requisite solid figures made up of element-prisms and differing by less than any assigned solid magnitude; the prisms have square bases and their heights are the small segments of AC. The element-prism in the inscribed and circumscribed figures which has the square equal-to OP? for base corresponds to an element-prism in the cube which has for base a square with side equal to that of the cube; and as the ratio of the element-prisms is the ratio OS? : BK?, we can use the same auxiliary parabola, and work out the proof in exactly the same way, as in Prop. 14.]
+In this case AC would be divided into a very large number of equal parts and planes would be drawn through the points of division perpendicular to AC. These planes cut the solid, and also the cube VY, in square sections.. Thus we can inscribe and circumscribe to the solid the requisite solid figures made up of element-prisms and differing by less than any assigned solid magnitude; the prisms have square bases and their heights are the small segments of AC. The element-prism in the inscribed and circumscribed figures which has the square equal-to OP? for base corresponds to an element-prism in the cube which has for base a square with side equal to that of the cube; and as the ratio of the element-prisms is the ratio
+OS? : BK?, we can use the same auxiliary parabola, and work out the proof in exactly the same way, as in Prop. 14.]
 
 CAMBRIDGE: PRINTED BY JOHN CLAY, M.A. AT THE UNIVERSITY PRESS
 

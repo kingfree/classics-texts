@@ -120,8 +120,13 @@ Contents
 
  Appendices
 
- Additional Books The Prayer of Manasses King of Ivda,
-   when he was held captive in Babylon The Third Booke of Esdras The Fovrth Booke of Esdras The Prophecie of Abdias The Catholike Epistle of Ivde the Apostle
+ Additional Books
+ The Prayer of Manasses King of Ivda,
+   when he was held captive in Babylon
+ The Third Booke of Esdras
+ The Fovrth Booke of Esdras
+ The Prophecie of Abdias
+ The Catholike Epistle of Ivde the Apostle
 
  Supplemental Material
  The Preface to the Reader
@@ -955,7 +960,8 @@ The expedition of the four kings; the victory of Abram; he is blessed by Melchis
 
 Of slime. Bituminis.... This was a kind of pitch, which served for mortar in the building of Babel, Gen. 11.3, and was used by Noe in pitching the ark.
 
-14:11. And they took all the substance of the Sodomites, and Gomorrhites, and all their victuals, and went their way:
+14:11. And they took all the substance of the Sodomites, and
+Gomorrhites, and all their victuals, and went their way:
 
 14:12. And Lot also, the son of Abram’s brother, who dwelt in Sodom, and his substance.
 
@@ -1740,7 +1746,8 @@ Isaac sojourneth in Gerara, where God reneweth to him the promise made to Abraha
 
 26:7. And when he was asked by the men of that place, concerning his wife, he answered: She is my sister: for he was afraid to confess that she was his wife, thinking lest perhaps they would kill him because of her beauty.
 
-26:8. And when very many days were passed, and he abode there, Abimelech, king of the Palestines, looking out through a window, saw him playing with Rebecca, his wife.
+26:8. And when very many days were passed, and he abode there,
+Abimelech, king of the Palestines, looking out through a window, saw him playing with Rebecca, his wife.
 
 26:9. And calling for him, he said: It is evident she is thy wife: why didst thou feign her to be thy sister? He answered: I feared lest I should die for her sake.
 
@@ -1760,7 +1767,8 @@ Isaac sojourneth in Gerara, where God reneweth to him the promise made to Abraha
 
 26:17. So he departed, and came to the torrent of Gerara, to dwell there:
 
-26:18. And he digged again other wells, which the servants of his father, Abraham, had digged, and which, after his death, the Philistines had of old stopped up: and he called them by the same names, by which his father before had called them.
+26:18. And he digged again other wells, which the servants of his father, Abraham, had digged, and which, after his death, the
+Philistines had of old stopped up: and he called them by the same names, by which his father before had called them.
 
 26:19. And they digged in the torrent, and found living water:
 
@@ -2441,7 +2449,8 @@ Jacob purgeth his family from idols: goeth by God’s commandment to Bethel, and
 
 35:8. At the same time Debora, the nurse of Rebecca, died, and was buried at the foot of Bethel, under an oak, and the name of that place was called, The oak of weeping.
 
-35:9. And God appeared again to Jacob, after he returned from Mesopotamia of Syria, and he blessed him,
+35:9. And God appeared again to Jacob, after he returned from
+Mesopotamia of Syria, and he blessed him,
 
 35:10. Saying: Thou shalt not be called any more Jacob, but Israel shall be thy name. And he called him Israel.
 
@@ -10281,7 +10290,8 @@ Galaadites.
 
 26:37. These are the kindreds of the sons of Ephraim: whose number was thirty-two thousand five hundred.
 
-26:38. These are the sons of Joseph by their families. The sons of Benjamin in their kindreds: Bela, of whom is the family of the Belaites: Asbel, of whom is the family of the Asbelites: Ahiram, of whom is the family of the Ahiramites:
+26:38. These are the sons of Joseph by their families. The sons of Benjamin in their kindreds: Bela, of whom is the family of the
+Belaites: Asbel, of whom is the family of the Asbelites: Ahiram, of whom is the family of the Ahiramites:
 
 26:39. Supham, of whom is the family of the Suphamites: Hupham, of whom is the family of the Huphamites.
 
@@ -10320,7 +10330,8 @@ Galaadites.
 26:56. Whatsoever shall fall by lot, that shall be taken by the more, or the fewer.
 
 26:57. This also is the number of the sons of Levi by their families:
-Gerson, of whom is the family of the Gersonites: Caath, of whom is the family of the Caathites: Merari, of whom is the family of the Merarites.
+Gerson, of whom is the family of the Gersonites: Caath, of whom is the family of the Caathites: Merari, of whom is the family of the
+Merarites.
 
 26:58. These are the families of Levi: The family of Lobni, the family of Hebroni, the family of Moholi, the family of Musi, the family of Core. Now Caath begot Amram:
 
@@ -11094,7 +11105,8 @@ A repetition of what passed at Sinai and Cadesbarne: and of the people’s murmu
 
 1:6. The Lord our God spoke to us in Horeb, saying: You have stayed long enough in this mountain:
 
-1:7. Turn you, and come to the mountain of the Amorrhites, and to the other places that are next to it, the plains and the hills and the vales towards the south, and by the sea shore, the land of the Chanaanites, and of Libanus, as far as the great river Euphrates.
+1:7. Turn you, and come to the mountain of the Amorrhites, and to the other places that are next to it, the plains and the hills and the vales towards the south, and by the sea shore, the land of the
+Chanaanites, and of Libanus, as far as the great river Euphrates.
 
 1:8. Behold, said he, I have delivered it to you: go in and possess it, concerning which the Lord swore to your fathers Abraham, Isaac, and Jacob, that he would give it to them, and to their seed after them.
 
@@ -11330,7 +11342,8 @@ Moses exhorteth the people to keep God’s commandments: particularly to fly ido
 
 4:2. You shall not add to the word that I speak to you, neither shall you take away from it: keep the commandments of the Lord your God which I command you.
 
-4:3. Your eyes have seen all that the Lord hath done against Beelphegor, how he hath destroyed all his worshippers from among you.
+4:3. Your eyes have seen all that the Lord hath done against
+Beelphegor, how he hath destroyed all his worshippers from among you.
 
 4:4. But you that adhere to the Lord your God, are all alive until this present day.
 
@@ -13348,7 +13361,8 @@ The river Jordan is miraculously dried up for the passage of the children of Isr
 
 3:9. And Josue said to the children of Israel: Come hither, and hear the word of the Lord your God.
 
-3:10. And again he said: By this you shall know, that the Lord, the living God, is in the midst of you, and that he shall destroy, before your sight, the Chanaanite and the Hethite, the Hevite and the Pherezite, the Gergesite also, and the Jebusite, and the Amorrhite.
+3:10. And again he said: By this you shall know, that the Lord, the living God, is in the midst of you, and that he shall destroy, before your sight, the Chanaanite and the Hethite, the Hevite and the
+Pherezite, the Gergesite also, and the Jebusite, and the Amorrhite.
 
 3:11. Behold, the ark of the covenant of the Lord of all the earth shall go before you into the Jordan.
 
@@ -14191,7 +14205,8 @@ The lot of the sons of Joseph. The borders of the tribe of Ephraim.
 
 16:6. And the confines go out unto the sea: but Machmethath looketh to the north, and it goeth round the borders eastward into Thanath-selo: and passeth along on the east side to Janoe.
 
-Looketh to the north, etc.... The meaning is, that the border went towards the north, by Machmethath; and then turned eastward to Thanath-selo.
+Looketh to the north, etc.... The meaning is, that the border went towards the north, by Machmethath; and then turned eastward to
+Thanath-selo.
 
 16:7. And it goeth down from Janoe into Ataroth and Naaratha: and it cometh to Jericho, and goeth out to the Jordan.
 
@@ -14233,7 +14248,8 @@ The lot of the half tribe of Manasses.
 
 17:14. And the children of Joseph spoke to Josue, and said: Why hast thou given me but one lot and one portion to possess, whereas I am of so great a multitude, and the Lord hath blessed me?
 
-17:15. And Josue said to them: If thou be a great people, go up into the woodland, and cut down room for thyself in the land of the Pherezite and the Raphaims: because the possession of mount Ephraim is too narrow for thee.
+17:15. And Josue said to them: If thou be a great people, go up into the woodland, and cut down room for thyself in the land of the
+Pherezite and the Raphaims: because the possession of mount Ephraim is too narrow for thee.
 
 17:16. And the children of Joseph answered him: We cannot go up to the mountains, for the Chanaanites that dwell in the low lands, wherein are situate Bethsan with its towns, and Jezrael in the midst of the valley, have chariots of iron.
 
@@ -14275,9 +14291,11 @@ The land in the midst between these mark ye out into seven parts.... That is to 
 
 18:13. And passing along southward by Luza, the same is Bethel, and it goeth down into Ataroth-addar to the mountain, that is on the south of the nether Beth-horon.
 
-18:14. And it bendeth thence going round towards the sea, south of the mountain that looketh towards Beth-horon to the south-west: and the outgoings thereof are into Cariathbaal, which is called also Cariathiarim, a city of the children of Juda This is their coast towards the sea, westward.
+18:14. And it bendeth thence going round towards the sea, south of the mountain that looketh towards Beth-horon to the south-west: and the outgoings thereof are into Cariathbaal, which is called also
+Cariathiarim, a city of the children of Juda This is their coast towards the sea, westward.
 
-18:15. But on the south side the border goeth out from part of Cariathiarim towards the sea, and cometh to the fountain of the waters of Nephtoa.
+18:15. But on the south side the border goeth out from part of
+Cariathiarim towards the sea, and cometh to the fountain of the waters of Nephtoa.
 
 18:16. And it goeth down to that part of the mountain that looketh on the valley of the children of Ennom: and is over against the north quarter in the furthermost part of the valley of Raphaim, and it goeth down into Geennom (that is the valley of Ennom) by the side of the Jebusite to the south: and cometh to the fountain of Rogel,
 
@@ -14713,7 +14731,8 @@ It hath heard.... This is a figure of speech, by which sensation is attributed t
 
 And after, etc.... If Josue wrote this book, as is commonly believed, these last verses were added by Samuel, or some other prophet.
 
-24:30. And they buried him in the border of his possession in Thamnathsare, which is situate in mount Ephraim, on the north side of mount Gaas.
+24:30. And they buried him in the border of his possession in
+Thamnathsare, which is situate in mount Ephraim, on the north side of mount Gaas.
 
 24:31. And Israel served the Lord all the days of Josue, and of the ancients that lived a long time after Josue, and that had known all the works of the Lord which he had done in Israel.
 
@@ -14775,7 +14794,8 @@ The Cinite.... Jethro the father in law of Moses was called Cinoeus, or the Cini
 
 1:18. And Juda took Gaza, with its confines, and Ascalon, and Accaron, with their confines.
 
-Gaza, etc.... These were three of the principal cities of the Philistines, famous both in sacred and profane history. They were taken at this time by the Israelites: but as they took no care to put garrisons in them, the Philistines soon recovered them.
+Gaza, etc.... These were three of the principal cities of the
+Philistines, famous both in sacred and profane history. They were taken at this time by the Israelites: but as they took no care to put garrisons in them, the Philistines soon recovered them.
 
 1:19. And the Lord was with Juda, and he possessed the hill country: but was not able to destroy the inhabitants of the valley, because they had many chariots armed with scythes.
 
@@ -14841,7 +14861,8 @@ And Josue, etc.... This is here inserted out of Jos. 24, by way of recapitulatio
 
 2:8. And Josue, the son of Nun, the servant of the Lord, died, being a hundred and ten years old;
 
-2:9. And they buried him in the borders of his possession in Thamnathsare, in Mount Ephraim, on the north side of Mount Gaas.
+2:9. And they buried him in the borders of his possession in
+Thamnathsare, in Mount Ephraim, on the north side of Mount Gaas.
 
 2:10. And all that generation was gathered to their fathers: and there arose others that knew not the Lord and the works which he had done for Israel.
 
@@ -14877,7 +14898,8 @@ Judges Chapter 3
 
 The people falling into idolatry are oppressed by their enemies; but repenting are delivered by Othoniel, Aod, and Samgar.
 
-3:1. These are the nations which the Lord left, that by them he might instruct Israel, and all that had not known the wars of the Chanaanites:
+3:1. These are the nations which the Lord left, that by them he might instruct Israel, and all that had not known the wars of the
+Chanaanites:
 
 3:2. That afterwards their children might learn to fight with their enemies, and to be trained up to war:
 
@@ -15360,7 +15382,8 @@ Cheereth God and men.... Wine is here represented as agreeable to God, because h
 
 9:19. If therefore you have dealt well, and without fault, with Jerobaal and his house, rejoice ye, this day, in Abimelech, and may he rejoice in you.
 
-9:20. But if unjustly: let fire come out from him, and consume the inhabitants of Sichem, and the town of Mello: and let fire come out from the men of Sichem and from the town of Mello, and devour Abimelech.
+9:20. But if unjustly: let fire come out from him, and consume the inhabitants of Sichem, and the town of Mello: and let fire come out from the men of Sichem and from the town of Mello, and devour
+Abimelech.
 
 9:21. And when he had said thus, he fled, and went into Bera: and dwelt there for fear of Abimelech, his brother.
 
@@ -15611,7 +15634,8 @@ Galaad is a fugitive of Ephraim, and dwelleth in the midst of Ephraim and Manass
 
 Judges Chapter 13
 
-The people fall again into idolatry and are afflicted by the Philistines. An angel foretelleth the birth of Samson.
+The people fall again into idolatry and are afflicted by the
+Philistines. An angel foretelleth the birth of Samson.
 
 13:1. And the children of Israel did evil again in the sight of the Lord: and he delivered them into the hands of the Philistines forty years.
 
@@ -15744,7 +15768,8 @@ Foxes.... Being judge of the people he might have many to assist him to catch wi
 
 15:10. And the men of the tribe of Juda said to them: Why are you come up against us? They answered: We are come to bind Samson, and to pay him for what he hath done against us.
 
-15:11. Wherefore three thousand men of Juda went down to the cave of the rock Etam, and said to Samson: Knowest thou not that the Philistines rule over us? Why wouldst thou do thus? And he said to them: As they did to me, so have I done to them.
+15:11. Wherefore three thousand men of Juda went down to the cave of the rock Etam, and said to Samson: Knowest thou not that the
+Philistines rule over us? Why wouldst thou do thus? And he said to them: As they did to me, so have I done to them.
 
 15:12. And they said to him: We are come to bind thee, and to deliver thee into the hands of the Philistines. And Samson said to them: Swear to me, and promise me that you will not kill me.
 
@@ -15766,7 +15791,8 @@ Foxes.... Being judge of the people he might have many to assist him to catch wi
 
 Judges Chapter 16
 
-Samson is deluded by Dalila: and falls into the hands of the Philistines. His death.
+Samson is deluded by Dalila: and falls into the hands of the
+Philistines. His death.
 
 16:1. He went also into Gaza, and saw there a woman, a harlot, and went in unto her.
 
@@ -15792,7 +15818,8 @@ Dalila.... Some are of opinion she was married to Samson; others that she was hi
 
 16:11. And he answered her: If I shall be bound with new ropes, that were never in work, I shall be weak and like other men.
 
-16:12. Dalila bound him again with these, and cried out: The Philistines are upon thee, Samson, there being an ambush prepared for him in the chamber. But he broke the bands like threads of webs.
+16:12. Dalila bound him again with these, and cried out: The
+Philistines are upon thee, Samson, there being an ambush prepared for him in the chamber. But he broke the bands like threads of webs.
 
 16:13. And Dalila said to him again: How long dost thou deceive me, and tell me lies? Shew me wherewith thou mayest be bound. And Samson answered her: If thou plattest the seven locks of my head with a lace, and tying them round about a nail, fastenest it in the ground, I shall be weak.
 
@@ -15943,7 +15970,8 @@ A Levite bringing home his wife, is lodged by an old man at Gabaa in the tribe o
 
 19:1. There was a certain Levite, who dwelt on the side of mount Ephraim, who took a wife of Bethlehem Juda:
 
-19:2. And she left him, and returned to her father’s house in Bethlehem, and abode with him four months.
+19:2. And she left him, and returned to her father’s house in
+Bethlehem, and abode with him four months.
 
 19:3. And her husband followed her, willing to be reconciled with her, and to speak kindly to her, and to bring her back with him, having with him a servant and two asses: and she received him, and brought him into her father’s house. And when his father in law had heard this, and had seen him, he met him with joy,
 
@@ -16636,7 +16664,8 @@ Dagon twice falleth down before the ark. The Philistines are grievously afflicte
 
 5:7. And the men of Azotus seeing this kind of plague, said: The ark of the God of Israel shall not stay with us: for his hand is heavy upon us, and upon Dagon, our god.
 
-5:8. And sending, they gathered together all the lords of the Philistines to them, and said: What shall we do with the ark of the God of Israel? And the Gethites answered: Let the ark of the God of Israel be carried about. And they carried the ark of the God of Israel about.
+5:8. And sending, they gathered together all the lords of the
+Philistines to them, and said: What shall we do with the ark of the God of Israel? And the Gethites answered: Let the ark of the God of Israel be carried about. And they carried the ark of the God of Israel about.
 
 5:9. And while they were carrying it about, the hand of the Lord came upon every city with an exceeding great slaughter: and he smote the men of every city, both small and great, and they had emerods in their secret parts. And the Gethites consulted together, and made themselves seats of skins.
 
@@ -16704,7 +16733,8 @@ In Gabaa.... That is, on the hill, for Gabaa signifieth a hill.
 
 7:2. And it came to pass, that from the day the ark of the Lord abode in Cariathiarim, days were multiplied (for it was now the twentieth year) and all the house of Israel rested, following the Lord.
 
-7:3. And Samuel spoke to all the house of Israel, saying: If you turn to the Lord with all your heart, put away the strange gods from among you, Baalim and Astaroth: and prepare your hearts unto the Lord, and serve him only, and he will deliver you out of the hand of the Philistines.
+7:3. And Samuel spoke to all the house of Israel, saying: If you turn to the Lord with all your heart, put away the strange gods from among you, Baalim and Astaroth: and prepare your hearts unto the Lord, and serve him only, and he will deliver you out of the hand of the
+Philistines.
 
 7:4. Then the children of Israel put away Baalim and Astaroth, and served the Lord only.
 
@@ -16816,7 +16846,8 @@ Seer.... Because of his seeing by divine light hidden things and things to come.
 
 9:12. They answered and said to them: He is: behold he is before you, make haste now: for he came to day into the city, for there is a sacrifice of the people to day in the high place.
 
-A sacrifice.... The law did not allow of sacrifices in any other place, but at the tabernacle, or temple, in which the ark of the covenant was kept; but Samuel, by divine dispensation, offered sacrifices in other places. For which dispensation this reason may be alleged, that the house of God in Silo, having lost the ark, was now cast off; as a figure of the reprobation of the Jews, Ps. 77.60, 67. And in Cariathiarim where the ark was, there was neither tabernacle, nor altar.—Ibid. The high place.... Excelsum. The excelsa, or high places, so often mentioned in scripture, were places of worship, in which were altars for sacrifice. These were sometimes employed in the service of the true God, as in the present case: but more frequently in the service of idols; and were called excelsa, which is commonly (though perhaps not so accurately) rendered high places; not because they were always upon hills, for the very worst of all, which was that of Topheth, or Geennom, (Jer. 19.) was in a valley; but because of the high altars, and pillars, or monuments, erected there, on which were set up the idols, or images of their deities.
+A sacrifice.... The law did not allow of sacrifices in any other place, but at the tabernacle, or temple, in which the ark of the covenant was kept; but Samuel, by divine dispensation, offered sacrifices in other places. For which dispensation this reason may be alleged, that the house of God in Silo, having lost the ark, was now cast off; as a figure of the reprobation of the Jews, Ps. 77.60, 67. And in
+Cariathiarim where the ark was, there was neither tabernacle, nor altar.—Ibid. The high place.... Excelsum. The excelsa, or high places, so often mentioned in scripture, were places of worship, in which were altars for sacrifice. These were sometimes employed in the service of the true God, as in the present case: but more frequently in the service of idols; and were called excelsa, which is commonly (though perhaps not so accurately) rendered high places; not because they were always upon hills, for the very worst of all, which was that of Topheth, or Geennom, (Jer. 19.) was in a valley; but because of the high altars, and pillars, or monuments, erected there, on which were set up the idols, or images of their deities.
 
 9:13. As soon as you come into the city, you shall immediately find him, before he go up to the high place to eat: for the people will not eat till he come; because he blesseth the victim, and afterwards they eat that are invited. Now, therefore, go up, for to day you shall find him.
 
@@ -17012,7 +17043,8 @@ Wheat harvest.... At which time of the year, it never thunders or rains in those
 
 1 Kings Chapter 13
 
-The war between Saul and the Philistines. The distress of the Israelites. Saul offereth sacrifice before the coming of Samuel: for which he is reproved.
+The war between Saul and the Philistines. The distress of the
+Israelites. Saul offereth sacrifice before the coming of Samuel: for which he is reproved.
 
 13:1. Saul was a child of one year when he began to reign, and he reigned two years over Israel.
 
@@ -17146,7 +17178,8 @@ And the people were wearied exceedingly.
 
 14:36. And Saul said: Let us fall upon the Philistines by night, and destroy them till the morning light, and let us not leave a man of them. And the people said: Do all that seemeth good in thy eyes. And the priest said: Let us draw near hither unto God.
 
-14:37. And Saul consulted the Lord: Shall I pursue after the Philistines? wilt thou deliver them into the hands of Israel? And he answered him not that day.
+14:37. And Saul consulted the Lord: Shall I pursue after the
+Philistines? wilt thou deliver them into the hands of Israel? And he answered him not that day.
 
 14:38. And Saul said: Bring hither all the corners of the people: and know, and see by whom this sin hath happened to day.
 
@@ -17170,7 +17203,8 @@ Jonathan was taken.... Though Jonathan was excused from sin, through ignorance o
 
 14:46. And Saul went back, and did not pursue after the Philistines: and the Philistines went to their own places.
 
-14:47. And Saul having his kingdom established over Israel, fought against all his enemies round about, against Moab, and against the children of Ammon, and Edom, and the kings of Soba, and the Philistines: and whithersoever he turned himself, he overcame.
+14:47. And Saul having his kingdom established over Israel, fought against all his enemies round about, against Moab, and against the children of Ammon, and Edom, and the kings of Soba, and the
+Philistines: and whithersoever he turned himself, he overcame.
 
 14:48. And gathering together an army, he defeated Amalec, and delivered Israel from the hand of them that spoiled them.
 
@@ -17330,7 +17364,8 @@ War with the Philistines. Goliath challengeth Israel. He is slain by David.
 
 17:3. And the Philistines stood on a mountain on the one side, and Israel stood on a mountain on the other side: and there was a valley between them.
 
-17:4. And there went out a man baseborn from the camp of the Philistines, named Goliath, of Geth, whose height was six cubits and a span:
+17:4. And there went out a man baseborn from the camp of the
+Philistines, named Goliath, of Geth, whose height was six cubits and a span:
 
 17:5. And he had a helmet of brass upon his head, and he was clothed with a coat of mail with scales, and the weight of his coat of mail was five thousand sicles of brass:
 
@@ -17374,7 +17409,8 @@ War with the Philistines. Goliath challengeth Israel. He is slain by David.
 
 17:25. And some one of Israel said: Have you seen this man that is come up, for he is come up to defy Israel. And the man that shall slay him, the king will enrich with great riches, and will give him his daughter, and will make his father’s house free from tribute in Israel.
 
-17:26. And David spoke to the men that stood by him, saying: What shall be given to the man that shall kill this Philistine, and shall take away the reproach from Israel? for who is this uncircumcised Philistine, that he should defy the armies of the living God?
+17:26. And David spoke to the men that stood by him, saying: What shall be given to the man that shall kill this Philistine, and shall take away the reproach from Israel? for who is this uncircumcised
+Philistine, that he should defy the armies of the living God?
 
 17:27. And the people answered him the same words, saying: These things shall be given to the man that shall slay him.
 
@@ -17418,7 +17454,8 @@ War with the Philistines. Goliath challengeth Israel. He is slain by David.
 
 17:47. And all this assembly shall know that the Lord saveth not with sword and spear: for it is his battle, and he will deliver you into our hands.
 
-17:48. And when the Philistine arose, and was coming, and drew nigh to meet David, David made haste, and ran to the fight to meet the Philistine.
+17:48. And when the Philistine arose, and was coming, and drew nigh to meet David, David made haste, and ran to the fight to meet the
+Philistine.
 
 17:49. And he put his hand into his scrip, and took a stone, and cast it with the sling, and fetching it about, struck the Philistine in the forehead: and the stone was fixed in his forehead, and he fell on his face upon the earth.
 
@@ -18216,7 +18253,8 @@ And when he had eaten them, his spirit returned, and he was refreshed: for he ha
 
 30:28. And to them that were in Aroer, and that were in Sephamoth, and that were in Esthamo,
 
-30:29. And that were in Rachal, and that were in the cities of Jerameel, and that were in the cities of Ceni,
+30:29. And that were in Rachal, and that were in the cities of
+Jerameel, and that were in the cities of Ceni,
 
 30:30. And that were in Arama, and that were in the lake Asan, and that were in Athach,
 
@@ -18339,7 +18377,8 @@ And David said: Whither shall I go up? And he answered him: Into Hebron.
 
 2:8. But Abner the son of Ner, general of Saul’s army, took Isboseth the son of Saul, and led him about through the camp,
 
-2:9. And made him king over Galaad, and over Gessuri, and over Jezrahel, and over Ephraim, and over Benjamin, and over all Israel.
+2:9. And made him king over Galaad, and over Gessuri, and over
+Jezrahel, and over Ephraim, and over Benjamin, and over all Israel.
 
 2:10. Isboseth the son of Saul was forty years old when he began to reign over Israel, and he reigned two years; and only the house of Juda followed David.
 
@@ -18401,7 +18440,8 @@ There was a long war between the house of Saul, etc.... Rather a strife or emula
 
 3:3. And his second Cheleab of Abigail the wife of Nabal of Carmel: and the third Absalom the son of Maacha the daughter of Tholmai king of Gessur:
 
-3:4. And the fourth Adonias, the son of Haggith: and the fifth Saphathia the son of Abital:
+3:4. And the fourth Adonias, the son of Haggith: and the fifth
+Saphathia the son of Abital:
 
 3:5. And the sixth Jethraam of Egla the wife of David: these were born to David in Hebron.
 
@@ -18557,7 +18597,8 @@ David took more concubines and wives of Jerusalem.... Not harlots, but wives of 
 
 5:22. And the Philistines came up again and spread themselves into the valley of Raphaim.
 
-5:23. And David consulted the Lord: Shall I go up against the Philistines, and wilt thou deliver them into my hands? He answered: Go not up against them but fetch a compass behind them, and thou shalt come upon them over against the pear trees.
+5:23. And David consulted the Lord: Shall I go up against the
+Philistines, and wilt thou deliver them into my hands? He answered: Go not up against them but fetch a compass behind them, and thou shalt come upon them over against the pear trees.
 
 5:24. And when thou shalt hear the sound of one going in the tops of the pear trees, then shalt thou join battle: for then will the Lord go out before thy face to strike the army of the Philistines.
 
@@ -18573,7 +18614,8 @@ David fetcheth the ark from Cariathiarim. Oza is struck dead for touching it. It
 
 6:3. And they laid the ark of God upon a new cart: and took it out of the house of Abinadab, who was in Gabaa, and Oza and Ahio, the sons of Abinadab, drove the new cart.
 
-Gabaa.... The hill of Cariathiarim, where the ark had been in the house of Abinadab, from the time of its being restored back by the Philistines.
+Gabaa.... The hill of Cariathiarim, where the ark had been in the house of Abinadab, from the time of its being restored back by the
+Philistines.
 
 6:4. And when they had taken it out of the house of Abinadab, who was in Gabaa, Ahio having care of the ark of God went before the ark.
 
@@ -18685,7 +18727,8 @@ I will establish his kingdom.... This prophecy partly relateth to Solomon: but m
 
 David’s victories, and his chief officers.
 
-8:1. And it came to pass after this that David defeated the Philistines, and brought them down, and David took the bridle of tribute out of the hand of the Philistines,
+8:1. And it came to pass after this that David defeated the
+Philistines, and brought them down, and David took the bridle of tribute out of the hand of the Philistines,
 
 8:2. And he defeated Moab, and measured them with a line, casting them down to the earth: and he measured with two lines, one to put to death, and one to save alive: and Moab was made to serve David under tribute.
 
@@ -19161,7 +19204,8 @@ Concubines.... That is, wives of an inferior degree.
 
 15:28. Behold I will lie hid in the plains of the wilderness, till there come word from you to certify me.
 
-15:29. So Sadoc and Abiathar carried back the ark of God into Jerusalem: and they tarried there.
+15:29. So Sadoc and Abiathar carried back the ark of God into
+Jerusalem: and they tarried there.
 
 15:30. But David went up by the ascent of mount Olivet, going up and weeping, walking barefoot, and with his head covered, and all the people that were with them, went up with their heads covered weeping.
 
@@ -19215,7 +19259,8 @@ Hath bid him curse.... Not that the Lord was the author of Semei’s sin, which 
 
 16:14. And the king and all the people with him came weary, and refreshed themselves there.
 
-16:15. But Absalom and all his people came into Jerusalem, and Achitophel was with him.
+16:15. But Absalom and all his people came into Jerusalem, and
+Achitophel was with him.
 
 16:16. And when Chusai the Arachite, David’s friend, was come to Absalom, he said to him: God save thee, O king, God save thee, O king.
 
@@ -19574,7 +19619,8 @@ Of Michol.... They were the sons of Merob, who was married to Hadriel: but they 
 
 21:14. And they buried them with the bones of Saul, and of Jonathan his son in the land of Benjamin, in the side, in the sepulchre of Cis his father: and they did all that the king had commanded, and God shewed mercy again to the land after these things.
 
-21:15. And the Philistines made war again against Israel, and David went down, and his servants with him, and fought against the Philistines. And David growing faint,
+21:15. And the Philistines made war again against Israel, and David went down, and his servants with him, and fought against the
+Philistines. And David growing faint,
 
 21:16. Jesbibenob, who was of the race of Arapha, the iron of whose spear weighed three hundred ounces, being girded with a new sword, attempted to kill David.
 
@@ -19696,7 +19742,8 @@ King David’s psalm of thanksgiving for his deliverance from all his enemies.
 
 22:49. Who bringest me forth from my enemies, and liftest me up from them that resist me: from the wicked man thou shalt deliver me.
 
-22:50. Therefore will I give thanks to thee, O Lord, among the Gentiles, and will sing to thy name.
+22:50. Therefore will I give thanks to thee, O Lord, among the
+Gentiles, and will sing to thy name.
 
 22:51. Giving great salvation to his king, and shewing mercy to David his anointed, and to his seed for ever.
 
@@ -19726,7 +19773,8 @@ Neither is my house, etc.... As if he should say: This everlasting covenant was 
 
 Jesbaham.... The son of Hachamoni. For this was the name of this hero, as appears from 1 Chron. or Paralip. 11.—Ibid. Most tender, etc.... He appeared like one tender and weak, but was indeed most valiant and strong. It seems the Latin has here given the interpretation of the Hebrew name of the hero, to whom Jesbaham was like, instead of the name itself, which was Adino the Eznite, one much renowned of old for his valour.
 
-23:9. After him was Eleazar the son of Dodo the Ahohite, one of the three valiant men that were with David when they defied the Philistines, and they were there gathered together to battle.
+23:9. After him was Eleazar the son of Dodo the Ahohite, one of the three valiant men that were with David when they defied the
+Philistines, and they were there gathered together to battle.
 
 Dodo.... In Latin, Patrui ejus, which is the interpretation of the Hebrew name Dodo. The same occurs in ver. 24.
 
@@ -19742,7 +19790,8 @@ Dodo.... In Latin, Patrui ejus, which is the interpretation of the Hebrew name D
 
 23:15. And David longed, and said: O that some man would get me a drink of the water out of the cistern, that is in Bethlehem, by the gate.
 
-23:16. And the three valiant men broke through the camp of the Philistines, and drew water out of the cistern of Bethlehem, that was by the gate, and brought it to David: but he would not drink, but offered it to the Lord,
+23:16. And the three valiant men broke through the camp of the
+Philistines, and drew water out of the cistern of Bethlehem, that was by the gate, and brought it to David: but he would not drink, but offered it to the Lord,
 
 23:17. Saying: The Lord be merciful to me, that I may not do this: shall I drink the blood of these men that went, and the peril of their lives? therefore he would not drink. These things did these three mighty men.
 
@@ -20151,7 +20200,8 @@ Solomon’s chief officers. His riches and wisdom.
 
 4:3. Elihoreph, and Ahia, the sons of Sisa, scribes: Josaphat, the son of Ahilud, recorder:
 
-4:4. Banaias, the son of Joiada, over the army: and Sadoc, and Abiathar, priests.
+4:4. Banaias, the son of Joiada, over the army: and Sadoc, and
+Abiathar, priests.
 
 Abiathar.... By this it appears that Abiathar was not altogether deposed from the high priesthood; but only banished to his country house, and by that means excluded from the exercise of his functions.
 
@@ -21059,7 +21109,8 @@ Maacha, etc.... She is called elsewhere Michaia, daughter of Uriel; but it was c
 
 15:3. And he walked in all the sins of his father, which he had done before him: and his heart was not perfect with the Lord his God, as was the heart of David, his father.
 
-15:4. But for David’s sake the Lord his God gave him a lamp in Jerusalem, to set up his son after him, and to establish Jerusalem:
+15:4. But for David’s sake the Lord his God gave him a lamp in
+Jerusalem, to set up his son after him, and to establish Jerusalem:
 
 15:5. Because David had done that which was right in the eyes of the Lord, and had not turned aside from any thing that he commanded him, all the days of his life, except the matter of Urias, the Hethite.
 
@@ -21110,7 +21161,8 @@ The high places.... There were excelsa or high places of two different kinds. So
 
 15:26. And he did evil in the sight of the Lord, and walked in the ways of his father, and in his sins, wherewith he made Israel to sin.
 
-15:27. And Baasa, the son of Ahias, of the house of Issachar, conspired against him, and slew him in Gebbethon, which is a city of the Philistines: for Nadab and all Israel besieged Gebbethon.
+15:27. And Baasa, the son of Ahias, of the house of Issachar, conspired against him, and slew him in Gebbethon, which is a city of the
+Philistines: for Nadab and all Israel besieged Gebbethon.
 
 15:28. So Baasa slew him in the third year of Asa, king of Juda, and reigned in his place.
 
@@ -22164,7 +22216,8 @@ After seven years’ famine foretold by Eliseus, the Sunamitess returning home, 
 
 8:1.And Eliseus spoke to the woman, whose son he had restored to life, saying: Arise, and go thou, and thy household, and sojourn wheresoever thou canst find: for the Lord hath called a famine, and it shall come upon the land seven years.
 
-8:2. And she arose, and did according to the word of the man of God: and going with her household, she sojourned in the land of the Philistines many days.
+8:2. And she arose, and did according to the word of the man of God: and going with her household, she sojourned in the land of the
+Philistines many days.
 
 8:3. And when the seven years were ended, the woman returned out of the land of the Philistines, and she went forth to speak to the king for her house and for her lands.
 
@@ -22452,7 +22505,8 @@ A tribunal.... A tribune, or a place elevated above the rest.
 The temple is repaired. Hazael is bought off from attacking Jerusalem.
 Joas is slain.
 
-12:1. In the seventh year of Jehu, Joas began to reign: and he reigned forty years in Jerusalem. The name of his mother was Sebia, of Bersabee.
+12:1. In the seventh year of Jehu, Joas began to reign: and he reigned forty years in Jerusalem. The name of his mother was Sebia, of
+Bersabee.
 
 12:2. And Joas did that which was right before the Lord all the days that Joiada, the priest, taught him.
 
@@ -22582,7 +22636,8 @@ Let us see one another.... This was a challenge to fight.
 
 14:10. Thou hast beaten and prevailed over Edom, and thy heart hath lifted thee up; be content with this glory, and sit at home; why provokest thou evil, that thou shouldst fall, and Juda with thee?
 
-14:11. But Amasias did not rest satisfied. So Joas, king of Israel, went up; and he and Amasias, king of Juda, saw one another in Bethsames, a town in Juda.
+14:11. But Amasias did not rest satisfied. So Joas, king of Israel, went up; and he and Amasias, king of Juda, saw one another in
+Bethsames, a town in Juda.
 
 14:12. And Juda was put to the worse before Israel, and they fled every man to their dwellings.
 
@@ -22692,7 +22747,8 @@ Israel. And so it came to pass.
 
 15:28. And he did that which was evil before the Lord: he departed not from the sins of Jeroboam, the son of Nabat, who made Israel to sin.
 
-15:29. In the days of Phacee, king of Israel, came Theglathphalasar, king of Assyria, and took Aion, and Abel Domum Maacha, and Janoe, and Cedes, and Asor, and Galaad, and Galilee, and all the land of Nephthali: and carried them captives into Assyria.
+15:29. In the days of Phacee, king of Israel, came Theglathphalasar, king of Assyria, and took Aion, and Abel Domum Maacha, and Janoe, and Cedes, and Asor, and Galaad, and Galilee, and all the land of
+Nephthali: and carried them captives into Assyria.
 
 15:30. Now Osee, son of Ela, conspired, and formed a plot against Phacee, the son of Romelia, and struck him, and slew him: and reigned in his stead in the twentieth year of Joatham, the son of Ozias.
 
@@ -22830,7 +22886,8 @@ Hala, and Habor, by the river of Gozan, in the cities of the Medes.
 
 17:30. For the men of Babylon made Sochothbenoth: and the Cuthites made Nergel: and the men of Emath made Asima.
 
-17:31. And the Hevites made Nebahaz, and Tharthac. And they that were of Sepharvaim burnt their children in fire, to Adramelech and Anamelech, the gods of Sepharvaim.
+17:31. And the Hevites made Nebahaz, and Tharthac. And they that were of Sepharvaim burnt their children in fire, to Adramelech and
+Anamelech, the gods of Sepharvaim.
 
 17:32. And nevertheless they worshipped the Lord. And they made to themselves, of the lowest of the people, priests of the high places, and they placed them in the temples of the high places.
 
@@ -23373,7 +23430,8 @@ Godolias, the son of Ahicam, the son of Saphan.
 
 THE FIRST BOOK OF PARALIPOMENON
 
-These Books are called by the Greek interpreters, Paralipomenon, that is, of things left out, or omitted; because they are a kind of a supplement of such things as were passed over in the books of the Kings. The Hebrews call them Dibre Haijamim, that is, The words of the days, or The Chronicles.—Not that they are the books which are so often quoted in the Kings, under the title of the words of the days of the kings of Israel, and of the kings of Juda: for the books of Paralipomenon were written after the books of Kings: but because in all probability they have been abridged from those ancient words of the days, by Esdras or some other sacred writer.
+These Books are called by the Greek interpreters, Paralipomenon, that is, of things left out, or omitted; because they are a kind of a supplement of such things as were passed over in the books of the Kings. The Hebrews call them Dibre Haijamim, that is, The words of the days, or The Chronicles.—Not that they are the books which are so often quoted in the Kings, under the title of the words of the days of the kings of Israel, and of the kings of Juda: for the books of
+Paralipomenon were written after the books of Kings: but because in all probability they have been abridged from those ancient words of the days, by Esdras or some other sacred writer.
 
 1 Paralipomenon Chapter 1
 
@@ -23612,7 +23670,8 @@ And Haran begot Gezez.
 He that saw, etc.... The Latin interpreter seems to have given us here, instead of the proper names, the meaning of those names in the Hebrew.
 He has done in like manner, ver. 55.
 
-2:53. And of the kindred of Cariathiarim, the Jethrites, and Aphuthites, and Semathites, and Maserites. Of them came the Saraites, and Esthaolites.
+2:53. And of the kindred of Cariathiarim, the Jethrites, and
+Aphuthites, and Semathites, and Maserites. Of them came the Saraites, and Esthaolites.
 
 2:54. The sons of Salma, Bethlehem, and Netophathi, the crowns of the house of Joab, and half of the place of rest of Sarai.
 
@@ -24373,7 +24432,8 @@ Two ariels.... That is, two lions, or lion-like men; for Ariel in Hebrew signifi
 
 11:31. Ethai the son of Ribai of Gabaath of the sons of Benjamin, Banai a Pharathonite,
 
-11:32. Hurai of the torrent Gaas, Abiel an Arbathite, Azmoth a Bauramite, Eliaba a Salabonite,
+11:32. Hurai of the torrent Gaas, Abiel an Arbathite, Azmoth a
+Bauramite, Eliaba a Salabonite,
 
 11:33. The sons of Assem a Gezonite, Jonathan the son of Sage an Ararite,
 
@@ -24413,7 +24473,8 @@ Who followed David when he fled from Saul. And who came to Hebron to make him ki
 
 12:3. The chief was Ahiezer, and Joas, the sons of Samaa of Gabaath, and Jaziel, and Phallet the sons of Azmoth, and Beracha, and Jehu an Anathothite.
 
-12:4. And Samaias of Gabaon, the stoutest amongst the thirty and over the thirty; Jeremias, and Jeheziel and Johanan, and Jozabad of Gaderoth;
+12:4. And Samaias of Gabaon, the stoutest amongst the thirty and over the thirty; Jeremias, and Jeheziel and Johanan, and Jozabad of
+Gaderoth;
 
 12:5. And Eluzai, and Jerimuth, and Baalia, and Samaria, and Saphatia the Haruphite;
 
@@ -24529,7 +24590,8 @@ David’s house, and children: his victories over the Philistines.
 
 14:3. And David took other wives in Jerusalem: and he begot sons, and daughters.
 
-14:4. Now these are the names of them that were born to him in Jerusalem: Samua, and Sobad, Nathan, and Solomon,
+14:4. Now these are the names of them that were born to him in
+Jerusalem: Samua, and Sobad, Nathan, and Solomon,
 
 14:5. Jebahar, and Elisua, and Eliphalet,
 
@@ -24543,7 +24605,8 @@ David’s house, and children: his victories over the Philistines.
 
 14:10. And David consulted the Lord, saying: Shall I go up against the Philistines, and wilt thou deliver them into my hand? And the Lord said to him: Go up, and I will deliver them into thy hand.
 
-14:11. And when they were come to Baalpharasim, David defeated them there, and he said: God hath divided my enemies by my hand, as waters are divided: and therefore the name of that place was called Baalpharasim.
+14:11. And when they were come to Baalpharasim, David defeated them there, and he said: God hath divided my enemies by my hand, as waters are divided: and therefore the name of that place was called
+Baalpharasim.
 
 14:12. And they left there their gods, and David commanded that they should be burnt.
 
@@ -24777,7 +24840,8 @@ David’s thanksgiving.
 
 David’s victories. His chief officers.
 
-18:1. And it came to pass after this, that David defeated the Philistines, and humbled them, and took away Geth, and her daughters out of the hands of the Philistines,
+18:1. And it came to pass after this, that David defeated the
+Philistines, and humbled them, and took away Geth, and her daughters out of the hands of the Philistines,
 
 18:2. And he defeated Moab, and the Moabites were made David’s servants, and brought him gifts.
 
@@ -24807,7 +24871,8 @@ David’s victories. His chief officers.
 
 18:15. And Joab the son of Sarvia was over the army, and Josaphat the son of Ahilud recorder.
 
-18:16. And Sadoc the son of Achitob, and Achimelech the son of Abiathar, were the priests: and Susa, scribe.
+18:16. And Sadoc the son of Achitob, and Achimelech the son of
+Abiathar, were the priests: and Susa, scribe.
 
 18:17. And Banaias the son of Joiada was over the bands of the Cerethi, and the Phelethi: and the sons of David were chief about the king.
 
@@ -25246,7 +25311,8 @@ Holy vessels.... Or vessels of the holy places, or of things holy. Vasa sanctoru
 
 26:22. The sons of Jehieli: Zathan and Joel, his brethren over the treasures of the house of the Lord,
 
-26:23. With the Amramites, and Isaarites, and Hebronites, and Ozielites.
+26:23. With the Amramites, and Isaarites, and Hebronites, and
+Ozielites.
 
 26:24. And Subael the son of Gersom, the son of Moses, was chief over the treasures.
 
@@ -25295,9 +25361,11 @@ David’s several officers.
 
 27:12. The ninth, for the ninth month, was Abiezer an Anathothite of the sons of Jemini, and in his company were four and twenty thousand.
 
-27:13. The tenth, for the tenth month, was Marai, who was a Netophathite of the race of Zarai: and in his company were four and twenty thousand.
+27:13. The tenth, for the tenth month, was Marai, who was a
+Netophathite of the race of Zarai: and in his company were four and twenty thousand.
 
-27:14. The eleventh, for the eleventh month, was Banaias, a Pharathonite of the sons of Ephraim: and in his company were four and twenty thousand.
+27:14. The eleventh, for the eleventh month, was Banaias, a
+Pharathonite of the sons of Ephraim: and in his company were four and twenty thousand.
 
 27:15. The twelfth, for the twelfth month, was Holdai a Netophathite, of the race of Gothoniel: and in his company were four and twenty thousand.
 
@@ -25305,7 +25373,8 @@ David’s several officers.
 Rubenites, Eliezer the son of Zechri was ruler: over the Simeonites,
 Saphatias the son of Maacha:
 
-27:17. Over the Levites, Hasabias the son of Camuel: over the Aaronites, Sadoc:
+27:17. Over the Levites, Hasabias the son of Camuel: over the
+Aaronites, Sadoc:
 
 27:18. Over Juda, Eliu the brother of David over Issachar, Amri the son of Michael:
 
@@ -25325,7 +25394,8 @@ Saphatias the son of Maacha:
 
 27:26. And over the tillage, and the husbandmen, who tilled the ground, was Ezri the son of Chelub:
 
-27:27. And over the dressers of the vine yards, was Semeias a Romathite: and over the wine cellars, Zabdias an Aphonite.
+27:27. And over the dressers of the vine yards, was Semeias a
+Romathite: and over the wine cellars, Zabdias an Aphonite.
 
 27:28. And over the oliveyards and the fig groves, which were in the plains, was Balanam a Gederite: and over the oil cellars, Joas.
 
@@ -25339,7 +25409,8 @@ Saphatias the son of Maacha:
 
 27:33. And Achitophel was the king’s counsellor, and Chusai the Arachite, the king’s friend.
 
-27:34. And after Achitophel was Joiada the son of Banaias, and Abiathar. And the general of the king’s army was Joab.
+27:34. And after Achitophel was Joiada the son of Banaias, and
+Abiathar. And the general of the king’s army was Joab.
 
 1 Paralipomenon Chapter 28
 
@@ -25895,7 +25966,8 @@ For no account was made of silver in those days.
 
 9:28. And horses were brought to him out of Egypt, and out of all countries.
 
-9:29. Now the rest of the acts of Solomon first and last are written in the words of Nathan the prophet, and in the books of Ahias the Silonite, and in the vision of Addo the seer, against Jeroboam the son of Nabat.
+9:29. Now the rest of the acts of Solomon first and last are written in the words of Nathan the prophet, and in the books of Ahias the
+Silonite, and in the vision of Addo the seer, against Jeroboam the son of Nabat.
 
 9:30. And Solomon reigned in Jerusalem over all Israel forty years.
 
@@ -26377,7 +26449,8 @@ Josaphat with his men gathereth the spoils. He reigneth in peace, but his navy p
 
 20:14. And Jahaziel the son of Zacharias, the son of Banaias, the son of Jehiel, the son of Mathanias, a Levite of the sons of Asaph, was there, upon whom the spirit of the Lord came in the midst of the multitude,
 
-20:15. And he said: Attend ye, all Juda, and you that dwell in Jerusalem, and thou king Josaphat: Thus saith the Lord to you: Fear ye not, and be not dismayed at this multitude: for the battle is not yours, but God’s.
+20:15. And he said: Attend ye, all Juda, and you that dwell in
+Jerusalem, and thou king Josaphat: Thus saith the Lord to you: Fear ye not, and be not dismayed at this multitude: for the battle is not yours, but God’s.
 
 20:16. To morrow you shall go down against them: for they will come up by the ascent named Sis, and you shall find them at the head of the torrent, which is over against the wilderness of Jeruel.
 
@@ -26458,7 +26531,8 @@ Because thou hast not walked in the ways of Josaphat thy father nor in the ways 
 
 21:15. And thou shalt be sick of a very grievous disease of thy bowels, till thy vital parts come out by little and little every day.
 
-21:16. And the Lord stirred up against Joram the spirit of the Philistines, and of the Arabians, who border on the Ethiopians.
+21:16. And the Lord stirred up against Joram the spirit of the
+Philistines, and of the Arabians, who border on the Ethiopians.
 
 21:17. And they came up into the land of Juda, and wasted it, and they carried away all the substance that was found in the king’s house, his sons also, and his wives: so that there was no son left him but Joachaz, who was the youngest.
 
@@ -27028,7 +27102,8 @@ Sennacherib invadeth Juda: his army is destroyed by an angel. Ezechias recoveret
 
 32:20. And Ezechias the king, and Isaias the prophet the son of Amos, prayed against this blasphemy, and cried out to heaven.
 
-32:21. And the Lord sent an angel, who cut off all the stout men and the warriors, and the captains of the army of the king of the Assyrians: and he returned with disgrace into his own country. And when he was come into the house of his god, his sons that came out of his bowels, slew him with the sword.
+32:21. And the Lord sent an angel, who cut off all the stout men and the warriors, and the captains of the army of the king of the
+Assyrians: and he returned with disgrace into his own country. And when he was come into the house of his god, his sons that came out of his bowels, slew him with the sword.
 
 32:22. And the Lord saved Ezechias and the inhabitants of Jerusalem, out of the hand of Sennacherib king of the Assyrians, and out of the hand of all, and gave them treasures on every side.
 
@@ -27528,7 +27603,8 @@ He is also in the following verse named Artaxerxes, a name common to almost all 
 
 4:9. Reum Beelteem, and Samsai the scribe and the rest of their counsellors, the Dinites, and the Apharsathacites, the Therphalites, the Apharsites, the Erchuites, the Babylonians, the Susanechites, the Dievites, and the Elamites,
 
-4:10. And the rest of the nations, whom the great and glorious Asenaphar brought over: and made to dwell in the cities of Samaria and in the rest of the countries of this side of the river in peace.
+4:10. And the rest of the nations, whom the great and glorious
+Asenaphar brought over: and made to dwell in the cities of Samaria and in the rest of the countries of this side of the river in peace.
 
 4:11. (This is the copy of the letter, which they sent to him:) To Artaxerxes the king, thy servants, the men that are on this side of the river, send greeting.
 
@@ -27572,7 +27648,8 @@ By the exhortation of Aggeus, and Zacharias, the people proceed in building the 
 
 5:5. But the eye of their God was upon the ancients of the Jews, and they could not hinder them. And it was agreed that the matter should be referred to Darius, and then they should give satisfaction concerning that accusation.
 
-5:6. The copy of the letter that Thathanai governor of the country beyond the river, and Stharbuzanai, and his counsellors the Arphasachites, who dwelt beyond the river, sent to Darius the king.
+5:6. The copy of the letter that Thathanai governor of the country beyond the river, and Stharbuzanai, and his counsellors the
+Arphasachites, who dwelt beyond the river, sent to Darius the king.
 
 5:7. The letter which they sent him, was written thus: To Darius the king all peace.
 
@@ -27588,7 +27665,8 @@ By the exhortation of Aggeus, and Zacharias, the people proceed in building the 
 
 5:13. But in the first year of Cyrus the king of Babylon, king Cyrus set forth a decree, that this house of God should be built.
 
-5:14. And the vessels also of gold and silver of the temple of God, which Nabuchodonosor had taken out of the temple, that was in Jerusalem, and had brought them to the temple of Babylon, king Cyrus brought out of the temple of Babylon, and they were delivered to one Sassabasar, whom also he appointed governor,
+5:14. And the vessels also of gold and silver of the temple of God, which Nabuchodonosor had taken out of the temple, that was in
+Jerusalem, and had brought them to the temple of Babylon, king Cyrus brought out of the temple of Babylon, and they were delivered to one Sassabasar, whom also he appointed governor,
 
 5:15. And said to him: Take these vessels, and go, and put them in the temple that is in Jerusalem, and let the house of God be built in its place.
 
@@ -27880,7 +27958,8 @@ According to thy word unto us, so be it done.
 
 10:26. And of the sons of Elam, Mathania, Zacharias, and Jehiel, and Abdi, and Jerimoth, and Elia.
 
-10:27. And of the sons of Zethua, Elioenai, Eliasib, Mathania, Jerimuth, and Zabad, and Aziaza.
+10:27. And of the sons of Zethua, Elioenai, Eliasib, Mathania,
+Jerimuth, and Zabad, and Aziaza.
 
 10:28. And of the sons of Babai, Johanan, Hanania, Zabbai, Athalai:
 
@@ -27918,7 +27997,8 @@ According to thy word unto us, so be it done.
 
 THE BOOK OF NEHEMIAS, WHICH IS CALLED THE SECOND OF ESDRAS
 
-This Book takes its name from the writer, who was cupbearer to Artaxerxes (surnamed Longimanus) king of Persia, and was sent by him with a commission to rebuild the walls of Jerusalem. It is also called the second book of Esdras; because it is a continuation of the history, begun by Esdras, of the state of the people of God after their return from captivity.
+This Book takes its name from the writer, who was cupbearer to
+Artaxerxes (surnamed Longimanus) king of Persia, and was sent by him with a commission to rebuild the walls of Jerusalem. It is also called the second book of Esdras; because it is a continuation of the history, begun by Esdras, of the state of the people of God after their return from captivity.
 
 2 Esdras Chapter 1
 
@@ -27968,7 +28048,8 @@ Nehemias with commission from king Artaxerxes cometh to Jerusalem: and exhorteth
 
 2:9. And I came to the governors of the country beyond the river, and gave them the king’s letters. And the king had sent with me captains of soldiers, and horsemen.
 
-2:10. And Sanaballat the Horonite, and Tobias the servant, the Ammonite, heard it, and it grieved them exceedingly, that a man was come, who sought the prosperity of the children of Israel.
+2:10. And Sanaballat the Horonite, and Tobias the servant, the
+Ammonite, heard it, and it grieved them exceedingly, that a man was come, who sought the prosperity of the children of Israel.
 
 2:11. And I came to Jerusalem, and was there three days.
 
@@ -27986,7 +28067,8 @@ Nehemias with commission from king Artaxerxes cometh to Jerusalem: and exhorteth
 
 2:18. And I shewed them how the hand of my God was good with me, and the king’s words, which he had spoken to me, and I said: Let us rise up, and build. And their hands were strengthened in good.
 
-2:19. But Sanaballat the Horonite, and Tobias the servant, the Ammonite, and Gossem the Arabian heard of it, and they scoffed at us, and despised us, and said: What is this thing that you do? are you going to rebel against the king?
+2:19. But Sanaballat the Horonite, and Tobias the servant, the
+Ammonite, and Gossem the Arabian heard of it, and they scoffed at us, and despised us, and said: What is this thing that you do? are you going to rebel against the king?
 
 2:20. And I answered them, and said to them: The God of heaven he helpeth us, and we are his servants: let us rise up and build: but you have no part, nor justice, nor remembrance in Jerusalem.
 
@@ -28074,7 +28156,8 @@ What are the silly Jews doing? Will the Gentiles let them alone? will they sacri
 
 4:6. So we built the wall, and joined it all together unto the half thereof: and the heart of the people was excited to work.
 
-4:7. And it came to pass, when Sanaballat, and Tobias, and the Arabians, and the Ammonites, and the Azotians heard that the walls of Jerusalem were made up, and the breaches began to be closed, that they were exceedingly angry.
+4:7. And it came to pass, when Sanaballat, and Tobias, and the
+Arabians, and the Ammonites, and the Azotians heard that the walls of Jerusalem were made up, and the breaches began to be closed, that they were exceedingly angry.
 
 4:8. And they all assembled themselves together, to come, and to fight against Jerusalem, and to prepare ambushes.
 
@@ -28322,7 +28405,8 @@ Selmai,
 
 7:62. The children of Dalaia, the children of Tobia, the children of Necoda, six hundred forty-two.
 
-7:63. And of the priests, the children of Habia, the children of Accos, the children of Berzellai, who took a wife of the daughters of Berzellai the Galaadite, and he was called by their name.
+7:63. And of the priests, the children of Habia, the children of Accos, the children of Berzellai, who took a wife of the daughters of
+Berzellai the Galaadite, and he was called by their name.
 
 7:64. These sought their writing in the record, and found it not: and they were cast out of the priesthood.
 
@@ -28478,7 +28562,8 @@ And gave the head.... That is, they set their head, or were bent to return to Eg
 
 The names of the subscribers to the covenant, and the contents of it.
 
-10:1. And the subscribers were Nehemias, Athersatha the son of Hachelai, and Sedecias,
+10:1. And the subscribers were Nehemias, Athersatha the son of
+Hachelai, and Sedecias,
 
 10:2. Saraias, Azarias, Jeremias,
 
@@ -28650,7 +28735,8 @@ The priests, and Levites that came up with Zorobabel. The succession of high pri
 
 12:7. Idaia. These were the chief of the priests, and of their brethren in the days of Josue.
 
-12:8. And the Levites, Jesua, Bennui, Cedmihel, Sarebia, Juda, Mathanias, they and their brethren were over the hymns:
+12:8. And the Levites, Jesua, Bennui, Cedmihel, Sarebia, Juda,
+Mathanias, they and their brethren were over the hymns:
 
 12:9. And Becbecia, and Hanni, and their brethren every one in his office.
 
@@ -28690,7 +28776,8 @@ The priests, and Levites that came up with Zorobabel. The succession of high pri
 
 12:27. And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, and to keep the dedication, and to rejoice with thanksgiving, and with singing, and with cymbals, and psalteries and harps.
 
-12:28. And the sons of the singing men were gathered together out of the plain country about Jerusalem, and out of the villages of Nethuphati,
+12:28. And the sons of the singing men were gathered together out of the plain country about Jerusalem, and out of the villages of
+Nethuphati,
 
 12:29. And from the house of Galgal, and from the countries of Geba and
 Azmaveth: for the singing men had built themselves villages round about
@@ -29483,7 +29570,8 @@ Nabuchodonosor king of the Assyrians overcometh Arphaxad king of the Medes.
 
 1:1. Now Arphaxad king of the Medes had brought many nations under his dominions, and he built a very strong city, which he called Ecbatana,
 
-Arphaxad.... He was probably the same as is called Dejoces by Herodotus; to whom he attributes the building of Ecbatana, the capital city of Media.
+Arphaxad.... He was probably the same as is called Dejoces by
+Herodotus; to whom he attributes the building of Ecbatana, the capital city of Media.
 
 1:2. Of stones squared and hewed: he made the walls thereof seventy cubits broad, and thirty cubits high, and the towers thereof he made a hundred cubits high. But on the square of them, each side was extended the space of twenty feet.
 
@@ -29625,7 +29713,8 @@ Judith Chapter 5
 
 Achior gives Holofernes an account of the people of Israel.
 
-5:1. And it was told Holofernes the general of the army of the Assyrians, that the children of Israel prepared themselves to resist, and had shut up the ways of the mountains.
+5:1. And it was told Holofernes the general of the army of the
+Assyrians, that the children of Israel prepared themselves to resist, and had shut up the ways of the mountains.
 
 5:2. And he was transported with exceeding great fury and indignation, and he called all the princes of Moab and the leaders of Ammon.
 
@@ -29688,7 +29777,8 @@ Judith Chapter 6
 
 Holofernes in great rage sendeth Achior to Bethulia, there to be slain with the Israelites.
 
-6:1. And it came to pass when they had left off speaking, that Holofernes being in a violent passion, said to Achior:
+6:1. And it came to pass when they had left off speaking, that
+Holofernes being in a violent passion, said to Achior:
 
 6:2. Because thou hast prophesied unto us, saying: That the nation of
 Israel is defended by their God, to shew thee that there is no God, but
@@ -29762,7 +29852,8 @@ Holofernes besiegeth Bethulia. The distress of the besieged.
 
 7:12. Then all the men and women, young men, and children, gathering themselves together to Ozias, all together with one voice,
 
-7:13. Said: God be judge between us and thee, for thou hast done evil against us, in that thou wouldst not speak peaceably with the Assyrians, and for this cause God hath sold us into their hands.
+7:13. Said: God be judge between us and thee, for thou hast done evil against us, in that thou wouldst not speak peaceably with the
+Assyrians, and for this cause God hath sold us into their hands.
 
 7:14. And therefore there is no one to help us, while we are cast down before their eyes in thirst, and sad destruction.
 
@@ -30123,7 +30214,8 @@ The Israelites assault the Assyrians, who finding their general slain, are seize
 
 14:3. Then the watchmen must needs run to awake their prince for the battle.
 
-14:4. And when the captains of them shall run to the tent of Holofernes, and shall find him without his head wallowing in his blood, fear shall fall upon them.
+14:4. And when the captains of them shall run to the tent of
+Holofernes, and shall find him without his head wallowing in his blood, fear shall fall upon them.
 
 14:5. And when you shall know that they are fleeing, go after them securely, for the Lord will destroy them under your feet.
 
@@ -30323,7 +30415,8 @@ Esther is advanced to be queen. Mardochai detecteth a plot against the king.
 
 2:5. There was a man in the city of Susan, a Jew, named Mardochai, the son of Jair, the son of Semei, the son of Cis, of the race of Jemini,
 
-2:6. Who had been carried away from Jerusalem at the time that Nabuchodonosor king of Babylon carried away Jechonias king of Juda,
+2:6. Who had been carried away from Jerusalem at the time that
+Nabuchodonosor king of Babylon carried away Jechonias king of Juda,
 
 2:7. And he had brought up his brother’s daughter Edissa, who by another name was called Esther: now she had lost both her parents: and was exceeding fair and beautiful. And her father and mother being dead, Mardochai adopted her for his daughter.
 
@@ -30846,7 +30939,8 @@ A copy of the king’s letter in favour of the Jews.
 
 16:1. The great king Artaxerxes, from India to Ethiopia, to the governors and princes of a hundred and twenty-seven provinces, which obey our command, sendeth greeting.
 
-From India to Ethiopia.... That is, who reigneth from India to Ethiopia.
+From India to Ethiopia.... That is, who reigneth from India to
+Ethiopia.
 
 16:2. Many have abused unto pride the goodness of princes, and the honour that hath been bestowed upon them:
 
@@ -31260,7 +31354,8 @@ Job Chapter 8
 
 8:4. Although thy children have sinned against him, and he hath left them in the hand of their iniquity:
 
-8:5. Yet if thou wilt arise early to God, and wilt beseech the Almighty:
+8:5. Yet if thou wilt arise early to God, and wilt beseech the
+Almighty:
 
 8:6. If thou wilt walk clean and upright, he will presently awake unto thee, and will make the dwelling of thy justice peaceable:
 
@@ -36316,7 +36411,8 @@ Psalms Chapter 75
 
 Notus in Judaea.
 
-God is known in his church: and exerts his power in protecting it. It alludes to the slaughter of the Assyrians, in the days of king Ezechias.
+God is known in his church: and exerts his power in protecting it. It alludes to the slaughter of the Assyrians, in the days of king
+Ezechias.
 
 75:1. Unto the end, in praises, a psalm for Asaph: a canticle to the Assyrians.
 
@@ -36555,7 +36651,8 @@ Deus, venerunt gentes.
 
 The church in time of persecution prayeth for relief. It seems to belong to the time of the Machabees.
 
-78:1. A psalm for Asaph. O God, the heathens are come into thy inheritance, they have defiled thy holy temple: they have made Jerusalem as a place to keep fruit.
+78:1. A psalm for Asaph. O God, the heathens are come into thy inheritance, they have defiled thy holy temple: they have made
+Jerusalem as a place to keep fruit.
 
 78:2. They have given the dead bodies of thy servants to be meat for the fowls of the air: the flesh of thy saints for the beasts of the earth.
 
@@ -38762,7 +38859,8 @@ A prayer in tribulation.
 
 A gradual canticle.
 
-A gradual canticle.... The following psalms, in number fifteen, are called gradual psalms, or canticles, from the word gradus, signifying steps, ascensions, or degrees: either because they were appointed to be sung on the fifteen steps, by which the people ascended to the temple: or, that in the singing of them the voice was to be raised by certain steps or ascensions: or, that they were to be sung by the people returning from their captivity and ascending to Jerusalem, which was seated amongst mountains. The holy fathers, in a mystical sense, understand these steps, or ascensions, of the degrees by which Christians spiritually ascend to virtue and perfection; and to the true temple of God in the heavenly Jerusalem.
+A gradual canticle.... The following psalms, in number fifteen, are called gradual psalms, or canticles, from the word gradus, signifying steps, ascensions, or degrees: either because they were appointed to be sung on the fifteen steps, by which the people ascended to the temple: or, that in the singing of them the voice was to be raised by certain steps or ascensions: or, that they were to be sung by the people returning from their captivity and ascending to Jerusalem, which was seated amongst mountains. The holy fathers, in a mystical sense, understand these steps, or ascensions, of the degrees by which
+Christians spiritually ascend to virtue and perfection; and to the true temple of God in the heavenly Jerusalem.
 
 119:1. In my trouble I cried to the Lord: and he heard me.
 
@@ -41622,7 +41720,8 @@ The Chanaanite.... The merchant, for Chanaanite, in Hebrew, signifies a merchant
 
 ECCLESIASTES
 
-This Book is called Ecclesiastes, or The Preacher, (in Hebrew, Coheleth,) because in it, Solomon, as an excellent preacher, setteth forth the vanity of the things of this world: to withdraw the hearts and affections of men from such empty toys.
+This Book is called Ecclesiastes, or The Preacher, (in Hebrew,
+Coheleth,) because in it, Solomon, as an excellent preacher, setteth forth the vanity of the things of this world: to withdraw the hearts and affections of men from such empty toys.
 
 Ecclesiastes Chapter 1
 
@@ -43382,7 +43481,8 @@ One child.... Viz., Moses.
 
 18:9. For the just children of good men were offering sacrifice secretly, and they unanimously ordered a law of justice: that the just should receive both good and evil alike, singing now the praises of the fathers.
 
-Of good men.... Viz., of the patriarchs. Their children, the Israelites, offered in private the sacrifice of the paschal lamb; and were regulating what they were to do in their journey, when that last and most dreadful plague was coming upon their enemies.
+Of good men.... Viz., of the patriarchs. Their children, the
+Israelites, offered in private the sacrifice of the paschal lamb; and were regulating what they were to do in their journey, when that last and most dreadful plague was coming upon their enemies.
 
 18:10. But on the other side there sounded an ill according cry of the enemies, and a lamentable mourning was heard for the children that were bewailed.
 
@@ -46530,7 +46630,8 @@ The praises of Moses, of Aaron, and of Phinees.
 
 45:13. Of twisted scarlet the work of an artist, with precious stones cut and set in gold, and graven by the work of a lapidary for a memorial, according to the number of the tribes of Israel.
 
-45:14. And a crown of gold upon his mitre wherein was engraved Holiness, an ornament of honour: a work of power, and delightful to the eyes for its beauty.
+45:14. And a crown of gold upon his mitre wherein was engraved
+Holiness, an ornament of honour: a work of power, and delightful to the eyes for its beauty.
 
 45:15. Before him there were none so beautiful, even from the beginning.
 
@@ -47356,7 +47457,8 @@ They shall rejoice before thee, as they that rejoice in the harvest, as conquero
 
 9:5. For every violent taking of spoils, with tumult, and garment mingled with blood, shall be burnt, and be fuel for the fire.
 
-9:6. For a CHILD IS BORN to us, and a son is given to us, and the government is upon his shoulder: and his name shall be called Wonderful, Counsellor, God the Mighty, the Father of the world to come, the Prince of Peace.
+9:6. For a CHILD IS BORN to us, and a son is given to us, and the government is upon his shoulder: and his name shall be called
+Wonderful, Counsellor, God the Mighty, the Father of the world to come, the Prince of Peace.
 
 9:7. His empire shall be multiplied, and there shall be no end of peace: he shall sit upon the throne of David, and upon his kingdom; to establish it and strengthen it with judgment and with justice, from henceforth and for ever: the zeal of the Lord of hosts will perform this.
 
@@ -51457,7 +51559,8 @@ Joakim.... This revelation was made to the prophet in the beginning of the reign
 
 27:5. I made the earth, and the men and the beasts that are upon the face of the earth, by my great power, and by my stretched out arm: and I have given it to whom it seemed good in my eyes.
 
-27:6. And now I have given all these lands into the hand of Nabuchodonosor king of Babylon my servant: moreover also the beasts of the field I have given him to serve him.
+27:6. And now I have given all these lands into the hand of
+Nabuchodonosor king of Babylon my servant: moreover also the beasts of the field I have given him to serve him.
 
 27:7. And all nations shall serve him, and his son, and his son’s son: till the time come for his land and himself: and many nations and great kings shall serve him.
 
@@ -51503,7 +51606,8 @@ The false prophecy of Hananias: he dies that same year, as Jeremias foretold.
 
 28:2. Thus saith the Lord of hosts the God of Israel: I have broken the yoke of the king of Babylon.
 
-28:3. As yet two years of days, and I will cause all the vessels of the house of the Lord to be brought back into this place, which Nabuchodonosor king of Babylon took away from this place, and carried them to Babylon.
+28:3. As yet two years of days, and I will cause all the vessels of the house of the Lord to be brought back into this place, which
+Nabuchodonosor king of Babylon took away from this place, and carried them to Babylon.
 
 28:4. And I will bring back to this place Jechonias the son of Joakim king of Juda, and all the captives of Juda, that are gone to Babylon, saith the Lord: for I will break the yoke of the king of Babylon.
 
@@ -51526,7 +51630,8 @@ Thus saith the Lord: Even so will I break the yoke of Nabuchodonosor the king of
 
 28:13. Go, and tell Hananias: Thus saith the Lord: Thou hast broken chains of wood, and thou shalt make for them chains of iron.
 
-28:14. For thus saith the Lord of hosts the God of Israel: I have put a yoke of iron upon the neck of all these nations, to serve Nabuchodonosor king of Babylon, and they shall serve him: moreover also I have given him the beasts of the earth.
+28:14. For thus saith the Lord of hosts the God of Israel: I have put a yoke of iron upon the neck of all these nations, to serve
+Nabuchodonosor king of Babylon, and they shall serve him: moreover also I have given him the beasts of the earth.
 
 28:15. And Jeremias the prophet said to Hananias the prophet: Hear now, Hananias: the Lord hath not sent thee, and thou hast made this people to trust in a lie.
 
@@ -52071,7 +52176,8 @@ He shall have none, etc.... Because his son Joachin or Jechonias, within three m
 
 Jeremias Chapter 37
 
-Jeremias prophesies that the Chaldeans, who had departed from Jerusalem, would return and burn the city. He is cast into prison. His conference with Sedecias.
+Jeremias prophesies that the Chaldeans, who had departed from
+Jerusalem, would return and burn the city. He is cast into prison. His conference with Sedecias.
 
 37:1. Now king Sedecias the son of Josias reigned instead of Jechonias the son of Joakim: whom Nabuchodonosor king of Babylon made king in the land of Juda.
 
@@ -52087,7 +52193,8 @@ Jeremias prophesies that the Chaldeans, who had departed from Jerusalem, would r
 
 37:7. And the Chaldeans shall come again, and fight against this city, and take it, and burn it with fire.
 
-37:8. Thus saith the Lord: Deceive not your souls, saying: The Chaldeans shall surely depart and go away from us: for they shall not go away.
+37:8. Thus saith the Lord: Deceive not your souls, saying: The
+Chaldeans shall surely depart and go away from us: for they shall not go away.
 
 37:9. But if you should even beat all the army of the Chaldeans that fight against you, and there should be left of them some wounded men: they shall rise up, every man from his tent, and burn this city with fire.
 
@@ -52199,7 +52306,8 @@ After two years’ siege Jerusalem is taken. Sedecias is carried before Nabuchod
 
 39:10. But Nabuzardan the general left some of the poor people that had nothing at all, in the land of Juda, and he gave them vineyards, and cisterns at that time.
 
-39:11. Now Nabuchodonosor king of Babylon had given charge to Nabuzardan the general concerning Jeremias, saying:
+39:11. Now Nabuchodonosor king of Babylon had given charge to
+Nabuzardan the general concerning Jeremias, saying:
 
 39:12. Take him, and set thy eyes upon him, and do him no harm: but as he hath a mind, so do with him.
 
@@ -52219,7 +52327,8 @@ Jeremias Chapter 40
 
 Jeremias remains with Godolias the governor; who receives all the Jews that resort to him.
 
-40:1. The word that came to Jeremias from the Lord, after that Nabuzardan the general had let him go from Rama, when he had taken him, being bound with chains, among all them that were carried away from Jerusalem and Juda, and were carried to Babylon.
+40:1. The word that came to Jeremias from the Lord, after that
+Nabuzardan the general had let him go from Rama, when he had taken him, being bound with chains, among all them that were carried away from Jerusalem and Juda, and were carried to Babylon.
 
 40:2. And the general of the army taking Jeremias, said to him: The Lord thy God hath pronounced this evil upon this place,
 
@@ -52282,7 +52391,8 @@ Godolias is slain: the Jews that were with him are apprehensive of the Chaldeans
 
 41:13. And when all the people that were with Ismahel, had seen Johanan the son of Caree, and all the captains of the fighting men that were with him, they rejoiced.
 
-41:14. And all the people whom Ismahel had taken, went back to Masphath: and they returned and went to Johanan the son of Caree.
+41:14. And all the people whom Ismahel had taken, went back to
+Masphath: and they returned and went to Johanan the son of Caree.
 
 41:15. But Ismahel the son of Nathanias fled with eight men, from the face of Johanan, and went to the children of Ammon.
 
@@ -52710,7 +52820,8 @@ Who shall come to me?
 
 49:27. And I will kindle a fire in the wall of Damascus, and it shall devour the strong holds of Benadad.
 
-49:28. Against Cedar and against the kingdoms of Asor, which Nabuchodonosor king of Babylon destroyed. Thus saith the Lord: Arise, and go ye up to Cedar, and waste the children of the east.
+49:28. Against Cedar and against the kingdoms of Asor, which
+Nabuchodonosor king of Babylon destroyed. Thus saith the Lord: Arise, and go ye up to Cedar, and waste the children of the east.
 
 Cedar and Asor.... Were parts of Arabia; which with Moab, Ammon, Edom, etc., were all brought under the yoke of Nabuchodonosor.
 
@@ -54395,7 +54506,8 @@ The prophet forsheweth, by signs, the captivity of Sedecias, and the desolation 
 
 12:13. And I will spread my net over him, and he shall be taken in my net: and I will bring him into Babylon, into the land of the Chaldeans, and he shall not see it, and there he shall die.
 
-He shall not see it.... Because his eyes shall be put out by Nabuchodonosor.
+He shall not see it.... Because his eyes shall be put out by
+Nabuchodonosor.
 
 12:14. And all that are about him, his guards, and his troops I will scatter into every wind: and I will draw out the sword after them.
 
@@ -54766,7 +54878,8 @@ Shall take away.... Or, hath taken away, etc., for all this was now done.
 
 17:22. Thus saith the Lord God: I myself will take of the marrow of the high cedar, and will set it: I will crop off a tender twig from the top of the branches thereof, and I will plant it on a mountain high and eminent.
 
-Of the marrow of the high cedar, etc.... Of the royal stock of David.—Ibid. A tender twig.... Viz., Jesus Christ, whom God hath planted in mount Sion, that is, the high mountain of his church, to which all nations flow.
+Of the marrow of the high cedar, etc.... Of the royal stock of
+David.—Ibid. A tender twig.... Viz., Jesus Christ, whom God hath planted in mount Sion, that is, the high mountain of his church, to which all nations flow.
 
 17:23. On the high mountains of Israel will I plant it, and it shall shoot forth into branches and shall bear fruit, and it shall become a great cedar: and all birds shall dwell under it, and every fowl shall make its nest under the shadow of the branches thereof.
 
@@ -55180,7 +55293,8 @@ On the Assyraians, etc.... That is, the idols of the Assyrians: for all that is 
 
 23:11. And when her sister Ooliba saw this, she was mad with lust more than she: and she carried her fornication beyond the fornication of her sister.
 
-23:12. Impudently prostituting herself to the children of the Assyrians, the princes, and rulers that came to her, clothed with divers colours, to the horsemen that rode upon horses, and to young men all of great beauty.
+23:12. Impudently prostituting herself to the children of the
+Assyrians, the princes, and rulers that came to her, clothed with divers colours, to the horsemen that rode upon horses, and to young men all of great beauty.
 
 23:13. And I saw that she was defiled, and that they both took one way.
 
@@ -55359,7 +55473,8 @@ Rabbath.... The capital city of the Ammonites: it was afterwards called Philadel
 
 Ezechiel Chapter 26
 
-A prophecy of the destruction of the famous city of Tyre by Nabuchodonosor.
+A prophecy of the destruction of the famous city of Tyre by
+Nabuchodonosor.
 
 26:1. And it came to pass in the eleventh year, the first day of the month, that the word of the Lord came to me, saying:
 
@@ -55589,7 +55704,8 @@ The king of Egypt shall be overthrown, and his kingdom wasted: it shall be given
 
 29:18. Son of man, Nabuchodonosor king of Babylon hath made his army to undergo hard service against Tyre: every head was made bald, and every shoulder was peeled and there hath been no reward given him, nor his army for Tyre, for the service that he rendered me against it.
 
-29:19. Therefore thus saith the Lord God: Behold, I will set Nabuchodonosor the king of Babylon in the land of Egypt: and he shall take her multitude, and take the booty thereof for a prey, and rifle the spoils thereof: and it shall be wages for his army.
+29:19. Therefore thus saith the Lord God: Behold, I will set
+Nabuchodonosor the king of Babylon in the land of Egypt: and he shall take her multitude, and take the booty thereof for a prey, and rifle the spoils thereof: and it shall be wages for his army.
 
 29:20. And for the service that he hath done me against it: I have given him the land of Egypt, because he hath laboured for me, saith the Lord God.
 
@@ -56793,7 +56909,8 @@ Daniel Chapter 1
 
 Daniel and his companions are taken into the palace of the king of Babylon: they abstain from his meat and wine, and succeed better with pulse and water. Their excellence and wisdom.
 
-1:1. In the third year of the reign of Joakim, king of Juda, Nabuchodonosor, king of Babylon, came to Jerusalem, and besieged it.
+1:1. In the third year of the reign of Joakim, king of Juda,
+Nabuchodonosor, king of Babylon, came to Jerusalem, and besieged it.
 
 1:2. And the Lord delivered into his hands Joakim, the king of Juda, and part of the vessels of the house of God: and he carried them away into the land of Sennaar, to the house of his god, and the vessels he brought into the treasure house of his god.
 
@@ -57655,7 +57772,8 @@ A strong king.... Alexander.
 
 11:5. And the king of the south shall be strengthened, and one of his princes shall prevail over him, and he shall rule with great power: for his dominion shall be great.
 
-The king of the south.... Ptolemeus the son of Lagus, king of Egypt, which lies south of Jerusalem.—Ibid. One of his princes.... that is, one of Alexander’s princes, shall prevail over him: that is, shall be stronger than the king of Egypt. He speaks of Seleucus Nicator, king of Asia and Syria, whose successors are here called the kings of the north, because their dominions lay to the north in respect to Jerusalem.
+The king of the south.... Ptolemeus the son of Lagus, king of Egypt, which lies south of Jerusalem.—Ibid. One of his princes.... that is, one of Alexander’s princes, shall prevail over him: that is, shall be stronger than the king of Egypt. He speaks of Seleucus Nicator, king of Asia and Syria, whose successors are here called the kings of the north, because their dominions lay to the north in respect to
+Jerusalem.
 
 11:6. And after the end of years they shall be in league together: and the daughter of the king of the south shall come to the king of the north to make friendship, but she shall not obtain the strength of the arm, neither shall her seed stand: and she shall be given up, and her young men that brought her, and they that strengthened her in these times.
 
@@ -57942,7 +58060,8 @@ But both the one and the other are received by the Catholic Church: and were fro
 
 Daniel Chapter 14
 
-The history of Bel, and of the great serpent worshipped by the Babylonians.
+The history of Bel, and of the great serpent worshipped by the
+Babylonians.
 
 14:1. And Daniel was the king’s guest, and was honoured above all his friends.
 
@@ -59316,7 +59435,8 @@ Her wages.... That is, her donaries or presents offered to her idols: or the hir
 
 1:9. Because her wound is desperate, because it is come even to Juda, it hath touched the gate of my people, even to Jerusalem.
 
-It hath touched the gate, etc.... That is, the destruction of Samaria shall be followed by the invasion of my people of Juda, and the Assyrians shall come and lay all waste even to the confines of Jerusalem.
+It hath touched the gate, etc.... That is, the destruction of Samaria shall be followed by the invasion of my people of Juda, and the Assyrians shall come and lay all waste even to the confines of
+Jerusalem.
 
 1:10. Declare ye it not in Geth, weep ye not with tears: in the house of Dust sprinkle yourselves with dust.
 
@@ -59455,7 +59575,8 @@ The birth of Christ in Bethlehem: his reign and spiritual conquests.
 
 5:1. Now shalt thou be laid waste, O daughter of the robber: they have laid siege against us, with a rod shall they strike the cheek of the judge of Israel.
 
-Daughter of the robber.... Some understand this of Babylon; which robbed and pillaged the temple of God: others understand it of Jerusalem; by reason of the many rapines and oppressions committed there.
+Daughter of the robber.... Some understand this of Babylon; which robbed and pillaged the temple of God: others understand it of
+Jerusalem; by reason of the many rapines and oppressions committed there.
 
 5:2. And thou Bethlehem Ephrata, art a little one among the thousands of Juda, out of thee shall he come forth unto me that is to be the ruler in Israel: and his going forth is from the beginning, from the days of eternity.
 
@@ -59696,7 +59817,8 @@ The miserable destruction of Ninive.
 
 3:8. Art thou better than the populous Alexandria, that dwelleth among the rivers? waters are round about it: the sea is its riches: the waters are its walls.
 
-Populous Alexandria.... No-Ammon. A populous city of Egypt destroyed by the Chaldeans, and afterwards rebuilt by Alexander, and called Alexandria. Others suppose No-Ammon to be the same as Diospolis.
+Populous Alexandria.... No-Ammon. A populous city of Egypt destroyed by the Chaldeans, and afterwards rebuilt by Alexander, and called
+Alexandria. Others suppose No-Ammon to be the same as Diospolis.
 
 3:9. Ethiopia and Egypt were the strength thereof, and there is no end:
 Africa and the Libyans were thy helpers.
@@ -60901,7 +61023,8 @@ Divided his kingdom, etc.... This is otherwise related by Q. Curtius; though he 
 
 1:10. And they all put crowns upon themselves after his death, and their sons after them, many years; and evils were multiplied in the earth.
 
-1:11. And there came out of them a wicked root, Antiochus the Illustrious, the son of king Antiochus, who had been a hostage at Rome: and he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks.
+1:11. And there came out of them a wicked root, Antiochus the
+Illustrious, the son of king Antiochus, who had been a hostage at Rome: and he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks.
 
 Antiochus the Illustrius.... Epiphanes, the younger son of Antiochus the Great, who usurped the kingdom, to the prejudice of his nephew Demetrius, son of his elder brother Seleucus Philopater.—Ibid. Of the kingdom of the Greeks.... Counting, not from the beginning of the reign of Alexander, but from the first year of Seleucus Nicator.
 
@@ -60975,11 +61098,13 @@ An evil devil.... That is, an adversary watching constantly to do harm, as the e
 
 1:43. And king Antiochus wrote to all his kingdom, that all the people should be one: and every one should leave his own law.
 
-1:44. And all nations consented, according to the word of king Antiochus.
+1:44. And all nations consented, according to the word of king
+Antiochus.
 
 1:45. And many of Israel consented to his service, and they sacrificed to idols, and profaned the sabbath.
 
-1:46. And the king sent letters by the hands of messengers to Jerusalem, and to all the cities of Juda; that they should follow the law of the nations of the earth.
+1:46. And the king sent letters by the hands of messengers to
+Jerusalem, and to all the cities of Juda; that they should follow the law of the nations of the earth.
 
 1:47. And should forbid holocausts and sacrifices, and atonements to be made in the temple of God.
 
@@ -61582,7 +61707,8 @@ The fruitless repentance and death of Antiochus. His son comes against Judas wit
 
 6:3. So he came, and sought to take the city and to pillage it; but he was not able, because the design was known to them that were in the city.
 
-6:4. And they rose up against him in battle, and he fled away from thence, and departed with great sadness, and returned towards Babylonia.
+6:4. And they rose up against him in battle, and he fled away from thence, and departed with great sadness, and returned towards
+Babylonia.
 
 6:5. And whilst he was in Persia there came one that told him how the armies that were in the land of Juda were put to flight:
 
@@ -62023,7 +62149,8 @@ Bacchides is sent again into Judea: Judas fights against him with eight hundred 
 
 9:65. But Jonathan left his brother, Simon, in the city and went forth into the country, and came with a number of men,
 
-9:66. And struck Odares, and his brethren, and the children of Phaseron, in their tents, and he began to slay, and to increase in forces.
+9:66. And struck Odares, and his brethren, and the children of
+Phaseron, in their tents, and he began to slay, and to increase in forces.
 
 9:67. But Simon, and they that were with him, sallied out of the city, and burnt the engines,
 
@@ -62441,7 +62568,8 @@ Jonathan renews his league with the Romans and Lacedemonians. The forces of Deme
 
 12:30. And Jonathan pursued after them, but overtook them not: for they had passed the river Eleutherus.
 
-12:31. And Jonathan turned upon the Arabians, that are called Zabadeans: and he defeated them, and took the spoils of them.
+12:31. And Jonathan turned upon the Arabians, that are called
+Zabadeans: and he defeated them, and took the spoils of them.
 
 12:32. And he went forward, and came to Damascus, and passed through all that country.
 
@@ -62477,7 +62605,8 @@ Antiochus:
 
 12:47. But he kept with him three thousand men: of whom he sent two thousand into Galilee, and one thousand went with him.
 
-12:48. Now as soon as Jonathan entered into Ptolemais, they of Ptolemais shut the gates of the city, and took him: and all them that came in with him they slew with the sword.
+12:48. Now as soon as Jonathan entered into Ptolemais, they of
+Ptolemais shut the gates of the city, and took him: and all them that came in with him they slew with the sword.
 
 12:49. Then Tryphon sent an army and horsemen into Galilee, and into the great plain, to destroy all Jonathan’s company.
 
@@ -62858,7 +62987,8 @@ Cedron.... Otherwise called Gedon, the city that Cendebeus was fortifying.
 
 THE SECOND BOOK OF MACHABEES
 
-This second book of MACHABEES is not a continuation of the history contained in the first: nor does is come down so low as the first does: but relates many of the same facts more at large, and adds other remarkable particulars, omitted in the first book, relating to the state of the Jews, as well before as under the persecution of ANTIOCHUS. The author, who is not the same with that of the first book, has given (as we learn from chap. 2.20, etc.) a short abstract of what JASON of Cyrene had written in the five volumes, concerning JUDAS and his brethren. He wrote in Greek, and begins with two letters, sent by the Jews of Jerusalem to their brethren in Egypt.
+This second book of MACHABEES is not a continuation of the history contained in the first: nor does is come down so low as the first does: but relates many of the same facts more at large, and adds other remarkable particulars, omitted in the first book, relating to the state of the Jews, as well before as under the persecution of
+ANTIOCHUS. The author, who is not the same with that of the first book, has given (as we learn from chap. 2.20, etc.) a short abstract of what JASON of Cyrene had written in the five volumes, concerning JUDAS and his brethren. He wrote in Greek, and begins with two letters, sent by the Jews of Jerusalem to their brethren in Egypt.
 
 2 Machabees Chapter 1
 
@@ -63162,7 +63292,8 @@ Onias has recourse to the king. The ambition and wickedness of Jason and Menelau
 
 4:25. So having received the king’s mandate, he returned, bringing nothing worthy of the high priesthood: but having the mind of a cruel tyrant, and the rage of a savage beast.
 
-4:26. Then Jason, who had undermined his own brother, being himself undermined, was driven out a fugitive into the country of the Ammonites.
+4:26. Then Jason, who had undermined his own brother, being himself undermined, was driven out a fugitive into the country of the
+Ammonites.
 
 4:27. So Menelaus got the principality: but as for the money he had promised to the king, he took no care, when Sostratus, the governor of the castle, called for it.
 
@@ -63287,7 +63418,8 @@ That in Gazarim.... Viz., the temple of the Samaritans. And as they were origina
 
 6:3. And very bad was this invasion of evils, and grievous to all.
 
-6:4. For the temple was full of the riot and revellings of the Gentiles: and of men lying with lewd women. And women thrust themselves of their accord into the holy places, and brought in things that were not lawful.
+6:4. For the temple was full of the riot and revellings of the
+Gentiles: and of men lying with lewd women. And women thrust themselves of their accord into the holy places, and brought in things that were not lawful.
 
 6:5. The altar also was filled with unlawful things, which were forbidden by the laws.
 
@@ -63612,7 +63744,8 @@ The purification of the temple and city. Other exploits of Judas. His victory ov
 
 10:8. And they ordained by a common statute, and decree, that all the nation of the Jews should keep those days every year.
 
-10:9. And this was the end of Antiochus, that was called the Illustrious.
+10:9. And this was the end of Antiochus, that was called the
+Illustrious.
 
 10:10. But now we will repeat the acts of Eupator, the son of that wicked Antiochus, abridging the account of the evils that happened in the wars.
 
@@ -64146,7 +64279,8 @@ And Esron begot Aram.
 
 1:11. And Josias begot Jechonias and his brethren in the transmigration of Babylon.
 
-1:12. And after the transmigration of Babylon, Jechonias begot Salathiel. And Salathiel begot Zorobabel.
+1:12. And after the transmigration of Babylon, Jechonias begot
+Salathiel. And Salathiel begot Zorobabel.
 
 1:13. And Zorobabel begot Abiud. And Abiud begot Eliacim. And Eliacim begot Azor.
 
@@ -65353,7 +65487,8 @@ All his followers must deny themselves.
 
 16:11. Why do you not understand that it was not concerning bread I said to you: Beware of the leaven of the Pharisees and Sadducees?
 
-16:12. Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.
+16:12. Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and
+Sadducees.
 
 16:13. And Jesus came into the quarters of Cesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is?
 
@@ -65509,7 +65644,8 @@ Scandalize thee.... That is, cause thee to offend.
 
 18:20. For where there are two or three gathered together in my name, there am I in the midst of them.
 
-There am I in the midst of them.... This is understood of such assemblies only as are gathered in the name and authority of Christ; and in unity of the church of Christ. St. Cyprian, De Unitate Ecclesiae.
+There am I in the midst of them.... This is understood of such assemblies only as are gathered in the name and authority of Christ; and in unity of the church of Christ. St. Cyprian, De Unitate
+Ecclesiae.
 
 18:21. Then came Peter unto him and said: Lord, how often shall my brother offend against me, and I forgive him? till seven times?
 
@@ -66354,7 +66490,8 @@ And last of all there came two false witnesses:
 
 26:70. But he denied before them all, saying: I know not what thou sayest.
 
-26:71. And as he went out of the gate, another maid saw him; and she saith to them that were there: This man also was with Jesus of Nazareth.
+26:71. And as he went out of the gate, another maid saw him; and she saith to them that were there: This man also was with Jesus of
+Nazareth.
 
 26:72. And again he denied with an oath: I know not the man.
 
@@ -68321,7 +68458,8 @@ Luke Chapter 3
 
 John’s mission and preaching. Christ is baptized by him.
 
-3:1. Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina:
+3:1. Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of
+Trachonitis, and Lysanias tetrarch of Abilina:
 
 3:2. Under the high priests Annas and Caiphas: the word of the Lord was made unto John, the son of Zachary, in the desert.
 
@@ -69114,7 +69252,8 @@ He rejoiced in the Holy Ghost.... That is, according to his humanity he rejoiced
 
 10:29. But he willing to justify himself, said to Jesus: And who is my neighbour?
 
-10:30. And Jesus answering, said: A certain man went down from Jerusalem to Jericho and fell among robbers, who also stripped him and having wounded him went away, leaving him half dead.
+10:30. And Jesus answering, said: A certain man went down from
+Jerusalem to Jericho and fell among robbers, who also stripped him and having wounded him went away, leaving him half dead.
 
 10:31. And it chanced, that a certain priest went down the same way: and seeing him, passed by.
 
@@ -69455,7 +69594,8 @@ Depart, and get thee hence, for Herod hath a mind to kill thee.
 
 13:32. And he said to them: Go and tell that fox: Behold, I cast out devils and do cures, to-day and to-morrow, and the third day I am consummated.
 
-13:33. Nevertheless, I must walk to-day and to-morrow and the day following, because it cannot be that a prophet perish, out of Jerusalem.
+13:33. Nevertheless, I must walk to-day and to-morrow and the day following, because it cannot be that a prophet perish, out of
+Jerusalem.
 
 13:34. Jerusalem, Jerusalem, that killest the prophets; and stonest them that are sent to thee, how often would I have gathered thy children as the bird doth her brood under her wings, and thou wouldest not?
 
@@ -70834,7 +70974,8 @@ Christ talks with the Samaritan woman. He heals the ruler’s son.
 
 4:19. The woman saith to him: Sir, I perceive that thou art a prophet.
 
-4:20. Our fathers adored on this mountain: and you say that at Jerusalem is the place where men must adore.
+4:20. Our fathers adored on this mountain: and you say that at
+Jerusalem is the place where men must adore.
 
 This mountain.... Garizim, where the Samaritans had their schismatical temple.
 
@@ -72294,7 +72435,8 @@ Take him you, and crucify him: for I find no cause in him.
 
 19:12. And from henceforth Pilate sought to release him. But the Jews cried out, saying: If thou release this man, thou art not Caesar’s friend. For whosoever maketh himself a king speaketh against Caesar.
 
-19:13. Now when Pilate had heard these words, he brought Jesus forth and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha.
+19:13. Now when Pilate had heard these words, he brought Jesus forth and sat down in the judgment seat, in the place that is called
+Lithostrotos, and in Hebrew Gabbatha.
 
 19:14. And it was the parasceve of the pasch, about the sixth hour: and he saith to the Jews: Behold your king.
 
@@ -72818,7 +72960,8 @@ And the young men coming in found her dead: and carried her out and buried her b
 
 5:11. And there came great fear upon the whole church and upon all that heard these things.
 
-5:12. And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch.
+5:12. And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in
+Solomon’s porch.
 
 5:13. But of the rest no man durst join himself unto them: but the people magnified them.
 
@@ -73571,7 +73714,8 @@ I will give you the holy, etc.... These are the words of the prophet Isaias, 55.
 
 13:49. And the word of the Lord was published throughout the whole country.
 
-13:50. But the Jews stirred up religious and honourable women and the chief men of the city: and raised persecution against Paul and Barnabas: and cast them out of their coasts.
+13:50. But the Jews stirred up religious and honourable women and the chief men of the city: and raised persecution against Paul and
+Barnabas: and cast them out of their coasts.
 
 13:51. But they, shaking off the dust of their feet against them, came to Iconium.
 
@@ -73669,7 +73813,8 @@ And they caused great joy to all the brethren.
 15:13. And after they had held their peace, James answered, saying:
 Men, brethren, hear me.
 
-15:14. Simon hath related how God first visited to take of the Gentiles, a people to his name.
+15:14. Simon hath related how God first visited to take of the
+Gentiles, a people to his name.
 
 15:15. And to this agree the words of the prophets, as it is written:
 
@@ -74834,7 +74979,8 @@ He declares who are the true Jews.
 
 2:23. Thou, that makest thy boast of the law, by transgression of the law dishonourest God.
 
-2:24. (For the name of God through you is blasphemed among the Gentiles, as it is written.)
+2:24. (For the name of God through you is blasphemed among the
+Gentiles, as it is written.)
 
 2:25. Circumcision profiteth indeed, if thou keep the law: but if thou be a transgressor of the law, thy circumcision is made uncircumcision.
 
@@ -75727,7 +75873,8 @@ He concludes with salutations, bidding them beware of all that should oppose the
 
 16:14. Salute Asyncritus, Phlegon, Hermas, Patrobas, Hermes: and the brethren that are with them.
 
-16:15. Salute Philologus and Julia, Nereus and his sister, and Olympias: and all the saints that are with them.
+16:15. Salute Philologus and Julia, Nereus and his sister, and
+Olympias: and all the saints that are with them.
 
 16:16. Salute one another with an holy kiss. All the churches of Christ salute you.
 
@@ -76330,7 +76477,8 @@ One bread.... or, as it may be rendered, agreeably both to the Latin and Greek, 
 
 1 Corinthians Chapter 11
 
-Women must have a covering over their heads. He blameth the abuses of their love feasts and upon that occasion treats of the Blessed Sacrament.
+Women must have a covering over their heads. He blameth the abuses of their love feasts and upon that occasion treats of the Blessed
+Sacrament.
 
 11:1. Be ye followers of me, as I also am of Christ.
 
@@ -76742,7 +76890,8 @@ Of collection of alms. Admonitions and salutations.
 
 16:4. And if it be meet that I also go, they shall go with me.
 
-16:5. Now I will come to you, when I shall have passed through Macedonia. For I shall pass through Macedonia.
+16:5. Now I will come to you, when I shall have passed through
+Macedonia. For I shall pass through Macedonia.
 
 16:6. And with you perhaps I shall abide, or even spend the winter: that you may bring me on my way whithersoever I shall go.
 
@@ -79316,7 +79465,8 @@ An evangelist ... a diligent preacher of the gospel.
 
 4:8. As to the rest, there is laid up for me a crown of justice which the Lord the just judge will render to me in that day: and not only to me, but to them also that love his coming. Make haste to come to me quickly.
 
-4:9. For Demas hath left me, loving this world, and is gone to Thessalonica:
+4:9. For Demas hath left me, loving this world, and is gone to
+Thessalonica:
 
 4:10. Crescens into Galatia, Titus into Dalmatia.
 
@@ -79697,7 +79847,8 @@ The office of a high priest. Christ is our high priest.
 
 5:9. And being consummated, he became, to all that obey him, the cause of eternal salvation:
 
-5:10. Called by God a high priest, according to the order of Melchisedech.
+5:10. Called by God a high priest, according to the order of
+Melchisedech.
 
 5:11. Of whom we have much to say and hard to be intelligibly uttered: because you are become weak to hear.
 
@@ -80880,7 +81031,8 @@ Amen.
 
 THE FIRST EPISTLE OF ST. JOHN THE APOSTLE
 
-The same vein of divine love and charity towards our neighbour, which runs throughout the Gospel written by the beloved disciple and Evangelist, St. John, is found also in his Epistles. He confirms the two principal mysteries of faith: The mystery of the Trinity and the mystery of the incarnation of Jesus Christ the Son of God. The sublimity and excellence of the evangelical doctrine he declares: And this commandment we have from God, that he, who loveth God, love also his brother (chap. 4,21). And again: For this is the charity of God, that we keep his commandments, and: His commandments are not heavy (chap. 5,3). He shews how to distinguish the children of God from those of the devil: marks out those who should be called Antichrists: describes the turpitude and gravity of sin. Finally, he shews how the sinner may hope for pardon. It was written, according to Baronius’ account, sixty-six years after our Lord’s Ascension.
+The same vein of divine love and charity towards our neighbour, which runs throughout the Gospel written by the beloved disciple and
+Evangelist, St. John, is found also in his Epistles. He confirms the two principal mysteries of faith: The mystery of the Trinity and the mystery of the incarnation of Jesus Christ the Son of God. The sublimity and excellence of the evangelical doctrine he declares: And this commandment we have from God, that he, who loveth God, love also his brother (chap. 4,21). And again: For this is the charity of God, that we keep his commandments, and: His commandments are not heavy (chap. 5,3). He shews how to distinguish the children of God from those of the devil: marks out those who should be called Antichrists: describes the turpitude and gravity of sin. Finally, he shews how the sinner may hope for pardon. It was written, according to Baronius’ account, sixty-six years after our Lord’s Ascension.
 
 1 John Chapter 1
 
@@ -82209,7 +82361,8 @@ The first heaven and the first earth was gone ... being changed, not as to their
 
 21:5. And he that sat on the throne, said: Behold, I make all things new. And he said to me: Write. For these words are most faithful and true.
 
-21:6. And he said to me: It is done. I am Alpha and Omega: the Beginning and the End. To him that thirsteth, I will give of the fountain of the water of life, freely.
+21:6. And he said to me: It is done. I am Alpha and Omega: the
+Beginning and the End. To him that thirsteth, I will give of the fountain of the water of life, freely.
 
 21:7. He that shall overcome shall possess these things. And I will be his God: and he shall be my son.
 
@@ -82335,9 +82488,12 @@ AND Iosias made a Pasch in Ierusalem to our Lord & immolated the Phase the fourt
 
 CHAP. II.
 
-Cyrus king of Persia permitteth the Iewes to returne into their countrie: 10. and deliuereth to them the holie vessels, which Nabuchodonosor had taken from the temple. 16. Certaine aduersaries writing to king Artaxerxes, hinder those that would repayre the ruines of Ierusalem.
+Cyrus king of Persia permitteth the Iewes to returne into their countrie: 10. and deliuereth to them the holie vessels, which
+Nabuchodonosor had taken from the temple. 16. Certaine aduersaries writing to king Artaxerxes, hinder those that would repayre the ruines of Ierusalem.
 
-CYRVS king of the Persians reigning for the accomplishment of the word of our Lord by the mouth of Ieremie, (2 Par 36:22 / 1 Esd 1:1 / 1 Esd 6:3 / Jer 25:12 / Jer 29:10 / Dan 9:2) 2 our Lord raysed vp the spirit of Cyrus king of / the Persians, and he proclaymed in al his kingdomes, and that by writing, 3 saying: Thus sayth Cyrus king of the Persians: The Lord of Israel, the high Lord, hath made me king ouer the whole earth. 4 and hath signified to me to build him a house in Ierusalem, which is in Iurie. 5 If there be any of your kinred, his Lord goe vp with him into Ierusalem. 6 Whosoeuer therefore dwel about the places, let them helpe them that are in the same place, in gold and siluer, 7 in giftes, with horses, and beastes, and with other thinges which by vowes are added into the temple of our Lord, which is in Ierusalem. 8 And the princes of the tribes, of the villages and of Iurie, of the tribe of Beniamin, & the Priestes, and the Leuites standing vp, whom our Lord moued to goe vp, and to build the house of our Lord which is in Ierusalem, and they that were round about them, 9 did helpe them with al their gold and siluer, and beastes, and manie whose minde was stirred vp, with many vowes. 10 And Cyrus the king brought forth the sacred vessel of our Lord, which Nabuchodonosor the king of Babylon transported out of Ierusalem, and consecrated them to his Idol. 11 And Cyrus the king of Persians bringing them forth, deliuered them to Mithridatus, who was ouer his treasures. 12 And by him they were deliuered to Salmanasar president of Iurie. 13 And of these this was the number: Cuppes for libamentes of siluer two thousand foure hundred, basens of siluer thirtie: phials of gold thirtie, also of siluer two thousand foure hundred: and other vessels a thousand. 14 and al the vessels of gold and siluer, were fiue thousand eight hundred sixtie. 15 And they were numbered to Salmanasar together with them, that came out of the captiuite of Babylon into Ierusalem. 16 But in the times of Artaxerxes king of the Persians, there wrote to him of them that dwelt in Iurie and Ierusalem, Balsamus, and Mithridatus, and Sabellius, and Rathimus, Balthemus, Sabellius scribe, and the rest dweling in Samaria, and other places the epistle folowing to king Artaxerxes. (1 Esd 4:7) 17 SIR, thy seruantes Rathimus ouer occurrentes, and Sabellius the scribe, and the other iudges of thy court in Caelesyria, and Phenice. 18 And now be it knowen to our Lord the king, that Iewes came vp from you to vs, coming into Ierusalem a rebellious, & very naughty citie, do build the fornaces thereof, and set vp the walles, and rayse the temple. 19 And if this citie, and the walles shal be finished, they wil not onlie not abyde to pay tributes, but also wil resist the kinges. 20 And because that is in doing about the temple, we thought it should doe wel not to neglect this same thing: 21 but to make it knowen to our Lord the king, that if it shal seme good, o king it may be sought in the bookes of thy fathers, 22 and thou shalt find in the recordes, thinges writen of these, and thou shalt know that this citie hath bene rebellious, and trubling kinges, and cities, 23 and the Iewes rebelles, & making battels in it from time out of mind, for the which cause this citie was made desolate. 24 Now therfore we doe thee to vnderstand, Lord king, that if this citie shal be built, and the walles therof shal be erected, there wil be no comming downe for thee into Caelesyria, & Phenice. 25 Then wrote the king to Rathimus, the writer of the occurrentes, and to Balthemus, and to Sabellius the scribe, and to the rest ioyned with them, and to the dwellers in Syria, and Phenice, as foloweth: 26 I haue read the epistle that you sent me. I commanded therfore search to be made, & it was found that the same citie is from the beginning rebellious to kinges, 27 and the men rebelles, and making battels in it, & there were most valient kinges ruling in Ierusalem, and exacting tributes in Caelesyria, & Phenice. 28 Now therfore I haue geuen commandment to forbid those men to build the citie, and to stay them that nothing be done more then is: 29 and that they proceeded not farder, wherof are euils, so that there may be truble brougt vpon the kinges. 30 Then these things being read which were writen of king Artaxerxes, Rathimus, and Sabellius the scribe, and they that were apointed with them ioyning together in hast came to Ierusalem with a troupe of horsemen, and multitude, & companie: 31 and they begane to forbid the builders, and they ceased from building of the temple in Ierusalem, til in the second yeare of the reigne of Darius king of the Persians.
+CYRVS king of the Persians reigning for the accomplishment of the word of our Lord by the mouth of Ieremie, (2 Par 36:22 / 1 Esd 1:1 / 1 Esd 6:3 / Jer 25:12 / Jer 29:10 / Dan 9:2) 2 our Lord raysed vp the spirit of Cyrus king of / the
+Persians, and he proclaymed in al his kingdomes, and that by writing, 3 saying: Thus sayth Cyrus king of the Persians: The Lord of Israel, the high Lord, hath made me king ouer the whole earth. 4 and hath signified to me to build him a house in Ierusalem, which is in Iurie. 5 If there be any of your kinred, his Lord goe vp with him into Ierusalem. 6 Whosoeuer therefore dwel about the places, let them helpe them that are in the same place, in gold and siluer, 7 in giftes, with horses, and beastes, and with other thinges which by vowes are added into the temple of our Lord, which is in Ierusalem. 8 And the princes of the tribes, of the villages and of Iurie, of the tribe of Beniamin, & the Priestes, and the Leuites standing vp, whom our Lord moued to goe vp, and to build the house of our Lord which is in Ierusalem, and they that were round about them, 9 did helpe them with al their gold and siluer, and beastes, and manie whose minde was stirred vp, with many vowes. 10 And Cyrus the king brought forth the sacred vessel of our Lord, which Nabuchodonosor the king of Babylon transported out of Ierusalem, and consecrated them to his Idol. 11 And Cyrus the king of Persians bringing them forth, deliuered them to Mithridatus, who was ouer his treasures. 12 And by him they were deliuered to Salmanasar president of Iurie. 13 And of these this was the number: Cuppes for libamentes of siluer two thousand foure hundred, basens of siluer thirtie: phials of gold thirtie, also of siluer two thousand foure hundred: and other vessels a thousand. 14 and al the vessels of gold and siluer, were fiue thousand eight hundred sixtie. 15 And they were numbered to Salmanasar together with them, that came out of the captiuite of Babylon into Ierusalem. 16 But in the times of Artaxerxes king of the Persians, there wrote to him of them that dwelt in Iurie and Ierusalem, Balsamus, and Mithridatus, and Sabellius, and Rathimus, Balthemus, Sabellius scribe, and the rest dweling in Samaria, and other places the epistle folowing to king Artaxerxes. (1 Esd 4:7) 17 SIR, thy seruantes Rathimus ouer occurrentes, and Sabellius the scribe, and the other iudges of thy court in Caelesyria, and Phenice. 18 And now be it knowen to our Lord the king, that Iewes came vp from you to vs, coming into Ierusalem a rebellious, & very naughty citie, do build the fornaces thereof, and set vp the walles, and rayse the temple. 19 And if this citie, and the walles shal be finished, they wil not onlie not abyde to pay tributes, but also wil resist the kinges. 20 And because that is in doing about the temple, we thought it should doe wel not to neglect this same thing: 21 but to make it knowen to our Lord the king, that if it shal seme good, o king it may be sought in the bookes of thy fathers, 22 and thou shalt find in the recordes, thinges writen of these, and thou shalt know that this citie hath bene rebellious, and trubling kinges, and cities, 23 and the Iewes rebelles, & making battels in it from time out of mind, for the which cause this citie was made desolate. 24 Now therfore we doe thee to vnderstand, Lord king, that if this citie shal be built, and the walles therof shal be erected, there wil be no comming downe for thee into Caelesyria, & Phenice. 25 Then wrote the king to Rathimus, the writer of the occurrentes, and to Balthemus, and to Sabellius the scribe, and to the rest ioyned with them, and to the dwellers in Syria, and Phenice, as foloweth: 26 I haue read the epistle that you sent me. I commanded therfore search to be made, & it was found that the same citie is from the beginning rebellious to kinges, 27 and the men rebelles, and making battels in it, & there were most valient kinges ruling in Ierusalem, and exacting tributes in
+Caelesyria, & Phenice. 28 Now therfore I haue geuen commandment to forbid those men to build the citie, and to stay them that nothing be done more then is: 29 and that they proceeded not farder, wherof are euils, so that there may be truble brougt vpon the kinges. 30 Then these things being read which were writen of king Artaxerxes, Rathimus, and Sabellius the scribe, and they that were apointed with them ioyning together in hast came to Ierusalem with a troupe of horsemen, and multitude, & companie: 31 and they begane to forbid the builders, and they ceased from building of the temple in Ierusalem, til in the second yeare of the reigne of Darius king of the Persians.
 
 CHAP. III.
 
@@ -82351,7 +82507,8 @@ The second prayseth the excellencie of a king: 13. The third (which is Zorobabel
 VVhich is so approued, and he is rewarded. 42. The king moreouer at his request restoreth the holie vessels of the temple, and granteth meanes to build the citie of Ierusalem, and the temple.
 
 AND the next began to speake, he that spake of the strength of a king. 2 O ye men doe not the men excel, which obteyne land and sea, and al thinges that are in them? 3 But a king excelleth aboue al thinges, and hath dominion ouer them: and euerie thing whatsoeuer he shal say to them, they doe. 4 And if he send them to warryers, they goe, and throw downe mountaines, and the walles, and towers. 5 They kil, and are killed: and the kinges word they transgresse not. For if they shal ouercome, they bring to the king al thinges whatsoeuer they haue taken for a praye. 6 In like maner also al others, for so many as are not souldiars, nor fight, but til the ground: when they shal reape, againe they bring tributes to the king. 7 And he being one onlie if he say:
-Kil ye, they kil: say he: forgeue, the forgeue. 8 say he: strike: they strike: say he, destroy, they destroy: say he build, they build. 9 say he, cut downe, they cut downe, say he plant, they plant: 10 and al the people, & potestates here him, and beside this he sitteth downe, and drinketh, and sleepeth. 11 And others gard him round about, and can not goe euerie one, and doe their owne workes, but at a word are obedient to him. 12 O ye men, how doth not a king excel that is so renowmed? And he held his peace. 13 The third that spake of wemen and truth, this is Zorobabel, began to speake. 14 O ye men, not the great king, & many men, neither is it wine that dothe excel. Who is it then that hath the dominion of them? 15 Haue not wemen brought forth the king, and al the people, that ruleth ouer land & sea: 16 and were they not borne of them, and did not they bring vp them which planted the vineyardes, whereof wine is made? 17 And they make the garmentes of al men, & they doe honor to al men, and men can not be separed from wemen. 18 If they haue gathered gold and siluer, and euerie beutiful thing, & see a woman comelie and fayre, 19 leauing al these thinges they fixe their looke vpon her, & with open mouth beholde her, and allure her more then gold and siluer, and euerie precious thing. 20 Man forsaketh his father that brought him vp, and his countrie, and ioyneth himself to a woman. 21 And with a woman he refresheth his soul: and neither doth he remember father, nor mother, nor countrie. 22 And hereby you must know that wemen rule ouer you. Are you not sorie? 23 And a man taketh his sword, & goeth into the way to commit theftes and murders, & to sayle seas & riuers, 24 and seeth a lyon, and goeth in darkenes: and when he hath committed theft, and fraude, and spoyles, he bringeth it to his beloued. 25 And againe, man loueth his wife more then father or mother. 26 And many haue become madde for their wiues: and haue been made bondmen for them: 27 and many haue perished and bene slayne, and haue sinned for wemen. 28 And now beleue me, that the king is great in his powre: because al countries are afrayd to touch him. 29 Neuertheles I saw Apemes the daughter of Bezaces the concubine of a meruelous king, sitting by the king at his right hand, 30 and taking of the crowne from his head, and putting it vpon her self, and with the palme of her left hand she stroke the king. 31 And beside these thinges he with open mouth beheld her: and if she smiled he laugheth, and if she be angrie with him, he flattereth, til he be reconciled to her fauour. 32 O ye men, why are not wemen stronger? Great is the earth, and high is the heauen: who doeth these thinges? 33 And then the king and they that weare purple looked one vpon an other. And he began to speake of truth. 34 O ye men, are not wemen strong? The earth is great and heauen is high: & the swift course of the sunne turneth the heauen round into his place in one day. 35 Is not he magnifical that doth these thinges, and the truth great, and stronger aboue al thinges? 36 Al the earth calleth vpon the truth, heauen also blesseth it, and al workes are moued, and tremble at it, and there is not any thing with it vniust. 37 Wine is vniust, the king is vniust, wemen are vniust, al the sonnes of men are vniust, and al their workes are vniust, and in them is not truth, and they shal perish in their iniquitie: 38 and truth abydeth, and groweth strong for euer, and liueth, and preuayleth for euer and euer. 39 Neither is there with it acception of persons, nor differences: but the thinges that are iust it doth to al men, to the vniust and malignant, and al men are wel pleased in the workes thereof. 40 And there is no vniust thing in the iudgement therof, but strength, and reigne, and power, and maiestie of worldes. Blessed be the God of truth. 41 And he left speaking. And al the people cryed, and sayd: Great is truth and it preuaileth. 42 Then the king sayd to him: Aske, if thou wilt any more, then the thinges that are writen, and I wil geue it thee, according as thou art found wiser then thy neighbours, & thou shalt sitte next to me, and shalt be called my cosin. 43 Then sayd he to the king: Be midful of thy vow, which thou hast vowed, to build Ierusalem in the day that thou didst receiue the kingdom: 44 and to send backe al the vessels that were taken out of Ierusalem, which Cyrus separated, when he sacked Babylon, and would haue sent them backe thither. 45 And thou hast vowed to build the temple, which the Idumeians burnt, when Iurie was destroyed of the Chaldees. 46 And now this is that which I aske Lord, & which I desire, this is the maiestie which I desire of thee, that thou performe the vowe which thou hast vowed to the king of heauen by thy mouth. 47 Then Darius the king rising vp, kissed him: and wrote letters to al the officers, and ouerseers, and them that weare purple, that they should conduct him, and them that were with him, al going vp to build Ierusalem. 48 And to al the ouerseers that were in Syria, and Phoenice, and Libanus he wrote letters, that they should draw Ceder trees from Libanus into Ierusalem, to build the citie with them. 49 And he wrote to al the Iewes which went vp from the kingdome into Iurie for libertie, euerie mightie man, & magistrate, & ouerseer not to come vpon them to their gates, 50 and al the countrie which they had obtayned to be free vnto them, & that the Idumeians leaue the castels which they possesse of the Iewes, 51 and to the building of the temple to geue euerie yeare twentie talentes vntil it were throughly built: 52 & vpon the altars to burne holocausts dayly, as they haue commandment: to offer other ten talentes euery yeare, 53 & to al that go forth from Babylon to build the citie, that there should be libertie as wel to them as to their children, and to al the priestes that goe before. 54 And he wrote a quantitie also, and commanded the sacred stole to be geuen, wherein they should serue; 55 and to the Leuites he wrote to geue preceptes, vntil the day wherein the house shal be finished, and Ierusalem builded. 56 And to al that kepe the citie, he wrote portions and wages to be geuen to them. 57 And he sent away al the vessels whatsoeuer Cyrus had separated from Babylon, and al thinges whatsoeuer Cyrus sayd, he also commanded to be donne, and to be sent to Ierusalem. 58 And when that yong man was gone forth, lyfting vp his face toward Ierusalem, he blessed the king of heauen, 59 & sayd: Of thee is victorie, and of thee is wisdome, and glorie. And I am thy seruant. 60 Blessed art thou which hast geuen me wisedom, and I wil confesse to thee Lord God of our fathers. 61 And he toke the letters, and went into Babylon. And he came, and told al his brethren that were in Babylon: 62 and they blessed the God of their fathers, because he gaue them remission and refreshing, 63 that they should goe vp and build Ierusalem, and the temple wherein his name was renowmed, and they reioyced with musike and ioy seuen dayes.
+Kil ye, they kil: say he: forgeue, the forgeue. 8 say he: strike: they strike: say he, destroy, they destroy: say he build, they build. 9 say he, cut downe, they cut downe, say he plant, they plant: 10 and al the people, & potestates here him, and beside this he sitteth downe, and drinketh, and sleepeth. 11 And others gard him round about, and can not goe euerie one, and doe their owne workes, but at a word are obedient to him. 12 O ye men, how doth not a king excel that is so renowmed? And he held his peace. 13 The third that spake of wemen and truth, this is Zorobabel, began to speake. 14 O ye men, not the great king, & many men, neither is it wine that dothe excel. Who is it then that hath the dominion of them? 15 Haue not wemen brought forth the king, and al the people, that ruleth ouer land & sea: 16 and were they not borne of them, and did not they bring vp them which planted the vineyardes, whereof wine is made? 17 And they make the garmentes of al men, & they doe honor to al men, and men can not be separed from wemen. 18 If they haue gathered gold and siluer, and euerie beutiful thing, & see a woman comelie and fayre, 19 leauing al these thinges they fixe their looke vpon her, & with open mouth beholde her, and allure her more then gold and siluer, and euerie precious thing. 20 Man forsaketh his father that brought him vp, and his countrie, and ioyneth himself to a woman. 21 And with a woman he refresheth his soul: and neither doth he remember father, nor mother, nor countrie. 22 And hereby you must know that wemen rule ouer you. Are you not sorie? 23 And a man taketh his sword, & goeth into the way to commit theftes and murders, & to sayle seas & riuers, 24 and seeth a lyon, and goeth in darkenes: and when he hath committed theft, and fraude, and spoyles, he bringeth it to his beloued. 25 And againe, man loueth his wife more then father or mother. 26 And many haue become madde for their wiues: and haue been made bondmen for them: 27 and many haue perished and bene slayne, and haue sinned for wemen. 28 And now beleue me, that the king is great in his powre: because al countries are afrayd to touch him. 29 Neuertheles I saw Apemes the daughter of Bezaces the concubine of a meruelous king, sitting by the king at his right hand, 30 and taking of the crowne from his head, and putting it vpon her self, and with the palme of her left hand she stroke the king. 31 And beside these thinges he with open mouth beheld her: and if she smiled he laugheth, and if she be angrie with him, he flattereth, til he be reconciled to her fauour. 32 O ye men, why are not wemen stronger? Great is the earth, and high is the heauen: who doeth these thinges? 33 And then the king and they that weare purple looked one vpon an other. And he began to speake of truth. 34 O ye men, are not wemen strong? The earth is great and heauen is high: & the swift course of the sunne turneth the heauen round into his place in one day. 35 Is not he magnifical that doth these thinges, and the truth great, and stronger aboue al thinges? 36 Al the earth calleth vpon the truth, heauen also blesseth it, and al workes are moued, and tremble at it, and there is not any thing with it vniust. 37 Wine is vniust, the king is vniust, wemen are vniust, al the sonnes of men are vniust, and al their workes are vniust, and in them is not truth, and they shal perish in their iniquitie: 38 and truth abydeth, and groweth strong for euer, and liueth, and preuayleth for euer and euer. 39 Neither is there with it acception of persons, nor differences: but the thinges that are iust it doth to al men, to the vniust and malignant, and al men are wel pleased in the workes thereof. 40 And there is no vniust thing in the iudgement therof, but strength, and reigne, and power, and maiestie of worldes. Blessed be the God of truth. 41 And he left speaking. And al the people cryed, and sayd: Great is truth and it preuaileth. 42 Then the king sayd to him: Aske, if thou wilt any more, then the thinges that are writen, and I wil geue it thee, according as thou art found wiser then thy neighbours, & thou shalt sitte next to me, and shalt be called my cosin. 43 Then sayd he to the king: Be midful of thy vow, which thou hast vowed, to build Ierusalem in the day that thou didst receiue the kingdom: 44 and to send backe al the vessels that were taken out of Ierusalem, which Cyrus separated, when he sacked Babylon, and would haue sent them backe thither. 45 And thou hast vowed to build the temple, which the Idumeians burnt, when Iurie was destroyed of the Chaldees. 46 And now this is that which I aske Lord, & which I desire, this is the maiestie which I desire of thee, that thou performe the vowe which thou hast vowed to the king of heauen by thy mouth. 47 Then Darius the king rising vp, kissed him: and wrote letters to al the officers, and ouerseers, and them that weare purple, that they should conduct him, and them that were with him, al going vp to build Ierusalem. 48 And to al the ouerseers that were in Syria, and Phoenice, and Libanus he wrote letters, that they should draw Ceder trees from Libanus into Ierusalem, to build the citie with them. 49 And he wrote to al the Iewes which went vp from the kingdome into Iurie for libertie, euerie mightie man, & magistrate, & ouerseer not to come vpon them to their gates, 50 and al the countrie which they had obtayned to be free vnto them, & that the Idumeians leaue the castels which they possesse of the Iewes, 51 and to the building of the temple to geue euerie yeare twentie talentes vntil it were throughly built: 52 & vpon the altars to burne holocausts dayly, as they haue commandment: to offer other ten talentes euery yeare, 53 & to al that go forth from Babylon to build the citie, that there should be libertie as wel to them as to their children, and to al the priestes that goe before. 54 And he wrote a quantitie also, and commanded the sacred stole to be geuen, wherein they should serue; 55 and to the Leuites he wrote to geue preceptes, vntil the day wherein the house shal be finished, and Ierusalem builded. 56 And to al that kepe the citie, he wrote portions and wages to be geuen to them. 57 And he sent away al the vessels whatsoeuer Cyrus had separated from Babylon, and al thinges whatsoeuer Cyrus sayd, he also commanded to be donne, and to be sent to Ierusalem. 58 And when that yong man was gone forth, lyfting vp his face toward Ierusalem, he blessed the king of heauen, 59 & sayd: Of thee is victorie, and of thee is wisdome, and glorie. And I am thy seruant. 60 Blessed art thou which hast geuen me wisedom, and I wil confesse to thee Lord God of our fathers. 61 And he toke the letters, and went into Babylon. And he came, and told al his brethren that were in Babylon: 62 and they blessed the God of their fathers, because he gaue them remission and refreshing, 63 that they should goe vp and build
+Ierusalem, and the temple wherein his name was renowmed, and they reioyced with musike and ioy seuen dayes.
 
 CHAP. V.
 
@@ -82359,31 +82516,38 @@ Those that returned from captiuitie of Bablyon into Ierusalem, and Iurie, are re
 
 AFTER these thinges there were chosen, to goe vp the princes of townes by their houses, and tribes, and their wiues, and their sonnes and daughters, and their men seruantes and wemen seruantes, and their cattel. (1 Esd 2:1) 2 And Darius the king sent together with them a thousand horsmen, til they conducted them to Ierusalem with peace, & with musicke & with tymbrels, and shaulmes: 3 and al the brethren were playing, and he made them goe vp together with them. 4 And these are the names of the men that went vp by their townes according to tribes, and according to the portion of their principalitie. 5 Priestes: The children of Phinees, the sonne of Aaron, Iesus the sonne of Iosedec, Ioacim the sonne of Zorobabel, the sonne of Salatheil of the house of Dauid, of the progenie of Phares, of the tribe of Iuda. 6 Who spake vnder Darius king of the Persians the meruelous wordes in the second yeare of his reigne the first moneth Nisan. 7 And they are these, that of Iurie came vp from the captiuitie of the transmigration, whom Nabuchodonosor the king of Babylon transported into Babylon, and returned into Ierusalem. (1 Esd 2:2 / 2 Esd 7:6) 8 And euerie one sought a part of Iurie according to his owne citie, they that came with Zorobabel, and Iesus, Nehemias, Areores, Elimeo, Emmanio, Mardocheo, Beelsuro, Mechpsatochor, Olioro, Emonia one of their princes. 9 And the number of them of the same nation, of their rulers the children of Phares, two thousand an hundred seuentie two: 10 The children of Ares, three thousand an hundred fiftie seuen: 11 The children of Phoemo, an hundred fourtie two: in the children of Iesus and Ioabes, a thousand three hundred two: 12 the children of Demu, two thousand foure hundred seuentie: the children of Choraba, two hundred fiue: the children of Banica, an hundred sixtie eight, 13 the children of Bebech, foure hundred three: the children of Archad, foure hundred twentie seuen: 14 the children of Cham, thirtie seuen: the children of Zoroar, two thousand sixtie seuen: the children of Adin, foure hundred sixtie one: 15 the children of Aderectes, an hundred eight: the children of Ciaso and Zelas an hundred seuen: the children of Azoroc, foure hundred thirtie nine: 16 the children of Iedarbone, an hundred thirtie two: the children of Ananias, an hundred thirtie: the children of Asoni, ninetie: 17 the children of Marsar, foure hundred twentie two: the children of Zabarus, nintie fiue: the children of Sepolemon, an hundred twentie three: 18 the children of Nepopas, fiftie fiue: the children of Hechanatus, an hundred fiftie eight: the children of Cebethamus, an hundred thirite two: 19 the children of Crearpatros, which are of Enocadie and Modia, foure hundred twentie three: they of Gramas and Babea, an hundred twentie one. 20 They of Besselon, and Ceagge, sixtie fiue: they of Bastraro, an hundred twentie two: 21 they of Bechenobes, fiftie fiue: the children of Liptis, an hundred fiftie fiue: the children of Labonni, three hundred fiftie seuen: 22 the children of Sichem, three hundred seuentie: the children of Suadon, & Cliomus, three hundred seuentie eight: 23 the children of Ericus, two thousand an hundred fourtie fiue: the children of Anaas, three hundred seuentie.
 The priestes: 24 the children of Ieddus, the sonne of Euther, the sonne of Eliasib, three hundred seuenty two: the children of Emerus, two hundred fiftie two: 25 the children of Phasurius, three hundred fiftie seuen the children of Caree, two hundred twentie seuen. 26 The Leuites:
-The children of Iesus in Caduhel, and Bamis, and Serebias, and Edias, seuentie foure, the whole number from the twelfth yeare, thiritie thousand foure hundred sixtie two. 27 The sonnes, and daughters, and wiues, the whole number, fourtie thousand two hundred fourtie two. 28 The children of the Priestes, that sang in the temple: the children of Asaph, an hundred twentie eight. 29 And the porters: the children of Esmeni, the children of Azer, the children of Amon, the children of Accuba, of Topa, the children of Tobi, al an hundred thirtie nine. 30 Priestes that serued in the temple: the children of Sel, the children of Gaspha, the children of Tobloch, the children of Caria, the children of Su, the children of Hellu, the children of Lobana, the children of Armacha, the children of Accub, the children of Vtha, the children of Cetha, the children of Aggab, the children of Obai, the children of Anani, the children of Canna, the children of Geddu, 31 the children or An, the children of Radin, the children of Desanon, the children of Nachoba, the children of Caseba, the children of Gaze, the children of Ozui, the children of Sinone, the children of Attre, the children of Hasten, the children of Asiana, the children of Manei, the children of Nasissim, the children of Acusu, the children of Agista, the children of Azui, the children of Fauon, the children of Phasalon, 32 the children of Meedda, the children of Phusa, the children of Caree, the children of Burcus, the children of Saree, the children of Coesi, the children of Nasith, the children of Agisti, the children of Pedon. 33 Salomon his children, the children of Asophot, the children of Phasida, the children of Celi, the children of Dedon, the children of Gaddehel, the children of Sephegi, 34 the children of Aggia, the children of Sachareth, the children of Sabathen, the children of Caroneth, the children of Malsith, the children of Ama, the children of Sasus, the children of Addus, the children of Suba, the children of Eura, the children of Rahotis, the children of Phasphat, the children of Malmon. 35 Al that serued the sanctuarie, and the seruantes of Salomon, foure hundred eightie two. 36 These are the children that came vp from Thelmela, Thelharsa: the princes of them, Carmellam, and Careth: 37 and they could not declare their cities, and their progenies, how they are of Israel. The children of Dalari, the children of Tubal, the children of Nechodaici, 38 of the Priestes, that did the function of priesthood: and there were not found the children of Obia, the children of Achisos, the children of Addin, who tooke a wife of the daughters of Pargeleu: 39 and they were called by his name, and the writing of the kinred of these was sought in the register, and it was not found, and they were forbid to doe the function of priesthood. 40 And Nehemias and Astharus sayd to them: Let not the holie thinges be participated, til there arise a hiegh priest lerned for declaration and truth. 41 And al Israel was beside men seruantes, and wemen seruantes, fourtie two thousand three hundred fourtie. 42 Their men seruantes and wemen seruantes, seuen thousand three hundred thirtie seuen. Singing men and singing wemen, two hundred three score fiue. 43 Camels, foure hundred thiritie fiue. Horses, seuen thousand thirtie six. Mules, two hundred thousand fourtie fiue. Beastes vnder yoke, fiue thousand twentie fiue. 44 And of the rulers themselues by their villages, when they came into the temple of God, which was in Ierusalem, to renew and raise vp the temple in his place, according to their power: 45 and to be geuen into the temple to the sacred treasure of the workes, of gold twelue thousand mnas, and fiue thousand mnas of siluer, and stoles for Priestes an hundred. 46 And the Priestes and Leuites, and they that came out of the people, dwelt in Ierusalem, and in the countrie, and the sacred singingmen, and porters, and al Israel in their countries. 47 And the seuenth moneth being at hand, and when the children of Israel were euerie man in his owne affayres, they came together with one minde into the court, that was before the east gate. (1 Esd 3:1) 48 And Iesus the sonne of Iosedec, and his brethren the priestes: Zorobabel the sonne of Salathiel, and his brethren standing vp, prepared an altar, 49 that they might offer vpon it holocaustes, according to the thinges that are writen in the booke of Moyses the man of God. 50 And there assembled there of other nations of the land, and al the nations of the land erected the altar in his place, and they offered hostes, and morning holocaustes to our Lord. 51 And they celebrated the feast of Tabernacles, and the solemne day, as it is commanded in the lawe: and sacrifices dayly, as it behoued: 52 and after these the appointed oblations, and the hostes of the sabbathes, and of the newmoones, and of al the solemne sanctified dayes. 53 And as manie as vowed to our Lord from the new moone of the seuenth moneth, began to offer the hostes to God, and the temple of our Lord was not yet built. 54 And they gaue monie to the masones and workemen, and drinke and victuals with ioy. 55 And they gaue cartes to the Sidonians, and Tyrianes, that with them they should carie ceder beames from Lybanus, and should make boates in the hauen Ioppe, according to the decre that was writen for them by Cyrus king of the Persians. 56 And in the second yeare coming into the temple of God in Ierusalem, in the second moneth began Zorobel the sonne of Salathiel, and Iosue the sonne of Iosedec, and their bretheren, and the Priestes and Leuites, and al that were come from the captiuitie into Ierusalem. 57 and they founded the temple of God in the newmoone of the second moneth of the second yeare, after that they came into Iurie and Ierusalem. 58 And they appoynted the Leuites from twentie yeares, ouer the workes of our Lord: and Iesus stood and his sonne, and the bretheren, al Leuites ioyning together, & executors of the lawe, doing the workes in the house of our Lord. 59 And al the Priestes stood, hauing stoles with trumpettes: 60 and Leuites the children of Asaph, hauing cymbals together praysing our Lord, and blessing him according to Dauid king of Israel. 61 And they song a song to our Lord, because his sweetenes, and honour is for euer vpon Israel. 62 And al the people sounded with trumpet, and cried out with a loud voice, praysing our Lord in the raysing vp of the house of our Lord. 63 And there came of the Priestes and Leuites, and presidentes by their villages the more ancientes, which had sene the old house: 64 and to the building of this with crie and great lamentation, and manie with trumpettes and great ioy: 65 in so much that the people heard not the trumpettes for the lamentatinon of the people. For the multitude was sounding with trumpettes magnifically, so that it was heard far of. 66 And the enimes of the tribe of Iuda, and Beniamin heard it, and they came to knowe what the voyce of the trumpettes was: 67 And they knew that they which were of the captiuitie doe build a temple to our Lord the God of Israel. 68 And coming to Zorobabel & Iesus, the ouerseers of the villages, they sayd to them: We will build together with you: (1 Esd 4:2) 69 For we haue in like maner heard your Lord, & we walke like from the dayes of Asbazareth king of the Assyrians, who transported vs hither. 70 And Zorobabel, and Iesus, & the princes of the villages of Israel, sayd to them: 71 It is not for vs and you to build the house of our God. For we alone wil build to our Lord of Israel according as Cyrus the king of the Persians hath commanded. 72 And the nations of the land lying vpon them that are in Iurie, and lifting vp the worke of the building, and bringing ambushmentes, and peoples, prohibited them to build. 73 and practising assaultes hindred them, that the building might not be finished al the time of the life of king Cyrus, and they differred the building for two yeares vntil the reigne of Darius.
+The children of Iesus in Caduhel, and Bamis, and Serebias, and Edias, seuentie foure, the whole number from the twelfth yeare, thiritie thousand foure hundred sixtie two. 27 The sonnes, and daughters, and wiues, the whole number, fourtie thousand two hundred fourtie two. 28 The children of the Priestes, that sang in the temple: the children of Asaph, an hundred twentie eight. 29 And the porters: the children of Esmeni, the children of Azer, the children of Amon, the children of Accuba, of Topa, the children of Tobi, al an hundred thirtie nine. 30 Priestes that serued in the temple: the children of Sel, the children of Gaspha, the children of Tobloch, the children of Caria, the children of Su, the children of Hellu, the children of Lobana, the children of Armacha, the children of Accub, the children of Vtha, the children of Cetha, the children of Aggab, the children of Obai, the children of Anani, the children of Canna, the children of Geddu, 31 the children or An, the children of Radin, the children of Desanon, the children of Nachoba, the children of Caseba, the children of Gaze, the children of Ozui, the children of Sinone, the children of Attre, the children of Hasten, the children of Asiana, the children of Manei, the children of Nasissim, the children of Acusu, the children of Agista, the children of Azui, the children of Fauon, the children of Phasalon, 32 the children of Meedda, the children of Phusa, the children of Caree, the children of Burcus, the children of Saree, the children of Coesi, the children of Nasith, the children of Agisti, the children of Pedon. 33 Salomon his children, the children of Asophot, the children of Phasida, the children of Celi, the children of Dedon, the children of Gaddehel, the children of Sephegi, 34 the children of Aggia, the children of Sachareth, the children of Sabathen, the children of Caroneth, the children of Malsith, the children of Ama, the children of Sasus, the children of Addus, the children of Suba, the children of Eura, the children of Rahotis, the children of Phasphat, the children of Malmon. 35 Al that serued the sanctuarie, and the seruantes of Salomon, foure hundred eightie two. 36 These are the children that came vp from Thelmela, Thelharsa: the princes of them, Carmellam, and Careth: 37 and they could not declare their cities, and their progenies, how they are of Israel. The children of Dalari, the children of Tubal, the children of Nechodaici, 38 of the Priestes, that did the function of priesthood: and there were not found the children of Obia, the children of Achisos, the children of Addin, who tooke a wife of the daughters of Pargeleu: 39 and they were called by his name, and the writing of the kinred of these was sought in the register, and it was not found, and they were forbid to doe the function of priesthood. 40 And Nehemias and Astharus sayd to them: Let not the holie thinges be participated, til there arise a hiegh priest lerned for declaration and truth. 41 And al Israel was beside men seruantes, and wemen seruantes, fourtie two thousand three hundred fourtie. 42 Their men seruantes and wemen seruantes, seuen thousand three hundred thirtie seuen. Singing men and singing wemen, two hundred three score fiue. 43 Camels, foure hundred thiritie fiue. Horses, seuen thousand thirtie six. Mules, two hundred thousand fourtie fiue. Beastes vnder yoke, fiue thousand twentie fiue. 44 And of the rulers themselues by their villages, when they came into the temple of God, which was in Ierusalem, to renew and raise vp the temple in his place, according to their power: 45 and to be geuen into the temple to the sacred treasure of the workes, of gold twelue thousand mnas, and fiue thousand mnas of siluer, and stoles for Priestes an hundred. 46 And the Priestes and Leuites, and they that came out of the people, dwelt in Ierusalem, and in the countrie, and the sacred singingmen, and porters, and al Israel in their countries. 47 And the seuenth moneth being at hand, and when the children of Israel were euerie man in his owne affayres, they came together with one minde into the court, that was before the east gate. (1 Esd 3:1) 48 And Iesus the sonne of Iosedec, and his brethren the priestes: Zorobabel the sonne of
+Salathiel, and his brethren standing vp, prepared an altar, 49 that they might offer vpon it holocaustes, according to the thinges that are writen in the booke of Moyses the man of God. 50 And there assembled there of other nations of the land, and al the nations of the land erected the altar in his place, and they offered hostes, and morning holocaustes to our Lord. 51 And they celebrated the feast of
+Tabernacles, and the solemne day, as it is commanded in the lawe: and sacrifices dayly, as it behoued: 52 and after these the appointed oblations, and the hostes of the sabbathes, and of the newmoones, and of al the solemne sanctified dayes. 53 And as manie as vowed to our Lord from the new moone of the seuenth moneth, began to offer the hostes to God, and the temple of our Lord was not yet built. 54 And they gaue monie to the masones and workemen, and drinke and victuals with ioy. 55 And they gaue cartes to the Sidonians, and Tyrianes, that with them they should carie ceder beames from Lybanus, and should make boates in the hauen Ioppe, according to the decre that was writen for them by Cyrus king of the Persians. 56 And in the second yeare coming into the temple of God in Ierusalem, in the second moneth began Zorobel the sonne of Salathiel, and Iosue the sonne of Iosedec, and their bretheren, and the Priestes and Leuites, and al that were come from the captiuitie into Ierusalem. 57 and they founded the temple of God in the newmoone of the second moneth of the second yeare, after that they came into Iurie and Ierusalem. 58 And they appoynted the Leuites from twentie yeares, ouer the workes of our Lord: and Iesus stood and his sonne, and the bretheren, al Leuites ioyning together, & executors of the lawe, doing the workes in the house of our Lord. 59 And al the Priestes stood, hauing stoles with trumpettes: 60 and Leuites the children of Asaph, hauing cymbals together praysing our Lord, and blessing him according to Dauid king of Israel. 61 And they song a song to our Lord, because his sweetenes, and honour is for euer vpon Israel. 62 And al the people sounded with trumpet, and cried out with a loud voice, praysing our Lord in the raysing vp of the house of our Lord. 63 And there came of the Priestes and Leuites, and presidentes by their villages the more ancientes, which had sene the old house: 64 and to the building of this with crie and great lamentation, and manie with trumpettes and great ioy: 65 in so much that the people heard not the trumpettes for the lamentatinon of the people. For the multitude was sounding with trumpettes magnifically, so that it was heard far of. 66 And the enimes of the tribe of Iuda, and Beniamin heard it, and they came to knowe what the voyce of the trumpettes was: 67 And they knew that they which were of the captiuitie doe build a temple to our Lord the God of Israel. 68 And coming to Zorobabel & Iesus, the ouerseers of the villages, they sayd to them: We will build together with you: (1 Esd 4:2) 69 For we haue in like maner heard your Lord, & we walke like from the dayes of Asbazareth king of the Assyrians, who transported vs hither. 70 And Zorobabel, and Iesus, & the princes of the villages of Israel, sayd to them: 71 It is not for vs and you to build the house of our God. For we alone wil build to our Lord of Israel according as Cyrus the king of the Persians hath commanded. 72 And the nations of the land lying vpon them that are in Iurie, and lifting vp the worke of the building, and bringing ambushmentes, and peoples, prohibited them to build. 73 and practising assaultes hindred them, that the building might not be finished al the time of the life of king Cyrus, and they differred the building for two yeares vntil the reigne of Darius.
 
 CHAP. VI.
 
-The Iewes by assistance of king Darius build vp the Temple in Ierusalem.
+The Iewes by assistance of king Darius build vp the Temple in
+Ierusalem.
 
-AND in the second yeare of the reigne of Darius prophecied Aggeus, and Zacharias the sonne of Addo the prophet to Iurie and Ierusalem in the name of God of Israel vpon them. (1 Esd 5:1) 2 Then Zorobabel the sonne of Salathiel standing vp, and Iesus the sonne of Iosedec begane to build the house of our Lord, which is in Ierusalem. 3 When the prophetes of our Lord were present with them, and did helpe them. At the same time came Sisennes to them, the deputie of Syria, and of Phenice, and Satrabuzanes, and his felowes: 4 and they sayd to them: By whose commandment, build ye this house, and this roofe, and perfite al other thinges? And who are the workmen that build these thinges? 5 And the ancientes of the Iewes, which were left of the captiuitie by our Lord, had fauoure when the visitation was made vpon them. 6 And they were not hindered from building, til it was signified to Darius of al these thinges, and answer was receiued. 7 A copie of the letter, which they sent to Darius. SISENNES deputie of Syria and Phenice, and Satrabuzanes, and his felowes in Syria and Phenice presidents, to king Darius greetings: 8 Be al thinges knowen to our Lord the king, that when we came into the countrie of Iurie, and had entered into Ierusalem, we found them building the great house of God. 9 And the temple of polished stones, and of great and precious matter in the walles. 10 And the workes to be a doing earnestly, and to succede, and prosper in their handes, and in al glorie to be perfited most diligently. 11 Then we asked the ancients saying, by whose permission build ye this house, & found these workes? 12 And therfore we asked them, that we might doe thee to know the men & the ouerseers, and we required of them a rolle of the names of the ouerseers. 13 But they answered vs saying: We are the seruantes of the Lord, which made heauen and earth. 14 And this house was built these manie yeares past by a king of Israel, that was great and most valiant, and was finished. 15 And because our fathers were prouoking to wrath, and sinned agaynst God of Israel, he deliuered them into the handes of Nabuchodonosor the king of Babylon, king of the Chaldees. 16 And throwing downe this house they burnt it, and they led the people captiue into Babylon. 17 In the first yeare when Cyrus reigned the king of Babylon, Cyrus the king wrote to build this house. 18 And these sacred vessels of gold and siluer which Nabuchodonosor had taken out of the house which is in Ierusalem, and had consecrated them in his owne temple, Cyrus brought them forth agayne out of the temple which was in Babylon, and they were deliuered to Zorobabel, & to Salmanasar the deputie. 19 And it was commanded them that they should offer these vessels, & lay them vp in the temple, which was in Ierusalem, and build the temple of God itself in his place. 20 Then did Salmanasar lay the fundations of the house of our Lord, which is in Ierusalem: and from that time vntil now it is a building, and is not accomplished. 21 Now therfore if thou thincke it good o king, let it be sought in the kings liberaries of Cyrus the king, which are in Babylon: 22 and if it shal be found, that the building of the house of the Lord, which is in Ierusalem, begane by the counsel of Cyrus the king, and it be thought good of our Lord the king, let him write to vs of these thinges. 23 Then Darius the king commanded search to be made in the libraries: and there was found in Ecbatana a towne that is in the countrie of Media, one place wherin were writen these wordes: (1 Esd 6:1) 24 IN THE FIRST YEARE of the reigne of Cyrus, king Cyrus commanded to build the house of the Lord which is in Ierusalem, where they did burne incense with dayly fire, 25 the height wherof shal be of ten cubits, & the bredth three score cubites, foure square with three stones polished, and with a loft galerie of wood of the same countrie, & one new galerie, and the expenses to be geuen out of the house of Cyrus the king. 26 And the sacred vesseles of the house of the Lord, as wel of gold as of siluer, which Nabuchodonosor tooke from the house of our Lord, which is in Ierusalem where they were layed, that they be put there: 27 And he commanded Sisennes the deputie of Syria & Phoenice, and Satrabuzanes, and his felowes & them that were ordayned presidentes in Syria & Phoenice, that they should refraine themselues from that place. 28 And I also haue geuen commandment to build it wholly: and haue prouided, that they helpe them, which are of the captiuitie of the Iewes, til the temple of the house of the Lord be accomplished. 29 And from the vexation of the tributes of Coelesyria & Phoenice, a quantitie to be geuen diligently to these men for the sacrifice of the Lord, to Zorobabel the gouernour, for oxen, and rammes, and lambes. 30 And in like maner corne also, and salt, and wine, and oyle continually yeare by yeare, according as the priestes which are in Ierusalem, haue prescribed to be spent dayly: 31 that libamentes may be offered to the most high God for the king & his children, & that they may pray for their life. 32 And that it be denounced, that whosoeuer shal transgresse anie thing of these which are writen, or shal despise it, a beame be taken of theyr owne, & they be hanged, & their goodes be confiscate to the king. 33 Therfore the Lord also, whose name is inuocated there, destroy euery king & nation, that shal extend their hand to hinder or to handle il the house of the Lord which is in Ierusalem. 34 I Darius the king haue decreed that it be most diligently done according to these thinges.
+AND in the second yeare of the reigne of Darius prophecied Aggeus, and Zacharias the sonne of Addo the prophet to Iurie and Ierusalem in the name of God of Israel vpon them. (1 Esd 5:1) 2 Then Zorobabel the sonne of Salathiel standing vp, and Iesus the sonne of Iosedec begane to build the house of our Lord, which is in Ierusalem. 3 When the prophetes of our Lord were present with them, and did helpe them. At the same time came Sisennes to them, the deputie of Syria, and of Phenice, and Satrabuzanes, and his felowes: 4 and they sayd to them: By whose commandment, build ye this house, and this roofe, and perfite al other thinges? And who are the workmen that build these thinges? 5 And the ancientes of the Iewes, which were left of the captiuitie by our Lord, had fauoure when the visitation was made vpon them. 6 And they were not hindered from building, til it was signified to Darius of al these thinges, and answer was receiued. 7 A copie of the letter, which they sent to Darius. SISENNES deputie of Syria and Phenice, and Satrabuzanes, and his felowes in Syria and Phenice presidents, to king Darius greetings: 8 Be al thinges knowen to our Lord the king, that when we came into the countrie of Iurie, and had entered into
+Ierusalem, we found them building the great house of God. 9 And the temple of polished stones, and of great and precious matter in the walles. 10 And the workes to be a doing earnestly, and to succede, and prosper in their handes, and in al glorie to be perfited most diligently. 11 Then we asked the ancients saying, by whose permission build ye this house, & found these workes? 12 And therfore we asked them, that we might doe thee to know the men & the ouerseers, and we required of them a rolle of the names of the ouerseers. 13 But they answered vs saying: We are the seruantes of the Lord, which made heauen and earth. 14 And this house was built these manie yeares past by a king of Israel, that was great and most valiant, and was finished. 15 And because our fathers were prouoking to wrath, and sinned agaynst God of Israel, he deliuered them into the handes of Nabuchodonosor the king of Babylon, king of the Chaldees. 16 And throwing downe this house they burnt it, and they led the people captiue into Babylon. 17 In the first yeare when Cyrus reigned the king of Babylon, Cyrus the king wrote to build this house. 18 And these sacred vessels of gold and siluer which Nabuchodonosor had taken out of the house which is in Ierusalem, and had consecrated them in his owne temple, Cyrus brought them forth agayne out of the temple which was in Babylon, and they were deliuered to Zorobabel, & to Salmanasar the deputie. 19 And it was commanded them that they should offer these vessels, & lay them vp in the temple, which was in Ierusalem, and build the temple of God itself in his place. 20 Then did Salmanasar lay the fundations of the house of our Lord, which is in Ierusalem: and from that time vntil now it is a building, and is not accomplished. 21 Now therfore if thou thincke it good o king, let it be sought in the kings liberaries of Cyrus the king, which are in Babylon: 22 and if it shal be found, that the building of the house of the Lord, which is in Ierusalem, begane by the counsel of Cyrus the king, and it be thought good of our Lord the king, let him write to vs of these thinges. 23 Then Darius the king commanded search to be made in the libraries: and there was found in Ecbatana a towne that is in the countrie of Media, one place wherin were writen these wordes: (1 Esd 6:1) 24 IN THE FIRST YEARE of the reigne of Cyrus, king Cyrus commanded to build the house of the Lord which is in Ierusalem, where they did burne incense with dayly fire, 25 the height wherof shal be of ten cubits, & the bredth three score cubites, foure square with three stones polished, and with a loft galerie of wood of the same countrie, & one new galerie, and the expenses to be geuen out of the house of Cyrus the king. 26 And the sacred vesseles of the house of the Lord, as wel of gold as of siluer, which Nabuchodonosor tooke from the house of our Lord, which is in Ierusalem where they were layed, that they be put there: 27 And he commanded Sisennes the deputie of Syria & Phoenice, and Satrabuzanes, and his felowes & them that were ordayned presidentes in Syria & Phoenice, that they should refraine themselues from that place. 28 And I also haue geuen commandment to build it wholly: and haue prouided, that they helpe them, which are of the captiuitie of the Iewes, til the temple of the house of the Lord be accomplished. 29 And from the vexation of the tributes of Coelesyria & Phoenice, a quantitie to be geuen diligently to these men for the sacrifice of the Lord, to Zorobabel the gouernour, for oxen, and rammes, and lambes. 30 And in like maner corne also, and salt, and wine, and oyle continually yeare by yeare, according as the priestes which are in Ierusalem, haue prescribed to be spent dayly: 31 that libamentes may be offered to the most high God for the king & his children, & that they may pray for their life. 32 And that it be denounced, that whosoeuer shal transgresse anie thing of these which are writen, or shal despise it, a beame be taken of theyr owne, & they be hanged, & their goodes be confiscate to the king. 33 Therfore the Lord also, whose name is inuocated there, destroy euery king & nation, that shal extend their hand to hinder or to handle il the house of the Lord which is in Ierusalem. 34 I Darius the king haue decreed that it be most diligently done according to these thinges.
 
 CHAP. VII.
 
 The house of God is finished, 7. and dedicated, 10. the feast of Pasch is also celebrated seuen dayes with Azimes.
 
-THEN Sisennes the deputie of Coelesyria, and Phaenice, and Satrabuzames, and their felowes, obeying those thinges which were decreed of Darius the king, (1 Esd 6:13) 2 applied the sacred workes most diligently, working together with the ancientes of the Iewes, the princes of Syria. 3 And the sacred workes prospered, Aggeus & Zacharias the prophetes prophecying. 4 And they accomplished al thinges by the precept of our Lord the God of Israel, and by the counsel of Cyrus, & Darius, and Artaxerxes the king of the Persians. 5 And our house was a finishing vntil the three and twentith day of the moneth of Adar, the sixth yeare of Darius the king. 6 And the children of Israel, and the Priestes and Leuites, and the rest that were of the captiuitie, which were added did according to those thinges that are written in the booke of Moyses. 7 And they offered for the dedication of the temple of our Lord, oxen an hundred, rammes two hundred, lambes foure hundred. 8 And kiddes for the sinnes of al Israel, twelue, according to the number of the tribes of Israel. 9 And the Priestes and Leuites stood clothed with stoles by tribes, ouer al the workes of our Lord the God of Israel, according to the booke of Moyses, and the porters at euerie gate. 10 And the children of Israel, wih them that were of the captiuitie celebrated the phase of the fourtenth moone of the first moneth, when the Priestes and Leuites were sanctified. 11 Al the children of the captiuitie were not sanctified together, because al the Leuites were sanctified together. 12 And al the children of the captuitie immolated the phase, both for their brethren the Priestes, and for them selues. 13 And the children of Israel did eate, they that were of the captiuitie al that remayned apart from al the abominations of the nations of the land seeking our Lord. 14 And they celebrated the festiual day of Azymes seuen dayes feasting in the sight of our Lord. 15 Because he turned the counsel of the king of the Assirians toward them, to strengthen their handes to the workes of our Lord the God of Israel.
+THEN Sisennes the deputie of Coelesyria, and Phaenice, and
+Satrabuzames, and their felowes, obeying those thinges which were decreed of Darius the king, (1 Esd 6:13) 2 applied the sacred workes most diligently, working together with the ancientes of the Iewes, the princes of Syria. 3 And the sacred workes prospered, Aggeus & Zacharias the prophetes prophecying. 4 And they accomplished al thinges by the precept of our Lord the God of Israel, and by the counsel of Cyrus, & Darius, and Artaxerxes the king of the Persians. 5 And our house was a finishing vntil the three and twentith day of the moneth of Adar, the sixth yeare of Darius the king. 6 And the children of Israel, and the Priestes and Leuites, and the rest that were of the captiuitie, which were added did according to those thinges that are written in the booke of Moyses. 7 And they offered for the dedication of the temple of our Lord, oxen an hundred, rammes two hundred, lambes foure hundred. 8 And kiddes for the sinnes of al Israel, twelue, according to the number of the tribes of Israel. 9 And the Priestes and Leuites stood clothed with stoles by tribes, ouer al the workes of our Lord the God of Israel, according to the booke of Moyses, and the porters at euerie gate. 10 And the children of Israel, wih them that were of the captiuitie celebrated the phase of the fourtenth moone of the first moneth, when the Priestes and Leuites were sanctified. 11 Al the children of the captiuitie were not sanctified together, because al the Leuites were sanctified together. 12 And al the children of the captuitie immolated the phase, both for their brethren the Priestes, and for them selues. 13 And the children of Israel did eate, they that were of the captiuitie al that remayned apart from al the abominations of the nations of the land seeking our Lord. 14 And they celebrated the festiual day of Azymes seuen dayes feasting in the sight of our Lord. 15 Because he turned the counsel of the king of the Assirians toward them, to strengthen their handes to the workes of our Lord the God of Israel.
 
 CHAP. VIII.
 
 Esdras going from Babylon to Ierusalem, 9. carieth king Artaxerxes fauourable letters, 14. with licence to take gold, siluer, and al thinges necessarie at their pleasure. 31. The chief men that goe with him are recited. 51. He voweth a fast praying for good success in their iorney. 56. weigheth the gold and siluer, which he deliuereth to the Priestes, and Leuites. 69. And seuerely admonisheth the people to repentance, for their mariages made with infideles.
 
-AND after him when Artaxerxes king of the Persians reigned, came Esdras the sonne of Azarias, the sonne of Helcias the sonne of Salome, (1 Esd 7:1) 2 the sonne of Sadoc, the sonne of Achitob, the sonne of Ameri, the sonne of Azahel, the sonne of Bocci, the sonne of Abisue, the sonne of Phinees the sonne of Eleazar, the sonne of Aaron the first priest. 3 This Esdras came vp from Babylon being scribe & wise in the law of Moyses, which was geuen of our Lord the God of Israel to teach and to doe. 4 And the king gaue him glorie, because he had found grace in al dignitie and desire in his sight. 5 And there went vp with him of the children of Israel, and the Priestes, and the Leuites, and the sacred singers of the temple, and the porters, and the seuantes of the temple into Ierusalem. 6 In the seuenth yeare when Artaxerxes reigned in the fifth moneth, this is the seuenth yeare of his reigne, going forth of Babylon in the newmoone of the fifth moneth, 7 they came to Ierusalem according to his commandment, according to the prosperitie of their iourney, which their Lord gaue them. 8 For in these Esdras had great knowlege, that he would not pretermitte anie of those thinges, which were according to the law, and the preceptes of our Lord, and in teaching al Israel al iusticie and iudgement. 9 And they that wrote the writinges of Araxerxes the king, coming deliuered the writing which was granted of Artaxerxes the king to Esdras the Priest, & the reader of the law of our Lord, the copie wherof here foloweth. 10 KING Artaxerxes to Esdras the Priest, and reader of the law of the Lord, greeting. 11 I of curtesie esteming it among benifites, haue commanded them that of their owne accord are desirous of the nation of the Iewes, and of the Priestes and Leuites, which are in my kingdom, to goe with thee into Ierusalem. 12 If anie therfore desire to goe with thee, let them come together, and set forward as it hath pleased me, and my seuen freindes my counselers: 13 that they may visite those thinges which are done touching Iurie and Ierusalem, obseruing as thou hast in the law of the Lord. 14 And let them carie the giftes to the Lord the God of Israel, which I haue vowed and my freindes to Ierusalem, and al the gold and siluer, that shal be found in the countrie of Babylon to the Lord in Ierusalem, with that, 15 which is geuen for the nation it self vnto the temple of their Lord which is in Ierusalem: that this gold and siluer be gathered for oxen, and rammes, and lambes, and kiddes, and for the thinges that are agreable to these, 16 that they may offer hostes to the Lord vpon the altar of their Lord, which is in Ierusalem. 17 And al thinges whatsoeuer thou with thy brethren wilt doe with gold and siluer, doe it at thy pleasure according to the precept of the Lord thy God. 18 And the sacred vessels, which are geuen thee to the workes of the house of the Lord thy God, which is in Ierusalem. 19 And other thinges whatsoeuer shal helpe thee to the workes of the temple of thy God, thou shalt geue it out of the kings treasure. 20 When thou with thy brethren wilt doe ought with gold and siluer, doe according to the wil of the Lord. 21 And I king Artaxerxes haue geuen commandment to the keepers of the treasure of Syria and Phaenice, that what thinges soeuer Esdras the Priest and reader of the law of the Lord, shal write for, they geue him vnto an hundred talentes of siluer, likewise also of gold. 22 And vnto an hundred measures of corne, & an hundred vessels of wine, and other thinges whatsoeuer abound without taxing. 23 Let al thinges be done to the most high God according to the law of God, lest perhaps there arise wrath in the reigne of the king, and of his sonne, and his sonnes. 24 And to you it is sayd, that vpon al the Priestes, and Leuites, and sacred singers, and seruantes of the temple, & scribes of this temple 25 no tribute, nor any other taxe be sette, and that no man haue auctoritie to obiect any thing to them. 26 But thou Esdras according to the wisedom of God appoynt iudges, and arbitrers in al Syria and Phaenice: and teach al them that know no the law of thy God: 27 that whosoeuer shal transgresse the law, they be diligently punished either with death, or with torment, or els with a forfeite of money, or with banishment. 28 And Esdras the scribe sayd: Blessed be the God of our fathers, which hath geuen this wil into the kings hart, to glorifie his house, which is in Ierusalem. 29 And hath honoured me in the sight of the king, and of his counselers, and freindes, and them that weare purple. 30 And I was made constant in minde according to the ayde of our Lord my God, and gathered together of Israel men, that should goe vp together with me. 31 And these are the princes according to their kindredes, and seueral principalities of them that came vp from Babylon the kingdom of Artaxerxes. (1 Esd 8:1) 32 Of the children of Phares, Gerfomus: and of the children of Siemarith, Amenus: of the children of Dauid, Acchus the sonne of Scecilia: 33 Of the children of Phares, Zacharias, and with him returned an hundred fiftie men. 34 Of the children of leader Moabilion, Zaraei, and with him two hundred fiftie men: 35 Of the children of Zachues, Iechonias of Zechoel, and with him two hundred fiftie men: 36 of the children of Sala, Maasias of Gotholia, & with him seuentie men: 37 of the children of Saphatia, Zarias of Michel, and with him eightie men: 38 of the children of Iob, Abdias of Iehel, and with him two hundred twelue men: 39 of the children of Bania, Salimoth, the sonne of Iosaphia, and with him an hundred sixtie men: 40 of the children of Beer, Zacharias Bebei, and with him two hundred eight men: 41 of the children of Ezead, Ioannes of Eccetan, and with him an hundred ten men: 42 of the children of Adonicam, which were last, and these are their names, Eliphalam the sonne of Gebel, and Semeias, and with him seuentie men. 43 And I gathered them together to the riuer that is called Thia, and we camped there three dayes, and vewed them againe. 44 And of the children of the Priestes and Leuites I found not there. 45 And I sent to Eleazarus, and Eccelon, and Masman, and Maloban, and Enaathan, and Samea, and Ioribum, Nathan, Enuaugam, Zacharias, and Mosolam the leaders them selues, and that were skilful. 46 And I sayd to them that they should come to Loddeus, who was at the place of the treasurie. 47 And I commanded them to say to Loddeus, and his brethren, and to them that were in the treasurie, that they should send vs them that might doe the function of priesthood in the house of the Lord our God. 48 And they brought vnto vs according to the mightie hand of the Lord our God cunning men: of the children of Moholi, the sonne of Leui, the sonne of Israel, Sebebia, & his sonnes and brethren, which were eightene: 49 Asbia, and Amin of the sonnes of the children of Chananeus, and their children twentie men. 50 And of them that serued the temple, whom Dauid gaue, and the princes themselues to the ministerie of the Leuites of them that serued the temple, two hundred twentie. Al their names were signified in writings. 51 And I vowed there a fast to the yong men in the sight of God, that I might aske of him a good iourney for vs, and them that were with vs, and for the children, and the cattel because of ambushementes. 52 For I was ashamed to aske of the king footemen and horsemen in my companie, to guard vs, against our aduersaries. 53 For we sayd to the king that the power of our Lord wil be with them that seeke him with al affection. 54 And agayne we besought the Lord our God according to these thinges: whom also we had propicious, and we obteyned of our God. 55 And I separated of the rulers of the people, and of the Priestes of the temple, twelue men, and Sedebia, and Asanna, and with them of their brethren ten men. 56 And I weyed to them the gold and siluer, and the vessels of the house of our God perteyning to the Priestes, which the king had geuen, and his counselers, and the princes, and al Israel. 57 And when I had weyed it, I deliuered of siluer an hundred fiftie talentes, and siluer vessels of an hundred talentes, and of gold an hundred talentes. 58 And of vessels of gold seuen score and twelue brasen vessels good of shyning brasse, resembling the forme of gold. 59 And I sayd to them: You are also sanctified to our Lord, and the vessels be holie, and the gold and siluer is vowed to our Lord the God of our fathers. 60 Watch and keepe, til you deliuer them to some of the rulers of the people, and to the Priestes, and Leuites, and to the princes of the cities of Israel in Ierusalem, in the treasurie of the house of our God. 61 And those Priestes and Leuites that receiued the gold and siluer and vessels, brought it to Ierusalem into the temple of our Lord. 62 And we went forward from the riuer Thia, the twelfth day of the first moneth, til we entred into Ierusalem. 63 And when the third day was come, in the fourth day the gold being weyed, and the siluer, was deliuered in the house of the Lord our God, to Marimoth Priest the sonne of Iori. 64 And with him was Eleazar the sonne of Phinees: and with them were Iosadus the sonne of Iesus, and Medias, and Banni the sonne of a Leuite, by number and weight al thinges. 65 And the weight of them was writen the same houre. 66 And they that came out of the captiuitie, offered sacrifice to our Lord the God of Israel, oxen twelue, for al Israel, rammes eightie six, 67 lambes seuentie two, bucke goates for sinne twelue, and for health twelue kyne, al for the sacrifice of our Lord. 68 And they read againe the preceptes of the king to the kinges officers, and to the deputies of Coelesyria, and Phoenice: and they honored the nation, and the temple of our Lord. 69 And these thinges being finished, the rulers came to me, saying: The stocke of Isreal, and the princes, and the Priestes, and the Leuites, (1 Esd 9:1) 70 and the strange people, and nations of the land haue not separated their vncleannes from the Chananeites, and Hetheites, and Pherezeites, and Iebuseites, and Moobites, & AEgyptians, and Idumeians. 71 For they are ioyned to their daughters both themselues, and their sonnes: and the holie sede is mingled with the strange nations of the earth, and the rulers and magistrates were partakers of that iniquitie from the beginning of the reigne it self. 72 And forthwith as I heard these thinges, I rent my garmentes and sacred tunike: and tearing the heares of my head, and my beard, I sate sorowful and heauie. 73 And there assembled to me mourning vpon this iniquitie, as manie as were then moued by the word of our Lord the God of Israel, and I sate sad vntil the euening sacrifice. 74 And I rising vp from fasting, hauing my garmentes rent and the sacred tunike, kneeling, and stretching forth my handes to our Lord, 75 I sayd: Lord I am confounded, and ashamed before thy face, 76 for our sinnes are multiplied ouer our heades, and our iniquities are exalted euen to heauen. 77 Because from the times of our fathers we are in great sinne vnto this day. 78 And for the sinnes of vs, and of our fathers we haue bene deliuered with our brethren, and with our Priestes to the kinges of the earth, into sword and captiuitie, and spoile with confusion vnto this present day. 79 And now what a great thing is this that mercie hath happened to vs from thee o Lord God, & leaue thou vnto vs a roote, and a name in the place of thy sanctification, 80 to discouer our light in the house of the Lord our God, to geue vs meate in al the time of our bondage. 81 And when we serued, we were not forsaken of the Lord our God: but he sette vs in fauour, appointing the kinges of the Persians to geue us meate, 82 and to glorifie the temple of the Lord our God, and to build the desolations of Sion, to geue vs stabilitie in Iurie, and Ierusalem. 83 And now what say we Lord, hauing these thinges? For we haue transgressed thy preceptes, which thou gauest into the handes of thy seruantes the prophetes, 84 saying: That the land into which ye entred to possesse the inheritance therof, is a land polluted with the coinquinations of the strangers of the land, and their vncleanes hath filled it wholy with their filthines. 85 And now your daughters you shal not match with their sonnes, and their daughters you shal not take for your sonnes. 86 And you shal not seeke to haue peace with them for euer, that growing strong you may eate the best things of the land, and may distribute the inheritance to your children for euer. 87 And the thinges that happen to vs, al are done for our nauhtie workes, and our great sinnes. 88 And thou gauest vs such a roote, and we are returned againe to transgresse thy ordinances, that we would be mingled with the vncleannes of the nations of this land. 89 Wilt not thou be wrath with vs to destroy vs, til there be no roote left nor our name? 90 Lord God of Israel thou art true. For there is a roote left vntil this present day. 91 Behold, now we are in thy sight in our iniquities. For it is not to stand any longer before thee in these matters. 92 And when Esdras with adoration confessed weeping, lying flat on the ground before the temple, there were gathered before him out of Ierusalem a verie great multitude, men and wemen, and yong men and yong wemen. For there was great weeping in the multitude it self. (1 Esd 10:1) 93 And when he had cried, Iechonias of Ieheli of the children of Israel, sayd to Esdras: We haue sinned against our Lord, for that we haue taken vnto vs in mariage strange wemen of the nations of the land. 94 And now thou art ouer al Israel, in these therfore let there be an othe from our Lord to expel al our wiues that are of strangers with their children. 95 As it was decreed to thee of the ancesters according to the law of our Lord, rising vp declare it. 96 For to thee the busines perteineth, and we are with thee: doe manfully. 97 And Esdras rysing vp adiured the princes of the Priestes and Leuites, and al Israel to doe according to these thinges and they sware.
+AND after him when Artaxerxes king of the Persians reigned, came Esdras the sonne of Azarias, the sonne of Helcias the sonne of Salome, (1 Esd 7:1) 2 the sonne of Sadoc, the sonne of Achitob, the sonne of Ameri, the sonne of Azahel, the sonne of Bocci, the sonne of Abisue, the sonne of Phinees the sonne of Eleazar, the sonne of Aaron the first priest. 3 This Esdras came vp from Babylon being scribe & wise in the law of Moyses, which was geuen of our Lord the God of Israel to teach and to doe. 4 And the king gaue him glorie, because he had found grace in al dignitie and desire in his sight. 5 And there went vp with him of the children of Israel, and the Priestes, and the Leuites, and the sacred singers of the temple, and the porters, and the seuantes of the temple into Ierusalem. 6 In the seuenth yeare when Artaxerxes reigned in the fifth moneth, this is the seuenth yeare of his reigne, going forth of Babylon in the newmoone of the fifth moneth, 7 they came to Ierusalem according to his commandment, according to the prosperitie of their iourney, which their Lord gaue them. 8 For in these Esdras had great knowlege, that he would not pretermitte anie of those thinges, which were according to the law, and the preceptes of our Lord, and in teaching al Israel al iusticie and iudgement. 9 And they that wrote the writinges of Araxerxes the king, coming deliuered the writing which was granted of Artaxerxes the king to Esdras the Priest, & the reader of the law of our Lord, the copie wherof here foloweth. 10 KING Artaxerxes to Esdras the Priest, and reader of the law of the Lord, greeting. 11 I of curtesie esteming it among benifites, haue commanded them that of their owne accord are desirous of the nation of the Iewes, and of the Priestes and Leuites, which are in my kingdom, to goe with thee into Ierusalem. 12 If anie therfore desire to goe with thee, let them come together, and set forward as it hath pleased me, and my seuen freindes my counselers: 13 that they may visite those thinges which are done touching Iurie and Ierusalem, obseruing as thou hast in the law of the Lord. 14 And let them carie the giftes to the Lord the God of Israel, which I haue vowed and my freindes to Ierusalem, and al the gold and siluer, that shal be found in the countrie of Babylon to the Lord in Ierusalem, with that, 15 which is geuen for the nation it self vnto the temple of their Lord which is in Ierusalem: that this gold and siluer be gathered for oxen, and rammes, and lambes, and kiddes, and for the thinges that are agreable to these, 16 that they may offer hostes to the Lord vpon the altar of their Lord, which is in Ierusalem. 17 And al thinges whatsoeuer thou with thy brethren wilt doe with gold and siluer, doe it at thy pleasure according to the precept of the Lord thy God. 18 And the sacred vessels, which are geuen thee to the workes of the house of the Lord thy God, which is in Ierusalem. 19 And other thinges whatsoeuer shal helpe thee to the workes of the temple of thy God, thou shalt geue it out of the kings treasure. 20 When thou with thy brethren wilt doe ought with gold and siluer, doe according to the wil of the Lord. 21 And I king Artaxerxes haue geuen commandment to the keepers of the treasure of Syria and Phaenice, that what thinges soeuer Esdras the Priest and reader of the law of the Lord, shal write for, they geue him vnto an hundred talentes of siluer, likewise also of gold. 22 And vnto an hundred measures of corne, & an hundred vessels of wine, and other thinges whatsoeuer abound without taxing. 23 Let al thinges be done to the most high God according to the law of God, lest perhaps there arise wrath in the reigne of the king, and of his sonne, and his sonnes. 24 And to you it is sayd, that vpon al the Priestes, and Leuites, and sacred singers, and seruantes of the temple, & scribes of this temple 25 no tribute, nor any other taxe be sette, and that no man haue auctoritie to obiect any thing to them. 26 But thou Esdras according to the wisedom of God appoynt iudges, and arbitrers in al Syria and Phaenice: and teach al them that know no the law of thy God: 27 that whosoeuer shal transgresse the law, they be diligently punished either with death, or with torment, or els with a forfeite of money, or with banishment. 28 And Esdras the scribe sayd: Blessed be the God of our fathers, which hath geuen this wil into the kings hart, to glorifie his house, which is in Ierusalem. 29 And hath honoured me in the sight of the king, and of his counselers, and freindes, and them that weare purple. 30 And I was made constant in minde according to the ayde of our Lord my God, and gathered together of Israel men, that should goe vp together with me. 31 And these are the princes according to their kindredes, and seueral principalities of them that came vp from Babylon the kingdom of Artaxerxes. (1 Esd 8:1) 32 Of the children of Phares, Gerfomus: and of the children of Siemarith, Amenus: of the children of Dauid, Acchus the sonne of Scecilia: 33 Of the children of Phares, Zacharias, and with him returned an hundred fiftie men. 34 Of the children of leader Moabilion, Zaraei, and with him two hundred fiftie men: 35 Of the children of Zachues, Iechonias of Zechoel, and with him two hundred fiftie men: 36 of the children of Sala, Maasias of
+Gotholia, & with him seuentie men: 37 of the children of Saphatia, Zarias of Michel, and with him eightie men: 38 of the children of Iob, Abdias of Iehel, and with him two hundred twelue men: 39 of the children of Bania, Salimoth, the sonne of Iosaphia, and with him an hundred sixtie men: 40 of the children of Beer, Zacharias Bebei, and with him two hundred eight men: 41 of the children of Ezead, Ioannes of Eccetan, and with him an hundred ten men: 42 of the children of Adonicam, which were last, and these are their names, Eliphalam the sonne of Gebel, and Semeias, and with him seuentie men. 43 And I gathered them together to the riuer that is called Thia, and we camped there three dayes, and vewed them againe. 44 And of the children of the Priestes and Leuites I found not there. 45 And I sent to Eleazarus, and Eccelon, and Masman, and Maloban, and Enaathan, and Samea, and Ioribum, Nathan, Enuaugam, Zacharias, and Mosolam the leaders them selues, and that were skilful. 46 And I sayd to them that they should come to Loddeus, who was at the place of the treasurie. 47 And I commanded them to say to Loddeus, and his brethren, and to them that were in the treasurie, that they should send vs them that might doe the function of priesthood in the house of the Lord our God. 48 And they brought vnto vs according to the mightie hand of the Lord our God cunning men: of the children of Moholi, the sonne of Leui, the sonne of Israel, Sebebia, & his sonnes and brethren, which were eightene: 49 Asbia, and Amin of the sonnes of the children of Chananeus, and their children twentie men. 50 And of them that serued the temple, whom Dauid gaue, and the princes themselues to the ministerie of the Leuites of them that serued the temple, two hundred twentie. Al their names were signified in writings. 51 And I vowed there a fast to the yong men in the sight of God, that I might aske of him a good iourney for vs, and them that were with vs, and for the children, and the cattel because of ambushementes. 52 For I was ashamed to aske of the king footemen and horsemen in my companie, to guard vs, against our aduersaries. 53 For we sayd to the king that the power of our Lord wil be with them that seeke him with al affection. 54 And agayne we besought the Lord our God according to these thinges: whom also we had propicious, and we obteyned of our God. 55 And I separated of the rulers of the people, and of the Priestes of the temple, twelue men, and Sedebia, and Asanna, and with them of their brethren ten men. 56 And I weyed to them the gold and siluer, and the vessels of the house of our God perteyning to the Priestes, which the king had geuen, and his counselers, and the princes, and al Israel. 57 And when I had weyed it, I deliuered of siluer an hundred fiftie talentes, and siluer vessels of an hundred talentes, and of gold an hundred talentes. 58 And of vessels of gold seuen score and twelue brasen vessels good of shyning brasse, resembling the forme of gold. 59 And I sayd to them: You are also sanctified to our Lord, and the vessels be holie, and the gold and siluer is vowed to our Lord the God of our fathers. 60 Watch and keepe, til you deliuer them to some of the rulers of the people, and to the Priestes, and Leuites, and to the princes of the cities of Israel in Ierusalem, in the treasurie of the house of our God. 61 And those Priestes and Leuites that receiued the gold and siluer and vessels, brought it to Ierusalem into the temple of our Lord. 62 And we went forward from the riuer Thia, the twelfth day of the first moneth, til we entred into Ierusalem. 63 And when the third day was come, in the fourth day the gold being weyed, and the siluer, was deliuered in the house of the Lord our God, to Marimoth Priest the sonne of Iori. 64 And with him was Eleazar the sonne of Phinees: and with them were Iosadus the sonne of Iesus, and Medias, and Banni the sonne of a Leuite, by number and weight al thinges. 65 And the weight of them was writen the same houre. 66 And they that came out of the captiuitie, offered sacrifice to our Lord the God of Israel, oxen twelue, for al Israel, rammes eightie six, 67 lambes seuentie two, bucke goates for sinne twelue, and for health twelue kyne, al for the sacrifice of our Lord. 68 And they read againe the preceptes of the king to the kinges officers, and to the deputies of Coelesyria, and Phoenice: and they honored the nation, and the temple of our Lord. 69 And these thinges being finished, the rulers came to me, saying: The stocke of Isreal, and the princes, and the Priestes, and the Leuites, (1 Esd 9:1) 70 and the strange people, and nations of the land haue not separated their vncleannes from the Chananeites, and Hetheites, and Pherezeites, and Iebuseites, and Moobites, & AEgyptians, and Idumeians. 71 For they are ioyned to their daughters both themselues, and their sonnes: and the holie sede is mingled with the strange nations of the earth, and the rulers and magistrates were partakers of that iniquitie from the beginning of the reigne it self. 72 And forthwith as I heard these thinges, I rent my garmentes and sacred tunike: and tearing the heares of my head, and my beard, I sate sorowful and heauie. 73 And there assembled to me mourning vpon this iniquitie, as manie as were then moued by the word of our Lord the God of Israel, and I sate sad vntil the euening sacrifice. 74 And I rising vp from fasting, hauing my garmentes rent and the sacred tunike, kneeling, and stretching forth my handes to our Lord, 75 I sayd: Lord I am confounded, and ashamed before thy face, 76 for our sinnes are multiplied ouer our heades, and our iniquities are exalted euen to heauen. 77 Because from the times of our fathers we are in great sinne vnto this day. 78 And for the sinnes of vs, and of our fathers we haue bene deliuered with our brethren, and with our Priestes to the kinges of the earth, into sword and captiuitie, and spoile with confusion vnto this present day. 79 And now what a great thing is this that mercie hath happened to vs from thee o Lord God, & leaue thou vnto vs a roote, and a name in the place of thy sanctification, 80 to discouer our light in the house of the Lord our God, to geue vs meate in al the time of our bondage. 81 And when we serued, we were not forsaken of the Lord our God: but he sette vs in fauour, appointing the kinges of the Persians to geue us meate, 82 and to glorifie the temple of the Lord our God, and to build the desolations of Sion, to geue vs stabilitie in Iurie, and Ierusalem. 83 And now what say we Lord, hauing these thinges? For we haue transgressed thy preceptes, which thou gauest into the handes of thy seruantes the prophetes, 84 saying: That the land into which ye entred to possesse the inheritance therof, is a land polluted with the coinquinations of the strangers of the land, and their vncleanes hath filled it wholy with their filthines. 85 And now your daughters you shal not match with their sonnes, and their daughters you shal not take for your sonnes. 86 And you shal not seeke to haue peace with them for euer, that growing strong you may eate the best things of the land, and may distribute the inheritance to your children for euer. 87 And the thinges that happen to vs, al are done for our nauhtie workes, and our great sinnes. 88 And thou gauest vs such a roote, and we are returned againe to transgresse thy ordinances, that we would be mingled with the vncleannes of the nations of this land. 89 Wilt not thou be wrath with vs to destroy vs, til there be no roote left nor our name? 90 Lord God of Israel thou art true. For there is a roote left vntil this present day. 91 Behold, now we are in thy sight in our iniquities. For it is not to stand any longer before thee in these matters. 92 And when Esdras with adoration confessed weeping, lying flat on the ground before the temple, there were gathered before him out of Ierusalem a verie great multitude, men and wemen, and yong men and yong wemen. For there was great weeping in the multitude it self. (1 Esd 10:1) 93 And when he had cried, Iechonias of Ieheli of the children of Israel, sayd to Esdras: We haue sinned against our Lord, for that we haue taken vnto vs in mariage strange wemen of the nations of the land. 94 And now thou art ouer al Israel, in these therfore let there be an othe from our Lord to expel al our wiues that are of strangers with their children. 95 As it was decreed to thee of the ancesters according to the law of our Lord, rising vp declare it. 96 For to thee the busines perteineth, and we are with thee: doe manfully. 97 And Esdras rysing vp adiured the princes of the Priestes and Leuites, and al Israel to doe according to these thinges and they sware.
 
 CHAP. IX.
 
 Esdras fasting for the sinnes of the people, commandeth that they separate al strange wemen from them. 18. The Priestes and Leuites, which had offended herein, are recited. 38 He readeth the law before the people: 48 certaine doe expound to the multitudes in seueral places. 52 And so they are dismissed with ioy.
 
-AND Esdras rysing vp from before the court of the temple, went into the chamber of Ionathas the sonne of Nasabi. (1 Esd 10:6) 2 And lodging there he tasted no bread, nor dranke water for the iniquitie of the multitude. 3 And there was proclamation made in al Iurie, & in Ierusalem to al that were of the captiuitie gathered in Ierusalem, 4 that whosoeuer shal not appeare with in two or three dayes, according to the iudgement of the ancients sitting vpon it, their goods should be taken away, and himselfe should be iudged an alien from the multitude of the captiuitie. 5 And al were gathered that were of the tribe of Iuda, and of Beniamin within three dayes in Ierusalem: this is the ninth moneth, the twentith day of the moneth. 6 And al the multitude sate in the court of the temple trembling, for the present winter. 7 And Esdras rysing vp sayd to them: You haue done vnlawfully taking to you in mariage strang wiues, that you might adde to the sinnes of Israel. 8 And now geue confession, & magnificence to our Lord the God of our fathers: 9 and accomplish his wil, and depart from the nations of the land, and from your wiues the strangers. 10 And al the multitude cried, and they sayd with a lowde voice: As thou hast sayd, we wil doe. 11 But because the multitude is great, and winter time, and we can not stand in the ayre without succour: and this is a worke for vs not of one day, nor of two, for we haue sinned much in these thinges: 12 Let the rulers of the multitude stand, and that dwel with vs, and as manie as haue with them forreine wiues, 13 and at a time appointed let the priestes out of euerie place, and the iudges assist, vntil they appeaze the wrath of our Lord concerning this busines. 14 And Ionathas the sonne of Ezeli, and Ozias of Thecam tooke vpon them according to these wordes: and Bosoramus, and Leuis, and Sabbathaeus, wrought together with them. 15 And al that were of the captiuitie stood according to al these thinges. 16 And Esdras the priest chose vnto him men the great princes of their fathers according to their names: & they sate together in the newmoone of the tenth moneth to examine this busines. 17 And they determined of the men that had outlandish wiues, vntil the newmoone of the first moneth. 18 And there were found of the priestes entermingled that had outlandish wiues. 19 Of the sonnes of Iesus the sonne of Iosedec, and his brethren: Maseas, and Eleazarus, and Ioribus, and Ioadeus, 20 and they put to their handes to expel their wiues: and to offer a ramme to obtayne pardon for their ignorance. 21 And the sonnes of Semmeri: Maseas and Esses, Ieelech, and Azarias. 22 And of the children of Fofere: Limosias, Hismaenis, and Nathanee, Iussio, Reddus, and Thalsas. 23 And of the Leuites: Iorabdus, and Semeis, and Colnis, and Calitas, and Facteas, and Coluas, and Eliomas, 24 and of the sacred singing men, Eliasib, Zaccarus. 25 And of the porters, Salumus, and Tolbanes. 26 And of Israel: of the sonnes of Foro, Ozi, and Remias, and Geddias, & Melchias, and Michelus, Eleazarus, and Iammebias, and Bannas. 27 And of the sonnes of Iolaman: Chamas, and Zacharias, and Iezuelus, and Ioddius, and Erimoth, and Helias. 28 And of the sonnes of Zathoim: Eliadas, and Liasumus, Zochias, and Larimoth, & Zabdis, and Thebedias. 29 And of the sonnes of Zebes: Ioannes, and Amanias, and Zabdias, and Emeus. 30 And of the sonnes of Banni: Olamus, & Maluchus, and Ieddeus, and Iasub, and Azabus, & Ierimoth. 31 And of the sonnes of Addin: Nathus, and Moosias, & Caleus, and Raanas, Maaseas, Mathathias, and Beseel, and Bonnus, and Manasses. 32 And of the sonnes of Nuae: Noneas, and Aseas, and Melchias, and Sameas, and Simon, Beniamin, and Malchus, and Marras. 33 And of the sonnes of Asom:
+AND Esdras rysing vp from before the court of the temple, went into the chamber of Ionathas the sonne of Nasabi. (1 Esd 10:6) 2 And lodging there he tasted no bread, nor dranke water for the iniquitie of the multitude. 3 And there was proclamation made in al Iurie, & in
+Ierusalem to al that were of the captiuitie gathered in Ierusalem, 4 that whosoeuer shal not appeare with in two or three dayes, according to the iudgement of the ancients sitting vpon it, their goods should be taken away, and himselfe should be iudged an alien from the multitude of the captiuitie. 5 And al were gathered that were of the tribe of Iuda, and of Beniamin within three dayes in Ierusalem: this is the ninth moneth, the twentith day of the moneth. 6 And al the multitude sate in the court of the temple trembling, for the present winter. 7 And Esdras rysing vp sayd to them: You haue done vnlawfully taking to you in mariage strang wiues, that you might adde to the sinnes of Israel. 8 And now geue confession, & magnificence to our Lord the God of our fathers: 9 and accomplish his wil, and depart from the nations of the land, and from your wiues the strangers. 10 And al the multitude cried, and they sayd with a lowde voice: As thou hast sayd, we wil doe. 11 But because the multitude is great, and winter time, and we can not stand in the ayre without succour: and this is a worke for vs not of one day, nor of two, for we haue sinned much in these thinges: 12 Let the rulers of the multitude stand, and that dwel with vs, and as manie as haue with them forreine wiues, 13 and at a time appointed let the priestes out of euerie place, and the iudges assist, vntil they appeaze the wrath of our Lord concerning this busines. 14 And Ionathas the sonne of Ezeli, and Ozias of Thecam tooke vpon them according to these wordes: and Bosoramus, and Leuis, and Sabbathaeus, wrought together with them. 15 And al that were of the captiuitie stood according to al these thinges. 16 And Esdras the priest chose vnto him men the great princes of their fathers according to their names: & they sate together in the newmoone of the tenth moneth to examine this busines. 17 And they determined of the men that had outlandish wiues, vntil the newmoone of the first moneth. 18 And there were found of the priestes entermingled that had outlandish wiues. 19 Of the sonnes of Iesus the sonne of Iosedec, and his brethren: Maseas, and Eleazarus, and Ioribus, and Ioadeus, 20 and they put to their handes to expel their wiues: and to offer a ramme to obtayne pardon for their ignorance. 21 And the sonnes of Semmeri: Maseas and Esses, Ieelech, and Azarias. 22 And of the children of Fofere: Limosias, Hismaenis, and Nathanee, Iussio, Reddus, and Thalsas. 23 And of the Leuites: Iorabdus, and Semeis, and Colnis, and Calitas, and Facteas, and Coluas, and Eliomas, 24 and of the sacred singing men, Eliasib, Zaccarus. 25 And of the porters, Salumus, and Tolbanes. 26 And of Israel: of the sonnes of Foro, Ozi, and Remias, and Geddias, & Melchias, and Michelus, Eleazarus, and Iammebias, and Bannas. 27 And of the sonnes of Iolaman: Chamas, and Zacharias, and Iezuelus, and Ioddius, and Erimoth, and Helias. 28 And of the sonnes of Zathoim: Eliadas, and Liasumus, Zochias, and Larimoth, & Zabdis, and Thebedias. 29 And of the sonnes of Zebes: Ioannes, and Amanias, and Zabdias, and Emeus. 30 And of the sonnes of Banni: Olamus, & Maluchus, and Ieddeus, and Iasub, and Azabus, & Ierimoth. 31 And of the sonnes of Addin: Nathus, and Moosias, & Caleus, and Raanas, Maaseas, Mathathias, and Beseel, and Bonnus, and Manasses. 32 And of the sonnes of Nuae: Noneas, and Aseas, and Melchias, and Sameas, and Simon, Beniamin, and Malchus, and Marras. 33 And of the sonnes of Asom:
 Carianeus, Mathathias, & Bannus, & Eliphalach, and Manasses, and Semei. 34 And of the sonnes of Banni: Ieremias, and Moadias, and Abramus, & Iohel, and Baneas, & Pelias, and Ionas, and Marimoth, & Eliasib, and Matheneus, and Eliasis, and Orizas, and Dielus, and Semedius, & Zambris, and Iosephus. 35 And of the sonnes of Nobei: Idelus, and Mathathias, and Sabadus, and Zecheda, Zedmi, and Iessei, Baneas. 36 Al these maried outlandish wiues, and did put them away with their children. 37 And the Priestes and the Leuites, and they that were of Israel, dwelt in Ierusalem, and in the whole countrie in the newmoone of the seuenth moneth. And the children of Israel were in their habitations. 38 And al the multitude was gathered together into the court, which is on the east of the sacred gate: 39 and they sayd to Esdras the high priest, and reader, that he should bring the law of Moyses, which was deliuered of our Lord the God of Israel. 40 And Esdras the high priest brought the law to al the multitude of them from man vnto woman, and to al the priestes to heare the law in the newmoone of the seuenth moneth. 41 And he read in the court, which is before the sacred gate of the temple, from breake of day vntil euening before men and wemen. And they al gaue their minde to the law. 42 And Esdras the priest, and reader of the law stoode vpon a tribunal of wood, which was made. 43 And by him stood Mathathias, and Samus, and Ananias, Azarias, Vrias, Ezechias, and Balsamus on the right hand, 44 and on the left Faldeus, Misael, Malachias, Ambusthas, Sabus, Nabadias, and Zacharias. 45 And Esdras tooke the booke before al the multitude: for he was chiefe in glorie in the sight of al. 46 And when he had ended the law, they stood al vpright: and Esdras blessed our Lord the most high God, the God of Sabaoth omnipotent. 47 And al the people answered: Amen. And lifting vp their handes falling on the ground, they adored our Lord. 48 Iesus and Banaeus, and Sarebias, and Iaddimus, and Accubus, and Sabbathaeus, and Calithes, & Azarias, and Ioradus, and Ananias, and Philias Leuites, 49 who taught the law of our Lord, and read the same in the multitude, & euerie one preferred them that vnderstood the lesson. 50 And Atharathes sayd to Esdras the high priest and the reader, and to the Leuites, that taught the multitude, 51 saying: This day is sancitified to our Lord. And they al wept, when they had heard the law. 52 And Esdras sayd, departing therfore eate ye al the fattest thinges, & drinke al most swete things, and send giftes to them that haue not. 53 For this is the holy day of our Lord, & be not sad. For our Lord wil glorifie you. 54 And the Leuites denounced openly to al, saying: This day is holie, be not sad. 55 And they went al to eate, and drinke, and make merie, and to geue giftes to them that had not, that they might make merie, for they were excedingly exalted with the wordes that they were taught. 56 And they were al gathered in Ierusalem to celebrate the ioy, according to the testament of our Lord the God of Israel.
 
 THE FOVRTH BOOKE OF ESDRAS.
@@ -82527,7 +82691,8 @@ THE PROPHECIE OF ABDIAS.
 
 ABDIAS borne in Sichem, of the tribe Ephraim, prophecied the same time with Amos; so briefly that his prophecie is not parted into chapters:
 1. against the Idumeans; foreshewing their destruction; 10. for their
-perpetual emnitie against the Iewes, and confederacie with the Chaldees. 17. The captiuitie and relaxation of the Iewes. 19. And redemption of the whole world by Christ.
+perpetual emnitie against the Iewes, and confederacie with the
+Chaldees. 17. The captiuitie and relaxation of the Iewes. 19. And redemption of the whole world by Christ.
 
 THE vision of Abdias. Thus sayth our Lord God to Edom: We haue heard a bruit from our Lord, and he hath sent a legate to the Gentils: Rise ye, and let vs arise against him into battel. 2 Behold I haue geuen thee a litle one in the Gentils: thou art contemptible excedingly. 3 The pride of thy hart hath extolled thee, dwelling in the clefts of rockes, exalting thy throne: which sayst in thy hart: Who shal plucke me downe to the earth. 4 If thou shalt be exalted as an eagle, and if thou shalt set thy nest among the starres: thence wil I plucke thee downe, sayth our Lord. 5 If theues had gone in to thee, if robbers by night, how hadst thou held thy peace. would not they haue stolen thinges sufficent for themselues. if the grape gathereres had entered in to thee, would they not haue left thee at the least a cluster. 6 How haue they searched Esau, haue they sought out his hidden thinges. 7 Euen to the border haue they cast thee out: al the men of thy league haue mocked thee: the men of thy peace haue peuailed against thee: they that eate with thee, shal lay embushments vnder thee: there is no wisedom in him. 8 Why, shal not I in that day, sayth our Lord, destroy the wise out of Idumea, and prudence from the mount of Esau, 9 And thy valients of the South shal feare, that man may perish from the mount of Esau. 10 For the slaughter, and for the iniquitie against thy brother Iacob, confusion shal couer thee, and thou shalt perish for euer. 11 In the day when thou stoodest against him, when strangers tooke his armie, and foreners entered his gates, and vpon Ierusalem cast lotte: thou also wast as one of them. 12 And thou shalt not dispise in the day of thy brother, in the day of his peregrination: and thou shalt not reioyce ouer the children of Iuda, in the day of their perdition: & thou shalt not magnifie thy mouth in the day of distresse. 13 Neither shalt thou enter the gate of my people in the day of their ruine: neither shalt thou also dispise in his euils in the day of his distruction: and thou shalt not be sent out against his armie in the day of his destruction. 14 Neither shalt thou stand in the outgoings to kil them that flee: and thou shalt not shut vp his remnant in the day of tribulation. 15 Because the day of our Lord is at hand vpon al nations: as thou hast done, so shal it be done to thee: thy retribution he wil returne vpon thine owne head. 16 For as you haue drunke vpon my holie mount, shal al Gentils drinke continually: & they shal drinke, and swallow vp, and they shal be as though they were not. 17 And in mount Sion shal be saluation, and it shal be holie: and the house of Iacob shal possesse those that had possessed them. 18 And the house of Iacob shal be a fyre, and the house of Ioseph a flame, and the house of Esau stubble: and they shal be kindled in them, and shal deuoure them: and there shal be no remaynes of the house of Esau, because our Lord hath spoken. 19 And they that are toward the South, shal inherite the mount of Esau, and they in the champaine countries, Philisthiims: and they shal possesse the region of Ephraim, and the region of Samaria: and Beniamin shal possesse Galaad. 20 And the transmigration of this host of the children of Israel, al places of the Chananeits euen to Sarepta: and the transmigration of Ierusalem, that is in Bosphorus, shal possesse the cities of the South. 21 And sauiours shal ascend into mount Sion to iudge the mount of Esau: and the kingdom shal be to our Lord.
 
@@ -82665,7 +82830,8 @@ Exinanited. Abased excedingly. [Phil 2:7]
 
 G
 
-Gratis. An vsual vvord to signifie, for nothing, freely, for Godamercie, vvithout desert.
+Gratis. An vsual vvord to signifie, for nothing, freely, for
+Godamercie, vvithout desert.
 
 H
 
@@ -82690,7 +82856,8 @@ P
 
 Paraclete. By interpretation is either a comforter, or an aduocate: and therfore to translate it by any one of them only, is perhaps to abridge the sense of this place. [John 14:16]
 
-Parasceue. The Ievves Sabboth-eue, Good friday. [Mark 15:42] Parasceue is as solemne a word for the Sabboth eue, as Sabboth is for the Iewes seuenth day, and now among Christians much more solemner, taken for Good-friday onely. These wordes then we thought it far better to keepe in the text, and to tel their signification in the margent or in a table for that purpose, then to disgrace bothe the text and them with translating them.
+Parasceue. The Ievves Sabboth-eue, Good friday. [Mark 15:42]
+Parasceue is as solemne a word for the Sabboth eue, as Sabboth is for the Iewes seuenth day, and now among Christians much more solemner, taken for Good-friday onely. These wordes then we thought it far better to keepe in the text, and to tel their signification in the margent or in a table for that purpose, then to disgrace bothe the text and them with translating them.
 
 Pasche. Easter, and the Paschal lambe. [Luke 22:1]
 

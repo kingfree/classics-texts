@@ -15,7 +15,8 @@ src_sha256: "828981810bfe773b2b621acfbd186c956d9f6e8dd392ad1028e8409d0c3483d7"
 
 # 孟德斯鸠：波斯人信札（Lettres persanes，法文原文） · 卷二
 
-Produced by Laurent Vogel, Pierre Lacaze and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica) at http://gallica.bnf.fr)
+Produced by Laurent Vogel, Pierre Lacaze and the Online
+Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica) at http://gallica.bnf.fr)
 
 LETTRES PERSANES
 
@@ -589,7 +590,8 @@ Voici le discours qu'un des généraux de la ville de Paris prononça dans un co
 
 «Par bonheur pour nous, il ne parle pas bien françois; et il l'écorche tellement, qu'il n'est pas possible que ses affaires ne déclinent. Nous ne manquons pas de faire bien remarquer au peuple le ton ridicule dont il prononce[D]. Nous relevâmes, il y a quelques jours, une faute de grammaire si grossière, qu'on en fit des farces par tous les carrefours.
 
-[Note D: (Note de l'auteur, extraite de l'_édition_ 1721 2e, Cologne, Pierre Marteau.)
+[Note D: (Note de l'auteur, extraite de l'_édition_ 1721 2e,
+Cologne, Pierre Marteau.)
 
 Le cardinal Mazarin, voulant prononcer l'_arrêt d'Union_, dit devant les députés du parlement: l'_Arrêt_ d'_Ognon_, de quoi le peuple fit force plaisanteries.]
 
@@ -629,7 +631,8 @@ On ne sauroit trouver dans l'Amérique la deux-centième partie des hommes qui y
 
 L'Asie n'est guères en meilleur état. Cette Asie mineure, qui contenoit tant de puissantes monarchies, et un nombre si prodigieux de grandes villes, n'en a plus que deux ou trois. Quant à la grande Asie, celle qui est soumise au Turc n'est pas plus pleine; et pour celle qui est sous la domination de nos rois, si on la compare à l'état florissant où elle étoit autrefois, on verra qu'elle n'a qu'une très-petite partie des habitants qui y étoient sans nombre du temps des Xerxès et des Darius.
 
-Quant aux petits États qui sont autour de ces grands empires, ils sont réellement déserts: tels sont les royaumes d'Irimette, de Circassie et de Guriel. Tous ces princes, avec de vastes États, comptent à peine cinquante mille sujets.
+Quant aux petits États qui sont autour de ces grands empires, ils sont réellement déserts: tels sont les royaumes d'Irimette, de
+Circassie et de Guriel. Tous ces princes, avec de vastes États, comptent à peine cinquante mille sujets.
 
 L'Égypte n'a pas moins manqué que les autres pays.
 
@@ -858,7 +861,8 @@ Quand un pays est désert, c'est un préjugé de quelque vice particulier de la 
 
 Les Romains savoient cela par expérience; ils reléguoient tous les criminels en Sardaigne, et ils y faisoient passer des Juifs. Il fallut se consoler de leur perte; chose que le mépris qu'ils avoient pour ces misérables rendoit très-facile.
 
-Le grand Cha-Abas, voulant ôter aux Turcs, le moyen d'entretenir de grosses armées sur les frontières, transporta presque tous les Arméniens hors de leur pays, et en envoya plus de vingt mille familles dans la province de Guilan, qui périrent presque toutes en très-peu de temps.
+Le grand Cha-Abas, voulant ôter aux Turcs, le moyen d'entretenir de grosses armées sur les frontières, transporta presque tous les
+Arméniens hors de leur pays, et en envoya plus de vingt mille familles dans la province de Guilan, qui périrent presque toutes en très-peu de temps.
 
 Tous les transports de peuples faits à Constantinople n'ont jamais réussi.
 
@@ -1109,7 +1113,8 @@ Les premiers gouvernements du monde furent monarchiques: ce ne fut que par hasar
 La Grèce ayant été abîmée par un déluge, de nouveaux habitants vinrent la peupler: elle tira presque toutes ses colonies d'Égypte et des contrées de l'Asie les plus voisines; et, comme ces pays étoient gouvernés par des rois, les peuples qui en sortirent furent gouvernés de même. Mais la tyrannie de ces princes devenant trop pesante, on secoua le joug; et du débris de tant de royaumes s'élevèrent ces républiques qui firent si fort fleurir la Grèce, seule polie au milieu des barbares.
 
 L'amour de la liberté, la haine des rois, conserva longtemps la Grèce dans l'indépendance, et étendit au loin le gouvernement républicain. Les villes grecques trouvèrent des alliées dans l'Asie mineure: elles y envoyèrent des colonies aussi libres qu'elles, qui leur servirent de remparts contre les entreprises des rois de Perse.
-Ce n'est pas tout: la Grèce peupla l'Italie; l'Italie, l'Espagne, et peut-être les Gaules. On sait que cette grande Hespérie, si fameuse chez les anciens, étoit au commencement la Grèce, que ses voisins regardoient comme un séjour de félicité: les Grecs qui ne trouvoient point chez eux ce pays heureux, l'allèrent chercher en Italie; ceux de l'Italie, en Espagne; ceux d'Espagne, dans la Bétique ou le Portugal: de manière que toutes ces régions portèrent ce nom chez les anciens. Ces colonies grecques apportèrent avec elles un esprit de liberté qu'elles avoient pris dans ce doux pays. Ainsi, on ne voit guère, dans ces temps reculés, de monarchies dans l'Italie, l'Espagne, les Gaules. On verra bientôt que les peuples du Nord et d'Allemagne n'étoient pas moins libres: et, si l'on trouve des vestiges de quelque royauté parmi eux, c'est qu'on a pris pour des rois les chefs des armées ou des républiques.
+Ce n'est pas tout: la Grèce peupla l'Italie; l'Italie, l'Espagne, et peut-être les Gaules. On sait que cette grande Hespérie, si fameuse chez les anciens, étoit au commencement la Grèce, que ses voisins regardoient comme un séjour de félicité: les Grecs qui ne trouvoient point chez eux ce pays heureux, l'allèrent chercher en Italie; ceux de l'Italie, en Espagne; ceux d'Espagne, dans la Bétique ou le
+Portugal: de manière que toutes ces régions portèrent ce nom chez les anciens. Ces colonies grecques apportèrent avec elles un esprit de liberté qu'elles avoient pris dans ce doux pays. Ainsi, on ne voit guère, dans ces temps reculés, de monarchies dans l'Italie, l'Espagne, les Gaules. On verra bientôt que les peuples du Nord et d'Allemagne n'étoient pas moins libres: et, si l'on trouve des vestiges de quelque royauté parmi eux, c'est qu'on a pris pour des rois les chefs des armées ou des républiques.
 
 Tout ceci se passoit en Europe: car, pour l'Asie et l'Afrique, elles ont toujours été accablées sous le despotisme, si vous en exceptez quelques villes de l'Asie mineure dont nous avons parlé, et la république de Carthage en Afrique.
 
@@ -1121,7 +1126,8 @@ César opprima la république romaine, et la soumit à un pouvoir arbitraire.
 
 L'Europe gémit longtemps sous un gouvernement militaire et violent, et la douceur romaine fut changée en une cruelle oppression.
 
-Cependant une infinité de nations inconnues sortirent du Nord, se répandirent comme des torrents dans les provinces romaines; et, trouvant autant de facilité à faire des conquêtes qu'à exercer leurs pirateries, les démembrèrent et en firent des royaumes. Ces peuples étoient libres et ils bornoient si fort l'autorité de leurs rois, qu'ils n'étoient proprement que des chefs ou des généraux. Ainsi ces royaumes, quoique fondés par la force, ne sentirent point le joug du vainqueur. Lorsque les peuples d'Asie, comme les Turcs et les Tartares, firent des conquêtes, soumis à la volonté d'un seul, ils ne songèrent qu'à lui donner de nouveaux sujets, et à établir par les armes son autorité violente: mais les peuples du Nord, libres dans leur pays, s'emparant des provinces romaines, ne donnèrent point à leurs chefs une grande autorité. Quelques-uns même de ces peuples, comme les Vandales en Afrique, les Goths en Espagne, déposoient leurs rois dès qu'ils n'en étoient pas satisfaits; et, chez les autres, l'autorité du prince étoit bornée de mille manières différentes: un grand nombre de seigneurs la partageoient avec lui; les guerres n'étoient entreprises que de leur consentement; les dépouilles étoient partagées entre le chef et les soldats; aucun impôt en faveur du prince; les lois étoient faites dans les assemblées de la nation. Voilà le principe fondamental de tous ces États, qui se formèrent des débris de l'empire romain.
+Cependant une infinité de nations inconnues sortirent du Nord, se répandirent comme des torrents dans les provinces romaines; et, trouvant autant de facilité à faire des conquêtes qu'à exercer leurs pirateries, les démembrèrent et en firent des royaumes. Ces peuples étoient libres et ils bornoient si fort l'autorité de leurs rois, qu'ils n'étoient proprement que des chefs ou des généraux. Ainsi ces royaumes, quoique fondés par la force, ne sentirent point le joug du vainqueur. Lorsque les peuples d'Asie, comme les Turcs et les
+Tartares, firent des conquêtes, soumis à la volonté d'un seul, ils ne songèrent qu'à lui donner de nouveaux sujets, et à établir par les armes son autorité violente: mais les peuples du Nord, libres dans leur pays, s'emparant des provinces romaines, ne donnèrent point à leurs chefs une grande autorité. Quelques-uns même de ces peuples, comme les Vandales en Afrique, les Goths en Espagne, déposoient leurs rois dès qu'ils n'en étoient pas satisfaits; et, chez les autres, l'autorité du prince étoit bornée de mille manières différentes: un grand nombre de seigneurs la partageoient avec lui; les guerres n'étoient entreprises que de leur consentement; les dépouilles étoient partagées entre le chef et les soldats; aucun impôt en faveur du prince; les lois étoient faites dans les assemblées de la nation. Voilà le principe fondamental de tous ces États, qui se formèrent des débris de l'empire romain.
 
     De Venise, le 20 de la lune de Rhégeb, 1719.
 
@@ -1271,7 +1277,8 @@ RICA AU MÊME.
 
 Voici un grand exemple de la tendresse conjugale, non-seulement dans une femme, mais dans une reine. La reine de Suède, voulant à toute force associer le prince son époux à la couronne, pour aplanir toutes les difficultés, a envoyé aux états une déclaration par laquelle elle se désiste de la régence, en cas qu'il soit élu.
 
-Il y a soixante et quelques années qu'une autre reine, nommée Christine, abdiqua la couronne pour se donner tout entière à la philosophie. Je ne sais lequel de ces deux exemples nous devons admirer davantage.
+Il y a soixante et quelques années qu'une autre reine, nommée
+Christine, abdiqua la couronne pour se donner tout entière à la philosophie. Je ne sais lequel de ces deux exemples nous devons admirer davantage.
 
 Quoique j'approuve assez que chacun se tienne ferme dans le poste où la nature l'a mis; et que je ne puisse louer la foiblesse de ceux qui, se trouvant au-dessous de leur état, le quittent comme par une espèce de désertion; je suis cependant frappé de la grandeur d'âme de ces deux princesses, et de voir l'esprit de l'une et le coeur de l'autre supérieurs à leur fortune. Christine a songé à connoître dans le temps que les autres ne songent qu'à jouir; et l'autre ne veut jouir que pour mettre tout son bonheur entre les mains de son auguste époux.
 
@@ -1369,7 +1376,8 @@ Voici une lettre que je reçus hier d'un savant: elle te paroîtra singulière.
 «Lorsque mon oncle eut fermé les yeux, j'aurois fort souhaité de le faire enterrer avec les cérémonies observées par les anciens Grecs et Romains: mais je n'avois pour lors ni lacrymatoires, ni urnes, ni lampes antiques.
 
 «Mais depuis je me suis bien pourvu de ces précieuses raretés. Il y a quelques jours que je vendis ma vaisselle d'argent pour acheter une lampe de terre qui avoit servi à un philosophe stoïcien. Je me suis défait de toutes les glaces dont mon oncle avoit couvert presque tous les murs de ses appartements, pour avoir un petit miroir un peu fêlé, qui fut autrefois à l'usage de Virgile: je suis charmé d'y voir ma figure représentée, au lieu de celle du cygne de Mantoue. Ce n'est pas tout: j'ai acheté cent louis d'or cinq ou six pièces de monnoie de cuivre qui avoit cours il y a deux mille ans.
-Je ne sache pas avoir à présent dans ma maison un seul meuble qui n'ait été fait avant la décadence de l'empire. J'ai un petit cabinet de manuscrits fort précieux et fort chers: quoique je me tue la vue à les lire, j'aime beaucoup mieux m'en servir que des exemplaires imprimés, qui ne sont pas si corrects, et que tout le monde a entre les mains. Quoique je ne sorte presque jamais, je ne laisse pas d'avoir une passion démesurée de connoître tous les anciens chemins qui étoient du temps des Romains. Il y en a un qui est près de chez moi, qu'un proconsul des Gaules fit faire il y a environ douze cents ans: lorsque je vais à ma maison de campagne, je ne manque jamais d'y passer, quoiqu'il soit très incommode, et qu'il m'allonge de plus d'une lieue; mais ce qui me fait enrager, c'est qu'on y a mis des poteaux de bois de distance en distance, pour marquer l'éloignement des villes voisines; je suis désespéré de voir ces misérables indices, au lieu des colonnes milliaires qui y étoient autrefois: je ne doute pas que je ne les fasse rétablir par mes héritiers, et que je ne les engage à cette dépense par mon testament. Si vous avez, monsieur, quelque manuscrit persan, vous me ferez plaisir de m'en accommoder: je vous le payerai tout ce que vous voudrez; et je vous donnerai par-dessus le marché quelques ouvrages de ma façon, par lesquels vous verrez que je ne suis point un membre inutile de la république des lettres. Vous y remarquerez entre autres une dissertation, où je prouve que la couronne dont on se servoit autrefois dans les triomphes étoit de chêne, et non pas de laurier: vous en admirerez une autre, où je prouve, par de doctes conjectures tirées des plus graves auteurs grecs, que Cambyses fut blessé à la jambe gauche, et non pas à la droite; une autre, où je prouve qu'un petit front étoit une beauté recherchée par les Romains. Je vous enverrai encore un volume in-quarto, en forme d'explication d'un vers du sixième livre de l'Enéide de Virgile.
+Je ne sache pas avoir à présent dans ma maison un seul meuble qui n'ait été fait avant la décadence de l'empire. J'ai un petit cabinet de manuscrits fort précieux et fort chers: quoique je me tue la vue à les lire, j'aime beaucoup mieux m'en servir que des exemplaires imprimés, qui ne sont pas si corrects, et que tout le monde a entre les mains. Quoique je ne sorte presque jamais, je ne laisse pas d'avoir une passion démesurée de connoître tous les anciens chemins qui étoient du temps des Romains. Il y en a un qui est près de chez moi, qu'un proconsul des Gaules fit faire il y a environ douze cents ans: lorsque je vais à ma maison de campagne, je ne manque jamais d'y passer, quoiqu'il soit très incommode, et qu'il m'allonge de plus d'une lieue; mais ce qui me fait enrager, c'est qu'on y a mis des poteaux de bois de distance en distance, pour marquer l'éloignement des villes voisines; je suis désespéré de voir ces misérables indices, au lieu des colonnes milliaires qui y étoient autrefois: je ne doute pas que je ne les fasse rétablir par mes héritiers, et que je ne les engage à cette dépense par mon testament. Si vous avez, monsieur, quelque manuscrit persan, vous me ferez plaisir de m'en accommoder: je vous le payerai tout ce que vous voudrez; et je vous donnerai par-dessus le marché quelques ouvrages de ma façon, par lesquels vous verrez que je ne suis point un membre inutile de la république des lettres. Vous y remarquerez entre autres une dissertation, où je prouve que la couronne dont on se servoit autrefois dans les triomphes étoit de chêne, et non pas de laurier: vous en admirerez une autre, où je prouve, par de doctes conjectures tirées des plus graves auteurs grecs, que Cambyses fut blessé à la jambe gauche, et non pas à la droite; une autre, où je prouve qu'un petit front étoit une beauté recherchée par les
+Romains. Je vous enverrai encore un volume in-quarto, en forme d'explication d'un vers du sixième livre de l'Enéide de Virgile.
 Vous ne recevrez tout ceci que dans quelques jours; et quant à présent, je me contente de vous envoyer ce fragment d'un ancien mythologiste grec, qui n'avoit point paru jusques ici, et que j'ai découvert dans la poussière d'une bibliothèque. Je vous quitte pour une affaire importante que j'ai sur les bras: il s'agit de restituer un beau passage de Pline le naturaliste, que les copistes du cinquième siècle ont étrangement défiguré. Je suis, etc.»
 
 FRAGMENT D'UN ANCIEN MYTHOLOGISTE.
@@ -1404,7 +1412,8 @@ A Livourne.
 
 Tu me demandes ce que je pense de la vertu des amulettes, et de la puissance des talismans. Pourquoi t'adresses-tu à moi? tu es Juif, et je suis mahométan: c'est-à-dire que nous sommes tous deux bien crédules.
 
-Je porte toujours sur moi plus de deux mille passages du saint Alcoran; j'attache à mes bras un petit paquet, où sont écrits les noms de plus de deux cents dervis: ceux d'Ali, de Fatmé, et de tous les Purs, sont cachés en plus de vingt endroits de mes habits.
+Je porte toujours sur moi plus de deux mille passages du saint
+Alcoran; j'attache à mes bras un petit paquet, où sont écrits les noms de plus de deux cents dervis: ceux d'Ali, de Fatmé, et de tous les Purs, sont cachés en plus de vingt endroits de mes habits.
 
 Cependant je ne désapprouve point ceux qui rejettent cette vertu que l'on attribue à de certaines paroles: il nous est bien plus difficile de répondre à leurs raisonnements, qu'à eux de répondre à nos expériences.
 
@@ -1450,7 +1459,8 @@ Le médecin étoit un homme subtil, rempli des mystères de la cabale, et de la 
 
 _Tisane purgative._
 
-Prenez trois feuilles de la logique d'Aristote en grec; deux feuilles d'un traité de théologie scholastique le plus aigu, comme, par exemple, du subtil Scot; quatre de Paracelse; une d'Avicenne; six d'Averroès; trois de Porphyre; autant de Plotin; autant de Jamblique: faites infuser le tout pendant vingt-quatre heures, et prenez-en quatre prises par jour.
+Prenez trois feuilles de la logique d'Aristote en grec; deux feuilles d'un traité de théologie scholastique le plus aigu, comme, par exemple, du subtil Scot; quatre de Paracelse; une d'Avicenne; six d'Averroès; trois de Porphyre; autant de Plotin; autant de
+Jamblique: faites infuser le tout pendant vingt-quatre heures, et prenez-en quatre prises par jour.
 
 _Purgatif plus violent._
 
@@ -1976,7 +1986,8 @@ _Tyen_, ciel des chinois.
 
 Lettre CXXII
 
-«L'air se charge, comme les plantes...» Alinéa ajouté par le Supplément de 1754.
+«L'air se charge, comme les plantes...» Alinéa ajouté par le
+Supplément de 1754.
 
 Lettre CXXV (Sixième du Supplément de 1754).
 
@@ -2084,7 +2095,8 @@ Mélangez une infusion de Quesnel avec une infusion de Lallemand; que la ferment
 
 «_Lenitivum_.»
 
-Prenez deux feuillets de l'anodin Molina; six pages du laxatif Escobar; une feuille de l'émollient Vasquez: faites infuser dans quatre livres d'eau ordinaire, faites réduire, par la cuisson, à moitié; pressez; et dans l'extrait faites dissoudre trois feuilles du détersif Bauni et du diluant Tamburini.
+Prenez deux feuillets de l'anodin Molina; six pages du laxatif
+Escobar; une feuille de l'émollient Vasquez: faites infuser dans quatre livres d'eau ordinaire, faites réduire, par la cuisson, à moitié; pressez; et dans l'extrait faites dissoudre trois feuilles du détersif Bauni et du diluant Tamburini.
 
 Faites du tout un lavement.
 
@@ -2546,7 +2558,8 @@ Voulant priver les Turcs de soldats sur leurs frontières, il transporta vingt m
 
 =Chardin=, célèbre voyageur en Perse. LXXII.
 
-=Charles XII=, tué devant une place assiégée en Norwége (Frédéricshall). CXXXVII. (_Esprit des lois_.) X, 13.
+=Charles XII=, tué devant une place assiégée en Norwége
+(Frédéricshall). CXXXVII. (_Esprit des lois_.) X, 13.
 
 =Chartreux=. Espèce de dervis taciturnes. LXXXIII.
 
@@ -2727,7 +2740,8 @@ D
 
 Elle croît depuis les temps les plus reculés, dans tous les pays du monde connu. CXIII.
 
-Ses causes physiques, CXIV, et morales, CXV, dans les pays musulmans, CXVI, et chrétiens, CXVII, CXVIII; en Afrique et en Amérique, CXIX; chez les sauvages, CXXI; dans les colonies, CXXIII.
+Ses causes physiques, CXIV, et morales, CXV, dans les pays musulmans, CXVI, et chrétiens, CXVII, CXVIII; en Afrique et en
+Amérique, CXIX; chez les sauvages, CXXI; dans les colonies, CXXIII.
 
 =Dervis= (Lisez prêtres ou moines.) LVII;
 
@@ -3260,7 +3274,8 @@ CXIII.
 
 Tira ses colonies d'Egypte et d'Asie, renversa ses tyrans, se divisa en républiques qui tinrent en échec la Perse, répandirent les arts, peuplèrent l'Italie, colonisèrent la Gaule, et l'Espagne. CXXXI.
 
-=Guèbres=. Antiquité de leur religion; mariage de la soeur avec le frère, «usage introduit par Cambyse» (?) LXVII (_Aphéridon et Astarté_).
+=Guèbres=. Antiquité de leur religion; mariage de la soeur avec le frère, «usage introduit par Cambyse» (?) LXVII (_Aphéridon et
+Astarté_).
 
 La persécution a privé la Perse de «cette nation si appliquée au labourage» (allusion à l'édit de Nantes). LXXXVI.
 
@@ -3675,7 +3690,8 @@ M
 
 Adorateurs du soleil, des étoiles, du feu et des éléments;
 
-Mais leur religion, calomniée par les musulmans, est, selon Montesquieu, un pur monothéisme. _Ibid._
+Mais leur religion, calomniée par les musulmans, est, selon
+Montesquieu, un pur monothéisme. _Ibid._
 
 (Le mazdéisme est une polythéisme dualiste où la lumière et les ténèbres (le bien et le mal) luttent dans le temps et l'espace sans bornes.)
 
@@ -3817,7 +3833,8 @@ CXIX.
 
 Le roi d'Espagne possède des mines d'or. XXIV.
 
-=Ministres=. Enclins à calomnier la nation; toujours plus méchants que le prince dont ils attisent les haines. Le premier ministre de Charles XII, condamné à mort. CXXVIII.
+=Ministres=. Enclins à calomnier la nation; toujours plus méchants que le prince dont ils attisent les haines. Le premier ministre de
+Charles XII, condamné à mort. CXXVIII.
 
 Louis XIV a un ministre de dix-huit ans. XXXVII.
 
@@ -3998,7 +4015,8 @@ Nombre innombrable d'hommes sacrifiés pour extraire l'or et l'argent du fond de
 
 =Oraisons funèbres=. Leur fausseté. XI.
 
-Entrent dans le vomitif du docteur de province, sauf celles de Fléchier. CXXXV.
+Entrent dans le vomitif du docteur de province, sauf celles de
+Fléchier. CXXXV.
 
 =Orateurs=. Leur talent de persuader indépendamment des raisons.
 CXXXV.
@@ -4185,7 +4203,8 @@ Bucoliques, plaisent aux gens de cour;
 
 Dramatiques, poëtes par excellence, maîtres des passions;
 
-Epiques, sévèrement jugés; de là la froideur de Voltaire pour Montesquieu.
+Epiques, sévèrement jugés; de là la froideur de Voltaire pour
+Montesquieu.
 
 Lyriques, qui font de leur art une harmonieuse extravagance.
 CXXXVII.
@@ -4553,7 +4572,8 @@ Origine des sociétés: «un fils est né auprès de son père et il s'y tient: 
 
 «Ouvrage et manifestation de la divinité,» dieu des Guèbres, longtemps «honoré» d'un «culte religieux mais inférieur... dans la ville sainte de Balk.» LXVII.
 
-=Solidarité=. Sa nécessité sociale, prouvée dans l'épisode des Troglodytes. Lettres XI. XII, XIII.
+=Solidarité=. Sa nécessité sociale, prouvée dans l'épisode des
+Troglodytes. Lettres XI. XII, XIII.
 
 =Solim=, eunuque, dénonce les désordres du sérail, CLI.
 
@@ -4777,7 +4797,8 @@ Incertitude des preuves de la virginité. LXXI.
 
 =Vomitifs=. 1º Harangues, oraisons funèbres, opéras nouveaux, romans, mémoires, le tout distillé;
 
-2º Infusion de papier ayant couvert un recueil des pièces des Jésuites français» (J. F.); ou mieux, selon Barbier, des jeux floraux. CXLIII.
+2º Infusion de papier ayant couvert un recueil des pièces des
+Jésuites français» (J. F.); ou mieux, selon Barbier, des jeux floraux. CXLIII.
 
 =Voyages=. Combien plus embarrassants pour les femmes que pour les hommes. XLIII.
 
@@ -4879,7 +4900,8 @@ Cette édition, que nous n'avions pas eu occasion de compulser au moment où fut
 collége des Jésuites. In-8o, 2 tomes en un volume, 150 lettres.
 (Arsenal, 19031 B.)
 
--- La même édition, augmentée des _Lettres turques_ (par Saint-Foix), 2 tomes en un volume.
+-- La même édition, augmentée des _Lettres turques_ (par
+Saint-Foix), 2 tomes en un volume.
 
 Réimpression de la 1re 1721, avec quelques variantes insignifiantes.
 
@@ -4911,7 +4933,8 @@ L'exemplaire de la bibliothèque nationale est relié en un volume.
 première édition des oeuvres complètes, publiée par Richer sous les yeux de M. de Secondat, fils de Montesquieu, avec le concours de Moreau, ancien secrétaire de l'auteur, et imprimeur célèbre qui, suivant Quérard et Brunet, la rendit le modèle des éditions suivantes.
 
 1758. =OEuvres complètes de M. de Montesquieu=, nouvelle édition,
-revue, corrigée et considérablement augmentée _par l'auteur_, Amsterdam et Leipsick, Arkstée et Merkus (3 vol. in-4o). Toutes les additions du _Supplément_ sont intercalées à leur place.
+revue, corrigée et considérablement augmentée _par l'auteur_,
+Amsterdam et Leipsick, Arkstée et Merkus (3 vol. in-4o). Toutes les additions du _Supplément_ sont intercalées à leur place.
 
 Au verso du feuillet de garde (exemplaire de l'Arsenal), note manuscrite indiquant deux collaborateurs pour les _Lettres_. Les _Lettres_ sont au tome III. Dans l'avertissement, Richer réfute les remarques d'un anonyme (Élias Luzac). Selon Brunet, cette édition, très-belle en effet, est plus correcte et moins chère que la précédente. Toutes deux sont d'ailleurs l'oeuvre de Richer et de Moreau. Elles renferment un assez grand nombre de _corrections_ d'après les changements trouvés dans les papiers de l'auteur, et que beaucoup d'éditions subséquentes ont admises. Nous les signalons dans nos _Notes_, sans les accepter; M. de Secondat a seul été à même de les voir et de les certifier, et nous nous défions fort de cette manie d'arrangement et d'atténuations, à laquelle se laissaient aller volontiers les éditeurs des derniers siècles. Au reste, ces variantes sont véritablement insignifiantes.
 
@@ -4928,7 +4951,8 @@ manuscrite mentionnée à l'article 1758.
 1761. =Lettres persanes=, Amsterdam et Paris, Belin. Nouvelle édition,
 augmentée de douze lettres qui ne se trouvent pas dans les précédentes, et d'une table analytique des sujets traités; un vol. in-8o de 527 pages. Réimprimée en 1786.
 
-Le chiffre de _douze lettres_ contient sans doute _Quelques Réflexions sur les Lettres persanes_. En fait, le _Supplément_ de 1754 n'ajoute que _onze_ lettres.
+Le chiffre de _douze lettres_ contient sans doute _Quelques
+Réflexions sur les Lettres persanes_. En fait, le _Supplément_ de 1754 n'ajoute que _onze_ lettres.
 
 Cette édition est la première complète des _Lettres persanes_.
 
@@ -5040,7 +5064,8 @@ Lettre XCIII. Usbek à Rhédi.
 Mort de Louis XIV. Son testament cassé par le parlement.
 Rôle des parlements. Habileté du régent.                           7
 
-Lettre XCIV. Usbek à son frère santon au monastère de Casbin.
+Lettre XCIV. Usbek à son frère santon au monastère de
+Casbin.
 
 A l'adresse des santons, dervis, moines et solitaires.
 Tentations des ascètes de la Thébaïde.                             8
@@ -5280,7 +5305,8 @@ Lettre CXLIII. Rica à Nathanaël Lévi, médecin juif.
 
 Sur les amulettes, talismans et prestiges.                       126
 
-Lettre d'un médecin de province à un médecin de Paris.
+Lettre d'un médecin de province à un médecin de
+Paris.
 
 Vertu dormitive de la _Cour sainte_ du père Caussin.
 Pharmacie nouvelle extraite des oeuvres des philosophes
@@ -5298,7 +5324,8 @@ d'un anatomiste.                                                 135
 
 Lettre CXLVI. Usbek à Rhédi.
 
-Perversion des moeurs publiques sous l'influence de Law. Odieux résultats de l'agiotage érigé en institution
+Perversion des moeurs publiques sous l'influence de
+Law. Odieux résultats de l'agiotage érigé en institution
 publique.                                                        140
 
 Lettre CXLVII. Le grand eunuque à Usbek. (_Roman._)
@@ -5389,7 +5416,8 @@ Les Merveilles de l'Architecture, 3e édit.                _Ibid._
 
 Les Parcs et les Jardins, 2e édition.                     _Ibid._
 
-La Pensée nouvelle, en collaboration avec MM. Louis Asseline, A. Coudereau, Ch. Letourneau, P. Lacombe, etc. 2 vol. gr. in-8o.
+La Pensée nouvelle, en collaboration avec MM. Louis
+Asseline, A. Coudereau, Ch. Letourneau, P. Lacombe, etc. 2 vol. gr. in-8o.
 
 Napoléon Ier (in-32). Bureaux de l_'Éclipse_.
 

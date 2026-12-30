@@ -1721,7 +1721,8 @@ GINA. Oh! Are we to have those two as well?
 
 HJALMAR. Good Lord--two more or less’ll make no difference.
 
-EKDAL (_opening his door and looking in_). I say, Hjalmar---- (_noticing_ GINA.) Oh! I see!
+EKDAL (_opening his door and looking in_). I say, Hjalmar----
+(_noticing_ GINA.) Oh! I see!
 
 GINA. Do you want anything, grandfather?
 
@@ -4168,7 +4169,8 @@ HJALMAR (_springing up_). No, no, she _must_ live! Ah! For God’s sake, Relling
 
 RELLING. She’s shot through the breast. Bleeding inwardly. She must have died on the spot.
 
-HJALMAR. And I, who drove her from me like a wild animal! And scared, she crept into the loft and died for love of me. (_Sobbing._) Never to be able to make that good again! Never to be able to tell her!---- (_Clenching his hands and crying out._) Oh! Thou who art above!--If Thou _art_ there! Why hast Thou done this to me!
+HJALMAR. And I, who drove her from me like a wild animal! And scared, she crept into the loft and died for love of me. (_Sobbing._)
+Never to be able to make that good again! Never to be able to tell her!---- (_Clenching his hands and crying out._) Oh! Thou who art above!--If Thou _art_ there! Why hast Thou done this to me!
 
 GINA. Hush, hush! you must not say such wicked things. We had no right to keep her, I suppose.
 

@@ -43,7 +43,10 @@ NEVER poor Wight of a Dedicator had less hopes from his Dedication, than I have 
 
 I humbly beg, Sir, that you will honour this book, by taking it—(not under your Protection,—it must protect itself, but)—into the country with you; where, if I am ever told, it has made you smile; or can conceive it has beguiled you of one moment’s pain—I shall think myself as happy as a minister of state;——perhaps much happier than any one (one only excepted) that I have read or heard of.
 
-_I am, GREAT SIR, (and, what is more to your Honour) I am, GOOD SIR, Your Well-wisher, and most humble Fellow-subject_,
+_I am, GREAT SIR,
+(and, what is more to your Honour)
+I am, GOOD SIR,
+Your Well-wisher, and most humble Fellow-subject_,
 
 T H E  A U T H O R.
 
@@ -62,7 +65,8 @@ C H A P. II
 
 ———Then, positively, there is nothing in the question that I can see, either good or bad.——Then, let me tell you, Sir, it was a very unseasonable question at least,—because it scattered and dispersed the animal spirits, whose business it was to have escorted and gone hand in hand with the _HOMUNCULUS_, and conducted him safe to the place destined for his reception.
 
-The HOMUNCULUS, Sir, in however low and ludicrous a light he may appear, in this age of levity, to the eye of folly or prejudice;—to the eye of reason in scientific research, he stands confess’d—a BEING guarded and circumscribed with rights.——The minutest philosophers, who by the bye, have the most enlarged understandings, (their souls being inversely as their enquiries) shew us incontestably, that the HOMUNCULUS is created by the same hand,—engender’d in the same course of nature,—endow’d with the same loco-motive powers and faculties with us:—That he consists as we do, of skin, hair, fat, flesh, veins, arteries, ligaments, nerves, cartilages, bones, marrow, brains, glands, genitals, humours, and articulations;—is a Being of as much activity,—and in all senses of the word, as much and as truly our fellow-creature as my Lord Chancellor of _England._—He may be benefitted,—he may be injured,—he may obtain redress; in a word, he has all the claims and rights of humanity, which _Tully, Puffendorf_, or the best ethick writers allow to arise out of that state and relation.
+The HOMUNCULUS, Sir, in however low and ludicrous a light he may appear, in this age of levity, to the eye of folly or prejudice;—to the eye of reason in scientific research, he stands confess’d—a BEING guarded and circumscribed with rights.——The minutest philosophers, who by the bye, have the most enlarged understandings, (their souls being inversely as their enquiries) shew us incontestably, that the
+HOMUNCULUS is created by the same hand,—engender’d in the same course of nature,—endow’d with the same loco-motive powers and faculties with us:—That he consists as we do, of skin, hair, fat, flesh, veins, arteries, ligaments, nerves, cartilages, bones, marrow, brains, glands, genitals, humours, and articulations;—is a Being of as much activity,—and in all senses of the word, as much and as truly our fellow-creature as my Lord Chancellor of _England._—He may be benefitted,—he may be injured,—he may obtain redress; in a word, he has all the claims and rights of humanity, which _Tully, Puffendorf_, or the best ethick writers allow to arise out of that state and relation.
 
 Now, dear Sir, what if any accident had befallen him in his way alone!—or that through terror of it, natural to so young a traveller, my little Gentleman had got to his journey’s end miserably spent;—his muscular strength and virility worn down to a thread;—his own animal spirits ruffled beyond description,—and that in this sad disorder’d state of nerves, he had lain down a prey to sudden starts, or a series of melancholy dreams and fancies, for nine long, long months together.—I tremble to think what a foundation had been laid for a thousand weaknesses both of body and mind, which no skill of the physician or the philosopher could ever afterwards have set thoroughly to rights.
 
@@ -122,7 +126,9 @@ Not one of these instances therefore can be said to break in upon my rest.——
     “My Lord,
 I MAINTAIN this to be a dedication, notwithstanding its singularity in the three great essentials of matter, form and place: I beg, therefore, you will accept it as such, and that you will permit me to lay it, with the most respectful humility, at your Lordship’s feet—when you are upon them,—which you can be when you please;—and that is, my Lord, whenever there is occasion for it, and I will add, to the best purposes too. I have the honour to be,
 
-_My Lord, Your Lordship’s most obedient, and most devoted_, _and most humble servant_, TRISTRAM SHANDY.”
+_My Lord,
+Your Lordship’s most obedient, and most devoted_, _and most humble servant_,
+TRISTRAM SHANDY.”
 
 C H A P. IX
 
@@ -138,7 +144,8 @@ My Lord, if you examine it over again, it is far from being a gross piece of dau
 
 Be pleased, my good Lord, to order the sum to be paid into the hands of Mr. _Dodsley_, for the benefit of the author; and in the next edition care shall be taken that this chapter be expunged, and your Lordship’s titles, distinctions, arms, and good actions, be placed at the front of the preceding chapter: All which, from the words, _De gustibus non est disputandum_, and whatever else in this book relates to HOBBY-HORSES, but no more, shall stand dedicated to your Lordship.—The rest I dedicate to the Moon, who, by the bye, of all the PATRONS or MATRONS I can think of, has most power to set my book a-going, and make the world run mad after it.
 
-_Bright Goddess_, If thou art not too busy with CANDID and Miss CUNEGUND’S affairs,—take _Tristram Shandy’s_ under thy protection also.
+_Bright Goddess_,
+If thou art not too busy with CANDID and Miss CUNEGUND’S affairs,—take _Tristram Shandy’s_ under thy protection also.
 
 C H A P. X
 
@@ -356,7 +363,8 @@ It is a terrible misfortune for this same book of mine, but more so to the Repub
 
 I wish the male-reader has not pass’d by many a one, as quaint and curious as this one, in which the female-reader has been detected. I wish it may have its effects;—and that all good people, both male and female, from example, may be taught to think as well as read.
 
-MEMOIRE presenté à Messieurs les Docteurs de SORBONNE[2]
+MEMOIRE presenté à Messieurs les
+Docteurs de SORBONNE[2]
 
 _UN Chirurgien Accoucheur, represente à Messieurs les Docteurs de_ SORBONNE, _qu’il y a des cas, quoique très rares, où une mere ne sçauroit accoucher, & même où l’enfant est tellement renfermé dans le sein de sa mere, qu’il ne fait parôitre aucune partie de son corps, ce qui seroit un cas, suivant les Rituels, de lui conférer, du moins sous condition, le baptême. Le Chirurgien, qui consulte, prétend, par le moyen d’une_ petite canulle, _de pouvoir baptiser immediatement l’enfant, sans faire aucun tort à la mere.——Il demand si ce moyen, qu’il vient de proposer, est permis & légitime, & s’il peut s’en servir dans les cas qu’il vient d’exposer._
 
@@ -466,7 +474,8 @@ Some, for instance, draw all their characters with wind-instruments.—_Virgil_ 
 
 There are others again, who will draw a man’s character from no other helps in the world, but merely from his evacuations;—but this often gives a very incorrect outline,—unless, indeed, you take a sketch of his repletions too; and by correcting one drawing from the other, compound one good figure out of them both.
 
-I should have no objection to this method, but that I think it must smell too strong of the lamp,—and be render’d still more operose, by forcing you to have an eye to the rest of his _Non-naturals._—Why the most natural actions of a man’s life should be called his Non-naturals,—is another question.
+I should have no objection to this method, but that I think it must smell too strong of the lamp,—and be render’d still more operose, by forcing you to have an eye to the rest of his _Non-naturals._—Why the most natural actions of a man’s life should be called his
+Non-naturals,—is another question.
 
 There are others, fourthly, who disdain every one of these expedients;—not from any fertility of their own, but from the various ways of doing it, which they have borrowed from the honourable devices which the Pentagraphic Brethren[3] of the brush have shewn in taking copies.—These, you must know, are your great historians.
 
@@ -482,7 +491,8 @@ C H A P. XXIV
 
 IF I was not morally sure that the reader must be out of all patience for my uncle _Toby_’s character,——I would here previously have convinced him that there is no instrument so fit to draw such a thing with, as that which I have pitch’d upon.
 
-A man and his HOBBY-HORSE, tho’ I cannot say that they act and re-act exactly after the same manner in which the soul and body do upon each other: Yet doubtless there is a communication between them of some kind; and my opinion rather is, that there is something in it more of the manner of electrified bodies,—and that, by means of the heated parts of the rider, which come immediately into contact with the back of the HOBBY-HORSE,—by long journies and much friction, it so happens, that the body of the rider is at length fill’d as full of HOBBY-HORSICAL matter as it can hold;—so that if you are able to give but a clear description of the nature of the one, you may form a pretty exact notion of the genius and character of the other.
+A man and his HOBBY-HORSE, tho’ I cannot say that they act and re-act exactly after the same manner in which the soul and body do upon each other: Yet doubtless there is a communication between them of some kind; and my opinion rather is, that there is something in it more of the manner of electrified bodies,—and that, by means of the heated parts of the rider, which come immediately into contact with the back of the HOBBY-HORSE,—by long journies and much friction, it so happens, that the body of the rider is at length fill’d as full of
+HOBBY-HORSICAL matter as it can hold;—so that if you are able to give but a clear description of the nature of the one, you may form a pretty exact notion of the genius and character of the other.
 
 Now the HOBBY-HORSE which my uncle _Toby_ always rode upon, was in my opinion an HOBBY-HORSE well worth giving a description of, if it was only upon the score of his great singularity;—for you might have travelled from _York_ to _Dover_,—from _Dover_ to _Penzance_ in _Cornwall_, and from _Penzance_ to _York_ back again, and not have seen such another upon the road; or if you had seen such a one, whatever haste you had been in, you must infallibly have stopp’d to have taken a view of him. Indeed, the gait and figure of him was so strange, and so utterly unlike was he, from his head to his tail, to any one of the whole species, that it was now and then made a matter of dispute,——whether he was really a HOBBY-HORSE or no: But as the Philosopher would use no other argument to the Sceptic, who disputed with him against the reality of motion, save that of rising up upon his legs, and walking across the room;—so would my uncle _Toby_ use no other argument to prove his HOBBY-HORSE was a HOBBY-HORSE indeed, but by getting upon his back and riding him about;—leaving the world, after that, to determine the point as it thought fit.
 
@@ -542,7 +552,8 @@ So, Sir Critick, I could have replied; but I scorn it.—’Tis language unurban
 
 ——Therefore I answer thus:
 
-Pray, Sir, in all the reading which you have ever read, did you ever read such a book as _Locke_’s Essay upon the Human Understanding?——Don’t answer me rashly—because many, I know, quote the book, who have not read it—and many have read it who understand it not:—If either of these is your case, as I write to instruct, I will tell you in three words what the book is.—It is a history.—A history! of who? what? where? when? Don’t hurry yourself—It is a history-book, Sir, (which may possibly recommend it to the world) of what passes in a man’s own mind; and if you will say so much of the book, and no more, believe me, you will cut no contemptible figure in a metaphysick circle.
+Pray, Sir, in all the reading which you have ever read, did you ever read such a book as _Locke_’s Essay upon the Human
+Understanding?——Don’t answer me rashly—because many, I know, quote the book, who have not read it—and many have read it who understand it not:—If either of these is your case, as I write to instruct, I will tell you in three words what the book is.—It is a history.—A history! of who? what? where? when? Don’t hurry yourself—It is a history-book, Sir, (which may possibly recommend it to the world) of what passes in a man’s own mind; and if you will say so much of the book, and no more, believe me, you will cut no contemptible figure in a metaphysick circle.
 
 But this by the way.
 
@@ -842,7 +853,8 @@ HEBREWS xiii. 18.
 
 He is, an’ please your Honour, replied _Trim._ Pugh! said my father, smiling.
 
-Sir, quoth Dr. _Slop, Trim_ is certainly in the right; for the writer (who I perceive is a Protestant) by the snappish manner in which he takes up the apostle, is certainly going to abuse him;—if this treatment of him has not done it already. But from whence, replied my father, have you concluded so soon, Dr. _Slop_, that the writer is of our church?—for aught I can see yet,—he may be of any church.——Because, answered Dr. _Slop_, if he was of ours,—he durst no more take such a licence,—than a bear by his beard:—If, in our communion, Sir, a man was to insult an apostle,——a saint,——or even the paring of a saint’s nail,—he would have his eyes scratched out.—What, by the saint? quoth my uncle _Toby._ No, replied Dr. _Slop_, he would have an old house over his head. Pray is the Inquisition an ancient building, answered my uncle _Toby_, or is it a modern one?—I know nothing of architecture, replied Dr. _Slop._—An’ please your Honours, quoth _Trim_, the Inquisition is the vilest——Prithee spare thy description, _Trim_, I hate the very name of it, said my father.—No matter for that, answered Dr. _Slop_,—it has its uses; for tho’ I’m no great advocate for it, yet, in such a case as this, he would soon be taught better manners; and I can tell him, if he went on at that rate, would be flung into the Inquisition for his pains. God help him then, quoth my uncle _Toby._ Amen, added _Trim_; for Heaven above knows, I have a poor brother who has been fourteen years a captive in it.—I never heard one word of it before, said my uncle _Toby_, hastily:—How came he there, _Trim_?——O, Sir, the story will make your heart bleed,—as it has made mine a thousand times;—but it is too long to be told now;—your Honour shall hear it from first to last some day when I am working beside you in our fortifications;—but the short of the story is this;—That my brother _Tom_ went over a servant to _Lisbon_,—and then married a Jew’s widow, who kept a small shop, and sold sausages, which somehow or other, was the cause of his being taken in the middle of the night out of his bed, where he was lying with his wife and two small children, and carried directly to the Inquisition, where, God help him, continued _Trim_, fetching a sigh from the bottom of his heart,—the poor honest lad lies confined at this hour; he was as honest a soul, added _Trim_, (pulling out his handkerchief) as ever blood warmed.——
+Sir, quoth Dr. _Slop, Trim_ is certainly in the right; for the writer (who I perceive is a Protestant) by the snappish manner in which he takes up the apostle, is certainly going to abuse him;—if this treatment of him has not done it already. But from whence, replied my father, have you concluded so soon, Dr. _Slop_, that the writer is of our church?—for aught I can see yet,—he may be of any church.——Because, answered Dr. _Slop_, if he was of ours,—he durst no more take such a licence,—than a bear by his beard:—If, in our communion, Sir, a man was to insult an apostle,——a saint,——or even the paring of a saint’s nail,—he would have his eyes scratched out.—What, by the saint? quoth my uncle _Toby._ No, replied Dr. _Slop_, he would have an old house over his head. Pray is the Inquisition an ancient building, answered my uncle _Toby_, or is it a modern one?—I know nothing of architecture, replied Dr. _Slop._—An’ please your Honours, quoth _Trim_, the
+Inquisition is the vilest——Prithee spare thy description, _Trim_, I hate the very name of it, said my father.—No matter for that, answered Dr. _Slop_,—it has its uses; for tho’ I’m no great advocate for it, yet, in such a case as this, he would soon be taught better manners; and I can tell him, if he went on at that rate, would be flung into the Inquisition for his pains. God help him then, quoth my uncle _Toby._ Amen, added _Trim_; for Heaven above knows, I have a poor brother who has been fourteen years a captive in it.—I never heard one word of it before, said my uncle _Toby_, hastily:—How came he there, _Trim_?——O, Sir, the story will make your heart bleed,—as it has made mine a thousand times;—but it is too long to be told now;—your Honour shall hear it from first to last some day when I am working beside you in our fortifications;—but the short of the story is this;—That my brother _Tom_ went over a servant to _Lisbon_,—and then married a Jew’s widow, who kept a small shop, and sold sausages, which somehow or other, was the cause of his being taken in the middle of the night out of his bed, where he was lying with his wife and two small children, and carried directly to the Inquisition, where, God help him, continued _Trim_, fetching a sigh from the bottom of his heart,—the poor honest lad lies confined at this hour; he was as honest a soul, added _Trim_, (pulling out his handkerchief) as ever blood warmed.——
 
 —The tears trickled down _Trim_’s cheeks faster than he could well wipe them away.—A dead silence in the room ensued for some minutes.—Certain proof of pity!
 
@@ -854,7 +866,8 @@ The S E R M O N.
 
 HEBREWS xiii. 18.
 
-——_For we_ trust _we have a good Conscience.—_
+——_For we_ trust _we have a good
+Conscience.—_
 
 “TRUST! trust we have a good conscience! Surely if there is any thing in this life which a man may depend upon, and to the knowledge of which he is capable of arriving upon the most indisputable evidence, it must be this very thing,—whether he has a good conscience or no.”
 
@@ -1065,7 +1078,8 @@ When my father had got so far,——what a blaze of light did the accounts of th
 
 The incision of the _abdomen_ and _uterus_ ran for six weeks together in my father’s head;——he had read, and was satisfied, that wounds in the _epigastrium_, and those in the _matrix_, were not mortal;—so that the belly of the mother might be opened extremely well to give a passage to the child.—He mentioned the thing one afternoon to my mother,——merely as a matter of fact; but seeing her turn as pale as ashes at the very mention of it, as much as the operation flattered his hopes,—he thought it as well to say no more of it,——contenting himself with admiring,—what he thought was to no purpose to propose.
 
-This was my father Mr. _Shandy_’s hypothesis; concerning which I have only to add, that my brother _Bobby_ did as great honour to it (whatever he did to the family) as any one of the great heroes we spoke of: For happening not only to be christened, as I told you, but to be born too, when my father was at _Epsom_,——being moreover my mother’s first child,—coming into the world with his head _foremost_,—and turning out afterwards a lad of wonderful slow parts,——my father spelt all these together into his opinion: and as he had failed at one end,—he was determined to try the other.
+This was my father Mr. _Shandy_’s hypothesis; concerning which I have only to add, that my brother _Bobby_ did as great honour to it
+(whatever he did to the family) as any one of the great heroes we spoke of: For happening not only to be christened, as I told you, but to be born too, when my father was at _Epsom_,——being moreover my mother’s first child,—coming into the world with his head _foremost_,—and turning out afterwards a lad of wonderful slow parts,——my father spelt all these together into his opinion: and as he had failed at one end,—he was determined to try the other.
 
 This was not to be expected from one of the sisterhood, who are not easily to be put out of their way,——and was therefore one of my father’s great reasons in favour of a man of science, whom he could better deal with.
 
@@ -1121,7 +1135,8 @@ C H A P. XLVIII
 
 A MAN’s body and his mind, with the utmost reverence to both I speak it, are exactly like a jerkin, and a jerkin’s lining;—rumple the one,—you rumple the other. There is one certain exception however in this case, and that is, when you are so fortunate a fellow, as to have had your jerkin made of gum-taffeta, and the body-lining to it of a sarcenet, or thin persian.
 
-_Zeno, Cleanthes, Diogenes Babylonius, Dionysius, Heracleotes, Antipater, Panætius_, and _Possidonius_ amongst the _Greeks_;——_Cato_ and _Varro_ and _Seneca_ amongst the _Romans_;——_Pantenus_ and _Clemens Alexandrinus_ and _Montaigne_ amongst the Christians; and a score and a half of good, honest, unthinking _Shandean_ people as ever lived, whose names I can’t recollect,—all pretended that their jerkins were made after this fashion,—you might have rumpled and crumpled, and doubled and creased, and fretted and fridged the outside of them all to pieces;——in short, you might have played the very devil with them, and at the same time, not one of the insides of them would have been one button the worse, for all you had done to them.
+_Zeno, Cleanthes, Diogenes Babylonius, Dionysius, Heracleotes,
+Antipater, Panætius_, and _Possidonius_ amongst the _Greeks_;——_Cato_ and _Varro_ and _Seneca_ amongst the _Romans_;——_Pantenus_ and _Clemens Alexandrinus_ and _Montaigne_ amongst the Christians; and a score and a half of good, honest, unthinking _Shandean_ people as ever lived, whose names I can’t recollect,—all pretended that their jerkins were made after this fashion,—you might have rumpled and crumpled, and doubled and creased, and fretted and fridged the outside of them all to pieces;——in short, you might have played the very devil with them, and at the same time, not one of the insides of them would have been one button the worse, for all you had done to them.
 
 I believe in my conscience that mine is made up somewhat after this sort:——for never poor jerkin has been tickled off at such a rate as it has been these last nine months together,——and yet I declare, the lining to it,——as far as I am a judge of the matter,——is not a three-penny piece the worse;—pell-mell, helter-skelter, ding-dong, cut and thrust, back stroke and fore stroke, side way and long-way, have they been trimming it for me:—had there been the least gumminess in my lining,—by heaven! it had all of it long ago been frayed and fretted to a thread.
 
@@ -1131,7 +1146,8 @@ Heartily and from my soul, to the protection of that Being who will injure none 
 
 C H A P. XLIX
 
-ANY man, Madam, reasoning upwards, and observing the prodigious suffusion of blood in my father’s countenance,—by means of which (as all the blood in his body seemed to rush into his face, as I told you) he must have reddened, pictorically and scientifically speaking, six whole tints and a half, if not a full octave above his natural colour:—any man, Madam, but my uncle _Toby_, who had observed this, together with the violent knitting of my father’s brows, and the extravagant contortion of his body during the whole affair,—would have concluded my father in a rage; and taking that for granted,—had he been a lover of such kind of concord as arises from two such instruments being put in exact tune,—he would instantly have skrew’d up his, to the same pitch;—and then the devil and all had broke loose—the whole piece, Madam, must have been played off like the sixth of Avison Scarlatti—_con furia_,—like mad.—Grant me patience!——What has _con furia_,——_con strepito_,——or any other hurly burly whatever to do with harmony?
+ANY man, Madam, reasoning upwards, and observing the prodigious suffusion of blood in my father’s countenance,—by means of which (as all the blood in his body seemed to rush into his face, as I told you) he must have reddened, pictorically and scientifically speaking, six whole tints and a half, if not a full octave above his natural colour:—any man, Madam, but my uncle _Toby_, who had observed this, together with the violent knitting of my father’s brows, and the extravagant contortion of his body during the whole affair,—would have concluded my father in a rage; and taking that for granted,—had he been a lover of such kind of concord as arises from two such instruments being put in exact tune,—he would instantly have skrew’d up his, to the same pitch;—and then the devil and all had broke loose—the whole piece, Madam, must have been played off like the sixth of Avison
+Scarlatti—_con furia_,—like mad.—Grant me patience!——What has _con furia_,——_con strepito_,——or any other hurly burly whatever to do with harmony?
 
 Any man, I say, Madam, but my uncle _Toby_, the benignity of whose heart interpreted every motion of the body in the kindest sense the motion would admit of, would have concluded my father angry, and blamed him too. My uncle _Toby_ blamed nothing but the taylor who cut the pocket-hole;——so sitting still till my father had got his handkerchief out of it, and looking all the time up in his face with inexpressible good-will——my father, at length, went on as follows.
 
@@ -1317,7 +1333,8 @@ C H A P. IV
 
 “May he be cursed in all the joints and articulations of the members, from the top of his head to the sole of his foot! May there be no soundness in him!
 
-“May the son of the living God, with all the glory of his Majesty”——(Here my uncle _Toby_, throwing back his head, gave a monstrous, long, loud Whew—w—w———something betwixt the interjectional whistle of _Hay-day!_ and the word itself.——
+“May the son of the living God, with all the glory of his
+Majesty”——(Here my uncle _Toby_, throwing back his head, gave a monstrous, long, loud Whew—w—w———something betwixt the interjectional whistle of _Hay-day!_ and the word itself.——
 
 ——By the golden beard of _Jupiter_—and of _Juno_ (if her majesty wore one) and by the beards of the rest of your heathen worships, which by the bye was no small number, since what with the beards of your celestial gods, and gods aerial and aquatick—to say nothing of the beards of town-gods and country-gods, or of the celestial goddesses your wives, or of the infernal goddesses your whores and concubines (that is in case they wore them)——all which beards, as _Varro_ tells me, upon his word and honour, when mustered up together, made no less than thirty thousand effective beards upon the Pagan establishment;——every beard of which claimed the rights and privileges of being stroken and sworn by—by all these beards together then——I vow and protest, that of the two bad cassocks I am worth in the world, I would have given the better of them, as freely as ever _Cid Hamet_ offered his——to have stood by, and heard my uncle _Toby_’s accompanyment.
 
@@ -1707,7 +1724,8 @@ C H A P. XXXI
 
 O _SLAWKENBERGIUS!_ thou faithful analyzer of my _Disgrazias_—thou sad foreteller of so many of the whips and short turns which on one stage or other of my life have come slap upon me from the shortness of my nose, and no other cause, that I am conscious of.—Tell me, _Slawkenbergius!_ what secret impulse was it? what intonation of voice? whence came it? how did it sound in thy ears?——art thou sure thou heard’st it?——which first cried out to thee——go——go, _Slawkenbergius!_ dedicate the labours of thy life—neglect thy pastimes——call forth all the powers and faculties of thy nature——macerate thyself in the service of mankind, and write a grand FOLIO for them, upon the subject of their noses.
 
-How the communication was conveyed into _Slawkenbergius_’s sensorium——so that _Slawkenbergius_ should know whose finger touch’d the key—and whose hand it was that blew the bellows—as _Hafen Slawkenbergius_ has been dead and laid in his grave above fourscore and ten years——we can only raise conjectures.
+How the communication was conveyed into _Slawkenbergius_’s sensorium——so that _Slawkenbergius_ should know whose finger touch’d the key—and whose hand it was that blew the bellows—as _Hafen
+Slawkenbergius_ has been dead and laid in his grave above fourscore and ten years——we can only raise conjectures.
 
 _Slawkenbergius_ was play’d upon, for aught I know, like one of _Whitefield_’s disciples——that is, with such a distinct intelligence, Sir, of which of the two masters it was that had been practising upon his _instrument_——as to make all reasoning upon it needless.
 
@@ -1780,7 +1798,8 @@ What is become of my wife’s thread-paper?
 
 C H A P. XXXV
 
-NO matter—as an appendage to seamstressy, the thread-paper might be of some consequence to my mother—of none to my father, as a mark in _Slawkenbergius. Slawkenbergius_ in every page of him was a rich treasure of inexhaustible knowledge to my father—he could not open him amiss; and he would often say in closing the book, that if all the arts and sciences in the world, with the books which treated of them, were lost—should the wisdom and policies of governments, he would say, through disuse, ever happen to be forgot, and all that statesmen had wrote or caused to be written, upon the strong or the weak sides of courts and kingdoms, should they be forgot also—and _Slawkenbergius_ only left——there would be enough in him in all conscience, he would say, to set the world a-going again. A treasure therefore was he indeed! an institute of all that was necessary to be known of noses, and every thing else—at _matin_, noon, and vespers was _Hafen Slawkenbergius_ his recreation and delight: ’twas for ever in his hands——you would have sworn, Sir, it had been a canon’s prayer-book—so worn, so glazed, so contrited and attrited was it with fingers and with thumbs in all its parts, from one end even unto the other.
+NO matter—as an appendage to seamstressy, the thread-paper might be of some consequence to my mother—of none to my father, as a mark in _Slawkenbergius. Slawkenbergius_ in every page of him was a rich treasure of inexhaustible knowledge to my father—he could not open him amiss; and he would often say in closing the book, that if all the arts and sciences in the world, with the books which treated of them, were lost—should the wisdom and policies of governments, he would say, through disuse, ever happen to be forgot, and all that statesmen had wrote or caused to be written, upon the strong or the weak sides of courts and kingdoms, should they be forgot also—and _Slawkenbergius_ only left——there would be enough in him in all conscience, he would say, to set the world a-going again. A treasure therefore was he indeed! an institute of all that was necessary to be known of noses, and every thing else—at _matin_, noon, and vespers was _Hafen
+Slawkenbergius_ his recreation and delight: ’twas for ever in his hands——you would have sworn, Sir, it had been a canon’s prayer-book—so worn, so glazed, so contrited and attrited was it with fingers and with thumbs in all its parts, from one end even unto the other.
 
 I am not such a bigot to _Slawkenbergius_ as my father;——there is a fund in him, no doubt: but in my opinion, the best, I don’t say the most profitable, but the most amusing part of _Hafen Slawkenbergius_, is his tales——and, considering he was a _German_, many of them told not without fancy:——these take up his second book, containing nearly one half of his folio, and are comprehended in ten decads, each decad containing ten tales——Philosophy is not built upon tales; and therefore ’twas certainly wrong in _Slawkenbergius_ to send them into the world by that name!——there are a few of them in his eighth, ninth, and tenth decads, which I own seem rather playful and sportive, than speculative—but in general they are to be looked upon by the learned as a detail of so many independent facts, all of them turning round somehow or other upon the main hinges of his subject, and added to his work as so many illustrations upon the doctrines of noses.
 
@@ -2436,7 +2455,8 @@ Trim found he was upon a wrong scent, and stopped short with a low bow——Two 
 C H A P. LIV
 
 MY father was returned from his walk to the fish-pond——and opened the parlour-door in the very height of the attack, just as my uncle _Toby_ was marching up the glacis——_Trim_ recovered his arms——never was my uncle _Toby_ caught in riding at such a desperate rate in his life!
-Alas! my uncle _Toby!_ had not a weightier matter called forth all the ready eloquence of my father—how hadst thou then and thy poor HOBBY-HORSE too been insulted!
+Alas! my uncle _Toby!_ had not a weightier matter called forth all the ready eloquence of my father—how hadst thou then and thy poor
+HOBBY-HORSE too been insulted!
 
 My father hung up his hat with the same air he took it down; and after giving a slight look at the disorder of the room, he took hold of one of the chairs which had formed the corporal’s breach, and placing it over-against my uncle _Toby_, he sat down in it, and as soon as the tea-things were taken away, and the door shut, he broke out in a lamentation as follows:
 
@@ -2614,13 +2634,15 @@ If the wills and wishes, said _Kysarcius_, interrupting my uncle _Toby_, of thos
 
 ——It has not only been a question, Captain _Shandy_, amongst the[17] best lawyers and civilians in this land, continued _Kysarcius, “Whether the mother be of kin to her child,”_—but, after much dispassionate enquiry and jactitation of the arguments on all sides—it has been adjudged for the negative—namely, _“That the mother is not of kin to her child.”_[18] My father instantly clapp’d his hand upon my uncle _Toby_’s mouth, under colour of whispering in his ear;—the truth was, he was alarmed for _Lillabullero_—and having a great desire to hear more of so curious an argument—he begg’d my uncle _Toby_, for heaven’s sake, not to disappoint him in it.—My uncle _Toby_ gave a nod—resumed his pipe, and contenting himself with whistling _Lillabullero_ inwardly——_Kysarcius, Didius_, and _Triptolemus_ went on with the discourse as follows:
 
-This determination, continued _Kysarcius_, how contrary soever it may seem to run to the stream of vulgar ideas, yet had reason strongly on its side; and has been put out of all manner of dispute from the famous case, known commonly by the name of the Duke of _Suffolk_’s case.——It is cited in _Brook_, said _Triptolemus_——And taken notice of by Lord _Coke_, added _Didius._—And you may find it in _Swinburn_ on Testaments, said _Kysarcius._
+This determination, continued _Kysarcius_, how contrary soever it may seem to run to the stream of vulgar ideas, yet had reason strongly on its side; and has been put out of all manner of dispute from the famous case, known commonly by the name of the Duke of _Suffolk_’s case.——It is cited in _Brook_, said _Triptolemus_——And taken notice of by Lord _Coke_, added _Didius._—And you may find it in _Swinburn_ on
+Testaments, said _Kysarcius._
 
 The case, Mr. _Shandy_, was this:
 
 In the reign of _Edward_ the Sixth, _Charles_ duke of _Suffolk_ having issue a son by one venter, and a daughter by another venter, made his last will, wherein he devised goods to his son, and died; after whose death the son died also——but without will, without wife, and without child—his mother and his sister by the father’s side (for she was born of the former venter) then living. The mother took the administration of her son’s goods, according to the statute of the 21st of _Harry_ the Eighth, whereby it is enacted, That in case any person die intestate the administration of his goods shall be committed to the next of kin.
 
-The administration being thus (surreptitiously) granted to the mother, the sister by the father’s side commenced a suit before the Ecclesiastical Judge, alledging, 1st, That she herself was next of kin; and 2dly, That the mother was not of kin at all to the party deceased; and therefore prayed the court, that the administration granted to the mother might be revoked, and be committed unto her, as next of kin to the deceased, by force of the said statute.
+The administration being thus (surreptitiously) granted to the mother, the sister by the father’s side commenced a suit before the
+Ecclesiastical Judge, alledging, 1st, That she herself was next of kin; and 2dly, That the mother was not of kin at all to the party deceased; and therefore prayed the court, that the administration granted to the mother might be revoked, and be committed unto her, as next of kin to the deceased, by force of the said statute.
 
 Hereupon, as it was a great cause, and much depending upon its issue—and many causes of great property likely to be decided in times to come, by the precedent to be then made——the most learned, as well in the laws of this realm, as in the civil law, were consulted together, whether the mother was of kin to her son, or no.—Whereunto not only the temporal lawyers——but the church lawyers—the juris-consulti—the jurisprudentes—the civilians—the advocates—the commissaries—the judges of the consistory and prerogative courts of _Canterbury_ and _York_, with the master of the faculties, were all unanimously of opinion, That the mother was not of[19] kin to her child.——
 
@@ -2692,7 +2714,8 @@ What is the life of man! Is it not to shift from side to side?——from sorrow 
 
 C H A P. LXVII
 
-FROM this moment I am to be considered as heir-apparent to the _Shandy_ family——and it is from this point properly, that the story of my LIFE and my OPINIONS sets out. With all my hurry and precipitation, I have but been clearing the ground to raise the building——and such a building do I foresee it will turn out, as never was planned, and as never was executed since _Adam._ In less than five minutes I shall have thrown my pen into the fire, and the little drop of thick ink which is left remaining at the bottom of my ink-horn, after it—I have but half a score things to do in the time——I have a thing to name——a thing to lament——a thing to hope——a thing to promise, and a thing to threaten—I have a thing to suppose—a thing to declare——a thing to conceal——a thing to choose, and a thing to pray for——This chapter, therefore, I _name_ the chapter of THINGS——and my next chapter to it, that is, the first chapter of my next volume, if I live, shall be my chapter upon WHISKERS, in order to keep up some sort of connection in my works.
+FROM this moment I am to be considered as heir-apparent to the _Shandy_ family——and it is from this point properly, that the story of my LIFE and my OPINIONS sets out. With all my hurry and precipitation, I have but been clearing the ground to raise the building——and such a building do I foresee it will turn out, as never was planned, and as never was executed since _Adam._ In less than five minutes I shall have thrown my pen into the fire, and the little drop of thick ink which is left remaining at the bottom of my ink-horn, after it—I have but half a score things to do in the time——I have a thing to name——a thing to lament——a thing to hope——a thing to promise, and a thing to threaten—I have a thing to suppose—a thing to declare——a thing to conceal——a thing to choose, and a thing to pray for——This chapter, therefore, I _name_ the chapter of THINGS——and my next chapter to it, that is, the first chapter of my next volume, if I live, shall be my chapter upon
+WHISKERS, in order to keep up some sort of connection in my works.
 
 The thing I lament is, that things have crowded in so thick upon me, that I have not been able to get into that part of my work, towards which I have all the way looked forwards, with so much earnest desire; and that is the Campaigns, but especially the amours of my uncle _Toby_, the events of which are of so singular a nature, and so Cervantick a cast, that if I can so manage it, as to convey but the same impressions to every other brain, which the occurrences themselves excite in my own—I will answer for it the book shall make its way in the world, much better than its master has done before it.——Oh _Tristram! Tristram!_ can this but be once brought about——the credit, which will attend thee as an author, shall counterbalance the many evils will have befallen thee as a man——thou wilt feast upon the one——when thou hast lost all sense and remembrance of the other!——
 
@@ -2721,9 +2744,11 @@ GENTLEMAN
 Volume the Third
 ———
 
-Dixero si quid fortè jocosius, hoc mihi juris Cum venia dabis.——                  HOR.
+Dixero si quid fortè jocosius, hoc mihi juris
+Cum venia dabis.——                  HOR.
 
-—Si quis calumnietur levius esse quam decet theologum, aut mordacius quam deceat Christianum—non Ego, sed Democritus dixit.— ERASMUS.
+—Si quis calumnietur levius esse quam decet theologum, aut mordacius quam deceat Christianum—non Ego, sed Democritus dixit.—               
+ ERASMUS.
 
 Si quis Clericus, aut Monachus, verba joculatoria, risum moventia, sciebat, anathema esto.                 Second Council of CARTHAGE.
 
@@ -2740,7 +2765,8 @@ I beg your Lordship will forgive me, if, at the same time I dedicate this work t
 
     I am,
 
-MY LORD, Your Lordship’s most devoted and most humble Servant,
+MY LORD,
+Your Lordship’s most devoted and most humble Servant,
 
 LAUR. STERNE.
 
@@ -2782,7 +2808,8 @@ The word _Whiskers_ still stood its ground, and continued to be made use of in m
 
 The excellency of the figure and mien of the young Sieur _De Croix_, was at that time beginning to draw the attention of the maids of honour towards the terrace before the palace gate, where the guard was mounted. The lady _De Baussiere_ fell deeply in love with him,——_La Battarelle_ did the same—it was the finest weather for it, that ever was remembered in _Navarre——La Guyol, La Maronette, La Sabatiere_, fell in love with the Sieur _De Croix_ also——_La Rebours_ and _La Fosseuse_ knew better——_De Croix_ had failed in an attempt to recommend himself to _La Rebours;_ and _La Rebours_ and _La Fosseuse_ were inseparable.
 
-The queen of _Navarre_ was sitting with her ladies in the painted bow-window, facing the gate of the second court, as _De Croix_ passed through it—He is handsome, said the Lady _Baussiere_——He has a good mien, said _La Battarelle_——He is finely shaped, said _La Guyol_—I never saw an officer of the horse-guards in my life, said _La Maronette_, with two such legs——Or who stood so well upon them, said _La Sabatiere_——But he has no whiskers, cried _La Fosseuse_——Not a pile, said _La Rebours._
+The queen of _Navarre_ was sitting with her ladies in the painted bow-window, facing the gate of the second court, as _De Croix_ passed through it—He is handsome, said the Lady _Baussiere_——He has a good mien, said _La Battarelle_——He is finely shaped, said _La Guyol_—I never saw an officer of the horse-guards in my life, said _La
+Maronette_, with two such legs——Or who stood so well upon them, said _La Sabatiere_——But he has no whiskers, cried _La Fosseuse_——Not a pile, said _La Rebours._
 
 The queen went directly to her oratory, musing all the way, as she walked through the gallery, upon the subject; turning it this way and that way in her fancy—_Ave Maria!_——what can _La-Fosseuse_ mean? said she, kneeling down upon the cushion.
 
@@ -3170,7 +3197,9 @@ My mother went down, and my father went on, reading the section as follows,
 *  *  *  *  *  *  *  * *  *  *  *  *  *  *  * *  *  *  *  *  *  *  * *
 *  *  *  *  *—Very well,—said my father,  *  *  *  *  * *  *  *  *  *
 *  *  * *  *  *  *  *  *  *  * *  *  *  *  *  *  *  * *  *  *—nay, if
-it has that convenience——and so without stopping a moment to settle it first in his mind, whether the _Jews_ had it from the _Egyptians_, or the _Egyptians_ from the _Jews_,—he rose up, and rubbing his forehead two or three times across with the palm of his hand, in the manner we rub out the footsteps of care, when evil has trod lighter upon us than we foreboded,—he shut the book, and walked down stairs.—Nay, said he, mentioning the name of a different great nation upon every step as he set his foot upon it—if the EGYPTIANS,—the SYRIANS,—the PHOENICIANS,—the ARABIANS,—the CAPPADOCIANS,——if the COLCHI, and TROGLODYTES did it——if SOLON and PYTHAGORAS submitted,—what is TRISTRAM?——Who am I, that I should fret or fume one moment about the matter?
+it has that convenience——and so without stopping a moment to settle it first in his mind, whether the _Jews_ had it from the _Egyptians_, or the _Egyptians_ from the _Jews_,—he rose up, and rubbing his forehead two or three times across with the palm of his hand, in the manner we rub out the footsteps of care, when evil has trod lighter upon us than we foreboded,—he shut the book, and walked down stairs.—Nay, said he, mentioning the name of a different great nation upon every step as he set his foot upon it—if the EGYPTIANS,—the SYRIANS,—the
+PHOENICIANS,—the ARABIANS,—the CAPPADOCIANS,——if the COLCHI, and TROGLODYTES did it——if SOLON and PYTHAGORAS submitted,—what is
+TRISTRAM?——Who am I, that I should fret or fume one moment about the matter?
 
 C H A P. XXVIII
 
@@ -3273,7 +3302,8 @@ I have concentrated all that can be said upon this important head, said my fathe
 
 My father read as follows:
 
-“The whole secret of health depending upon the due contention for mastery betwixt the radical heat and the radical moisture”—You have proved that matter of fact, I suppose, above, said _Yorick._ Sufficiently, replied my father.
+“The whole secret of health depending upon the due contention for mastery betwixt the radical heat and the radical moisture”—You have proved that matter of fact, I suppose, above, said _Yorick._
+Sufficiently, replied my father.
 
 In saying this, my father shut the book,—not as if he resolved to read no more of it, for he kept his fore-finger in the chapter:——nor pettishly,—for he shut the book slowly; his thumb resting, when he had done it, upon the upper-side of the cover, as his three fingers supported the lower side of it, without the least compressive violence.——
 
@@ -4008,9 +4038,11 @@ I told the reader, this time two years, that my uncle _Toby_ was not eloquent; a
 
 My father was so highly pleased with one of these apologetical orations of my uncle _Toby_’s, which he had delivered one evening before him and _Yorick_, that he wrote it down before he went to bed.
 
-I have had the good fortune to meet with it amongst my father’s papers, with here and there an insertion of his own, betwixt two crooks, thus [  ], and is endorsed, MY BROTHER TOBY’S JUSTIFICATION OF HIS OWN PRINCIPLES AND CONDUCT IN WISHING TO CONTINUE THE WAR.
+I have had the good fortune to meet with it amongst my father’s papers, with here and there an insertion of his own, betwixt two crooks, thus [  ], and is endorsed,
+MY BROTHER TOBY’S JUSTIFICATION OF HIS OWN PRINCIPLES AND CONDUCT IN WISHING TO CONTINUE THE WAR.
 
-I may safely say, I have read over this apologetical oration of my uncle _Toby_’s a hundred times, and think it so fine a model of defence,—and shews so sweet a temperament of gallantry and good principles in him, that I give it the world, word for word (interlineations and all), as I find it.
+I may safely say, I have read over this apologetical oration of my uncle _Toby_’s a hundred times, and think it so fine a model of defence,—and shews so sweet a temperament of gallantry and good principles in him, that I give it the world, word for word
+(interlineations and all), as I find it.
 
 C H A P. LXXV
 
@@ -4147,7 +4179,8 @@ four very squiggly lines across the page signed Inv.T.S and Scw.T.S
 
 These were the four lines I moved in through my first, second, third, and fourth volumes[32]——In the fifth volume I have been very good,——the precise line I have described in it being this:
 
-One very squiggly line across the page with loops marked A,B,C,C,C,C,C,D.
+One very squiggly line across the page with loops marked
+A,B,C,C,C,C,C,D.
 
 By which it appears, that except at the curve, marked A. where I took a trip to _Navarre_,—and the indented curve B. which is the short airing when I was there with the Lady _Baussiere_ and her page,—I have not taken the least frisk of a digression, till _John de la Casse_’s devils led me the round you see marked D.—for as for _c c c c c_ they are nothing but parentheses, and the common ins and outs incident to the lives of the greatest ministers of state; and when compared with what men have done,—or with my own transgressions at the letters A B D—they vanish into nothing.
 
@@ -4542,7 +4575,8 @@ DEDICATION
     refreshing after labour and sorrow, than after a philosophical
     repast.
 
-Nothing is so perfectly _amusement_ as a total change of ideas; no ideas are so totally different as those of Ministers, and innocent Lovers: for which reason, when I come to talk of Statesmen and Patriots, and set such marks upon them as will prevent confusion and mistakes concerning them for the future—I propose to dedicate that Volume to some gentle Shepherd,
+Nothing is so perfectly _amusement_ as a total change of ideas; no ideas are so totally different as those of Ministers, and innocent Lovers: for which reason, when I come to talk of Statesmen and
+Patriots, and set such marks upon them as will prevent confusion and mistakes concerning them for the future—I propose to dedicate that Volume to some gentle Shepherd,
 
 Whose thoughts proud Science never taught to stray,
 Far as the Statesman’s walk or Patriot-way;
@@ -4555,7 +4589,8 @@ His _faithful_ Dogs should bear him company.
 
 In a word, by thus introducing an entire new set of objects to his Imagination, I shall unavoidably give a _Diversion_ to his passionate and love-sick Contemplations. In the mean time,
 
-I am THE AUTHOR.
+I am
+THE AUTHOR.
 
 C H A P.   I
 
@@ -4758,7 +4793,8 @@ C H A P. XI
 
 TO those who call vexations, VEXATIONS, as knowing what they are, there could not be a greater, than to be the best part of a day at _Lyons_, the most opulent and flourishing city in _France_, enriched with the most fragments of antiquity—and not be able to see it. To be withheld upon _any_ account, must be a vexation; but to be withheld _by_ a vexation——must certainly be, what philosophy justly calls
 
-VEXATION upon VEXATION.
+VEXATION upon
+VEXATION.
 
 I had got my two dishes of milk coffee (which by the bye is excellently good for a consumption, but you must boil the milk and coffee together—otherwise ’tis only coffee and milk)—and as it was no more than eight in the morning, and the boat did not go off till noon, I had time to see enough of _Lyons_ to tire the patience of all the friends I had in the world with it. I will take a walk to the cathedral, said I, looking at my list, and see the wonderful mechanism of this great clock of _Lippius_ of _Basil_, in the first place——
 
@@ -4789,7 +4825,8 @@ Amandus!—_making every hill and valley to echo back his name——
 
 _Amandus! Amandus!_
 
-at every town and city, sitting down forlorn at the gate——Has Amandus!—has my _Amandus_ enter’d?——till,——going round, and round, and round the world——chance unexpected bringing them at the same moment of the night, though by different ways, to the gate of _Lyons_, their native city, and each in well-known accents calling out aloud,
+at every town and city, sitting down forlorn at the gate——Has
+Amandus!—has my _Amandus_ enter’d?——till,——going round, and round, and round the world——chance unexpected bringing them at the same moment of the night, though by different ways, to the gate of _Lyons_, their native city, and each in well-known accents calling out aloud,
 
 Is _Amandus_
 
@@ -4835,7 +4872,8 @@ cried I——but the interjection was equivocal——and, I think, wrong placed 
 
 _Out upon it!_ in my opinion, should have come in here——but this I leave to be settled by
 
-The REVIEWERS
+The
+REVIEWERS
 of
 MY BREECHES,
 
@@ -4964,7 +5002,8 @@ C H A P. XIX
 
 WHEN we arrived at the chaise-vamper’s house, both the house and the shop were shut up; it was the eighth of _September_, the nativity of the blessed Virgin _Mary_, mother of God—
 
-——Tantarra - ra - tan - tivi——the whole world was gone out a May-poling—frisking here—capering there——no body cared a button for me or my remarks; so I sat me down upon a bench by the door, philosophating upon my condition: by a better fate than usually attends me, I had not waited half an hour, when the mistress came in to take the papilliotes from off her hair, before she went to the May-poles——
+——Tantarra - ra - tan - tivi——the whole world was gone out a
+May-poling—frisking here—capering there——no body cared a button for me or my remarks; so I sat me down upon a bench by the door, philosophating upon my condition: by a better fate than usually attends me, I had not waited half an hour, when the mistress came in to take the papilliotes from off her hair, before she went to the May-poles——
 
 The _French_ women, by the bye, love May-poles, _à la folie_—that is, as much as their matins——give ’em but a May-pole, whether in _May, June, July_ or _September_—they never count the times——down it goes——’tis meat, drink, washing, and lodging to ’em——and had we but the policy, an’ please your worships (as wood is a little scarce in _France_), to send them but plenty of May-poles——
 
@@ -5073,7 +5112,8 @@ FIDON LA TRISTESSA!
 The nymphs join’d in unison, and their swains an octave below them——
 
 I would have given a crown to have it sew’d up—_Nannette_ would not have given a sous—_Viva la joia!_ was in her lips—_Viva la joia!_ was in her eyes. A transient spark of amity shot across the space betwixt us——She look’d amiable!——Why could I not live, and end my days thus?
-Just Disposer of our joys and sorrows, cried I, why could not a man sit down in the lap of content here——and dance, and sing, and say his prayers, and go to heaven with this nut-brown maid? Capriciously did she bend her head on one side, and dance up insidious——Then ’tis time to dance off, quoth I; so changing only partners and tunes, I danced it away from _Lunel_ to _Montpellier_——from thence to _Pesçnas, Beziers_——I danced it along through _Narbonne, Carcasson_, and _Castle Naudairy_, till at last I danced myself into _Perdrillo_’s pavillion, where pulling out a paper of black lines, that I might go on straight forwards, without digression or parenthesis, in my uncle _Toby_’s amours——
+Just Disposer of our joys and sorrows, cried I, why could not a man sit down in the lap of content here——and dance, and sing, and say his prayers, and go to heaven with this nut-brown maid? Capriciously did she bend her head on one side, and dance up insidious——Then ’tis time to dance off, quoth I; so changing only partners and tunes, I danced it away from _Lunel_ to _Montpellier_——from thence to _Pesçnas,
+Beziers_——I danced it along through _Narbonne, Carcasson_, and _Castle Naudairy_, till at last I danced myself into _Perdrillo_’s pavillion, where pulling out a paper of black lines, that I might go on straight forwards, without digression or parenthesis, in my uncle _Toby_’s amours——
 
 I begun thus——
 
@@ -5562,7 +5602,8 @@ The young woman call’d the old man and his wife into the room, to shew them th
 
 I thought by her manner of speaking this, as well as by her dress, which I then began to consider more attentively——that the young woman could not be the daughter of the peasant.
 
-She was in black down to her toes, with her hair conceal’d under a cambric border, laid close to her forehead: she was one of those kind of nuns, an’ please your honour, of which, your honour knows, there are a good many in _Flanders_, which they let go loose——By thy description, _Trim_, said my uncle _Toby_, I dare say she was a young _Beguine_, of which there are none to be found any where but in the _Spanish Netherlands_—except at _Amsterdam_——they differ from nuns in this, that they can quit their cloister if they choose to marry; they visit and take care of the sick by profession——I had rather, for my own part, they did it out of good-nature.
+She was in black down to her toes, with her hair conceal’d under a cambric border, laid close to her forehead: she was one of those kind of nuns, an’ please your honour, of which, your honour knows, there are a good many in _Flanders_, which they let go loose——By thy description, _Trim_, said my uncle _Toby_, I dare say she was a young _Beguine_, of which there are none to be found any where but in the _Spanish
+Netherlands_—except at _Amsterdam_——they differ from nuns in this, that they can quit their cloister if they choose to marry; they visit and take care of the sick by profession——I had rather, for my own part, they did it out of good-nature.
 
 ——She often told me, quoth _Trim_, she did it for the love of Christ—I did not like it.——I believe, _Trim_, we are both wrong, said my uncle _Toby_—we’ll ask Mr. _Yorick_ about it to-night at my brother _Shandy_’s——so put me in mind; added my uncle _Toby._
 
@@ -5688,7 +5729,8 @@ THERE is nothing shews the character of my father and my uncle _Toby_, in a more
 
 My father, as appears from many of his papers, was very subject to this passion, before he married——but from a little subacid kind of drollish impatience in his nature, whenever it befell him, he would never submit to it like a christian; but would pish, and huff, and bounce, and kick, and play the Devil, and write the bitterest Philippicks against the eye that ever man wrote——there is one in verse upon somebody’s eye or other, that for two or three nights together, had put him by his rest; which in his first transport of resentment against it, he begins thus:
 
-“A Devil ’tis——and mischief such doth work As never yet did _Pagan, Jew_, or _Turk._”[41]
+“A Devil ’tis——and mischief such doth work
+As never yet did _Pagan, Jew_, or _Turk._”[41]
 
 In short, during the whole paroxism, my father was all abuse and foul language, approaching rather towards malediction——only he did not do it with as much method as _Ernulphus_——he was too impetuous; nor with _Ernulphus_’s policy——for tho’ my father, with the most intolerant spirit, would curse both this and that, and every thing under heaven, which was either aiding or abetting to his love——yet never concluded his chapter of curses upon it, without cursing himself in at the bargain, as one of the most egregious fools and cox-combs, he would say, that ever was let loose in the world.
 
@@ -6027,7 +6069,8 @@ WHEN _Tom_, an’ please your honour, got to the shop, there was nobody in it, b
 
 Then do not forget, _Trim_, said my uncle _Toby._
 
-A negro has a soul? an’ please your honour, said the corporal (doubtingly).
+A negro has a soul? an’ please your honour, said the corporal
+(doubtingly).
 
 I am not much versed, corporal, quoth my uncle _Toby_, in things of that kind; but I suppose, God would not leave him without one, any more than thee or me——
 
@@ -6162,7 +6205,8 @@ C H A P. LXXI
 
 UPON looking back from the end of the last chapter, and surveying the texture of what has been wrote, it is necessary, that upon this page and the three following, a good quantity of heterogeneous matter be inserted to keep up that just balance betwixt wisdom and folly, without which a book would not hold together a single year: nor is it a poor creeping digression (which but for the name of, a man might continue as well going on in the king’s highway) which will do the business——no; if it is to be a digression, it must be a good frisky one, and upon a frisky subject too, where neither the horse or his rider are to be caught, but by rebound.
 
-The only difficulty, is raising powers suitable to the nature of the service: FANCY is capricious—WIT must not be searched for—and PLEASANTRY (good-natured slut as she is) will not come in at a call, was an empire to be laid at her feet.
+The only difficulty, is raising powers suitable to the nature of the service: FANCY is capricious—WIT must not be searched for—and
+PLEASANTRY (good-natured slut as she is) will not come in at a call, was an empire to be laid at her feet.
 
 ——The best way for a man, is to say his prayers——
 
@@ -6210,7 +6254,8 @@ Or my chapter of _Knots_, in case their reverences have done with them——they
 
 And first, it may be said, there is a pelting kind of _thersitical_ satire, as black as the very ink ’tis wrote with——(and by the bye, whoever says so, is indebted to the muster-master general of the _Grecian_ army, for suffering the name of so ugly and foul-mouth’d a man as _Thersites_ to continue upon his roll——for it has furnish’d him with an epithet)——in these productions he will urge, all the personal washings and scrubbings upon earth do a sinking genius no sort of good——but just the contrary, inasmuch as the dirtier the fellow is, the better generally he succeeds in it.
 
-To this, I have no other answer——at least ready——but that the Archbishop of _Benevento_ wrote his _nasty_ Romance of the _Galatea_, as all the world knows, in a purple coat, waistcoat, and purple pair of breeches; and that the penance set him of writing a commentary upon the book of the _Revelations_, as severe as it was look’d upon by one part of the world, was far from being deem’d so, by the other, upon the single account of that _Investment._
+To this, I have no other answer——at least ready——but that the
+Archbishop of _Benevento_ wrote his _nasty_ Romance of the _Galatea_, as all the world knows, in a purple coat, waistcoat, and purple pair of breeches; and that the penance set him of writing a commentary upon the book of the _Revelations_, as severe as it was look’d upon by one part of the world, was far from being deem’d so, by the other, upon the single account of that _Investment._
 
 Another objection, to all this remedy, is its want of universality; forasmuch as the shaving part of it, upon which so much stress is laid, by an unalterable law of nature excludes one half of the species entirely from its use: all I can say is, that female writers, whether of _England_, or of _France_, must e’en go without it——
 
@@ -6532,7 +6577,8 @@ Am I to set them down, an’ please your honour? quoth the corporal.
 
 ——But they must be taken in their ranks, replied my uncle _Toby;_ for of them all, _Trim_, that which wins me most, and which is a security for all the rest, is the compassionate turn and singular humanity of her character—I protest, added my uncle _Toby_, looking up, as he protested it, towards the top of the ceiling—That was I her brother, _Trim_, a thousand fold, she could not make more constant or more tender enquiries after my sufferings——though now no more.
 
-The corporal made no reply to my uncle _Toby_’s protestation, but by a short cough—he dipp’d the pen a second time into the inkhorn; and my uncle _Toby_, pointing with the end of his pipe as close to the top of the sheet at the left hand corner of it, as he could get it——the corporal wrote down the word H U M A N I T Y - - - - thus.
+The corporal made no reply to my uncle _Toby_’s protestation, but by a short cough—he dipp’d the pen a second time into the inkhorn; and my uncle _Toby_, pointing with the end of his pipe as close to the top of the sheet at the left hand corner of it, as he could get it——the corporal wrote down the word
+H U M A N I T Y - - - - thus.
 
 Prithee, corporal, said my uncle _Toby_, as soon as _Trim_ had done it——how often does Mrs. _Bridget_ enquire after the wound on the cap of thy knee, which thou received’st at the battle of _Landen?_
 

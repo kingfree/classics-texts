@@ -27,7 +27,8 @@ Title ' G*-<*^***-j
 
 This book should be i^taiTiefl on or before the date last marked 1 bflow.
 
-The Bedford Series of Economic Handbooks
+The Bedford Series of
+Economic Handbooks
 
 J. THE INDUSTRIAL REVOLUTION IN THE
 EIGHTEENTH CENTURY by PAUL
@@ -75,7 +76,8 @@ CONTENTS
 
 publishers’ note
 
-PREFACE TO THE SECOND EDITION INTRODUCTION TO THE FIRST EDITION
+PREFACE TO THE SECOND EDITION
+INTRODUCTION TO THE FIRST EDITION
 
 PAGE
 
@@ -98,13 +100,15 @@ V. The correlative development of exchange and the division of labour: technical
 
 PART 1
 
-PREPARATORY CHANGES CHAPTER I
+PREPARATORY CHANGES
+CHAPTER I
 
 THE OLD TYPE OF INDUSTRY AND ITS EVOLUTION
 
 I. The woollen trade - type of the old form of industry. Its ancient origin, importance and privileged position. The abundance of the documents dealing with it 47
 
-II. The dispersion of the industry -in England generally, according to Daniel Defoe’s Tour through the Whole Island of Great Britain (1724-27); - within a district: examples of Norfolk, Devonshire and Yorkshire; - in a locality: the parish of Halifax 49
+II. The dispersion of the industry -in England generally, according to Daniel Defoe’s Tour through the Whole Island of Great Britain (1724-27); - within a district: examples of
+Norfolk, Devonshire and Yorkshire; - in a locality: the parish of Halifax 49
 
 III. Its organization: this varied with the degree of centralization. The domestic system in the West Riding: independence of the master craftsman, alliance of small-scale industry with small holdings
 
@@ -124,13 +128,16 @@ III. Its organization: this varied with the degree of centralization. The domest
 
 CONTENTS
 
-IV. Part played by commercial capital: its gradual influence on industry. The merchant manufacturers of the South-West, in possession first of the raw material and later of the instruments of production. Home work often combined ♦with agriculture. Development of capitalist undertakings in the wool-combing industry. Small number of manufactures: the manufacturer above all a merchant
+IV. Part played by commercial capital: its gradual influence on industry. The merchant manufacturers of the South-
+West, in possession first of the raw material and later of the instruments of production. Home work often combined ♦with agriculture. Development of capitalist undertakings in the wool-combing industry. Small number of manufactures: the manufacturer above all a merchant
 
 V. Condition of the industrial classes. The master craftsman; his comparative comfort. The workers: their wages fall as their independence disappears. The difference in conditions recalls the successive stages of the economic evolution
 
-VI. Conflicts between capital and labour. The cleavage between the producer and the instruments of production creates a separation and an opposition between the industrial classes. Permanent combinations of the wool-combers and of the weavers in the South-West. Origins of Trade Unionism. Examples from other industries; the journeyman tailors, the frame-work knitters, the silk weavers and the Newcastle colliers
+VI. Conflicts between capital and labour. The cleavage between the producer and the instruments of production creates a separation and an opposition between the industrial classes. Permanent combinations of the wool-combers and of the weavers in the South-West. Origins of Trade
+Unionism. Examples from other industries; the journeyman tailors, the frame-work knitters, the silk weavers and the Newcastle colliers
 
-VII. Conservative tendencies. Economic legislation: its twofold object, regulation and protection. Trade regulations an obstacle to technical improvements. Privileges the woollen industry: acts against Irish competition; quarrel between the manufacturers and breeders over the export of 'raw wool. Monopoly and objection to change
+VII. Conservative tendencies. Economic legislation: its twofold object, regulation and protection. Trade regulations an obstacle to technical improvements. Privileges the woollen industry: acts against Irish competition; quarrel between the manufacturers and breeders over the export of
+'raw wool. Monopoly and objection to change
 
 VIII. Gradual transformation of the old industry : this was more due to economic than to technical causes. Predominance of the commercial factor, bound up with the development of trade
 
@@ -138,7 +145,8 @@ CHAPTER II
 
 COMMERCIAL EXPANSION
 
-I. Interdependence of exchange and production. Commercial expansion often precedes and determines industrial progress II. Outlines of the history of British trade. Maritime expansion under Elizabeth. Navigation Act of 1651. Part played in the 1688 revolution by the middle-class merchants. The foundation of the Bank of England and the final establishment of the East India Company. Colonial conquests and the Mercantile system*
+I. Interdependence of exchange and production. Commercial expansion often precedes and determines industrial progress
+II. Outlines of the history of British trade. Maritime expansion under Elizabeth. Navigation Act of 1651. Part played in the 1688 revolution by the middle-class merchants. The foundation of the Bank of England and the final establishment of the East India Company. Colonial conquests and the Mercantile system*
 
 PAGE
 
@@ -176,7 +184,9 @@ improve them: the turnpikes. Road builders: John Metcalf. In spite of the incomp
 
 But the dearness of mails and transport still remained an obstacle to trade 115
 
-VII. The creation of canals retarded by the development of the coasting trade. Andrew Yarranton’s schemes (1677). The first canals were connected with coal deposits. The Duke of Bridgewater builds the Worsley Canal (1759). James Brindley and his work. The system completed in a few years: the canal fever of 1793. The promoters: great landowners and manufacturers. Wedgwood and the Grand Trunk Canal. The immediate effect on local industries 123
+VII. The creation of canals retarded by the development of the coasting trade. Andrew Yarranton’s schemes (1677). The first canals were connected with coal deposits. The Duke of Bridgewater builds the Worsley Canal (1759). James
+Brindley and his work. The system completed in a few years: the canal fever of 1793. The promoters: great landowners and manufacturers. Wedgwood and the Grand
+Trunk Canal. The immediate effect on local industries 123
 
 V III: Results of commercial expansion. Division of labour varies with the size of the market. The author of Considerations on the East India Trade (1701) anticipates the advent of machinery. The commercial class becomes wealthy: its position in society 135
 
@@ -216,7 +226,8 @@ IX. The townwards movement begins. Yeomen after selling their land and unemploye
 
 PART II
 
-INVENTIONS AND FACTORIES CHAPTER I
+INVENTIONS AND FACTORIES
+CHAPTER I
 
 THE BEGINNINGS OF MACHINERY IN THE TEXTILE
 
@@ -253,7 +264,8 @@ V. Hargreaves’ invention of the jenny (1765). His difficulties.
 
 But the use of his machine spread rapidly throughout the north of England. Transition from small- to large-scale production 220
 
-CHAPTER n THE FACTORIES
+CHAPTER n
+THE FACTORIES
 
 1/ Arkwright. His beginnings: doubtful origin of his inventions. The water frame (1768) and the jfixst^patent.
 Arkwright settles at Nottingham (1771) 225
@@ -295,10 +307,12 @@ IX. Machinery in the woollen trade. Concentration of the industry: detrimental t
 
 Cloth merchants turned manufacturers. Alarm amongst the small master manufacturers: but the domestic system disappears only gradually. The worsted industry: invention of the wool-combing machine (1790). Bradford spinning mills. The progress of the woollen trade still behind that of the cotton industry 267
 
-CHAPTER III COAL AND IRON
+CHAPTER III
+COAL AND IRON
 
 I. Transformation of the metaLworking industries parallel to that of the textile trades. The iron industry at the beginning of the eighteenth century. Smallness of the production.
-Decline of such old centres as Sussex and the Forest of Dean. Subsidiary industries: their relative prosperity:
+Decline of such old centres as Sussex and the Forest of
+Dean. Subsidiary industries: their relative prosperity:
 Sheffield cutlery and Birmingham ironmongery. Organization of undertakings: mining companies, iron-masters
 
 10
@@ -311,7 +325,10 @@ and small manufacturers. Specialized workshops and an advanced division of labou
 
 II. The question of fuel. Smelting with charcoal: the vanishing of the forests results in blast furnaces being shut down.
 
-Coal: obstacles to its use. Researches and experiments of Sturtevant, Dudley and Wood. The Darbys: the first Abraham Darby succeeds in smelting ore in a coke furnace (1709?). Vital importance of this invention 287
+Coal: obstacles to its use. Researches and experiments of
+Sturtevant, Dudley and Wood. The Darbys: the first
+Abraham Darby succeeds in smelting ore in a coke furnace
+(1709?). Vital importance of this invention 287
 
 III. Conversion of pig iron into bar iron. Invention of puddling
 
@@ -323,21 +340,25 @@ Wilkinson at Bersham, Bradley and Broseley. The Welsh ironworks: Crawshay the �
 
 V. The iron industry in England at the end of the eighteenth century. Svedenstjerna’s and Faujas de Saint-Fond’s descriptions. The future of the metal industry. Wilkinson’s far-sighted views. The first iron bridge (1779); the first iron ship (1787). Interdependence of the development of the metal trades and of machine industry 312
 
-CHAPTER IV THE STEAM ENGINE
+CHAPTER IV
+THE STEAM ENGINE
 
-I. Power and motor machinery. Machinery run by water power. Savery’s engine (1698) and Newcomen’s ej^gine (1705) used to pump water out of mines, and later as aids to hydraulic machinery 318
+I. Power and motor machinery. Machinery run by water power. Savery’s engine (1698) and Newcomen’s ej^gine
+(1705) used to pump water out of mines, and later as aids to hydraulic machinery 318
 
 II. James Wa tt. Wi th him, science first makes its appe arance * in themdustrial revolution. His early years: his speculative gem'us.”"Origiii ofTujTmvention: his study of the Newcomen engine. Invention of the^condensor: pressure of steam utilized instead of atmospheric pressure. Thepatent
 
 of 1769. Subsidiary inventions: circular motion 325
 
-III. Industrial application of the invention. Association with Roebuck: it enabled Watt to continue his researches.
+III. Industrial application of the invention. Association with
+Roebuck: it enabled Watt to continue his researches.
 
 11
 
 CONTENTS
 
-Bankruptcy of Roebuck (1773): his rights bought up by Matthew Boulton
+Bankruptcy of Roebuck (1773): his rights bought up by
+Matthew Boulton
 
 IV. The Soho factory: Boulton’s activity and ambition: completion of the steam engine. Extension of the patent. The first orders: for Wilkinson’s ironworks (1775); for Cornish mines (1777); for the Paris water supply (1778). Commercial difficulties: debtors and competitors. Industrial difficulties: Watt's collaborators. William Murdock
 
@@ -347,20 +368,23 @@ VI. The invention of the steam engine completes industrial centralization. It bi
 
 PART 111
 
-IMMEDIATE CONSEQUENCES CHAPTER I
+IMMEDIATE CONSEQUENCES
+CHAPTER I
 
 THE FACTORY SYSTEM AND POPULATION
 
 I. Growth of the English population: its slowness before the industrial revolution. Gregory King s forecasts (1696).
 The fear of depopulation. Discussions on the subject:
-Richard Price’s Essay on the Population of England (1780). Young’s theory: growth of population necessarily bound up with economic progress. Malthus’s book (1798): overpopulation the cause of poverty. The census of 1801
+Richard Price’s Essay on the Population of England
+(1780). Young’s theory: growth of population necessarily bound up with economic progress. Malthus’s book (1798): overpopulation the cause of poverty. The census of 1801
 
 II. Change in distribution of population. Its present distribution: Comparison with that of 1700, 1750 and 1801. Movement towards the North and West
 
 III. The great industrial towns. Centres of the textile industry.
 Manchester: its growth during the first half of the eighteenth century: the local census of 1773. Between 1773 and 1801 its population trebles. The new quarters. The spinning towns round Manchester. Slower growth of the woollen towns: Leeds, Halifax. Decay of the southern towns
 
-IV. The centres of the iron industry. Birmingham and the Black Country. Sheffield. Aspect of the manufacturing towns
+IV. The centres of the iron industry. Birmingham and the
+Black Country. Sheffield. Aspect of the manufacturing towns
 
 PAGE
 
@@ -404,9 +428,11 @@ III. The qualities needed. The question of capital; organization
 
 IV. The higher type of manufacturer. Matthew Boulton: his intellectual culture; his relations; his professional conscience; his leanings to philanthropy; his aristocratic demeanour. Wedgwood: artistic value of his work; his scientific researches; his humanitarian and democratic opinions.
 
-The development of the potting industry and the prosperity of the Potteries due to his efforts. Wedgwood and Boulton both exceptional men: narrow mindedness and selfishness of their class. 387
+The development of the potting industry and the prosperity of the Potteries due to his efforts. Wedgwood and
+Boulton both exceptional men: narrow mindedness and selfishness of their class. 387
 
-V. Consciousness of common interests. Understanding between the great manufacturers and collective action: against taxation of metal (1784); against the Anglo-Irish commercial treaty (1785). The General Chamber of Manufacturers: difference of opinion with regard to the French Treaty (1786). Solidarity of the employers against the men: opposition to the maintenance of the old regulations asked for by the men. Instinctive leaning towards laissezfaire 398
+V. Consciousness of common interests. Understanding between the great manufacturers and collective action: against taxation of metal (1784); against the Anglo-Irish commercial treaty (1785). The General Chamber of Manufacturers: difference of opinion with regard to the French
+Treaty (1786). Solidarity of the employers against the men: opposition to the maintenance of the old regulations asked for by the men. Instinctive leaning towards laissezfaire 398
 
 VI. The manufacturers’ position in society. Their local power; their part in works of public utility. Relations with the nobility. Wedgwood’s friends and patrons. Boulton received by George III, Catherine II his guest at Soho; he is invited with Watt to the French Court. The road to political power: the two Peels, father and son.
 
@@ -422,7 +448,8 @@ CHAPTER III
 
 ^HE INDUSTRIAL REVOLUTION AND LABOUR
 
-I. Hostility of the workers to machinery . Riots in Lancashire in 1779. Troubles in Yorkshire (1796), in the South-West (1802); the Luddite movement (1811-1812). Applications to Parliament to prohibit the use of machinery; petitions from the cotton-spinners and wool-combers. Their rejection 409
+I. Hostility of the workers to machinery . Riots in Lancashire in 1779. Troubles in Yorkshire (1796), in the South-West
+(1802); the Luddite movement (1811-1812). Applications to Parliament to prohibit the use of machinery; petitions from the cotton-spinners and wool-combers. Their rejection 409
 
 II. Labour in the factories. Dislike of the workers for factory
 
@@ -436,7 +463,10 @@ IV. Conditions of life of the workers: their expenses. Rise in prices caused by 
 
 Food of labourers and workmen. Housing: the workingclass districts of industrial towns. Chronic deficit in working-class budgets 436
 
-V. Public relief. The Elizabethan Poor Law: alternating slackness and rigour in its application. Influence of philanthropic ideas at the end of the eighteenth century. The Act of Settlement and forced residence: abuses to which this gave rise. Its repeal (1795). Out-relief: Gilbert’s Act (1782). Exceptional measures occasioned by public distress and the fear of a popular revolt: the ‘Speenhamland Law 5 (1795). A minimum income guaranteed by parish relief. This causes a further fall in wages and an increase in pauperism 442
+V. Public relief. The Elizabethan Poor Law: alternating slackness and rigour in its application. Influence of philanthropic ideas at the end of the eighteenth century. The
+Act of Settlement and forced residence: abuses to which this gave rise. Its repeal (1795). Out-relief: Gilbert’s Act
+(1782). Exceptional measures occasioned by public distress and the fear of a popular revolt: the ‘Speenhamland
+Law 5 (1795). A minimum income guaranteed by parish relief. This causes a further fall in wages and an increase in pauperism 442
 
 CHAPTER IV
 
@@ -450,15 +480,18 @@ CONTENTS
 
 PAGE
 
-Their common action. The Society of Cotton Weavers (1799), the Institution of Woollen Workers (1796). Combinations of Sheffield cutlers and of Kent paper-makers.
+Their common action. The Society of Cotton Weavers
+(1799), the Institution of Woollen Workers (1796). Combinations of Sheffield cutlers and of Kent paper-makers.
 Movement of the agricultural labourers. Fears of the ruling classes. Combination Act of 1799. Heroic period in the history of Trade Unions; how they survived persecution
 
 II . Appeal to State intervention . The workers ask for the maintenance of the old industrial legislation. Apprenticeship regulations: their disuse. Complaints of the calico-printers as to the number of apprentices, and of the weavers as to the length of apprenticeship. Employers demand and obtain repeal of regulations (1803-1814)
 
-III. The legal fixing of wages. Powers of Justices of the Peace under the Statute of Artificers; special regulations in certain industries. Idea of a minimum wage guaranteed by law: Whitbread’s Bill rejected by the House of Commons (1796). Arbitration in the cotton industry (1800). Opposition of the employers, who succeed in practically defeating the Act. Further efforts made by the cotton- weavers to secure a regulation of wages: their failure and the triumph of laissez-faire
+III. The legal fixing of wages. Powers of Justices of the Peace under the Statute of Artificers; special regulations in certain industries. Idea of a minimum wage guaranteed by law: Whitbread’s Bill rejected by the House of Commons
+(1796). Arbitration in the cotton industry (1800). Opposition of the employers, who succeed in practically defeating the Act. Further efforts made by the cotton- weavers to secure a regulation of wages: their failure and the triumph of laissez-faire
 
 IV. The humanitarian movement. Its origins entirely outside the economic movement: moral and religious influences.
-Philanthropic manufacturers. David Dale founds New Lanark (1784): his efforts to improve the conditions of the workmen and apprentices. Robert Owen improves and continues Dale’s work: his socialism, developed out of the philanthropy of the employer
+Philanthropic manufacturers. David Dale founds New
+Lanark (1784): his efforts to improve the conditions of the workmen and apprentices. Robert Owen improves and continues Dale’s work: his socialism, developed out of the philanthropy of the employer
 
 * V. The first Factory Act. Children’s work in the spinning mills.
 Dr. Percival’s report (1796). Sir Robert Peel obtains the passing of the Act of 1802 for the physical and moral protection of apprentices. Terms of the Act; their limited practical effects. Their historic importance: although regarded by Peel himself - a great manufacturer and an advocate of the laissez-faire policy -as a merely exceptional measure without ulterior significance, the Act of 1802 is the beginning of the social legislation of the nineteenth century
@@ -602,7 +635,8 @@ But here we are confronted with fresh difficulties, for industrial evolution has
 1800. But if one can credit certain works, or at least their titles,*
 the factory system existed in France at least a hundred years before, as early as the reign of Louis XIV. Is this a contradiction or a misunderstanding?
 
-The large-scale industry which has been studied by M. Germain Martin was not, as he points out, at the beginning of his book, the result of a natural evolution. 3 It was almost exclusively artificial and
+The large-scale industry which has been studied by M. Germain
+Martin was not, as he points out, at the beginning of his book, the result of a natural evolution. 3 It was almost exclusively artificial and
 
 1 A. Milhaud, ‘De la vie industrielle en France depuis le XVII e si&cle,* Revue de synthlse historique , III, 335.
 
@@ -681,7 +715,9 @@ those privileges had been removed. Would it be possible to maintain that their t
 
 Ill
 
-Such works as those of Sir William Ashley 8 and Professor Unwin 4 on English economic history, and of Herr Doren on that of Florence, 5 tell us of the existence of capitalist undertakings, particularly in the woollen industry, at the beginning of the sixteenth century and even in the fifteenth and fourteenth. If we confine ourselves to England, it is certain that from the reign of Henry VII onwards a number of rich cloth merchants in the North and West played the same part then, though on a smaller scale, as our great manufacturers play today. Tradition has preserved the names of Cuthbert of Kendal, Hodgkins of Halifax, Stump of Malmesbury, Bryan of Manchester, John Winchcombe of Newbury. 6 Instead of being mere merchants, buying cloth from the weavers and selling it in markets or at fairs, they set up workshops which they supervised themselves. They were manufacturers in the modern sense. Their wealth and their power appear to have made a great impression on their contemporaries. Their semilegendary names have been handed down to us, together with a picture, no doubt excessively embellished and exaggerated, but still recogniz-
+Such works as those of Sir William Ashley 8 and Professor Unwin 4 on English economic history, and of Herr Doren on that of Florence, 5 tell us of the existence of capitalist undertakings, particularly in the woollen industry, at the beginning of the sixteenth century and even in the fifteenth and fourteenth. If we confine ourselves to England, it is certain that from the reign of Henry VII onwards a number of rich cloth merchants in the North and West played the same part then, though on a smaller scale, as our great manufacturers play today. Tradition has preserved the names of Cuthbert of Kendal,
+Hodgkins of Halifax, Stump of Malmesbury, Bryan of Manchester,
+John Winchcombe of Newbury. 6 Instead of being mere merchants, buying cloth from the weavers and selling it in markets or at fairs, they set up workshops which they supervised themselves. They were manufacturers in the modern sense. Their wealth and their power appear to have made a great impression on their contemporaries. Their semilegendary names have been handed down to us, together with a picture, no doubt excessively embellished and exaggerated, but still recogniz-
 
 1 H. Levy, Monopoly and Competition , p. 15.
 
@@ -773,7 +809,8 @@ INTRODUCTION TO THE FIRST EDITION
 
 of economists that it is hardly necessary to add anything more. Moreover the founders of the first factories very quickly observed the accuracy and quickness attained by specialized workmen, and the effect this had on production. Before Adam Smith, before even the author of Considerations upon the East India Trade , they had observed that ‘the greater the order and regularity of every work, the same must needs be done in less time, the labour must be less, and consequently the price of labour less, though the wages should not be abated / 1
 
-How then can we distinguish ‘manufacture,’ whicfi does belong to a degree of high development in economic evolution, from the modern factory system? For Marx, as for most of those who have gone into this question, the distinctive characteristic of the factory system is the use of machinery. Following on his chapter on ‘The Division of Labour and Manufacture’ is one called ‘Machinery and the Factory System.’ He indulges in a long discussion on machinery and the part it plays in economics. He defines a factory as ‘a workshop in which machinery is employed,’ and where one can still distinguish that division of labour which reigned in ‘manufacture,’ though here carried to an extreme by automatic aids, each one as strong as an army of workers, and performing its task with infallible accuracy. According to Hobson , 2 it is machinery which, by replacing relatively simple tools, has considerably increased the fixed capital necessary to an undertaking, and which, by the great speeding up of production, has more and more increased the circulation of capital, thus rendering the management of industry increasingly inaccessible to the workman without capital, and in this way creating our present social system . 8
+How then can we distinguish ‘manufacture,’ whicfi does belong to a degree of high development in economic evolution, from the modern factory system? For Marx, as for most of those who have gone into this question, the distinctive characteristic of the factory system is the use of machinery. Following on his chapter on ‘The Division of Labour and Manufacture’ is one called ‘Machinery and the Factory System.’ He indulges in a long discussion on machinery and the part it plays in economics. He defines a factory as ‘a workshop in which machinery is employed,’ and where one can still distinguish that division of labour which reigned in
+‘manufacture,’ though here carried to an extreme by automatic aids, each one as strong as an army of workers, and performing its task with infallible accuracy. According to Hobson , 2 it is machinery which, by replacing relatively simple tools, has considerably increased the fixed capital necessary to an undertaking, and which, by the great speeding up of production, has more and more increased the circulation of capital, thus rendering the management of industry increasingly inaccessible to the workman without capital, and in this way creating our present social system . 8
 
 Another writer affirms that an organization of labour analogous to that of ‘manufacture’ can develop, and in fact has developed, in
 
@@ -817,7 +854,8 @@ INTRODUCTION TO THE FIRST EDITION
 
 all buildings and premises . . . wherein or within the close or curtilage of which steam or any other mechanical power shall be used to move or work any machinery employed in preparing, manufacturing, or finishing, or in any process incident to the manufacture of cotton, wool, hair, silk, flax, hemp, jute, or tow. . .
 
-If then the use of machines distinguishes the factory from ‘manufacture/ and gives its special character to the new system as against all preceding ones, would it not be better, instead of using the term ‘factory system/ to use that of ‘machine industry’?
+If then the use of machines distinguishes the factory from
+‘manufacture/ and gives its special character to the new system as against all preceding ones, would it not be better, instead of using the term ‘factory system/ to use that of ‘machine industry’?
 It would have the advantage of being short and distinctive, and of avoiding confusion, which so often is more due to words than to things.
 It may be, however, that this new term would give an unreal simplicity to facts which are really both complicated and confusing. To begin with, the introduction of machinery was not accomplished all at once. At what point do machines begin and tools end? The hammers and the bellows in the ironworks and foundries of the sixteenth century were worked by a water-wheel ; 2 and whoever looks through the volumes of engravings in Diderot and d’Alembert’s Encyclopaedia, which was published a few years before the first cotton mills appeared in England, will be impressed by finding there a large number of designs of quite ingenious and often quite powerful machines . 3 It is doubtful whether the origin of machinery is easier to discover than that of the factory system. Moreover, the word is perhaps a narrow one for all it has to express. In the textile industry, the cause of the capital changes and developments was indisputably the invention of the spinning machine. But in the metal industries the turning-point was the use of coal in the smelting of iron ore. Is this a fact which would be covered by the phrase ‘machine industry’? Moreover, it yas only by imperceptible changes that the system of ‘manufacture’ developed into the factory system, as for instance in the Potteries in the time of Josiah Wedgwood. We should therefore have to substitute for the word ‘machine industry’ a much broader term which would cover every form of technical improvement. The use of machinery was only one of the principal factors, and probably the most fundamental one, in the modern factory system. If then a choice must be made between the two expressions, is it not better to choose the most inclusive one,
 
@@ -905,7 +943,8 @@ I
 
 The woollen industry, in England, was the most characteristic and the most complete example of the early system of manufacture. Because of its existence in nearly all parts of the country, of its intimate connection with agriculture, and of the age and strength of its traditions, the records of this ancient trade throw light into the general condition of industry before the Industrial Revolution.
 
-From time immemorial, long before its industrial awakening, England, a country of pasture, has bred sheep and sold their wool. A large part of it was sold abroad, either in exchange for the wines of southern France, or to provide the raw material for the looms of busy Flemish towns. After the Norman conquest, Flemish artisans crossed the C hann el and taught the English how to use some of this wealth themselves. Their immigration was encouraged by the Crown, which, several times, and notably at the beginning of the fourteenth century, tried, with the help of these foreign pioneers, to lay the foundations of a national industry. It developed and prospered from the reign of Edward III onwards, spread to the towns and villages and became the main source of wealth to whole populations. Nay more: if it be true, 1 A. Chevrillon, Sidney Smith, Preface.
+From time immemorial, long before its industrial awakening,
+England, a country of pasture, has bred sheep and sold their wool. A large part of it was sold abroad, either in exchange for the wines of southern France, or to provide the raw material for the looms of busy Flemish towns. After the Norman conquest, Flemish artisans crossed the C hann el and taught the English how to use some of this wealth themselves. Their immigration was encouraged by the Crown, which, several times, and notably at the beginning of the fourteenth century, tried, with the help of these foreign pioneers, to lay the foundations of a national industry. It developed and prospered from the reign of Edward III onwards, spread to the towns and villages and became the main source of wealth to whole populations. Nay more: if it be true, 1 A. Chevrillon, Sidney Smith, Preface.
 
 47
 
@@ -987,7 +1026,8 @@ THE OLD TYPE OF INDUSTRY AND ITS EVOLUTION
 
 trade has concentrated more and more. The West Riding of Yorkshire, all along the Pennine range, was already peopled with spinners and weavers, all grouped round certain towns: Wakefield, < a large, handsome, rich clothing town, full of people and full of trade ’; 1 Halifax, where coarse materials called kerseys and shalloons were made ; 2 Leeds, the market town for the whole district ; 3 Huddersfield and Bradford , 4 whose products had not yet become famous . 5 Further north lay Richmond, Darlington, in the county of Durham ; 6 further east, York, the ancient seat of the Primate, of which a fallacious popular verse prqphesied that it should one day throw even London into the shade . 7 Crossing the watershed, and entering Lancashire whence later cotton practically drove out wool, we find, in Kendal, and right up in the hills of Westmoreland, the manufacture of druggets and ratteens , 8 whilst in Rochdale they imitated the bays made in Colchester . 9 Further south, round Manchester, Oldham and Bury , 10 wool had been spun and woven long before cotton had ever made its appearance in England.
 
-The industry was less developed in the Midlands. Nevertheless Defoe quotes Stafford as 'an old and indeed ancient town . . . grown rich by the clothing trade .’ 11 Towards Wales, there were Shrewsbury , 12 Leominster, Kidderminster, Stourbridge , 13 and Worcester, where 'the number of hands which the woollen trade employs in the town and adjoining villages is almost incredible .’ 14 In the county of Warwick,
+The industry was less developed in the Midlands. Nevertheless
+Defoe quotes Stafford as 'an old and indeed ancient town . . . grown rich by the clothing trade .’ 11 Towards Wales, there were Shrewsbury , 12 Leominster, Kidderminster, Stourbridge , 13 and Worcester, where 'the number of hands which the woollen trade employs in the town and adjoining villages is almost incredible .’ 14 In the county of Warwick,
 
 I Defoe, Tour , III, 36; I. Aiken, A Description of the Country from Thirty to Forty Miles round Manchester, pp. 579-80.
 
@@ -1002,7 +1042,8 @@ England): ‘Bradford cloth is a giant to the eye, and a dwarf to the use thereo
 
 6 Defoe, III, 145, and A. Young, A Six Months’ Tour through the North of England, II, 247.
 
-7 ‘Lincoln was - and London is - and York shall be - The Fairest city of the three.*
+7 ‘Lincoln was - and London is - and York shall be -
+The Fairest city of the three.*
 
 See W. Stukeley, Itinerarium Curiosum, Iter V, p. 90 (1722); also Brome, Travels over England (1704), p. 148.
 
@@ -1025,7 +1066,8 @@ II Defoe, Tour, II, 119.
 
 14 Id., ibid ., HI, 293 (ed. of 1742).
 
-CENTRES OF THE ENGLISH WOOLLEN TRADE AT THE BEGINNING OF THE XVIIITH CENTURY
+CENTRES OF THE ENGLISH WOOLLEN TRADE AT THE BEGINNING
+OF THE XVIIITH CENTURY
 
 52
 
@@ -1318,7 +1360,8 @@ Under these circumstances he was naturally inclined to consider himself, not as 
 But he was poor. After deducting from the money he received the wages he had to pay himself, there was very little left. 1 If it was a bad year and the harvest was deficient, he was in difficulties. He had to borrow, and who was the most likely person to lend if not the merchant who employed him? The merchant was generally willing to lend him money, but he needed security, and the readiest pledge was the weaver’s loom which, after becoming the means of earning mere wages, now ceased to be the exclusive property of the producer. In this way, following on the raw material, the implement in its turn fell into the capitalist’s hands.
 From the end of the seventeenth and the beginning of the eighteenth century, this process of alienation, slow and unnoticed, took place wherever home industry had been at all impaired. So much so, that at last the merchant clothier owned the wool, the yarn, the loom, the stuff, together with the mill where the cloth was fulled and the) shop where it was sold. In certain branches of the woollen industry y where the plant was more elaborate and therefore more expensive, the capitalist gained control more quickly and more completely. The frame-work stocking-knitters in London and Nottingham paid rent - frame-rent - for the use of their knitting frames. When they had a grievance against their employer, one of their ways of showing fight was to break the frames. 2 Thus the producer, gradually deprived of all rights of ownership over the instruments of production, had in t he e nd only his labour to sell and his wages to l ive on.
 
-His positionTwas even more precarious when, instead of living in the country, where the land itself still helped him to make a living, he lived in the town inhabited by the merchant clothier. Then he became completely dependent, having none but the clothier to look to for the work on which he lived. In 1765 a rich Tiverton merchant died without heirs. There was great anxiety among the weavers, who already saw themselves deprived of their livelihood. They went in a body to the Mayor and requested him to try and induce an Exeter merchant to come to Tiverton, by offering him a seat on the
+His positionTwas even more precarious when, instead of living in the country, where the land itself still helped him to make a living, he lived in the town inhabited by the merchant clothier. Then he became completely dependent, having none but the clothier to look to for the work on which he lived. In 1765 a rich Tiverton merchant died without heirs. There was great anxiety among the weavers, who already saw themselves deprived of their livelihood. They went in a body to the Mayor and requested him to try and induce an
+Exeter merchant to come to Tiverton, by offering him a seat on the
 
 The weaver received 36 shillings for weaving 12 lb. of yam. The preliminary operations (picking, carding, and roving) cost him 9 shillings; spinning at 9 d. a pound, 9 shillings. He had therefore 18 shillings left for work which took a fortnight. (Cotton industry, 1750, see R. Guest, Compendious History ,
 
@@ -1536,15 +1579,18 @@ combinations formed on the occasion of a particular dispute . 1 As long as the d
 
 The power of the merchant manufacturer, especially in the southwest, roused the opposition of the workers at a very early date. One of the documents which show this most clearly is a curious popular song entitled 'The Clothier’s Delight ,’ 2 composed apparently in the reign of William III. It makes the employer himself repeat the confession of the things his workmen accused him of:
 
-'Of all sorts of callings that in England be There is none that liveth so gallant as we;
+'Of all sorts of callings that in England be
+There is none that liveth so gallant as we;
 
 Our trading maintains us as brave as a knight.
 
 We live at our pleasure, and take our delight;
 
-We heapeth up riches and treasure great store Which we get by griping and grinding the poor.
+We heapeth up riches and treasure great store
+Which we get by griping and grinding the poor.
 
-And this is a way for to fill up our purse Although we do get it with many a curse.
+And this is a way for to fill up our purse
+Although we do get it with many a curse.
 
 Throughout the whole kingdom, in country and town
 There is no danger of our trade going down
@@ -1552,7 +1598,8 @@ So long as the comber can work with his comb,
 
 And also the weaver weave with his loom;
 
-The tucker and spinner that spins all the year We will make them to earn their wages full dear.
+The tucker and spinner that spins all the year
+We will make them to earn their wages full dear.
 
 And this, etc. . . .
 
@@ -1568,7 +1615,8 @@ From eight groats a score unto half a crown;
 
 THE OLD TYPE OF INDUSTRY AND ITS EVOLUTION
 
-If at all they murmur and say ’tis too small We bid them choose whether they will work at all;
+If at all they murmur and say ’tis too small
+We bid them choose whether they will work at all;
 
 WeTl make them believe that trading is bad:
 
@@ -1593,7 +1641,8 @@ Then next for the spinners we shall ensue;
 
 WeTl make them spin three pounds instead of two:
 
-When they bring home their work unto us, they complain And say that their wages will not them maintain;
+When they bring home their work unto us, they complain
+And say that their wages will not them maintain;
 
 But that if an ounce of weight they do lack,
 
@@ -1631,7 +1680,8 @@ But if to an alehouse they customers be,
 
 Then presently with the alewife we agree:
 
-When we come to a reckoning, then we do crave Twopence on a shilling, and that we will have.
+When we come to a reckoning, then we do crave
+Twopence on a shilling, and that we will have.
 
 1 Allusion to the truck system.
 
@@ -1645,7 +1695,8 @@ For it is all fish that doth come to our net.
 
 And this, etc. . . .
 
-And thus we do gain all our wealth and estate By many poor men that work early and late;
+And thus we do gain all our wealth and estate
+By many poor men that work early and late;
 
 If it were not for those that do labour full hard,
 
@@ -1706,7 +1757,8 @@ INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 They broke into the clothiers’ shops and took possession of the Irish wool. ‘Some of it they burnt, and the rest they hung on the sign-boards as trophies of victory.’ Several houses were attacked and defended with muskets, while constables were unsuccessful in re-establishing law and order until after a regular pitched battle had taken place. 1 The same dispute broke out again in 1749, when there was a long and terrible strike. The wool-combers had vowed to hold out till they had forced the clothiers, and the weavers who wove the Irish combed wool, to a total surrender. At first they behaved quietly. Later, however, having exhausted all their strike funds, their sufferings drove them to violence and to threats of arson and murder. There were bloody brawls and the military had to intervene/ The merchants then made a few concessions. They offered to limit the import of wool. But the combers refused, and talked of leaving the town in a body, which many of them actually did, to the great detriment of the local industry. 2
 
 The weavers lost no time in following the wool-combers’ example.
-Although less well equipped for the fight, their associations were soon strong enough to cause the clothiers serious alarm. Once more it is in the South-West that we find the earliest signs of their existence and their action. In 1717 and 1718 several petitions to Parliament denounced the formation, by the weavers of Somerset and Devonshire, of a permanent association' 3 A royal proclamation solemnly reproved ‘lawless clubs and societies which had illegally presumed to use a common seal, and to act as Bodies Corporate, by making and unlawfully conspiring to execute certain By-laws or Orders, whereby they pretend to determine who had a right to the Trade, what and how many Apprentices and Journeymen each man should keep at once, together with the prices of all their manufactures, and the manner and material of which they should be wrought.’ 4 The effect of this proclamation, as we might expect, was absolutely nil. And so a few years later Parliament, at the clothiers’ request, had recourse to more severe methods of repression. In 1725 an Act was passed forbidding any combination amongst the weavers for the purpose of regulating the
+Although less well equipped for the fight, their associations were soon strong enough to cause the clothiers serious alarm. Once more it is in the South-West that we find the earliest signs of their existence and their action. In 1717 and 1718 several petitions to Parliament denounced the formation, by the weavers of Somerset and Devonshire, of a permanent association' 3 A royal proclamation solemnly reproved ‘lawless clubs and societies which had illegally presumed to use a common seal, and to act as Bodies Corporate, by making and unlawfully conspiring to execute certain By-laws or Orders, whereby they pretend to determine who had a right to the Trade, what and how many
+Apprentices and Journeymen each man should keep at once, together with the prices of all their manufactures, and the manner and material of which they should be wrought.’ 4 The effect of this proclamation, as we might expect, was absolutely nil. And so a few years later Parliament, at the clothiers’ request, had recourse to more severe methods of repression. In 1725 an Act was passed forbidding any combination amongst the weavers for the purpose of regulating the
 
 1 Harding, History of the Town of Tiverton , I, 95. On the riots of the Wiltshire Weavers in 1739 see S. Smith, Memoirs of Wool , II, 78-79. On the strikes of the wool-combers in Yorkshire see Heaton, Yorkshire Woollen and Worsted Industries, pp. 318 and foil.
 
@@ -1825,7 +1877,8 @@ THE OLD TYPE OF INDUSTRY AND ITS EVOLUTION
 
 industrial processes, which burst the cramping bonds of obsolete laws, by which they were still fettered.
 
-These laws had a double origin. Some went right back to the Middle Ages. What is called Colbertism in France existed long before Colbert/ The idea of regulating industry is a mediaeval one/The State, and earlier the guild (whose activities were intimately associated with local government), regarded itself as having the right of control, in the interests both of producer and consumer. To the one a satisfactory rate of profit, and to the other wares of good quality, had to be guaranteed. From this came the meticulous s upervision of manufacture and sales, together with elaborate regulations, which became more and more complicated, until the day when they fell into complete disuse.
+These laws had a double origin. Some went right back to the Middle Ages. What is called Colbertism in France existed long before
+Colbert/ The idea of regulating industry is a mediaeval one/The State, and earlier the guild (whose activities were intimately associated with local government), regarded itself as having the right of control, in the interests both of producer and consumer. To the one a satisfactory rate of profit, and to the other wares of good quality, had to be guaranteed. From this came the meticulous s upervision of manufacture and sales, together with elaborate regulations, which became more and more complicated, until the day when they fell into complete disuse.
 
 The idea of commercial protection also had its roots in the Middle Ages . 1 But its full force was felt only when the rise of foreign trade made nations become fully conscious of their economic rivalry. Then urban economy, in Karl Bucher’s words, made way for national economy , 2 which bound together the interests within each State, in order to oppose them to those of other States. Towards those other nations no economic attitude save that of perpetual antagonism was thought conceivable!' In England this change took place in the century of the Tudors. Then it was that the mercantile system came into existence, although it did not find its theoretical expression until much later. As specie was mistaken for wealth, the whole commercial policy was limited to two precepts, very similar to the advice given by the elder Cato to the Roman agriculturist: always sell and never buy.
 Import as little as possible, for this always entails specie leaving the country; on the other hand, export as much as possible, for this causes foreign gold to flow into the country. From this sprang that exaggerated protectionism by which not only were national industries encouraged, but efforts were made to secure for them a practical monopoly both at home and abroad.
@@ -1968,7 +2021,8 @@ England will succeed better than Holland in maintaining industries after they ha
 
 92
 
-CHAPTER II COMMERCIAL EXPANSION
+CHAPTER II
+COMMERCIAL EXPANSION
 
 T HE progress of industry and the development of commerce are so closely interwoven, and mutually influence each other in so many ways, that it is often difficult to discover on which side a new development has been started. Sometimes the advancement of industry, by forcing trade to find new outlets, enlarges and multiplies commercial relations. '^Sometimes, on the other hand, fresh wants, created by the extension of a commercial market, stimulate industrial enterprise.
 Nowadays the first case is the more usual. Modem industry, driven forward by the internal force of technical progress, urges on trade and credit, which, in the interests of production, have undertaken the conquest of the world. Moreover it appears only natural for production to govern the other phenomena of economic life, when their very origin seems to lie in production itself.
@@ -2005,7 +2059,8 @@ COMMERCIAL EXPANSION
 claimed the empire of the seas. John Selden, in his famous Mare Clausum, 1 written in reply to Grotius’s Mare liberum , demonstrates, by dint of classical and biblical quotations, the following double proposition: first, that the sea may be owned; second, that its owner by right is the King of England. But neither James I, for whom this work was written, nor Charles I, to whom it was dedicated, was in a position to stand up for such bold claims. As a matter of fact, the seas belonged to the Spanish, the French, and above all to the Dutch, quite as much as, if not more than, to the English.
 
 These premature ambitions may be explained when we remember the extraordinary outburst of vitality which, under Elizabeth, stiihulated the life, the strength and the genius of England to such an exuberant flowering in every walk of life. The progress of commerce and shipping had been rapid and triumphant. The world had been amazed at the daring of English sailors, traders and privateers. Whilst Drake, with his buccaneers, threatened the West Indies, peaceful navigators were paving the way for British triumphs of a more lasting kind. Sir Walter Raleigh founded Virginia, Chancellor and Willoughby sailed round the Scandinavian peninsula, landed at Archangel and put the West in touch with Moscow and Novgorod. Trading companies were started, first only as temporary associations of merchants who shared the expenses of fitting out a ship for a long-distance voyage.
-Later they became societies invested by charter with privileges and monopolies, and even with official power as representatives of the Crown. Such were the Muscovy Company founded in 1554, the Baltic Company (1579), the Levant Company (1581) and the East India Company (1600). 2
+Later they became societies invested by charter with privileges and monopolies, and even with official power as representatives of the Crown. Such were the Muscovy Company founded in 1554, the Baltic Company (1579), the Levant Company (1581) and the East India
+Company (1600). 2
 
 During the succeeding century, national energy was employed in other directions. It spent itself in that struggle, at once political and religious, which twice led to revolution. Nevertheless it continued sometimes to manifest itself abroad. We can see it in the Puritan emigrants who colonized New England. For an instant it showed itself again, in all its old vigour and prestige, under Cromwell’s powerful direction. That famous Navigation Act, 3 not unreasonably considered
 
@@ -2045,7 +2100,9 @@ COMMERCIAL EXPANSION
 
 as an island as from the freedom and excellency of its constitution. . . .’
 
-The Revolution of 1688 was brought about by political and religious forces. The work of the bodies politic and corporate and of the whole Protestant nation, it cannot be attributed to the interested motives of any one class of society. We may, however, note the part played by the commercial middle class in these decisive events, which were to have such advantageous consequences for them. It was in the Guildhall, the common home of the merchant companies, that the Lords met, after the flight of the King, to summon the Prince of Orange to London. When James II, who had returned for a short moment to his capital, asked the City Magistrates to take him in and to swear to defend him, they refused. On the contrary, two days later, they were the first to visit William at St. James’s and to thank him for saving English liberty. When the Prince, while waiting for the opening of the Convention which was to proclaim him King, summoned a Provisional Parliament to share his power, the Mayor and Aldermen of the City of London were given seats next to the members of the old House of Commons. Finally, in order to meet immediate necessities and especially in order to pay the Army, the City lent the Treasury two hundred thousand pounds. 1 It was the token of the alliance of the new monarchy with the class of merchants and moneyed men. From that moment began that great movement which ended, a hundred and fifty years later, in the definite triumph of the middle class, and their seizure of the reins of government. They reaped, almost at once, the benefit of the attitude they had taken up. Very soon after the Revolution two economic events of first-rate importance took place: the foundation of the Bank of England, and the definite constitution of the East India Company.
+The Revolution of 1688 was brought about by political and religious forces. The work of the bodies politic and corporate and of the whole Protestant nation, it cannot be attributed to the interested motives of any one class of society. We may, however, note the part played by the commercial middle class in these decisive events, which were to have such advantageous consequences for them. It was in the
+Guildhall, the common home of the merchant companies, that the
+Lords met, after the flight of the King, to summon the Prince of Orange to London. When James II, who had returned for a short moment to his capital, asked the City Magistrates to take him in and to swear to defend him, they refused. On the contrary, two days later, they were the first to visit William at St. James’s and to thank him for saving English liberty. When the Prince, while waiting for the opening of the Convention which was to proclaim him King, summoned a Provisional Parliament to share his power, the Mayor and Aldermen of the City of London were given seats next to the members of the old House of Commons. Finally, in order to meet immediate necessities and especially in order to pay the Army, the City lent the Treasury two hundred thousand pounds. 1 It was the token of the alliance of the new monarchy with the class of merchants and moneyed men. From that moment began that great movement which ended, a hundred and fifty years later, in the definite triumph of the middle class, and their seizure of the reins of government. They reaped, almost at once, the benefit of the attitude they had taken up. Very soon after the Revolution two economic events of first-rate importance took place: the foundation of the Bank of England, and the definite constitution of the East India Company.
 
 It is surprising to note how late credit institutions developed in England. In the City of London, in that small area where to-day the most powerful financial associations in Europe are crowded together and where capital collects from the ends of the earth, there was not a single banking house until the middle of the seventeenth century. It was during the Civil War that merchants first began to entrust their capital to the goldsmiths of Lombard Street. These men, from mere treasurers, soon came to fill the place of bankers, and their notes took the place of cash in ordinary City transactions. 2 As soon as credit had become usual, public attention turned to instances supplied by other
 
@@ -2080,7 +2137,8 @@ COMMERCIAL EXPANSION
 
 it fell from seven or eight per cent, to four per cent, and even lower. 1 The epidemic of speculation which raged in England about the same time as in France, the crazy plans and the endless frauds which swarmed round that castle in the air the South Sea Company, only caused a temporary disturbance. The Bank stood fast without a tremor, and its shares, after having been carried away for a moment in the giddy rise which preceded the crash, reverted almost at once to their normal level. 2 * From that moment the confidence it inspired was unshakable. That which made the part it played so important was the fact that, for a long time, there were very few credit houses. About 1750, there were only, outside the capital, about a dozen banking firms. 8 By one of those reciprocal actions, so frequent in economic evolution, credit, after having rendered the development of trade and the changes in industry possible, was to receive in its turn an immense stimulus, which is renewed every day before our eyes.
 
-At the time of the foundation of the Bank of England, the East India Company, already nearly a hundred years old, seemed to be on the verge of collapse. It had just lived through a time of unprecedented prosperity. Its wealth, then in the hands of very few shareholders, had roused jealousy and covetousness. Interlopers tried, in defiance of the Company’s exclusive rights, embodied in the Royal Charter of 1600, to compete with it and to obtain for themselves some of its immense profits. After the Revolution, they attacked the Bank, by denouncing the political opinions of its governor, Sir Josiah Child, 4 * who had upheld the Court and the Tories, and they called on Parliament to put an end to a monopoly which they wished to secure for themselves.
+At the time of the foundation of the Bank of England, the East
+India Company, already nearly a hundred years old, seemed to be on the verge of collapse. It had just lived through a time of unprecedented prosperity. Its wealth, then in the hands of very few shareholders, had roused jealousy and covetousness. Interlopers tried, in defiance of the Company’s exclusive rights, embodied in the Royal Charter of 1600, to compete with it and to obtain for themselves some of its immense profits. After the Revolution, they attacked the Bank, by denouncing the political opinions of its governor, Sir Josiah Child, 4 * who had upheld the Court and the Tories, and they called on Parliament to put an end to a monopoly which they wished to secure for themselves.
 An obstinate struggle ensued. The Company’s opponents first succeeded in obtaining from the House of Commons a declaration that the Crown had no power to grant commercial privileges, and a permission
 
 1 Bank of England shares at the time of the Peace of Utrecht (1713) carried 4 per cent, interest and stood at £118 to £130. See Thorold Rogers, History of Agriculture and Prices in England , VII, 715-16. The government, which in 1694 had borrowed at 8 per cent., had become able to issue loans at 3 per cent, which, by 1732, rose above par. Id., ibid., p. 884. The fall which began in 1755 was very probably due to the greater number of possible investments following on the development of trade.
@@ -2454,7 +2512,8 @@ Harper, The Great North Road
 
 INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
-from Dover to Chester, the Roman Deva. Several main roads connected London with the towns of the West Country. The Bristol road linked up the North Sea to the Atlantic, whilst the Gloucester road led to Wales. Some transverse roads should also be mentioned:* the one from Carlisle to Newcastle, which followed the wall Emperor Hadrian had raised against the Piets, and those which crossed the Pennine range, one from Lancaster through the Aire Valley and the other from Manchester through the Calder Valley. These two met again at York, the ancient metropolis, and finally reached Hull at the mouth of the Humber. Two Roman highways, known as Fosse Way and Icknield Street, linked respectively Bath with Lincoln, and Southampton with Norwich. These communications between West and East were crossed by the long road which, starting at Plymouth and Bristol, served the whole of Western England . 1
+from Dover to Chester, the Roman Deva. Several main roads connected London with the towns of the West Country. The Bristol road linked up the North Sea to the Atlantic, whilst the Gloucester road led to Wales. Some transverse roads should also be mentioned:* the one from Carlisle to Newcastle, which followed the wall Emperor Hadrian had raised against the Piets, and those which crossed the Pennine range, one from Lancaster through the Aire Valley and the other from Manchester through the Calder Valley. These two met again at York, the ancient metropolis, and finally reached Hull at the mouth of the Humber. Two Roman highways, known as Fosse Way and Icknield
+Street, linked respectively Bath with Lincoln, and Southampton with Norwich. These communications between West and East were crossed by the long road which, starting at Plymouth and Bristol, served the whole of Western England . 1
 
 Judging from such a map, we might infer that England had a first-rate road system, had not the lamentations of contemporary writers thrown light on the state these roads were in. There were undoubtedly plenty of roads, but the majority were almost impracticable. No one knew either how to make them or how to keep them up. The best were those which still had some of their original Roman paving left . 2 They were often so narrow that not only two carts, but even two pack-horses, could hardly pass each other . 3 The soft soil was ploughed into deep ruts, and ultimately the whole road would sink and become a kind of ditch which rains, floods, and tides, if near the sea, soon turned into a river . 4 The clay soil of the Midlands turned the periodically flooded roads into permanent bogs, strewn with big boulders, which were so dangerous to cross that, in some places, the traveller preferred to leave the road and pick his way across country . 5 With such roads we can realize that communication was difficult. A cart would take five hours to do ten miles, or
 
@@ -2475,7 +2534,8 @@ COMMERCIAL EXPANSION
 it would be held up by floods for a whole day . 1 In order to get out of the difficult places which were constantly met with, strong teams were required. Four or six horses were not too many to haul a heavily laden waggon or a bulky travelling carriage out of the quagmire. In really serious cases it was even sometimes necessary to borrow a couple of oxen from a neighbouring farm. Consequently carts were a very slow, a very expensive, and a very unpractical means of transport.
 We can easily realize how it was that merchants usually preferred pack-horses, which could follow in single file along the narrow roads, could ford watercourses, and in case of need could make a track for themselves at the side when the road became impassable. We can understand, too, why districts in England, with no artificial barriers dividing them, as in France or Germany, were nevertheless for a long time almost completely cut off from one another just through the . difficulty of communications.
 
-Some progress, however, had been made. It was in the reign of Charles II that the first turnpike Act ’ 2 was passed by Parliament.
+Some progress, however, had been made. It was in the reign of
+Charles II that the first turnpike Act ’ 2 was passed by Parliament.
 These Acts levied a toll on the users of certain roads, the money raised in this way being used exclusively for roadmaking and road repair.
 The collection of the tolls, and the work on the roads, were placed under the control of special commissions, appointed by the Justices of the Peace for each county . 3 Formerly each parish had been responsible for the upkeep of its roads, and the work was very badly done, especially as all the parishes were not equally interested in the matter.
 A main road, of use chiefly to the towns at either end, passed through a large number of rural parishes, the inhabitants of which used it very little and cared even less about its upkeep. The principle of the Turnpike Acts was to make those who used the road pay for it . 4
@@ -2551,7 +2611,8 @@ I have met this blind prospector while engaged in making his survey. Ho was alon
 COMMERCIAL EXPANSION
 
 that it is a scandal to the country 1 . ... Of all the cursed roads that ever disgraced this Kingdom, in the very ages of barbarism, none ever equalled that from Billericay to the King’s Head at Tilbury. It is for near twelve miles so narrow that a mouse cannot pass by any carriage.
-I saw a fellow creep under his waggon to assist me to lift, if possible, my chair over a hedge.’ 2 In other places he met with ruts four feet deep, bogs which nearly swallowed him up, 3 or was ‘racked to dislocation over pieces of rock which they term mending.’ 4 * On the road from Liverpool to Wigan his indignation could find no adequate expression: ‘I know not, in the whole range of language, terms sufficiently expressive to describe this infernal road. . . . Let me seriously caution all travellers who may accidentally purpose to travel this terrible country to avoid it as they would the devil: for a thousand to one but they break their necks or their limbs by overthrows and breakings down.’ 6 It was not until quite the end of the eighteenth century, in the days of Telford and MacAdam, 6 that England obtained a network of good roads. 7
+I saw a fellow creep under his waggon to assist me to lift, if possible, my chair over a hedge.’ 2 In other places he met with ruts four feet deep, bogs which nearly swallowed him up, 3 or was ‘racked to dislocation over pieces of rock which they term mending.’ 4 * On the road from Liverpool to Wigan his indignation could find no adequate expression: ‘I know not, in the whole range of language, terms sufficiently expressive to describe this infernal road. . . . Let me seriously caution all travellers who may accidentally purpose to travel this terrible country to avoid it as they would the devil: for a thousand to one but they break their necks or their limbs by overthrows and breakings down.’ 6 It was not until quite the end of the eighteenth century, in the days of Telford and MacAdam, 6 that
+England obtained a network of good roads. 7
 
 Nevertheless communication was already becoming easier and more regular. Before 1750, coach services were scarce and slow. It took two days to go from London to Oxford, four to six days to go to Exeter,
 
@@ -2768,7 +2829,8 @@ Ashby-de-la-Zouch. Journals of the House of Commons, XLIX, 238.
 
 COMMERCIAL EXPANSION
 
-associate Thomas Bentley, busied themselves with indefatigable zeal over the Mersey to Trent Canal, which was to pass through the Potteries and thus enable Cornish clay to be brought there at a cheap rate. Wedgwood was one of the first subscribers and accepted the post of treasurer. 1 Bentley wrote a pamphlet on ‘the Advantages of inland Navigation, with a Plan of a navigable Canal intended for a Communication between the Ports of Liverpool and Hull.’ 2 It was not an easy task to overcome all the different opponents who united to defeat the scheme -carriers and innkeepers, who feared that trade would be deflected from the high roads, proprietors who refused to sell land on the line of the canal, and promoters of counterschemes, who demanded the modification of the plans in favour of a particular district or a particular town. 3 Wedgwood had to head a regular campaign. 4 He went with Brindley to London, to give evidence before the Parliamentary Committee in charge of the preliminary inquiry. While Brindley expounded his plans, Wedgwood pointed out to the Committee the utility of such a canal, showing that not only the Potteries of Staffordshire, but also the iron industries of Warwickshire needed water communications, and were condemned to stagnation as long as means of transport were lacking. 5 When at last, on June 26th, 1766, the work was begun, Wedgwood had the honour of turning the first sod. Almost immediately, on the line of the canal, he bought the land on which his great Etruria factory was built shortly after. 6
+associate Thomas Bentley, busied themselves with indefatigable zeal over the Mersey to Trent Canal, which was to pass through the
+Potteries and thus enable Cornish clay to be brought there at a cheap rate. Wedgwood was one of the first subscribers and accepted the post of treasurer. 1 Bentley wrote a pamphlet on ‘the Advantages of inland Navigation, with a Plan of a navigable Canal intended for a Communication between the Ports of Liverpool and Hull.’ 2 It was not an easy task to overcome all the different opponents who united to defeat the scheme -carriers and innkeepers, who feared that trade would be deflected from the high roads, proprietors who refused to sell land on the line of the canal, and promoters of counterschemes, who demanded the modification of the plans in favour of a particular district or a particular town. 3 Wedgwood had to head a regular campaign. 4 He went with Brindley to London, to give evidence before the Parliamentary Committee in charge of the preliminary inquiry. While Brindley expounded his plans, Wedgwood pointed out to the Committee the utility of such a canal, showing that not only the Potteries of Staffordshire, but also the iron industries of Warwickshire needed water communications, and were condemned to stagnation as long as means of transport were lacking. 5 When at last, on June 26th, 1766, the work was begun, Wedgwood had the honour of turning the first sod. Almost immediately, on the line of the canal, he bought the land on which his great Etruria factory was built shortly after. 6
 
 Wedgwood and those who helped him, Samuel Garbett of Birmingham, and Matthew Boulton, James Watt’s future partner, had a clear vision of the effect which the extension of navigable waterways was to have on the development of their own industries. The home markets, up till then narrow and broken up, could at last communicate without impediment. At the end of the eighteenth century merchandise of every kind, from all parts of the country, could be seen journeying up and down the main waterways, such as the Trent and Mersey Canal: salt from Cheshire, corn from East Anglia, pottery from
 
@@ -2903,7 +2965,8 @@ CHAPTER III
 
 THE REDISTRIBUTION OF THE LAND
 
-T HE British reader needs no reminding of the fact that Great Britain is, in Western Europe, the classical land of large estates and extensive farms. Whoever travels across the English countryside can recognize certain distinctive aspects of the landscape, familiar from so many descriptions. No motley chequer work spreads over hills and villages, as in France, - a visible sign of small-lot cultivation.
+T HE British reader needs no reminding of the fact that Great
+Britain is, in Western Europe, the classical land of large estates and extensive farms. Whoever travels across the English countryside can recognize certain distinctive aspects of the landscape, familiar from so many descriptions. No motley chequer work spreads over hills and villages, as in France, - a visible sign of small-lot cultivation.
 Scarcely any ploughed land is to be seen, except in the eastern counties.
 What could be said of the Roman latifundium is still true of the English estate. Far-spreading grazing lands unfold a green mantle, streaked with tall hedges. Farms and dwellings stand wide apart, villages are scarce: the eye may wander sometimes over a broad tract of country without catching sight of a single church tower.
 
@@ -3057,7 +3120,8 @@ The author of an Essay on the Nature and Method of ascertaining the Specific Sha
 - let us keep to that phrase, as less ambiguous, - in the hands of
 several proprietors, each being lawfully entitled to his share; some are freeholders and own the land; others are copyholders, being entitled to occupy it by the possession of a perpetual or very long lease. 2 Their lands are not joined together to form an undivided whole; theyare only ‘promiscuously dispersed,’ that is, divided into a large numbe r of lots, all interspersed among one another. Such, in fact, is the most marked characteristic of what is known as the open field system .
 
-Let us examine a map showing the distribution of property in an English parish towards the middle of the eighteenth century. One such map has been published - that of the township of Hitchin, Hertfordshire. 3 Its aspect reminds us of a spider’s web, showing a divergency and intercrossing of lines that appear to become endlessly complicated. These lines enclose areas which are approximately rectangular in shape, and all but equal to one another in size. If, on that map, we paint with a distinctive colour the small rectangles representing the different plots that belong to each owner, the result is a strange, broken mosaic, made up of straggling fragments. The property of one William Lucas, in 1750, consisted of forty-seven plots, scattered all over the township; 4 and these scattered parts were not even grouped into a more or less definite whole; on the contrary, it would seem that care had been taken to distribute them almost equally over a given area. On the spot, each of the rectangular plots appeared
+Let us examine a map showing the distribution of property in an English parish towards the middle of the eighteenth century. One such map has been published - that of the township of Hitchin,
+Hertfordshire. 3 Its aspect reminds us of a spider’s web, showing a divergency and intercrossing of lines that appear to become endlessly complicated. These lines enclose areas which are approximately rectangular in shape, and all but equal to one another in size. If, on that map, we paint with a distinctive colour the small rectangles representing the different plots that belong to each owner, the result is a strange, broken mosaic, made up of straggling fragments. The property of one William Lucas, in 1750, consisted of forty-seven plots, scattered all over the township; 4 and these scattered parts were not even grouped into a more or less definite whole; on the contrary, it would seem that care had been taken to distribute them almost equally over a given area. On the spot, each of the rectangular plots appeared
 
 1 H. Homer, op. cit. (1707), p. 1.
 
@@ -3705,7 +3769,8 @@ and perhaps a bam only left in their room. Villages lose their inhabitants. . . 
 
 Thy sports are fled, and all thy charms withdrawn;
 
-Amidst thy bowers the tyrant’s hand is seen And desolation saddens all thy green.
+Amidst thy bowers the tyrant’s hand is seen
+And desolation saddens all thy green.
 
 One only master grasps thy whole domain,
 
@@ -3715,17 +3780,21 @@ And trembling, shrinking from the spoiler’s hand,
 
 Far, far away, thy children leave the land. . . •
 
-Where, ah! where shall poverty reside To ’scape the pressure of continuous pride?
+Where, ah! where shall poverty reside
+To ’scape the pressure of continuous pride?
 
-If to some commons’ fenceless limits strayed He drives his flocks to pick the scanty blade,
+If to some commons’ fenceless limits strayed
+He drives his flocks to pick the scanty blade,
 
 Those fenceless fields the sons of wealth divide,
 
 And e’en the bare-worn common is denied. . . .
 
-Ye friends of truth, ye statesmen who survey The rich man’s power’s increase, the poor’s decay,
+Ye friends of truth, ye statesmen who survey
+The rich man’s power’s increase, the poor’s decay,
 
-’Tis yours to judge how wide the limits stand Between a splendid and a happy land. . . .
+’Tis yours to judge how wide the limits stand
+Between a splendid and a happy land. . . .
 
 Ill fares the land, to hastening ills a prey,
 
@@ -4072,7 +4141,8 @@ But no one had seen them, or knew how they were made. About 1702, a certain Crot
 
 These machines did actually exist. No one knows when they were invented. What is certain is that they were described in a treatise on mechanics published in Padua in 1621. 2 But this book, even assuming that it was ever known in England, had apparently been quite forgotten. As for the machines themselves, if we may judge from the mystery which at that time still surrounded the most insignificant manufacturing processes, they must have been jealously guarded. It was a difficult, if not a dangerous, venture to go to Italy and discover the precious secret, and it was only natural for the story of such an expedition to be later embellished with romantic details.
 
-The journey was undertaken in 1716 by John Lombe. 3 He went to Leghorn and there succeeded, not only in seeing the machines, but in making his way into the building where they stood. With the help of an Italian priest, he secretly made some drawings and sent them to England hidden in pieces of silk. When his perilous mission was finished he re-embarked and is said to have been nearly caught. A brig was sent after him, but he luckily escaped. Having returned home, he died quite young, only a few years later. Rumour said that he had fallen a victim to Italian poison.
+The journey was undertaken in 1716 by John Lombe. 3 He went to
+Leghorn and there succeeded, not only in seeing the machines, but in making his way into the building where they stood. With the help of an Italian priest, he secretly made some drawings and sent them to England hidden in pieces of silk. When his perilous mission was finished he re-embarked and is said to have been nearly caught. A brig was sent after him, but he luckily escaped. Having returned home, he died quite young, only a few years later. Rumour said that he had fallen a victim to Italian poison.
 
 In 1717, as soon as he was back, he set up, near Derby, silk-throwing machines, built according to the designs he had brought back from Italy. 4 His brother, Thomas Lombe, supplied the necessary capital and in 1718 he obtained a patent for fourteen years. 6 Soon after a factory
 - the first in England - was erected on an island in the Derwent.
@@ -4177,7 +4247,8 @@ It might seem surprising that the word cotton in England applied to woollens, wh
 
 BEGINNINGS OF MACHINERY IN THE TEXTILE INDUSTRY
 
-Flemish-sounding name - to the Earl of Salisbury, to denounce daily fraudulent practices ‘in the manufacture of bombazine cotton, such as groweth in the land of Persia, being no kind of wool / 1 Thirty years later we find that industry established in Manchester, as Is witnessed by Lewis Roberts, ‘merchant and captain of the City of London/ He mentions Manchester’s commercial relations with Ireland: ‘Neither doth the industry rest there, for they buy cotton wooll in London, that comes first from Cyprus, and Smyrna, and at home worke the same, and perfit it into fustians, vermilions, dimities and other such stuffes, and then returne it to London, where the same is vented and sold, and not seldom sent into forrain parts, who have means, at far easier termes, to provide themselves of the said first materials/ 2 It can be therefore said that early in the seventeenth century Lancashire, and Manchester in particular, were in possession of their famous speciality.
+Flemish-sounding name - to the Earl of Salisbury, to denounce daily fraudulent practices ‘in the manufacture of bombazine cotton, such as groweth in the land of Persia, being no kind of wool / 1 Thirty years later we find that industry established in Manchester, as Is witnessed by Lewis Roberts, ‘merchant and captain of the City of London/
+He mentions Manchester’s commercial relations with Ireland: ‘Neither doth the industry rest there, for they buy cotton wooll in London, that comes first from Cyprus, and Smyrna, and at home worke the same, and perfit it into fustians, vermilions, dimities and other such stuffes, and then returne it to London, where the same is vented and sold, and not seldom sent into forrain parts, who have means, at far easier termes, to provide themselves of the said first materials/ 2 It can be therefore said that early in the seventeenth century Lancashire, and Manchester in particular, were in possession of their famous speciality.
 
 During this early period of the cotton industry in England, the quality of the product was rather poor, and its quantity insignificant.
 Almost all the cotton stuffs sold in London and in the chief towns came, more or less directly, from India. Though it is rather difficult to define, there was a very close connection between this old-established import on the one hand, and this new-born product on the other. We have seen that the development of the colonial, and especially of the Indian, trade was one of the main characteristics of the great economic movement which took shape towards the end of the seventeenth century. One of the chief products sold to the British public, and for which the demand grew ever greater, was cotton material, flowered fabrics, either painted or printed. Fashion took it up, and soon these stuffs were all the rage: ‘We saw our persons of quality dressed in Indian Carpets, which, but a few years before, their chambermaids would have thought too ordinary for them; the chintzes were advanced from lying on their floors to their backs, from the foot cloth to the petticoat, and even the
@@ -4222,7 +4293,8 @@ BEGINNINGS OF MACHINERY IN THE TEXTILE INDUSTRY
 more explicit and far-reaching than the first. ‘Whereas it is most evident that the weaving and using of printed, painted, stained and dyed calicoes in apparel, household stuff, furniture and otherwise, does manifestly tend to the great detriment of the woollen and silk manufactures of this Kingdom, and to the excessive increase of the poor, and, if not effectually prevented, may be the utter ruin and destruction of the said manufactures, and of many thousands of Your Majesty’s subjects and their families, whose livelihood does entirely depend thereon/ all persons resident in England were forbidden to sell or to buy these fabrics, or to wear them or to have them in their possession, under penalty of a £5 fine for private persons and £20 for merchants. 1 Such facts could not help affecting the development of the cotton industry in England. When the import of Indian materials was quite unrestricted, the demand they created already held out the promise of success and fortune to whosoever was capable of imitating them, 2 After the prohibition of 1700 these chances were greatly increased. The public, deprived of a favourite article, or at any rate forced to secure it through unlawful channels, welcomed the still clumsy attempts of English weavers.
 
 Lancashire, where the seeds of this industry had already begun to germinate, offered a most favourable ground for its development.
-During the preceding century, raw cotton had been brought from Smyrna to London, and from London to Manchester. But Liverpool was growing, and received cotton direct from the East and West Indies. 3 For the East no longer had the monopoly of cotton growing. It flourished in the Antilles and in Brazil. 4 Moreover, whilst India and China
+During the preceding century, raw cotton had been brought from
+Smyrna to London, and from London to Manchester. But Liverpool was growing, and received cotton direct from the East and West Indies. 3 For the East no longer had the monopoly of cotton growing. It flourished in the Antilles and in Brazil. 4 Moreover, whilst India and China
 
 1 7 Geo. I, st. I, c. 7.
 
@@ -4536,7 +4608,8 @@ Without the tedious toil of needless hands.
 
 A wheel, invisible, beneath the floor,
 
-To every member of th' harmonious frame Gives necessary motion. One, intent,
+To every member of th' harmonious frame
+Gives necessary motion. One, intent,
 
 O’erlooks the work: the carded wool, he says.
 
@@ -4664,7 +4737,8 @@ It was found in the workshops managed by small employers who worked with their o
 
 224
 
-CHAPTER II THE FACTORIES
+CHAPTER II
+THE FACTORIES
 
 A RKWRIGHT’S name is one of the few which from the beginning shone like stars in the twilight which has long surrounded so many of the events and personalities of economic history. In him tradition sees not only the prototype of the great manufacturer, made rich by his own toil and his own inventions, but the true founder of the modem factory system. 1 About 1830, he became the hero of political economy, 2 and even literature did not despise him. Carlyle has sketched a vivid picture of this ‘plain, almost gross, bag-cheeked, pot-bellied Lancashire man, with an air of painful reflection, yet also of copious free digestion. ... 0 reader, what a historical phenomenon is that bag-cheeked, pot-bellied, much enduring, much inventing barber!
 French Revolutions were a-brewing: to resist the same in any measure imperial Kaisers were impotent without the cotton and cloth of England; and it was this man that had to give England the power of cotton.’ 3 But these lines refer only to the immediate consequences of the transformation of industry which, according to Carlyle, were due to Arkwright’s genius. We should have to turn to another of Carlyle’s books 4 to find a vivid description of the new world, born of the industrial revolution, that new world which he compared so bitterly with his idealized picture of the past. Our task here is to define exactly the part which Arkwright actually did play. If we can determine the place he really deserves to occupy, we shall help to solve a more important problem.
@@ -4708,11 +4782,15 @@ According to some people, the principle of the spinning machine had been suggest
 
 THE FACTORIES
 
-at Derby the working of the silk-throwing machines, 1 or, in his barber’s shop, he had overheard a sailor describe a machine used by the Chinese, 2 or he had learnt a precious secret from a certain Brown, a cabinet-maker, who had himself discovered it no one knew how, and who, for equally mysterious reasons, was unable to make use of it. 3 An equally improbable story shows us Arkwright seized, about 1768, by a sudden and unexpected passion for mechanics, and put on the track of his invention by researches into the problem of perpetual motion. 4
+at Derby the working of the silk-throwing machines, 1 or, in his barber’s shop, he had overheard a sailor describe a machine used by the
+Chinese, 2 or he had learnt a precious secret from a certain Brown, a cabinet-maker, who had himself discovered it no one knew how, and who, for equally mysterious reasons, was unable to make use of it. 3 An equally improbable story shows us Arkwright seized, about 1768, by a sudden and unexpected passion for mechanics, and put on the track of his invention by researches into the problem of perpetual motion. 4
 
-While the history of the invention is so obscure, the story of Arkwright’s ventures is clear and easy to follow. The machine was made, in 1768, in a room adjoining the Free Grammar School at Preston. 5 Arkwright had enlisted the help of a Warrington clockmaker, a namesake^tfiajrthe inventor of the fly shuttle. As we shall see, this collaboration accounts for many things. Apparently Arkwright had had great difficulty in raising the necessary funds. He first turned to a scientific instrument-maker, who refused to take him seriously, 6 and then to one of his friends, a publican called John Smalley. 7 The next year he took out his patent of invention, valid for fourteen years. 8
+While the history of the invention is so obscure, the story of
+Arkwright’s ventures is clear and easy to follow. The machine was made, in 1768, in a room adjoining the Free Grammar School at
+Preston. 5 Arkwright had enlisted the help of a Warrington clockmaker, a namesake^tfiajrthe inventor of the fly shuttle. As we shall see, this collaboration accounts for many things. Apparently Arkwright had had great difficulty in raising the necessary funds. He first turned to a scientific instrument-maker, who refused to take him seriously, 6 and then to one of his friends, a publican called John Smalley. 7 The next year he took out his patent of invention, valid for fourteen years. 8
 
-We can not only read the text of this patent, but also see the original model of the machine itself, preserved at the South Kensington Museum. 9 It is made entirely of wood, and is about thirty-two inches high. As far as we can judge, it is very like the machine invented in 1733 by John Wyatt, and improved by Lewis Paul. A wheel sets in motion four pairs of rollers of increasing rapidity of rotation. The top cylinder
+We can not only read the text of this patent, but also see the original model of the machine itself, preserved at the South Kensington
+Museum. 9 It is made entirely of wood, and is about thirty-two inches high. As far as we can judge, it is very like the machine invented in 1733 by John Wyatt, and improved by Lewis Paul. A wheel sets in motion four pairs of rollers of increasing rapidity of rotation. The top cylinder
 
 solid mass of metal and that of making thread out of the fibres of cotton or the staples of wool.
 
@@ -4723,7 +4801,9 @@ Woollen Manufacture (1791), p. 50.
 
 8 Mechanics' Magazine , VIII, 199.
 
-4 R. Guest, Compendious History , p, 21; A. Ure, The Cotton Manufacture of Great Britain , p. 224. The story is quoted, probably from R. Guest, in an article on ‘Cotton-spinning Machines and their Inventors/ Quarterly Review, CVII, 59.
+4 R. Guest, Compendious History , p, 21; A. Ure, The Cotton Manufacture of Great
+Britain , p. 224. The story is quoted, probably from R. Guest, in an article on
+‘Cotton-spinning Machines and their Inventors/ Quarterly Review, CVII, 59.
 
 5 ‘The Case of Richard Arkwright’ in The Trial of a Cause, , etc., p. 98. The date has never been questioned, and Arkwright, to whose interest it would have been to have had it put a year or two earlier, never did so.
 
@@ -4763,14 +4843,16 @@ pp. 89-97.
 
 THE FACTORIES
 
-way above, the hot waters of Matlock flow into it and prevent it from ever freezing in winter. It was therefore a suitable place for building a mill. The word mill continued to mean a factory long after steam had almost everywhere taken the place of water power. The brothers Lombe’s factory, a few miles away, was the model taken for the building and the workshops. 1 In a few years the Cromford spinning mill had grown up, and by 1779 it contained several thousand spindles and employed three hundred workmen. 2
+way above, the hot waters of Matlock flow into it and prevent it from ever freezing in winter. It was therefore a suitable place for building a mill. The word mill continued to mean a factory long after steam had almost everywhere taken the place of water power. The brothers
+Lombe’s factory, a few miles away, was the model taken for the building and the workshops. 1 In a few years the Cromford spinning mill had grown up, and by 1779 it contained several thousand spindles and employed three hundred workmen. 2
 
 That which made the success of the undertaking quite certain was not only the rapidity but the quality of the production. The new machine (the water frame 3 as it was called, to distinguish it from the jenny, which was worked by hand) produced a much stronger thread than the most skilled spinner could have made with a spinning wheel. Instead, therefore, of weaving materials which were partly linen and only partly cotton, it became possible to weave pure cotton goods, which were as perfect, in every respect, as their Indian models. At first the Cromford factory was only an appendage to those of Need and Strutt. All the thread it spun was used solely for making stockings.
 But in 1773, Arkwright and his partners set up weaving workshops in Derby, where, for the first time, pure cotton calicoes were made. 4
 
 At this point an obstacle arose. The small manufacturers, who had viewed this dangerous competition with great dislike, thought that at last they had found a way of putting a stop to it. The Act of 1735, which allowed the manufacture of mixed materials, had confirmed the prohibition of printed cotton goods; the possibility of a similar industry being established in England had not been foreseen. It was possible, therefore, to maintain that the Act applied to the case of Arkwright and his partners, and their cotton goods, already subject to a heavy excise duty, 5 ran the risk, if they were made into the then fashionable prints, of being seized as prohibited goods.
 
-Arkwright defended his industry before Parliament. Should a law which was intended merely to prevent foreign goods from coming into the kingdom be enforced against goods made in England by English workmen? Properly licensed, and sub j ect to moderate taxation,
+Arkwright defended his industry before Parliament. Should a law which was intended merely to prevent foreign goods from coming into the kingdom be enforced against goods made in England by
+English workmen? Properly licensed, and sub j ect to moderate taxation,
 
 1 R. Guest, Compendious History , p. 26.
 
@@ -5041,7 +5123,8 @@ But the terms of the petition of Mar. 5th, 1812 [Journals of the House of Common
 
 THE FACTORIES
 
-case lie knew Arkwright personally, for he had met him when Arkwright was still a barber at Bolton. 1 As for the jenny, he had often used it, and it was in order to improve it that he began his researches. 2
+case lie knew Arkwright personally, for he had met him when
+Arkwright was still a barber at Bolton. 1 As for the jenny, he had often used it, and it was in order to improve it that he began his researches. 2
 
 Unlike Arkwright, he had not worked out in advance the profit his invention would bring him. For some time he only used the machine himself, in the little workshop where he was at once engineer, workman and employer. But the extreme fineness of his thread attracted the attention of the neighbouring manufacturers. He at once became the object of much curiosity, mingled with a great deal of jealousy and covetousness. Ladders were used to peep in at his windows and holes were bored in his walls. 3 He realized that he would not be able to keep his secret very much longer. He had no patent and perhaps would have found it difficult to take one out, as part of his invention was simply an adaptation of the water frame, and Arkwright was still in possession of his patent rights: T was under the necessity of making it public or destroying it, as it was not in my power to keep it and work it, and to destroy it was too painful a task, having been four and a half years, at least, wherein every moment of time and power of mind, as well as expense, which my other employment would permit, were devoted to this one end, the having good yarn to weave: so that destroy it I could not.’ 4 He preferred to make a present of it to the public. The manufacturers had promised him a voluntary subscription as compensation, and the subscription was actually made, its total amount being £67 6s. 6 d. 5 But some of the subscribers, once they had got hold of the model, did not feel bound to keep their word.
 
@@ -5149,7 +5232,8 @@ Just as in the period before the spinning machines were invented, great discomfo
 Power loom weaving was a problem which had already tempted many investigators. The difficulty seemed great, but not insuperable.
 The motions of the two frames on which the warp was stretched, and the shuttle which passed between them to form the woof, were fairly simple problems. In England and Germany, as early as the seventeenth century, a power loom was used for the weaving of ribbons. 2 A crank drove the shuttle backwards and forwards, while a system of counter weights stretched and tightened the threads. 3 But the process was slow and complicated, and even if steps had not been taken in various countries, at the request of the weavers, to prohibit its use, 4 the ‘Dutch loom/ as it was called, 6 would never have revolutionized the textile industry.
 
-The same can be said of the loom made in 1678 by de Gennes, a Frenchman, in which two horizontal shafts passed the shuttle from one to the other side of the loom. 6 As for the one made by Vaucanson
+The same can be said of the loom made in 1678 by de Gennes, a
+Frenchman, in which two horizontal shafts passed the shuttle from one to the other side of the loom. 6 As for the one made by Vaucanson
 
 putting out cotton warps, and taking in goods, employing all the weavers of woollen and linen goods who were declining those fabrics as the cotton trade increased: in short, we employed every person in weaving who could be induced to learn the trade.’ W. Radcliffe, Origin of the new System of Manufacture , p. 11.
 
@@ -5193,9 +5277,12 @@ B. Woodcroft, Brief Biographies of Inventors , p. 21.
 
 THE FACTORIES
 
-In the course of a chance conversation, whilst on a holiday at Matlock, Cartwright’s attention was directed to the cotton industry, and the crisis with which it was threatened. He relates how he ‘fell in company with some gentlemen of Manchester, when the conversation turned on Arkwright’s spinning machinery. One of the company observed that as soon as Arkwright’s patent expired, so many mills would be erected, and so much cotton spun, that hands never could be found to weave it. To this observation I replied, that Arkwright must set his wits to work and invent a weaving mill. This brought on a conversation on the subject, in which the Manchester gentlemen unanimously agreed, that the thing was impracticable.’ 1 Cartwright disagreed, and undertook to prove his case.
+In the course of a chance conversation, whilst on a holiday at
+Matlock, Cartwright’s attention was directed to the cotton industry, and the crisis with which it was threatened. He relates how he
+‘fell in company with some gentlemen of Manchester, when the conversation turned on Arkwright’s spinning machinery. One of the company observed that as soon as Arkwright’s patent expired, so many mills would be erected, and so much cotton spun, that hands never could be found to weave it. To this observation I replied, that Arkwright must set his wits to work and invent a weaving mill. This brought on a conversation on the subject, in which the Manchester gentlemen unanimously agreed, that the thing was impracticable.’ 1 Cartwright disagreed, and undertook to prove his case.
 
-His first efforts were very clumsy. He knew nothing of mechanics and had never even seen a weaver at work. Nevertheless, with the help of a carpenter and a blacksmith he succeeded in fitting up a loom which worked somehow: ‘The warp was placed perpendicularly, the reed fell with a force of at least half a hundredweight, and the springs which threw the shuttle were strong enough to have thrown a Congreve rocket. In short, it required the strength of two powerful men to work the machine at a slow rate, and only for a short time.’ 2 * This^was the invention which Cartwright patented in 1785. 8 He at once realized how much was still needed to render it really useful. By successive improvements he produced a machine which was easily worked, stopped automatically every time a thread broke, and could be used, with a few modifications, to weave any kind of material. 4 What remained to be done was to bring it into general use in the industry, which seemed to be waiting and crying out for it, and Cartwright had no doubt but that he would be immediately successful.
+His first efforts were very clumsy. He knew nothing of mechanics and had never even seen a weaver at work. Nevertheless, with the help of a carpenter and a blacksmith he succeeded in fitting up a loom which worked somehow: ‘The warp was placed perpendicularly, the reed fell with a force of at least half a hundredweight, and the springs which threw the shuttle were strong enough to have thrown a
+Congreve rocket. In short, it required the strength of two powerful men to work the machine at a slow rate, and only for a short time.’ 2 * This^was the invention which Cartwright patented in 1785. 8 He at once realized how much was still needed to render it really useful. By successive improvements he produced a machine which was easily worked, stopped automatically every time a thread broke, and could be used, with a few modifications, to weave any kind of material. 4 What remained to be done was to bring it into general use in the industry, which seemed to be waiting and crying out for it, and Cartwright had no doubt but that he would be immediately successful.
 
 Then his troubles began. He had money 5 and wanted to work his invention himself. So in 1787 he set up a small factory at Doncaster.
 There were twenty looms, eight for weaving calicoes, ten for muslins, one for cotton checks and one for coarse linen. 6 * As in the early spinning mills, the motor power was at first supplied by animals, but in 1789
@@ -5683,7 +5770,8 @@ and 1786 (25 Geo. Ill, c. 67, and 26 Geo. Ill, c. 89) and a General Act was pass
 THE FACTORIES
 
 no definite policy at all. It did not at first think of it as anything but a new source of wealth, which could supply revenue to the State.
-When, in 1784, Pitt wanted to find some more money to balance his budget, he bethought himself of increasing the excise duty on cotton materials. For when he considered the flourishing state of the cotton industry, its eighty thousand workers, and the many fortunes made by millowners, he felt that it could easily bear more taxation. 1 The new tax was therefore decided on. 2 The extent and power of the interests which had grown up with the industry were shown by what followed. A chorus of lamentations arose. Lancashire manufacturers of calicoes and fustians, Glasgow and Paisley manufacturers of muslins, weavers, printers, and dyers all sent petitions to Parliament. 3 A Committee to get the new taxes repealed was set up in Manchester. 4 This Committee organized an agitation in the affected districts and sent delegates to London to approach both the government and the opposition. There was a debate in the House of Commons, when Fox and Sheridan spoke in defence of the manufacturers, and Pitt, after some resistance, gave way and did as he was asked. 5 The delegates had a triumphal return to Manchester. A procession of two thousand people turned out to meet them, in which every branch of the cotton industry was represented, carrying banners with topical mottoes: 'Let Commerce flourish for ever! Freedom restored! May Industry never be cramped!’ 8
+When, in 1784, Pitt wanted to find some more money to balance his budget, he bethought himself of increasing the excise duty on cotton materials. For when he considered the flourishing state of the cotton industry, its eighty thousand workers, and the many fortunes made by millowners, he felt that it could easily bear more taxation. 1 The new tax was therefore decided on. 2 The extent and power of the interests which had grown up with the industry were shown by what followed. A chorus of lamentations arose. Lancashire manufacturers of calicoes and fustians, Glasgow and Paisley manufacturers of muslins, weavers, printers, and dyers all sent petitions to Parliament. 3 A Committee to get the new taxes repealed was set up in Manchester. 4 This Committee organized an agitation in the affected districts and sent delegates to London to approach both the government and the opposition. There was a debate in the House of Commons, when Fox and
+Sheridan spoke in defence of the manufacturers, and Pitt, after some resistance, gave way and did as he was asked. 5 The delegates had a triumphal return to Manchester. A procession of two thousand people turned out to meet them, in which every branch of the cotton industry was represented, carrying banners with topical mottoes: 'Let Commerce flourish for ever! Freedom restored! May Industry never be cramped!’ 8
 
 But was liberty the real object of that movement? To justify their protest against the imposition of a burdensome tax, the cotton manufacturers needed no other principle than that of self-interest, as it has been understood in all ages and under all systems of government. 7 The
 
@@ -5774,7 +5862,8 @@ importance, but at no time has it been so thriving as it is now: callimancoes go
 
 INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
-The jenny, the simplest of all spinning machines, was used in Yorkshire about 1773, 1 a few years only after its invention, but its use does not seem to have been very general before 1785, that is before the time when, in the cotton industry, it was already being supplanted by the mule and the water frame. 2 As in Lancashire, and for similar reasons, it was for some time unpopular. Riots against machinery broke out in 1780 in Leeds, only a few months after Arkwright’s factory at Chorley was burnt down. 3 But this hostility was serious and lasting only with the workmen, who feared a fall in wages.
+The jenny, the simplest of all spinning machines, was used in
+Yorkshire about 1773, 1 a few years only after its invention, but its use does not seem to have been very general before 1785, that is before the time when, in the cotton industry, it was already being supplanted by the mule and the water frame. 2 As in Lancashire, and for similar reasons, it was for some time unpopular. Riots against machinery broke out in 1780 in Leeds, only a few months after Arkwright’s factory at Chorley was burnt down. 3 But this hostility was serious and lasting only with the workmen, who feared a fall in wages.
 On the contrary, the jenny was welcomed by the master spinners, of whom there were so many in the West Riding, for it enabled them to increase the output of their workshops without making any alterations in their traditional organization. Far from favouring the progress of capitalism, the jenny seemed to have provided the small master with a new weapon with which to safeguard his independence. This was the secret of its success in a country which was, above all others, the home of small-scale industry.
 
 In the South-West, the merchant manufacturers, having little technical knowledge, did not realize how much their interests hinged on a rapid change of equipment, and how much they were to lose by having put it off until it was too late. So long as the operatives carried out their prescribed duties for a fixed wage, they felt sure of their profits, the implements and the methods of manufacture being left for the men to choose according to their preferences or their habits. A few isolated attempts were made at Tiverton, at Shepton Mallet and at Leicester, 4 but they met, as we should expect, with the usual hostility from the workers. It was only after 1790, when the competition of the Northern towns became alarming, that the people of Devonshire and Wiltshire, of Somerset and Gloucester, 5 finally made up their minds to the use of the jenny. But it was too late. In Yorkshire, spinning mills with automatic equipment had already made their appearance, and these very soon made impossible the position of the manual worker, who was bound to the antiquated methods of cottage industry.
@@ -5795,7 +5884,8 @@ from the weakness of the material, which broke more readily than cotton when sub
 THE FACTORIES
 
 The first of the great Yorkshire spinners was Benjamin Gott, of Leeds. 1 He began his career when Arkwright was ending his. He did not meet with the same difficulties, and found it unnecessary to pass himself off as an inventor. He had only to be an intelligent capitalist, guided by the light of a neighbouring industry. His business seems to have rapidly become very important: he had a good supply of capital and was therefore able to set up two large factories in the suburbs of Leeds. He carried out there all sorts of experiments, which it would have been too difficult or too expensive for smaller men to undertake : for instance, he tried the most recent methods of chemical dyeing.
-His success was immediate and decisive. In order to meet the demand, which grew even more quickly than the supply, Gott soon found himself, like the Lancashire manufacturers, compelled to resort to night work, and the machines, several of which were worked by steam, often worked for four days on end. 2 Very few years elapsed before Gott found himself with many rivals. Among those who, in the first years of the eighteenth century, founded the most active and prosperous businesses, we must mention Fisher, Holbeck, Brook of Pudsey, and William Hirst of Leeds, who boasted that he had been the first man to use the mule in spinning wool. 3
+His success was immediate and decisive. In order to meet the demand, which grew even more quickly than the supply, Gott soon found himself, like the Lancashire manufacturers, compelled to resort to night work, and the machines, several of which were worked by steam, often worked for four days on end. 2 Very few years elapsed before Gott found himself with many rivals. Among those who, in the first years of the eighteenth century, founded the most active and prosperous businesses, we must mention Fisher, Holbeck, Brook of Pudsey, and William Hirst of
+Leeds, who boasted that he had been the first man to use the mule in spinning wool. 3
 
 Most of these men were cloth merchants who had become manufacturers. The very position of their factories suggests it. Leeds, round which they were gathered, had never, until then, been looked upon as an important manufacturing centre, but rather as a commercial one, a market to which all the weavers from the surrounding villages came to sell their cloth. Now they were to come to Leeds as workers in a master’s workshop. While in the south-western counties the encroachments of capital on the producer’s independence had been slow and gradual, in Yorkshire they were felt all at once, and in an unmistakable manner. The small manufacturers saw the danger. A petition which, as early as 1794, they presented to the House of Commons, put their case with remarkable foresight. After
 
@@ -5872,7 +5962,8 @@ This invention was Cartwright’s achievement. 4 It was brought out five years a
 THE FACTORIES
 
 set forth the advantages of his invention in the most convincing language: e A set of machinery consisting of three machines will require the attendance of an overlooker and ten children, and will comb a pack, or 240 lb. in twelve hours. As neither fire nor oil is necessary for machine combing, the saving of those articles, even of fire alone, will in general pay the wages of the overlooker and the children, so that the actual saving to the manufacturer is the whole of what the combing costs by the old imperfect method of hand-combing/ 1 The first factory to use the combing machine was the one which was managed by the inventor himself at Doncaster, not far from Sheffield.
-The machine was nicknamed 'Big Ben’ after a popular prize-fighter, because its jerky motion reminded people of a boxer’s action. 2 It was still imperfect, and could not deal equally well with various qualities of wool. The disappointment felt by the manufacturers who used it before it had been improved is perhaps a sufficient explanation of the delay in its final success. 3 It was, nevertheless, in use in a good many factories by the beginning of the nineteenth century, especially round Nottingham and Bradford. 4 For this change, like all the earlier ones, was to benefit chiefly the towns of the Midlands and the North. When in 1794 Garnett introduced the mule and Ramsbotham the combing machine 5 into Bradford, it was still a sleepy little town with grass growing in the streets. 6 Ten years later it already had several large factories 7 and was becoming a dangerous rival to the ancient industry of Norwich.
+The machine was nicknamed 'Big Ben’ after a popular prize-fighter, because its jerky motion reminded people of a boxer’s action. 2 It was still imperfect, and could not deal equally well with various qualities of wool. The disappointment felt by the manufacturers who used it before it had been improved is perhaps a sufficient explanation of the delay in its final success. 3 It was, nevertheless, in use in a good many factories by the beginning of the nineteenth century, especially round Nottingham and Bradford. 4 For this change, like all the earlier ones, was to benefit chiefly the towns of the Midlands and the North. When in 1794 Garnett introduced the mule and Ramsbotham the combing machine 5 into
+Bradford, it was still a sleepy little town with grass growing in the streets. 6 Ten years later it already had several large factories 7 and was becoming a dangerous rival to the ancient industry of Norwich.
 
 By then the superiority of the Northern industrial centres was so firmly established that they were held up as examples to the rest of England: Tf the experiment of twenty years already in the use of spinning by water at Manchester has produced such general employment and activity there, as that hardly any person can be found in want of employ; and if in Yorkshire, by dint of such machines and engines, they not only use all their wool, but send down into the West Country and buy it up out of the very mouths of the wool dealers and clothiers; then it must necessarily follow that the general introduction and use of them in the Western Counties, and every other part of the Kingdom
 
@@ -5904,7 +5995,8 @@ But in order to do this, the first step was to change the whole spirit which sti
 
 276
 
-CHAPTER III COAL AND IRON
+CHAPTER III
+COAL AND IRON
 
 T HE country and the period that witnessed the extraordinary growth of the cotton manufacture, the birth of machine industry, and the organization of the factory system, witnessed also a parallel development in the iron industry. This simultaneous progress is a most interesting fact, for the two industries cohcerncd afeTotally' different.
 They have nothin gin common either in their material or their essential processes; and their technical advancement had therefore to proceed by quite different methods. Only deep-lying causes could make them participate in one general evolution. Moreover, the changes in the textile and the metal-working industries are connected by something more than a merely simultaneous development, which we might be tempted to consider as a pure coincidence, for they are mutually complementary, like the different parts of an organized body. The beginnings of machine industry belong to the history of the textile trades, but its final triumph throughout the world was made possible only by the development of the metal industries.
@@ -5973,7 +6065,8 @@ Let us pass from the main industry to the secondary ones. These were much more p
 
 1 H. G. Nicholls, Iron Making in the Olden Times , pp. 48-54.
 
-1 ‘A ioly popper baar he in his pouche Ther was no man for peril dorst him touche.
+1 ‘A ioly popper baar he in his pouche
+Ther was no man for peril dorst him touche.
 
 * A Sheffield thwytel baar he in his hose.
 
@@ -6265,7 +6358,8 @@ His applications were coldly received, and he then wrote and dedicated to ‘His
 He recalled the anxiety felt for so many years at the destruction of forests, and the laws which had been vainly passed to prevent it. The remedy he offered, far from injuring the metal industry, was such as to promote its growth. He laid stress on the existence of many important coal deposits, often situated in the immediate neighbourhood of the iron mines, and he instanced the country in which he had lived and worked from his youth up. Near Dudley Castle he had found strata of coal and veins of ore, overlying each other, the ore almost on the surface, and the other hardly ten yards deep, while in the same district the ironworks were at a standstill for lack of wood. 1 The encouragement and help he asked for, after all his sacrifices, would benefit the public more than himself: he entreated his readers to believe that he was prompted by no ‘private or politic design,’ but by ‘mere zeal, becoming an honest man, patrice , parentibus et amicis .’ 2 * Whatever the merit of his case, Dudley’s tried devotion to the Royalist cause should have helped him to win Charles IDs favour. But Restorations are proverbially ungrateful to some of their early supporters, and Dudley was one of these. His offer met with a polite refusal, and, broken by this last deception, he gave up all attempts to make use of his invention. He died unnoticed in 1684, and his secret, if he had one, died with him.
 
 His evidence on his own achievements, although unsupported by contemporary records, was in the nineteenth century accepted by men with technical knowledge. 8 He claimed that he had actually produced pig iron of a good quality at a cost price of £4 per ton, the usual cost being between £6 and £7. 4 * This would have been enough to bring about a revolution in the iron trade. It is surprising that with such an advantage over all competitors, he should not have succeeded in the end.
-Moreover, as has been observed by the most recent historian of the industrial revolution in the iron trade, ‘if he was a high-minded patriot actuated only by a desire to save the timber vital to England’s security, it is strange that he allowed his knowledge to die with him. ... No mention is made in his treatise of any attempt to coke the coal, and, with the blowing apparatus of the seventeenth
+Moreover, as has been observed by the most recent historian of the industrial revolution in the iron trade, ‘if he was a high-minded patriot actuated only by a desire to save the timber vital to
+England’s security, it is strange that he allowed his knowledge to die with him. ... No mention is made in his treatise of any attempt to coke the coal, and, with the blowing apparatus of the seventeenth
 
 l Ibid. t pp. 1, xv, 2, 9 and 38-39.
 
@@ -6523,7 +6617,8 @@ i Samuel Walker, an iron master, succeeded in making his way into Huntsman’s w
 
 COAL AND IRON
 
-of production, rather than determined what they were to be. Some of the improvements which thus completed more important inventions are worth mentioning. First of all, efforts were made to increase the power of the forge bellows, so as to build larger blast furnaces and thus to take full advantage of the use of coal. It was in 1761, at theCarron ironworks, that air cylinders were first used. They consisted of four air pumps twenty-one feet long and four and a half feet in diameter, whose pistons were worked by a water-wheel. They were built by Smeaton, one of the first professional engineers to place his knowledge at the disposal of that industry. 1 Thanks to the powerful and continuous blast of air which these bellows provided, a furnace which had previously produced ten to twelve tons of pig iron a week, was now able to produce over forty. 2 We have mentioned above the rolling mills used by Cort instead of hydraulic hammers to work the iron after it had been puddled. 3 Almost at the same time Watt built a small steam hammer for John Wilkinson’s ironworks. It weighed a hundred and twenty pounds and could strike a hundred and fifty blows a minute. 4 New machines were added to those already in use for drawing, cutting and working the metal: drills for boring cannon, 5 and metal-turning lathes, in which the main improvement was, in 1797, the carriage invented by Henry Maudslay. 6 To these should be added more compli-
+of production, rather than determined what they were to be. Some of the improvements which thus completed more important inventions are worth mentioning. First of all, efforts were made to increase the power of the forge bellows, so as to build larger blast furnaces and thus to take full advantage of the use of coal. It was in 1761, at theCarron ironworks, that air cylinders were first used. They consisted of four air pumps twenty-one feet long and four and a half feet in diameter, whose pistons were worked by a water-wheel. They were built by
+Smeaton, one of the first professional engineers to place his knowledge at the disposal of that industry. 1 Thanks to the powerful and continuous blast of air which these bellows provided, a furnace which had previously produced ten to twelve tons of pig iron a week, was now able to produce over forty. 2 We have mentioned above the rolling mills used by Cort instead of hydraulic hammers to work the iron after it had been puddled. 3 Almost at the same time Watt built a small steam hammer for John Wilkinson’s ironworks. It weighed a hundred and twenty pounds and could strike a hundred and fifty blows a minute. 4 New machines were added to those already in use for drawing, cutting and working the metal: drills for boring cannon, 5 and metal-turning lathes, in which the main improvement was, in 1797, the carriage invented by Henry Maudslay. 6 To these should be added more compli-
 
 1 See Jardine, ‘Account of John Roebuck/ Transactions of the Royal Society of Edinburgh , IV, 73. On Smeaton, see S. Smiles, Lives of the Engineers , II, 61.
 Faujas de St. Fond thus describes the working of the Carron bellows: ‘Four blast furnaces, forty-five feet high, devour day and night immense quantities of coal and ore. We can therefore realize the amount of air needed to keep alive these fiery furnaces which, every six hours, pour forth streams of liquid iron.
@@ -6789,14 +6884,16 @@ completed . 1 Thus these complex phenomena, which together went to make up the m
 
 317
 
-CHAPTER, IV THE STEAM ENGINE
+CHAPTER, IV
+THE STEAM ENGINE
 
 I N the metal, as in the textile industry, most of the inventions on which modern technique is based, were the result, not of abstract speculation, but of practical necessity and professional experience.
 With the steam engine, science first made its appearance, and the empirical period of the industrial revolution was followed by the scientific one. This is one of the facts which account for the capital importance of this invention, as it forms a part of the history of science as well as of technology. But it is no part of our plan to study it from this double point of view, for which the knowledge both of the physicist and of the engineer would be needed. We must limit ourselves to drawing on the recognized authorities for the elementary data needed to understand the facts which belong to our own field of study. For the purposes of the present book the discovery of steam-power is an economic phenomenon. What need called forth the discovery, and how did it materialize? When was the steam engine introduced into various industries, giving rise, at the same time, to a wholly new industry? These are the questions to which an answer can and must be found. Documents of first-rate importance are available: those from Boulton and Watt’s works in Soho 1 , the greater part of which have been fortunately preserved owing to the enlightened interest of a great industrial firm . 2 They enable us to reconstruct the industrial and commercial history of the steam engine at its first critical stages.
 
 I
 
-The use of motive power other than the muscular strength of men or of animals is one of the essential features of the modern factory system. Without it, though there might have been machines, yet there could have been no machine industry; and production could only have developed within comparatively narrow limits. The gap between ‘manufacture’ and the factory could in fact never have been bridged.
+The use of motive power other than the muscular strength of men or of animals is one of the essential features of the modern factory system. Without it, though there might have been machines, yet there could have been no machine industry; and production could only have developed within comparatively narrow limits. The gap between
+‘manufacture’ and the factory could in fact never have been bridged.
 The very existence of the great industrial establishments, whose beginnings are described in the foregoing chapters, was in fact dependent on a motive power, that of water. The reader will remember the significant name of ‘water frame’ given to Arkwright’s machine. The old water-wheel, which for many centuries had worked flour mills, and, since the end of the Middle Ages, had been
 
 1 Now at the Municipal Reference Library, Birmingham.
@@ -6850,7 +6947,8 @@ We must, however, mention the arrangement which gave Savery’s pump its charact
 
 In Savery’s mind, his engine was to serve many purposes; it was to drain marshes, to pump water out of mines, to supply water to towns
 
-and houses, to put out fires and to turn the wheels of mills. 1 It was indeed used in mines, first in Cornwall, in the copper mines of Huel Vor, then, in 1706, in Staffordshire, in the Broadwater collieries near Wednesbury. 2 But it occasioned some disappointment to those who first used it, for it only pumped the water up about a hundred feet at most, and, if greater pressure was used, the boiler burst. Savery was more successful with less powerful engines, in private houses or in gardens. About 1712, several were set up in London and the suburbs. We must mention the one at Sion house, bought by Lord Chandos, and the one at Camden House, which pumped up fifty-two gallons a minute to a height of fifty-eight feet. 8 Another was used by
+and houses, to put out fires and to turn the wheels of mills. 1 It was indeed used in mines, first in Cornwall, in the copper mines of Huel Vor, then, in 1706, in Staffordshire, in the Broadwater collieries near Wednesbury. 2 But it occasioned some disappointment to those who first used it, for it only pumped the water up about a hundred feet at most, and, if greater pressure was used, the boiler burst. Savery was more successful with less powerful engines, in private houses or in gardens. About 1712, several were set up in London and the suburbs. We must mention the one at Sion house, bought by Lord
+Chandos, and the one at Camden House, which pumped up fifty-two gallons a minute to a height of fifty-eight feet. 8 Another was used by
 
 1 See the patent and The Miner's Friend , pp. 22 and foil
 
@@ -7027,7 +7125,8 @@ Papers and designs relating to this invention are to be found in the Soho MSS., 
 
 INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
-But, like so many other inventions, it might have succeeded only after the death of the inventor. Watt was lucky enough to meet with two remarkable men, able to understand and to help him, and who deserve to share with him, if not in the glory of the actual discovery, at any rate the honour of having brought it from the realm of theory into that of practical use. These two men were John Roebuck of Carron and Matthew Boulton of Soho.
+But, like so many other inventions, it might have succeeded only after the death of the inventor. Watt was lucky enough to meet with two remarkable men, able to understand and to help him, and who deserve to share with him, if not in the glory of the actual discovery, at any rate the honour of having brought it from the realm of theory into that of practical use. These two men were John Roebuck of
+Carron and Matthew Boulton of Soho.
 
 Watt was introduced to Roebuck in 1765 or 1766, by a mutual friend, Professor Black of Glasgow University. 1 At that time he had almost entirely given up his research work, which he could no longer afford to pursue. Penniless and loaded with debt, he had been obliged, in order to make a living, to become a surveyor and engineer, and he was then engaged in drawing up the plans for the Caledonian Canal. 2 It was as an engineer that he first had dealings with Roebuck, as the latter needed pumps for coal mines, the concession of which he had just obtained, at Borrowstounness on the right bank of the Forth. 3 The reader is already acquainted with his intelligence and his enterprise. Hearing of Watt’s work, he at once realized its importance and offered to help him to carry it on. Watt accepted, and an agreement was signed by which Roebuck undertook to pay the debts of his new partner up to £1,000, and to provide sufficient capital for completing the experiments and for turning them to practical account. In exchange he was to receive two-thirds of the profits. 4 *
 
@@ -7129,7 +7228,8 @@ As a matter of fact, Boulton did not follow up his idea and contented himself wi
 
 THE STEAM ENGINE
 
-Watt at onc e set to work. By November, 1774, the engine from Kinneil Houg^ by the skilled workers trained
+Watt at onc e set to work. By November, 1774, the engine from
+Kinneil Houg^ by the skilled workers trained
 
 by Boultonr was litlast" able to work toIerably'W^H. Watt wrote abdu?lE“'*t6 fatKer: ' 'The T)usiness I am" h^'ISEout has turned out rather successful, that is to say, the fire engine I have invented is now going and answers much better than any other that has yet been made, and I expect that the invention will be very beneficial to me.’ 1 But, before final success could be achieved, he and his partner had to be prepared for prolonged efforts and considerable expenses. It was five years since Watt had taken out his patent, which was to expire in 1783, and, meanwhile, he had to fear the competition of similar inventions, or of more or less dissembling imitations. He decided to apply to Parliament for an extension of his patent rights, and on February 23rd, 1775, he sent to the House of Commons a petition 2 * which, thanks to his scientific friends and also thanks, no doubt, to Boulton’s aristocratic connections, was most carefully considered. The Committee in charge of the bill heard the evidence of Roebuck, who did full justice to the invention, the practical value of which he had been the first to recognize: ‘It will at least do double the work of a common fire engine at the same expense . . . and it may be applied with advantage wherever any kind of mechanical power is wanted.’ 8 At the same time he bore witness to the sacrifices which it had already called for and would still demand before any profit could be made out of it. First he, and then Boulton, had already spent in experiments, constructions and trials, over £3,000, whilst the total expense in view amounted to at least another £10,000. But what was such a sum when set against the profits to be derived from the invention by England and the whole world? The patent was extended for a period of twenty-five years; 4 * * *
 
@@ -7178,7 +7278,8 @@ THE STEAM ENGINE
 
 engine from the Soho works was set up at the Bloomfield collieries near Birmingham, which pumped out the water three times as fast as a Newcomen engine, and at the same cost. 1 Shortly after, Wilkinson ordered an engine to blow his blast furnaces at Broseley: this was the first application of Watt’s invention to purposes other than pumping. 2 Another early order came from the New Biver Company. 8 In 1777, Watt went to Cornwall where, in spite of some hesitation on the part of the mine owners, and some disappointments due to the difficulty of setting up the engine on the spot, he did succeed in erecting a number of large steam pumps. The engine supplied to the Chacewater mines in
 
-1778, owing to its power and easy working, did much toward overcoming local prejudice. 4 The same year the Soho factory was visited by the brothers Perier, who asked Watt to provide them with an engine for the Paris water supply. In 1779 it was set up on the bank of the Seine at the end of the Cours-b-Reine> and was known for many years as ‘the Chaillot fire-pump.’ In the following century that engine was replaced by more modern machinery, which went on working on the same spot until quite recently. 6 Some German engineers, sent by Frederic the
+1778, owing to its power and easy working, did much toward overcoming local prejudice. 4 The same year the Soho factory was visited by the brothers Perier, who asked Watt to provide them with an engine for the Paris water supply. In 1779 it was set up on the bank of the Seine at the end of the Cours-b-Reine> and was known for many years as ‘the
+Chaillot fire-pump.’ In the following century that engine was replaced by more modern machinery, which went on working on the same spot until quite recently. 6 Some German engineers, sent by Frederic the
 
 1 Birmingham Gazette , March 11th, 1776.
 
@@ -7253,7 +7354,8 @@ They were admirably seconded by the foremen they had trained. At least one of th
 
 INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
-motive that did eight miles an hour. 1 He also shared with the Frenchman Lebon the honour of discovering and using coal gas.
+motive that did eight miles an hour. 1 He also shared with the
+Frenchman Lebon the honour of discovering and using coal gas.
 The Soho factory was lighted by gas as early as 1798. Murdock, who might have made a fortune by his inventions, preferred to spend his whole life with Boulton and Watt, who trusted him completely and to whom he was entirely devoted. 2 His help. was most valuable in those difficult times, when the future of the steam engine, which was to justify the most sanguine hopes, was as yet but dimly perceptible.
 
 V
@@ -7463,7 +7565,8 @@ By throwing in the strength of the land and sea forces, and an additional number
 It is obvious that arbitrary assumptions played a considerable part in such computations. Moreover, the figures themselves, although taken from authentic documents, were far from reliable. Even the best kept parish register could only supply incomplete returns, for there was no compulsory registration of births, marriages and deaths.
 It was still mainly a religious matter, the Church in each parish registering the christenings, the marriages and the burials of its members. But the Church took no account of nonconformists, who, in some districts, were very numerous, sometimes even more numerous than members of the Church of England. 2 The figures, too, which were taken from taxation registers, are open to doubt. The Treasury officials who were responsible for the making of these registers regarded them from a purely practical point of view. For them, houses which paid neither hearth nor window tax did not exist, and, as a rule, they did not even trouble to count them. Such documents, taken just as they stood and read without criticism, were bound to lead those who utilized them to the most unfounded conclusions.
 
-These were the documents used to prove that the population of England was decreasing. The main argument, which was developed at great length by Richard Price in his Essay on the Population of England
+These were the documents used to prove that the population of
+England was decreasing. The main argument, which was developed at great length by Richard Price in his Essay on the Population of England
 
 1 G. Chalmers, Estimate of the Comparative Strength of Great Britain , p. 62, thinks this too low a figure. But it more or less tallies with those given by more recent hypotheses, based on the study of the data of population and on the actual results of several successive censuses. See J. Rickman, Abstract of the Answers and Returns to the Population Act , 11 Geo . IV , Prefade, p. xlv; Porter, Progress of the Nation , pp. 13 and 26, and Statistical Journal , XLIII, 462.
 
@@ -7711,10 +7814,13 @@ THE FACTORY SYSTEM AND POPULATION
 
 in 1901. Here we find the same characteristics, more marked, but quite recognizable. From 1801 to 1901 the trend is continuous and the direction always the same. In 1700 it had not yet begun.
 
-What is the meaning of this migration towards the North and West? To understand it a more detailed study becomes necessary.
+What is the meaning of this migration towards the North and
+West? To understand it a more detailed study becomes necessary.
 Look for instance at Wiltshire, which was typical of the ancient order of things, with cottage industries scattered throughout the country and little towns where employers and merchants lived.
 In 1700, Wiltshire, with 130 persons to the square mile, was the third most densely populated county, after Middlesex and Surrey.
-Its population hardly varied during the eighteenth century: in 1760 it had fallen to 127, and in 1801 had risen again to 133 to the square mile. In some purely agricultural counties, as in Rutland or Lincolnshire, the final result was about the same, after more marked fluctuations: in a hundred years their populations only rose from 104 to 109 and from 65 to 75 inhabitants to the square mile. Let us now turn our attention to those districts where the new industries were developing and where machine industry and large-scale undertakings were making their appearance. Warwickshire and Staffordshire, both contiguous to the mining and metal-working Birmingham district, had a population of 224,000 in 1700, of 285,000 in 1750, and of 447,000 in 1801. Thus the population had nearly doubled: but in Lancashire it had become more than three times as great, for from 240,000 inhabitants the figure had risen to 672,000.
+Its population hardly varied during the eighteenth century: in 1760 it had fallen to 127, and in 1801 had risen again to 133 to the square mile. In some purely agricultural counties, as in Rutland or Lincolnshire, the final result was about the same, after more marked fluctuations: in a hundred years their populations only rose from 104 to 109 and from 65 to 75 inhabitants to the square mile. Let us now turn our attention to those districts where the new industries were developing and where machine industry and large-scale undertakings were making their appearance. Warwickshire and
+Staffordshire, both contiguous to the mining and metal-working
+Birmingham district, had a population of 224,000 in 1700, of 285,000 in 1750, and of 447,000 in 1801. Thus the population had nearly doubled: but in Lancashire it had become more than three times as great, for from 240,000 inhabitants the figure had risen to 672,000.
 It is a significant fact that three-quarters of this considerable increase took place in the second half of the century.
 
 Then it was indeed that, wherever it could develop under favourable conditions, the factory system brought about the rise of these mighty centres of population, whose monstrous growth is still going on under our own eyes. At first they were rather less concentrated, as were the industries round which they were growing up: it was the steam engine which finally fixed and consolidated them. The early factories, with machinery worked by water-wheels, were usually outside the towns. Yet they had to be near a town, as serious difficulties of communication and transport made it essential for them to be close to a market, both for buying and selling purposes. Labour was needed, not only for the actual work in the factory, but also for the subsidiary domestic industries without which work in the factory could not be carried on. For there was a period, before the invention and the general use of the power loom, when cotton and wool, which were machine spun, had to be hand woven, and the country weavers were too scattered to meet the requirements of the industry. Thus, even before the time of the steam engine, it became possible for the centres of the
@@ -7842,7 +7948,8 @@ Rochdale
 
 Bury
 
-Blackburn Preston
+Blackburn
+Preston
 
 5.000
 
@@ -7964,7 +8071,8 @@ In the industrial centres of the East and South-West growth did not merely slow 
 
 IV
 
-The iron towns grew up more slowly than the cotton, and faster than the wool towns. Unlike the former, they did not benefit by the creation and growth of a wholly new industry, but their old industries were transformed rapidly and without much difficulty. It is true that the essential changes took place outside the towns and far from them. Most of the large ironworks, such as Darby’s at Coalbrookdale, Roebuck’s at Carron, Wilkinson’s at Bersham and Bradley, Homfray’s and Crawshay’s in Wales, were established at a distance from the old centres of the iron trade. It was in towns like Birmingham and Sheffield, with their innumerable small specialities, that the old methods of production still lingered. 5 Even so they soon felt the influence of the great
+The iron towns grew up more slowly than the cotton, and faster than the wool towns. Unlike the former, they did not benefit by the creation and growth of a wholly new industry, but their old industries were transformed rapidly and without much difficulty. It is true that the essential changes took place outside the towns and far from them. Most of the large ironworks, such as Darby’s at Coalbrookdale, Roebuck’s at Carron, Wilkinson’s at Bersham and Bradley, Homfray’s and
+Crawshay’s in Wales, were established at a distance from the old centres of the iron trade. It was in towns like Birmingham and Sheffield, with their innumerable small specialities, that the old methods of production still lingered. 5 Even so they soon felt the influence of the great
 
 1 Abstracts of the Answers and Returns to the Population Act , 11 Geo. IV, Preface, p. xxiii. , .
 
@@ -7982,9 +8090,11 @@ tants in Tiverton. 4 Id., ibid., II, 644.
 
 THE FACTORY SYSTEM AND POPULATION
 
-ironworks, which, by providing the small workshops with the raw material they so much needed, changed the scale, if not the system, of production. The use of coke in blast furnaces, puddling and Huntsman’s steel-making process, may not have immediately affected the technical traditions of Birmingham hardware manufacturers and Sheffield cutlers, but they greatly contributed to the success of their undertakings and to the growth of their towns.
+ironworks, which, by providing the small workshops with the raw material they so much needed, changed the scale, if not the system, of production. The use of coke in blast furnaces, puddling and
+Huntsman’s steel-making process, may not have immediately affected the technical traditions of Birmingham hardware manufacturers and Sheffield cutlers, but they greatly contributed to the success of their undertakings and to the growth of their towns.
 
-During the first half of the eighteenth century it seems that Birmingham had a larger population than Manchester. In 17 40 it probably had 25,000 inhabitants, and in 1760 about 30, 000. 1 But during the period between 1760 and 1800, when the population of Manchester increased fourfold, that of Birmingham scarcely doubled. At the census of 1801, it had a population of 73,000 inhabitants. The town, built without any regard to plan (and it was to remain so until the important improvements undertaken in the latter part of the nineteenth century) was fairly extensive already. It covered an area of about one square mile, bounded by the Wolverhampton, Worcester and Warwick Canals. 2 Alongside these canals, which supplied Birmingham with coal and iron ore, new quarters had grown up, and it was near a fourth canal, leading to Tamworth and the Grand Trunk, that the great Soho factory stood. Even at that date, and in spite of its unattractive appearance and the ugliness of its small brick houses, built haphazard on uneven ground, Birmingham was one of the richest towns in the kingdom, as was witnessed by its two theatres and its library built by public subscription. 3 But this wealth was very unequally distributed, for, of the eight thousand houses recorded in 1780 by the Poor Law officials, only two thousand eight hundred were taxed. 4
+During the first half of the eighteenth century it seems that Birmingham had a larger population than Manchester. In 17 40 it probably had 25,000 inhabitants, and in 1760 about 30, 000. 1 But during the period between 1760 and 1800, when the population of Manchester increased fourfold, that of Birmingham scarcely doubled. At the census of 1801, it had a population of 73,000 inhabitants. The town, built without any regard to plan (and it was to remain so until the important improvements undertaken in the latter part of the nineteenth century) was fairly extensive already. It covered an area of about one square mile, bounded by the Wolverhampton, Worcester and
+Warwick Canals. 2 Alongside these canals, which supplied Birmingham with coal and iron ore, new quarters had grown up, and it was near a fourth canal, leading to Tamworth and the Grand Trunk, that the great Soho factory stood. Even at that date, and in spite of its unattractive appearance and the ugliness of its small brick houses, built haphazard on uneven ground, Birmingham was one of the richest towns in the kingdom, as was witnessed by its two theatres and its library built by public subscription. 3 But this wealth was very unequally distributed, for, of the eight thousand houses recorded in 1780 by the Poor Law officials, only two thousand eight hundred were taxed. 4
 
 In the surrounding districts the distribution of population was already showing its present day characteristics. In the southern comer of Staffordshire, and north-west of the city, lay a densely populated district, rich in coal, where all day the anvils rang, and where at night the sky was lit up by the glow of furnaces. This was the Black Country, lying between Dudley and Wolverhampton, and already worthy of its name. There, within a limited area, Svedenstjema
 
@@ -8028,7 +8138,8 @@ After noting the changes in population which the industrial revolution produced,
 
 373
 
-CHAPTER II INDUSTRIAL CAPITALISM
+CHAPTER II
+INDUSTRIAL CAPITALISM
 
 T O seek for the origins of capitalism in the industrial revolution would involve a singular misunderstanding of history. The more closely those origins are studied the further do they recede, and they are probably quite as old as trade and currency, or the distinction between rich and poor. What is characteristic of the factory system is the use of capital in the production of goods, the creation of capital by means of industrial production, and the existence of a class of capitalists whose interests are identified with those of industrial development.
 
@@ -8303,7 +8414,8 @@ The most interesting among them were those whom their professional activity brou
 It was also because technical progress, bound up as it was with the development of science and art, seemed to them a desirable end in itself.
 Such purposes, higher than those of the mass of their rivals, did much to ennoble their lives and characters.
 
-Matthew Boulton was one of them. Even before he became James Watt’s not unworthy partner, he had given proof of those rare qualities which account for his success. When, about 1765, he undertook the manufacture of ornamental bronzes, he had before him the masterpieces of French decorative art. He determined to equal them, even if it meant forcing the approval of a public used to less refined work. 2 In order to succeed he left no stone unturned. He had copies of some of the finest antique work sent to him from Italy, and visited the private collections of his aristocratic patrons. 3 He made it a point of honour to sell nothing which had not been approved by the most fastidious connoisseurs, and the reader will remember that at one time Wedgwood feared his eom-
+Matthew Boulton was one of them. Even before he became James
+Watt’s not unworthy partner, he had given proof of those rare qualities which account for his success. When, about 1765, he undertook the manufacture of ornamental bronzes, he had before him the masterpieces of French decorative art. He determined to equal them, even if it meant forcing the approval of a public used to less refined work. 2 In order to succeed he left no stone unturned. He had copies of some of the finest antique work sent to him from Italy, and visited the private collections of his aristocratic patrons. 3 He made it a point of honour to sell nothing which had not been approved by the most fastidious connoisseurs, and the reader will remember that at one time Wedgwood feared his eom-
 
 1 R. Owen, The Life of Robert Owen, written by himself, pp. 31 and 33.
 
@@ -8338,7 +8450,8 @@ He was deeply interested in the development of chemistry, and made a great numbe
 
 INDUSTRIAL CAPITALISM
 
-economy and was made a member of the Society of Economists at St. Petersburg. 1 Such studies, far from drawing him away from his industrial work, only fitted him to do it better.
+economy and was made a member of the Society of Economists at
+St. Petersburg. 1 Such studies, far from drawing him away from his industrial work, only fitted him to do it better.
 
 His private correspondence reveals the breadth of his outlook as well as the uprightness of his character. His favourite maxim was Poor Richard’s optimistic motto, ‘Honesty is the best policy.’ With reference to an agreement to be concluded with some of the firm’s customers he wrote to his partner James Watt: ‘You must not be too rigid in fixing the dates of payment. A hard bargain is a bad bargain. Patience and candour should mark all our actions, as well as firmness in being just to ourselves and others.’ 2 * He completed his children’s liberal education by advice founded on lofty moral principles: ‘Remember I do not wish you to be polite at the expense of honour, truth, sincerity, and honesty, for these are the props of a manly character, and without them politeness is mean and deceitful. Therefore be always tenacious of your honour.
 Be honest, just and benevolent, even when it appears difficult to be so.
@@ -8463,7 +8576,8 @@ INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
 he took an active part in the anti-slavery campaign. He was an early member of the Society for the Abolition of Slavery, and made the Society’s seal, the design of which became its regular emblem . 1
 
-Philanthropy was fashionable, but for many manufacturers it ended on the threshold of the factory. Their sympathy with the negroes in the colonies, which indeed cost them very little, entirely exhausted their fount of human kindness: but imputations of this kind could not be made against Wedgwood. Although he was sometimes at strife with his men , 2 he always behaved towards them as an enlightened and liberalminded man. Like Boulton at Soho, he set up a sick club at Etruria. He also opened a library there and contributed largely to the cost of establishing schools in the district . 3 He never forgot that he too had worked with his hands, and that when he came of age his whole capital had consisted of twenty pounds left him by his father, the Burslem master potter . 4
+Philanthropy was fashionable, but for many manufacturers it ended on the threshold of the factory. Their sympathy with the negroes in the colonies, which indeed cost them very little, entirely exhausted their fount of human kindness: but imputations of this kind could not be made against Wedgwood. Although he was sometimes at strife with his men , 2 he always behaved towards them as an enlightened and liberalminded man. Like Boulton at Soho, he set up a sick club at
+Etruria. He also opened a library there and contributed largely to the cost of establishing schools in the district . 3 He never forgot that he too had worked with his hands, and that when he came of age his whole capital had consisted of twenty pounds left him by his father, the Burslem master potter . 4
 
 In the care he lavished on the manufacture of his pottery, he showed the scrupulousness of the artist combined with the judgment of the business man. With even more reason he preached the same gospel as Boulton: ‘Though an ordinary piece of goods for common use is always dearer than the best of the kind, yet an ordinary and tasteless piece of ornament is not only dear at any price, but absolutely useless and ridiculous .’ 5 Far from fearing competition, he welcomed it, if he felt it would help art or the public: ‘So far from being afraid of other people getting our patterns, we should glory in it, throw out all the hints we can, and if possible have all the artists in Europe working after our models. This would be noble, and would suit both our dispositions and sentiments much better than all the narrow mercenary selfish trammels.’ 6 He steadfastly refused to take out any patent, except on one occasion, when he thought he had rediscovered the secret of encaustic painting, which had been lost since ancient t im es . 7
 
@@ -8746,7 +8860,8 @@ F. Espinasse, Lancashire Worthies, H, 82-125; J. Wheeler, Manchester, pp. 520 an
 
 INDUSTRIAL CAPITALISM
 
-displaying incredible activity, 1 he made his fortune in a few years* By 1780 he was employing, either in his workshops or in their homes, almost the whole population of Bury. In 1788 he built a factory on the land which he had just bought at Tamworth in Staffordshire, and it was for that district that he became Member of Parliament. A great admirer of William Pitt, whom he regarded as above all an enlightened protector of industry, ‘the true source of national greatness, 2 he supported him with passion during the worst times of the war against France. In 1797, when, at the height of the financial crisis, Pitt called on private individuals to help to eke out the resources of the State, Peel sent him £10,000. He, moreover, at his own expense, fitted out eight companies of volunteers (the Bury Loyal Volunteers) and was put at their head with the rank of Lieutenant-Colonel. He was rewarded with a baronetcy, and took for his motto, ‘Industrial 2 He did not take much part in the proceedings of the House of Commons, save on one memorable occasion, when, in 1802, he introduced and carried the bill dealing with apprenticeship in the spinning mills, which was the beginning of all factory legislation. He had little time for politics, as all his energies were devoted to building up the fortunes of his family on a solid foundation. All his ambition in the political field was on behalf of his son. While the second Robert Peel was still a child his father had dedicated him to the service of his country. 4 As soon as the young man was through the University he found him a rotten borough in Ireland. Soon after, he had him appointed to an under-secretaryship in the Spencer Perceval government. He was able to follow the successive stages of that great career. In 1812 his son became Secretary for Ireland, in 1820 Secretary of State for Home
+displaying incredible activity, 1 he made his fortune in a few years* By 1780 he was employing, either in his workshops or in their homes, almost the whole population of Bury. In 1788 he built a factory on the land which he had just bought at Tamworth in Staffordshire, and it was for that district that he became Member of Parliament. A great admirer of William Pitt, whom he regarded as above all an enlightened protector of industry, ‘the true source of national greatness, 2 he supported him with passion during the worst times of the war against France. In 1797, when, at the height of the financial crisis, Pitt called on private individuals to help to eke out the resources of the State, Peel sent him £10,000. He, moreover, at his own expense, fitted out eight companies of volunteers (the Bury Loyal Volunteers) and was put at their head with the rank of Lieutenant-Colonel. He was rewarded with a baronetcy, and took for his motto, ‘Industrial 2
+He did not take much part in the proceedings of the House of Commons, save on one memorable occasion, when, in 1802, he introduced and carried the bill dealing with apprenticeship in the spinning mills, which was the beginning of all factory legislation. He had little time for politics, as all his energies were devoted to building up the fortunes of his family on a solid foundation. All his ambition in the political field was on behalf of his son. While the second Robert Peel was still a child his father had dedicated him to the service of his country. 4 As soon as the young man was through the University he found him a rotten borough in Ireland. Soon after, he had him appointed to an under-secretaryship in the Spencer Perceval government. He was able to follow the successive stages of that great career. In 1812 his son became Secretary for Ireland, in 1820 Secretary of State for Home
 
 1 ‘He was a man of untiring energy. For many a day his life was one of hard incessant labour. He would rise at night from his bed, when there was a likelihood of bad weather, to visit the bleaching grounds, and one night in each week he used to sit up all night, attended by his pattern drawer, to receive any new patterns which the London coach, arrived at midnight, might bring down.’ Sir Lawrence
 
@@ -8943,7 +9058,8 @@ When the web that we weave is complete,
 
 And the shuttle exchanged for the sword,
 
-We will fling the winding sheet O’er the despot at our feet,
+We will fling the winding sheet
+O’er the despot at our feet,
 
 And dye it deep in the gore he has poured.
 
@@ -9195,7 +9311,8 @@ The same man, when questioned as to why he had decided to stop his machinery at 
 
 Ill
 
-In 1797 a discipje of Adam Smith thus described the position of the manual worker: ‘The man who has only the unsubstantial property of labour to offer in exchange for the real visible produce of landed property, and whose daily wants require daily exertion, must, it may be said, from the very nature of his situation, be almost entirely at the mercy of his employer.’ 2 So it was even before the industrial revolution began. We have seen how the weavers of the South-West, the London tailors and the Nottingham stockingknitters, were entirely in the power of the manufacturers, who doled
+In 1797 a discipje of Adam Smith thus described the position of the manual worker: ‘The man who has only the unsubstantial property of labour to offer in exchange for the real visible produce of landed property, and whose daily wants require daily exertion, must, it may be said, from the very nature of his situation, be almost entirely at the mercy of his employer.’ 2 So it was even before the industrial revolution began. We have seen how the weavers of the
+South-West, the London tailors and the Nottingham stockingknitters, were entirely in the power of the manufacturers, who doled
 
 1 Report of 1816, p. 115 (evidence of Wm. Sidgwick). The Act of 1802 (42 Geo.
 HI, c. 73) had forbidden night work for apprentices. But the manufacturers got round it by engaging young workmen without indentures of apprenticeship.
@@ -9896,7 +10013,8 @@ Then may the odd knife his great carcase dissect.
 
 Lay open his vitals for men to inspect,
 
-A heart full as black as the infernal gulf In that greedy, bloodsucking, bonescraping wolf.’
+A heart full as black as the infernal gulf
+In that greedy, bloodsucking, bonescraping wolf.’
 
 7 Sheffield Iris, Aug. 7th and Sept. 9th, 1790. See S. and B. Webb, History of Trade Unionism , p. 33.
 
@@ -10244,7 +10362,8 @@ increase in the length of pieces, etc.).
 
 INTERVENTION AND LAISSEZ-FAIRE
 
-the Peace, without any necessity for a special Act. 1 But they complained of the incompetence of the Justices in dealing with the sometimes highly technical matters submitted to them, and of the delay involved in appealing to Quarter Sessions, 2 * * * * * which meant a great trial of patience, and often exhausted the resources of poor plaintiffs. The men asked that the magistrates before whom they appeared should not only investigate individual grievances, but also settle collective claims, and be empowered to raise insufficient wages; in short, that they should be invested with the powers which the law gave the Justices of the Peace, and of which they refused to make use.
+the Peace, without any necessity for a special Act. 1 But they complained of the incompetence of the Justices in dealing with the sometimes highly technical matters submitted to them, and of the delay involved in appealing to Quarter Sessions, 2 * * * * * which meant a great trial of patience, and often exhausted the resources of poor plaintiffs. The men asked that the magistrates before whom they appeared should not only investigate individual grievances, but also settle collective claims, and be empowered to raise insufficient wages; in short, that they should be invested with the powers which the law gave the
+Justices of the Peace, and of which they refused to make use.
 
 The moment was not favourable for presenting such requests.
 Whitbread’s Bill had just been thrown out a second time. Pitt, tending more and more to follow the economists, was, in principle, opposed to all State interference. Nevertheless, he realized that something had to be done to meet these well-founded complaints, which did not come from the men alone. The Arbitration Act of 1800 marked the limit beyond which he was determined not to go. 8 It enacted that all disputes about wages, payments for accessory equipment, and the delivery or quality of goods, must go before two arbitrators appointed by the two parties respectively. If, within three days, the arbitrators were unable to come to any decision, the matter was to be settled by a Justice of the Peace, who was in no circumstances to be a manufacturer or in any way interested in the industry concerned. Arbitration was compulsory, and if either party refused to appoint an arbitrator he was liable to a penalty of £10, to be paid to the other party. If we judge by appearances alone, this enactment recalls our most recent and boldest legislative experiments. The
@@ -10313,7 +10432,8 @@ INDUSTRIAL REVOLUTION IN THE EIGHTEENTH CENTURY
 
 be opposed to them.’ 1 This attack has at any rate the merit of candour.
 
-Such decided hostility to the Arbitration Act, shared even by the magistrates responsible for its execution, 2 rapidly made it inoperative. The 1804 amendments, the object of which was to prevent systematic violation of the Act, 3 had no effect. The agitation therefore continued, the discontented weavers now endeavouring to secure a minimum wage by means of a regulation ‘on the principle of the Spitalfields Act/ A petition which was circulated among the cotton weavers of Lancashire, Cheshire and York, and presented to Parliament in February, 1807, received no less than 130,000 signatures. A remarkable fact is the support given to that movement by manufacturers and merchants, who were concerned with the undesirable effects which constant fluctuations in wages might have on the price of goods and, therefore, on the conditions of trade. 4 A Bill was actually brought in by the Government, but in a perfunctory manner, Perceval, then Prime Minister, explaining ‘that it was better that the cotton weavers should be disappointed after a discussion of the merits of their application by the House of Commons than by a refusal to submit it for consideration/ The principle of the minimum wage was attacked on all sides as indefensible, and no voice was heard for it, so that the Bill was promptly withdrawn. This conclusion caused much dissatisfaction and some agitation, particularly in Lancashire. 5 Being
+Such decided hostility to the Arbitration Act, shared even by the magistrates responsible for its execution, 2 rapidly made it inoperative. The 1804 amendments, the object of which was to prevent systematic violation of the Act, 3 had no effect. The agitation therefore continued, the discontented weavers now endeavouring to secure a minimum wage by means of a regulation ‘on the principle of the Spitalfields Act/ A petition which was circulated among the cotton weavers of Lancashire, Cheshire and York, and presented to Parliament in February, 1807, received no less than 130,000 signatures. A remarkable fact is the support given to that movement by manufacturers and merchants, who were concerned with the undesirable effects which constant fluctuations in wages might have on the price of goods and, therefore, on the conditions of trade. 4 A Bill was actually brought in by the Government, but in a perfunctory manner,
+Perceval, then Prime Minister, explaining ‘that it was better that the cotton weavers should be disappointed after a discussion of the merits of their application by the House of Commons than by a refusal to submit it for consideration/ The principle of the minimum wage was attacked on all sides as indefensible, and no voice was heard for it, so that the Bill was promptly withdrawn. This conclusion caused much dissatisfaction and some agitation, particularly in Lancashire. 5 Being
 
 1 Observations on ike Cotton Weavers 9 Act , p. 6. The author wonders what would happen if this system were extended to other trades: ‘It has not appeared by any statement I have yet seen upon what superior ground the cotton-weavers rest their pretensions . . . nor why carpenters, shoemakers, smiths, mechanics and everyday labourers, have not an equal claim to legislative regulation: indeed, why the principle, if proper for them, should not become general to all; why the man who weaves a piece of fustian or calico shall have a privilege which they who spin, bleach, dye, print it, or make it into garments, do not possess; or why is he better entitled than the maker of a chair or of an earthenware basin, nor why our footmen and cooks shall be denied the power of calling the umpires to determine their wages and conditions of service.*
 
@@ -10563,7 +10683,8 @@ too distant for them. Later on, as his capital grew and the manufacturer came to
 
 From the social point of view, the industrial revolution had such extensive and profound results that it would be presumptuous for us to attempt to summarize them in a short formula. Even though, unlike political revolutions, it did not actually alter the legal form of society, ,yet it modified its very substance. It gave birth to social classes whose progress and mutual opposition fill the history of our times. It would be easy, by quoting some of the facts mentioned in this very book, to try and show that, in this respect, there has been no revolution, that the same social classes were already in existence, that their opposition had begun long before, its nature and cause always remaining the same.
 One of the objects we have always kept in mind was precisely to show the continuity of the historical process underlying even the most rapid changes. None of these changes took place suddenly, as by a miracle, but each of them had been expected, prepared and outlined before it actually took place. It would be an equal error either to undervalue those preliminaries, or to take them for what they only foreshadowed.
-We know that there were machines before the era of machinery, ‘manufacture’ before factories, combinations and strikes before the formation of industrial capitalism and of the ‘factory proletariat/ But, in the slow-moving mass of society, a new element does not
+We know that there were machines before the era of machinery,
+‘manufacture’ before factories, combinations and strikes before the formation of industrial capitalism and of the ‘factory proletariat/ But, in the slow-moving mass of society, a new element does not
 
 488
 
@@ -10583,7 +10704,8 @@ BIBLIOGRAPHY
 
 I. DOCUMENTS
 
-A. Unpublished Documents . B. Printed Documents. (1) Statistical documents and compilations. (2) Documents relating to the technique (patents, descriptions of machines, lawsuits on patent rights, etc.). (3) Official documents: Journals of the House of Lords and of the House of Commons, Parliamentary debates, Reports of Committees, Statutes of the Realm, etc. (4) Selections illustrating economic or social history.
+A. Unpublished Documents . B. Printed Documents. (1) Statistical documents and compilations. (2) Documents relating to the technique (patents, descriptions of machines, lawsuits on patent rights, etc.). (3) Official documents: Journals of the House of Lords and of the House of Commons, Parliamentary debates,
+Reports of Committees, Statutes of the Realm, etc. (4) Selections illustrating economic or social history.
 
 II. CONTEMPORANEOUS INFORMATION
 
@@ -10622,18 +10744,22 @@ Census of the Townships of Manchester and Salford , in the Year 1773 (3 vol.). C
 
 Patents and Specifications . Patent Office, London.
 
-Mayer Collection (Wedgwood and Bentley Papers), Liverpool Free Public Library and Museum. 10 vols. of letters, 73 boxes and 22 portfolios of commercial documents.
+Mayer Collection (Wedgwood and Bentley Papers), Liverpool Free
+Public Library and Museum. 10 vols. of letters, 73 boxes and 22 portfolios of commercial documents.
 
-Place MSS . British Museum, Add. MSS. 27,789-27,859. (Francis Place’s papers, full of information on social conditions in the end of the eighteenth and the beginning of the nineteenth centuries.)
+Place MSS . British Museum, Add. MSS. 27,789-27,859. (Francis
+Place’s papers, full of information on social conditions in the end of the eighteenth and the beginning of the nineteenth centuries.)
 Soho MSS. (now at the Central Municipal Reference Library, Birmingham). Records of the firm of Boulton and Watt since 1780: 50 vols. of copies, and from 7,000 to 8,000 original letters.
 
 Wyatt MSS. John Wyatt’s Papers (1730 and foil.). 2 vols. Central Municipal Reference Library, Birmingham.
 
-L. W. Clarke, History of Birmingham . 6 MSS volumes (many copies of documents on the history of Birmingham). Central Municipal Reference Library, Birmingham (No. 122,040).
+L. W. Clarke, History of Birmingham . 6 MSS volumes (many copies of documents on the history of Birmingham). Central Municipal
+Reference Library, Birmingham (No. 122,040).
 
 Owen MSS. 80 vols. on the history of Lancashire (see particularly Vol. LXX). Free Reference Library, Manchester.
 
-Timmins MSS. Collection of documents and notes on the town and industries of Birmingham. Central Municipal Reference Library, No. 33,693.
+Timmins MSS. Collection of documents and notes on the town and industries of Birmingham. Central Municipal Reference Library,
+No. 33,693.
 
 J. Massie, An alphabetical Index of the Names of Authors of Commercial
 Books and Pamphlets (1764). British Museum, Lansdoume MSS.,
@@ -10705,7 +10831,8 @@ Journals of the Home of Lords. Proceedings of the House of Lords and annexed doc
 
 General Index to the Journals of the House of Commons, in four parts: 1st part, vols. i to xvii (1547-1714), published 1852; 2nd part, vols.
 
-xviii to xxxiv (1714-73), published 1778; 3rd part, vols xxxv to lv (1774-1800), published 1798-1803; 4th part, vols. lvi to lxxv (1801-20), published 1825. (Not unreservedly reliable.)
+xviii to xxxiv (1714-73), published 1778; 3rd part, vols xxxv to lv (1774-1800), published 1798-1803; 4th part, vols. lvi to lxxv
+(1801-20), published 1825. (Not unreservedly reliable.)
 
 General Index to the Journals of the Home of Lords, in four parts: 1st part, vols. i to x (1509-1649), published 1836; 2nd part, vols. xi to
 
@@ -10715,7 +10842,8 @@ Same observation.
 Parliamentary Register (1743-1802). 88 vols., London, 1775-1803.
 Reports of Parliamentary Debates, taken from newspapers and periodicals. More complete than the following collection.
 
-W. Cobbett. Parliamentary History of England from the Norman Conquest to the Year 1803. 36 vols., London, 1806.
+W. Cobbett. Parliamentary History of England from the Norman
+Conquest to the Year 1803. 36 vols., London, 1806.
 
 Hansard’s Parliamentary Debates, 1st series (1803-12). 22 vols., London, 1804-13.
 
@@ -10723,7 +10851,8 @@ Reports from the Committees of the House of Commons from 1715 to 1801. 16 vols.,
 
 General Index to the Reports from the Committees of the House of Commons (1715-1801). London, 1803.
 
-General Index to the Reports from Select Committees of the House of Commons from 1801 to 1852. London, 1852. Among the Committee Reports published separately, the following must be mentioned:
+General Index to the Reports from Select Committees of the House of Commons from 1801 to 1852. London, 1852. Among the Committee
+Reports published separately, the following must be mentioned:
 Report from the Committee to whom the Petition of the Cotton Spinners in and adjoining to the County of Lancaster . . . was referred .
 1780.
 
@@ -11041,7 +11170,8 @@ E. Laurence, The Duty of a Steward to his Lord . London, 1727.
 
 Jethro Tull, The New Horse Hoeing Husbandry , or an Essay on the Principles of Tillage and Vegetation . London, 1731.
 
-J. Cowper, An Essay proving that Enclosing Commons and Common Field Lands is contrary to the Interest of the Nation . London, 1732.
+J. Cowper, An Essay proving that Enclosing Commons and Common
+Field Lands is contrary to the Interest of the Nation . London, 1732.
 
 A Method humbly proposed to the Consideration of the Honourable the Members of both Houses of Parliament, by am English Woollen Manufacturer. London, 1744.
 
@@ -11473,7 +11603,8 @@ Id., Historical Sketches of Oldham. Oldham, 1856. [Information on the origins of
 
 J. Clegg, Annals of Bolton. Bolton, 1888.
 
-S. Dumbell, ‘Early Liverpool Cotton Imports and the Organization of the Cotton Market in the Eighteenth Century/ Economic Journal, XXXIII, 363 and foil. (1924).
+S. Dumbell, ‘Early Liverpool Cotton Imports and the Organization of the Cotton Market in the Eighteenth Century/ Economic Journal,
+XXXIII, 363 and foil. (1924).
 
 M. Dunsford, Historical Memoirs of the Town and Parish of Tiverton .
 London, 1790. [Interesting for the history of labour in the woollen trade.]
@@ -11561,7 +11692,8 @@ J. French, Lt/e and Times of Samuel Crompton . London and Manchester, 1859. Cont
 
 R. Jardine, ‘An Account of John Roebuck, M.D., F.R.S./ Transactions of the Royal Society of Edinburgh . Yol. IV, 1796.
 
-L. Jewitt, The Wedgwoods, being a Life of Josiah Wedgwood with Notices of his Works, Memoirs of the Wedgwood and other Families, and a History of the early Potteries of Staffordshire . London, 1865. [Interesting documents, used without much method.]
+L. Jewitt, The Wedgwoods, being a Life of Josiah Wedgwood with
+Notices of his Works, Memoirs of the Wedgwood and other Families, and a History of the early Potteries of Staffordshire . London, 1865. [Interesting documents, used without much method.]
 
 J. Kennedy, A brief Memoir of Samuel Crompton, with a Description of his Machine called the Mule . Memoirs of the Literary and Philosophical Society of Manchester. 2nd Series. Vol. V. Manchester,
 1831.
@@ -11651,7 +11783,8 @@ BIBLIOGRAPHY
 A. Eliaschewitsch, Die Bewegung zugunsten der kleinen landwirtschaft - lichen Guter in England . Munich and Leipzig. [The first 90 pages deal with the eighteenth century.]
 
 E. F. Gay, ‘The Inquisitions of Depopulation in 1517 and the Domesday of Inclosures.’ Transactions of the Royal Hist. Society. New Series.
-Vol. XIY. London, 1900. [A critical examination of Leadam’s Domesday of Inclosures .]
+Vol. XIY. London, 1900. [A critical examination of Leadam’s
+Domesday of Inclosures .]
 
 Id., Zur Geschichte der Einhegungen in England. Staats- und socialwissenschaftliche Forschungen. Leipzig, 1902.
 
@@ -11674,7 +11807,8 @@ Id., ‘Der Untergang des englischen Bauemstandes in neuer Beleuchtung,’ Archi
 E. Jenks, Modem Land Law. Oxford, 1899.
 
 A. H. Johnson, The Disappearance of Small Landowners . Oxford, 1909.
-[The author made use of the Land Tax Assessments kept by the Clerks of the Peace.]
+[The author made use of the Land Tax Assessments kept by the
+Clerks of the Peace.]
 
 I. S. Leadam, The Domesday of Inclosures , 2 vols. London, 1897.
 
@@ -11694,7 +11828,8 @@ E. Nasse, Ueber die mittelalterliche Feldgemeinschaft und die Einhegungen des XV
 
 BIBLIOGRAPHY
 
-J. Rae, ‘Why have the Yeomanry perished?’ Contemporary Review, Vol. H. London, 1883.
+J. Rae, ‘Why have the Yeomanry perished?’ Contemporary Review,
+Vol. H. London, 1883.
 
 F. Seebohm, The English Village Community. London, 1888.
 
@@ -11735,7 +11870,8 @@ P. Gaskell, The Manufacturing Population of England , its Moral , Social and Phy
 
 Id., Artizans and Machinery. London, 1836.
 
-E. C. K. Gonner, ‘The Population of England in the Eighteenth Century,’ Joum. of the Royal Statistical Society , LXXVI, pp. 261-303.
+E. C. K. Gonner, ‘The Population of England in the Eighteenth
+Century,’ Joum. of the Royal Statistical Society , LXXVI, pp. 261-303.
 
 1913. [With valuable maps.]
 
@@ -11910,7 +12046,8 @@ J. B. MacCulloch, Literature of Political Economy. London, 1845.
 
 J. Massie, An Alphabetical Index of the Names of Authors of Commercial Boohs and Pamphlets. [Manuscript: British Museum, Lansdowne MSS.> 1049.]
 
-Halkett and Laing, Dictionary of Anonymous and Pseudonymous Literature. 4 vols. Edinburgh, 1882-88.
+Halkett and Laing, Dictionary of Anonymous and Pseudonymous
+Literature. 4 vols. Edinburgh, 1882-88.
 
 (c) History of Trades and Agriculture.
 
@@ -11939,11 +12076,33 @@ Adair, Serjeant, 210, 234, 237
 Africa, exports to, 204, 365
 Agitators, 473
 
-Agricultural workers’ wages, 431, 432, 433, 456 and note Agriculture, 61, 144, 162, 164, 165, 169; and factory system, 167, 189; and industry, 47, 209 Agriculture, Board of, 167 Aikin, John, quoted, 257 Air cylinders, 305 Albion mills, 316, 341 Alcoholism, 441 and note ‘Allowances,’ 448, 449, 450 Altham, 413
+Agricultural workers’ wages, 431,
+432, 433, 456 and note
+Agriculture, 61, 144, 162, 164, 165,
+169; and factory system, 167,
+189; and industry, 47, 209
+Agriculture, Board of, 167
+Aikin, John, quoted, 257
+Air cylinders, 305
+Albion mills, 316, 341
+Alcoholism, 441 and note
+‘Allowances,’ 448, 449, 450
+Altham, 413
 
-American Colonies, trade with, 53, 62, 101, 209, 365; iron from, 278 American Colonies, and cotton growing, 205 note American Revolution, 102 Anglo-French treaty (1786), 263 ‘Anglo-Saxon farm,’ 147 note Antilles, cotton in, 205 Antwerp, 202
+American Colonies, trade with, 53,
+62, 101, 209, 365; iron from, 278
+American Colonies, and cotton
+growing, 205 note
+American Revolution, 102
+Anglo-French treaty (1786), 263
+‘Anglo-Saxon farm,’ 147 note
+Antilles, cotton in, 205
+Antwerp, 202
 
-Apprentices, 82, 197, 267, 402, 420, 421 note, 422, 423 and note, 425 note, 428 note, 436, 463, 464 and note, 465, 466, 480, 484 Arable land, 178, 179 Arbitration Act (1800), 471, 472 Aristocracy and trade, 138, 163,
+Apprentices, 82, 197, 267, 402, 420, 421 note, 422, 423 and note, 425 note, 428 note, 436, 463, 464 and note, 465, 466, 480, 484
+Arable land, 178, 179
+Arbitration Act (1800), 471, 472
+Aristocracy and trade, 138, 163,
 408
 
 Arkwright, Sir Richard, 208, 210,
@@ -11971,32 +12130,71 @@ Bacon, Anthony, 309
 BakeweU, 165, 237, 238
 Balk, 148
 
-Baltic Company (1579), 95 Baltic Ports, and trade, 62, 110 Bank of England, 97, 98, 99,
+Baltic Company (1579), 95
+Baltic Ports, and trade, 62, 110
+Bank of England, 97, 98, 99,
 100
 
-Bankruptcies, 259, 260 Banks and banking, 97, 98, 255, 260, 374; provincial banks, 99,
+Bankruptcies, 259, 260
+Banks and banking, 97, 98, 255,
+260, 374; provincial banks, 99,
 228, 260, 374
-Banks, Sir Joseph, 388 ‘Banksmen,’ 282 Bar iron, 296, 299, 300, 302 ‘Barchent,’ 202 Barrington, Viscount, 138 Baskerville, John, 388 Bath, iron deposits at, 279; riots, 437 note
+Banks, Sir Joseph, 388
+‘Banksmen,’ 282
+Bar iron, 296, 299, 300, 302
+‘Barchent,’ 202
+Barrington, Viscount, 138
+Baskerville, John, 388
+Bath, iron deposits at, 279; riots,
+437 note
 
-Bearcroft, — , 235 note, 237 Bedford, Duke of, 164 Bedfordshire, open fields in, 158 note
+Bearcroft, — , 235 note, 237
+Bedford, Duke of, 164
+Bedfordshire, open fields in, 158
+note
 
-Beef, 166, 168 note ‘Beelzebub,’ 331 Beer, 69, 439 Beggary, 443 Beighton, Henry, 324 Belgrave, Lord, 483 Bell, Thomas, 250
+Beef, 166, 168 note
+‘Beelzebub,’ 331
+Beer, 69, 439
+Beggary, 443
+Beighton, Henry, 324
+Belgrave, Lord, 483
+Bell, Thomas, 250
 
 INDEX
 
 Bellows, 293; strengthened, 299,
 313
 
-Belper, 231 Benefit Clubs, 461 Bentley, Thomas, 393, 394 Berkshire, open fields in, 148 note ; agricultural experiments in,
+Belper, 231
+Benefit Clubs, 461
+Bentley, Thomas, 393, 394
+Berkshire, open fields in, 148 note ;
+agricultural experiments in,
 163
 
-Bersham, 308, 313, 370 Berthollet (chemist), 250 note Beverley fair, 112 ‘Big Ben’ (combing machine), 275 Birkacre, 231
+Bersham, 308, 313, 370
+Berthollet (chemist), 250 note
+Beverley fair, 112
+‘Big Ben’ (combing machine), 275
+Birkacre, 231
 
 Birmingham, 106, 107, 134, 280,
 285, 286, 343, 344, 363, 370, 372,
-422, 433; goods, 333, 371; population, 371; spinning machine factory in, 218 Black, James, 301, 326 Black Country, the, 281, 345, 371 ‘Black Indies,’ the, 289, 290 Blackburn, 253; population, 368 Blacksmiths, affected by engrossing, 180; wages of, 432 Blanket weavers’ wages, 432 Blast furnaces, 287, 289, 293, 294,
+422, 433; goods, 333, 371; population, 371; spinning machine factory in, 218
+Black, James, 301, 326
+Black Country, the, 281, 345, 371
+‘Black Indies,’ the, 289, 290
+Blackburn, 253; population, 368
+Blacksmiths, affected by engrossing, 180; wages of, 432
+Blanket weavers’ wages, 432
+Blast furnaces, 287, 289, 293, 294,
 295, 296, 297, 305, 306, 309
-note, 310, 312, 313, 371 Blauenstein, 295 Bleaching, 250, 251, 254 Blincoe, Robert, 424, 485 Blpckade, Continental, 43, 415,
+note, 310, 312, 313, 371
+Blauenstein, 295
+Bleaching, 250, 251, 254
+Blincoe, Robert, 424, 485
+Blpckade, Continental, 43, 415,
 416
 
 Bloomfield collieries, 337
@@ -12013,11 +12211,33 @@ Boring cannon, new method of,
 
 Boston fair, 112
 
-Boulton, Matthew (Boulton and Watt), 106, 107, 285, 308, 318, 330, 331, 332 and note, 332, 377,
+Boulton, Matthew (Boulton and
+Watt), 106, 107, 285, 308, 318,
+330, 331, 332 and note, 332, 377,
 381, 383, 386, 387, 388, 399,
-405, 433 and note, 477; character of, 389 fE.; on taxation, 398 Bourne, Daniel, 237 Bowling foundries, the, 311 Bradford, 106, 112, 268, 269, 275, 342, 369 note, 376 Bradley Works, 308, 340 Braintree, 432 Bramah, John, 339 note Branding, 443
+405, 433 and note, 477; char-
+acter of, 389 fE.; on taxation, 398
+Bourne, Daniel, 237
+Bowling foundries, the, 311
+Bradford, 106, 112, 268, 269, 275,
+342, 369 note, 376
+Bradley Works, 308, 340
+Braintree, 432
+Bramah, John, 339 note
+Branding, 443
 
-Brazil, cotton growing in, 205 Brewers, 290, 295 Brickmakers, 290 Bridge building, 277, 314, 315 Bridgewater, Duke of, 127, 128, 282, 368 note, 404, 405 Brindley, James, 127, 128, 325 Bristol, 106, 107, 281, 359 Broadbent, family of, 382 Broadcloth, 50 Broadwater collieries, 321 Bronzes, ornamental, 285, 333,
+Brazil, cotton growing in, 205
+Brewers, 290, 295
+Brickmakers, 290
+Bridge building, 277, 314, 315
+Bridgewater, Duke of, 127, 128,
+282, 368 note, 404, 405
+Brindley, James, 127, 128, 325
+Bristol, 106, 107, 281, 359
+Broadbent, family of, 382
+Broadcloth, 50
+Broadwater collieries, 321
+Bronzes, ornamental, 285, 333,
 387
 
 Brook, of Pudsey, 271
@@ -12042,40 +12262,72 @@ Buttons, metal, 106, 280, 285,
 
 INDEX
 
-Caledonian Canal, 330 Calico, 204 and note , 229, 365;
+Caledonian Canal, 330
+Calico, 204 and note , 229, 365;
 printers and printing, 250, 290,
 465
 
 Calley (Cawley), John, 323, and note
 
-Cambridgeshire, o pen fields in, 148 note ; swamps, 161 Canada, 101 and note Canals, 124 fL, maps of, 129, 132, 134, 325 note , 330, 366, 368 note ,
+Cambridgeshire, o pen fields in, 148 note ; swamps, 161
+Canada, 101 and note
+Canals, 124 fL, maps of, 129, 132, 134, 325 note , 330, 366, 368 note ,
 371, 404, 405
-Canning, George, 467 Capital, 26, 254, 374, 429; affected by machinery, 38; circulation of, 98, 99; concentration of, 487; development of, 57 Capital and Labour, 27, 70, 75, 428 ft.
+Canning, George, 467
+Capital, 26, 254, 374, 429; affected by machinery, 38; circulation of, 98, 99; concentration of, 487; development of, 57
+Capital and Labour, 27, 70, 75, 428 ft.
 
 Capitalism, 32, 33, 35, 62, 209,
 238, 256, 374-408
 Capitalists, 91, 98, 105, 106, 196, 271, 274, 373, 427 ft.
 
-Capital punishment, 411, 443 note Carding machine, 230, 237, 241,
+Capital punishment, 411, 443 note
+Carding machine, 230, 237, 241,
 242, 273
 Carlisle, 433
 
 Carpenters, affected by engrossing, 180
 
-Carpet makers’ wages, 432 Carriers’ waggons, 122 Carron Iron Works, 299, 305, 309,
+Carpet makers’ wages, 432
+Carriers’ waggons, 122
+Carron Iron Works, 299, 305, 309,
 310, 331, 370
-‘Carronades,’ 310, 313 Carrying trade, 91 Carts, and taxation, 117, 118 Cartwright, Edmund, 240, 246,
+‘Carronades,’ 310, 313
+Carrying trade, 91
+Carts, and taxation, 117, 118
+Cartwright, Edmund, 240, 246,
 274, 275, 343, 377, 487
-Cassel, Newcomen engine at, 324 note
+Cassel, Newcomen engine at, 324
+note
 
 Cast iron, 298
 
 Cast steel, proposed prohibition on export, 303
 
-Cathcart, Lord, 165, 334 Catherine II of Russia, 334, 406 Cattle, 115, 152 note , 153, 154, 155, 162, 163; breeding, 156,
+Cathcart, Lord, 165, 334
+Catherine II of Russia, 334, 406
+Cattle, 115, 152 note , 153, 154, 155, 162, 163; breeding, 156,
 162, 165
 
-Caus, Salomon de, 319 Cave, Edward, 214, 218 Cavendish, Henry, 326 Cawley, see Calley Census (1801), 350 Cereals, import of, 437 Chacewater mines, 337 ‘Chaillot fire-pump,’ 337 Chain-making, 66 note Chamber of Manufacturers, 399, 400, 401 and note Chamberlayne, J., quoted , 96 Chancellor, Richard, 95 Chandeliers, 333 Chandos, Lord, 321 Charcoal, 287, 290, 295, 299 Charles I, 293 Charlotte, Queen, 406 Chatham, William Pitt, Earl of,
+Caus, Salomon de, 319
+Cave, Edward, 214, 218
+Cavendish, Henry, 326
+Cawley, see Calley
+Census (1801), 350
+Cereals, import of, 437
+Chacewater mines, 337
+‘Chaillot fire-pump,’ 337
+Chain-making, 66 note
+Chamber of Manufacturers, 399,
+400, 401 and note
+Chamberlayne, J., quoted , 96
+Chancellor, Richard, 95
+Chandeliers, 333
+Chandos, Lord, 321
+Charcoal, 287, 290, 295, 299
+Charles I, 293
+Charlotte, Queen, 406
+Chatham, William Pitt, Earl of,
 350
 
 Cheese, 439
@@ -12084,12 +12336,19 @@ Chemistry, industrial, 309, 310
 Cheshire, 110, 178, 474, 489
 Chester, 47
 
-Chetham Hospital, 364 note Child, Sir Josiah, 99 Children, emplovment of, 70, 82, 208, 244, 380, 420, 421 and note , 436, 478, 479, 483 Children, accidents to, 424 Children as sweeps, 477 and note
+Chetham Hospital, 364 note
+Child, Sir Josiah, 99
+Children, emplovment of, 70, 82, 208, 244, 380, 420, 421 and note , 436, 478, 479, 483
+Children, accidents to, 424
+Children as sweeps, 477 and note
 
 Children, hours of work for,
 483
 
-Children, idiot, in factories, 421 Chimney-sweeps, 477 and note China, cotton goods to, 209; trade with, 68, 100
+Children, idiot, in factories, 421
+Chimney-sweeps, 477 and note
+China, cotton goods to, 209; trade
+with, 68, 100
 
 523
 
@@ -12099,40 +12358,67 @@ China ware, 333
 Chintz, 100, 203
 Chorley, 224
 
-Circular machine, 219 note City, the, and Treasury, 97 Civilization, modern, 28; affected by metal industry, 277 Clare, Lord, 164 Clayton, Sir Richard, 412 Clerkenwell, and pauper children,
+Circular machine, 219 note
+City, the, and Treasury, 97
+Civilization, modern, 28; affected
+by metal industry, 277
+Clare, Lord, 164
+Clayton, Sir Richard, 412
+Clerkenwell, and pauper children,
 421
 
 Climate, effects of, 209, 253
 Clive, Robert, Lord, 100
 Clocks, 387 note
 
-Cloth Halls, provincial, 112 and note , 268 note , 369 and note Cloth manufacturers, 464 note; merchants, 62, 272; shearers,
+Cloth Halls, provincial, 112 and note , 268 note , 369 and note
+Cloth manufacturers, 464 note;
+merchants, 62, 272; shearers,
 436
 
 Clothiers, 67, 112, 126
 ‘Clothiers’ Delight, The,’ 76, 77,
 78
 
-Clubs, sick, 394 Clyde Valley, 253 Coach service, 121, 122 Coal, 96, 110, 126 and note , 269, 282, 289 ff., 345; load measurements, 84; prices, 128; tax on, 398, 399; transport of, 96, 115,
+Clubs, sick, 394
+Clyde Valley, 253
+Coach service, 121, 122
+Coal, 96, 110, 126 and note , 269, 282, 289 ff., 345; load measurements, 84; prices, 128; tax on, 398, 399; transport of, 96, 115,
 126, 127
 
-Coalbrookdale, 296, 297, 298, 306, 807, 313, 340, 370, 430 note, 486 Coasting trade, 115 Coffee, 110
+Coalbrookdale, 296, 297, 298, 306,
+807, 313, 340, 370, 430 note, 486
+Coasting trade, 115
+Coffee, 110
 
-Coin, counterfeit, 280, 398 Coining press, Boulton’s, 344 Coke, T. W., Earl of Leicester, 165,
+Coin, counterfeit, 280, 398
+Coining press, Boulton’s, 344
+Coke, T. W., Earl of Leicester, 165,
 185
 
-Coke, and coke furnaces, 292, 295 and note, 307, 371 Colbert, and ‘Colbertism,’ 30, 31,
+Coke, and coke furnaces, 292, 295 and note, 307, 371
+Colbert, and ‘Colbertism,’ 30, 31,
 85
 
 Colchester, 212, 268, 464
 
-Coldbrook Valley, ironworking centre, 297 Colliers, 74, 84 Colonial Empire, British, 101 Colonial trade, 203 Comb, for looms, 211 Combination Act (1799), 457 ff.,
+Coldbrook Valley, ironworking
+centre, 297
+Colliers, 74, 84
+Colonial Empire, British, 101
+Colonial trade, 203
+Comb, for looms, 211
+Combination Act (1799), 457 ff.,
 476
 
-Combing machines, 274, 275 Commercial capitalist, 378 note Commercial expansion, 93-139,
+Combing machines, 274, 275
+Commercial capitalist, 378 note
+Commercial expansion, 93-139,
 208
 
-Commercial travelling, 122 note, 334, 373 note Commercial treaties, 263 Commissioners of Enclosures, 173,
+Commercial travelling, 122 note, 334, 373 note
+Commercial treaties, 263
+Commissioners of Enclosures, 173,
 174
 
 Commodities, exchange of, 42
@@ -12153,7 +12439,10 @@ Commons, 175 note
 Communications, 57, 111, 115, 116,
 117, 123 ff.
 
-Communism, 476 Companies, 255, 311 Companies, Chartered, see under names
+Communism, 476
+Companies, 255, 311
+Companies, Chartered, see under
+names
 
 Company, for selling Newcomen’s engine, 324
 
@@ -12167,7 +12456,11 @@ Company of Mine Adventurers,
 
 INDEX
 
-Company, Water, 322 and note Competition, 26, 434, 466; foreign, 88, 93, 262, 263 Condensation of steam, 324, 327 Contracts, service, 433 note , 470,
+Company, Water, 322 and note
+Competition, 26, 434, 466; for-
+eign, 88, 93, 262, 263
+Condensation of steam, 324, 327
+Contracts, service, 433 note , 470,
 473
 
 Cookson, Robert, 273
@@ -12176,7 +12469,8 @@ Copper, 282, 285, 320; coins, 295
 Copyholders, 144, 147
 Corn, 126 note , 134, 156, 157, 178;
 
-prices, 178, 355 note Corn Laws, 43
+prices, 178, 355 note
+Corn Laws, 43
 
 Cornwall, 282, 308; use of
 
@@ -12184,9 +12478,19 @@ Watt’s engine in, 338
 Cort, Henry, 300, 302, 305, 311,
 383, 487
 
-Cottage industry, 208, 224, 243,252 Cottagers, 155, 175, 176 and notes , 180, 208 note Cotton, and cotton goods, 229, 364; Eastern, 110, 136, 202; imports of, 204, 206 note , 257, 258; used with linen, 206, 207 Cotton Industry, 44, 107, 200, 201,
+Cottage industry, 208, 224, 243,252
+Cottagers, 155, 175, 176 and notes , 180, 208 note
+Cotton, and cotton goods, 229, 364; Eastern, 110, 136, 202; imports of, 204, 206 note , 257, 258; used with linen, 206, 207
+Cotton Industry, 44, 107, 200, 201,
 202, 203, 213, 251, 254, 266,
-414; and foreign competition, 262; and woollen industry, 205 Cotton crises, 258 ff.; duty on, 265; dyeing machine for, 383; ‘gin,’ 251 note ; ‘cotton lords,’ 367, 386; monopoly, 262 note ; spinning, 49, 206, 377; trade, 259, 260 note, 264; weaving, 432, 470; cotton-wool, 203 and note Cranage, George, 299, 300 Cranage, Thomas, 299, 300 Crank and comb, 230, 237 Crawshay, Richard, 301, 309 Credit system, 97, 98, 99, 376 Crisis, trade, 434
+414; and foreign competition, 262; and woollen industry, 205
+Cotton crises, 258 ff.; duty on, 265; dyeing machine for, 383; ‘gin,’ 251 note ; ‘cotton lords,’ 367, 386; monopoly, 262 note ; spinning, 49, 206, 377; trade, 259, 260 note, 264; weaving, 432, 470; cotton-wool, 203 and note
+Cranage, George, 299, 300
+Cranage, Thomas, 299, 300
+Crank and comb, 230, 237
+Crawshay, Richard, 301, 309
+Credit system, 97, 98, 99, 376
+Crisis, trade, 434
 
 Cromford, mills at, 224, 228, 229,
 253, 366
@@ -12194,13 +12498,30 @@ Cromford, mills at, 224, 228, 229,
 Crompton, Samuel, 240, 241, 368,
 377, 383, 487
 
-Crops, rotation of, 149, 151, 162, 163 Cumberland, 295 Cuthbert, of Kendal, 33 Cutlers, apprentices to, 464; wages, 432
+Crops, rotation of, 149, 151, 162, 163
+Cumberland, 295
+Cuthbert, of Kendal, 33
+Cutlers, apprentices to, 464;
+wages, 432
 
 Cutlery, 66 note , 284, 371
 Cylinders, 327, 339
 Cyprus, cotton from, 203
 
-Dagney, Edward, 293 Dale, David, 237, 380, 381, 419 note , 477, 478, 479 Darby, family, and Works, 296 ff., 306, 370, 377, 487 Darby, Abiah, 297 Darby, Abraham (I), 296, 297, 298 Darby, Abraham (II), 311, 314 Darby, John, 381 Dartmouth, Lord, 334 Darwin, Erasmus, 331, 388 Dawson, Joseph, 311 and note Deforestation, 289, 291 Democracy, 28
+Dagney, Edward, 293
+Dale, David, 237, 380, 381, 419
+note , 477, 478, 479
+Darby, family, and Works, 296
+ff., 306, 370, 377, 487
+Darby, Abiah, 297
+Darby, Abraham (I), 296, 297, 298
+Darby, Abraham (II), 311, 314
+Darby, John, 381
+Dartmouth, Lord, 334
+Darwin, Erasmus, 331, 388
+Dawson, Joseph, 311 and note
+Deforestation, 289, 291
+Democracy, 28
 
 Derby, silk-throwing, 200, 218, 224
 Derbyshire, 178, 253
@@ -12209,7 +12530,12 @@ Devonshire, 53, 270, 372, 378
 Dimities, 203
 Diseases, 426 »
 
-Distilleries, closed, 438 Distillers, 290 Dobson, Isaac, 381 ‘Doffers,’ 436 and note Domestic system, the, 60, 61, 62, 63, 68, 69 and note , 70, 145, 189, 221, 252, 256, 272, 419 and note, 486; and children, 422; and cotton workers, 208 and note , 209; and metal workers, 284; and silk workers, 201 Doncaster, 247, 303
+Distilleries, closed, 438
+Distillers, 290
+Dobson, Isaac, 381
+‘Doffers,’ 436 and note
+Domestic system, the, 60, 61, 62, 63, 68, 69 and note , 70, 145, 189, 221, 252, 256, 272, 419 and note, 486; and children, 422; and cotton workers, 208 and note , 209; and metal workers, 284; and silk workers, 201
+Doncaster, 247, 303
 
 INDEX
 
@@ -12245,15 +12571,44 @@ Dumbarton, 248
 
 Durham, 357
 
-Dutch loom, the, 211 note , 245 Dye, use of, restricted, 86 Dyeing, 250, 251, 254; machine (cotton), 383 Dyer, Francis, 49, 219 Dyers, 290, 465
+Dutch loom, the, 211 note , 245
+Dye, use of, restricted, 86
+Dyeing, 250, 251, 254; machine
+(cotton), 383
+Dyer, Francis, 49, 219
+Dyers, 290, 465
 
-Earnshaw, Lawrence, 410 Earthenware, 395 and note East India Company, 95, 97, 99,
+Earnshaw, Lawrence, 410
+Earthenware, 395 and note
+East India Company, 95, 97, 99,
 100, 262, 344
-Eden, William, 353 Edge-tool makers, 284 note Education, 476, 484 Egremont, Lord, 164 Elers, Paul, 395, 396 Eliristone, 147 note Emigration, effects of, 27, 95 Employers, 65, 66, 69, 71, 416; and workers, 197, 376, 428 ff., and note
+Eden, William, 353
+Edge-tool makers, 284 note
+Education, 476, 484
+Egremont, Lord, 164
+Elers, Paul, 395, 396
+Eliristone, 147 note
+Emigration, effects of, 27, 95
+Employers, 65, 66, 69, 71, 416;
+and workers, 197, 376, 428 ff.,
+and note
 
-Encaustic colouring, 394 and note Enclosure Acts, 145, 146 Enclosure, Rill of, results, 172; riots against, 179; petition for, 170 ff.; villagers affected, 185 and note
+Encaustic colouring, 394 and note
+Enclosure Acts, 145, 146
+Enclosure, Rill of, results, 172;
+riots against, 179; petition for, 170 ff.; villagers affected, 185 and note
 
-Enclosures, advantages of, 182, 183; effects of, 73, 156 ff., 188; opposed, 184; under Tudors and Stuarts, 170 ‘Engineers/ 119, 329 Engrossing of farms, 177, 178, 180 Epidemics, decline in, 357 note Essex, 50; roads, 121 Estates, consolidation of, 182, 183 Exchange, 135, 267 Excise duty, on cotton goods, 229,
+Enclosures, advantages of, 182,
+183; effects of, 73, 156 ff., 188;
+opposed, 184; under Tudors and
+Stuarts, 170
+‘Engineers/ 119, 329
+Engrossing of farms, 177, 178, 180
+Epidemics, decline in, 357 note
+Essex, 50; roads, 121
+Estates, consolidation of, 182, 183
+Exchange, 135, 267
+Excise duty, on cotton goods, 229,
 230, 255, 265
 
 Explosion, risk and avoidance of,
@@ -12267,10 +12622,17 @@ Factory, defined, 39, 40; first
 established, 198, 199, 225-76,
 317
 
-Factory, abuses of, 481; accidents, 424; discipline in, 384, 385 and note , 419; immorality in, 426, 482, 483; inspectors, 484, 485; labour, 273, 420; model (Boulton’s), 333; legislation, 42; men’s dislike for, 419 ‘Factory fever,’ 426 Factory system, 25 ff., 39, 49, 57, 334, 489; and law of settlement, 445; and population, 349-73; in Lancashire, 110, 111; modern, 199, 200, 225; vindicated, 74 Fairs, 111, 112, 113 Fallowfield, William, 296 Farmers and industry, 63, 141, 168 !
+Factory, abuses of, 481; accidents, 424; discipline in, 384, 385 and note , 419; immorality in, 426, 482, 483; inspectors, 484, 485; labour, 273, 420; model (Boulton’s), 333; legislation, 42; men’s dislike for, 419
+‘Factory fever,’ 426
+Factory system, 25 ff., 39, 49, 57, 334, 489; and law of settlement, 445; and population, 349-73; in
+Lancashire, 110, 111; modern, 199, 200, 225; vindicated, 74
+Fairs, 111, 112, 113
+Fallowfield, William, 296
+Farmers and industry, 63, 141, 168 !
 Farms, affected by engrossing,
 177, 179
-Farriers, 281 Feeder, the, 230, 237
+Farriers, 281
+Feeder, the, 230, 237
 
 526
 
@@ -12289,31 +12651,61 @@ Fire, force of, 320 note
 ‘Fire engines,’ 319, 324, 325, 335,
 340
 
-Fire precautions, 366 Fisheries, 101 Fishing rights, 153 Fitzgerald, — , 328, 325 Flanders, trade with, 47, 93, 202 Flashmen, the, 114 note Flax, 202 note Fleece, The, by F. Dyer, 49 Florence, bankers of, 374 Fly shuttle, the, 58, 211, 212, 213, 239, 268 note, 273, 316, 367,
+Fire precautions, 366
+Fisheries, 101
+Fishing rights, 153
+Fitzgerald, — , 328, 325
+Flanders, trade with, 47, 93, 202
+Flashmen, the, 114 note
+Flax, 202 note
+Fleece, The, by F. Dyer, 49
+Florence, bankers of, 374
+Fly shuttle, the, 58, 211, 212, 213,
+239, 268 note, 273, 316, 367,
 467
 
-Fodder, cattle, 162, 163, 168 Fontley iron works, 300, 302 Food, 69 note, 73 Foodstuffs, 269, 416; imported, 437; prices, 355, 438, 439 and note
+Fodder, cattle, 162, 163, 168
+Fontley iron works, 300, 302
+Food, 69 note, 73
+Foodstuffs, 269, 416; imported,
+437; prices, 355, 438, 439 and
+note
 
-Forced labour, 422 Foreign coinage, 344 Foreign competition, 136, 244 Foreign trade, 85, 104, 134, 285,
+Forced labour, 422
+Foreign coinage, 344
+Foreign competition, 136, 244
+Foreign trade, 85, 104, 134, 285,
 289, 334, 372, 380, 395, 401
-Forest of Dean, 279 Forge hammers, 194 Fothergill, — , 334 Founders, 290 Fox, C. J„ 265, 400, 469 Frame knitters, 82; wages of, 432 and note
+Forest of Dean, 279
+Forge hammers, 194
+Fothergill, — , 334
+Founders, 290
+Fox, C. J„ 265, 400, 469
+Frame knitters, 82; wages of, 432
+and note
 
-France, trade with, 263, 308 Franklin, Benjamin, 331
+France, trade with, 263, 308
+Franklin, Benjamin, 331
 
 527
 
 Fraudulent practices, 203, 212, 223, 241, 338, 427, 454 note, 470, 472 note
 
-Frederick the Great, and Watt’s engine, 337, 338 Freeholders, 140, 144, 147 Free Trade, 264
+Frederick the Great, and Watt’s
+engine, 337, 338
+Freeholders, 140, 144, 147
+Free Trade, 264
 
 Friendly Societies, 79, 461 and
 
 notes
 
-Friezes, 201 note Frome, 268, 370
+Friezes, 201 note
+Frome, 268, 370
 
 Fuel, 155, 175 note, 289, 306;
-mineral, 298; smelting, 287 waste of, 325 Fullers, 464 note
+mineral, 298; smelting, 287 waste of, 325
+Fullers, 464 note
 
 Furnaces, 283; reverberatory, 295
 Fustian, 203 and note , 208, 365
@@ -12327,7 +12719,8 @@ Gennes, de, 245
 George III, 406
 
 Germany, cotton goods to, 209;
-metal working in, 277; Watt’s engine in, 338 Gibraltar, 101
+metal working in, 277; Watt’s engine in, 338
+Gibraltar, 101
 
 Gig mills, 86, 415, 417, 419 note
 Gilbert’s Act (1782), 446 and note,
@@ -12349,7 +12742,9 @@ INDEX
 
 Goldsmiths, 97
 
-Gonner, Professor, quoted, 183 note Gott, Benjamin, 271 Government and cotton industry,
+Gonner, Professor, quoted, 183 note
+Gott, Benjamin, 271
+Government and cotton industry,
 264, 266
 
 Grand Trunk Canal, 128, 371
@@ -12367,7 +12762,15 @@ Guinea, coast of, 96
 Guinea, 113
 Gun, 310; carriage, 305
 
-Hair, trade in, 226 Hales, John, 159 Halifax, Lord, 165 Halifax, 55 ff., 112, 268, 272, 284, 369, 376, 418 note Hallamshire, 280; Cutlers’ Company, 284, 303, 455 Hamilton, Sir William, 392 Hammer, 280; hydraulic, 283;
+Hair, trade in, 226
+Hales, John, 159
+Halifax, Lord, 165
+Halifax, 55 ff., 112, 268, 272, 284,
+369, 376, 418 note
+Hallamshire, 280; Cutlers’ Com-
+pany, 284, 303, 455
+Hamilton, Sir William, 392
+Hammer, 280; hydraulic, 283;
 
 steam, 305
 Hampshire, 449 note
@@ -12389,10 +12792,16 @@ Hearth tax, 350, 351, 352
 
 Hebrides, redistribution of land in, 149
 
-Heeley, Richard, 214 ‘Hell’s Gate,’ 426 Herefordshire, 288 Herschel, Sir William, 388 Hertfordshire, farms engrossed,
+Heeley, Richard, 214
+‘Hell’s Gate,’ 426
+Herefordshire, 288
+Herschel, Sir William, 388
+Hertfordshire, farms engrossed,
 177
 
-Heslop, Adam, 343 ‘Heuretics,’ 291 note Hides, 288
+Heslop, Adam, 343
+‘Heuretics,’ 291 note
+Hides, 288
 
 Highs, 226 note, 234 ff.; 240, 476,
 487
@@ -12439,9 +12848,16 @@ Hydraulic hammer, 283
 Hydraulic power, 342
 Hydrofluoric acid, 326
 
-Imports, 85, 100, 105, 286; printed fabrics forbidden, 204, 205; rise and fall, 103 Import Duty, 263 note India, trade with, 67, 68, 100, 101,
+Imports, 85, 100, 105, 286; printed fabrics forbidden, 204, 205; rise and fall, 103
+Import Duty, 263 note
+India, trade with, 67, 68, 100, 101,
 136, 137, 202, 203, 208, 260
-Industrial establishments in France, 29, 30, 31 Industrial Revolution, 25, 43 note, 84; and commerce, 93; and labour, 409-50; and machinery, 193 ff.; and yeomanry, 145 Industrial ‘schools,’ 422 Industry, centralization of, 56 5.; centres of (shifting), 378; changes in, 84, 94, 225; expansion of, 345, 374 ff.; object of, 25; progress of, and rural life, 189; regulations in, 85
+Industrial establishments in
+France, 29, 30, 31
+Industrial Revolution, 25, 43 note, 84; and commerce, 93; and labour, 409-50; and machinery, 193 ff.; and yeomanry, 145
+Industrial ‘schools,’ 422
+Industry, centralization of, 56 5.;
+centres of (shifting), 378; changes in, 84, 94, 225; expansion of, 345, 374 ff.; object of, 25; progress of, and rural life, 189; regulations in, 85
 
 Inland Navigation, 123 ff., 129 ff.
 Inspectors of factories, 484, 485
@@ -12454,17 +12870,25 @@ Inventions, and inventors, 208,
 210, 211, 318, 410
 Investors, 383
 
-Ireland, trade and communications with, 87, 88, 108, 110, 128, 203 Ireland, affected by ironworking, 286; iron from, 286; Treaty (Anglo-Irish) broken, 400 and note
+Ireland, trade and communications with, 87, 88, 108, 110, 128, 203
+Ireland, affected by ironworking, 286; iron from, 286; Treaty
+(Anglo-Irish) broken, 400 and note
 
-Irish, in England, 367 Irtta, in bridge-building, 314, 315;
+Irish, in England, 367
+Irtta, in bridge-building, 314, 315;
 * for houses, 316; in ship-building,
 315, 316
 
 Iron industry, 44, 277 ff., 312 ff.;
-and machinery, 194, 316; and steam, 341 ‘Iron King,’ the, 309 Iron ore, 290, 287; imported, 278 note, 286; puddling, 200, 300,
+and machinery, 194, 316; and steam, 341
+‘Iron King,’ the, 309
+Iron ore, 290, 287; imported, 278 note, 286; puddling, 200, 300,
 301
 
-Iron town, the, 370 Iron-workers, union of, 455 Iron-working districts, 125, 128; prohibited to American Colonists, 101 • i
+Iron town, the, 370
+Iron-workers, union of, 455
+Iron-working districts, 125, 128;
+prohibited to American Colonists, 101 • i
 
 Ironworks, 278, 287, 288, 289, 371
 Ironstone, 298
@@ -12482,7 +12906,16 @@ Johnson, Thomas, 383
 Joint capitalism, 255
 Joint-stock enterprise, 98, 256
 
-Kay, John, 58, 211, 212 Kay, John, of Warrington, 227, 234, 235 note, 236 Kay, Robert, 212 note Kelly, William, 243 ‘Kendal cottons,’ 202 Kent, 60, 286, 456 Kett, Robert, 159 Kidderminster, 437 King, Gregory, on population,
+Kay, John, 58, 211, 212
+Kay, John, of Warrington, 227,
+234, 235 note, 236
+Kay, Robert, 212 note
+Kelly, William, 243
+‘Kendal cottons,’ 202
+Kent, 60, 286, 456
+Kett, Robert, 159
+Kidderminster, 437
+King, Gregory, on population,
 349, 350, 351, 356
 
 529
@@ -12493,7 +12926,8 @@ Kinneil engine, 332, 335
 Kinneil House, Edinburgh, 331
 Knitters, 428
 
-Knitting machines, 196, 383 Knives, 280, 281
+Knitting machines, 196, 383
+Knives, 280, 281
 
 Konigsberg, Newcomen engine at, 324 note
 
@@ -12501,27 +12935,64 @@ Labour, 75, 180 note', and capital, 428, 429; Industrial Revolution, and, 409-50
 212, 222, 250, 270, 304, 416, 417,
 418; legislation, 476; migration of, 185, 186, 187; mobility of, 445 and note; rural, 179, 180; unskilled, 465
 
-Labourers, and Act of Settlement, 443, 444 and notes Lace making, 66 note, 74 Laissez-faire, 262, 264, 403, 457 ff.
-Lammas meadows, 152 note Lancashire, 108, 143 note, 178, 201 note, 203, 231, 249, 250, 253,
+Labourers, and Act of Settlement, 443, 444 and notes
+Lace making, 66 note, 74
+Laissez-faire, 262, 264, 403, 457 ff.
+Lammas meadows, 152 note
+Lancashire, 108, 143 note, 178, 201 note, 203, 231, 249, 250, 253,
 270, 276, 367, 366, 358, 363, 376,
 378, 451 note, 474, 480, 489;
 agriculture and industry in, 209;
 climate of, 206; cotton tax, 265;
 cotton trade, 205, 206; factory system in, 110, 111; population of, 358, 363; riots, 411; woollen trade ended, 223
 
-Landowners, rights and powers of, 139, 171 and note, 172, 173, 176, 182, 190 note, 374, 382, 404 Landowners, small, 174, 175 Land, divisions of, see Enclosures Land, Measures, 150; parcelling, 147 and note, 148, 149; purchase of encouraged, 169 note; redis-
+Landowners, rights and powers of, 139, 171 and note, 172, 173, 176, 182, 190 note, 374, 382, 404
+Landowners, small, 174, 175
+Land, divisions of, see Enclosures
+Land, Measures, 150; parcelling, 147 and note, 148, 149; purchase of encouraged, 169 note; redis-
 
-tribution of, 140-90, 382; sale of, 17&?!78; system (old), disappears, 152; tenure, 140, 141, 162; untilled, 152; value of (Norfolk), 164; waste of, 150 Landlords and Tenants, 162, 165 Lathes, metal, 195 Lathes, metal-turning, 305 Law of Settlement, the, 477 Laxton estate, 147 note Leaseholders, 141 Leases, 162, 165 Leather, 125 note Lebon, Philippe, 340 Lee, William, and family of, 195,
+tribution of, 140-90, 382; sale of,
+17&?!78; system (old), disap-
+pears, 152; tenure, 140, 141, 162;
+untilled, 152; value of (Norfolk),
+164; waste of, 150
+Landlords and Tenants, 162, 165
+Lathes, metal, 195
+Lathes, metal-turning, 305
+Law of Settlement, the, 477
+Laxton estate, 147 note
+Leaseholders, 141
+Leases, 162, 165
+Leather, 125 note
+Lebon, Philippe, 340
+Lee, William, and family of, 195,
 196, 382
 
-Leeds, 59, 112, 268, 271, 272, 273, 343, 357, 376, 418 note, 432; population of, 369; riots in, 118, 270; wages in, 435 Lees, John, of Manchester, 237 Legislation, 266, 272 Leicester, 270; riots, 82 Leicestershire, 50, 178, 489 Levant, trade with, 62, 202 Levant Company, 95 Lime burners, 290 Lincoln, 50 Lincolnshire, 363 Linen and cotton, together, 206,
+Leeds, 59, 112, 268, 271, 272, 273,
+343, 357, 376, 418 note, 432;
+population of, 369; riots in, 118,
+270; wages in, 435
+Lees, John, of Manchester, 237
+Legislation, 266, 272
+Leicester, 270; riots, 82
+Leicestershire, 50, 178, 489
+Levant, trade with, 62, 202
+Levant Company, 95
+Lime burners, 290
+Lincoln, 50
+Lincolnshire, 363
+Linen and cotton, together, 206,
 207
 
 Liverpool, 107, 108, 109, 357, 359;
-the cotton market, 205; the leading port, 110, 111 note, 134 Living, styles of, 186, and note, 375, and notes, 397 note, 437,
+the cotton market, 205; the leading port, 110, 111 note, 134
+Living, styles of, 186, and note, 375, and notes, 397 note, 437,
 440
 
-Locksmiths, 280 Locomotive, Murdock’s, 340 Lofthouse, John, 311 Lombe, John and Thomas, 198,
+Locksmiths, 280
+Locomotive, Murdock’s, 340
+Lofthouse, John, 311
+Lombe, John and Thomas, 198,
 199, 200, 201, 229, 239, 425
 note
 
@@ -12547,15 +13018,18 @@ Loom, Cartwright’s, 247 ff.; Dutch eous division of labour, 38 note;
 
 ‘Loop,’ 299 note, 301 Mary (II), Queen, 204
 
-Lord of the Manor, rights of, 153, Matlock, 229 154; and Bills of Enclosure, 171 Maudslay, Henry, 305 Low Moor Company, 311 Meadows, 151
+Lord of the Manor, rights of, 153, Matlock, 229 154; and Bills of Enclosure, 171 Maudslay, Henry, 305
+Low Moor Company, 311 Meadows, 151
 
 Luddite riots, 415 and note Measures of land, 150
 
-Meat, 73, 125 note , 440 and note, MacAdam, J. L., 121 441; prices, 439
+Meat, 73, 125 note , 440 and note,
+MacAdam, J. L., 121 441; prices, 439
 
 Macclesfield, silk centre, 200 Medicine, progress of, 357 note
 
-Machine industry, 40, 277, 409 Mercantilism, theory of, 262 Machinery, 25, 40, 137, 193, 194, Mercantile Marine, the, 96 259, 260, 267 ff., 304, 333,4^ ^Mercantile system, 101, 102 effect of, on capital awcTpro- Mercers, 115 duction, 38; effect of, cotton and Merchandise, transport of, 123 silk industries, 107; effects of, Merchant Adventurers, Company in iron industry, 316; effects of, of, 95 note on village industries, 189; see Merchant clothiers, 65; manualso Labour, and Machinery facturers, 228, 256
+Machine industry, 40, 277, 409 Mercantilism, theory of, 262
+Machinery, 25, 40, 137, 193, 194, Mercantile Marine, the, 96 259, 260, 267 ff., 304, 333,4^ ^Mercantile system, 101, 102 effect of, on capital awcTpro- Mercers, 115 duction, 38; effect of, cotton and Merchandise, transport of, 123 silk industries, 107; effects of, Merchant Adventurers, Company in iron industry, 316; effects of, of, 95 note on village industries, 189; see Merchant clothiers, 65; manualso Labour, and Machinery facturers, 228, 256
 
 Madeley, 314 Merchants, 91, 122, 374 ff.; travel-
 
@@ -12571,28 +13045,52 @@ notes , 375 and note, 296, 433; 343; production (large scale),
 
 and Anglo-French treaty (1786), 306 ff.; trade, 343; turning by
 
-263; Board of Health, 480 ff.; machinery, 214 cottons, 202 note; export trade Metalworkers, wages of, 433 from, 209 and note; growth of, Metalworking, districts of, 345; 257; population of, 27, 365, 371; division of labour, 284; increase and spinning wheel, 367; strikes in, 309 ff.; machines, 305 (1810), 462 Metcalf, John, 119, 120, 127
+263; Board of Health, 480 ff.; machinery, 214 cottons, 202 note; export trade Metalworkers, wages of, 433 from, 209 and note; growth of, Metalworking, districts of, 345; 257; population of, 27, 365, 371; division of labour, 284; increase and spinning wheel, 367; strikes in, 309 ff.; machines, 305
+(1810), 462 Metcalf, John, 119, 120, 127
 
 631 LL*
 
 INDEX
 
-Middle classes, the, 138, 163, 333 note, 382 and note] and land purchase, 176; attitude towards machinery, 413; power of, 97 Middlemen, 113, 374 Middlesex, 363, 4S9 Mills, rolling, 195; for silk, 199 and note; steam, 39, 229, 274 and note, 316
+Middle classes, the, 138, 163, 333 note, 382 and note] and land purchase, 176; attitude towards machinery, 413; power of, 97
+Middlemen, 113, 374
+Middlesex, 363, 4S9
+Mills, rolling, 195; for silk, 199 and note; steam, 39, 229, 274 and note, 316
 
-Millowner, typical, 200 Millwrights, 456, 457 Miners, strikes (1750), 83; wages,
+Millowner, typical, 200
+Millwrights, 456, 457
+Miners, strikes (1750), 83; wages,
 432
 
 Mines, 126, 289; and ironworks, 44; coal, 74, 75 and note, 282; copper, 282; salt, 74, 75; water in, 320
 
-Mining, 281, 282 Minorca, 101 Mint, the, 344 note Mint, in Russia (Boulton’s), 344 Model village, 478 Money, influence of, 163 Monmouthshire, 288 ‘Monnerons,’ 344 and note Monopolies, 32, 89, 208, 262 note
+Mining, 281, 282
+Minorca, 101
+Mint, the, 344 note
+Mint, in Russia (Boulton’s), 344
+Model village, 478
+Money, influence of, 163
+Monmouthshire, 288
+‘Monnerons,’ 344 and note
+Monopolies, 32, 89, 208, 262 note
 336, 338
 
-Monteith, John, 248 Mule, tax on, 114 note ‘Mule,’ 240 ff., 256, 271, 273 Muller, Anton, 245 note Murdock, William, 339, 340, 343
+Monteith, John, 248
+Mule, tax on, 114 note
+‘Mule,’ 240 ff., 256, 271, 273
+Muller, Anton, 245 note
+Murdock, William, 339, 340, 343
 386
 
-Muslin, 100, 243, 244, 255; imported, 262; printing, 433 Mutton, 166
+Muslin, 100, 243, 244, 255; imported, 262; printing, 433
+Mutton, 166
 
-Nn.il forging machine, 306 makers, 66, 112, 280, 372 note Nantes, Edict of, 107, 197 Navigation Act, 95, 96 Need, — , 228, 229, 232 New Lanark mills, 237, 478
+Nn.il forging machine, 306
+makers, 66, 112, 280, 372 note
+Nantes, Edict of, 107, 197
+Navigation Act, 95, 96
+Need, — , 228, 229, 232
+New Lanark mills, 237, 478
 
 New River Company, 322 note,
 341
@@ -12605,10 +13103,19 @@ diagram,, 323, 325; pumps,
 
 307
 
-Newfoundland, 101 Newton, George, 381 Night work, 423, 428 note, 480,
+Newfoundland, 101
+Newton, George, 381
+Night work, 423, 428 note, 480,
 484, 485
 
-Nightingale, Peter, 232 Nonconformists, 351, 404 Norfolk, 378; Holkham estate, 165; Rainham estate, 164; woolcombing, 67 North, Roger, 143 Northumberland, Duke of, 334 Northumberland, 282 note, 310,
+Nightingale, Peter, 232
+Nonconformists, 351, 404
+Norfolk, 378; Holkham estate,
+165; Rainham estate, 164; wool-
+combing, 67
+North, Roger, 143
+Northumberland, Duke of, 334
+Northumberland, 282 note, 310,
 357
 
 Norwich, 67, 71, 80 note, 90, 106,
@@ -12618,11 +13125,23 @@ Norwich, 67, 71, 80 note, 90, 106,
 Nottingham, 224, 228, 237, 238, 275, 432; food prices in, 439 note; hosiery centre, 196; riots,
 82
 
-Nottinghamshire, 50, 489 Nova Scotia, 101
+Nottinghamshire, 50, 489
+Nova Scotia, 101
 
-Oastler, Richard, 485 Oats, 178
+Oastler, Richard, 485
+Oats, 178
 
-Oldham, 242, 253, 367, 381, 461 Oldknow, Samuel, 255, 342 and note, 421 note; records, 430 note Onions, Peter, 300 Open fields, 145, 146, 147, 149 note, 152, 155, 168, 169, 170 Ores, imported, 286 Out-relief, 446, 447, 448 Owen, Robert, 386, 477, 480, 489 Oxen, 162 Oxgmg, 148
+Oldham, 242, 253, 367, 381, 461
+Oldknow, Samuel, 255, 342 and
+note, 421 note; records, 430 note
+Onions, Peter, 300
+Open fields, 145, 146, 147, 149
+note, 152, 155, 168, 169, 170
+Ores, imported, 286
+Out-relief, 446, 447, 448
+Owen, Robert, 386, 477, 480, 489
+Oxen, 162
+Oxgmg, 148
 632
 
 INDEX
@@ -12634,24 +13153,41 @@ Paisley, 243, 265
 
 Paisley goods, and Anglo-French treaty, 263
 
-Paper-makers, 456, 457 Papin, Denys, 319, 323, 409 Parcelling, of land, 147, 148, 150,
+Paper-makers, 456, 457
+Papin, Denys, 319, 323, 409
+Parcelling, of land, 147, 148, 150,
 151
 
-Paris, Treaty of, 101 Paris, water-supply, 337 Parish, the, 117, 172, 444, 445; distribution of property in, 147; and paupers, 421 and note Parker, John, 381 Parliament, petitions to, 48, 49,
+Paris, Treaty of, 101
+Paris, water-supply, 337
+Parish, the, 117, 172, 444, 445;
+distribution of property in, 147;
+and paupers, 421 and note
+Parker, John, 381
+Parliament, petitions to, 48, 49,
 171
 
 Pasture land, 140, 151, 153, 168,
 178, 179
 
-Paterson, Nathaniel, 200 Paul, Lewis, 213 ff., 227, 239 Pauper children, 421, 478, 482 and note
+Paterson, Nathaniel, 200
+Paul, Lewis, 213 ff., 227, 239
+Pauper children, 421, 478, 482 and
+note
 
-Pauperism, 447, 450 Payment in kind, 432 note Peace, effects of, 102, 103, 262,
+Pauperism, 447, 450
+Payment in kind, 432 note
+Peace, effects of, 102, 103, 262,
 438
 
-Peasants, 141 note, 153 Peat coal, 291 note Pedlars, 114, 115 Peel, Sir Robert (I), 238 note, 242, 264, 266, 342, 406, 407, 408 and notes, 420, 466, 481 and note,
+Peasants, 141 note, 153
+Peat coal, 291 note
+Pedlars, 114, 115
+Peel, Sir Robert (I), 238 note, 242, 264, 266, 342, 406, 407, 408 and notes, 420, 466, 481 and note,
 483, 485, 486
 
-Peel, Sir Robert (II), 254, 255, 407 Peel, family of, 221, 379; workshops, 413
+Peel, Sir Robert (II), 254, 255, 407
+Peel, family of, 221, 379; workshops, 413
 
 Peeters, Maurice, 202
 Pensnet, ironworks, 292
@@ -12660,11 +13196,18 @@ Perceval, Spencer, 474
 Percival, Dr., 480, 481
 P4riers, The, 337 and note
 
-Philanthropy, 443, 449, 470, 476, 479 note Piece work, 64
+Philanthropy, 443, 449, 470, 476, 479 note
+Piece work, 64
 
-‘Piecers,’ 420 note, 436 and note Pig iron, 195, 278, 286, 294, 295,
+‘Piecers,’ 420 note, 436 and note
+Pig iron, 195, 278, 286, 294, 295,
 299, 302
-Pikes, 280 Pinchbeck, 334 Pinions, 316 Pins, 281 Pipes, drain, 395 ‘Pit coal,’ 126 note, 291 note, 292,
+Pikes, 280
+Pinchbeck, 334
+Pinions, 316
+Pins, 281
+Pipes, drain, 395
+‘Pit coal,’ 126 note, 291 note, 292,
 297
 
 Pitt, William, see Chatham, Earl
@@ -12680,9 +13223,18 @@ Platina, 334
 Plating, gold and silver, 285, 333,
 334
 
-Ploughing, 61, 151, 162, 163, 168 Ploughed land, 140 Politics, industry and, 376, 398 Pollard, John, 240 note Poor, the, affected by Bills of Enclosure, 179, 184; relief of, 176 Poor Law, 187, 442 ff. and note, 451, 484 note Poor Rate, 355, 450 Population, 27, 57, 160, 182, 186, 350; affected by factory system, 359 ff.; increasing, 161, 359-62; movements of, 187, 189, 357, 363, 445; in towns:
+Ploughing, 61, 151, 162, 163, 168
+Ploughed land, 140
+Politics, industry and, 376, 398
+Pollard, John, 240 note
+Poor, the, affected by Bills of
+Enclosure, 179, 184; relief of, 176
+Poor Law, 187, 442 ff. and note, 451, 484 note
+Poor Rate, 355, 450
+Population, 27, 57, 160, 182, 186, 350; affected by factory system, 359 ff.; increasing, 161, 359-62; movements of, 187, 189, 357, 363, 445; in towns:
 Bradford, 269; London, 358;
-Manchester, 27, 365, 371 Population, rural, 183 and note, 184 and note-, affected by Enclosure, 179 note; decrease of,
+Manchester, 27, 365, 371
+Population, rural, 183 and note, 184 and note-, affected by Enclosure, 179 note; decrease of,
 180, 185
 
 533
@@ -12700,13 +13252,29 @@ Potter, Humphrey, 324
 Potteries, the, 395
 Potters, 432
 
-Power, motive, 221 note, 247, 318, 345; dog, 248; donkey, 218; steam, 328; water, 217, 253 Power machinery, 39 Preston, John, 311 note Preston, 368 note Price, Richard, 351, 352 Price, 26, 27, 262; affected by War, 436, 437; bar iron, 296; beef, 168 note; bullocks, 69; cereals. 111 note, 178, 355 note, 439; coal transport, 127; cotton yarn, 259; pig iron, 294; transport, 123 Priestley, William, 326, 390 Printed fabrics, 202, 204 note, 207, 208, 229, 250, 254, 262; see also Chintz
+Power, motive, 221 note, 247, 318, 345; dog, 248; donkey, 218; steam, 328; water, 217, 253
+Power machinery, 39
+Preston, John, 311 note
+Preston, 368 note
+Price, Richard, 351, 352
+Price, 26, 27, 262; affected by War, 436, 437; bar iron, 296; beef, 168 note; bullocks, 69; cereals. 111 note, 178, 355 note, 439; coal transport, 127; cotton yarn, 259; pig iron, 294; transport, 123
+Priestley, William, 326, 390
+Printed fabrics, 202, 204 note, 207, 208, 229, 250, 254, 262; see also
+Chintz
 
-Printing, 195 Pritchard (architect), 314 Production, 25, 26, 66, 135, 266, 267, 306 ff., 377, 378; affected by foreign trade, 105, 106, 107; increased, 257, 487; affected by machinery, 38, 259, 260; affected by metal industries, 277 Property, owners of, 60; rights of, 155; scattering of, 147, 148 Protectionism, 85, 87, 262 Public-houses, 78 Puddling, 299, 300, 301, 302, 371; furnaces, 312
+Printing, 195
+Pritchard (architect), 314
+Production, 25, 26, 66, 135, 266, 267, 306 ff., 377, 378; affected by foreign trade, 105, 106, 107; increased, 257, 487; affected by machinery, 38, 259, 260; affected by metal industries, 277
+Property, owners of, 60; rights of, 155; scattering of, 147, 148
+Protectionism, 85, 87, 262
+Public-houses, 78
+Puddling, 299, 300, 301, 302, 371;
+furnaces, 312
 
 Pump, 194, 319; engines, 336, 337;
 
-Newcomen, 307 note Punishment of strike offences, 81
+Newcomen, 307 note
+Punishment of strike offences, 81
 
 Quainton (Bucks), 170 note
 
@@ -12719,27 +13287,48 @@ Raleigh, Sir Walter, 95
 Ramsbotham, Doming, 275, 414
 Ratteens, 51
 
-Refining, open hearth, 299; pig iron, 299; furnaces, 312 Registration, births, deaths, etc.,
+Refining, open hearth, 299; pig iron, 299; furnaces, 312
+Registration, births, deaths, etc.,
 351
 
-Re-imports, 333 Religious instruction, 484 Rennie, John, 316, 341 Rent, house, 182; knitting frame,
+Re-imports, 333
+Religious instruction, 484
+Rennie, John, 316, 341
+Rent, house, 182; knitting frame,
 196
 
-Reverberatory furnaces, 300 Revolution, dread of, 456 Reynolds, Richard, 300, 307, 311,
+Reverberatory furnaces, 300
+Revolution, dread of, 456
+Reynolds, Richard, 300, 307, 311,
 313, 340
 
-Ribbons, 245 and note Rickman, — , quoted, 356 Riders out, 122 Right of sheejrwalk, 153 Riot Act (1769), 411 Riots, 134 note, 270, 293, 412, 413,
+Ribbons, 245 and note
+Rickman, — , quoted, 356
+Riders out, 122
+Right of sheejrwalk, 153
+Riot Act (1769), 411
+Riots, 134 note, 270, 293, 412, 413,
 416, 417, 436, 437, 439, 451
-note; against Bills of Enclosure 159, 179; com, 397 note; Luddite, 415; against machinery, 212, 231, 411; Spitalficlds, 82, 83; turnpike, 118 Rivers, canalization of, 126 Roads, 111, 113, 115, 116, 118, 119, 120; making and repairing, 119, 121 note, 165, 172 Robertson, J. L., 248 Robinson, 342
+note; against Bills of Enclosure 159, 179; com, 397 note; Luddite, 415; against machinery, 212, 231, 411; Spitalficlds, 82, 83; turnpike, 118
+Rivers, canalization of, 126
+Roads, 111, 113, 115, 116, 118, 119, 120; making and repairing, 119, 121 note, 165, 172
+Robertson, J. L., 248
+Robinson, 342
 
-Robison, Sir J., 323 note, 326 Rochdale, 368 note Rockingham, Marquess of, 164
+Robison, Sir J., 323 note, 326
+Rochdale, 368 note
+Rockingham, Marquess of, 164
 534
 
 INDEX
 
 Roebuck, John, 299, 309, 311, 326,
 331, 335, 336, 330, 370
-Rolling mills, 301, 305, 3t6 Roman roads, 115, 116 Rose, George, 467 Rotary engine, 340, 342 Rotherham foundries, 310, 311,
+Rolling mills, 301, 305, 3t6
+Roman roads, 115, 116
+Rose, George, 467
+Rotary engine, 340, 342
+Rotherham foundries, 310, 311,
 342
 
 Roundsman, 187 note, 447 note
@@ -12772,7 +13361,12 @@ Salt glaze, 396
 Sardinia, King of, forbids export of silk, 200
 
 Savery, Thomas, 320, 321, 322;
-engine diagram, 321, compared with Newcomen’s, 322, 323 Savile, Sir George, 303 ‘Schools,’ industrial, 422 Science, 28, 210 and note, 318, 487 Scissors, 280
+engine diagram, 321, compared
+with Newcomen’s, 322, 323
+Savile, Sir George, 303
+‘Schools,’ industrial, 422
+Science, 28, 210 and note, 318, 487
+Scissors, 280
 
 Scotland, Arkwright’s work in, 232
 
@@ -12792,14 +13386,27 @@ Severn bridge, 314, 315
 Shafts, 316
 Shalloon, 56
 
-Shearing machinery, 417, 418, 436 Sheep, 47, 53, 88, 158, 159; rearing and breeding, 156, 157 note, 164,
+Shearing machinery, 417, 418, 436
+Sheep, 47, 53, 88, 158, 159; rearing and breeding, 156, 157 note, 164,
 179
 
-Sheffield, 280, 284, 285, 357, 370, 372, 432, 433, 455 and note Shelburne, Lord, 334, 350 Shepton Mallet, 270 Sheridan, R. B., 265, 400, 460, 466, 485 note
+Sheffield, 280, 284, 285, 357, 370,
+372, 432, 433, 455 and note
+Shelburne, Lord, 334, 350
+Shepton Mallet, 270
+Sheridan, R. B., 265, 400, 460, 466,
+485 note
 
-Sherrard, John, 199 Ship money, 108
+Sherrard, John, 199
+Ship money, 108
 
-Ships and shipping, British, 91, 92, 95, 109, 277; iron used, 316 Ships, Dutch, 94 Shoemakers, 464 note Shops, 114, 115 Shropshire, 288 Signboards, 114
+Ships and shipping, British, 91, 92,
+95, 109, 277; iron used, 316
+Ships, Dutch, 94
+Shoemakers, 464 note
+Shops, 114, 115
+Shropshire, 288
+Signboards, 114
 
 Silk industry, 66 note, 94 note, 107, 196 note, 197; foreign competition, 201; Indian, 136; in Italy;
 197, 198
@@ -12809,7 +13416,8 @@ Silk, raw, 197, 200; smug g lin g , 197, 198, 201 note ; throwing machines, 197,
 
 Silk weavers, grievances, 82;
 
-wages, 468 Silver, 285
+wages, 468
+Silver, 285
 
 Sinclair, Sir John, 167
 Skilled labour, 71, 72
@@ -12824,19 +13432,47 @@ Domestic System
 
 INDEX
 
-Smalley, John, 227 and note , 228 Smeaton, John, 305, 310, 325 Smelting, 278, 283 Smith, Adam, on Companies, 255 note', division of labour, 38; on water transport, 134, 135 Smithfield Market, 165 Smiths, 290
+Smalley, John, 227 and note , 228
+Smeaton, John, 305, 310, 325
+Smelting, 278, 283
+Smith, Adam, on Companies, 255
+note', division of labour, 38; on
+water transport, 134, 135
+Smithfield Market, 165
+Smiths, 290
 
 Smuggling trade, 101; sheep, 89;
 
-silk, 197, 198, 201 note ; wool, 268 Smyrna, cotton from, 203 ‘Snakes,’ 455 Snuff-boxes, 106, 285 Soap boilers, 290 Socialism, 28, 477 Society, 27; affected by factory system, 349; classes of, 376, 398, 403, 404, 451, 488; duty of,
+silk, 197, 198, 201 note ; wool, 268
+Smyrna, cotton from, 203
+‘Snakes,’ 455
+Snuff-boxes, 106, 285
+Soap boilers, 290
+Socialism, 28, 477
+Society, 27; affected by factory
+system, 349; classes of, 376, 398,
+403, 404, 451, 488; duty of,
 448
 
-Society for the Improvement of the Poorer Classes, 476 Society for the Prevention of Crime, 476
+Society for the Improvement of
+the Poorer Classes, 476
+Society for the Prevention of
+Crime, 476
 
-Society of Cotton Weavers, 453 Society of Friends, 477 Soho Works, 301, 330, 331, 332 ff., 371, 377, 385, 430 note, 486 Somerset, 268, 270, 378, 415 South Sea Company, 99 South-western district, 67, 80, 90,
+Society of Cotton Weavers, 453
+Society of Friends, 477
+Soho Works, 301, 330, 331, 332
+ff., 371, 377, 385, 430 note, 486
+Somerset, 268, 270, 378, 415
+South Sea Company, 99
+South-western district, 67, 80, 90,
 106, 118
 
-Southwark, 288 note Spanish' America, 67, 68, 101 Specie, and wealth, 85 Speculations, 99, 163, 260, 261 note, 376
+Southwark, 288 note
+Spanish' America, 67, 68, 101
+Specie, and wealth, 85
+Speculations, 99, 163, 260, 261
+note, 376
 
 Speenhamland Law, 447, 448, 469
 Spence, 476
@@ -12846,15 +13482,27 @@ Spinning, 63, 70; and weaving, 213, 221, 222, 239; machines, 213 ft., 227; mills
 
 Spitalfields, weaving centre, 82,
 83, 107, 197, 201
-Spode, Josiah, 396 note Spring shuttle, 268 Squatters, 166 and note Squires, 141; and Bills of Enclosure, 171
+Spode, Josiah, 396 note
+Spring shuttle, 268
+Squatters, 166 and note
+Squires, 141; and Bills of Enclos-
+ure, 171
 
 Staffordshire, 288, 363, 371, 437,
 489
 
-Stalybridge, 368 ‘Staple trade,’ 48, 204 Starch factories, 438 Statesmen of Cumberland and Westmoreland, 144, 145 note Statistics, lack of, 350 Statute of Artificers, 463, 467,
+Stalybridge, 368
+‘Staple trade,’ 48, 204
+Starch factories, 438
+Statesmen of Cumberland and
+Westmoreland, 144, 145 note
+Statistics, lack of, 350
+Statute of Artificers, 463, 467,
 475
 
-Steam, 257, 317, 344; condensation of, 320 Steam, and iron, 341 Steam engine, 44, 107, 248, 269, 308, 312, 316, 318-45; Watt’s engine, cost of, 338; patent for, 327 and note, 328 and note; influences textile industry, 341,
+Steam, 257, 317, 344; condensation of, 320
+Steam, and iron, 341
+Steam engine, 44, 107, 248, 269, 308, 312, 316, 318-45; Watt’s engine, cost of, 338; patent for, 327 and note, 328 and note; influences textile industry, 341,
 342
 
 Steam hammer, 305; mills, 316;
@@ -12862,10 +13510,16 @@ motive power, 328; spinning mill, 342; traction, 339; transport, 346
 
 Steel, 280, 303 ft.; cast, 310; industry, 277 ff.
 
-Stock breeding, 165, 166 Stockings, 50, 66 note, 196, 229, 383; frames, 195, and note, 228,
+Stock breeding, 165, 166
+Stockings, 50, 66 note, 196, 229, 383; frames, 195, and note, 228,
 383
 
-Stockport, 200, 249, 255, 368, 461 Stoke, 395 Stone coal, 291 note Stourbridge, 293; Fair, 111, 112 Straw plaiting, 66 note Strikes, 79, 81, 82, 83, 274, 462,
+Stockport, 200, 249, 255, 368, 461
+Stoke, 395
+Stone coal, 291 note
+Stourbridge, 293; Fair, 111, 112
+Straw plaiting, 66 note
+Strikes, 79, 81, 82, 83, 274, 462,
 475
 
 536
@@ -12875,9 +13529,25 @@ INDEX
 Strutt, Jedediah, 228, 229, 232,
 380, 383
 
-Stubbs, Peter, 381 Stump, of Malmesbury, 33 Sturtevant, Simon, 291, 292 note Suffolk, riots against Bills of Enclosure, 180
+Stubbs, Peter, 381
+Stump, of Malmesbury, 33
+Sturtevant, Simon, 291, 292 note
+Suffolk, riots against Bills of En-
+closure, 180
 
-Sugar, 110; bakers, 290; mills, 341 Sulphuric acid factory, 309, 310 ‘Sun and planet’ motion, 329, 339 Sunderland bridge, 315 Surrey, 60, 161, 286, 363 Sussex, 278, 279, 288 Svedenstjerna, Erik, 312, 326 note, 342, 371 Sweating system, 73, 74 Sweden, ores from, 286, 299, 300 Swedenborg, Emanuel, 296 Swift, Jonathan, 295 Swords, 280
+Sugar, 110; bakers, 290; mills, 341
+Sulphuric acid factory, 309, 310
+‘Sun and planet’ motion, 329, 339
+Sunderland bridge, 315
+Surrey, 60, 161, 286, 363
+Sussex, 278, 279, 288
+Svedenstjerna, Erik, 312, 326
+note, 342, 371
+Sweating system, 73, 74
+Sweden, ores from, 286, 299, 300
+Swedenborg, Emanuel, 296
+Swift, Jonathan, 295
+Swords, 280
 
 Tailors, 72, 428, 457, 464 note;
 
@@ -12887,20 +13557,31 @@ Tamworth, 407
 Tanning, 288 note
 Tariffs, 262
 
-Taxation, colonial, 102 Taxation registers, 351 Tax, on pedlars, 114 Taylor, Charles, 251 Tea, and tea drinking, 100, 440 and note
+Taxation, colonial, 102
+Taxation registers, 351
+Tax, on pedlars, 114
+Taylor, Charles, 251
+Tea, and tea drinking, 100, 440
+and note
 
 Teazling, 86 note
 
 Technical invention and progress,
 84, 189, 201
-Telford, John, 121 Tennant, Mr., 250 Textile districts, 345; minting, 207; workers, 432, 475 Textile industry, 40, 211, 304, 366; and machinery, 195 5.; and steam engine, 341, 342
+Telford, John, 121
+Tennant, Mr., 250
+Textile districts, 345; minting, 207; workers, 432, 475
+Textile industry, 40, 211, 304, 366;
+and machinery, 195 5.; and steam engine, 341, 342
 
 Thames Water Supply Company,
 324
 
-Thomas, John, 297 Timber, 285 ff.
+Thomas, John, 297
+Timber, 285 ff.
 
-Tin, 125 note, 308 Tinkers, 281
+Tin, 125 note, 308
+Tinkers, 281
 
 Tiverton, 79, 268, 270, 370 and note
 
@@ -12912,10 +13593,18 @@ Tools, defined, 40, 193; and machinery, 193; export prohibited, 264
 
 Torricelli’s pumping methods, 320 note
 
-Tortoiseshell, 285, 333, 334 Towns, and factory system, 363, 364; contrasted, 47; see also Population, and names of towns Townshend, Lord, 164 Toys, 106, 281, 335, 486 Traction, steam, 339 Trade, British, 93-139; colonial, 203; export, 209 and note; foreign, 102, 104, 105, 111, 285, 289, 372, 386, 395, 401; seasonal, 72 note; with South America, 67, 68, 101; slave, 101; staple, 48,
+Tortoiseshell, 285, 333, 334
+Towns, and factory system, 363, 364; contrasted, 47; see also
+Population, and names of towns
+Townshend, Lord, 164
+Toys, 106, 281, 335, 486
+Traction, steam, 339
+Trade, British, 93-139; colonial, 203; export, 209 and note; foreign, 102, 104, 105, 111, 285, 289, 372, 386, 395, 401; seasonal, 72 note; with South America, 67, 68, 101; slave, 101; staple, 48,
 204
 
-Trade mark, 304 Trade rivalry, 88, 89, 207 Trade unions, 75, 78 note, 408 note,
+Trade mark, 304
+Trade rivalry, 88, 89, 207
+Trade unions, 75, 78 note, 408 note,
 460, 461
 
 Transport, 119, 126, 128, 281;
@@ -12931,19 +13620,27 @@ Tubular boilers, 388
 
 537
 
-Tull, Jethro, 162, 163, 164 ‘Turkey reds,’ 251 Turnpike Act (1663), 117 Turnpike roads, 118, 119 Twist, 244 note
+Tull, Jethro, 162, 163, 164
+‘Turkey reds,’ 251
+Turnpike Act (1663), 117
+Turnpike roads, 118, 119
+Twist, 244 note
 
 Unemployment, 72, 185, 186, 187,
 258, 259, 414, 435
-Union of Employers, 402 Union of Workmen, 402 and note Utrecht, Treaty of, 101
+Union of Employers, 402
+Union of Workmen, 402 and note
+Utrecht, Treaty of, 101
 
-Vagrancy, 443 and note Vases, 333
+Vagrancy, 443 and note
+Vases, 333
 
 Vaucansen, — , 245, 246
 Velveteen, 244, 251
 Vermilions, 203
 
-Vicars, and Enclosure, 171, 172 Village, depopulated, 180, 181;
+Vicars, and Enclosure, 171, 172
+Village, depopulated, 180, 181;
 
 poverty of, 187 note
 Villenage, 74
@@ -12955,7 +13652,10 @@ Wages, rise and fall in, 65 note, 69, 70, 71, 82, 340 note, 414, 420, 429 and no
 
 Wages, agricultural, 367 note ; factory, 431, 432, 433; foreman’s wages, 423; spinners’, 70; weavers’, 71, 244, 435; wool-combers’,
 79, 268, 274
-Wakefield market, 112 Wales, Mr., 353 Wales, South, 120, 489 Walker, Aaron, 381 ' '*
+Wakefield market, 112
+Wales, Mr., 353
+Wales, South, 120, 489
+Walker, Aaron, 381 ' '*
 
 Walker, Samuel, 310, 311
 Walpole, Horace, 334
@@ -12969,7 +13669,8 @@ Warwick Canals, 371
 Warwickshire, 187, 188, 278, 288,
 363, 489
 
-Waste land, 155, 161, 164 Waste lands, 152
+Waste land, 155, 161, 164
+Waste lands, 152
 
 Watch chains, 285, 333; springs,
 303
@@ -12978,23 +13679,49 @@ Water, 318, 326; frame, 220, 229, 232, 235, 253; mills, 194; power, 217, 253, 26
 39, 40, 194, 305, 312, 325
 Waterways, see Inland Navigation.
 
-Watford, 425 note Watkinson, — , 455 and note Watt, James, 107, 233, 250, 285,
+Watford, 425 note
+Watkinson, — , 455 and note
+Watt, James, 107, 233, 250, 285,
 301, 305, 308, 310, 316, 318, 325,
 328, 329, 335, 377, 386, 388, 400,
-433 and note, 476, 487 Wealth, 28, 47, 48 Wear, bridge at, 315 Weavers, 58, 59, 71, 204, 207, 212,
+433 and note, 476, 487
+Wealth, 28, 47, 48
+Wear, bridge at, 315
+Weavers, 58, 59, 71, 204, 207, 212,
 219, 220, 244, 247, 252, 346, 428,
-433, 435, 454, 457, 464 note, 474 Weaving mill, 247 Weaving and spinning, 213, 221,
+433, 435, 454, 457, 464 note, 474
+Weaving mill, 247
+Weaving and spinning, 213, 221,
 222, 239
 
-Wedgwood, Josiah, 40, 333, 385, 386, 387, 391 ff., 399, 400, 405, 411, 437, 438, 463 note, 477 Wednesbury, 281, 295, 321 Wellesley, Arthur, 100 Wesley, John, 476 West Indies, 101, 110, 205 West Riding, 90, 269 Wheat, 178; prices, 437, 438 Wheels, 316; treadle, 329 and note ;
+Wedgwood, Josiah, 40, 333, 385,
+386, 387, 391 ff., 399, 400, 405,
+411, 437, 438, 463 note, 477
+Wednesbury, 281, 295, 321
+Wellesley, Arthur, 100
+Wesley, John, 476
+West Indies, 101, 110, 205
+West Riding, 90, 269
+Wheat, 178; prices, 437, 438
+Wheels, 316; treadle, 329 and note ;
 
-water, 39, 40, 194, 305, 312, 325 Wheelwrights, 180 Whipping, 443 Whitaker, John, 366 Whitbread, Samuel, 341 note; 457 note, 467, 470, 471
+water, 39, 40, 194, 305, 312, 325
+Wheelwrights, 180
+Whipping, 443
+Whitaker, John, 366
+Whitbread, Samuel, 341 note; 457
+note, 467, 470, 471
 
 538
 
 INDEX
 
-Whitehaven, 295 Whitney, Elias, 251 Wig making, 226 Wigan, 110, 368 Wight, Isle of, 158 Wilberforce, William, 458, 476,
+Whitehaven, 295
+Whitney, Elias, 251
+Wig making, 226
+Wigan, 110, 368
+Wight, Isle of, 158
+Wilberforce, William, 458, 476,
 483
 
 Wilkinson, Isaac, 307, 313, 314
@@ -13018,9 +13745,13 @@ Wolverhampton, 281, 433; Canal,
 
 Women-workers, 70, 83, 208, 218,
 244, 420, 436
-Wood, William, 295, 296 Wood, 110, 316
+Wood, William, 295, 296
+Wood, 110, 316
 
-Woods ancf forests, exploited, 287 Wool, 44, 47; carding, 58, 64; combers and combing, 67, 79, 274, 432, 435, 457; exporting, a felony, 89; Irish, 108, 110; purchase, 64; smuggling, 268 Woollen industry, 33, 49, 85 ff.,
+Woods ancf forests, exploited, 287
+Wool, 44, 47; carding, 58, 64;
+combers and combing, 67, 79, 274, 432, 435, 457; exporting, a felony, 89; Irish, 108, 110; purchase, 64; smuggling, 268
+Woollen industry, 33, 49, 85 ff.,
 136, 204, 223, 342, 378, 414
 Woollen stuffs, 86, 87, 100, 106,
 201
@@ -13033,7 +13764,11 @@ Worcester, Marquess of, 319 and
 
 note
 
-Worcester Canal, 371 Worcestershire, 288 Workers’ Association, 452 Workhouse, 442 ff., 446 Working hours and conditions, 72, 384, 385 and note, 421 and note, 423 and note , 427, 465, 479,
+Worcester Canal, 371
+Worcestershire, 288
+Workers’ Association, 452
+Workhouse, 442 ff., 446
+Working hours and conditions, 72, 384, 385 and note, 421 and note, 423 and note , 427, 465, 479,
 483, 486
 
 Workmen’s Combination Bill, 458;
@@ -13046,7 +13781,9 @@ note
 Worsted, export of, 106; industry,
 274
 
-Wright’s Bank, 228 Wyatt, Charles, 213 note, 214 Wyatt, John, 213 ff., 227, 228, 239,
+Wright’s Bank, 228
+Wyatt, Charles, 213 note, 214
+Wyatt, John, 213 ff., 227, 228, 239,
 240, 487
 
 Yardland, 150

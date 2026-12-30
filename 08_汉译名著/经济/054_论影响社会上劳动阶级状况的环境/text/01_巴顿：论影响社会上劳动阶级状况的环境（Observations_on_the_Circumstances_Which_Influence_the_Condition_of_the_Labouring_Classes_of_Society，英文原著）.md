@@ -90,7 +90,8 @@ EFFECT  OF  INCREASING  WEALTH
 
 wise  have  earned  by  his  crwn  industry,  the  money bestowed  on  the  pauper ; as  long-  as  the  amount  of the  funds  remains  the  same,  the  effect  of  a compulsory distribution  would  not  be  such  as  materially to  alter  the  number  of  labourers  employed  : but there  are  many  modes  by  which  the  compulsory application,  under  the  provisions  of  a statute,  of the  funds  which  provide  the  maintenance  of  labour, would  tend  most  materially  to  place  the  labouring classes  in  a much  worse  condition  than  that  in which  they  would  otherwise  be  situated.”
 
-“ An  increased  demand  for  labour  is  the only  means  by  which  the  wages  of  labour  can  ever be  raised  ; and  there  is  nothing  which  can  increase the  demand,  but  the  increase  of  the  wealth  by which  labour  is  supported  ; if  therefore  the  compulsory application  of  any  part  of  this  wealth,  tends (as  it  always  must  tend)  to  employ  the  portion it  distributes  less  profitably  than  it  would  have been  if  left  to  the  interested  superintendence  of  its owners,  it  cannot  fail,  by  thus  diminishing  the  funds which  would  otherwise  have  been  applicable  to  the maintenance  of  labour,  to  place  the  whole  body  of labourers  in  a worse  situation,  than  that  in  which they  would  otherwise  have  been  placed.”*
+“ An  increased  demand  for  labour  is  the only  means  by  which  the  wages  of  labour  can  ever be  raised  ; and  there  is  nothing  which  can  increase the  demand,  but  the  increase  of  the  wealth  by which  labour  is  supported  ; if  therefore  the  compulsory application  of  any  part  of  this  wealth,  tends
+(as  it  always  must  tend)  to  employ  the  portion it  distributes  less  profitably  than  it  would  have been  if  left  to  the  interested  superintendence  of  its owners,  it  cannot  fail,  by  thus  diminishing  the  funds which  would  otherwise  have  been  applicable  to  the maintenance  of  labour,  to  place  the  whole  body  of labourers  in  a worse  situation,  than  that  in  which they  would  otherwise  have  been  placed.”*
 
 “ If  the  demand  for  labour  increases  faster
 
@@ -100,7 +101,8 @@ ON  THE  CONDITION  OF  THE  POOR.  7
 
 than  the  supply,  high  wag-os  are  the  natural  result ; — labourers  are  enabled  to  provide  better  for  their children  ; a larger  proportion  of  those  born  are reared  ; — the  burden,  too,  of  a large  family  is  rendered lighter;  and  in  this  manner  the  marriage and  multiplication  of  labourers  are  encouraged, and  an  increasing  supply  is  enabled  to  follow  an increased  demand.  If,  on  the  contrary,  the  waste or  diminution  of  wealth  should  reduce  the  demand for  labour,  wages  must  inevitably  fall,  and  the comforts  of  the  labourer  will  be  diminished,  the marriage  and  multiplication  discouraged  until  the supply  is  gradually  adapted  to  the  reduced  demand.”*—
 
-It  has  appeared  to  me,  that  this  reasoning  is not  confirmed  by  the  testimony  of  experience — There  are  facts  which  seem  to  indicate  that  at  certain periods  of  our  history,  the  progress  of  population by  no  means  coresponded  with  the  accumulation of  wealth.  One  of  these  periods  occurs about  the  reign  of  Hen.  VIII.  when  the  happy termination  of  the  contests  between  two  rival houses,  the  decline  of  feudal  oppression,  the  dawn of  commerce  and  arts,  with  the  frugal  and  pacific temper  of  the  preceding  reign,  present  a concurrence of  circumstances  peculiarly  favourable  to  the improvement  of  the  national  resources.  Yet  at  no
+It  has  appeared  to  me,  that  this  reasoning  is not  confirmed  by  the  testimony  of  experience —
+There  are  facts  which  seem  to  indicate  that  at  certain periods  of  our  history,  the  progress  of  population by  no  means  coresponded  with  the  accumulation of  wealth.  One  of  these  periods  occurs about  the  reign  of  Hen.  VIII.  when  the  happy termination  of  the  contests  between  two  rival houses,  the  decline  of  feudal  oppression,  the  dawn of  commerce  and  arts,  with  the  frugal  and  pacific temper  of  the  preceding  reign,  present  a concurrence of  circumstances  peculiarly  favourable  to  the improvement  of  the  national  resources.  Yet  at  no
 
 * Report,  p.  3$.
 
@@ -114,7 +116,8 @@ Other  acts  might  be  referred  to,  containing similar  complaints  with  reg
 VII.  c.  19.  is  as  follows  : — “ The  King  remembreth  that  great  inconveniences  daily  doe  increase
 
 * See  26th  Hen.  VIII.  c.  S.  and  9.— 27th  Hen.  VIIL
-c.  1.  and  22. — 32nd  Hen.  VIII.  c.  18.  and  19,— 33rd Hen.  VIII.  c.  36.— 35th  Hen.  VIII.  c.  4.
+c.  1.  and  22. — 32nd  Hen.  VIII.  c.  18.  and  19,— 33rd
+Hen.  VIII.  c.  36.— 35th  Hen.  VIII.  c.  4.
 
 ■J*  See  4th  Hen.  VII.  c.  16.— 6th  Hen.  VIII.  c.  5,— 7th  Hen.  VIII.  c.  1.
 
@@ -165,7 +168,8 @@ WEALTH  ON  POPULATION.
 whole.  Adopting  this  estimate,  it  will  be  found that  the  annual  increase  at  the  beginning  of  the last  century,  amounted  to  about  6,400  persons, which,  according  to  Euler’s  table,*  would  double the  population  in  600  years  nearly.  At  the  present rate  of  increase  it  doubles  in  55  years.
 
 3.  In  the  year  1688,  the  population  if
-England  and  Wales  was  computed  by  Gregory King,  from  the  number  of  houses,  at  five  millions and  a half.  There  is  reason  to  believe  this  computation was  pretty  accurately  made ; at  any  rate it  could  scarcely  err  on  the  side  of  excess. — Now the  population  in  1780  is  put  down  by  Mr.  Malthus at  7,700,000.  In  ninety-two  years  then  it  had  increased 2,200,000 — in  the  succeeding  thirty  years it  increased  something  more  than  2,700,000.  But of  this  first  increase  of  2,200,000  there  is  every probability,  that  the  far  greater  part  took  place from  1750  to  1 780,  In  1 750  the  number  of  births was  185,816,  which,  multiplied  by  30,  the  proportion that  has  been  found  to  prevail  in  later  years, gives  5,574,480,  for  the  whole  population.  It would  seem  then  that  the  people  of  this  country has  increased  only  74,000  during  a period  of  62
+England  and  Wales  was  computed  by  Gregory
+King,  from  the  number  of  houses,  at  five  millions and  a half.  There  is  reason  to  believe  this  computation was  pretty  accurately  made ; at  any  rate it  could  scarcely  err  on  the  side  of  excess. — Now the  population  in  1780  is  put  down  by  Mr.  Malthus at  7,700,000.  In  ninety-two  years  then  it  had  increased 2,200,000 — in  the  succeeding  thirty  years it  increased  something  more  than  2,700,000.  But of  this  first  increase  of  2,200,000  there  is  every probability,  that  the  far  greater  part  took  place from  1750  to  1 780,  In  1 750  the  number  of  births was  185,816,  which,  multiplied  by  30,  the  proportion that  has  been  found  to  prevail  in  later  years, gives  5,574,480,  for  the  whole  population.  It would  seem  then  that  the  people  of  this  country has  increased  only  74,000  during  a period  of  62
 
 * Given  in  the  Essay  on  Population,  B.  2.  c.  9.  Dr.
 Smith  says,  that  in  Great  Britain  the  population  is  not  supposed to  double  in  less  than  500  years.  Sir  W,  Petty  calculated the  period  of  doubling  at  360  years.
@@ -177,7 +181,8 @@ EFFECT  OF  INCREASING  WEALTH
 years.  It  is  probable,  however,  that  one  in  thirty is  too  high  a proportion  to  assume.  When  population is  nearly  at  a stand,  the  proportion  of  births cannot  of  course  be  so  great  as  when  it  is  rapidly increasing.  If  we  take  the  births  at  one  in  thirtytwo,  instead  of  one  in  thirty,  the  number  of  inhabitants in  1750  will  be  5,946,000,  making  an  increase of  since  the  revolution  of  446,000,  or  7,200 per  annum,  which  agrees  pretty  nearly  with  the former  computation.
 
 At  the  lowest  estimate,  then,  it  can  scarcely be  doubted  that  the  progress  of  population  of  late years  has  been  ten  times  more  rapid  than  a century ago.  Yet  it  is  impossible  to  believe,  that  the accumulation  of  capital  has  been  ten  times  greater.
-The  state  of  this  country,  from  the  peace  of Utrecht,  to  the  declaration  of  war  in  1757,  was certainly  more  favourable  to  the  increase  of  wealth than  during  the  late  very  expensive  contest.  Were any  proof  of  this  wanting,  it  is  to  be  found  in  the fall  of  the  market  rate  of  interest  during  the  former period  from  six  to  three  per  cent,  and  its  rise during  the  latter  period  from  three,  to  eight  or  ten per  cent.
+The  state  of  this  country,  from  the  peace  of
+Utrecht,  to  the  declaration  of  war  in  1757,  was certainly  more  favourable  to  the  increase  of  wealth than  during  the  late  very  expensive  contest.  Were any  proof  of  this  wanting,  it  is  to  be  found  in  the fall  of  the  market  rate  of  interest  during  the  former period  from  six  to  three  per  cent,  and  its  rise during  the  latter  period  from  three,  to  eight  or  ten per  cent.
 
 As  the  doctrine  that  the  progress  of  population is  measured  by  the  increase  of  wealth  does pot  appear  to  be  true  in  fact,  so  on  the  other  hand it  seems  to  me  not  consistent  with  sound  reason-
 
@@ -231,7 +236,8 @@ would  aim  at  performing-  every  thing  by  machinery, rather  than  by  manu
 
 If  the  supply  of  labour  were  incapable  of being  increased,  a much  larger  part  of  the  annual savings  of  the  community  would  be  devoted  to  increase fixed,  than  circulating  capital.  For  in  this case  every  increase  of  circulating  capital  would proportionally  increase  the  labourer’s  share  in  the produce  of  his  own  industry,  at  the  expence  of  his employer ; since  the  larger  the  sum  applicable  to the  payment  of  wages  among  a fixed  number  of workmen,  the  greater  the  share  of  each  individual.
 
-It  seems  to  have  been  the  opinion  of  Adam Smith,  that  the  employer  of  labour  is  able  to  indemnify himself,  when  an  advance  takes  place  in the  rate  of  wages,  by  raising  the  price  of  his  commodity. But  Mr.  Ricardo  has  lately  shewn,  that  a rise  of  wages  cannot  possibly  raise  prices.  The price  of  any  commodity  is  merely  an  expression  of the  quantity  of  money  for  which  it  exchanges.
+It  seems  to  have  been  the  opinion  of  Adam
+Smith,  that  the  employer  of  labour  is  able  to  indemnify himself,  when  an  advance  takes  place  in the  rate  of  wages,  by  raising  the  price  of  his  commodity. But  Mr.  Ricardo  has  lately  shewn,  that  a rise  of  wages  cannot  possibly  raise  prices.  The price  of  any  commodity  is  merely  an  expression  of the  quantity  of  money  for  which  it  exchanges.
 Now  gold  and  silver  require  labour  to  raise  them from  the  mine,  and  bring  them  to  market ; a rise
 
 ON  THE  DEMAND  FOR  LABOUR.  19
@@ -250,7 +256,8 @@ So  far  however  is  the  supply  of  labour  from being1  taken  as  a fixed  
 
 * Wealth  of  Nations,  Vol.  1.  p.  121,  122.
 
-f Let  the  annual  number  of  births  in  England  and Wales  be  301,000 — one  seventh  of  this  number  is  43,000.
+f Let  the  annual  number  of  births  in  England  and
+Wales  be  301,000 — one  seventh  of  this  number  is  43,000.
 
 OF  WAGES  ON  POPULATION.
 
@@ -280,7 +287,8 @@ mong  the  indispensable  necessaries  of  life,  he  too often  contents  himse
 We  have  no  direct  evidence  of  the  effect  of a rise  of  wages  on  the  rate  of  mortality — but  the indirect  evidence  which  our  registers  do  afford  is altogether  unfavourable  to  Adam  Smith’s  doctrine.
 They  exhibit  an  uniform  decrease  of  mortality during  the  last  seventy  or  eighty  years,  even  in those  districts  where  the  real  wages  of  labour  have been  as  uniformly  falling  during  the  whole  of  that
 
-The  tardiness  with  which  the  supply  of  labour accommodates  itself  to  a change  in  the  demand, is  remarkably  exemplified  in  the  present state  of  the  parishes  of  Halsted,  Bocking,  and Coggeshall.  About  thirty  years  ago  these  parishes enjoyed  a flourishing  woollen  manufactory, which  in  the  year  1800  almost  entirely  ceased ; the  workmen  to  whom  this  manufactory  had  given employment  became  in  consequence  dependent on  the  parish.  Out  of  803  families  in  the  parish of  Halsted,  no  less  than  434  are  paupers.
+The  tardiness  with  which  the  supply  of  labour accommodates  itself  to  a change  in  the  demand, is  remarkably  exemplified  in  the  present state  of  the  parishes  of  Halsted,  Bocking,  and
+Coggeshall.  About  thirty  years  ago  these  parishes enjoyed  a flourishing  woollen  manufactory, which  in  the  year  1800  almost  entirely  ceased ; the  workmen  to  whom  this  manufactory  had  given employment  became  in  consequence  dependent on  the  parish.  Out  of  803  families  in  the  parish of  Halsted,  no  less  than  434  are  paupers.
 So  little  effect,  however,  has  the  want  of  employment produced  in  diminishing  the  population, that  it  is  calculated  the  inhabitants  are,  within
 
 OF  WAGES  ON  POPULATION.
@@ -397,7 +405,9 @@ Od....
 
 60
 
-The  price  of  labour  in  the  two  first  periods  is  from Mr.  A.  Young’s  Farmer’s  Tours. — The  third  and fifth  from  Communications  to  the  Board  of  Agriculture.*— The  fourth  from  Sir  F.  Eden  On  the State  of  the  Poor.f  The  price  of  wheat  is  taken from  the  Windsor  Returns. —
+The  price  of  labour  in  the  two  first  periods  is  from
+Mr.  A.  Young’s  Farmer’s  Tours. — The  third  and fifth  from  Communications  to  the  Board  of  Agriculture.*— The  fourth  from  Sir  F.  Eden  On  the
+State  of  the  Poor.f  The  price  of  wheat  is  taken from  the  Windsor  Returns. —
 
 A rise  of  wages,  of  itself,  then,  never  increases the  labouring  population  ; — a fall  of  wages may  sometimes  increase  it  very  rapidly.  Suppose that  the  English  poor  should  experience  such  a change  in  their  habits  as  to  be  content  with  a mud cabin  and  potatoes,  like  the  Irish ; can  it  be doubted  that  the  employers  of  labour  would  be willing  and  desirous  to  engage  more  hands,  when wages  should  be  reduced  in  proportion  to  the  diminished expence  of  maintenance?  Every  young man  who  had  attained  to  a tolerable  proficiency  in
 
@@ -425,7 +435,8 @@ Mr.  Malthus  has,  in  one  part  of  his  late  edition of  the  Essay  on  Po
 
 OT  WAGES  ON  POPULATION.  29
 
--which  it  is  accompanied, — that  on  this  account  the progress  of  population  does  not  appear  to  be  always regulated  by  the  real  wages  of  labour, — and  that in  fact,  population  did  not  increase  by  any  means so  fast  from  1735  to  1755,  when  a day’s  labour would  purchase  a peck  of  wheat,  as  from  1790  to 1811,  when  it  would  not  purchase  quite  so  much.* The  extent  of  the  fall  in  wages  is  here  evidently under-rated : it  has  been  seen  that  fall  between 1750  and  1803  was  equal  to  forty  per  cent.
+-which  it  is  accompanied, — that  on  this  account  the progress  of  population  does  not  appear  to  be  always regulated  by  the  real  wages  of  labour, — and  that in  fact,  population  did  not  increase  by  any  means so  fast  from  1735  to  1755,  when  a day’s  labour would  purchase  a peck  of  wheat,  as  from  1790  to 1811,  when  it  would  not  purchase  quite  so  much.*
+The  extent  of  the  fall  in  wages  is  here  evidently under-rated : it  has  been  seen  that  fall  between 1750  and  1803  was  equal  to  forty  per  cent.
 
 *T
 
@@ -437,7 +448,8 @@ The  remarkable  increase  of  population  which has  taken  place,  not  only  
 
 30  EFFECT  OF  A FALL  IN  THE  VALUE
 
-this  is  precisely  the  state  of  things  most  favourable to  the  increase  of  people.  That  a fall  in  the  value of  money  lowers  the  recompense  of  labour  has  been incidentally  pointed  out  by  several  late  writers.  The Bullion  Committee,  adverting  to  various  ill  effects flowing  from  an  excessive  issue  of  paper,  represent, as  the  most  important  of  them  all,  the  tendency  of such  an  operation  to  depress  the  condition  of  country labourers.*  Mr.  Malthus  observes,  that  “ the  discovery of  the  mines  of  America,  during  the  time  that it  raised  the  price  of  corn  between  three  and  four times,  did  not  nearly  so  much  as  double  the  price  of labour.”  f This  had  been  before  noticed  by  a writer in  the  Edinburgh  Review.  J And  we  have  seen  that a similar  peculiarity  has  marked  the  progress  of  that second  depreciation  in  the  value  of  the  precious metals  commencing  about  the  accession  of  the present  king  ; for  while  corn  has  risen  about  threefold, labour  has  not  quite  doubled  in  price.
+this  is  precisely  the  state  of  things  most  favourable to  the  increase  of  people.  That  a fall  in  the  value of  money  lowers  the  recompense  of  labour  has  been incidentally  pointed  out  by  several  late  writers.  The
+Bullion  Committee,  adverting  to  various  ill  effects flowing  from  an  excessive  issue  of  paper,  represent, as  the  most  important  of  them  all,  the  tendency  of such  an  operation  to  depress  the  condition  of  country labourers.*  Mr.  Malthus  observes,  that  “ the  discovery of  the  mines  of  America,  during  the  time  that it  raised  the  price  of  corn  between  three  and  four times,  did  not  nearly  so  much  as  double  the  price  of labour.”  f This  had  been  before  noticed  by  a writer in  the  Edinburgh  Review.  J And  we  have  seen  that a similar  peculiarity  has  marked  the  progress  of  that second  depreciation  in  the  value  of  the  precious metals  commencing  about  the  accession  of  the present  king  ; for  while  corn  has  risen  about  threefold, labour  has  not  quite  doubled  in  price.
 
 It  is  not  necessary  to  shew  why  a fall  in  the value  of  money  operates  thus  unfavourably  on  the condition  of  the  labourer,  in  order  to  prove  that  an influx  of  money  stimulates  population.  The  fact, as  pointed  out  in  the  passages  just  referred  to,  rests on  the  evidence  of  history  ; and  has  not,  indeed,  so far  as  I am  aware,  been  called  in  question.  But
 
@@ -450,21 +462,25 @@ OF  MONEY  ON  POPULATION.
 
 as  the  subject  is  highly  curious,  it  may  be  interesting to  enquire  for  what  reason  wages  do  not  rise  in equal  proportion  with  commodities.
 
-If,  through  the  increased  productiveness  of the  mines,  Spain  is  enabled  to  purchase  more  of  our manufactured  commodities,  the  increased  demand for  these  commodities  of  course  raises  their  price : — Now  this  advance  of  price  does  not  proportionally raise  wages,  because  circulating  capital  cannot  be suddenly  increased  in  any  considerable  degree.
+If,  through  the  increased  productiveness  of the  mines,  Spain  is  enabled  to  purchase  more  of  our manufactured  commodities,  the  increased  demand for  these  commodities  of  course  raises  their  price : —
+Now  this  advance  of  price  does  not  proportionally raise  wages,  because  circulating  capital  cannot  be suddenly  increased  in  any  considerable  degree.
 Fixed  capital  can  never  be  converted  into  circulating capital.  The  manufacturer  can  only  increase his  circulating  capital  by  adding  thereto  his future  savings ; that  is,  by  employing  those  savings in  hiring  additional  hands ; now,  as  the  demand for  labour  absolutely  depends  on  the  amount  of  the revenue  and  circulating  capital  of  the  community, that  demand  can  of  course  increase  only  in  a slow degree.  The  price  of  commodities  intended  for home  consumption,  (of  corn  for  instance,)  does  not immediately  rise  in  consequence  of  an  influx  of money ; but  as  the  rate  of  profit  in  agricultural employments  is  thus  depressed  below  the  rate  of profit  in  manufactures,  capital  will  gradually  be withdrawn  from  the  former  to  the  latter  : thus
 
 all  capital  comes  to  yield  higher  profits  than  formeily,  and  a rise  ol  profits  is  always  equivalent  to a fall  of  wages.
 
 32  EFFECT  OF  A FALL  IN  THE  VALUE
 
-This,  it  will  be  said,  perhaps,  is  merely the  repetition  of  a principle  laid  down  by  Adam Smith  in  the  9th  chapter  of  the  Wealth  of Nations,  that  an  extension  of  trade  may  sometimes raise  profits  even  in  a country  fast  advancing  in the  acquisition  of  riches*  But  it  appears  to  me that  the  importation  of  gold  and  silver  is  the  only branch  of  trade  which  raises  profits.  For  the  amount of  the  trade  that  we  carry  on  with  other  countries is  limited  by  our  demand  for  their  productions.  If we  export  more  broadcloth  to  France,  we  must take  more  wine  and  brandy  in  return  ; — the  question then  recurs,  have  we  a demand  for  more  wine and  brandy  ? — If  we  import  double  the  quantity  of those  commodities,  their  price  will  fall  one-half ; — will  this  reduced  price  repay  the  cost  of  production ? But  the  precious  metals  never  fall,  like other  commodities,  in  proportion  to  their  increased quantity ; at  least  not  until  after  the  lapse  of  so  many years  as  may  be  sufficient  to  terminate  all  existing contracts.  A fall  in  the  value  of  those  metals  is equivalent  to  a rise  in  that  of  all  other  commodities, labour  included.  Now  unless  an  importation  which doubles  the  amount  of  gold  and  silver  doubles  also the  demand  for  labour,  it  cannot  double  its  price.
+This,  it  will  be  said,  perhaps,  is  merely the  repetition  of  a principle  laid  down  by  Adam
+Smith  in  the  9th  chapter  of  the  Wealth  of
+Nations,  that  an  extension  of  trade  may  sometimes raise  profits  even  in  a country  fast  advancing  in the  acquisition  of  riches*  But  it  appears  to  me that  the  importation  of  gold  and  silver  is  the  only branch  of  trade  which  raises  profits.  For  the  amount of  the  trade  that  we  carry  on  with  other  countries is  limited  by  our  demand  for  their  productions.  If we  export  more  broadcloth  to  France,  we  must take  more  wine  and  brandy  in  return  ; — the  question then  recurs,  have  we  a demand  for  more  wine and  brandy  ? — If  we  import  double  the  quantity  of those  commodities,  their  price  will  fall  one-half ; — will  this  reduced  price  repay  the  cost  of  production ? But  the  precious  metals  never  fall,  like other  commodities,  in  proportion  to  their  increased quantity ; at  least  not  until  after  the  lapse  of  so  many years  as  may  be  sufficient  to  terminate  all  existing contracts.  A fall  in  the  value  of  those  metals  is equivalent  to  a rise  in  that  of  all  other  commodities, labour  included.  Now  unless  an  importation  which doubles  the  amount  of  gold  and  silver  doubles  also the  demand  for  labour,  it  cannot  double  its  price.
 And  that  it  does  not,  in  the  first  instance,  increase the  demand  in  that  proportion,  may  appear  from considering  how  small  the  value  of  the  money  circulating in  any  country  is,  compared  with  the
 
 OF  MONEY  ON  POPULATION.
 
 33
 
-amount  of  its  annual  revenues  and  circulating capital.  The  demand  for  labour,  says  Adam Smith,  is  in  proportion  to  the  joint  amount  of capital  and  revenue.*  Suppose  then  the  revenue and  circulating  capital  of  a nation  are  together equal  to  four  hundred  millions  sterling,  and  the gold  and  silver  in  circulation  equal  to  forty  millions : let  this  last  be  increased  by  importation  to sixty  millions  : labour  will  not  rise  as  60  to  40,  but as  420  to  400  ; not  fifty  per  cent,  but  five  per  cent.
+amount  of  its  annual  revenues  and  circulating capital.  The  demand  for  labour,  says  Adam
+Smith,  is  in  proportion  to  the  joint  amount  of capital  and  revenue.*  Suppose  then  the  revenue and  circulating  capital  of  a nation  are  together equal  to  four  hundred  millions  sterling,  and  the gold  and  silver  in  circulation  equal  to  forty  millions : let  this  last  be  increased  by  importation  to sixty  millions  : labour  will  not  rise  as  60  to  40,  but as  420  to  400  ; not  fifty  per  cent,  but  five  per  cent.
 Imagine  for  a moment  that  wages  did  advance  fifty per  cent,  the  funds  destined  for  the  maintenance of  labour  remaining  just  what  they  were  before, only  excepting  those  belonging  to  the  particular merchants  or  manufacturers  who  have  exported broadcloth  or  other  goods  to  Spain  in  return  for the  g’old  and  silver  imported  ; the  wealth  of  these persons  is  increased,  we  will  admit,  by  twenty millions.  If  then  the  price  of  labour  should  advance fifty  per  cent,  all  other  persons,  excepting those  merchants  or  manufacturers,  must  retrench the  number  of  hands  in  their  employ  one-third.
 The  wealth  of  those  merchants  is  undoubtedly increased  fifty  per  cent,  for  they  sent  out  broadcloth to  the  value  of  forty  millions,  and  received in  return  gold  and  silver  to  the  value  of  sixtv  millions. Those  persons  can  therefore  purchase  just
 
@@ -555,7 +571,9 @@ OF  WAGES  ON  POFUEATION.
 
 41
 
-operations;  and  great  opulence  is  proved,  by  the example  of  Britain,  to  be  rather  an  incitement  than a discouragement  to  industry.  It  seems  more rational  to  conclude  that  the  influx  of  the  precious metals,  which  at  first,  depressed  their  value  in  Spain more  than  in  the  surrounding  states,  w as  succeeded by  a change  in  the  opposite  direction  as  these countries  gradually  improved, — and  that  this  change proved  ruinous. — By  an  account  preserved  in  the Beport  of  the  Bullion  Committee  * of  the  prices  of corn  in  Spain  since  1675,  it  appears  that  a progressive, though  irregular,  fall  took  place  from  that period  till  near  the  middle  of  the  last  century,  after which  prices  began  to  rise  in  all  European  countries. Had  we  any  records  of  an  earlier  date,  it would,  in  all  probability,  be  found  that  the  fall commenced  as  early  as  the  reign  of  Ferdinand  and Isabella ; — now  Laborde  informs  us  that  the  popu-
+operations;  and  great  opulence  is  proved,  by  the example  of  Britain,  to  be  rather  an  incitement  than a discouragement  to  industry.  It  seems  more rational  to  conclude  that  the  influx  of  the  precious metals,  which  at  first,  depressed  their  value  in  Spain more  than  in  the  surrounding  states,  w as  succeeded by  a change  in  the  opposite  direction  as  these countries  gradually  improved, — and  that  this  change proved  ruinous. — By  an  account  preserved  in  the
+Beport  of  the  Bullion  Committee  * of  the  prices  of corn  in  Spain  since  1675,  it  appears  that  a progressive, though  irregular,  fall  took  place  from  that period  till  near  the  middle  of  the  last  century,  after which  prices  began  to  rise  in  all  European  countries. Had  we  any  records  of  an  earlier  date,  it would,  in  all  probability,  be  found  that  the  fall commenced  as  early  as  the  reign  of  Ferdinand  and
+Isabella ; — now  Laborde  informs  us  that  the  popu-
 
 lation of  Spain  at  that  period  was 15,000,000
 
@@ -615,7 +633,8 @@ million  sterling"  against  Great  Britain.*  The exchanges  with  foreign  cou
 
 In  1796  the  pressure  of  two  loans,  far  exceeding in  amount  what  had  ever  been  raised  before  in one  year,  was  greatly  enhanced  by  the  failure  of the  preceding  harvest,  which  compelled  us  to  import a large  quantity  of  foreign  corn  for  the  subsistence of  the  people.  The  exchange  varied  from 4 to  6 per  cent  below  par  during  the  years  1795 and  1796.  The  demand  for  specie  which  ensued, and  the  consequences  which  resulted  from  it,  are well  known.
 
-The  recurrence  of  similar  circumstances  in 1809,  seems  to  have  arisen  from  the  confiscation  of British  property  on  the  Continent,  to  a very  large amount, — the  loss  of  this  property  operating  precisely in  the  same  manner  as  an  increase  of  expenditure. The  result,  with  regard  to  the  demand  for specie,  was  exactly  like  that  of  an  unfavourable
+The  recurrence  of  similar  circumstances  in 1809,  seems  to  have  arisen  from  the  confiscation  of
+British  property  on  the  Continent,  to  a very  large amount, — the  loss  of  this  property  operating  precisely in  the  same  manner  as  an  increase  of  expenditure. The  result,  with  regard  to  the  demand  for specie,  was  exactly  like  that  of  an  unfavourable
 
 * Report  of  the  Secret  Committee  of  the  House  of
 Lords  in  1797 — Appendix,  40.
@@ -639,7 +658,9 @@ ON  THE  PRICES  OF  COMMODITIES.  47
 tion  tends  to  raise  the  price  of  subsistence.  This enquiry  presents  considerable  difficulties,  not  so much  from  its  natural  obscurity,  as  from  the  vague notions  often  put  forth  on  the  subject  of  taxation.
 That  the  high  price  of  corn  during  the  late  war arose  from  this  cause,  appears  to  me  an  opinion  so groundless,  that  were  it  not  sanctioned  by  names of  great  and  well-founded  respectability,  it  would seem  scarcely  worth  combating.
 
-“ Three  circumstances,”  says  Mr.  Arthur Young,  in  his  examination  before  the  Committee of  the  House  of  Commons  on  the  Corn  Laws, “ have  contributed  very  materially  to  raise  the price  of  corn  ; these  are  the  increase  of  population, taxes,  and  national  wealth,  as  marked  by  the commerce  of  the  kingdom  : if  we  compare  these circumstances  for  the  21  years  from  1790  to  1810, with  23  years  immediately  before  1790,  we  shall find  the  increase  to  be,
+“ Three  circumstances,”  says  Mr.  Arthur
+Young,  in  his  examination  before  the  Committee of  the  House  of  Commons  on  the  Corn  Laws,
+“ have  contributed  very  materially  to  raise  the price  of  corn  ; these  are  the  increase  of  population, taxes,  and  national  wealth,  as  marked  by  the commerce  of  the  kingdom  : if  we  compare  these circumstances  for  the  21  years  from  1790  to  1810, with  23  years  immediately  before  1790,  we  shall find  the  increase  to  be,
 
 In  population 271.
 
@@ -657,7 +678,8 @@ EFFECT  OF  TAXATION
 
 necessary  to  seek  for  other  causes  for  the  rise  in the  price  of  corn.”* * * §
 
-Now,  to  confine  the  question  at  present  to  the subject  of  taxation,  I must  remark,  in  the  first place,  that  this  doctrine  is  altogether  of  modern date.  None  of  our  writers  on  Political  Economy, previous  to  1792,  have  taught  that  taxation raises  the  price  of  corn, — Locke  f holds  that  taxes mostly  fall  on  the  land  ; that  is,  they  diminish the  landlord’s  share  of  the  produce ; in  which opinion  he  is  followed  by  the  economists  of France. — Hume  J calls  in  question  this  doctrine  : taxes  on  commodities,  he  thinks,  fall  on  the  consumer only  : he  does  not  appear  to  suppose  they affect  the  price  of  any  other  article  than  that on  which  the  tax  is  laid.  Adam  Smith  maintains that  taxes  on  necessaries,  such  as  salt,  leather, soap,  and  candles,  raise  the  price  of  labour; but  in  the  case  of  husbandry  labour,  he  says,  this rise  falls  on  the  landlord,  by  diminishing-  his  rent, and  therefore  does  not  raise  the  price  of  the  commodity produced.  § And  so  also  of  taxes  imposed on  the  profits  of  agricultural  capital,  he  expressly
+Now,  to  confine  the  question  at  present  to  the subject  of  taxation,  I must  remark,  in  the  first place,  that  this  doctrine  is  altogether  of  modern date.  None  of  our  writers  on  Political  Economy, previous  to  1792,  have  taught  that  taxation raises  the  price  of  corn, — Locke  f holds  that  taxes mostly  fall  on  the  land  ; that  is,  they  diminish the  landlord’s  share  of  the  produce ; in  which opinion  he  is  followed  by  the  economists  of
+France. — Hume  J calls  in  question  this  doctrine  : taxes  on  commodities,  he  thinks,  fall  on  the  consumer only  : he  does  not  appear  to  suppose  they affect  the  price  of  any  other  article  than  that on  which  the  tax  is  laid.  Adam  Smith  maintains that  taxes  on  necessaries,  such  as  salt,  leather, soap,  and  candles,  raise  the  price  of  labour; but  in  the  case  of  husbandry  labour,  he  says,  this rise  falls  on  the  landlord,  by  diminishing-  his  rent, and  therefore  does  not  raise  the  price  of  the  commodity produced.  § And  so  also  of  taxes  imposed on  the  profits  of  agricultural  capital,  he  expressly
 
 * Commons  Report  p.  172,  1 73.
 
@@ -671,7 +693,8 @@ ON  THE  PRICES  OF  COMMODITIES.  49
 
 says  the  final  payment  of  such  taxes  falls  on  the landlord.*
 
-I do  not  mean  to  say  that  because  the  modern opinion  differs  from  that  of  Locke,  Hume,  and Smith,  therefore  it  is  necessarily  wrong.  But  I do  not  remember  to  have  met  with  any  attempt  to controvert  their  arguments  ; and  if  we  have  nothing to  set  against  them  better  than  vague assumption,  it  must  be  admitted  that  the  received doctrine  rests  on  slender  foundation.
+I do  not  mean  to  say  that  because  the  modern opinion  differs  from  that  of  Locke,  Hume,  and
+Smith,  therefore  it  is  necessarily  wrong.  But  I do  not  remember  to  have  met  with  any  attempt  to controvert  their  arguments  ; and  if  we  have  nothing to  set  against  them  better  than  vague assumption,  it  must  be  admitted  that  the  received doctrine  rests  on  slender  foundation.
 
 This  doctrine  is  also  at  variance  with  fact.
 In  the  three  wars  preceding  that  which  broke  out in  1792,  the  average  price  of  corn  was  something lower  than  in  the  years  of  peace  immediately preceding  and  succeeding.  During  the  American war,  when  taxation  pressed  as  heavily,  perhaps,  on the  resources  of  the  country,  as  at  any  period during  the  last  hundred  years,  wheat  was  about ten  per  cent,  barley  and  oats  about  fifteen  per  cent lower  than  in  peace.
@@ -684,7 +707,8 @@ Mr.  Young,  and  those  who  think  with  him, seem  to  forget  that  gold  an
 
 EFFECT  OF  TAXATION
 
-annually  a certain  quantity  of  those  metals,  which we  purchase  from  the  possessors  of  the  mines  with articles  of  our  own  production.  If,  by  taxation,  or any  other  cause,  the  value  of  such  articles  should  be enhanced,  as  compared  with  gold  and  silver,  this exchange  of  our  goods  for  bullion  would  be  diminished, or  perhaps  entirely  cease.  If  our  broadcloth should  rise  from  30s.  to  40s.  per  yard,  the Brazilians  might  find  it  more  to  their  interest  to purchase  in  France  or  Germany  than  in  England.
+annually  a certain  quantity  of  those  metals,  which we  purchase  from  the  possessors  of  the  mines  with articles  of  our  own  production.  If,  by  taxation,  or any  other  cause,  the  value  of  such  articles  should  be enhanced,  as  compared  with  gold  and  silver,  this exchange  of  our  goods  for  bullion  would  be  diminished, or  perhaps  entirely  cease.  If  our  broadcloth should  rise  from  30s.  to  40s.  per  yard,  the
+Brazilians  might  find  it  more  to  their  interest  to purchase  in  France  or  Germany  than  in  England.
 But  the  consumption  of  gold  continuing,  and  the supply  being  cut  off,  it  would  inevitably  rise  in value ; that  is,  all  other  commodities,  being  measured in  gold,  would  appear  to  fall.  *
 
 On  attentive  scrutiny,  the  reason  may  perhaps be  apparent  why  corn  is  generally  lower  in war  than  in  peace.  The  necessity  of  resorting annually  to  loans  raises  the  rate  of  profit  on  circulating capital : now  corn  requires  less  circulating capital  for  its  production  than  manufactured  commodities : and  since  the  prices  of  goods,  taken collectively,  cannot  rise  while  the  amount  of  money remains  unchanged,  raw  produce  necessarily  falls in  proportion  as  manufactures  advance.
@@ -1029,7 +1053,8 @@ ON  THE  CONDITION  0,F  THE  POOR.
 As  some  persons  are  of  opinion  that  the  present want  of  demand  for  labour  arises  from  the  pressure of  taxation,  others  maintain  that  the  increased expenditure  of  government  during  the  war  gave an  extraordinary  stimulus  to  population,  and  that the  subsequerff  distress  is  owing  to  the  cessation  of that  expenditure. — These  two  doctrines,  if  the changes  in  our  circulating  medium  be  left  out  of the  question,  appear  to  me  equally  erroneous.
 
 If  we  enquire  how  a given  sum  operates  on the  demand  for  labour,  when  occupied  respectively in  maintaining  unproductive  or  productive  hands, we  shall  find  that,  in  the  first  instance,  it  always gives  employment  to  the  same  number  of  persons.
-The  whole  amount  of  the  circulating  capital  of  the nation  is  annually  expended  in  providing  subsistence for  the  labouring  class  of  the  community  •— if  converted  into  revenue,  it  still  continues  to  perform the  same  function,  with  only  this  difference, that  it  now  maintains  unproductive,  instead  of productive,  labourers.  It  would  seem,  then,  that Mr.  Maltlius  is  mistaken  in  supposing  “ the  conversion of  revenue  of  capital,  which  is  the  effect  of loans,  must  necessarily  increase  the  proportion  of demand  to  supply.”*
+The  whole  amount  of  the  circulating  capital  of  the nation  is  annually  expended  in  providing  subsistence for  the  labouring  class  of  the  community  •— if  converted  into  revenue,  it  still  continues  to  perform the  same  function,  with  only  this  difference, that  it  now  maintains  unproductive,  instead  of productive,  labourers.  It  would  seem,  then,  that
+Mr.  Maltlius  is  mistaken  in  supposing  “ the  conversion of  revenue  of  capital,  which  is  the  effect  of loans,  must  necessarily  increase  the  proportion  of demand  to  supply.”*
 
 * Additions  to  the  Essay  on  Population,  p.  67 .
 
@@ -1128,7 +1153,8 @@ Periods.
 
 Average  Population.
 
-Average  number  of Deaths.
+Average  number  of
+Deaths.
 
 Proportion.
 
@@ -1217,7 +1243,8 @@ Population.  of  Marriages.
 
 1805  to  1809  10,105,000  81,976  1 in  123  J T
 
-The  writer  of  a very  interesting  article  in  the Edinburgh  Review,  before  referred  to,  appears  to me  to  have  fallen  into  a singular  misapprehension.
+The  writer  of  a very  interesting  article  in  the
+Edinburgh  Review,  before  referred  to,  appears  to me  to  have  fallen  into  a singular  misapprehension.
 After  taking  great  pains  to  shew  that  a fall  in  the value  of  money  is  always  accompanied  by  a decline in  the  real  wages  of  labour,  he  suddenly changes  the  argument,  and  in  the  following  eloquent strain  of  indignation  lays  the  whole  blame on  the  poor  laws  : —
 
 “ A change  in  the  value  of  money,  similar to  what  happened  in  the  16th  century,  has  taken place  in  our  times.  The  precious  metals  have  been depreciated  throughout  Europe,  in  consequence  of the  increased  productiveness  of  the  American mines  during  the  last  40  years  \ and  in  our  own
@@ -1239,7 +1266,8 @@ EFFECT  OF  THE  POOR  RAWS
 
 that  we  are  not  prepared  to  say  in  what  manner  it can  or  ought  to  be  remedied.”  *
 
-If  the  poor  laws  have  any  influence  at  all  on the  rate  of  wages,  it  is  not,  I think,  by  encouraging marriage, f but  by  giving  a sort  of  monopoly,  or  at least  a right  of  pre-emption,  of  the  services  of  the Mbourer,  to  the  employers  of  labour  in  the  parish where  he  happens  to  be  settled. — Sir  F.  Eden mentions  a case  of  this  sort,  which  came  under  his personal  observation  in  the  year  1796. — A labourer, settled  in  one  parish,  and  working  in  another, applied  to  the  overseer  of  the  former  for  a certain weekly  allowance,  to  make  up  his  earnings  to  a scale  which  had  been  laid  down  by  the  magistrates.
+If  the  poor  laws  have  any  influence  at  all  on the  rate  of  wages,  it  is  not,  I think,  by  encouraging marriage, f but  by  giving  a sort  of  monopoly,  or  at least  a right  of  pre-emption,  of  the  services  of  the
+Mbourer,  to  the  employers  of  labour  in  the  parish where  he  happens  to  be  settled. — Sir  F.  Eden mentions  a case  of  this  sort,  which  came  under  his personal  observation  in  the  year  1796. — A labourer, settled  in  one  parish,  and  working  in  another, applied  to  the  overseer  of  the  former  for  a certain weekly  allowance,  to  make  up  his  earnings  to  a scale  which  had  been  laid  down  by  the  magistrates.
 
 * No.  43. — Art.  Guarinos  on  Poor  Laws,  p.  197,  198.
 
@@ -1293,7 +1321,10 @@ F
 
 ABOLITION  OF  THE
 
-hood  from  sickness,  accident,  or  old  age. — 4, Widows  and  orphans. — With  regard  to  the  two first  sets  of  allowances,  it  is  the  opinion  of  the Committee  of  the  House  of  Commons  that  they  do not  contribute  in  any  degree  to  increase  the  means of  subsistence  of  the  poor,  because  the  money  so disbursed  by  parishes  “ would  have  been  applied to  some  other  object  had  it  been  left  to  the  distribution of  the  original  owner ; and  however  applied , it  must  pass  into  the  hands  of  the  labouring  classes , either  in  the  form  of  wages,  or  of  parish  allowance But  if  it  be  true  that  whatever  is  laid  out  in  the formation  of  fixed  capital  ceases  to  find  employment for  the  labourer,  it  follows  that  the  argument of  the  Committee  is  unsound. — It  cannot  be  doubted that  the  wages  of  a a roundsman , for  instance, would  be  much  more  profitable  to  the  farmer  if employed  in  the  keep  of  an  additional  horse, — One of  the  witnesses  examined  by  the  Committee  says, that  the  money  paid  to  this  description  of  labourers is  considered  as  almost  entirely  unproductive.*  Of course,  therefore,  farmers  would  not  maintain  them unless  compelled  to  do  so.
+hood  from  sickness,  accident,  or  old  age. — 4,
+Widows  and  orphans. — With  regard  to  the  two first  sets  of  allowances,  it  is  the  opinion  of  the
+Committee  of  the  House  of  Commons  that  they  do not  contribute  in  any  degree  to  increase  the  means of  subsistence  of  the  poor,  because  the  money  so disbursed  by  parishes  “ would  have  been  applied to  some  other  object  had  it  been  left  to  the  distribution of  the  original  owner ; and  however  applied , it  must  pass  into  the  hands  of  the  labouring  classes , either  in  the  form  of  wages,  or  of  parish  allowance
+But  if  it  be  true  that  whatever  is  laid  out  in  the formation  of  fixed  capital  ceases  to  find  employment for  the  labourer,  it  follows  that  the  argument of  the  Committee  is  unsound. — It  cannot  be  doubted that  the  wages  of  a a roundsman , for  instance, would  be  much  more  profitable  to  the  farmer  if employed  in  the  keep  of  an  additional  horse, — One of  the  witnesses  examined  by  the  Committee  says, that  the  money  paid  to  this  description  of  labourers is  considered  as  almost  entirely  unproductive.*  Of course,  therefore,  farmers  would  not  maintain  them unless  compelled  to  do  so.
 
 Since  the  demand  for  labour  has  experienced so  remarkable  a reduction,  the  distress  of  the  poor would  have  been  great  indeed  but  for  the  operation
 
@@ -1354,9 +1385,13 @@ FRIENDLY  SOCIETIES.
 
 or  otherwise,  and  who  is  therefore  peculiarly  an object  of  relief,  is  wholly  incapable  of  partaking-  of the  benefits  of  a Savings  Bank.
 
-Sir  F.  Eden  informs  us,  that  in  1797  no instance  had  been  known  of  a member  of  a Friendly  Society  becoming  burdensome  to  his parish ; and  even  at  the  present  day,  it  appears, from  the  evidence  before  the  Committee  on  the Poor  Laws,  that  such  instances  are  rare.  This  is remarkably  confirmed  by  comparing  the  proportion, in  each  county,  between  the  number  of  paupers and  the  number  of  persons  members  of  Friendly Societies. — It  will  be  found  in  most  cases  that  one is  inversely  as  the  other.*
+Sir  F.  Eden  informs  us,  that  in  1797  no instance  had  been  known  of  a member  of  a
+Friendly  Society  becoming  burdensome  to  his parish ; and  even  at  the  present  day,  it  appears, from  the  evidence  before  the  Committee  on  the
+Poor  Laws,  that  such  instances  are  rare.  This  is remarkably  confirmed  by  comparing  the  proportion, in  each  county,  between  the  number  of  paupers and  the  number  of  persons  members  of  Friendly
+Societies. — It  will  be  found  in  most  cases  that  one is  inversely  as  the  other.*
 
-There  are  two  objections  popularly  urged against  Friendly  Societies, — that  they  promote intemperance, — and  that  they  do  not  afford  adequate security  to  the  contributors. — The  first  of these  objections  may,  I think,  be  effectually  removed. It  is  true  the  meetings  of  Friendly Societies  are  commonly  held  at  public  houses,  and the  members  are  too  often  led  thereby  into  excess.
+There  are  two  objections  popularly  urged against  Friendly  Societies, — that  they  promote intemperance, — and  that  they  do  not  afford  adequate security  to  the  contributors. — The  first  of these  objections  may,  I think,  be  effectually  removed. It  is  true  the  meetings  of  Friendly
+Societies  are  commonly  held  at  public  houses,  and the  members  are  too  often  led  thereby  into  excess.
 But  if  a room  were  provided  elsewhere,  no  conceivable reason  can  be  assigned  why  the  members would  not  meet  there  to  pay  their  contributions
 
 * Appendix  III.
@@ -1365,9 +1400,11 @@ But  if  a room  were  provided  elsewhere,  no  conceivable reason  can  be  as
 
 friendly  societies.
 
-and  transact  their  business,  as  readily  as  to  make their  deposits  in  a Savings  Bank.  If  they  can  be satisfied  without  beer  in  the  one  case,  why  not  in the  other  ? It  should  be  remembered  that  Friendly Societies  owe  their  origin  entirely  to  the  prudence and  good  sense  of  the  labouring  classes  themselves, and  the  large  room  at  a public  house  affords  the readiest,  perhaps  the  only  means  for  the  whole society  to  meet  together  under  one  roof.  When met  in  such  a place,  it  is  not  very  surprising,  perhaps not  very  unpardonable,  that  uncultivated minds,  with  their  very  limited  stock  of  enjoyments, should  fall  info  occasional  excess.  At  any  rate  we need  not  blame  them  severely  till  we  haye  provided other  places  of  meeting.
+and  transact  their  business,  as  readily  as  to  make their  deposits  in  a Savings  Bank.  If  they  can  be satisfied  without  beer  in  the  one  case,  why  not  in the  other  ? It  should  be  remembered  that  Friendly
+Societies  owe  their  origin  entirely  to  the  prudence and  good  sense  of  the  labouring  classes  themselves, and  the  large  room  at  a public  house  affords  the readiest,  perhaps  the  only  means  for  the  whole society  to  meet  together  under  one  roof.  When met  in  such  a place,  it  is  not  very  surprising,  perhaps not  very  unpardonable,  that  uncultivated minds,  with  their  very  limited  stock  of  enjoyments, should  fall  info  occasional  excess.  At  any  rate  we need  not  blame  them  severely  till  we  haye  provided other  places  of  meeting.
 
-The  second  objection  is  undoubtedly  a formidable one.  The  evil  may  be  almost  termed universal  ; it  is  uncommon  for  a Friendly  Society to  last  more  than  fifty  years  ; very  uncommon to  last  fifty  years  without  beginning  to  exhibit symptoms  of  decline.  I have  taken  great  pains  to discover  the  causes  of  this  fatal  tendency  to  decay, by  an  examination  of  the  accounts  of  different societies,  and  am  prepared  to  say  that  in  the  great majority  of  cases  it  arises  from  a defect  in  the original  plan,  and  not  from  mismanagement  or knavery. — Extracts  from  the  records  of  several Friendly  Societies  will  be  found  in  the  Appendix, selected  from  among  many  others  as  best  suited  for
+The  second  objection  is  undoubtedly  a formidable one.  The  evil  may  be  almost  termed universal  ; it  is  uncommon  for  a Friendly  Society to  last  more  than  fifty  years  ; very  uncommon to  last  fifty  years  without  beginning  to  exhibit symptoms  of  decline.  I have  taken  great  pains  to discover  the  causes  of  this  fatal  tendency  to  decay, by  an  examination  of  the  accounts  of  different societies,  and  am  prepared  to  say  that  in  the  great majority  of  cases  it  arises  from  a defect  in  the original  plan,  and  not  from  mismanagement  or knavery. — Extracts  from  the  records  of  several
+Friendly  Societies  will  be  found  in  the  Appendix, selected  from  among  many  others  as  best  suited  for
 
 FRIENDLY  SOCIETIES.
 
@@ -1414,7 +1451,8 @@ FRIENDLY  SOCIETIES.
 contributors.  A rate  of  contribution  sufficient  to make  good  these  two  classes  of  allowances,  must be  at  least  double  what  is  necessary  to  make  good the  last  only  ; it  cannot  be  expected  that  a youth without  any  immediate  prospect  of  marrying  will knowingly  submit  to  pay  such  an  increased  demand.
 Nor  indeed  is  it  desirable.  So  far  from  putting  the married  and  unmarried  man  on  the  same  level,  we ought  to  take  care  that  prudence  and  forethought are  not  deprived  of  their  natural  reward.  The necessity  of  paying  an  extraordinary  contribution for  the  support  of  widows  and  orphans  would  form a very  proper  and  salutary  check  against  improvident marriages  ; it  would  point  out  to  a young man  the  precise  point  at  which  he  might  with propriety  yield  to  his  wishes,  viz.  when  his  earnings would  allow  him  to  pay  this  contribution, over  and  above  the  necessary  expences  of  his  family.
 
-The  Committee  of  the  House  of  Commons, with  very  benevolent  intentions,  have  proposed  a measure,  which,  I am  persuaded,  would  be  attended with  most  disastrous  consequences  to  Friendly Societies.  This  is  to  secure  the  funds  of  those  institutions by  making  good  any  deficiency,  if  such should  occur,  out  of  the  parochial  assessments.
+The  Committee  of  the  House  of  Commons, with  very  benevolent  intentions,  have  proposed  a measure,  which,  I am  persuaded,  would  be  attended with  most  disastrous  consequences  to  Friendly
+Societies.  This  is  to  secure  the  funds  of  those  institutions by  making  good  any  deficiency,  if  such should  occur,  out  of  the  parochial  assessments.
 The  strong  personal  interest  which  every  member of  a Friendly  Society  feels  in  the  permanence  of the  establishment  to  which  he  belongs,  and  conse-
 
 FRIENDLY  SOCIETIES’.
@@ -1449,7 +1487,8 @@ o
 
 00
 
-i x n —<  ^ N CO  in  I- 1 CO  O *)  -N  50  (X/
+i x n —<  ^
+N CO  in  I- 1 CO  O *)  -N  50  (X/
 
 r\  f\  ri  *\  C »>
 
@@ -1833,7 +1872,8 @@ X
 
 C'l
 
-O.C  «5  n ■f  O W ONCS ©©11XOXXXXX T#iOTiO(M!M(MOOr- < CO  ©
+O.C  «5  n ■f  O W ONCS ©©11XOXXXXX
+T#iOTiO(M!M(MOOr- < CO  ©
 
 <1  »1  ry  r\  »\  r\  n r>
 
@@ -1849,7 +1889,10 @@ BCOIN^NNClOcOO
 
 11  Cl  CM  CO  M tOrf  CO
 
-tOCOO'I'j'UOCCOCOCO M H a 50  Ci  ® o NN ClCOlO-NEOCONiON — i n n n x mo  rf  ii
+tOCOO'I'j'UOCCOCOCO
+M H a 50  Ci  ® o NN
+ClCOlO-NEOCONiON
+— i n n n x mo  rf  ii
 
 X
 
@@ -1949,7 +1992,8 @@ CO
 
 —<  mo
 
-o — CO  <-*  CO  mo  ^ mo  Co  mo  Tj-  — O X M CO  CO  K Cl  CO  !>.
+o — CO  <-*  CO  mo  ^ mo  Co  mo  Tj-  — O X
+M CO  CO  K Cl  CO  !>.
 
 #\  r\  »\  *>  «-y  <r>  rs
 
@@ -2468,7 +2512,8 @@ D X
 
 to  <>
 
-. CO Co  tN
+. CO
+Co  tN
 
 Average  Price  of  s.  d.  s.  d.  s.  d.  s.  d.  s.  d .
 
@@ -2476,11 +2521,15 @@ Wheat  per  Quarter.  118  3 67  5 56  6 60  1 87  10
 
 APPENDIX.
 
-II. — Comparison  of  the  number  of  Births  in  the  Ten  Agricultural Counties  of  Bedford,  Berks,  Bucks,  Cambridge, Essex,  Hertford,  Huntingdon,  Norfolk, Suffolk,  and  Sussex,  with  the  Births  of  the  whole Kingdom,  at  different  Periods.
+II. — Comparison  of  the  number  of  Births  in  the  Ten  Agricultural Counties  of  Bedford,  Berks,  Bucks,  Cambridge, Essex,  Hertford,  Huntingdon,  Norfolk,
+Suffolk,  and  Sussex,  with  the  Births  of  the  whole
+Kingdom,  at  different  Periods.
 
-Births  in Ten  Counties.
+Births  in
+Ten  Counties.
 
-Births  in  the Kingdom  at  target
+Births  in  the
+Kingdom  at  target
 
 Proportion.
 
@@ -2568,7 +2617,8 @@ r/oi  to  1795
 
 APPENDIX
 
-III.  Comparison  of  the  number  of  paupers  In  each  County, with  the  number  of  persons  members  of Friendly  Societies.
+III.  Comparison  of  the  number  of  paupers  In  each  County, with  the  number  of  persons  members  of
+Friendly  Societies.
 
 From  the  Abstract  of  Answers  and  Returns  relative  to  the Expense  and  maintenance  of  the  Poor , ] S 1 3.
 

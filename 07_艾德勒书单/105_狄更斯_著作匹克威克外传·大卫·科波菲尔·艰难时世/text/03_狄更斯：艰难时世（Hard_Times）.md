@@ -126,7 +126,8 @@ _Stephen Blackpool recovered from the Old Hell Shaft_         206
 
 BOOK THE FIRST _SOWING_
 
-CHAPTER I THE ONE THING NEEDFUL
+CHAPTER I
+THE ONE THING NEEDFUL
 
 ‘NOW, what I want is, Facts.  Teach these boys and girls nothing but Facts.  Facts alone are wanted in life.  Plant nothing else, and root out everything else.  You can only form the minds of reasoning animals upon Facts: nothing else will ever be of any service to them.  This is the principle on which I bring up my own children, and this is the principle on which I bring up these children.  Stick to Facts, sir!’
 
@@ -136,7 +137,8 @@ The scene was a plain, bare, monotonous vault of a school-room, and the speaker�
 
 The speaker, and the schoolmaster, and the third grown person present, all backed a little, and swept with their eyes the inclined plane of little vessels then and there arranged in order, ready to have imperial gallons of facts poured into them until they were full to the brim.
 
-CHAPTER II MURDERING THE INNOCENTS
+CHAPTER II
+MURDERING THE INNOCENTS
 
 THOMAS GRADGRIND, sir.  A man of realities.  A man of facts and calculations.  A man who proceeds upon the principle that two and two are four, and nothing over, and who is not to be talked into allowing for anything over.  Thomas Gradgrind, sir—peremptorily Thomas—Thomas Gradgrind.  With a rule and a pair of scales, and the multiplication table always in his pocket, sir, ready to weigh and measure any parcel of human nature, and tell you exactly what it comes to.  It is a mere question of figures, a case of simple arithmetic.  You might hope to get some other nonsensical belief into the head of George Gradgrind, or Augustus Gradgrind, or John Gradgrind, or Joseph Gradgrind (all supposititious, non-existent persons), but into the head of Thomas Gradgrind—no, sir!
 
@@ -245,7 +247,8 @@ So, Mr. M’Choakumchild began in his best manner.  He and some one hundred and 
 
 He went to work in this preparatory lesson, not unlike Morgiana in the Forty Thieves: looking into all the vessels ranged before him, one after another, to see what they contained.  Say, good M’Choakumchild.  When from thy boiling store, thou shalt fill each jar brim full by-and-by, dost thou think that thou wilt always kill outright the robber Fancy lurking within—or sometimes only maim him and distort him!
 
-CHAPTER III A LOOPHOLE
+CHAPTER III
+A LOOPHOLE
 
 MR. GRADGRIND walked homeward from the school, in a state of considerable satisfaction.  It was his school, and he intended it to be a model.  He intended every child in it to be a model—just as the young Gradgrinds were all models.
 
@@ -314,7 +317,8 @@ He saw nothing of it, for before he looked at her, she had again cast down her e
 ‘What,’ he repeated presently, ‘would Mr. Bounderby say?’  All the way to Stone Lodge, as with grave indignation he led the two delinquents home, he repeated at intervals ‘What would Mr. Bounderby say?’—as if Mr.
 Bounderby had been Mrs. Grundy.
 
-CHAPTER IV MR. BOUNDERBY
+CHAPTER IV
+MR. BOUNDERBY
 
 NOT being Mrs. Grundy, who _was_ Mr. Bounderby?
 
@@ -447,7 +451,8 @@ He went his way, but she stood on the same spot, rubbing the cheek he had kissed
 
 ‘You may cut the piece out with your penknife if you like, Tom.  I wouldn’t cry!’
 
-CHAPTER V THE KEYNOTE
+CHAPTER V
+THE KEYNOTE
 
 COKETOWN, to which Messrs. Bounderby and Gradgrind now walked, was a triumph of fact; it had no greater taint of fancy in it than Mrs.
 Gradgrind herself.  Let us strike the key-note, Coketown, before pursuing our tune.
@@ -468,7 +473,8 @@ Then came the experienced chaplain of the jail, with more tabular statements, ou
     Victuals and drink were the whole of her diet,
     And yet this old woman would NEVER be quiet.
 
-Is it possible, I wonder, that there was any analogy between the case of the Coketown population and the case of the little Gradgrinds?  Surely, none of us in our sober senses and acquainted with figures, are to be told at this time of day, that one of the foremost elements in the existence of the Coketown working-people had been for scores of years, deliberately set at nought?  That there was any Fancy in them demanding to be brought into healthy existence instead of struggling on in convulsions?  That exactly in the ratio as they worked long and monotonously, the craving grew within them for some physical relief—some relaxation, encouraging good humour and good spirits, and giving them a vent—some recognized holiday, though it were but for an honest dance to a stirring band of music—some occasional light pie in which even M’Choakumchild had no finger—which craving must and would be satisfied aright, or must and would inevitably go wrong, until the laws of the Creation were repealed?
+Is it possible, I wonder, that there was any analogy between the case of the Coketown population and the case of the little Gradgrinds?  Surely, none of us in our sober senses and acquainted with figures, are to be told at this time of day, that one of the foremost elements in the existence of the Coketown working-people had been for scores of years, deliberately set at nought?  That there was any Fancy in them demanding to be brought into healthy existence instead of struggling on in convulsions?  That exactly in the ratio as they worked long and monotonously, the craving grew within them for some physical relief—some relaxation, encouraging good humour and good spirits, and giving them a vent—some recognized holiday, though it were but for an honest dance to a stirring band of music—some occasional light pie in which even
+M’Choakumchild had no finger—which craving must and would be satisfied aright, or must and would inevitably go wrong, until the laws of the Creation were repealed?
 
 ‘This man lives at Pod’s End, and I don’t quite know Pod’s End,’ said Mr.
 Gradgrind.  ‘Which is it, Bounderby?’
@@ -536,7 +542,8 @@ She stopped, at twilight, at the door of a mean little public-house, with dim re
 
 ‘Merrylegs and nine oils, eh!’ said Mr. Bounderby, entering last with his metallic laugh.  ‘Pretty well this, for a self-made man!’
 
-CHAPTER VI SLEARY’S HORSEMANSHIP
+CHAPTER VI
+SLEARY’S HORSEMANSHIP
 
 THE name of the public-house was the Pegasus’s Arms.  The Pegasus’s legs might have been more to the purpose; but, underneath the winged horse upon the sign-board, the Pegasus’s Arms was inscribed in Roman letters.
 Beneath that inscription again, in a flowing scroll, the painter had touched off the lines:
@@ -574,7 +581,8 @@ Before Mr. Bounderby could reply, a young man appeared at the door, and introduc
 
 ‘Kidderminster, stow that!’ said Mr. Childers.  (Master Kidderminster was Cupid’s mortal name.)
 
-‘What does he come here cheeking us for, then?’ cried Master Kidderminster, showing a very irascible temperament.  ‘If you want to cheek us, pay your ochre at the doors and take it out.’
+‘What does he come here cheeking us for, then?’ cried Master
+Kidderminster, showing a very irascible temperament.  ‘If you want to cheek us, pay your ochre at the doors and take it out.’
 
 ‘Kidderminster,’ said Mr. Childers, raising his voice, ‘stow that!—Sir,’ to Mr. Gradgrind, ‘I was addressing myself to you.  You may or you may not be aware (for perhaps you have not been much in the audience), that Jupe has missed his tip very often, lately.’
 
@@ -760,7 +768,8 @@ I’ve got my living out of the horthe-riding all my life, I know; but I conthid
 
 The Sleary philosophy was propounded as they went downstairs and the fixed eye of Philosophy—and its rolling eye, too—soon lost the three figures and the basket in the darkness of the street.
 
-CHAPTER VII MRS. SPARSIT
+CHAPTER VII
+MRS. SPARSIT
 
 MR. BOUNDERBY being a bachelor, an elderly lady presided over his establishment, in consideration of a certain annual stipend.  Mrs.
 Sparsit was this lady’s name; and she was a prominent figure in attendance on Mr. Bounderby’s car, as it rolled along in triumph with the Bully of humility inside.
@@ -878,7 +887,8 @@ It was only now when her sorrow broke out, that Louisa looked at her.
 So, Mr. Gradgrind and his daughter took Cecilia Jupe off with them to Stone Lodge, and on the way Louisa never spoke one word, good or bad.
 And Mr. Bounderby went about his daily pursuits.  And Mrs. Sparsit got behind her eyebrows and meditated in the gloom of that retreat, all the evening.
 
-CHAPTER VIII NEVER WONDER
+CHAPTER VIII
+NEVER WONDER
 
 LET us strike the key-note again, before pursuing the tune.
 
@@ -979,7 +989,8 @@ Louisa denied Tom’s participation in the offence; but her mother stopped her w
 ‘Nonsense!’ said Mrs. Gradgrind, rendered almost energetic.  ‘Nonsense!
 Don’t stand there and tell me such stuff, Louisa, to my face, when you know very well that if it was ever to reach your father’s ears I should never hear the last of it.  After all the trouble that has been taken with you!  After the lectures you have attended, and the experiments you have seen!  After I have heard you myself, when the whole of my right side has been benumbed, going on with your master about combustion, and calcination, and calorification, and I may say every kind of ation that could drive a poor invalid distracted, to hear you talking in this absurd way about sparks and ashes!  I wish,’ whimpered Mrs. Gradgrind, taking a chair, and discharging her strongest point before succumbing under these mere shadows of facts, ‘yes, I really _do_ wish that I had never had a family, and then you would have known what it was to do without me!’
 
-CHAPTER IX SISSY’S PROGRESS
+CHAPTER IX
+SISSY’S PROGRESS
 
 SISSY JUPE had not an easy time of it, between Mr. M’Choakumchild and Mrs. Gradgrind, and was not without strong impulses, in the first months of her probation, to run away.  It hailed facts all day long so very hard, and life in general was opened to her as such a closely ruled ciphering-book, that assuredly she would have run away, but for only one restraint.
 
@@ -1137,7 +1148,8 @@ This observation must be limited exclusively to his daughter.  As to Tom, he was
 
 At about this point, Mr. Gradgrind’s eye would fall upon her; and under the influence of that wintry piece of fact, she would become torpid again.
 
-CHAPTER X STEPHEN BLACKPOOL
+CHAPTER X
+STEPHEN BLACKPOOL
 
 I ENTERTAIN a weak idea that the English people are as hard-worked as any people upon whom the sun shines.  I acknowledge to this ridiculous idiosyncrasy, as a reason why I would give them a little more play.
 
@@ -1226,7 +1238,8 @@ Roused by the unmeaning violence with which she cried it out, she scrambled up, 
 
 As she staggered to it, he avoided her with a shudder, and passed—his face still hidden—to the opposite end of the room.  She threw herself upon the bed heavily, and soon was snoring hard.  He sunk into a chair, and moved but once all that night.  It was to throw a covering over her; as if his hands were not enough to hide her, even in the darkness.
 
-CHAPTER XI NO WAY OUT
+CHAPTER XI
+NO WAY OUT
 
 THE Fairy palaces burst into illumination, before pale morning showed the monstrous serpents of smoke trailing themselves over Coketown.  A clattering of clogs upon the pavement; a rapid ringing of bells; and all the melancholy mad elephants, polished and oiled up for the day’s monotony, were at their heavy exercise again.
 
@@ -1366,7 +1379,8 @@ Bounderby, shaking his head with obstinate cunning.  ‘By the Lord Harry, I do!
 
 With a very different shake of the head and deep sigh, Stephen said, ‘Thank you, sir, I wish you good day.’  So he left Mr. Bounderby swelling at his own portrait on the wall, as if he were going to explode himself into it; and Mrs. Sparsit still ambling on with her foot in her stirrup, looking quite cast down by the popular vices.
 
-CHAPTER XII THE OLD WOMAN
+CHAPTER XII
+THE OLD WOMAN
 
 OLD STEPHEN descended the two white steps, shutting the black door with the brazen door-plate, by the aid of the brazen full-stop, to which he gave a parting polish with the sleeve of his coat, observing that his hot hand clouded it.  He crossed the street with his eyes bent upon the ground, and thus was walking sorrowfully away, when he felt a touch upon his arm.
 
@@ -1448,7 +1462,8 @@ No word of a new marriage had ever passed between them; but Rachael had taken gr
 
 Filled with these thoughts—so filled that he had an unwholesome sense of growing larger, of being placed in some new and diseased relation towards the objects among which he passed, of seeing the iris round every misty light turn red—he went home for shelter.
 
-CHAPTER XIII RACHAEL
+CHAPTER XIII
+RACHAEL
 
 A CANDLE faintly burned in the window, to which the black ladder had often been raised for the sliding away of all that was most precious in this world to a striving wife and a brood of hungry babies; and Stephen added to his other thoughts the stern reflection, that of all the casualties of this existence upon earth, not one was dealt out with so unequal a hand as Death.  The inequality of Birth was nothing to it.
 For, say that the child of a King and the child of a Weaver were born to-night in the same moment, what was that disparity, to the death of any human creature who was serviceable to, or beloved by, another, while this abandoned woman lived on!
@@ -1586,7 +1601,8 @@ He kissed the border of her shawl again, and let her go.  She bade him good nigh
 
 The wind blew from the quarter where the day would soon appear, and still blew strongly.  It had cleared the sky before it, and the rain had spent itself or travelled elsewhere, and the stars were bright.  He stood bare-headed in the road, watching her quick disappearance.  As the shining stars were to the heavy candle in the window, so was Rachael, in the rugged fancy of this man, to the common experiences of his life.
 
-CHAPTER XIV THE GREAT MANUFACTURER
+CHAPTER XIV
+THE GREAT MANUFACTURER
 
 TIME went on in Coketown like its own machinery: so much material wrought up, so much fuel consumed, so many powers worn out, so much money made.
 But, less inexorable than iron, steel, and brass, it brought its varying seasons even into that wilderness of smoke and brick, and made the only stand that ever _was_ made in the place against its direful uniformity.
@@ -1699,7 +1715,8 @@ Her thoughtfulness baffled his cunning scrutiny.  He could make nothing of her f
 She gave him an affectionate good-night, and went out with him to the door, whence the fires of Coketown could be seen, making the distance lurid.  She stood there, looking steadfastly towards them, and listening to his departing steps.  They retreated quickly, as glad to get away from Stone Lodge; and she stood there yet, when he was gone and all was quiet.
 It seemed as if, first in her own fire within the house, and then in the fiery haze without, she tried to discover what kind of woof Old Time, that greatest and longest-established Spinner of all, would weave from the threads he had already spun into a woman.  But his factory is a secret place, his work is noiseless, and his Hands are mutes.
 
-CHAPTER XV FATHER AND DAUGHTER
+CHAPTER XV
+FATHER AND DAUGHTER
 
 ALTHOUGH Mr. Gradgrind did not take after Blue Beard, his room was quite a blue chamber in its abundance of blue books.  Whatever they could prove (which is usually anything you like), they proved there, in an army constantly strengthening by the arrival of new recruits.  In that charmed apartment, the most complicated social questions were cast up, got into exact totals, and finally settled—if those concerned could only have been brought to know it.  As if an astronomical observatory should be made without any windows, and the astronomer within should arrange the starry universe solely by pen, ink, and paper, so Mr. Gradgrind, in _his_ Observatory (and there are many like it), had no need to cast an eye upon the teeming myriads of human beings around him, but could settle all their destinies on a slate, and wipe out all their tears with one dirty little bit of sponge.
 
@@ -1828,7 +1845,8 @@ Nobody present having any suggestion to offer in the remarkable emergency, Mrs. 
 
 When Mr. Gradgrind had presented Mrs. Bounderby, Sissy had suddenly turned her head, and looked, in wonder, in pity, in sorrow, in doubt, in a multitude of emotions, towards Louisa.  Louisa had known it, and seen it, without looking at her.  From that moment she was impassive, proud and cold—held Sissy at a distance—changed to her altogether.
 
-CHAPTER XVI HUSBAND AND WIFE
+CHAPTER XVI
+HUSBAND AND WIFE
 
 MR. BOUNDERBY’S first disquietude on hearing of his happiness, was occasioned by the necessity of imparting it to Mrs. Sparsit.  He could not make up his mind how to do that, or what the consequences of the step might be.  Whether she would instantly depart, bag and baggage, to Lady Scadgers, or would positively refuse to budge from the premises; whether she would be plaintive or abusive, tearful or tearing; whether she would break her heart, or break the looking-glass; Mr. Bounderby could not all foresee.  However, as it must be done, he had no choice but to do it; so, after attempting several letters, and failing in them all, he resolved to do it by word of mouth.
 
@@ -1917,7 +1935,8 @@ AN’T it uncommonly jolly now!’
 
 BOOK THE SECOND _REAPING_
 
-CHAPTER I EFFECTS IN THE BANK
+CHAPTER I
+EFFECTS IN THE BANK
 
 A SUNNY midsummer day.  There was such a thing sometimes, even in Coketown.
 
@@ -1962,7 +1981,9 @@ Mrs. Sparsit’s tea was just set for her on a pert little table, with its tripo
 
 ‘Merely going on in the old way, ma’am.  Uniting, and leaguing, and engaging to stand by one another.’
 
-‘It is much to be regretted,’ said Mrs. Sparsit, making her nose more Roman and her eyebrows more Coriolanian in the strength of her severity, ‘that the united masters allow of any such class-combinations.’
+‘It is much to be regretted,’ said Mrs. Sparsit, making her nose more
+Roman and her eyebrows more Coriolanian in the strength of her severity,
+‘that the united masters allow of any such class-combinations.’
 
 ‘Yes, ma’am,’ said Bitzer.
 
@@ -2155,7 +2176,8 @@ Sparsit sat at the window, with her hands before her, not thinking much of the s
 
 ‘O, you Fool!’ said Mrs. Sparsit, when she was alone at her supper.  Whom she meant, she did not say; but she could scarcely have meant the sweetbread.
 
-CHAPTER II MR. JAMES HARTHOUSE
+CHAPTER II
+MR. JAMES HARTHOUSE
 
 THE Gradgrind party wanted assistance in cutting the throats of the Graces.  They went about recruiting; and where could they enlist recruits more hopefully, than among the fine gentlemen who, having found out everything to be worth nothing, were equally ready for anything?
 
@@ -2272,7 +2294,8 @@ Both in his sister’s presence, and after she had left the room, the whelp took
 
             [Picture: Mr. Harthouse dines at the Bounderby’s]
 
-CHAPTER III THE WHELP
+CHAPTER III
+THE WHELP
 
 IT was very remarkable that a young gentleman who had been brought up under one continuous system of unnatural restraint, should be a hypocrite; but it was certainly the case with Tom.  It was very strange that a young gentleman who had never been left to his own guidance for five consecutive minutes, should be incapable at last of governing himself; but so it was with Tom.  It was altogether unaccountable that a young gentleman whose imagination had been strangled in his cradle, should be still inconvenienced by its ghost in the form of grovelling sensualities; but such a monster, beyond all doubt, was Tom.
 
@@ -2386,7 +2409,8 @@ He had another odd dream of being taken by a waiter through a mist, which, after
 
 The whelp went home, and went to bed.  If he had had any sense of what he had done that night, and had been less of a whelp and more of a brother, he might have turned short on the road, might have gone down to the ill-smelling river that was dyed black, might have gone to bed in it for good and all, and have curtained his head for ever with its filthy waters.
 
-CHAPTER IV MEN AND BROTHERS
+CHAPTER IV
+MEN AND BROTHERS
 
 ‘OH, my friends, the down-trodden operatives of Coketown!  Oh, my friends and fellow-countrymen, the slaves of an iron-handed and a grinding despotism!  Oh, my friends and fellow-sufferers, and fellow-workmen, and fellow-men!  I tell you that the hour is come, when we must rally round one another as One united power, and crumble into dust the oppressors that too long have battened upon the plunder of our families, upon the sweat of our brows, upon the labour of our hands, upon the strength of our sinews, upon the God-created glorious rights of Humanity, and upon the holy and eternal privileges of Brotherhood!’
 
@@ -2480,7 +2504,8 @@ Stephen said ‘Yes,’ again.
 
 Stephen, whose way had been in the contrary direction, turned about, and betook himself as in duty bound, to the red brick castle of the giant Bounderby.
 
-CHAPTER V MEN AND MASTERS
+CHAPTER V
+MEN AND MASTERS
 
 ‘WELL, Stephen,’ said Bounderby, in his windy manner, ‘what’s this I hear?  What have these pests of the earth been doing to _you_?  Come in, and speak up.’
 
@@ -2603,7 +2628,8 @@ The reply was, ‘What I know, I know; and what you know, you know.  I have no m
 
 Stephen glanced at Louisa again, but her eyes were raised to his no more; therefore, with a sigh, and saying, barely above his breath, ‘Heaven help us aw in this world!’ he departed.
 
-CHAPTER VI FADING AWAY
+CHAPTER VI
+FADING AWAY
 
 IT was falling dark when Stephen came out of Mr. Bounderby’s house.  The shadows of night had gathered so fast, that he did not look about him when he closed the door, but plodded straight along the street.  Nothing was further from his thoughts than the curious old woman he had encountered on his previous visit to the same house, when he heard a step behind him that he knew, and turning, saw her in Rachael’s company.
 
@@ -2828,7 +2854,8 @@ Day was shining radiantly upon the town then, and the bells were going for the m
 
 So strange to turn from the chimneys to the birds.  So strange, to have the road-dust on his feet instead of the coal-grit.  So strange to have lived to his time of life, and yet to be beginning like a boy this summer morning!  With these musings in his mind, and his bundle under his arm, Stephen took his attentive face along the high road.  And the trees arched over him, whispering that he left a true and loving heart behind.
 
-CHAPTER VII GUNPOWDER
+CHAPTER VII
+GUNPOWDER
 
 MR. JAMES HARTHOUSE, ‘going in’ for his adopted party, soon began to score.  With the aid of a little more coaching for the political sages, a little more genteel listlessness for the general society, and a tolerable management of the assumed honesty in dishonesty, most effective and most patronized of the polite deadly sins, he speedily came to be considered of much promise.  The not being troubled with earnestness was a grand point in his favour, enabling him to take to the hard Fact fellows with as good a grace as if he had been born one of the tribe, and to throw all other tribes overboard, as conscious hypocrites.
 
@@ -3040,7 +3067,8 @@ After this, there was a smile upon Louisa’s face that day, for some one else. 
 
 ‘So much the less is the whelp the only creature that she cares for,’ thought James Harthouse, reversing the reflection of his first day’s knowledge of her pretty face.  ‘So much the less, so much the less.’
 
-CHAPTER VIII EXPLOSION
+CHAPTER VIII
+EXPLOSION
 
 THE next morning was too bright a morning for sleep, and James Harthouse rose early, and sat in the pleasant bay window of his dressing-room, smoking the rare tobacco that had had so wholesome an influence on his young friend.  Reposing in the sunlight, with the fragrance of his eastern pipe about him, and the dreamy smoke vanishing into the air, so rich and soft with summer odours, he reckoned up his advantages as an idle winner might count his gains.  He was not at all bored for the time, and could give his mind to it.
 
@@ -3272,7 +3300,8 @@ Kissing her again, he turned round, drew the coverlet over his head, and lay as 
 
 Then the wretched boy looked cautiously up and found her gone, crept out of bed, fastened his door, and threw himself upon his pillow again: tearing his hair, morosely crying, grudgingly loving her, hatefully but impenitently spurning himself, and no less hatefully and unprofitably spurning all the good in the world.
 
-CHAPTER IX HEARING THE LAST OF IT
+CHAPTER IX
+HEARING THE LAST OF IT
 
 MRS. SPARSIT, lying by to recover the tone of her nerves in Mr.
 Bounderby’s retreat, kept such a sharp look-out, night and day, under her Coriolanian eyebrows, that her eyes, like a couple of lighthouses on an iron-bound coast, might have warned all prudent mariners from that bold rock her Roman nose and the dark and craggy region in its neighbourhood, but for the placidity of her manner.  Although it was hard to believe that her retiring for the night could be anything but a form, so severely wide awake were those classical eyes of hers, and so impossible did it seem that her rigid nose could yield to any relaxing influence, yet her manner of sitting, smoothing her uncomfortable, not to say, gritty mittens (they were constructed of a cool fabric like a meat-safe), or of ambling to unknown places of destination with her foot in her cotton stirrup, was so perfectly serene, that most observers would have been constrained to suppose her a dove, embodied by some freak of nature, in the earthly tabernacle of a bird of the hook-beaked order.
@@ -3401,7 +3430,8 @@ She fancied, however, that her request had been complied with, and that the pen 
 The hand soon stopped in the midst of them; the light that had always been feeble and dim behind the weak transparency, went out; and even Mrs.
 Gradgrind, emerged from the shadow in which man walketh and disquieteth himself in vain, took upon her the dread solemnity of the sages and patriarchs.
 
-CHAPTER X MRS. SPARSIT’S STAIRCASE
+CHAPTER X
+MRS. SPARSIT’S STAIRCASE
 
 MRS. SPARSIT’S nerves being slow to recover their tone, the worthy woman made a stay of some weeks in duration at Mr. Bounderby’s retreat, where, notwithstanding her anchorite turn of mind based upon her becoming consciousness of her altered station, she resigned herself with noble fortitude to lodging, as one may say, in clover, and feeding on the fat of the land.  During the whole term of this recess from the guardianship of the Bank, Mrs. Sparsit was a pattern of consistency; continuing to take such pity on Mr. Bounderby to his face, as is rarely taken on man, and to call his portrait a Noodle to _its_ face, with the greatest acrimony and contempt.
 
@@ -3479,7 +3509,8 @@ Mrs. Sparsit saw James Harthouse come and go; she heard of him here and there; s
 
 With all her deference for Mr. Bounderby as contradistinguished from his portrait, Mrs. Sparsit had not the smallest intention of interrupting the descent.  Eager to see it accomplished, and yet patient, she waited for the last fall, as for the ripeness and fulness of the harvest of her hopes.  Hushed in expectancy, she kept her wary gaze upon the stairs; and seldom so much as darkly shook her right mitten (with her fist in it), at the figure coming down.
 
-CHAPTER XI LOWER AND LOWER
+CHAPTER XI
+LOWER AND LOWER
 
 THE figure descended the great stairs, steadily, steadily; always verging, like a weight in deep water, to the black gulf at the bottom.
 
@@ -3628,7 +3659,8 @@ Sparsit turned her distracted eyes towards the waiting coaches, which were in gr
 But, Mrs. Sparsit was wrong in her calculation.  Louisa got into no coach, and was already gone.  The black eyes kept upon the railroad-carriage in which she had travelled, settled upon it a moment too late.  The door not being opened after several minutes, Mrs. Sparsit passed it and repassed it, saw nothing, looked in, and found it empty.
 Wet through and through: with her feet squelching and squashing in her shoes whenever she moved; with a rash of rain upon her classical visage; with a bonnet like an over-ripe fig; with all her clothes spoiled; with damp impressions of every button, string, and hook-and-eye she wore, printed off upon her highly connected back; with a stagnant verdure on her general exterior, such as accumulates on an old park fence in a mouldy lane; Mrs. Sparsit had no resource but to burst into tears of bitterness and say, ‘I have lost her!’
 
-CHAPTER XII DOWN
+CHAPTER XII
+DOWN
 
 THE national dustmen, after entertaining one another with a great many noisy little fights among themselves, had dispersed for the present, and Mr. Gradgrind was at home for the vacation.
 
@@ -3727,7 +3759,8 @@ He tightened his hold in time to prevent her sinking on the floor, but she cried
 
 BOOK THE THIRD _GARNERING_
 
-CHAPTER I ANOTHER THING NEEDFUL
+CHAPTER I
+ANOTHER THING NEEDFUL
 
 LOUISA awoke from a torpor, and her eyes languidly opened on her old bed at home, and her old room.  It seemed, at first, as if all that had happened since the days when these objects were familiar to her were the shadows of a dream, but gradually, as the objects became more real to her sight, the events became more real to her mind.
 
@@ -3850,7 +3883,8 @@ Louisa raised the hand that it might clasp her neck and join its fellow there.  
 
 ‘O lay it here!’ cried Sissy.  ‘Lay it here, my dear.’
 
-CHAPTER II VERY RIDICULOUS
+CHAPTER II
+VERY RIDICULOUS
 
 MR. JAMES HARTHOUSE passed a whole night and a day in a state of so much hurry, that the World, with its best glass in his eye, would scarcely have recognized him during that insane interval, as the brother Jem of the honourable and jocular member.  He was positively agitated.  He several times spoke with an emphasis, similar to the vulgar manner.  He went in and went out in an unaccountable way, like a man without an object.  He rode like a highwayman.  In a word, he was so horribly bored by existing circumstances, that he forgot to go in for boredom in the manner prescribed by the authorities.
 
@@ -4033,7 +4067,8 @@ Gradgrind.  Almost as soon as the ink was dry upon their superscriptions, he had
 
 The moral sort of fellows might suppose that Mr. James Harthouse derived some comfortable reflections afterwards, from this prompt retreat, as one of his few actions that made any amends for anything, and as a token to himself that he had escaped the climax of a very bad business.  But it was not so, at all.  A secret sense of having failed and been ridiculous—a dread of what other fellows who went in for similar sorts of things, would say at his expense if they knew it—so oppressed him, that what was about the very best passage in his life was the one of all others he would not have owned to on any account, and the only one that made him ashamed of himself.
 
-CHAPTER III VERY DECIDED
+CHAPTER III
+VERY DECIDED
 
 THE indefatigable Mrs. Sparsit, with a violent cold upon her, her voice reduced to a whisper, and her stately frame so racked by continual sneezes that it seemed in danger of dismemberment, gave chase to her patron until she found him in the metropolis; and there, majestically sweeping in upon him at his hotel in St. James’s Street, exploded the combustibles with which she was charged, and blew up.  Having executed her mission with infinite relish, this high-minded woman then fainted away on Mr. Bounderby’s coat-collar.
 
@@ -4182,7 +4217,8 @@ Gradgrind, ‘before you commit yourself to such a decision.’
 
 So Mr. Bounderby went home to his town house to bed.  At five minutes past twelve o’clock next day, he directed Mrs. Bounderby’s property to be carefully packed up and sent to Tom Gradgrind’s; advertised his country retreat for sale by private contract; and resumed a bachelor life.
 
-CHAPTER IV LOST
+CHAPTER IV
+LOST
 
 THE robbery at the Bank had not languished before, and did not cease to occupy a front place in the attention of the principal of that establishment now.  In boastful proof of his promptitude and activity, as a remarkable man, and a self-made man, and a commercial wonder more admirable than Venus, who had risen out of the mud instead of the sea, he liked to show how little his domestic affairs abated his business ardour.
 Consequently, in the first few weeks of his resumed bachelorhood, he even advanced upon his usual display of bustle, and every day made such a rout in renewing his investigations into the robbery, that the officers who had it in hand almost wished it had never been committed.
@@ -4334,7 +4370,8 @@ Six days, seven days, far on into another week.  The wretched whelp plucked up a
 
 Where was the man, and why did he not come back?  In the dead of night the echoes of his own words, which had rolled Heaven knows how far away in the daytime, came back instead, and abided by him until morning.
 
-CHAPTER V FOUND
+CHAPTER V
+FOUND
 
 DAY and night again, day and night again.  No Stephen Blackpool.  Where was the man, and why did he not come back?
 
@@ -4469,7 +4506,8 @@ And still the forced spirit which the whelp had plucked up, throve with him.  If
 
 Another night.  Another day and night.  No Stephen Blackpool.  Where was the man, and why did he not come back?
 
-CHAPTER VI THE STARLIGHT
+CHAPTER VI
+THE STARLIGHT
 
 THE Sunday was a bright Sunday in autumn, clear and cool, when early in the morning Sissy and Rachael met, to walk in the country.
 
@@ -4615,7 +4653,8 @@ They lifted him up, and he was overjoyed to find that they were about to take hi
 
 They carried him very gently along the fields, and down the lanes, and over the wide landscape; Rachael always holding the hand in hers.  Very few whispers broke the mournful silence.  It was soon a funeral procession.  The star had shown him where to find the God of the poor; and through humility, and sorrow, and forgiveness, he had gone to his Redeemer’s rest.
 
-CHAPTER VII WHELP-HUNTING
+CHAPTER VII
+WHELP-HUNTING
 
 BEFORE the ring formed round the Old Hell Shaft was broken, one figure had disappeared from within it.  Mr. Bounderby and his shadow had not stood near Louisa, who held her father’s arm, but in a retired place by themselves.  When Mr. Gradgrind was summoned to the couch, Sissy, attentive to all that happened, slipped behind that wicked shadow—a sight in the horror of his face, if there had been eyes there for any sight but one—and whispered in his ear.  Without turning his head, he conferred with her a few moments, and vanished.  Thus the whelp had gone out of the circle before the people moved.
 
@@ -4782,7 +4821,8 @@ For, there was Bitzer, out of breath, his thin lips parted, his thin nostrils di
 
 By the collar, too, it seemed.  For, so he took possession of him.
 
-CHAPTER VIII PHILOSOPHICAL
+CHAPTER VIII
+PHILOSOPHICAL
 
 THEY went back into the booth, Sleary shutting the door to keep intruders out.  Bitzer, still holding the paralysed culprit by the collar, stood in the Ring, blinking at his old patron through the darkness of the twilight.
 
@@ -4872,7 +4912,8 @@ Mr. Gradgrind seemed to be quite confounded by this speculation.
 ‘She keeps the bottle that he sent her for, to this hour; and she will believe in his affection to the last moment of her life,’ said Mr.
 Gradgrind.
 
-‘It theemth to prethent two thingth to a perthon, don’t it, Thquire?’ said Mr. Sleary, musing as he looked down into the depths of his brandy and water: ‘one, that there ith a love in the world, not all Thelf-interetht after all, but thomething very different; t’other, that it hath a way of ith own of calculating or not calculating, whith thomehow or another ith at leatht ath hard to give a name to, ath the wayth of the dogth ith!’
+‘It theemth to prethent two thingth to a perthon, don’t it, Thquire?’ said Mr. Sleary, musing as he looked down into the depths of his brandy and water: ‘one, that there ith a love in the world, not all
+Thelf-interetht after all, but thomething very different; t’other, that it hath a way of ith own of calculating or not calculating, whith thomehow or another ith at leatht ath hard to give a name to, ath the wayth of the dogth ith!’
 
 Mr. Gradgrind looked out of window, and made no reply.  Mr. Sleary emptied his glass and recalled the ladies.
 
@@ -4880,7 +4921,8 @@ Mr. Gradgrind looked out of window, and made no reply.  Mr. Sleary emptied his g
 
 ‘And I never thought before,’ said Mr. Sleary, putting his head in at the door again to say it, ‘that I wath tho muth of a Cackler!’
 
-CHAPTER IX FINAL
+CHAPTER IX
+FINAL
 
 IT is a dangerous thing to see anything in the sphere of a vain blusterer, before the vain blusterer sees it himself.  Mr. Bounderby felt that Mrs. Sparsit had audaciously anticipated him, and presumed to be wiser than he.  Inappeasably indignant with her for her triumphant discovery of Mrs. Pegler, he turned this presumption, on the part of a woman in her dependent position, over and over in his mind, until it accumulated with turning like a great snowball.  At last he made the discovery that to discharge this highly connected female—to have it in his power to say, ‘She was a woman of family, and wanted to stick to me, but I wouldn’t have it, and got rid of her’—would be to get the utmost possible amount of crowning glory out of the connection, and at the same time to punish Mrs. Sparsit according to her deserts.
 

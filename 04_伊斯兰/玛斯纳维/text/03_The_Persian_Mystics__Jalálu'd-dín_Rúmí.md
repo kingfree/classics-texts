@@ -84,7 +84,8 @@ They desire above all things that, in their humble way, these books shall be the
 L. CRANMER-BYNG.
 S. A. KAPADIA.
 
-NORTHBROOK SOCIETY, 21, CROMWELL ROAD, KENSINGTON, S.W.
+NORTHBROOK SOCIETY, 21, CROMWELL ROAD,
+KENSINGTON, S.W.
 
 INTRODUCTION
 
@@ -274,7 +275,8 @@ THE LIFE AND WORK OF JALÁLU'D-DÍN RÚMÍ
 
 I. LIFE
 
-Jalálu'd-Dín Rúmí was born at Balkh on September 30th, 1207, A.D., or according to Mohammedan reckoning, in 604 A.H. His father, Bahaū-'d-Dín, was a man of much learning, but gave offence to the reigning king by an attack on that monarch's innovations. Another account disputes this in the place of jealousy on the part of the king.
+Jalálu'd-Dín Rúmí was born at Balkh on September 30th, 1207, A.D., or according to Mohammedan reckoning, in 604 A.H. His father,
+Bahaū-'d-Dín, was a man of much learning, but gave offence to the reigning king by an attack on that monarch's innovations. Another account disputes this in the place of jealousy on the part of the king.
 Whatever the cause, however, Bahaū-'d-Dín left Balkh, together with his family, and settled at Nishapur. It was here that the celebrated Súfí, Farídu'd-Dín 'Attár, presented young Jalálu'd-Dín Rúmí with his _Asrarnama_,[1] and informed his father that the child would some day become famous throughout the world. After the destruction of Balkh the family went to Qonia,[2] an old Roman province, where the poet acquired his name Rúmí, or "the Roman." Young Jalál must have been a child prodigy if we are to believe the many wonderful stories of his early days. At six years of age he is said to have seen visions, taught his playmates philosophy, and performed many marvellous feats, such as flying into the celestial regions. On the death of his father Jalál took the professorial chair. He also founded an order of Dervishes known as Maulavis, where he authorised music and religious dance. When asked why he introduced singing and dance at a funeral, such practice being contrary to custom, Jalál replied: "When the human spirit, after years of imprisonment in the cage and dungeon of the body, is at length set free, and wings its flight to the Source whence it came, is not this an occasion for rejoicings, thanks, and dancing?" Jalál was an indomitable optimist. In his sayings, and still more in his poetry, we find an almost untrammelled ecstasy. The religious dances, known as Rizā Kulī, may in some way account for Jalál's occasional lack of care displayed in his poetry, and also for the outbursts not far removed from insanity. We are informed by Daulat Sháh that "There was a pillar in the Maulavi's house, and when he was drowned in the ocean of Love he used to take hold of that pillar and set himself turning round it." It was while turning round the pillar that he not infrequently dictated much of his poetry. As Mr. Arthur Symons has sung:
 
     I turn until my sense,

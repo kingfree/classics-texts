@@ -26,7 +26,8 @@ Proofreaders Europe at http://dp.rastko.net
 |have been left as they were in the original.             |
 +---------------------------------------------------------+
 
-[Illustration: The Story of Burnt Njal From the Icelandic of Njal Saga]
+[Illustration: The Story of Burnt Njal
+From the Icelandic of Njal Saga]
 
 THE STORY OF BURNT NJAL
 
@@ -76,7 +77,8 @@ There are many other Sagas relating to the same period, and handed down in like 
 
 But it is an old saying, that a story never loses in telling, and so we may expect it must have been with this story. For the facts which the Saga-teller related he was bound to follow the narrations of those who had gone before him, and if he swerved to or fro in this respect, public opinion and notorious fame was there to check and contradict him.[4] But the way in which he told the facts was his own, and thus it comes that some Sagas are better told than others, as the feeling and power of the narrator were above those of others. To tell a story truthfully was what was looked for from all men in those days; but to tell it properly and gracefully, and so to clothe the facts in fitting diction, was given to few, and of those few the Saga teller who first threw Njala into its present shape, was one of the first and foremost.
 
-With the change of faith and conversion of the Icelanders to Christianity, writing, and the materials for writing, first came into the land, about the year 1000. There is no proof that the earlier or Runic alphabet, which existed in heathen times, was ever used for any other purposes than those of simple monumental inscriptions, or of short legends on weapons or sacrificial vessels, or horns and drinking cups.
+With the change of faith and conversion of the Icelanders to
+Christianity, writing, and the materials for writing, first came into the land, about the year 1000. There is no proof that the earlier or Runic alphabet, which existed in heathen times, was ever used for any other purposes than those of simple monumental inscriptions, or of short legends on weapons or sacrificial vessels, or horns and drinking cups.
 But with the Roman alphabet came not only a readier means of expressing thought, but also a class of men who were wont thus to express themselves.... Saga after Saga was reduced to writing, and before the year 1200 it is reckoned that all the pieces of that kind of composition which relate to the history of Icelanders previous to the introduction of Christianity had passed from the oral into the written shape. Of all those Sagas, none were so interesting as Njal, whether as regarded the length of the story, the number and rank of the chiefs who appeared in it as actors, and the graphic way in which the tragic tale was told. As a rounded whole, in which each part is finely and beautifully polished, in which the two great divisions of the story are kept in perfect balance and counterpoise, in which each person who appears is left free to speak in a way which stamps him with a character of his own, while all unite in working towards a common end, no Saga had such claims on public attention as Njala, and it is certain none would sooner have been committed to writing. The latest period, therefore, that we can assign as the date at which our Saga was moulded into its present shape is the year 1200....
 
 It was a foster-father's duty, in old times, to rear and cherish the child which he had taken from the arms of its natural parents, his superiors in rank. And so may this work, which the translator has taken from the house of Icelandic scholars, his masters in knowledge, and which he has reared and fostered so many years under an English roof, go forth and fight the battle of life for itself, and win fresh fame for those who gave it birth. It will be reward enough for him who has first clothed it in an English dress if his foster-child adds another leaf to that evergreen wreath of glory which crowns the brows of Iceland's ancient worthies.
@@ -129,7 +131,8 @@ SIR GEORGE DASENT'S INTRODUCTION.
 
 THE NORTHMEN IN ICELAND.
 
-The men who colonized Iceland towards the end of the ninth century of the Christian æra, were of no savage or servile race. They fled from the overbearing power of the king, from that new and strange doctrine of government put forth by Harold Fairhair, 860-933, which made them the king's men at all times, instead of his only at certain times for special service, which laid scatts and taxes on their lands, which interfered with vested rights and world-old laws, and allowed the monarch to meddle and make with the freemen's allodial holdings. As we look at it now, and from another point of view, we see that what to them was unbearable tyranny was really a step in the great march of civilization and progress, and that the centralization and consolidation of the royal authority, according to Charlemagne's system, was in time to be a blessing to the kingdoms of the north. But to the freeman it was a curse. He fought against it as long as he could; worsted over and over again, he renewed the struggle, and at last, when the isolated efforts, which were the key-stone of his edifice of liberty, were fruitless, he sullenly withdrew from the field, and left the land of his fathers, where, as he thought, no free-born man could now care to live. Now it is that we hear of him in Iceland, where Ingolf was the first settler in the year 874, and was soon followed by many of his countrymen. Now, too, we hear of him in all lands. Now France--now Italy--now Spain, feel the fury of his wrath, and the weight of his arm. After a time, but not until nearly a century has passed, he spreads his wings for a wider flight, and takes service under the great emperor at Byzantium, or Micklegarth--the great city, the town of towns--and fights his foes from whatever quarter they come. The Moslem in Sicily and Asia, the Bulgarians and Slavonians on the shores of the Black Sea and in Greece, well know the temper of the Northern steel, which has forced many of their chosen champions to bite the dust. Wherever he goes the Northman leaves his mark, and to this day the lion at the entrance to the arsenal at Venice is scored with runes which tell of his triumph.
+The men who colonized Iceland towards the end of the ninth century of the Christian æra, were of no savage or servile race. They fled from the overbearing power of the king, from that new and strange doctrine of government put forth by Harold Fairhair, 860-933, which made them the king's men at all times, instead of his only at certain times for special service, which laid scatts and taxes on their lands, which interfered with vested rights and world-old laws, and allowed the monarch to meddle and make with the freemen's allodial holdings. As we look at it now, and from another point of view, we see that what to them was unbearable tyranny was really a step in the great march of civilization and progress, and that the centralization and consolidation of the royal authority, according to Charlemagne's system, was in time to be a blessing to the kingdoms of the north. But to the freeman it was a curse. He fought against it as long as he could; worsted over and over again, he renewed the struggle, and at last, when the isolated efforts, which were the key-stone of his edifice of liberty, were fruitless, he sullenly withdrew from the field, and left the land of his fathers, where, as he thought, no free-born man could now care to live. Now it is that we hear of him in Iceland, where Ingolf was the first settler in the year 874, and was soon followed by many of his countrymen. Now, too, we hear of him in all lands. Now France--now Italy--now Spain, feel the fury of his wrath, and the weight of his arm. After a time, but not until nearly a century has passed, he spreads his wings for a wider flight, and takes service under the great emperor at Byzantium, or Micklegarth--the great city, the town of towns--and fights his foes from whatever quarter they come. The Moslem in Sicily and Asia, the
+Bulgarians and Slavonians on the shores of the Black Sea and in Greece, well know the temper of the Northern steel, which has forced many of their chosen champions to bite the dust. Wherever he goes the Northman leaves his mark, and to this day the lion at the entrance to the arsenal at Venice is scored with runes which tell of his triumph.
 
 But of all countries, what were called the Western Lands were his favourite haunt. England, where the Saxons were losing their old dash and daring, and settling down into a sluggish sensual race; Ireland, the flower of Celtic lands, in which a system of great age and undoubted civilization was then fast falling to pieces, afforded a tempting battlefield in the everlasting feuds between chief and chief; Scotland, where the power of the Picts was waning, while that of the Scots had not taken firm hold on the country, and most of all the islands in the Scottish Main, Orkney, Shetland, and the outlying Faroe Isles;--all these were his chosen abode. In those islands he took deep root, established himself on the old system, shared in the quarrels of the chiefs and princes of the Mainland, now helped Pict and now Scot, roved the seas and made all ships prizes, and kept alive his old grudge against Harold Fairhair and the new system by a long series of piratical incursions on the Norway coast. So worrying did these Viking cruises at last become, that Harold, who meantime had steadily pursued his policy at home, and forced all men to bow to his sway or leave the land, resolved to crush the wasps that stung him summer after summer in their own nest. First of all he sent Kettle flatnose, a mighty chief, to subdue the foe; but though Kettle waged successful war, he kept what he won for himself. It was the old story of setting a thief to catch a thief; and Harold found that if he was to have his work done to his mind he must do it himself. He called on his chiefs to follow him, levied a mighty force, and, sailing suddenly with a fleet which must have seemed an armada in those days, he fell upon the Vikings in Orkney and Shetland, in the Hebrides and Western Isles, in Man and Anglesey, in the Lewes and Faroe--wherever he could find them he followed them up with fire and sword. Not once, but twice he crossed the sea after them, and tore them out so thoroughly, root and branch, that we hear no more of these lands as a lair of Vikings, but as the abode of Norse Jarls and their udallers (freeholders) who look upon the new state of things at home as right and just, and acknowledge the authority of Harold and his successors by an allegiance more or less dutiful at different times, but which was never afterwards entirely thrown off.
 
@@ -157,7 +160,8 @@ But this feeling was also shown in private life. When two tribes or peoples rush
 Thirdly, we must never forget that, as it is the Christian's duty to forgive his foes, and to be patient and long-suffering under the most grievous wrongs so it was the heathen's bounden duty to avenge all wrongs, and most of all those offered to blood relations, to his kith and kin, to the utmost limit of his power. Hence arose the constant blood-feuds between families, of which we shall hear so much in our story, but which we shall fail fully to understand, unless we keep in view, along with this duty of revenge, the right or property which all heads of houses had in their relations. Out of these twofold rights, of the right of revenge and the right of property, arose that strange medley of forbearance and blood-thirstiness which stamps the age.
 Revenge was a duty and a right, but property was no less a right; and so it rested with the father of a family either to take revenge, life for life, or to forego his vengeance, and take a compensation in goods or money for the loss he had sustained in his property. Out of this latter view arose those arbitrary tariffs for wounds or loss of life, which were gradually developed more or less completely in all the Teutonic and Scandinavian races, until every injury to life or limb had its proportionate price, according to the rank which the injured person bore in the social scale. These tariffs, settled by the heads of houses, are, in fact, the first elements of the law of nations; but it must be clearly understood that it always rested with the injured family either to follow up the quarrel by private war, or to call on the man who had inflicted the injury to pay a fitting fine. If he refused, the feud might be followed up on the battlefield, in the earliest times, or in later days, either by battle or by law. Of the latter mode of proceeding, we shall have to speak at greater length farther on; for the present, we content ourselves with indicating these different modes of settling a quarrel in what we have called the patriarchal state.
 
-A fourth great principle of his nature was the conviction of the worthlessness and fleeting nature of all worldly goods. One thing alone was firm and unshaken, the stability of well-earned fame. "Goods perish, friends perish, a man himself perishes, but fame never dies to him that hath won it worthily." "One thing I know that never dies, the judgment passed on every mortal man." Over all man's life hung a blind, inexorable fate, a lower fold of the same gloomy cloud that brooded over Odin and the Æsir. Nothing could avert this doom. When his hour came, a man must meet his death, and until his hour came he was safe. It might strike in the midst of the highest happiness, and then nothing could avert the evil, but until it struck he would come safe through the direst peril. This fatalism showed itself among this vigorous pushing race in no idle resignation. On the contrary, the Northman went boldly to meet the doom which he felt sure no effort of his could turn aside, but which he knew, if he met it like a man, would secure him the only lasting thing on earth--a name famous in songs and story. Fate must be met then, but the way in which it was met, that rested with a man himself, that, at least, was in his own power; there he might show his free will; and thus this principle, which might seem at first to be calculated to blunt his energies and weaken his strength of mind, really sharpened and hardened them in a wonderful way, for it left it still worth everything to a man to fight this stern battle of life well and bravely, while its blind inexorable nature allowed no room for any careful weighing of chances or probabilities, or for any anxious prying into the nature of things doomed once for all to come to pass. To do things like a man, without looking to the right or left, as Kari acted when he smote off Gunnar's head in Earl Sigurd's hall, was the Northman's pride. He must do them openly too, and show no shame for what he had done. To kill a man and say that you had killed him, was manslaughter; to kill him and not to take it on your hand was murder. To kill men at dead of night was also looked on as murder. To kill a foe and not bestow the rights of burial on his body by throwing sand or gravel over him, was also looked on as murder. Even the wicked Thiostolf throws gravel over Glum in our Saga, and Thord Freedmanson's complaint against Brynjolf the unruly was that he had buried Atli's body badly.
+A fourth great principle of his nature was the conviction of the worthlessness and fleeting nature of all worldly goods. One thing alone was firm and unshaken, the stability of well-earned fame. "Goods perish, friends perish, a man himself perishes, but fame never dies to him that hath won it worthily." "One thing I know that never dies, the judgment passed on every mortal man." Over all man's life hung a blind, inexorable fate, a lower fold of the same gloomy cloud that brooded over Odin and the Æsir. Nothing could avert this doom. When his hour came, a man must meet his death, and until his hour came he was safe. It might strike in the midst of the highest happiness, and then nothing could avert the evil, but until it struck he would come safe through the direst peril. This fatalism showed itself among this vigorous pushing race in no idle resignation. On the contrary, the Northman went boldly to meet the doom which he felt sure no effort of his could turn aside, but which he knew, if he met it like a man, would secure him the only lasting thing on earth--a name famous in songs and story. Fate must be met then, but the way in which it was met, that rested with a man himself, that, at least, was in his own power; there he might show his free will; and thus this principle, which might seem at first to be calculated to blunt his energies and weaken his strength of mind, really sharpened and hardened them in a wonderful way, for it left it still worth everything to a man to fight this stern battle of life well and bravely, while its blind inexorable nature allowed no room for any careful weighing of chances or probabilities, or for any anxious prying into the nature of things doomed once for all to come to pass. To do things like a man, without looking to the right or left, as Kari acted when he smote off Gunnar's head in Earl Sigurd's hall, was the
+Northman's pride. He must do them openly too, and show no shame for what he had done. To kill a man and say that you had killed him, was manslaughter; to kill him and not to take it on your hand was murder. To kill men at dead of night was also looked on as murder. To kill a foe and not bestow the rights of burial on his body by throwing sand or gravel over him, was also looked on as murder. Even the wicked Thiostolf throws gravel over Glum in our Saga, and Thord Freedmanson's complaint against Brynjolf the unruly was that he had buried Atli's body badly.
 Even in killing a foe there was an open gentlemanlike way of doing it, to fail in which was shocking to the free and outspoken spirit of the age. Thorgeir Craggeir and the gallant Kari wake their foes and give them time to arm themselves before they fall upon them; and Hrapp, too, the thorough Icelander of the common stamp, "the friend of his friends and the foe of his foes," stalks before Gudbrand and tells him to his face the crimes which he has committed. Robbery and piracy in a good straightforward wholesale way were honoured and respected; but to steal, to creep to a man's abode secretly at dead of night and spoil his goods, was looked upon as infamy of the worst kind. To do what lay before him openly and like a man, without fear of either foes, fiends, or fate; to hold his own and speak his mind, and seek fame without respect of persons; to be free and daring in all his deeds; to be gentle and generous to his friends and kinsmen; to be stern and grim to his foes, but even towards them to feel bound to fulfil all bounden duties; to be as forgiving to some as he was unyielding and unforgiving to others. To be no truce-breaker, nor talebearer nor backbiter. To utter nothing against any man that he would not dare to tell him to his face. To turn no man from his door who sought food or shelter, even though he were a foe--these were other broad principles of the Northman's life, further features of that steadfast faithful spirit which he brought with him to his new home....
 
 DAILY LIFE IN NJAL'S TIME.
@@ -798,7 +802,8 @@ So Augmund went out, and they went with him, and he brought them to a hall built
 
 Then Augmund said to Hrut--
 
-"Now will be proved the truth of all that I said to thee from Gunnhillda. Here is her high-seat, and in it thou shalt sit, and this seat thou shalt hold, though she comes herself into the hall."
+"Now will be proved the truth of all that I said to thee from
+Gunnhillda. Here is her high-seat, and in it thou shalt sit, and this seat thou shalt hold, though she comes herself into the hall."
 
 After that he made them good cheer, and they had sat down but a little while when Gunnhillda came in. Hrut wished to jump up and greet her.
 
@@ -1103,7 +1108,8 @@ After that they spoke no more of the matter, and Hauskuld made ready the bridal 
 
 Oswif and Thorwald also asked men to come, so that no fewer than one hundred guests were asked.
 
-There was a man named Swan, who dwelt in Bearfirth, which lies north from Steingrimsfirth. This Swan was a great wizard, and he was Hallgerda's mother's brother. He was quarrelsome, and hard to deal with, but Hallgerda asked him to the feast, and sends Thiostolf to him; so he went, and it soon got to friendship between him and Swan.
+There was a man named Swan, who dwelt in Bearfirth, which lies north from Steingrimsfirth. This Swan was a great wizard, and he was
+Hallgerda's mother's brother. He was quarrelsome, and hard to deal with, but Hallgerda asked him to the feast, and sends Thiostolf to him; so he went, and it soon got to friendship between him and Swan.
 
 Now men come to the feast, and Hallgerda sat upon the cross-bench, and she was a very merry bride. Thiostolf was always talking to her, though he sometimes found time to speak to Swan, and men thought their talking strange. The feast went off well, and Hauskuld paid down Hallgerda's portion with the greatest readiness. After he had done that, he said to Hrut--
 
@@ -1368,7 +1374,8 @@ CHAPTER XVII.
 
 GLUM'S SLAYING.
 
-Now Glum called men to follow him, and Thiostolf got ready and went with them. So they went up South Reykiardale and then up along by Baugagil and so south to Crossfell. But some of his band he sent to the Sulafells, and they all found very many sheep. Some of them, too, went by way of Scoradale, and it came about at last that those twain, Glum and Thiostolf, were left alone together. They went south from Crossfell and found there a flock of wild sheep, and they went from the south towards the fell, and tried to drive them down; but still the sheep got away from them up on the fell. Then each began to scold the other, and Thiostolf said at last that Glum had no strength save to tumble about in Hallgerda's arms.
+Now Glum called men to follow him, and Thiostolf got ready and went with them. So they went up South Reykiardale and then up along by Baugagil and so south to Crossfell. But some of his band he sent to the
+Sulafells, and they all found very many sheep. Some of them, too, went by way of Scoradale, and it came about at last that those twain, Glum and Thiostolf, were left alone together. They went south from Crossfell and found there a flock of wild sheep, and they went from the south towards the fell, and tried to drive them down; but still the sheep got away from them up on the fell. Then each began to scold the other, and Thiostolf said at last that Glum had no strength save to tumble about in Hallgerda's arms.
 
 Then Glum said--
 
@@ -1438,7 +1445,8 @@ CHAPTER XX.
 
 OF NJAL AND HIS CHILDREN.
 
-There was a man whose name was Njal. He was the son of Thorgeir Gelling, the son of Thorolf. Njal's mother's name was Asgerda. Njal dwelt at Bergthorsknoll in the land-isles; he had another homestead on Thorolfsfell. Njal was wealthy in goods, and handsome of face; no beard grew on his chin. He was so great a lawyer, that his match was not to be found. Wise too he was, and foreknowing and foresighted.[7] Of good counsel, and ready to give it, and all that he advised men was sure to be the best for them to do. Gentle and generous, he unravelled every man's knotty points who came to see him about them. Bergthora was his wife's name; she was Skarphedinn's daughter, a very high-spirited, brave-hearted woman, but somewhat hard-tempered. They had six children, three daughters and three sons, and they all come afterwards into this story.
+There was a man whose name was Njal. He was the son of Thorgeir Gelling, the son of Thorolf. Njal's mother's name was Asgerda. Njal dwelt at Bergthorsknoll in the land-isles; he had another homestead on
+Thorolfsfell. Njal was wealthy in goods, and handsome of face; no beard grew on his chin. He was so great a lawyer, that his match was not to be found. Wise too he was, and foreknowing and foresighted.[7] Of good counsel, and ready to give it, and all that he advised men was sure to be the best for them to do. Gentle and generous, he unravelled every man's knotty points who came to see him about them. Bergthora was his wife's name; she was Skarphedinn's daughter, a very high-spirited, brave-hearted woman, but somewhat hard-tempered. They had six children, three daughters and three sons, and they all come afterwards into this story.
 
 CHAPTER XXI.
 
@@ -1549,7 +1557,8 @@ Then Hrut said, "Thou art a skald, Hedinn. But hast thou never heard how things 
   Sharp sword oft of old he reddened,
   Not to stand in strife with thee.
 
-So they went on, till Hrut, in answer told him how the suit must be taken up, and recited the summons. Hedinn repeated it all wrong, and Hrut burst out laughing, and had no mistrust. Then he said, Hrut must summon once more, and Hrut did so. Then Hedinn repeated the summons a second time, and this time right, and called his companions to witness how he summoned Hrut in a suit which Unna Mord's daughter had made over to him with her plighted hand. At night he went to sleep like other men, but as soon as ever Hrut was sound asleep, they took their clothes and arms, and went out and came to their horses, and rode off across the river, and so up along the bank by Hiardarholt till the dale broke off among the hills, and so there they are upon the fells between Laxriverdale and Hawkdale, having got to a spot where no one could find them unless he had fallen on them by chance.
+So they went on, till Hrut, in answer told him how the suit must be taken up, and recited the summons. Hedinn repeated it all wrong, and Hrut burst out laughing, and had no mistrust. Then he said, Hrut must summon once more, and Hrut did so. Then Hedinn repeated the summons a second time, and this time right, and called his companions to witness how he summoned Hrut in a suit which Unna Mord's daughter had made over to him with her plighted hand. At night he went to sleep like other men, but as soon as ever Hrut was sound asleep, they took their clothes and arms, and went out and came to their horses, and rode off across the river, and so up along the bank by Hiardarholt till the dale broke off among the hills, and so there they are upon the fells between
+Laxriverdale and Hawkdale, having got to a spot where no one could find them unless he had fallen on them by chance.
 
 Hauskuld wakes up that night at Hauskuldstede, and roused all his household, "I will tell you my dream," he said. "I thought I saw a great bear go out of this house, and I knew at once this beast's match was not to be found; two cubs followed him, wishing well to the bear, and they all made for Hrutstede, and went into the house there. After that I woke. Now I wish to ask if any of you saw aught about yon tall man."
 
@@ -1958,11 +1967,13 @@ These were all Gunnar's kinsmen, and great champions. Gunnar bade them all to th
 
 Gunnar had also bidden Valgard the guileful, and Wolf Aurpriest, and their sons Runolf and Mord.
 
-Hauskuld and Hrut came to the wedding with a very great company, and the sons of Hauskuld, Torleik, and Olof, were there; the bride, too, came along with them, and her daughter Thorgerda came also, and she was one of the fairest of women; she was then fourteen winters old. Many other women were with her, and besides there were Thorkatla Asgrim Ellidagrim's son's daughter, and Njal's two daughters, Thorgerda and Helga.
+Hauskuld and Hrut came to the wedding with a very great company, and the sons of Hauskuld, Torleik, and Olof, were there; the bride, too, came along with them, and her daughter Thorgerda came also, and she was one of the fairest of women; she was then fourteen winters old. Many other women were with her, and besides there were Thorkatla Asgrim
+Ellidagrim's son's daughter, and Njal's two daughters, Thorgerda and Helga.
 
 Gunnar had already many guests to meet them, and he thus arranged his men. He sat on the middle of the bench, and on the inside, away from him, Thrain Sigfus' son, then Wolf Aurpriest, then Valgard the guileful, then Mord and Runolf, then the other sons of Sigfus, Lambi sat outermost of them.
 
-Next to Gunnar on the outside, away from him, sat Njal, then Skarphedinn, then Helgi, then Grim, then Hauskuld Njal's son, then Hafr the Wise, then Ingialld from the Springs, then the sons of Thorir from Holt away east. Thorir would sit outermost of the men of mark, for every one was pleased with the seat he got.
+Next to Gunnar on the outside, away from him, sat Njal, then
+Skarphedinn, then Helgi, then Grim, then Hauskuld Njal's son, then Hafr the Wise, then Ingialld from the Springs, then the sons of Thorir from Holt away east. Thorir would sit outermost of the men of mark, for every one was pleased with the seat he got.
 
 Hauskuld, the bride's father, sat on the middle of the bench over against Gunnar, but his sons sat on the inside away from him; Hrut sat on the outside away from Hauskuld, but it is not said how the others were placed. The bride sat in the middle of the cross-bench on the dais; but on one hand of her sat her daughter Thorgerda, and on the other Thorkatla Asgrim Ellidagrim's son's daughter.
 
@@ -2095,7 +2106,8 @@ She asked whence he came.
 
 "Whither shalt thou go?" she says.
 
-"I am a homeless man," says he, "and I thought to see Njal and Skarphedinn, and know if they would take me in."
+"I am a homeless man," says he, "and I thought to see Njal and
+Skarphedinn, and know if they would take me in."
 
 "What work is handiest to thee?" says she.
 
@@ -2510,7 +2522,8 @@ Now men ride home from the Thing; and when Gunnar came home, he said to Sigmund-
 "Thou art a more unlucky man than I thought, and turnest thy good gifts to thine own ill. But still I have made peace for thee with Njal and his sons; and now, take care that thou dost not let another fly come into thy mouth. Thou art not at all after my mind, thou goest about with jibes and jeers, with scorn and mocking; but that is not my turn of mind. That is why thou gettest on so well with Hallgerda, because ye two have your minds more alike."
 
 Gunnar scolded him a long time, and he answered him well, and said he would follow his counsel more for the time to come than he had followed it hitherto. Gunnar told him then they might get on together. Gunnar and Njal kept up their friendship though the rest of their people saw little of one another. It happened once that some gangrel women came to Lithend from Bergthorsknoll; they were great gossips and rather spiteful tongued. Hallgerda had a bower, and sate often in it, and there sate with her daughter Thorgerda, and there too were Thrain and Sigmund, and a crowd of women. Gunnar was not there nor Kolskegg. These gangrel women went into the bower, and Hallgerda greeted them, and made room for them; then she asked them for news, but they said they had none to tell.
-Hallgerda asked where they had been over night; they said at Bergthorsknoll.
+Hallgerda asked where they had been over night; they said at
+Bergthorsknoll.
 
 "What was Njal doing?" she says.
 
@@ -2689,7 +2702,8 @@ CHAPTER XLVI.
 
 OF GIZUR THE WHITE AND GEIR THE PRIEST.
 
-There was a man named Gizur the White; he was Teit's son; Kettlebjorn the Old's son, of Mossfell. Gizur the White kept house at Mossfell, and was a great chief. That man is also named in this story, whose name was Geir the priest; his mother was Thorkatla, another daughter of Kettlebjorn the Old of Mossfell. Geir kept house at Lithe. He and Gizur backed one another in every matter. At that time Mord Valgard's son kept house at Hof on the Rangrivervales; he was crafty and spiteful. Valgard his father was then abroad, but his mother was dead. He was very envious of Gunnar of Lithend. He was wealthy, so far as goods went, but had not many friends.
+There was a man named Gizur the White; he was Teit's son; Kettlebjorn the Old's son, of Mossfell. Gizur the White kept house at Mossfell, and was a great chief. That man is also named in this story, whose name was Geir the priest; his mother was Thorkatla, another daughter of
+Kettlebjorn the Old of Mossfell. Geir kept house at Lithe. He and Gizur backed one another in every matter. At that time Mord Valgard's son kept house at Hof on the Rangrivervales; he was crafty and spiteful. Valgard his father was then abroad, but his mother was dead. He was very envious of Gunnar of Lithend. He was wealthy, so far as goods went, but had not many friends.
 
 CHAPTER XLVII.
 
@@ -3115,7 +3129,8 @@ Now we must take up the story, and say that Gunnar was out of doors at Lithend, 
 
 Gunnar said, "That must be Otkell".
 
-The lad said, "I have often heard many temper-trying words of Skamkell's; for Skamkell spoke away there East at Dale, and said that thou sheddest tears when they rode over thee; but I tell it thee because I cannot bear to listen to such speeches of worthless men".
+The lad said, "I have often heard many temper-trying words of
+Skamkell's; for Skamkell spoke away there East at Dale, and said that thou sheddest tears when they rode over thee; but I tell it thee because I cannot bear to listen to such speeches of worthless men".
 
 "We must not be word-sick," says Gunnar, "but from this day forth thou shalt do no other work than what thou choosest for thyself."
 
@@ -3194,7 +3209,8 @@ CHAPTER LV.
 
 NJAL'S ADVICE TO GUNNAR.
 
-Now those tidings are heard far and wide, and many say that they thought they had not happened before it was likely. Gunnar rode to Bergthorsknoll and told Njal of these deeds.
+Now those tidings are heard far and wide, and many say that they thought they had not happened before it was likely. Gunnar rode to
+Bergthorsknoll and told Njal of these deeds.
 
 Njal said, "Thou hast done great things, but thou hast been sorely tried."
 
@@ -3616,7 +3632,8 @@ After that they parted; and Gunnar and his brothers had then wounded many men wh
 
 Gunnar brought Hjort home, laid out on his shield, and he was buried in a cairn there. Many men grieved for him, for he had many dear friends.
 
-Starkad came home, too, and Hildigunna dressed his wounds and Thorgeir's, and said, "Ye would have given a great deal not to have fallen out with Gunnar".
+Starkad came home, too, and Hildigunna dressed his wounds and
+Thorgeir's, and said, "Ye would have given a great deal not to have fallen out with Gunnar".
 
 "So we would," says Starkad.
 
@@ -3826,7 +3843,8 @@ Now it is to be told of Njal how he rides to meet these namesakes.
 
 "Unwarily ye lie here," he says, "or for what end shall this journey have been made? And Gunnar is not a man to be trifled with. But if the truth must be told then, this is the greatest treason. Ye shall also know this, that Gunnar is gathering force, and he will come here in the twinkling of an eye, and slay you all, unless ye ride away home."
 
-They bestirred them at once, for they were in great fear, and took their weapons, and mounted their horses and galloped home under the Threecorner.
+They bestirred them at once, for they were in great fear, and took their weapons, and mounted their horses and galloped home under the
+Threecorner.
 
 Njal fared to meet Gunnar and bade him not to break up his company.
 
@@ -3837,7 +3855,8 @@ CHAPTER LXIX.
 
 OLAF THE PEACOCK'S GIFTS TO GUNNAR.
 
-Gunnar thanked Njal for his aid, and Njal rode away under the Threecorner, and told those namesakes that Gunnar would not break up his band of men before he had fought it out with them.
+Gunnar thanked Njal for his aid, and Njal rode away under the
+Threecorner, and told those namesakes that Gunnar would not break up his band of men before he had fought it out with them.
 
 They began to offer terms for themselves, and were full of dread, and bade Njal to come between them with an offer of atonement.
 
@@ -4297,7 +4316,8 @@ Now this token happened at Lithend, that the neat-herd and the serving-maid were
 
 Then they went over to Bergthorsknoll and told Njal, but he made them tell it three times over.
 
-After that, he had a long talk all alone with Skarphedinn; and Skarphedinn took his weapons and goes with them to Lithend.
+After that, he had a long talk all alone with Skarphedinn; and
+Skarphedinn took his weapons and goes with them to Lithend.
 
 Rannveig and Hogni gave him a hearty welcome, and were very glad to see him. Rannveig asked him to stay there some time, and he said he would.
 
@@ -4924,7 +4944,8 @@ But when the Earl heard of Thrain's words, then he said--
 
 "Tis not my want of foresight which caused this, but rather their ill-fellowship, which will drag them both to death."
 
-Thrain was a short time out on the sea, and so came to Iceland, and fared home to his house. Hrapp went along with Thrain, and was with him that year; but the spring after, Thrain got him a homestead at Hrappstede, and he dwelt there; but yet he spent most of his time At Gritwater. He was thought to spoil everything there, and some men even said that he was too good friends with Hallgerda, and that he led her astray, but some spoke against that.
+Thrain was a short time out on the sea, and so came to Iceland, and fared home to his house. Hrapp went along with Thrain, and was with him that year; but the spring after, Thrain got him a homestead at
+Hrappstede, and he dwelt there; but yet he spent most of his time At Gritwater. He was thought to spoil everything there, and some men even said that he was too good friends with Hallgerda, and that he led her astray, but some spoke against that.
 
 Thrain gave the Vulture to his kinsman, Mord the reckless; that Mord slew Oddi Haldor's son, east in Gautawick by Berufirth.
 
@@ -5049,7 +5070,8 @@ THE QUARREL OF NJAL'S SONS WITH THRAIN SIGFUS' SON.
 
 Hrapp owned a farm at Hrappstede, but for all that he was always at Gritwater, and he was thought to spoil everything there. Thrain was good to him.
 
-Once on a time it happened that Kettle of the Mark was at Bergthorsknoll; then Njal's sons told him of their wrongs and hardships, and said they had much to lay at Thrain Sigfus' son's door, whenever they chose to speak about it.
+Once on a time it happened that Kettle of the Mark was at
+Bergthorsknoll; then Njal's sons told him of their wrongs and hardships, and said they had much to lay at Thrain Sigfus' son's door, whenever they chose to speak about it.
 
 Njal said it would be best that Kettle should talk with his brother Thrain about it, and he gave his word to do so.
 
@@ -5165,7 +5187,9 @@ Thrain said that he meant to ride home that evening, but Runolf said that he oug
 
 "That is fear, and I will none of it," answers Thrain.
 
-Now those gangrel women whom they had put across the Fleet came to Bergthorsknoll, and Bergthora asked whence they came, but they answered, "Away east under Eyjafell".
+Now those gangrel women whom they had put across the Fleet came to
+Bergthorsknoll, and Bergthora asked whence they came, but they answered,
+"Away east under Eyjafell".
 
 "Then, who put you across Markfleet?" said Bergthora.
 
@@ -5377,7 +5401,8 @@ CHAPTER XCVI.
 
 OF THE CHANGE OF FAITH.
 
-There had been a change of rulers in Norway, Earl Hacon was dead and gone, but in his stead was come Olaf Tryggvi's son. That was the end of Earl Hacon, that Kark, the thrall, cut his throat at Rimul in Gaulardale.
+There had been a change of rulers in Norway, Earl Hacon was dead and gone, but in his stead was come Olaf Tryggvi's son. That was the end of Earl Hacon, that Kark, the thrall, cut his throat at Rimul in
+Gaulardale.
 
 Along with that was heard that there had been a change of faith in Norway; they had cast off the old faith, but King Olaf had christened the western lands, Shetland, and the Orkneys, and the Faroe Isles.
 
@@ -5839,7 +5864,8 @@ Hauskuld was at home, and meets him at once. Lyting told him of these deeds.
 
 "So it shall be," says Hauskuld.
 
-After that Hauskuld made them saddle his horse, and rode to Bergthorsknoll with five men. Njal's sons were then come home and had laid them down to sleep.
+After that Hauskuld made them saddle his horse, and rode to
+Bergthorsknoll with five men. Njal's sons were then come home and had laid them down to sleep.
 
 Hauskuld went at once to see Njal, and they began to talk.
 
@@ -6313,7 +6339,8 @@ There, too, was Thorhall Asgrim's son, and Njal's foster-son. The sons of Njal l
 
 "There will ever be most good in thee," said Njal, "when there is most need of it."
 
-So they all busked them to ride away from home, and were nigh thirty men in all, and rode till they came to Thursowater. Then came after them Njal's kinsmen, Thorleif crow, and Thorgrim the big; they were Holt-Thorir's sons, and offered their help and following to Njal's sons, and they took that gladly.
+So they all busked them to ride away from home, and were nigh thirty men in all, and rode till they came to Thursowater. Then came after them Njal's kinsmen, Thorleif crow, and Thorgrim the big; they were
+Holt-Thorir's sons, and offered their help and following to Njal's sons, and they took that gladly.
 
 So they rode altogether across Thursowater, until they came on Laxwater bank, and took a rest and baited their horses there, and there Hjallti's Skeggi's son came to meet them, and Njal's sons fell to talking with him, and they talked long and low.
 
@@ -6335,7 +6362,8 @@ Asgrim sate him down on a stool before Njal, and asked--
 
 But all those who were in the house thanked him, and said, that was bravely spoken. They were there that night, but the day after all Asgrim's band came thither.
 
-And after that they all rode together till they come up on the Thingfield, and fit up their booths.
+And after that they all rode together till they come up on the
+Thingfield, and fit up their booths.
 
 CHAPTER CXVIII.
 
@@ -6786,7 +6814,8 @@ Then Kettle of the Mark answered--
 
 "It is most fitting," said Flosi, "that I should agree to undertake this as your prayer asks; and now I will lay down the course which we shall follow, and my counsel is, that each man ride home from the Thing and look after his household during the summer, so long as men's haymaking lasts. I, too, will ride home, and be at home this summer; but when that Lord's day comes on which winter is eight weeks off, then I will let them sing me a mass at home, and afterwards ride west across Loomnips Sand; each of our men shall have two horses. I will not swell our company beyond those which have now taken the oath, for we have enough and to spare if all keep true tryst. I will ride all the Lord's day and the night as well, but at even on the second day of the week, I shall ride up to Threecorner ridge about mid-even. There shall ye then be all come who have sworn an oath in this matter. But if there be any one who has not come, and who has joined us in this quarrel, then that man shall lose nothing save his life, if we may have our way."
 
-"How does that hang together," said Kettle, "that thou canst ride from home on the Lord's day, and come the second day of the week to Threecorner ridge?"
+"How does that hang together," said Kettle, "that thou canst ride from home on the Lord's day, and come the second day of the week to
+Threecorner ridge?"
 
 "I will ride," said Flosi, "up from Skaptartongue, and north of the Eyjafell Jokul, and so down into Godaland, and it may be done if I ride fast. And now I will tell you my whole purpose, that when we meet there all together, we shall ride to Bergthorsknoll with all our band, and fall on Njal's sons with fire and sword, and not turn away before they are all dead. Ye shall hide this plan, for our lives lie on it. And now we will take to our horses and ride home."
 
@@ -6862,7 +6891,8 @@ CHAPTER CXXV.
 
 FLOSI'S JOURNEY FROM HOME.
 
-Flosi busked him from the east when two months were still to winter, and summoned to him all his men who had promised him help and company. Each of them had two horses and good weapons, and they all came to Swinefell, and were there that night.
+Flosi busked him from the east when two months were still to winter, and summoned to him all his men who had promised him help and company. Each of them had two horses and good weapons, and they all came to
+Swinefell, and were there that night.
 
 Flosi made them say prayers betimes on the Lord's day, and afterwards they sate down to meat. He spoke to his household, and told them what work each was to do while he was away. After that he went to his horses.
 
@@ -7269,7 +7299,8 @@ After that he rode into Thursodale to Hjallti Skeggi's son, and as he went along
 
 After that they rode both together to see Hjallti Skeggi's son, and told him the tidings. He took these deeds ill, and said there was the greatest need to ride after them and slay them all.
 
-After that he gathered men and roused the whole country; now he and Kari and Ingialld ride with this band to meet Mord Valgard's son, and they found him at Holtford, and Mord was there waiting for them with a very great company. Then they parted the hue and cry; some fared the straight road by the east coast to Selialandsmull, but some went up to Fleetlithe, and other-some the higher road thence to Threecorner ridge, and so down into Godaland. Thence they rode north to Sand. Some too rode as far as Fishwaters, and there turned back. Some the coast road east to Holt, and told Thorgeir the tidings, and asked whether they had not ridden by there.
+After that he gathered men and roused the whole country; now he and Kari and Ingialld ride with this band to meet Mord Valgard's son, and they found him at Holtford, and Mord was there waiting for them with a very great company. Then they parted the hue and cry; some fared the straight road by the east coast to Selialandsmull, but some went up to
+Fleetlithe, and other-some the higher road thence to Threecorner ridge, and so down into Godaland. Thence they rode north to Sand. Some too rode as far as Fishwaters, and there turned back. Some the coast road east to Holt, and told Thorgeir the tidings, and asked whether they had not ridden by there.
 
 "This is how it is," said Thorgeir, "though I am not a mighty chief, yet Flosi would take other counsel than to ride under my eyes, when he has slain Njal, my father's brother, and my cousins; and there is nothing left for any of you but e'en to turn back again, for ye should have hunted longer nearer home; but tell this to Kari, that he must ride hither to me and be here with me if he will; but though he will not come hither east, still I will look after his farm at Dyrholms if he will, but tell him too that I will stand by him and ride with him to the Althing. And he shall also know this, that we brothers are the next of kin to follow up the feud, and we mean so to take up the suit, that outlawry shall follow and after that revenge, man for man, if we can bring it about; but I do not go with you now, because I know naught will come of it, and they will now be as wary as they can of themselves."
 
@@ -7342,7 +7373,8 @@ They sought for the bones of Grim, and found them in the midst of the hall. They
 
 Kari rode to Tongue to Asgrim Ellidagrim's son. By that time Thorhalla was come home, and she had already told the tidings. Asgrim took Kari by both hands, and bade him be there all that year. Kari said so it should be.
 
-Asgrim asked besides all the folk who had been in the house at Bergthorsknoll to stay with him. Kari said that was well offered, and said he would take it on their behalf.
+Asgrim asked besides all the folk who had been in the house at
+Bergthorsknoll to stay with him. Kari said that was well offered, and said he would take it on their behalf.
 
 Then all the folk were flitted thither.
 
@@ -7637,7 +7669,8 @@ Flosi said he knew nothing about who were the best lawyers.
 
 "There is a man named Eyjolf," said Bjarni; "he is Bolverk's son, and he is the best lawyer in the Westfirther's Quarter; but you will need to give him much money if you are to bring him into the suit, but still we must not stop at that. We must also go with our arms to all law business, and be most wary of ourselves, but not meddle with them before we are forced to fight for our lives. And now I will go with thee, and set out at once on our begging for help, for now methinks the peace will be kept but a little while longer."
 
-After that they go out of the booth, and to the booths of the Axefirthers. Then Bjarni talks with Lyting and Bleing, and Hroi Arnstein's son, and he got speedily whatever he asked of them. Then they fared to see Kol, the son of Killing-Skuti, and Eyvind Thorkel's son, the son of Askel the priest, and asked them for their help; but they stood out a long while, but the end of it was that they took three marks of silver for it, and so went into the suit with them.
+After that they go out of the booth, and to the booths of the
+Axefirthers. Then Bjarni talks with Lyting and Bleing, and Hroi Arnstein's son, and he got speedily whatever he asked of them. Then they fared to see Kol, the son of Killing-Skuti, and Eyvind Thorkel's son, the son of Askel the priest, and asked them for their help; but they stood out a long while, but the end of it was that they took three marks of silver for it, and so went into the suit with them.
 
 Then they went to the booths of the men of Lightwater, and stayed there some time. Flosi begged the men of Lightwater for help, but they were stubborn and hard to win over, and then Flosi said, with much wrath, "Ye are ill-behaved! ye are grasping and wrongful at home in your own country, and ye will not help men at the Thing, though they need it. No doubt you will be held up to reproach at the Thing, and very great blame will be laid on you if ye bare not in mind that scorn and those biting words which Skarphedinn hurled at you men of Lightwater."
 
@@ -7867,7 +7900,8 @@ Eyjolf Bolverk's son went to his booth with Flosi; they passed east around the b
 
 "What counsel is now to be taken?" says Flosi.
 
-"I will give thee a piece of advice," said Eyjolf. "Now thou shalt hand over thy priesthood to thy brother Thorgeir, but declare that thou hast joined the Thing of Askel the priest the son of Thorkettle, north away in Reykiardale; but if they do not know this, then may be that this will harm them, for they will be sure to plead their suit in the Eastfirther's court, but they ought to plead it in the Northlanders' court, and they will overlook that, and it is a Fifth Court matter against them if they plead their suit in another court than that in which they ought, and then we will take that suit up, but not until we have no other choice left."
+"I will give thee a piece of advice," said Eyjolf. "Now thou shalt hand over thy priesthood to thy brother Thorgeir, but declare that thou hast joined the Thing of Askel the priest the son of Thorkettle, north away in Reykiardale; but if they do not know this, then may be that this will harm them, for they will be sure to plead their suit in the
+Eastfirther's court, but they ought to plead it in the Northlanders' court, and they will overlook that, and it is a Fifth Court matter against them if they plead their suit in another court than that in which they ought, and then we will take that suit up, but not until we have no other choice left."
 
 "May be," said Flosi, "that we shall get the worth of the ring."
 
@@ -8133,7 +8167,8 @@ Now the messenger went his way back and told Mord and Asgrim.
 
 After that they went to the Hill of Laws, and Mord Valgard's son took witness.
 
-"I take witness to this that I summon Flosi Thord's son, for that he gave money for his help here at the Thing to Eyjolf Bolverk's son. I say that he ought on this charge to be made a guilty outlaw, for this sake alone to be forwarded or to be allowed the right of frithstow [sanctuary], if his fine and bail are brought forward at the execution levied on his house and goods, but else to become a thorough outlaw. I say all his goods are forfeited, half to me and half to the men of the Quarter who have the right by law to take his goods after he has been outlawed. I summon this cause before the Fifth Court, whither the cause ought to come by law; I summon it to be pleaded now and to full outlawry. I summon with a lawful summons. I summon in the hearing of all men at the Hill of Laws."
+"I take witness to this that I summon Flosi Thord's son, for that he gave money for his help here at the Thing to Eyjolf Bolverk's son. I say that he ought on this charge to be made a guilty outlaw, for this sake alone to be forwarded or to be allowed the right of frithstow
+[sanctuary], if his fine and bail are brought forward at the execution levied on his house and goods, but else to become a thorough outlaw. I say all his goods are forfeited, half to me and half to the men of the Quarter who have the right by law to take his goods after he has been outlawed. I summon this cause before the Fifth Court, whither the cause ought to come by law; I summon it to be pleaded now and to full outlawry. I summon with a lawful summons. I summon in the hearing of all men at the Hill of Laws."
 
 With a like summons he summoned Eyjolf Bolverk's son, for that he had taken and received the money, and he summoned him for that sake to the Fifth Court.
 
@@ -8141,7 +8176,8 @@ Again a second time he summoned Flosi and Eyjolf, for that sake that they had br
 
 Then they went away to the Court of Laws, there the Fifth Court was then set.
 
-Now when Mord and Asgrim had gone away, then the judges in the Eastfirthers' Court could not agree how they should give judgment, for some of them wished to give judgment for Flosi, but some for Mord and Asgrim. Then Flosi and Eyjolf tried to divide the court, and there they stayed, and lost time over that while the summoning at the Hill of Laws was going on. A little while after Flosi and Eyjolf were told that they had been summoned at the Hill of Laws into the Fifth Court, each of them with two summons. Then Eyjolf said--
+Now when Mord and Asgrim had gone away, then the judges in the
+Eastfirthers' Court could not agree how they should give judgment, for some of them wished to give judgment for Flosi, but some for Mord and Asgrim. Then Flosi and Eyjolf tried to divide the court, and there they stayed, and lost time over that while the summoning at the Hill of Laws was going on. A little while after Flosi and Eyjolf were told that they had been summoned at the Hill of Laws into the Fifth Court, each of them with two summons. Then Eyjolf said--
 
 "In an evil hour have we loitered here while they have been before us in quickness of summoning. Now hath come out Thorhall's cunning, and no man is his match in wit. Now they have the first right to plead their cause before the court, and that was everything for them; but still we will go to the Hill of Laws, and set our suit on foot against them, though that will now stand us in little stead."
 
@@ -8456,7 +8492,8 @@ Then they rode east to Myrdale, and there they met a man who had turf-panniers o
 
 "Why," said the other, "because the prey is now before thy hand. The sons of Sigfus rode by a while ago, and mean to sleep the whole day east in Carlinedale, for they mean to go no farther to-night than to Headbrink."
 
-After that they rode on their way east on Arnstacks heath, and there is nothing to be told of their journey before they came to Carlinedale-water.
+After that they rode on their way east on Arnstacks heath, and there is nothing to be told of their journey before they came to
+Carlinedale-water.
 
 The stream was high, and now they rode up along the river, for they saw their horses with saddles. They rode now thitherward, and saw that there were men asleep in a dell and their spears were standing upright in the ground a little below them. They took the spears from them, and threw them into the river.
 
@@ -8747,7 +8784,8 @@ Then Thorstein Geirleif's son rushed at Kari, and thought to take him in flank, 
 
 A little while after he gave Gunnar of Skal, a good man and true, his death-blow. As for Bjorn, he had wounded three men who had tried to give Kari wounds, and yet he was never so far forward that he was in the least danger, nor was he wounded, nor was either of those companions hurt in that fight, but all those that got away were wounded.
 
-Then they ran for their horses, and galloped them off across Skaptarwater as hard as they could; and they were so scared that they stopped at no house, nor did they dare to stay and tell the tidings anywhere.
+Then they ran for their horses, and galloped them off across
+Skaptarwater as hard as they could; and they were so scared that they stopped at no house, nor did they dare to stay and tell the tidings anywhere.
 
 Kari and Bjorn hooted and shouted after them as they galloped off. So they rode east to Woodcombe, and did not draw bridle till they came to Swinefell.
 
@@ -8936,7 +8974,8 @@ There they heard tidings from the west out of the Orkneys of all that was done t
 
 Earl Sigurd bade to his feast at Yule Earl Gilli, his brother-in-law, out of the Southern Isles; he had to wife Swanlauga, Earl Sigurd's sister; and then too came to see Earl Sigurd that king from Ireland whose name was Sigtrygg. He was a son of Olaf rattle, but his mother's name was Kormlada; she was the fairest of all women, and best gifted in everything that was not in her own power, but it was the talk of men that she did all things ill over which she had any power.
 
-Brian was the name of the king who first had her to wife, but they were then parted. He was the best-natured of all kings. He had his seat in Connaught, in Ireland; his brother's name was Wolf the quarrelsome, the greatest champion and warrior; Brian's foster-child's name was Kerthialfad. He was the son of King Kylfi, who had many wars with King Brian, and fled away out of the land before him, and became a hermit; but when King Brian went south on a pilgrimage, then he met King Kylfi, and then they were atoned, and King Brian took his son Kerthialfad to him, and loved him more than his own sons. He was then full grown when these things happened, and was the boldest of all men.
+Brian was the name of the king who first had her to wife, but they were then parted. He was the best-natured of all kings. He had his seat in Connaught, in Ireland; his brother's name was Wolf the quarrelsome, the greatest champion and warrior; Brian's foster-child's name was
+Kerthialfad. He was the son of King Kylfi, who had many wars with King Brian, and fled away out of the land before him, and became a hermit; but when King Brian went south on a pilgrimage, then he met King Kylfi, and then they were atoned, and King Brian took his son Kerthialfad to him, and loved him more than his own sons. He was then full grown when these things happened, and was the boldest of all men.
 
 Duncan was the name of the first of King Brian's sons; the second was Margad; the third, Takt, whom we call Tann, he was the youngest of them; but the elder sons of King Brian were full grown, and the briskest of men.
 

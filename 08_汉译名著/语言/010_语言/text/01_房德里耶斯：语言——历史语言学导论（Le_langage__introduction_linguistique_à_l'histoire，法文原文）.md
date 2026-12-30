@@ -491,7 +491,8 @@ En  agissant  ainsi,  l'auteur  se  flatte  d'avoir  rendu  sa  tâche possible,
 
 PRÉFACE  5
 
-Même  réduite  à  ce  programme,  l'entreprise  semblera  peutêtre  téméraire.  Ce  qui  a  décidé  l'auteur  à  la  tenter,  c'est  l'appui précieux  qu'il  a  trouvé  auprès  de  quelques  amis  qui  ont  bien voulu  s'intéresser  à  son  œuvre;  il  se  fait  un  plaisir  de  les remercier  ici.  M.  A.  Meillet,  qui  a  été  l'instigateur  de  l'ouvrage, a  pris  la  peine  d'en  relire  le  manuscrit  et  de  discuter avec  l'auteur  plus  d'une  des  questions  traitées;  puisse  le  lecteur reconnaître  les  traces  de  son  influence  !  Un  autre  collègue  et ami,  M.  Jules  Blogh,  a  également  revu  la  totalité  du  manuscrit et  fait  profiter  l'auteur  de  nombreuses  remarques.  Enfin,  il  ne  saurait taire  ce  qu'il  doit  à  ses  chers  confrères  de  la  Société  de Linguistique,  MM.  Delafosse,  Deny,  Gaudefroy-Demombynes, Isidore  Lévy,  Lévy-Bruhl  et  Pelliot.  Grâce  à  eux,  plusieurs chapitres  du  livre  se  sont  enrichis  d'une  documentation  directe et  originale.  Sur  les  points  où  leur  complaisance  a  été  mise  à contribution,  le  livre  a  gagné  une  précision  dont  il  faut  leur reporter  tout  le  mérite.  Il  n'a  pas  tenu  à  eux  que  dans  l'ensemble il  ne  fût  meilleur.
+Même  réduite  à  ce  programme,  l'entreprise  semblera  peutêtre  téméraire.  Ce  qui  a  décidé  l'auteur  à  la  tenter,  c'est  l'appui précieux  qu'il  a  trouvé  auprès  de  quelques  amis  qui  ont  bien voulu  s'intéresser  à  son  œuvre;  il  se  fait  un  plaisir  de  les remercier  ici.  M.  A.  Meillet,  qui  a  été  l'instigateur  de  l'ouvrage, a  pris  la  peine  d'en  relire  le  manuscrit  et  de  discuter avec  l'auteur  plus  d'une  des  questions  traitées;  puisse  le  lecteur reconnaître  les  traces  de  son  influence  !  Un  autre  collègue  et ami,  M.  Jules  Blogh,  a  également  revu  la  totalité  du  manuscrit et  fait  profiter  l'auteur  de  nombreuses  remarques.  Enfin,  il  ne  saurait taire  ce  qu'il  doit  à  ses  chers  confrères  de  la  Société  de Linguistique,  MM.  Delafosse,  Deny,  Gaudefroy-Demombynes,
+Isidore  Lévy,  Lévy-Bruhl  et  Pelliot.  Grâce  à  eux,  plusieurs chapitres  du  livre  se  sont  enrichis  d'une  documentation  directe et  originale.  Sur  les  points  où  leur  complaisance  a  été  mise  à contribution,  le  livre  a  gagné  une  précision  dont  il  faut  leur reporter  tout  le  mérite.  Il  n'a  pas  tenu  à  eux  que  dans  l'ensemble il  ne  fût  meilleur.
 
 J.  Vendryes.
 
@@ -685,9 +686,11 @@ Cette  comparaison  peut  s'appliquer  au  langage  en  général, car  le  lang
 
 (1)  VI,  XI,  28 i.
 
-PREMIÈRE  PARTIE LES  SONS
+PREMIÈRE  PARTIE
+LES  SONS
 
-CHAPITRE  PREMIER LE  MATÉRIEL  SONORE  (1)
+CHAPITRE  PREMIER
+LE  MATÉRIEL  SONORE  (1)
 
 On  appelle  son  l'action  exercée  sur  l'oreille  par  certains mouvements  vibratoires  de  l'air.  Dans  le  langage,  les  vibrations sont  produites  par  l'appareil  vocal  d'un  sujet  parlant.  La science  des  sons  du  langage,  autrement  dit  la  phonétique, devrait  donc  comprendre  trois  parties,  respectivement  consacrées à  l'étude  de  la  production,  de  la  transmission  et  de  la réception  du  son.  La  production  et  la  réception  sont  deux  phénomènes d'égale  importance  dans  le  langage,  puisque,  pour qu'il  y  ait  langage,  il  faut  au  moins  deux  interlocuteurs  et  que la  parole  est  destinée  à  être  entendue.  La  réception  du  son, autrement  dit  l'audition,  joue  d'ailleurs  un  rôle  considérable dans  les  transformations  du  langage  ;  c'est  par  l'oreille  que chaque  sujet  parlant  acquiert  et  fixe  son  système  phonétique.
 Théoriquement  on  ne  saurait  faire  à  l'audition  une  place  trop large  dans  l'étude  du  langage.
@@ -909,7 +912,8 @@ En  revanche,  les  clics  servent  dans  toutes  les  langues  à donner  des  
 
 (2)  RoussELOT,  CKV,  I,  p.  492  ;  v.  aussi  Loth,  VIII,  t.  XVI,  p.  201.
 
-CHAPITRE  II LE  SYSTÈME  PHONÉTIQUE  ET  SES  TRANSFORMATIONS
+CHAPITRE  II
+LE  SYSTÈME  PHONÉTIQUE  ET  SES  TRANSFORMATIONS
 
 Le  nombre  des  phonèmes  possibles  s'étend  presque  à  l'infinî.
 Aucun  instrument  de  musique  ne  permat  d'émettre  des  sons aussi  variés  que  l'appareil  humain.  Mais  il  s'en  faut  de  beaucoup que  les  langues  utilisent  à  la  fois  toutes  les  ressources du  langage.  Le  nombre  des  phonèmes  de  chaque  langue est  au  contraire  assez  limité.
@@ -1140,7 +1144,8 @@ les  dialectes  grecs  se   fondaient   dans  la  langue  commune,  de
 
 pareilles  fautes  fussent  fréquentes  dès  qu'on  voulait  écrire dans  un  dialecte  pur.  On  était  facilement  induit  en  erreur  par la  bigarrure  du  dialecte,  semé  de  formes  communes,  et  où  il était  souvent  malaisé  de  discerner  ce  qui  était  proprement  dialectal de  ce  qui  ne  l'était  pas.  Même  les  gens  qui  de  naissance parlaient  le  dialecte  étaient  exposés  aux  hyperdialectismes.
 
-Nous  avons  rencontré,  dans  l'exposé  qui  précède,  des  cas  où les  tendances  phonétiques  régulières  se  trouvaient  en  conflit avec  des  tendances  de  caractère  difî*érent.  Ces  cas  ont  dû  se  présenter souvent  dans  l'histoire  des  langues;  c'est  à  eux  qu'il faut  attribuer  les  irrégularités  de  toute  histoire  phonétique.  En particulier,  il  a  dû  arriver  souvent  qu'un  peuple  change  de langue,  et  par  conséquent  qu'une  même  langue  soit  parlée  par divers  peuples.  Tantôt  un  vainqueur  impose  sa  langue  à  un vaincu.  Tantôt  les  conditions  politiques  ou  socialesdéterminent un  peuple  à  adopter  la  langue  d^un  voisin.  De  là  dans  le  développement de  certaines  langues  des  transformations  rapides  et étranges.  Car  le  peuple  qui  adopte  une  nouvelle  langue  y applique  parfois  les  habitudes  de  prononciation  de  la  langue qu'il  quitte.  C'est  ainsi  qu'on  a  cherché  l'influence  du  gaulois dans  la  phonétique  du  latin  vulgaire  de  la  Gaule.  Sur ce  point,  il  est  vrai,  les  romanistes  ne  sont  pas  d'accord  (1).  Il est  d'autre  part  certain  qu'on  observe  des  évolutions  phonétiques semblables  dans  les  langues  de  peuples  de  race  difi'érente,  mais  géographiquement  contigus,  comme  le  livonien (langue  finnoise)  et  le  lette  (2)  (langue  indo-européenne), comme  l'arménien  (langue  indo-européenne)  et  le  géorgien.
+Nous  avons  rencontré,  dans  l'exposé  qui  précède,  des  cas  où les  tendances  phonétiques  régulières  se  trouvaient  en  conflit avec  des  tendances  de  caractère  difî*érent.  Ces  cas  ont  dû  se  présenter souvent  dans  l'histoire  des  langues;  c'est  à  eux  qu'il faut  attribuer  les  irrégularités  de  toute  histoire  phonétique.  En particulier,  il  a  dû  arriver  souvent  qu'un  peuple  change  de langue,  et  par  conséquent  qu'une  même  langue  soit  parlée  par divers  peuples.  Tantôt  un  vainqueur  impose  sa  langue  à  un vaincu.  Tantôt  les  conditions  politiques  ou  socialesdéterminent un  peuple  à  adopter  la  langue  d^un  voisin.  De  là  dans  le  développement de  certaines  langues  des  transformations  rapides  et étranges.  Car  le  peuple  qui  adopte  une  nouvelle  langue  y applique  parfois  les  habitudes  de  prononciation  de  la  langue qu'il  quitte.  C'est  ainsi  qu'on  a  cherché  l'influence  du  gaulois dans  la  phonétique  du  latin  vulgaire  de  la  Gaule.  Sur ce  point,  il  est  vrai,  les  romanistes  ne  sont  pas  d'accord  (1).  Il est  d'autre  part  certain  qu'on  observe  des  évolutions  phonétiques semblables  dans  les  langues  de  peuples  de  race  difi'érente,  mais  géographiquement  contigus,  comme  le  livonien
+(langue  finnoise)  et  le  lette  (2)  (langue  indo-européenne), comme  l'arménien  (langue  indo-européenne)  et  le  géorgien.
 
 Certains  linguistes  ontété  enclins  à  exagérer  l'influence  des changements  de  langue  en  y  rapportant  l'origine  des  princi-
 
@@ -1156,7 +1161,8 @@ Cette  étude  prometdes  résultats  d'une  portée  générale.  En  réunissa
 
 (1)  Voir  notamment  Gamillscheg,  Ueher  Laulsubslilulion  {Prinzipienfra^en  der  romanischen  Sprachwissenschaft  (1911),  p.  162-191)  et  cf.  Del-BRÛCK,  CLIH,  p.  152.
 
-CHAPITRE  III LE  MOT  PHONÉTIQUE  ET  L'IMAGE  VERBALE
+CHAPITRE  III
+LE  MOT  PHONÉTIQUE  ET  L'IMAGE  VERBALE
 
 Les  changements  phonétiques  dont  il  a  été  question  jusqu'ici résultaient  de  la  transformation  du  système  phonétique  de  la langue.  La  cause  de  l'altération  subie  par  les  phonèmes devait  être  cherchée  dans  le  rapport  de  ces  phonèmes  avec l'ensemble  du  système.  Mais  ce  type  de  changement  n'est  pas le  seul  que  le  linguiste  ait  à  considérer.
 
@@ -1431,9 +1437,11 @@ Pour  donner  du  mot  une  définition  plus  complète,  il  faut  en analyser
 
 (1)  Cf.  Meringer  et  Mayer,  CLXXX.
 
-DEUXIEME  PARTIE LA  GRAMMAIRE
+DEUXIEME  PARTIE
+LA  GRAMMAIRE
 
-CHAPITRE  PREMIER MOTS  ET  MORPHÈMES
+CHAPITRE  PREMIER
+MOTS  ET  MORPHÈMES
 
 Toute  phrase  renferme  deux  sortes  d'éléments  distincts  *. d'une  part  l'expression  d'un  certain  nombre  de  notions  représentant des  idées,  et  d'autre  part  l'indication  de  certains  rapports entre  ces  idées.  Si  je  dis  :  le  cheval  court,  j'ai  dans  l'esprit l'idée  du  cheval  et  celle  de  la  course,  et  j'iinis  les  deux  dans cette  affirmation  que  «  le  cheval  court  ».  Si  je  dis  :  la  maison de  Pierre  est  grande,  les  idées  de  maison,  de  Pierre  et  de  grandeur que  j'ai  dans  l'esprit  se  combinent  de  même  dans  l'affirmation qui  constitue  ma  phrase.
 
@@ -1452,7 +1460,8 @@ Il  faut  entendre  par  sémantèmes  les  éléments  linguistiques exprimant 
 
 MOTS    ET   MORPHÈMES  87
 
-Le  plus  souvent,  le  morphème  est  un  élément  phonétique (un  son,  une  syllabe,  ou  même  plusieurs  syllabes)  qui  indique dans  la  phrase  les  rapports  grammaticaux  qui  relient  les  idées entre  elles.
+Le  plus  souvent,  le  morphème  est  un  élément  phonétique
+(un  son,  une  syllabe,  ou  même  plusieurs  syllabes)  qui  indique dans  la  phrase  les  rapports  grammaticaux  qui  relient  les  idées entre  elles.
 
 Dans  une  phrase  du  grec  ancien  comme  pw^xbv  xaXbv  àvsÔYjxev 6  Htfj-wvtS-riç  «  Simonide  a  élevé  un  bel  autel  »  il  est  aisé  de reconnaître  qu'à  côté  des  syllabes  qui  expriment  les  notions essentielles  de  la  phrase  (celles  de  Simonide,  d'élever,  d'autel et  de  beau),  il  y  a  d'autres  syllabes  dont  le  seul  rôle  est  de  marquer que  la  qualité  de  beau  appartient  à  l'autel  et  que  c'est Simonide  qui  dans  le  passé  a  accompli  l'action  d'élever  le  dit autel.  Les  premières  de  ces  syllabes  sont  des  sémantèmes,  et les  secondes  des  morphèmes.  Soit  encore  en  français  des groupes  de  mots  comme  pour  donner,  je  donne,  tu  donnais,  la donation,  des  donateurs,  au  donataire  :  l'analyse  y  reconnaît sans  peine  un  élément  permanent,  la  syllabe  don,  qui  rattache tous  ces  mots  à  l'idée  de  donner.  Mais  on  y  voit  en  outre  un  certain nombre  d'éléments  phonétiques  qui  servent  à  indiquer  s'il  s'agit d'un  verbe  ou  d'un  nom,  et  de  quelle  espèce,  ou  qui  marquent la  catégorie  grammaticale  (genre,  nombre,  personne)  à  laquelle appartiennent  les  mots,  ainsi  que  le  rapport  qui  les  unit  aux autres  mots  de  la  phrase;  ces  éléments  sont  des  morphèmes.
 
@@ -1594,7 +1603,8 @@ mot  œil.  Dans  certains  patois  lorrains  on  dit  zous  et    zellcs
 pour  eux,   elles,    et    zoui  «  leur  »   (par   analogie    de   noul,
 voul)  (1).
 
-Mais  ce  n'est  là  en  français  qu'un  fait  exceptionnel  et  sans portée.  Au  contraire,  certaines  langues  sémitiques  comme Farabe  possèdent  une  véritable  flexion  par  l'avant  du  mot.
+Mais  ce  n'est  là  en  français  qu'un  fait  exceptionnel  et  sans portée.  Au  contraire,  certaines  langues  sémitiques  comme
+Farabe  possèdent  une  véritable  flexion  par  l'avant  du  mot.
 Ainsi  à  l'un  des  deux  temps  de  la  conjugaison  arabe,  à  l'imparfait, l'indication  de  la  personne  est  toujours  donnée  par  un affîxe  placé  en  tête  du  mot  :
 
 V^   personne
@@ -1810,7 +1820,8 @@ D'abord,  au  nominatif,  par  un  fait  d'analogie,  il  a  dit  âé,  déo, d
 
 d'ailleurs  la  même  que  celle  du  pluriel.  En  perdant  sa  flexion, Farticle  privait  la  langue  de  l'expression  du  genre,  car  l'adjectif de  son  côté  était  devenu  dépourvu  de  flexion.  Le  danois  en est  resté  à  un  stade  moins  avancé;  il  dit  encore  den  pour  le masculin-féminin  et  del  pour  le  neutre;  au  pluriel,  de  pour les  trois  genres.  L'évolution  phonétique  de  l'article  lui  a  permis de  conserver  deux  genres,  mais  qui  ne  correspondent  pas, quant  à  l'origine,  au  masculin  et  au  féminin  du  français.
 
-Ce  n'est  pas  le  lieu  de  rechercher  quelle  est  l'origine  du genre  grammatical  en  indo-européen  (1).  Plusieurs  linguistes l'ont  tenté,  sans  aboutir  à  aucune  solution  satisfaisante.  La question  dépasse  les  cadres  de  la  grammaire  indo-européenne; c'est  une  question  de  linguistique  générale,  qui  se  pose  dans d'autres  groupes  de  langues.  Des  anthropologues,  comme Frazer,  ont  prétendu  la  résoudre  en  imaginant  que  la  différence des  deux  genres  avait  quelque  chose  à  faire  avec  la  langue spéciale  des  femmes  ;  le  même  nom  aurait  eu  deux  formes  différentes suivant  qu'il  était  employé  par  l'un  ou  l'autre  sexe  (2).
+Ce  n'est  pas  le  lieu  de  rechercher  quelle  est  l'origine  du genre  grammatical  en  indo-européen  (1).  Plusieurs  linguistes l'ont  tenté,  sans  aboutir  à  aucune  solution  satisfaisante.  La question  dépasse  les  cadres  de  la  grammaire  indo-européenne; c'est  une  question  de  linguistique  générale,  qui  se  pose  dans d'autres  groupes  de  langues.  Des  anthropologues,  comme
+Frazer,  ont  prétendu  la  résoudre  en  imaginant  que  la  différence des  deux  genres  avait  quelque  chose  à  faire  avec  la  langue spéciale  des  femmes  ;  le  même  nom  aurait  eu  deux  formes  différentes suivant  qu'il  était  employé  par  l'un  ou  l'autre  sexe  (2).
 C'est  trop  simplifier  la  question  :  les  genres  ne  consistent paç  seulement  dans  l'opposition  d'un  masculin  et  d'un  féminin, puisque  l'indo-européen  possédait  un  neutre.
 
 Dans  certains  idiomes  d'Amérique  ou  d'Afrique,  le  genre  se présente  sous  un  aspect  particulier.  Ainsi,  l'algonquin  fait  la distinction  d'un  genre  animé  et  d'un  genre  inanimé  (3).  Peu importe  la  répartition  des  objets  dans  les  deux  genres  :  il  se trouve  que  parmi  les  objets  du  genre  animé,  les  Algonquins placent,  outre  les  animaux,  les  arbres,  les  pierres,  le  soleil,  la lune,  les  étoiles,  le  tonnerre,  la  neige,  la  glace,  le  blé,  le  pain,
@@ -2082,7 +2093,8 @@ LES   CATÉGORIES    GRAMMATICALES  135
 
 aucune  origine  physique  ou  métaphysique  ;  elle  ne  s'explique pas  davantage  par  l'hypothèse  d'un  accident  individuel  généralisé :  aucune  autorité  ne  serait  suffisante  pour  imposer  l'imitation d'une  particularité  individuelle.  La  contrainte  de  la  phonétique est  si  forte  qu'aucun  individu  ne  peut  se  soustraire  au joug  qu'elle  impose.  Il  en  est  de  même  de  la  contrainte  des catégories.  Toutes  deux  tirent  leur  force  de  celle  du  lien  social.
 
-CHAPITRE  III DIFFÉRENTES  ESPÈCES  DE  MOTS  (1)
+CHAPITRE  III
+DIFFÉRENTES  ESPÈCES  DE  MOTS  (1)
 
 La  difficulté  de  classer  les  parties  du  discours  est  telle  qu'on n'est  pas  arrivé  jusqu'ici  à  une  classification  satisfaisante.
 Suivant  une  tradition,  qui  remonte  aux  logiciens  grecs,  notre grammaire  classique  enseigne  à  en  distinguer  dix.  Mais  cette classification  ne  résiste  pas  à  l'examen  :  on  a  déjà  beaucoup  de peine  à  la  justifier  en  l'appliquant  à  la  langue  pour  laquelle elle  a  été  faite  ;  à  plus  forte  raison  y  a-t-il  beaucoup  de  langues auxquelles  elle  ne  s'adapte  pas.  En  l'examinant  de  près,  on  est amené  à  la  corriger.
@@ -2368,7 +2380,8 @@ Une  répartition  des  parjties  du  discours  qui  se  ferait  en  partant de 
 
 M
 
-CHAPITRE  IV LE  LANGAGE  AFFECTIF
+CHAPITRE  IV
+LE  LANGAGE  AFFECTIF
 
 Nous  n'avons  tenu  compte  jusqu'ici  que  de  la  façon  dont  les  idées sont  formulées  logiquement,  c'est-à-dire  que  nous  n'avons  étudié le  langage  que  comme  un  outil  intellectuel.  Maison  ne  parle  pas seulement  pour  formuler  des  idées.  On  parle  aussi  pour  agir sur  ses  semblables  et  pour  exprimer  sa  propre  sensibilité.  C'està-dire  qu'en  prenant  comme  base,  suivant  l'enseignement  de l'école,  la  triple  distinction  de  l'intelligence,  de  la  volonté  et de  la  sensibilité,  il  y  a  lieu  de  distinguer  du  langage  logique  le langage  actif  et  le  langage  affectif.
 
@@ -2599,7 +2612,8 @@ LE    LANGAGE    AFFECTIF  183
 
 ne  répète  jamais  deux  fois  la  même  phrase;  on  n'emploie  pas deux  fois  le  même  mot  avec  la  même  valeur  ;  il  n'y  a  jamais deux  faits  linguistiques  absolument  identiques.  La  raison  en vient  des  circonstances  qui  modifient  sans  cesse  les  conditions de  notre  affectivité.
 
-CHAPITRE  V LES  TRANSFORMATIONS  MORPHOLOGIQUES  (1)
+CHAPITRE  V
+LES  TRANSFORMATIONS  MORPHOLOGIQUES  (1)
 
 Le  système  morphologique  de  toute  langue  vivante  est  instable. On  peut  déjà  s'en  rendre  compte  par  les  faits  qui  ont été  cités  dans  les  chapitres  précédents.  Même  quand  on  étudie une  langue  morte,  stabilisée  par  l'enseignement  des  grammairiens, on  y  constate  dans  la  morphologie,  pour  peu  qu'on essaie  d'y  mettre  de  l'ordre,  nombre  d'irrégularités  et  de  contradictions. Sans  parler  des  «  fautes  »  individuelles,  que  la plume  des  écrivains  les  plus  châtiés  laisse  parfois  échapper,  il y  a  dans  toute  morphologie  des  «  défauts  »,  qui  sont  l'apanage fatal  de  toute  langue,  même  des  mieux  cultivées.  Chaque règle  y  souffre  des  exceptions,  qui  ne  se  justifient  pas  logiquement. Bref,  le  système  morphologique  de  chaque  sujet  parlant renferme  en  lui  autant  de  causes  de  changement  que  le système  phonétique.
 
@@ -2812,7 +2826,8 @@ résultent  de  l'extension  analogique  d'anciens  mots  autonomes, plus  ou  m
 TROISIÈME    PARTIE
 LE  VOCABULAIRE
 
-CHAPITRE  PREMIER NATURE  ET  ÉTENDUE  DU  VOCABULAIRE  (1)
+CHAPITRE  PREMIER
+NATURE  ET  ÉTENDUE  DU  VOCABULAIRE  (1)
 
 Dans  l'étude  qui  a  été  faite  jusqu'ici,  il  n'a  pas  été  tenu compte  de  la  valeur  sémantique  des  mots,  c'est-à-dire  du  sens qu'ils  expriment  indépendamment  de  leur  rôle  dans  la  phrase.
 Bien  que  les  morphèmes  fassent  souvent  corps  avec  les  sémantèmes au  point  de  rendre  impossible  l'analyse  du  mot  (voir p.  103),  la  morphologie  est  aussi  indépendante  de  la  valeur s  émantique  des  mots  que  de  leur  valeur  phonétique.  On  appelle vocabulaire  l'ensemble  des  mots  d'une  langue,  considérés  dans leur  valeur  sémantique.  Les  trois  systèmes  delà  prononciation, des  formes  grammaticales  et  du  vocabulaire  peuvent  évoluer séparément  et  sous  l'action  de  causes  différentes.  Certaines langues  renouvellent  leur  vocabulaire,  sans  que  la  phonétique et  la  morphologie  en  soient  modifiées.  Dans  l'ourdou  littéraire (une  variété  d'hindoustani)  on  trouve  des  phrases  entières  où  la grammaire  seule  est  indienne  et  où  les  mots  sont  persans  du commencement  à  la  fin.  Les  tsiganes  arméniens  emploient  un parler  dont  la  prononciation  et  la  grammaire  sont  arméniennes, mais  dont  le  vocabulaire  est  étranger  à  l'arménien  (2).  Dans  le même  moule  grammatical  peuvent  être  coulés  des  vocabulaires différents.
@@ -3368,7 +3383,8 @@ Tous  les  mots  qui  sont  plus  ou  moins  des  mots  expressifs sont  exposé
 
 ZO^l  LE     VOCABULAIRE
 
-Quand  une  chose  ou  une  idée  sont  de  celles  qui  suggèrent en  dehors  de  leur  valeur  propre  nombre  de  valeurs  secondaires, différentes  suivant  les  milieux  et  les  circonstances,  il faut  s'attendre  à  trouver  pour  elles  dans  le  langage  des  expressions variées.  Ainsi  l'argent,  le  numéraire,  a  dans  tous  les vocabulaires  des  expressions  plus  ou  moins  nombreuses.  On dit  en  français  de  la  galette,  de  la  braise,  du  pognon,  de  la douille,  du  beurre,  de  Vos,  du  pèze,  du  plâtre,  etc.  ;  en  allemand les  mots  Drahl,  Kies,  Moos  servent  couramment  de synonymes  à  Geld.  Et  naturellement  l'idée  de  payer  s'exprime suivant  les  milieux  de  façon  variée  :  on  dit  verser,  casquer, cracher,  éclairer,  etc.,  comme  en  allemand  blechen,  bluten, berappen.  Pour  exprimer  l'idée  de  tromper  on  trouverait  dans toutes  les  langues  une  variété  analogue.  Le  bruit  résulte  de bien  des  causes  et  comporte  par  suite  des  variétés  d'expression :  on  dit  en  français  faire  du  potin,  du  barouf,  du  chahut, du  raffut,  du  pétard,  du  chainbard,  comme  en  allemand Radau,  Randal,  Krakehl,  etc.
+Quand  une  chose  ou  une  idée  sont  de  celles  qui  suggèrent en  dehors  de  leur  valeur  propre  nombre  de  valeurs  secondaires, différentes  suivant  les  milieux  et  les  circonstances,  il faut  s'attendre  à  trouver  pour  elles  dans  le  langage  des  expressions variées.  Ainsi  l'argent,  le  numéraire,  a  dans  tous  les vocabulaires  des  expressions  plus  ou  moins  nombreuses.  On dit  en  français  de  la  galette,  de  la  braise,  du  pognon,  de  la douille,  du  beurre,  de  Vos,  du  pèze,  du  plâtre,  etc.  ;  en  allemand les  mots  Drahl,  Kies,  Moos  servent  couramment  de synonymes  à  Geld.  Et  naturellement  l'idée  de  payer  s'exprime suivant  les  milieux  de  façon  variée  :  on  dit  verser,  casquer, cracher,  éclairer,  etc.,  comme  en  allemand  blechen,  bluten, berappen.  Pour  exprimer  l'idée  de  tromper  on  trouverait  dans toutes  les  langues  une  variété  analogue.  Le  bruit  résulte  de bien  des  causes  et  comporte  par  suite  des  variétés  d'expression :  on  dit  en  français  faire  du  potin,  du  barouf,  du  chahut, du  raffut,  du  pétard,  du  chainbard,  comme  en  allemand
+Radau,  Randal,  Krakehl,  etc.
 
 On  pourrait  objecter  qu'il  s'agit  ici  de  mots  d'argot  et  que l'argot  consiste  en  l'emploi  d'un  vocabulaire  spécial.  Mais  l'objection ne  porte  guère.  Comme  on  le  verra  dans  un  chapitre  ultérieur, l'argot  résulte  des  conditions  naturelles  du  langage;  une langue  spéciale  n'est  pas  une  langue  artificielle.  Les  procédés de  l'argot  sont  fournis  par  la  nature;  et  si  la  nécessité  de  renouveler fréquemment  les  mots  s'accuse  en  argot  avec  une  particulière netteté,  cela  tient  à  l'usage  de  l'argot  comme  langue parlée,  où  l'expressivité  est  un  besoin  constant  (v.  p.  297).
 
@@ -3660,7 +3676,8 @@ pensée  dans  toute  sa  clarté  et  lui  permet  de  se  mouvoir  librement ;
 
 Il  est  devenu  banal  d'affirmer  que  l'homme  est  avant tout  un  être  social.  Un  des  traits  par  où  se  manifeste  le mieux  le  caractère  social  de  l'homme  est  sans  doute  dans  cet instinct  qui  pousse  les  individus  groupés  à  mettre  immédiatement en  commun  les  particularités  qui  les  unissent  pour s'opposer  à  ceux  qui  ne  présentent  pas  au  même  point  de  vue les  mêmes  particularités.
 
-Cet  instinct  est  très  puissant  et  se  retrouve  dans  toutes  les divisions  de  tout  organisme  social  ;  il  a  sa  source  dans  le  fait même  du  groupement.  Qu'un  Français  isolé  rencontre  un Persan  dans  une  île  déserte  :  ils  oublieront  chacun  les  différences qui  les  séparent  et  chercheront  naturellement  à  s'unir  ; l'égalité  dans  l'isolement  développera  la  camaraderie.  Mais qu'un  Persan,  voyageant  en  France,  vienne  à  se  produire  au Cours  la  Reine,  le  sentiment  national,  que  fortifie  l'existence du  groupement,  inspirera  aussitôt  à  des  Français  la  phrase célèbre  :  Comment  peut-on  être  Persan?  Un  cavalier  isolé fraternise  sans  peine  avec  un  fantassin  qu'il  rencontre  ;  mais dans  les  villes  qui  ont  à  la  fois  des  garnisons  des  deux  armes, on  sait  quelles  querelles  cette  promiscuité  engendre  souvent, au  point  que  l'autorité  doit  intervenir  pour  rétablir  l'ordre.  Il n'est  même  pas  besoin  d'opposer  l'un  à  l'autre  deux  corps  de troupe  différents,  dont  l'occupation,  le  costume,  le  recrutement
+Cet  instinct  est  très  puissant  et  se  retrouve  dans  toutes  les divisions  de  tout  organisme  social  ;  il  a  sa  source  dans  le  fait même  du  groupement.  Qu'un  Français  isolé  rencontre  un
+Persan  dans  une  île  déserte  :  ils  oublieront  chacun  les  différences qui  les  séparent  et  chercheront  naturellement  à  s'unir  ; l'égalité  dans  l'isolement  développera  la  camaraderie.  Mais qu'un  Persan,  voyageant  en  France,  vienne  à  se  produire  au Cours  la  Reine,  le  sentiment  national,  que  fortifie  l'existence du  groupement,  inspirera  aussitôt  à  des  Français  la  phrase célèbre  :  Comment  peut-on  être  Persan?  Un  cavalier  isolé fraternise  sans  peine  avec  un  fantassin  qu'il  rencontre  ;  mais dans  les  villes  qui  ont  à  la  fois  des  garnisons  des  deux  armes, on  sait  quelles  querelles  cette  promiscuité  engendre  souvent, au  point  que  l'autorité  doit  intervenir  pour  rétablir  l'ordre.  Il n'est  même  pas  besoin  d'opposer  l'un  à  l'autre  deux  corps  de troupe  différents,  dont  l'occupation,  le  costume,  le  recrutement
 
 282  CONSTITUTION  DES  LANGUES
 
@@ -3734,7 +3751,8 @@ LE  LANGAGE  ET  LES  LANGUES  287
 
 L'une  est  la  tendance  à  la  différenciation.  Le  développement du  langage,  tel  que  nous  l'avons  esquissé  dans  les  chapitres précédents,  aboutit  à  une  segmentation  de  plus  en  plus  fragmentaire :  le  résultat  est  un  émiettement,  qui  s'augmente  au fur  et  à  mesure  de  l'emploi  de  la  langue  ;  des  groupes  d'individus livrés  à  eux-mêmes,  sans  aucun  contact  entre  eux,  y  seraient fatalement  condamnés.  Mais  la  différenciation  n'est  jamais achevée.  Une  raison  majeure  l'arrête  en  chemin  ;  c'est  qu'en rendant  de  plus  en  plus  étroits  les  groupes  entre  lesquels  le langage  sert  de  moyen  d'échange,  elle  finirait  par  ôter  au  langage sa  raison  d'être;  le  langage  s'anéantirait  lui-même,  il deviendrait  inapte  aux  communications  entre  les  hommes.  Aussi contre  la  tendance  à  la  différenciation  agit  sans  cesse  une  tendance à  l'unification  qui  rétablit  l'équilibre.  C'est  du  jeu  de  ces deux  tendances  que  résultent  les  diverses  sortes  de  langues, dialectes,  langues  spéciales,  langues  communes,  dont  il  va  être maintenant  question.
 
-CHAPITRE  II DIALECTES  ET  LANGUES  SPÉCIALES  (1)
+CHAPITRE  II
+DIALECTES  ET  LANGUES  SPÉCIALES  (1)
 
 On  peut  toujours  délimiter  une  langue  dans  l'espace  en l'opposant  à  des  langues  d'un  type  différent.  Nous  connaissons les  limites  du  français  là  où  il  se  heurte  à  l'allemand,  au basque  ou  au  breton  ;  elles  peuvent  être  fixées  à  un  village près;  et  à  l'intérieur  d'un  même  village,  un  vallonnement,  un cours  d'eau,  une  simple  rue  sépare  souvent  les  deux  lances.
 On  peut  donc  parler  d'un  français  et  d'un  allemand,  comme d'un  italien,  d'un  hongrois  ou  d'un  serbe.  Toutes  ces  langues s'opposent  les  unes  aux  autres  et  se  limitent  exactement.
@@ -4322,7 +4340,8 @@ Nous  pouvons  terminer  notre  chapitre  sur  cet  exemple  des langues  de  l'
 
 (2)  Voir  Jules  Bloch,  XLIX.
 
-CHAPITRE  ÎV CONTACT  ET  MÉLANGE  DES  LANGUES  (1)
+CHAPITRE  ÎV
+CONTACT  ET  MÉLANGE  DES  LANGUES  (1)
 
 L'idéal  du  développement  continu  d'un  parler,  à  l'abri  ée toute  influence  extérieure,  n'est  presque  jamais  réalisé.  Bien  au contraire,  les  actions  qu'exercent  les  langues  voisines  jouent un  rôle  souvent  important  dans  le  développement  linguistique.
 
@@ -4553,7 +4572,8 @@ On  pourrait  dire  qu'il  y  a  à  ce  phénomène  des  raisons sociales.  Le
 
 CHAPITRE  V
 
-LA  PARENTÉ  LINGUISTIQUE ET  LA  MÉTHODE  COMPARATIVE  (1)
+LA  PARENTÉ  LINGUISTIQUE
+ET  LA  MÉTHODE  COMPARATIVE  (1)
 
 Appliqué  aux  choses  linguistiques,  le  terme  de  parenté  est ambigu  et  a  souvent  induit  en  erreur  des  gens  peu  avertis  des faits  du  langage.  Certains  linguistes  même,  ce  qui  est  moins excusable,  ont  parfois  pris  au  sérieux  un  simple  terme  métaphorique et  ont  dressé  pour  les  langues  des  tableaux  généalogiques à  la  façon  d'Hozier.  On  s'est  cru  dès  lors  autorisé  à  dire que  le  français  par  exemple  ou  l'italien  étaient  nés  du  latin,  et à  parler  de  langues  mères,  et  de  langues  filles,  et  de  langues sœurs.  Terminologie  fâcheuse,  parce  qu'elle  donne  une  idée fausse  du  rapport  des  langues  entre  elles.  Il  n'y  a  rien  de  commun entre  la  «  parenté  »  des  langues  et  la  filiation  ou  la  génération, au  sens  physiologique  de  ces  termes.
 
@@ -6432,7 +6452,8 @@ INDO-EUROPÉEN,  32,
 150,  170,  181,  189,  344,
 366.
 
-INDO-EUROPÉENNES (Langues),  353  et  ss.
+INDO-EUROPÉENNES
+(Langues),  353  et  ss.
 
 Infinitif,  150.
 
@@ -6571,7 +6592,8 @@ NGOKO    (Langue),    302.
 
 Nombre  (Catégorie  du), 114  et  ss.
 
-Noms  (Différentes  espèces de),  151  et  Ss.  ;  (Distinction des  verbes  et des),  139,  149  ;  (Valeur et  pouvoir  des), '216  et  ss.  ;  propres,  73, 222,  251  ;  verbaux,
+Noms  (Différentes  espèces de),  151  et  Ss.  ;  (Distinction des  verbes  et des),  139,  149  ;  (Valeur et  pouvoir  des),
+'216  et  ss.  ;  propres,  73, 222,  251  ;  verbaux,
 150.
 
 NORMAND,  292,  318.
@@ -6871,7 +6893,8 @@ Introduction.  —  L'origine  du  langage ^
 
 Le  problème  de  l'origine  du  langage  dépasse  les  moyens  dont  dispose la  linguistique;  il  est  du  ressort  de  l'histoire  primitive  de  l'humanité. Le  langage,  système  de  signes  servant  à  la  communication  entre les  hommes,  est  une  institution  dont  la  création  suppose  réalisées certaines  conditions  psychologiques  et  sociales.
 
-PREMIÈRE  PARTIE LES  SONS
+PREMIÈRE  PARTIE
+LES  SONS
 
 Chapitre  premier.  —  Le  matériel  sonore 21
 

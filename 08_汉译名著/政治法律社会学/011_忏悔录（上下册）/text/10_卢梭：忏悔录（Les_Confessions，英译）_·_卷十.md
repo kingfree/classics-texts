@@ -17,7 +17,8 @@ src_sha256: "6ac73b165840e5dc9436a4c4026ccf48db1c822d0047e2ada8ca6f583a09983e"
 
 Produced by David Widger
 
-THE CONFESSIONS OF JEAN JACQUES ROUSSEAU (In 12 books)
+THE CONFESSIONS OF JEAN JACQUES ROUSSEAU
+(In 12 books)
 
 Privately Printed for the Members of the Aldus Society
 

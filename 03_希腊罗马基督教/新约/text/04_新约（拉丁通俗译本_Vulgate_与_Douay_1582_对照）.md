@@ -114,7 +114,8 @@ The New Testanient appeared in 1582 with the annexed title-page: — The topics 
 
 preface are stated at the ^
 
-commencementtobethese; NEYV TESTAMENT " the translation of Holy
+commencementtobethese; NEYV TESTAMENT
+" the translation of Holy
 
 Scriptures into the vulgar OF I E S U S C H R I S T, T R AN S-
 
@@ -1576,7 +1577,8 @@ MiTTHEW V». 28— VIII. 22. 10
 
 aima, uid tlie wind« bhw, ■nd tliej b««t flumina, et flaTerunt venti, et imierunt in domum 'Et™f wu b™""' ■" " ^ ""* "» ^ illam. et cecidit, et fuit ruina illiua magna.
 
-Et factum est: cum consummaeeet Jesus verbalMBc, 28 rX*^'d^th«e«^tl^fl.e''muItU™^™ admirabantur turbfB super doctrina ejus. Eratenim^g iu idmiration upoa his dootrine. " For he docens eos stcut potestatem kabens, et non suiut Scnbie wu iMohina thera M hiting powar, »nd not „_,„ nt PhBrifli»i M their Scnba» and Phu-iwe.. eorum, et mansffil.
+Et factum est: cum consummaeeet Jesus verbalMBc, 28 rX*^'d^th«e«^tl^fl.e''muItU™^™ admirabantur turbfB super doctrina ejus. Eratenim^g iu idmiration upoa his dootrine. " For he docens eos stcut potestatem kabens, et non suiut Scnbie wu iMohina thera M hiting powar, »nd not „_,„ nt PhBrifli»i
+M their Scnba» and Phu-iwe.. eorum, et mansffil.
 
 Cum autem desoendisset ae monte, Becutie sunt eum 8 And wheo he wm oorne down frgm the tuibie multfe: et ecce leprosus veniena adorabat eum, 2 dicens: Domine, si vis, potes me mundare. £t ex- j tendens Jesus manum, tetigit eum, dicenB; Volo.
 Mundare. Et oonfestim mundata est lepra ejus. Et 4 ait tlli Jeaua; Vide, nemini dixeris; sed vade^ostende te sacerdoti, et ofier munus, quod pnecepit Moyees, in testimonium illis.
@@ -2511,7 +2513,8 @@ beaTen, is like to a man that ii an houee- omnis scribadoctuB in regno ccelorum,
 
 Bure new things and old. -c^c^S .t i.t»-
 
-ht tactum est, cum consummasset Jgbus parabolaa 55 "And it came to pasB, when Jeaui had ... ■-. • , y. - ■ ■ i -
+ht tactum est, cum consummasset Jgbus parabolaa 55
+"And it came to pasB, when Jeaui had ... ■-. • , y. - ■ ■ i -
 
 eiidedtbBBBpar«biBs,hepaBBedfn)mtheDoe. istas, transut inde. Lt veniens in patnam suam, doce- 54 "And ooming into hifl own countrr, lie bat eoB in svnagoais eonim, ita ut mirarentur, et dice-
 
@@ -2835,7 +2838,8 @@ they undentood that he eaid not tbey should •.. ! -, /. 1 1 •
 
 hewara of tbe leaven of bread, but of the dixent cavendum a fermento panum, sed a doctrina dootrine of the FhariflecB and »adducees. Pharisaeorum, et Sadducseorum.
 
-Venit autem Jesus in partes Caesarese Philippi: et in- 13 C^tSl&?^dM.Sh'nrpl^' terrogaUtdi8cipuloe8uo8,dic«n8: Qaemdicunthomines Bayinir, Whom Bay men that the Spn of man esse Filium hommis? At uu dixerunt: Ahi Joannem 14 «.d '^oS^ mit^^th^^^mk BaptUtam, alii autem EUam, alii vero Jeremiam, aut or one of the Pronheu. «Jefu* saith to unum ex prophetis. Dicit illis Jesus: Vosautemquem 15
+Venit autem Jesus in partes Caesarese Philippi: et in- 13
+C^tSl&?^dM.Sh'nrpl^' terrogaUtdi8cipuloe8uo8,dic«n8: Qaemdicunthomines Bayinir, Whom Bay men that the Spn of man esse Filium hommis? At uu dixerunt: Ahi Joannem 14 «.d '^oS^ mit^^th^^^mk BaptUtam, alii autem EUam, alii vero Jeremiam, aut or one of the Pronheu. «Jefu* saith to unum ex prophetis. Dicit illis Jesus: Vosautemquem 15
 
 MsiSonPetorM^8w^^and*8ail Thou^art me esset dicitis ? Respondens Simon Petrus dixit: Tu 16 Chrut, the ton of ihf living cfod. >7And es Christus, filius Dei vivi. Sespondens autem Jesus, 17
 
@@ -4623,7 +4627,8 @@ tbou theEingof the JewB? JeBUBBaithto prseses, dicens: fu es xiex Judseorumj' Di
 
 i^And upon the Bolemn day tbe President Per diem autem ^olennem consueverat prsesespopulo 1 5 o^^Sr^oS tt^oTa *ta^ dimittere unum vinctum, quem volui«ent. H^bebat i6 hadthen anotoriouB priBoner.thatwaaoalled autem tunc vmctum msignem, qui dicebatuT Barabbas.
 
-lata ULth to li Jesiu tliat Let him be id to thein.
+lata ULth to li Jesiu tliat
+Let him be id to thein.
 
 nutbinj pre-
 
@@ -4715,7 +4720,8 @@ tiiduo iUud reiBdificas: ealva temetipeum: a filius Dei ^^f^J^^^^ffi^u^^' Jj^^ %
 Matthew XXVII. 42—66. 44
 
 manneralsotheohiefPriestswiththeScribej dotum illudentes cum Scribis et senioribus dicebant:
-"herJ.tth'e°^^tS;^;ifherf Alios salvos fecit, seipsum non potest salvum fiicere : «42 KingofIarael,lethimiiowcomedownfrom ^ex Isiael est, desccndat nunc de cruce, et credimus
+"herJ.tth'e°^^tS;^;ifherf Alios salvos fecit, seipsum non potest salvum fiicere : «42
+KingofIarael,lethimiiowcomedownfrom ^ex Isiael est, desccndat nunc de cruce, et credimus
 
 the Cro«8. and we wul beueTe him. *^xie . /:j-4 • rv tt .. * • u J* 'j. ..-,
 
@@ -5579,7 +5585,8 @@ dictnn. eju., dicenle.: Unde huie h», omni.? et ;;!;"„■> I:; S Sfi;": .'ri.
 
 Mabk VI. S— 26.
 
-br bii bandi? >Ta aot thii tbe Carpentei^ tlio toii of Mirie, the brothor ot JamM «nd Joieph Bod Judonnd Siraou? Why.aro not alio his liBten liero with uaP And thaii »ore ■candKlizad in him. ^Anil Jeaus iiaid to thom, ilimt thora u not & Prophet withont bonour, but in hia own country Rnd in his owu liou«e,and in hi» own kindred. *And ho could nol do anr mirscls tliere, but only cUTod e, Cew that irere aick, imposmg liis handa, 'snd he mirTelled because of thBir incredulityiand ho vteuC about tho
+br bii bandi? >Ta aot thii tbe Carpentei^ tlio toii of Mirie, the brothor ot JamM «nd
+Joieph Bod Judonnd Siraou? Why.aro not alio his liBten liero with uaP And thaii »ore ■candKlizad in him. ^Anil Jeaus iiaid to thom, ilimt thora u not & Prophet withont bonour, but in hia own country Rnd in his owu liou«e,and in hi» own kindred. *And ho could nol do anr mirscls tliere, but only cUTod e, Cew that irere aick, imposmg liis handa, 'snd he mirTelled because of thBir incredulityiand ho vteuC about tho
 
 duliij', and L( it teBuhinB.
 
@@ -5587,7 +5594,8 @@ duliij', and L( it teBuhinB.
 
 daJj, and that tliey should not put
 
-on two oosCa. '"And he uid to tliein, Whitlioraoeieryouiball entar iuCoan lioui^ there tarry till you doput thence; " and
+on two oosCa. '"And he uid to tliein,
+Whitlioraoeieryouiball entar iuCoan lioui^ there tarry till you doput thence; " and
 
 ■whoioeTBr «hall not reoeife
 
@@ -5603,22 +5611,29 @@ hake olT tbe
 
 ■icli, Kud liuled them.
 
-'*Aiid kini Herod heard (for bii oame wss made manifest), uid ho aaid, That John tlio BnptiBt is riaon Mjain from tbe dead, and therefors Tirtuea «ork in liim. "Ajidothera ■aid, Tlwt it ia Kliaa. But oChera Mid, Tliat it ii a Prophet, aa one of tlie Prophets.
+'*Aiid kini Herod heard (for bii oame wss made manifest), uid ho aaid, That John tlio
+BnptiBt is riaon Mjain from tbe dead, and therefors Tirtuea «ork in liim. "Ajidothera ■aid, Tlwt it ia Kliaa. But oChera Mid, Tliat it ii a Prophet, aa one of tlie Prophets.
 " Which Hecod iioaring, «aid, John wbom I bebeaded, he ii luen agaia from the dead.
 
 54
 
-quse per manus ejuB efficiuntur? Nonne hic eat feber, 3 filius Mari», frater Jacobi, et Joseph, et Judie, et Siraonis? nonne et sorores ejus hic nobiscum sunt?
-Et scandalizabautur in illo. Et dicebat illia Jesufl:^ Quia non est prapheta nne honore nisi in patria sua, et in domo Bua, et in cognatione sua. Et non poterat 5 ibi viitutem ulUm facere, nisi paucos infirnios impodtis manibus curavit : et mirabatur propter increduhtatem 6 eorum, et circuibat castelU in circuitu docens.
+quse per manus ejuB efficiuntur? Nonne hic eat feber, 3 filius Mari», frater Jacobi, et Joseph, et Judie, et
+Siraonis? nonne et sorores ejus hic nobiscum sunt?
+Et scandalizabautur in illo. Et dicebat illia Jesufl:^
+Quia non est prapheta nne honore nisi in patria sua, et in domo Bua, et in cognatione sua. Et non poterat 5 ibi viitutem ulUm facere, nisi paucos infirnios impodtis manibus curavit : et mirabatur propter increduhtatem 6 eorum, et circuibat castelU in circuitu docens.
 
 Et vocavit duodecim ; et cospit eos mittere binos, 7 et dabat illis potestatem spirituum immuudorum.
 Et pnecepit eis ne quid tollerant in via, nisi virgam 8 tantum: non peram, non panem, neque in zona sea.
-Sed calceatos aandaliis, et ne induerentur duabus tunicis. 9 Etdicebat eis: QnocumqueintroiGritisindomum: illic 10 manete donec exeatis inde: et quicumque non recep- 11 erint voa, nec audierint vos, exeuntes indc, excutite pulvercm de pedibus veatris in testimonium iltis.
-Et exeuntes prtedicabant ut pcenitentiam Bgerent:i2 Et d^emonia mulu ejiciebaut, et ungebant oleo multos 13 sigros, et sanabant.
+Sed calceatos aandaliis, et ne induerentur duabus tunicis. 9
+Etdicebat eis: QnocumqueintroiGritisindomum: illic 10 manete donec exeatis inde: et quicumque non recep- 11 erint voa, nec audierint vos, exeuntes indc, excutite pulvercm de pedibus veatris in testimonium iltis.
+Et exeuntes prtedicabant ut pcenitentiam Bgerent:i2
+Et d^emonia mulu ejiciebaut, et ungebant oleo multos 13 sigros, et sanabant.
 
-Et audivit rex Herodes, (manifestura enim factum 14 est nomen ejus) et dicebat: Quia Joannes Baptista resurrexit a raortuis: et propterea virtutes operantur in illo. Alii autem dicebant: Quia Elias esL Alii 15 vero dicebant: Quia propheta est, quau unus ex prophetis. Quo audito Herodes ait: Quem e^ decollavi 16 Joannem, hic a raortuta reaurre;tit.
+Et audivit rex Herodes, (manifestura enim factum 14 est nomen ejus) et dicebat: Quia Joannes Baptista resurrexit a raortuis: et propterea virtutes operantur in illo. Alii autem dicebant: Quia Elias esL Alii 15 vero dicebant: Quia propheta est, quau unus ex prophetis. Quo audito Herodes ait: Quem e^ decollavi 16
+Joannem, hic a raortuta reaurre;tit.
 
-Ipse eniraHerodes raisit, ac tenuit Joannem,et vinxit 17 eum in carcere propter Herodiadem uxorem Philippi fratris Bul, quia duxerat eam. Dicebat enim Joannes 18 Herodi: Non licet tibi habere uxorem fratris tui. Hero- 19 dias autera insidiabatur illi: et volebat occidere eum, nec poterat. Herodes enim metuebat Joannem, sciens 20 eum virum justum et sanctum: et custodiebat eura, et audito eo multa faciebat, et libenter eum audiebat.
+Ipse eniraHerodes raisit, ac tenuit Joannem,et vinxit 17 eum in carcere propter Herodiadem uxorem Philippi fratris Bul, quia duxerat eam. Dicebat enim Joannes 18
+Herodi: Non licet tibi habere uxorem fratris tui. Hero- 19 dias autera insidiabatur illi: et volebat occidere eum, nec poterat. Herodes enim metuebat Joannem, sciens 20 eum virum justum et sanctum: et custodiebat eura, et audito eo multa faciebat, et libenter eum audiebat.
 Et cum dies opportunus accidisaet, Herodes natalis sul 21 cosaam fccit principibua, et tribunis, et primis Galibete.
 Curaque introisset filia ipsius Herodiadis, et saltasset, 22 et placuisaet Herodi, simtilque recumbentibus ; rex ait puelbe: Pete a me quod via, et dabo tibi: et juravit 23 illi: Quia quidquid petieris dabo tibi, licet dimidium regni mei. Quse cum exisset, dixit matri eux: Quid 24 petam? At iUa dixit: Caput Joannis BaptisUe. Cumque 25 introisset statim cnm festinatione ad regem, petivit dicens : Volo ut protinus des mihi in disco caput Joannis Baptistffi. Et contristatus est rex ; propter 26 jusjurandum, et proptersimuldisGumbentesnoIuit eam
 
@@ -7662,7 +7677,11 @@ i*Jehttpaieioour/athere. to Ahraiam Mansit autem Maria cum illa quaamensibus tri
 „ , , „ . ^ - 1 ■,. L 1. . .1 et reveraa est in domum suam.
 iBonthii «ndiherotumodintoherhouM. Ehsabeth autem impletum est tempus panendi, et 57
 
-, peperitfilium. Etaudieruntvicini,etcognatiejuBquia 58 magnificavit Dominus miscricordiam suam cum illa, et congratulabantur ei. £t factum est in die octavo, vene- 59 . runt (urcumcidere pucrum, et vocabant eum nomine ! patris sui Zachariam. Etrespondens mater ejus.dixit: 60 ' Nequaquam, sed vocabitur Joannes. Et dixerunt ad 61 ', illam : Quia nemo est in cognatione tua, qui vocetui hoc : nomine. Innuebantautempatriejus, quemTeUetvocari62 ' eum. Et poBtuIans pugillarem Bcripat, dicens: Joannes 63 I est nomen ejus. Et mirati sunt universi. Apertum est 64 i autem illico os ejus, et lingua ejus, et loquebatur benedicens Deum. Et lactus est timor super omnes vicinos €5 eorum : et super omnia montana Juda» divulgabantui : omnia veiba imec: et posuerunt omnes qui audierant in 66 ■ corde suo dicentes: Quis, putas, puer iste erit? Etenim ; manus Domini erat cum illo. £t Zacharias pater ^ub 6j . . repletuB est Spiritu sancto: et prophetavit, dicens:
+, peperitfilium. Etaudieruntvicini,etcognatiejuBquia 58 magnificavit Dominus miscricordiam suam cum illa, et congratulabantur ei. £t factum est in die octavo, vene- 59 . runt (urcumcidere pucrum, et vocabant eum nomine ! patris sui Zachariam. Etrespondens mater ejus.dixit: 60
+' Nequaquam, sed vocabitur Joannes. Et dixerunt ad 61
+', illam : Quia nemo est in cognatione tua, qui vocetui hoc : nomine. Innuebantautempatriejus, quemTeUetvocari62
+' eum. Et poBtuIans pugillarem Bcripat, dicens: Joannes 63
+I est nomen ejus. Et mirati sunt universi. Apertum est 64 i autem illico os ejus, et lingua ejus, et loquebatur benedicens Deum. Et lactus est timor super omnes vicinos €5 eorum : et super omnia montana Juda» divulgabantui : omnia veiba imec: et posuerunt omnes qui audierant in 66 ■ corde suo dicentes: Quis, putas, puer iste erit? Etenim ; manus Domini erat cum illo. £t Zacharias pater ^ub 6j . . repletuB est Spiritu sancto: et prophetavit, dicens:
 
 'b^^l!^ hM vitU^ aHd i^Bht the Benedictus Dominus Deus iBrael, quia visitavit, et68
 
@@ -9451,7 +9470,8 @@ qni. .it IJUin., ni» P.16r: et q»i. «it P.ter, ni.i Filiu., J»,;.-» M tSK&.
 
 26 possidebo? At ilie dixit ad eum : In l^ «^uid Bcrip-
 
-27 tum est? quomodolegis? Illerespondensdixit: Diliges Domiaum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex omDibus viribuB tuis, et ex omni
+27 tum est? quomodolegis? Illerespondensdixit: Diliges
+Domiaum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex omDibus viribuB tuis, et ex omni
 
 28 mente tua: et proximum tuum sicut teipum. Dixitque 29illi: Recte reapondiBti: hoc lac, et vives. Ille autem
 
@@ -9691,7 +9711,8 @@ plaoe. ^* Woe to you, because you are as voDis, quia estis ut monumenta, qusB no
 
 oie?'Senot*a5iiS.^^'^***'*^**'^''*^ homines ambulantes supra, nesciunt.
 
-Respondens autem quidam ex Legisperitis, ait illi: 45 Magister, haec dicens etiam contumeliam nobis facis.
+Respondens autem quidam ex Legisperitis, ait illi: 45
+Magister, haec dicens etiam contumeliam nobis facis.
 
 to*tt«teri'teThS?TgS2;C At me ait: Et yobis Legisperitis v«: quia onoratis 46 sMakeettoourreproachalao. ^Buthesaid, hommes oncnbus, qua& portare non possunt, et ipsi uno
 
@@ -11769,7 +11790,8 @@ ipsi adorantes regressi SUnt m Jerusalem CUm gaudlO wascarriedintoheayen. <>Andt
 
 53 magno: et erant semper in templo, landantes et bene- rnd\h\'?we^^& dicentes Deum. Amen. and blessing Ood.
 
-JESU CHEISTI BVANGBLIUM SECTrNDITM JOANNEM.
+JESU CHEISTI
+BVANGBLIUM SECTrNDITM JOANNEM.
 
 -- — . _ ^ ^ ths ■Wpm>, an J tfco JiTpriiicipio ©rat verbBni, etTeibum erat aputl CeiHn, S
 
@@ -11866,7 +11888,8 @@ eiB Joannes, diceas: Ji.go D&ptizo m aqua; meaius rou whom tou know noi. VTbeuma
 
 27 antem vestrum Btetit, quem vob neacitis. Ipse est, qui *»t»b^«>mB»ft«rine,thitiim«debe/ore po9t meventuTua est, qui ante me tactuaest: cujua ego warthr to unlooee. "Theaa thing» wero non 8um dienus ut solvam ejus corrigiam caloeamentL ^■m^Ba^niaberondJocdaQ.wbewJoha
 
-28 Hiec in Betnania facta nmt trans Jordanem, ubi erat Joannea baptizana.
+28 Hiec in Betnania facta nmt trans Jordanem, ubi erat
+Joannea baptizana.
 
 29 AlteradieviditJoaniieBJesumvenientemad8e,etait: •JThenextd«TJoiniMwJe.n»oomin«to
 
@@ -12068,7 +12091,8 @@ i^credit in nomine unigeniti Filii Dei. Hoc est autem ',
 
 {'udicium? quia lux venit in mundum, et dile^crunt ] lomines magis tenebras, quam lucem: erant enim 1
 20 eorum mala opcra. Omnis enim, qui male agit, odit |
-Incem, ct non venit ad lucem, ut non arguantur opera ' 'I ejus: qui autem facit veritatem, venit ad lucero, ut ] manifestentur opera ejus, quia in Deo sunt facta.
+Incem, ct non venit ad lucem, ut non arguantur opera '
+'I ejus: qui autem facit veritatem, venit ad lucero, ut ] manifestentur opera ejus, quia in Deo sunt facta.
 
 22 Post hnc venit Jeeus, et discipuli ejus in terram n^nieF theM thinge Jeani came and hie M^m: et illic den.o,.b..tur oum ei., et baptij.b.t. S^'!,': ibS.' wi.r£l°L,d"SiSd.
 
@@ -12079,27 +12103,45 @@ Incem, ct non venit ad lucem, ut non arguantur opera ' 'I ejus: qui autem facit 
 JOH» III. 26— IV. 16.
 
 )*And ttiaerou ■ qtiMtiatiof J<Jiii's dl».
-ciplw «ith iJia Jawi oonomiini puriflcation, *) And tbey oune to John, kud taid to liim, Babbi, he Ihat wu withlhMbejrond Jordui,
+ciplw «ith iJia Jawi oonomiini puriflcation, *) And tbey oune to John, kud taid to liim,
+Babbi, he Ihat wu withlhMbejrond Jordui,
 
-When Je»n* therefore UDdentood thkt tbe Phuriaeea hMrd that Jaiu makith more DisciplH, uid beptiietb, tbBn John, ■ (howbeil J«a> did n>A btptiEe, buthi* Diadplee] 'he lell Jewn, md weot agtia ioto Qalilee. *Aiid he bed of DcoeMitr to psM throu^h Bunaria. _*Hecometh thenlbra into ■ oitr of Suoaru whioli ii ealled Siobar; baide the manor tbat Jaoob nTO to JoMpb bii •on. *And thare vai tbere tbs Ibuntaia of
+When Je»n* therefore UDdentood thkt tbe
+Phuriaeea hMrd that Jaiu makith more
+DisciplH, uid beptiietb, tbBn John, ■ (howbeil J«a> did n>A btptiEe, buthi* Diadplee]
+'he lell Jewn, md weot agtia ioto Qalilee.
+*Aiid he bed of DcoeMitr to psM throu^h
+Bunaria. _*Hecometh thenlbra into ■ oitr of Suoaru whioli ii ealled Siobar; baide the manor tbat Jaoob nTO to JoMpb bii •on. *And thare vai tbere tbs Ibuntaia of
 
 ^Then cometh a womMi of Bamaria to drawwater! Jmub with to her, Giie me lo driok. ^For his DiidplM ware gone into tha citr, to bu; meata. 'TheTerore tbst Sfttnaritan womaii uitii to him, How doet tbou, being a Jew, aak of me to dnnk, whicli am a fiamaritan womanF For tbe Jewa do not communicale with the Samarilana. >°,JMua ■uawered and taid lo her, If tbou didat know tlie gilt of God, and «bo he ii tliat ■aith unto the^ Give me to drink : thou perhapa wonldeit heTe eeked of him, and i «ould IwTB pren thee lirinf water.
 
-Tn.. _._.n ~ith to hiro, 8ir, neitber I to i^w, and the well
+Tn.. _._.n ~ith to hiro, 8ir, neitber
+I to i^w, and the well
 
 _ r- ' !>■** thou tha liTing
 
-water? "Aitthon greater th»n onrfatlier Jacob, wbo ssTe ue tlie well, ond himaelf drankofit,and hia ohildren,andbii cattle? ^ Jmu* anawered, and uid to har, ETerr one tbat drinksthof tliia waleriballthintagun: bnthe tbat tliall drink of the water thst I will girebiiii, ■hall nottbintforereT: "bnt the «■ler that I «ill aiTe bim, aball become in liim a foimtiii& ot water ■pnngiiif up imlolifesTerlaetiiig. ^Xhewomaniaithlo
+water? "Aitthon greater th»n onrfatlier
+Jacob, wbo ssTe ue tlie well, ond himaelf drankofit,and hia ohildren,andbii cattle? ^ Jmu* anawered, and uid to har, ETerr one tbat drinksthof tliia waleriballthintagun: bnthe tbat tliall drink of the water thst I will girebiiii, ■hall nottbintforereT: "bnt the «■ler that I «ill aiTe bim, aball become in liim a foimtiii& ot water ■pnngiiif up imlolifesTerlaetiiig. ^Xhewomaniaithlo
 
 /
 
-in carcerem. Facta est autem quiestio cx discipulis^^ Joannis cum Judieis de purificatione. Et vcnenuit 26 ad Joannem, et dizcmnt ei: fiabbi, qui erat tecum trans Jordanen), cui tu testimonlum perUbuisti, ecce hic baplizat, et omnes yeniiuit ad eum. Beepondit 27 Joannes, et dJxit: Koq potest liomo accipere quidquam, nisi fuerit ei datum de coelq. Ipee vos mihi 28 testimonium perhibetiB, quod dixeiim: Non sam ego Christus: sed quia missus sum ante illum. Qui habet 29 Eponssm, Bponsus est: amicus autem sponsi, qui stat, et audit eum, gaudio gaudet proptei vooem sponsi.
-Hoc ergo gaudium meum impletum est Illum oportet 50 crescere, me autem minuL Qui desursum vemt, super 31 omDeseet. Qui est de terra, de terra est, et de terra loquitur. Qui de cceIo venit, super omnes est. Et quod 32 vidit, etaudivit, hoctestatur: ettestimoniumejusnemo accipit Quiaccepiteiustestimonium,BignavitquiaDeu8 33 verax eaL Quem enim misit Deus, verba Sei loquitur: 34 noD enim ad mensuiam dat Deusspiritum. Pater diligit 35 Filium: et omnia dedit in manu ejus. Qui credit in 36 Filium, habet vitam «temam : qui autem incredulus est Filio non videbit vitam, sed ira Dei manet super eum.
+in carcerem. Facta est autem quiestio cx discipulis^^
+Joannis cum Judieis de purificatione. Et vcnenuit 26 ad Joannem, et dizcmnt ei: fiabbi, qui erat tecum trans Jordanen), cui tu testimonlum perUbuisti, ecce hic baplizat, et omnes yeniiuit ad eum. Beepondit 27
+Joannes, et dJxit: Koq potest liomo accipere quidquam, nisi fuerit ei datum de coelq. Ipee vos mihi 28 testimonium perhibetiB, quod dixeiim: Non sam ego
+Christus: sed quia missus sum ante illum. Qui habet 29
+Eponssm, Bponsus est: amicus autem sponsi, qui stat, et audit eum, gaudio gaudet proptei vooem sponsi.
+Hoc ergo gaudium meum impletum est Illum oportet 50 crescere, me autem minuL Qui desursum vemt, super 31 omDeseet. Qui est de terra, de terra est, et de terra loquitur. Qui de cceIo venit, super omnes est. Et quod 32 vidit, etaudivit, hoctestatur: ettestimoniumejusnemo accipit Quiaccepiteiustestimonium,BignavitquiaDeu8 33 verax eaL Quem enim misit Deus, verba Sei loquitur: 34 noD enim ad mensuiam dat Deusspiritum. Pater diligit 35
+Filium: et omnia dedit in manu ejus. Qui credit in 36
+Filium, habet vitam «temam : qui autem incredulus est
+Filio non videbit vitam, sed ira Dei manet super eum.
 Ut eigo c<^ovit Jesus quia audierunt Pliaris^4
 
-3uod Jesus plures discipulos facit, et baptizat, quam oannes, (quamquam Jesus non baptizaret, sed discipuli 2 ejufl) reliquit Judteam et abiit iterum in Galileam. 3 Opcirtebat autem eum transire per Samariam. Yenit 4,5 ergo in civitatem Samarife, quEe dicitui Sichar: juxta pree(jium, quod dedit Jacob Joseph filio suo, £mt6 autem ibi fons Jacob. Jcsus ergo fatigatus ex itinere^ eedebat sic supra fontem. Hoia erat quasi Bexta.
+3uod Jesus plures discipulos facit, et baptizat, quam oannes, (quamquam Jesus non baptizaret, sed discipuli 2 ejufl) reliquit Judteam et abiit iterum in Galileam. 3
+Opcirtebat autem eum transire per Samariam. Yenit 4,5 ergo in civitatem Samarife, quEe dicitui Sichar: juxta pree(jium, quod dedit Jacob Joseph filio suo, £mt6 autem ibi fons Jacob. Jcsus ergo fatigatus ex itinere^ eedebat sic supra fontem. Hoia erat quasi Bexta.
 
-Venit mulier de Somaria hauiire aquam. Dicit ei 7 Jesus: Da mihi bibere. (Discipuli enim ejus abierant S in civitatem ut ciboa emerenL) Dicit ergo ei mulier 9 illa Samaritooa : Quomodo tu Judieus cum sis, bibeie a me poscis, quie Bum mulier Samaritana ? non enim coutuntur Judffii Samaritanis. Bespondit Jesus, et 10 dixit ei: Si scires donum Dei, et quis est, qui dicit tibi: Da mihi bibeie: tu forsitan petisees ab eo, et dedisset tibi aquam vivam? Dicit ei mulier: D(Hnine,ll neque in quo haurias habes, et puteus altua eet: unde ergo habea aquam vivam? Numquid tu majoi es 12 patie nostro Jacob, qui dedit nobis puteum, et ipse ex eo bibit, et £lii ejus, et pecoraejus? Keepondit Jesus, 13 et dixit ei : Omnis, qui oibit ex aqua hac, sitiet itenuu: qui autem biberit ex aqua, quam ego dabo ei, non Bitiet in ffitemum : sed aqua, ^uam ego dabo ei, ^et in 14 eo fons aquis ealientis 10 Titam tetemam. Dicit ad 1 5
+Venit mulier de Somaria hauiire aquam. Dicit ei 7
+Jesus: Da mihi bibere. (Discipuli enim ejus abierant S in civitatem ut ciboa emerenL) Dicit ergo ei mulier 9 illa Samaritooa : Quomodo tu Judieus cum sis, bibeie a me poscis, quie Bum mulier Samaritana ? non enim coutuntur Judffii Samaritanis. Bespondit Jesus, et 10 dixit ei: Si scires donum Dei, et quis est, qui dicit tibi: Da mihi bibeie: tu forsitan petisees ab eo, et dedisset tibi aquam vivam? Dicit ei mulier: D(Hnine,ll neque in quo haurias habes, et puteus altua eet: unde ergo habea aquam vivam? Numquid tu majoi es 12 patie nostro Jacob, qui dedit nobis puteum, et ipse ex eo bibit, et £lii ejus, et pecoraejus? Keepondit Jesus, 13 et dixit ei : Omnis, qui oibit ex aqua hac, sitiet itenuu: qui autem biberit ex aqua, quam ego dabo ei, non
+Bitiet in ffitemum : sed aqua, ^uam ego dabo ei, ^et in 14 eo fons aquis ealientis 10 Titam tetemam. Dicit ad 1 5
 
 \
 
@@ -12992,7 +13034,8 @@ hecaufle the thmgfl that plcaflc bun I do i «i. ^ • r * rr •111 r ^^
 
 alwayfl. >» When he flpake thcflc thingfl, many qusB placita sunt 61, iacio semper. llaec iUo loquente, 30 belieyed in him. multi crediderunt in eum.
 
-Dicebat ergo Jesus ad eos, qui crediderunt ei, 31 Judabs: Si vos manseritis in sermone meo, vere dia-'> Jesufl thwfore eaid to them that be- cipuli mei eritis: et cognoscetis veritatem, et veritas 3^ wwS, you^flhaU^be^^my Siicipli ^ndeeZ Hberabit vos. Responderunt ei : Semen Abrah» sumus, 33
+Dicebat ergo Jesus ad eos, qui crediderunt ei, 31
+Judabs: Si vos manseritis in sermone meo, vere dia-'> Jesufl thwfore eaid to them that be- cipuli mei eritis: et cognoscetis veritatem, et veritas 3^ wwS, you^flhaU^be^^my Siicipli ^ndeeZ Hberabit vos. Responderunt ei : Semen Abrah» sumus, 33
 
 * • •
 
@@ -13675,7 +13718,8 @@ muoh fhiiL '*H« that loreth bi* lire, ibiU temm, mortuum fuent, ip9iim solum nm
 
 '°^'i'j'S?i''" *Vl^^^ -'^" ""«iJ morluum fuerit, multum fructum Bffert. Qui amat woild.doth ieop it to life ererbMtinB. "If . ' , . ,. . ^ ;_:.._! i.n.;_r-ii,j,nja, animam fluam, perdet eam: et qui oait animam Buam
 
-"fttW '° ^'^ mundo, in vitara letemam custodit eam. Si 26 [>aM«d. quis mihi rainistrat, me sequatuT; et ubi aum ego, to SS ill'*' 6t miniBter raeus erit. Si quis raihi ministraverit, iToice honorificabit eum Pater meus. Nunc anima mea tur- 27 *The bata eflt. Et quid dicam? Pater, salvifica me ex hac
+"fttW '° ^'^ mundo, in vitara letemam custodit eam. Si 26
+[>aM«d. quis mihi rainistrat, me sequatuT; et ubi aum ego, to SS ill'*' 6t miniBter raeus erit. Si quis raihi ministraverit, iToice honorificabit eum Pater meus. Nunc anima mea tur- 27 *The bata eflt. Et quid dicam? Pater, salvifica me ex hac
 d h!|d hora. Sed propterea veni in horam hanc. Pater, 28
 nrerad! clarifica nomen tuum. Vcnit eigo tox de coelo: Et ^^[S^ clarificavi, et iterura clarificabo. Turba ergo, quie 29 ihftllbe stabat, et audierat, dicebat tonitnium esse facturo. *}»Ar»l ■^^" dicebant : Angelufl ei locutus eflt, Eespondit 30 ■hoiild Jesus, et dixit: Non propter me hiec vox v^it, sed il^ideth PTOptervofl. Nunc judiciumestmundi: nuncprinceps 31 fOTerer: BndhoweaTeatthou,TheSanofnian hujUB mundi ejicietur foras. Et ego.si ezaltatuB fuero 52 IfSS^SSiS.' .S'r.SS,S!.°l™S.' « «"?. «™« t«Wm ad meipsufhy (Hoo autem dioe- 33 whiIe,theligbtiiamonj[rou. w»lfc whilei bat, BignificaDS qua morte esset raonturuB. ) Kespondit 34 Sk.j™.S 'SkSUWk»™ SS: fi tobi.: Nos .udivin,.,, ex lege, ,ma Chri.lu, m.uet iiee»,knowBihnotwhitherhegoetb "WhilM Jn letemum : et quomodo tu dicis, Oportet exaltari S''".',t'i5.'-.MSSrft"hl?tf™ Filium homiui»? Quis ert i>le FiUn. komiui. ? Dixil 35 thinBi Je«u» iipskB, »nd ha weot awar.snd ergo eis Jesufl; Adhuc modicum, lumen in vobifl est. ™ ^™' Ambulat« dura lucem habetis, ut non voa tenebnc
 
@@ -14946,7 +14990,8 @@ shaU Bo^comtnu^uhi^Tra^nlkagoinT^to Qui et dixerunt: Yiri Galilaei, quid statis 
 
 ^«•▼«n^ coelum?' Hio Jesus, qui assumptus est a vobis in
 
-ccelum, sic veniet quemadmodum vidistis eum euntem ''Then they retumed io Jerusalem from ^q coelum the mount that is called OliTet, which is by ^ri * . ^ .
+ccelum, sic veniet quemadmodum vidistis eum euntem
+''Then they retumed io Jerusalem from ^q coelum the mount that is called OliTet, which is by ^ri * . ^ .
 
 Jerusalem. distant a Sabbath's joumey. 1 uno reversi sunt lerosoiTmam a monte, qui vocatur 1 2
 
@@ -16034,9 +16079,11 @@ eunucbua potenB Gandacis Reffin» .£tbiopum, qui Jeruialem mto Gai« : this « 
 
 erat super omnes ^zas ejus: venerat adorare m (lem- ^thio^ia, ui eunuah, of gTeet_autlioritr zSsalem: et revertebatur sedens super currum suum,
 
-29 L^nsque Isaiam propbetam. Dixit autem Spiritus Fhilippo: Accede, et adjunge te ad cumim istum.
+29 L^nsque Isaiam propbetam. Dixit autem Spiritus
+Fhilippo: Accede, et adjunge te ad cumim istum.
 
-30 Accurrens autem Fhilippus, audivit eum legentem Isaiam propbetara, et oixit: Putasne intelligia qura
+30 Accurrens autem Fhilippus, audivit eum legentem
+Isaiam propbetara, et oixit: Putasne intelligia qura
 
 31 legisP Qui ait: Et quomodo possum, si non aliquie ostenderit mihi? Bogavitque Philippum ut aacenderet,
 
@@ -16282,7 +16329,8 @@ Simon a tanner. whose house ia by the eea cognommatur Fetrus. Hic hospitatur apu
 
 S^Vwl'tt1u'r^Trw&°^'lS Angelus, qui loquebatur ilH, yocavit duoa domesticos hadtoldall,heBentthemanto Joppe. suos, et militem metuentem Dommum ex his, qui lUi
 
-parebant. Quibus cum narrasset omnia, misit illos in 8 Joppen.
+parebant. Quibus cum narrasset omnia, misit illos in 8
+Joppen.
 
 Postera autem die iter illis facientibus, et appro- 9 9 And the next day while they were going pinquantibus civitati, ascendit Petrus in superiora ut
 
@@ -17114,7 +17162,9 @@ the Ghurches were oonfirmed in faitb, and quotldie.
 did abound in number daUy. Transeuntes autem Phryriam, et GalatiaB regionem, 6
 
 vetiti sunt a Spiritu sancto ioqui verbum Dei in Asia.
-Gum yenissent autem in Mysiam, tentabant ire in 7 J«(u4orSJ£tW^re^biS3^'b? Bithyniam: et non permisit eos Spiritu» Jesu. the hoiy ahoBt to preach the word m Asia. Cum autem pertransissent Mysiam, desoenderunt 8 [vSi^t^Tui^lol^^^^^ Troadem: fet visfo per noctem Paulo ostensa est: Virg
+Gum yenissent autem in Mysiam, tentabant ire in 7
+J«(u4orSJ£tW^re^biS3^'b? Bithyniam: et non permisit eos Spiritu» Jesu.
+the hoiy ahoBt to preach the word m Asia. Cum autem pertransissent Mysiam, desoenderunt 8 [vSi^t^Tui^lol^^^^^ Troadem: fet visfo per noctem Paulo ostensa est: Virg
 
 Soirit of Jesui permitted them not.^ « And Macedo quidam erat stans, et deprecans eum, et dicens:
 
@@ -17192,7 +17242,8 @@ piBeet,niisiteoaininterioremcarcerem,etDedeseorum n'»de'heirjeetf«tin,the.tMke
 
 27 suDt, Experge&ctus autem custos carceris, et videna januas apertaa carceris, eTaginato gladio Tolebat se
 
-28 mterficere, aaslimans fugisse Tinctos. ClamaTit autera Paulua Toce masna, dicens: I^ihil tibi mali feceria:
+28 mterficere, aaslimans fugisse Tinctos. ClamaTit autera
+Paulua Toce masna, dicens: I^ihil tibi mali feceria:
 
 29 uniTcrsi enim hic sumus. Petitoque lumine, intiogressus est: et tremefactua procidit Paulo et Silie ad
 
@@ -17365,7 +17416,8 @@ derunt: m quibus et Dionysms Areopaglta, et mulier named Damaris, and others wit
 nomine Damaris, et alii cum eis.
 )8 Post haec egressus ab Athenis, venit C!orinthum:
 
-2 et inveniens quendam Jud»um nomine Aquilam, Ponticum genere, qui nuper venerat ab Italia, et
+2 et inveniens quendam Jud»um nomine Aquilam,
+Ponticum genere, qui nuper venerat ab Italia, et
 
 Priscillam uxorem ejus, (eo quod praecepisset Claudius Afterthe8ething8,departingfromAthen«,
 
@@ -18054,7 +18106,8 @@ cutUB sum. £t Paulns ait: £go autem et natus sum. tl>et l>e W49 > oittien of B
 
 ?iia Ctvw itomanus esset, et quia aUigasset eum. togethei »nd «11 the Council : and bringing
 
-ostara autem die volens acire diligenbua, qua ei forth P»ul, he «et him among tliem. cania accunretur a Judnis, soMt eum, et jus^t sacerdotes convenire, et omne concilium, et producens Paulum statuit inter illos.
+ostara autem die volens acire diligenbua, qua ei forth P»ul, he «et him among tliem. cania accunretur a Judnis, soMt eum, et jus^t sacerdotes convenire, et omne concilium, et producens
+Paulum statuit inter illos.
 
 28 Inteodens autem in concilium Paulus ait: Viri And Panl looking opon Um Ootum], Mid,
 
@@ -18883,7 +18936,9 @@ gratiam, et ApOStolatum ad 0t)eaiendum ndei m nationBforthenameof him«*amon^ wh
 
 7 VOS VOCati Jesu Christl : omnibus qui sunt Bom», oaUed to be aaints. Graoe to you and peaoe
 
-dUectis Dei, vocatis sanctis. Gratia yobis, et pax a cSit?'^ ^**' ^^"' "^ ^^ ^ ^~"* Deo Patre noetro, et Domino Jesu Christo. 8 Primum quidem gratias ago Deo meo per Jesum
+dUectis Dei, vocatis sanctis. Gratia yobis, et pax a cSit?'^ ^**' ^^"' "^ ^^ ^ ^~"*
+Deo Patre noetro, et Domino Jesu Christo.
+8 Primum quidem gratias ago Deo meo per Jesum
 
 Christum pro omnibus vobis: quia fides vestra annun- _ *MrBt I giTe thanka to my God throujKh
 
@@ -18939,7 +18994,8 @@ of God is rerealed tiierein by faitn into ^'•^J*' ^ . ^ 1
 
 faith: as it iawritten: .<ijMi ^AeifM^ /ieeM Bevelatur enim ira Dei de coelo super omnem 18 by/Mth. ttnpietatem, et injustitiam hominum eorum, qui veri-
 
-tatem Dei in injustitia detinent: quia quod notum est 19 Dei, manifestum est in illis. Deus enim illis mani-»For the wrath of God fiomMtTen is festavit. InvisibUia enim ipsius, a creatura mundi, 20 ZS^^^h^teih/y^^TOd hf F^ ea quffl facta sunt, intellecta conapiciuntur: Bempiinjustioe: ubeoause, that o# God which is tema quoque ejus virtus et divimtas: ita ut sint mex-S^iSd&SdTuntott^Foi^L^^^^ cusabifes. Quia cum cognovisaent Deum, non sicut 21 things, fipom the eMtion of the world are Deum glorificaverunt, aut gratias egerunt : sed
+tatem Dei in injustitia detinent: quia quod notum est 19
+Dei, manifestum est in illis. Deus enim illis mani-»For the wrath of God fiomMtTen is festavit. InvisibUia enim ipsius, a creatura mundi, 20 ZS^^^h^teih/y^^TOd hf F^ ea quffl facta sunt, intellecta conapiciuntur: Bempiinjustioe: ubeoause, that o# God which is tema quoque ejus virtus et divimtas: ita ut sint mex-S^iSd&SdTuntott^Foi^L^^^^ cusabifes. Quia cum cognovisaent Deum, non sicut 21 things, fipom the eMtion of the world are Deum glorificaverunt, aut gratias egerunt : sed
 
 SfiililiirKliwSrlMtei^: evanuerunt in oogitationibus suis, et obscuiatum est
 
@@ -19285,7 +19341,10 @@ C[ Dominum nostrum Jesum Cltmtum : per quem et 2 bemus accessum per fidem in gra
 
 non confiindit: quia imaritas Dei difiusa est in cordibus ; noBtris per Spiritum canctum, qui datus est nobis. Ut 6
 
-3iiid enim Christus, cum adbuc Jnfirmi essemus, secunum tempuB pro impiis mortuus est? Viz enim pro 7 ' justo quis moritur: nam pro bono forsitan quis audeat [ mori. Commendat autem cbaritatem suam Deus in S I nobis; quoniam cum adhuc peccatores efieemus, secun-. dum tempus ChrietUB pro nobia mortuus est: multo^ inhi.bl^d,ih»lTiVbe"«»ed"i;;i~Wiiih igjtur magis nunc justifioati in sanguine ipaiu», ealTJ b)r him. "■FoT i^ when we were enemiea, ermius ab ira per ipsum. Si enun cum inmuci lO SE^SSirlS "bSJ So"';bJ. e««mu., reooiioilS.ti mmu. Dc» per morlem fiK qju.: webeaaTcd io the Ufo of bim. "And not multo mains reconciliati, salvi erimua in vita ipdus. only thu: but »1.0 wa ilorT m Qod throuah -vr_i • j.._i- --n
+3iiid enim Christus, cum adbuc Jnfirmi essemus, secunum tempuB pro impiis mortuus est? Viz enim pro 7
+' justo quis moritur: nam pro bono forsitan quis audeat
+[ mori. Commendat autem cbaritatem suam Deus in S
+I nobis; quoniam cum adhuc peccatores efieemus, secun-. dum tempus ChrietUB pro nobia mortuus est: multo^ inhi.bl^d,ih»lTiVbe"«»ed"i;;i~Wiiih igjtur magis nunc justifioati in sanguine ipaiu», ealTJ b)r him. "■FoT i^ when we were enemiea, ermius ab ira per ipsum. Si enun cum inmuci lO SE^SSirlS "bSJ So"';bJ. e««mu., reooiioilS.ti mmu. Dc» per morlem fiK qju.: webeaaTcd io the Ufo of bim. "And not multo mains reconciliati, salvi erimua in vita ipdus. only thu: but »1.0 wa ilorT m Qod throuah -vr_i • j.._i- --n
 
 our Locd Je.u. Chripl by whom now we fton Bolum autem : Bed et glonamur m Deo per 11 bB»e rewiTed reconciliilion. Dominum nostnun Jesnm Cbnstum, per quera nuno
 
@@ -19529,7 +19588,8 @@ legi mentis me», et captivantem me m lege peccati, m^d, and captiTing me in the
 
 25 liberabit de corpore mortis hujusr Cjfratia Dei per i>ody of thiBdeath? »The grace of God Je8um Christum Domiuum nostmm Igitur e^o ip« Ssteh^£etS."d JSi;'. «"S 'g^I mente servio legi Dei: came autem, leffi peccati. butwiththefleBh.thelawofsin.
 
-8 Kihil ergo nunc damnationis est iis, qui sunt in Christo Jesu, qui non secundum camem ambulant.
+8 Kihil ergo nunc damnationis est iis, qui sunt in
+Christo Jesu, qui non secundum camem ambulant.
 
 2 Lex enim spiritus vitae in Christo Jesu liberavit me a
 
@@ -19785,7 +19845,8 @@ Roitiiss IX. 23— X. 15. 216
 
 «tbu ha iiii«ht ibaw the riolua of hii gXon ut ostenderet divitau elorite stue in vasa misericordi», 2 1 uotD (lorr. QU^ pneparavit in glonam.
 
-Quos et Tocavit bos non solum ex Judtus, aed etJam 34 **WhoDi >lioh«h>tho>llad,iii,iiot onlr ez Cientibus. Sicut inOseedictt: Yocabononplebem 25 &hi°SBiS£i';»2*S°i,"ii me.m, plebem me.m; et non dileet™, dileeam: et ,sericorditun consecutam, misericordi&m conse-Et erit; in loco, ubi dictum est eifi, K0S26
+Quos et Tocavit bos non solum ex Judtus, aed etJam 34 **WhoDi >lioh«h>tho>llad,iii,iiot onlr ez Cientibus. Sicut inOseedictt: Yocabononplebem 25 &hi°SBiS£i';»2*S°i,"ii me.m, plebem me.m; et non dileet™, dileeam: et ,sericorditun consecutam, misericordi&m conse-
+Et erit; in loco, ubi dictum est eifi, K0S26
 
 - . ^ ^ pleba mea vos: ibi Tocabuntur filii Dei viTi. Isaiaa27
 
@@ -20280,7 +20341,8 @@ uno oie hononacetis Deum et patrem Dommi nostn Lord Jeana Chriit. ^For the which
 
 rJesuCkristi. Propter quod suscipite invicem, sicut et "' "' 'S, 'i'^ .''4"'
 
-8 Ohnstus suscepit vos in honorem Dei. Dico emm miniaterof CbristumJesumministrumfuisaecircumcisionispTOpter ] «"'BufthB veritatem Dei, ad coufirmandas promissiones patrum: roenr, ai it
+8 Ohnstus suscepit vos in honorem Dei. Dico emm miniaterof
+CbristumJesumministrumfuisaecircumcisionispTOpter ] «"'BufthB veritatem Dei, ad coufirmandas promissiones patrum: roenr, ai it
 
 9 gentes autem super misericordia honoTare Deum, sicut ^^J^fJtit Bcriptum est: Propterea confitebor tibi in Gentibus, Sejoiea y»
 
@@ -20367,7 +20429,8 @@ that I may be reneshed with jou. "And ^ o • «^ ^ j- ^* • V •!. x •
 
 the God of^peace be with you alf. Amen. sancti opintus, ut adjuvetis me m orationibus vestns
 
-pro me ad Deum, ut liberer ab infidelibus, qui sunt in 31 Judsea, et obsequii mei oblatio accepta fiat in Jerusalem sanctis, ut veniam ad vos in gaudio per volunta- 32 tem Dei, et refrigerer vobiscum. Deus autem pacis sit 33
+pro me ad Deum, ut liberer ab infidelibus, qui sunt in 31
+Judsea, et obsequii mei oblatio accepta fiat in Jerusalem sanctis, ut veniam ad vos in gaudio per volunta- 32 tem Dei, et refrigerer vobiscum. Deus autem pacis sit 33
 
 And I oommend to you PhoBbe our sUter, ^um omnibus Vobis. Amen.
 
@@ -20383,7 +20446,8 @@ andmyselh ei m quocumque negotio vestn indiguent; etenimipsa
 
 quoque astitit multis, et mihi ipsi.
 
-Salutate Priscam et Aquilam adjutores meos in 3 Christo Jesu: (qui pro anima mea suas cervices sup- 4 ,_ , ^ _ . , . ., , , posuerunt: quibus non solus ego gratias ago, sed et
+Salutate Priscam et Aquilam adjutores meos in 3
+Christo Jesu: (qui pro anima mea suas cervices sup- 4 ,_ , ^ _ . , . ., , , posuerunt: quibus non solus ego gratias ago, sed et
 
 ChWesur^rhS^ft^^^^ cunct» ecclesi» Gentium) et di>mesticam ficclesiam 5
 
@@ -20927,7 +20991,8 @@ non habet, sed vir. Similiter autem et tut bui corpons nunner the meii elio hstb
 
 6 Toa Sataoaa proptet iucontinentiam vestram. Hoc 07 induigenoB, not bj comnuuidnMmt.^ 'Fop
 
-autem dico Becundum indulgenriam, non secundum one^beth « p^nt gif^^ii^ ' " iperium. Yolo enim omnes Tos esse aicut me ipsum : ' («n«squis(,uepropriumdoiiumbabetexDeo: aliua ,B„,i„,,otb.«n««med«dto
+autem dico Becundum indulgenriam, non secundum one^beth « p^nt gif^^ii^ ' " iperium. Yolo enim omnes Tos esse aicut me ipsum : '
+(«n«squis(,uepropriumdoiiumbabetexDeo: aliua ,B„,i„,,otb.«n««med«dto
 
 7 imperium. Yolo enim omnes tos esse aicut me ipsum : anotber eo.
 «<(tiutiiK,.ii«ue ppoppiym doi.um b.bet ei Deo: .li». .b.„„„„,„„,^„„.„„„^,
@@ -21567,7 +21632,8 @@ siTe prophetiEe eTacuabuntur, Bive linguse cessabunt, aii thinc*. ■Ohsntr nner
 
 ■ . .. ■. XT • . know B* b1»o 1 «m known. ■• And nowthBre
 
-i^noscamsioutet cognitus sum. Kunc autem manent, remun, fkitb hope. ohuitr, the»e thn» i bnt fides, spea, cbaritas: triabfec; major autem bonim est thBgte»t«forthB»eucli«riti. cbaritas. 14 Sectamini charitatem, lemuUmini Bpiritali&: magis Z autem ut propbetetis. Qui enim loquitur lingua, non bominibus loquitur, sed Deo : nemo enim andit. 3 Spiritu autem loquitur mysteria. Nam qui propbetat, i hominibua loquitur ad asdificatjonem, et exhortationem, \ 4et cousolationem. Qui loquitur lingua, Bemetipaum j sedificat: qui autem propbetat, Ecclesiam Dei ledificat. \
+i^noscamsioutet cognitus sum. Kunc autem manent, remun, fkitb hope. ohuitr, the»e thn» i bnt fides, spea, cbaritas: triabfec; major autem bonim est thBgte»t«forthB»eucli«riti. cbaritas. 14 Sectamini charitatem, lemuUmini Bpiritali&: magis
+Z autem ut propbetetis. Qui enim loquitur lingua, non bominibus loquitur, sed Deo : nemo enim andit. 3 Spiritu autem loquitur mysteria. Nam qui propbetat, i hominibua loquitur ad asdificatjonem, et exhortationem, \ 4et cousolationem. Qui loquitur lingua, Bemetipaum j sedificat: qui autem propbetat, Ecclesiam Dei ledificat. \
 
 5 Volo autem omnes tob loqui linguis; maj^s autem ) piopbetare. Nam major est qui propbetat, quam qui \ loquitur lingniB: nlsi forte interpretetur ut Eccleaia i
 
@@ -21759,7 +21825,8 @@ autem ChnstUS non resurrezit, maniS est ergo prasdl- dead? "Andiftherebe no resu
 
 - Av^j^j — ••'*—•- '^hristriBenagain. "And
 
-again, then Tain ie our Ib your faith : ^and we
+again, then Tain ie our
+Ib your faith : ^and we
 
 adversus Deum, quod suscitaverit Christum, quem non SLe^we^hSre ^ven tStim^ against God,
 
@@ -22151,7 +22218,8 @@ inallthinirsyou beobedient «'And whom veBtrum, an m omnibus obeoientes sitis. O
 
 doned anythins, for you in the penon of quid donaTi, propter VOS IQ persona Ohnsti, ut non 1 1 B^^e^e^^U^o.^IbU^u^ circumveniamur a satana: non enim ignoramus cogitions. tationes ejus.
 
-Cum venissem autem Troadem propter Evangelium 12 Cbristi, et ostium mihi apertum esset in Domino, non 13 «And whenl wascome to Troasforthe habui requiem spiritui meo, eo quod non invenerim
+Cum venissem autem Troadem propter Evangelium 12
+Cbristi, et ostium mihi apertum esset in Domino, non 13 «And whenl wascome to Troasforthe habui requiem spiritui meo, eo quod non invenerim
 
 Gospel of Chnst, and a door was opened rr*^ /.*^ ^ ji/^* • r»j.
 
@@ -22425,7 +22493,8 @@ tristes, Bempei autem gaudentes: sicut egentes, multos antem locupletantee: tamq
 13 mini autem in viscei^us vestris: eandem autem |
 habentes remunerationem, tamquam fiUis dico: dilata* '
 
-I4mini et vos. Nolite jugum ducere cum infidelibus. ' QuR enim participatio justitife cum iniquitate? Aut ;
+I4mini et vos. Nolite jugum ducere cum infidelibus. '
+QuR enim participatio justitife cum iniquitate? Aut ;
 
 15 qiue societas luci ad tenebras? Qu» autem conventio :
 Christi ad Belial? Aut que pais fideli cum in&deli?
@@ -22633,7 +22702,9 @@ of you because of the ezoellBnt grace of God Deum m obedientia confessioms vestr
 
 speakable giil. . j. * - r u^- V- - .
 
-m omnes, et m ipsorum obsecratione pro vobis, 14 desiderantium vos propter eminentem gratiam Dei invobis. Gratias Deo super inenarrabili dono ejus. 15 Ipse autem ego Paulus obsecro vos per mansuetu* 10 dinem et modestiam Christi, qui in facie quidem bumilis Bum inter vos, absens autem confido in vobis. Bogo 2 autem vos ne prssens audeam per eam confidentiam, And I Faul myself beseech jou by the qua existimor audere in quosd^, qui arbitrantur nos mUdness.and modesty of Christ, who m tamquam secundum camem ambulemus. In carne 3
+m omnes, et m ipsorum obsecratione pro vobis, 14 desiderantium vos propter eminentem gratiam Dei invobis. Gratias Deo super inenarrabili dono ejus. 15
+Ipse autem ego Paulus obsecro vos per mansuetu* 10 dinem et modestiam Christi, qui in facie quidem bumilis
+Bum inter vos, absens autem confido in vobis. Bogo 2 autem vos ne prssens audeam per eam confidentiam, And I Faul myself beseech jou by the qua existimor audere in quosd^, qui arbitrantur nos mUdness.and modesty of Christ, who m tamquam secundum camem ambulemus. In carne 3
 
 presenoe mdeed am humble among you, DOt • 1 i ^ -i -vx
 
@@ -23522,7 +23593,8 @@ Wlingi^^^Thewfo^^^ ^^a^^cj Bonum autem facientes, non deficiamus : tempore enim 
 
 - domesticos ndei.
 
-Yidete qualibus litteris scripsi vobis mea manu. 11 Quicumque enim volunt placere in came, hi cogunt 12
+Yidete qualibus litteris scripsi vobis mea manu. 11
+Quicumque enim volunt placere in came, hi cogunt 12
 
 ^i\^to*:teSi",;^V^d"»WW '<» circumcidi, tantum ut crucis Chrbti perBeoutdonem ■oerer will please in the fleeh, they foroe you non patiantur. Neque enim qui circumciduntuT, 13
 
@@ -23555,7 +23627,8 @@ J&tt^rfeSyJfattji'! PAULUS Apostolus Jesu Christi per vduntotem Dei, 1 and to th
 Vj^^3^"cbZt ^ "^^'^*'* "'^ J^««; ^tia vobfs, et pax a Deo Patre nostro, et Do- 2
 
 mino Jesu Christo.
-'Bleflsed be God and the Father of our Benedlctus Deus et Pater Domini nostri Jesu Christi, 3 Sf^^jiff^iw^fJi';^^*'^^^!*'^^^"*!" q^i benedixit nos in omni benedictione spirituali in
+'Bleflsed be God and the Father of our Benedlctus Deus et Pater Domini nostri Jesu Christi, 3
+Sf^^jiff^iw^fJi';^^*'^^^!*'^^^"*!" q^i benedixit nos in omni benedictione spirituali in
 
 all Bpintual blessmg, m oelestialB, m Ghnst : ^ 1 ^.i_ • i^i • ^ • . 1 •. •' •
 
@@ -23694,9 +23767,12 @@ coHinR to KTcUtion the racrament waa mentum, stcut eupra scnpsi m brevi: prout p
 
 in bnef: ■'aceorcing aa you reading mar _P . . . °,.. '^ . ., ' .
 
-underatand my wiadom in tbe mretery of Ohnsti: quod BUIB generatlOniDUS Uon est agmtum 5 St^^^nol^^to^thlfwna^orme^^JlMl^ir^ ^^ hominum, eicuti nunc revelatura est eanetia rernled to liii holy Apogtloa 'and Pnwhete ApostoUs ejus ct Propbctis in Spiritu, Gentes esse co- 6 ^in the spint. 'The deniiiea to ba cdheire teredes, et ooncorporalea, et comparticipeB promisaionis : ejua in Cbritto Jesu per Evangelium : oujus factua 7 \ sum minister Becundum donum gratin Dei, qura data ■ est mihi secundum operationem virtutis ejus. Mihi 8 \ omnium Banctorum minimo data est gratia bsec, In ' Gentibus evangelizare investigabilea divitias Chnsti,
+underatand my wiadom in tbe mretery of Ohnsti: quod BUIB generatlOniDUS Uon est agmtum 5 St^^^nol^^to^thlfwna^orme^^JlMl^ir^ ^^ hominum, eicuti nunc revelatura est eanetia rernled to liii holy Apogtloa 'and Pnwhete ApostoUs ejus ct Propbctis in Spiritu, Gentes esse co- 6 ^in the spint. 'The deniiiea to ba cdheire teredes, et ooncorporalea, et comparticipeB promisaionis : ejua in Cbritto Jesu per Evangelium : oujus factua 7 \ sum minister Becundum donum gratin Dei, qura data ■ est mihi secundum operationem virtutis ejus. Mihi 8 \ omnium Banctorum minimo data est gratia bsec, In
+' Gentibus evangelizare investigabilea divitias Chnsti,
 
-et illuminare omnes, quse sit dispensatio ncramenti 9 I absconditi a sffiCuUs in Deo, qui omaia creavit; ut 10 ' innoteecat principatibus, et potcstatibus la cteleslibus,
+et illuminare omnes, quse sit dispensatio ncramenti 9
+I absconditi a sffiCuUs in Deo, qui omaia creavit; ut 10
+' innoteecat principatibus, et potcstatibus la cteleslibus,
 
 263 Efhesianb IU. II— IV. 16.
 
@@ -23724,13 +23800,15 @@ i^ejua in utteriorem bominem, Cbristum babitare per
 
 fidem in cordibua veBtria: in charitate radicati, et iS fundati, ut posntis comprebendere cum omnibua
 
-aanctia, quse sit latitudo, et longitudo, et sublimitas, et I9profimduin: Bcire etiam aupereminentem scientie cba-
+aanctia, quse sit latitudo, et longitudo, et sublimitas, et
+I9profimduin: Bcire etiam aupereminentem scientie cba-
 
 ritatem Chriati.ut impleamim in "^Tipm plenitudinem
 
 20 Dei. £i autem, qui potena eet omnia ikcere Buperabundanter quam petimus aut intelligimus, Becundum
 
-21 virtutem, qute operatur in nobis, ipai gloiia in £cclesia, et in Cbristo Jeau in omnea generationes seculi SSBCQlorum. Amen. Ameii.
+21 virtutem, qute operatur in nobis, ipai gloiia in £cclesia, et in Cbristo Jeau in omnea generationes seculi
+SSBCQlorum. Amen. Ameii.
 
 4 Obaecro itaque voa ego Tinctus in Domino, ut digne
 
@@ -25235,7 +25313,8 @@ Domino, quoniam qu» prsecipimus, et &citis, et facietis. yo^ »» ®?'. ^"^ ***
 
 et TOtientia Christi. ^«I» ^^ patienoe of Ohrist.
 
-6 Denunciamus autem vobis, fratres, in nomine Domini nostri Jesu Christi, ut subtrahatis vos ab
+6 Denunciamus autem vobis, fratres, in nomine
+Domini nostri Jesu Christi, ut subtrahatis vos ab
 
 omni firatre ambulante inoidinate, et non secundum th.t^S.o^SteSSSit^SfeSJftTyiS
 
@@ -25269,7 +25348,8 @@ ceruin amonft you that walk unquietly, manducet. Audivimus enim mter vos quosdam
 
 operantes, suum panem manducent.
 
-Vos autem, tratres, nolite deficere benefiM^ientes. 13 Quod si quis non obedit verbo nostro per epistolam, 14 ^ ^But yon, brethren, faint not weU-domg. hunc notate, et ne commisceamini cum illo, utcon«
+Vos autem, tratres, nolite deficere benefiM^ientes. 13
+Quod si quis non obedit verbo nostro per epistolam, 14 ^ ^But yon, brethren, faint not weU-domg. hunc notate, et ne commisceamini cum illo, utcon«
 
 byiieViSL^tflnd^do^m^t^iSmp^JJ^with ftmdatur: et nolite quasi inimicum existimare, sed rs him,thathemaybeoonfounded: anddonot corripite ut fratrem. Ipse autem Dominus pacis det 16
 
@@ -25750,11 +25830,14 @@ J^care, Thesaurizare sibi fundamentum bonum
 
 Timothee, depositum custodi, devitans profanas
 
-21 vocum novitates, et oppositiones falsi nominis scientiffi, quam quidam promittentes, circa fidem exciderunt, Gratia tecum. Amen.
+21 vocum novitates, et oppositiones falsi nominis scientiffi, quam quidam promittentes, circa fidem exciderunt,
+Gratia tecum. Amen.
 
 I. TiM. XI. 14—11. TiM. I. 6.
 
-thingSt and Christ Jesus, who saye teBtimon^ under Pontius Pilate a good conression: ^* that thou keep the commandment without spot, bUmeless unto the coming of our Lord Jeeus Christ; ^which in due timet the Blessed and only Mighty will Bhew, the Eing of kings and Lord oriords, " who only hatli immortality, and inhabiteth light not acoeesible, whom no man hath Been, yea neither can see, to whom be honour and empire eyerbuting. Ameo.
+thingSt and Christ Jesus, who saye teBtimon^ under Pontius Pilate a good conression: ^* that thou keep the commandment without spot, bUmeless unto the coming of our Lord
+Jeeus Christ; ^which in due timet the
+Blessed and only Mighty will Bhew, the Eing of kings and Lord oriords, " who only hatli immortality, and inhabiteth light not acoeesible, whom no man hath Been, yea neither can see, to whom be honour and empire eyerbuting. Ameo.
 
 ^Command the rich of this world not to be high minded, nor to truBt in the unoertaintv of riohes, hut in the liying Qod (who ffiyeth us all thingB abundantly to enjoy): ^ to do well, to become rioh in good work^ to giye easily, to communioate, ^ to heai) unto tliemselyeB a good foundation for the time to come, tliat they may apprehend the true life.
 
@@ -25768,7 +25851,8 @@ AD
 
 TIMOTHEUM SECUNDA.
 
-1 PAULXJS, Apostolus Jesu Christi per voluntatem Dei, secundum promissionem vitie, qua) est in Christo
+1 PAULXJS, Apostolus Jesu Christi per voluntatem
+Dei, secundum promissionem vitie, qua) est in Christo
 
 2 Jesu: Timotheo charissimo filio, gratia, misericordia, pax a Deo Patre, et Christo Jesu Domino nostro.
 
@@ -25784,7 +25868,8 @@ Faitl an Apoetle of JeniB ChriBt by the wiU of €h)d, acoording to the promise 
 
 " I giye thankB to Qod, whom I Berye from mj progenitorB in a pure oonBoienoe, that without intermiBsion 1 haye a memory of
 
-which ie in thee not feigned, whioh alBo dwelt flrat in th/ grandmother Loi^ and thy mother Eunice, and I am Bure that in thee alaa 'Por the wmoh cauBe, I admoniah thee that thon reBUBoitate the graoe of God, which ie
+which ie in thee not feigned, whioh alBo dwelt flrat in th/ grandmother Loi^ and thy mother Eunice, and I am Bure that in thee alaa
+'Por the wmoh cauBe, I admoniah thee that thon reBUBoitate the graoe of God, which ie
 
 II. TiifOTaY I. 7—11. 14. 288
 
@@ -25840,12 +25925,17 @@ Thou therefore, roj »00, he itron^ in the Cbristo Jesu : et quBB audisti a me p
 
 t .... , ..,1: — , ™ _■ . T.. .Nemo mibtans Ueo implicat se negotiis Bfficularibas : 4
 
-; ut ei placeat, cui se probavit. Nam et qui certat in 5 . agone, non coronatur nisi legitime certaverit. Labor- 6 J antem agricolam oport«t primum de fructibus percipere. . Intellige quee dico : dabit enim tibi Dominus in omnibus 7 [ intellectum. MemoreatoDominum JESUMCHKIST- 8 t UM reaurrexisse a mortuis ex semine David, secundum \ Evangelium meum, in quo laboro usque ad vincula, 9
+; ut ei placeat, cui se probavit. Nam et qui certat in 5 . agone, non coronatur nisi legitime certaverit. Labor- 6
+J antem agricolam oport«t primum de fructibus percipere.
+. Intellige quee dico : dabit enim tibi Dominus in omnibus 7
+[ intellectum. MemoreatoDominum JESUMCHKIST- 8 t UM reaurrexisse a mortuis ex semine David, secundum \ Evangelium meum, in quo laboro usque ad vincula, 9
 
 Juasi male operans : sed verbum Dei non est alligatnm.
 deo omnia sustineo propter electos, ut et ipsi salutem 10
 > consequantur, quie est in Chriato Jeau, cum gloria
-f cceleBti. Fidelis sermo; Nam si commortui sumus, et 11 ' convivemus : Si sustinebimus, et conregnabimus : ai 1 2 1 negaverimuB, et illenegabit nos: si uon credimus, ille 13 I fidelis permanet, negaie seipsum nonpotest. Htec 14 . commone; testificans coram I)omino,
+f cceleBti. Fidelis sermo; Nam si commortui sumus, et 11
+' convivemus : Si sustinebimus, et conregnabimus : ai 1 2 1 negaverimuB, et illenegabit nos: si uon credimus, ille 13
+I fidelis permanet, negaie seipsum nonpotest. Htec 14 . commone; testificans coram I)omino,
 
 289 II. TiMOTHT II. 15—111. 11.
 
@@ -26607,7 +26697,8 @@ possit iis, qui ignoiant et enant : quonum et ipse |^^|
 
 4 ofieire pro peccatis. Necquisquam sumit sibi bonoiem, i tvi
 
-5 eed qui vocatui a Deo, tamquara Aaion. Sic et ] ^ Chiistus non BemetipBum clarificavit utpontifex fieiet: i d^
+5 eed qui vocatui a Deo, tamquara Aaion. Sic et ] ^
+Chiistus non BemetipBum clarificavit utpontifex fieiet: i d^
 eed qui locutus est ad eum : Filius meus es tu, ego | ^^
 
 6hodie genui te. Quemadmodum et in alio loco dicit: i ^
@@ -26661,7 +26752,8 @@ S?U?.*wo?w1o"^2f %"« mST to ^rsus renovaii ad WBnitentiam, rursum cruci6^tea be
 
 Sued, reoeWeth Wess?ng o?God^j «buTbring^ benedictionem a Deo. Proferens autem spinas, ac 8 ing forth thoma and bria», it is rejprobate, tribulos, reproba est, et maledicto prozima: cuius con-«jd^venr ne« * ou»e. who« end i^ to be g^^^tio in combustionem.
 
-Confidimus autem de Tobis, dilectissimi, meliora, et 9 Ticiniora saluti: tametsi ita loquimur. Kon enim in- 10 justus Deus, ut obliTiscatur operis Testri, et dilectionis, 'Butweconfidentlytrustof you, mybest quam ostendistis in nomine ipsius, qui ministrastis fcgli^we'.^^^^^^ «^<5tis, et ministratis. Cupimus autem unumauemque 1 1
+Confidimus autem de Tobis, dilectissimi, meliora, et 9
+Ticiniora saluti: tametsi ita loquimur. Kon enim in- 10 justus Deus, ut obliTiscatur operis Testri, et dilectionis, 'Butweconfidentlytrustof you, mybest quam ostendistis in nomine ipsius, qui ministrastis fcgli^we'.^^^^^^ «^<5tis, et ministratis. Cupimus autem unumauemque 1 1
 
 unjust, that he should forget your work and Testrum eandem ostentare solicitudinem ad expIetioneiKi
 
@@ -26710,7 +26802,8 @@ tj. •• XX 'xi-* •xj» j j'i. ofdays nor end of nre,buthkenedto theson
 
 4 Intuemini autem quantus sit hic, cui et decunas dedit of God, oontinueth a priest for ever.
 
-5 de pisecipuis Abraham patriarcha. £t quidem de filiis Levi sacerdotium accipientes, mandatum habent
+5 de pisecipuis Abraham patriarcha. £t quidem de filiis
+Levi sacerdotium accipientes, mandatum habent
 
 decimas sumere a populo seeundum legem, id est, a 4^nd behold how great this man is, to
 
@@ -27472,7 +27565,8 @@ homo. I wiU notfear what man thall do to me,
 
 grinis noKte abduci. Optimum est enim eratia ata- ^^U^ilZ^tlriwitl'^±VtU Diiire cor, non escis : quae non profuerunt am bulantibus ptrange doctnnes be not led awav. For it ia
 
-• • *" ^ best that tbe heart be eetabhslied with graceL "* ®^** not with meats : which haye not profited
+• • *" ^ best that tbe heart be eetabhslied with graceL
+"* ®^** not with meats : which haye not profited
 
 10 Habemus altare, de quo edere non habent potestatem, t^o»« ^^^^ ^^ i» them.
 
@@ -27826,7 +27920,8 @@ voluerit amicus ease sieculi hujus, inimicus Dei con- |
 5 stituitur. An putatis quia inaniter Scriptura dicat:
 Ad invidiam concupiscut apiritus qtii habitat in vobis? \
 
-6 Majorem autem dat ^ratiam. Ftoptei quod dicit: • DeuB superbis reaisdl, humilibus autem dat gratiam.
+6 Majorem autem dat ^ratiam. Ftoptei quod dicit: •
+DeuB superbis reaisdl, humilibus autem dat gratiam.
 
 7 Subditi ergo eetote Deo, lesistite autem diabolo, et ^Se «ubject thererore to Ood, but resiit Sfngiet . vobT,. Appropin,n.te Deo, et .ppropinqn.- a;,SSS,'» jti!a.t?.Sr„'^S:
 
@@ -28027,7 +28122,8 @@ remameth lorever: and tbu is tbe word that i» . •i*>^ n n *
 
 isTvangclized amoDg you. foenum : et omms glona ejus tamquam flos fceni:
 
-examit fcenum, et nos ejus decidit: verbum autem 25 Domini manet in seternum: hoc est autem verbnm, quod evangelizatum est in vos.
+examit fcenum, et nos ejus decidit: verbum autem 25
+Domini manet in seternum: hoc est autem verbnm, quod evangelizatum est in vos.
 
 Deponentes igitur omnem malitiam, et omnem 2 dolum, et simulationes, et invidias, et omnes detractiones, sicut modo geniti infantes, rationabile sine dolo 2
 
@@ -28669,7 +28765,8 @@ j. . . . r a Jesus Chnst. To him be glory, both now
 
 aiem setermtaus. Amen. anduntothedayofetemity. Amen.
 
-EPISTOLA PRIMA JOANNIS.
+EPISTOLA PRIMA
+JOANNIS.
 
 1 QUOD fuit ab initio, quod audivimus, quod vidimus T=AT^whW»^w^ fijm^tjo b^^
 
@@ -28777,7 +28874,8 @@ thefle8h.and the concupiscenceof theeyes, concupiscentia oculorum, et superbia v
 
 323
 
-1 7 est ci Patre, sed ex mundo eat Et mundus transit, et concupiscentia ejus. Qui autem facit voluntatem Dei, manet inset«mum.
+1 7 est ci Patre, sed ex mundo eat Et mundus transit, et concupiscentia ejus. Qui autem facit voluntatem
+Dei, manet inset«mum.
 
 1 8 Filioli, noviasima hoia est : et sicnt audiatis quia Antichristua venit: et nunc Antichrigti multi facti aunt:
 
@@ -28785,9 +28883,11 @@ i^imde scimus, quia novissima hora est. £x nobis prodierunt, sed noa erant ex n
 
 20 ^nt quoniam non sunt omnes ex nobis. Sed vos unc-
 
-21 bonemhabetis a Sancto, et nostisomnia. !N^on scripsi Tobis quasi ignorantibus veritatem, sed qua^ scientibus eam : et quoninm omne mendacium ex veritate non esL
+21 bonemhabetis a Sancto, et nostisomnia. !N^on scripsi
+Tobis quasi ignorantibus veritatem, sed qua^ scientibus eam : et quoninm omne mendacium ex veritate non esL
 
-22 Quis est mendax, nisi ia, qui negat quoniam Jesus est Christus? Hic est Antichristus, qui negat Patrem, et
+22 Quis est mendax, nisi ia, qui negat quoniam Jesus est
+Christus? Hic est Antichristus, qui negat Patrem, et
 
 23 Filium. Omnis, qm negat Filium, nec Patrem habet:
 
@@ -28795,12 +28895,16 @@ i^imde scimus, quia novissima hora est. £x nobis prodierunt, sed noa erant ex n
 
 25 Patre manebilis. Et bEec est lepromissio, quam ipse polUcitus est nobie, vitam setemam.
 
-26, 27 Htec scripsi vobb de his, qui seducunt vos. Et Tos unctionem quam accepistis ab eo, moneat in vobis.
+26, 27 Htec scripsi vobb de his, qui seducunt vos. Et
+Tos unctionem quam accepistis ab eo, moneat in vobis.
 Et non necesse nabetis ut aliquis doceat vos : sed sicut unctio ejuH docet vos de omnibuB, et verum est, et non est mendacium. £t sicut docuit vos; manete in co.
 
 28 Et nunc, filioli, manete in eo: ut cum appanicrit, habeamus fiduciam, et non confundamur ab eo in ad-
 
-29Tentugus. Siscitisquoniam justuseat, scitotequoniam et omnis, qui facit jusritiam, sx ipso natus cst. 3 Videte qualem charitatem dedit nobis Pater, ut filii Det nominemur et aimus. Propter hoc mundus non
+29Tentugus. Siscitisquoniam justuseat, scitotequoniam
+et omnis, qui facit jusritiam, sx ipso natus cst.
+3 Videte qualem charitatem dedit nobis Pater, ut filii
+Det nominemur et aimus. Propter hoc mundus non
 
 2 novit nos; quia non novit eum. Charissimi, nunc filit Dei sumus : et nondum appamit quid erimus.
 S<umu8 quoniara cum appament, similes ei erimus:
@@ -28823,7 +28927,9 @@ S<umu8 quoniara cum appament, similes ei erimus:
 
 I. JOBM II. 17—111. 10.
 
-and tbe prids of life, irliioh a not of tlis Father, but a ot the world. "And tha world pBuelh, and the conDUpi»ceTice thenof.
+and tbe prids of life, irliioh a not of tlis
+Father, but a ot the world. "And tha
+world pBuelh, and the conDUpi»ceTice thenof.
 But he that doeth the will of God, abideth
 
 "Liitle childnm, it is you have heard, tliat tliete are beconi(
@@ -28832,7 +28938,10 @@ riit cometh:
 uitichristi:
 
 whenby we knoir, thaC it ii the Isit hour.
-"They weut out from us: but ther were not ofua; for if the; hail heeuof lu, lliey would Burelr haTe remainedwithiu: but that they mar ba manifeat tbat the/ are not all of uf. ••But you haTB Ihe unction from the Holy ona, and know ijl things. 1 1 hare not writUn to you w to tliam tliBt know Dot tha trath, but u to tbem tbat know it : and that no lia is of tlie trutli. °Who is a liar. but hewhieh denieth thet Jeauaiinot ChriitP Thia ii Antichriir, whioh denieth the Father andtheSon. »ETery one that denieth ths Son 'neitber hath he the Father. Ha that oonfesBelh tlie Son, hath tbe Fither sleo. *< You.that whioh youbaTeheardfrom the beginnuig. tet it abide in yoii. If that nbide in yonwhioh you boTe hcard from the bcliinmng, you b1>o aballabidetn tlis Bon and thsFather. '^And thin i> (hepromiiewhich ha promised ub, life eyerlaating.
+"They weut out from us: but ther were not ofua; for if the; hail heeuof lu, lliey would
+Burelr haTe remainedwithiu: but that they mar ba manifeat tbat the/ are not all of uf. ••But you haTB Ihe unction from the Holy ona, and know ijl things. 1 1 hare not writUn to you w to tliam tliBt know Dot tha trath, but u to tbem tbat know it : and that no lia is of tlie trutli. °Who is a liar. but hewhieh denieth thet Jeauaiinot ChriitP
+Thia ii Antichriir, whioh denieth the Father andtheSon. »ETery one that denieth ths
+Son 'neitber hath he the Father. Ha that oonfesBelh tlie Son, hath tbe Fither sleo. *< You.that whioh youbaTeheardfrom the beginnuig. tet it abide in yoii. If that nbide in yonwhioh you boTe hcard from the bcliinmng, you b1>o aballabidetn tlis Bon and thsFather. '^And thin i> (hepromiiewhich ha promised ub, life eyerlaating.
 
 I written to yon con-
 
@@ -28844,11 +28953,14 @@ him, Iflt it abide in you. And you liaTe no need Chat any mnn teoch you: hut as 
 
 of God. For fhi» ™ .„„
 
-doth not knoR u&, hecause iC liath not "Mydcareit, now we Bra the '-■'--"- "-'appeared
+doth not knoR u&, hecause iC liath not
+"Mydcareit, now we Bra the
+'-■'--"- "-'appeared
 
 8 0f God. ..,. ,,..
 
-itweehallbe. We know tbat II appcar we ihall be h' ' '
+itweehallbe. We know tbat
+II appcar we ihall be h' ' '
 
 , holy.
 
@@ -28858,7 +28970,8 @@ y. ' And you kno ..
 
 1. 'ETery one Ihat abideth
 not: and eiei? ona that : Been him, nor known bim.
-let no man aeduce you. Hs B, is just : ercn oa lie nlso ia committeth sin, ii of ths he deTil sinneth from ihs tlii», sppesred the 8on of ht diaaolTe the worki of tba ine that is bom of Ood, ini becsusehiBseedabideth annot sin, because he ia bom lia Bi^e tliB chUdren of Ood
+let no man aeduce you. Hs
+B, is just : ercn oa lie nlso ia committeth sin, ii of ths he deTil sinneth from ihs tlii», sppesred the 8on of ht diaaolTe the worki of tba ine that is bom of Ood, ini becsusehiBseedabideth annot sin, because he ia bom lia Bi^e tliB chUdren of Ood
 
 J
 
@@ -29011,7 +29124,8 @@ _ ■ ., 1 n. . ri ■ . .... (18 tliBt believetli tliet Jeiua i» the »on ol
 - T,- ' . T- . i ,. 'n w»t(r «nd blood. And it » tlie Spint
 o Hic est, qut venit per aquam et sanguinem, Jeaua which twtifleUi, th>t Chriit ig the truth.
 
-Christus: noninaquaaolum,Bedinaquactsanguine. £t SpirituB cst qui testificatur, quoniam Christus est vcritas.
+Christus: noninaquaaolum,Bedinaquactsanguine. £t
+SpirituB cst qui testificatur, quoniam Christus est vcritas.
 
 7 Quoniam tres sunt, qui testimonium dant in ccelo:
 
@@ -29082,7 +29196,8 @@ I^ 'r**^*' *r"A ^^l '"^ ^^^® everlasting. yita sBtema. Filioli, custodite vos a
 
 IdoU. Amen. Amen.
 
-EPISTOLA SECUNDA JOANNIS.
+EPISTOLA SECUNDA
+JOANNIS.
 
 The Senior to the>dy Elect and her chil- SENIOR ElectaB domin», et natis ejus, quos effo
 
@@ -29144,7 +29259,8 @@ atramentum: spero enim me iuturum apud vos, et os i would not by paper and ink: 
 
 te filil SOronS tuae Electse. chUdren of thy suter elect salute thee.
 
-EPISTOLA TERTIA JOANNIS.
+EPISTOLA TERTIA
+JOANNIS.
 
 SENIOB GaiO chanssimo, quem effO dlhsro m THB.Senior to Gaius the dearest, whom I
 
@@ -29845,7 +29961,8 @@ et qm sedebat super illum, habebat stateram m manu i heard as it were a voioe in
 
 animahum dicentium : i3mbns tritlCl denariO, et barley £>r a penny, and wine and oil hurt
 
-tres bilibres hordei denario, et vinum et oleum ne t^o^^o*- Iseseris.
+tres bilibres hordei denario, et vinum et oleum ne t^o^^o*-
+Iseseris.
 
 7 Et cum aperuisset sigiUum quartum, audivi vocem i h^^ r\^J^^^fteurth\'eSif ^^^
 
@@ -29899,25 +30016,38 @@ BtellaedecoeloceclderuntSUperterram, SlCUtncusemittlt feliupontheearth.astliefig
 Hetelatiok VI. 14— VII. 15.
 
 vreen fin «hen \l a ■hiken of ■ gmt tnnd :
-"biiiI he&Ten depirted m » book folded bwther: ind CTerr bill, snd iilKnds were moTed ouC of their plic», " And the kiogi of the earth, »nd pnncc», end Iribunee, Rnd the rioh, »nd the ilrong, and etory bondmBn. end freemRn, hid themseliei in the deni end Ihe rock» of mountaina. "And tliey tty to the mountaina «nd the rooki ; FbII upon u*. ■nii hide M3 from the fue of him that litteth iipon UiB tlirone, »nd from tha wrath of tha lAmb: "becinte the great dar of their wntli U come, and tIio ibsU be BbU to
+"biiiI he&Ten depirted m » book folded bwther: ind CTerr bill, snd iilKnds were moTed ouC of their plic», " And the kiogi of the earth, »nd pnncc», end Iribunee, Rnd the rioh, »nd the ilrong, and etory bondmBn. end freemRn, hid themseliei in the deni end
+Ihe rock» of mountaina. "And tliey tty to the mountaina «nd the rooki ; FbII upon u*. ■nii hide M3 from the fue of him that litteth iipon UiB tlirone, »nd from tha wrath of tha lAmb: "becinte the great dar of their wntli U come, and tIio ibsU be BbU to
 
-AHn tbew thin« I lew fonr Anjel» etandinK upon the four oornere of tlie rarth, bolding Ihe fourwindsof the earth tbet tlier ilioulifnot blow upon the Und, nor iipon the le», nor on «ny tree. 'And I inw «notlier AnEel iicending from tha riaini of tlie inn, hiTing the liicn of Ilie liTing Ood : ind lie eried with i loud Toioeto thefour Angeli.to whom it wu giTen to hurt the eirtli snd Ihe ■ee, *uring, Uurt not (Iie esrth ind tbeeei, norlho tree«.till we «ign the •errsQt» ot our Qod in tbelr ' ' '
+AHn tbew thin« I lew fonr Anjel» etandinK upon the four oornere of tlie rarth, bolding Ihe fourwindsof the earth tbet tlier ilioulifnot blow upon the Und, nor iipon the le», nor on «ny tree. 'And I inw «notlier
+AnEel iicending from tha riaini of tlie inn, hiTing the liicn of Ilie liTing Ood : ind lie eried with i loud Toioeto thefour Angeli.to whom it wu giTen to hurt the eirtli snd Ihe ■ee, *uring, Uurt not (Iie esrth ind tbeeei, norlho tree«.till we «ign the •errsQt» ot our
+Qod in tbelr ' ' '
 
-' After theta thinu I law ■ which no min oonld number, ■nd tribei, and peoiJai, and to before the throne, and in tl Lemb, clotbed in white robei their l.ende. " And tbey cri Toice, Hring. SalTBtion to i ■itteth upon the throne, and >'and all Ihe Angeli iitood h the throne and of tlie peni four beiili : and ther fell in throne upon tlieir Ucee, an "naying, Amen. Benenicti and visdom, aiid thankigiTii power, and itrengtli to our eTcr. Amea.
+' After theta thinu I law ■ which no min oonld number, ■nd tribei, and peoiJai, and to before the throne, and in tl
+Lemb, clotbed in white robei their l.ende. " And tbey cri
+Toice, Hring. SalTBtion to i ■itteth upon the throne, and >'and all Ihe Angeli iitood h the throne and of tlie peni four beiili : and ther fell in throne upon tlieir Ucee, an
+"naying, Amen. Benenicti and visdom, aiid thankigiTii power, and itrengtli to our eTcr. Amea.
 
 "And one of the lei
 
 which are come out of great tribulation, and hiTS wiihed their robei, end mada tham while in the blood of tlie Lunb. "Therefore ther ere before the throna of God, and
 
-groasos guos cum a vento magno moTetur. Et ccelum 14 recesait sicut liber involutus: et omnis mons, et insulte de locia suia motsB sunt. Etreges terrffi, et principes, 15 et tribuni, et divites, et fortes, et omnis scrvus, et liber, absconderunt sc in speluncis, et in petris montium: et 16 dicunt montibus, et petris: Cadite super noa, et ab-Bcondite noa a facie sedcnds super thronum, et ab ira Agni: quoniam venit dies magnus irse ipsoram: et t/ quis poterit stare?
+groasos guos cum a vento magno moTetur. Et ccelum 14 recesait sicut liber involutus: et omnis mons, et insulte de locia suia motsB sunt. Etreges terrffi, et principes, 15 et tribuni, et divites, et fortes, et omnis scrvus, et liber, absconderunt sc in speluncis, et in petris montium: et 16 dicunt montibus, et petris: Cadite super noa, et ab-
+Bcondite noa a facie sedcnds super thronum, et ab ira
+Agni: quoniam venit dies magnus irse ipsoram: et t/ quis poterit stare?
 
 Post hsc vidi quattuor Angelos stantes super quat- 7 tuoi angulos t«rna, tenentes quattuoi veutos teme, ne ilaient superterram,nequesupcr mare, neque in ull&m arborem. Et vidi alteium Angelum ascendentem ab 2 ortu Bolia, habentem agnum Dei vivi : et clamavit voce magna quattuor Angelis, quibus datum eet nocere terriB, et mari, dicens: Nolite nocere terne, et mari, 3 neque arboribus, quoadusque signemus aeivos Dei nostii in frontibus eoram.
 
-£t audivi numerum signatonim, centnm quadragiats 4 quattuoi millia si^nati, cx omni tribu filioram IsraeL £x tiibu Juda duodecim millia signati: ex tribu 5 Ruben duodeciin millia signati: ex tribu Gad duodecim millia signati: ex tribu Aser duodecim miUia6 signati: ex tribu Kepbthali duodecim millia signati: ex tribu Manasse duodecim millia signati: et tribn 7 Simeon duodecim milUa eignati: ex tribu Levi duodecim millia aignati : ez tribu Issachar duodeium raillia signati : cx tribu Zabulon duodecim roillia 8 fflgnati: ex tribu Joseph duodecim millia signati: ex tnbu Benjamin duodecim millia signati.
+£t audivi numerum signatonim, centnm quadragiats 4 quattuoi millia si^nati, cx omni tribu filioram IsraeL £x tiibu Juda duodecim millia signati: ex tribu 5
+Ruben duodeciin millia signati: ex tribu Gad duodecim millia signati: ex tribu Aser duodecim miUia6 signati: ex tribu Kepbthali duodecim millia signati: ex tribu Manasse duodecim millia signati: et tribn 7
+Simeon duodecim milUa eignati: ex tribu Levi duodecim millia aignati : ez tribu Issachar duodeium raillia signati : cx tribu Zabulon duodecim roillia 8 fflgnati: ex tribu Joseph duodecim millia signati: ex tnbu Benjamin duodecim millia signati.
 
-PoEt hiec Tidi turbam maguam, quam dinumerare 9 nemo poterat, ez omnibus gentibus, et tribubus, et populis, et linguis: stantes ante thronum, et in conspectu Agni, amicti BtoIIs albis, et palmEe in manibua eorum: et ckmabant voce magna dicentes: Salus Deo 10 nostro, qui sedet super thronum, et Agno. Et omnes 1 1 Angeli EtAbant in circaitu throni, et senionim, et quattuor animalium : et ceciderant in conspecta throni in facics suas, et adoiaverant Deum, dicentes, 12 Ameo. Benedictio, et claritaa, et sapientia, et giatiaram actio, honor, et virtus, et foititudo, Deo nostio in fsecula sceculorum. Ameu.
+PoEt hiec Tidi turbam maguam, quam dinumerare 9 nemo poterat, ez omnibus gentibus, et tribubus, et populis, et linguis: stantes ante thronum, et in conspectu Agni, amicti BtoIIs albis, et palmEe in manibua eorum: et ckmabant voce magna dicentes: Salus Deo 10 nostro, qui sedet super thronum, et Agno. Et omnes 1 1
+Angeli EtAbant in circaitu throni, et senionim, et quattuor animalium : et ceciderant in conspecta throni in facics suas, et adoiaverant Deum, dicentes, 12
+Ameo. Benedictio, et claritaa, et sapientia, et giatiaram actio, honor, et virtus, et foititudo, Deo nostio in fsecula sceculorum. Ameu.
 
-Et respondit unua de aemoribus, efdixit mihi: Hi, 15 qui amictisunt Btolisalbis, quisunt? etunde venerant? £t dixi illi; Domine mi, tu scis. Et dixit mihi: Hi 14 sunt, qui venerant de tribulatione magna, et laverant Btolas auaa, et dealbaveiunt eas in sanguine Agni. Ideo 1 5 sunt ante thronum Dei, et serviunt ei die ao Docte in
+Et respondit unua de aemoribus, efdixit mihi: Hi, 15 qui amictisunt Btolisalbis, quisunt? etunde venerant? £t dixi illi; Domine mi, tu scis. Et dixit mihi: Hi 14 sunt, qui venerant de tribulatione magna, et laverant
+Btolas auaa, et dealbaveiunt eas in sanguine Agni. Ideo 1 5 sunt ante thronum Dei, et serviunt ei die ao Docte in
 
 >
 

@@ -578,7 +578,8 @@ FABLE V. [I.151-162]
   together to facilitate their assault; and the Earth, animating their
   blood, forms out of it a cruel and fierce generation of men.
 
-And that the lofty {realms of} æther might not be more safe than the Earth, they say that the Giants aspired to the sovereignty of Heaven, and piled the mountains, heaped together, even to the lofty stars. Then the omnipotent Father, hurling his lightnings, broke through Olympus,[36] and struck Ossa away from Pelion, that lay beneath it.
+And that the lofty {realms of} æther might not be more safe than the Earth, they say that the Giants aspired to the sovereignty of Heaven, and piled the mountains, heaped together, even to the lofty stars. Then the omnipotent Father, hurling his lightnings, broke through
+Olympus,[36] and struck Ossa away from Pelion, that lay beneath it.
 While the dreadful carcasses lay overwhelmed beneath their own structure, they say that the Earth was wet, drenched with the plenteous blood of her sons, and that she gave life to the warm gore; and that, lest no memorial of this ruthless race should be surviving, she shaped them into the form of men. But that generation, too, was a despiser of the Gods above, and most greedy of ruthless slaughter, and full of violence: you might see that they derived their origin from blood.
 
     [Footnote 36: _Olympus._--Ver. 154. Olympus was a mountain between
@@ -698,7 +699,8 @@ FABLE VII. [I.216-243]
   God, as a punishment, changes him into a wolf.
 
 I had {now} passed Mænalus, to be dreaded for its dens of beasts of prey, and the pine-groves of cold Lycæus, together with Cyllene.[44] After this, I entered the realms and the inhospitable abode of the Arcadian tyrant, just as the late twilight was bringing on the night.
-I gave a signal that a God had come, and the people commenced to pay their adorations. In the first place, Lycaon derided their pious supplications. Afterwards, he said, I will make trial, by a plain proof, whether this is a God, or whether he is a mortal; nor shall the truth remain a matter of doubt. He then makes preparations to destroy me, when sunk in sleep, by an unexpected death; this mode of testing the truth pleases him. And not content with that, with the sword he cuts the throat of an hostage that had been sent from the nation of the Molossians,[45] and then softens part of the quivering limbs, in boiling water, and part he roasts with fire placed beneath. Soon as he had placed these on the table, I, with avenging flames, overthrew the house upon the household Gods,[46] worthy of their master. Alarmed, he himself takes to flight, and having reached the solitude of the country, he howls aloud, and in vain attempts to speak; his mouth gathers rage from himself, and through its {usual} desire for slaughter, it is directed against the sheep, and even still delights in blood. His garments are changed into hair, his arms into legs; he becomes a wolf, and he still retains vestiges of his ancient form. His hoariness is still the same, the same violence {appears} in his features; his eyes are bright as before; {he is still} the same image of ferocity.
+I gave a signal that a God had come, and the people commenced to pay their adorations. In the first place, Lycaon derided their pious supplications. Afterwards, he said, I will make trial, by a plain proof, whether this is a God, or whether he is a mortal; nor shall the truth remain a matter of doubt. He then makes preparations to destroy me, when sunk in sleep, by an unexpected death; this mode of testing the truth pleases him. And not content with that, with the sword he cuts the throat of an hostage that had been sent from the nation of the
+Molossians,[45] and then softens part of the quivering limbs, in boiling water, and part he roasts with fire placed beneath. Soon as he had placed these on the table, I, with avenging flames, overthrew the house upon the household Gods,[46] worthy of their master. Alarmed, he himself takes to flight, and having reached the solitude of the country, he howls aloud, and in vain attempts to speak; his mouth gathers rage from himself, and through its {usual} desire for slaughter, it is directed against the sheep, and even still delights in blood. His garments are changed into hair, his arms into legs; he becomes a wolf, and he still retains vestiges of his ancient form. His hoariness is still the same, the same violence {appears} in his features; his eyes are bright as before; {he is still} the same image of ferocity.
 
 “Thus fell one house; but one house alone did not deserve to perish; wherever the earth extends, the savage Erinnys[47] reigns. You would suppose that men had conspired to be wicked; let all men speedily feel that vengeance which they deserve to endure, for such is my determination.”
 
@@ -1564,12 +1566,14 @@ And now he could wish that he had never touched the horses of his father; and no
 He is borne along, just as a ship driven by the furious Boreas, to which its pilot has given up the overpowered helm, {and} which he has resigned to the Gods and {the effect of} his supplications. What can he do? much of heaven is left behind his back; still more is before his eyes. Either {space} he measures in his mind; and at one moment he is looking forward to the West, which it is not allowed him by fate to reach; {and} sometimes he looks back upon the East. Ignorant what to do, he is stupefied; and he neither lets go the reins, nor is he able to retain them; nor does he know the names of the horses. In his fright, too, he sees strange objects scattered everywhere in various parts of the heavens, and the forms of huge wild beasts. There is a spot where the Scorpion bends his arms into two curves, and with his tail and claws bending on either side, he extends his limbs through the space of two signs {of the Zodiac}. As soon as the youth beheld him wet with the sweat of black venom, and threatening wounds with the barbed point {of his tail}, bereft of sense, he let go the reins, in a chill of horror.
 Soon as they, falling down, have touched the top of their backs, the horses range at large: and no one restraining them, they go through the air of an unknown region; and where their fury drives them thither, without check, do they hurry along, and they rush on to the stars fixed in the sky, and drag the chariot through pathless places. One while they are mounting aloft, and now they are borne through steep places, and {along} headlong paths in a tract nearer to the earth.
 
-The Moon, too, wonders that her brother’s horses run lower than her own, and the scorched clouds send forth smoke. As each region is most elevated, it is caught by the flames, and cleft, it makes {vast} chasms, and becomes dry, its moisture being carried away. The grass grows pale; the trees, with their foliage, are burnt up; and the dry standing corn affords fuel for its own destruction. {But} I am complaining of trifling {ills}. Great cities perish, together with their fortifications, and the flames turn whole nations, with their populations, into ashes; woods, together with mountains, are on fire. Athos[10] burns, and the Cilician Taurus,[11] and Tmolus,[12] and Œta,[13] and Ida,[14] now dry, {but} once most famed for its springs; and Helicon,[15] the resort of the Virgin {Muses}, and Hæmus,[16] not yet {called} Œagrian. Ætna[17] burns intensely with redoubled flames, and Parnassus, with its two summits, and Eryx,[18] and Cynthus,[19] and Othrys, and Rhodope,[20] at length to be despoiled of its snows, and Mimas,[21] and Dindyma,[22] and Mycale,[23] and Cithæron,[24] created for {the performance of} sacred rites. Nor does its cold avail {even} Scythia; Caucasus[25] is on fire, and Ossa with Pindus, and Olympus, greater than them both, and the lofty Alps,[26] and the cloud-bearing Apennines.[27]
+The Moon, too, wonders that her brother’s horses run lower than her own, and the scorched clouds send forth smoke. As each region is most elevated, it is caught by the flames, and cleft, it makes {vast} chasms, and becomes dry, its moisture being carried away. The grass grows pale; the trees, with their foliage, are burnt up; and the dry standing corn affords fuel for its own destruction. {But} I am complaining of trifling {ills}. Great cities perish, together with their fortifications, and the flames turn whole nations, with their populations, into ashes; woods, together with mountains, are on fire. Athos[10] burns, and the Cilician Taurus,[11] and Tmolus,[12] and Œta,[13] and Ida,[14] now dry, {but} once most famed for its springs; and Helicon,[15] the resort of the Virgin {Muses}, and Hæmus,[16] not yet {called} Œagrian. Ætna[17] burns intensely with redoubled flames, and Parnassus, with its two summits, and Eryx,[18] and Cynthus,[19] and Othrys, and Rhodope,[20] at length to be despoiled of its snows, and Mimas,[21] and Dindyma,[22] and
+Mycale,[23] and Cithæron,[24] created for {the performance of} sacred rites. Nor does its cold avail {even} Scythia; Caucasus[25] is on fire, and Ossa with Pindus, and Olympus, greater than them both, and the lofty Alps,[26] and the cloud-bearing Apennines.[27]
 
 Then, indeed, Phaëton beholds the world set on fire on all sides, and he cannot endure heat so great, and he inhales with his mouth scorching air, as though from a deep furnace, and perceives his own chariot to be on fire. And neither is he able now to bear the ashes and the emitted embers; and, on every side, he is involved in heated smoke. Covered with a pitchy darkness, he knows not whither he is going, nor where he is, and is hurried away at the pleasure of the winged steeds. They believe that it was then that the nations of the Æthiopians contracted their black hue,[28] the blood being attracted into the surface of the body.
 Then was Libya[29] made dry by the heat, the moisture being carried off; then, with dishevelled hair, the Nymphs lamented the springs and the lakes. Bœotia bewails Dirce,[30] Argos Amymone,[31] and Ephyre[32] the waters of Pirene. Nor do rivers that have got banks distant in situation, remain {secure}; Tanais[33] smokes in the midst of its waters, and the aged Peneus, and Teuthrantian Caïcus,[34] and rapid Ismenus,[35] with Phocean Erymanthus,[36] and Xanthus[37] again to burn, and yellow Lycormas,[38] and Mæander,[39] which sports with winding streams, and the Mygdonian Melas,[40] and the Tænarian Eurotas.[41] The Babylonian Euphrates, too, was on fire, Orontes[42] was in flames, and the swift Thermodon[43] and Ganges,[44] and Phasis,[45] and Ister.[46] Alpheus[47] boils; the banks of Spercheus burn; and the gold which Tagus[48] carries with its stream, melts in the flames. The river birds too, which made famous the Mæonian[49] banks {of the river} with their song, grew hot in the middle of Caÿster. The Nile, affrighted, fled to the remotest parts of the earth, and concealed his head, which still lies hid; his seven last mouths are empty, {become} seven {mere} channels, without any stream. The same fate dries up the Ismarian {rivers}, Hebrus together with Strymon,[50] and the Hesperian[51] streams, the Rhine, and the Rhone, and the Po, and the Tiber, to which was promised the sovereignty of the world.
 
-All the ground bursts asunder; and through the chinks, the light penetrates into Tartarus, and startles the Infernal King with his spouse. The Ocean too, is contracted, and that which lately was sea, is a surface of parched sand; and the mountains which the deep sea had covered, start up and increase {the number of} the scattered Cyclades.[52] The fishes sink to the bottom, and the crooked Dolphins do not care to raise themselves on the surface into the air, as usual. The bodies of sea calves float lifeless on their backs, on the top of the water. The story, too, is, that {even} Nereus himself, and Doris and their daughters, lay hid in the heated caverns. Three times had Neptune ventured, with a stern countenance, to thrust his arms out of the water; three times he was unable to endure the scorching heat of the air.
+All the ground bursts asunder; and through the chinks, the light penetrates into Tartarus, and startles the Infernal King with his spouse. The Ocean too, is contracted, and that which lately was sea, is a surface of parched sand; and the mountains which the deep sea had covered, start up and increase {the number of} the scattered
+Cyclades.[52] The fishes sink to the bottom, and the crooked Dolphins do not care to raise themselves on the surface into the air, as usual. The bodies of sea calves float lifeless on their backs, on the top of the water. The story, too, is, that {even} Nereus himself, and Doris and their daughters, lay hid in the heated caverns. Three times had Neptune ventured, with a stern countenance, to thrust his arms out of the water; three times he was unable to endure the scorching heat of the air.
 However, the genial Earth, as she was surrounded with sea, amid the waters of the main, and the springs, dried up on every side, which had hidden themselves in the bowels of their cavernous parent, burnt-up, lifted up her all-productive face[53] as far as her neck, and placed her hands to her forehead, and shaking all things with a vast trembling, she sank down a little, and retired below the spot where she is wont to be, and thus she spoke, with a parched voice: “O sovereign of the Gods, if thou approvest of this, if I have deserved it, why do thy lightnings linger? Let me, {if} doomed to perish by the force of fire, perish by thy flames; and alleviate my misfortune, by being the author {of it}.
 With difficulty, indeed, do I open my mouth for these very words;” (the vapor had oppressed her utterance.) “Behold my scorched hair, and such a quantity of ashes over my eyes, so much {too}, over my features. And dost thou give this as my recompense? this, as the reward of my fertility and of my duty, in that I endure wounds from the crooked plough and harrows, and am harassed all the year through? In that I supply green leaves for the cattle, and corn, a wholesome food for mankind, and frankincense for yourselves? But still, suppose that I am deserving of destruction, why have the waves {deserved this}? Why has thy brother deserved it? Why do the seas, delivered to him by lot, decrease, and why do they recede still further from the sky? But if regard for neither thy brother nor for myself influences thee, still have consideration for thy own skies; look around, on either side, {how} each pole is smoking; if the fire shall injure them, thy palace will fall in ruins. See! Atlas[54] himself is struggling, and hardly can he bear the glowing heavens on his shoulders. If the sea, if the earth perishes, if the palace of heaven, we are thrown[55] into the confused state of ancient chaos. Save it from the flames, if aught still survives, and provide for the preservation of the universe.”
 
@@ -1941,7 +1945,8 @@ The virgin raises herself from the turf, and says, “Hail, Goddess! {that art},
 
 Behold, Dictynna,[61] attended by her train, as she goes along the lofty Mænalus, and exulting in the slaughter of the wild beasts, beholds her, and calls her, thus seen. Being so called, she drew back, and at first was afraid lest Jupiter might be under her {shape}; but after she saw the Nymphs walking along with her, she perceived that there was no deceit,[62] and she approached their train. Alas! how difficult it is not to betray a crime by one’s looks! She scarce raises her eyes from the ground, nor, as she used to do, does she walk by the side of the Goddess, nor is she the foremost in the whole company; but she is silent, and by her blushes she gives signs of her injured honor. And Diana, but {for the fact}, that she is a virgin, might have perceived her fault by a thousand indications; the Nymphs are said to have perceived it.
 
-The horns of the Moon were {now} rising again in her ninth course, when the hunting Goddess, faint from her brother’s flames, lighted on a cool grove, out of which a stream ran, flowing with its murmuring noise, and borne along the sand worn fine {by its action}. When she had approved of the spot, she touched the surface of the water with her foot; and commending it as well, she says, “All overlookers are far off; let us bathe our bodies, with the stream poured over them.” She of Parrhasia[63] blushed; they all put off their clothes; she alone sought {an excuse for} delay. Her garment was removed as she hesitated, which being put off, her fault was exposed with her naked body. Cynthia said to her, in confusion, and endeavoring to conceal her stomach with her hands, “Begone afar hence! and pollute not the sacred springs;” and she ordered her to leave her train.
+The horns of the Moon were {now} rising again in her ninth course, when the hunting Goddess, faint from her brother’s flames, lighted on a cool grove, out of which a stream ran, flowing with its murmuring noise, and borne along the sand worn fine {by its action}. When she had approved of the spot, she touched the surface of the water with her foot; and commending it as well, she says, “All overlookers are far off; let us bathe our bodies, with the stream poured over them.” She of
+Parrhasia[63] blushed; they all put off their clothes; she alone sought {an excuse for} delay. Her garment was removed as she hesitated, which being put off, her fault was exposed with her naked body. Cynthia said to her, in confusion, and endeavoring to conceal her stomach with her hands, “Begone afar hence! and pollute not the sacred springs;” and she ordered her to leave her train.
 
     [Footnote 60: _Trivia._--Ver. 416. This was an epithet of Diana,
     as presiding over and worshipped in the places where three roads
@@ -2317,7 +2322,8 @@ FABLE XIV. [II.833-875]
   Jupiter assumes the shape of a Bull, and carrying off Europa, swims
   with her on his back to the isle of Crete.
 
-When the grandson of Atlas had inflicted this punishment upon her words and her profane disposition, he left the lands named after Pallas, and entered the skies with his waving wings. His father calls him on one side; and, not owning the cause of his love, he says, “My son, the trusty minister of my commands, banish delay, and swiftly descend with thy usual speed, and repair to the region which looks towards thy {Constellation} mother on the left side, (the natives call it Sidonis[90] by name) and drive towards the sea-shore, the herd belonging to the king, which thou seest feeding afar upon the grass of the mountain.”
+When the grandson of Atlas had inflicted this punishment upon her words and her profane disposition, he left the lands named after Pallas, and entered the skies with his waving wings. His father calls him on one side; and, not owning the cause of his love, he says, “My son, the trusty minister of my commands, banish delay, and swiftly descend with thy usual speed, and repair to the region which looks towards thy {Constellation} mother on the left side, (the natives call it
+Sidonis[90] by name) and drive towards the sea-shore, the herd belonging to the king, which thou seest feeding afar upon the grass of the mountain.”
 
 {Thus} he spoke; and already were the bullocks, driven from the mountain, making for the shore named, where the daughter of the great king, attended by Tyrian virgins, was wont to amuse herself. Majesty and love but ill accord, nor can they continue in the same abode. The father and the ruler of the Gods, whose right hand is armed with the three-forked flames, who shakes the world with his nod, laying aside the dignity of empire, assumes the appearance of a bull; and mixing with the oxen, he lows, and, in all his beauty, walks about upon the shooting grass. For his color is that of snow, which neither the soles of hard feet have trodden upon, nor the watery South wind melted. His neck swells with muscles; dewlaps hang from {between} his shoulders. His horns are small indeed, but such as you might maintain were made with the hand, and more transparent than a bright gem. There is nothing threatening in his forehead; nor is his eye formidable; his countenance expresses peace.
 
@@ -3094,7 +3100,8 @@ If the fates forbid Thebes to stand long, I wish that engines of war[83] and men
 
 His grandfather,[85] {Cadmus}, Athamas, and the rest of the company of his friends rebuke him with expostulations, and in vain try to restrain him. By their admonition he becomes more violent, and by being curbed his fury is irritated, and is on the increase, and the very restraint did him injury. So have I beheld a torrent, where nothing obstructed it in its course, run gently and with moderate noise; but wherever beams and stones in its way withheld it, it ran foaming and raging, and more violent from its obstruction. Behold! {the servants} return, all stained with blood; and when their master inquires where Bacchus is, they deny that they have seen Bacchus. “But this one,” say they, “we have taken, who was his attendant and minister in his sacred rites.” And {then} they deliver one, who, from the Etrurian nation, had followed the sacred rites of the Deity, with his hands bound behind his back.
 
-Pentheus looks at him with eyes that anger has made terrible, and although he can scarcely defer the time of his punishment, he says, “O {wretch}, doomed to destruction, and about, by thy death, to set an example to others, tell me thy name, and the name of thy parents, and thy country, and why thou dost attend the sacred rites of a new fashion.” He, void of fear, says, “My name is Acœtes; Mæonia[86] is my country; my parents were of humble station. My father left me no fields for the hardy oxen to till, no wool-bearing flocks, nor any herds. He himself was {but} poor, and he was wont with line, and hooks, to deceive the leaping fishes, and to take them with the rod. His trade was his {only} possession. When he gave that calling over {to me}, he said, ‘Receive, as the successor and heir of my employment, those riches which I possess;’ and at his death he left me nothing but the streams. This one thing alone can I call my patrimony. {But} soon, that I might not always be confined to the same rocks, I learned with a steadying right hand to guide the helm of the ship, and I made observations with my eyes of the showery Constellation of the Olenian she-goat,[87] and Taygete,[88] and the Hyades,[89] and the Bear, and the quarters of the winds, and the harbors fit for ships. By chance, as I was making for Delos, I touched at the coast of the land of Dia,[90] and came up to the shore by {plying} the oars on the right side; and I gave a nimble leap, and lighted upon the wet sand. When the night was past, and the dawn first began to grow red, I arose and ordered {my men} to take in fresh water, and I pointed out the way which led to the stream. I myself, from a lofty eminence, looked around {to see} what the breeze promised me; and {then} I called my companions, and returned to the vessel. ‘Lo! we are here,’ says Opheltes, my chief mate; and having found, as he thought, a prize in the lonely fields, he was leading along the shore, a boy with {all} the beauty of a girl. He, heavy with wine and sleep, seemed to stagger, and to follow with difficulty. I examined his dress, his looks, and his gait, {and} I saw nothing there which could be taken to be mortal. I both was sensible of it, and I said to my companions, ‘I am in doubt what Deity is in that body; but in that body a Deity there is. Whoever thou art, O be propitious and assist our toils; and pardon these as well.’ ‘Cease praying for us,’ said Dictys, than whom there was not another more nimble at climbing to the main-top-yards, and at sliding down by catching hold of a rope. This Libys, this the yellow-haired Melanthus, the guardian of the prow, and this Alcimedon approved of; and Epopeus[91] as well, the cheerer of their spirits, who by his voice gave both rest and time to the oars; {and} so did all the rest; so blind is the greed for booty. ‘However,’ I said, ‘I will not allow this ship to be damaged by this sacred freight. Here I have the greatest share of right.’ and I opposed them at the entrance.
+Pentheus looks at him with eyes that anger has made terrible, and although he can scarcely defer the time of his punishment, he says, “O {wretch}, doomed to destruction, and about, by thy death, to set an example to others, tell me thy name, and the name of thy parents, and thy country, and why thou dost attend the sacred rites of a new fashion.” He, void of fear, says, “My name is Acœtes; Mæonia[86] is my country; my parents were of humble station. My father left me no fields for the hardy oxen to till, no wool-bearing flocks, nor any herds. He himself was {but} poor, and he was wont with line, and hooks, to deceive the leaping fishes, and to take them with the rod. His trade was his {only} possession. When he gave that calling over {to me}, he said, ‘Receive, as the successor and heir of my employment, those riches which I possess;’ and at his death he left me nothing but the streams. This one thing alone can I call my patrimony. {But} soon, that I might not always be confined to the same rocks, I learned with a steadying right hand to guide the helm of the ship, and I made observations with my eyes of the showery Constellation of the Olenian she-goat,[87] and
+Taygete,[88] and the Hyades,[89] and the Bear, and the quarters of the winds, and the harbors fit for ships. By chance, as I was making for Delos, I touched at the coast of the land of Dia,[90] and came up to the shore by {plying} the oars on the right side; and I gave a nimble leap, and lighted upon the wet sand. When the night was past, and the dawn first began to grow red, I arose and ordered {my men} to take in fresh water, and I pointed out the way which led to the stream. I myself, from a lofty eminence, looked around {to see} what the breeze promised me; and {then} I called my companions, and returned to the vessel. ‘Lo! we are here,’ says Opheltes, my chief mate; and having found, as he thought, a prize in the lonely fields, he was leading along the shore, a boy with {all} the beauty of a girl. He, heavy with wine and sleep, seemed to stagger, and to follow with difficulty. I examined his dress, his looks, and his gait, {and} I saw nothing there which could be taken to be mortal. I both was sensible of it, and I said to my companions, ‘I am in doubt what Deity is in that body; but in that body a Deity there is. Whoever thou art, O be propitious and assist our toils; and pardon these as well.’ ‘Cease praying for us,’ said Dictys, than whom there was not another more nimble at climbing to the main-top-yards, and at sliding down by catching hold of a rope. This Libys, this the yellow-haired Melanthus, the guardian of the prow, and this Alcimedon approved of; and Epopeus[91] as well, the cheerer of their spirits, who by his voice gave both rest and time to the oars; {and} so did all the rest; so blind is the greed for booty. ‘However,’ I said, ‘I will not allow this ship to be damaged by this sacred freight. Here I have the greatest share of right.’ and I opposed them at the entrance.
 
 “Lycabas, the boldest of all the number, was enraged, who, expelled from a city of Etruria, was suffering exile as the punishment for a dreadful murder.[92] He, while I was resisting, seized hold of my throat with his youthful fist, and shaking me, had thrown me overboard into the sea, if I had not, although stunned, held fast by grasping a rope. The impious crew approved of the deed. Then at last Bacchus (for Bacchus it was), as though his sleep had been broken by the noise, and his sense was returning into his breast after {much} wine, said: ‘What are you doing?
 What is this noise? Tell me, sailors, by what means have I come hither?
@@ -3345,7 +3352,8 @@ The priest had ordered both mistresses and maids, laying aside their employments
 The daughters of Minyas alone, within doors, interrupting the festival with unseasonable labor,[14] are either carding wool, or twirling the threads with their fingers, or are plying at the web, and keeping the handmaids to their work. One of them, {as she is} drawing the thread with her smooth thumb, says, “While others are idling, and thronging to {these} fanciful rites, let us, whom Pallas, a better Deity, occupies, alleviate the useful toil of our hands with varying discourse; and let us relate by turns to our disengaged ears, for the general {amusement}, something each in our turn, that will not permit the time to seem long.”
 They approve of what she says, and her sisters bid her to be the first to tell her story.
 
-She considers which of many she shall tell (for she knows many a one), and she is in doubt whether she shall tell of thee, Babylonian Dercetis,[15] whom the people of Palestine[16] believe to inhabit the pools, with thy changed form, scales covering thy limbs; or rather how her daughter, taking wings, passed her latter years in whitened turrets; or how a Naiad,[17] by charms and too potent herbs, changed the bodies of the young men into silent fishes, until she suffered the same herself. Or how the tree which bore white fruit {formerly}, now bears it of purple hue, from the contact of blood. This {story} pleases her; this, because it was no common tale, she began in manner such as this, while the wool followed the thread:--
+She considers which of many she shall tell (for she knows many a one), and she is in doubt whether she shall tell of thee, Babylonian
+Dercetis,[15] whom the people of Palestine[16] believe to inhabit the pools, with thy changed form, scales covering thy limbs; or rather how her daughter, taking wings, passed her latter years in whitened turrets; or how a Naiad,[17] by charms and too potent herbs, changed the bodies of the young men into silent fishes, until she suffered the same herself. Or how the tree which bore white fruit {formerly}, now bears it of purple hue, from the contact of blood. This {story} pleases her; this, because it was no common tale, she began in manner such as this, while the wool followed the thread:--
 
 “Pyramus and Thisbe, the one the most beauteous of youths,[18] the other preferred before {all} the damsels that the East contained, lived in adjoining houses; where Semiramis is said to have surrounded her lofty city[19] with walls of brick.[20] The nearness caused their first acquaintance, and their first advances {in love}; with time their affection increased. They would have united themselves, too, by the tie of marriage, but their fathers forbade it. A thing which they could not forbid, they were both inflamed, with minds equally captivated. There is no one acquainted with it; by nods and signs, they hold converse. And the more the fire is smothered, the more, when {so} smothered, does it burn. The party-wall, common to the two houses, was cleft by a small chink, which it had got formerly, when it was built. This defect, remarked by no one for so many ages, you lovers (what does not love perceive?) first found one, and you made it a passage for your voices, and the accents of love used to pass through it in safety, with the gentlest murmur. Oftentimes, after they had taken their stations, Thisbe on one side, {and} Pyramus on the other, and the breath of their mouths had been {mutually} caught by turns, they used to say, ‘Envious wall, why dost thou stand in the way of lovers? what great matter were it, for thee to suffer us to be joined with our entire bodies? Or if that is too much, that, at least, thou shouldst open, for the exchange of kisses.
 Nor are we ungrateful; we confess that we are indebted to thee, that a passage has been given for our words to our loving ears.’ Having said this much, in vain, on their respective sides, about night they said, ‘Farewell’; and gave those kisses each on their own side, which did not reach the other side.
@@ -6333,7 +6341,8 @@ FABLE II. [VII.159-349]
 The Hæmonian mothers and aged fathers bring presents, for receiving their sons {safe home}; and frankincense dissolves, piled on the flames, and the devoted victim falls, having its horns gilded. But Æson is not among those congratulating, being now near death, and worn out with the years of old age; when thus the son of Æson {addresses Medea}: “O wife, to whom I confess that I owe my safety, although thou hast granted me everything, and the sum of thy favors exceeds {all} belief; {still}, if {thy enchantments} can effect this (and what can enchantments not effect?), take away from my own years, and, when taken, add them to {those of} my father.”
 
 And {thus saying}, he could not check his tears. She was moved with the affection of the petitioner; and {her father}, Æetes, left behind, recurred to her mind, unlike {that of Jason}; yet she did not confess any such feelings. “What a piece of wickedness, husband,” said she, “has escaped thy affectionate lips! Can I, then, seem capable of transferring to any one a portion of thy life? May Hecate not allow of this; nor dost thou ask what is reasonable; but, Jason, I will endeavor to grant thee a favor {still} greater than that which thou art asking. By my arts we will endeavor to bring back the long years of my father-in-law, and not by means of thy years; if the Goddess of the triple form[20] do but assist, and propitiously aid {so} vast an undertaking.” Three nights were {now} wanting that the horns {of the Moon} might meet entirely, and might form a {perfect} orb. After the Moon shone in her full, and looked down upon the Earth, with her disk complete, {Medea} went forth from the house, clothed in garments flowing loose, with bare feet,[21] and having her unadorned hair hanging over her shoulders, and unattended, directed her wandering steps through the still silence of midnight. Sound sleep has {now} relaxed {the nerves of both} men, and birds, and beasts; the hedges and the motionless foliage are still, without any noise, the dewy air is still; the stars alone are twinkling; towards which, holding up her arms, three times she turns herself about, three times she besprinkles her hair with water taken from the stream; with three yells she opens her mouth, and, her knee bending upon the hard ground, she says, “O Night, most faithful to these my mysteries, and ye golden Stars, who, with the Moon, succeed the fires of the day, and thou, three-faced Hecate,[22] who comest conscious of my design, and ye charms and arts of the enchanters, and thou, too, Earth, that dost furnish the enchanters with powerful herbs; ye breezes, too, and winds, mountains, rivers, and lakes, and all ye Deities of the groves, and all ye Gods of night, attend here; through whose aid, whenever I will, the rivers run back from their astonished banks to their sources, {and} by my charms I calm the troubled sea, and rouse it when calm; I disperse the clouds, and I bring clouds {upon the Earth}; I both allay the winds, and I raise them; and I break the jaws of serpents with my words and my spells;
-I move, too, the solid rocks, and the oaks torn up with their own {native} earth, and the forests {as well}. I command the mountains, too, to quake, and the Earth to groan, and the ghosts to come forth from their tombs. Thee, too, O Moon, do I draw down, although the Temesæan[23] brass relieves thy pangs. By my spells, also, the chariot of my grandsire is rendered pale; Aurora, too, is pale through my enchantments. For me did ye blunt the flames of the bulls, and with the curving plough you pressed the necks that never before bore the yoke.
+I move, too, the solid rocks, and the oaks torn up with their own {native} earth, and the forests {as well}. I command the mountains, too, to quake, and the Earth to groan, and the ghosts to come forth from their tombs. Thee, too, O Moon, do I draw down, although the
+Temesæan[23] brass relieves thy pangs. By my spells, also, the chariot of my grandsire is rendered pale; Aurora, too, is pale through my enchantments. For me did ye blunt the flames of the bulls, and with the curving plough you pressed the necks that never before bore the yoke.
 You raised a cruel warfare for those born of the dragon among themselves, and you lulled to sleep the keeper {of the golden fleece}, that had never known sleep; and {thus}, deceiving the guardian, you sent the treasure into the Grecian cities. Now there is need of juices, by means of which, old age, being renewed, may return to the bloom {of life}, and may receive back again its early years; and {this} ye will give me; for not in vain did the stars {just now} sparkle; nor yet in vain is the chariot come, drawn by the necks of winged dragons.”
 
 A chariot sent down from heaven was come; which, soon as she had mounted, and had stroked the harnessed necks of the dragons, and had shaken the light reins with her hands, she was borne aloft, and looked down upon Thessalian Tempe below her, and guided her dragons towards the chalky regions;[24] and observed the herbs which Ossa, and which the lofty Pelion bore, Othrys, too, and Pindus, and Olympus {still} greater than Pindus; and part she tore up by the root gently worked, part she cut down with the bend of a brazen sickle.[25] Many a herb, too, that grew on the banks of Apidanus[26] pleased her; many, too, {on the banks} of Amphrysus; nor, Enipeus, didst thou escape. The Peneian waters, and the Spercheian as well, contributed something, and the rushy shores of Bœbe.[27] She plucks, too, enlivening herbs by the Eubœan Anthedon,[28] not yet commonly known by the change of the body of Glaucus.[29] And now the ninth day,[30] and the ninth night had seen her visiting all the fields in her chariot, and upon the wings of the dragons, when she returned; nor had the dragons been fed, but with the odors {of the plants}: and yet they cast the skin of old age full of years. On her arrival she stood without the threshold and the gates, and was canopied by the heavens alone, and avoided the contact of her husband, and erected two altars of turf; on the right hand, one to Hecate, but on the left side one to Youth.[31] After she had hung them round with vervain and forest boughs, throwing up the earth from two trenches not far off, she performed the rites, and plunged a knife into the throat of a black ram, and besprinkled the wide trenches with blood. Then pouring thereon goblets[32] of flowing wine, and pouring brazen goblets of warm milk; she at the same time utters words, and calls upon the Deities of the earth, and entreats the king of the shades[33] below, together with his ravished wife, that they will not hasten to deprive the aged limbs of life. When she had rendered them propitious both by prayers and prolonged mutterings, she commanded the exhausted body of Æson to be brought out to the altars, and stretched it cast into a deep sleep by her charms, {and} resembling one dead, upon the herbs laid beneath him.
@@ -6886,7 +6895,8 @@ Both Telamon,[96] and Peleus, younger than Telamon, and Phocus, the {king’s} t
 
 Even yet may the Lyctian[97] fleet be beheld from the Œnopian walls, when an Attic ship, speeding onward with full sail, appears, and enters the friendly harbor, which is carrying Cephalus, and together {with him} the request of his native country. The youthful sons of Æacus recognize Cephalus, although seen but after a long period, and give their right hands, and lead him into the house of their father. The graceful hero, even still retaining some traces of his former beauty, enters; and, holding a branch of his country’s olive, being the elder, he has on his right and left hand the two younger in age, Clytus and Butes, the sons of Pallas.[98] After their first meeting has had words suitable {thereto}, Cephalus relates the request of the people of Cecrops, and begs assistance, and recounts the treaties and alliances of their forefathers; and he adds, that the subjection of the whole of Achaia is aimed at. After the eloquence {of Cephalus} has thus promoted the cause entrusted to him, Æacus, leaning with his left hand on the handle of his sceptre, says--
 
-“Ask not for assistance, O Athens, but take it, and consider, beyond doubt, the resources which this island possesses, as thy own, and let all the forces of my kingdom go {along with thee}. Strength is not wanting. I have soldiers enough both for my defence, and for {opposing} the enemy. Thanks to the Gods; this is a prosperous time, and one that can excuse no refusal of mine.” “Yes, {and} be it so,” says Cephalus:[99] “and I pray that thy power may increase along with thy citizens. Indeed, as I came along just now, I received {much} pleasure, when a number of youths, so comely and so equal in their ages, came forward to meet me. Yet I miss many from among them, whom I once saw when I was formerly entertained in this city.” Æacus heaves a sigh, and thus he says, with mournful voice: “A better fortune will be following a lamentable beginning; I {only} wish I could relate this to you. I will now tell it you without any order, that I may not be detaining you by any long preamble.[100] They are {now} lying as bones and ashes, for whom thou art inquiring with tenacious memory. And how great a part were they of my resources that perished! A dreadful pestilence fell upon my people, through the anger of the vengeful Juno, who hated a country named[101] from her rival. While the calamity seemed natural, and the baneful cause of so great destruction was unknown, it was opposed by the resources of medicine. {But} the havoc exceeded {all} help, which {now} lay baffled. At first the heaven encompassed the earth with a thick darkness, and enclosed within its clouds a drowsy heat. And while the Moon was four times filling her orb by joining her horns, {and}, four times decreasing, was diminishing her full orb, the hot South winds were blowing with their deadly blasts. It is known for a fact that the infection came even into fountains and lakes, and that many thousands of serpents were wandering over the uncultivated fields, and were tainting the rivers with their venom. The violence of this sudden distemper was first discovered by the destruction of dogs, and birds, and sheep, and oxen, and among the wild beasts. The unfortunate ploughman wonders that strong oxen fall down at their work, and lie stretched in the middle of the furrow. {And} while the wool-bearing flocks utter weakly bleatings, both their wool falls off spontaneously, and their bodies pine away. The horse, once of high mettle, and of great fame on the course, degenerates for the {purposes of} victory; and, forgetting his ancient honors, he groans at the manger, doomed to perish by an inglorious distemper. The boar remembers not to be angry, nor the hind to trust to her speed, nor the bears to rush upon the powerful herds.
+“Ask not for assistance, O Athens, but take it, and consider, beyond doubt, the resources which this island possesses, as thy own, and let all the forces of my kingdom go {along with thee}. Strength is not wanting. I have soldiers enough both for my defence, and for {opposing} the enemy. Thanks to the Gods; this is a prosperous time, and one that can excuse no refusal of mine.” “Yes, {and} be it so,” says
+Cephalus:[99] “and I pray that thy power may increase along with thy citizens. Indeed, as I came along just now, I received {much} pleasure, when a number of youths, so comely and so equal in their ages, came forward to meet me. Yet I miss many from among them, whom I once saw when I was formerly entertained in this city.” Æacus heaves a sigh, and thus he says, with mournful voice: “A better fortune will be following a lamentable beginning; I {only} wish I could relate this to you. I will now tell it you without any order, that I may not be detaining you by any long preamble.[100] They are {now} lying as bones and ashes, for whom thou art inquiring with tenacious memory. And how great a part were they of my resources that perished! A dreadful pestilence fell upon my people, through the anger of the vengeful Juno, who hated a country named[101] from her rival. While the calamity seemed natural, and the baneful cause of so great destruction was unknown, it was opposed by the resources of medicine. {But} the havoc exceeded {all} help, which {now} lay baffled. At first the heaven encompassed the earth with a thick darkness, and enclosed within its clouds a drowsy heat. And while the Moon was four times filling her orb by joining her horns, {and}, four times decreasing, was diminishing her full orb, the hot South winds were blowing with their deadly blasts. It is known for a fact that the infection came even into fountains and lakes, and that many thousands of serpents were wandering over the uncultivated fields, and were tainting the rivers with their venom. The violence of this sudden distemper was first discovered by the destruction of dogs, and birds, and sheep, and oxen, and among the wild beasts. The unfortunate ploughman wonders that strong oxen fall down at their work, and lie stretched in the middle of the furrow. {And} while the wool-bearing flocks utter weakly bleatings, both their wool falls off spontaneously, and their bodies pine away. The horse, once of high mettle, and of great fame on the course, degenerates for the {purposes of} victory; and, forgetting his ancient honors, he groans at the manger, doomed to perish by an inglorious distemper. The boar remembers not to be angry, nor the hind to trust to her speed, nor the bears to rush upon the powerful herds.
 
 “A faintness seizes all {animals}; both in the woods, in the fields, and in the roads, loathsome carcases lie strewed. The air is corrupted with the smell {of them}. I am relating strange events. The dogs, and the ravenous birds, and the hoary wolves, touch them not; falling away, they rot, and, by their exhalations, produce baneful effects, and spread the contagion far and wide. With more dreadful destruction the pestilence reaches the wretched husbandmen, and riots within the walls of the extensive city. At first, the bowels are scorched,[102] and a redness, and the breath drawn with difficulty, is a sign of the latent flame. The tongue, {grown} rough, swells; and the parched mouth gapes, with its throbbing veins; the noxious air, too, is inhaled by the breathing. {The infected} cannot endure a bed, or any coverings; but they lay their hardened breasts upon the earth, and their bodies are not made cool by the ground, but the ground is made hot by their bodies. There is no physician at hand; the cruel malady breaks out upon even those who administer remedies; and {their own} arts become an injury to their owners. The nearer at hand any one is, and the more faithfully he attends on the sick, the sooner does he come in for his share of the fatality. And when the hope of recovery is departed, and they see the end of their malady {only} in death, they indulge their humors, and there is no concern as to what is to their advantage; for, {indeed}, nothing is to their advantage. All sense, too, of shame being banished, they lie {promiscuously} close to the fountains and rivers, and deep wells; and their thirst is not extinguished by drinking, before their life {is}. Many, overpowered {with the disease}, are unable to arise thence, and die amid the very water; and yet another even drinks that {water}. So great, too, is the irksomeness for the wretched {creatures} of their hated beds, {that} they leap out, or, if their strength forbids them standing, they roll their bodies upon the ground, and every man flies from his own dwelling; each one’s house seems fatal to him: and since the cause of the calamity is unknown, the place that is known is blamed. You might see persons, half dead, wandering about the roads, as long as they were able to stand; others, weeping and lying about on the ground, and rolling their wearied eyes with the dying movement. They stretch, too, their limbs towards the stars of the overhanging heavens, breathing forth their lives here and there, where death has overtaken them.
 
@@ -7255,101 +7265,230 @@ _Shared errors and irregularities (present in both McKay and Bell editions), wit
 I.XII: the light breeze spread behind her her careless locks
   _read as “spread her careless locks behind her”_
   _in McKay, “her her” is printed at a line break and can easily be
-  mistaken for an error_ I.XII Footnote 82, Pope quotation
+  mistaken for an error_
+I.XII Footnote 82, Pope quotation
   _McKay reads “trembling dove” and “reached her”; other
-  modernizations in spelling are shared by both editions_ I.V: the dreadful carcasses
-  _anomalous spelling: both editions normally use “carcase(s)”_ II.I _and_ Footnote 16: Hæmus [Hœmus] II.I Exp: Herse, the daughter of Cecrops (Hersa) II.III Footnote 57: 2 Kings, xx. 11 [xx. 7] II.XIV Exp: which Hesychius calls ... [Hesychus] III.IV Footnote 62: ... Æneid (l. 620) [l. 260] IV.I Footnote 3: Alcathoë, Leucippe, and Aristippe
-  _text unchanged; may be error for “Alcithoë”_ IV.II Footnote 39: ‘Virgo victa nitore Dei.’ [uitore] V.V Footnote 60: The zone, or girdle ... was much worn
-  _Bell has “was much wore“; McKay has “were much worn”_ V.VI Footnote 75: adjoining to the Elean territory [Eleon] VI.I: the sley separates the warp
-  _this technical term is missing from many dictionaries_ VI.III Footnote 47: ‘brekekekekex koäx koäx.’
-  _text unchanged (one syllable too many)_ VII.IV Footnote 89: the Explanation, p. 242 / p. 270
-  _final paragraph of the Explanation of Fable VII.III_ VII.V Footnote 92: The Andrian slave, who gives his name [its name]
+  modernizations in spelling are shared by both editions_
+I.V: the dreadful carcasses
+  _anomalous spelling: both editions normally use “carcase(s)”_
+II.I _and_ Footnote 16: Hæmus [Hœmus]
+II.I Exp: Herse, the daughter of Cecrops (Hersa)
+II.III Footnote 57: 2 Kings, xx. 11 [xx. 7]
+II.XIV Exp: which Hesychius calls ... [Hesychus]
+III.IV Footnote 62: ... Æneid (l. 620) [l. 260]
+IV.I Footnote 3: Alcathoë, Leucippe, and Aristippe
+  _text unchanged; may be error for “Alcithoë”_
+IV.II Footnote 39: ‘Virgo victa nitore Dei.’ [uitore]
+V.V Footnote 60: The zone, or girdle ... was much worn
+  _Bell has “was much wore“; McKay has “were much worn”_
+V.VI Footnote 75: adjoining to the Elean territory [Eleon]
+VI.I: the sley separates the warp
+  _this technical term is missing from many dictionaries_
+VI.III Footnote 47: ‘brekekekekex koäx koäx.’
+  _text unchanged (one syllable too many)_
+VII.IV Footnote 89: the Explanation, p. 242 / p. 270
+  _final paragraph of the Explanation of Fable VII.III_
+VII.V Footnote 92: The Andrian slave, who gives his name [its name]
 
 _Errors or variations introduced by McKay, with original text in brackets []. Unless otherwise noted, the Bell version was treated as the correct form. Italics in the translation (here shown in braces {}) are considered non-trivial because they indicate text added by the translator, not present in the Latin original._
 
 I.II Footnote 19: she was supposed to have her habitation
-  [habitations] I.II Footnote 22: Ver. 64. [34] I.III Exp: the ground became unfruitful [become] --: as they really happened [happen] I. VI Footnote 38: Di majorum gentium [Di imajorum]
-  _intended text may have been “Dii majorum”_ I.VIII Exp: ... that the sea joined its waters
-  [... the sea joined in its waters] --: the tradition here followed by Ovid [that tradition] I.IX: {to endure} these sorrows [to {endure}] I.X Exp: where he built a temple to Jupiter [when] I.XII Footnotes 83, 84: Clarke [Clark] I.XII: Thou, the same, shalt stand [shall] I.XIII Footnote 92: mount Æta [Ætna]
-  _the reference is to the Greek mountain now spelled “Eta”_ I.XIII Footnote 96: Pliny the Elder (Book iii. ch. 23)
+  [habitations]
+I.II Footnote 22: Ver. 64. [34]
+I.III Exp: the ground became unfruitful [become]
+--: as they really happened [happen]
+I. VI Footnote 38: Di majorum gentium [Di imajorum]
+  _intended text may have been “Dii majorum”_
+I.VIII Exp: ... that the sea joined its waters
+  [... the sea joined in its waters]
+--: the tradition here followed by Ovid [that tradition]
+I.IX: {to endure} these sorrows [to {endure}]
+I.X Exp: where he built a temple to Jupiter [when]
+I.XII Footnotes 83, 84: Clarke [Clark]
+I.XII: Thou, the same, shalt stand [shall]
+I.XIII Footnote 92: mount Æta [Ætna]
+  _the reference is to the Greek mountain now spelled “Eta”_
+I.XIII Footnote 96: Pliny the Elder (Book iii. ch. 23)
   ... Aous [Aeus]
   _editions of Pliny vary; the cited passage may also be found as
-  iii.58 or iii.145_ I.XIII: the wild beasts alone [beast] I.XVI Exp: Argus was the son of Arestor [Argos] I.XVII: Thou ... believest thy mother in all things [believes] I.XVII Footnote 115: He was king of Ethiopia [Ethiopa]
+  iii.58 or iii.145_
+I.XIII: the wild beasts alone [beast]
+I.XVI Exp: Argus was the son of Arestor [Argos]
+I.XVII: Thou ... believest thy mother in all things [believes]
+I.XVII Footnote 115: He was king of Ethiopia [Ethiopa]
 
 II.I: Ignorant what to do, he is stupefied
   _McKay reads “stupei/fied” at page break_
-  _Bell has “stupified” here, “stupefied” elsewhere_ II.I Footnote 13: Thessaly [Thessalis] II.I Footnote 18: This was a mountain [A mountain] II.I Footnote 24: _Cithæron._ [Cithœron] II.I Footnote 41: Cape Matapan [Metapan] II.I Exp: the Greek form of it [from] II.II: a long tract through the air [track]
-  _Latin: longo ... tractu_ II.VII: Larissæan[69] Coronis [Larissæn] II.IX: the womb of his mother [the wound] II.XI: The son of Atlas laughed [sun] II.XIII Syn: her sister’s apartment [apartments]
-  _both editions consistently use “apartment”_ II.XIV: which thou seest [seeest]
-  _this spelling is normal in Bell, but McKay uses “seest” elsewhere_ II.XIV Exp: Palæphatus and Tzetzes suggest [suggests]
+  _Bell has “stupified” here, “stupefied” elsewhere_
+II.I Footnote 13: Thessaly [Thessalis]
+II.I Footnote 18: This was a mountain [A mountain]
+II.I Footnote 24: _Cithæron._ [Cithœron]
+II.I Footnote 41: Cape Matapan [Metapan]
+II.I Exp: the Greek form of it [from]
+II.II: a long tract through the air [track]
+  _Latin: longo ... tractu_
+II.VII: Larissæan[69] Coronis [Larissæn]
+II.IX: the womb of his mother [the wound]
+II.XI: The son of Atlas laughed [sun]
+II.XIII Syn: her sister’s apartment [apartments]
+  _both editions consistently use “apartment”_
+II.XIV: which thou seest [seeest]
+  _this spelling is normal in Bell, but McKay uses “seest” elsewhere_
+II.XIV Exp: Palæphatus and Tzetzes suggest [suggests]
 
-III.I Footnote 1: ‘Thebe,’ which signified ‘an ox.’ [signifies] III.II: the victorious enemy of immense size [in immense size] III.II Exp: sows the teeth [their] III.III Footnote 24: _Phyale._ [Phyule] III.III: Now thou mayst tell [mayest] III.III Footnote 39: _Pœmenis._ [Parmenis] III.III: Leucon,[46] with snow-white hair [Luecon] --: her Cyprian brother, Harpalus,[52] [Harpaulus] --: Lachne,[54] with a wire-haired body [white-haired]
-  _Bell text was substituted, but Latin simply has “hirsuta”_ --: and Hylactor,[57] [Hylector] III.III, Footnote 56: Ver. 224. [254] III.V: become a woman from a man [became]
-  _participle: “having become”_ III.VI: with the nearer flame did she burn
-  _word “did” illegible_ III.VII: grief is taking away [has taken]
+III.I Footnote 1: ‘Thebe,’ which signified ‘an ox.’ [signifies] III.II: the victorious enemy of immense size [in immense size]
+III.II Exp: sows the teeth [their]
+III.III Footnote 24: _Phyale._ [Phyule]
+III.III: Now thou mayst tell [mayest]
+III.III Footnote 39: _Pœmenis._ [Parmenis]
+III.III: Leucon,[46] with snow-white hair [Luecon] --: her Cyprian brother, Harpalus,[52] [Harpaulus] --: Lachne,[54] with a wire-haired body [white-haired]
+  _Bell text was substituted, but Latin simply has “hirsuta”_ --: and Hylactor,[57] [Hylector]
+III.III, Footnote 56: Ver. 224. [254]
+III.V: become a woman from a man [became]
+  _participle: “having become”_
+III.VI: with the nearer flame did she burn
+  _word “did” illegible_
+III.VII: grief is taking away [has taken]
   _reading “has taken” would require a metrically impossible Latin
-  “adēmit” for “adĭmit”_ III.VIII, Footnote 89: placed in the number of the Constellations
-  [the number of Constellations] III.VIII: ‘Lo! we are here,’ says Opheltes, my chief mate [Ophletes] --: this Alcimedon approved of [Alcemedon] --: now confessing that he has offended [had offended] III.VIII Exp: ... tore him in pieces. Pausanias, however ...
+  “adēmit” for “adĭmit”_
+III.VIII, Footnote 89: placed in the number of the Constellations
+  [the number of Constellations]
+III.VIII: ‘Lo! we are here,’ says Opheltes, my chief mate [Ophletes] --: this Alcimedon approved of [Alcemedon] --: now confessing that he has offended [had offended]
+III.VIII Exp: ... tore him in pieces. Pausanias, however ...
   [to pieces, Pausanius] --: The story ... is supposed by Bochart [Bochârt]
 
 IV.I Footnote 1: ... Pausanias says that the Bœotians
-  [Pausanius] IV.I Footnote 8: _Thyoneus._ [Phyoneus] IV.I: the grass wet with rime [went] --: they determine, in the silent night [determined] --: The arrangement suits them [arrangements] --: the most unhappy cause and companion [anhappy] IV.I Footnote 22: _The lead decaying._
-  _footnote marker missing_ IV.II Syn: the intrigue between Mars and Venus [betwen] IV.II: nor {yet} Clytie [not] IV.II Footnote 37: Abas, Acrisius, Danaë, Perseus [Danae, Persus] IV.II: with her twirling spindle [with twirling spindle] IV.V Footnote 48: (laborabat) ... ‘auxiliares.’
+  [Pausanius]
+IV.I Footnote 8: _Thyoneus._ [Phyoneus]
+IV.I: the grass wet with rime [went] --: they determine, in the silent night [determined] --: The arrangement suits them [arrangements] --: the most unhappy cause and companion [anhappy]
+IV.I Footnote 22: _The lead decaying._
+  _footnote marker missing_
+IV.II Syn: the intrigue between Mars and Venus [betwen]
+IV.II: nor {yet} Clytie [not]
+IV.II Footnote 37: Abas, Acrisius, Danaë, Perseus [Danae, Persus] IV.II: with her twirling spindle [with twirling spindle]
+IV.V Footnote 48: (laborabat) ... ‘auxiliares.’
   [(laborat) ... ‘auxiliaries.’]
 IV.VII: And what madness can do [what madness man can do]
-  _“madness” is the grammatical subject: “quidque furor valeat”_ IV.VII Footnote 57: These were the Furies [furies] IV.VII Footnote 63: Tisiphone importuna [importune] IV.VII Exp: by whom he had Helle and Phryxus [Phrysus] IV.VIII Exp: Bochart says [Bochard]
-  _last letter of “Bochart” illegible in Bell_ IV.X: Soon as the descendant of Abas beheld her [So soon as]
+  _“madness” is the grammatical subject: “quidque furor valeat”_
+IV.VII Footnote 57: These were the Furies [furies]
+IV.VII Footnote 63: Tisiphone importuna [importune]
+IV.VII Exp: by whom he had Helle and Phryxus [Phrysus]
+IV.VIII Exp: Bochart says [Bochard]
+  _last letter of “Bochart” illegible in Bell_
+IV.X: Soon as the descendant of Abas beheld her [So soon as]
   _Bell wording adopted for consistency_ --: When he has lighted {on the ground}
-  _“on the ground” not italicized_ IV.X Footnote 84: præpetes [præptes] IV.X: on the silent plain [on the salient plain]
+  _“on the ground” not italicized_
+IV.X Footnote 84: præpetes [præptes]
+IV.X: on the silent plain [on the salient plain]
   _“salient” is clearly wrong, but “silent plain” is also an odd
-  translation of “vacuo ... arvo”_ IV.X Exp: more common than it had been before [more common that]
+  translation of “vacuo ... arvo”_
+IV.X Exp: more common than it had been before [more common that]
 
-V.I: both by his merits and his words [its merits] V.I Footnote 7: _Syene._ ... (Book i. Ep. 5, l. 79)
+V.I: both by his merits and his words [its merits]
+V.I Footnote 7: _Syene._ ... (Book i. Ep. 5, l. 79)
   _text reads “Book i. Ep. i. 79”; in the Bell printing the letter
-  “l” is damaged and could be misread as “i”_ V.I: thou, both her uncle and her betrothed [though, both] V.I Footnote 8: a swingeing bowl [swinging] V.I: the middle of the neck {of Pettalus} [Pattalus] V.II Footnote 32: Ver. 302. [303] V.III Footnote 43: pressed down by Lilybœum [Lilybæum] V.IV: both her mother and her companions,[48] [and companions] V.IV Footnote 50: _The Palici._ [Palaci] V.IV Footnote 51: Dionysus [Dionysius]
+  “l” is damaged and could be misread as “i”_
+V.I: thou, both her uncle and her betrothed [though, both]
+V.I Footnote 8: a swingeing bowl [swinging]
+V.I: the middle of the neck {of Pettalus} [Pattalus]
+V.II Footnote 32: Ver. 302. [303]
+V.III Footnote 43: pressed down by Lilybœum [Lilybæum]
+V.IV: both her mother and her companions,[48] [and companions]
+V.IV Footnote 50: _The Palici._ [Palaci]
+V.IV Footnote 51: Dionysus [Dionysius]
   _the names “Bacchius” and “Bacchus” in the same footnote are each
-  correct as printed_ V.IV Footnote 57: Cinnus [Cinus] V.IV Footnote 61: tunc denique raptam Scisset [raptum]
-  _Bell also has “tum” for “tunc”; both words are valid_ V.IV Exp: the Isis of the Egyptians [the Isis of Egyptians] --: the following circumstance: [circumstances:]
-V.V Syn: Ceres proceeds in a fruitless search [the fruitless] --: The Sirens have wings [rings] V.V: it is {a mark of} affection [a {mark of}] V.V: Footnote 67: The Greek name of a lizard being ἀσκάλαβος
-  [a lizard ἀσκάλαβος] V.VI: Erymanthus and Elis [Eyramanthus] --: Ho, Arethusa! Ho, Arethusa!
-  _text reads “Ho, Arethusa! Ho, Ar-/thusa!” at line break_ V.VI Exp: the oracle of Delphi [at Delphi] V.VII: entrusted {to him} [to {him}] V.VII Exp: which signified either ‘a winged dragon,’ or ‘a ship fastened
-  with iron nails or bolts.’ [signifies ... nails and bolts] --: explainer of the mysteries of Eleusis [Eleusi]
+  correct as printed_
+V.IV Footnote 57: Cinnus [Cinus]
+V.IV Footnote 61: tunc denique raptam Scisset [raptum]
+  _Bell also has “tum” for “tunc”; both words are valid_
+V.IV Exp: the Isis of the Egyptians [the Isis of Egyptians]
+--: the following circumstance: [circumstances:]
+V.V Syn: Ceres proceeds in a fruitless search [the fruitless]
+--: The Sirens have wings [rings]
+V.V: it is {a mark of} affection [a {mark of}]
+V.V: Footnote 67: The Greek name of a lizard being ἀσκάλαβος
+  [a lizard ἀσκάλαβος]
+V.VI: Erymanthus and Elis [Eyramanthus]
+--: Ho, Arethusa! Ho, Arethusa!
+  _text reads “Ho, Arethusa! Ho, Ar-/thusa!” at line break_
+V.VI Exp: the oracle of Delphi [at Delphi]
+V.VII: entrusted {to him} [to {him}]
+V.VII Exp: which signified either ‘a winged dragon,’ or ‘a ship fastened
+  with iron nails or bolts.’ [signifies ... nails and bolts]
+--: explainer of the mysteries of Eleusis [Eleusi]
 
-VI.I Footnote 3: the purple [purples] VI.I Exp: unless we should prefer [he] --: St. Augustine [Augustin] --: calling their attention to agricultural pursuits [agricultual] --: had himself taken the figure
-  _text has “the // the” at page break_ --: numerous in the interior of Africa [is the] VI.II: what {I wish} may fall upon herself [what I {wish}] --: their wonted exercise {of riding} [of {riding}] VI.III: her suckling breasts [sucking] VI.IV: after he had drawn his clothes from his shoulder towards his
+VI.I Footnote 3: the purple [purples]
+VI.I Exp: unless we should prefer [he] --: St. Augustine [Augustin] --: calling their attention to agricultural pursuits [agricultual] --: had himself taken the figure
+  _text has “the // the” at page break_ --: numerous in the interior of Africa [is the]
+VI.II: what {I wish} may fall upon herself [what I {wish}] --: their wonted exercise {of riding} [of {riding}]
+VI.III: her suckling breasts [sucking]
+VI.IV: after he had drawn his clothes from his shoulder towards his
   breast [shoulders]
   _The Latin reads “... umeroque suas a pectore [or: ad pectora]
   postquam / deduxit [or: diduxit] vestes ebur ostendisse sinistro”. It
   is possible to construct a Latin variation that would translate as
   “from his shoulders”, but editorial or typographic error is a much
-  likelier explanation._ VI.IV Exp: Livy and Quintus Curtius [Quintius] --: Marsyas may have been rash enough [Maryas] VI.V: beyond what is becoming [his] VI.VI: forced {from her} [{from} her] --: from excess of affection [from the excess] VI.VII Footnote 73: and in the Art of Love [and the Art ...]
+  likelier explanation._
+VI.IV Exp: Livy and Quintus Curtius [Quintius] --: Marsyas may have been rash enough [Maryas]
+VI.V: beyond what is becoming [his]
+VI.VI: forced {from her} [{from} her] --: from excess of affection [from the excess]
+VI.VII Footnote 73: and in the Art of Love [and the Art ...]
 
-VII.I: {is wont} to increase [is {wont}] VII.II: a counterfeited quarrel [counterfeit] --: the guards together with their king [with the king]
+VII.I: {is wont} to increase [is {wont}]
+VII.II: a counterfeited quarrel [counterfeit] --: the guards together with their king [with the king]
   _Latin “rege suo”_ --: they turn away their eyes [they, turning away their eyes]
-  _Latin “oculosque reflectunt”_ VII.III Footnote 62: ... This was not Thessalian Tempe
-  _“w” in “was” invisible_ VII.III Footnote 69: who was said to have lived there
-  [who was to have] VII.III Exp: the young princess perished in the greatest misery
-  _text has “in / in” at line break_ --: the account of the women of Cos being changed [accounts] VII.IV Footnote 75: dragged from Tartarus by Hercules [Herculea] VII.IV Footnote 86: Anaphe [Anophe] VII.V Syn: the island of Ægina [islands] VII.V: the grandson of Asopus says, “Thou askest in vain [asketh] --: the souls of sons, and of husbands [the souls of the sons] VII.VI Exp: gave occasion to the report [of the report] VII.VII Syn: discovering his suspicions [suspicion] VII.VII: {standing} in the middle [{standiny}] VII.VIII Exp: as Apollodorus tells us [tell]
+  _Latin “oculosque reflectunt”_
+VII.III Footnote 62: ... This was not Thessalian Tempe
+  _“w” in “was” invisible_
+VII.III Footnote 69: who was said to have lived there
+  [who was to have]
+VII.III Exp: the young princess perished in the greatest misery
+  _text has “in / in” at line break_ --: the account of the women of Cos being changed [accounts]
+VII.IV Footnote 75: dragged from Tartarus by Hercules [Herculea] VII.IV Footnote 86: Anaphe [Anophe]
+VII.V Syn: the island of Ægina [islands]
+VII.V: the grandson of Asopus says, “Thou askest in vain [asketh] --: the souls of sons, and of husbands [the souls of the sons]
+VII.VI Exp: gave occasion to the report [of the report]
+VII.VII Syn: discovering his suspicions [suspicion]
+VII.VII: {standing} in the middle [{standiny}]
+VII.VIII Exp: as Apollodorus tells us [tell]
 
 _Corrections made by McKay, with Bell/Bohn text shown in brackets_
 
 III.VI Exp: phenomenon (_two occurrences_)
-  _Bell spells “phœnomenon” (error for “phænomenon”)_ IV.IV Exp: beloved by Smilax [Simlax] IV.V heading:
-  _Bell misprints “Fable IV”_ IV.VII Exp: Learchus and Melicerta [Melacerta] V.I Footnote 17: _Now deceived._ [How deceived]
-  _footnote marker missing in Bell_ VI.II Exp: Valerius Flaccus relates the sorrow of Clytie [Clyte] VI.VI Exp: the ancients thereby portrayed [pourtrayed] VI.VII Footnote 74: _The Ciconians._
-  _footnote marker missing in Bell_ VII.II Footnote 40: _And his hair._
+  _Bell spells “phœnomenon” (error for “phænomenon”)_
+IV.IV Exp: beloved by Smilax [Simlax]
+IV.V heading:
+  _Bell misprints “Fable IV”_
+IV.VII Exp: Learchus and Melicerta [Melacerta]
+V.I Footnote 17: _Now deceived._ [How deceived]
+  _footnote marker missing in Bell_
+VI.II Exp: Valerius Flaccus relates the sorrow of Clytie [Clyte]
+VI.VI Exp: the ancients thereby portrayed [pourtrayed]
+VI.VII Footnote 74: _The Ciconians._
+  _footnote marker missing in Bell_
+VII.II Footnote 40: _And his hair._
   _footnote marker missing in Bell_
 
 _Variations_
 
 The readings listed here are “wrong” in the sense that they are different from what is found in the Bell/Bohn text, but they are acceptable translations of the Latin. The Bell text is shown in brackets.
 
-III.II: The Earth, too, scraped with the scales [his scales] --: nor engage thyself in civil war [a civil war] --: the youths ... beat with throbbing breast [breasts] III.III: to bathe her virgin limbs in clear water [the clear water] III.VIII: in vain try to restrain him [strive] --: I made observations with my eyes [observation] IV.I: the Sun, with its rays [his rays] IV.VII: foam formed in the hollowed deep [hallowed]
+III.II: The Earth, too, scraped with the scales [his scales] --: nor engage thyself in civil war [a civil war] --: the youths ... beat with throbbing breast [breasts]
+III.III: to bathe her virgin limbs in clear water [the clear water] III.VIII: in vain try to restrain him [strive] --: I made observations with my eyes [observation]
+IV.I: the Sun, with its rays [his rays]
+IV.VII: foam formed in the hollowed deep [hallowed]
   _The Latin has at least three variant readings: “in medio ...
   profundo”, “immenso ... profundo” and “dīo profundo”. Riley’s
-  translation must have been based on the “dio” reading._ IV.X: the name both of her country and herself
-  [... of the country and of herself] V.IV: grasp {in your hand} [{in your hands}]
-  _the Latin has only the verb “prendere” (grasp)_ V.VI: thy darts enclosed in a quiver [the quiver] VI.III: oft to sit on the bank of the pool [often] VI.V: delay will be tedious to me, and [to me. And] VI.VI: she prepared for a horrible deed [horrid] VII.II: to go far thence [afar]
+  translation must have been based on the “dio” reading._
+IV.X: the name both of her country and herself
+  [... of the country and of herself]
+V.IV: grasp {in your hand} [{in your hands}]
+  _the Latin has only the verb “prendere” (grasp)_
+V.VI: thy darts enclosed in a quiver [the quiver]
+VI.III: oft to sit on the bank of the pool [often]
+VI.V: delay will be tedious to me, and [to me. And]
+VI.VI: she prepared for a horrible deed [horrid]
+VII.II: to go far thence [afar]
 
 _Unusual or Inconsistent Spellings and Name Forms_
 
@@ -7366,7 +7505,8 @@ Cæus, Calisto, Lilybœus, Phyale, Phryxus, Progne
   _these forms are used consistently; the original forms are Cœus
   (Κοιος), Callisto (Καλλιστω), Lilybæus (Λιλυβαιος), Phiale (Φιαλη),
   Phrixus (Φριξος), Procne (Προκνη). Note that in the main text, the
-  name “Callisto” is never used, probably on metrical grounds._ Damasicthon, Erectheus _and similar_
+  name “Callisto” is never used, probably on metrical grounds._
+Damasicthon, Erectheus _and similar_
   _spellings in “-cth-” used consistently in place of “-chth-” (-χθ-).
 Achæa/Achaia; Ethiopia/Æthiopia; Phocea/Phocæa; Proserpine/Proserpina
   _both forms occur, with McKay text following Bell in all cases_
@@ -7375,14 +7515,26 @@ _Greek_
 
 _Most errors in Greek words can be attributed to a typesetter who did not know Greek. Errors and omissions in diacritical marks have been silently corrected; only the more significant errors are listed._
 
-I.VII Footnote 47: ἐν τῇ ἔρα ναίειν [ἵρα ναιειν (McKay)] II.XII Footnote 84: δέξαι [δεζαί (McKay)] II.XIV Exp: Ἑλλωτὶς
-  _both texts read Ἐλλωτὶς with smooth breathing_ III.III Footnote 50: θοὸς
-  _both texts read θοὺς_ III.IV Exp: Πανβασίλεια [Πανβασιγεια (McKay)] III.VI Footnote 68: Λείριον [Λείοιον (McKay)] III.VIII Footnote 86: ἀκοίτης
-  _McKay reads ἁκόιτης with rough breathing; both have misplaced accent_ III.VIII Footnote 87: ὠλέναι
-  _both texts read ωλήναι; McKay has initial ώ for ὠ_ IV.I Footnote 5: Εὐοῖ Βάκχε, ὦ Ἰακχε, Ιώ Βάκχε, Εὐοῖ σαβοῖ
+I.VII Footnote 47: ἐν τῇ ἔρα ναίειν [ἵρα ναιειν (McKay)]
+II.XII Footnote 84: δέξαι [δεζαί (McKay)]
+II.XIV Exp: Ἑλλωτὶς
+  _both texts read Ἐλλωτὶς with smooth breathing_
+III.III Footnote 50: θοὸς
+  _both texts read θοὺς_
+III.IV Exp: Πανβασίλεια [Πανβασιγεια (McKay)]
+III.VI Footnote 68: Λείριον [Λείοιον (McKay)]
+III.VIII Footnote 86: ἀκοίτης
+  _McKay reads ἁκόιτης with rough breathing; both have misplaced accent_
+III.VIII Footnote 87: ὠλέναι
+  _both texts read ωλήναι; McKay has initial ώ for ὠ_
+IV.I Footnote 5: Εὐοῖ Βάκχε, ὦ Ἰακχε, Ιώ Βάκχε, Εὐοῖ σαβοῖ
   _text given as printed; exact form (with consistent capitalization)
-  is probably Εὐοῖ Βάκχε, Ὦ Ἴακχε, Ἰώ Βάκχε, Εὐοῖ σαβαῖ_ IV.I Footnote 6: λύειν [κύειν (McKay)] V.II Footnote 31: χαῖρε, χαῖρε [χαῖρε, χσἴρε (McKay)] VII.VI Footnote 105: πελειαδαι
-  _text unchanged, but intended form is probably πελειάδες_ VII.VI Exp: μύρμηξ [μύρμης (McKay)]
+  is probably Εὐοῖ Βάκχε, Ὦ Ἴακχε, Ἰώ Βάκχε, Εὐοῖ σαβαῖ_
+IV.I Footnote 6: λύειν [κύειν (McKay)]
+V.II Footnote 31: χαῖρε, χαῖρε [χαῖρε, χσἴρε (McKay)]
+VII.VI Footnote 105: πελειαδαι
+  _text unchanged, but intended form is probably πελειάδες_
+VII.VI Exp: μύρμηξ [μύρμης (McKay)]
 
 _Punctuation_
 
@@ -7391,7 +7543,8 @@ _The McKay (Philadelphia) edition sometimes uses double quotes where the Bell (L
 _Shared errors and irregularities in punctuation_
 
 IV.VII Footnote 69: _Guiltless granddaughter._
-  _both print “grand-daughter” with anomalous hyphen_ VI.III: ‘Young man, there is no mountain Divinity for this altar....
+  _both print “grand-daughter” with anomalous hyphen_
+VI.III: ‘Young man, there is no mountain Divinity for this altar....
   _This embedded single quote was apparently abandoned by the editor;
   each double quote for the remainder of the Fable should be accompanied
   by a single quote._
@@ -7408,20 +7561,28 @@ V.II: Let the Nymphs decide the contest.”
 _Punctuation errors introduced in McKay edition_
 
 [Verso of title page] Sherman & Co., Philadelphia
-  _period invisible_ [General Introduction] about, ninety miles from Rome
-  _here and elsewhere, commas are as in the original_ I.VI Exp: for it repenteth me that I have made them.’” [made them’]
-  _Bell omits quotes for Biblical citation_ III.III: Thoüs,[50] [Thoüs,[50],] IV.II: and he, no longer delaying [and, he,] --: ‘I am he .... thou art pleasing to me.’ [‘I am .... to me.”]
+  _period invisible_
+[General Introduction] about, ninety miles from Rome
+  _here and elsewhere, commas are as in the original_
+I.VI Exp: for it repenteth me that I have made them.’” [made them’]
+  _Bell omits quotes for Biblical citation_
+III.III: Thoüs,[50] [Thoüs,[50],]
+IV.II: and he, no longer delaying [and, he,] --: ‘I am he .... thou art pleasing to me.’ [‘I am .... to me.”]
 IV.VII: with newly formed wings? [wings!]
 V.VI: Why art thou, Arethusa, a sacred spring?’
-  _missing close quote_ V.VI Exp: a mere fable; [fable!]
+  _missing close quote_
+V.VI Exp: a mere fable; [fable!]
 VI.II: she says, “What madness is this
   _missing open quote_ --: exult and triumph, my victorious enemy. But why victorious?
   [enemy, But why v’ctorious?]
 VI.III: hold out their little arms from my bosom’
-  _missing close quote_ VII.IV Exp: Egyptian notions on the future state of man. [of man,] VII.V Syn: the surprising manner in which it had been re-peopled.
-  _invisible hyphen_ VII.V: says Cephalus:[99] “and I pray
+  _missing close quote_
+VII.IV Exp: Egyptian notions on the future state of man. [of man,] VII.V Syn: the surprising manner in which it had been re-peopled.
+  _invisible hyphen_
+VII.V: says Cephalus:[99] “and I pray
   _missing open quote_ --: not room sufficient for the tombs, nor trees for the fires.”
-  _missing close quote_ VII.VI: shall have changed to the South.”
+  _missing close quote_
+VII.VI: shall have changed to the South.”
   _missing close quote_
 
 _Footnote Numbers_

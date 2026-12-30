@@ -26,7 +26,9 @@ aS
 
 PRINTED IN GREAT BRITAIN
 
-oy ~ ‘ SAN at aa > ‘ i S .
+oy ~
+‘ SAN at aa >
+‘ i S .
 
 y ae - ‘
 
@@ -37,17 +39,22 @@ i
 
 PREFACE
 
-EVERAL critics have asked to be told more about Site writer of the Tale of Genji. Unfortunately
+EVERAL critics have asked to be told more about
+Site writer of the Tale of Genji. Unfortunately
 
-little is known of Murasaki’s life save the bare facts recorded in the first appendix of Volume I. What other knowledge we possess is derived from her Diary, which will be discussed in a later volume and is meanwhile available in Mr. Doi’s translation. Reviewers have also asked for information concerning the state of literature in Japan at the time when the Tale was written. This I have supplied ; and I have further ventured upon a short discussion of Murasaki’s art and its relation to the fiction of the West.
+little is known of Murasaki’s life save the bare facts recorded in the first appendix of Volume I. What other knowledge we possess is derived from her Diary, which will be discussed in a later volume and is meanwhile available in Mr. Doi’s translation. Reviewers have also asked for information concerning the state of literature in Japan at the time when the Tale was written. This I have supplied ; and I have further ventured upon a short discussion of
+Murasaki’s art and its relation to the fiction of the West.
 
-I have been blamed for using Catholic terms to describe heathen rituals. My reason for doing so is that the outward forms of medieval Buddhism stand much nearer to Catholicism than to the paler ceremonies of the Protestant Church, and if one avoids words with specifically Catholic associations one finds oneself driven back upon the still less appropriate terminology of Anglicanism. Thus ‘ Vespers’ is a less misleading translation than ‘ Evening Service,’ though the latter is far more literal.
+I have been blamed for using Catholic terms to describe heathen rituals. My reason for doing so is that the outward forms of medieval Buddhism stand much nearer to
+Catholicism than to the paler ceremonies of the Protestant
+Church, and if one avoids words with specifically Catholic associations one finds oneself driven back upon the still less appropriate terminology of Anglicanism. Thus ‘ Vespers’ is a less misleading translation than ‘ Evening Service,’ though the latter is far more literal.
 
 Finally, I have thought it might be of interest to give a few notes concerning the transmission of the text.
 
 Volume III is finished and will appear shortly.
 
-Note on Pronunciation.—The G in ‘ Genji’ is hard, as in ‘gun.’ Vowels, as in Italian.
+Note on Pronunciation.—The G in ‘ Genji’ is hard, as in
+‘gun.’ Vowels, as in Italian.
 
 CONTENTS
 
@@ -61,7 +68,8 @@ SUMMARY OF VOL, I St gh Seg) ta ee ae oe ae
 INTRODUCTION :
 FICTION IN JAPAN PREVIOUS TO THE Tale of Genji 15
 
-THe ART OF MURAGART.- <S5 “gr Rial wor eer NOTE ON THEOTHET 95 ee. ee eee
+THe ART OF MURAGART.- <S5 “gr Rial wor eer
+NOTE ON THEOTHET 95 ee. ee eee
 
 CHAPTER
 POSE EMO EI SREB Co So 8 gs ge ee ee cela gee ee
@@ -83,9 +91,11 @@ AKASHI, LADY OF
 
 AKIKONOMU, Lapy .
 
-Aol, PRINCESS ASAGAO, PRINCESS
+Aol, PRINCESS
+ASAGAO, PRINCESS
 
-Cutyo CuHtvjo, Lapy
+Cutyo
+CuHtvjo, Lapy
 
 CHUNAGON
 EMPEROR, THE OLD
@@ -100,15 +110,18 @@ mpage
 
 JOKYODEN, LaDy
 
-Ki no Kami KOKIDEN .
+Ki no Kami
+KOKIDEN .
 
-KOREMITSU MuRASAKI
+KOREMITSU
+MuRASAKI
 
 (ALPHABETICAL)
 
 Daughter of the old recluse of Akashi.
 
-Vestal Virgin at Ise; daughter of Rokujo.
+Vestal Virgin at Ise; daughter of
+Rokujo.
 
 Genji’s first wife.
 
@@ -153,7 +166,8 @@ REIKEIDEN, PRINCESS .
 RoxkvujJO, PRINCESS .
 RyYOZEN, EMPEROR .
 
-SHONAGON SocutI No Miva, PRINCE
+SHONAGON
+SocutI No Miva, PRINCE
 
 SUYETSUMU, LADY .
 (Suyetsumuhana)
@@ -162,16 +176,19 @@ SUZAKU, EMPEROR
 
 To no Cutjo
 
-Uxon no JO (Ukon)
+Uxon no JO
+(Ukon)
 
 UTSUSEMI
 
-VILLAGE OF FALLING FLOWERS, LADY FROM THE
+VILLAGE OF FALLING
+FLOWERS, LADY FROM THE
 
 Younger sister of K6kiden.
 Maid to Fujitsubo.
 
-Lady-in-waiting at the Old Emperor’s Court.
+Lady-in-waiting at the Old Emperor’s
+Court.
 
 Niece of K6kiden.
 
@@ -185,15 +202,18 @@ Genji’s half-brother.
 
 Daughter of Prince Hitachi; the red-nosed lady.
 
-Genji’s half-brother ; successor to the Old Emperor.
+Genji’s half-brother ; successor to the
+Old Emperor.
 
 Brother of Genji’s first wife, Lady Aoi.
 
 Faithful retainer to Genji; brother of Ki no Kami.
 
-Wife of Iyo no Suke. Courted by Genji.
+Wife of Iyo no Suke. Courted by
+Genji.
 
-Sister of Reikeiden ; protected by Genji.
+Sister of Reikeiden ; protected by
+Genji.
 
 *qIOYS IOJ THNZOIOYO [[eO I SUINJOA sty} UI WOT M x *peays snyezns ur roredwq souoseg 9=‘(s,1fueg AT[eor
 
@@ -208,7 +228,11 @@ Peers Grete he A Ty
 
 (pao a pe oo tt
 
-*sollqoI WoOOS ynq ‘ourry e roy r0o10odurq St OyM ‘nyeznsS JO sm ‘(roqysnep YzXIS) *(rayy8nep 4sSepTe) 1 OAINNZONOGO NACIMO
+*sollqoI WoOOS
+ynq ‘ourry e roy r0o10odurq
+St OyM ‘nyeznsS JO sm
+‘(roqysnep YzXIS) *(rayy8nep 4sSepTe)
+1 OAINNZONOGO NACIMO
 | |
 |
 
@@ -235,51 +259,66 @@ SUMMARY OF VOLUME ONE
 
 mother dies soon after his birth. At the age of twelve
 
-he is affianced to Lady Aoi, the daughter of the Minister of the Left ; but she is older than he is, and looks down upon him asa mere schoolboy. Years go by and they are still upon indifferent terms. Meanwhile Genji falls in love with Lady Rokuj6o, a widow eight years older than himself. She is passionately jealous of his wife (whom, however, Genji hardly ever sees) and relations with her become very difficult. Genji turns for consolation to Utsusemi, wife of a provincial governor: to Yiigao, a discarded mistress of his great friend T6 no Chij6: to the fantastic Lady Suyetsumuhana, the ‘lady with the red nose.’ Utsusemi is carried away to the provinces by her husband; Yitgao dies, withered by the virulence of Rokujé’s jealousy. Meanwhile Genji manages to establish better terms with his wife, Aoi, only to lose her through the operation of the same baleful force that had destroyed Yigao. Since his childhood Genji has had a passionate admiration for Lady Fujitsubo, his father’s second wife and therefore his own stepmother. He has a son by her which is believed by the world to be the Emperor’s child.
+he is affianced to Lady Aoi, the daughter of the
+Minister of the Left ; but she is older than he is, and looks down upon him asa mere schoolboy. Years go by and they are still upon indifferent terms. Meanwhile Genji falls in love with Lady Rokuj6o, a widow eight years older than himself. She is passionately jealous of his wife (whom, however, Genji hardly ever sees) and relations with her become very difficult. Genji turns for consolation to
+Utsusemi, wife of a provincial governor: to Yiigao, a discarded mistress of his great friend T6 no Chij6: to the fantastic Lady Suyetsumuhana, the ‘lady with the red nose.’ Utsusemi is carried away to the provinces by her husband; Yitgao dies, withered by the virulence of
+Rokujé’s jealousy. Meanwhile Genji manages to establish better terms with his wife, Aoi, only to lose her through the operation of the same baleful force that had destroyed
+Yigao. Since his childhood Genji has had a passionate admiration for Lady Fujitsubo, his father’s second wife and therefore his own stepmother. He has a son by her which is believed by the world to be the Emperor’s child.
 Had this misdemeanour became known, Genji’s enemies, led by Lady Kokiden who had been his mother’s rival, would have had an ample pretext for driving him away from Court. As it is, the actual cause of Genji’s banishment (recounted in Vol. II) is his intrigue with
 
 aes is an illegitimate son of the Emperor; his
 
 14 THE SACRED TREE
 
-Oborozukiyo, a much younger sister of his enemy, Lady Kokiden.
+Oborozukiyo, a much younger sister of his enemy, Lady
+Kokiden.
 
-At the end of Vol. I, Genji marries, en secondes noces, Lady Murasaki, a niece of Fujitsubo, whom he had some years before taken into his house and adopted.
+At the end of Vol. I, Genji marries, en secondes noces,
+Lady Murasaki, a niece of Fujitsubo, whom he had some years before taken into his house and adopted.
 
 INTRODUCTION
 
-FICTION IN JAPAN PREVIOUS TO “THE TALE OF GENJI”
+FICTION IN JAPAN PREVIOUS
+TO “THE TALE OF GENJI”
 
 HE Tale of Genjt was probably written about
 
 IOOI-I0I5 A.D. Weknow the titles of a good many
 
-earlier stories and romances. About a dozen are mentioned in the Tale itself. But only three actual works of fiction survive, The Bamboo-cutter, The Hollow Tree (‘Utsubo’), and the Room Below Stairs (‘ Ochikubo’).
+earlier stories and romances. About a dozen are mentioned in the Tale itself. But only three actual works of fiction survive, The Bamboo-cutter, The Hollow Tree
+(‘Utsubo’), and the Room Below Stairs (‘ Ochikubo’).
 Besides these there are a few works which, though belonging to a rather different category, throw some light on the development of fiction and will be mentioned in due course.
 
 The Bamboo-cutter dates from about 860-870. It is a _ harmless little fairy-story. An old peasant finds a minute child in a bamboo-stem. She grows up into a woman of surpassing beauty, is courted by numerous lovers to whom she sets a series of grotesque tasks which they entirely fail to perform. Finally celestial messengers arrive and carry her away to the sky.
 
-The Hollow Tree cannot be much earlier than 980. No doubt in this interval of more than a hundred years much was written that is now lost. But it cannot be said that The Hollow Tree shows much sign of progress. As it exists to-day it is a very long book—more than _ half as long as Genji. But it is not quite certain whether, of the fourteen chapters which we now possess, any but
+The Hollow Tree cannot be much earlier than 980. No doubt in this interval of more than a hundred years much was written that is now lost. But it cannot be said that
+The Hollow Tree shows much sign of progress. As it exists to-day it is a very long book—more than _ half as long as Genji. But it is not quite certain whether, of the fourteen chapters which we now possess, any but
 
 16 THE SACRED TREE
 
 the first (called Toshikage) is really earlier than Genji.
-Toshikage is the story of a man who on the way from Japan to China, regardless of geographical probabilities, gets wrecked ‘on the coast of Persia.’ In this country he falls in with supernatural beings from whom he obtains thirty miraculous zitherns and the knowledge of enchanted tunes. After a distinguished career on the Continent he returns to Japan with ten zitherns which he distributes among the grandees of the Court, keeping one for his small daughter, to whom alone he teaches the marvellous Persian tunes. He and his wife die, the daughter marries unhappily and is finally left with no possessions save the marvellous zithern and a little son of twelve. They take refuge in a hollow tree, but soon discover to their consternation that their new home is the den of a bear who, returning from his day’s hunting, is about to devour them, when the little boy makes a speech of several pages. The bear is so much moved that, far from molesting the intruders, it puts the hollow tree at their disposition and trots off to look for another home. Finally the wicked husband repents, takes back the wife and child whom he had deserted and all ends happily. The child embarks upon its career as an infant prodigy and at the age of eighteen takes part victoriously in a musical competition at Court.
+Toshikage is the story of a man who on the way from
+Japan to China, regardless of geographical probabilities, gets wrecked ‘on the coast of Persia.’ In this country he falls in with supernatural beings from whom he obtains thirty miraculous zitherns and the knowledge of enchanted tunes. After a distinguished career on the Continent he returns to Japan with ten zitherns which he distributes among the grandees of the Court, keeping one for his small daughter, to whom alone he teaches the marvellous Persian tunes. He and his wife die, the daughter marries unhappily and is finally left with no possessions save the marvellous zithern and a little son of twelve. They take refuge in a hollow tree, but soon discover to their consternation that their new home is the den of a bear who, returning from his day’s hunting, is about to devour them, when the little boy makes a speech of several pages. The bear is so much moved that, far from molesting the intruders, it puts the hollow tree at their disposition and trots off to look for another home. Finally the wicked husband repents, takes back the wife and child whom he had deserted and all ends happily. The child embarks upon its career as an infant prodigy and at the age of eighteen takes part victoriously in a musical competition at Court.
 
-The remaining chapters deal chiefly with the rivalry of this young musician and other courtiers for the hand of the Prime Minister’s daughter. They possess a certain historical interest as pictures of Court life, but are longwinded and boring to an almost unbelievable degree. Even Toshikage (the first chapter), which, when summarized, may sound mildly entertaining, is for the most part unendurably silly.
+The remaining chapters deal chiefly with the rivalry of this young musician and other courtiers for the hand of the Prime Minister’s daughter. They possess a certain historical interest as pictures of Court life, but are longwinded and boring to an almost unbelievable degree. Even
+Toshikage (the first chapter), which, when summarized, may sound mildly entertaining, is for the most part unendurably silly.
 
-A little later, but not very far removed in date, is the Room Below Stairs. It is a feebly sentimental story about
+A little later, but not very far removed in date, is the
+Room Below Stairs. It is a feebly sentimental story about
 
 INTRODUCTION a7
 
-an ill-used step-child, somewhat in the manner of the edifying stories told in the Fairchild Family, but wholly lacking in the occasional felicities which spring unexpectedly from Mrs. Sherwood’s pen. It is, however, a short book (only about 200 pages) and that is the best that can be said for it.
+an ill-used step-child, somewhat in the manner of the edifying stories told in the Fairchild Family, but wholly lacking in the occasional felicities which spring unexpectedly from Mrs. Sherwood’s pen. It is, however, a short book
+(only about 200 pages) and that is the best that can be said for it.
 
 In none of these works is there any ability or desire to portray character. That is not in itself fatal to a work of fiction. The Avabian Nights are without it, and it exists only in the most rudimentary form in Defoe. But if this resource be neglected, something must take its place.
-There must be a fertility of narrative invention (as in Near Eastern fiction) or the building up of effect by sequences of actual word-texture (as in Virginia Woolf). Otherwise not literature but mere perfunctory anecdote will result, as has indeed happened in the case of Gemy1’s predecessors.
+There must be a fertility of narrative invention (as in Near
+Eastern fiction) or the building up of effect by sequences of actual word-texture (as in Virginia Woolf). Otherwise not literature but mere perfunctory anecdote will result, as has indeed happened in the case of Gemy1’s predecessors.
 
 Now Murasaki herself has every quality which these earliers writers lack. She exploits character, in a very restrained way, it is true, but with an unerring instinct how to produce the greatest effect with the least possible display. And to this she adds not only an astonishing capacity for invention, but also a beauty of actual diction unsurpassed by any long novel in the world. For none of these qualities was she indebted in any way to such of her predecessors as survive. Concerning lost works it is useless to speculate.
 
-I have said that besides the three early stories there are _ other prose works which have some bearing on the history of Japanese fiction. To begin with there are the Tales of Ise, written somewhere about 890 A.D. They consist of 125 short paragraphs (often only two or three lines) containing little poems and a description of the circumstances under which they were written. They appear to concern the love-adventures of a single person, but are quite
+I have said that besides the three early stories there are _ other prose works which have some bearing on the history of Japanese fiction. To begin with there are the Tales of
+Ise, written somewhere about 890 A.D. They consist of 125 short paragraphs (often only two or three lines) containing little poems and a description of the circumstances under which they were written. They appear to concern the love-adventures of a single person, but are quite
 
 2
 
@@ -292,7 +331,8 @@ in my Japanese Poetry. The Yamato Tales, about half a century later, also centre
 We now come to the one book which, though it is not a work of fiction and though it lacks the qualities of deliberate art which make Genji so astonishing, at least seems to move in the same world of thought and feeling.
 This is the Gossamer Diary (‘ Kagero Nikki’).
 
-The writer was mistress of the great statesman Fujiwara no Kane-iye (929-999). By him she had a son called Michitsuna, and her name not being recorded she is known to history as ‘ Michitsuna’s mother.’ He made her acquaintance in 954 and Michitsuna was born the year after. But Kane-iye already had a wife, a legitimate family and numerous mistresses. Lady Gossamer (as we will for convenience call the writer of the Diary) could not expect undivided attention. This was a fact that she took years to recognize,-and when the diary closes (in the twentieth year of their liaison !) she had indeed recognized her position, but was still as far from accepting it as at the start.
+The writer was mistress of the great statesman Fujiwara no Kane-iye (929-999). By him she had a son called
+Michitsuna, and her name not being recorded she is known to history as ‘ Michitsuna’s mother.’ He made her acquaintance in 954 and Michitsuna was born the year after. But Kane-iye already had a wife, a legitimate family and numerous mistresses. Lady Gossamer (as we will for convenience call the writer of the Diary) could not expect undivided attention. This was a fact that she took years to recognize,-and when the diary closes (in the twentieth year of their liaison !) she had indeed recognized her position, but was still as far from accepting it as at the start.
 
 The record begins in 954, the year in which they met.
 “For twenty days he has not been here at all.’ ‘ This month he has written only twice. ...’ Such entries are frequent from the beginning. Her grievance grew and grew. It became her whole life. When he did not come, she wept; when he came, she wept because he had not come sooner. She was immersed in perpetual devotions ; while he, like our own eighteenth-century bucks whom in every particular he so strongly resembled, only turned religious when he was ill. Often he found her kneeling before an image of Buddha, lost in prayer; and one day, suddenly infuriated by this dismal reception, he kicked
@@ -306,21 +346,27 @@ over her incense-bowl and, snatching the rosary from her hands, flung it across 
 She was incurably sentimental. Never for an instant could she recognize that time must bring changes, and after ten years she was still expecting him to court her with the ardour of arvishi toki, ‘ the times that were.’
 
 One night when she is awaiting him she lights the candles.
-No! She will let him find her in the dark, as in those old days when their love was still a secret escapade. She puts the candles out and, hearing him fumbling at the entry, cries Koko ni! (Here!) and stretches out her hand as she had often done before. But to-night he is in no mood for hide-and-seek. “What game is this?’ he cries angrily, ‘light the candles at once. I cannot see my way into the room.’ Then he asks if they can find him a snack of something to eat ; he has had no supper. He eats his fish in silence, then says that he has had a tiring day; yawns, and falls asleep. At dawn his sons, the children of her rival, come to fetch him, and he calls her to the window to ‘look what fine young fellows they have grown.’
+No! She will let him find her in the dark, as in those old days when their love was still a secret escapade. She puts the candles out and, hearing him fumbling at the entry, cries
+Koko ni! (Here!) and stretches out her hand as she had often done before. But to-night he is in no mood for hide-and-seek. “What game is this?’ he cries angrily,
+‘light the candles at once. I cannot see my way into the room.’ Then he asks if they can find him a snack of something to eat ; he has had no supper. He eats his fish in silence, then says that he has had a tiring day; yawns, and falls asleep. At dawn his sons, the children of her rival, come to fetch him, and he calls her to the window to ‘look what fine young fellows they have grown.’
 
-His visits become more and more infrequent. She is desperately unhappy, talks of suicide, threatens to become a nun and on more than one occasion actually instals herself in a nunnery, but always allows herself to be ‘rescued’ at the last minute. The second flight was to a temple at Narutaki. Here she remained for many months in a state of the greatest agitation; but she did not take her vows, and in the end allowed herself to be fetched
+His visits become more and more infrequent. She is desperately unhappy, talks of suicide, threatens to become a nun and on more than one occasion actually instals herself in a nunnery, but always allows herself to be
+‘rescued’ at the last minute. The second flight was to a temple at Narutaki. Here she remained for many months in a state of the greatest agitation; but she did not take her vows, and in the end allowed herself to be fetched
 
 20 THE SACRED TREE
 
 quietly away by Kane-iye and her son Michitsuna, now a boy in his ’teens.
 
 It was at this moment that she actually began the composition of the Diary, the first part of which is not a dayto-day record but an autobiographical fragment composed many years later than the events which it records. But henceforward the book has all the character of a diary and is indeed very minute ; scarcely a shower passes unrecorded.
-A new phase in the story begins with the adoption by Lady Gossamer of a little orphan girl aged twelve, a child of her lover Kane-iye by a woman whom years ago he had seduced and immediately abandoned. The child grows up and is ultimately courted by the head of the office in which Lady Gossamer’s son Michitsuna is now working. Kane-iye gives his consent to the match ; Lady Gossamer hears stories to the young man’s discredit, foresees for her adopted daughter a life all too like her own and opposes the plan.
+A new phase in the story begins with the adoption by Lady
+Gossamer of a little orphan girl aged twelve, a child of her lover Kane-iye by a woman whom years ago he had seduced and immediately abandoned. The child grows up and is ultimately courted by the head of the office in which Lady
+Gossamer’s son Michitsuna is now working. Kane-iye gives his consent to the match ; Lady Gossamer hears stories to the young man’s discredit, foresees for her adopted daughter a life all too like her own and opposes the plan.
 
 Here (in 974 A.D., twenty years after she first met Kane-iye) the Diary ends abruptly.
 
 Publication in our sense of the word did not of course exist in those days. But no doubt a few copies of the book were made for those who were likely to be interested.
-Kane-iye himself, who lived on for another twenty-five years, surely possessed one. Now it was in the family of Kane-iye’s legitimate son Michinaga ' that Murasaki, the authoress of the Tale of Genji, served as lady-in-waiting, and we know from Murasaki’s diary that this Michinaga fell in love with her and courted her. It is more than probable that Michinaga had inherited a copy of the Gossamer Diary from Kane-iye and in that case it is also very probable that he showed it to Murasaki. This much at any rate is certain, that we find in the Gossamer Diary an anticipation of just those characteristics which mark
+Kane-iye himself, who lived on for another twenty-five years, surely possessed one. Now it was in the family of Kane-iye’s legitimate son Michinaga ' that Murasaki, the authoress of the Tale of Genji, served as lady-in-waiting, and we know from Murasaki’s diary that this Michinaga fell in love with her and courted her. It is more than probable that Michinaga had inherited a copy of the
+Gossamer Diary from Kane-iye and in that case it is also very probable that he showed it to Murasaki. This much at any rate is certain, that we find in the Gossamer Diary an anticipation of just those characteristics which mark
 
 tT 966-1027 A.D,
 
@@ -333,7 +379,9 @@ And when to-morrow comes, it is to be the day after.
 Of course I do not believe him; yet each.time that this happens I begin imagining that he has repented,—that all has come right again. So day after day goes by.
 
 ‘At last I am certain. He does not intend to come.
-I did not think that about unhappiness I had anything fresh to learn ; I confess that never before have I endured such torture as in these last days. Hour after hour the same wretched thoughts chase through my brain. Shall I be able to endure it much longer? I have tried to pray ; but no prayer forms itself in my mind, save the wish that I were dead.
+I did not think that about unhappiness I had anything fresh to learn ; I confess that never before have I endured such torture as in these last days. Hour after hour the same wretched thoughts chase through my brain. Shall
+I be able to endure it much longer? I have tried to pray ; but no prayer forms itself in my mind, save the wish that
+I were dead.
 
 ‘But there is this lovely creature (her son Michitsuna) to think of. If only he were a little older and I could see him married to some girl whom I trusted, then I would indeed be glad to die. But as it is how can I leave him to shift for himself,—to wander perhaps from house to house ?
 No, that is too horrible. I must not die.
@@ -368,7 +416,9 @@ inexplicable! No allusion to the fact that he has transferred his affections to 
 In any case, as every one tells me, it is no use just sitting and watching him slip away from me as one might watch the light fade out of the evening sky. ‘‘ Go away, pay a visit somewhere or other,”’ they say to me. I have thought about nothing else day or night but this hideous business.
 The weather is very hot. But it is no use going on talking about what I am going todo. This time my mind is made up. Iam going to Ishiyama for ten days.
 
-‘TI decided to tell no one, not even my brothers, and stole from the house very secretly, just before dawn. Once outside, I began to run as fast as I could. I had almost reached the Kamo River when some of my women came rushing after me laden with all sorts of stuff. How they discovered that I had fled and that this was the direction I had taken, I still do not know. The setting moon was ‘shining very brightly and we might easily have been recognized ; but we met no one. When we came to the
+‘TI decided to tell no one, not even my brothers, and stole from the house very secretly, just before dawn. Once outside, I began to run as fast as I could. I had almost reached the Kamo River when some of my women came rushing after me laden with all sorts of stuff. How they discovered that I had fled and that this was the direction
+I had taken, I still do not know. The setting moon was
+‘shining very brightly and we might easily have been recognized ; but we met no one. When we came to the
 
 t An uncle of Kane-iye’s.
 
@@ -393,8 +443,10 @@ It was in fact the retired governor of Wakasa coming back from his province. Soo
 INTRODUCTION 25
 
 through my heart like a knife. It seemed to me that the drivers took the waggons as close as they could to where we had spread our mats. While they were passing us, not only the servants who were at the back of the coaches but even the drivers and grooms behaved disgracefully, making such remarks as I had never heard before. My ladies showed great spirit, hastily moving our belongings as far from the roadside as they could and calling out:
-“‘ This is a public highway, isn’t it? We have just as good a right to be here as you!’’ What an odious scene to be mixed up with! As soon as they were well out of sight we pressed on again, and were soon passing through the Osaka gate. I reached the quay at Uchide ! more dead than alive. My people whom I had sent on ahead had gathered long bulrushes and built for me a kind of shelter or cabin on the deck. I crept on board and lay down, scarcely noticing whether we had the boat to ourselves or not.
-Soon we were far out upon the lake. During the voyage, as we drew further and further from the City, I felt a loneliness, an anguish, an utter helplessness impossible to describe. It was well after the Hour of the Monkey (i.e. about 5 p.m.) that we reached the temple.
+“‘ This is a public highway, isn’t it? We have just as good a right to be here as you!’’ What an odious scene to be mixed up with! As soon as they were well out of sight we pressed on again, and were soon passing through the
+Osaka gate. I reached the quay at Uchide ! more dead than alive. My people whom I had sent on ahead had gathered long bulrushes and built for me a kind of shelter or cabin on the deck. I crept on board and lay down, scarcely noticing whether we had the boat to ourselves or not.
+Soon we were far out upon the lake. During the voyage, as we drew further and further from the City, I felt a loneliness, an anguish, an utter helplessness impossible to describe. It was well after the Hour of the Monkey
+(i.e. about 5 p.m.) that we reached the temple.
 
 ‘As soon as I had taken a bath, I went and lay down.
 Again I began trying to make up my mind what I should do, and for several hours I lay tossing from side to side, unable to get any rest. At dusk I washed again and went into the Chapel.
@@ -406,7 +458,8 @@ The Chapel stood high, and below it was what seemed like a precipitous ravine; i
 
 26 THE SACRED TREE
 
-steep banks on either side were overgrown with tall trees, so that the place was very closed-in and dark. The moon was some twenty days old and having risen late in the night was now shining with extraordinary brilliance. Here and there the moonlight pierced through the trees, making sudden patches of brightness ; there was one such just at the foot of the cliff. Looking straight below me I could see what appeared to be a vast lake, but was indeed only a small drinking-pool. I went on to a balcony and leant over the railing. Among the grass on the steep bank far below me I could see something white appearing and disappearing, and at the same time there was a curious, rustling sound. I asked what it was and was told that these were deer. I was wondering why I had not heard them cry as one generally does, when suddenly from the direction of quite a different valley there came a faint weak sound like the wailing of a new-born child. Surely it must be a young doe crying a great way off? At first I thought that I was imagining the sound ; but presently it became unmistakable. .
+steep banks on either side were overgrown with tall trees, so that the place was very closed-in and dark. The moon was some twenty days old and having risen late in the night was now shining with extraordinary brilliance. Here and there the moonlight pierced through the trees, making sudden patches of brightness ; there was one such just at the foot of the cliff. Looking straight below me I could see what appeared to be a vast lake, but was indeed only a small drinking-pool. I went on to a balcony and leant over the railing. Among the grass on the steep bank far below me I could see something white appearing and disappearing, and at the same time there was a curious, rustling sound. I asked what it was and was told that these were deer. I was wondering why I had not heard them cry as one generally does, when suddenly from the direction of quite a different valley there came a faint weak sound like the wailing of a new-born child. Surely it must be a young doe crying a great way off? At first
+I thought that I was imagining the sound ; but presently it became unmistakable. .
 
 ‘T was lost in prayer and knew nothing of what was going on around me, when a hideous yelling, seeming to come from the far side of the hills at which I had been looking, broke in upon my prayers. It was a peasant chasing some one off his land. Never have I heard a voice more pitiless, more ferocious. If such sounds as that proved to be common happenings in this place, I knew that I should not hold out very long and, utterly shattered, I sat for a while trying to recover my composure. At last I heard a sound of chanting in the temple ; the monks had begun to sing the goya,s and I left the chapel. Feeling very weak, I again took a bath. It was beginning to grow light, and looking about me I saw that a heavy night-mist was
 
@@ -453,9 +506,11 @@ t Kane-iye, 2 Diaries of Court Ladies, 1920.
 
 THE ART OF MURASAKI
 
-Most critics have agreed that the book is a remarkable one and that Murasaki is a writer of considerable talent ; but few have dealt with the points that seem to me fundamental. No one has discussed, in anything but the most shadowy way, the all-important question of how she has turned to account the particular elements in story-telling which she has chosen to exploit. The work, it is true, is a translation, and this fact prevents discussion of Murasaki as a poet, as an actual handler of words. But it has for long been customary to criticize Russian novels as though Mrs. Garnett’s translation were the original ; nor is there any harm in doing so, provided actual questions of style are set aside.
+Most critics have agreed that the book is a remarkable one and that Murasaki is a writer of considerable talent ; but few have dealt with the points that seem to me fundamental. No one has discussed, in anything but the most shadowy way, the all-important question of how she has turned to account the particular elements in story-telling which she has chosen to exploit. The work, it is true, is a translation, and this fact prevents discussion of
+Murasaki as a poet, as an actual handler of words. But it has for long been customary to criticize Russian novels as though Mrs. Garnett’s translation were the original ; nor is there any harm in doing so, provided actual questions of style are set aside.
 
-One reviewer did indeed analyse the nature of Murasaki’s achievement to the extent of classifying her as ‘ psychological’ and in this respect he even went so far as to class her with Marcel Proust. Now it is clear that, if we contrast Genjt with such fiction as does not exploit the ramifications of the human mind at all (the Avabian Nights or Mother Goose), it appears to be ‘ psychological.’ But if we go on to compare it with Stendhal, with Tolstoy, with Proust, the Tale of Genji appears by contrast to possess little more psychological complication than a Grimm’s fairy tale. ;
+One reviewer did indeed analyse the nature of Murasaki’s achievement to the extent of classifying her as ‘ psychological’ and in this respect he even went so far as to class her with Marcel Proust. Now it is clear that, if we contrast Genjt with such fiction as does not exploit the ramifications of the human mind at all (the Avabian Nights or Mother Goose), it appears to be ‘ psychological.’ But if we go on to compare it with Stendhal, with Tolstoy, with
+Proust, the Tale of Genji appears by contrast to possess little more psychological complication than a Grimm’s fairy tale. ;
 
 Yet it does for a very definite reason belong more to the category which includes Proust, than to the category which includes Grimm. Murasaki, like the novelist of to-day, is not principally interested in the events of the story, but rather in the effect which these events may have upon the minds of her characters. Such books as hers it is convenient, I think, to call ‘novels,’ while 1eserving for other works of fiction the name ‘story’
 
@@ -466,7 +521,8 @@ INTRODUCTION 31
 
 or ai ance.’ She is ‘modern’ again owing to the
 
-accident that medieval Buddhism possessed certain psychological conceptions which happen to be current in Europe to-day. The idea that human personality is built up of different layers which may act in conflict, that an emotion may exist in the fullest intensity and yet be unperceived by the person in whom it is at work—such conceptions were commonplaces in ancient Japan. They give to Murasaki’s work a certain rather fallacious air of modernity. But it is not psychological elements such as these that Murasaki is principally exploiting. She is, I think, obtaining her effects by means which are so unfamiliar to European readers (though they have, in varying degrees, often been exploited in the West) that while they work as they were intended to do and produce aesthetic pleasure, the reader is quite unconscious how this pleasure arose.
+accident that medieval Buddhism possessed certain psychological conceptions which happen to be current in Europe to-day. The idea that human personality is built up of different layers which may act in conflict, that an emotion may exist in the fullest intensity and yet be unperceived by the person in whom it is at work—such conceptions were commonplaces in ancient Japan. They give to Murasaki’s work a certain rather fallacious air of modernity. But it is not psychological elements such as these that Murasaki is principally exploiting. She is,
+I think, obtaining her effects by means which are so unfamiliar to European readers (though they have, in varying degrees, often been exploited in the West) that while they work as they were intended to do and produce aesthetic pleasure, the reader is quite unconscious how this pleasure arose.
 
 What then are the essential characteristics of Murasaki’s art? Foremost, I think, is the way in which she handles the whole course of narrative as a series of contrasted effects. Examine the relation of Chapter VIII (The Feast of the Flowers) to its environment. The effect of these subtly-chosen successions is more like that of music (of the movements, say, in a Mozart symphony) than anything that we are familiar with in European fiction. True, at the time when the criticisms to which I refer were made only one volume of the work had been translated ; but the quality which I have mentioned is, I should have supposed, abundantly illustrated in the first chapters. That to one critic the Tale of Genji should have appeared to be memoirs—a realistic record of accidental happenings rather than a novel—is to me utterly incomprehensible. But the first painted makimonos that were brought to Europe created the same impression. They were regarded merely as a
 
@@ -494,10 +550,13 @@ This sense of reality with which she invests her narrative is not the result of 
 
 INTRODUCTION 33
 
-not the outcome of those clever pieces of small observation by which the modern novelist strives to attain the same effect. Still less is it due to solid character building ; for Murasaki’s characters are mere embodiments of some dominant characteristic; Genji’s father is easy-going;
+not the outcome of those clever pieces of small observation by which the modern novelist strives to attain the same effect. Still less is it due to solid character building ; for
+Murasaki’s characters are mere embodiments of some dominant characteristic; Genji’s father is easy-going;
 Aoi, proud; Murasaki, long-suffering ; Oborozukiyo, lightheaded. This sense of reality is due rather, I think, to a narrative gift of a kind that is absolutely extinct in Europe.
 To analyse such a gift would require pages of quotation.
-What does it in the last resort consist in, save a preeminent capacity for saying the most relevant things in the most effective order? Yet, simple as this sounds, I believe that in it rests, unperceived by the eye of the Western critic, more than half the secret of Murasaki’s art. Her construction is in fact classical; elegance, symmetry, restraint—these are the qualities which she can set in the scales against the interesting irregularities of European fiction. That such qualities should not be easily recognized in the West is but natural; for here the novel has always been Gothic through and through.
+What does it in the last resort consist in, save a preeminent capacity for saying the most relevant things in the most effective order? Yet, simple as this sounds, I believe that in it rests, unperceived by the eye of the
+Western critic, more than half the secret of Murasaki’s art. Her construction is in fact classical; elegance, symmetry, restraint—these are the qualities which she can set in the scales against the interesting irregularities of
+European fiction. That such qualities should not be easily recognized in the West is but natural; for here the novel has always been Gothic through and through.
 
 NOTE ON THE TEXT
 
@@ -505,12 +564,15 @@ THE MEDIEVAL MANUSCRIPTS
 
 In the Middle Ages (from the thirteenth to the seventeenth centuries) the MSS. of Genji were divided into two groups.
 (1) Those which were founded on the copy made for Fujiwara no Sadaiye about the middle of the thirteenth century.
-His was known as the Blue Cover Copy and is the basis of all printed editions * down to the present day. (2) Those which were founded on the copy made for Minamoto no Mitsuyuki early in the thirteenth century. His was known as the Kochi Copy, owing to the fact that he was Governor of Kochi. At first the more popular of the two, it was afterwards almost entirely disregarded.
+His was known as the Blue Cover Copy and is the basis of all printed editions * down to the present day. (2) Those which were founded on the copy made for Minamoto no
+Mitsuyuki early in the thirteenth century. His was known as the Kochi Copy, owing to the fact that he was Governor of Kochi. At first the more popular of the two, it was afterwards almost entirely disregarded.
 
 EXISTING MANUSCRIPTS
 
 The earliest existing Genji manuscript is a series of rolls illustrating some of the later chapters of the Tale. They are attributed to Tosa no Takayoshi (early twelfth century).
-Then comes a manuscript of Chapter xxiv (The Tide-Gauge), which is supposed to be in the handwriting of Fujiwara no Sadaiye and therefore to date from the first half of the thirteenth century. The earliest complete manuscript is the Hirase Copy, which is in private possession at Osaka. It was made during the years 1309-1311 and
+Then comes a manuscript of Chapter xxiv (The Tide-
+Gauge), which is supposed to be in the handwriting of
+Fujiwara no Sadaiye and therefore to date from the first half of the thirteenth century. The earliest complete manuscript is the Hirase Copy, which is in private possession at Osaka. It was made during the years 1309-1311 and
 
 t The earliest printed edition known to me is that of 1650, of which there is a copy in the British Museum, I imagine this to be the editio
 
@@ -525,13 +587,15 @@ THE SACRED
 
 THE SACRED TREE
 
-CHAPTER X THE SACRED TREE
+CHAPTER X
+THE SACRED TREE
 
 S the time for her daughter’s departure came near,
 
 Lady Rokuj6 fell into utter despair. It had at first
 
-been generally supposed that the death of the lady at the Great Hall would put an end to all her troubles and the attendants who waited upon her at the Palace-in-the Fields were agog with excitement. But their expectations remained unfulfilled. Not a word came from Genji, and this unprecedented treatment on his part finally convinced her that something! had indeed happened which it was impossible for him to forgive. She strove to cast out all thought of him from her heart so that when the time came she might set out upon her journey without misgiving or regret. For a parent to accompany her daughter on such an occasion was in the highest degree unusual ; but in this case the Virgin’s extreme youth was a convenient excuse, and Rokujé put it about that as the child still needed surveillance she had decided to quit the temporal world in her daughter’s company. Even after all that had happened the prospect of parting with her forever was extremely painful to Genji, and as the day drew near he again began to send her letters full of tenderness and solicitude. But he did not propose a meeting, and she
+been generally supposed that the death of the lady at the Great Hall would put an end to all her troubles and the attendants who waited upon her at the Palace-in-the
+Fields were agog with excitement. But their expectations remained unfulfilled. Not a word came from Genji, and this unprecedented treatment on his part finally convinced her that something! had indeed happened which it was impossible for him to forgive. She strove to cast out all thought of him from her heart so that when the time came she might set out upon her journey without misgiving or regret. For a parent to accompany her daughter on such an occasion was in the highest degree unusual ; but in this case the Virgin’s extreme youth was a convenient excuse, and Rokujé put it about that as the child still needed surveillance she had decided to quit the temporal world in her daughter’s company. Even after all that had happened the prospect of parting with her forever was extremely painful to Genji, and as the day drew near he again began to send her letters full of tenderness and solicitude. But he did not propose a meeting, and she
 
 t Rokujd was still uncertain whether it was her jealousy that had killed Yigao.
 
@@ -547,8 +611,11 @@ The autumn flowers were fading ; along the reeds by the river the shrill voices 
 
 42 THE SACRED TREE
 
-to the place where she had told him he would find her (a room in the northern outbuilding) and sent in a long message contrasting his present quiet and serious existence with his now discarded frivolities. She in return replied with a message, but did not suggest that they should meet.
-This angered him. ‘ You do not seem to realize,’ he said, ‘that such excursions as this are now no part of my ordinary existence and can only be arranged with the greatest difficulty. I had hoped that instead of keeping me beyond the pale, you would hasten to relieve all the anxiety that I have had concerning you in the long months since we met.’ To this appeal were added the protests of her waiting-ladies who were scandalized at the idea of Prince Genji being left waiting outside the house. At first she pleaded the impossibility of receiving a guest in surroundings so cramped and wretched, her duty towards her daughter at this critical hour, the undesirability of such an interview just on the eve of her permanent departure.
+to the place where she had told him he would find her
+(a room in the northern outbuilding) and sent in a long message contrasting his present quiet and serious existence with his now discarded frivolities. She in return replied with a message, but did not suggest that they should meet.
+This angered him. ‘ You do not seem to realize,’ he said,
+‘that such excursions as this are now no part of my ordinary existence and can only be arranged with the greatest difficulty. I had hoped that instead of keeping me beyond the pale, you would hasten to relieve all the anxiety that I have had concerning you in the long months since we met.’ To this appeal were added the protests of her waiting-ladies who were scandalized at the idea of
+Prince Genji being left waiting outside the house. At first she pleaded the impossibility of receiving a guest in surroundings so cramped and wretched, her duty towards her daughter at this critical hour, the undesirability of such an interview just on the eve of her permanent departure.
 But though the prospect of facing him filled her with unspeakable depression, she had not the heart to treat him unkindly, and at last, looking very grave, with sighs and hesitation at every step she came forward to meet him.
 “I presume that here one is allowed no further than the verandah,’ he said, and mounting the narrow bamboo platform that surrounded the building he took his seat there. An evening moon had risen and as she saw him moving in its gentle light she knew that all this while she had not been wrong; he was indeed more lovely, more enticing than anyone in the world beside. He began trying to explain why it was that for so many months on end he had not been able to visit her; but hé soon got into a tangle, and feeling suddenly embarrassed he plucked a spray from the Sacred Tree t which grew outside
 
@@ -574,7 +641,8 @@ A cold wind was blowing. The pine-crickets in neighbouring trees were whispering
 
 THE SACRED TREE 45
 
-already is this autumn parting ; add not your dismal song, O pine-crickets of the moor.’ He knew that it was his neglect that had forced this parting upon them. But now it was too late to make amends. Full of useless regrets, while the grey light of morning spread over the sky, he journeyed back disconsolately to the town, through meadows deep in dew. As she watched him go she could no longer restrain herself, and at the thought that she had lost him forever broke into a fit of reckless weeping. Her gentlewomen, who on the evening before caught a fleeting glimpse of him in the moonlight, enjoyed next morning the excitement of detecting in their mistress’s room a lingering fragrance of the princely scent which he had carried. It may well be imagined that they at any rate were far from condemning the crime to which she had been accessory. ‘It would have to be a marvellous journey indeed that I was going to take, before I could bring myself to part from such a one as this young prince!’ So one of the ladies exclaimed ; and at the thought that they had seen him for the last time all were on the verge of tears.
+already is this autumn parting ; add not your dismal song,
+O pine-crickets of the moor.’ He knew that it was his neglect that had forced this parting upon them. But now it was too late to make amends. Full of useless regrets, while the grey light of morning spread over the sky, he journeyed back disconsolately to the town, through meadows deep in dew. As she watched him go she could no longer restrain herself, and at the thought that she had lost him forever broke into a fit of reckless weeping. Her gentlewomen, who on the evening before caught a fleeting glimpse of him in the moonlight, enjoyed next morning the excitement of detecting in their mistress’s room a lingering fragrance of the princely scent which he had carried. It may well be imagined that they at any rate were far from condemning the crime to which she had been accessory. ‘It would have to be a marvellous journey indeed that I was going to take, before I could bring myself to part from such a one as this young prince!’ So one of the ladies exclaimed ; and at the thought that they had seen him for the last time all were on the verge of tears.
 
 His letter, which arrived during the day, was so full and affectionate that had it been within her power she might have attempted to alter her plans. But matters had gone too far for that and it was useless to think of it. Nor were his feelings towards her (she was convinced) of a sort to warrant such a step. Much of what he had said was inspired simply by pity for her. But the mere fact that he took the trouble to say such things—that he thought it worth while to comfort her—showed that he still retained something of his old feeling, and the thought that even upon such remnants of affection as this she must now soon turn her back forever, filled her mind with the most painful longings and regrets. He sent her many costumes and all
 
@@ -588,7 +656,8 @@ Meanwhile the Virgin, who had to the last been far from certain ‘that her moth
 The unusual decision of the mother to accompany her daughter was much discussed in the world at large. Some scented a scandal; a few were touched by so rare an exhibition of family attachment. It is indeed in many ways more comfortable to belong to that section of society whose actions are not publicly canvassed and discussed.
 A lady in Rokuj6’s conspicuous position finds her every movement subjected to an embarrassing scrutiny.
 
-On the sixteenth day of the seventh month the Virgin was purified in the Katsura River. The ceremony was performed with more than ordinary splendour, and her escort for the journey to Ise was chosen not from among the Chamberlains and Counsellors, but from noblemen of the highest rank and reputation. This was done in compliment to the old ex-Emperor who showed a particular interest in the Virgin, his favourite brother’s child. At the moment of her departure from the Palace-in-the-Fields Rokuj6 was handed a letter. It was from Genji and was couched in all those tender terms that had once been current between them. Remembering the sacred errand upon which she was bound he tied the letter to a streamer of white bark-cloth.t ‘Such love as ours,’ he wrote, ‘ not
+On the sixteenth day of the seventh month the Virgin was purified in the Katsura River. The ceremony was performed with more than ordinary splendour, and her escort for the journey to Ise was chosen not from among the Chamberlains and Counsellors, but from noblemen of the highest rank and reputation. This was done in compliment to the old ex-Emperor who showed a particular interest in the Virgin, his favourite brother’s child. At the moment of her departure from the Palace-in-the-Fields
+Rokuj6 was handed a letter. It was from Genji and was couched in all those tender terms that had once been current between them. Remembering the sacred errand upon which she was bound he tied the letter to a streamer of white bark-cloth.t ‘Such love as ours,’ he wrote, ‘ not
 
 * Used in making offerings to Shint6 gods.
 
@@ -596,10 +665,13 @@ ee
 
 THE SACRED TREE 47
 
-even the God of Thunder whose footsteps shake the fields of Heaven .. .’? and added the verse: ‘Oall ye Gods of the Kingdom, Rulers of the Many Isles, to your judgment will I hearken; must needs this parting sever a love insatiable as ours? ’* Though the letter arrived just when the procession was forming and all was bustle and confusion, an answer came. It was not from Rokujé but from the Virgin herself, and had been dictated by her to her aunt who was acting as Lady Intendant: ‘Call not upon the Gods of Heaven to sit in judgment upon this case, lest first they charge you with fickleness and pitiless deceit.’ He longed to witness the presentation of the Virgin and her mother at the Palace,3 but he had a feeling that since it was to avoid him that Rokujo was leaving the City, it would be embarrassing for both of them if he took part in the ceremonies of farewell, and overcoming his desire to see her once more, he stayed in his own palace sunk in idle thoughts. The reply of the Virgin showed a quite astonishing precocity, and he smiled as he read it through again. The girl had begun to interest him. No doubt she was precocious in charm as well as intelligence, and since it was his foible invariably to set his heart upon possessing, even at the cost of endless difficulties, whatever custom and circumstance seemed to have placed beyond his utmost reach, he now began thinking what a misfortune it was that he had in earlier days never once availed himself of his position in the house to make her acquaintance, which would indeed at any time have been perfectly easy.
+even the God of Thunder whose footsteps shake the fields of Heaven .. .’? and added the verse: ‘Oall ye Gods of the Kingdom, Rulers of the Many Isles, to your judgment will I hearken; must needs this parting sever a love insatiable as ours? ’* Though the letter arrived just when the procession was forming and all was bustle and confusion, an answer came. It was not from Rokujé but from the Virgin herself, and had been dictated by her to her aunt who was acting as Lady Intendant: ‘Call not upon the Gods of Heaven to sit in judgment upon this case, lest first they charge you with fickleness and pitiless deceit.’ He longed to witness the presentation of the
+Virgin and her mother at the Palace,3 but he had a feeling that since it was to avoid him that Rokujo was leaving the
+City, it would be embarrassing for both of them if he took part in the ceremonies of farewell, and overcoming his desire to see her once more, he stayed in his own palace sunk in idle thoughts. The reply of the Virgin showed a quite astonishing precocity, and he smiled as he read it through again. The girl had begun to interest him. No doubt she was precocious in charm as well as intelligence, and since it was his foible invariably to set his heart upon possessing, even at the cost of endless difficulties, whatever custom and circumstance seemed to have placed beyond his utmost reach, he now began thinking what a misfortune it was that he had in earlier days never once availed himself of his position in the house to make her acquaintance, which would indeed at any time have been perfectly easy.
 But after all, life is full of uncertainties ; perhaps one day
 
-t An allusion to the poem (Kokinshw 701) ‘Can even the God of Thunder whose footfall echoes in the sky put those asunder whom love has joined ?’
+t An allusion to the poem (Kokinshw 701) ‘Can even the God of
+Thunder whose footfall echoes in the sky put those asunder whom love has joined ?’
 
 2 In reality an appeal to the Virgin (representative of the Gods) to dissuade her mother from accompanying her.
 
@@ -609,9 +681,11 @@ t An allusion to the poem (Kokinshw 701) ‘Can even the God of Thunder whose fo
 
 some unforeseen circumstance would bring her into his life once more.
 
-The fame of Lady Rokujo brought many spectators to view the procession and the streets were thronged with coaches. The Palace Gates were entered at the hour of the monkey. Lady Rokujé, sitting in the sacred palanquin by her daughter’s side, remembered how her father, the late Minister of State, had brought her years ago to these same gates, fondly imagining that he would make her the greatest lady in the land. Thus to revisit the Palace now that so many changes had come both to her life and to the Court, filled her with immeasurable depression. At sixteen she had been married, at twenty she had been left a widow and now at thirty again she had set foot within the Ninefold Palisade. She murmured to herself the lines: ‘ Though on this sacred day ’twere profanation to recall a time gone by, yet in my inmost heart a tinge of sadness lurks.’
+The fame of Lady Rokujo brought many spectators to view the procession and the streets were thronged with coaches. The Palace Gates were entered at the hour of the monkey. Lady Rokujé, sitting in the sacred palanquin by her daughter’s side, remembered how her father, the late
+Minister of State, had brought her years ago to these same gates, fondly imagining that he would make her the greatest lady in the land. Thus to revisit the Palace now that so many changes had come both to her life and to the Court, filled her with immeasurable depression. At sixteen she had been married, at twenty she had been left a widow and now at thirty again she had set foot within the Ninefold Palisade. She murmured to herself the lines: ‘ Though on this sacred day ’twere profanation to recall a time gone by, yet in my inmost heart a tinge of sadness lurks.’
 
-The Virgin was now fourteen. She was extremely handsome and her appearance at the presentation-ceremony, decked in the full robes of her office, made a profound impression. The Emperor, when he came to setting the Comb of Parting in her hair, was deeply moved and it was observed that he shed tears.
+The Virgin was now fourteen. She was extremely handsome and her appearance at the presentation-ceremony, decked in the full robes of her office, made a profound impression. The Emperor, when he came to setting the
+Comb of Parting in her hair, was deeply moved and it was observed that he shed tears.
 
 Outside the Hall of the Eight Departments a number of gala-coaches were drawn up to witness the departure of the Virgin from the Palace. The windows of those coaches were hung with an exquisitely contrived display of coloured scarves and cloaks, and among the courtiers who were to go down to Ise there were many who thought with an especial pang of one who in his honour had added some gay touch of her own to the magnificence of this unprecedented show. It was already dark when the pro-
 
@@ -620,7 +694,9 @@ Outside the Hall of the Eight Departments a number of gala-coaches were drawn up
 
 THE SACRED TREE 49
 
-cession left the Palace. When after traversing the Second Wood they turned into the Doi Highway the travellers passed close by Genji’s palace. Deeply moved, he sent the following poem tied to a spray of the Holy Tree—‘ Though to-day you cast me off and lightly set upon your way, yet surely when at last you ferry the Eighty Rapids of Suzuka Stream ! your sleeve will not be dry.’ When this message was brought to her it was already quite dark. This and the noisy bustle of her journey prevented her from answering till the next day. When her reply came it was sent back from beyond the Barrier: ‘ Whether at the Eighty Rapids of Suzuka Stream my sleeve be wet or no, all men will have forgotten me long ere I come to Ise’s Land.’ It was hastily written, yet with all the grace and distinction that habitually marked her hand; but his pleasure in it was marred by the strange bitterness of her tone. A heavy mist had risen, and gazing at the dimly-veiled semblances that were belatedly unfolding in the dawn he whispered to himself the lines: ‘O mist, I long to follow with my eyes the road that she passed ; hide not from me in these _ autumn days the slopes of Meeting Hill.’* That night he _ did not go to the western wing,3 but lay sleepless till dawn, brooding disconsolately upon a turn of affairs for which, as he well knew, he alone was responsible. What she suffered, as day by day she travelled on through unknown lands, may well be guessed.
+cession left the Palace. When after traversing the Second
+Wood they turned into the Doi Highway the travellers passed close by Genji’s palace. Deeply moved, he sent the following poem tied to a spray of the Holy Tree—‘ Though to-day you cast me off and lightly set upon your way, yet surely when at last you ferry the Eighty Rapids of Suzuka
+Stream ! your sleeve will not be dry.’ When this message was brought to her it was already quite dark. This and the noisy bustle of her journey prevented her from answering till the next day. When her reply came it was sent back from beyond the Barrier: ‘ Whether at the Eighty Rapids of Suzuka Stream my sleeve be wet or no, all men will have forgotten me long ere I come to Ise’s Land.’ It was hastily written, yet with all the grace and distinction that habitually marked her hand; but his pleasure in it was marred by the strange bitterness of her tone. A heavy mist had risen, and gazing at the dimly-veiled semblances that were belatedly unfolding in the dawn he whispered to himself the lines: ‘O mist, I long to follow with my eyes the road that she passed ; hide not from me in these _ autumn days the slopes of Meeting Hill.’* That night he _ did not go to the western wing,3 but lay sleepless till dawn, brooding disconsolately upon a turn of affairs for which, as he well knew, he alone was responsible. What she suffered, as day by day she travelled on through unknown lands, may well be guessed.
 
 By the tenth month the ex-Emperor’s condition had become very grave indeed. Throughout the country much concern was felt. The young Emperor was in great distress and hastened to pay him a visit-of-state. Weak though he was the sick man first gave minute instructions as to the
 
@@ -632,18 +708,22 @@ t A river in the Province of Ise.
 
 50 THE SACRED TREE :
 
-upbringing of the Heir Apparent and then passed on to a discussion of Genji’s future. ‘I desire you,’ he said, ‘still to look upon him as your guardian and to seek his advice in all matters, whether small or great; as indeed I have accustomed you to do during my lifetime. In the handling of public business he shows a competence beyond his years. There is no doubt that his natural vocation is to administer the affairs of a people rather than to lead the secluded life of a Royal Prince, and when I attached him to a clan devoid of Royal Blood it was that he might the better keep watch for us over the public affairs of our kingdom. I therefore entreat you never to act contrary to his advice.’ He gave many other parting instructions to his successor, but such matters are not for a woman’s pen and I feel I must apologize for having said even so much as this.
+upbringing of the Heir Apparent and then passed on to a discussion of Genji’s future. ‘I desire you,’ he said,
+‘still to look upon him as your guardian and to seek his advice in all matters, whether small or great; as indeed
+I have accustomed you to do during my lifetime. In the handling of public business he shows a competence beyond his years. There is no doubt that his natural vocation is to administer the affairs of a people rather than to lead the secluded life of a Royal Prince, and when I attached him to a clan devoid of Royal Blood it was that he might the better keep watch for us over the public affairs of our kingdom. I therefore entreat you never to act contrary to his advice.’ He gave many other parting instructions to his successor, but such matters are not for a woman’s pen and I feel I must apologize for having said even so much as this.
 
 The young Emperor, deeply moved, repeatedly signified that he would obey all these instructions in every particular.
 It gave his father great comfort and pleasure to note that he was already growing up into a fine handsome young fellow.
-But after a short while Court affairs necessitated the Emperor’s immediate presence, and his father, who longed to keep him by his side, was in the end more distressed than comforted by this brief visit. The Heir Apparent was to have come at the same time as the Emperor ; but it was thought that this arrangement would be too tiring and the little boy" was brought on another day. He was big for his age and very pretty. The old man looked fondly at him and the child, unconscious of the purpose for which he had been summoned, stood watching him with laughter in his face. Fujitsubo, who sat near by, was weeping — bitterly ; and, suddenly catching sight of her, the ex-Emperor
+But after a short while Court affairs necessitated the
+Emperor’s immediate presence, and his father, who longed to keep him by his side, was in the end more distressed than comforted by this brief visit. The Heir Apparent was to have come at the same time as the Emperor ; but it was thought that this arrangement would be too tiring and the little boy" was brought on another day. He was big for his age and very pretty. The old man looked fondly at him and the child, unconscious of the purpose for which he had been summoned, stood watching him with laughter in his face. Fujitsubo, who sat near by, was weeping — bitterly ; and, suddenly catching sight of her, the ex-Emperor
 
 * Genji’s son by Fujitsubo; supposed to be the Emperor’s child. He
 was now four years old,
 
 THE SACRED TREE 51
 
-for a while lost his composure. To this little prince also he gave a variety of instructions ; but it was evident that he was too young to understand what was being said, and remembering the uncertainties of his future the ex-Emperor gazed at the child with pity and distress. In his final instructions to Genji concerning the management of public affairs he recurred again and again to the question
+for a while lost his composure. To this little prince also he gave a variety of instructions ; but it was evident that he was too young to understand what was being said, and remembering the uncertainties of his future the ex-
+Emperor gazed at the child with pity and distress. In his final instructions to Genji concerning the management of public affairs he recurred again and again to the question
 
 of the Heir Apparent and the importance of giving him
 
@@ -653,14 +733,18 @@ due protection and advice. It was now late at night and the Heir Apparent was ta
 
 trying to decide whether to go or not, his Majesty passed quietly and painlessly away.
 
-The ex-Emperor’s death caused profound consternation in many quarters. Though it was some while since he resigned the Throne, he had continued to control the policy of the government just as in former days. The present Emperor was a mere child; his grandfather, the Minister of the Right, was known to be a man of hasty temper and treacherous disposition. Courtiers and noblemen alike regarded with the greatest apprehension a government subjected to his arbitrary power. But among them all none had better reason than Fujitsubo and Prince Genji to dread the coming reign. It was indeed natural that this prince should take a foremost part in the ceremonies of mourning which were performed by the family on each seventh day, and in the Filial Masses for the dead man’s soul; but his piety was generally noted and admired.
+The ex-Emperor’s death caused profound consternation in many quarters. Though it was some while since he resigned the Throne, he had continued to control the policy of the government just as in former days. The present
+Emperor was a mere child; his grandfather, the Minister of the Right, was known to be a man of hasty temper and treacherous disposition. Courtiers and noblemen alike regarded with the greatest apprehension a government subjected to his arbitrary power. But among them all none had better reason than Fujitsubo and Prince Genji to dread the coming reign. It was indeed natural that this prince should take a foremost part in the ceremonies of mourning which were performed by the family on each seventh day, and in the Filial Masses for the dead man’s soul; but his piety was generally noted and admired.
 
 52 THE SACRED TREE
 
 Despite the unbecoming dress which custom required, his beauty made everywhere a deep impression; and this, combined with his evident distress, procured him a great share of sympathy.
 
-He had lost in one year his wife and in the next his father. The scenes of affliction through which he had passed weighed heavily upon his spirits and for a while deprived him of all zest for life. He thought much of retiring from the world, and would have done so had he not been restrained by many earthly ties. During the forty-nine days of mourning the ladies of the late ex-Emperor’s household remained together in his apartments.
-But at the expiration of this period they retired to their respective homes. It was the twentieth day of the twelfth month. The dull sky marked (thought Fujitsubo) not only the gloom of the departing year, but the end of all fair prospects. She knew with what feelings Kokiden regarded her and was aware that her existence at a Court dominated by this woman’s arbitrary power could not be otherwise than unhappy. Above all it was impossible for her to go on living in a place where, having for so many years enjoyed the old Emperor’s company, she found his image continually appearing to her mind. The departure of all his former ladies-in-waiting and_ladies-of-the-household rendered her situation unendurable and she determined to move to her mansion in the Third Ward. Her brother Prince Hydédbuky6 came to fetch her away. Snow was falling, blown by a fierce wind. The old Emperor’s quarters, now rapidly becoming denuded of their inhabitants, wore a desolate air. Genji happened to be there when Hydbuky6_ arrived and they fell to talking of old times. The great pine-tree in front of the Palace was weighed down with snow and its lower boughs were withered. Seeing this, Hyobukyé recited the verses : ‘ Because the great pine-tree
+He had lost in one year his wife and in the next his father. The scenes of affliction through which he had passed weighed heavily upon his spirits and for a while deprived him of all zest for life. He thought much of retiring from the world, and would have done so had he not been restrained by many earthly ties. During the forty-nine days of mourning the ladies of the late ex-
+Emperor’s household remained together in his apartments.
+But at the expiration of this period they retired to their respective homes. It was the twentieth day of the twelfth month. The dull sky marked (thought Fujitsubo) not only the gloom of the departing year, but the end of all fair prospects. She knew with what feelings Kokiden regarded her and was aware that her existence at a Court dominated by this woman’s arbitrary power could not be otherwise than unhappy. Above all it was impossible for her to go on living in a place where, having for so many years enjoyed the old Emperor’s company, she found his image continually appearing to her mind. The departure of all his former ladies-in-waiting and_ladies-of-the-household rendered her situation unendurable and she determined to move to her mansion in the Third Ward. Her brother
+Prince Hydédbuky6 came to fetch her away. Snow was falling, blown by a fierce wind. The old Emperor’s quarters, now rapidly becoming denuded of their inhabitants, wore a desolate air. Genji happened to be there when Hydbuky6_ arrived and they fell to talking of old times. The great pine-tree in front of the Palace was weighed down with snow and its lower boughs were withered. Seeing this,
+Hyobukyé recited the verses : ‘ Because the great pine-tree
 
 THE SACRED TREE 53
 
@@ -686,7 +770,8 @@ t In which they packed the costumes they wore while on duty at the palace.
 
 frequented only by his personal retainers, who looked as though time were hanging heavily on their hands, the » thought that this was but a pretaste of the dreariness and insignificance with which his whole life would henceforth be tinged reduced him to a state of great depression.
 
-In the second month Oborozukiyo was made chief Lady of the Bedchamber, the former occupant of this office having at the ex-Emperor’s death become a nun. Her birth and education, together with her unusual charm both. of person and disposition, combined to make her much sought after even at a Court where such qualities were to be found in remarkable profusion. Her sister Lady Koékiden was now seldom at Court, and on the rare occasion when she needed a room she lodged in the Umetsubo, resigning her old apartments to the Lady of the Bedchamber. No longer was Oborozukiyo buried away in the inconvenient Tokwaden ; she had space and light and a vast number of ladies in her employ, while all about her was in the gayest and newest style. But she could not forget a certain brief and unexpected adventure which had once befallen her, and was very unhappy. A desultory correspondence was still carried on between them with the greatest caution and secrecy.
+In the second month Oborozukiyo was made chief Lady of the Bedchamber, the former occupant of this office having at the ex-Emperor’s death become a nun. Her birth and education, together with her unusual charm both. of person and disposition, combined to make her much sought after even at a Court where such qualities were to be found in remarkable profusion. Her sister Lady
+Koékiden was now seldom at Court, and on the rare occasion when she needed a room she lodged in the Umetsubo, resigning her old apartments to the Lady of the Bedchamber. No longer was Oborozukiyo buried away in the inconvenient Tokwaden ; she had space and light and a vast number of ladies in her employ, while all about her was in the gayest and newest style. But she could not forget a certain brief and unexpected adventure which had once befallen her, and was very unhappy. A desultory correspondence was still carried on between them with the greatest caution and secrecy.
 
 He knew well enough how fatal would now be the consequences of discovery ; but this, as has often been noted, so far from discouraging him served only to increase his interest in such an affair.
 
@@ -698,7 +783,8 @@ THE SACRED TREE 58
 
 He had expected these intrigues, but having for so long enjoyed a favoured and protected existence he was at a loss how to cope with them.
 
-The Minister of the Left felt that his influence was gone and no longer presented himself at Court. Kdékiden had never forgiven him for marrying the late princess his daughter to Genji instead of giving her, as had originally been intended, to her son the present Emperor. Moreover there had always been a certain amount of ill-feeling between the families of the two Ministers. During the late Emperor’s reign the Minister of the Left had managed things pretty much as he chose, and it was but natural that he now had no desire to take part in the triumph of his rival. Genji continued to visit him as before and was assiduous in his attention to Aoi’s maids-of-honour, as also in providing for the education of the little prince her son.
+The Minister of the Left felt that his influence was gone and no longer presented himself at Court. Kdékiden had never forgiven him for marrying the late princess his daughter to Genji instead of giving her, as had originally been intended, to her son the present Emperor. Moreover there had always been a certain amount of ill-feeling between the families of the two Ministers. During the late
+Emperor’s reign the Minister of the Left had managed things pretty much as he chose, and it was but natural that he now had no desire to take part in the triumph of his rival. Genji continued to visit him as before and was assiduous in his attention to Aoi’s maids-of-honour, as also in providing for the education of the little prince her son.
 This delighted the old Minister and he continued to treat his son-in-law with the same affectionate deference as in old days.
 
 The high position to which Genji had been raised two years ago had entailed much tiresome business and made considerable inroads upon his leisure. He found himself in consequence obliged to discontinue many of the in-
@@ -711,7 +797,9 @@ his lighter distractions he was now thoroughly ashamed and was glad to abandon t
 
 who had not managed to do half as well for her own children on whom she doted, was extremely jealous of her step-child’s triumph, and this marriage continued to be a very sore point with her. Indeed, Murasaki’s career had been more like that of some step-child in fiction? than of a real young person.
 
-The Vestal Virgin of Kamo, third daughter of the late Emperor by Lady Kokiden, was now in mourning and had to resign her charge. Her successor was the Princess Asagao.? It had not very often happened that a collateral descendant of the Emperor was chosen for this post ; but on this occasion no other princess of suitable age and lineage was available. Genji’s admiration for this lady had not, in all the years that had passed since he first courted her, in any degree abated, and it was painful to him to learn that she was now to embark upon so different a way of life. She still sent him an occasional message and he had never ceased to write to her. He had known her as a Lady of the Court. Now he must try to picture her to himself as a priestess. This he could not manage to do, and his repeated failure to evoke any image which corresponded to her as she now was bitterly tormented him.
+The Vestal Virgin of Kamo, third daughter of the late
+Emperor by Lady Kokiden, was now in mourning and had to resign her charge. Her successor was the Princess
+Asagao.? It had not very often happened that a collateral descendant of the Emperor was chosen for this post ; but on this occasion no other princess of suitable age and lineage was available. Genji’s admiration for this lady had not, in all the years that had passed since he first courted her, in any degree abated, and it was painful to him to learn that she was now to embark upon so different a way of life. She still sent him an occasional message and he had never ceased to write to her. He had known her as a Lady of the Court. Now he must try to picture her to himself as a priestess. This he could not manage to do, and his repeated failure to evoke any image which corresponded to her as she now was bitterly tormented him.
 
 The young Emperor punctiliously obeyed his father’s last injunctions and treated Genji with great consideration.
 But he was still very young, and being somewhat weak and yielding in character he was easily influenced by those about him. Again and again, under pressure from Kokiden or the Minister of the Right, he allowed public measures to be taken of which he did not really in the least approve.
@@ -726,14 +814,21 @@ a See vol. i, pp. 68 and 252.
 THE SACRED TREE 57
 
 intrigue in the highest degree difficult and perilous, was becoming more and more unhappy, and at last found a means of informing Genji of her unaltered attachment.
-He would have been glad enough if she had felt otherwise ; but after what had passed between them he could not disregard such a message. Accordingly he waited till the Court was immersed in the Celebration at the Five Altars 1 and went secretly to her apartments. The encounter was brief and dream-like as on that first occasion, on the night of the Flower-feast.z Her maid Chiinagon smuggled him in by the little side door which had before caught his attention. There happened to be a good many people about at the time, and it was with great trepidation that this lady conducted him through the exposed and frequented ante-chambers which led to her mistress’s apartments. To look upon Prince Genji was a ceaseless delight even to those who daily served him. It can be imagined then what rapture his visit brought to one who had waited so long for his return. Nor was Genji on his side by any means indifferent to her charms. She was at the height of her youth and good-looks; lively, graceful, confiding.
-Indeed, save for a certain light-heartedness and inconsequence, there was nothing in her which he would wish to change. Suddenly he heard people stirring in the corridor outside and for a moment thought that it must already be morning. He soon realized however that these were not the people of the house, but members of the Imperial Guard come to report themselves. No doubt some officer of the Guard was: known to be spending the night in this part of the Palace ; but for a moment Genji had the wild idea that some malicious person had revealed to the
+He would have been glad enough if she had felt otherwise ; but after what had passed between them he could not disregard such a message. Accordingly he waited till the
+Court was immersed in the Celebration at the Five Altars 1 and went secretly to her apartments. The encounter was brief and dream-like as on that first occasion, on the night of the Flower-feast.z Her maid Chiinagon smuggled him in by the little side door which had before caught his attention. There happened to be a good many people about at the time, and it was with great trepidation that this lady conducted him through the exposed and frequented ante-chambers which led to her mistress’s apartments. To look upon Prince Genji was a ceaseless delight even to those who daily served him. It can be imagined then what rapture his visit brought to one who had waited so long for his return. Nor was Genji on his side by any means indifferent to her charms. She was at the height of her youth and good-looks; lively, graceful, confiding.
+Indeed, save for a certain light-heartedness and inconsequence, there was nothing in her which he would wish to change. Suddenly he heard people stirring in the corridor outside and for a moment thought that it must already be morning. He soon realized however that these were not the people of the house, but members of the Imperial
+Guard come to report themselves. No doubt some officer of the Guard was: known to be spending the night in this part of the Palace ; but for a moment Genji had the wild idea that some malicious person had revealed to the
 
-t A ritual in honour of the Five Mysterious Buddhas of the Tantric Sect, to wit: Gdsanze, Gundari, Dai-itoku, Kong6-yasha and Fudo. 2 See vol i, pp. 241 seq.
+t A ritual in honour of the Five Mysterious Buddhas of the Tantric
+Sect, to wit: Gdsanze, Gundari, Dai-itoku, Kong6-yasha and Fudo.
+2 See vol i, pp. 241 seq.
 
 58 THE SACRED TREE
 
-soldiers of the Guard the unexpected presence of their Commander.t He was amused at his mistake, but at the same time horrified at the realization of the risks which he was running. Outside in the corridor they could still hear the soldiers tramping up and down looking for their officer and calling out as they went ‘First hour of the Tiger Watch, first hour of the Tiger Watch!’ Then Oborozukiyo whispered the verse : ‘ Though the watch-man of the night cries out ‘‘ Enough!” yet seems it from your tears and mine we are not of his mind.’3 Her plaintive tone touched his heart and he answered with the verse: ‘Must we, because they say the time is spent, in tears relinquish what our own hearts’ reluctance bids us still enjoy?’ So saying he left her. Though daylight had not yet come and the setting moon was heavily veiled in mist, he felt very uneasy. And in fact, despite his disguise, his bearing and figure were so notable that he was at once recognized by a brother of Lady Jokydden 4 who happened, at the moment when Genji passed unsuspecting on his way, to have just left Fujitsubo’s old quarters and was now standing in the shadow of a trellis-gate. This gentleman was vastly amused and did not fail to make good use of the episode in his conversation.
+soldiers of the Guard the unexpected presence of their
+Commander.t He was amused at his mistake, but at the same time horrified at the realization of the risks which he was running. Outside in the corridor they could still hear the soldiers tramping up and down looking for their officer and calling out as they went ‘First hour of the
+Tiger Watch, first hour of the Tiger Watch!’ Then
+Oborozukiyo whispered the verse : ‘ Though the watch-man of the night cries out ‘‘ Enough!” yet seems it from your tears and mine we are not of his mind.’3 Her plaintive tone touched his heart and he answered with the verse: ‘Must we, because they say the time is spent, in tears relinquish what our own hearts’ reluctance bids us still enjoy?’ So saying he left her. Though daylight had not yet come and the setting moon was heavily veiled in mist, he felt very uneasy. And in fact, despite his disguise, his bearing and figure were so notable that he was at once recognized by a brother of Lady Jokydden 4 who happened, at the moment when Genji passed unsuspecting on his way, to have just left Fujitsubo’s old quarters and was now standing in the shadow of a trellis-gate. This gentleman was vastly amused and did not fail to make good use of the episode in his conversation.
 
 So great were the risks he had run that for some time afterwards Genji found himself wishing Fujitsubo’s prudence and reserve were more commonly practised, and at such times he almost applauded her unkindness. At any rate
 
@@ -751,12 +846,15 @@ m3
 
 = THE SACRED TREE 59
 
-it saved him from these nerve-racking experiences. But such moods did not last long. With the Lady of the Bedchamber his deeper feelings were not involved, whereas he was drawn towards Fujitsubo as though by some secret power, and except at rare moments her coldness caused him nothing but torment and despair.
+it saved him from these nerve-racking experiences. But such moods did not last long. With the Lady of the
+Bedchamber his deeper feelings were not involved, whereas he was drawn towards Fujitsubo as though by some secret power, and except at rare moments her coldness caused him nothing but torment and despair.
 
-This princess, though she no longer felt at ease in the Palace and could not bring herself to visit it, was distressed that she was now unable to see her son. It was very awkward that there was no one to advise her about the child except Prince Genji, who unfortunately still persisted in regarding her with the same strange adoration.
+This princess, though she no longer felt at ease in the
+Palace and could not bring herself to visit it, was distressed that she was now unable to see her son. It was very awkward that there was no one to advise her about the child except Prince Genji, who unfortunately still persisted in regarding her with the same strange adoration.
 She was in a continual panic lest he should take advantage of her dependence upon him. True the Emperor had died without betraying the least suspicion concerning the child’s parentage. But she shuddered to think of the predicament in which this deception had involved her. Any renewal of their relationship, quite apart from the effect it might have upon her own fortunes, would react disastrously upon her son. So heavily did this matter weigh upon her that when she was supposed to be at her prayers she did nothing but turn over in her mind, a hundred times this way and that, how best she might persuade him to feel differently towards her.
 
-Yet despite all her precautions he managed one night to enter the house and get very near indeed to the room where she was sitting. Not a soul in the house had conspired with him or expected his coming. He seemed to have risen mysteriously up among them like a figure in a dream. He sent her many passionate messages, such as I cannot here transcribe, but she would not let him come to her. At last, worn out by his persistency, she began to feel so faint that Omydbu, Mydbu no Ben and the rest of her favourite waiting-women took fright and were soon
+Yet despite all her precautions he managed one night to enter the house and get very near indeed to the room where she was sitting. Not a soul in the house had conspired with him or expected his coming. He seemed to have risen mysteriously up among them like a figure in a dream. He sent her many passionate messages, such as
+I cannot here transcribe, but she would not let him come to her. At last, worn out by his persistency, she began to feel so faint that Omydbu, Mydbu no Ben and the rest of her favourite waiting-women took fright and were soon
 
 60 THE SACRED TREE
 
@@ -772,7 +870,8 @@ How beautiful she was! And, now that it was possible
 
 to compare them on equal terms, how like in every minutest
 
-detail of pose and expression to the girl at home! Particularly in the carriage of her head and the way her hair grew there was the same singular charm. For years Murasaki had served to keep Lady Fujitsubo, to some extent at any rate, out of his thoughts. But now that he saw how astonishingly the one resembled the other he fancied that all the while Murasaki had but served as a substitute or eidolon of the lady who denied him her love. Both had the same pride, the same reticence. For a moment he wondered whether, if they were side by side, he should be able to tell them apart. How absurd! Probably indeed, he said to himself, the whole idea of their resemblance was a mere fancy ; Fujitsubo had for so many years filled all his thoughts. It was natural that such an idea should
+detail of pose and expression to the girl at home! Particularly in the carriage of her head and the way her hair grew there was the same singular charm. For years
+Murasaki had served to keep Lady Fujitsubo, to some extent at any rate, out of his thoughts. But now that he saw how astonishingly the one resembled the other he fancied that all the while Murasaki had but served as a substitute or eidolon of the lady who denied him her love. Both had the same pride, the same reticence. For a moment he wondered whether, if they were side by side, he should be able to tell them apart. How absurd! Probably indeed, he said to himself, the whole idea of their resemblance was a mere fancy ; Fujitsubo had for so many years filled all his thoughts. It was natural that such an idea should
 
 ’ come to him. Unable to contain himself any longer, he
 
@@ -780,7 +879,9 @@ slipped out of his hiding-place and gently crept between her curtains-of-state, 
 
 62 THE SACRED TREE
 
-she knew at once that it was he, and overcome by astonishment and terror she fell face downwards upon her couch. ‘Can you not bear to set eyes upon me?’ he cried, and in despair clutched at the skirt of her cloak. She in panic slipped the cloak from her shoulders and would have fled, leaving it in his hands; but by ill luck her hair caught in the buckle and she was held fast. With horror she realized that a fate too strong for her was planning to put her at his mercy. He for his part suddenly lost all dignity and self-restraint. Sobbing violently he poured out to her, scarce knowing what he said, the whole tale of his passion and despair. She was horrified; both the visit and the outburst seemed to her unpardonable, and she did not even reply. At last, hard-pressed, she pleaded illness and promised to see him some other time. But he would not be put off and continued to pour out his tale of love. In the midst of all this talk that so much displeased her and to which she paid no heed at all, there came some phrase which caught her attention and for some reason touched her ; and though she was still determined that what had happened on that one unhappy occasion should never, ' never be repeated, she began to answer him kindly. Thus by skilful parryings and evasions she kept him talking till this night too was safely over. By her gentleness she had shamed him into submission and he now said: ‘ There cannot surely be any harm in my coming occasionally to see you in this way. It would be a great relief to me if I could do so.’ This and much else he said, now in a far less desperate mood. Even in quite commonplace people such situations produce strange flights of tenderness and fancy. How much the more then in such lovers as Genji and the queen !
+she knew at once that it was he, and overcome by astonishment and terror she fell face downwards upon her couch. ‘Can you not bear to set eyes upon me?’ he cried, and in despair clutched at the skirt of her cloak. She in panic slipped the cloak from her shoulders and would have fled, leaving it in his hands; but by ill luck her hair caught in the buckle and she was held fast. With horror she realized that a fate too strong for her was planning to put her at his mercy. He for his part suddenly lost all dignity and self-restraint. Sobbing violently he poured out to her, scarce knowing what he said, the whole tale of his passion and despair. She was horrified; both the visit and the outburst seemed to her unpardonable, and she did not even reply. At last, hard-pressed, she pleaded illness and promised to see him some other time. But he would not be put off and continued to pour out his tale of love. In the midst of all this talk that so much displeased her and to which she paid no heed at all, there came some phrase which caught her attention and for some reason touched her ; and though she was still determined that what had happened on that one unhappy occasion should never,
+' never be repeated, she began to answer him kindly. Thus by skilful parryings and evasions she kept him talking till this night too was safely over. By her gentleness she had shamed him into submission and he now said: ‘ There cannot surely be any harm in my coming occasionally to see you in this way. It would be a great relief to me if
+I could do so.’ This and much else he said, now in a far less desperate mood. Even in quite commonplace people such situations produce strange flights of tenderness and fancy. How much the more then in such lovers as Genji and the queen !
 
 But it was now broad daylight. Omydbu and her daughter arrived and soon took possession of their mistress.
 
@@ -804,8 +905,10 @@ t I.e. in a monastery.
 
 watch. So exquisite, so trustful a creature he could not abandon, and the project was soon put aside.
 
-Fujitsubo too reflected upon what had taken place with great uneasiness of mind. She had now learnt how he had concealed himself for a whole day in her house without giving her the slightest intimation of his presence. This fact Omydbu and the rest had not, in their indignation at his plight, managed to restrain themselves from revealing to her. Such conduct she could not tolerate. Yet she well knew that if she showed her displeasure Genji would feel a disinclination towards the Heir Apparent, and this she was above all things anxious to avoid. In a fit of despair he might even take some step which could not be rectified, and that thought, despite the torment of his importunity, filled her even now with horror. If such an occurrence as that of last night were often to be repeated it was certain that both their reputations would soon be irrecoverably destroyed. She felt that it would in a way disarm the censures of the world if she were to give up the rank of Empress, the bestowal of which had been received with such caustic comments by Lady Kokiden. She remembered with what intention and with what explicit injunctions this title had been granted her by the late Emperor. But she felt herself no longer bound by his instructions ; for since his death the whole position at Court had utterly changed.
-She had no fear of suffering the fate of Lady Chi,t but she had every reason to suppose that her position as Empress would henceforth be both ludicrous and humiliating.
+Fujitsubo too reflected upon what had taken place with great uneasiness of mind. She had now learnt how he had concealed himself for a whole day in her house without giving her the slightest intimation of his presence. This fact Omydbu and the rest had not, in their indignation at his plight, managed to restrain themselves from revealing to her. Such conduct she could not tolerate. Yet she well knew that if she showed her displeasure Genji would feel a disinclination towards the Heir Apparent, and this she was above all things anxious to avoid. In a fit of despair he might even take some step which could not be rectified, and that thought, despite the torment of his importunity, filled her even now with horror. If such an occurrence as that of last night were often to be repeated it was certain that both their reputations would soon be irrecoverably destroyed. She felt that it would in a way disarm the censures of the world if she were to give up the rank of
+Empress, the bestowal of which had been received with such caustic comments by Lady Kokiden. She remembered with what intention and with what explicit injunctions this title had been granted her by the late Emperor. But she felt herself no longer bound by his instructions ; for since his death the whole position at Court had utterly changed.
+She had no fear of suffering the fate of Lady Chi,t but she had every reason to suppose that her position as
+Empress would henceforth be both ludicrous and humiliating.
 She felt no inclination to struggle against ridicule and opposition. Soon her mind was made up. She must renounce the world. But first she must visit her son.
 She could not bear that he should never again see her as
 
@@ -818,7 +921,8 @@ THE SACRED TREE 65
 he had known her in days of old. She drove to the Palace without public escort. On many occasions when she had travelled in even less state than this, Genji had attended her and arranged every detail of her progress. This time he pleaded sickness and was not present. Previously he had been in the habit of sending constantly to enquire after her health. The fact that he had discontinued this practice was cited by the sympathetic Omydébu as a proof that he must be now plunged in the utmost misery.
 
 The little prince * had grown into a handsome boy. His mother’s visit surprised and delighted him and he was soon telling her all his secrets. She looked at him sadly. The step that she contemplated seemed unendurably hard to take. Yet a glance at the Palace reminded her how great were the changes and upheavals that had taken place, how insecure had now become her own position at the Court.
-The Lady Kékiden still showed the same unrelenting hostility, finding at every turn some means to inconvenience or humiliate her. Her high rank, so far from protecting her, now imperilled both herself and her son. For a long while she hesitated, torn by many conflicting feelings. At last she succeeded in saying to the child: ‘ What would you think if I were to go away for a long while and, when at last I came back to see you, were to look quite different, almost as though it were another person?’ She watched his face while she spoke. ‘ What would happen to you ?’ he said, very much interested; ‘would you become like ~ old Lady Shikibu? Why do you want to be like that?’ and he laughed. It was very difficult to tell him. She began again: ‘ Shikibu is ugly because she is so old. That is not what I mean. I shall have even less hair than Shikibu and I shall wear a black dress, like the chaplain
+The Lady Kékiden still showed the same unrelenting hostility, finding at every turn some means to inconvenience or humiliate her. Her high rank, so far from protecting her, now imperilled both herself and her son. For a long while she hesitated, torn by many conflicting feelings. At last she succeeded in saying to the child: ‘ What would you think if I were to go away for a long while and, when at last I came back to see you, were to look quite different, almost as though it were another person?’ She watched his face while she spoke. ‘ What would happen to you ?’ he said, very much interested; ‘would you become like ~ old Lady Shikibu? Why do you want to be like that?’ and he laughed. It was very difficult to tell him. She began again: ‘ Shikibu is ugly because she is so old. That is not what I mean. I shall have even less hair than
+Shikibu and I shall wear a black dress, like the chaplain
 
 t Genji’s child by Fujitsubo: supposed by the world to be the late
 Emperor’s son.
@@ -828,7 +932,8 @@ Emperor’s son.
 
 whom you have seen coming to say prayers here in the evenings ; but it will be a long while before they let me come here to see you.’ He saw that she was crying and at once said very decidedly : ‘If you do not come for a long while, I shall miss you terribly.’ He too began to cry, and ashamed of his tears, turned his head away. As he did so his long hair fell rippling across his cheek. The eyes, the brow—all was as though a cast had been taken from the face she knew so well. He had not yet lost his baby-teeth. One or two of them were a little decayed, their blackness amid a row of white giving to his smile a peculiar piquancy and charm. As she watched him standing there in his half-girlish beauty and suddenly realized how like he was to his father, she became more than ever unhappy. But if the resemblance was painful to her and seemed to her at that moment almost to spoil his beauty, it was only because she dreaded the gossip to which this likeness would give rise.
 
-Genji too was longing to see his son, but while Princess Fujitsubo was at Court he was resolved to keep away.
+Genji too was longing to see his son, but while Princess
+Fujitsubo was at Court he was resolved to keep away.
 Perhaps this would make her realize how completely he had been frustrated by her harshness; for she would certainly be expecting to meet him in the young prince’s apartments.
 
 He was in very ill humour and the time hung heavily on his hands. It was now autumn and it seemed a pity not to be in the country. He decided to spend a little while at the Temple in the Cloudy Woods.: Here in the cell of his mother’s elder brother, a master of the Vinaya,? he spent several days reading the sacred texts and practising various austerities. During this time much happened both to move and delight him. The maple leaves in the sur-
@@ -838,16 +943,20 @@ He was in very ill humour and the time hung heavily on his hands. It was now aut
 
 THE SACRED TREE 67.
 
-_ rounding forests were just turning and he remembered S6j6’s song written in the same place: ‘Proud autumn fields... .’ Ina little while he had almost forgotten that this quiet place was not his home. He gathered about him a number of doctors famous for their understanding of the Holy Law and made them dispute in his presence.
+_ rounding forests were just turning and he remembered
+S6j6’s song written in the same place: ‘Proud autumn fields... .’ Ina little while he had almost forgotten that this quiet place was not his home. He gathered about him a number of doctors famous for their understanding of the Holy Law and made them dispute in his presence.
 Yet even in the midst of scenes such as these, calculated to impress him in the highest degree with the futility of all earthly desires, one figure from the fleeting world of men still rose up importunately before him and haunted every prayer. One day at dawn by the light of a sinking moon the priests of the temple were making the morning offering of fresh leaves and flowers before an image that stood near by. He could hear the clink of the silver flower-trays as they scattered chrysanthemum and maple leaves of many hues around the Buddha’s feet. It seemed to him then that the life these people led was worth while, not merely as a means to salvation but for its own pleasantness and beauty. Again and again he marvelled that he could have for so long endured his own aimless existence.
-His uncle, the Vinaya-master, had an extremely impressive voice and when he came to the passage “ None shall be cast out, but take unto him all living things that call upon his name,’ Genji envied him the assurance with which he uttered the Buddha’s promise. Why should not he too avail himself of this promise, why should not he too lead this sanctified existence? Suddenly he remembered Murasaki and his home. What must she be thinking of him? It was many days since he had seen her, and he hastened to repair this neglect: ‘I came here as an experiment,’ he wrote, ‘that I might decide whether it would not be better for me to withdraw forever from the world. Since I have been here it has been gradually becoming clearer to me that my present way of life can
+His uncle, the Vinaya-master, had an extremely impressive voice and when he came to the passage “ None shall be cast out, but take unto him all living things that call upon his name,’ Genji envied him the assurance with which he uttered the Buddha’s promise. Why should not he too avail himself of this promise, why should not he too lead this sanctified existence? Suddenly he remembered
+Murasaki and his home. What must she be thinking of him? It was many days since he had seen her, and he hastened to repair this neglect: ‘I came here as an experiment,’ he wrote, ‘that I might decide whether it would not be better for me to withdraw forever from the world. Since I have been here it has been gradually becoming clearer to me that my present way of life can
 
 68 THE SACRED TREE
 
 bring me nothing but misery ; and to-day I heard something read out loud which made a deep impression upon me and convinced me that I ought not any longer to delay. . . .’
 The letter was written on sandalwood paper of Michinoku, informally but with great elegance. With it he sent the poem: ‘ Because I left you in a home deep-girt with dewy sedge, with troubled mind I hear the wild winds blow from every side.’ This he said and much else beside. Shecried when she read it. Her answer was written on a white slip : ‘First, when the wild wind blows, flutters the dewy web that hangs upon the wilting sedge-row in the fields.” He smiled to himself with pleasure as he read it, noting how swiftly her hand had improved. He had written her so many letters that her writing had grown to be very like his, save that to his style she had added some touches of girlish delicacy and grace. In this as in all else she at least had not disappointed him.
 
-It occurred to him that Kamo was not so very far off and he thought he would send a message to the Vestal Virgin: To Chijd her maid he sent the letter: ‘ That here among strangers in deep affliction I languish unconsoled, your mistress cannot know.’ To this he added a long tale of his present woes and to the Virgin herself addressed the poem: ‘Goddess Immaculate, the memory of other days has made me bold to hang this token at thy shrine!’ And to this, quoting an old song, he added the words ‘ Would that like a ring upon the hand I might turn Time around till “then” was “‘now.”’ He wrote on light green paper, and with the letter was a twig of the Sacred Tree festooned with fluttering tassels of white as befitted the holy place to which it was addressed. In answer the maid Chij6 wrote: ‘ There is so little here to break the sameness of the long empty days that sometimes
+It occurred to him that Kamo was not so very far off and he thought he would send a message to the Vestal
+Virgin: To Chijd her maid he sent the letter: ‘ That here among strangers in deep affliction I languish unconsoled, your mistress cannot know.’ To this he added a long tale of his present woes and to the Virgin herself addressed the poem: ‘Goddess Immaculate, the memory of other days has made me bold to hang this token at thy shrine!’ And to this, quoting an old song, he added the words ‘ Would that like a ring upon the hand I might turn Time around till “then” was “‘now.”’ He wrote on light green paper, and with the letter was a twig of the
+Sacred Tree festooned with fluttering tassels of white as befitted the holy place to which it was addressed. In answer the maid Chij6 wrote: ‘ There is so little here to break the sameness of the long empty days that sometimes
 
 t Princess Asagao.
 
@@ -877,7 +986,8 @@ But soon Genji began to grow restless. His mind strayed constantly to mundane af
 The country people from far and near crowded round the gates to see him go, uncouth figures strangely gnarled and bent. His carriage was draped with black and he himself was still dressed in the drab unbecoming robes of mourning.
 Yet even the momentary glimpse of him that they caught as he entered his carriage sufficed to convince them that a prince of no ordinary beauty had been dwelling near to them and many were moved to tears.
 
-It seemed to him when he was back in his palace that Murasaki had in these last months become far less childish.
+It seemed to him when he was back in his palace that
+Murasaki had in these last months become far less childish.
 She spoke very seriously of the changes at Court and showed great concern for his future. That in these last weeks his affections had been much occupied elsewhere could hardly have escaped her notice. He remembered with a> pang that in the last poem she had sent him there was some reference to ‘the wilting sedge-row,’ and full of remorse he treated her with more than ordinary kindness. He had brought her a branch of autumn leaves from the country temple where he had been staying. Together they com-
 
 pared it with the trees in his palace garden, and found ~
@@ -891,8 +1001,10 @@ ee
 THE SACRED TREE 7r
 
 these leaves, tinged with so strong a hue that they eclipsed whatever colours were set beside them, reminded him that to her alone he had given no token of his return. The desire to have news of her so tormented him that at last he wrote a letter to Omydbu announcing that he had left the temple:
-“TI heard with surprise and joy of your Lady’s visit to the Court. I longed for news both of her and of the young prince ; but though I was uneasy on their account, I could not interrupt my appointed course of penance and study.
-Thus many days have passed since last I gave you any news. Here are some sprays of autumn leaf. Bid your Lady look at them when she feels so disposed, lest unregarded they should waste their beauty “like silken stuffs spread out by night.” ’
+“TI heard with surprise and joy of your Lady’s visit to the
+Court. I longed for news both of her and of the young prince ; but though I was uneasy on their account, I could not interrupt my appointed course of penance and study.
+Thus many days have passed since last I gave you any news. Here are some sprays of autumn leaf. Bid your
+Lady look at them when she feels so disposed, lest unregarded they should waste their beauty “like silken stuffs spread out by night.” ’
 
 They were huge, leaf-laden boughs, and when she looked closer, Fujitsubo saw that the usual tiny strip of paper, such as he always used in writing to her, was tied to one of them. Her gentlewomen were watching her, and as she examined the offering she felt herself blushing. So he was still in the same deplorable state of mind! Surely he must realize that it was very embarrassing for her to receive offerings of this kind from one who was known to be her admirer! Wishing that he would show more regard for her feelings and reputation she bade a servant put the boughs in a vase and stand it against one of the pillows on the verandah, as far out of the way as possible.
 
@@ -900,21 +1012,30 @@ In her reply she confined herself to matters of business upon which she needed h
 
 72 THE SACRED TREE
 
-at leisure settled down to a long conversation. In person His Majesty much resembled the late Emperor, but he was of a quicker and livelier disposition. He was very easy to get on with and they were soon exchanging recollections of their late father. The Emperor had heard that Genji was still on intimate terms with his aunt the Princess Oborozuki, and had on his own account observed many signs of such an attachment. If the affair had begun since the Princess’s arrival at Court he would have felt bound to take cognizance of it. But he knew that the friendship between them was of very old standing and felt that under these circumstances there was no great impropriety in it.
+at leisure settled down to a long conversation. In person
+His Majesty much resembled the late Emperor, but he was of a quicker and livelier disposition. He was very easy to get on with and they were soon exchanging recollections of their late father. The Emperor had heard that Genji was still on intimate terms with his aunt the Princess
+Oborozuki, and had on his own account observed many signs of such an attachment. If the affair had begun since the
+Princess’s arrival at Court he would have felt bound to take cognizance of it. But he knew that the friendship between them was of very old standing and felt that under these circumstances there was no great impropriety in it.
 
 They discussed all manner of affairs together, including their Chinese studies, and the Emperor consulted him about the interpretation of various difficult passages. They then repeated to one another such poems of gallantry as they had lately addressed to ladies of the Court, and it was in the course of this conversation that the Emperor mentioned his admiration of the Lady Rokujé’s daughter and his distress on the occasion of her departure for Ise. This emboldened Genji, and soon he was telling the Emperor about his own visit to the Palace-in-the-Fields and all the sad circumstances attending it. The waning moon had begun at last to rise. ‘It is at such moments as this,’ said the Emperor sadly, ‘ that one longs for music.’ !
 
-Genji now took his leave, explaining that he must wait upon the ex-Empress before she retired again to her own home. ‘ You will remember,’ he said, ‘that the late Emperor our father committed the Heir Apparent to my guardianship and protection. There happens unfortunately to be no one else to watch over his interests, and as I am very uneasy concerning his future I am obliged to take counsel fairly frequently with his mother.’ ‘Our father
+Genji now took his leave, explaining that he must wait upon the ex-Empress before she retired again to her own home. ‘ You will remember,’ he said, ‘that the late
+Emperor our father committed the Heir Apparent to my guardianship and protection. There happens unfortunately to be no one else to watch over his interests, and as I am very uneasy concerning his future I am obliged to take counsel fairly frequently with his mother.’ ‘Our father
 
 + The Court was still in mourning and music was not allowed,
 
 THE SACRED TREE 73
 
-certainly asked me to retain him as Heir Apparent,’ replied the Emperor, ‘and I have always tried to help him in any way I could. But there is really nothing much that I can do for him. I hear he has made astonishing progress with his handwriting and is in every way satisfactory.
-I am afraid he is more likely to be a credit to me than ITahelp to him.’ ‘ He does indeed seem to be in most ways very forward and intelligent,’ said Genji, ‘ but his character is still quite unformed.’ And after some further description of the child’s attainments he proceeded to the Heir Apparent’s apartments.
+certainly asked me to retain him as Heir Apparent,’ replied the Emperor, ‘and I have always tried to help him in any way I could. But there is really nothing much that
+I can do for him. I hear he has made astonishing progress with his handwriting and is in every way satisfactory.
+I am afraid he is more likely to be a credit to me than
+ITahelp to him.’ ‘ He does indeed seem to be in most ways very forward and intelligent,’ said Genji, ‘ but his character is still quite unformed.’ And after some further description of the child’s attainments he proceeded to the Heir
+Apparent’s apartments.
 
-There was a certain To no Bén, a son of Kokiden’s elder brother To Dainagon. Being young, good-looking and popular he had grown somewhat out of hand. This young man was now on his way to the rooms of his sister Princess Reikeiden. For a moment Genji’s servants who were preceding him to the Heir Apparent’s rooms blocked his path and forced him to stand waiting till they had passed.
-In a low voice, but quite distinctly enough for Genji to hear every word, the young courtier chanted the lines ‘When a white rainbow crossed the sun the Crown Prince ! trembled.’ Genji flushed, but it was obviously best to let the matter pass.
+There was a certain To no Bén, a son of Kokiden’s elder brother To Dainagon. Being young, good-looking and popular he had grown somewhat out of hand. This young man was now on his way to the rooms of his sister Princess
+Reikeiden. For a moment Genji’s servants who were preceding him to the Heir Apparent’s rooms blocked his path and forced him to stand waiting till they had passed.
+In a low voice, but quite distinctly enough for Genji to hear every word, the young courtier chanted the lines
+‘When a white rainbow crossed the sun the Crown Prince ! trembled.’ Genji flushed, but it was obviously best to let the matter pass.
 
 That K6okiden should have succeeded in infecting her whole clan with her venomous hostility towards him was both vexatious and alarming. Genji was indeed much disquieted ; but he contrived on all such occasions to conceal his discomfiture.
 
@@ -926,12 +1047,15 @@ t The Crown Prince sent an assassin to murder the King of Ch'in; whereupon the a
 
 times as this that the old Emperor would call for music.
 Fujitsubo remembered those dazzling midnight parties.
-Here were the old courtyards, the old gardens and rooms, and yet this was not the Palace after all! Through Omyébu her maid she sent to him the poem: ‘ Though now dark exhalations hide from sight the Palace of the Ninefold Wall, yet goes my heart to the bright moon? that far above the cloud-bank dwells.’ She did not in this message give any hint that she wished to see him ; yet her tone was not unkind, and forgetting all his rancour he wrote with tears in his eyes: ‘ Though lovely still as in past years the moonbeams of this night, for me in vain their beauty, since now in shadows of unkindness they are wrapped.’
+Here were the old courtyards, the old gardens and rooms, and yet this was not the Palace after all! Through
+Omyébu her maid she sent to him the poem: ‘ Though now dark exhalations hide from sight the Palace of the
+Ninefold Wall, yet goes my heart to the bright moon? that far above the cloud-bank dwells.’ She did not in this message give any hint that she wished to see him ; yet her tone was not unkind, and forgetting all his rancour he wrote with tears in his eyes: ‘ Though lovely still as in past years the moonbeams of this night, for me in vain their beauty, since now in shadows of unkindness they are wrapped.’
 
 She was to leave the Palace at dawn and was much preoccupied with the young prince her son. In her anxiety for his future she overwhelmed him with warnings and instructions. The child understood but little of what she was saying, and seeing that his attention had wandered, she felt more than ever that he was of no age to shift for himself. He usually went to bed very early, but on this occasion he had asked to sit up till his mother started.
 It was evident that he was very much upset by her departure, but he was very brave about it, and this made her feel more than ever remorseful at leaving him.
 
-Genji could not banish from his mind the thought of T6 no Bén’s insolent behaviour. It spoilt all his enjoyment in life and for a long while he wrote to no one, not even to Oborozuki. The autumn rains set in and still no word came from him. She began to wonder what could be amiss, and at last sent him the poem: ‘ While leaf by leaf autumn has stripped the trees, all this long windy while have I in sadness waited for the news that did not come.’
+Genji could not banish from his mind the thought of
+T6 no Bén’s insolent behaviour. It spoilt all his enjoyment in life and for a long while he wrote to no one, not even to Oborozuki. The autumn rains set in and still no word came from him. She began to wonder what could be amiss, and at last sent him the poem: ‘ While leaf by leaf autumn has stripped the trees, all this long windy while have I in sadness waited for the news that did not come.’
 
 t Ie, the late Emperor.
 
@@ -942,7 +1066,8 @@ THE SACRED TREE 75
 with him in secret ; moreover the poem itself was not at all displeasing. Genji detained the messenger, and going to his desk opened the drawer where he kept his Chinese writing-paper and chose the prettiest piece he could find.
 Mending his pen with the greatest care, he indited a note so elegant even in its outside appearance that on its arrival there was quite a stir among the ladies who were at her side. Who could be the sender of such a missive? Significant glances were exchanged. ‘I have for some while, for reasons about which it would be useless to speak, been in the last depths of depression.’ So he wrote and to this he added the poem: ‘ Why, think you, fell the rains of autumn yet faster than of yore? It was my tears that swelled them, my tears because we could not meet.’ He told her too that if the path of their friendship were but clear, he should soon forget the rain and his depression and all that was amiss in the world. He took much pains with this letter. There were several other people who had written to complain of his neglect, but though he sent them all encouraging replies there were some of them about whom he did not feel very strongly one way or the other.
 
-On the anniversary of the Emperor’s death, in addition to the usual ceremonies, he caused the Service of the Eight Recitalst to be celebrated with particular magnificence.
+On the anniversary of the Emperor’s death, in addition to the usual ceremonies, he caused the Service of the Eight
+Recitalst to be celebrated with particular magnificence.
 The day of national mourning was the first of the eleventh month. A heavy snow was falling. He sent to Fujitsubo the poem: ‘ Though once again the time of his departure has come back, not yet dare hope we for the day when we shall meet.’2 It happened that on that day she felt in utter despair, seeing no hope of happiness on any side.
 
 t Of the Hokkeky6.
@@ -972,7 +1097,9 @@ her flatterers, the ceremony was attended by the greater
 part of those about the Court. The readers of this third day had been chosen with especial care, and when they, came to the passage: ‘ Then he gathered sticks for firewood and plucked wild berries and the fruit of the mountains and trees,’ the words that all had heard so many times before took on a strange significance. It fell to the lot of the dead man’s sons to officiate at the altar, circling it with gold and silver dishes held aloft in their hands, and these dishes piled high with offerings of many kinds. This rite was performed by Genji with a grace and deftness that was not equalled by any of his companions. You will say that I have noted this superiority many times before ; that is true, and I can only plead in excuse that people were actually struck by it afresh each time they saw him.
 
 The last day’s Recital was on behalf of her own salvation.
-To the astonishment of all present it was announced that she herself wished to take this opportunity of abandoning the world, and had desired the clergy to intimate her renunciation to the Lord Buddha. It may well be imagined with what consternation both Prince Hydbukyo her brother and Genji himself received this utterly unexpected announcement. It was made in the middle of the service, and Hydébukyé, without waiting for the Recital to end, left his seat and went at once to her side. But all his pleading was in vain. At the end of the service she sent for the Head of the Tendai Sect and told him that she was ready to receive the Rules forthwith. Her uncle the High Priest of Yogawa thereupon ascended the dais and shaved her head. A murmur of horror ran through the hall; there was a sound of sobbing. There is something strangely moving in the spectacle of such a renunciation, even when
+To the astonishment of all present it was announced that she herself wished to take this opportunity of abandoning the world, and had desired the clergy to intimate her renunciation to the Lord Buddha. It may well be imagined with what consternation both Prince Hydbukyo her brother and Genji himself received this utterly unexpected announcement. It was made in the middle of the service, and
+Hydébukyé, without waiting for the Recital to end, left his seat and went at once to her side. But all his pleading was in vain. At the end of the service she sent for the
+Head of the Tendai Sect and told him that she was ready to receive the Rules forthwith. Her uncle the High Priest of Yogawa thereupon ascended the dais and shaved her head. A murmur of horror ran through the hall; there was a sound of sobbing. There is something strangely moving in the spectacle of such a renunciation, even when
 
 t The bishop of the Enryakuji on Mount Hie.
 
@@ -1017,11 +1144,15 @@ Now that Fujitsubo had definitely embraced the religious life she felt that ther
 
 THE SACRED TREE 8r
 
-The close of that year ended the period of Court mourning, and the New Year was celebrated at the Palace with the usual festivities, including the Imperial Banquet and the Dance Songs.t But of these things no echo reached Fujitsubo’s house. Day after day was spent in prayers, penances and meditations on the life to come, and he who had been at once her comfort and despair no longer found any place in her thoughts. She continued to use the old palace-chapel for her daily observances; but for the celebration of more elaborate rites she built a new chapel in front of the west wing, but at some distance from the house.
+The close of that year ended the period of Court mourning, and the New Year was celebrated at the Palace with the usual festivities, including the Imperial Banquet and the
+Dance Songs.t But of these things no echo reached
+Fujitsubo’s house. Day after day was spent in prayers, penances and meditations on the life to come, and he who had been at once her comfort and despair no longer found any place in her thoughts. She continued to use the old palace-chapel for her daily observances; but for the celebration of more elaborate rites she built a new chapel in front of the west wing, but at some distance from the house.
 
-He visited her on New Year’s Day. Nowhere was there a sign of renewal or rejoicing. The house was very quiet and seemed almost deserted. Here and there stood a few of her most devoted retainers, looking (or was it only his fancy ?) very downcast and depressed. Of the usual New Year offerings from the Palace only the white horse? had this year arrived. The gentlewomen of the house could not but remember how at this season in former years princes and courtiers had thronged these halls. Now they drove straight past, making one and all for the great palace in the next Ward.3
+He visited her on New Year’s Day. Nowhere was there a sign of renewal or rejoicing. The house was very quiet and seemed almost deserted. Here and there stood a few of her most devoted retainers, looking (or was it only his fancy ?) very downcast and depressed. Of the usual New
+Year offerings from the Palace only the white horse? had this year arrived. The gentlewomen of the house could not but remember how at this season in former years princes and courtiers had thronged these halls. Now they drove straight past, making one and all for the great palace in the next Ward.3
 
-This was under the circumstances perfectly natural and Fujitsubo had fully expected it. Yet when it happened she became very depressed. But now the arrival of one whom she would not have exchanged for a thousand visitors put all this chagrin out of her head.
+This was under the circumstances perfectly natural and
+Fujitsubo had fully expected it. Yet when it happened she became very depressed. But now the arrival of one whom she would not have exchanged for a thousand visitors put all this chagrin out of her head.
 
 So great were the changes that had taken place since he was last in her room that for a while he could do nothing but stare about him in bewilderment.
 
@@ -1039,7 +1170,8 @@ The canopy of her dais and the hangings of her screenof-state were now of dark b
 
 The ice on the lake was just beginning to break up.
 The willows on the banks showed a faint tinge of green ; they at least remembered that a new season had begun.
-These and other portents of the approaching spring he watched till it grew dark. From behind the curtains Fujitsubo gazed at him as he sat singing softly to himself the song: ‘ Happy the fisher-folk! that dwell . . .’; she thought that in all the world there could be no one so beautiful.
+These and other portents of the approaching spring he watched till it grew dark. From behind the curtains
+Fujitsubo gazed at him as he sat singing softly to himself the song: ‘ Happy the fisher-folk! that dwell . . .’; she thought that in all the world there could be no one so beautiful.
 
 She remained all the while behind her curtains, but a great part of the room was taken up by images and altars, so that she was obliged to let him sit very near the dais and he did not feel wholly cut off from her.
 
@@ -1056,7 +1188,9 @@ It was the time when the yearly distribution of honours took place. Fujitsubo’
 There was a great deal of disappointment and annoyance.
 Moreover on the ground that she would shortly have to give up her official rank and would not then be able to maintain so large an establishment,t many other changes and readjustments were made.
 
-All this she had expected. It was indeed the inevitable consequence of her retirement from secular life ; but when she saw her former pensioners and retainers going about with dismal faces and in many instances left without proper support, she was very much upset. But above all her thoughts were centred on one persistent desire; that, even though she herself should come to utter ruin, the Heir Apparent might in due course come peacefully to the Throne, and it was to this end that she caused perpetual services to be celebrated in the chapel attached to her
+All this she had expected. It was indeed the inevitable consequence of her retirement from secular life ; but when she saw her former pensioners and retainers going about with dismal faces and in many instances left without proper support, she was very much upset. But above all her thoughts were centred on one persistent desire; that, even though she herself should come to utter ruin, the
+Heir Apparent might in due course come peacefully to the
+Throne, and it was to this end that she caused perpetual services to be celebrated in the chapel attached to her
 house. |
 
 To what secret peril was the young prince’s life exposed ?
@@ -1069,17 +1203,20 @@ t The State grant allowed to an ex-Empress was sufficient to maintain 2,000 depe
 of mind. Genji, for his part, regarded them as by no means superfluous.
 
 His own servants and retainers had in the recent distribution of honours fared little better than hers and were in very ill humour. Thoroughly discontented with the march of public affairs both they and their master henceforward appeared but seldom at Court. About this time the Minister of the Left decided to send in his resignation.
-The changes in his home as well as the decline of his own political influence had recently told very much upon his spirit and he no longer felt equal to his charge. The Emperor remembered the unbounded confidence which his father had placed in this Minister’s sagacity, and how in his last hours the old Emperor had said that to dispense with such a man’s counsel must needs endanger the security of the Throne. He was therefore very reluctant to give this resignation effect and fora while attempted toignoreit. But the Minister stuck to his point and, though his retirement had not been formally accepted, no longer appeared at Court.
+The changes in his home as well as the decline of his own political influence had recently told very much upon his spirit and he no longer felt equal to his charge. The
+Emperor remembered the unbounded confidence which his father had placed in this Minister’s sagacity, and how in his last hours the old Emperor had said that to dispense with such a man’s counsel must needs endanger the security of the Throne. He was therefore very reluctant to give this resignation effect and fora while attempted toignoreit. But the Minister stuck to his point and, though his retirement had not been formally accepted, no longer appeared at Court.
 
 Henceforward the whole government of. the country fell into the hands of a single family, that of Kdkiden’s father, the Minister of the Right. The powerful influence of the retired Minister had indeed been the last check upon the complete dominance of this ascendant faction, and _ his withdrawal from public affairs was regarded with grave apprehension both by the young Emperor himself and by all right-thinking people.
 
-The late Minister’s sons, who had hitherto enjoyed a consideration in the world somewhat beyond that to which their own abilities would have entitled them, were mortified to discover that they could no longer have everything their own way. The most crestfallen of them all was T6 no Chij6, who through his connexion! with the family which
+The late Minister’s sons, who had hitherto enjoyed a consideration in the world somewhat beyond that to which their own abilities would have entitled them, were mortified to discover that they could no longer have everything their own way. The most crestfallen of them all was T6 no
+Chij6, who through his connexion! with the family which
 
 His wife was the fourth daughter of the Minister of the Right.
 
 THE SACRED TREE 85
 
-was now dominant, might have been expected to fare rather better than the rest. Unfortunately he was still on very bad terms with his wife, and his neglect of her had deeply offended the Minister, who no longer received Chiijé as a son-in-law. No doubt as a punishment for his misdemeanour, his name had been altogether omitted from the list of New Year honours and promotions. Such things however did not much interest him and he was not nearly so disappointed as the Minister had hoped. He could indeed hardly expect to enjoy much influence when even Genji’s fortunes were so obviously on the decline, and leaving public business to look after itself he would go off to Genji’s palace, where the two of them spent the time in the study of music and letters. Often they would remind one another of the many absurd exploits in which they had once been rivals ; and even in their present quiet pursuits the old rivalry continued. Genji was much occupied with the readings of Holy Scripture which are appointed for spring and autumn, and with the performance of various other annual observances.t' He also gathered round him a number of scholars who seemed, no doubt owing to the present state of public affairs, to be out of employment, and put them to writing Chinese poems and essays. He also spent many hours in playing literary games such as rhyme-covering and the like. He soon became so interested in these trivial pursuits that for a month on end he never once set foot in the palace. This incivility, together with his enthusiasm for what were considered frivolous and undignified occupations, was commented upon very unfavourably in many quarters.
+was now dominant, might have been expected to fare rather better than the rest. Unfortunately he was still on very bad terms with his wife, and his neglect of her had deeply offended the Minister, who no longer received Chiijé as a son-in-law. No doubt as a punishment for his misdemeanour, his name had been altogether omitted from the list of New Year honours and promotions. Such things however did not much interest him and he was not nearly so disappointed as the Minister had hoped. He could indeed hardly expect to enjoy much influence when even
+Genji’s fortunes were so obviously on the decline, and leaving public business to look after itself he would go off to Genji’s palace, where the two of them spent the time in the study of music and letters. Often they would remind one another of the many absurd exploits in which they had once been rivals ; and even in their present quiet pursuits the old rivalry continued. Genji was much occupied with the readings of Holy Scripture which are appointed for spring and autumn, and with the performance of various other annual observances.t' He also gathered round him a number of scholars who seemed, no doubt owing to the present state of public affairs, to be out of employment, and put them to writing Chinese poems and essays. He also spent many hours in playing literary games such as rhyme-covering and the like. He soon became so interested in these trivial pursuits that for a month on end he never once set foot in the palace. This incivility, together with his enthusiasm for what were considered frivolous and undignified occupations, was commented upon very unfavourably in many quarters.
 
 The summer rains had set in, and one day when a steady downpour made other amusements impossible Chijo arrived
 
@@ -1101,7 +1238,8 @@ He sang well and could play the shd. Genji was very fond of him and they used of
 THE SACRED TREE 87
 
 as grandson of the all-powerful Minister of the Right he was treated by every one at Court with great deference.
-But he was also not only handsome but extremely intelligent, and in the present company his performance received so much encouragement that he was soon singing that rather noisy song the Ballad of Takasago, which he got through with great credit and applause. As a reward for this song Genji laid his own cloak on the boy’s shoulders, and as he sat flushed with the excitement of the party and wearing only an unlined shirt of thin gauze that showed the delicate texture of his skin beneath, the old doctors of literature stared at him with delight and amazement from the distant part of the room where they had respectfully taken up their stand ; and many of them shed tears of wonder and delight. At the close of the stanza: ‘ May I be there where lilies bloom’ Chij6 picked up the winebowl and handed it to Genji, reciting as he did so the poem :
+But he was also not only handsome but extremely intelligent, and in the present company his performance received so much encouragement that he was soon singing that rather noisy song the Ballad of Takasago, which he got through with great credit and applause. As a reward for this song Genji laid his own cloak on the boy’s shoulders, and as he sat flushed with the excitement of the party and wearing only an unlined shirt of thin gauze that showed the delicate texture of his skin beneath, the old doctors of literature stared at him with delight and amazement from the distant part of the room where they had respectfully taken up their stand ; and many of them shed tears of wonder and delight. At the close of the stanza: ‘ May
+I be there where lilies bloom’ Chij6 picked up the winebowl and handed it to Genji, reciting as he did so the poem :
 “Not the first rose that but this morning opened on the tree, with thy fair face would I compare.’ Laughing, Genji took the cup and whispered the poem: ‘ Their time they knew not, the rose-buds that to-day unclosed. For all their fragrance and their freshness the summer rains have washed away.’ Then Chtjo, who had become somewhat excited, accused Genji of toying with the wine-bowl and forced him to drink what he considered a proper draught.
 
 Much else happened before the banquet closed. But to describe in detail all that was said and done on an occasion such as this would, I think, be very unfair to the persons concerned. I will therefore observe Tsurayuki’s warning and refrain from tiring you with any further particulars.
@@ -1109,7 +1247,8 @@ Suffice it to say that the company made a great many poems both in Chinese and J
 
 88 THE SACRED TREE
 
-help thinking of the passage in Chinese history where the Duke of Chou boasts that he is ‘ the son of King Wen and the brother of King Wu.’ These were very good names and fitted his case exactly. ‘Son of King Wen, brother of King Wu.’ Suddenly, as he murmured these words, he remembered that the Chinese duke had added ‘and uncle of King Ch’éng.’ But here he was on difficult ground ; something seemed to have gone wrong with the parallel. The ‘ King Ch’éng’?! of his case, though something more than a nephew, was still a very long way from being a king!
+help thinking of the passage in Chinese history where the
+Duke of Chou boasts that he is ‘ the son of King Wen and the brother of King Wu.’ These were very good names and fitted his case exactly. ‘Son of King Wen, brother of King Wu.’ Suddenly, as he murmured these words, he remembered that the Chinese duke had added ‘and uncle of King Ch’éng.’ But here he was on difficult ground ; something seemed to have gone wrong with the parallel. The ‘ King Ch’éng’?! of his case, though something more than a nephew, was still a very long way from being a king!
 
 Prince Sochi no Miya 2 frequently joined these gatherings, and as he was not only a man of taste and fashion but also an excellent performer on various instruments, his presence added greatly to the pleasure of the company.
 
@@ -1121,7 +1260,8 @@ t The Heir Apparent, Genji’s son by Fujitsubo, supposed to be the old Emperor�
 
 THE SACRED TREE 89
 
-at the time Kokiden was also staying in the house. This made Genji’s visits particularly imprudent, but it was just this added risk which attracted him and induced him to repeat them. It was not of course long before several inmates of the house became aware that something of this kind was going on, but they were too frightened of Kékiden to say anything to her about it, nor had the Minister of the Right any suspicion whatever.
+at the time Kokiden was also staying in the house. This made Genji’s visits particularly imprudent, but it was just this added risk which attracted him and induced him to repeat them. It was not of course long before several inmates of the house became aware that something of this kind was going on, but they were too frightened of Kékiden to say anything to her about it, nor had the Minister of the
+Right any suspicion whatever.
 
 One night when Genji was with her a violent storm suddenly came on. The rain fell in such torrential floods as to be quite alarming and just after midnight tremendous crashes of thunder began. Soon the whole place was astir.
 The young princes and Kdékiden’s gentlemen-in-attendance seemed to be wandering all over the house, while the ladiesin-waiting, terrified by the thunderstorm, were clinging to one another hysterically in the passage just outside. There were people everywhere and Genji began to wonder how he was ever going to escape.
@@ -1131,7 +1271,8 @@ He first paid his elder daughter a visit, and then, just at a moment when the ra
 
 90 THE SACRED TREE
 
-on, but somehow or other I didn’t. Your brothers were on duty at the Palace last night. Just fancy...’ So he went on, speaking in an excited inconsequent manner which, even in his present quandary, Genji could not help contrasting with the gravity and good-sense of that other Minister, Aoi’s father, and he smiled to himself. Really if he had so much to say he had better come right inside and have done with it. Oborozuki, determined to screen her lover if she could, now crept to the edge of the bed and issued cautiously from between the curtains. Her face was so flushed and she looked so very ill at ease that her father was quite alarmed. ‘ What have you been doing ?’ he said, ‘you are not looking at all well. I am afraid we stopped the treatment too soon. These attacks are very troublesome to get rid of....’° As he spoke his eye suddenly fell upon a man’s pale violet-coloured belt that had got mixed up with her clothes, and at the same time he noticed a piece of paper with writing upon it lying near the bed. How did these things come to be in his daughter’s room? ‘ Whose is this?’ he asked, pointing at the paper. ‘I think you had better give it to me; it may be something important. I shall probably know the writing.’ She looked where he was pointing. Yes, there was Genji’s paper lying conspicuously upon the floor.
+on, but somehow or other I didn’t. Your brothers were on duty at the Palace last night. Just fancy...’ So he went on, speaking in an excited inconsequent manner which, even in his present quandary, Genji could not help contrasting with the gravity and good-sense of that other
+Minister, Aoi’s father, and he smiled to himself. Really if he had so much to say he had better come right inside and have done with it. Oborozuki, determined to screen her lover if she could, now crept to the edge of the bed and issued cautiously from between the curtains. Her face was so flushed and she looked so very ill at ease that her father was quite alarmed. ‘ What have you been doing ?’ he said, ‘you are not looking at all well. I am afraid we stopped the treatment too soon. These attacks are very troublesome to get rid of....’° As he spoke his eye suddenly fell upon a man’s pale violet-coloured belt that had got mixed up with her clothes, and at the same time he noticed a piece of paper with writing upon it lying near the bed. How did these things come to be in his daughter’s room? ‘ Whose is this?’ he asked, pointing at the paper. ‘I think you had better give it to me; it may be something important. I shall probably know the writing.’ She looked where he was pointing. Yes, there was Genji’s paper lying conspicuously upon the floor.
 Were there no means of heading her father away from it ?
 She could think of none and did not attempt to answer his question. It was evident that she was acutely embarrassed, and even though she was his own child he ought to have remembered that she was now a lady of some consequence, whose feelings, however reprehensible might be her conduct, he was bound in some measure to respect.
 Unfortunately there was not in his nature a particle either of moderation or restraint. He stooped to pick up the paper, and as he did so, without the slightest hesitation
@@ -1151,7 +1292,10 @@ Unfortunately he looked upon her as still more or less
 
 Q2 THE SACRED TREE
 
-betrothed to Genji and left her severely alone. One would have thought she had suffered enough already! It is really disgusting, after what has happened, that he should have the face to start the thing all over again. You may say that a young man is bound to have his fling; but this Prince Genji goes a great deal too far. I hear that he has been behaving very badly with the Vestal Virgin of Kamo, carrying on a secret correspondence with her, and according to some people going a good deal further than that. If he has no respect for her holy calling he might at least realize that this kind of thing does his own reputation no good. How anyone holding an important and responsible position in the State can bring himself to behave in this way I simply cannot imagine. ...’ Kokiden had always detested Genji and she now burst out angrily: ‘ They call him their Emperor, but from the very beginning they have gone out of their way to heap every sort of indignity upon him. Even before he came to the Throne they had already begun to treat him abominably. Remember how the Minister of the Left behaved about the marriage of his cherished only daughter! He insisted forsooth in giving her to this wretched Prince Genji instead of to my son, though my boy was older and had already been proclaimed Heir Apparent, while Genji did not count as a member of the royal family at all and was so young that the wedding took place on the same day as his Initiation! We too, you may remember, were planning to give my sister to Genji when we were outwitted by this hasty wedding, of which till the last minute no one was given the slightest intimation. Every one was indeed astonished that we should allow ourselves to be tricked in this unscrupulous fashion. We should all much have preferred to see her married to this young man, but when that fell through there was nothing for it but to do the best
+betrothed to Genji and left her severely alone. One would have thought she had suffered enough already! It is really disgusting, after what has happened, that he should have the face to start the thing all over again. You may say that a young man is bound to have his fling; but this
+Prince Genji goes a great deal too far. I hear that he has been behaving very badly with the Vestal Virgin of
+Kamo, carrying on a secret correspondence with her, and according to some people going a good deal further than that. If he has no respect for her holy calling he might at least realize that this kind of thing does his own reputation no good. How anyone holding an important and responsible position in the State can bring himself to behave in this way I simply cannot imagine. ...’ Kokiden had always detested Genji and she now burst out angrily: ‘ They call him their Emperor, but from the very beginning they have gone out of their way to heap every sort of indignity upon him. Even before he came to the Throne they had already begun to treat him abominably. Remember how the Minister of the Left behaved about the marriage of his cherished only daughter! He insisted forsooth in giving her to this wretched Prince Genji instead of to my son, though my boy was older and had already been proclaimed Heir Apparent, while Genji did not count as a member of the royal family at all and was so young that the wedding took place on the same day as his
+Initiation! We too, you may remember, were planning to give my sister to Genji when we were outwitted by this hasty wedding, of which till the last minute no one was given the slightest intimation. Every one was indeed astonished that we should allow ourselves to be tricked in this unscrupulous fashion. We should all much have preferred to see her married to this young man, but when that fell through there was nothing for it but to do the best
 
 a
 
@@ -1159,12 +1303,17 @@ a
 
 THE SACRED TREE 93
 
-we could for her at Court. It is really extraordinary that after all the painful experiences she has had with this wretch she should still imagine she can make a permanent conquest of him. I have no doubt he is treating the Vestal Virgin in just the same way; and his behaviour in this matter, as indeed in many others, is causing His Majesty the greatest anxiety; which is not to be wondered at, seeing that the heir to the Throne is entirely in this Prince Genji’s hands.’
+we could for her at Court. It is really extraordinary that after all the painful experiences she has had with this wretch she should still imagine she can make a permanent conquest of him. I have no doubt he is treating the Vestal
+Virgin in just the same way; and his behaviour in this matter, as indeed in many others, is causing His Majesty the greatest anxiety; which is not to be wondered at, seeing that the heir to the Throne is entirely in this Prince
+Genji’s hands.’
 
-She went on in this strain for so long and with so much rancour that her father, who never remained angry for more than a short time, soon began to sympathize with Genji rather than with her and was sorry that he had mentioned the matter at all. ‘I think that for the present,’ he said, “‘ you had better not speak of this to anyone, not even to His Majesty your son, Prince Genji’s conduct is certainly outrageous ; but you are very fond of your sister and you cannot denounce him without getting her too into trouble. Leave the matter to me. I intend to speak to her very seriously, and if this has no effect, then we shall have done our best and she must take the consequences.’
-But it was too late to mend matters ; she was indeed only further exasperated by his attempt to conciliate her. That Genji should have been carrying on this intrigue in her own house, and that too at a time when he knew she was in residence, showed an impudent contempt for her authority which deeply wounded her, and all that she now thought of was how best she might use this discovery to his undoing.
+She went on in this strain for so long and with so much rancour that her father, who never remained angry for more than a short time, soon began to sympathize with
+Genji rather than with her and was sorry that he had mentioned the matter at all. ‘I think that for the present,’ he said, “‘ you had better not speak of this to anyone, not even to His Majesty your son, Prince Genji’s conduct is certainly outrageous ; but you are very fond of your sister and you cannot denounce him without getting her too into trouble. Leave the matter to me. I intend to speak to her very seriously, and if this has no effect, then we shall have done our best and she must take the consequences.’
+But it was too late to mend matters ; she was indeed only further exasperated by his attempt to conciliate her. That
+Genji should have been carrying on this intrigue in her own house, and that too at a time when he knew she was in residence, showed an impudent contempt for her authority which deeply wounded her, and all that she now thought of was how best she might use this discovery to his undoing.
 
-CHAPTER XI THE VILLAGE OF FALLING FLOWERS
+CHAPTER XI
+THE VILLAGE OF FALLING FLOWERS
 
 HE outlook was very black. Not only were his
 
@@ -1172,7 +1321,8 @@ HE outlook was very black. Not only were his
 but also his position at Court was being made every
 
 day more difficult. So despondent did he become that he had serious thoughts of giving everything up and quitting the Capital. But this was by no means easy now that so many persons were dependent upon him. For example there was Lady Reikeiden, a lady of his father’s Court.
-She had no children to look after her and had, since the old Emperor’s death, been living in very bad: circumstances.
+She had no children to look after her and had, since the old
+Emperor’s death, been living in very bad: circumstances.
 But for Genji’s assistance she would never have pulled through. With her lived a sister much younger than herself with whom he had once had a fugitive affair when both of them were living at the Palace. He never forgot anyone to whom he had stood, even for the briefest period, in such a relation as this. Their friendship had never been resumed ; but he had reason to suppose that on her side the attachment was still as strong as ever. During the period of emotional tumult through which he had just passed he had many times brooded upon his relations with this lady. At last he felt that he could neglect her no longer, and the rains of the fifth month having given place to an enchanting spell of fine warm weather, he set out for her sister’s house. He went without any outriders and took care that there should be nothing to distinguish his coach
 
 _ ie
@@ -1188,7 +1338,9 @@ t Ie. as a wagon or Japanese zithern, not in the Chinese style. 2 See vol. i, p.
 96 THE SACRED TREE
 
 rain?’ Koremitsu made sure that they were only pretending not to know who their visitor was. The lady indeed, though she hid her feelings from the rest, was very loath to send Koremitsu away with this hollow message.
-But so long a time had elapsed since her adventure with Genji that she may very well have had good reasons for doing so. Suddenly, as he drove away, there came into his mind a picture of this lady dancing with four others at the Palace. Yes, that was who she was. She had been one of the Gosechi dancers one winter long ago. How much he had admired her! And for a moment he felt about her exactly as he had felt before. It was this strange capacity
+But so long a time had elapsed since her adventure with
+Genji that she may very well have had good reasons for doing so. Suddenly, as he drove away, there came into his mind a picture of this lady dancing with four others at the
+Palace. Yes, that was who she was. She had been one of the Gosechi dancers one winter long ago. How much he had admired her! And for a moment he felt about her exactly as he had felt before. It was this strange capacity
 
 of his for re-creating in its full intensity an emotion sus- — pended for months or even years and overlaid by a 7 thousand intervening distractions, that gained for him, faithless though he was, so large a number of persistent admirers.
 
@@ -1217,7 +1369,8 @@ receive him.
 
 oe
 
-CHAPTER XII EXILE AT SUMA
+CHAPTER XII
+EXILE AT SUMA
 
 HE intrigue against him was becoming every day
 
@@ -1231,9 +1384,11 @@ This did not matter, for a thickly populated, noisy place was not at all what he
 
 100 THE SACRED TREE
 
-never really enjoyed himself and in the end dreaded even these short absences almost as much as she did. Now he was going away not for a fixed number of days or even years, but for a huge, incalculable period of time ; perhaps (for who knew what might not happen either to him or her ?) forever. The thought that he might never see her again was unendurable and he began to devise a scheme for hiding her in his retinue and secretly taking her with him.
+never really enjoyed himself and in the end dreaded even these short absences almost as much as she did. Now he was going away not for a fixed number of days or even years, but for a huge, incalculable period of time ; perhaps
+(for who knew what might not happen either to him or her ?) forever. The thought that he might never see her again was unendurable and he began to devise a scheme for hiding her in his retinue and secretly taking her with him.
 He soon saw however that this was quite impracticable.
-First there was the difficult sea-journey; and then, at Suma, the total lack of amusements and society. The waves and winds of that desolate shore would make poor companions for one used to the gaieties of a fashionable ~ house. It would moreover be utterly impossible in such a place to make adequate provision for the comfort of a fastidious and delicately-nurtured lady. Her presence would soon involve him in all sorts of difficulties and anxieties. She herself felt that she would rather face every danger, every hardship, than be left behind at the Nij6-in, and that he should doubt her courage wounded her deeply.
+First there was the difficult sea-journey; and then, at
+Suma, the total lack of amusements and society. The waves and winds of that desolate shore would make poor companions for one used to the gaieties of a fashionable ~ house. It would moreover be utterly impossible in such a place to make adequate provision for the comfort of a fastidious and delicately-nurtured lady. Her presence would soon involve him in all sorts of difficulties and anxieties. She herself felt that she would rather face every danger, every hardship, than be left behind at the Nij6-in, and that he should doubt her courage wounded her deeply.
 
 The ladies at the ‘ village of falling flowers,’ though in any case they saw him but seldom, were dismayed at the news of his departure, not for personal reasons only, but _ also because they had come to depend in numerous ways on his patronage and support. Many others whose acquaintance with him was very slight, were, though they would not have confessed it, shattered at the prospect of his disappearance from the Court. The abbess* herself feared that if she showed him any open mark of sympathy at this turn in his fortunes she would give new life to rumours which had already been used against him by his enemies.
 But from the time when his decision was first announced she contrived to send him constant secret messages. He
@@ -1244,15 +1399,18 @@ EXILE AT SUMA IOI
 
 could not help reflecting with some bitterness that she might sometimes have shown an equal concern while it was still possible for her to console him in more concrete ways.
 But it seemed to be fated that throughout all this long relationship each, however well disposed, should only cause torment to the other. He left the City about the twentieth - day of the third month. The date of his departure had not been previously disclosed and he left his palace very quietly, accompanied only by some seven or eight intimate retainers.
-He did not even send formal letters of farewell but only hasty and secret messages to a few of those whom he loved best, telling them in such words as came to him at the moment what pain it cost him to leave them. Those notes were written under the stress of deep emotion and would doubtless interest the reader; but though some of them were read to me at the time, I was myself in so distracted a state of mind that I cannot accurately recall them. Two or three days before his departure he paid a secret visit to Aoi’s father. He came in a rattan-coach such as women use, and heavily disguised. When they saw that it was indeed Prince Genji who had stepped out of this humble equipage the people at the Great Hall could hardly believe that this was not some strange dream. Aoi’s old room wore a dismal and deserted air; but the nurses of his little boy and such of Aoi’s servants as were still in the house soon heard the news of his unexpected arrival and came bustling from the women’s quarters to gaze at him and pay him their respects. Even the new young servants who had not seen him before and had no reason to take his affairs particularly to heart were deeply moved at this farewell visit, which brought home to them so vividly the evanescence of human grandeurs. The little prince recognized him and at once ran up to him in the prettiest and most confiding way. This delighted Genji; taking the child on
+He did not even send formal letters of farewell but only hasty and secret messages to a few of those whom he loved best, telling them in such words as came to him at the moment what pain it cost him to leave them. Those notes were written under the stress of deep emotion and would doubtless interest the reader; but though some of them were read to me at the time, I was myself in so distracted a state of mind that I cannot accurately recall them. Two or three days before his departure he paid a secret visit to
+Aoi’s father. He came in a rattan-coach such as women use, and heavily disguised. When they saw that it was indeed Prince Genji who had stepped out of this humble equipage the people at the Great Hall could hardly believe that this was not some strange dream. Aoi’s old room wore a dismal and deserted air; but the nurses of his little boy and such of Aoi’s servants as were still in the house soon heard the news of his unexpected arrival and came bustling from the women’s quarters to gaze at him and pay him their respects. Even the new young servants who had not seen him before and had no reason to take his affairs particularly to heart were deeply moved at this farewell visit, which brought home to them so vividly the evanescence of human grandeurs. The little prince recognized him and at once ran up to him in the prettiest and most confiding way. This delighted Genji; taking the child on
 
 102 THE SACRED TREE
 
-his knee he played with it so charmingly that the ladies could hardly contain their emotion. Presently the old Minister arrived: ‘I have often meant,’ he said, ‘ during these last months when you have been living so much at home, to come round and talk over with you various small matters connected with the past ; but first I was ill and for a long time could not attend to my duties, and then at last my resignation was definitely accepted. Now I am merely a private person, and I have been afraid that if I came to see you it would be said that it must be to promote some personal intrigue that I was bestirring my aged bones. As far as I am concerned I am out of it all, and have really nothing to be afraid of. But these new people are very suspicious and one cannot be too careful....I am
+his knee he played with it so charmingly that the ladies could hardly contain their emotion. Presently the old
+Minister arrived: ‘I have often meant,’ he said, ‘ during these last months when you have been living so much at home, to come round and talk over with you various small matters connected with the past ; but first I was ill and for a long time could not attend to my duties, and then at last my resignation was definitely accepted. Now I am merely a private person, and I have been afraid that if I came to see you it would be said that it must be to promote some personal intrigue that I was bestirring my aged bones. As far as I am concerned I am out of it all, and have really nothing to be afraid of. But these new people are very suspicious and one cannot be too careful....I am
 
 distressed beyond measure that you should be obliged to ~
 
-take the course which you are now contemplating; I would gladly not have lived to witness such a day. These are bad times, and I fully expected to see a great deal of mischief done to the country. But I confess I did not foresee that you would find yourself in such a situation as this, and I am heart-broken about it, utterly heartbroken... .’ ‘We are told,’ answered Genji, ‘ that everything which happens to us in this life is the result of our conduct in some previous existence. If this is to be taken literally I suppose I must now accept the fact that in a previous incarnation I must have misbehaved myself in some way. It is clear, at any rate, that I am in bad odour at Court; though, seeing that they have not thought it necessary to deprive me of my various offices and titles, they cannot have very much against me. But when the Government has shown that it mistrusts a man, he is generally considered much to blame if he continues to
+take the course which you are now contemplating; I would gladly not have lived to witness such a day. These are bad times, and I fully expected to see a great deal of mischief done to the country. But I confess I did not foresee that you would find yourself in such a situation as this, and I am heart-broken about it, utterly heartbroken... .’ ‘We are told,’ answered Genji, ‘ that everything which happens to us in this life is the result of our conduct in some previous existence. If this is to be taken literally I suppose I must now accept the fact that in a previous incarnation I must have misbehaved myself in some way. It is clear, at any rate, that I am in bad odour at Court; though, seeing that they have not thought it necessary to deprive me of my various offices and titles, they cannot have very much against me. But when the
+Government has shown that it mistrusts a man, he is generally considered much to blame if he continues to
 
 flaunt himself at Court as though nothing were amiss. I
 
@@ -1262,7 +1420,9 @@ ee
 
 EXILE AT SUMA 103
 
-and other countries. But distant banishment, the penalty which I hear is contemplated in my case, has never been decreed except as the penalty of scandalous and open misdemeanour. My conscience is of course perfectly clear; but I see that it would be very dangerous to sit down and await events. I have therefore decided to withdraw from the Capital, lest some worse humiliation should befall me.’ He gave the Minister many further details of his proposed flight. The old man replied with a multitude of reminiscences, particularly of the late Emperor, with anecdotes illustrating his opinions and policies. Each time that Genji tried to go his father-in-law gripped his sleeve and began a new story. He was indeed himself deeply moved by these stories of old days, as also by the pretty behaviour of his little son, who while they were talking of policies and grave affairs constantly ran up to one or the other with his absurd, confiding prattle. The Minister continued: ‘ Though the loss of my dear daughter is a sorrow from which to my dying day I shall not recover, I find myself now quite thankful that she did not live to see these dreadful days. Poor girl, she would have suffered terribly. What a nightmare it allis! More than anything else I am distressed that my grandson here should be left with us elderly people and that for months or even years to come you will be quite cut off from him.
+and other countries. But distant banishment, the penalty which I hear is contemplated in my case, has never been decreed except as the penalty of scandalous and open misdemeanour. My conscience is of course perfectly clear; but I see that it would be very dangerous to sit down and await events. I have therefore decided to withdraw from the Capital, lest some worse humiliation should befall me.’ He gave the Minister many further details of his proposed flight. The old man replied with a multitude of reminiscences, particularly of the late Emperor, with anecdotes illustrating his opinions and policies. Each time that Genji tried to go his father-in-law gripped his sleeve and began a new story. He was indeed himself deeply moved by these stories of old days, as also by the pretty behaviour of his little son, who while they were talking of policies and grave affairs constantly ran up to one or the other with his absurd, confiding prattle. The
+Minister continued: ‘ Though the loss of my dear daughter is a sorrow from which to my dying day I shall not recover,
+I find myself now quite thankful that she did not live to see these dreadful days. Poor girl, she would have suffered terribly. What a nightmare it allis! More than anything else I am distressed that my grandson here should be left with us elderly people and that for months or even years to come you will be quite cut off from him.
 
 ‘As you say, exile has hitherto been reserved as a punishment for particularly grave offences. There have indeed been many cases both here and in China of innocent persons being condemned to banishment, but always in consequence of some false charge being made against them. But against you a threat of exile seems to have been made without any cause being alleged. I cannot understand it... .’
 
@@ -1272,7 +1432,8 @@ To no Chijo now joined them and wine was served. It was very late, but Genji sho
 
 presently all the gentlewomen of the household collected round him and made him tell them stories. There was one among them, Chinagon by name, who, though she never spoke of it, had always cared for Genji far more deeply than did any of her companions. She now sat sad and thoughtful waiting to say something to him but unable to think of anything to say. He noticed this and was very sorry for her. When all the rest had gone to their rooms he kept her by him and talked to her for a long while. It may perhaps have been for her sake that he stayed solong. Dawn was beginning to come into the sky and the moon, which had not long risen, darted its light among the blossom of the garden trees, now just beyond their prime. In the courtyard leafy branches cast delicate half-shadows upon the floor, and thin wreaths of cloud sank through the air till they met the first flicker of the white grass-mists which, scarcely perceptible, now quivered in the growing light.
 
-He hung over the balustrade outside the corner room and for a while gazed in silence at this scene, which transcended even the beauty of an autumn night. Chiinagon, that she might watch him go, had opened the main door and stood holding it back. ‘I shall return,’ Genji said, ‘ and we shall surely meet again. Though indeed, when I think about it, I can find no reason to suppose that I shall ever be recalled.
+He hung over the balustrade outside the corner room and for a while gazed in silence at this scene, which transcended even the beauty of an autumn night. Chiinagon, that she might watch him go, had opened the main door and stood holding it back. ‘I shall return,’ Genji said, ‘ and we shall surely meet again. Though indeed, when I think about it,
+I can find no reason to suppose that I shall ever be recalled.
 Oh, why did I not make haste to know you in better days, when it would have been so easy for us to meet?’ She wept but made no answer.
 
 Presently Aoi’s mother sent a message by Saishé, the little prince’s nurse: ‘There are many things that I want to talk over with you, but my mind is nowadays so clouded and confused that I hesitate to send for you. It is kind of you to have paid us so long a visit and I would ask you to come tome; but I fear that to talk with you would remind me too much of all that is now so changed. However,
@@ -1295,7 +1456,8 @@ t The dead Aoi, Genji’s first wife.
 
 106 THE SACRED TREE
 
-reached his own palace he found that none of the gentlewomen there had slept a wink. They were sitting a few here, a few there, in frightened groups, looking as though they would never lift their heads again. Those officers of his household and personal retainers who had been chosen to go with him to Suma were busy preparing for their departure or saying good-bye to their friends, so that the retainers’ hall was absolutely deserted ; nor had the gentlewomen whom he was leaving behind dared to present themselves on the occasion of his departure, for they knew that any demonstration of good will towards an enemy of those in power would be remembered against them by the Government. So that instead of his doors being thronged, as once they had been, by a continual multitude of horsemen and carriages, he found them that morning utterly deserted and realized with bitterness how frail is the fabric of worldly power. Already his great guest-tables, pushed against the wall, were looking tarnished and dusty; the guest-mats were rolled up and stowed away in corners. If the house looked like this now, what sort of spectacle he wondered would it present when he had been absent for a few months ?
+reached his own palace he found that none of the gentlewomen there had slept a wink. They were sitting a few here, a few there, in frightened groups, looking as though they would never lift their heads again. Those officers of his household and personal retainers who had been chosen to go with him to Suma were busy preparing for their departure or saying good-bye to their friends, so that the retainers’ hall was absolutely deserted ; nor had the gentlewomen whom he was leaving behind dared to present themselves on the occasion of his departure, for they knew that any demonstration of good will towards an enemy of those in power would be remembered against them by the
+Government. So that instead of his doors being thronged, as once they had been, by a continual multitude of horsemen and carriages, he found them that morning utterly deserted and realized with bitterness how frail is the fabric of worldly power. Already his great guest-tables, pushed against the wall, were looking tarnished and dusty; the guest-mats were rolled up and stowed away in corners. If the house looked like this now, what sort of spectacle he wondered would it present when he had been absent for a few months ?
 
 On reaching the western wing he found the partition door still open. Murasaki had sat there watching till dawn.
 Some of the little boys who waited upon her were sleeping on the verandah. Hearing him coming they now shook themselves and rose with a clatter. It was a pleasant sight to see them pattering about in their little pages’ costumes ; but now he watched them with a pang at his heart, for he could not help remembering that while he was away they would grow up into men and in the end have to seek service elsewhere. And indeed during those days he looked with interest and regret on many things which had never engaged his attention before. ‘I am so sorry about last night,’ he said. ‘One thing happened after another,
@@ -1305,7 +1467,8 @@ EXILE AT SUMA 107
 and by the time I was free to come back it would not have been worth while. You must have thought it horrid of me.
 Now that there is so little time left, I hate to be away from you at all. But my departure from the Court naturally involves me in many painful duties, and it would be quite impossible for me to remain shut up here all the time.
 There are other people, some of whom I may very likely never see again, who would think it unkind of me if I did not even bid them good-bye... .’ ‘It is your going away that matters,’ she answered ; ‘ nothing else is of any consequence now. ...’ She said no more, but sat staring before her in an attitude of the profoundest despair. And indeed, as Genji realized, she had every possible reason to dread his departure. Her father Prince Hydbukyé had never put himself out for her, and since Genji’s disgrace he stopped writing and no longer even enquired about her.
-She was ashamed of his worldly caution and dreaded lest others should notice it. For her part she was resolved that, since he showed no interest in her, she would be the last to remind him of her existence. Some one told her that her step-mother! went about saying: ‘ This is what comes of trying to get on too quickly in the world. Look how she has been punished! All her relatives expire and now her lover takes flight!’ She was deeply distressed and felt that she could not ever communicate with her step-mother again. There was indeed no one to whom she could turn for help, and her position was likely to be in every way unhappy and difficult. ‘I promise,’ said Genji to comfort her, ‘ that if my exile seems likely to last for a ‘considerable time, I will send for you to join me, even if I can offer you nothing better to live in than a hole in the rocks. But it would be considered most improper for me to take you with me now. People who are disapproved of t Hydbukyd’s wife Murasaki was his illegitimate daughter.
+She was ashamed of his worldly caution and dreaded lest others should notice it. For her part she was resolved that, since he showed no interest in her, she would be the last to remind him of her existence. Some one told her that her step-mother! went about saying: ‘ This is what comes of trying to get on too quickly in the world. Look how she has been punished! All her relatives expire and now her lover takes flight!’ She was deeply distressed and felt that she could not ever communicate with her step-mother again. There was indeed no one to whom she could turn for help, and her position was likely to be in every way unhappy and difficult. ‘I promise,’ said Genji to comfort her, ‘ that if my exile seems likely to last for a
+‘considerable time, I will send for you to join me, even if I can offer you nothing better to live in than a hole in the rocks. But it would be considered most improper for me to take you with me now. People who are disapproved of t Hydbukyd’s wife Murasaki was his illegitimate daughter.
 
 108 THE SACRED TREE
 
@@ -1318,12 +1481,15 @@ His step-brother now fell to reminding him of scenes in their common childhood, 
 
 EXILE AT SUMA 109
 
-that she had many reasons for dreading his absence and it seemed unfeeling not to pay her one more visit before he left. But if he spent another evening away from his palace Murasaki would be very disappointed, and he therefore did not start till late in the night. He went first to the room of Princess Reikeiden, who was flattered and delighted beyond measure that hers should be the only house to which he paid the honour of a farewell visit. But what passed between them was not of sufficient interest to be recorded.
+that she had many reasons for dreading his absence and it seemed unfeeling not to pay her one more visit before he left. But if he spent another evening away from his palace
+Murasaki would be very disappointed, and he therefore did not start till late in the night. He went first to the room of
+Princess Reikeiden, who was flattered and delighted beyond measure that hers should be the only house to which he paid the honour of a farewell visit. But what passed between them was not of sufficient interest to be recorded.
 He remembered that it was only through his help and protection that she had managed to overcome the difficulties and anxieties of the last few years. Now matters would go from bad to worse. In the house nothing stirred.
 The moon had risen and now shimmered faintly through the clouds. The lake in front of the building was large and wild, and dense thickets of mountain-trees surrounded it.
 He was just thinking that there could hardly in all the world be a lovelier, stranger place, when he remembered the rocky shore of Suma,—a thousand times more forbidding, more inaccessible !
 
-The younger sister had quite made up her mind that Genji was going to leave the house without visiting her, and she was all the more surprised and delighted when at last, more lovely than ever by moonlight and in the grave simplicity of his exile’s dress, he stole into her room. At once she crept towards the window and they stood together gazing at the moonlight. They talked for a while, and found to their astonishment that it was nearly day. ‘ How short the night has been,’ said Genji. ‘ Yet even such a hasty meeting as this may never be ours again. Why did I not know you better in all those years when it would have been so easy to meet? Never have such misfortunes befallen an innocent man before, nor ever will they again.
+The younger sister had quite made up her mind that
+Genji was going to leave the house without visiting her, and she was all the more surprised and delighted when at last, more lovely than ever by moonlight and in the grave simplicity of his exile’s dress, he stole into her room. At once she crept towards the window and they stood together gazing at the moonlight. They talked for a while, and found to their astonishment that it was nearly day. ‘ How short the night has been,’ said Genji. ‘ Yet even such a hasty meeting as this may never be ours again. Why did I not know you better in all those years when it would have been so easy to meet? Never have such misfortunes befallen an innocent man before, nor ever will they again.
 I go from torment to torment. Listen...’ and he was
 
 IIo THE SACRED TREE
@@ -1341,7 +1507,8 @@ Some things were obviously indispensable ; but even when he cut down his equipme
 
 EXILE AT SUMA III
 
-no large objects of furniture nor any of his more elaborate costumes, having resigned himself to the prospect of a completely bucolic existence. Finally he had to explain to Murasaki all the arrangements he had made about the servants who were to stay behind, and a hundred other matters. Into her charge too he put all the documents concerning his various estates and grazing-lands in different parts of the country. His granaries and store-houses he put into the keeping of the nurse Shonagon whose vigilance and reliability he had often noted, giving her the help of one or two trusted household officers. And here again there were numerous arrangements to be made.
+no large objects of furniture nor any of his more elaborate costumes, having resigned himself to the prospect of a completely bucolic existence. Finally he had to explain to
+Murasaki all the arrangements he had made about the servants who were to stay behind, and a hundred other matters. Into her charge too he put all the documents concerning his various estates and grazing-lands in different parts of the country. His granaries and store-houses he put into the keeping of the nurse Shonagon whose vigilance and reliability he had often noted, giving her the help of one or two trusted household officers. And here again there were numerous arrangements to be made.
 
 With the gentlewomen of his palace he had never been on intimate terms. But he kept them in a good humour by sending for them occasionally to talk with him, and he now summoned them all, saying to them: ‘I am afraid it will be rather dull here while lam away. But if any of you care to stay in my service on the chance that I may one day return to the Court, which if I live long enough is indeed certain to happen sooner or later,—please consider yourselves at the disposition of the Lady in the western wing.’
 So saying he sent for all the other servants, high and low, and distributed suitable keepsakes among them.
@@ -1356,13 +1523,15 @@ disgrace.” I cannot forget that this folly alone was the instrument of my undo
 
 The lady was heart-stricken, and though she strove to hide her tears, they flowed in a torrent that her sleeve was not broad enough to dam. She sent him the poem: ‘ Long ere I reach the tide of your return shall I, poor scum upon the river of tears, be vanished out of sight.’ She was weeping violently when she wrote it, and there were many blotches and mistakes, but her writing was at all times elegant and pleasing. He would very much have liked to see her once more before his departure, and he many times thought of arranging it. But she was too intimately connected with just those people who had been chiefly responsible for his undoing, and somewhat regretfully he put the idea aside.
 
-On the evening of the day before his departure he went to worship at his father’s tomb on the Northern Hills. As the moon did not rise till after midnight he found himself with time on his hands, and went first to visit the Abbess Fujitsubo. She allowed him to stand close up to her curtain, and on this occasion spoke to him with her own mouth. She naturally had many questions to talk over concerning the future of her son, which was now more than ever uncertain. But apart from this, two people who had once lived on such terms as this prince and princess, could not now fail to have much to say to one another of a far more intimate and tender character. He thought her every bit as charming and graceful as in old days, and this made him allude with bitterness to her heartless treatment of him. But he remembered in time that her present state made any such complaints in the highest degree unseemly and inappropriate. He was allowing his feelings to get out
+On the evening of the day before his departure he went to worship at his father’s tomb on the Northern Hills. As the moon did not rise till after midnight he found himself with time on his hands, and went first to visit the Abbess
+Fujitsubo. She allowed him to stand close up to her curtain, and on this occasion spoke to him with her own mouth. She naturally had many questions to talk over concerning the future of her son, which was now more than ever uncertain. But apart from this, two people who had once lived on such terms as this prince and princess, could not now fail to have much to say to one another of a far more intimate and tender character. He thought her every bit as charming and graceful as in old days, and this made him allude with bitterness to her heartless treatment of him. But he remembered in time that her present state made any such complaints in the highest degree unseemly and inappropriate. He was allowing his feelings to get out
 
 EXILE AT SUMA II3
 
 of hand, and withdrawing for a while into his own thoughts, he said at last: ‘ This punishment has come upon me quite unexpectedly, and when I try to account for it, one possible explanation of a most alarming character presents itself to my mind. I am not thinking of the danger to myself should a certain fact be known, but of the disastrous consequences of such a disclosure upon the career of the young prince, your son... .’ The same possibility had of course occurred to her. Her heart beat wildly, but she did not answer. The many painful scenes in which he had recently taken part had broken his spirit and he now wept unrestrainedly. ‘I am. going to the Royal Tombs,’ he said at last. “Have you any message?’ She answered with the poem: ‘ He that was, is not; and he that is, now hides from the afflictions of the world. What increase but of tears did my renunciation bring ? ’
 
-At last the moon rose, and he set out. Only five or six attendants were with him, men of low rank, but all of them deeply attached to him. Genji himself rode on horseback like the rest. This was quite natural on such an occasion, but his companions could not help contrasting this melancholy cavalcade with the splendours of his retinue in former days. Among them the most downcast was Ukon,! who had formed part of his special escort on the occasion of the Kamo festival a few years ago. This gentleman had since that time seen himself repeatedly passed over at the annual distribution of honours, and finally his name disappeared altogether from the lists.
+At last the moon rose, and he set out. Only five or six attendants were with him, men of low rank, but all of them deeply attached to him. Genji himself rode on horseback like the rest. This was quite natural on such an occasion, but his companions could not help contrasting this melancholy cavalcade with the splendours of his retinue in former days. Among them the most downcast was
+Ukon,! who had formed part of his special escort on the occasion of the Kamo festival a few years ago. This gentleman had since that time seen himself repeatedly passed over at the annual distribution of honours, and finally his name disappeared altogether from the lists.
 Being without employment he had been obliged to go into service, and was now acting as Genji’s groom. As they rode along Ukon’s eye lighted on the Lower Shrine of Kamo which lay quite near their road, and remembering that wonderful day of the festival he leapt from his horse and
 
 1 See vol. i, pp. 253 seq.
@@ -1372,7 +1541,9 @@ II4 THE SACRED TREE
 
 holding Genji’s bridle he recited the verse: ‘ Well I remember how, crowned with golden flowers, we rode together on that glorious day! Little, alas, they heed their worshippers, the churlish gods that in the Shrine of Kamo dwell.’
 
-Genji well knew what was passing through the man’s mind. He remembered with indignation and pity how Ukon had been the gayest, the most resplendent figure among those who had ridden with him on that day. Genji too alighted from his horse and turning his face towards the Shrine repeated this parting poem: ‘ Thou who art called the Righter of Wrongs, to Thee I leave it to clear the name that stays behind me, now that I am driven from the fleeting haunts of men.’ Ukon was a very impressionable youth, and this small episode thrilled and delighted him beyond measure.
+Genji well knew what was passing through the man’s mind. He remembered with indignation and pity how
+Ukon had been the gayest, the most resplendent figure among those who had ridden with him on that day. Genji too alighted from his horse and turning his face towards the
+Shrine repeated this parting poem: ‘ Thou who art called the Righter of Wrongs, to Thee I leave it to clear the name that stays behind me, now that I am driven from the fleeting haunts of men.’ Ukon was a very impressionable youth, and this small episode thrilled and delighted him beyond measure.
 
 At last they reached the Tombs. Genji’s mind was full of long-forgotten images. He saw his father seated on the throne in the days of his prime, the pattern of a kindly yet magnificent king. Who could then have guessed that death would in an instant deface all memory of that good — and glorious reign? Who could have foreseen that the wise policies which, with tears in his eyes, he had time and again commended to those about him, would in an instant be reversed, and even his dying wishes contemptuously cast aside? The path to the Royal Tomb was already overgrown with tall thick grass, so that in pressing his way along it he became soaked with dew. The moon was hidden behind clouds, dank woods closed about him on either hand, such woods as give one the feeling one will never return through them alive. When at last he knelt at the tomb, his father’s face appeared so vividly before him that _ he turned cold with fear. Then murmuring the verse:
 “How comes it that thy vanished image looms before me, though the bright moon, symbol of thy high fortunes, is
@@ -1380,7 +1551,8 @@ At last they reached the Tombs. Genji’s mind was full of long-forgotten images
 EXILE AT SUMA IIs
 
 hidden from my sight ? ’ he set out towards the town, for it was now broad daylight. On his return he sent a message to the Heir Apparent. Omydbu had taken charge of the child since Fujitsubo’s retirement and it was through her that Genji now addressed his son: ‘I leave the City to-day.
-That I have been unabie to visit you once more is the greatest of my many vexations. You indeed know better than I can tell what thoughts are mine in this extremity, and I beg you to commend me to your little master in such terms as you deem best.’ With this letter he enclosed a spray of withered cherry-blossoms to which was tied the poem: ‘When again shall I see the flowers of the City blossoming in Spring, I whom fortune has cast out upon the barren mountains of the shore?’ This she passed on to the boy who, young though he was, quite well understood the import of the message, and when Omydbu added “It is hard at present tosay when he willreturn . . .!’ the young prince said sadly ‘ Even when he stays away for a little while I miss him very much, and now that he is going a long way off I do not know how I shall get on....
+That I have been unabie to visit you once more is the greatest of my many vexations. You indeed know better than I can tell what thoughts are mine in this extremity, and I beg you to commend me to your little master in such terms as you deem best.’ With this letter he enclosed a spray of withered cherry-blossoms to which was tied the poem: ‘When again shall I see the flowers of the City blossoming in Spring, I whom fortune has cast out upon the barren mountains of the shore?’ This she passed on to the boy who, young though he was, quite well understood the import of the message, and when Omydbu added
+“It is hard at present tosay when he willreturn . . .!’ the young prince said sadly ‘ Even when he stays away for a little while I miss him very much, and now that he is going a long way off I do not know how I shall get on....
 Please say this to him for me.’ ;
 
 She was touched by the simplicity of his message.
@@ -1389,7 +1561,9 @@ Scene after scene rose before her. How happy they might both have been, if only 
 
 116 THE SACRED TREE
 
-it is to mark how swift the flowers fall, yet to the City Spring will come again and with it, who can tell... .’ ‘Oh if that time were come!’ she added, and spent the hours which followed in recounting such moving tales of Genji’s wisdom and kindness that every one in the Palace was soon dissolved in tears. If these people who but seldom caught sight of him were distressed at the prospect of his departure, it may be imagined what were the feelings of those whose duties brought them constantly into his presence. At the Nijd-in every one down to the mere scullery-maids and outdoor servants, who could never hope to exchange a single word with him and had thought themselves very lucky if they obtained an occasional glance or smile, had always been in despair when it was known that he would be absent from the palace even for a few days.
+it is to mark how swift the flowers fall, yet to the City
+Spring will come again and with it, who can tell... .’ ‘Oh if that time were come!’ she added, and spent the hours which followed in recounting such moving tales of
+Genji’s wisdom and kindness that every one in the Palace was soon dissolved in tears. If these people who but seldom caught sight of him were distressed at the prospect of his departure, it may be imagined what were the feelings of those whose duties brought them constantly into his presence. At the Nijd-in every one down to the mere scullery-maids and outdoor servants, who could never hope to exchange a single word with him and had thought themselves very lucky if they obtained an occasional glance or smile, had always been in despair when it was known that he would be absent from the palace even for a few days.
 Nor was his downfall by any means welcome in the country at large. Since his seventh year he had enjoyed the privilege of running in and out of the old Emperor’s rooms just as he felt inclined. Everything he asked for had been granted without question, and there were few who had not at one time or another found themselves beholden to his boundless good-nature and generosity. Even among the
 
 great nobles and Ministers of the Crown there were some > who owed their first promotion to Genji’s good offices ; and countless persons of less importance knew quite well that they owed everything to him. But such was their dread of the present Government, with its ruthless methods of persecution and suppression, that not one of them now came near him. Expressions of regret were everywhere heard ; but it was only in the secrecy of their own hearts that these sympathizers dared blame the Government for happenings which they universally deplored. After all, what was the good of risking their own positions by showing to the exiled prince civilities which could be of no real use
@@ -1414,9 +1588,11 @@ tried to speak lightly, but when she answered: ‘ Could my death pay to hold yo
 at Suma between three and four o’clock in the afternoon.?
 It was indeed a trifling journey, but to Genji, who had never crossed the sea before, the experience was somewhat alarming, though his fears were mingled with wonder and delight. As they came in sight of that wild and lonely headland where stands the Hall of Oye* marked by its solitary pine, he recited the verse: ‘A life more outcast shall be mine among these hills than all those exiles led whose sufferings the books of Kara 3 have rehearsed.’ He watched the waves lapping up over the sands and then creeping back again. It put him in mind of the ancient song: ‘ Oh would that like the tides I went but to return !’
 Those who were with him knew the song well enough, but never before had it moved them as now when Genji murmured to himself the long-familiar. words. Looking back he saw that the mountains behind them were already melting into the hazy distance, and it seemed to him that he had indeed travelled the classical ‘ three thousand leagues’ of which the Chinese poets so often speak. The monotonous dripping of the oars now became almost unendurable.
-“ Now is my home hid from me by the mist-clad hills, and even the sky above me seems not the lovely cloudland that I knew.’ So he sang, being for the moment utterly downcast and dispirited.
+“ Now is my home hid from me by the mist-clad hills, and even the sky above me seems not the lovely cloudland that
+I knew.’ So he sang, being for the moment utterly downcast and dispirited.
 
-His new home was quite close to the place where in ancient days Ariwara no Yukihira4 once lived in exile, ‘ trailing his water-buckets along the lonely shore.’ At this
+His new home was quite close to the place where in ancient days Ariwara no Yukihira4 once lived in exile,
+‘ trailing his water-buckets along the lonely shore.’ At this
 
 x The distance is about 60 miles. It could, says Moto-ori, in no circumstances have been covered in one day. He therefore concludes that the travellers spent a night at Naniwa (the modern Osaka) on the way.
 A much more probable solution is that Murasaki was herself rather vague about the time which such a journey would take.
@@ -1437,14 +1613,20 @@ for his reception. Never had he seen such a place before.
 Even the hedge was built in quite a different way from what he was used to; and the hut itself, with its thatched roof and wide-spreading gables covered with wattled bullrushes, seemed to him the most extraordinary place to live in. But he could not help admiring the ingenuity with which it was constructed, and he knew that if he had come there under different circumstances the prospect of staying in such a cottage would have fascinated and delighted him. How, in the old days, he had longed for such an experience !
 
 Many repairs and alterations were necessary, and Genji sent at once for the bailiffs of some of his estates which lay in the neighbourhood. They and their workmen, directed by the faithful Yoshikiyo, soon carried out Genji’s plans, and the place began to assume a much more habitable air.
-The pond was dredged and deepened, plantations were laid out. Soon he settled down to his new life in a way that he would never have dreamed to be possible. The Governor of the province had formerly been attached to his household, and though he did not dare to give him a public welcome, he made it clear in private that his sympathies were on Genji’s side. Thus even in this remote spot he was not entirely deprived of society ; but there was no one with whom he was really intimate and such conversation as he could get was of the most superficial and uninteresting kind.
+The pond was dredged and deepened, plantations were laid out. Soon he settled down to his new life in a way that he would never have dreamed to be possible. The Governor of the province had formerly been attached to his household, and though he did not dare to give him a public welcome, he made it clear in private that his sympathies were on
+Genji’s side. Thus even in this remote spot he was not entirely deprived of society ; but there was no one with whom he was really intimate and such conversation as he could get was of the most superficial and uninteresting kind.
 He felt almost as isolated as if he had been cast up on a desert island, and the prospect of spending months, nay years, buried away amid these uncivilized surroundings still appalled him. He was just beginning to reconcile himself a little to his rustic employments when the summer rains
 
 120 THE SACRED TREE
 
-set in. During this tedious period of inactivity he thought much of his friends at the Capital. Often he called to mind the picture of Murasaki’s misery in those last hours, of the Heir Apparent’s infant beauty or the heedless antics of Aoi’s little son. He determined to send a courier to the City, and began writing letters to everybody. While he wrote to the Lady of his palace and again while he wrote to Fujitsubo in her cloister he wept so bitterly that the letters had many times to be put aside. To Oborozuki he dared not write direct, but as he had sometimes done before enclosed a message to her in a letter to Lady Chiinagon, with the acrostic poem: ‘That I, though cast like weed upon the barren margin of the sea, am unrepentant still, how should they guess,—these fisherfolk that tend their salt-kilns on the shore?’ To the retired Minister and to Nurse Saish6 he sent many instructions concerning the upbringing of the child. It may well be imagined that the arrival of his post-bag in the City set many hearts a-flutter.
+set in. During this tedious period of inactivity he thought much of his friends at the Capital. Often he called to mind the picture of Murasaki’s misery in those last hours, of the
+Heir Apparent’s infant beauty or the heedless antics of
+Aoi’s little son. He determined to send a courier to the
+City, and began writing letters to everybody. While he wrote to the Lady of his palace and again while he wrote to Fujitsubo in her cloister he wept so bitterly that the letters had many times to be put aside. To Oborozuki he dared not write direct, but as he had sometimes done before enclosed a message to her in a letter to Lady
+Chiinagon, with the acrostic poem: ‘That I, though cast like weed upon the barren margin of the sea, am unrepentant still, how should they guess,—these fisherfolk that tend their salt-kilns on the shore?’ To the retired Minister and to Nurse Saish6 he sent many instructions concerning the upbringing of the child. It may well be imagined that the arrival of his post-bag in the City set many hearts a-flutter.
 
-The condition of Murasaki after his departure had gravely alarmed her attendants. She lay for many days utterly overcome by the shock of his departure. Every effort to cheer her was in vain. The sight or mention of things which she connected with him, a zithern which he had once played, the perfume of a dress which he had left behind, threw her at once into a new paroxysm of grief. She behaved indeed for all the world as though he were not merely exiled but already in his grave. At last Shénagon, becoming seriously alarmed, sent for her uncle the priest and begged his aid. The liturgy of intercession which he conducted had for its aim both the recovery of Lady Murasaki from her present prostration and the early recall of Genji himself. For a while she was somewhat calmer and began to go about the house again. She spent much
+The condition of Murasaki after his departure had gravely alarmed her attendants. She lay for many days utterly overcome by the shock of his departure. Every effort to cheer her was in vain. The sight or mention of things which she connected with him, a zithern which he had once played, the perfume of a dress which he had left behind, threw her at once into a new paroxysm of grief. She behaved indeed for all the world as though he were not merely exiled but already in his grave. At last Shénagon, becoming seriously alarmed, sent for her uncle the priest and begged his aid. The liturgy of intercession which he conducted had for its aim both the recovery of Lady
+Murasaki from her present prostration and the early recall of Genji himself. For a while she was somewhat calmer and began to go about the house again. She spent much
 
 a
 
@@ -1461,7 +1643,8 @@ The sin of the Heir Apparent’s birth was a constant weight upon her heart. She
 
 122 THE SACRED TREE
 
-at hand. For years she had been so terrified lest her secret should become known that she had treated Genji with exaggerated indifference, convinced that if by any sign or look she betrayed her partiality for him their attachment would at once become common knowledge at Court. She called to mind countless occasions when, longing for his sympathy and love, she had turned coldly away. The result of all her precautions did indeed seem to be that, in a world where everything that anyone knows sooner or later gets repeated, this particular secret had, so far as she could judge by the demeanour of those with whom she came in contact, remained absolutely undivulged. But the effort had cost her very dear, and she now remembered with pity and remorse the harshness which this successful policy had involved. Her answer to the letter which he sent from Suma was long and tender; she sought indeed to explain and expiate her seeming heartlessness in former days.
+at hand. For years she had been so terrified lest her secret should become known that she had treated Genji with exaggerated indifference, convinced that if by any sign or look she betrayed her partiality for him their attachment would at once become common knowledge at Court. She called to mind countless occasions when, longing for his sympathy and love, she had turned coldly away. The result of all her precautions did indeed seem to be that, in a world where everything that anyone knows sooner or later gets repeated, this particular secret had, so far as she could judge by the demeanour of those with whom she came in contact, remained absolutely undivulged. But the effort had cost her very dear, and she now remembered with pity and remorse the harshness which this successful policy had involved. Her answer to the letter which he sent from
+Suma was long and tender; she sought indeed to explain and expiate her seeming heartlessness in former days.
 
 An answer also came from Oborozuki: ‘ Not even to fishers that on the shore of Suma their faggots burn must we reveal the smouldering ashes of our love.’ ‘More I have no heart to write,’ she added in the margin of this poem, which was on a tiny strip of paper discreetly hidden between the pages of a note from Lady Chinagon. In her own letter this lady gave a most melancholy account of her mistress’s condition. All these tales of woe made the arrival of Genji’s return post-bag a somewhat depressing event. ;
 
@@ -1472,13 +1655,15 @@ EXILE AT SUMA 123
 reflected that she could now have little indeed to employ her. No doubt she had in her loneliness deliberately prolonged this task. Day and night her image floated before him and at last, unable to endure any longer the idea of her remaining by herself in that dull lonely palace, he began to make fresh plans for bringing her out to join him.
 But after further reflection he changed his mind. Such a step would at once bring down upon him the full retribution of his offences, and putting the idea out of his head he took to prayer and fasting, in the hope that Buddha would have pity on him and bring his exile to a speedy end. He was also somewhat distressed at being separated from Aoi’s son. But here the case was different from that of older people. There was every probability that he would eventually see the child again, and meanwhile he had the comfort of knowing that it was in excellent hands.
 
-But stay! There has been so much to tell that one important matter had quite escaped me. I ought to have told you that before his departure he sent a message to Ise with a letter informing Lady Rokujo of the place at which she must in future address him. An envoy now arrived at Suma with her reply. It was long and intimate. Both the handwriting and mode of expression showed just that extraordinary distinction and fineness of breeding which he had always admired in her. ‘I find it impossible,’ she wrote, ‘ to conceive of you in such a place as that at which you bid me to address you. Surely this must be some long, fantastic dream! I cannot but believe that I shall soon hear of you as again at the Capital; alas, even so it will be far longer before my fault is expiated and we can meet face
+But stay! There has been so much to tell that one important matter had quite escaped me. I ought to have told you that before his departure he sent a message to Ise with a letter informing Lady Rokujo of the place at which she must in future address him. An envoy now arrived at
+Suma with her reply. It was long and intimate. Both the handwriting and mode of expression showed just that extraordinary distinction and fineness of breeding which he had always admired in her. ‘I find it impossible,’ she wrote, ‘ to conceive of you in such a place as that at which you bid me to address you. Surely this must be some long, fantastic dream! I cannot but believe that I shall soon hear of you as again at the Capital; alas, even so it will be far longer before my fault is expiated and we can meet face
 
 to face. ‘‘ Forget not those who for salvation dredge their misery by Ise’s shore, while you with fisherfolk drag dripping buckets to the kiln.”’ This and much more was written, not as it seemed at one time, but bit by bit as fresh
 
 124 THE SACRED TREE ;
 
-waves of feeling prompted her. There were altogether four or five large sheets of white Chinese paper, and there were many passages which in the handling of the ink were quite masterly. This woman, whom he once so passionately admired, had, after the fatal outcome of her jealousy, become utterly distasteful to him. He knew well enough that she was not to blame for what had occurred and that his own feelings towards her were utterly unreasonable, and now that he was himself suffering the penalty of exile he felt more than ever ashamed of having driven her away by his sudden coldness. Her present letter moved him so deeply that he detained the messenger for several days, questioning him upon every detail of the life at Ise. The man was a young courtier of good family and was enchanted at the opportunity of living in the company of this famous prince at such close quarters as the limited accommodation of the cottage made necessary. In his reply Genji said: ‘Had I known that I was to be driven from the Court, I might have done well to join you in your journey. ‘“‘ Were I but in the little boat that the men of Ise push along the wave-tops of the shore, some converse would at least be mine.” . .. Now, alas, there is less prospect even than before that we shall ever meet again. .. .’
+waves of feeling prompted her. There were altogether four or five large sheets of white Chinese paper, and there were many passages which in the handling of the ink were quite masterly. This woman, whom he once so passionately admired, had, after the fatal outcome of her jealousy, become utterly distasteful to him. He knew well enough that she was not to blame for what had occurred and that his own feelings towards her were utterly unreasonable, and now that he was himself suffering the penalty of exile he felt more than ever ashamed of having driven her away by his sudden coldness. Her present letter moved him so deeply that he detained the messenger for several days, questioning him upon every detail of the life at Ise. The man was a young courtier of good family and was enchanted at the opportunity of living in the company of this famous prince at such close quarters as the limited accommodation of the cottage made necessary. In his reply Genji said: ‘Had I known that I was to be driven from the Court, I might have done well to join you in your journey. ‘“‘ Were
+I but in the little boat that the men of Ise push along the wave-tops of the shore, some converse would at least be mine.” . .. Now, alas, there is less prospect even than before that we shall ever meet again. .. .’
 
 He had now acquitted himself of all his epistolary duties, and no one had any right to complain. Meanwhile a letter arrived from the lady in the ‘ village of falling flowers,’ or rather a journal in which she had from time to time noted down her impressions since his departure. The manner in which she recorded her despondency at his absence was both entertaining and original. The letter was a great distraction and aroused in him a quite new interest in this lady.
 It had come to his ears that the summer rains had done considerable damage to the foundations of her house and he sent word to his people at the Capital to get materials from
@@ -1491,7 +1676,8 @@ _ such of his farms as were nearest to the ladies’ home and do
 
 whatever was necessary in the way of repairs.
 
-The Emperor still showed no signs of summoning Princess Oborozuki to his side. Her father imagined that she felt her position and, since she was his favourite daughter, was most anxious to get matters put right. He spoke about it to Koékiden, begging her to use all her influence, and indeed went so far as to mention his daughter’s disappointment to the Emperor himself. It was hoped that he might be prevailed upon to instal her, if not as a regular mistress, at any rate in some dignified capacity in his immediate entourage. The Emperor had hitherto neglected her solely because of her supposed attachment in another direction. When at last, yielding to the persuasion of her relatives, he summoned her to him, she was as a matter of fact more than ever absorbed in her unlucky passion. She moved into the Inner Palace during the seventh month. As it was known that the Emperor had previously been very much in love with her, no surprise was felt when he began immediately to treat her as a full lady-in-waiting. From the first he showered upon her a multitude both of endearments and reproaches. He was by no means distasteful to her either in person or character, but a thousand recollections crowded to her mind and continuously held her back. He did not fail to notice this, and once when they were at music together he said to her suddenly: ‘I know why you are unhappy. It is because that man has gone away. Well, you are not the only one who misses him; my whole Court seems to be plunged in the darkest gloom. I see what itis; I ought never to have let him go. The old Emperor on his death-bed warned me of all this, but I took no notice, and now I shall suffer for it.’ He had become quite tearful. She made no comment, and after a while he continued: ‘I get very little pleasure
+The Emperor still showed no signs of summoning
+Princess Oborozuki to his side. Her father imagined that she felt her position and, since she was his favourite daughter, was most anxious to get matters put right. He spoke about it to Koékiden, begging her to use all her influence, and indeed went so far as to mention his daughter’s disappointment to the Emperor himself. It was hoped that he might be prevailed upon to instal her, if not as a regular mistress, at any rate in some dignified capacity in his immediate entourage. The Emperor had hitherto neglected her solely because of her supposed attachment in another direction. When at last, yielding to the persuasion of her relatives, he summoned her to him, she was as a matter of fact more than ever absorbed in her unlucky passion. She moved into the Inner Palace during the seventh month. As it was known that the Emperor had previously been very much in love with her, no surprise was felt when he began immediately to treat her as a full lady-in-waiting. From the first he showered upon her a multitude both of endearments and reproaches. He was by no means distasteful to her either in person or character, but a thousand recollections crowded to her mind and continuously held her back. He did not fail to notice this, and once when they were at music together he said to her suddenly: ‘I know why you are unhappy. It is because that man has gone away. Well, you are not the only one who misses him; my whole Court seems to be plunged in the darkest gloom. I see what itis; I ought never to have let him go. The old Emperor on his death-bed warned me of all this, but I took no notice, and now I shall suffer for it.’ He had become quite tearful. She made no comment, and after a while he continued: ‘I get very little pleasure
 
 126 THE SACRED TREE
 
@@ -1501,7 +1687,8 @@ But there is sure to be a great deal of opposition, and it is very inconvenient.
 
 In reality, the government of the country was not in his hands at all; at every turn he saw his own wishes being violated and a quite contrary policy pursued by men who knew how to take advantage of his inexperience and weakness of character. All this he deplored but was powerless to alter.
 
-At Suma autumn had set in with a vengeance. The little house stood some way back from the sea; but when in sudden gusts the wind came ‘ blowing through the gap’ (the very wind of Yukihira’s poem *) it seemed as though the waves were at Genji’s door. Night after night he lay listening to that melancholy sound and wondering whether in all the world there could be any place where the sadness of autumn was more overwhelming. The few attendants who shared the house with him had all gone to rest. Only Genji lay
+At Suma autumn had set in with a vengeance. The little house stood some way back from the sea; but when in sudden gusts the wind came ‘ blowing through the gap’
+(the very wind of Yukihira’s poem *) it seemed as though the waves were at Genji’s door. Night after night he lay listening to that melancholy sound and wondering whether in all the world there could be any place where the sadness of autumn was more overwhelming. The few attendants who shared the house with him had all gone to rest. Only Genji lay
 
 * See No Plays of Japan, p. 268.
 
@@ -1512,7 +1699,8 @@ awake, propped high on his pillow, listening to the storm-_ winds which burst up
 the song:
 8 ‘*The wind that waked you,
 
-Came it from where my Lady lies, j Waves of the shore, whose sighs Echo my sobbing ? ”’
+Came it from where my Lady lies, j Waves of the shore, whose sighs
+Echo my sobbing ? ”’
 
 At this his followers awoke with a start and listened to his singing with wonder and delight. But the words filled them with an unendurable sadness, and there were some whose lips trembled while they rose and dressed.
 
@@ -1527,10 +1715,12 @@ t See vol. i, pp. 137 seq.
 
 made good use of his opportunities and soon got together a collection of views which admirably illustrated the scenery of this beautiful coast-line. So delighted were his companions that they were anxious he should send for Chiyeda and Tsunenori! and make them use his sketches as models for proper-coloured paintings. His new affability soon made them forget all their troubles, and the four or five retainers who habitually served him felt that the discomforts of exile were quite outweighed by the pleasure of waiting upon such a master.
 
-The flowers which had been planted in front of the cottage were blooming with a wild profusion of colour. One particularly calm and delightful evening Genji came out on to the verandah which looked towards the bay. He was dressed in a soft coat of fine white silk with breeches of aster-colour. A cloak of some dark material hung loosely over his shoulders. After reciting the formula of submission (‘Such a one, being a disciple of the Buddha Sakyamuni, does obeisance to him and craves that in the moonlit shelter of the Tree of Knowledge he may seek refuge from the clouds of sorrow and death ’) he began in a low voice to read a passage from the Scriptures. The sunset, the light from the sea, the towering hills cast so strange a radiance upon him as he stood reading from the book, that to those who watched he seemed like some visitant from another world. Out beyond the bay a line of boats was passing, the fishermen singing as they rowed.
+The flowers which had been planted in front of the cottage were blooming with a wild profusion of colour. One particularly calm and delightful evening Genji came out on to the verandah which looked towards the bay. He was dressed in a soft coat of fine white silk with breeches of aster-colour. A cloak of some dark material hung loosely over his shoulders. After reciting the formula of submission (‘Such a one, being a disciple of the Buddha
+Sakyamuni, does obeisance to him and craves that in the moonlit shelter of the Tree of Knowledge he may seek refuge from the clouds of sorrow and death ’) he began in a low voice to read a passage from the Scriptures. The sunset, the light from the sea, the towering hills cast so strange a radiance upon him as he stood reading from the book, that to those who watched he seemed like some visitant from another world. Out beyond the bay a line of boats was passing, the fishermen singing as they rowed.
 So far off were these boats that they looked like a convoy of small birds afloat upon the high seas. With the sound of oars was subtly blended the crying of wild-geese, each wanderer’s lament swiftly matched by the voice of his close-following mate. How different his lot to theirs!
 
-t Tsunenori was a famous painter, c.9504.D. So presumably was Chiyeda. Some people say Chiyeda was a name used by Tsunenori.
+t Tsunenori was a famous painter, c.9504.D. So presumably was
+Chiyeda. Some people say Chiyeda was a name used by Tsunenori.
 
 3 EXILE AT SUMA 129
 
@@ -1538,7 +1728,8 @@ And Genji raised his sleeve to brush away the tears that had begun to flow. As h
 
 Among his followers was that same Ukon who had gone with him to the old Emperor’s tomb. Ukon’s father had become Governor of Hitachi and was anxious that he should join him in his province. He had chosen instead to go with Genji to Suma. The decision cost him a bitter struggle, but from Genji he hid all this, and appeared to be quite eager for the journey. This man, pointing to the wild-geese above, now recited the poem: ‘ Like flocks that unafraid explore the shifting highways of the air, I have no fear but that my leader should outwing me in the empty sky.’
 
-About this time the Secretary to the Viceroy came back to Court. As he was travelling with his wife, daughters and a very large staff of attendants he preferred to make the whole journey by water. They were proceeding in a leisurely fashion along the coast and had intended to stop at Suma which was said to be the most beautiful bay of all, when they heard that Genji was living there. The giddy young persons in the boat were immediately in the wildest state of excitement, though their father showed no signs of putting them ashore. If the other sisters, who did not know Genji, were in a flutter, it may be imagined what a commotion was going on in the breast of Lady Gosechi.t She could indeed hardly restrain herself from cutting the tow-cord, and when the boat put in so near the shore that a faint sound of string-music could be heard floating down from Genji’s cottage, the beauty of the shore, the proximity
+About this time the Secretary to the Viceroy came back to Court. As he was travelling with his wife, daughters and a very large staff of attendants he preferred to make the whole journey by water. They were proceeding in a leisurely fashion along the coast and had intended to stop at Suma which was said to be the most beautiful bay of all, when they heard that Genji was living there. The giddy young persons in the boat were immediately in the wildest state of excitement, though their father showed no signs of putting them ashore. If the other sisters, who did not know Genji, were in a flutter, it may be imagined what a commotion was going on in the breast of Lady Gosechi.t
+She could indeed hardly restrain herself from cutting the tow-cord, and when the boat put in so near the shore that a faint sound of string-music could be heard floating down from Genji’s cottage, the beauty of the shore, the proximity
 
 ‘See above, p. 96.
 9
@@ -1546,9 +1737,12 @@ About this time the Secretary to the Viceroy came back to Court. As he was trave
 130 THE SACRED TREE
 
 of so interesting a personage and the interrupted strains of the tune combined to make a powerful impression upon the imaginations of these young people, and the tears came into their eyes. The Secretary sent the following letter ashore : ‘I had hoped that after my long absence it would be from your lips that I should first hear all the gossip of the Capital.
-I now learn to my intense surprise and, if you will allow me to say so, to my deep regret, that you are at present living in retirement in this remote place. As we are a large and mixed party, I must excuse myself from troubling you, © but I hope to have the pleasure of your society upon some other occasion.’ This letter was brought by his son the © Governor of Echizen, a nobleman who had been one of Genji’s equerries and had been treated by him with particular kindness. He was distressed at his former master’s ill fortune and did not wish to seem ungrateful; but he ~ knew that there were persons in his father’s train who had their eye upon him and would, if he lingered in Genji’s company, denounce him to the authorities. He therefore — handed in the letter and at once hurried away. ‘You are — the first of my friends to visit me since I left the Capital,’ — said Genji. ‘I cannot sufficiently thank you for sparing
+I now learn to my intense surprise and, if you will allow me to say so, to my deep regret, that you are at present living in retirement in this remote place. As we are a large and mixed party, I must excuse myself from troubling you, © but I hope to have the pleasure of your society upon some other occasion.’ This letter was brought by his son the ©
+Governor of Echizen, a nobleman who had been one of
+Genji’s equerries and had been treated by him with particular kindness. He was distressed at his former master’s ill fortune and did not wish to seem ungrateful; but he ~ knew that there were persons in his father’s train who had their eye upon him and would, if he lingered in Genji’s company, denounce him to the authorities. He therefore — handed in the letter and at once hurried away. ‘You are — the first of my friends to visit me since I left the Capital,’ — said Genji. ‘I cannot sufficiently thank you for sparing
 
-me so much of your time. . . .’ His reply to the Viceroy’s letter was couched in much the same terms. The young — Governor returned in very low spirits, and his account of
+me so much of your time. . . .’ His reply to the Viceroy’s letter was couched in much the same terms. The young —
+Governor returned in very low spirits, and his account of
 
 what he had seen and heard provoked loud expressions of — sympathy not only from the ladies of the party but also — from the Viceroy himself. Lady Gosechi contrived to send a short message on her own account, together with the poem: ‘Little you guessed that at the sound of your distant lute one hand was near indeed to severing the tow-cord of the boat.’ ‘Do not think me forward if under these strange circumstances I have ventured once more to address you,’ she added. He smiled as he read the letter.
 
@@ -1556,7 +1750,8 @@ what he had seen and heard provoked loud expressions of — sympathy not only fr
 
 EXILE AT SUMA I3I
 
-She seemed to have become very demure. ‘Had you in truth been minded to visit me, what easier than to cut the cable that drags you past this shore?’ So he wrote and again: ‘ You are a little taken aback, I think, to find me “among the fishers at their toil.””’ So much did he long for some distraction that he would indeed have been delighted if she had found courage to come ashore ; nor is this strange when we remember how not far away from this same place a mighty exile found solace in the company of an ostler.
+She seemed to have become very demure. ‘Had you in truth been minded to visit me, what easier than to cut the cable that drags you past this shore?’ So he wrote and again: ‘ You are a little taken aback, I think, to find me
+“among the fishers at their toil.””’ So much did he long for some distraction that he would indeed have been delighted if she had found courage to come ashore ; nor is this strange when we remember how not far away from this same place a mighty exile found solace in the company of an ostler.
 
 In the Capital Genji’s absence was still universally deplored. His step-brothers and some of the noblemen with whom he was most intimate had in the early days of his exile sent sometimes to enquire about him and had composed elegies in his honour, to which he had replied.
 This soon reached Kokiden’s ears. She was furious at this proof of his continued popularity: ‘It is unheard of,’ she burst out angrily, ‘that a man condemned of offences against the Government of his country should be allowed to live as he pleases and even share in the literary pastimes of the Court. There he sits (by the way I hear he has got a very pretty house !) railing all day at the Government, and no doubt experimenting on loyal servants of the Crown for all the world like that man in the History Book who declared that a stag was a horse.’2 Henceforward Genji received no letters from Court.
@@ -1586,17 +1781,22 @@ t See vol. i, p. 138.
 
 EXILE AT SUMA 133
 
-_ Then came Genji’s arrival at Suma. So soon as he heard of it, the ex-Governor said to his wife: ‘I hear that Lady Kiritsubo’s boy, Prince Hikaru Genji, has got into some sort of trouble with the authorities and has come to live at Suma. I confess I am delighted to hear it. What a splendid opportunity for our girl... .’
+_ Then came Genji’s arrival at Suma. So soon as he heard of it, the ex-Governor said to his wife: ‘I hear that Lady
+Kiritsubo’s boy, Prince Hikaru Genji, has got into some sort of trouble with the authorities and has come to live at Suma. I confess I am delighted to hear it. What a splendid opportunity for our girl... .’
 
 “You must be mad!’ broke in the mother. ‘I have been told by people at Court, that he already keeps several ladies of the highest rank as his mistresses; and not content with that, it appears that he has now got into trouble about some lady in the Imperial Household. I cannot imagine why you suppose that a coxcomb of this kind is likely to take any interest in a simple, country girl... .’
-“You know nothing whatever about it,’ interrupted the father testily. ‘I have very good reasons for thinking as I do, and I must trouble you to fall in with my plans. I intend to invite Prince Genji over here at the earliest possible opportunity.’ He now spoke in a gentler tone, but it was evident that he meant to have his own way, and to his wife’s consternation he began to make the most lavish preparations for Genji’s entertainment. ‘I cannot imagine,’ she said, ‘ why you are so set upon marrying our daughter to this man. However exalted his position may once have been, that does not alter the fact that he has now been expelled from the City as a criminal. Even if by any chance he did take a fancy to her, the idea of accepting such a person as our son-in-law ds one which you cannot surely entertain even as a joke... .’ ‘ What is all this about criminals ?’ he growled. ‘Surely you know that some of the most distinguished men in history both here and in China have been forced at one time or another to retire from Court. There is nothing disgraceful about it. Just consider for a moment who this prince is. His mother was the daughter of my own uncle, the late Inspector of
+“You know nothing whatever about it,’ interrupted the father testily. ‘I have very good reasons for thinking as I do, and I must trouble you to fall in with my plans. I intend to invite Prince Genji over here at the earliest possible opportunity.’ He now spoke in a gentler tone, but it was evident that he meant to have his own way, and to his wife’s consternation he began to make the most lavish preparations for Genji’s entertainment. ‘I cannot imagine,’ she said, ‘ why you are so set upon marrying our daughter to this man. However exalted his position may once have been, that does not alter the fact that he has now been expelled from the City as a criminal. Even if by any chance he did take a fancy to her, the idea of accepting such a person as our son-in-law ds one which you cannot surely entertain even as a joke... .’ ‘ What is all this about criminals ?’ he growled. ‘Surely you know that some of the most distinguished men in history both here and in
+China have been forced at one time or another to retire from Court. There is nothing disgraceful about it. Just consider for a moment who this prince is. His mother was the daughter of my own uncle, the late Inspector of
 
 134 THE SACRED TREE
 
-Provinces, who having made a name for himself by his public services was able to obtain for her a position in the Imperial Palace. Here she at once became the idol of our beloved Monarch, and although the very exceptional favour with which she was treated aroused a good deal of jealousy and in the end brought about her undoing, her career cannot be considered unsuccessful, since she became the mother of His Majesty’s most cherished son. In short, the family with which his august father was not ashamed to ally himself is surely good enough for this young prince, and though our daughter is a country-bred girl, I do not think you will find he turns up his nose at her... .’
+Provinces, who having made a name for himself by his public services was able to obtain for her a position in the
+Imperial Palace. Here she at once became the idol of our beloved Monarch, and although the very exceptional favour with which she was treated aroused a good deal of jealousy and in the end brought about her undoing, her career cannot be considered unsuccessful, since she became the mother of
+His Majesty’s most cherished son. In short, the family with which his august father was not ashamed to ally himself is surely good enough for this young prince, and though our daughter is a country-bred girl, I do not think you will find he turns up his nose at her... .’
 
 The young woman in question was not remarkably handsome, but she had considerable distinction and charm.
-Indeed many of the greatest ladies at Court had, so far as good looks went, far less to boast of. She was painfully conscious of her own deficiencies and had made up her mind that no one of good position would ever take any notice of her. Men of her own rank in life she knew that she had no opportunity of meeting. Sooner or later her parents would die, and then she would either become a nun or else drown herself in the sea; she was not sure which. Her father brought her up with extreme strictness, and her only outings were pilgrimages to the Shrine of Sumiyoshi, whither he brought her regularly twice a year, secretly hoping that the God would be moved to assist his ambitious designs.
+Indeed many of the greatest ladies at Court had, so far as good looks went, far less to boast of. She was painfully conscious of her own deficiencies and had made up her mind that no one of good position would ever take any notice of her. Men of her own rank in life she knew that she had no opportunity of meeting. Sooner or later her parents would die, and then she would either become a nun or else drown herself in the sea; she was not sure which. Her father brought her up with extreme strictness, and her only outings were pilgrimages to the Shrine of Sumiyoshi, whither he brought her regularly twice a year, secretly hoping that the
+God would be moved to assist his ambitious designs.
 
 The New Year had begun. The days were growing longer
 
@@ -1608,9 +1808,12 @@ All those painful scenes of farewell came back vividly to his
 EXILE AT SUMA 135
 
 mind, bringing with them a new access of longing. The cherry-trees of the Southern Hall must now be in full bloom.
-He remembered the wonderful Flower Feast of six years ago, saw his father’s face, the elegant figure of the young Crown Prince; and verses from the poems which he had himself made on that occasion floated back into his mind.
-All this while T6 no Chijo had been living at the Great Hall, with very little indeed to amuse him. He had been put down again into the Fourth Rank and was very much discouraged. It was essential to his prospects that he should not come under any further suspicion, but he was an affectionate creature and finding himself longing more and more for Genji’s society, he determined, even at the cost of offending the Government, to set out at once for Suma.
-The complete unexpectedness of his visit made it all the more cheering and delightful. He was soon admiring Genji’s rustic house, which seemed to him the most extraordinary place to be living in. He thought it more like some legendary hermit’s hut in a Chinese book than a real cottage. Indeed the whole place might have come straight out of a picture, with its hedge of wattled bamboo, the steps of unhewn stone, the stout pine-wood pillars and general air of improvisation. Chiij6 was enchanted by the strangeness of it all. Genji was dressed in peasant style with a grey hunting-cloak and outer breeches over a suit of russet-brown. The way in which he played up to this rustic costume struck Chij6 as highly absurd and at the same time delighted him. The furniture was all of the simplest kind and even Genji’s seat was not divided off in any way from the rest of the room. Near it lay boards for the games of go and swgoroku, and chessmen, with other such gear as is met with in country houses. The meals, which were necessarily of a somewhat makeshift character, seemed to Chiijé positively exciting. One day some fisher-
+He remembered the wonderful Flower Feast of six years ago, saw his father’s face, the elegant figure of the young
+Crown Prince; and verses from the poems which he had himself made on that occasion floated back into his mind.
+All this while T6 no Chijo had been living at the Great
+Hall, with very little indeed to amuse him. He had been put down again into the Fourth Rank and was very much discouraged. It was essential to his prospects that he should not come under any further suspicion, but he was an affectionate creature and finding himself longing more and more for Genji’s society, he determined, even at the cost of offending the Government, to set out at once for Suma.
+The complete unexpectedness of his visit made it all the more cheering and delightful. He was soon admiring
+Genji’s rustic house, which seemed to him the most extraordinary place to be living in. He thought it more like some legendary hermit’s hut in a Chinese book than a real cottage. Indeed the whole place might have come straight out of a picture, with its hedge of wattled bamboo, the steps of unhewn stone, the stout pine-wood pillars and general air of improvisation. Chiij6 was enchanted by the strangeness of it all. Genji was dressed in peasant style with a grey hunting-cloak and outer breeches over a suit of russet-brown. The way in which he played up to this rustic costume struck Chij6 as highly absurd and at the same time delighted him. The furniture was all of the simplest kind and even Genji’s seat was not divided off in any way from the rest of the room. Near it lay boards for the games of go and swgoroku, and chessmen, with other such gear as is met with in country houses. The meals, which were necessarily of a somewhat makeshift character, seemed to Chiijé positively exciting. One day some fisher-
 
 136 THE SACRED TREE
 
@@ -1622,7 +1825,9 @@ story of painful unremitting toil, and though they told it in a jargon which he 
 
 The stable was quite close by and in full view of the cottage. It amused Chiijo to watch the labourers fetching rice-husks from a queer building which seemed to be a sort of store-house or granary and using them as provender for the horses; and he would sing the ballad: ‘ Sweet is the shade...’ ?
 
-He had of course a great deal to tell to his friend, and it was sometimes with laughter, sometimes with tears that they went step by step over all that had happened in the long months of their separation. There were many stories of Aoi’s little son, happily still too young to understand what was going on in the world around him, of the old Minister, who now was sunk into a state of unremitting melancholy, and of a thousand other happenings at the Great Hall and Court, which could not possibly be recounted in full and would lose all interest if told incompletely. Neither of them had any inclination to sleep, and at dawn they were still exchanging Chinese odes.
+He had of course a great deal to tell to his friend, and it was sometimes with laughter, sometimes with tears that they went step by step over all that had happened in the long months of their separation. There were many stories of
+Aoi’s little son, happily still too young to understand what was going on in the world around him, of the old Minister, who now was sunk into a state of unremitting melancholy, and of a thousand other happenings at the Great Hall and
+Court, which could not possibly be recounted in full and would lose all interest if told incompletely. Neither of them had any inclination to sleep, and at dawn they were still exchanging Chinese odes.
 
 Though Chij6 had said that he no longer cared what the authorities thought of him, he was reluctant to aggravate
 
@@ -1656,7 +1861,10 @@ He could hardly believe that the long-dreamed-of meeting was already over and lo
 
 4
 
-let you go on much longer. .. .?. At which Genji answered him with the poem: ‘O crane, who travellest at will even to the very margin of the Land on High, look well upon me, whether in intent I be not cloudless as this new day of Spring.’! ‘Sometimes for a while I have hope,’ he added ; ‘but of those who before have been in my case even the most grave and virtuous have seldom managed to repair their fortunes. I fear I shall not see the precincts of the Capital again.’ ‘Hapless in cloudland shall your crane’s solitary voice re-echo till with his lost friend, wing to wing again, he can renew his flight.’ This was the poem that Chiij6 now recited as his boat left the shore.
+let you go on much longer. .. .?. At which Genji answered him with the poem: ‘O crane, who travellest at will even to the very margin of the Land on High, look well upon me, whether in intent I be not cloudless as this new day of
+Spring.’! ‘Sometimes for a while I have hope,’ he added ; ‘but of those who before have been in my case even the most grave and virtuous have seldom managed to repair their fortunes. I fear I shall not see the precincts of the
+Capital again.’ ‘Hapless in cloudland shall your crane’s solitary voice re-echo till with his lost friend, wing to wing again, he can renew his flight.’ This was the poem that
+Chiij6 now recited as his boat left the shore.
 
 The third month was now beginning and some one who was supposed to be well up in these matters reminded Genji that one in his circumstances would do well to perform the ceremony of Purification on the coming Festival Day.2 He loved exploring the coast and readily consented. It happened that a certain itinerant magician was then touring the province of Harima with no other apparatus than the crude back-scene 3 before which he performed his incantations. Genji now sent for him and bade him perform the ceremony of Purification. Part of the ritual consisted in the loading of a little boat with a number of doll-like figures
 
@@ -1672,10 +1880,12 @@ a The third day of the third month.
 
 EXILE AT SUMA 139
 
-Genji, wondering what would in the end become of him, began to review the whole course of his past life and the chances of better fortune in the future. He gazed on the quiet aspects of both sky and sea. ‘ The Gods at least, the myriad Gods look kindly on my fate, knowing that sinful though I be, no penalty have I deserved such as I suffer in this desolate place.’ As he recited these words, the wind suddenly rose; the sky grew dark and without waiting to finish the ceremony every one began hastily preparing to make for home. Just when they had decided to return as quickly as possible, a squall of rain commenced, beginning so unexpectedly that there was no time even to put up umbrellas. The wind was now blowing with unparalleled violence and things which the calmness of the morning had tempted them to leave carelessly lying about the shore were soon scattered in every direction. The sea too was rapidly advancing and they were obliged to run for their lives Looking back they saw that the whole surface of the bay was now covered with a blanket of gleaming white foam.
+Genji, wondering what would in the end become of him, began to review the whole course of his past life and the chances of better fortune in the future. He gazed on the quiet aspects of both sky and sea. ‘ The Gods at least, the myriad Gods look kindly on my fate, knowing that sinful though I be, no penalty have I deserved such as I suffer in this desolate place.’ As he recited these words, the wind suddenly rose; the sky grew dark and without waiting to finish the ceremony every one began hastily preparing to make for home. Just when they had decided to return as quickly as possible, a squall of rain commenced, beginning so unexpectedly that there was no time even to put up umbrellas. The wind was now blowing with unparalleled violence and things which the calmness of the morning had tempted them to leave carelessly lying about the shore were soon scattered in every direction. The sea too was rapidly advancing and they were obliged to run for their lives
+Looking back they saw that the whole surface of the bay was now covered with a blanket of gleaming white foam.
 Soon the thunder was rolling and great flashes of lightning fell across the sky. It was all they could do to make their way home. The peasants had never witnessed such a gale before. ‘It blows pretty stormy sometimes,’ they said ;
 “but you can generally see it coming up a long while before.’
-Of such a storm as this, coming on without a moment’s warning, they could make nothing at all. Still the thunder crashed, and the rain fell with such violence that each shaft struck deep into the earth. It seemed indeed as though the end of the world were come. Some of Genji’s servants became very restless and uneasy ; but he himself settled quietly in his chair and read out loud from the Scriptures. Towards evening the thunder became less violent, but the wind remained very high all night. It was soon apparent that if the wind did not change, the waves
+Of such a storm as this, coming on without a moment’s warning, they could make nothing at all. Still the thunder crashed, and the rain fell with such violence that each shaft struck deep into the earth. It seemed indeed as though the end of the world were come. Some of Genji’s servants became very restless and uneasy ; but he himself settled quietly in his chair and read out loud from the
+Scriptures. Towards evening the thunder became less violent, but the wind remained very high all night. It was soon apparent that if the wind did not change, the waves
 
 140 THE SACRED TREE
 
@@ -1685,11 +1895,13 @@ He tried to obey the command, but suddenly awoke. He realized that the ‘ Palac
 
 t Sovereign of the Ocean.
 
-CHAPTER XIII AKASHI
+CHAPTER XIII
+AKASHI
 
 but rain, wind and repeated thunderstorms, bringing
 
-with them countless troubles and inconveniences. So depressing was the past to look back upon and so little hope did the future hold out for him that, try as he might, Genji could no longer keep up even the appearance of cheerfulness. His prospects were indeed dark. It was just possible that he might some day be permitted to return to the Capital. But with the dominant faction at Court still working against him he would be subject to unendurable slights and vexations. He thought more than once of withdrawing from the coast and seeking shelter at some point well back among the inland hills. But he knew that if he did so it would be said he had been scared away by a few days of foul weather. The smallest actions of people in his position are recorded, and he did not care to figure in the history-books as the Prince who ran away from a storm. Night after night he had the same dream of a messenger summoning him to the realms below the sea. It seemed as though the Dragon of the Ocean had indeed set his heart upon him.
+with them countless troubles and inconveniences. So depressing was the past to look back upon and so little hope did the future hold out for him that, try as he might, Genji could no longer keep up even the appearance of cheerfulness. His prospects were indeed dark. It was just possible that he might some day be permitted to return to the
+Capital. But with the dominant faction at Court still working against him he would be subject to unendurable slights and vexations. He thought more than once of withdrawing from the coast and seeking shelter at some point well back among the inland hills. But he knew that if he did so it would be said he had been scared away by a few days of foul weather. The smallest actions of people in his position are recorded, and he did not care to figure in the history-books as the Prince who ran away from a storm. Night after night he had the same dream of a messenger summoning him to the realms below the sea. It seemed as though the Dragon of the Ocean had indeed set his heart upon him.
 
 Day followed day without the least break showing in the sky. It was now a long time since he had heard any news from the Capital, and he was becoming very anxious. To be immured for weeks on end in his small house was to
 
@@ -1713,7 +1925,8 @@ be blowing on your shore, when even here my sleeves are drenched with ceaseless 
 
 The letter was full of sad and tender messages. He had no sooner opened it than a darkness spread before his eyes and tears fell in floods, ‘ belike to swell the margin of the sea.”
 
-He learnt from the messenger that at Kydto too the storm had raged with such violence and persistency that it had been proclaimed a national Visitation, and it was said that the great Service of Intercession! had been held in the Palace. So great were the floods that the officers of the
+He learnt from the messenger that at Kydto too the storm had raged with such violence and persistency that it had been proclaimed a national Visitation, and it was said that the great Service of Intercession! had been held in the
+Palace. So great were the floods that the officers of the
 
 x Instituted in China in the 6th century. It centred round the reading of the Jén Wang Ching (Nanjio No. 17) in which Buddha instructs the great kings of the earth how to preserve their countries from calamity.
 
@@ -1725,7 +1938,8 @@ Court were unable to reach the Inner City, and all business was at a standstill.
 
 144 THE SACRED TREE
 
-and did his best to introduce some order among his followers. This proved to be by no means easy. At last he set them to offering up prayer-strips and ribbons to the God of Sumiyoshi and himself called upon the God to save from calamity a shore that was so near his own Holy Abode and, if indeed he were a Present Deity, to prove it now by his aid. So he prayed, with many other vows and supplications. And his servants, as they heard him, forgot for a while the peril that threatened their own lives, and could think only of the calamity which would befall their country should such a prince be lost amid the waters of this deserted shore. Then one, who was of greater courage than the rest and had now somewhat regained the use of his faculties and better feelings, began to call upon the God to take his life and welcome, so be it Genji were saved. And after this, all began in chorus to invoke both Buddhas and Gods of their own land ; and presently one said: ‘ Though nurtured in a palace of princes and inured from infancy to softness and delights, our master has not hidden his face from common men; for in every corner of the Eight Islands his patience and kindness are known. How many that were downcast and obscure has he not helped upward to great-
+and did his best to introduce some order among his followers. This proved to be by no means easy. At last he set them to offering up prayer-strips and ribbons to the
+God of Sumiyoshi and himself called upon the God to save from calamity a shore that was so near his own Holy Abode and, if indeed he were a Present Deity, to prove it now by his aid. So he prayed, with many other vows and supplications. And his servants, as they heard him, forgot for a while the peril that threatened their own lives, and could think only of the calamity which would befall their country should such a prince be lost amid the waters of this deserted shore. Then one, who was of greater courage than the rest and had now somewhat regained the use of his faculties and better feelings, began to call upon the God to take his life and welcome, so be it Genji were saved. And after this, all began in chorus to invoke both Buddhas and Gods of their own land ; and presently one said: ‘ Though nurtured in a palace of princes and inured from infancy to softness and delights, our master has not hidden his face from common men; for in every corner of the Eight Islands his patience and kindness are known. How many that were downcast and obscure has he not helped upward to great-
 
 ness? Tell us now, Heaven, tell us, Earth, of what crime —
 
@@ -1733,7 +1947,9 @@ has he been guilty, that he should be cast away, a victim to the winds and seas?
 
 AKASHI 145
 
-direction of the Sumiyoshi Shrine he uttered many further prayers to that God, to the Dragon King of the Ocean and to a thousand and one other Gods and Spirits. Suddenly, however, while he was in the midst of these prayers, there was a louder thunder-clap than ever, and at the same time lightning struck a pent-house which actually adjoined Genji’s room. Flames shot up and that part of the building was soon in ashes. His men were now without exception in such a state of panic that they could do nothing. Finally Genji got them to move his things into a sort of shed at the back of the house, which had sometimes been used as a kitchen. Here, huddled with all his followers and grooms, he spent the rest of the day, wearied by their ceaseless lamentations, which indeed bid fair to out-din the thunder.
+direction of the Sumiyoshi Shrine he uttered many further prayers to that God, to the Dragon King of the Ocean and to a thousand and one other Gods and Spirits. Suddenly, however, while he was in the midst of these prayers, there was a louder thunder-clap than ever, and at the same time lightning struck a pent-house which actually adjoined
+Genji’s room. Flames shot up and that part of the building was soon in ashes. His men were now without exception in such a state of panic that they could do nothing. Finally
+Genji got them to move his things into a sort of shed at the back of the house, which had sometimes been used as a kitchen. Here, huddled with all his followers and grooms, he spent the rest of the day, wearied by their ceaseless lamentations, which indeed bid fair to out-din the thunder.
 The sky was still black as ink when night fell. However, the wind began to subside and presently the rain grew a little less heavy ; and at last an occasional star began to twinkle. The thought of their master spending the night in so strange and undignified a situation was very perturb-_ ing to his attendants and they began trying to make his proper bedroom habitable again. This, however, did not prove to be feasible, for although a great part of it had not been actually touched by the fire, ‘the Storm God in his boisterous passage’ had left a terrible havoc behind him and the room was strewn with the tattered wreckage of furniture, screens and bedding. It was agreed that nothing could be done till next day.
 
 Genji said his prayers and began to consider the situation. it was indeed sufficiently alarming. So high had the tide risen that, now the moon was up, the line of the incoming waves was plainly visible from his house, and standing at the open wicker door he watched the fierce breakers plunge and recoil. Such conditions of storm and tide had not occurred in recent times and no one was prepared to say
@@ -1766,9 +1982,12 @@ However, for the present this expiation keeps me very busy,
 
 AKASHI 147
 
-and I have not been able to keep an eye upon what is happening here. But your late misfortunes have been such as I could not bear to think of, and though it cost me great labour, I have made my way through the depths of ocean and up again on to the shore, that I might be with you in your suffering. Yet this time I must not stay longer, but will go straight to the Palace and tell these things to him who is now Ruler there.’ So he spoke, and turned to fly away. ‘Let me go with you. Do not leave me!’ cried Genji in his dream. But looking up he found that there was no one there at all. The full-faced moon stared down at him, cold and un-dreamlike; a cloud trailed across the sky, shaped to the dim semblance of a figure in flight.
+and I have not been able to keep an eye upon what is happening here. But your late misfortunes have been such as
+I could not bear to think of, and though it cost me great labour, I have made my way through the depths of ocean and up again on to the shore, that I might be with you in your suffering. Yet this time I must not stay longer, but will go straight to the Palace and tell these things to him who is now Ruler there.’ So he spoke, and turned to fly away. ‘Let me go with you. Do not leave me!’ cried
+Genji in his dream. But looking up he found that there was no one there at all. The full-faced moon stared down at him, cold and un-dreamlike; a cloud trailed across the sky, shaped to the dim semblance of a figure in flight.
 
-It was many years since he had dreamed of his father, though in his waking hours he had never ceased to mourn for him and long for his company. This sudden vision which, though so brief, had all the vividness of a real encounter, brought him great comfort. The thought that _ at the hour of his greatest despair, nay when death itself seemed close at hand, his father’s spirit had hastened through the air to succour him, made him almost glad that Fate had brought him to the extremity which had moved
+It was many years since he had dreamed of his father, though in his waking hours he had never ceased to mourn for him and long for his company. This sudden vision which, though so brief, had all the vividness of a real encounter, brought him great comfort. The thought that _ at the hour of his greatest despair, nay when death itself seemed close at hand, his father’s spirit had hastened through the air to succour him, made him almost glad that
+Fate had brought him to the extremity which had moved
 
 is father’s compassion. So full was he of new hope and comfort that in his exultation he utterly forgot the perils that encompassed him, and lay trying to recall stray fragments of his father’s dream-speech which had faded from his waking mind. Thinking that the dream might be repeated, he tried to sleep again; but this time all his efforts were in vain, and at daylight he was still awake.
 
@@ -1776,7 +1995,10 @@ Next morning there landed at a point in the bay opposite to Genji’s house a li
 
 148 THE SACRED TREE
 
-messenger explained that his master was himself aboard and desired to have a word in private with the Genshonagon! Yoshikiyo, if he were at present to be found at Suma. Yoshikiyo thought this very peculiar. The ex-Governor was perfectly well aware of all that went on in the district; but though he had been acquainted with Yoshikiyo for years, he had not during all the while they had been at Suma paid the slightest attention to him, It seemed indeed (thought Yoshikiyo) as if he were definitely in the old man’s bad books. And now, in the middle of an atrocious storm, he took it into his head to pay a call. It was all very queer. But Genji, who saw in this new happening a possible fulfilment of his dream, said at once ‘You had better go,’ and Yoshikiyo accordingly accompanied the messenger back to the boat. How they had ever managed to launch it at all, under the conditions which must have prevailed at the time they left Akashi, was a complete mystery to him. ‘On the first day of this month,’ the old man began, ‘I had a most singular and interesting dream. What it portended seemed to me at the time very improbable ; but part of the dream was that if I wished to see the promise fulfilled, I must get ready a boat and on the thirteenth day, so soon as there was the slightest lull in the storm, make straight for this coast. As this injunction was several times repeated I had the boat manned and at the appointed time waited for a chance of getting to sea.
+messenger explained that his master was himself aboard and desired to have a word in private with the Genshonagon! Yoshikiyo, if he were at present to be found at
+Suma. Yoshikiyo thought this very peculiar. The ex-Governor was perfectly well aware of all that went on in the district; but though he had been acquainted with
+Yoshikiyo for years, he had not during all the while they had been at Suma paid the slightest attention to him, It seemed indeed (thought Yoshikiyo) as if he were definitely in the old man’s bad books. And now, in the middle of an atrocious storm, he took it into his head to pay a call. It was all very queer. But Genji, who saw in this new happening a possible fulfilment of his dream, said at once
+‘You had better go,’ and Yoshikiyo accordingly accompanied the messenger back to the boat. How they had ever managed to launch it at all, under the conditions which must have prevailed at the time they left Akashi, was a complete mystery to him. ‘On the first day of this month,’ the old man began, ‘I had a most singular and interesting dream. What it portended seemed to me at the time very improbable ; but part of the dream was that if I wished to see the promise fulfilled, I must get ready a boat and on the thirteenth day, so soon as there was the slightest lull in the storm, make straight for this coast. As this injunction was several times repeated I had the boat manned and at the appointed time waited for a chance of getting to sea.
 There was a fearful gale blowing; rain was falling in torrents and a thunderstorm was in progress. It certainly did not seem a very good moment to start. But there are many instances in foreign history of people saving a whole
 
 country from peril by obeying an apparently senseless.
@@ -1812,7 +2034,9 @@ effects had been stowed away in the boat. and, with his usual band of chosen ret
 But so assiduously did the wind follow them on this occasion that it really seemed as though it were doing it on purpose.
 
 Akashi was evidently a very different sort of place.
-Indeed his first impression was that, if anything, it would be difficult here to find seclusion enough. The ex-Governor’s estate comprised not only the foreshore, but
+Indeed his first impression was that, if anything, it would
+be difficult here to find seclusion enough. The ex-
+Governor’s estate comprised not only the foreshore, but
 
 * Lao Tzu, say the commentators: but this saying does not occur in
 the Tao Té Ching.
@@ -1829,7 +2053,8 @@ On all sides there rose groups of substantial granaries and barns, which looked 
 But though so careful to provide for his earthly needs, he had by no means forgotten the life to come. On a site which, commanding as it did a magnificent panorama, was calculated to inspire him with the sublimest thoughts, he had built a handsome temple, where part of his time was spent in the performance of penances and mystic meditations.
 
 During the recent storms he had moved his wife and daughter to a lodge on the hill-side and was therefore able to place his seaside residence entirely at Genji’s disposal.
-It was still dark when they left the boat ; but as they drove along the shore, the growing daylight at last gave him an opportunity of taking a good look at his guest. So delighted was he by the young man’s appearance and by the rapid success of his expedition that his usually severe and formidable countenance relaxed into a perfect efflorescence of smiles and affability. But even in this state of preoccupation and excitement he did not forget to offer up a prayer of thankfulness to the God of Sumiyoshi. To the old man it was as though the sun and moon had been taken down from the sky and entrusted to his keeping. It may easily be imagined that he left no stone unturned to make Genji comfortable and contented. Not only was the place one of great natural beauty, but it had been laid out with unusual taste and skill. Copses had been planted, rockgardens constructed and flower-beds made,—all this around
+It was still dark when they left the boat ; but as they drove along the shore, the growing daylight at last gave him an opportunity of taking a good look at his guest. So delighted was he by the young man’s appearance and by the rapid success of his expedition that his usually severe and formidable countenance relaxed into a perfect efflorescence of smiles and affability. But even in this state of preoccupation and excitement he did not forget to offer up a prayer of thankfulness to the God of Sumiyoshi. To the old man it was as though the sun and moon had been taken down from the sky and entrusted to his keeping. It may easily be imagined that he left no stone unturned to make
+Genji comfortable and contented. Not only was the place one of great natural beauty, but it had been laid out with unusual taste and skill. Copses had been planted, rockgardens constructed and flower-beds made,—all this around
 
 152 THE SACRED TREE
 
@@ -1838,7 +2063,8 @@ the mouth of a little creek that ran in from the sea. The charms of the place we
 Capital. The messenger who had brought Murasaki’s © letter was far too much shaken by his previous experiences
 
 to be sent back immediately to the City and Genji had left him behind at Suma. He now sent for him and entrusted to him a letter in which he described all that he had recently been through and with many tender messages explained the reasons which had led him to his new abode.
-He also sent private intimation of his whereabouts and present condition to various holy men who were charged to pray for his welfare. To Fujitsubo he sent an account of the thunderstorm and his own almost miraculous escape from harm. He had tried to write an answer to Murasaki’s letter during the melancholy period when he was still at Suma, but had never managed to finish it, for his tears fell so fast that he was forever putting the letter aside. And it was indeed a piteous sight to see him stop again and again to wipe away the tears that soiled his page. In this letter he said: ‘ More than once my misery has become so intense that I was fully determined to give up my career and end my days in some cloister cell. But then I always remembered your little poem?: and felt that it was impos-
+He also sent private intimation of his whereabouts and present condition to various holy men who were charged to pray for his welfare. To Fujitsubo he sent an account of the thunderstorm and his own almost miraculous escape from harm. He had tried to write an answer to Murasaki’s letter during the melancholy period when he was still at
+Suma, but had never managed to finish it, for his tears fell so fast that he was forever putting the letter aside. And it was indeed a piteous sight to see him stop again and again to wipe away the tears that soiled his page. In this letter he said: ‘ More than once my misery has become so intense that I was fully determined to give up my career and end my days in some cloister cell. But then I always remembered your little poem?: and felt that it was impos-
 
 t The mirror-poem, p. 108,
 
@@ -1855,28 +2081,35 @@ x
 
 AKASHI 153
 
-sible to leave the world, at least till I had seen you once again. ‘“Swift as before My thoughts fly back to thee,
+sible to leave the world, at least till I had seen you
+once again.
+‘“Swift as before
+My thoughts fly back to thee,
 
-Though now from unknown shore To stranger and more distant shores I flee... .
+Though now from unknown shore
+To stranger and more distant shores I flee... .
 
 ”
 
 Forgive this letter which, written as in a dream, may well say much which a waking mind can scarcely apprehend.’
 It was written distractedly and with a shaking hand: but those who were with him could not forbear from peeping a little as he wrote, such was their curiosity to know what he would say to one who held so great a sway over his affections. And presently, having seen what they could, his servants too began their own letter-writing, each of them having some dear one at the City from whom he was anxious to obtain news.
 
-The bad weather in which for so many weeks there had not been a single break, had now completely vanished. Out “came all the fishing boats, eager to make up for lost time.
+The bad weather in which for so many weeks there had not been a single break, had now completely vanished. Out
+“came all the fishing boats, eager to make up for lost time.
 The complete desertedness of Suma, which apart from a few fishermen who lived in caves under the cliff, had no inhabitants at all, was very depressing. Akashi could certainly not be complained of on that score; indeed, he feared at first that it might prove somewhat too populous. But the beauty of the place was so great and afforded him so many surprises that he was soon perfectly contented. His host seemed to be exclusively absorbed in religious exercises.
 Only one other matter occupied his thoughts; it was clear from stray allusions in his conversation that he lived in a state of continual agitation about his only daughter, to whom he was evidently attached with an almost morbid degree of concentration. Genji had not forgotten the favourable account of this lady which had been given him some years ago. Her presence had of course been no part
 
 134 _ THE SACRED TREE
 
-of his reason for coming to this place; but the fact that accident had finally brought him so near her was in a way intriguing. However, his misfortunes were still weighing heavily upon his mind and he was in a mood for prayer and fasting rather than for any gallant diversions. Moreover his thoughts were, for the time being, more than ever turned towards the City, and he would not have dreamed of doing anything that the girl whom he had left in his palace might feel to be a betrayal of his promises. He was therefore careful not to show the slightest interest in the topic to which his host so often returned. But various indications had already convinced him that the lady in question was a person of very unusual and attractive qualities, and despite this assumed indifference he could not help feeling a certain curiosity with regard to her. The ex-Governor showed himself to be an ideal host. He stationed himself at the far end of the house, in a wing which was completely cut off from Genji’s quarters. Here he was always to be found when wanted, but never obtruded himself. The self-effacement was the more remarkable seeing that he was all the time longing to be in Genji’s company, and he was continually praying Gods and Buddhas for guidance as to how he might best win the confidence of his exalted guest. Although he was not much over sixty a constant habit of watching and fasting had told much upon him, so that in appearance he was wizened and almost decrepit. But he was by no means a dull companion, for owing to the influential circles in which his youth had been passed he was extremely well-informed concerning all the principal events of a period which had hitherto lain outside Genji’s ken, and his anecdotes were a considerable source of distraction. Genji found indeed that he had started a veritable landslide of information about a generation which his own distractions, both social and political, had
+of his reason for coming to this place; but the fact that accident had finally brought him so near her was in a way intriguing. However, his misfortunes were still weighing heavily upon his mind and he was in a mood for prayer and fasting rather than for any gallant diversions. Moreover his thoughts were, for the time being, more than ever turned towards the City, and he would not have dreamed of doing anything that the girl whom he had left in his palace might feel to be a betrayal of his promises. He was therefore careful not to show the slightest interest in the topic to which his host so often returned. But various indications had already convinced him that the lady in question was a person of very unusual and attractive qualities, and despite this assumed indifference he could not help feeling a certain curiosity with regard to her. The ex-Governor showed himself to be an ideal host. He stationed himself at the far end of the house, in a wing which was completely cut off from Genji’s quarters. Here he was always to be found when wanted, but never obtruded himself. The self-effacement was the more remarkable seeing that he was all the time longing to be in Genji’s company, and he was continually praying Gods and Buddhas for guidance as to how he might best win the confidence of his exalted guest. Although he was not much over sixty a constant habit of watching and fasting had told much upon him, so that in appearance he was wizened and almost decrepit. But he was by no means a dull companion, for owing to the influential circles in which his youth had been passed he was extremely well-informed concerning all the principal events of a period which had hitherto lain outside
+Genji’s ken, and his anecdotes were a considerable source of distraction. Genji found indeed that he had started a veritable landslide of information about a generation which his own distractions, both social and political, had
 
 AKASHI 155
 
 never left him time to study. So pleased was he both with his host and with his new place of residence that he thought with horror how easily it might never have occurred to him to pay this visit.
 Though he had now become so intimate with his guest, the old man was still daunted by a certain reserve and _ distance in Genji’s manner towards him ; and whereas in the first few days of their acquaintance he had sometimes mentioned his daughter, he now hardly ever referred to her.
-But all the while he was trying to discover some way of unfolding his project and his complete failure to do so distressed him beyond measure. He was obliged at last to confess to his wife that he had made no progress ; but she was not able to offer him any useful advice. The girl herself had been brought up in a neighbourhood where there was not a single male of any description whom she could possibly think of as a lover. At last she had a chance of convincing herself that such creatures as men of her own class did actually exist. But this particular one was such an exalted person that he seemed to her in his way quite as remote as any of the local people. She knew of her parents’ ' project, which indeed distressed her greatly, for she was convinced they were merely making themselves ridiculous.
+But all the while he was trying to discover some way of unfolding his project and his complete failure to do so distressed him beyond measure. He was obliged at last to confess to his wife that he had made no progress ; but she was not able to offer him any useful advice. The girl herself had been brought up in a neighbourhood where there was not a single male of any description whom she could possibly think of as a lover. At last she had a chance of convincing herself that such creatures as men of her own class did actually exist. But this particular one was such an exalted person that he seemed to her in his way quite as remote as any of the local people. She knew of her parents’
+' project, which indeed distressed her greatly, for she was convinced they were merely making themselves ridiculous.
 It was now the fourth month. A dazzling summer outfit was supplied for Genji’s use; magnificent fresh hangings and decorations were put up in all his apartments. The attentions of his host were indeed so lavishly bestowed that they would have proved embarrassing, had not Genji remembered that he was in the hands of an eccentric, whose exalted notions were notorious and must, in a man of such distinction, be regarded with indulgence. About this time he began to have a fresh distraction ; for messengers again began to arrive from the Capital, and came indeed in a pretty constant stream. One quiet moonlit night, when a
 
 156 THE SACRED TREE
@@ -1907,17 +2140,22 @@ ge ee
 
 AKASHI 137
 
-when we come at last to the place of our desires?’ To Genji too the sound of the zithern brought recollections of many music-makings at the Capital. He remembered with just what turns and graces such a one had played the zithern at a particular banquet or another had played the flute. The very intonations of some singer’s voice came back to him from years ago. He remembered many an occasion of his own triumph or that of his friends; the acclamations, the compliments and congratulations of the Court, nay, the homage of everyone from the Emperor downwards ; and these shadowy memories imparted to his playing a peculiar tinge of melancholy and regret. The old recluse was deeply moved and sent to his house on the hill for his own lute and large zithern. Then, looking for all the world like a biwa priest, he played several very admirable and charming pieces. Presently he handed the large zithern to Genji, who struck a few chords, but was soon overcome by the tender memories which this instrument 2 evoked. The poorest music may gain a certain interest and beauty from the circumstances in which it is performed. It may be imagined then how enchanting was the effect of Genji’s touch as the notes sped across the bay. Nor indeed could any flowering groves of spring nor russet winter woods have made a better setting for his music than this huge space of open sea. Somewhere in the region of soft, vague shadows along the shore, shrike were making that strange tapping sound with their bills. It sounded as though some one had been locked out and were rapping, rapping, rapping in the desperate hope that those within might at last relent of their unkindness. The old recluse then played so delightfully on both instruments that Genji was
+when we come at last to the place of our desires?’ To
+Genji too the sound of the zithern brought recollections of many music-makings at the Capital. He remembered with just what turns and graces such a one had played the zithern at a particular banquet or another had played the flute. The very intonations of some singer’s voice came back to him from years ago. He remembered many an occasion of his own triumph or that of his friends; the acclamations, the compliments and congratulations of the
+Court, nay, the homage of everyone from the Emperor downwards ; and these shadowy memories imparted to his playing a peculiar tinge of melancholy and regret. The old recluse was deeply moved and sent to his house on the hill for his own lute and large zithern. Then, looking for all the world like a biwa priest, he played several very admirable and charming pieces. Presently he handed the large zithern to Genji, who struck a few chords, but was soon overcome by the tender memories which this instrument 2 evoked. The poorest music may gain a certain interest and beauty from the circumstances in which it is performed. It may be imagined then how enchanting was the effect of
+Genji’s touch as the notes sped across the bay. Nor indeed could any flowering groves of spring nor russet winter woods have made a better setting for his music than this huge space of open sea. Somewhere in the region of soft, vague shadows along the shore, shrike were making that strange tapping sound with their bills. It sounded as though some one had been locked out and were rapping, rapping, rapping in the desperate hope that those within might at last relent of their unkindness. The old recluse then played so delightfully on both instruments that Genji was
 
 x Priests who collected money for their community by going round playing the biwa at street-cormers. 2 Which he had taught to Murasaki.
 
 158 THE SACRED TREE
 
-fascinated. ‘This large zithern,’ he said to the old man presently, ‘is usually supposed to be a woman’s instrument and requires a very delicate, fluttering touch.’ He meant this quite generally, and not as an apology for his own playing; but the old man answered with a deprecatory smile: ‘I cannot imagine a touch more suitable to this instrument than yours. This zithern was originally a present from the Emperor Engi ' and has been in my family for three generations. Since my misfortunes and retirement I have had little taste for such distractions as this, and have lost what small skill I ever possessed. But in times of great spiritual stress or deep depression I have occasionally turned to this instrument for solace and support. And indeed there is in my household one who from watching me at such times has herself developed a strange proficiency, and already plays in a manner which would not, I venture to think, displease those departed princes to whom the zithern once belonged. But perhaps by now, like the mountain-hermit in the old story, I have an ear that is
+fascinated. ‘This large zithern,’ he said to the old man presently, ‘is usually supposed to be a woman’s instrument and requires a very delicate, fluttering touch.’ He meant this quite generally, and not as an apology for his own playing; but the old man answered with a deprecatory smile: ‘I cannot imagine a touch more suitable to this instrument than yours. This zithern was originally a present from the Emperor Engi ' and has been in my family for three generations. Since my misfortunes and retirement
+I have had little taste for such distractions as this, and have lost what small skill I ever possessed. But in times of great spiritual stress or deep depression I have occasionally turned to this instrument for solace and support. And indeed there is in my household one who from watching me at such times has herself developed a strange proficiency, and already plays in a manner which would not, I venture to think, displease those departed princes to whom the zithern once belonged. But perhaps by now, like the mountain-hermit in the old story, I have an ear that is
 
 better attuned to the rushing of wind through the tree-tops — than to the music of human hands. Nevertheless I wish.
 
-that, yourself unseen, you might one day hear this person’s playing’; and his eyes moistened in fond paternal recollection. ‘I had no idea,’ answered Genji, ‘ that I was in the neighbourhood of genius such as you describe. I fear my playing will have sounded to you indeed as a mere ‘‘rushing of wind through the tree-tops,” and he hastened to
+that, yourself unseen, you might one day hear this person’s playing’; and his eyes moistened in fond paternal recollection. ‘I had no idea,’ answered Genji, ‘ that I was in the neighbourhood of genius such as you describe. I fear my playing will have sounded to you indeed as a mere
+‘‘rushing of wind through the tree-tops,” and he hastened to
 
 put back the zithern in the old priest’s hands. ‘It is indeed —
 
@@ -1944,7 +2182,8 @@ That in this remote place there should be some one who is really a skilled perfo
 _ down here to meet you. Was not one that had sunk into
 
 ignominy and made herself a merchant’s drudge once summoned to a great man’s! side, because she could still play upon her lute the music that long ago he had loved ?
-And speaking of the lute, I should tell you that the person to whom I refer is also a remarkable lute-player, though this instrument too is one which is very rarely mastered completely. Such absolute fluency, such delicacy of touch, I assure you! And such certainty, such distinction of style! Shut away for so long on this shore, where one hears no sound but the roaring of the sea, I sometimes fall a prey to dark and depressing thoughts; but I have only to listen for a while to this delightful performer and all my sorrows disappear.’ He spoke with so much enthusiasm and discernment that Genji was charmed with him and insisted upon his playing something on the large zithern. The old man’s skill was astonishing. True, his handling of the instrument was such as is now considered very old-fashioned, and his fingering was all entirely in the discarded ‘ Chinese ’ style, with the left-hand notes heavily accentuated. But when (though this was not the sea of Ise) he played the song ‘ Let us gather shells along the clean sea-shore,’ getting one of his servants, who had an excellent voice, to sing the words, Genji enjoyed the performance so much that he could
+And speaking of the lute, I should tell you that the person to whom I refer is also a remarkable lute-player, though this instrument too is one which is very rarely mastered completely. Such absolute fluency, such delicacy of touch,
+I assure you! And such certainty, such distinction of style! Shut away for so long on this shore, where one hears no sound but the roaring of the sea, I sometimes fall a prey to dark and depressing thoughts; but I have only to listen for a while to this delightful performer and all my sorrows disappear.’ He spoke with so much enthusiasm and discernment that Genji was charmed with him and insisted upon his playing something on the large zithern. The old man’s skill was astonishing. True, his handling of the instrument was such as is now considered very old-fashioned, and his fingering was all entirely in the discarded ‘ Chinese ’ style, with the left-hand notes heavily accentuated. But when (though this was not the sea of Ise) he played the song ‘ Let us gather shells along the clean sea-shore,’ getting one of his servants, who had an excellent voice, to sing the words, Genji enjoyed the performance so much that he could
 
 t Po Chii-i. The reference is to his poem The Lute Girl’s Song.
 
@@ -1953,7 +2192,8 @@ t Po Chii-i. The reference is to his poem The Lute Girl’s Song.
 not refrain from beating the measure and sometimes even joining in the words. Whereupon the priest would pause in his playing and listen with an expression of respectful rapture.
 
 Fruit and other refreshments were then served, all with the greatest taste and elegance. The old priest insisted upon every one present drinking endless cups of wine, though the night itself was of a beauty so intoxicating that the dull realities of life had long ago faded from their minds.
-As the night wore on a cool wind began to blow among the trees, and the moon, who in her higher course had been somewhat overcast, now at her setting shone out of a cloudless sky. When the company was grown a little quieter, the priest began gradually to tell the whole story of his life on this shore, together with his reasons for settling there and a voluminous account of his vows and religious observances; when without difficulty he led the conversation towards the topic of his daughter. She certainly sounded very interesting, and despite the old man’s volubility Genji found himself listening with pleasure at any rate to
+As the night wore on a cool wind began to blow among the trees, and the moon, who in her higher course had been somewhat overcast, now at her setting shone out of a cloudless sky. When the company was grown a little quieter, the priest began gradually to tell the whole story of his life on this shore, together with his reasons for settling there and a voluminous account of his vows and religious observances; when without difficulty he led the conversation towards the topic of his daughter. She certainly sounded very interesting, and despite the old man’s volubility
+Genji found himself listening with pleasure at any rate to
 
 this part of the discourse. ‘It seems a strange thing to —
 
@@ -1973,7 +2213,8 @@ AKASHI 161
 
 heart save that, whether I myself should be re-born upon a
 
-Lotus Throne or no, to her at least all might be given that Iasked. My father, as you know, was a Minister of State ; while I, no doubt owing to some folly committed in a former life, am become a simple countryman, a mere yokel, dwelling obscurely among the hills. If the process continued unchecked and my daughter was to fall as far below me in estate as 1 am now below my illustrious father, what a wretched fate, thought I, must be in store for her! Since the day of her birth my whole object has been to save her from such a catastrophe, and I have always been determined that in the end she should marry some gentleman of good birth from the Capital. This has compelled me to discourage many local suitors, and in doing so I have earned
+Lotus Throne or no, to her at least all might be given that
+Iasked. My father, as you know, was a Minister of State ; while I, no doubt owing to some folly committed in a former life, am become a simple countryman, a mere yokel, dwelling obscurely among the hills. If the process continued unchecked and my daughter was to fall as far below me in estate as 1 am now below my illustrious father, what a wretched fate, thought I, must be in store for her! Since the day of her birth my whole object has been to save her from such a catastrophe, and I have always been determined that in the end she should marry some gentleman of good birth from the Capital. This has compelled me to discourage many local suitors, and in doing so I have earned
 
 a great deal of unpopularity. I am indeed, in consequence
 
@@ -2001,7 +2242,8 @@ At last everything seemed to be turning out just as he desired. He was already b
 
 song.
 
-_. Anxious to be on the spot in case such a letter arrived, the old priest had already installed himself in the mansion on the hill before the messenger started. He imagined that his presence in the house was entirely unsuspected. But Genji’s man, had he not already been perfectly well aware that the old recluse had preceded him, would certainly have guessed it by the almost embarrassing attentions which were paid to him when he reached the house. Despite the distracting refreshments with which he was being regaled the messenger could not but wonder why the lady was taking such an immense while in composing her reply.
+_. Anxious to be on the spot in case such a letter arrived, the old priest had already installed himself in the mansion on the hill before the messenger started. He imagined that his presence in the house was entirely unsuspected. But
+Genji’s man, had he not already been perfectly well aware that the old recluse had preceded him, would certainly have guessed it by the almost embarrassing attentions which were paid to him when he reached the house. Despite the distracting refreshments with which he was being regaled the messenger could not but wonder why the lady was taking such an immense while in composing her reply.
 The truth was that though her father had gone through
 
 t A double paper ; light blue'on a white ground,
@@ -2037,12 +2279,16 @@ You must not allow such trifles to upset you.’ About this time the Emperor beg
 Remembering his dream, he could not get out of his head the idea that this pain was in some way caused by the wrathful glance of the apparition which had rebuked him.
 His sufferings became more and more acute, despite the fact that continual services of intercession were held both in the Palace and at Kokiden’s house.
 
-Next came the death of Kokiden’s father, the Grand Minister of the Right. There was nothing unexpected in this, for he had reached a very great age. But coming as it did on top of various other public calamities it caused widespread consternation. Kokiden herself, though she had no definite malady, was also very far from well. As time went on she seemed gradually to lose strength. A general gloom spread over the Court. It was felt that if, as was alleged by his friends, Prince Genji had indeed been banished without any sufficient cause, the present misfortunes of the nation might well have been sent as punishment for this injustice. Again and again the Emperor thought of restoring Genji to his previous rank and appointments; but whenever he mentioned this project to Kokiden, that lady would answer: ‘To do so would be to incur the public charge of inconsequence and frivolity. He was banished and if, when less than three years have elapsed, he is suddenly recalled to the Capital, a pretty figure you and I shall cut in history!’ She spoke with such fierce conviction that the Emperor was completely overawed. So the months went by, and meantime both he and Kdkiden were gradually sinking under the burden of their respective maladies.
+Next came the death of Kokiden’s father, the Grand
+Minister of the Right. There was nothing unexpected in this, for he had reached a very great age. But coming as it did on top of various other public calamities it caused widespread consternation. Kokiden herself, though she had no definite malady, was also very far from well. As time went on she seemed gradually to lose strength. A general gloom spread over the Court. It was felt that if, as was alleged by his friends, Prince Genji had indeed been banished without any sufficient cause, the present misfortunes of the nation might well have been sent as punishment for this injustice. Again and again the
+Emperor thought of restoring Genji to his previous rank and appointments; but whenever he mentioned this project to Kokiden, that lady would answer: ‘To do so would be to incur the public charge of inconsequence and frivolity. He was banished and if, when less than three years have elapsed, he is suddenly recalled to the Capital, a pretty figure you and I shall cut in history!’ She spoke with such fierce conviction that the Emperor was completely overawed. So the months went by, and meantime both he and Kdkiden were gradually sinking under the burden of their respective maladies.
 
 168 THE SACRED TREE
 
-At Akashi, as frequently happens in autumn, heavy winds were blowing in the bay. Genji began to find the long evenings very monotonous and depressing. Sometimes he would allow the priest to come and talk to him, and in the course of one of these conversations Genji said: ‘I am longing for a little diversion. Could you not manage, “without attracting too much attention, to bring your daughter here one day to see me?’ It seemed somehow to be accepted that for Genji to pay a visit to the house on the hill was entirely out of the question. Unfortunately the lady herself was equally averse to making any move.
-She knew that gentlemen who visited the provinces on Government business would often take up with some wretched peasant girl and, for so long as they happened to be in the district, carry on a purely frivolous affair with her.
+At Akashi, as frequently happens in autumn, heavy winds were blowing in the bay. Genji began to find the long evenings very monotonous and depressing. Sometimes he would allow the priest to come and talk to him, and in the course of one of these conversations Genji said: ‘I am longing for a little diversion. Could you not manage,
+“without attracting too much attention, to bring your daughter here one day to see me?’ It seemed somehow to be accepted that for Genji to pay a visit to the house on the hill was entirely out of the question. Unfortunately the lady herself was equally averse to making any move.
+She knew that gentlemen who visited the provinces on
+Government business would often take up with some wretched peasant girl and, for so long as they happened to be in the district, carry on a purely frivolous affair with her.
 The Lady of Akashi was convinced that Genji regarded her in just such a light. To accept his advances could only render her in the end more wretched than before. Her parents, she knew, were still clinging to the idea that all those long years of watchfulness and isolation had at last borne fruit. To them the inevitable disillusion would be a crushing blow. Her mind was quite made up; so long as this prince remained at Akashi she would continue to correspond with him, but further than that she would not go.
 
 His name had been known to her for years past, and she had sometimes wondered whether it would ever fall to her lot to meet, even in the most superficial way, some such magnificent personage as he. Now, astonishing though it seemed, he was actually living a stone’s throw away. She could not be said exactly to have met him, but she constantly caught glimpses of him, heard his inimitable zithern-playing, and knew, one way and another, all that there was to know about his daily comings and goings.
@@ -2054,7 +2300,8 @@ AKASHI 169
 That such a person should even be aware of her existence was more than, as an inhabitant of this remote fishing-town, she had any right.to expect. As time went on it seemed to her less than ever possible that any closer relationship should be established between them. Meanwhile her parents were far less confident about the situation than she supposed.
 They felt that in their anxiety to see the prayers of half a lifetime at last fulfilled they had perhaps acted somewhat precipitately. If Genji did not after all seem to regard their daughter as ‘ counting,’ her feelings would have been upset for nothing. True he was a great catch and was worth certain risks; but that only made it harder to lose him. They had an uneasy feeling that while they had been placing all their trust in ‘Gods whom no eye seeth’ they had paid too little attention to the dispositions of the human beings for whose future they had schemed.
 
-‘A little music,’ said Genji to the old priest one evening, “would mingle pleasantly with the sound of these autumn waves. It is only as a background to music that the sound of the sea is tolerable.’
+‘A little music,’ said Genji to the old priest one evening,
+“would mingle pleasantly with the sound of these autumn waves. It is only as a background to music that the sound of the sea is tolerable.’
 
 The time for action had come. The old priest looked in his calendar, chose a lucky day, and despite the misgivings of his wife began to prepare the house on the hill for Genji’s visit. Not even to his most intimate acolytes and disciples did he explain the object of these elaborate preparations.
 The visit was to take place on the thirteenth day of the month. It turned out to be a resplendent moonlit night.
@@ -2086,7 +2333,8 @@ But though violence was out of the question, he would certainly cut a very ridic
 that though she had answered his poem she was no nearer than before to treating his visit as otherwise than an impertinence. She had been sitting there so comfortable and happy, when suddenly this tiresome person burst in upon her without apology or warning. However, the remedy lay in her own hands, and rising to her feet she fled into a neighbouring closet, fastening the door behind her with ostentatious care. You might have supposed that this was the end of the matter, for she had evidently no mind to return, nor he any intention of forcing bolts and bars.
 Curiously enough, however, this was not the end of the matter. The difficulties that ensued may well be imagined if we remember the lady’s unusual shyness and pride.
 Suffice it to say that from this night’s meeting, which seemed at first to have been forced upon him by chance and other people’s intrigues, sprang an intimacy which was grounded in the deepest feeling. The night, generally so long and tedious at Akashi, passed on this occasion all too quickly.
-It was essential that he should leave unobserved, and at the first streak of dawn, with many last endearments and injunctions, he crept stealthily from the room. His next day’s letter was sent very secretly, for he was haunted by the fear that some story of this adventure might find its way back to the Capital. The lady for her part was anxious to show that she was to be trusted, and deliberately treated Genji’s messenger without ceremony of any kind, as though he were bound on some errand of merely domestic import.
+It was essential that he should leave unobserved, and at the first streak of dawn, with many last endearments and injunctions, he crept stealthily from the room. His next day’s letter was sent very secretly, for he was haunted by the fear that some story of this adventure might find its way back to the Capital. The lady for her part was anxious to show that she was to be trusted, and deliberately treated
+Genji’s messenger without ceremony of any kind, as though he were bound on some errand of merely domestic import.
 He paid many subsequent visits to the house on the hill, always with the greatest secrecy. Unfortunately the way there led nowhere else, and knowing that fisher-folk are notorious gossips he began to fear that his addiction to this particular road would be noticed and commented upon.
 His visits now became far less frequent, and the lady began to think that her early fears were soon to be fulfilled. The
 
@@ -2124,7 +2372,9 @@ What, she wondered, would she have to write in her diary? And he in his?
 
 The New Year had come. At the Palace nothing was now talked of save the Emperor’s illness, and the Court was full of restless speculation. The only child of the present _ Emperor was a boy born to him by Princess Jokyéden, daughter of the new Minister of the Right. But he was only two years old and therefore of no particular account.
 The Heir Apparent, Fujitsubo’s son, was also a minor.
-The Emperor was fully determined to resign the Throne to him at the earliest opportunity, but should he do so it would be necessary to appoint a regent. There were so few people to whom it would be in any way possible to entrust the affairs of government that it seemed a pity Genji should be out of the running. His presence was indeed becoming in every way more and more imperative, and at last the Emperor decided to recall him, whether Kékiden approved or not. Since the end of the year her illness had taken a more serious turn. The Emperor too—
+The Emperor was fully determined to resign the Throne to him at the earliest opportunity, but should he do so it would be necessary to appoint a regent. There were so few people to whom it would be in any way possible to entrust the affairs of government that it seemed a pity
+Genji should be out of the running. His presence was indeed becoming in every way more and more imperative, and at last the Emperor decided to recall him, whether
+Kékiden approved or not. Since the end of the year her illness had taken a more serious turn. The Emperor too—
 
 t There is some doubt about the punctuation of this and the following sentence,
 
@@ -2140,14 +2390,16 @@ os vate apatite
 
 AKASHI 177
 
-been to imagine the joy and excitement with which on some far distant yet inevitable day he would retrace his steps to the City. Now that day had come, and to be returning was indeed very pleasant. But all the while, mingled with delightful anticipations, was the strange fear that he might never be able to re-visit the place of his banishment! His servants however were all in high spirits, and this, combined with the bustle of numerous friendly deputations from the Capital, created an atmosphere of general liveliness and excitement, despite the obvious depression that all these signs of departure brought to the host under whose roof the numerous visitors were lodged. The seventh month had begun, and the summer weather was even more delightful than usual. Why, wondered Genji, was he, who took such pleasure in quiet and harmless pursuits, doomed on every occasion to find himself involved in the most harrowing and disastrous situations? It had not indeed escaped the notice of those who knew him best that a fresh complication, of the kind they already knew only too well, had
+been to imagine the joy and excitement with which on some far distant yet inevitable day he would retrace his steps to the City. Now that day had come, and to be returning was indeed very pleasant. But all the while, mingled with delightful anticipations, was the strange fear that he might never be able to re-visit the place of his banishment! His servants however were all in high spirits, and this, combined with the bustle of numerous friendly deputations from the
+Capital, created an atmosphere of general liveliness and excitement, despite the obvious depression that all these signs of departure brought to the host under whose roof the numerous visitors were lodged. The seventh month had begun, and the summer weather was even more delightful than usual. Why, wondered Genji, was he, who took such pleasure in quiet and harmless pursuits, doomed on every occasion to find himself involved in the most harrowing and disastrous situations? It had not indeed escaped the notice of those who knew him best that a fresh complication, of the kind they already knew only too well, had
 
 _ arisen in his life. For several months on end he had never
 
 4
 
 once mentioned the lady’s name, and they began to hope that the affair had run its course. But the curiously subdued state of his spirits on the very eve of departure told them only too plainly that this hope was premature.
-It was whispered that all this trouble had arisen from Yoshikiyo’s indiscreet eloquence upon the occasion when after Genji’s cure they had climbed the mountain summit and looked down towards the western seas.t Yoshikiyo himself, as indeed he had every reason to be, was very much irritated by the whole affair.
+It was whispered that all this trouble had arisen from
+Yoshikiyo’s indiscreet eloquence upon the occasion when after Genji’s cure they had climbed the mountain summit and looked down towards the western seas.t Yoshikiyo himself, as indeed he had every reason to be, was very much irritated by the whole affair.
 
 Two days before his departure Genji visited the house on the hill some hours earlier than was his wont. He had
 
@@ -2165,7 +2417,8 @@ never before seen the lady by full daylight, and her beauty astonished him. Such
 
 The austerities which he had practised during the earlier days of his exile had left him still looking somewhat worn and thin. Yet such was his beauty that while, touched by her misery, he sat beside her and with tears in his eyes whispered the tenderest words of pity and endearment, for a moment she felt that even if there had been but one such night as that and after it he had disappeared forever, she would still feel his love for her to have been the greatest happiness of her life.
 
-But for all his kindness he was a prince,—the inhabitant of a world peopled not by creatures like herself, but by a remote and superior order of beings. Such was the thought that even at moments like this would obtrude itself with painful persistency. Oddly enough, though the promise that she would play to him had been the excuse for his first visit, she had never once touched her zithern since he had known her. For this he had often scolded her, and now he determined to make a last attempt. ‘ Will you not play one small tune, so that I may carry it away in my head to remember you by,’ he said, and sent to the lower house for the zithern which he had brought with him from the Capital. He tuned it.with special care, and the few chords that he struck while he did so floated with a strange distinctness through the still midnight air. The old priest heard these sounds, and unable to contain himself came
+But for all his kindness he was a prince,—the inhabitant of a world peopled not by creatures like herself, but by a remote and superior order of beings. Such was the thought that even at moments like this would obtrude itself with painful persistency. Oddly enough, though the promise that she would play to him had been the excuse for his first visit, she had never once touched her zithern since he had known her. For this he had often scolded her, and now he determined to make a last attempt. ‘ Will you not play one small tune, so that I may carry it away in my head to remember you by,’ he said, and sent to the lower house for the zithern which he had brought with him from the
+Capital. He tuned it.with special care, and the few chords that he struck while he did so floated with a strange distinctness through the still midnight air. The old priest heard these sounds, and unable to contain himself came
 
 AKASHI 179
 
@@ -2179,14 +2432,16 @@ On the day of his departure he was up long before sunrise. The setting out of so
 
 180 THE SACRED TREE
 
-City) occasioned a tremendous bustle. Genji too was much preoccupied, but in the midst of these distractions he found time to send her a message: ‘ Because they have left the sea behind them, the rising waves creep listlessly across the sand. But IJ, a sinking wave, cast back disconsolate thoughts towards the shore whence I retreat.’ And she: ‘ My cabin by the shore the winds have sheltered, and gladly now amid the receding wreckage of the storm would I drift out to sea.’ His friends from the Capital noticed that he was in great distress, and could only suppose that, despite the untoward circumstances which had brought him to this place, he had in the course of years become so attached to it that the actual moment of parting was somewhat of a wrench. But they could not help thinking that such a display of emotion was very excessive. On the other hand Yoshikiyo and the rest saw their worst fears confirmed.
+City) occasioned a tremendous bustle. Genji too was much preoccupied, but in the midst of these distractions he found time to send her a message: ‘ Because they have left the sea behind them, the rising waves creep listlessly across the sand. But IJ, a sinking wave, cast back disconsolate thoughts towards the shore whence I retreat.’ And she: ‘ My cabin by the shore the winds have sheltered, and gladly now amid the receding wreckage of the storm would
+I drift out to sea.’ His friends from the Capital noticed that he was in great distress, and could only suppose that, despite the untoward circumstances which had brought him to this place, he had in the course of years become so attached to it that the actual moment of parting was somewhat of a wrench. But they could not help thinking that such a display of emotion was very excessive. On the other hand Yoshikiyo and the rest saw their worst fears confirmed.
 This was evidently a serious business, and they foresaw all kinds of complications that might arise from it. These gentlemen were delighted to be going home, but when it came to the actual moment of departure they felt a certain regret at leaving this extremely agreeable coast, and there were naturally many among them who had on their own account to face somewhat painful scenes of farewell. Many affecting poems were written and tearful speeches made ; but what use would it be to record them all ?
 
 In his preparations for the departure of the travellers the old priest had surpassed himself. For every single person connected with the expedition, down to the humblest carriers and menials, the most sumptuous equipment was provided. It was indeed hard to imagine how in these few weeks such elaborate preparations could possibly have been made. The arrangements for Genji’s own comfort were of the most extraordinary ingenuity; in fact the luxuries forced upon him filled so many boxes that it required quite
 
 AKASHI 181
 
-an army of porters to carry all his luggage. Genji was indeed equipped more like a traveller setting out from the Capital than like one returning from the provinces. There seemed to be no imaginable contingency which the old priest had not thought of. To the travelling cloak which had been specially designed for that day’s journey the Lady of Akashi attached the poem: ‘ That this cloak of travel, cut and folded by the salt sea-shore, should bear a stain or two of spray, you will not take amiss!’ Despite the noise and confusion of departure, he found a moment in which to write the answer: ‘ Though for a while I must wear it in remembrance, yet soon as certain days and months are safely passed, once more no garment shall divide us.’ This message he sent privately, and when he put on the new cloak he was at pains to tell those about him that it was a present from the old priest and worn at his especial desire.
+an army of porters to carry all his luggage. Genji was indeed equipped more like a traveller setting out from the
+Capital than like one returning from the provinces. There seemed to be no imaginable contingency which the old priest had not thought of. To the travelling cloak which had been specially designed for that day’s journey the Lady of Akashi attached the poem: ‘ That this cloak of travel, cut and folded by the salt sea-shore, should bear a stain or two of spray, you will not take amiss!’ Despite the noise and confusion of departure, he found a moment in which to write the answer: ‘ Though for a while I must wear it in remembrance, yet soon as certain days and months are safely passed, once more no garment shall divide us.’ This message he sent privately, and when he put on the new cloak he was at pains to tell those about him that it was a present from the old priest and worn at his especial desire.
 The cloak which he had previously been wearing he sent to the house on the hill, where for long afterwards the sight of it and the smell of the rare scent with which it was perfumed awakened tantalizing memories in those from whose thoughts he would in any case seldom have been absent.
 
 The priest excused himself from accompanying the expedition even so far as the frontier of the province, saying that in his present state of grief and agitation he did not feel equal to so great an exertion. ‘Pray do not think me impertinent,’ he added, ‘ but I ought perhaps to remind you... in fact, we none of us doubt for an instant. ... But quite at your own time and convenience, of course!’ He did not dare go beyond these brief, disjointed hints, but Genji, so far from taking offence, was extremely sorry for the old man, who, it was evident, had taken the business to heart in the most unfortunate way. ‘ There is now a particular reason why I should cherish and
@@ -2207,7 +2462,9 @@ _ going so well, I find I have only made the poor thing unhappy... .’
 
 So much did his mistake (for such he was now convinced that it was) afflict the old man, that he became a little queer in the head. During the day he did little but doze; but at night he would suddenly get up and seated in an attitude of prayer would fumble with his hands as though he had forgotten even how to use his rosary. One night his disciples managed to persuade him to go for a walk in the moonlight. Mumbling prayers as he went and quite unaware of his surroundings he stumbled and fell headlong into the moat. He was soon fished out; but in falling he had caught his leg against a large stone and done himself considerable injury. During the illness which followed, his mind, strangely enough, seemed to be somewhat easier and he appeared to be worrying less about the unfortunate situation of his daughter.
 
-Meanwhile Genji was on his homeward way. At Naniwa he halted to perform the customary ceremony of Purification. He did not on this occasion go to the Shrine of Sumiyoshi himself but sent a messenger to inform the authorities that he was intending to perform his devotions there quietly on some future occasion. He was now travelling so hurriedly and with so large a retinue that a personal visit was impossible. Apart from the halt at Naniwa he made no unnecessary discursions or digressions, but pressed on with all possible speed to the Capital.
+Meanwhile Genji was on his homeward way. At Naniwa he halted to perform the customary ceremony of Purification. He did not on this occasion go to the Shrine of
+Sumiyoshi himself but sent a messenger to inform the authorities that he was intending to perform his devotions there quietly on some future occasion. He was now travelling so hurriedly and with so large a retinue that a personal visit was impossible. Apart from the halt at
+Naniwa he made no unnecessary discursions or digressions, but pressed on with all possible speed to the Capital.
 
 Upon his arrival the Nij6-in presented an extraordinary spectacle. The friends who had accompanied him on the journey were here joined by numerous others who had awaited him in the City. All of them now surged in wild excitement through the Palace, some hurraying lustily, some weeping with joy, and the scene soon became one of indescribable noise and disorder.
 
@@ -2215,7 +2472,8 @@ Upon his arrival the Nij6-in presented an extraordinary spectacle. The friends w
 
 And now Murasaki, who at the moment of his departure had vowed in her poem that ‘could it but purchase an hour of respite, life itself was a price she would not grudge to pay,’ was glad that the gift which in her despair she had bartered so lightly, had not indeed been taken from her !
 
-In these three years she had grown even handsomer than before. At first he could not make out in what way it was that her appearance was altered. But when they were alone together he noticed that her hair, which even before he went away had begun to be almost too thick, had been cleverly thinned out. He had to confess that this new way of wearing it became her very well. But suddenly, while he watched her with fond satisfaction, the pleasant thought that she would always be near him was interrupted by a very different image. There rose before his mind the figure of the lady whom he had left behind in that sad mansion above the bay. Plainly as though she were with him he saw her loneliness, her misery, her despair. Why was it that time after time he of all people should find himself in this odious position ? Lest Murasaki should feel that things were passing through his mind which he must hide from her, ‘he began telling her about the lady of the shore. But he took such evident pleasure in dilating upon this subject that his frankness had the effect of convincing her that the matter was a far more serious one than she had before supposed. ‘It is not for myself I mind,’ ? she quoted, only half meaning him to understand. How terrible that he had lost three whole years of her company, and lost them, too, in punishment for those very infidelities which he would now have given so much to undo!
+In these three years she had grown even handsomer than before. At first he could not make out in what way it was that her appearance was altered. But when they were alone together he noticed that her hair, which even before he went away had begun to be almost too thick, had been cleverly thinned out. He had to confess that this new way of wearing it became her very well. But suddenly, while he watched her with fond satisfaction, the pleasant thought that she would always be near him was interrupted by a very different image. There rose before his mind the figure of the lady whom he had left behind in that sad mansion above the bay. Plainly as though she were with him he saw her loneliness, her misery, her despair. Why was it that time after time he of all people should find himself in this odious position ? Lest Murasaki should feel that things were passing through his mind which he must hide from her,
+‘he began telling her about the lady of the shore. But he took such evident pleasure in dilating upon this subject that his frankness had the effect of convincing her that the matter was a far more serious one than she had before supposed. ‘It is not for myself I mind,’ ? she quoted, only half meaning him to understand. How terrible that he had lost three whole years of her company, and lost them, too, in punishment for those very infidelities which he would now have given so much to undo!
 
 ™ ‘It is not for myself I mind; but since the Gods are just, for him who is forsworn I am indeed afraid.’ No. 38 of the Hundred Poems ; it is by Lady Ukon, toth century.
 
@@ -2237,10 +2495,12 @@ Genji answered with the poem: ‘ For as many years as the leech-baby t could no
 
 with the verse: ‘ Round the Palace Pillar: long enough have we played hide-and-seek ; let us forget the rancour of wasted springtimes that we in amity might better have employed.’
 
-After this visit Genji’s first care was to perform the ceremonial Eight Readings of the Lotus Siitra in memory of his father the late Emperor. He next visited the Crown Prince and found him grown almost beyond recognition.
+After this visit Genji’s first care was to perform the ceremonial Eight Readings of the Lotus Siitra in memory of his father the late Emperor. He next visited the Crown
+Prince and found him grown almost beyond recognition.
 The child was surprised and delighted to recover his old playmate, whom he perfectly well remembered. Genji was relieved to discover that the boy was unusually quick at his studies and promised, so far as could at present be judged, to make a very satisfactory successor to the Throne.
 
-His agitation upon being admitted to Fujitsubo was not indeed such as it would have been some years ago; but the meeting was an affecting one and they had much to discuss together. One thing I had almost forgot: by one of the priest’s servants who had come with them all the way to the Capital he sent a number of letters to Akashi ; among them a long one to the priest’s daughter, in which, as he was able to convey it to her secretly, he did his best, by dint of tender messages and allusions, to comfort and console her. In it was the poem: ‘ At Akashi is all night spent ? in weeping ?
+His agitation upon being admitted to Fujitsubo was not indeed such as it would have been some years ago; but the meeting was an affecting one and they had much to discuss together. One thing I had almost forgot: by one of the priest’s servants who had come with them all the way to the
+Capital he sent a number of letters to Akashi ; among them a long one to the priest’s daughter, in which, as he was able to convey it to her secretly, he did his best, by dint of tender messages and allusions, to comfort and console her. In it was the poem: ‘ At Akashi is all night spent ? in weeping ?
 And do the mists of morning hide the long-looked-for light of day ?’
 
 At last Lady Gosechi,3 who silently and unknown to all the world had been grieving bitterly at Genji’s exile, was able to relieve her feelings by taking action. It was natural and proper that she should write to congratulate him upon
@@ -2256,9 +2516,12 @@ AKASHI 187
 his recall. She did so, but left him to guess from whom the letter came. With it was the poem: ‘A seafarer that with reluctant heart floated past Suma’s shore would fain you saw her sleeve that since that day has never once grown dry.’ Her fine handwriting at once betrayed her and he replied : ‘ With better cause might I make tearful plaint, to whom you steered so close, yet would not stay your course.’
 Brief as their meeting had been, he still preserved the happiest recollections of it and this sudden reminder of her made him for a moment hope that their friendship might one day be renewed. But what was he thinking of! Now and henceforward there were to be no more frivolities of that kind. Thus he cautioned himself, and the result was that even the Lady at the Village of Falling Flowers received only a formal intimation of his return. To know that he was to be seen and not to see him was worse than his being utterly out of reach, and the poor lady was unhappier than ever now that he was again at the Nijo-in.
 
-CHAPTER XIV THE FLOOD GAUGE
+CHAPTER XIV
+THE FLOOD GAUGE
 
-the late Emperor had been constantly in Genji’s thoughts. He longed to succour his father’s soul, weighed down as it was (if the words of that nightly apparition were indeed to be trusted) by a load of earthly sin. Now that he was back in the City he was anxious to lose no time, and the great ceremony of the Eight Readings, for which he had begun to make arrangements soon after his return, was duly carried out in the Godless Month.t The manner in which this function was attended showed that Genji had fully regained his former ascendancy.
+the late Emperor had been constantly in Genji’s thoughts. He longed to succour his father’s soul, weighed down as it was (if the words of that nightly apparition were indeed to be trusted) by a load of earthly sin. Now that he was back in the City he was anxious to lose no time, and the great ceremony of the Eight
+Readings, for which he had begun to make arrangements soon after his return, was duly carried out in the Godless
+Month.t The manner in which this function was attended showed that Genji had fully regained his former ascendancy.
 Ill though she was, Kékiden still had sufficient interest in what went on about her to be furious at this recrudescence of a force which she confidently supposed herself to have annihilated. But the Emperor, much as he stood in awe of her, was now obsessed by the idea that if he again disobeyed the late Emperor’s injunction some terrible calamity would overtake him. The feeling that he had successfully insisted upon Genji’s recall quite braced him, and the pain in his eyes, which had till recently been very troublesome, now began to show signs of improvement.
 But he did not somehow feel that he was likely to be very much longer on the Throne. There were many matters which he desired to see satisfactorily settled while he was
 
@@ -2274,22 +2537,30 @@ oe i ai alas
 THE FLOOD GAUGE 189
 
 still capable of attending to them, and he constantly summoned Genji to the Palace to consult him upon the most confidential affairs of policy and state. In doing so he was but following his real inclination; this was very well understood in the country and the public at large was delighted to see the Emperor once more asserting himself.
-As the time drew near when he intended to renounce the Throne, the Emperor became increasingly concerned with regard to the effect that this step would have upon Lady Oborozuki’s career. ‘ My poor grand-father, the late Chief Minister, is gone,’ he said to her one day; ‘and it does not look as though my mother! would be with us much longer. I myself have no intention of remaining on the Throne. I am afraid you will be left in a most tiresome position. I know that there is some one whom you have always liked better than me. But I do not think anyone could possibly be more attached to you than I am, and it distresses me continually to think what will become of you when I am gone. Even if your former friend is willing to look after you again, however kind he is to you, I am quite certain he will take far less trouble about you than I do.’ The colour rushed to her cheeks and her eyes filled with tears. He saw that he had wounded her and, moved to sudden pity by the spectacle of her humiliation and remorse, he forgot all her misdeeds and continued in a gentler tone: ‘ What a pity that we have never had any children! I am sure you and he will have some later on, and it will be a pity that they are his and not mine, because they will only be commoners, you know.’ He went on for some while discussing what would happen after he was dead, her distress and remorse increasing at every word. Her charm was such that, despite his jealousy, the Emperor had grown steadily more attached t Lady Kokiden.
+As the time drew near when he intended to renounce the Throne, the Emperor became increasingly concerned with regard to the effect that this step would have upon
+Lady Oborozuki’s career. ‘ My poor grand-father, the late
+Chief Minister, is gone,’ he said to her one day; ‘and it does not look as though my mother! would be with us much longer. I myself have no intention of remaining on the Throne. I am afraid you will be left in a most tiresome position. I know that there is some one whom you have always liked better than me. But I do not think anyone could possibly be more attached to you than
+I am, and it distresses me continually to think what will become of you when I am gone. Even if your former friend is willing to look after you again, however kind he is to you, I am quite certain he will take far less trouble about you than I do.’ The colour rushed to her cheeks and her eyes filled with tears. He saw that he had wounded her and, moved to sudden pity by the spectacle of her humiliation and remorse, he forgot all her misdeeds and continued in a gentler tone: ‘ What a pity that we have never had any children! I am sure you and he will have some later on, and it will be a pity that they are his and not mine, because they will only be commoners, you know.’ He went on for some while discussing what would happen after he was dead, her distress and remorse increasing at every word. Her charm was such that, despite his jealousy, the Emperor had grown steadily more attached t Lady Kokiden.
 
 190 THE SACRED TREE
 
 to her in the years that had passed. But though his partiality had raised her to a position of undisputed preeminence at Court, she had not at any time been happy.
 At first she brooded incessantly upon Genji’s comparative indifference towards her, but later, as her sense of responsibility increased, she marvelled more and more at the childish recklessness which had led her into that miserable adventure and, besides destroying her own good name, had reacted so disastrously upon her seducer. .
 
-In the second month of the new year the Initiation Ceremony of the Crown Prince was performed. He was only eleven years old but was big for his age, and it was already apparent that he was developing an extraordinary resemblance to his guardian, Prince Genji. In this the world saw nothing to complain of; their future monarch could not, they felt, have chosen a better model. But the Lady Abbess, his mother, watched the growing resemblance with very different feelings and could not but imagine that it was arousing the blackest suspicions.
+In the second month of the new year the Initiation
+Ceremony of the Crown Prince was performed. He was only eleven years old but was big for his age, and it was already apparent that he was developing an extraordinary resemblance to his guardian, Prince Genji. In this the world saw nothing to complain of; their future monarch could not, they felt, have chosen a better model. But the
+Lady Abbess, his mother, watched the growing resemblance with very different feelings and could not but imagine that it was arousing the blackest suspicions.
 
-The Emperor himself was greatly relieved to see that the boy was shaping so well, and he now began to prepare Lady Kokiden for the news that he intended to vacate the Throne. His actual resignation came suddenly, indeed before the end of the second month, and Kokiden was very much upset. To put matters right he assured her that his abdication had but one motive: namely, that he might be free to devote his poor abilities to looking after her. At this she was naturally somewhat mollified.
+The Emperor himself was greatly relieved to see that the boy was shaping so well, and he now began to prepare
+Lady Kokiden for the news that he intended to vacate the Throne. His actual resignation came suddenly, indeed before the end of the second month, and Kokiden was very much upset. To put matters right he assured her that his abdication had but one motive: namely, that he might be free to devote his poor abilities to looking after her. At this she was naturally somewhat mollified.
 
-Fujitsubo’s son accordingly became Emperor under the title Rydzen, and Lady Jokyéden’s little son became Crown Prince. The new regime bore somewhat the character of a Restoration and was marked by a return to all the gaieties and festivities of the old Emperor’s reign. From being President of Council, Genji became Palace Counsellor ;
+Fujitsubo’s son accordingly became Emperor under the title Rydzen, and Lady Jokyéden’s little son became Crown
+Prince. The new regime bore somewhat the character of a Restoration and was marked by a return to all the gaieties and festivities of the old Emperor’s reign. From being President of Council, Genji became Palace Counsellor ;
 
 THE FLOOD GAUGE IQI
 
-_ it was intended that he should fulfil the functions of Chief Minister, and it was only because the two ministerial posts were already filled that this less imposing title was given him. Genji however professed himself quite unable to cope with the duties of so arduous a function, and proposed that Aoi’s father, the Minister of the Left, should be asked to assume control. But the old man pointed out that illness had long ago obliged him to forgo the executive part of his duties. Since then he had not grown any younger, and feared that his head was no longer clear enough to deal with complicated affairs. Genji replied that in the Other Land,! at times of change and uncertainty, even those who had retreated far away among the hills had sometimes been prevailed upon to return and lend their aid to a government that showed itself to be welldisposed. Nor had such men ever considered that their white hairs constituted a bar, but had come forward gladly to take office under the new regime. And indeed for doing so they had always been deemed true paladins of wisdom.
+_ it was intended that he should fulfil the functions of Chief
+Minister, and it was only because the two ministerial posts were already filled that this less imposing title was given him. Genji however professed himself quite unable to cope with the duties of so arduous a function, and proposed that Aoi’s father, the Minister of the Left, should be asked to assume control. But the old man pointed out that illness had long ago obliged him to forgo the executive part of his duties. Since then he had not grown any younger, and feared that his head was no longer clear enough to deal with complicated affairs. Genji replied that in the Other Land,! at times of change and uncertainty, even those who had retreated far away among the hills had sometimes been prevailed upon to return and lend their aid to a government that showed itself to be welldisposed. Nor had such men ever considered that their white hairs constituted a bar, but had come forward gladly to take office under the new regime. And indeed for doing so they had always been deemed true paladins of wisdom.
 “It is my desire,’ Genji concluded, ‘ and that of the Council that you should resume the position which you held before your health obliged you to withdraw, and we feel that in doing so you may be sure of incurring no hostile criticism from any quarter.’ It was quite true that retired Ministers had sometimes been known to resume their functions. The old man withdrew his opposition and allowed them to make him Grand Minister with Plenary Powers. He was now sixty-three. Since the decline of his public influence, his whole family had lived very much under a cloud. But now that he was again in the ascendant they began to resume their old place in society. His sons were soon once more entrusted with positions of great importance ; in particular, T6 no Chijé became Privy Counsellor of the x China.
 
 192 THE SACRED TREE
@@ -2325,11 +2596,15 @@ pains about them. He soon found himself so much occupied
 THE FLOOD GAUGE 193
 
 in paying small attentions to Miss Chijé, Madam Nakatsukasa and other good ladies of his household, that he scarcely ever had time to leave the house. He was also much taken up with the rebuilding of a lodge which stood to the east of his palace, on an estate which had belonged to his father.
-He took great trouble over the work and had the place put in splendid order, for it was his intention to lend it to unfortunate or unprotected persons, such as the lady at “the village of falling flowers,’ whom he could best assist if he had them near at hand.
+He took great trouble over the work and had the place put in splendid order, for it was his intention to lend it to unfortunate or unprotected persons, such as the lady at
+“the village of falling flowers,’ whom he could best assist if he had them near at hand.
 
 Meanwhile he often wondered how the Lady of Akashi was faring, but he was at this time so much occupied both with private and national affairs that he could not get news of her as often as he would have liked to do. He reckoned that her delivery was likely to take place early in the third month, and about that time he contrived to send a secret courier to Akashi and learnt that the event
 
-had already taken place sixteen days ago. It was a girl, and everything had gone well. This was Genji’s first daughter, and he felt quite excited. But how callous he had been to let her go through all this alone! Why had . he not brought her with him to the City and looked after her while this was happening? He felt, indeed, a sudden ‘outburst of tenderness towards her and of remorse at his own hardness of heart. _ Astronomers had once told him that he would have three children, of whom the eldest and youngest would eventually ascend the Throne, while the middle one would rise to be Chief Minister. They had further said it would be the lowest-born of the three mothers who would give birth to the future Empress. All that had happened so far fitted in very well with their prognostications. The prophecy that his children would attain Imperial rank and lead the Government of the country had been repeatedly made by
+had already taken place sixteen days ago. It was a girl, and everything had gone well. This was Genji’s first daughter, and he felt quite excited. But how callous he had been to let her go through all this alone! Why had . he not brought her with him to the City and looked after her while this was happening? He felt, indeed, a sudden
+‘outburst of tenderness towards her and of remorse at his own hardness of heart. _ Astronomers had once told him that he would have three children, of whom the eldest and youngest would eventually ascend the Throne, while the middle one would rise to be
+Chief Minister. They had further said it would be the lowest-born of the three mothers who would give birth to the future Empress. All that had happened so far fitted in very well with their prognostications. The prophecy that his children would attain Imperial rank and lead the
+Government of the country had been repeatedly made by
 13
 
 194 THE SACRED TREE
@@ -2399,14 +2674,16 @@ The mother, it seemed, had for many months past been in very low spirits. Her co
 impression upon their recipient the violence of which surprised and disquieted him.
 
 He had not himself told Murasaki about the birth of his child at Akashi, nor was it likely that anyone else would in so many words have done so. But he feared that some inkling of the matter might reach her, and he finally made up his mind that it would be better for her to know all about it. ‘I had far rather that this had not happened.
-It is all the more irritating because I have for so long been hoping that you would have a child; and that, now the child has come, it should be some one else’s instead is very provoking. It is only a girl, you know, which really makes it rather a different matter. It would perhaps have been better from every point of view if I had left things as they were, but this new complication makes that quite impossible. I think, indeed, of sending for the child. I hope that when it arrives you will not feel ill-disposed towards it.’ She flushed: ‘ That is just the sort of thing you always used to say,’ she answered. ‘It seems to me to show a very strange state of mind. Of course I ought to put up with it, but there are certain things which I do not see how I can be expected to getused to... .’ ‘ Softly, softly,’ he answered, laughing at her unwonted asperity, “who is asking you to get used to anything? I will tell you what you are doing. You are inventing all sorts of feelings for me such as I have never really had at all, and then getting cross with me for having them. That is not a very amiable proceeding, is it?’ And having gone on in this strain for some while, he became quite cheerful.
+It is all the more irritating because I have for so long been hoping that you would have a child; and that, now the child has come, it should be some one else’s instead is very provoking. It is only a girl, you know, which really makes it rather a different matter. It would perhaps have been better from every point of view if I had left things as they were, but this new complication makes that quite impossible. I think, indeed, of sending for the child. I hope that when it arrives you will not feel ill-disposed towards it.’ She flushed: ‘ That is just the sort of thing you always used to say,’ she answered. ‘It seems to me to show a very strange state of mind. Of course I ought to put up with it, but there are certain things which I do not see how I can be expected to getused to... .’ ‘ Softly, softly,’ he answered, laughing at her unwonted asperity,
+“who is asking you to get used to anything? I will tell you what you are doing. You are inventing all sorts of feelings for me such as I have never really had at all, and then getting cross with me for having them. That is not a very amiable proceeding, is it?’ And having gone on in this strain for some while, he became quite cheerful.
 
 She thought of how they had longed for one another during the years of his exile, of his constant letters and messages. This whole affair at Akashi—what had it been but a pastime, a momentary distraction in the midst of
 
 THE FLOOD GAUGE 199
 
 his disappointments and troubles? ‘ You will understand then,’ Genji continued, ‘ that I was anxious to hear how things were going on. I sent to enquire and have just heard that everything is still as well as one can hope for. But if I start telling you about it now I know we shall soon be at cross purposes again. ...’ ‘She is of course very charming,’ he added presently, ‘ but I think my feeling for her had a good deal to do with the place and the circumstances. .. .’ He began to describe how exquisitely the smoke from the salt-kilns had tapered across the evening sky ; he spoke of the poems which they had exchanged, of his first glimpse of her by night, of her delightful playing on the zithern. Upon all these themes he enlarged with evident satisfaction. Murasaki while she listened could not but remember how particularly unhappy she had been just at the very time when the episodes which Genji was now recalling with such relish were taking place at Akashi.
-Even if this affair were, as he represented it to be, a mere pastime of the moment, it was clear that he had been singularly successful in his search for distraction. ‘ Come,’ he said at last, ‘I am doing my best to show you that I am fond of you. You had best be quick, if you are ever going to forgive me at all; life does not last forever. Here am I trying so hard just now not to give you the slightest cause for one speck of jealousy or suspicion. And now just because of this unfortunate affair...’ So saying he sent for his large zithern and tried to persuade her to play it with him as they were used to do. But Murasaki could not help remembering his enthusiasm for the playing of the Lady at Akashi. With such virtuosity she did not care to compete, and say what he would he could not persuade her to play a note. r
+Even if this affair were, as he represented it to be, a mere pastime of the moment, it was clear that he had been singularly successful in his search for distraction. ‘ Come,’ he said at last, ‘I am doing my best to show you that
+I am fond of you. You had best be quick, if you are ever going to forgive me at all; life does not last forever. Here am I trying so hard just now not to give you the slightest cause for one speck of jealousy or suspicion. And now just because of this unfortunate affair...’ So saying he sent for his large zithern and tried to persuade her to play it with him as they were used to do. But Murasaki could not help remembering his enthusiasm for the playing of the Lady at Akashi. With such virtuosity she did not care to compete, and say what he would he could not persuade her to play a note. r
 
 It sometimes happened that her usual good temper and gentleness would thus all at once desert her, giving place
 
@@ -2415,13 +2692,21 @@ It sometimes happened that her usual good temper and gentleness would thus all a
 to a fit of wild jealousy and resentment. To Genji these outbursts were by no means unattractive.
 
 It occurred to him that the fifth day of the fifth month would be the fiftieth day of the child’s life, and he knew that his absence from the Prayers which would be held on that day would be extremely painful to the mother.
-If only he had them with him in the Capital, what a delightful affair he could make of this Fiftieth Day Ceremony! It was really too bad that a daughter of his . should have come into existence in such an outlandish place as this. He ought never to have allowed it. And this was his first daughter. If it had been a boy he did not think he would have minded nearly so much. But this girl seemed very important, for he felt that in a sense all his misfortunes had come to him as a preliminary to her birth, and had, if one could put it so, no other goal or object. He lost no time in sending a messenger to Akashi with strict injunctions to arrive there on the fifth day without fail. The messenger duly arrived, bearing with him the most touching and gratifying tokens of Genji’s anxiety for the welfare of his friends. To the Lady of Akashi he sent an acrostic poem, lamenting that he should have left her to dwell, like the pine-tree that grows beneath the northern cliff, in a place of shadows, to which not even the rejoicings of the Fiftieth Day would bring an altering gleam. ‘ My anxiety for you both,’ his letter continued, “is becoming too great a torment for me to bear. Things cannot go on like this and I have quite decided to bring you to the Capital. Do not however think that my care for you will end merely with that... .’ She told her father of Genji’s decision, and this time at any rate the old man had good cause for that mixture of joy and weeping to which he was at all times prone. Looking round at Genji’s Fiftieth Day presents which lay about in astonishing
+If only he had them with him in the Capital, what a delightful affair he could make of this Fiftieth Day
+Ceremony! It was really too bad that a daughter of his . should have come into existence in such an outlandish place as this. He ought never to have allowed it. And this was his first daughter. If it had been a boy he did not think he would have minded nearly so much. But this girl seemed very important, for he felt that in a sense all his misfortunes had come to him as a preliminary to her birth, and had, if one could put it so, no other goal or object. He lost no time in sending a messenger to
+Akashi with strict injunctions to arrive there on the fifth day without fail. The messenger duly arrived, bearing with him the most touching and gratifying tokens of Genji’s anxiety for the welfare of his friends. To the Lady of
+Akashi he sent an acrostic poem, lamenting that he should have left her to dwell, like the pine-tree that grows beneath the northern cliff, in a place of shadows, to which not even the rejoicings of the Fiftieth Day would bring an altering gleam. ‘ My anxiety for you both,’ his letter continued,
+“is becoming too great a torment for me to bear. Things cannot go on like this and I have quite decided to bring you to the Capital. Do not however think that my care for you will end merely with that... .’ She told her father of Genji’s decision, and this time at any rate the old man had good cause for that mixture of joy and weeping to which he was at all times prone. Looking round at
+Genji’s Fiftieth Day presents which lay about in astonishing
 
 —
 
 THE FLOOD GAUGE 201
 
-profusion she realized how dark a day this would have been for her but for the coming of this messenger from the City. As a second consolation she had for the first time, in the nurse whom Genji had sent to her, some one to whom she could confide the affairs of her heart, and this changed her whole life. Her father had gathered about her, picking them up one by one as opportunity offered, a collection of dames who, as regards birth and upbringing, were quite the equals of the new nurse. But the mountain solitudes of Akashi did not offer much scope for choice and the poor ladies were one and all the most tottering and antiquated relics of bygone Courts. Among them the new arrival felt incredibly brisk and smart and in this gloomy company her opinion of herself went up by leaps and bounds. She had endless stories about life at the Capital; and when these failed, she had only to describe some occasion at which Genji had figured or some incident showing the affection in which he was held or the extent of the power which he now wielded (subjects to which she continually returned with remarkable zest) : at once the Lady of Akashi’s cheeks would glow with pride. She ought indeed to be happy that such a Prince as this should deign even to undo and abandon her, leaving nothing to show for their love save the child that had been begotten of it. The nurse was allowed to read Genji’s letters, and though she did so with passionate interest, she could not but feel somewhat jealous of her mistress’s strange and unforeseen good fortune. At such times it would seem to the nurse that to her alone of all mankind nothing good ever happened, till suddenly in Genji’s letter she would come across some reference to herself : ‘What about the nurse? How is she turning out?’ and so forth, or sometimes even more personal enquiry about her health and spirits. Then for a long while the girl, usually so despondent, would feel perfectly happy and contented.
+profusion she realized how dark a day this would have been for her but for the coming of this messenger from the
+City. As a second consolation she had for the first time, in the nurse whom Genji had sent to her, some one to whom she could confide the affairs of her heart, and this changed her whole life. Her father had gathered about her, picking them up one by one as opportunity offered, a collection of dames who, as regards birth and upbringing, were quite the equals of the new nurse. But the mountain solitudes of Akashi did not offer much scope for choice and the poor ladies were one and all the most tottering and antiquated relics of bygone Courts. Among them the new arrival felt incredibly brisk and smart and in this gloomy company her opinion of herself went up by leaps and bounds. She had endless stories about life at the Capital; and when these failed, she had only to describe some occasion at which
+Genji had figured or some incident showing the affection in which he was held or the extent of the power which he now wielded (subjects to which she continually returned with remarkable zest) : at once the Lady of Akashi’s cheeks would glow with pride. She ought indeed to be happy that such a Prince as this should deign even to undo and abandon her, leaving nothing to show for their love save the child that had been begotten of it. The nurse was allowed to read Genji’s letters, and though she did so with passionate interest, she could not but feel somewhat jealous of her mistress’s strange and unforeseen good fortune. At such times it would seem to the nurse that to her alone of all mankind nothing good ever happened, till suddenly in
+Genji’s letter she would come across some reference to herself : ‘What about the nurse? How is she turning out?’ and so forth, or sometimes even more personal enquiry about her health and spirits. Then for a long while the girl, usually so despondent, would feel perfectly happy and contented.
 
 202 THE SACRED TREE
 
@@ -2449,11 +2734,17 @@ He often thought during these days of Lady Gosechi,
 
 THE FLOOD GAUGE 205
 
-and would very much have liked to see her again; but the difficulties seemed too great and he did not attempt it. Her parents saw plainly enough that she had not got over her unfortunate attachment and did their best to settle her future in some other way. But she for her part declared she had given up all thought of lovers or marriage. ‘ If only I had some large convenient building,’ thought Genji, “where I could house these friends of mine and be able to keep an eye not only on them, but on any babies that might chance to get born, how much simpler life would be!’
+and would very much have liked to see her again; but the difficulties seemed too great and he did not attempt it. Her parents saw plainly enough that she had not got over her unfortunate attachment and did their best to settle her future in some other way. But she for her part declared she had given up all thought of lovers or marriage. ‘ If only I had some large convenient building,’ thought Genji,
+“where I could house these friends of mine and be able to keep an eye not only on them, but on any babies that might chance to get born, how much simpler life would be!’
 The new eastern wing was indeed promising to prove a very handsome affair and thoroughly in the style of the moment.
 He was impatient to get it finished, and now appointed special foremen to superintend the different branches of the work and get it put through as quickly as possible.
 
-Not infrequently something would happen to remind him of the Lady Oborozuki and despite all that had happened a fresh wave of longing would beset him. She for her part had not only suffered but learnt her lesson and utterly — refused to have any dealings with him, which made him feel very irritated and depressed. Now that the ex-Emperor Suzaku was relieved of the cares of Government, he became somewhat more animated and showed a certain amount of interest in music and other Court diversions. It was curious that among all his Ladies-in-Waiting and Ladies-of-the Wardrobe it was to Lady Jokydden, the mother of the Crown Prince, that he paid the least attention. Not even the singular chance which made her mother of the Heir Apparent seemed able to restore to her any particle of the ascendancy which she had lost when Lady Oborozuki was taken into favour. She had indeed left the Emperor’s Palace and now lived in apartments attached to those of the Crown Prince, her son. Genji’s rooms at Court were in the old Shigeisa ; the Crown Prince was occupying the
+Not infrequently something would happen to remind him of the Lady Oborozuki and despite all that had happened a fresh wave of longing would beset him. She for her part had not only suffered but learnt her lesson and utterly — refused to have any dealings with him, which made him feel very irritated and depressed. Now that the ex-Emperor
+Suzaku was relieved of the cares of Government, he became somewhat more animated and showed a certain amount of interest in music and other Court diversions. It was curious that among all his Ladies-in-Waiting and Ladies-of-the
+Wardrobe it was to Lady Jokydden, the mother of the
+Crown Prince, that he paid the least attention. Not even the singular chance which made her mother of the Heir
+Apparent seemed able to restore to her any particle of the ascendancy which she had lost when Lady Oborozuki was taken into favour. She had indeed left the Emperor’s
+Palace and now lived in apartments attached to those of the Crown Prince, her son. Genji’s rooms at Court were in the old Shigeisa ; the Crown Prince was occupying the
 
 206 THE SACRED TREE
 
@@ -2462,7 +2753,8 @@ Nashitsubo, which was not far away. Thus Genji, as a near neighbour, was constan
 As Fujitsubo had become a nun, her full rank could not be restored ; but she received a Royal Grant equivalent to that of an Empress Mother,! together with the services of such State officers as usually wait upon an ex-Empress.
 The whole of these additional resources went in the celebration of those religious functions which had now become her whole employment in life. For many years she had felt that it was impossible for her to appear at Court and to her great distress her son, the present Emperor, had grown up a stranger to her. Now that he was safely on the Throne she could come and go as she pleased; and indeed her constant presence at Court now became the greatest grievance of her old rival Kokiden, who saw in it the frustration of all the schemes to which her whole life had been devoted. Genji bore Kékiden no malice and, without thrusting his services upon her, did what he could to help her. The fact that these magnanimous overtures were met with unrelenting hostility was observed by all at Court and made a most painful impression.
 
-Prince Hydébuky6 had treated Genji with marked coldness in the period before his exile. Now that Genji’s fortunes were again on the ascendant he appeared anxious to renew their former friendship; but Genji felt little inclined to do so. That at a time when so many animosities were in abeyance and so many broken friendships had been renewed Genji and her brother should be on these very indifferent terms was to Fujitsubo a source of great disappointment and anxiety.
+Prince Hydébuky6 had treated Genji with marked coldness in the period before his exile. Now that Genji’s fortunes were again on the ascendant he appeared anxious to renew their former friendship; but Genji felt little inclined to do so. That at a time when so many animosities were in abeyance and so many broken friendships had been renewed
+Genji and her brother should be on these very indifferent terms was to Fujitsubo a source of great disappointment and anxiety.
 
 Power was now pretty equally divided between Genji
 
@@ -2470,7 +2762,8 @@ t The taxes paid by 2,000 households.
 
 THE FLOOD GAUGE 207
 
-himself and his father-in-law, the old Minister at the Great Hall. In the eighth month of this year T6 no Chijé’s daughter came to Court. Her grandfather, the old Minister, was a conspicuous figure at the Presentation and saw to it that the ceremony should lack no jot of its traditional grandeur. It was well known that Prince Hydbuky6 would very much have liked to see his second daughter in a similar position. But Genji did not feel sufficiently friendly towards him to second this design, particularly as there were many other young ladies who were quite as well qualified to fill the post. Prince Hydbuky6é saw nothing for it but to submit.
+himself and his father-in-law, the old Minister at the Great
+Hall. In the eighth month of this year T6 no Chijé’s daughter came to Court. Her grandfather, the old Minister, was a conspicuous figure at the Presentation and saw to it that the ceremony should lack no jot of its traditional grandeur. It was well known that Prince Hydbuky6 would very much have liked to see his second daughter in a similar position. But Genji did not feel sufficiently friendly towards him to second this design, particularly as there were many other young ladies who were quite as well qualified to fill the post. Prince Hydbuky6é saw nothing for it but to submit.
 
 In the autumn Genji made his pilgrimage to the Shrine of Sumiyoshi, where, as will be remembered, he had various vows to fulfil, The occasion was made one of public importance and the splendour of his cortége, in which all the greatest noblemen and courtiers of the day vied with one another to take part, made a deep impression throughout the kingdom. The Lady of Akashi had been unable to pay her accustomed visit to the Shrine either last autumn or during the spring of this year. She determined to renew the practice, and it so happened that she arrived by boat at Sumiyoshi just as Genji’s magnificent procession was passing along the shore. She saw throngs of servitors, laden with costly offerings ; she saw the Eastern Dancers,' in companies of ten, riding by on horseback, men of picked
 
@@ -2486,7 +2779,8 @@ the Chief Minister’s!’ and a shout of laughter went up at the notion that th
 
 She was confounded. That after all these long months of waiting it should be thus she met him showed indeed to what a different world he really belonged! Yet after all they were not quite strangers, he and she. She was at least of more account in his eyes than these wretches who had scoffed at her ignorance, than all this rabble who
 
-cared nothing for him and had come here only that they might boast of having shared in his triumph. How cruel an irony that she who thought of him and him only, who painfully gathered together every scrap of intelligence concerning his health and movements, should all unwittingly have chosen this disastrous day for her journey, while all the rest of the world resounded with the news of his coming ; she hid her face and wept. The procession moved on its way—innumerable green cloaks, with here and there a scarlet one among them, bright as an autumn maple-tree amid a grove of pines. In cavalcade after cavalcade the varying colours flashed by, now dark, now light.1_ Among the officers of the Sixth Grade there was one whose sheriff’s coat of gold and green made him conspicuous; this was Ukon, the gentleman who upon the occasion of Genji’s visit to the Imperial Tombs had recited the verse : ‘ Little, alas, they heed their worshippers. . . ..2, He had become captain of the Quiver Bearers, and as such was attended by more numerous officers than any other of the sheriffs.
+cared nothing for him and had come here only that they might boast of having shared in his triumph. How cruel an irony that she who thought of him and him only, who painfully gathered together every scrap of intelligence concerning his health and movements, should all unwittingly have chosen this disastrous day for her journey, while all the rest of the world resounded with the news of his coming ; she hid her face and wept. The procession moved on its way—innumerable green cloaks, with here and there a scarlet one among them, bright as an autumn maple-tree amid a grove of pines. In cavalcade after cavalcade the varying colours flashed by, now dark, now light.1_ Among the officers of the Sixth Grade there was one whose sheriff’s coat of gold and green made him conspicuous; this was
+Ukon, the gentleman who upon the occasion of Genji’s visit to the Imperial Tombs had recited the verse : ‘ Little, alas, they heed their worshippers. . . ..2, He had become captain of the Quiver Bearers, and as such was attended by more numerous officers than any other of the sheriffs.
 Among these attendants was Yoshikiyo, who in a
 
 * The higher officers wore cloaks of deeper hue, i.e. dipped more often
@@ -2495,13 +2789,16 @@ in the dye and therefore more costly.
 
 £ THE FLOOD GAUGE 209
 
-resplendent crimson cloak, worn with an air of the ‘utmost nonchalance, was perhaps the handsomest figure in all the throng.
+resplendent crimson cloak, worn with an air of the
+‘utmost nonchalance, was perhaps the handsomest figure in all the throng.
 
 Here, prosperous and happy, were all the knights and gentlemen whom she had seen at Akashi; then a pitiable band, now scattered amongst a vast cohort of partisans and retainers. The young princes and courtiers who rode with the procession had vied with one another in the magnificence of their accoutrement. Such gorgeous saddles and trappings had rarely been seen ; and it may be imagined how they dazzled the eye of a country girl, fresh from her hillside retreat. At last came Genji’s coach. She could catch but a momentary glimpse of it ; and of the face for
 
 _ which she yearned with so ardent a longing she could see nothing at all. Imitating the example of the great Toru! he was attended by boy outriders. They were charmingly dressed, their hair looped at the sides and tied with purple ribbons. The ten of them were arranged according to their height, and a very pretty sight they were as they filed past in their dainty costumes. A boy rode by, clad in the dress of a Court page, a person of some consequence evidently, for he was obsequiously watched over and assisted,
 
-_while a posse of boy grooms, each differently dressed, yet forming between them a carefully designed pattern, rode in his train. She was told that this was Prince Yigiri, Genji’s son by Lady Aoi. She thought of her own daughter for whom so different a fate seemed to be reserved, and in sad submission bowed her head towards the Shrine. The Governor of the Province had now appeared, his arrival being attended by greater pomp than had ever before marked his intercourse with a Minister on pilgrimage.
+_while a posse of boy grooms, each differently dressed, yet forming between them a carefully designed pattern, rode in his train. She was told that this was Prince Yigiri,
+Genji’s son by Lady Aoi. She thought of her own daughter for whom so different a fate seemed to be reserved, and in sad submission bowed her head towards the Shrine. The
+Governor of the Province had now appeared, his arrival being attended by greater pomp than had ever before marked his intercourse with a Minister on pilgrimage.
 The Lady of Akashi saw clearly that even should she succeed in forcing her way through the crowd, there was little
 
 « For the extravagances of this statesman, see Nd Plays of Japan, p. 293:
@@ -2542,7 +2839,8 @@ the moment she had gone further up the coast and there was nothing to be done.
 
 THE FLOOD GAUGE 2II
 
-After leaving Sumiyoshi he visited several places in the neighbourhood. At Naniwa he too underwent the ceremony of Purification, together with other ceremonies, particularly the Ablution of the Seven Streams. As he passed the estuary of Horiye he murmured ‘ Like the Tide-gauge at Naniwa .. .’,* hardly knowing why the lines had come into his head. Koremitsu, who was near his coach, overheard these words, and regarding them as a command to him to produce writing materials (a duty for which he was often in request) he whipped out a short-handled pen from the folds of his dress and as soon as Genji’s coach came to a standstill handed it in to him. Genji was amused by his promptness and on a folded paper wrote the lines: ‘ That once again our love to its flood-mark shall rise, what better presage than this chance meeting by the tide-gauge of the shore?’ This he sent across to Naniwa by the hand of an underling who, from conversation with her servants, knew at what address she was to be found. Much as she had suffered at seeing him pass her by, it needed only this trifling message to allay all her agitation. In a flutter of gratitude and pride she indited the answer: “How comes it 2 that to the least of those who bide as pilgrims in this town you bear a love that mounts so high upon the floodgauge of your heart?’ She had that day been bathing in the Holy Waters at the Shrine of Rain-coat Island, and she sent him her poem tied to a prayer-strip which she had brought from the Shrine. When the message reached Genji it was already growing dark ; the tide was full, and the cranes along the river-mouth had with one accord set up their strange and moving cry. Touched by
+After leaving Sumiyoshi he visited several places in the neighbourhood. At Naniwa he too underwent the ceremony of Purification, together with other ceremonies, particularly the Ablution of the Seven Streams. As he passed the estuary of Horiye he murmured ‘ Like the Tide-gauge at
+Naniwa .. .’,* hardly knowing why the lines had come into his head. Koremitsu, who was near his coach, overheard these words, and regarding them as a command to him to produce writing materials (a duty for which he was often in request) he whipped out a short-handled pen from the folds of his dress and as soon as Genji’s coach came to a standstill handed it in to him. Genji was amused by his promptness and on a folded paper wrote the lines: ‘ That once again our love to its flood-mark shall rise, what better presage than this chance meeting by the tide-gauge of the shore?’ This he sent across to Naniwa by the hand of an underling who, from conversation with her servants, knew at what address she was to be found. Much as she had suffered at seeing him pass her by, it needed only this trifling message to allay all her agitation. In a flutter of gratitude and pride she indited the answer: “How comes it 2 that to the least of those who bide as pilgrims in this town you bear a love that mounts so high upon the floodgauge of your heart?’ She had that day been bathing in the Holy Waters at the Shrine of Rain-coat Island, and she sent him her poem tied to a prayer-strip which she had brought from the Shrine. When the message reached Genji it was already growing dark ; the tide was full, and the cranes along the river-mouth had with one accord set up their strange and moving cry. Touched by
 
 t * As to the tide-gauge at Naniwa that now lies bare, so to our love the
 
@@ -2562,7 +2860,8 @@ Next day was marked a ‘good day’ in the calendar,
 
 and Genji’s party being safely on its way back to the
 
-Capital, the Lady of Akashi was able to return to Sumiyoshi and pursue her devotions in peace, now at last finding occasion to fulfil the many vows that had accumulated since her last visit to the Shrine. Her recent glimpse of Genji in all his glory had but increased the misgivings which day and night beset her: amid such surroundings as that it was impossible that so insignificant a person as herself should not rapidly sink into obscurity and contempt. She did not expect to hear from him again till he was back at Court. She was counting the days, when
+Capital, the Lady of Akashi was able to return to Sumiyoshi and pursue her devotions in peace, now at last finding occasion to fulfil the many vows that had accumulated since her last visit to the Shrine. Her recent glimpse of
+Genji in all his glory had but increased the misgivings which day and night beset her: amid such surroundings as that it was impossible that so insignificant a person as herself should not rapidly sink into obscurity and contempt. She did not expect to hear from him again till he was back at Court. She was counting the days, when
 
 7.
 
@@ -2570,7 +2869,8 @@ THE FLOOD GAUGE 213
 
 _ to her surprise a messenger appeared. In a letter, which
 
-had evidently been written during the journey, he named the actual date at which he should send for her to the City. Once more he sought to dispel all her doubts and anxieties ; she could rely upon him implicitly ; her position in his household would, he besought her to believe, be neither equivocal nor insecure. Nevertheless, she felt that she was embarking upon a perilous voyage under skies which, however promising an aspect they might now be wearing, might at any moment change to the threat of a hideous disaster. Her father too, when it came to the prospect of actually releasing her from his care, was exceedingly perturbed ; indeed he dreaded her departure for the Capital even more than he had feared the prospect of her remaining forever buried in her rustic home. Her answer to Genji was full of reservations and misgivings concerning her fitness for the position which he promised her.
+had evidently been written during the journey, he named the actual date at which he should send for her to the
+City. Once more he sought to dispel all her doubts and anxieties ; she could rely upon him implicitly ; her position in his household would, he besought her to believe, be neither equivocal nor insecure. Nevertheless, she felt that she was embarking upon a perilous voyage under skies which, however promising an aspect they might now be wearing, might at any moment change to the threat of a hideous disaster. Her father too, when it came to the prospect of actually releasing her from his care, was exceedingly perturbed ; indeed he dreaded her departure for the Capital even more than he had feared the prospect of her remaining forever buried in her rustic home. Her answer to Genji was full of reservations and misgivings concerning her fitness for the position which he promised her.
 
 The retirement of the Emperor Suzaku had necessitated the appointment of a new Vestal at Ise, and Lady Rokujo had brought her daughter back again to the City. Genji had written the usual congratulations and this had given her immense pleasure ; but she had no desire to give him the opportunity of once more distracting her as he had done in those old days, and she had answered only in the
 
@@ -2595,16 +2895,20 @@ THE FLOOD GAUGE 215
 
 discarded all her bitterness, and seeing that his distress was unendurable began with the utmost tenderness to lead his thoughts to other matters. She spoke after a while about her daughter, Lady Akikonomu, the former Virgin of Ise, begging him to help her on in the world in any way he could. ‘I had hoped,’ she said, ‘ having cast the cares of the world aside, to live on quietly at any rate until this child of mine should have reached an age when she could take her life into her own hands... .’ Her voice died away. ‘Even if you had not mentioned it, I should always have done what I could to help her,’ answered Genji, ‘ but now that you have made this formal request to me, you may be sure that I shall make it my business to look after her and protect her in every way that lies in my power.
 You need have no further anxiety on that score... .’ ‘It will not be so easy,’ she answered. ‘Even a girl whose welfare has been the sole object of devoted parents often finds herself in a very difficult position if her mother dies and she has only her father to rely upon. But your task will, I fear, be far harder than that of a widowed father.
-Any kindness that you show the girl will at once be misinterpreted ; she will be mixed up in all sorts of unpleasant bickerings and all your own friends will be set against her. And this brings me to a matter which is really very difficult to speak about. I wish I were so sure in my own mind that you would not make love to her, Had she my experience, I should have no fear for her.
-But unfortunately she is utterly ignorant and indeed is just the sort of person who might easily suffer unspeakable torment through finding herself in such a position. I cannot help wishing that I could provide for her future in some way that was not fraught with this particular danger... .’ What an extraordinary notion, thought Genji. How could she have got such a thing into her
+Any kindness that you show the girl will at once be misinterpreted ; she will be mixed up in all sorts of unpleasant bickerings and all your own friends will be set against her. And this brings me to a matter which is really very difficult to speak about. I wish I were so sure in my own mind that you would not make love to her,
+Had she my experience, I should have no fear for her.
+But unfortunately she is utterly ignorant and indeed is just the sort of person who might easily suffer unspeakable torment through finding herself in such a position. I cannot help wishing that I could provide for her future in some way that was not fraught with this particular danger... .’ What an extraordinary notion, thought
+Genji. How could she have got such a thing into her
 
 216 THE SACRED TREE
 
-head? ‘ You are thinking of me as I was years ago,’ he answered quickly. ‘I have changed a great deal since then, as you would soon discover if you knew more about RE ae
+head? ‘ You are thinking of me as I was years ago,’ he answered quickly. ‘I have changed a great deal since then, as you would soon discover if you knew more about
+RE ae
 
 Out of doors it was now quite dark. The room where he was sitting was lit only by the dim glow that, interrupted by many partitions, filtered through from the great lamp in the hall. Some one had entered the room. He peeped cautiously through a tear in one of the screens which surrounded the bed. In the very uncertain light he could just distinguish Rokujo’s form. Her hair was cropped, as is customary with novices before the final tonsure; but elegantly and with taste, so that her head, outlined against the pillows, made a delicate and charming picture. On the far side of the bed he could distinguish a second figure.
 This surely must be Lady Akikonomu. There was a point at which the screens had been carelessly joined, and looking through this gap he saw a young girl sitting in an attitude of deep dejection with her chin resting on her hand. So far as he could judge from this very imperfect view she was exceedingly good-looking. Her hair that hung loose to the ground, the carriage of her head, her movements and expression,—all had a singular dignity and grace; yet despite this proud air there was something about her affectionate, almost appealing. But was he not already beginning to take just that interest in her person against which her mother had a few moments ago been warning him? He hastily corrected his thoughts. Lady Rokujé now spoke again: ‘I am in great pain,’ she said, ‘ and fear that at any moment my end may come. I would not have you witness my last agonies. Pray leave me at once.’
-This she said with great difficulty, her women supporting her on either side. ‘How glad I should have been,’ said Genji, ‘if my visit had made you better. I am afraid it
+This she said with great difficulty, her women supporting her on either side. ‘How glad I should have been,’ said
+Genji, ‘if my visit had made you better. I am afraid it
 
 ee eA ere Se ee Se
 
@@ -2621,7 +2925,8 @@ I had meant to for a long time... .’ ‘I am touched,’ replied Genji, ‘tha
 
 deal older than she is; but my own family is sadly small,? and I could well afford to have some one else to look ih: aed
 
-After his return he sent incessantly to enquire after her progress and constantly wrote to her. She died some eight days later. He was deeply distressed, for a long while took no interest in anything that happened and had not the heart to go even so far as the Emperor’s Palace. The arrangements concerning her funeral and many other matters about which she had left behind instructions fell entirely upon him, for there was no one else to whom her people could apply. Fortunately the officers who had been attached to Lady Akikonomu’s suite while she was at Ise still remained in her service and they were able to give her’a certain
+After his return he sent incessantly to enquire after her progress and constantly wrote to her. She died some eight days later. He was deeply distressed, for a long while took no interest in anything that happened and had not the heart to go even so far as the Emperor’s Palace. The arrangements concerning her funeral and many other matters about which she had left behind instructions fell entirely upon him, for there was no one else to whom her people could apply. Fortunately the officers who had been attached to
+Lady Akikonomu’s suite while she was at Ise still remained in her service and they were able to give her’a certain
 
 t Aoi’s son Yigiri was his only acknowledged child.
 
@@ -2654,7 +2959,8 @@ Can you not trust me with some of the secrets you used to confide to her?’ Suc
 220 THE SACRED TREE
 
 her. She had lived so secluded a life that to open her mouth at all in a stranger’s presence seemed to her a terrible ordeal, and her gentlewomen were in the end obliged to make such amends as they could. It was a comfort that many of her officers and gentlewomen were closely connected with the Imperial Family and would, if his project for installing her in the Palace did not come to naught, be able to help her to assert herself. He would have been glad to know more about her appearance, but she always received him from behind her curtains, and he neither felt justified in taking the liberties that are accorded to a parent nor did he feel quite sure enough of himself to wish to put his parental feelings to the test. He was indeed very uncertain with regard to his own intentions, and for the present mentioned his plans about her to nobody. He saw to it that the Memorial Service was carried out with great splendour, devoting to the arrangement of it a care that deeply gratified the bereaved household. Life there was becoming more and more featureless and depressing as the weeks went by. One by one Lady Akikonomu’s servants and retainers were finding other employment. The Palace stood at the extreme outer edge of the Sixth Ward, in a district which was very little frequented, and the melancholy bells which went on tolling and tolling in innumerable adjacent temples reduced her every evening to a state of abject misery. She had always been used to spend a great deal of time in her mother’s company, and even when she was sent to Ise, though no parent had ever before accompanied the Vestal Virgin, they still remained unseparated.
-It can be imagined then that her mother’s loss left her peculiarly helpless and desolate; and the thought that Rokujé, who had travelled so far for her sake, should now set out upon this last journey all alone, caused her unspeakable pain. Many suitors both high and low, under cover
+It can be imagined then that her mother’s loss left her peculiarly helpless and desolate; and the thought that
+Rokujé, who had travelled so far for her sake, should now set out upon this last journey all alone, caused her unspeakable pain. Many suitors both high and low, under cover
 
 F
 ‘
@@ -2666,9 +2972,11 @@ H
 
 OT gE Cae Tt
 
-bd rn Lie ayy RR De:
+bd rn
+Lie ayy RR De:
 
-ie Ppa ¥ Cre? oe ee oe a a
+ie Ppa ¥
+Cre? oe ee oe a a
 
 FS ee SY sek ANS ete ae
 
@@ -2689,12 +2997,15 @@ This impression had remained with him, and on her return to the Capital he begge
 222 THE SACRED TREE
 
 to pursue without too deeply offending his brother.
-Another consideration weighed with him : he was becoming more and more fascinated by the girl’s beauty and he was in no hurry to commit her to other hands, Under the circumstances he thought the best thing he could do was to talk the matter over with Lady Fujitsubo. ‘I am in great difficulties over this business,’ he said. ‘As you know, the girl’s mother was a woman of singularly proud and sensitive temperament. I am ashamed to say that, following my own wanton and selfish inclinations, I behaved in such a way as to do great injury to her reputation, with the consequence that henceforward she on her side harboured against me a passionate resentment, while I on mine found myself branded not only by her but also by the world at large as a profligate and scamp. Till the very last I was never able to recover her confidence ; but on her death-bed she spoke to me of Akikonomu’s future in a way which she would never have done had she not wholly regained her good opinion of me. This was a great weight off my mind. Even had these peculiar relations not existed between us, her request was one which even to a stranger I could hardly have refused. And as it was, you may imagine how gladly I welcomed this chance of repairing,
+Another consideration weighed with him : he was becoming more and more fascinated by the girl’s beauty and he was in no hurry to commit her to other hands, Under the circumstances he thought the best thing he could do was to talk the matter over with Lady Fujitsubo. ‘I am in great difficulties over this business,’ he said. ‘As you know, the girl’s mother was a woman of singularly proud and sensitive temperament. I am ashamed to say that, following my own wanton and selfish inclinations, I behaved in such a way as to do great injury to her reputation, with the consequence that henceforward she on her side harboured against me a passionate resentment, while I on mine found myself branded not only by her but also by the world at large as a profligate and scamp. Till the very last I was never able to recover her confidence ; but on her death-bed she spoke to me of Akikonomu’s future in a way which she would never have done had she not wholly regained her good opinion of me. This was a great weight off my mind. Even had these peculiar relations not existed between us, her request was one which even to a stranger
+I could hardly have refused. And as it was, you may imagine how gladly I welcomed this chance of repairing,
 
 even at this late hour, the grievous wrong which my light- — mindedness had inflicted upon her during her lifetime.
 
-His Majesty is of course many years younger than Akikonomu ;* but I do not think it would be a bad thing if he had some older and more experienced person in his entourage. However, it is for you to decide....’ ‘I am of the same opinion,’ Fujitsubo replied. ‘It would of course be very imprudent to offend the retired Emperor.
-But surely the mother’s wishes are a sufficient excuse. If I were you I should pretend you know nothing about the
+His Majesty is of course many years younger than
+Akikonomu ;* but I do not think it would be a bad thing if he had some older and more experienced person in his entourage. However, it is for you to decide....’ ‘I am of the same opinion,’ Fujitsubo replied. ‘It would of course be very imprudent to offend the retired Emperor.
+But surely the mother’s wishes are a sufficient excuse. If
+I were you I should pretend you know nothing about the
 
 * Akikonomu was now nineteen ; the boy-Emperor Rydézen, seven.
 
@@ -2704,9 +3015,13 @@ PROT OS Se fo DLA Ce oe
 
 THE FLOOD GAUGE 228
 
-retired Emperor’s inclination towards her and present her at the Palace without more ado. As a matter of fact, Suzaku now cares very little about such matters. What energy he still possesses is spent on prayers and meditation.
-I do not think you will find that he minds very much one way or the other... .’ ‘All the same, I think it will be best under the circumstances if the request for Akikonomu’s Presentation came from you,’ said Genji. ‘I could then seem merely to be adding my solicitations to yours. You will think that in weighing the pros and cons of the matter with such care I am over-scrupulous; and indeed I fear that you have found me rather tedious. It is simply that I am extremely anxious people should not think me lacking in respect towards my brother... .’ It soon became apparent that, in accordance with Fujitsubo’s advice, he had decided to disregard the retired Emperor’s wishes.
-But it was in Genji’s own palace and not, for the moment at any rate, in the Emperor’s household that Lady Akikonomu was to be installed. He explained the circumstances to Murasaki. ‘She is just about your age,’ he said, ‘and you will find her a very agreeable companion.
+retired Emperor’s inclination towards her and present her at the Palace without more ado. As a matter of fact,
+Suzaku now cares very little about such matters. What energy he still possesses is spent on prayers and meditation.
+I do not think you will find that he minds very much one way or the other... .’ ‘All the same, I think it will be best under the circumstances if the request for Akikonomu’s
+Presentation came from you,’ said Genji. ‘I could then seem merely to be adding my solicitations to yours. You will think that in weighing the pros and cons of the matter with such care I am over-scrupulous; and indeed I fear that you have found me rather tedious. It is simply that
+I am extremely anxious people should not think me lacking in respect towards my brother... .’ It soon became apparent that, in accordance with Fujitsubo’s advice, he had decided to disregard the retired Emperor’s wishes.
+But it was in Genji’s own palace and not, for the moment at any rate, in the Emperor’s household that Lady
+Akikonomu was to be installed. He explained the circumstances to Murasaki. ‘She is just about your age,’ he said, ‘and you will find her a very agreeable companion.
 I think you will get on famously together. . . .”. Murasaki at once took to the idea and was soon busy with preparations for the reception of the visitor.
 
 Fujitsubo was all this while extremely exercised in mind concerning the future of her niece, the youngest daughter of Prince Hydbukyé, for Genji’s estrangement from the father seemed to block every avenue of advancement. To
@@ -2719,7 +3034,8 @@ was treated on all sides with the utmost deference and consideration, and she ha
 
 times, and it would be a help to the older people who are
 
-looking after him.’ But quite apart from affairs of state, Genji had (as Fujitsubo knew) such a multiplicity of private matters to attend to and was plagued from morning till night by such a variety of irritating applications and requests that she had not the heart to keep on bothering him. It was something that a person like Lady Akikonomu would soon be at the Emperor’s side ; for Fujitsubo herself was in very poor health and, though she sometimes visited the Palace, she could not look after her son’s education -as she would have liked to do. It was necessary that there should be some one grown up to keep an eye on him, and though she would dearly like to have seen her niece installed as his playmate, she was extremely glad of the arrangement whereby a sensible creature like Lady Akikonomu was to have him in her constant care.
+looking after him.’ But quite apart from affairs of state,
+Genji had (as Fujitsubo knew) such a multiplicity of private matters to attend to and was plagued from morning till night by such a variety of irritating applications and requests that she had not the heart to keep on bothering him. It was something that a person like Lady Akikonomu would soon be at the Emperor’s side ; for Fujitsubo herself was in very poor health and, though she sometimes visited the Palace, she could not look after her son’s education -as she would have liked to do. It was necessary that there should be some one grown up to keep an eye on him, and though she would dearly like to have seen her niece installed as his playmate, she was extremely glad of the arrangement whereby a sensible creature like Lady Akikonomu was to have him in her constant care.
 
 [Sar Pe SR WET ON ea
 
@@ -2734,9 +3050,11 @@ le ae a Bil a aia a ea ai
 4
 ahs:
 
-CHAPTER XV THE PALACE IN THE TANGLED WOODS
+CHAPTER XV
+THE PALACE IN THE TANGLED WOODS
 
-HILE Genji, ike Yukihira of old, ‘ dragged his W leaky pails’ along the shore of Suma, his absence had been mourned, in varying ways and degrees, by a very large number of persons in the Capital. Even those who stood in no need of patronage or protection and had through his departure lost only the amenities of a charming friendship were deeply distressed. For some of them, such as Murasaki, this sad time was mitigated by constant messages from his place of exile; some were privileged to busy their needles upon such garments as his altered state prescribed, or were allowed the consolation of rendering him other small services such as in his present difficulties he was likely to require.
+HILE Genji, ike Yukihira of old, ‘ dragged his
+W leaky pails’ along the shore of Suma, his absence had been mourned, in varying ways and degrees, by a very large number of persons in the Capital. Even those who stood in no need of patronage or protection and had through his departure lost only the amenities of a charming friendship were deeply distressed. For some of them, such as Murasaki, this sad time was mitigated by constant messages from his place of exile; some were privileged to busy their needles upon such garments as his altered state prescribed, or were allowed the consolation of rendering him other small services such as in his present difficulties he was likely to require.
 But there were others who, though they had received his favours, had done so unknown to the world, and these ladies now learned of Genji’s last hours at the Capital from the casual gossip of some friend who had no idea that the matter was of any particular concern to them. Needless to say they feigned a like indifference ; but such concealment costs one dear and not a few hearts were broken in the process.
 Among those who fared worst during his absence was the lady at the Hitachi Palace.1 During the period after her father’s death there had been no one to take care of her and she had for a while led a very wretched existence.
 
@@ -2748,7 +3066,9 @@ I5
 
 But then came the unexpected apparition of Genji. His 3 letters and visits, which to him in the crowded days of his — glory were insignificant acts of courtesy, implying no more © than a very mild degree of interest and affection, were to — their recipient, with her narrow and unvarying life, like © the reflection of a star when it chances to fall into a bowl — of water. It was but natural, she thought, that when the — outcry against him began Genji should no longer find time ~
 for an attachment which had in any case played only a |
-very subordinate part in his life, particularly as the attacks upon him were part of a widespread movement which could — not but be causing him the greatest anxiety. Then came ~ his exile and at last his triumphant return. But still hom Ee heard no word from him. 4 In old days when she heard nothing from him for a week : or two she would become a little tearful it is true, but she — still managed to carry on her ordinary existence. Now — months, years had passed ; long ago she had given up all hope, and sank into a condition of settled apathy and — gloom. ‘Poor princess!’ said the elderly gentlewomen 3 who waited upon her. ‘ Really she has had the worst : possible luck! To see this glorious apparition suddenly © descending upon her like a God or Buddha out of the sky— 3 not that he meant very much by it; but she, poor lady, 4 could never get over the surprise of his noticing her at — all—and then for him to disappear without a word! She knows of course that it is not from her that he has run — away to Suma; it all comes of this new government! — But still, one cannot help being very sorry for the poor — young creature.’ She had indeed during the time after her father’s death become gradually inured to a life of — extreme monotony and isolation; but Genji’s visits had F awakened in her quite new eiibiiana: for the first time :
+very subordinate part in his life, particularly as the attacks upon him were part of a widespread movement which could — not but be causing him the greatest anxiety. Then came ~ his exile and at last his triumphant return. But still hom Ee heard no word from him. 4
+In old days when she heard nothing from him for a week : or two she would become a little tearful it is true, but she — still managed to carry on her ordinary existence. Now — months, years had passed ; long ago she had given up all hope, and sank into a condition of settled apathy and — gloom. ‘Poor princess!’ said the elderly gentlewomen 3 who waited upon her. ‘ Really she has had the worst : possible luck! To see this glorious apparition suddenly © descending upon her like a God or Buddha out of the sky— 3 not that he meant very much by it; but she, poor lady, 4 could never get over the surprise of his noticing her at — all—and then for him to disappear without a word! She knows of course that it is not from her that he has run — away to Suma; it all comes of this new government! —
+But still, one cannot help being very sorry for the poor — young creature.’ She had indeed during the time after her father’s death become gradually inured to a life of — extreme monotony and isolation; but Genji’s visits had F awakened in her quite new eiibiiana: for the first time :
 in her life she began to feel herself awn towards the world |
 
 PO GN PUD ES IA AEE
@@ -2768,7 +3088,8 @@ be less depressing to live in. You are really asking too much of the few servant
 228 THE SACRED TREE
 
 ‘Hush, how can you suggest such a thing!’ answered the princess. ‘What would people think if they heard you?
-So long as I am alive no such disrespect to my poor Father's memory shall ever be committed. I know quite well that the grounds have become rather wild and dismal ; but this was his home, his dear spirit haunts the place, and I feel that so long as I am here I am never far off from him. That has become my only comfort... .’ She broke off in tears, and it was impossible to allude to the subject again. Her furniture too, though entirely out of fashion, was much of it very beautiful in an old-world way, and enquiries were constantly coming from those who made it their business to understand such matters and had heard that she possessed a work by such and such a master of some particular time and school. Such proposals she regarded merely as an ill-bred comment upon her poverty and indeed complained of them bitterly to the aforementioned gentlewoman. ‘ But, Madam,’ the lady protested, ‘it is not at all an unusual thing. .. .’. And to convince her mistress that funds must somehow or other be procured she began to call her attention to various dilapidations, the repair of which could not safely be deferred for a single day. But it made no difference. The idea of selling any of her possessions seemed to the princess utterly untenable. ‘If he had not meant me to keep them, he would not have put them here,’ she said; ‘I cannot bear to think of them becoming ornaments in ordinary, worldly people’s houses.
+So long as I am alive no such disrespect to my poor Father's memory shall ever be committed. I know quite well that the grounds have become rather wild and dismal ; but this was his home, his dear spirit haunts the place, and I feel that so long as I am here I am never far off from him. That has become my only comfort... .’ She broke off in tears, and it was impossible to allude to the subject again. Her furniture too, though entirely out of fashion, was much of it very beautiful in an old-world way, and enquiries were constantly coming from those who made it their business to understand such matters and had heard that she possessed a work by such and such a master of some particular time and school. Such proposals she regarded merely as an ill-bred comment upon her poverty and indeed complained of them bitterly to the aforementioned gentlewoman. ‘ But, Madam,’ the lady protested,
+‘it is not at all an unusual thing. .. .’. And to convince her mistress that funds must somehow or other be procured she began to call her attention to various dilapidations, the repair of which could not safely be deferred for a single day. But it made no difference. The idea of selling any of her possessions seemed to the princess utterly untenable. ‘If he had not meant me to keep them, he would not have put them here,’ she said; ‘I cannot bear to think of them becoming ornaments in ordinary, worldly people’s houses.
 
 I do not think he would wish me to. . .,’ and that was q
 
@@ -2795,7 +3116,8 @@ Solitary people with a great deal of time on their hands seem usually to turn to
 
 At rare intervals she would open an old-fashioned chest —
 
-and fiddle for a while with a number of ancient picturescrolls, illustrations of such stories as The Chinese Prefect, The Mistress of Hakoya, Princess Kaguya? and the like.
+and fiddle for a while with a number of ancient picturescrolls, illustrations of such stories as The Chinese Prefect,
+The Mistress of Hakoya, Princess Kaguya? and the like.
 
 * Such a term must only be taken as a rough equivalent,
 
@@ -2849,7 +3171,8 @@ THE PALACE IN THE TANGLED WOODS 233
 
 friends. And so, greatly to the aunt’s discomfiture, the matter was dropped.
 
-About this time her uncle was appointed treasurer to a provincial district. He intended to take his family with him, and was anxious to equip his daughters with attendants whom it would be pleasant to name in the ears of provincial visitors. The chance of being able to exhibit a real princess as a member of their staff was not to be thrown away and the aunt returned once more to the attack. ‘I am very worried at having to go so far away from you,’ she sent word by Jijti. ‘We have not had the pleasure of seeing you much lately ; but it was a great comfort to me to feel that I was near at hand and could help you if anything went wrong. I am most anxious that, if possible, we should not
+About this time her uncle was appointed treasurer to a provincial district. He intended to take his family with him, and was anxious to equip his daughters with attendants whom it would be pleasant to name in the ears of provincial visitors. The chance of being able to exhibit a real princess as a member of their staff was not to be thrown away and the aunt returned once more to the attack. ‘I am very worried at having to go so far away from you,’ she sent word by Jijti. ‘We have not had the pleasure of seeing you much lately ; but it was a great comfort to me to feel that
+I was near at hand and could help you if anything went wrong. I am most anxious that, if possible, we should not
 
 _ beseparated....’ All this had no effect whatever. ‘The
 
@@ -2872,7 +3195,8 @@ The aunt had the satisfaction of seeing her prophecies fulfilled. It was of cour
 are those, says the Hokkekyé,1 whom even Buddha and his
 
 saints would have hard work to redeem; and certainly this lady had allowed her affairs to drift into a disorder which the most generous patron would shrink from attempting to set straight. This contempt for all the rest of the world, this almost savage unsociability, was of course no invention of her own; it was merely an attempt to perpetuate the haughty demeanour of the late prince and princess, her parents. But this did not make the young princess’s attitude any less irritating and ridiculous. ‘ There is still time to change your mind,’ said her aunt one day.
-“A change of scene—a journey through the mountains, for example, is often very beneficial to people who have some trouble on their minds. I am sure you think that life in the provinces is very uncomfortable and disagreeable, but I can assure you that while you are with us you will never have to stay anywhere quite so higgledy-piggledy. .. .’
+“A change of scene—a journey through the mountains, for example, is often very beneficial to people who have some trouble on their minds. I am sure you think that life in the provinces is very uncomfortable and disagreeable, but
+I can assure you that while you are with us you will never have to stay anywhere quite so higgledy-piggledy. .. .’
 The wretched old women who still dragged on their existence in the palace eagerly watched the princess’s face while their fate was being decided. Surely she would not throw away this opportunity of escape! To their consternation they soon saw that her aunt’s appeal was not making the slightest impression upon her. Jiji, for her part, had recently become engaged to a young cousin of t The Saddharmapundartka Siira.
 
 are
@@ -2885,18 +3209,24 @@ bee PR oe
 THE PALACE IN THE TANGLED WOODS 235 |
 
 the provincial treasurer’s, who was to accompany him to his province, and she was therefore pledged to go down to Tsukushi, whether the princess joined the party or not.
-She was however deeply attached to her mistress and very loath indeed to leave her in her present condition. She therefore discussed the matter with her again, and did everything in her power to persuade the princess to accompany them ; only to make the extraordinary discovery that Suyetsumu was still from day to day living in the hope that the visitor from whom she had for all those years had no word would suddenly reappear and put everything to rights again. ‘He was very fond of me,’ she said. ‘It is only because he has been unhappy himself that he has not remembered to write to me. If he had the slightest idea of what is happening to us here, he would come at once. . . .’
+She was however deeply attached to her mistress and very loath indeed to leave her in her present condition. She therefore discussed the matter with her again, and did everything in her power to persuade the princess to accompany them ; only to make the extraordinary discovery that
+Suyetsumu was still from day to day living in the hope that the visitor from whom she had for all those years had no word would suddenly reappear and put everything to rights again. ‘He was very fond of me,’ she said. ‘It is only because he has been unhappy himself that he has not remembered to write to me. If he had the slightest idea of what is happening to us here, he would come at once. . . .’
 So she had been thinking for years, and though the general
 - structure of the house fell every day into a more fantastic
 state of dilapidation, she still persisted as obstinately as ever in retaining every trifling article of furniture and decoration in exactly the place where it had always been.
-She spent so much of her time in tears that a certain part of her face had now become as red as the flower which the hillman carries over his ear ; so that her appearance, particularly when she showed her face in profile, would have struck a casual visitor as somewhat forbidding. But of this I will say no more ; it is perhaps always a mistake to enter into matters of that kind.
+She spent so much of her time in tears that a certain part of her face had now become as red as the flower which the hillman carries over his ear ; so that her appearance, particularly when she showed her face in profile, would have struck a casual visitor as somewhat forbidding. But of this
+I will say no more ; it is perhaps always a mistake to enter into matters of that kind.
 
-As the cold weather came on, existence at the Hitachi Palace rapidly became more and more difficult. The princess sat staring in front of her, plunged in unbroken gloom.
+As the cold weather came on, existence at the Hitachi
+Palace rapidly became more and more difficult. The princess sat staring in front of her, plunged in unbroken gloom.
 Meanwhile Genji celebrated the ritual of the Eight Readings, in memory of his father, the old Emperor. He took great trouble in choosing the priests for this ceremony and succeeded finally in assembling a notable band of dignitaries.
 
 236 THE SACRED TREE
 
-Among them none was more renowned for the sanctity of his life and the wide range of his studies than Princess Suyetsumu’s brother, the Abbot of Daigoji. On his way back from the ceremony, he looked in for a moment at the Hitachi Palace. ‘I have just been celebrating the Eight Readings in Prince Genji’s palace,’ he said ; ‘a magnificent ceremony! It is a pleasure to take part in such a service as that! I cannot imagine anything more beautiful and impressive. A veritable paradise—I say it in all reverence—a veritable paradise on earth; and the prince himself, so calm and dignified, you might have thought him an incarnation of some holy Buddha or Bodhisat. How came so bright a being to be born into this dim world of ours?’ So saying, he hurried off to his temple. Unlike ordinary, worldly men and women he never wasted time in discussing sordid everyday affairs or gossiping about other people’s business. Consequently he made no allusion to the embarrassed circumstances in which his sister was living.
+Among them none was more renowned for the sanctity of his life and the wide range of his studies than Princess
+Suyetsumu’s brother, the Abbot of Daigoji. On his way back from the ceremony, he looked in for a moment at the
+Hitachi Palace. ‘I have just been celebrating the Eight
+Readings in Prince Genji’s palace,’ he said ; ‘a magnificent ceremony! It is a pleasure to take part in such a service as that! I cannot imagine anything more beautiful and impressive. A veritable paradise—I say it in all reverence—a veritable paradise on earth; and the prince himself, so calm and dignified, you might have thought him an incarnation of some holy Buddha or Bodhisat. How came so bright a being to be born into this dim world of ours?’ So saying, he hurried off to his temple. Unlike ordinary, worldly men and women he never wasted time in discussing sordid everyday affairs or gossiping about other people’s business. Consequently he made no allusion to the embarrassed circumstances in which his sister was living.
 She sometimes wondered whether even the Saints whom he worshipped would, if they had found some one in a like situation, really have succeeded in behaving with so splendid an indifference.
 
 She was indeed beginning to feel that she could hold out no longer, when one day her aunt suddenly arrived at the palace. This lady was quite prepared to meet with the usual rebuffs ; but having on this occasion come in a comfortable travelling coach stored with everything that the princess could need during a journey she did not for an instant doubt that she would gain her point. With an air of complete self-confidence she bustled towards the front gate. No sooner had the porter begun trying to open it than she realized into what a pitch of decay her niece’s property had fallen. The doors were off their hinges, and as soon as they were moved tottered over sideways, and
@@ -2923,13 +3253,15 @@ i
 238 THE SACRED TREE
 
 tages of being of no importance is that we humdrum creatures are not subject to the same violent ups and downs as you exalted people. I for my part was very sorry to see your fortunes declining so rapidly as they have done of late, but so long as I was near at hand I was quite happy about you and did not consider it my duty to interfere. But now that I am going away to another part of the country, I confess I feel very uneasy... .’ ‘It would be delightful to go with you. Most people would be very glad indeed. ... But I think that as long as the place holds together at all I had better go on as I am... .’
-That was all that could be got out of her. ‘ Well, that is for you to decide,’ said the aunt at last, “ but I should not think that anyone has ever before buried himself alive in such a god-forsaken place. I am sure that if you had asked him in time Prince Genji would have been delighted to put things straight for you ; indeed, with a touch here and there no doubt he would soon have made the place more sumptuous than the Jade Emperor’s! Palace. But unfortunately he is now entirely preoccupied with this young daughter of Prince Hydbuky6, and will do nothing for anyone else. He used to lead a roving life, distributing his favours in all sorts of directions. But now that has all stopped, and under these circumstances it is very unlikely to occur to him that a person living buried away in the middle of such a jungle as this, is all the time expecting him to rush round and take her affairs in hand.’ The princess knew that this was only too true and she now began to weep bitterly. Yet she showed no signs of changing her mind, and the Chancellor’s wife, after wasting the whole afternoon in tormenting her, exclaimed at last : ‘ Well then, I shall take Jiji. Make haste, please, please ; it is getting late!’ Weeping and flustered Jijii drew her mistress back
+That was all that could be got out of her. ‘ Well, that is for you to decide,’ said the aunt at last, “ but I should not think that anyone has ever before buried himself alive in such a god-forsaken place. I am sure that if you had asked him in time Prince Genji would have been delighted to put things straight for you ; indeed, with a touch here and there no doubt he would soon have made the place more sumptuous than the Jade Emperor’s! Palace. But unfortunately he is now entirely preoccupied with this young daughter of Prince Hydbuky6, and will do nothing for anyone else. He used to lead a roving life, distributing his favours in all sorts of directions. But now that has all stopped, and under these circumstances it is very unlikely to occur to him that a person living buried away in the middle of such a jungle as this, is all the time expecting him to rush round and take her affairs in hand.’ The princess knew that this was only too true and she now began to weep bitterly. Yet she showed no signs of changing her mind, and the Chancellor’s wife, after wasting the whole afternoon in tormenting her, exclaimed at last : ‘ Well then,
+I shall take Jiji. Make haste, please, please ; it is getting late!’ Weeping and flustered Jijii drew her mistress back
 
 * The sovereign divinity of the Chinese Taoists.
 
 Fa ae a ee ee PG ae 2
 
-We ee Mer Pd, SB Re eee
+We ee Mer Pd,
+SB Re eee
 
 a
 
@@ -2937,15 +3269,21 @@ tiie.
 
 THE PALACE IN THE TANGLED WOODS 239
 
-into the alcove: ‘I never meant to go,’ she whispered, “but this lady seems so very anxious to take me. I think perhaps I will travel with them part of the way and then come back again. There is a great deal of truth in all that she has been saying. But then, on the other hand, I do not like to upset you by leaving. It is terrible to have to decide so quickly. . . ... So she whispered ; but though the princess loved her dearly and was stung to the quick that even this last friend should be making ready to desert her, she said not a word to encourage Jiji to stay, but only sobbed more bitterly than before. She was wondering what she could give to her maid to keep in remembrance of her long service in the family. Perhaps some cloak or dress? Unfortunately all her clothes were far too worn and soiled to give away. She remembered that somewhere in the house was a rather pretty box containing some plaited strands of her own hair, her fine glossy hair that grew seven feet long. This would be her present, and along with it she would give one of those boxes of delicious clothes-scent that still survived from the old days when her parents were alive. These she handed to Jijii together with an acrostic poem in which she compared her departure to the severing of this plaited tress of hair. ‘ Your Mama told me always to look after you,’ she said, ‘and whatever happened to me I should never dream of sending you away. I think however that you are probably right to go, and only wish that some one nicer were taking charge of you....’ ‘I know Mama wished me to stay with you,’ said Jijii at last through her tears. ‘But quite apart from that, we have been through such terrible times together in these last years that I cannot bear to go off heaven knows where and leave you here to shift for yourself. But, Madam, “ By the Gods of Travel to whom I shall make offering upon my way, I swear that never can J be shorn from you like this
+into the alcove: ‘I never meant to go,’ she whispered,
+“but this lady seems so very anxious to take me. I think perhaps I will travel with them part of the way and then come back again. There is a great deal of truth in all that she has been saying. But then, on the other hand,
+I do not like to upset you by leaving. It is terrible to have to decide so quickly. . . ... So she whispered ; but though the princess loved her dearly and was stung to the quick that even this last friend should be making ready to desert her, she said not a word to encourage Jiji to stay, but only sobbed more bitterly than before. She was wondering what she could give to her maid to keep in remembrance of her long service in the family. Perhaps some cloak or dress? Unfortunately all her clothes were far too worn and soiled to give away. She remembered that somewhere in the house was a rather pretty box containing some plaited strands of her own hair, her fine glossy hair that grew seven feet long. This would be her present, and along with it she would give one of those boxes of delicious clothes-scent that still survived from the old days when her parents were alive. These she handed to Jijii together with an acrostic poem in which she compared her departure to the severing of this plaited tress of hair. ‘ Your Mama told me always to look after you,’ she said, ‘and whatever happened to me I should never dream of sending you away. I think however that you are probably right to go, and only wish that some one nicer were taking charge of you....’ ‘I know Mama wished me to stay with you,’ said Jijii at last through her tears. ‘But quite apart from that, we have been through such terrible times together in these last years that I cannot bear to go off heaven knows where and leave you here to shift for yourself. But, Madam, “ By the
+Gods of Travel to whom I shall make offering upon my way, I swear that never can J be shorn from you like this
 
 240 THE SACRED TREE
 
-tress of severed hair.” ’ Suddenly the voice of the aunt broke in upon them shouting impatiently: ‘What has become of Jiji? Be quick, now, it is getting quite dark!’ Hardly knowing what she did, Jiji climbed into the coach and as it drove away stared helplessly at the dilapidated house.
+tress of severed hair.” ’ Suddenly the voice of the aunt broke in upon them shouting impatiently: ‘What has become of
+Jiji? Be quick, now, it is getting quite dark!’ Hardly knowing what she did, Jiji climbed into the coach and as it drove away stared helplessly at the dilapidated house.
 
-So at last Jijii had left her; Jiji who for years past, though in sore need of a little pleasure and distraction, had never once asked for a single day’s holiday! But this was not the end of the princess’s troubles ; for now even the few old charwomen who still remained in the house— poor doddering creatures who could never have persuaded anyone else to employ them—began threatening to leave. ‘Do you think I blame her ?’ said one of them, speaking of Jijt’s departure. ‘Not I! What had she to stay for, I ask you. And come to that, I should like to know why we go on putting up with it all.” And they began with one accord remembering influential patrons who had at one time or another promised to employ them. No, decidedly they would not stay in the place any longer.
+So at last Jijii had left her; Jiji who for years past, though in sore need of a little pleasure and distraction, had never once asked for a single day’s holiday! But this was not the end of the princess’s troubles ; for now even the few old charwomen who still remained in the house— poor doddering creatures who could never have persuaded anyone else to employ them—began threatening to leave. ‘Do you think I blame her ?’ said one of them, speaking of Jijt’s departure. ‘Not I! What had she to stay for,
+I ask you. And come to that, I should like to know why we go on putting up with it all.” And they began with one accord remembering influential patrons who had at one time or another promised to employ them. No, decidedly they would not stay in the place any longer.
 
-These conversations, which took place in the princess’s hearing, had the most disquieting effect upon her. The Frosty Montht had nowcome. In the open country around, though snow and hail frequently fell, they tended to melt between-whiles. But in the wilderness that surrounded the Hitachi Palace vast drifts of snow, protected by the tangled overgrowth from any ray of sunlight, piled higher and higher, till one might have fancied oneself in’ some valley among the Alps of Koshi. Through these arctic wastes not even the peasants would consent to press their way and the palace was for weeks on end entirely cut off from the outer world.
+These conversations, which took place in the princess’s hearing, had the most disquieting effect upon her. The
+Frosty Montht had nowcome. In the open country around, though snow and hail frequently fell, they tended to melt between-whiles. But in the wilderness that surrounded the Hitachi Palace vast drifts of snow, protected by the tangled overgrowth from any ray of sunlight, piled higher and higher, till one might have fancied oneself in’ some valley among the Alps of Koshi. Through these arctic wastes not even the peasants would consent to press their way and the palace was for weeks on end entirely cut off from the outer world.
 
 The princess sat staring at the snow. Life had been dull enough before, but at any rate she had some one at hand
 
@@ -2956,7 +3294,8 @@ a -
 THE PALACE IN THE TANGLED WOODS 2,41
 
 4 / * .
-whose chatter at times broke in upon her gloom. But “now Jiji’s laughter, Jijii’s tears were gone, and as she lay
+whose chatter at times broke in upon her gloom. But
+“now Jiji’s laughter, Jijii’s tears were gone, and as she lay
 
 y
 
@@ -2966,7 +3305,8 @@ Meanwhile, at the Nij6 Palace, Genji remained wholly absorbed in the girl from w
 
 in no great hurry to discover, and the New Year passed
 
-without his having taken any steps about her. In the fourth month he decided to call upon the ladies in the Village of Falling Flowers, and having obtained Murasaki’s permission he set out one evening, clad in his usual disguise.
+without his having taken any steps about her. In the fourth month he decided to call upon the ladies in the
+Village of Falling Flowers, and having obtained Murasaki’s permission he set out one evening, clad in his usual disguise.
 For days it had rained unceasingly. But now, just at the moment when the heavy rain stopped and only a few scattered drops were falling, the moon rose; and soon it
 
 _was one of those exquisite late spring nights through whose
@@ -3044,7 +3384,8 @@ eR STE TO a pe ee pene
 
 THE PALACE IN THE TANGLED WOODS 243
 
-teport this to Genji when the moon came out from behind a cloud, lighting up the front of the house. He then noticed a trellis roll-door which was half pulled up. A curtain behind it moved. It almost seemed as though some one were there. Koremitsu, feeling oddly enough quite nervous, turned back and approached this door, clearing his throat loudly as he did so. In answer to this signal a very aged, decrepit voice answered from within the room. ‘Well, what is it? Who are you?’ ‘It is _Koremitsu,’ he answered, ‘ could you tell Jijii that I should like to speak to her?’ ‘ Jiji?’ the aged voice answered, “you cannot speak to her, she has gone away. But would not I do just as well?’ The voice was incredibly ancient and croaking, but he recognized it as that of one of the gentlewomen whom he used to meet here in former days.
+teport this to Genji when the moon came out from behind a cloud, lighting up the front of the house. He then noticed a trellis roll-door which was half pulled up. A curtain behind it moved. It almost seemed as though some one were there. Koremitsu, feeling oddly enough quite nervous, turned back and approached this door, clearing his throat loudly as he did so. In answer to this signal a very aged, decrepit voice answered from within the room. ‘Well, what is it? Who are you?’ ‘It is _Koremitsu,’ he answered, ‘ could you tell Jijii that I should like to speak to her?’ ‘ Jiji?’ the aged voice answered,
+“you cannot speak to her, she has gone away. But would not I do just as well?’ The voice was incredibly ancient and croaking, but he recognized it as that of one of the gentlewomen whom he used to meet here in former days.
 To those within, inured as they were to years of absolute isolation, the sudden apparition of this figure wrapped in a great hunting cloak, was a mystery so startling and inexplicable that for a while it did not occur to them that their visitor could be other than some fox-spirit or will-o’- the-wisp masquerading inhuman form. But the apparition behaved with reassuring gentility and coming right up to the doorway now addressed them as follows: ‘I must make it my business to find out exactly how matters stand.
 If you can assure me that, on your mistress’s side, nothing has changed since the time when we used to come here, then I think you will find His Highness my master no less ready to help you than he was in days gone by. Can I trust you to let her know that we halted here to-night ?
 I must be able to report to my master that his message is in safe hands... .’ The old lady and her companions burst out laughing. ‘Listen to him!’ they cried, ‘ asking whether Madam has altered her way of life, whether she has taken to new friends! Do you suppose, young man,
@@ -3098,7 +3439,10 @@ _she would scarcely have gone on living such a life as you have just heard descr
 But then he remembered the extraordinary difficulty with which she penned an answer. If she had not very much improved in this respect since his last dealings with her, he might easily spend the rest of the night waiting for his messenger to return with her reply. He had just dismissed that idea as impracticable when Koremitsu broke in:
 “Pardon me, you have no notion how difficult it is to force a way through the brambles. Let me go first and shake the dew off the long branches. Then you will not get quite so wet.’
 
-Accordingly Koremitsu went in front lashing the bushes with his riding-whip. But when they got under the trees such showers shook down on them from the branches (for the woods were still wet with the recent rains) that Koremitsu was obliged to go and fetch his master’s umbrella, quoting as he held it aloft the old song about the dense forests of Miyagi-no, where ‘ the drippings from wet boughs are worse than rain.’ Even so, the ends of Genji’s trousers became dripping wet before he reached the house. It was by no means easy even in old days to distinguish which was supposed to be the front door. By now such architectural features as doors and lobbies had long ago become merged in the general dilapidation. Genji’s entry, though effected by a somewhat undignified scramble, had at any rate the advantage of being completely private and ‘unobserved. At last, just as she had always predicted, Genji had come back! But in the midst of her elation a sudden panic seized her. How could she meet him in
+Accordingly Koremitsu went in front lashing the bushes with his riding-whip. But when they got under the trees such showers shook down on them from the branches (for the woods were still wet with the recent rains) that
+Koremitsu was obliged to go and fetch his master’s umbrella, quoting as he held it aloft the old song about the dense forests of Miyagi-no, where ‘ the drippings from wet boughs are worse than rain.’ Even so, the ends of Genji’s trousers became dripping wet before he reached the house. It was by no means easy even in old days to distinguish which was supposed to be the front door. By now such architectural features as doors and lobbies had long ago become merged in the general dilapidation. Genji’s entry, though effected by a somewhat undignified scramble, had at any rate the advantage of being completely private and
+‘unobserved. At last, just as she had always predicted,
+Genji had come back! But in the midst of her elation a sudden panic seized her. How could she meet him in
 
 _the miserable dress that she was wearing ? All seemed lost,
 
@@ -3119,7 +3463,8 @@ forbear. . . .’ Sosaying he lifted one corner of the curtains _
 
 that surrounded her dais and peeped in. As in old days she was utterly overcome by confusion, and sat for some while unable to make any kind of rejoinder. At last,
 
-almost inaudibly, she murmured something about its being — ‘kind of him to have found his way . . . through all those ~
+almost inaudibly, she murmured something about its being —
+‘kind of him to have found his way . . . through all those ~
 
 wet bushes . . . such a scramble!’
 
@@ -3141,7 +3486,10 @@ There came into his mind the old song: ‘ The tree I planted spreads its boughs
 
 248 THE SACRED TREE
 
-you could confide your sorrows. But if for the moment I am the only one, make what use of me you can. You will find that, whatever my faults may be, as a listener I have much to recommend me.’
+you could confide your sorrows. But if for the moment
+I am the only one, make what use of me you can. You
+will find that, whatever my faults may be, as a listener
+I have much to recommend me.’
 
 The moon was now sinking. The main western door stood wide open, and as the covered gallery which had formerly run along that side of the house had now completely crumbled away, the moonlight streamed unimpeded into the room where they were sitting. Looking about him he recognized one after another the familiar fittings and ornaments. Not a thing was missing from its place. It was strange indeed to contrast the absolutely unchanged aspect of this corner of the house with the surrounding wreckage and desolation. He remembered the old story of the unfilial son who so much enjoyed pulling down the pagoda which his poor father had erected. The princess could not indeed prevent the outward fabric of her father’s palace from falling into decay ; but it was astonishing how little trace the passage of time had left upon the inner room in which he had once taken such pride.
 
@@ -3187,13 +3535,15 @@ pleasant streams were made to run in and out among the flower-beds. All this wor
 
 She lived for two years more in the old palace, at the end of which time she moved into the new Eastern Wing that Prince Genji had been building. He did not spend much time in her company, but she was well content merely to feel that they inhabited the same domain, and whenever he had occasion to visit that part of the house he would look in upon her for a few minutes, that she might not feel she was wholly neglected. Her aunt’s astonishment when in due time she returned to the Capital—Jiji’s delight at her mistress’s good fortune and shame at the thought that she had not held out a little longer in the princess’s service—all this remains yet to be told. I would indeed have been glad to carry my story a little further, but at this moment my head is aching and I am feeling very tired and depressed. Provided a favourable opportunity presents itself and I do not forget to, I promise I will tell you all about it on some future occasion.
 
-CHAPTER XVI A MEETING AT THE FRONTIER
+CHAPTER XVI
+A MEETING AT THE FRONTIER
 
 T will be remembered that the year after the old
 
 Emperor’s death Iyo no Suke! was sent as governor
 
-to a distant province and that his wife, the lady of the Broom-tree episode, was prevailed upon to accompany him. Vague rumours reached her concerning Genji’s banishment ; it was said that he was in disgrace and was living somewhere along the shores of Suma. Though obliged to feign indifference, she was indeed naturally very much distressed and longed to write to him. But though ‘the wind sometimes blew across the Tsukubane hills ’ 2 she dared not trust her secret to so fickle a breeze, and while she waited for some securer messenger the months and years went swiftly by. It had at one time seemed as though Genji’s banishment might last indefinitely, far longer in any case than Iyo no Suke’s short term of office. But in the end it so turned out that Genji had already been back in the Capital for a year when Iyo’s governorship expired.
+to a distant province and that his wife, the lady of the Broom-tree episode, was prevailed upon to accompany him. Vague rumours reached her concerning Genji’s banishment ; it was said that he was in disgrace and was living somewhere along the shores of Suma. Though obliged to feign indifference, she was indeed naturally very much distressed and longed to write to him. But though ‘the wind sometimes blew across the Tsukubane hills ’ 2 she dared not trust her secret to so fickle a breeze, and while she waited for some securer messenger the months and years went swiftly by. It had at one time seemed as though
+Genji’s banishment might last indefinitely, far longer in any case than Iyo no Suke’s short term of office. But in the end it so turned out that Genji had already been back in the Capital for a year when Iyo’s governorship expired.
 By an odd chance it happened that on the very day when the ex-governor and his party were to enter the Barrier at Osaka, Genji was to pass through this same barrier on his way to Ishiyama where he was to attend a service in the Temple of Kwannon. Ki no Kami and various other friends and relations of the ex-governor had come out from
 
 t Utsusemi’s husband. See vol. i, chapters 2 and 3.
@@ -3207,7 +3557,9 @@ eae vs oh te cal
 
 A MEETING AT THE FRONTIER 253
 
-the City to meet him, and from them the returning provincials learnt that Genji with a vast ceremonial procession would shortly be passing along their road. Iyo no Suke, wishing to reach the Barrier while things were still quiet, set out with his party long before daylight. But his wagons crowded with women and their luggage jolted along so slowly that when daylight came they were still trailing along the coast-road at Uchi-ide. News now came that Genji’s procession had crossed the Awata Road. Already his first outriders were in sight. So dense was even this vanguard of the great procession that to press past it was out of the question. Accordingly, at the foot of the Frontier Hill Iyo called a halt. The wagons were drawn up along the wayside, and the oxen released from the yoke were soon browsing here and there among the fir-trees.
+the City to meet him, and from them the returning provincials learnt that Genji with a vast ceremonial procession would shortly be passing along their road. Iyo no Suke, wishing to reach the Barrier while things were still quiet, set out with his party long before daylight. But his wagons crowded with women and their luggage jolted along so slowly that when daylight came they were still trailing along the coast-road at Uchi-ide. News now came that
+Genji’s procession had crossed the Awata Road. Already his first outriders were in sight. So dense was even this vanguard of the great procession that to press past it was out of the question. Accordingly, at the foot of the
+Frontier Hill Iyo called a halt. The wagons were drawn up along the wayside, and the oxen released from the yoke were soon browsing here and there among the fir-trees.
 Meanwhile the travellers sat in the shelter of a neighbouring copse, waiting for the procession to pass.
 
 Although this was but a portion of Iyo no Suke’s train, for he had sent some wagons on in advance while others were still to follow, it seemed a very large party ; no less than ten coaches, with such a blaze of shawls, scarves and gaily coloured favours protruding from their windows that they looked more like the coaches from which ladies of fashion view the departure of Vestals to Ise or Kamo than the workaday vehicles in which rustic persons are usually conveyed to the Capital.
@@ -3228,7 +3580,8 @@ It is not often that I go all the way to the Barrier to meet my friends!’ He s
 
 It was years since Utsusemi had spoken of Genji; yet she had never forgotten what had passed between them and it needed only these few words from him to renew all the misery in which her yearning for him had plunged her long ago.
 
-When Genji returned from Ishiyama, Utsusemi’s brother, the Captain of the Guard, came out towards the Barrier to meet him and made his excuses for having taken a day’s leave in honour of his sister’s return. As a boy he had been very good-looking and Genji had taken a great fancy to him. But despite the fact that he owed everything to Genji, without whose patronage he would never have been able to enter the Imperial Guard at all, still less to obtain promotion, no sooner had his master’s fortunes begun to decline than this young man, fearing to offend those in power, entered the service of his brother-in-law, the provincial governor. Genji, though he showed no resentment
+When Genji returned from Ishiyama, Utsusemi’s brother, the Captain of the Guard, came out towards the Barrier to meet him and made his excuses for having taken a day’s leave in honour of his sister’s return. As a boy he had been very good-looking and Genji had taken a great fancy to him. But despite the fact that he owed everything to
+Genji, without whose patronage he would never have been able to enter the Imperial Guard at all, still less to obtain promotion, no sooner had his master’s fortunes begun to decline than this young man, fearing to offend those in power, entered the service of his brother-in-law, the provincial governor. Genji, though he showed no resentment
 
 We
 e
@@ -3244,16 +3597,21 @@ Their old relations were never resumed ; but the Captain was still numbered amon
 Soon after this Genji sent for the Captain and gave him a letter to be taken to his sister. ‘So was this affair, which he thought had come to an end long ago, still dragging on after all these years?’ the young man asked himself as he carried the letter to Iyo no Suke’s house. ‘ Did not our meeting of the other day seem almost as though it had been arranged by Fate? Surely you too must have felt so.’ With the letter was the acrostic poem: ‘ Though on this lake-side Fate willed that we should meet, upon its tideless shore no love-shell? can we hope to find.’
 “How bitterly I envied the Guardian of the Pass,’3 he added.
 
-‘I hope you will send an answer,’ said the Captain, “He has got it into his head that I behaved badly to him some time ago. I should be very glad if I could get back on to the old terms with him. I do not myself see much point in correspondences of this kind; but when anyone writes to me sucha letter as I suppose this to be, I take care to write a civil answer. No one blames me for that ; and still less is a woman thought the worse of for showing
+‘I hope you will send an answer,’ said the Captain,
+“He has got it into his head that I behaved badly to him some time ago. I should be very glad if I could get back on to the old terms with him. I do not myself see much point in correspondences of this kind; but when anyone writes to me sucha letter as I suppose this to be, I take care to write a civil answer. No one blames me for that ; and still less is a woman thought the worse of for showing
 
-x Utsusemi’s brother; the ’ boy’ of vol. i, ch. 3. 2 Kai-nashi = ‘no shell’; but also ‘ no profit,’ 3 I.e. Iyo no Suke.
+x Utsusemi’s brother; the ’ boy’ of vol. i, ch. 3.
+2 Kai-nashi = ‘no shell’; but also ‘ no profit,’
+3 I.e. Iyo no Suke.
 
 250 THE SACRED TREE :
 
 that a little harmless flattery does not altogether displease her.”
 
 She was still the same shy, inexperienced girl of years ago; her brother’s tone profoundly shocked her and she had no intention of carrying on a flirtation for his benefit.
-But naturally enough she did feel flattered at the reception of such a note and in the end consented to reply. With her letter was an acrostic poem in which she said that the Barrier of Osaka had been no barrier to her tears, nor the Hill of Osaka a true hill of meeting.
+But naturally enough she did feel flattered at the reception of such a note and in the end consented to reply. With her letter was an acrostic poem in which she said that the
+Barrier of Osaka had been no barrier to her tears, nor the
+Hill of Osaka a true hill of meeting.
 
 She was connected in his mind with the most delightful and also perhaps the most painful moment in his life.
 
@@ -3274,15 +3632,22 @@ he would gladly have forgone the joys of Paradise that his ghost might linger on
 Thus, profoundly distrusting the intention of his sons and full of the blackest forebodings, he died at last after a bitter struggle against fate, and only when his will could no longer hold out against the encroachments of sickness and old age.
 
 For a while, with their father’s dying injunctions fresh in their ears, the step-sons treated her with at any rate superficial kindness ; but this soon wore off and she began to find her position in the house exceedingly unpleasant.
-This no doubt lay rather in the nature of the circumstances themselves than in any particular ill-will on the part of her guardians. But she felt herself to be the object of a deliberate persecution and her life became one continual succession of tears and lamentations. The only one of the brothers who seemed to have any sympathy with her was Ki no Kami: ‘ Please keep nothing back from me,’ he said. ‘My father was so anxious that I should help you and how can I, unless you entrust your secrets to me?’
+This no doubt lay rather in the nature of the circumstances themselves than in any particular ill-will on the part of her guardians. But she felt herself to be the object of a deliberate persecution and her life became one continual succession of tears and lamentations. The only one of the brothers who seemed to have any sympathy with her was
+Ki no Kami: ‘ Please keep nothing back from me,’ he said. ‘My father was so anxious that I should help you and how can I, unless you entrust your secrets to me?’
 Then he took to following her about. She remembered how amorous he had always been. Soon his intentions became perfectly apparent. She had suffered enough already in her life; why should she sit down and wait quietly for the fresh miseries which fate had now in store for her? Without a word to anybody she sent for her confessor and took the vows of anun. Her waiting-women and servants were naturally aghast at this sudden step.
 Ki no Kami took it as a personal affront. ‘She did it simply to spite me,’ he told people; ‘but she is young yet and will soon be wondering how on earth she is going to support such an existence for the rest of her life,’ —sagacity which did not impress his hearers quite as he intended.
 
 17
 
-CHAPTER XVII THE PICTURE COMPETITION
+CHAPTER XVII
+THE PICTURE COMPETITION
 
-T will be remembered that after Rokuj6’s death Genji — decided that her daughter Princess Akikonomu had best come and live with him till the time came for her Presentation at Court. At the last minute, however, he altered his mind, for such a step seemed too direct a provo-_ cation to Princess Akikonomu’s admirer, the young ex- — Emperor Suzaku. But though he did not remove her from her palace in the Sixth Ward he felt his responsibilities towards this unfortunate orphan very keenly and paid her many lengthy visits. He had now definitely arranged with Fujitsubo that Akikonomu was soon to enter the Emperor’s — Palace ; but he was careful not to betray in public any ‘ knowledge of this plan, and to the world at large he seemed merely to be giving the girl such general guidance and support as might be expected from a guardian and family friend. ‘ Suzaku was indeed bitterly disappointed at the intelligence that the Princess had been handed over to a mere infant — such as the present Emperor. He often thought of writing to her but at the same time dreaded the scandal which would ensue if his attachment became known. When however the day of Presentation at last arrived his caution - suddenly deserted him, and he sent to Akikonomu’s palace an assortment of the most costly and magnificent gifts which his treasury could supply—comb-boxes, scrap-boxes, cases for incense-jars ; all of the most exquisite workman-
+T will be remembered that after Rokuj6’s death Genji — decided that her daughter Princess Akikonomu had best come and live with him till the time came for her
+Presentation at Court. At the last minute, however, he altered his mind, for such a step seemed too direct a provo-_ cation to Princess Akikonomu’s admirer, the young ex- —
+Emperor Suzaku. But though he did not remove her from her palace in the Sixth Ward he felt his responsibilities towards this unfortunate orphan very keenly and paid her many lengthy visits. He had now definitely arranged with
+Fujitsubo that Akikonomu was soon to enter the Emperor’s —
+Palace ; but he was careful not to betray in public any ‘ knowledge of this plan, and to the world at large he seemed merely to be giving the girl such general guidance and support as might be expected from a guardian and family friend. ‘
+Suzaku was indeed bitterly disappointed at the intelligence that the Princess had been handed over to a mere infant — such as the present Emperor. He often thought of writing to her but at the same time dreaded the scandal which would ensue if his attachment became known. When however the day of Presentation at last arrived his caution - suddenly deserted him, and he sent to Akikonomu’s palace an assortment of the most costly and magnificent gifts which his treasury could supply—comb-boxes, scrap-boxes, cases for incense-jars ; all of the most exquisite workman-
 
 THE PICTURE COMPETITION 259
 
@@ -3295,7 +3660,8 @@ In the very centre of one petal was an inscription. Looking closer he read the p
 Who least would have it so,
 At Heaven’s command your exile to ordain ;
 
-To others, not to me who bade you go, You come again !
+To others, not to me who bade you go,
+You come again !
 
 Somehow or other, in cases of this kind, Genji could never help imagining what he himself would feel if he were in the same position. Supposing that he had fallen in love with some one all those years ago and that the beloved person had gone away immediately to some far-off place ; and suppose that he, instead of forgetting all about her as might have been expected, had waited patiently year after year and, when at last she returned, had been told that she was to be handed over to some one else—he saw on reflection that the situation was really very painful.
 Judging from his own experience he knew that Suzaku’s : The formula with which the Emperor despatches the Vestal of Ise.
@@ -3306,9 +3672,11 @@ complete lack of employment, now that he had resigned all his official duties, w
 Yes, he must indeed be passing through a period of terrible _ agitation! He was now extremely sorry that he had ever suggested the Presentation of the young Princess. He had indeed in the past good reason to resent his brother’s conduct towards him. But lately Suzaku had shown nothing but affability. . . . He stood for a long while lost in thought. It was all very perplexing. Turning at last to Akikonomu’s gentlewomen who were inspecting these magnificent presents, he asked whether their mistress had
 already composed her answering poem. ‘And surely a |
 letter must also have come with these things ?’” he added.
-There was indeed a letter and the gentlewomen had read it, but they very much doubted whether it was fit for Genji’s eyes and made no offer to produce it. The princess — herself was distressed by this exhibition of devotion on the part of one with whom she could no longer have any — dealings. What answer could she possibly contrive? But
+There was indeed a letter and the gentlewomen had read it, but they very much doubted whether it was fit for
+Genji’s eyes and made no offer to produce it. The princess — herself was distressed by this exhibition of devotion on the part of one with whom she could no longer have any — dealings. What answer could she possibly contrive? But
 
-her maids were pressing round her, insisting that it would — be intolerably rude to allow the messengers to depart without handing to them a word of thanks, and Genji was telling her that not to reply was out of the question ; a few words would suffice. No doubt they were right. She felt very much embarrassed by Suzaku’s attentions ; but she remembered distinctly how handsome, how distinguished he had seemed to her on that day of the farewell ceremony. There had been tears in his eyes, and though it all happened so many years ago she could recall as distinctly as if it were — yesterday the vague feelings of childish sympathy and admiration which her meeting with the young Emperor had aroused in her on that last morning when she went to the Palace for her Crowning. With these memories were blended others ; thoughts, for example, of her mother Lady
+her maids were pressing round her, insisting that it would — be intolerably rude to allow the messengers to depart without handing to them a word of thanks, and Genji was telling her that not to reply was out of the question ; a few words would suffice. No doubt they were right. She felt very much embarrassed by Suzaku’s attentions ; but she remembered distinctly how handsome, how distinguished he had seemed to her on that day of the farewell ceremony. There had been tears in his eyes, and though it all happened so many years ago she could recall as distinctly as if it were — yesterday the vague feelings of childish sympathy and admiration which her meeting with the young Emperor had aroused in her on that last morning when she went to the
+Palace for her Crowning. With these memories were blended others ; thoughts, for example, of her mother Lady
 
 THE PICTURE COMPETITION 261
 
@@ -3330,7 +3698,9 @@ Princess Akikonomu’s palace was famous for the unusual number of good-looking 
 
 impression. Were Rokujé alive, with what solicitude would she be watching over that day’s momentous proceedings, thought Genji, as he saw the procession arrive; and remembering her singular gifts and lively intelligence, he felt how great a loss she was not to himself only, but to the whole life of the Court. So rare indeed (as it now seemed to him) was her perfection both of mind and person that he seldom encountered among his acquaintance talent or accomplishment of any kind without immediately recalling how slender these attainments would seem if set beside those of Lady Rokujo.
 
-On the day of the Presentation Fujitsubo was at the Palace. When she told the Emperor that some one new was coming to see him, he listened very earnestly and attentively. He was an intelligent and lively child, very forward for his age. After telling him all about the princess, ‘So you see she is rather an important lady,’ Fujitsubo continued, ‘and when she comes this evening you must be very. polite to her and not play any of your
+On the day of the Presentation Fujitsubo was at the
+Palace. When she told the Emperor that some one new was coming to see him, he listened very earnestly and attentively. He was an intelligent and lively child, very forward for his age. After telling him all about the princess, ‘So you see she is rather an important lady,’
+Fujitsubo continued, ‘and when she comes this evening you must be very. polite to her and not play any of your
 
 tricks. ...’ The Emperor said nothing; but he thought
 
@@ -3339,12 +3709,17 @@ to himself that if the lady were indeed so grown up and so important, far from w
 THE PICTURE COMPETITION 263
 
 - felt that she was in some way which he did not understand
-a person of very great importance. In the evenings indeed he allowed the one to wait upon him as often as the other ; but when he wanted a partner in some game or some one to amuse him in the early part of the day, it was seldom Akikonomu for whom he sent.
+a person of very great importance. In the evenings indeed he allowed the one to wait upon him as often as the other ; but when he wanted a partner in some game or some one to amuse him in the early part of the day, it was seldom
+Akikonomu for whom he sent.
 
-T6 no Chij6 had presented his daughter at Court with the express intention that she should one day share the Throne. The presence of this formidable rival at the Palace could not fail to cause him considerable anxiety.
+T6 no Chij6 had presented his daughter at Court with
+the express intention that she should one day share the
+Throne. The presence of this formidable rival at the
+Palace could not fail to cause him considerable anxiety.
 
 The poem with which Princess Akikonomu had acknowledged the ex-Emperor’s gifts had but served to increase his agitation. He knew that he must now banish all thought of her from his mind; but it was hard indeed to do so.
-He was brooding now over his loss, when Genji arrived on a visit. They talked for a long while about many different matters, and in the course of this conversation mention was made of the ceremonies upon the occasion of Lady Akikonomu’s departure for Ise. This was a subject which they had often discussed before ; but now, as on previous occasions, the conversation terminated without Suzaku
+He was brooding now over his loss, when Genji arrived on a visit. They talked for a long while about many different matters, and in the course of this conversation mention was made of the ceremonies upon the occasion of Lady
+Akikonomu’s departure for Ise. This was a subject which they had often discussed before ; but now, as on previous occasions, the conversation terminated without Suzaku
 
 _ making the slightest allusion to the real reason why this topic so much interested him. Genji naturally did not betray his knowledge of the secret; but he was envious to know exactly how far this mysterious passion went, and he could not restrain himself from experimenting upon his brother with various anecdotes concerning the lady in question and her recent admission to the Emperor’s suite.
 It was apparent in a moment that Suzaku suffered acutely while these subjects were being discussed, and Genji, ashamed of his unkindness, hastily turned the conversation to other matters.
@@ -3359,11 +3734,13 @@ the knowledge which he must possess on the subject. She-
 
 was indeed evidently of a very melancholy, indolent disposition. If only she would sometimes forget herself, show a little of the impetuosity of youth, then in course of time he might hope for a moment to catch a glimpse of her as she really was! But while her gravity and reticence seemed to become every day more pronounced, all his dealings with her tended only to confirm his conviction that underneath all this reserve was concealed an interesting and admirable character.
 
-Now that all the Emperor’s time was divided between the two princesses of his retinue, Prince Hydbuky6 had given up all idea of presenting his second daughter at Court. Perhaps an opportunity would occur later on when the Emperor was of an age to perceive for himself that such a match was by no means to be despised. Meanwhile his favour seemed to be pretty equally divided between the two existing claimants. He was particularly interested
+Now that all the Emperor’s time was divided between the two princesses of his retinue, Prince Hydbuky6 had given up all idea of presenting his second daughter at
+Court. Perhaps an opportunity would occur later on when the Emperor was of an age to perceive for himself that such a match was by no means to be despised. Meanwhile his favour seemed to be pretty equally divided between the two existing claimants. He was particularly interested
 
 in pictures and had as a result of this taste himslf acquired.
 
-considerable skill. It happened that Lady Akikonomu painted very charmingly, and so soon as he discovered this the Emperor began constantly sending for her to paint pictures with him. Among the serving-women in the Palace he had always taken an interest in any who were said to be fond of pictures; and it was natural that
+considerable skill. It happened that Lady Akikonomu painted very charmingly, and so soon as he discovered this the Emperor began constantly sending for her to paint pictures with him. Among the serving-women in the
+Palace he had always taken an interest in any who were said to be fond of pictures; and it was natural that
 
 PP wspok di 6 pin AS a ae
 
@@ -3371,16 +3748,19 @@ THE PICTURE COMPETITION 265
 
 when he discovered painting to be the favourite occupation of the pretty princess he should become very much attached to her. Hers were not solemn pictures, but such clever, quick sketches ; so that just to watch her do them was an exciting game. And when, sitting so charmingly beside him on the divan, she paused and held her brush in the air for a moment wondering where to put the next stroke, she looked so daring that the little Emperor’s heart was completely captivated. Soon he was going to her rooms at all hours, and T6 no Chijo became seriously alarmed lest his own daughter should lose her primacy.
 But he was determined not to be outdone, and being of an extremely ingenious and resourceful nature he soon had a plan for putting an end to this menacing situation. He sent for all the most skilful painters in the land and under strict bond of secrecy set them to work upon a collection of pictures which was to be like nothing that had ever been seen before. They were to be illustrations to romances, which would be preferable to purely ingenious subjects, the significance being more easily grasped by a young mind and all the most interesting and exciting stories were chosen.
-In addition to these illustrations there was to be a set of ‘Months,’ a very attractive subject, with texts specially written for the occasion. In due time Princess Chijé! showed them to the Emperor, who was naturally very much interested and soon afterwards asked for them again, saying that he thought Princess Akikonomu would like to see them. At this Princess Chij6 began to make difficulties, and though His Majesty promised to show them to no one else and carry them with the greatest care straight to the other princess’s apartments, she refused to part with them.
+In addition to these illustrations there was to be a set of
+‘Months,’ a very attractive subject, with texts specially written for the occasion. In due time Princess Chijé! showed them to the Emperor, who was naturally very much interested and soon afterwards asked for them again, saying that he thought Princess Akikonomu would like to see them. At this Princess Chij6 began to make difficulties, and though His Majesty promised to show them to no one else and carry them with the greatest care straight to the other princess’s apartments, she refused to part with them.
 
 eS Chiijs’s daughter. Actually she is called Kdkiden, but this is a name of another character in the book, and as the use of it ;would lead to confusion, I have given her a name which links her to her father.
 
 266 THE SACRED TREE
 
-Genji heard of this and was amused to see that T6 no Chijé could still throw himself into these absurd conspiracies with the same childish excitement as in their young days. ‘I am very sorry,’ he said to the Emperor, ‘to hear that Princess Chiijé hides her pictures from you and will not let you take them away and study them at your ease. It~ seems, too, that she was quite cross and quarrelsome about it, which was most reprehensible. But I have some very nice pictures, painted a long while ago. I will send them to you.’
+Genji heard of this and was amused to see that T6 no Chijé could still throw himself into these absurd conspiracies with the same childish excitement as in their young days. ‘I am very sorry,’ he said to the Emperor, ‘to hear that
+Princess Chiijé hides her pictures from you and will not let you take them away and study them at your ease. It~ seems, too, that she was quite cross and quarrelsome about it, which was most reprehensible. But I have some very nice pictures, painted a long while ago. I will send them to you.’
 
 At the Nij6-in there were whole cupboards full of pictures both old and new. Taking Murasaki with him he now inspected their contents and together they went through the whole collection, putting on one side those which were most likely to appeal to modern taste. There were naturally many illustrations of the Everlasting Wrong? and the story of Wang Chao-chiin,? both of them very interesting and moving subjects, but unfortunately quite inappropriate to the present occasion. These therefore had to be excluded.
-But it occurred to Genji that his own sketches made during his sojourn at Suma and Akashi might be of interest, and sending for the box in which they were kept he took advantage of this occasion to go through them with Murasaki. Even some one seeing them without any knowledge of the circumstances under which they were painted would, if possessed of the slightest understanding of such matters, have at once been profoundly moved by these drawings. It may be imagined then with what emotion they were examined by one to whom each scene came as an answer to the questionings and anxieties of some evil dream from which it seemed there could be no awakening.
+But it occurred to Genji that his own sketches made during his sojourn at Suma and Akashi might be of interest, and sending for the box in which they were kept he took advantage of this occasion to go through them with
+Murasaki. Even some one seeing them without any knowledge of the circumstances under which they were painted would, if possessed of the slightest understanding of such matters, have at once been profoundly moved by these drawings. It may be imagined then with what emotion they were examined by one to whom each scene came as an answer to the questionings and anxieties of some evil dream from which it seemed there could be no awakening.
 
 * The story of Ming Huang and Yang Kuei-fei; a long poem by Po
 Chii-i.
@@ -3393,7 +3773,8 @@ She told him more of what she had suffered in those unforgettable days than she 
 - to look at pictures of the realms where fishers dwell, than
 stare at nothing, as I did all day long!’ Genji was deeply moved and with tears in his eyes he answered with the verse: ‘It was an evil time; yet never once in all those days was my heart sore as now when, hand in hand, we view the pictured past.’
 
-To one other person only had he shown them—the ex-Empress Fujitsubo. Going through the whole collection sketch by sketch, in order to choose out the best and also to give as good an idea as possible of the different estuaries and bays, he could not help wondering all the time how things were faring in the house of his host at Akashi.
+To one other person only had he shown them—the ex-
+Empress Fujitsubo. Going through the whole collection sketch by sketch, in order to choose out the best and also to give as good an idea as possible of the different estuaries and bays, he could not help wondering all the time how things were faring in the house of his host at Akashi.
 
 On hearing of the preparations that were taking place at the Nijo-in, TO no Chiij6 went through his pictures again and had them all fitted out with the most elegant ivoryrollers, backings and ribbons. It was about the tenth day of the third month. The weather was delightful, things were looking at their best and every one was in a good temper ; moreover it was a time at which no particular fétes or ceremonies occupied the Court, so that uninterrupted attention could be now given to those lighter pastimes in which the Emperor so much delighted, and whole days were spent unrolling painting after painting. The one ambition of every one at Court was to rout out and bring to the Palace some picture which should particularly catch the young Emperor’s fancy. Both Akikonomu’s partisans and those of Lady Chijé had brought forward vast numbers of scrolls. On the whole, illustrated romances proved to
 
@@ -3401,7 +3782,8 @@ On hearing of the preparations that were taking place at the Nijo-in, TO no Chii
 
 268 THE SACRED TREE
 
-beythe most popular. Akikonomu’s side was strongest in ancient works of well-established reputation ; while Lady Chiij6 patronized all the cleverest modern painters, so that her collection, representing as it did all that most appealed to the fashionable tastes of the moment, made at first sight a more dazzling impression. The Emperor’s own ladiesin-waiting were divided in opinion. Some of the most intelligent were on the side of the ancients ; others favoured the present day. But on the whole modern works tended to win their approval.
+beythe most popular. Akikonomu’s side was strongest in ancient works of well-established reputation ; while Lady
+Chiij6 patronized all the cleverest modern painters, so that her collection, representing as it did all that most appealed to the fashionable tastes of the moment, made at first sight a more dazzling impression. The Emperor’s own ladiesin-waiting were divided in opinion. Some of the most intelligent were on the side of the ancients ; others favoured the present day. But on the whole modern works tended to win their approval.
 
 It happened that Fujitsubo was paying one of her periodical visits to the Court, and having given a casual inspection to the exhibits of both parties she decided to
 
@@ -3419,7 +3801,8 @@ lated by Victor Dickins in Japanese Texts. See above, p. 15. ;
 ;
 THE PICTURE COMPETITION 269
 
-heroine was found, has in the course of ages become a little loose in the joints. But the character of Lady Kaguya herself, so free from all stain of worldly impurity, so nobly elevated both in thought and conduct, carries us back to the Age of the Gods, and if such a tale fails to win your applause, this can only be because it deals with matters far beyond the reach of your frivolous feminine comprehensions.’ To this the other side replied : ‘The Sky Land to which Lady Kaguya was removed is indeed beyond our comprehensions, and we venture to doubt whether any such place exists. But if we regard merely the mundane part of your story, we find that the heroine emanated from a bamboo joint. This gives to the story from the start an atmosphere of low life which we for our part consider very disagreeable. We are told that from the lady’s person there emanated a radiance which lit up every corner of her foster-father’s house. But these fireworks, if we remember aright, cut a very poor figure when submitted to the august light of his Majesty’s Palace. Moreover the episode of the fireproof ratskin ends very tamely, for after Abe no Oshi* had spent thousands’ of gold pieces in order to obtain it, no sooner was it put to the test than it disappeared in a blaze of flame. Still more lamentable was the failure of Prince Kuramochi! who, knowing that the journey to Fairyland was somewhat difficult, did not attempt to go there but had a branch of the Jewel Tree fabricated by his goldsmith ; a deception which was exposed at the first scratch.’
+heroine was found, has in the course of ages become a little loose in the joints. But the character of Lady Kaguya herself, so free from all stain of worldly impurity, so nobly elevated both in thought and conduct, carries us back to the Age of the Gods, and if such a tale fails to win your applause, this can only be because it deals with matters far beyond the reach of your frivolous feminine comprehensions.’ To this the other side replied : ‘The Sky Land to which Lady Kaguya was removed is indeed beyond our comprehensions, and we venture to doubt whether any such place exists. But if we regard merely the mundane part of your story, we find that the heroine emanated from a bamboo joint. This gives to the story from the start an atmosphere of low life which we for our part consider very disagreeable. We are told that from the lady’s person there emanated a radiance which lit up every corner of her foster-father’s house. But these fireworks, if we remember aright, cut a very poor figure when submitted to the august light of his Majesty’s Palace. Moreover the episode of the fireproof ratskin ends very tamely, for after
+Abe no Oshi* had spent thousands’ of gold pieces in order to obtain it, no sooner was it put to the test than it disappeared in a blaze of flame. Still more lamentable was the failure of Prince Kuramochi! who, knowing that the journey to Fairyland was somewhat difficult, did not attempt to go there but had a branch of the Jewel Tree fabricated by his goldsmith ; a deception which was exposed at the first scratch.’
 
 The picture was painted by Kose no Omi? and the text was in the hand of Ki no Tsurayki.3 It was on Kanya
 
@@ -3439,9 +3822,11 @@ both at the foreign Court? and in our own country, the marvellous talent which i
 
 The adventures of so dauntless a character, affording as
 
-they do a comparison between the manners of the Land Beyond the Sea and of our own Land of Sunrise, cannot fail to be of interest ; moreover the same contrast has been maintained in the style of the pictures as in the matter of the text.’
+they do a comparison between the manners of the Land
+Beyond the Sea and of our own Land of Sunrise, cannot fail to be of interest ; moreover the same contrast has been maintained in the style of the pictures as in the matter of the text.’
 
-It was painted on thick white paper such as poem-slips are made of, the outer cover was of blue paper and the roller of yellow jade. The artist was Tsunenori;3 the scribe, Ono no Michikaze,s—a combination that could hardly have been more dazzling in its fashionableness and modernity.
+It was painted on thick white paper such as poem-slips are made of, the outer cover was of blue paper and the roller of yellow jade. The artist was Tsunenori;3 the scribe,
+Ono no Michikaze,s—a combination that could hardly have been more dazzling in its fashionableness and modernity.
 Against such claims as these the partisans of the antique were quite unable to prevail and Lady Chijé’s side scored the overwhelming victory.
 
 In the next contest the Tales of Ise 5 were pitted against the story of Sho Sammi.® A long discussion ensued ; but
@@ -3462,7 +3847,9 @@ THE PICTURE COMPETITION 271
 
 here again the fact that Sh6 Sammi deals with persons in a comfortable and prosperous situation, presents scenes of Court life and shows the world as we know it to-day could not fail to render this work far more attractive to the majority of these young critics. An opposite opinion was voiced by Heinaishi, who recited the verse : ‘ Shall we leave the deep heart of Ise’s waters unexplored till time shall have effaced their secret, like a footprint that the tide washes from the shore?’ ‘Shall the fame of Narihira,’ ! she added, ‘ be eclipsed by modern tittle-tattle dressed up in the finery of a specious style?’ To this Daini no Naishi no Sukereplied with the verse : ‘ Upon the topmost regions of the sky? our hero’s heart is set; with scorn he views your shoals, upon which, heavy as a thousand watery fathoms, the ages rest.’
 
-‘Well,’ said Fujitsubo, ‘ambition such as that of Prince Hydye3 1s no doubt a very valuable quality; but I sincerely hope that admiration for him and his like will never cause us to let the fame of Captain Laigo4 sink into decay!’ And she recited the verse: ‘Has the old fisherman of Ise shore, like seaweed that the ebbing tide reveals, so long been flattered by the public eye, only to sink at last beneath the rising sea of scorn ?’
+‘Well,’ said Fujitsubo, ‘ambition such as that of
+Prince Hydye3 1s no doubt a very valuable quality; but I sincerely hope that admiration for him and his like will never cause us to let the fame of Captain
+Laigo4 sink into decay!’ And she recited the verse: ‘Has the old fisherman of Ise shore, like seaweed that the ebbing tide reveals, so long been flattered by the public eye, only to sink at last beneath the rising sea of scorn ?’
 
 These feminine discussions are capable of continuing, more or less at cross-purposes for an indefinite length of time. It would indeed be impossible to record all the arguments and counter-arguments that were expended over even one of these pictures. Moreover the younger and less considered of the gentlewomen present, though any one
 
@@ -3480,7 +3867,8 @@ Presently Genji arrived at the Palace and was greatly
 
 diverted by the spectacle of this disorderly and embittered
 
-combat. ‘If you will get up another competition,’ he said, ‘I will arrange for the Emperor to be present and will myself make the awards.’ In preparation for this event, which he had indeed been contemplating for some time, he made a further selection from the pictures which he eee recently put aside, and having done so he could not resist inserting among them the two scrolls of his sketches made at Suma and Akashi. T6 no Chij6 meanwhile, determined — not to be outdone, was straining every nerve in preparation for the new contest. It was indeed a moment in the history of our country when the whole energy of the nation seemed to be concentrated upon the search for the prettiest method of mounting paper-scrolls. In arranging the conditions of the contest Genji had said: ‘ My idea is that it should be confined to paintings already in existence; we do not want a lot of new work hurriedly executed for this special purpose... .’ But TO no Chijo could not resist the temptation to set some of his favourite masters to work,
+combat. ‘If you will get up another competition,’ he said,
+‘I will arrange for the Emperor to be present and will myself make the awards.’ In preparation for this event, which he had indeed been contemplating for some time, he made a further selection from the pictures which he eee recently put aside, and having done so he could not resist inserting among them the two scrolls of his sketches made at Suma and Akashi. T6 no Chij6 meanwhile, determined — not to be outdone, was straining every nerve in preparation for the new contest. It was indeed a moment in the history of our country when the whole energy of the nation seemed to be concentrated upon the search for the prettiest method of mounting paper-scrolls. In arranging the conditions of the contest Genji had said: ‘ My idea is that it should be confined to paintings already in existence; we do not want a lot of new work hurriedly executed for this special purpose... .’ But TO no Chijo could not resist the temptation to set some of his favourite masters to work,
 
 and improvising a little studio with a secret door he strove —
 
@@ -3494,15 +3882,18 @@ in his secluded apartments, heard the story and determined | ag
 
 to put his own collection at the service of Princess .
 
-Akikonomu. He had a series of ‘ Festivals All the Year Round,’ painted by various famous old masters; texts explaining these pictures had been added by no less a hand
+Akikonomu. He had a series of ‘ Festivals All the Year
+Round,’ painted by various famous old masters; texts explaining these pictures had been added by no less a hand
 
 THE PICTURE COMPETITION 273
 
-than that of the Emperor Daigo.t Why should he not order a series of paintings illustrating the principal events of his own reign? Among these subjects one would naturally be the crowning of the Vestal at the Daigoku Hall upon the day of her departure for Ise. He entrusted this scene to Kose no Kimmochi? and it may be imagined with what care and insistence he discussed every detail of a work so dear to his heart. It was encased in a delicately fretted box of aloes-wood. The pattern on the wrappings and decorations of the roll was a heart-shaped crest formed by leaves of the same tree. Nothing could have been more delightfully up-to-date. He sent it by the hand of the
+than that of the Emperor Daigo.t Why should he not order a series of paintings illustrating the principal events of his own reign? Among these subjects one would naturally be the crowning of the Vestal at the Daigoku Hall upon the day of her departure for Ise. He entrusted this scene to
+Kose no Kimmochi? and it may be imagined with what care and insistence he discussed every detail of a work so dear to his heart. It was encased in a delicately fretted box of aloes-wood. The pattern on the wrappings and decorations of the roll was a heart-shaped crest formed by leaves of the same tree. Nothing could have been more delightfully up-to-date. He sent it by the hand of the
 
 Captain of the Senior Bodyguard, who was one of his
 
-_ retainers. There was no message, save for a poem written on the picture just by where the Vestal was shown arriving in her litter at the Daigoku Hall: ‘ Though I no longer within the Circle of the Gods a place may take, yet unforgotten is the concourse which in those hours with bright Divinities I held.’
+_ retainers. There was no message, save for a poem written on the picture just by where the Vestal was shown arriving in her litter at the Daigoku Hall: ‘ Though I no longer within the Circle of the Gods a place may take, yet unforgotten is the concourse which in those hours with bright
+Divinities I held.’
 
 To return no answer would show too great a disrespect towards one who had once occupied the Throne, and though these attentions distressed her she broke off a piece of the ritual comb which he had fastened in her hair on that day long ago, and tying to it the verse ‘ Not yet forgotten is that high converse, and once again within the Precinct of the Gods oh were it but my lot to stray!’ she wrapped the broken comb in Chinese paper of deep colour and gave it to the messenger, whom she rewarded with many handsome presents. The ex-Emperor when he opened the
 
@@ -3517,9 +3908,11 @@ and calligrapher.
 
 274 THE SACRED TREE
 
-he was feeling somewhat bitterly against Prince Genji s but he realized that he had himself, in past days, deserved™ none too well at his brother’s hands. Most of the ex-_ Emperor’s pictures had belonged to his mother, the
+he was feeling somewhat bitterly against Prince Genji s but he realized that he had himself, in past days, deserved™ none too well at his brother’s hands. Most of the ex-_
+Emperor’s pictures had belonged to his mother, the
 Empress Kokiden; unfortunately a considerable part of |
-her collection had however come into the possession of Lady Chij6, who was her grand-daughter. 3
+her collection had however come into the possession of
+Lady Chij6, who was her grand-daughter. 3
 
 The ex-Emperor’s wife, Lady Oborozuki, was also extremely interested 1 in painting and had shown the utmost discrimination in forming her collection.
 
@@ -3535,7 +3928,8 @@ E
 THE PICTURE COMPETITION 275
 
 stands, the Emperor’s own ladies took up their places, some with Lady Chiij6’s supporters, some with the opposing side.
-At the summons of the herald Genji and T6 no Chij6 now appeared and with them Genji’s half-brother, Prince Sochi no Miya, who among the various arts which he cultivated was particularly fond of painting. He had received no official summons on this particular occasion, but had in the end yielded to Genji’s entreaties that he would come and help him in his difficult task. Prince Sochi was at once called to the Emperor’s side and appointed partumpire in the coming contest. An amazing collection of paintings had been assembled and assuredly the task of the judges was no light one. A great impression was made when Akikonomu’s side produced the famous series of ‘ Four Seasons ’ by noted masters of antiquity. Both the charming fancy displayed in the choice of episodes for illustration and the easy, flowing character of the brush-strokes rendered these works highly attractive; and the modern paintings on paper, being necessarily limited in size, sometimes, especially in landscape, made a certain impression of incompleteness. Yet the far greater richness both of brushwork and invention gave even to the more trivial of these modern works a liveliness which made them compare not unfavourably with the masterpieces of the past. Thus it was very difficult indeed to reach any decision, save that to-day, as.on the previous occasion, both sides had produced many works of absorbing interest.
+At the summons of the herald Genji and T6 no Chij6 now appeared and with them Genji’s half-brother, Prince Sochi no Miya, who among the various arts which he cultivated was particularly fond of painting. He had received no official summons on this particular occasion, but had in the end yielded to Genji’s entreaties that he would come and help him in his difficult task. Prince Sochi was at once called to the Emperor’s side and appointed partumpire in the coming contest. An amazing collection of paintings had been assembled and assuredly the task of the judges was no light one. A great impression was made when Akikonomu’s side produced the famous series of ‘ Four
+Seasons ’ by noted masters of antiquity. Both the charming fancy displayed in the choice of episodes for illustration and the easy, flowing character of the brush-strokes rendered these works highly attractive; and the modern paintings on paper, being necessarily limited in size, sometimes, especially in landscape, made a certain impression of incompleteness. Yet the far greater richness both of brushwork and invention gave even to the more trivial of these modern works a liveliness which made them compare not unfavourably with the masterpieces of the past. Thus it was very difficult indeed to reach any decision, save that to-day, as.on the previous occasion, both sides had produced many works of absorbing interest.
 
 The sliding-screen of the breakfast-room was now pushed aside and Lady Fujitsubo entered. Remembering how learned she was in these matters Genji felt somewhat shy, and contented himself henceforward as exhibit after exhibit was produced with an occasional comment or suggestion, discreetly thrown in only when some point of especial
 
@@ -3544,7 +3938,9 @@ The sliding-screen of the breakfast-room was now pushed aside and Lady Fujitsubo
 difficulty threatened an indefinite delay. The contest was —
 still undecided when night fell. |
 
-At last the moment arrived when there was only one more picture to show on each side. Amid intense excitement Princess Akikonomu’s side produced the roll containing Genji’s sketches at Suma. T6 no Chiijj6 was aghast. His daughter’s side too had reserved for their last stroke one of the most important works at their disposition; but against the prospect of so masterly a hand working at complete leisure and far from the distracting influences — which beset an artist in town, Lady Chij6’s supporters at once knew that they could not hope to prevail. An additional advantage was given to Genji’s paintings by — the pathos of the subject. That during those years of exile he had endured a cheerless and monotonous existence those present could well conjecture. But when they saw, so vividly presented, both the stern manner of his life and in some sort even the feelings which this rustic life had aroused in one used to every luxury and indulgence, they could not but be deeply moved, and there were many — (Prince Sochi no Miya among them) who could scarcely refrain from tears. Here were presented in the most vivid manner famous bays and shores of the Suma coast, so renowned in story yet to these city folk so utterly unknown and unimagined. The text was written in cursive Chinese characters, helped out here and there with a little native script, and unlike the business day-to-day journals that men generally keep it was varied by the insertion of an occasional poem or song. The spectators now clamoured only for more specimens of Genji’s handiwork, and it would have been impossible at that moment to interest them inanything else. It seemed to them as though all the interest and beauty of the many pictures which they had been examining had in some strange manner accumulated and
+At last the moment arrived when there was only one more picture to show on each side. Amid intense excitement Princess Akikonomu’s side produced the roll containing
+Genji’s sketches at Suma. T6 no Chiijj6 was aghast. His daughter’s side too had reserved for their last stroke one of the most important works at their disposition; but against the prospect of so masterly a hand working at complete leisure and far from the distracting influences — which beset an artist in town, Lady Chij6’s supporters at once knew that they could not hope to prevail. An additional advantage was given to Genji’s paintings by — the pathos of the subject. That during those years of exile he had endured a cheerless and monotonous existence those present could well conjecture. But when they saw, so vividly presented, both the stern manner of his life and in some sort even the feelings which this rustic life had aroused in one used to every luxury and indulgence, they could not but be deeply moved, and there were many —
+(Prince Sochi no Miya among them) who could scarcely refrain from tears. Here were presented in the most vivid manner famous bays and shores of the Suma coast, so renowned in story yet to these city folk so utterly unknown and unimagined. The text was written in cursive Chinese characters, helped out here and there with a little native script, and unlike the business day-to-day journals that men generally keep it was varied by the insertion of an occasional poem or song. The spectators now clamoured only for more specimens of Genji’s handiwork, and it would have been impossible at that moment to interest them inanything else. It seemed to them as though all the interest and beauty of the many pictures which they had been examining had in some strange manner accumulated and
 
 THE PICTURE COMPETITION 277
 
@@ -3561,7 +3957,8 @@ to His Majesty, I took advantage of this occasion to display
 
 them. But I fear that my action in using them for this ©
 
-competition will when reflected upon provoke very unfavourable comments. ...’ The conversation was carried on by Prince Sochi no Miya: ‘I know, of course,’ he said, ‘that mere industry will not carry one far in any art; his
+competition will when reflected upon provoke very unfavourable comments. ...’ The conversation was carried on by Prince Sochi no Miya: ‘I know, of course,’ he said,
+‘that mere industry will not carry one far in any art; his
 
 heart must be in the matter. But all the same there is — a great deal which can simply be learnt from masters ; so ~
 
@@ -3595,11 +3992,13 @@ THE PICTURE COMPETITION 279
 
 I remember that, in addition to this, you played reasonably well on the flute, guitar, and great zithern ; as indeed your father often mentioned with wonder. These talents of yours were well known at Court, and I for my part had heard that you occasionally amused yourself with brushes and paints. But I had always supposed that this was a mere pastime, and I confess that the masterpieces which you have exhibited before us to-day took me completely by surprise. I assure you that even the great ink-painters of antiquity would feel no small uneasiness should their works be set beside these sketches of yours. You are indeed a prodigy!’ He spoke rather thickly and indistinctly, for he was already a little bit fuddled with wine; and being for the same reason somewhat lachrymose, when mentioning his late father’s name he suddenly burst into tears.
 
-It was towards the end of the month and the late moon had at last risen. The rooms where they were assembled were still dark, but the sky outside was already aglow with dawn. The Keeper of Books and Instruments was asked to bring out the zitherns. To no Chijo took the wagon, which he played, if not so well as Genji, at any rate in a very distinguished manner. Sochi no Miya took the greatzithern and Genji the kin. The lute was played by Akikonomu’s gentlewoman Shéshéd no Mydbu. There was a certain courtier who had a genius for beating time ; he was now sent for and a most agreeable concert ensued.
+It was towards the end of the month and the late moon had at last risen. The rooms where they were assembled were still dark, but the sky outside was already aglow with dawn. The Keeper of Books and Instruments was asked to bring out the zitherns. To no Chijo took the wagon, which he played, if not so well as Genji, at any rate in a very distinguished manner. Sochi no Miya took the greatzithern and Genji the kin. The lute was played by
+Akikonomu’s gentlewoman Shéshéd no Mydbu. There was a certain courtier who had a genius for beating time ; he was now sent for and a most agreeable concert ensued.
 - Dawn was spreading fast. Colour began to come into the
 flowers, and the features of those sitting by became dimly discernible in the growing light. The birds were singing lustily ; a pleasant morning had begun.
 
-Presents were now distributed to the guests by Lady Fujitsubo on behalf of the Emperor ; Prince Sochi no Miya
+Presents were now distributed to the guests by Lady
+Fujitsubo on behalf of the Emperor ; Prince Sochi no Miya
 
 x Japanese zithern. 2 Chinese zithern.
 
@@ -3613,7 +4012,8 @@ which was a great comfort to those who had engineered:
 
 them.
 
-When Té no Chiij6 saw with what zest Genji supported his ward Princess Akikonomu even in such trifling matters as this contest he again became a little uneasy about Lady Chijé’s position. But observing the situation closely, he noted that the young Emperor, who certainly began by being very deeply attached to his little playmate, after the first excitement of recognizing this new companion with her interesting grown-up accomplishments had passed away, settled down again quite happily to his old love. For the present at any rate there was no need for anxiety.
+When Té no Chiij6 saw with what zest Genji supported his ward Princess Akikonomu even in such trifling matters as this contest he again became a little uneasy about Lady
+Chijé’s position. But observing the situation closely, he noted that the young Emperor, who certainly began by being very deeply attached to his little playmate, after the first excitement of recognizing this new companion with her interesting grown-up accomplishments had passed away, settled down again quite happily to his old love. For the present at any rate there was no need for anxiety.
 
 Genji had a strong presentiment the Court ceremony and festivals of the reign were destined to be taken as a model in future times. It was for this reason that even in the matter of private pastimes and receptions he took great pains that everything should be carried out in the most perfectly appropriate and pleasurable manner. Hence life at Court during this period became one long series of exquisitely adjusted pomps and festivities.
 
@@ -3627,10 +4027,13 @@ THE PICTURE COMPETITION 281
 
 in the world only to fall, after a very short time, into disaster and ignominy. With regard to himself he had felt since his exile that if the position in which he now found himself was beyond that to which he was properly entitled, this was only fate’s kind compensation for the indignities to which in his early life he had suddenly been exposed. But now the debt which fortune owed him was fully discharged and he could not believe that he was far _ from the brink of some fresh disaster. He would have liked to shut himself away in some retired corner and devote himself to meditations upon the life to come ; he did indeed choose a quiet site on a hill near the City and build a hermitage there, which he even went so far as to furnish with images and holy books. But so many questions arose concerning the education of his children and their future at Court, that there could be no question of his actually taking his vows, at any rate for some considerable time ; and what exactly he had in mind when he began building this hermitage it would be hard to say.
 
-CHAPTER XVIII THE WIND IN THE PINE-TREES
+CHAPTER XVIII
+THE WIND IN THE PINE-TREES
 
-HE new quarters which Genji had built to the east of his palace were now ready and the lady from the Village of Falling Flowers was duly installed there.
-The western wing and connecting galleries of the Nij6-in had been arranged in offices for the clerks whom he employed in his capacity as Grand Minister. In the eastern wing he intended to establish the Lady of Akashi. The women’s quarters at the back of the palace he enlarged considerably, making several sets of very agreeable and comfortable apartments ; these he destined for those ladies who having in the past received some mark of favour which, though fleeting, had generally been coupled with handsome promises, now looked to him for recognition and support. He kept the Grand Bedchamber of the Palace open, and though he lived chiefly in the new building, he continued to use the other from time to time and none of the necessary furniture was removed.
+HE new quarters which Genji had built to the east of his palace were now ready and the lady from the
+Village of Falling Flowers was duly installed there.
+The western wing and connecting galleries of the Nij6-in had been arranged in offices for the clerks whom he employed in his capacity as Grand Minister. In the eastern wing he intended to establish the Lady of Akashi. The women’s quarters at the back of the palace he enlarged considerably, making several sets of very agreeable and comfortable apartments ; these he destined for those ladies who having in the past received some mark of favour which, though fleeting, had generally been coupled with handsome promises, now looked to him for recognition and support. He kept the Grand
+Bedchamber of the Palace open, and though he lived chiefly in the new building, he continued to use the other from time to time and none of the necessary furniture was removed.
 He wrote frequently to Akashi and many times begged her to come up to the Capital. But she had heard so many stories of how others had suffered at his hands,—how he had again and again toyed with the affections not only of humble creatures such as herself, but of the greatest ladies in the land, only to cast them aside a few months later with the most callous indifference. Surely it would be foolish not to take warning? If this was his conduct towards persons of rank and influence, what sort of treatment could she, a friendless girl, expect ? What part could she hope to play save the humiliating one of a foil to the young princess
 
 THE WIND IN THE PINE-TREES 283
@@ -3639,13 +4042,15 @@ who was Genji’s lawful bride? Suppose she accepted his offer, suppose she let 
 
 But there were other considerations. Should she continue to bring up her baby daughter in this sequestered spot, how could the child ever hope to take its place among the princes and princesses of the Blood? Little as she trusted Genji, she must not cut off her child from all possibility of an ultimate transference to the Capital. Her parents too realized with dismay that her prospect at the City was none too bright; but on the whole they inclined towards a move.
 
-There was a certain estate near the Oi River! which her mother had inherited (it had belonged to Nakatsukasa no Miya, the mother’s paternal grandfather). Successive heirs failed to claim it and for two years the place had been falling into decay. A fresh plan had occurred to the old recluse and his wife. They summoned the caretaker of the place, a descendant of the man whom Nakatsukasa had originally left in charge and said to him: ‘ We had intended to quit the world forever and end our earthly days in this inaccessible retreat. But certain unexpected events in our family have made it necessary that we should again seek a residence within easy reach of the Capital. After our long absence from the Court we should feel utterly lost and bewildered were we to plunge straight into the bustle of the town, and it occurred to us that while we are looking for some quiet, old house to live in permanently, it might be a good thing to use this place at Oi which you have been looking after for us!’ ‘I am afraid you will be very
+There was a certain estate near the Oi River! which her mother had inherited (it had belonged to Nakatsukasa no
+Miya, the mother’s paternal grandfather). Successive heirs failed to claim it and for two years the place had been falling into decay. A fresh plan had occurred to the old recluse and his wife. They summoned the caretaker of the place, a descendant of the man whom Nakatsukasa had originally left in charge and said to him: ‘ We had intended to quit the world forever and end our earthly days in this inaccessible retreat. But certain unexpected events in our family have made it necessary that we should again seek a residence within easy reach of the Capital. After our long absence from the Court we should feel utterly lost and bewildered were we to plunge straight into the bustle of the town, and it occurred to us that while we are looking for some quiet, old house to live in permanently, it might be a good thing to use this place at Oi which you have been looking after for us!’ ‘I am afraid you will be very
 
 t Also called the Katsura River. Runs near Saga (to the east of KySto) where Genji was building his hermitage.
 
 284 THE SACRED TREE
 
-disappointed when youseeit,’ said theman. ‘For years past no one has been in possession and everything is tumbling to pieces. I have been making shift myself to live in a room which has indeed a kind of ceiling, but no roof! And since the spring they have been building this new hermitage for Prince Genji close by, and this has changed the whole character of the district. The place is crowded with workmen; for the hermitage, by what I can make out, is going to be a very grand affair. If what you are looking for is a quiet, unfrequented spot you will certainly be badly disappointed.’ His remarks had the opposite effect to that which he had intended. To learn that at Oi they would be living as it were under Genji’s very wing was an astonishing piece of news. He ordered the man to put the large repairs in hand at once; what wanted setting to rights indoors they could see to at leisure later on. This did not at all suit the caretaker. ‘If you want to know,’ he said sulkily, ‘I reckon this place belongs to me as much : as to anyone. I have been living there quietly all these years and this is the first I have heard of anybody putting in a claim to it. When I first took things in hand the pastures and rice-fields were all running to waste, and his lordship Mimbu no Tayi told me before he died that I could have them for my very own and do what I could with them as payment of certain sums which he then owed me.’
+disappointed when youseeit,’ said theman. ‘For years past no one has been in possession and everything is tumbling to pieces. I have been making shift myself to live in a room which has indeed a kind of ceiling, but no roof! And since the spring they have been building this new hermitage for
+Prince Genji close by, and this has changed the whole character of the district. The place is crowded with workmen; for the hermitage, by what I can make out, is going to be a very grand affair. If what you are looking for is a quiet, unfrequented spot you will certainly be badly disappointed.’ His remarks had the opposite effect to that which he had intended. To learn that at Oi they would be living as it were under Genji’s very wing was an astonishing piece of news. He ordered the man to put the large repairs in hand at once; what wanted setting to rights indoors they could see to at leisure later on. This did not at all suit the caretaker. ‘If you want to know,’ he said sulkily, ‘I reckon this place belongs to me as much : as to anyone. I have been living there quietly all these years and this is the first I have heard of anybody putting in a claim to it. When I first took things in hand the pastures and rice-fields were all running to waste, and his lordship Mimbu no Tayi told me before he died that I could have them for my very own and do what I could with them as payment of certain sums which he then owed me.’
 What he was really frightened of was that, if the family came into residence, they would lay claim to some of the
 live stock and grain that their land had produced. Hehad |
 suddenly grown very red in the face, his voice quivered with
@@ -3669,7 +4074,8 @@ but it is a long time since I attended to business matters of any kind and it mi
 Genji meanwhile had no notion of what was afoot and could not understand why, after all his entreaties, the Lady of Akashi still hung back. He did not at all like the idea of their child being brought up amid such uncivilized surroundings. Moreover, if the story afterwards became known, it would certainly seem as though he had been reluctant to acknowledge the child and had behaved with great heartlessness in making no proper provision for it or for the mother.
 
 But at last the house at Oi was ready and a letter came from Akashi describing how, with no idea that he was building in the district, they had suddenly remembered the existence of the place and were making plans for living there.
-He understood quite well the object of this move. The Lady of Akashi was determined that if their intercourse was to be resumed it must be in a place where she would not be subjected to a humiliating contact with her rivals. To avoid this she was evidently prepared to make every conceivable sacrifice. He was curious to know more about her future plan of retreat and sent Koremitsu, who was always employed in confidential missions of this kind, to investigate the place a little and let him know if there was anything he could do to assist the new-comers at Oi. Koremitsu reported that the house was in a very agreeable situation which somehow reminded one of the seaside. ‘It sounds
+He understood quite well the object of this move. The
+Lady of Akashi was determined that if their intercourse was to be resumed it must be in a place where she would not be subjected to a humiliating contact with her rivals. To avoid this she was evidently prepared to make every conceivable sacrifice. He was curious to know more about her future plan of retreat and sent Koremitsu, who was always employed in confidential missions of this kind, to investigate the place a little and let him know if there was anything he could do to assist the new-comers at Oi. Koremitsu reported that the house was in a very agreeable situation which somehow reminded one of the seaside. ‘It sounds
 
 286 | THE SACRED TREE
 
@@ -3683,7 +4089,9 @@ to live was right on the river, among the most delightful —
 
 pine-woods, and the unpretentious way in which it was planned, in one long building without galleries or side-wings, gave it rather the air of a farmhouse than of a gentleman’s mansion. As regards furniture Koremitsu told him what was most needed and he saw to it that these wants were supplied.
 
-A member of Genji’s personal servants now arrived at Akashi to assist the family in their removal. When she found herself actually faced with the prospect of leaving these shores and inlets, near which so great a part of her life had been spent, the Lady of Akashi was filled with consternation. The present plan was that her father should stay on at Akashi alone, and the idea of leaving him made her very unhappy. Looking back over the whole affair, with all its consequences, she was amazed to think that she had ever drifted into this miserable union, which had brought nothing but trouble and confusion upon herself and those for whom she cared. She found herself envying those whose fortune it had been never to cross this prince’s path. Her father, seeing the house full of the servants and retainers whom Genji had sent from the Capital, could not deny to himself that here indeed was the fulfilment of his every dream and prayer. He had secured his daughter’s future. But what about his own? How would his life be endurable without her? He brooded on this night and day, but never showed what was passing in his mind, save for saying once or twice to his wife: ‘ Do you think even if I went with you I should see much of the little girl?’ The mother was also much distressed. For
+A member of Genji’s personal servants now arrived at
+Akashi to assist the family in their removal. When she found herself actually faced with the prospect of leaving these shores and inlets, near which so great a part of her life had been spent, the Lady of Akashi was filled with consternation. The present plan was that her father should stay on at Akashi alone, and the idea of leaving him made her very unhappy. Looking back over the whole affair, with all its consequences, she was amazed to think that she had ever drifted into this miserable union, which had brought nothing but trouble and confusion upon herself and those for whom she cared. She found herself envying those whose fortune it had been never to cross this prince’s path. Her father, seeing the house full of the servants and retainers whom Genji had sent from the
+Capital, could not deny to himself that here indeed was the fulfilment of his every dream and prayer. He had secured his daughter’s future. But what about his own? How would his life be endurable without her? He brooded on this night and day, but never showed what was passing in his mind, save for saying once or twice to his wife: ‘ Do you think even if I went with you I should see much of the little girl?’ The mother was also much distressed. For
 
 « The Lady of Akashi’s child.
 
@@ -3708,7 +4116,8 @@ THE WIND IN THE PINE-TREES 289
 
 regard it as utterly impossible that he should venture away from his seaside retreat, and it was evident that he regarded the negotiation even of the short road down to the sea as the most venturesome and nerve-racking business.
 
-“When I first put worldly ambitions aside,’ said the old man, ‘and contented myself with a mere provincial post, I made up my mind that, come what might, you, my dear daughter, should not suffer from my having sacrificed my own prospects ; and how best, despite the remoteness of our home, to fit you for the station of life to which you properly belonged became my one thought and care. But my experience as Governor taught me much; I realized my incapacity for public affairs, and knew that if I returned to the City it would only be to play the wretched part of ex-Governor. My resources were much diminished and were I to set up house again at the Capital it would be on a very different scale from before. I knew that I should be regarded as a failure both in my private and public life, a disgrace to the memory of my father who occupied the highest station in the State ; moreover my acceptance of a provincial governorship had everywhere been regarded as the end of my career, and as for myself, I could not but think that it was indeed best it should be so. But you were now growing up and your future had to be thought of.
+“When I first put worldly ambitions aside,’ said the old man, ‘and contented myself with a mere provincial post,
+I made up my mind that, come what might, you, my dear daughter, should not suffer from my having sacrificed my own prospects ; and how best, despite the remoteness of our home, to fit you for the station of life to which you properly belonged became my one thought and care. But my experience as Governor taught me much; I realized my incapacity for public affairs, and knew that if I returned to the City it would only be to play the wretched part of ex-Governor. My resources were much diminished and were I to set up house again at the Capital it would be on a very different scale from before. I knew that I should be regarded as a failure both in my private and public life, a disgrace to the memory of my father who occupied the highest station in the State ; moreover my acceptance of a provincial governorship had everywhere been regarded as the end of my career, and as for myself, I could not but think that it was indeed best it should be so. But you were now growing up and your future had to be thought of.
 How could I allow you to waste your beauty in this far corner of the earth like a brocade that is never taken from the drawer? But no better prospect seemed to present itself, and in my despair I called upon Buddha and all the gods to help me. That, living as we did, any fresh acquaintances should ever be formed by us seemed out of the question. Yet all the time I believed that some strange chance would one day befall us. And what indeed could have been more utterly unforeseen than the circumstance which at last brought so distinguished a guest to our home ?
 
 19
@@ -3752,14 +4161,18 @@ the hour of the Dragon, and soon their ship, like that of the old poet’s story
 THE WIND IN THE PINE-TREES 291
 
 across the bay. The old priest stood gazing after it lost in a bewildered trance of grief from which it seemed as though he would never awake. The wind was fresh and favourable, and they arrived at the City punctually at the hour they had announced. Wishing to attract no notice they left their large baggage on board and travelled inland as quickly as possible. The house at Oi at once took their fancy and was, as Koremitsu had noticed, in some curious way very reminiscent of the seaside, so that they soon felt quite at home. The mother had known this place as a girl and moving recollections crowded to her mind at every turn.
-By Genji’s orders a covered gallery had been added to the house, which was a great improvement, and the course of the stream had also been very successfully altered. Much still remained to be done, but for the most part only such small jobs as could easily be finished off later on, when they had got things straight and settled in. On their arrival they found that entertainment had been prepared for them at Genji’s command by one of his confidential servants. He intended to come himself at the earliest opportunity, but many days passed before he could contrive an excuse for slipping away. The Lady of Akashi had made sure that he would be there to welcome her. She therefore spent the first days at Oi in the deepest depression, regretting her old home and quite at a loss how to occupy her time. At last she took out the zithern which Genji had given to her at Akashi. She was feeling at the moment particularly desperate, and as she had the part of the house where she was sitting entirely to herself she gave vent to her feelings in a somewhat wild improvisation, which soon startled her mother from the couch where she was lying and brought her to the player’s side. With the music of the zithern was blended the sighing of the wind in the great pine-woods that lay behind the house. ‘An altered and a lonely
+By Genji’s orders a covered gallery had been added to the house, which was a great improvement, and the course of the stream had also been very successfully altered. Much still remained to be done, but for the most part only such small jobs as could easily be finished off later on, when they had got things straight and settled in. On their arrival they found that entertainment had been prepared for them at Genji’s command by one of his confidential servants. He intended to come himself at the earliest opportunity, but many days passed before he could contrive an excuse for slipping away. The Lady of Akashi had made sure that he would be there to welcome her. She therefore spent the first days at Oi in the deepest depression, regretting her old home and quite at a loss how to occupy her time. At last she took out the zithern which Genji had given to her at
+Akashi. She was feeling at the moment particularly desperate, and as she had the part of the house where she was sitting entirely to herself she gave vent to her feelings in a somewhat wild improvisation, which soon startled her mother from the couch where she was lying and brought her to the player’s side. With the music of the zithern was blended the sighing of the wind in the great pine-woods that lay behind the house. ‘An altered and a lonely
 
 292 THE SACRED TREE
 
 woman to this my native village I return. But still unchanged the wind blows music through the trees.’ So the mother sang, and the daughter: ‘ Far off is now the dear companion of my happier days, and none is here who comprehends the broken language of my lute.’
 
-While things were going thus dismally at Oi, Genji was feeling very uneasy. To have established the people from Akashi so close to the Capital and then neglect them entirely was indeed a monstrous way to behave; but circumstances made it very difficult for him to escape unobserved. He had not said anything to Murasaki about the move to Oi, but such things have a way of getting round, and he decided that it would be better not to explain his absence in a note.
-He therefore wrote to her one morning as follows: ‘ There are various matters at Katsura! which I ought to have looked into a long while ago; but I did not at all want the bother of going there and have kept on putting it off. Some people whom I promised to visit have settled near by and I am afraid I shall have to go and see them too. Then I ought to go over to my hermitage at Saga and see the Buddha there before it is painted. So I am afraid I shall have to be away for two or three days.’
+While things were going thus dismally at Oi, Genji was feeling very uneasy. To have established the people from
+Akashi so close to the Capital and then neglect them entirely was indeed a monstrous way to behave; but circumstances made it very difficult for him to escape unobserved. He had not said anything to Murasaki about the move to Oi, but such things have a way of getting round, and he decided that it would be better not to explain his absence in a note.
+He therefore wrote to her one morning as follows: ‘ There are various matters at Katsura! which I ought to have looked into a long while ago; but I did not at all want the bother of going there and have kept on putting it off. Some people whom I promised to visit have settled near by and
+I am afraid I shall have to go and see them too. Then I ought to go over to my hermitage at Saga and see the
+Buddha there before it is painted. So I am afraid I shall have to be away for two or three days.’
 
 Some faint echo of the business at Oi had reached her, but in a very garbled form. She heard that Genji was hurriedly building a large new mansion on his estate at Katsura.
 This was of course quite untrue. Murasaki at once con-
@@ -3790,7 +4203,8 @@ Wreathed in smiles she hobbled away from the room. ‘A
 
 ;
 
--; ” ‘ we a
+-; ”
+‘ we a
 
 vue
 
@@ -3798,7 +4212,8 @@ THE WIND IN THE PINE-TREES 205
 
 little later she was watching him standing in his shirtsleeves instructing the workmen how to utilize the little spring of water that issued near the gallery of the eastern wing. He had no idea that he was being watched, till happening to come across a tray for flower-offerings and other religious gear lying about the house, he suddenly thought of the pious old lady and said to his corspanion :
 “By the way, did your mother come with you? I had quite forgotten she might be here or I should not be going about the house dressed in this fashion.’ He sent for his cloak and going up to the curtain-of-state behind which he was told the old lady would probably be sitting, he said in a gentle tone: ‘ Madam, I have come to thank you ; for it is your doing that the little girl thrives so well. Your prayers and devotions it is that have lightened the load of her kayma and caused her to grow up so fine and healthy a child. JI know well enough what it must have cost you to leave the house which had become your sanctuary and mingle once more with the follies of this transitory world.
-I know too what anxiety you must be in, concerning the husband whom you have left. . . . For this and much else, Madam, I have come to thank you... .’ ‘ That youshould guess how dear it cost me to come back to the turmoil of the world, and that in these kind words you should tell me my exertions have not been made in vain, is in itself sufficient reward for all that I have endured, and justifies a life drawn out beyond the allotted span.’ So the pious old lady spoke and then continued, weeping: ‘I have been in great anxiety concerning this ‘ twin-leaved pine,’ ! and while we dwelt under the shadow of those wild cliffs I scarce dared hope that it would at last find room to spread and grow.
+I know too what anxiety you must be in, concerning the husband whom you have left. . . . For this and much else,
+Madam, I have come to thank you... .’ ‘ That youshould guess how dear it cost me to come back to the turmoil of the world, and that in these kind words you should tell me my exertions have not been made in vain, is in itself sufficient reward for all that I have endured, and justifies a life drawn out beyond the allotted span.’ So the pious old lady spoke and then continued, weeping: ‘I have been in great anxiety concerning this ‘ twin-leaved pine,’ ! and while we dwelt under the shadow of those wild cliffs I scarce dared hope that it would at last find room to spread and grow.
 But now I pray more confidently,—though still afraid that from. roots? so lowly no valiant stem can ever spines
 
 « Two-year-old child.
@@ -3809,7 +4224,8 @@ But now I pray more confidently,—though still afraid that from. roots? so lowl
 There was in her speech and bearing a courtly dignity which pleased him, and he led her on to talk of the time when her grandfather, the old Prince, was living at the house. While she spoke the sound of running water reached them. It came from the buried spring near the eastern wall of the house; the workmen had just finished clearing it.
 It seemed like the voice of one suddenly aroused from lethargy by the mention of old familiar names. ‘I, that was mistress here, scarce know the way from room to room ; only this crystal spring remembers still and meditates the ancient secrets of the house.” She murmured this poem softly to herself and did not know that he had heard what she said. But it had not escaped him; indeed, he thought it by no means lacking in beauty and power of expression.
 
-As he stood looking down at her, full of interest and compassion, the aged lady thought him more beautiful than anything she could have ever dreamed would exist in the world. He now drove over to his hermitage at Saga and arranged for the Reading of the Samantabhadra Siitra and the meditations on Amitabha and Shakyamuni to take place every month on the fourteenth, fifteenth and last days respectively, together with other rituals for which he now made the final arrangements. The decoration of the Buddha Hall and the provision of the necessary altars and furniture was then discussed and various duties assigned to those in charge of the place. He returned to Oi by moonlight. It was strangely like those nights of old when he used to visit her at the house on the hill. It seemed natural enough that, as in those days, she should bring out a zithern (it was indeed his own, which he had given her), and soon, stirred by his presence and the beauty of the night, she began to finger the instrument. He noticed at once that true to her promise she had not altered the tuning since that last night at Akashi, and it seemed as though all
+As he stood looking down at her, full of interest and compassion, the aged lady thought him more beautiful than anything she could have ever dreamed would exist in the world. He now drove over to his hermitage at Saga and arranged for the Reading of the Samantabhadra Siitra and the meditations on Amitabha and Shakyamuni to take place every month on the fourteenth, fifteenth and last days respectively, together with other rituals for which he now made the final arrangements. The decoration of the
+Buddha Hall and the provision of the necessary altars and furniture was then discussed and various duties assigned to those in charge of the place. He returned to Oi by moonlight. It was strangely like those nights of old when he used to visit her at the house on the hill. It seemed natural enough that, as in those days, she should bring out a zithern (it was indeed his own, which he had given her), and soon, stirred by his presence and the beauty of the night, she began to finger the instrument. He noticed at once that true to her promise she had not altered the tuning since that last night at Akashi, and it seemed as though all
 
 THE WIND IN THE PINE-TREES 297
 
@@ -3821,10 +4237,12 @@ While he was being dressed, Genji said petulantly: ‘ This is intolerable. If I
 
 298 THE SACRED TREE
 
-And with a mob of visitors pressing round him he was swept away to his carriage. At a window by which they had to pass, stationed there as though by accident, was the child’s nurse with the infant in her arms. Stroking its face tenderly as he passed, Genji said to her: ‘I should have been sorry not to see this child. But it has all been so hurried. . . . Better than nothing perhaps.... But “your village is so far away’’’1... ‘We shall expect rather more from your Highness than we did in the old days when we really were a long way off,’ the nurse replied.
+And with a mob of visitors pressing round him he was swept away to his carriage. At a window by which they had to pass, stationed there as though by accident, was the child’s nurse with the infant in her arms. Stroking its face tenderly as he passed, Genji said to her: ‘I should have been sorry not to see this child. But it has all been so hurried. . . . Better than nothing perhaps.... But
+“your village is so far away’’’1... ‘We shall expect rather more from your Highness than we did in the old days when we really were a long way off,’ the nurse replied.
 The little princess stretched out her hand as though trying to hold him back. Pausing for a while he turned and said :
 “Tt is terrible to have such a sentimental disposition as mine. I cannot bear to part from those I am fond of even if it be only for a single day. But where is your mistress ?
-Why did not she too come to bid me good-bye? Tell her that it is barbarous. ...’ The nurse smiled and withdrawing into the house delivered the message. But so far from being unconcerned at his departure, the Lady of Akashi was so much agitated that she had sunk helpless upon her bed, and it was some while before she could muster enough strength to rise. At last, after Genji, not knowing what was amiss, had in his heart passed severe censure upon her coyness, she arrived in the front-room supported by her ladies and sank into a seat where, though she was partly hidden by a curtain, he got a fair view of her face. Such delicacy of feature, such distinction, such grace would not he thought have done discredit to an Emperor’s daughter.
+Why did not she too come to bid me good-bye? Tell her that it is barbarous. ...’ The nurse smiled and withdrawing into the house delivered the message. But so far from being unconcerned at his departure, the Lady of
+Akashi was so much agitated that she had sunk helpless upon her bed, and it was some while before she could muster enough strength to rise. At last, after Genji, not knowing what was amiss, had in his heart passed severe censure upon her coyness, she arrived in the front-room supported by her ladies and sank into a seat where, though she was partly hidden by a curtain, he got a fair view of her face. Such delicacy of feature, such distinction, such grace would not he thought have done discredit to an Emperor’s daughter.
 He went up to the window, pulled aside the curtain and whispered a few words of farewell. Then he hastened to rejoin his companions; but looking back for an instant over his shoulder he saw that, though all this time she had
 
 * Quoting the old song : ‘ Your.village is so far away that I must go back
@@ -3840,7 +4258,9 @@ exile and wished to discover whether she still had a liking for him. He therefor
 
 300 THE SACRED TREE
 
-pine-tree ” ! remembered me, and it is good news indeed to hear that by you at least . . .’ She could not have been wider of the mark !2 He was now very sorry that he had in old days so scrupulously avoided all reference to this attachment. He would have explained himself further, but Genji was waiting ; and calling out with an assumed cheerfulness ‘ Let us talk of this another time,’ he hastened to rejoin his master. Already the outriders were clearing intruders from the road and amid great clatter and bustle the procession started on its way. Two officious gentlemen, the Captain of the Guard and a certain Hyoye no Kami, rode at the back of Genji’s coach. ‘I object to being tracked down like this,’ said Genji wearily, ‘when I go to pay a quiet visit to private friends.’ ‘ The moonlight was so exquisite last night,’ they said in self-defence, ‘ that we could not bear having been left behind, and this morning we groped our way through the early mist to find you. The maple-leaves in the Capital are not yet quite at their best ; but in the open country the colours are marvellous. We should have been here sooner, had we not become involved in a hawking party that one of the chamberlains has got up.” ‘I must go back to Katsura first,’ said Genji; and accordingly the party set out in that direction. It was no easy matter on the spur of the moment to provide entertainment for so large a number of persons. However, the cormorant-fishers who ply their trade on the Katsura river were hastily sent for, and promised to secure food enough for the whole party. Their strange, clipped talk reminded Genji of the fishermen at Suma and greatly diverted him.
+pine-tree ” ! remembered me, and it is good news indeed to hear that by you at least . . .’ She could not have been wider of the mark !2 He was now very sorry that he had in old days so scrupulously avoided all reference to this attachment. He would have explained himself further, but
+Genji was waiting ; and calling out with an assumed cheerfulness ‘ Let us talk of this another time,’ he hastened to rejoin his master. Already the outriders were clearing intruders from the road and amid great clatter and bustle the procession started on its way. Two officious gentlemen, the Captain of the Guard and a certain Hyoye no Kami, rode at the back of Genji’s coach. ‘I object to being tracked down like this,’ said Genji wearily, ‘when I go to pay a quiet visit to private friends.’ ‘ The moonlight was so exquisite last night,’ they said in self-defence, ‘ that we could not bear having been left behind, and this morning we groped our way through the early mist to find you. The maple-leaves in the Capital are not yet quite at their best ; but in the open country the colours are marvellous. We should have been here sooner, had we not become involved in a hawking party that one of the chamberlains has got up.” ‘I must go back to Katsura first,’ said Genji; and accordingly the party set out in that direction. It was no easy matter on the spur of the moment to provide entertainment for so large a number of persons. However, the cormorant-fishers who ply their trade on the Katsura river were hastily sent for, and promised to secure food enough for the whole party. Their strange, clipped talk reminded
+Genji of the fishermen at Suma and greatly diverted him.
 The falconers, who had decided to camp in the open country, sent a present of small snipe, each bird tied to a bunch of sedge-leaves. They played at the game 3 of floating wine-
 
 1 Allusion to an old poem.
@@ -3851,7 +4271,8 @@ The falconers, who had decided to camp in the open country, sent a present of sm
 
 THE WIND IN THE PINE-TREES 301
 
-cups down the stream. So many times were the cups set afloat and so steep were the banks of the stream that the game proved somewhat dangerous. But the wine made them reckless and they were still shouting out their couplets long after it grew dark. At last the moon rose and it was time for the music to begin. The most skilful performers on zithern, lute, wagon, and various wind instruments were called upon and were soon playing such tunes as were best suited to the place and hour. A gentle breeze blew down the stream blending its whisperings with the music of pipe and string. Higher and higher the moon rose above them ; never had night been so radiant and still. It was already very late when a band of four or five courtiers made their appearance. They had come straight from the Palace where the Emperor had been giving a concert. ‘ This is the first of the Six Fast Days,’ His Majesty had suddenly exclaimed. ‘I expected that Genji would be here. What has become of him?’ Some one then informed His Majesty of Genji’s present whereabouts and messengers were at once despatched to Katsura bearing a letter in which the Emperor declared himself envious of the pleasant excursion in which his Minister had found time to indulge. With this letter was the poem: ‘ How pleasantly the shadow of the laurel-tree must fall upon the waters in the village beyond the stream!’1! Genji answered with due humility and respect. The messengers found this moonlight concert even more agreeable than the one which they had left and had soon settled down to drink and listen for the second time that night. When at last they rose it was proper that they should not be sent away empty-handed. As there was nothing here to give to them Genji sent a note to Oi: ‘ Have you anything that would do to give to some messengers from the Court ?’ After looking round for a little they sent
+cups down the stream. So many times were the cups set afloat and so steep were the banks of the stream that the game proved somewhat dangerous. But the wine made them reckless and they were still shouting out their couplets long after it grew dark. At last the moon rose and it was time for the music to begin. The most skilful performers on zithern, lute, wagon, and various wind instruments were called upon and were soon playing such tunes as were best suited to the place and hour. A gentle breeze blew down the stream blending its whisperings with the music of pipe and string. Higher and higher the moon rose above them ; never had night been so radiant and still. It was already very late when a band of four or five courtiers made their appearance. They had come straight from the Palace where the Emperor had been giving a concert. ‘ This is the first of the Six Fast Days,’ His Majesty had suddenly exclaimed. ‘I expected that Genji would be here. What has become of him?’ Some one then informed His Majesty of Genji’s present whereabouts and messengers were at once despatched to Katsura bearing a letter in which the
+Emperor declared himself envious of the pleasant excursion in which his Minister had found time to indulge. With this letter was the poem: ‘ How pleasantly the shadow of the laurel-tree must fall upon the waters in the village beyond the stream!’1! Genji answered with due humility and respect. The messengers found this moonlight concert even more agreeable than the one which they had left and had soon settled down to drink and listen for the second time that night. When at last they rose it was proper that they should not be sent away empty-handed. As there was nothing here to give to them Genji sent a note to Oi: ‘ Have you anything that would do to give to some messengers from the Court ?’ After looking round for a little they sent
 
 « Many puns. Katsura = ‘laurel.’ Also, a katsura-tree was supposed to grow in the moon.
 
@@ -3864,7 +4285,8 @@ The rishi’s axe must by now have blossomed, aye, and withered too. Why not one
 
 They set out for the Capital, each wearing on his head the bright-coloured scarf with which, according to his rank and station, he had been presented the night before and with these gay patches that bobbed up here and there in the morning mist blended the colours of the flowers in the gardens through which they passed.
 
-There was with them a certain member of the Night Watch famous for his singing of ancient ballads, and to cheer the company he now sang with great spirit the ballad ‘Ho, my pony’; whereupon his companions doffed their scarves and wound them round the singer’s head.
+There was with them a certain member of the Night
+Watch famous for his singing of ancient ballads, and to cheer the company he now sang with great spirit the ballad ‘Ho, my pony’; whereupon his companions doffed their scarves and wound them round the singer’s head.
 The wind fluttered through the many-coloured ends that dangled about his shoulders, weaving as gay a brocade as that with which the storms of autumn carpet a forest floor.
 
 The news of his swift return or at least some faint echo of it reached the Lady of Akashi in her chamber, making her feel more than ever desolate. To Genji it suddenly occurred that he had never written the customary! letter. Other things had indeed been occupying his attention; but he wished he had remembered.
@@ -3878,7 +4300,8 @@ THE WIND IN THE PINE-TREES 303
 and then went to tell Murasaki about his country visit. ‘I amf'very sorry that I was away longer than I led you to expect,’ he said ; ‘ those wretched fellows hounded me down and, try as I might, I could not get rid of them. I am very tired this morning. I think, if you will excuse me, I must get some more sleep,’ and so saying he retired to his own room. When they met later he saw that things were not going well, but for a time pretended not to notice. At last she became so tiresome that he said somewhat sharply : ‘ This is ridiculous.’ You know quite well that there can never be any comparison between her position and yours.
 Surely you had better drop this absurd affectation and make the best of me now I am here.’
 
-He had promised to be at the Palace before nightfall, and now rose to go. But before he left the room she saw him go into a corner and scribble a hasty note. She guessed at once to whom it was addressed. What a long ‘time it was taking! He seemed to have a great deal to say. Her women saw him giving it to a messenger with many whispered instructions and they were duly indignant.
+He had promised to be at the Palace before nightfall, and now rose to go. But before he left the room she saw him go into a corner and scribble a hasty note. She guessed at once to whom it was addressed. What a long
+‘time it was taking! He seemed to have a great deal to say. Her women saw him giving it to a messenger with many whispered instructions and they were duly indignant.
 
 He was supposed to be on duty all night at the Palace.
 But he was impatient to put matters right, and though it was very late indeed before he could get away he hurried back to Murasaki at the first opportunity of escape. While he was with her, the messenger returned from Oi with an answer in his hand. Genji read it without any attempt at concealment, and finding it to be of the most harmless description, he handed it to her saying: ‘ Please tear it up when you have read it, and do not leave the pieces lying about ; pieces make such a bad impression! In my position one has to be so careful.’
@@ -3889,7 +4312,8 @@ For a long while he sat gazing into the lamp and did not speak a word.
 304 . THE SACRED TREE
 
 The letter which he had handed to Murasaki was spread open before her; but she was not reading it. ‘I am sure you have been peeping,’ he said at last. ‘That way of reading letters is very tiring,’ and he smiled at her with such evident affection that the tears welled to her eyes.
-“There is something I want to talk to you about,’ he said, bending over her; ‘I have seen the little girl and, as a matter of fact, taken a great fancy to her. I naturally want to do as well for her as I can, but under the circumstances that is far from easy, and I am rather worried about it. I want you to think about the matter a little, and see if you cannot help me. What can be done? For example, would you be willing to have her here and bring her up as your own child? She is almost three years old, and at that age they are so pretty and innocent that it is very hard indeed to harden one’s heart against them. It is getting to be time that she came out of her long clothes. Would you be very much upset if I asked you to take charge of the ceremony ?’! ‘I was cross just now,’ she said; ‘ but I knew you were thinking all the while about other things, and there seemed to be no use in pretending we were friends if we were not. I should love to look after the little girl.
+“There is something I want to talk to you about,’ he said, bending over her; ‘I have seen the little girl and, as a matter of fact, taken a great fancy to her. I naturally want to do as well for her as I can, but under the circumstances that is far from easy, and I am rather worried about it. I want you to think about the matter a little, and see if you cannot help me. What can be done? For example, would you be willing to have her here and bring her up as your own child? She is almost three years old, and at that age they are so pretty and innocent that it is very hard indeed to harden one’s heart against them. It is getting to be time that she came out of her long clothes. Would you be very much upset if I asked you to take charge of the ceremony ?’! ‘I was cross just now,’ she said; ‘ but
+I knew you were thinking all the while about other things, and there seemed to be no use in pretending we were friends if we were not. I should love to look after the little girl.
 She is just the age I like best.’ She laughed with joy at the thought of having such a creature in her arms, for she was passionately fond of children. Should he try to secure the child? Genji was still very doubtful. Visits to Oi were very difficult to arrange, and he seldom contrived to get there except on the two days in each month when he went over to hear the service at his chapel near Saga.
 
 Thus though the Lady of Akashi fared considerably better than the Weaving Lady? in the story and though her expectations were of the most moderate description, it would have been strange had these hurried visits contented her.

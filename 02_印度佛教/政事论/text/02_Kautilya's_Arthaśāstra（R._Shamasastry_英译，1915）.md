@@ -40,7 +40,8 @@ dubious. ways the fonty
 Sash
 \enw | Shs
 
-Likewise what Bipa, the author of the Kidambar Bar sadenting oasignos ol Kentinasonin rer
+Likewise what Bipa, the author of the Kidambar
+Bar sadenting oasignos ol Kentinasonin rer
 
 Cnt tet
 
@@ -74,7 +75,8 @@ f in the Introduction to his work :— |
 
 —
 
-Tat WAT aeqidtiia, SST aroearsiie, SAAT Teewysarstia,
+Tat WAT aeqidtiia, SST aroearsiie,
+SAAT Teewysarstia,
 
 “Then the Dharmagdetras are those of Mann
 
@@ -91,9 +93,12 @@ ar. VI, 6. Tae gad Pevt:.
 
 aware: 0x, 7.
 
-Besides using the words Gavadhyaksha, Sitradhyaksha, Panyddhyaksha and Ayuktaka (v,5) in the sense of o government officer, he has used the word ' Arthachintakah,’ (i, 2) professors of the Arthasdstra. Jt may possibly refer to Kautilya among others, as the quotation preceding that word appears in the Arthn¢dstra of Kautilya.
+Besides using the words Gavadhyaksha, Sitradhyaksha,
+Panyddhyaksha and Ayuktaka (v,5) in the sense of o government officer, he has used the word ' Arthachintakah,’
+(i, 2) professors of the Arthasdstra. Jt may possibly refer to Kautilya among others, as the quotation preceding that word appears in the Arthn¢dstra of Kautilya.
 
-Mallindthasiri also haa im his commentaries freely quoted from the Arthadistra to explain certain technical terms used by Kalidasa both inthe Raghuvamsa and the Kumdrasambhayva, The passages quoted ron as follows -—
+Mallindthasiri also haa im his commentaries freely quoted from the Arthadistra to explain certain technical terms used by Kalidasa both inthe Raghuvamsa and the
+Kumdrasambhayva, The passages quoted ron as follows -—
 
 (9) yerptrgega ar aaa ae.
 Haat a Para.
@@ -112,7 +117,8 @@ aia feed: 1 saa Ala ayay:
 
 (4) SENT seia fra fggiard. XVII, 66.
 
-(%) SeaRHrirArearay: = VET-FET. KV, 76.
+(%) SeaRHrirArearay: = VET-
+FET. KV, 76.
 
 (i) iat cowed) frewreaie-
 anrefer: | ada sverraai #-
@@ -125,7 +131,8 @@ XVIII, 50.
 fee: | aaa
 ait GST WX, 7,
 
-(3) gir: Sea ara =- fire genase 7 Hae Bled WT ETT
+(3) gir: Sea ara =- fire genase 7
+Hae Bled WT ETT
 
 XVII, 55.
 
@@ -142,9 +149,14 @@ qveaeam, J, 2,
 
 OF these quotations, the first is intended to explain the word ‘Svargibhishyandavamana’ which occurs both in the Raghuvamdéa and the Kumdrasambhava; the second to expound the words ‘niydga' and ‘vikalpa’; the third
 
-xi¥ Prakritivairdgya’; the fourth ‘gakyeshu yitra’; the fifth. ‘Paribhisandhina’; the sixth ‘dandopanatacharitam *; and the seventh to paint out the three branches of knowledge ‘ tisro vidyah,"
+xi¥
+Prakritivairdgya’; the fourth ‘gakyeshu yitra’; the fifth.
+‘Paribhisandhina’; the sixth ‘dandopanatacharitam *;
+and the seventh to paint out the three branches of knowledge
+‘ tisro vidyah,"
 
-Again in defence of hunting as a good sport for kings, Kaliddsa sea in the Sdkuntala almost the same worda that are used by Kautilya for the same purpose ;—
+Again in defence of hunting as a good sport for kings,
+Kaliddsa sea in the Sdkuntala almost the same worda that are used by Kautilya for the same purpose ;—
 
 wearer BY AA grarat q ieafirem-
 
@@ -156,23 +168,36 @@ USERS TS qeqret fg ya anirear fe aad wea aH afer aaieirae: A: hi VLU, 3.
 
 Baku. 1, 5.
 
-A few of the words are evidently peculiar to works on political science and the author has himself stated in the last chapter of the work that the use of the word ‘ prakritt’ In the sense of an element of sovereignty has been his own and has also caid in vi, 1 that each sovereign state must contain seven members (anga), such as the king, the minister, the country, the fort, the treasury, the army, and the friend, and eight elements (prakritis) with these and the enemy. Atnaragimba calls (ii, $,17) them seven members (rijydngdni) or elements (prakritis) and to designate the enemy or enemies, he has not used the word prakritl. So Kautilya may be credited with having coined the word prakriti to designate an element of sovereignty and to have extended the denotation of it so as to cover enemies also, fs prathamd prakriti,’ first inimical element, ‘dvitlyd prakyiti,’
+A few of the words are evidently peculiar to works on political science and the author has himself stated in the last chapter of the work that the use of the word ‘ prakritt’
+In the sense of an element of sovereignty has been his own and has also caid in vi, 1 that each sovereign state must contain seven members (anga), such as the king, the minister, the country, the fort, the treasury, the army, and the friend, and eight elements (prakritis) with these and the enemy. Atnaragimba calls (ii, $,17) them seven members
+(rijydngdni) or elements (prakritis) and to designate the enemy or enemies, he has not used the word prakritl. So
+Kautilya may be credited with having coined the word prakriti to designate an element of sovereignty and to have extended the denotation of it so as to cover enemies also, fs prathamd prakriti,’ first inimical element, ‘dvitlyd prakyiti,’
 
 KV
 
 aceand ininiicul eletnent, and *tritiyd prakriti,’ third inimibea! eloment and eo on, as tated by lim. tkewise,
 
-Kitiandake alls (i, 16, 17) them members and tses the word prakriti to designate these seven mombers and alo enemies (viii 4. 20, 25), It would appear therefore that writers on politieal selence before Kuntilyn used the word “anga,’ Hieber, 4s a ener! term to designate any of the sever constituents of a state and had no such genornl term as ‘prakyiti,’ element, to denote the seven constituents as wall asthe inumical elements, It follows therefore that the use af the worl ‘pmkyith’ in the sense af an elument of a sovercign state including enemics also isa proof that the author using that word must be posterior to Kautilya, In the Manusmpiti now extunt, the word ‘ prakriti* is used (vii,
+Kitiandake alls (i, 16, 17) them members and tses the word prakriti to designate these seven mombers and alo enemies
+(viii 4. 20, 25), It would appear therefore that writers on politieal selence before Kuntilyn used the word “anga,’
+Hieber, 4s a ener! term to designate any of the sever constituents of a state and had no such genornl term as
+‘prakyiti,’ element, to denote the seven constituents as wall asthe inumical elements, It follows therefore that the use af the worl ‘pmkyith’ in the sense af an elument of a sovercign state including enemics also isa proof that the author using that word must be posterior to Kautilya, In the Manusmpiti now extunt, the word ‘ prakriti* is used (vii,
 
 156) in the general sense, asin Kautilya and it can therefore
-be taken to be posterior to Kautilya. It follows also that Kiliddsa must have been indebted to Kantilya’s Arthaddstra for the political technical terms noted above and that Mallinithasiri could find their explanation in no other political work than that of Kantilya. If thia holds good, it follows that Kiilidisi wust alee be posterior to Rautilya,
+be taken to be posterior to Kautilya. It follows also that
+Kiliddsa must have been indebted to Kantilya’s Arthaddstra for the political technical terms noted above and that
+Mallinithasiri could find their explanation in no other political work than that of Kantilya. If thia holds good, it follows that Kiilidisi wust alee be posterior to Rautilya,
 
-Yaunyavalkyn, however, scems to use (i, $44, 852) the word "prakriti’ os synonymous with ‘anga" and has not extended ite setine like Kautilya to denote also an inimical element of m soverciyn state, But a*eomparison of his Vyaruhitakinds with the third and fourth Books of the Arthaiilstra, wa pointed out in foot-notes both in the text and translatiat, will not fail to mise the question whether Viignovalkyn borrowed fram the Arthaddstra or whether Kautilya from the Smritiar both from a common source.
+Yaunyavalkyn, however, scems to use (i, $44, 852) the word "prakriti’ os synonymous with ‘anga" and has not extended ite setine like Kautilya to denote also an inimical element of m soverciyn state, But a*eomparison of his
+Vyaruhitakinds with the third and fourth Books of the
+Arthaiilstra, wa pointed out in foot-notes both in the text and translatiat, will not fail to mise the question whether
+Viignovalkyn borrowed fram the Arthaddstra or whether
+Kautilya from the Smritiar both from a common source.
 As Yignyavalkva tises the word Arthaddstra and Kantilya
 
 the Dharmaddstra, sll the three alternatives are possible.
 
-xvi But considerations of style and phraseology seem to point
+xvi
+But considerations of style and phraseology seem to point
 
 to the indebtedness of VYignynvalkya to Kautilya, The wages deserve to be considered in this
 
@@ -180,7 +205,8 @@ to the indebtedness of VYignynvalkya to Kautilya, The wages deserve to be consid
 
 ¥. 1, 308—31U.
 
-(3) sé i ae a saa = (4) ayrereargnrata-I], 298—435. ae.
+(3) sé i ae a saa = (4) ayrereargnrata-
+I], 298—435. ae.
 
 (4) Hroareeay 42 Bea Staa- (2) ives. erst ote
 
@@ -195,7 +221,8 @@ compound word ' akshudraparishatka,’ ' having a council of
 
 - a4
 
-ministers of no mean magnitude,” Yagnyavalkya mses two different words, ‘nkshudra’ and ‘aparusha,’ meaning ‘neither mean,' ‘nor ertel.' Thin -msy be accounted for os due to the dissantinuance of the council of ministers by the kings of his time or as due te the copyist having erroneously transcribed * partxhud* ns ‘ partsha.” While Kautilya uses the word ‘ Sipathavdkydnuyogs ‘in the technical sense of
+ministers of no mean magnitude,” Yagnyavalkya mses two different words, ‘nkshudra’ and ‘aparusha,’ meaning
+‘neither mean,' ‘nor ertel.' Thin -msy be accounted for os due to the dissantinuance of the council of ministers by the kings of his time or as due te the copyist having erroneously transcribed * partxhud* ns ‘ partsha.” While Kautilya uses the word ‘ Sipathavdkydnuyogs ‘in the technical sense of
 
 ' ‘the trinl of aeriminal on oath,” Yagnyavalkya interprets
 
@@ -218,7 +245,9 @@ now extant, is the marked difference between the states of
 
 aodietien presented in them. “The state of society portrayed,
 
-in the Arthaddstra jain the main Pre-Buddhistic, thongh Kautilya wrote long after the time of Buidha, while the Sroritia dopict the ideal of the Hindo society as reconstructed and reformed consequent on its struggle for existence pgainst the all-victoricous, bot josh then decadent Baddhiem, The Smritis allude to the previous existence of the atate of society described by Kantilya either by condemning dome of its political, social and religious practices or by diserediting the Arthaddstra and uther Smyitie which authorised the practices characteristic of it. Owing partly to the influence of the highly moral and philanthropic teachings of the Buddhists and partly to the precepts of the Dharmaaistra.and the Vedanta of the reviving or reformed BraihnTiinism, a number of practices and customs previously existent seam to have gradually disappeared between the birth of Buddhaand the close of the Grd or 4th century of the Christian Era. The politival practices which dixappeared during this period appear to be the institution of espionage with ite evil consequences:' the vices af the harem life resulting in the coldblooded murder of kings, princes, ministers and other high officers ;* the evils of the paseport system ” the taking of censns of men, women, children and beasts ;* the lovy of a number of taxes, benevolences
+in the Arthaddstra jain the main Pre-Buddhistic, thongh
+Kautilya wrote long after the time of Buidha, while the
+Sroritia dopict the ideal of the Hindo society as reconstructed and reformed consequent on its struggle for existence pgainst the all-victoricous, bot josh then decadent Baddhiem, The Smritis allude to the previous existence of the atate of society described by Kantilya either by condemning dome of its political, social and religious practices or by diserediting the Arthaddstra and uther Smyitie which authorised the practices characteristic of it. Owing partly to the influence of the highly moral and philanthropic teachings of the Buddhists and partly to the precepts of the Dharmaaistra.and the Vedanta of the reviving or reformed BraihnTiinism, a number of practices and customs previously existent seam to have gradually disappeared between the birth of Buddhaand the close of the Grd or 4th century of the Christian Era. The politival practices which dixappeared during this period appear to be the institution of espionage with ite evil consequences:' the vices af the harem life resulting in the coldblooded murder of kings, princes, ministers and other high officers ;* the evils of the paseport system ” the taking of censns of men, women, children and beasts ;* the lovy of a number of taxes, benevolences
 
 and special taxes to replenish empty treasuries :° oppressive
 
@@ -233,22 +262,32 @@ XIX
 
 over famine and other national calampities;” the alanghter of beasts an a large scale for the supply of flesh to the people inclading even the Brihmans:' state-owned drinking saloons ta supply liquor to men, women, and children of all castes 7 torture of criminals to elicit confession ” deceitful treaties and treacherous battles;' the evils wrought by spies in creating distrust between tan and man and nun and woman :’ and the nse of destructive gasea, medicines: and pormons to murder people or to render them infirm oither in war or in peace."
 
-The social customs that fell out of practice seem to be divorce due to enmity between husband and wife ;’ re-marriage of women whose husbands had long been absent abrond or had died;" murriage of maidens at their own option after puberty ;” marriage of n Sidra-wife by a Bnihman in addition to the three wives chosen Irom the upper castes * flesh-eating and drmking of liqnor among Brihmans; the embracing of the military profession by Brihmans.™
+The social customs that fell out of practice seem to be divorce due to enmity between husband and wife ;’ re-marriage of women whose husbands had long been absent abrond or had died;" murriage of maidens at their own option after puberty ;” marriage of n Sidra-wife by a Bnihman in addition to the three wives chosen Irom the upper castes * flesh-eating and drmking of liqnor among Brihmans; the embracing of the military profession by
+Brihmans.™
 
-Among religious observances, the worship of Vaiéravana, Mahdékachchha, and Sankarshana and the practices of ' Atharvanic witchorsft and sorcery seam to have heen given up." Thess appear to be the s practices: and custonis which Bana has succinctly condemned in the six pregnant sentences of his Kidambari quoted above,
+Among religious observances, the worship of Vaiéravana,
+Mahdékachchha, and Sankarshana and the practices of
+' Atharvanic witchorsft and sorcery seam to have heen given
+up." Thess appear to be the s practices: and custonis which
+Bana has succinctly condemned in the six pregnant
+sentences of his Kidambari quoted above,
 
 The next author in point of date who refers to Vishnugupta is Vardhamihira. He ascribes a verse (Bribatsambita
 
 ire ' itis atten oe seri a ™ Il &.
-a X11, Ett ‘cit = eee a XI¥. i 1X,3, “ira IVs
+a X11, Ett ‘cit = eee a XI¥. i 1X,3,
+“ira IVs
 
 xix
 
-Tl, 4) advocating superstitious reliance on the influence of the planets to Vishnugupta. But it does not occur in the Arthaddstra, nor ¢an it find a place ina work givan to the condemnation of the auspicions or inauspicious influences of the stars. "The verse rune as follows :—
+Tl, 4) advocating superstitious reliance on the influence of the planets to Vishnugupta. But it does not occur in the
+Arthaddstra, nor ¢an it find a place ina work givan to the condemnation of the auspicions or inauspicious influences of the stars. "The verse rune as follows :—
 
-oS Tt ey, WE MTT TET: ATH hooper ie Se
+oS Tt ey, WE
+MTT TET: ATH hooper ie Se
 
-It is likely therefore thas thera was another person bearing the name Vishnugupta. This is also evident from what Bhattdtpala gays regarding Vishnugupta in his commentary on two other verses of Vardhamihira in the Brihajjdtaka. The verses together with their commentary qn as follows ;—
+It is likely therefore thas thera was another person bearing the name Vishnugupta. This is also evident from what Bhattdtpala gays regarding Vishnugupta in his commentary on two other verses of Vardhamihira in the
+Brihajjdtaka. The verses together with their commentary qn as follows ;—
 
 a eras TAME Heat
 a AVS Feld |
@@ -261,7 +300,8 @@ Here in his commentary on the first verse Bhattitpala says that both Vishnugupta
 
 xx!
 
-The Arthadistm is noticond by Jainn writers ‘also, Somadevawiri whe fourithed at the time af King Yadodhors, lie stated by himanlf at the eonelusion of hin work, sdmnia to have based hit Nitiwtkwinvita on the Arthadist of Kautiiva nnd -montions Chiinikya in the followin pimeuye of bins work. :—
+The Arthadistm is noticond by Jainn writers ‘also,
+Somadevawiri whe fourithed at the time af King Yadodhors, lie stated by himanlf at the eonelusion of hin work, sdmnia to have based hit Nitiwtkwinvita on the Arthadist of Kautiiva nnd -montions Chiinikya in the followin pimeuye of bins work. :—
 
 2 fen emcee a a
 
@@ -296,16 +336,22 @@ XXIK, 114-115
 
 aaeaaaa ae fanersinfad
 Het a Tt Aeae: | se iz UCC Eel G
-Waa aeAgaIT: Aq aT A VaR 4a Sia 12a ae fF. fascia: = a Bel eer WTS A I TATA i Next the Nundistitra refers to Chinakyw and the Arthaddatra ws follows '—-
+Waa aeAgaIT: Aq aT A VaR
+4a Sia 12a ae fF. fascia: = a
+Bel eer WTS A I TATA i
+Next the Nundistitra refers to Chinakyw and the
+Arthaddatra ws follows '—-
 
 aT ATTA AG 77 TAT |
 aire TATA ae MA |)
-“Kestngika, Amvditvaputra, Chanakya andl Sthilabhides (are personuges fintious for their
+“Kestngika, Amvditvaputra, Chanakya andl
+Sthilabhides (are personuges fintious for their
 keen intellect). |
 The Bhirata, the Rimlyane. the Bhima.
 atitiva tind! the Kautiliva (are filae ecianees),””
 
-Finally it has:to be noted that the Civil and Constitntional laws explained in the work are strikingly simailay te those reconled by Megnsthenes and other Gireek writers, as ably pointed ont by Mr. Vineent Suuth in the “Second and Third Editions of his Early History af India
+Finally it has:to be noted that the Civil and Constitntional laws explained in the work are strikingly simailay te those reconled by Megnsthenes and other Gireek writers, as ably pointed ont by Mr. Vineent Suuth in the “Second and
+Third Editions of his Early History af India
 
 As regardé the style and voeabulary of the Arthasdstri: the style of the anthor follows that af Apastumba, Bandhayana and other Sitra writers. ‘lhe author himerlf says in the @ concluding verse a se of the work that he made his. own
 
@@ -318,7 +364,12 @@ xxiii
 Siitrn and commentary. What he cally the Sutm appears 10 be enigmatical phrases placed aa the title af each of the undred and fifty chapters, the chapters themselves being a commentary upon the Sitras. The commentary also does not much differ from. the Site stvle om many places, while ina few places it Approwches the ilietion o the Upanishads.and later Brihmayas, Many of the words usw in the Arthaddstre are now olmolete and a few violate the canons of Panini, This is not the place to elnhorste the point, as it will suitubly find o yilace in the Word-tndex which is under preparation.
 The following may be cited oe inataneds >—
 
-Obsolete— qw, a yovernment offer TTyS, ih subordinate offen als Le & servant. atta, i BAX, arrest, 4 (ax Gr commission. efae, A LA Or CONIISRION, anaes, a céss On coins, Tie, an offence, faTaTTs. tine Of Pomorie, Tears. free inom toll
+Obsolete— qw, a yovernment offer
+TTyS, ih subordinate offen als Le & servant.
+atta, i BAX, arrest, 4 (ax Gr commission.
+efae, A LA Or CONIISRION, anaes, a céss On coins,
+Tie, an offence, faTaTTs. tine Of Pomorie,
+Tears. free inom toll
 
 aiaiawite for STWATFE.
 ira for {Paet, wet: =n for FRREH.
@@ -330,7 +381,8 @@ eg
 
 While, as aduiitted by Kantilya binyself, be may bee credited with the composition of the Sitras and the pose. vommentiry on them, eome doubt has been raised asregards. the authorship of many of the verses that us arnle are appendad toeneh of the hundred and) fifty chapters and. ina fow cnsew are fiirnd inthe niidle of the chapters also, The nietre is Wlineat Alwave sloka (Anushtubh), Am Indrawajra. abd Upajith of Indravajrd anil Upendravajra appear an page TO: two Upapitis of the same kind on page Ta:
 
-ab Lidravajri on page F4; and tw tore Upajitia of eh sited kind of jap 365-0. The fallawing verses cent ‘heer i ii thie works sated aginst each —
+ab Lidravajri on page F4; and tw tore Upajitia of eh sited kind of jap 365-0. The fallawing verses cent
+‘heer i ii thie works sated aginst each —
 * tcabricnii bers Page 463, Panohatanted,
 QyeTatl = Pat: Page aid, Niltaka- of
 
@@ -367,10 +419,15 @@ the Consecration.”
 
 Se touch about the work and its author As repncde mv translation, Tim sonsciatisol the feet that itis fay trom bitty perfect. Beset as the work ia with diffietitins, it would be shear prestiuption ob mv jiart to hope thint nis translation presente 4 Hortech interpretation of the text tit all canoes: StH LT whall feat highly rewanled for omy libetirs, if it proves a stepping-stone for others to arrive ata cdrrect interpretation. For want of necessary dineriticnl marke, the trnaitemtion af the Sanskrit words could not be imide na thorough ae it ouglit bo be.
 
-After this tediois discussion, if ik reliel te wekniw!- wilge tiv obligation bo Western Scholars who have nil) i) A pleasure for ime to lindertake the present work  — Firet irri forcmost mie pritefal thinks are dine te Dr leet fuy constant advice aid enedtiragement wand for the yalneble Introduction lie hoa rontriluned Dr. Tollv, Mr. Vineent
+After this tediois discussion, if ik reliel te wekniw!- wilge tiv obligation bo Western Scholars who have nil) i)
+A pleasure for ime to lindertake the present work  — Firet irri forcmost mie pritefal thinks are dine te Dr leet fuy constant advice aid enedtiragement wand for the yalneble
+Introduction lie hoa rontriluned Dr. Tollv, Mr. Vineent
 
 Sinith, Dr. F. W. Thomas of the India Offer |, ibrery, ana
-Dr. L. Th Barnett have al ingrudgingly given nye hel js anid ali otis, My cordial thanks jie tle dow to Mr. (, BL Vietes, the Snuparintondant of tlie Government Press, for hel in seeitig the proofs throngh the Press.
+Dr. L. Th Barnett have al ingrudgingly given nye
+hel js anid ali otis, My cordial thanks jie tle dow to
+Mr. (, BL Vietes, the Snuparintondant of tlie Government
+Press, for hel in seeitig the proofs throngh the Press.
 
 [Lito atoms, ith foamary MRS i. &
 
@@ -387,14 +444,30 @@ Pao
 
 Introductory Note by Dr. J. ¥. Fleet, Pao oie, noe .
 iret), =e at wid |
-Translators Prefanc s a4 3+ V ‘The Life of a King +e ee eit wld The End of Sciences oR A. a a
+Translators Prefanc s a4 3+ V
+‘The Life of a King +e ee eit wld
+The End of Sciences oR A. a a
 Acanaiittion with the Aged... a. * |
-Restraint of the Organa of Benga dM sia ig The Life of o Saintly King ons oe, 8 Creation of Ministers . ane an M4 The creation of Councillors and Prieata fe Ascertuning by temptations purity uy impurity: in the character of Ministers — dius 18 The Institution. of Spies... " ie 2)
+Restraint of the Organa of Benga dM sia ig
+The Life of o Saintly King ons oe, 8
+Creation of Ministers . ane an M4
+The creation of Councillors and Prieata fe
+Ascertuning by temptations purity uy impurity: in
+the character of Ministers — dius 18
+The Institution. of Spies... " ie 2)
 Creation of Wandering Spice ‘ | 29
 
-Protection of Parties for or IGRINst One's own canse inone'sown State  ... is see Winning over Factions for or against an Enumy's cate tran Fnemy's State Les :
-The Basiness of Council meeting The Mishion of Envoys ..
-Protection af Princess —... = free The conduct af a Prince kept under restraint and the _ treatment of & restrained Princes .... ie The Duties ofa King  .., nes ‘ Duty towards the Haren ,., = ial
+Protection of Parties for or IGRINst One's own canse
+inone'sown State  ... is see
+Winning over Factions for or against an Enumy's
+cate tran Fnemy's State Les :
+The Basiness of Council meeting
+The Mishion of Envoys ..
+Protection af Princess —... = free
+The conduct af a Prince kept under restraint and the
+_ treatment of & restrained Princes .... ie
+The Duties ofa King  .., nes ‘
+Duty towards the Haren ,., = ial
 
 os
 
@@ -404,18 +477,21 @@ geeeestes
 
 af.
 
-The Business of the collection of menanne by the Collectar-Goneral —...
+The Business of the collection of menanne by the
+Collectar-Goneral —...
 
 The Business of keeping up Avcounta | i the office of
 Accountants
 
-Detection of whit iw embezzled by Government Rertanis wat of State Revenue — ..
+Detection of whit iw embezzled by Government
+Rertanis wat of State Revenue — ..
 
 Examination of the Conduct of Governinent Servants
 
 The preeedure of forming Royal Wvita..
 
-Examination of Gems that are to be eritueed intn the Treneury ”
+Examination of Gems that are to be eritueed intn the
+Treneury ”
 
 Condneting Mitving operations wand Mauntieture ie
 
@@ -438,8 +514,11 @@ Reaalation of 'Tollaines
 
 Superintendent of Waving * xis
 ff’ The Buperiniendent ot Agrivalinire —y., |
-The Superinienlent of Liqnor ve se The Superintendent of Slanwhterhorise ey The Superiniendent of Prostitutes —... .
-The Superintendent of Ships _ The Superintendent of Cows 4.
+The Superinienlent of Liqnor ve se
+The Superintendent of Slanwhterhorise ey
+The Superiniendent of Prostitutes —... .
+The Superintendent of Ships _
+The Superintendent of Cows 4.
 
 v
 
@@ -459,20 +538,29 @@ The Duty of o City-Superintendent ... zh
 Determination of Forms of Agreement +
 Te Legal Disputes | $
 
-Concerning Marriage: the Doty if Muirriage ; the vote Worn and Compensationa for Re-marriage The Duty ofa Wile: Maintenance of x Woman;
+Concerning Marriage: the Doty if Muirriage ; the
+vote Worn and Compensationa for
+Re-marriage
+The Duty ofa Wile: Maintenance of x Woman;
 Cruelty to Women; Enmity between Hogband
 
 and Wife: A Wito’s Trumyressions; Her kind-
 
 ness to nother and forbidden Transactions ...
-Vagrancy, Klopement and Short and Lobe jae ents  .,. + Division of Inheritance —... a Fe Special shires in Tnheritunce Distinction betwiaett Sot ..
+Vagrancy, Klopement and Short and Lobe jae
+ents  .,. +
+Division of Inheritance —... a Fe
+Special shires in Tnheritunce
+Distinction betwiaett Sot ..
 Buildings
 
-Sale of Buildings : Boundary Disputes ; _ Determina-Miscellaneots
+Sale of Buildings : Boundary Disputes ; _ Determina-
+Miscellaneots
 
 tion oof = Reurdaries and
 
-Hind ninoes Destruction of Hastireliinds, Iielde and Rods wn
+Hind ninoes
+Destruction of Hastireliinds, Iielde and Rods wn
 
 — Now performatice af Agniements ...
 Tenovary of Debts dah ah ms
@@ -498,7 +586,10 @@ Suppression of the Wicked living by fon! weans
 
 Detection af Youths of criminal tendency br ascetic
 
-apis — wath tes Criminals in Suspicion unt 20h the very Ast Examination of Sudden Death _ Trial and Torture to oltcit Conteeston:
+apis —
+wath tes Criminals in Suspicion unt 20h the very Ast
+Examination of Sudden Death _
+Trial and Torture to oltcit Conteeston:
 Protection of wll kinds of Government Departments:
 
 Pane
@@ -509,7 +600,13 @@ Fines ju Hanol Mutiletion of Liniba  ...
 
 Death with or without Torture
 
-Sexual Intersourse with Tiimature Girls Punishment for Violating Justice =p" Concerning the Awarda of Punishments Roplonishinent of the Treasury is Concerning Sabsistence to Government ‘Servants — The Gondnct of a Conrtier.. a ‘Time-serving
+Sexual Intersourse with Tiimature Girls
+Punishment for Violating Justice =p"
+Concerning the Awarda of Punishments
+Roplonishinent of the Treasury is
+Concerning Sabsistence to Government ‘Servants —
+The Gondnct of a Conrtier.. a
+‘Time-serving
 
 Niet ag of the Kingdom und Absaltite Sover-
 
@@ -527,12 +624,18 @@ and Forms of 2 greement made by an Inferior
 
 King :
 
-Newtrality after ‘Proclaiming “War or after Concluding a Treaty of Peace: Marching after Proclaiming Wwr or after Making Peace: and the March of Combined Powers
+Newtrality after ‘Proclaiming “War or after Concluding
+a Treaty of Peace: Marching after Proclaiming
+Wwr or after Making Peace: and the March of
+Combined Powers
 
-Considerations nbout Marching against an Asenilable Enemy and a Strong Knemy: Cooses leading ty ihe Dwindling, Greed, and Dislovalty of tho Army; and ‘onsiderations abont the Combi-
+Considerations nbout Marching against an Asenilable
+Enemy and a Strong Knemy: Cooses leading ty ihe Dwindling, Greed, and Dislovalty of tho
+Army; and ‘onsiderations abont the Combi-
 nation of Powers |
 
-The March of Combined Powers ; Agreetuont Menee with or without Defimte Terms: and Peace with Renogniles Fs
+The March of Combined Powers ; Agreetuont Menee with or without Defimte Terms: and Peace with
+Renogniles Fs
 
 Peace and War ly Adopting the Double Policy
 
@@ -554,7 +657,8 @@ AMM)
 
 4.
 
-Mensures conduvive to Pence with a Strong and Provoked Knemy; ind the Attitude of a Conquered Ememy = ri “a
+Mensures conduvive to Pence with a Strong and
+Provoked Knemy; ind the Attitude of a Conquered Ememy = ri “a
 
 The Attitude of a Conquered King... °
 
@@ -562,7 +666,8 @@ Making Peace and Brenking it = <
 
 The Conduct ofa Madhyama Wing, a Neutral King, and ofa Cirel’ of States rer ayy
 
-The Ageveaute of tho Culamities of the Elamenta of Sovereinity ir ti rd
+The Ageveaute of tho Culamities of the Elamenta of
+Sovereinity ir ti rd
 
 Considerations about the ‘Trouble of the King and ol his Kingdow ne = :
 
@@ -570,7 +675,8 @@ The Aggregate of the Troubles of Men... rey
 
 The Group of Molestutions, the Group of Obstrictions, and the Growp of Financ! Troubles
 
-The G cone ot Troubles of the Army, and the Group of ‘Troubles of a Fricnd ... = 3.
+The G cone ot Troubles of the Army, and the Group of
+‘Troubles of a Fricnd ... = 3.
 
 The Knowledge of Power, Placo, Time, Strength and
 Weakness ; the Time ofInvasion... | : |
@@ -587,17 +693,20 @@ External and Usternal Dangers cei ii
 
 Persons ussociated with Traitors and Enemies — ...
 
-Doubts about Wealth and Harm ; and Success to be obtained by the employment of Alternative Strategic Mente = :
+Doubts about Wealth and Harm ; and Success to be obtained by the employment of Alternative
+Strategic Mente = :
 
 Envampiment 4 + “
 
 March of the Cup; and Protection of the Army iin
 
-Times of Distress and Attack = .. =e Forins of Trewcherous Fights; Encoumgetnent to lene's own Army, and Fight between one's own and Finems's Armies .. ies =:
+Times of Distress and Attack = .. =e
+Forins of Trewcherous Fights; Encoumgetnent to lene's own Army, and Fight between one's own and Finems's Armies .. ies =:
 
 Rutileields: the Work of Infantry, Cavalrs, Chariots, and Elephants . _ a i
 
-The Distinctive Array of ‘Troops mm respect of Wings, Planks, and Front; Distinction between strong and weak Troops; and Rattle with
+The Distinctive Array of ‘Troops mm respect of
+Wings, Planks, and Front; Distinction between strong and weak Troops; and Rattle with
 
 Pace
 
@@ -643,7 +752,8 @@ KAUTILYA’S
 
 ARTHASASTRA.,
 
-BOOK CONCERNING DISCIPLINE.
+BOOK
+CONCERNING DISCIPLINE.
 
 —| a
 
@@ -668,7 +778,8 @@ Tals tlhe tle of ee clap Sarl thes are abhraya pod ab the endl of pore ff aot by
 wfinst one's own ciuse in ones own state; winning ower the factions for or against an enemy's cause In an enemy & state: the business of council meeting; the mission al envoys; protection of princes; the conduct of a prmes kept under restraint; treatment of a prince kept under restraint; the duties of a king; duty towards the harem ; personal safety, / BOOK Il—The Duties of Government Superintendents.
 Formation of villages; division of land; constriction of forts: buildings within the fort; the duty of the chamberlain: the business of collection of revenue by the collector-general; the business of keeping wp accounts in the office of accountants; detection, of what ts 2 embezzled by government servants out of stiterevenne: examination of the conductof Government servants; the procedure of forming royal write; the superintendent of the treasury; examination of gems that are to be entered inti) the treasury; combucting mining operations and manufacture; the superintendent of gold; the duties of the state yoldsmith in the high road; the superintendent of store-house; the superintendent of commerce; the superintendent of forest produce; the superintendent of the armoury ; the superintendent of weights and measures; measurement of spuce und time; the superimtendent of tolls; the superintendent of weaving; superintendent of agriculture ; the superintendent of liquor; the superintendent of slaughter-honse ; the superintendent of prostittites ; the superintendent of ships; the superimtendent of cows; the superintendent of horses; the superintendent of elophants; the syperintendent of chariots; the superintendent of infuntry’5 the duty of the commanderin-chief, the superintendent of! passports; the superintendent of pasture lands; the duty of revenue collectors; spies in the guise of householders, merchunts/ and dacetics; the
 
-duty of w city superintendent. Oe BOOK Il Goti¢erning Law.
+duty of w city superintendent. Oe
+BOOK Il Goti¢erning Law.
 
 Determination of forma of agreements ; determination of legul disputes ; concerning marriage; division of inheritance: buildings; non-performunce of agreenmmnts , recovery
 
@@ -702,8 +813,10 @@ BOOK VIII.—Concerning Vioes and Calamitias.
 
 The szzregate of the calamities of the elements of aoverciznty; considerstions about the troubles of the king and his kingdom; thé aggregate of the troubles of men: the proup of molestations; the group of obstructions; and the group of financial troubles; the group of troubles of the army; and the group of tronbles of w friend,
 
-J BOOK IX.—The Work of an Invader, The knowledge of power, piace, time, strength and wenkness ; the time of invasion; the time for recruiting the arty; the frm of equipment; the work of arraying a rival force; considerations of annoyance in the rear: remedies against internal and external troubles; consideration about lows of men, wealth and profit. Internal and external dangers; persems associated with traitors and enemies: doubts pbout wealth and harm; and success to he obtained hy the employment of alternative strategic means.
-BOOK X.—Relating to War, Encampment; march of the camp; protection of the army in times of distress and attack; forms of treacherous fights; encouragement to one's own army; the fight between one's own and enenzy’s armies: battle-fields: the work of infantry, cavalry, charite and elephants; distinetive array of troops in respect of wings, flanks und front: distinction between strong and weak troopa: battles with infantry, cavalry, chariots and elephants; t e arrey of the army like a staff, a snake, a circle or in detached order; the array of the army neainst that of an enemy, 4
+J BOOK IX.—The Work of an Invader,
+The knowledge of power, piace, time, strength and wenkness ; the time of invasion; the time for recruiting the arty; the frm of equipment; the work of arraying a rival force; considerations of annoyance in the rear: remedies against internal and external troubles; consideration about lows of men, wealth and profit. Internal and external dangers; persems associated with traitors and enemies: doubts pbout wealth and harm; and success to he obtained hy the employment of alternative strategic means.
+BOOK X.—Relating to War,
+Encampment; march of the camp; protection of the army in times of distress and attack; forms of treacherous fights; encouragement to one's own army; the fight between one's own and enenzy’s armies: battle-fields: the work of infantry, cavalry, charite and elephants; distinetive array of troops in respect of wings, flanks und front: distinction between strong and weak troopa: battles with infantry, cavalry, chariots and elephants; t e arrey of the army like a staff, a snake, a circle or in detached order; the array of the army neainst that of an enemy, 4
 
 a
 
@@ -713,7 +826,8 @@ ARTHASASTRA §
 
 BOOK XI.—The Conduct of Corporations.
 
-6 Causes of dissension; secret punishment, BOOK XII.— Concerning a Powerful Enemy.
+6 Causes of dissension; secret punishment,
+BOOK XII.— Concerning a Powerful Enemy.
 
 The duties of 4 messenger; battle of intrigue; slaying the commander-in-chief, and inciting a circle of states; sie with weapons, fire, and poison; destruction of supply of stores, and of granaries; capture of the enemy by means of secret contrivances or by means of the army; and complete victory.
 
@@ -732,13 +846,15 @@ Such ure the contents of this Science. There are on the whole 15 books, 150 chap
 
 This Sistra,” bereft of undue enlargement and easy to grasp and understand, has beeti composed by Kautilya in words the meaning of which has heen definitely settled.
 
-(Thus ends Chapter I, “Life of a King” in Book 1, "Concerning Discipline '' of the Arthusastra of Kautilya.]
+(Thus ends Chapter I, “Life of a King” in Book 1,
+"Concerning Discipline '' of the Arthusastra of Kautilya.]
 
 4 Thirty-two syllables thake one Soka. In chap. viii of hia Danaiinersrire, Dandi has alsv stated that the extmt of tho Dundaniti abridged by
 
 6 KAUTILYA'S
 
-CHAPTER IL THe Exp OF SCIENCES,
+CHAPTER IL
+THe Exp OF SCIENCES,
 
 Determination of the place af Antikshaks.
 Anvinsiani,' the triple Vidas (Tray!), Varta * (agriculture, eattle-breeding and trade), and Danda-Niti (science of government) are what are called the four sciences,
@@ -747,7 +863,8 @@ The school of Manu (Manava) hold that there are only three sciences; the triple 
 
 The school of Brihaspati say that there are only two sciences: Varta and the science of government, inasmuch as the Triple Vedas are merely an abridgment (Sanivarana,
 
-pretext?) for om iman experienced in affairs temporal (Lokuydtrdvidah),
+pretext?) for om iman experienced in affairs temporal
+(Lokuydtrdvidah),
 
 The school of Uéanas declare that there is only one
 
@@ -767,7 +884,8 @@ Righteous and unrighteous acts * (Dharmdédharmian) are learnt from the triple V
 
 7 Varta; the expedient and the inexpedient (Nayanayau), a5 well ae potency and impotency (Balibale) from the science of government.
 
-When seen in the light of these sciences, the science of Anvikshak! is most beneficial to the world, keeps the mind steady and firm in weal and woe alike, and bestows excellence "ot foresight, speech and action,
+When seen in the light of these sciences, the science of
+Anvikshak! is most beneficial to the world, keeps the mind steady and firm in weal and woe alike, and bestows excellence "ot foresight, speech and action,
 
 © Soo chap. iv, bk. i.
 
@@ -778,7 +896,8 @@ ARTHASASTHA 7
 
 Light! to all kinds of knowledge, easy theans to aecomplish all kinds of acts and receptacle of «ll kinds of virtues, is the Science of Anvikshaki ever held two be."
 
-(Thus ends Chapter 1, “Determination of the place of Anvikshaki" among Sciences in Book I, “ Concerning Discipline * of the Arthasdstra of Kautilya]
+(Thus ends Chapter 1, “Determination of the place of
+Anvikshaki" among Sciences in Book I, “ Concerning Discipline * of the Arthasdstra of Kautilya]
 
 CHAPTER Ii.
 Tae Ext or Scrmrxces.
@@ -786,7 +905,8 @@ Tae Ext or Scrmrxces.
 ,
 TH three Vedas," SAma, Rik and Yajus, constitute the triple Vedas. These together with Atharvaveda and the dsaveda * are (known as) the Vedas.
 
-Sikaha (Phonetics), Kalpa (ceremonial injunctions), Vvadkurana (grammar), Nirukta (glossarial vis gnereeste af obseure Vedic. terme), Chandas (Prosody), and Astronomy form the Angas,
+Sikaha (Phonetics), Kalpa (ceremonial injunctions),
+Vvadkurana (grammar), Nirukta (glossarial vis gnereeste af obseure Vedic. terme), Chandas (Prosody), and Astronomy form the Angas,
 
 As the triple Vedas definitely determine the respective duties of the four castes and of the four orders of religious life, they are the moet useful. 7
 
@@ -808,7 +928,8 @@ own) profession, marrage among his equals of different ancestra! Hishis, interco
 
 That of «student (Brahmachdrin) is fearnmg the Vedas, fire-worship, ablution, living by begging, and devotion g ‘2 his teacher even at the cost of his own life,
 or in the ahvence of his teacher, to the teacher's son, |
-or to on elder classmate, That of & Vanaprostha (forest-rectuse) is observance af chastity, sleeping on the bare ground, keeping twisted locks, wearing deer-skin, fire-worship, ablution, worship of gods, serena and gests and living upin food stuffs procurable in forests.
+or to on elder classmate,
+That of & Vanaprostha (forest-rectuse) is observance af chastity, sleeping on the bare ground, keeping twisted locks, wearing deer-skin, fire-worship, ablution, worship of gods, serena and gests and living upin food stuffs procurable in forests.
 
 That of an ascetic retired from thy world (Parivnijaka) i complete control of the organs of sense, abstaining from all kinds of work, disowning money, keeping from society, hegging in many places, dwelling in forests, and purity both intemal oe external.
 
@@ -834,7 +955,8 @@ CHAPTER IV.
 Tre Eap or Scrmexcrs.
 Varta and Dandawtti.
 
-Aonictiarye, cattle-breeding and trade constitute" Varta, It ia most useful in that it brings if grains, cattle, gold, forest produce (kupya), and free labour (vishti). Tt is by means of the treasury and the army obtained solely
+Aonictiarye, cattle-breeding and trade constitute" Varta,
+It ia most useful in that it brings if grains, cattle, gold, forest produce (kupya), and free labour (vishti). Tt is by means of the treasury and the army obtained solely
 
 Varta that the king can hold under hin control both his and his enemy's party.
 
@@ -842,7 +964,8 @@ That sceptre on which the 1 progress of the scences of Anvilshoki,' se wel big a
 
 Tt is & means to make aoquiaitions, to keep then secure, to improve them, and to distribute among the deserved the profits of improvement. It in on this science of government that the course of the progress of the world depends.
 
-“Henee," saya my teacher, "whoever is decirous of the progress ul the world shall ever hold the sceptre raised (udyatadanda), Never can there be a better instrument than the sont to bring people under control”
+“Henee," saya my teacher, "whoever is decirous of the progress ul the world shall ever hold the sceptre raised
+(udyatadanda), Never can there be a better instrument than the sont to bring people under control”
 
 “No,” says semnandeg for whoever iipeses severe
 
@@ -864,14 +987,19 @@ the strony, |
 
 This people (loka) consisting of four castes and four orders of religions life, when governed by the king with his sceptre, will keep to their respective paths, ever devotedly adharing to their respective duties and ocewpations.*
 
-[Thus ends Chapter TV, “ Determination of the Place of Vartd and of Dandaniti” among Sciences in Book T, “Concernmg Discipline" of the Arthudastra of Kautilva.
+[Thus ends Chapter TV, “ Determination of the Place
+of Vartd and of Dandaniti” among Sciences in Book T,
+“Concernmg Discipline" of the Arthudastra of Kautilva.
 “The End of Sciences" is completed.]
 
-CHAPTER V, ASSOCLATION WITH THR AUED.
+CHAPTER V,
+ASSOCLATION WITH THR AUED.
 
 Hexce the (first) three sciences" (out of the four) are iq Cependent for their well-being on the science of — government. Danda, punishment, which alone con procure safety and security of life is, in its turn, dependent on discipline (vinaya).
 
-Discipline is of two kinda: artificial and natural; for instruction (Kriya) can render only a docile being ¢onformable to the rules of discipline, and not an undocile being (nilrvvan), The study of sciences can tame only those who dre possessed of such mental feculties as chedience, hearny, grasping, retentive memory, discrimination, infer-‘ence, and deliberation, but oot others deveill of such
+Discipline is of two kinda: artificial and natural; for instruction (Kriya) can render only a docile being ¢onformable to the rules of discipline, and not an undocile being
+(nilrvvan), The study of sciences can tame only those who dre possessed of such mental feculties as chedience, hearny, grasping, retentive memory, discrimination, infer-
+‘ence, and deliberation, but oot others deveill of such
 faculties. |
 
 Sciences shall be studied and their precepts strictly observed tinder the authority of specintist teachers.
@@ -909,9 +1037,11 @@ Kautilyu.|
 
 12 KAUTILYA'S
 
-CHAPTER VL ResrTeatst GF THE ORGANS oF SENER.
+CHAPTER VL
+ResrTeatst GF THE ORGANS oF SENER.
 The Shaking off af the Aygreqate of the Six Enemies.
-Restuarmt of the organs of sense, on which sudeess in study and discipline depends can be enforced by abandon
+Restuarmt of the organs of sense, on which sudeess in
+study and discipline depends can be enforced by abandon
 
 Inst, anger, greed, vanity (nuina), haughtiness (mada), and
 
@@ -919,11 +1049,14 @@ Whosoever is of reverse character, whoever has not his organs of sense under his
 
 For example: Bhoja,' known also by the name, Dindakyva, making a lascivious attempt on a Brdhman maiden, perished along with his kingdom and relations ;
 
-So aldo Karila, the Vaideho. Likewise Janamejuva under the influence of anger against Brihimans, as well as Talojutivha against the family of Bhrigus.
+So aldo Karila, the Vaideho. Likewise Janamejuva under the influence of anger against Brihimans, as well as
+Talojutivha against the family of Bhrigus.
 
-Aila in his attempt under the influence of greed to make exactions from Brihmans, as well as Ajahindu, the ‘Sauvira (in a similar attempt):
+Aila in his attempt under the influence of greed to make exactions from Brihmans, as well as Ajahindu, the
+‘Sauvira (in a similar attempt):
 
-Ravana? unwilling under the influence of vanity to restore # etranyer’s wife, as well ag Duryodhana’ to pa with portion of his kingdom; Dambhodbhava as well as Arjuna of Haihaya dynasty being so haughty a4 to despise
+Ravana? unwilling under the influence of vanity to restore # etranyer’s wife, as well ag Duryodhana’ to pa with portion of his kingdom; Dambhodbhava as well as
+Arjuna of Haihaya dynasty being so haughty a4 to despise
 
 all people ;
 
@@ -933,14 +1066,17 @@ ARTHASASTRA 18
 
 Vatapi in his attempt under the influence of overjoy to attack Agastya, as well ak the corporation of the Vrishnis: ‘in their attempt agamat Dvaipdyana.
 
-Thus these and other several kings, falling © prey to the aggregate of the six enemies and having failed to qq restrain their organs of sense, perished together with ** their kingdom and relations, Having driven out _ the aggregate of the siz enemies, as well as Ambarisha of Jdmadagnya famous for his restraint of the organs of RETLSE Nabhdga long enjoyed the earth. '
+Thus these and other several kings, falling © prey to the aggregate of the six enemies and having failed to qq restrain their organs of sense, perished together with ** their kingdom and relations, Having driven out _ the aggregate of the siz enemies, as well as Ambarisha of
+Jdmadagnya famous for his restraint of the organs of RETLSE
+Nabhdga long enjoyed the earth. '
 
 [Thus ends Chapter V1," The Shaking off of the Aggregate of the Six Enemies” in the section of the “ Restraint of the Organs of Sense” in Book I, “Concerning Discipline” of the Arthadistra of Kautilya.]
 
 Restnaist OF THE ORGANS OF BEXHE.
 The Life of a Saintly King.
 
-Hexvx by overthrowing the aggregate of the six enemies, he vhall restrain the organs of sense: acquire wisdom by keeping company with the aged; see through his spies; establiah sifety and security by being ever active ; maintain his subjects in the observance of their respective duties by exercising authority; keep up his personal discipline by receiving lessons in the sciences; ond endear himself to the neople by bringing them im contact with wealth and doing wood to them. at Thus with hie organs of sense under his control, he shall keep wway from hurting the women aml property of others; avoid not only lustfulness, even in dream, bu algo falsehood, haughtiness, and evil proclivities; and keep away
+Hexvx by overthrowing the aggregate of the six enemies, he vhall restrain the organs of sense: acquire wisdom by keeping company with the aged; see through his spies; establiah sifety and security by being ever active ; maintain his subjects in the observance of their respective duties by exercising authority; keep up his personal discipline by receiving lessons in the sciences; ond endear himself to the neople by bringing them im contact with wealth and doing wood to them. at
+Thus with hie organs of sense under his control, he shall keep wway from hurting the women aml property of others; avoid not only lustfulness, even in dream, bu algo falsehood, haughtiness, and evil proclivities; and keep away
 
 —E
 
@@ -962,9 +1098,13 @@ Sovereignty * (nijatva) is possible only with assistance.
 A Sp wheel can never move. Hence ‘he shall employ
 | ters and hear their opinion..
 
-(‘Thus ends Chapter Vi, “The Life of a Saintly King” inthe section of the “Restraint of the Organs of Sense," in Book I, “ Concerning Diseiplina" of the Arthadastra of Kautilya; “ Restraint of the Organs of Sense" ia completed.]
+(‘Thus ends Chapter Vi, “The Life of a Saintly King”
+inthe section of the “Restraint of the Organs of Sense," in
+Book I, “ Concerning Diseiplina" of the Arthadastra of
+Kautilya; “ Restraint of the Organs of Sense" ia completed.]
 
-CHAPTER VIIT, CREATION oF MINISTERS.
+CHAPTER VIIT,
+CREATION oF MINISTERS.
 
 “THe King,” says Bhiradvaja, “shall employ his ‘classmates as his ministers; for they can be trosted by him inasmuch as he has personal knowledge of their honesty and capacity.”
 
@@ -1001,17 +1141,20 @@ io Shoke- etre.
 
 16 kavrinya's.
 
-~ This,” says Kautilys, “is satisfactory in all respects ; for a man's bility is inferred from his capacity shown in work, And in uwccordance in difference in the working capacity, a, __ Having divided the spheres of their powers and having definitely taken into consideration the place and time Where and when they have to work, such persons shall be employed not as councillors (mantrinah) but ag ministerial
+~ This,” says Kautilys, “is satisfactory in all respects ; for a man's bility is inferred from his capacity shown in work, And in uwccordance in difference in the working capacity, a, __ Having divided the spheres of their powers and having definitely taken into consideration the place and time
+Where and when they have to work, such persons shall be employed not as councillors (mantrinah) but ag ministerial
 officers (amatyah),! | |
 
-[Thus ends Chapter VIII, “Creation of Ministers " in Book I, “Concerning Discipline" of the Arthadédstra of Kautilya.]
+[Thus ends Chapter VIII, “Creation of Ministers " in Book I, “Concerning Discipline" of the Arthadédstra of
+Kautilya.]
 
 *
 
 CHAPTER IX.
 THs Creation or Corscrmions asp Parsrs.
 
-Native, born of high family, influential, well trained in tg tts, of foresight, wise, of strong memory, bold, eloquent, skilful, intelligent, possessed of enthnbasin, dignity, and endurance, pure in character, affable, firm in ove devotion, endowed with excellent conduct, strength, health and bravery, free from procrastination and ficklomindedness, affectionate, aod free from such qnalities as excite hatred:and enmity—these are the qualifications of & ministerial officer (amAtyasampat).* Such as are possessed of one-half or one-quarter of the above qualifications come under middle and low ranks.
+Native, born of high family, influential, well trained in tg tts, of foresight, wise, of strong memory, bold, eloquent, skilful, intelligent, possessed of enthnbasin, dignity, and endurance, pure in character, affable, firm in ove devotion, endowed with excellent conduct, strength, health and bravery, free from procrastination and ficklomindedness, affectionate, aod free from such qnalities as excite hatred:and enmity—these are the qualifications of & ministerial officer (amAtyasampat).*
+Such as are possessed of one-half or one-quarter of the above qualifications come under middle and low ranks.
 Of these qualifications, native birth and influential position shall be ascertained from reliable persons; educatroruil yualifieat (silpa) from professors of equal learning;
 
 + Ip Sloka-mytre ® Ka. iv, Be,
@@ -1021,10 +1164,15 @@ Of these qualifications, native birth and influential position shall be ascertai
 shall be ascertained from their intimate friends; und affectionate philanthrophic nature by personal experience.
 The works of a king may be visible, invisible (purokshn)
 and inferential. oa |
-Thit which he sees ia visible; and that whieh ho is taught by another js invisible; and inference of the nature of what is not accomplished from what is accomplished is inferential, As worksdo not happen to be simultaneous, are various in forni, und pertain’ to distant and difforent localities, the king shall, in view of being abreast of time and place, depute his ministers to carry them out. Such is the work of Him whose family and character are highly spoken of, who is well educated in the Vedas und the six Angas, 6 skilful in reading portents providential or accidental, js wallversed in the science of government, and who is obedient and who can provent calamities providential or human by performing such expintory rites as aro prescribed im the Atharvaveda, the king shall employ as high priest, Asa student his teacher, a som his father, and a servant his master, the king shall follow him,
+Thit which he sees ia visible; and that whieh ho is taught by another js invisible; and inference of the nature of what is not accomplished from what is accomplished is inferential,
+As worksdo not happen to be simultaneous, are various in forni, und pertain’ to distant and difforent localities, the king shall, in view of being abreast of time and place, depute his ministers to carry them out. Such is the work of
+Him whose family and character are highly spoken of, who is well educated in the Vedas und the six Angas, 6 skilful in reading portents providential or accidental, js wallversed in the science of government, and who is obedient and who can provent calamities providential or human by performing such expintory rites as aro prescribed im the
+Atharvaveda, the king shall employ as high priest, Asa student his teacher, a som his father, and a servant his master, the king shall follow him,
 
-That Kshatriva breed which is brought np by Brihmans, i¢ charmed with the counsels of good councillors, yg and which faithfully follows the precepts of the édutras becomes invincible and attains success though unaided with weapons.’
-[Thus ends Chapter [X, “ Creation of Councillors and Priests" in Book I, “ Concerning Discipline’ of the Artha-
+That Kshatriva breed which is brought np by
+Brihmans, i¢ charmed with the counsels of good councillors, yg and which faithfully follows the precepts of the édutras becomes invincible and attains success though unaided with weapons.’
+[Thus ends Chapter [X, “ Creation of Councillors and
+Priests" in Book I, “ Concerning Discipline’ of the Artha-
 sistra of Kautilya.|
 
 7 ee a 7
@@ -1059,7 +1207,9 @@ is enamoured of thee and has made arrangements for thy entrance into her chamber
 
 If they diseard the proposal, they are pure. This is what is styled love-allurement.
 
-With the intention of sailing on a commercial vessel (prahavananimittam),! minister may induce all other 17 Ministers to follow him. Apprehensive of danger, the king may arrest them all, A spy under the guise of a fraudulent disciple, pretending to have suffered imprisonment may incite each of the ministers thus deorived of wealth and rank, saying, “the king hos betaken himself to an unwise course; well, having murdered him, let ns put another in his stead, We all like thie; what dost thou think?”
+With the intention of sailing on a commercial vessel
+(prahavananimittam),! minister may induce all other
+17 Ministers to follow him. Apprehensive of danger, the king may arrest them all, A spy under the guise of a fraudulent disciple, pretending to have suffered imprisonment may incite each of the ministers thus deorived of wealth and rank, saying, “the king hos betaken himself to an unwise course; well, having murdered him, let ns put another in his stead, We all like thie; what dost thou think?”
 
 If they refuse to agree, they are pore, This ta what is termed allurement under fear.
 
@@ -1077,20 +1227,24 @@ bow te. 'P. 996, Cocumentery on Uitaredh ree ra. ts ihaeeoe
 Never, in the view of Kautilya, shal) the king make himself or his qneen an object (lakshaw, butt) of testing the charicter of his councillors, nor shall he vitiate the: pure like water with poison.
 
 Sometimes the prescribed medicine may fail to reach the person of moral disease; the mind of the valiant, though naturally kept steadfast, may not, whet once vitinted and repelled under the fonr kinda of allurements, return to and recover its original form.
-Hence having eet np an external object as the butt for 18 all. the four kinds of allurements, the king shall, through the agency of spies (satri), find duh the pure or impure chiracter of his ministets (wmuitya). _ _ [Thus.ends Chapter X,“' Ascertaining by Temptations Parity or Impurity in the Character of Ministers,” in Book £ “Concerning Discipline“ of the Arthadistra of Kantilya.]
+Hence having eet np an external object as the butt for 18 all. the four kinds of allurements, the king shall, through the agency of spies (satri), find duh the pure or impure chiracter of his ministets (wmuitya). _ _ [Thus.ends Chapter X,“' Ascertaining by Temptations
+Parity or Impurity in the Character of Ministers,” in Book £
+“Concerning Discipline“ of the Arthadistra of Kantilya.]
 
 CHAPTER XI.
 Tre Ixstiririoxn or Spres,
 
 ASSISTED. by the conncil of his ministers tried under espionage, the king shall proceed to create spies:—Spies under the guise of » frandulent disciple (kipatika-chhadtra), & recluse (ndasthita), 2 householder (grihapsatika), a merchant (voidchaka), an uscetic practising austerities (tipasa), & cliss-mate or o collengue (satri), a fire-hrand (Atkehnay & jooner (risada), and a mendicant woman (bhikshnki),
 
-A sinlful person capable af guessing the mind of others isa fraudulent disciple, Having encouraged such ihapy with honour and money rewards, the minister shall tell him, “sworn to the king and myself, thou shalt inform us of whatever wickedness thou findest in others.”
+A sinlful person capable af guessing the mind of others isa fraudulent disciple, Having encouraged such ihapy with honour and money rewards, the minister shall tell him,
+“sworn to the king and myself, thou shalt inform us of whatever wickedness thou findest in others.”
 
 One who is initiated in asceticism and is possessed of foresight and pure character is a recluse! This spy, provided with much money and many disciples, shall carry on agriculture, cuttle-rearing, and trade (virtnkarma) on the
 
 Seeman . © May we wot trace the origin of modern Bairagia bo this institution of eples,
 
-lands allotted to him for the purpose, Out of the produce and profits thus acquired, he shall provide all ascetics with subsistence, clothing and lodging, and send on espionage such among those under hia protection as are desirous to carn « livelihood (vrittikdms), ordering each of thom to detect a partioular kind of crime committed in connection with the king's wealth and to report of it when they come to receive their subsistence and wages. All the ascetics (under the reclose) shall severally send their followere on similar errands.
+lands allotted to him for the purpose, Out of the produce and profits thus acquired, he shall provide all ascetics with subsistence, clothing and lodging, and send on espionage such among those under hia protection as are desirous to carn « livelihood (vrittikdms), ordering each of thom to detect a partioular kind of crime committed in connection with the king's wealth and to report of it when they come to receive their subsistence and wages. All the ascetics
+(under the reclose) shall severally send their followere on similar errands.
 
 A wultivator, fallen from his profession, but possessed of foresight and pure character is termed a householder spy. This spy shall curry on the enltivation of lands allotted to him for the purpose, and maintain cultivators, eto.—aa
 before," |
@@ -1102,7 +1256,8 @@ dist on ‘lands allotted to him for the purpose, etd,,—ais before,"
 
 A mun with shaved head (munda) or braided hai ae ae desirous to earn livelihood is 8 SPs under the
 
-ise of an ascetic practising austertics, Such a spy siur-Sinded by a. hast of disciples with shaved head or Leaded hair may take his abode in the suburbs of a city, and pretend as a person barely living on a handful of vegetables or Meadow grass (yavasaroushti) taken once in the interval of a month or two, but he may take in secret his favourite food-stuffs (gidhamishtamihinun). ,
+ise of an ascetic practising austertics, Such a spy siur-
+Sinded by a. hast of disciples with shaved head or Leaded hair may take his abode in the suburbs of a city, and pretend as a person barely living on a handful of vegetables or Meadow grass (yavasaroushti) taken once in the interval of a month or two, but he may take in secret his favourite food-stuffs (gidhamishtamihinun). ,
 
 Merchant spies pretending to be his diaciplea may worship him as one possessed of preternatural powers. His other disciples may widely proclaim thot “this ascetic.is an wocomplished expert of preternatural powers.” ;
 
@@ -1114,7 +1269,8 @@ py HAUTILYA'S
 
 execution of the seditious, rewards for the jood, forecast of foreign affairs (videda provrittivijfidnam), saying, this will happen to-day, that to-morrow, and that this king will do,” Such assertions of the ascetic his disciples shall corroborate (by adducing facts and figures).
 
-He shull also foretell not only the rewards which per-‘sons possessed of foresight, eloquence, and bravery are likely to receive at the hands of the king, but also probable changes in the appointments of ministers.
+He shull also foretell not only the rewards which per-
+‘sons possessed of foresight, eloquence, and bravery are likely to receive at the hands of the king, but also probable changes in the appointments of ministers.
 
 The king's minister hall direct his affairs in conformity to the forecast made by the ascetic. He shall appease with offer of wealth and honour those who have had some wellknown cause to be disaffected, and impose punishments in secret on those who are for no reason disaffected or who are
 
@@ -1125,25 +1281,31 @@ Kautilyn. |
 
 InstitvTION OF Spres.
 Creation of Wandering Syne.
-THOSE rd aa (usambandhingh) who wre to be necessarily 20 fed by the state and are put to study science, palm-20 istry (angavidva), sorcery (midyagata), the duties of the various orders of religious life, tegerdemain (jambhakavidya), and the reading of omens and augury (antarn-chakra), are classmate spies or spies learning by socia) intercourse Such brave despurados of the country who, reckless of iheir own life, confront elephants or tigers in fight mainly for the purpose of earning money are termed fire-brands or fiery epies (tikshna).
+THOSE rd aa (usambandhingh) who wre to be necessarily 20 fed by the state and are put to study science, palm-20 istry (angavidva), sorcery (midyagata), the duties of the various orders of religious life, tegerdemain (jambhakavidya), and the reading of omens and augury (antarn-chakra), are classmate spies or spies learning by socia) intercourse
+Such brave despurados of the country who, reckless of iheir own life, confront elephants or tigers in fight mainly for the purpose of earning money are termed fire-brands or fiery epies (tikshna).
 
 ARTIEASASTICA 33
 
 Those who have no trace of filial affection left in them and who are very erttel and indolent are potsoners (rasada).
 
-A poor widow of Brihman caste, very clover, and desirous to earn her livelihood isa woman ascetic ( , pka), Honoured in the king's harem. such a Worn shall frequent the residences of the king’s prime ministers (mahdmuitrakuliny),
+A poor widow of Brihman caste, very clover, and desirous to earn her livelihood isa woman ascetic ( , pka), Honoured in the king's harem. such a Worn shall frequent the residences of the king’s prime ministers
+(mahdmuitrakuliny),
 
-The same rule ahall apply to women with shaved head (munda), as well as to those Of gdm casie, All these pre wandermy spies (canehdrdh).
+The same rule ahall apply to women with shaved head
+(munda), as well as to those Of gdm casie, All these pre wandermy spies (canehdrdh).
 
 Of these spies, those who are of good family, loyal, reliable, well-trained in the art of putting on oetas ap propriate to countries and trades, and possessed of knowledge of many languages and arts shall be sent by the king to espy in his own country the movements of his ministers,
 
-riests, commaniers of the army, the heir-apparent, the oor-kvepers, the officer in charge of the harem, the mmgistrate (praddstri), the collector-general (sind i), the chamberlain (sannidhdtri), the commissioner (pradeshtri), the city constable (niyaka), the officer in charge of the city (paura), the superintendent of transactions (vydvahdrika), the superintendent of manufactoriea (karmintika), the assembly of councillors eee he heads of departmonts (wihyakshih), the comtissary p Josrepes) and officers in charge of eekeares Teenas 3 tracts.
+riests, commaniers of the army, the heir-apparent, the oor-kvepers, the officer in charge of the harem, the mmgistrate (praddstri), the collector-general (sind i), the chamberlain (sannidhdtri), the commissioner (pradeshtri), the city constable (niyaka), the officer in charge of the city
+(paura), the superintendent of transactions (vydvahdrika), the superintendent of manufactoriea (karmintika), the assembly of councillors eee he heads of departmonts (wihyakshih), the comtissary p Josrepes) and officers in charge of eekeares Teenas 3 tracts.
 
-Fiery spies, such us are employed to hold the royal umbrella, vase, fan, and shoes, or to attend at the throne, chariot, and conveyance shall eapy the public character (bahyam chdram) of these (officers).
+Fiery spies, such us are employed to hold the royal umbrella, vase, fan, and shoes, or to attend at the throne, chariot, and conveyance shall eapy the public character
+(bahyam chdram) of these (officers).
 
 Classmate spies shall convey this tmformation (ie, that gathered by the fiery apres} to the fnatituted of espionnye (samsthdsvarpayeyuh),
 
-Poisoners such as ee ee (sida), a cook (arilika), eget of water for bathing (andpaka) shampooer, the spreader of bed (dstaraka), a barber (kalpaka), toilet-
+Poisoners such as ee ee (sida), a cook
+(arilika), eget of water for bathing (andpaka) shampooer, the spreader of bed (dstaraka), a barber (kalpaka), toilet-
 
 ai maker (prasiduke), & water-servant; servants such as huve taken the i$ ReaD of a hump-backed person, a dwarf, a yigmy (kirdta), the dumb, the deaf, the
 
@@ -1153,20 +1315,23 @@ idiot, the blind ; artisans such as actors, dancers, singers, players on musical
 
 A mendicant woman shull convey this Raise to the institute of espionage,
 
-The immediate officera of the institutes of eapionage (sanisthuinimantevisinah) shall by making use of signs or writing (eumjnitipibhih) set their own spies in motion (to ascertain the validity of the informaticn).
+The immediate officera of the institutes of eapionage
+(sanisthuinimantevisinah) shall by making use of signs or writing (eumjnitipibhih) set their own spies in motion (to ascertain the validity of the informaticn).
 
 Neither tho institutes’ of eapionage nor they (the wandering spies) shall know each other.
 
 If # mendicant wornan is ste at the cntrance, the line of door-keepers, spies under the guise of father and mother (mdtdpitri vyanjandih), wotnen artipans, court-bards, or prostitutes shall, under the pretext of tuking in musical instrinments, or through cipher-writing (gudhalekhya), or by means of signs, convey the information (to its destimed place (chdram nirhareyuh.) :
 
-(Spies of the institutes of espidnage) may suddenly go out-under the pretext’ of long standing disease, on lunacy, or by setting fire (to something) or by administering poison (to some one).
+(Spies of the institutes of espidnage) may suddenly go out-under the pretext’ of long standing disease, on lunacy, or by setting fire (to something) or by administering poison
+(to some one).
 
 When the information thus received from these three different sources is exactly of the same version, it shall be nee reliable. If they (the three sources) frequently differ,
 
 the spies concerned ghall| either be punished in secret or
 dismissed.
 
-Those spies who are referred to in Book TV, “ Removal of Thorns,” shall receive their salaries from those kings (para, i.¢., foreign) with whom they live as servants; but when they aid both the states in the work of catching hold of robbers, they shall beeome recipients of salaries from both the states ‘ubhavavetandh),
+Those spies who are referred to in Book TV, “ Removal of Thorns,” shall receive their salaries from those kings
+(para, i.¢., foreign) with whom they live as servants; but when they aid both the states in the work of catching hold of robbers, they shall beeome recipients of salaries from both the states ‘ubhavavetandh),
 
 * Those whose sons: and wives are kept (as hostages)
 shall be made recipients of salaries from two states and
@@ -1183,7 +1348,9 @@ spies slidll be set in motion. | |
 
 The hump-backed, the dwarf, the eunuch, women of accomplishments, the dumb, and varioua grades of Mle choha esate shall be apies inside their houses,
 
-_ Merchant spies inside forts; sainte ind ascetics in the suburbs of forts: the cultivator and the recluse in country parts; herdamen m the boundaries of the country; in forests, forest-dwellers, dramianiis, und cliefa of Wild tribes, shall be stationod to ascertain the movements of enemics, All these spies shall be very quick in the dispatch Of their work.
+_ Merchant spies inside forts; sainte ind ascetics in the suburbs of forts: the cultivator and the recluse in country parts; herdamen m the boundaries of the country; in forests, forest-dwellers, dramianiis, und cliefa of
+Wild tribes, shall be stationod to ascertain the movements of enemics, All these spies shall be very quick in the dispatch
+Of their work.
 Spies set up by foreign kings shall nlso be found ont by local spies; spies by spies of like profession. Iti is the institutes of espionage, secret or awoved, that set spies in motion,
 
 Those chiefs whose inimical design has been found ont by spies supporting the king's cause shall, in view of affording Opportunity to detect the epics of foreign kings, be made to live on the boundaries of the state;
@@ -1195,7 +1362,8 @@ Kautilya, | |
 
 CHAPTER NIITL
 
-PRorection op Parrins vor: on acatsst Onz's OWN Garse in Oxn’'s Ows STATE.
+PRorection op Parrins vor: on acatsst Onz's OWN
+Garse in Oxn’'s Ows STATE.
 
 HAVING set up spies over his prime ministers (mahdmatra), the king shall proceed to espy both citizens and country 1wople.
 
@@ -1206,11 +1374,14 @@ levying heavy fines and taxes,” |
 
 Against those who seem to commend this opinion, another spy may interrupt the speaker and say :—
 
-“People suffering from anarchy as illustrated by the proverbial tendency of a large fish swallowing o small one (matsyanydyabhibhiitah prajih), frst’ elected Manu, the Vailvasvata, to be their king; and allotted one-sixth of the prains grown and one-tenth of merchandise as sovereign
+“People suffering from anarchy as illustrated by the proverbial tendency of a large fish swallowing o small one
+(matsyanydyabhibhiitah prajih), frst’ elected Manu, the
+Vailvasvata, to be their king; and allotted one-sixth of the prains grown and one-tenth of merchandise as sovereign
 
 gg (dues. Fed by this payment, kings took upon them-
 
-selves: the responsibility of maintaining the safety and security of their subjects (vogakshemavahih), and of being answerable for the sins of their subjects when the principle of levying just punishments and taxes has been violated. Hence hermits, too, provide the king with onesixth of the grains gleaned by them, thinking that ‘it isa tax payable to him who protects us.’ Tt is the king in whom the daties of both Indra (the rewarder) and Yama (the punisher) are blended, and he is s visible dispenser of paunishments and rewards (heda-prasdda); whoever dis-. regards kings will be visited with divine punishments, too.
+selves: the responsibility of maintaining the safety and security of their subjects (vogakshemavahih), and of being answerable for the sins of their subjects when the principle of levying just punishments and taxes has been violated. Hence hermits, too, provide the king with onesixth of the grains gleaned by them, thinking that ‘it isa tax payable to him who protects us.’ Tt is the king in whom the daties of both Indra (the rewarder) and Yama
+(the punisher) are blended, and he is s visible dispenser of paunishments and rewards (heda-prasdda); whoever dis-. regards kings will be visited with divine punishments, too.
 Hence kings shall never be despised.”
 
 Thus treacherous opponents of sovereignty shall be silenceil,
@@ -1238,11 +1409,13 @@ hte: t Ty Sloku-iatrn.
 
 ‘Qh KatTinga's
 
-Wisntne oven Factions rok of AGAINST AN ELNEMY’S CAUSE I§ aN FANEMY'S STATE.
+Wisntne oven Factions rok of AGAINST AN ELNEMY’S
+CAUSE I§ aN FANEMY'S STATE.
 
 Prorrcrion of parties for or against one’s own cause m one's own atate has been dealt with; Similar measures in, connection with parties in a foreign state are to be treater of.
 
-Those who are delnded with false promise of large rewards: those of whom one party, though equally skilful as another party in artistic work or in turing out productive or beneficial works, 6 slighted by bestowing larger towards on its rival party; those who are harassed hy courtiers (Vallabha-veruddhih); those who are invited to be slighted; those who are harassed by banislument; those whe in spite of their large outlay of money have failed in their undertakings; thode who are prevented from the exercise of their nights or from taking possession of their inheritance; those who heave fallen from their ronk anil luemours in government service; those who ure shoved to the corner by their own Kinsmen; those whose women are Violently assaulted; thoay who ure thrown m jail; those who are punished in secret; thoaa who aro warned of their misdeeds; thase whose property has been wholly confisented; those who have long auffered from imprisonment ; those whose relatives are banished—all these come tinder the group of provoked persons.
+Those who are delnded with false promise of large rewards: those of whom one party, though equally skilful as another party in artistic work or in turing out productive or beneficial works, 6 slighted by bestowing larger towards on its rival party; those who are harassed hy courtiers (Vallabha-veruddhih); those who are invited to be slighted; those who are harassed by banislument; those whe in spite of their large outlay of money have failed in their undertakings; thode who are prevented from the exercise of their nights or from taking possession of their inheritance; those who heave fallen from their ronk anil luemours in government service; those who ure shoved to the corner by their own Kinsmen; those whose women are
+Violently assaulted; thoay who ure thrown m jail; those who are punished in secret; thoaa who aro warned of their misdeeds; thase whose property has been wholly confisented; those who have long auffered from imprisonment ; those whose relatives are banished—all these come tinder the group of provoked persons.
 
 _ He who has fallen a-victim to misfortune by his own misdeeds: he who ts dffended (by the king); he whose sinful deeds are brought to lght; he who is alarmed at the award of punishment ong man of like guilt: he whose lands luve been confiscated; he whose rebellions spirit, is put down by coercive measures; he who, as a superintendent of all government departments, has suddenly amassed a large amount of wealth; he who, ov « relative of such a nich man aspires to inherit hie wealth; he who isdisliked by the king ; and he who hutes the king,—all these come under the group of persons alarmed.
 
@@ -1252,7 +1425,8 @@ He who is impoverished; he who has lost much wealth; ‘he who ia niggardly; he 
 
 Ho who is self-sufficient; be who is fond of honours; he who is intolerant of his rival's hunotr; he who ts esteemed low; he who ia of a fiery spirit; he who ia foolhardy as well 2s -he who is not content with what he has been enjoying,—all these come under the group of haughty persons.
 
-Of these, he who clings to ® particular faction shall be 60 deluded by epies with shaved head or braided hair ns to believe that he is intriguing with that party, Partisuns under provocation, for exaniple, may be won over by telling that ‘just as an elephant in rut and mounted over by a driver under intoxication tramples wider ita foot whatever it comes nerves, 60 this king, dispossessed of the eye of sdiened, blindly attempts to oppress both citizens and country -peonle it is possible to restrain him by setting up th gee phont aginst him; so have forbearance enough (to wait),”
+Of these, he who clings to ® particular faction shall be 60 deluded by epies with shaved head or braided hair ns to believe that he is intriguing with that party, Partisuns under provocation, for exaniple, may be won over by telling that ‘just as an elephant in rut and mounted over by a driver under intoxication tramples wider ita foot whatever it comes nerves, 60 this king, dispossessed of the eye of sdiened, blindly attempts to oppress both citizens and country -peonle it is possible to restrain him by setting up th gee phont aginst him; so have forbearance enough
+(to wait),”
 
 ie
 
@@ -1282,7 +1456,8 @@ Likewise friends of w foreign king may -aleo be won ever by means of porsuution 
 
 Havine gained a firm hold on the affection of both local und foreign parties both in his own and enemy's state, the king shall proceed to thmk of administrative measures.
 
-All kinds of administrative measures ure preceded by deliberations in a well-formed council, Ths subject matter of a council shall be entirely secret and deliberations in it shall be so carried that even birds cannot see them; for it is eaid thot the seerecy of counsels was divulged by parrots, minas, dogs and other low creatures of mean birth. Hence without providing himself with sufficient safeguard agaist diselosure, ho shall never enter into deliberations in & Whoever discleves counsels shall be torn to pieces.
+All kinds of administrative measures ure preceded by deliberations in a well-formed council, Ths subject matter of a council shall be entirely secret and deliberations in it shall be so carried that even birds cannot see them; for it is eaid thot the seerecy of counsels was divulged by parrots, minas, dogs and other low creatures of mean birth. Hence without providing himself with sufficient safeguard agaist diselosure, ho shall never enter into deliberations in &
+Whoever discleves counsels shall be torn to pieces.
 
 The diselostire of counsels may be detected by observing changes in the attitude and countenance of envoys, ministers, and masters. Change in conduct is change m attitude (iigitamanyathdvrittih); and observation of physical appearance is countenance (akpitigrahapamékérah),
 
@@ -1290,7 +1465,8 @@ The diselostire of counsels may be detected by observing changes in the attitude
 
 ARTHASASTRA ol
 
-Maintenance of the secrecy of a conuncil-matter, and keeping guard over Officers that have taken part in the doliberation over it (shall he strictly observed) till the time of Slarting the work so considered approaches,
+Maintenance of the secrecy of a conuncil-matter, and keeping guard over Officers that have taken part in the doliberation over it (shall he strictly observed) till the time of
+Slarting the work so considered approaches,
 
 Carelessness, intoxication, talking in sleep, love and
 
@@ -1302,7 +1478,8 @@ Whoever is of hidden nature or is: disregarded will disclose counsels. Hence sto
 
 “Hence no outside person shal) know anything of the work which the king has in view. Only those whi are employed to carry it ont shall know it eithor when it begun or when accomplished."
 
-"No deliberation,” says Visdliksha, “ made by a single person will be successful; the nature of the work which a sovereivn has to do is to be inferred from the consideration of both the visible and invisible causes: ‘The perception of what is not or cannot be seen, the conclusive decision of whatever is seen, the clearance of doubts as to whatever is susceptible of two opmions, and the mference of the whole when only a part is seen—all this is possible of decision only hy ministers. Hence he shall sit at deliberntion with DETSONS of wide intellect:
+"No deliberation,” says Visdliksha, “ made by a single person will be successful; the nature of the work which a sovereivn has to do is to be inferred from the consideration of both the visible and invisible causes: ‘The perception of what is not or cannot be seen, the conclusive decision of whatever is seen, the clearance of doubts as to whatever is susceptible of two opmions, and the mference of the whole when only a part is seen—all this is possible of decision only hy ministers. Hence he shall sit at deliberntion with
+DETSONS of wide intellect:
 
 He shall despise none, but hear the opinions of all A wise man shall make use of even a child's sensible utterance."
 
@@ -1317,11 +1494,13 @@ oa TrILYA'S
 hall-heartedly. ‘Thieia a serious defect. Hence he ehall consult such persis as an believed to be capable of giving decisive opinion regarding those works shout which he seeks for advice. If he consults thus, he can secure good alviee
 as wolt as secrecy of counsel.” |
 
-"Not so” says Koutilya, “for this (kind of seeking for ndvice) is infinite and autos Hw shall consult three or four ministers. Consultation witha single (ininister) may not lead to any definite conclusion in cases of complicated ‘sation, A single minister proceeds wilfully and without vostraint, In deliberating with two ministers, the king may be overpowered by their combined aetion, or inperilled by theiy mutual dissensian, But with three or four ministers jie will not come to any serious erief, bot will arrive at sitinfactory results. Pith ministers more than four in number, he will have to come Loa ducision aftern good deal af trouble; nor will secrecy of counsel be mamtained without much trouble. In sccordanee with the requirements of place; time, and natire of the work in view, he may, ## he deems it proper, deliberate with one or two tamisters oT by hinuelf.
+"Not so” says Koutilya, “for this (kind of seeking for ndvice) is infinite and autos Hw shall consult three or four ministers. Consultation witha single (ininister) may not lead to any definite conclusion in cases of complicated
+‘sation, A single minister proceeds wilfully and without vostraint, In deliberating with two ministers, the king may be overpowered by their combined aetion, or inperilled by theiy mutual dissensian, But with three or four ministers jie will not come to any serious erief, bot will arrive at sitinfactory results. Pith ministers more than four in number, he will have to come Loa ducision aftern good deal af trouble; nor will secrecy of counsel be mamtained without much trouble. In sccordanee with the requirements of place; time, and natire of the work in view, he may, ## he deems it proper, deliberate with one or two tamisters oT by hinuelf.
 
 Means to carry ont works, command of plenty of men and woalth, allotment of time and place, remedies against dungers, and final success are the five constituents of every counoil-deliberation.
 
-‘The kg may aak his ministers for their opinion either individually or collectively, and ascertain their ability by ‘nding over the reasons they assign for their opinivns,
+‘The kg may aak his ministers for their opinion either individually or collectively, and ascertain their ability by
+‘nding over the reasons they assign for their opinivns,
 
 He shall jose no time when the opportunity waited for arrives; nr shall he ait long at consultation with those whose parties he intends te hurt.
 
@@ -1334,16 +1513,19 @@ i
 
 The school of Wsanns eny that it shall consist of #wenty members:
 
-But Kautilya hoide that itahall consist of ms ttiany mets bers asthe needs:of his dominion require (yuthdeirmarth-Var).
+But Kautilya hoide that itahall consist of ms ttiany mets bers asthe needs:of his dominion require (yuthdeirmarth-
+Var).
 
 Those ministers shall have to consider all thal concerns the parties of both the king und his enemy, They. shall ales eet themselves to aturt the work that isnot yel begun,
 to coniplete what has been: hegun, | iprove what has been
 iceimplished, and to enforce strict obedienée to ‘orders
 (nivogaaem pedis). |
 
-He shall supervise works in company with his ofheerr that are near (deunnaih}: and eonault by sanding write (jutraraiopreshanenal those that are (not) nemr (isan)
+He shall supervise works in company with his ofheerr that are near (deunnaih}: and eonault by sanding write
+(jutraraiopreshanenal those that are (not) nemr (isan)
 
-One thousand gages form Indra’s nasembly of ininiaters (mantriparishad), ‘They are his eyea. Heneo he 1s called, thousind-eved though he possesses Only two eyes.
+One thousand gages form Indra’s nasembly of ininiaters
+(mantriparishad), ‘They are his eyea. Heneo he 1s called, thousind-eved though he possesses Only two eyes.
 
 In works of emergency, he shall call both his tamisters and the dssexubly of niinisters (mantrrpo mantnparinhadin ehn), and tell themof the same: He shall do whatever the wajority (bhdyishthah) of the members suggest or whatever course of kotion lending to success (hiryasiddhibaram va) they point out. And while doing any work,
 
@@ -1387,7 +1569,8 @@ ANTHASASTRA a5
 
 A displeased enemy may be told —
 
-“Messengers are the mnouth-piedes of kings, not anly of thyself, btit aft all; hernise Hees WhO, in hhe fie ul Werpntis rived agaitint them, have to express thele nubssian ds exactly as they are eniruvte! with do not, though
+“Messengers are the mnouth-piedes of kings, not anly of thyself, btit aft all; hernise Hees WhO, in hhe fie ul
+Werpntis rived agaitint them, have to express thele nubssian ds exactly as they are eniruvte! with do not, though
 Outensia, deverve death; where |p then rowan to put
 messengers of Brdhman caste to death? This is another's speech. This (i.e. delivery af thal speech rerhabin) bs the duty of inessengers.”
 
@@ -1403,7 +1586,8 @@ jt ja well-knoww that the intentions of envoys are ascortained while they ire as
 
 disposed to his own dnaster, aa well an the conspiracy of hostile factions, and urerstand the loyalty or disloyalty of the people to the enemy besides any aesiilable pointe,
 
-if there iv ny, powsitolity of carrying on any such eon-Yersation (canversstion with the people regarding ther loyalty), ke may try to gather each information by obsarving the talk of beggars, intoximited and insane persons or af persons babbling in ret oy by observing the signs made in phices of pilyrimage and tenuples ar by ae paint ings anil secret writings ( ohitre-pidhu-likhya-samyndhil), :
+if there iv ny, powsitolity of carrying on any such eon-
+Yersation (canversstion with the people regarding ther loyalty), ke may try to gather each information by obsarving the talk of beggars, intoximited and insane persons or af persons babbling in ret oy by observing the signs made in phices of pilyrimage and tenuples ar by ae paint ings anil secret writings ( ohitre-pidhu-likhya-samyndhil), :
 
 Whitever information he this gathers he shall try to best by intrigues wnnkes of the clementa of sovereignty of hia own master; but he aholl only aav in reply, ‘All isknown to thee” Nor dhall he disclose: the means employed (by his master) to wchieve an end in view.
 
@@ -1431,7 +1615,8 @@ AR TITASASTIEA Ay
 
 ithe mischiet of) foreign envoys by employing counter envoys, epion and vieble and mvisible wath,’
 
-[Thins ends Chapter XVI, “The Mission of Finvoye" in Book I, “Cencerning Distipline" of the Arthaldatra of Kaupilya.)
+[Thins ends Chapter XVI, “The Mission of Finvoye" in Book I, “Cencerning Distipline" of the Arthaldatra of
+Kaupilya.)
 
 CHAPTER XVM.
 Paoreotios: oF PRecns.
@@ -1447,10 +1632,12 @@ Ever since the birth of prinow, the king shall take specuil eure of then,
 
 “This is," says Vieslilesha, “ornelty, destruction of
 
-93 farting, and extirpation of the seed of the race of “ Kahattrivas, Henée it la better fo keep them under
+93 farting, and extirpation of the seed of the race of
+“ Kahattrivas, Henée it la better fo keep them under
 gnard in a definite plice,” | |
 
-“This,” any the school of Parisara, “ is akin to the fear fram nu jurking snake (ahibbayam); for» prince tnay think ‘that apprehensive of danger, hie father has locked him. up, and may attempt to put his own father an his lap, Hence jt is better to keep-a primce under the custody af bowndary giards or inside » fort,”
+“This,” any the school of Parisara, “ is akin to the fear fram nu jurking snake (ahibbayam); for» prince tnay think
+‘that apprehensive of danger, hie father has locked him. up, and may attempt to put his own father an his lap, Hence jt is better to keep-a primce under the custody af bowndary giards or inside » fort,”
 
 “This,” suys Piduna, “is ukin to the fear (from a wolf in the midst) of a flock of sheep (aurabhrakam bhayam); for after understanding the couse of hie rustication, he may avail himself of the opportunity to make an alliance with
 
@@ -1464,9 +1651,11 @@ away from his own atate."
 
 “This,” sayy Karmnipadante, “is akin to the position of wcall (vatdastlliitian); for just as «man milks i cow with the help of its calf, so the foreign king muy mili (renee) the prince's fathor Henow it in better to make h prince live with hie maternal relations.”
 
-“This,” Sayn Vittavyadhy “is akin to the position of a fliagt (dhynji métat): for ws in the ease of Aditi and Rantika, the prince’ anuiternal! relations tay, unftrling this flag, go on begging. Hence princes may be suffered to dissipate their lives by sensual excesses. (grdmyadharma) ae as revelling sons do not ilistie their indulgent abhier”
+“This,” Sayn Vittavyadhy “is akin to the position of a fliagt (dhynji métat): for ws in the ease of Aditi and
+Rantika, the prince’ anuiternal! relations tay, unftrling this flag, go on begging. Hence princes may be suffered to dissipate their lives by sensual excesses. (grdmyadharma) ae as revelling sons do not ilistie their indulgent abhier”
 
-“This,” says Kautilya, "1s death in ite; for no sooner iparoyal family with # prince or princes given bo dissypation attucked, than i} pernabes like aoworm-eaten piece of wood, Henee whim the queenattams the age favourable for procreation, priests ahall offer to Ind and Byihas this requisite oblatinns, Whenshe is hig with w,child, the king. thal (jbeerve the instrnctions of midwifery with regard to “estution and delivery, After delivery, the prosts shall petform the prescribed purificatary cerumonials. When the prince attains the necessary age, adepits shall Leain lim can proper disehpline,”
+“This,” says Kautilya, "1s death in ite; for no sooner iparoyal family with # prince or princes given bo dissypation attucked, than i} pernabes like aoworm-eaten piece of wood, Henee whim the queenattams the age favourable for procreation, priests ahall offer to Ind and Byihas this requisite oblatinns, Whenshe is hig with w,child, the king. thal (jbeerve the instrnctions of midwifery with regard to
+“estution and delivery, After delivery, the prosts shall petform the prescribed purificatary cerumonials. When the prince attains the necessary age, adepits shall Leain lim can proper disehpline,”
 
 “Any one of the classmate spies,” pay (politicians known pa) Ambhivas, “toy allure the prince towards bnnting, gambling, quor, and women, and instigate him to atteck hie own fither and enntch the reins of government in his own hamndi« Another spy ahall prevent him from eneh
 
@@ -1474,7 +1663,9 @@ away from his own atate."
 
 ARTHASASTRA oi
 
-tawirds: him: as tosay "thine ane we Whe under the feniptation af youth, he tuna lis “ye Lowsrds wonen, pare wornen onder the digruise: of Aryns shall, tb tie hit jn) in lonely plices, iernfy him: whe Fond of liquor, he ‘hall ie terrified hy making him drink “unk Liquor 4s bn adulterated with nirentica ivdgnyinitd: when fond of Himbling, he shull be terrified by spies under the Gisgritiee of fratillent pérsons; when fond of hunting, he whall Be terrified by spies under the disrutse of highway robibits « anid when Uealnoiis al Wttwckiny bik own fnther. te shill, under the pretence of compliatice, he mutundly porsunded af the evil HONE YUeNCES Ol aneh attempts, by telling: a kin not mie by # mare wish: failure af thy attempt wil bring about thy ow death: stivvess makes thee fall into hell and: causes the peopl: to lament (for thy father) und destroy the ci ly cloid loka lhehtavadhacchin,4.<,, thyeelf},"’
+tawirds: him: as tosay "thine ane we Whe under the feniptation af youth, he tuna lis “ye Lowsrds wonen, pare wornen onder the digruise: of Aryns shall, tb tie hit jn) in lonely plices, iernfy him: whe Fond of liquor, he
+‘hall ie terrified hy making him drink “unk Liquor 4s bn adulterated with nirentica ivdgnyinitd: when fond of
+Himbling, he shull be terrified by spies under the Gisgritiee of fratillent pérsons; when fond of hunting, he whall Be terrified by spies under the disrutse of highway robibits « anid when Uealnoiis al Wttwckiny bik own fnther. te shill, under the pretence of compliatice, he mutundly porsunded af the evil HONE YUeNCES Ol aneh attempts, by telling: a kin not mie by # mare wish: failure af thy attempt wil bring about thy ow death: stivvess makes thee fall into hell and: causes the peopl: to lament (for thy father) und destroy the ci ly cloid loka lhehtavadhacchin,4.<,, thyeelf},"’
 
 Whena king has anonly. son wie is either devord of worldly pleasures ar ig a favourite child, thie king mar kesp him under ¢hains, Ifa king has many sons, he may deni! soni Of them: ti where thera tno hoit APPL, ner a
 child either just buen or in the embryo, |
@@ -1485,7 +1676,12 @@ Sone area? three hands: those of shiny trtelligence ;
 
 thoae of stugnant intelligence; and thow «af perverted iavind,
 
-Whoever carries into pructivr whatever he te tunght conremme mghtoousness and wealth jsine uf shivep imtelli-RetloD . Whoever never carribs inte prictive the good tnetrne-Slisia a has itubibed is one of slagnant intdlivence: and Whibevet thtungies himeclf in danvers farid ju tees rightente-: wealth t one of perverted mind
+Whoever carries into pructivr whatever he te tunght
+conremme mghtoousness and wealth jsine uf shivep imtelli-
+RetloD . Whoever never carribs inte prictive the good tnetrne-
+Slisia a has itubibed is one of slagnant intdlivence: and
+Whibevet thtungies himeclf in danvers farid ju tees rightente-
+: wealth t one of perverted mind
 
 Ifa king has an only son (of the last types, atternpbs
 
@@ -1497,7 +1693,8 @@ When a king is too old or diseased fia beget sone), he as appoint a tonteral ret
 
 40 KAUTILYA 5
 
-af hisorany one of his neighbouring kings possessed of good dnd amicible qualities to sow the peed in his own field (kahdtrobijum, f.¢., to beget « #om on ts wile.)
+af hisorany one of his neighbouring kings possessed of good dnd amicible qualities to sow the peed in his own field
+(kahdtrobijum, f.¢., to beget « #om on ts wile.)
 
 Tit never shall a wicked and an only sen be installed on the royal throne.
 
@@ -1520,7 +1717,8 @@ yovurmment in enoimut Indin. | of oligumhical forms ot
 
 41
 
-lth also weleomes and respects gnesta of good character. gg 0 Besiding therein he tony provide himself with men ‘tnd Money, contract marriage-conumection with inthi-
+lth also weleomes and respects gnesta of good character. gg 0 Besiding therein he tony provide himself with men
+‘tnd Money, contract marriage-conumection with inthi-
 
 ential personages, and not only make alliance with wild
 
@@ -1555,7 +1753,8 @@ king's death), and kept ander guard im ao definite
 3 locality, Or if the king has many sons, an mniruly prince may be banished.’
 
 | Thus ends Chapter XVIII,“ The Conduct of a Prnee
-kept under Restraint and the Treatment of w Restrained Prince,” in Book I, “ Concerning Discipline" of the: Artha-
+kept under Restraint and the Treatment of w Restrained
+Prince,” in Book I, “ Concerning Discipline" of the: Artha-
 éfistra of Kautilva. |
 
 CHAPTER XIX.
@@ -1566,7 +1765,8 @@ If he ts reckless, they will not only be reckless likewise, but alsp eat into hi
 
 ‘He shall divide both the day and the night into eight
 
-nilikas (14 hours), or according to the length of the shadow (cast by n pnenion standing in the sun): the ahadow of three purushde (36 afigulas or inches), of one purnshd (14% inches), of four ahgulie (4 inches), and absence of shadow denoting midday are the four one-eighth divisions of the forenoon ; like divisions (in the reverse order) in the afternoan.
+nilikas (14 hours), or according to the length of the shadow
+(cast by n pnenion standing in the sun): the ahadow of three purushde (36 afigulas or inches), of one purnshd (14% inches), of four ahgulie (4 inches), and absence of shadow denoting midday are the four one-eighth divisions of the forenoon ; like divisions (in the reverse order) in the afternoan.
 
 Of theee divisions,* during the first one-eighth part of
 
@@ -1614,7 +1814,8 @@ a (Ln Stoks-auetre till the end of the chapter.
 
 Having seated himself in the room where the moered fire has been kept, he ehall attend to the bisiness-af- plrysicinnh and ascetics practiving iteterities; and that in oom pany with his high priest and teicher and after preliminary silutation (to the petitionces),
 
-Accompanied by parsons proficient in the three sciences (trividyn) but not alone lyst the petitioners be offended, he ahall look to the business of these who are practising wusteritied, ia well ag of those who ore experta in witehernft
+Accompanied by parsons proficient in the three sciences
+(trividyn) but not alone lyst the petitioners be offended, he ahall look to the business of these who are practising wusteritied, ia well ag of those who ore experta in witehernft
 
 Of » king, the ruligious -yow is lis readiness to action ; satisfactory discharge of duties ia his performance of sacrifice; equal attention to all ia the offer of foes nnd ablution towards consecration.
 
@@ -1639,17 +1840,23 @@ and a ditch, and provided with » door, ma ©
 ANTRASASTRA a5
 
 | Ne shell constrict his, cwt maidentinl palace after the
-model of his treavary-house ; or he niny have his residential ‘abode in the centre of the delusive chamber (méhanngyiha), ‘Provided with eeoret papeayes made into the wally; or i an Gnader rand chamber provided with the fipures af goddespes and of altwrs (¢haitya) carved on the wooden door-frume, and conmoicted with many underground pasaayes for oxit;
-Orin An upper storey provided with & staireaée hidden in o wall, with a pamage for exit made in o hollow pillar, the Whole building bemg so constructed with mechanical contrivance aa to be caused to full down when necessary.
+model of his treavary-house ; or he niny have his residential
+‘abode in the centre of the delusive chamber (méhanngyiha),
+‘Provided with eeoret papeayes made into the wally; or i an
+Gnader rand chamber provided with the fipures af goddespes and of altwrs (¢haitya) carved on the wooden door-frume, and conmoicted with many underground pasaayes for oxit;
+Orin An upper storey provided with & staireaée hidden in o wall, with a pamage for exit made in o hollow pillar, the
+Whole building bemg so constructed with mechanical contrivance aa to be caused to full down when necessary.
 
 Or considering the danger from his own clissmates:
 (stluidhvayi), such contrivances as the above, mainly intended na safes against danger, ny he mule on occa sions Of danyer or otherwise ma he deems fit.
 
-No other kind of firw can born that harem which is Ahrice ¢irctimanmbulated from night to left by mw fire of himan make (imantishinighine); nor can there be kindled any other fire, Norcan fire destroy that huren the walls
+No other kind of firw can born that harem which is
+Ahrice ¢irctimanmbulated from night to left by mw fire of himan make (imantishinighine); nor can there be kindled any other fire, Norcan fire destroy that huren the walls
 of which sre made of mod mixed with ashes produced | by
 Uehtuing and wetted in hail-water (kuraka-viiri),
 
-Poisonous snakes will not dare to enter into such buildimg 16 wre provided with Jivanti (Pederm Fortidn), avéte (Aconitom Ferox}, woshkakupushpa (7), and vandikn (Eipidendrim ‘Tesselatorm), and nenare protested by the branches. of péjite (") and of aévattha (Ficus Religiosa),
+Poisonous snakes will not dare to enter into such buildimg 16 wre provided with Jivanti (Pederm Fortidn), avéte
+(Aconitom Ferox}, woshkakupushpa (7), and vandikn (Eipidendrim ‘Tesselatorm), and nenare protested by the branches. of péjite (") and of aévattha (Ficus Religiosa),
 
 Catt, poadocks, munvooses, and the spotted deer eat
 
@@ -1657,7 +1864,8 @@ Pyirots, minas (Gkrika), and Malbar birds (bhyriigardja) abriek when they perdwi
 
 The heron fcramoha) swoons in the verity of poison; » gq the pheasant: (jfvanjivaka) feels distress; the youth-
 
-~ fal cuckoo (mattakdkila) dies; the eyes of partridge (chakdia) are reddened. —
+~ fal cuckoo (mattakdkila) dies; the eyes of partridge
+(chakdia) are reddened. —
 
 Thue rumodies shall be applied ugainnt fire and poison,*
 
@@ -1665,7 +1873,8 @@ On one side in the rear of the harem, there «hall be mide for the residence of 
 
 45 KAUTILYA'’S
 
-disenses, but also with well known pot-herbe (prakhydtemunethdvriksha), and a waler-reservoir; outside these cor ‘tae the residences of princes and princesses: in front {of the Jatter building), the toilvt-yround (alaikdra bhitimih), the comnci-ground {mantrablimih), the court, and the offices of the hairappsrent and of superintendents:
+disenses, but also with well known pot-herbe (prakhydtemunethdvriksha), and a waler-reservoir; outside these cor
+‘tae the residences of princes and princesses: in front {of the Jatter building), the toilvt-yround (alaikdra bhitimih), the comnci-ground {mantrablimih), the court, and the offices of the hairappsrent and of superintendents:
 
 in the intervening places between two compartments, the army of the officer in charge of the harem uhull be stahionid,
 
@@ -1680,7 +1889,10 @@ Righty men and fifty wonten under the guise of fathers and mothers, und aged per
 
 Every pwrsou im the harem. shall live in the iplace iesigtied to him, und slall never move to the place assigned to othirs. No one of the harem. shall at any time keep company with any outéider,!
 
-The passage of all kinds of commodities from of into the hnreni shall be restricted and shall, after cureful exami-‘Ration, be allowed to reach their destination either inaido Or mitaide the harem as miicated by the seal-mark (mudni).
+The passage of all kinds of commodities from of into
+the hnreni shall be restricted and shall, after cureful exami-
+‘Ration, be allowed to reach their destination either inaido
+Or mitaide the harem as miicated by the seal-mark (mudni).
 
 (‘Thus ends Chapter XX, "Duty towards the Harem” in Book I, “Concerning Diszipline of the Arthudistra of
 Kautilyn, |
@@ -1752,7 +1964,8 @@ Musicinns ahall entertain the king with those kinds of
 
 AMGAHentA in Which weapons, firg, lind poison are not imade tise of. Musical instrimenta ae well ae the ornumenta: of horses, chariota, und elephants hall invariably be kept
 
-inside (the harem), ‘The king shall mownt over chariots or beasts of burden
+inside (the harem),
+‘The king shall mownt over chariots or beasts of burden
 
 only when they aro first mounted over by hie hereditary
 
@@ -1762,7 +1975,8 @@ He «hall got into a boot only when it i9 piloted by a trustworthy asilor and is
 
 beaten; und (whilo bouting on a yood #lipy hit wemiy slawll all tbe while setuid on the bank or the ahore.
 
-He shull get into mach water asis free from large fishes (matsyn) aod crocoiiles. He shall ramble only im soch forests as are freed {rom enakes and crocediles (graha}.
+He shull get into mach water asis free from large fishes
+(matsyn) aod crocoiiles. He shall ramble only im soch forests as are freed {rom enakes and crocediles (graha}.
 
 With « view of soquiring efficiency in the dell of
 shooting arrows a) inoving objects, lie ehall engaye himself
@@ -1791,7 +2005,8 @@ He shall go to witness festive trains, fairs (yatral procession, or sacrificial 
 
 Just as he attends to the personnal safety of others throngh the agency of spies, so a wise king’ shall also take bare to secure his person from external dangers.’
 
-Thus ends Chapter XX, “ Versonal Safoty ~ in Book T, “Concerning Diseipline” af the Arthasastra: of Kantilyn.
+Thus ends Chapter XX, “ Versonal Safoty ~ in Book T,
+“Concerning Diseipline” af the Arthasastra: of Kantilyn.
 With this, the Book I, * Concerning Discipime ” of the
 
 Arthadistra of Kautilva, has ended. |
@@ -1806,7 +2021,8 @@ CHAPTER L
 
 FoussMation oF VILLAnks.
 
-mraen by inducing foreigners to immigrate (paradesapra-E villiinens) or by causing the thickly-populated centres of hia'own kingdom to send forth the excessive population isvadéSibhishyandavimanéon va), the king muy. contract villages either on new sites or on old rnin (bhitapirvemabititapirvamn wa").
+mraen by inducing foreigners to immigrate (paradesapra-
+E villiinens) or by causing the thickly-populated centres of hia'own kingdom to send forth the excessive population isvadéSibhishyandavimanéon va), the king muy. contract villages either on new sites or on old rnin (bhitapirvemabititapirvamn wa").
 
 Villages consisting each of not lees than » )innilred fatnities and of not tore than five-hundrod families of uzricultural people of Sidra caste, with boundaries extending os fir ma i kiddy (2250 vie.) or bwo, and capable of proteuti éuch other shall be formed. Boundaries shall be denoted
 
@@ -1826,7 +2042,8 @@ There shall be set up 8 sthiniya ( fortress: of that name) in the centre of eivh
 
 There hall be constructed m the extremities of the kingdom forts manned by indary-guarde (antapala) whose duty shall be t yiard the entrances mto the kinydor. ‘The interiur of the kingdom ehall by watched by trapkeopers (vigurika), archers (ééhura), hunters (pulinila), chindilas, and wild tribes (arayyachdrn),
 
-‘Those who perform sucrifices (citvik), spiritual guides, Aa aod thoss learned in the Vedas shall be granted
+‘Those who perform sucrifices (citvik), spiritual guides,
+Aa aod thoss learned in the Vedas shall be granted
 
 rahimadsya lauds yielding sufficient produce and exempted from: taxes and fines (adupdhkurint).
 
@@ -1839,7 +2056,8 @@ a7 payers (kinnada) only for fife (ekapurushikdn). Un
 * prepared lands shall not be taken away from those
 who are proparing them for cultivatint.
 
-Bands may be ednfiseated from those who do not cultivate thea: and given to others; or they may be cultivated by village lubourers (grimubhpitakn) and traders (yuidehaka), lest those owners who do not properly caltivate them might pay leas (to the government), If cultivators poy bheit taxes easily, they may be favourably sapplied with ninina, cattle, anil money,
+Bands may be ednfiseated from those who do not cultivate thea: and given to others; or they may be cultivated by village lubourers (grimubhpitakn) and traders
+(yuidehaka), lest those owners who do not properly caltivate them might pay leas (to the government), If cultivators poy bheit taxes easily, they may be favourably sapplied with ninina, cattle, anil money,
 
 Tho king shall bestow on cultivators only such favour and remission (anugrahaparihdrag) as will tand to awell the treastiry, ened shall eyolll anc ae will deplete it
 
@@ -1853,7 +2071,8 @@ He shall carry on mining operations and manufactures, exploit timber ami elephan
 
 ARTHASAMTILA 43
 
-He shall also .construct reservoirs (sétu) filled with Water either perennia) or diriwn from somo other, source:
+He shall also .construct reservoirs (sétu) filled with
+Water either perennia) or diriwn from somo other, source:
 Or ht may proves with sites, rouds, timber, and other mceswary things these who constrapt reservoirs of their own wecord, Likewise in the construction of places of pilgrimage (punyasthina) und of groves,
 
 Whoever stays dway fran any kind of co-operntive constriction (eainliive setublandhdt) shall send his dorvante int bullecks to «irre on his work, ahall dave on share th the expenditure, lit shall have no clain to the profit.
@@ -1867,7 +2086,8 @@ He shall also provide subsistence to helpless women when they are carrying and a
 
 Elders among the villagers shall impydve the property gg «(Of bereaved ininors till the latter atthin their age; so tilst the property of Ged,
 
-When « capable person other than an aposinte (patita) or indther neglects to meainthin hie or her child, wife, mother, fathar, mimor brothers, sisters, or widowed girls (kanya vidliaviécha), hw or she shall he punished with & fine of twelve paisa.
+When « capable person other than an aposinte (patita) or indther neglects to meainthin hie or her child, wife, mother, fathar, mimor brothers, sisters, or widowed girls
+(kanya vidliaviécha), hw or she shall he punished with & fine of twelve paisa.
 
 When, withont taking firovision for the waintenarice of tis wife and-song, any person embraces iiscctian, be shall be punished with the first amercement: likewise any person Who canverta a woman to. ascotism (pravrdajavatah).
 
@@ -1894,7 +2114,8 @@ He shall not-only clear roads of traffic from the moles-
 
 has the king shall not only keep in good repair timber und elephant forests, buildings, and mines created iti the past, but also set up new ones.
 
-[Thus ends Chapter I, “ Formation: of Villages” in Hook I, “The Duties of Government Superintendents,” of tho Arvthadistra of Kautilya, End of twenty-second chapter from the beginning.)
+[Thus ends Chapter I, “ Formation: of Villages” in
+Hook I, “The Duties of Government Superintendents,” of tho Arvthadistra of Kautilya, End of twenty-second chapter from the beginning.)
 
 CHAPTER IU.
 Drviston or Lan,
@@ -1905,7 +2126,8 @@ Brihmane shall be provided with forests for adma plantution, for religious learn
 
 A forest as extensive ss the whove, provided with only me entrance rendered innecesble by the canstrnetion of ditches all round, with plantations of delicious fruit ‘trees, bihes, bowers, and thornless trees, with an expansite lake of water full of harmless animals, and with tigers fvydAla), hensts of prey (margdynka}, male and female wephants, young elephants, and bisons—all deprived of their claws und teeth—shall be formed for the king's sports.
 
-On the extreme limit of the country or in any other suitable locality, another pame-forest with ame-+beants, open to all, ehall ali be made In view of procuring all Iinia of forest-produce described! elsewhere, une or several
+On the extreme limit of the country or in any other suitable locality, another pame-forest with ame-+beants, open to all, ehall ali be made In view of procuring all
+Iinia of forest-produce described! elsewhere, une or several
 forests shall be specially reserved. | |
 
 Monufietories to prepare commodities from forest produce shal! alee be set up,
@@ -1935,9 +2157,16 @@ Exports in catching elephants shall follaw the instractions given to them by the
 
 The victory of kings (in battles) depends rainy upon elephants ; for eluphants, being of large bodily frame, are capable not only to destroy the urrayed urmy of an-anensy, his fortifications, and eneumprments, tut also to undertake works that are danyeroas to life.
 
-Kilephants bred in countries, stich 4s Kalinga, Anga, Kartda, and the East are the best; those of the Dusarna and western countries are of middle qualify; and those of Saurdahtra and Panchajank countries lire cof low quulity, The might and energy of all can, however, be improved by suitable training,
+Kilephants bred in countries, stich 4s Kalinga, Anga,
+Kartda, and the East are the best; those of the Dusarna and
+western countries are of middle qualify; and those of
+Saurdahtra and Panchajank countries lire cof low quulity,
+The might and energy of all can, however, be improved by
+suitable training,
 
-(Thus onds Chapter 1, “Division af Land" in Book TT, “The Duties of Government Superintendents ” of the Arthadistra of Kantilya. End of twenty-third chapter from
+(Thus onds Chapter 1, “Division af Land" in Book TT,
+“The Duties of Government Superintendents ” of the
+Arthadistra of Kantilya. End of twenty-third chapter from
 the beginning. |
 
 Cossruvertox oF Fors.
@@ -2004,7 +2233,8 @@ Tn fixing a pillar, six parte are to form its height on the flodr, twiee ‘as m
 | Of the first floor, five parte: (are to be taken) for the
 formation of a hall (alla), a well, and a boordary-h inser; two-lenths of it for the formation of two Pilatforme tipjprosite to eal other (pratimafichan) ; an Upper etamy twice ae high is ike width: carvings of inmges; an Upper-midet slorey, half-or three-fourths as brond as the first floor; side walla luilt of bricks; on He left side, a gisir-case ¢lroumambulating from Jeft to right: on the Hight, a secret atnir-
 
-cost hidden in the wall: « top-support of ornamental tar ge (tormmmgingh) projecting as faras two hnstas; two dovr-panels, leach) oceupving three-fourths of the spuie; two wo two oréai-hirs (parighi, to faetan the door); La inon-bolt (initrakili) ai lony as an aratal (24 angulie): bouuilery ave (dnidviruin ) five hnetes in width: four bentns to shut the door njrninst i hants; and turrete (hastivaktad (outside the rampart) raised up to the beight of the face.of a hima, removable or irramovable, or made of earth im places devoid of water,
+cost hidden in the wall: « top-support of ornamental tar ge (tormmmgingh) projecting as faras two hnstas; two dovr-panels, leach) oceupving three-fourths of the spuie; two wo two oréai-hirs (parighi, to faetan the door); La inon-bolt (initrakili) ai lony as an aratal (24 angulie): bouuilery ave (dnidviruin ) five hnetes in width: four bentns to shut the door njrninst i hants; and turrete (hastivaktad
+(outside the rampart) raised up to the beight of the face.of a hima, removable or irramovable, or made of earth im places devoid of water,
 
 A turret: above the gate and stirting from the top of the paral shull be coustrovted, Ite front fesembling an
 alligator up to three-fourths of its height. |
@@ -2025,19 +2255,24 @@ ance with wvailable space and matérmls, there whall also be
 
 constracted canals (kulyl) to hold weapons and three times aa long as bron.
 
-Tn those cannls, there shall bo collected stunes, spailes (kndddlu), ives (katlvini), variates of staffs, codyel Cotati wth), Lemmers (iiudyarn), clubs, disous, machines (yanitra), and pucly weapons ma con. destroy # hundred persons mt onve (4utaphini), together with spears, tridents, hamboo-etieks:
+Tn those cannls, there shall bo collected stunes, spailes
+(kndddlu), ives (katlvini), variates of staffs, codyel Cotati wth), Lemmers (iiudyarn), clubs, disous, machines (yanitra), and pucly weapons ma con. destroy # hundred persons mt onve
+(4utaphini), together with spears, tridents, hamboo-etieks:
 
 60 kattriya's
 
-‘with pointed edges made of jfon, camel-necks; explosives (agtisatmydyas), and whatever olse can be devised and formed from available mintyrinds. '
+‘with pointed edges made of jfon, camel-necks; explosives
+(agtisatmydyas), and whatever olse can be devised and formed from available mintyrinds. '
 
-This étids Chapter TH, “Construction of Ports,” in Book TL, “The Duties of Government Superintendents ” of the Arthadistra of Kautilya. End of twenty-fourth chapter
+This étids Chapter TH, “Construction of Ports,” in
+Book TL, “The Duties of Government Superintendents ” of the Arthadistra of Kautilya. End of twenty-fourth chapter
 from the bevinning. | , |
 
 CHAPTER IV.
 BUMDINGS WITHIX THY Fort.
 
-Dvwagextios of the ground inside the fort shall be mude ‘first by opening three royal roads from west to east ani tliree froin south to north.
+Dvwagextios of the ground inside the fort shall be mude
+‘first by opening three royal roads from west to east ani tliree froin south to north.
 
 ‘The fort shall contain twelve gates, provided with beth a land and water-way kept secret,
 
@@ -2068,7 +2303,8 @@ oval kitchen, elephant stables, and the store-house shall be sittiated on sites 
 
 On the eastern side, jworchants trading in scents, gar lands, grains, und liquids, together with expert artisand ani the people of Kshatriva caste shall have their hubltatime,
 
-The treasury, the pecountants’ office, and various Thanufactorieés (Karmanishadvascha) shall be situated on sitos sorth lw east,
+The treasury, the pecountants’ office, and various
+Thanufactorieés (Karmanishadvascha) shall be situated on sitos sorth lw east,
 
 The store-house of forest produce and the ursenal sbvall be constructed on sites south by west.
 
@@ -2099,7 +2335,8 @@ ai KAUTIDYA'S
 
 Tn the corners, the qaurdian dicties of the ground shall bacepproprintely Seti ma).
 
-Yiroya, and Saimpatya shall be constricted; and jt a iistance of 100 hows (dhanns — 108 angulas) from the siteh (on the counterscarp side), plices of worship and pulgriuage,
+Yiroya, and Saimpatya shall be constricted; and jt a iistance of 100 hows (dhanns — 108 angulas) from the siteh
+(on the counterscarp side), plices of worship and pulgriuage,
 groves and builditige shall be constricted. |
 
 —- Giturdian dieties of all quarters shall also be pet up in quarters appropriate to them,
@@ -2110,7 +2347,8 @@ Violution of this rule shall be punished with the first gmercement.
 
 Heretics and Chondélas shall live beyond the burial grounds.
 
-Families of workmen may in any other way bo provided ‘with sites befitting with thoir occupation and field. work, Besides working in flower-gardens, fout-gardens, vegetable-wardans, and paddy-fielda milotted to them, they (faniilies) ahall collect grains and merchandise in abunianoe a8 nuthorised.,
+Families of workmen may in any other way bo provided ‘with sites befitting with thoir occupation and field. work, Besides working in flower-gardens, fout-gardens, vegetable-wardans, and paddy-fielda milotted to them, they
+(faniilies) ahall collect grains and merchandise in abunianoe a8 nuthorised.,
 
 There shal) be a water-well for every ton hoses.
 
@@ -2126,7 +2364,8 @@ boundary-guards, and repairers: of fortifications.
 
 ANTHANASTHA |
 
-‘Never shall baihirikas who ore dangerous to the well-Lotny of cities and countries be kept in forts They may either he thrown it country parte or compelled to pay taxes, '
+‘Never shall baihirikas who ore dangerous to the well-
+Lotny of cities and countries be kept in forts They may either he thrown it country parte or compelled to pay taxes, '
 
 (‘Thos ends Chapter TV, ” Buildings within the Fort” in Book 1, “The Duties of the Govarntnent Superintendente” of the Arthagistn of Kuuptilya Mind of twenty-fifth
 ehupter from the beginning, |
@@ -2140,7 +2379,8 @@ Having dug np a square well not too deep to be moist with Water, having awed bot
 
 gg With slab of stone, he «hall, by using strong timber,
 
-~  cansttuct in that wells cape-like under-cronnd chambor ol three stores. high, the top-mest being on a level with the surface of the ground, with many compartments of various désign), with floor plastered with stall siones, with one door, with a movable ainircase, wil solemnised with the presence Of the guardian diety,
+~  cansttuct in that wells cape-like under-cronnd chambor ol three stores. high, the top-mest being on a level with the surface of the ground, with many compartments of various désign), with floor plastered with stall siones, with one door, with a movable ainircase, wil solemnised with the presence
+Of the guardian diety,
 
 Above this chamber, the treasury house closed on both
 
@@ -2152,7 +2392,8 @@ tid KAUTILY a's
 
 The store-house shall consist of many spacious ToCMs anil enclose within itself the store-house of forest produce separated from it by means of walls and connected with both the underground chamber and the armoury,
 
-The court (dharrusthivn) and the office of the ministers (muhdmetriva) shall be built in a separate locality.
+The court (dharrusthivn) and the office of the ministers
+(muhdmetriva) shall be built in a separate locality.
 
 Provided with separate necommedation for men and women kept apart and with many coulpartments wellguarded, w jail shall also be constructed.
 
@@ -2181,11 +2422,14 @@ i See chap. sal, bh. |, and chap. xxxvi, bk ii.
 
 ANTHARASTRA 65
 
-In all departmotts, whoever, whether aa an officer (ynkta), a clork (upaynkta), or a servant (tatpueuglin), mis Approprintes sine from ane to four pagad or amy other ville things shall be paniabed with the first, mddlemost, arid hivhesh amercaments and deith raspookively,
+In all departmotts, whoever, whether aa an officer
+(ynkta), a clork (upaynkta), or a servant (tatpueuglin), mis
+Approprintes sine from ane to four pagad or amy other ville things shall be paniabed with the first, mddlemost, arid hivhesh amercaments and deith raspookively,
 
 lf the officer whois.in charge of the treasury cub Uses logs: in money, he shall be whipped (ghitgh), while his abettorn shall receive half the punishment; if the lowe ts due to ignorance, he shall be cenured,
 
-If, with the intention of giving a hint, robbers are Sapioed (by the guards), (the futtor) shall be tortured to
+If, with the intention of giving a hint, robbers are
+Sapioed (by the guards), (the futtor) shall be tortured to
 
 Hence assiuted by trustworthy persons, the chamberlain whol! attend to the Ipainesa of revenue oollection.
 
@@ -2199,11 +2443,15 @@ CHAPTER. VI,
 ‘tte Bosinenss oF CoLnmezorion op Revexve ny THR Conimeror-GEsSERal.
 
 Tae Collector-General shall attend to (the collection of revenue from) forts (dunga), comitry-parts (nishtra), mines:
-(khan), buildings and yurdona (setu), forests ivana), herds cattle (veaja), and roads of traffic (vantkpatha), Tolls, fines, weights and measures, the town-vlerk (niga 60 raka)}, the stiperinterident of coimape (likshanddhyak-” ahah), the superintendent of seule and pass-ports, a r Ls Shel ‘- 1 Ts —
+(khan), buildings and yurdona (setu), forests ivana), herds cattle (veaja), and roads of traffic (vantkpatha),
+Tolls, fines, weights and measures, the town-vlerk (niga 60 raka)}, the stiperinterident of coimape (likshanddhyak-” ahah), the superintendent of seule and pass-ports, a r Ls Shel ‘- 1 Ts —
 
 i ‘KAUTILYA'S
 
-liquer, slaughter of animals, threada, oils, ghee, sugar (katuira), the atate-goldamith (seuvarnika), the warehouse af meérchuridise, the prostitute, gambling, iuiding sites (vistuk), the corporation of artisans and hendicrafte-men (kiridilpizanah), the superintendent of gods, and Mixes. collected at the gates and from the people (known ns) Bahinkas come under the head of forts,
+liquer, slaughter of animals, threada, oils, ghee, sugar
+(katuira), the atate-goldamith (seuvarnika), the warehouse af meérchuridise, the prostitute, gambling, iuiding sites (vistuk), the corporation of artisans and hendicrafte-men
+(kiridilpizanah), the superintendent of gods, and Mixes. collected at the gates and from the people (known ns)
+Bahinkas come under the head of forts,
 
 Produce from erown-lania (alta), portion of produce payable to the government (bhaga), religious taxes (bali), taxes paid in money (kara), merchants, the superintendont of rivers, ferries, bodts, and ships, towns, pasture grounda, rowil-cose (vartani), ropes (rnjyth) ' and ropes to bind thieves (chérarajja) come inder the head of country piirts.
 
@@ -2224,7 +2472,8 @@ Capital (uvila), share (bhuigu), premia (vyaji), parigha (?) fixed taxes (kiript
 
 The chanting of auspicious hymns during the worahip of gods and ancestors, und on the occasion of giving gifts, the harem, the kitchen, the establishment of messengers, the store-house, the armoury, the warehouse, the storehouse of raw materials, manufactories (karmunta), [ree
 
-Tt ! - t of o pesetion mil, RR athe fanrtsbe tl yf von ere hese"
+Tt ! - t of o pesetion mil,
+RR athe fanrtsbe tl yf von ere hese"
 
 ARTIASASTILA 67
 
@@ -2232,7 +2481,8 @@ latiourers (viahti), maintenance of infantry, eovalry, chanots, cand elephants, 
 
 ‘The roval your, Wie month, the jaksha, the dav, the dawn (vyosha), the third and seventh palshas of (the wensones such aa} the miny semson, the wairiter seam, and the kuminer shorh! of their divs, the rest complete, and a separate intercalary month are (the divisions of time).
 
-He shall also pay attention to the work in hand 61 (kiragiva), the work weeomplished (siditham), part of a work in hum (sha), receipts, expenditure, and het balance,
+He shall also pay attention to the work in hand
+61 (kiragiva), the work weeomplished (siditham), part of a work in hum (sha), receipts, expenditure, and het balance,
 
 The business of upkeeping the governnjant (amethdnam), the routine work (prachdrmah),’ the collection of necessaries Of life, the eollectian and audit of all Kinds of revenue, —these constitute the work in bund.
 
@@ -2245,9 +2495,11 @@ Sex4en¢
 ‘a ilindl
 Pr
 
-Shetetitt wee any Vanie G pobitliter! fis thar Toimace ra allen .
+Shetetitt wee any Vanie G pobitliter! fis thar
+Toimace ra allen .
 
-ihr. geste aesralarerausiin ele arn deat raze "The Rivets veer, (hee mec, sn sued tbe sn the day (ubebeby bey ton Da pred ee Liss es bang BAe» ori mranot, the winter, arene eater AV iar set
+ihr. geste aesralarerausiin ele arn deat raze
+"The Rivets veer, (hee mec, sn sued tbe sn the day (ubebeby bey ton Da pred ee Liss es bang BAe» ori mranot, the winter, arene eater AV iar set
 
 wah are ta | Tull fire ab etanils
 tre Pram he oon of 1 ve MO acd ky Thas Dr, Fleet alee Vyssh oe fei fu weaty
@@ -2259,7 +2511,8 @@ tre Pram he oon of 1 ve MO acd ky Thas Dr, Fleet alee Vyssh oe fei fu weaty
 ¥
 
 That which hue been credited to the transury; laut, whith has bean tiken by the king; that which las been yint in conmmection with bhe capital city not entered (into he register) or continued from year before lust, the royal commani dictsled or orlly intimated to be ontered (into the regiater),—ull these vonstitute the wark accomplished, _ Preparation of plans for profitable: works, balance of fines tue, demand for arrears of revenue kept in abeyance, und examination of acoounts,-—these conatitnte whit is culled part of a work In hund which moy be of little of no valne.!
-Receipts may be @1) current, (2) last balance, and (9) accidental (anyajdtal = received from exbernnl suuree).
+Receipts may be @1) current, (2) last balance, and
+(9) accidental (anyajdtal = received from exbernnl suuree).
 
 What ia reedived day after: day is termed current {vartanuina),
 
@@ -2287,19 +2540,25 @@ peters |; ee chap. aul, bk, ob
 
 Whatever is spent) on these two heaile ia torted us thuly exponditare and profitable expenditure reepeeiively.
 
-That whieh femains after dédpecting all the expHanlitiie Méeady inowrred wind excluding wll revenue to be youlieed bs net balunes (nivi) which tiay have been elther jast Vuillisdl oF bright forward,
+That whieh femains after dédpecting all the expHanlitiie
+Méeady inowrred wind excluding wll revenue to be youlieed bs net balunes (nivi) which tiay have been elther jast Vuillisdl oF bright forward,
 
 This n wise collector-generml shall conduct the wurk af revenine-collention, increasing the mene and denrearing
 tive ex peericdituiie, |
 
-Thu ends Chapter VI, “Phe Business of Colleebion O00 Revere by thé CollectomGeneral" in Bek IL "The Daties of Governinent Superintendent," Of thie Arihwsdetrn of Kautilya. Kind of the twenty-seventh chapter fram the
+Thu ends Chapter VI, “Phe Business of Colleebion
+O00 Revere by thé CollectomGeneral" in Bek IL "The
+Daties of Governinent Superintendent," Of thie Arihwsdetrn
+of Kautilya. Kind of the twenty-seventh chapter fram the
 Netting | f . i ee .
 
-Tun Business Up Keeping cP AccoUnTs In THE Orrice ( ACCOUNTANTS,
+Tun Business Up Keeping cP AccoUnTs In THE
+Orrice ( ACCOUNTANTS,
 
 Tan sipetintenilent of accounts shall have the aceonniant's aftles constructed with its door facing) either the orth oe te wast, with aente (for dlerks) kup mpart and witli shelves of wecount-Loiks well wrfangod
 
-Therein the nuinher of several déepurimetite; the inscription of the work.carpetion and of the resulbe rewlised tn, eoveral mutiifactaries \(Karnuinta); the amount of profit, low, expenditure, dalaved earnings, the amount of vyadyl (prentin ie kind or cash! cealised,—the status of povertment agency employed, the amount of waipes paid, the munher of free labotirers engaged (vishti) pertaining to the Investinent of capital on any work; Mkewise in the ease of game and comiuodities of superior or infenor value, the rte af their price, the nste of thotr barter, the counterweiphts (pratiruins) used in weighing them, their nuimber. their weight, ir) thew onbieal inessure: the history of onstome, profeakione, und brimsictions of countries, villages, families: anil corpuritions: the yains in the formmof gifts to the king's wourtiers: their tithe: to possessand enjoy lands, renussion. of
+Therein the nuinher of several déepurimetite; the inscription of the work.carpetion and of the resulbe rewlised tn, eoveral mutiifactaries \(Karnuinta); the amount of profit, low, expenditure, dalaved earnings, the amount of vyadyl
+(prentin ie kind or cash! cealised,—the status of povertment agency employed, the amount of waipes paid, the munher of free labotirers engaged (vishti) pertaining to the Investinent of capital on any work; Mkewise in the ease of game and comiuodities of superior or infenor value, the rte af their price, the nste of thotr barter, the counterweiphts (pratiruins) used in weighing them, their nuimber. their weight, ir) thew onbieal inessure: the history of onstome, profeakione, und brimsictions of countries, villages, families: anil corpuritions: the yains in the formmof gifts to the king's wourtiers: their tithe: to possessand enjoy lands, renussion. of
 aoe | Tiaicenia
 
 70 KAUTILYA'S
@@ -2320,7 +2579,8 @@ To apes tie works af high, middling and. low desoription, superintendents with c
 
 Thie king will have to suffer in the end if he curtails the fixed amount of expenditure on profitable works.
 
-(When man eryaged by Government for any wrk uheente himeelf), his sureties who oonjoinily received (wages?) from the government, or his-sons, brothers, wives, daughters or servanta living upon his work shall bear the loss cunsed to the Government:
+(When man eryaged by Government for any wrk uheente himeelf), his sureties who oonjoinily received
+(wages?) from the government, or his-sons, brothers, wives, daughters or servanta living upon his work shall bear the loss cunsed to the Government:
 
 The work of 344 days and nights ie. year. buch» work shall be paid for more or less in proportion to rts quantity at the end of the month, Ashidha (aboot the middle of July), (The work during) the intercalary menth shall be fseparately) calculated.
 
@@ -2329,7 +2589,8 @@ prendinis. |
 
 ARTHASASTHA Tl
 
-The school of Manu hold that a fine equal to the loss of revence and multiplied by the serin) number of the cir-(nstanees a the guilt just narrated in order shall he ioposed apor bimn,
+The school of Manu hold that a fine equal to the loss of revence and multiplied by the serin) number of the cir-
+(nstanees a the guilt just narrated in order shall he ioposed apor bimn,
 
 The sehool of Pardéara hold that the fine in all the cused sluill be eight tines the mount lost,
 
@@ -2345,7 +2606,8 @@ Accounts shall be submitted in the month of Ashiddha,
 
 When they (the accountants of different distrivts) present thamselves with sealed books, commodities and net revenue, they shall all he kept apart in one plaice ao that they cannot carry on conversation with each other, Havirys lnond from them the totals of receipts, expenditure, and nes revenie, ‘the net amount shall be received,
 
-By how tauch the superintendent of a department aug-Thents the nét total of its revenue either by increasing anyone of the item of its receipts or by decreasing anyone of the items of expenditure, he shall be rewarded eight times that amount. But whe it is reversed fie, when the not total i deorensed), the award shal) aloo be reversed (i,¢,, he shall be made to pay eight tines the decrease),
+By how tauch the superintendent of a department aug-
+Thents the nét total of its revenue either by increasing anyone of the item of its receipts or by decreasing anyone of the items of expenditure, he shall be rewarded eight times that amount. But whe it is reversed fie, when the not total i deorensed), the award shal) aloo be reversed (i,¢,, he shall be made to pay eight tines the decrease),
 
 _ Those accountants who do not present themselves in time or do not produce their account books along with the net revenne shall be fined ten times the amount due from
 
@@ -2376,7 +2638,8 @@ son whe dulivered it, and the person who finally reedived it,
 
 Likewise the net revenue shall be verified with refer-
 
-‘ence to the place, time, and source pertaining to ib, its standard of fineness and quantity, and Ure personk who are employed to guard the deposits und tmagnznes (of Arann, ate).
+‘ence to the place, time, and source pertaining to ib, its standard of fineness and quantity, and Ure personk who are employed to guard the deposits und tmagnznes (of
+Arann, ate).
 
 Whon an officer (karanika) doee not facilitate
 
@@ -2401,15 +2664,20 @@ He who causex We of mvenne shall vot only pay a fine equal to five times the amo
 
 The king shall forgive an offence wher it ia trifling, have satisfaction even when the revenue is scanty, and honour with rewards (pragriha) such of his superintendents is are af immenne benefit to him,?
 
-[Thus ends Chapter VU, “The Business of Keeping up the Acoounts in the Office ‘of ROPORIARES i in matey) tL, “The Duties of Government Superin ibs Arthasintrn of Kautilva, Find of Senta leitiil castes from the caine:
+[Thus ends Chapter VU, “The Business of Keeping up the Acoounts in the Office ‘of ROPORIARES i in matey) tL,
+“The Duties of Government Superin ibs
+Arthasintrn of Kautilva, Find of Senta leitiil castes from the caine:
 
 CHAPTER VILL
 
-DetKecTion OF WHAT ts Exnrezzian. hy GoVERNMERT SENnNVASTS Our or Strate HeEVENVE.
+DetKecTion OF WHAT ts Exnrezzian. hy GoVERNMERT
+SENnNVASTS Our or Strate HeEVENVE.
 
-ALY undertakings depend upon finance, Hence foremost ‘attontion shill he paid to the treasury,
+ALY undertakings depend upon finance, Hence foremost
+‘attontion shill he paid to the treasury,
 
-Public prosperity (prichinmamriddhth), rewards for gow) = conduct (charitrannyrahah), capture of thieves, dispensing with (the service of tuo many) gove t servanis, sbundance of harvest, prosperity of bammerce, almenee of troubles and calamitivs (updsargapramokkhah), diminution of remission of taxes, aml income in wold (hiragyopadyunen) ae wll comncive to financial prosperity.
+Public prosperity (prichinmamriddhth), rewards for gow) = conduct (charitrannyrahah), capture of thieves, dispensing with (the service of tuo many) gove t servanis, sbundance of harvest, prosperity of bammerce, almenee of troubles and calamitivs (updsargapramokkhah), diminution of remission of taxes, aml income in wold
+(hiragyopadyunen) ae wll comncive to financial prosperity.
 
 ( La Mohe-tletey,
 
@@ -2419,7 +2687,8 @@ re | KAUTILYA'S
 
 Obstruction (pratibandhs), loan (prayoga), deste, Nite vaharn,) fabocatoon of accounts (avestirn), caiming
 
-if revenne (parihdpapa), self-enjoyment (upabhidga), barter (parivertana), and defuleation (apahdra) are the cansen that lend to deplete the treasury,
+if revenne (parihdpapa), self-enjoyment (upabhidga), barter
+(parivertana), and defuleation (apahdra) are the cansen that lend to deplete the treasury,
 
 Failure te olart ai uinlertaking or to realise ite neaults, orto enedit jis profits (to the treasury) is known a obstroction, Herein a fine of ten times the amount
 
@@ -2453,7 +2722,8 @@ AN THASASTIA 78
 
 to be spent, or misrepresents’! the net revenne collected ip guilty of defalcation of government money, Herein a fine ot twelve times the amount shall be imposed,
 
-here are about forty ways of embezzlement: whut in realised ® oarlicr is entered later on; what is realised? later is entered earlier; what onght t be realised js not realised; what is hard“ t realise ia shown as vealised; what ie ecllected is shown as not collected ; wliat has nol Leen collected in shown as collected; what ix collected in part is entered as collected in full; what iv collected in full it entered as collected in’ part; what in collected ia of one sort,’ while what is entered ia of another sort; what is noaleed from one soiree is shown ne realised from another; what is payuble is not paid; what jm not payable i paid; not aid in time*: paid untimely’; small gifts monde large gifts; large gifts made small gifts; what ia gifted is of one sort while ‘what is entered is of another; the real donee iw one while g7 the person entered (in the register) as dlonee ia another: what has been taken into (the treasury) te renoved while what la not been credited Lo ij = shown os credited: raw materiila that are pot pail for an entered, while these that are paid for are bot entered ; an aggregate” in scattered in piecen; seattered* Heim are converted into an aggregate ; commodities of greater value are bartered for those of stoall value; what i of amaller value ww bartered for one of greater value; price of commodities enhanced ; price af commodities lowered; number of nights increased; number of nights decreased ; the year not in harmony with its months; the month not in harmony with ita days;
+here are about forty ways of embezzlement: whut in realised ® oarlicr is entered later on; what is realised? later is entered earlier; what onght t be realised js not realised; what is hard“ t realise ia shown as vealised; what ie ecllected is shown as not collected ; wliat has nol Leen collected in shown as collected; what ix collected in part is entered as collected in full; what iv collected in full it entered as collected in’ part; what in collected ia of one sort,’ while what is entered ia of another sort; what is noaleed from one soiree is shown ne realised from another; what is payuble is not paid; what jm not payable i paid; not aid in time*: paid untimely’; small gifts monde large gifts; large gifts made small gifts; what ia gifted is of one sort while
+‘what is entered is of another; the real donee iw one while g7 the person entered (in the register) as dlonee ia another: what has been taken into (the treasury) te renoved while what la not been credited Lo ij = shown os credited: raw materiila that are pot pail for an entered, while these that are paid for are bot entered ; an aggregate” in scattered in piecen; seattered* Heim are converted into an aggregate ; commodities of greater value are bartered for those of stoall value; what i of amaller value ww bartered for one of greater value; price of commodities enhanced ; price af commodities lowered; number of nights increased; number of nights decreased ; the year not in harmony with its months; the month not in harmony with ita days;
 
 i Vipradijanite, dugiee the recetge. é
 
@@ -2468,7 +2738,9 @@ Th KANTIULTA’R
 
 inconsistency jn the tranasetions! ¢arried on with personal supervision (saiigamavishaninh)} misrepresentation of the source af income; imeonsistency in giving charities; incangruity® in representiny the work turned out; inconsistency in denling with fixod items; mmisrepresentution of ‘teat marks or the standard of fineness (of poll and salver); tuisrepresentation of prices of commiodities : miiking use of false weight and measures; deception in counting apticles ; and niaking tse of false cubic measures such as bhijana— these are the several ways of embezzlement.
 
-Under the above cirowmstaneces, the persons concerned stich as the treasurer (nidhiyaka),the prescriber (nibandhaka), the receiver (pratignitaks), the payer (dilyaka), the person Who caused the payment (dipnka), the ministerial servants of the officer (mantri-vaivdvpityakara) shall each be sepa-Titely examined. If any one of these telle-a lie, he shall receive the sare jumishment as the chiefl-officer (yukta) who committed the offence,
+Under the above cirowmstaneces, the persons concerned stich as the treasurer (nidhiyaka),the prescriber (nibandhaka), the receiver (pratignitaks), the payer (dilyaka), the person
+Who caused the payment (dipnka), the ministerial servants of the officer (mantri-vaivdvpityakara) shall each be sepa-
+Titely examined. If any one of these telle-a lie, he shall receive the sare jumishment as the chiefl-officer (yukta) who committed the offence,
 
 A proclamation in public (prachira) shall be made to the effect “ whoever has auifered at the hands of this offender niuy make their prievances known to the king.”
 
@@ -2483,7 +2755,9 @@ Se SS ee ee » Studiny thet o labourer hae bern pald cotnide the office w in rea
 # Avin the caso of the enperintendent of boats misapproprinting furry
 (hums under tie teler ghee that only Erahtnane eroeed the river on a particular
 
-. Failure to prove one's own position eijber esa comoliinanterd aa See limp. iy bk. iT acc plainant or defendant 4 Uf hecefernds hiteself satisfactorily, Aq = matwr of self-convietion 7
+. Failure to prove one's own position eijber esa comoliinanterd aa
+See limp. iy bk. iT acc plainant or defendant
+4 Uf hecefernds hiteself satisfactorily, Aq = matwr of self-convietion 7
 
 ARTHASASTHA fi)
 
@@ -2495,7 +2769,8 @@ he liable to monetary or corporal punishwent, and shall never be aequitted,
 
 When the charge is proved, the informant may impute the tale-bearing to some one else or clear himself in any other way from the blune Any informant who withdraws hin assertion prevailed upon by the insimations of the accused shall be condemned to death.'
 
-(Thus ends Chapter VIN, “Detection of what is Hinbezzled by Government Servants out of State Revenue," it Book I, * "The Thities of Government Superintendents " of the Arthatdstra of Kuutilva. End of twenty-ninth
+(Thus ends Chapter VIN, “Detection of what is
+Hinbezzled by Government Servants out of State Revenue," it Book I, * "The Thities of Government Superintendents " of the Arthatdstra of Kuutilva. End of twenty-ninth
 chipiter from the heyinning-|
 
 CHAPTER TX.
@@ -2564,7 +2839,8 @@ Those who attend pon military officers and wre noted for their honesty and good 
 Each depurtinent shall be offieered by several fempo-
 rary heads." |
 
-Just ws itty impossible not te taste the Loney or the poison that finds Haelf at the ty of the tongan, both is nopossible for a yovermmont servant not to eat up, at least, a bit of the king’s revenue, Jnst a6 fish moving under Water cannot possibly be found out either as drinking or not drinking water, so yovernment servants emploved in the government work cannot be found out (while) taking money (for themmelvex).*
+Just ws itty impossible not te taste the Loney or the poison that finds Haelf at the ty of the tongan, both is nopossible for a yovermmont servant not to eat up, at least, a bit of the king’s revenue, Jnst a6 fish moving under
+Water cannot possibly be found out either as drinking or not drinking water, so yovernment servants emploved in the government work cannot be found out (while) taking money (for themmelvex).*
 
 t Leerdaa— (ioe, . & Seechep. ivi bk ii a Sheet] bee degrrived of hie pico ® Statsee of tee type of Vaseves ttn
 
@@ -2574,20 +2850,23 @@ an KACTILYA's
 
 it is possible to mark the movements of birds: ying high up in the sky; but not so is it possible to mscertain the movernent of government servants of hidden purpose. '
 
-Government RErVLnia ahall mot only be cor Ft eed their ill-earned hordes, but also be transferred from one work to another, so that they cannot either misappropriate Government money or vomit what they have eaten up.
+Government RErVLnia ahall mot only be cor Ft eed their ill-earned hordes, but also be transferred from one work to another, so that they cannot either misappropriate
+Government money or vomit what they have eaten up.
 
 Those who incrouse the king's revenue instead of eating it up and-are loyally devoted to hien shall be made permnent in service,
 
 (‘Thus ends Chapter [X, “ Examination of the Conduct of Govermment Servants" in Book TI, “The nities of Government Superintendents’ of the Arthaddstm of
 Kautilya. End of thirtieth chapter fron: the beginning. |
 
-CHAPTER X, Tut Procenvre or Forstina Roya Wrirs.
+CHAPTER X,
+Tut Procenvre or Forstina Roya Wrirs.
 
 (TEACHERS)* say that (the word) isang, command, (i8 applicable only to) royal writs* (Gasunn),
 
 Writs are of great importance to kings inasmuch as treaties and ultimata leading to war depend apon writs,
 
-Hence one who in possessed of ministerial qualifica-Hons, acquainted with all kinds of customs, smart m composition, good in legible writing, and sharp
+Hence one who in possessed of ministerial qualifica-
+Hons, acquainted with all kinds of customs, smart m composition, good in legible writing, and sharp
 
 m reading shall ie appomted aw ua writer (lékhaks),
 
@@ -2603,7 +2882,8 @@ As toe wait addressed to o lord (igvara), 16 shall contain wo polite mention of 
 socio! runk,” age, learning {érutaj, occupation, property, character (sila), blood-relationship (yaunanubandha) of the. idilressee, aswell as to the pluce and time (of writing), the writer thall form a writ befitting the position of the person
 addressed | | | |
 
- Atrangement of subject-matter (arthakranin), relevancy (saiubandha), completeness, sweetness, dignity, amd lucidity
+ Atrangement of subject-matter (arthakranin), relevancy
+(saiubandha), completeness, sweetness, dignity, amd lucidity
 ire the necessary (qualities of-a writ. |
 
 The act of tnentioning facts in the order of their imporlance is arrangement.
@@ -2622,7 +2902,8 @@ The tise of well-known wondls te lucidity,
 
 The alphabetical letters beginning with Akara are
 
-sixty-three,' 1 Sach as é Ae set of innit Sernitory, treascry, wal arniy
+sixty-three,'
+1 Sach as é Ae set of innit Sernitory, treascry, wal arniy
 
 ©. Sack ae the | end premperona kiag Siravariiede wa.
 0 A wtaee of the tepe of EB) pajabl, —Tireas..,
@@ -2652,7 +2933,8 @@ A group of words conveying a conrplete sanse if a seantunoe (vwikya),
 
 Combination of words (varga)' consisting of not more than three words and not less than one* word shall be 40 formed 46 to harmonise with the meaning of imiunedintely following words.
 
-The word, ‘iti,’ is used to indicate the completion of i writ; and also to indicate-an oral message a in the phrase ‘vichikamasyeti, ‘an oral message along with this (writ),
+The word, ‘iti,’ is used to indicate the completion of i writ; and also to indicate-an oral message a in the phrase
+‘vichikamasyeti, ‘an oral message along with this (writ),
 
 Calumniation (ninda), commendation, inquiry, narration request, refusal, censtre, prohibition, eommand, conciliation, promise of help, threat, pnd persuasion are the thirteen purposes for which writs ate issued.”
 
@@ -2662,7 +2944,8 @@ __ Canmendation. (piagamsa) consists in praising one’s farnily, person, and ac
 
 To inquire ‘how is this ?* is mquiry.
 
-‘To point out the way as ‘thas, ts narration (akh yuna), “To entrest as" pive is request.
+‘To point out the way as ‘thas, ts narration (akh yuna),
+“To entrest as" pive is request.
 
 To say that ‘I do not give,” is refusal.
 
@@ -2700,7 +2983,8 @@ Wherever and especially regarding Government servarits the king's order either f
 Where the bestowal of honour for deserving merit is contemplated either as help to alleviate affliction (ddhi) or as gift (pariddna), there are issued writs of gift (upagruln-
 lekha).® |
 
-Whatever favour (anngraha) to special castes, cities, villages, or countries of various deseription is annotnced tm obedience to the king's order, it is called writ of remission (parilnivalékha) by those who know it."
+Whatever favour (anngraha) to special castes, cities, villages, or countries of various deseription is annotnced tm obedience to the king's order, it is called writ of remission
+(parilnivalékha) by those who know it."
 
 v&) Staozes of the typ of Vernsthe
 
@@ -2729,22 +3013,26 @@ Negotintion is of five kinds :—
 Praising the qualities (of an enemy), narrating the |
 mitia! relationship, pointing out mutual benefit, showing viet future prospects, and identity of Interests,
 
-When the family, person, oocupation, conduct, learning, properties, etc. (of an enemy) are commended with due attention to their worth, it is termed praising the qualities (guyasankirthana).
+When the family, person, oocupation, conduct, learning, properties, etc. (of an enemy) are commended with due attention to their worth, it is termed praising the qualities
+(guyasankirthana).
 
 When the fact of having agnates, blood-relations, teachers” (maukha), priestly heirarchy (srauva), family, and friends in common is pointed out, it is known as narrnhon of mutual relationship (sambandhdpakhydna).
 
 When both parties, the party of a king and that of his enemy tire shown to be helpful to each other, it is known as pointing out mutual benefit (paraspardpakdrasamdarsanam),
 
-Indncement such as ‘this being done thus, auch result will acerue to both of ns,’ is showing vast future prospects (Ayatiprad remus).
+Indncement such as ‘this being done thus, auch result will acerue to both of ns,’ is showing vast future prospects
+(Ayatiprad remus).
 
 t—* Io Shuai nietire.
 * ty Vasutetilana-tuntre.
 
-"Te say ‘what Iam, that thou prt; thon mayest titilize in thy works whatever is mine, is identity of interests Gitmépanilhdénam).,
+"Te say ‘what Iam, that thou prt; thon mayest titilize in thy works whatever is mine, is identity of interests
+Gitmépanilhdénam).,
 
 Offering money ts bribery (upapradina),
 
-Causing fears and gaspicion as well as threatening ix Enown as sowing dissension.
+Causing fears and gaspicion as well as threatening ix
+Enown as sowing dissension.
 
 78 Killing, harassing, and plundering is attuck (danda),
 
@@ -2754,14 +3042,18 @@ Black and tigly leaf (kilapatrakamachirn) und tneyen and uncolowred (yirdga) wri
 
 Subsequent portion disagreeing with: previous portion of «a letler, caused contradiction (vydghata).
 
-Stating for n second tine what has already been said Above is repetition,
+Stating for n second tine what has already been said
+Above is repetition,
 
 Wrong use of words in gender, number, ime and case it bad granumar (apasabda),
 
-Division of paragraphs (varge) in unsitable- places, omisaion of necesary division of paragraphs, and violation Of any other necessary qualities of a writ constitute mis-
+Division of paragraphs (varge) in unsitable- places, omisaion of necesary division of paragraphs, and violation
+Of any other necessary qualities of a writ constitute mis-
 arrangemont (famplaya), |
 
-Having' followed all sciences and having fully observed forma of writing in vorue, these rules of writing royal writs have been laid down by Kautilya in the interest of kings, «(Thus ends Chapter X, “The Procedure of Forming Royal Writs,” in Book IT, “The Duties: of Government Superintendents,” of the Arthotistra of Kantilva, MMnd of thirty-first chapter fram the beginning,]
+Having' followed all sciences and having fully observed forma of writing in vorue, these rules of writing royal writs have been laid down by Kautilya in the interest of kings, «(Thus ends Chapter X, “The Procedure of Forming
+Royal Writs,” in Book IT, “The Duties: of Government
+Superintendents,” of the Arthotistra of Kantilva, MMnd of thirty-first chapter fram the beginning,]
 
 Ha Bled metre,
 
@@ -2774,9 +3066,11 @@ Tae Superintendent of the treasury shall; in the presence of qualified persons, 
 valine. | |
 
 Témraparnike, that which is produced in the tdémrapara :* Pandyakavidtaka, that which is obtained in Pandyaavita:* Pisikya, that which is produced in the Pisa:
-Kauleya, that which is produced in the kiln :* Chaurneya, that which is produced in the Charna:" Mahéndra, that which is obtained near the mountain of Mahéndra; Kiirdamika, that which is produced im the Kardama;* Srautaslya, that which ts prodaced inthe Srétasi;’ Hridiya, that which is produced in (a deep pool of water known as) Hrada;* and Haimnavate, that which is obtained in the vicinity of the Himalayas are the several varieties of pearls.
+Kauleya, that which is produced in the kiln :* Chaurneya, that which is produced in the Charna:" Mahéndra, that which is obtained near the mountain of Mahéndra; Kiirdamika, that which is produced im the Kardama;* Srautaslya, that which ts prodaced inthe Srétasi;’ Hridiya, that which is produced in (a deep pool of water known as) Hrada;* and Haimnavate, that which is obtained in the vicinity of the
+Himalayas are the several varieties of pearls.
 Oyster-shells, eonch-shells, and other miscellancous things are the wombs of pearls.
-That which is like masira (ervum hirsntam), that which consists of three joints (triputaka), that which is likea qg ‘orteise (kirmaka), that which is semi-cirenlar, that Which consists of several contings, that which js double (ydmaka), that whieh is scratched, that which is of rough surface, that which is possessed of spots (siktakam), that which is like the water-pot used by an ascetic, that which is uf dark-brown or blue colour, and that which is
+That which is like masira (ervum hirsntam), that which consists of three joints (triputaka), that which is likea qg ‘orteise (kirmaka), that which is semi-cirenlar, that
+Which consists of several contings, that which js double (ydmaka), that whieh is scratched, that which is of rough surface, that which is possessed of spots (siktakam), that which is like the water-pot used by an ascetic, that which is uf dark-brown or blue colour, and that which is
 hadly perforated are inauspicious. | |
 = J Ariverm the Pendys country,
 * A mumetain kuowt ee Malayakoti in the Pandya country,
@@ -2851,7 +3145,8 @@ That which possesses such pleasant colour ay that of the red lotus flower, or th
 That which is of the colour of blue lotus flower, or of sirfkha (Acacia Sirsa), or of water, or of fresh bamboo, or of the colour of the feathers of « parrot isthe Vaidéirya” germ ;
 Pushyariga, Gomitrika, ond Gdmédika are Other wareties of the same.
 
-“That which is characterised with bine lines, that which isa the colour of the flower of Kaliya (a kind of phriaeolis), q7 of Which is intensely blue, which possesses the colour of Jambu fruit (rose apple), or which is as blite as the clouds is the Indranila gem; Nandaka (pleasing gem), Sravanmadhya (that which appears to pour water from its eartre), Sitavrielti (that which appears to pour cold shower), und Stryukinin (sonstone) are other forms of gens,
+“That which is characterised with bine lines, that which isa the colour of the flower of Kaliya (a kind of phriaeolis), q7 of Which is intensely blue, which possesses the colour of Jambu fruit (rose apple), or which is as blite as the clouds is the Indranila gem; Nandaka (pleasing gem),
+Sravanmadhya (that which appears to pour water from its eartre), Sitavrielti (that which appears to pour cold shower), und Stryukinin (sonstone) are other forms of gens,
 
 Gens are hexagonal, quadrangular, or cirenlar possessed of dazzling glow, pure, emooth, heavy, brillinnt, transparent (antargataprabha) and illuminating; such are the qualities of gems.
 
@@ -2860,7 +3155,11 @@ and scratches are the defects of wems. : |
 
 © The mountains eneh we the Vindliva, the Vidura abd thal part of the Malays which poeewrs the same cheructeristicn aa the Vindhya sul
 
-_ Vimataka (pure), sasyaka (plant-like), Anjansmilaka (deep-dark), Pittaka (like the bile of a cow) Stlabhaka (ensily procurable), Lotitaka (red), Amritimiuka (of white mys), dydtiraska (glowing), Mailevaka,! Ahichchhatraka (procured in the country of Abichchhntra), Kurpa,* Pit kira,” and Sogundhikirpa,* Kehirapaka, Suktichiirnaka (like the powder of an oystershell}, Silipravalnia (like coral), Pulaka,” Sikrapuluka’ are varieties of inferior gems.
+_ Vimataka (pure), sasyaka (plant-like), Anjansmilaka
+(deep-dark), Pittaka (like the bile of a cow) Stlabhaka
+(ensily procurable), Lotitaka (red), Amritimiuka (of white mys), dydtiraska (glowing), Mailevaka,! Ahichchhatraka
+(procured in the country of Abichchhntra), Kurpa,* Pit kira,” and Sogundhikirpa,* Kehirapaka, Suktichiirnaka
+(like the powder of an oystershell}, Silipravalnia (like coral), Pulaka,” Sikrapuluka’ are varieties of inferior gems.
 
 The rest are metalic beads (kdehamani).
 
@@ -2868,7 +3167,8 @@ Sabhdrashteaka,” that which is found in the ¢ountry of Sabhirdshtra; Madhyana
 
 Mines, streams, and other miscellaneoms places are their eiroes,
 
-The colour of a diamond may be like that of # cat's aye, that of the flower of Sirlsha (Acacia Sirisa), the urine of a cow, the bilo of m cow, like ilu (sphatikn), the flower of Mialati. or like thit of anv of the wems (described above).
+The colour of a diamond may be like that of # cat's aye, that of the flower of Sirlsha (Acacia Sirisa), the urine of a cow, the bilo of m cow, like ilu (sphatikn), the flower of
+Mialati. or like thit of anv of the wems (described above).
 
 That which je big, heavy, hard (praluircasahom, tolerant: of hitting), regular (samakona), capable of scratching on the strfaece of vessels (bhajanalékhi), refractive of light (kubrami), anit brilliant is the best.
 
@@ -2899,13 +3199,18 @@ gq of coral which is possessed of puby-like colour, which
 : isvery heard, and which i free from the contamina tion Of other substances inside,
 
 Sitana is red and amells like the earth"; Gdodirshaka is dark red and emolls like fish ; Harichandans is of the colour of the feathers of # parrot and xamells like tamarind or mango fruit; likewise Tarpasa!; Grimeraka is red or dark red and etnells like the urine of « wout; Daivasabheya is red and smells like a lotus flower; likewise Aupaka (Jipaka);
-Jongake’ and Twurfpa® are red or dark red and soft Maléyaka iq reddish white; Kuchandann is as black na Agaru (reain of the aloe) or red or dark red and very rough; Kalaporvatake is of plomsant = rents Kodikarnparvataka (that which is the product of that mountain which is of the shape of a bud) is black or variegated black; Sitédakiyn is black and soft, and amells like. a lotus-flower ; Niigwparvataka (thet which is the product of Naga mountain) js rough and is possessed of the colour of Saivala (Vallisneria); and Sdkala is brown,
+Jongake’ and Twurfpa® are red or dark red and soft
+Maléyaka iq reddish white; Kuchandann is as black na Agaru
+(reain of the aloe) or red or dark red and very rough; Kalaporvatake is of plomsant = rents Kodikarnparvataka
+(that which is the product of that mountain which is of the shape of a bud) is black or variegated black; Sitédakiyn is black and soft, and amells like. a lotus-flower ; Niigwparvataka (thet which is the product of Naga mountain) js rough and is possessed of the colour of Saivala (Vallisneria); and
+Sdkala is brown,
 
 Light, soft, moist (asydna, not dry), os preasy as ghee, of pleasant amoll, adhesive to thé skin, of mild smell, retentive of colour and amell, tolerant of heat, absorptive of lent, and comfortable to the skin—these are the characteristics of sandai (chandanal,
 
 (As to) Agarn (Agallochura, resin of aloe) —
 
-Johgaka’ is itnck iw variegated black and is possessed of variegated spots; Dongaka is black ; and Parasamuadraka® is Of variegated colour and amelie like cases or like NavamAlika (jasminum),
+Johgaka’ is itnck iw variegated black and is possessed of variegated spots; Dongaka is black ; and Parasamuadraka® is Of variegated colour and amelie like cases or like
+NavamAlika (jasminum),
 
 (Agard is) heavy, soft, greasy, smells far and long, barns slowly, gives ouf contintiots smoke while burning, is of uniform smell, alwerbs heat, and is «0 adhesive to the skin as not to be removable by rubbing ;—thess are the characteristics of Avart.
 
@@ -2920,9 +3225,11 @@ i. This be of the colour of ibe f re uf parrot smh ot ware afadll- tio. & £6, T
 
 (As to) ‘Tnilaparnikn :-—
 
-ASkagriniika,! the product of Agékayrimis, is of the colour of meat ani swells like w lotus flower; Jongaka* is reddish yellow wod smell like o blue lotus flower or like the urine of a cow: Grimernka’ is greasy and smells like o cow's Urine ; Sauvarnakudyak product of the country of Suvarnakudya, ia reddish vellow and smells like Matalniga {the fruit of citron tree or sweet lime) ; Pirnndvipaka,® the prodnet of the ishund, Pirowdvipa, smells like « lotus flower or like butter; Bhudraériya® and Piralenhityaka’ are of the
+ASkagriniika,! the product of Agékayrimis, is of the colour of meat ani swells like w lotus flower; Jongaka* is reddish yellow wod smell like o blue lotus flower or like the urine of a cow: Grimernka’ is greasy and smells like o cow's Urine ; Sauvarnakudyak product of the country of
+Suvarnakudya, ia reddish vellow and smells like Matalniga {the fruit of citron tree or sweet lime) ; Pirnndvipaka,® the prodnet of the ishund, Pirowdvipa, smells like « lotus flower or like butter; Bhudraériya® and Piralenhityaka’ are of the
 
-ag «Solour of nutmeg: Antarvatya® is of the colour of ensous,—the lost two emell like Kushtha (Costus Speciosus); Kalevaka whieh is a product of Svarna-bhemi, gold-producing land, 4 yellow and greasy; and Auttara-
+ag «Solour of nutmeg: Antarvatya® is of the colour of ensous,—the lost two emell like Kushtha (Costus
+Speciosus); Kalevaka whieh is a product of Svarna-bhemi, gold-producing land, 4 yellow and greasy; and Auttara-
 
 parvataka (m product of the north . mountain) ia veddish yellow,
 
@@ -2936,7 +3243,8 @@ Kintandvaka ix of the colour ef the neek of the peaeek; Proivake’ is varievate
 
 Also Bist and Mahabisi are the products of Dvidasagrima,!? twelve villages.
 
-That which is of indistinct colour, hairy, and variegated (with spots) is (called) Bisi,
+That which is of indistinct colour, hairy, and variegated
+(with spots) is (called) Bisi,
 
 J—S, All theas are the p ar pene A eta: Conan, rune A te ed different tmeanthiey to the eurd z. 7 peenticn for camphor; per p= spar oe ERG RE revaTOee? ant offers for
 
@@ -2954,12 +3262,15 @@ Miechobhes — "um,
 
 0g KACTILYA'S
 
-That whieh is rengh and almost white is Mahalia (grent Bisi); These two ure twelve angulas long.
+That whieh is rengh and almost white is Mahalia
+(grent Bisi); These two ure twelve angulas long.
 
-Syimike, Kulika, Kadali, Chandrottara, and Sikuliare (other kinds of skins) procured from Aroha! (Archaja).
+Syimike, Kulika, Kadali, Chandrottara, and Sikuliare
+(other kinds of skins) procured from Aroha! (Archaja).
 
 Syimuike, is brown and contains variegated spots;
-Kialikn is brown or of the colour of a pigeon; these Two ure eight angniaw long. Kadali is rough and two feet long; when Kadali bears variegated moonlike spots, it is ealled Chandrotiarakadall and ie one-third? of ite lengih; S4kula is variegated with large round spots similar to those Unt manifest thomselves ina kind of leprosy (kushtha), or ts furnished with tendrils and spotted like a deers skin,
+Kialikn is brown or of the colour of a pigeon; these Two ure eight angniaw long. Kadali is rough and two feet long; when Kadali bears variegated moonlike spots, it is ealled
+Chandrotiarakadall and ie one-third? of ite lengih; S4kula is variegated with large round spots similar to those Unt manifest thomselves ina kind of leprosy (kushtha), or ts furnished with tendrils and spotted like a deers skin,
 
 Sintra, Chinasi, and Similiare (skins procured from
 Bitlava’ (Bahlaveya), |
@@ -2994,7 +3305,8 @@ cow beers — Come. - ' |
 
 ARTHASASTHA On
 
-Varnakn,! Talichchhaka? Viraviya,.” Poristoma’ and Sa-Himntablindraka,*
+Varnakn,! Talichchhaka? Viraviya,.” Poristoma’ and Sa-
+Himntablindraka,*
 
 OF these, that which 1 slippery (pichehhils) as a wet surface, possessed of fine hair, and soft; ix this best.
 
@@ -3003,11 +3315,14 @@ OF these, that which 1 slippery (pichehhils) as a wet surface, possessed of fine
 emipuiks. Ohuaturasriky,* | Latham," Katavinaka,”
 Pravin and Sattalika!! are (blankets made of) the wool of wild aninials,
 
-That which ix tusqulactured in the country, Vanya (vidiguka) is a white and soft fabric (dukdla™); that of Pandya inanufactute (Paundroks)) is Llack and as soft as the sovface of a gem; and that which is the product of fie conitry, Sovarnaknilya, is wa red as the sun, as soft! na the surfice of the gen, woven while the threads are very wot, and of uniform (chataraém) or mixed texture (vy ‘i muse varia},
+That which ix tusqulactured in the country, Vanya
+(vidiguka) is a white and soft fabric (dukdla™); that of
+Pandya inanufactute (Paundroks)) is Llack and as soft as the sovface of a gem; and that which is the product of fie conitry, Sovarnaknilya, is wa red as the sun, as soft! na the surfice of the gen, woven while the threads are very wot, and of uniform (chataraém) or mixed texture (vy ‘i muse varia},
 
 Single, half, double, treble and quadruple garments are vanieties of the same.
 
-The above will explam other kinds of fabrics «ach as Rasika, Benarese products, and Keahaatna which is menufactived in Pindya (Paundraka),
+The above will explam other kinds of fabrics «ach as
+Rasika, Benarese products, and Keahaatna which is menufactived in Pindya (Paundraka),
 
 Magadhikn (product of the Magadha country), Paundtaka, and Sauvaronkndyaka are tibrous garments,
 
@@ -3024,7 +3339,10 @@ Milaas Bert cor brebttayee.—d Seen,
 
 Lint nye epreddl ony te tory aii elope bjant,.—4 um,
 
-(ang batran (rerfagutae) Hi blanket deve of any apenial oalour on the borders aiid wine aypel) ma A ertals = wrayer Sat taba pibllbaapenel: tom, yee ee the tect. hort meade of goere Liteaile.— Cue, Hees Soe ron al Hie daet.— Coe,
+(ang batran
+(rerfagutae) Hi blanket deve of any apenial oalour on the borders aiid wine aypel) ma
+A ertals = wrayer Sat taba pibllbaapenel: tom, yee ee the tect. hort meade of goere Liteaile.— Cue,
+Hees Soe ron al Hie daet.— Coe,
 
 7
 i Dal fa i Chai: Fuberist itil Kalbortia dew ttle wouter. — (hem,
@@ -3044,13 +3362,15 @@ Of thea, that which is produced in the country af
 Suvarnakudya is the best. |
 'The above will explain the fabrics known as kauseyva, ailk-cloth, and chinapatta, fabrics of China manufacture.
 OF eatton fabrics, those of Madina, of Aparinta,? weatern parts, of Kalinga, of Kaéi, of Vanga, of Vatea,? and z ikha’ are the best. 6As to other kinds of gems (which sre not treated of here), the superintendent shall aecortain their size, their value,’ species, form, utility, their treatment, the repr of old ones, amy adulteration that is not easily detected, their wear and tear due to Inpse of time and place, as well as remedies ngninet those which are inauspicious (himsr}.
-[Thos ends Chapter XJ, “ Examination of Germs that are to be entered into the Treasury,” in Book Il, " The Duties of Govermwent Superintendents" of the Arthnsistra of Kuutilya, End of thirty-second chapter from the
+[Thos ends Chapter XJ, “ Examination of Germs that are to be entered into the Treasury,” in Book Il, " The
+Duties of Govermwent Superintendents" of the Arthnsistra of Kuutilya, End of thirty-second chapter from the
 heginning. |
 
 CHAPTER X11.
 Coxpeernss Mrsixo OPEUATIONS AND) MANUFACTURE,
 
-Possnssen of the knowledge of the sevence dealing with copper and other minerals (Salbidhdtuddstra),’ experienced m the art of distillation. and condensation of mercury (rasapnka) and of testing gems, aided by experts in mineralogy and equipped with mining labourers and necessary inatruments, the superintendent of mines shall examine mines whieh, on account of their containing tumeral
+Possnssen of the knowledge of the sevence dealing with copper and other minerals (Salbidhdtuddstra),’ experienced m the art of distillation. and condensation of mercury
+(rasapnka) and of testing gems, aided by experts in mineralogy and equipped with mining labourers and necessary inatruments, the superintendent of mines shall examine mines whieh, on account of their containing tumeral
 
 |. Bowtlaern ei a 5p
 
@@ -3059,21 +3379,26 @@ Possnssen of the knowledge of the sevence dealing with copper and other minerals
 
 ARTHASASTRA th
 
-excrement (kitta), crucibles, charcoal, and ashes, may appear to have been once explorted or which may be newly discovered on plains or mountain-slopes possessmg mineral Ores, the richness of which can be ascertained by weight, depth of colour, piercing smell, and taste,
+excrement (kitta), crucibles, charcoal, and ashes, may appear to have been once explorted or which may be newly discovered on plains or mountain-slopes possessmg mineral
+Ores, the richness of which can be ascertained by weight, depth of colour, piercing smell, and taste,
 
 Liquids: which ooze out from pits, caves, alopes, or deep excavations of well-known mountains; which have the colour of the fruitof rose-apple jambn), of mango, and of
 
 fanpalm; which are as yellow #5 ripe turmeric, sul-
 
-phurate of arsenic (horitdla), honey-comb, and vermilion; which are as resplendent on the petals of « lotus, or the feathers of a purrot or a peacock; which are adjacent to (any nase of) water or shrubs of strailar colour ; and which are greway (chikkana), transparent (visada), and very heavy are ores of golil Ukinehanike), Likewise liquids Which, when dropped on water, spread like oil to which dirt and filth adhere, ond which umalyamate themselves more than cent per cant (4atddupan vedillirah) with copper
+phurate of arsenic (horitdla), honey-comb, and vermilion; which are as resplendent on the petals of « lotus, or the feathers of a purrot or a peacock; which are adjacent to (any nase of) water or shrubs of strailar colour ; and which are greway (chikkana), transparent (visada), and very heavy are ores of golil Ukinehanike), Likewise liquids
+Which, when dropped on water, spread like oil to which dirt and filth adhere, ond which umalyamate themselves more than cent per cant (4atddupan vedillirah) with copper
 vor silver’. |
 
 Of similar appearance as the above (tatpratiripakam),
 but of piercing smell and taste i4 Bitumen. |
 
-Those ores which are obuuned from pinine or slopes of mountains; which are either yellow or as red as copper or reddish: vellow; which are disjomed and marked with blue lines: which have the colour of black beans (nmiashn, Phraseolus Hadiatus), green beans (mudga, Phraseotas Mungo), and sesamum ; which ary marked with spots like a drop of curd and resplendent as turmeric, yellow myrobalan, petals of a lotus, acquatic plant, the liver or the spleen; which possess a eandy Inver within them and are marked with figures of a circle orn svastika; which contain globular masses (gagulika); and which, when roasted do not split,
+Those ores which are obuuned from pinine or slopes of mountains; which are either yellow or as red as copper or reddish: vellow; which are disjomed and marked with blue lines: which have the colour of black beans (nmiashn,
+Phraseolus Hadiatus), green beans (mudga, Phraseotas
+Mungo), and sesamum ; which ary marked with spots like a drop of curd and resplendent as turmeric, yellow myrobalan, petals of a lotus, acquatic plant, the liver or the spleen; which possess a eandy Inver within them and are marked with figures of a circle orn svastika; which contain globular masses (gagulika); and which, when roasted do not split,
 
-bot emit muck foam and smoke are the ores of gold (suvarnadhitavah), and ure used to form amalgams with copper or silver (prativaymirthaste stdmrmripyavedharth),!
+bot emit muck foam and smoke are the ores of gold
+(suvarnadhitavah), and ure used to form amalgams with copper or silver (prativaymirthaste stdmrmripyavedharth),!
 
 Those ores which have the colour of a conch-shell,
 
@@ -3085,21 +3410,28 @@ in ‘or silver jute gold,
 
 TH KAUTILEA'S
 
-ns resplendent os opal (sasyaka), agate (gomédaka), cane-BIE (guda), and granulated Blur (miuaihavand tke) which has the colour of the flower of kovidira (Bahia Variegata), of lotus, of patali (Bignonia Suaveolens), of kalaya (a kind of phraseolus), of kshanma (flux), and of atest (Dinwn Usitatissimum); which may be in combination with lead or iron (anjann); which smell like raw meat, are disoined gray or blackish white, and are marked with lines of spote : and which, when roasted, do nob «plit, but emit much foat and smoke are silver ores, 7 ,
+ns resplendent os opal (sasyaka), agate (gomédaka), cane-
+BIE (guda), and granulated Blur (miuaihavand tke) which has the colour of the flower of kovidira (Bahia Variegata), of lotus, of patali (Bignonia Suaveolens), of kalaya (a kind of phraseolus), of kshanma (flux), and of atest (Dinwn
+Usitatissimum); which may be in combination with lead or iron (anjann); which smell like raw meat, are disoined gray or blackish white, and are marked with lines of spote : and which, when roasted, do nob «plit, but emit much foat and smoke are silver ores, 7 ,
 
 ‘The heavier the ores, the greater will be the quantity of metal in them {satvavpiddhih),
 
-The impurities of oves, whether supertioul or inseparably combined with then, can be got rid of and the metal melted when the oresare (cliemically) treated with Tikshyat trina (mititra) and allulies Oeshdra), and are mixed or smeared over with the mixture of (the powder of) Rajayrikeha (Clitoria Ternatea), Vita (Pious Indica), and Pelu (Carnea Arboren), together with cow's bile and the urme and dung of a buffalo, an ass and.an elephhant,
+The impurities of oves, whether supertioul or inseparably combined with then, can be got rid of and the metal melted when the oresare (cliemically) treated with Tikshyat trina (mititra) and allulies Oeshdra), and are mixed or smeared over with the mixture of (the powder of) Rajayrikeha (Clitoria Ternatea), Vita (Pious Indica), and Pelu
+(Carnea Arboren), together with cow's bile and the urme and dung of a buffalo, an ass and.an elephhant,
 
-(Metals) are rendered soft when they are treated with (tho powder of) kandali (mushroom), and vajrakanda,* (Antiquorum) together with the ushes of barley, black beats, palise (Butes Frondosa), and pelo (Caren Arboren), or with the milk of both the cow and the sheep, Whatever metal i4 split into a londred thotisand purts is rendered soft when 83 if ia thrice wmked in the tixture made up of honey iwadhnl, madhuka (Bassia Lat/folia), sheep's milk, sesammum oil, clarified butter, jaggery, kinva* (ferment) and muslin.
+(Metals) are rendered soft when they are treated with
+(tho powder of) kandali (mushroom), and vajrakanda,*
+(Antiquorum) together with the ushes of barley, black beats, palise (Butes Frondosa), and pelo (Caren Arboren), or with the milk of both the cow and the sheep, Whatever metal i4 split into a londred thotisand purts is rendered soft when 83 if ia thrice wmked in the tixture made up of honey iwadhnl, madhuka (Bassia Lat/folia), sheep's milk, sesammum oil, clarified butter, jaggery, kinva* (ferment) and muslin.
 
 Permanent softness (inridustambhana) js aleo attained when the metal 4 treated with the powder of cow's teeth
 
 This ie hiner uribe: Matra iy the urine af leplent, hore, ecw atl goat; bat others hold that Titahinw-kehara ie the are piautain tree, Apamarra leg hg Ages), barly atu) ses, ete.— Com.
 
-ee Pee 1 Vajrokanda lo tm Viohonheeds; some, enrabbi; amd son, Varetrena —i, Hq. See chap, xv, bk. i,
+ee Pee 1 Vajrokanda lo tm Viohonheeds; some, enrabbi; amd son, Varetrena —i,
+Hq. See chap, xv, bk. i,
 
-‘Those ores which ure obtained frou plims or slopes of Mountiins; und which are heavy, greasy, soft, kawny, green dark, bluish-yallow (harita), pale-red, wr red are ores
+‘Those ores which ure obtained frou plims or slopes of
+Mountiins; und which are heavy, greasy, soft, kawny, green dark, bluish-yallow (harita), pale-red, wr red are ores
 
 Those ores which have the colour of Kikanwchakn (Soli num Initia), pigeon, or cow's bilo, and which am tarkec pic paste lines und smell like raw meat ore the ones of lead,
 
@@ -3107,7 +3439,8 @@ Those ores which are aa variegated in colour ae saline sul or which have the edl
 
 “These ores which are of ormnge colour (kurumba),’ ur (pelea (pindurchita), or of the colour of the flower of aindtvara (Vitex Trifolid) are the ores of thelogn.*
 
-__ Those ores which are of the colour of the leaf of kaijda (Artemisia Indica) or of the feaf af birch are the ores of
+__ Those ores which are of the colour of the leaf of kaijda
+(Artemisia Indica) or of the feaf af birch are the ores of
 vaikrintaka. |
 
 Pure, amooth, effulgent, sounding (when etrack), very hard (satetiviah), and of lithe coluur (tamurdga) aim precious
@@ -3145,14 +3478,16 @@ curry om the minnufaeture of a elt lal, tin, vaikyminks
 
 (heamwe oy belleneil), blo (unilphinrate of arsenic),
 
-and Wwlhira (7), amd alee al oomioiodities (bhiiyda) insin Chavis.
+and Wwlhira (7), amd alee al oomioiodities (bhiiyda) insin
+Chavis.
 
 The superintendent of mint (lukalrypitd byakshab) © stall catey vn the magufactuiy of silver coins (ripyaripa)” are np of [our purte of copper wnd one-crxtoenth part meh of any one of the metals; thane, trapu, sisa, ond anyana.
 There shill be o pain, half w payn.e quarter und one-etg
 
 Coppor* coms (tiimraripa) made up of fon malate an alloy (pAdajivem)* shall be a mishaka, half a, motshukit, akdciogh,* ind Tutt a kathy,
 
-The oxmmimner of comm (raparurdaka) shall regulate ont randy beth tea modin of exchange (vviivelaritein) whi ae lei! tander: adimasilte inte the treasury (eicenystis weSyvhin) - The pramia’ levied on coins patd inte the tresary shall de) Sper cent hmown as ripike, 5 per cent known as vyAji, one-eighth pana per cont ax parikshikw: (testing charge), besides (otia") a fine af 23 page to. be inpimed-on offenders other than the hienufuctirer, the ler, the weer andl the exmminicr.*
+The oxmmimner of comm (raparurdaka) shall regulate ont randy beth tea modin of exchange (vviivelaritein) whi ae lei! tander: adimasilte inte the treasury (eicenystis weSyvhin) - The pramia’ levied on coins patd inte the tresary shall de)
+Sper cent hmown as ripike, 5 per cent known as vyAji, one-eighth pana per cont ax parikshikw: (testing charge), besides (otia") a fine af 23 page to. be inpimed-on offenders other than the hienufuctirer, the ler, the weer andl the exmminicr.*
 
 : zea meal ary si sie — Com ith =
 
@@ -3165,7 +3500,8 @@ chart ioe EE se Tecreee te fererer al eon ft fee
 sc td tleeurtychve ance’ tar th ‘Wee te A Wear ye a ta puis
 
 carte — Cre.
-te AN Freier te aa L000 pretas a geyy perma Fra ae oa ete, toy Ptr il Orx “ = uaa, = i . r 7 i ad f; ‘
+te AN Freier te aa L000 pretas a geyy perma Fra ae oa ete, toy
+Ptr il Orx “ = uaa, = i . r 7 i ad f; ‘
 
 * “The snyperintenidént of pcean-mines (khanyadhyakshal)
 aha!) attend ws the ealleskion of concl-shelle, diamionda, preckoas stores, ptarls, corals, anil wal) (cshira) und ples riwnlate the commerce in the above commodities.
@@ -3191,7 +3527,8 @@ Mars learned in the Vedas, persons engaged in jenanis, ga HA well is labatirers 
 
 he eahiess fo the payinent of tall,
 
-i Bites Lhe tmnney pols Gste'fixedd namber qf dhatee ep-sievead y{poa.~ tenis . * spid tine the publig meats. Naelle beelld't Ace serail hos as: ‘ ioemeute, au Ie meas 7 vale by pall
+i Bites Lhe tmnney pols Gste'fixedd namber qf dhatee ep-sievead y{poa.~ tenis . * spid tine the publig meats. Naelle beelld't Ace serail hos as: ‘ ioemeute, au
+Ie meas 7 vale by pall
 
 § The wand *rupa® be tata ih we the Whicker ft tte pas ae tevpy me ah or
 
@@ -3207,21 +3544,26 @@ Whidden thats takin » kin wurd.‘ Vaidharene ho ripen" making sored tha'hee”
 
 10 KAUTILYA'’S
 
-‘Thos, besides collooting vor mines the ten kinds of revery sneh as (1) walue of the out~put (rntilym), (2), the shanv-of the out-put Wwibhiiga), (3) the jremium of five pert cent (vydji);? ‘4) the teat of coins (parigha),” (5) fine previously announced (atynya), (fi) tol! (falka) (7) compensation for lons entailed on the king's commerce (vaidtharnys), (8) fines to be determined in y proportion to the uravity of eritoey (daida),* (9) coinage (ripa),* and (10) the precaltu of eight per cent (hipika), the governinent shall
+‘Thos, besides collooting vor mines the ten kinds of revery sneh as (1) walue of the out~put (rntilym), (2), the shanv-of the out-put Wwibhiiga), (3) the jremium of five pert cent (vydji);? ‘4) the teat of coins (parigha),”
+(5) fine previously announced (atynya), (fi) tol! (falka)
+(7) compensation for lons entailed on the king's commerce
+(vaidtharnys), (8) fines to be determined in y proportion to the uravity of eritoey (daida),* (9) coinage (ripa),* and (10) the precaltu of eight per cent (hipika), the governinent shall
 
 fe} As 1 state monopoly both mining and commerce (in mores
 
 Thus taxes (mukhasangraha) on all commodities in-
 tended| for male khall be prescribed once for all.
 
-(Thos ends Chapter XT, “ Conducting Mining Spee tions and Manufactnre” in Book * The ) af Government Superintendents " of ve Yi aM raise of Katitilya, Kind af thirty-third chupter from the beginning. ]
+(Thos ends Chapter XT, “ Conducting Mining Spee tions and Manufactnre” in Book * The ) af Government Superintendents " of ve Yi aM raise of
+Katitilya, Kind af thirty-third chupter from the beginning. ]
 
 CHAPTER XITL.
 SUPERINTENDENT OF GoLD IN ‘THE GoLDsurtHs’ OFFicE.
 
 Is order to manufacture gold and silver jewelliry, each being kept prt the supermtendent of goid— shall ve a goldsmiths’ office (aksinedla)" consisting of four rooms and one door.
 
-i aE 2 Vyajl eof two kinds: that in Kind or cash due to thodifferonos hetwort eayid and. roarbot t weights afl sorsenres amuuniing to & por cond. en) Tras,
+i aE
+2 Vyajl eof two kinds: that in Kind or cash due to thodifferonos hetwort eayid and. roarbot t weights afl sorsenres amuuniing to & por cond. en) Tras,
 
 & Others take li to moan the profid reabloed by the inanniacbaring commo-TS Ln ocaene ’
 
@@ -3247,7 +3589,8 @@ hat which Js extracted from) dritgaddktl (Y) are the varieties of gokl
 
 (Gold may be obtained) either pure or 4ma with meray Abe silver or ulloved with other inypurities as mine gold (dkarilyata),
 
-That which is of the colour of the petals of a lotus, dnctile, + lossy, incapable of miking any continuous sound (anédi),* and glittering is the best; that which is reddiih vellow (raktapita) is of middle quality : and that which is red in of low quality.
+That which is of the colour of the petals of a lotus, dnctile, + lossy, incapable of miking any continuous sound
+(anédi),* and glittering is the best; that which is reddiih vellow (raktapita) is of middle quality : and that which is red in of low quality.
 
 Impure gold is ef whitish colour, Tt dall be fused
 
@@ -3267,7 +3610,8 @@ r Thin duties of tho state ilarltth will loi oh natch otis ihe risen ui
 
 artery ee ha
 
-“ cre nen ar " This ie of the calor of potable af « lotes flower.— Com. a This je of the colour ef the flower of Vites Trifslis.— Com
+“ cre nen ar
+" This ie of the calor of potable af « lotes flower.— Com. a This je of the colour ef the flower of Vites Trifslis.— Com
 
 Sa , eee eae the leerat of the Aiwer of Karnikars (Aderifulinm) of of Castle
 
@@ -3311,14 +3655,21 @@ If, with the edge of ‘the palin dipped ts a elution of vermilion-(pitihingnidk
 | arise in cow's urme, gold (wuvarna) is tanched, it becomes
 white, |
 
-A teueli-stone with soft tind shining splendour ie the test. The tiehstone of the Kaliigw country with the gy “enue of green bene is also the best, A touoh-stone df even or uniform color ts good im sale or purchase (of galdy. That which posseases the colonr of ati alephwnt, tinged with green colour and capablo of reflecting tight (pratiragi) is good in selling gold. “That, which iv hard, durable; and of mmeven colour and not reflecting Tight, i# gout for porchasers (kraywhitah) ‘That whieh In grey, greasy, of uniferi: colt, soft, and glsey 16 the beat, ‘That (gold) whicli, when heated, keeps the sure coloor (tip buhirantadclia samah), i= as piittering ie tender sproits, ar ol the edlour Gf the flower of Edirandaka (?) im
+A teueli-stone with soft tind shining splendour ie the test. The tiehstone of the Kaliigw country with the gy “enue of green bene is also the best, A touoh-stone df even or uniform color ts good im sale or purchase
+(of galdy. That which posseases the colonr of ati alephwnt, tinged with green colour and capablo of reflecting tight
+(pratiragi) is good in selling gold. “That, which iv hard, durable; and of mmeven colour and not reflecting Tight, i# gout for porchasers (kraywhitah) ‘That whieh In grey, greasy, of uniferi: colt, soft, and glsey 16 the beat,
+‘That (gold) whicli, when heated, keeps the sure coloor
+(tip buhirantadclia samah), i= as piittering ie tender sproits, ar ol the edlour Gf the flower of Edirandaka (?) im
 
 hie Veh |
-That which ia black or blie tin gold) i4 the impurity (agri ptacks).
+That which ia black or blie tin gold) i4 the impurity
+(agri ptacks).
 
-We shall deal with the talinoe and weights undor the “ Superintenilent el Wrivhts and Measures” (chap. xx, lik. fi). In decordanes with the instrnctions given there under silver and gold (ripyasnvarnam)* may be. given ti exer bni pia - ,
+We shall deal with the talinoe and weights undor the
+“ Superintenilent el Wrivhts and Measures” (chap. xx, lik. fi). In decordanes with the instrnctions given there under silver and gold (ripyasnvarnam)* may be. given ti exer bni pia - ,
 
-Nu person whois not an muployee shall enter the goldstnithy’ office, Any peraon whe so entere ahull be lwiheadud (uechehhed yah),
+Nu person whois not an muployee shall enter the goldstnithy’ office, Any peraon whe so entere ahull be lwiheadud
+(uechehhed yah),
 
 Any workman who enters the affice with gald or silver. alll have to forfort the same.
 
@@ -3329,7 +3680,8 @@ i ef emmy je editpettete al rrom mixed writ wernt iti fie e Thiet com « pana of
 irs RAUTIDYA’s
 
 unfinished work shall be left where they have been at work:
-That sinqunt of gold which they have received and the ortanental wiitk which they were doing shall be put in the centre of the office, (Finished articles) shall be examimed both inning and evening and be locked up with the seal Of both the manufacturer and the superintendent (kirayatr: the owner getting the articles prepared),
+That sinqunt of gold which they have received and the ortanental wiitk which they were doing shall be put in the centre of the office, (Finished articles) shall be examimed both inning and evening and be locked up with the seal
+Of both the manufacturer and the superintendent (kirayatr: the owner getting the articles prepared),
 
 Kahepand, puna, and -kahwdra ate three kinds of ornmtiental work,
 
@@ -3353,7 +3705,8 @@ For the wurk of tvushtri, copper and gold sbiall be wiixed in equal quantities t
 
 For silver article sither solid or hollow, dilver diay be mixed with half of the tinoount of volt; or by muking use of the powder or solution of wirmilion, gold eijual to one-fourth the amount of silver of the ornament may be painted (wiswyet) on. it,
 
-__. Pure and glittermg gold ie tapaniya. This ceanhitied with an equal quantity of lead and hested wih akon (saindhavika) to melting point under dry cowding becomes the basit of gold alloys of blue, red, white, yellow (harita),
+__. Pure and glittermg gold ie tapaniya. This ceanhitied with an equal quantity of lead and hested wih akon
+(saindhavika) to melting point under dry cowding becomes the basit of gold alloys of blue, red, white, yellow (harita),
 patnit, and pigenu colonra. | a
 
 —— eal ee ae _
@@ -3362,10 +3715,12 @@ eee —
 
 ARTHASASTRA 105
 
-The oolouring ingredient of wold is ane kikayi of tikshna! which is-of the colour of the nock of a peacock, tinged with white, wand which j# daxeling anid fall of copper (pltapiirnitam).*
+The oolouring ingredient of wold is ane kikayi of tikshna! which is-of the colour of the nock of a peacock, tinged with white, wand which j# daxeling anid fall of copper
+(pltapiirnitam).*
 
 Pure or impure silver (tim) may be honted four Hines with asihituttha’ (copper sulphate mixed with powdered bone), agains four times with mri ox oun! quantity of lond, nani four times with dry copper suiphate (cushiatuttha*) again three times tn skull (kapdla*), and lastly twice m cowdang.
-Thus the silver acted upon seventeen tomes by tuttha (Ghodusatutthdtikrantaw*) wot saa heated to white hight with rock salt may be made to alloy with avr to the extent of front one kiknwni te two Mishas. Then the duvarna attains white colour and i walled Aveta-tdme.
+Thus the silver acted upon seventeen tomes by tuttha
+(Ghodusatutthdtikrantaw*) wot saa heated to white hight with rock salt may be made to alloy with avr to the extent of front one kiknwni te two Mishas. Then the duvarna attains white colour and i walled Aveta-tdme.
 
 When os parts of ‘Lipiontya (pire gold) are inelted with thirty-two parts of iveta-tira, the compound (becomes reddiah w ite (vetnlohitukam). When three parta-of tapaniva are combined with thirty-two parts of copper, the compound becomes yellow (pita, red!) Aleo when three parts of the colouring ingredient (rigutribluiga, te. iikshina referred to #bove) ure heated with tapuniya, the compound hecomes yellowish red (pita), When two parteof avetatir
 
@@ -3376,9 +3731,12 @@ When tapantyn is dronehed in a solution of half the quantity of black iron (kdld
 
 When ‘tapaniya is twice drenched im ithe sbove) solution’ mixed with mercury (rasa), 1 acquirer the colour of the feathers of n parrot.*
 
-Before these varieties of gold aro put to use, their test streak shall be taken on touch-atone. The process: of Thabo _ ag ob ealcan dt dopant ed bun of. anetat Pom A = sre tad wit fered oii Ca reales a hare, it wal
+Before these varieties of gold aro put to use, their test streak shall be taken on touch-atone. The process: of
+Thabo _ ag ob ealcan dt dopant ed bun of. anetat Pom
+A = sre tad wit fered oii Ca reales a hare, it wal
 
-erable of pum olay gig 1m arty Fouc Pevathirateysicie (oe i renee ny ee ae
+erable of pum olay gig 1m arty
+Fouc Pevathirateysicie (oe i renee ny ee ae
 
 ot
 
@@ -3394,11 +3752,14 @@ Hence the various eemata ts (avnne vIn} eed i weighing diamonds, rubies, pearls,
 
 Uniform im colour, equal in the calour of test streak to the standard gold, devoid of hollow balbs, ductile (nthina), very stnovth, free from alloys, plessing whpn worn Ay aft ottament, net dazding though glittering, sweet in ite mDlformity of mnass, and pleasing the sind uni eyes,—theso ary the qualities of tapaniva, pure gall.’
 
-«Thus ends Chapter XU, “The Supermtendent of Gold in the Goldsmiths’ Office,” in Took Tl, “The Duties of Government Superintendents” of the Arthosdstra of epee Kad. of thirty-fourth chapter frem the begufiirige.
+«Thus ends Chapter XU, “The Supermtendent of
+Gold in the Goldsmiths’ Office,” in Took Tl, “The Duties of Government Superintendents” of the Arthosdstra of epee Kad. of thirty-fourth chapter frem the begufiirige.
 
-‘Tee Dots of THE Stark GobLpsMrriv iN THY Mich Ruan,
+‘Tee Dots of THE Stark GobLpsMrriv iN
+THY Mich Ruan,
 4
-‘Tue State Guldamith’ stall employ artisacia bo. nianifie-‘pure gold and silver coins (ripvasuvarga”) fron the bullion
+‘Tue State Guldamith’ stall employ artisacia bo. nianifie-
+‘pure gold and silver coins (ripvasuvarga”) fron the bullion
 of citizens nad country people. |
 The artisans employed in the office shall do their work as ordered and in time, Wher ander the exeitse thut time and nature of the work has not been prescribed, they xpoil the work, they ehallsnat dnly forfeit their wages, but tilso pry a fine of twice the amount of their wages. When they postpone work, they shall forfeit one-fourth the amount of thoir wages and yy acfine of twice the amount of the forfrited wages. ' tn sloks inet, } et 4h Sat ali ellie ed-ticlan, nee urea pain nis The Whi: ve Whauden Karvhapanutibar, silver of
 
@@ -3426,7 +3787,11 @@ In petting o suvarne eosin (of 16 mAshns) tipnufactured from gold or from silver
 
 The colouring ingrediant (rigaprmkehépa) alall be two kékanis of tlkehue (copper sulphate ?) one-sixth of which will be Jost daring the munufacture.
 
-When the quality (varna) of w com less than the Standord of 4 méaha is lowered, the artians (ooncerned) shall be punished with the first amereement, Whon ita weight is-less than)the standard weight, they sholl be punished with the middlemost wmercement,; Deception in balance or weights shall bo punished with the highest wmercement, Deception in the exchange of manufactured coins (krite-Dhiindopadhanu) ¢hu!) also be punished with the highest Athiercemint.
+When the quality (varna) of w com less than the
+Standord of 4 méaha is lowered, the artians (ooncerned) shall be punished with the first amereement, Whon ita weight is-less than)the standard weight, they sholl be punished with the middlemost wmercement,; Deception in balance or weights shall bo punished with the highest wmercement,
+Deception in the exchange of manufactured coins (krite-
+Dhiindopadhanu) ¢hu!) also be punished with the highest
+Athiercemint.
 
 Whoover causes (gold or silver articles) to be numnufaetured in any place other than the mint or without being noticed by the state goldsmith shall be fined 12 pands, while the artisan who does that work shall, if found out, be: punished with twice the uboye fine: If he is not found out, mesures-such as are described im Book TV shall he taken to detect him. When thus: detected, he sboll be fined
 200 paris or ahall | have his fingery cut off.*
@@ -3442,14 +3807,21 @@ ms PiiighalihodeeanjipkaatiaieesthcliMakeiadien ain,
 
 108 KAUTILYA'S
 
-Weighing balance pnd .counterweighta whall) be pur-Plused froin bhe superintendent in charge of then, OtherwWite «fine of 12 ponds shall be imposed,
+Weighing balance pnd .counterweighta whall) be pur-
+Plused froin bhe superintendent in charge of then, OtherwWite «fine of 12 ponds shall be imposed,
 
-Compuct work (ghana), compact and. hallow work (ghanasushira),' eoldering rem i amalpamations (avilepya),” enclosing (samgtultyy),"” agi wilding (visitnkam)* wre the various kinda of urtiaun: work (kdrukasma),"
+Compuct work (ghana), compact and. hallow work
+(ghanasushira),' eoldering rem i amalpamations
+(avilepya),” enclosing (samgtultyy),"” agi wilding (visitnkam)* wre the various kinda of urtiaun: work (kdrukasma),"
 
-False balances (tuldvishatau), removal (apasirans), dropping (visrdvana), folding? tpetuku); and confounding (pitke) wre the several means employed by goldsmiths to Hewlve the public.
+False balances (tuldvishatau), removal (apasirans), dropping (visrdvana), folding? tpetuku); and confounding
+(pitke) wre the several means employed by goldsmiths to
+Hewlve the public.
 
 False balance are—thut of bending arms (sinnamini) ;
-Hint Of Kigh helm or pivot (itkarpika®)+ that of broken head (bhinnirastakn); that of bellow neck (wpakanthi) that of had stings (kudileya): that af hyil cape or pans (sakatukakshivn); that whieh is crooked or shaking (pirivellya); and that which is combined witha nagnet (ayushaunita). 3 When, by what is called Triputaka which consiaty of bwo parts af silver and ane part of copper. lant exytial pe py © pure alluvial gold ig replaced, that deceitful wet is ~~ termed eopper-removal (tripatakdvasicitam) : when, hy copper, an equal portion of gold is teplaced, that act is loti coppersremoval (ulbivasdritam): when bv vellukat an equal portion of gold in replaced, it is termed vellakareinoval; and when pire alluvial gold js replaced by that wold halfief which je mixed with copper, it ts termed gold
+Hint Of Kigh helm or pivot (itkarpika®)+ that of broken head (bhinnirastakn); that of bellow neck (wpakanthi) that of had stings (kudileya): that af hyil cape or pans
+(sakatukakshivn); that whieh is crooked or shaking (pirivellya); and that which is combined witha nagnet (ayushaunita). 3
+When, by what is called Triputaka which consiaty of bwo parts af silver and ane part of copper. lant exytial pe py © pure alluvial gold ig replaced, that deceitful wet is ~~ termed eopper-removal (tripatakdvasicitam) : when, hy copper, an equal portion of gold is teplaced, that act is loti coppersremoval (ulbivasdritam): when bv vellukat an equal portion of gold in replaced, it is termed vellakareinoval; and when pire alluvial gold js replaced by that wold halfief which je mixed with copper, it ts termed gold
 removal (hemdvaséritam), |
 
 A erncihle with m base metallie piece hidden. init: metallic excrement; pincers; a pair of bongs; nietallic pieces (jongani); and borax (sauvarchikAlavayatn),—these are the s¢veral things which are made use of by poldemiths in stealing Yold,
@@ -3464,7 +3836,8 @@ AHTHABASTRA 100
 
 When, intentionally causing the crucible (containing the bullion) to burst, a few sandlike particles af the metal are picked op along with other particles of & baw metal previously pul therem, and the whole is wrought ite a moss for the intwile) cain or ornament), thiq sob-ia termed dropping fyisravana); of when examining the folded or inliid loaves of on ornament (Achitakapatraparikshdydm) deception is perpetrated by substituting silver for gold, or when particles of u base metal wre substituted for those of gold, it is terined dropping (visrivanm) likewise,
 
-_ Folding (petaka) either firm (giitha) or loose (abhyuddhirya) is practiced in soldering, in preparing amalgams, and in enclosing (a piece of base metal with two pieces of A Btiperion tetal),
+_ Folding (petaka) either firm (giitha) or loose (abhyuddhirya) is practiced in soldering, in preparing amalgams, and in enclosing (a piece of base metal with two pieces of
+A Btiperion tetal),
 
 When « lad piece (afsaripa—lend coin) ie firmly covered ver with gould len! by menanw of wix (ashtaka), tht act is termed yidhupetak, firm folding; and when the wine is loowely folded, it is termed looge folding,
 
@@ -3489,7 +3862,8 @@ gg to mmke |t firmly dilheré to (the ornament or coin),
 ‘This (aalt and eund) Gun be vot cid of by boiling
 (kvilthon).' | |
 
-Tin ene pieces, mica may be firmly fixed inside by wax and covered over with a double loaf (uf yold ar silver), When such & piece with mica of glass inside is suspended in water(udukw)* one of its sides dips? rnore than the other; or when prereid by « pur, the pm goes very easily in the layers of mica in the interior (putulintareshiu),
+Tin ene pieces, mica may be firmly fixed inside by wax and covered over with a double loaf (uf yold ar silver),
+When such & piece with mica of glass inside is suspended in water(udukw)* one of its sides dips? rnore than the other; or when prereid by « pur, the pm goes very easily in the layers of mica in the interior (putulintareshiu),
 
 ‘Spurious stones and counterfeit gold and silver may be substituted for real ones in compact und hollow pieces {ghanasushim), ‘Chey are detented by hummering the pieces when red hot—so moch for confonnding (pinkn).
 
@@ -3532,7 +3906,9 @@ Thos articles (af gold wed silver) new or old, or of bad or inukinl colour are t
 dederibed above shall be imposed," |
 
 [Thin ends Chapter‘XTV, “The Duties of the State.
-Goldsmith:in the High Road" in Book TI, “The Duties of Government Superinteridents of the Arthuddetra of Kaufilya, Bnd of thirty-ffth chapter from the beginning
+Goldsmith:in the High Road" in Book TI, “The Duties of
+Government Superinteridents of the Arthuddetra of Kau-
+filya, Bnd of thirty-ffth chapter from the beginning
 
 1 Others fend “ohellabollanatii.” | vhory-Aallliiy. — Com,
 + bp Shakeel,
@@ -3561,7 +3937,8 @@ Me tech aa, Tice! wal dite, which arp in be int while the army ie mrarohit ofl p
 does wt tHe ta conn i ~ ER
 
 « ore 4 th af.
-ar Mops edn teder the ee ex Bbntripaiin an ‘and tie, —C jen, ‘Screw Nhat oe while others loll that
+ar Mops edn teder the ee ex Bbntripaiin an ‘and tie, —C jen,
+‘Screw Nhat oe while others loll that
 
 uA leah crpeallnemyty tho ane cart —
 tT | ba
@@ -3584,7 +3961,8 @@ Grains evllected by begging i uamed primityaka-
 
 Grains borrowed with promise to repay the saint is tered dpamityaka,
 
-Pounding (rive, ete), dividing (prises, ate), frying (corns anid Inna), mintfacture of beverages (anktikarma), manufacture of flour by etuploying those persons who live upon such works, extracting ol by employing shepherds and oil-makers, and manufacture of sngar from. the Juice of sugar-cane ure termed sunhunika, *
+Pounding (rive, ete), dividing (prises, ate), frying
+(corns anid Inna), mintfacture of beverages (anktikarma), manufacture of flour by etuploying those persons who live upon such works, extracting ol by employing shepherds and oil-makers, and manufacture of sngar from. the Juice of sugar-cane ure termed sunhunika, *
 
 Whatever is loat aul forgotten (hy others} and the like form accidental revenue (anyajita).”
 
@@ -3599,7 +3977,8 @@ Of grains, oils, sugar, and-salt, all that concerns pring will be treated of in 
 
 * Superintendent of Agriculture.
 
-Clarified butter. ol, sertan of flesh, nd pith or sap (of Plants, et¢.), are termed oils (ensha).
+Clarified butter. ol, sertan of flesh, nd pith or sap (of
+Plants, et¢.), are termed oils (ensha).
 
 a i | Rome since atch cult mii dicey" ess sg from poor rael but
 
@@ -3618,36 +3997,47 @@ SE — 0
 
 Devoction. (phanita), jaggory, granulated sugar, and sugar-canidy are Germed kshara,
 
-Saindhaya, that which iv the product of the country of Sindhu; Saundra, that which is peaxlneed from smi water;
+Saindhaya, that which iv the product of the country of
+Sindhu; Saundra, that which is peaxlneed from smi water;
 Bidu; Yivakahara, nitre, Sanvarchala that which is the proadiet of the country af suvarchala; and ndbhedaja, that which ia extracted from saline suil are termed lavana, salt,
 
 The honey of the hee as well as the juice extracted from grapes ure called madi,
 
-Mixture made by combining any one of the substances, such ns the juice of sagurcane, jaggory, honey, the juice uf aa the easence of the fraits of jambu (Buginin Jatmbelana) and of jaka tree—with the evsance df meshiarings (0 kind of plant) and long pepper, with or without the addition of the essnee of chirbhita (i kind of gourd), eucitmber, sngar-cane, mangolrait and the fritit of myrohalam, the mixtire being prepared so a4 to lust for & month, ar six months, or a year, eonatitate the gooup of astringents (auktu-varga).
+Mixture made by combining any one of the substances, such ns the juice of sagurcane, jaggory, honey, the juice uf aa the easence of the fraits of jambu (Buginin Jatmbelana) and of jaka tree—with the evsance df meshiarings (0 kind of plant) and long pepper, with or without the addition of the essnee of chirbhita (i kind of gourd), eucitmber, sngar-cane, mangolrait and the fritit of myrohalam, the mixtire being prepared so a4 to lust for & month, ar six months, or a year, eonatitate the gooup of astringents
+(auktu-varga).
 
-The (rnita of these treed? which bear acid fruits, those of karamarda (Caviean Carandas), those of -vidaliimalla (myrobalum), those of matulange (citron tree), those of kala jarmall jujabe), those of tudors (Flacourtia Catuphracta), these of sauviris (big jujuba), and those of porushiln (Grewia Asiation) and the like come onder the group of ucid frivite.
+The (rnita of these treed? which bear acid fruits, those of karamarda (Caviean Carandas), those of -vidaliimalla
+(myrobalum), those of matulange (citron tree), those of kala jarmall jujabe), those of tudors (Flacourtia Catuphracta), these of sauviris (big jujuba), and those of porushiln
+(Grewia Asiation) and the like come onder the group of ucid frivite.
 
 Curis, acid prepared from grains and the like are words
 
 $5 in liquid form.
 
-Long pepper, black pepper. ginger, cumin: seed, kiratatikta (Agathotes Chiraytal, white: mustard, cormader, choraka (a plant), damanaka (Artemisia Endicn), maruvaka (Vanguerin Spinosal, sigra (Hypersnthera Moringa), and the like together with their roote (kana) come under the group of pungent substences (tiktavarga),
+Long pepper, black pepper. ginger, cumin: seed, kiratatikta (Agathotes Chiraytal, white: mustard, cormader, choraka (a plant), damanaka (Artemisia Endicn), maruvaka
+(Vanguerin Spinosal, sigra (Hypersnthera Moringa), and the like together with their roote (kana) come under the group of pungent substences (tiktavarga),
 
 Dried fish, balbous roots (kindamsila), fruits and vegetables form the group of edibles (énkavarga).
 
 4 Such os pomegranai and the tainetmdis.
 
-Of the store, thus, collected, half shall be kept in reserve to ward off the calamities of the people and only the other hall i be med, Old eollection shall be vegtheed by new BUpply,
+Of the store, thus, collected, half shall be kept in reserve to ward off the calamities of the people and only the other hall i be med, Old eollection shall be vegtheed by new
+BUpply,
 
-The saperintenilent shall alsa personally supervise the increase of diminution sustained in grains when they are pounded: (kshunna), or frayed (ghrishta), or reduced to ‘four (pishta), ox fried (bhrashta), or dried after sonking in water,
+The saperintenilent shall alsa personally supervise the increase of diminution sustained in grains when they are pounded: (kshunna), or frayed (ghrishta), or reduced to ‘four
+(pishta), ox fried (bhrashta), or dried after sonking in water,
 
-The essential part (situ, Le., that which is fit for food) of kodrava (Paspalam Scrobiculatum) and of vrihi (tice) is one-half; that «af sili (a kind of rice) is (half) less by one-eighth part: that of varnka' (Phrmseolus Trilobosl is (half) less by one-third part: that of privangw (panie seed or Thiliet) 1s one-half; that of chamesi (barley), of mudga ae Mungo) and) of. masha (Phrseclus Radiata) ts (inlf) tees by one-eighth part; that of daibyva (elmobiy is one-half; that of mostra (Ervim Hirentom) is: (half) less by one-third port (than the raw material or grains from which it is prepared).
+The essential part (situ, Le., that which is fit for food) of kodrava (Paspalam Scrobiculatum) and of vrihi (tice) is one-half; that «af sili (a kind of rice) is (half) less by one-eighth part: that of varnka' (Phrmseolus Trilobosl is
+(half) less by one-third part: that of privangw (panie seed or Thiliet) 1s one-half; that of chamesi (barley), of mudga ae Mungo) and) of. masha (Phrseclus Radiata) ts
+(inlf) tees by one-eighth part; that of daibyva (elmobiy is one-half; that of mostra (Ervim Hirentom) is: (half) less by one-third port (than the raw material or grains from which it is prepared).
 
 Raw flour and kalmashe (boiled and forced rice) will bie: its inuch as one and a half of the original quantity of the Permits,
 
 Barley grnel as well as its flour baked will be twice the original quantity,
 
-Rodrava {(Paspalam Serabiculatum), varnka (Phraseolus Trilobus), uddraks (Panicum), and privangu (inillet) will incrense three times the oriinal quantity when cooked. Virlhi (rice) will increase four times when cooked. Sali (a kind of rice) will increase five tines when cooked,
+Rodrava {(Paspalam Serabiculatum), varnka (Phraseolus
+Trilobus), uddraks (Panicum), and privangu (inillet) will incrense three times the oriinal quantity when cooked. Virlhi
+(rice) will increase four times when cooked. Sali (a kind of rice) will increase five tines when cooked,
 
 Grains will Increase twice the original quantity when mowtened: and two anda half tumes when soaked to sprouting condition,
 
@@ -3658,7 +4048,8 @@ wn meet varaka, when prepare, yields one-thind of ike original
 LG KAUTILYA'S
 
 i
-Oilextrmeted fram ataay (linseed) will be one-sixth (of the quantity of the seed); that extracted from the sens, nimba (Acudinachitn [nidicas), kutduomn (7), and Kapitthn (Feronia Mlephantam) will be one-fifth: and that ext gg. fom. fila (sensumium), kusumba (a sork of kidney. bean), madbdke (Bessia Lutifolia), and ingudi (Terminglin Catappa) will be one-fourth:
+Oilextrmeted fram ataay (linseed) will be one-sixth (of the quantity of the seed); that extracted from the sens, nimba (Acudinachitn [nidicas), kutduomn (7), and Kapitthn
+(Feronia Mlephantam) will be one-fifth: and that ext gg. fom. fila (sensumium), kusumba (a sork of kidney. bean), madbdke (Bessia Lutifolia), and ingudi (Terminglin Catappa) will be one-fourth:
 
 | Five pilus of karpdss (cotton) and of ksliaumn (flax)
 will yield one pala of threada.
@@ -3667,7 +4058,8 @@ Rice prepared in such w way that five dréna! of dil yield ten ddhakas! of rice 
 
 One prastha’ of rice, pure and unsplit, one-fourth pras tha of sips, and. clarified hitter or oil ay nal to one-fourth part of (apa) will suffice to form one meal of an Arya,
 
-Qne-sixth prastha of sipa foria man; and half the ahave quantity of olf will form one meal for low eustes (avara).
+Qne-sixth prastha of sipa foria man; and half the ahave quantity of olf will form one meal for low eustes
+(avara).
 
 The same rations Jee by one-fourth the above quantities will form ae meal fora woman; sand half the above ritions for childre
 
@@ -3706,13 +4098,15 @@ One prastha af cooked rice for dogs, |
 
 Half a prasthe for # hamsa (goose), a krauncha (heron) and a peacock,
 
-From the above, the quantity of rations enough for one mil for othor beasts, cattle, birds, and rogue elephants (vvila) tony be inferred,
+From the above, the quantity of rations enough for one mil for othor beasts, cattle, birds, and rogue elephants
+(vvila) tony be inferred,
 
 Charcoal and clinff may by given over for iron smelting ani time-kiln (bhittilepwn). “eo
 
 Bran nnd flour (kdnika) may be given to alavea, labour: ers, and cooks, ‘The surplus of the above may be given tu
 
-those who prepare cooked rice, and rice-cakes, The weighing. balance, weights, measnres, mill-ston
+those who prepare cooked rice, and rice-cakes,
+The weighing. balance, weights, measnres, mill-ston
 
 (rochan)), pestle, mortar, wooden vontrivances for pounding rice, ote, (kuftnkayantra),’ contrivances for splitting seeds inta pieces (rochakayantra)," winnowing fans,seves (chidlani) grmin-baskels (kandoli), boxes, aud brooms are the Necessary instruments. : 4 4,000 pistes dunks one Tile Con, © This ie like the neck of conl.—Com,
 
@@ -3725,7 +4119,9 @@ Sweepers: preservers ; those whe weigh things (dharaka); thos: who measure grain
 Grains are heaped ap an the floor; jaggary (estan) iB bound round in g@rass-rope (iidits) ; olla are kept in emrt hen wure or wooden vessels; nod salt is heaped ap on the sutr-
 face of the ground,! |
 
-Thus ends Chapter XV, “The Saperintendent of Storahouse.”” in. Book I, “Tho ‘Dutiey of Government Superintondents”* of tho Arthastatra of Kautilya. Tin of
+Thus ends Chapter XV, “The Saperintendent of
+Storahouse.”” in. Book I, “Tho ‘Dutiey of Government
+Superintondents”* of tho Arthastatra of Kautilya. Tin of
 the thirty-sixth chapter from the beeing. |
 
 CHAPTER XVI.
@@ -3752,11 +4148,14 @@ yeople.
 
 There shill be no restriction to the tine of sala! those commodities far whith there is freyuent demand: nor shall they be aubject to the avila of eontralisation (aankuladishal,
 
-Or pediars may sell the merchandise of the king ate fixed price in toany markets and Pey lecessary compensa-Hien (vaidharaya) proportional to the loss-entaile apor it (chheddmurdpassy),
+Or pediars may sell the merchandise of the king ate fixed price in toany markets and Pey lecessary compensa-
+Hien (vaidharaya) proportional to the loss-entaile apor it
+(chheddmurdpassy),
 
 The amount of vydji! doe on commodities doll by cohical measure is one-sixteenth of tho quantity ‘(ahotiasbhigo manavyajil: that on commodities sold by weayhing balance ia one-twantieth of the quantity: and that on comtodities sold tH ounbers.is one-eloventh of ihe whole.
 
-The superintendent ahall show favour to those who Import fori merchandise: mariners (ndyikn) aml mer chunts who ioport forein merchandise aliall be favenrel with remission of the trade-tuxes, so that they may derive some profit (iyatikshanium porihdram dedvat),"
+The superintendent ahall show favour to those who
+Import fori merchandise: mariners (ndyikn) aml mer chunts who ioport forein merchandise aliall be favenrel with remission of the trade-tuxes, so that they may derive some profit (iyatikshanium porihdram dedvat),"
 
 Foreigners importing merchandise shall he exempted from bein wed for debts inless they ane (local) nesaciations and partners (snabhivoenschirthesshvAganttidinmanyatussabhyopulnkrt bhyal),
 
@@ -3778,7 +4177,8 @@ road-eess (vartan!), conveyance-cess (Ativalikna) tax payable at military statio
 (bhiga).. |
 
 Tf profit can be realised by selling the local produce in foreign ‘countries, he lins to consider whether any local produce can be profitably bartered for any foreign produce. ‘Then he may send one quarter of hia valuable merchandise through safe rounds to different matkets.on land.”
-In view of lurge profits, he (the deputed merchant) may make friendship with the forest-guards, boundiry-guards, und officers in charge of cities and of country-parts (of the foreign king}, He shall tuke care lo secure his treasure (etra)" and life from danger, Tf lie cannot reach the intended market, he may sell the merchandise’ (at any tnarket) free from-all dues® (sarvadeyavidnddliam),
+In view of lurge profits, he (the deputed merchant) may make friendship with the forest-guards, boundiry-guards, und officers in charge of cities and of country-parts (of the foreign king}, He shall tuke care lo secure his treasure
+(etra)" and life from danger, Tf lie cannot reach the intended market, he may sell the merchandise’ (at any tnarket) free from-all dues® (sarvadeyavidnddliam),
 
 Or he may take his merchandise to other countries: through rivers (nadipatha).
 
@@ -3792,7 +4192,10 @@ value of foreiyn merchandise that can be obtained in barter for local merchandis
 
 unprofitable ones,"
 
-(‘Ths ends Chapter XVI, “The Superintendent of Commerce” m Book HT, “The Dutios of Government Saperintendents " of Arthusdstra of Kantilya, Kind of thirtyseventh chapter from the beginning. }
+(‘Ths ends Chapter XVI, “The Superintendent of
+Commerce” m Book HT, “The Dutios of Government
+Saperintendents " of Arthusdstra of Kantilya, Kind of thirty-
+seventh chapter from the beginning. }
 
 & After wach eunelileretian,—toon,
 
@@ -3808,38 +4211,55 @@ unprofitable ones,"
 
 ARTHASASTEA 121
 
-CHAPTER XVIL THE SUPERINTENDEST oF Fornrst Pronvcr.
+CHAPTER XVIL
+THE SUPERINTENDEST oF Fornrst Pronvcr.
 
-Tix Superintendent af Forest Produce shall collect tiniber and other products of forests by employing these who guard productive foresis. He shall not only start productive works in forests, but also fix adequate fines and compensations to be levied from those who cause any damage to productive forests except in calumities, ' The following pre forest products. _ Bake (teak), init (Dalbergin Ougermensts), dhanvana ("), arjuna (Terminala Arjuna), modhdka (Bassin Latifolin), foo tltka (Barlerin Cristata), tila (palmyrn), fiméipas ~ (Dalbergia Sissu), arimeda (fetid Mimosa), réjidano (Mimovop4. Kanki), dirisha (Mimosa Sirlsha), khadirn (Mimoat Catechn), sara (Pinus Longifolia), wilosurja (sal tree ér Shorea Robesta), asvakurne (Vation Robesta), somavalka a kind of white khadira), kaddrra (¥), jriyaka (yellow «al tree), Thava (Mimosa Hexanidra), ete., are the trees of strong tins bey (wiracddiruvarga).
-Otaja,* Chimiva," Chava, Vana," Vameéu,? Satins," Karntuky,’ and Bhullhiky,” ote,, form the group of buniboo.
+Tix Superintendent af Forest Produce shall collect tiniber and other products of forests by employing these who guard productive foresis. He shall not only start productive works in forests, but also fix adequate fines and compensations to be levied from those who cause any damage to productive forests except in calumities, '
+The following pre forest products.
+_ Bake (teak), init (Dalbergin Ougermensts), dhanvana
+("), arjuna (Terminala Arjuna), modhdka (Bassin Latifolin), foo tltka (Barlerin Cristata), tila (palmyrn), fiméipas ~ (Dalbergia Sissu), arimeda (fetid Mimosa), réjidano
+(Mimovop4. Kanki), dirisha (Mimosa Sirlsha), khadirn (Mimoat Catechn), sara (Pinus Longifolia), wilosurja (sal tree ér Shorea Robesta), asvakurne (Vation Robesta), somavalka a kind of white khadira), kaddrra (¥), jriyaka (yellow «al tree), Thava (Mimosa Hexanidra), ete., are the trees of strong tins bey (wiracddiruvarga).
+Otaja,* Chimiva," Chava, Vana," Vameéu,? Satins,"
+Karntuky,’ and Bhullhiky,” ote,, form the group of buniboo.
 Vetra (cane), sokavalli,” visi (¢nsticia Ganderussa ?) syainalitd”’ (Ichnovarpus), nigalata (betel), ote,, form. the group of creepers. wield of ony a bn dates wee rn =* —— — for a Ppl litiubon, werw hollow, of efi thers, “" very hard. it liwer
 oy . irrsa|=: eb raanamr vam meem data ood bellow, bot haf eof berth
-Te Neva ery har a haw» wry sal cere apertnce—Com, bite eee Abe pene beiwees) any two of Ha beiote be 4 Ration jo emaljor thay Vani0e,— Com, 1 Ketatie (io reads ben comimennietie) le very hig and beware seeds like
+Te Neva ery har a haw» wry sal cere apertnce—Com, bite eee Abe pene beiwees) any two of Ha beiote be
+4 Ration jo emaljor thay Vani0e,— Com,
+1 Ketatie (io reads ben comimennietie) le very hig and beware seeds like
 
 when — Comm, | |
 | * Halloke ithe reoding of the Gomi ie werr big, lowg, amd hee Go
 there — Chen.
 
-© Himoavalli te another tia for the saine:—Com, Pe This beers Aiwrers Nike Uhom of Arjtitia.—toum, bf This ia like triveit (Convelvulue Turpethuin.}—om.
+© Himoavalli te another tia for the saine:—Com,
+Pe This beers Aiwrers Nike Uhom of Arjtitia.—toum, bf This ia like triveit (Convelvulue Turpethuin.}—om.
 lé
 
 122 EAUTILYA'S
 
- Maloti (Jesminam Grandifioram), dirvé! (panic grass}, urka (Caloteopis Gigantea), sann (hemp), gwvedhnka (Coix Barbate, ataei? (Linum Usitatie simum), ete., form the group af filtotia plants (valknvarga). .
+ Maloti (Jesminam Grandifioram), dirvé! (panic grass}, urka (Caloteopis Gigantea), sann (hemp), gwvedhnka (Coix
+Barbate, ataei? (Linum Usitatie simum), ete., form the group af filtotia plants (valknvarga). .
 Munja (Saccharum Mrnje), balbaja (Eleusinn Indica), i are plants which yield rope-making tinterial (rajjubhandu).
 Tall (Corvpha Taliera), tili (palmoyra or Borngaun:
-Flabelliformis), and bhirhi (birch) yield leaves (jatram).” _ Kamiuka (Butew -Frondosa), kuaiumbhea (Carthamus Tinetorive), and kumkums (Crocus Sativns) yield flowers.'
-Bulbois roots and fruits are the group af medicines. . Kilukdtu,* Vatsonibha," Halihalu,’ Meshasringn,* Musta,” (Cypermun Rotundus), knshtha, muahdvisha,?  vellitaka,"! gaurdrdra,!? baloke,” nokrkato,’ ‘haimovirty,!*
+Flabelliformis), and bhirhi (birch) yield leaves (jatram).” _ Kamiuka (Butew -Frondosa), kuaiumbhea (Carthamus
+Tinetorive), and kumkums (Crocus Sativns) yield flowers.'
+Bulbois roots and fruits are the group af medicines. . Kilukdtu,* Vatsonibha," Halihalu,’ Meshasringn,*
+Musta,” (Cypermun Rotundus), knshtha, muahdvisha,?  vellitaka,"! gaurdrdra,!? baloke,” nokrkato,’ ‘haimovirty,!*
 
 kéliogeka,'* daradaka” kolwwiraka’® ushtenku,!? ate., are poisons.
 
 Likewise suckewand worme kept in pote mre the group
 of poiwons: | i
 
-T Murve (the reading af the Qom)) Le, Saeviers Moxbarching 2 Avatewel ur Vala appears be le Mie readdlige al the Commhantater, at Writing sinterial,— Cie, i 4 Flours preluctive af colonring inaterial —Com,
+T Murve (the reading af the Qom)) Le, Saeviers Moxbarching
+2 Avatewel ur Vala appears be le Mie readdlige al the Commhantater, at Writing sinterial,— Cie, i
+4 Flours preluctive af colonring inaterial —Com,
 | & [ie lemves are bike ties aif) fy tren: the arta like ecrkbon of Rio bi
 Kalahtta,—Curs, .
-3 he heres are ike thoes of Ningundi; thie may ta pither trewh or ry Cin, 7 lee loacew ere blwe ard elonates : bi aad tla riii Tew PT oly eo lonare bed [he qitee : acu tle fenits are lie «cores A hie te Tie the boil of a bien Lert nde 4 The of two died) oe fe ordmary sal the ollwe je ae white os
+3 he heres are ike thoes of Ningundi; thie may ta pither trewh or ry Cin, 7 lee loacew ere blwe ard elonates : bi aad tla riii Tew
+PT oly eo lonare bed [he qitee : acu tle fenits are lie «cores
+A hie te Tie the boil of a bien Lert nde
+4 The of two died) oe fe ordmary sal the ollwe je ae white os
 oorchmbiell — Cites, | : ol
 10 This hus deeb eoderee wind beef the Miseni ee Ube breed inigple.—tiyme, ki This je a root of Wanaieh red oolont—Com.
 MA foram hts of Black eoliar.
@@ -3849,11 +4269,14 @@ MA foram hts of Black eoliar.
 
 ANTHASASTEA 128
 
-Skine are those of podlin (alligatar), serakw (/), dvipt (leopard), simsoméra (porpaive), simha (lion), vyedghra (tiver), hasti (elephant), mmohishe (buffalo), chamara (bos grunniens), gomyipa (bos gaveeus), aol yuvaya (the wayal).
+Skine are those of podlin (alligatar), serakw (/), dvipt
+(leopard), simsoméra (porpaive), simha (lion), vyedghra
+(tiver), hasti (elephant), mmohishe (buffalo), chamara (bos grunniens), gomyipa (bos gaveeus), aol yuvaya (the wayal).
 
 Bones, bile (pittha), eniyvu. (71, teeth, horn, hoofs, and toils of the above animala as well aa of othor beasts, cattle, birds and snukes (vyali).
 
-Kaldyasa (iron), bmi (copper), vritte (7), Kimeya (bronze), aisa (lew), trupn, (tin), vaikrintake (mereury ? and drakunty (birmss), mae metals,
+Kaldyasa (iron), bmi (copper), vritte (7), Kimeya
+(bronze), aisa (lew), trupn, (tin), vaikrintake (mereury ? and drakunty (birmss), mae metals,
 
 Utensils (bhanda), are those-made of onne, bark (vidula), nd clay Unerittikn),
 
@@ -3867,12 +4290,16 @@ The stipermtondent of forest produce shall carry on
 
 toy tither inside or outside (the capital city) the manufacture of wll kinds of aioe which are necessary for life or for the defence of forta.*
 
-[This endy Chapter AVIT "'The Superintendent of Forest Produce in Book TI, “The Duties of Gevernnmnient Superintendents” of the Arthadtstra of Knutilya, End of chapter thirty-eighth fram the hegmning.]
+[This endy Chapter AVIT "'The Superintendent of
+Forest Produce in Book TI, “The Duties of Gevernnmnient
+Superintendents” of the Arthadtstra of Knutilya, End of
+chapter thirty-eighth fram the hegmning.]
 
 CHAPTER XVIII.
 Tat SUPEUISTENDESY OF AMotiirr.
 
-Tre Suy rintendent of the Armoury shall employ ex. rae workmen of tried ability to mianufneturo in a given time and for fixed wiles wheels, weapons, mimi) “qr mone, and uther iceessory Instruments for use in battles, in ‘the : or defenesn of forte, or in: destroying the cities or ‘strongholds of enemies.
+Tre Suy rintendent of the Armoury shall employ ex. rae workmen of tried ability to mianufneturo in a given time and for fixed wiles wheels, weapons, mimi) “qr mone, and uther iceessory Instruments for use in battles, in
+‘the : or defenesn of forte, or in: destroying the cities or ‘strongholds of enemies.
 
 “4 Tn Bloke-moetre,”
 
@@ -3880,7 +4307,8 @@ Ma RAUTILYA’S:
 
 All these weapons and instriments shall be kept an places suitably prepared for them, They shall not only be frequently dusted and transferred frem one place to another, bit ales be expend tothe sun. Sueli weapers as are likely to be affécted by heat and vapour (shine he) and to be énton by worms shal! be kept in safe oo They shall ulao be examined now and then with reference to the ¢lass to which they belong, their forms, their carartaniliOn their size, their source, their value, and their total quantity,
 
-Barvatobhadra,! jarnadagnya, buhumukha,* vidvisaghati.* samghati," yinoka,* parjanyaka,’ ardbabahu,* und Enthvabdhie are wmoveable machines! (sthirayantrim),
+Barvatobhadra,! jarnadagnya, buhumukha,* vidvisaghati.* samghati," yinoka,* parjanyaka,’ ardbabahu,* und
+Enthvabdhie are wmoveable machines! (sthirayantrim),
 
 Pincluilika,"? devadanda,!® sdikarika,“ masala," oan hastiviraka, Lilavginta;!¥ miudgarn, § Spats
 
@@ -3918,27 +4346,37 @@ ARTHASASTHA 125
 
 id delsrnena) kulddli,? dsphitima” sudhyhitima,!  6atughni,’ trigils,” and chakra’ are moveable machines,
 
-Bakti," prisa," kunta,"? hapten, bhindivaln”® ita,” tormara, yarihakwrna,™ kana karpana,"” trdsika,” and the lke are weapors ete like « ploughshare (baldimukhént),
+Bakti," prisa," kunta,"? hapten, bhindivaln”® ita,” tormara, yarihakwrna,™ kana karpana,"” trdsika,” and the lke are weapors ete like « ploughshare
+(baldimukhént),
 
 Bows made of tdja (palmyra), of chipa (a kind of
 
 102 bamboo), of dirno” (a kind of wood), and ¢rmga
 
-(bone or beat ure respectively called kidmmuka, ko-‘dinda, iirina, and dhanus.
+(bone or beat ure respectively called kidmmuka, ko-
+‘dinda, iirina, and dhanus.
 
-Bow-strings are made of mirva (Sansviers Roxburghiana), urka (Catotropis Giganten), Sina (hemp), ga (Coix Barbatn), veyu (humboo turk), and andy (anew),
+Bow-strings are made of mirva (Sansviers Roxburghiana), urka (Catotropis Giganten), Sina (hemp), ga
+(Coix Barbatn), veyu (humboo turk), and andy (anew),
 
 Venn, sar ¢aldke, danddsana, and miricha are different kinds of urrows, The edges of arrows shull be so made of iron, bone or wood as to cut, rend or pierce,
 
-Nistrinéa,™ tnandaldgra,”! and asivashti™ are swords, The handles of swords are made of the horn af rhinoceros, oe of the tusk of elephants, of wood, ur of the mot af
+Nistrinéa,™ tnandaldgra,”! and asivashti™ are swords,
+The handles of swords are made of the horn af rhinoceros, oe of the tusk of elephants, of wood, ur of the mot af
 
 \boa,
 
 | real witts fern points on ive surtace Gee
 
-ere hing with a rol to prodace high sotnd. Cosy, i An inatrninent to ta pall down towers, eta.—t'om The pate rtm roads one more instruments ‘atpatéme,' "nprooter,”
+ere hing with a rol to prodace high sotnd. Cosy, i An inatrninent to ta pall down towers, eta.—t'om
+The pate rtm roads one more instruments ‘atpatéme,' "nprooter,”
 
-BA bi ae with Snsiwense nainor of sharp polite oi Ik muttane ase st fort-wall-—Crmn ins 4 J ant.—f"iun, HA houlid ceisen't Linnie Tong, ait Like’ the Yea of hare mM f wefan four a provided wh x eke» Sox's wi = baopacim 9 A mire sib deg ¢, with bee hanes —om, lO A woolen md, 76; hava i ‘jentih.— Com 11 A coil with tiitoe oF fo ind whgye— Ove ag A prteled fot client nay Bund laugitiGlom. , ant mt 1 A rod with an arrow lite "aig. and four, aioe five hats
+BA bi ae with Snsiwense nainor of sharp polite oi Ik muttane ase st fort-wall-—Crmn ins
+4 J ant.—f"iun,
+HA houlid ceisen't Linnie Tong, ait Like’ the Yea of hare mM f wefan four a provided wh x eke» Sox's wi = baopacim
+9 A mire sib deg ¢, with bee hanes —om, lO A woolen md, 76; hava i ‘jentih.— Com
+11 A coil with tiitoe oF fo ind whgye— Ove ag A prteled fot client nay Bund laugitiGlom. , ant mt
+1 A rod with an arrow lite "aig. and four, aioe five hats
 
 idee elrageral like the cer al a bear — :
 eter inp dhe bot ary triangular. “his te bell in. the mm tong. —
@@ -3966,7 +4404,8 @@ ERs <i E
 iad a FI rap
 1+
 
-is wrt a oval aide ide ut tlhe bop. — Cee Sod bee Coen
+is wrt a oval aide ide ut tlhe bop. — Cee
+Sod bee Coen
 
 ‘kavite,” kittka,*! apratihata,
 
@@ -3979,7 +4418,8 @@ TastniSAia, 11 parttn, kavacha, and sitrakal are variese of armour made of iron 
 
 al porpoise, rhinoceros, bison, elephant or cow.
 
-Likqwike ¢irastrana (cover for the head), kanthatnina (cover for the neck) kurpdsa (cover for the trunk), kanchuka in cont extending as fir as the knee joints), virivdnk (a coat extending as far ne the heels), patta, (a coat without cover for the wrms), aud migedsrikd (gloves) are varieties of armour.
+Likqwike ¢irastrana (cover for the head), kanthatnina
+(cover for the neck) kurpdsa (cover for the trunk), kanchuka in cont extending as fir as the knee joints), virivdnk (a coat extending as far ne the heels), patta, (a coat without cover for the wrms), aud migedsrikd (gloves) are varieties of armour.
 
 Veti.!* charma,!* hastikarna, TF tAlamila,*dhoarmanike, !®
 
@@ -3988,19 +4428,24 @@ mente used in sel{defence (Avarmuini),
 
 Ornaments for alephants, choricts, and horses ae well
 
-is ponds and hooks to load them in Kattle-fields constitute Wocossciny unin ( Curie) :
+is ponds and hooks to load them in Kattle-fields constitute
+Wocossciny unin ( Curie) :
 
 == —_—_—
 
-1 A seyiiier, etdcioeular aut St laches lode Ch: barrens sidan at beth ents a oo [eratiy.  & Torlent at beth eniha—-( @ The connmentetor reads brakachs, a kind of saw.-(fom, ~~ 8 Ag exo.—(Com,.
+1 A seyiiier, etdcioeular aut St laches lode Ch: barrens sidan at beth ents a oo [eratiy.  & Torlent at beth eniha—-( @ The connmentetor reads brakachs, a kind of saw.-(fom, ~~
+8 Ag exo.—(Com,.
 OA dise—thmi.
 T A big ave. —Cow,
 - cr dbetplanbrnaed on spball Reffenspon
 atonen ne con be thrown by = rod calla] gosbpatts,—(Com, voniets Leenediedl bey frareel —tocrvet. “! "
 
-Sian 11 A cout of iran iniails soe bo cover ihe whale hody teeelber with the “The conmontautor tr 7 word "Toha” with each of the hur words
+Sian
+11 A cout of iran iniails soe bo cover ihe whale hody teeelber with the
+“The conmontautor tr 7 word "Toha” with each of the hur words
 
-arnt — Ma Cover "al for lige and tle elute ? tu th tte a mm
+arnt —
+Ma Cover "al for lige and tle elute ? tu th tte a mm
 b Cron Wir | eit the Chm
 
 “
@@ -4016,7 +4461,8 @@ ARTHASASTRA 127
 
 Be see Superintendent of Armeanry shall precisely ascertain the demand and sopply of weapons, their application, their wear and tear, as well as-their deeny and loss.+
 
-[Thus ends Chapter XVI, “The Supermntendent of the Armoury” in Book I, “'The Ditties of Government Supenntendents,” of the Arthatéstra af Kautilya. End af
+[Thus ends Chapter XVI, “The Supermntendent of the Armoury” in Book I, “'The Ditties of Government
+Supenntendents,” of the Arthatéstra af Kautilya. End af
 thirty-ninth chapter from the beginning. |
 
 CHAPTER XIX.
@@ -4059,7 +4505,8 @@ Beginning with a lever of six angulas in length und of one pala in the weht of i
 A balance called sumavpittd, with its lover 72 angulas long and weighing 33 palas in its metullie miss shall ils be made. A acalopan of 4 palas in the weight of its mettalic mass being attached to its edge, the horizontal
 
 ition of the lever (samakurona) when weighing a karsha shall be marked (on that part of the lever where, held by « thread, it stands horizontal), ‘Io the left of that amark, aymbols sich asl pala, 12,15 and 20 palas shall be marked.
-After that, each Marty of ters ap to 100 shall be marked, In the plice of Akshas," the sign of Nandi" shall be murked.
+After that, each Marty of ters ap to 100 shall be marked,
+In the plice of Akshas," the sign of Nandi" shall be murked.
 
 Likewise i balance called purindin! of twice as much motillic mass as that of samavritth and of 9% angules in length shall be made, On its lever, marks such os 20, 40 and 100 above ite initial weight of 100 shall be curved.”
 
@@ -4077,7 +4524,8 @@ tis weal when df odoin Thos thy pone & balawer will be ia anyn ter peioa eeiebee
 Rooperbainw balatice 78 an in Ing ail of ton
 # Hae of & au rt of fin
 « The srmibel af H Af ome.
-_ * Before the mark of fire hendred, toorke anche 1,2) eto. up to: 100 wliall alee be mlm —Cim, ; This fala cath dlaranap ale former ee i oto ahi Retin: te a ene i auighiiie Milmes peo agli
+_ * Before the mark of fire hendred, toorke anche 1,2) eto. up to: 100 wliall alee be mlm —Cim, ; This fala cath dlaranap ale former ee i oto ahi
+Retin: te a ene i auighiiie Milmes peo agli
 
 rea teal : aeateve ead th dalonii Net aus = pervas  thara ile ' vad weighs palas.—Clom
 
@@ -4089,9 +4537,11 @@ _ exeess of five pales (prydéma) of all other commodities (shall
 
 pe sian tinea to the ing) when they mre weighed im thé two named
 
-A Sn He Re with a lever & hands long, with Incasuring nivrks* and counterpoise weights shall be erected on & pedestal like that of « peacock.
+A Sn He Re with a lever & hands long, with
+Incasuring nivrks* and counterpoise weights shall be erected on & pedestal like that of « peacock.
 
-Twenty-five palas of firewood will cook one prastha Of ree.”
+Twenty-five palas of firewood will cook one prastha
+Of ree.”
 
 This is the unit (for the calculation) of any greater or leas quantity (of firewood).
 
@@ -4114,7 +4564,8 @@ Adhaks, prustha, and kudumba gre cach 4th of ‘the one previously mentioned."
 
 ¥ Ayamont:h pole and $3 pal in i
 Pabiie | lk a ene weigh Sit yal ——
-helene bi 7" _ mn rT Harem alaiien ao d ‘7 « —Com,
+helene bi 7" _ mn rT
+Harem alaiien ao d ‘7 « —Com,
 
 @ Sacevriite andl Be dalldties
 
@@ -4142,7 +4593,8 @@ eo measires may nso be go made that a aerate itl
 
 But liquide shall always be mewdured level to the mouth of the measure,
 
-_ ‘With regard to wine, flowers, fruits, bran, charcoal and alaked lime, twice the quantit of the heaped- “Op portion (i.6., 4th of the measure} shall be given in excess.’
+_ ‘With regard to wine, flowers, fruits, bran, charcoal and alaked lime, twice the quantit of the heaped- “Op portion
+(i.6., 4th of the measure} shall be given in excess.’
 
 1} pouas is the price of a drops a Pans. - an ful. aka: 6 rmodshas “ a. Tonstha.
 [ masha ft a Kudtinha.
@@ -4180,7 +4632,8 @@ Ha make one waraka of of] (taila); and
 {hae ends Chapter XTX," Balance, Weights and Measures” in Book 0, “The Duties of Government Superintondenta ” of the Arthaddsira of Raotilya. End of the
 fortieth chapter from the iting |
 
-CHAPTER XX, MEASUREMENT OF Srack asp ‘Tr.
+CHAPTER XX,
+MEASUREMENT OF Srack asp ‘Tr.
 
 Tit Supermtendent of [meal measure shall possess the 106 knowledye of mensoring apace and time.
 
@@ -4222,9 +4675,11 @@ terms. of a man’s height.
 
 4 aratnia re 1 danda, 1 chants, I nailika and 1 paurusita,?
 
-108 anvulas 1 garhapatya sd siege (i,¢,, 4 Mea-F sure tined by carpenters ealled 107 grihupati). This miwastire is
+108 anvulas 1 garhapatya sd siege (i,¢,, 4 Mea-
+F sure tined by carpenters ealled 107 grihupati). This miwastire is
 
-‘The same (108 angulas) are oqual to l paurusha, a mensure used jn building sacrificial altura G kumeans or
+‘The same (108 angulas) are oqual to l paurusha, a mensure used jn building sacrificial altura
+G kumeans or
 
 102 angulss i 1 danda, used in measuring such lands as are gifted to Brih-
 
@@ -4250,7 +4705,10 @@ Thus are the lineal and sytiare measures dealt with.
 
 ‘Then with regard to the measures of time >—
 
-_ (The divisions of time are) a truti, lava, nimeshn, kashthd, kald, ndlikd, mubdrta, forenoon, afternoon, day, Hight, pukeha, month, ritu (season), wyann (solstice); «am-Fatsara (year), and yaya.
+_ (The divisions of time are) a truti, lava, nimeshn,
+kashthd, kald, ndlikd, mubdrta, forenoon, afternoon, day,
+Hight, pukeha, month, ritu (season), wyann (solstice); «am-
+Fatsara (year), and yaya.
 
 2 trutis are equal to 1 lava, 2 lavas oy I ntmesha,
 
@@ -4300,13 +4758,15 @@ Snrivana upwards, the length af shadow succesdively inee by hwo angulas and duri
 
 from Migha upwards, it successively decreases liy two
 
-Fifteen days and nights together make up one That p ea during which the moon waxes is white pretie and that paksha during which the moon wanes is bahula,
+Fifteen days and nights together make up one
+That p ea during which the moon waxes is white pretie and that paksha during which the moon wanes is bahula,
 
 Twa pakshas make one month (miisa). Thirty duys and nights. together make one work-a-month’ (prakearniamisah),' The same (30 daysand nights) with an additional half « day makes one salar ‘month (saurn),
 
 The same (30) Jess by half a day makes one lanar nonth (chandramdsa),
 
-Twenty-seven (days and nights) make a sidereal month (nakshatramdsa).
+Twenty-seven (days and nights) make a sidereal month
+(nakshatramdsa).
 
 Onee jn thirty-two months there comes* one malannisa fofang month, a.¢., an extra month added to linay yeur to oainotel ep it with the solar.
 
@@ -4316,7 +4776,8 @@ Onee in forty months thers conies m malamdésa for hnstivihas,”
 
 ory mae frimandahorntrah, » Savana — ee ae
 
-mean ae = atc at = a ai oie ec Lege saregm, ae tle A lattice frase for horse { fort au ite elephant aievere anil othuhas wagevwarnl cee als
+mean ae = atc at = a ai oie ec
+Lege saregm, ae tle A lattice frase for horse { fort au ite elephant aievere anil othuhas wagevwarnl cee als
 
 for elophont-ilrrter anid othite s e Bt ed Md & inont vil wih!
 Hy-twe daya o an rks Let | | ee
@@ -4343,12 +4804,15 @@ dyeshthimaollya and Ashigha make the summer
 
 he... eee (grishimia).
 
-Densons from sisira tind upwards are the summersolaticn (uttariyina), and (those) from varshi-and upwards are the winter solstice (dakshindyana), wir solstices (ayunns) make oné year (samvateura), Five yours make one yuga,
+Densons from sisira tind upwards are the summersolaticn (uttariyina), and (those) from varshi-and upwards are the winter solstice (dakshindyana), wir solstices
+(ayunns) make oné year (samvateura), Five yours make one yuga,
 
-The sun carries off (harati) th of a whole diy avery day and thus makes one complete day in every two months (ritan). Likewise the moon (falls behind by 2th of a whole day every day and falls behind one day in every two months}.
+The sun carries off (harati) th of a whole diy avery day and thus makes one complete day in every two months
+(ritan). Likewise the moon (falls behind by 2th of a whole day every day and falls behind one day in every two months}.
 Thus in the middle of overy third yeur,! they (the sun and the moon) make one adhimian, additional menth, first in - the sumuner season ani second ot the end of five years:?
 
-[Thus ends Chapter XX, * Measurement of Spice and Time” m Book 1, “The Duties of Government Superintendents” of the Arthadistra of Kautilya, End of the forty-
+[Thus ends Chapter XX, * Measurement of Spice and
+Time” m Book 1, “The Duties of Government Superintendents” of the Arthadistra of Kautilya, End of the forty-
 first chapter from the beginning. |
 
 CHAPTER XXII.
@@ -4381,7 +4845,8 @@ _ When under the fear of tndders: (enhancing the price), the price of any morcha
 “Hence commodities shall be sold only after they are fhecisealy weighed, measured, or nitmbered.
 
 With regard to inferior commodities as well as those wisich are to be let off fred of toll, the amount of toll due: thrall be determined after careful consideration.
-WELL cer pee ae ek ‘Dud carciwr (Bbapdaharike) hall bo peid o pone and © quarter —Con.
+WELL cer pee ae ek
+‘Dud carciwr (Bbapdaharike) hall bo peid o pone and © quarter —Con.
 
 ANTHASASTRA 137
 
@@ -4412,7 +4877,8 @@ He shall levy 4 pana ona fingl-hoofed animal, half a pene on each herd of cattle
 
 13s KAUTILYA'S
 
-He shall also receive miisha on a head-lond of mer-‘chundige
+He shall also receive miisha on a head-lond of mer-
+‘chundige
 
 merchants (in the part of the country under his charjo).’
 After curefullyexamining foreign comm ne ities aw to their superior or inferior quality acd stamping then with his seal, he shall send the same to the superintendent of tolls.
@@ -4420,14 +4886,16 @@ Or he may send to the king a spy in the guise of trader with informution us to t
 thd onmiscient paower of the king. |
 For hiding inferior commodities, eight times the amount of toll shall be imposed; and for hiding or conceil-
 
-ing superior commioditics, thoy ahall be wholly confiscated, “Whatever causes harm of is useluss to the conntry shall bo shut ont; and whatever is of iminense ud as well ne seeds not eanily available shall be let in free of toll.’
+ing superior commioditics, thoy ahall be wholly confiscated,
+“Whatever causes harm of is useluss to the conntry shall bo shut ont; and whatever is of iminense ud as well ne seeds not eanily available shall be let in free of toll.’
 [Tins ends Chapter XXI, “The Superintendent of
 
 This in Book Ti, * The Duties of Government Superittendents”" of the Arthadistra of Kautilya. Find of the forty~
 
 second chapter fren the beginning, |
 
-CHAPTER XXII Reaunation or Tom.-nves.
+CHAPTER XXII
+Reaunation or Tom.-nves.
 
 WenvHaxptse, external (bahvam, 1.¢.aroving from country parte), intermil (ibhyantorem, te, manufactured inside forts), or foreign (itithyam, se, imported from foreign egantites) shall all be table to the payment of toll alike when exported (nishkrdimya) and imported: (pravésyam), = = See pimp, alll. Wk) fF toe ehall isd ce}: opel: seatére re beth,
 
@@ -4443,7 +4911,8 @@ As regards conch-shells, diamonds, precious stones, aaaiay corsa, and newklaces,
 
 fix the umount of toll.
 
-Of fibrous yarnients (kuhatitnin), cotton cloths (dukdla), silk (krimivina), mail armour (kankata), sulphuret of arsenic (haritala), red arsenic (mannsdilé), vermilion (hit I, metals (lobe), and colouring ingredionts frurnadieabal ; of sindal, brown sandal (agaru), pungents (kotuka), formenta thinwa); dress (dveruna), and the like; of wine, ivory, skins, thw muterinis used in tage! fibrous or cottan garments, Gurpets, curtains (pravarana), and products yielded by worth (krinnijata) ; ee af wool and other products yielded by goats and sheep, he shall receive pyth or th as-tell.
+Of fibrous yarnients (kuhatitnin), cotton cloths (dukdla), silk (krimivina), mail armour (kankata), sulphuret of arsenic (haritala), red arsenic (mannsdilé), vermilion (hit I, metals (lobe), and colouring ingredionts frurnadieabal ; of sindal, brown sandal (agaru), pungents (kotuka), formenta thinwa); dress (dveruna), and the like; of wine, ivory, skins, thw muterinis used in tage! fibrous or cottan garments,
+Gurpets, curtains (pravarana), and products yielded by worth (krinnijata) ; ee af wool and other products yielded by goats and sheep, he shall receive pyth or th as-tell.
 
 Of cloths ivustra), quadrupeds, bipeds, threads, cotton,
 
@@ -4453,7 +4922,8 @@ skins, and clay-pots; of grams, otis, suger (kshdra),
 
 galt, liquor (riadya) cooked ‘tice and the like, he shall neéajve Ayth or gyth na toll.
 
-Crite-dues (dvanideva) ahall be bth of toll dues; this tux moy be remitted if circunstanves pecessitate auch favour, Commodities shall never be sold where they are grown oF
+Crite-dues (dvanideva) ahall be bth of toll dues; this tux moy be remitted if circunstanves pecessitate auch favour,
+Commodities shall never be sold where they are grown oF
 
 When tinerils and other commodities are” purchased from mines, a fine of 600 pants shal! be imposed
 
@@ -4474,7 +4944,8 @@ tion to the gravity of offences* |
 (‘Thus ends Chapter XXT1, “Regulation of Toll-dties,” in Book 11, "The Duties-of Government Superititendents " of the Arthaddstra of Bangs. End of the forty-third
 chapter from the beginning. |
 
-CHAPTER XX, StUrkhINTENDENT OF WEAVTSU,
+CHAPTER XX,
+StUrkhINTENDENT OF WEAVTSU,
 
 Tre Superintendent of Weaving shall employ gmalified persons (0 manufacture threads (#itra), coats (varmi), cloths (vastra), and ropes.
 
@@ -4490,8 +4961,12 @@ Wages shall be fixed according as the threads gptin are
 + Ava baltn to heey the head andl eyes cool wad sé an inducement to 9
 oy etree ind ss he aa to others
 
-AR TI 1 SA STR 4 14] They muy also be made to work on holidays (tithishn) by payment of special rewards (prativapaddusmanaih),!
-Wages-shal! be out short, if making wlowanee for the quality of mw material, the quantity of the threads spun Hut ik found to fall short.
+AR TI 1 SA STR 4 14]
+They muy also be made to work on holidays (tithishn)
+by payment of special rewards (prativapaddusmanaih),!
+Wages-shal! be out short, if making wlowanee for the
+quality of mw material, the quantity of the threads spun
+Hut ik found to fall short.
 
 Weaving may aleo be done by those artisans who are qualified to turn outa given mmount of work in a given time mod for a fixed dinount of WILTOK,
 
@@ -4503,7 +4978,8 @@ Various kinds of garments, blankets, and curtains shall be tantfietured.
 
 Those who are acquainted ‘with the work shall taannfacture mail armour.
 
-Those women “who di not etir ont of their hotisies (auishictsinyah), those whose hushands are gone abroad, and thoke who are cripple or girls may, when obliged to word for stibsistetiow, be provided with work (spinning out threads) in due courtesy through the meiding af Ss MS (af the weaving establishnent.)
+Those women “who di not etir ont of their hotisies
+(auishictsinyah), those whose hushands are gone abroad, and thoke who are cripple or girls may, when obliged to word for stibsistetiow, be provided with work (spinning out threads) in due courtesy through the meiding af Ss MS (af the weaving establishnent.)
 
 Those wornen who can present thenveelves at the weaying house shall at dawn be enabled to exchinge their spinnings for wages (bhagdavetanavinimayam). Only #0 much light a4 is anongh to examine the threads hall be kept.
 If the superintendent fooks.at the face of such women uy tilke about any other work, he shall be puttiahed with the first amercement. Delay in paying the wages Shia) tye puntthed with the middlemost amercement. Likewise
@@ -4519,7 +4995,8 @@ mauril—Com, said Se i ¥ te steal cloth 7 ihe
 
 142 KAUTILYA’S
 
-Those who missppropriate, steal, or rim away with, (the raw material supplied to therm) shall be stmilacly punished,
+Those who missppropriate, steal, or rim away with,
+(the raw material supplied to therm) shall be stmilacly punished,
 
 Weavers, when guilty, shall be fined ont of their wages in proportion to their offences,
 
@@ -4527,7 +5004,8 @@ The supotintendent shall closely associate with those who mantfacture ropes and 
 
 ‘He shall curry an the manufacture of ropes from threads and fibres and of straps from cane and bamboo burk, with which beasts for draught are trained or tethered.!
 
-[Thus ends Cl ve XXII, “The Superintendent of Weaving” in Book El, “The Duties of Government Superintendents".of the Arthasdstra of Kautilya, End of the
+[Thus ends Cl ve XXII, “The Superintendent of
+Weaving” in Book El, “The Duties of Government Superintendents".of the Arthasdstra of Kautilya, End of the
 forty-fourth chapter from the beginning. |
 
 CHAPTER XXIV.
@@ -4537,7 +5015,8 @@ Possrssep of the knowledge of the science of sgriculture dowling with the planta
 
 He shall employ slaves, labourers, and prisoners (daudapratikertri) to sow the seeds on crown-lands which have heon often and satisfactorily ploughed.
 
-‘The work of the above men shall not suffer on account of any want in ploughs (karshanayantm) and other nocessary instruments or of bullocks. Nor shall there be any delay in pesninng tu them the assistence of blackamiths, carpenters, borers (medaku), ropemakers, as well as those who cateh snakes, ond aimilur persone, Es leet.
+‘The work of the above men shall not suffer on account of any want in ploughs (karshanayantm) and other nocessary instruments or of bullocks. Nor shall there be any delay in pesninng tu them the assistence of blackamiths, carpenters, borers (medaku), ropemakers, as well as those who cateh snakes, ond aimilur persone,
+Es leet.
 
 ——_— EE
 
@@ -4549,11 +5028,15 @@ The quantity of vein thal falls in the country of jingela" is 16 dronus; half as
 
 ag (*Niparniz) ; as to the countries which are ft for aj-
 
-rivulturd (déduvadpdtsam) ;—ldd dropas in the country of udmakas?; 23 dronas in avanti; and an iomense quantity in western countries {aparintindim),? the borders of the Himalayas, and the countries where water channels are made tse of in agriculture (kulyvidvipdinans).
+rivulturd (déduvadpdtsam) ;—ldd dropas in the country of udmakas?; 23 dronas in avanti; and an iomense quantity in western countries {aparintindim),? the borders of the
+Himalayas, and the countries where water channels are made tse of in agriculture (kulyvidvipdinans).
 
 When one-third of the requisite quantity of rain falls both during the conmmiencement ind cloung months of the riiny season’ and two-thirds in the middle,* then-the rainfol! is (considered) very even (auahtwmaAripan).
 
-A forecast of such minfall can be made by observing the position, motion, and pregnancy (garbhadinu) of the Jupiter (Brihaspati), the rise and set vod motion of the Venus, and the natural or unnatural aspect of the sun.
+A forecast of such minfall can be made by observing
+the position, motion, and pregnancy (garbhadinu) of the
+Jupiter (Brihaspati), the rise and set vod motion of the
+Venus, and the natural or unnatural aspect of the sun.
 
 From the aun, the sprouting of the seeds can he infer red; from (the position of) the Jupiter, the formation af graink (stambakaritu) can be inferred; and from the moyeinente of the Venus, rainfall can be inferred.
 
@@ -4561,7 +5044,8 @@ Three are the clouds that contmuotely rain for seven dave; eighty ave they that 
 
 Honee, ic, aceording its the rainfall is more or less, the superintendent shall sow the seeds which require either more or less water.
 
-Sali (a kind of rice), wih (rice), Kodrava CPiapalum Scrobieulatum), tila (sesarum), privangn (panic sees}, diraka (7), and varaka (Phoraseolis Trilobus) are to be sown at the commencement (pirvavipali) of the rainy season.
+Sali (a kind of rice), wih (rice), Kodrava CPiapalum
+Scrobieulatum), tila (sesarum), privangn (panic sees}, diraka (7), and varaka (Phoraseolis Trilobus) are to be sown at the commencement (pirvavipali) of the rainy season.
 
 . In desert countrins.—Com, |
 2 The oonutries of Malersalira —{%am.
@@ -4569,18 +5053,22 @@ Sali (a kind of rice), wih (rice), Kodrava CPiapalum Scrobieulatum), tila (sesar
 
 144 RAUTILYA’S
 
-Mudga (Phraseolns Mungo), mésha (Phraseolus Radin-_ tun), atid euibya (?) wre to be sown in the middle of the — Kusumbha (safflower), masira (Eervum Hirsutun), knlutthe (Dolichos Uniflorns), yava (barley), godhdma (wheat), kalivn (leguminus seeds), ataat (linseed), and sar-
+Mudga (Phraseolns Mungo), mésha (Phraseolus Radin-_ tun), atid euibya (?) wre to be sown in the middle of the — Kusumbha (safflower), masira (Eervum Hirsutun), knlutthe (Dolichos Uniflorns), yava (barley), godhdma
+(wheat), kalivn (leguminus seeds), ataat (linseed), and sar-
 shapa (mustard) are to be sown last. |
 
-Or seeds may be sown according to the changes of the Beart.
+Or seeds may be sown according to the changes of the
+Beart.
 
 Fields that are left onsown (vdpdtiriktam fe, owiny to the inadequacy of hands) may be brought under cultivation by employing those who cultivate for half the hare in the produce (ardhasitiki);" or those who live by their own physical exertion (svavityopajivinah) may cultivate such felde for jth or [th of the produce grown: or they nay pay (to the king) as muchas they can without entailiny any hordehip upon themselves (anayasitam bhagam),° with the exception of their own. private lands that are difficult Lo cultivate:
 
-Those who cultivate ifrigating by magual lnbour (hasta rivartinain) shall pay bth of the produce as water-rate (udakabhidgats) by carrying water on shoulders (skandhaprivartimam)* }th of the produce; by water-lifts farotovantraprivirtimiatm),’ \rd of the produce ; and by tuising water from rivers, lakes, tanks, and wells inadisarista}dlealctipodghdtam) Ard or 4th of the produce.
+Those who cultivate ifrigating by magual lnbour (hasta rivartinain) shall pay bth of the produce as water-rate
+(udakabhidgats) by carrying water on shoulders (skandhaprivartimam)* }th of the produce; by water-lifts farotovantraprivirtimiatm),’ \rd of the produce ; and by tuising water from rivers, lakes, tanks, and wells inadisarista}dlealctipodghdtam) Ard or 4th of the produce.
 
 The superintendent shall grow. wet cropy (Kediira), winter-crops (hnimann), or summer crops (graishmika) according to the supply of workmen and water.
 
-Rice-crops and the like are the best (jydaltha, 7... to grow); vegetables (shanda) are of intermediate nature ; and Gave saieean Bo fot me agreed upon, they may pay wt mimeh ow
+Rice-crops and the like are the best (jydaltha, 7... to grow); vegetables (shanda) are of intermediate nature ; and
+Gave saieean Bo fot me agreed upon, they may pay wt mimeh ow
 
 ~ 9p Waterlitia waerked by bulloeta.—tiom,
 
@@ -4597,21 +5085,29 @@ ARTHASASTRA 146
 
 sligarcane crops (ikshu] are the worst (pratyavurnh, j.¢., Very difficult to grow), for they are subject to variqus evils and require much core and expenditure to reap, ;
 
-Tands that are beaten by foam (phenighitah, ie, bonks of rivers, ete.) are suitable for growing valllpliala (gumpkm, gourd and the Jike); lands that ure frequently overflown by water (parivdhanta) for long pepper, grapes (uuridvika), and sugarcane: the vicinity of wells for vegetables and roota; low grounds (hariniparvantah)' for green crops: and mut ginal furrows between any two rows of crops are suitable for the plantation of fragrant plunts, medicinal herbs, cascus roots (usinara), hirn (), beraka (7), and pinddluka (lac) and the like.
+Tands that are beaten by foam (phenighitah, ie, bonks of rivers, ete.) are suitable for growing valllpliala (gumpkm, gourd and the Jike); lands that ure frequently overflown by water (parivdhanta) for long pepper, grapes (uuridvika), and sugarcane: the vicinity of wells for vegetables and roota; low grounds (hariniparvantah)' for green crops: and mut ginal furrows between any two rows of crops are suitable for the plantation of fragrant plunts, medicinal herbs, cascus roots (usinara), hirn (), beraka (7), and pinddluka
+(lac) and the like.
 
 Sook medicinal herbs as prow im ynershy yrounids mre to be grown not only i grounds suitilile for them, but also in’ pots (stha)yami),
 
-The seeds of grains ure to be exposed to mist and heat (tushirapdvanamushiam cha) for seven nights; the seeds of kodi" are treated similarly for three nights; the seeds of sugarcane and the like (laindabljanam) are plustered at the cutend with the mixture of honey, clarified butter, the fat of hogs, and cowdung; the seeds of bnihows roots (kanda) with honey and clarified butter; cotton seeds (asthibija) with oovwdung: and water pits at the root of trees are to be burnt and manured with the bones und dung of cows on proper
+The seeds of grains ure to be exposed to mist and heat
+(tushirapdvanamushiam cha) for seven nights; the seeds of kodi" are treated similarly for three nights; the seeds of sugarcane and the like (laindabljanam) are plustered at the cutend with the mixture of honey, clarified butter, the fat of hogs, and cowdung; the seeds of bnihows roots (kanda) with honey and clarified butter; cotton seeds (asthibija) with oovwdung: and water pits at the root of trees are to be burnt and manured with the bones und dung of cows on proper
 Occasion, |
 
-‘The sprouts of seeds, when grown, are to be manured With A fresh hunk of minute fishes and irrigated with the milk of anuhi (Euphorbia Antiquorum),
+‘The sprouts of seeds, when grown, are to be manured
+With A fresh hunk of minute fishes and irrigated with the milk of anuhi (Euphorbia Antiquorum),
 
 Where there is the smoke caused by burning thy rssence of cotton seeds and the elinigh of # anake, there snakes will
 not stay.” |
 
 Always while sowing seeds, # handful of seeds bathed
 
-118 in water with» piece of gold shall be sown first *~ sani the following mantra recited -— “ Prajdpatve Kadgyapdya dévave namnh, Sadd Sith iwedhyatdin dévl bij4sho cho dhandéelhn cha, OChanrlavdte hd’ 1 Molt bids of 1akns,—Lvms,
+118 in water with» piece of gold shall be sown first
+*~ sani the following mantra recited -—
+“ Prajdpatve Kadgyapdya dévave namnh,
+Sadd Sith iwedhyatdin dévl bij4sho cho
+dhandéelhn cha, OChanrlavdte hd’
+1 Molt bids of 1akns,—Lvms,
 
 . eg patie suk mrmabra, he. —E om.
 
@@ -4621,7 +5117,8 @@ Always while sowing seeds, # handful of seeds bathed
 
 "Salutation to God Prajipati Kadyapa. Agriculture may always fourish ond the Goddess (may reside) im seeds and-wealth, Channdavatn he”!
 
-Provisions shall he supplied to watchmen, slaves and Soeere ni proportion to the amount of work. done by ther.
+Provisions shall he supplied to watchmen, slaves and
+Soeere ni proportion to the amount of work. done by ther.
 
 They shall be paid a pava-atil-n-quartor per mensem.
 Artisans shall be provided with wages and provision tn. proportion to the amount of work done by them.
@@ -4631,7 +5128,10 @@ These that wre learned in the Véday and those that are engaged in making penunc
 Grains and other crops shall be collected us often a5 thev are harvested. No wise man shall leave wnything in the fields, nor even chaff. Crops, when reaped; shall be heaped up in high ear or in the form of turrets. Tha piles of crops shall not be kept close, nor shall thelr tops be annill or low, ‘The threshing floors of different fields shall be eituated close to each other Workmen in the fields shall
 always bave water but ne fire." |
 
-[Thos ends Chaptor XXIV, “The Superintendent af Agriculture” in Look TT, “The Duties of Government Supermtendents" of the Artiadastrn of Kautilya. End of the forty-fifth chapter fron: the beginning.]
+[Thos ends Chaptor XXIV, “The Superintendent af
+Agriculture” in Look TT, “The Duties of Government
+Supermtendents" of the Artiadastrn of Kautilya. End of
+the forty-fifth chapter fron: the beginning.]
 
 ' The totes fe vot commented upon hy the ea Fee yy re 7
 # Si e616 belpleach other in titne uf dations ny Dnataewasil.
@@ -4639,15 +5139,19 @@ always bave water but ne fire." |
 
 ARTHASASTRA M47
 
-CHAPTER XXV-‘Tae Srreamruxpent of Laigvon,
+CHAPTER XXV-
+‘Tae Srreamruxpent of Laigvon,
 
 BY employing such men as are ucquainted with the manutig facture of a oye and ferments (kinva),' the Superintendent of Liquor shall carry on liquor-trattie not
 
 only in forts and country purta, but also in camps.
 
-In accordance with the requirements of demand and ‘supply (krayavikrayavudens) he may wither centralize or de-‘centralize the sale of liquor.
+In accordance with the requirements of demand and
+‘supply (krayavikrayavudens) he may wither centralize or de-
+‘centralize the sale of liquor.
 
-A fino of 600 pues shall be imposed on all offenders other than those who are manufacturers, purchasers, or ‘sellers in liqnor-traffie."
+A fino of 600 pues shall be imposed on all offenders other than those who are manufacturers, purchasers, or
+‘sellers in liqnor-traffie."
  - Lignor shall not be taken eut of villages, nor shall
 liquor shops by close to eaeh other,
 
@@ -4677,9 +5181,11 @@ Merchants seated in half-closed rooms shall chserve the appearance of local and 
 | Of various kinds of liquer such a4 ciedaka, prmsanna, |
 Hanya, wristd, nuaireva, and madhu :—
 
-Medaka is manufactured with one drons of water, half an ddake of rice, and three praatha of kinva (ferment), ‘Twelve adhakas-of flour (pishta), five prusthas of kinva ferment), with the addition of spices (jitisambluira) together with the bark and froite of putraka! (a species of tree) constitute prasad.”
+Medaka is manufactured with one drons of water, half an ddake of rice, and three praatha of kinva (ferment),
+‘Twelve adhakas-of flour (pishta), five prusthas of kinva ferment), with the addition of spices (jitisambluira) together with the bark and froite of putraka! (a species of tree) constitute prasad.”
 
-Santee rrr af Kapittha (Peronis Elephantum) f00 pilus of phanmte (sugar), and one prastha of haney (multi) form daavu, )
+Santee rrr af Kapittha (Peronis Elephantum) f00 pilus of phanmte (sugar), and one prastha of haney
+(multi) form daavu, )
 
 With un increase of one-quarter of the above ingredients, a superior kind of Asavn is manifactured; find when the sume imgrediente are lessened to the extent of onequarter each, it becomes of an inferior quality.
 
@@ -4693,15 +5199,18 @@ ent} mertaed, Into be tntereede™-Gom | + % Hemrs Shoughy no
 
 ARTHASASTRA 149
 
-powder of long pepper and bhick pepper or! with the powder of triphila (1 Terminalia Chebula, 2 Temuimalia Bellerica, and 8 Phylanthus Euablica) farms Maireya.
+powder of long pepper and bhick pepper or! with the powder of triphila (1 Terminalia Chebula, 2 Temuimalia
+Bellerica, and 8 Phylanthus Euablica) farms Maireya.
 
 To all kinds of fquor mixed with jagyery, the powder of tiiphaln is always added.
 
 _ ‘The juice of grapes is termed madho. [ts own native plate (avidesa) is the commentary on such of its various forms as nipitivane and himhimka
 
-One droun of either boiled or unbolled paste of masha (Phraseolua Radiatus), three parts more of rice, and one karsha of morata (Alangium Hexapetalimn) and the like® forni kinva (fornvent),
+One droun of either boiled or unbolled paste of masha
+(Phraseolua Radiatus), three parts more of rice, and one karsha of morata (Alangium Hexapetalimn) and the like® forni kinva (fornvent),
 
-In the manufacture of medaki and prasanni, five karshas of the powder of (each of pithd (Clypew Hermandi. folio), lodhira (Symploces Racemosa), tejovuti (Piper Chaba), eliviluks (Solanum Melongena) honey, the Juice of grapes (madthura); priynngo (panic seeds), diruharidra (a species of turmeric) black pepper and long pepper are added nm siinkhdirs, requisite spices:
+In the manufacture of medaki and prasanni, five karshas of the powder of (each of pithd (Clypew Hermandi. folio), lodhira (Symploces Racemosa), tejovuti (Piper Chaba), eliviluks (Solanum Melongena) honey, the Juice of grapes
+(madthura); priynngo (panic seeds), diruharidra (a species of turmeric) black pepper and long pepper are added nm siinkhdirs, requisite spices:
 
 The decoction of madhika (Bassia Latifolia) mixed
 
@@ -4715,7 +5224,8 @@ The addition of one-tenth of the wbove ingredients (1.2. chocha, krimuka, eto,, 
 
 The same ingeediints as are added to prasannd are alec added led. to white liquor (4vatneurd),
 
-The liquor that ts manufactured from mange fruits (sabakirasord) may contain a greater proportion of mango
+The liquor that ts manufactured from mange fruits
+(sabakirasord) may contain a greater proportion of mango
 
 1 Va, =n along with thet
 . |
@@ -4728,10 +5238,15 @@ Ve
 
 When a Inndful (antarnakho mushtih, Le., ¢o mach a5: ean be held in the hand, the fingers being ao bent that the ely cunmot be seen) of the powder of granuhited sugar
 
-issolved in the decoction of mordth (Alangiion Pee a lum), pulise (Butea Wrondosa), dattiva (uttura I karanja (Robinin Mitis), nieshadringa (a kind Of potaon the bark of milky trees (kehiravriksle)! mixed with one~ half of the paste formed by combining the powders of lodhra (Symplocos Racemosa), chitraka (Piumbago %eylanica), vilange, pith (clypen Hermandifolin), musta (cyprus Rotundiis), kaliya” (legominons seeds), diruharidra (Amonnnm Aanthorrhizon), indivi (bine lotus), satapushpa (Anethnm Sowa), apdandrga (Achyranthes verat) princgin ( Michi tes.
-Scholaris), and vimbs (Nimbs Melia) is added to (ewen) a kurabha ® of liquor 7 one by the king, it renders it very Pleasant. Five jalan of pohitipitie (sugar) are wdded to theabive in order to jnorease its flavour,
+issolved in the decoction of mordth (Alangiion Pee a lum), pulise (Butea Wrondosa), dattiva (uttura I karanja (Robinin Mitis), nieshadringa (a kind Of potaon the bark of milky trees (kehiravriksle)! mixed with one~ half of the paste formed by combining the powders of lodhra
+(Symplocos Racemosa), chitraka (Piumbago %eylanica), vilange, pith (clypen Hermandifolin), musta (cyprus Rotundiis), kaliya” (legominons seeds), diruharidra (Amonnnm
+Aanthorrhizon), indivi (bine lotus), satapushpa (Anethnm
+Sowa), apdandrga (Achyranthes verat) princgin ( Michi tes.
+Scholaris), and vimbs (Nimbs Melia) is added to (ewen) a kurabha ® of liquor 7 one by the king, it renders it very
+Pleasant. Five jalan of pohitipitie (sugar) are wdded to theabive in order to jnorease its flavour,
 
-On special occasions (krityealm), people (kutunibinah, i¢., fariiliva) shall be allowed to manufacture white liquor Meera ariahta for use in diseases, vind other kinds af iquér,
+On special occasions (krityealm), people (kutunibinah, i¢., fariiliva) shall be allowed to manufacture white liquor
+Meera ariahta for use in diseases, vind other kinds af iquér,
 
 On the occasions of festivals, fairs (samija), and pilgrime, Hightof manufacture of liquor for four daya (chaturnhasssurikal:) * shall be allowed.
 
@@ -4745,7 +5260,8 @@ Women and children * shall collect 'sura,’? and" kinva,’
 
 © Whe manufactare Hywor wither: peracid gs thee cetamleri—een, , Beowtse of retype thie teatn of quar,
 
-wor from one By iar ir Teese! ta aiothor and by rensting amd grind.
+wor from one
+By iar ir Teese! ta aiothor and by rensting amd grind.
 
 lug the lugredients
 
@@ -4753,17 +5269,22 @@ ARTHASASTIA 141
 
 Those who deal with Tiquor other than that of the king shall pay five per cent. aa toll.
 
-With regard to sara, tuedaka, arishia, wine, phulimla (acid itrinke prepared fram froita), and dmladidiu (spivit distilled fan sieliisses)-— :
+With regard to sara, tuedaka, arishia, wine, phulimla
+(acid itrinke prepared fram froita), and dmladidiu (spivit distilled fan sieliisses)-— :
 
 Having ascertained the day's sate of the above kinds-of liquor, the difference of royal and public measnres. (minaveiji), and the excessive anonnt of sale proceete rvalisod thereby, the Superintendént shall fix the amount of compeneation (vaidhurana) due to the king (from local or foreign merchante for entailing loss on the king's liqnor traffie) and
 shill wlways adopt the lest eourse! |
 
-_ [Thus ends Chapter XXV, “The Superintendent of Liquor” in Book 1, “ The Duties of Government Saperintendents," of the Arthadietra of Kantilya. End of tho tortin
+_ [Thus ends Chapter XXV, “The Superintendent of
+Liquor” in Book 1, “ The Duties of Government Saperintendents," of the Arthadietra of Kantilya. End of tho tortin
 sixth chapter from the beginning, |
 
-CHAPTER XAAVI-Tue SUPERINTENDENT OF SLAUGHTER-Hoven.
+CHAPTER XAAVI-
+Tue SUPERINTENDENT OF SLAUGHTER-Hoven.
 
-WHEN @ person entiape, kills, or niolests deer, bison, birds, igg wu! Bish which wre declared to bo under Stute pro-J lection or Which live in forests under Stite-protection (abhavdranval, he shall bo punished with the highest LMercement.
+WHEN @ person entiape, kills, or niolests deer, bison, birds, igg wu! Bish which wre declared to bo under Stute pro-
+J lection or Which live in forests under Stite-protection (abhavdranval, he shall bo punished with the highest
+LMercement.
 Householders trespassing in. forest preserves. shall be punighed with the middletiost amiehcement.
 
 __ When. a person entraps, kills, or molests either fish or birds that do not prey upon other animals, he shall be fined 26} panas; and when he does the same to deer. and other beasts, he shall he fined twice ns moch.
@@ -4777,14 +5298,18 @@ than one-tenth ns toll. _ |
 
 One-sizth of live animale such as birds and bensts shill be let off in forests under State-protection.,
 
-__ Elephants, horses or unimals having the form of a wan, ‘bull or an ass living in-oceuns ae well ae fish in tanks, lnkes, channels and rivers; and such game-birds:as krauncha ( kind of heron), utkrogaka (osprey), datyitha {a sort of cuckoo), hamea (tamingo), chukravike (w brahmany. dick), jivanjivake (a kind of pheasant), pat (Lani Mala-
+__ Elephants, horses or unimals having the form of a wan,
+‘bull or an ass living in-oceuns ae well ae fish in tanks, lnkes, channels and rivers; and such game-birds:as krauncha ( kind of heron), utkrogaka (osprey), datyitha {a sort of cuckoo), hamea (tamingo), chukravike (w brahmany. dick), jivanjivake (a kind of pheasant), pat (Lani Mala-
 
-kheue), chakora (partridge), mattakokiln. (cuckoo), peacoek, parrot, und mainn (mudanasirika) as well as other swuapici-Ou8 aninials, whether birds or bensts, ehall be protected from
+kheue), chakora (partridge), mattakokiln. (cuckoo), peacoek, parrot, und mainn (mudanasirika) as well as other swuapici-
+Ou8 aninials, whether birds or bensts, ehall be protected from
 all kinds of molestations, |
 
-Those who violate the above rule shall be ponished With the first amercement,
+Those who violate the above rule shall be ponished
+With the first amercement,
 
-_ _ (Batchers) shall sell fresh and boneless flesh of beasts (uurigapasu) jumt killed.
+_ _ (Batchers) shall sell fresh and boneless flesh of beasts
+(uurigapasu) jumt killed.
 
 If they sell bony flesh, they shall give an equivalent compensation (pratipikam).
 
@@ -4805,7 +5330,10 @@ animals which have suddenly died-shall not be aold, Otherwise o fine of 12 panas
 Cattle, wild beasts, elephants (vydla), and fish living in forests under State protection ahall, if they become of ‘vie ous nature, be entrapped and lulled outside the forest
 preserve.” |
 
-(Thus ends Caer AAVI, “The Superintendent of Slanghter-house “ in Book IT, " The luties of (zovernment Superintendents" of the Arthadistra of Kautilyn. End ol the forty-seventh chapter from the beginning.]
+(Thus ends Caer AAVI, “The Superintendent of
+Slanghter-house “ in Book IT, " The luties of (zovernment
+Superintendents" of the Arthadistra of Kautilyn. End ol
+the forty-seventh chapter from the beginning.]
 
 >
 oe
@@ -4817,7 +5345,8 @@ THe Svrenintennunt oF PRosrrrures,
 
 Tsk Stperintendent of Prostitutes shall employ fat the king's court) on a salary of 1,000 panas (per annum)» pros titttte (ganikd), whether born or not born of » prostitute’s family, and noted for her beanty, youth, and accompliah-
 
-A. rival prostitute (prmtigaapiki) on half the above salary (kittumbdrdhéna) shall aleq be-appointed.
+A. rival prostitute (prmtigaapiki) on half the above salary
+(kittumbdrdhéna) shall aleq be-appointed.
 
 Whenever «och a prostitute goes abrowd or dies. her danghter or sister shall pet for her and receive ber property ani salary, Or her mother tiay substitute another prostitute. Inthe absence of any of these, the king himself shill take the property.*
 
@@ -4863,7 +5392,8 @@ Whur a man keeps: onder confinement, or abducta, 9 prostitute against her will, 
 
 When a niat cities hurt tom prostitute appointed at the court (praptddhikAram),’ he shall be fined thrice the sunotint of her rumen.”
 
-When o man causes hurt a prostitutes mother, to her young danghter, or toa mipadisi, he shall he punished with the highest amercement, Se St ee
+When o man causes hurt a prostitutes mother, to her young danghter, or toa mipadisi, he shall he punished with the highest amercement,
+Se St ee
 
 Pihibery aay thats private person, keeping » courteren, shall pay oie. ond half pound, pee Tense to ther tovernimenh—toer,
 
@@ -4885,7 +5415,8 @@ In all cases of offences, punishnient for offunces committed for the first time 
 
 When « prostitute does nol yield her person to any one
 
-125 under the orders of the king, she shall reesive 1,000 Iashes with a Whip or pay a fine of 5,000 punas,
+125 under the orders of the king, she shall reesive 1,000
+ Iashes with a Whip or pay a fine of 5,000 punas,
 
 When having received the requisite amount of fees, a prostitute dislikes to yield her person, ahe shall be fined twice the amount of the fees,
 
@@ -4916,19 +5447,24 @@ They (the teachers) shall train the sons of prostitates to be chief actors (rang
 The wives of actors and othors of similar profession who have been tanvht various languages and the use of sigmials (danju) hull, alon# with their relatives, be made use of in detecting the wicked and murdering or deiuding
 forein spies, ' |
 
-[Thos ends Chapter XX VII, “The Superintendent of Proulitutes” in Book TI, “The Duties of Government Siparintendents,”” of the Arthadistre of Kantilya, End of the
+[Thos ends Chapter XX VII, “The Superintendent of
+Proulitutes” in Book TI, “The Duties of Government Siparintendents,”” of the Arthadistre of Kantilya, End of the
 forty-eiyhth chapter from the beginning. |
 
 CHAPTER XXVIII.
 THe SUPERINTENDENT OF SHIPS,
 
 Tee Superntendent of Ships shall examme the accounts 126 relnting to rari nee not only on oceans * and mouths of rivers, but also on lakes natural or artificial, and rivers inthe wieinity of sthaniva and other fortified cities:
-Villages on seashores or on the banks of rivers and Jakes ehali pay a fixed amount of tax (kliptam),
+Villages on seashores or on the banks of rivers and
+Jakes ehali pay a fixed amount of tax (kliptam),
 - Fishermen shall give jth of their haul ws fees for fish-
 ing hoense (naukihatakam).
-Merchants shall pay the customary toll levied in port-Lown, Pussengers arriving on board the king's ship shall pay
+Merchants shall pay the customary toll levied in port-
+Lown,
+Pussengers arriving on board the king's ship shall pay
 the requisite amount of sailing fees (ydtrivetanam), |
-A dn Sloke-metre 2 Sammdr aoa, calling or boating close io the shore.—Com,
+A dn Sloke-metre
+2 Sammdr aoa, calling or boating close io the shore.—Com,
 
 167
 
@@ -4951,7 +5487,8 @@ In those large rivers which cannot be forded even during the winter nnd summer e
 
 _ Small) bonte shall be lounched in those «mall rivers which overflow during the riny season.
 
-Fording or crossing the rivers (without permission) ehall be prohibited lest traitors may cross them (and When a person fords ot crosses 4 tiver outaide the proper pilace and im tinustia)l times, he shall be punished i the first amercement.
+Fording or crossing the rivers (without permission) ehall be prohibited lest traitors may cross them (and
+When a person fords ot crosses 4 tiver outaide the proper pilace and im tinustia)l times, he shall be punished i the first amercement.
 
 When a man fords or crosses a river at the usual place {37 and tome without permission, he shall be fined 264
 
@@ -4959,13 +5496,15 @@ When a man fords or crosses a river at the usual place {37 and tome without perm
 
 158 HAUTILYA’S
 
-Fishermen, carriers of firewood, prise, flowers; and Teuits, gardeners, vegetable-dealers, moat herdamen, persons jursuing suapected critnindls, messengers following other lussengers going in advance, servants engaged to carry things, provisions, and orders to the army, those who Use their own ferries, as well.as those wha supply villages of tnairshy distrieta with seods, necessaries of life, commodities and other accessary things shall be exempted (to cross rivers at any time find pliuces),
+Fishermen, carriers of firewood, prise, flowers; and
+Teuits, gardeners, vegetable-dealers, moat herdamen, persons jursuing suapected critnindls, messengers following other lussengers going in advance, servants engaged to carry things, provisions, and orders to the army, those who Use their own ferries, as well.as those wha supply villages of tnairshy distrieta with seods, necessaries of life, commodities and other accessary things shall be exempted (to cross rivers at any time find pliuces),
 
 Brahmans, ascetics (praveajita), children, the aged, the afflicted, royal messengers, and pregnant women shall be provided by the superintendent with free passes to cross rivers.
 
 Foreign merchants who have often been visiting the country ws well as those who wre well known to loeal qnerclinnte aball be allowed to land in port-townms.
 
-Any person who is abducting the wife or daughter of ‘another, one who ie carrying of the wealth of another, @ suspected person, ane who seems to be of perturbed appearance, one who hns no baggage, one who attempts: to conceal, or evade the nognisance of the valuable load in one's hand, one who has just put on a different garb, ane who has removed or renonmnced one’s usual garb, one who has just turned out an necetic, one who pretends to be quffering from disease, one who seems to be alarmed one whois atealthily cart ying valuable things, or going on a sccret mission, of carrying Weapons oF explosives ( ivegi'), one who holds poison in one's hand, and one sia hike cunie from a long distance without a puss shallall he arrested,
+Any person who is abducting the wife or daughter of
+‘another, one who ie carrying of the wealth of another, @ suspected person, ane who seems to be of perturbed appearance, one who hns no baggage, one who attempts: to conceal, or evade the nognisance of the valuable load in one's hand, one who has just put on a different garb, ane who has removed or renonmnced one’s usual garb, one who has just turned out an necetic, one who pretends to be quffering from disease, one who seems to be alarmed one whois atealthily cart ying valuable things, or going on a sccret mission, of carrying Weapons oF explosives ( ivegi'), one who holds poison in one's hand, and one sia hike cunie from a long distance without a puss shallall he arrested,
 
 A minor quadruped as well is a man carrying some load hall pay one masha *
 
@@ -4987,13 +5526,19 @@ A-small cart Oaghuyina)’ 5 mishas; anda cart tol: medium size) drawn by bulls 
 
 A hend-ioad: of merchandise 4 maésha; this explains other kinds of loads. In hig rivers, ferry-fees aro double the above, Villages near marshy places shall give (to the ferry-men) the prescribed amount of food-atufl and wages.
 
-In boundaries, ferry-men shall receive tho tell, carriage-128 CCS and road-cess. ‘They chal) nlso confiscate the oo” property of the person travelling without puss, The Superintendent of Boats shall make good thy loss cated by the lows. af the bowt due to the heavy load, asiling in Improper tine or place, want of ferry-men, or lack of repair, Route «bonld be launched between the months of Ashidha, the first atven dave being omitted, und Kiirtika; the ovidence of w ferrvman should be given aod the daily ineore
+In boundaries, ferry-men shall receive tho tell, carriage-
+128 CCS and road-cess. ‘They chal) nlso confiscate the oo” property of the person travelling without puss, The
+Superintendent of Boats shall make good thy loss cated by the lows. af the bowt due to the heavy load, asiling in
+Improper tine or place, want of ferry-men, or lack of repair,
+Route «bonld be launched between the months of Ashidha, the first atven dave being omitted, und Kiirtika; the ovidence of w ferrvman should be given aod the daily ineore
 ‘should be remitted," | :
 [Thus ends Chapter XXVIII, “ The Superintendent af Ships” in Book TT, “The Duties of Government Sapaeintendants of the Artha#dstra cf Kautilya End of the forty-ninth chapter from the bectnsing 4
 
-CHAPTER XXIX, Tre SCrERINTESDENT oF Cows.
+CHAPTER XXIX,
+Tre SCrERINTESDENT oF Cows.
 
-THe Superintendent of cows shull supervise (1) herds maintained foc wages (vitandpagrihikam), (2) herds sutranderid for a fixed amount of dairy prodice (kurapintskura), (3) useless and abandoned bends (dhaynotershtakasa), (4) herds maintained for « stinve in dairy produce (bhaganupraviahtan), (5) classes of herds (vrajaparyegram), (6) cattle thut'strayed (nashtai), (7) cattle that are trrecoverably Wet (viniash (uns), und (8) the amassed quantity. of milk and
+THe Superintendent of cows shull supervise (1) herds maintained foc wages (vitandpagrihikam), (2) herds sutranderid for a fixed amount of dairy prodice (kurapintskura), (3) useless and abandoned bends (dhaynotershtakasa),
+(4) herds maintained for « stinve in dairy produce (bhaganupraviahtan), (5) classes of herds (vrajaparyegram), (6) cattle thut'strayed (nashtai), (7) cattle that are trrecoverably Wet (viniash (uns), und (8) the amassed quantity. of milk and
 
 1A cert of ervall ppeed.—Com.
 
@@ -5024,9 +5569,13 @@ Ta grec bhe owe agatnad Ligere, ee — (yr,
 
 ARTHASASTRA 14
 
-___ 46); When an animal is carried off by thieves on firsts itself into the herds: of others or ‘hiraye unknown, it culled * lost,’ (7) When an goin) is entuny led in a quagmire or precipies or digs of disease or of old age, or drowned in water: or-when it ie killed hy the:fall of u tree or of river bank, or ie beaten to death with a staff or stone, or is struck. by lightening (i#ana), or iadevoured by a tiger or bitten by a cobra, or ts carned off by » crocodile, oria involved tn. the midst of a forest fire, it is termed as “ irrecovernbly lost” ‘Cowherds shall endeavor to kee them away fon Whoever hurts or causes another to hurt, or stealy or onuses another to steal a cow, should be wlan,
+___ 46); When an animal is carried off by thieves on firsts itself into the herds: of others or ‘hiraye unknown, it culled * lost,’
+(7) When an goin) is entuny led in a quagmire or precipies or digs of disease or of old age, or drowned in water: or-when it ie killed hy the:fall of u tree or of river bank, or ie beaten to death with a staff or stone, or is struck. by lightening (i#ana), or iadevoured by a tiger or bitten by a cobra, or ts carned off by » crocodile, oria involved tn. the midst of a forest fire, it is termed as “ irrecovernbly lost”
+‘Cowherds shall endeavor to kee them away fon
+Whoever hurts or causes another to hurt, or stealy or onuses another to steal a cow, should be wlan,
 When « person substitutes an animal (raja) cenine|
-the royal brand jark for a private dine, he shall ley punial) with the firat amereement. — When a person recovers @ Jocal cattle front thieves, he shall receive the promised rowan! (panitam rhpam); anit when & man resones a foreign cattle (from thieves), he shall receive half its valu, Cowherda shill apply remedies to calves or aged cows ov cows suffering fron disenaes.
+the royal brand jark for a private dine, he shall ley punial) with the firat amereement. — When a person recovers @ Jocal cattle front thieves, he shall receive the promised rowan! (panitam rhpam); anit when & man resones a foreign cattle (from thieves), he shall receive half its valu,
+Cowherda shill apply remedies to calves or aged cows ov cows suffering fron disenaes.
 Ther shall graze the herds in forests which are severally
 
 allotted w# pasture protinds for various seasunp and from 130 which thieves, tigers and other mielesting Newsts are ~~ ilriven- away be hinnters sided by their hounils,
@@ -5043,7 +5592,8 @@ When an aniiod! dies natural death, they shall aarrender the skin with the brand
 
 They (the cowherds) may well either fresh flesh or dried
 
-They shall give buttermilk as drink to dogs and hogs, and reserve a little (bothermilk).in w bronze vessel to. prepare their own dish: they mey also make use of congnlated milk or cheese (kihija) to render their oileukee relishing (ghdnapinvaka-kledarthu),
+They shall give buttermilk as drink to dogs and hogs, and reserve a little (bothermilk).in w bronze vessel to. prepare their own dish: they mey also make use of congnlated milk or cheese (kihija) to render their oileukee relishing
+(ghdnapinvaka-kledarthu),
 
 He who sells bia cow (from among the lords) shall puy lio the king) fth rapa (value of the cowl.
 
@@ -5077,7 +5627,9 @@ Once m ix montis, sheep tind other animals shall be shorn of thei wool,
 
 The same rules shall apply to hordes of horses, nsses, camels, and hogs.
 
-For bulls which wre provided with ose-vtrings, and which equal horses in «peed and in carrying loads, half a bhdnw’ of meadow oraes (vavasa), bwies the nie oll cakes af onlinary grees (trips), one tuld (100 palas) of 10 Adhwkec of bran, & palas of salt miteenarectrent kudunibe of oil for robbing over the ese (nasva), 1 pena of drmk (pina), one told of flesh, 1 dillike of ettrds, 1 aire, of barley or of cooked tiisha (Phraseolns Hadiatus}, 1 irene of milk: or half an ddhoka of suri (liquor), 1 prastha of oil orghi isneha) 10 palug of sugar or jaggery, 1 pala of the fruit of Sringibern iginger) moy be substituted for milk (pratipann).
+For bulls which wre provided with ose-vtrings, and which equal horses in «peed and in carrying loads, half a bhdnw’ of meadow oraes (vavasa), bwies the nie oll cakes af onlinary grees (trips), one tuld (100 palas) of
+10 Adhwkec of bran, & palas of salt miteenarectrent kudunibe of oil for robbing over the ese (nasva), 1 pena of drmk (pina), one told of flesh, 1 dillike of ettrds, 1 aire, of barley or of cooked tiisha (Phraseolns Hadiatus}, 1 irene of milk: or half an ddhoka of suri (liquor), 1 prastha of oil orghi isneha) 10 palug of sugar or jaggery, 1 pala of the fruit of Sringibern iginger) moy be substituted for milk
+(pratipann).
 
 The same commodities less by one quarter each will form. the diet for nyules, cows, und asses; twice the quantity of the alewe things for buffiloex und camels,
 
@@ -5093,18 +5645,22 @@ in ‘KATEILTA'S
 
 A herd of 100 heads of oases and iules shall contain 5 male animals; that of gonts and aheep ten; anda herl af ten ‘heads of either cows or buffaloes shall contain four mule animals,’
 
-[Thus ends Chapter XXTIX, “The Superintendent of Cows in Book II, “The Duties of Government Superm- — tendents of the Arthadastra of Kautilya, End of the fiftieth
+[Thus ends Chapter XXTIX, “The Superintendent of
+Cows in Book II, “The Duties of Government Superm- — tendents of the Arthadastra of Kautilya, End of the fiftieth
 elinpter from the beginning. |
 
 Tr SUPERINTENDENT OF HORSES.
 
-Tan Superintendent of Horses shall register the breed, ago, {gq Colour, marks, group ar classes, and ihe native place of horses, and claseify na (1) those thet are kept jn salehouse fur ave (panydgirikam), (2) those that ire recently pnrchased (krnyopdgdtam), (3) those that have been captured in ware (Ahavalabdhoan), (4) those that ure of local breed ((jltum), (5) thea that are sent thithor for help (sihivvakiigatami), (6) those that lire mortgaged (panasthitam), and (7) those that ute temporarily kept in stables (yivatkdlikam),
+Tan Superintendent of Horses shall register the breed, ago, {gq Colour, marks, group ar classes, and ihe native place of horses, and claseify na (1) those thet are kept jn salehouse fur ave (panydgirikam), (2) those that ire recently pnrchased (krnyopdgdtam), (3) those that have been captured in ware (Ahavalabdhoan), (4) those that ure of local breed
+((jltum), (5) thea that are sent thithor for help (sihivvakiigatami), (6) those that lire mortgaged (panasthitam), and
+(7) those that ute temporarily kept in stables (yivatkdlikam),
 
 He shall imuke «a report (to the king) of such animals: as are InnuspicuMis, crippled, or diseased,
 
 Every horseman shall know bow to make for economic tae of whatever he has reeeived from the king's treasury find storehouse,
 
-The superintandent shall have o stable constructed as dpacious aa required by the number of horses to be kept theréin, twice os broad os the lenyih of ao horse, with four doers facing the four quarters, with ita central floor anited for the rolling of horses, with projected front:provided with woiden seata it the entrance, and containing monkeys, poucocks, ted spotted deer (prishata), mangoose, partridges (chukora), parrots, and main birds (sirike); the room for avery jiorse shall be four times as broad) or long us the length of a horse, with its central floor payed with smootha tp Sakamote,
+The superintandent shall have o stable constructed as dpacious aa required by the number of horses to be kept theréin, twice os broad os the lenyih of ao horse, with four doers facing the four quarters, with ita central floor anited for the rolling of horses, with projected front:provided with woiden seata it the entrance, and containing monkeys, poucocks, ted spotted deer (prishata), mangoose, partridges
+(chukora), parrots, and main birds (sirike); the room for avery jiorse shall be four times as broad) or long us the length of a horse, with its central floor payed with smootha tp Sakamote,
 
 ened wooden planks, with separate oompartments for fodder ikhddannkoshthakam), with pusmagey for the removal af urine and dung, wid with «door facing either the north or
 
@@ -5121,7 +5677,8 @@ the day. |
 
 A. colt, ten days old, shall he bac kudurmba of flour mixed with jth kudmmbs of clartied butter, and 1 prasthia if mifk til) it becomes. six months olf; then the above rtions shall be incrodsed Half ae much during ench auccending month, with the additinm of 1 prastha of Ineley tll it becomes three yeurs old, then one droua of harley il it grows four years-old; at the ageof four or five, il attains ite full development and becotues services ble.
 
-The faee (isukha) of the best horse measures Ui ango-Ins; its length is 3 times ite face; ite shank i 20 angulas; and ita height in 4 times ite shank.
+The faee (isukha) of the best horse measures Ui ango-
+Ins; its length is 3 times ite face; ite shank i 20 angulas; and ita height in 4 times ite shank.
 
 Horses of medium and lower «sizes fal) ahort of the
 
@@ -5132,7 +5689,9 @@ The circumference (parfpdia) of the best horse mea-
 
 sures 100 angulus, and horses of medium and lower sia fall short of the above incawurenjent by five pirts (panchabhaégdvarum).'
 
-For the best horse (the diet shall bei 2 dronas of any onelof the grains, rice (sili, vrili.) barloy, panic. seeds (priyanga) soaked or cooked, cooked mudyu (Phraseulus Manga) ov mash (Pheaseolns: Radivtus) ; one prasthe of
+For the best horse (the diet shall bei 2 dronas of any onelof the grains, rice (sili, vrili.) barloy, panic. seeds
+(priyanga) soaked or cooked, cooked mudyu (Phraseulus
+Manga) ov mash (Pheaseolns: Radivtus) ; one prasthe of
 
 1 A bores of teats sak perares (et auyuilee aud tliat af lower size 9)
 
@@ -5182,7 +5741,8 @@ and Taitala are of middle quality; and the rest ordinary
 (avarih). |
 These three sorte may be trained either for. war
 
-ot for riding rae as they are furious (tikshna), mild (bhaita), or stupid or slow (miania),
+ot for riding rae as they are furious (tikshna), mild
+(bhaita), or stupid or slow (miania),
 
 ) To form « bedding far the borer, —Clves © puiva,
 
@@ -5190,7 +5750,8 @@ ot for riding rae as they are furious (tikshna), mild (bhaita), or stupid or slo
 
 134 The rezilar training of w horse ja ith proparation for war (Minuihyant kerma),
 
-Civenlar wovement (valgana), slow movenont (niehnir gita), jumping (langhens), gallop (dhoragn), und response i aiznula (ndroshtre) ave the several formu of riding (auipievaliva),
+Civenlar wovement (valgana), slow movenont (niehnir gita), jumping (langhens), gallop (dhoragn), und response i aiznula (ndroshtre) ave the several formu of riding
+(auipievaliva),
 
 Anpaveruka,' vardhminaka,* yamakn,’ dlidhaphite,' vrithitt.® and trivachdli* are the varieties of circular
 inovemnent (valymna). |
@@ -5199,23 +5760,30 @@ Tho same kind of movements with the head and ear kept erect are called slow move
 
 "Thee? are performed in sixteun ways !—
 
-Praki ech tee sd naling yun." vindvinuvrites,™ firmimdr rn ar hak ridita,"sarabhaptita vat refed biibyae nuveritin, panchapani, wimbuiyata,” evadhiita,! klishta,™ Ddghita,” brimbila,” pmshpibhikirys
+Praki ech tee sd naling yun." vindvinuvrites,™ firmimdr rn ar hak ridita,"sarabhaptita vat refed biibyae nuveritin, panchapani, wimbuiyata,” evadhiita,! klishta,™
+Ddghita,” brimbila,” pmshpibhikirys
 
 Tanke fike « tnonkey (knpipluta), jumping like a
 
 roe | plate), sudden jump (ekapluta), jumping with
 one lay (ekupddapluta), leaping like a. cuckoo (koki
 
-4 Huntin aire mandala, porary arcane of fumnat an dinan tre, Pia, PT Tayarnatra ria pron ta W jaard pea el eters gid de Lhe dele erred pre viernes at a Vndnpradubliayannundalsralyganah (Tete 4 Aooning and prmping eindliaheonaly. Com, © Movrerient of only thetreut portion af the body: —tyum. : Morrecment of cnt the Hit’ poethires af Uber Phewty. "cer, i A combination of all kids of anoveiuen i. —Ooia, é The seme oo the last aie, bab with oer biel af coven bp promi:
-Th ee © Acperrvemceneet dot wholes Choe bial puirtion af the body ie hut steady Liam, 10 Mownrnmit alike waya,—ellens, Li Merppatmeett ap and deen [ike s cve.— Com
+4 Huntin aire mandala, porary arcane of fumnat an dinan tre, Pia, PT Tayarnatra ria pron ta W jaard pea el eters gid de Lhe dele erred pre viernes at a Vndnpradubliayannundalsralyganah (Tete
+4 Aooning and prmping eindliaheonaly. Com, © Movrerient of only thetreut portion af the body: —tyum. : Morrecment of cnt the Hit’ poethires af Uber Phewty. "cer, i A combination of all kids of anoveiuen i. —Ooia, é The seme oo the last aie, bab with oer biel af coven bp promi:
+Th ee © Acperrvemceneet dot wholes Choe bial puirtion af the body ie hut steady Liam, 10 Mownrnmit alike waya,—ellens,
+Li Merppatmeett ap and deen [ike s cve.— Com
 
-) Mo werrnieerrt. te bo Moving sight aced befl—Ciam, + va Mow hy wairig threw legs end two lees alternately — “ Picts tha a then Coen. » Chu lbigy with Denys etrichen, — Chore, 6* Moving wtrelht without a rider, —Cld, oe Moving with i front portion of the body bent—Cem a Mevving lth the [asd port eff the bed beat — Clon, be Zig netion:— City
+) Mo werrnieerrt. te bo Moving sight aced befl—Ciam, + va Mow hy wairig threw legs end two lees alternately —
+“ Picts tha a then Coen.
+» Chu lbigy with Denys etrichen, — Chore, 6* Moving wtrelht without a rider, —Cld, oe Moving with i front portion of the body bent—Cem a Mevving lth the [asd port eff the bed beat — Clon, be Zig netion:— City
 
 L8 KAUTILTA'S
 
-chdri), dashing with its-breast alimest tonching the ground (urnaya), and inaping like « erane (bakssamchari) are the: several forme of pumping,
+chdri), dashing with its-breast alimest tonching the ground
+(urnaya), and inaping like « erane (bakssamchari) are the: several forme of pumping,
 
-Fiving like a vuiture (kinka), dashing like a woterduck (vivikanaka), running like a peacock (miyira) half the speed of m peacock (ardhmaytira), dashing like a mangoose (ndkula), half the speed of n mangoose (ardha-ndknly), running like» bog (vardha) and half the speed of a hog (ardhaviraha) ore the several formeof gallop,
+Fiving like a vuiture (kinka), dashing like a woterduck (vivikanaka), running like a peacock (miyira) half the speed of m peacock (ardhmaytira), dashing like a mangoose
+(ndkula), half the speed of n mangoose (ardha-ndknly), running like» bog (vardha) and half the speed of a hog (ardhaviraha) ore the several formeof gallop,
 
 Movement following signal is termed niroshtra.
 
@@ -5231,7 +5799,8 @@ Qualified teachers shall give instructions as to the muanufacture.of proper rope
 
 Charioteers shall see ta the mannfactnre of necessary war accoutrements of horses.
 
-Veterinary surgeons. shall apply reqnisite remedies againet SUE ater or diminution in the body of horses and also change the diet of horses accurding to changes in BES SOMME.
+Veterinary surgeons. shall apply reqnisite remedies againet SUE ater or diminution in the body of horses and also change the diet of horses accurding to changes in
+BES SOMME.
 
 Those who move the hore (sitragrilaka), those whose jg3 business is to tother thei in stables, those who sup= = ply eet Mow those who cook the grains-for the
 
@@ -5248,11 +5817,14 @@ AWEHASASTRA 169
 ‘When; owing to defects in medicine or carclessneths in the tremtmont, the disease (from whieh a hore is. suffering) hecntnes intense, a fine of twice the cost of the treatment shall be imposed; and when, owing to defects in medicine, of notadminintering it, the result hecomes quite the myeree, & fine equal to the value of the animal (patramdlya) shall
 be tinposed. 4 |
 
-The sume rile shell spply to the treatment of cows, Hinfialoed, gonts, and sheep.
+The sume rile shell spply to the treatment of cows,
+Hinfialoed, gonts, and sheep.
 
-Horses shall be washed, bediuled with sandal powder, aol garlanded twice a day, On new noon deve sacrifice bo Bhitas, and on full moon days the chatting of suepieidus hymris shall be performed. Not only on the ninth day of the month of Asvayuja, but also beth ot the conmencomeant and close of journeys (ydtra) ay well avin the tine of disease shill id priest wave lights Invoking blesxings on the horses.’
+Horses shall be washed, bediuled with sandal powder, aol garlanded twice a day, On new noon deve sacrifice bo
+Bhitas, and on full moon days the chatting of suepieidus hymris shall be performed. Not only on the ninth day of the month of Asvayuja, but also beth ot the conmencomeant and close of journeys (ydtra) ay well avin the tine of disease shill id priest wave lights Invoking blesxings on the horses.’
 
-[Thus ends Chapter XXX, “The Saperintendant of Horses in Book 11, “The Dntice of Government Superintendents.” of the Arthatdstraof Kautilya, Hind of the fifty-
+[Thus ends Chapter XXX, “The Saperintendant of
+Horses in Book 11, “The Dntice of Government Superintendents.” of the Arthatdstraof Kautilya, Hind of the fifty-
 first chapter froin the beginning. |
 
 CHATTER XXXT.
@@ -5320,7 +5892,8 @@ Heshed, thit which lite its sides evenly grown, (samaliptapikehd), that which ha
 
 Suitably to the seasons na well as to their physical aplandour, elephants of sharp or alow sense (bhadra and uiandies) as well as elephants possessed of the charucteristics of other beasts shall be trained and tanght suitable work
 
-[This ends Chapter XXX1, "The Supermtendent of Elephants” in Book U1, “ The Duties of Governinent Superintendents"' of the Arthadisira of Kantilya. End of the
+[This ends Chapter XXX1, "The Supermtendent of
+Elephants” in Book U1, “ The Duties of Governinent Superintendents"' of the Arthadisira of Kantilya. End of the
 fifty-second chapter from the beginning.|
 
 ieee a, acs npuor pan vd com
@@ -5338,7 +5911,8 @@ All these elepltiante ehall be treated with as much care a4 a young elephant (bi
 
 Binding the elephanta with girths (kakeliydkerma)= putting On collars (graiveyakakarms), and makiny them work in company with their herds (yithakarma) ure the _ first steps (upa-vichara) of the above training.”
 
-Flephants trained for riding fall under seven groups: that ieee cts ti exe Lo une over it when In come pany with another elephant (kunjaropayihya), that which suffers nding when led by » warlike slophant {‘sinndbyopa-Vabya), that whieh is taught trotting (dhorana), that which i taught various kinda of inovements (adhdnagatika)," that
+Flephants trained for riding fall under seven groups: that ieee cts ti exe Lo une over it when In come pany with another elephant (kunjaropayihya), that which suffers nding when led by » warlike slophant {‘sinndbyopa-
+Vabya), that whieh is taught trotting (dhorana), that which i taught various kinda of inovements (adhdnagatika)," that
 
 T That whiel) eters thie fiir iSas6'00/, ue Weattenadiee 2 oh ; a Tha: which ts belie tatight parte, long wilh Sia’ Riser ecuea
 
@@ -5356,7 +5930,8 @@ ARTHASASTHA 178
 Which can be made to move by usmy a staff (vashtye vdbya), that which can be made to move by msi an ie hook (totropavihya), that which can be made to move eam nt whips. (guddhopavdhya), and that whioh is‘of help
 aa
 
-Autumnal work (éiradakarma),’ mean or rough work Hu) and training to respond to signals are the frst ateps for the above training.
+Autumnal work (éiradakarma),’ mean or rough work
+Hu) and training to respond to signals are the frst ateps for the above training.
 
 Rogue bephante can be trained only in-one way. The only means to keep them ander contro! is punishment, It has a sispicions aversion to work, is obstinate, of perverse nattire, unsteady, wilful, or of infatuated tetnper under the influence of rit.
 
@@ -5400,9 +5975,14 @@ open doctors. shall apply necessary medicines to
 
 Accumulation of dirt in stables, failure toe supply prass, qinemg an elephant to lie down on hard and unprepared ground etriking on vital parts of ite body, permission tos stranger to ride aver it, untimely nding, Shadlini it to water throvgh impassille places, and allowing it to enter into thick forests are offences punishable with fines. Such fines. ahall be deducted from the rations and wages due to the
 
-During the permad of Chiturmisya (the months of July, August, September nod October) and nt the time when two Masts Teet, waving of lights ahal) be performed thrice, Also an new-troot) and foll-moon days, communders shall perform wicrifices to Ahitns for the safety of elephanta!
+During the permad of Chiturmisya (the months of July,
+August, September nod October) and nt the time when two
+Masts Teet, waving of lights ahal) be performed thrice,
+Also an new-troot) and foll-moon days, communders shall
+perform wicrifices to Ahitns for the safety of elephanta!
 
-Leaving a4 much as is eyital bo twice the circumference of the tuek tear ite root, the rest of the tuske shall be cut Gf once in 24 years in the case of elephants bom in countrices Irrigated hy rivers (nadija), and once inf years in the case of mountain elophants.’
+Leaving a4 much as is eyital bo twice the circumference of the tuek tear ite root, the rest of the tuske shall be cut
+Gf once in 24 years in the case of elephants bom in countrices Irrigated hy rivers (nadija), and once inf years in the case of mountain elophants.’
 
 [Thus ends Chapter XXXTI, “The Training of Ele phants" in Book 0, “The Duties of Government Superin. tendents” of the ArthaSistra of Kautilva, End of the fiftythird chapter fram the begmuing}
 
@@ -5416,7 +5996,8 @@ Tae Tonctions of the Superintendent of hurses will explain thewe of the Superint
 
 _ ‘The Saporintendent of chariots shall attend to the consiruction of chariots.
 
-‘The best chariot shal! menstire 10 purnughes in hewht (ie, 120 angulas), and 12 purushas in width. After this model, 7 more chariots with width decreasing hy ane purushi auceessively down to i chariot of f purgahas in-width shall be constructed. He shall also construct eho rts of gods fdevaratha), festal chariots (jmshvarathn),!
+‘The best chariot shal! menstire 10 purnughes in hewht
+(ie, 120 angulas), and 12 purushas in width. After this model, 7 more chariots with width decreasing hy ane purushi auceessively down to i chariot of f purgahas in-width shall be constructed. He shall also construct eho rts of gods fdevaratha), festal chariots (jmshvarathn),!
 
 battle chariots (singrdmika), travelling chariots (pértyinika), chariots used in mssailing an enemy's strong-holds (parapurabhivinika), and training chariots,
 
@@ -5426,7 +6007,8 @@ Ho shall ulso examine the efficiency in the training of
 
 j cudgels, in wenring tail armour, in equipment, in charioteenng, in fighting seated on & chariot, anid in oontrolling chariot horses.
 
-He shall also attend to the accotnta of provision and Wages paul to those who are either permanently or Lempoturily employed (to prepare chariots and other things), Also lie shill take steps to maintain the employed contented anil happy by adequate reward (yorvarakshanushthanaiw)/ and imecertain the distance of ronda,
+He shall also attend to the accotnta of provision and
+Wages paul to those who are either permanently or Lempoturily employed (to prepare chariots and other things), Also lie shill take steps to maintain the employed contented anil happy by adequate reward (yorvarakshanushthanaiw)/ and imecertain the distance of ronda,
 
 The same roles shall apply to the superintendent of
 infantry. |
@@ -5447,7 +6029,8 @@ He shall be thoroughly familiar with the nature of
 
 fighting in law grounds, of open battle, of frnudulont mitack, of fighting under the cover of atitrenchinent (khanwkayud~ dha), or from heights (Akasaynddha), and of fighting daring, the day and mght, besides the drill necessary for snch war-
 
-fare, He shall also know the fitness or unfitness of troops on eiergent Occasions,
+fare,
+He shall also know the fitness or unfitness of troops on eiergent Occasions,
 
 With an eye to the position which the entire anny
 
@@ -5473,11 +6056,14 @@ in the thick of butile, ho shill desigoute the regiments
 
 of Chariots, the Superintendent of Infantry, and the Duties
 
-(of the Cotmmmander-in-Chief “ jin Book Tl, “The Duties of Government Superintendents" of the Arthasdatra of Kaufilya, End of the fifty-fourth chapter from the beginning.]
+(of the Cotmmmander-in-Chief “ jin Book Tl, “The Duties of
+Government Superintendents" of the Arthasdatra of Kaufilya, End of the fifty-fourth chapter from the beginning.]
 
 CHAPTER XXXIV.
 Tue Sursgintesvust or Passrours.
-THe Supernntendant af Passports shall issue passes at the te of a tntsha per pass, Whoever is provided with a pase 4 Mlephucits, horwen, chartvee, anil dntusttey —Come Pa!
+THe Supernntendant af Passports shall issue passes at the
+te of a tntsha per pass, Whoever is provided with a pase
+4 Mlephucits, horwen, chartvee, anil dntusttey —Come Pa!
 
 ARTHASASTRA 1747
 
@@ -5504,7 +6090,9 @@ At the approach of thieves or enemies, they shall so hide themselves ly ascendin
 
 Tt shall be his duty to protect timber and elephant forests, to keep roads in good repair, to arrest thieves, to kecure thi a of mercantile traffic, to protect cows, and to condnet the transaction of the people!
 
-[Thus ends Chapter XXXIV, " The Superintendent of Passports, and the Superintendent of Pasture Lands," in Book 1, “The Daties of Government Supermtendents,” of the Arthadastra of Kautilya. End of the fifty-fifth chapter
+[Thus ends Chapter XXXIV, " The Superintendent of
+Passports, and the Superintendent of Pasture Lands," in
+Book 1, “The Daties of Government Supermtendents,” of the Arthadastra of Kautilya. End of the fifty-fifth chapter
 from the beginning, |
 
 178 KAUTILYA'S
@@ -5517,9 +6105,11 @@ AxD ASOCETICA.
 
 Havine divided the kingdom (janapeda) inte four districts, aod hearing wleo wubdivided the villages (rime) as of first, mide and lowest rank, he shull bring them under one or another of the following heads :—Villages that are exempted 142 from taxation (pariharnka); those that supply
 * soldiors (dvudhiva): those that pay their taxes in the
-frvm of prains; cattle, gold (hirapyn), or raw conten (apya); and those that supply free Inbour (vishti)," and dairy produce in liea of taxes (karapratikara).
+frvm of prains; cattle, gold (hirapyn), or raw conten
+(apya); and those that supply free Inbour (vishti)," and dairy produce in liea of taxes (karapratikara).
 
-it is the duty of Gopa, village accountant, to attend to the accounts of five or ten villages as ordered by the Collector-General.
+it is the duty of Gopa, village accountant, to attend to the accounts of five or ten villages as ordered by the
+Collector-General.
 
 By setting up boundaries to villages, by numbering juts of grounds as cultivated, uncultivated, plains, web lands, gardens, veyetuhle gardens, fences (vata), forests, altars, temples of pods, irrigation works, cremation grounds, feeding hruses (suthra), places where Water is (reely supplied to travellers (prapa), places of pilgrimage, pasture grounds and rouds, and thereby fixing the boundaries of various vil-- lages, of fields, of foresta, and of roads, he shall register gifts, sales, charities, and remission of taxes rogarding
 
@@ -5532,11 +6122,15 @@ AB THAZASTIUA 172
 
 and beara animals, fixing at the same time the amount of gold, free Inbour, toll, and fines that can be collected from it (each house).
 
-He shall also keep an account of the number of young and old men that residd in each house, their history (charitra), occupation (ajiva), income (ya), and expenditure (vynya),
+He shall also keep an account of the number of young and old men that residd in each house, their history
+(charitra), occupation (ajiva), income (ya), and expenditure
+(vynya),
 
 Likewise Sthanika, district officer, ahall attend to the accounts of one quarter of the kingdom.
 
-In those places which are under the furisdiction of Gopa and Sthinika, commissioners (prodeshtdrah) «pecially Hepited by the Collector-general shall not only inspect the work done and the means employed by the village and district officers, but aleo collect the special religious tax known 4s bali (balipragraham kurynh},
+In those places which are under the furisdiction of
+Gopa and Sthinika, commissioners (prodeshtdrah) «pecially
+Hepited by the Collector-general shall not only inspect the work done and the means employed by the village and district officers, but aleo collect the special religious tax known 4s bali (balipragraham kurynh},
 
 Spies under the disguise af householders (grihapatika, cultivators) who shall be deputed by the colloctor-genern! for espionuge shall ascirtain the validity of the acconnts (of the village and district officers) regarding the fields, houses antl families of each yillage—the aren and output of prodoce regarding fielde, right of ownership and rentission of faxes with regard to houses, and the custe and profession
 
@@ -5565,9 +6159,11 @@ with ther colleagues and followers attend to their duties likewise.’
 [Thus ends Chapter XXXY, "The Duty of revenne collectors; spies under the guise of howse-holders, merchants, and ascetics,“ in Book I, * The Duties of Government Superintendents" of the ArthaSastra of Kautilya.
 End of the filty-sixth chapter from the beginniny.|
 
-CHAPTER XXXVL THe Dorr or a Crery Sureainresxprenr.
+CHAPTER XXXVL
+THe Dorr or a Crery Sureainresxprenr.
 
-Erkx the Collector-general, the Officer in charge of the Capital City (Nagaraka) shall look to the affairs. of the
+Erkx the Collector-general, the Officer in charge of the
+Capital City (Nagaraka) shall look to the affairs. of the
 
 capital,
 
@@ -5596,7 +6192,8 @@ Vintners, sellers of cooked fleah and cooked rice as well as prostitutes may all
 
 They (vintners, ete.) shall make a report of spendthrifts - and fool-hardy persons who engnge themselves in risky undertakings,
 
-Any physician who undertakes to treat in secret & patient suffering from ulcer or excess of unwholesome food or drink, a5 well as the master of the house (wherein such treatment 1¢ attempted) shall be innocent only when they (the physician and the master of the house) make a report of the same to either Gopa or Sthinika; otherwise both of them shall be equally juilty with the afferer,
+Any physician who undertakes to treat in secret & patient suffering from ulcer or excess of unwholesome food or drink, a5 well as the master of the house (wherein such treatment 1¢ attempted) shall be innocent only when they
+(the physician and the master of the house) make a report of the same to either Gopa or Sthinika; otherwise both of them shall be equally juilty with the afferer,
 
 - 4 Buddhist Mendicante,—Cory,
 
@@ -5628,7 +6225,8 @@ Masters of houses mpy carry on cooking operations outaide their houses,
 
 1A water tub snade of wood and kepg at the doce of wach honsn,—Com,
 
-© To cat off beans. —Com, To blow of amokt.—Cion,
+© To cat off beans. —Com,
+To blow of amokt.—Cion,
 
 Each houseowner shall ever be present (at night) at the door of his own honse,
 
@@ -5638,7 +6236,8 @@ Any house-owner who does not run to give his help in extingnishing the fire of w
 
 Whoever carelessly sets fire (to » house) shall be fined f4 papas: but he who intentionally sets fire (to m house) shall be thrown into fire’
 
-Whoever throws dirt in the strect shall be punished ‘with o fine of 4th of 4 pana; whoever causes mire or water to colleet in the streat shall be fined 4thof a pana; whoever commits the above offences in the king's road (nijamarga) shall be punished with double the above fines,
+Whoever throws dirt in the strect shall be punished
+‘with o fine of 4th of 4 pana; whoever causes mire or water to colleet in the streat shall be fined 4thof a pana; whoever commits the above offences in the king's road (nijamarga) shall be punished with double the above fines,
 
 Whoever extretes faeces in places of pilgrimage, reservoirs of water, temples, und royal buildings shall be punished with fines rising frm one pans gad upwards in the arder of the offences: but when such excretions wre due to the tise at medicine or to distase no punishment shill be imposed.
 Whoever throws inside the city the carcass of animals such ay o cat, dog, mangoose, and a snake shall be fined 3 panos; of animals such gs an a4s, 4 camel,a mole, and eattle shall be fined 6 punus; and human corpse shall be punished with a fine of 50 pagas.
@@ -5654,7 +6253,9 @@ When a dead body is interred or cremated beycnd the burial or cremation grounds,
 
 The interval between six ndlikaa (2% hours) after the 1g {#ll of night and six nilikas before the dawn shall ~~ be the period when a trumpet shall be sownded prohibiting the movement of the people.
 
-The trumput having been sounded, whoever moves mM ‘the vicinity of royal buildings during the first or the last yarn (S hours?) of the period shall be punisded witha fine of one paneiand a quarter; and during the middlamost yamas, with double the above fine; and whoever moves outside (the royal luildings or the fort) shall be punished with four times the above fine.
+The trumput having been sounded, whoever moves mM
+‘the vicinity of royal buildings during the first or the last yarn (S hours?) of the period shall be punisded witha fine of one paneiand a quarter; and during the middlamost yamas, with double the above fine; and whoever moves outside
+(the royal luildings or the fort) shall be punished with four times the above fine.
 
 Whoever is arrested in suspicions places or as the porpétrator of a criminal act shal) be examined.
 
@@ -5670,7 +6271,8 @@ When a watchman has carnal connection with a slave woman, he shall be punished w
 
 a Seen cr he ghar She af aren pet wud or ip witness dramatic perform.
 
-ances apprered o 2 Such as dtemalowe of [eutivities —Com,
+ances apprered o
+2 Such as dtemalowe of [eutivities —Com,
 
 186
 
@@ -5690,7 +6292,10 @@ Once in 4 day ar once im five nights, jails may he
 
 Whenever a new country is conquered, when an heir apparent is installed on the throne, or when a prince is born to the king, prisoners are weunally set free”
 
-(‘Thus ends Chapter XXXVI, “the Duty of a City Superintendent“ in Book I, “the Duties af Government SBuperimitendents,” of the ArthnAstra of Kautilva: End of the filty-seventh chapter from the beginning.
+(‘Thus ends Chapter XXXVI, “the Duty of a City
+Superintendent“ in Book I, “the Duties af Government
+SBuperimitendents,” of the ArthnAstra of Kautilva: End of
+the filty-seventh chapter from the beginning.
 
 With this enils the Second Book“ the Duties of Governnient Superintendents " of the Arthwiistra of Kautilya,
 
@@ -5706,7 +6311,8 @@ Drereewrsation oF Fons OF AGREEMENT; DETERMIN AS. rox oF LeGa, Drsevrus.
 
 ike the cities of singrahoane,’ dreonamukha,* und sthinlva,*
 
-and at plioes where districts meot, three members ory uni baa band with Sucred Law (diarmasthas’) snd three Hinmter of tho king (amAtvas) whall carry on the admiistration of justice.
+and at plioes where districts meot, three members ory uni baa band with Sucred Law (diarmasthas’) snd three
+Hinmter of tho king (amAtvas) whall carry on the admiistration of justice.
 
 (Pata and Torelid Tranactiona,)
 
@@ -5719,7 +6325,8 @@ But agreements entered int) within the hearing of others, a4 well as bhose nit o
 ua i, See Chap. [, ‘Book IL.
 | Ph i were callert clueriate in: unrcinnt direwee ; ee Milne ® aniont faw,
 Th.
-oe linheepeb aml Ratvasane Nt a: apie 2 Al. ae . FA die angie neg nde ja called first anuirpemeyt; rope miei
+oe linheepeb aml Ratvasane
+Nt a: apie 2 Al. ae . FA die angie neg nde ja called first anuirpemeyt; rope miei
 
 rant Oskar] hat bizheas nisertos
 Bo pata the ident 9d from te 1.00 pase ie
@@ -5743,7 +6350,9 @@ Ayreementa entered into by menters of any associ tion among theawelves shall be 
 
 Such agreements (ie, these entered inte in seclusion, etc.) except as detailed above shall he veil.
 
-So also agreements enteyed into by dependent or imatuthorived peranns, mich aa o lInther's mother, a son, o fathey having & son, wi onteist brother, the youngest lirother of a fumily of tndivided interests, « wife having Wer husband or son, a slave, m hired labourer, any person who is too yore or too old to carry on business, a convict (abhisasta), » cripple, or an afflicted person, shall nor he valid. ‘But it would be otherwise if he wore authorised!
+So also agreements enteyed into by dependent or imatuthorived peranns, mich aa o lInther's mother, a son, o fathey having & son, wi onteist brother, the youngest lirother of a fumily of tndivided interests, « wife having
+Wer husband or son, a slave, m hired labourer, any person who is too yore or too old to carry on business, a convict
+(abhisasta), » cripple, or an afflicted person, shall nor he valid. ‘But it would be otherwise if he wore authorised!
 
 Even agreetpents entered inte by an muthorived person shall be void if he was at the time (of making the ngreetents) tinder provocation, mixiety, or intoxication, or i he was a himatic or i hannted person,
 
@@ -5759,7 +6368,8 @@ f=
 
 Abed AT lath
 
-Buteuch agreemoants ix areentered into in person by any von with others of his own community in suitable place and Lime are valid provided the cirrounstances, the nature, the description, and the qualities of thy case pre credible.
+Buteuch agreemoants ix areentered into in person by any von with others of his own community in suitable place and
+Lime are valid provided the cirrounstances, the nature, the description, and the qualities of thy case pre credible.
 
 Sucli agreements with the exception of orders (Adean= aries a bill of exchange) und livpothecwtions mine De
 
@@ -5787,11 +6397,15 @@ auch order wk ian required by the cua, These ktntenjents shall then be thoroughl
 
 (The offence of Parokta,\
 
-Lenving out the question at ismie, vither of the parties takes resort to anther; lite previcriie statement is not conaistont with fis subaenient ane lie insitts un the norusnity af considering the: opinion of i third persati, thenigh it! is not worthy, of any siioh comiideration; heaving commenced to wnewer the qquention at iaque, fe hirealos AF at onee, even theiajyh he da ordered. to contin! : he Introd pees questions Gther than thos «pecified by himself; he withdraws ‘his own shitement; he does not sceept whut his ower wittesses have deposed to; and he holds secret conyoraation with his Withee where lw oleht tot to die wo,
+Lenving out the question at ismie, vither of the parties takes resort to anther; lite previcriie statement is not conaistont with fis subaenient ane lie insitts un the norusnity af considering the: opinion of i third persati, thenigh it! is not worthy, of any siioh comiideration; heaving commenced to wnewer the qquention at iaque, fe hirealos AF at onee, even theiajyh he da ordered. to contin! : he Introd pees questions
+Gther than thos «pecified by himself; he withdraws ‘his own shitement; he does not sceept whut his ower wittesses have deposed to; and he holds secret conyoraation with his
+Withee where lw oleht tot to die wo,
 
-Thes: constitute the affenee of Purokta (Panisinent far Parukta,)
+Thes: constitute the affenee of Purokta
+(Panisinent far Parukta,)
 
-Fine for pmroktn i five times the amount (parckte-Handa, paochabandab *
+Fine for pmroktn i five times the amount (parckte-
+Handa, paochabandab *
 
 init omomancd te acawar- the - gupeit at ieeue, | he takes 5
 ater arin a ee here No: i,
@@ -5808,7 +6422,8 @@ _ Weve for witnesses (porushabliitih) elit! cover gth of the amount (stingy). Pr
 
 (Counternuits.)
 
-In chaos other than diel, robbery, as well as disputes aimeny meréhunts or tende-yuilds, the defendant whall filo nw counteicase igainst the plaintiff, Nor can there be a ‘oointercase for the defendant.”
+In chaos other than diel, robbery, as well as disputes aimeny meréhunts or tende-yuilds, the defendant whall filo nw counteicase igainst the plaintiff, Nor can there be a
+‘oointercase for the defendant.”
 
 (Adjournments.)
 
@@ -5823,7 +6438,8 @@ TH three qilinientifl fiutlid tir prcwe) Tie cums, Tee chro) Civdigaay) be
 
 \ Soe Fiont-mete on ' Fanchatendtie aud diasahendhin> Chapter ST snd XT
 
-eV. 90907 8. 1. 4,3, ON, Pp ii ib; Sts § Vor « return of eth
+eV. 90907 8. 1. 4,3,
+ON, Pp ii ib; Sts § Vor « return of eth
 
 “7
 
@@ -5858,7 +6474,8 @@ sacred law (Dharma), evidence tvyavahira), history (#ametha) and edicts of ents 
 sucred law or between evidence und sacred law, then the whtter shall be settled in accordance with sacred law.
 
 | poseages herr os at the onl of wach chapter are in eluke-Lorn.
-ere cued eith an eateriok iin the tratsabatiits ecxcigsh is “M.'3,
+ere cued eith an eateriok iin the tratsabatiits ecxcigsh is
+“M.'3,
 
 ve
 ® An truth fie
@@ -5949,14 +6566,18 @@ a
 
 M4 KAUTILYA'A
 
-she hall ab one receive both of them together with jolerest (un thete value) I! she de disirobs of a second miurringe (kutummbskdera), dhe alwll be yiverr un the octasion of hew rimerniiee (nivemkile') whatever either her father-in-law of her hitsband or beth hid given to bier’ The tone at which worsen can retiarry aball be oxpluined in connection with tie subject of jong sojourn of husbands.
+she hall ab one receive both of them together with jolerest
+(un thete value) I! she de disirobs of a second miurringe
+(kutummbskdera), dhe alwll be yiverr un the octasion of hew rimerniiee (nivemkile') whatever either her father-in-law of her hitsband or beth hid given to bier’ The tone at which worsen can retiarry aball be oxpluined in connection with tie subject of jong sojourn of husbands.
 
 [ha witow inairres any man other thay of her father in-lew's selwtion (ivasurapratilomyenanividhta), she shall fenifelt whatever had been given * te her by ler father-in-}aw
 arid ler leusbarncd, |
 
-"The kinemen (ents of » women eholl returm te her whatever property of her own she had placed im-their cusbady, Whoo jostly takes @ woman ioder his protection wlll! waytially protech her propert’, No wont shull mtc-Heed inher athiempt to establish her tithe: to the property of ~ her hnsbad.
+"The kinemen (ents of » women eholl returm te her whatever property of her own she had placed im-their cusbady, Whoo jostly takes @ woman ioder his protection wlll! waytially protech her propert’, No wont shull mtc-
+Heed inher athiempt to establish her tithe: to the property of ~ her hnsbad.
 
-If whe Hyves a pide fife. abe tay enjoy it (dhwrinli-Kid Bhpajiia).” No wham with « «on ar sons shall be at liberty to nuke {ree we of hor own property (atridinis): fiw that property of ters her sone whol) reveive.
+If whe Hyves a pide fife. abe tay enjoy it (dhwrinli-
+Kid Bhpajiia).” No wham with « «on ar sons shall be at liberty to nuke {ree we of hor own property (atridinis): fiw that property of ters her sone whol) reveive.
 
 if o wom attempt to take possession of her aw
 
@@ -5998,20 +6619,28 @@ for women wre created for thenake af sine Lf many or all of them are at the eume
 
 ie déstroms of huving sons, she may lie with mon siflering
 from wench disease, |
-"Tin hushand vither is of bud character or is long gone 154 abroad ir hing beeome @ traitor by hin king or ta lilly ty endanger the life of his wife or dws fallen fromm his caste ur has lost virility, be tay be abandoned by his wife Thus ends Chapter 1, “"I'he Duty of Marriage, the Pryuperty of a Worn, aod Compensation for Hernacrige,” m Book U0“ Coocernmg Law," of the Arthudistim of Kantilyn, End of the fitty-ninth chapter from the begining]
+"Tin hushand vither is of bud character or is long gone 154 abroad ir hing beeome @ traitor by hin king or ta lilly ty endanger the life of his wife or dws fallen fromm his caste ur has lost virility, be tay be abandoned by his wife
+Thus ends Chapter 1, “"I'he Duty of Marriage, the
+Pryuperty of a Worn, aod Compensation for Hernacrige,” m Book U0“ Coocernmg Law," of the Arthudistim of Kantilyn, End of the fitty-ninth chapter from the begining]
 
 CHAPTRE Ib
 
 Tre oery or 4 Wire; Maixtewasce of 4° Won:
-Civnty vo Wouex; Exurry werwiein Husbawn ast) Wr: 4 Wire's Teansanesstox; Hen Kinp-HESS TO ANCTHE: AN}! FORBIDDEN . TRANSACTIONS:
+Civnty vo Wouex; Exurry werwiein Husbawn
+ast) Wr: 4 Wire's Teansanesstox; Hen Kinp-
+HESS TO ANCTHE: AN}! FORBIDDEN . TRANSACTIONS:
 
 Woes, when twelve years old, attain their majority (praptavvavahim) und inen when sixteen yours old? If after attaining Unor majority, they prove disobedient to lawful wothorty (asnértishdyii), wonen whull be fined [5 panas and men, bwiee the anmunt,
 
 (| Mavitenauce of a noma.)
 
-A wotuan who has.a right to elaino nisaintennce for an untinedied perio af time shall be given a4 auch food and Hothing (yrisacehAdgna) a is nevesury for her or more than is Hockey in piopartion t0 the incime of the wainkenur (ya Udi potirreaasDiinppuiet wel pao vil* If the peril (far whieh such lings are to be given to hor) is Tawited, then a cer-Lilin iniount of muney fixed in proportion to the ineonie uf the maintainer shall ine riven to hor: 60 aleo if-slie hos aot been given her sulka, property,:and compensation (due to her for allowing her husband to remarry). If after parting with her bishand, she plawes herself under the protection of
+A wotuan who has.a right to elaino nisaintennce for an untinedied perio af time shall be given a4 auch food and
+Hothing (yrisacehAdgna) a is nevesury for her or more than is Hockey in piopartion t0 the incime of the wainkenur
+(ya Udi potirreaasDiinppuiet wel pao vil* If the peril (far whieh such lings are to be given to hor) is Tawited, then a cer-
+Lilin iniount of muney fixed in proportion to the ineonie uf the maintainer shall ine riven to hor: 60 aleo if-slie hos aot been given her sulka, property,:and compensation (due to her for allowing her husband to remarry). If after parting with her bishand, she plawes herself under the protection of
 
-PN Wt ti Vas. 17, Ta, —___- PML pay ty bce ks, 4, &
+PN Wt ti Vas. 17, Ta, —___-
+PML pay ty bce ks, 4, &
 
 ARTHASABTIVA 17
 
@@ -6021,11 +6650,13 @@ iCrualty to ieomen.)
 
 Women of refractive nature shill be tanght imannerk hy using such general expressions as’ ‘Thon, half naked; thou, fully naked; thou, cripple; hon, fatherless : thou, mothorless, (name vinngne nyange’ pitrke’ nintrke vinayne ityanirdesena vinoyagrahanam). Or three beats either
 
-155 with a bemboo-bark or with « rope or with the palo of thi hand may be gwen on her hips! Violation of the above. rules shall bo linble to half the panivhment levied for defamation and-crmiinal hurt. The sine kind of yomshment shall be meted out to:a worn who, moved with jealonay or hatred, shown cruelty to her husband, Panshinents for engnging in sports wt the door of, cr omande her hosband's bhonse shall be wedonlt with elaowhors, “Thine ormelty to women. m denit with.
+155 with a bemboo-bark or with « rope or with the palo of thi hand may be gwen on her hips! Violation of the above. rules shall bo linble to half the panivhment levied for defamation and-crmiinal hurt. The sine kind of yomshment shall be meted out to:a worn who, moved with jealonay or hatred, shown cruelty to her husband,
+Panshinents for engnging in sports wt the door of, cr omande her hosband's bhonse shall be wedonlt with elaowhors, “Thine ormelty to women. m denit with.
 
 (Cnty delween Aushand and wyfe.t
 
-A woman, who hates her lushand, who haa passed the peril of seven burie of ler menses, atl who loves ancther Hall immediately reborn to her husband both the enlowwent and jewellery she has received [rom him, und allow him to ie down with another worm. A man, hating his wile, alu!) allow lier to tke shelter in the lovee of ow mietidiennt woman, or of her lawful puardinns or of her iinennin If ® tin falaely accuses Ins wile of adultery with on of her or his kinsmen or with # #py—an necusalion which can only be proved by eyewitnesses (drishtilinge—or. falaaly accuses her of her intention to deprive him of her company, he-aball pay a fine of 12 panos, A women, boating hor husband, can not dissolve her marringe with him agnint hts will, Nor can & man digaolve nx marriage with hin wife against her will, Brut from mitual enmity, diroree may be obtained (puraspamin dveshdimokshah! {f & near, apprebending danger fron libs wife desiren divqrés
+A woman, who hates her lushand, who haa passed the peril of seven burie of ler menses, atl who loves ancther
+Hall immediately reborn to her husband both the enlowwent and jewellery she has received [rom him, und allow him to ie down with another worm. A man, hating his wile, alu!) allow lier to tke shelter in the lovee of ow mietidiennt woman, or of her lawful puardinns or of her iinennin If ® tin falaely accuses Ins wile of adultery with on of her or his kinsmen or with # #py—an necusalion which can only be proved by eyewitnesses (drishtilinge—or. falaaly accuses her of her intention to deprive him of her company, he-aball pay a fine of 12 panos, A women, boating hor husband, can not dissolve her marringe with him agnint hts will, Nor can & man digaolve nx marriage with hin wife against her will, Brut from mitual enmity, diroree may be obtained (puraspamin dveshdimokshah! {f & near, apprebending danger fron libs wife desiren divqrés
 
 ‘M3, 2m, aon
 
@@ -6038,7 +6669,11 @@ rags contracted in nccordunce with the custome if the first four kinds of marria
 
 (Treomsgreavion,)
 
-Af & wotnan onyapea levself jn amaréis aporta, or drinking in the fuew of ini order to the contrary, abe ahall i fined i) payne. She shall pay o fine of 0 pans for olny ont at diy time to sports or to ave i won dr spectacles, She chal! pay s fine of 12 panne if she poos ont to dee another nen or for sports.’ For the aame offencea conmtnitted iit might, the fines shall be doubled, If a woman nhdoote siother wien while the latter is asleep or under intoxiai-Lica (ruplunittia-praveajane), or if ahe drags her husband 4 far us the daar af the house, she shall iw fined 12 pen Tha woman leaves tier hone at-night, ako shall pay double the nbowe fine, Tf a man anda wot take signa to each other with « view 4) senstal enjoyment, or carry on seoret converantion (foe the same porpas), the woman shall pay a fine of 24 panes, and the man, double the amount A womin, holdiig oot her hair, the tie of her dress raund her loins, her tweth or hee iiaile, shall pay the first amercement, and it min, doing the anime, twiee the first iunercenent, For holding conversation in «auspicious places, whips may he substituted for fines. Tu the centre of tle villave, iawn ontcnste person (chandili) may whip gach women five times on vach of the sides of their body She may vet rid af being whipped by paying a pana for each whip (paniken va praharmn mokehayer), This transgression i deal with.
+Af & wotnan onyapea levself jn amaréis aporta, or drinking in the fuew of ini order to the contrary, abe ahall i fined i) payne. She shall pay o fine of 0 pans for olny ont at diy time to sports or to ave i won dr spectacles,
+She chal! pay s fine of 12 panne if she poos ont to dee another nen or for sports.’ For the aame offencea conmtnitted iit might, the fines shall be doubled, If a woman nhdoote siother wien while the latter is asleep or under intoxiai-
+Lica (ruplunittia-praveajane), or if ahe drags her husband 4 far us the daar af the house, she shall iw fined 12 pen
+Tha woman leaves tier hone at-night, ako shall pay double the nbowe fine, Tf a man anda wot take signa to each other with « view 4) senstal enjoyment, or carry on seoret converantion (foe the same porpas), the woman shall pay a fine of 24 panes, and the man, double the amount A womin, holdiig oot her hair, the tie of her dress raund her loins, her tweth or hee iiaile, shall pay the first amercement, and it min, doing the anime, twiee the first iunercenent,
+For holding conversation in «auspicious places, whips may he substituted for fines. Tu the centre of tle villave, iawn ontcnste person (chandili) may whip gach women five times on vach of the sides of their body She may vet rid af being whipped by paying a pana for each whip (paniken va praharmn mokehayer), This transgression i deal with.
 
 (Forbidden traneantions
 
@@ -6067,7 +6702,8 @@ chapter from the beginning. |
 
 CHATTER TY, -
 
-Vaoraxcy, KLorewesxt ann Suowr ann Loxe MMOULNMENTS,
+Vaoraxcy, KLorewesxt ann Suowr ann Loxe
+MMOULNMENTS,
 
 Tr under any other excuse than danger, n wonian pele ont of-her husband's house, she shall Ie flued (1 pugas. [Tf ale vets out sgainst the earder (of he hishand) to tie contrary,
 
@@ -6081,7 +6717,8 @@ a) AG ULAY A"
 
 beyond the surrounding hones (parigrihitigntdyam), she shal he fined 24 pannus, If tinder any other excuse than danger, she takes into her house the wile of another “ay ahe shall be fined 100 panns, But she will not be guilty if the entrance ia effected without her knowledge or agumet wr orders to the contrary.
 
-My teacher sayva:—With » view to avoid danger, it is no offence for women ki go ty any male person who tao kinaman of her hiikhund, or ie a tich and prosperous gen Hernan isukbiveathe), or is the head-man of the village or is one of her guardians (anvadhikula), or who belongs to the family of a mendicant woman, or to any one af her own kinninen, *
+My teacher sayva:—With » view to avoid danger, it is no offence for women ki go ty any male person who tao kinaman of her hiikhund, or ie a tich and prosperous gen
+Hernan isukbiveathe), or is the head-man of the village or is one of her guardians (anvadhikula), or who belongs to the family of a mendicant woman, or to any one af her own kinninen, *
 
 But haotlya questions:—How is it possible for gol women: fHidhvijann) to know at least this net that’ the family of her own Kinsmen. consiting of a number of males is good? It is no.offence for women ta go to the houses of kinemen ander the arcumatunces of death, disease, calnniy-
 
@@ -6089,15 +6726,19 @@ But haotlya questions:—How is it possible for gol women: fHidhvijann) to know 
 
 (Klopement or Criminal Renderroies,'
 
-Hi leaving her husband's house, a woman goes be another village,:she shall not only pay mw fine of 12 hut alse forfeit her andowment and jewels (ethipyabl a nalopascha), ff tinder any other exense than receiving her subsistence or pilgrimage (bharmaAdinatitingamanibhyimanyatra), &. Woman goes to any other place even in com pany with po associable ian, she ahall not only poy 9 fine of 24 panas, but also Joke al) Kinds of social privileges (sarvadhurmalopiseha)! But the mun who allows euch a wos to accompany hin in his jonrnéy khall be punished with the first aniereement, Uf bath of then lita and.
+Hi leaving her husband's house, a woman goes be another village,:she shall not only pay mw fine of 12 hut alse forfeit her andowment and jewels (ethipyabl a nalopascha), ff tinder any other exense than receiving her subsistence or pilgrimage (bharmaAdinatitingamanibhyimanyatra), &. Woman goes to any other place even in com pany with po associable ian, she ahall not only poy 9 fine of 24 panas, but also Joke al) Kinds of social privileges
+(sarvadhurmalopiseha)! But the mun who allows euch a wos to accompany hin in his jonrnéy khall be punished with the first aniereement, Uf bath of then lita and.
 
 b Paresars. 10, 95-90.
 
-won) have similar ideals in fife (imtyndrevusoh) and are of sinful life (pipiyasoh), each of them shall be punished with the middle-most amercement. Uf he whom a worn accompnnios iti her journey ic her near relitive, he shall nit be putished. ff a relative allows & wonter, to accor: pany him, thongh he is forbidden, he shall be punished with milf the above fine jmiddlenost amercament). 1 on « rond,ar in the middle of a forest, Gr in any other concenled acts a worl falls inte the company of any other nA, or if, with & view to enjoyinent, she Mecompanics & Aus ciaua “ie forbidden man, #lie shall be puilty of elopement (ntingrahanimn vidyat). Iti mo offence for women to fall into the company of actors, pluyers, singers, fishermen, liunters, lhordamen, vintners, or peraiax of any other kind whi usually trovel with their wornen. If min tikes o worn with him on das journey, though forbidden todo a0, or if i woman xecompanies nh inan though she is) forbidden to do so, half of the above fines shal! be meted out to them, Thus elopement is dealt with,
+won) have similar ideals in fife (imtyndrevusoh) and are of sinful life (pipiyasoh), each of them shall be punished with the middle-most amercement. Uf he whom a worn accompnnios iti her journey ic her near relitive, he shall nit be putished. ff a relative allows & wonter, to accor: pany him, thongh he is forbidden, he shall be punished with milf the above fine jmiddlenost amercament). 1 on « rond,ar in the middle of a forest, Gr in any other concenled acts a worl falls inte the company of any other nA, or if, with & view to enjoyinent, she Mecompanics & Aus ciaua “ie forbidden man, #lie shall be puilty of elopement
+(ntingrahanimn vidyat). Iti mo offence for women to fall into the company of actors, pluyers, singers, fishermen, liunters, lhordamen, vintners, or peraiax of any other kind whi usually trovel with their wornen. If min tikes o worn with him on das journey, though forbidden todo a0, or if i woman xecompanies nh inan though she is) forbidden to do so, half of the above fines shal! be meted out to them,
+Thus elopement is dealt with,
 
 (ite-marriage of icomen.)
 
-Wives whe belong to Sod, Vuisya, Aeahatriya o¢ Brihina caste, and who have not given birth to aktldven ahiuld wait 18 lope wa uw vear for then husbands who have vone abrotd for a short time: but if they ore such as linve wiven birth to children, they should wait for their absent linebonds for more than a year. ITfthey are provided with tmiaintennnce, they shonld wait for twice the period of time just mentioned. Tf they are not so provided with, their well-to-do enatis should maintain chuatad either for four or eign years. Then the gniitis should leave them to murry
+Wives whe belong to Sod, Vuisya, Aeahatriya o¢
+Brihina caste, and who have not given birth to aktldven ahiuld wait 18 lope wa uw vear for then husbands who have vone abrotd for a short time: but if they ore such as linve wiven birth to children, they should wait for their absent linebonds for more than a year. ITfthey are provided with tmiaintennnce, they shonld wait for twice the period of time just mentioned. Tf they are not so provided with, their well-to-do enatis should maintain chuatad either for four or eign years. Then the gniitis should leave them to murry
 
 r inking whut had been presented to them om the ooca-
 
@@ -6124,10 +6765,14 @@ wmypt thereof (varpatascha puragitd nA‘pavidans labheta).
 
 If the wife of an absent hushand lacks maintenance and 165- deserted by well-to-do gnitis, she tay remarry one whom she likes and whois in « position to Taaintain her and relieve her misery.
 
-A voung wife (kamiAirl) who is wedded im accordance with the custome of the firat four kinde of marriage (dhartmivivihat), ind whose husbind has gone abroad-and is heard of shall wait for tom for the period of seven menses (aaptatirthanyakinkshets), provided she hus not pobliely announced his name: bot ahe ahnoll wait for him W year im case of her having announced the name of her absent hms.
-Ino who i heard of. In the case of a hiosband whw js gone abroad but who is not heard of, his wife shall wait for the period of five nietnes, but if the abaent) husband is not heard of, his wife ahall wait for hin for the period of ten troneee. In the esse of a hosband whi is gon abroad atid is not heard of, his wife shall, if she has received only i part of éulka from him, wait for him for the period of three’ menses: but if he is beard of, she ehall wait for hit for the period of seven menses. A young wile who hus received the whole amount of sulka shall wait for the period of five menses for her ahbaent hushand who is not heard of: bot if he Is heard of, she aholl wait for him for the periad of ten menses, Thon with the permission of judges (dhwrmmsthairvisrishté), she miey niarry one whom she likes > for neglect of intercourse with wife after her monthly nblistines is, in the opinion of Kaurilya, a violation of one’s inky (tirthoparodhe hi dharmavadha iti Kantilyah),
+A voung wife (kamiAirl) who is wedded im accordance with the custome of the firat four kinde of marriage (dhartmivivihat), ind whose husbind has gone abroad-and is heard of shall wait for tom for the period of seven menses
+(aaptatirthanyakinkshets), provided she hus not pobliely announced his name: bot ahe ahnoll wait for him W year im case of her having announced the name of her absent hms.
+Ino who i heard of. In the case of a hiosband whw js gone abroad but who is not heard of, his wife shall wait for the period of five nietnes, but if the abaent) husband is not heard of, his wife ahall wait for hin for the period of ten troneee. In the esse of a hosband whi is gon abroad atid is not heard of, his wife shall, if she has received only i part of éulka from him, wait for him for the period of three’ menses: but if he is beard of, she ehall wait for hit for the period of seven menses. A young wile who hus received the whole amount of sulka shall wait for the period of five menses for her ahbaent hushand who is not heard of: bot if he Is heard of, she aholl wait for him for the periad of ten menses, Thon with the permission of judges (dhwrmmsthairvisrishté), she miey niarry one whom she likes > for neglect of intercourse with wife after her monthly nblistines is, in the opinion of Kaurilya, a violation of one’s inky
+(tirthoparodhe hi dharmavadha iti Kantilyah),
 
-In the case of hushands who have long pone abrenil (dicghapravAsinah), who have beeaine ascetics, ar who have heen dead, their wives, having oo jeanne, shall wart for then for the perinx of saven menses; tit if they have piven birth to children, they shall wait foro year, Then (adel of these women) nay marty the brother of her hosbanud., Tf there are o number of brothers tu her lost ligatnad, salve shall marry such o one of them as is next in age Wo her former lishand, ane Ga in virtue wid 18 capable olf prrotenting her, or one whio is the youngest und erie If
+In the case of hushands who have long pone abrenil
+(dicghapravAsinah), who have beeaine ascetics, ar who have heen dead, their wives, having oo jeanne, shall wart for then for the perinx of saven menses; tit if they have piven birth to children, they shall wait foro year, Then (adel of these women) nay marty the brother of her hosbanud.,
+Tf there are o number of brothers tu her lost ligatnad, salve shall marry such o one of them as is next in age Wo her former lishand, ane Ga in virtue wid 18 capable olf prrotenting her, or one whio is the youngest und erie If
 there wre oo brothers to her lest hnsband, she may |
 one who belongs to the same yotra ne Hae: hosband'’s or 1 relative. But if there are many such persona as can he
 
@@ -6137,9 +6782,14 @@ selected in marritiee, ahe shall choose one who  & nearer relation of her dost h
 
 Tf awoman violates the ubove rule by remarrving one who is not a Kinsman (dAyvasa) of her hushand, then the woman and the min who remarry each other, those that have given hwr in remoerriage und those who have given thelr consent tt shall all be linlile to the punishment for olypemnent,
 
-{Thus ends Chapter TV,“ Vagrancy ; Elopement; wand Short and Long Sojaurnments,” in the section Concernmg Marriage in Book 10, “ Concerning Law” of the Arthas tra, of Koutilyn, End of the Sectian Cancerning Marriage, End of the sixty-first chapter from the beginning]
+{Thus ends Chapter TV,“ Vagrancy ; Elopement; wand
+Short and Long Sojaurnments,” in the section Concernmg
+Marriage in Book 10, “ Concerning Law” of the Arthas
+tra, of Koutilyn, End of the Sectian Cancerning Marriage,
+End of the sixty-first chapter from the beginning]
 
-QHAPTER VY, Division oF INSHERITANCE..
+QHAPTER VY,
+Division oF INSHERITANCE..
 
 Sie whose fnthers and mothers or ancestors ure alive can-
 
@@ -6147,20 +6797,26 @@ Sie whose fnthers and mothers or ancestors ure alive can-
 
 Selfaeqoired. property al any of the sons with the excéption of that kind of property which is sarned by means if parental property is not divisible* Sons or grandsons til the fourth wenerstion from the first parent shall also hive prescribed shares (uméabhijah) im that property whieli is nequired hy means of their undivided ‘ancestral property; for the line (pindah) as faras the fourth generatio is uninterrupted (aviehchhinnal), But those whose line or genealogy from the first ancestor is interrupted ivichohinmnapindah, v«., those who are subsequent to the fourth generation), shall have equal divisions.” ‘Those who lave been living together shall redivide their property
 
-i Coumere S100 tT-10s Vi NT, SO) MPT. Gat 18) 18-17. ‘uM. Ww, Th Ds 4 [arvela.
+i Coumere S100 tT-10s Vi NT, SO) MPT. Gat 18) 18-17.
+‘uM. Ww,
+Th Ds
+4 [arvela.
 Oo, *
 
 204 RAUTILYA'S
 
-whether they had already divided their tincestral property lefore of they hid received no adeh property at all Of Rona, Sy who brings the aricestral property to mw prosperous ition lial) aleo liave a share Wot the profit! a if a mun hes no mole jssne, hie own brothers, er per-
+whether they had already divided their tincestral property lefore of they hid received no adeh property at all Of
+Rona, Sy who brings the aricestral property to mw prosperous ition lial) aleo liave a share Wot the profit! a if a mun hes no mole jssne, hie own brothers, er per-
 
 acne who have been Hving with him, (suha jtvine va), shall take possession of his movable property idravynm) 5 and his daughters, (born of suarriages other than le first four), shall have his Pomovable property Wiktham), It one hes aos, they phall have the property ; if ine Was only) daughters hewn of such marriage ae in contracted in nocord= ance with the oustona of any of the first four kinds of marriage, they shall linve the property ; it there are neither sone nor such daughters. the dead man's father, if living,
 ehiall inwe ti: if he, too, in not alive, the deni| ae
-hwothers and the sons of his brothers alll have its" if there are many fatherless brothers, all of them shall divide it; and each of the many sons of soch brether shall have one share dur to hia-father (piturekamaméun); if the brothers (soturya) are the sons of many fathers, they shall divide it ae fron their fathers,
+hwothers and the sons of his brothers alll have its" if there are many fatherless brothers, all of them shall divide it; and each of the many sons of soch brether shall have one share dur to hia-father (piturekamaméun); if the brothers
+(soturya) are the sons of many fathers, they shall divide it ae fron their fathers,
 
 ra dend mins father, brother, and brother's eons,
 
-ding ones shall depend on the preceding ones if Sekar 6 (for their shares): hkewise the youngest or the oldest
+ding ones shall depend on the preceding ones if
+Sekar 6 (for their shares): hkewise the youngest or the oldest
 
 claiming his own share.
 
@@ -6174,7 +6830,8 @@ reason any Of the sansof lieshare” Father beng dead, the elder sons aball show
 
 Division of mbheritance shall be mado when all the inheritors have attained. their ninjurity, If it is nade befare, the minare shall have their abares, ft free cif alt ‘leita.
 
-‘ ‘fhe Munidh Ma readle 4 sett." \ haw shdbes a OM. 0, Wo: Vea 17, 0.
+‘ ‘fhe Munidh Ma readle 4 sett." \ haw shdbes a
+OM. 0, Wo: Vea 17, 0.
 
 * Ma, 1; NB, i abe Dera: V1, 4) 92 PD,
 
@@ -6182,14 +6839,21 @@ Division of mbheritance shall be mado when all the inheritors have attained. the
 
 1M. @, 108,
 
-‘These aharee of the tuinore shull be pliced in the safe cuatody of the relatives af their mothers, or uf age) gentlemen al the village, (il they attain their majority. The same rule shut!) hold_good in the case of those who hive gone abroad, Unirowrriel brothers shall also be paid a& neudh murringe cost as is equal to that incurred! in the murriage: of married] bvethers  (sannivishtesaiumuwasnnivishtobhyo ‘imivedinikam dadyuh)," Daugliters, boo, (immiirried) abil! lw paid adequate dowry (pridinikum), payable to them on
+‘These aharee of the tuinore shull be pliced in the safe cuatody of the relatives af their mothers, or uf age) gentlemen al the village, (il they attain their majority. The same rule shut!) hold_good in the case of those who hive gone abroad, Unirowrriel brothers shall also be paid a& neudh murringe cost as is equal to that incurred! in the murriage: of married] bvethers  (sannivishtesaiumuwasnnivishtobhyo
+‘imivedinikam dadyuh)," Daugliters, boo, (immiirried) abil! lw paid adequate dowry (pridinikum), payable to them on
 the occaaiim of their timrringes” |
 
 ‘Both assets and finbilities shall be equally divided."
 
-My teachor soye that poor people (nishkinchanah) wha!) oquilly distritmte tiuong theinselves even the miad-Vessela (iilapaitrati).
+My teachor soye that poor people (nishkinchanah) wha!) oquilly distritmte tiuong theinselves even the miad-
+Vessela (iilapaitrati).
 
-In the opinion of Kautilya, it ih unnecessary to kay so (chhulnuwi); for as rule, division ie te be made of all that ia injesxistente, but of nothing that is mot in oxishenoe Having deelured before witnesses the amount nf property bomen to all (Mihnya) ne well uy the property conetitut-Ing additionil aliares (auié) of the brothers (in priority of thei birth), diviswn of inheritance shall be carried om Whitover ie ladiy-und nnequaily divided. ar is involved in decoption, concealment or seorct wequiition, shall be ce ‘ilivided."
+In the opinion of Kautilya, it ih unnecessary to kay so
+(chhulnuwi); for as rule, division ie te be made of all that ia injesxistente, but of nothing that is mot in oxishenoe
+Having deelured before witnesses the amount nf property bomen to all (Mihnya) ne well uy the property conetitut-
+Ing additionil aliares (auié) of the brothers (in priority of thei birth), diviswn of inheritance shall be carried om
+Whitover ie ladiy-und nnequaily divided. ar is involved in decoption, concealment or seorct wequiition, shall be ce
+‘ilivided."
 
 Peuperty for which mo elitient if found (Adavadakai) dhall gos to the king, except the property of a wommn, uf a dead man for whow no fimeral rites have been performed, or of i mgganily aun with the exception of tht of d Brihann learned in the Vedwe, ‘That (the property of the leariied’) shall be made ova to thote who are well-versed in the three Vedas,"
 
@@ -6215,13 +6879,17 @@ gg “Mine len, eto.) nod if their line is likely te becorne
 
 ‘extinct, their relatives tony beget sone for thom and give proportions! shares of inheritance to those sons.
 
-[The ends Chapter V, “Procedure of Portioning Inherilanew in fhe-section of “ Divivion of Inheritance” in Book Lil “Concerning law" of the Arthasistra of Kautiiva.
+[The ends Chapter V, “Procedure of Portioning Inheri-
+lanew in fhe-section of “ Divivion of Inheritance” in Book
+Lil “Concerning law" of the Arthasistra of Kautiiva.
 End of the sixty-second chapter from the beginning. |
 
 CHAPTER VL.
 SPHCIAL SHAHES IN TNHBHITASCE.
 
-Goats shall be the special shares of the eldest of eons, born af the sume mother, among Brahmins; horses among Kshotrivyas: cows among Vaisyae , and sheep among Shims, The blind of the same animals shull be the spoeml shares to the mniddle-tmost sons ; “aap of veriovated colin of the same aninimds shall be Uno spool shares to the youngest af sons, In the nbsenon of quadruped, the aldest aholl take on additional share of yyth of the whole property oxeepling precious stones; for by thie act alone, he will be tound m his duty to his ancestors,
+Goats shall be the special shares of the eldest of eons, born af the sume mother, among Brahmins; horses among
+Kshotrivyas: cows among Vaisyae , and sheep among
+Shims, The blind of the same animals shull be the spoeml shares to the mniddle-tmost sons ; “aap of veriovated colin of the same aninimds shall be Uno spool shares to the youngest af sons, In the nbsenon of quadruped, the aldest aholl take on additional share of yyth of the whole property oxeepling precious stones; for by thie act alone, he will be tound m his duty to his ancestors,
 
 The whove method it in secardanve with the rules observed LINO the followers of Usunas, *
 
@@ -6235,9 +6903,11 @@ tuother after her'death? At impotent eldest son shall have: only 4of the special
 The same role shall hold good with the middlemont 163 and youngest sons; of these two, ane who 1 endowed
 | with manliness (mismishopetah), dhull have half the
 special share ténally given to the eltest.
-With regard to song of many wives — (if sone of two wives of wham only ote woman has fou through ull. the necessary teligions cormmoniala, or th of whom have not, ae maidens, observed necessary religious rites, or one of whom has brought forth twine, it
+With regard to song of many wives —
+(if sone of two wives of wham only ote woman has fou through ull. the necessary teligions cormmoniala, or th of whom have not, ae maidens, observed necessary religious rites, or one of whom has brought forth twine, it
 is by birth that primogenitureship is decided,* |
-Shares in inheritance for auch sons as Sita, Migadha Vritya an) Rathakira shall depend on the abundance at paternal property ; the rest, ie. sons other than Sita, ete, of inferior birth, shall be dapendont, on the eldest for ther anbaistenee,' Dopandent sona shall have equal divisions.
+Shares in inheritance for auch sons as Sita, Migadha
+Vritya an) Rathakira shall depend on the abundance at paternal property ; the rest, ie. sons other than Sita, ete, of inferior birth, shall be dapendont, on the eldest for ther anbaistenee,' Dopandent sona shall have equal divisions.
 (Hf sons begotten by a Braéhman in the Tour castes, Line am of a Brhhnian woman shall fake foar shates ; the sun of a Kehatriys worms three shares ; the sori of a Vitieva worn two-shures, and the pon uf a Sidra wonuen one shure.
 
 The same rule shall hold good in the.case of Kehatriya and Vaidyu fithors beyetting sona in three or two castes in onder’,
@@ -6246,7 +6916,8 @@ An Abuntara son of 4 ralimen, ie. a aon bigattan by a Brahman on a woman of next
 
 | Vee. 17, Oy Barth, 2, A, ah,
 # hy. | eh
-‘Ap 2 bi, 0,4; M9, on 1 MEO, 108.
+‘Ap 2 bi, 0,4; M9, on
+1 MEO, 108.
 © VL IR
 
 208 HATHA A'S
@@ -6259,7 +6930,8 @@ teacher or sindént shall take the two shares.
 
 "(ron the wife of such a Brihoian shall a sagittis relative bewring the same fuoily oaine, or we mAbribunid tits relative of hia mother, beget i mitum! son Meshetriijel, onl this son inay take thint wealth.”
 
-[This ends Chapter V1.“ Special Shares of Inhevitunce™ in the section of“ Division of inheritance” in Bouk 11 “Concerning law” of the Arthaéistni of Kuntilva. Enil
+[This ends Chapter V1.“ Special Shares of Inhevitunce™ in the section of“ Division of inheritance” in Bouk 11
+“Concerning law” of the Arthaéistni of Kuntilva. Enil
 of the sixty-third chapter from the beginning, |
 
 CHAPTER YI
@@ -6278,36 +6950,46 @@ i Wii ate 24/0, 18; Vi.aR © M0, a; Se 1 Ah, ne.
 
 ARTHASASTHA (0)
 
-funoral libations to both, and take possession of the imniovable property (rikilm) of both of them; of the sare stating as the Kelretraja ia be who iW secretly begotter itt the honse of relatives and js miled addiuja, secretly bors; the pas cust off by his tutta! parents i» called wpaviddha and will belang to that wins whe perlorink teeeseary religinm cere inohiaiy te him: the son barn of o mide (IMfore wedlock) is eilled kaninn: the wu boyn af w woman miurried while caring t called suhodlia; the son ef Wo pemarried wollen 1 Wa havaretdien iscallied Juunarbhavn, A niitural sot mai clei vélutionship Loth with his father and bie fathers feitives lit a son born to woother mut con have relation: ship only with his adopter, Of the game etits na the intter is he who te wiven im adeption with water by both the futher nnd mother and is cutled datia: The son who, dither of hie own secord or following the mntention of him rolutives, offers himself to be- the son of another, ts called upagata. He who is appomted'' ns 9 son is onlled Keritales; and he who te purchased ts called krita."
+funoral libations to both, and take possession of the imniovable property (rikilm) of both of them; of the sare stating as the Kelretraja ia be who iW secretly begotter itt the honse of relatives and js miled addiuja, secretly bors; the pas cust off by his tutta! parents i» called wpaviddha and will belang to that wins whe perlorink teeeseary religinm cere inohiaiy te him: the son barn of o mide (IMfore wedlock) is eilled kaninn: the wu boyn af w woman miurried while caring t called suhodlia; the son ef Wo pemarried wollen
+1 Wa havaretdien iscallied Juunarbhavn, A niitural sot mai clei vélutionship Loth with his father and bie fathers feitives lit a son born to woother mut con have relation: ship only with his adopter, Of the game etits na the intter is he who te wiven im adeption with water by both the futher nnd mother and is cutled datia: The son who, dither of hie own secord or following the mntention of him rolutives, offers himself to be- the son of another, ts called upagata. He who is appomted'' ns 9 son is onlled Keritales; and he who te purchased ts called krita."
 
 On the birth of @ miter) son, suvartia sons shall have led of inheritarice while weaverne sore elinll have only food and dothing.”
 
-Sone begotten by Boihimans ot Kshetrivas on women of nest lower caste janantardpotrah) are called) savarqas; bat on women of costes lower by two yrades are called nenvarnis (Of such asavarin wma), the don begotten bya Brhman on a Vaisya worn is eailled Armhaahtiny on Sfidrw woman fx called NixhAda or Pirasavn, The son lepotien by « Kshatriya en a Sddé, woman knows wij Uera;! the son Begotten by a Viuisya on o Shdrn winhan is
+Sone begotten by Boihimans ot Kshetrivas on women of nest lower caste janantardpotrah) are called) savarqas; bat on women of costes lower by two yrades are called nenvarnis (Of such asavarin wma), the don begotten bya
+Brhman on a Vaisya worn is eailled Armhaahtiny on
+Sfidrw woman fx called NixhAda or Pirasavn, The son lepotien by « Kshatriya en a Sddé, woman knows wij
+Uera;! the son Begotten by a Viuisya on o Shdrn winhan is
 
-qag BY Other isn a Bidm, Sons begotten by inmm of “ impure life of any uf the four castes on women of jower castes next to their own are called’ Vrityas: The above tends of wons are called aouloma, gona begotten by men uf highor on women of lower custes,
+qag BY Other isn a Bidm, Sons begotten by inmm of
+“ impure life of any uf the four castes on women of jower castes next to their own are called’ Vrityas: The above tends of wons are called aouloma, gona begotten by men uf highor on women of lower custes,
 
 Sons begotten by a Sddne ou wonen of higher castes are’
 
 Avyogava, Kshotta, and Chand(la; by a Vaisya, Magidha,
 'A nyikri . eh ira beek rol |, Munich Me
-' Fea top BA. 3, 008: Sf, 18,47; Handle. 4 4, 15 ¢ Naud O48 fiideolevels, = 89
+' Fea top BA. 3, 008: Sf, 18,47; Handle. 4 4, 15
+¢ Naud O48 fiideolevels, = 89
 
 ary RAUTILYA'A
 
 at) Vallehike; aul by « Kehetriva, Sita. Bot inen of the wanes; Sat and Magadim, cololirated jn the Parinas, ure quite different mend of gremter merit than either Brahtiene OT Kalitrives The obowe Kinde of wore are pimtilionit. sons. bigotten hy ten of loweriot wounen of higher castes, ind orfinkte on weeount of Kings violating wll dhariuas.
 
-The sin begotten by an Ugra ona Niahada wonuwn ia cullel kukkuts anil the same is called Polkassa, if begotten in the inwery ordi ‘The son beyotten by an Ambhushtha on & Vaidehaka women is named Vain: the same tn the reverse Order is called Kudiluyva An Ugru begets on a Vikhatla women as vaya, These aod other sors ure of mixed castes (Antillas)!
+The sin begotten by an Ugra ona Niahada wonuwn ia cullel kukkuts anil the same is called Polkassa, if begotten in the inwery ordi ‘The son beyotten by an Ambhushtha on & Vaidehaka women is named Vain: the same tn the reverse Order is called Kudiluyva An Ugru begets on a
+Vikhatla women as vaya, These aod other sors ure of mixed castes (Antillas)!
 
-A Vainva boccmes a HKathakara, dhiiriat- maker, by wofession. Members of this caste shell marry among themarlves, Both in enstams aod avocations they shall follow their ancestors, They may either ecome Shdras or Hiihiaee any other lower castes excepting Chandalaa.
+A Vainva boccmes a HKathakara, dhiiriat- maker, by wofession. Members of this caste shell marry among themarlves, Both in enstams aod avocations they shall follow their ancestors, They may either ecome Shdras or
+Hiihiaee any other lower castes excepting Chandalaa.
 
 The king who guides his subjects m ucoordance with tlie above rules will attain to heaven; otherwise he will) fall into the bell.
 
 Ofsprings of duivedl ceates (Antirdilas) gholl have equal divisions af inhoritanco*
 
 * Partition of inheritance shall be made in accordance
-with the customs prevalent im the country, custe, guild (sangha), or the village of the inheritors.
+with the customs prevalent im the country, custe, guild
+(sangha), or the village of the inheritors.
 
-(‘Vhus ends Chapter VI1" Distinction between Sons” in. the section of “Division of Inheritance" in Book HT" Concerning Law” of tho Arthuéistrn of Kaujilya. End of Divaion of Inheritance. End of the sixty-fonrth chapter
+(‘Vhus ends Chapter VI1" Distinction between Sons” in. the section of “Division of Inheritance" in Book HT" Concerning Law” of tho Arthuéistrn of Kaujilya. End of
+Divaion of Inheritance. End of the sixty-fonrth chapter
 from the begitniny. |
 
 | os 1 ME. 10; 2S, 17.0650. =o
@@ -6324,16 +7006,20 @@ Hotes, fields, gardens, bailding of any Kind (eethlinidbhih), lakes and tanky ar
 
 The fastening of the rool of nm house to the transverse tou by means of iron bolts 4 onalled sutu ikaryja-kilayasabandho' nugriham setuh). In cetiformity to the stability at the set, honses ehall be conetrnetel, Not encroaching wpon what belongs to cthern, new heties iaay iM cone strutted’
 
-Foundation (puto bandhal) shall) be 2 amtnie hy piudink = Except im the case of temporry strictures for the chtifinement of women far ten days, all permanent hoses ehall be provided with » dunghill (avaekarm), water ootiree Htsenbs, und a well (udapdnunm)’ Wiolwtian of thik cule shall be punished with the first anlercement,
+Foundation (puto bandhal) shall) be 2 amtnie hy piudink = Except im the case of temporry strictures for the chtifinement of women far ten days, all permanent hoses ehall be provided with » dunghill (avaekarm), water ootiree
+Htsenbs, und a well (udapdnunm)’ Wiolwtian of thik cule shall be punished with the first anlercement,
 
-The awue cule shall hold wood reyurding the necessity of éonatructing closets, pits und water courses dn festive (are
+The awue cule shall hold wood reyurding the necessity of éonatructing closets, pits und water courses dn festive
+(are
 
 From ouch jouse » water cource of sufficient slope mod & jd or 14 weatnis ongshall by so constructed that water diuall nither flow from it imu continnons line of fall from it
 finte the draw. . | | | ™
 
-“Violation of this rule-shall bo pumehed with m fine of Od paras.
+“Violation of this rule-shall bo pumehed with m fine of
+Od paras.
 
-Beginning with a peda or an drdtnl, an partment Saintes 4 bata by evans eluill imp ride for loeating the fine for worship (agnishtham), or a waterbatt, (udanjarau)" orn bakerani (romhanin), or # mortar (kottinin).,
+Beginning with a peda or an drdtnl, an partment
+Saintes 4 bata by evans eluill imp ride for loeating the fine for worship (agnishtham), or a waterbatt, (udanjarau)" orn bakerani (romhanin), or # mortar (kottinin).,
 
 OR. Uh, th :
 © Lhe err ' (anjars' section ta the wrrmuilitidam erithi " aiujary © sruse pf "a big water-tarts’ ta page 167, Upenmbedsssertes, Uuloutia
@@ -6349,7 +7035,8 @@ there sliall be no jiupodinwot inaide the house for opening
 187 ond or the othr of the folds of Oe oor, Th Lppor : story shall be provided with a‘small bat high winiow. LTf n (neighbouring) houw ie obstructed bv itp the window should be closed)" “The owners of houses mony constrict thar houses mm any other way they collectively like, but they shall avow wWindever is injurious, With a view to ward off the evil consequences of rainy the top of the roo! tvinalatraégchordhvami) shall be covered over with a broad tat, nat blowably by the wind, Neither shall the real be auch as will msily bend or break. Violation of this.
 Fido shall be puntshed with the firet amorcement, The sume punishment shall le meted ont for causing ainoyAneE by constricting dour or windows facing those of athors hovwses except when these Houser are separated bry the king's rim) on the high pool,
 
-it th. jit, whey, wiler-colrs, lndder, fomg= hill, or any uther parts of a house offer or conse annoyance to outsiders, or in any way obstrict the enjoyiwent of others, (hboganigrahe chu), or cause water to collect und thereby injure. the wall of a neighbouring hous, the owner shall be punished With » Ane of 12 payut, Tf thi annoyance is due ti tinoes un wring, the fine sll! be double the above.’ The water vores ur gutter shall offer (ree piseave for waters other
+it th. jit, whey, wiler-colrs, lndder, fomg= hill, or any uther parts of a house offer or conse annoyance to outsiders, or in any way obstrict the enjoyiwent of others, (hboganigrahe chu), or cause water to collect und thereby injure. the wall of a neighbouring hous, the owner shall be punished
+With » Ane of 12 payut, Tf thi annoyance is due ti tinoes un wring, the fine sll! be double the above.’ The water vores ur gutter shall offer (ree piseave for waters other
 wise the fine aball be 12 pangs | an
 
 The sane fine (12 panne) shall be meted aut not only iin tenant who, though asked to evacunte, resides in the hotive, bat alao to the owner who forces wot 4 renter who hae paid his rent (fro his house), unless the renter is invaly ed in such acts as defummntion, theft, robbery, wbdpetion,
@@ -6361,15 +7048,18 @@ ARTHASASTRA. J
 
 or enjoyment with u fale title, He who volumtarily ovacuntes n house shall pay the balance of the annual rent,
 
-Tf any one of 4 party does not tky part in the construction of a building which is intended for the common view of all the nerbers af that purty or if any one obstructs anobher member of a pnurtw in icin use of any part of wich a building, he shall be fined 12 panes  Simiiarly if Ay ond mare anothers enjoyment of sich a Frttilctiieg, tue aliall lw) fined double they above:
+Tf any one of 4 party does not tky part in the construction of a building which is intended for the common view of all the nerbers af that purty or if any one obstructs anobher member of a pnurtw in icin use of any part of wich a building, he shall be fined 12 panes  Simiiarly if
+Ay ond mare anothers enjoyment of sich a Frttilctiieg, tue aliall lw) fined double they above:
 
-"With the ean) Lion nf private room nnd parlours, (angatin) all other open parts of hoitseh aswell ha apartvents where fre ia ever kindled for worship orn mortar 15 situnted sliall be thrown open for common te.
+"With the ean) Lion nf private room nnd parlours,
+(angatin) all other open parts of hoitseh aswell ha apartvents where fre ia ever kindled for worship orn mortar 15 situnted sliall be thrown open for common te.
 
 (Thos ends Chapter VET, “‘Houw-building ™ in the seotion of “ Buildings" in Book LU, Coneerning Tinw © of the Arthatistra, of Kaupllya End of the sixty-fifth chuypitar from the Seieutied
 
 CHAPTER TX.
 
-Sacn or Bin wos, Borxnany Dircres, DerTenwiva-Tiox ne Borxpaites, Axt MISCRLLANgors HixDUANUVES.
+Sacn or Bin wos, Borxnany Dircres, DerTenwiva-
+Tiox ne Borxpaites, Axt MISCRLLANgors HixDUANUVES.
 
 iticn persons among kinamnen or neighbours shall in Buc: 468 cession go forthe purchase of land and other haldings. Nelghbxae of good faniily, forty in number
 
@@ -6386,9 +7076,11 @@ if the property ia other than buildings, ete, (vAstu), the fine for the above of
 
 (Houndary digputes,)
 
-In. all disputes regarding the boundary between any two Villages, neighlonr or elders of five or ten villages 1 Spies dete dagagrimi wi) shall investigate the case on the evidence to be finished from natnral or artificial boundary omrke.’
+In. all disputes regarding the boundary between any two Villages, neighlonr or elders of five or ten villages
+1 Spies dete dagagrimi wi) shall investigate the case on the evidence to be finished from natnral or artificial boundary omrke.’
 
-Elders nmony cultivators ond herdenen, or ontsidors who linve had the ex periabc of foriner possession in the place, Or one Or Lainy persons (nol) persomilly mequainted with the boundary-macks under dispute shall first describe the boundary marks, und then, Weaning pnueual dress (vipariteveshiah), shull lead the people {to the place)? H the boundary tuarks just desenhed are not found, » fine of 1,000 puoas alall be imposed (on the misleading or guilty person), Mf, tiowevor, they mmve at the exact spot,: the party who have either sneronched wpoti the boundary or
+Elders nmony cultivators ond herdenen, or ontsidors who linve had the ex periabc of foriner possession in the place, Or one Or Lainy persons (nol) persomilly mequainted with the boundary-macks under dispute shall first describe the boundary marks, und then, Weaning pnueual dress
+(vipariteveshiah), shull lead the people {to the place)? H the boundary tuarks just desenhed are not found, » fine of 1,000 puoas alall be imposed (on the misleading or guilty person), Mf, tiowevor, they mmve at the exact spot,: the party who have either sneronched wpoti the boundary or
 
 ave destroys! the bowndary-miurks aha) be similarly punished”
 
@@ -6403,7 +7095,8 @@ Disputes concerning fields ahall he decided hy the elders. off the neighbourhood
 id, 4, Ha
 
 1.0) Loo, bl) No it, io.
-'T.2) LS, 1h ‘oa, ae
+'T.2) LS, 1h
+‘oa, ae
 
 i Mt, A, 5a,
 
@@ -6414,10 +7107,12 @@ Encroachment upon boundaries shall be punished with the first:amercement, Destro
 
 (Miscellaneous hindrances.
 
-‘All kinds of dixpates shall depend for ther sottlonent on the evidence to be furnished by neiglibours.” Of pasture lands, field» (keddra), flower gardens, a threshing-floor (chala), houses, and stables of harses (vilhiunwhkoshthn), hindrune to any aifle coming first in order shall he remved in preference to the one or more coming later In. the series.
+‘All kinds of dixpates shall depend for ther sottlonent on the evidence to be furnished by neiglibours.” Of pasture lands, field» (keddra), flower gardens, a threshing-floor
+(chala), houses, and stables of harses (vilhiunwhkoshthn), hindrune to any aifle coming first in order shall he remved in preference to the one or more coming later In. the series.
 With the exception of people in forest of Brihrmuns and of Soma-plants, tamples. and pees of yacrifiee and pilgrmage, Any pecan cnusing, while soaking nse of a by-path to go to tanks, rivers, or fields, damage to the seeds sown in the fielie of others, shall pay a9 much cotmpenkation ty thw sufferers a8 18 equivmlent bin the Aunanamgte.
 
-Tf the owner of any one of the following, ver. wat-Ids, parks, or any kinds uf buildings, eauses damage to
+Tf the owner of any one of the following, ver. wat-
+Ids, parks, or any kinds uf buildings, eauses damage to
 
 ‘-¥. a, 106.
 48, 11,12
@@ -6438,7 +7133,8 @@ The nator! flow of water from w higher to a lower tank ahatl not be stoppel unle
 In tho ease of construction of nuw works, sieh ne tithks, lakes, ete, uixee (en the landa below anch tunks) shall le venntted for five years (panchavirshikall parihirah).
 For repairing: neglected or ruined works of similar nitire, tnxes shall be remitted forfour years. For mmproving or oxtending water-works, taxes shal) by remitted for three years. In the cose of pequiring anch newly started works
 
-Ky Tarte or purchase, tuxes on the lands below such works shall be remitted fortwo years. Tf unonltivated tracts: are: puired (for cultivation) by mortgage, purchase or in any other wi), remission of taxes uhall be for two years, Oat af crops grown by irrigation by theans of wind power oF bullocks (vAtapravartimaniniinihandhayatena) * OF below tatiks, in fields, jorks, flower gardens, or in any other way, so tinch of the produce as woulll not entail hardehip cn the cultivators tay he piven to the Goverument. Persons, who etiltivate the lunds below tanks, e@e., of others at 4 stipalated price (prakmya), or for antiaal rent (avalraya), or foy certain noinjber of chures of the crops grown (bhagn) or persona who wre permitted Lo enjoy sich lands fre af rent of any kind, shall koep the tanks, obe., im good roymir: otherwiai they ahill he punished with a fini ol double the los.
+Ky Tarte or purchase, tuxes on the lands below such works shall be remitted fortwo years. Tf unonltivated tracts: are: puired (for cultivation) by mortgage, purchase or in any other wi), remission of taxes uhall be for two years,
+Oat af crops grown by irrigation by theans of wind power oF bullocks (vAtapravartimaniniinihandhayatena) * OF below tatiks, in fields, jorks, flower gardens, or in any other way, so tinch of the produce as woulll not entail hardehip cn the cultivators tay he piven to the Goverument. Persons, who etiltivate the lunds below tanks, e@e., of others at 4 stipalated price (prakmya), or for antiaal rent (avalraya), or foy certain noinjber of chures of the crops grown (bhagn) or persona who wre permitted Lo enjoy sich lands fre af rent of any kind, shall koep the tanks, obe., im good roymir: otherwiai they ahill he punished with a fini ol double the los.
 
 tN, Lo.
 ® ‘The Mupich Mn. reeds “Xedinikeniilieyeieun,’ dammiug « river.
@@ -6463,7 +7159,8 @@ punished with the middlemost amercement, Those who are witnesses to such transac
 
 (Blocking the roads.)
 
-Forme of roads and paths have been dealt with in connection with the construction of forts, (First Chapter, Book I):
+Forme of roads and paths have been dealt with in connection with the construction of forts, (First Chapter,
+Book I):
 
 Obstruction to roads for inferior beasts or men shall be punished with o fine of 12 payas; to roads for superior beasts 24 panne; to roads for olephants or to those leading to fields, 54 panas: to thoee leading to any hnildings or
 
@@ -6520,7 +7217,9 @@ Pasture Innds, plams, and forests may be availed of for prazing «ittle. ;
 
 For camely or buffaloes ntlowed to stray after grazing in pasture grounds, the fine shall be jth of 9 pana; for cowa, horses, or asses Ath of s pana; for inferior quadrupeds 7th of & pana; and for cattle found lying thereon after grazing, fines «hull be double the above; for cattle ever found ty. live in. the vicinity. of pasture grounds, the fines shall be four times the above
 
-Balls, fet ont in the name of the village deity (grdmadevavrishah), cows which have nob passed ten dave inside tho exolomire after calvmg, ar bulla or bollocks kept for crossing cows shall not be punished. Hf crops are eaten away by animals, the owner or owners of them shall, if proved guilty, be mae to pay twice as munch na the loss, ‘Persans driving their cuttle through » field without intimating the owner shall be fined 12 papas, Any person who allows his cattle to stray shall be fined 24 pangs; cowhords ‘doing the. same with the oattle undur thor care shall be fined half the above.” The aame punishmont shall be mated wut for letting cattle graze in Hower gariens. For breaking the fence of fields, the punishment shall be double the nhove, If guttle are allowed tostray and cat the grains stored \in houses, a threshing floor, or a court yard, ‘the owners of the cattle ahall pay adequate compensation. If heasta maintained in reserve-forests are found grazing in o
+Balls, fet ont in the name of the village deity (grdmadevavrishah), cows which have nob passed ten dave inside tho exolomire after calvmg, ar bulla or bollocks kept for crossing cows shall not be punished. Hf crops are eaten away by animals, the owner or owners of them shall, if proved guilty, be mae to pay twice as munch na the loss,
+‘Persans driving their cuttle through » field without intimating the owner shall be fined 12 papas, Any person who allows his cattle to stray shall be fined 24 pangs; cowhords
+‘doing the. same with the oattle undur thor care shall be fined half the above.” The aame punishmont shall be mated wut for letting cattle graze in Hower gariens. For breaking the fence of fields, the punishment shall be double the nhove, If guttle are allowed tostray and cat the grains stored \in houses, a threshing floor, or a court yard, ‘the owners of the cattle ahall pay adequate compensation. If heasta maintained in reserve-forests are found grazing in o
 
 _ field, they shall be brought to the notice of tine forest 173 officers and tho beasts shall be driven out without being hurt or killed, Stray cattle shall be driven out by
 1M. 5, 2,
@@ -6534,7 +7233,9 @@ linda, fields, and rouda is dealt with. |
 
 (Novi-performance of agreement)
 
-The fine levied on n cultivator who arriving ata village for work, does not work shall be taken by the village itself, He shall refund not only double the amount of the wages he received promising to work, but also double the value of food und drmk with which he hus been provided." If the work is one of sacrificial performance (prohavaneshn), then also he shall pay double the amount of the wnges. Any person who does not co-operate in the work of prepanttion for a puble show, shall, together with his family, forfeit his nght to enjoy the show (prekshA). If a man who has not co-operated in preparing for a public play or spectacle is found hearing or witnessing it under hiding, oF if any one refuses to give hid nid in a work beneficial to all, he shall be compelled to pay double the value of the aid due from tim, The order of any persen attempting to do a work beneficial to all «hall be cheved.” Disobedience in auch a case shall be punished with a fine of 12 patas, If others unitedly beat or hurt such) @ person a6 ordering, each of them shall pay double the anount of the fine wsuilly levied for auch offence.’ Lf among the above offenders ong ina Brihiman oro superior ton Brilluman, he: shall first be punished. If & Brihinian does not take part in the combined performance of any sacrifiwe of his village, he shall not be vicletod, but may be persuaded to pay a share.
+The fine levied on n cultivator who arriving ata village for work, does not work shall be taken by the village itself,
+He shall refund not only double the amount of the wages he received promising to work, but also double the value of food und drmk with which he hus been provided." If the work is one of sacrificial performance (prohavaneshn), then also he shall pay double the amount of the wnges. Any person who does not co-operate in the work of prepanttion for a puble show, shall, together with his family, forfeit his nght to enjoy the show (prekshA). If a man who has not co-operated in preparing for a public play or spectacle is found hearing or witnessing it under hiding, oF if any one refuses to give hid nid in a work beneficial to all, he shall be compelled to pay double the value of the aid due from tim, The order of any persen attempting to do a work beneficial to all «hall be cheved.” Disobedience in auch a case shall be punished with a fine of 12 patas,
+If others unitedly beat or hurt such) @ person a6 ordering, each of them shall pay double the anount of the fine wsuilly levied for auch offence.’ Lf among the above offenders ong ina Brihiman oro superior ton Brilluman, he: shall first be punished. If & Brihinian does not take part in the combined performance of any sacrifiwe of his village, he shall not be vicletod, but may be persuaded to pay a share.
 
 "The above rules shall also apply to non-performance of agreements ainony countries (desi), castes, families, and
 assemblies, ° |
@@ -6545,7 +7246,9 @@ ARTHASASTRA 221
 
 _ “Those who, with their united efforts construct on roads hmildings of any kind (setubandha) beneficial fo the whole country and who not only adorn their villages, but aleo keep watch on them shall be shown favourable concessions by the king.
 
-[Thue ends Chapter X ‘Destruction of pasture lands, fields. and roads;" in the section of wigs, 3 in Book TIT, ‘Concerning Law” of the Arthaddstra of Kautilya, end of ‘Buildings’; and of non-performance of wezreements.” End
+[Thue ends Chapter X ‘Destruction of pasture lands, fields. and roads;" in the section of wigs, 3 in Book TIT,
+‘Concerning Law” of the Arthaddstra of Kautilya, end of
+‘Buildings’; and of non-performance of wezreements.” End
 of the sixty-seventh chapter from the beginning. |
 
 CHAPTER Xl.
@@ -6554,7 +7257,8 @@ Reoovery oF Dents,
 
 AN interest of a pana and & quarter per month per
 474. Centis just. Five payne per manth per cent, is com
-mercial interest (Vyavabdriki), Ten panas per month per cont prevails among forests. Twenty panas per month percent prevails among pea-braders (gttoudrindn), Persons exceoding, or causing to exceed the above rate of interest ahall be punished with the first amercemient; and hearers of such transactions hall each poy hulf of the above The nature of the transactions between creditors and debtors, on which the welfare of the kingdom: depends, shall always be scrutinised.” Interest in. grains in seasons of good harvest shall not exceed more than. half when valued in money, Interest on stocks (prakshepa) shall be one-half of the profitand be regularly paid ae each year expires, If it is allowed to accumulate owing either to the intention or to the absence abroad (of the receiver or payer), the amount payable shall be equal to twice the share or principal (infilyadviguyah)," A person claiming interest when it is notdue, or representing 45 principal the total
+mercial interest (Vyavabdriki), Ten panas per month per cont prevails among forests. Twenty panas per month percent prevails among pea-braders (gttoudrindn), Persons exceoding, or causing to exceed the above rate of interest ahall be punished with the first amercemient; and hearers of such transactions hall each poy hulf of the above
+The nature of the transactions between creditors and debtors, on which the welfare of the kingdom: depends, shall always be scrutinised.” Interest in. grains in seasons of good harvest shall not exceed more than. half when valued in money, Interest on stocks (prakshepa) shall be one-half of the profitand be regularly paid ae each year expires, If it is allowed to accumulate owing either to the intention or to the absence abroad (of the receiver or payer), the amount payable shall be equal to twice the share or principal (infilyadviguyah)," A person claiming interest when it is notdue, or representing 45 principal the total
 
 iM. 6,1d0.192; V7, A.
 
@@ -6576,20 +7280,24 @@ Av-croilitor refusing to receive the payment of his debt shall pay w fine of 12 
 
 weitere atten
 
-Sons of o deceased debtor shall pay the with tnterest (kusidam). (In the absence of sons), Kmam dlaiming the share of the dead’ man or sureties. such as joint partners of the debt, (sahagrhimah pratibhnve va) shill pay the same." No other kind of suroty ts: valid (na pratibhavyamenyat): «inindt, as surety, is meficient (hdiiepritibhivynin ssiram surety of anvinor ib notstrong).
+Sons of o deceased debtor shall pay the with tnterest (kusidam). (In the absence of sons), Kmam dlaiming the share of the dead’ man or sureties. such as joint partners of the debt, (sahagrhimah pratibhnve va) shill pay the same." No other kind of suroty ts: valid
+(na pratibhavyamenyat): «inindt, as surety, is meficient
+(hdiiepritibhivynin ssiram surety of anvinor ib notstrong).
 A debt, the payment of which i not, limited by time oy place ov both (ienmkhyite-decakilam), shall be
 
 = paid by the eons, grandsons or any other heirs of the ad dubler. Any debt, the payment of which 1s not linit-
 
 ed by time or place or both and for which life, nurriage,
 
-or land is pledged, shall be borne by sons or grandsons. * (Regarding many debts against one,)
+or land is pledged, shall be borne by sons or grandsons. *
+(Regarding many debts against one,)
 
 Excepting the case of debtor going aliroud, no debtor
 
 shall simultaneously be sued for mare thin one debt by one
 
-cafe * linseed hs” ail Ponchebandha’ beodiw Le :
+cafe * linseed hs” ail Ponchebandha’ beodiw
+Le :
 # Vb 6, 27-20,
 ‘MS, Hee.
 
@@ -6601,7 +7309,9 @@ Debts contracted from each other by either a husband orwife, either ason or a fa
 
 Cultivators or government servante sball not becanght hold a debts while they are engaged in their duties ‘(or it work),
 
-her hushand, excepting im the case of herdsmen «ntl joimtultivators = (gopAlakardhaattikebhyah),* But o husband (may be canght tot the delit contracted bv his wife. Tf ita admitted that a man Hed the country without providing for the delit contracted by his wife, the highest amercemunt shall be meted out;' if not admitted, witnesses shall be depended wpe, (Witnesses!
+her hushand, excepting im the case of herdsmen «ntl joimtultivators = (gopAlakardhaattikebhyah),* But o husband
+(may be canght tot the delit contracted bv his wife. Tf ita admitted that a man Hed the country without providing for the delit contracted by his wife, the highest amercemunt shall be meted out;' if not admitted, witnesses shall be depended wpe,
+(Witnesses!
 
 lt is obligutary to produce three witresses who are reliable, honest and respected. At leust two witndskes weceptable to the purties wre nocesimry ; nevuy one witness i the case of debts, °
 
@@ -6625,8 +7335,10 @@ the paraphrase of 'Arthsaltike.
 
 TLC
 
-i7g one’s awn community.’ In dispute concerning ') wssanlt, theft, or abduction, persons other than wife's brothers, enemies, and ca-partners, can be witnesses, In sioret dealings, & single woman ora single man who his stealthily heard or seen them can Ir a witness, with the excep tion Of the king or wn ascetic," On the side of prosecution nuisters against servaits, pricaté or teachers against their divciplew, and parents agminst their sone can be witnesses:
-(nigrahayseikshyam kutyuh); Persons other than these way also be witnesses in criminal cases. Tf the above persona (tiaeters and servants, ete.) suc each) other (wiruspardbhivege), they shall be punished with the highest amercamont. Creditora guilty of parokta eliall poy @ fine of 10 times the amount (daéabandha) ;? but if tncapable te puy soanuch, they shall.ut least pay five times the amount sued for (panchabandham "); thos the section on witnesses in doalt with.
+i7g one’s awn community.’ In dispute concerning
+') wssanlt, theft, or abduction, persons other than wife's brothers, enemies, and ca-partners, can be witnesses, In sioret dealings, & single woman ora single man who his stealthily heard or seen them can Ir a witness, with the excep tion Of the king or wn ascetic," On the side of prosecution nuisters against servaits, pricaté or teachers against their divciplew, and parents agminst their sone can be witnesses:
+(nigrahayseikshyam kutyuh); Persons other than these way also be witnesses in criminal cases. Tf the above persona (tiaeters and servants, ete.) suc each) other
+(wiruspardbhivege), they shall be punished with the highest amercamont. Creditora guilty of parokta eliall poy @ fine of 10 times the amount (daéabandha) ;? but if tncapable te puy soanuch, they shall.ut least pay five times the amount sued for (panchabandham "); thos the section on witnesses in doalt with.
 
 (Taking oaths.)
 
@@ -6647,7 +7359,8 @@ AHTHASASTRA 295
 
 4 fine of 12 panus shall he levied. If they are thos found in the course of three fortnight», they shall pay the amount sued fov {abbiyogam diadval),!
 
-If witnesses differ, judgment may be giveti in accordinee with the statements of h majonty of jiure and respectable witnesses ;* or the mean of their statements nay be followed ; or the amoant under dispute inny be taken by the king. Lf witnesses give lestimony for 4 lens amount, the plaintiff shall pay « fine propottional to the incrensed ammmt: if they attest to & greater amount, the excess shall sti tothe king, In caves where the plaintiff proves Himself stupid, or where lad hearing (on the part inant nesses at the tine of the transaction) or bul writing in the vanse of difficulty, or where the debtor ix dowd, the evidence af withemes alone shall be depended on (eikehipratyayemeva aval),
+If witnesses differ, judgment may be giveti in accordinee with the statements of h majonty of jiure and respectable witnesses ;* or the mean of their statements nay be followed ; or the amoant under dispute inny be taken by the king. Lf witnesses give lestimony for 4 lens amount, the plaintiff shall pay « fine propottional to the incrensed ammmt: if they attest to & greater amount, the excess shall sti tothe king, In caves where the plaintiff proves
+Himself stupid, or where lad hearing (on the part inant nesses at the tine of the transaction) or bul writing in the vanse of difficulty, or where the debtor ix dowd, the evidence af withemes alone shall be depended on (eikehipratyayemeva aval),
 
 “ Only," say the followers of Usanas, “in thoa) cises
 
@@ -6667,10 +7380,12 @@ This rile dose not appease io Lie prement Maamenrill ; MB, 1D; ¥.2, 81 =
 
 226 EADTILYA's
 
-[Thus enda Chapter XI, * Recovery of debts’ in Book TL, * Concerning Law’ of the Arthudistry of Kautilyn Mind
+[Thus enda Chapter XI, * Recovery of debts’ in Book
+TL, * Concerning Law’ of the Arthudistry of Kautilyn Mind
 of the stxty-eighth chapter from the beginning. |
 
-CHAPTER XIL Cosecrnymd Deposres.
+CHAPTER XIL
+Cosecrnymd Deposres.
 
 Ti rules ameerting dobis shall also apply to deposits.
 W henover forte or country parts are destroyed by enonnies or wild tribes; whenever villages, merchants, or herds of eattlo are subjected to the inroads of invaders; whenover the kingdom itself, is destroyed; whenever extandive fires or floods bring about entire destractian of villages, or partly destroy immovable properties, movable ruperties having been rescued before; whenever the spread of fire or rush of floods is eo sudden that even movable pro-
@@ -6693,7 +7408,8 @@ The saie roles dhall hold pood in the case of plodges whenever they are lost. us
 
 A pledge, if productive, (¢. (4 usufictory orortgage), shu! never be Jost to the debtor (nidhissopakiragstied), nid shall any interist on the debt be churged;? but if onproductive (t, ¢, hypotheration), it muy be lost, and interest uf the debt shall accumulate. The pledyoe who dows not re-couvey the plodye whim the cobtor in rewdy for 1 alinill Te fined 12 paiua,*
 
-Inthe almence of the creditor or mediatar (jrayojakdsanniihinn), the anoant of the debt may he kept im) tie titebely af the elders of the villge end the debtor muy have the pledged property tedeemed ;* or with ite valoe fixed at the time and with no interest chargeable for the future, the plode may he left where itih ' Who there is any rise in the valiie of the pledge or when It ia apprthendid that ip may be depridintal or lost in the new fiture, the pledpow toy, with permission from the jidges lihirinustin, or on the ovidunce firnished by tho offeer in charge Of pledges (idhipilapratyave vi), well the pledge either in the presance of the detior or under the oeree ot experte who can
+Inthe almence of the creditor or mediatar (jrayojakdsanniihinn), the anoant of the debt may he kept im) tie titebely af the elders of the villge end the debtor muy have the pledged property tedeemed ;* or with ite valoe fixed at the time and with no interest chargeable for the future, the plode may he left where itih ' Who there is any rise in the valiie of the pledge or when It ia apprthendid that ip may be depridintal or lost in the new fiture, the pledpow toy, with permission from the jidges lihirinustin, or on the ovidunce firnished by tho offeer in charge Of pledges
+(idhipilapratyave vi), well the pledge either in the presance of the detior or under the oeree ot experte who can
 ane whether such apprehension 78 jiatitied |
 
 Ay inmmovable property, pledged and enjovalle with. be without labour (prayvasalihagvhih phalabliowye vA), ehull not be cause] to deteriorte In value while vielding. interest on the monwy lent, ind profit ou the expenses in-
@@ -6702,7 +7418,8 @@ The pledges who enjoys the pledje without permission
 
 179 Hall net dinly pay the get oft he durived [roi it, but dlse forfeit the debt.* “The rules regarding dap.
 
-wits altel hold good in other matters conmected with pledges, LProperty entrusted to another fjordetinery to a third person)
+wits altel hold good in other matters conmected with pledges,
+LProperty entrusted to another fjordetinery to a third person)
 
 The sume sules «hall apply t) orders (ides), and probetty aptenated for delivery to'p thin peru (anvadin)::
 
@@ -6728,7 +7445,8 @@ Vor the rest, the rules regarding deposit shall also hold good here
 
 LHarrowed wr hired properties.)
 
-Troperties cither borrowed (yichitakam) or hired (avakritakam) shall he returned as intact as they were when received, Tf owing to distance m time or place, or owing to some inherent defecta of the properties or to some unforeseen accidents, properties either borrowed or hired are lost or destroyed, they need not be made good. Tho rules regarding Moposits shall also apply here, *
+Troperties cither borrowed (yichitakam) or hired
+(avakritakam) shall he returned as intact as they were when received, Tf owing to distance m time or place, or owing to some inherent defecta of the properties or to some unforeseen accidents, properties either borrowed or hired are lost or destroyed, they need not be made good. Tho rules regarding Moposits shall also apply here, *
 
 (Hedi? gele.)
 
@@ -6748,7 +7466,9 @@ For the rest, the rnlow regarding (eporita shall apply here, Ttexpliins reteilaa
 
 (Sealed deposits,
 
-The roles Inid down concerning unsealed deposits (upanidhis) shall apply to sealed deposits also, A fonn hunding over a sealed dopesit to other than the real depositorshall be punished, Tn the case of a dopositary’s denial af having received uo deposit, the anteredent circimstances (pdevapadinam) of the dopesit und ithe charncter -and social plsition of) the depositor are the only evidences, Artimina (kAravah) are naturally of impure character, Ibis not at approved custom with them. to deposrt for some reli-
+The roles Inid down concerning unsealed deposits
+(upanidhis) shall apply to sealed deposits also, A fonn hunding over a sealed dopesit to other than the real depositorshall be punished, Tn the case of a dopositary’s denial af having received uo deposit, the anteredent circimstances
+(pdevapadinam) of the dopesit und ithe charncter -and social plsition of) the depositor are the only evidences, Artimina (kAravah) are naturally of impure character, Ibis not at approved custom with them. to deposrt for some reli-
 ible reason, |
 
 When a depositary denies having received a sealed deposit which was not, however, depostted for any reasonable eanse,* the i eae may Ohitiin secret permission (from the judges) to produce such witnesses as he might Inve atationed iider a wall (gfdhabhitti) while depositing.
@@ -6775,9 +7495,11 @@ e may oak for it, If the depositary dishonesty
 
 denies, he shall. not only be made to restore it, but be lidble to the punishment for theft,
 
-Ay recognising the wale deposit in the custody of Hin, any one i the depositor’s family inay probably wek not only far the deposit, ut also for information as te the wliereabouts of the depesitey. Lf the eustedian denies dither, he shall be tremted as before.
+Ay recognising the wale deposit in the custody of
+Hin, any one i the depositor’s family inay probably wek not only far the deposit, ut also for information as te the wliereabouts of the depesitey. Lf the eustedian denies dither, he shall be tremted as before.
 
- toall these cases, it 16 of first Tportance lo Tiquire How the praperty uniler dispute came i one's possession, what are the cirenniitinces itonnected with the variour iranketions Goncernitts the property and what ix the stutm of the plantif®’ in society us to wealth (orthaslertiyun),
+ toall these cases, it 16 of first Tportance lo Tiquire
+How the praperty uniler dispute came i one's possession, what are the cirenniitinces itonnected with the variour iranketions Goncernitts the property and what ix the stutm of the plantif®’ in society us to wealth (orthaslertiyun),
 
 The above rules shall also apply ti all kinds of trans. action between any two persons (mithassamuviyal.
 
@@ -6792,12 +7514,15 @@ Find af the sixty-ninth chapter from the beginning, |
 CHAPTER XII.
 ‘(RULES REGAMOING Staves sxp LAapornerns,
 
-‘Tre selling or mortgaging by kinsmen of the life of a Stdra whois not born slave, ond has not attamed majnrity, but is SRT a rage Agama he punished with a fine of 12 Dae ola Vaidya, 24 pms ; af i Kshutriya, St panes 5 nnd ole Brihinan, 48 pagans, If ns other than kinsmen do the same, they shall be Hable to. the three. aluercements and ¢apital punishment respectively: purchasers and abettors shall likewise be punished. It 44 no crime for
+‘Tre selling or mortgaging by kinsmen of the life of a
+Stdra whois not born slave, ond has not attamed majnrity, but is SRT a rage Agama he punished with a fine of 12
+Dae ola Vaidya, 24 pms ; af i Kshutriya, St panes 5 nnd ole Brihinan, 48 pagans, If ns other than kinsmen do the same, they shall be Hable to. the three. aluercements and ¢apital punishment respectively: purchasers and abettors shall likewise be punished. It 44 no crime for
 
 ANTHASASTHA a4}
 
 Miechehhas to ell or ooortgage the life of their awn aff; spring. Bit sever whallan Arya be subjected to sliasery.!
-Buteif inorder to tide over farnily troubles, bo find) money (a3 for fies or eourt ilowrees, or: Lo recover the (eontiseated) household unplements, the life of an Arya ts morigaged, they (hie kinemen) shall as soon possblir redeem. him. (from. bountiage); and more so if he ma youth orn adult capable of paving help,
+Buteif inorder to tide over farnily troubles, bo find) money
+(a3 for fies or eourt ilowrees, or: Lo recover the (eontiseated) household unplements, the life of an Arya ts morigaged, they (hie kinemen) shall as soon possblir redeem. him. (from. bountiage); and more so if he ma youth orn adult capable of paving help,
 
 Any pution whe has once voluntarily enslaved himsell shall, if guilty of an offenes (nishpotitah), bem slave for fife. *_, Similarly any persan whose life las been twice mortgaged by others shall, if guilty of an offence, he 4 slave for life, Both of these two sorts af men ehall, if they are ono found desirons to runaway to foreign countries, be aluves: for life.
 
@@ -6829,7 +7554,8 @@ fa wive whois lev than eight Years’ old and has no celitives, ou matter Whethe
 other way, |e employed in mean avocations againat lia will
 or ja soll Or mortenged in a foreign Jad ;* or if o pregnant female slave is sold or plodged without any proviwon for her cortinement, bie or her wiiater thall be punished with the first amercement The purchaser and nbettora shall likewise bo prnished-
 
-Failure to set aclave at Hherty on the receipt of 4 required amount of mnsom shall be punished with « fine of 12 pannus; puiting a slave under confinement for no season (fumrwhasehikarinat) shall likewise be punished.
+Failure to set aclave at Hherty on the receipt of 4 required amount of mnsom shall be punished with « fine of 12 pannus; puiting a slave under confinement for no season
+(fumrwhasehikarinat) shall likewise be punished.
 
 The property of a slave eal! pags into the hands of his kinsment in the absence of any kinsmen, bis master shall bake it.
 
@@ -6855,26 +7581,33 @@ Disputes regarding wages shall be decided on the atrength of evidences furnished
 
 Any m who, while he ie being carried AWK floods, an ie cought in’ a fire, or is in danger from Sich Z
 
-u ‘Kulyavana, Se eae 196.
+u ‘Kulyavana,
+Se eae 196.
 ® Virndithaneinn
 
 te? The words ‘dese! anil ' panel pe ye eae reno aty ee changed. Soo food motes, Tock If “Chaps. 1. Xi, X 27
 
 an4 KAUTILYA's:
 
-elephants or tigers: is resened on his promise to offar to hia rescuer not only the whole of his property, but also his sons, Wilo; and himself ps slaves, ahall pay only. as nouchi as will be fixed by experta: ‘This rale-shall apply to all cases Where help of any kind is rendered to the aftheted.
+elephants or tigers: is resened on his promise to offar to hia rescuer not only the whole of his property, but also his sons, Wilo; and himself ps slaves, ahall pay only. as nouchi as will be fixed by experta: ‘This rale-shall apply to all cases
+Where help of any kind is rendered to the aftheted.
 
 "A public womon shall surrender her person as agreed upon; but insistence on the observance ol ANY Bereenent
 which is ill-considered and improper shall not succeed, |
 
-Thos ends Chapler NTI, * Rules regarding slaves" in the section Of ‘ Rules regarding slaves’ and the ‘Right of Masters’ in the section of ‘Roles regarding Labourers ' in Book IT, * Concerning Law * of the Arthagiates uf Kautilvn,
+Thos ends Chapler NTI, * Rules regarding slaves" in
+the section Of ‘ Rules regarding slaves’ and the ‘Right of
+Masters’ in the section of ‘Roles regarding Labourers ' in
+Book IT, * Concerning Law * of the Arthagiates uf Kautilvn,
 Find of the aevontieth chapter front the beginning, |
 
 CHAPTER TV,
 
-HCLES REGARDING LAnoUHERS: AND (O-oOPRRATIVE DUSDRATARING.,
+HCLES REGARDING LAnoUHERS: AND (O-oOPRRATIVE
+DUSDRATARING.,
 
-A servant teglocting or unressonably putting off work for which be his received wages shall be fined 12 panas* and be canght-hold of til) the work ia done. He who it incdpable to turn out work, or is enpuged to dos inean job, or is suffering from disease, or is involved in eilanuti¢s shall be shown some concession or allgwed to get the work done hy # substitute, The loss ineurced by Lik masta or employer owing to auch delay shall be made gon by extra work, "
+A servant teglocting or unressonably putting off work for which be his received wages shall be fined 12 panas* and be canght-hold of til) the work ia done. He who it incdpable to turn out work, or is enpuged to dos inean job, or is suffering from disease, or is involved in eilanuti¢s shall be shown some concession or allgwed to get the work done hy # substitute, The loss ineurced by
+Lik masta or employer owing to auch delay shall be made gon by extra work, "
 
 An employer muy beat liberty to get the work done by gq (Another) provided there is no such adverse condition that the former shall not employ another servant to
 execute the work, nor shall the latter go elsewhere for worl,” |
@@ -6889,12 +7622,14 @@ ARTHASASTHA 245
 
 My preceptor holds that not taking work on the part ofan employer from lis eniployee when the latter iq ready, aliall Iu: regarded aa work done by the labourer
 
-But Kautilyn objects-to it; forowages are to be paid for work done, but not for work that is not done. If an Suplorer. having taused hie labourer to do a part of work,- will not cause him to do the rest for which the Intter mny cetluinly be ready, then alse the unfinished portion of the deratian of chanyes that have occurred in time and place or owing to bad workmanship of the labourer, the employer may not be pleased with what haaalrendy been turned out by the labourer. Also the workman may, if unrestrained, do more than agreed wpon and thereby catse Joss to the
+But Kautilyn objects-to it; forowages are to be paid for work done, but not for work that is not done. If an
+Suplorer. having taused hie labourer to do a part of work,- will not cause him to do the rest for which the Intter mny cetluinly be ready, then alse the unfinished portion of the deratian of chanyes that have occurred in time and place or owing to bad workmanship of the labourer, the employer may not be pleased with what haaalrendy been turned out by the labourer. Also the workman may, if unrestrained, do more than agreed wpon and thereby catse Joss to the
 employer," = |
 
 The same roles shall apply to guilds of workmen sanghabhritih,) *
 
-Guilds of wirkmen shall have a grice of seven nights over und above the period ayreed upon for fulfilling their engivenient, Beyond that time they shall find substitutes aod get the work completed. Without taking permission from their employer, they shall neither leave out anything undone nor carry away anything with them from the place of work. They shal! be fined 24 panns for taking away anything and [2 panas for leaving out anything unilond, Thus the Rules regarding labourers.
+Guilds of wirkmen shall have a grice of seven nights over und above the period ayreed upon for fulfilling their engivenient, Beyond that time they shall find substitutes aod get the work completed. Without taking permission from their employer, they shall neither leave out anything undone nor carry away anything with them from the place of work. They shal! be fined 24 panns for taking away anything and [2 panas for leaving out anything unilond,
+Thus the Rules regarding labourers.
 
 Guilds of workmen (eanghabhrith, workmen employed by Companies) as well as those who carry on any cooperative werk {sambhOya samutthAtarnh) «hall divide their carnings (vetanam=wages) either equally or ts agreéd apan among themscl yes,
 
@@ -6924,7 +7659,10 @@ Priests co-operating in w gacrifice shall divide their earnings either equally o
 mony of consecration, (hia claimant) shall get |th of the
 promised or prescribed present (dakshind); after the ceremony oconsecrating the purchase of Soma, 4th of the
 
-resent; after the ceremony colled Madhyamopasad: or Privargyodvisana, 4 of the present; " and after the ceremony ealled Maya, 4 of the ahare. If in tho sacrifice called Sutya, the sume thing happens after the ceremony called PrAtassavanan, ths, of the share shall be paid; after the ceremony called Madhyandinn, the present shall be paid in full; for by that time the payment of presents shall be over.
+resent; after the ceremony colled Madhyamopasad: or
+Privargyodvisana, 4 of the present; " and after the ceremony ealled Maya, 4 of the ahare. If in tho sacrifice called
+Sutya, the sume thing happens after the ceremony called
+PrAtassavanan, ths, of the share shall be paid; after the ceremony called Madhyandinn, the present shall be paid in full; for by that time the payment of presents shall be over.
 Tn every sacrifice except the ome called Brihaspatimvanna, ibis asual to pay preswite: The same rule shull apply te the presents payable in Aharganas, sacrifices so called,
 
 The surviving priests carrying the balance of the present or any other relatives of 2 dead priest shall perforny the funeral ceremony of the dead for ton days and nights, *
@@ -6949,9 +7687,11 @@ not kept the sacrificial fire, or to be w preceptor or ahe who
 
 hus already performed sacrifices, then the fines shall be 100, 1000, and 1000 panas respectively,
 
-*As itis carta that eacrifcul merite fall in valuowhen performed in company with w drunkard, the husband of a Stdra woman, a murderer of a Brihman, or one who has violated the chastify of the wife of his preceptor, 4 receiver of condemnable gifts, or is o thief, or one whose performance of sucrificia) acts is condemmable, it is oo offence to send out such a priest, *
+*As itis carta that eacrifcul merite fall in valuowhen performed in company with w drunkard, the husband of a
+Stdra woman, a murderer of a Brihman, or one who has violated the chastify of the wife of his preceptor, 4 receiver of condemnable gifts, or is o thief, or one whose performance of sucrificia) acts is condemmable, it is oo offence to send out such a priest, *
 
-(Thos ends Chapter XTY, ‘Rules regarding labourers, und Co-operative undertaking’ in the section of " Rules regurdiny sluyes and labourers," in Book IT], * Coneerning Law of the Arthadistra wf Kanutilva. Mnd of the seventy-
+(Thos ends Chapter XTY, ‘Rules regarding labourers, und Co-operative undertaking’ in the section of " Rules regurdiny sluyes and labourers," in Book IT], * Coneerning
+Law of the Arthadistra wf Kanutilva. Mnd of the seventy-
 first chapter from the heginning. |
 
 CHAPTER XY,
@@ -6985,7 +7725,8 @@ guilt of having Iain with another man has been afterwards oer is valid, Bot neve
 
 bridegroom cal pire churacter and high fiimily*, Any
 | owho hea given « girl in marriage without aninontiice
-ing her voilt of having lain with another shall not only be jiumished witha fine of Ub pauns, Fy aleo be made to return the sulka ond stridhanw,? =! jHraOn receiving “ gi im mu e withouk announcing: the blemishes of the
+ing her voilt of having lain with another shall not only be jiumished witha fine of Ub pauns, Fy aleo be made to return the sulka ond stridhanw,? =! jHraOn receiving
+“ gi im mu e withouk announcing: the blemishes of the
 
 bridegroom i inet only pay double the nbove fine, but alse ae the sulka and stridhans (he paid for the bride},*
 
@@ -7004,21 +7745,26 @@ Bale of bipeds and quadripeds as strong, healthy. ined clea though they ure eith
 "An asarmbily conveied for the purpose shall, in the qiatter of rescending salou Gr gifts, decide in such a way that ticither the giver nar the receiver shill he injured
 thereby. |
 
-(Thus ends Chapter XT, ' Rescission of purchase and sale’ in Book 10, * Concerning Law’ of the Arthadtaten of Keatitilya. End of the seventy-second Chapter from the be-
+(Thus ends Chapter XT, ' Rescission of purchase and sale’ in Book 10, * Concerning Law’ of the Arthadtaten of
+Keatitilya. End of the seventy-second Chapter from the be-
 ginning. | ;
 
 CHAPTER XVL
 
-Resturrion OF Gers, Sane wrriour OwnensHp ANT. ()WNEESHIN.
+Resturrion OF Gers, Sane wrriour OwnensHp
+ANT. ()WNEESHIN.
 
 Runes concerning recovery ol debts shall wl apply bo iag *eAtption of gifts, * Tovulid ifte shall be kept ho ~ the safe custody of same persons. Any parson who haa given as pift not only his whole property. his ena. and his wife, but also hin own life ehall bring the same for the consideration of rescissors,’ Gifts or chantable subscriptions to the wicked or for unworthy purposes, monotary help to such persons as are malevolent or cruel, and promise of woxual enjoyment to the unworthy eball bu so eettledt by resclesora that neither the giver the receiver éhall be injured thereby.
-Those who receive any kind of aid from Limil porsons, threatening them with loyal punisiunent, defimuation, or lies T ¥ Tiriheapati. Sion aN. 9) 6 en. 4d. © Beilimhpatt.
+Those who receive any kind of aid from Limil porsons, threatening them with loyal punisiunent, defimuation, or lies
+T ¥ Tiriheapati. Sion aN. 9) 6 en. 4d.
+© Beilimhpatt.
 
 240
 
 af money, shall be liable to the punishment for theft; and the persons who yield such aids:shell likewise be punished,
 
-Co-operntion in hurting 4 person, and showing a haughty attitude towards the king shall be punished with — the highent atercermnt No sen, or helr claiming & dew Hint’ property shall, against hie own will, pay the value of the bail borne by the dead man (pritibhAvvadanda), ‘the balance of any dowry (sulkaseslia), or the stakes uf pambling; oor shall he fultil the prowine of gifts wade by the dead main under the influence of liquor or love.' Thos resmiuption of gifts is dealt with.
+Co-operntion in hurting 4 person, and showing a haughty attitude towards the king shall be punished with — the highent atercermnt No sen, or helr claiming & dew
+Hint’ property shall, against hie own will, pay the value of the bail borne by the dead man (pritibhAvvadanda), ‘the balance of any dowry (sulkaseslia), or the stakes uf pambling; oor shall he fultil the prowine of gifts wade by the dead main under the influence of liquor or love.' Thos resmiuption of gifts is dealt with.
 
 (Sale without imenership.)
 
@@ -7046,11 +7792,13 @@ with the first ameroument, - |
 
 Stolen or lost articles-shall, om being detected, be: kopt in the toll-gate: If no clannant ts forthcoming within three fortnights, such articles shall be taken by the king,
 
-He who proved hia tith: to 4 lost or tolen Iiped shall pay 5 pana’ towards ransom (before taking poesesmor of jt), Likewise the mnsony fora singl-hoofed aniniml shall be 4 janas ; for scow or a buffalo, 2 panus, for menor quadrupeds
+He who proved hia tith: to 4 lost or tolen Iiped shall pay 5 pana’ towards ransom (before taking poesesmor of jt),
+Likewise the mnsony fora singl-hoofed aniniml shall be 4 janas ; for scow or a buffalo, 2 panus, for menor quadrupeds
 
 th of pana; ond for articles euch aa precions itones, uperior or inferior raw materinia, five per cent of their
 
-“Whatever of the property of his own subjects the. king brings buck from the forests and oountries of enemies, shall be hunded over to its owner, Whatever of the proparty of citizens robbed by thieves the king cannot recover, shall be made good from his own pocket.” 11 the king is unable to cocover wach things, he shall either allow any sell-clected person tevnevanngerktid to fetch them, or pay an equivalent ritikein to the sufferer, An adventurer may enjoy whatever the king graciously gives hink out of the booty Ne has plundered from an enemy's country, excepting the life ofan Arya and the property belonging to gods, Dréhimans or aseetics. “Thus asle without ownership ia dealt with.
+“Whatever of the property of his own subjects the. king brings buck from the forests and oountries of enemies, shall be hunded over to its owner, Whatever of the proparty of citizens robbed by thieves the king cannot recover, shall be made good from his own pocket.” 11 the king is unable to cocover wach things, he shall either allow any sell-clected person tevnevanngerktid to fetch them, or pay an equivalent ritikein to the sufferer, An adventurer may enjoy whatever the king graciously gives hink out of the booty Ne has plundered from an enemy's country, excepting the life ofan
+Arya and the property belonging to gods, Dréhimans or aseetics. “Thus asle without ownership ia dealt with.
 
 (Qrnershap.)
 
@@ -7063,12 +7811,16 @@ Buildings lefi for 20 years in the enjovment of others shall not be reclaimed.�
 
 242 EACTILYA'S
 
-191 buildings of others during the absence of the king by Kinsmen, priests, or herities shall nut gre them the right of pousession, The san shall obtain with regard Ki opan dopusita, plidyis, teensuretrove (nuhi), boondary, ar any property belonging to kings or pricste (srotrivas). * Ascetice and heretice shall, without disturbing each other, cesido ina ijurge aren, Anew comer shall, however, be provided with the space occupied by an old resident.
+191 buildings of others during the absence of the king by Kinsmen, priests, or herities shall nut gre them the right of pousession, The san shall obtain with regard
+Ki opan dopusita, plidyis, teensuretrove (nuhi), boondary, ar any property belonging to kings or pricste (srotrivas). *
+ Ascetice and heretice shall, without disturbing each other, cesido ina ijurge aren, Anew comer shall, however, be provided with the space occupied by an old resident.
 Tf net willing to do-eo, the old occupier shall be sent on bt.
 
 _ ‘The property.of bermits, (vinaprastha) ascetics (yati, or bachelors Seepage the Vedas (Brahmachin) shall on their denth be taken by their preceptors, disciples, their brethren (dharivabhalin), or cluss-inates in succession, *
 
-Whenever hermits, ele, have to pay any fines, they ney, i the name of the king, perform penance, oblution ty gis, fireworship, or the ritual called Mahakuchchhavar-Thana for is many fights ta the number of panas of their fines, Tho heretics (phuhandAh) who have neither poli nor yvold-coin shall similarly Observe their fasts except in the cnae Of defamation, theft, assault and abduction of woman, Under these circumstinoes, thew «hall bw eonrpelled te
+Whenever hermits, ele, have to pay any fines, they ney, i the name of the king, perform penance, oblution ty gis, fireworship, or the ritual called Mahakuchchhavar-
+Thana for is many fights ta the number of panas of their fines, Tho heretics (phuhandAh) who have neither poli nor yvold-coin shall similarly Observe their fasts except in the cnae Of defamation, theft, assault and abduction of woman,
+Under these circumstinoes, thew «hall bw eonrpelled te
 Bntegge, boreneny | | |
 
 The king shall, onder penalty of fines, forbid the wilful or apaees proceedings of pscrtica: for vice overwhelining righteousness will in the long run destrov the ruler himeelf,
@@ -7076,7 +7828,8 @@ The king shall, onder penalty of fines, forbid the wilful or apaees proceedings 
 [Thus ends Chapter XVI.‘ Resumption ol gifts, gale without ownership, and ownersinp " in Book IT *Conoerning Law’ of the Artheistra of Kautilya, End of the
 aeverity—third Chapter from the beginning. |
 
-CHAPTER XVIL_ Roreary:
+CHAPTER XVIL_
+Roreary:
 Suppers anid direct anjzure (6! person or property) is termed elma; frandilent or indirect suizure (mranvaye’
 pavyayanecha) is theft. * |
 
@@ -7087,7 +7840,8 @@ The school of Manu hold that the fine for the direct oq seizure ol preciouw ston
 Bat Kautilya holds that |t shall le proportional to the
 gravity of the crime,
 
-Th the case of such urticles of small value as flowers, fruits, vegetables; roots, turnips, cooked nes, ekins, bamlow, und pots (earthenware) the fine shall mnge from, i2to24 panas; for urticles of great value such ty inan (kAliyasa’, wood, roping materali,and Herls of minor quadrupeds, the fine shall range fram 24 to 45 panes; and for such urticles of stil] greater value ws copper, lrass, bronze, glass, ivery and vesvele, cle, it ball range from 448 ta) panis, ‘This fine is termed the first amercemeant,
+Th the case of such urticles of small value as flowers, fruits, vegetables; roots, turnips, cooked nes, ekins, bamlow, und pots (earthenware) the fine shall mnge from, i2to24 panas; for urticles of great value such ty inan
+(kAliyasa’, wood, roping materali,and Herls of minor quadrupeds, the fine shall range fram 24 to 45 panes; and for such urticles of stil] greater value ws copper, lrass, bronze, glass, ivery and vesvele, cle, it ball range from 448 ta) panis, ‘This fine is termed the first amercemeant,
 
 For the seizure of such os big quadrupeds, in, fields, héuses, gall, gold-ooins, fine fabrics, ete, the fine ahal range from 200-to 400) pone, which is termed the middlemish miuiercement,’
 
@@ -7100,7 +7854,8 @@ ireling to ecomit sihusa by promising "Tl shall pay thee iis munch gold ns thou 
 
 The school of Brihaapati are of opinion that if) with the promise ‘1 will poy thee this anonnt wf gold, an abettor causes another to comiunt Ahem, the former shall be qn
 
-iled to pay the promised amount of gold.and & fine, But Kautilya holds that if oy sbettor extonnumtes his crime by pleading anger, intoxivation or ba of pense (mohain), he shall be punished us desiibedl above. 1M. 6, 808; F.9,978) Mee, VL nee *¥o9, oan 0 ¥. 4, 3
+iled to pay the promised amount of gold.and & fine, But
+Kautilya holds that if oy sbettor extonnumtes his crime by pleading anger, intoxivation or ba of pense (mohain), he shall be punished us desiibedl above. 1M. 6, 808; F.9,978) Mee, VL nee *¥o9, oan 0 ¥. 4, 3
 
 2d RAUTILYA'S
 
@@ -7160,7 +7915,8 @@ ond of a lower caste, fines imposed shall decrease from 2 pas, n
 
 Contemptuous expressions such as “an bad Brihman’, ghiifl-aleo be punished as wbove.
 
-The same rules shall apply to calimnies regarding arming (érata), the profession of buffoons (vigj!vana), artisans, or musicians, and relating to nationalities ench ps Prijwmaka,* Gindhiira, ete.
+The same rules shall apply to calimnies regarding arming (érata), the profession of buffoons (vigj!vana), artisans, or musicians, and relating to nationalities ench ps
+Prijwmaka,* Gindhiira, ete.
 
 (Intimidation.|
 
@@ -7173,7 +7929,9 @@ If person capable to do harm pnd undur the influence of enmity intimidates anoth
 ‘Defamation «af one’s own nation or village shall ie ws with the first amercement; that of one's own
 
 1M. 12. 10,
-"¥; 2, 206 "The Mimich Ma, reucte * Fricke,’ ‘¥. 9 208, ta.
+"¥; 2, 206
+"The Mimich Ma, reucte * Fricke,’
+‘¥. 9 208, ta.
 
 246 KAUTIEVA'?
 
@@ -7202,7 +7960,8 @@ If the aatoe offence is committed on persons of pape rior rank, the fines shill 
 
 ff the offence is due ty carelessness, intoxicmtion, He lege of wense, the fines shall be halved!,
 
-For eatohiny hold of « mon by his legs, olotheid, hands, dr hare, fines ringing above Nx was Shall bie Srey Squoeesing, rounding with iris. thresting, dragging, by sitting over the body of another person shall bo poniehe with the first amercement,
+For eatohiny hold of « mon by his legs, olotheid, hands, dr hare, fines ringing above Nx was Shall bie Srey
+Squoeesing, rounding with iris. thresting, dragging, by sitting over the body of another person shall bo poniehe with the first amercement,
 
 Running away after inaking # person fall, shall be panished » wit th half of the ahove fines.
 
@@ -7215,9 +7974,11 @@ TT. 8 oi,a
 
 ARTHASASTHA 247
 
-_ What timb of x Sten with which ihe. strikes on Briiman shall be cut off."
+_ What timb of x Sten with which ihe. strikes on
+Briiman shall be cut off."
 
-For striking compensation is to be pat anid half of the fines levied for touching. This rule shall also apply to Chandalus and other profane persons (comanting the same offence), Striking with the hand shall be punished
+For striking compensation is to be pat anid half of the fines levied for touching. This rule shall also apply to
+Chandalus and other profane persons (comanting the same offence), Striking with the hand shall be punished
 
 with fines below 8 pauas, with the Jog twice as much as the
 
@@ -7233,7 +7994,9 @@ Beating a person almost to death, thongh without eanmig blood, breaking the hand
 
 196 wounding the eve; or hurting so a& fo impede eating,
 
-: speaking, or any other bodily movements sliall mot only be punished with the middlemost amercement, tut alsn be made liable to the payment (to the sufferer) of quch cottipensHlion Aa is Tincrwary te chire him," If time or place does not permt the immedinte wrrest of an offender, he wiall be dealt with as desaribed m Book IV, treatin of the measures to suppress the wicked
+: speaking, or any other bodily movements sliall mot only be punished with the middlemost amercement, tut alsn be made liable to the payment (to the sufferer) of quch cottipensHlion Aa is Tincrwary te chire him,"
+If time or place does not permt the immedinte wrrest of an offender, he wiall be dealt with as desaribed m Book
+IV, treatin of the measures to suppress the wicked
 
 CMs, 270s hate elas
 
@@ -7285,7 +8048,8 @@ For causing pain with sticks, ote., to minor quadrisoneor two panos shall be lev
 
 For cutting off the tender sprouts of fruit-trees, flower-trees or shady trees in the parks near a city, » fine of 6 pauts shall be inspesed; for cutting off the minor trunches-of the same troes, 12 papas; and for entting off the big bronches, 24 panos shall bo levied, Cutting off the trunks of the watae shall be punished with thie first anierde went; and felling the same shall be punished with the middle-most amercement.
 
-In the case of plante which bear flowers, fruits, or ‘provide shade, half of the above fines shall be levied.
+In the case of plante which bear flowers, fruits, or
+‘provide shade, half of the above fines shall be levied.
 
 The same fines shall be levied in the cuse of trees that have grown in places of pilgrimage, foreats of hermits, or cremation or burid!l grounds,
 
@@ -7295,12 +8059,14 @@ ar observed (chaitvealvAlakshiteshocha,) or trees which are pore in. the king’
 
 eta
 
-[Thue ends Chapter XIX, “Assanit’” in Book TIT “Concerning law" of the Arthosistm of Kautilva. Find
+[Thue ends Chapter XIX, “Assanit’” in Book TIT
+“Concerning law" of the Arthosistm of Kautilva. Find
 of thy seventy-sixth chapter from the beginning. |
 
 CHAPTER XX,
 
-GAMULING AND WETTING AND Mis(RLLANEOUE OFFENCES, Witt « view to find ont spies or thieves, the Superin
+GAMULING AND WETTING AND Mis(RLLANEOUE OFFENCES,
+Witt « view to find ont spies or thieves, the Superin
 
 tendent of gambling shall, under the penalty of a fine of 12 panes if played elsewhere, centralise gambling.*
 
@@ -7314,11 +8080,13 @@ My preceptor Is of opinion that in complaints regarding ss se pana dhl) he pants
 
 F But Kantilya objects to it: for if the punishment for the vanquished were to he doubled, none would complain to. the king. Yet gumblers aro naturally. fnlae players, .
 
-The Superimtendents of gambling shall, therefore, be honest nnd supply dice at the rate of n kikany of hire per pair. Substitution by treks of hand of dice other than thus supplied shall be punished with a fine of 12: pags, A false player eball not only be ponished with the first amercemeont and fines levinble for thett and deceipt, hut alep be male to forfeit the stakes he has won.
+The Superimtendents of gambling shall, therefore, be honest nnd supply dice at the rate of n kikany of hire per pair. Substitution by treks of hand of dice other than thus supplied shall be punished with a fine of 12: pags,
+A false player eball not only be ponished with the first amercemeont and fines levinble for thett and deceipt, hut alep be male to forfeit the stakes he has won.
 
 The Superintendent shall tako not only 5 per cent of the ‘stukea won lw every winner, and the hire peyote ‘fee supplying dice-and other acecesories of diceplay. but aleo the fea chargeable for supplying water and accommodation, bowides the charge for license,
 
-He can at the same tine curry on the transactions of sale or mortgage of things, [Hf he dows not forbid tricks of ‘hand and other deceitful practices, he ahall be ponished with twiee the pmount of the fine (levied from the decettfal
+He can at the same tine curry on the transactions of sale or mortgage of things, [Hf he dows not forbid tricks of
+‘hand and other deceitful practices, he ahall be ponished with twiee the pmount of the fine (levied from the decettfal
 gan biers,|
 
 The same rules shall apply to betting and challenging except thoee in learning and art,’ aie
@@ -7333,19 +8101,25 @@ AITHASASTHA al
 
 out or invites others to fight against his neighbours, be aliall be punished with « fine of 12 panas,
 
-When person does not hand over the property entrosted to him for delivery to a third person, drage with hin Ahand the wife of his brother, has connection with a public worn kept by another, sells merchandise that is ander ill repute, breaks open the sealed door of m hose, OF cuir. hurt to any of the forty-honse-holders or neighbours, a fine ef 45 pauss shall be iniposed.’
+When person does not hand over the property entrosted to him for delivery to a third person, drage with hin
+Ahand the wife of his brother, has connection with a public worn kept by another, sells merchandise that is ander ill repute, breaks open the sealed door of m hose, OF cuir. hurt to any of the forty-honse-holders or neighbours, a fine ef 45 pauss shall be iniposed.’
 
 When a person misappropriates the revenue he collects
 
 igg M2 the ngent of a household, violates by force the
 | chastity of a widow of independent Jiving, when
-an cutcast ichanddla) parson touches an Arya woman, when: a person does not min to render help to another m danger, or rons without a cause, and when a person entertains, im dinner dedicated ta gods-or ancewturs Buddhists (kya, * Ajivakaa, Sitdras and exiled pereons, (pravrajita) a fine of QU paiias shall be imposed.
+an cutcast ichanddla) parson touches an Arya woman, when: a person does not min to render help to another m danger, or rons without a cause, and when a person entertains, im dinner dedicated ta gods-or ancewturs Buddhists (kya, *
+Ajivakaa, Sitdras and exiled pereons, (pravrajita) a fine of
+QU paiias shall be imposed.
 
-When an unauthorised person examines {an offender) on oath, executes Government work though not o Government servant, renders: minor quadrupede impotent, or causes abortion to a female slave by medicme, he ahull be punished with the fist amercement. ”
+When an unauthorised person examines {an offender) on oath, executes Government work though not o
+Government servant, renders: minor quadrupede impotent, or causes abortion to a female slave by medicme, he ahull be punished with the fist amercement. ”
 
-When between futher and son, lishand and wife Weother and sister, tuoternal unecly and sephew. or teacher nnd student, one abandons the other while neither of them if an opostete; nod when a person ohandons in the centre of w village another person whom he brouglit there for Lis: own help, the first amercement shall be levied.
+When between futher and son, lishand and wife
+Weother and sister, tuoternal unecly and sephew. or teacher nnd student, one abandons the other while neither of them if an opostete; nod when a person ohandons in the centre of w village another person whom he brouglit there for Lis: own help, the first amercement shall be levied.
 
--_ Whett a person abandons his companion in the notidst of a forest, he shall be punished with the middlé-most MEnereandrtt,
+-_ Whett a person abandons his companion in the notidst of a forest, he shall be punished with the middlé-most
+MEnereandrtt,
 
 When a person threatensynnd abandons hia companion in the midst of a forest, he shill bo ptinished with the highest amercenent.
 
@@ -7374,9 +8148,13 @@ Such transactions a4 pertain to voda, Brihmans,asceticn, agg Women, minors, Wied
 
 Such persons ns are noted for their learning, intelligence, bravery, high birth, or magnificont works shall be hononred.
 
-*Jndges shall thus settle disputes free from all kinds of ‘eirewmvention, with mind unchanped in all moods or cir cnmétances, ploasing and affable to all.
+*Jndges shall thus settle disputes free from all kinds of
+‘eirewmvention, with mind unchanped in all moods or cir cnmétances, ploasing and affable to all.
 
-(Thay ends Chapter XX, Gambling, Betting, and Miscellaneous’ im Book II] “Concerning Law" of the Arthatistra of Kautilya. End of the seventy-seventh chapter from the beginning.
+(Thay ends Chapter XX, Gambling, Betting, and
+Miscellaneous’ im Book II] “Concerning Law" of the
+Arthatistra of Kautilya. End of the seventy-seventh
+chapter from the beginning.
 
 With thia, emda the third Book ‘Concerning Law"
 of the Arthadiatra. of Kantilya.|
@@ -7404,7 +8182,8 @@ Artisans shall, in accordance with thei agreement ns ta tine, plice, and form of
 Those who postpone their engagements under the excuse thit no npgreemont us to tine, place and form of work Has heen entored into aliall, except in troubles aod enhiinities, not only forfiit [thot ther wages, but also he punished with afino eqnul ta twion the amount of their wiyzes. * Thoy shall also make good whualuver ix thie Joab or damaged. Thoso who carry on their work contrary to orders ehall nob only forfeit their wagea, but also pay a fine equal to twice the amount of their wages* ,
 
 :M. y Ba.
-ae hata be Sravittubicerah,' thom orhm carry out artienn ‘M. 8, 170, oY. bi, 1h.
+ae hata be Sravittubicerah,' thom orhm carry out artienn
+‘M. 8, 170, oY. bi, 1h.
 
 V2, 196,
 
@@ -7428,7 +8207,8 @@ Wiashermen wearing clothes: other than such ua ore stamped with the mark of » c
 
 In case of substitution of other clothes, they shall nob only le punished with a fine equal to twice the value of the dlothes, but also be made to restore the true onws:'
 
-For keoping for more than a night clothes which are to be made as white asa jasmin lower, or which are bo ittnin the natural colour of their threads on washing an the Tie Mauich Mx, rai Kum hala tilinam,” blanket anit cotton clothe, —
+For keoping for more than a night clothes which are to be made as white asa jasmin lower, or which are bo ittnin the natural colour of their threads on washing an the
+Tie Mauich Mx, rai Kum hala tilinam,” blanket anit cotton clothe, —
 
 9M. 4, 07; V2.9, 173, ie © The Munich Ma, reads" Tule,” Cotton threads, 1M. 6,005; ¥. 2, Oe,
 
@@ -7436,7 +8216,8 @@ For keoping for more than a night clothes which are to be made as white asa jasm
 
 surface of stones, ae which are lo be made whiter menily hy removing their dirt by washing, proportional fines shall hie inupiasad. For keeping for more than 5 nights wnech clothes as are to ba given thin edlouring, for more than six nights auch as are to be made blue, for more ‘than 7 oiphts such a2 ure to be made wither ia white na flowers Or As hoautiful and shiny ne law; saffron, or blood and such elothes ae require muoh skill and cace.in making brilliant, wages shall be forfeited,
 
-Trustworthy persona shall be judges in disputes regarding colugr and experte shall determine the teensmry Wwiisten
+Trustworthy persona shall be judges in disputes regarding colugr and experte shall determine the teensmry
+Wwiisten
 
 For washing the bet garmenia, the wages shall he ane jana; for thom of middie quality, half pans; and for thon of hiferior quality jth ofa pana
 
@@ -7455,11 +8236,13 @@ abi
 fence, | th Ubinh the woe * adie’ is a clarion!
 monives with the doate of pariicmnente.
 
-‘3. 5,8, 018 ‘Y. 2 164, 247, an:
+‘3. 5,8, 018
+‘Y. 2 164, 247, an:
 
 On KAUTILYA'S
 
-he sll! be fined 12 panas, This exylams the proportional enhancement of punshients, Whon a goldsmith removes the whole amount of the gold (tkaursha) from a auvarna by apasirinn tethod or by any other deveiptfal combination (vag), he éhall be panished with a fine of 500 panas.
+he sll! be fined 12 panas, This exylams the proportional enhancement of punshients, Whon a goldsmith removes the whole amount of the gold (tkaursha) from a auvarna by apasirinn tethod or by any other deveiptfal combination
+(vag), he éhall be panished with a fine of 500 panas.
 In case of contaminating them (gold and wiver) in any way, the offence shall be regarnted as logs of their mirmeic colour.
 
 One wAshi sliaill be the fee for the manufacture of o silver dharaya; for the manufncture of a suvarnn, bth of the mate; or feos may be increased to twice the above according to the akill of the manufneturer. This explains the
@@ -7485,7 +8268,8 @@ ANTHASASTHA Qn7
 
 (Seanengere,)
 
-Of whatever preciuuy things sweepers come across on? while sweeping, one-thinly shall be taken by then and “two-thirds by the king. But preciivus stones shall be wholly surrenderal to the king. Seranre of prechoas stones
+Of whatever preciuuy things sweepers come across on? while sweeping, one-thinly shall be taken by then and
+“two-thirds by the king. But preciivus stones shall be wholly surrenderal to the king. Seranre of prechoas stones
 
 shall be punished with the highest mmerouuent” |
 A dhiscoverer of mines, D Site atones, or trmsnre
@@ -7503,9 +8287,11 @@ piniabed with the muldle-miost omercement. Growth of
 
 disease die to negligence or indifference (karmavadha)4 of
 
-a physician shall be regariod aa assnnlt or vinlenee, ' (AMfuatonnimn):
+a physician shall be regariod aa assnnlt or vinlenee, '
+(AMfuatonnimn):
 
-Bande of niisiciany (ketlavah) shall, during the runy season, tay ina particular place, They shall strictly avoid giving too mime indulgence. or causing too much: lives (atipatam) to ayy one. Violation of the above. rule shall be punished with « fine of 12 panes. They may bold ther performances to thelr liking in aeeerdance with the
+Bande of niisiciany (ketlavah) shall, during the runy season, tay ina particular place, They shall strictly avoid giving too mime indulgence. or causing too much: lives
+(atipatam) to ayy one. Violation of the above. rule shall be punished with « fine of 12 panes. They may bold ther performances to thelr liking in aeeerdance with the
 ar. 1,.. a |
 
 a¥), 2, A Op SF, 65 MB, a2 87; Too 6. |
@@ -7513,7 +8299,8 @@ a¥), 2, A Op SF, 65 MB, a2 87; Too 6. |
 
 he. RATE A'S
 
-procedure of their country, caste, family, profession, or Gopuliiticny.
+procedure of their country, caste, family, profession, or
+Gopuliiticny.
 Tho same roles shall apply to dancers, dumb-players and other mendicants. a _. For offinces, medicants shall reveive.us Many lashes with an iron rod ae the number of pituan fyposed tty them,
 
 Wages for the works of other kinds of artisans ahull bo siitilarly determined,
@@ -7521,7 +8308,9 @@ Wages for the works of other kinds of artisans ahull bo siitilarly determined,
 * Thue traders; artisans, musiciins, begeers, buffooris-
 and other idlers who are thieves in effect though not Le WL tiae shall be restramed from oppression on the enuntey_"
 
-[Thus enda Chapter J, “ Protection of artisans’ in Book IV," The removal of thorns' of the Arthadtstre of Kautilya, End of the seventy-eighth chapter from the be-
+[Thus enda Chapter J, “ Protection of artisans’ in
+Book IV," The removal of thorns' of the Arthadtstre of
+Kautilya, End of the seventy-eighth chapter from the be-
 pinning. |
 
 CHAPTER 11.
@@ -7546,7 +8335,8 @@ AITHASASTRA 250)
 
 a fine of 6 panes. Fines for groater differences hall be proportionally ‘inerensed,
 
-Difference of half » karwhi in the tmeaaury enlled ‘tdhoke is no offeree;: bai differance of & hired «hill be punished with a fire of 3 pans.
+Difference of half » karwhi in the tmeaaury enlled
+‘tdhoke is no offeree;: bai differance of & hired «hill be punished with a fire of 3 pans.
 
 Por greater differences, fines sliall be proportionally
 increnand, |
@@ -7577,13 +8367,16 @@ ofa pana,and 200) m4 for that of 100, finés can ‘be:
 
 determined for amy ol wuch (alee sales.
 
-Those who conspire to lower the quality ‘of the woeta of urtisans, to hinder their meome, or to obstruct thelr gale Ege ts shall be fined Lhonsand pans,
+Those who conspire to lower the quality ‘of the woeta of urtisans, to hinder their meome, or to obstruct thelr gale
+Ege ts shall be fined Lhonsand pans,
 
 — oo
 —.
 
-iy.2, aH. « YY. 2 Ohi.
-® The Munich Ma, rusds © Samuilgaparivartioa! ? 4 Yo2, ST -as,
+iy.2, aH. «
+YY. 2 Ohi.
+® The Munich Ma, rusds © Samuilgaparivartioa! ?
+4 Yo2, ST -as,
 
 So a
 
@@ -7621,7 +8414,8 @@ ATCUHASASTA 261
 
 In case of obstruction to tmffic, the Superintendent shall show necessary concessions.
 
-Whenever there is un oxeeasive supply of morchandiae, Hie Superintendent shall cetitralise its sale and prohibit the silo of sumilur nierchandise dleewherd belive the contralin supply ia disymwed of.
+Whenever there is un oxeeasive supply of morchandiae,
+Hie Superintendent shall cetitralise its sale and prohibit the silo of sumilur nierchandise dleewherd belive the contralin supply ia disymwed of.
 
 Favourahly disposed towards the people, shall mierchanty sell thiv contraliead supply for daily wages.
 
@@ -7637,7 +8431,8 @@ RIMEOES AGAINST Narroxan CALAMITIES.
 Trenk are éight kinds of providetntin) visitations + They are fire, floods, pestilontial diseases, farniric, rath, tigers.
 (vwilah), serpents, and demons Fromthese shall the king: protect hie kingdons.
 
-(Fire) Avating the summer, villages shall corry on cookin
+(Fire)
+Avating the summer, villages shall corry on cookin
 
 ons outside. Or they shall provide themselves wit the fen remedial instruments (dlisandlt).*
 
@@ -7662,9 +8457,11 @@ momtans, ond Mahikechehha be worshipped. |
 
 (Pestitences,)
 
-Such remedial micikores oa will be treated of in the 14th book stall be tuken Against petilences, Physicians With thoir ineditines, and sseetics ond propliete with their dnepiciots ind porifiontory earemoniale sliull dlaa overrome peatilonees. The same remedial oionsures shall ble taken against epidermica tmamka=killor). Besides the above monaures, Oblutions to gods, the ceremonnil milled, Muhakachebhavardhona, milking the cows on cremation or bivial grounds, borning the trunk of # corpse, and spending niphts i devotion to gods shall aloo he observed.
+Such remedial micikores oa will be treated of in the 14th book stall be tuken Against petilences, Physicians
+With thoir ineditines, and sseetics ond propliete with their dnepiciots ind porifiontory earemoniale sliull dlaa overrome peatilonees. The same remedial oionsures shall ble taken against epidermica tmamka=killor). Besides the above monaures, Oblutions to gods, the ceremonnil milled, Muhakachebhavardhona, milking the cows on cremation or bivial grounds, borning the trunk of # corpse, and spending niphts i devotion to gods shall aloo he observed.
 
-With regard t enttle diseases (patuvyidhinarnke), not only the ceremony of waving lights in cow-uleds (niréjaniin) shill be half done, bat alk the wership. of
+With regard t enttle diseases (patuvyidhinarnke), not only the ceremony of waving lights in cow-uleds
+(niréjaniin) shill be half done, bat alk the wership. of
 
 futitily-yikde Ler curried out.
 
@@ -7695,14 +8492,17 @@ birds, wleplinnts, tiger or fiah, |
 
 ‘To ward off the danger from rate, cats and minngonse may be let loowe. Destruction of rate that have been cubiaye Tit shall be punished with a fine of 1! panns, The same punishment shall be meted out to those who, with the exception of wild tribes, do mot hold their dogs in choek.
 
-With a view to deetroy rate, grains mixed with whe milk of the milk-hedge plaints (nui: Eupborbin Antiquorum), or grains mixed with aneh ingredients pa aye treated of in the T4th book may be left on the gronnd_ Asceties and prophets nay perform auspicions caremoniaia On now and fall-moon days rate may be worahippod.
+With a view to deetroy rate, grains mixed with whe milk of the milk-hedge plaints (nui: Eupborbin Antiquorum), or grains mixed with aneh ingredients pa aye treated of in the T4th book may be left on the gronnd_
+Asceties and prophets nay perform auspicions caremoniaia
+On now and fall-moon days rate may be worahippod.
 
 Similar measures may aleo be taken agsinet the danver from locusts, birds-and insects,
 
 (Snahes.)
 — [When there i¢ feur from enakes, experty in applying
 
-remedics against «nake poison hall resort to incantations and ineditines; or they may destroy anakes in a body ; or those who are learned in the Atharyaveda tony perform ‘auspicious rites, On new and fall moon days, (snakes) may be worshipped, This explaing the measures to be taken
+remedics against «nake poison hall resort to incantations and ineditines; or they may destroy anakes in a body ; or those who are learned in the Atharyaveda tony perform
+‘auspicious rites, On new and fall moon days, (snakes) may be worshipped, This explaing the measures to be taken
 against the dangors from waler-aninals, |*
 
 Aalitcnal reading fous icine Seach ate, Pe me Hated
@@ -7727,13 +8527,15 @@ Personsacquamted with the rituals of the Atharvyaveds, and experts im sacred mag
 
 On full-moon days the worship of Chaitvas may be performed by placing on a verandah offerings such as an ombrelin, the picture of an arm, a flag, and some. goat's flesshr.
 
-In all kinds of dangers from demons, the incantation ‘we offer thee cooked ried’ aluill be performed,
+In all kinds of dangers from demons, the incantation
+‘we offer thee cooked ried’ aluill be performed,
 
 “The king shall always protect the afflicted among his people nea father lita seme.
 
 "Buch ssvetica m4 are experts in miagical arts, and being endowed with supernatural powers, can ward off jirovidential visitations, stall, therefore, ba honoured by ithe king and made to live in his icingdom.
 
-[This ends Chapter TT, “ Renwedies against national Calansitie in Book TV, i The Removal of thorns," of the Arthodistra of Kauitilya. Find of the ecightioth
+[This ends Chapter TT, “ Renwedies against national
+Calansitie in Book TV, i The Removal of thorns," of the Arthodistra of Kauitilya. Find of the ecightioth
 chapter from the beginning, |
 
 ABTHASASTHA O65.
@@ -7750,9 +8552,11 @@ The spies éhall aseortain the fair or foul dealings of
 
 agg Villagers, or of the Superintetidents of villugen and report the same.
 
-If any person is found to be of foul life (gadhajtyi), a. spy who ia nequuinted with similir svocation shall be let [ote ny crt hin. *
+If any person is found to be of foul life (gadhajtyi), a. spy who ia nequuinted with similir svocation shall be let
+[ote ny crt hin. *
 
-On acquiring friendship with the anepocted poraun wu tiay be either a judge or a commiseioner, thie spy unay reqjiestt him thatthe misfortune in which a fradnd of the apy is involved tay be warded off and thit a vertain aineunt of maney may be accepted, If the judpe wociles to the request, he shall be. proclaimed as tho receiver af lirilees ans) hws tated, The SLIT rule aha) nino poly li COMI MELONeTR,
+On acquiring friendship with the anepocted poraun wu tiay be either a judge or a commiseioner, thie spy unay reqjiestt him thatthe misfortune in which a fradnd of the apy is involved tay be warded off and thit a vertain aineunt of maney may be accepted, If the judpe wociles to the request, he shall be. proclaimed as tho receiver af lirilees ans) hws tated, The SLIT rule aha) nino poly li
+COMI MELONeTR,
 
 A spy may toll the congroyation of villages (erdmakdfom) or its superintendent that a wealthy man of wielkwd charnoter is involved in-scime trouble and that this CHae tunity may be availed of to squenzo money. from him. If either the one or the other complies with the spy, Ummiah. ment shall be ordered under the proclamation of ‘exturtidin.”
 
@@ -7765,7 +8569,8 @@ banishod. |
 
 Mannularturer's Of cownterfalt coins 4hall also le tren tisd shinny,
 
-Whoever in believed to menre for others tho love of wornén by ment of nimgica! charms, drugs or ceremoniats perfornied on cremation grounds may bo approached by wa apy with the request thet the wife, daughter, or dagghterin-law of etme ime, Whom the apy pretends to love may be Tiade to retirn the love und that a certain amount of monoy may be pocepted, Tf he consentw to ii, he shall be prodiatmed. ja une engaved in wilcheraft (samvadunakiraka}
+Whoever in believed to menre for others tho love of wornén by ment of nimgica! charms, drugs or ceremoniats perfornied on cremation grounds may bo approached by wa apy with the request thet the wife, daughter, or dagghterin-law of etme ime, Whom the apy pretends to love may be
+Tiade to retirn the love und that a certain amount of monoy may be pocepted, Tf he consentw to ii, he shall be prodiatmed. ja une engaved in wilcheraft (samvadunakiraka}
 
 Similan stops may be taken against persons engaged
 in-sich witchorft as is hurtful to others. = |
@@ -7793,7 +8598,8 @@ CHAPTER Y.
 Detection or Yotrus or Crimean Texpency py Ascetic Sri.
 
 O8 ttvailing themselves of the opening maie by ordinary spies sent in advance, special spies pretending to be endowed with sipernatieal powers inay, ander the pretence of knowing such incantations aa caine rapid speed in run. ning away, or rander persons invisible, or cause hard fastened doors to oper, induce highway robbers to rolery; and may under the pretance df knowing such’ incantations aa scourd the love of women, onticn addlterers to take part in criminal actions planned for the purpose of proving thelr criminal patentions.
-Op taking these enthusiasts thus indiced to a villago, aq, Where persone tinder the guise of women and mon are previously stationed ind which je different from the one intended to be vouched, the youthainay be tolid (int it ie diffientE to reach im tine the ilage aimed at am) that the power of incuntation may hw een then and there alone, Having opened the dodrs seemingly with the power of ingantation, the youtlis may be asked to get in. Having, in the midst of wakefal watchmen undet concert, rendered the youths invisible with incantation, thay muy be asked’ to go inte the interior, Having caused the watchmen qeqmingly alvepy, the youths may, of oniered, move the bela of the wotclumen with no hesitation. Perems under the guise
+Op taking these enthusiasts thus indiced to a villago, aq, Where persone tinder the guise of women and mon are previously stationed ind which je different from the one intended to be vouched, the youthainay be tolid (int it ie diffientE to reach im tine the ilage aimed at am) that the power of incuntation may hw een then and there alone,
+Having opened the dodrs seemingly with the power of ingantation, the youtlis may be asked to get in. Having, in the midst of wakefal watchmen undet concert, rendered the youths invisible with incantation, thay muy be asked’ to go inte the interior, Having caused the watchmen qeqmingly alvepy, the youths may, of oniered, move the bela of the wotclumen with no hesitation. Perems under the guise
 | og
 
 268. KAUTILYA'S
@@ -7813,7 +8619,8 @@ The Collector-goneral shull exhibit these arrested robbers and announce to the p
 
 Whoever is known, through the information of spies, to have been a robber of yoking ropes, whips and other lagricil. tural) implements may be arrested and told that his arrest is
 
-212 dus to the omniscient ys ofthe king. Spies under the diszuise of old anc Hotorionik robbers, hordamen, hunters, or keepers of hounds: niay mix theniselyas with eri. minal tribes living in forests, and conspire with them fo attack villages or caravanseries which, kecordiny to previons lan, contain plenty of coupterfert gold and other arijdles, During the tumult, they may be killed by ormed men eon: cealed for the purpose, Oron their securing plenty of atolet treasure, the robbers may cither be made to eat such food aa is mixed with the intoxicating juice of tmodana plant, or 1M. Uy, oT.
+212 dus to the omniscient ys ofthe king. Spies under the diszuise of old anc Hotorionik robbers, hordamen, hunters, or keepers of hounds: niay mix theniselyas with eri. minal tribes living in forests, and conspire with them fo attack villages or caravanseries which, kecordiny to previons lan, contain plenty of coupterfert gold and other arijdles,
+During the tumult, they may be killed by ormed men eon: cealed for the purpose, Oron their securing plenty of atolet treasure, the robbers may cither be made to eat such food aa is mixed with the intoxicating juice of tmodana plant, or 1M. Uy, oT.
 
 ANTHASASTHA 260
 
@@ -7822,14 +8629,17 @@ festivals. |
 
 *The Collector-general shall exhibit in public these-and’ other ttrested criminals and proclaim the omnicient power of the king amony the people at large,
 
-[Tims ends Chapter V, ' Detection of vouths of erimi: hal tendency by ascetic spins,’ in Book TV, ‘Tho Removal Thorns" of the ArthitAstra of Kautilya. nd of the biphty-
+[Tims ends Chapter V, ' Detection of vouths of erimi: hal tendency by ascetic spins,’ in Book TV, ‘Tho Removal
+Thorns" of the ArthitAstra of Kautilya. nd of the biphty-
 second chapter from the beginning.) |
 
 Tae
 
 CHAPTER YI.
 
-SELIURE OF CRIMTSANS ON Suspicion o IN THE VERY Aoy, In uddition to the measures taken by spies under the guise of prophets; such steps as ard anggested by AUADICNt movernents or possession of stolen articles may also be taker.
+SELIURE OF CRIMTSANS ON Suspicion o
+IN THE VERY Aoy,
+In uddition to the measures taken by spies under the guise of prophets; such steps as ard anggested by AUADICNt movernents or possession of stolen articles may also be taker.
 (Suspicion.}
 
 Persons whose family subsist on slander means of ins heritance: who havo little or no comfort: who frequently change their residence, caste and the names, not only af themselves, but alvo af their family teotra}: who conces! theirown svocations and calls; who have betaken tijamselves to such luxurious modes af life as eating fleah and condiments, drinking op ee wiring scenta, gurlands, fire dress, and jewels; who have been squandering away their
@@ -7838,15 +8648,19 @@ money; who constantly miove, with profligate women, gamblers, or vintners; who f
 
 270 KAUTILYA's
 
-hotwes (who are excessively attached to women; who are always inquisitive to gather information as to the women ind property of others; who associate themselves with min if condenmahle léearninpy and work; who \oiter in the dark gig hind walle or-under shades; who purchase tare of ~ oMlispiclous articles in wuspicions Himes or plices; wha are known for their inimion) dealings; wore caste and avorshon ute very low; who keep false appearances. or put on different evste signy; who change their ancestral chstinie inider file) excuses; whose notorinty ja already marked > who, thongl In charge of villages, are terribly atmid of appearing before the prine minister and conoeal thenoselves or po elaewhere; who pant in fear while aitting alone; who show undue agitution or palpitation of heart; whowe foce ts pale and dry while the voiew ta indistinct and stummering; who alwaye move in COT pL with armed men; or who keep threstening appearance: these and other persons miy he snepected to be either Witrlerers or tobbers or offenders guilty of misapproprialion) Of tressiire-trove or deposits or to be any other kind of Knaves subsisting by foul means secretly employed.!
+hotwes (who are excessively attached to women; who are always inquisitive to gather information as to the women ind property of others; who associate themselves with min if condenmahle léearninpy and work; who \oiter in the dark gig hind walle or-under shades; who purchase tare of ~ oMlispiclous articles in wuspicions Himes or plices; wha are known for their inimion) dealings; wore caste and avorshon ute very low; who keep false appearances. or put on different evste signy; who change their ancestral chstinie inider file) excuses; whose notorinty ja already marked > who, thongl In charge of villages, are terribly atmid of appearing before the prine minister and conoeal thenoselves or po elaewhere; who pant in fear while aitting alone; who show undue agitution or palpitation of heart; whowe foce ts pale and dry while the voiew ta indistinct and stummering; who alwaye move in COT pL with armed men; or who keep threstening appearance: these and other persons miy he snepected to be either
+Witrlerers or tobbers or offenders guilty of misapproprialion) Of tressiire-trove or deposits or to be any other kind of Knaves subsisting by foul means secretly employed.!
 Thus the solzure of eriniinals on enispicion is dealt with.
-(Seienre of stolen articles, As regerds the seizure of criminals in tho very wet: — Information regarding stich articles aa are either lost or dtolen Aball, if the articles are tiot found out, be supplied to those who trade in similar articles, Traders who conceal the articles as to the Joss of whch they have already received information shall by condemned aa ubettors. HH they are found not to le ware of the logs, they may be acquitted an
+(Seienre of stolen articles,
+As regerds the seizure of criminals in tho very wet: —
+Information regarding stich articles aa are either lost or dtolen Aball, if the articles are tiot found out, be supplied to those who trade in similar articles, Traders who conceal the articles as to the Joss of whch they have already received information shall by condemned aa ubettors. HH they are found not to le ware of the logs, they may be acquitted an
 restoring the articles. | | |
 No person «hall, without giving information to the auperintendest of commerce, nvortgage or purchase for hitiadtlf any ok) or second-hand article.
 * On receiving information reyarding the sale or nnark=
 mgr of old articles, the Superintenidont shall esk the owner fiche tub. cate by it He may reply: it hos heen inherited ; it has been received from w third person: it ivy 1H is, 28,
 
-” himself; or ithas beat inade to ordurs or ib ip a usoret , pledge; -he may definitely state tit the tine and place Wherp sind where it came into boing, Or le omy addnce
+” himself; or ithas beat inade to ordurs or ib ip a usoret , pledge; -he may definitely state tit the tine and place
+Wherp sind where it came into boing, Or le omy addnce
 evidenea de to the price and commission ‘Chthorevnn sy) |
 for which it wos purchased. [f hin etatemont. ¢ warding the antecedent circumstances of tho article ia found th be triin, he ahall be lot: off, 7
 
@@ -7859,9 +8673,11 @@ aig Cepesit. or one obtained from « particular person for retitil aiala.
 Uf he proves hiv allegation by produning the referne, heahill be let off: or the rofered muy dany having had any
 wmecern in the niatter, |
 
-With regard to the reusona which a porson, seized qwith an articlo lost by another, assigns sa to his Tia ving bakin the article na a gift froma third person, ho slinll vorribe. mile them by producing as witnesses not only those whe gave ind caused to give the article to him, but ale those Who, being mediator, custodians, benrers, or witnesses, arranged for the trinsfer of the article,
+With regard to the reusona which a porson, seized qwith an articlo lost by another, assigns sa to his Tia ving bakin the article na a gift froma third person, ho slinll vorribe. mile them by producing as witnesses not only those whe gave ind caused to give the article to him, but ale those
+Who, being mediator, custodians, benrers, or witnesses, arranged for the trinsfer of the article,
 
-When & person ia found possessed of an article which he-allepes to have been thrown out, lost, or forgotten by a Lhirnd person, he shall prove his ‘innocence by adshannitig evidenco #2 to the tine, place, nod circometances of fins brig the article. Otherwise he shail restore the article, besides paying a fine equi to ite value; or he may be puniilied ag
+When & person ia found possessed of an article which he-allepes to have been thrown out, lost, or forgotten by a
+Lhirnd person, he shall prove his ‘innocence by adshannitig evidenco #2 to the tine, place, nod circometances of fins brig the article. Otherwise he shail restore the article, besides paying a fine equi to ite value; or he may be puniilied ag
 
 Cv. 2 ote
 
@@ -7878,7 +8694,8 @@ ciretimatinees of wear ani teir cognisable in the
 interior shall tend to indicate the concern of internal hands in the crime, and those of reverse miture, oxternal ugoncies.
 The biending of these two kinds of circtimatunces shall
 indicate both internal and external agencies. |
-Regarding critnes snupected to be the work uf internal agenciva: Any yarsen of miserable appearance, present on the neecasion, aseochited with rogues of thieves, and pousens-62 of auch instruments as are neciaary for theft sa woman whois born ef w poor family, or haw placed her affections ehaowhore ; servants of similar condemnable character; any person hddictied to Loo mock sloop or who ts anfforing from Want of eleep: any person who shows signs of fatigue, ov whose face i# pile and dry with voice stammering and indistinct and who may be watching the movements’ of othors or bewailing too much; any person whose body hears the signs of scaling heights; any person whose body appears ta have been scratched or wounded with dress tari) wif: gis 8TY one Whose legs ond hinnds bear the signa of ~ tabbing and seratching; any one whose hairand
+Regarding critnes snupected to be the work uf internal agenciva: Any yarsen of miserable appearance, present on the neecasion, aseochited with rogues of thieves, and pousens-62 of auch instruments as are neciaary for theft sa woman whois born ef w poor family, or haw placed her affections ehaowhore ; servants of similar condemnable character; any person hddictied to Loo mock sloop or who ts anfforing from
+Want of eleep: any person who shows signs of fatigue, ov whose face i# pile and dry with voice stammering and indistinct and who may be watching the movements’ of othors or bewailing too much; any person whose body hears the signs of scaling heights; any person whose body appears ta have been scratched or wounded with dress tari) wif: gis 8TY one Whose legs ond hinnds bear the signa of ~ tabbing and seratching; any one whose hairand
 
 nails aro eithor full of dirt or freshly broken; any one who
 
@@ -7931,11 +8748,14 @@ df ligature round the neck. _— j |
 
 In death due to poison, the undigested. portion of men! misty be exanmed in milk. Or the sawe extracted from the billy und thrown on fire may, if it makes ‘chitehita” #onnd ind nasitimie the minbow colour, he dichired ag poisoned.
 
-Or when the belly (hridavain) remains tnubtinnt, although the rest of the body Is reliteed to ushes, the dead nun's servants may be examined #6 to any violent and cruel treatments they wmy have rechived at the hands of the dead” Similarly such of the dead mn’s relatives pa & perecn of iniseribie life, a worn with affection [a cliowhore ors félative defending some wotin that has been deprived of ler inheritance by the dead man fiay oleo be examined,
+Or when the belly (hridavain) remains tnubtinnt, although the rest of the body Is reliteed to ushes, the dead nun's servants may be examined #6 to any violent and cruel treatments they wmy have rechived at the hands of the dead”
+Similarly such of the dead mn’s relatives pa & perecn of iniseribie life, a worn with affection [a cliowhore ors félative defending some wotin that has been deprived of ler inheritance by the dead man fiay oleo be examined,
 
 The same Krad of examination shall bx conducted concerning the hunging of the body of ay already deal man, —
 
-Oaused such as past evils or harm done to others by a Tend tin, lial be luqnind into regarding any death dua to voluntary hanging. = (The ahaa on eve aap by tend 4) bo ey when eaten ty hire. retvak iis movet by Vorsatebany be sailing.” renee tet rm tealle
+Oaused such as past evils or harm done to others by a
+Tend tin, lial be luqnind into regarding any death dua to voluntary hanging. =
+(The ahaa on eve aap by tend 4) bo ey when eaten ty hire. retvak iis movet by Vorsatebany be sailing.” renee tet rm tealle
 
 BDy dead person with dark coloureil limds, logs, teeth, . , with loo#e skin, hiaira fullon, feel reduc, and with taco bodaubed with foam and saliva, muy be regarded
 
@@ -8018,7 +8838,8 @@ Guilt against a suspected person shall be eatahlishod by the production of auch 
 ovidences dhall aleo be tested with reference to both the: scene of the theft and the circumstances connected with the possession and distribution of the stolen article,
 
 When there are no such evidences and when tho accused ia wailinw much, he ehall be regarded as mnocent.
-For owing to one’s accidental presence on the scene of theft, or to one’s accidental reseniblanee to the real thief in respect to his appearance, hia dress, his weapons, or posgession of articles sunilar to tiose-stolon, or owing to. one's presence nvar the stolen articles a8.m the case of Mindavyn. who ander the fear of tortura admutted himself to be the ‘thief, one, though innocent, is often seized ns a thief.
+For owing to one’s accidental presence on the scene of theft, or to one’s accidental reseniblanee to the real thief in respect to his appearance, hia dress, his weapons, or posgession of articles sunilar to tiose-stolon, or owing to. one's presence nvar the stolen articles a8.m the case of Mindavyn. who ander the fear of tortura admutted himself to be the
+‘thief, one, though innocent, is often seized ns a thief.
 Henve the production of conclusive evidences shall be inaisted npon. (lasmiAtsamAptakurapam miyamayet= hence punishuiont shall be moted oot only when the charge is quite established ngninat the acctmed y
 
 Ipniéranuses,* youngsters, the aged, the afflicted, per-
@@ -8033,14 +8854,17 @@ who have confessed of their own accord (Atmmmkiditwm), une.
 
 persona who ure very weak,—none of iese ehall be sabjected to torture.
 
-Atneng the spies auch os harlota, suppliers of water ani ither drinks to travellers, story-tellers, lotel-keepers wividing travellers with boarding and lodging, any one who Fabipeis to be noquainted with the work similar to that of the suspected may be let off to watch bis movements, as described in connection with misippropriation of sealed
+Atneng the spies auch os harlota, suppliers of water ani ither drinks to travellers, story-tellers, lotel-keepers wividing travellers with boarding and lodging, any one who
+Fabipeis to be noquainted with the work similar to that of the suspected may be let off to watch bis movements, as described in connection with misippropriation of sealed
 deposits, |
 
 MN LA, a ¥ The Munich Me reads" Mandayoradha,’ « pervon guilty of a minor offenne.
 
 278 KRAUTILYVA'S
 
-“Those whose guiltis believed to be troe shall be enb-Peeted ty torture (Apladosham Rurma karayet), But not Woten who are earrying or who have not passed a month
+“Those whose guiltis believed to be troe shall be enb-
+Peeted ty torture (Apladosham Rurma karayet), But not
+Woten who are earrying or who have not passed a month
 ter delivery, |
 
 Torture of wonren shall be half of the prescribed stand. ard, Or women with no exception may be subjected ta this tridl of cross-cxamination (vikyanuyogo va).
@@ -8050,15 +8874,18 @@ Thos of Bréluniin ciate und lesrned in the Vedis as well as ascetics shall only
 Those who violate or cunee to violate the above rules shall be puntshed with the first amereement. The sme punishnient shall be tinpoawed in ease of cansing death to poyoone by torture,
 
 There on m vogue four kinds of torture (karti):
-Six punishments (shafdandih), sevon kinda of whipping (kata), two Kinds of snspension from nbove (upari nibasdhuiu), and water-tube (odakanalile clin},
+Six punishments (shafdandih), sevon kinda of whipping
+(kata), two Kinds of snspension from nbove (upari nibasdhuiu), and water-tube (odakanalile clin},
 
-Ae to persons who have conunitted grave offences, the form of torture will be nine kinda of Mows with a cune-— 12 beats cm each of the thighs; 28 beats with « stick of Hie tree (naktamila); 32 bimts on exch palin of the hands and on each eole of the feet; two un the lowekles, thy hands being joined go as to mppenr like a seurpion: two kinda of stepensions, face downwards: (ullitibane eliale): baring: one of the joints of a finger after the sensed ling been made to drm rice gruel; heating bis body form day after he lias been made to drink oil; causing him to lie on 0OnLrEY Breen grass for a night in winter. ‘These are the 18 kinds of torture"
+Ae to persons who have conunitted grave offences, the form of torture will be nine kinda of Mows with a cune-— 12 beats cm each of the thighs; 28 beats with « stick of Hie tree (naktamila); 32 bimts on exch palin of the hands and on each eole of the feet; two un the lowekles, thy hands being joined go as to mppenr like a seurpion: two kinda of stepensions, face downwards: (ullitibane eliale): baring: one of the joints of a finger after the sensed ling been made to drm rice gruel; heating bis body form day after he lias been made to drink oil; causing him to lie on 0OnLrEY
+Breen grass for a night in winter. ‘These are the 18 kinds of torture"
 
 The instruments of the aectised such aa ropes, cliba, arrows, spides, knives, ate, shull be parnded on the binck of an ase.”
 
 Bach days fresh tind af the torture may be amployed.
 
-Regarding those criminals who rob in accordance with the threst previously made by them, who have mnde use Of the stolen articles in part, who have Leow caught hold of
+Regarding those criminals who rob in accordance with the threst previously made by them, who have mnde use
+Of the stolen articles in part, who have Leow caught hold of
 
 gap (Ht tie very act or with the stolen articles, who huve attempted to seize the king's treasury, or who have
 
@@ -8071,7 +8898,9 @@ Whutever may be the nature of the crime, no Brahman offender ahall be tortured. 
 *After having thus branded to a woond and proclaimed
 
 ie acim in pubho, the king ahall either banish a Brihman offender or send him to the mites for tife.'
-[Thus ends Chapter VILL, * Trial and 'Tortare to Mlicvt Confession "in Book TV, * ‘Che Remowal of Thorns’ of the Arthad&etra of Kantilyan. Kind of the eghty-fifth chapter from the begmming.
+[Thus ends Chapter VILL, * Trial and 'Tortare to Mlicvt
+Confession "in Book TV, * ‘Che Remowal of Thorns’ of the
+Arthad&etra of Kantilyan. Kind of the eghty-fifth chapter from the begmming.
 
 Cane
 
@@ -8118,7 +8947,8 @@ n person steals particles of 4 to 1 pra in value, he ghall be fined 12 panas, or
 
 banished. Whenp person steals commodities of | to 3°
 
-janne in value, he whall be fined 24 pinus,' or hia bead may ‘e200 be shaved with a piece of brick, or he may be exiled, =“ When a person steals articles of 2 to4 pauyas in value,
+janne in value, he whall be fined 24 pinus,' or hia bead may
+‘e200 be shaved with a piece of brick, or he may be exiled, =“ When a person steals articles of 2 to4 pauyas in value,
 
 he shall be punished with # fine of 36 panas; articles of 4 ta § panas in value, 45 pans; articles of to 10 paoss in value, with the first amercement; articles of 10 to. 20 panus in value, a eae Maca Aie remit ores ie ieee
 
@@ -8135,7 +8965,8 @@ When any person with weapons im hand seizes by forve, whether during the duy or 
 Wien a waster of n honsehald ‘(kutumbidhyaksha,) 0 anpermitendent, i an independent offieer Gnukhynaswim) issues or makes nae of mmauthorieed onlers ar sels, he sill bo punished with the first, middlommast, or hiyhest amereement, or he may be eondenined: toa death,’ nr punished in any other way in proportion ty the gravity of hie orime.
 
 When a judge threatens, browbeats, sends out, |r in-
-joatly silences any one of the disptitants in his court, he shall first of all bo punishod with the first amercement, 1 he defames or abuses any ane of them, the punishment ‘ghall be doubled. If he does not ask what ought to be naked, or aske what ought not to he asked, or letves ont what he himself has asked, ar teaches, reminds, or provides any one with previous statement, he shall be punished with the middle-most amercament.
+joatly silences any one of the disptitants in his court, he shall first of all bo punishod with the first amercement, 1 he defames or abuses any ane of them, the punishment
+‘ghall be doubled. If he does not ask what ought to be naked, or aske what ought not to he asked, or letves ont what he himself has asked, ar teaches, reminds, or provides any one with previous statement, he shall be punished with the middle-most amercament.
 
 When « judye does not inquire into necessary circ stances, inquires into unnecessary cirenmatunces, (dea), niakes unnecessary delay in discharging his duty, postponen work wilh spite, causes purties to laave the court by tiring them with delay, evades or canses 1 evade statements that lead to the settlement of a case, helps witnesses giving them vives, or resumes cuses alroady pottlod or dispoeed. of, he shall be punished with the Mghost amercement, If he re-
 
@@ -8161,9 +8992,11 @@ When. an officer eta out or carses to let out offenders from lock-ap jchdirnka),
 
 When any person lete out or exnses to: let ont ‘delitors fromm lock-ap, te shall notoonly bo panished with the niiddle-most amercoment, hut also he compelled to pay the debt the offender has to yuy,
 
-When a person Jota ont ar causes 10 let ont prikoners [vor jails (Wandhaniwrn), he shall be condemned to Menth and the whole of hia property contiseated,
+When a person Jota ont ar causes 10 let ont prikoners
+[vor jails (Wandhaniwrn), he shall be condemned to Menth and the whole of hia property contiseated,
 
-Wher the guperintendoot of jrila puts any person in lock-np without declaring the gewinds of provomtion (gatnkridhakurmandkhvayin), he shall’ be finwd 24 panive; when he subjects any person to wnijost torture, 45 panns: when he transfers & prisoner ty another place, or deprives a prisoner of food amd water, 96 panas; when he troubles or receiver bribes from a priwner, he shall be punished: with the middle-most anierooment; when he eats 4 pre soner to death, he shall be ined 1,000 pune, Wher persian commits rape with a captive, slave, or hired woman’ in loekup, he shall be pun with the first amercement; when he commita rape with the wife of o thief, or of any other man
+Wher the guperintendoot of jrila puts any person in lock-np without declaring the gewinds of provomtion
+(gatnkridhakurmandkhvayin), he shall’ be finwd 24 panive; when he subjects any person to wnijost torture, 45 panns: when he transfers & prisoner ty another place, or deprives a prisoner of food amd water, 96 panas; when he troubles or receiver bribes from a priwner, he shall be punished: with the middle-most anierooment; when he eats 4 pre soner to death, he shall be ined 1,000 pune, Wher persian commits rape with a captive, slave, or hired woman’ in loekup, he shall be pun with the first amercement; when he commita rape with the wife of o thief, or of any other man
 
 + ¥. 9, 100.
 
@@ -8183,7 +9016,8 @@ When an officer commits rape with an Arva wotmin
 
 “This shall the king, with sdequnte punisliments, test first the eanduct of Government servants, and then shall, thrangh those officers of approved character, examine the conduct of his people both in towns anil villages,
 
-(Thus ends Chapter EX, “Protection of all kinds of Giovermment Departments" in Book IV, ‘The Removal of Thorns’ of the Arthaistra of Kantiljn, Kind of the
+(Thus ends Chapter EX, “Protection of all kinds of
+Giovermment Departments" in Book IV, ‘The Removal of Thorns’ of the Arthaistra of Kantiljn, Kind of the
 eighty-siath chapter from, the beginning. |
 
 CHAPTER X..
@@ -8234,7 +9068,8 @@ When any peraon atealy a big duinal, wbdacts ® male or female slave, or sella t
 
 Wher pn man contemptugusly rushes aguinst the hands or legs of any person of a higher caste, or of a teachur, or mounts the horse, elephant, coach, ete, of the king, he shall have ane of his lege and one of his hands cut off Gr pay » fine of 700 ymnan*
 
-When o Stra calle himself o Brihman, or when ‘any person steals the property of yoda, conspires againnt the king, ov destroys both the eves af another, he shall either have his eyes destroyed by the applestion of polsonous ointment, ot pay a fine of 800 panies,”
+When o Stra calle himself o Brihman, or when
+‘any person steals the property of yoda, conspires againnt the king, ov destroys both the eves af another, he shall either have his eyes destroyed by the applestion of polsonous ointment, ot pay a fine of 800 panies,”
 
 When a person caases a thief or an adulterer to be
 
@@ -8272,7 +9107,8 @@ DearH wire of wrreour TorTowr.
 
 Wha amin nineders another ing quarrel, Iw shall be tortured to death, Whin aw pertion wounded in a fy dics within seven nights, he who cased the wound slintl tio put tO instuntaneouk death (suddlinvadhuh). f the wounded mun dies within a fortmgtt, the offender shall be punished with the highest amercement. If the wounded inun dies within « month, the offender shall he compelled to pay not only a fine of 600 panes, but also an adequate compensation (to the bereaved),
 
-When a nian lrorts another with a weapon, be shull jmy the highest ammercement; when he does go tinder in-Loxication, bie hond what) be ent off;* und when he cites instantaneous death, he aliall be put to death.
+When a nian lrorts another with a weapon, be shull jmy the highest ammercement; when he does go tinder in-
+Loxication, bie hond what) be ent off;* und when he cites instantaneous death, he aliall be put to death.
 
 When person citmes abortion m pregnancy by wtrik-
 
@@ -8296,7 +9132,8 @@ le censured, |
 
 Sone-or wives. of wurderers or of Unieves shall, if they are fonnd notin concert, be sequitted; bat they shall be seized il found ta have been in connor.
 
-Any permon who aime ut the kingdom, who forees wnthince into the kitiy’s Ture, who tatiyates wilt trites of driinies (ayuitet the king), or whe creates diaaffection in forts, country parts, or in the acmy shall be burnt alive Petit teil bo Tout.
+Any permon who aime ut the kingdom, who forees wnthince into the kitiy’s Ture, who tatiyates wilt trites of driinies (ayuitet the king), or whe creates diaaffection in forts, country parts, or in the acmy shall be burnt alive
+Petit teil bo Tout.
 
 Ifa Broihmun dves situilar acts, le sluill be sleowped.
 
@@ -8328,9 +9165,11 @@ Hw who hurts the tongue or nose of another shall huve lin fingers out off.
 
 *Sneh painfal puniehments (kletwlanda) us the ae gos; boat it
 
-have beer laid down inthe Siistnes of greak » his beet declared aa just to put to «imple (fenders Who have not been cruel.
+have beer laid down inthe Siistnes of greak » his beet declared aa just to put to «imple
+(fenders Who have not been cruel.
 
-[Tras ends Chapter X1, Death with or without tor ture” in Took EV. ‘The Retnoval of Thorns" of the ArthatAetra of Kautilya. ed of the eighty-righth chapter front the begining. }
+[Tras ends Chapter X1, Death with or without tor ture” in Took EV. ‘The Retnoval of Thorns" of the
+ArthatAetra of Kautilya. ed of the eighty-righth chapter front the begining. }
 
 CHAPTER XI.
 
@@ -8341,7 +9180,8 @@ He who defiles a maiden of equal casto before she: hus reached her maturity abal
 MUTHASASTIA 280
 
 a fine of 400 peat if the maiden divs in consequence, the offender shall be put to death.
-He who dofiles a tutiden who has attained madtnrity 909 ri have his middle finger cut offor pay a fine of 0 pauas, henides giving an adequate componsition to her ster No man shall have sexual intercourse with any woman against har will.
+He who dofiles a tutiden who has attained madtnrity 909 ri have his middle finger cut offor pay a fine of 0 pauas, henides giving an adequate componsition to her ster
+No man shall have sexual intercourse with any woman against har will.
 
 He who defiles a willing maiden shall pay tine of 54 jrijas, While the maiden herself whull-pay fine of half the orn,
 
@@ -8363,16 +9203,20 @@ poragesion of paternal property (under euch circumstances) sal int regarded as t
 
 Any person who, while protemding to secure a bnide tu ih particular person, ulitnmbely ; obtatin her for  thitd parwon whall be fined 200 paras.
 
-No wan shall have sexual intoreourme with any wo ILA. MEAL her will
+No wan shall have sexual intoreourme with any wo
+ILA. MEAL her will
 
 7.
 Bt ¥. 2 oe) Mw ae, VL a.
 
-Wuninlt Me. tees ' haveemlulh la Bee me te ml Fi’ whes 6 au defiles @ calden
+Wuninlt Me. tees ' haveemlulh la
+Bee me te ml Fi’ whes 6 au defiles @ calden
 
 ty) KAUTINGA'S
 
-If & person substitites jin marriage another mniden for the one he has before shown, he shall, if the substitute is Of the saine rook, be fined 100 panies, and 200 punos if he inf a lower rank." The substituted maiden shall befined St panas, while the offender shall ideo he compelled to return both the nuptial fee and the amount of expenditure tincurred by the bridegroom),
+If & person substitites jin marriage another mniden for the one he has before shown, he shall, if the substitute is
+Of the saine rook, be fined 100 panies, and 200 punos if he inf a lower rank." The substituted maiden shall befined
+St panas, while the offender shall ideo he compelled to return both the nuptial fee and the amount of expenditure tincurred by the bridegroom),
 
 _ Wher a nian refoses to give in murringe « particular itunided pa agreed upon, be shall pay doable the above fine:
 
@@ -8385,7 +9229,8 @@ feu, | .
 
 A woman who, of her own wecord, yielils herself ww man shall be a slave to the king.
 
-, lar srieshona intercvirme with a worm outede Village, or for sprending fale report regarding such things, dioble the asnal fines shall be imposed, oa
+, lar srieshona intercvirme with a worm outede
+Village, or for sprending fale report regarding such things, dioble the asnal fines shall be imposed, oa
 
 He who carnes off a maiden by force shatl be fined
 30) panas; if the maiden thus carried off ins golden orna+
@@ -8395,13 +9240,15 @@ When a min has connection with « lerlt’s dunghtin, he shall not only pay « f
 
 tH. 18, 72; ¥. a, eT, e801.
 
-When a mun dofiles the dinghter of hie own, male or funnle slave, he ahull not only puyon fine of 24° pages, but alw provide the maiden with an adequate nuptial foe (Gulka) and jowellery (Abaddhya).
+When a mun dofiles the dinghter of hie own, male or funnle slave, he ahull not only puyon fine of 24° pages, but alw provide the maiden with an adequate nuptial foe
+(Gulka) and jowellery (Abaddhya).
 
 When a nan has camnection with a wouwn whi huis been held in slavery ob account of certain ramsoin dig fron her, he shall not only pay @ fine of 12 panos, bat also pro vide the woman with dross and maintenance.
 
 Abettors in all the above cises shall each hove the suo punishment as the principal offender.
 
-A relative, of a servant of un absentee bushund maw take the lattor’s wife of louse character wiwler hie own pratection (raungrilinivat-nay tury her). Bemg undor such protection, she shall wait for the return of her husbund. If her husband, on his return, entertains no objeetion, both the protector and the woman shall be aequitted, Lf he raiees-any objection, the worn shall have her ears und nose cut aff, while her keoper shall be puit to death as an winter.
+A relative, of a servant of un absentee bushund maw take the lattor’s wife of louse character wiwler hie own pratection (raungrilinivat-nay tury her). Bemg undor such protection, she shall wait for the return of her husbund. If her husband, on his return, entertains no objeetion, both the protector and the woman shall be aequitted,
+Lf he raiees-any objection, the worn shall have her ears und nose cut aff, while her keoper shall be puit to death as an winter.
 
 Whe i nian faleely acitmes another of having ecueinitiod theft while in reality the latter is guilty of adultery, the eatupliinant shall be fined 500 pagas.
 
@@ -8413,7 +9260,8 @@ Wiech a man rescues a woman from enemies, forests, or floods, ar saves the life 
 
 A worn of high caste, with children and having no desire Jor sexual enjoyment, may be let’ off alter receiving
 
-t bite § aol, '¥. 2 Be.
+t bite § aol,
+'¥. 2 Be.
 
 vet KAU TELYA'§
 
@@ -8428,7 +9276,8 @@ CHAPTER X11.
 
 PrNisHMeENT ron VIoLaTine Jveriin.
 
-He who causes ao Brahman to partake of whatever fol oe drink is povhibited shall be punidhed: with tho highest amercement. He who canws a Kshutri¢n to do the fine shall le punished with the middlemoxt amneroeniont § Vaoisva, with the first amercement; dnd a Sfiden, witha fine of G4 pons."
+He who causes ao Brahman to partake of whatever fol oe drink is povhibited shall be punidhed: with tho highest amercement. He who canws a Kshutri¢n to do the fine shall le punished with the middlemoxt amneroeniont §
+ Vaoisva, with the first amercement; dnd a Sfiden, witha fine of G4 pons."
 
 939 Thoas whe veltintarily partake of whatever is con:
 
@@ -8446,17 +9295,20 @@ lie punished provided no such entrance ie specially prohilvoe
 
 He'whedniante the roof of Lis own house after mid-. qvight shall be yumidhed with the first amearcenwnt ; amd of anothers honee, with the middlonnst amerceument
 
-These wha brenk the fences of villayes, yardena, op finliis shall aldo be poniahed will the Hit henmesd Aner Thenit,
+These wha brenk the fences of villayes, yardena, op finliis shall aldo be poniahed will the Hit henmesd Aner
+Thenit,
 
 Having mide the value, ete. of their merchandise known (to the headman of the village), traders shall tinlt im comin partofavillage, When pny parbaf their riaeereslaanel jae which ling not heen truly amt ont af the village during thy night has been stolan ov lost, the headmun of the village ahatl make good the lose.
 
 Whatever of their merchandise ia stolen or lost im the intervening placea between any two villages shall ‘the aupwintendent of posture Innda make good, If thare ane
 
-10 pasture lands (in such places), the officer called Chorttejjulce shall make good the loss. Lf the loss.of Taerohandiae occurs in sich parts of the country # are not provided even with such security (a Chorarajuka), the people in the hotindaries of the place shall contribate to make up the lows, If there are no peuple in the boundaries, the people of five or ten villages of the neighbourhood shall take npr the loss,
+10 pasture lands (in such places), the officer called Chorttejjulce shall make good the loss. Lf the loss.of Taerohandiae occurs in sich parts of the country # are not provided even with such security (a Chorarajuka), the people in the hotindaries of the place shall contribate to make up the lows,
+If there are no peuple in the boundaries, the people of five or ten villages of the neighbourhood shall take npr the loss,
 
 Flirt: due to the construction of unstable houses, carte with no support or with a beam or weapon hung above or with dainaged stppart or with no covering, and harm due to esusing a cart to fall in pits: orn tank, or from a dam, shall bo treated ns assault,
 
-Cutting of trees, stenting the rope with which a tameable animal ia tied, emploving untamed quadrupeds, throwing sticks, mud, stones, roda, or irrowe on chariots ‘ov elephants, esising of waiving the arm against chariots or clephunts, shall also bo treated as wseault.
+Cutting of trees, stenting the rope with which a tameable animal ia tied, emploving untamed quadrupeds, throwing sticks, mud, stones, roda, or irrowe on chariots
+‘ov elephants, esising of waiving the arm against chariots or clephunts, shall also bo treated as wseault.
 
 (The charictesr| who cries out (to 4 passer-by) "pot
 out’ ahall not be punished for collision (4amghatjane),”-
@@ -8477,11 +9329,13 @@ When an indiffirent passer-by is killed by an elephant,
 the driver shall be punished with the highest umerce-
 #33 nent: ; | |
 
-When the owner of a horned or tisked animal does not rescue a mun from being destroyed by hia animal, he shall be punished with the firat amereement. If he heed-Jesaly keepa quite from rescuing though entreated, be shall be punislied with twice the first amercement,
+When the owner of a horned or tisked animal does not rescue a mun from being destroyed by hia animal, he shall be punished with the firat amereement. If he heed-
+Jesaly keepa quite from rescuing though entreated, be shall be punislied with twice the first amercement,
 
 When a person causes or allows horned or miked
 
-wiitmals to destroy each other, he shull not only pay a fine eqial ui) the value of ithe destioved anual or aniniiils, bert alko tnake food the logs (la the sufferer) _ Whena man rides over an animal which is jeff afin the name of gods, or over a bull, an ox, or over a female wulf, he ahall be fined fr puis. THe who drives away the above animals shall he punished with the highest anjerers Trent.
+wiitmals to destroy each other, he shull not only pay a fine eqial ui) the value of ithe destioved anual or aniniiils, bert alko tnake food the logs (la the sufferer) _ Whena man rides over an animal which is jeff afin the name of gods, or over a bull, an ox, or over a female wulf, he ahall be fined fr puis. THe who drives away the above animals shall he punished with the highest anjerers
+Trent.
 
 When a person cares off sich infari undrypods nS are productive of wool or milk, ov are useful fot landing. er riding, he shall not only pay « fine equal to their yalne, hut
 lio restore then. |
@@ -8495,7 +9349,9 @@ When an tinimal which has its nove-string ent uff or which ts not well tamed to 
 
 ARTHASASTHA 306
 
-op whet an animal causes hurt inconfusion bronght about liy the thornging of people and other animals: the owner af the ining! ehall not be punished; but for hurt eansed to met Wwiiler citreumstiners other than the above, fines ahall Ie Lanyon ios lal down before, while the lows of ane wArhi+ inal life due to such cuuses ehall be anade good.’ If the (river of & curt or carriage causing hurt jaa minor, the initer inxide the cart or carriage sbull be punished, In the theenee of the master, way purson who is dtated inside, op the driver himself if be lus attained bis majority ahall be ponidhed Cirteor curriages ocoued by & mimor or with no person shall bo taken poxsession of by the king.
+op whet an animal causes hurt inconfusion bronght about liy the thornging of people and other animals: the owner af the ining! ehall not be punished; but for hurt eansed to met Wwiiler citreumstiners other than the above, fines ahall
+Ie Lanyon ios lal down before, while the lows of ane wArhi+ inal life due to such cuuses ehall be anade good.’ If the
+(river of & curt or carriage causing hurt jaa minor, the initer inxide the cart or carriage sbull be punished, In the theenee of the master, way purson who is dtated inside, op the driver himself if be lus attained bis majority ahall be ponidhed Cirteor curriages ocoued by & mimor or with no person shall bo taken poxsession of by the king.
 
 Whatever s man httempts to do to others by witeh-craft shall be (practically) applied to the doer hinngell. Witehi: craft merely to arouse love in an indifferent wife, in a mothe by her lover, or ina wife by hee hosbanil is pe offence. Bot when it i4 injurious to others, the doer ahall lie ponishwl with the middle most dinereenuent,
 
@@ -8503,9 +9359,12 @@ When. a mat performs witch-oraft to win tho sister of
 
 his own father or mother, the wife of a maternal uncle
 
-Serala preceptor, his own danghter-inlaw, danghter, armster, he shall have his lin cut off and ales put to death, While poy won whe yields herself to anes at fener dealt lke feoelves artilice piinikhiment.* Any wouan who yields lerelf tok wluve, W servanh, a A hired elevator shall) dw aie punished,
+Serala preceptor, his own danghter-inlaw, danghter, armster, he shall have his lin cut off and ales put to death,
+While poy won whe yields herself to anes at fener dealt lke feoelves artilice piinikhiment.* Any wouan who yields lerelf tok wluve, W servanh, a A hired elevator shall) dw aie punished,
 
-A Kahatciva who commits athltery with wn onguurded BrAhimnan woman shall be punished with the highest anweroemet; a Vainvn diing the same shall be deprived of the Whole. of his propurty ; and a Sidra «hall bo borat alive wound round in mals,
+A Kahatciva who commits athltery with wn onguurded
+BrAhimnan woman shall be punished with the highest anweroemet; a Vainvn diing the same shall be deprived of the
+Whole. of his propurty ; and a Sidra «hall bo borat alive wound round in mals,
 
 Whoever commits adaltery with the queen of the land shall be burnt alive ina vessel (kom bhipikah) *
 
@@ -8536,10 +9395,14 @@ When «man has connection with woman agames the order of nature (a-yonnno), lie 
 
 935 ‘unjust imposition ; for king Varuya is the roler of sinners MMT MeN,
 
-[Thus ends Chapter XII,“ Punishment for violating justica "in Book [V. ‘The Removal of Thorns” of the Arthadistra of Kuautilya. End of the nimetieth chapter
+[Thus ends Chapter XII,“ Punishment for violating justica "in Book [V. ‘The Removal of Thorns” of the
+Arthadistra of Kuautilya. End of the nimetieth chapter
 from the beginning, |
 
-With this. ends the fourth Book, ‘The removal of of thorns” of the Arth4Astra of Kantilya, With on Arye worun —Munich Me. ‘y, 2 oe,
+With this. ends the fourth Book, ‘The removal of
+of thorns” of the Arth4Astra of Kantilya,
+With on Arye worun —Munich Me.
+‘y, 2 oe,
 * Mt. 5, 76,
 oY, 1, 2,
 7. 2, 8,
@@ -8557,9 +9420,11 @@ CHAPTER I.
 
 CoxcERSING THH AWANDS of PrNisiotENrs,
 
-a necesmury to remove the thorns of public peace Wi both in fortified cities and country parts. hove been dealt with. We shall now proceed to treat of measures to suppress treason aguinst the king and his kingdom.
+a necesmury to remove the thorns of public peace
+Wi both in fortified cities and country parts. hove been dealt with. We shall now proceed to treat of measures to suppress treason aguinst the king and his kingdom.
 
-With regard to those chiefs who, thongh living by services under the king, are inimically dispoued towards him, or hive taken fhe side of his enomy, a spy with secret toission or one-in the guise of an ascotic and devoted. to the king's cause shall set to work ns described before; ora apy trained in the art of sowing the seeds of dissension may net to work, a8 will be described in conmection with the ‘Invasion of an enemy's villages," *
+With regard to those chiefs who, thongh living by services under the king, are inimically dispoued towards him, or hive taken fhe side of his enomy, a spy with secret toission or one-in the guise of an ascotic and devoted. to the king's cause shall set to work ns described before; ora apy trained in the art of sowing the seeds of dissension may net to work, a8 will be described in conmection with the
+‘Invasion of an enemy's villages," *
 
 The king in the interesta of mghtoousness may inflict punishment i secret'on those courtiers or confederacy al chiefa who are dangerous to the safety of the longdom and who cannot be put down m open duylight.
 
@@ -8575,13 +9440,16 @@ agg may Catae him 14 attack his brother; and when he
 
 _ The same measure will explain the proceedings te be taken ayminst a keditious Pirasaya (one wh is begotten hy & Britian on S'Odea wife), and a seditiona son.of & wonypnsorvant,
 
-Or instigated by a spy, the bvather of « xeditiags minister may put forward his claim for juheritance, While the claimant is lying at nivht at the door of the house af the seditious minister or elaewhare, a flery apy (WAtAwa) tiny Tonrder him and declare * Alas! tho claimant for inliceltance 16 tho mnrdered (by hie brother). ‘Then tiking the aidn of the mjored party, the king may punish the other (the seilitiote minister), a
+Or instigated by a spy, the bvather of « xeditiags minister may put forward his claim for juheritance, While the claimant is lying at nivht at the door of the house af the seditious minister or elaewhare, a flery apy (WAtAwa) tiny
+Tonrder him and declare * Alas! tho claimant for inliceltance 16 tho mnrdered (by hie brother). ‘Then tiking the aidn of the mjored party, the king may punish the other (the seilitiote minister), a
 
-Sples in the presence of m seditious minister may tireaton to beat hia brother claiming inheritance. Then “while’thy elaimant is lying nt the dior ef, Gta’ ....,...... na before.
+Sples in the presence of m seditious minister may tireaton to beat hia brother claiming inheritance. Then
+“while’thy elaimant is lying nt the dior ef, Gta’ ....,...... na before.
 
 The game proceedings will explain the quarrel fraudu lently eatised to crop up between any two seditious ministers, in whose family & son or a father haw hadsexunl intercourse with 4 danghter-in-law, or » lrether with the wife of another brother.
 
-A spy muy flatter to the vanity of a seditious ministers san of entice manners and dignified eondnet ¥ balling hina “Though thon art the king's son, thou wrt kept here in. fear of enemies.” The king may secretly honour this deluded porson and tell him that “apprehending danger
+A spy muy flatter to the vanity of a seditious ministers san of entice manners and dignified eondnet ¥ balling hina
+“Though thon art the king's son, thou wrt kept here in. fear of enemies.” The king may secretly honour this deluded porson and tell him that “apprehending danger
 from the minister, | have pnt off thy iatallation, though
 thot hust attained the age of heir apparent." Then the spy may instigate him to murder the minister. ‘The task being accomplished, he, too, may be pot to death in the same spat under the ples that he is @ parricide,
 
@@ -8593,14 +9461,17 @@ Fuiling these measures, the king may send a aeditions
 
 or to set 1p a new superintendent of countries or of bowndaries in a Jocality bordering upon u wilderness, or fo bring under
 
-control is highly-rebellious city, arto folcli a caravan bringing inthe tribute due to the king from 4 neighbouring country, In an affray (that enanes in consequence of the, above jmlesion) either by day or at night, the flery spies, or sapien ander the guise of roblwra (pratirodhaka) may mupiler the miniater and declare that he was killed in the little.
+control is highly-rebellious city, arto folcli a caravan bringing inthe tribute due to the king from 4 neighbouring country,
+In an affray (that enanes in consequence of the, above jmlesion) either by day or at night, the flery spies, or sapien ander the guise of roblwra (pratirodhaka) may mupiler the miniater and declare that he was killed in the little.
 
-While marching ogainat an enemy or bein ig enga ml im sports, the king aay end for bis eeditions jitaker for a interview. Whilt londing the ministers to the king, flery Be with concealed weaporis ahall, in the midille enclosure wf the king's pavilion, offer themuelyes to be searched for admittanes into the interior, and, when caught}, with their weapons by the door-keepera, declare thempelves to be the deeomplices of the seditious ininiaters. Wayine made this aiuir known t6 the public, the dour-keepers shall pul the mibjaters to death, and in the plyce of the flery spies, home
+While marching ogainat an enemy or bein ig enga ml im sports, the king aay end for bis eeditions jitaker for a interview. Whilt londing the ministers to the king, flery
+Be with concealed weaporis ahall, in the midille enclosure wf the king's pavilion, offer themuelyes to be searched for admittanes into the interior, and, when caught}, with their weapons by the door-keepera, declare thempelves to be the deeomplices of the seditious ininiaters. Wayine made this aiuir known t6 the public, the dour-keepers shall pul the mibjaters to death, and in the plyce of the flery spies, home
 others are to he hanged. |
 
 While engaged in sports outside the city, the king may honour his. seditioia ministers, with anahietiectalion stoa ne hie awn, A woman «if id chericter under the ptise of the queen tiny be eanght inthe apertmentof these ministers nid steps may he taken against ther as before,
 
-A sance-maker or n-sweotmont-mnker may reqiest cf A seditious minister some sance and sweetment by flattering him— “thou alone art worthy of such things.” Having mixed those two things and half « cup of water with poison, he tiny wubstitute those things tn the luncheon (of the king) oiteide the city. Having made this event Imown. to the public, the king may put them (the minister and the cool') to death under the plea that they are potsoners,
+A sance-maker or n-sweotmont-mnker may reqiest cf
+A seditious minister some sance and sweetment by flattering him— “thou alone art worthy of such things.” Having mixed those two things and half « cup of water with poison, he tiny wubstitute those things tn the luncheon (of the king) oiteide the city. Having made this event Imown. to the public, the king may put them (the minister and the cool') to death under the plea that they are potsoners,
 
 If & seditinws winister iv addicted to witchcraft, a spy under the yruise of an accomplighed wizard may muke hin believe that by manifesting (in witchoraft) any one of the beatiful things—a pot contaming an alligator, or a tortome or crab —he can attain his desired end, While, with this belief, he is engaged in the aot of witcheraft, a epy tay
 
@@ -8611,7 +9482,8 @@ own death by his-prochivity to witehoralt. |
 
 S00 KAUTILYA'S
 
-A apy ander the guise of a physician may make a soditions minister believe that he is anfforing from n fatal ‘or incurable disease and contrive to poison him while
+A apy ander the guise of a physician may make a soditions minister believe that he is anfforing from n fatal
+‘or incurable disease and contrive to poison him while
 prcscribing tnedicine and diet to hin, |
 
 Spier ander the guise of sauce-makers and sweet mentmakers taay, when opportunity occurs, contrive fa poison
@@ -8634,7 +9506,8 @@ When there arises.a quarrel among seditiens perkena, fiory spies tay seb fire te
 
 ABTHASASTRA 301
 
-Byles inay induced editions persona in forta or in country parts fo ie wach obher's guests ot a dinner in which sip way wiininistey poison; and fiir this offenea others Ue ‘iundieant wurnan any delndo a seditious eltef of a iintriet into the belief that the wife, daughter, or dauphterin-law of another seditious chick of another district loves the former, She-may take the jewellery which theadeluded cinef pivos her (for delivery to the wilh, daughtor, ele... mand, presenting 1h before the other chie!, narrate that this chief m the pride-of his youth makes love to the wther's wife, dmighter, or danghter-in-law, Wher at night «duel armen hotweott the two chiefs, etc, ax before,
+Byles inay induced editions persona in forta or in country parts fo ie wach obher's guests ot a dinner in which sip way wiininistey poison; and fiir this offenea others
+Ue ‘iundieant wurnan any delndo a seditious eltef of a iintriet into the belief that the wife, daughter, or dauphterin-law of another seditious chick of another district loves the former, She-may take the jewellery which theadeluded cinef pivos her (for delivery to the wilh, daughtor, ele... mand, presenting 1h before the other chie!, narrate that this chief m the pride-of his youth makes love to the wther's wife, dmighter, or danghter-in-law, Wher at night «duel armen hotweott the two chiefs, etc, ax before,
 
 The prince or the cammander of the army may confor some benefit apon such inimical persons ae have heen Gowed down by a seditiowsarmy, and may doclrn his displensure
 
@@ -8646,14 +9519,17 @@ Whoever amony the sana of the seditious persons thus jut down ahows to pertirban
 
 tarbance either in the present or fature, the king may award punishments in kectel both apon hisown sab jects and those who apholid the enemy's cnn,
 
-[Thus ends Chapter [, “Coneerning the Awards of Phnishinents” in Book VV, “The Coudnet of Courtiars "ol the Arthawistra of Kautilye. End ol the ninety-first chapter from the beginning.)
+[Thus ends Chapter [, “Coneerning the Awards of
+Phnishinents” in Book VV, “The Coudnet of Courtiars "ol the Arthawistra of Kautilye. End ol the ninety-first chapter from the beginning.)
 
 CHAPTER LU.
-WErLANIsHMEST Di THE TREASURY. — - ‘Tire king whe finda hiuswE in = great financial trouble
+WErLANIsHMEST Di THE TREASURY. — -
+‘Tire king whe finda hiuswE in = great financial trouble
 
 802 KAUTILGA'S
 
-such parte of his country as depend solely upon min for water and are rich in grain, he may demand of his subjects oné-thinl or one-fourth of their grain avcording to their capacity, MMe shall never demand of such of his subjects as live in tracta of anididle or low quality; nor of people who ure uf great help in the construction of fortifications, ripe buildings, rowle for traffic, colonisation of warte lands, exploitation of mines, and formation af forest-preserves for timber and, olophante; nur of people who five ch the border af his kmgdom or who have not enough subsistence, Ho shall, on the other hand, wupply with prain and eattle those who colonise waste funda. He may purchase for fold one-fourth of what remame. after deducting ie muweli of the grain os je required for seeds und subsistence of his subjects, He shall avoid the property of forest tribes, us well as of Dritmrans: ioarmed in the Vedas (érotriva). He may purchase this, too, offermg favourable price (to the awoers), Wailing these mensnores; the servants of the collector-genaral may prevail upon the peasantry to raise sumer cropy, Saying that double the amount of fines will be levied from those who are guilty (among pousunis), thoy (thé king's enployees) shall sow ereds im sowmg seasons.
+such parte of his country as depend solely upon min for water and are rich in grain, he may demand of his subjects oné-thinl or one-fourth of their grain avcording to their capacity, MMe shall never demand of such of his subjects as live in tracta of anididle or low quality; nor of people who ure uf great help in the construction of fortifications, ripe buildings, rowle for traffic, colonisation of warte lands, exploitation of mines, and formation af forest-preserves for timber and, olophante; nur of people who five ch the border af his kmgdom or who have not enough subsistence,
+Ho shall, on the other hand, wupply with prain and eattle those who colonise waste funda. He may purchase for fold one-fourth of what remame. after deducting ie muweli of the grain os je required for seeds und subsistence of his subjects, He shall avoid the property of forest tribes, us well as of Dritmrans: ioarmed in the Vedas (érotriva). He may purchase this, too, offermg favourable price (to the awoers), Wailing these mensnores; the servants of the collector-genaral may prevail upon the peasantry to raise sumer cropy, Saying that double the amount of fines will be levied from those who are guilty (among pousunis), thoy (thé king's enployees) shall sow ereds im sowmg seasons.
 Wien crops are rie they may beg a portion of veretably und other ripe produce except what i¢ gleaned in the form if vegetables ani) grains. They shall avoid the grains doattered im lurvest-tields, 40 that they may be: itiliseel > jn iualing offerings to gods and ancestors on occasions of worship, in feeding cows, or for the snbsistence of menddicattes ani) village employees (grdmabiritaka).
 
 Whoever concealt his own grain shall pay wv fine of gight times the amount in each kind; and whoever steals the crops of another person sbull pay a fine of fifty. times the anwunt, provided the robber belongs to the: auue cormmuanity (sverarga): but Wf he i « foreigner, he shall be pul te death. ,
@@ -8669,15 +9545,21 @@ A UTHASASENA 05:
 animiile, and pirtish with tho first umercement those who tride in any artiolé without obtaining license from the king. So much for demands on eulfivatora.
 
 Merchants dealing in gold, silver, diamonds, precious stones, pesrls, coral, horses, and elephants shall poy 50 kavaa.
-These that trade in cotton threads, clothes, copper, brass, bronze, sandal, medicines, and Hyuor shall pay 40 dara, Thowe that teode in grains, liquids, ametila (loka), and denl with curts. shill jay 30 kuras, Those that carry on their trade in pluses (kava); ond also artisans of fine workananahiy ahiall pay 2O cere Articles of inferior workman. ship, a8 well ne those who keep prostitutes, uhall poy 10 garax. “Those tivat trade in firewood, bamboos, stones, earthen-pote, cooked rice, und vegetables shall yay 6 Karas.
+These that trade in cotton threads, clothes, copper, brass, bronze, sandal, medicines, and Hyuor shall pay 40 dara,
+Thowe that teode in grains, liquids, ametila (loka), and denl with curts. shill jay 30 kuras, Those that carry on their trade in pluses (kava); ond also artisans of fine workananahiy ahiall pay 2O cere Articles of inferior workman. ship, a8 well ne those who keep prostitutes, uhall poy 10 garax. “Those tivat trade in firewood, bamboos, stones, earthen-pote, cooked rice, und vegetables shall yay 6 Karas.
 Dramatists and prostitutes shall pay ‘half of their wages.
 The entire property of goldanuths shall be taken possession of; and no offence of theim shall be forgiven; for they carry, on their frandulont trade while pretending at the sume time to he honest and innucent. So much about demands on merchants,
 
-Persons rosting cocks and piga aliall surrender to the Government half of their stock of animal), Thon that roar inferior anioils shall give one-sixth. "Chow that keep cows, buffaloes, mules, neses, and camels ahall vive-one-tonth (of. their live-stock). Those who ‘maintain prostitutes (handhakiposhaka), ehall, with the help of women noted lor ther beauty and youth. j in the service of the king, collect revenue. So mach about demands on herdumen:
-Shich deranils shill be made only once and never twice, When éuch demands ure not nuide, the collector gener] shall souk subscriptions * from citizens and country people ike under filae pritancm of carrying this or that kind of business. Persons taken in concert dhall ubliely, pay handsome donations nnd with thie exampli, \ ini many demand of others among his subjecta, Spies powmnp as citizens shall revite those who pay lesa. Wealthy persens may be requested bo give we mn oh of thei -pold as thoy can.
+Persons rosting cocks and piga aliall surrender to the
+Government half of their stock of animal), Thon that roar inferior anioils shall give one-sixth. "Chow that keep cows, buffaloes, mules, neses, and camels ahall vive-one-tonth
+(of. their live-stock). Those who ‘maintain prostitutes
+(handhakiposhaka), ehall, with the help of women noted lor ther beauty and youth. j in the service of the king, collect revenue. So mach about demands on herdumen:
+Shich deranils shill be made only once and never twice,
+When éuch demands ure not nuide, the collector gener] shall souk subscriptions * from citizens and country people ike under filae pritancm of carrying this or that kind of business. Persons taken in concert dhall ubliely, pay handsome donations nnd with thie exampli, \ ini many demand of others among his subjecta, Spies powmnp as citizens shall revite those who pay lesa. Wealthy persens may be requested bo give we mn oh of thei -pold as thoy can.
 Thos who, of ther own accord or with the Intention of doing good, offer their wealth to the king velit be honoured
 
-A Siw design connate oe 4 Tibdbhtete, beg beterroloo,
+A Siw design connate oe
+4 Tibdbhtete, beg beterroloo,
 
 HO KAUTILYA's
 
@@ -8707,7 +9589,8 @@ Or alse dt apy, in the garb of a rich nierchant, oF a poal fick merchunt famunw 
 Hold for vache kinds of merchandiae to be procured froin abroad, Alter having done this he muy allow himeelf to he
 robbed of it the game night. |
 
-Prostitute apices under the garb of chuste womeh, mny cause thermaclyes ta be ehamoured of persis who ira ‘peditious, No sooner are the seditious persone seen within the wbhode of the femuli spica than they ehall be seized and their property cotfiseated to the Government. Or whenever o qudrrdl urisea between any two seditions parties of the sani funiily, poisoners, previously engaged for the. pur pe, may admintster poison to one party; und the other party may be accused of the offence and deprived of therr property.
+Prostitute apices under the garb of chuste womeh, mny cause thermaclyes ta be ehamoured of persis who ira
+‘peditious, No sooner are the seditious persone seen within the wbhode of the femuli spica than they ehall be seized and their property cotfiseated to the Government. Or whenever o qudrrdl urisea between any two seditions parties of the sani funiily, poisoners, previously engaged for the. pur pe, may admintster poison to one party; und the other party may be accused of the offence and deprived of therr property.
 
 An wuteast, onder the guise of w high-bern nin, may thim fram o seditious person ~ lirge amount of money professed to have been pisces in the lutter's custody by the claimant, or a large debt qoutes apes the seditions peron, ara share of parental property. (An outemst) ininy iféteni to he the cneaipl a. seditians parson; and he may represent the wife, danghter, or daughter-in-law. of the seditions porson us o slave-wornmn or as his_own wile; and when the ortenst ia lying at the door ‘of the seditious permon’s howe at night or ie living elaewhore, 1 fiery spy may mirder him and doclare;—"'The claimant (af his own property: or wits) hos been time lalfed.” And for this offence others (i.e, the seditiows person and his follownrs)
 
@@ -8715,7 +9598,8 @@ S806 KAUTILTA's
 
 Or a spy, under the garb of an. ascetic, may offer
 
-inducements to a sedikions person to noquire more wealth by ‘twkiny im wid the art of wikeheraft, and say;—“T am pro-
+inducements to a sedikions person to noquire more wealth by
+‘twkiny im wid the art of wikeheraft, and say;—“T am pro-
 
 : ei ficient in such witcheraft aa brings inexhanetible wealth, or
 ontitles «| man to gut admission inte the king's palace, or
@@ -8726,7 +9610,8 @@ fife of one’s enoniy, or can lungthon the duration of one's life, or can give 
 
 seditions person ehows hig desire to carry on the process of
 
-wittheraft securing wealth, the spy may make nich offer-Inge, consisting of flesli, wide, anid semi to the deity imesr gg 20 altar in a burial-ground wherein « dead bevy ef ethan or of a child with # little quantity of inoney his been previously hidden. After the performancs af worship is over, the hidden treasure miv be dug ont and the hati tict parson may be told that aa the offerings fell kbhort, the treasure is. roportionately small: that Uhe richest W offerings whould be fuade tc ucquire vast amount bf treasure, und that he niay purchase with the nowly-aen vir wenlth rich offerings. "Then he may ke caught in the very
+wittheraft securing wealth, the spy may make nich offer-
+Inge, consisting of flesli, wide, anid semi to the deity imesr gg 20 altar in a burial-ground wherein « dead bevy ef ethan or of a child with # little quantity of inoney his been previously hidden. After the performancs af worship is over, the hidden treasure miv be dug ont and the hati tict parson may be told that aa the offerings fell kbhort, the treasure is. roportionately small: that Uhe richest W offerings whould be fuade tc ucquire vast amount bf treasure, und that he niay purchase with the nowly-aen vir wenlth rich offerings. "Then he may ke caught in the very
 iet of purchasing commodities for offormeg. |
 
 A female spy, under the garb uf a bereaved author, my (in connection with the above casd) raige an salir, verying that her child was murdered (for the Purpose witcheruft},
@@ -8752,10 +9637,12 @@ Mensures such aa thy abovi shall be taken only fuystined the seditious nnd the w
 
 *Jitst as frnils are gathered from a garden ap often as they beeowe ripe, so revenue shall be collected as offen ae it beeommes ripe, Collection of revenue or of fruits, when unripe, shall never be carried on, lest thee source may le injured, causing inimense trouble,
 
-[Thos ends Chapter 1, “Replenishment of tho ‘Tren sttvy” in Book Vo “The Condnet of Courtiers” of the Arthutistes of Kautilyn. End of the ninety-second chapter
+[Thos ends Chapter 1, “Replenishment of tho ‘Tren sttvy” in Book Vo “The Condnet of Courtiers” of the
+Arthutistes of Kautilyn. End of the ninety-second chapter
 fron) the beginning. |
 
-CHAPTER OT, CHOOMCKINING HOUBSISTENCH TU GUVENAMENT BEHVANTS,
+CHAPTER OT,
+CHOOMCKINING HOUBSISTENCH TU GUVENAMENT BEHVANTS,
 
 PS \pecordanes with (the requirements of hiv forty and
 
@@ -8773,7 +9660,8 @@ the spit of unthininem to work. He slionld not yidlate the eotirae of riyhtoonan
 
 all (cach receive) 48,000 (pawas pet miter lina). With this amount of subsistence, they will scracely yield themselves Lo tomptution and hired! y be discontented.
 
-The door-keoper, the superintendent of the harem (antarpaindiien,) the ctrtrimander Hopmecsee the collectorgeneral, and the chumberlam, 24,000. With this amount they bectme serviceable,
+The door-keoper, the superintendent of the harem
+(antarpaindiien,) the ctrtrimander Hopmecsee the collectorgeneral, and the chumberlam, 24,000. With this amount they bectme serviceable,
 
 i irae tt & beter reads cxmudagunadens, ou cemedaweie * ng thas whilel ives
 
@@ -8783,7 +9671,8 @@ i irae tt & beter reads cxmudagunadens, ou cemedaweie * ng thas whilel ives
 
 parte and of boundaries, 12,000. With this thoy will be bowl ibn powerfitll supporters of the king's cane.
 
-Tho chief of military corporations, the chidla of ele Dhants, of horses, of chariots aud of infenteyand cominisstoners (prdeabpirah), 4000; With this amount they dun huve a food following in their own communitios.
+Tho chief of military corporations, the chidla of ele
+Dhants, of horses, of chariots aud of infenteyand cominisstoners (prdeabpirah), 4000; With this amount they dun huve a food following in their own communitios.
 
 The Superintendents of infantry, af cavalry, of thaviols and of clophants, the guards of timber and Wdephant forests,
 4,000. |
@@ -8805,7 +9694,8 @@ The hongurable play-mate of the king “iryaynkta), the tlophant-triver, the sor
 
 A messenger of iiidle ypiality whall receive 10 panas for euch yojana he travela; and twice ay much when he travels from 10 to 100 yojanns,
 
-Whoever repensents the king in the rdjasdya ond other pacrifices chill get three times a4 much ai is pod to others Whe are equal to him jn learning ; and tho clitrioteer of the king Gin the sacrifiona), 1,000,
+Whoever repensents the king in the rdjasdya ond other pacrifices chill get three times a4 much ai is pod to others
+Whe are equal to him jn learning ; and tho clitrioteer of the king Gin the sacrifiona), 1,000,
 
 Spiew. euch as the fridulent (Adpative), the indifferent tuddaathita), the disuse-holder, the merchant, and the weoetie
 
@@ -8834,7 +9724,8 @@ Thos tho king shall aot only inaintain hie seevanits, hittalay itereine their sn
 
 Substituting one -Adhakw for the sniary of 60 pands payment in gold may be commmted for that in kind,
 
-Footmen, horses, chariots, and elephants hall be given necessary. Lraming in the art of war at -annrise, onal) days Imt thoso of conjunction (of planets >) on these ooeasiuns of
+Footmen, horses, chariots, and elephants hall be given necessary. Lraming in the art of war at -annrise, onal) days
+Imt thoso of conjunction (of planets >) on these ooeasiuns of
 
 S10 EAUTILYA'S
 
@@ -8849,7 +9740,8 @@ When weapons are oithur Jost ar spailt, the superinlendent phall pay dooble thei
 
 Boundary-guards shall take away the weapons and armour possessed by cumvans inless the latter are provided with « passport to travel with weapons.
 
-When starting on a military tow, the king aball put his army inaction. On ench occasions, apies, under the eh of merohanta, shall su bly to military stations all ‘kinds of merchandise for double the quantity of the same to be repaid in future. Thus not only is there afforded an opportanity for the gale of the king's morchandise; but algo is there a way opened for @ good return for the wages paid,
+When starting on a military tow, the king aball put his army inaction. On ench occasions, apies, under the eh of merohanta, shall su bly to military stations all
+‘kinds of merchandise for double the quantity of the same to be repaid in future. Thus not only is there afforded an opportanity for the gale of the king's morchandise; but algo is there a way opened for @ good return for the wages paid,
 
 Thos, when both the reeeipte and expenditure are properly cared for, the king will never find titneelf in finuwnchal or military diffionl ties.
 
@@ -8857,7 +9749,10 @@ Sueh are the alternatives with regard to subsistence and wages.
 
 “Spies, prostitutes, irtisans, singers, and aged ruilitary officers shall vigilantly examine the pure or impure conditet of military men. -
 
-[Thus ands Chapter IT, “ Concerning Subsistence to Government Servanta” in Book V. “The Conduct of Couriers” of the ArthoAistra of Kanutilya. End of the ninety-third chapter from the beginniny,
+[Thus ands Chapter IT, “ Concerning Subsistence to
+Government Servanta” in Book V. “The Conduct of
+Couriers” of the ArthoAistra of Kanutilya. End of the
+ninety-third chapter from the beginniny,
 
 CHAPTER IV.
 Tre Coxpiwitr or «a Cornrizn.
@@ -8868,7 +9763,9 @@ ABTHASASTHA. $l)
 
 interested friend, seek the favour ofa king who ia endowed with aminble qualities and is pocaested of ull the elements of covercignty” He may court the favenr of any king provuled he thinks>—JoAt a8 Lam in need of a patron, so 1m this king pessesaed Of w taste [or good advice and te of moniable character. He may even court the favour af such o king aa in poor and destitute of thy vlenents of wovereipnty, hurt dever of such o ond we is of a depraved character: whoever, os a king, i# destitute of good temper and aminble character cannot, hy reason of hin habitual hatred of the scence of polity undan inborn proclivity to evil ways, nunmtamn ne sovereipniy, though he is possessed of immense sovereign power.
 
-Having obtained adinittance ty an amiable king, die shall. give the king instructions im sciences, Absence af enbtyadiction from the king will render bia powition secure, When his opinion is sought about present or future ‘echumes needing much thonuglit and consideration, he mny boldly and sensibly, and with no fear of contradiction from thé assembly af ministers, pronounce his opmion so ns to le in harmony with the principles of rmghteousness and econoniy. When required, he may answer questions on paints of righitooosness and economy (and tell the king :—)
+Having obtained adinittance ty an amiable king, die shall. give the king instructions im sciences, Absence af enbtyadiction from the king will render bia powition secure,
+When his opinion is sought about present or future
+‘echumes needing much thonuglit and consideration, he mny boldly and sensibly, and with no fear of contradiction from thé assembly af ministers, pronounce his opmion so ns to le in harmony with the principles of rmghteousness and econoniy. When required, he may answer questions on paints of righitooosness and economy (and tell the king :—)
 
 “ Pallowing the rule that there should be no dvlav in putting down by force even strong confederacy of wicked péople, you should apply foree against the wicked, if they hive a strong anpport; do not deapise my advice, charactor und secret; and by means of guestures, T shall provent you from inflicting punishments on any one, when you are roing to diy so either wilfully or under provoostion.”
 
@@ -8907,7 +9804,8 @@ heginning. |
 
 ARTHASANTRA 413
 
-CHAPTER V, Trte-seuvixa
+CHAPTER V,
+Trte-seuvixa
 
 Wien cnployed as” minister, he (the courtier) shall show the net reverie that ramen after all kinds of ex peniitur dre met with, He shall lao give thevxadt
 
@@ -8931,7 +9829,8 @@ sports accompaniad by (the courtier) ; consults (the courtier)
 
 when in trouble; honours the followers of the courtier: reverts the secret; honoury the courtier more and more: mives him wealth; and: averts his-trouhles;—these. are the mignsof the King's sutiefaction (with the courtiar),”
 
-‘The reverse of the above indicates hie (the king*s) die meure. Still, we shall describe thom in plain terme :— Angry appearance when the courtier is in sight; evading or refnaal to hear bis speéch; vo inclinution ta give hims seal Or to sea him;: change in sylinbles ‘ani] Nocera while talking to him; seemg with one ik brove-bauting
+‘The reverse of the above indicates hie (the king*s) die meure. Still, we shall describe thom in plain terme :—
+Angry appearance when the courtier is in sight; evading or refnaal to hear bis speéch; vo inclinution ta give hims seal Or to sea him;: change in sylinbles ‘ani] Nocera while talking to him; seemg with one ik brove-bauting
 
 ag; biting the tipe:; rise of aweat; lard he oe meray
 
@@ -8957,7 +9856,8 @@ Kinjalka says that (he is like) an elephant pouring over water,
 
 Pisunoa ia of opinion that ane should declare him to be achariot-horse, _
 
-The son of Pisuna anys tht mortification ensues When his opponent is courted.
+The son of Pisuna anys tht mortification ensues
+When his opponent is courted.
 
 When wealth and honour are discontinned, auch a
 
@@ -8971,7 +9871,8 @@ the king,
 
 friends; the defects of his master, and thin come back to his original place, no tiubter whether the king is alive or dead.
 
-(Thos ends Chapter V * Time-serving ’ ” in Book: V, “The Conduct of Courtiers" of the Arthéaatra of Kautilya.
+(Thos ends Chapter V * Time-serving ’ ” in Book: V,
+“The Conduct of Courtiers" of the Arthéaatra of Kautilya.
 End of the ninety-fifth chapter from the beginning. ]
 
 t The maaning of the above seven pacaapes je not clearly known,
@@ -8980,17 +9881,21 @@ t The maaning of the above seven pacaapes je not clearly known,
 
 ARTIASASTRA als
 
-ConsoLmbarion or THE KINGDOM AND ABSOLUTE SOVEREIGNTY,
+ConsoLmbarion or THE KINGDOM AND ABSOLUTE
+SOVEREIGNTY,
 
 ‘Tar minister shall thus avert the calamities in whith theki
 
 is involved; long before the apprehended death of | the
 
-king, he shall, in concert with hia friends und fol-Lites llow visitors to the king once ina month or two (and avoid their visits on other oceasions) ander the plem that the king is engaged in performing mucl rites aa are caloulated to avert national calamities, or aro destructive of enemies, or capable of prolonging life or of procuring a son.
+king, he shall, in concert with hia friends und fol-
+Lites llow visitors to the king once ina month or two (and avoid their visits on other oceasions) ander the plem that the king is engaged in performing mucl rites aa are caloulated to avert national calamities, or aro destructive of enemies, or capable of prolonging life or of procuring a son.
 
-On appropriate occasions, he may shew a pseudo-king not only to the people; but also to messengers cominy from . friends or enemies; and this (fnlee) king shall make the minister his mouth-piece in conversing with them aps deserved, And through the medium of the gate-keeper and the officer in charge ofthe harem, the tmihister shall (pretend to) receive the orders of the king. -Displeasure or mercy to wrong-doers shall be shewn only indirectly.
+On appropriate occasions, he may shew a pseudo-king not only to the people; but also to messengers cominy from . friends or enemies; and this (fnlee) king shall make the minister his mouth-piece in conversing with them aps deserved, And through the medium of the gate-keeper and the officer in charge ofthe harem, the tmihister shall
+(pretend to) receive the orders of the king. -Displeasure or mercy to wrong-doers shall be shewn only indirectly.
 
-Both the treagury and the army shall be kept under the command of two ‘reliable and confidential persons and Lr stata locality, either within the fort or at the boundary of the kingdom.
+Both the treagury and the army shall be kept under the command of two ‘reliable and confidential persons and
+Lr stata locality, either within the fort or at the boundary of the kingdom.
 
 Cognates, princes, and other chiefs of the royal family may be-employed in works such as the capture of a chief who, employed as a commander of a fort or the tructa of wilderness, has turned inimical along with « strong bund of aut 7 ; or they may be sent on an expedition full of difficulties, or to vimit the family of the king's friend.
 
@@ -9064,7 +9969,10 @@ yieen, and tell the other iinistwrs :—*'lhis i your caate
 
 own valour amd deseent; thie thoy) is merely fag; and yourselves are the lords; pray, how shall Pact ’?"
 
-An he is saying thie, others, jaken in confidénce befure, hall fay ma reply:—" Who else than the ond of your lead Heiiile of protecting the mass of the people of the four castes of Qe king”? ‘Then the ather tinisters will cer Linke agree to it = Avvordingly he shuwll jnatall @ prince, a princess, dr the pregnant queen, and dhew him or her fo tll the royal relations as wall aa to the messengers coming from friends or enemies, He -alall provide the ministers and woilitery officars with increased gubsistence and salary, promising them that“ ‘Thia (boy) will, after attaining fall Age, increase your emolument still more.” He shall like’ wise prowise the chief officers in charge of the forts and country parts as well as the parties of both the friends snd enemies, He shall then take necessary stepa to educate and train the prince,
+An he is saying thie, others, jaken in confidénce befure, hall fay ma reply:—" Who else than the ond of your lead
+Heiiile of protecting the mass of the people of the four castes of Qe king”? ‘Then the ather tinisters will cer
+Linke agree to it = Avvordingly he shuwll jnatall @ prince, a princess, dr the pregnant queen, and dhew him or her fo tll the royal relations as wall aa to the messengers coming from friends or enemies, He -alall provide the ministers and woilitery officars with increased gubsistence and salary, promising them that“ ‘Thia (boy) will, after attaining fall
+Age, increase your emolument still more.” He shall like’ wise prowise the chief officers in charge of the forts and country parts as well as the parties of both the friends snd enemies, He shall then take necessary stepa to educate and train the prince,
 
 Or he may install a child begotten on the princess by
 a tian of the same enate. |
@@ -9085,7 +9993,8 @@ As to the king, he may provide him with new chariots, horses, jewels, drees, wom
 
 the king's favonriles, teach hin the principles of
 
-polity with illustrations, taken from the Jtiddsa ond Purdua,
+polity with illustrations, taken from the Jtiddsa ond
+Purdua,
 
 “Having taken the garth gf an necomplished ascetic, the minister may ingratinte himself with the king; and having brought ‘the king under his infludnee, he tay take coercive meacure against the seditious.
 
@@ -9144,7 +10053,10 @@ sojourn, ever and everywhere invineible, endowed with the power of endurunes, tr
 
 _ Coming down. directly from futher and grandfather. long-standing, open to canvintion, never falling foul, wt maymble'of making preparations for war qdivily end oi a large scale, te tho best friend,
 
-Not born of & hoyal fauily, growdy, possessed of a meun nkarninbly of roinisters, with disloyul mihjeeta, evar doing Uttriviltootn wits, of litte clameter, addinted to ment plan ‘wires, devoid of enthusinem, trusting to fate, indiserest in
+Not born of & hoyal fauily, growdy, possessed of a meun
+nkarninbly of roinisters, with disloyul mihjeeta, evar doing
+Uttriviltootn wits, of litte clameter, addinted to ment plan
+‘wires, devoid of enthusinem, trusting to fate, indiserest in
 
 4 ; nekion, power less, Helpless, inmpertenit, unl cya injuri,
 
@@ -9155,14 +10067,18 @@ aprooted:
 
 of their exeellint clavactevistics are paid to be tho limbelike elomonts of sovereignty,
 
-"A wien king cam muke oven the poor and rfsernbile olumenbe if his.sovereignty happy aad proaparcua; Lut ib Wicked king will aurely destroy the moat prospiroud and Joyal clanuztte af hiw kingdom.
+"A wien king cam muke oven the poor and rfsernbile
+olumenbe if his.sovereignty happy aad proaparcua; Lut ib
+Wicked king will aurely destroy the moat prospiroud and
+Joyal clanuztte af hiw kingdom.
 
 _ “Hence vn king of untiphteotd aharneter wud of -vicinne habite will, Hhongh he ts an empurie, tall puey either to the tury of bis.own subjects or to tint of his euenies,
 
 *Thit 4 wite king, trained ite pralitins, will, though hie possessét o sruell territory, conquer the whalo earth with the holp of tho best-fitted wlarmenty of his miveroigniy, and
 will never ba defoutod* rt |
 
-Thikiends Chapter I“ 'Tho Elements of Sovaroipnty in Book VI, “The Source of Sovereyzn States of the Arthusiatra of Kuntilys, Hind of the ninety-seventh chayiter froth the bepinning, 7
+Thikiends Chapter I“ 'Tho Elements of Sovaroipnty in Book VI, “The Source of Sovereyzn States of the
+Arthusiatra of Kuntilys, Hind of the ninety-seventh chayiter froth the bepinning, 7
 
 ‘ ha, TY,
 
@@ -9183,7 +10099,8 @@ ggg J etorioration, stagnation, and progress are the three hapecta of position.
 
 Those causes of human make which affect position are policy and impolicy (raya anil apanaya) ; fortune and musseat (aya and anaya) are providential causes, Causes, both human and providential, govern the world and its affairs,
 
-What is unforeseen is. ptovidential; here, the attuinment of that demred end which seemed almost Jost is (termed) fortune.
+What is unforeseen is. ptovidential; here, the attuinment of that demred end which seemed almost Jost is
+(termed) fortune.
 
 What is anticipated i¢ human; and the attainment of o desired ond as anticipated is (due to policy),
 
@@ -9197,7 +10114,8 @@ The king who is likewise situated close to the enemy, bat separated from the con
 
 A neighbouring foe of considerable power is atvled an enemy; and when he is involved in calamities or has taken
 
-himself to evil ways, he becomes assailable; and when he has httleorno help, he becomes destructible; otherwise (i¢., When he is provided swith some help), he deserves to be hhorassed or reduced. Suth are the aspects of an enemy,
+himself to evil ways, he becomes assailable; and when he has httleorno help, he becomes destructible; otherwise
+(i¢., When he is provided swith some help), he deserves to be hhorassed or reduced. Suth are the aspects of an enemy,
 
 Tn front of the conqueror and close to his enemy, there happen to be situnted kings such as the conqneror's friend, next to him. the enemy's friend , and next to the Inst, the conqueror’s friend's friend, and vext, the enemy's friend's
 friend. |
@@ -9214,7 +10132,8 @@ The king who ocoupies a territory close to both tho
 
 ia. capable of helping both the kings, whether united or disunited, or of resisting either of them individually 19 termed » Madhyame (medintory) king.
 
-He who 1 situated beyond the territory of any of the above kgs and who is very powerful and capable of helping the enemy, the conqueror, and the Madhyama king together or individually, or of resisting any of them individually, ie a neutral king (udésina)—these ure the (twelve) primury kings.
+He who 1 situated beyond the territory of any of the above kgs and who is very powerful and capable of helping the enemy, the conqueror, and the Madhyama king together or individually, or of resisting any of them individually, ie a neutral king (udésina)—these ure the
+(twelve) primury kings.
 
 “Phe conqueror, his friend, and his: friend's friend are the three primary kings constituting a circle of stutes, As each of these three kings possesses the five elements of soversignty, such as the minister, the country, tho fort, the treacury, and the army, # circle of states consists of
 
@@ -9226,7 +10145,8 @@ Bach of the twelve pritmmary kings shall have their tlements of fovercignty, pow
 
 Strength is of three kmds; power of doliberation js intellectual strength: the possession of & prosperonis treasury and a strong army j4 the strength of soverelpnty; and martial power is physical strongth.
 
-The en is also of three kinds; that which is attainabte by deliberation js the end of deliberation; that whieh Wttiainable by the strength of sovereignty ia the end of sivereiyntys and that which ia to Ie secured by perseveranve is the and of nimrtial qewey,
+The en is also of three kinds; that which is attainabte by deliberation js the end of deliberation; that whieh
+Wttiainable by the strength of sovereignty ia the end of sivereiyntys and that which ia to Ie secured by perseveranve is the and of nimrtial qewey,
 
 The possession of power ani) happiness in a greater
 
@@ -9240,7 +10160,8 @@ A king whois equal to hia eneniy in! the matter Of hia raversign dloments shall)
 
 apiring: ugninst his enemy, endeavour to throw his eniniy's power inte the shade; or if he thinks:—
 
-“Tiat ry endmy, possessed as he is of immense power, will yet in the near future, burt the elements of his own sovereimty, by using contimelions language, by inflict Ing Aeverd puliishimonts, and by squanleriny his wealth;
+“Tiat ry endmy, possessed as he is of immense power, will yet in the near future, burt the elements of his own sovereimty, by using contimelions language, by inflict
+Ing Aeverd puliishimonts, and by squanleriny his wealth;
 Unt thonph attaining soccess fur atime yet he will blindly take himaelfto hunting, gaubling, dritking and women!
 
 y) Theta The “echtele pf alilee; th yarn Un’ ae fsa (thn al Recs eis
@@ -9256,7 +10177,8 @@ assailable enemy wien my Heaourres wre poor; or that I muy le invited aga Modhya
 
 *A reducible or a conquersblo enemy will, when placed hetween a conqueror and the conqueror's frend, appear io be growing in strength.
 
-(‘hia ends Chapter IT "Pouce aml Jxertion "" in Book V1, “The Source of Sovernign States’ of the Artha-#datra of Kuutilya: Tiind of the ninety-wiphith chapter from the beginting.
+(‘hia ends Chapter IT "Pouce aml Jxertion "" in
+Book V1, “The Source of Sovernign States’ of the Artha-#datra of Kuutilya: Tiind of the ninety-wiphith chapter from the beginting.
 
 With this ende the seventh Book “The Sonres nf Sa-
 vereygen States" of the ArthutAstrs of Kantilya. |
@@ -9267,11 +10189,13 @@ THE END OF THE SIA-POLD POLICY.
 
 CHAPTER I.
 
-Tur Six-ronp Poticy, asp DETERMINATION oF DETERIORATION, STAGNATION AND PROGHESs.
+Tur Six-ronp Poticy, asp DETERMINATION oF
+DETERIORATION, STAGNATION AND PROGHESs.
 
 261 {foo Circle of States is the source of the mx-fold policy.
 
-My teacher aays that peace (sandhi), war (cigraha) observance of neutrality (dsana), marching (ydna), Rapiaitini (ga@imgraya), and making peace with one and waging war with another are the six forme of state-policy.
+My teacher aays that peace (sandhi), war (cigraha) observance of neutrality (dsana), marching (ydna), Rapiaitini
+(ga@imgraya), and making peace with one and waging war with another are the six forme of state-policy.
 
 But Vatavyidhi holds that there are only two forms of policy, peace and war, inasmuch as the six forme result fron these two primary forme of policy.
 While Kautilys holds that as their respective conditions differ, the forma of policy are: Six,
@@ -9310,7 +10234,8 @@ That poeition i which neither progress nor retrogression 76 aren if stagnation,
 
 Whoever thinks his stagnaney to be of a shorter dorm fon and Lin prosperity in tho long run to be great thine hiv onomy’s may neglect his temporary stagnation.
 
-My teacher saya that ifany two kings, who are hestire to euch other aod are iia stationary condition expect to ‘ire dqnal amount of wealth and power in equnl tine thay shall inske peace with each other’,
+My teacher saya that ifany two kings, who are hestire to euch other aod are iia stationary condition expect to
+‘ire dqnal amount of wealth and power in equnl tine thay shall inske peace with each other’,
 
 “'O! course," eave Kautilya, ' ‘there of no other alfer-
 native” |
@@ -9319,7 +10244,8 @@ native” |
 
 ARTHASASTRA 29
 
-“That keaping the agreement of peace, I can undertake productive works of considerable importance and destroy at the same time those of my enemy; or apurt from enjoying the results of my own works, I shall also enjoy those of my etemy in virtue of the agreement of ponce; or I can destroy the works. of my enemy by employing spies and other secret means; or by holding outsuch inducements as nm happy dwelling, rewards, remission of taxes, little work and large profits and wages, I can empty my enemy's country of its population, with which he has been able tocarry his own works; or being allied with a king of considerable power, my enemy will hava his own works deatroyed; or I can prolong my enemy's hostility with another king whose threats have driven my enemy to seek my protection; or being allied with me, my enemy can harass the country of another king who hates me; or oppressed by another king, the subjects of my enemy will immigrate into my country, and I can, therefore, achieve the results of my own works very easily; or being in a precarious condition due to the destruction of his works, my enenry will not be so powerful as to wttack me; ar by exploiting my own resources in allance with any two (friendly) kings, I CaN wap Ment my resources: ori! a Circle of States is formed
+“That keaping the agreement of peace, I can undertake productive works of considerable importance and destroy at the same time those of my enemy; or apurt from enjoying the results of my own works, I shall also enjoy those of my etemy in virtue of the agreement of ponce; or I can destroy the works. of my enemy by employing spies and other secret means; or by holding outsuch inducements as nm happy dwelling, rewards, remission of taxes, little work and large profits and wages, I can empty my enemy's country of its population, with which he has been able tocarry his own works; or being allied with a king of considerable power, my enemy will hava his own works deatroyed; or I can prolong my enemy's hostility with another king whose threats have driven my enemy to seek my protection; or being allied with me, my enemy can harass the country of another king who hates me; or oppressed by another king, the subjects of my enemy will immigrate into my country, and I can, therefore, achieve the results of my own works very easily; or being in a precarious condition due to the destruction of his works, my enenry will not be so powerful as to wttack me; ar by exploiting my own resources in allance with any two (friendly) kings, I
+CaN wap Ment my resources: ori! a Circle of States is formed
 by my enemy as-one of its members, | can divide them and
 combine with the others; or by threats or favour, I can catch hold of my enemy, and when he desires to be & tnatnber of my own Circle of States, I can make him incur the displeasure of the other members. and fall a victim to their own fory,"—if a king thinks thos, then he may incrmise his resources by keeping poace.
 
@@ -9335,7 +10261,8 @@ i
 .
 Rau Searrinyvs's
 
-dubjecta’ to immigmte inte my combry,” then he may Munment his own Tonle hy Keepy oped hovtilite with euch an enemy.
+dubjecta’ to immigmte inte my combry,” then he may
+Munment his own Tonle hy Keepy oped hovtilite with euch an enemy.
 
 Or 1 a king Chiriks :—
 
@@ -9357,13 +10284,16 @@ Or if n king thinke -—
 
 Or if a king thinks:—
 
-“That by making {Mie with one, T can work oul my own resources, anil by waging war with another, I can fimtroy the works-of my enemy,” then he mnaycadopt tnt Houbl® policy and improve his pesources.
+“That by making {Mie with one, T can work oul my own resources, anil by waging war with another, I can fimtroy the works-of my enemy,” then he mnaycadopt tnt
+Houbl® policy and improve his pesources.
 
 ‘Theis, & king inthe cielo af sovereign sinte alall,
 
 by adopting the six-fold policy, endenvour to pass from the uhite of deturioration. that of wiagmition and fron the
 
-latter to tht of progress, (thnk ends Chapter I “The Six-fold Policy and Dotarminition of Lretwrioration, Stagnation nod Progress
+latter to tht of progress,
+(thnk ends Chapter I “The Six-fold Policy and
+Dotarminition of Lretwrioration, Stagnation nod Progress
 
 im Book VIL. "The ond of the six-fold’ Policy" of the
 
@@ -9387,7 +10317,8 @@ Of the two (forme-of policy), double pohey and alliance, double policy (i¢., ma
 
 Qne shall make an alliance with a king whio is atronger than one’s neighbouring enemy; in the absence of such a king, one should ingratiate oneself with one's neighbouring enemy, sither by supplymg money or army or by ceding @ part of one’s territory and by keeping oneself mlool ; for there can be no greater evil to kimgs than alhance witha king of considerable power, uniess one is actually attacked by one’s enemy.
 
-A powerless king should behave as a conquered king (towards his immediate enemy) ; but when ho finds that the time of his own ascendancy is at hand tue to o fatal disease, internal troubles, increase of enemies, or o friend's calamities that are vexing his enemy, then under the pretence of performing some expiatory mtes to avertthe danger of his enemy, he may get out (of the enemy's court); or Hf he is in his own territory, he should not go to see his suffering enemy; or-if he “is mear to his enemy, he may torder the enémy when opportunity affords tteelf,
+A powerless king should behave as a conquered king
+(towards his immediate enemy) ; but when ho finds that the time of his own ascendancy is at hand tue to o fatal disease, internal troubles, increase of enemies, or o friend's calamities that are vexing his enemy, then under the pretence of performing some expiatory mtes to avertthe danger of his enemy, he may get out (of the enemy's court); or Hf he is in his own territory, he should not go to see his suffering enemy; or-if he “is mear to his enemy, he may torder the enémy when opportunity affords tteelf,
 
 A king who is situated between two powerful kings shall seek protection from the stronger of the two; or fram one of them on whon) he can rely; or ho may make peace with both of them on equal terms. Then he may begin ty wet one of them against the other by telling enoh that the other is a tyrant causing utter ruin to himself, and thus canse dissension between them. When they are Sling
 
@@ -9397,9 +10328,12 @@ ae
 
 432 KAUTUT A'S.
 
-he may pat down each aqparetoly by secret or covert {OAITe, Or, throwing hinwelf nde tho protection efvay two tame dinte kings of conavlernble power, he may defend hinypell nzninnt om immedi enemy, Or, having nusde an alliater geg With» ebicl in a stronghold, lie may adopt double policy, (he, make peace with one of the two langs:
+he may pat down each aqparetoly by secret or covert {OAITe,
+Or, throwing hinwelf nde tho protection efvay two tame dinte kings of conavlernble power, he may defend hinypell nzninnt om immedi enemy, Or, having nusde an alliater geg With» ebicl in a stronghold, lie may adopt double policy, (he, make peace with one of the two langs:
 
-aid were war With another), Or, he may adapt lumaelf to Core Nasties iherpoeurnul inne He pMOTL: Lhe Gauss of ponee and wir jnoewder, Or, he miy take friendship with traitors, enemies, und wild chiefs who are eonspirnip agdinst both the kings (Oy, pretending te be a close friend of one of them, he Tiny strike the Gther at Ue Tutter’s wenk point by employing
+aid were war With another), Or, he may adapt lumaelf to
+Core Nasties iherpoeurnul inne He pMOTL: Lhe Gauss of ponee and wir jnoewder, Or, he miy take friendship with traitors, enemies, und wild chiefs who are eonspirnip agdinst both the kings
+(Oy, pretending te be a close friend of one of them, he Tiny strike the Gther at Ue Tutter’s wenk point by employing
 
 ‘enermies, ind wild tribes. Or, having made friendship with
 
@@ -9436,7 +10370,8 @@ Jiist es the collision of an unbaked moid-vesel witha gimilar Vessel is destruct
 
 attains ilocierve victory ove in jiferioy king,
 
-Ih superior king ‘dbuwiands the poopoaul of mt mforior king for pewiie; the Tateer shoul) tuke the wttitude: of A congonred lime, or pliy the part of an inferior king inwards a super,
+Ih superior king ‘dbuwiands the poopoaul of mt mforior king for pewiie; the Tateer shoul) tuke the wttitude: of
+A congonred lime, or pliy the part of an inferior king inwards a super,
 
 When a kine of ¢qunl power does not ihn penes, then the sine aindunt of vexation aa hia opponent has
 reculvw! we his hunde shoul) be given iy bith i petuuea | foe
@@ -9445,7 +10380,8 @@ another piece of; iran. |
 
 When aninferine kings all pubtaissive, peace phot he made with him: for when. provoked by vausing hit tronbles and suger, an inferior king, like a wild fire, will atiuok hin eiemy anil will alec be favoured by (lis) Circle af States,
 
-When» king in peace with another finds that greeny, Hapoverished, avd oppressed ws are the subjects of his. ally, they do nob yet immigrate ints his (wn Larritory leet they might be ¢slled back by their master, then he inipti though of infariwe power, proclaim war ageinel his:
+When» king in peace with another finds that greeny,
+Hapoverished, avd oppressed ws are the subjects of his. ally, they do nob yet immigrate ints his (wn Larritory leet they might be ¢slled back by their master, then he inipti though of infariwe power, proclaim war ageinel his:
 
 When @ kitg at war with another finds Oeil greedy, impoverished, aml oppressed as are the subjects of Na eneuiy, stil! they do net oome to hia side in consequdnod oF tlie tronbles of war, thon he should, though of superior power, mike pease wilh lite obewy or nomove the trowbles of war ae fur as possibile
 - When one of the two kings at war with eich other
@@ -9465,7 +10401,8 @@ When a king finds himself threatened by imminent dangers or troubles, he should,
 
 ‘When » king id sire to achieve hia desired ends by
 
-g peace with one and waging war with mnother, he - ‘anal thongh supenor, adopt the double poliey
+g peace with one and waging war with mnother, he -
+‘anal thongh supenor, adopt the double poliey
 
 Thus it is that the em forms of policy are applied topethur,
 
@@ -9475,7 +10412,8 @@ As to their special application :—
 
 ‘Agreement mide on the condition that with fixed number of troope or with the flower of his army, a king shonld present himeelf (when called for), is peace termed dtmdvasha, ‘offering himself as flesh,’
 
-"Avreanent made on the condition that the commander of the army together with the heir-apparent ‘should present himself (When called for), is peace styled purushdntarasandhs, * peace with hostages olher than thie king himself’, and it is conducive to self-preservation, aa di does Hot require the personal attendance of the king.
+"Avreanent made on the condition that the commander of the army together with the heir-apparent
+‘should present himself (When called for), is peace styled purushdntarasandhs, * peace with hostages olher than thie king himself’, and it is conducive to self-preservation, aa di does Hot require the personal attendance of the king.
 
 "Agreement made on the gonidition that the kine hitueelf or seme one else should march with the army to ame place, is required, ia peace termod adrish{apurusha,
 
@@ -9491,9 +10429,11 @@ ANTHASASTHA saa
 
 Owing to distance and owing toits having been kept long, the amount of the tobute promised tony sometimes fall marrearss,
 
-"Yotiae aneh » borile can tileralily Do paid on future, this peace is itt thin the one with w wonuin giver ro hn hostage, Wien thie porties winking on agreement of pouee ate auojeably tinited, it ie termed sucaruasindht, “golden poco.
+"Yotiae aneh » borile can tileralily Do paid on future, this peace is itt thin the one with w wonuin giver ro hn hostage, Wien thie porties winking on agreement of pouee ate auojeably tinited, it ie termed sucaruasindht,
+“golden poco.
 
-"(Qarites reverse from the former i& the peace called Keprila, “half of & pot,’ which ts concluded on the condition at paying imine quantity of money, ri
+"(Qarites reverse from the former i& the peace called
+Keprila, “half of & pot,’ which ts concluded on the condition at paying imine quantity of money, ri
 
 “In the first two; one ahonld send the anpply of rawamteriils, elephants, borses-anil troops: in the third, money ; anid in the fourth, one should evade the payment under the plea of loss of resti te from worl ; these are tha forms of pence concluded on the payment at mney,
 
@@ -9519,9 +10459,13 @@ Sati KAUTILYA'S
 
 CHAPTER IV.
 
-NEUrEALITY AFTER PHoctaminc Wan On AFTER COKcoupe A Treaty or Peace: MaAncaIna Arren PRoOcLAIMING WAR OB AFTER Making Peack: AND THE March or Compmegp Powers:
+NEUrEALITY AFTER PHoctaminc Wan On AFTER COK-
+coupe A Treaty or Peace: MaAncaIna Arren
+PRoOcLAIMING WAR OB AFTER Making Peack: AND
+THE March or Compmegp Powers:
 
-aqo N&UTRaDITY or marching after proclaiming war or “" peace has been explained.
+aqo N&UTRaDITY or marching after proclaiming war or
+“" peace has been explained.
 
 Sthina (keeping quict), daana (withdrawal, from hustility), and upekshana ( negligen cel are synonymous with the word ‘dsana,"' neutrality.” As to the difference hetween three aspects of neutrality ;—Keeping quiet, maintaining th
 
@@ -9535,7 +10479,8 @@ ARTILASASTBA aHT
 
 When a king ie convineed that hie own subjects are brave, united, provpérouk, and able mot only to earry on their own works without mterference, bub aldo to huanss his enuiny's works, then he may keep quiet after procheiniingy wir.
 
-When waking finds that sa hw encusy'y subjects aro iltreated, impoverished nui preedy nod. are ever being oppressed by the inrowis of the army, thieves, wod wild trihes, they can be tuado through intrigue te joi hig ade; or that hie own agriculture and cotumerce are flourishing while thoge of lis enemy are Waning; or that as the subjeots of his enemy are suffering frot famine, they will immigrate inte, his own territary ) cr that, thongli tiw own toturns of agriculture and commerce are falling wand these of his exeny Ineveasiny, his own subjects will never desert him in fayour of his enemy; or that by proclaiming war, he can murry off, by force, the ¢raing, cattle and gold of hit enemy; or that he can prevent the import of iis enmny's merchanilise, aqy Which was destructive of is own Golteres ; or thint at valuable merchandise would come to his own tortilory, leaving thet of his eniiuy ; or that war berg proclaimed, big enemy would be unable to put down tmituns, enemies, anid will tribes aod other rebels, and would be mvolved in war with them: or that his own foend would in a very short finie Wwoumulate wealth without mach loss and would.not fail fo follow hina in tis march, smce ne friend would neglect the opportunity of ucqmiring @ fertile land and «& prosperous friend like limeself—then in view of inflicting injuries on his enemy whi of ixhibiting his own power, he may keop quiet after proclaiming war,
+When waking finds that sa hw encusy'y subjects aro iltreated, impoverished nui preedy nod. are ever being oppressed by the inrowis of the army, thieves, wod wild trihes, they can be tuado through intrigue te joi hig ade; or that hie own agriculture and cotumerce are flourishing while thoge of lis enemy are Waning; or that as the subjeots of his enemy are suffering frot famine, they will immigrate inte, his own territary ) cr that, thongli tiw own toturns of agriculture and commerce are falling wand these of his exeny
+Ineveasiny, his own subjects will never desert him in fayour of his enemy; or that by proclaiming war, he can murry off, by force, the ¢raing, cattle and gold of hit enemy; or that he can prevent the import of iis enmny's merchanilise, aqy Which was destructive of is own Golteres ; or thint at valuable merchandise would come to his own tortilory, leaving thet of his eniiuy ; or that war berg proclaimed, big enemy would be unable to put down tmituns, enemies, anid will tribes aod other rebels, and would be mvolved in war with them: or that his own foend would in a very short finie Wwoumulate wealth without mach loss and would.not fail fo follow hina in tis march, smce ne friend would neglect the opportunity of ucqmiring @ fertile land and «& prosperous friend like limeself—then in view of inflicting injuries on his enemy whi of ixhibiting his own power, he may keop quiet after proclaiming war,
 
 But my toncher save that turning against such a king, his enemy may awallow hon. war
 
@@ -9545,7 +10490,8 @@ Hulk RAUTIBYA'S
 
 king acquires stifficient strongih, he will nndertake to destroy the anny To wich a king, the eneiny’4.enomy will send halpio sien hik own personal wafety.’ Hence, whoever faprovided with) tweessary sirength muy keep quiet after proclaiming war.
 
-When the, policy of keeping qmiet nfter proclaiming War i found productive of anfavourable results, ther one hull Kenp quint after making pouce, .
+When the, policy of keeping qmiet nfter proclaiming
+War i found productive of anfavourable results, ther one hull Kenp quint after making pouce, .
 
 Whoever has grown in stheogth i conaquence of keopmg quit after proclaiminy wat should) proceed to
 nétack hia helpless eneniv. |
@@ -9553,7 +10499,8 @@ When i king finde that his enemy has fallen inte treublia; thatthe trowbles of h
 
 na fire, Hoods, pestilence npidowice (mgraka) and tumine
 
-and i thorefore lowing the flower af its youth ond js defen. sive power,—then ho ahonid merch after proclainiiny War.
+and i thorefore lowing the flower af its youth ond js defen. sive power,—then ho ahonid merch after proclainiiny
+War.
 
 When # king is «0 fortiuinte 4s to have w pawerfal frond if frent nel a powerful ally (kranda) in the peur, both with brave anid loval subjects, while the reverse is the cuse with his onimies both in front quad im the rear, ond when he finds it possible fir his friend te hold hin frontal enomy to check. and for hie reur-nlly tou keep his rear wnediusy
 
@@ -9586,7 +10533,8 @@ When profit is certain, then they ahould march with: fixed shares of profit; but
 “Share of profit proportional to the atrongth of the army ia of the first jand; that which is equal to the effort mude is the best; shores muy be allotted ta proportion to
 the profit carned or to the capital invested, |
 
-(‘Thue ends Chapter TV, “ Novtrality after Provliime ing War or alter Conelnding w Treaty af Veace; Marching alter Procluining Wir or after Making Peace; and the March of Combined Powers,” im Book VIL “Tie and at the Six-fold Polley “of the Arthndistea of Kanjilya, Kind of
+(‘Thue ends Chapter TV, “ Novtrality after Provliime ing War or alter Conelnding w Treaty af Veace; Marching alter Procluining Wir or after Making Peace; and the
+March of Combined Powers,” im Book VIL “Tie and at the Six-fold Polley “of the Arthndistea of Kanjilya, Kind of
 the hundred and seoond chapter from the beginming.|
 
 CHAPTER Y.
@@ -9615,8 +10563,12 @@ When (hero are two nssailidle cnaintes, One (if virtnous chamoter ind tinder wor
 churueter, uniler jie troubles, and with ilishivy| subjects,
 Which of thei iv to be tuarched against first
 
-When the enemy of virtqona character and under Worea tronbles je attacked, his Aabjects will help him:
-Whereas, the subjects of tho other of vicious ¢haneter and uniltr Joss troubles will be indifferent. Disloyal or indiffe. reat subject: will ondeavour,te dea tiroy even a atrong king, Hence the ealiquercr should marah against thut enemy
+When the enemy of virtqona character and under
+Worea tronbles je attacked, his Aabjects will help him:
+Whereas, the subjects of tho other of vicious ¢haneter and
+uniltr Joss troubles will be indifferent. Disloyal or indiffe.
+reat subject: will ondeavour,te dea tiroy even a atrong king,
+Hence the ealiquercr should marah against thut enemy
 Whose subjects are disloyal. |
 
 Which je to be torched wvuinet—an ener whine subjects are Wpovertahnd on weedy Gr an enemy whose subjects are being oppressed ? :
@@ -9636,7 +10588,9 @@ greedy, they are loyul to their master: and
 
 ABTHASABTIA, i for jt tein loyalty that all other good qualities lave’ their strength. Hence the ponqueror-ahonld riureh against the
 
-enomay whores subjects aro oppressed, Which wnemy i te be quayehed iainsti—a powerful 975 Chemy of winked chiracto or a powerless enemy of
+enomay whores subjects aro oppressed,
+Which wnemy i te be quayehed iainsti—a powerful
+975 Chemy of winked chiracto or a powerless enemy of
 | righteous ¢hiineter?
 
 The strong enemy of wicked character: should be tiarched agaist, for when he i attacked, libs-subjecta: will nob help his, bat rather pat hin down or goto the side of the conqueror, Lint when the enemy of virtucim character is plthelked, his subjewts will help hint or die with hin,
@@ -9648,7 +10602,8 @@ COUR ones: “5 |
 
 _ “by doing what daght thot tale done pnd not disirage what ought to be done; by wot paying What Wight to be paidcnnd exacting what. oupht not to be tuken:
 
-“hy not punishing the guilty und soverely panishing the lisse guilty) dy arresting those who are not to be caught Hild al pnd leaving Uiose who are to he artested ;
+“hy not punishing the guilty und soverely panishing the lisse guilty) dy arresting those who are not to be caught
+Hild al pnd leaving Uiose who are to he artested ;
 
 "hy undertaking naky works-aml destroving profitable met: by not protecting the people against thinves qui] hy robbing then of their wealth ; 1
 
@@ -9676,7 +10631,8 @@ A presdy poople ite ever discontented and they yield themselves to tho intrigues
 A disaffeeted people rise. against their master tlong
 with his enemy, |
 
-When the dwindling of the people is due to want of gold and grain, it is a calamity fraught with danger to the Wholo of the kingdom sind can he remedied with ijfiiculty.
+When the dwindling of the people is due to want of gold and grain, it is a calamity fraught with danger to the
+Wholo of the kingdom sind can he remedied with ijfiiculty.
 The dearth of ethoient men can be nade up by meuns of gold and grain. Greed (is) partial und is found among a few chief affeers, and itcan he got rid of or satisfied by allowing them to plunder an enemy's wealth, Disaffection or disloyalty (eirdga) can be got nd of by putting down the letters; fur in the sbsence of a leader or lenders, the people are easily governed (bhogya) and they will not take part in the intrigues of enemies. When i people are too nervous to ¢uilire the calmtnities, they first become dispersed, when their lexdet® are pat down: and when they ore kept aniler restraint, they endure calamitics.
 
 Having well considered the cutises whieh bring abont peace or war, one should combine with kines of consider. able power and rightenus character and march against one's
@@ -9691,7 +10647,9 @@ AMTIEASASTIA a4
 Having combined with one of enperion power or with two of equal power ameng auch Kings, eheuld the ConqoEror
 ninrell against Wie wedi | |
 
-It is better to march combined with two kings af oepunl power) for, if combined with nw king of an IOr: power, Eh molly appear Ly tnieve, canght hold af, by hia wp Mer ee, Wheress int marching with two kings of equal powers the Mate will be the rranit, only, when those two Jougacare expertein the art of Intrigue; heailme it de ecay to Mopnrate
+It is better to march combined with two kings af oepunl power) for, if combined with nw king of an IOr: power, Eh molly appear Ly tnieve, canght hold af, by hia wp Mer ee,
+Wheress int marching with two kings of equal powers the
+Mate will be the rranit, only, when those two Jougacare expertein the art of Intrigue; heailme it de ecay to Mopnrate
 
 276 then): smd when ane ol then i wicked, he can be put
 Gown by Heiter two mil midi to witli the om.
@@ -9706,7 +10664,9 @@ after the satiefaction of his superior. |
 
 "Though avtited with feelings of trne frendahiy the conqueror hie raison ty fear his ally, thongh of eyunl power, Wherthe latter aiteing gieeess in his misajon : having sneepedeal in hid mission, anally of equal power in likely te ohinnige his attituille even (Wards the entiquergr of supertor
 
-Wve’, "An lly of siperior power should int be. reljed Hiport, for prosperity changes the mind. Ewen with tittle or no shane in the epoils, an ally uf superior power may go. back, appearing contented: but somw time afterwards, he may not fail to mt on the fap of the vonqnuyor and carry aff
+Wve’,
+"An lly of siperior power should int be. reljed
+Hiport, for prosperity changes the mind. Ewen with tittle or no shane in the epoils, an ally uf superior power may go. back, appearing contented: but somw time afterwards, he may not fail to mt on the fap of the vonqnuyor and carry aff
 twice-the amount of share due ta him |
 
 “Having been satisfied with mere victory, the leading conqueror should dincharge his. ules, having satiefied them with their shares ho may allow himuelf ta be conquer=
@@ -9730,7 +10690,8 @@ CHAPTER VI.
 
 Tim Maren or Comiunan Pawns: AGUEEMENT oP
 
-PRack with on wrraott Derintre Te@ms; ani Prach wert Rexyoanua. .
+PRack with on wrraott Derintre Te@ms; ani
+Prach wert Rexyoanua. .
 
 THE conqneror should thus over-reach the second element 277 ithe enemy close te hig territory’) -—He shonld engage bis neighbouring enemy to undertake « sitoultaneous
 
@@ -9742,16 +10703,22 @@ In Elie apoiis te ‘equal.”
 
 Tf tho booty ia to be equally divided, it ie an aurreenuorit of peace; if othorwisr, itis OWepOWorng the ena.
 
-_ Atagreetvent of peace may be made with promise to Carry ont ® datinite work (paripanifa) of with np euch promise (aparipanitay,
+_ Atagreetvent of peace may be made with promise to
+Carry ont ® datinite work (paripanifa) of with np euch promise (aparipanitay,
 
-When the agreement is to the effect that “ Thon, March to that place, and I shall aurch to this place,” it is termed an agreement of piace ti enrry out a work in w
+When the agreement is to the effect that “ Thon,
+March to that place, and I shall aurch to this place,” it is termed an agreement of piace ti enrry out a work in w
 definite locality, |
 
-When it ik greed upon that “ Thou, be enpaved en long, I ahiall be engaged thns long," it is on wgreement to Atti an Objeot inn fixed time, ,
+When it ik greed upon that “ Thou, be enpaved en long, I ahiall be engaged thns long," it is on wgreement to
+Atti an Objeot inn fixed time, ,
 
-When it isagreed upon that ™ Thou, try to accomplish Hit work, and I-shall try: to finish this word. it is an nereenent te achieve y definite end,
+When it isagreed upon that ™ Thou, try to accomplish
+Hit work, and I-shall try: to finish this word. it is an nereenent te achieve y definite end,
 
-When the conqneror thinks that “my enem ¥ (now an ally) hnato niarch throogh an unknown country, whith ia intersected with monntains, forests, rivers, forty and deserta, Which is devoid of food-stuffs, people, pastura! prounda, [oliler, firewood und water, and which is far away, different - frown other countries, and not affoniing suitable grounds fey the oxerciae of his army: and 1 have to traverse:a country af quite the reverse description,” then he ahould moike iin Agreenient to carry out a work in « definite locality,
+When the conqneror thinks that “my enem ¥ (now an ally) hnato niarch throogh an unknown country, whith ia intersected with monntains, forests, rivers, forty and deserta, Which is devoid of food-stuffs, people, pastura! prounda,
+[oliler, firewood und water, and which is far away, different - frown other countries, and not affoniing suitable grounds fey the oxerciae of his army: and 1 have to traverse:a country af quite the reverse description,” then he ahould moike iin
+Agreenient to carry out a work in « definite locality,
 
 Wher the conqueror: thinks that “my enamy has to work with food stuffs falling «hort und with no conifers during the rminy, hot or cold season, Aiving rise bo Variony kinds of disessey und obstracting the free exorcise of his army during & shorter or longer period of time than Neves sary for the Lihirtd aria of the work in hand; and T
 
@@ -9759,7 +10726,8 @@ Wher the conqueror: thinks that “my enamy has to work with food stuffs falling
 
 When the conqueror thinks that “my enemy hay te dccomplish a work which, not lasting but ‘trifling tn its nature, enmges his subjects, which requires much expenditire of time and money, and which is productive af evil conkeyvences, unrighteous, repagnant to the Mudhyamys ul nenteal kings, and destructive of all friendship; whureae, TD huve to do the reverie,” then he shouli tke iy agreement to carry ont 4 detinite work:
 
-Lakewise with space and time, with time and work, With space and work, and with spite time, and work, made as termes ofan agrecment, it resalves itself into seven forms.
+Lakewise with space and time, with time and work,
+With space and work, and with spite time, and work, made as termes ofan agrecment, it resalves itself into seven forms.
 
 Long before muking sitoh an agreement, the conqueror has to fix his own wark and then uttemnpt to overreach his enemy.
 
@@ -9771,9 +10739,11 @@ LU RAUTILYA'S
 
 Having kept a neighbouring enemy engaged with another noivhbouring onnmy, © wise king should proce: againit a third Ieing,.and having conquered int unemy of mpinil power, take possession of his territory.”
 
-Peaco with no specific énd (akritachitrsha), pence with binding tevims (kritafleshage), the bresking of pence (kritaviddshwns), wad restorntion of pence leeken (apadtepaltrivA) are other forme of pened.
+Peaco with no specific énd (akritachitrsha), pence with binding tevims (kritafleshage), the bresking of pence
+(kritaviddshwns), wad restorntion of pence leeken (apadtepaltrivA) are other forme of pened.
 
-— Open battle, treacherous battle, nnd silent battle tix, killing an enemy hy employing apices when there is-no talk Of battle at all), ory the throg fdrms of battle
+— Open battle, treacherous battle, nnd silent battle tix, killing an enemy hy employing apices when there is-no talk
+Of battle at all), ory the throg fdrms of battle
 
 When, by making wse of eonciliation and other forms af atratnem and the like, a bow agreement of peace is mails and the tighta of oqual, inferior, and superior powers concerned in the agresment are defined secording to their reepeckive 4 slg it 18 termed nn pgreemont of peaoe with no specific end (other than self-preservation),
 
@@ -9832,7 +10802,8 @@ ai8
 ns KAUTILYA's
 
 recondiled ; and whoever is injurious to the interests of both the king and his aneiy ehonld be carefully examined.
-Wher it i4 nepessiry to make pes with » king with Whouino ponce ought to be mado, defedaive juaieures ehould be taken agninat that point where hea can shew hie power.
+Wher it i4 nepessiry to make pes with » king with
+Whouino ponce ought to be mado, defedaive juaieures ehould be taken agninat that point where hea can shew hie power.
 
 "In rertoring liroken peace, « renegade or a person inclined towirds the enemy aloalil be kept ad such a distance thitt till the clos of hiv life, he may he uvefnl to the State.
 
@@ -9852,13 +10823,18 @@ qgy it i#tertued an open Imttle; threatening in one direc: ~ tin, asaltin anothe
 
 “and bribing .» portion of the army and destroying another partion, are forme of treacherous fight: and ittemypt too wm over the chief offivers of the enemy by intrigup, ia
 the characteristic of silent battle. |
-[This ends. Chapter V1, “The March of Combined Powers; Agreement of Pence with or without Definite Terms; wd Peace with Renegades,” in Book VIL “The und of tha Six-fold Policy" of the Arthniastra of Kau ilva, End of the hundred and fourth chapter from the beginnin ir.
+[This ends. Chapter V1, “The March of Combined
+Powers; Agreement of Pence with or without Definite
+Terms; wd Peace with Renegades,” in Book VIL “The und of tha Six-fold Policy" of the Arthniastra of Kau ilva,
+End of the hundred and fourth chapter from the beginnin ir.
 
 Peace ann Wan ky Aportimd tHe Dovnne Poti
 
 THE conqueror may overpower the second member (f.c., the imitnediate enamy) this -—
 
-Having combined with a neighbouring king, the cannvr may match against another neighbouring-king, Or if he thinks that “ (my enemy) will neither capture my near nortmake an alliance with my assuilable enemy against whom Dam poing to march; (for otherwise) 1 shall have to fight aguinkt wrest odds; (my ally) will not only facilitate the cUllection of muy Yevenie toad supplies and put down the inttarnal enemies who are esusing me inumense trouble, but Hlso punish wild tribes and their followers entrenched in thesr strongholds, redauce my assailuble enemy to” precarious comilition orcompel hint to accept the proffered peade, and having received aa much profit aa he desires, he will endeavour to endear my othdr enemies to my,” then the conqueror may proclaim war against one ond make peace with another and andeavonr to pet an wrmy for money or mongy for the supply of an arniy from among his neiph-
+Having combined with a neighbouring king, the cannvr may match against another neighbouring-king, Or if he thinks that “ (my enemy) will neither capture my near nortmake an alliance with my assuilable enemy against whom
+Dam poing to march; (for otherwise) 1 shall have to fight aguinkt wrest odds; (my ally) will not only facilitate the cUllection of muy Yevenie toad supplies and put down the inttarnal enemies who are esusing me inumense trouble, but
+Hlso punish wild tribes and their followers entrenched in thesr strongholds, redauce my assailuble enemy to” precarious comilition orcompel hint to accept the proffered peade, and having received aa much profit aa he desires, he will endeavour to endear my othdr enemies to my,” then the conqueror may proclaim war against one ond make peace with another and andeavonr to pet an wrmy for money or mongy for the supply of an arniy from among his neiph-
 bouring kings. |
 
 When the kings of superior, équal or inferior power make peace with the conqueror and agree to pay a prester, or ei, or less amount of profit in proportion to the army supplied, it is termed even peace; that whichis of the reverse character is styled oneven. e; and when the profit is proportionally very high, itis termed deception (wtisandhi),
@@ -9875,21 +10851,27 @@ expected revanue to be utilised intecouping hisown strengtii and resvurces, an i
 
 SAO KAUTILYA’sS
 
-help of the latter's army for ihe purpose of gunyding the base und the tear of his territory in return for the pavnent Of a greater share in tho poolit than the strength of the apy bupplied deserves, ‘Uhe king to whom «uch @ proposal ts Hus INKY aweEpt the pioposa, if the proposer is af good
+help of the latter's army for ihe purpose of gunyding the base und the tear of his territory in return for the pavnent
+Of a greater share in tho poolit than the strength of the apy bupplied deserves, ‘Uhe king to whom «uch @ proposal ts
+Hus INKY aweEpt the pioposa, if the proposer is af good
 intentions ; but otherwise he may decors war, |
 
-When i king of inferior power or one who js provided With the wid uf forts wn friend has to taske-a short inarch inorder: $ onyiture an enemy without ug War or bo te= bate sme expected profit, le thay request a third king of Waperior power tivolyed under varity troubles and mistorkines the help af the latter's anny in return for the Day
+When i king of inferior power or one who js provided
+With the wid uf forts wn friend has to taske-a short inarch inorder: $ onyiture an enemy without ug War or bo te= bate sme expected profit, le thay request a third king of
+Waperior power tivolyed under varity troubles and mistorkines the help af the latter's anny in return for the Day
 
 Ae
 
 Mp tte je powertut enough to retulinte, he ashy’ declara
 
-Whe a king of alipurior power amd free from all troubles i desirous of oausing to bis enemy foes of men and Toney tn thie latter's ilL-vonsideved inidertakings, or of sending his own treacherous uty abrond, or licinging his enemy tinder the clutches of an inititioa) artiy.or of causing trouhle to a reducible and tottering enemy by setting an inferior kirays igainat tht enemy, Or js desirous’ af having peace forthe suko of poace itself und is possessed of good interitions, he may accept s less share in ths profit (promised for the ary wupplied to another) and enieavour to make wealth by combiniiy with an ally i! the lattir is equally af wood Intentions ; bat otherwise he. tay declire war (against
+Whe a king of alipurior power amd free from all troubles i desirous of oausing to bis enemy foes of men and
+Toney tn thie latter's ilL-vonsideved inidertakings, or of sending his own treacherous uty abrond, or licinging his enemy tinder the clutches of an inititioa) artiy.or of causing trouhle to a reducible and tottering enemy by setting an inferior kirays igainat tht enemy, Or js desirous’ af having peace forthe suko of poace itself und is possessed of good interitions, he may accept s less share in ths profit (promised for the ary wupplied to another) and enieavour to make wealth by combiniiy with an ally i! the lattir is equally af wood Intentions ; bat otherwise he. tay declire war (against
 bhuiuk ally). |
 
 A king may deveive or help his eqial as follows :-—
 
-When a king propnses pence to another king of og ml power on the condition of receiving: the help of the Iatter’s Bry strony hough to. oppose an eneiny’s army, or to sunt the front, centre, an! rear of his territory, or to help! hie frien, Gr to protect any other wild trauts uf jis territory it. retur for the payment ofa share in the profit: propottionully equal td the streneth of the anny anppliod, the latter nusy
+When a king propnses pence to another king of og ml power on the condition of receiving: the help of the Iatter’s
+Bry strony hough to. oppose an eneiny’s army, or to sunt the front, centre, an! rear of his territory, or to help! hie frien, Gr to protect any other wild trauts uf jis territory it. retur for the payment ofa share in the profit: propottionully equal td the streneth of the anny anppliod, the latter nusy
 ‘otherwise Ne may-deelare war. | ;
 
 ARTITASASTRA S61
@@ -9898,26 +10880,33 @@ When a king of equal power, capable of recerving the 983 help af an army from an
 
 When a king who is under trowhles, who has hia works al the merey of his neighbouring kings, und who has vet to make in army, requests of another king of eyual power the help of the Intter’s army in return for the paymentvof & share in the profit groater than the strength of the army suppled deserves, tho latter may acoept the terme if the proposer ie of good intentions: hub otherwise war muy be declared.
 
-When, with the desire of putting Jown «king in troubles doe tothe diminished strength of the clements of sovereignty, or wifi the desire of destroying his well-becun wark of Himense and unfailing profit, or with the intention of striking hind in his own place or on tho oeeasion of tuarching, one, tough frequently getting Immense (subsidy) from an assailible enemy of oyun, inferr, or superior power, sends demanda to him aguin and again, then he may comply with the demands of the former if he is: desirous of mamtaining his own power by destroying with the army of the former an impregnable fortress of an enemy or ® friend of thit enemy or laying waste the wild tracta of that enemy, vor it he as desirous of exposing the army of the ally to weir and toureven m goxt rouds and good seasona, or if he is desirqug of strengthening his own army with that of ‘hie: ally and thereby putting down the ally or winning over the
+When, with the desire of putting Jown «king in troubles doe tothe diminished strength of the clements of sovereignty, or wifi the desire of destroying his well-becun wark of
+Himense and unfailing profit, or with the intention of striking hind in his own place or on tho oeeasion of tuarching, one, tough frequently getting Immense (subsidy) from an assailible enemy of oyun, inferr, or superior power, sends demanda to him aguin and again, then he may comply with the demands of the former if he is: desirous of mamtaining his own power by destroying with the army of the former an impregnable fortress of an enemy or ® friend of thit enemy or laying waste the wild tracta of that enemy, vor it he as desirous of exposing the army of the ally to weir and toureven m goxt rouds and good seasona, or if he is desirqug of strengthening his own army with that of ‘hie: ally and thereby putting down the ally or winning over the
 
-When a king ts desirous of keaping tnder his power another king of superior or inferior power aa an assnilable enemy and of destroying the latter alter routing oat another encmy with the heip of tho latter, or when he i desirous of getting back whatever he has paid (ae subsidy), he may send a proposal of peace to another on the condition of paying more than the cost of the army supplied. If tle king to Whom this proposal is nude is Sowaddal enough to retalinte
+When a king ts desirous of keaping tnder his power another king of superior or inferior power aa an assnilable enemy and of destroying the latter alter routing oat another encmy with the heip of tho latter, or when he i desirous of getting back whatever he has paid (ae subsidy), he may send a proposal of peace to another on the condition of paying more than the cost of the army supplied. If tle king to
+Whom this proposal is nude is Sowaddal enough to retalinte
 
 352 RAUTINTA's
 
-he jay declare war; ar if otherwise, he may accept the terms; or he may keep quiet allied with the assailable aneiry ; or he may supply the proposer af peace with His army full of traitors, enemies and wild tribes, When a king of superior power falla into troubles Owing to the weakness of the plemanis of his sovereignty, and requests of an inferior king the help of the latter's army in return for the payinient of @ share in the profit pros portionally equal to the strength of the army suppliod, the Intter if powerfnl onongh to retaliate, may declare war and
+he jay declare war; ar if otherwise, he may accept the terms; or he may keep quiet allied with the assailable aneiry ; or he may supply the proposer af peace with His army full of traitors, enemies and wild tribes,
+When a king of superior power falla into troubles
+Owing to the weakness of the plemanis of his sovereignty, and requests of an inferior king the help of the latter's army in return for the payinient of @ share in the profit pros portionally equal to the strength of the army suppliod, the
+Intter if powerfnl onongh to retaliate, may declare war and
 if otherwise, accept the terms. |
 A king of superior power may request of an isferier
 | He help of the latter's arty in return foe the pay
 i tient of & whtre in the profit tess than the ‘gost af
 
-Thos ends Chapter VII" Peace end War by Adopting the Denble Policy" in Book VIL “ ‘thw tnd of the Six-fold Policy" of the Arthadaatra af Kautilya. End’ of the
+Thos ends Chapter VII" Peace end War by Adopting the Denble Policy" in Book VIL “ ‘thw tnd of the Six-fold
+Policy" of the Arthadaatra af Kautilya. End’ of the
 hondred and fifth chapter from the hevinninge.|
 
 ——a
 
 CHAPTER VII.
 
-TAR ATTITUDE OF Ax ASSAILABLE EXEMY: AND PRENDS tHarT Desnuy: Hit.
+TAR ATTITUDE OF Ax ASSAILABLE EXEMY: AND
+PRENDS tHarT Desnuy: Hit.
 
 them from each vtlier, he muhy Prop
 
@@ -9927,7 +10916,8 @@ ANTHARASTRA 858
 
 other personal troubles to which that king would have been anbjected. When the king is convmerd of the truth, the amount promised tnay be paid; or having made that king to incity énimity with othor gis, the agreement tteelf may
 
-When « king is inclined t cause to another, lose of Men and money im the ill-considered undertakings of the latter orto frustrate the latter in the attempt ‘af iobriey ing large profits from well-began undertaki npe: or when he ihigans to strike another at his (anothor's) own place or while marching ; or when he intends to exact subsidy again in combination with the latter's ussailable enemy: or whan he is in noel of money and does not like to trust to his ally, he may, for the time being, be satisfied witha small amount of pradit.
+When « king is inclined t cause to another, lose of
+Men and money im the ill-considered undertakings of the latter orto frustrate the latter in the attempt ‘af iobriey ing large profits from well-began undertaki npe: or when he ihigans to strike another at his (anothor's) own place or while marching ; or when he intends to exact subsidy again in combination with the latter's ussailable enemy: or whan he is in noel of money and does not like to trust to his ally, he may, for the time being, be satisfied witha small amount of pradit.
 
 When # king hasin view the necessity of helping a frend or of destroying an anemy, or the possibility of nequiring such wealth {in return for thy present help) ay
 
@@ -9935,9 +10925,11 @@ aq When he intends bo utilise in future the servines of.
 
 _ ithe one now obliged by him, he may rejeet the offer of large profit at the present in: preference of a small unin in. future.
 
-When a king means to help another from the clutches of traitors or enemies or of a superior king threatening the Very existence of the latter, and intends theruby to set an example of rendering similar help to himeelf: in. future, he should receive no profit either at tho present or in the inture,
+When a king means to help another from the clutches of traitors or enemies or of a superior king threatening the
+Very existence of the latter, and intends theruby to set an example of rendering similar help to himeelf: in. future, he should receive no profit either at tho present or in the inture,
 
-When a king means to harass the peaple of an enemy or to brwk the agreement of peace botween a friend and A foe, oF when he suspects of another's attack upon himself, and when owing to any of thyse canses, he wants to break poate with hie ally, ho muy demand from the latter an enhinced umount of profit long before itis due, ‘The latter under these circumstances may demand for & procedure (rama) either wf tlhe present or in the fnture, ‘The same procedure explains the casve treated of befcre,
+When a king means to harass the peaple of an enemy or to brwk the agreement of peace botween a friend and A foe, oF when he suspects of another's attack upon himself, and when owing to any of thyse canses, he wants to break poate with hie ally, ho muy demand from the latter an enhinced umount of profit long before itis due, ‘The latter under these circumstances may demand for & procedure
+(rama) either wf tlhe present or in the fnture, ‘The same procedure explains the casve treated of befcre,
 
 ___ The.congueror and his enemy helping their respective friends differ, according: aa their Eins ure stich or are not fuch 4s undertake possible, praiseworthy or productive
 
@@ -9952,9 +10944,11 @@ Whoever undertakes’ tolerable wark mon beginner of possible work : whoever und
 
 Of the two, the conqueror anil hit enemy, both of whoin may happen to have a felend in the Hine person, he who helps a trie orn truer friend overreighes the other: for, by helping » true friend, he entiches himself, while the other not only incurs loss of men and money and the hardabipa of sojourning abroad, but also showers benefits on an enemy who hates the benefactor all the tore for his: gratification.
 
-Whoover of the two, thi conqneror and: his enemy, Who tty happen to lave 4 friend in the mame Madhyiirmu king, helps a Madhya king of trae or teoer friendship overrmches the other; for, by helping a troe: friend, he tnriches himself, while tho other Inctrs loss of men and money ind the diffieulties of sojourning abroad. Wiha.
+Whoover of the two, thi conqneror and: his enemy,
+Who tty happen to lave 4 friend in the mame Madhyiirmu king, helps a Madhya king of trae or teoer friendship overrmches the other; for, by helping a troe: friend, he tnriches himself, while tho other Inctrs loss of men and money ind the diffieulties of sojourning abroad. Wiha.
 
-gg Madbyamm king thus helped is devoid of od qanli-~ Hes, then the enemy overrenches the conquersr: for, ach a Madhynna king, spending his energies on thst! ees Undertakings aod receiving help with no idns of returning it, withdrawn hinwelf away. ‘The same thing holds good with a neutral king under similar clronumetances,
+gg Madbyamm king thus helped is devoid of od qanli-~ Hes, then the enemy overrenches the conquersr: for, ach a Madhynna king, spending his energies on thst! ees
+Undertakings aod receiving help with no idns of returning it, withdrawn hinwelf away. ‘The same thing holds good with a neutral king under similar clronumetances,
 
 Tt case of helping with a portion of fhe army ine of
 
@@ -9968,17 +10962,23 @@ be doveived while his enemy, helping one of reverke
 
 character, will overreach hin.
 
-When king achieves thia or that object with the isristance of ot friend who is to receive the help of his army in return Inter on, thon he may send out of his various kinds of army—auch aa hereditary army, hired ariny, ismy formed of corporations of people, his friends army and the arniy composed of wild tribes—cither that kind of army which has the-oxpérionce of all sorts of prounds and of senaona or the army of enemies or of will tribes, whieh is fay romived In spice and time. ‘ Whet « king thinks thet, “Though suceessfnl, my ally fay Cause my army to move in an enemy's territory or ih wild tracts, and during anfnyoursble seasons und thereby he may render it useless tome," then under the exauva af having to employ bis army otherwise, he may help his ally in any other way ; but when he is.obliged te lend his army, he may send that kind of his army, which ia used to the weather of the time of operation, under the condition of employing it til) the completion of the work, and of pretecting if from danyers. When the ally line fintghed his work, he should, undor some excuse, try ta pet back. his frmy} or he tomy. send to bis ally that arniy which is eomposed of traitors, enemies, and wild trilies; or having made pence with the ally's assuiluble enemy, he may deveive the Ally.
+When king achieves thia or that object with the isristance of ot friend who is to receive the help of his army in return Inter on, thon he may send out of his various kinds of army—auch aa hereditary army, hired ariny, ismy formed of corporations of people, his friends army and the arniy composed of wild tribes—cither that kind of army which has the-oxpérionce of all sorts of prounds and of senaona or the army of enemies or of will tribes, whieh is fay romived
+In spice and time.
+‘ Whet « king thinks thet, “Though suceessfnl, my ally fay Cause my army to move in an enemy's territory or ih wild tracts, and during anfnyoursble seasons und thereby he may render it useless tome," then under the exauva af having to employ bis army otherwise, he may help his ally in any other way ; but when he is.obliged te lend his army, he may send that kind of his army, which ia used to the weather of the time of operation, under the condition of employing it til) the completion of the work, and of pretecting if from danyers. When the ally line fintghed his work, he should, undor some excuse, try ta pet back. his frmy} or he tomy. send to bis ally that arniy which is eomposed of traitors, enemies, and wild trilies; or having made pence with the ally's assuiluble enemy, he may deveive the
+Ally.
 
 “When the profit accruing to kings under an agreement, whether they be of equal, inferior, or superior power, is equal te all, that agreement i4 terme) peace (sandhi) + when meq, it is termed defeat (yikramu!. Such'le the tature of peace and war, =
 
-PTs ends. Chapter VIII, "The Attitude of un Assailile Bnewy; and Friends thit Deserve Help,” in Book V1, “The end of the Six-fold Polley" of the Arthadiatra’ of Rautlya Eni of the hundiel and sixth chapter from the heginninis,]
+PTs ends. Chapter VIII, "The Attitude of un Assailile Bnewy; and Friends thit Deserve Help,” in Book V1,
+“The end of the Six-fold Polley" of the Arthadiatra’ of
+Rautlya Eni of the hundiel and sixth chapter from the heginninis,]
 
 Roe KAUTILYA's
 
 CHAPTER IX,
 
-AGREEMENT For 1His AGQUTSITION oF A RIERD on GOLD
+AGREEMENT For 1His AGQUTSITION oF A
+RIERD on GOLD
 
 Or the three gains, tho aeyiisition of » friend, of gald, and
 
@@ -9995,10 +10995,12 @@ other, |
 
 Agreement under the condition, “let ns acquire 7 friend, ete.,"" 1a termed even pence / when one acquires a friend and the other makes in enemy, et,, it (s termed unevin peace; and when one gains mors than the wither, it is deception.
 
-Th an even peice fie, agreement on equal termal, whoever doquires a friend of good character or nedieves aun ‘old frend fom troubles, overreaches the other: for holp
+Th an even peice fie, agreement on equal termal, whoever doquires a friend of good character or nedieves aun
+‘old frend fom troubles, overreaches the other: for holp
 given in misfortiane renddys friencehip very firm. |
 
-Which is better of the two: a» frend of long-ntanding, but unsubnissive nature, or a temporary friend ml gtibe Inisaive guiture, both being acquired by affording relief from
+Which is better of the two: a» frend of long-ntanding, but unsubnissive nature, or a temporary friend ml gtibe
+Inisaive guiture, both being acquired by affording relief from
 their respective tronbles ? |
 
 My. teacher says that # long-standing friend of tins tnissive nature is better inasmuch as such 4 friend, though
@@ -10007,7 +11009,8 @@ not helpful, will not create harnu, |
 Not #0, says Kantilya: tumipornry friend of anh.
 Iniasive nature 18 better: for such « fried will be i true frend so long us ho is Melpful; for thie rea) characteristic of friendship lies in giving help,
 
-Which is the better of two submissive frienda: a. ten “perary frend of large prospects, or a longstanding friend of limited prospects ?
+Which is the better of two submissive frienda: a. ten
+“perary frend of large prospects, or a longstanding friend of limited prospects ?
 
 My teacher says that a temporary friend of large proepects is better inasmuch: as such a frend tan, in virtny of his. largo prespects, render immense service inn very short time, and can stund undertakings of large outlay,
 
@@ -10029,9 +11032,11 @@ _ Which ik better, scattered troops, or:an unsubrisstve standing army ?
 
 My teacher says that icattered troops can be colleeted mM time as they are of anbmissive nature.
 
-Not so,anys Kaufilye: an unsubmissive standing army is better ws itean be made submissive by conciliation and other strategic means ; but it i pot so easy to collect in fine scattered troops na they are éngiped im their individual HVOCH LOTS,
+Not so,anys Kaufilye: an unsubmissive standing army is better ws itean be made submissive by conciliation and other strategic means ; but it i pot so easy to collect in fine scattered troops na they are éngiped im their individual
+HVOCH LOTS,
 
-Which is better, a friend of vast popolation, of a friend Of immense gold ?
+Which is better, a friend of vast popolation, of a friend
+Of immense gold ?
 
 My teacher says that a friond of vast population is better inasmuch as such « friend will be of imposing power tes can, when he rises up, weeconiplish any work idder-
 
@@ -10084,7 +11089,8 @@ lial ping 5
 
 ‘whrever helps the enemy's friend, protege oF any vulnerable person or relation of the enemy is a friend common to (both) the enemy (and the ecanyudror) ;
 
-*whoover possesses extensive and fertile tetritory and is contented, strony, but indolent, will lw indifferent (towards his ully) when the latter becomes despicable under
+*whoover possesses extensive and fertile tetritory and is contented, strony, but indolent, will lw indifferent
+(towards his ully) when the latter becomes despicable under
 troubles ; |
 
 *whoever, owing to his own weakness, follows the aaceniancy of both the conqueror and his enemy, not invurring eniuity with either, is known as common friend;
@@ -10105,7 +11111,8 @@ hundred and seventh chapter from the beginning, |
 
 ah) KAUTILYA’S
 
-CHAPTER X-AgnkeMENT OF Peace FOR THH Acgurarrion ov LAND
+CHAPTER X-
+AgnkeMENT OF Peace FOR THH Acgurarrion ov LAND
 
 Tite agreenont made ander the condition, Let te acquire og land, ik at agreement of peace for the nequisition
 201 if land, |
@@ -10172,10 +11179,15 @@ Of the two onimies, One fighting from ditches and another frum heights (Khanakih
 
 *Whoever, well-versed in the seacnee of polity, wrests land from sich and other onemios will outshine both tins allies in comblistion with him and enemies out of combination.
 
-[Thus ends Chapter X, "Agreement of Pence for the Acquision af Land im thy section of * Agreement for” tho Acyuision ofa Friend, Gold, or Land and Agreement for Cudertaking & Work,” in Book VIT, “The Eid of thi Bix-fold Polwy "of the Arthnéastea of Kautilya. End of the
+[Thus ends Chapter X, "Agreement of Pence for the
+Acquision af Land im thy section of * Agreement for” tho
+Acyuision ofa Friend, Gold, or Land and Agreement for
+Cudertaking & Work,” in Book VIT, “The Eid of thi
+Bix-fold Polwy "of the Arthnéastea of Kautilya. End of the
 lundted and eighth chapter fromthe beyinning. |
 
-[STRARMINAKLE AGnhtnurrr, ‘Te agreement made undér the condition, * Let us colonize waste land,” is termed an interminable agreement.
+[STRARMINAKLE AGnhtnurrr,
+‘Te agreement made undér the condition, * Let us colonize waste land,” is termed an interminable agreement.
 
 Whoever of the two parties of the ngreement colonizes: a fertile land, reaping the harvest earlier, overreaches the
 
@@ -10234,11 +11246,13 @@ tiie
 
 ag iv addicbed to evil waya; whoever, trusting to fate and pitting nd reliance on soanliness, withdraws Limeelf fron energetic work, will perish withoul undertaking anvthing or without ichisving inything from hin indertakings ; and whoever in indiscreet in hie actions will achieve nothing, ind ia the worst-of the set of the colonizers: ;
 
-My teucher says thet an indissreet colonizer may sometines betray the weak points. of his employer, the Org tetas
+My teucher says thet an indissreet colonizer may sometines betray the weak points. of his employer, the
+Org tetas
 
 Boat Kautilyn ayes that, just as he beuraysa the weak points, so also does ho facilitate hie destruction by the cOnqmeror.
 
-In the abainoe of. such persons to colonize waste lands, Wes cvpeneyunteriy may arrange for the colonization of Wikite land in the same way a we ehal) treat of Inter on in tonnoetion with the Capture of an enemy im the rear.)
+In the abainoe of. such persons to colonize waste lands,
+Wes cvpeneyunteriy may arrange for the colonization of Wikite land in the same way a we ehal) treat of Inter on in tonnoetion with the Capture of an enemy im the rear.)
 
 {'he above ia what is termed verbal agroctaatt (abhkelititanndthin),
 
@@ -10252,11 +11266,19 @@ Vh ever, ‘well rersed in the acionee of polity, thus wequires friends, woulth,
 
 Bit: RAUTILYA‘S
 
-[Thus ends Chapter XI, “Interminable Agreement,” in the section of “ Agreement for the Acquisition ofa Friend, ‘Gold, or Land and Agreetment for Under a Work” in Book VII, “The End of the Six-fald Policy “of the Arthaddutra of Kautilya. Hind of the hundred and ninth chapter from the beginning]
+[Thus ends Chapter XI, “Interminable Agreement,”
+in the section of “ Agreement for the Acquisition ofa Friend,
+‘Gold, or Land and Agreetment for Under a Work” in
+Book VII, “The End of the Six-fald Policy “of the
+Arthaddutra of Kautilya. Hind of the hundred and ninth
+chapter from the beginning]
 
 CHAPTER XI.
 AGikement PON UNDERTAKING A Work.
-WHEN an A reement j is tiuade on the condition “Let is have @ fort built,” it it termed agreement for widertaking 4 work, Whoever of the two kings builds an jmpregnable
+WHEN an A reement j is tiuade on the condition “Let is
+have @ fort built,” it it termed agreement for widertaking
+4 work,
+Whoever of the two kings builds an jmpregnable
 
 fortress on a spot naturally best fitted for tho porpose with lose Inbour and expenditure overreaches the other.
 
@@ -10295,9 +11317,11 @@ This explaing the seloction of trade-routes :
 
 My teacher esye that of the two trade-rontes, one ay water und another by land, the former is better, inasmin an it is less expensive, but productive of large profit.
 
-Not so, saya Kautilya, for water route is fable to obstruction, not permanent, & source of imminent dangers, and incapable of defence, whereas a lund-route 1s of reverse TbUre,
+Not so, saya Kautilya, for water route is fable to obstruction, not permanent, & source of imminent dangers, and incapable of defence, whereas a lund-route 1s of reverse
+TbUre,
 
-Of water-routes, one along the ahore and another in: mid-ocean, Lhe route wong, an ‘glass to the shore is better, us it touches ot many trading port-towns; likewise river Hivigation is better, as ib is ulinterrupted und je of avordable or dndnrablo dangers,
+Of water-routes, one along the ahore and another in: mid-ocean, Lhe route wong, an ‘glass to the shore is better, us it touches ot many trading port-towns; likewise river
+Hivigation is better, as ib is ulinterrupted und je of avordable or dndnrablo dangers,
 
 ‘My teacher says that of Innd-routes, that which leads fo the "Himalayas is bettwr than that which leads to the south.
 
@@ -10332,15 +11356,19 @@ ARTHABASTBA it)
 
 CHAPTER XIit. :
 
-(CoxsipeRatTions anotT AN Eyewy cx orme Rean Wines the conqueror and his envy similtuneously
+(CoxsipeRatTions anotT AN Eyewy cx orme Rean
+Wines the conqueror and his envy similtuneously
 
-proceaded to capture the rear of thair reapoctive enainies who-are engaged in nn attack ayainst othors, he who cuptires the rear of one who is possessed of visit rosourees pWiie more advantages fatwandhatte): for one who is Possessed of vnet resources has to put down the rear-enemy only after doing away with one’s frontal enomy already attacked, but not one who is poor in resources: and who hua tot realised the desired profits.
+proceaded to capture the rear of thair reapoctive enainies who-are engaged in nn attack ayainst othors, he who cuptires the rear of one who is possessed of visit rosourees pWiie more advantages fatwandhatte): for one who is
+Possessed of vnet resources has to put down the rear-enemy only after doing away with one’s frontal enomy already attacked, but not one who is poor in resources: and who hua tot realised the desired profits.
 
-Resources being equal, he who captures Wie rear of one who his made vast propirations gains-more advantages for one who has nade vied preparations ma to pat down the enemy in the rear only after destroying the frontal ENeny; bal not one whose preparations are made on a small seale and “Whose anovements ire, therefore, obstructed by the Clrele of States,
+Resources being equal, he who captures Wie rear of one who his made vast propirations gains-more advantages for one who has nade vied preparations ma to pat down the enemy in the rear only after destroying the frontal ENeny; bal not one whose preparations are made on a small seale and “Whose anovements ire, therefore, obstructed by the
+Clrele of States,
 
 Preparations being equul, he who captures the rear of
 
-300 ond who hae niwrched Gut with all the resources paing Mure whyantages ; for one whose hase is undefended isdusy tobe eibdued, bat pot one who lias mearmched out with pac of the army after having made arrangements ty
+300 ond who hae niwrched Gut with all the resources paing
+Mure whyantages ; for one whose hase is undefended isdusy tobe eibdued, bat pot one who lias mearmched out with pac of the army after having made arrangements ty
 defend the rou. |
 pOupes baken being af ep trial tlrength, he who captnyis the-rear of one who has gono iguitisl a wandyriny enenuy guna more wdvantages; for one who hes mavehed ont ngs 2 wandenng enemy has to put down the rear-enuiny only afler obtaining an easy victory over the wandering enemy; but wok one who has marched out against an entrenched enajny, for one. who-has marched out auritingt ton entrinched enomy will be repelled in hig attack against the enemy's forta and will,after his return, find himself lietween the resr-inemy and the frontal eneiiy who te possessed of
 atrong. fits. | | |
@@ -10348,7 +11376,8 @@ bel This explains. the cases of other enemies described _ _Bneuies being of equa
 
 870 RAUTILGA'S
 
-more advantages, for one who has gone against # virtuous king will incur the displeasure of even his own people, Whereas one who has attucked 4 wicked king’ will « himell te all.
+more advantages, for one who has gone against # virtuous king will incur the displeasure of even his own people,
+Whereas one who has attucked 4 wicked king’ will « himell te all.
 
 This: explains the consequences of capturing the rear of those who have tourched agnuinst on extravagant king, or a king living from hand to mouth, or a1 ‘ity king.
 
@@ -10421,7 +11450,8 @@ his friends ; 7 - |
 
 *tho workw of him. whose counsels are not kept conceulod, will, though they may prosper for « time, perish as undoubtedly as a broken maft,on the sea.
 
-[Thuk ends Chapter XT,“ Considermtions about an ney inthe Reur, * iu Book VII, The End of the Six-fold Piliey” of the Arthaéistra of Kautilyn, End of the hundred wid eléventh chapter from the beginning.)
+[Thuk ends Chapter XT,“ Considermtions about an ney inthe Reur, * iu Book VII, The End of the Six-fold
+Piliey” of the Arthaéistra of Kautilyn, End of the hundred wid eléventh chapter from the beginning.)
 
 Racrvtrrusst oF Lost Powsn.
 
@@ -10432,7 +11462,8 @@ ATTHASASTHA aim
 Or he may tel! the leader #5 us ta brésk the combination : ““ Jnat as an innocent person like myself ie now attackell » by'the combined army of these Kings, so the very ‘aaine tines in combination will attack youlin weal or woe, for power intoximées the mind; henee break their conibinn-
 tion,” |
 
-‘The combination being broken, he may set the leader aginst the weuk among his enemies; or offering indinormenta, he muy eet thy combined power of the weak ugainst the leader; or m whatever way be may find it te he condncive to his own properity, in that way be mos take the lender inour the displeasure of others, aed thie frustrate their attempita; or showing the prodpect af « larger profit, he may through intrigue. mike pewce with their leadur, Ther the recipients of salaries from two states, exhibiting the mxynisition of large profite (to the leader), may datirisé the kings, saying, " You are all very well combined,”
+‘The combination being broken, he may set the leader aginst the weuk among his enemies; or offering indinormenta, he muy eet thy combined power of the weak ugainst the leader; or m whatever way be may find it te he condncive to his own properity, in that way be mos take the lender inour the displeasure of others, aed thie frustrate their attempita; or showing the prodpect af « larger profit, he may through intrigue. mike pewce with their leadur,
+Ther the recipients of salaries from two states, exhibiting the mxynisition of large profite (to the leader), may datirisé the kings, saying, " You are all very well combined,”
 
 If some of the kmgs of the combination are wicked, 304 they ny be made to brenk the trenky 5 then the tt-
 | cipients-of salaries from: two states may tiguin tell
@@ -10455,11 +11486,13 @@ Whoever is wanting in the power of deliberation abould collect wise taco around 
 
 He whio te devoid of a got tronanry und army should
 
-direot hie attention towards the strangthoning of the safety and security of the elements of lis sovereignty; for the country is the source of all those works which are condncave to treasury and army: the naven of the dang “and ‘of his urmy is a trong fort, i
+direot hie attention towards the strangthoning of the safety and security of the elements of lis sovereignty; for the country is the source of all those works which are condncave to treasury and army: the naven of the dang
+“and ‘of his urmy is a trong fort, i
 
 Irrigational works (sefubandia) are the aource of Crops ¢ the resulta of a good shower of rain abe over attained jn the caso of crops below irrigntional works.
 
-The roads of traffic area means to overreach an emeiny > for it te through the medaof traffic that armies and spies are led (from oné country to antler); and that weapons, armour, chariots, and draoght-animals are porchased; and ‘that entrance and exit lin travelling) are facilitated,
+The roads of traffic area means to overreach an emeiny > for it te through the medaof traffic that armies and spies are led (from oné country to antler); and that weapons, armour, chariots, and draoght-animals are porchased; and
+‘that entrance and exit lin travelling) are facilitated,
 
 Mines are the source of whatever jy useful in battle,
 
@@ -10473,18 +11506,23 @@ Blephant-forests aro the source af elephants,
 
 Pastore-lands are the source of cows, licrses, and eamols to dinw chirjota,
 
-in the ubsence of such sources of his own, he should nequire them from ¢ome one among his relutives and friends, If he is destitute of in army, he should, as far a5- possible, attract to himself the brave men of corporations, of thinves, col wild tribes, Gf Mlechehhas, nnd of kpies who are enpabla of inflicting injuries tipo par
+in the ubsence of such sources of his own, he should nequire them from ¢ome one among his relutives and friends,
+If he is destitute of in army, he should, as far a5- possible, attract to himself the brave men of corporations, of thinves, col wild tribes, Gf Mlechehhas, nnd of kpies who are enpabla of inflicting injuries tipo par
 
-He should also adopt) the policy of « weak King towants -s powerful king in-view of averting danger from enemas pr (miends,
+He should also adopt) the policy of « weak King towants -s powerful king in-view of averting danger from enemas pr
+(miends,
 
 "Thus with Ue nid of one’s own party, the power af deliberation, the trewary, und thé arniy, one should get iid of the elatehes of one's enemies.
 
-[Thus ends Chapter XIV, “ Reernitment of Tost Power," in Book Vii, “The End of the Six-fold Policy * of the Arthatistra of Kautilya. End of the hundred and
+[Thus ends Chapter XIV, “ Reernitment of Tost
+Power," in Book Vii, “The End of the Six-fold Policy *
+of the Arthatistra of Kautilya. End of the hundred and
 Ewallth chapter from the begimming |
 
 CHAPTER XY.
 
-Measunes Coxprctve tO Pract wrre a STRoxi agp Provornn Eixtwy; AND THe Arrrriyon corp A Coxqueiten Finks.
+Measunes Coxprctve tO Pract wrre a STRoxi agp
+Provornn Eixtwy; AND THe Arrrriyon corp A Coxqueiten Finks.
 
 WHEN a weak king is attacked by a powerful enemy, the for-
 
@@ -10501,18 +11539,21 @@ i _ RAUTINYA’S
 
 of the power of purse, ariny, and intrigne, fifference should be aught in their capacity for makin wast) preparation,
 
-In the absence of equals, he should combine with a nomber of Inferior kings who are pure and enthusiastic, whe can oppose the enemy, and whom his enemy's power of pure, army, und intrigue cannot teach. Of kings who are equally possessed of enthusinam and capacity for wohicin difterence should be sought in the opportunity of secming favournile battle fields. Of kings who are equally possess of favournble battle fields, difference should be et in their ever being ready for war, Of kings who ure equally possessed of favournble battle fields and who tire equilly Saay for war, Uiference should he sotghi in thelr promwession of weapons and armour necessary for war,
+In the absence of equals, he should combine with a nomber of Inferior kings who are pure and enthusiastic, whe can oppose the enemy, and whom his enemy's power of pure, army, und intrigue cannot teach. Of kings who are equally possessed of enthusinam and capacity for wohicin difterence should be sought in the opportunity of secming favournile battle fields. Of kings who are equally possess of favournble battle fields, difference should be et in their ever being ready for war, Of kings who ure equally possessed of favournble battle fields and who tire equilly
+Saay for war, Uiference should he sotghi in thelr promwession of weapons and armour necessary for war,
 
 in the absence of any anch help, ho should seck shelter insite « fort in which his enemy with o large:army can offer no obstruction to the wapply of food-stuff, grass, firewood and water, but would sastain a heavy loss of men and money, When there are many forts, difference should he sought in their affording facility for the collection of stores and supplice, Katifilya jz of opinion that, one should entronch onawell ina fort Inhabited by man and provided with stures and supplies, Also for the following reasons, ono should shelter oneselfin such « fork-—
 I shall oppose |iite (the quemy) with bis rear-enemy’s ally
 go7 OF With a madhyame king, or with « neutral king ;
-Tehuill cither capture of devastate hin kingdom with the aid of o neighbouring king, a wild tribe, u selon of his eyo ine & sui pesoned prince; by the help of my partivana with bin ofeate troubles in his fart, country or camp : when hei ts near, Dahl! morder lin with weapons, fire, or pilson, or atty other keoret meana at mv pleasure ; T shill cause him to sastam « heavy los of mien aiid money in works undertaken by himself or made to be undertuken at the instance of my spies; I shall easily cow the seady of Cinsennion Monge his friends or his army when they hive
+Tehuill cither capture of devastate hin kingdom with the aid of o neighbouring king, a wild tribe, u selon of his eyo ine & sui pesoned prince; by the help of my partivana with bin ofeate troubles in his fart, country or camp : when hei ts near, Dahl! morder lin with weapons, fire, or pilson, or atty other keoret meana at mv pleasure ; T shill cause him to sastam « heavy los of mien aiid money in works undertaken by himself or made to be undertuken at the instance of my spies; I shall easily cow the seady of
+Cinsennion Monge his friends or his army when they hive
 suffered from loss of men and money; I aball catch hold of |
 his camp by cutting off supplies and stores going to it: or by. Sealers ‘te myself ito him), Lehi} creste some weak pect him and put him down With all my resources: or ving curbed his spirit, T shall compe! him to make peace
 
 ARTHASASTHA. - * 377
 
-with me on my own terms; when [obstruct hia movementa trotnbles arise to him from all ¢ides; when be js helpless, T shall alay him with th« help of my. hereditary army or with his enemy's Army; or with wild tribes; 1 shall maimtain the eafety and security uf my vast country by entrenching mysell within my fort; the army of myself and of my friends will be invincible when collected together in this fort; my army which is trained to fight from valleys, pits, or at night, will brmg him into difhoultieson his way, when he is engaged in on immediate work; owing to loss of men and money, he will make himaclf powerless when he arrives here aia bad place and in w bad time; owing to the-exietence of forts and of wild tribes (on the way), he will find this conotry necessible only at considetable coat of menand money ; being mable to find positions fyvourably for the exercise of the armies.of hitneelf and of his friendi, suffering from disease, he willlarrive here in distress; or having acived here, he will not return.”
+with me on my own terms; when [obstruct hia movementa trotnbles arise to him from all ¢ides; when be js helpless,
+T shall alay him with th« help of my. hereditary army or with his enemy's Army; or with wild tribes; 1 shall maimtain the eafety and security uf my vast country by entrenching mysell within my fort; the army of myself and of my friends will be invincible when collected together in this fort; my army which is trained to fight from valleys, pits, or at night, will brmg him into difhoultieson his way, when he is engaged in on immediate work; owing to loss of men and money, he will make himaclf powerless when he arrives here aia bad place and in w bad time; owing to the-exietence of forts and of wild tribes (on the way), he will find this conotry necessible only at considetable coat of menand money ; being mable to find positions fyvourably for the exercise of the armies.of hitneelf and of his friendi, suffering from disease, he willlarrive here in distress; or having acived here, he will not return.”
 
 In tho absence of such cirvomstancea, or when the enemy's army is very strong, one may ron away abandoning one’s fort:
 
@@ -10533,8 +11574,10 @@ cantare of elephanta, ennstrietion of covert places for
 
 battle (sattra), marching aginst an enemy, and. holding,
 
-risi—all. these he should nnderinke only at the permisaion of hie protector. Heshould also obtain his protector’s permission before iuking sy kgreement with people settled in hie country or before punishing those who may cunt away froin hin country. Tf the citizens and country people living in his kingdom: prove disloyal or inimical to him, he may request of his protector another good country; or he wy get rid of wicked people by making ase of such’ secret wing aa are dmployed ugkitsh traitors. He should now aceept the offer of a good country even from a friend, Un-Ewown to hia protector, lio may ase the protectors minister, high prieat, commiunder of the army or heir-epparent:
-He shill wu help his protector se-much ashe can: On ill oecasions of worshipping gods and of making prayers, he should mnuse his people to pray for the long life of his protector: and he shoald always proclaink his: readiness to place himself at the disposal of his protector. *Serving him who ig strong and camiined with others, and being far sway from the society of suspected persans, a conquered king should thus always behave hiniself te whrds his protector, (Thus ends Chapter XV," Meagnres Conitucive to Peace with a Strong and Provaked Enemy and the Attitude of 1
+risi—all. these he should nnderinke only at the permisaion of hie protector. Heshould also obtain his protector’s permission before iuking sy kgreement with people settled in hie country or before punishing those who may cunt away froin hin country. Tf the citizens and country people living in his kingdom: prove disloyal or inimical to him, he may request of his protector another good country; or he wy get rid of wicked people by making ase of such’ secret wing aa are dmployed ugkitsh traitors. He should now aceept the offer of a good country even from a friend, Un-
+Ewown to hia protector, lio may ase the protectors minister, high prieat, commiunder of the army or heir-epparent:
+He shill wu help his protector se-much ashe can: On ill oecasions of worshipping gods and of making prayers, he should mnuse his people to pray for the long life of his protector: and he shoald always proclaink his: readiness to place himself at the disposal of his protector. *Serving him who ig strong and camiined with others, and being far sway from the society of suspected persans, a conquered king should thus always behave hiniself te whrds his protector,
+(Thus ends Chapter XV," Meagnres Conitucive to Peace with a Strong and Provaked Enemy and the Attitude of 1
 
 Conquered Enemy," in Book VO, “The End af the Six-fald
 
@@ -10543,7 +11586,8 @@ and thirteenth chapter from the beginning: |
 
 Tur Artureps or a Coxareren Erxa.
 
-Ix view of causing financial trouble to his protector, a power-900 ful vassal king, desirotia of making conquests, may "ander the permission of his protector, march on coun-
+Ix view of causing financial trouble to his protector, a power-900 ful vassal king, desirotia of making conquests, may
+"ander the permission of his protector, march on coun-
 
 tries where the formation of the ground and the climate are favourable for the tuanouvre of his. army, his enemy having neither forte nor wny other defensive works, and
 
@@ -10565,7 +11609,8 @@ By eapturiig the enémy in an open battle, or in a treacherous fight, or through
 
 H# may reinstate kings who are spirited and who can strengthen his army; likewise he may reinstate those who are possessed Of p good treasury and army anid who ean. therefore help. him with money; as well ns those who ire wise and who can therefore provide him with lands,
 
-Whoever among his friandy helps him with poms, precious things, mw mdterials acquired from commerical ‘ towns, villages, and mines, or with conveyances and drsught-animals pequired from timber and clepliunt-fovests, and herds of cattle, ig. friend affording a variety af enjoymetit (chifrabloga) ; whoever supplies him with wealth and army ia a friend affording vast enjoyment (mahdbfjoga) ; whoever supplies him with army, wealth, and lends ieu friend affording all onjoyments (sarvabloga) ; whoever safeerutds him aeninsh o aide-endmy is a friend affording enjoy-
+Whoever among his friandy helps him with poms, precious things, mw mdterials acquired from commerical
+‘ towns, villages, and mines, or with conveyances and drsught-animals pequired from timber and clepliunt-fovests, and herds of cattle, ig. friend affording a variety af enjoymetit (chifrabloga) ; whoever supplies him with wealth and army ia a friend affording vast enjoyment (mahdbfjoga) ; whoever supplies him with army, wealth, and lends ieu friend affording all onjoyments (sarvabloga) ; whoever safeerutds him aeninsh o aide-endmy is a friend affording enjoy-
 
 gig mnts on one: side (ekatobhogil; whoever helya also
 
@@ -10577,14 +11622,16 @@ RO HAUTILYA'S
 
 lelpa him against lis enemy, hia eneny's ally, his: neigh ms wid wild tribes is a friend affording enjoyment on all .
 midive (act rncktindtoge). | 1.
-If he happens to have in enemy in the rear, or, a wild ebief Gran enemy, or a olief nnimy capable of belie propilinted with the gift of linds, he should provide such in enoiy with w nselees pieco of lund ; am enemy. possessed of forta with a piece of land. not "ect with hie (conqueror’s) own territory 7 # wild chief with m piece of land: yielding vo livelihood; a -scion of the enemy & family with » piece of land thatcun be taken back] an enemy's privoner with o piece of land which ts (not) anatohed from - the enemy ; a corporation ef arined inéen with # piece of land, cotivtianily woder troubles from an enemy; the eombibation of carporations with « pice of Innd cloke to the derritory of a powerlul king; a corparation invinciblé in war with o pidee of land wider both the above tronblea; a apirited king desjroim of war with w piece of lwml whieh atfonis no Advantageous positions for tho manwuvre of the ariny ; mi enemy's partisan with waste londs; u banialied ince with a piecw of lund exhausted of ite resourtes; o king who lias ronéwed the ohearvince of a treaty of pense after broikiny it; with m piece of land which cum be oolanived at considerable cost of men and money; m desertel prines with a piece of Iand which wffords: no protection; ind hia own protector with an uninhsbitable piece of land.
+If he happens to have in enemy in the rear, or, a wild ebief Gran enemy, or a olief nnimy capable of belie propilinted with the gift of linds, he should provide such in enoiy with w nselees pieco of lund ; am enemy. possessed of forta with a piece of land. not "ect with hie
+(conqueror’s) own territory 7 # wild chief with m piece of land: yielding vo livelihood; a -scion of the enemy & family with » piece of land thatcun be taken back] an enemy's privoner with o piece of land which ts (not) anatohed from - the enemy ; a corporation ef arined inéen with # piece of land, cotivtianily woder troubles from an enemy; the eombibation of carporations with « pice of Innd cloke to the derritory of a powerlul king; a corparation invinciblé in war with o pidee of land wider both the above tronblea; a apirited king desjroim of war with w piece of lwml whieh atfonis no Advantageous positions for tho manwuvre of the ariny ; mi enemy's partisan with waste londs; u banialied ince with a piecw of lund exhausted of ite resourtes; o king who lias ronéwed the ohearvince of a treaty of pense after broikiny it; with m piece of land which cum be oolanived at considerable cost of men and money; m desertel prines with a piece of Iand which wffords: no protection; ind hia own protector with an uninhsbitable piece of land.
 (The oe who ia desiroua of makiny conquests) should counting in following the sume policy. towirda him, whn, among the above kings, m most helpful nnd keeps the same attitude ;should by secret means bring bim round who is opposed ; ahould fayour tho helpful with facilities for givi further help, besides bestowing rewarde gnil honour at. costa upon hint; ahonld give relief to him who is, .1mder
 troubles {| should receive visitors at their own choice and
 afford sitinfuction to them; should avoid using contemptthrewtening, defamatory, «at hursh worda towards them; should like a father protect those who are promised eseurity from fear; should punish the guilty after publishing their guilt; and in order to syoid causing suspicion to the protector, the vassal King should mdupt the peocedure of inflicting secret puniahments upon offenders.
 
 ANTITASASTRA. aBi
 
-He should never covet thé lund, things, and some innd 344 Wives of the king slain by him; he should reinstate in ~~” thei owt estates the relatives of the kings slain, He should instill in the kingdom the heit-apparent of the king who has died: while working (with the conqueror); all con. quired kings will, if thus trewted, loyally fallow the ona and
+He should never covet thé lund, things, and some innd
+344 Wives of the king slain by him; he should reinstate in ~~” thei owt estates the relatives of the kings slain, He should instill in the kingdom the heit-apparent of the king who has died: while working (with the conqueror); all con. quired kings will, if thus trewted, loyally fallow the ona and
 #randsons of the conqueror, | |
 Whoever covets the lands, things, sons, and wives af the kings whom lie has either slain or bound inclining will canse provocation to the Circle of States und make rh rise dafdingt hinoself ; rileo bia own tnintsters employed) in hie own, territory will be provoked and will seek shelter under the circle of states, haying an eve upon tie life and kingrlons: ;
 
@@ -10599,7 +11646,8 @@ wad: fourteenth chapter from the beginning, |
 
 CHAPTER X VIL.
 *
-Making Puack axo Banaxine Ir, Tue words fama (quiet), sandii (agreumeant of peace), ond! samddht (teconelleinent}, are wynonymous, ‘That which i conducive to mrotoud) faith among kings ja termed ame terra or andl ld, ji iv teacher save Clint pines, lepen ended upon honesty or ofth, ta mutable, while paabe with i isa peared
+Making Puack axo Banaxine Ir,
+Tue words fama (quiet), sandii (agreumeant of peace), ond! samddht (teconelleinent}, are wynonymous, ‘That which i conducive to mrotoud) faith among kings ja termed ame terra or andl ld, ji iv teacher save Clint pines, lepen ended upon honesty or ofth, ta mutable, while paabe with i isa peared
 hostage is tmutable. | |
 No, saya Jsautilyn, peace; dependent upon honesty’ or oath, je immutable both in this and the next world. It is for this world only that a security or an hostage is re-
 quired for strengthenmg the ugreement, |
@@ -10618,7 +11666,8 @@ born, brave and wise son, trained in military art, ar an only son i deceived, wh
 
 give a timid som than a birive one, insamuch as the former is destitute of muottinl apirit; better » son who i6 not trained in niilitary art than one who is trained, inasmuch aa the former is devoid of the capacity for strikitig in enemy : and better one of many sons thaman only son, sTtiee many sons arg not wanted.
 
-With regant to 4 high-horu nad a wite son, people will continue to be loyal tou high-born son though he is not wise! a wike son, though bas#-horn, is shuracteriged with: capacity to consider state winttors; but so far as capacity to Curiae wae Ina Sete ee high-Luer prince gsshenting: hiinaell with the » has more advantages. than a =i brut base-born lack vantages
+With regant to 4 high-horu nad a wite son, people will continue to be loyal tou high-born son though he is not wise! a wike son, though bas#-horn, is shuracteriged with: capacity to consider state winttors; but so far as capacity to
+Curiae wae Ina Sete ee high-Luer prince gsshenting: hiinaell with the » has more advantages. than a =i brut base-born lack vantages
 
 With regard toa wiseands brave prince, a wise prince,
 
@@ -10629,13 +11678,16 @@ cerned, @ wise prince overreaches ® brave one just os: & hunter does an olephan
 With revard to a brave anda trained prince, a brave: prince, though untrained, is characterised with capacity for wart and a trained prince, thongh fimid, 4 capable of hitting objects aright. Notwithstanding the capacity for hitting objects: aright, a brave prince excels « trainmd. prince in determination wnd firm adhefince to his
 pohey. |
 
-With regard to a king having many aona nod another ‘an only son, the former, giving one of his sons:us an hostage ind being odntented with ihe ‘rest, ia ablo to break the peace bit not the litter.
+With regard to a king having many aona nod another
+‘an only son, the former, giving one of his sons:us an hostage ind being odntented with ihe ‘rest, ia ablo to break the peace bit not the litter.
 
 When peace is made by handing over the whole lot of song, advantage isto be sought in vapicity to beget additional sons; capacity to beget additional eons being conumon, he who in beet able sons will have more dovanlages than another king (who is hot eo fortunate; fapacity fo bevet able sons bemmg coumon, Te by whow the firth ol h son ie carly expected will have more idvanlaced than another (who is not 20 fortunate).
 
 In the case of an only son wie le uleo brave, he whio has Tiet onpacity to beget any more sone should surrender
 himsalfus on hostage, but not tho only som |
- Whodover is rising in power tay brenk the agreement of peace, Carpenters, ortieatis, and other spies, attending tpan the prince (kepl as an hostage) and doing work tndur ‘ths chemy, may take away the prince at might through an modareround tunnel dug for te purpoit, Dancers, actors, gingers, players on musical insteaments, buifoons, courtbards, swinamners, and sauhiikas (7), previously set Abert the ehemy, may continue under hin service anil may indirectly serve the prince. They should have the privilege Of anteriny inte, staying in and going oul df, the polace at any time without rule. The prince may therefore pet aut
+ Whodover is rising in power tay brenk the agreement of peace, Carpenters, ortieatis, and other spies, attending tpan the prince (kepl as an hostage) and doing work tndur
+‘ths chemy, may take away the prince at might through an modareround tunnel dug for te purpoit, Dancers, actors, gingers, players on musical insteaments, buifoons, courtbards, swinamners, and sauhiikas (7), previously set Abert the ehemy, may continue under hin service anil may indirectly serve the prince. They should have the privilege
+Of anteriny inte, staying in and going oul df, the polace at any time without rule. The prince may therefore pet aut
 at night disguised as any one of the above spies. |
 
 This expliing the work of proetitutes and other women
@@ -10646,9 +11698,12 @@ ea EaUTILYa'’s
 
 Or the prmce miv be remove concealed nndaer
 
-cart fa clothes, commodities, vessela, boda, seata and other. articles hy cooks, confectioners, servants employed to serve the king while bathing, servants employed for carrying conveyances; for spreading the bed, toilet-meking, dressing, and procuring water: or taking something in pitch dark, he may pet out, disguised ns a servant. — Orhe mer (pretend to) be in communion with gud Viertiin in a reservoir (whith ts-seon) through o tonne! or to which he ja taken at night; spies under the guise of traders dealing in cooked rice.and [ratte may (poison ‘those things and) distribute among the gentinels.
+cart fa clothes, commodities, vessela, boda, seata and other. articles hy cooks, confectioners, servants employed to serve the king while bathing, servants employed for carrying conveyances; for spreading the bed, toilet-meking, dressing, and procuring water: or taking something in pitch dark, he may pet out, disguised ns a servant. — Orhe mer (pretend to) be in communion with gud
+Viertiin in a reservoir (whith ts-seon) through o tonne! or to which he ja taken at night; spies under the guise of traders dealing in cooked rice.and [ratte may (poison ‘those things and) distribute among the gentinels.
 
-Or having surved the sentmels with cooked’ rice and beverage mixed with the juice of sadana plant on oceasions ‘if making offerings to peds or of performing an ancestral cerémoney of sume sacrificml ily, the prinee may get out; or by bribing the sentinelt; or spies disouieed as a wdgaraka (officer iin chiurge of the city), a court-bard, or a pliysionn may act fire to a boilding filled with valuable articles; op sentinels orepies disused! aa inerchants may sebfire tiv the store of commercial articles; or In view of avouling thi fear of parsuit, the prince may, atter putting some liuman body in the honse occupied by him, set fire to it and escape by breaking open some houwse-joints, or a. window, or through a tunnel ; or having dieguised himself ag o carrer of glass-beads, pots, aiid other commodities, he may set ont at night; or having entered the resitence of aacetica with shaven heads or with twisted hair, he may set out at night, digmised ws any one of them; or having disguised himself as one suffering fiom m peculiar disease or asa forest-man, he muy get ovt; or re may carcs him away 4d copes; or diapuised os A wilowed wife, he mn fullaw: 4 corpee that ia being carried away, Spies, ilisgttised us forest-pecple, ahould mislead the pursuers of the prince ‘by pointing out another direction, and the prince himself jay take o Jifferont directiinn.
+Or having surved the sentmels with cooked’ rice and beverage mixed with the juice of sadana plant on oceasions
+‘if making offerings to peds or of performing an ancestral cerémoney of sume sacrificml ily, the prinee may get out; or by bribing the sentinelt; or spies disouieed as a wdgaraka
+(officer iin chiurge of the city), a court-bard, or a pliysionn may act fire to a boilding filled with valuable articles; op sentinels orepies disused! aa inerchants may sebfire tiv the store of commercial articles; or In view of avouling thi fear of parsuit, the prince may, atter putting some liuman body in the honse occupied by him, set fire to it and escape by breaking open some houwse-joints, or a. window, or through a tunnel ; or having dieguised himself ag o carrer of glass-beads, pots, aiid other commodities, he may set ont at night; or having entered the resitence of aacetica with shaven heads or with twisted hair, he may set out at night, digmised ws any one of them; or having disguised himself as one suffering fiom m peculiar disease or asa forest-man, he muy get ovt; or re may carcs him away 4d copes; or diapuised os A wilowed wife, he mn fullaw: 4 corpee that ia being carried away, Spies, ilisgttised us forest-pecple, ahould mislead the pursuers of the prince ‘by pointing out another direction, and the prince himself jay take o Jifferont directiinn.
 
 Orhemay escape, hiding hiuslf in the midst of carly
 
@@ -10669,14 +11724,18 @@ fifteenth chapter from the beginning. |
 
 CHAPTER XVIIL
 
-Tue Coxpucr or A Manivyama Kixe, a Nerrnad, Kina: AND ov A CInch@ oF STa,TES.
-THe third and the fifth states from a madhyame ! King ate states friendly to him; while the second, the fourth, and the sixth are unfriendly, If the madhyana king shows favour to both of these states, the conqueror should Te Feeraly with him; if he does not favour thos, the: conw should be friendly with those states, If the eh ing oe is desirous af socarieg tite
+Tue Coxpucr or A Manivyama Kixe, a Nerrnad,
+Kina: AND ov A CInch@ oF STa,TES.
+THe third and the fifth states from a madhyame ! King ate states friendly to him; while the second, the fourth, and the sixth are unfriendly, If the madhyana king shows favour to both of these states, the conqueror should Te
+Feeraly with him; if he does not favour thos, the: conw should be friendly with those states,
+If the eh ing oe is desirous af socarieg tite
 
 Tithe Citcle of States fa favonrable to i al then
 
 né may uggrandise himself by dee gw down the madhpamay if not Epenratie then ng helped his. friend
 
-with men and tuoney, he ehould, by means of conciliation 1 Bee Chapter 1, Doak ¥I,
+with men and tuoney, he ehould, by means of conciliation
+1 Bee Chapter 1, Doak ¥I,
 
 B86 RAUTILYA'S
 
@@ -10689,13 +11748,15 @@ When ‘place and tine are found wisuitable for pices in the above uitempt, he s
 
 Tf, among the conqueror's friends who nye either: reducihle or assailable enemies of the madhyama king, some nndertalte to help the madhyama, then the conquoror thould umke peaco with a third king: and if among tho madkyame king's fricods who are either reducible ‘oF ussailablé enemies af the conqueror, sume. ure capable of otfency and defence and become friendly to the conqueror, then he should wake peace with thet; thas the CONQUBEOE can not only attain his own ends, but also please the madhyema king,
 
-If the mad/jjama’ king is desirows of securing a would. be friend of the conqueror ae « friend, then the conqueror tiv mike peaos with another Kinw, or prevent the friend from going to the madiyama, tolling him: “Tt is unworthy of you to forsake a frivnd who is desirous of your {riendship,” or the Conqueror Miv keep quiet, if the. comanueror thinks that the Circle of States would be enraged against the friend for deserting bis own purty. If the madhyama Jang is desirons of securnng the conqteror’s enoirry as his
+If the mad/jjama’ king is desirows of securing a would. be friend of the conqueror ae « friend, then the conqueror tiv mike peaos with another Kinw, or prevent the friend from going to the madiyama, tolling him: “Tt is unworthy of you to forsake a frivnd who is desirous of your {riendship,” or the Conqueror Miv keep quiet, if the. comanueror thinks that the Circle of States would be enraged against the friend for deserting bis own purty. If the madhyama
+Jang is desirons of securnng the conqteror’s enoirry as his
 
 ANTHASASTRA ae7
 
 friend, then the penaueTT should indirectly (i2., without bang known to the madhyama) help the enemy with wealth and army,
 
-If the madAyame king desires to win the nentral king, B17 the conqueror should sow the seeds of dissension ‘be-
+If the madAyame king desires to win the nentral king,
+B17 the conqueror should sow the seeds of dissension ‘be-
 * tween them. Whoever of the madhyama and the
 neutral kings is esteemed by the Circle of States, lis protectian should the conqueror seek.
 
@@ -10705,7 +11766,8 @@ If the neutral king is desirone of combning with the nadhyama king, then the con
 
 These who way be inmmicnl to the conqueror wre o king who ia of wicked character and who is therefore always harrofal, & rear-enemy in combination with a ‘frontal enemy, i teineible enemy under troubles, and one who ts watching the troubles of the conqueror to invade him.
 
-Those who may be friendly with the conqueror are ane Who marches with tim with the exame end in view, one who marches with him with a different end in view, one who wants to combine with the conqueror to march (against a common enemy), one Whe marches under rol his OW, for peace, one who marches with « set purpose of his own, one who rises along with others, one who is ready to po or to sell vither the ariy of the treasury, and one who adopts the double pultoy (ic. making peace with one and wimg wat with anotlier).
+Those who may be friendly with the conqueror are ane
+Who marches with tim with the exame end in view, one who marches with him with a different end in view, one who wants to combine with the conqueror to march (against a common enemy), one Whe marches under rol his OW, for peace, one who marches with « set purpose of his own, one who rises along with others, one who is ready to po or to sell vither the ariy of the treasury, and one who adopts the double pultoy (ic. making peace with one and wimg wat with anotlier).
 
 Those neighbouring kings who can be servants to the conqueror are a neighbouring king under the apprehension of un attack from a powerfnl king, one who is situated between the conqueror and his enemy, the rear-enemy of 4 powerful king, one who has voluntarily surrendered oneself
 
@@ -10731,7 +11793,8 @@ _ the conqueror may # act that his friend, desirona of further help, may continu
 "When a friend is as uccessible to the comiyueror as to the latter's enemy, the conqueror should first separate that obstinate friend {rom the enomy, and then destroy
 him, and afterwards the enemy alco. |
 
-"When a friend remmins joutral, the  eenqnearnt should cause him to incur the diepleasire of his immediate enemies; and when he is worried in his ware with them, Me conqueror should oblige him with help,
+"When a friend remmins joutral, the  eenqnearnt should cause him to incur the diepleasire of his immediate enemies; and when he is worried in his ware with them,
+Me conqueror should oblige him with help,
 
 *When, owitig to his own weakness, a trend seeks protection both from the conquerat and the latter's eneuty, the conqueror shoul! Kelp him with the army, so that he never turns his attention elsewhere.
 
@@ -10758,7 +11821,11 @@ eror in danger and when he liee on the eonqueror's lap in good faith,
 
 ax kinds of policy ploys ot hia pleasure with king rt bound round, as it were, in chamw skilfully devised himself.
 
-[Thus ends Chapter XVIII," The Conduct of m mad-Ayama King, « Newtrul King and of a Circle of Stites,” in Book VII, "The End of the Six-fold Poljey™ of tle Artha-‘ddwtrn Of Kantilya. End of the Weoidited anid srxteenth chapter fram: the begmoing.
+[Thus ends Chapter XVIII," The Conduct of m mad-
+Ayama King, « Newtrul King and of a Circle of Stites,” in
+Book VII, "The End of the Six-fold Poljey™ of tle Artha-
+‘ddwtrn Of Kantilya. End of the Weoidited anid srxteenth
+chapter fram: the begmoing.
 
 With this ends the seventh Book "The End ot the Siefold Policy” af the Arthatistra of Kautilyn.]
 
@@ -10770,9 +11837,12 @@ CONCERNING VICES AND CALAMITIES:
 
 CHAPTER [.
 
-THE AGGRHGATH OF THE CALAMITIES oF THE LuMENTA OF SOVENHIGNTY.
+THE AGGRHGATH OF THE CALAMITIES oF THE LuMENTA
+OF SOVENHIGNTY.
 
-V]faer calamities happen torether, the form of consideration slionld be whether it is easior to take an offensive or defensive attitude. Nutiomil calamities, coming fro Providence or from man happen from one's misfortune or bud policy. The word vyasana (vices or calamities), means the reverse or absenee of virtue, the preponderance of viees; and occasional troubles. That which deprives (ryasyath) a person of his happiness ia termed pryasana
+V]faer calamities happen torether, the form of consideration slionld be whether it is easior to take an offensive or defensive attitude. Nutiomil calamities, coming fro
+Providence or from man happen from one's misfortune or bud policy. The word vyasana (vices or calamities), means the reverse or absenee of virtue, the preponderance of viees; and occasional troubles. That which deprives
+(ryasyath) a person of his happiness ia termed pryasana
 (vices or calamities), |
 My teacher says that of the calutaities, wiz, the king gop (idintress, the minister in distress, the people in distress, distress dne to bod fortifications, financial distresa, the army in distress, and anally im distress —that which is first mentioned ts more serious than the one, coming Inter in the order of entimoration.
 
@@ -10810,7 +11880,8 @@ revenue, and bestowal of favour, — : |
 
 The echool of Puridara say that of the distress pf the peopts and distress due to bad. fortifications, the latter is, tore serjous evil; for it is im fortified towns that the
 
-rensury and the army are secured: they (fortified towns) are a secure place fur the people; they are a stronger power than the citizens or country people; and they are a powerful defensive instrument in times of danger for the king Ay to the people, they are common both to the king and his enemy. ;
+rensury and the army are secured: they (fortified towns) are a secure place fur the people; they are a stronger power than the citizens or country people; and they are a powerful defensive instrument in times of danger for the king
+Ay to the people, they are common both to the king and his enemy. ;
 
 4
 
@@ -10820,7 +11891,8 @@ if
 
 . SRTTEASASTRA 398
 
-».. . a No, says Kautilya, for forts, finance, and the army depend pon the people; likewise huildings, trade, ngrical-
+».. . a
+No, says Kautilya, for forts, finance, and the army depend pon the people; likewise huildings, trade, ngrical-
 
 tare, eattle-rearing, bravery, stability, power, und abundance fof things), In: countries inhabited by people, there are
 
@@ -10880,13 +11952,15 @@ a5
 either finance ofthe amy may be a superior power; for 7
 
 |
-. ‘ = i the army ja (sometimes) the means of securing pple P Acquired > bot wealth is (always) the toeuim of 3 nm
+. ‘ = i the army ja (sometimes) the means of securing pple P
+Acquired > bot wealth is (always) the toeuim of 3 nm
 
 I
 both the tresenry and the irmy. Sined all activities are a)
 dependent upon iinunee, financial trowblesare nore serinte a
 
-Vatayyidh cays that of the distress of the nemy and 7 of an ally, the distress of anally is more serious—ann ally, 7 though he ts not fed and is far off, is still serviceable; He drives off not only the rearenemy and the friends af the TeAr-aneny, eae tiliya the frontal encniy nnd wild tribes: hr iso helps his {riend with money, army, and lands on oceasions of troubles.
+Vatayyidh cays that of the distress of the nemy and 7 of an ally, the distress of anally is more serious—ann ally, 7 though he ts not fed and is far off, is still serviceable; He drives off not only the rearenemy and the friends af the
+TeAr-aneny, eae tiliya the frontal encniy nnd wild tribes: hr iso helps his {riend with money, army, and lands on oceasions of troubles.
 
 No, saya Kciotilya, the ally of Lim who had is powerfol’army keope the alliances nd even “the eReMY Restrnt h Imendly attitnds ; when there is a work that qin be
 
@@ -10902,7 +11976,8 @@ om the pdvantages of securing the appropriate pluce’ ani! time for war and the
 
 Heriovsness of the ecalumitios of the varions elements of © } sovereignty. -
 
-"When n part of one of the elements of ‘soversionty i nnder troubles, the extont, affection, anid strength uf the serviceable part can be the means of accomplishing 9 work, "When any two elements if sovercignty are equally under troubles, they should be distinguished in: respintt of thar progressive or declining, tendency, provided that ' the good condition of the rest of the dements needs a, a
+"When n part of one of the elements of ‘soversionty i nnder troubles, the extont, affection, anid strength uf the serviceable part can be the means of accomplishing 9 work,
+"When any two elements if sovercignty are equally under troubles, they should be distinguished in: respintt of thar progressive or declining, tendency, provided that ' the good condition of the rest of the dements needs a, a
 description. |
 
 323° whethor — .
@@ -10920,8 +11995,10 @@ at
 
 ‘ties Of the Hlements of Sovereignty,” in Book WUT," Con- > j terning Vices and Caiamities "of the Arthusistra of Kautilyn. “I _ End of the hondred ond peventeenth chapter fromthe
 beginning. | + % 7
-m=. b , a . tte CHAPTER II. a :
-Coyatpenations anov? tie Trovnnes or tHe Kane é et i ann or His Kixnanow, i Tr king and his kingdom ore tho primary elements of the state.
+m=. b , a . tte
+CHAPTER II. a :
+Coyatpenations anov? tie Trovnnes or tHe Kane é et i ann or His Kixnanow, i
+Tr king and his kingdom ore tho primary elements of the state.
 
 The troubles of the king muy be eithér internal or 9 external. Internal troubles are more serions than external
 troubles which are like the danger prising from a luvking |
@@ -10930,10 +12007,12 @@ snake, Troubles due to & minister pre more serious than ae
 
 other kinds of inertial troubles, Hence, the king shonld Lh keep under his own contro! the powers al finance md the » ariny. +
 
-Of divided rule and foreign rule, divided rule or.nle of a country by two kings, perishes owing to mutaal hatred, partiality acd rivalry. Foragn rule which comes into ‘existence: by seizing the country from ite king-atill alive, thinks that the country Is not its own, inipoverishes it; and = = carries off its wealth, or treats it o« a commercial article; and when the country ceasex to Jove it, it retires Abandaning the equniry. en
+Of divided rule and foreign rule, divided rule or.nle of a country by two kings, perishes owing to mutaal hatred, partiality acd rivalry. Foragn rule which comes into
+‘existence: by seizing the country from ite king-atill alive, thinks that the country Is not its own, inipoverishes it; and = = carries off its wealth, or treats it o« a commercial article; and when the country ceasex to Jove it, it retires Abandaning the equniry. en
 Which is better, a blind king, or a king erring against ~~ |
 ‘the scinee ?
-_ My teacher says that a blind king, +... 4 king who is > ouwnseed Of an eye in seienoes, if if uidisuriminike in tie works, very obstinat=, and is led by others; anch a king destroys the kingdom by his own ualadmninineeasion, But an erring king can be easily brought round when and denidgrde inl 235 astray from the provedure laid’ doy in amencee.: 9
+_ My teacher says that a blind king, +... 4 king who is > ouwnseed Of an eye in seienoes, if if uidisuriminike in tie works, very obstinat=, and is led by others; anch a king destroys the kingdom by his own ualadmninineeasion,
+But an erring king can be easily brought round when and denidgrde inl 235 astray from the provedure laid’ doy in amencee.: 9
 
 a oT* = i h a & * lk se -
 
@@ -10953,12 +12032,14 @@ Which ja better, » disensed ora new king?
 
 Mv teacher says that 4 disease king lises his kingdom owing ta the intrigae of bi minister), or loses his life an
 | a <r ncoonnt of the kingdom; but a new king pleees the people
-a ~ by such popular deads as the observance of his own ditions Sand the act of bestowing favours, remissions (of taxes)
+a ~ by such popular deads as the observance of his own ditions
+Sand the act of bestowing favours, remissions (of taxes)
 
 mitts, and presenta upon others. , v0, ays Rautilyea, a diseased king continues to observe hie duties as usual. But a new king begins ta act as he pleases under the imypressian that: the cauntry, acquired by - his own nught, belunys to himself; when presed by combined kings (for plunder}, he tolerates their oppression of the country. Or buving no firm control over the elements of the state, he is easily removed. Theré is thiy differance ~ mnong diseased kings: 9 hing who js morally Hineased, and:
 i | ae id suffering from pliysical diseise ; there js alsa
 this difference among now kings: a hivh-born king and a.
-Imaé-born king: ) Which is better, a. weak bnt high-born. king; or i
+Imaé-born king: )
+Which is better, a. weak bnt high-born. king; or i
 
 strong but low-barn king ?
 
@@ -10976,7 +12057,8 @@ perous people is to follow o high-bern king. Also they render tho intrigues of a
 | Wnaviiling, as the saying ie, that possession of virtues makes
 _ The destruction af crops is worse than the destruotion
 
-e of handfils (of grains), pince it is the dabour that is de-Moved Hereby; Sbuence of rain is worm than too mach
+e of handfils (of grains), pince it is the dabour that is de-
+Moved Hereby; Sbuence of rain is worm than too mach
 
 — ww
 wy
@@ -10996,7 +12078,9 @@ reinnty, th the order of ewiimeration of the sevoral
 
 kinds of distress, is the canse of adopting offensive or defen: sive operitions.
 
-(‘This ends Chapter 17, “Conviderstions about the ‘Trovbles of the King and of his Kingdom,” in Book VII, “Concerning Vices and Calamities,” if the Arthinddntra of,
+(‘This ends Chapter 17, “Conviderstions about the
+‘Trovbles of the King and of his Kingdom,” in Book VII,
+“Concerning Vices and Calamities,” if the Arthinddntra of,
 
 Kautilva. Endof the hundred and eighteenth chapter a
 the hevinning. |
@@ -11005,7 +12089,8 @@ CHAPTE!
 
 LIT,
 
-Tit AGGREGATE oF THE TROURLA or May, — lisxowaxce and Abseriee of discipline ore the canes of Bf niai’s troubles, An untraited insn does not perceive the ; injuries arising fron) vices, We are going W treat af them (vices) ;—
+Tit AGGREGATE oF THE TROURLA or May, — lisxowaxce and Abseriee of discipline ore the canes of Bf niai’s troubles, An untraited insn does not perceive the ; injuries arising fron) vices, We are going W treat af them
+(vices) ;—
 
 Viees due to unger form a trind: and thoee doe bo desire are fourfold: Of these two. unger is worse, for anger proceeds agamst all. In w majorty of cusee, kings given. to anger are paid to have fallen a prey to popular fury. But kings uddicted to pleasures have perished in: consequence of serions diseases roast about by deteriorn- rs sion and jmproverishment.
 
@@ -11015,7 +12100,8 @@ No, says. Kaufilya, ange: brings alout enmity with,
 
 troubles from, at ene ay and in always biasctated with
 
-‘ a - 905 RAUTILVA'S
+‘ a -
+905 RAUTILVA'S
 
 lass of wealth, pind throwe the addicted perenn into the canipanyol thieves, gamblers, hunters, angers, players on-musical
 
@@ -11055,13 +12141,17 @@ Ahirst ral loss of hfe are evils consequent upon hunting,
 Wheres in gambling, the expert gambler wink 4 yielory like
 Jiyatsona and Duryodhana.
 
-No, save Kaatilyna, of the two partic, one has to suffer (roi defeat, az is well known fromthe history of Nala and Yudhish{hina ; the samo wealth that is won like a piece of iliesha ins gambling, cuuess enmity, Lack of recognitiva of
+No, save Kaatilyna, of the two partic, one has to suffer
+(roi defeat, az is well known fromthe history of Nala and
+Yudhish{hina ; the samo wealth that is won like a piece of iliesha ins gambling, cuuess enmity, Lack of recognitiva of
 
 wealth properly aciuired, mequisition af ill-gotten wealth,
 
 lass of wealth without enjoyment, stusing sway froni inswering the calls of natore, aul contracting diseases [rom not faking timely meals, are the evils of ganbling, whereas in hunting, exercise, the disappearance of phlegm, hile, fal, nod qweat, the acquisition of alill in aiming st stublonary and moving bodies, the nscertainment if the appearance of bowsts sehen peorole and occasional march (ure ite good
 
-anpapadintx says that of addiction to gambling and ha women, eumbling is m more serions evil; for gamblers always play,-even at night by lamp ‘light, arid over when ‘the mother (of one of the plivyora) in dead; the gem rxhibite anger when spoken to in timer of trouble: wiieane in the case of sddiction ta women, it ty porsible to hald conversatiin about yirtue and wealth, at the time af bathing, dressing and eating. Also it iu posuible to make, by mtans ol secre! punishinent, & woman (0 be so good ws to ‘secure the welfare of the king, or to web eid of hee ov drive her ont, ander the plee of disease.
+anpapadintx says that of addiction to gambling and ha women, eumbling is m more serions evil; for gamblers always play,-even at night by lamp ‘light, arid over when
+‘the mother (of one of the plivyora) in dead; the gem rxhibite anger when spoken to in timer of trouble: wiieane in the case of sddiction ta women, it ty porsible to hald conversatiin about yirtue and wealth, at the time af bathing, dressing and eating. Also it iu posuible to make, by mtans ol secre! punishinent, & woman (0 be so good ws to
+‘secure the welfare of the king, or to web eid of hee ov drive her ont, ander the plee of disease.
 
 No, says Kaulilya, it ie possible to divert the atten-—
 
@@ -11107,7 +12197,9 @@ hold to be the worst evils. |
 
 “Hence he who is pownessed of discretion should associate with the aged, anid, after controlling iis mesions, dbundon both anger and desite which are praductive of other evils and destructive of the very basis (of life),
 
-[This «nds Chapter I, “The Aggregate of the Troubles of Mon,” in Book VIN, “Cuncerning Vices-and Calamitios “ of the Arthndistm of Kantilva. Tind of the
+[This «nds Chapter I, “The Aggregate of the
+Troubles of Mon,” in Book VIN, “Cuncerning Vices-and
+Calamitios “ of the Arthndistm of Kantilva. Tind of the
 hundred and nineteenth chapter from the begining. |
 
 ANTIHASASTIA 401
@@ -11124,7 +12216,8 @@ No, says Kaupilya, fire destroys a village, or part of a village whereas. floods
 
 My teacher aaye that of pestilence and famine, pestilence brings all kinds of boniness to a stop by causing obatruction te sits on account of disunse pnd diath waning wen and owing to the flight of servants, whereas fuminy stops po work, but ie productive of gold, cattle and tuxes,
 
-Wo, saye Kaujilya, pestilence devastates only «part (of the country) and oon be remedied, where famine canses troubles to the Se (of the country) and oecusions dearth of livelihood to all creatures.
+Wo, saye Kaujilya, pestilence devastates only «part
+(of the country) and oon be remedied, where famine canses troubles to the Se (of the country) and oecusions dearth of livelihood to all creatures.
 
 fTlirs explains: the consequences of marake.
 
@@ -11138,8 +12231,10 @@ My teachor aaye that of the troubles urjiamg from one's own of one’s enemy's C
 
 own Circle are doably injuriouy and are irremediable, «
 
-whereas an inimical) Circle of States can he fought ont or kept away by the intervention of an ally or by making pence.
-No, says Kautilya, troubles due sting to Circle can Per Tks “eigen ee n leaders
+whereas an inimical) Circle of States can he fought ont or
+kept away by the intervention of an ally or by making pence.
+No, says Kautilya, troubles due sting to Circle can
+Per Tks “eigen ee n leaders
 
 330% wong the aubjective — yor ey be
 
@@ -11200,7 +12295,8 @@ My teacher says that of the chamberlam and the collector of revyenne, the chambe
 
 No, seve Kautilva, the chamberlain takes to) lineal what 18 presented by others to be entered into the treasury whereas the collector makes his own revenue first and then the kings’; or he destroys the kings’ reyenue and proceeds te be pleases: to seize the property of others.
 
-My #eucher says that of the superintendent of the baindary and « trader, the superintendent of the boundary destrova traffic by allowing thieves and taking tuxes ner Hina he ought 1, whereas » trider renders the country poosperous by a favourable barter of commercial articles. 7
+My #eucher says that of the superintendent of the baindary and « trader, the superintendent of the boundary destrova traffic by allowing thieves and taking tuxes ner
+Hina he ought 1, whereas » trider renders the country poosperous by a favourable barter of commercial articles. 7
 
 No, mys Rautilya, the saperintendent ofthe boundary increases commercial trafic by welcoming the arrival of inerchatdise, Whores tradors nnite in catising rise und fall in the valne of articles, and live by making profits cent. per
 celit, in puns or kumbhaos (measures of grain). |
@@ -11246,12 +12342,15 @@ ANTHASASTILA 405
 
 _ *In-the-interesta of the prosperity. of tho conntry, one shonld attempt to avoid the cause of troubles, remedy them when they happen, und qvert obetructions and finanon! tron bles,
 
-Thos ends Chaptar TV," The Group of Molestations, ‘the Group of Obstructions, and the Group of Financial Troubles,” in Rook VOUT, Concerning Vines and Calamities,” if the Arthedistra of Kowtilva. Vind of the hundred and
+Thos ends Chaptar TV," The Group of Molestations,
+‘the Group of Obstructions, and the Group of Financial
+Troubles,” in Rook VOUT, Concerning Vines and Calamities,” if the Arthedistra of Kowtilva. Vind of the hundred and
 bwentieth chapter from the beginning. |
 
 CHAPTER ¥,
 
-Tar Grovr or TRovaLEs oF THR ARMY, Axl THE Gnour of Taountes of a Patesn.
+Tar Grovr or TRovaLEs oF THR ARMY, Axl THE
+Gnour of Taountes of a Patesn.
 
 “Phe tronbles of the army are:—That which ip disrespected ; that which js mortified; that which is not paid for; that which is diseased ; that which has freshly arrived’? that which has made long jowney; that whieln ia tired; that which has:sustained loses; that which has been repelled;
 that af whieh the front portion is destroyed; that which: |s
@@ -11271,19 +12370,26 @@ qgq luna freshly arrived may be talten to fight after it Has ~ téken ite postti
 
 Of tired and redneced armies, the army that is tired hiny be taken to fight after it has rofreshed itself from bathing, witing, and sleeping, but nob the reduced army, ie, the army, the leadere of which have hewn killed.
 
-Ofarmies which have either been nepélled or have their front destroyed, that which has heen repelled may be take). to fight together with fresh men attached to it, but not the Army which hislost many of ite brave inen in its frontal
+Ofarmies which have either been nepélled or have their front destroyed, that which has heen repelled may be take). to fight together with fresh men attached to it, but not the
+Army which hislost many of ite brave inen in its frontal
 
-: 2; OF armies, either enffering from inclermcney of weather “sae driven to am wnsuitable Ground, that whichis suffering from inclemency of westhor may be taken to fight after providing it with weapons and dress appropriate for the season, but not the army onan onfavourable ground obwtructing it Inovements Ol disappointed and renegade ‘armies, that which iu: disappointed may be taken to fight after satisfying it but
+: 2; OF armies, either enffering from inclermcney of weather
+“sae driven to am wnsuitable Ground, that whichis suffering from inclemency of westhor may be taken to fight after providing it with weapons and dress appropriate for the season, but not the army onan onfavourable ground obwtructing it Inovements
+Ol disappointed and renegade ‘armies, that which iu: disappointed may be taken to fight after satisfying it but
 nol the army which hns lonee) ron. away. |
 Of soldiers who are either fond ol their wives or are under an enemy, those who are fond of their wives may he — taken to fight after separating them from thelr wives, but not those who nre under an enemy, aud are, therefore, like
 internal. enemies. |
-OF oe ant ceased atniies, that, of whicha Wt ia provoked, may b 0 to fight after pacifying it hy Fe Seanitiation ‘aaa other strates: coiese but rt thie diseat a army, the members of whieh are estranged from each other, Of armies which have left service cither in one sluteor in many tutes, that whore resignation of sérviee in a
+OF oe ant ceased atniies, that, of whicha
+Wt ia provoked, may b 0 to fight after pacifying it hy
+Fe Seanitiation ‘aaa other strates: coiese but rt thie diseat a army, the members of whieh are estranged from each other,
+Of armies which have left service cither in one sluteor in many tutes, that whore resignation of sérviee in a
 
 ANTIASASTOA LOT fotwign state is not dno to instigation or conspiracy may be taken to fight: underthe londership of spies and friends,
 
 but notthearmy which has resigned jt# service in’ muriy states and &, therefore, dangerous.
 
-Of arnvies which wre trained either te w partioniar kind of manctnvre and encampment or toa particular movenient ia particular Hace, that which is taught a special kind of Inanuyvre and encampment may be taken to fight, but not thearmy whose way of muking encampments and marches, is only suited for-p particalar place.
+Of arnvies which wre trained either te w partioniar kind of manctnvre and encampment or toa particular movenient ia particular Hace, that which is taught a special kind of
+Inanuyvre and encampment may be taken to fight, but not thearmy whose way of muking encampments and marches, is only suited for-p particalar place.
 
 f obstructed and sarrounded armies, that which iw pre-
 
@@ -11334,7 +12440,8 @@ sy mitch, or owing to his mot having received his due, or owing to his dissatisf
 
 "Mp friend who has voluntarily paid much or who is
 
-niade be another to pay mach (to his ally); a friend who i Kept under pressure, or who, having broken the bond of frimdship. sought friendship with anothor ;
+niade be another to pay mach (to his ally); a friend who i
+Kept under pressure, or who, having broken the bond of frimdship. sought friendship with anothor ;
 
 "a friend who ia neglected owing to inability to rethin lita friendship; and « friend whe lms becgine an enemy m spite of his ullv’s entradtics to the eontrary;—such fendi are hardly acquired; and if acquired at all, they turn awuy.
 
@@ -11350,7 +12457,9 @@ is due to wantof information, or who, though excited, is unequal (to the task), 
 
 “Hence one should not give vive to those canes which sre destructive of friendship; and when they arine, one should get rid of them by adopting such. friendly attitude as ¢an remove those ciynses.
 
-[Thus ends Chapter ¥, “The Group of Troubles of the Army, and the Group of Troubles of » Friend,” in Book VIO, “Concerning Vices and Calaimitios,” of the. Artha-Slaten of Kuutilya. ind of the hundred and twenty-first chapter from the beginning.
+[Thus ends Chapter ¥, “The Group of Troubles of the Army, and the Group of Troubles of » Friend,” in Book
+VIO, “Concerning Vices and Calaimitios,” of the. Artha-
+Slaten of Kuutilya. ind of the hundred and twenty-first chapter from the beginning.
 
 With this ends the eighth Book “ Cancerning Vices and Calamities " of the Arthasastra of Kautilya.]
 
@@ -11366,7 +12475,8 @@ THe: Kyownugper or Power, Puace, Time, Starxatn, $97 axp Weaknuss: tre Tor or In
 
 and weakness of himselfand of his enemy; and having nacertained the power, place, time, tho time of “marching and of recruiting the army, the consequences, the loss.of men wad money, and. profits and danger, he should march with hia ful! force : : otherwiae, he should keep quiet.
 
-My teacher says that of enthusixem and power, enthu-#iiam is better: a king, himeelf: energetic, brave, strong, free fromi dinease: skilful in wielding weapons, ie able with his ‘itimy a6 a secondary power to subdue # powerful king; his army, though small, will, when led by him, be capa te of turning outany work. But-a-king who hea no enthusinsm it himself, will perish thuagh he is powerful and possessed of a-strong army.
+My teacher says that of enthusixem and power, enthu-#iiam is better: a king, himeelf: energetic, brave, strong, free fromi dinease: skilful in wielding weapons, ie able with his
+‘itimy a6 a secondary power to subdue # powerful king; his army, though small, will, when led by him, be capa te of turning outany work. But-a-king who hea no enthusinsm it himself, will perish thuagh he is powerful and possessed of a-strong army.
 
 No, aays Kautilya, he who is possessed of power overreaches, by the sheer foree of hia power, another who is merely enthusiastic: Having acquired, captured, or bonght another enthustastic king as well as brave soldiers, he oan make his enthusiastic anny of horses, elephants, chariots, and others to move anywhere without obstruction. Powerful kings, whether women, young mon, lame, or ‘blind, conquered the earth by winning over or purchasing the: aid of enithosiastic persone.
 
@@ -11408,7 +12518,10 @@ of the ground or to the cold, hot, or rainy periods of time.
 Some say that pluce is the best for the reason that a dog, sented in a convenient place, can drag u crocodile-and that a crocodile in low ground can drag o dog.
 Others say thet time.is the best for the reason that duorggg ie the day-time the crow kills the owl and that at night the ow! the. orow.
 
-No, says Kautilya, of strength, place, and time, each ia helpful to the other; whoever is possessed of these three things should, after having placed one-third or one-fourth of hia army to protect his base of operations aguinst his rear-imeny and wild trbes in hia vicinity and after having taken with him as much army und treadure a8 i4 qrifficient to ancomplish his-work, march during the month of Mdrgdfirsha (December) against his enemy whose collection of food-stuffs is old and insipid and who las not only not guthered fresh food-atuiis, but also not repaired his fortifications; In order to destroy the enemy's tainy oropa and attumnal bandfels (musiti). He should march daring the month of Chaitra (March), if he means to destroy the enamy’s wotimnal crops and vernal handfuls: He ahouli march during the month of Jyestha (May—J une) against one whose stornge of fodder, firewood and water has diminished and who has not repaired his fortifications, if he means to destroy the enemy's vernal crops and handfuls of the rainy sexson. Or he may march during the dewy season agamat 4“ country which 1 of hot climate and in which fodder and water are obtained in littl: quantities. Or he may march during the summer against » country in whith the-sun is enshrouded by mish and which is fall of deep valleys and thickets of trees and grasa, or he may march during the ‘tains ugainst a country which is suitable fur the muanssuyre of his own army aud whichis of the reverse nature for hia enemy's army. He has to undertake « long march between the months of Wdrgadirsha (December) and Taisha (WJanuery), & mirrch of meun length between Mareh and April, anda short march between May and June: and one,
+No, says Kautilya, of strength, place, and time, each ia helpful to the other; whoever is possessed of these three things should, after having placed one-third or one-fourth of hia army to protect his base of operations aguinst his rear-imeny and wild trbes in hia vicinity and after having taken with him as much army und treadure a8 i4 qrifficient to ancomplish his-work, march during the month of Mdrgdfirsha (December) against his enemy whose collection of food-stuffs is old and insipid and who las not only not guthered fresh food-atuiis, but also not repaired his fortifications; In order to destroy the enemy's tainy oropa and attumnal bandfels (musiti). He should march daring the month of Chaitra (March), if he means to destroy the enamy’s wotimnal crops and vernal handfuls: He ahouli march during the month of Jyestha (May—J une) against one whose stornge of fodder, firewood and water has diminished and who has not repaired his fortifications, if he means to destroy the enemy's vernal crops and handfuls of the rainy sexson. Or he may march during the dewy season agamat 4“ country which 1 of hot climate and in which fodder and water are obtained in littl: quantities. Or he may march during the summer against » country in whith the-sun is enshrouded by mish and which is fall of deep valleys and thickets of trees and grasa, or he may march during the
+‘tains ugainst a country which is suitable fur the muanssuyre of his own army aud whichis of the reverse nature for hia enemy's army. He has to undertake « long march between the months of Wdrgadirsha (December) and Taisha
+(WJanuery), & mirrch of meun length between Mareh and
+April, anda short march between May and June: and one,
 afficted with troubles, shoulil keep quiet.* |
 
 Marching against an enemy under troubles hay been explained in connection with "March after declaring war.™
@@ -11441,7 +12554,8 @@ horses, charidéts, and men), One should prepare a programme of short and long d
 
 *When the work to be accomplished is.small, murch againat all kinds of enemies should be of a short duration ; anil when it is great, it should also be of long duration; during the ruins, encampment ehould be sade abroud.
 
-[Thos ends Chapter L "The Knowledge of Power, Place, Time, Strength and Weakness, the Time of Invasion,” in Book IX, “'The Work of un Invader,” of the Arthasistra of Kautilva. End of the hundred and twenty-seeond
+[Thos ends Chapter L "The Knowledge of Power,
+Place, Time, Strength and Weakness, the Time of Invasion,” in Book IX, “'The Work of un Invader,” of the Arthasistra of Kautilva. End of the hundred and twenty-seeond
 chapter from the beginning.|
 
 ARTHASASTHA sip
@@ -11452,7 +12566,8 @@ Tre Tie or Réonvirresa rae Agwy; tHx Form or
 EQuirMeNt; Axy THE Wonk.oFf Annayisg a Rrvat
 Force. , |
 
-Tt time of recruiting troops, such as hereditury troops (manta), hired troops, ead of soldiers (fremf), (troops belonging ton fmend or to an enemy, und wild tribes: =~
+Tt time of recruiting troops, such as hereditury troops
+(manta), hired troops, ead of soldiers (fremf), (troops belonging ton fmend or to an enemy, und wild tribes: =~
 
 When he (a king) thinks that hia hereditary army ie
 more than he requires for the defence of his own | possesaiéne
@@ -11495,7 +12610,8 @@ where and thus get rid of internal rebellion which his enemy might have occasion
 
 nemdes or between inferior kings has arrived, then is the time for the exercise of an enemy's forces.
 
-This explaing the time for the engagement of wild When he thinks that the army of wild tribes ia living by the same road (that his enemy ns to traverse); that the road i# unfavourable for the march of hie enemy's army; that his enemy's army consists mostly of wild tribes; that just as a wood-apple (/a/ed) ja broken by means of another
+This explaing the time for the engagement of wild
+When he thinks that the army of wild tribes ia living by the same road (that his enemy ns to traverse); that the road i# unfavourable for the march of hie enemy's army; that his enemy's army consists mostly of wild tribes; that just as a wood-apple (/a/ed) ja broken by means of another
 
 Wood-apple, the «mall army of his enomy is to be destroyed,
 
@@ -11535,9 +12651,12 @@ That ¢orporation of soldiers which is native, which has
 | ated with similur feelings of rivalry, anger, and ex-
 pectation of success and gain, is better than the army ofa friend. Even that corporation of soldiers -which is further removed in place and time ts, im virtue of its having the same end in view, better than the army of a friend.
 
-The army of an enemy under the leadership of an Arya is better than the army of wild tribes. Both of them (the army ofan enemy and of wild tribes) are anxious for plunder, In the absence of plunder and onder troubles, they prove as danyerous ae a lurking anake.
+The army of an enemy under the leadership of an
+Arya is better than the army of wild tribes. Both of them
+(the army ofan enemy and of wild tribes) are anxious for plunder, In the absence of plunder and onder troubles, they prove as danyerous ae a lurking anake.
 
-“My teacher says that uf the armies composed. of Brahmans, Kshattriyas, Vaisyns, or S'tdras, that which iz mentioned first is, an acconmh of bravery, better to be enlisted than the one subsequently mentioned in the order of enumeration,
+“My teacher says that uf the armies composed. of
+Brahmans, Kshattriyas, Vaisyns, or S'tdras, that which iz mentioned first is, an acconmh of bravery, better to be enlisted than the one subsequently mentioned in the order of enumeration,
 
 No, says Kautiiya, the enemy. may win over to himself the army of Grabmans-by means of prostration, Hence, the army of Kshattriyas tramed in the art of wielding weapons
 
@@ -11564,14 +12683,16 @@ Men, clad marmonr, chariots, men possessing defensive weipons, ind mfsntry cali 
 
 “Thus considering the strength of the constituents of one’s own quudripartite army, ne should recrnit men to it 59 as to Oppose An enemy's army successfully.
 
-(‘Thus-ends Conger Ol, “The Time.of Recruiting the Army, the Form of Equipment, and the Work of Arraying a Rival Force,’ m-Book CX, “ The Work of an Invader,” of the Arthuéistra of Kautilya. End of the hundred and
+(‘Thus-ends Conger Ol, “The Time.of Recruiting the
+Army, the Form of Equipment, and the Work of Arraying a Rival Force,’ m-Book CX, “ The Work of an Invader,” of the Arthuéistra of Kautilya. End of the hundred and
 twenty-third chapter from the beginning: |
 
 ——
 
 CHAPTER TT.
 
-Consipenstion of ANNOYANCE Im THy Reak; AND Resxkprms .AcAmser INTHHNAL ann ExTERNAL,
+Consipenstion of ANNOYANCE Im THy Reak; AND
+Resxkprms .AcAmser INTHHNAL ann ExTERNAL,
 
 'TROTHLES:
 Or the two things, slight antioyance in the rear, and consider-
@@ -11582,12 +12703,14 @@ AHTHASASTRA 419
 
 augment or all sides the slight annoyance which ane muy have inthe rear. ‘The members of one’s own atate may be ahaa about the acquisitian of considerable profit in
 
-When one wader the protection of another has come to such e condition (/.2, slight annoyance in the rear and —odnsidernble profit in- the front), then one should endeavour a7 a8 to cause to the rear enetiy the loss and inspoveriahmint of his sacvants and friends; and in ordar to fetch the profit in the front, ane should algo employ the commander Of the army or the helr-epparent to lead the army,
+When one wader the protection of another has come to such e condition (/.2, slight annoyance in the rear and —odnsidernble profit in- the front), then one should endeavour a7 a8 to cause to the rear enetiy the loss and inspoveriahmint of his sacvants and friends; and in ordar to fetch the profit in the front, ane should algo employ the commander
+Of the army or the helr-epparent to lead the army,
 
 Or the Eing himeelf may go In person to recatya the profit i in the front. 1f he ia able to ward off the annovance inthe rear, If he is apprehensive of internal troubles, ho may take with him the suspected leaders:. If be is appre. hensive of external troobles, he should mmrch after keeping inside his capital ac hostages the sans and wives of Fuapects ed enetnics and after having spilt into. a nomber of divimons the troops of the ufticeri charge of waste lands (stinyetpedia) and having pliced those divisions under the command of several chisis, or he aay abandon his march, for it: ims been slready stated that internal troubles aro more serigus than ¢xternal troulsles.
 
 The provocation oft any one of tho minister, tho priest, the commader-in-chief, .and the heir-apparent is whut {4 termedinternal trouble, ‘The king sliould get rid of wach an internal enemy either by giving up hia own. fault’ or by pointing ont the danger prising from an external enemy:
-When the priest is guilty of the gmiyest areas relief should be found either by gonfining ‘him: or ‘by banis him: when the heir-apparant is 80, confinement or dea (xigraha), provided thut there i4 Another aon of good claracter.. Frou these, the case of the minister pnd the commander-in-chief is explained,
+When the priest is guilty of the gmiyest areas relief should be found either by gonfining ‘him: or ‘by banis him: when the heir-apparant is 80, confinement or dea
+(xigraha), provided thut there i4 Another aon of good claracter.. Frou these, the case of the minister pnd the commander-in-chief is explained,
 
 _ When @ eon, of a brother, or any other person of the royul family attempts to seize the kingdom, he should be
 won over by |olding out hopes ; when this is not possible,
@@ -11628,7 +12751,8 @@ and to afford protection against calamities, counter-intrigue
 
 secure). It should also be considered whether the person is of good disposition or of obstmate temper (athe).
 
-The intrigue carried on by a foreigner of obstinate temper with loeal persons is of the following form = EE ‘afier killing his own master, he comes to me, then I will secure these two objects, the destruction of my énemy and the acquisition of the enemy's lands; or else my enenty kills him, with the consequence that the partisiny of the relntions killed, and other persons who are equally guilty and are therefore apprehensive of similar punishment to themselves will perturb my enemy's peace when my enemy hws no friends to count; or when my enemy fails to suspect any other person who {fs equally guilty, I shall be able te cause the death of this or that officer under my enemy's own #ormmiand,”
+The intrigue carried on by a foreigner of obstinate temper with loeal persons is of the following form = EE
+‘afier killing his own master, he comes to me, then I will secure these two objects, the destruction of my énemy and the acquisition of the enemy's lands; or else my enenty kills him, with the consequence that the partisiny of the relntions killed, and other persons who are equally guilty and are therefore apprehensive of similar punishment to themselves will perturb my enemy's peace when my enemy hws no friends to count; or when my enemy fails to suspect any other person who {fs equally guilty, I shall be able te cause the death of this or that officer under my enemy's own #ormmiand,”
 
 The intrigue carried on by a local person of obstinate temper with a foreigner is of the following form :-—"T hall either plunder the treasury of this king or destroy his army ;
 L shall murder my master by employing this man; if my
@@ -11642,12 +12766,16 @@ allowed to have hisown way and then deceived. Thus the form of policy to be ndop
 * Enemies from enemies, subjects from subjects, subjects
 387 from enemies, and enemies from eubjects shouldever ”* begnarded: and both from his snbjects and enemies,
 i learned man should ever guard ‘his own persin. |
-[Thus ends Chapter, 11," Consideration of Annoyance itn the Rear, and Remedies Avaimet Internal and External Troubles,” in Book IX, The Work of an Invader,” of the Artha4dstra of Kautilya “End of the hundred and twenty-
+[Thus ends Chapter, 11," Consideration of Annoyance itn the Rear, and Remedies Avaimet Internal and External
+Troubles,” in Book IX, The Work of an Invader,” of the
+Artha4dstra of Kautilya “End of the hundred and twenty-
 fourth chapter from the beginning, |
 
 CHAPTER Ty,
 
-CUNSIDERATION AnOUT Loss oF Mex, WRALTH, AND PRgerr. ‘Logs of trained ton is whai is called kahaya, loos of men.
+CUNSIDERATION AnOUT Loss oF Mex, WRALTH, AND
+PRgerr.
+‘Logs of trained ton is whai is called kahaya, loos of men.
 
 Dimintition of gold and prains is loss of wealth:
 
@@ -11656,9 +12784,12 @@ When the expected profit overweighs both these; then one éboold march fagainst 
 The characteristics of an expected profit ure: that whith is receivable, that witch is to be returned, that which pleases all, that which excites hatred, that which is renlised in & short time, that which entails hithe loss of men to earn, that which antails little joss of wealth to earn, that which is wast, that which ia productive, that which is harmless,
 that which is just, and that, which comes first. |
 
-When « profit ia easily acquired und secured without the necessity of reburning it to, others, i is termed ‘reoeivabl'; that which is af ‘the reverse nature is ‘repayable’; whoever goes to receive a repayable profit or is enjoying it gets destruction.
+When « profit ia easily acquired und secured without the necessity of reburning it to, others, i is termed
+‘reoeivabl'; that which is af ‘the reverse nature is
+‘repayable’; whoever goes to receive a repayable profit or is enjoying it gets destruction.
 
-When he, however, thinks that “ by taking » repayable wofit, 1 shall ciuwe my enemy's. treasury, army and, other Nefenaitepeeciaien todwindle; I shall exploit to ins poverish-
+When he, however, thinks that “ by taking » repayable wofit, 1 shall ciuwe my enemy's. treasury, army and, other
+Nefenaitepeeciaien todwindle; I shall exploit to ins poverish-
 
 ment the nines, timber and elephant loresta, irrigationa
 
@@ -11670,7 +12801,8 @@ anémy against another enemy ; my enemy will give
 
 up his hopes and ran away to ane who has some bloodrelationship with him ; ar having improved his lands, 1 shall return them to him, and when he is thus brought to ascendency, he will be lasting friend of mine,"—then he may take even a repayable profit. Thus receivable and repayble profits are explained.
 
-That profit which a virtuous king receives: from a wicked king pleases both his own and other people; that which is of the reverse nature excites hatred; that profit which is received at the advice of ministers @xcites hutred,._ for they think: “This king has reduced our party and impoverished we." That profit which is received without ‘eiring for the opinian 6 of treacherons ministers excites hatred, for they think: “ Having made the profit, this king deatrovs us.” But that which ts of the reverse tinture pleases. Thus pleasing and provoking profits are explained,
+That profit which a virtuous king receives: from a wicked king pleases both his own and other people; that which is of the reverse nature excites hatred; that profit which is received at the advice of ministers @xcites hutred,._ for they think: “This king has reduced our party and impoverished we." That profit which is received without
+‘eiring for the opinian 6 of treacherons ministers excites hatred, for they think: “ Having made the profit, this king deatrovs us.” But that which ts of the reverse tinture pleases. Thus pleasing and provoking profits are explained,
 
 That which js.sequired hy mere marching is what ts pequired soon.
 
@@ -11707,7 +12839,9 @@ Obstructions to profit are: passion, anger, timidity, ameérey, bashfulness, liv
 
 "Capable men will certainly secure wealth at least after » hundred trials; and wealth ig bound by wealth just as elephants are bound by counter-elephants.
 
-[Thus ends Chapter TV, " Consideration about Logs of Men, Wealth and Profit,” in Book IX, “The Work of an Invader," of the Arthaddstra of Kautilya. End of_the
+[Thus ends Chapter TV, " Consideration about Logs of
+Men, Wealth and Profit,” in Book IX, “The Work of an
+Invader," of the Arthaddstra of Kautilya. End of_the
 hundred and twenty-fifth chapter from the beginning. |
 
 Exrensarn AND INTERNAL DaxcGens.
@@ -11725,11 +12859,13 @@ ANTHASABTILA. A285
 
 intrigue carried an by the combination of local and foreign persons will be very serious. Abettors of an intirgue have's chance of success than it4 ariginatars; for when the orginators bf an intrigue are pat down, others will hardly sueceed In undertaking any other intrigue, Woreigners can hardly win Gver locul persons by intrigue ; mor cat Jocl Hen seduce foreigners. Foreigners will find theit vast efforts afterall unavailing, and only canidneive to the pivegaiiy of the king {against whom they want to conspire),
 
-When Jocal persons pare ubetting (with foreignats), the tiiwand to be employed to suppress them are conciliation (idea) aml wifte (ddae).
+When Jocal persons pare ubetting (with foreignats), the tiiwand to be employed to suppress them are conciliation
+(idea) aml wifte (ddae).
 
 The act of pleusing a man with «a high rank ond hononr ia conciliation; favour and renussion of taxes or a an to conduct atate-works ie what is termed rifte,
 
-When forsigneré ard abetting, the King should employ the policy of dissension and coercion, Spies under ihe guise of friends may inform foreigners : *" Mind, this man jm desirous of deceiving you with the help of his own spies. who ure ditziised as trattors.” Spies under the garh of traitors may mix with traitors mand se ‘them from. foreigners, or foreigneta from local beatings: Fiery spies may mike friendship with traiters and Idll them ‘with Welpons or poison ; or having invited the plotting foreignars, they may murder the latter.
+When forsigneré ard abetting, the King should employ the policy of dissension and coercion, Spies under ihe guise of friends may inform foreigners : *" Mind, this man jm desirous of deceiving you with the help of his own spies. who ure ditziised as trattors.” Spies under the garh of traitors may mix with traitors mand se ‘them from. foreigners, or foreigneta from local beatings: Fiery spies may mike friendship with traiters and Idll them ‘with
+Welpons or poison ; or having invited the plotting foreignars, they may murder the latter.
 
 Where foreigners carry on an intrigue with foreigners,
 
@@ -11756,7 +12892,8 @@ When local mon carry on an/intyigne with local men, the king shoold employ tiete
 
 hitcharncter, or under the plea of snxious- cure about his:
 
-weil or wee Aspy ander the yurh of s friend muy tell dhe Ideal pertona: ‘Your king in attempting to, find: your Neart: you should tell him the teuth.” Or-loeal men, may
+weil or wee Aspy ander the yurh of s friend muy tell dhe Ideal pertona: ‘Your king in attempting to, find: your
+Neart: you should tell him the teuth.” Or-loeal men, may
 
 be sepirated Com ouch other, by telling thom: “This man
 
@@ -11786,7 +12923,8 @@ TClisgter] Hook ¥.
 
 fnternal! troubles jie the fear from o lorking shbke ore
 
-*One must consider that.of these four kinds of danger, that which is mentioned first is. Jesy grave than the ont En Sa ep mentioned, whether or not it is comsed by
+*One must consider that.of these four kinds of danger, that which is mentioned first is. Jesy grave than the ont
+En Sa ep mentioned, whether or not it is comsed by
 
 a oD . [Thosends Chapter ¥. " Txternal and Internal Dangers” ~~ in Book TX, “The Work of an Invader,” of the Arthasistra _ of Kautilya: Endof the hundred and twenty-sixth chapter
 
@@ -11848,7 +12986,8 @@ When any two kings are apprehensive ofenmity and seizure of land fram each other
 
 When. from one’s own country or from + another's country merchandise or commodities “for manufacture ina mannfactory fire going to an enemy's country, spies may
 | pe the information that those commodities are obstatinie
-from one whom the enemy wanted to march _ When commiodities are thus gathered in abundance (hs
+from one whom the enemy wanted to march _
+When commiodities are thus gathered in abundance (hs
 
 owner of the articles) mny send. ts mesuge to the enemy:
 “These commodities and merchandise are sent by me to
@@ -11866,7 +13005,8 @@ a
 The conqueror nity gather some merchandi reculiar 35g (0 his enemy's country and noknown elsewhere:
 Spies, caleeties saat of merchants, may sell that merchandise to other important enemies and tell them that that taetchandises was given, (to the conqueror) by the enemy _ (whose country's product it is). 3
 
-Or having plensed with wealth and honour those who ace highly treacherous (among an enemy's people); the huiqueror nny chuse then tu live with the enamy, armed with weapons, poison und fire. One of the thinisters of the enemy may be killed. His sons and wife may, be induced to say that the minister way killed at night (by auch and wuch & person), Then the enemy's minister may tak every one of the family of the murdered minister {as to the cause of the death), If they say in reply us they are told, they inny be cunsed to be seb free; if they do fist do 20, they tiny be caused fo be caught hold of. Whoever hus gained the confidence of the king may tell the king (the enemy) that he (the enemy) has to guard his awit peray from such and such o thinister. Then the reaipient of aalarios from the two states (the oonqteror’s ond fie wuemy's ciate) may mform the stspected ininister to destroy (the king).
+Or having plensed with wealth and honour those who ace highly treacherous (among an enemy's people); the huiqueror nny chuse then tu live with the enamy, armed with weapons, poison und fire. One of the thinisters of the enemy may be killed. His sons and wife may, be induced to say that the minister way killed at night (by auch and wuch & person), Then the enemy's minister may tak every one of the family of the murdered minister {as to the cause of the death), If they say in reply us they are told, they inny be cunsed to be seb free; if they do fist do 20, they tiny be caused fo be caught hold of. Whoever hus gained the confidence of the king may tell the king
+(the enemy) that he (the enemy) has to guard his awit peray from such and such o thinister. Then the reaipient of aalarios from the two states (the oonqteror’s ond fie wuemy's ciate) may mform the stspected ininister to destroy (the king).
 
 Or such kings as are posséssed of enthusinam and power may be tald: 'Setee the country of this king, our treaty of peace standing aa belore." Then spies phould mform the particular ie of the attempt of these kings andl cause t destruction of the comunissariat and of the followers af a1 of these kings. Other spies, pretending to be friendd should inforni these kings of the necessity uf destroying the particular king,
 
@@ -11919,7 +13059,8 @@ Ais
 
 cheng enemies may’ be destroyed outenoy of a caravan-or
 
-Army; or, pretending to be the snpporters.of\a local DEOL who are of the same caate, ay Under favour-
+Army; or, pretending to be the snpporters.of\a local
+DEOL who are of the same caate, ay Under favour-
 
 got rid of by making theni drink potsonous Liqu
 
@@ -11973,7 +13114,8 @@ When, in connection with these two kinds of wealth, there atise doubts, wach us:
 
 Wealth productive of wealth; wealth pooductive of nothing ; wealth productive of harm ; loss or harm prodac= tive of wealth; sustemance of harm for no profit; harm productive of harm—these are the six varieties of harmfal wealth.
 
-Deutriction of an enemy in the fromt resulting in the destruction of on enemy in the rear is what is termed “wealth productive of wealth.”
+Deutriction of an enemy in the fromt resulting in the destruction of on enemy in the rear is what is termed
+“wealth productive of wealth.”
 
 Wealth acquired by helping a neutral king with the
 
@@ -11981,7 +13123,8 @@ Wealth acquired by helping a neutral king with the
 
 oa nothing.”
 
-‘The reduction Of the internal strength of an enemy ts “ wealth productive of harm.”
+‘The reduction Of the internal strength of an enemy ts
+“ wealth productive of harm.”
 
 Helping the nuighbouring King af sn enemy with Wen and money te “harm productive of wealth”
 
@@ -12042,7 +13185,10 @@ of harm: amd) wealth from all sides. |
 When there is tie prospect of weal from one ade and the approhenaion of doubtful harm from another, ida a doabetul aituution of berm and wealth from two srdes,.
 This oxpluin the situation of donbtful harm and. wealth . from ull aides: In this, he should attempt to ward. off the doubts of harm agninet each of the elements of his mvereignty in onler; for rt ia hotter to leave a friend) under cir cumstances of owbtful harm, than the army; sles the acmy
 - may be Jeft under circometances of doubtful Term, but not
-the trosiary, When all the elements of his goveragnty cannot bo relieved feo harm, he ehoollatteupt bo eleva seamed! then at Jest Among the elements, he should uthemnpt tL) relieve first those animate elements whiclv are. micat loyal, and free from firebrandsa and greedy men; ob itmniineate dlements (ho should relieve! Hat which ib mint Ly precious and udeful, Such elemutts: us are capable of imay foliif may be relieved by such mains wi Kn iigrbement of peice, gheervaroe of ouubraility, and tuwking peace with ano afd Waginy war willi another. Those which require greater Witirta riuiy be relieved by other means: _ Of deterioration, stagnation and progecia, Io aod attenspt ty neotre thet whieh is mentioned later in the andee of enuierstion; or in the perverse orddy, if le tnd Chiat deterioration aud other stiges wo conducive to future Fy asa perity. Thus the doterininntion of aituationg. “Tht ~~" ovplains the wituation of doubtful harm and woulth in the widdle or ab the clos» of m march.
+the trosiary, When all the elements of his goveragnty cannot bo relieved feo harm, he ehoollatteupt bo eleva seamed! then at Jest Among the elements, he should uthemnpt tL) relieve first those animate elements whiclv are. micat loyal, and free from firebrandsa and greedy men; ob itmniineate dlements (ho should relieve! Hat which ib mint
+Ly precious and udeful, Such elemutts: us are capable of imay foliif may be relieved by such mains wi Kn iigrbement of peice, gheervaroe of ouubraility, and tuwking peace with ano afd Waginy war willi another. Those which require greater
+Witirta riuiy be relieved by other means: _
+Of deterioration, stagnation and progecia, Io aod attenspt ty neotre thet whieh is mentioned later in the andee of enuierstion; or in the perverse orddy, if le tnd Chiat deterioration aud other stiges wo conducive to future Fy asa perity. Thus the doterininntion of aituationg. “Tht ~~" ovplains the wituation of doubtful harm and woulth in the widdle or ab the clos» of m march.
 
 Since donlits of wealth wd Tune ire corutantly odie ciated with all expeditions, Tt je better do sicire wealth [yp witieh if \eemsy to destriy an enomy in the mat pnd Tis
 Allfes, Ly heebla|i Lie Joak of rion anil then, to dniihe (provi.
@@ -12074,7 +13220,9 @@ ane. times; in the casdof troubles from sone, brothercar i
 
 ai relatives, it i beltur to secure relief by monik of eon-
 cilition and rifts ; in the enew of droibles from citizen, eount- |
-ry pegplo, or cliiofé of tha urmy, it is by moans of ier i dt sowing the eeede of dizsinnion: in the case of troubles trom » a neighbouring king or wild tribes, it 14 by meate of awry. the seode of dissension and coercion. "Thin i followmg the order of the means, Tn other kinds of sitnations, the mime “a Tmeans may be employed im tho ryverse oper. _  Bneeess saainst friends ond enemive ia alwayenchioved hy cotnplicated medbs; for utratepio medi help eich other.
+ry pegplo, or cliiofé of tha urmy, it is by moans of ier i dt sowing the eeede of dizsinnion: in the case of troubles trom » a neighbouring king or wild tribes, it 14 by meate of awry. the seode of dissension and coercion. "Thin i followmg the order of the means, Tn other kinds of sitnations, the mime “a
+Tmeans may be employed im tho ryverse oper.
+_  Bneeess saainst friends ond enemive ia alwayenchioved hy cotnplicated medbs; for utratepio medi help eich other.
 Tp the case uf duipeciod minixturs of an ctemy, the employment of conciliation dies not need tho use of tho other tieatts; Tn the case of treacherous ministers jis by menns of gifta: in tha cago of combination of states, it iw by means af ms, the seeda of dissension; und mm tho case of the powertul, it 1 by means of courcian. ;
 
 486 KAtTIYA'S
@@ -12086,9 +13234,11 @@ By this alone, but not hy any other means, is what is meant by a particnlar mans
 
 By this. or that, & whut le meant by alternative means.
 
-By thie na well as by that, ia what is meant by all the Mons.
+By thie na well as by that, ia what is meant by all the
+Mons.
 
-Of these, the single moans as well as the combination of any three means are four; the combinations. of any two means ate six; and the combination of all the foar im one, Thus there are fifbeen kinds of strategic meats. Of the exe number are the moans in the reverse order.
+Of these, the single moans as well as the combination of any three means are four; the combinations. of any two means ate six; and the combination of all the foar im one,
+Thus there are fifbeen kinds of strategic meats. Of the exe number are the moans in the reverse order.
 
 When o king attains success by only one means among
 
@@ -12101,7 +13251,11 @@ towubles are dangerous, ,
 
 364 Success in averting theseis to be sunght by worship-
 ~ ping gods and Brahmans, |
-“Whether demoniacal troubles are absent, or are too many, or normal, the rites presoribed im thy Atharvaveda: as well wa the rite undertaken by neconsplshed gacetics are to be performed for suecese. f (Thus enils Chapter VU, ° Doubts about Wealth and Harm; and Success to be Obinined by the Employment.ot Alternative Strategic Means” ‘in Book TX, “'The Work of qn Invader,” of the Arthnédstra of Kantilya. Ind of the With this, ends the ninth Book “The Work of in séAstra of Hantilyn.! '
+“Whether demoniacal troubles are absent, or are too many, or normal, the rites presoribed im thy Atharvaveda: as well wa the rite undertaken by neconsplshed gacetics are to be performed for suecese. f
+(Thus enils Chapter VU, ° Doubts about Wealth and
+Harm; and Success to be Obinined by the Employment.ot
+Alternative Strategic Means” ‘in Book TX, “'The Work of qn Invader,” of the Arthnédstra of Kantilya. Ind of the
+With this, ends the ninth Book “The Work of in séAstra of Hantilyn.! '
 
 Invader of the Arti:
 
@@ -12120,7 +13274,8 @@ RELATING TO WAR.
 
 —
 
-CHAPTER L ENCAMPMENT.
+CHAPTER L
+ENCAMPMENT.
 
 (y a site declared to be the best according to tho
 
@@ -12179,17 +13334,23 @@ Se geuinencayythabos the middia quality a gojedaaniba half
 
 and tho beakunny twowojanas. Hinew, itis easy Lojwertinin gag She tate of march. The couimander ‘should ttiareh ~~ behind and put upchia camy in ‘the frent,
 
-Tn case’ ol may obatiicting, the eemy thenk’) torch in erocodild urtiy in the Trent, in caridike array behind, and On theeides in dinmond-like army (06, in Touro five rows, each having lie frotit, ronr and sides) aud ip a Cond pleh aitnay on, wll hides: When the wrory ia marching ona pile qunssaen babe by wainglo man, i should nivel in pin-like arras. “When PQice-is made with one and war is iol waved with another,
+Tn case’ ol may obatiicting, the eemy thenk’) torch in erocodild urtiy in the Trent, in caridike array behind, and
+On theeides in dinmond-like army (06, in Touro five rows, each having lie frotit, ronr and sides) aud ip a Cond pleh aitnay on, wll hides: When the wrory ia marching ona pile qunssaen babe by wainglo man, i should nivel in pin-like arras. “When
+PQice-is made with one and war is iol waved with another,
 
 ate should ba taken to protect the Crienith wheert bringing
 
 holp against enemies, euch na an nnemy in the rear, Hin lly, a madnyoma king; or aneuteal tang. Tons with olstric. tite whonhi bo examined and clenred. _ Finwnes), the army, the the strength of thy armies of frien, cnivinives, amd wild tribes, the prospect of imins, and the seusons uloild Tae thoronghly examined.
 
-Wher the protective powerol fortifications tind stores (al the enemies) ison its devay, when it fi ers thot dis trees of the hired army orof u friend's anny (a this! etidurry) is Immpendins ; when Mitrigners are not for w quick anager or when the enemy in hkely t6 comin to terme (with. the invader), slow march should be madlo : otherwie quik march ahimld be made.
+Wher the protective powerol fortifications tind stores
+(al the enemies) ison its devay, when it fi ers thot dis trees of the hired army orof u friend's anny (a this! etidurry) is Immpendins ; when Mitrigners are not for w quick anager or when the enemy in hkely t6 comin to terme (with. the invader), slow march should be madlo : otherwie quik march ahimld be made.
 
-Waters may he crosei by moans of olophants, plunks “sproad over pillars erected, bridges, oats, timber and TB of bikmiboos, as well na by means of dry sour gourds, bi baskets covered with sltinw, rafts, gavdikd, (i), nnd comtkea (iP.
+Waters may he crosei by moans of olophants, plunks
+“sproad over pillars erected, bridges, oats, timber and TB of bikmiboos, as well na by means of dry sour gourds, bi baskets covered with sltinw, rafts, gavdikd, (i), nnd comtkea (iP.
 
-Whon the crossing of a river is obstructed by the eneiny, the invader may cross it elsewhere together with his ‘elephants and horses, nnd entangle the enemy In poern hie tude (sdira), _ Be should protect lis army when it hus ta pitss Eee desert without water;-~when jt js without (pried, firewo and water; when it his to traverse a dificult road; when it ia harassed by an owas’s seers Shes itis suffering from -hunger pod thirst\after 4 journey; whunit ja aacending or deacending jountainouscountey full i mire, sari Sr
+Whon the crossing of a river is obstructed by the eneiny, the invader may cross it elsewhere together with his
+‘elephants and horses, nnd entangle the enemy In poern hie tude (sdira), _
+Be should protect lis army when it hus ta pitss Eee desert without water;-~when jt js without (pried, firewo and water; when it his to traverse a dificult road; when it ia harassed by an owas’s seers Shes itis suffering from -hunger pod thirst\after 4 journey; whunit ja aacending or deacending jountainouscountey full i mire, sari Sr
 
 -
 r
@@ -12202,15 +13363,19 @@ wid KACTILYA'S
 
 rivers-and cataracts ; whew it finds iteel! crowded in «a are. row and diftenlt path ; when it is-hulting, starting or oat rial when it is tired from a long march ;when it is sleepy; when.
 
-it if suffering from a disease, pestilence or famine; when 4 great portion of ity infantry, cavalry aud elephants is distused ; when it lp not sufficiently strong: or when tt ls under troubles. Hé should destyoy the eneniy'a army under gnc CHCHMstanoes,
+it if suffering from a disease, pestilence or famine; when 4 great portion of ity infantry, cavalry aud elephants is distused ; when it lp not sufficiently strong: or when tt ls under troubles. Hé should destyoy the eneniy'a army under gnc
+CHCHMstanoes,
 
-Wheu the enemy's army is marching through a puth. ggg faversable by a single tan, the commander (of the invader'a arniy) should ascertain ity strength by éatimating the quantity of food-stulfs, grass, bedding, and other requisites, fire pots (agninidhdna), flags and ‘ He should also conceal those of his own anny. *Keepimge a mountainons or river fortress with all i. resonroes ih his hack in his own country he should fight ¢ put np his-camp.
+Wheu the enemy's army is marching through a puth. ggg faversable by a single tan, the commander (of the invader'a arniy) should ascertain ity strength by éatimating the quantity of food-stulfs, grass, bedding, and other requisites, fire pots (agninidhdna), flags and ‘
+He should also conceal those of his own anny.
+*Keepimge a mountainons or river fortress with all i. resonroes ih his hack in his own country he should fight ¢ put np his-camp.
 [Thus ends Chapter 1, “March of the Camp; and
 + Protection-of the Army in’ Tines of Distress and Att
 in Book X,“'Relating to War” of the ArthadAstra of ‘ae tilya. End of the hundred aud thirtieth chapter from the”
 beginning. |
 
-Forms oy Taeacnnnovus Ficurs; ExcounAgemesr oO ose's Ows Atuy any Fienr Berweun one's Own Asp EXyeay's AWuiis.
+Forms oy Taeacnnnovus Ficurs; ExcounAgemesr oO ose's Ows Atuy any Fienr Berweun one's Own
+Asp EXyeay's AWuiis.
 
 Hz who is possessed of a strong army, who has succeeded it hia intrigues, and who has applicd remedies sgainat dangers my undertake an Open fight, if lie has secured a position favourable to hiniself; otherwisé a treacherona fight.
 
@@ -12260,13 +13425,17 @@ S66 covered over wilh darliia yroas be the aoquisi tion of
 
 aistenee received by him frcim his master, and whois therefore destined to pa to hell.
 
-Astrologers and other follvwers of the king should infuse spirit into his army by pointing ont the impregnable nature of the array of hiv army, his power fo associate with ods, aid his ommnisclancy; and they slwulil'at the same ‘tims frighten the enemy. The day before the battle, the ‘King should fast nnd lie down ow ris clarict with weapons, He ehonuli ulso inake oblations into the fire pronounsing the mantras of the AVarrareda, and cinge prayer da be afferwd for the good of the welore as well ns of those who attain to heaven by dying in the battle-feld. Te should. nla) submit hie person to Brilinans; he should) males the
+Astrologers and other follvwers of the king should infuse spirit into his army by pointing ont the impregnable nature of the array of hiv army, his power fo associate with ods, aid his ommnisclancy; and they slwulil'at the same
+‘tims frighten the enemy. The day before the battle, the
+‘King should fast nnd lie down ow ris clarict with weapons,
+He ehonuli ulso inake oblations into the fire pronounsing the mantras of the AVarrareda, and cinge prayer da be afferwd for the good of the welore as well ns of those who attain to heaven by dying in the battle-feld. Te should. nla) submit hie person to Brilinans; he should) males the
 
 &
 
 ARTHASARTHA 449
 
-central portion of his army consist of eich men as are noted for their bravery, akill, high birth, and loyalty anil AA ure not displeased with thé rewards gnd honeurs bestowed_on them, The place that if to be o¢eupied by the king ja thot portion of the army which is composed of hia father, sana, brothers, and other men, skilled in using weapons, and hiving no flags and hond-dress. Ho should mount om dephant or a chuanot, ifthe army: conzisis mostly of livres: of he may mount that kind-of animal, of which the army is mostly composed or which is the most skilfully trained One wha is Asaraised like the king should attend to the work of arruying the army,
+central portion of his army consist of eich men as are noted for their bravery, akill, high birth, and loyalty anil AA ure not displeased with thé rewards gnd honeurs bestowed_on them, The place that if to be o¢eupied by the king ja thot portion of the army which is composed of hia father, sana, brothers, and other men, skilled in using weapons, and hiving no flags and hond-dress. Ho should mount om dephant or a chuanot, ifthe army: conzisis mostly of livres: of he may mount that kind-of animal, of which the army is mostly composed or which is the most skilfully trained
+One wha is Asaraised like the king should attend to the work of arruying the army,
 
 Soothsayers und court bards ahould describe heaven ne the goal for the brow and hell for the timid; and ulse
 
@@ -12278,7 +13447,8 @@ Aaspiciour aspects of the witehoraft performed, Spies, carpenlaee and nstrologer
 
 After having plensed the anny with rewards and honours, the comuvunder-in-chief shuald address it and say >—
 
-_ Ahondred thousand (panaz) for slaying the king (the enemy) ; fifty thousand for slaying the commuander-in-ohief, ind the heir-apparent; ten thousand for slaying the chief of the brave; five thousand for destroying an olephant, or a chariot; « thousanil for killing a horse, a hundred (panas) for slaying the chief of the infantry ; twenty for bringing a head; and twice the pay in wddition to whatever ia seized, This information shimld be made known to’ the leaders of every croup of ten (men),
+_ Ahondred thousand (panaz) for slaying the king (the enemy) ; fifty thousand for slaying the commuander-in-ohief, ind the heir-apparent; ten thousand for slaying the chief of the brave; five thousand for destroying an olephant, or a chariot; « thousanil for killing a horse, a hundred (panas) for slaying the chief of the infantry ; twenty for bringing a head; and twice the pay in wddition to whatever ia seized,
+This information shimld be made known to’ the leaders of every croup of ten (men),
 
 Physicians with surgical instruments (dastra), machines,
 
@@ -12304,7 +13474,8 @@ Having broken the whole army (of the enemy), (the invader) sliould seek for peac
 
 *When «a broken army, reckless of life, eeeumes ite attack, ite fury becomes irrewiatibles hence he should “not harnaa i broken army (cf the onemiy).
 
-[Thos ends Chapter TH, “Forms of Treacherous Fights; Encouragement to one’s Own Anny, and Fight
+[Thos ends Chapter TH, “Forms of Treacherous
+Fights; Encouragement to one’s Own Anny, and Fight
 
 _ Between one's Own pnd Enemy's Armiva,” in Book &,
 
@@ -12319,15 +13490,18 @@ CHARIOTS, AND TOuErHANTS.
 
 Fayorranon’ positions for infantry, cavalry, chariota, and slephants are deairitle both for war and camp.
 
-For men who are trained to fight in desert tract forests, valleys, or plains, and for those who tre train 1 Ss) fught from ditches or heights, during the day or night, and for'elephants which are bred in countries with. rivers,
+For men who are trained to fight in desert tract forests, valleys, or plains, and for those who tre train 1
+Ss) fught from ditches or heights, during the day or night, and for'elephants which are bred in countries with. rivers,
 
-368 mountains, marshy jands, or Jukes, as well a for horses, auch bvttlefslds ny they would find suitable (nie to be secured). Pru
+368 mountains, marshy jands, or Jukes, as well a for horses, auch bvttlefslds ny they would find suitable
+(nie to be secured). Pru
 
 ARTHASASTHA 445°
 
 , That which w even, splendidly firm, free from mounds and pits made hy wheels und foot-prints of beaata, not offering obstructions to the axle, free from trees, plants, creepers and trunks of trees, not wetyand free from pits,.ant-hille, sand, and thorns is the ground for charipte.
 
-For elephants, horses and men, oven or uneven grounds are good either for war or for can. , “That which contains small stones, trees and pits that eat be jumped over and which js almost free froin thorns is the ground for horses,
+For elephants, horses and men, oven or uneven grounds are good either for war or for can. ,
+“That which contains small stones, trees and pits that eat be jumped over and which js almost free froin thorns is the ground for horses,
 
 That which contains big stones, dry or green trees, and ant-hilla is the ground for the infantry. a
 
@@ -12380,11 +13554,15 @@ constitute the work of chariots. |
 
 Alwaya carrying the weapons lo all pluces; und Hyhting—theee constitute the work of the infantry,
 
-The examination of camps, roads, bridges, wells and Tivers; carrying the machines, weapons, srmourd, instrimente and provisions; carrying sway the men that are knocked down, along with their weapotsa and armonry— these constitute the work of free labourers.
+The examination of camps, roads, bridges, wells and
+Tivers; carrying the machines, weapons, srmourd, instrimente and provisions; carrying sway the men that are knocked down, along with their weapotsa and armonry— these constitute the work of free labourers.
 
 *The king who bas a small numberof horses may combine bulle with .borses; likewise when he i» deficient in dlephants, be may fill up the centre of his army with nnles, camels and courts,
 
-[Thus‘ends Chapter IV, “ Battlefields the Work of Infantry, Cavilry, Churiote and Elephants,” m Book X, “Relating to War,” of the ArthaéAstra of Kantilyn. Bod of the hundred and thirty-second’ chapter from the begin-
+[Thus‘ends Chapter IV, “ Battlefields the Work of
+Infantry, Cavilry, Churiote and Elephants,” m Book X,
+“Relating to War,” of the ArthaéAstra of Kantilyn. Bod of
+the hundred and thirty-second’ chapter from the begin-
 
 =a
 
@@ -12409,7 +13587,8 @@ infantry should be wrriyed ench that thé space betweon any
 
 iwo men is a sama: (ld angulosa); cavalry with tinea’
 
-damas; charioie with four damas: and cleplianty with twive or thrice as much space (na between any iwo chiridta), ‘With stich an array free to move and having: no confusion, one whould fight. A how means five aratnis (6% 54=140. angiias). Archers abonld be statioued ut the distance of five bows {fnim one line to anotherl; the cavalry t distance Of three bows: and chariots or elephants
+damas; charioie with four damas: and cleplianty with twive or thrice as much space (na between any iwo chiridta),
+‘With stich an array free to move and having: no confusion, one whould fight. A how means five aratnis (6% 54=140. angiias). Archers abonld be statioued ut the distance of five bows {fnim one line to anotherl; the cavalry t distance Of three bows: and chariots or elephants
 distance af five bows, |
 The mtervening anikasandhi) between wi flanks and front of the army should be fiva bows. There
 
@@ -12436,9 +13615,11 @@ one-third Jess (than the number adiled to the flanks and wings). This explains t
 
 wnd horses. As many horses, chariots anil elephants my be added as ocamaiin no cinfusios in fighting.
 
-Exvess of the army ia caliod surplue (dvdpa) > detioency m infantry ia called nbsence of surplue (pratydedpa); excess af any one of tho four constituents of the army ts akin to surplus (anpdedpa); excess of traitors te far from eorplom (atydedpg); m acconiance with one’s own Tesonrces, one should increase one's army from four to eight times the excess of the enemy'sarmy or the defictnney in the enemy's
+Exvess of the army ia caliod surplue (dvdpa) > detioency m infantry ia called nbsence of surplue (pratydedpa); excess af any one of tho four constituents of the army ts akin to surplus (anpdedpa); excess of traitors te far from eorplom
+(atydedpg); m acconiance with one’s own Tesonrces, one should increase one's army from four to eight times the excess of the enemy'sarmy or the defictnney in the enemy's
 
-The array of dlophants ia explained by the uwrray of chariot: An array of elephants, chariota, and horses mixed together may aled be made: at the extremities of the circle (wrray), elophante: and on the flanks, horses and principal chariote:; The array in which the front 1 occupied by olephante; the flanks by churots, and the wings by homes is an array which oan break the centre of the encmy’s-army; tho
+The array of dlophants ia explained by the uwrray of chariot: An array of elephants, chariota, and horses mixed together may aled be made: at the extremities of the circle
+(wrray), elophante: and on the flanks, horses and principal chariote:; The array in which the front 1 occupied by olephante; the flanks by churots, and the wings by homes is an array which oan break the centre of the encmy’s-army; tho
 
 reverse of thiy can hamisy the extremities of the enemy's
 
@@ -12460,7 +13641,8 @@ ARTHABARTTIA 440
 the reverse order, Thue, one ahould know all the varicties of arraying the artoy. intB Bye stationed the weil troop ot the extremities,
 
 one would be liable to the force of the enomy's onslaught.
-Having stationed the flower of the armr in front) ons should make the wings equally strong. One-third of the hest m the rear, and wenk troopa-in the centre—this array Hable to reaab the onemy; having madoan otray, he ahould strike the enemy with one or two of the divinions-on the wings, flanks, and front, and cuptury the enemy by tHeane of the rest of the troops,
+Having stationed the flower of the armr in front) ons should make the wings equally strong. One-third of the hest m the rear, and wenk troopa-in the centre—this array
+Hable to reaab the onemy; having madoan otray, he ahould strike the enemy with one or two of the divinions-on the wings, flanks, and front, and cuptury the enemy by tHeane of the rest of the troops,
 
 When the enemy's loree is weak, with [ow horses and elephants, and ie contamiriated with the intrijue of traaeheros ministera. the conqueror should strike it with most
 
@@ -12493,12 +13675,15 @@ ceaplog thie-strengtti‘ol:the four constituent: chalks
 *Huving gone to a distance of 200 be the esi
 should take his position together with the — |
 his aemy; and without a reserve, he should never attempt to fight, for it is by the reserved force that dispersed troops are collocted together.
-Evbae anita Chupter V, “The Distinctive Array of ity Reapect of Wings, Flanks and: Front; V)istme-5 bebe Birong and Weak: ‘Troops; and Battle with fancy. Cavalry, Chariots and Blephante,” 1 book A, “Ralating to War," of the ArthatAstra of Kautilya. Kind ot “ hundred and thirty-thied chapter from the begin-
+Evbae anita Chupter V, “The Distinctive Array of ity Reapect of Wings, Flanks and: Front; V)istme-5 bebe Birong and Weak: ‘Troops; and Battle with fancy. Cavalry, Chariots and Blephante,” 1 book A,
+“Ralating to War," of the ArthatAstra of Kautilya. Kind ot “ hundred and thirty-thied chapter from the begin-
 mn
 
 CHAPTER. V1.
 
-THe Antay or Tuy Atty 1KR A STAFF, A SNAKE, A ‘Cmene, on & Deracnen Onper; tHe ARMAY OF THe ABMY AGAINST THAT OF AN iGuewy:
+THe Antay or Tuy Atty 1KR A STAFF, A SNAKE, A
+‘Cmene, on & Deracnen Onper; tHe ARMAY OF
+THe ABMY AGAINST THAT OF AN iGuewy:
 
 Wrias and front, capable to turt) (against an. anamiy if what is called) a snake-liko army (H/oe); the bwo wings, the two flanks, the front and the reserve (form) an array) accords ing to the schodl of Brihaspati. The principal forms of the army of the army, such 44 that likes ptaff, like a snake, . like a circle, and in dvtached order, are varietiea of the ahove two forma of the array consisting of wings, Nanks and front.
 
@@ -12539,7 +13724,8 @@ The same with jrequcted front ja called pijaya- (ean-
 
 querer); that which bins ite Munks and wings formed: like
 
-staff is cullod ifhilaharia (big ear); the same with ite front made twice as strony is the congueroy, ie called pifdlarijaya (nat wielory); Unt whieh lies its wings stretched forward ia called chamiimukha (fice of the army) > and the same is called ghaahdaya (face of the fish) when it is arrayed in the reverse form,
+staff is cullod ifhilaharia (big ear); the same with ite front made twice as strony is the congueroy, ie called pifdlarijaya
+(nat wielory); Unt whieh lies its wings stretched forward ia called chamiimukha (fice of the army) > and the same is called ghaahdaya (face of the fish) when it is arrayed in the reverse form,
 
 The atafi-like array in which one: (constituent of the army) ia made to dtand behind the other is called a pin-tike arty.
 
@@ -12560,21 +13746,25 @@ array; the cart-like army which consists of -clephants, horses and chariots ia c
 
 ties of the circls-like array,
 
-That, of which the wings, fanke and frontjare sta tioned apart ia culled an wrray in detached order; when five divisions of the army are arranged in detached order, it ia called vajra (diamond), or godha (alhgator); when four divisions, if in called udydnaka (park), or Adkapadi (crow's foot); when three divisions, it is called ardiachandrika (half-moon), or karkdtakagringi (?}—these are the varieties of the array in detached order.
+That, of which the wings, fanke and frontjare sta tioned apart ia culled an wrray in detached order; when five divisions of the army are arranged in detached order, it ia called vajra (diamond), or godha (alhgator); when four divisions, if in called udydnaka (park), or Adkapadi (crow's foot); when three divisions, it is called ardiachandrika
+(half-moon), or karkdtakagringi (?}—these are the varieties of the array in detached order.
 
 The array in which cheriota form the front, elephants
 
 . ‘the wings, and horses the roar, is called arieiifa (auspicious).
 
-The array in which infantry, cavalry, chariots and tlephants etand one behind the othor ts called achala (ninmovable). 7 ‘The array in which elephants, horses, chariota and infantry stand in order one behind the other ts called apratihata (invincible).
+The array in which infantry, cavalry, chariots and tlephants etand one behind the othor ts called achala (ninmovable). 7
+‘The array in which elephants, horses, chariota and infantry stand in order one behind the other ts called apratihata (invincible).
 
 Of these, the conqueror should wesall the pradara by means of the dridhaka ; dridhaka by means ol the asahya; dyena (eagle-like array) by means of chdpa (no array like o bow). « hold by means of a atrang-hold; sanjaya by menns of ¢iaya;: sthdlakarne by means of iddlanijaya, wdripe-
 
-, fantaka by means of sarvatobhadra. He may assail S15 ull kinds of urtave by means of the dierjaya.
+, fantaka by means of sarvatobhadra. He may assail
+S15 ull kinds of urtave by means of the dierjaya.
 
 ‘Of infantry, cavalry, chariots and elephants, he should atriko the first-montioned with that which is subsequently mentioned; ands aml! constituent of the army with a big ones,
 
-For every ten members of cach of the constituents of the irmy, there mat be one commander, called padika; ten padikas under a sendpati; ten xendpatiswnder a ndyaka (leader).
+For every ten members of cach of the constituents of the irmy, there mat be one commander, called padika; ten padikas under a sendpati; ten xendpatiswnder a ndyaka
+(leader).
 
 ‘The conetitnenta of the array of the army should be talled after the names af trumpet sounds, Magy and-ensigna.
 Achievement of success in arranging the. constituents of
@@ -12595,25 +13785,33 @@ through the agency of men under the guise of servants;
 
 "The arrow shot by an archer may or tiny mot Bill
 
-ln me: but skilful intrigue devised by wise jnen din Sra, those who ure in sidelined :
+ln me: but skilful intrigue devised by wise jnen din
+Sra, those who ure in sidelined :
 
 [Thos endy Chapter VI, “The Army of the. Army
 
-liken Staff, & Shake, « Circle, or in Detached Order; The Avray of the Army against that of an Enemy,” in Book X, “Reluting to War," of the Arthadistra of Kattilya. End of the hundred and thirty-fourth chapter from the beginning,
+liken Staff, & Shake, « Circle, or in Detached Order; The
+Avray of the Army against that of an Enemy,” in Book X,
+“Reluting to War," of the Arthadistra of Kattilya. End
+of the hundred and thirty-fourth chapter from the beginning,
 
 With this ends the tenth Book * Relating ta War” of the Arthatdstra of Kautilyn.]
 
-BOOK XI, THE CONDUCT OF CORPORATIONS.
+BOOK XI,
+THE CONDUCT OF CORPORATIONS.
 
 CHAPTER 1
 
 OCRRS op Disskxsioy! axnp Seeaer PuUsIsiMent,.
 
-ee anquisition Of the help of corporations jp better than the g Nequisition ofan army, & friend.or profits, By means $10" f conciliation and gifts, the eonqueror should secure and anjoy the servious of auch corporaticns aa are invincible to the enemy and are favourably disposed towards himeelf, Bat those who ure opposeil to lim, he should put down by sowing ihe sceda of dissension umong them ane by secretly pumahing them.
+ee anquisition Of the help of corporations jp better than the g Nequisition ofan army, & friend.or profits, By means $10" f conciliation and gifts, the eonqueror should secure and anjoy the servious of auch corporaticns aa are invincible to the enemy and are favourably disposed towards himeelf,
+Bat those who ure opposeil to lim, he should put down by sowing ihe sceda of dissension umong them ane by secretly pumahing them.
 
-The corporations of warriors (Aahatiriyadrest) of Kimbhojs, aml Surishtra, anc other countries live. by agticuiture, trade ond wielding weapons.
+The corporations of warriors (Aahatiriyadrest) of
+Kimbhojs, aml Surishtra, anc other countries live. by agticuiture, trade ond wielding weapons.
 
-The corporations of Lichehhivikn, Vrijika, Mallika, Mndrmka, Kukura, Kuru, PanchAls and others live by ‘the title af mn Bija.
+The corporations of Lichehhivikn, Vrijika, Mallika,
+Mndrmka, Kukura, Kuru, PanchAls and others live by ‘the title af mn Bija.
 
 Spies, gaining acevss th ull these corporations and find. mg out jealousy, hatred and other ‘canses of yuurrel aimong
 
@@ -12639,18 +13837,25 @@ a
 
 450 EAQTILYA'S |
 
-they miiy excite ambition im the minds of princes by praising their high birth. though they ithe proces) are low-born ; they may prevent the superiors from intentining ond intermarringe with others; they may porsgade the superiors to. interdine or to infermarry with inferior; or they may give pablioity to. the consideration of pote shown to inferior persons jn gocial intercourse in the fuao of the established custam of recognting the statia of other persons by birth, bravery and social Position, or fiery spies may bring abgit quarrel among them, sulle, by dustiroythie, beastie, or persons conmerned in some legal ‘disputes. Tn all these dispates, the conqueror should help the inferior purty with men and money and eet Lhen pgainat the superior party. When they are divided, he should remove thom (from their country); or We may gather
+they miiy excite ambition im the minds of princes by praising their high birth. though they ithe proces) are low-born ; they may prevent the superiors from intentining ond intermarringe with others; they may porsgade the superiors to. interdine or to infermarry with inferior; or they may give pablioity to. the consideration of pote shown to inferior persons jn gocial intercourse in the fuao of the established custam of recognting the statia of other persons by birth, bravery and social Position, or fiery spies may bring abgit quarrel among them, sulle, by dustiroythie, beastie, or persons conmerned in some legal
+‘disputes. Tn all these dispates, the conqueror should help the inferior purty with men and money and eet Lhen pgainat the superior party. When they are divided, he should remove thom (from their country); or We may gather
 
 them tovether anil eamse them to estile in o cultivable part cof their own country, ander the déaynation-of “ive househoalia” and “ton householda”; for when living together, they con be bininod in the art of wielding weapons.
-Specified fines should ulkeo be presoribed against any treachirons combinations among thom. He may install aa the heir-apparent a prince born of a ingh family, but @ethroned or imprisoned. Spies, wnder the gujse of astrologers and others, should bring to the notice of the corporations the royal characteristics of the prince, and should induce the yirtuoug lenders of the corporations to atknowladge their duty to the prince whois the eit of anch and stich w king and who is the hearur of their ounplainte To these who are thie prevailed upon, the conqueror ehould aond men and money for the purpose of winning over other nartimand On becasions of any affray spices under the guise of vintners, should, under the ples of the birth of «eon, of tmurnuge or of ihe death of « man, distribute ns toast
+Specified fines should ulkeo be presoribed against any treachirons combinations among thom. He may install aa the heir-apparent a prince born of a ingh family, but @ethroned or imprisoned. Spies, wnder the gujse of astrologers and others, should bring to the notice of the corporations the royal characteristics of the prince, and should induce the yirtuoug lenders of the corporations to atknowladge their duty to the prince whois the eit of anch and stich w king and who is the hearur of their ounplainte
+To these who are thie prevailed upon, the conqueror ehould aond men and money for the purpose of winning over other nartimand On becasions of any affray spices under the guise of vintners, should, under the ples of the birth of «eon, of tmurnuge or of ihe death of « man, distribute ns toast
 (naishechanika) hundreds of vessels of |iquor adulterated
-with the juice of madane plant. Near the gates of altars (chaitya), temples, and other placed onder the watch al eontineld, spice should pretend to declare their sgréement (with the enemy of the corporations), thetr mission, their rewards, anil bogs of moroy with the golden seals of the ‘memy; when the corporations appear Wefore tho spies, they may tell the corporations that they [tho spies} have
+with the juice of madane plant. Near the gates of altars
+(chaitya), temples, and other placed onder the watch al eontineld, spice should pretend to declare their sgréement
+(with the enemy of the corporations), thetr mission, their rewards, anil bogs of moroy with the golden seals of the
+‘memy; when the corporations appear Wefore tho spies, they may tell the corporations that they [tho spies} have
 
 4HTHASAS TIA 457
 
-sold themsevies to the enemy, and challenge’ the corpora= Hons for war, Or having seized the dranght animulé and golden articles belonging to the corporations, they may give the nest important of those animals and articles to Hie chiel af the corporations; and tell the corporations, when sake for, that it was given to the chief (forthe parpose af olnsing quart! among them).
+sold themsevies to the enemy, and challenge’ the corpora=
+Hons for war, Or having seized the dranght animulé and golden articles belonging to the corporations, they may give the nest important of those animals and articles to Hie chiel af the corporations; and tell the corporations, when sake for, that it was given to the chief (forthe parpose af olnsing quart! among them).
 
-This-explains the method of sowing the seeds pf dis-SEnision in camps and among wild trilies, -
+This-explains the method of sowing the seeds pf dis-
+SEnision in camps and among wild trilies, -
 
 Oraspy may tellu ¥elf-confident son of tho chied of corporations =" You are the por af kuch and such a king and are kept here under the apprehension of danger from enemies,” When he is deluded with this belief, the conqueror indy help him with men and money and set him
 
@@ -12658,7 +13863,8 @@ riinst the enrperations, Whey the object in view fs
 
 realised, the conqueror may also lunialy hin,
 
-i 2k af hurlote or dancers, players, and actors may, ‘g7g titer guiming access, oxnite love im the minds of the
+i 2k af hurlote or dancers, players, and actors may,
+‘g7g titer guiming access, oxnite love im the minds of the
 
 ~ ¢hiefs of carporations by exhibiting women endowed with bewitching youth and beauty, By cansing the woman to gato another person or by pretending that another person
 
@@ -12703,7 +13909,8 @@ This he should live as the only monarch of all the corporitions; the corporation
 
 “The chief of corporations should endear himself to all the people by leading a virtuous life, by controlling his passions, and by pursuing that coarse of action which i liked by all those who are his followers,
 
-(Thus ends Chapter I, “Causes of Dissenéton, and Seoret Punishment,” im Book XT, “The Conduct of Corporations,” of the Arthadietra of Kaatilya. End the huniired and thirty-fifth chapter from the hegmming-
+(Thus ends Chapter I, “Causes of Dissenéton, and
+Seoret Punishment,” im Book XT, “The Conduct of Corporations,” of the Arthadietra of Kaatilya. End the huniired and thirty-fifth chapter from the hegmming-
 
 With this ends the eleventh Book, “The Conduct of
 Corporations,” of the ArthadAstra of Kautilya: |
@@ -12713,7 +13920,8 @@ Corporations,” of the ArthadAstra of Kautilya: |
 BOOK XII.
 
 Tun Duties of A Messkncen.
-{7uEN a ki af ans reanurces is attacked by a powerful ' enemy, he should surrender himself together with his gag “Ds to the enemy and live like a reed (in the midst of a current of water).
+{7uEN a ki af ans reanurces is attacked by a powerful
+' enemy, he should surrender himself together with his gag “Ds to the enemy and live like a reed (in the midst of a current of water).
 
 Bharasivija says that he who surrenders himself to the
 strong, bows down before Indra (the god of rain). |
@@ -12734,7 +13942,8 @@ Hence, 4 weak king should satisfy such o conqueror with
 The demon-like conqueror satisfies himbelf not merely by seizing the land, treastire, sons and wives of the conquered, but by taking the life of the latter. Hence, a weak king should keep such a conqueror ot o distance by offering
 him land and wealth, |
 
-Wher any one of these is on the point of msing against weak king, the latter should avert the invasion by making é ireaty of peace, or by taking recourse to the battle of intrigue (mantrayuddka), or by « treacherous fight in the luttle-field, He may seduce the enemy's men cither hy coneiiation or by giving gifts, and should prevent the treacherous proceedings of his own men either by sowing the seeds of dissension among them or by punishing them. Spies, under concealment, may capture the anemy's fort, country, or camp with the aid of weapons, poison, or fire, He muy harass the
+Wher any one of these is on the point of msing against weak king, the latter should avert the invasion by making é ireaty of peace, or by taking recourse to the battle of intrigue (mantrayuddka), or by « treacherous fight in the luttle-field,
+He may seduce the enemy's men cither hy coneiiation or by giving gifts, and should prevent the treacherous proceedings of his own men either by sowing the seeds of dissension among them or by punishing them. Spies, under concealment, may capture the anemy's fort, country, or camp with the aid of weapons, poison, or fire, He muy harass the
 
 gay chemy's rear on all sides; and hn may devastate
 
@@ -12748,13 +13957,17 @@ precios artiolas as do not find a purchaseror such) raw products as ure of no ne
 
 “He should #6 contrive ad to tike the eneniy socaph that whicli another enemy is likely to carry off by foree; and he should take care more of bis person than of his wealth, for of what interest is perishing wealth ?
 
-[Thus ends Qhapter I, *'The Dutios of. eae and Request lor Peace,’ in Book XT, “Concerning # Powerfal Enemy," of the ArthadAstra of Kautilya. End of the hundred and thirty-sixth chapter fram the beginning]
+[Thus ends Qhapter I, *'The Dutios of. eae and Request lor Peace,’ in Book XT, “Concerning #
+Powerfal Enemy," of the ArthadAstra of Kautilya. End of the hundred and thirty-sixth chapter fram the beginning]
 
 CHAPTER IT.
 
 BattLe of INtHisve.
 
-ean LF the enemy does vol keep peace, he shotld be 883 told — “These kings perished by surrendering themselves: to gregate of the atx enemies; it 18 nok worthy of you ‘ are w the lead of thesy unwise kings; be mindful of virtue and wealth; those who advise you to brave danger, sin aod violation of wealth, are enemies under tha guise of friends ; 1¢ js danger to fight with men who are reckless of their own lives; it is sin to cause the loss of life an both sides; it is violation of wealth to shandon the wealth at hand and the friend of no mean character (meaning the addresser fimmeli: that king has many frienda whow he will ainst you with the same wealth (Hat is acquired with your help at iny expense), and who will fall upon you from all sides; that king has not leet! lie influence over the Circle of the madliyama and neutral States ; but you have lost that power over them who are, therefore, waiting for
+ean LF the enemy does vol keep peace, he shotld be 883 told —
+“These kings perished by surrendering themselves: to gregate of the atx enemies; it 18 nok worthy of you
+‘ are w the lead of thesy unwise kings; be mindful of virtue and wealth; those who advise you to brave danger, sin aod violation of wealth, are enemies under tha guise of friends ; 1¢ js danger to fight with men who are reckless of their own lives; it is sin to cause the loss of life an both sides; it is violation of wealth to shandon the wealth at hand and the friend of no mean character (meaning the addresser fimmeli: that king has many frienda whow he will ainst you with the same wealth (Hat is acquired with your help at iny expense), and who will fall upon you from all sides; that king has not leet! lie influence over the
+Circle of the madliyama and neutral States ; but you have lost that power over them who are, therefore, waiting for
 
 464 KAUTILYA 5
 
@@ -12792,31 +14005,41 @@ The officer in charge of the waste lands tells the warriors ind departmental off
 
 gag Your wealth. gad thereby come enamies; if 50, you
 
-“Will all be put to death.” When all the people are collteted together, fiery spies may take the citizens ont Of the town and kill their leaders, saying: ‘Thus will be treated those who do not baat the officor in charge of the waste lands." On the waste lands under tlie change of tho officer, the spies tuay throw down Weapons, money and
+“Will all be put to death.” When all the people are collteted together, fiery spies may take the citizens ont
+Of the town and kill their leaders, saying: ‘Thus will be treated those who do not baat the officor in charge of the waste lands." On the waste lands under tlie change of tho officer, the spies tuay throw down Weapons, money and
 ropes bespattered| with load. Then other spies ‘muy
-apread the news that the officer in charge of the wiste Innds destroys the people and plunder them. Similarly, Spies mny case disugreement between the enemy's
+apread the news that the officer in charge of the wiste
+Innds destroys the people and plunder them. Similarly,
+Spies mny case disugreement between the enemy's
 
 406 KADTILA'S
 
-collector-general and the people, Addreseme the servants of the collector-general mi the centre uf the village ot might, fiery spies may uy: “ Thus will be treated those who aabjeot the poople to unjust oppression.” When the fault of the collector-general or of the offtcer in charge of the waste lands is widely known, the spies may cause the: people.to ‘slay either of them, and employ in his place one of his family or ong who 19 loprisoned.
+collector-general and the people, Addreseme the servants of the collector-general mi the centre uf the village ot might, fiery spies may uy: “ Thus will be treated those who aabjeot the poople to unjust oppression.” When the fault of the collector-general or of the offtcer in charge of the waste lands is widely known, the spies may cause the: people.to
+‘slay either of them, and employ in his place one of his family or ong who 19 loprisoned.
 
 "Spreading the false news Of the danger of the enemy, they (spies) may set fire io Lhe harem, the gates of the town and the shore-house ul grains and uther things, and) alay the sentinels who are kept to guard them, i
 
-(Thus-ends Chapter Tl, “The Duties of m Messenger and Battle of Intrigue,” in Book NIT, “ Oonderning « Powerful Enewy," of the Arthoddstra of Kaatilyn, Tind of “Battle of Intrigue.” End of the handred and thirty-
+(Thus-ends Chapter Tl, “The Duties of m Messenger and Battle of Intrigue,” in Book NIT, “ Oonderning «
+Powerful Enewy," of the Arthoddstra of Kaatilyn, Tind of
+“Battle of Intrigue.” End of the handred and thirty-
 seventh chapter from the beginning. |
 
 CHAPTER Il
 
-Snavine ‘rae Commaxpen-is-CwigP axp Ixcrrine A CrhoLe OF STATES.
+Snavine ‘rae Commaxpen-is-CwigP axp Ixcrrine
+A CrhoLe OF STATES.
 
-Srigs in Lhe service of the king (the enemy) or of his courtiers may, under the pretence of friendship, say in the presence wf othey friends tat the king is angry with the chiefs .. of infantry, cavalry, chariots and elephants. When B65 their men ure collected together, fiery spies, having guarded themselves against night watches, may, under the pretence of the king’s (the enemy's) order, invite the chiefs to a certnin house and slay the chiefs when returmng from the house: Other spies m the vicinity may say that it hos been the jong’s (the enemsy’s) order toelay then, Spies muy nlso tell these who have been buntahed from the country:
-“This i¢ just what we foretold; for personal safety, you may go elsewhere.” _ Spies woy also tell those who have not received what they requested of the king (the enemy) that the officer in charge of waste lands has been told by the king: “Such and
+Srigs in Lhe service of the king (the enemy) or of his courtiers may, under the pretence of friendship, say in the presence wf othey friends tat the king is angry with the chiefs .. of infantry, cavalry, chariots and elephants. When
+B65 their men ure collected together, fiery spies, having guarded themselves against night watches, may, under the pretence of the king’s (the enemy's) order, invite the chiefs to a certnin house and slay the chiefs when returmng from the house: Other spies m the vicinity may say that it hos been the jong’s (the enemsy’s) order toelay then, Spies muy nlso tell these who have been buntahed from the country:
+“This i¢ just what we foretold; for personal safety, you may go elsewhere.” _
+Spies woy also tell those who have not received what they requested of the king (the enemy) that the officer in charge of waste lands has been told by the king: “Such and
 
 ARTHASASTRA 467
 
 such a person has begged of me what he should notde-
 
-ond; Irefused to grant his request; he is in conspiracy with my enemy, So mnuke attempts to put him down” Then tha spies may procead in their nanal way.
+ond; Irefused to grant his request; he is in conspiracy with my enemy, So mnuke attempts to put him down”
+Then tha spies may procead in their nanal way.
 
 Spies may also tell those who have been granted their request by the king (the enemy) that the officer in eharce of waste lands hes been told by thy king: “Such and such porsons have demaniled their due from me; T have pranted them all their requests in order to gain their eonfidence. Bub they mre conspirmg with my enemy. So iiike attempts to pnt them down.’ Then the spies may proceed in their usual way.
 
@@ -12824,7 +14047,8 @@ Spice may ula tell those who do not demand thor due from the king that the offic
 
 This explums the treatment of partisans.
 
-A spy employed as tho personal servant of the king (the enemy) may inform him that such and euch min of his are being interviewed by the enenry’
+A spy employed as tho personal servant of the king
+(the enemy) may inform him that such and euch min of his are being interviewed by the enenry’
 
 aservants, When he comes to believe this, some treacherous persons may be represented ns the messengers of the enemy, spemfying as.
 “this te that.” |
@@ -12839,21 +14063,27 @@ i Or having seduced wild tribes with rewurds of wealth und honour, they may be i
 
 468 HAUTIOYA'S
 
-country. Or the: dnemy's rour-enomy may be told: “Tam, as it were, a bridge to you all; if Tam broken like i rafter, this king will drown you all) let us, therfore, combine and thwart the enemy inhis march.’ Accordingly, & menage misy be sent to individual of combined states to the effect - “After having done with me, this king will do his work of you! buware of it. 1 am the best'mun to be relied upon,”
+country. Or the: dnemy's rour-enomy may be told: “Tam, as it were, a bridge to you all; if Tam broken like i rafter, this king will drown you all) let us, therfore, combine and thwart the enemy inhis march.’ Accordingly, & menage misy be sent to individual of combined states to the effect -
+“After having done with me, this king will do his work of you! buware of it. 1 am the best'mun to be relied upon,”
 
 “Ln order to escape from the danger from an immediate enemy, & iting should frequently send to a medhyeme ort neutril king (whatevur woulll please hin); ar one may put one’s whole property at the enemy"s disposal,
 
-[Thus ends Chapter 11], “ Slaving the Commander-in-Chief and Inciting w Circle of States,” in Book XI, “Concerning a Powerfal Enemy,” of the Artha#éstra of Kantilya, End ofthe hundred and thirty-eighth chapter from the
+[Thus ends Chapter 11], “ Slaving the Commander-in-
+Chief and Inciting w Circle of States,” in Book XI, “Concerning a Powerfal Enemy,” of the Artha#éstra of Kantilya,
+End ofthe hundred and thirty-eighth chapter from the
 beginning. |
 
 CHAPTER IV.
 
-Sytus with Weatoxs, Fore, anp Pomonx; axnp De-STRUCTION OF Surpny, STones asp Guarxantis.
+Sytus with Weatoxs, Fore, anp Pomonx; axnp De-
+STRUCTION OF Surpny, STones asp Guarxantis.
 
-‘Tux conqueror’s spies who are residing ds traders in the cnemy's forts, and those who are living as cultivators in the . enqmy'é villages, as wellas those who are living as 887 owherds ur asoetics in the district burders of the eneray's.conntry may send through merchants, information to another neighbouring enmuwy, ofa wild chief, ora stion of the encmy’s family, or ati cad pe ap prines thatthe enamy's country isto be captured; When their sevrel emssaries come ae invited, thoy ane to be pleased with rewarda of wealth and honour and shewri the enemy's weak polnis; und with the help of the eussaries, the spies should etrike fhe enemy at bis weak pointe, Or having put w bantshed prince io the enemy's camp, a spy disguised nay vintner in the service of the enemy, may distribute sa a toust hundreds of vessels of liquor mned with the juice of the madana plant; Or, for the first day, be may distribute a mild or intoxicating variety of liquor,
+‘Tux conqueror’s spies who are residing ds traders in the cnemy's forts, and those who are living as cultivators in the . enqmy'é villages, as wellas those who are living as 887 owherds ur asoetics in the district burders of the eneray's.conntry may send through merchants, information to another neighbouring enmuwy, ofa wild chief, ora stion of the encmy’s family, or ati cad pe ap prines thatthe enamy's country isto be captured; When their sevrel emssaries come ae invited, thoy ane to be pleased with rewarda of wealth and honour and shewri the enemy's weak polnis; und with the help of the eussaries, the spies should etrike fhe enemy at bis weak pointe,
+Or having put w bantshed prince io the enemy's camp, a spy disguised nay vintner in the service of the enemy, may distribute sa a toust hundreds of vessels of liquor mned with the juice of the madana plant; Or, for the first day, be may distribute a mild or intoxicating variety of liquor,
 
 and on the following daye such Jiquor as ia mixed with ‘pols son; or having given pure liquor.to the officers af the enemy’s army, he may give them poisoned liquor when they are in intoxication.
-A spy, omployed as a chief officer of the anpmy’s army, may adopt the same measure; na those employed by the Spies, disguised ts exports in trading in cooked flesh, eonked ed rice, liquor, and cakes, may vie with each other in proclaiming in publio the sale of a fresh anpply of their special articles at cheap price anil may sell the articles mix--
+A spy, omployed as a chief officer of the anpmy’s army, may adopt the same measure; na those employed by the
+Spies, disguised ts exports in trading in cooked flesh, eonked ed rice, liquor, and cakes, may vie with each other in proclaiming in publio the sale of a fresh anpply of their special articles at cheap price anil may sell the articles mix--
 ed with poison to the attretei| customers of the enemy.
 Women and children may teceive in their poisoned versals, liquor, milk, card, ghee, or oi] from traderain those articles, and pour those fluids back into the vessels of the triders, saying that at ao specified rate the whole may be sold tothem, Spies, disguised as merchants, may purchase the above articles, and may go contrive that survaite, attending upon the elephants and horses of the enemy, may make use of the same articles in giving rations and grass to those gag @mimals, Spies, under the garh of servants, ~~ tay sell poisoned prass und water. Spies, let of us traders im cattle for long time, may leave herds of cattle, sheep, or gonts in tempting places so aa to ilivert the attention of the enemy from the uttack which they (the enemy) intend to make ; ppies as. cowherds may let off snch animale as ure ferocious among horses, mules, camels, buffaloes and others best), hayiny smeared the eves of those animals with the blood af & musk-rat (chuchwadar): ames as hunters niy let off cruel beasts from traps: spies as snake charmers may let off highly poisonons snakes; those who keep elenhanta muy lat off elephants (near the enemy's camp); those who live by making use of firy may set fire (to the camp, etc}, Secret spies may slay from behind the chiefs.of infantry, cavalry, chariots and ele hants, or they may set fire to the chief residences of for the pnrpose, tiny destroy the enéamy's rear or obatruut his reinforcement; or epies, concealed in forests, may enter inte the border of the enemy's country, and devastate it; of they may destroy the enemy's supply, stores, and other
 
@@ -12866,7 +14096,8 @@ Or in accordance with a preconcerted plan, they may, on the cecasion of a night-
 
 *By meuns of such measures as are narrated in the chapgag ths “Pnticoement of the Enemy by Secret Means ™ or by any other measures, the enemy should be caught hold of in places to which he is confined or from which he is attempting to escape.
 
-[Thus ends Chapter IV, “ Spies with Weapons, Fire and Poison ; and Destruction of Supply, Stores and Granarira,”’ in Book XII, “ Ransisnthee Deserta Braemy," of the Arthadistra of Kautilya End of the hundred and thirty-.
+[Thus ends Chapter IV, “ Spies with Weapons, Fire and Poison ; and Destruction of Supply, Stores and Granarira,”’ in Book XII, “ Ransisnthee Deserta Braemy," of the
+Arthadistra of Kautilya End of the hundred and thirty-.
 ninth chapter from the beginning. |
 
 ‘ Chapter 1, Biok LITT.
@@ -12916,19 +14147,24 @@ Or if hiv resources are exhausted, he may run away abandoning his fort; he may e
 
 Or haying challenged the conqueror at-night, hi may suicceealully confront the attack; if he cannot do this, he miky rn: awiy by « side path ; or diggnised asm heretic, he may escape with a small retinue; or he nay be carried off by spies ak & corpse; or dixgnised ua a wean, he may fallow b corpée (ws it were, of her hoshand to the cremation ground) ; Ge on the occasion of feeding the peaple in asic of gods or af ancestors or in ome festival, he mity muke we of poisoned rice and water, anil having canspirod wilh his eneiy’a traitors, he muy strike the enemy with his arwy; or when hoe is sarroinded in tus fort, he my 2 cancealed i6 « hole bored into the body of wu idol
 
-ting sacramental food and setting up an altar; or he a aon ‘im a secret hole in a wall, oy in a hole made in the y of an idol inan underground chamber ; and when he is forgotten, he may get out of his concealment through a tunnel; and, entering inte the palace, slay his enemy while sleeping, or loosening the fastenings af a machine (yanfra), Seah werent: enemy; or when his enemy te lying in achamber which is beemeared with poigonous and explosive 492 ea which is muidé of Ine, he: nisy set fire to ft.
+ting sacramental food and setting up an altar; or he a aon ‘im a secret hole in a wall, oy in a hole made in the y of an idol inan underground chamber ; and when he is forgotten, he may get out of his concealment through a tunnel; and, entering inte the palace, slay his enemy while sleeping, or loosening the fastenings af a machine (yanfra),
+Seah werent: enemy; or when his enemy te lying in achamber which is beemeared with poigonous and explosive 492 ea which is muidé of Ine, he: nisy set fire to ft.
 Fiery spies, hidden in an underground chaniber, or in 4 tunnel, cr inside a secret wall, muy slay the enemy when
 42
 
 474 RAUTILYAS
 
-the latter is catelessly amusing himself in a pleasure park or any other place of yecreation ; or spies under concealment, may poison him; or women under concealment may throw a snake, or poison, or fire or poisonous smoke over his per-‘gon when he is-asleep in a confined place; or spies, having aceces to the enemy's harem, may, when opp tunities occur, do to the enemy whatever is found possible on the océasion, ind then get ont unknown. On such occasions, oe ee make use of the signs indicative of the purpose of their society;
+the latter is catelessly amusing himself in a pleasure park or any other place of yecreation ; or spies under concealment, may poison him; or women under concealment may throw a snake, or poison, or fire or poisonous smoke over his per-
+‘gon when he is-asleep in a confined place; or spies, having aceces to the enemy's harem, may, when opp tunities occur, do to the enemy whatever is found possible on the océasion, ind then get ont unknown. On such occasions, oe ee make use of the signs indicative of the purpose of their society;
 
 "Having by means of trumpet sounds called together the sentinels at the gate as well as aged men and other spies statianed by othors, the enemy may completely carry out the rest of his work.
 
-[Thus ends Chapter V, “Capture of the Enemy by Means of Secret Contrivances or by Means of the Army; and Compe Victory,” in Book NII, “Concerning « Powerful Enemy," af the Arthaddstrn of Kantilya. ‘Kind of the hundred and fortieth chapter from the beginning.
+[Thus ends Chapter V, “Capture of the Enemy by
+Means of Secret Contrivances or by Means of the Army; and Compe Victory,” in Book NII, “Concerning «
+Powerful Enemy," af the Arthaddstrn of Kantilya. ‘Kind of the hundred and fortieth chapter from the beginning.
 
-With this ends the twelfth Book, “Concerning 4 Powerful Enemy,” of the ArthatAstra of Kanfilya.]
+With this ends the twelfth Book, “Concerning 4
+Powerful Enemy,” of the ArthatAstra of Kanfilya.]
 
 a
 
@@ -12936,10 +14172,13 @@ and pretend to be the
 
 BOOK AITL.
 
-STHATEGIU MEANS TO CAPTURE A FORTRESS,
+STHATEGIU MEANS TO CAPTURE A
+FORTRESS,
 
-OQHAPTER L Sowre THE SEEps of DissENstoON.
-\l?HEs the conqueror is desirous of seizing An enemy's vil-Bos acre should infase enthusinatic spirit umong hisown mon and frighten his enemy's people by giving publicity to his power of ormniscience and close asapciation with gods.
+OQHAPTER L
+Sowre THE SEEps of DissENstoON.
+\l?HEs the conqueror is desirous of seizing An enemy's vil-
+Bos acre should infase enthusinatic spirit umong hisown mon and frighten his enemy's people by giving publicity to his power of ormniscience and close asapciation with gods.
 Proclamation of hie omniscience is ns followa :—reject-
 
 jon of his chief officers when their eecret, domestic and
@@ -12956,25 +14195,33 @@ of his power to read omens and signs inyisible bo others
 when information about foreign atiairs |e just recarved
 through domestic pigeon which has brought a sealed
 
-Proclamation of his association with gods is as follawe — 393 Holding canversation with, and worshipping, the spies who pretend to be the gods of fire or ultar when through a tunnel they come to stand in the midut of fire, altar, orin the interior of # hollow image; holdmg conversation with, and worshipping, the spies whorise up from water "be the gods and goddesses of Nagas (snakes)
+Proclamation of his association with gods is as follawe —
+393 Holding canversation with, and worshipping, the spies who pretend to be the gods of fire or ultar when through a tunnel they come to stand in the midut of fire, altar, orin the interior of # hollow image; holdmg conversation with, and worshipping, the spies whorise up from water
+"be the gods and goddesses of Nagas (snakes)
 
 placing under water at night a mass of sea-foam sais with
 
 if : KAUTILYA'S
 
-burning oil, and exhibiting its the spontaneous outbreak of Gre, when it if burning in o line: sitting on a raft mwater, which ja secretly fastened by a rope ton rock; such tangi-
+burning oil, and exhibiting its the spontaneous outbreak of
+Gre, when it if burning in o line: sitting on a raft mwater, which ja secretly fastened by a rope ton rock; such tangi-
 
 cal performance in water ua is uanaily done.at might hry batils of tuweicians, usiny the sack of abdomen or womb of water
 
-animals ta bide the head:and the nose, wad applying to the nowy the oil, prepared from the entrails of red spotted deer and the exrim of the flesh of the cmb, crocodile, porpoie and otter: holding conversation, as though, with women (if Varn (the god of water), or of Niga (the snake-god) when they ure performing anygica) tricks in waiter; and sending out volumes of smoke fram the mouth on oecasions af
+animals ta bide the head:and the nose, wad applying to the nowy the oil, prepared from the entrails of red spotted deer and the exrim of the flesh of the cmb, crocodile, porpoie and otter: holding conversation, as though, with women (if
+Varn (the god of water), or of Niga (the snake-god) when they ure performing anygica) tricks in waiter; and sending out volumes of smoke fram the mouth on oecasions af
 
-anger, Astrologers, ‘sooth-eayers, horologists, story-tellers,
+anger,
+Astrologers, ‘sooth-eayers, horologists, story-tellers,
 
-(Payrdaika), as well as those who read the forebodings af overy moment, together with spies and their disuiples, imelusive of Hiose who have witnessed the wonderfnl perfarmances of the conqueror should give wide publicity to the power af the king to ussociate with gods through out his territary. Likewise in foreign countries, they should Kpread. the news of gods appearing before the conqueror anil of his having received from heaven wiipons nnd treasure, Those who are well versed in hurary and astrology and thw science ‘of omens shonld prodluit abroad that the conqnerdr 18 a suocesstnl export m explaining the ifivstions of dreams and in nnderstunding the language of beasts und birds. ‘They should not anly attribute the contrary to his ener, tmat also ahow to the enemy's people the shower of firebrand (aikd) with the noise of drama (from thé sky) on the day af the birth-star of the enemy,
+(Payrdaika), as well as those who read the forebodings af overy moment, together with spies and their disuiples, imelusive of Hiose who have witnessed the wonderfnl perfarmances of the conqueror should give wide publicity to the power af the king to ussociate with gods through out his territary. Likewise in foreign countries, they should Kpread. the news of gods appearing before the conqueror anil of his having received from heaven wiipons nnd treasure, Those who are well versed in hurary and astrology and thw science
+‘of omens shonld prodluit abroad that the conqnerdr 18 a suocesstnl export m explaining the ifivstions of dreams and in nnderstunding the language of beasts und birds. ‘They should not anly attribute the contrary to his ener, tmat also ahow to the enemy's people the shower of firebrand
+(aikd) with the noise of drama (from thé sky) on the day af the birth-star of the enemy,
 
 The conqueror’s chief messengers, pretending to be
 
-friendly towards the enemy, should highly speak of the CONGUGTOT F respoctin) treatment of visitors, of the strength af hie army, ond of the likelihood of impending destruction: of his enemy's men. They ehould also make it known bo the enenry that moder their muster, both ministers and soldinrs are equally safe end happy, and that their masker treats his servants with purental care in their weal or woe. ‘These end other magical trick, aingloyed by ancient kingy for potitical Freel soy aa rel intractes inte face ot Chanhya’s ais tate unt of the a i at # elt Bie a a
+friendly towards the enemy, should highly speak of the
+CONGUGTOT F respoctin) treatment of visitors, of the strength af hie army, ond of the likelihood of impending destruction: of his enemy's men. They ehould also make it known bo the enenry that moder their muster, both ministers and soldinrs are equally safe end happy, and that their masker treats his servants with purental care in their weal or woe. ‘These end other magical trick, aingloyed by ancient kingy for potitical Freel soy aa rel intractes inte face ot Chanhya’s ais tate unt of the a i at # elt Bie a a
 
 ARTHASASTRA ity
 
@@ -13033,7 +14280,8 @@ tion of his enemy's life in the image to be destroyed, he may le murdered in pn 
 
 Spies, under the guise of nierchants cate to sell horses, tnay invite the king to examine and purchirey any of the animals. While attentively examining the horses, he may be murdered in the tumult or trampled down by horses,
 
-_ Getting into an pltar at might im the vicinity of the upital city of the enemy and blowing through tubes or bmliow feeds the fire contained inn few pots, sonie flery ‘spies may shout aloud: “Wesre going to ent the flesh of the si or of hid ministers; let the worship of the gods go on." Spied, under the guise of sooth-sayers and horelogiste muy epread the neww whrodd. ‘Spies, disguised as Nagas (snake-gods). and with their body besmeared with burning ail (feydnalaia), may stand in
+_ Getting into an pltar at might im the vicinity of the upital city of the enemy and blowing through tubes or bmliow feeds the fire contained inn few pots, sonie flery
+‘spies may shout aloud: “Wesre going to ent the flesh of the si or of hid ministers; let the worship of the gods go on." Spied, under the guise of sooth-sayers and horelogiste muy epread the neww whrodd. ‘Spies, disguised as Nagas (snake-gods). and with their body besmeared with burning ail (feydnalaia), may stand in
 
 450 HAUTIDYA’S
 
@@ -13050,7 +14298,11 @@ In ordor-to delude other kings, the conqueror may himself tindertake the perform
 In view of averting the evil consequences of unnatural eccurrences, he (the cotqueror) mity collect money (from
 his Subjects), |
 
-Whon the enemy ia fond of slephants, spies may ‘delude bim with the sightiof a beaatifnl elephant reared by the officer in charge of elephant forests, When he desires to capture the elephant, he may be taken to a remote deso-Inte part of the forest, and killed or carried off a a prisoner.
+Whon the enemy ia fond of slephants, spies may
+‘delude bim with the sightiof a beaatifnl elephant reared by
+the officer in charge of elephant forests, When he desires
+to capture the elephant, he may be taken to a remote deso-
+Inte part of the forest, and killed or carried off a a prisoner.
 This explains the fute of kings addicted to hunting.
 
 ' Sem hapa: ¥, Bonk XIV)
@@ -13074,22 +14326,27 @@ or sitting Gn m Beat; |
 
 ‘And they may get out oe secretly as they came there with the pretence of witnessing the sights; thus, it is tht kings mod other persons are anticed to-come out and be capbored.
 
-[Thus ends Chapter II, “Entivement of Kings by Secret Contrivances,” in Book XTII, “Strategic means to Captures Fortress,” of the Arthaéisten of Kou ilya. End of
+[Thus ends Chapter II, “Entivement of Kings by
+Secret Contrivances,” in Book XTII, “Strategic means to
+Captures Fortress,” of the Arthaéisten of Kou ilya. End of
 {he hundred and forty-second chaptor from the beginning. |
 
 HAUTILYA’S
 
 CHAPTER ‘TI,
 
-The Work. or 5rms iN A BiiGE, THE conqueror my dismizs a confidential chief of corporation, "The chief may go over tothe enemy nea friend und offer to supply him with recruits and other help collected from the conqueror’s territery; Gr followed by o
+The Work. or 5rms iN A BiiGE,
+THE conqueror my dismizs a confidential chief of corporation, "The chief may go over tothe enemy nea friend und offer to supply him with recruits and other help collected from the conqueror’s territery; Gr followed by o
 
 Thiw explaind the work of ministers and wild chiefs undér the mission of the conqueror. ~ After making poace with the ehemy, the conqueror may dismiss his own confidential ministers, They muy request the enemy to reconcile them to their master, When the anemy sends messenger for this purpose, the conqueror muy rebuke him and aay: "Thy inaster attempts to sow the seeds of dissension between myself and my ministers; s9q 2 tion should not come here agiin’’ Then one 378 of ihe dismissed ministers may go over to the enemy, faking with him # band of spies, disaffected people, traitors, brave thieves, and wild bribes who make no distinction between & friend and a foe. Having secured the good graces Uf the enemy, the minister may propose to him the destruction of his officers, such as the boundary-guard, wild chief, and commander of his army, telling him: “These and other persons are in concert with your enemy.” Then these persons may be put to death under the unequivocal
 Urders of the enemy, |
 The compueror may tell bis enemy: A chief with  powerful army means to offend us,so let-os combine and put him
 
-“se you may take possession of his'treasury or terri-When the onemy agrees to the proposal. and comes a honoured bythe conqueror, lie may be slain in a tumult or in an open battle with the chief (in convert with the oonneror). Or having tmvited the enemy to be present ts 0 hick friend on the occasion of a pratended gift of territory, of the installation of the heir-wpparent, or the performance: of some expiatory rites, the conqueror may capture the enamy, Whoever withstands such mducements may be alain hy secret means. If the anemy refuses to meet oan man im. person, ‘then also attempts may be made to kill him by employing his enemy, Hf the enemy likes to march alone with his army, but not in company with the conueror, then he tay be hemmed in between two forom and deateayed. ll, trusting to none, he wants to tuarch alone in order ty capture o portion of the territory of an assuil-
+“se you may take possession of his'treasury or terri-
+When the onemy agrees to the proposal. and comes a honoured bythe conqueror, lie may be slain in a tumult or in an open battle with the chief (in convert with the oonneror). Or having tmvited the enemy to be present ts 0 hick friend on the occasion of a pratended gift of territory, of the installation of the heir-wpparent, or the performance: of some expiatory rites, the conqueror may capture the enamy, Whoever withstands such mducements may be alain hy secret means. If the anemy refuses to meet oan man im. person, ‘then also attempts may be made to kill him by employing his enemy, Hf the enemy likes to march alone with his army, but not in company with the conueror, then he tay be hemmed in between two forom and deateayed. ll, trusting to none, he wants to tuarch alone in order ty capture o portion of the territory of an assuil-
 able enemy, then he may be slain by employing | one of his
-enemies or any other person. provided with ull necessary ‘help, When he goes to his subdued meny for the purpose af collecting an srmy, hin capital mey be captured. Or he nay be waked to take possession of the lorritory of another enemy or a Friend of the conqueror; and whan he goes to weize the tertitory, the conqueror may aik his (the conqueror’s) friend to offend lity (the wonqueror), , ind then inable the friend to catch hold of the enemy. "Thess and other contrivances lead to the same end.
+enemies or any other person. provided with ull necessary
+‘help, When he goes to his subdued meny for the purpose af collecting an srmy, hin capital mey be captured. Or he nay be waked to take possession of the lorritory of another enemy or a Friend of the conqueror; and whan he goes to weize the tertitory, the conqueror may aik his (the conqueror’s) friend to offend lity (the wonqueror), , ind then inable the friend to catch hold of the enemy. "Thess and other contrivances lead to the same end.
 
 When the enemy ia Hesitats Of taking possession of the territory of the conqueror’s friend, then the conquerer iy, under the pretence of compliance, supply the unemy with army. Then having entered into a secreb concert with the friend, the pOnUesoe may pretend to be under troubles and allow himeelf to be attacked by the. enemy cnubined with the neglected friend. Then, hetumed from two sides, the enemy may le iilled or captured ulive to distribute his territory among the conqueror and his friend.
 
@@ -13116,9 +14373,11 @@ Then in the ensuing tumult, they may surrender the fortwate and the towers of th
 
 Cr taking advantage of peace and fmendahip with the enémy, army and weapons niny I~ collected timude the enemy's fort by spied disguised as merchants, carvan, processions leading 4 bride, merchants gelling horses, pedlurs triding in miscellanvsoua articles, purchasers or sellers of grains, iid as aeceticd, These and others are the spine aiming om the life ofa king.
 
-The same spied, together with those described \in “Removal of thorns’ may, by employing thieves, destroy the oak of the enemy's cattle or merchandise in the vicinity of wild tracts: ‘They may poison, with the juice of thy madana plant, the food-stutfa and heverage kept, os previdluly arranged, ina definite place for the enemy's eowherda, and go out unknown, When the cowhords ahow guna of intoxication im conseqnence of; their eating. the uhove food-stuffs, spies, disguised as cowherds, merchants, ani thieves, may fall apon the enemy's cowherds, and carry off the cattle.
+The same spied, together with those described \in
+“Removal of thorns’ may, by employing thieves, destroy the oak of the enemy's cattle or merchandise in the vicinity of wild tracts: ‘They may poison, with the juice of thy madana plant, the food-stutfa and heverage kept, os previdluly arranged, ina definite place for the enemy's eowherda, and go out unknown, When the cowhords ahow guna of intoxication im conseqnence of; their eating. the uhove food-stuffs, spies, disguised as cowherds, merchants, ani thieves, may fall apon the enemy's cowherds, and carry off the cattle.
 
-Spies disguised as ascetics with shaved hoad or braided hair and pretending to be the woralippers of fod, Sankurshana, may mis their sacrificial beverage with the juice of the wmadana@ plant (and give it to the cowherds), and carry off the cattle,
+Spies disguised as ascetics with shaved hoad or braided hair and pretending to be the woralippers of fod,
+Sankurshana, may mis their sacrificial beverage with the juice of the wmadana@ plant (and give it to the cowherds), and carry off the cattle,
 
 _ A spy, under the guise of & vintner, may, on the oocasion of procession of gods, funeral rites, festivals, und other coneregations of people, go to sell liquor sod present the cowherds with some liquor mixed with the aioe of the madane plant, ‘Then others may fall upon the intoxicated
 cowhords (and carry off the cattle), |
@@ -13129,12 +14388,15 @@ cowhords (and carry off the cattle), |
 
 454 KAUTIYA'S
 
-who, leaving that work, set themselves to destroy the ['Thns ends Chapter IT], “The Work of Spica in a Siege," in Book XITL, “The Strategic Means to Capture a Fortress,” of the ArthatAstra of Kautilya, End of the
+who, leaving that work, set themselves to destroy the
+['Thns ends Chapter IT], “The Work of Spica in a
+Siege," in Book XITL, “The Strategic Means to Capture a Fortress,” of the ArthatAstra of Kautilya, End of the
 hundred and forty-third chapter from the beginning. |
 
 Ter OPEnATION OF A SIEGE.
 
-Repcorron (of the enemy) must precede asiege. The territory that hos been conquered should be kept so peacefully that it might sleep without any fear, When it is in rebellion, itis to be pacified by bestowing rewards and remitting taxes, ntless the conqueror means to quit it. Or he may select his battle fielile ing remote part af the enemy's territory, far fram the populous centres; for, in the opinion of Kantilya, no territory deserves the name of a kingdom) or country unless it ia full af people. When a people resist the attempt of the conqueror, then he may ‘destroy their stores, crops, and granaries, and trade.
+Repcorron (of the enemy) must precede asiege. The territory that hos been conquered should be kept so peacefully that it might sleep without any fear,
+When it is in rebellion, itis to be pacified by bestowing rewards and remitting taxes, ntless the conqueror means to quit it. Or he may select his battle fielile ing remote part af the enemy's territory, far fram the populous centres; for, in the opinion of Kantilya, no territory deserves the name of a kingdom) or country unless it ia full af people. When a people resist the attempt of the conqueror, then he may ‘destroy their stores, crops, and granaries, and trade.
 
 *By the destruction of trade, agricultural produce, and standing crops, by causing the people to run away, and by slaying their lenders in #ecret, the country will be denuded
 of its people. |
@@ -13156,17 +14418,21 @@ the camp is situated at a distance from the fort
 
 and is provided with an elevated post for archers and their fags, then the enomy'sforl may be seton fire. Spies, living as watchmen of the fort, may tie inflammable powder to the tuils of mongooses, monkeys, cats and doge and lot them go over the thatecRed roofs: of the houses. A splinter of fire kept in the body of a dried fish may he cansed to be. earriod off by a monkey, or a crow, or any other bird (to the thatched roofs of the honses).
 
-Small balls prepared {rom the mixture of sarada (Pinus Longifolin), devaddru (dvodir), pifiirina. (stinking grass), guggulu (Bdelliom), srivesitaka (turpentine), the juice of sarja(Vatiea Rabusta), and /dksha (ac) combined with dungs of an ass, camel, sheep, and gost are inflammable (agnidharanali, 7.¢,, such as keep fre.)
+Small balls prepared {rom the mixture of sarada (Pinus
+Longifolin), devaddru (dvodir), pifiirina. (stinking grass), guggulu (Bdelliom), srivesitaka (turpentine), the juice of sarja(Vatiea Rabusta), and /dksha (ac) combined with dungs of an ass, camel, sheep, and gost are inflammable (agnidharanali, 7.¢,, such as keep fre.)
 
-The mixture of the powder of priyala (Chironjia Sapida), the charcoal of avaiguya (panyza, serratula, anthelmintica), madhichchhishta (wax), and the dung of a horse, ass, camel, and cow ig an inflammable powder ta he hurled against the enemy.
+The mixture of the powder of priyala (Chironjia
+Sapida), the charcoal of avaiguya (panyza, serratula, anthelmintica), madhichchhishta (wax), and the dung of a horse, ass, camel, and cow ig an inflammable powder ta he hurled against the enemy.
 
 The powder of all the metals (sarva/oha) as red aa fire, or the mixture af the powder of AumbAi (gmelia arberea, sisa (lead), frapu (zinc), mixed with the charcoal powder of the flowers af pdribhadraka (deodar), paldsa (butea frondusa), and heir, and with oil, wax, and turpentine, is also an inflammable powder.
 
 488 KAUTILYA'S
 
-A stick of rigedsayhdti painted with the above mixture ‘and wound round with a hark made of hemp, sinc, and lead, isu ftrre-errow (to be hurled against the enemy}.
+A stick of rigedsayhdti painted with the above mixture
+‘and wound round with a hark made of hemp, sinc, and lead, isu ftrre-errow (to be hurled against the enemy}.
 
-When a fort can be captured by other means, to’ at tempt should he made to set fire to: it: for fire carmot be tristed: it not only offends gode, but also destroys the people, grains, cattle, gold, raw imaterials and the: like, Also the acquisition of a fort with tte property all destroyed, is a source of further loss, Such ja the napect of a singe.
+When a fort can be captured by other means, to’ at tempt should he made to set fire to: it: for fire carmot be tristed: it not only offends gode, but also destroys the people, grains, cattle, gold, raw imaterials and the: like,
+Also the acquisition of a fort with tte property all destroyed, is a source of further loss, Such ja the napect of a singe.
 
 When the comyueror thinks: "1 any well provided with all neveesary meank and with workmen whoreda my eneniy
 
@@ -13193,7 +14459,8 @@ force and the pretending friend's force) and Jelled or captured alive to distrib
 
 This explatns the treatment of 4 conquered enemy or wild chief.
 
-Hither a conquered enemy or the chief of a wild tribe (in conspiracy with the conqueror) may inform the besieged ;
+Hither a conquered enemy or the chief of a wild tribe
+(in conspiracy with the conqueror) may inform the besieged ;
 “With the intention of eseaping fron disease, or from the attack in his weak point by his enemy in the rear, or from a rebellion in his army, the conqueror seems to be thinking of woing elsewhere, abandoning the siege.” When the cnemy ii made to believe this, the conqueror may set fire to his camp and retire, Then the enomy coming out mny
 
 Or haying collected merchandise mixed with poison,
@@ -13254,7 +14521,8 @@ may be of two lands: in wild tracts or in eingle villages and the like.
 
 The territory which he acquires may be of three kinds - that which is newly acquired, that which i recovered (from an weurper) and that which ia inherited.
 
-Having acquired n new territory, he should cover the chemty's vices with his own virtues, and the Anemy's virtues by doubling his own virtues, by strict observance of hia own duties, by attending to his works, by bestowing rewards, by remitting taxes, by giving gifts, and by bestowing honours, He should follow the friends ani Jendors of the people. He should give rewards, as promisel, to those who deserted the
+Having acquired n new territory, he should cover the chemty's vices with his own virtues, and the Anemy's virtues by doubling his own virtues, by strict observance of hia own duties, by attending to his works, by bestowing rewards, by remitting taxes, by giving gifts, and by bestowing honours,
+He should follow the friends ani Jendors of the people. He should give rewards, as promisel, to those who deserted the
 
 4o7 “ueny for his cause; he should also offer rewards
 
@@ -13269,7 +14537,9 @@ Janguage, and’ customs as thoge of the people. He should follow the peopl in t
 
 ith the high esteem and favour, with which they are
 
-treated by the tonqueror, who finde his own prosperity im theirs, He should please them by givitie yifts, remitting taxes, und providing for their seourtty. Me should al Wikys fiold religious fe in high esteem. ‘Learned men, orators, charitable and brave percsotts whould be favoured: with : pitts of land and money and with remasion of taxes; He should release all the prisoners, and ufford help to. miserable, helpless, and diseasnill persons: He shonld prohibit the slaughter of animale for half a month during the period af ChAtnrnidava (from July to September), for four nights during the full moon, and for a night on the day of the birth-star of the conqueror or of the tational star. He should also prohibit the elanghter of females and young ones (yonibdlavadham) ae well as castration. Having abolished those customs or transactions which be wight consider either aainjunious the growth of his revenue and army or as torighteous, he should establish righteous tins. actions. He ubould compel born thieves as well as the Miechrohhas to change their habitations often and rekide in many places, Such of his chief officerain charge of the forts, country parts, and the wrmy, and ministers and priests ad are found to have been in conspiracy with the enemy should:aleo be compelled to have their habitations in different places on: the borders of the enemy's country. Such of bis mon as are capable to hurt him, but are convinced of their own fall with that of their muster, should be pacified by secret remonstrance, Such renegades of hie own country: a8 ane captured along with the efiemy should be made to reside in roniote corners. Whoever of the enemy's family 15 capable to wrest the conquered territory and ia taking halter in a wild tract on the border, often harassing the conqueror, should be provided with a sterile portion of territory or. with a fourth part of a fertile tmet on the condition of supplymg to the catqueror a fixed amcdunt of money und a fixed number of troops, in raising which he
+treated by the tonqueror, who finde his own prosperity im theirs, He should please them by givitie yifts, remitting taxes, und providing for their seourtty. Me should al Wikys fiold religious fe in high esteem. ‘Learned men, orators, charitable and brave percsotts whould be favoured: with : pitts of land and money and with remasion of taxes; He should release all the prisoners, and ufford help to. miserable, helpless, and diseasnill persons: He shonld prohibit the slaughter of animale for half a month during the period af
+ChAtnrnidava (from July to September), for four nights during the full moon, and for a night on the day of the birth-star of the conqueror or of the tational star. He should also prohibit the elanghter of females and young ones (yonibdlavadham) ae well as castration. Having abolished those customs or transactions which be wight consider either aainjunious the growth of his revenue and army or as torighteous, he should establish righteous tins. actions. He ubould compel born thieves as well as the
+Miechrohhas to change their habitations often and rekide in many places, Such of his chief officerain charge of the forts, country parts, and the wrmy, and ministers and priests ad are found to have been in conspiracy with the enemy should:aleo be compelled to have their habitations in different places on: the borders of the enemy's country. Such of bis mon as are capable to hurt him, but are convinced of their own fall with that of their muster, should be pacified by secret remonstrance, Such renegades of hie own country: a8 ane captured along with the efiemy should be made to reside in roniote corners. Whoever of the enemy's family 15 capable to wrest the conquered territory and ia taking halter in a wild tract on the border, often harassing the conqueror, should be provided with a sterile portion of territory or. with a fourth part of a fertile tmet on the condition of supplymg to the catqueror a fixed amcdunt of money und a fixed number of troops, in raising which he
 
 ARTHABASTRA 404
 
@@ -13282,7 +14552,8 @@ With regmed to the inherited territaty, le should cover the vices of his father,
 * He should initiate the observance of all thoee cuabeins,
 which, though. mghteous and practised by others, are not observed j in ie own.couniry, und give no room for the praction of whatever is uurighteons, though ebserved by athiats.
 
-PVhus enils Chapter V, "Restoration of Peace in: a Conquered Country,” in Book XIIT, “ Strategic Means to
+PVhus enils Chapter V, "Restoration of Peace in: a
+Conquered Country,” in Book XIIT, “ Strategic Means to
 
 i Portress,” of the Arihesistrs of Kaulilya, Bod of the hundred and forty-fifth chapter from the boginning,
 
@@ -13292,11 +14563,16 @@ BOOK XIV.
 
 SECRET MEANS,
 
-CHAPTER 1, Means to Injore ax Exeuy,
+CHAPTER 1,
+Means to Injore ax Exeuy,
 
 ibs order to protect the institution of the four castes, such measures aa are treated of in secret science shall be ap against the wicked, Through the instrumentality of auch men or women of Mlccholha class as can put on disguises approprinte to differant countries, trts, or _ con put on the appearance of « hump-backec ahort-sized pérson, or of a dumb, deal, idiot, ‘or ‘blind persan, Kdlakita and other manifold powons shonld he administered in the diet and other physical anjoymants of the wicked. Spies lying in wait or living a5 mmates (im the-same house) may make use of weapons on occasions of royal sports or. musical nnd other entertainments. Spies under the disguise of night -walkers (rilfrichdrt) or of firekeepers (agnijiv) may set fire (to the houses of the wicked),
 
-The powder (prepared from the carcass) of animula auch ns chitra (2), Lheka (frog), baundingaka (\, krikaya (perdiz sylvatifa), panchakushthe (?), and satapade (cenbipede); or of aaiiavills oak aa ushclitinga (crab), kambali 0), Krikalidea (iznrd) with the powdor of the bark of datakanda (Phyalia Flerucea) ; or of animils such ns grihagautika fo. amall house-lizard), andhahika (a blind snake), krakanthake (a kind of partridge), pitikitia to stinking insect), and
+The powder (prepared from the carcass) of animula auch ns chitra (2), Lheka (frog), baundingaka (\, krikaya
+(perdiz sylvatifa), panchakushthe (?), and satapade (cenbipede); or of aaiiavills oak aa ushclitinga (crab), kambali 0),
+Krikalidea (iznrd) with the powdor of the bark of datakanda
+(Phyalia Flerucea) ; or of animils such ns grihagautika fo. amall house-lizard), andhahika (a blind snake), krakanthake
+(a kind of partridge), pitikitia to stinking insect), and
 gomdrika (7 | sanibinad with the juice of bhalldtatea
 
 4 KAUTILYA
@@ -13307,23 +14583,29 @@ gomdrika (7 | sanibinad with the juice of bhalldtatea
 bang at ihe a insects misy be heuted with u black anake and prigangh (panic seed) and yeduced to powder.
 This mixture, when barnt, causes instantaneous death,
 
-The powder prepared from tho: roots: of dhamaryana (luga footuda) and ydtudhing () mixed with the powder of the flower af bhalidtaka (Semecarpus Anacardinm) catises, when udministered, death in the course of half a month.
+The powder prepared from tho: roots: of dhamaryana
+(luga footuda) and ydtudhing () mixed with the powder of the flower af bhalidtaka (Semecarpus Anacardinm) catises, when udministered, death in the course of half a month.
 The root of vydghdta (casia fistula) reduced to. powder with the flower of bhalldtaka (Semecarpus daacardinw) tmixed with the essence of an insect (Fifa) causes, when
 - gdininistered, death in the course of a month.
 
 As much asa kald (16th of « bola) to men; twice m5 - much to tonles and horses; und four times a6 ouch to elophants:and camels.
 
-The smoke caused by burning the powder of éatukardewea (7), uchchitinga (crab), Aaravirn (verinm odorum), kajufumdé (u kind of bitter pourd), and fish together. with the chaff of the prune of madana (7) and Kodrava (pas scrmliculetion), or with the chaff of the seeds of Aastikarna (castor oil tree) und. palita (butea frondosa) destroys animal life 24 fnrus It is carried off by the wind.
+The smoke caused by burning the powder of éatukardewea (7), uchchitinga (crab), Aaravirn (verinm odorum), kajufumdé (u kind of bitter pourd), and fish together. with the chaff of the prune of madana (7) and Kodrava (pas scrmliculetion), or with the chaff of the seeds of Aastikarna
+(castor oil tree) und. palita (butea frondosa) destroys animal life 24 fnrus It is carried off by the wind.
 
-The smoke canes] by burning the powder of piltikita (i stinking insect), fidh, afwtumdi (a kind uf bitter gourd), the bark of Safakardume (?}, and indvagoya (the insect finchineal), or the powder of patikita, Kahudrdrdla (the resin af the plant, wivrea vobustal, und Aemawiddri (7) mixed with the powder of the hoof and horn of m gout eatses blind=— ness.
+The smoke canes] by burning the powder of piltikita
+(i stinking insect), fidh, afwtumdi (a kind uf bitter gourd), the bark of Safakardume (?}, and indvagoya (the insect finchineal), or the powder of patikita, Kahudrdrdla (the resin af the plant, wivrea vobustal, und Aemawiddri (7) mixed with the powder of the hoof and horn of m gout eatses blind=— ness.
 
-The smoke comsed by burning the leaves of pitikaranta (epvci inned erect bonducelia), yellow arsenic, realgar, the sveds af guna (obras precatoriua), the chaff of the seeds of red cottan, daphoja (a plant, careya arborea), Kiicha (palt?), aml the dung and urine of a vow eauses blindness.
+The smoke comsed by burning the leaves of pitikaranta
+(epvci inned erect bonducelia), yellow arsenic, realgar, the sveds af guna (obras precatoriua), the chaff of the seeds of red cottan, daphoja (a plant, careya arborea), Kiicha (palt?), aml the dung and urine of a vow eauses blindness.
 
 The smoke cause! by burning the akin of a snake, the dony of a cow nnd & horse, and the head of a blind snake causes blindness.
 
 ANTHASASTRA 497
 
-The smoke cansed by harning the powder made of the mixtire of the dung and urine of pigeons, frogs, flesh-eating animals, elaphunts, mea, and bere, the chaff and powder of barley mixed with Kcdsisa (green sulphite of wie i rice, the seeds of cotton, Away (Mer ium antidyscuterioum), and knidtahi (luffa pentandra), cow's urine, the root of bhdiudle (kyirovotyle asiaticn), the powder of uimba (nimba meria), Sigra (hyperanthera morunga), phayirjaka (a kind of tulas plant!, kshilepiluka (ripe coreya arborea), and bhdaga (a common intoxicating drug), the skin of a snake anil fish, and the powder of the nails and tusk of an clepbunt, all mixed with the chaff of madonna tind kudrord play serobicuiatum), or with the chuff of the sesits of Jeastikerraee (castor off tree) and putisa (butea frondoxa) cases Instasitancons death wherever the smoke ie carried off by the wind.
+The smoke cansed by harning the powder made of the mixtire of the dung and urine of pigeons, frogs, flesh-eating animals, elaphunts, mea, and bere, the chaff and powder of barley mixed with Kcdsisa (green sulphite of wie i rice, the seeds of cotton, Away (Mer ium antidyscuterioum), and knidtahi (luffa pentandra), cow's urine, the root of bhdiudle
+(kyirovotyle asiaticn), the powder of uimba (nimba meria),
+Sigra (hyperanthera morunga), phayirjaka (a kind of tulas plant!, kshilepiluka (ripe coreya arborea), and bhdaga (a common intoxicating drug), the skin of a snake anil fish, and the powder of the nails and tusk of an clepbunt, all mixed with the chaff of madonna tind kudrord play serobicuiatum), or with the chuff of the sesits of Jeastikerraee (castor off tree) and putisa (butea frondoxa) cases Instasitancons death wherever the smoke ie carried off by the wind.
 
 When man whi) hus kept his eves secure with the apipli-510 citione! ointinent and medicinal water burns, (et the ~ bpeusion of the commencement uf a battle and the assailiny of forts, the roots of kali ((ragia invulucratial, Wumbthec (coafun), nuda (a kind of reed) and eafdeayé (operagua racemowis}, or the powder of (the skin of u snake, tho tail of w per. - cock, eee (uw kind of partridge), and punchakushtha o), together with. the chaff ae provionsly deseribed or with wet or dry chaff ‘ihe smoke caused thereby destroys the eyes of all animals.
 
@@ -13354,7 +14636,8 @@ and kodrave (paspalam scrobiculatum) destroys the tongue.
 
 The mixture of the powder of wdtriedhaka (7), palika
 
-(leech), the tail ofa peacock, the eyes of a frog, and pilukd (careya arborea) causes the disease known as mishiichiha,
+(leech), the tail ofa peacock, the eyes of a frog, and pilukd
+(careya arborea) causes the disease known as mishiichiha,
 
 The mixture of panchakushtha (7, haundinyaka (?),
 
@@ -13373,7 +14656,8 @@ in the case of animals, by the process of making powders; or m:-all cases by the
 
 Whoever is pierced by the arrow prepared from the graina of fdimalé (tombac heptaphylinm) and widdri (liquorice) reduced to powder and mixed with the powder of mileowiandhhea (o kind of polson) and. ameared over with the bhwod of chuchuulard (makk-rat) bites some ten other persons who in thar turn bite others.
 
-The mixture prepared from tho flowers of bhalldtaka (somecurpus anccardinm), ydtidhdna (2), dhdmargues (achyrithes aspera), and bdiea (sal tree) mixed with the powder of eld (liege cardamom), kakghi (red alvminous earth), guggule (bdelliam), and Adidkala (« kind of joisen) weener. with the blood.of a goal and aaan causes biting
+The mixture prepared from tho flowers of bhalldtaka
+(somecurpus anccardinm), ydtidhdna (2), dhdmargues (achyrithes aspera), and bdiea (sal tree) mixed with the powder of eld (liege cardamom), kakghi (red alvminous earth), guggule (bdelliam), and Adidkala (« kind of joisen) weener. with the blood.of a goal and aaan causes biting
 
 When half a dharana of this mixture. together with flour and oil-cakes is thrown into water of a reservoir measuring # hundred bows in length, it vitiates the whole mass of water; all the fish swallowing or touching this
 
@@ -13399,20 +14683,25 @@ ain) xAriteya's
 
 Salutation to Aditi, salutation to Annoati, salutation to Sarnuveti and salotation to the Sun; vblation to Agni, oblation to som, ablation ii the eurth, and wblution t6 the atiocsphore,
 
-(Thus ends Chapter T, “Means to Injure an Enemy,” in Book XIV, “Seeret Means," of the Arthadatra of Kautilyn End of Gre hondred and forty-sixth ohupter
+(Thus ends Chapter T, “Means to Injure an Enemy,” in Book XIV, “Seeret Means," of the Arthadatra of
+Kautilyn End of Gre hondred and forty-sixth ohupter
 from: the beginning: |
 
 OHAPTELR I.
-Wospinrrn axp DaLosiven Coxtnivances, A pode of the powder uf dirisha (mimosa crise), udumbara (glinerous fig-tree), and dams (acueia suma) mixed with clarified butter, rondura fasting possible for half is month ; the eeim prepared from the mixtare of the rool ol kaderwka (n kind of witter-creeper), uipala (costus), and
+Wospinrrn axp DaLosiven Coxtnivances,
+A pode of the powder uf dirisha (mimosa crise), udumbara (glinerous fig-tree), and dams (acueia suma) mixed with clarified butter, rondura fasting possible for half is month ; the eeim prepared from the mixtare of the rool ol kaderwka (n kind of witter-creeper), uipala (costus), and
 
 snyar-oane tuixed with $i (water-lily), hirva (grass), milk; and charted butter enables a mun to fast for a montis.
 
-The powder of mdsha Sera cat the radiatus), yavo (harely\, Rudutflia (ho the root of darbhn (aimerifictial rasa) snixed wit with milk and clirified butter: the milk of valli (m kind of erveper) and clarified butter dorivad from it nnd mixed im equal proportions and combined with the paste propared from the root of adia (shorea robusta) and pridyiparns thedysaram lagopodiones), when drunk: with milk: or a dose of milk-mixed with clarified butter
+The powder of mdsha Sera cat the radiatus), yavo
+(harely\, Rudutflia (ho the root of darbhn
+(aimerifictial rasa) snixed wit with milk and clirified butter: the milk of valli (m kind of erveper) and clarified butter dorivad from it nnd mixed im equal proportions and combined with the paste propared from the root of adia (shorea robusta) and pridyiparns thedysaram lagopodiones), when drunk: with milk: or a dose of milk-mixed with clarified butter
 wud AOE nar Botti | sigs frou the above sub-
 
 ARTHASASTHA 501
 
-The oil prepared from miuntard aeeda previniely for boven nights in the urine a a white goat will, wher ao (externally) after keeping the oil inside a lavge bitter peurd for a month and o half, alter the colour of both bipe} and quaedruped animals.
+The oil prepared from miuntard aeeda previniely for boven nights in the urine a a white goat will, wher ao
+(externally) after keeping the oil inside a lavge bitter peurd for a month and o half, alter the colour of both bipe} and quaedruped animals.
 
 The oil extmeted from white mnetand seeds mixed with
 
@@ -13424,9 +14713,11 @@ nights on a dled of butter, milk and barley, cate alteration, in wolinur,
 
 The oil pre prauriedd from immtird seeds sthich Jose Jaeseery previously kept in the urme und Muu dun of any of the two unimala, a white woatand w white donkey, cunaes (when applied) aoch white colonr as that of the fibre of arka plant or the down of w (white) bird.
 
-The wixtare of the dung of 4 white ook and ayagarm (hon-constricter) cones white oul
+The wixtare of the dung of 4 white ook and ayagarm
+(hon-constricter) cones white oul
 
-The pastry ay aa Aone veods kept lor Te ae ae of a wiibs eid sated with butier
+The pastry ay aa Aone veods kept lor
+Te ae ae of a wiibs eid sated with butier
 
 milk, the milk of arka pianp, salt, and grainw (ohdin a), cotnes, Whee applied for w fortnight, white salour, ~
 
@@ -13462,7 +14753,8 @@ Sulphuret of arsenic and red arsenic mixed with the oil aig Cxtracted from éafr
 
 The powder of kiwdyota (fire-fly) mixed with the oil of mustard seeds omits light at mght.
 
-The powder of kAadyota (fire-fly) and gandipada (earth-worm) or the powder of ocean animals mixed with the powder of bhringa (malubathrum), kapdla (a pot-herb),
+The powder of kAadyota (fire-fly) and gandipada
+(earth-worm) or the powder of ocean animals mixed with the powder of bhringa (malubathrum), kapdla (a pot-herb),
 and Ahadira (nimosa ¢atechu), ind karnikdra |pentapetes
 acerifolia), coaubined with te oil of dakuna (a biril) and kanka (vulture), is fejenachiirne (ignition powder).
 
@@ -13486,11 +14778,13 @@ When the body of «a toun is smeared over with sesamum oil mixed with equal quan
 
 The body of a man, which ia rubbed ovor with the powder of the root of bamboo (venw) and ¢aindla (aquatic plant), and is-smeared over with the serum of the flesh of a frog, burns with fire.
 
-Whoever has anointed his leza with the oj] extracted from the puste prepared fram the roots of pdribhadraka (erythrina indica), pratibala (?), cunjula (a kind of ratan or tree), vajra (andropogun muricatum or euphorbia), and kadali (banana), mixed with the serum of the flesh of o frog, ean walk over fire (without hurt).
+Whoever has anointed his leza with the oj] extracted from the puste prepared fram the roots of pdribhadraka
+(erythrina indica), pratibala (?), cunjula (a kind of ratan or tree), vajra (andropogun muricatum or euphorbia), and kadali (banana), mixed with the serum of the flesh of o frog, ean walk over fire (without hurt).
 
 *Oi}} should be extracted from the paste prepared from the roots of pratibala, vanjula and pdribhadraka, all vrowin E near water, the paste being mixed with the serum of the flesh of « frog.
 
-"Having anointed one's legs with this oil, one can walk over a white-hot mass of fire ss though ono bed of TORE.
+"Having anointed one's legs with this oil, one can walk over a white-hot mass of fire ss though ono bed of
+TORE.
 
 When birds such os » hamsa (goose), Rrawnicha (heron),
 
@@ -13510,10 +14804,15 @@ a _  KAUIINYA’s
 
 with fire inserted within the mass of the ball and wound round with threads and cotton’ (pickni, volumes of smoke and fire can be: breathed out. ; When the oil extracted from the fenits.of Auda (siews religinsa) and dmre (mango) is poured over the fire, it burns
 ever in the storm. | 7
-Sea-foam wetted with oil and ignited keeps burning when floating on water. - ) ‘The fire genersted by churning the bone of 4 monkey by means of a bamboo stick af white and hlnck colour (halmdshaveyu) burns in water instead of being quenched.
-There will burn no other fire where the fire generated by churning, by means of a bamboo stick of white and black colour, the left side rib-bone of a man killed by a weapon ar put to the gallows; of the fire generated by churning the bone of a man or woman hy means Of the bone of another "man is cirenmambulated thrice from right to left. ' When the paste prepared from the animals euch ts chnehundart (twoek-rat), Ahaayerita (7) and sAdrakite (?), with the urine of » horse 1s ajiplied to the climins with which the legs of a man are bound, they will be broken to pieces, The suncstone (ayaskdnta) or wny other stone (will brenk to pieces) when wetted with the serum of the feah of the animuls kulinda @), dardura (?), and kidrahita (?)
+Sea-foam wetted with oil and ignited keeps burning when floating on water. - )
+‘The fire genersted by churning the bone of 4 monkey by means of a bamboo stick af white and hlnck colour
+(halmdshaveyu) burns in water instead of being quenched.
+There will burn no other fire where the fire generated by churning, by means of a bamboo stick of white and black colour, the left side rib-bone of a man killed by a weapon ar put to the gallows; of the fire generated by churning the bone of a man or woman hy means Of the bone of another
+"man is cirenmambulated thrice from right to left. ' When the paste prepared from the animals euch ts chnehundart (twoek-rat), Ahaayerita (7) and sAdrakite (?), with the urine of » horse 1s ajiplied to the climins with which the legs of a man are bound, they will be broken to pieces,
+The suncstone (ayaskdnta) or wny other stone (will brenk to pieces) when wetted with the serum of the feah of the animuls kulinda @), dardura (?), and kidrahita (?)
 
-The paste prepared from the powder of the rib-hone of vdyake (?), a donkey, kanke (a kid of vulture), and bids ue @ bird), mixed with the juice of water-tily, ee ~ to the legs of bipeds and quadrupeds (while making a When «man makes a joumey, weurme the shoes made of the akin of a camel, smeared over with the serum of the flesh of an owl and a vultere and covered over with the leaves of the banyas tree, hé can walk fifty yojanaa withoat any fatigue.
+The paste prepared from the powder of the rib-hone of vdyake (?), a donkey, kanke (a kid of vulture), and bids ue @ bird), mixed with the juice of water-tily, ee ~ to the legs of bipeds and quadrupeds (while making a
+When «man makes a joumey, weurme the shoes made of the akin of a camel, smeared over with the serum of the flesh of an owl and a vultere and covered over with the leaves of the banyas tree, hé can walk fifty yojanaa withoat any fatigue.
 
 (When the sliovs are ameared over with) the ith, marrow or sperm of the hirds, #yena, kanka, kaka, gridhra, hamed, krauncha, and wtehiralia, (the traveller wearing them) can walk i hundred yojanas (without any fatigue. Z
 
@@ -13527,17 +14826,22 @@ casting dead children in cremation grounds, ja applied to render a journey of a 
 
 *Terror should he caused to the enemy by exhibiting these and other wonderful and delusive performances: while anger causing terror is common to all, terrifieation by anch wonders 1s held as a means to consolidate pence.
 
-[Thus ends Chapter 1, “Wonderful and Dulusive Contrivances,” in ook ATV, “Secret Means," of the Arthasistra Of Kautilya. End of the hondred and forty-seventh
+[Thus ends Chapter 1, “Wonderful and Dulusive
+Contrivances,” in ook ATV, “Secret Means," of the Arthasistra Of Kautilya. End of the hondred and forty-seventh
 chapter fron) the beginning, | |
 
 CHAPTER TH.
 
-‘Ye Appiteatioy oy Manicines axp Maxtnas, “ Havisa polled out both the tight and the left eye-balle of 4 cat, camel, wolf, boar, porenpine, edgitle (7), napire (>), crow anil owl, Or of any one, two, or three, or many of such ‘animals ia room at nights, one should reduce them to two kinds of powder, Whoever anoints hia own right eye with the powder of the loft oye-ball, and his left eye with the powder of the right eve-lnll can clearly see things even in
+‘Ye Appiteatioy oy Manicines axp Maxtnas, “
+Havisa polled out both the tight and the left eye-balle of 4 cat, camel, wolf, boar, porenpine, edgitle (7), napire (>), crow anil owl, Or of any one, two, or three, or many of such
+‘animals ia room at nights, one should reduce them to two kinds of powder, Whoever anoints hia own right eye with the powder of the loft oye-ball, and his left eye with the powder of the right eve-lnll can clearly see things even in
 piteh dark of myht. |
 
-"One is the eye of boar; another is that ofa Ahadyota (fire-fly), of & crow, or a mink bird. Having anointed one’s 4h Ngee with the nhove, one can clomrly see things at nigcht.
+"One is the eye of boar; another is that ofa Ahadyota
+(fire-fly), of & crow, or a mink bird. Having anointed one’s 4h Ngee with the nhove, one can clomrly see things at nigcht.
 
-_. Having fasted for three nights, one should, on the day of the star, Pushya, cateh hold of the skull of a man who has been killod with a weapon or pot to the gallows Having filled the skull with soil and barley seeds; one should on the garland formed of the sproute of the above Imrley crop, ane can walk invisible to others.
+_. Having fasted for three nights, one should, on the day of the star, Pushya, cateh hold of the skull of a man who has been killod with a weapon or pot to the gallows
+Having filled the skull with soil and barley seeds; one should on the garland formed of the sproute of the above Imrley crop, ane can walk invisible to others.
 
 447 pulled out on the dav of the star of Paehya both the
 
@@ -13554,7 +14858,8 @@ on. the day
 
 Having fasted. for thres nights, one-ahonld ob Siw: an of Enabyes caspare & sus bended. pin daldkd) from, the breach of purushaghdti (penndga treo Then having filled with olntment (anjana} the akall pi is af the animale which mam nt nights, and leving inserted that akull in thé organ of procredtion Ifa duu! wornn, one shonld Warn jt. Paving taken if mut on the day of the ate of Piwliva and having anointed one's own eyes with that aintment, one can walk invisible to others.
 
-Wherever one may happen to ae the corpse barnh or just being burntof « Brihinan who kipt sastificnal fire (while ilive), bhere oué should fastfor tiree nights; and haying ot the diy of the atac af Pusliya formid a sack from the garnunint of the corpse of a man who las Qed fom natural musts, And having filled the scl with the wihea af the Brihmao’s corps, One may put on the sack on one's buck, and walk invisible ta otliers.
+Wherever one may happen to ae the corpse barnh or just being burntof « Brihinan who kipt sastificnal fire (while ilive), bhere oué should fastfor tiree nights; and haying ot the diy of the atac af Pusliya formid a sack from the garnunint of the corpse of a man who las Qed fom natural musts, And having filled the scl with the wihea af the
+Brihmao’s corps, One may put on the sack on one's buck, and walk invisible ta otliers.
 
 Pie slough of pial fila with the power of thé bontes and Hhirrowor feta! the cow enerificed during the
 
@@ -13586,7 +14891,8 @@ those gods who are mm heaven, and to Brihmans among imankind;
 
 *to ‘those who mre well versed in their Vedic studies, sepa who have attuined ta Aaifiee (a mountain of god
 
-Siva) by olserving pentince, and to all prophets, 1 do ‘cane docp slumber ta thee.
+Siva) by olserving pentince, and to all prophets, 1 do
+‘cane docp slumber ta thee.
 
 The fan (cAamari) comes out; may oll combinations retire. Oblation to Manu, .O Aliti and Puliti.
 
@@ -13608,26 +14914,35 @@ S10 ele’ ea apie Bote fo Kumadhvaja; DT how to wall aelatn and yoddesses: T bo
 
 HOR : KAUTILYA'S
 
-Oblntion to thee, O, Amile, Kimile, Vayujare Phake, Kavayudve, Vihale, and Dantakatuls thee
+Oblntion to thee, O, Amile, Kimile, Vayujare
+Phake, Kavayudve, Vihale, and Dantakatuls thee
 
 "All prophets (siddka) have fallen into deep alumber. I do cause sleep to the whole village as far ax its boundary till the sum ried, Oblation!
 
 The application of the above mantra in as fallows —
 
-When « man, having fasted for wiven nigits cond secured threo white dartlike linirs of a porcupine, makes on the fourteenth day of tid iark half of the month oblitions into the fire with 106 jieces of the saqrficul fire-wood of khadiva (miinowe catechu) wnd other trees together with honey and clarified butter chanting the above mawtra, and when, chanting the same mantra, be buries one of the hairs at the enirance of either a village or a honee within it, he ‘sc ala animal life therein to fall inte dep shin-
+When « man, having fasted for wiven nigits cond secured threo white dartlike linirs of a porcupine, makes on the fourteenth day of tid iark half of the month oblitions into the fire with 106 jieces of the saqrficul fire-wood of khadiva (miinowe catechu) wnd other trees together with honey and clarified butter chanting the above mawtra, and when, chanting the same mantra, be buries one of the hairs at the enirance of either a village or a honee within it, he
+‘sc ala animal life therein to fall inte dep shin-
 
 7.
 
 -Panlomi- |
 *Chanting the sacred mantras, I do take the pith: or the bone of the corpse (sacasdrika) productive of my desired onds——may S’alaka demons be victorious; anluia-
 tion to them ; oblation | May the dogs which sre
-™ anxiowly keeping wateh over the village fall into deep and happy es ‘May all propieta (giddhdrthdh) fall into happy sleep about ‘the object which we are seeking from sunset to ane and tl) the attainment of my desired end. Obla-The application of the above mantra ts as follows — Having fasted for four nights and having on the four-
+™ anxiowly keeping wateh over the village fall into deep and happy es
+‘May all propieta (giddhdrthdh) fall into happy sleep about ‘the object which we are seeking from sunset to ane and tl) the attainment of my desired end. Obla-
+The application of the above mantra ts as follows —
+Having fasted for four nights and having on the four-
 
 ANTHASASTRA i)
 
 sacrifice (tai) in cremation grrundy, one should, repeating the above manfra, collect the pith of u corpse (arasdirika) and keap it in « basket made of leaves (patirapauttalika).
 Whar this basket, being pierced In the centre by i dartlike hair of a poreapjne, ix buried, chanting the above mantra, the whole animul life therein falls into deep suniber. .
-“Ltake refuge with the god of fire and with all the goddesses in the ten quarters ; nony all obstructions vanish and may all things come under tay power. Oblation, The application of the above mantra is as follows:— Having fasted for three nights and having on the day of the star of Pushya prepared twenty-one pinces of pugareandy, one should make oblation into the fire with honey and clarified butter; and having worshipped the pieces of sugar-candy with scents and garlands of fowérs, ane should bory them. When, having on the next day of the plar of Pashya nnearthed the pieces of sugur-candy,/and chanting the above mauért, one strikes fhe door-panel of a house with ote piece and throws four pieces in the interiot, the door Having fasted for fonr nights, one should on the fourteenth day of the dark halfiof the month get a figure of & bull prepared from the bone of a man, ind worship it, re ating the above matitra. ‘Chen a cart drawn by two bills will be bronght before the worshipper who ean (mount it and) drive in the eky and-tell all that is cugnected with the stn and other plannete of the sky, r O, Chindali, Kumbhi, Twnba Katuka, and Singha, gy tow art posse wed of the bhaga of a worn, oblation
+“Ltake refuge with the god of fire and with all the goddesses in the ten quarters ; nony all obstructions vanish and may all things come under tay power. Oblation,
+The application of the above mantra is as follows:—
+Having fasted for three nights and having on the day of the star of Pushya prepared twenty-one pinces of pugareandy, one should make oblation into the fire with honey and clarified butter; and having worshipped the pieces of sugar-candy with scents and garlands of fowérs, ane should bory them. When, having on the next day of the plar of Pashya nnearthed the pieces of sugur-candy,/and chanting the above mauért, one strikes fhe door-panel of a house with ote piece and throws four pieces in the interiot, the door
+Having fasted for fonr nights, one should on the fourteenth day of the dark halfiof the month get a figure of & bull prepared from the bone of a man, ind worship it, re ating the above matitra. ‘Chen a cart drawn by two bills will be bronght before the worshipper who ean (mount it and) drive in the eky and-tell all that is cugnected with the stn and other plannete of the sky, r
+O, Chindali, Kumbhi, Twnba Katuka, and Singha, gy tow art posse wed of the bhaga of a worn, oblation
 - tothee. (
 When this mantra is repeated, the door will opon and
 the inmates fall into sleep. | a a
@@ -13635,19 +14950,23 @@ Having fasted: for three: nights, ény ehonld on the day of the star of Pushya f
 
 “ei EAGTILYA'S
 
-befor: a drawn bow oc any other shooting machine, the ‘string of those auilohines will be suddenly cut ints two lOOes. . When the slough of u water-snake (udgdvihi) ia Aled with the brouthed-out dirt (uchchhvdleamnttika ?) of a man or woman (and ie hold befory the fate and nose of any peraon), it catises Lhose organs to swell,
+befor: a drawn bow oc any other shooting machine, the
+‘string of those auilohines will be suddenly cut ints two lOOes. . When the slough of u water-snake (udgdvihi) ia Aled with the brouthed-out dirt (uchchhvdleamnttika ?) of a man or woman (and ie hold befory the fate and nose of any peraon), it catises Lhose organs to swell,
 | When the sack-iike akin of the abdomen of a do 0 7
 tone ae filled with the breathed-out dirt (uchchhodsemrithika) of @ man cr women and is bound (to the tedy of a man) with the ligaments of » monkey, it. causes the man's body
 to grow in width and length (dndha, |
-_ When the figure of an enemy carved out iit rdjaprikeke (cassia fistula) is Deameaved with the hile of a brown cow killed with a weapon on the fourteenth diy of the dark half of the month, it cuuses blindness (to thi enemy).
+_ When the figure of an enemy carved out iit rdjaprikeke
+(cassia fistula) is Deameaved with the hile of a brown cow killed with a weapon on the fourteenth diy of the dark half of the month, it cuuses blindness (to thi enemy).
 
-Having fasted for four nights and offered animal sacri: fee (dali) on the fourteenth day of the dark: half of the menth, one should get a few boll-like pieces prepared ‘from the bone of aman put to the gallows. When ono of these pledes is put in the fmces ov urine (uf an enamy), it oguges (his) body to grow in size (dadAq) ; and whon the same pieeo ia buried under the feet or seat fof an enenry), it chuses death by consumption; and when it is buried in the
+Having fasted for four nights and offered animal sacri: fee (dali) on the fourteenth day of the dark: half of the menth, one should get a few boll-like pieces prepared ‘from the bone of aman put to the gallows. When ono of these pledes is put in the fmces ov urine (uf an enamy), it oguges
+(his) body to grow in size (dadAq) ; and whon the same pieeo ia buried under the feet or seat fof an enenry), it chuses death by consumption; and when it is buried in the
 
 hop, fields, or the house (uf an enetoy), it canues hia. logs of livelihood.
 
 The game process of staearing and burying holds woo with the Boliciiie. pleous ikilakat) preaaiea from vida:
 
-“When the nail of the little finger (pyndriaeam abdchinam ?} nimba (nimbamelial, hdma Undellinm), madiin (oeltis orientalis), the hair of x monkey; and the bone of 4 man, all wound round with the garment of a dead man
+“When the nail of the little finger (pyndriaeam abdchinam ?} nimba (nimbamelial, hdma Undellinm), madiin
+(oeltis orientalis), the hair of x monkey; and the bone of 4 man, all wound round with the garment of a dead man
 
 “is buried in he house of, or is trodden. down | /
 Aman, that man with bie wife, children and wealth ki! not survive three fortniphts. — a i
@@ -13669,11 +14988,13 @@ When a flower garland of a dead body, the ferment derived from burning corpse, t
 
 “und the akin of seorpion, 4 bea, aid a anake are buried trder the feet of a man, that man will lose all homon appearance bo long as they are nob removed.
 
-‘Faving fasted for three nights and haying on the day of the atar of zoahye planted gunja seeds inthe skull, filled with woil, of a mean killed with weapons or put to the gallows, one should jimgate it with witer, On the new or full! moon day with the star of Pusliya, ube should take oat the plants when grown, and prepare out of them circular, pedestals (mandaiihé}. When vessels containing food and water ure placed on these pedestals, the food stuffs will never decrease in quantity. ment
+‘Faving fasted for three nights and haying on the day of the atar of zoahye planted gunja seeds inthe skull, filled with woil, of a mean killed with weapons or put to the gallows, one should jimgate it with witer, On the new or full! moon day with the star of Pusliya, ube should take oat the plants when grown, and prepare out of them circular, pedestals
+(mandaiihé}. When vessels containing food and water ure placed on these pedestals, the food stuffs will never decrease in quantity. ment
 
 When a grand procession ts being celebrated gt night, one shonid cut off the nipples of the odder of n dead cow and burn them in a) torch-fght flame, A fresh vessel should be plastered in the intormor with the paste prepare from those burnt nipples, mixed with the urine of 4 bull:
 
-Whew this vessel, taken round the village in ¢iecummmtn-‘lation from right-to left, is placed below, the whole quantity of the butter produced by all the sows fof the village) will collect iteelf in the vessel_
+Whew this vessel, taken round the village in ¢iecummmtn-
+‘lation from right-to left, is placed below, the whole quantity of the butter produced by all the sows fof the village) will collect iteelf in the vessel_
 
 On
 
@@ -13681,7 +15002,8 @@ ai KAUTILYA'S
 
 *By the power of mantras, drugs, and other magical perfornnuie 36, ta should protect one’s own peopleand hurt those of the enemy,
 
-Thus ends Chapter 1], "The Application of Medicine and Mantras," in Book XLV, " Secret Means,” of the ArthaAistra of Kantilya, End of the hundred and forty-eiphth chaptor
+Thus ends Chapter 1], "The Application of Medicine and
+Mantras," in Book XLV, " Secret Means,” of the ArthaAistra of Kantilya, End of the hundred and forty-eiphth chaptor
 from the beginning. |
 
 a
@@ -13694,9 +15016,13 @@ Own: Amary. |
 Wrrn regurd to rotmodies against poitons und pojaomons currents nppbed by an eneiiy agiimat one's OW driny
 or people :— | |
 
-When the things that ure méant for the king’s tse, inclusive of the limbs of wowen, a well as the things of the army sre Washed in the tepid water prepared from the decoction of fleskmdtaki (yebesten ov cordia myk), api (emblica officinalis), medanti ()),dunta (ivory), eatha (Citron tree), gojigi (goythva ?—elephaniophus scaber), wigha (ucanitim feron), pdtali (ignania suave oléns), bala (lida éirdifolta et rombifolia), dyondka (bignonia indica), pynarnaea (%), soefa (andropogon aciculatum), and tagara (tabernumontana coronaria), mixed with chandaia (vandal) and the blood of safderifi (jackal), it removed tho liad effects of The mixture prepared from the biles of prrishads (redspotted deer), wakula (mongoose), nilakanthe (peacock), and godid (ulligrator), with charcoal powder (mashiraji), combined with the sprouts (agra) of mindupdru (uitex. frifolta), tagara (laberummontana coronaria, varuna). (teriandium tidicum), tandullyaka (amarenthus oly geemens) , and safaparca (concaloulus repens) topether with pinditaka na spinosa) removes the éffecte of the mixture of madanm.
+When the things that ure méant for the king’s tse, inclusive of the limbs of wowen, a well as the things of the army sre Washed in the tepid water prepared from the decoction of fleskmdtaki (yebesten ov cordia myk), api
+(emblica officinalis), medanti ()),dunta (ivory), eatha (Citron tree), gojigi (goythva ?—elephaniophus scaber), wigha (ucanitim feron), pdtali (ignania suave oléns), bala (lida éirdifolta et rombifolia), dyondka (bignonia indica), pynarnaea
+(%), soefa (andropogon aciculatum), and tagara (tabernumontana coronaria), mixed with chandaia (vandal) and the blood of safderifi (jackal), it removed tho liad effects of
+The mixture prepared from the biles of prrishads (redspotted deer), wakula (mongoose), nilakanthe (peacock), and godid (ulligrator), with charcoal powder (mashiraji), combined with the sprouts (agra) of mindupdru (uitex. frifolta), tagara (laberummontana coronaria, varuna). (teriandium tidicum), tandullyaka (amarenthus oly geemens) , and safaparca (concaloulus repens) topether with pinditaka na spinosa) removes the éffecte of the mixture of madanm.
 
-_ ,, Among the decoctions af the rots of arigdla (bignonia Wudica), vinna (7), madana, sindundra (viter trifolia), tanara
+_ ,, Among the decoctions af the rots of arigdla (bignonia
+Wudica), vinna (7), madana, sindundra (viter trifolia), tanara
 
 AWTHASASTRA 513
 
@@ -13716,14 +15042,16 @@ The applica tient af the mixture piiepared [rou prejangy
 
 gag (aio wend), suanjish {ha (rubia wurngi), dagara (talier-
 
-"" wenentana ¢ormaria), (dkshdrasa (the juice or Gs sence of Inc) madhuka (7), haridrd (turmeric), and kshaudra (honey) to persons who have fallen senseless by boing beaten by w rope, by falling inty water, or by esting poison, or by being whipped, of by falling, tesuseitates them. i:
+"" wenentana ¢ormaria), (dkshdrasa (the juice or Gs sence of Inc) madhuka (7), haridrd (turmeric), and kshaudra
+(honey) to persons who have fallen senseless by boing beaten by w rope, by falling inty water, or by esting poison, or by being whipped, of by falling, tesuseitates them. i:
 
 The proportion of a dove is as moch as an akahn (?) bo men; twice as touch to cows und horses; and four times as mmch to clephunts art camels.
 
 A round ball (mani) prepared from the above mixture
 
 aod containing gol (rakme) in its centre, removes the thie affects due to any kind of poison.
-A rounil hall (mayé) prepared from the wood of afpattha (oly fig tree) growing wound round with the plants wnch a4 jicaati (a medicinal plant), rela (andropogan acioulatwm) the flower of wwxhtake (a species of trea), and ranaddka
+A rounil hall (mayé) prepared from the wood of afpattha
+(oly fig tree) growing wound round with the plants wnch a4 jicaati (a medicinal plant), rela (andropogan acioulatwm) the flower of wwxhtake (a species of trea), and ranaddka
 esta fesseloidea), removed the effects duo to any kind |
 “The sound of trumpets painted with the whove mixture destroys poison; whouver looks at @ ine ar banner be smeared with the above mixture will get rid of poison. —
 
@@ -13739,7 +15067,8 @@ smokes and other niixtures to vitiate water against his
 enemy. |
 [Thus endy Chapter TV, “Remedies against the
 
-Injuries of One's Own Army,” in Book XTV, “Secret Means,” of the Arthudistra of Kautilya. End of the hundred and Jorty-ninth chapter from the beginning.
+Injuries of One's Own Army,” in Book XTV, “Secret
+Means,” of the Arthudistra of Kautilya. End of the hundred and Jorty-ninth chapter from the beginning.
 
 ‘With this, ends the fourteenth Book “Secret Means,'' af the Arthasistra of Kautilya.]
 
@@ -13758,26 +15087,36 @@ and maintaining tho earth ia the Arthéantra, Science of
 
 Polity.
 
-Tt contains thirty-two paragraphical divisions : the book (adhikarana), contents (vidhdne), suggestion of similar facts (yoga), the meaning of a word (paddrtha), the purport of rescon (hetrartha), mention of # fact in brief (uddeda), mention of a fact in detail (Wirdeéa), guidance (upadesa), quota tion (apadesa), application. (atideda) the place af reference
+Tt contains thirty-two paragraphical divisions : the book
+(adhikarana), contents (vidhdne), suggestion of similar facts
+(yoga), the meaning of a word (paddrtha), the purport of rescon (hetrartha), mention of # fact in brief (uddeda), mention of a fact in detail (Wirdeéa), guidance (upadesa), quota tion (apadesa), application. (atideda) the place af reference
 
 495 \pradeda), sinnle (upanuinag), implication (art) dpatti),
 
-" flonbt (sayéaya), reference to similar proc: lure (prasange), contratiety (ciparyaya), ellipsis (vakyaseahia), acceptance (anumata), explanation (nydkhaydna), derivation (nirtachand), illustration (midargana), exception (apararga),
+" flonbt (sayéaya), reference to similar proc: lure
+(prasange), contratiety (ciparyaya), ellipsis (vakyaseahia), acceptance (anumata), explanation (nydkhaydna), derivation
+(nirtachand), illustration (midargana), exception (apararga),
 
 “the'author’s own technical ternis (easanjd), prima facie view
 
 perva paksha), rejoinder (wttrapaksha), conclusion (¢hdnta),
 reference to it | ubsequent portion (andgatdvakshana), refer-
-ence fo a ous portion latikrantdrokshaya), command (niyoga), Wi alternative (rikalpa), compounding together (ncurnte: chchayal, and determinable fact ta ya).
-That portion of a work in which a anbjeot or topic bs trewted of ja a bowk, as for exmup je: ** This Artl Science of Polity has been usa compendium af an ‘thusist is which, as guidance to kings in soquiring
+ence fo a ous portion latikrantdrokshaya), command
+(niyoga), Wi alternative (rikalpa), compounding together (ncurnte: chchayal, and determinable fact ta ya).
+That portion of a work in which a anbjeot or topic bs trewted of ja a bowk, as for exmup je: ** This Artl
+Science of Polity has been usa compendium af an
+‘thusist is which, as guidance to kings in soquiring
 
 §10 KAUTIYA'S
 
-gnd-maimtaining the wrth, have been written by ancient teachers,"* = Al bvief deseription of the matter contained in a boole id dts contents, aes“ the end of loxming) association with thé aged; control of the Gryars of sense; the creation of (Pomting ont eimifar (nets by the nse of auch words as.
+gnd-maimtaining the wrth, have been written by ancient teachers,"* =
+Al bvief deseription of the matter contained in a boole id dts contents, aes“ the end of loxming) association with thé aged; control of the Gryars of sense; the creation of
+ (Pomting ont eimifar (nets by the nse of auch words as.
 “These and the like,” is wuggestion of similir facts; for sample: “The world consisting of the four castes and the
 four religious divisions and the like." |
 
-The sunse which 4 word has to convey is: tts meaning; for wxatople, with regard tothe wordemmilzhara “ Whoever ‘squandere tie wealth acquired for him by hia father wd granifather iaa puidahara, prodigal son,” *
+The sunse which 4 word has to convey is: tts meaning; for wxatople, with regard tothe wordemmilzhara “ Whoever
+‘squandere tie wealth acquired for him by hia father wd granifather iaa puidahara, prodigal son,” *
 
 What je meant to prove an assertion is the purport of rene; for exninple: “ For charity and enjoyment of life depend apan wealth.” ,
 
@@ -13790,8 +15129,10 @@ Pry example: “Nut violating the laws of righteoura=” “wees and woody, he s
 
 Such statement, we ‘he suye thos,’ ic » quotation ;: for example!“ The school of Manu say that a king shonld make his assembly of ministers. consist of twelve, ministers; the
 
-‘ Chapin}, Hook * 4 (Thapter 1, Book T.
-' Chapiee ij, Book L 1 Chapte: #, Hoot 1
+‘ Chapin}, Hook *
+4 (Thapter 1, Book T.
+' Chapiee ij, Book L
+1 Chapte: #, Hoot 1
 * Chapl T, hook £
 # (thaplee 6, Hook 2.
 7 Chapier 6, Book I.
@@ -13803,9 +15144,13 @@ school of Brihaspath say that if chould consist of yerxteen ministers; the schoo
 
 When a rale dwelt upat in Connection with a question ig said to apply to another question also, it bs termed application ; for example: “What is sail af a debt not repaid holds good with {miliire to make good « promishd gift.”
 
-Batublishing a fact by what 1 te he treated of later on ix place of peference;* for exarmple: ~ By making ase of auch strategic means as conciliation, briliery, dissensiqn, ‘and coercion, ae wo shall explain in connection with, calamities”’*
+Batublishing a fact by what 1 te he treated of later on ix place of peference;* for exarmple: ~ By making ase of auch strategic means as conciliation, briliery, dissensiqn,
+‘and coercion, ae wo shall explain in connection with, calamities”’*
 
-Proving an anaeen thing or course of circumstances by Whit has hee son i simile ; for example; ~ Like o father ‘his son, he sitaged ghee those of his subjects wha have passed: the period of the remission of taxes,” *
+Proving an anaeen thing or course of circumstances by
+Whit has hee son i simile ; for example; ~ Like o father
+‘his son, he sitaged ghee those of his subjects wha have
+passed: the period of the remission of taxes,” *
 
 no ore slid aewk the Inyour of a king through the ae of tha king's «ines “ iw mod
 
@@ -13818,7 +15163,9 @@ plicable to two cases. of ciroumatances, it ia termed Agubt; for ex: ample: Whic
 
 one whose subjects. are impoverished und gready, or one
 
-whose subjects are oppresecd ?~ When the nature of procedure to he specified in. connec-497 tion with o thing is said to be equal to what has” T already been specified in. connection with another, i} id termed reference to aimilar procedure; for example.
+whose subjects are oppresecd ?~
+When the nature of procedure to he specified in. connec-497 tion with o thing is said to be equal to what has”
+T already been specified in. connection with another, i} id termed reference to aimilar procedure; for example.
 
 # Chapter 16, Dok IIT.
 ¥ Chagiar 11, Book VIL.
@@ -13835,7 +15182,8 @@ That portion of'n sentence which is omitted, though necessary fo convey a compli
 
 When the opinion of another person ia stated, but ont refuted, it is aeceptunce of thut opinion; for example: ‘Wings, front, und reserve, ts the form of an array of the army according to the sehool of dans,” *
 
-Description in detail t explanation: for example > “'Kispecially pmongst assemblies and confederacins of kings possessing the characteristica of assemblies, quarrel is dnd to gambling; nnd destraotion of persons due to the quarrel.
+Description in detail t explanation: for example >
+“'Kispecially pmongst assemblies and confederacins of kings possessing the characteristica of assemblies, quarrel is dnd to gambling; nnd destraotion of persons due to the quarrel.
 Henes, among evil propensities, gambling ia the worst evil, since it renders the king powerless for activity,” *
 
 Btuting the derivative dens of a word, is derivatiins for example: * That which throws off (oyasyati) 9 king from his prosperous curedr is propensity (ryaeana)”"%
@@ -13868,9 +15216,15 @@ Settled opinion is rejoinder; for examyple - " The distress of the king is worse
 
 That which is universal in its application is cohelusian or an established fact: for example; A king should ever be rendy for tunnly effort.” *
 
-Drawing wttention to @ liter chopter is referonce toa ‘aubsequent portion ; for example: “ We shall explain balance ant wena in ea The Superintendent of Weights
+Drawing wttention to @ liter chopter is referonce toa
+‘aubsequent portion ; for example: “ We shall explain balance ant wena in ea The Superintendent of Weights
 
-ae statement that it has heen already: spoken’ of in reference to a previous partion: for example, “ The qualifi cations of A minister have wlrendy been caonbea 4 ‘Thos and not otherwise’ w command; for axampis “Hence he should be taught the laws of renee: wealth, but not unrighteousness and non-wealth.”’ * “This or that, is alternative; for example: ‘Tor finngblate hari of approved marriage harmaviedia),** Boke with thie and that’ is compounding together; for example: Whoever is begotten by 4 nun on his
+ae statement that it has heen already: spoken’ of in reference to a previous partion: for example, “ The qualifi cations of A minister have wlrendy been caonbea 4
+‘Thos and not otherwise’ w command; for axampis
+“Hence he should be taught the laws of renee:
+wealth, but not unrighteousness and non-wealth.”’ *
+“This or that, is alternative; for example: ‘Tor finngblate hari of approved marriage harmaviedia),**
+Boke with thie and that’ is compounding together; for example: Whoever is begotten by 4 nun on his
 
 wits is ngnatic beth to the father and the father's relatives.”
 
@@ -13901,9 +15255,11 @@ maintain a them, bt dtl ut dowtt anrightecns, uneconumi-
 
 “This Sistra hax been made by him who from intolerunce (of misrnle) ynickly rescued the scriptures and the science of wenpons and the earth which lind passed: td the Nanda king.
 
-Thus onde the Chaptur I, 'Parngraphic divisions of the Treatise” in the fifleentl Book, * Plan of Trentise." Thiscis the ons hundred and fiftieth chapter from the firsh chapter of the eniire work: The fifteenth book, ‘Plan of Treatise,’ of the Arthusistra of Kautilya is thus brought to a close:
+Thus onde the Chaptur I, 'Parngraphic divisions of the
+Treatise” in the fifleentl Book, * Plan of Trentise." Thiscis the ons hundred and fiftieth chapter from the firsh chapter of the eniire work: The fifteenth book, ‘Plan of Treatise,’ of the Arthusistra of Kautilya is thus brought to a close:
 
-“Having seen discrepancies in muiny ways On the Ea ol the writers of commentaries om the SAstea, Vishgr hinisel! had mule (ts) Sdtrw pnd commernhary
+“Having seen discrepancies in muiny ways On the
+Ea ol the writers of commentaries om the SAstea, Vishgr hinisel! had mule (ts) Sdtrw pnd commernhary
 
 " Chapter 16, Bank iit.
 
@@ -13929,36 +15285,47 @@ ide Vouies., 40
 he tise uf evrulting |b, the foc
 ote ani ith work af
 
-Mend Being eee ‘i fatale erating the coat sadkiirem by Ht be pric al Tcwerds 6 fir He bravery, ule 3 ci ite. Kets
+Mend Being eee
+‘i fatale erating the coat sadkiirem by Ht be pric al Tcwerds 6 fir He bravery, ule 3 ci ite. Kets
 
 inlaniry. tals. tart a
 
 Aesmiilt. 244i , \ Cc
 Avesriatin wil tb ard, 10 | reef welsh riue, WOOT,
-— aun, tigers, meal epirite, Se reciodle or aan rathetial, OOl Halinikak, » TOR oP PeorLe, ialinantatioe:
+— aun, tigers, meal epirite, Se reciodle or aan rathetial, OOl
+Halinikak, » TOR oP PeorLe, ialinantatioe:
 Habra cslbdelie,! dos ti | Gaeta aes hy. 2 oe aD
 fi nh, a i, tor Alaa i ‘ ane Gal sprotaceieliod prbvasia, 18 Cale, kreupaing, 21Y clang, Pel atau y Weighing, 63 Vora el people, ae and. quar: io, Oh pode, 1, 1
 | kinda wf, 1 | Coelihaey. 11
 Nettle le, ferme of , aa Chamibocleli, ihutles of the, (Lt, 65
 
-farina of Greer irons Platte of inrigne, 469 Viatile Qilde, the work of but ete ate chart, anid
+farina of Greer irons
+Platte of inrigne, 469
+Viatile Qilde, the work of but
+ete ate chart, anid
 
 ian rivera i ft! art | Charm, to auimal nike
 : ne on a oT | oH rE Siac a
 
 ath ft biter Af eerie, r in
 
-mie sntelalite pemccrpeikl bev cal led Chr of Batra, dod - Ht Lilintle nf s y thie eomifiant ot,
+mie sntelalite pemccrpeikl bev cal led Chr of Batra, dod -
+Ht Lilintle nf s y thie eomifiant ot,
 
-Aleisha, i ean era . tw, “liv, on om ie set” at. wroale iiea City thin “sepeitn mt of ha aired
+Aleisha, i ean era . tw,
+“liv, on om ie set” at. wroale iiea City thin “sepeitn mt of ha aired
 
-fete? cart weolon, Gf Cine, biatinfectite of, oe
+fete? cart weolon, Gf
+Cine, biatinfectite of, oe
 | leering the value of, Biul
 
 Uh
 fe
 
-Rrabman, hin duty, eee pdt lel aad ple aien Ure Cede 17m kta Mitbeey, ei Cartrrrtyrennhetbines , $82 A Hrileapat, be tibial nil, ony eeherrren,
+Rrabman, hin duty, eee pdt lel aad ple aien
+Ure Cede 17m
+kta Mitbeey, ei Cartrrrtyrennhetbines , $82 A
+Hrileapat, be tibial nil, ony eeherrren,
 
 i h ‘jetubly of inher, uw th ios a revenit, ere, Ele
 
@@ -13990,11 +15357,15 @@ varias “Eel af, and suliehls for wan
 
 gail, Lig
 
-Oremation prownide, G2, in Crimliala, mle y granary or, 4 trial aul
+Oremation prownide, G2, in
+Crimliala, mle y granary or, 4 trial aul
 
 te edhe dh eaten feet bern
 
-from ‘Moeetion AE per of criminal ten aun ants’ nt: ‘aT Pxatinobinn
+from
+‘Moeetion AE per of criminal ten
+aun ants’ nt: ‘aT
+Pxatinobinn
 
 a - Srorielh er in the
 
@@ -14002,19 +15373,25 @@ Thawenentava, & iets, 12
 
 Thema, al, aT
 
-DAW vores a, 10 Tharalanitl, satel, law af bcreiea! vd Ttuere ae
+DAW vores a, 10
+Tharalanitl, satel, law af bcreiea! vd Ttuere ae
 
 oe ach,
 
 Eamijit
 
-Dlninenda, kinds aval npn of, a Lijreie Charayaun, 0 . eel et ef ailisp Diva ffrction, ravers sft Saieniiee bitenhpalent iD iT : idl Phas abet seis, 3
+Dlninenda, kinds aval npn of, a
+Lijreie Charayaun, 0 . eel et ef ailisp
+Diva ffrction, ravers sft Saieniiee bitenhpalent iD iT : idl
+Phas abet seis, 3
 
 ca iil, ana anerich ssn
 
 yin of thor, inte naliies, days, nightie, months, intercalary mriil yma iy
 
-mnt Divas, 1 Dcata hilar walls defined, 97 when th dat fal pues ae did wal hy moptiig,.
+mnt
+Divas, 1
+Dcata hilar walls defined, 97 when th dat fal pues ae did wal hy moptiig,.
 Draihes, tenon of, realli or yar pera ag i ethene er
 
 Tedinkl Pete af, fo easy,
@@ -14035,13 +15412,16 @@ E
 
 eS ainignge 1D, Hu
 
-ive ai onl prinersed BI woo. furmete cf, ced presrreatern fis
+ive ai onl prinersed
+BI woo. furmete cf, ced presrreatern fis
 
 ony pore rh oe their
 
-ihe 4 We war, i
+ihe 4
+We war, i
 
-iranuin Hewitt caanend hy, OOM iif, ti War,
+iranuin
+Hewitt caanend hy, OOM iif, ti War,
 
 | Rtubectlemedt, detection) of what be
 evitecabond th
@@ -14063,7 +15443,8 @@ anew | abeeii, siesetiling |
 
 ‘aati an widailahle and a
 
-exept at ste Hae of af memalladie, Ai Eur ator time atemrk wn, tn the
+exept at ste Hae of af memalladie, Ai
+Eur ator time atemrk wn, tn the
 
 ait ta partly epee Sot
 
@@ -14071,7 +15452,10 @@ leow to allicre dog), 449
 
 hon be cater mpeiierrend bea, 48
 
-boy td eaplure an, by means if eerel Gimitivanoes or lp ‘tiiiasee of Lie army ated te eth SL a
+boy td eaplure an, by means if
+eerel Gimitivanoes or lp
+‘tiiiasee of Lie army ated te eth
+SL a
 
 sat ey af epi ae Ma LE
 
@@ -14084,7 +15468,8 @@ Varina Nites le ene aa, ie
 eels} mad dlebeendiw: setiiekeais |
 ew Lo baygaida am, 400
 
-irdeeinis of, Tree iT b0 oe eo
+irdeeinis of,
+Tree iT b0 oe eo
 | tsabbblads ohslep- bheracter al
 
 euidrad
@@ -14126,7 +15511,8 @@ fur nt il Rhe aecotmbn in
 
 5 mort servant, 77 2 for: sung ipsnee ay
 
-ragutine, is ir carvireabeas inthe mannfaciore foe wi pay poy ten nt al “ Aa ho teatore wt tals withons oh, ae feo entrance eth law Habial without
+ragutine, is ir carvireabeas inthe mannfaciore foe wi pay poy ten nt al “
+Aa ho teatore wt tals withons oh, ae feo entrance eth law Habial without
 
 tray vriinatie for tor airotaf wor for pedir nope: artivles citulide Ue
 
@@ -14164,7 +15550,8 @@ for for parr ie « worn fro help
 
 kitten hte: heey reall W mre foe Ihe tt hor & ean foe aaa fe goto
 Ly
-ter woirmen fre se acy dap Lh ste on hore rar)
+ter woirmen fre se acy dap
+Lh ste on hore rar)
 
 Dive, LL Dogead reaserrbasz |
 for tual ont" ace lear
@@ -14173,11 +15560,14 @@ tris batt, bo thy. fegtisty a cnt if seca eke Went
 
 tur deri adel larrrtiee lett, fat i regoettn Walt Ce, we)
 
-fi emoctiqaagit ell lor aud “J moe Lig He Si (ure vacua partyin
+fi emoctiqaagit ell lor aud
+“J moe Lig He Si
+(ure vacua partyin
 
 don: piorteretioas the oll many part aa 2s ecm intended ter cam.
 
-fom meet whoa oh The dies, af,
+fom meet whoa oh
+The dies, af,
 
 216
 i Asta cpoyn ol tanh,
@@ -14236,7 +15626,8 @@ fae lites © joreppinal ata ass
 
 wiht peeretalaie ‘fhe
 
-ning me 7 Sitar te ro
+ning me 7
+Sitar te ro
 
 eb id t tag ee bor petdious oth eek,
 
@@ -14288,9 +15679,13 @@ for cutie ae rt ay
 tne craig otabslily the yambling
 
 I F ud cub” ;
-Ely sr foe angio wll lied For tnak rato otoder the whale of o “ithe Saye allowed, 250
+Ely sr foe angio wll lied
+For tnak rato
+ otoder the whale of o
+“ithe Saye allowed, 250
 
-far ducspeioe hi paving « cos or Crdprhit  wiribe “a rivers,
+far ducspeioe hi paving « cos or
+Crdprhit  wiribe “a rivers,
 
 or, for roanan
 
@@ -14300,10 +15695,12 @@ OF hist, #te., shale han li testes) eerrironbes, 21
 
 fur snauithrtond erdmtual trish 35
 
-iNDES 627 : rimee— Fince— in cor tne for wot Pag 9 r= Cerne:
+iNDES 627 : rimee—
+Fince— in cor tne for wot Pag 9 r= Cerne:
 “ad [oie Mog for sound vis ee tur abandoning aw hin Tyeirae kay fir extortion Ath, ae for Serine company trevelliny rae eye yn fogetier, 20 heer paca Langs, OB a for Ubegal conflinaient, Bd for mminnfectuirtr qu turlelb for arth of postponing eaiya, 266:
 i | | for nebiery, 08, 270, 277
-fur wanewt me lthe Wie cumsiTeme ZH hor fe .
+fur wanewt me lthe Wie cumsiTeme
+ZH hor fe .
 . Ui i Eaecestian tor
 | for the pas af aT ted wale hao ee
 eth OF 8 ince | tar she, wil yirconnd ius
@@ -14311,14 +15708,16 @@ i eo ace cenit oto elutty ak we me) tai ani a ed it, 24
 
 508 Hebe
 
-the korrgnduny, 237 ee the hy " "Es “nin ‘ore ects mio. the i for ail tery with low cust ‘worst, femt? Qeem sind thew line, eT lew zt lor adiliery, ie goa Rita, a i gaa WG, mi . r,
+the korrgnduny, 237 ee the hy "
+"Es “nin ‘ore ects mio. the i for ail tery with low cust ‘worst, femt? Qeem sind thew line, eT lew zt lor adiliery, ie goa Rita, a i gaa WG, mi . r,
 | Pn dais ol stack 28t | | or = =tial soniection.
 
 i - the va accra ae
 
 chal in
 
-ae of, th Harel er =e (et mjury, fee”
+ae of, th Harel er =e
+(et mjury, fee”
 
 walling dver fine, KH |
 
@@ -14344,7 +15743,8 @@ fhe willageie bev Albee tele ot vues - in Ea ta
 
 Chante of traters, 201 Fates tN ve, oo fow cosmitrapectinny of rata bin tune the ere wae = wis. wlieta te evel shalter au, 76,
 
-tual, ce ee are TEN, = (Ht He prada work, vo work, B54 resultrhe, . tom parady,
+tual, ce ee are
+TEN, = (Ht He prada work, vo work, B54 resultrhe, . tom parady,
 
 es weak, of weer popaalactiom
 
@@ -14383,7 +15783,12 @@ Life bya Lise.
 
 Harm tor ea rake wail productive ad Y frestioa praduotive i -niendt we hari,
 
-_ ote, 455. i. coloniters,; a Kauinka Hharadwali A stenna yl ed ph comattee wit Lnidend brow Tt iii cutters, 7 Kea» te 9 an trade rites; Sat ‘Karuta, on laud rontes, OGT : ih a wit, STF
+_ ote, 455. i. coloniters,; a
+Kauinka Hharadwali A stenna yl ed ph comattee wit Lnidend brow
+Tt iii cutters, 7
+Kea» te 9 an trade rites; Sat
+‘Karuta, on laud rontes, OGT
+: ih a wit, STF
 ieatyayann, at Pr ~ naturn | WU peste wh act fost, aT
 
 im ried ohasbll nancy a |
@@ -14406,7 +15811,8 @@ ion to woes sil elrinihitess,,
 
 oa the comparative avila due be firer-atidl fi ‘ 101
 
-ma pis aed and fasalee, (00 it ae of chit and vile cen, EM Eri seco winery Circe
+ma pis aed and fasalee, (00 it ae of chit and vile cen, EM
+Eri seco winery Circe
 
 wut thé comparative wile vn, fa’ yunieds peopla = and. amenye hla rea, laa
 
@@ -14414,13 +15820,19 @@ ond the conmave wile Later hay Chee hing betogt uportive ail tie
 
 on ae alter ae. Eine me chilst, ‘2
 
-war, Uo , he compartive wrioust Fees ROMUM: Sm eBemy, at “The eee " Cattied by yt ot the seluction of a field, Yee of Rev
+war, Uo , he compartive wrioust
+Fees ROMUM: Sm eBemy, at “The eee " Cattied by yt ot the seluction of a field, Yee of Rev
 
 = “a oth eprint his
 
 inDEX 53d
 
-Kati in our sadist ne poshane iany aril a arn peitasnmesi ts ailggardly, eae be helen te bby bern athackiicn «4 friend ou Lisi icens nid. willl tribew, 40H Henry, or on hide fieske, 370 mt the conperstive meriia of mn- liow to brvek a combination of, ore ae ee oy jerwrer ane irr a oF pied t place wa howe Hay. ae pepecte WELT OL Live nmenetiy of taureling wv bea. Brey) ty, 414 thot wre to be ceduiwbatedd, et on the esngetearity. oF the oom vt that ann etch tii ode cer peney "  Aelietrive, HT war an) the tieoresity ul! a oad kines a Mudiiyuiia, Newtral, Kiigy his aly to wrecctate with thm Yay ore Heine Moe aut = how he whould oar. 10. 11 thad wre jgivecs to ap tet of ports, Life of m amlutly,. hin work, 17 - sein vig ad. by scored estutrihis appesrauce pl a find tepleasud, Bi, Od, Wy Hite table af his werk, 1 i
+Kati in our sadist ne poshane iany aril a arn peitasnmesi ts ailggardly, eae be helen te bby bern athackiicn «4 friend ou Lisi icens nid. willl tribew, 40H Henry, or on hide fieske, 370 mt the conperstive meriia of mn- liow to brvek a combination of, ore ae ee oy jerwrer ane irr a oF pied t place wa howe Hay. ae pepecte WELT
+OL Live nmenetiy of taureling wv bea. Brey) ty, 414 thot wre to be ceduiwbatedd, et on the esngetearity. oF the oom vt that ann etch tii ode cer peney "  Aelietrive, HT war an) the tieoresity ul! a oad kines a Mudiiyuiia, Newtral,
+Kiigy his aly to wrecctate with thm Yay ore Heine Moe aut = how he whould oar. 10. 11 thad wre jgivecs to ap tet of ports,
+Life of m amlutly,.
+hin work, 17 - sein vig ad. by scored estutrihis appesrauce pl a find tepleasud, Bi, Od, Wy
+Hite table af his werk, 1 i
 
 peer lores nthe ha turn, it | Kukurs,~ m0 :
 His persunml wa bie w Eiri @ oo Cl rei iis dutty tas tr ert erpleaus ata ar - mmud tila rigitsh ove Lb
@@ -14459,7 +15871,9 @@ tear the ebat chatarter of eal utero
 
 Minors, the qoruperty of,
 * ; aitalaes, i oe Sapa ‘8
-MAnMVAMA Wo, CRT, ee eet earner kas ce with a, tL the blag 8. noe to catch held of «9, (7h Miiiotont the ees the onndict of a; SBS the gualiticutions af, 16 ; haw te idown and make puRon eeccrtalning iy tunptatuie purity with 5 to war brpaatty ot tie chenscter ain deity we pl, 2H, a warnlors, od the duty of, ea Mf hoedicites etd binun, ST ca Jed, Als iF
+MAnMVAMA Wo, CRT, ee eet earner kas ce with a, tL the blag 8. noe to catch held of «9, (7h Miiiotont the ees the onndict of a; SBS the gualiticutions af, 16 ; haw te idown and make puRon eeccrtalning iy tunptatuie purity with 5 to war brpaatty ot tie chenscter ain deity we pl, 2H, a warnlors, od the duty of, ea
+Mf hoedicites etd binun, ST ca
+Jed, Als iF
 Veiresvate, lhe fret king | Mint, vie Supe of the, aud
 Mo leedleope vil ove, Oe
 
@@ -14481,7 +15895,8 @@ for, 2G.
 Miieiclane 00, a7
 Ml
 
-Se A — ja Salita, 7 +n of finns, 34) niliites,
+Se A — ja
+Salita, 7 +n of finns, 34) niliites,
 
 ir, 1
 Meswistenit we are time ail | Narration, a aA
@@ -14493,7 +15908,8 @@ Medewon ae ay nation of, «ntl the candies ofa, S07
 LM We meter fin; | pret: te ot Ve) downs, ey ae
 to make peewee wethhe ta remove the behite an Civics, sh Gefiued, GT = ‘, ! Sy Wr ins
 to | freantre, I, asl, Se,
-ice, lithior Lisewn- sites ere a or after cen ucts « trenty Peace, Spi dee A ated fifty, S1i Migbunivee, 1A sg oat irge retrial, Tes =
+ice, lithior Lisewn- sites ere a or after cen ucts « trenty Peace,
+Spi dee A ated fifty, S1i Migbunivee, 1A sg oat irge retrial, Tes =
 | Sareea, tp tecid the woniidiodl lis'haad)
 sand ea ee ray ol . el
 Military art, 3 |
@@ -14513,12 +15929,16 @@ el ait ex camait Jos of Teveuur nf,
 
 to Ire, BS coal Ghede  (yeustier oho dit hi hutecic tes meee rr anil their sani wie reap wera fee Lee
 
-Erusefnr, 0) na ; Vege Tpke Ap ol aoa = Lectanwents at dup cima tine 2 bolece beta Gite le, 0. mn Livbearterianm agrreeut ‘, ane Satta tb shies fr el, by patos wer ref pape =
+Erusefnr, 0) na ; Vege Tpke Ap ol aoa =
+Lectanwents at dup cima tine
+2 bolece beta Gite le, 0. mn Livbearterianm agrreeut ‘, ane
+Satta tb shies fr el, by patos wer ref pape =
 
 Open die af fxvenirita wile atrel rine oo Auttive a prines, 22.
 Cirpaue of ona reetradtid wf La, 5.5
 
-parsander ters er par a of, anil eukoene ony Nepatubesd nial vate honesty. beenrlix Orpliat, alttanuton Phy the Stake, wits got elven as. 183
+parsander ters er par a of, anil eukoene ony Nepatubesd nial vate honesty. beenrlix
+Orpliat, alttanuton Phy the Stake, wits got elven as. 183
 
 wher tow te bread, ee
 tes, dg rte ullver. bore PM | cided oats ine See
@@ -14529,17 +15949,20 @@ tereeeiser be pe banda oie on nndanatim fy in # conqueted
 
 Pa olin bun to Ativiie« book intn,
 
-ef, on the = Th Parnas of windsor, Th :
+ef, on the = Th
+Parnas of windsor, Th :
 
 , aa |
-vectiun wl, tor or sucaisst if Parties, Bi ti lat Site ee
+vectiun wl, tor or sucaisst if
+Parties, Bi ti lat Site ee
 
 uo, 98 over at, dor er atin —aeeetahly af courellors, ton ii ‘w cmtine Lin an) wey on the & seats et hobe, OF
 
 ate, 2H aan sch panasine of a Cinpitombed: Weitigy, |
 : Paste sett on fewer = ure due te forte aid Anatice,
 the superinbendint of, TF | _ hunting and gambling, 368
-truction uf, 217 nna se liar. ah ne OT nytetew j ms, bn Plow of writing a work, 01 nae
+truction uf, 217 nna se liar. ah ne
+OT nytetew j ms, bn Plow of writing a work, 01 nae
 
 “tne, en teastired de ped rid “i 5" ham Piwnns, =i ath
 
@@ -14554,9 +15977,13 @@ bs
 ade rcmen ty ih tics alle | agin katartine term tot wintea,
 ai). Ka tesa, de t ebengn the colour of aniniala, Rojectlin of pant piri a . bLey defisedd, A
 Vowrr, defined, Be} | Rema cot 5
-Teeraitiment of loot, 37 Huet, Loved bef Powers, the evra she rep Ties Remilasion of tates,
+Teeraitiment of loot, 37 Huet, Loved bef
+Powers, the evra she rep Ties Remilasion of tates,
 Portus i the combilin: | i dai "is
-jt ull em Wanita ie the fort, reebe, iaieg ser nhl eyng " pt H vrortiins Prices, reqnbation of, 250, 0 rnp Som Uo Prints, Wie erewtlon of, 16, 17 ike bimpootion of, 18a
+jt ull em Wanita ie the fort, reebe, iaieg ser nhl eyng
+" pt H vrortiins
+Prices, reqnbation of, 250, 0 rnp Som Uo
+Prints, Wie erewtlon of, 16, 17 ike bimpootion of, 18a
 ecter and dmaliticatians of, 17 | finwiasior of puritubae asl bill, at
 Prinses = protetion anil maining wl, | Homi al passes Lis dha ryarar,
 + ts e , =e
@@ -14564,7 +15991,8 @@ Ro a | Cectra inet of thier verges
 of, Wt Iertiie, eocroes and hinds dh} wi be bl isdatinal anu wlafiscral , fia cause of thie Las of of, 70
 Lie ae ae) iin ett ty al | Praan cp Government fegir
 
-Noel to tbeak. them) and binenen ‘welberta io, ae to isles the
+Noel to tbeak. them) and binenen
+‘welberta io, ae to isles the
 
 Ree <enlla
 | Revelator chars, be ty ol, im
@@ -14577,7 +16005,8 @@ teen of, a4, a0
 bad book | I
 i at Hr
 
-Rebtecen ieiection of, shal lawoth, 4 ‘or =m Kobhery, rors :
+Rebtecen ieiection of, shal lawoth, 4 ‘or =m
+Kobhery, rors :
 ag | aie epee af divided and
 tbe Tre =
 
@@ -14588,7 +16017,10 @@ BALM, amootnw rs, 18), dp
 Braiiritayy FA patie Lai | ‘ " as
 
 Poni cf str Gi.
-Paranna tig Liimeterry i i Purecitn of ite, the four, 4 éd, eis menace of a x cavbaliaea cee ae ee BARE EIR OF as RE al werrinry,
+Paranna tig Liimeterry i i
+Purecitn of ite, the four, 4 éd, eis menace of a
+x cavbaliaea cee ae ee
+BARE EIR OF as RE al werrinry,
 
 Retloas fe sed padded 116, 417 | Borate uo |
 ‘eorip af ro elenees, thr at at, a)
@@ -14597,16 +16029,20 @@ rsDEX G36
 
 heered jeune it ytd ae onemr, 4M, State sos 106-711
 
-I Stubeu articles, Bedittias bm bo geek iereyay, feb we mete af Uhliges fw the terk, a PI nant ey rh ‘The enperimieniinnt ol a.
+I Stubeu articles,
+Bedittias bm bo geek iereyay, feb we mete af Uhliges fw the terk, a PI nant ey rh ‘The enperimieniinnt ol a.
 Horrentiit she hare, cing rea Soda hbeadla rk iy fewer ol Minelers oper, Rira pry taverns
 Sesunl ae with inumetire | te Ryne: ™
-sernee Ww dealin Mi 77, tho mIporintahiiews fae J Borians 9 ry 1 Bh a eae wrote ial a bet mi, ii a, Hilver, brani cra md, 1)
+sernee Ww dealin Mi 77, tho mIporintahiiews fae J Borians 9 ry 1
+Bh a eae wrote ial a bet mi, ii a,
+Hilver, brani cra md, 1)
 ee ee big |
 oe bo silos recensin itl bier 29 Sey beled: . io jonern. ve worm, Bul * ment earvanta, ‘or ;
 Sie En the waporintendont | Socopeain das al slealaiie menrt Ol
 Sana, Uhre Kinds ot, {id | ag! ‘ag aber sk
 ‘ jin: belwroen, in inherit. thie: |
-ane, Oe Keutra, tle te dh of a,7 Boveri 4b oLalin, te frwal, (0t, FQa Buiperiokenident of seeonnia. He
+ane, Oe Keutra, tle te dh of a,7
+Boveri 4b oLalin, te frwal, (0t, FQa Buiperiokenident of seeonnia. He
 
 Hovnsrianty, tet Abie edibowt _ oe ull thie sid he techeags! co eyora of ndsnes, 4 waa thie: “hp yl ani i maf coun an te ren ao
 
@@ -14625,7 +16061,8 @@ noted the eclenee ef peal Seni thekinrol:
 
 fm, BE
 | nomnphetiria, anid
-a.) Fnfiiitizeg a pevigs nial soph tlie Orvk caplodcon Oh ay eee en the vit format poliew, 37 ace, TA tn hoping wiled afier pretieim.
+a.) Fnfiiitizeg a pevigs nial soph tlie Orvk caplodcon
+Oh ay eee en the vit format poliew, 37 ace, TA tn hoping wiled afier pretieim.
 Lage nt ot rare 4 Ola trend or an
 
 ole iii wiser ant mT:
@@ -14646,7 +16083,9 @@ Bratunana, aap Vals.
 
 va ee ae be,
 
-Theft wl 1 Thirties, apa rp ii ‘herr bea ty livid 1 congue’
+Theft wl 1
+Thirties, apa rp ii
+‘herr bea ty livid 1 congue’
 
 | Threat, defined, fa
 Tine, divisious: ai Gi, Tie te
@@ -14657,7 +16096,8 @@ i itiamhiit Li, ViTh, coe marsilege theamir, 4 ‘ine a wild ie
 Toll, the Meet tee if, ike
 wine a, tea pile nonfosion, IT
 
-hap ‘a Ata, 108 wiht tet i Tradé pee ase Prone
+hap ‘a Ata, 108 wiht tet i
+Tradé pee ase Prone
 
 " hooe af
 ee
@@ -14770,7 +16210,8 @@ Pa
 
 Meaaures of tenth,
 
-For datrninting the’ equivalents of tlhe Titian Meanutres we en only proceed Ott the askan pbion fut T avatni or hasta-exiictly inhi: that wae thovith bly ite ili ver Glosaly and the only practical cwdrse ito take i at pre-
+For datrninting the’ equivalents of tlhe Titian Meanutres we en only proceed Ott the askan pbion fut T avatni or hasta-exiictly inhi: that wae thovith bly ite ili ver
+Glosaly and the only practical cwdrse ito take i at pre-
 
 ‘ormely thud viduo, From thin beste we-ncrive-nt— .
 
@@ -14803,18 +16244,24 @@ OPINIONS OF EMINENT ORIENTAL SCHOLARS
 ON THE IMPORTANC™, OF THE
 ARTHASASTRA,
 
-Mr. F. W. ‘Thomas, Lilirarian, India Offer Libriry, London, writes on (P. 465. J. BK. A, 5. for April 109.)
-“ Professor Hillebrandt has recently drawn attention to the importameé-of the work mined, portions of which have buen transioted by Mr. Shannsastry in the Mysore Review, for 1906—1009, and the Judian tatiquary for 105, artiete which lave been consulted by Mr, Vincent. Snpth for his History of Ancient India (see And 1d., pp. 120 n,, 192 a.)
-Having been fovourdd by Mr. Shaumsastry, through Mr Vineent Smith, with an opportunity of perming the proofshoots of un edition of the text, which is t appear in the Mysore Government Oriental Series, [cnn testify to the givat vile of the work, which sheds more light npn. the realities of ancient India, especially as concerns administra tion, law, trade, war, und peace, than any text which we possess, and whieh willenrich our hexiea with an Vi tot oe necession of torknical ahd other éxpressions longing to all departments of life.” —_
+Mr. F. W. ‘Thomas, Lilirarian, India Offer Libriry,
+London, writes on (P. 465. J. BK. A, 5. for April 109.)
+“ Professor Hillebrandt has recently drawn attention to the importameé-of the work mined, portions of which have buen transioted by Mr. Shannsastry in the Mysore Review, for 1906—1009, and the Judian tatiquary for 105, artiete which lave been consulted by Mr, Vincent. Snpth for his
+History of Ancient India (see And 1d., pp. 120 n,, 192 a.)
+Having been fovourdd by Mr. Shaumsastry, through Mr
+Vineent Smith, with an opportunity of perming the proofshoots of un edition of the text, which is t appear in the
+Mysore Government Oriental Series, [cnn testify to the givat vile of the work, which sheds more light npn. the realities of ancient India, especially as concerns administra tion, law, trade, war, und peace, than any text which we possess, and whieh willenrich our hexiea with an Vi tot oe necession of torknical ahd other éxpressions longing to all departments of life.” —_
 
-In hin Prefuse tothe nd wi * Asoka‘) Mr. Vineant Smith writes :— ,
+In hin Prefuse tothe nd wi * Asoka‘) Mr. Vineant
+Smith writes :— ,
 
 “The description of the Maurya eupire and wdminis= trition in. Chapter 17 pias been revised with spdcinl regard to the discovery aint partial publication by Me. Kt. Shame-<astry of the ancient treatise on the art of Government, ascribed te (jumnakya. iar Katie, the minster of Chandragapta Maurya.”
 
 Again in a note on ypmge 88 of ihe same work, Mr.
 Vincent Suiith says — ay
 
-“ Mr Et. Shamasastry is entitled to the credit of bringing to public notice. for the first time a mutmuseript of the Arthasestra and an inperfect manuscript of » commentary by Bhattaswatni on the same, which have been deposited by a Pandit in the Mysore Government Oriental Library.”
+“ Mr Et. Shamasastry is entitled to the credit of bringing to public notice. for the first time a mutmuseript of the
+Arthasestra and an inperfect manuscript of » commentary by Bhattaswatni on the same, which have been deposited by a Pandit in the Mysore Government Oriental Library.”
 
 544
 
@@ -14825,13 +16272,15 @@ Tr his letter dated Novewlayr 23, 08 to the translator, . Dr. F. Folly siya -—
 congrituiaiad on having undertaken this ‘naportant w
 and conducted. |t thius-for. :
 
-Dr. L. D. Barnett, Prafessot of Sansket, Univorsity College, London, writes in a letter dated 7th September 100, addressing the translater -—
+Dr. L. D. Barnett, Prafessot of Sansket, Univorsity
+College, London, writes in a letter dated 7th September 100, addressing the translater -—
 
 ae ‘The latter (the Arthnsastral iv ovidontlyn work wf tha highest i importance for the stady of Indian: history and law, and 1 gladly offer my tribnte of admiration for the indastry ond skill with le you have approached the tusk of translating it. . . .
 
 s
 
-D.G:A, 80, CENTRAL ARCHAEOLOC ICAL LIBRARY
+D.G:A, 80,
+CENTRAL ARCHAEOLOC ICAL LIBRARY
 
 | NEW DELHI
 ______tssue record

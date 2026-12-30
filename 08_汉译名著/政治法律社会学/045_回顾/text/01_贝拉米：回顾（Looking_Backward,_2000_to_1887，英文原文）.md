@@ -509,7 +509,8 @@ Dr. and Mrs. Leete were evidently not a little startled to learn, when they pres
 
 "Your stroll could scarcely have failed to be a very interesting one," said Mrs. Leete, as we sat down to table soon after. "You must have seen a good many new things."
 
-"I saw very little that was not new," I replied. "But I think what surprised me as much as anything was not to find any stores on Washington Street, or any banks on State. What have you done with the merchants and bankers? Hung them all, perhaps, as the anarchists wanted to do in my day?"
+"I saw very little that was not new," I replied. "But I think what surprised me as much as anything was not to find any stores on
+Washington Street, or any banks on State. What have you done with the merchants and bankers? Hung them all, perhaps, as the anarchists wanted to do in my day?"
 
 "Not so bad as that," replied Dr. Leete. "We have simply dispensed with them. Their functions are obsolete in the modern world."
 
@@ -967,7 +968,8 @@ I replied, rather vaguely, that it would certainly be very agreeable, but I did 
 
 My susceptibility to surprise had been pretty well exhausted by the numerous shocks it had received, but it was with some wonderment that I followed her into a room which I had not before entered. It was a small, cosy apartment, walled with cases filled with books.
 
-"Here are your friends," said Edith, indicating one of the cases, and as my eye glanced over the names on the backs of the volumes, Shakespeare, Milton, Wordsworth, Shelley, Tennyson, Defoe, Dickens, Thackeray, Hugo, Hawthorne, Irving, and a score of other great writers of my time and all time, I understood her meaning. She had indeed made good her promise in a sense compared with which its literal fulfillment would have been a disappointment. She had introduced me to a circle of friends whom the century that had elapsed since last I communed with them had aged as little as it had myself. Their spirit was as high, their wit as keen, their laughter and their tears as contagious, as when their speech had whiled away the hours of a former century. Lonely I was not and could not be more, with this goodly companionship, however wide the gulf of years that gaped between me and my old life.
+"Here are your friends," said Edith, indicating one of the cases, and as my eye glanced over the names on the backs of the volumes,
+Shakespeare, Milton, Wordsworth, Shelley, Tennyson, Defoe, Dickens, Thackeray, Hugo, Hawthorne, Irving, and a score of other great writers of my time and all time, I understood her meaning. She had indeed made good her promise in a sense compared with which its literal fulfillment would have been a disappointment. She had introduced me to a circle of friends whom the century that had elapsed since last I communed with them had aged as little as it had myself. Their spirit was as high, their wit as keen, their laughter and their tears as contagious, as when their speech had whiled away the hours of a former century. Lonely I was not and could not be more, with this goodly companionship, however wide the gulf of years that gaped between me and my old life.
 
 "You are glad I brought you here," exclaimed Edith, radiant, as she read in my face the success of her experiment. "It was a good idea, was it not, Mr. West? How stupid in me not to think of it before! I will leave you now with your old friends, for I know there will be no company for you like them just now; but remember you must not let old friends make you quite forget new ones!" and with that smiling caution she left me.
 
@@ -1865,7 +1867,8 @@ After sundry ineffectual attempts at parting, she finally insisted that we must 
 
 "One thing troubles me. Are you sure that you quite forgive Edith Bartlett for marrying any one else? The books that have come down to us make out lovers of your time more jealous than fond, and that is what makes me ask. It would be a great relief to me if I could feel sure that you were not in the least jealous of my great-grandfather for marrying your sweetheart. May I tell my great-grandmother's picture when I go to my room that you quite forgive her for proving false to you?"
 
-Will the reader believe it, this coquettish quip, whether the speaker herself had any idea of it or not, actually touched and with the touching cured a preposterous ache of something like jealousy which I had been vaguely conscious of ever since Mrs. Leete had told me of Edith Bartlett's marriage. Even while I had been holding Edith Bartlett's great-granddaughter in my arms, I had not, till this moment, so illogical are some of our feelings, distinctly realized that but for that marriage I could not have done so. The absurdity of this frame of mind could only be equalled by the abruptness with which it dissolved as Edith's roguish query cleared the fog from my perceptions. I laughed as I kissed her.
+Will the reader believe it, this coquettish quip, whether the speaker herself had any idea of it or not, actually touched and with the touching cured a preposterous ache of something like jealousy which I had been vaguely conscious of ever since Mrs. Leete had told me of Edith Bartlett's marriage. Even while I had been holding Edith
+Bartlett's great-granddaughter in my arms, I had not, till this moment, so illogical are some of our feelings, distinctly realized that but for that marriage I could not have done so. The absurdity of this frame of mind could only be equalled by the abruptness with which it dissolved as Edith's roguish query cleared the fog from my perceptions. I laughed as I kissed her.
 
 "You may assure her of my entire forgiveness," I said, "although if it had been any man but your great-grandfather whom she married, it would have been a very different matter."
 

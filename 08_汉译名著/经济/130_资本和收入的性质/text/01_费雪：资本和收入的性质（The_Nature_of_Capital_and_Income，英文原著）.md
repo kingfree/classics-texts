@@ -39,7 +39,8 @@ THE  NATURE   OF  CAPITAL  AND  INCOME
 
 -y^)^'
 
-THE  NATURE  OF  CAPITAL AND  INCOME
+THE  NATURE  OF  CAPITAL
+AND  INCOME
 
 BY
 IRVING  FISHER,   Ph.D.
@@ -109,12 +110,16 @@ Economic  Journal  for  permission  to  use   unaltered  some
 
 PREFACE  ix
 
-passages  from  "  What  is  Capital  ? "  1897,  "  Senses  of Capital,"  1898,  and  "  The  Role  of  Capital  in  Economic Theory,"  1898,  and  to  the  Quarterly  Journal  of  Economics for  similar  permission  with  reference  to  "Precedents  for Defining  Capital,"  1904.
+passages  from  "  What  is  Capital  ? "  1897,  "  Senses  of Capital,"  1898,  and  "  The  Role  of  Capital  in  Economic
+Theory,"  1898,  and  to  the  Quarterly  Journal  of  Economics for  similar  permission  with  reference  to  "Precedents  for Defining  Capital,"  1904.
 
-I  wish  also  to  express  my  obligations  to  the  many persons  who  have  aided  me  in  the  preparation  of  this work,  among  them  especially  my  wife ;  my  brother,  Mr.
+I  wish  also  to  express  my  obligations  to  the  many
+persons  who  have  aided  me  in  the  preparation  of  this
+work,  among  them  especially  my  wife ;  my  brother,  Mr.
 Herbert  W.  Fisher ;  my  colleagues.  Professor  Henry  C.
 Emery,  Professor  John  P.  Norton,  and  Dr.  Lester  W.
-Zartman;  and  my  friends,  Mr.  Richard  M.  Hurd  and Mr.  Orland  S.  Isbell  of  New  York  City.
+Zartman;  and  my  friends,  Mr.  Richard  M.  Hurd  and
+Mr.  Orland  S.  Isbell  of  New  York  City.
 
 IRVING  FISHER.
 New  Haven,  Conn.,  June,  1906.
@@ -271,7 +276,8 @@ Pkopekty
 36
 38
 
-CHAPTER  III Utility
+CHAPTER  III
+Utility
 
 §  1.   Desirability  vs.  satisfaction 41
 
@@ -304,7 +310,8 @@ Capital
 
 §  7.   Correct  terminology  less  important  than  correct  thinking        .  65
 
-CHAPTER  V Capital  Accounts
+CHAPTER  V
+Capital  Accounts
 
 §  1.  Senses  of  capital 66
 
@@ -374,7 +381,8 @@ Income
 
 §  8.   Conclusion 115
 
-CHAPTER  VIII Income  Accounts
+CHAPTER  VIII
+Income  Accounts
 
 §  1.   Introduction 119
 
@@ -456,7 +464,8 @@ Psychic  Income
 177
 178
 
-CHAPTER  XI Tour  Income-capital  Ratios
+CHAPTER  XI
+Tour  Income-capital  Ratios
 
 §  1.    Besume  of  previous  chapters 183
 
@@ -653,7 +662,8 @@ xviii  ANALYTICAL  TABLE   OF   CONTENTS
 
 §  22.   Buying  and  selling  futures 298
 
-CHAPTER  XVII Summary  of  Part  III  bt  Means  op  Diagrams
+CHAPTER  XVII
+Summary  of  Part  III  bt  Means  op  Diagrams
 
 §  1.  Mode  of  representation  adopted
 
@@ -673,7 +683,8 @@ CHAPTER  XVII Summary  of  Part  III  bt  Means  op  Diagrams
 
 §  9.  The  risk  element
 
-CHAPTER  XVIII General  Summary
+CHAPTER  XVIII
+General  Summary
 
 §  1.  Picture  of  capital  and  income
 
@@ -710,7 +721,8 @@ CHAPTER  XVIII General  Summary
 327
 328
 
-GLOSSARY Summary  of  Definitions 329
+GLOSSARY
+Summary  of  Definitions 329
 
 APPENDICES
 
@@ -858,7 +870,8 @@ CHAPTER  I
 WEALTH
 §   1
 
-The  term  "  wealth"  is  used  in  this  book  to  signify  material objects  owned  by  human  beings.  According  to  this  definition, an  object,  to  be  wealth,  must  conform  to  only  two conditions :  it  must  be  material,  and  it  must  be  owned.  To these,  some  writers  add  a  third  condition,  namely,  that  it must  be  useful.  But  while  utility  is  undoubtedly  an  essential attribute  of  wealth,  it  is  not  a  distinctive  one,  being implied  in  the  attribute  of  appropriation ;  hence  it  is  redundant in  a  definition.  Other  writers,  like  Cannan,  while specifying  that  an  object,  to  be  wealth,  must  be  useful, do  not  specify  that  it  must  be  owned.  They  therefore define  wealth  as  "  useful  material  objects."  This  definition, however,  includes  too  much.  Rain,  wind,  clouds,  the Gulf  Stream,  the  heavenly  bodies  —  especially  the  sun, from  which  we  derive  most  of  our  light,  heat,  and  energy —  are  all  useful,  but  are  not  appropriated,  and  so  are  not wealth  as  commonly  imderstood.  Still  other  writers insist  that  an  article,  to  be  wealth,  must  be  "exchangeable."
+The  term  "  wealth"  is  used  in  this  book  to  signify  material objects  owned  by  human  beings.  According  to  this  definition, an  object,  to  be  wealth,  must  conform  to  only  two conditions :  it  must  be  material,  and  it  must  be  owned.  To these,  some  writers  add  a  third  condition,  namely,  that  it must  be  useful.  But  while  utility  is  undoubtedly  an  essential attribute  of  wealth,  it  is  not  a  distinctive  one,  being implied  in  the  attribute  of  appropriation ;  hence  it  is  redundant in  a  definition.  Other  writers,  like  Cannan,  while specifying  that  an  object,  to  be  wealth,  must  be  useful, do  not  specify  that  it  must  be  owned.  They  therefore define  wealth  as  "  useful  material  objects."  This  definition, however,  includes  too  much.  Rain,  wind,  clouds,  the
+Gulf  Stream,  the  heavenly  bodies  —  especially  the  sun, from  which  we  derive  most  of  our  light,  heat,  and  energy —  are  all  useful,  but  are  not  appropriated,  and  so  are  not wealth  as  commonly  imderstood.  Still  other  writers insist  that  an  article,  to  be  wealth,  must  be  "exchangeable."
 But  this  restriction  would  exclude  parks.  Houses  of  Parhament,  the  Hague  Temple  of  Peace,  and  much  other trusteed  wealth ;  all  wealth,  in  fact,  which  happens  to  fall into  permanent  hands.  Although  it  is  essential  that  wealth should  be  owned,  it  is  not  essential  that  it  should  contin-
 
 3
@@ -922,7 +935,8 @@ f  crop  land grazing  land timber  land mining  land hunting  land fisheries
 
 land  improvements   -
 
-'  buildings improvements  on highways L  minor
+'  buildings improvements  on highways
+L  minor
 
 f  overhead
 
@@ -947,10 +961,12 @@ r  by  being  burned
 consumable   -!  by  being  eaten  or  drunk
 [  by  being  otherwise  used
 
-mechanical  devices animals "hard  money"
+mechanical  devices animals
+"hard  money"
 .  durable   -I  clothing  and  jewelry
 
-furniture  and  works  of  art reading  matter L  minor
+furniture  and  works  of  art reading  matter
+L  minor
 
 ^  See  the  writer's  "What  is  Capital?"  Economic  Journal,  December, 1896,  p.  516;  and  "Precedents  for  Defining  Capital,"  Quarterly Journal  of  Economics,  March,  1904.
 
@@ -973,7 +989,8 @@ Sec,  3]  WEALTH  9
 
 In  such  cases  we  say  that  the  article  is  measured by  number.  But  "number"  is  by  no  means  peculiar  to  the last-named  case.  All  measurement  implies  both  an  abstract number,  and  a  concrete  unit,  as  "ten  screws,"  "six eggs,"  or  "four  pounds-of-granulated-sugar."
 
-The  last  example  suggests  that  in  order  to  specify  fully the  unit  of  any  kind  of  wealth,  it  is  necessary  to  enumerate its  particular  attributes,  or  enough  of  them  to  distinguish it  from  other  sorts  of  wealth  with  which  it  may  become  confused. Thus,  it  is  often  necessary  to  specify  what  "grade" or  "brand"  is  meant,  as  "Grade  A,"  "Eagle  Brand," "Lackawanna"  coal.  Sometimes  the  special  sort  is  denoted by  a  trade  mark  or  hallmark.  It  is  in  this  way  that  the attributes  of  particular  kinds  of  wealth  enter  into  the  consideration of  economic  science,  and  not,  as  some  have  erroneously supposed,  separately  as  an  "immaterial"  sort  of wealth.  The  "fertility"  of  land  is  not  to  be  counted  as wealth  apart  from  the  land  itself;  it  is  the  "fertile  land" which  is  wealth.  The  "skill"  of  a  mechanic  is  not  wealth in  addition  to  the  man  himself;  it  is  the  "skilled  mechanic" who  should  be  put  in  the  category  of  wealth.
+The  last  example  suggests  that  in  order  to  specify  fully the  unit  of  any  kind  of  wealth,  it  is  necessary  to  enumerate its  particular  attributes,  or  enough  of  them  to  distinguish it  from  other  sorts  of  wealth  with  which  it  may  become  confused. Thus,  it  is  often  necessary  to  specify  what  "grade" or  "brand"  is  meant,  as  "Grade  A,"  "Eagle  Brand,"
+"Lackawanna"  coal.  Sometimes  the  special  sort  is  denoted by  a  trade  mark  or  hallmark.  It  is  in  this  way  that  the attributes  of  particular  kinds  of  wealth  enter  into  the  consideration of  economic  science,  and  not,  as  some  have  erroneously supposed,  separately  as  an  "immaterial"  sort  of wealth.  The  "fertility"  of  land  is  not  to  be  counted  as wealth  apart  from  the  land  itself;  it  is  the  "fertile  land" which  is  wealth.  The  "skill"  of  a  mechanic  is  not  wealth in  addition  to  the  man  himself;  it  is  the  "skilled  mechanic" who  should  be  put  in  the  category  of  wealth.
 
 Of  course,  the  number  expressing  the  measure  of  wealth may  be  unity,  as  for  instance,  "one  dwelling."  Sometimes there  is  only  one  article  of  the  particular  kind  in  existence.
 There  is  but  one  Battery  Park,  one  Buckingham  Palace, one  Koh-i-noor  diamond,  one  Rhynd  papyrus.  Dealers call  such  articles  "uniques."  Strictly  speaking,  every  article might  be  called  a  unique,  even  as  no  two  grains  of wheat  are  precisely  alike;  but  for  practical  purposes  we overlook  minor  differences  and  regard  articles  sufficiently similar  as  homogeneous.
@@ -984,7 +1001,8 @@ Thus  each  individual  kind  of  wealth  may  be  measured  in its  own  specia
 
 10  NATURE   OF   CAPITAL   AND   INCOME  [Chap.  I
 
-and  this  may  be  done  in  dollars  and  cents,  pounds  and  shillings, francs  and  centimes,  and  so  forth.  This  is  also  a  species of  physical  measurement,  but  involves  the  principle  of exchange.  So  much  mystery  has  surrounded  the  term ''value"  that  we  cannot  be  too  careful  to  obtain  correct and  simple  ideas  on  the  subject.  In  the  explanation  which follows,  the  concept  of  value  is  made  to  depend  on  that of  price;  that  of  price  in  turn  on  exchange;  and  finally, that  of  exchange  on  transfer.
+and  this  may  be  done  in  dollars  and  cents,  pounds  and  shillings, francs  and  centimes,  and  so  forth.  This  is  also  a  species of  physical  measurement,  but  involves  the  principle  of exchange.  So  much  mystery  has  surrounded  the  term
+''value"  that  we  cannot  be  too  careful  to  obtain  correct and  simple  ideas  on  the  subject.  In  the  explanation  which follows,  the  concept  of  value  is  made  to  depend  on  that of  price;  that  of  price  in  turn  on  exchange;  and  finally, that  of  exchange  on  transfer.
 
 An  article  of  wealth  is  said  to  be  transferred  when  it changes  owners.  It  is  to  be  observed  that  such  a  change does  not  necessarily  imply  any  change  of  place.  Ordinarily, the  transfer  of  an  article  involves  change  in  its  position. The  purchase  of  tea  or  sugar  is  accompanied  by the  delivery  of  these  articles  across  the  counter  from  dealer to  customer.  But  in  many  cases  such  a  change  of  position does  not  occur,  and  in  the  case  of  real  estate  it  is  even  impossible. This  distinction  between  change  of  ownership and  change  of  position  is  not  always  borne  in  mind.  It  is sometimes  said,  for  instance,  that  exports  and  imports must  balance  in  a  certain  manner.  But  if  by  "exports" we  mean  articles  that  are  sent  out  of  the  country,  and  by ''imports"  those  which  come  into  it,  the  proposition  will not  hold  true.  When,  some  years  ago.  Englishmen  were buying  American  breweries,  these  articles,  of  course, were  not  exported,  though  they  were  transferred  to  foreign ownership.
 
@@ -1040,9 +1058,11 @@ The  distinction  between  quantity,  price,  and  value  of wealth  may  be  se
 
 Quantity
 
-Pbice  in Wheat
+Pbice  in
+Wheat
 
-Value  in Wheat
+Value  in
+Wheat
 
 Shoes
 
@@ -1091,7 +1111,9 @@ and  value  of  wealth  are  given  in  the  Appendix  to  Chap.  I,  §  1.
 
 16  NATURE    OF   CAPITAL   AND   INCOME  [Chap.  I
 
-measurement  includes,  as  we  have  seen,  two  elements: a  unit  of  measure,  which  may  be  inaccurate ;  and  a  number or  ratio  between  the  quantity  to  be  measured  and  the  unit, which  number  may  also  be  inaccurate.  In  modern  times the  first  source  of  error  is  practically  ehminated.  Our units  of  weight  and  measure  are  standardized  by  law,  and a  pound  weight  in  CaUfornia  is  equal  to  one  in  Connecticut, within  one  part  in  many  thousand.  The  chief  source  of error,  therefore,  Hes  not  in  the  unit,  but  in  the  ratio  of  the wealth  to  that  unit.  In  retail  trade  the  inaccuracy  is  as great  as  five  per  cent,  or  greater.  Wholesale  transactions are  more  accurate.  A  large  manufacturing  concern  of Syracuse  had  its  measurement  of  the  weight  of  caustic soda  sold  in  carload  lots  compared  with  the  measurement made  by  its  customers,  and  the  results  agreed  within  one fifth  of  one  per  cent  on  two  fifty-carload  lots.  Probably the  greatest  degree  of  accuracy  ever  obtained  in  commercial measurements  is  on  the  Mint  scales  used  by  the United  States  in  Philadelphia  and  San  Francisco.  These scales  weigh  accurately  to  within  about  one  part  in  ten million.
+measurement  includes,  as  we  have  seen,  two  elements: a  unit  of  measure,  which  may  be  inaccurate ;  and  a  number or  ratio  between  the  quantity  to  be  measured  and  the  unit, which  number  may  also  be  inaccurate.  In  modern  times the  first  source  of  error  is  practically  ehminated.  Our units  of  weight  and  measure  are  standardized  by  law,  and a  pound  weight  in  CaUfornia  is  equal  to  one  in  Connecticut, within  one  part  in  many  thousand.  The  chief  source  of error,  therefore,  Hes  not  in  the  unit,  but  in  the  ratio  of  the wealth  to  that  unit.  In  retail  trade  the  inaccuracy  is  as great  as  five  per  cent,  or  greater.  Wholesale  transactions are  more  accurate.  A  large  manufacturing  concern  of
+Syracuse  had  its  measurement  of  the  weight  of  caustic soda  sold  in  carload  lots  compared  with  the  measurement made  by  its  customers,  and  the  results  agreed  within  one fifth  of  one  per  cent  on  two  fifty-carload  lots.  Probably the  greatest  degree  of  accuracy  ever  obtained  in  commercial measurements  is  on  the  Mint  scales  used  by  the
+United  States  in  Philadelphia  and  San  Francisco.  These scales  weigh  accurately  to  within  about  one  part  in  ten million.
 
 When  we  proceed  from  quantities  of  wealth  to  values, we  introduce  still  a  third  source  of  inaccuracy,  namely,  in the  price  factor  by  which  we  multiply.  This  is  especially true  if  the  price  be  merely  an  "  appraised  "  price.  The  price of  any  actual  sale  is  an  absolute  fact  and  cannot  be  said  to have  any  inaccuracy;  but  the  price  at  which  we  estimate that  a  thing  would  sell  under  certain  conditions  is  always uncertain.  In  the  case  of  staple  articles,  i.e.  articles  regularly on  the  market,  a  dealer  can  often  appraise  correctly within  one  per  cent.  Real  estate  in  certain  parts  of  a  city where  sales  are  active  can  sometimes  be  appraised  correctly within  five  or  ten  per  cent;  but  in  the  "dead"  or  out-ofthe-way  parts  of  some  towns,  where  sales  are  infrequent,  the appraisement  becomes  merely  a  rough  guess.  Again,  in the  country  districts,  while  farms  in  the  settled  parts  of
 
@@ -1147,7 +1169,8 @@ Lawyers  distinguish  between  property  rights  and  personal rights;  but,  to
 
 Sec.  3]  PEOPERTY  21
 
-the  broader  definition  of  wealth,  which  includes  human beings  even  when  free,  and  by  adopting  also  a  coextensively broad  definition  of  property  so  as  to  include  all  rights  known to  jurisprudence.  This  being  premised,  it  follows  that every  right  is  a  property  right.  No  rights  have  ever  been suggested  which  are  not  rights  to  obtain  and  enjoy  the uses  of  wealth,  either  persons  or  things.  Even  the  "right to  fife,  liberty,  and  the  pursuit  of  happiness"  is  simply one's  right  to  certain  uses  of  his  own  person.  The  rights of  a  husband  over  his  wife  and  of  a  wife  over  her  husband, and  the  reciprocal  rights  between  parents  and  children,  as well  as  all  other  rights  in  'personam,  are  claims  against  particular persons;  while  the  right  to  reputation,  to  the  free exercise  of  one's  calling,  to  immunity  from  boycott,  persecution, etc.,  are  claims  upon  the  community  generally.^ These  rights  are  not  ordinarily  called  property  rights,  just as  persons  are  not  ordinarily  called  wealth,  and  for  a  similar reason,  —  they  do  not  enter  into  trade.  When  wives were  bought  and  sold  they  were  regarded  as  wealth,  and marital  rights  as  property.  To-day,  both  are  taken  out  of commerce  and  therefore  removed  from  commercial  ideas and  terms.  The  economist  need  not,  perhaps,  absolutely insist  on  restoring  them ;  like  the  business  man,  he  is  chiefly interested  in  what  is  salable.  But  in  framing  his  definitions he  finds  it  difficult,  if  not  impossible,  to  confine  the terms  "wealth"  and  "property"  to  objects  which  are  exchangeable, without  thereby  sacrificing  simplicity  and  logical convenience,  and  excluding  certain  objects,  such  as  public parks  and  former  Enghsh  entails,  which,  though  never  sold, even  business  men  would  call  wealth  and  property  respectively. We  therefore  choose  in  this  book  to  frame  our  definitions so  as  to  include  such  elements,  even  though  they  be not  further  referred  to.  In  definitions,  it  is  usually  better to  include  too  much  rather  than  too  little,  and  in  this  case,
+the  broader  definition  of  wealth,  which  includes  human beings  even  when  free,  and  by  adopting  also  a  coextensively broad  definition  of  property  so  as  to  include  all  rights  known to  jurisprudence.  This  being  premised,  it  follows  that every  right  is  a  property  right.  No  rights  have  ever  been suggested  which  are  not  rights  to  obtain  and  enjoy  the uses  of  wealth,  either  persons  or  things.  Even  the  "right to  fife,  liberty,  and  the  pursuit  of  happiness"  is  simply one's  right  to  certain  uses  of  his  own  person.  The  rights of  a  husband  over  his  wife  and  of  a  wife  over  her  husband, and  the  reciprocal  rights  between  parents  and  children,  as well  as  all  other  rights  in  'personam,  are  claims  against  particular persons;  while  the  right  to  reputation,  to  the  free exercise  of  one's  calling,  to  immunity  from  boycott,  persecution, etc.,  are  claims  upon  the  community  generally.^
+These  rights  are  not  ordinarily  called  property  rights,  just as  persons  are  not  ordinarily  called  wealth,  and  for  a  similar reason,  —  they  do  not  enter  into  trade.  When  wives were  bought  and  sold  they  were  regarded  as  wealth,  and marital  rights  as  property.  To-day,  both  are  taken  out  of commerce  and  therefore  removed  from  commercial  ideas and  terms.  The  economist  need  not,  perhaps,  absolutely insist  on  restoring  them ;  like  the  business  man,  he  is  chiefly interested  in  what  is  salable.  But  in  framing  his  definitions he  finds  it  difficult,  if  not  impossible,  to  confine  the terms  "wealth"  and  "property"  to  objects  which  are  exchangeable, without  thereby  sacrificing  simplicity  and  logical convenience,  and  excluding  certain  objects,  such  as  public parks  and  former  Enghsh  entails,  which,  though  never  sold, even  business  men  would  call  wealth  and  property  respectively. We  therefore  choose  in  this  book  to  frame  our  definitions so  as  to  include  such  elements,  even  though  they  be not  further  referred  to.  In  definitions,  it  is  usually  better to  include  too  much  rather  than  too  little,  and  in  this  case,
 
 1  Cf.  T.  E.  Holland,  Jurisprudence,  Macmillan,  1898,  pp.  50,  80,  87,
 90,  128.
@@ -1170,7 +1193,8 @@ Sec.  4]  PROPERTY  23
 
 known  as  wealth  and  property  does  not  hold  true.  A  thorough examination  of  the  case,  however,  will  remove  this objection.
 
-Sometimes  wealth  and  property  rights  are  so  closely associated  as  to  be  confused  with  each  other,  so  that,  unless one  stops  to  consider  the  matter,  the  existence  of  the two  separate  concepts  would  not  be  suspected.  This  is true  in  the  case  of  "fee  simple,"  where  a  piece  of land  is  spoken  of  as  a  "piece  of  property."  For  practical purposes,  little  objection  can  be  raised  to  such  popular usage,  but  even  in  such  cases  strict  accuracy  requires  that the  two  ideas  should  be  distinguished.  The  distinction  is more  easily  remembered  if  we  employ  the  full  phrase  "property right."  A  loaf  of  bread  is  concrete  wealth,  not  a  property right;  the  right  to  eat  it  is  the  property.  On  the other  hand,  in  the  more  involved  cases  of  property  rights, we  encounter  the  opposite  difficulty.  The  danger  here  is  in separating  the  concepts  of  wealth  and  property  too  far, so  as  to  consider  them  as  independent  instead  of  interdependent. When  railway  shares  are  sold  in  Wall  Street,  the investor  is  prone  to  think  of  those  shares  as  entirely  detached from  any  concrete  wealth.  It  is  unlikely  that  he has  ever  seen  or  ever  will  see  the  steel  rails,  cars,  and  locomotives upon  which  those  shares  are  based;  and  indeed, the  only  concrete  object  of  which  he  is  Hkely  to  be  distinctly conscious  is  the  paper  certificate  itself.  But  it is  clear  that  this  paper  certificate  is  not  itself  the  property, but  merely  the  written  evidence  of  it  and  that  the railway  shares,  to  be  property,  involve  a  real  railway (v>^ealth)  underneath.
+Sometimes  wealth  and  property  rights  are  so  closely associated  as  to  be  confused  with  each  other,  so  that,  unless one  stops  to  consider  the  matter,  the  existence  of  the two  separate  concepts  would  not  be  suspected.  This  is true  in  the  case  of  "fee  simple,"  where  a  piece  of land  is  spoken  of  as  a  "piece  of  property."  For  practical purposes,  little  objection  can  be  raised  to  such  popular usage,  but  even  in  such  cases  strict  accuracy  requires  that the  two  ideas  should  be  distinguished.  The  distinction  is more  easily  remembered  if  we  employ  the  full  phrase  "property right."  A  loaf  of  bread  is  concrete  wealth,  not  a  property right;  the  right  to  eat  it  is  the  property.  On  the other  hand,  in  the  more  involved  cases  of  property  rights, we  encounter  the  opposite  difficulty.  The  danger  here  is  in separating  the  concepts  of  wealth  and  property  too  far, so  as  to  consider  them  as  independent  instead  of  interdependent. When  railway  shares  are  sold  in  Wall  Street,  the investor  is  prone  to  think  of  those  shares  as  entirely  detached from  any  concrete  wealth.  It  is  unlikely  that  he has  ever  seen  or  ever  will  see  the  steel  rails,  cars,  and  locomotives upon  which  those  shares  are  based;  and  indeed, the  only  concrete  object  of  which  he  is  Hkely  to  be  distinctly conscious  is  the  paper  certificate  itself.  But  it is  clear  that  this  paper  certificate  is  not  itself  the  property, but  merely  the  written  evidence  of  it  and  that  the railway  shares,  to  be  property,  involve  a  real  railway
+(v>^ealth)  underneath.
 
 That  all  wealth  involves  a  property  right  is  not  likely to  be  denied  by  any  one;  and  that  all  property  rights  involve underlying  wealth  should  be  equally  evident.  But this  is  not  the  case.  In  fact,  some  of  the  most  dangerous fallacies  which  beset  the  business  world,  including  many  of the  sophisms  of  credit,  are  due  to  the  difficulty  of  recog-
 
@@ -1356,7 +1380,8 @@ a
 
 /1^    rn     (11  _i_zi    1^.
 
-1^.2 "II
+1^.2
+"II
 
 ;3      43  j3
 
@@ -2362,7 +2387,8 @@ ft^
 28  NATURE   OF   CAPITAL  AND   INCOME  [Chap.  II
 
 fulfil  his  contract  by  furnishing  another  equally  skilful bricklayer,  no  audience  attracted  by  either  of  those  artists would  accept  in  return  for  its  entrance  money  the  performance of  any  understudy,  no  matter  how  capable.  This right  to  the  services  of  a  particular  person,  as  distinguished from  the  right  to  services  of  a  particular  character,  gives rise  to  many  curious  cases  in  law.  Similarly,  a  personal note  is  to  a  large  extent  a  claim  upon  the  person  of  the drawer,  though  also  a  claim  upon  his  other  wealth;  for both  the  man  himself  and  his  external  wealth  are  the  means of  keeping  good  the  promise  and  finally  paying  the  debt.
-Another  case  is  that  of  a  ''factor's  agreement"  or  some other  promise  by  which  a  firm  or  person  agrees  to  refrain from  certain  acts,  such  as  selling  in  competition  with  the promisee.  Some  years  ago  a  paper  manufacturer  near  New Haven  was  offered  a  round  sum  if  he  would  close  his  mills.
+Another  case  is  that  of  a  ''factor's  agreement"  or  some other  promise  by  which  a  firm  or  person  agrees  to  refrain from  certain  acts,  such  as  selling  in  competition  with  the promisee.  Some  years  ago  a  paper  manufacturer  near  New
+Haven  was  offered  a  round  sum  if  he  would  close  his  mills.
 This  he  did,  to  the  benefit  of  both  himself  and  his  former rivals,  though  not  of  the  public.  In  this  case  the  contract which  he  made  with  his  rivals  constituted  a  kind  of  property for  them ;  the  wealth  by  means  of  which  his  promise was  made  good  was  evidently  his  own  person,  together  with his  plant ;  and  the  service  performed  was  the  inactivity  of both.
 
 Good  will  is  a  less  certain  though  still  a  valuable  form of  property.  A  few  years  ago  one  of  the  largest  newspapers in  the  United  States  was  sold.  The  property  included, besides  presses,  type,  Hnotype  machines,  office  building,  etc., the  items  of  overdue  subscriptions  and  good  will.  An  overdue subscription  is  a  debt  which  constitutes  a  virtual  promise of  the  subscriber,  and  thousands  of  these  in  the  aggregate make  up  a  considerable  value.  By  good  will  is  meant something  very  similar;  namely,  the  quasi-promise  of  the subscribers  to  continue  to  pay  as  long  as  the  newspaper  is sent  to  them  and  they  are  satisfied.  These  quasi-promises are  also  property,  being  almost  equivalent  to  a  signed  agreement of  the  subscribers  to  the  effect :  "We  hereby  promise
@@ -2447,7 +2473,8 @@ The  stock  of  the  Chicago,  Burlington,  and  Quincy  Railroad was  quoted  a
 
 If  one  bears  in  mind  the  explanations  which  have  been given,  there  can  scarcely  be  any  difficulty  in  tracing  out  for each  property  right  some  underlying  wealth,  so  that  we  may give  adherence  to  the  general  principle  that  wealth  and  property are  coextensive.  That  this  is  true  as  a  "general  fact" cannot  fail  to  be  admitted  even  were  it  necessary  to  reject it  as  a  "necessary  truth."  But  if  our  definitions  of  wealth and  property  are  adopted,  it  becomes  also  a  necessary  truth.
 
-§10 Having  seen  what  property  is,  we  may  now  classify property  rights.  There  are  two  chief  classes,  complete rights  and  partial  rights.  A  complete,  or  practically complete,  right,  or  "fee  simple"  to  an  article  of  wealth,  is  a
+§10
+Having  seen  what  property  is,  we  may  now  classify property  rights.  There  are  two  chief  classes,  complete rights  and  partial  rights.  A  complete,  or  practically complete,  right,  or  "fee  simple"  to  an  article  of  wealth,  is  a
 right  to  all  those  uses  of  that  article  which  are  owned;   a
 
 ^  The  completest  account  of  railway  valuation  is  that  contained in  Bulletin  21,  "The  Commercial  Valuation  of  Railway  Operating Property,"  United  States  Census,  1905.
@@ -2794,7 +2821,8 @@ In  these  and  other  ways  have  economists  introduced,  in place  of  the  f
 
 Sec.  4]  CAPITAL  59
 
-tinction  between  one  kind  of  wealth  and  another.  As  a consequence,  their  studies  of  the  problems  of  capital  have been  full  of  confusion.  Among  the  many  confusions  ^ which  have  come  from  overlooking  the  time  distinction between  a  stock  and  a  flow  was  the  famous  wage  fund theory,  that  the  rate  of  wages  varies  inversely  with  the amount  of  capital  in  the  supposed  "wage  fund."  Mac-Culloch  wrote :  ^  —
+tinction  between  one  kind  of  wealth  and  another.  As  a consequence,  their  studies  of  the  problems  of  capital  have been  full  of  confusion.  Among  the  many  confusions  ^ which  have  come  from  overlooking  the  time  distinction between  a  stock  and  a  flow  was  the  famous  wage  fund theory,  that  the  rate  of  wages  varies  inversely  with  the amount  of  capital  in  the  supposed  "wage  fund."  Mac-
+Culloch  wrote :  ^  —
 
 "  To  illustrate  this  principle,  let  us  suppose  that  the  capital  of  a country  appropriated  to  the  payment  of  wages  would,  if  reduced  to the  standard  of  wheat,  form  a  mass  of  10,000,000  quarters;  if  the number  of  laborers  in  that  country  were  two  millions,  it  is  evident that  the  wages  of  each,  reducing  them  all  to  the  same  common standard,  would  be  five  quarters."
 
@@ -2848,7 +2876,8 @@ Theory,  English  translation,  p.  59,  n.
 
 Sec.  6]  CAPITAL  61
 
-Nicholson/  Hicks/  and  the  "Committee  [of  the  British Association  for  the  Advancement  of  Science]  on  a  Common Measm-e  of  Value  in  Direct  Taxation,"  ^  Professor  Marshall says  that  in  earlier  years  he  "invariably  thought  of capital  as  the  whole  stock  of  goods,  and  of  interest  as  the whole  of  the  usance  or  benefits  derived  from  the  use  of  that stock";*  that  "when  one  approaches  the  problem  of  distribution from  the  mathematical  point  of  view,  there  is practically  no  choice"  ^  but  to  do  so;  and  that  "wealth  in the  form  of  houses  or  private  carriages  helped  to  give  emplo3niient  to  labour  as  much  as  when  in  the  form  of  hotels or  cabs."  ®  He  expressly  concedes  what  is  really  the  chief contention  of  the  present  writer  when  he  says:  "I  concur in  his  [my]  conclusion  that  whatever  we  do  with  the  word capital,  we  cannot  solve  problems  of  capital  by  classifying wealth,"  ^  Yet  he  concludes,  "not  without  doubt,  that  it is  best  to"  ^  base  his  definition  of  capital  on  such  a  classification, purely  out  of  deference  to  what  he  conceives  to  be the  dominant  usage.
+Nicholson/  Hicks/  and  the  "Committee  [of  the  British
+Association  for  the  Advancement  of  Science]  on  a  Common Measm-e  of  Value  in  Direct  Taxation,"  ^  Professor  Marshall says  that  in  earlier  years  he  "invariably  thought  of capital  as  the  whole  stock  of  goods,  and  of  interest  as  the whole  of  the  usance  or  benefits  derived  from  the  use  of  that stock";*  that  "when  one  approaches  the  problem  of  distribution from  the  mathematical  point  of  view,  there  is practically  no  choice"  ^  but  to  do  so;  and  that  "wealth  in the  form  of  houses  or  private  carriages  helped  to  give  emplo3niient  to  labour  as  much  as  when  in  the  form  of  hotels or  cabs."  ®  He  expressly  concedes  what  is  really  the  chief contention  of  the  present  writer  when  he  says:  "I  concur in  his  [my]  conclusion  that  whatever  we  do  with  the  word capital,  we  cannot  solve  problems  of  capital  by  classifying wealth,"  ^  Yet  he  concludes,  "not  without  doubt,  that  it is  best  to"  ^  base  his  definition  of  capital  on  such  a  classification, purely  out  of  deference  to  what  he  conceives  to  be the  dominant  usage.
 
 §6
 
@@ -2904,8 +2933,10 @@ In  business  manuals  and  articles  on  practical  accounting we  find  that  
 "The  residue  will  be  the  net  worth  of  the  proprietor  — the  capital  of  the  proprietor."
 
 Inquiry  among  business  men  also  reveals  the  fact  that in  business  usage  all  wealth  is  included  in  the  term  "capital."
-It  would  astonish  a  business  man  to  have  an  economist strike  out  from  his  assets  as  non-capital  his  raw  materials, as  would  Kleinwachter ;  his  perishable  goods,  as  would Hermann;  his  fuel,  as  would  Walras;  or,  above  all,  his land,  as  would  most  of  the  classical  economists.  That  land is  capital,  business  men  all  emphatically  declare.  As  the manufacturer  would  express  it,  land  is  the  very  first  thing into  which  the  "paid-in"  capital  of  a  new  concern  is  converted. Again,  business  men  maintain  that  the  function of  any  given  wealth  has  nothing  to  do  with  its  classification as  capital.  It  need  not  be  "for  production"  nor  "for  sustaining laborers,"  nor  for  any  particular  object  whatever.
-The  only  point  on  which  some  of  them  hesitate  is  whether or  not  all  articles  in  consumers'  hands  are  capital.  The reason  for  this  hesitation  may  possibly  be  found  in  the  customs of  bookkeeping.  As  one  business  man  expressed  it, "Capital  is  simply  a  bookkeeping  term."  Consequently the  business  man  naturally  associates  the  term  with  his shop  and  not  his  home,  for  he  keeps  a  balance  sheet  in  the former  and  not  in  the  latter ;  but,  once  given  a  balance  sheet,
+It  would  astonish  a  business  man  to  have  an  economist strike  out  from  his  assets  as  non-capital  his  raw  materials, as  would  Kleinwachter ;  his  perishable  goods,  as  would
+Hermann;  his  fuel,  as  would  Walras;  or,  above  all,  his land,  as  would  most  of  the  classical  economists.  That  land is  capital,  business  men  all  emphatically  declare.  As  the manufacturer  would  express  it,  land  is  the  very  first  thing into  which  the  "paid-in"  capital  of  a  new  concern  is  converted. Again,  business  men  maintain  that  the  function of  any  given  wealth  has  nothing  to  do  with  its  classification as  capital.  It  need  not  be  "for  production"  nor  "for  sustaining laborers,"  nor  for  any  particular  object  whatever.
+The  only  point  on  which  some  of  them  hesitate  is  whether or  not  all  articles  in  consumers'  hands  are  capital.  The reason  for  this  hesitation  may  possibly  be  found  in  the  customs of  bookkeeping.  As  one  business  man  expressed  it,
+"Capital  is  simply  a  bookkeeping  term."  Consequently the  business  man  naturally  associates  the  term  with  his shop  and  not  his  home,  for  he  keeps  a  balance  sheet  in  the former  and  not  in  the  latter ;  but,  once  given  a  balance  sheet,
 
 1"  Economic  Aspects  of  Accounting  and  Auditing,"  Journal  of Accountancy,  April,  1906,  p.  482.  Cf .  Victor  Branford,  Economics  and Accountancy,  London  (Gee  &  Co.),  1901,  and  Charles  E.  Sprague,  The Accountancy  of  Investment,  New  York  (Business  Publishing  Co.),  1904, p.  12.
 
@@ -3000,7 +3031,8 @@ Inasmuch  as  the  stock  certificates  were  issued  at  the formation  of  the
 
 of  to  the  present  capital.  Recapitalization  may  be  effected, however,  by  recalling  the  stock  certificates  or  issuing new  ones.  In  these  ways  the  nominal  or  book  value may  be  either  decreased  or  increased.  It  is  sometimes scaled  down  because  of  shrinking  assets,  and  often  increased because  of  new  subscriptions  or  expanding  assets.  If,  for instance,  the  original  capital  was  $100,000,  and  the  present capital  (that  is,  including  surplus  and  undivided  profits) is  $200,000,  it  would  be  possible,  in  order  that  the  total certificates  outstanding  might  become  $200,000,  and  the surplus  and  undivided  profits  be  enrolled  as  capital,  to issue  free  to  each  stockholder  stock  certificates  of  a  face value  equal  to  those  already  held.  In  practice,  however, such  a  proceeding  is  very  rare.  Ordinarily  the  stock certificates  remain  as  originally,  and  merely  increase  in value.  Thus,  if  the  present  capital  is  as  in  the  above example,  $200,000,  whereas  the  original  capital  and  the outstanding  certificates  amount  to  only  $100,000,  the market  value  of  the  shares  will  be  double  the  face  value; for  the  stockholders  own  a  total  of  $200,000,  represented by  certificates  of  the  face  value  of  $100,000.
 
-If,  however,  we  attempt  to  verify  such  a  relation  by reference  to  the  company's  books,  we  shall  find  some  discrepancies in  the  results.  For  instance,  the  Second  National Bank  of  New  York  had,  at  a  recent  statement,  a  total capital,  surplus,  and  undivided  profits  of  $1,295,952.59,  of which  the  original  capital  was  only  $300,000.  We  should expect,  therefore,  that  the  stock  certificates,  amounting to  $300,000,  would  be  worth  $1,295,952.59,  or,  in  other words,  that  each  $100  of  stock  certificates  would  be  worth $432.  The  actual  selling  price,  however,  is  found  to  be $700.  Again,  the  Fourth  National  Bank  of  New  York City  had  a  total  capital,  surplus,  and  undivided  profits  of
+If,  however,  we  attempt  to  verify  such  a  relation  by reference  to  the  company's  books,  we  shall  find  some  discrepancies in  the  results.  For  instance,  the  Second  National Bank  of  New  York  had,  at  a  recent  statement,  a  total capital,  surplus,  and  undivided  profits  of  $1,295,952.59,  of which  the  original  capital  was  only  $300,000.  We  should expect,  therefore,  that  the  stock  certificates,  amounting to  $300,000,  would  be  worth  $1,295,952.59,  or,  in  other words,  that  each  $100  of  stock  certificates  would  be  worth $432.  The  actual  selling  price,  however,  is  found  to  be $700.  Again,  the  Fourth  National  Bank  of  New  York
+City  had  a  total  capital,  surplus,  and  undivided  profits  of
 $5,700,000,  of  which  $3,000,000  was  capital.    From  this
 
 Sec.  3]  CAPITAL  ACCOUNTS  71
@@ -3127,7 +3159,8 @@ This  is  required  by  law  in  many  cases,  as  in  that  of  insurance compa
 74  NATURE   OF   CAPITAL  AND   INCOME  [Chap,  V
 
 the  value  of  the  assets.  Sometimes  this  is  done  systematically, as  in  the  case  of  stock-jobbing  concerns.  Unscrupulous promoters  often  invest  the  sums  entrusted  to  them by  confiding  stockholders,  in  unwise  or  fraudulent  ways.
-For  instance,  we  may  imagine  an  Oil  Well  Company  in California,  of  the  type  called  "stock-producing  wells," which  borrows  $50,000  and  collects  $50,000  more  from  the sale  of  stock  (at  par),  and  with  this  $100,000  purchases land  of  friends  at  a  fancy  price,  collusively  providing  that the  proceeds  be  returned  in  large  part  to  the  promoter.
+For  instance,  we  may  imagine  an  Oil  Well  Company  in
+California,  of  the  type  called  "stock-producing  wells," which  borrows  $50,000  and  collects  $50,000  more  from  the sale  of  stock  (at  par),  and  with  this  $100,000  purchases land  of  friends  at  a  fancy  price,  collusively  providing  that the  proceeds  be  returned  in  large  part  to  the  promoter.
 In  such  a  case  the  books  of  the  bubble  concern  will  show the  following  figures :  —  ^
 
 Assets  Liabilities
@@ -3253,7 +3286,8 @@ other  methods  of  stock-watering  are  possible.  A  common one  is  to  allow
 
 It  is  sometimes  said  that  stock-watering  is  not  wrong, as  long  as  all  the  terms  and  conditions  are  known.  This is  much  Hke  saying  that  lying  is  not  wrong,  provided  everybody knows  that  it  is  lying;  for  a  false  balance  sheet is  only  one  form  of  a  false  statement,  and,  ordinarily,  a false  statement  is  made  with  intent  to  deceive.  The  object may  be,  for  instance,  to  mislead  intending  bondholders  by making  them  believe  that  there  is  a  larger  security  for  their loans  than  actually  exists.  We  see  here  one  reason  why honest  men  often  undervalue  their  assets.  They  prefer, if  there  is  any  error  in  their  valuations,  that  the  error shall  be  against  themselves  rather  than  in  their  favor; in  other  words,  that  their  representations  as  to  financial strength  shall  be  well  within  the  truth.  Yet  it not  infrequently  happens  that  undervaluations  of  assets may,  like  overvaluations,  serve  the  purposes  of  dishonesty, —  to  "bear"  the  speculative  market,  for  instance.
 
-Many  attempts  have  been  made  to  prevent  the  frauds which  result  from  stock-watering.  For  instance,  the  State or  National  governments  compel  publicity  of  accounts  in the  case  of  insurance  companies,  national  banks,  and  interstate railways.  The  stock  exchanges  require  similar  pub-Hcity  in  regard  to  "listed"  securities.  Any  company  whose securities  are  listed  on  the  New  York  Stock  Exchange must  pubUsh  its  assets  and  habilities  at  stated  intervals.
+Many  attempts  have  been  made  to  prevent  the  frauds which  result  from  stock-watering.  For  instance,  the  State or  National  governments  compel  publicity  of  accounts  in the  case  of  insurance  companies,  national  banks,  and  interstate railways.  The  stock  exchanges  require  similar  pub-
+Hcity  in  regard  to  "listed"  securities.  Any  company  whose securities  are  listed  on  the  New  York  Stock  Exchange must  pubUsh  its  assets  and  habilities  at  stated  intervals.
 But  this  rule  is  too  general  to  be  very  effective.  In  some cases  the  law  requires  the  entire  nominal  capital  to  be  paid into  the  company,  in  cash  or  securities  at  their  market value,  as  in  the  case  of  national  banks. ^
 
 1  Revised  Statutes,  §  5140  (Act  June  3,  1864,  §  13).
@@ -3323,7 +3357,8 @@ assessments.
 
 §13
 
-When  bankruptcy  occurs,  the  claims  of  creditors  are settled  in  one  of  three  ways:  through  an  agreement  of "composition,"  by  which  the  creditor  agrees  to  take what  he  can  get  and  excuse  the  debtor  for  the  difference; through  an  assignment  by  the  debtor  of  his  assets to  his  creditors;  or  through  foreclosure  by  the  holder  of some  obligation.
+When  bankruptcy  occurs,  the  claims  of  creditors  are settled  in  one  of  three  ways:  through  an  agreement  of
+"composition,"  by  which  the  creditor  agrees  to  take what  he  can  get  and  excuse  the  debtor  for  the  difference; through  an  assignment  by  the  debtor  of  his  assets to  his  creditors;  or  through  foreclosure  by  the  holder  of some  obligation.
 
 The  final  result  of  bankruptcy  will  be  either  liquidation, by  which  the  business  assets  are  sold  and  distributed  and the  business  wound  up ;  or  reorganization,  by  which  the business  is  continued  and  the  habilities  are  entirely  changed in  character.  In  the  case  of  companies  with  large  fixed capital,  as,  for  instance,  raihoads,  reorganization  is  the usual  result,  and  the  old  bondholders  often  become  the stockholders,  the  old  stockholders  surrendering  their  rights altogether.  While  this  reorganization  is  being  effected, the  affairs  of  the  company  are  administered  by  a  receiver appointed  by  the  bankruptcy  court.  He  calls  in  all  the stock  and  bonds,  and  issues  temporary  receiver's  certificates. These  in  turn  are  exchanged  for  the  new  securities when  ready.  However,  the  bondholder  seldom  wishes  to assume  his  right  of  control  and  become  a  stockholder,  and is  usually  offered  instead  the  option  of  cash  or  some  new security  similar  in  kind  to  that  which  he  held  before,  but less  in  amount.  He  is  apt  to  accept  one  of  these  alternatives, realizing  that  to  foreclose  and  take  possession  is likely  to  be  more  troublesome,  and,  in  the  end,  less  advantageous. Thus  the  losses  of  the  old  company  are  "written off,"  and  the  reorganized  company  starts  afresh  with  a  clean set  of  books.  The  change  is  simply  a  change  in  the  forms of  ownership  of  wealth  and  in  the  individual  owners.
 
@@ -3576,7 +3611,8 @@ Due  from  "X's  business "    .    .     $10,000
 
 $50,000
 
-In  the  second  account  there  is  no  counterbalancing Uability.  For  real  persons,  then,  assets  and  habiUties  are not  equal.  If  they  were,  the  summation  of  their  balance sheets  would  yield  simply  zero!  If  we  would  avoid  this absurdity,  we  must  either  omit  the  capital-balance  from the  liabilities  side,  or  if  for  the  moment  we  place  it  there, we  must,  as  in  the  above  example,  carry  it  forward  to  the opposite  side  of  another  account,  which  amounts  to  the same  thing  in  the  end.
+In  the  second  account  there  is  no  counterbalancing
+Uability.  For  real  persons,  then,  assets  and  habiUties  are not  equal.  If  they  were,  the  summation  of  their  balance sheets  would  yield  simply  zero!  If  we  would  avoid  this absurdity,  we  must  either  omit  the  capital-balance  from the  liabilities  side,  or  if  for  the  moment  we  place  it  there, we  must,  as  in  the  above  example,  carry  it  forward  to  the opposite  side  of  another  account,  which  amounts  to  the same  thing  in  the  end.
 
 §3
 
@@ -3627,7 +3663,8 @@ Railway         50,000
 $190,000
 
 The  appearance  of  the  capital  inventory  is  thus  changed.
-Formerly,  the  items  of  property-rights  in  it  included  part rights,  as  stocks  and  bonds;  now  they  consist  only  of complete  property-rights  The  items  still  consist,  strictly speaking,  solely  of  property  rights  —  the  right  to  the residence,  the  right  to  the  farm,  etc.  But,  since  the complete  right  to  any  article  of  wealth  is  best  expressed in  terms  of  the  article  of  wealth  itself,  instead  of  the  long phrase,  the  "right  to  a  residence,"  we  merely  use "residence."  The  property  no  longer  veils  the  wealth beneath  it,  and  the  inventory,  which  before  was  called an  inventory  of  property-capital,  is  now  also  an  inventory of  wealth-capital.
+Formerly,  the  items  of  property-rights  in  it  included  part rights,  as  stocks  and  bonds;  now  they  consist  only  of complete  property-rights  The  items  still  consist,  strictly speaking,  solely  of  property  rights  —  the  right  to  the residence,  the  right  to  the  farm,  etc.  But,  since  the complete  right  to  any  article  of  wealth  is  best  expressed in  terms  of  the  article  of  wealth  itself,  instead  of  the  long phrase,  the  "right  to  a  residence,"  we  merely  use
+"residence."  The  property  no  longer  veils  the  wealth beneath  it,  and  the  inventory,  which  before  was  called an  inventory  of  property-capital,  is  now  also  an  inventory of  wealth-capital.
 
 Sec.  3]  CAPITAL   SUMMATION  95
 
@@ -3691,7 +3728,8 @@ Income  has  already  been  defined  as  a  flow  through  a period  of  time  a
 It  is  no  exaggeration  to  say  that  at  present  the  state  of  |
 economic  opinion  on  this  important  subject  is  deplorably  I confused  and  conflicting.  Many  writers  fail  to  construct any  definition  whatever,  either  because  they  find  the  task too  difficult,  or  because  they  deem  the  concept  too  obvious to  require  definition.  And  those  who  do  set  themselves the  task  of  reaching  a  working  concept  of  income  do  not find  it  an  easy  one ;  and  authors  often  confess  dissatisfaction with  their  own  results.
 
-The  definitions  which  are  given  are  usually  vague.* Their  authors,  often  able  and  distinguished,  and  keenly alive  to  the  difficulties  of  the  subject,  seem  to  take  refuge
+The  definitions  which  are  given  are  usually  vague.*
+Their  authors,  often  able  and  distinguished,  and  keenly alive  to  the  difficulties  of  the  subject,  seem  to  take  refuge
 
 ^  F®r  a  collection  of  conflicting  definitions  see  Appendix  to  Chap.
 VII,  §  1.
@@ -3701,7 +3739,8 @@ VII,  §  1.
 102  NATURE   OF   CAPITAL  AND   INCOME        [Chap.  VII
 
 in  an  obscure  and  ambiguous  phraseology.^  Were  it  not for  an  instinctive  feeling  that  there  exists  a  definite  incomeconcept,  the  repeated  failure  to  formulate  it  might  lead  one to  conclude  that  it  is  not  susceptible  of  any  exact  and  rigorous definition,  and  that  the  best  course  is  to  abandon  its search  as  futile  Kleinwachter,  who  wrote  a  book  especially devoted  to  this  subject,  specifically  takes  this  course.
-He  states  that  there  is  no  useful  concept  of  income,^ His  idea  is  that,  originally,  merchants  attempted  to  keep  a record  of  their  transactions  by  counting  the  money  which they  received  and  disbursed,  and  that,  in  consequence  of this,  arose  the  "illusory"  notion  that  through  some  such record  the  complete  economic  standing  of  an  individual  or firm  could  be  expressed.  He  observes,  that  such  a  complete picture  could  not  be  obtained  by  recording  merely the  incomings  and  outgoings  of  money,  but  should include  Hkewise  the  incomings  and  outgoings  of  every  other kind  of  wealth.^  A  complete  record,  he  states,  would alone  cover  the  required  ground.  So-called  statistics  of  income are,  he  maintains,  merely  a  makeshift  for  such  a  record.* But  why  should  the  possibility  of  a  concept  of  income be  rejected  because  it  does  not  reveal  a  "  complete"  picture of  an  individual's  economic  condition  ?  On  the  same  plea we  might  also  reject  the  possibility  of  a  concept  of  capital.
+He  states  that  there  is  no  useful  concept  of  income,^
+His  idea  is  that,  originally,  merchants  attempted  to  keep  a record  of  their  transactions  by  counting  the  money  which they  received  and  disbursed,  and  that,  in  consequence  of this,  arose  the  "illusory"  notion  that  through  some  such record  the  complete  economic  standing  of  an  individual  or firm  could  be  expressed.  He  observes,  that  such  a  complete picture  could  not  be  obtained  by  recording  merely the  incomings  and  outgoings  of  money,  but  should include  Hkewise  the  incomings  and  outgoings  of  every  other kind  of  wealth.^  A  complete  record,  he  states,  would alone  cover  the  required  ground.  So-called  statistics  of  income are,  he  maintains,  merely  a  makeshift  for  such  a  record.* But  why  should  the  possibility  of  a  concept  of  income be  rejected  because  it  does  not  reveal  a  "  complete"  picture of  an  individual's  economic  condition  ?  On  the  same  plea we  might  also  reject  the  possibility  of  a  concept  of  capital.
 
 ^  E.g.  F.  Y.  Edgeworth,  Falgrave's  Dictionary  of  Political  Economy, article,  "Income,"  Vol.  II,  p.  374:  —
 
@@ -3875,7 +3914,9 @@ tary Political  Economy;  and  "What  is  Capital?"  Economic  Journal,
 
 Sec.  8J  INCOME  117
 
-also  harmonizes  with  what  Professor  Marshall  ^  calls the  "usance"  of  wealth,  and  with  the  psychological concepts  of  income  in  President  Hadley's  Economics^  in Professor  Flux's  Economic  Principles,^  and  in  Professor Fetter's  Principles  of  Economics.*  Finally,  it  harmonizes more  closely  than  at  first  glance  might  be  supposed,  with the  etymological  and  popular  meaning  of  income.  Income from  any  source  is  what  comes  in  from  that  source.
+also  harmonizes  with  what  Professor  Marshall  ^  calls the  "usance"  of  wealth,  and  with  the  psychological concepts  of  income  in  President  Hadley's  Economics^  in
+Professor  Flux's  Economic  Principles,^  and  in  Professor
+Fetter's  Principles  of  Economics.*  Finally,  it  harmonizes more  closely  than  at  first  glance  might  be  supposed,  with the  etymological  and  popular  meaning  of  income.  Income from  any  source  is  what  comes  in  from  that  source.
 The  income  from  any  capital  is  what  that  capital  brings  in to  its  owner,  no  matter  what  may  be  the  form  of  benefit brought  in.  If  the  capital  serves  to  bring  in  money,  the income  is  ''money-income."  If  it  serves  to  bring  in  crops or  products,  as  does  a  self-supporting  farm,  the  income  is of  another  form.  If  it  serves  to  bring  in  enjoyable  comforts, as  does  a  dwelling  house,  the  income  is  of  a  still different  form.  But  in  all  cases,  the  essential  fact  is  that the  capital  performs  service,  —  accomplishes  something desired.
 
 As  this  usage  makes  income  include  all  money-income,  it cannot  be  maintained  that  it  conflicts  with  commercial usage.  It  may  be  objected  by  the  unreflecting  that  by including  non-monetary  elements  it  includes  too  much; but  many  —  often  all  —  of  the  non-monetary  benefits  conferred by  capital  are  recognized  as  income  by  economists, as  well  as  by  such  men  of  affairs  as  have  studied  the subject  with  care.  A  business  man  who  had  bought  a yacht  remarked:  "It's  a  good  investment,  and  I  get  my dividends  every  Saturday  afternoon  when  I  take  a  sail  in it."  And  the  writer  has  never  had  any  difficulty  in  persuading other  business  men  of  the  propriety  of  such  usage.
@@ -3964,7 +4005,8 @@ come"or  "yield"  (in  German,  ertrag).     Similarly,  when  the  farmer
 Sec.  2]  INCOME  ACCOUNTS  123
 
 Next  year  we  may  suppose  that  the  house  is  found  to have  rotted  beams,  is  condemned,  and  must  be  abandoned or  torn  down.  Its  services  are  ended,  but  the  land  is  still good  and  the  owner  can  build  a  new  house.  This  operation consmnes,  let  us  say,  the  first  six  months  of  the  year  1901, so  that  during  that  period  there  is  no  income,  but  only  outgo.
-During  the  second  half  of  the  year  the  house  is  occupied  and its  use  is  valued  at  $600.  In  the  first  six  months  not  only did  the  "house  and  lot"  fail  to  yield  any  income,  but  on  the contrary  occasioned  an  expense.  The  cost  of  production  of the  house  was  a  disservice;  for  this  was  an  "undesirable event"  occasioned  by  the  house  and  lot.  It  was  withstood only  for  the  sake  of  future  services  which  it  would  bring  in its  wake.  It  was  not  itself  a  desirable  event.  When  we say,  then,  that  any  event  is  undesirable,  we  make  abstraction of  future  compensations.  All  disservices  are "necessary  evils";  they  lead  to  good,  but  are  themselves evils.
+During  the  second  half  of  the  year  the  house  is  occupied  and its  use  is  valued  at  $600.  In  the  first  six  months  not  only did  the  "house  and  lot"  fail  to  yield  any  income,  but  on  the contrary  occasioned  an  expense.  The  cost  of  production  of the  house  was  a  disservice;  for  this  was  an  "undesirable event"  occasioned  by  the  house  and  lot.  It  was  withstood only  for  the  sake  of  future  services  which  it  would  bring  in its  wake.  It  was  not  itself  a  desirable  event.  When  we say,  then,  that  any  event  is  undesirable,  we  make  abstraction of  future  compensations.  All  disservices  are
+"necessary  evils";  they  lead  to  good,  but  are  themselves evils.
 
 We  have,  then,  the  following  account :  —
 
@@ -4087,7 +4129,8 @@ the  net  incomes  from  each  individual  article  of  property which  he  hold
 
 §6
 
-To  illustrate  this,  let  us  consider  the  case  of  a  lawyer hving  in  a  rented  house,  but  owning  the  furniture.  We shall  assume,  for  simplicity,  that  his  property  is  grouped under  the  following  nine  heads:  (1)  stocks  and  bonds, (2)  lease  of  house  (including  not  only  the  privilege  of  occupancy but  also  the  obligation  to  pay  rent),  (3)  furniture of  house,  (4)  other  household  supplies,  especially  food, (5)  money  and  bank  account,  (6)  claim  on  servants  (including not  only  the  claim  on  their  work  but  also  the  obligation to  pay  wages),  (7)  like  claims  on,  coupled  with  obligations from,  office  clerks,  (8)  his  own  person,  (9)  "  etc."  We shall  take,  as  the  time  interval,  a  period  of  a  month.
+To  illustrate  this,  let  us  consider  the  case  of  a  lawyer hving  in  a  rented  house,  but  owning  the  furniture.  We shall  assume,  for  simplicity,  that  his  property  is  grouped under  the  following  nine  heads:  (1)  stocks  and  bonds,
+(2)  lease  of  house  (including  not  only  the  privilege  of  occupancy but  also  the  obligation  to  pay  rent),  (3)  furniture of  house,  (4)  other  household  supplies,  especially  food, (5)  money  and  bank  account,  (6)  claim  on  servants  (including not  only  the  claim  on  their  work  but  also  the  obligation to  pay  wages),  (7)  like  claims  on,  coupled  with  obligations from,  office  clerks,  (8)  his  own  person,  (9)  "  etc."  We shall  take,  as  the  time  interval,  a  period  of  a  month.
 
 During  the  month,  the  stocks  and  bonds  bring  in  checks aggregating  $2,000  and  the  lawyer  buys  new  securities  to the  extent  of  $500.  His  total  net  income,  therefore,  during this  particular  month  from  this  particular  group  of property  rights  is  $1500.  Under  his  lease  he  enjoys  a month's  use  of  a  house,  this  use  being  regarded  by  him  as worth,  let  us  say,  exactly  what  it  costs,  or  $100  a  rnonth.
 Since  the  lease  yields  him  $100  worth  of  shelter  and  costs him  $100  in  money,  it  leaves  no  net  income.  His  furniture yields  him  comfort  worth  $50,  from  which  cost  of repairs,  etc.,  amounting  to  $30,  has  to  be  deducted,  leaving a  balance  of  $20.  His  stock  of  food  and  similar  suppUes  yields  him  the  board  of  himself  and  family  for  the month,  worth  $150 ;  but  the  cost  of  replenishing  this  stock and  the  services  of  cook  and  waitress  in  preparing  and serving  it  absorb,  let  us  say,  all  of  this  sum,  leaving  for the  month  no  net  income  from  the  pantry's  stock.
@@ -4118,7 +4161,8 @@ Income,
 
 Outgo
 
-Net Income
+Net
+Income
 
 Profit  and
 
@@ -4269,7 +4313,8 @@ Investments,     in
 
 and  bonds
 Rent    ....
-Furniture  repairs Cost  of  food
+Furniture  repairs
+Cost  of  food
 Servants   .    .     .
 Clerk  hire      .     .
 "Etc."      .     .     .
@@ -4477,15 +4522,18 @@ designate  those  stages  by  different  names  or  not.    A  "sap-
 
 148  NATURE   OF   CAPITAL   AND   INCOME  [Chap.  IX
 
-ling"  grows  into  a  "tree."  We  may,  if  we  choose,  consider the  sapUng  as  one  category  and  the  tree  as  another.  In this  case  the  "sapUng"  performs  a  service  at  the  moment it  becomes  a  "tree,"  just  as  the  "tree"  performs  one  later when  it,  in  turn,  becomes  "lumber";  but  no  effect  on social  income  is  produced,  because,  if  we  credit  the  sapUng with  the  value  of  the  tree,  we  must  debit  the  tree  with  the cost  of  the  sapling.  Likewise  we  may  arbitrarily  designate the  moment  when  a  "calf"  becomes  a  "cow,"  or  when "new"  wine  becomes  "old,"  without  disturbing  the  income accounts  of  society;  for  such  events  are  always  two-faced and  cancel  themselves  out  in  the  total.  We  may,  in  fact, mark  any  stage  whatever  in  the  course  of  production  by  an arbitrary  Une,  and  regard  the  passage  across  this  Hne  as  a service  on  the  part  of  the  capital  on  one  side  of  the  line and  a  disservice  on  the  part  of  the  capital  on  the  other  side.
+ling"  grows  into  a  "tree."  We  may,  if  we  choose,  consider the  sapUng  as  one  category  and  the  tree  as  another.  In this  case  the  "sapUng"  performs  a  service  at  the  moment it  becomes  a  "tree,"  just  as  the  "tree"  performs  one  later when  it,  in  turn,  becomes  "lumber";  but  no  effect  on social  income  is  produced,  because,  if  we  credit  the  sapUng with  the  value  of  the  tree,  we  must  debit  the  tree  with  the cost  of  the  sapling.  Likewise  we  may  arbitrarily  designate the  moment  when  a  "calf"  becomes  a  "cow,"  or  when
+"new"  wine  becomes  "old,"  without  disturbing  the  income accounts  of  society;  for  such  events  are  always  two-faced and  cancel  themselves  out  in  the  total.  We  may,  in  fact, mark  any  stage  whatever  in  the  course  of  production  by  an arbitrary  Une,  and  regard  the  passage  across  this  Hne  as  a service  on  the  part  of  the  capital  on  one  side  of  the  line and  a  disservice  on  the  part  of  the  capital  on  the  other  side.
 
 §4
 
-The  second  class  of  interactions  is  transportation,  or  the change  in  place  of  wealth.  It  is  a  very  thin  Hne  which separates  this  class  from  the  preceding  class.  Transforming or  producing  wealth  consists  of  changing  the  position of  its  parts  relatively  to  each  other  ;  transporting  wealth is  changing  the  position  of  that  wealth  as  a  whole.  But "part"  and  "whole"  are  themselves  loose  and  relative terms.  Bookbinding  is  a  transformation  or  production  of wealth;  it  assembles  the  paper,  leather,  thread,  and  paste into  a  whole  book.  Delivering  books  to  a  library  is  transportation. Yet  the  library  is,  in  a  sense,  a  whole ;  and  to assemble  books  into  a  classified  and  organized  Ubrary  is  to make  a  whole  out  of  parts.  The  distinction  between  transformation and  transportation  is  thus  merely  one  of  convenience. Many  writers  prefer  to  include  them  both  under "production."  We  prefer  to  include  them  under  the  less ambiguous  and  more  inclusive  rubric  "interactions,"  and our  object  here  is  not  to  emphasize  their  difference,  but
+The  second  class  of  interactions  is  transportation,  or  the change  in  place  of  wealth.  It  is  a  very  thin  Hne  which separates  this  class  from  the  preceding  class.  Transforming or  producing  wealth  consists  of  changing  the  position of  its  parts  relatively  to  each  other  ;  transporting  wealth is  changing  the  position  of  that  wealth  as  a  whole.  But "part"  and  "whole"  are  themselves  loose  and  relative terms.  Bookbinding  is  a  transformation  or  production  of wealth;  it  assembles  the  paper,  leather,  thread,  and  paste into  a  whole  book.  Delivering  books  to  a  library  is  transportation. Yet  the  library  is,  in  a  sense,  a  whole ;  and  to assemble  books  into  a  classified  and  organized  Ubrary  is  to make  a  whole  out  of  parts.  The  distinction  between  transformation and  transportation  is  thus  merely  one  of  convenience. Many  writers  prefer  to  include  them  both  under
+"production."  We  prefer  to  include  them  under  the  less ambiguous  and  more  inclusive  rubric  "interactions,"  and our  object  here  is  not  to  emphasize  their  difference,  but
 
 Sec.  5]  INCOME   SUMMATION  149
 
-their  similarity.  The  same  principle  of  equal  and  opposite services  appUes  to  both.  When  merchandise  is  changed from  one  warehouse  to  another,  the  first  warehouse  is credited  with  the  change  and  the  second  debited.  The warehouse  which  has  rendered  up  the  merchandise  has done  a  service;  that  which  has  received  it  has  done  a disservice.  A  banker  who  takes  money  from  his  vault  and puts  it  in  his  till  will,  if  he  keeps  separate  accounts  for  the two,  credit  the  vault  and  debit  the  till.  When  wheat  is imported  from  Canada,  that  nation  is  credited  and  the United  States  is  debited  with  the  value  of  the  operation.
+their  similarity.  The  same  principle  of  equal  and  opposite services  appUes  to  both.  When  merchandise  is  changed from  one  warehouse  to  another,  the  first  warehouse  is credited  with  the  change  and  the  second  debited.  The warehouse  which  has  rendered  up  the  merchandise  has done  a  service;  that  which  has  received  it  has  done  a disservice.  A  banker  who  takes  money  from  his  vault  and puts  it  in  his  till  will,  if  he  keeps  separate  accounts  for  the two,  credit  the  vault  and  debit  the  till.  When  wheat  is imported  from  Canada,  that  nation  is  credited  and  the
+United  States  is  debited  with  the  value  of  the  operation.
 We  may,  as  in  the  case  of  continuous  productive  processes, divide  up  transportation  districts  by  any  arbitrary lines,  and  consider  the  passage  of  any  articles  across  those lines  as  an  interaction.
 
 §5
@@ -4510,7 +4558,8 @@ This  shelter  alone  remains  as  the  income  from  the  house after  the  ren
 
 Again,  a  railway  yields  as  its  income  solely  the  natural one  of  transporting  goods  and  passengers.  Its  owners  sell this  transportation  service  for  money  and  regard  the  railway simply  as  a  money  maker;  but  to  the  shippers  and passengers  this  same  money  is  an  expense  and  exactly  offsets the  railway's  money  earnings.  Of  the  three  items  — money  income  of  the  road,  money  outgo  of  its  patrons, and  transportation  —  the  first  two  mutually  cancel  and leave  only  the  third,  transportation,  as  the  real  contribution of  the  railway  to  the  sum  total  of  income.
 
-We  see,  then,  that  the  method  of  couples,  applied  to buyer  and  seller,  denudes  all  capital  of  its  so-called "money-income,"  and  lays  bare  the  only  income  it  can really  produce,  the  natural  income.  We  see  that  capital is  not  a  money-making  machine,  but  that  its  income  to society  is  simply  its  services  of  production,  transportation, and  gratification.  The  income  from  the  farm  is  the yielding  of  its  crops ;  from  the  mine,  the  production  of  its ore;  from  the  factory,  its  transformation  of  raw  into  finished products;  from  commercial  capital,  its  passage  of goods  from  producer  to  consumer;  from  articles  in  consumers' hands,  their  enjoyment  or  so-called  "  consumption."
+We  see,  then,  that  the  method  of  couples,  applied  to buyer  and  seller,  denudes  all  capital  of  its  so-called
+"money-income,"  and  lays  bare  the  only  income  it  can really  produce,  the  natural  income.  We  see  that  capital is  not  a  money-making  machine,  but  that  its  income  to society  is  simply  its  services  of  production,  transportation, and  gratification.  The  income  from  the  farm  is  the yielding  of  its  crops ;  from  the  mine,  the  production  of  its ore;  from  the  factory,  its  transformation  of  raw  into  finished products;  from  commercial  capital,  its  passage  of goods  from  producer  to  consumer;  from  articles  in  consumers' hands,  their  enjoyment  or  so-called  "  consumption."
 
 Similar  principles  apply  to  outgo,  no  part  of  which,  for society,  exists  in  money  form.  The  great  bulk  of  what  merchants call  "cost  of  production,"  expense,  or  outgo,  consists of  money  costs  which  carry  with  them  their  own  cancellation. For  manufacturers,  merchants,  and  other  business men,  almost  every  outgo  is  an  expense,  i.e.  consists  of  a money  payment.  Such  money  payments  are  for  wages,
 raw  materials,  rent,  and  interest  charges.     Now  all  these
@@ -4537,7 +4586,8 @@ cloth;  the  cloth  goes  from  the  warehouse  to  the  tailor; the  tailor  co
 
 Should  we  stop  our  accounts,  however,  at  earlier  points in  the  series,  the  uncanceled  fringe  will  be  not  consumers' services,  but  the  positive  side  of  intermediate  services  or interactions.  The  negative  side  will  not  appear,  as  it  belongs to  later  stages  in  the  series.  This  will  all  be  clear,  if we  put  the  matter  in  figures,  stage  by  stage.  The  following are  the  items  for  the  logging  camp  above  mentioned, in  the  accounts  of  its  owner :  —
 
-Income  Account  for  Logging  Camp  for  Year  1900 Income  Outgo
+Income  Account  for  Logging  Camp  for  Year  1900
+Income  Outgo
 
 Production  of  logs $50,000  (Omitted)
 
@@ -4547,7 +4597,8 @@ Income  Account  for  Logging  Camp  and  Sawmill  for  1900
 
 Capital  Source
 
-Logging  camp Sawmill
+Logging  camp
+Sawmill
 
 Income
 
@@ -5414,7 +5465,8 @@ but  pain,'  she  continually  said  in  her  letters,  'makes  my  life  suppor
 prenticeship  is,  as  it  were,  an  investment  in  the  body,  to  be returned  at  a  later  time  (with  interest),  just  as  the  planting of  a  tree  is  an  investment  in  the  tree  in  order  that  its fruit  may  be  secured  in  later  years.  At  the  time  of  tree planting  there  is  no  net  income,  for  the  work  credited  the tree  planter  is  debited  the  tree;  it  is  only  when  in  after years  the  tree  bears  fruit  or  other  product  that  any  return is  obtained  from  the  planting.  Similarly,  the  work  of teaching  the  apprentice  should  be  credited  to  the  teacher and  debited  to  the  apprentice's  body ;  the  final  satisfactions will  not  come  until  the  acquired  knowledge  becomes effective.  All  this  can  be  faithfully  recorded  only  in  the complete  accounting  which  includes  subjective  income.
 
 The  same  principles  apply  to  any  training  or  education for  a  profession.  When  a  young  man  studies  law,  medicine, journalism,  music,  or  prepares  for  any  other  profession, he  is  investing  in  his  own  person,  with  the  hope  that the  sums  thus  invested  may  ultimately  be  returned  to  him (with  interest).  The  same  is  true  of  physical  training.
-Many  of  the  most  successful  men  are  those  who,  Uke President  Roosevelt,  in  early  life  saw  the  wisdom  of developing  a  strong  body,  and  in  consequence  have  increased their  productive  power  in  mature  years.
+Many  of  the  most  successful  men  are  those  who,  Uke
+President  Roosevelt,  in  early  life  saw  the  wisdom  of developing  a  strong  body,  and  in  consequence  have  increased their  productive  power  in  mature  years.
 
 §5
 
@@ -5452,7 +5504,8 @@ This  principle  holds  true  whether  we  stop  our  accounts  at the  bodily  
 The  employer  counts  his  pay  roll  as  cost  of  production, but  the  laborer  counts  it  as  earnings.
 
 Glimpses  of  the  fact  that  all  objective  costs  are  always  also objective  income,  and  therefore  disappear  in  the  final  summation, are  occasionally  found  in  the  books,  especially those  on  land  and  interest,  although  the  points  of  view  have been  variable  and  uncertain.  There  have  been  long  discussions as  to  whether  rent  enters  into  cost  of  production.
-The  question  has  by  many  been  negatively  answered.^ Bohm-Bawerk  has  also  maintained  that  interest  was  not
+The  question  has  by  many  been  negatively  answered.^
+Bohm-Bawerk  has  also  maintained  that  interest  was  not
 
 ^  See  the  interesting  remarks  of  Jevons  in  the  preface  to  his  Theory of  Political  Economy,  3d  ed.,  1888,  p.  xlvii.
 
@@ -5470,7 +5523,8 @@ When  we  turn,  however,  to  subjective  income,  we  find  the case  somewhat
 
 Thus,  to  revert  to  the  income  account  of  the  lawyer.  We found  that  his  net  income  consisted  of  the  use  of  house  $100, use  of  furniture  $50,  use  of  food  $150,  and  other  uses  $2500, making  a  total  of  $2800.  But  if  we  include  the  lawyer's own  person  in  our  accounts,  we  should  have  to  enter,  in addition  to  all  the  previous  items  of  income,  the following :  —
 
-Capital Source
+Capital
+Source
 
 Income
 Satisfactions     from
@@ -5581,7 +5635,8 @@ Interactions
 
 between  objective  wealth
 
-and  body  of  owner (final  objective  services)
+and  body  of  owner
+(final  objective  services)
 
 nutrition
 
@@ -5707,7 +5762,8 @@ It  was  on  this  basis,  in  fact,  that  Francis  Walker  applied the  Ricard
 
 On  the  other  hand,  if  we  fix  our  attention  on  value  return, we  find  it  indeed  true  that  the  value  return  called  the  rate  of interest  on  "capital"  (however  narrowly  capital  may  be conceived)  is  uniform,  but  we  find  it  equally  true  that  the value  return  on  land  is  also  uniform ;  for  land  which  yields a  high  rent  will  have  a  correspondingly  high  value,  and,  in consequence,  the  ratio  of  the  rental  to  the  value  will  be exactly  the  same  as  for  lower  grades.
 
-Other  examples  of  confusion  might  be  cited.  We  find some  of  them  in  the  cruder  theories  of  interest.  The "naive"  productivity  theory,^  for  instance,  confuses  phys-
+Other  examples  of  confusion  might  be  cited.  We  find some  of  them  in  the  cruder  theories  of  interest.  The
+"naive"  productivity  theory,^  for  instance,  confuses  phys-
 
 ^  See  Bohm-Bawerk,  Capital  and  Interest,  English  translation,  1888, pp.  120-141.
 
@@ -5827,7 +5883,8 @@ We  have  then  two  methods  of  defining  interest.  In both  of  them  the  t
 
 §5
 
-We  have  defined  the  rate  of  interest  both  in  the "price"  and  the  "premium"  sense.  The  question  now arises  whether  these  two  concepts  are  interchangeable.
+We  have  defined  the  rate  of  interest  both  in  the
+"price"  and  the  "premium"  sense.  The  question  now arises  whether  these  two  concepts  are  interchangeable.
 Under  certain  conditions  they  are,  and  under  others  they are  not.  Cases  in  which  the  two  are  interchangeable  are shown  in  the  following  propositions.
 
 ^  For  the  mathematical  relations  involved,  see  Appendix  to  Chap.
@@ -5904,7 +5961,8 @@ Equivalent  Rates  of  Interest,  Discount,  and  Capitalization
 
 A
 
-Mate  of Interest
+Mate  of
+Interest
 
 B
 
@@ -5991,7 +6049,8 @@ XIII,  §  1.
 
 NATURE   OF   CAPITAL  AND   INCOME      [Chap.  XIII
 
-stant  a  year  hence;  B" ,  that  two  years  hence;  B'" ,  three years  hence;  and  B^^\  t  years  hence.  AB  represents  any present  value,  A'5'  the  "  amount ' '  of  this  sum  one  year  hence, A"B"  the  ''amount"  two  years  hence,  etc.  Consequently, AB  also  represents  the  present  value  of  A'B'  due  one  year hence,  or  of  A"B"  due  two  years  hence,  or  of  A'-'^B^'^  due t  years  hence.  The  curve  AA(*)  is  an  "  exponential  curve," this  being  the  name  given  to  a  curve  which  ascends  in  geo-
+stant  a  year  hence;  B" ,  that  two  years  hence;  B'" ,  three years  hence;  and  B^^\  t  years  hence.  AB  represents  any present  value,  A'5'  the  "  amount ' '  of  this  sum  one  year  hence, A"B"  the  ''amount"  two  years  hence,  etc.  Consequently,
+AB  also  represents  the  present  value  of  A'B'  due  one  year hence,  or  of  A"B"  due  two  years  hence,  or  of  A'-'^B^'^  due t  years  hence.  The  curve  AA(*)  is  an  "  exponential  curve," this  being  the  name  given  to  a  curve  which  ascends  in  geo-
 
 B'        B"       B"'
 
@@ -6120,7 +6179,8 @@ It  has  been  explained^  that  the  present  value  of  a  tenyear  annuity  i
 
 Sec.  7]  VALUE   OF  CAPITAL  213
 
-A  perpetual  annuity  beginning  in  ten  years  will  thus  be worth  $125 — in  ten  years.  To-day,  therefore,  it  is  worth, by  discounting  at  four  per  cent,  (^^>  or  $84.45.  The "total  discount"  is,  therefore,  $125  less  $84.45,  or  $40.55.
+A  perpetual  annuity  beginning  in  ten  years  will  thus  be worth  $125 — in  ten  years.  To-day,  therefore,  it  is  worth, by  discounting  at  four  per  cent,  (^^>  or  $84.45.  The
+"total  discount"  is,  therefore,  $125  less  $84.45,  or  $40.55.
 We  need  to  add  to  this  the  other  element  in  the  bond, namely,  the  present  value  of  the  so-called  "principal"  of $100  due  in  ten  years.  Discounted  at  four  per  cent,  this is  worth  (1^10,  or  $67.56.  Combining  our  two  figures  we Lave,  for  the  value  of  the  bond,  $40.55  +  $67.56,  or  $108.11.
 We  find,  therefore,  that  a  so-called  five  per  cent  bond
 
@@ -6977,7 +7037,8 @@ use   is  the  more  valuable.     In  case  the  city  is  growing
 
 rapidly,  it  may  happen  that  in  certain  quarters,  although the  present  use  for  dwelling  purposes  is  more  important,  in a  few  years  the  locality  will  cease  to  be  a  residence  quarter and  the  land  will  be  needed  for  business  purposes.  In  such cases,  it  may  ''pay"  to  keep  the  land  out  of  present  use  entirely and  reserve  it  until  the  city  has  grown  so  as  to  make it  profitable  to  erect  a  business  block.  If  the  land  were  now encumbered  with  a  dwelling,  either  the  possibility  of  its subsequent  use  for  business  purposes  would  be  cut  off, or  the  profit  from  its  conversion  to  those  purposes  would  be impaired  by  the  prior  destruction  and  waste  of  the  dwelling.
 Under  such  circumstances  it  would  usually  happen  that speculators  would  buy  up  and  hold  the  land.  The  manner in  which  the  gain  presents  itself  to  them  is  simply  as  a  prospective rise  in  value  from  the  growth  of  the  city;  they therefore  buy  the  land  to  sell  it  later  at  a  higher  price.
-Such  a  speculator  is  commonly  regarded  as  keeping  land "out  of  use."  He  is,  however,  only  deferring  the  use,  and, if  he  has  foresight,  is  no  more  to  be  condemned  than  the wise  speculator  on  the  wheat  exchange,  whose  work,  as  is well  known,  operates  to  conserve  the  supply  of  wheat.  The speculator  thus  tends  to  bring  about  the  best  utihzation  of the  land  in  the  sense  that,  out  of  several  alternative  income streams  which  the  land  might  be  made  to  yield,  that  one  is selected  which  possesses  for  him  the  maximum  present value.  In  general  it  is  probable  that  the  best  uses  of  the  land for  the  public  also  are  found  in  this  way.  The  latter  conclusion does  not,  however,  absolutely  follow  from  the  former, since  the  "  best "  uses  are  not  necessarily  those  which have  the  greatest  market  value;  but  those  who  would prevent  all  land  speculation  will  at  least  need  to  adduce other  arguments  than  that  speculation  "keeps  land  out  of use,"  before  they  have-  proven  their  case;  for  wise  land speculation  means  simply  the  discriminating  choice,  out  of  a number  of  uses,  of  that  use  or  series  of  uses  which  affords to-day  the  greatest  present  value.
+Such  a  speculator  is  commonly  regarded  as  keeping  land
+"out  of  use."  He  is,  however,  only  deferring  the  use,  and, if  he  has  foresight,  is  no  more  to  be  condemned  than  the wise  speculator  on  the  wheat  exchange,  whose  work,  as  is well  known,  operates  to  conserve  the  supply  of  wheat.  The speculator  thus  tends  to  bring  about  the  best  utihzation  of the  land  in  the  sense  that,  out  of  several  alternative  income streams  which  the  land  might  be  made  to  yield,  that  one  is selected  which  possesses  for  him  the  maximum  present value.  In  general  it  is  probable  that  the  best  uses  of  the  land for  the  public  also  are  found  in  this  way.  The  latter  conclusion does  not,  however,  absolutely  follow  from  the  former, since  the  "  best "  uses  are  not  necessarily  those  which have  the  greatest  market  value;  but  those  who  would prevent  all  land  speculation  will  at  least  need  to  adduce other  arguments  than  that  speculation  "keeps  land  out  of use,"  before  they  have-  proven  their  case;  for  wise  land speculation  means  simply  the  discriminating  choice,  out  of  a number  of  uses,  of  that  use  or  series  of  uses  which  affords to-day  the  greatest  present  value.
 
 Sec.  10]  VALUE   OF   CAPITAL  223
 
@@ -7174,7 +7235,8 @@ In  these  examples  the  value-return  exceeds  the  rate of  interest.  Revers
 232  NATURE   OF   CAPITAL  AND   INCOME      [Chap.  XIV
 
 that  no  product  can  be  obtained  until  the  end  of  ten  years..
-We  may  suppose  that  then  the  yield  is  worth  $1000  a  year during  the  ensuing  (second)  decade,  after  which  it  will  be worth  $2000  a  year  forever.  It  may  be  shown  that  the present  value  of  the  forest,  reckoned  on  a  five  per  cent  basis, is  about  $20,000.  This  would  be  the  discounted  value  of  an annuity  of  $1000  a  year,  whose  commencement  is  deferred ten  years  from  the  date  of  investment,  and  which  then runs  ten  years,  plus  the  discounted  value  of  a  perpetual annuity  of  $2000  a  year  beginning  twenty  years  in  the future.  On  the  five  per  cent  basis,  the  forest  will, in  ten  years  from  the  present,  be  worth  about  $32,000 (this  being  the  discounted  value  of  an  immediate  ten-year annuity  of  $1000  followed  by  a  perpetuity  of  $2000)..
+We  may  suppose  that  then  the  yield  is  worth  $1000  a  year during  the  ensuing  (second)  decade,  after  which  it  will  be worth  $2000  a  year  forever.  It  may  be  shown  that  the present  value  of  the  forest,  reckoned  on  a  five  per  cent  basis, is  about  $20,000.  This  would  be  the  discounted  value  of  an annuity  of  $1000  a  year,  whose  commencement  is  deferred ten  years  from  the  date  of  investment,  and  which  then runs  ten  years,  plus  the  discounted  value  of  a  perpetual annuity  of  $2000  a  year  beginning  twenty  years  in  the future.  On  the  five  per  cent  basis,  the  forest  will, in  ten  years  from  the  present,  be  worth  about  $32,000
+(this  being  the  discounted  value  of  an  immediate  ten-year annuity  of  $1000  followed  by  a  perpetuity  of  $2000)..
 Twenty  years  from  the  present,  the  forest  will  be  worth $40,000  (this  being  the  discounted  value  of  $2000  a  year forever).  The  forest  land  therefore  rises  gradually  in  value from  $20,000  to  $32,000  in  the  first  decade,  during  which  no income  is  realized,  and  continues  to  rise,  though  less  rapidly, to  $40,000  in  the  second  decade,  during  which  there  is realized  the  comparatively  small  income  of  $1000  a  year.
 The  rate  of  return,  therefore,  at  the  beginning,  being  the  quotient of  the  income  realized  divided  by  the  capital,  is  jpoo, or  zero.  The  rate  of  return  evidently  remains  zero  throughout the  first  decade.  At  the  beginning  of  the  second  decade the  rate  is  evidently  ~^,  or  3.1  per  cent;  at  the  beginning of  the  third  decade  it  is  ^,  or  5  per  cent.  We  see, therefore,  that  in  this  case  the  rate  of  value-return  gradually rises  from  zero  to  a  height  equal  to  the  rate  of  interest.
 
@@ -7190,11 +7252,16 @@ EARNINGS   AND   INCOME
 obliges  us  to  do,  that  all  these  are  definitely  foreseen  at  the start,  the  colt  would  be  worth  the  discounted  value  (at  5 per  cent)  of  all  these,  or  about  $135.  It  will  therefore yield  during  the  first  year  a  return  of  ^,  or  —  15  per  cent.
 The  value-return  for  the  second  year,  reckoned  on  its  capitalvalue  taken  at  the  beginning  of  that  year,  is  ^,  or  6  per cent;  on  the  third  year  ^,  or  13  per  cent,  on  the  fifteenth year  about  jg,  or  100  per  cent.  The  entire  series  may  be seen  from  the  following  table :  —
 
-Income DTJKING  Yeab
+Income
+DTJKING  Yeab
 
-Capitalvalue  AT Beginning  of Year
+Capital-
+value  AT
+Beginning  of
+Year
 
-Rate OF  Retubn
+Rate
+OF  Retubn
 
 1st  year
 
@@ -7378,7 +7445,8 @@ EAKNINGS   AND   INCOME
 
 241
 
-contribution  to  the  depreciation  fund  is  evidently For  at  the  end  of  the  first  year,  before  the  income  is  received, the  capital-value  will,  under  the  supposed  conditions, become  not  $1070,  but  only  $1040.  The  first  item of  income,  $70,  is  then  received.  This  being  deducted from  $1040  leaves  $970,  which  is  $30  short  of  the  original
+contribution  to  the  depreciation  fund  is  evidently
+For  at  the  end  of  the  first  year,  before  the  income  is  received, the  capital-value  will,  under  the  supposed  conditions, become  not  $1070,  but  only  $1040.  The  first  item of  income,  $70,  is  then  received.  This  being  deducted from  $1040  leaves  $970,  which  is  $30  short  of  the  original
 
 Fig.  8.
 
@@ -7403,7 +7471,8 @@ The  operation  of  the  depreciation  fund  presupposes  that it  is  possible 
 
 §  7
 
-In  close  relation  to  a  depreciation  fund  is  the  "sinking fund"  employed  by  governments  as  a  means  of  meeting large  obligations —  in  particular  of  meeting  the  "principal" of  public  debts.  Needless  obscurity  has  enveloped  the "sinking  fund,"  especially  since  the  intricate  but  fallacious theories  of  Price  and  Pitt.
+In  close  relation  to  a  depreciation  fund  is  the  "sinking fund"  employed  by  governments  as  a  means  of  meeting large  obligations —  in  particular  of  meeting  the  "principal" of  public  debts.  Needless  obscurity  has  enveloped  the
+"sinking  fund,"  especially  since  the  intricate  but  fallacious theories  of  Price  and  Pitt.
 
 The  annual  contribution  to  the  depreciation  fund  was  the difference  between  the  income  actually  experienced  and an  ideal  perpetual  annuity  of  the  same  present  value.
 A  sinking  fund,  however,  is  formed  from  the  difference between  income  (or  more  commonly  outgo)  actually  expe-
@@ -7445,7 +7514,8 @@ Sec.  9]  EARNINGS  AND   INCOME  247
 
 and  outgo,  the  income  at  any  point  consisting  of  the  sum of  the  ordinates  above  the  base  Kne  AC^,  and  the  outgo of  the  sum  of  the  ordinates  below.
 
-This  case  brings  into  juxtaposition  two  different  points of  view  from  which  the  interest  on  capital  may  be  considered. Professor  J.  B.  Clark  conceives  of  interest as  the  net  difference  between  the  rate  of  total  income and  rate  of  total  outgo  at  any  point,  and  compares this  net  return  with  the  capital-value  as  it  exists  at  that point.  This  concept  treats  the  outgo  or  cost  of  production as  simultaneous  with  the  income,  that  is,  it  takes  into  consideration any  small  section  of  the  curves  in  Figure  9 contained  between  any  tv/o  vertical  lines  a  short  interval apart.  Professor  Bohm-Bawerk,  on  the  other  hand,  always thinks  of  cost  of  production  as  preceding  income.  He fixes  his  attention  on  the  elementary  income  stream  ABC, and  contrasts  the  outgo  or  cost  between  A  and  B  with  the later  income  between  B  and  C.  These  two  points  of  view are  evidently  quite  reconcilable,  though  their  authors  do not  seem  to  have  realized  the  fact.  Each  carries  his  own special  point  of  view  throughout  his  treatment  of  capital and  interest.  Professor  Bohm-Bawerk  regards  interest  as an  agio,  or  premium,  found  by  contrasting  the  positive  income return  between  B  and  C  with  the  investment  or  outgo between  A  and  B,  whereas  Professor  Clark  regards  interest as  the  ratio  between  a  perpetual,  uniform  flow  of  income  and the  capital-value  of  the  entire  stock.  In  short,  Bohm-Bawerk  has  in  mind  what  we  have  called  in  the  previous chapter  the  premium  concept  of  interest,  and  Clark, the  price  concept  of  interest.
+This  case  brings  into  juxtaposition  two  different  points of  view  from  which  the  interest  on  capital  may  be  considered. Professor  J.  B.  Clark  conceives  of  interest as  the  net  difference  between  the  rate  of  total  income and  rate  of  total  outgo  at  any  point,  and  compares this  net  return  with  the  capital-value  as  it  exists  at  that point.  This  concept  treats  the  outgo  or  cost  of  production as  simultaneous  with  the  income,  that  is,  it  takes  into  consideration any  small  section  of  the  curves  in  Figure  9 contained  between  any  tv/o  vertical  lines  a  short  interval apart.  Professor  Bohm-Bawerk,  on  the  other  hand,  always thinks  of  cost  of  production  as  preceding  income.  He fixes  his  attention  on  the  elementary  income  stream  ABC, and  contrasts  the  outgo  or  cost  between  A  and  B  with  the later  income  between  B  and  C.  These  two  points  of  view are  evidently  quite  reconcilable,  though  their  authors  do not  seem  to  have  realized  the  fact.  Each  carries  his  own special  point  of  view  throughout  his  treatment  of  capital and  interest.  Professor  Bohm-Bawerk  regards  interest  as an  agio,  or  premium,  found  by  contrasting  the  positive  income return  between  B  and  C  with  the  investment  or  outgo between  A  and  B,  whereas  Professor  Clark  regards  interest as  the  ratio  between  a  perpetual,  uniform  flow  of  income  and the  capital-value  of  the  entire  stock.  In  short,  Bohm-
+Bawerk  has  in  mind  what  we  have  called  in  the  previous chapter  the  premium  concept  of  interest,  and  Clark, the  price  concept  of  interest.
 
 §10
 
@@ -7496,13 +7566,15 @@ EARNINGS  AND   INCOME
 
 251
 
-which  it  will  yield  $100  a  year ;  and  from  the  third, a  year  for  6  years  ^  and  nothing  thereafter.  The  burden of  the  three  taxes  on  these  three  brothers  will  under  these conditions  be  exactly  equal,  when  the  three  are  compared by  means  of  their  present  values.  Each  brother  could ''compound"  for  his  taxes  (that  is,  could  pay  a  fixed  sum in  advance  in  lieu  of  the  annual  sums)  at  the  same  cost, namely,  SIOOO ;  for  SIOOO  is  the  sum  in  present  cash  which is  equivalent  respectively  to  $50  a  year  forever ;  to  $100  a year  beginning  14  years  hence;  and  to  $200  a  year  for  6 years.  But  turning  now  to  the  spurious  interpretation  of income  as  the  value  of  uses  plus  the  accumulation  of  capital, or  the  value  of  uses  less  the  depreciation  of  capital,  we find  that  the  three  brothers  would  be  very  unequally  taxed.
+which  it  will  yield  $100  a  year ;  and  from  the  third, a  year  for  6  years  ^  and  nothing  thereafter.  The  burden of  the  three  taxes  on  these  three  brothers  will  under  these conditions  be  exactly  equal,  when  the  three  are  compared by  means  of  their  present  values.  Each  brother  could
+''compound"  for  his  taxes  (that  is,  could  pay  a  fixed  sum in  advance  in  lieu  of  the  annual  sums)  at  the  same  cost, namely,  SIOOO ;  for  SIOOO  is  the  sum  in  present  cash  which is  equivalent  respectively  to  $50  a  year  forever ;  to  $100  a year  beginning  14  years  hence;  and  to  $200  a  year  for  6 years.  But  turning  now  to  the  spurious  interpretation  of income  as  the  value  of  uses  plus  the  accumulation  of  capital, or  the  value  of  uses  less  the  depreciation  of  capital,  we find  that  the  three  brothers  would  be  very  unequally  taxed.
 The  first  would,  as  before,  pay  $50  a  year  indefinitely.
 But  the  second  who  "saves"  for  14  years,  will  be  compelled Second  Brother
 
 Capital
 
-So-called " Income "
+So-called
+" Income "
 
 Tax
 
@@ -7621,19 +7693,22 @@ Third  Brother
 
 Capital
 
-So-called "Income"
+So-called
+"Income"
 
 Tax
 
 Theeeoit
 
-True Income
+True
+Income
 
 Tax
 
 Theeeon
 
-At  beginning In  1  year
+At  beginning
+In  1  year
 
 In  2  years  .
 
@@ -7703,12 +7778,14 @@ And  yet  this  procedure  is  very  common  in  practice.  It amounts  to  taxi
 §  13
 
 In  the  example  which  has  been  given  we  have  supposed each  brother  to  be  possessed  of  a  fixed  and  definite  annuity.
-We  have  considered  the  effect  of  an  income  tax  on  these properties,  according  to  the  incorrect  interpretation  of "income."  It  often  if  not  usually  happens,  however,  that the  owner  of  a  property  may  use  it  in  any  one  of  many  ways, and  thus  derive  from  it  any  one  of  many  income  streams.
+We  have  considered  the  effect  of  an  income  tax  on  these properties,  according  to  the  incorrect  interpretation  of
+"income."  It  often  if  not  usually  happens,  however,  that the  owner  of  a  property  may  use  it  in  any  one  of  many  ways, and  thus  derive  from  it  any  one  of  many  income  streams.
 We  have  seen  in  the  previous  chapter  that  the  choice  between the  different  methods  of  using  the  property  will  depend on  the  question.  Which  source  of  income  possesses  the greatest  present  value?  An  income  tax  laid  according  to the  correct  idea  of  income  would  not  disturb  the  comparative merits  of  these  different  income  streams;  but  if income  be  interpreted  to  include  savings,  the  tax  would
 
 254  NATURE    OF   CAPITAL   AND   INCOME      [Chap.  XIV
 
-disturb  them  greatly.  The  effect  of  such  a  tax  as  was illustrated  in  the  example  of  the  three  brothers  would  be  to discourage  the  uses  of  capital  which  involve  waiting.  In fact,  this  discouraging  effect  is  well  recognized  and  applauded by  the  single-tax  advocates,  although  they  overlook the  inequities  involved.  According  to  them,  it  is right  to  discourage  waiting,  and  no  speculation  in  real  estate such  as  was  described  in  a  previous  chapter  should  be  permitted. They  would  tax  all  increase  of  value  of  land  in  the manner  just  described.  Perhaps  the  most  harmful  case  of such  a  system  of  taxation  is  that  of  forest  land.  Forestry advocates  have  long  been  aware  of  the  baleful  effect  of  the taxation  of  growing  forests,  producing,  as  it  does,  wasteful and  premature  cutting,  and  have  attempted  to  secure  a reduction  or  remission  of  such  taxes.  But  the  persistent belief  that  the  annual  increment  of  value  of  such  forests  is income  and  should  be  taxed  has  hitherto  prevailed  in America,  with  the  natural  consequence  that  the  owners  of these  forests  have  cut  them  when  they  should  have  allowed them  to  grow.  In  Europe,  a  longer  experience  in  forestry has  led,  in  some  cases,  to  a  more  rational  system.  "  Baden exempts  newly  established  forests  from  tax  for  twenty years  (law  of  1886).  In  Austria  they  are  exempt  for twenty-five  years  (law  of  1869).  In  France  three-fourths of  the  land  tax  is  remitted  for  thirty  years."  ^  Even  a small  tax,  when  laid  on  forest  land  which  will  yield  no timber  for  fifty  years,  becomes  a  very  serious  drain  in  the long  run.^
+disturb  them  greatly.  The  effect  of  such  a  tax  as  was illustrated  in  the  example  of  the  three  brothers  would  be  to discourage  the  uses  of  capital  which  involve  waiting.  In fact,  this  discouraging  effect  is  well  recognized  and  applauded by  the  single-tax  advocates,  although  they  overlook the  inequities  involved.  According  to  them,  it  is right  to  discourage  waiting,  and  no  speculation  in  real  estate such  as  was  described  in  a  previous  chapter  should  be  permitted. They  would  tax  all  increase  of  value  of  land  in  the manner  just  described.  Perhaps  the  most  harmful  case  of such  a  system  of  taxation  is  that  of  forest  land.  Forestry advocates  have  long  been  aware  of  the  baleful  effect  of  the taxation  of  growing  forests,  producing,  as  it  does,  wasteful and  premature  cutting,  and  have  attempted  to  secure  a reduction  or  remission  of  such  taxes.  But  the  persistent belief  that  the  annual  increment  of  value  of  such  forests  is income  and  should  be  taxed  has  hitherto  prevailed  in
+America,  with  the  natural  consequence  that  the  owners  of these  forests  have  cut  them  when  they  should  have  allowed them  to  grow.  In  Europe,  a  longer  experience  in  forestry has  led,  in  some  cases,  to  a  more  rational  system.  "  Baden exempts  newly  established  forests  from  tax  for  twenty years  (law  of  1886).  In  Austria  they  are  exempt  for twenty-five  years  (law  of  1869).  In  France  three-fourths of  the  land  tax  is  remitted  for  thirty  years."  ^  Even  a small  tax,  when  laid  on  forest  land  which  will  yield  no timber  for  fifty  years,  becomes  a  very  serious  drain  in  the long  run.^
 
 §14
 
@@ -7769,7 +7846,8 @@ $290,000  $290,000
 
 258  NATURE   OF   CAPITAL  AND   INCOME         [Chap.  XV
 
-Income  Account  during  Year  1900 Capital  Source  Income  Outgo  Net
+Income  Account  during  Year  1900
+Capital  Source  Income  Outgo  Net
 
 Factory  Product  .     $40,000     Running    ex-
 
@@ -7794,7 +7872,8 @@ CAPITAL   AND   INCOME   ACCOUNTS
 
 259
 
-Capital  Account  at  Beginning  of  Year  1901 Assets  Liabilities
+Capital  Account  at  Beginning  of  Year  1901
+Assets  Liabilities
 
 Factory S290,000     Bonds
 
@@ -7807,7 +7886,8 @@ $100,000
 
 $290,000
 
-Capital  Account  at  End  of  Year  1901 Assets  Liabilities
+Capital  Account  at  End  of  Year  1901
+Assets  Liabilities
 
 Factory $300,000     Bonds
 
@@ -7815,7 +7895,8 @@ Capital  and  surplus    .
 
 $300,000
 
-Income  Account  during  Year  1901 Capital  Source  Income  Outgo
+Income  Account  during  Year  1901
+Capital  Source  Income  Outgo
 
 Factory        Product  .     $40,000     Running     ex-
 penses     .     .      $15,000
@@ -7848,7 +7929,8 @@ $45,500
 
 Had  the  repair  bill  been  distributed  over  the  two  years, the  dividends  to  the  stockholders,  instead  of  being  S20,000 the  first  year  and  less  than  nothing  the  second,  would  have been  $10,000  in  each.  In  order  to  make  their  income  thus stable  and  "standard"  instead  of  irregular,  it  is  only  necessary to  employ  a  special  repair  fund.  This  accumulates  for a  few  years  as  a  separate  investment,  and  is  then  converted back  into  the  plant  itself,  which  meanwhile  will have  continued  its  depreciation.  We  shall  assume  that  this plan  is  adopted,  beginning  with  the  year  1902,  for  which  the capital  and  income  accounts  will  be  as  follows :  —
 
-Capital  Account  at  Beginning  op  Year  1902 Assets  Liabilities
+Capital  Account  at  Beginning  op  Year  1902
+Assets  Liabilities
 
 Factory $300,000     Bonds $100,000
 
@@ -7860,7 +7942,8 @@ $300,000
 
 260  NATURE   OF   CAPITAL   AND   INCOME         [Chap.  XV
 
-Capital  Account  at  End  of  Year  1902 Assets  Ldabilities
+Capital  Account  at  End  of  Year  1902
+Assets  Ldabilities
 
 Factory $290,000
 
@@ -7999,7 +8082,8 @@ During  the  next  year,  we  shall  suppose,  the  extraordinary repairs  again
 
 NATURE   OF  CAPITAL  AND   INCOME        [Chap.  XV
 
-Capital  Account  at  Beginning  op  Year  1904 A  sse  is  Liabilities
+Capital  Account  at  Beginning  op  Year  1904
+A  sse  is  Liabilities
 
 Factory $279,500     Bonds
 
@@ -8007,7 +8091,8 @@ Repair  fund        .     .     .         20,500     Capital  and  surplus    .
 
 $300,000
 
-Capital  Account  at  End  of  Year  1904 Assets  Liabilities
+Capital  Account  at  End  of  Year  1904
+Assets  Liabilities
 
 Factory    (exclusive   of
 
@@ -8162,7 +8247,8 @@ We  have  seen  that  capital-value  increases  as  an  anticipated installment 
 
 266  NATURE   OF   CAPITAL  AND   INCOME      [Chap.  XVI
 
-the  owner  of  a  farm  takes  risks  as  to  the  effect  of  sun and  rain  and  other  meteorological  conditions,  as  well  as risks  of  the  ravages  of  fire,  insects,  and  other  pests.  In buying  an  overcoat  a  man  takes  some  risk  as  to  its  effectiveness in  excluding  cold,  and  as  to  the  length  of  time  it will  continue  to  be  serviceable.  Even  what  are  called "gilt-edged"  securities  are  not  entirely  free  from  risk.  In a  sense,  therefore,  every  owner  of  property  is  a  risk-taker.
+the  owner  of  a  farm  takes  risks  as  to  the  effect  of  sun and  rain  and  other  meteorological  conditions,  as  well  as risks  of  the  ravages  of  fire,  insects,  and  other  pests.  In buying  an  overcoat  a  man  takes  some  risk  as  to  its  effectiveness in  excluding  cold,  and  as  to  the  length  of  time  it will  continue  to  be  serviceable.  Even  what  are  called
+"gilt-edged"  securities  are  not  entirely  free  from  risk.  In a  sense,  therefore,  every  owner  of  property  is  a  risk-taker.
 Some  persons  will  estimate  more  highly  than  others  the risks  taken.  From  this  fact  it  might  seem  that  there is  a  distinction  between  the  actual  risk  incurred  and  the estimate  which  individuals  put  upon  it.  But  a  little consideration  will  show  that  this  distinction  is  spurious; for,  by  the  nature  of  the  case,  chance  is  always  an  estimate.
 Chance  is  subjective.  Although  one  man's  estimate  may be  better  than  another's  through  superior  knowledge,  intuition, or  experience,  the  best  estimate  is  still  only  an  estimate, not  a  certainty.  In  the  actual  world  of  events  there  is  no uncertainty.  Aside  from  human  opinion,  there  is  no  such thing  as  chance.  To  an  omniscient  being,  all  things  are certain.
 
@@ -8171,13 +8257,15 @@ It  must  be  admitted  that  this  view  of  chance  is  not familiar  to  the 
 Sec.  1]  THE   RISK  ELEMENT  267
 
 equally  probable  because  the  longer  the  trial  is  continued the  more  will  the  two  tend  toward  equality.  But  they argue  in  a  circle.  It  is  not  necessarily  true  that  the longer  the  run  the  more  closely  will  the  frequency  of  the event  approach  its  probability.  For  example,  it  is  possible that  though  heads  and  tails  have  an  equal  chance,  a  run of  heads  may  keep  up  for  any  given  number  of  times, however  long,  a  million,  for  instance;  or  that  at  first  heads and  tails  may  occur  with  equal  frequency  and  as  the  experiment proceeds  they  may  diverge  more  and  more  from such  equality.  No  student  of  chance,  whatever  his  theory of  the  philosophy  of  chance,  would  claim  that  these  cases are  impossible.  The  most  that  can  be  said  is  that  they  are extremely  improbable.  The  statement,  therefore,  that  the longer  the  run  the  more  closely  will  the  frequency  of  the event  approach  its  probability  turns  out  to  be  ''the  longer the  run  the  more  probably  will  the  frequency  correspond to  the  probability."  This  is  true  as  a  proposition  and  it  is in  fact  known  as  "BernoulU's  Theorem";  but  it  cannot be  made  the  basis  of  a  sound  definition  of  probability,  for probability  would  be  defined  in  terms  of  itself.  It  states that  the  probability  of  heads  coming  up  is  the  frequency which  heads  will  probably  approximate  in  the  long  run !
-How  else  than  in  terms  of  probability  can  we  formulate the  conditions  under  which  in  the  long  run  the  coin "will"  fall  according  to  its  probability?  It  is  precisely at  this  point  that  the  radical  difficulty  with  the  "longrun  "  theory  is  seen.  It  is  said  that  in  an  athletic  contest, the  chance  of  winning  is  one  half  when  two  wrestlers  are so  nearly  mated  that  in  the  long  run  "under  precisely  the same  conditions,"  each  will  win  in  half  the  contests.  If the  conditions  are,  Hterally  speaking,  precisely  the  same, then  the  same  result  will  necessarily  follow  and  the  same man  will  always  win.  It  is  only  as  the  conditions  vary slightly  from  time  to  time  in  their  unknown  elements  that there  is  a  change  of  winner ;  and  the  instant  the  unknown-
+How  else  than  in  terms  of  probability  can  we  formulate the  conditions  under  which  in  the  long  run  the  coin
+"will"  fall  according  to  its  probability?  It  is  precisely at  this  point  that  the  radical  difficulty  with  the  "longrun  "  theory  is  seen.  It  is  said  that  in  an  athletic  contest, the  chance  of  winning  is  one  half  when  two  wrestlers  are so  nearly  mated  that  in  the  long  run  "under  precisely  the same  conditions,"  each  will  win  in  half  the  contests.  If the  conditions  are,  Hterally  speaking,  precisely  the  same, then  the  same  result  will  necessarily  follow  and  the  same man  will  always  win.  It  is  only  as  the  conditions  vary slightly  from  time  to  time  in  their  unknown  elements  that there  is  a  change  of  winner ;  and  the  instant  the  unknown-
 
 268  NATURE   OF  CAPITAL  AND   INCOME      [Chap.  XVI
 
 ness  of  these  elements  is  introduced  into  the  problem,  the observer  unconsciously  shifts  his  ground  from  the  "  long run  "  to  the  true  theory  of  chance.
 
-Chance  is,  then,  an  affair  of  human  knowledge  or  ignorance. According  to  this  —  the  ignorance  —  theory,  chance is  not  objective,  but  subjective.  Outside  of  the  mind, chance  has  no  place.  If  a  man  holds  a  coin  in  his  hand  and, without  letting  it  be  seen,  asks  his  neighbor  what  the "real"  chance  is  that  heads  are  up,  will  not  the  latter  reply one  half  ?  But  as  a  matter  of  fact  the  position  of  the  coin is  absolutely  determinate.  Either  heads  are  up,  or  tails are  up;  there  is  no  ambiguity.  Without  changing  the coin,  the  holder  opens  his  hand.  He  sees  that  heads  are up.  Without  disclosing  this  fact  to  his  neighbor  he  repeats the  question,  "What  is  the  chance  that  heads  are up?"  Will  not  the  latter  still  reply,  "One  half"?  To Mm,  in  his  ignorance  about  the  coin,  the  chances  are exactly  even;  but  to  the  man  who  holds  the  coin  and whose  eye  has  seen  it,  there  is  no  uncertainty.  He  knows that  heads  are  up.  For  him  the  element  of  chance  has vanished  because  the  element  of  ignorance  has  vanished.
+Chance  is,  then,  an  affair  of  human  knowledge  or  ignorance. According  to  this  —  the  ignorance  —  theory,  chance is  not  objective,  but  subjective.  Outside  of  the  mind, chance  has  no  place.  If  a  man  holds  a  coin  in  his  hand  and, without  letting  it  be  seen,  asks  his  neighbor  what  the "real"  chance  is  that  heads  are  up,  will  not  the  latter  reply one  half  ?  But  as  a  matter  of  fact  the  position  of  the  coin is  absolutely  determinate.  Either  heads  are  up,  or  tails are  up;  there  is  no  ambiguity.  Without  changing  the coin,  the  holder  opens  his  hand.  He  sees  that  heads  are up.  Without  disclosing  this  fact  to  his  neighbor  he  repeats the  question,  "What  is  the  chance  that  heads  are up?"  Will  not  the  latter  still  reply,  "One  half"?  To
+Mm,  in  his  ignorance  about  the  coin,  the  chances  are exactly  even;  but  to  the  man  who  holds  the  coin  and whose  eye  has  seen  it,  there  is  no  uncertainty.  He  knows that  heads  are  up.  For  him  the  element  of  chance  has vanished  because  the  element  of  ignorance  has  vanished.
 Chance  exists  only  so  far  as  ignorance  exists ;  varies  with different  persons  according  to  their  comparative  ignorance of  the  matter  under  consideration ;  and  is  in  fact  a  measure of  ignorance.
 
 Of  course  the  actual  statistical  record  may  afford  an  important and  sometimes  the  only  basis  for  our  degree  of knowledge  and  ignorance.  Practically  it  therefore  often happens  that  we  derive  our  estimate  of  chances  from  the behavior  of  events  "in  the  long  run."  It  is  thus  that  the chances  of  fire,  shipwreck,  and  death  are  estimated  by  the insurance  companies.  But  while  statistics  supply  data for  the  forming  of  subjective  estimates  of  chances,  they  do not,  themselves,  constitute  chances;  and  even  when  they enter  into  the  problem  the  insurance  examiner  does  not
@@ -8254,14 +8342,17 @@ But  it  often  happens  that  the  income  items  are  not  elements of  what  
 
 ing  the  second  25  years.  In  order  to  forecast  what  income will  be  received  in  the  second  period,  he  has  to  forecast the  rate  of  interest.  In  other  words,  although  the  bond  represents nominally  a  fixed  and  certain  series  of  income  items, yet,  in  view  of  the  intention  to  reinvest,  it  actually  represents an  income  which  is  quite  uncertain  after  25  years,  . because  of  the  uncertainty  in  the  future  rate  of  interestyC.
 Such  an  investor,  if  he  expected  the  rate  of  interest  at  the end  of  25  years  to  be  2  per  cent,  would,  in  purchasing  the above-mentioned  bond,  be  getting  %5  a  year  for  25  years and  $2  a  year  for  the  next  25  years.  Under  these  conofitions,  if  he  could  buy  a  50-year  bond  at  4  per  cent,  he  would prefer  to  do  so.  But,  if  he  expected  the  rate  of  interest  to remain,  for  each  25-year  period,  at  5  per  cent,  he  would  prefer, rather  than  invest  now  in  a  50-year  bond  at  4  per  cent, to  invest  in  the  25-year  bond  at  5  per  cent,  intending  to reinvest  at  5  per  cent  at  the  expiration  of  the  term.  His forecast  of  what  the  rate  of  interest  will  be  in  25  years  will thus  materially  affect  the  choice  of  his  investments  to-day.
-Those  who  expect  the  rate  of  interest  to  fall  will  prefer  to invest  in  long-time  securities  at  the  present  market  rates, even  when  those  rates  are  less  than  on  securities  of  shorter time,  while  those  who  expect  the  rate  of  interest  to  rise  will prefer  short-time  securities.  In  the  case  of  insurance  companies which  are  constantly  reinvesting,  a  change  in  the rate  of  interest  becomes  a  very  serious  matter.  One  of the  actuaries  of  a  large  company  has  recently  pointed  out that  such  changes  in  the  rate  of  interest  are  not  uncommonly encountered  and  are  more  important  for  the  prosperity of  the  company  than  the  most  unusual  changes  in  the  mortality tables.  Insurance  companies  can  only  roughly  take account  of  the  chances,  reckoning  that  the  greater  the Hkelihood  of  a  rise,  the  better  the  policy  of  making  temporary investments  at  high  rates;  and  the  greater  the Hkelihood  of  a  fall,  the  better  the  policy  of  making permanent  investments,  even  at  moderately  low  rates.
+Those  who  expect  the  rate  of  interest  to  fall  will  prefer  to invest  in  long-time  securities  at  the  present  market  rates, even  when  those  rates  are  less  than  on  securities  of  shorter time,  while  those  who  expect  the  rate  of  interest  to  rise  will prefer  short-time  securities.  In  the  case  of  insurance  companies which  are  constantly  reinvesting,  a  change  in  the rate  of  interest  becomes  a  very  serious  matter.  One  of the  actuaries  of  a  large  company  has  recently  pointed  out that  such  changes  in  the  rate  of  interest  are  not  uncommonly encountered  and  are  more  important  for  the  prosperity of  the  company  than  the  most  unusual  changes  in  the  mortality tables.  Insurance  companies  can  only  roughly  take account  of  the  chances,  reckoning  that  the  greater  the
+Hkelihood  of  a  rise,  the  better  the  policy  of  making  temporary investments  at  high  rates;  and  the  greater  the
+Hkelihood  of  a  fall,  the  better  the  policy  of  making permanent  investments,  even  at  moderately  low  rates.
 
 Sec.  5]  THE  RISK  ELEMENT  275
 
 §5
 
 The  main  application  of  risk  to  capital  valuation  is, however,  not  to  the  rate  of  interest,  but  to  the  income items  themselves.  To  this  application  we  now  address ourselves.  Let  us  begin  by  considering  the  case  in  which the  element  of  discounting  is  wholly  absent.  The  simplest case  is  that  of  ordinary  gambling.  If  one  invests  in  a lottery  ticket  where  there  is  one  chance  in  ten  of  drawing a  fyize  of  $50,  it  is  evident  that  the  price  of  the  ticket must  be  considerably  less  than  $50,  which  is  the  income it  may  yield.  Mathematicians  have  called  the  product of  the  prize  multiplied  by  its  probability,  the  ''mathematical value"  of  the  chance.  In  the  present  instance this  "mathematical  value"  will  be  $50  x  -^^^  or  $5.
-If  a  professional  gambler  should  always  pay  the  mathematical value  of  the  chances,  he  would,  in  the  long  run, probably  come  out  about  even,  as  is  well  known  from "Bernoulh's  Theorem."  Thus,  if  he  continued  to  try  for such  $50  prizes,  paying  each  time  $5,  he  would  probably win  about  one  time  in  ten.  In  a  thousand  trials,  therefore, he  might  expect  to  win  100  times,  spending  $5  each for  his  1000  tickets,  or  $5000,  and  receiving  $50  each  for his  100  prizes,  or  $5000.
+If  a  professional  gambler  should  always  pay  the  mathematical value  of  the  chances,  he  would,  in  the  long  run, probably  come  out  about  even,  as  is  well  known  from
+"Bernoulh's  Theorem."  Thus,  if  he  continued  to  try  for such  $50  prizes,  paying  each  time  $5,  he  would  probably win  about  one  time  in  ten.  In  a  thousand  trials,  therefore, he  might  expect  to  win  100  times,  spending  $5  each for  his  1000  tickets,  or  $5000,  and  receiving  $50  each  for his  100  prizes,  or  $5000.
 
 But  the  actual  price  which  one  will  pay  is  not  necessarily the  mathematical  value  of  the  chance.  It  may  be  higher  ; it  is  usually  lower.  The  gambler  is  usually  a  person  who will  pay  more  than  the  mathematical  value  of  the  chance.
 At  Monte  Carlo,  the  "bank"  makes  its  profit  in  this  way, although  its  victims  know  full  well  that  they  are  paying more  than  the  mathematical  value  of  their  chances.  The consequence,  of  course,  is  ruin  to  most  of  them.  Fortunately, persons  who  deliberately  gamble  are  in  most  communities in  the  minority.  The  ordinary  man  is  unwilhng to  pay  even  the  full  mathematical  value  of  the  chance.
@@ -8283,7 +8374,8 @@ thus :  $  100  X  if -g-  X I = $4.     The  product  of  these  two  ratios
 
 Sec.  7]  THE  RISK  ELEMENT  277
 
-is  the  ratio  of  the  commercial  to  the  riskless  value (loo"^  i=  To^o)  ^^'^  ™^y  t>^  called  the  coefficient  of  risk} The  coefficient  of  caution  expresses  a  feature  of  individual character  as  determined  partly  by  nature  and  partly by  environment.  In  times  like  the  colonial  period  when lotteries  were  common,  or  in  places  like  Monte  Carlo,  where gamblers  congregate,  the  coefficient  of  caution  is  such  as  to represent  an  abnormal  lack  of  caution.  The  opposite extreme  is  found  in  the  timid  investor  who  hoards  money rather  than  risk  its  investment  in  any  form.  The  coefficient of  caution  also  varies  with  the  same  individual  under different  circumstances.  Chief  among  these  varying  circumstances, as  Professor  Norton  has  pointed  out,  is  the amount  of  capital  of  which  the  individual  is  possessed.
+is  the  ratio  of  the  commercial  to  the  riskless  value
+(loo"^  i=  To^o)  ^^'^  ™^y  t>^  called  the  coefficient  of  risk} The  coefficient  of  caution  expresses  a  feature  of  individual character  as  determined  partly  by  nature  and  partly by  environment.  In  times  like  the  colonial  period  when lotteries  were  common,  or  in  places  like  Monte  Carlo,  where gamblers  congregate,  the  coefficient  of  caution  is  such  as  to represent  an  abnormal  lack  of  caution.  The  opposite extreme  is  found  in  the  timid  investor  who  hoards  money rather  than  risk  its  investment  in  any  form.  The  coefficient of  caution  also  varies  with  the  same  individual  under different  circumstances.  Chief  among  these  varying  circumstances, as  Professor  Norton  has  pointed  out,  is  the amount  of  capital  of  which  the  individual  is  possessed.
 The  more  capital  a  man  possesses,  the  less  is  his  chance of  serious  loss  in  any  enterprise  involving  risk ;  and  for  this reason  a  rich  man  finds  it  possible  to  grow  still  richer.
 The  rich  can  well  afford  to  lose  millions  where  the  poor could  barely  afford  to  lose  hundreds.  There  is  less  likelihood of  ruin  to  the  United  States  Steel  Corporation  from  its projected  investment  of  $75,000,000  to  found  a  new  steelproducing  city  than  there  would  be  to  a  workingman who  makes  a  "  safe  "  investment  of  $1000.
 
@@ -8323,7 +8415,8 @@ less income.     But  in  this  case,  it  is  always  exceedingly  diffi-
 
 280  NATURE   OF   CAPITAL  AND   INCOME      [Chap.  XVI
 
-cult  to  state  what  the  riskless  rate  of  interest  is,  since  some shght  risk  attaches  to  almost  every  investment.  Accordingly it  is  usual  to  regard  the  commercial  rate  as  a  true "rate  of  interest."  The  best  course,  therefore,  is  to  recognize all  three  as  rates  of  interest,  distinguishing  them, when  necessary,  as  "riskless,"  "mathematical,"  and "commercial."
+cult  to  state  what  the  riskless  rate  of  interest  is,  since  some shght  risk  attaches  to  almost  every  investment.  Accordingly it  is  usual  to  regard  the  commercial  rate  as  a  true "rate  of  interest."  The  best  course,  therefore,  is  to  recognize all  three  as  rates  of  interest,  distinguishing  them, when  necessary,  as  "riskless,"  "mathematical,"  and
+"commercial."
 
 §9
 
@@ -8331,7 +8424,8 @@ When  we  speak  of  the  riskless  value  or  the  riskless  rate, we  intend  
 Take,  for  mstance,  a  $100  share  of  preferred  stock,  on which  a  minimum  income  of  5  per  cent,  or  $5,  is  assured.
 If  the  true  rate  of  interest  be  4  per  cent,  the  value  of  such stock  should  be  $125.  This  is  the  "riskless"  value.  The mathematical  value,  however,  wUl  be  greater,  say  $150, inasmuch  as  there  is  a  probabiUty  that  the  holder  will receive  more  than  $5  a  year,  and  practically  no  probability that  he  will  receive  less.  And  the  commercial  value wUl  be  still  different,  falling,  by  reason  of  the  caution  of the  investor,  somewhat  below  the  mathematical,  say  to
 
-Another  instance  is  that  of  United  States  government bonds.  The  national  banks  which  invest  in  these  receive, besides  the  interest,  a  special  privilege  in  the  form  of  permission to  issue  bank  notes.  This  additional  benefit  may be  regarded  as  a  species  of  additional  income,  and  materially enhances  the  value  of  the  bonds.  For  this  reason, United  States  government  bonds  are  not  used  for investment  purposes,  except  among  those  in  whom  the  ele-
+Another  instance  is  that  of  United  States  government bonds.  The  national  banks  which  invest  in  these  receive, besides  the  interest,  a  special  privilege  in  the  form  of  permission to  issue  bank  notes.  This  additional  benefit  may be  regarded  as  a  species  of  additional  income,  and  materially enhances  the  value  of  the  bonds.  For  this  reason,
+United  States  government  bonds  are  not  used  for investment  purposes,  except  among  those  in  whom  the  ele-
 
 Sec.  10]  THE   RISK   ELEMENT  281
 
@@ -8472,7 +8566,8 @@ another  class  a  fixed  income.    This  is  the  primary  reason
 
 Sec.  16]  '  THE   RISK   ELEMENT  289
 
-for  the  separation  of  securities  into  two  great  classes  called stocks  and  bonds.  In  any  large  enterprise  the  stockholders take  the  risks,  and  by  so  doing  guarantee  to  the  bondholders a  fixed  income.  As  was  remarked  in  a  previous chapter,  the  capital  stock  acts  as  a  buffer  between  the  liabilities and  the  assets,  which  amounts  to  saying  that  it  guarantees a  fixed  income  to  the  holders  of  the  liabilities.  President Hadley  has  emphasized  the  fact  that  a  bondholder "commutes"  the  precarious  income  of  an  enterprise  into a  fixed  annuity  and  that  the  system  by  which  one  class  receives "interest"  and  another  "profits"  has  its  origin  in  the desire  of  one  class  to  avoid  and  the  willingness  of  another to  assume  risks. ^
+for  the  separation  of  securities  into  two  great  classes  called stocks  and  bonds.  In  any  large  enterprise  the  stockholders take  the  risks,  and  by  so  doing  guarantee  to  the  bondholders a  fixed  income.  As  was  remarked  in  a  previous chapter,  the  capital  stock  acts  as  a  buffer  between  the  liabilities and  the  assets,  which  amounts  to  saying  that  it  guarantees a  fixed  income  to  the  holders  of  the  liabilities.  President Hadley  has  emphasized  the  fact  that  a  bondholder
+"commutes"  the  precarious  income  of  an  enterprise  into a  fixed  annuity  and  that  the  system  by  which  one  class  receives "interest"  and  another  "profits"  has  its  origin  in  the desire  of  one  class  to  avoid  and  the  willingness  of  another to  assume  risks. ^
 
 Nevertheless  the  general  relation  between  creditor  and debtor  necessarily  carries  with  it  a  certain  amount  of  risk  to the  creditor.  This  risk  may  be  reduced  by  the  deposit  of collateral  security  or  endorsement  ^  as  in  the  case  of  bank loans  and  discounts;  by  mortgage  on  real  estate,  or  occasionally on  chattels;  by  legal  regulations,  as  in  the  case of  notes  of  national  banks,  and  by  other  methods.
 
@@ -8567,7 +8662,8 @@ Sec.  21]  THE   RISK   ELEMENT  297
 transmitted  to  thousands.  A  great  mob  of  easily  led  investors, eagerly  searching  for  "straight  tips"  which  may bring  instant  wealth,  make  their  mistake  in  common,  and when  the  mistake  is  disastrous  they  try,  en  masse,  to  escape.
 A  sudden  rush  of  all  the  passengers  on  a  ferry-boat  to  one side  will  produce  a  "  list  "  in  the  boat's  position,  and  sometimes cause  it  to  capsize,  though  the  independent  movement of  the  individual  passengers  will  seldom  or  never produce  disaster.  So  also  the  sudden  general  realization of  unforeseen  danger  on  the  part  of  the  investing public  may  submerge  the  craft  of  credit  and  those  whom it  has  hitherto  borne  along  in  safety.  In  short,  a  general crisis  bears  the  relation  to  individual  bankruptcies  which a  general  conflagration  bears  to  individual  fires.  The  key to  the  study  of  either  crises  or  conflagrations  is  the  existence, in  place  of  independent  hazards,  of  interdependent ones.  So  far  as  conflagrations  are  concerned  the  principle of  interdependence  is  distinctly  recognized  by  students of  fire  insurance,  and  in  consequence,  each  company strives  to  keep  its  own  fire  risks  independent  of  each other,  by  not  having  too  many  in  the  same  locality;  but so  far  as  crises  are  concerned,  the  principle  has  not  yet  been sufficiently  emphasized  by  students  of  economic  history.
 
-The  same  principle  applies  to  the  phenomenon  of  a  run on  a  bank.  The  opinions  of  the  bank's  solvency  are  not formed  independently  but  interdependently.  A  year  or more  ago  the  newspapers  reported  that,  a  policeman  and a  crowd  of  people  being  collected  on  the  steps  of  one  of the  Wilkes-Barre  savings  banks  to  escape  the  rain,  two Hungarian  depositors  who  were  passing  jumped  to  the conclusion  that  the  bank  had  been  attacked  by  burglars, and  circulated  the  disturbing  news  in  the  Hungarian colony,  with  the  result  that  when  the  bank  opened  for  business many  depositors  made  a  run  upon  it.
+The  same  principle  applies  to  the  phenomenon  of  a  run on  a  bank.  The  opinions  of  the  bank's  solvency  are  not formed  independently  but  interdependently.  A  year  or more  ago  the  newspapers  reported  that,  a  policeman  and a  crowd  of  people  being  collected  on  the  steps  of  one  of the  Wilkes-Barre  savings  banks  to  escape  the  rain,  two
+Hungarian  depositors  who  were  passing  jumped  to  the conclusion  that  the  bank  had  been  attacked  by  burglars, and  circulated  the  disturbing  news  in  the  Hungarian colony,  with  the  result  that  when  the  bank  opened  for  business many  depositors  made  a  run  upon  it.
 
 We  see,  then,  that  where  speculation  is  imitative,  it  is dangerous  alike  to  those  who  engage  in  it  and  to  the  public.
 
@@ -8798,7 +8894,8 @@ When,  as  in  Figure  25,  a  series  of  curves  is  constructed and  superimp
 
 Fig.  25.
 
-top  curve.  These  teeth  form  a  physical  picture  of  the "outer  fringe"  of  services,  which  was  discussed  in previous  chapters.  If  in  the  diagram  we  omit  the  uppermost layer  of  capital,  the  curve  remaining  immediately below  this  layer  will  then  be  the  outer  fringe  for  the  entire series  of  capital  instruments  below  it.  We  may  proceed step  by  step  in  either  direction,  leaving  off  an  item  of capital  or  taking  one  on.  In  every  case  the  outer  fringe of  teeth  wiU  represent  the  sum  total  of  income  for  the  group of  capital  represented  below  it.
+top  curve.  These  teeth  form  a  physical  picture  of  the
+"outer  fringe"  of  services,  which  was  discussed  in previous  chapters.  If  in  the  diagram  we  omit  the  uppermost layer  of  capital,  the  curve  remaining  immediately below  this  layer  will  then  be  the  outer  fringe  for  the  entire series  of  capital  instruments  below  it.  We  may  proceed step  by  step  in  either  direction,  leaving  off  an  item  of capital  or  taking  one  on.  In  every  case  the  outer  fringe of  teeth  wiU  represent  the  sum  total  of  income  for  the  group of  capital  represented  below  it.
 
 314
 
@@ -8835,7 +8932,8 @@ Investments
 
 Fig.  27.
 
-Here,  whenever  an  investment  pays  money,  a  tooth is  produced  in  the  first  curve  and  a  transaction takes  place  between  the  categories  "investments"  and "money."  By  each  such  transaction  the  investments  are reduced  in  value  by  the  amount  of  coupons  detached,  and the  stock  of  money  is  increased  by  the  same  amount.  In like  manner,  every  time  money  is  spent,  a  transaction  takes place  between  the  belt  representing  money  and  that  representing enjoyable  capital.  By  such  transaction  the  money stock  is  depleted,  and  the  value  of  the  enjoyable  capital
+Here,  whenever  an  investment  pays  money,  a  tooth is  produced  in  the  first  curve  and  a  transaction takes  place  between  the  categories  "investments"  and
+"money."  By  each  such  transaction  the  investments  are reduced  in  value  by  the  amount  of  coupons  detached,  and the  stock  of  money  is  increased  by  the  same  amount.  In like  manner,  every  time  money  is  spent,  a  transaction  takes place  between  the  belt  representing  money  and  that  representing enjoyable  capital.  By  such  transaction  the  money stock  is  depleted,  and  the  value  of  the  enjoyable  capital
 increased  by  the  same  amount.     These   operations   are
 
 316  NATURE   OF   CAPITAL  AND   INCOME       [Chap.  XVII
@@ -8856,7 +8954,8 @@ SUMMARY   OF   PART  III
 with  intermediate  capital,  and  intermediate  capital  with enjoyable  capital.  The  income  from  the  entire  series  is represented,  as  before,  by  the  teeth  of  the  uppermost  line.
 From  this  diagram  we  see  that  the  total  income  of  a  community comes  through  enjoyable  goods.  The  other  capital items  produce  income,  but  this  income  is  in  every  case  also
 
-Intermediate  Capital Land
+Intermediate  Capital
+Land
 
 Labor-power
 
@@ -9631,7 +9730,8 @@ APPENDIX   TO   CHAPTER  VII  349
 while  the  National  Income  must  be  conceived  of  as  the  total sum  of  consumption  goods,  as  these  and  these  alone  are  the means  of  satisfying  the  end  of  economic  action,  the  life  of  man, it  must  be  calculated  as  the  sum  of  the  contributory  services."
 Includes  concrete  goods  and  abstract  services.
 
-F.  W.  Taussig,  Wages  and  Capital  (Appleton  &  Co.,  New York),  1906,  p.  36.
+F.  W.  Taussig,  Wages  and  Capital  (Appleton  &  Co.,  New
+York),  1906,  p.  36.
 
 ^'  It  would  seem  best,  therefore,  to  let  the  term  capital  stand simply  for  inchoate  wealth :  for  all  the  possessions  that  do  not yet  serve  human  wants.  Tools  and  machines,  factories  and  warehouses, raw  materials  and  half-finished  and  nearly  finished goods, — these  all  go  together  as  being  not  directly  conducive to  enjoyment;  while  all  forms  of  finished  commodities  —  food, houses,  clothes,  ornaments  —  belong  together  as  enjoyable wealth  and  as  income."
 
@@ -9683,9 +9783,12 @@ the  term."
 
 Kleinwachter,  Das  Einkommen  und  seine  Verteilung,  Leipzig, 1896,  pp.  11,  12.
 
-So  bestimmt  beispielweise  das  Einkommensteuergesetz  flir Hamburg  vom  26.  Marz,  1886,  im  Sec.  4:  —
+So  bestimmt  beispielweise  das  Einkommensteuergesetz  flir
+Hamburg  vom  26.  Marz,  1886,  im  Sec.  4:  —
 
-"Die  Einkommensteuer  ist  von  dem  reinen  Einkommen  oder Erwerb  zu  entrichten,  d.  h.  alien  in  Geld  oder  Geldeswert (etwaige  selbstverwohnte  Miete,  den  Wert  etwaige  freier Wohnung,  Naturallieferungen  u.  s.  f.  hinzugerechnet)  bestehenden  Einnalimen  des  Steuerpflichtigen,  ohne  Ausnahme, gleichgiltig  aus  welcher  Quelle  sie  gefiossen.  .  .  ."^
+"Die  Einkommensteuer  ist  von  dem  reinen  Einkommen  oder
+Erwerb  zu  entrichten,  d.  h.  alien  in  Geld  oder  Geldeswert (etwaige  selbstverwohnte  Miete,  den  Wert  etwaige  freier
+Wohnung,  Naturallieferungen  u.  s.  f.  hinzugerechnet)  bestehenden  Einnalimen  des  Steuerpflichtigen,  ohne  Ausnahme, gleichgiltig  aus  welcher  Quelle  sie  gefiossen.  .  .  ."^
 
 Ahnlich  sagt  das  sachsische  Einkommensteuergesetz  vom  2.
 Juli,  1878,  im  §  15:  —
@@ -9715,15 +9818,19 @@ To  include  in  income  all  newly  acquired  or  newly  produced  goods  is cl
 
 Kleinwachter,  op.  cit.,  pp.  22-23.
 
-An  dieser  Stelle  gentigt  die  Bemerkung,  dass  die  Hek-MANN-ScHMOLLEBSCHE  Definition  oder  Auffassung  des (Einzel-)  Einkommens  bis  auf  den  heutigen  Tag  so  ziemlich (die  abweichenden  Meinungen  sollen  welter  unten  erwahnt werden)  die  herrschende  geblieben  ist.  Hermann  ("  Staatswirtschaftliche  Untersuchungen."  2.  Aufl.,  Miinchen,  1870, S.  582  u.  583)  definiert  das  (Einzel-)  Einkommen  wie  folgt:
+An  dieser  Stelle  gentigt  die  Bemerkung,  dass  die  Hek-
+MANN-ScHMOLLEBSCHE  Definition  oder  Auffassung  des
+(Einzel-)  Einkommens  bis  auf  den  heutigen  Tag  so  ziemlich (die  abweichenden  Meinungen  sollen  welter  unten  erwahnt werden)  die  herrschende  geblieben  ist.  Hermann  ("  Staatswirtschaftliche  Untersuchungen."  2.  Aufl.,  Miinchen,  1870, S.  582  u.  583)  definiert  das  (Einzel-)  Einkommen  wie  folgt:
 
-"So  wenig  jede  Ausgabe  Verbrauch  ist,  so  wenig  ist  jede Einnahme  Einkommen.  Dieses  ist  vielmehr  die  Summe  der wirtschaftlichen  oder  Tauschgiiter,  welche  in  einer  gewissen Zeit  zu  dem  ungeschmalert  fortbestehenden  Stammgut  einer Person  neu  hinzutreten,  die  sie  daher  beliebig  verwenden  kann.
+"So  wenig  jede  Ausgabe  Verbrauch  ist,  so  wenig  ist  jede Einnahme  Einkommen.  Dieses  ist  vielmehr  die  Summe  der wirtschaftlichen  oder  Tauschgiiter,  welche  in  einer  gewissen Zeit  zu  dem  ungeschmalert  fortbestehenden  Stammgut  einer
+Person  neu  hinzutreten,  die  sie  daher  beliebig  verwenden  kann.
 
 APPENDIX   TO   CHAPTER  VII  353
 
 Dass  es  ebensowohl  korperlicher  als  unkdrperlicher  Natur  sein konne,  ist  klar."
 
-Und  im  Anschlusse  an  diese  Hermannschb  Definition  des Einkommens  sagt  Schmolleb  ("Die  Lehre  vom  Einkommen u.  s.  w."  in  der  "Zeitschr.  f.  d.  ges,  Staatsw. "  Jalirg.  1863, Bd.  19,  S.  1  ff.  speciell  S.  19):  —
+Und  im  Anschlusse  an  diese  Hermannschb  Definition  des
+Einkommens  sagt  Schmolleb  ("Die  Lehre  vom  Einkommen u.  s.  w."  in  der  "Zeitschr.  f.  d.  ges,  Staatsw. "  Jalirg.  1863, Bd.  19,  S.  1  ff.  speciell  S.  19):  —
 
 "  Einkommen  ist  .  .  .  also  die  Summe  von  wirtschaftliclien Giitern,  die  ein  Subjekt  in  einer  gewissen  Zeit  zur  Befriedigung seiner  Bedlirfnisse  ohne  Schmalerung  seines  Vermogens  verwenden  kann.  Filr  Jeden  sind  die  Frilclite  seiner  Arbeit  und seines  Vermogens  sein  ursprtingliches  Einkommen;  ein  abgeleitetes  hat  nur  der,  welcher  solcbe  Ertichte  nicht  hat ;  d.  h. nur  er  lebt  vom  Einkommen  anderer.  .  .  .  Zum  Einkommen gehoren  stets  aiich  samtliche  unmittelbar,  d.  h.  ohne  Tausch, verbrauchten  oder  genossenen  Ertichte  der  Arbeit  und  des Vermogens."
 
@@ -9732,11 +9839,13 @@ See  text.
 
 In  erschopfender  Weise  hat  Adolf  Wagner  die  aus  der bisher  geschilderten  Auffassung  entspringenden  Einkommensdefinitionen  in  seiner  bekannten  "Grundlegung"  (1.  Aufl.,  S.  96 u.  97  )  zusammengefasst,  wenn  er  das  Einzelneinkommen  definiert  wie  folgt:  —
 
-"Im  Einkommen  (einzeln  in  den  Einktlnften)  werden  die Einnahmen  oder  Ertrage  in  Beziehung  mit  der  Person,  welche sie  empfangt,  daher  mit  dem  Wirtschaftssubjekte  gebraeht.
+"Im  Einkommen  (einzeln  in  den  Einktlnften)  werden  die
+Einnahmen  oder  Ertrage  in  Beziehung  mit  der  Person,  welche sie  empfangt,  daher  mit  dem  Wirtschaftssubjekte  gebraeht.
 Das  Einkommen  einer  Person  umfasst  zweierlei:  —
 
 "1.  Diejenige  Summe  wirtschaftlicher  Giiter,  welcher  derselben  in  gewissen  Perioden  .  .  .  regelmassig  und  daher  mit der  Fahigkeit  der  regelmassigen  Wiederholung  als  Eeinertrage einer  festen  Erwerbsquelle  neu  als  Vermogen  hinzuwachsen.
-Dieser  Teil  des  Einkommens  einer  Person  rilhrt  daher  aus  der Wirtschaftsfilrung  ilberhaupt  und  aus  einzelnen  wirtschaftlichen  Thatigkeiten  (Arbeit,  Unternehmung)  oder  aus  Eigentums-  oder  Eorderungsrechten  inbesondere  (Sklaveneigentum, Grundeigentum,  Kapitaleigentura,  Eorderungen  aus  Kreditge-
+Dieser  Teil  des  Einkommens  einer  Person  rilhrt  daher  aus  der Wirtschaftsfilrung  ilberhaupt  und  aus  einzelnen  wirtschaftlichen  Thatigkeiten  (Arbeit,  Unternehmung)  oder  aus  Eigentums-  oder  Eorderungsrechten  inbesondere  (Sklaveneigentum,
+Grundeigentum,  Kapitaleigentura,  Eorderungen  aus  Kreditge-
 2a
 
 354        NATURE  OF  CAPITAL  AND  INCOME
@@ -9778,7 +9887,9 @@ According  to  Kleinwachter  the  effort  to  reach  a  self-consistent  concept
 Eobert  Meyer,  Handioorterhucli  der  Staats-  Wissenschaften,  Bd.
 Ill,  Art.  Einkommen  "Begriff,"  p.  348.
 
-Die  englische  liberale  ISTationalokonomie  war  von  dieser Grundlage  aus  zu  einseitigen  Eesultaten  gelangt,  indem  sie  das Einkommen  ganz  in  der  Art  verstand,  wie  die  Buchhaltung einer  kaufmannischen  oder  industriellen  Unternekmung  den Eeingewinn  ermittelt.
+Die  englische  liberale  ISTationalokonomie  war  von  dieser
+Grundlage  aus  zu  einseitigen  Eesultaten  gelangt,  indem  sie  das Einkommen  ganz  in  der  Art  verstand,  wie  die  Buchhaltung einer  kaufmannischen  oder  industriellen  Unternekmung  den
+Eeingewinn  ermittelt.
 
 M,  M,  M,  ^  ^  ^  M,
 
@@ -9796,7 +9907,8 @@ ausgesetztes   Merkmal  auch   begriflich    in    den  Vordergrund
 gestellt  -worden:  die  Wiederkehr,  die  regelmassige  Wiederkehr  oder  die  Fahigkeit  der  Wiederkehr  der  das  Einkommen bildenden  Einnahmen.
 
 Formliclie  Definitionen  des  Einkommens  werden  haufig vermieden,  doch  sagt  die  sachsische  Einkommen  steuer  vom  2.
-Juli,  1878,  §  25:  Als  Einkommen  gilt  die  Summe  aller  in Geld  und  Geldeswert  bestehenden  Einnahmen  abztlglich  der auf  Erlangung,  Sicherung  und  Erhaltung  dieser  Einnahmen verwandten  Ausgaben  sowie  etwaiger  Schuldzinsen,  auch  insofern  diese  nicht  zu  den  eben  bezeichneten  Ausgaben  gehoren, Ausserordentliche  Einnahmen  durch  Erbschaft  und  ahnliche Erwerbungen  gelten  jedoch  nicht  als  steuerpflichtiges  Einkommen, sondern  als  Yermehrung  des  Stammvermogens.  Ganz ahnlich  das  osterreichische  G.  v.  25.  Oktober,  1896,  welches jedoch  den  zweiten  Absatz  anders  gefasst  hat:  —
+Juli,  1878,  §  25:  Als  Einkommen  gilt  die  Summe  aller  in Geld  und  Geldeswert  bestehenden  Einnahmen  abztlglich  der auf  Erlangung,  Sicherung  und  Erhaltung  dieser  Einnahmen verwandten  Ausgaben  sowie  etwaiger  Schuldzinsen,  auch  insofern  diese  nicht  zu  den  eben  bezeichneten  Ausgaben  gehoren, Ausserordentliche  Einnahmen  durch  Erbschaft  und  ahnliche
+Erwerbungen  gelten  jedoch  nicht  als  steuerpflichtiges  Einkommen, sondern  als  Yermehrung  des  Stammvermogens.  Ganz ahnlich  das  osterreichische  G.  v.  25.  Oktober,  1896,  welches jedoch  den  zweiten  Absatz  anders  gefasst  hat:  —
 
 "Ausserordentliche  Einnahmen  aus  Erbschaften,  Lebensliapitalsversicherungen,  Schenkungen  und  ahnlichen  unentgeltlichen  Zuwendungen  gelten  nicht  als  steuerpflichtiges  Einkommen. "
 
@@ -10344,7 +10456,8 @@ Semi-annual    Payments
 
 1       '      '      '      2
 
-Quarterly  Payments Fig.  34.
+Quarterly  Payments
+Fig.  34.
 
 indefinitely  increased,  we  reach  the  limiting  case  of  a  continuous income,  when  the  teeth  disappear  entirely  and  the  value  of  the annuity  remains  at  a  constant  level.  The  value  of  the  annuity of  $4  in  all  these  cases,  just  after  any  installment  of  income is  received,  will  be  $100,  if  the  rate  of  interest is  4%,  provided  the  rate  is  respectively  "  reckoned  annually," semi-annually,  and  quarterly  in  the  various  cases.  In  the case  of  continuous  income,  the  value  of  the  annuity  of  $4 will  always  be  $100  if  the  rate  of  interest  be  4%  "reckoned continuously."  The  same  remarks  apply,  of  course,  to  an annuity  of  any  number  of  dollars.  Its  value  after  each  installment is  equal  to  the  annual  income  divided  by  the  rate  of  interest, or  the  annual  income  multiplied  by  the  purchase  period.
 In  order  to  obtain  the  formulae  for  the  value  of  a  perpetuity payable  semi-annually,  quarterly,  or  continuously,  in  terms  of  i, the  rate  of  interest  reckoned  annually,  we  need  only  to  transform
@@ -10431,7 +10544,9 @@ NATURE  OP  CAPITAL  AND  INCOME
 
 horizontal  line  CD,  and  the  rate  of  interest  (reckoned  continuously)  IS  — .
 
-§  6  (to  Ch.  XIII,  §  5) Formula  for  Capital-value  of  a  Terminable  Annuity-Let  a  represent  the  annual  payment  of  the  annuity,  t  its duration  or  term,  and  V  its  present  value.  We  are  required to  find  V  in  terms  of  a,  t,  and  i,  the  rate  of  interest.  We have  observed  that  a  man  who  owns  such  a  terminable annuity  owns  the  difference  between  a  perpetual  annuity  beginning at  present  and  another  perpetual  annuity  deferred  t years.  Consequently,  the  value  of  his  property  is  the  difference between  the  values  of  these  two ;  that  is,  it  is  equal  to  the value  of  a  perpetual  annuity  beginning  now,  less  the  present value  of  a  perpetual  annuity  beginning  t  years  hence.  The deferred  annuity  which  begins  at  the  end  of  t  years  will,  we
+§  6  (to  Ch.  XIII,  §  5)
+Formula  for  Capital-value  of  a  Terminable  Annuity-
+Let  a  represent  the  annual  payment  of  the  annuity,  t  its duration  or  term,  and  V  its  present  value.  We  are  required to  find  V  in  terms  of  a,  t,  and  i,  the  rate  of  interest.  We have  observed  that  a  man  who  owns  such  a  terminable annuity  owns  the  difference  between  a  perpetual  annuity  beginning at  present  and  another  perpetual  annuity  deferred  t years.  Consequently,  the  value  of  his  property  is  the  difference between  the  values  of  these  two ;  that  is,  it  is  equal  to  the value  of  a  perpetual  annuity  beginning  now,  less  the  present value  of  a  perpetual  annuity  beginning  t  years  hence.  The deferred  annuity  which  begins  at  the  end  of  t  years  will,  we
 
 know,  be  worth  then  the  sum  of  -,  and  will  be  worth  now  what-
 
@@ -10509,7 +10624,8 @@ a
 
 At  intermediate  points  the  capital-value  is  equal  to  the amount  just  named  discounted  for  the  interval  elapsed  between the  point  of  time  considered  and  the  next  installment of  income.
 
-§  8  (to  Ch.  XIII,  §  7) Formulge  for  Value  of  a  Bond
+§  8  (to  Ch.  XIII,  §  7)
+Formulge  for  Value  of  a  Bond
 
 To  be  general,  let  us  suppose  a  bond,  the  income  from  which is  a  dollars  per  year,  payable  annually  for  t  years,  at  the  end  of which  time,  in  addition  to  the  final  payment  a,  another  larger payment  P,  called  "  principal, "  is  paid.  We  are  required  to find  the  present  value,  V,  of  these  future  expected  payments for  a  given  rate  of  interest,  i.
 
@@ -10833,7 +10949,8 @@ Jt
 rates  from  that  point  indefinitely  forward.  The  present  value of  this  deferred  annuity  would  be  found  by  discounting  the latter  value  for  the  term  of  the  annuity  according  to  the  rate ji^t  where  j^^t  is  the  average  of  the  individual  rates  of  interest h)  hf  hi  •  •  '  %  for  the  term  of  the  annuity.
 
 The  value  of  a  bond  would  be  found  in  a  similar  manner.
-We  have  just  shown  how  to  find  the  present  value  of  the "interest"  of  the  bond,  and  the  present  value  of  the  "princi-
+We  have  just  shown  how  to  find  the  present  value  of  the
+"interest"  of  the  bond,  and  the  present  value  of  the  "princi-
 
 p
 pal,"  P,  due  at  maturity,  would  be  evidently  — ^ — ^ .
@@ -11089,7 +11206,8 @@ themselves.
 The  taxes  in  the  table  evidently  differ  somewhat  from  the taxes  given  in  the  text,  which  do  not  include  the  effect  of "repercussion."  The  present  value,  therefore,  of  this  tax  on the  increase  of  capital  should  be  altered  from  $714  to  $661.81.
 A  similar  correction  should  be  made  for  the  case  of  the  spendthrift. Our  main  object,  however,  is  not  to  study  the  effects of  different  methods  of  levying  taxes,  but  merely  to  show  how untenable  is  the  theory  which  includes  savings  under  income, and  excludes  that  part  of  true  income  or  services  which  brings about  a  depreciation  of  capital.
 
-§  3  (to  Ch.  XIV,  §  13) Unrestricted  Application  of  a  True  Income  Tax  Impracticable
+§  3  (to  Ch.  XIV,  §  13)
+Unrestricted  Application  of  a  True  Income  Tax  Impracticable
 
 Theoretically,  an  income  tax  should  tax  every  element  of income,  large  or  small,  positive  or  negative.  That  is,  all  positive items  should  have  a  tax  and  all  negative  items  a  bounty.
 This  system  would  be  ideal  in  theory  but  difficult  to  carry  out in  practice.
@@ -11494,7 +11612,8 @@ Appraisal  of  labor,  172.
 
 Appraisal  of  wealth,  methods  used in,  11-12,  34-36;  based  on future  worth,  204-205.
 
-Appraised  price,  13 ;  a  source  of inaccuracy  in  measurement  of wealth,  16-17;  discrepancies between,  and  actual  selling  price (of  shares  in  stock  company),
+Appraised  price,  13 ;  a  source  of inaccuracy  in  measurement  of wealth,  16-17;  discrepancies between,  and  actual  selling  price
+(of  shares  in  stock  company),
 70-72.
 
 Apprenticeship  considered  as  an investment,  169-170.
@@ -11503,7 +11622,8 @@ Area  method  of  representing  income,
 207-208,  371-374.
 
 Assets,  definition  of,  67-68,  329;
-discrepancies  in  valuation  of, 71-72 ;  effect  of  increase  or decrease  in  value  of,  73-74; fraudulent  methods  of  swelling, 74 ;  relation  of  stability  of,  to capital-balance  necessary  for safety  of  a  business,  81 ;  cash, quick,  and  slow,  82 ;  true  value of  liabilities  derived  from,  84- 85,  139  ;  items  of,  to  be  included in  capital  and  income  accounts, 139-140  ;  methods  employed  for obtaining  valuation  of  bank (discount  paper,  short-time loans),  194-195,  198-199,  204; effect  of  chance  element  on  value of,  287-288 ;  figures  of,  of  life insurance  companies,  295.
+discrepancies  in  valuation  of, 71-72 ;  effect  of  increase  or decrease  in  value  of,  73-74; fraudulent  methods  of  swelling, 74 ;  relation  of  stability  of,  to capital-balance  necessary  for safety  of  a  business,  81 ;  cash, quick,  and  slow,  82 ;  true  value of  liabilities  derived  from,  84- 85,  139  ;  items  of,  to  be  included in  capital  and  income  accounts, 139-140  ;  methods  employed  for obtaining  valuation  of  bank
+(discount  paper,  short-time loans),  194-195,  198-199,  204; effect  of  chance  element  on  value of,  287-288 ;  figures  of,  of  life insurance  companies,  295.
 
 Assignment,  settlement  of  bankruptcy by,  86.
 
@@ -11721,7 +11841,8 @@ Davenport,  "Statistical  Methods" by,  408  n.
 Debit,  an  item  of  a  transaction,  122,
 132,  158-159,  336.
 
-Debt,  imprisonment  for,  83 ;  repudiation of,  84;  payments  on (interest  or  principal)  are  outgo,
+Debt,  imprisonment  for,  83 ;  repudiation of,  84;  payments  on
+(interest  or  principal)  are  outgo,
 134.
 
 Definition,  tests  of  a,  116.
@@ -11960,14 +12081,17 @@ Imprisonment   for   debt,   83.
 
 Income,  concept  of,  as  flow  of  services during  period  of  time,  51— 52,  101,  116-118,  324;  savings not  to  be  included  in,  108,  134— 135,  247-255,  349,  353;  varying concepts  of,  101-115,  345- 356;  conceived  as  money-income, 103-104,  115,  117-118, 333;  obtained  in  kind,  104; real,  104-106,  112-113;  enjoyable, 105,  112-113,  333;  services only  to  be  regarded  as, 106-107,  112,  116-118;  fallacy of  double  counting  in  concept  of,
 107-108,  113-115,  116,  347,
-350;  not  "regular,"  109;  standard, 110,  234,  236-237,  328, 333,  396-398  (see  Standard income) ;  need  not  leave  capital unimpaired,  110,  328;  needless distinctions  between  social  and individual,  113-115;  confusion of  capital  and,  114-115,  351; primary  or  natural,  115,  150, 333;  social,  116,  141,  333,  348; net,  118,  121,  130-131,  333 (see  Net  income) ;  use  of  term, in  two  senses  (services  and  value), 121 ;  element  of,  121 ;  gross, 121,  333 ;  viewed  from  one  point
+350;  not  "regular,"  109;  standard, 110,  234,  236-237,  328, 333,  396-398  (see  Standard income) ;  need  not  leave  capital unimpaired,  110,  328;  needless distinctions  between  social  and individual,  113-115;  confusion of  capital  and,  114-115,  351; primary  or  natural,  115,  150, 333;  social,  116,  141,  333,  348; net,  118,  121,  130-131,  333
+(see  Net  income) ;  use  of  term, in  two  senses  (services  and  value), 121 ;  element  of,  121 ;  gross, 121,  333 ;  viewed  from  one  point
 
 INDEX
 
 419
 
 is  outcome  or  yield,  122  n. ;
-effect  of  depreciation  fund  on, 125-126,  238-243;  other  methods of  steadying,  127-129,  243- 247,  259-263,  293-294 ; methods of  reckoning  real  person's  (lawj^er's)  and  fictitious  person's (railway  corporation's),  130-139 (.see  Income  accounts) ;  total social,  141 ;  distribution  of, 142-143;  objective,  165;  objective and  subjective  final  stage of,  165-169;  psychic  (subjective), 167-169,  177,  333  ;  capital analogous  to  and  correlative with,  184;  value  of  capital derived  from  future,  188;  purchasing power  over,  191 ;  payable annually  and  semi-annually, 192;  line  method  of  representing, 206-207,  371-372;  area method  of  representing,  207- 208,  371-374 ;  determining  capital-value of,  217-221 ;  case  of capital-value  less  than  total  expected, 227-228;  realized  vs. earned,  231-236,  238,  247-255, 327-328,  353 ;  perpetual  annuity taken  as  the  standard,  236-237 ; regulation  of,  by  repair  fund, 259-263 ;  risk  as  applied  to  immediate, 275-276;  forecasts  of, 283-284 ;  effect  of  changes  in,  on capital- value,  284-285  ;  insurance a  means  of  steadying,  293-294; increase  of  value  is  not,  351 ; diagrams  for  continuous  and discontinuous,  371-374;  representation of  capital  and,  by polar  coordinates,  393—395 ;  two rival  concepts  of  standard,  when interest  rate  varies,  396-398.
+effect  of  depreciation  fund  on, 125-126,  238-243;  other  methods of  steadying,  127-129,  243- 247,  259-263,  293-294 ; methods of  reckoning  real  person's  (lawj^er's)  and  fictitious  person's
+(railway  corporation's),  130-139
+(.see  Income  accounts) ;  total social,  141 ;  distribution  of, 142-143;  objective,  165;  objective and  subjective  final  stage of,  165-169;  psychic  (subjective), 167-169,  177,  333  ;  capital analogous  to  and  correlative with,  184;  value  of  capital derived  from  future,  188;  purchasing power  over,  191 ;  payable annually  and  semi-annually, 192;  line  method  of  representing, 206-207,  371-372;  area method  of  representing,  207- 208,  371-374 ;  determining  capital-value of,  217-221 ;  case  of capital-value  less  than  total  expected, 227-228;  realized  vs. earned,  231-236,  238,  247-255, 327-328,  353 ;  perpetual  annuity taken  as  the  standard,  236-237 ; regulation  of,  by  repair  fund, 259-263 ;  risk  as  applied  to  immediate, 275-276;  forecasts  of, 283-284 ;  effect  of  changes  in,  on capital- value,  284-285  ;  insurance a  means  of  steadying,  293-294; increase  of  value  is  not,  351 ; diagrams  for  continuous  and discontinuous,  371-374;  representation of  capital  and,  by polar  coordinates,  393—395 ;  two rival  concepts  of  standard,  when interest  rate  varies,  396-398.
 Income  accounts,  services  and  disservices which  enter  into,  119- 121 ;  for  house  and  lot,  122-126 ; of  building  and  loan  association, 127-128;  of  lawyer  (real  person), 131-134,  135-136,  163, 174-175 ;  of  railway  corporation (fictitious  person),  138- 139;  relation  between  capital accounts  and,  139,  256-264,  325 ; items  of  assets  and  liabilities to  be  included  in,  139-140, 325;  of  society  as  a  total,  141-
 142;     of    United    States,    142-
 
@@ -12005,7 +12129,9 @@ various   forms   of,    294.
 
 Insurance  companies,  identity  of creditors  and  stockholders  in mutual,  85  ;  terminable  annuities used  by,  210 ;  bonds  offered  by, 217;  forecast  of  interest  rate by,  274.
 
-Interactions  between  two  instruments or  groups  of  instruments, 144,  325,  334;  formerly  styled "productive  services,"  145; three  classes  of  (transformation, transportation,  and  transfer),
+Interactions  between  two  instruments or  groups  of  instruments, 144,  325,  334;  formerly  styled
+"productive  services,"  145;
+three  classes  of  (transformation, transportation,  and  transfer),
 145-152;     natural    services    of
 
 420
@@ -12022,7 +12148,8 @@ Interest,  is  capital  and  not  income, 134-135,  224 ;  not  an  item  in  co
 Interest,  rate  of:  defined,  191, 334;  various  meanings  of,  according to  frequency  of  payment, 192-194,  334;  payable annually  and  semi-annually,  192 ; premium  and  price  concepts of,  194-196,  246;  interchangeability  of  premium  and  price concepts  of,  196-199;  table showing  equivalent  rates  of  discount, capitalization,  and,  200; a  link  between  capital- value  and income- value,  202,  327 ;  table of,  realized  per  annum  on  three, four,  and  five  per  c  ent  bonds,  2 1 4- 215;  effect  on  capital-value  of change  in,  229,  271-273,  390- 393 ;  value-return  may  be  greater or  less  than,  229-234;  risk  as applied  to,  271-274 ;  forecast  of, by  insurance  companies,  274; riskless,  mathematical,  and  commercial, 279-280;  on  government bonds,  280-281 ;  mathematical relations  between  annual, semi-annual,  and  quarteriy  rates conceived  in  price  sense,  357- 358,  in  premium  sense,  358- 362 ;  mathematical  relation  between, and  rate  of  discount, 364-366 ;  dimensions  of,  and rates  of  discount  and  capitalization, 367-368 ;  variation  of, produces  two  rival  concepts  of
 standard   income,    396-398.
 
-Interstate  Commerce  Commission, Report  of,  cited,  39.
+Interstate  Commerce  Commission,
+Report  of,  cited,  39.
 
 Inventory,  distinction  between  quantity, price,  and  value  of  wealth shown  in  an,  14.
 
@@ -12039,7 +12166,9 @@ Item  of  wealth,  5,  337.
 
 James,  William,  quoted,  168  n.
 
-Jevons,  W.  S.,  use  of  phrase  "final utility"  by,  46;  concept  of capital  of,  54,  57;  use  of  term ' '  discommodities ' '  by,  1 20 ; cited  on  rent  entering  into  cost
+Jevons,  W.  S.,  use  of  phrase  "final utility"  by,  46;  concept  of capital  of,  54,  57;  use  of  term
+' '  discommodities ' '  by,  1 20 ;
+cited  on  rent  entering  into  cost
 of  production,   173.
 
 Joint  stock  companies,  capital  accounts of,  68-70;  limited  Uability  in,  82-83 ;  shares  in,  as example  of  perpetual  annuities,
@@ -12141,7 +12270,8 @@ services,  19-20,   120-121.
 
 Measurement  of  wealth,  by  quantity, 8-9;  by  price,  9-11;  by value,  13-14;  inaccuracies  in, 15-17 ;  expressed  mathematically, 341-344.
 
-Methods  of  avoiding  risk.  See Risk.
+Methods  of  avoiding  risk.  See
+Risk.
 
 Methods  of  balances  and  couples.
 See  Balances   and  Couples.
@@ -12159,7 +12289,8 @@ Miner's  inch,  193,  208-209.
 
 Mines,  terminable  income  exemplified by,  209,  210.
 
-Mixter,  editor  of  Rae's  Sociological Theory  of  Capital,  65  n.i.
+Mixter,  editor  of  Rae's  Sociological
+Theory  of  Capital,  65  n.i.
 
 Money,  uniformity  of  measurement by  means  of,  15 ;  irredeemable paper,  27,  30 ;  distinction  between three  elements  (wealth, property,  certificates)  to  which term  is  applied,  38.
 
@@ -12244,7 +12375,8 @@ Overvaluation  of  capital,   79-80.
 
 Owner-method   of   taxation,    97-98.
 
-Ownership,  meaning  of,  18 ;  partial and  total,  34-36,  95-96,  324- 325,  335 ;  change  in  forms  of,  in reorganization  after  bankruptcy, 86 ;  credit  a  form  of  divided, 96-97 ;  proper  determination of,  in  taxation  of  property,  97— 98;  change  of,  149-152,  and  see Exchange  and  Transfer.
+Ownership,  meaning  of,  18 ;  partial and  total,  34-36,  95-96,  324- 325,  335 ;  change  in  forms  of,  in reorganization  after  bankruptcy, 86 ;  credit  a  form  of  divided, 96-97 ;  proper  determination of,  in  taxation  of  property,  97— 98;  change  of,  149-152,  and  see
+Exchange  and  Transfer.
 
 Palgrave,  definition  of  capital  by,  62.
 
@@ -12345,7 +12477,8 @@ Property,  definition  of,  18,  325,  335 ;
 rights  in,  20-22 ;  wealth  and, correlative  terms  and  coextensive, 22-23,  95-96;  types  of chief  forms  of,  26-27 ;  partial and  total  rights  to,  34-37,  95- 96,  335  ;  necessity  of  separating from  wealth,  certificates  of property,  services,  and  utility, 38 ;  confusion  of  ideas  regarding, 38-40 ;  regulation  of  income by  sale  of,  127,  244-
 245.
 
-Property  rights,  definition  of,  18,  22, 324,  335 ;  table  illustrating  existence of  wealth  behind,  26-27; overlying  of,  by  one  another,  31— 32 ;  classification  of,  36-37 ; method  of  determining  income from  collection  of,  130.  See Ownership.
+Property  rights,  definition  of,  18,  22, 324,  335 ;  table  illustrating  existence of  wealth  behind,  26-27; overlying  of,  by  one  another,  31— 32 ;  classification  of,  36-37 ; method  of  determining  income from  collection  of,  130.  See
+Ownership.
 
 Pseudo-insolvency,  82.
 
@@ -12455,7 +12588,8 @@ Right  to  subscribe,  78.
 
 Rights  in  common,  wealth  tmderlying,  27.
 
-Risk,  element  of,  in  determining capital-value,  205,  210;  as applied  to  rate  of  interest,  271- 274;  as  applied  to  immediate income,  275-276  ;  coefficient  of, 277,  336;  relation  between amount  of  capital  and,  277, 408-409  ;  five  methods  of  avoiding, 288 ;  avoidance  of,  by method  of  guaranties,  288-289, of  safeguards,  289-291 ;  safety devices  for  meeting,  290 ;  reduction of,  by  increasing  knowledge, 291 ;  avoidance  and  shifting of,  by  insurance,  291-294; shifting  of,  to  speculators,  295- 298;  shifting  by  hedging,  299- 300 ;  effect  of  element  of,  on capital  curves,  320-322 ;  mathematical coefficient  of,  403.  See Chance.
+Risk,  element  of,  in  determining capital-value,  205,  210;  as applied  to  rate  of  interest,  271- 274;  as  applied  to  immediate income,  275-276  ;  coefficient  of, 277,  336;  relation  between amount  of  capital  and,  277, 408-409  ;  five  methods  of  avoiding, 288 ;  avoidance  of,  by method  of  guaranties,  288-289, of  safeguards,  289-291 ;  safety devices  for  meeting,  290 ;  reduction of,  by  increasing  knowledge, 291 ;  avoidance  and  shifting of,  by  insurance,  291-294; shifting  of,  to  speculators,  295- 298;  shifting  by  hedging,  299- 300 ;  effect  of  element  of,  on capital  curves,  320-322 ;  mathematical coefficient  of,  403.  See
+Chance.
 
 Risk  of  insolvency,   81.
 
@@ -12490,7 +12624,8 @@ income,  108,  134-135,  247-253,
 Sawmill,  income  account  for,  152-
 155,  157,  318-320.
 
-Say,  J.  B.,  human  beings  counted as  wealth  by,  5  n.^ ;  use  of  term "capital"  by,  60.
+Say,  J.  B.,  human  beings  counted as  wealth  by,  5  n.^ ;  use  of  term
+"capital"  by,  60.
 
 Schafhe,  A.  E.  F.,  treatment  of capital  by,  54.
 
@@ -12548,7 +12683,8 @@ Standard  income,  110,  234,  333;
 vs.  realized,  234-236,  247-253,
 327-328,  353.
 
-Stock,  economic  use  of  term,  51, 336 ;  chance  element  in  valuing (in  commercial  sense),  280-283.
+Stock,  economic  use  of  term,  51, 336 ;  chance  element  in  valuing
+(in  commercial  sense),  280-283.
 
 Stock  companies,  capital  accounts
 of,  68-70 ;  two  valuations  in,

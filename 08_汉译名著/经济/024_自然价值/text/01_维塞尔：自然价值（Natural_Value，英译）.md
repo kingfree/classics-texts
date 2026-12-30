@@ -204,7 +204,8 @@ Sugar  and  most  fats  build  no  tissue.  They  are  fuel  only.
 
 Man  is  the  only  animal  that  consciously  seeks  and utilizes  energy  other  than  that  of  his  own  body.  First bea.sts  of  burden  supplemented  his  muscles,  then  water and  windmills,  and  the  sail  boat.  But  the  wind  does not  alwavs  blow,  and  running  water  is  not  evervwhere available.  Man  needed  a source  of  power  that  was  independent of  time  and  place.
 
-A beginning  in  this  direction  was  made  by  Hero  of Alexandria  in  the  first  century  a.  d.  He  found  that air,  expanded  by  heating,  could  be  made  to  produce  a mechanical  force,  and  he  used  it  to  actuate  many  S(jrts  of mechanisms,  such  as  his  famous  fountain,  or  to  oi)en the  doors  of  a temple  mysteriously  when  a fire  was  built on  the  altar,  and  to  close  them  when  the  fire  was  extin-
+A beginning  in  this  direction  was  made  by  Hero  of
+Alexandria  in  the  first  century  a.  d.  He  found  that air,  expanded  by  heating,  could  be  made  to  produce  a mechanical  force,  and  he  used  it  to  actuate  many  S(jrts  of mechanisms,  such  as  his  famous  fountain,  or  to  oi)en the  doors  of  a temple  mysteriously  when  a fire  was  built on  the  altar,  and  to  close  them  when  the  fire  was  extin-
 
 I
 
@@ -622,7 +623,8 @@ pp.  64 — 66
 
 BOOK  III
 
-THE  NATURAL  IMPUTATION  OF  THE  RETURN  FROM PRODUCTION
+THE  NATURAL  IMPUTATION  OF  THE  RETURN  FROM
+PRODUCTION
 
 PART  I
 
@@ -924,7 +926,8 @@ Every  one  knows  that  the  desire  for  food  decreases  as  the want  is  gr
 call  the  “satiation  point”  is  reached,  the  desire  is  for  a certain  time  entirely  allayed,  and  possibly  changed  into  its opposite,  surfeit  and  disgust.  Every  one  knows  that  the  same happens  in  the  case  of  numerous  other  desires;  satisfaction diminishes  the  craving,  and  in  the  end  fuHy  destroys  and transforms  it.
 
 There  are  several  authors  who  have  the  merit  of  having, independently  of  each  other,  extended  this  observation  scientifically speaking,  and  made  it  the  starting-point  of  their  theory of  value.  These  have  been  mentioned  in  the  preface.  Among them  Gossen  is  worthy  of  particular  notice,  owing  to  the  fate of  the  book  in  which  he  gave  expression  to  his  discovery  and to  his  ideas  on  economics  generally.  His  EntmcUung  der Gesetze  des  menschlichen  Verkclm  und  der  daraus  fliesseriden  Regeln fur  das  rtienscliliche  Handeln,  was  published  in  Brunswick  in 1854,  but  it  almost  entirely  disappeared  from  sight  in  Germany, although  its  author  had  hoped  to  win  for  it  a Copernican  fame.
-Any  one  who  reads  the  book  will  understand  why,  as  well  on account  of  the  peculiarities  of  its  excellences  as  of  its  faults, — both  of  which  are  great.  Jevons,  in  the  introduction  to  the second  edition  of  his  Theory  of  Political  Economy,  and  also Walras,  in  an  essay  which  appeared  in  the  Journal  des Economistes  in  1885,  have  given  somewhat  detailed  accounts  of both  book  and  author.  Economics  owes  a great  debt  to Gossen,  and  it  is  with  this  feeling  that  I call  the  law  of  the satiation  of  want  Gossen’s  Law,  although  my  statement  of it  is  not  entirely  in  accordance  with  his.
+Any  one  who  reads  the  book  will  understand  why,  as  well  on account  of  the  peculiarities  of  its  excellences  as  of  its  faults, — both  of  which  are  great.  Jevons,  in  the  introduction  to  the second  edition  of  his  Theory  of  Political  Economy,  and  also Walras,  in  an  essay  which  appeared  in  the  Journal  des
+Economistes  in  1885,  have  given  somewhat  detailed  accounts  of both  book  and  author.  Economics  owes  a great  debt  to Gossen,  and  it  is  with  this  feeling  that  I call  the  law  of  the satiation  of  want  Gossen’s  Law,  although  my  statement  of it  is  not  entirely  in  accordance  with  his.
 
 It  scarcely  requires  illustration.  Gossen  himself  added  to its  clearness  by  the  following  addition.  Alongside  of  the weakening  effect  which  continued  satisfaction  has  upon  desire, we  find  also,  in  certain  circumstances,  the  opposite  tendency ; that  the  desire  grows  by  repetition  and  exercise,  inasmuch  as it  is  thus  developed,  gets  to  know  itself,  its  own  end  and  its i^wii  means,  becomes  purified  and  elevated.  ‘ Thus,  during  the period  of  development,  the  law  of  diminishing  desire  meets with  an  opposite  tendency,  and  the  law  applies  unlimitedly only  to  wants  which  are  entirely  developed.  Granting  this, however,  it  applies  to  every  want  without  exception.
 
@@ -1134,7 +1137,8 @@ THE  VAL  UA  TION  OF  GOODS  IN  STOCKS  book  i
 
 CHAPTEE  IX
 
-THE  VALUATION  OF  GOODS  IN  STOCKS.  THE  LAW  OF  MARGINAL UTILITY  THE  GENERAL  LAW  OF  VALUE
+THE  VALUATION  OF  GOODS  IN  STOCKS.  THE  LAW  OF  MARGINAL
+UTILITY  THE  GENERAL  LAW  OF  VALUE
 
 Suppose  a poor  man  receives  every  day  two  pieces  of  bread, while  one  is  enough  to  allay  the  pangs  of  positive  hunger, what  value  will  one  of  the  two  pieces  of  bread  have  for  him  ?
 If  for  instance  a still  poorer  man,  who  has  nothing  whatever, begged  of  him  one  piece,  what  sacrifice  would  the  first  make in  complying  with  the  request  ? Or — what  comes  to  the  same thing — what  use  or  utility  would  he  retain  if  he  refused  to comply  with  it  ? The  answer  is  easy  enough.  If  he  gives away  the  piece  of  bread  he  will  lose,  and  if  he  keeps  it  he will  secure,  provision  for  that  degree  of  want  which  makes itself  felt  whenever  positive  hunger  is  allayed.  We  may  call this  the  2nd  degree.
@@ -1232,7 +1236,8 @@ Tlie  negative  element  arises  froin  the  indifference  with  which men  natu
 
 tlie  total  ) enjoy-  [ meiit  is  )
 
-goods, ( units
+goods,
+( units
 
 1
 
@@ -1444,7 +1449,8 @@ If  there  are  three  goods,  they  will  fall  to  the  first three  purchaser
 
 CHAP.  I MONEY  EQUIVALENT  OF  MARGINAL  BUYER  43
 
-sold,  the  lower  will  fall  the  price,  as  this  permits  of  the entrance  of  more  numerous  and  less  capable  purchasers,  and the  market  price  established  is  one  and  the  same  for  the wliole  market.  If  we  give  the  name  of  Marginal  Buyer (following  an  expression  of  Bdhm-Bawerk^s)  to  the  weakest buyer,  who,  all  the  same,  must  be  allowed  to  purchase  if the  whole  stock  is  to  be  sold,  the  law  of  price  will  run  thus :
+sold,  the  lower  will  fall  the  price,  as  this  permits  of  the entrance  of  more  numerous  and  less  capable  purchasers,  and the  market  price  established  is  one  and  the  same  for  the wliole  market.  If  we  give  the  name  of  Marginal  Buyer
+(following  an  expression  of  Bdhm-Bawerk^s)  to  the  weakest buyer,  who,  all  the  same,  must  be  allowed  to  purchase  if the  whole  stock  is  to  be  sold,  the  law  of  price  will  run  thus :
 Price  must  at  all  times  settle  between  the  equivalents of  the  marginal  buyer  and  that  of  the  buyer  who  stands  next under  him  ; viz.  that  one  among  the  excluded  competitors  who has  the  greatest  purchasing  powder.  Where  commodities  come forward  in  great  quantities  and  have  a large  sale,  the  degrees of  difference  between  the  equivalents  of  various  buyers, — whom  we  should  more  correctly  consider  as  classes  of  buyers, — are  not  great.  And  for  such  cases  tlie  law  of  price  may, quite  correctly,  be  still  more  simply  stated  as  follows :
 Price  is  determined  by  the  money  equivalent  of  the  current marginal  buyer,  or  marginal  class  of  buyers.  It  settles  at a figure  very  near  it,  and  indeed  a little  under  it.
 
@@ -1766,7 +1772,8 @@ All  of  this  we  shall  require,*. — now  that  ,we  have  made acquaintance
 
 BOOK  III
 
-THE  NATUEAL  IMPUTATION  OF  THE  EETUEN FEOM  PEODUCTION
+THE  NATUEAL  IMPUTATION  OF  THE  EETUEN
+FEOM  PEODUCTION
 
 PART  I
 
@@ -1794,7 +1801,8 @@ It  merely  uses  them;  it  ascribes  to  them  no  value.  It  does not  even 
 It  is,  however,  not  usual  to  follow  the  value  of  production goods  to  its  source  in  utility.  To  estimate  the  value  of  a field I do  not  consider  what  satisfactions  of  want  can  be  had  from its  crop.  I content  myself  with  calculating  what  and  how much  crop  it  will  probably  yield ; this  crop  then  I estimate according  to  the  value  which  attaches  to  it  in  virtue  of  its  utility; and  this  value  is  to  me  the  basis  from  which  I ascertain  the value  of  the  field.  The  act  of  valuation  of  production  goods, which  ought  to  reach  right  back  to  wants,  is,  therefore,  usually carried  only  to  that  point  at  which  the  relation  of  these  goods  to the  value  of  their  products  is  clearly  established,  for  in  the  value of  products  the  calculation  of  the  wants  is  already  represented.
 To  this  extent  it  is  possible  to  say  that  the  value  of  production goods  is  determined  by  the  value  of  their  products  or  by  the value  of  the  return.  Productive  value  is  return- value.  The consideration  that,  from  production  goods,  one  can  obtain  a return in  goods  which  possess  not  only  utility  but  value,  gives  production goods  their  value.
 
-According  to  the  manner  in  which  production  is  planned and  carried  out,  it  is  possible  to  obtain  from  the  same  goods widely  diverse  kinds  and  amounts  of  return.  Economic  principles demand  the  obtaining  of  the  greatest  possible  return; that  is,  the  return  possessing  the  greatest  value  which  it  is possible  to  obtain  under  the  circumstances;  It  is  this ‘'greatest  possible  return''  whose  value  should  serve  as  basis for  the  valuation  of  production  goods.^  Probably  it  never  is possible  to  decide  this  beforehand  with  absolute  accuracy,  but
+According  to  the  manner  in  which  production  is  planned and  carried  out,  it  is  possible  to  obtain  from  the  same  goods widely  diverse  kinds  and  amounts  of  return.  Economic  principles demand  the  obtaining  of  the  greatest  possible  return; that  is,  the  return  possessing  the  greatest  value  which  it  is possible  to  obtain  under  the  circumstances;  It  is  this
+‘'greatest  possible  return''  whose  value  should  serve  as  basis for  the  valuation  of  production  goods.^  Probably  it  never  is possible  to  decide  this  beforehand  with  absolute  accuracy,  but
 
 ^ The  value  of  the  productive  unit  again  is  decided  according  to  the  marginal law — i.e.  by  the  least  among  these  returns.  See  below,  Book  III.  cliap.  viii.
 
@@ -2066,7 +2074,8 @@ BOOK  III
 
 CHAPTEE  VI
 
-THE  PRINCIPLE  OF  SOLUTION  {contimccd),  CONTRIBUTION AND  CO-OPERATION
+THE  PRINCIPLE  OF  SOLUTION  {contimccd),  CONTRIBUTION
+AND  CO-OPERATION
 
 The  difference  between  our  solution  and  that  of  Menger  is as  follows.
 
@@ -2096,7 +2105,8 @@ Thus  we  find  that  the  distinctions  mentioned  really  exist,  and are  not
 
 CHAPTEE  VII
 
-THE  PRINCIPLE  OF  SOLUTION  {continued).  THE  ECONOMIC SERVICE  OF  IMPUTATION
+THE  PRINCIPLE  OF  SOLUTION  {continued).  THE  ECONOMIC
+SERVICE  OF  IMPUTATION
 
 Thanks  to  the  imputation  of  the  “productive  contribution,”  every production  good,  without  exception,  has  ascribed  to  it  a greater effect  than  it  could  obtain  through  its  own  powers.  No production  good,  not  even  the  most  powerful  of  all,  labour, could  by  itself  produce  anything;  every  such  good  requires the  co-operation  of  others,  and  is  nothing  by  itself.  On  the other  hand,  again,  every  production  good  without  exception, has,  thanks  to  this  imputation,  a lesser  effect  ascribed  to  it than  might  be  expected  from  the  degree  of  dependence  in which  the  complementary  goods  stand  to  it.  If  we  take from  a group  any  element,  however  unimportant,  so  long as  it  is  a necessary  and  economic  element,  not  only  is its  own  return  lost,  but  the  other  elements  also  are  robbed of  a portion  of  their  effect.  This  holds  of  labour  in  its relation  to  capital,  as  well  as  of  capital  in  its  relation  to labour.  The  well-worn  argument,  then,  that  without  labour nothing  would  bring  forth  fruit,  and  that  to  labour  consequently must  be  imputed  the  entire  return,  is  false.  Only those  who  misunderstand  the  rules  of  imputation  in  every-
 
@@ -2145,13 +2155,15 @@ In  the  economic  life  of  to-day  individual  imputation devolves  chiefly  u
 
 CHAPTER  VIII
 
-THE  PRINCIPLE  OF  SOLUTION  {continued),  ‘IMPUTATION AND  THE  MARGINAL  LAW
+THE  PRINCIPLE  OF  SOLUTION  {continued),  ‘IMPUTATION
+AND  THE  MARGINAL  LAW
 
 In  the  case  of  production  goods  which  are  available,  not individually  but  in  stocks,  imputation  of  the  productive  contribution follows  the  marginal  law.  To  each  single  item  or quantity  is  imputed  the  smallest  contribution  which,  under
 
 CHAP,  vin  IMPUTATION  AND  MARGINAL  LA  W
 
-the  circumstances,  can  be  economically  aimed  at  by  the  employment of  this  particular  item  or  quantity — the  " Marginal Contribution”  as  I have  already  called  it  {Ursprung  des WertheSy  p.  1V7),  or,  looking  at  it  from  a different  point  of view,  the  “Marginal  Product.”  Bohm-Bawerk  has  drawn attention  {Wertli,  p.  502)  to  the  fact  that  this  law  of  exchange value  has  long  been  recognised  in  the  case  of  certain  production goods  : — Thiinen,  and  all  the  body  of  economic  doctrine after  him,  have  taught  that  the  rate  of  interest  is  decided  by the  productiveness  of  the  last  applied  dose  of  capital,  and  the rate  of  wages  by  the  return  of  the  last  labourer  employed  in the  undertaking.”  Now  what  is  here  conceded  to  a limited extent  holds  generally  of  all  production  goods,  and  for  every form  of  value,  as  a law  of  natural  valuation.
+the  circumstances,  can  be  economically  aimed  at  by  the  employment of  this  particular  item  or  quantity — the  " Marginal Contribution”  as  I have  already  called  it  {Ursprung  des
+WertheSy  p.  1V7),  or,  looking  at  it  from  a different  point  of view,  the  “Marginal  Product.”  Bohm-Bawerk  has  drawn attention  {Wertli,  p.  502)  to  the  fact  that  this  law  of  exchange value  has  long  been  recognised  in  the  case  of  certain  production goods  : — Thiinen,  and  all  the  body  of  economic  doctrine after  him,  have  taught  that  the  rate  of  interest  is  decided  by the  productiveness  of  the  last  applied  dose  of  capital,  and  the rate  of  wages  by  the  return  of  the  last  labourer  employed  in the  undertaking.”  Now  what  is  here  conceded  to  a limited extent  holds  generally  of  all  production  goods,  and  for  every form  of  value,  as  a law  of  natural  valuation.
 
 It  is  self-evident  that  the  marginal  law  which  holds  as regards  produced  consumption  goods,  holds  also  as  regards  the goods  which  produce  them.  We  know  that,  in  every  stock  of consumption  goods,  every  unit  receives  its  value  from  the marginal  utility ; thus  the  value  which  the  products  are expected  to  have  is  already  adjusted  to  the  marginal  level, and  the  value  of  the  production  goods,  as  derived  from  this, is  consequently  placed,  from  tlie  beginning,  on  the  basis  of the  marginal  value.  If  the  communistic  state  wish  to  produce a million  new  rifles  to  one  pattern,  it  will,  in  the  calculations previous  to  production,  reckon  every  individual  rifle as  equal  in  value ; and  thus  it  is,  from  the  first,  impossible that  one  quantity  of  metal  destined  to  make  these  rifles  should obtain  a value  different  from  any  other  quantity  of  like amount  and  quality.  If  from  1000  productive  units  10,000 units  of  product  are  produced,  each  with  a marginal  value of  5 (the  total  value  being  expressed  by  the  formula  10,000 X 5 = 50,000),  the  entire  productive  stock  receives  a value of  50,000,  and  each  individual  unit  will  be  valued  equally at  50.
 
@@ -2300,7 +2312,8 @@ Goods  which  are  favoured  above  many  others  may  nevertheless be  quite  t
 The  first  group  is  composed  of  those  goods  to  which attaches  a natural  monopoly  (as  opposed  to  a legal  monopoly).
 Characteristic  of  this  group  is  the  comparative  rarity  of  such goods  as  compared  with  the  demand  for  them,  or,  it  may  be, the  comparatively  small  quantity  that  can  be  produced.  As examples  of  goods  which  have  pronouncedly  the  character  of monopoly  may  be  mentioned  the  following ; — scarce  raw materials,  land  exceptionally  situated,  the  work  of  one peculiarly  gifted,  — particularly  an  artist  or  scientific  worker  of the  highest  rank, — a secret  and  at  the  same  time  successful process  (or,  more  exactly,  the  exclusive  knowledge  of  such  a process,  whereby  the  persons  who  have  it  obtain  a preference over  others),  and,  finally,  works  of  human  hands,  which,  on account  of  their  size,  or  on  account  of  technical  diificulties, cannot  be  repeated.
 
-Goods  which  belong  to  the  second  group  may  be  called “ Cost  Goods,”  inasmuch  as  they  are  the  elements  in  the  calculations of  cost.^  They  are  goods  easily  accessible  and abundant,  or  goods  whose  production  can  be  indefinitely  increased. The  following  goods  have  markedly  this  character ; — unskilled  labour,  coal,  wood,  the  common  metals,  and  also land  devoted  to  industrial  undertakings  where  there  is  no question  of  any  particular  advantage  in  situation.  Things which  are  to  be  had  in  superfluity  are  not  counted  among  cost goods ; indeed  they  are  not  reckoned  among  economic  goods at  all.  While  monopoly  goods  are  specific  elements  of  individual industries,  cost  goods  are  the  common  cosmopolitan and  indispensable  powers  and  materials  of  production.
+Goods  which  belong  to  the  second  group  may  be  called
+“ Cost  Goods,”  inasmuch  as  they  are  the  elements  in  the  calculations of  cost.^  They  are  goods  easily  accessible  and abundant,  or  goods  whose  production  can  be  indefinitely  increased. The  following  goods  have  markedly  this  character ; — unskilled  labour,  coal,  wood,  the  common  metals,  and  also land  devoted  to  industrial  undertakings  where  there  is  no question  of  any  particular  advantage  in  situation.  Things which  are  to  be  had  in  superfluity  are  not  counted  among  cost goods ; indeed  they  are  not  reckoned  among  economic  goods at  all.  While  monopoly  goods  are  specific  elements  of  individual industries,  cost  goods  are  the  common  cosmopolitan and  indispensable  powers  and  materials  of  production.
 
 Articles  whose  making  requires  no  monopoly  goods may  be  produced,  comparatively  to  others,  in  the  largest ^ See  below,  Book  V.
 
@@ -2333,7 +2346,8 @@ CHAPTEE  XIII
 
 THE  INDIVIDUAL  FACTORS  OP  IMPUTATION  (continued).  V
 
-THE  IMPUTATION  TO  PRODUCTIVE  FACTORS  OF  PREFERABLE QUALITY
+THE  IMPUTATION  TO  PRODUCTIVE  FACTORS  OF  PREFERABLE
+QUALITY
 
 Of  two  production  goods  of  the  same  kind,  that  one  possesses the  better  quality  which  shows  the  greater  “ rentability  ” — to use  a clumsy  but  convenient  German  expression.  In  other
 
@@ -2579,7 +2593,8 @@ CH.  XVIII  THE  CALCULATION  OF  EE  Tl/EN  TO  CAPITAL  129
 
 CHAPTER  XVIII
 
-THE  CALCULATION  OF  RETURN  TO  CAPITAL  IN  PRIMITIVE  AND IN  DEVELOPED  ECONOMIES
+THE  CALCULATION  OF  RETURN  TO  CAPITAL  IN  PRIMITIVE  AND
+IN  DEVELOPED  ECONOMIES
 
 Those  writers  who  maintain  the  productivity  of  capital  prefer to  take  the  most  primitive  economic  circumstances  in  order  to make  their  meaning  clear.  Thunen,  for  instance  (in  his  Isolirter Stoat,  2nd  edition,  Book  IL,  division  I.,  p.  74)  takes  his  readers to  a land  in  which  there  is  no  capital  to  begin  with.  In  its tropical  climate  the  inhabitants  live,  in  the  most  literal  sense, by  the  labour  of  their  hands.  There  a labourer  is  in  a position to  produce  yearly  the  total  amount  required  to  maintain  him for  a year — we  shall  put  this  down  at  100 — and,  besides that,  10  % more,  or  110  units  in  all.  At  that  he  can  live and  also  lay  past.  And  now  some  man,  supporting  himself meantime  upon  his  savings  from  former  years,  succeeds,  after a whole  year’s  labour,  in  producing  a bow,  arrows,  and  a net.
 He  is  rewarded  for  this  by  being  enabled,  with  the  assistance of  the  new  tools,  to  obtain  henceforward  a yearly  return  of 150  units,  by  means  of  which  he  finds  time  to  repair  the damage  suffered  by  his  little  capital  through  wear  and  tear, and  to  maintain  it  always  in  the  same  condition.  The  total increase  to  his  income  per  year  amounts  to  40  units,  and this  increase  is  a permanent  one  in  spite  of  the  perishable nature  of  the  capital,  because  not  only  is  the  capital  perishable, but  it  can  also  be,  and  is  continually  being,  reproduced.  To
@@ -2644,7 +2659,8 @@ In  most  cases  the  return  to  all  the  capital  invested  in  one business 
 
 BOOK  IV
 
-THE  NATURAL  VALUE  OF  LAND,  CAPITAL, AND  LABOUR
+THE  NATURAL  VALUE  OF  LAND,  CAPITAL,
+AND  LABOUR
 
 CHAPTER  I
 
@@ -2663,7 +2679,8 @@ INTRODUCTION
 
 BOOK  IV
 
-One  of  the  most  conclusive  and  brilliant  among  Bohm-Bawerk's  critical  examinations  is  that  directed  towards  the attempts  to  deduce  interest  from  the  productivity  of  capital.
+One  of  the  most  conclusive  and  brilliant  among  Bohm-
+Bawerk's  critical  examinations  is  that  directed  towards  the attempts  to  deduce  interest  from  the  productivity  of  capital.
 Bohm-Bawerk  himself  in  fact  arrives  at  the  conclusion  that the  attempt  is  hopeless.  To  quote  his  own  words ; It  was not  simply  an  unfortunate  chance  that  no  one  found  the Open  Sesame  which  had  the  power  to  discover  the  mysterious origination  of  interest  in  the  productivity  of  capital.  It  was rather  that  on  the  road  to  the  truth  a wrong  turning  had  been taken.  From  the  first  it  was  a hopeless  endeavour  to  explain interest  wholly  and  entirely  from  a productive  power  of capital.  It  would  be  different  if  there  were  a power  that could  make  value  grow  directly  as  wheat  grows  from  the  field.
 But  there  is  no  such  power.  What  the  productive  power  can do  is  only  to  create  a quantity  of  products,  and  perhaps  at  the same  time  to  create  a quantity  of  value,  but  never  to  create surplus  value.  Interest  is  a surplus,  a remainder  left  w'hen product  of  capital  is  the  minuend  and  value  of  consumed capital  is  the  subtrahend.  The  productive  power  of  capital may  find  its  result  in  increasing  the  minuend.  But  so  far  as that  goes  it  cannot  increase  the  minuend  without  at  the  same time  increasing  the  subtrahend  in  the  same  proportion.  For the  productive  power  is  undeniably  the  ground  and  measure of  the  value  of  the  capital  in  which  it  resides.  If  with  a particular  form  of  capital  one  can  produce  nothing,  that  form of  capital  is  worth  nothing.  If  one  can  produce  little  with  it, it  is  worth  little ; if  one  can  produce  much  with  it,  it  is  worth much,  and  so  on; — always  increasing  in  value  as  the  value that  can  be  produced  by  its  help  increases,  ic.  as  the  value  of its  product  increases.  And  so,  however  great  the  productive power  of  capital  may  be,  and  however  greatly  it  may  increase the  minuend,  yet  so  far  as  it  does  so,  the  subtrahend  is increased  in  the  same  proportion,  and  there  is  no  remainder, no  surplus  of  value”  {Capital  and  Interest,  translated  by William  Smart,  page  179).
 
@@ -2681,7 +2698,8 @@ but  rather  an  indefinite  and  incalculable  number  of  times  the annual  r
 But  the  same  line  of  argument  may  be  applied  to  capital.
 Capital  also,  when  well  employed,  promises  to  yield  its  net return  on  into  the  indefinite  future,  so  perhaps  its  value  also ought  to  be  estimated  as  an  infinite  amount.
 
-It  will  be  seen  that  the  difficulties  which  meet  us  are  not trifling.  If,  nevertheless,  I believe  that  they  can  be  overcome, it  is  because  I trust  to  the  support  given  by  the  results of  our  investigation  into  the  imputation  of  return.  None  of the  writers  who  tried  to  derive  interest  from  the  productivity of  capital  had  this  support,  and  even  in  Bohm  - Bawerk’s critique  it  is  not  foreseen.  Have  we  not  in  fact  found  a productive  power,  which,  although  not  capable,  as  Bohm-Bawerk  claims,  of  creating  more  value,”  can  and  does  create what  amounts  to  the  same  thing,  more  return  ” ; in  other words,  a surplus  ?
+It  will  be  seen  that  the  difficulties  which  meet  us  are  not trifling.  If,  nevertheless,  I believe  that  they  can  be  overcome, it  is  because  I trust  to  the  support  given  by  the  results of  our  investigation  into  the  imputation  of  return.  None  of the  writers  who  tried  to  derive  interest  from  the  productivity of  capital  had  this  support,  and  even  in  Bohm  - Bawerk’s critique  it  is  not  foreseen.  Have  we  not  in  fact  found  a productive  power,  which,  although  not  capable,  as  Bohm-
+Bawerk  claims,  of  creating  more  value,”  can  and  does  create what  amounts  to  the  same  thing,  more  return  ” ; in  other words,  a surplus  ?
 
 We  shall  begin  with  the  most  difficult,  the  theory  of  the value  of  capital.  After  what  has  been  said  it  is  clear  that it  cannot  be  taken  up  without  taking  up  the  theory  of interest.
 
@@ -2689,7 +2707,8 @@ Almost  everything  in  this  book  will  find  its  complement in  the  discuss
 
 CHAPTEK  II
 
-THE  VALUE  OF  CAPITAL  AND  THE  INTEREST  ON  CAPITAL I. — DISCOUNTING
+THE  VALUE  OF  CAPITAL  AND  THE  INTEREST  ON  CAPITAL
+I. — DISCOUNTING
 
 Capital  receives  its  value  from  its  fruits.  If,  then,  we  are calculating  the  final  return  of  any  production,  and,  for  that purpose,  deduct  from  the  value  of  these  fruits  the  capital  consumed, with  its  value,  the  result  will  be  zero,  inasmuch  as, sooner  or  later,  all  capital  is  consumed  in  production.  The deduction  made  must  always  amount  to  the  value  of  the  fruits, — indeed,  that  value  measures  the  deduction  — and  consequently the  value  calculation  leaves  no  net  return  whatever.
 
@@ -2995,7 +3014,8 @@ No  socialist  state,  for  instance,  could  provide  houses  in  such  quantit
 
 CHAP.  IX  DETERMINED  BY  CAPITALISING  RENT  159
 
-Why  is  there  no  such  means  in  the  case  of  land  as  there is  in  the  case  of  capital  ? The  answer  is  simple.  Capital reproduces  itself  in  the  gross  return  as  a part  of  that  gross return.  Thus  there  is  a fixed  relation  between  the  two “ known”  quantities,  gro.ss  return  and  net  return,  and  the “ unknown”  quantity,  capital  value ; and  this  relation  gives the  measure  for  capitalisation.  Land  has  not  the  same  double position  as  productive  factor  and  as  product.  It  produces without  being  reproduced ; and  thus,  to  determine  the  value  of land,  it  becomes  necessary  to  bring  to  our  aid  the  standard  for capitalisation  which  we  find  in  capital.
+Why  is  there  no  such  means  in  the  case  of  land  as  there is  in  the  case  of  capital  ? The  answer  is  simple.  Capital reproduces  itself  in  the  gross  return  as  a part  of  that  gross return.  Thus  there  is  a fixed  relation  between  the  two
+“ known”  quantities,  gro.ss  return  and  net  return,  and  the “ unknown”  quantity,  capital  value ; and  this  relation  gives the  measure  for  capitalisation.  Land  has  not  the  same  double position  as  productive  factor  and  as  product.  It  produces without  being  reproduced ; and  thus,  to  determine  the  value  of land,  it  becomes  necessary  to  bring  to  our  aid  the  standard  for capitalisation  which  we  find  in  capital.
 
 From  this  consideration  it  follows  that,  so  long  as  capital was  scarce,  it  was  impossible  to  obtain  a fixed  valuation  of land.  Every  owner  of  land  might  estimate  its  value  differently, inasmuch  as  he  might  take,  as  basis  of  calculation, either  a greater  or  smaller  number  of  yearly  rentals,  according to  varying  external  circumstances,  and  according  as his  judgment  was  influenced  by  recklessness  or  by  forethought. An  egoist  pure  and  simple,  who  calculated  only with  regard  to  his  own  lifetime,  and  to  whom  his  land  was  of importance  only  because  it  secured  him  a rent  for  life,  would estimate  its.  value  according  to  the  probable  duration  of  his life,  and  would  thereby  obtain  a kind  of  fixed  valuation ; at all  events,  his  land  would  represent  to  him  a finite  sum  of value  and  not  an  infinite  one.  But  one  who  thought  of  his children,  and  of  succeeding  generations,  and  took  their  interests into  consideration  in  estimating  the  value  of  his  land, would  of  necessity  regard  it  as  an  infinite  amount.  As  inconsiderate egoism  may  be  counted  exceptional,  the  value  of land  must,  as  a rule,  have  been  estimated  as  infinite,  or,  at  all events,  as  an  amount  incapable  of  being  measured.
 
@@ -3078,7 +3098,8 @@ Not  only  the  question  of  payment,  but,  beyond  that,  the question  of  l
 
 CHAPTER  XI
 
-THE  VALUE  OF  PRODUCTION  GOODS,  WITH  REFERENCE  TO  THE COMPETITION  BETWEEN  PRESENT  AND  FUTURE  INTERESTS
+THE  VALUE  OF  PRODUCTION  GOODS,  WITH  REFERENCE  TO  THE
+COMPETITION  BETWEEN  PRESENT  AND  FUTURE  INTERESTS
 
 To  distribute  a supply  of  means  of  subsistence,  or  other consumption  goods,  over  a considerable  period  of  time,  and  to value  it  with  regard  to  the  competition  between  present  and future  wants,  is,  at  bottom,  a very  simple  task.  One would  select  the  highest  satisfactions  which  can  be  reached  on the  whole,  and  these  would,  form  the  basis  for  the  valuation  of the  goods,  the  marginal  satisfaction  deciding  the  value  of  the
 
@@ -3445,7 +3466,8 @@ LABOUR  AS  A COST
 
 CHAPTER  IX
 
-THE  COST  THEORIES  {continued),  LABOUR  AS  AN ELEMENT  IN  COST
+THE  COST  THEORIES  {continued),  LABOUR  AS  AN
+ELEMENT  IN  COST
 
 It  cannot  well  be  questioned  that,  among  the  costs  of  any product,  the  labour  necessary  for  its  making  comes  first.
 Every  product  withdraws  the  labour -power  that  is  devoted to  it  from  other  products  to  which  it  might  have  been devoted.  There  would  be  nothing  further  to  say  on  the subject,  were  it  not  that  labour  calls  for  economic  deliberation as  to  its  employment  on  a second  ground  besides  that  of its  utility.  Labour  carried  too  far  becomes  a burden,  and brings  a succession  of  serious  personal  evils  in  its  train.
@@ -3539,7 +3561,8 @@ But  we  are  not  finished  with  our  consideration  of  the labour  theory.  
 
 CHAPTEE  X
 
-THE  COST  THEORIES  (continued),  CAPITAL  AS  AN ELEMENT  IN  COST
+THE  COST  THEORIES  (continued),  CAPITAL  AS  AN
+ELEMENT  IN  COST
 
 In  any  complete  estimate  of  costs  there  can  be  no  doubt  that the  figures  representing  the  necessary  consumption  of  capital must  be  added  to  the  costs  of  labour.  Of  two  products costing  equal  amounts  of  labour,  that  one  must  be  dearer  for which  the  greater  consumption  of  capital  is  required.  Thus it  has  been  calculated  ever  since  capital  was  possessed  by  man, and  thus  it  will  continue  to  be  calculated,  even  in  the  communistic state.  The  necessity  for  it  is  so  obvious  that  even the  adherents  of  the  labour  theory  bow  before  it.  Even  they admit  that  the  costs  of  capital  co-operate  in  determining  the value  of  products.  There  is  nothing  for  it  but  to  try  and reconcile  their  theory  with  this  incontestable  fact.  To  do  this there  is  only  one  resource,  but  one  so  singular  that  only  a kind  of  theoretical  infatuation  could  avail  itself  of  it.  If  all
 
@@ -3594,7 +3617,8 @@ After  all,  in  economic  theory  we  must  make  up  our  minds whether  we  i
 
 CHAPTEE  XI
 
-THE  COST  THEORIES  (cOTltinued).  INTEREST  AS  AN ELEMENT  IN  COST
+THE  COST  THEORIES  (cOTltinued).  INTEREST  AS  AN
+ELEMENT  IN  COST
 
 In  calculating  the  cost  value  of  his  products  every  undertaker, in  addition  to  the  value  of  the  capital  consumed,  includes interest  upon  the  whole  capital  sunk  and  bound  up  in  the production,  even  on  that  which  remains  unconsumed,  for  the period  during  which  the  capital  must  remain  sunk.  It  is  a matter  of  familiar  observation  that  the  exchange  value  of products,  in  so  far  as  it  is  influenced  by  costs,, expresses  also the  interest  thus  calculated.  If  the  production  of  one  article costs  merely  labour  and  circulating  capital,  while  that  of another  requires,  in  addition  to  the  same  expenditure  of  labour and  circulating  capital,  a large  outlay  of  fixed  capital,  the second  product  (neglecting,  of  course,  the  quota  for  amortisation) will  be  considered  the  more  valuable  by  the  interest  on
 
@@ -3651,7 +3675,8 @@ LAND  RENT  AS  A COST
 
 CHAPTEE  XII
 
-THE  COST  THEORIES  (continued).  LAND  RENT  AS  AN ELEMENT  IN  COST
+THE  COST  THEORIES  (continued).  LAND  RENT  AS  AN
+ELEMENT  IN  COST
 
 Land — understanding  the  word  in  that  familiar  theoretical sense  wliicli  refers  to  the  indestructible  j>art  of  land — suffers no  loss  of  substance  in  production.  Among  the  costs  of agricultural  products,  consequently,  there  is  nothing  to  be calculated  for  what  we  may  call  the  “ substance-value  ’’  of land.  Eicardo  goes  farthei  than  this,  and  affirms  that  the  rent of  land,  like  the  value  of  land,  cannot  enter  into  costs.  This contention  is  entirely  in  harmony  with  his  theory  that  rent  is a net  differential  rent,  only  ascribable  to  the  l>etter  classes  of land  employed,  while  the  poorest  classes,  those  which  are  availaide  in  superfluity,  yield  no  rent.  If  the  classes  of  land  which are  last  miiployed  are  free  and  be^ir  no  rent,  the  determining costs  will,  as  a matter  of  fact,  be  made  up  without  consideration of  rent,  simply  by  tlie  sum  of  costs  in  capital  and  lalx)ur  which are  applied  to  the  poorest  chisses  of  land.  The  rent  yielded by  the  better  (pialities  of  land  originates,  as  we  know,  from the  surplus  return  of  products  which  they  assure  to  equal costs  of  capitiil  and  labour  and  e(iual  value  of  products.  Eent is,  therefore,  deiived  from  the  return,  without  finding  expression in  the  value  of  the  jiroducts.
 
@@ -3690,7 +3715,8 @@ SERVICE  OF  INDIVIDUAL  VALUATION  book  v
 
 CHAPTER  XIII
 
-THE  SERVICE  OF  INDIVIDUAL  ECONOMIC  VALUE  IN NATIONAL  ECONOMY  ^
+THE  SERVICE  OF  INDIVIDUAL  ECONOMIC  VALUE  IN
+NATIONAL  ECONOMY  ^
 
 The  supreme  principle  of  economic  action  being  utility,  value presents  a means  by  which  to  grasp  the  utility  of  goods  in  a simplified  and  comprehensive  manner,  and  so  to  control  the employment  of  goods.  Thus  we  have  described  the  service  of value  in  economy  generally,  in  doing  which  we  have  assumed that  value  is  estimated  according  to  natural  laws,  and  that  we are  concerned  with  the  valuation  of  goods  in  stocks,  or  marginal valuation.
 
@@ -3779,7 +3805,8 @@ BOOK  VI
 
 accomplished  its  task,  nor,  indeed,  was  quite  aware  what  that task  was.  The  “ theory  ” was  a highly-developed  technology, capable  of  giving  right  direction,  although  it  did  not  succeed  in finding  its  justification — and  with  that,  of  course,  its  limitation — in  absolutely  convincing  clearness.
 
-The  lately  published  work  of  E.  Sax  {Gmndlegung  der Theoretischen  Staatsvnrtlischaft)  is  the  first  to  complete  the transition  from  technology  to  the  theory  of  national  economy, and  has  thus  at  last  reached  a goal  aimed  at  by  the  German economists  through  a long  and  steady  development.  In  the sphere  of  administration  Sax  has  succeeded  in  indicating  how public  interests  may  have  the  widest  play,  while  still  maintaining a fixed  economic  conception  which  holds  fast  by  the essentially  economic.  The  economic  is  one  and  the  same  in all  its  forms,  everywhere  entirely  distinct  from  the  noneconomic. Very  important  is  the  application  of  Sax’s  work to  the  sphere  of  finance — all  the  more  important  that  here  he had  almost  no  predecessors — and  that  the  idea  is  thought  out into  details  with  great  clearness.  The  whole  system  of  imposts rests  on  value : this  simple  proposition  makes  the  science of  finance  for  the  first  time  what  it  should  always  have  been, a part  of  political  economy.  “ Imposts  of  all  kinds  are  examples of  collective  valuation  which  find  their  full  explanation in  the  general  nature  of  the  phenomenon  of  value.  The  truth which  finds  expression  in  this  formula  is  directly  decisive  for the  theory  of  national  economy,  as  a branch  of  the  total  theory of.  political  economy,  balancing  that  of  private  economy.  The simplicity  of  the  solution  is  a guarantee  of  its  correctness.
+The  lately  published  work  of  E.  Sax  {Gmndlegung  der
+Theoretischen  Staatsvnrtlischaft)  is  the  first  to  complete  the transition  from  technology  to  the  theory  of  national  economy, and  has  thus  at  last  reached  a goal  aimed  at  by  the  German economists  through  a long  and  steady  development.  In  the sphere  of  administration  Sax  has  succeeded  in  indicating  how public  interests  may  have  the  widest  play,  while  still  maintaining a fixed  economic  conception  which  holds  fast  by  the essentially  economic.  The  economic  is  one  and  the  same  in all  its  forms,  everywhere  entirely  distinct  from  the  noneconomic. Very  important  is  the  application  of  Sax’s  work to  the  sphere  of  finance — all  the  more  important  that  here  he had  almost  no  predecessors — and  that  the  idea  is  thought  out into  details  with  great  clearness.  The  whole  system  of  imposts rests  on  value : this  simple  proposition  makes  the  science of  finance  for  the  first  time  what  it  should  always  have  been, a part  of  political  economy.  “ Imposts  of  all  kinds  are  examples of  collective  valuation  which  find  their  full  explanation in  the  general  nature  of  the  phenomenon  of  value.  The  truth which  finds  expression  in  this  formula  is  directly  decisive  for the  theory  of  national  economy,  as  a branch  of  the  total  theory of.  political  economy,  balancing  that  of  private  economy.  The simplicity  of  the  solution  is  a guarantee  of  its  correctness.
 The  apple  fixlls  from  the  tree  and  the  stars  describe  their courses  in  obedience  to  one  and  the  same  law,  that  of  gravitation. A Eobinson  Crusoe  and  a nation  numbering  a hundred million  souls  obey  one  and  the  same  law  in  their  economical transactions,  that  of  value”  (pp.  307-8).
 
 Tlie  statement  which  follows  is  so  general  and  so  condensed that  I have  had  but  little  chance  of  going  into  the  rich contents  of  Sax’s  book.  In  the  interests  of  the  statement  I have,  moreover,  considered  it  wiser,  even  where  I disagree  with Sax,  to  refrain  from  the  most  part  from  any  attempt  to  prove my  divergences  with  any  great  exactitude,  as,  in  this  portion  of my  work,  even  more  than  in  the  former,  I have  neglected  the

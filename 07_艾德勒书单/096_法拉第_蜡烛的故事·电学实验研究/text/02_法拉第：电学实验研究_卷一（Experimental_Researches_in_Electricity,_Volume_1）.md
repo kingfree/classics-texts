@@ -63,7 +63,8 @@ Other parts of these researches have received the honour of critical attention f
 
 MICHAEL FARADAY.
 
-Royal Institution, March, 1839.
+Royal Institution,
+March, 1839.
 
 CONTENTS.
 
@@ -145,7 +146,8 @@ Series XIV.  §. 20. Nature of the electric force or forces             1667
              §. 21. Relation of the electric and magnetic
                         forces                                         1709
              §. 22. Note on electrical excitation                      1737
-Index Notes
+Index
+Notes
 
 EXPERIMENTAL RESEARCHES
 IN
@@ -1160,7 +1162,8 @@ curves, then the effect is a maximum for equal velocities.
 264. All these in fact are variations of one simple condition, namely, that
 all parts of the mass shall not move in the same direction across the curves, and with the same angular velocity. But they are forms of expression which, being retained in the mind, I have found useful when comparing the consistency of particular phenomena with general results.
 
-_Royal Institution, December 21, 1831._
+_Royal Institution,
+December 21, 1831._
 
 THIRD SERIES.
 
@@ -2018,7 +2021,8 @@ current when solid, and conducting it when fluid, is not decomposed in the latte
 449. There is no strict electrical distinction of conduction which can, as
 yet, be drawn between bodies supposed to be elementary, and those known to be compounds.
 
-_Royal Institution, April 15, 1833_.
+_Royal Institution,
+April 15, 1833_.
 
 FIFTH SERIES.
 
@@ -2536,7 +2540,8 @@ decomposable and undecomposable substances are placed in the electric circuit, a
 563. Having thus given my theory of the mode in which electro-chemical
 decomposition is effected, I will refrain for the present from entering upon the numerous general considerations which it suggests, wishing first to submit it to the test of publication and discussion.
 
-_Royal Institution, June 1833._
+_Royal Institution,
+June 1833._
 
 SIXTH SERIES.
 
@@ -2918,7 +2923,8 @@ Mitchell of Philadelphia[C] in 1830. It seems very probable that if such a subst
 660. I intended to have followed this section by one on the secondary piles
 of Ritter, and the peculiar properties of the poles of the pile, or of metals through which electricity has passed, which have been observed by Ritter, Van Marum, Yelin, De la Rive, Marianini, Berzelius, and others. It appears to me that all these phenomena bear a satisfactory explanation on known principles, connected with the investigation just terminated, and do not require the assumption of any new state or new property. But as the experiments advanced, especially those of Marianini, require very careful repetition and examination, the necessity of pursuing the subject of electro-chemical decomposition obliges me for a time to defer the researches to which I have just referred.
 
-_Royal Institution, November 30, 1833._
+_Royal Institution,
+November 30, 1833._
 
 SEVENTH SERIES.
 
@@ -3396,7 +3402,8 @@ many interesting results in the formation of compounds; some of them new, others
 782. It is to me a great satisfaction that the extreme variety of secondary
 results has presented nothing opposed to the doctrine of a constant and definite electro-chemical action, to the particular consideration of which I shall now proceed.
 
-¶ vii. _On the definite nature and extent of Electro-chemical Decomposition._
+¶ vii. _On the definite nature and extent of Electro-chemical
+Decomposition._
 
 783. In the third series of these Researches, after proving the identity of
 electricities derived from different sources, and showing, by actual measurement, the extraordinary quantity of electricity evolved by a very feeble voltaic arrangement (371. 376.), I announced a law, derived from experiment, which seemed to me of the utmost importance to the science of electricity in general, and that branch of it denominated electro-chemistry in particular. The law was expressed thus: _The chemical power of a current of electricity is in direct proportion to the absolute quantity of electricity which passes_ (377.).
@@ -3821,7 +3828,8 @@ an infinitely small fraction of that which is active do we obtain and employ in 
 874. Here for a while I must leave the consideration of the _definite
 chemical action of electricity_. But before I dismiss this series of experimental Researches, I would call to mind that, in a former series, I showed the current of electricity was also _definite in its magnetic action_ (216. 366. 367. 376. 377.); and, though this result was not pursued to any extent, I have no doubt that the success which has attended the development of the chemical effects is not more than would accompany an investigation of the magnetic phenomena.
 
-_Royal Institution, December 31st, 1833._
+_Royal Institution,
+December 31st, 1833._
 
 EIGHTH SERIES.
 
@@ -4518,7 +4526,8 @@ _Note_.--Many of the views and experiments in this Series of my Experimental Res
 947. 963. 1007. 1031. &c., as stating what they are. I hope this note will
 be considered as sufficient in the way of correction at present; for I would rather defer revising the whole theory of electro-chemical decomposition until I can obtain clearer views of the way in which the power under consideration can appear at one time as associated with particles giving them their chemical attraction, and at another as free electricity (493. 957.).--M.F.
 
-_Royal Institution, March 31st, 1834._
+_Royal Institution,
+March 31st, 1834._
 
 NINTH SERIES.
 
@@ -4772,7 +4781,8 @@ are separated by an interval of time when that current is supplied from a voltai
 1118. In the wire of the helix of magneto-electric machines, (as, for
 instance, in Mr. Saxton's beautiful arrangement,) an important influence of these principles of action is evidently shown. From the construction of the apparatus the current is permitted to move in a complete metallic circuit of great length during the first instants of its formation: it gradually rises in strength, and is then suddenly stopped by the breaking of the metallic circuit; and thus great intensity is given _by induction_ to the electricity, which at that moment passes (1064. 1060.). This intensity is not only shown by the brilliancy of the spark and the strength of the shock, but also by the necessity which has been experienced of well-insulating the convolutions of the helix, in which the current is formed: and it gives to the current a force at these moments very far above that which the apparatus could produce if the principle which forms the subject of this paper were not called into play.
 
-_Royal Institution, December 8th, 1834._
+_Royal Institution,
+December 8th, 1834._
 
 TENTH SERIES.
 
@@ -4943,7 +4953,8 @@ volta-electrometers used with twenty pairs of four-inch plates (1156.) caused su
 1160. These points, i.e. the increase of conducting power, the enlargement
 of the electrodes, and their approximation, should be especially attended to in _volta-electrometers_. The principles upon which their utility depend are so evident that there can be no occasion for further development of them here.
 
-_Royal Institution, October 11, 1834._
+_Royal Institution,
+October 11, 1834._
 
 ELEVENTH SERIES.
 
@@ -5627,7 +5638,8 @@ I have also looked with some anxiety to the results which that indefatigable phi
 1306. Finally, I beg to say that I put forth my particular view with doubt
 and fear, lest it should not bear the test of general examination, for unless true it will only embarrass the progress of electrical science. It has long been on my mind, but I hesitated to publish it until the increasing persuasion of its accordance with all known facts, and the manner in which it linked together effects apparently very different in kind, urged me to write the present paper. I as yet see no inconsistency between it and nature, but, on the contrary, think I perceive much new light thrown by it on her operations; and my next papers will be devoted to a review of the phenomena of conduction, electrolyzation, current, magnetism, retention, discharge, and some other points, with an application of the theory to these effects, and an examination of it by them.
 
-_Royal Institution, November 16, 1837._
+_Royal Institution,
+November 16, 1837._
 
        *       *       *       *       *
 
@@ -5672,7 +5684,8 @@ research is evident. Comparatively small masses of dielectrics could be examined
 1317. Hoping that this apparatus will form an instrument of considerable
 use, I beg to propose for it (at the suggestion of a friend) the name of _Differential Inductometer_.
 
-_Royal Institution, March 29, 1838._
+_Royal Institution,
+March 29, 1838._
 
 TWELFTH SERIES.
 
@@ -6346,11 +6359,13 @@ favour of the superiority of the positive brush over the negative, that differen
 1479. Before I proceed further in tracing the probable cause of the
 difference between the positive and negative brush discharge, I wish to know the results of a few experiments which are in course of preparation: and thinking this Series of Researches long enough, I shall here close it with the expectation of being able in a few weeks to renew the inquiry, and entirely redeem my pledge (1306.).
 
-_Royal Institution, Dec. 23rd, 1837._
+_Royal Institution,
+Dec. 23rd, 1837._
 
 THIRTEENTH SERIES.
 
-§ 18. _On Induction (continued)._ ¶ ix. _Disruptive discharge (continued)--Peculiarities of positive and negative discharge either as spark or brush--Glow discharge--Dark discharge._ ¶ x. _Convection, or carrying discharge._ ¶ xi. _Relation of a vacuum to electrical phenomena._ § 19. _Nature of the electrical current._
+§ 18. _On Induction (continued)._ ¶ ix. _Disruptive discharge
+(continued)--Peculiarities of positive and negative discharge either as spark or brush--Glow discharge--Dark discharge._ ¶ x. _Convection, or carrying discharge._ ¶ xi. _Relation of a vacuum to electrical phenomena._ § 19. _Nature of the electrical current._
 
 Received February 22,--Read March 15, 1838.
 
@@ -7500,7 +7515,8 @@ _Anions_ defined, 665, 824.
 ----, table of, 847.
 ---- related through the entire circuit, 963.
 ----, their action in the voltaic pile, 924.
-----, their direction of transfer, 962, Anode defined, 663.
+----, their direction of transfer, 962,
+Anode defined, 663.
 _Antimony_, its relation to magneto-electric induction, 139.
 ----, chloride of, not an electrolyte, 690, 796.
 ----, oxide of, how affected by the electric current, 801.
@@ -8442,11 +8458,15 @@ In Monthly Numbers, price 2s. 6d. each.
 
 The Second Series, in eleven volumes, with a general Index; and the Third or present Series, in thirty-one volumes (with a general Index to the first twelve), may be had; also a complete set at a reduced price, from 1798 to June 1848, in one hundred and eleven volumes.
 
-Annals and Magazine of Natural History; including Zoology, Botany, and Geology; being a continuation of the 'Annals' combined with Messrs. London and Charlesworth's 'Magazine of Natural History,' conducted by SIR W. JARDINE, BART., F.L.S.
+Annals and Magazine of Natural History; including Zoology, Botany, and
+Geology; being a continuation of the 'Annals' combined with Messrs. London
+and Charlesworth's 'Magazine of Natural History,' conducted by
+SIR W. JARDINE, BART., F.L.S.
 P.J. SELBY, ESQ., F.L.S.
 Dr. JOHNSTON.
 CHARLES C. BABINGTON, Esq, M.A., F.L.S.
-Dr. BALFOUR, Prof. Bot. Edinb., and RICHARD TAYLOR, F.L.S.
+Dr. BALFOUR, Prof. Bot. Edinb.,
+and RICHARD TAYLOR, F.L.S.
 
 New Series.--In Monthly Numbers, price 2s. 6d. each.
 

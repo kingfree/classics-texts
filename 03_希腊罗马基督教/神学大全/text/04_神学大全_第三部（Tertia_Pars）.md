@@ -19,26 +19,34 @@ Produced by Sandra K. Perry, with corrections and supplementation by David McCla
 
 SUMMA THEOLOGICA
 
-THIRD PART ["III," "Tertia Pars"]
+THIRD PART
+["III," "Tertia Pars"]
 
-Translated by Fathers of the English Dominican Province
+Translated by
+Fathers of the English Dominican Province
 
-BENZIGER BROTHERS NEW YORK ________________________
+BENZIGER BROTHERS
+NEW YORK ________________________
 
 DEDICATION
 
-To the Blessed Virgin Mary Immaculate Seat of Wisdom ________________________
+To the Blessed Virgin
+Mary Immaculate
+Seat of Wisdom
+________________________
 
 NOTE TO THIS ELECTRONIC EDITION
 
-The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents, Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
+The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents,
+Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
 Each article is now designated by part, question number, and article number in brackets, like this:
 
 > SECOND ARTICLE [I, Q. 49, Art. 2]
 
 > Whether the Supreme Good, God, Is the Cause of Evil?
 
-In a few places, where obvious errors appeared in the Benziger Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
+In a few places, where obvious errors appeared in the Benziger
+Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
 
 This electronic edition also differs from the Benziger Brothers edition in the following details (as well as the obvious lack of the original page numbers and headers):
 
@@ -169,7 +177,8 @@ ________________________
 
 SUMMA THEOLOGICA
 
-THIRD PART ["III," "Tertia Pars"] _______________________
+THIRD PART
+["III," "Tertia Pars"] _______________________
 
 PROLOGUE
 
@@ -183,7 +192,8 @@ TREATISE ON THE INCARNATION (QQ. 1-59) _______________________
 
 QUESTION 1
 
-OF THE FITNESS OF THE INCARNATION (In Six Articles)
+OF THE FITNESS OF THE INCARNATION
+(In Six Articles)
 
 Concerning the first, three things occur to be considered: first, the fitness of the Incarnation; secondly, the mode of union of the Word Incarnate; thirdly, what follows this union.
 
@@ -243,7 +253,8 @@ Therefore it was not necessary for the restoration of human nature that the Word
 Obj. 3: Further, to revere God pertains especially to man's salvation; hence it is written (Mal. 1:6): "If, then, I be a father, where is my honor? and if I be a master, where is my fear?" But men revere God the more by considering Him as elevated above all, and far beyond man's senses, hence (Ps. 112:4) it is written: "The Lord is high above all nations, and His glory above the heavens"; and farther on: "Who is as the Lord our God?" which pertains to reverence.
 Therefore it would seem unfitting to man's salvation that God should be made like unto us by assuming flesh.
 
-_On the contrary,_ What frees the human race from perdition is necessary for the salvation of man. But the mystery of the Incarnation is such; according to John 3:16: "God so loved the world as to give His only-begotten Son, that whosoever believeth in Him may not perish, but may have life everlasting." Therefore it was necessary for man's salvation that God should become incarnate.
+_On the contrary,_ What frees the human race from perdition is necessary for the salvation of man. But the mystery of the
+Incarnation is such; according to John 3:16: "God so loved the world as to give His only-begotten Son, that whosoever believeth in Him may not perish, but may have life everlasting." Therefore it was necessary for man's salvation that God should become incarnate.
 
 _I answer that,_ A thing is said to be necessary for a certain end in two ways. First, when the end cannot be without it; as food is necessary for the preservation of human life. Secondly, when the end is attained better and more conveniently, as a horse is necessary for a journey. In the first way it was not necessary that God should become incarnate for the restoration of human nature. For God with His omnipotent power could have restored human nature in many other ways. But in the second way it was necessary that God should become incarnate for the restoration of human nature. Hence Augustine says (De Trin. xii, 10): "We shall also show that other ways were not wanting to God, to Whose power all things are equally subject; but that there was not a more fitting way of healing our misery."
 
@@ -251,7 +262,8 @@ Now this may be viewed with respect to our "furtherance in good."
 First, with regard to faith, which is made more certain by believing God Himself Who speaks; hence Augustine says (De Civ. Dei xi, 2): "In order that man might journey more trustfully toward the truth, the Truth itself, the Son of God, having assumed human nature, established and founded faith." Secondly, with regard to hope, which is thereby greatly strengthened; hence Augustine says (De Trin. xiii): "Nothing was so necessary for raising our hope as to show us how deeply God loved us. And what could afford us a stronger proof of this than that the Son of God should become a partner with us of human nature?" Thirdly, with regard to charity, which is greatly enkindled by this; hence Augustine says (De Catech. Rudib. iv): "What greater cause is there of the Lord's coming than to show God's love for us?" And he afterwards adds: "If we have been slow to love, at least let us hasten to love in return." Fourthly, with regard to well-doing, in which He set us an example; hence Augustine says in a sermon (xxii de Temp.): "Man who might be seen was not to be followed; but God was to be followed, Who could not be seen. And therefore God was made man, that He Who might be seen by man, and Whom man might follow, might be shown to man." Fifthly, with regard to the full participation of the Divinity, which is the true bliss of man and end of human life; and this is bestowed upon us by Christ's humanity; for Augustine says in a sermon (xiii de Temp.): "God was made man, that man might be made God."
 
 So also was this useful for our _withdrawal from evil._ First, because man is taught by it not to prefer the devil to himself, nor to honor him who is the author of sin; hence Augustine says (De Trin. xiii, 17): "Since human nature is so united to God as to become one person, let not these proud spirits dare to prefer themselves to man, because they have no bodies." Secondly, because we are thereby taught how great is man's dignity, lest we should sully it with sin; hence Augustine says (De Vera Relig. xvi): "God has proved to us how high a place human nature holds amongst creatures, inasmuch as He appeared to men as a true man." And Pope Leo says in a sermon on the Nativity (xxi): "Learn, O Christian, thy worth; and being made a partner of the Divine nature, refuse to return by evil deeds to your former worthlessness." Thirdly, because, "in order to do away with man's presumption, the grace of God is commended in Jesus Christ, though no merits of ours went before," as Augustine says (De Trin. xiii, 17).
-Fourthly, because "man's pride, which is the greatest stumbling-block to our clinging to God, can be convinced and cured by humility so great," as Augustine says in the same place. Fifthly, in order to free man from the thraldom of sin, which, as Augustine says (De Trin. xiii, 13), "ought to be done in such a way that the devil should be overcome by the justice of the man Jesus Christ," and this was done by Christ satisfying for us. Now a mere man could not have satisfied for the whole human race, and God was not bound to satisfy; hence it behooved Jesus Christ to be both God and man. Hence Pope Leo says in the same sermon: "Weakness is assumed by strength, lowliness by majesty, mortality by eternity, in order that one and the same Mediator of God and men might die in one and rise in the other--for this was our fitting remedy. Unless He was God, He would not have brought a remedy; and unless He was man, He would not have set an example."
+Fourthly, because "man's pride, which is the greatest stumbling-block to our clinging to God, can be convinced and cured by humility so great," as Augustine says in the same place. Fifthly, in order to free man from the thraldom of sin, which, as Augustine says (De Trin. xiii, 13), "ought to be done in such a way that the devil should be overcome by the justice of the man Jesus Christ," and this was done by Christ satisfying for us. Now a mere man could not have satisfied for the whole human race, and God was not bound to satisfy; hence it behooved Jesus Christ to be both God and man. Hence Pope Leo says in the same sermon: "Weakness is assumed by strength, lowliness by majesty, mortality by eternity, in order that one and the same
+Mediator of God and men might die in one and rise in the other--for this was our fitting remedy. Unless He was God, He would not have brought a remedy; and unless He was man, He would not have set an example."
 
 And there are very many other advantages which accrued, above man's apprehension.
 
@@ -269,7 +281,8 @@ Objection 1: It would seem that if man had not sinned, God would still have beco
 Therefore if man had not sinned, God would have become incarnate.
 
 Obj. 2: Further, it belongs to the omnipotence of the Divine power to perfect His works, and to manifest Himself by some infinite effect.
-But no mere creature can be called an infinite effect, since it is finite of its very essence. Now, seemingly, in the work of the Incarnation alone is an infinite effect of the Divine power manifested in a special manner by which power things infinitely distant are united, inasmuch as it has been brought about that man is God. And in this work especially the universe would seem to be perfected, inasmuch as the last creature--viz. man--is united to the first principle--viz. God. Therefore, even if man had not sinned, God would have become incarnate.
+But no mere creature can be called an infinite effect, since it is finite of its very essence. Now, seemingly, in the work of the
+Incarnation alone is an infinite effect of the Divine power manifested in a special manner by which power things infinitely distant are united, inasmuch as it has been brought about that man is God. And in this work especially the universe would seem to be perfected, inasmuch as the last creature--viz. man--is united to the first principle--viz. God. Therefore, even if man had not sinned, God would have become incarnate.
 
 Obj. 3: Further, human nature has not been made more capable of grace by sin. But after sin it is capable of the grace of union, which is the greatest grace. Therefore, if man had not sinned, human nature would have been capable of this grace; nor would God have withheld from human nature any good it was capable of. Therefore, if man had not sinned, God would have become incarnate.
 
@@ -295,7 +308,8 @@ Reply Obj. 3: A double capability may be remarked in human nature: one, in respe
 
 Reply Obj. 4: Predestination presupposes the foreknowledge of future things; and hence, as God predestines the salvation of anyone to be brought about by the prayers of others, so also He predestined the work of the Incarnation to be the remedy of human sin.
 
-Reply Obj. 5: Nothing prevents an effect from being revealed to one to whom the cause is not revealed. Hence, the mystery of the Incarnation could be revealed to the first man without his being fore-conscious of his fall. For not everyone who knows the effect knows the cause. _______________________
+Reply Obj. 5: Nothing prevents an effect from being revealed to one to whom the cause is not revealed. Hence, the mystery of the
+Incarnation could be revealed to the first man without his being fore-conscious of his fall. For not everyone who knows the effect knows the cause. _______________________
 
 FOURTH ARTICLE [III, Q. 1, Art. 4]
 
@@ -323,13 +337,16 @@ Reply Obj. 3: Chrysostom says (De Compunctione Cordis ii, 6): "The Apostle used 
 
 FIFTH ARTICLE [III, Q. 1, Art. 5]
 
-Whether It Was Fitting That God Should Become Incarnate in the Beginning of the Human Race?
+Whether It Was Fitting That God Should Become Incarnate in the
+Beginning of the Human Race?
 
 Objection 1: It would seem that it was fitting that God should become incarnate in the beginning of the human race. For the work of the Incarnation sprang from the immensity of Divine charity, according to Eph. 2:4, 5: "But God (Who is rich in mercy), for His exceeding charity wherewith He loved us . . . even when we were dead in sins, hath quickened us together in Christ." But charity does not tarry in bringing assistance to a friend who is suffering need, according to Prov. 3:28: "Say not to thy friend: Go, and come again, and tomorrow I will give to thee, when thou canst give at present." Therefore God ought not to have put off the work of the Incarnation, but ought thereby to have brought relief to the human race from the beginning.
 
 Obj. 2: Further, it is written (1 Tim. 1:15): "Christ Jesus came into this world to save sinners." But more would have been saved had God become incarnate at the beginning of the human race; for in the various centuries very many, through not knowing God, perished in their sin. Therefore it was fitting that God should become incarnate at the beginning of the human race.
 
-Obj. 3: Further, the work of grace is not less orderly than the work of nature. But nature takes its rise with the more perfect, as Boethius says (De Consol. iii). Therefore the work of Christ ought to have been perfect from the beginning. But in the work of the Incarnation we see the perfection of grace, according to John 1:14:
+Obj. 3: Further, the work of grace is not less orderly than the work of nature. But nature takes its rise with the more perfect, as
+Boethius says (De Consol. iii). Therefore the work of Christ ought to have been perfect from the beginning. But in the work of the
+Incarnation we see the perfection of grace, according to John 1:14:
 "The Word was made flesh"; and afterwards it is added: "Full of grace and truth." Therefore Christ ought to have become incarnate at the beginning of the human race.
 
 _On the contrary,_ It is written (Gal. 4:4): "But when the fulness of the time was come, God sent His Son, made of a woman, made under the law": upon which a gloss says that "the fulness of the time is when it was decreed by God the Father to send His Son." But God decreed everything by His wisdom. Therefore God became incarnate at the most fitting time; and it was not fitting that God should become incarnate at the beginning of the human race.
@@ -362,7 +379,8 @@ Obj. 2: Further, as has been said (A. 5, ad 3), in the same subject, perfection 
 Obj. 3: Further, what can be done by one ought not to be done by two.
 But the one coming of Christ at the end of the world was sufficient for the salvation of human nature. Therefore it was not necessary for Him to come beforehand in His Incarnation; and hence the Incarnation ought to have been put off till the end of the world.
 
-_On the contrary,_ It is written (Hab. 3:2): "In the midst of the years Thou shalt make it known." Therefore the mystery of the Incarnation which was made known to the world ought not to have been put off till the end of the world.
+_On the contrary,_ It is written (Hab. 3:2): "In the midst of the years Thou shalt make it known." Therefore the mystery of the
+Incarnation which was made known to the world ought not to have been put off till the end of the world.
 
 _I answer that,_ As it was not fitting that God should become incarnate at the beginning of the world, so also it was not fitting that the Incarnation should be put off till the end of the world. And this is shown first from the union of the Divine and human nature.
 For, as it has been said (A. 5, ad 3), perfection precedes imperfection in time in one way, and contrariwise in another way imperfection precedes perfection. For in that which is made perfect from being imperfect, imperfection precedes perfection in time, whereas in that which is the efficient cause of perfection, perfection precedes imperfection in time. Now in the work of the Incarnation both concur; for by the Incarnation human nature is raised to its highest perfection; and in this way it was not becoming that the Incarnation should take place at the beginning of the human race. And the Word incarnate is the efficient cause of the perfection of human nature, according to John 1:16: "Of His fulness we have all received"; and hence the work of the Incarnation ought not to have been put off till the end of the world. But the perfection of glory to which human nature is to be finally raised by the Word Incarnate will be at the end of the world.
@@ -382,7 +400,8 @@ Hence it is plain that He ought not to have put off the coming in mercy till the
 
 QUESTION 2
 
-OF THE MODE OF UNION OF THE WORD INCARNATE (In Twelve Articles)
+OF THE MODE OF UNION OF THE WORD INCARNATE
+(In Twelve Articles)
 
 Now we must consider the mode of union of the Incarnate Word; and, first, the union itself; secondly, the Person assuming; thirdly, the nature assumed.
 
@@ -468,7 +487,8 @@ THIRD ARTICLE [III, Q. 2, Art. 3]
 
 Whether the Union of the Word Incarnate Took Place in the Suppositum or Hypostasis?
 
-Objection 1: It would seem that the union of the Word Incarnate did not take place in the suppositum or hypostasis. For Augustine says (Enchiridion xxxv, xxxviii): "Both the Divine and human substance are one Son of God, but they are one thing (_aliud_) by reason of the Word and another thing (_aliud_) by reason of the man." And Pope Leo says in his letter to Flavian (Ep. xxviii): "One of these is glorious with miracles, the other succumbs under injuries." But "one" (_aliud_) and "the other" (_aliud_) differ in suppositum. Therefore the union of the Word Incarnate did not take place in the suppositum.
+Objection 1: It would seem that the union of the Word Incarnate did not take place in the suppositum or hypostasis. For Augustine says (Enchiridion xxxv, xxxviii): "Both the Divine and human substance are one Son of God, but they are one thing (_aliud_) by reason of the Word and another thing (_aliud_) by reason of the man." And Pope Leo says in his letter to Flavian (Ep. xxviii): "One of these is glorious with miracles, the other succumbs under injuries." But "one"
+(_aliud_) and "the other" (_aliud_) differ in suppositum. Therefore the union of the Word Incarnate did not take place in the suppositum.
 
 Obj. 2: Further, hypostasis is nothing more than a "particular substance," as Boethius says (De Duab. Nat.). But it is plain that in Christ there is another particular substance beyond the hypostasis of the Word, viz. the body and the soul and the resultant of these.
 Therefore there is another hypostasis in Him besides the hypostasis of the Word.
@@ -479,10 +499,13 @@ _On the contrary,_ Damascene says (De Fide Orth. iii, 3, 4, 5): "In our Lord Jes
 
 _I answer that,_ Some who did not know the relation of hypostasis to person, although granting that there is but one person in Christ, held, nevertheless, that there is one hypostasis of God and another of man, and hence that the union took place in the person and not in the hypostasis. Now this, for three reasons, is clearly erroneous.
 First, because person only adds to hypostasis a determinate nature, viz. rational, according to what Boethius says (De Duab. Nat.), "a person is an individual substance of rational nature"; and hence it is the same to attribute to the human nature in Christ a proper hypostasis and a proper person. And the holy Fathers, seeing this, condemned both in the Fifth Council held at Constantinople, saying:
-"If anyone seeks to introduce into the mystery of the Incarnation two subsistences or two persons, let him be anathema. For by the incarnation of one of the Holy Trinity, God the Word, the Holy Trinity received no augment of person or subsistence." Now "subsistence" is the same as the subsisting thing, which is proper to hypostasis, as is plain from Boethius (De Duab. Nat.). Secondly, because if it is granted that person adds to hypostasis something in which the union can take place, this something is nothing else than a property pertaining to dignity; according as it is said by some that a person is a "hypostasis distinguished by a property pertaining to dignity." If, therefore, the union took place in the person and not in the hypostasis, it follows that the union only took place in regard to some dignity. And this is what Cyril, with the approval of the Council of Ephesus (part iii, can. 3), condemned in these terms:
+"If anyone seeks to introduce into the mystery of the Incarnation two subsistences or two persons, let him be anathema. For by the incarnation of one of the Holy Trinity, God the Word, the Holy
+Trinity received no augment of person or subsistence." Now
+"subsistence" is the same as the subsisting thing, which is proper to hypostasis, as is plain from Boethius (De Duab. Nat.). Secondly, because if it is granted that person adds to hypostasis something in which the union can take place, this something is nothing else than a property pertaining to dignity; according as it is said by some that a person is a "hypostasis distinguished by a property pertaining to dignity." If, therefore, the union took place in the person and not in the hypostasis, it follows that the union only took place in regard to some dignity. And this is what Cyril, with the approval of the Council of Ephesus (part iii, can. 3), condemned in these terms:
 "If anyone after the uniting divides the subsistences in the one Christ, only joining them in a union of dignity or authority or power, and not rather in a concourse of natural union, let him be anathema." Thirdly, because to the hypostasis alone are attributed the operations and the natural properties, and whatever belongs to the nature in the concrete; for we say that this man reasons, and is risible, and is a rational animal. So likewise this man is said to be a suppositum, because he underlies (_supponitur_) whatever belongs to man and receives its predication. Therefore, if there is any hypostasis in Christ besides the hypostasis of the Word, it follows that whatever pertains to man is verified of some other than the Word, e.g. that He was born of a Virgin, suffered, was crucified, was buried. And this, too, was condemned with the approval of the Council of Ephesus (part iii, can. 4) in these words: "If anyone ascribes to two persons or subsistences such words as are in the evangelical and apostolic Scriptures, or have been said of Christ by the saints, or by Himself of Himself, and, moreover, applies some of them to the man, taken as distinct from the Word of God, and some of them (as if they could be used of God alone) only to the Word of God the Father, let him be anathema." Therefore it is plainly a heresy condemned long since by the Church to say that in Christ there are two hypostases, or two supposita, or that the union did not take place in the hypostasis or suppositum. Hence in the same Synod (can. 2) it is said: "If anyone does not confess that the Word was united to flesh in subsistence, and that Christ with His flesh is both--to wit, God and man--let him be anathema."
 
-Reply Obj. 1: As accidental difference makes a thing "other" (_alterum_), so essential difference makes "another thing" (_aliud_).
+Reply Obj. 1: As accidental difference makes a thing "other"
+(_alterum_), so essential difference makes "another thing" (_aliud_).
 Now it is plain that the "otherness" which springs from accidental difference may pertain to the same hypostasis or suppositum in created things, since the same thing numerically can underlie different accidents. But it does not happen in created things that the same numerically can subsist in divers essences or natures. Hence just as when we speak of "otherness" in regard to creatures we do not signify diversity of suppositum, but only diversity of accidental forms, so likewise when Christ is said to be one thing or another thing, we do not imply diversity of suppositum or hypostasis, but diversity of nature. Hence Gregory Nazianzen says in a letter to Chelidonius (Ep. ci): "In the Saviour we may find one thing and another, yet He is not one person and another. And I say 'one thing and another'; whereas, on the contrary, in the Trinity we say one Person and another (so as not to confuse the subsistences), but not one thing and another."
 
 Reply Obj. 2: Hypostasis signifies a particular substance, not in every way, but as it is in its complement. Yet as it is in union with something more complete, it is not said to be a hypostasis, as a hand or a foot. So likewise the human nature in Christ, although it is a particular substance, nevertheless cannot be called a hypostasis or suppositum, seeing that it is in union with a completed thing, viz. the whole Christ, as He is God and man. But the complete being with which it concurs is said to be a hypostasis or suppositum.
@@ -558,9 +581,11 @@ _I answer that,_ In evidence of this question we must know that two heresies hav
 
 But some more recent masters, thinking to avoid these heresies, through ignorance fell into them. For some conceded one person in Christ, but maintained two hypostases, or two supposita, saying that a man, composed of body and soul, was from the beginning of his conception assumed by the Word of God. And this is the first opinion set down by the Master (Sent. iii, D, 6). But others desirous of keeping the unity of person, held that the soul of Christ was not united to the body, but that these two were mutually separate, and were united to the Word accidentally, so that the number of persons might not be increased. And this is the third opinion which the Master sets down (Sent. iii, D, 6).
 
-But both of these opinions fall into the heresy of Nestorius; the first, indeed, because to maintain two hypostases or supposita in Christ is the same as to maintain two persons, as was shown above (A. 3). And if stress is laid on the word "person," we must have in mind that even Nestorius spoke of unity of person on account of the unity of dignity and honor. Hence the fifth Council (Constantinople II, coll. viii, can. 5) directs an anathema against such a one as holds "one person in dignity, honor and adoration, as Theodore and Nestorius foolishly wrote." But the other opinion falls into the error of Nestorius by maintaining an accidental union. For there is no difference in saying that the Word of God is united to the Man Christ by indwelling, as in His temple (as Nestorius said), or by putting on man, as a garment, which is the third opinion; rather it says something worse than Nestorius--to wit, that the soul and body are not united.
+But both of these opinions fall into the heresy of Nestorius; the first, indeed, because to maintain two hypostases or supposita in Christ is the same as to maintain two persons, as was shown above (A. 3). And if stress is laid on the word "person," we must have in mind that even Nestorius spoke of unity of person on account of the unity of dignity and honor. Hence the fifth Council (Constantinople II, coll. viii, can. 5) directs an anathema against such a one as holds "one person in dignity, honor and adoration, as Theodore and
+Nestorius foolishly wrote." But the other opinion falls into the error of Nestorius by maintaining an accidental union. For there is no difference in saying that the Word of God is united to the Man Christ by indwelling, as in His temple (as Nestorius said), or by putting on man, as a garment, which is the third opinion; rather it says something worse than Nestorius--to wit, that the soul and body are not united.
 
-Now the Catholic faith, holding the mean between the aforesaid positions, does not affirm that the union of God and man took place in the essence or nature, nor yet in something accidental, but midway, in a subsistence or hypostasis. Hence in the fifth Council (Constantinople II, coll. viii, can. 5) we read: "Since the unity may be understood in many ways, those who follow the impiety of Apollinaris and Eutyches, professing the destruction of what came together" (i.e. destroying both natures), "confess a union by mingling; but the followers of Theodore and Nestorius, maintaining division, introduce a union of purpose. But the Holy Church of God, rejecting the impiety of both these treasons, confesses a union of the Word of God with flesh, by composition, which is in subsistence."
+Now the Catholic faith, holding the mean between the aforesaid positions, does not affirm that the union of God and man took place in the essence or nature, nor yet in something accidental, but midway, in a subsistence or hypostasis. Hence in the fifth Council (Constantinople II, coll. viii, can. 5) we read: "Since the unity may be understood in many ways, those who follow the impiety of
+Apollinaris and Eutyches, professing the destruction of what came together" (i.e. destroying both natures), "confess a union by mingling; but the followers of Theodore and Nestorius, maintaining division, introduce a union of purpose. But the Holy Church of God, rejecting the impiety of both these treasons, confesses a union of the Word of God with flesh, by composition, which is in subsistence."
 Therefore it is plain that the second of the three opinions, mentioned by the Master (Sent. iii, D, 6), which holds one hypostasis of God and man, is not to be called an opinion, but an article of Catholic faith. So likewise the first opinion which holds two hypostases, and the third which holds an accidental union, are not to be styled opinions, but heresies condemned by the Church in Councils.
 
 Reply Obj. 1: As Damascene says (De Fide Orth. iii, 26): "Examples need not be wholly and at all points similar, for what is wholly similar is the same, and not an example, and especially in Divine things, for it is impossible to find a wholly similar example in the Theology," i.e. in the Godhead of Persons, "and in the Dispensation," i.e. the mystery of the Incarnation. Hence the human nature in Christ is likened to a habit, i.e. a garment, not indeed in regard to accidental union, but inasmuch as the Word is seen by the human nature, as a man by his garment, and also inasmuch as the garment is changed, for it is shaped according to the figure of him who puts it on, and yet he is not changed from his form on account of the garment. So likewise the human nature assumed by the Word of God is ennobled, but the Word of God is not changed, as Augustine says (Qq. 83, qu. 73).
@@ -630,7 +655,8 @@ Reply Obj. 1: The unity of the Divine Person is greater than numerical unity, wh
 
 Reply Obj. 2: This reason regards the things united, and not the Person in Whom the union takes place.
 
-Reply Obj. 3: The unity of the Divine Person is greater than the unity of person and nature in us; and hence the union of the Incarnation is greater than the union of soul and body in us.
+Reply Obj. 3: The unity of the Divine Person is greater than the unity of person and nature in us; and hence the union of the
+Incarnation is greater than the union of soul and body in us.
 
 And because what is urged in the argument "on the contrary" rests upon what is untrue--namely, that the union of the Incarnation is greater than the unity of the Divine Persons in Essence--we must say to the authority of Augustine that the human nature is not more in the Son of God than the Son of God in the Father, but much less. But the man in some respects is more in the Son than the Son in the Father--namely, inasmuch as the same suppositum is signified when I say "man," meaning Christ, and when I say "Son of God"; whereas it is not the same suppositum of Father and Son. _______________________
 
@@ -696,7 +722,8 @@ Obj. 3: Further, natural is that which is according to nature. But the grace of 
 _On the contrary,_ Augustine says (Enchiridion xl): "In the assumption of human nature, grace itself became somewhat natural to that man, so as to leave no room for sin in Him."
 
 _I answer that,_ According to the Philosopher (Metaph. v, 5), nature designates, in one way, nativity; in another, the essence of a thing.
-Hence natural may be taken in two ways: first, for what is only from the essential principles of a thing, as it is natural to fire to mount; secondly, we call natural to man what he has had from his birth, according to Eph. 2:3: "We were by nature children of wrath"; and Wis. 12:10: "They were a wicked generation, and their malice natural." Therefore the grace of Christ, whether of union or habitual, cannot be called natural as if caused by the principles of the human nature of Christ, although it may be called natural, as if coming to the human nature of Christ by the causality of His Divine Nature. But these two kinds of grace are said to be natural to Christ, inasmuch as He had them from His nativity, since from the beginning of His conception the human nature was united to the Divine Person, and His soul was filled with the gift of grace.
+Hence natural may be taken in two ways: first, for what is only from the essential principles of a thing, as it is natural to fire to mount; secondly, we call natural to man what he has had from his birth, according to Eph. 2:3: "We were by nature children of wrath"; and Wis. 12:10: "They were a wicked generation, and their malice natural." Therefore the grace of Christ, whether of union or habitual, cannot be called natural as if caused by the principles of the human nature of Christ, although it may be called natural, as if coming to the human nature of Christ by the causality of His Divine Nature. But these two kinds of grace are said to be natural to
+Christ, inasmuch as He had them from His nativity, since from the beginning of His conception the human nature was united to the Divine Person, and His soul was filled with the gift of grace.
 
 Reply Obj. 1: Although the union did not take place in the nature, yet it was caused by the power of the Divine Nature, which is truly the nature of Christ, and it, moreover, belonged to Christ from the beginning of His nativity.
 
@@ -706,7 +733,8 @@ Reply Obj. 3: The grace of union is not natural to Christ according to His human
 
 QUESTION 3
 
-OF THE MODE OF UNION ON THE PART OF THE PERSON ASSUMING (In Eight Articles)
+OF THE MODE OF UNION ON THE PART OF THE PERSON ASSUMING
+(In Eight Articles)
 
 We must now consider the union on the part of the Person assuming, and under this head there are eight points of inquiry:
 
@@ -780,7 +808,9 @@ Obj. 2: Further, assumption implies the term of union, as was said above (A. 1).
 
 Obj. 3: Further, it has been said above (I, Q. 40, A. 3) that in the Godhead if the Personality is abstracted, nothing remains. But the one who assumes is something. Therefore, if the Personality is abstracted, the Divine Nature cannot assume.
 
-_On the contrary,_ In the Godhead Personality signifies a personal property; and this is threefold, viz. Paternity, Filiation and Procession, as was said above (I, Q. 30, A. 2). Now if we mentally abstract these, there still remains the omnipotence of God, by which the Incarnation was wrought, as the angel says (Luke 1:37): "No word shall be impossible with God." Therefore it seems that if the Personality be removed, the Divine Nature can still assume.
+_On the contrary,_ In the Godhead Personality signifies a personal property; and this is threefold, viz. Paternity, Filiation and
+Procession, as was said above (I, Q. 30, A. 2). Now if we mentally abstract these, there still remains the omnipotence of God, by which the Incarnation was wrought, as the angel says (Luke 1:37): "No word shall be impossible with God." Therefore it seems that if the
+Personality be removed, the Divine Nature can still assume.
 
 _I answer that,_ The intellect stands in two ways towards God. First, to know God as He is, and in this manner it is impossible for the intellect to circumscribe something in God and leave the rest, for all that is in God is one, except the distinction of Persons; and as regards these, if one is removed the other is taken away, since they are distinguished by relations only which must be together at the same time. Secondly, the intellect stands towards God, not indeed as knowing God as He is, but in its own way, i.e. understanding manifoldly and separately what in God is one: and in this way our intellect can understand the Divine goodness and wisdom, and the like, which are called essential attributes, without understanding Paternity or Filiation, which are called Personalities. And hence if we abstract Personality by our intellect, we may still understand the Nature assuming.
 
@@ -847,7 +877,8 @@ Objection 1: It would seem that two Divine Persons cannot assume one and the sam
 
 Obj. 2: Further, the assumption is terminated in the unity of Person, as has been said above (A. 2). But the Father, Son, and Holy Ghost are not one Person. Therefore the three Persons cannot assume one human nature.
 
-Obj. 3: Further, Damascene says (De Fide Orth. iii, 3, 4), and Augustine (De Trin. i, 11, 12, 13), that from the Incarnation of God the Son it follows that whatever is said of the Son of God is said of the Son of Man, and conversely. Hence, if three Persons were to assume one human nature, it would follow that whatever is said of each of the three Persons would be said of the man; and conversely, what was said of the man could be said of each of the three Persons.
+Obj. 3: Further, Damascene says (De Fide Orth. iii, 3, 4), and
+Augustine (De Trin. i, 11, 12, 13), that from the Incarnation of God the Son it follows that whatever is said of the Son of God is said of the Son of Man, and conversely. Hence, if three Persons were to assume one human nature, it would follow that whatever is said of each of the three Persons would be said of the man; and conversely, what was said of the man could be said of each of the three Persons.
 Therefore what is proper to the Father, viz. to beget the Son, would be said of the man, and consequently would be said of the Son of God; and this could not be. Therefore it is impossible that the three Persons should assume one human nature.
 
 _On the contrary,_ The Incarnate Person subsists in two natures. But the three Persons can subsist in one Divine Nature. Therefore they can also subsist in one human nature in such a way that the human nature be assumed by the three Persons.
@@ -866,7 +897,8 @@ SEVENTH ARTICLE [III, Q. 3, Art. 7]
 
 Whether One Divine Person Can Assume Two Human Natures?
 
-Objection 1: It would seem that one Divine Person cannot assume two human natures. For the nature assumed in the mystery of the Incarnation has no other suppositum than the suppositum of the Divine Person, as is plain from what has been stated above (Q. 2, AA. 3, 6).
+Objection 1: It would seem that one Divine Person cannot assume two human natures. For the nature assumed in the mystery of the
+Incarnation has no other suppositum than the suppositum of the Divine Person, as is plain from what has been stated above (Q. 2, AA. 3, 6).
 Therefore, if we suppose one Person to assume two human natures, there would be one suppositum of two natures of the same species; which would seem to imply a contradiction, for the nature of one species is only multiplied by distinct supposita.
 
 Obj. 2: Further, in this hypothesis it could not be said that the Divine Person incarnate was one man, seeing that He would not have one human nature; neither could it be said that there were several, for several men have distinct supposita, whereas in this case there would be only one suppositum. Therefore the aforesaid hypothesis is impossible.
@@ -875,12 +907,14 @@ Obj. 3: Further, in the mystery of the Incarnation the whole Divine Nature is un
 
 _On the contrary,_ Whatever the Father can do, that also can the Son do. But after the Incarnation the Father can still assume a human nature distinct from that which the Son has assumed; for in nothing is the power of the Father or the Son lessened by the Incarnation of the Son. Therefore it seems that after the Incarnation the Son can assume another human nature distinct from the one He has assumed.
 
-_I answer that,_ What has power for one thing, and no more, has a power limited to one. Now the power of a Divine Person is infinite, nor can it be limited by any created thing. Hence it may not be said that a Divine Person so assumed one human nature as to be unable to assume another. For it would seem to follow from this that the Personality of the Divine Nature was so comprehended by one human nature as to be unable to assume another to its Personality; and this is impossible, for the Uncreated cannot be comprehended by any creature. Hence it is plain that, whether we consider the Divine Person in regard to His power, which is the principle of the union, or in regard to His Personality, which is the term of the union, it has to be said that the Divine Person, over and beyond the human nature which He has assumed, can assume another distinct human nature.
+_I answer that,_ What has power for one thing, and no more, has a power limited to one. Now the power of a Divine Person is infinite, nor can it be limited by any created thing. Hence it may not be said that a Divine Person so assumed one human nature as to be unable to assume another. For it would seem to follow from this that the
+Personality of the Divine Nature was so comprehended by one human nature as to be unable to assume another to its Personality; and this is impossible, for the Uncreated cannot be comprehended by any creature. Hence it is plain that, whether we consider the Divine Person in regard to His power, which is the principle of the union, or in regard to His Personality, which is the term of the union, it has to be said that the Divine Person, over and beyond the human nature which He has assumed, can assume another distinct human nature.
 
 Reply Obj. 1: A created nature is completed in its essentials by its form, which is multiplied according to the division of matter. And hence, if the composition of matter and form constitutes a new suppositum, the consequence is that the nature is multiplied by the multiplication of supposita. But in the mystery of the Incarnation the union of form and matter, i.e. of soul and body, does not constitute a new suppositum, as was said above (A. 6). Hence there can be a numerical multitude on the part of the nature, on account of the division of matter, without distinction of supposita.
 
 Reply Obj. 2: It might seem possible to reply that in such a hypothesis it would follow that there were two men by reason of the two natures, just as, on the contrary, the three Persons would be called one man, on account of the one nature assumed, as was said above (A. 6, ad 1). But this does not seem to be true; because we must use words according to the purpose of their signification, which is in relation to our surroundings. Consequently, in order to judge of a word's signification or co-signification, we must consider the things which are around us, in which a word derived from some form is never used in the plural unless there are several supposita. For a man who has on two garments is not said to be "two persons clothed," but "one clothed with two garments"; and whoever has two qualities is designated in the singular as "such by reason of the two qualities."
-Now the assumed nature is, as it were, a garment, although this similitude does not fit at all points, as has been said above (Q. 2, A. 6, ad 1). And hence, if the Divine Person were to assume two human natures, He would be called, on account of the unity of suppositum, one man having two human natures. Now many men are said to be one people, inasmuch as they have some one thing in common, and not on account of the unity of suppositum. So likewise, if two Divine Persons were to assume one singular human nature, they would be said to be one man, as stated (A. 6, ad 1), not from the unity of suppositum, but because they have some one thing in common.
+Now the assumed nature is, as it were, a garment, although this similitude does not fit at all points, as has been said above (Q. 2, A. 6, ad 1). And hence, if the Divine Person were to assume two human natures, He would be called, on account of the unity of suppositum, one man having two human natures. Now many men are said to be one people, inasmuch as they have some one thing in common, and not on account of the unity of suppositum. So likewise, if two Divine
+Persons were to assume one singular human nature, they would be said to be one man, as stated (A. 6, ad 1), not from the unity of suppositum, but because they have some one thing in common.
 
 Reply Obj. 3: The Divine and human natures do not bear the same relation to the one Divine Person, but the Divine Nature is related first of all thereto, inasmuch as It is one with It from eternity; and afterwards the human nature is related to the Divine Person, inasmuch as it is assumed by the Divine Person in time, not indeed that the nature is the Person, but that the Person of God subsists in human nature. For the Son of God is His Godhead, but is not His manhood. And hence, in order that the human nature may be assumed by the Divine Person, the Divine Nature must be united by a personal union with the whole nature assumed, i.e. in all its parts. Now in the two natures assumed there would be a uniform relation to the Divine Person, nor would one assume the other. Hence it would not be necessary for one of them to be altogether united to the other, i.e. all the parts of one with all the parts of the other. _______________________
 
@@ -913,7 +947,8 @@ Reply Obj. 3: To be the gift of the Father and the Son is proper to the Holy Gho
 
 QUESTION 4
 
-OF THE MODE OF UNION ON THE PART OF THE HUMAN NATURE (In Six Articles)
+OF THE MODE OF UNION ON THE PART OF THE HUMAN NATURE
+(In Six Articles)
 
 We must now consider the union on the part of what was assumed. About which we must consider first what things were assumed by the Word of God; secondly, what were co-assumed, whether perfections or defects.
 
@@ -979,7 +1014,8 @@ Reply Obj. 1: The Son of God assumed human nature _in atomo,_ i.e. in an individ
 
 Reply Obj. 2: Its proper personality is not wanting to the nature assumed through the loss of anything pertaining to the perfection of the human nature but through the addition of something which is above human nature, viz. the union with a Divine Person.
 
-Reply Obj. 3: Absorption does not here imply the destruction of anything pre-existing, but the hindering what might otherwise have been. For if the human nature had not been assumed by a Divine Person, the human nature would have had its own personality; and in this way is it said, although improperly, that the Person "absorbed the person," inasmuch as the Divine Person by His union hindered the human nature from having its personality. _______________________
+Reply Obj. 3: Absorption does not here imply the destruction of anything pre-existing, but the hindering what might otherwise have been. For if the human nature had not been assumed by a Divine
+Person, the human nature would have had its own personality; and in this way is it said, although improperly, that the Person "absorbed the person," inasmuch as the Divine Person by His union hindered the human nature from having its personality. _______________________
 
 THIRD ARTICLE [III, Q. 4, Art. 3]
 
@@ -1070,7 +1106,8 @@ Reply Obj. 3: Since Christ ought especially to be separated from sinners as rega
 
 QUESTION 5
 
-OF THE PARTS OF HUMAN NATURE WHICH WERE ASSUMED (In Four Articles)
+OF THE PARTS OF HUMAN NATURE WHICH WERE ASSUMED
+(In Four Articles)
 
 We must now consider the assumption of the parts of human nature; and under this head there are four points of inquiry:
 
@@ -1103,7 +1140,9 @@ Reply Obj. 1: This likeness indicates the truth of the human nature in Christ--j
 Reply Obj. 2: By assuming a true body the dignity of the Son of God is nowise lessened. Hence Augustine [*Fulgentius] says (De Fide ad Petrum ii): "He emptied Himself, taking the form of a servant, that He might become a servant; yet did He not lose the fulness of the form of God." For the Son of God assumed a true body, not so as to become the form of a body, which is repugnant to the Divine simplicity and purity--for this would be to assume a body to the unity of the nature, which is impossible, as is plain from what has been stated above (Q. 2, A. 1): but, the natures remaining distinct, He assumed a body to the unity of Person.
 
 Reply Obj. 3: The figure ought to correspond to the reality as regards the likeness and not as regards the truth of the thing. For if they were alike in all points, it would no longer be a likeness but the reality itself, as Damascene says (De Fide Orth. iii, 26).
-Hence it was more fitting that the apparitions of the old Testament should be in appearance only, being figures; and that the apparition of the Son of God in the world should be in a real body, being the thing prefigured by these figures. Hence the Apostle says (Col. 2:17): "Which are a shadow of things to come, but the body is Christ's." _______________________
+Hence it was more fitting that the apparitions of the old Testament should be in appearance only, being figures; and that the apparition of the Son of God in the world should be in a real body, being the thing prefigured by these figures. Hence the Apostle says (Col. 2:17): "Which are a shadow of things to come, but the body is
+Christ's."
+_______________________
 
 SECOND ARTICLE [III, Q. 5, Art. 2]
 
@@ -1148,7 +1187,8 @@ _I answer that,_ As Augustine says (De Haeres. 69, 55), it was first of all the 
 "I have power to lay down My soul [_animam meam:_ Douay: 'My life']."
 But to this Apollinaris replied that in these words soul is taken metaphorically, in which way mention is made in the Old Testament of the soul of God (Isa. 1:14): "My soul hateth your new moons and your solemnities." But, as Augustine says (Qq. lxxxiii, qu. 80), the Evangelists relate how Jesus wondered, was angered, sad, and hungry.
 Now these show that He had a true soul, just as that He ate, slept and was weary shows that He had a true human body: otherwise, if these things are a metaphor, because the like are said of God in the Old Testament, the trustworthiness of the Gospel story is undermined.
-For it is one thing that things were foretold in a figure, and another that historical events were related in very truth by the Evangelists. Secondly, this error lessens the utility of the Incarnation, which is man's liberation. For Augustine [*Vigilius Tapsensis] argues thus (Contra Felician. xiii): "If the Son of God in taking flesh passed over the soul, either He knew its sinlessness, and trusted it did not need a remedy; or He considered it unsuitable to Him, and did not bestow on it the boon of redemption; or He reckoned it altogether incurable, and was unable to heal it; or He cast it off as worthless and seemingly unfit for any use. Now two of these reasons imply a blasphemy against God. For how shall we call Him omnipotent, if He is unable to heal what is beyond hope? Or God of all, if He has not made our soul. And as regards the other two reasons, in one the cause of the soul is ignored, and in the other no place is given to merit. Is He to be considered to understand the cause of the soul, Who seeks to separate it from the sin of wilful transgression, enabled as it is to receive the law by the endowment of the habit of reason? Or how can His generosity be known to any one who says it was despised on account of its ignoble sinfulness? If you look at its origin, the substance of the soul is more precious than the body: but if at the sin of transgression, on account of its intelligence it is worse than the body. Now I know and declare that Christ is perfect wisdom, nor have I any doubt that He is most loving; and because of the first of these He did not despise what was better and more capable of prudence; and because of the second He protected what was most wounded." Thirdly, this position is against the truth of the Incarnation. For flesh and the other parts of man receive their species through the soul. Hence, if the soul is absent, there are no bones nor flesh, except equivocally, as is plain from the Philosopher (De Anima ii, 9; _Metaph._ vii, 34).
+For it is one thing that things were foretold in a figure, and another that historical events were related in very truth by the Evangelists. Secondly, this error lessens the utility of the
+Incarnation, which is man's liberation. For Augustine [*Vigilius Tapsensis] argues thus (Contra Felician. xiii): "If the Son of God in taking flesh passed over the soul, either He knew its sinlessness, and trusted it did not need a remedy; or He considered it unsuitable to Him, and did not bestow on it the boon of redemption; or He reckoned it altogether incurable, and was unable to heal it; or He cast it off as worthless and seemingly unfit for any use. Now two of these reasons imply a blasphemy against God. For how shall we call Him omnipotent, if He is unable to heal what is beyond hope? Or God of all, if He has not made our soul. And as regards the other two reasons, in one the cause of the soul is ignored, and in the other no place is given to merit. Is He to be considered to understand the cause of the soul, Who seeks to separate it from the sin of wilful transgression, enabled as it is to receive the law by the endowment of the habit of reason? Or how can His generosity be known to any one who says it was despised on account of its ignoble sinfulness? If you look at its origin, the substance of the soul is more precious than the body: but if at the sin of transgression, on account of its intelligence it is worse than the body. Now I know and declare that Christ is perfect wisdom, nor have I any doubt that He is most loving; and because of the first of these He did not despise what was better and more capable of prudence; and because of the second He protected what was most wounded." Thirdly, this position is against the truth of the Incarnation. For flesh and the other parts of man receive their species through the soul. Hence, if the soul is absent, there are no bones nor flesh, except equivocally, as is plain from the Philosopher (De Anima ii, 9; _Metaph._ vii, 34).
 
 Reply Obj. 1: When we say, "The Word was made flesh," "flesh" is taken for the whole man, as if we were to say, "The Word was made man," as Isa. 40:5: "All flesh together shall see that the mouth of the Lord hath spoken." And the whole man is signified by flesh, because, as is said in the authority quoted, the Son of God became visible by flesh; hence it is subjoined: "And we saw His glory." Or because, as Augustine says (Qq. lxxxiii, qu. 80), "in all that union the Word is the highest, and flesh the last and lowest. Hence, wishing to commend the love of God's humility to us, the Evangelist mentioned the Word and flesh, leaving the soul on one side, since it is less than the Word and nobler than flesh." Again, it was reasonable to mention flesh, which, as being farther away from the Word, was less assumable, as it would seem.
 
@@ -1169,7 +1209,8 @@ Obj. 3: Further, the assumption of human nature by the Word of God is called His
 _On the contrary,_ Augustine [*Fulgentius] says (De Fide ad Petrum xiv): "Firmly hold and nowise doubt that Christ the Son of God has true flesh and a rational soul of the same kind as ours, since of His flesh He says (Luke 24:39): 'Handle, and see; for a spirit hath not flesh and bones, as you see Me to have.' And He proves that He has a soul, saying (John 17): 'I lay down My soul [Douay: 'life'] that I may take it again.' And He proves that He has an intellect, saying (Matt. 11:29): 'Learn of Me, because I am meek and humble of heart.'
 And God says of Him by the prophet (Isa. 52:13): 'Behold my servant shall understand.'"
 
-_I answer that,_ As Augustine says (De Haeres. 49, 50), "the Apollinarists thought differently from the Catholic Church concerning the soul of Christ, saying with the Arians, that Christ took flesh alone, without a soul; and on being overcome on this point by the Gospel witness, they went on to say that the mind was wanting to Christ's soul, but that the Word supplied its place." But this position is refuted by the same arguments as the preceding. First, because it runs counter to the Gospel story, which relates how He marveled (as is plain from Matt. 8:10). Now marveling cannot be without reason, since it implies the collation of effect and cause, i.e. inasmuch as when we see an effect and are ignorant of its cause, we seek to know it, as is said _Metaph._ i, 2. Secondly, it is inconsistent with the purpose of the Incarnation, which is the justification of man from sin. For the human soul is not capable of sin nor of justifying grace except through the mind. Hence it was especially necessary for the mind to be assumed. Hence Damascene says (De Fide Orth. iii, 6) that "the Word of God assumed a body and an intellectual and rational soul," and adds afterwards: "The whole was united to the whole, that He might bestow salvation on me wholly; for what was not assumed is not curable." Thirdly, it is against the truth of the Incarnation. For since the body is proportioned to the soul as matter to its proper form, it is not truly human flesh if it is not perfected by human, i.e. a rational soul. And hence if Christ had had a soul without a mind, He would not have had true human flesh, but irrational flesh, since our soul differs from an animal soul by the mind alone. Hence Augustine says (Qq. lxxxiii, qu. 80) that from this error it would have followed that the Son of God "took an animal with the form of a human body," which, again, is against the Divine truth, which cannot suffer any fictitious untruth.
+_I answer that,_ As Augustine says (De Haeres. 49, 50), "the
+Apollinarists thought differently from the Catholic Church concerning the soul of Christ, saying with the Arians, that Christ took flesh alone, without a soul; and on being overcome on this point by the Gospel witness, they went on to say that the mind was wanting to Christ's soul, but that the Word supplied its place." But this position is refuted by the same arguments as the preceding. First, because it runs counter to the Gospel story, which relates how He marveled (as is plain from Matt. 8:10). Now marveling cannot be without reason, since it implies the collation of effect and cause, i.e. inasmuch as when we see an effect and are ignorant of its cause, we seek to know it, as is said _Metaph._ i, 2. Secondly, it is inconsistent with the purpose of the Incarnation, which is the justification of man from sin. For the human soul is not capable of sin nor of justifying grace except through the mind. Hence it was especially necessary for the mind to be assumed. Hence Damascene says (De Fide Orth. iii, 6) that "the Word of God assumed a body and an intellectual and rational soul," and adds afterwards: "The whole was united to the whole, that He might bestow salvation on me wholly; for what was not assumed is not curable." Thirdly, it is against the truth of the Incarnation. For since the body is proportioned to the soul as matter to its proper form, it is not truly human flesh if it is not perfected by human, i.e. a rational soul. And hence if Christ had had a soul without a mind, He would not have had true human flesh, but irrational flesh, since our soul differs from an animal soul by the mind alone. Hence Augustine says (Qq. lxxxiii, qu. 80) that from this error it would have followed that the Son of God "took an animal with the form of a human body," which, again, is against the Divine truth, which cannot suffer any fictitious untruth.
 
 Reply Obj. 1: Where a thing is by its presence, its image is not required to supply the place of the thing, as where the emperor is the soldiers do not pay homage to his image. Yet the image of a thing is required together with its presence, that it may be perfected by the presence of the thing, just as the image in the wax is perfected by the impression of the seal, and as the image of man is reflected in the mirror by his presence. Hence in order to perfect the human mind it was necessary that the Word should unite it to Himself.
 
@@ -1179,7 +1220,8 @@ Reply Obj. 3: Although the intellective power is not the act of a body, neverthe
 
 QUESTION 6
 
-OF THE ORDER OF ASSUMPTION (In Six Articles)
+OF THE ORDER OF ASSUMPTION
+(In Six Articles)
 
 We must now consider the order of the foregoing assumption, and under this head there are six points of inquiry:
 
@@ -1302,7 +1344,8 @@ _On the contrary,_ Damascene says (De Fide Orth. iii, 16): "In our Lord Jesus Ch
 Therefore the Son of God assumed the parts through the medium of the whole.
 
 _I answer that,_ When anything is said to be a medium in the assumption of the Incarnation, we do not signify order of time, because the assumption of the whole and the parts was simultaneous.
-For it has been shown (AA. 3, 4) that the soul and body were mutually united at the same time in order to constitute the human nature of the Word. But it is order of nature that is signified. Hence by what is prior in nature, that is assumed which is posterior in nature. Now a thing is prior in nature in two ways: First on the part of the agent, secondly on the part of the matter; for these two causes precede the thing. On the part of the agent--that is simply first, which is first included in his intention; but that is relatively first, with which his operation begins--and this because the intention is prior to the operation. On the part of the matter--that is first which exists first in the transmutation of the matter. Now in the Incarnation the order depending on the agent must be particularly considered, because, as Augustine says (Ep. ad Volusianum cxxxvii), "in such things the whole reason of the deed is the power of the doer." But it is manifest that, according to the intention of the doer, what is complete is prior to what is incomplete, and, consequently, the whole to the parts. Hence it must be said that the Word of God assumed the parts of human nature, through the medium of the whole; for even as He assumed the body on account of its relation to the rational soul, so likewise He assumed a body and soul on account of their relation to human nature.
+For it has been shown (AA. 3, 4) that the soul and body were mutually united at the same time in order to constitute the human nature of the Word. But it is order of nature that is signified. Hence by what is prior in nature, that is assumed which is posterior in nature. Now a thing is prior in nature in two ways: First on the part of the agent, secondly on the part of the matter; for these two causes precede the thing. On the part of the agent--that is simply first, which is first included in his intention; but that is relatively first, with which his operation begins--and this because the intention is prior to the operation. On the part of the matter--that is first which exists first in the transmutation of the matter. Now in the Incarnation the order depending on the agent must be particularly considered, because, as Augustine says (Ep. ad
+Volusianum cxxxvii), "in such things the whole reason of the deed is the power of the doer." But it is manifest that, according to the intention of the doer, what is complete is prior to what is incomplete, and, consequently, the whole to the parts. Hence it must be said that the Word of God assumed the parts of human nature, through the medium of the whole; for even as He assumed the body on account of its relation to the rational soul, so likewise He assumed a body and soul on account of their relation to human nature.
 
 Reply Obj. 1: From these words nothing may be gathered, except that the Word, by assuming the parts of human nature, assumed the whole human nature. And thus the assumption of parts is prior in the order of the intellect, if we consider the operation, but not in order of time; whereas the assumption of the nature is prior if we consider the intention: and this is to be simply first, as was said above.
 
@@ -1332,7 +1375,8 @@ Reply Obj. 3: Our word is united to our speech, by means of breathing (_spiritus
 
 QUESTION 7
 
-OF THE GRACE OF CHRIST AS AN INDIVIDUAL MAN (In Thirteen Articles)
+OF THE GRACE OF CHRIST AS AN INDIVIDUAL MAN
+(In Thirteen Articles)
 
 We must now consider such things as were co-assumed by the Son of God in human nature; and first what belongs to perfection; secondly, what belongs to defect.
 
@@ -1390,7 +1434,8 @@ Reply Obj. 1: Christ is the true God in Divine Person and Nature. Yet because to
 
 Reply Obj. 2: To Christ, inasmuch as He is the natural Son of God, is due an eternal inheritance, which is the uncreated beatitude through the uncreated act of knowledge and love of God, i.e. the same whereby the Father knows and loves Himself. Now the soul was not capable of this act, on account of the difference of natures. Hence it behooved it to attain to God by a created act of fruition which could not be without grace. Likewise, inasmuch as He was the Word of God, He had the power of doing all things well by the Divine operation. And because it is necessary to admit a human operation, distinct from the Divine operation, as will be shown (Q. 19, A. 1), it was necessary for Him to have habitual grace, whereby this operation might be perfect in Him.
 
-Reply Obj. 3: The humanity of Christ is the instrument of the Godhead--not, indeed, an inanimate instrument, which nowise acts, but is merely acted upon; but an instrument animated by a rational soul, which is so acted upon as to act. And hence the nature of the action demanded that he should have habitual grace. _______________________
+Reply Obj. 3: The humanity of Christ is the instrument of the
+Godhead--not, indeed, an inanimate instrument, which nowise acts, but is merely acted upon; but an instrument animated by a rational soul, which is so acted upon as to act. And hence the nature of the action demanded that he should have habitual grace. _______________________
 
 SECOND ARTICLE [III, Q. 7, Art. 2]
 
@@ -1423,7 +1468,8 @@ Whether in Christ There Was Faith?
 
 Objection 1: It would seem that there was faith in Christ. For faith is a nobler virtue than the moral virtues, e.g. temperance and liberality. Now these were in Christ, as stated above (A. 2). Much more, therefore, was there faith in Him.
 
-Obj. 2: Further, Christ did not teach virtues which He had not Himself, according to Acts 1:1: "Jesus began to do and to teach." But of Christ it is said (Heb. 12:2) that He is "the author and finisher of our faith." Therefore there was faith in Him before all others.
+Obj. 2: Further, Christ did not teach virtues which He had not
+Himself, according to Acts 1:1: "Jesus began to do and to teach." But of Christ it is said (Heb. 12:2) that He is "the author and finisher of our faith." Therefore there was faith in Him before all others.
 
 Obj. 3: Further, everything imperfect is excluded from the blessed.
 But in the blessed there is faith; for on Rom. 1:17, "the justice of God is revealed therein from faith to faith," a gloss says: "From the faith of words and hope to the faith of things and sight." Therefore it would seem that in Christ also there was faith, since it implies nothing imperfect.
@@ -1437,7 +1483,8 @@ Reply Obj. 1: Faith is a nobler virtue than the moral virtues, seeing that it ha
 Reply Obj. 2: The merit of faith consists in this--that man through obedience assents to what things he does not see, according to Rom. 1:5: "For obedience to the faith in all nations for His name." Now Christ had most perfect obedience to God, according to Phil. 2:8:
 "Becoming obedient unto death." And hence He taught nothing pertaining to merit which He did not fulfil more perfectly Himself.
 
-Reply Obj. 3: As a gloss says in the same place, faith is that "whereby such things as are not seen are believed." But faith in things seen is improperly so called, and only after a certain similitude with regard to the certainty and firmness of the assent. _______________________
+Reply Obj. 3: As a gloss says in the same place, faith is that
+"whereby such things as are not seen are believed." But faith in things seen is improperly so called, and only after a certain similitude with regard to the certainty and firmness of the assent. _______________________
 
 FOURTH ARTICLE [III, Q. 7. Art. 4]
 
@@ -1458,7 +1505,9 @@ Reply Obj. 1: This is said of Christ with reference to hope, not as a theologica
 
 Reply Obj. 2: The glory of the body does not pertain to beatitude as being that in which beatitude principally consists, but by a certain outpouring from the soul's glory, as was said above (I-II, Q. 4, A. 6). Hence hope, as a theological virtue, does not regard the bliss of the body but the soul's bliss, which consists in the Divine fruition.
 
-Reply Obj. 3: The building up of the church by the conversion of the faithful does not pertain to the perfection of Christ, whereby He is perfect in Himself, but inasmuch as it leads others to a share of His perfection. And because hope properly regards what is expected by him who hopes, the virtue of hope cannot properly be said to be in Christ, because of the aforesaid reason. _______________________
+Reply Obj. 3: The building up of the church by the conversion of the faithful does not pertain to the perfection of Christ, whereby He is perfect in Himself, but inasmuch as it leads others to a share of His perfection. And because hope properly regards what is expected by him who hopes, the virtue of hope cannot properly be said to be in
+Christ, because of the aforesaid reason.
+_______________________
 
 FIFTH ARTICLE [III, Q. 7, Art. 5]
 
@@ -1535,7 +1584,8 @@ Objection 1: It would seem that in Christ there was not the gift of prophecy. Fo
 
 Obj. 2: Further, as faith has to do with what is not seen, and hope with what is not possessed, so prophecy has to do with what is not present, but distant; for a prophet means, as it were, a teller of far-off things. But in Christ there could be neither faith nor hope, as was said above (AA. 3, 4). Hence prophecy also ought not to be admitted in Christ.
 
-Obj. 3: Further, a prophet is in an inferior order to an angel; hence Moses, who was the greatest of the prophets, as was said above (II-II, Q. 174, A. 4) is said (Acts 7:38) to have spoken with an angel in the desert. But Christ was "made lower than the angels," not as to the knowledge of His soul, but only as regards the sufferings of His body, as is shown Heb. 2:9. Therefore it seems that Christ was not a prophet.
+Obj. 3: Further, a prophet is in an inferior order to an angel; hence Moses, who was the greatest of the prophets, as was said above
+(II-II, Q. 174, A. 4) is said (Acts 7:38) to have spoken with an angel in the desert. But Christ was "made lower than the angels," not as to the knowledge of His soul, but only as regards the sufferings of His body, as is shown Heb. 2:9. Therefore it seems that Christ was not a prophet.
 
 _On the contrary,_ It is written of Him (Deut. 18:15): "Thy God will raise up to thee a prophet of thy nation and of thy brethren," and He says of Himself (Matt. 13:57; John 4:44): "A prophet is not without honor, save in his own country."
 
@@ -1547,7 +1597,9 @@ Nevertheless it may be said that although Christ had full and unveiled knowledge
 
 Reply Obj. 2: Faith regards such things as are unseen by him who believes; and hope, too, is of such things as are not possessed by the one who hopes; but prophecy is of such things as are beyond the sense of men, with whom the prophet dwells and converses in this state of life. And hence faith and hope are repugnant to the perfection of Christ's beatitude; but prophecy is not.
 
-Reply Obj. 3: Angels, being "comprehensors," are above prophets, who are merely "wayfarers"; but not above Christ, Who was both a "comprehensor" and a "wayfarer." _______________________
+Reply Obj. 3: Angels, being "comprehensors," are above prophets, who are merely "wayfarers"; but not above Christ, Who was both a
+"comprehensor" and a "wayfarer."
+_______________________
 
 NINTH ARTICLE [III, Q. 7, Art. 9]
 
@@ -1653,7 +1705,8 @@ Therefore it does not follow it.
 
 _On the contrary,_ It is written (Isa. 42:1): "Behold my servant, I will uphold Him . . . "and farther on: "I have given My Spirit upon Him"; and this pertains to the gift of habitual grace. Hence it remains that the assumption of human nature to the unity of the Person preceded the habitual grace of Christ.
 
-_I answer that,_ The union of the human nature with the Divine Person, which, as we have said above (Q. 2, A. 10; Q. 6, A. 6), is the grace of union, precedes the habitual grace of Christ, not in order of time, but by nature and in thought; and this for a triple reason: First, with reference to the order of the principles of both.
+_I answer that,_ The union of the human nature with the Divine
+Person, which, as we have said above (Q. 2, A. 10; Q. 6, A. 6), is the grace of union, precedes the habitual grace of Christ, not in order of time, but by nature and in thought; and this for a triple reason: First, with reference to the order of the principles of both.
 For the principle of the union is the Person of the Son assuming human nature, Who is said to be sent into the world, inasmuch as He assumed human nature; but the principle of habitual grace, which is given with charity, is the Holy Ghost, Who is said to be sent inasmuch as He dwells in the mind by charity. Now the mission of the Son is prior, in the order of nature, to the mission of the Holy Ghost, even as in the order of nature the Holy Ghost proceeds from the Son, and love from wisdom. Hence the personal union, according to which the mission of the Son took place, is prior in the order of nature to habitual grace, according to which the mission of the Holy Ghost takes place. Secondly, the reason of this order may be taken from the relation of grace to its cause. For grace is caused in man by the presence of the Godhead, as light in the air by the presence of the sun. Hence it is written (Ezech. 43:2): "The glory of the God of Israel came in by the way of the east . . . and the earth shone with His majesty." But the presence of God in Christ is by the union of human nature with the Divine Person. Hence the habitual grace of Christ is understood to follow this union, as light follows the sun.
 Thirdly, the reason of this union can be taken from the end of grace, since it is ordained to acting rightly, and action belongs to the suppositum and the individual. Hence action and, in consequence, grace ordaining thereto, presuppose the hypostasis which operates.
 Now the hypostasis did not exist in the human nature before the union, as is clear from Q. 4, A. 2. Therefore the grace of union precedes, in thought, habitual grace.
@@ -1667,7 +1720,8 @@ Reply Obj. 3: The common precedes the proper, when both are of the same genus; b
 
 QUESTION 8
 
-OF THE GRACE OF CHRIST, AS HE IS THE HEAD OF THE CHURCH (In Eight Articles)
+OF THE GRACE OF CHRIST, AS HE IS THE HEAD OF THE CHURCH
+(In Eight Articles)
 
 We must now consider the grace of Christ as the Head of the Church; and under this head there are eight points of inquiry:
 
@@ -1749,7 +1803,8 @@ _On the contrary,_ It is written (1 Tim. 4:10): "Who is the Saviour of all men, 
 
 _I answer that,_ This is the difference between the natural body of man and the Church's mystical body, that the members of the natural body are all together, and the members of the mystical are not all together--neither as regards their natural being, since the body of the Church is made up of the men who have been from the beginning of the world until its end--nor as regards their supernatural being, since, of those who are at any one time, some there are who are without grace, yet will afterwards obtain it, and some have it already. We must therefore consider the members of the mystical body not only as they are in act, but as they are in potentiality.
 Nevertheless, some are in potentiality who will never be reduced to act, and some are reduced at some time to act; and this according to the triple class, of which the first is by faith, the second by the charity of this life, the third by the fruition of the life to come.
-Hence we must say that if we take the whole time of the world in general, Christ is the Head of all men, but diversely. For, first and principally, He is the Head of such as are united to Him by glory; secondly, of those who are actually united to Him by charity; thirdly, of those who are actually united to Him by faith; fourthly, of those who are united to Him merely in potentiality, which is not yet reduced to act, yet will be reduced to act according to Divine predestination; fifthly, of those who are united to Him in potentiality, which will never be reduced to act; such are those men existing in the world, who are not predestined, who, however, on their departure from this world, wholly cease to be members of Christ, as being no longer in potentiality to be united to Christ.
+Hence we must say that if we take the whole time of the world in general, Christ is the Head of all men, but diversely. For, first and principally, He is the Head of such as are united to Him by glory; secondly, of those who are actually united to Him by charity; thirdly, of those who are actually united to Him by faith; fourthly, of those who are united to Him merely in potentiality, which is not yet reduced to act, yet will be reduced to act according to Divine predestination; fifthly, of those who are united to Him in potentiality, which will never be reduced to act; such are those men existing in the world, who are not predestined, who, however, on their departure from this world, wholly cease to be members of
+Christ, as being no longer in potentiality to be united to Christ.
 
 Reply Obj. 1: Those who are unbaptized, though not actually in the Church, are in the Church potentially. And this potentiality is rooted in two things--first and principally, in the power of Christ, which is sufficient for the salvation of the whole human race; secondly, in free-will.
 
@@ -1809,7 +1864,8 @@ SIXTH ARTICLE [III, Q. 8, Art. 6]
 
 Whether It Is Proper to Christ to Be Head of the Church?
 
-Objection 1: It seems that it is not proper to Christ to be Head of the Church. For it is written (1 Kings 15:17): "When thou wast a little one in thy own eyes, wast thou not made the head of the tribes of Israel?" Now there is but one Church in the New and the Old Testament. Therefore it seems that with equal reason any other man than Christ might be head of the Church.
+Objection 1: It seems that it is not proper to Christ to be Head of the Church. For it is written (1 Kings 15:17): "When thou wast a little one in thy own eyes, wast thou not made the head of the tribes of Israel?" Now there is but one Church in the New and the Old
+Testament. Therefore it seems that with equal reason any other man than Christ might be head of the Church.
 
 Obj. 2: Further, Christ is called Head of the Church from His bestowing grace on the Church's members. But it belongs to others also to grant grace to others, according to Eph. 4:29: "Let no evil speech proceed from your mouth; but that which is good to the edification of faith, that it may administer grace to the hearers."
 Therefore it seems to belong also to others than Christ to be head of the Church.
@@ -1819,7 +1875,8 @@ Obj. 3: Further, Christ by His ruling over the Church is not only called "Head,"
 _On the contrary,_ It is written (Col. 2:19): "The head" of the Church is that "from which the whole body, by joints and bands being supplied with nourishment and compacted groweth unto the increase of God." But this belongs only to Christ. Therefore Christ alone is Head of the Church.
 
 _I answer that,_ The head influences the other members in two ways.
-First, by a certain intrinsic influence, inasmuch as motive and sensitive force flow from the head to the other members; secondly, by a certain exterior guidance, inasmuch as by sight and the senses, which are rooted in the head, man is guided in his exterior acts. Now the interior influx of grace is from no one save Christ, Whose manhood, through its union with the Godhead, has the power of justifying; but the influence over the members of the Church, as regards their exterior guidance, can belong to others; and in this way others may be called heads of the Church, according to Amos 6:1, "Ye great men, heads of the people"; differently, however, from Christ. First, inasmuch as Christ is the Head of all who pertain to the Church in every place and time and state; but all other men are called heads with reference to certain special places, as bishops of their Churches. Or with reference to a determined time as the Pope is the head of the whole Church, viz. during the time of his Pontificate, and with reference to a determined state, inasmuch as they are in the state of wayfarers. Secondly, because Christ is the Head of the Church by His own power and authority; while others are called heads, as taking Christ's place, according to 2 Cor. 2:10, "For what I have pardoned, if I have pardoned anything, for your sakes I have done it in the person of Christ," and 2 Cor. 5:20, "For Christ therefore we are ambassadors, God, as it were, exhorting by us."
+First, by a certain intrinsic influence, inasmuch as motive and sensitive force flow from the head to the other members; secondly, by a certain exterior guidance, inasmuch as by sight and the senses, which are rooted in the head, man is guided in his exterior acts. Now the interior influx of grace is from no one save Christ, Whose manhood, through its union with the Godhead, has the power of justifying; but the influence over the members of the Church, as regards their exterior guidance, can belong to others; and in this way others may be called heads of the Church, according to Amos 6:1, "Ye great men, heads of the people"; differently, however, from Christ. First, inasmuch as Christ is the Head of all who pertain to the Church in every place and time and state; but all other men are called heads with reference to certain special places, as bishops of their Churches. Or with reference to a determined time as the Pope is the head of the whole Church, viz. during the time of his
+Pontificate, and with reference to a determined state, inasmuch as they are in the state of wayfarers. Secondly, because Christ is the Head of the Church by His own power and authority; while others are called heads, as taking Christ's place, according to 2 Cor. 2:10, "For what I have pardoned, if I have pardoned anything, for your sakes I have done it in the person of Christ," and 2 Cor. 5:20, "For Christ therefore we are ambassadors, God, as it were, exhorting by us."
 
 Reply Obj. 1: The word "head" is employed in that passage in regard to exterior government; as a king is said to be the head of his kingdom.
 
@@ -1876,7 +1933,8 @@ Reply Obj. 3: Antichrist is said to be the head of all the wicked not by a liken
 
 QUESTION 9
 
-OF CHRIST'S KNOWLEDGE IN GENERAL (In Four Articles)
+OF CHRIST'S KNOWLEDGE IN GENERAL
+(In Four Articles)
 
 We must now consider Christ's knowledge; concerning which the consideration will be twofold. First, of Christ's knowledge in general; secondly, of each particular kind of knowledge He had.
 
@@ -1980,7 +2038,8 @@ Reply Obj. 3: Acquired and infused habits are not to be classed together; for th
 
 QUESTION 10
 
-OF THE BEATIFIC KNOWLEDGE OF CHRIST'S SOUL (In Four Articles)
+OF THE BEATIFIC KNOWLEDGE OF CHRIST'S SOUL
+(In Four Articles)
 
 Now we must consider each of the aforesaid knowledges. Since, however, we have treated of the Divine knowledge in the First Part (Q. 14), it now remains to speak of the three others: (1) of the beatific knowledge; (2) of the infused knowledge; (3) of the acquired knowledge.
 
@@ -1996,9 +2055,11 @@ But again, because much has been said in the First Part (Q. 12) of the beatific 
 
 FIRST ARTICLE [III, Q. 10, Art. 1]
 
-Whether the Soul of Christ Comprehended the Word or the Divine Essence?
+Whether the Soul of Christ Comprehended the Word or the Divine
+Essence?
 
-Objection 1: It would seem that the soul of Christ comprehended and comprehends the Word or Divine Essence. For Isidore says (De Summo Bono i, 3) that "the Trinity is known only to Itself and to the Man assumed." Therefore the Man assumed communicates with the Holy Trinity in that knowledge of Itself which is proper to the Trinity.
+Objection 1: It would seem that the soul of Christ comprehended and comprehends the Word or Divine Essence. For Isidore says (De Summo Bono i, 3) that "the Trinity is known only to Itself and to the Man assumed." Therefore the Man assumed communicates with the Holy
+Trinity in that knowledge of Itself which is proper to the Trinity.
 Now this is the knowledge of comprehension. Therefore the soul of Christ comprehends the Divine Essence.
 
 Obj. 2: Further, to be united to God in personal being is greater than to be united by vision. But as Damascene says (De Fide Orth. iii, 6), "the whole Godhead in one Person is united to the human nature in Christ." Therefore much more is the whole Divine Nature seen by the soul of Christ; and hence it would seem that the soul of Christ comprehended the Divine Essence.
@@ -2035,7 +2096,8 @@ For every power is known from the knowledge of all it can do. Some, however, are
 
 Reply Obj. 1: Arius and Eunomius understood this saying, not of the knowledge of the soul, which they did not hold to be in Christ, as was said above (Q. 9, A. 1), but of the Divine knowledge of the Son, Whom they held to be less than the Father as regards knowledge. But this will not stand, since all things were made by the Word of God, as is said John 1:3, and, amongst other things, all times were made by Him. Now He is not ignorant of anything that was made by Him.
 
-He is said, therefore, not to know the day and the hour of the Judgment, for that He does not make it known, since, on being asked by the apostles (Acts 1:7), He was unwilling to reveal it; and, on the contrary, we read (Gen. 22:12): "Now I know that thou fearest God," i.e. "Now I have made thee know." But the Father is said to know, because He imparted this knowledge to the Son. Hence, by saying "but the Father," we are given to understand that the Son knows, not merely in the Divine Nature, but also in the human, because, as Chrysostom argues (Hom. lxxviii in Matth.), if it is given to Christ as man to know how to judge--which is greater--much more is it given to Him to know the less, viz. the time of Judgment. Origen, however (in Matth. Tract. xxx), expounds it of His body, which is the Church, which is ignorant of this time. Lastly, some say this is to be understood of the adoptive, and not of the natural Son of God.
+He is said, therefore, not to know the day and the hour of the
+Judgment, for that He does not make it known, since, on being asked by the apostles (Acts 1:7), He was unwilling to reveal it; and, on the contrary, we read (Gen. 22:12): "Now I know that thou fearest God," i.e. "Now I have made thee know." But the Father is said to know, because He imparted this knowledge to the Son. Hence, by saying "but the Father," we are given to understand that the Son knows, not merely in the Divine Nature, but also in the human, because, as Chrysostom argues (Hom. lxxviii in Matth.), if it is given to Christ as man to know how to judge--which is greater--much more is it given to Him to know the less, viz. the time of Judgment. Origen, however (in Matth. Tract. xxx), expounds it of His body, which is the Church, which is ignorant of this time. Lastly, some say this is to be understood of the adoptive, and not of the natural Son of God.
 
 Reply Obj. 2: God knows His Essence so much the more perfectly than the soul of Christ, as He comprehends it. And hence He knows all things, not merely whatever are in act at any time, which things He is said to know by knowledge of vision, but also what ever He Himself can do, which He is said to know by simple intelligence, as was shown in the First Part (Q. 14, A. 9). Therefore the soul of Christ knows all things that God knows in Himself by the knowledge of vision, but not all that God knows in Himself by knowledge of simple intelligence; and thus in Himself God knows many more things than the soul of Christ.
 
@@ -2093,7 +2155,8 @@ Reply Obj. 3: As stated above (Q. 7, A. 12), there cannot be a greater grace tha
 
 QUESTION 11
 
-OF THE KNOWLEDGE IMPRINTED OR INFUSED IN THE SOUL OF CHRIST (In Six Articles)
+OF THE KNOWLEDGE IMPRINTED OR INFUSED IN THE SOUL OF CHRIST
+(In Six Articles)
 
 We must now consider the knowledge imprinted or infused in the soul of Christ, and under this head there are six points of inquiry:
 
@@ -2241,7 +2304,8 @@ Reply Obj. 3: The divinely infused light is the common formality for understandi
 
 QUESTION 12
 
-OF THE ACQUIRED OR EMPIRIC KNOWLEDGE OF CHRIST'S SOUL (In Four Articles)
+OF THE ACQUIRED OR EMPIRIC KNOWLEDGE OF CHRIST'S SOUL
+(In Four Articles)
 
 We must now consider the acquired or empiric knowledge of Christ's soul; and under this head there are four points of inquiry:
 
@@ -2348,7 +2412,8 @@ Reply Obj. 3: The Son of God assumed a passible body (as will be said hereafter 
 
 QUESTION 13
 
-OF THE POWER OF CHRIST'S SOUL (In Four Articles)
+OF THE POWER OF CHRIST'S SOUL
+(In Four Articles)
 
 We must now consider the power of Christ's soul; and under this head there are four points of inquiry:
 
@@ -2387,7 +2452,8 @@ Reply Obj. 3: Christ's soul has practical and speculative knowledge; yet it is n
 
 SECOND ARTICLE [III, Q. 13, Art. 2]
 
-Whether the Soul of Christ Had Omnipotence with Regard to the Transmutation of Creatures?
+Whether the Soul of Christ Had Omnipotence with Regard to the
+Transmutation of Creatures?
 
 Objection 1: It would seem that the soul of Christ had omnipotence with regard to the transmutation of creatures. For He Himself says (Matt. 28:18): "All power is given to Me in heaven and on earth." Now by the words "heaven and earth" are meant all creatures, as is plain from Gen. 1:1: "In the beginning God created heaven and earth."
 Therefore it seems that the soul of Christ had omnipotence with regard to the transmutation of creatures.
@@ -2404,7 +2470,8 @@ _I answer that,_ Two distinctions are here needed. Of these the first is with re
 
 The second distinction has to do with Christ's soul, which may be looked at in two ways: first in its proper nature and with its power of nature or of grace; secondly, as it is the instrument of the Word of God, personally united to Him. Therefore if we speak of the soul of Christ in its proper nature and with its power of nature or of grace, it had power to cause those effects proper to a soul (e.g. to rule the body and direct human acts, and also, by the fulness of grace and knowledge to enlighten all rational creatures falling short of its perfection), in a manner befitting a rational creature. But if we speak of the soul of Christ as it is the instrument of the Word united to Him, it had an instrumental power to effect all the miraculous transmutations ordainable to the end of the Incarnation, which is "to re-establish all things that are in heaven and on earth" [*Eph. 1:10]. But the transmutation of creatures, inasmuch as they may be brought to nothing, corresponds to their creation, whereby they were brought from nothing. And hence even as God alone can create, so, too, He alone can bring creatures to nothing, and He alone upholds them in being, lest they fall back to nothing. And thus it must be said that the soul of Christ had not omnipotence with regard to the transmutation of creatures.
 
-Reply Obj. 1: As Jerome says (on the text quoted): "Power is given Him," i.e. to Christ as man, "Who a little while before was crucified, buried in the tomb, and afterwards rose again." But power is said to have been given Him, by reason of the union whereby it was brought about that a Man was omnipotent, as was said above (A. 1, ad 1). And although this was made known to the angels before the Resurrection, yet after the Resurrection it was made known to all men, as Remigius says (cf. Catena Aurea). Now, "things are said to happen when they are made known" [*Hugh of St. Victor: Qq. in Ep. ad Philip.]. Hence after the Resurrection our Lord says "that all power is given" to Him "in heaven and on earth."
+Reply Obj. 1: As Jerome says (on the text quoted): "Power is given Him," i.e. to Christ as man, "Who a little while before was crucified, buried in the tomb, and afterwards rose again." But power is said to have been given Him, by reason of the union whereby it was brought about that a Man was omnipotent, as was said above (A. 1, ad 1). And although this was made known to the angels before the
+Resurrection, yet after the Resurrection it was made known to all men, as Remigius says (cf. Catena Aurea). Now, "things are said to happen when they are made known" [*Hugh of St. Victor: Qq. in Ep. ad Philip.]. Hence after the Resurrection our Lord says "that all power is given" to Him "in heaven and on earth."
 
 Reply Obj. 2: Although every creature is transmutable by some other creature, except, indeed, the highest angel, and even it can be enlightened by Christ's soul; yet not every transmutation that can be made in a creature can be made by a creature; since some transmutations can be made by God alone. Yet all transmutations that can be made in creatures can be made by the soul of Christ, as the instrument of the Word, but not in its proper nature and power, since some of these transmutations pertain to the soul neither in the order of nature nor in the order of grace.
 
@@ -2453,13 +2520,15 @@ Reply Obj. 1: As Augustine says (Qq. Nov. et Vet. Test., qu. 77):
 "What came to pass, this Christ must be said to have willed. For it must be remarked that this happened in the country of the Gentiles, to whom it was not yet time to preach. Yet it would have been invidious not to welcome such as came spontaneously for the faith.
 Hence He did not wish to be heralded by His own, and yet He wished to be sought; and so it came to pass." Or it may be said that this will of Christ was not with regard to what was to be carried out by it, but with regard to what was to be done by others, which did not come under His human will. Hence in the letter of Pope Agatho, which was approved in the Sixth Council [*Third Council of Constantinople, Act. iv], we read: "When He, the Creator and Redeemer of all, wished to be hid and could not, must not this be referred only to His human will which He deigned to assume in time?"
 
-Reply Obj. 2: As Gregory says (Moral. xix), by the fact that "Our Lord charged His mighty works to be kept secret, He gave an example to His servants coming after Him that they should wish their miracles to be hidden; and yet, that others may profit by their example, they are made public against their will." And thus this command signified His will to fly from human glory, according to John 8:50, "I seek not My own glory." Yet He wished absolutely, and especially by His Divine will, that the miracle wrought should be published for the good of others.
+Reply Obj. 2: As Gregory says (Moral. xix), by the fact that
+"Our Lord charged His mighty works to be kept secret, He gave an example to His servants coming after Him that they should wish their miracles to be hidden; and yet, that others may profit by their example, they are made public against their will." And thus this command signified His will to fly from human glory, according to John 8:50, "I seek not My own glory." Yet He wished absolutely, and especially by His Divine will, that the miracle wrought should be published for the good of others.
 
 Reply Obj. 3: Christ prayed both for things that were to be brought about by the Divine power, and for what He Himself was to do by His human will, since the power and operation of Christ's soul depended on God, "Who works in all [Vulg.: 'you'], both to will and to accomplish" (Phil. 2:13). _______________________
 
 QUESTION 14
 
-OF THE DEFECTS OF BODY ASSUMED BY THE SON OF GOD (In Four Articles)
+OF THE DEFECTS OF BODY ASSUMED BY THE SON OF GOD
+(In Four Articles)
 
 We must now consider the defects Christ assumed in the human nature; and first, of the defects of body; secondly, of the defects of soul.
 
@@ -2485,7 +2554,8 @@ Obj. 2: Further, the soul of Christ saw the Word of God by the vision wherein th
 Obj. 3: Further, penalty is the consequence of fault. But there was no fault in Christ, according to 1 Pet. 2:22: "Who did no guile."
 Therefore defects of body, which are penalties, ought not to have been in Him.
 
-Obj. 4: Further, no reasonable man assumes what keeps him from his proper end. But by such like bodily defects, the end of the Incarnation seems to be hindered in many ways. First, because by these infirmities men were kept back from knowing Him, according to Isa. 53:2, 3: "[There was no sightliness] that we should be desirous of Him. Despised and the most abject of men, a man of sorrows and acquainted with infirmity, and His look was, as it were, hidden and despised, whereupon we esteemed Him not." Secondly, because the desire of the Fathers would not seem to be fulfilled, in whose person it is written (Isa. 51:9): "Arise, arise, put on Thy strength, O Thou Arm of the Lord." Thirdly, because it would seem more fitting for the devil's power to be overcome and man's weakness healed, by strength than by weakness. Therefore it does not seem to have been fitting that the Son of God assumed human nature with infirmities or defects of body.
+Obj. 4: Further, no reasonable man assumes what keeps him from his proper end. But by such like bodily defects, the end of the
+Incarnation seems to be hindered in many ways. First, because by these infirmities men were kept back from knowing Him, according to Isa. 53:2, 3: "[There was no sightliness] that we should be desirous of Him. Despised and the most abject of men, a man of sorrows and acquainted with infirmity, and His look was, as it were, hidden and despised, whereupon we esteemed Him not." Secondly, because the desire of the Fathers would not seem to be fulfilled, in whose person it is written (Isa. 51:9): "Arise, arise, put on Thy strength, O Thou Arm of the Lord." Thirdly, because it would seem more fitting for the devil's power to be overcome and man's weakness healed, by strength than by weakness. Therefore it does not seem to have been fitting that the Son of God assumed human nature with infirmities or defects of body.
 
 _On the contrary,_ It is written (Heb. 2:18): "For in that, wherein He Himself hath suffered and been tempted, He is able to succor them also that are tempted." Now He came to succor us. Hence David said of Him (Ps. 120:1): "I have lifted up my eyes to the mountains, from whence help shall come to me." Therefore it was fitting for the Son of God to assume flesh subject to human infirmities, in order to suffer and be tempted in it and so bring succor to us.
 
@@ -2574,7 +2644,8 @@ _______________________
 
 QUESTION 15
 
-OF THE DEFECTS OF SOUL ASSUMED BY CHRIST (In Ten Articles)
+OF THE DEFECTS OF SOUL ASSUMED BY CHRIST
+(In Ten Articles)
 
 We must now consider the defects pertaining to the soul; and under this head there are ten points of inquiry:
 
@@ -2618,7 +2689,8 @@ _On the contrary,_ He Himself says (John 8:46): "Which of you shall convince Me 
 
 _I answer that,_ As was said above (Q. 14, A. 1), Christ assumed our defects that He might satisfy for us, that He might prove the truth of His human nature, and that He might become an example of virtue to us. Now it is plain that by reason of these three things He ought not to have assumed the defect of sin. First, because sin nowise works our satisfaction; rather, it impedes the power of satisfying, since, as it is written (Ecclus. 34:23), "The Most High approveth not the gifts of the wicked." Secondly, the truth of His human nature is not proved by sin, since sin does not belong to human nature, whereof God is the cause; but rather has been sown in it against its nature by the devil, as Damascene says (De Fide Orth. iii, 20). Thirdly, because by sinning He could afford no example of virtue, since sin is opposed to virtue. Hence Christ nowise assumed the defect of sin--either original or actual--according to what is written (1 Pet. 2:22): "Who did no sin, neither was guile found in His mouth."
 
-Reply Obj. 1: As Damascene says (De Fide Orth. iii, 25), things are said of Christ, first, with reference to His natural and hypostatic property, as when it is said that God became man, and that He suffered for us; secondly, with reference to His personal and relative property, when things are said of Him in our person which nowise belong to Him of Himself. Hence, in the seven rules of Tichonius which Augustine quotes in _De Doctr. Christ._ iii, 31, the first regards "Our Lord and His Body," since "Christ and His Church are taken as one person." And thus Christ, speaking in the person of His members, says (Ps. 21:2): "The words of My sins"--not that there were any sins in the Head.
+Reply Obj. 1: As Damascene says (De Fide Orth. iii, 25), things are said of Christ, first, with reference to His natural and hypostatic property, as when it is said that God became man, and that He suffered for us; secondly, with reference to His personal and relative property, when things are said of Him in our person which nowise belong to Him of Himself. Hence, in the seven rules of
+Tichonius which Augustine quotes in _De Doctr. Christ._ iii, 31, the first regards "Our Lord and His Body," since "Christ and His Church are taken as one person." And thus Christ, speaking in the person of His members, says (Ps. 21:2): "The words of My sins"--not that there were any sins in the Head.
 
 Reply Obj. 2: As Augustine says (Gen. ad lit. x, 20), Christ was in Adam and the other fathers not altogether as we were. For we were in Adam as regards both seminal virtue and bodily substance, since, as he goes on to say: "As in the seed there is a visible bulk and an invisible virtue, both have come from Adam. Now Christ took the visible substance of His flesh from the Virgin's flesh; but the virtue of His conception did not spring from the seed of man, but far otherwise--from on high." Hence He was not in Adam according to seminal virtue, but only according to bodily substance. And therefore Christ did not receive human nature from Adam actively, but only materially--and from the Holy Ghost actively; even as Adam received his body materially from the slime of the earth--actively from God.
 And thus Christ did not sin in Adam, in whom He was only as regards His matter.
@@ -2833,13 +2905,15 @@ _I answer that,_ A man is called a wayfarer from tending to beatitude, and a com
 
 Reply Obj. 1: It is impossible to be moving towards the end and resting in the end, in the same respect; but there is nothing against this under a different respect--as when a man is at once acquainted with what he already knows, and yet is a learner with regard to what he does not know.
 
-Reply Obj. 2: Beatitude principally and properly belongs to the soul with regard to the mind, yet secondarily and, so to say, instrumentally, bodily goods are required for beatitude; thus the Philosopher says (Ethic. i, 8), that exterior goods minister "organically" to beatitude.
+Reply Obj. 2: Beatitude principally and properly belongs to the soul with regard to the mind, yet secondarily and, so to say, instrumentally, bodily goods are required for beatitude; thus the Philosopher says (Ethic. i, 8), that exterior goods minister
+"organically" to beatitude.
 
 Reply Obj. 3: There is no parity between the soul of a saint and of Christ, for two reasons: first, because the souls of saints are not passible, as Christ's soul was; secondly, because their bodies do nothing by which they tend to beatitude, as Christ by His bodily sufferings tended to beatitude as regards the glory of His body. _______________________
 
 QUESTION 16
 
-OF THOSE THINGS WHICH ARE APPLICABLE TO CHRIST IN HIS BEING AND BECOMING (In Twelve Articles)
+OF THOSE THINGS WHICH ARE APPLICABLE TO CHRIST IN HIS BEING AND BECOMING
+(In Twelve Articles)
 
 We must now consider the consequences of the union; and first as to what belongs to Christ in Himself; secondly, as to what belongs to Christ in relation with His Father; thirdly, as to what belongs to Christ in relation to us.
 
@@ -2897,7 +2971,8 @@ Reply Obj. 1: When different forms cannot come together in one suppositum, the p
 
 Reply Obj. 2: The three Divine Persons agree in one Nature, and are distinguished in suppositum; and hence they are not predicated one of another. But in the mystery of the Incarnation the natures, being distinct, are not predicated one of the other, in the abstract. For the Divine Nature is not the human nature. But because they agree in suppositum, they are predicated of each other in the concrete.
 
-Reply Obj. 3: "Soul" and "flesh" are taken in the abstract, even as Godhead and manhood; but in the concrete we say "animate" and "carnal" or "corporeal," as, on the other hand, "God" and "man."
+Reply Obj. 3: "Soul" and "flesh" are taken in the abstract, even as Godhead and manhood; but in the concrete we say "animate" and
+"carnal" or "corporeal," as, on the other hand, "God" and "man."
 Hence in both cases the abstract is not predicated of the abstract, but only the concrete of the concrete.
 
 Reply Obj. 4: This word "man" is predicated of God, because of the union in person, and this union implies a relation. Hence it does not follow the rule of those words which are absolutely predicated of God from eternity. _______________________
@@ -2945,10 +3020,13 @@ Reply Obj. 1: Augustine retracts these and the like words (Retract. i, 19); henc
 "Wherever I have said this," viz. that Christ Jesus is a lordly man, "I wish it unsaid, having afterwards seen that it ought not to be said although it may be defended with some reason," i.e. because one might say that He was called a lordly man by reason of the human nature, which this word "man" signifies, and not by reason of the suppositum.
 
 Reply Obj. 2: This one suppositum, which is of the human and Divine natures, was first of the Divine Nature, i.e. from eternity.
-Afterwards in time it was made a suppositum of human nature by the Incarnation. And for this reason it is said to be "humanized"--not that it assumed a man, but that it assumed human nature. But the converse of this is not true, viz. that a suppositum of human nature assumed the Divine Nature; hence we may not say a "deified" or "lordly" man.
+Afterwards in time it was made a suppositum of human nature by the Incarnation. And for this reason it is said to be "humanized"--not that it assumed a man, but that it assumed human nature. But the converse of this is not true, viz. that a suppositum of human nature assumed the Divine Nature; hence we may not say a "deified" or
+"lordly" man.
 
 Reply Obj. 3: This word Divine is wont to be predicated even of things of which the word God is predicated essentially; thus we say that "the Divine Essence is God," by reason of identity; and that "the Essence belongs to God," or is "Divine," on account of the different way of signifying; and we speak of the "Divine Word," though the Word is God. So, too, we say "a Divine Person," just as we say "the person of Plato," on account of its different mode of signification. But "lordly" is not predicated of those of which "lord" is predicated; for we are not wont to call a man who is a lord, lordly; but whatsoever belongs to a lord is called lordly, as the "lordly will," or the "lordly hand," or the "lordly possession."
-And hence the man Christ, Who is our Lord, cannot be called lordly; yet His flesh can be called "lordly flesh" and His passion the "lordly passion." _______________________
+And hence the man Christ, Who is our Lord, cannot be called lordly; yet His flesh can be called "lordly flesh" and His passion the
+"lordly passion."
+_______________________
 
 FOURTH ARTICLE [III, Q. 16, Art. 4]
 
@@ -2986,7 +3064,8 @@ Therefore, what belongs to the human nature may be predicated of the Divine Natu
 
 Obj. 2: Further, the flesh pertains to human nature. But as Damascene says (De Fide Orth. iii, 6), "we say, after the blessed Athanasius and Cyril, that the Nature of the Word was incarnate." Therefore it would seem with equal reason that what belongs to the human nature may be said of the Divine Nature.
 
-Obj. 3: Further, what belongs to the Divine Nature belongs to Christ's human nature; such as to know future things and to possess saving power. Therefore it would seem with equal reason that what belongs to the human may be said of the Divine Nature.
+Obj. 3: Further, what belongs to the Divine Nature belongs to
+Christ's human nature; such as to know future things and to possess saving power. Therefore it would seem with equal reason that what belongs to the human may be said of the Divine Nature.
 
 _On the contrary,_ Damascene says (De Fide Orth. iii, 4): "When we mention the Godhead we do not predicate of it the idioms," i.e. the properties, "of the humanity; for we do not say that the Godhead is passible or creatable." Now the Godhead is the Divine Nature.
 Therefore what is proper to the human nature cannot be said of the Divine Nature.
@@ -3090,7 +3169,8 @@ Man began to be.
 
 _On the contrary,_ It is written (Heb. 13:8): "Jesus Christ yesterday and today: and the same for ever."
 
-_I answer that,_ We must not say that "this Man"--pointing to Christ--"began to be," unless we add something. And this for a twofold reason. First, for this proposition is simply false, in the judgment of the Catholic Faith, which affirms that in Christ there is one suppositum and one hypostasis, as also one Person. For according to this, when we say "this Man," pointing to Christ, the eternal suppositum is necessarily meant, with Whose eternity a beginning in time is incompatible. Hence this is false: "This Man began to be."
+_I answer that,_ We must not say that "this Man"--pointing to
+Christ--"began to be," unless we add something. And this for a twofold reason. First, for this proposition is simply false, in the judgment of the Catholic Faith, which affirms that in Christ there is one suppositum and one hypostasis, as also one Person. For according to this, when we say "this Man," pointing to Christ, the eternal suppositum is necessarily meant, with Whose eternity a beginning in time is incompatible. Hence this is false: "This Man began to be."
 Nor does it matter that to begin to be refers to the human nature, which is signified by this word "man"; because the term placed in the subject is not taken formally so as to signify the nature, but is taken materially so as to signify the suppositum, as was said (A. 1, ad 4). Secondly, because even if this proposition were true, it ought not to be made use of without qualification; in order to avoid the heresy of Arius, who, since he pretended that the Person of the Son of God is a creature, and less than the Father, so he maintained that He began to be, saying "there was a time when He was not."
 
 Reply Obj. 1: The words quoted must be qualified, i.e. we must say that the Man Jesus Christ was not, before the world was, "in His humanity."
@@ -3169,7 +3249,8 @@ Reply Obj. 3: As a person signifies something complete and self-subsisting in ra
 
 QUESTION 17
 
-OF CHRIST'S UNITY OF BEING (In Two Articles)
+OF CHRIST'S UNITY OF BEING
+(In Two Articles)
 
 We must now consider what pertains to Christ's unity in common. For, in their proper place, we must consider what pertains to unity and plurality in detail: thus we concluded (Q. 9) that there is not only one knowledge in Christ, and it will be concluded hereafter (Q. 35, A. 2) that there is not only one nativity in Christ.
 
@@ -3200,7 +3281,8 @@ Obj. 5: Further, as in the mystery of the Trinity there are three Persons in one
 
 Obj. 6: Further, the Philosopher says (Phys. iii, text. 18) that "one" and "two" are predicated denominatively. Now Christ has a duality of nature. Therefore Christ is two.
 
-Obj. 7: Further, as accidental form makes a thing otherwise (_alterum_) so does substantial form make another thing (_aliud_) as Porphyry says (Praedic.). Now in Christ there are two substantial natures, the human and the Divine. Therefore Christ is one thing and another. Therefore Christ is two.
+Obj. 7: Further, as accidental form makes a thing otherwise
+(_alterum_) so does substantial form make another thing (_aliud_) as Porphyry says (Praedic.). Now in Christ there are two substantial natures, the human and the Divine. Therefore Christ is one thing and another. Therefore Christ is two.
 
 _On the contrary,_ Boethius says (De Duab. Nat.): "Whatever is, inasmuch as it is, is one." But we confess that Christ is. Therefore Christ is one.
 
@@ -3211,7 +3293,8 @@ Now some placed two supposita in Christ, and one Person, which, in their opinion
 Reply Obj. 1: This saying of Augustine is not to be taken as if "both" referred to the predicate, so as to mean that Christ is both; but it refers to the subject. And thus "both" does not stand for two supposita, but for two words signifying two natures in the concrete.
 For I can say that "both, viz. God and Man, are God" on account of God Who assumes; and "both, viz. God and Man," are Man on account of the man assumed.
 
-Reply Obj. 2: When it is said that "Christ is one thing and another," this saying is to be explained in this sense--"having this nature and another." And it is in this way that Augustine explains it (Contra Felic. xi), where, after saying, "In the mediator of God and man, the Son of God is one thing, and the Son of Man another," he adds: "I say another thing by reason of the difference of substance, and not another thing by reason of the unity of person." Hence Gregory Nazianzen says (Ep. ad Chelid. ci): "If we must speak briefly, that of which the Saviour is, is one thing and another; thus the invisible is not the same as the visible; and what is without time is not the same as what is in time. Yet they are not one and another: far from it; for both these are one."
+Reply Obj. 2: When it is said that "Christ is one thing and another," this saying is to be explained in this sense--"having this nature and another." And it is in this way that Augustine explains it (Contra Felic. xi), where, after saying, "In the mediator of God and man, the Son of God is one thing, and the Son of Man another," he adds: "I say another thing by reason of the difference of substance, and not another thing by reason of the unity of person." Hence Gregory
+Nazianzen says (Ep. ad Chelid. ci): "If we must speak briefly, that of which the Saviour is, is one thing and another; thus the invisible is not the same as the visible; and what is without time is not the same as what is in time. Yet they are not one and another: far from it; for both these are one."
 
 Reply Obj. 3: This is false, "Christ is only man"; because it does not exclude another suppositum, but another nature, since terms placed in the predicate are taken formally. But if anything is added whereby it is drawn to the suppositum, it would be a true proposition--for instance, "Christ is only that which is man."
 Nevertheless, it would not follow that He is "any other thing than man," because "another thing," inasmuch as it refers to a diversity of substance, properly refers to the suppositum, even as all relative things bearing a personal relation. But it does follow: "Therefore He has another nature."
@@ -3256,7 +3339,8 @@ Reply Obj. 4: In Christ the soul gives being to the body, inasmuch as it makes i
 
 QUESTION 18
 
-OF CHRIST'S UNITY OF WILL (In Six Articles)
+OF CHRIST'S UNITY OF WILL
+(In Six Articles)
 
 We must now consider unity as regards the will; and under this head there are six points of inquiry:
 
@@ -3316,7 +3400,8 @@ Christ there was only one human will.
 _On the contrary,_ Ambrose says (De Fide ii, 7): "Mine is the will which He calls His own; because as Man He assumed my sorrow." From this we are given to understand that sorrow pertains to the human will of Christ. Now sorrow pertains to the sensuality, as was said in the Second Part (I-II, Q. 23, A. 1; Q. 25, A. 1). Therefore, seemingly, in Christ there is a will of sensuality besides the will of reason.
 
 _I answer that,_ As was said (Q. 9, A. 1), the Son of God assumed human nature together with everything pertaining to the perfection of human nature. Now in human nature is included animal nature, as the genus in its species. Hence the Son of God must have assumed together with the human nature whatever belongs to animal nature; one of which things is the sensitive appetite, which is called the sensuality.
-Consequently it must be allowed that in Christ there was a sensual appetite, or sensuality. But it must be borne in mind that sensuality or the sensual appetite, inasmuch as it naturally obeys reason, is said to be "rational by participation," as is clear from the Philosopher (Ethic. i, 13). And because "the will is in the reason," as stated above, it may equally be said that the sensuality is "a will by participation."
+Consequently it must be allowed that in Christ there was a sensual appetite, or sensuality. But it must be borne in mind that sensuality or the sensual appetite, inasmuch as it naturally obeys reason, is said to be "rational by participation," as is clear from the
+Philosopher (Ethic. i, 13). And because "the will is in the reason," as stated above, it may equally be said that the sensuality is "a will by participation."
 
 Reply Obj. 1: This argument is based on the will, essentially so called, which is only in the intellectual part; but the will by participation can be in the sensitive part, inasmuch as it obeys reason.
 
@@ -3357,10 +3442,12 @@ Obj. 3: Further, free-will is indifferent. But Christ's will was determined to g
 
 _On the contrary,_ It is written (Isa. 7:15): "He shall eat butter and honey, that He may know to refuse the evil and to choose the good," which is an act of the free-will. Therefore there was free-will in Christ.
 
-_I answer that,_ As was said above (A. 3), there was a twofold act of the will in Christ; one whereby He was drawn to anything willed in itself, which implies the nature of an end; the other whereby His will was drawn to anything willed on account of its being ordained to another--which pertains to the nature of means. Now, as the Philosopher says (Ethic. iii, 2) choice differs from will in this, that will of itself regards the end, while choice regards the means.
+_I answer that,_ As was said above (A. 3), there was a twofold act of the will in Christ; one whereby He was drawn to anything willed in itself, which implies the nature of an end; the other whereby His will was drawn to anything willed on account of its being ordained to another--which pertains to the nature of means. Now, as the
+Philosopher says (Ethic. iii, 2) choice differs from will in this, that will of itself regards the end, while choice regards the means.
 And thus simple will is the same as the "will as nature"; but choice is the same as the "will as reason," and is the proper act of free-will, as was said in the First Part (Q. 83, A. 3). Hence, since "will as reason" is placed in Christ, we must also place choice, and consequently free-will, whose act is choice, as was said in the First Part (Q. 83, A. 3; I-II, Q. 13, A. 1).
 
-Reply Obj. 1: Damascene excludes choice from Christ, in so far as he considers that doubt is implied in the word choice. Nevertheless doubt is not necessary to choice, since it belongs even to God Himself to choose, according to Eph. 1:4: "He chose us in Him before the foundation of the world," although in God there is no doubt. Yet doubt is accidental to choice when it is in an ignorant nature. We may also say the same of whatever else is mentioned in the passage quoted.
+Reply Obj. 1: Damascene excludes choice from Christ, in so far as he considers that doubt is implied in the word choice. Nevertheless doubt is not necessary to choice, since it belongs even to God
+Himself to choose, according to Eph. 1:4: "He chose us in Him before the foundation of the world," although in God there is no doubt. Yet doubt is accidental to choice when it is in an ignorant nature. We may also say the same of whatever else is mentioned in the passage quoted.
 
 Reply Obj. 2: Choice presupposes counsel; yet it follows counsel only as determined by judgment. For what we judge to be done, we choose, after the inquiry of counsel, as is stated (Ethic. iii, 2, 3). Hence if anything is judged necessary to be done, without any preceding doubt or inquiry, this suffices for choice. Therefore it is plain that doubt or inquiry belong to choice not essentially, but only when it is in an ignorant nature.
 
@@ -3415,7 +3502,8 @@ Nevertheless, there was an agony in Christ as regards the sensitive part, inasmu
 
 QUESTION 19
 
-OF THE UNITY OF CHRIST'S OPERATION (In Four Articles)
+OF THE UNITY OF CHRIST'S OPERATION
+(In Four Articles)
 
 We must now consider the unity of Christ's operation; and under this head there are four points of inquiry:
 
@@ -3423,7 +3511,8 @@ We must now consider the unity of Christ's operation; and under this head there 
 
 (2) Whether in Christ there were several operations of the human nature?
 
-(3) Whether Christ by His human operation merited anything for Himself?
+(3) Whether Christ by His human operation merited anything for
+Himself?
 
 (4) Whether He merited anything for us by it?
 _______________________
@@ -3447,7 +3536,8 @@ Hence it seems that in Christ there is but one operation of the Godhead and the 
 
 _On the contrary,_ Ambrose says (De Fide ii, 8): "How can the same operation spring from different powers? Cannot the lesser operate as the greater? And can there be one operation where there are different substances?"
 
-_I answer that,_ As was said above (Q. 18, A. 1), the aforesaid heretics who placed one will in Christ placed one operation in Christ. Now in order better to understand their erroneous opinion, we must bear in mind that wherever there are several mutually ordained agents, the inferior is moved by the superior, as in man the body is moved by the soul and the lower powers by the reason. And thus the actions and movements of the inferior principle are things operated rather than operations. Now what pertains to the highest principle is properly the operation; thus we say of man that to walk, which belongs to the feet, and to touch, which belongs to the hand, are things operated by the man--one of which is operated by the soul through the feet, the other through the hands. And because it is the same soul that operates in both cases, there is only one indifferent operation, on the part of the thing operating, which is the first moving principle; but difference is found on the part of what is operated. Now, as in a mere man the body is moved by the soul, and the sensitive by the rational appetite, so in the Lord Jesus Christ the human nature is moved and ruled by the Divine. Hence they said that there is one indifferent operation on the part of the Godhead operating, but divers things operated, inasmuch as the Godhead of Christ did one thing by Itself, as to uphold all things by the word of His power--and another thing by His human nature, as to walk in body. Hence the Sixth Council [*Third Council of Constantinople, Act. 10] quotes the words of Severus the heretic, who said: "What things were done and wrought by the one Christ, differ greatly; for some are becoming to God, and some are human, as to walk bodily on the earth is indeed human, but to give hale steps to sickly limbs, wholly unable to walk on the ground, is becoming to God. Yet one, i.e. the Incarnate Word, wrought one and the other--neither was this from one nature, and that from another; nor can we justly affirm that because there are distinct things operated there are therefore two operating natures and forms."
+_I answer that,_ As was said above (Q. 18, A. 1), the aforesaid heretics who placed one will in Christ placed one operation in
+Christ. Now in order better to understand their erroneous opinion, we must bear in mind that wherever there are several mutually ordained agents, the inferior is moved by the superior, as in man the body is moved by the soul and the lower powers by the reason. And thus the actions and movements of the inferior principle are things operated rather than operations. Now what pertains to the highest principle is properly the operation; thus we say of man that to walk, which belongs to the feet, and to touch, which belongs to the hand, are things operated by the man--one of which is operated by the soul through the feet, the other through the hands. And because it is the same soul that operates in both cases, there is only one indifferent operation, on the part of the thing operating, which is the first moving principle; but difference is found on the part of what is operated. Now, as in a mere man the body is moved by the soul, and the sensitive by the rational appetite, so in the Lord Jesus Christ the human nature is moved and ruled by the Divine. Hence they said that there is one indifferent operation on the part of the Godhead operating, but divers things operated, inasmuch as the Godhead of Christ did one thing by Itself, as to uphold all things by the word of His power--and another thing by His human nature, as to walk in body. Hence the Sixth Council [*Third Council of Constantinople, Act. 10] quotes the words of Severus the heretic, who said: "What things were done and wrought by the one Christ, differ greatly; for some are becoming to God, and some are human, as to walk bodily on the earth is indeed human, but to give hale steps to sickly limbs, wholly unable to walk on the ground, is becoming to God. Yet one, i.e. the Incarnate Word, wrought one and the other--neither was this from one nature, and that from another; nor can we justly affirm that because there are distinct things operated there are therefore two operating natures and forms."
 
 But herein they were deceived, for what is moved by another has a twofold action--one which it has from its own form--the other, which it has inasmuch as it is moved by another; thus the operation of an axe of itself is to cleave; but inasmuch as it is moved by the craftsman, its operation is to make benches. Hence the operation which belongs to a thing by its form is proper to it, nor does it belong to the mover, except in so far as he makes use of this kind of thing for his work: thus to heat is the proper operation of fire, but not of a smith, except in so far as he makes use of fire for heating iron. But the operation which belongs to the thing, as moved by another, is not distinct from the operation of the mover; thus to make a bench is not the work of the axe independently of the workman.
 Hence, wheresoever the mover and the moved have different forms or operative faculties, there must the operation of the mover and the proper operation of the moved be distinct; although the moved shares in the operation of the mover, and the mover makes use of the operation of the moved, and, consequently, each acts in communion with the other.
@@ -3457,7 +3547,8 @@ Nevertheless, the Divine Nature makes use of the operation of the human nature, 
 
 But if there were only one operation of the Godhead and manhood in Christ, it would be necessary to say either that the human nature had not its proper form and power (for this could not possibly be said of the Divine), whence it would follow that in Christ there was only the Divine operation; or it would be necessary to say that from the Divine and human power there was made up one power. Now both of these are impossible. For by the first the human nature in Christ is supposed to be imperfect; and by the second a confusion of the natures is supposed. Hence it is with reason that the Sixth Council (Act. 18) condemned this opinion, and decreed as follows: "We confess two natural, indivisible, unconvertible, unconfused, and inseparable operations in the same Lord Jesus Christ our true God"; i.e. the Divine operation and the human operation.
 
-Reply Obj. 1: Dionysius places in Christ a theandric, i.e. a God-manlike or Divino-human, operation not by any confusion of the operations or powers of both natures, but inasmuch as His Divine operation employs the human, and His human operation shares in the power of the Divine. Hence, as he says in a certain epistle (Ad Caium iv), "what is of man He works beyond man; and this is shown by the Virgin conceiving supernaturally and by the unstable waters bearing up the weight of bodily feet." Now it is clear that to be begotten belongs to human nature, and likewise to walk; yet both were in Christ supernaturally. So, too, He wrought Divine things humanly, as when He healed the leper with a touch. Hence in the same epistle he adds: "He performed Divine works not as God does, and human works not as man does, but, God having been made man, by a new operation of God and man."
+Reply Obj. 1: Dionysius places in Christ a theandric, i.e. a
+God-manlike or Divino-human, operation not by any confusion of the operations or powers of both natures, but inasmuch as His Divine operation employs the human, and His human operation shares in the power of the Divine. Hence, as he says in a certain epistle (Ad Caium iv), "what is of man He works beyond man; and this is shown by the Virgin conceiving supernaturally and by the unstable waters bearing up the weight of bodily feet." Now it is clear that to be begotten belongs to human nature, and likewise to walk; yet both were in Christ supernaturally. So, too, He wrought Divine things humanly, as when He healed the leper with a touch. Hence in the same epistle he adds: "He performed Divine works not as God does, and human works not as man does, but, God having been made man, by a new operation of God and man."
 
 Now, that he understood two operations in Christ, one of the Divine and the other of the human nature, is clear from what he says, Div.
 Nom. ii: "Whatever pertains to His human operation the Father and the Holy Ghost no-wise share in, except, as one might say, by their most gracious and merciful will," i.e. inasmuch as the Father and the Holy Ghost in their mercy wished Christ to do and to suffer human things.
@@ -3482,7 +3573,8 @@ Now in Christ's soul there were divers powers and habits; therefore also divers 
 
 Obj. 3: Further, instruments ought to be proportioned to their operations. Now the human body has divers members of different form, and consequently fitted to divers operations. Therefore in Christ there are divers operations in the human nature.
 
-_On the contrary,_ As Damascene says (De Fide Orth. iii, 15), "operation is consequent upon the nature." But in Christ there is only one human nature. Therefore in Christ there is only one human operation.
+_On the contrary,_ As Damascene says (De Fide Orth. iii, 15),
+"operation is consequent upon the nature." But in Christ there is only one human nature. Therefore in Christ there is only one human operation.
 
 _I answer that,_ Since it is by his reason that man is what he is; that operation is called human simply, which proceeds from the reason through the will, which is the rational appetite. Now if there is any operation in man which does not proceed from the reason and the will, it is not simply a human operation, but belongs to man by reason of some part of human nature--sometimes by reason of the nature of elementary bodies, as to be borne downwards--sometimes by reason of the force of the vegetative soul, as to be nourished, and to grow--sometimes by reason of the sensitive part, as to see and hear, to imagine and remember, to desire and to be angry. Now between these operations there is a difference. For the operations of the sensitive soul are to some extent obedient to reason, and consequently they are somewhat rational and human inasmuch as they obey reason, as is clear from the Philosopher (Ethic. i, 13). But the operations that spring from the vegetative soul, or from the nature of elemental bodies, are not subject to reason; consequently they are nowise rational; nor simply human, but only as regards a part of human nature. Now it was said (A. 1) that when a subordinate agent acts by its own form, the operations of the inferior and of the superior agent are distinct; but when the inferior agent acts only as moved by the superior agent, then the operation of the superior and the inferior agent is one.
 
@@ -3549,7 +3641,8 @@ Reply Obj. 3: As the sin of Adam reaches others only by carnal generation, so, t
 
 QUESTION 20
 
-OF CHRIST'S SUBJECTION TO THE FATHER (In Two Articles)
+OF CHRIST'S SUBJECTION TO THE FATHER
+(In Two Articles)
 
 We must now consider such things as belong to Christ in relation to the Father. Some of these things are predicated of Him because of His relation to the Father, e.g. that He was subject to Him, that He prayed to Him, that He ministered, to Him by priesthood. And some are predicated, or may be predicated, of Him because of the Father's relation to Him, e.g. that the Father adopted Him and that He predestined Him.
 
@@ -3568,14 +3661,16 @@ Whether We May Say That Christ Is Subject to the Father?
 
 Objection 1: It would seem that we may not say that Christ was subject to the Father. For everything subject to the Father is a creature, since, as is said in _De Eccles. Dogm._ iv, "in the Trinity there is no dependence or subjection." But we cannot say simply that Christ is a creature, as was stated above (Q. 16, A. 8). Therefore we cannot say simply that Christ is subject to God the Father.
 
-Obj. 2: Further, a thing is said to be subject to God when it is subservient to His dominion. But we cannot attribute subservience to the human nature of Christ; for Damascene says (De Fide Orth. iii, 21): "We must bear in mind that we may not call it" (i.e. Christ's human nature) "a servant; for the words 'subservience' and 'domination' are not names of the nature, but of relations, as the words 'paternity' and 'filiation.'" Hence Christ in His human nature is not subject to God the Father.
+Obj. 2: Further, a thing is said to be subject to God when it is subservient to His dominion. But we cannot attribute subservience to the human nature of Christ; for Damascene says (De Fide Orth. iii, 21): "We must bear in mind that we may not call it" (i.e. Christ's human nature) "a servant; for the words 'subservience' and
+'domination' are not names of the nature, but of relations, as the words 'paternity' and 'filiation.'" Hence Christ in His human nature is not subject to God the Father.
 
 Obj. 3: Further, it is written (1 Cor. 15:28): "And when all things shall be subdued unto Him, then the Son also Himself shall be subject unto Him that put all things under Him." But, as is written (Heb. 2:8): "We see not as yet all things subject to Him." Hence He is not yet subject to the Father, Who has subjected all things to Him.
 
 _On the contrary,_ Our Lord says (John 14:28), "The Father is greater than I"; and Augustine says (De Trin. i, 7): "It is not without reason that the Scripture mentions both, that the Son is equal to the Father and the Father greater than the Son, for the first is said on account of the form of God, and the second on account of the form of a servant, without any confusion." Now the less is subject to the greater. Therefore in the form of a servant Christ is subject to the Father.
 
 _I answer that,_ Whoever has a nature is competent to have what is proper to that nature. Now human nature from its beginning has a threefold subjection to God. The first regards the degree of goodness, inasmuch as the Divine Nature is the very essence of goodness as is clear from Dionysius (Div. Nom. i) while a created nature has a participation of the Divine goodness, being subject, so to say, to the rays of this goodness. Secondly, human nature is subject to God, as regards God's power, inasmuch as human nature, even as every creature, is subject to the operation of the Divine ordinance. Thirdly, human nature is especially subject to God through its proper act, inasmuch as by its own will it obeys His command.
-This triple subjection to God Christ professes of Himself. The first (Matt. 19:17): "Why askest thou Me concerning good? One is good, God." And on this Jerome remarks: "He who had called Him a good master, and had not confessed Him to be God or the Son of God, learns that no man, however holy, is good in comparison with God." And hereby He gave us to understand that He Himself, in His human nature, did not attain to the height of Divine goodness. And because "in such things as are great, but not in bulk, to be great is the same as to be good," as Augustine says (De Trin. vi, 8), for this reason the Father is said to be greater than Christ in His human nature. The second subjection is attributed to Christ, inasmuch as all that befell Christ is believed to have happened by Divine appointment; hence Dionysius says (Coel. Hier. iv) that Christ "is subject to the ordinance of God the Father." And this is the subjection of subservience, whereby "every creature serves God" (Judith 16:17), being subject to His ordinance, according to Wis. 16:24: "The creature serving Thee the Creator." And in this way the Son of God (Phil. 2:7) is said to have taken "the form of a servant." The third subjection He attributes to Himself, saying (John 8:29): "I do always the things that please Him." And this is the subjection to the Father, of obedience unto death. Hence it is written (Phil. 2:8) that he became "obedient" to the Father "unto death."
+This triple subjection to God Christ professes of Himself. The first (Matt. 19:17): "Why askest thou Me concerning good? One is good, God." And on this Jerome remarks: "He who had called Him a good master, and had not confessed Him to be God or the Son of God, learns that no man, however holy, is good in comparison with God." And hereby He gave us to understand that He Himself, in His human nature, did not attain to the height of Divine goodness. And because "in such things as are great, but not in bulk, to be great is the same as to be good," as Augustine says (De Trin. vi, 8), for this reason the Father is said to be greater than Christ in His human nature. The second subjection is attributed to Christ, inasmuch as all that befell Christ is believed to have happened by Divine appointment; hence Dionysius says (Coel. Hier. iv) that Christ "is subject to the ordinance of God the Father." And this is the subjection of subservience, whereby "every creature serves God" (Judith 16:17), being subject to His ordinance, according to Wis. 16:24: "The creature serving Thee the Creator." And in this way the Son of God (Phil. 2:7) is said to have taken "the form of a servant." The third subjection He attributes to Himself, saying (John 8:29): "I do always the things that please Him." And this is the subjection to the
+Father, of obedience unto death. Hence it is written (Phil. 2:8) that he became "obedient" to the Father "unto death."
 
 Reply Obj. 1: As we are not to understand that Christ is a creature simply, but only in His human nature, whether this qualification be added or not, as stated above (Q. 16, A. 8), so also we are to understand that Christ is subject to the Father not simply but in His human nature, even if this qualification be not added; and yet it is better to add this qualification in order to avoid the error of Arius, who held the Son to be less than the Father.
 
@@ -3588,7 +3683,8 @@ SECOND ARTICLE [III, Q. 20, Art. 2]
 Whether Christ Is Subject to Himself?
 
 Objection 1: It would seem that Christ is not subject to Himself. For Cyril says in a synodal letter which the Council of Ephesus (Part I, ch. xxvi) received: "Christ is neither servant nor master of Himself.
-It is foolish, or rather impious, to think or say this." And Damascene says the same (De Fide Orth. iii, 21): "The one Being, Christ, cannot be the servant or master of Himself." Now Christ is said to be the servant of the Father inasmuch as He is subject to Him. Hence Christ is not subject to Himself.
+It is foolish, or rather impious, to think or say this." And
+Damascene says the same (De Fide Orth. iii, 21): "The one Being, Christ, cannot be the servant or master of Himself." Now Christ is said to be the servant of the Father inasmuch as He is subject to Him. Hence Christ is not subject to Himself.
 
 Obj. 2: Further, servant has reference to master. Now nothing has a relation to itself, hence Hilary says (De Trin. vii) that nothing is like or equal to itself. Hence Christ cannot be said to be the servant of Himself, and consequently to be subject to Himself.
 
@@ -3616,7 +3712,8 @@ For Augustine asserts that the Son is less than, or subject to, Himself in His h
 
 QUESTION 21
 
-OF CHRIST'S PRAYER (In Four Articles)
+OF CHRIST'S PRAYER
+(In Four Articles)
 
 We must now consider Christ's prayer; and under this head there are four points of inquiry:
 
@@ -3643,7 +3740,8 @@ Therefore it was not fitting that Christ should pray.
 _On the contrary,_ It is written (Luke 6:12): "And it came to pass in those days, that He went out into a mountain, and He passed the whole night in the prayer of God."
 
 _I answer that,_ As was said in the Second Part (Q. 83, AA. 1, 2), prayer is the unfolding of our will to God, that He may fulfill it.
-If, therefore, there had been but one will in Christ, viz. the Divine, it would nowise belong to Him to pray, since the Divine will of itself is effective of whatever He wishes by it, according to Ps. 134:6: "Whatsoever the Lord pleased, He hath done." But because the Divine and the human wills are distinct in Christ, and the human will of itself is not efficacious enough to do what it wishes, except by Divine power, hence to pray belongs to Christ as man and as having a human will.
+If, therefore, there had been but one will in Christ, viz. the
+Divine, it would nowise belong to Him to pray, since the Divine will of itself is effective of whatever He wishes by it, according to Ps. 134:6: "Whatsoever the Lord pleased, He hath done." But because the Divine and the human wills are distinct in Christ, and the human will of itself is not efficacious enough to do what it wishes, except by Divine power, hence to pray belongs to Christ as man and as having a human will.
 
 Reply Obj. 1: Christ as God and not as man was able to carry out all He wished, since as man He was not omnipotent, as stated above (Q. 13, A. 1). Nevertheless being both God and man, He wished to offer prayers to the Father, not as though He were incompetent, but for our instruction. First, that He might show Himself to be from the Father; hence He says (John 11:42): "Because of the people who stand about I have said it" (i.e. the words of the prayer) "that they may believe that Thou hast sent Me." Hence Hilary says (De Trin. x): "He did not need prayer. It was for us He prayed, lest the Son should be unknown." Secondly, to give us an example of prayer; hence Ambrose says (on Luke 6:12): "Be not deceived, nor think that the Son of God prays as a weakling, in order to beseech what He cannot effect. For the Author of power, the Master of obedience persuades us to the precepts of virtue by His example." Hence Augustine says (Tract. civ in Joan.): "Our Lord in the form of a servant could have prayed in silence, if need be, but He wished to show Himself a suppliant of the Father, in such sort as to bear in mind that He was our Teacher."
 
@@ -3689,7 +3787,8 @@ _On the contrary,_ our Lord Himself said while praying (John 17:1):
 "Glorify Thy Son."
 
 _I answer that,_ Christ prayed for Himself in two ways. First, by expressing the desire of His sensuality, as stated above (A. 2); or also of His simple will, considered as a nature; as when He prayed that the chalice of His Passion might pass from Him (Matt. 26:39).
-Secondly, by expressing the desire of His deliberate will, which is considered as reason; as when He prayed for the glory of His Resurrection (John 17:1). And this is reasonable. For as we have said above (A. 1, ad 1) Christ wished to pray to His Father in order to give us an example of praying; and also to show that His Father is the author both of His eternal procession in the Divine Nature, and of all the good that He possesses in the human nature. Now just as in His human nature He had already received certain gifts from His Father. so there were other gifts which He had not yet received, but which He expected to receive. And therefore, as He gave thanks to the Father for gifts already received in His human nature, by acknowledging Him as the author thereof, as we read (Matt. 26:27;
+Secondly, by expressing the desire of His deliberate will, which is considered as reason; as when He prayed for the glory of His
+Resurrection (John 17:1). And this is reasonable. For as we have said above (A. 1, ad 1) Christ wished to pray to His Father in order to give us an example of praying; and also to show that His Father is the author both of His eternal procession in the Divine Nature, and of all the good that He possesses in the human nature. Now just as in His human nature He had already received certain gifts from His Father. so there were other gifts which He had not yet received, but which He expected to receive. And therefore, as He gave thanks to the Father for gifts already received in His human nature, by acknowledging Him as the author thereof, as we read (Matt. 26:27;
 John 11:41): so also, in recognition of His Father, He besought Him in prayer for those gifts still due to Him in His human nature, such as the glory of His body, and the like. And in this He gave us an example, that we should give thanks for benefits received, and ask in prayer for those we have not as yet.
 
 Reply Obj. 1: Hilary is speaking of vocal prayer, which was not necessary to Him for His own sake, but only for ours. Whence he says pointedly that "His word of beseeching did not benefit Himself." For if "the Lord hears the desire of the poor," as is said in the Ps. 9:38, much more the mere will of Christ has the force of a prayer with the Father: wherefore He said (John 11:42): "I know that Thou hearest Me always, but because of the people who stand about have I said it, that they may believe that Thou hast sent Me."
@@ -3742,7 +3841,8 @@ Reply Obj. 4: When He says: "I shall cry and Thou wilt not hear," we must take t
 
 QUESTION 22
 
-OF THE PRIESTHOOD OF CHRIST (In Six Articles)
+OF THE PRIESTHOOD OF CHRIST
+(In Six Articles)
 
 We have now to consider the Priesthood of Christ; and under this head there are six points of inquiry:
 
@@ -3804,7 +3904,8 @@ For, in the first place, our sins were blotted out, according to Rom. 4:25: "Who
 
 Reply Obj. 1: Christ did not slay Himself, but of His own free-will He exposed Himself to death, according to Isa. 53:7: "He was offered because it was His own will." Thus He is said to have offered Himself.
 
-Reply Obj. 2: The slaying of the Man Christ may be referred to a twofold will. First, to the will of those who slew Him: and in this respect He was not a victim: for the slayers of Christ are not accounted as offering a sacrifice to God, but as guilty of a great crime: a similitude of which was borne by the wicked sacrifices of the Gentiles, in which they offered up men to idols. Secondly, the slaying of Christ may be considered in reference to the will of the Sufferer, Who freely offered Himself to suffering. In this respect He is a victim, and in this He differs from the sacrifices of the Gentiles.
+Reply Obj. 2: The slaying of the Man Christ may be referred to a twofold will. First, to the will of those who slew Him: and in this respect He was not a victim: for the slayers of Christ are not accounted as offering a sacrifice to God, but as guilty of a great crime: a similitude of which was borne by the wicked sacrifices of the Gentiles, in which they offered up men to idols. Secondly, the slaying of Christ may be considered in reference to the will of the Sufferer, Who freely offered Himself to suffering. In this respect He is a victim, and in this He differs from the sacrifices of the
+Gentiles.
 
 (The reply to the third objection is wanting in the original manuscripts, but it may be gathered from the above.--Ed.)
 
@@ -3823,13 +3924,15 @@ Obj. 2: Further, the Apostle says (Heb. 10:1-3) that the victims of the Old Test
 
 Obj. 3: Further, in the sin-offerings of the Old Law, a he-goat was mostly offered for the sin of a prince, a she-goat for the sin of some private individual, a calf for the sin of a priest, as we gather from Lev. 4:3, 23, 28. But Christ is compared to none of these, but to the lamb, according to Jer. 11:19: "I was as a meek lamb, that is carried to be a victim." Therefore it seems that His priesthood does not expiate sins.
 
-_On the contrary,_ The Apostle says (Heb. 9:14): "The blood of Christ, Who by the Holy Ghost offered Himself unspotted unto God, shall cleanse our conscience from dead works, to serve the living God." But dead works denote sins. Therefore the priesthood of Christ has the power to cleanse from sins.
+_On the contrary,_ The Apostle says (Heb. 9:14): "The blood of
+Christ, Who by the Holy Ghost offered Himself unspotted unto God, shall cleanse our conscience from dead works, to serve the living God." But dead works denote sins. Therefore the priesthood of Christ has the power to cleanse from sins.
 
 _I answer that,_ Two things are required for the perfect cleansing from sins, corresponding to the two things comprised in sin--namely, the stain of sin and the debt of punishment. The stain of sin is, indeed, blotted out by grace, by which the sinner's heart is turned to God: whereas the debt of punishment is entirely removed by the satisfaction that man offers to God. Now the priesthood of Christ produces both these effects. For by its virtue grace is given to us, by which our hearts are turned to God, according to Rom. 3:24, 25:
 "Being justified freely by His grace, through the redemption that is in Christ Jesus, Whom God hath proposed to be a propitiation, through faith in His blood." Moreover, He satisfied for us fully, inasmuch as "He hath borne our infirmities and carried our sorrows" (Isa. 53:4).
 Wherefore it is clear that the priesthood of Christ has full power to expiate sins.
 
-Reply Obj. 1: Although Christ was a priest, not as God, but as man, yet one and the same was both priest and God. Wherefore in the Council of Ephesus [*Part III, ch. i, anath. 10] we read: "If anyone say that the very Word of God did not become our High-Priest and Apostle, when He became flesh and a man like us, but altogether another one, the man born of a woman, let him be anathema." Hence in so far as His human nature operated by virtue of the Divine, that sacrifice was most efficacious for the blotting out of sins. For this reason Augustine says (De Trin. iv, 14): "So that, since four things are to be observed in every sacrifice--to whom it is offered, by whom it is offered, what is offered, for whom it is offered; the same one true Mediator reconciling us to God by the sacrifice of peace, was one with Him to Whom it was offered, united in Himself those for whom He offered it, at the same time offered it Himself, and was Himself that which He offered."
+Reply Obj. 1: Although Christ was a priest, not as God, but as man, yet one and the same was both priest and God. Wherefore in the
+Council of Ephesus [*Part III, ch. i, anath. 10] we read: "If anyone say that the very Word of God did not become our High-Priest and Apostle, when He became flesh and a man like us, but altogether another one, the man born of a woman, let him be anathema." Hence in so far as His human nature operated by virtue of the Divine, that sacrifice was most efficacious for the blotting out of sins. For this reason Augustine says (De Trin. iv, 14): "So that, since four things are to be observed in every sacrifice--to whom it is offered, by whom it is offered, what is offered, for whom it is offered; the same one true Mediator reconciling us to God by the sacrifice of peace, was one with Him to Whom it was offered, united in Himself those for whom He offered it, at the same time offered it Himself, and was Himself that which He offered."
 
 Reply Obj. 2: Sins are commemorated in the New Law, not on account of the inefficacy of the priesthood of Christ, as though sins were not sufficiently expiated by Him: but in regard to those who either are not willing to be participators in His sacrifice, such as unbelievers, for whose sins we pray that they be converted; or who, after taking part in this sacrifice, fall away from it by whatsoever kind of sin. The Sacrifice which is offered every day in the Church is not distinct from that which Christ Himself offered, but is a commemoration thereof. Wherefore Augustine says (De Civ. De. x, 20):
 "Christ Himself both is the priest who offers it and the victim: the sacred token of which He wished to be the daily Sacrifice of the Church."
@@ -3880,11 +3983,13 @@ Reply Obj. 2: Although Christ's passion and death are not to be repeated, yet th
 
 Wherefore the reply to the third objection is clear.
 
-As to the unity of this sacrifice, it was foreshadowed in the Law in that, once a year, the high-priest of the Law entered into the Holies, with a solemn oblation of blood, as set down, Lev. 16:11. But the figure fell short of the reality in this, that the victim had not an everlasting virtue, for which reason those sacrifices were renewed every year. _______________________
+As to the unity of this sacrifice, it was foreshadowed in the Law in that, once a year, the high-priest of the Law entered into the
+Holies, with a solemn oblation of blood, as set down, Lev. 16:11. But the figure fell short of the reality in this, that the victim had not an everlasting virtue, for which reason those sacrifices were renewed every year. _______________________
 
 SIXTH ARTICLE [III, Q. 22, Art. 6]
 
-Whether the Priesthood of Christ Was According to the Order of Melchisedech?
+Whether the Priesthood of Christ Was According to the Order of
+Melchisedech?
 
 Objection 1: It would seem that Christ's priesthood was not according to the order of Melchisedech. For Christ is the fountain-head of the entire priesthood, as being the principal priest. Now that which is principal is not secondary in regard to others, but others are secondary in its regard. Therefore Christ should not be called a priest according to the order of Melchisedech.
 
@@ -3896,18 +4001,22 @@ _On the contrary,_ It is written (Ps. 109:4): "Thou art a priest for ever accord
 
 _I answer that,_ As stated above (A. 4, ad 3) the priesthood of the Law was a figure of the priesthood of Christ, not as adequately representing the reality, but as falling far short thereof: both because the priesthood of the Law did not wash away sins, and because it was not eternal, as the priesthood of Christ. Now the excellence
 of   Christ's over the Levitical priesthood was foreshadowed in the
-priesthood of Melchisedech, who received tithes from Abraham, in whose loins the priesthood of the Law was tithed. Consequently the priesthood of Christ is said to be "according to the order of Melchisedech," on account of the excellence of the true priesthood over the figural priesthood of the Law.
+priesthood of Melchisedech, who received tithes from Abraham, in whose loins the priesthood of the Law was tithed. Consequently the priesthood of Christ is said to be "according to the order of
+Melchisedech," on account of the excellence of the true priesthood over the figural priesthood of the Law.
 
-Reply Obj. 1: Christ is said to be according to the order of Melchisedech not as though the latter were a more excellent priest, but because he foreshadowed the excellence of Christ's over the Levitical priesthood.
+Reply Obj. 1: Christ is said to be according to the order of
+Melchisedech not as though the latter were a more excellent priest, but because he foreshadowed the excellence of Christ's over the Levitical priesthood.
 
 Reply Obj. 2: Two things may be considered in Christ's priesthood: namely, the offering made by Christ, and (our) partaking thereof. As to the actual offering, the priesthood of Christ was more distinctly foreshadowed by the priesthood of the Law, by reason of the shedding of blood, than by the priesthood of Melchisedech in which there was no blood-shedding. But if we consider the participation of this sacrifice and the effect thereof, wherein the excellence of Christ's priesthood over the priesthood of the Law principally consists, then the former was more distinctly foreshadowed by the priesthood of Melchisedech, who offered bread and wine, signifying, as Augustine says (Tract. xxvi in Joan.) ecclesiastical unity, which is established by our taking part in the sacrifice of Christ [*Cf. Q. 79, A. 1]. Wherefore also in the New Law the true sacrifice of Christ is presented to the faithful under the form of bread and wine.
 
-Reply Obj. 3: Melchisedech is described as "without father, without mother, without genealogy," and as "having neither beginning of days nor ending of life," not as though he had not these things, but because these details in his regard are not supplied by Holy Scripture. And this it is that, as the Apostle says in the same passage, he is "likened unto the Son of God," Who had no earthly father, no heavenly mother, and no genealogy, according to Isa. 53:8:
+Reply Obj. 3: Melchisedech is described as "without father, without mother, without genealogy," and as "having neither beginning of days nor ending of life," not as though he had not these things, but because these details in his regard are not supplied by Holy
+Scripture. And this it is that, as the Apostle says in the same passage, he is "likened unto the Son of God," Who had no earthly father, no heavenly mother, and no genealogy, according to Isa. 53:8:
 "Who shall declare His generation?" and Who in His Godhead has neither beginning nor end of days. _______________________
 
 QUESTION 23
 
-OF ADOPTION AS BEFITTING TO CHRIST (In Four Articles)
+OF ADOPTION AS BEFITTING TO CHRIST
+(In Four Articles)
 
 We must now come to consider whether adoption befits Christ: and under this head there are four points of inquiry:
 
@@ -3949,9 +4058,11 @@ Whether It Is Fitting That the Whole Trinity Should Adopt?
 
 Objection 1: It would seem unfitting that the whole Trinity should adopt. For adoption is said of God in likeness to human custom. But among men those only adopt who can beget: and in God this can be applied only to the Father. Therefore in God the Father alone can adopt.
 
-Obj. 2: Further, by adoption men become the brethren of Christ, according to Rom. 8:29: "That He might be the first-born among many brethren." Now brethren are the sons of the same father; wherefore our Lord says (John 20:17): "I ascend to My Father and to your Father." Therefore Christ's Father alone has adopted sons.
+Obj. 2: Further, by adoption men become the brethren of Christ, according to Rom. 8:29: "That He might be the first-born among many brethren." Now brethren are the sons of the same father; wherefore our Lord says (John 20:17): "I ascend to My Father and to your
+Father." Therefore Christ's Father alone has adopted sons.
 
-Obj. 3: Further, it is written (Gal. 4:4, 5, 6): "God sent His Son . . . that we might receive the adoption of sons. And because you are sons of God, God hath sent the Spirit of His Son into your hearts, crying: 'Abba' (Father)." Therefore it belongs to Him to adopt, Who has the Son and the Holy Ghost. But this belongs to the Father alone. Therefore it befits the Father alone to adopt.
+Obj. 3: Further, it is written (Gal. 4:4, 5, 6): "God sent His
+Son . . . that we might receive the adoption of sons. And because you are sons of God, God hath sent the Spirit of His Son into your hearts, crying: 'Abba' (Father)." Therefore it belongs to Him to adopt, Who has the Son and the Holy Ghost. But this belongs to the Father alone. Therefore it befits the Father alone to adopt.
 
 _On the contrary,_ It belongs to Him to adopt us as sons, Whom we can call Father; whence it is written (Rom. 8:15): "You have received the spirit of adoption of sons, whereby we cry: 'Abba' (Father)." But when we say to God, "Our Father," we address the whole Trinity: as is the case with the other names which are said of God in respect of creatures, as stated in the First Part (Q. 33, A. 3, Obj. 1; cf. Q. 45, A. 6). Therefore to adopt is befitting to the whole Trinity.
 
@@ -3970,7 +4081,8 @@ Whether It Is Proper to the Rational Nature to Be Adopted?
 Objection 1: It would seem that it is not proper to the rational nature to be adopted. For God is not said to be the Father of the rational creature, save by adoption. But God is called the Father even of the irrational creature, according to Job 38:28: "Who is father of the rain? Or who begot the drops of dew?" Therefore it is not proper to the rational creature to be adopted.
 
 Obj. 2: Further, by reason of adoption some are called sons of God.
-But to be sons of God seems to be properly attributed by the Scriptures to the angels; according to Job 1:6: "On a certain day when the sons of God came to stand before the Lord." Therefore it is not proper to the rational creature to be adopted.
+But to be sons of God seems to be properly attributed by the
+Scriptures to the angels; according to Job 1:6: "On a certain day when the sons of God came to stand before the Lord." Therefore it is not proper to the rational creature to be adopted.
 
 Obj. 3: Further, whatever is proper to a nature, belongs to all that have that nature: just as risibility belongs to all men. But to be adopted does not belong to every rational nature. Therefore it is not proper to human nature.
 
@@ -4009,7 +4121,8 @@ Reply Obj. 3: To be a creature, as also to be subservient or subject to God, reg
 
 QUESTION 24
 
-OF THE PREDESTINATION OF CHRIST (In Four Articles)
+OF THE PREDESTINATION OF CHRIST
+(In Four Articles)
 
 We shall now consider the predestination of Christ. Under this head there are four points of inquiry:
 
@@ -4052,7 +4165,8 @@ Reply Obj. 3: Origen commenting on Rom. 1:4 says that the true reading of this p
 
 It is therefore better to say that the antecedence implied in the participle "predestinated" is to be referred to the Person not in Himself, but by reason of the human nature: since, although that Person was the Son of God from eternity, it was not always true that one subsisting in human nature was the Son of God. Hence Augustine says (De Praedest. Sanct. xv): "Jesus was predestinated, so that He Who according to the flesh was to be the son of David, should be nevertheless Son of God in power."
 
-Moreover, it must be observed that, although the participle "predestinated," just as this participle "made," implies antecedence, yet there is a difference. For "to be made" belongs to the thing in itself: whereas "to be predestinated" belongs to someone as being in the apprehension of one who pre-ordains. Now that which is the subject of a form or nature in reality, can be apprehended either as under that form or absolutely. And since it cannot be said absolutely of the Person of Christ that He began to be the Son of God, yet this is becoming to Him as understood or apprehended to exist in human nature, because at one time it began to be true that one existing in human nature was the Son of God; therefore this proposition--"Christ was predestinated the Son of God"--is truer than this--"Christ was made the Son of God." _______________________
+Moreover, it must be observed that, although the participle
+"predestinated," just as this participle "made," implies antecedence, yet there is a difference. For "to be made" belongs to the thing in itself: whereas "to be predestinated" belongs to someone as being in the apprehension of one who pre-ordains. Now that which is the subject of a form or nature in reality, can be apprehended either as under that form or absolutely. And since it cannot be said absolutely of the Person of Christ that He began to be the Son of God, yet this is becoming to Him as understood or apprehended to exist in human nature, because at one time it began to be true that one existing in human nature was the Son of God; therefore this proposition--"Christ was predestinated the Son of God"--is truer than this--"Christ was made the Son of God." _______________________
 
 SECOND ARTICLE [III, Q. 24, Art. 2]
 
@@ -4090,7 +4204,8 @@ But there was no need for God to be led from something else to knowledge of our 
 
 Obj. 3: Further, the exemplar is conformed to the exemplate. But Christ's predestination seems to be of a different nature from ours: because we are predestinated to the sonship of adoption, whereas Christ was predestinated "Son of God in power," as is written (Rom. 1:4). Therefore His predestination is not the exemplar of ours.
 
-_On the contrary,_ Augustine says (De Praedest. Sanct. xv): "The Saviour Himself, the Mediator of God and men, the Man Christ Jesus is the most splendid light of predestination and grace." Now He is called the light of predestination and grace, inasmuch as our predestination is made manifest by His predestination and grace; and this seems to pertain to the nature of an exemplar. Therefore Christ's predestination is the exemplar of ours.
+_On the contrary,_ Augustine says (De Praedest. Sanct. xv): "The Saviour Himself, the Mediator of God and men, the Man Christ Jesus is the most splendid light of predestination and grace." Now He is called the light of predestination and grace, inasmuch as our predestination is made manifest by His predestination and grace; and this seems to pertain to the nature of an exemplar. Therefore
+Christ's predestination is the exemplar of ours.
 
 _I answer that,_ Predestination may be considered in two ways. First, on the part of the act of predestination: and thus Christ's predestination cannot be said to be the exemplar of ours: for in the same way and by the same eternal act God predestinated us and Christ.
 
@@ -4122,7 +4237,8 @@ Reply Obj. 3: If Christ were not to have been incarnate, God would have decreed 
 
 QUESTION 25
 
-OF THE ADORATION OF CHRIST (In Six Articles)
+OF THE ADORATION OF CHRIST
+(In Six Articles)
 
 We have now to consider things pertaining to Christ in reference to us; and first, the adoration of Christ, by which we adore Him; secondly, we must consider how He is our Mediator with God.
 
@@ -4186,7 +4302,8 @@ _On the contrary,_ Damascene says (De Fide Orth. iv, 3): "On account of the inca
 "He who adores the body of Christ, regards not the earth, but rather Him whose foot-stool it is, in Whose honor he adores the foot-stool."
 But the incarnate Word is adored with the adoration of _latria._ Therefore also His body or His humanity.
 
-_I answer that,_ As stated above (A. 1) adoration is due to the subsisting hypostasis: yet the reason for honoring may be something non-subsistent, on account of which the person, in whom it is, is honored. And so the adoration of Christ's humanity may be understood in two ways. First, so that the humanity is the thing adored: and thus to adore the flesh of Christ is nothing else than to adore the incarnate Word of God: just as to adore a King's robe is nothing else than to adore a robed King. And in this sense the adoration of Christ's humanity is the adoration of _latria._ Secondly, the adoration of Christ's humanity may be taken as given by reason of its being perfected with every gift of grace. And so in this sense the adoration of Christ's humanity is the adoration not of _latria_ but of _dulia._ So that one and the same Person of Christ is adored with _latria_ on account of His Divinity, and with _dulia_ on account of His perfect humanity.
+_I answer that,_ As stated above (A. 1) adoration is due to the subsisting hypostasis: yet the reason for honoring may be something non-subsistent, on account of which the person, in whom it is, is honored. And so the adoration of Christ's humanity may be understood in two ways. First, so that the humanity is the thing adored: and thus to adore the flesh of Christ is nothing else than to adore the incarnate Word of God: just as to adore a King's robe is nothing else than to adore a robed King. And in this sense the adoration of
+Christ's humanity is the adoration of _latria._ Secondly, the adoration of Christ's humanity may be taken as given by reason of its being perfected with every gift of grace. And so in this sense the adoration of Christ's humanity is the adoration not of _latria_ but of _dulia._ So that one and the same Person of Christ is adored with _latria_ on account of His Divinity, and with _dulia_ on account of His perfect humanity.
 
 Nor is this unfitting. For the honor of _latria_ is due to God the Father Himself on account of His Godhead; and the honor of _dulia_ on account of the dominion by which He rules over creatures. Wherefore on Ps. 7:1, "O Lord my God, in Thee have I hoped," a gloss says:
 "Lord of all by power, to Whom _dulia_ is due: God of all by creation, to Whom _latria_ is due."
@@ -4245,13 +4362,15 @@ Therefore Christ's cross should be worshiped with the adoration of _latria._
 
 _I answer that,_ As stated above (A. 3), honor or reverence is due to a rational creature only; while to an insensible creature, no honor or reverence is due save by reason of a rational nature. And this in two ways. First, inasmuch as it represents a rational nature: secondly, inasmuch as it is united to it in any way whatsoever. In the first way men are wont to venerate the king's image; in the second way, his robe. And both are venerated by men with the same veneration as they show to the king.
 
-If, therefore, we speak of the cross itself on which Christ was crucified, it is to be venerated by us in both ways--namely, in one way in so far as it represents to us the figure of Christ extended thereon; in the other way, from its contact with the limbs of Christ, and from its being saturated with His blood. Wherefore in each way it is worshiped with the same adoration as Christ, viz. the adoration of _latria._ And for this reason also we speak to the cross and pray to it, as to the Crucified Himself. But if we speak of the effigy of Christ's cross in any other material whatever--for instance, in stone or wood, silver or gold--thus we venerate the cross merely as Christ's image, which we worship with the adoration of _latria,_ as stated above (A. 3).
+If, therefore, we speak of the cross itself on which Christ was crucified, it is to be venerated by us in both ways--namely, in one way in so far as it represents to us the figure of Christ extended thereon; in the other way, from its contact with the limbs of Christ, and from its being saturated with His blood. Wherefore in each way it is worshiped with the same adoration as Christ, viz. the adoration of _latria._ And for this reason also we speak to the cross and pray to it, as to the Crucified Himself. But if we speak of the effigy of Christ's cross in any other material whatever--for instance, in stone or wood, silver or gold--thus we venerate the cross merely as
+Christ's image, which we worship with the adoration of _latria,_ as stated above (A. 3).
 
 Reply Obj. 1: If in Christ's cross we consider the point of view and intention of those who did not believe in Him, it will appear as His shame: but if we consider its effect, which is our salvation, it will appear as endowed with Divine power, by which it triumphed over the enemy, according to Col. 2:14, 15: "He hath taken the same out of the way, fastening it to the cross, and despoiling the principalities and powers, He hath exposed them confidently, in open show, triumphing over them in Himself." Wherefore the Apostle says (1 Cor. 1:18): "The Word of the cross to them indeed that perish is foolishness; but to them that are saved--that is, to us--it is the power of God."
 
 Reply Obj. 2: Although Christ's cross was not united to the Word of God in Person, yet it was united to Him in some other way, viz. by representation and contact. And for this sole reason reverence is shown to it.
 
-Reply Obj. 3: By reason of the contact of Christ's limbs we worship not only the cross, but all that belongs to Christ. Wherefore Damascene says (De Fide Orth. iv, 11): "The precious wood, as having been sanctified by the contact of His holy body and blood, should be meetly worshiped; as also His nails, His lance, and His sacred dwelling-places, such as the manger, the cave and so forth." Yet these very things do not represent Christ's image as the cross does, which is called "the Sign of the Son of Man" that "will appear in heaven," as it is written (Matt. 24:30). Wherefore the angel said to the women (Mk. 16:6): "You seek Jesus of Nazareth, Who was crucified": he said not "pierced," but "crucified." For this reason we worship the image of Christ's cross in any material, but not the image of the nails or of any such thing. _______________________
+Reply Obj. 3: By reason of the contact of Christ's limbs we worship not only the cross, but all that belongs to Christ. Wherefore
+Damascene says (De Fide Orth. iv, 11): "The precious wood, as having been sanctified by the contact of His holy body and blood, should be meetly worshiped; as also His nails, His lance, and His sacred dwelling-places, such as the manger, the cave and so forth." Yet these very things do not represent Christ's image as the cross does, which is called "the Sign of the Son of Man" that "will appear in heaven," as it is written (Matt. 24:30). Wherefore the angel said to the women (Mk. 16:6): "You seek Jesus of Nazareth, Who was crucified": he said not "pierced," but "crucified." For this reason we worship the image of Christ's cross in any material, but not the image of the nails or of any such thing. _______________________
 
 FIFTH ARTICLE [III, Q. 25, Art. 5]
 
@@ -4270,7 +4389,8 @@ _I answer that,_ Since _latria_ is due to God alone, it is not due to a creature
 
 Reply Obj. 1: The honor due to the king's mother is not equal to the honor which is due to the king: but is somewhat like it, by reason of a certain excellence on her part. This is what is meant by the authorities quoted.
 
-Reply Obj. 2: The honor given to the Mother reflects on her Son, because the Mother is to be honored for her Son's sake. But not in the same way as honor given to an image reflects on its exemplar: because the image itself, considered as a thing, is not to be venerated in any way at all.
+Reply Obj. 2: The honor given to the Mother reflects on her
+Son, because the Mother is to be honored for her Son's sake. But not in the same way as honor given to an image reflects on its exemplar: because the image itself, considered as a thing, is not to be venerated in any way at all.
 
 Reply Obj. 3: The cross, considered in itself, is not an object of veneration, as stated above (AA. 4, 5). But the Blessed Virgin is in herself an object of veneration. Hence there is no comparison. _______________________
 
@@ -4286,9 +4406,11 @@ Obj. 2: Further, it seems absurd to venerate what is insensible. But the relics 
 Obj. 3: Further, a dead body is not of the same species as a living body: consequently it does not seem to be identical with it.
 Therefore, after a saint's death, it seems that his body should not be worshiped.
 
-_On the contrary,_ It is written (De Eccles. Dogm. xl): "We believe that the bodies of the saints, above all the relics of the blessed martyrs, as being the members of Christ, should be worshiped in all sincerity": and further on: "If anyone holds a contrary opinion, he is not accounted a Christian, but a follower of Eunomius and Vigilantius."
+_On the contrary,_ It is written (De Eccles. Dogm. xl): "We believe that the bodies of the saints, above all the relics of the blessed martyrs, as being the members of Christ, should be worshiped in all sincerity": and further on: "If anyone holds a contrary opinion, he is not accounted a Christian, but a follower of Eunomius and
+Vigilantius."
 
-_I answer that,_ As Augustine says (De Civ. Dei i, 13): "If a father's coat or ring, or anything else of that kind, is so much more cherished by his children, as love for one's parents is greater, in no way are the bodies themselves to be despised, which are much more intimately and closely united to us than any garment; for they belong to man's very nature." It is clear from this that he who has a certain affection for anyone, venerates whatever of his is left after his death, not only his body and the parts thereof, but even external things, such as his clothes, and such like. Now it is manifest that we should show honor to the saints of God, as being members of Christ, the children and friends of God, and our intercessors.
+_I answer that,_ As Augustine says (De Civ. Dei i, 13): "If a father's coat or ring, or anything else of that kind, is so much more cherished by his children, as love for one's parents is greater, in no way are the bodies themselves to be despised, which are much more intimately and closely united to us than any garment; for they belong to man's very nature." It is clear from this that he who has a certain affection for anyone, venerates whatever of his is left after his death, not only his body and the parts thereof, but even external things, such as his clothes, and such like. Now it is manifest that we should show honor to the saints of God, as being members of
+Christ, the children and friends of God, and our intercessors.
 Wherefore in memory of them we ought to honor any relics of theirs in a fitting manner: principally their bodies, which were temples, and organs of the Holy Ghost dwelling and operating in them, and are destined to be likened to the body of Christ by the glory of the Resurrection. Hence God Himself fittingly honors such relics by working miracles at their presence.
 
 Reply Obj. 1: This was the argument of Vigilantius, whose words are quoted by Jerome in the book he wrote against him (ch. ii) as follows: "We see something like a pagan rite introduced under pretext of religion; they worship with kisses I know not what tiny heap of dust in a mean vase surrounded with precious linen." To him Jerome replies (Ep. ad Ripar. cix): "We do not adore, I will not say the relics of the martyrs, but either the sun or the moon or even the angels"--that is to say, with the worship of _latria._ "But we honor the martyrs' relics, so that thereby we give honor to Him Whose martyrs [*The original meaning of the word 'martyr,' i.e. the Greek _martys_ is 'a witness'] they are: we honor the servants, that the honor shown to them may reflect on their Master." Consequently, by honoring the martyrs' relics we do not fall into the error of the Gentiles, who gave the worship of _latria_ to dead men.
@@ -4299,7 +4421,8 @@ Reply Obj. 3: The dead body of a saint is not identical with that which the sain
 
 QUESTION 26
 
-OF CHRIST AS CALLED THE MEDIATOR OF GOD AND MAN (In Two Articles)
+OF CHRIST AS CALLED THE MEDIATOR OF GOD AND MAN
+(In Two Articles)
 
 We have now to consider how Christ is called the Mediator of God and man, and under this head there are two points of inquiry:
 
@@ -4330,7 +4453,9 @@ Reply Obj. 2: The good angels, as Augustine says (De Civ. Dei ix, 13), cannot ri
 
 But Christ had beatitude in common with God, mortality in common with men. Hence "for this purpose did He intervene, that having fulfilled the span of His mortality, He might from dead men make immortal--which He showed in Himself by rising again; and that He might confer beatitude on those who were deprived of it--for which reason He never forsook us." Wherefore He is "the good Mediator, Who reconciles enemies" (De Civ. Dei xv).
 
-Reply Obj. 3: Since the Holy Ghost is in everything equal to God, He cannot be said to be between, or a Mediator of, God and men: but Christ alone, Who, though equal to the Father in His Godhead, yet is less than the Father in His human nature, as stated above (Q. 20, A. 1). Hence on Gal. 3:20, "Christ is a Mediator [Vulg.: 'Now a mediator is not of one, but God is one']," the gloss says: "Not the Father nor the Holy Ghost." The Holy Ghost, however, is said "to ask for us," because He makes us ask. _______________________
+Reply Obj. 3: Since the Holy Ghost is in everything equal to
+God, He cannot be said to be between, or a Mediator of, God and men: but Christ alone, Who, though equal to the Father in His Godhead, yet is less than the Father in His human nature, as stated above
+(Q. 20, A. 1). Hence on Gal. 3:20, "Christ is a Mediator [Vulg.: 'Now a mediator is not of one, but God is one']," the gloss says: "Not the Father nor the Holy Ghost." The Holy Ghost, however, is said "to ask for us," because He makes us ask. _______________________
 
 SECOND ARTICLE [III, Q. 26, Art. 2]
 
@@ -4413,14 +4538,16 @@ Why, then, does St. Thomas say that because the Blessed Virgin was not sanctifie
 
 Such a conclusion would hold if it were a question of the order of Nature: "a thing must be before it is such (_prius est esse quam esse tale_)"; and therefore the soul must be, before it is sanctified. But if St. Thomas held for a posteriority of time, no matter how short, we ask how it was that he did not perceive the fallacy of the argument, since it might be neither before nor after, but in the very instant of, animation.
 
-The question is answered thus: St. Thomas as a Doctor of the Church and in matters which were not then _de fide,_ is a witness to the expression of the faith of his time. Hence his line of argument coincides with, because it follows, that of St. Bernard, Peter Lombard, Alexander of Hales, Albert the Great, St. Bonaventure. It was not likely that St. Thomas would differ from the great masters of his time, who failed to understand that the grace of redemption might at the same time be one of preservation and prevention. Nor is it likely that St. Thomas had any reliable information about the movement* in progress at that time towards a belief in the Immaculate Conception.
+The question is answered thus: St. Thomas as a Doctor of the Church and in matters which were not then _de fide,_ is a witness to the expression of the faith of his time. Hence his line of argument coincides with, because it follows, that of St. Bernard, Peter
+Lombard, Alexander of Hales, Albert the Great, St. Bonaventure. It was not likely that St. Thomas would differ from the great masters of his time, who failed to understand that the grace of redemption might at the same time be one of preservation and prevention. Nor is it likely that St. Thomas had any reliable information about the movement* in progress at that time towards a belief in the Immaculate Conception.
 [*Principally in England, where, owing to the influence of St. Anselm (1109), the doctrine was maintained by Eadmer (1137). Nicolas of St.
 Albans (1175), Osbert of Clare (1170), Robert Grosseteste, Bishop of Lincoln (1253), William of Ware (1300), who was the master of Duns Scotus (1308)]. No doubt he knew something of it, but the names of its promoters would have weighed little with him as against those of Bernard, Albert, Peter, Alexander, and Bonaventure. And it must not be forgotten that among those who upheld the doctrine of the Immaculate Conception, not a few ascribed the privilege as being absolute and not one of preservation and Redemption. Hence it is that St. Thomas insists on two things: (1) that the Mother of God was redeemed, and (2) that the grace of her sanctification was a grace of preservation.
 And, be it remarked in conclusion, these two points, so much insisted on by St. Thomas, are at the very basis of the Catholic doctrine of the Immaculate Conception. _______________________
 
 QUESTION 27
 
-OF THE SANCTIFICATION OF THE BLESSED VIRGIN (In Six Articles)
+OF THE SANCTIFICATION OF THE BLESSED VIRGIN
+(In Six Articles)
 
 After the foregoing treatise of the union of God and man and the consequences thereof, it remains for us to consider what things the Incarnate Son of God did or suffered in the human nature united to Him. This consideration will be fourfold. For we shall consider:
 (1) Those things that relate to His coming into the world; (2) Those things that relate to the course of His life in this world; (3) His departure from this world; (4) Those things that concern His exaltation after this life.
@@ -4540,7 +4667,8 @@ Reply Obj. 3: The Holy Ghost effected a twofold purification in the Blessed Virg
 
 FOURTH ARTICLE [III, Q. 27, Art. 4]
 
-Whether by Being Sanctified in the Womb the Blessed Virgin Was Preserved from All Actual Sin?
+Whether by Being Sanctified in the Womb the Blessed Virgin Was
+Preserved from All Actual Sin?
 
 Objection 1: It would seem that by being sanctified in the womb the Blessed Virgin was not preserved from all actual sin. For, as we have already stated (A. 3), after her first sanctification the fomes remained in the Virgin. Now the motion of the fomes, even if it precede the act of the reason, is a venial sin, albeit extremely slight, as Augustine says in his work De Trinitate [*Cf. Sent. ii, D, 24]. Therefore there was some venial sin in the Blessed Virgin.
 
@@ -4562,13 +4690,15 @@ Reply Obj. 1: After her sanctification the fomes remained in the Blessed Virgin,
 
 Reply Obj. 2: Origen (Hom. xvii in Luc.) and certain other doctors expound these words of Simeon as referring to the sorrow which she suffered at the time of our Lord's Passion. Ambrose (in Luc. 2:35) says that the sword signifies "Mary's prudence which took note of the heavenly mystery. For the word of God is living and effectual, and more piercing than any two-edged sword" (Heb. 4:12).
 
-Others again take the sword to signify doubt. But this is to be understood of the doubt, not of unbelief, but of wonder and discussion. Thus Basil says (Ep. ad Optim.) that "the Blessed Virgin while standing by the cross, and observing every detail, after the message of Gabriel, and the ineffable knowledge of the Divine Conception, after that wondrous manifestation of miracles, was troubled in mind": that is to say, on the one side seeing Him suffer such humiliation, and on the other considering His marvelous works.
+Others again take the sword to signify doubt. But this is to be understood of the doubt, not of unbelief, but of wonder and discussion. Thus Basil says (Ep. ad Optim.) that "the Blessed Virgin while standing by the cross, and observing every detail, after the message of Gabriel, and the ineffable knowledge of the Divine
+Conception, after that wondrous manifestation of miracles, was troubled in mind": that is to say, on the one side seeing Him suffer such humiliation, and on the other considering His marvelous works.
 
 Reply Obj. 3: In those words Chrysostom goes too far. They may, however, be explained as meaning that our Lord corrected in her, not the inordinate motion of vain glory in regard to herself, but that which might be in the thoughts of others. _______________________
 
 FIFTH ARTICLE [III, Q. 27, Art. 5]
 
-Whether, by Her Sanctification in the Womb, the Blessed Virgin Received the Fulness of Grace?
+Whether, by Her Sanctification in the Womb, the Blessed Virgin
+Received the Fulness of Grace?
 
 Objection 1: It would seem that, by her sanctification in the womb, the Blessed Virgin did not receive the fulness or perfection of grace. For this seems to be Christ's privilege, according to John 1:14: "We saw Him [Vulg.: 'His glory'] as the Only-Begotten [Vulg.: 'as it were of the Only-Begotten'] full of grace and truth." But what is proper to Christ ought not to be ascribed to some one else.
 Therefore the Blessed Virgin did not receive the fulness of grace at the time of her sanctification.
@@ -4590,8 +4720,10 @@ In like manner there was a threefold perfection of grace in the Blessed Virgin. 
 That the second perfection excels the first, and the third the second, appears (1) from the point of view of deliverance from evil.
 For at first in her sanctification she was delivered from original sin: afterwards, in the conception of the Son of God, she was entirely cleansed from the fomes: lastly, in her glorification she was also delivered from all affliction whatever. It appears (2) from the point of view of ordering to good. For at first in her sanctification she received grace inclining her to good: in the conception of the Son of God she received consummate grace confirming her in good; and in her glorification her grace was further consummated so as to perfect her in the enjoyment of all good.
 
-Reply Obj. 3: There is no doubt that the Blessed Virgin received in a high degree both the gift of wisdom and the grace of miracles and even of prophecy, just as Christ had them. But she did not so receive them, as to put them and such like graces to every use, as did Christ: but accordingly as it befitted her condition of life. For she had the use of wisdom in contemplation, according to Luke 2:19: "But Mary kept all these words, pondering them in her heart." But she had not the use of wisdom as to teaching: since this befitted not the female sex, according to 1 Tim. 2:12: "But I suffer not a woman to teach." The use of miracles did not become her while she lived: because at that time the Teaching of Christ was to be confirmed by miracles, and therefore it was befitting that Christ alone, and His disciples who were the bearers of His doctrine, should work miracles.
-Hence of John the Baptist it is written (John 10:41) that he "did no sign"; that is, in order that all might fix their attention on Christ. As to the use of prophecy, it is clear that she had it, from the canticle spoken by her: "My soul doth magnify the Lord" (Luke 1:46, etc.). _______________________
+Reply Obj. 3: There is no doubt that the Blessed Virgin received in a high degree both the gift of wisdom and the grace of miracles and even of prophecy, just as Christ had them. But she did not so receive them, as to put them and such like graces to every use, as did
+Christ: but accordingly as it befitted her condition of life. For she had the use of wisdom in contemplation, according to Luke 2:19: "But Mary kept all these words, pondering them in her heart." But she had not the use of wisdom as to teaching: since this befitted not the female sex, according to 1 Tim. 2:12: "But I suffer not a woman to teach." The use of miracles did not become her while she lived: because at that time the Teaching of Christ was to be confirmed by miracles, and therefore it was befitting that Christ alone, and His disciples who were the bearers of His doctrine, should work miracles.
+Hence of John the Baptist it is written (John 10:41) that he "did no sign"; that is, in order that all might fix their attention on
+Christ. As to the use of prophecy, it is clear that she had it, from the canticle spoken by her: "My soul doth magnify the Lord" (Luke 1:46, etc.). _______________________
 
 SIXTH ARTICLE [III, Q. 27, Art. 6]
 
@@ -4608,13 +4740,15 @@ Obj. 3: Further, Job says of himself (Job 31:18): "From my infancy mercy grew up
 
 _On the contrary,_ It is written of Jeremias (Jer. 1:5): "Before thou camest forth out of the womb I sanctified thee." And of John the Baptist it is written (Luke 1:15): "He shall be filled with the Holy Ghost, even from his mother's womb."
 
-_I answer that,_ Augustine (Ep. ad Dardan.) seems to speak dubiously of their (Jeremias' and John the Baptist's) sanctification in the womb. For the leaping of John in the womb "might," as he says, "signify the great truth," viz. that the woman was the mother of God, "which was to be made known to his elders, though as yet unknown to the infant. Hence in the Gospel it is written, not that the infant in her womb believed, but that it 'leaped': and our eyes are witness that not only infants leap but also cattle. But this was unwonted because it was in the womb. And therefore, just as other miracles are wont to be done, this was done divinely, in the infant; not humanly by the infant. Perhaps also in this child the use of reason and will was so far accelerated that while yet in his mother's womb he was able to acknowledge, believe, and consent, whereas in other children we have to wait for these things till they grow older: this again I count as a miraculous result of the divine power."
+_I answer that,_ Augustine (Ep. ad Dardan.) seems to speak dubiously of their (Jeremias' and John the Baptist's) sanctification in the womb. For the leaping of John in the womb "might," as he says,
+"signify the great truth," viz. that the woman was the mother of God, "which was to be made known to his elders, though as yet unknown to the infant. Hence in the Gospel it is written, not that the infant in her womb believed, but that it 'leaped': and our eyes are witness that not only infants leap but also cattle. But this was unwonted because it was in the womb. And therefore, just as other miracles are wont to be done, this was done divinely, in the infant; not humanly by the infant. Perhaps also in this child the use of reason and will was so far accelerated that while yet in his mother's womb he was able to acknowledge, believe, and consent, whereas in other children we have to wait for these things till they grow older: this again I count as a miraculous result of the divine power."
 
 But since it is expressly said (of John) in the Gospel that "he shall be filled with the Holy Ghost, even from his mother's womb"; and of Jeremias, "Before thou camest forth out of the womb, I sanctified thee"; it seems that we must needs assert that they were sanctified in the womb, although, while in the womb, they had not the use of reason (which is the point discussed by Augustine); just as neither do children enjoy the use of free will as soon as they are sanctified by baptism.
 
 Nor are we to believe that any others, not mentioned by Scripture, were sanctified in the womb. For such privileges of grace, which are bestowed on some, outside the common law, are ordered for the salvation of others, according to 1 Cor. 12:7: "The manifestation of the Spirit is given to every man unto profit," which would not result from the sanctification of anyone unless it were made known to the Church.
 
-And although it is not possible to assign a reason for God's judgments, for instance, why He bestows such a grace on one and not on another, yet there seems to be a certain fittingness in both of these being sanctified in the womb, by their foreshadowing the sanctification which was to be effected through Christ. First, as to His Passion, according to Heb. 13:12: "Jesus, that He might sanctify the people by His own blood, suffered without the gate": which Passion Jeremias foretold openly by words and by symbols, and most clearly foreshadowed by his own sufferings. Secondly, as to His Baptism (1 Cor. 6:11): "But you are washed, but you are sanctified"; to which Baptism John prepared men by his baptism.
+And although it is not possible to assign a reason for God's judgments, for instance, why He bestows such a grace on one and not on another, yet there seems to be a certain fittingness in both of these being sanctified in the womb, by their foreshadowing the sanctification which was to be effected through Christ. First, as to His Passion, according to Heb. 13:12: "Jesus, that He might sanctify the people by His own blood, suffered without the gate": which
+Passion Jeremias foretold openly by words and by symbols, and most clearly foreshadowed by his own sufferings. Secondly, as to His Baptism (1 Cor. 6:11): "But you are washed, but you are sanctified"; to which Baptism John prepared men by his baptism.
 
 Reply Obj. 1: The blessed Virgin, who was chosen by God to be His Mother, received a fuller grace of sanctification than John the Baptist and Jeremias, who were chosen to foreshadow in a special way the sanctification effected by Christ. A sign of this is that it was granted to the Blessed Virgin thenceforward never to sin either mortally or venially: whereas to the others who were thus sanctified it was granted thenceforward not to sin mortally, through the protection of God's grace.
 
@@ -4624,7 +4758,8 @@ Reply Obj. 3: The mercy of which Job speaks is not the infused virtue; but a cer
 
 QUESTION 28
 
-OF THE VIRGINITY OF THE MOTHER OF GOD (In Four Articles)
+OF THE VIRGINITY OF THE MOTHER OF GOD
+(In Four Articles)
 
 We now have to consider the virginity of the Mother of God; concerning which there are four points of inquiry:
 
@@ -4696,7 +4831,8 @@ _On the contrary,_ In a sermon of the Council of Ephesus (P. III, Cap. ix) it is
 
 _I answer that,_ Without any doubt whatever we must assert that the Mother of Christ was a virgin even in His Birth: for the prophet says not only: "Behold a virgin shall conceive," but adds: "and shall bear a son." This indeed was befitting for three reasons. First, because this was in keeping with a property of Him whose Birth is in question, for He is the Word of God. For the word is not only conceived in the mind without corruption, but also proceeds from the mind without corruption. Wherefore in order to show that body to be the body of the very Word of God, it was fitting that it should be born of a virgin incorrupt. Whence in the sermon of the Council of Ephesus (quoted above) we read: "Whosoever brings forth mere flesh, ceases to be a virgin. But since she gave birth to the Word made flesh, God safeguarded her virginity so as to manifest His Word, by which Word He thus manifested Himself: for neither does our word, when brought forth, corrupt the mind; nor does God, the substantial Word, deigning to be born, destroy virginity."
 
-Secondly, this is fitting as regards the effect of Christ's Incarnation: since He came for this purpose, that He might take away our corruption. Wherefore it is unfitting that in His Birth He should corrupt His Mother's virginity. Thus Augustine says in a sermon on the Nativity of Our Lord: "It was not right that He who came to heal corruption, should by His advent violate integrity."
+Secondly, this is fitting as regards the effect of Christ's
+Incarnation: since He came for this purpose, that He might take away our corruption. Wherefore it is unfitting that in His Birth He should corrupt His Mother's virginity. Thus Augustine says in a sermon on the Nativity of Our Lord: "It was not right that He who came to heal corruption, should by His advent violate integrity."
 
 Thirdly, it was fitting that He Who commanded us to honor our father and mother should not in His Birth lessen the honor due to His Mother.
 
@@ -4743,7 +4879,8 @@ Reply Obj. 2: As Augustine says (De Nup. et Concup. i): "The Mother of God is ca
 
 Reply Obj. 3: Some have said that this is not to be understood of carnal knowledge, but of acquaintance. Thus Chrysostom says [*Opus Imperf. in Matth., Hom. 1: among the spurious works ascribed to Chrysostom] that "Joseph did not know her, until she gave birth, being unaware of her dignity: but after she had given birth, then did he know her. Because by reason of her child she surpassed the whole world in beauty and dignity: since she alone in the narrow abode of her womb received Him Whom the world cannot contain."
 
-Others again refer this to knowledge by sight. For as, while Moses was speaking with God, his face was so bright "that the children of Israel could not steadfastly behold it"; so Mary, while being "overshadowed" by the brightness of the "power of the Most High," could not be gazed on by Joseph, until she gave birth. But afterwards she is acknowledged by Joseph, by looking on her face, not by lustful contact.
+Others again refer this to knowledge by sight. For as, while Moses was speaking with God, his face was so bright "that the children of Israel could not steadfastly behold it"; so Mary, while being
+"overshadowed" by the brightness of the "power of the Most High," could not be gazed on by Joseph, until she gave birth. But afterwards she is acknowledged by Joseph, by looking on her face, not by lustful contact.
 
 Jerome, however, grants that this is to be understood of knowledge by intercourse; but he observes that "before" or "until" has a twofold sense in Scripture. For sometimes it indicates a fixed time, as Gal. 3:19: The law "was set because of transgressions, until the seed should come, to whom He made the promise." On the other hand, it sometimes indicates an indefinite time, as in Ps. 122:2: "Our eyes are unto the Lord our God, until He have mercy on us"; from which it is not to be gathered that our eyes are turned from God as soon as His mercy has been obtained. In this sense those things are indicated "of which we might doubt if they had not been written down: while others are left out to be supplied by our understanding. Thus the evangelist says that the Mother of God was not known by her husband until she gave birth, that we may be given to understand that still less did he know her afterwards" (Adversus Helvid. v).
 
@@ -4775,7 +4912,8 @@ Reply Obj. 3: These words of the Apostle are to be understood of those who vow c
 
 QUESTION 29
 
-OF THE ESPOUSALS OF THE MOTHER OF GOD (In Two Articles)
+OF THE ESPOUSALS OF THE MOTHER OF GOD
+(In Two Articles)
 
 We now consider the espousals of God's Mother: concerning which two points arise for inquiry:
 
@@ -4862,13 +5000,15 @@ Reply Obj. 1: Jerome uses the term "husband" in reference to marriage consummate
 
 Reply Obj. 2: By marriage Jerome means the nuptial intercourse.
 
-Reply Obj. 3: As Chrysostom says (Hom. i super Matth. [*Opus Imperfectum, among the supposititious works ascribed to St.
+Reply Obj. 3: As Chrysostom says (Hom. i super Matth. [*Opus
+Imperfectum, among the supposititious works ascribed to St.
 Chrysostom]) the Blessed Virgin was so espoused to Joseph that she dwelt in his home: "for just as she who conceives in her husband's house is understood to have conceived of him, so she who conceives elsewhere is suspect." Consequently sufficient precaution would not have been taken to safeguard the fair fame of the Blessed Virgin, if she had not the entry of her husband's house. Wherefore the words, "not willing to take her away" are better rendered as meaning, "not willing publicly to expose her," than understood of taking her to his house. Hence the evangelist adds that "he was minded to put her away privately." But although she had the entry of Joseph's house by reason of her first promise of espousals, yet the time had not yet come for the solemnizing of the wedding; for which reason they had not yet consummated the marriage. Therefore, as Chrysostom says (Hom. iv in Matth.): "The evangelist does not say, 'before she was taken to the house of her husband,' because she was already in the house. For it was the custom among the ancients for espoused maidens to enter frequently the houses of them to whom they were betrothed." Therefore the angel also said to Joseph: "Fear not to take unto thee Mary thy wife"; that is: "Fear not to solemnize your marriage with her."
 Others, however, say that she was not yet admitted to his house, but only betrothed to him. But the first is more in keeping with the Gospel narrative. _______________________
 
 QUESTION 30
 
-OF THE ANNUNCIATION OF THE BLESSED VIRGIN (In Four Articles)
+OF THE ANNUNCIATION OF THE BLESSED VIRGIN
+(In Four Articles)
 
 We now have to consider the Blessed Virgin's Annunciation, concerning which there are four points of inquiry:
 
@@ -4899,7 +5039,8 @@ Secondly, that she might be a more certain witness of this mystery, being instru
 
 Thirdly, that she might offer to God the free gift of her obedience: which she proved herself right ready to do, saying: "Behold the handmaid of the Lord."
 
-Fourthly, in order to show that there is a certain spiritual wedlock between the Son of God and human nature. Wherefore in the Annunciation the Virgin's consent was besought in lieu of that of the entire human nature.
+Fourthly, in order to show that there is a certain spiritual wedlock between the Son of God and human nature. Wherefore in the
+Annunciation the Virgin's consent was besought in lieu of that of the entire human nature.
 
 Reply Obj. 1: The prophecy of predestination is fulfilled without the causality of our will; not without its consent.
 
@@ -4936,7 +5077,9 @@ Reply Obj. 2: As Augustine says in a sermon on the Assumption (De Assump. B.V.M.
 Augustine]) a true estimation of the Blessed Virgin excludes her from certain general rules. For "neither did she 'multiply her conceptions' nor was she 'under man's, i.e. her husband's,' power (Gen. 3:16), who in her spotless womb conceived Christ of the Holy Ghost." Therefore it was fitting that she should be informed of the mystery of the Incarnation by means not of a man, but of an angel.
 For this reason it was made known to her before Joseph: since the message was brought to her before she conceived, but to Joseph after she had conceived.
 
-Reply Obj. 3: As may be gathered from the passage quoted from Dionysius, the angels were acquainted with the mystery of the Incarnation: and yet they put this question, being desirous that Christ should give them more perfect knowledge of the details of this mystery, which are incomprehensible to any created intellect. Thus Maximus [*Maximus of Constantinople] says that "there can be no question that the angels knew that the Incarnation was to take place.
+Reply Obj. 3: As may be gathered from the passage quoted from
+Dionysius, the angels were acquainted with the mystery of the
+Incarnation: and yet they put this question, being desirous that Christ should give them more perfect knowledge of the details of this mystery, which are incomprehensible to any created intellect. Thus Maximus [*Maximus of Constantinople] says that "there can be no question that the angels knew that the Incarnation was to take place.
 But it was not given to them to trace the manner of our Lord's conception, nor how it was that He remained whole in the Father, whole throughout the universe, and was whole in the narrow abode of the Virgin."
 
 Reply Obj. 4: Some say that Gabriel was of the highest order; because Gregory says (Hom. de Centum Ovibus [*34 in Evang.]): "It was right that one of the highest angels should come, since his message was most sublime." But this does nat imply that he was of the highest order of all, but in regard to the angels: since he was an archangel.
@@ -4952,7 +5095,8 @@ Obj. 2: Further, imaginary vision also seems to excel bodily vision: just as the
 
 Obj. 3: Further, the bodily vision of a spiritual substance stupefies the beholder; thus we sing of the Virgin herself: "And the Virgin seeing the light was filled with fear" [*Feast of Annunciation, B.V.M. ii Resp. Brev. O.P.]. But it was better that her mind should be preserved from being thus troubled. Therefore it was not fitting that this announcement should be made in a bodily vision.
 
-_On the contrary,_ Augustine in a sermon (De Annunt. iii) pictures the Blessed Virgin as speaking thus: "To me came the archangel Gabriel with glowing countenance, gleaming robe, and wondrous step."
+_On the contrary,_ Augustine in a sermon (De Annunt. iii) pictures the Blessed Virgin as speaking thus: "To me came the archangel
+Gabriel with glowing countenance, gleaming robe, and wondrous step."
 But these cannot pertain to other than bodily vision. Therefore the angel of the Annunciation appeared in a bodily vision to the Blessed Virgin.
 
 _I answer that,_ The angel of the Annunciation appeared in a bodily vision to the Blessed Virgin. And this indeed was fitting, first in regard to that which was announced. For the angel came to announce the Incarnation of the invisible God. Wherefore it was becoming that, in order to make this known, an invisible creature should assume a form in which to appear visibly: forasmuch as all the apparitions of the Old Testament are ordered to that apparition in which the Son of God appeared in the flesh.
@@ -4985,13 +5129,16 @@ But it was a greater wonder for a virgin than for an old woman to be with child.
 
 _On the contrary,_ it is written (Rom. 13:1): "Those that are of God, are well ordered [Vulg.: 'Those that are, are ordained of God']." Now the angel was "sent by God" to announce unto the Virgin, as is related Luke 1:26. Therefore the Annunciation was made by the angel in the most perfect order.
 
-_I answer that,_ The Annunciation was made by the angel in a becoming manner. For the angel had a threefold purpose in regard to the Virgin. First, to draw her attention to the consideration of a matter of such moment. This he did by greeting her by a new and unwonted salutation. Wherefore Origen says, commenting on Luke (Hom. vi), that if "she had known that similar words had been addressed to anyone else, she, who had knowledge of the Law, would never have been astonished at the seeming strangeness of the salutation." In which salutation he began by asserting her worthiness of the conception, by saying, "Full of grace"; then he announced the conception in the words, "The Lord is with thee"; and then foretold the honor which would result to her therefrom, by saying, "Blessed art thou among women."
+_I answer that,_ The Annunciation was made by the angel in a becoming manner. For the angel had a threefold purpose in regard to the
+Virgin. First, to draw her attention to the consideration of a matter of such moment. This he did by greeting her by a new and unwonted salutation. Wherefore Origen says, commenting on Luke (Hom. vi), that if "she had known that similar words had been addressed to anyone else, she, who had knowledge of the Law, would never have been astonished at the seeming strangeness of the salutation." In which salutation he began by asserting her worthiness of the conception, by saying, "Full of grace"; then he announced the conception in the words, "The Lord is with thee"; and then foretold the honor which would result to her therefrom, by saying, "Blessed art thou among women."
 
-Secondly, he purposed to instruct her about the mystery of the Incarnation, which was to be fulfilled in her. This he did by foretelling the conception and birth, saying: "Behold, thou shalt conceive in thy womb," etc.; and by declaring the dignity of the child conceived, saying: "He shall be great"; and further, by making known the mode of conception, when he said: "The Holy Ghost shall come upon thee."
+Secondly, he purposed to instruct her about the mystery of the
+Incarnation, which was to be fulfilled in her. This he did by foretelling the conception and birth, saying: "Behold, thou shalt conceive in thy womb," etc.; and by declaring the dignity of the child conceived, saying: "He shall be great"; and further, by making known the mode of conception, when he said: "The Holy Ghost shall come upon thee."
 
 Thirdly, he purposed to lead her mind to consent. This he did by the instance of Elizabeth, and by the argument from Divine omnipotence.
 
-Reply Obj. 1: To a humble mind nothing is more astonishing than to hear its own excellence. Now, wonder is most effective in drawing the mind's attention. Therefore the angel, desirous of drawing the Virgin's attention to the hearing of so great a mystery, began by praising her.
+Reply Obj. 1: To a humble mind nothing is more astonishing than to hear its own excellence. Now, wonder is most effective in drawing the mind's attention. Therefore the angel, desirous of drawing the
+Virgin's attention to the hearing of so great a mystery, began by praising her.
 
 Reply Obj. 2: Ambrose says explicitly on Luke 1:34, that the Blessed Virgin did not doubt the angel's words. For he says: "Mary's answer is more temperate than the words of the priest. She says: How shall this be? He replies: Whereby shall I know this? He denies that he believes, since he denies that he knows this. She does not doubt fulfilment when she asks how it shall be done."
 
@@ -5003,7 +5150,8 @@ The conception of the sterile Elizabeth is therefore adduced, not as a sufficien
 
 QUESTION 31
 
-OF THE MATTER FROM WHICH THE SAVIOUR'S BODY WAS CONCEIVED (In Eight Articles)
+OF THE MATTER FROM WHICH THE SAVIOUR'S BODY WAS CONCEIVED
+(In Eight Articles)
 
 We have now to consider the Saviour's conception. First, as to the matter from which His body was conceived; secondly, as to the author of His conception; thirdly, as to the manner and order of His conception.
 
@@ -5037,7 +5185,8 @@ Therefore the body of Christ should not have been formed from the mass of the hu
 
 Obj. 3: Further, by "one man sin entered into this world," i.e. by Adam, because in him all nations sinned originally, as is clear from Rom. 5:12. But if Christ's body was derived from Adam, He would have been in Adam originally when he sinned: therefore he would have contracted original sin; which is unbecoming in His purity. Therefore the body of Christ was not formed of matter derived from Adam.
 
-_On the contrary,_ The Apostle says (Heb. 2:16): "Nowhere doth He"--that is, the Son of God--"take hold of the angels: but of the seed of Abraham He taketh hold." But the seed of Abraham was derived from Adam. Therefore Christ's body was formed of matter derived from Adam.
+_On the contrary,_ The Apostle says (Heb. 2:16): "Nowhere doth
+He"--that is, the Son of God--"take hold of the angels: but of the seed of Abraham He taketh hold." But the seed of Abraham was derived from Adam. Therefore Christ's body was formed of matter derived from Adam.
 
 _I answer that,_ Christ assumed human nature in order to cleanse it of corruption. But human nature did not need to be cleansed save in as far as it was soiled in its tainted origin whereby it was descended from Adam. Therefore it was becoming that He should assume flesh of matter derived from Adam, that the nature itself might be healed by the assumption.
 
@@ -5058,12 +5207,14 @@ Objection 1: It would seem that Christ did not take flesh of the seed of David. 
 Obj. 2: Further, Aaron was of the tribe of Levi, as related Ex. 6.
 Now Mary the Mother of Christ is called the cousin of Elizabeth, who was a daughter of Aaron, as is clear from Luke 1:5, 36. Therefore, since David was of the tribe of Juda, as is shown Matt. 1, it seems that Christ was not descended from David.
 
-Obj. 3: Further, it is written of Jechonias (Jer. 22:30): "Write this man barren . . . for there shall not be a man of his seed that shall sit upon the throne of David." Whereas of Christ it is written (Isa. 9:7): "He shall sit upon the throne of David." Therefore Christ was not of the seed of Jechonias: nor, consequently, of the family of David, since Matthew traces the genealogy from David through Jechonias.
+Obj. 3: Further, it is written of Jechonias (Jer. 22:30): "Write this man barren . . . for there shall not be a man of his seed that shall sit upon the throne of David." Whereas of Christ it is written (Isa. 9:7): "He shall sit upon the throne of David." Therefore Christ was not of the seed of Jechonias: nor, consequently, of the family of David, since Matthew traces the genealogy from David through
+Jechonias.
 
 _On the contrary,_ It is written (Rom. 1:3): "Who was made to him of the seed of David according to the flesh."
 
 _I answer that,_ Christ is said to have been the son especially of two of the patriarchs, Abraham and David, as is clear from Matt. 1:1.
-There are many reasons for this. First to these especially was the promise made concerning Christ. For it was said to Abraham (Gen. 22:18): "In thy seed shall all the nations of the earth be blessed": which words the Apostle expounds of Christ (Gal. 3:16): "To Abraham were the promises made and to his seed. He saith not, 'And to his seeds' as of many; but as of one, 'And to thy seed,' which is Christ." And to David it was said (Ps. 131:11): "Of the fruit of thy womb I will set upon thy throne." Wherefore the Jewish people, receiving Him with kingly honor, said (Matt. 21:9): "Hosanna to the Son of David."
+There are many reasons for this. First to these especially was the promise made concerning Christ. For it was said to Abraham (Gen. 22:18): "In thy seed shall all the nations of the earth be blessed": which words the Apostle expounds of Christ (Gal. 3:16): "To Abraham were the promises made and to his seed. He saith not, 'And to his seeds' as of many; but as of one, 'And to thy seed,' which is
+Christ." And to David it was said (Ps. 131:11): "Of the fruit of thy womb I will set upon thy throne." Wherefore the Jewish people, receiving Him with kingly honor, said (Matt. 21:9): "Hosanna to the Son of David."
 
 A second reason is because Christ was to be king, prophet, and priest. Now Abraham was a priest; which is clear from the Lord saying unto him (Gen. 15:9): "Take thee [Vulg.: 'Me'] a cow of three years old," etc. He was also a prophet, according to Gen. 20:7: "He is a prophet; and he shall pray for thee." Lastly David was both king and prophet.
 
@@ -5085,7 +5236,8 @@ Whether Christ's Genealogy Is Suitably Traced by the Evangelists?
 
 Objection 1: It would seem that Christ's genealogy is not suitably traced by the Evangelists. For it is written (Isa. 53:8): "Who shall declare His generation?" Therefore Christ's genealogy should not have been set down.
 
-Obj. 2: Further, one man cannot possibly have two fathers. But Matthew says that "Jacob begot Joseph, the husband of Mary": whereas Luke says that Joseph was the son of Heli. Therefore they contradict one another.
+Obj. 2: Further, one man cannot possibly have two fathers. But
+Matthew says that "Jacob begot Joseph, the husband of Mary": whereas Luke says that Joseph was the son of Heli. Therefore they contradict one another.
 
 Obj. 3: Further, there seem to be divergencies between them on several points. For Matthew, at the commencement of his book, beginning from Abraham and coming down to Joseph, enumerates forty-two generations. Whereas Luke sets down Christ's genealogy after His Baptism, and beginning from Christ traces the series of generations back to God, counting in all seventy-seven generations, the first and last included. It seems therefore that their accounts of Christ's genealogy do not agree.
 
@@ -5111,11 +5263,13 @@ But an answer is given in the Qq. Vet. et Nov. Test. [*Part i, qu. lvi; part 2, 
 Augustine again gives three solutions (De Qq. Evang. ii), saying:
 "There are three motives by one or other of which the evangelist was guided. For either one evangelist mentions Joseph's father of whom he was begotten; whilst the other gives either his maternal grandfather or some other of his later forefathers; or one was Joseph's natural father: the other is father by adoption. Or, according to the Jewish custom, one of those having died without children, a near relation of his married his wife, the son born of the latter union being reckoned as the son of the former": which is a kind of legal adoption, as Augustine himself says (De Consensu Evang. ii, Cf. Retract. ii).
 
-This last motive is the truest: Jerome also gives it commenting on Matt. 1:16; and Eusebius of Caesarea in his Church history (I, vii), says that it is given by Africanus the historian. For these writers say that Mathan and Melchi, at different times, each begot a son of one and the same wife, named Estha. For Mathan, who traced his descent through Solomon, had married her first, and died, leaving one son, whose name was Jacob: and after his death, as the law did not forbid his widow to remarry, Melchi, who traced his descent through Mathan, being of the same tribe though not of the same family as Mathan, married his widow, who bore him a son, called Heli; so that Jacob and Heli were uterine brothers born to different fathers. Now one of these, Jacob, on his brother Heli dying without issue, married the latter's widow, according to the prescription of the law, of whom he had a son, Joseph, who by nature was his own son, but by law was accounted the son of Heli. Wherefore Matthew says "Jacob begot Joseph": whereas Luke, who was giving the legal genealogy, speaks of no one as begetting.
+This last motive is the truest: Jerome also gives it commenting on Matt. 1:16; and Eusebius of Caesarea in his Church history (I, vii), says that it is given by Africanus the historian. For these writers say that Mathan and Melchi, at different times, each begot a son of one and the same wife, named Estha. For Mathan, who traced his descent through Solomon, had married her first, and died, leaving one son, whose name was Jacob: and after his death, as the law did not forbid his widow to remarry, Melchi, who traced his descent through Mathan, being of the same tribe though not of the same family as Mathan, married his widow, who bore him a son, called Heli; so that Jacob and Heli were uterine brothers born to different fathers. Now one of these, Jacob, on his brother Heli dying without issue, married the latter's widow, according to the prescription of the law, of whom he had a son, Joseph, who by nature was his own son, but by law was accounted the son of Heli. Wherefore Matthew says "Jacob begot
+Joseph": whereas Luke, who was giving the legal genealogy, speaks of no one as begetting.
 
 And although Damascene (De Fide Orth. iv) says that the Blessed Virgin Mary was connected with Joseph in as far as Heli was accounted as his father, for he says that she was descended from Melchi: yet must we also believe that she was in some way descended from Solomon through those patriarchs enumerated by Matthew, who is said to have set down Christ's genealogy according to the flesh; and all the more since Ambrose states that Christ was of the seed of Jechonias.
 
-Reply Obj. 3: According to Augustine (De Consensu Evang. ii) "Matthew purposed to delineate the royal personality of Christ; Luke the priestly personality: so that in Matthew's genealogy is signified the assumption of our sins by our Lord Jesus Christ": inasmuch as by his carnal origin "He assumed 'the likeness of sinful flesh.' But in Luke's genealogy the washing away of our sins is signified," which is effected by Christ's sacrifice. "For which reason Matthew traces the generations downwards, Luke upwards." For the same reason too "Matthew descends from David through Solomon, in whose mother David sinned; whereas Luke ascends to David through Nathan, through whose namesake, the prophet, God expiated his sin." And hence it is also that, because "Matthew wished to signify that Christ had condescended to our mortal nature, he set down the genealogy of Christ at the very outset of his Gospel, beginning with Abraham and descending to Joseph and the birth of Christ Himself. Luke, on the contrary, sets forth Christ's genealogy not at the outset, but after Christ's Baptism, and not in the descending but in the ascending order: as though giving prominence to the office of the priest in expiating our sins, to which John bore witness, saying: 'Behold Him who taketh away the sin of the world.' And in the ascending order, he passes Abraham and continues up to God, to whom we are reconciled by cleansing and expiating. With reason too he follows the origin of adoption; because by adoption we become children of God: whereas by carnal generation the Son of God became the Son of Man. Moreover he shows sufficiently that he does not say that Joseph was the son of Heli as though begotten by him, but because he was adopted by him, since he says that Adam was the son of God, inasmuch as he was created by God."
+Reply Obj. 3: According to Augustine (De Consensu Evang. ii) "Matthew purposed to delineate the royal personality of Christ; Luke the priestly personality: so that in Matthew's genealogy is signified the assumption of our sins by our Lord Jesus Christ": inasmuch as by his carnal origin "He assumed 'the likeness of sinful flesh.' But in Luke's genealogy the washing away of our sins is signified," which is effected by Christ's sacrifice. "For which reason Matthew traces the generations downwards, Luke upwards." For the same reason too
+"Matthew descends from David through Solomon, in whose mother David sinned; whereas Luke ascends to David through Nathan, through whose namesake, the prophet, God expiated his sin." And hence it is also that, because "Matthew wished to signify that Christ had condescended to our mortal nature, he set down the genealogy of Christ at the very outset of his Gospel, beginning with Abraham and descending to Joseph and the birth of Christ Himself. Luke, on the contrary, sets forth Christ's genealogy not at the outset, but after Christ's Baptism, and not in the descending but in the ascending order: as though giving prominence to the office of the priest in expiating our sins, to which John bore witness, saying: 'Behold Him who taketh away the sin of the world.' And in the ascending order, he passes Abraham and continues up to God, to whom we are reconciled by cleansing and expiating. With reason too he follows the origin of adoption; because by adoption we become children of God: whereas by carnal generation the Son of God became the Son of Man. Moreover he shows sufficiently that he does not say that Joseph was the son of Heli as though begotten by him, but because he was adopted by him, since he says that Adam was the son of God, inasmuch as he was created by God."
 
 Again, the number forty pertains to the time of our present life: because of the four parts of the world in which we pass this mortal life under the rule of Christ. And forty is the product of four multiplied by ten: while ten is the sum of the numbers from one to four. The number ten may also refer to the decalogue; and the number four to the present life; or again to the four Gospels, according to which Christ reigns in us. And thus "Matthew, putting forward the royal personality of Christ, enumerates forty persons not counting Him" (cf. Augustine, De Consensu Evang. ii). But this is to be taken on the supposition that it be the same Jechonias at the end of the second, and at the commencement of the third series of fourteen, as Augustine understands it. According to him this was done in order to signify "that under Jechonias there was a certain defection to strange nations during the Babylonian captivity; which also foreshadowed the fact that Christ would pass from the Jews to the Gentiles."
 
@@ -5128,7 +5282,8 @@ Reply Obj. 4: As Jerome says on Matt. 1:8, 11: "Because Joram allied himself wit
 It must also be observed that there were other kings who sinned and are mentioned in Christ's genealogy: but their impiety was not continuous. For, as it is stated in the book De Qq. Vet. et Nov.
 Test. qu. lxxxv: "Solomon through his father's merits is included in the series of kings; and Roboam . . . through the merits of Asa," who was son of his (Roboam's) son, Abiam. "But the impiety of those three [*i.e. Ochozias, Joas, and Amasias, of whom St. Augustine asks in this question lxxxv, why they were omitted by St. Matthew] was continuous."
 
-Reply Obj. 5: As Jerome says on Matt. 1:3: "None of the holy women are mentioned in the Saviour's genealogy, but only those whom Scripture censures, so that He who came for the sake of sinners, by being born of sinners, might blot out all sin." Thus Thamar is mentioned, who is censured for her sin with her father-in-law; Rahab who was a whore; Ruth who was a foreigner; and Bethsabee, the wife of Urias, who was an adulteress. The last, however, is not mentioned by name, but is designated through her husband; both on account of his sin, for he was cognizant of the adultery and murder; and further in order that, by mentioning the husband by name, David's sin might be recalled. And because Luke purposes to delineate Christ as the expiator of our sins, he makes no mention of these women. But he does mention Juda's brethren, in order to show that they belong to God's people: whereas Ismael, the brother of Isaac, and Esau, Jacob's brother, were cut off from God's people, and for this reason are not mentioned in Christ's genealogy. Another motive was to show the emptiness of pride of birth: for many of Juda's brethren were born of hand-maidens, and yet all were patriarchs and heads of tribes. Phares and Zara are mentioned together, because, as Ambrose says on Luke 3:23, "they are the type of the twofold life of man: one, according to the Law," signified by Zara; "the other by Faith," of which Phares is the type. The brethren of Jechonias are included, because they all reigned at various times: which was not the case with other kings: or, again, because they were alike in wickedness and misfortune. _______________________
+Reply Obj. 5: As Jerome says on Matt. 1:3: "None of the holy women are mentioned in the Saviour's genealogy, but only those whom
+Scripture censures, so that He who came for the sake of sinners, by being born of sinners, might blot out all sin." Thus Thamar is mentioned, who is censured for her sin with her father-in-law; Rahab who was a whore; Ruth who was a foreigner; and Bethsabee, the wife of Urias, who was an adulteress. The last, however, is not mentioned by name, but is designated through her husband; both on account of his sin, for he was cognizant of the adultery and murder; and further in order that, by mentioning the husband by name, David's sin might be recalled. And because Luke purposes to delineate Christ as the expiator of our sins, he makes no mention of these women. But he does mention Juda's brethren, in order to show that they belong to God's people: whereas Ismael, the brother of Isaac, and Esau, Jacob's brother, were cut off from God's people, and for this reason are not mentioned in Christ's genealogy. Another motive was to show the emptiness of pride of birth: for many of Juda's brethren were born of hand-maidens, and yet all were patriarchs and heads of tribes. Phares and Zara are mentioned together, because, as Ambrose says on Luke 3:23, "they are the type of the twofold life of man: one, according to the Law," signified by Zara; "the other by Faith," of which Phares is the type. The brethren of Jechonias are included, because they all reigned at various times: which was not the case with other kings: or, again, because they were alike in wickedness and misfortune. _______________________
 
 FOURTH ARTICLE [III, Q. 31, Art. 4]
 
@@ -5151,7 +5306,8 @@ Thirdly, because in this fashion the begetting of man is accomplished in every v
 
 Reply Obj. 1: The male sex is more noble than the female, and for this reason He took human nature in the male sex. But lest the female sex should be despised, it was fitting that He should take flesh of a woman. Hence Augustine says (De Agone Christ. xi): "Men, despise not yourselves: the Son of God became a man: despise not yourselves, women; the Son of God was born of a woman."
 
-Reply Obj. 2: Augustine thus (Contra Faust. xxiii) replies to Faustus, who urged this objection; "By no means," says he, "does the Catholic Faith, which believes that Christ the Son of God was born of a virgin, according to the flesh, suppose that the same Son of God was so shut up in His Mother's womb, as to cease to be elsewhere, as though He no longer continued to govern heaven and earth, and as though He had withdrawn Himself from the Father. But you, Manicheans, being of a mind that admits of nought but material images, are utterly unable to grasp these things." For, as he again says (Ep. ad Volus. cxxxvii), "it belongs to the sense of man to form conceptions only through tangible bodies, none of which can be entire everywhere, because they must of necessity be diffused through their innumerable parts in various places . . . Far otherwise is the nature of the soul from that of the body: how much more the nature of God, the Creator of soul and body! . . . He is able to be entire everywhere, and to be contained in no place. He is able to come without moving from the place where He was; and to go without leaving the spot whence He came."
+Reply Obj. 2: Augustine thus (Contra Faust. xxiii) replies to
+Faustus, who urged this objection; "By no means," says he, "does the Catholic Faith, which believes that Christ the Son of God was born of a virgin, according to the flesh, suppose that the same Son of God was so shut up in His Mother's womb, as to cease to be elsewhere, as though He no longer continued to govern heaven and earth, and as though He had withdrawn Himself from the Father. But you, Manicheans, being of a mind that admits of nought but material images, are utterly unable to grasp these things." For, as he again says (Ep. ad Volus. cxxxvii), "it belongs to the sense of man to form conceptions only through tangible bodies, none of which can be entire everywhere, because they must of necessity be diffused through their innumerable parts in various places . . . Far otherwise is the nature of the soul from that of the body: how much more the nature of God, the Creator of soul and body! . . . He is able to be entire everywhere, and to be contained in no place. He is able to come without moving from the place where He was; and to go without leaving the spot whence He came."
 
 Reply Obj. 3: There is no uncleanness in the conception of man from a woman, as far as this is the work of God: wherefore it is written (Acts 10:15): "That which God hath cleansed do not thou call common," i.e. unclean. There is, however, a certain uncleanness therein, resulting from sin, as far as lustful desire accompanies conception by sexual union. But this was not the case with Christ, as shown above (Q. 28, A. 1). But if there were any uncleanness therein, the Word of God would not have been sullied thereby, for He is utterly unchangeable. Wherefore Augustine says (Contra Quinque Haereses v):
 "God saith, the Creator of man: What is it that troubles thee in My Birth? I was not conceived by lustful desire. I made Myself a mother of whom to be born. If the sun's rays can dry up the filth in the drain, and yet not be defiled: much more can the Splendor of eternal light cleanse whatever It shines upon, but Itself cannot be sullied." _______________________
@@ -5235,7 +5391,8 @@ Obj. 2: Further, Christ is of the seed of Abraham according to the flesh which H
 
 Obj. 3: Further, "in Abraham tithe was levied on that which needed healing," as Augustine says (Gen. ad lit. x). But all flesh subject to sin needed healing. Since therefore Christ's flesh was the subject of sin, as stated above (A. 7), it seems that Christ's flesh paid tithes in Abraham.
 
-Obj. 4: Further, this does not seem to be at all derogatory to Christ's dignity. For the fact that the father of a bishop pays tithes to a priest does not hinder his son, the bishop, from being of higher rank than an ordinary priest. Consequently, although we may say that Christ paid tithes when Abraham paid them to Melchisedech, it does not follow that Christ was not greater than Melchisedech.
+Obj. 4: Further, this does not seem to be at all derogatory to
+Christ's dignity. For the fact that the father of a bishop pays tithes to a priest does not hinder his son, the bishop, from being of higher rank than an ordinary priest. Consequently, although we may say that Christ paid tithes when Abraham paid them to Melchisedech, it does not follow that Christ was not greater than Melchisedech.
 
 _On the contrary,_ Augustine says (Gen. ad lit. x) that "Christ did not pay tithes there," i.e. in Abraham, "for His flesh derived from him, not the heat of the wound, but the matter of the antidote."
 
@@ -5258,7 +5415,8 @@ But the priesthood of Christ does not result from carnal origin, but from spirit
 
 QUESTION 32
 
-OF THE ACTIVE PRINCIPLE IN CHRIST'S CONCEPTION (In Four Articles)
+OF THE ACTIVE PRINCIPLE IN CHRIST'S CONCEPTION
+(In Four Articles)
 
 We shall now consider the active principle in Christ's conception: concerning which there are four points of inquiry:
 
@@ -5272,25 +5430,29 @@ We shall now consider the active principle in Christ's conception: concerning wh
 
 FIRST ARTICLE [III, Q. 32, Art. 1]
 
-Whether the Accomplishment of Christ's Conception Should Be Attributed to the Holy Ghost?
+Whether the Accomplishment of Christ's Conception Should Be
+Attributed to the Holy Ghost?
 
 Objection 1: It would seem that the accomplishment of Christ's conception should not be attributed to the Holy Ghost, because, as Augustine says (De Trin. i), "The works of the Trinity are indivisible, just as the Essence of the Trinity is indivisible." But the accomplishment of Christ's conception was the work of God.
 Therefore it seems that it should not be attributed to the Holy Ghost any more than to the Father or the Son.
 
-Obj. 2: Further, the Apostle says (Gal. 4:4): "When the fulness of time was come, God sent His Son, made of a woman"; which words Augustine expounds by saying (De Trin. iv): "Sent, in so far as made of a woman." But the sending of the Son is especially attributed to the Father, as stated in the First Part (Q. 43, A. 8). Therefore His conception also, by reason of which He was "made of a woman," should be attributed principally to the Father.
+Obj. 2: Further, the Apostle says (Gal. 4:4): "When the fulness of time was come, God sent His Son, made of a woman"; which words
+Augustine expounds by saying (De Trin. iv): "Sent, in so far as made of a woman." But the sending of the Son is especially attributed to the Father, as stated in the First Part (Q. 43, A. 8). Therefore His conception also, by reason of which He was "made of a woman," should be attributed principally to the Father.
 
 Obj. 3: Further, it is written (Prov. 9:1): "Wisdom hath built herself a house." Now, Christ is Himself the Wisdom of God; according to 1 Cor. 1:24: "Christ the Power of God and the Wisdom of God." And the house of this Wisdom is Christ's body, which is also called His temple, according to John 2:21: "But He spoke of the temple of His body." Therefore it seems that the accomplishment of Christ's conception should be attributed principally to the Son, and not, therefore, to the Holy Ghost.
 
 _On the contrary,_ It is written (Luke 1:35): "The Holy Ghost shall come upon Thee."
 
-_I answer that,_ The whole Trinity effected the conception of Christ's body: nevertheless, this is attributed to the Holy Ghost, for three reasons. First, because this is befitting to the cause of the Incarnation, considered on the part of God. For the Holy Ghost is the love of Father and Son, as stated in the First Part (Q. 37, A. 1). Now, that the Son of God took to Himself flesh from the Virgin's womb was due to the exceeding love of God: wherefore it is said (John 3:16): "God so loved the world as to give His only-begotten Son."
+_I answer that,_ The whole Trinity effected the conception of
+Christ's body: nevertheless, this is attributed to the Holy Ghost, for three reasons. First, because this is befitting to the cause of the Incarnation, considered on the part of God. For the Holy Ghost is the love of Father and Son, as stated in the First Part (Q. 37, A. 1). Now, that the Son of God took to Himself flesh from the Virgin's womb was due to the exceeding love of God: wherefore it is said (John 3:16): "God so loved the world as to give His only-begotten Son."
 
 Secondly, this is befitting to the cause of the Incarnation, on the part of the nature assumed. Because we are thus given to understand that human nature was assumed by the Son of God into the unity of Person, not by reason of its merits, but through grace alone; which is attributed to the Holy Ghost, according to 1 Cor. 12:4: "There are diversities of graces, but the same Spirit." Wherefore Augustine says (Enchiridion xl): "The manner in which Christ was born of the Holy Ghost . . . suggests to us the grace of God, whereby man, without any merits going before, in the very beginning of his nature when he began to exist was joined to God the Word, into so great unity of Person, that He Himself should be the Son of God."
 
 Thirdly, because this is befitting the term of the Incarnation. For the term of the Incarnation was that that man, who was being conceived, should be the Holy one and the Son of God. Now, both of these are attributed to the Holy Ghost. For by Him men are made to be sons of God, according to Gal. 4:6: "Because you are sons, God hath sent the Spirit of His Son into your [Vulg.: 'our'] hearts, crying:
 Abba, Father." Again, He is the "Spirit of sanctification," according to Rom. 1:4. Therefore, just as other men are sanctified spiritually by the Holy Ghost; so as to be the adopted sons of God, so was Christ conceived in sanctity by the Holy Ghost, so as to be the natural Son of God. Hence, according to a gloss on Rom. 1:4, the words, "Who was predestinated the Son of God, in power," are explained by what immediately follows: "According to the Spirit of sanctification, i.e. through being conceived of the Holy Ghost." And the Angel of the Annunciation himself, after saying, "The Holy Ghost shall come upon thee," draws the conclusion: "Therefore also the Holy which shall be born of thee shall be called the Son of God."
 
-Reply Obj. 1: The work of the conception is indeed common to the whole Trinity; yet in some way it is attributed to each of the Persons. For to the Father is attributed authority in regard to the Person of the Son, who by this conception took to Himself (human nature). The taking itself (of human nature) is attributed to the Son: but the formation of the body taken by the Son is attributed to the Holy Ghost. For the Holy Ghost is the Spirit of the Son, according to Gal. 4:6: "God sent the Spirit of His Son." For just as the power of the soul which is in the semen, through the spirit enclosed therein, fashions the body in the generation of other men, so the Power of God, which is the Son Himself, according to 1 Cor. 1:24: "Christ, the Power of God," through the Holy Ghost formed the body which He assumed. This is also shown by the words of the angel:
+Reply Obj. 1: The work of the conception is indeed common to the whole Trinity; yet in some way it is attributed to each of the
+Persons. For to the Father is attributed authority in regard to the Person of the Son, who by this conception took to Himself (human nature). The taking itself (of human nature) is attributed to the Son: but the formation of the body taken by the Son is attributed to the Holy Ghost. For the Holy Ghost is the Spirit of the Son, according to Gal. 4:6: "God sent the Spirit of His Son." For just as the power of the soul which is in the semen, through the spirit enclosed therein, fashions the body in the generation of other men, so the Power of God, which is the Son Himself, according to 1 Cor. 1:24: "Christ, the Power of God," through the Holy Ghost formed the body which He assumed. This is also shown by the words of the angel:
 "The Holy Ghost shall come upon thee," as it were, in order to prepare and fashion the matter of Christ's body; "and the Power of the Most High," i.e. Christ, "shall overshadow thee--that is to say, the incorporeal Light of the Godhead shall in thee take the corporeal substance of human nature: for a shadow is formed by light and body," as Gregory says (Moral. xviii). The "Most High" is the Father, whose Power is the Son.
 
 Reply Obj. 2: The mission refers to the Person assuming, who is sent by the Father; but the conception refers to the body assumed, which is formed by the operation of the Holy Ghost. And therefore, though mission and conception are in the same subject; since they differ in our consideration of them, mission is attributed to the Father, but the accomplishment of the conception to the Holy Ghost; whereas the assumption of flesh is attributed to the Son.
@@ -5304,7 +5466,8 @@ Whether It Should Be Said That Christ Was Conceived of (_de_) the Holy Ghost?
 
 Objection 1: It would seem that we should not say that Christ was conceived of (_de_) the Holy Ghost. Because on Rom. 11:36: "For of Him (_ex ipso_) and by Him, and in Him, are all things," the gloss of Augustine says: "Notice that he does not say, 'of Him' (_de ipso_), but 'of Him' (_ex ipso_). For of Him (_ex ipso_), are heaven and earth, since He made them: but not of Him [de ipso, since they are not made of His substance." But the Holy Ghost did not form Christ's body of (_de_) His own substance. Therefore we should not say that Christ was conceived of (_de_) the Holy Ghost.
 
-Obj. 2: Further, the active principle of (_de_) which something is conceived is as the seed in generation. But the Holy Ghost did not take the place of seed in Christ's conception. For Jerome says (Expos. Cathol. Fidei) [*Written by Pelagius]: "We do not say, as some wicked wretches hold, that the Holy Ghost took the place of seed: but we say that Christ's body was wrought," i.e. formed, "by the power and might of the Creator." Therefore we should not say that Christ's body was conceived of (_de_) the Holy Ghost.
+Obj. 2: Further, the active principle of (_de_) which something is conceived is as the seed in generation. But the Holy Ghost did not take the place of seed in Christ's conception. For Jerome says
+(Expos. Cathol. Fidei) [*Written by Pelagius]: "We do not say, as some wicked wretches hold, that the Holy Ghost took the place of seed: but we say that Christ's body was wrought," i.e. formed, "by the power and might of the Creator." Therefore we should not say that Christ's body was conceived of (_de_) the Holy Ghost.
 
 Obj. 3: Further, no one thing is made of two, except they be in some way mingled. But Christ's body was formed of (_de_) the Virgin Mary.
 If therefore we say that Christ was conceived of (_de_) the Holy Ghost, it seems that a mingling took place of the Holy Ghost with the matter supplied by the Virgin: and this is clearly false. Therefore we should not say that Christ was conceived of (_de_) the Holy Ghost.
@@ -5334,7 +5497,8 @@ Obj. 3: Further, God is called our Father by reason of His having made us, accor
 
 _On the contrary,_ Augustine says (Enchiridion xl): "Christ was born of the Holy Ghost not as a Son, and of the Virgin Mary as a Son."
 
-_I answer that,_ The words "fatherhood," "motherhood," and "sonship," result from generation; yet not from any generation, but from that of living things, especially animals. For we do not say that fire generated is the son of the fire generating it, except, perhaps, metaphorically; we speak thus only of animals in whom generation is more perfect. Nevertheless, the word "son" is not applied to everything generated in animals, but only to that which is generated into likeness of the generator. Wherefore, as Augustine says (Enchiridion xxxix), we do not say that a hair which is generated in a man is his son; nor do we say that a man who is born is the son of the seed; for neither is the hair like the man nor is the man born like the seed, but like the man who begot him. And if the likeness be perfect, the sonship is perfect, whether in God or in man. But if the likeness be imperfect, the sonship is imperfect. Thus in man there is a certain imperfect likeness to God, both as regards his being created to God's image and as regards His being created unto the likeness of grace. Therefore in both ways man can be called His son, both because he is created to His image and because he is likened to Him by grace. Now, it must be observed that what is said in its perfect sense of a thing should not be said thereof in its imperfect sense: thus, because Socrates is said to be naturally a man, in the proper sense of "man," never is he called man in the sense in which the portrait of a man is called a man, although, perhaps, he may resemble another man. Now, Christ is the Son of God in the perfect sense of sonship. Wherefore, although in His human nature He was created and justified, He ought not to be called the Son of God, either in respect of His being created or of His being justified, but only in respect of His eternal generation, by reason of which He is the Son of the Father alone. Therefore nowise should Christ be called the Son of the Holy Ghost, nor even of the whole Trinity.
+_I answer that,_ The words "fatherhood," "motherhood," and "sonship," result from generation; yet not from any generation, but from that of living things, especially animals. For we do not say that fire generated is the son of the fire generating it, except, perhaps, metaphorically; we speak thus only of animals in whom generation is more perfect. Nevertheless, the word "son" is not applied to everything generated in animals, but only to that which is generated into likeness of the generator. Wherefore, as Augustine says
+(Enchiridion xxxix), we do not say that a hair which is generated in a man is his son; nor do we say that a man who is born is the son of the seed; for neither is the hair like the man nor is the man born like the seed, but like the man who begot him. And if the likeness be perfect, the sonship is perfect, whether in God or in man. But if the likeness be imperfect, the sonship is imperfect. Thus in man there is a certain imperfect likeness to God, both as regards his being created to God's image and as regards His being created unto the likeness of grace. Therefore in both ways man can be called His son, both because he is created to His image and because he is likened to Him by grace. Now, it must be observed that what is said in its perfect sense of a thing should not be said thereof in its imperfect sense: thus, because Socrates is said to be naturally a man, in the proper sense of "man," never is he called man in the sense in which the portrait of a man is called a man, although, perhaps, he may resemble another man. Now, Christ is the Son of God in the perfect sense of sonship. Wherefore, although in His human nature He was created and justified, He ought not to be called the Son of God, either in respect of His being created or of His being justified, but only in respect of His eternal generation, by reason of which He is the Son of the Father alone. Therefore nowise should Christ be called the Son of the Holy Ghost, nor even of the whole Trinity.
 
 Reply Obj. 1: Christ was conceived of the Virgin Mary, who supplied the matter of His conception unto likeness of species. For this reason He is called her Son. But as man He was conceived of the Holy Ghost as the active principle of His conception, but not unto likeness of species, as a man is born of his father. Therefore Christ is not called the Son of the Holy Ghost.
 
@@ -5359,7 +5523,8 @@ _On the contrary,_ The active principle in generation is called the "seminal vir
 
 _I answer that,_ Some say that the Blessed Virgin cooperated actively in Christ's conception, both by natural and by a supernatural power.
 By natural power, because they hold that in all natural matter there is an active principle; otherwise they believe that there would be no such thing as natural transformation. But in this they are deceived.
-Because a transformation is said to be natural by reason not only of an active but also of a passive intrinsic principle: for the Philosopher says expressly (Phys. viii) that in heavy and light things there is a passive, and not an active, principle of natural movement. Nor is it possible for matter to be active in its own formation, since it is not in act. Nor, again, is it possible for anything to put itself in motion except it be divided into two parts, one being the mover, the other being moved: which happens in animate things only, as is proved _Phys._ viii.
+Because a transformation is said to be natural by reason not only of an active but also of a passive intrinsic principle: for the
+Philosopher says expressly (Phys. viii) that in heavy and light things there is a passive, and not an active, principle of natural movement. Nor is it possible for matter to be active in its own formation, since it is not in act. Nor, again, is it possible for anything to put itself in motion except it be divided into two parts, one being the mover, the other being moved: which happens in animate things only, as is proved _Phys._ viii.
 
 By a supernatural power, because they say that the mother requires not only to supply the matter, which is the menstrual blood, but also the semen, which, being mingled with that of the male, has an active power in generation. And since in the Blessed Virgin there was no resolution of semen, by reason of her inviolate virginity, they say that the Holy Ghost supernaturally bestowed on her an active power in the conception of Christ's body, which power other mothers have by reason of the semen resolved. But this cannot stand, because, since "each thing is on account of its operation" (De Coel. ii), nature would not, for the purpose of the act of generation, distinguish the male and female sexes, unless the action of the male were distinct from that of the female. Now, in generation there are two distinct operations--that of the agent and that of the patient. Wherefore it follows that the entire active operation is on the part of the male, and the passive on the part of the female. For this reason in plants, where both forces are mingled, there is no distinction of male and female.
 
@@ -5374,7 +5539,8 @@ Reply Obj. 3: In order for a transformation to be natural, there is no need for 
 
 QUESTION 33
 
-OF THE MODE AND ORDER OF CHRIST'S CONCEPTION (In Four Articles)
+OF THE MODE AND ORDER OF CHRIST'S CONCEPTION
+(In Four Articles)
 
 We have now to consider the mode and order of Christ's conception, concerning which there are four points of inquiry:
 
@@ -5389,7 +5555,8 @@ _______________________
 
 FIRST ARTICLE [III, Q. 33, Art. 1]
 
-Whether Christ's Body Was Formed in the First Instant of Its Conception?
+Whether Christ's Body Was Formed in the First Instant of Its
+Conception?
 
 Objection 1: It would seem that Christ's body was not formed in the first instant of its conception. For it is written (John 2:20):
 "Six-and-forty years was this Temple in building"; on which words Augustine comments as follows (De Trin. iv): "This number applies manifestly to the perfection of our Lord's body." He says, further (QQ. lxxxiii, qu. 56): "It is not without reason that the Temple, which was a type of His body, is said to have been forty-six years in building: so that as many years as it took to build the Temple, in so many days was our Lord's body perfected." Therefore Christ's body was not perfectly formed in the first instant of its conception.
@@ -5418,7 +5585,8 @@ Reply Obj. 4: Increase is caused by the augmentative power of that which is the 
 
 SECOND ARTICLE [III, Q. 33, Art. 2]
 
-Whether Christ's Body Was Animated in the First Instant of Its Conception?
+Whether Christ's Body Was Animated in the First Instant of Its
+Conception?
 
 Objection 1: It would seem that Christ's body was not animated in the first instant of its conception. For Pope Leo says (Ep. ad Julian.):
 "Christ's flesh was not of another nature than ours: nor was the beginning of His animation different from that of other men." But the soul is not infused into other men at the first instant of their conception. Therefore neither should Christ's soul have been infused into His body in the first instant of its conception.
@@ -5432,7 +5600,8 @@ _On the contrary,_ Damascene says (De Fide Orth. iii): "At the very instant that
 _I answer that,_ For the conception to be attributed to the very Son of God, as we confess in the Creed, when we say, "who was conceived by the Holy Ghost," we must needs say that the body itself, in being conceived, was assumed by the Word of God. Now it has been shown above (Q. 6, AA. 1, 2) that the Word of God assumed the body by means of the soul, and the soul by means of the spirit, i.e. the intellect.
 Wherefore in the first instant of its conception Christ's body must needs have been animated by the rational soul.
 
-Reply Obj. 1: The beginning of the infusion of the soul may be considered in two ways. First, in regard to the disposition of the body. And thus, the beginning of the infusion of the soul into Christ's body was the same as in other men's bodies: for just as the soul is infused into another man's body as soon as it is formed, so was it with Christ. Secondly, this beginning may be considered merely in regard to time. And thus, because Christ's body was perfectly formed in a shorter space of time, so after a shorter space of time was it animated.
+Reply Obj. 1: The beginning of the infusion of the soul may be considered in two ways. First, in regard to the disposition of the body. And thus, the beginning of the infusion of the soul into
+Christ's body was the same as in other men's bodies: for just as the soul is infused into another man's body as soon as it is formed, so was it with Christ. Secondly, this beginning may be considered merely in regard to time. And thus, because Christ's body was perfectly formed in a shorter space of time, so after a shorter space of time was it animated.
 
 Reply Obj. 2: The soul requires due quantity in the matter into which it is infused: but this quantity allows of a certain latitude because it is not fixed to a certain amount. Now the quantity that a body has when the soul is first infused into it is in proportion to the perfect quantity to which it will attain by development: that is to say, men of greater stature have greater bodies at the time of first animation. But Christ at the perfect age was of becoming and middle stature: in proportion to which was the quantity of His body at the time when other men's bodies are animated; though it was less than theirs at the first instant of His conception. Nevertheless that quantity was not too small to safeguard the nature of an animated body; since it would have sufficed for the animation of a small man's body.
 
@@ -5472,7 +5641,8 @@ Obj. 2: Further, no creature can be the cause of a miraculous effect.
 But Christ's conception is attributed to the Blessed Virgin, who is a mere creature: for we say that the Virgin conceived Christ. Therefore it seems that His conception was not miraculous, but natural.
 
 Obj. 3: Further, for a transformation to be natural, it is enough that the passive principle be natural, as stated above (Q. 32, A. 4).
-But in Christ's conception the passive principle on the part of His Mother was natural, as we have shown (Q. 32, A. 4). Therefore Christ's conception was natural.
+But in Christ's conception the passive principle on the part of His Mother was natural, as we have shown (Q. 32, A. 4). Therefore
+Christ's conception was natural.
 
 _On the contrary,_ Dionysius says (Ep. ad Caium Monach.): "Christ does in a superhuman way those things that pertain to man: this is shown in the miraculous virginal conception."
 
@@ -5486,7 +5656,8 @@ Reply Obj. 3: A natural passive principle suffices for a transformation to be na
 
 QUESTION 34
 
-OF THE PERFECTION OF THE CHILD CONCEIVED (In Four Articles)
+OF THE PERFECTION OF THE CHILD CONCEIVED
+(In Four Articles)
 
 We must now consider the perfection of the child conceived: and concerning this there are four points of inquiry:
 
@@ -5532,9 +5703,11 @@ Since, therefore, Christ's soul began to exist in the first instant of His conce
 Obj. 2: Further, the use of free-will consists in choice. But choice presupposes the deliberation of counsel: for the Philosopher says (Ethic. iii) that choice is "the desire of what has been previously the object of deliberation." Therefore it seems impossible that Christ should have had the use of free-will in the first instant of His conception.
 
 Obj. 3: Further, the free-will is "a faculty of the will and reason," as stated in the First Part (Q. 83, A. 2, Obj. 2): consequently the use of free-will is an act of the will and the reason or intellect.
-But the act of the intellect presupposes an act of the senses; and this cannot exist without proper disposition of the organs--a condition which would seem impossible in the first instant of Christ's conception. Therefore it seems that Christ could not have the use of free-will at the first instant of His conception.
+But the act of the intellect presupposes an act of the senses; and this cannot exist without proper disposition of the organs--a condition which would seem impossible in the first instant of
+Christ's conception. Therefore it seems that Christ could not have the use of free-will at the first instant of His conception.
 
-_On the contrary,_ Augustine says in his book on the Trinity (Gregory: Regist. ix, Ep. 61): "As soon as the Word entered the womb, while retaining the reality of His Nature, He was made flesh, and a perfect man." But a perfect man has the use of free-will. Therefore Christ had the use of free-will in the first instant of His conception.
+_On the contrary,_ Augustine says in his book on the Trinity
+(Gregory: Regist. ix, Ep. 61): "As soon as the Word entered the womb, while retaining the reality of His Nature, He was made flesh, and a perfect man." But a perfect man has the use of free-will. Therefore Christ had the use of free-will in the first instant of His conception.
 
 _I answer that,_ As stated above (A. 1), spiritual perfection was becoming to the human nature which Christ took, which perfection He attained not by making progress, but by receiving it from the very first. Now ultimate perfection does not consist in power or habit, but in operation; wherefore it is said (De Anima ii, text. 5) that operation is a "second act." We must, therefore, say that in the first instant of His conception Christ had that operation of the soul which can be had in an instant. And such is the operation of the will and intellect, in which the use of free-will consists. For the operation of the intellect and will is sudden and instantaneous, much more, indeed, than corporeal vision; inasmuch as to understand, to will, and to feel, are not movements that may be described as "acts of an imperfect being," which attains perfection successively, but are "the acts of an already perfect being," as is said, _De Anima_ iii, text. 28. We must therefore say that Christ had the use of free-will in the first instant of His conception.
 
@@ -5593,7 +5766,8 @@ Reply Obj. 3: Since Christ was both God and man, He had, even in His humanity, s
 
 QUESTION 35
 
-OF CHRIST'S NATIVITY (In Eight Articles)
+OF CHRIST'S NATIVITY
+(In Eight Articles)
 
 After considering Christ's conception, we must treat of His nativity.
 First, as to the nativity itself; secondly, as to His manifestation after birth.
@@ -5621,7 +5795,8 @@ FIRST ARTICLE [III, Q. 35, Art. 1]
 
 Whether Nativity Regards the Nature Rather Than the Person?
 
-Objection 1: It would seem that nativity regards the nature rather than the person. For Augustine [*Fulgentius] says (De Fide ad Petrum): "The eternal Divine Nature could not be conceived and born of human nature, except in a true human nature." Consequently it becomes the Divine Nature to be conceived and born by reason of the human nature. Much more, therefore, does it regard human nature itself.
+Objection 1: It would seem that nativity regards the nature rather than the person. For Augustine [*Fulgentius] says (De Fide ad
+Petrum): "The eternal Divine Nature could not be conceived and born of human nature, except in a true human nature." Consequently it becomes the Divine Nature to be conceived and born by reason of the human nature. Much more, therefore, does it regard human nature itself.
 
 Obj. 2: Further, according to the Philosopher (Metaph. v), "nature" is so denominated from "nativity." But things are denominated from one another by reason of some likeness. Therefore it seems that nativity regards the nature rather than the person.
 
@@ -5653,7 +5828,8 @@ Obj. 4: Further, what is born by two nativities is born twice. But this proposit
 
 _On the contrary,_ Damascene says (De Fide Orth. iii): "We confess two nativities in Christ: one of the Father--eternal; and one which occurred in these latter times for our sake."
 
-_I answer that,_ As stated above (A. 1), nature is compared to nativity, as the terminus to movement or change. Now, movement is diversified according to the diversity of its termini, as the Philosopher shows (Phys. v). But, in Christ there is a twofold nature: one which He received of the Father from eternity, the other which He received from His Mother in time. Therefore we must needs attribute to Christ a twofold nativity: one by which He was born of the Father from all eternity; one by which He was born of His Mother in time.
+_I answer that,_ As stated above (A. 1), nature is compared to nativity, as the terminus to movement or change. Now, movement is diversified according to the diversity of its termini, as the
+Philosopher shows (Phys. v). But, in Christ there is a twofold nature: one which He received of the Father from eternity, the other which He received from His Mother in time. Therefore we must needs attribute to Christ a twofold nativity: one by which He was born of the Father from all eternity; one by which He was born of His Mother in time.
 
 Reply Obj. 1: This was the argument of a certain heretic, Felician, and is solved thus by Augustine (Contra Felic. xii). "Let us suppose," says he, "as many maintain, that in the world there is a universal soul, which, by its ineffable movement, so gives life to all seed, that it is not compounded with things begotten, but bestows life that they may be begotten. Without doubt, when this soul reaches the womb, being intent on fashioning the passible matter to its own purpose, it unites itself to the personality thereof, though manifestly it is not of the same substance; and thus of the active soul and passive matter, one man is made out of two substances. And so we confess that the soul is born from out the womb; but not as though, before birth, it was nothing at all in itself. Thus, then, but in a way much more sublime, the Son of God was born as man, just as the soul is held to be born together with the body: not as though they both made one substance, but that from both, one person results.
 Yet we do not say that the Son of God began thus to exist: lest it be thought that His Divinity is temporal. Nor do we acknowledge the flesh of the Son of God to have been from eternity: lest it be thought that He took, not a true human body, but some resemblance thereof."
@@ -5695,13 +5871,16 @@ Whether the Blessed Virgin should be called the Mother of God?
 
 Objection 1: It would seem that the Blessed Virgin should not be called the Mother of God. For in the Divine mysteries we should not make any assertion that is not taken from Holy Scripture. But we read nowhere in Holy Scripture that she is the mother or parent of God, but that she is the "mother of Christ" or of "the Child," as may be seen from Matt. 1:18. Therefore we should not say that the Blessed Virgin is the Mother of God.
 
-Obj. 2: Further, Christ is called God in respect of His Divine Nature. But the Divine Nature did not first originate from the Virgin. Therefore the Blessed Virgin should not be called the Mother of God.
+Obj. 2: Further, Christ is called God in respect of His Divine
+Nature. But the Divine Nature did not first originate from the
+Virgin. Therefore the Blessed Virgin should not be called the Mother of God.
 
 Obj. 3: Further, the word "God" is predicated in common of Father, Son, and Holy Ghost. If, therefore, the Blessed Virgin is Mother of God it seems to follow that she was the Mother of Father, Son, and Holy Ghost, which cannot be allowed. Therefore the Blessed Virgin should not be called Mother of God.
 
 _On the contrary,_ In the chapters of Cyril, approved in the Council of Ephesus (P. 1, Cap. xxvi), we read: "If anyone confess not that the Emmanuel is truly God, and that for this reason the Holy Virgin is the Mother of God, since she begot of her flesh the Word of God made flesh, let him be anathema."
 
-_I answer that,_ As stated above (Q. 16, A. 1), every word that signifies a nature in the concrete can stand for any hypostasis of that nature. Now, since the union of the Incarnation took place in the hypostasis, as above stated (Q. 2, A. 3), it is manifest that this word "God" can stand for the hypostasis, having a human and a Divine nature. Therefore whatever belongs to the Divine and to the human nature can be attributed to that Person: both when a word is employed to stand for it, signifying the Divine Nature, and when a word is used signifying the human nature. Now, conception and birth are attributed to the person and hypostasis in respect of that nature in which it is conceived and born. Since, therefore, the human nature was taken by the Divine Person in the very beginning of the conception, as stated above (Q. 33, A. 3), it follows that it can be truly said that God was conceived and born of the Virgin. Now from this is a woman called a man's mother, that she conceived him and gave birth to him. Therefore the Blessed Virgin is truly called the Mother of God. For the only way in which it could be denied that the Blessed Virgin is the Mother of God would be either if the humanity were first subject to conception and birth, before this man were the Son of God, as Photinus said; or if the humanity were not assumed unto unity of the Person or hypostasis of the Word of God, as Nestorius maintained. But both of these are erroneous. Therefore it is heretical to deny that the Blessed Virgin is the Mother of God.
+_I answer that,_ As stated above (Q. 16, A. 1), every word that signifies a nature in the concrete can stand for any hypostasis of that nature. Now, since the union of the Incarnation took place in the hypostasis, as above stated (Q. 2, A. 3), it is manifest that this word "God" can stand for the hypostasis, having a human and a Divine nature. Therefore whatever belongs to the Divine and to the human nature can be attributed to that Person: both when a word is employed to stand for it, signifying the Divine Nature, and when a word is used signifying the human nature. Now, conception and birth are attributed to the person and hypostasis in respect of that nature in which it is conceived and born. Since, therefore, the human nature was taken by the Divine Person in the very beginning of the conception, as stated above (Q. 33, A. 3), it follows that it can be truly said that God was conceived and born of the Virgin. Now from this is a woman called a man's mother, that she conceived him and gave birth to him. Therefore the Blessed Virgin is truly called the Mother of God. For the only way in which it could be denied that the Blessed Virgin is the Mother of God would be either if the humanity were first subject to conception and birth, before this man were the Son of God, as Photinus said; or if the humanity were not assumed unto unity of the Person or hypostasis of the Word of God, as
+Nestorius maintained. But both of these are erroneous. Therefore it is heretical to deny that the Blessed Virgin is the Mother of God.
 
 Reply Obj. 1: This was an argument of Nestorius, and it is solved by saying that, although we do not find it said expressly in Scripture that the Blessed Virgin is the Mother of God, yet we do find it expressly said in Scripture that "Jesus Christ is true God," as may be seen 1 John 5:20, and that the Blessed Virgin is the "Mother of Jesus Christ," which is clearly expressed Matt. 1:18. Therefore, from the words of Scripture it follows of necessity that she is the Mother of God.
 
@@ -5750,7 +5929,8 @@ Objection 1: It would seem that Christ was not born without His Mother suffering
 Obj. 2: Further, the end is proportionate to the beginning. But Christ ended His life in pain, according to Isa. 53:4: "Surely . . .
 He hath carried our sorrows." Therefore it seems that His nativity was not without the pains of childbirth.
 
-Obj. 3: Further, in the book on the birth of our Saviour [*Protevangelium Jacobi xix, xx] it is related that midwives were present at Christ's birth; and they would be wanted by reason of the mother's suffering pain. Therefore it seems that the Blessed Virgin suffered pain in giving birth to her Child.
+Obj. 3: Further, in the book on the birth of our Saviour
+[*Protevangelium Jacobi xix, xx] it is related that midwives were present at Christ's birth; and they would be wanted by reason of the mother's suffering pain. Therefore it seems that the Blessed Virgin suffered pain in giving birth to her Child.
 
 _On the contrary,_ Augustine says (Serm. de Nativ.
 [*Supposititious]), addressing himself to the Virgin-Mother: "In conceiving thou wast all pure, in giving birth thou wast without pain."
@@ -5760,7 +5940,8 @@ Consequently there was no pain in that birth, as neither was there any corruptio
 
 Reply Obj. 1: The pains of childbirth in the woman follow from the mingling of the sexes. Wherefore (Gen. 3:16) after the words, "in sorrow shalt thou bring forth children," the following are added: "and thou shalt be under thy husband's power." But, as Augustine says (Serm. de Assumpt. B. Virg., [*Supposititious]), from this sentence we must exclude the Virgin-Mother of God; who, "because she conceived Christ without the defilement of sin, and without the stain of sexual mingling, therefore did she bring Him forth without pain, without violation of her virginal integrity, without detriment to the purity of her maidenhood." Christ, indeed, suffered death, but through His own spontaneous desire, in order to atone for us, not as a necessary result of that sentence, for He was not a debtor unto death.
 
-Reply Obj. 2: As "by His death" Christ "destroyed our death" [*Preface of the Mass in Paschal-time], so by His pains He freed us from our pains; and so He wished to die a painful death. But the mother's pains in childbirth did not concern Christ, who came to atone for our sins. And therefore there was no need for His Mother to suffer in giving birth.
+Reply Obj. 2: As "by His death" Christ "destroyed our death"
+[*Preface of the Mass in Paschal-time], so by His pains He freed us from our pains; and so He wished to die a painful death. But the mother's pains in childbirth did not concern Christ, who came to atone for our sins. And therefore there was no need for His Mother to suffer in giving birth.
 
 Reply Obj. 3: We are told (Luke 2:7) that the Blessed Virgin herself "wrapped up in swaddling clothes" the Child whom she had brought forth, "and laid Him in a manger." Consequently the narrative of this book, which is apocryphal, is untrue. Wherefore Jerome says (Adv. Helvid. iv): "No midwife was there, no officious women interfered. She was both mother and midwife. 'With swaddling clothes,' says he, 'she wrapped up the child, and laid Him in a manger.'" These words prove the falseness of the apocryphal ravings. _______________________
 
@@ -5777,7 +5958,9 @@ Obj. 3: Further, for this was our Lord born into the world, that He might make k
 
 _On the contrary,_ It is written (Mic. 5:2): "And thou, Bethlehem, Ephrata . . . out of thee shall He come forth unto Me, that is to be the ruler in Israel."
 
-_I answer that,_ Christ willed to be born in Bethlehem for two reasons. First, because "He was made . . . of the seed of David according to the flesh," as it is written (Rom. 1:3); to whom also was a special promise made concerning Christ; according to 2 Kings 23:1: "The man to whom it was appointed concerning the Christ of the God of Jacob . . . said." Therefore He willed to be born at Bethlehem, where David was born, in order that by the very birthplace the promise made to David might be shown to be fulfilled. The Evangelist points this out by saying: "Because He was of the house and of the family of David." Secondly, because, as Gregory says (Hom. viii in Evang.): "Bethlehem is interpreted 'the house of bread.' It is Christ Himself who said, 'I am the living Bread which came down from heaven.'"
+_I answer that,_ Christ willed to be born in Bethlehem for two reasons. First, because "He was made . . . of the seed of David according to the flesh," as it is written (Rom. 1:3); to whom also was a special promise made concerning Christ; according to 2 Kings 23:1: "The man to whom it was appointed concerning the Christ of the God of Jacob . . . said." Therefore He willed to be born at
+Bethlehem, where David was born, in order that by the very birthplace the promise made to David might be shown to be fulfilled. The
+Evangelist points this out by saying: "Because He was of the house and of the family of David." Secondly, because, as Gregory says (Hom. viii in Evang.): "Bethlehem is interpreted 'the house of bread.' It is Christ Himself who said, 'I am the living Bread which came down from heaven.'"
 
 Reply Obj. 1: As David was born in Bethlehem, so also did he choose Jerusalem to set up his throne there, and to build there the Temple of God, so that Jerusalem was at the same time a royal and a priestly city. Now, Christ's priesthood and kingdom were "consummated" principally in His Passion. Therefore it was becoming that He should choose Bethlehem for His Birthplace and Jerusalem for the scene of His Passion.
 
@@ -5806,11 +5989,13 @@ _I answer that,_ There is this difference between Christ and other men, that, wh
 
 Reply Obj. 1: Christ came in order to bring us back from a state of bondage to a state of liberty. And therefore, as He took our mortal nature in order to restore us to life, so, as Bede says (Super Luc. ii, 4, 5), "He deigned to take flesh at such a time that, shortly after His birth, He would be enrolled in Caesar's census, and thus submit Himself to bondage for the sake of our liberty."
 
-Moreover, at that time, when the whole world lived under one ruler, peace abounded on the earth. Therefore it was a fitting time for the birth of Christ, for "He is our peace, who hath made both one," as it is written (Eph. 2:14). Wherefore Jerome says on Isa. 2:4: "If we search the page of ancient history, we shall find that throughout the whole world there was discord until the twenty-eighth year of Augustus Caesar: but when our Lord was born, all war ceased"; according to Isa. 2:4: "Nation shall not lift up sword against nation."
+Moreover, at that time, when the whole world lived under one ruler, peace abounded on the earth. Therefore it was a fitting time for the birth of Christ, for "He is our peace, who hath made both one," as it is written (Eph. 2:14). Wherefore Jerome says on Isa. 2:4: "If we search the page of ancient history, we shall find that throughout the whole world there was discord until the twenty-eighth year of
+Augustus Caesar: but when our Lord was born, all war ceased"; according to Isa. 2:4: "Nation shall not lift up sword against nation."
 
 Again, it was fitting that Christ should be born while the world was governed by one ruler, because "He came to gather His own [Vulg.: 'the children of God'] together in one" (John 11:52), that there might be "one fold and one shepherd" (John 10:16).
 
-Reply Obj. 2: Christ wished to be born during the reign of a foreigner, that the prophecy of Jacob might be fulfilled (Gen. 49:10): "The sceptre shall not be taken away from Juda, nor a ruler from his thigh, till He come that is to be sent." Because, as Chrysostom says (Hom. ii in Matth. [*Opus Imperf., falsely ascribed to Chrysostom]), as long as the Jewish "people was governed by Jewish kings, however wicked, prophets were sent for their healing. But now that the Law of God is under the power of a wicked king, Christ is born; because a grave and hopeless disease demanded a more skilful physician."
+Reply Obj. 2: Christ wished to be born during the reign of a foreigner, that the prophecy of Jacob might be fulfilled (Gen. 49:10): "The sceptre shall not be taken away from Juda, nor a ruler from his thigh, till He come that is to be sent." Because, as
+Chrysostom says (Hom. ii in Matth. [*Opus Imperf., falsely ascribed to Chrysostom]), as long as the Jewish "people was governed by Jewish kings, however wicked, prophets were sent for their healing. But now that the Law of God is under the power of a wicked king, Christ is born; because a grave and hopeless disease demanded a more skilful physician."
 
 Reply Obj. 3: As says the author of the book _De Qq. Nov. et Vet.
 Test.,_ "Christ wished to be born, when the light of day begins to increase in length," so as to show that He came in order that man might come nearer to the Divine Light, according to Luke 1:79: "To enlighten them that sit in darkness and in the shadow of death."
@@ -5819,7 +6004,8 @@ In like manner He chose to be born in the rough winter season, that He might beg
 
 QUESTION 36
 
-OF THE MANIFESTATION OF THE NEWLY BORN CHRIST (In Eight Articles)
+OF THE MANIFESTATION OF THE NEWLY BORN CHRIST
+(In Eight Articles)
 
 We must now consider the manifestation of the newly born Christ: concerning which there are eight points of inquiry:
 
@@ -5876,7 +6062,8 @@ Obj. 2: Further, before Christ was born, His future birth was made known to the 
 
 Obj. 3: Further, no wise man makes known that from which arise disturbance and harm to others. But, when Christ's birth was made known, disturbance arose: for it is written (Matt. 2:3) that "King Herod, hearing" of Christ's birth, "was troubled, and all Jerusalem with him." Moreover, this brought harm to others; because it was the occasion of Herod's killing "all the male children that were in Bethlehem . . . from two years old and under." Therefore it seems unfitting for Christ's birth to have been made known to anyone.
 
-_On the contrary,_ Christ's birth would have been profitable to none if it had been hidden from all. But it behooved Christ's birth to be profitable: else He were born in vain. Therefore it seems that Christ's birth should have been made known to some.
+_On the contrary,_ Christ's birth would have been profitable to none if it had been hidden from all. But it behooved Christ's birth to be profitable: else He were born in vain. Therefore it seems that
+Christ's birth should have been made known to some.
 
 _I answer that,_ As the Apostle says (Rom. 13:1) "what is of God is well ordered." Now it belongs to the order of Divine wisdom that God's gifts and the secrets of His wisdom are not bestowed on all equally, but to some immediately, through whom they are made known to others. Wherefore, with regard to the mystery of the Resurrection it is written (Acts 10:40, 41): "God . . . gave" Christ rising again "to be made manifest, not to all the people, but to witnesses pre-ordained by God." Consequently, that His birth might be consistent with this, it should have been made known, not to all, but to some, through whom it could be made known to others.
 
@@ -5910,15 +6097,19 @@ Obj. 5: Further, Christ was born of a Virgin-Mother, and was as yet a little chi
 _On the contrary,_ It is written (John 13:18): "I know whom I have chosen." But what is done by God's wisdom is done becomingly.
 Therefore those to whom Christ's birth was made known were suitably chosen.
 
-_I answer that,_ Salvation, which was to be accomplished by Christ, concerns all sorts and conditions of men: because, as it is written (Col. 3:11), in Christ "there is neither male nor female, [*These words are in reality from Gal. 3:28] neither Gentile nor Jew . . . bond nor free," and so forth. And in order that this might be foreshadowed in Christ's birth, He was made known to men of all conditions. Because, as Augustine says in a sermon on the Epiphany (32 de Temp.), "the shepherds were Israelites, the Magi were Gentiles. The former were nigh to Him, the latter far from Him. Both hastened to Him together as to the cornerstone." There was also another point of contrast: for the Magi were wise and powerful; the shepherds simple and lowly. He was also made known to the righteous as Simeon and Anna; and to sinners, as the Magi. He was made known both to men, and to women--namely, to Anna--so as to show no condition of men to be excluded from Christ's redemption.
+_I answer that,_ Salvation, which was to be accomplished by Christ, concerns all sorts and conditions of men: because, as it is written (Col. 3:11), in Christ "there is neither male nor female, [*These words are in reality from Gal. 3:28] neither Gentile nor Jew . . . bond nor free," and so forth. And in order that this might be foreshadowed in Christ's birth, He was made known to men of all conditions. Because, as Augustine says in a sermon on the Epiphany (32 de Temp.), "the shepherds were Israelites, the Magi were
+Gentiles. The former were nigh to Him, the latter far from Him. Both hastened to Him together as to the cornerstone." There was also another point of contrast: for the Magi were wise and powerful; the shepherds simple and lowly. He was also made known to the righteous as Simeon and Anna; and to sinners, as the Magi. He was made known both to men, and to women--namely, to Anna--so as to show no condition of men to be excluded from Christ's redemption.
 
-Reply Obj. 1: That manifestation of Christ's birth was a kind of foretaste of the full manifestation which was to come. And as in the later manifestation the first announcement of the grace of Christ was made by Him and His Apostles to the Jews and afterwards to the Gentiles, so the first to come to Christ were the shepherds, who were the first-fruits of the Jews, as being near to Him; and afterwards came the Magi from afar, who were "the first-fruits of the Gentiles," as Augustine says (Serm. 30 de Temp. cc.).
+Reply Obj. 1: That manifestation of Christ's birth was a kind of foretaste of the full manifestation which was to come. And as in the later manifestation the first announcement of the grace of Christ was made by Him and His Apostles to the Jews and afterwards to the
+Gentiles, so the first to come to Christ were the shepherds, who were the first-fruits of the Jews, as being near to Him; and afterwards came the Magi from afar, who were "the first-fruits of the Gentiles," as Augustine says (Serm. 30 de Temp. cc.).
 
 Reply Obj. 2: As Augustine says in a sermon on the Epiphany (Serm. 30 de Temp.): "As unskilfulness predominates in the rustic manners of the shepherd, so ungodliness abounds in the profane rites of the Magi. Yet did this Corner-Stone draw both to Itself; inasmuch as He came 'to choose the foolish things that He might confound the wise,' and 'not to call the just, but sinners,'" so that "the proud might not boast, nor the weak despair." Nevertheless, there are those who say that these Magi were not wizards, but wise astronomers, who are called Magi among the Persians or Chaldees.
 
-Reply Obj. 3: As Chrysostom says [*Hom. ii in Matth. in the Opus Imperf., among the supposititious works of Chrysostom]: "The Magi came from the east, because the first beginning of faith came from the land where the day is born; since faith is the light of the soul." Or, "because all who come to Christ come from Him and through Him": whence it is written (Zech. 6:12): "Behold a Man, the Orient is His name." Now, they are said to come from the east literally, either because, as some say, they came from the farthest parts of the east, or because they came from the neighboring parts of Judea that lie to the east of the region inhabited by the Jews. Yet it is to be believed that certain signs of Christ's birth appeared also in other parts of the world: thus, at Rome the river flowed with oil [*Eusebius, Chronic. II, Olymp. 185]; and in Spain three suns were seen, which gradually merged into one [*Cf. Eusebius, Chronic. II, Olymp. 184].
+Reply Obj. 3: As Chrysostom says [*Hom. ii in Matth. in the Opus Imperf., among the supposititious works of Chrysostom]: "The Magi came from the east, because the first beginning of faith came from the land where the day is born; since faith is the light of the soul." Or, "because all who come to Christ come from Him and through Him": whence it is written (Zech. 6:12): "Behold a Man, the Orient is His name." Now, they are said to come from the east literally, either because, as some say, they came from the farthest parts of the east, or because they came from the neighboring parts of Judea that lie to the east of the region inhabited by the Jews. Yet it is to be believed that certain signs of Christ's birth appeared also in other parts of the world: thus, at Rome the river flowed with oil
+[*Eusebius, Chronic. II, Olymp. 185]; and in Spain three suns were seen, which gradually merged into one [*Cf. Eusebius, Chronic. II, Olymp. 184].
 
-Reply Obj. 4: As Chrysostom observes (Theophylact., Enarr. in Luc. ii, 8), the angel who announced Christ's birth did not go to Jerusalem, nor did he seek the Scribes and Pharisees, for they were corrupted, and full of ill-will. But the shepherds were single-minded, and were like the patriarchs and Moses in their mode of life.
+Reply Obj. 4: As Chrysostom observes (Theophylact., Enarr. in Luc. ii, 8), the angel who announced Christ's birth did not go to
+Jerusalem, nor did he seek the Scribes and Pharisees, for they were corrupted, and full of ill-will. But the shepherds were single-minded, and were like the patriarchs and Moses in their mode of life.
 
 Moreover, these shepherds were types of the Doctors of the Church, to whom are revealed the mysteries of Christ that were hidden from the Jews.
 
@@ -5960,9 +6151,11 @@ Obj. 4: Further, a sign should be certain, in order that something be made known
 
 _On the contrary,_ It is written (Deut. 32:4): "The works of God are perfect." But this manifestation is the work of God. Therefore it was accomplished by means of suitable signs.
 
-_I answer that,_ As knowledge is imparted through a syllogism from something which we know better, so knowledge given by signs must be conveyed through things which are familiar to those to whom the knowledge is imparted. Now, it is clear that the righteous have, through the spirit of prophecy, a certain familiarity with the interior instinct of the Holy Ghost, and are wont to be taught thereby, without the guidance of sensible signs. Whereas others, occupied with material things, are led through the domain of the senses to that of the intellect. The Jews, however, were accustomed to receive Divine answers through the angels; through whom they also received the Law, according to Acts 7:53: "You [Vulg.: 'who'] . . . have received the Law by the disposition of angels." And the Gentiles, especially astrologers, were wont to observe the course of the stars. And therefore Christ's birth was made known to the righteous, viz. Simeon and Anna, by the interior instinct of the Holy Ghost, according to Luke 2:26: "He had received an answer from the Holy Ghost that he should not see death before he had seen the Christ of the Lord." But to the shepherds and Magi, as being occupied with material things, Christ's birth was made known by means of visible apparitions. And since this birth was not only earthly, but also, in a way, heavenly, to both (shepherds and Magi) it is revealed through heavenly signs: for, as Augustine says in a sermon on the Epiphany (cciv): "The angels inhabit, and the stars adorn, the heavens: by both, therefore, do the 'heavens show forth the glory of God.'"
+_I answer that,_ As knowledge is imparted through a syllogism from something which we know better, so knowledge given by signs must be conveyed through things which are familiar to those to whom the knowledge is imparted. Now, it is clear that the righteous have, through the spirit of prophecy, a certain familiarity with the interior instinct of the Holy Ghost, and are wont to be taught thereby, without the guidance of sensible signs. Whereas others, occupied with material things, are led through the domain of the senses to that of the intellect. The Jews, however, were accustomed to receive Divine answers through the angels; through whom they also received the Law, according to Acts 7:53: "You [Vulg.: 'who'] . . . have received the Law by the disposition of angels." And the
+Gentiles, especially astrologers, were wont to observe the course of the stars. And therefore Christ's birth was made known to the righteous, viz. Simeon and Anna, by the interior instinct of the Holy Ghost, according to Luke 2:26: "He had received an answer from the Holy Ghost that he should not see death before he had seen the Christ of the Lord." But to the shepherds and Magi, as being occupied with material things, Christ's birth was made known by means of visible apparitions. And since this birth was not only earthly, but also, in a way, heavenly, to both (shepherds and Magi) it is revealed through heavenly signs: for, as Augustine says in a sermon on the Epiphany (cciv): "The angels inhabit, and the stars adorn, the heavens: by both, therefore, do the 'heavens show forth the glory of God.'"
 Moreover, it was not without reason that Christ's birth was made known, by means of angels, to the shepherds, who, being Jews, were accustomed to frequent apparitions of the angels: whereas it was revealed by means of a star to the Magi, who were wont to consider the heavenly bodies. Because, as Chrysostom says (Hom. vi in Matth.):
-"Our Lord deigned to call them through things to which they were accustomed." There is also another reason. For, as Gregory says (Hom. x in Evang.): "To the Jews, as rational beings, it was fitting that a rational animal [*Cf. I, Q. 51, A. 1, ad 2]," viz. an angel, "should preach. Whereas the Gentiles, who were unable to come to the knowledge of God through the reason, were led to God, not by words, but by signs. And as our Lord, when He was able to speak, was announced by heralds who spoke, so before He could speak He was manifested by speechless elements." Again, there is yet another reason. For, as Augustine [*Pope Leo] says in a sermon on the Epiphany: "To Abraham was promised an innumerable progeny, begotten, not of carnal propagation, but of the fruitfulness of faith. For this reason it is compared to the multitude of stars; that a heavenly progeny might be hoped for." Wherefore the Gentiles, "who are thus designated by the stars, are by the rising of a new star stimulated" to seek Christ, through whom they are made the seed of Abraham.
+"Our Lord deigned to call them through things to which they were accustomed." There is also another reason. For, as Gregory says (Hom. x in Evang.): "To the Jews, as rational beings, it was fitting that a rational animal [*Cf. I, Q. 51, A. 1, ad 2]," viz. an angel, "should preach. Whereas the Gentiles, who were unable to come to the knowledge of God through the reason, were led to God, not by words, but by signs. And as our Lord, when He was able to speak, was announced by heralds who spoke, so before He could speak He was manifested by speechless elements." Again, there is yet another reason. For, as Augustine [*Pope Leo] says in a sermon on the
+Epiphany: "To Abraham was promised an innumerable progeny, begotten, not of carnal propagation, but of the fruitfulness of faith. For this reason it is compared to the multitude of stars; that a heavenly progeny might be hoped for." Wherefore the Gentiles, "who are thus designated by the stars, are by the rising of a new star stimulated" to seek Christ, through whom they are made the seed of Abraham.
 
 Reply Obj. 1: That which of itself is hidden needs to be manifested, but not that which in itself is manifest. Now, the flesh of Him who was born was manifest, whereas the Godhead was hidden. And therefore it was fitting that this birth should be made known by angels, who are the ministers of God. Wherefore also a certain "brightness" (Luke 2:9) accompanied the angelic apparition, to indicate that He who was just born was the "Brightness of" the Father's "glory."
 
@@ -5975,7 +6168,8 @@ In the same sense Chrysostom says (Hom. vi in Matth.): "It is not an astronomer'
 Reply Obj. 4: Chrysostom relates (Hom. ii in Matth.) that, according to some apocryphal books, a certain tribe in the far east near the ocean was in the possession of a document written by Seth, referring to this star and to the presents to be offered: which tribe watched attentively for the rising of this star, twelve men being appointed to take observations, who at stated times repaired to the summit of a mountain with faithful assiduity: whence they subsequently perceived the star containing the figure of a small child, and above it the form of a cross.
 
 Or we may say, as may be read in the book _De Qq. Vet. et Nov.
-Test.,_ qu. lxiii, that "these Magi followed the tradition of Balaam," who said, "'A star shall rise out of Jacob.' Wherefore observing this star to be a stranger to the system of this world, they gathered that it was the one foretold by Balaam to indicate the King of the Jews."
+Test.,_ qu. lxiii, that "these Magi followed the tradition of
+Balaam," who said, "'A star shall rise out of Jacob.' Wherefore observing this star to be a stranger to the system of this world, they gathered that it was the one foretold by Balaam to indicate the King of the Jews."
 
 Or again, it may be said with Augustine, in a sermon on the Epiphany (ccclxxiv), that "the Magi had received a revelation through the angels" that the star was a sign of the birth of Christ: and he thinks it probable that these were "good angels; since in adoring Christ they were seeking for salvation."
 
@@ -5993,7 +6187,8 @@ Obj. 3: Further, it is written (Matt. 2:16) that "Herod killed all the male chil
 
 _On the contrary,_ It is written (Dan. 2:21): "He changes time and ages." Consequently the time of the manifestation of Christ's birth seems to have been arranged in a suitable order.
 
-_I answer that,_ Christ's birth was first made known to the shepherds on the very day that He was born. For, as it is written (Luke 2:8, 15, 16): "There were in the same country shepherds watching, and keeping the night-watches over their flock . . . And it came to pass, after the angels departed from them into heaven they [Vulg.: 'the shepherds'] said one to another: Let us go over to Bethlehem . . . and they came with haste." Second in order were the Magi, who came to Christ on the thirteenth day after His birth, on which day is kept the feast of the Epiphany. For if they had come after a year, or even two years, they would not have found Him in Bethlehem, since it is written (Luke 2:39) that "after they had performed all things according to the law of the Lord"--that is to say, after they had offered up the Child Jesus in the Temple--"they returned into Galilee, to their city"--namely, "Nazareth." In the third place, it was made known in the Temple to the righteous on the fortieth day after His birth, as related by Luke (2:22).
+_I answer that,_ Christ's birth was first made known to the shepherds on the very day that He was born. For, as it is written (Luke 2:8, 15, 16): "There were in the same country shepherds watching, and keeping the night-watches over their flock . . . And it came to pass, after the angels departed from them into heaven they [Vulg.: 'the shepherds'] said one to another: Let us go over to Bethlehem . . . and they came with haste." Second in order were the Magi, who came to Christ on the thirteenth day after His birth, on which day is kept the feast of the Epiphany. For if they had come after a year, or even two years, they would not have found Him in Bethlehem, since it is written (Luke 2:39) that "after they had performed all things according to the law of the Lord"--that is to say, after they had offered up the Child Jesus in the Temple--"they returned into
+Galilee, to their city"--namely, "Nazareth." In the third place, it was made known in the Temple to the righteous on the fortieth day after His birth, as related by Luke (2:22).
 
 The reason of this order is that the shepherds represent the apostles and other believers of the Jews, to whom the faith of Christ was made known first; among whom there were "not many mighty, not many noble," as we read 1 Cor. 1:26. Secondly, the faith of Christ came to the "fulness of the Gentiles"; and this is foreshadowed in the Magi.
 Thirdly it came to the fulness of the Jews, which is foreshadowed in the righteous. Wherefore also Christ was manifested to them in the Jewish Temple.
@@ -6058,7 +6253,8 @@ Reply Obj. 2: By proclaiming [Christ King] the Magi foreshadowed the constancy o
 Whence Chrysostom says (Hom. ii in Matth.) that, while they thought of the King who was to come, the Magi feared not the king who was actually present. They had not yet seen Christ, and they were already prepared to die for Him.
 
 Reply Obj. 3: As Augustine says in a sermon on the Epiphany (cc.):
-"The star which led the Magi to the place where the Divine Infant was with His Virgin-Mother could bring them to the town of Bethlehem, in which Christ was born. Yet it hid itself until the Jews also bore testimony of the city in which Christ was to be born: so that, being encouraged by a twofold witness," as Pope Leo says (Serm. xxxiv), "they might seek with more ardent faith Him, whom both the brightness of the star and the authority of prophecy revealed." Thus they "proclaim" that Christ is born, and "inquire where; they believe and ask, as it were, betokening those who walk by faith and desire to see," as Augustine says in a sermon on the Epiphany (cxcix). But the Jews, by indicating to them the place of Christ's birth, "are like the carpenters who built the Ark of Noe, who provided others with the means of escape, and themselves perished in the flood. Those who asked, heard and went their way: the teachers spoke and stayed where they were; like the milestones that point out the way but walk not" (Augustine, Serm. cclxxiii). It was also by God's will that, when they no longer saw the star, the Magi, by human instinct, went to Jerusalem, to seek in the royal city the new-born King, in order that Christ's birth might be publicly proclaimed first in Jerusalem, according to Isa. 2:3: "The Law shall come forth from Sion, and the Word of the Lord from Jerusalem"; and also "in order that by the zeal of the Magi who came from afar, the indolence of the Jews who lived near at hand, might be proved worthy of condemnation" (Remig., Hom. in Matth. ii, 1).
+"The star which led the Magi to the place where the Divine Infant was with His Virgin-Mother could bring them to the town of Bethlehem, in which Christ was born. Yet it hid itself until the Jews also bore testimony of the city in which Christ was to be born: so that, being encouraged by a twofold witness," as Pope Leo says (Serm. xxxiv), "they might seek with more ardent faith Him, whom both the brightness of the star and the authority of prophecy revealed." Thus they
+"proclaim" that Christ is born, and "inquire where; they believe and ask, as it were, betokening those who walk by faith and desire to see," as Augustine says in a sermon on the Epiphany (cxcix). But the Jews, by indicating to them the place of Christ's birth, "are like the carpenters who built the Ark of Noe, who provided others with the means of escape, and themselves perished in the flood. Those who asked, heard and went their way: the teachers spoke and stayed where they were; like the milestones that point out the way but walk not" (Augustine, Serm. cclxxiii). It was also by God's will that, when they no longer saw the star, the Magi, by human instinct, went to Jerusalem, to seek in the royal city the new-born King, in order that Christ's birth might be publicly proclaimed first in Jerusalem, according to Isa. 2:3: "The Law shall come forth from Sion, and the Word of the Lord from Jerusalem"; and also "in order that by the zeal of the Magi who came from afar, the indolence of the Jews who lived near at hand, might be proved worthy of condemnation" (Remig., Hom. in Matth. ii, 1).
 
 Reply Obj. 4: As Chrysostom says (Hom. ii in Matth. [*From the supposititious Opus Imperfectum]): "If the Magi had come in search of an earthly King, they would have been disconcerted at finding that they had taken the trouble to come such a long way for nothing.
 Consequently they would have neither adored nor offered gifts. But since they sought a heavenly King, though they found in Him no signs of royal pre-eminence, yet, content with the testimony of the star alone, they adored: for they saw a man, and they acknowledged a God."
@@ -6066,7 +6262,9 @@ Moreover, they offer gifts in keeping with Christ's greatness: "gold, as to the 
 
 QUESTION 37
 
-OF CHRIST'S CIRCUMCISION, AND OF THE OTHER LEGAL OBSERVANCES ACCOMPLISHED IN REGARD TO THE CHILD CHRIST (In Four Articles)
+OF CHRIST'S CIRCUMCISION, AND OF THE OTHER LEGAL OBSERVANCES
+ACCOMPLISHED IN REGARD TO THE CHILD CHRIST
+(In Four Articles)
 
 We must now consider Christ's circumcision. And since the circumcision is a kind of profession of observing the Law, according to Gal. 5:3: "I testify . . . to every man circumcising himself that he is a debtor to do the whole Law," we shall have at the same time to inquire about the other legal observances accomplished in regard to the Child Christ. Therefore there are four points of inquiry:
 
@@ -6110,7 +6308,8 @@ SECOND ARTICLE [III, Q. 37, Art. 2]
 
 Whether His Name Was Suitably Given to Christ?
 
-Objection 1: It would seem that an unsuitable name was given to Christ. For the Gospel reality should correspond to the prophetic foretelling. But the prophets foretold another name for Christ: for it is written (Isa. 7:14): "Behold a virgin shall conceive and bear a son, and His name shall be called Emmanuel"; and (Isa. 8:3): "Call His name, Hasten to take away the spoils; Make haste to take away the prey"; and (Isa. 9:6): "His name shall be called Wonderful, Counselor God the Mighty, the Father of the world to come, the Prince of Peace"; and (Zech. 6:12): "Behold a Man, the Orient is His name."
+Objection 1: It would seem that an unsuitable name was given to Christ. For the Gospel reality should correspond to the prophetic foretelling. But the prophets foretold another name for Christ: for it is written (Isa. 7:14): "Behold a virgin shall conceive and bear a son, and His name shall be called Emmanuel"; and (Isa. 8:3): "Call His name, Hasten to take away the spoils; Make haste to take away the prey"; and (Isa. 9:6): "His name shall be called Wonderful, Counselor God the Mighty, the Father of the world to come, the Prince of
+Peace"; and (Zech. 6:12): "Behold a Man, the Orient is His name."
 Thus it was unsuitable that His name should be called Jesus.
 
 Obj. 2: Further, it is written (Isa. 62:2): "Thou shalt be called by a new name, which the mouth of the Lord hath named [Vulg.: 'shall name']." But the name Jesus is not a new name, but was given to several in the Old Testament: as may be seen in the genealogy of Christ (Luke 3:29), "Therefore it seems that it was unfitting for His name to be called Jesus."
@@ -6187,15 +6386,19 @@ On the contrary is the authority of Scripture, where it is stated (Luke 2:22) th
 
 _I answer that,_ As the fulness of grace flowed from Christ on to His Mother, so it was becoming that the mother should be like her Son in humility: for "God giveth grace to the humble," as is written James 4:6. And therefore, just as Christ, though not subject to the Law, wished, nevertheless, to submit to circumcision and the other burdens of the Law, in order to give an example of humility and obedience; and in order to show His approval of the Law; and, again, in order to take away from the Jews an excuse for calumniating Him: for the same reasons He wished His Mother also to fulfil the prescriptions of the Law, to which, nevertheless, she was not subject.
 
-Reply Obj. 1: Although the Blessed Virgin had no uncleanness, yet she wished to fulfil the observance of purification, not because she needed it, but on account of the precept of the Law. Thus the Evangelist says pointedly that the days of her purification "according to the Law" were accomplished; for she needed no purification in herself.
+Reply Obj. 1: Although the Blessed Virgin had no uncleanness, yet she wished to fulfil the observance of purification, not because she needed it, but on account of the precept of the Law. Thus the
+Evangelist says pointedly that the days of her purification
+"according to the Law" were accomplished; for she needed no purification in herself.
 
-Reply Obj. 2: Moses seems to have chosen his words in order to exclude uncleanness from the Mother of God, who was with child "without receiving seed." It is therefore clear that she was not bound to fulfil that precept, but fulfilled the observance of purification of her own accord, as stated above.
+Reply Obj. 2: Moses seems to have chosen his words in order to exclude uncleanness from the Mother of God, who was with child
+"without receiving seed." It is therefore clear that she was not bound to fulfil that precept, but fulfilled the observance of purification of her own accord, as stated above.
 
 Reply Obj. 3: The sacraments of the Law did not cleanse from the uncleanness of sin which is accomplished by grace, but they foreshadowed this purification: for they cleansed by a kind of carnal purification, from the uncleanness of a certain irregularity, as stated in the Second Part (I-II, Q. 102, A. 5; Q. 103, A. 2). But the Blessed Virgin contracted neither uncleanness, and consequently did not need to be purified. _______________________
 
 QUESTION 38
 
-OF THE BAPTISM OF JOHN (In Six Articles)
+OF THE BAPTISM OF JOHN
+(In Six Articles)
 
 We now proceed to consider the baptism wherewith Christ was baptized.
 And since Christ was baptized with the baptism of John, we shall consider (1) the baptism of John in general; (2) the baptizing of Christ. In regard to the former there are six points of inquiry:
@@ -6227,7 +6430,8 @@ On the contrary is the authority of Scripture (Matt. 3:5, 6), which, after stati
 
 _I answer that,_ It was fitting for John to baptize, for four reasons: first, it was necessary for Christ to be baptized by John, in order that He might sanctify baptism; as Augustine observes, super Joan. (Tract. xiii in Joan.).
 
-Secondly, that Christ might be manifested. Whence John himself says (John 1:31): "That He," i.e. Christ, "may be made manifest in Israel, therefore am I come baptizing with water." For he announced Christ to the crowds that gathered around him; which was thus done much more easily than if he had gone in search of each individual, as Chrysostom observes, commenting on St. John (Hom. x in Matth.).
+Secondly, that Christ might be manifested. Whence John himself says (John 1:31): "That He," i.e. Christ, "may be made manifest in Israel, therefore am I come baptizing with water." For he announced Christ to the crowds that gathered around him; which was thus done much more easily than if he had gone in search of each individual, as
+Chrysostom observes, commenting on St. John (Hom. x in Matth.).
 
 Thirdly, that by his baptism he might accustom men to the baptism of Christ; wherefore Gregory says in a homily (Hom. vii in Evang.) that therefore did John baptize, "that, being consistent with his office of precursor, as he had preceded our Lord in birth, so he might also by baptizing precede Him who was about to baptize."
 
@@ -6267,7 +6471,8 @@ Whether Grace Was Given in the Baptism of John?
 
 Objection 1: It would seem that grace was given in the baptism of John. For it is written (Mk. 1:4): "John was in the desert baptizing and preaching the baptism of penance unto remission of sins." But penance and remission of sins are the effect of grace. Therefore the baptism of John conferred grace.
 
-Obj. 2: Further, those who were about to be baptized by John "confessed their sins," as related Matt. 3:6 and Mk. 1:5. But the confession of sins is ordered to their remission, which is effected by grace. Therefore grace was conferred in the baptism of John.
+Obj. 2: Further, those who were about to be baptized by John
+"confessed their sins," as related Matt. 3:6 and Mk. 1:5. But the confession of sins is ordered to their remission, which is effected by grace. Therefore grace was conferred in the baptism of John.
 
 Obj. 3: Further, the baptism of John was more akin than circumcision to the baptism of Christ. But original sin was remitted through circumcision: because, as Bede says (Hom. x in Circumcis.), "under the Law, circumcision brought the same saving aid to heal the wound of original sin as baptism is wont to bring now that grace is revealed." Much more, therefore, did the baptism of John effect the remission of sins, which cannot be accomplished without grace.
 
@@ -6370,7 +6575,8 @@ Reply Obj. 5: As Augustine says (Contra Faust. xix), our sacraments are signs of
 
 QUESTION 39
 
-OF THE BAPTIZING OF CHRIST (In Eight Articles)
+OF THE BAPTIZING OF CHRIST
+(In Eight Articles)
 
    We have now to consider the baptizing of Christ, concerning which
    there are eight points of inquiry:
@@ -6407,7 +6613,8 @@ Therefore it was unfitting for Christ to be baptized.
 
 _On the contrary,_ It is written (Matt. 3:13) that "Jesus cometh from Galilee to the Jordan, unto John, to be baptized by him."
 
-_I answer that,_ It was fitting for Christ to be baptized. First, because, as Ambrose says on Luke 3:21: "Our Lord was baptized because He wished, not to be cleansed, but to cleanse the waters, that, being purified by the flesh of Christ that knew no sin, they might have the virtue of baptism"; and, as Chrysostom says (Hom. iv in Matth.), "that He might bequeath the sanctified waters to those who were to be baptized afterwards." Secondly, as Chrysostom says (Hom. iv in Matth.), "although Christ was not a sinner, yet did He take a sinful nature and 'the likeness of sinful flesh.' Wherefore, though He needed not baptism for His own sake, yet carnal nature in others had need thereof." And, as Gregory Nazianzen says (Orat. xxxix) "Christ was baptized that He might plunge the old Adam entirely in the water." Thirdly, He wished to be baptized, as Augustine says in a sermon on the Epiphany (cxxxvi), "because He wished to do what He had commanded all to do." And this is what He means by saying: "So it becometh us to fulfil all justice" (Matt. 3:15). For, as Ambrose says (on Luke 3:21), "this is justice, to do first thyself that which thou wishest another to do, and so encourage others by thy example."
+_I answer that,_ It was fitting for Christ to be baptized. First, because, as Ambrose says on Luke 3:21: "Our Lord was baptized because He wished, not to be cleansed, but to cleanse the waters, that, being purified by the flesh of Christ that knew no sin, they might have the virtue of baptism"; and, as Chrysostom says (Hom. iv in Matth.), "that He might bequeath the sanctified waters to those who were to be baptized afterwards." Secondly, as Chrysostom says (Hom. iv in
+Matth.), "although Christ was not a sinner, yet did He take a sinful nature and 'the likeness of sinful flesh.' Wherefore, though He needed not baptism for His own sake, yet carnal nature in others had need thereof." And, as Gregory Nazianzen says (Orat. xxxix) "Christ was baptized that He might plunge the old Adam entirely in the water." Thirdly, He wished to be baptized, as Augustine says in a sermon on the Epiphany (cxxxvi), "because He wished to do what He had commanded all to do." And this is what He means by saying: "So it becometh us to fulfil all justice" (Matt. 3:15). For, as Ambrose says (on Luke 3:21), "this is justice, to do first thyself that which thou wishest another to do, and so encourage others by thy example."
 
 Reply Obj. 1: Christ was baptized, not that He might be cleansed, but that He might cleanse, as stated above.
 
@@ -6423,7 +6630,8 @@ Objection 1: It would seem that it was unfitting for Christ to be baptized with 
 Therefore it seems that He should not have been baptized with John's baptism.
 
 Obj. 2: Further, John's baptism, as Chrysostom says (Hom. de Bapt.
-Christi), "was a mean between the baptism of the Jews and that of Christ." But "the mean savors of the nature of the extremes" (Aristotle, De Partib. Animal.). Since, therefore, Christ was not baptized with the Jewish baptism, nor yet with His own, on the same grounds He should not have been baptized with the baptism of John.
+Christi), "was a mean between the baptism of the Jews and that of Christ." But "the mean savors of the nature of the extremes"
+(Aristotle, De Partib. Animal.). Since, therefore, Christ was not baptized with the Jewish baptism, nor yet with His own, on the same grounds He should not have been baptized with the baptism of John.
 
 Obj. 3: Further, whatever is best in human things should be ascribed to Christ. But John's baptism does not hold the first place among baptisms. Therefore it was not fitting for Christ to be baptized with John's baptism.
 
@@ -6446,7 +6654,8 @@ Objection 1: It would seem that Christ was baptized at an unfitting time. For Ch
 
 Obj. 2: Further, we do not read that Christ taught or worked miracles before being baptized. But it would have been more profitable to the world if He had taught for a longer time, beginning at the age of twenty, or even before. Therefore it seems that Christ, who came for man's profit, should have been baptized before His thirtieth year.
 
-Obj. 3: Further, the sign of wisdom infused by God should have been especially manifest in Christ. But in the case of Daniel this was manifested at the time of his boyhood; according to Dan. 13:45: "The Lord raised up the holy spirit of a young boy, whose name was Daniel." Much more, therefore, should Christ have been baptized or have taught in His boyhood.
+Obj. 3: Further, the sign of wisdom infused by God should have been especially manifest in Christ. But in the case of Daniel this was manifested at the time of his boyhood; according to Dan. 13:45: "The Lord raised up the holy spirit of a young boy, whose name was
+Daniel." Much more, therefore, should Christ have been baptized or have taught in His boyhood.
 
 Obj. 4: Further, John's baptism was ordered to that of Christ as to its end. But "the end is first in intention and last in execution."
 Therefore He should have been baptized by John either before all the others, or after them.
@@ -6492,7 +6701,8 @@ Reply Obj. 3: As Augustine says in a sermon for the Epiphany (x): "As of yore th
 
 FIFTH ARTICLE [III, Q. 39, Art. 5]
 
-Whether the Heavens Should Have Been Opened Unto Christ at His Baptism?
+Whether the Heavens Should Have Been Opened Unto Christ at His
+Baptism?
 
 Objection 1: It would seem that the heavens should not have been opened unto Christ at His baptism. For the heavens should be opened unto one who needs to enter heaven, by reason of his being out of heaven. But Christ was always in heaven, according to John 3:13: "The Son of Man who is in heaven." Therefore it seems that the heavens should not have been opened unto Him.
 
@@ -6514,7 +6724,8 @@ Now after baptism man needs to pray continually, in order to enter heaven: for t
 
 Reply Obj. 1: According to Chrysostom (Hom. iv in Matth.; from the supposititious Opus Imperfectum), as Christ was baptized for man's sake, though He needed no baptism for His own sake, so the heavens were opened unto Him as man, whereas in respect of His Divine Nature He was ever in heaven.
 
-Reply Obj. 2: As Jerome says on Matt. 3:16, 17, the heavens were opened to Christ when He was baptized, not by an unfolding of the elements, but by a spiritual vision: thus does Ezechiel relate the opening of the heavens at the beginning of his book. And Chrysostom proves this (Hom. iv in Matth.; from the supposititious Opus Imperfectum) by saying that "if the creature"--namely, heaven--"had been sundered he would not have said, 'were opened to Him,' since what is opened in a corporeal sense is open to all." Hence it is said expressly (Mk. 1:10) that Jesus "forthwith coming up out of the water, saw the heavens opened"; as though the opening of the heavens were to be considered as seen by Christ. Some, indeed, refer this to the corporeal vision, and say that such a brilliant light shone round about Christ when He was baptized, that the heavens seemed to be opened. It can also be referred to the imaginary vision, in which manner Ezechiel saw the heavens opened: since such a vision was formed in Christ's imagination by the Divine power and by His rational will, so as to signify that the entrance to heaven is opened to men through baptism. Lastly, it can be referred to intellectual vision: forasmuch as Christ, when He had sanctified baptism, saw that heaven was opened to men: nevertheless He had seen before that this would be accomplished.
+Reply Obj. 2: As Jerome says on Matt. 3:16, 17, the heavens were opened to Christ when He was baptized, not by an unfolding of the elements, but by a spiritual vision: thus does Ezechiel relate the opening of the heavens at the beginning of his book. And Chrysostom proves this (Hom. iv in Matth.; from the supposititious Opus
+Imperfectum) by saying that "if the creature"--namely, heaven--"had been sundered he would not have said, 'were opened to Him,' since what is opened in a corporeal sense is open to all." Hence it is said expressly (Mk. 1:10) that Jesus "forthwith coming up out of the water, saw the heavens opened"; as though the opening of the heavens were to be considered as seen by Christ. Some, indeed, refer this to the corporeal vision, and say that such a brilliant light shone round about Christ when He was baptized, that the heavens seemed to be opened. It can also be referred to the imaginary vision, in which manner Ezechiel saw the heavens opened: since such a vision was formed in Christ's imagination by the Divine power and by His rational will, so as to signify that the entrance to heaven is opened to men through baptism. Lastly, it can be referred to intellectual vision: forasmuch as Christ, when He had sanctified baptism, saw that heaven was opened to men: nevertheless He had seen before that this would be accomplished.
 
 Reply Obj. 3: Christ's Passion is the common cause of the opening of heaven to men. But it behooves this cause to be applied to each one, in order that he enter heaven. And this is effected by baptism, according to Rom. 6:3: "All we who are baptized in Christ Jesus are baptized in His death." Wherefore mention is made of the opening of the heavens at His baptism rather than at His Passion.
 
@@ -6554,11 +6765,13 @@ Wherefore, as Chrysostom says, (Hom. xii in Matth.), "at the Deluge this creatur
 
 Fourthly, the Holy Ghost appeared over our Lord at His baptism in the form of a dove, in order to designate the common effect of baptism--namely, the building up of the unity of the Church. Hence it is written (Eph. 5:25-27): "Christ delivered Himself up . . . that He might present . . . to Himself a glorious Church, not having spot or wrinkle, or any such thing . . . cleansing it by the laver of water in the word of life." Therefore it was fitting that the Holy Ghost should appear at the baptism under the form of a dove, which is a creature both loving and gregarious. Wherefore also it is said of the Church (Cant 6:8): "One is my dove."
 
-But on the apostles the Holy Ghost descended under the form of fire, for two reasons. First, to show with what fervor their hearts were to be moved, so as to preach Christ everywhere, though surrounded by opposition. And therefore He appeared as a fiery tongue. Hence Augustine says (Super Joan., Tract. vi): Our Lord "manifests" the Holy Ghost "visibly in two ways"--namely, "by the dove coming upon the Lord when He was baptized; by fire, coming upon the disciples when they were met together . . . In the former case simplicity is shown, in the latter fervor . . . We learn, then, from the dove, that those who are sanctified by the Spirit should be without guile: and from the fire, that their simplicity should not be left to wax cold.
+But on the apostles the Holy Ghost descended under the form of fire, for two reasons. First, to show with what fervor their hearts were to be moved, so as to preach Christ everywhere, though surrounded by opposition. And therefore He appeared as a fiery tongue. Hence
+Augustine says (Super Joan., Tract. vi): Our Lord "manifests" the Holy Ghost "visibly in two ways"--namely, "by the dove coming upon the Lord when He was baptized; by fire, coming upon the disciples when they were met together . . . In the former case simplicity is shown, in the latter fervor . . . We learn, then, from the dove, that those who are sanctified by the Spirit should be without guile: and from the fire, that their simplicity should not be left to wax cold.
 Nor let it disturb anyone that the tongues were cloven . . . in the dove recognize unity."
 
 Secondly, because, as Chrysostom says (Gregory, Hom. xxx in Ev.):
-"Since sins had to be forgiven," which is effected in baptism, "meekness was required"; this is shown by the dove: "but when we have obtained grace we must look forward to be judged"; and this is signified by the fire. _______________________
+"Since sins had to be forgiven," which is effected in baptism,
+"meekness was required"; this is shown by the dove: "but when we have obtained grace we must look forward to be judged"; and this is signified by the fire. _______________________
 
 SEVENTH ARTICLE [III, Q. 39, Art. 7]
 
@@ -6607,7 +6820,8 @@ And specially at the time of baptism, by which men are born again into adopted s
 
 QUESTION 40
 
-OF CHRIST'S MANNER OF LIFE (In Four Articles)
+OF CHRIST'S MANNER OF LIFE
+(In Four Articles)
 
 Having considered those things which relate to Christ's entrance into the world, or to His beginning, it remains for us to consider those that relate to the process of His life. And we must consider (1) His manner of life; (2) His temptation; (3) His doctrine; (4) His miracles.
 
@@ -6661,7 +6875,8 @@ Obj. 3: Further, it seems absurd for a man to begin a stricter form of life and 
 
 _On the contrary,_ It is written (Matt. 11:19): "The Son of Man came eating and drinking."
 
-_I answer that,_ As stated above (A. 1), it was in keeping with the end of the Incarnation that Christ should not lead a solitary life, but should associate with men. Now it is most fitting that he who associates with others should conform to their manner of living; according to the words of the Apostle (1 Cor. 9:22): "I became all things to all men." And therefore it was most fitting that Christ should conform to others in the matter of eating and drinking. Hence Augustine says (Contra Faust. xvi) that "John is described as 'neither eating nor drinking,' because he did not take the same food as the Jews. Therefore, unless our Lord had taken it, it would not be said of Him, in contrast, 'eating and drinking.'"
+_I answer that,_ As stated above (A. 1), it was in keeping with the end of the Incarnation that Christ should not lead a solitary life, but should associate with men. Now it is most fitting that he who associates with others should conform to their manner of living; according to the words of the Apostle (1 Cor. 9:22): "I became all things to all men." And therefore it was most fitting that Christ should conform to others in the matter of eating and drinking. Hence Augustine says (Contra Faust. xvi) that "John is described as
+'neither eating nor drinking,' because he did not take the same food as the Jews. Therefore, unless our Lord had taken it, it would not be said of Him, in contrast, 'eating and drinking.'"
 
 Reply Obj. 1: In His manner of living our Lord gave an example of perfection as to all those things which of themselves relate to salvation. Now abstinence in eating and drinking does not of itself relate to salvation, according to Rom. 14:17: "The kingdom of God is not meat and drink." And Augustine (De Qq. Evang. ii, qu. 11) explains Matt. 11:19, "Wisdom is justified by her children," saying that this is because the holy apostles "understood that the kingdom of God does not consist in eating and drinking, but in suffering indigence with equanimity," for they are neither uplifted by affluence, nor distressed by want. Again (De Doctr. Christ. iii), he says that in all such things "it is not making use of them, but the wantonness of the user, that is sinful." Now both these lives are lawful and praiseworthy--namely, that a man withdraw from the society of other men and observe abstinence; and that he associate with other men and live like them. And therefore our Lord wished to give men an example of either kind of life.
 
@@ -6688,7 +6903,8 @@ _On the contrary,_ It is written (Matt. 8:20): "The Son of Man hath not where to
 _I answer that,_ It was fitting for Christ to lead a life of poverty in this world. First, because this was in keeping with the duty of preaching, for which purpose He says that He came (Mk. 1:38): "Let us go into the neighboring towns and cities, that I may preach there also: for to this purpose am I come." Now in order that the preachers of God's word may be able to give all their time to preaching, they must be wholly free from care of worldly matters: which is impossible for those who are possessed of wealth. Wherefore the Lord Himself, when sending the apostles to preach, said to them (Matt. 10:9): "Do not possess gold nor silver." And the apostles (Acts 6:2) say: "It is not reasonable that we should leave the word of God and serve tables."
 
 Secondly, because just as He took upon Himself the death of the body in order to bestow spiritual life on us, so did He bear bodily poverty, in order to enrich us spiritually, according to 2 Cor. 8:9:
-"You know the grace of our Lord Jesus Christ: that . . . He became poor for our [Vulg.: 'your'] sakes that through His poverty we [Vulg.: 'you'] might be rich."
+"You know the grace of our Lord Jesus Christ: that . . . He became poor for our [Vulg.: 'your'] sakes that through His poverty we
+[Vulg.: 'you'] might be rich."
 
 Thirdly, lest if He were rich His preaching might be ascribed to cupidity. Wherefore Jerome says on Matt. 10:9, that if the disciples had been possessed of wealth, "they had seemed to preach for gain, not for the salvation of mankind." And the same reason applies to Christ.
 
@@ -6732,7 +6948,8 @@ Reply Obj. 3: The disciples also, when, being hungry, they plucked the ears of c
 
 QUESTION 41
 
-OF CHRIST'S TEMPTATION (In Four Articles)
+OF CHRIST'S TEMPTATION
+(In Four Articles)
 
 We have now to consider Christ's temptation, concerning which there are four points of inquiry:
 
@@ -6770,7 +6987,8 @@ Reply Obj. 1: As Augustine says (De Civ. Dei ix): "Christ was known to the demon
 Him,"    because, as Hilary says (Super Matth., cap. iii), "Had not
 Christ's weakness in hungering betrayed His human nature, the devil would not have dared to tempt Him." Moreover, this appears from the very manner of the temptation, when he said: "If Thou be the Son of God." Which words Ambrose explains as follows (In Luc. iv): "What means this way of addressing Him, save that, though he knew that the Son of God was to come, yet he did not think that He had come in the weakness of the flesh?"
 
-Reply Obj. 2: Christ came to destroy the works of the devil, not by powerful deeds, but rather by suffering from him and his members, so as to conquer the devil by righteousness, not by power; thus Augustine says (De Trin. xiii) that "the devil was to be overcome, not by the power of God, but by righteousness." And therefore in regard to Christ's temptation we must consider what He did of His own will and what He suffered from the devil. For that He allowed Himself to be tempted was due to His own will. Wherefore it is written (Matt. 4:1): "Jesus was led by the Spirit into the desert, to be tempted by the devil"; and Gregory (Hom. xvi in Evang.) says this is to be understood of the Holy Ghost, to wit, that "thither did His Spirit lead Him, where the wicked spirit would find Him and tempt Him." But He suffered from the devil in being "taken up" on to "the pinnacle of the Temple" and again "into a very high mountain." Nor is it strange, as Gregory observes, "that He allowed Himself to be taken by him on to a mountain, who allowed Himself to be crucified by His members."
+Reply Obj. 2: Christ came to destroy the works of the devil, not by powerful deeds, but rather by suffering from him and his members, so as to conquer the devil by righteousness, not by power; thus
+Augustine says (De Trin. xiii) that "the devil was to be overcome, not by the power of God, but by righteousness." And therefore in regard to Christ's temptation we must consider what He did of His own will and what He suffered from the devil. For that He allowed Himself to be tempted was due to His own will. Wherefore it is written (Matt. 4:1): "Jesus was led by the Spirit into the desert, to be tempted by the devil"; and Gregory (Hom. xvi in Evang.) says this is to be understood of the Holy Ghost, to wit, that "thither did His Spirit lead Him, where the wicked spirit would find Him and tempt Him." But He suffered from the devil in being "taken up" on to "the pinnacle of the Temple" and again "into a very high mountain." Nor is it strange, as Gregory observes, "that He allowed Himself to be taken by him on to a mountain, who allowed Himself to be crucified by His members."
 And we understand Him to have been taken up by the devil, not, as it were, by force, but because, as Origen says (Hom. xxi super Luc.), "He followed Him in the course of His temptation like a wrestler advancing of his own accord."
 
 Reply Obj. 3: As the Apostle says (Heb. 4:15), Christ wished to be "tempted in all things, without sin." Now temptation which comes from an enemy can be without sin: because it comes about by merely outward suggestion. But temptation which comes from the flesh cannot be without sin, because such a temptation is caused by pleasure and concupiscence; and, as Augustine says (De Civ. Dei xix), "it is not without sin that 'the flesh desireth against the spirit.'" And hence Christ wished to be tempted by an enemy, but not by the flesh. _______________________
@@ -6787,7 +7005,8 @@ Obj. 3: Further, Matt. 4:5, Christ's second temptation is set down, in which "th
 
 _On the contrary,_ It is written (Mk. 1:13) that Jesus "was in the desert forty days and forty nights, and was tempted by Satan."
 
-_I answer that,_ As stated above (A. 1, ad 2), Christ of His own free-will exposed Himself to be tempted by the devil, just as by His own free-will He submitted to be killed by his members; else the devil would not have dared to approach Him. Now the devil prefers to assail a man who is alone, for, as it is written (Eccles. 4:12), "if a man prevail against one, two shall withstand him." And so it was that Christ went out into the desert, as to a field of battle, to be tempted there by the devil. Hence Ambrose says on Luke 4:1, that "Christ was led into the desert for the purpose of provoking the devil. For had he," i.e. the devil, "not fought, He," i.e. Christ, "would not have conquered." He adds other reasons, saying that "Christ in doing this set forth the mystery of Adam's delivery from exile," who had been expelled from paradise into the desert, and "set an example to us, by showing that the devil envies those who strive for better things."
+_I answer that,_ As stated above (A. 1, ad 2), Christ of His own free-will exposed Himself to be tempted by the devil, just as by His own free-will He submitted to be killed by his members; else the devil would not have dared to approach Him. Now the devil prefers to assail a man who is alone, for, as it is written (Eccles. 4:12), "if a man prevail against one, two shall withstand him." And so it was that Christ went out into the desert, as to a field of battle, to be tempted there by the devil. Hence Ambrose says on Luke 4:1, that "Christ was led into the desert for the purpose of provoking the devil. For had he," i.e. the devil, "not fought, He," i.e. Christ, "would not have conquered." He adds other reasons, saying that
+"Christ in doing this set forth the mystery of Adam's delivery from exile," who had been expelled from paradise into the desert, and "set an example to us, by showing that the devil envies those who strive for better things."
 
 Reply Obj. 1: Christ is set as an example to all through faith, according to Heb. 12:2: "Looking on Jesus, the author and finisher of faith." Now faith, as it is written (Rom. 10:17), "cometh by hearing," but not by seeing: nay, it is even said (John 20:29):
 "Blessed are they that have not seen and have believed." And therefore, in order that Christ's temptation might be an example to us, it behooved that men should not see it, and it was enough that they should hear it related.
@@ -6795,7 +7014,8 @@ Reply Obj. 1: Christ is set as an example to all through faith, according to Heb
 Reply Obj. 2: The occasions of temptation are twofold. One is on the part of man--for instance, when a man causes himself to be near to sin by not avoiding the occasion of sinning. And such occasions of temptation should be avoided, as it is written of Lot (Gen. 19:17):
 "Neither stay thou in all the country about" Sodom.
 
-Another occasion of temptation is on the part of the devil, who always "envies those who strive for better things," as Ambrose says (In Luc. iv, 1). And such occasions of temptation are not to be avoided. Hence Chrysostom says (Hom. v in Matth. [*From the supposititious Opus Imperfectum]): "Not only Christ was led into the desert by the Spirit, but all God's children that have the Holy Ghost. For it is not enough for them to sit idle; the Holy Ghost urges them to endeavor to do something great: which is for them to be in the desert from the devil's standpoint, for no unrighteousness, in which the devil delights, is there. Again, every good work, compared to the flesh and the world, is the desert; because it is not according to the will of the flesh and of the world." Now, there is no danger in giving the devil such an occasion of temptation; since the help of the Holy Ghost, who is the Author of the perfect deed, is more powerful* than the assault of the envious devil. [*All the codices read 'majus.' One of the earliest printed editions has 'magis,' which has much to commend it, since St. Thomas is commenting the text quoted from St. Chrysostom. The translation would run thus: 'since rather is it (the temptation) a help from the Holy Ghost, who,' etc.].
+Another occasion of temptation is on the part of the devil, who always "envies those who strive for better things," as Ambrose says (In Luc. iv, 1). And such occasions of temptation are not to be avoided. Hence Chrysostom says (Hom. v in Matth. [*From the supposititious Opus Imperfectum]): "Not only Christ was led into the desert by the Spirit, but all God's children that have the Holy Ghost. For it is not enough for them to sit idle; the Holy Ghost urges them to endeavor to do something great: which is for them to be in the desert from the devil's standpoint, for no unrighteousness, in which the devil delights, is there. Again, every good work, compared to the flesh and the world, is the desert; because it is not according to the will of the flesh and of the world." Now, there is no danger in giving the devil such an occasion of temptation; since the help of the Holy Ghost, who is the Author of the perfect deed, is more powerful* than the assault of the envious devil. [*All the codices read 'majus.' One of the earliest printed editions has
+'magis,' which has much to commend it, since St. Thomas is commenting the text quoted from St. Chrysostom. The translation would run thus: 'since rather is it (the temptation) a help from the Holy Ghost, who,' etc.].
 
 Reply Obj. 3: Some say that all the temptations took place in the desert. Of these some say that Christ was led into the Holy City, not really, but in an imaginary vision; while others say that the Holy City itself, i.e. Jerusalem, is called "a desert," because it was deserted by God. But there is no need for this explanation. For Mark says that He was tempted in the desert by the devil, but not that He was tempted in the desert only. _______________________
 
@@ -6819,7 +7039,8 @@ Thirdly, because after the fast, hunger followed, which made the devil dare to a
 
 Reply Obj. 1: It was becoming for Christ not to adopt an extreme form of austere life in order to show Himself outwardly in conformity with those to whom He preached. Now, no one should take up the office of preacher unless he be already cleansed and perfect in virtue, according to what is said of Christ, that "Jesus began to do and to teach" (Acts 1:1). Consequently, immediately after His baptism Christ adopted an austere form of life, in order to teach us the need of taming the flesh before passing on to the office of preaching, according to the Apostle (1 Cor. 9:27): "I chastise my body, and bring it into subjection, lest perhaps when I have preached to others, I myself should become a castaway."
 
-Reply Obj. 2: These words of Mark may be understood as meaning that "He was in the desert forty days and forty nights," and that He fasted during that time: and the words, "and He was tempted by Satan," may be taken as referring, not to the time during which He fasted, but to the time that followed: since Matthew says that "after He had fasted forty days and forty nights, afterwards He was hungry," thus affording the devil a pretext for approaching Him. And so the words that follow, and the angels ministered to Him, are to be taken in sequence, which is clear from the words of Matthew (4:11): "Then the devil left Him," i.e. after the temptation, "and behold angels came and ministered to Him." And as to the words inserted by Mark, "and He was with the beasts," according to Chrysostom (Hom. xiii in Matth.), they are set down in order to describe the desert as being impassable to man and full of beasts.
+Reply Obj. 2: These words of Mark may be understood as meaning that "He was in the desert forty days and forty nights," and that He fasted during that time: and the words, "and He was tempted by
+Satan," may be taken as referring, not to the time during which He fasted, but to the time that followed: since Matthew says that "after He had fasted forty days and forty nights, afterwards He was hungry," thus affording the devil a pretext for approaching Him. And so the words that follow, and the angels ministered to Him, are to be taken in sequence, which is clear from the words of Matthew (4:11): "Then the devil left Him," i.e. after the temptation, "and behold angels came and ministered to Him." And as to the words inserted by Mark, "and He was with the beasts," according to Chrysostom (Hom. xiii in Matth.), they are set down in order to describe the desert as being impassable to man and full of beasts.
 
 On the other hand, according to Bede's exposition of Mk. 1:12, 13, our Lord was tempted forty days and forty nights. But this is not to be understood of the visible temptations which are related by Matthew and Luke, and occurred after the fast, but of certain other assaults which perhaps Christ suffered from the devil during that time of His fast.
 
@@ -6876,7 +7097,8 @@ In regard to the words, "'He showed Him all the kingdoms of the world, and the g
 
 QUESTION 42
 
-OF CHRIST'S DOCTRINE (In Four Articles)
+OF CHRIST'S DOCTRINE
+(In Four Articles)
 
 We have now to consider Christ's doctrine, about which there are four points of inquiry:
 
@@ -6985,12 +7207,14 @@ Objection 1: It would seem that Christ should have committed His doctrine to wri
 
 Obj. 2: Further, the Old Law was a foreshadowing of Christ, according to Heb. 10:1: "The Law has [Vulg.: 'having'] a shadow of the good things to come." Now the Old Law was put into writing by God, according to Ex. 24:12: "I will give thee" two "tables of stone and the law, and the commandments which I have written." Therefore it seems that Christ also should have put His doctrine into writing.
 
-Obj. 3: Further, to Christ, who came to enlighten them that sit in darkness (Luke 1:79), it belonged to remove occasions of error, and to open out the road to faith. Now He would have done this by putting His teaching into writing: for Augustine says (De Consensu Evang. i) that "some there are who wonder why our Lord wrote nothing, so that we have to believe what others have written about Him. Especially do those pagans ask this question who dare not blame or blaspheme Christ, and who ascribe to Him most excellent, but merely human, wisdom. These say that the disciples made out the Master to be more than He really was when they said that He was the Son of God and the Word of God, by whom all things were made." And farther on he adds:
+Obj. 3: Further, to Christ, who came to enlighten them that sit in darkness (Luke 1:79), it belonged to remove occasions of error, and to open out the road to faith. Now He would have done this by putting His teaching into writing: for Augustine says (De Consensu Evang. i) that "some there are who wonder why our Lord wrote nothing, so that we have to believe what others have written about Him. Especially do those pagans ask this question who dare not blame or blaspheme
+Christ, and who ascribe to Him most excellent, but merely human, wisdom. These say that the disciples made out the Master to be more than He really was when they said that He was the Son of God and the Word of God, by whom all things were made." And farther on he adds:
 "It seems as though they were prepared to believe whatever He might have written of Himself, but not what others at their discretion published about Him." Therefore it seems that Christ should have Himself committed His doctrine to writing.
 
 _On the contrary,_ No books written by Him were to be found in the canon of Scripture.
 
-_I answer that,_ It was fitting that Christ should not commit His doctrine to writing. First, on account of His dignity: for the more excellent the teacher, the more excellent should be his manner of teaching. Consequently it was fitting that Christ, as the most excellent of teachers, should adopt that manner of teaching whereby His doctrine is imprinted on the hearts of His hearers; wherefore it is written (Matt. 7:29) that "He was teaching them as one having power." And so it was that among the Gentiles, Pythagoras and Socrates, who were teachers of great excellence, were unwilling to write anything. For writings are ordained, as to an end, unto the imprinting of doctrine in the hearts of the hearers.
+_I answer that,_ It was fitting that Christ should not commit His doctrine to writing. First, on account of His dignity: for the more excellent the teacher, the more excellent should be his manner of teaching. Consequently it was fitting that Christ, as the most excellent of teachers, should adopt that manner of teaching whereby His doctrine is imprinted on the hearts of His hearers; wherefore it is written (Matt. 7:29) that "He was teaching them as one having power." And so it was that among the Gentiles, Pythagoras and
+Socrates, who were teachers of great excellence, were unwilling to write anything. For writings are ordained, as to an end, unto the imprinting of doctrine in the hearts of the hearers.
 
 Secondly, on account of the excellence of Christ's doctrine, which cannot be expressed in writing; according to John 21:25: "There are also many other things which Jesus did: which, if they were written everyone, the world itself, I think, would not be able to contain the books that should be written." Which Augustine explains by saying:
 "We are not to believe that in respect of space the world could not contain them . . . but that by the capacity of the readers they could not be comprehended." And if Christ had committed His doctrine to writing, men would have had no deeper thought of His doctrine than that which appears on the surface of the writing.
@@ -7010,7 +7234,8 @@ Reply Obj. 3: Those who were unwilling to believe what the apostles wrote of Chr
 
 QUESTION 43
 
-OF THE MIRACLES WORKED BY CHRIST, IN GENERAL (In Four Articles)
+OF THE MIRACLES WORKED BY CHRIST, IN GENERAL
+(In Four Articles)
 
 We must now consider the miracles worked by Christ: (1) In general;
 (2) Specifically, of each kind of miracle; (3) In particular, of His transfiguration.
@@ -7043,7 +7268,8 @@ First and principally, in confirmation of the doctrine that a man teaches. For s
 
 Secondly, in order to make known God's presence in a man by the grace of the Holy Ghost: so that when a man does the works of God we may believe that God dwells in him by His grace. Wherefore it is written (Gal. 3:5): "He who giveth to you the Spirit, and worketh miracles among you."
 
-Now both these things were to be made known to men concerning Christ--namely, that God dwelt in Him by grace, not of adoption, but of union: and that His supernatural doctrine was from God. And therefore it was most fitting that He should work miracles. Wherefore He Himself says (John 10:38): "Though you will not believe Me, believe the works"; and (John 5:36): "The works which the Father hath given Me to perfect . . . themselves . . . give testimony to Me."
+Now both these things were to be made known to men concerning
+Christ--namely, that God dwelt in Him by grace, not of adoption, but of union: and that His supernatural doctrine was from God. And therefore it was most fitting that He should work miracles. Wherefore He Himself says (John 10:38): "Though you will not believe Me, believe the works"; and (John 5:36): "The works which the Father hath given Me to perfect . . . themselves . . . give testimony to Me."
 
 Reply Obj. 1: These words, "a sign shall not be given it, but the sign of Jonas," mean, as Chrysostom says (Hom. xliii in Matth.), that "they did not receive a sign such as they sought, viz. from heaven": but not that He gave them no sign at all. Or that "He worked signs not for the sake of those whom He knew to be hardened, but to amend others." Therefore those signs were given, not to them, but to others.
 
@@ -7092,14 +7318,17 @@ Obj. 3: Further, Christ began to gather His disciples after His baptism and temp
 
 _On the contrary,_ It is written (John 2:11): "This beginning of miracles did Jesus in Cana of Galilee."
 
-_I answer that,_ Christ worked miracles in order to confirm His doctrine, and in order to show forth His Divine power. Therefore, as to the first, it was unbecoming for Him to work miracles before He began to teach. And it was unfitting that He should begin to teach until He reached the perfect age, as we stated above, in speaking of His baptism (Q. 39, A. 3). But as to the second, it was right that He should so manifest His Godhead by working miracles that men should believe in the reality of His manhood. And, consequently, as Chrysostom says (Hom. xxi in Joan.), "it was fitting that He should not begin to work wonders from His early years: for men would have deemed the Incarnation to be imaginary and would have crucified Him before the proper time."
+_I answer that,_ Christ worked miracles in order to confirm His doctrine, and in order to show forth His Divine power. Therefore, as to the first, it was unbecoming for Him to work miracles before He began to teach. And it was unfitting that He should begin to teach until He reached the perfect age, as we stated above, in speaking of His baptism (Q. 39, A. 3). But as to the second, it was right that He should so manifest His Godhead by working miracles that men should believe in the reality of His manhood. And, consequently, as
+Chrysostom says (Hom. xxi in Joan.), "it was fitting that He should not begin to work wonders from His early years: for men would have deemed the Incarnation to be imaginary and would have crucified Him before the proper time."
 
 Reply Obj. 1: As Chrysostom says (Hom. xvii in Joan.), in regard to the saying of John the Baptist, "'That He may be made manifest in Israel, therefore am I come baptizing with water,' it is clear that the wonders which some pretend to have been worked by Christ in His childhood are untrue and fictitious. For had Christ worked miracles from His early years, John would by no means have been unacquainted with Him, nor would the rest of the people have stood in need of a teacher to point Him out to them."
 
 Reply Obj. 2: What the Divine power achieved in Christ was in proportion to the needs of the salvation of mankind, the achievement of which was the purpose of His taking flesh. Consequently He so worked miracles by the Divine power as not to prejudice our belief in the reality of His flesh.
 
 Reply Obj. 3: The disciples were to be commended precisely because they followed Christ "without having seen Him work any miracles," as Gregory says in a homily (Hom. v in Evang.). And, as Chrysostom says (Hom. xxiii in Joan.), "the need for working miracles arose then, especially when the disciples were already gathered around and attached to Him, and attentive to what was going on around them.
-Hence it is added: 'And His disciples believed in Him,'" not because they then believed in Him for the first time, but because then "they believed with greater discernment and perfection." Or they are called "disciples" because "they were to be disciples later on," as Augustine observes (De Consensu Evang. ii). _______________________
+Hence it is added: 'And His disciples believed in Him,'" not because they then believed in Him for the first time, but because then "they believed with greater discernment and perfection." Or they are called "disciples" because "they were to be disciples later on," as
+Augustine observes (De Consensu Evang. ii).
+_______________________
 
 FOURTH ARTICLE [III, Q. 43, Art. 4]
 
@@ -7116,11 +7345,14 @@ _On the contrary,_ our Lord said (John 5:36): "The works which the Father hath g
 
 _I answer that,_ The miracles which Christ worked were a sufficient proof of His Godhead in three respects. First, as to the very nature of the works, which surpassed the entire capability of created power, and therefore could not be done save by Divine power. For this reason the blind man, after his sight had been restored, said (John 9:32, 33): "From the beginning of the world it has not been heard, that any man hath opened the eyes of one born blind. Unless this man were of God, he could not do anything."
 
-Secondly, as to the way in which He worked miracles--namely, because He worked miracles as though of His own power, and not by praying, as others do. Wherefore it is written (Luke 6:19) that "virtue went out from Him and healed all." Whereby it is proved, as Cyril says (Comment. in Lucam) that "He did not receive power from another, but, being God by nature, He showed His own power over the sick. And this is how He worked countless miracles." Hence on Matt. 8:16: "He cast out spirits with His word, and all that were sick He healed," Chrysostom says: "Mark how great a multitude of persons healed, the Evangelists pass quickly over, not mentioning one by one . . . but in one word traversing an unspeakable sea of miracles." And thus it was shown that His power was co-equal with that of God the Father, according to John 5:19: "What things soever" the Father "doth, these the Son doth also in like manner"; and, again (John 5:21): "As the Father raiseth up the dead and giveth life, so the Son also giveth life to whom He will."
+Secondly, as to the way in which He worked miracles--namely, because He worked miracles as though of His own power, and not by praying, as others do. Wherefore it is written (Luke 6:19) that "virtue went out from Him and healed all." Whereby it is proved, as Cyril says
+(Comment. in Lucam) that "He did not receive power from another, but, being God by nature, He showed His own power over the sick. And this is how He worked countless miracles." Hence on Matt. 8:16: "He cast out spirits with His word, and all that were sick He healed,"
+Chrysostom says: "Mark how great a multitude of persons healed, the Evangelists pass quickly over, not mentioning one by one . . . but in one word traversing an unspeakable sea of miracles." And thus it was shown that His power was co-equal with that of God the Father, according to John 5:19: "What things soever" the Father "doth, these the Son doth also in like manner"; and, again (John 5:21): "As the Father raiseth up the dead and giveth life, so the Son also giveth life to whom He will."
 
 Thirdly, from the very fact that He taught that He was God; for unless this were true it would not be confirmed by miracles worked by Divine power. Hence it was said (Mk. 1:27): "What is this new doctrine? For with power He commandeth the unclean spirits, and they obey Him."
 
-Reply Obj. 1: This was the argument of the Gentiles. Wherefore Augustine says (Ep. ad Volusian. cxxxvii): "No suitable wonders, say they, show forth the presence of so great majesty, for the ghostly cleansing" whereby He cast out demons, "the cure of the sick, the raising of the dead to life, if other miracles be taken into account, are small things before God." To this Augustine answers thus: "We own that the prophets did as much . . . But even Moses himself and the other prophets made Christ the Lord the object of their prophecy, and gave Him great glory . . . He, therefore, chose to do similar things to avoid the inconsistency of failing to do what He had done through others. Yet still He was bound to do something which no other had done: to be born of a virgin, to rise from the dead, and to ascend into heaven. If anyone deem this a slight thing for God to do, I know not what more he can expect. Having become man, ought He to have made another world, that we might believe Him to be Him by whom the world was made? But in this world neither a greater world could be made nor one equal to it: and if He had made a lesser world in comparison with this, that too would have been deemed a small thing."
+Reply Obj. 1: This was the argument of the Gentiles. Wherefore
+Augustine says (Ep. ad Volusian. cxxxvii): "No suitable wonders, say they, show forth the presence of so great majesty, for the ghostly cleansing" whereby He cast out demons, "the cure of the sick, the raising of the dead to life, if other miracles be taken into account, are small things before God." To this Augustine answers thus: "We own that the prophets did as much . . . But even Moses himself and the other prophets made Christ the Lord the object of their prophecy, and gave Him great glory . . . He, therefore, chose to do similar things to avoid the inconsistency of failing to do what He had done through others. Yet still He was bound to do something which no other had done: to be born of a virgin, to rise from the dead, and to ascend into heaven. If anyone deem this a slight thing for God to do, I know not what more he can expect. Having become man, ought He to have made another world, that we might believe Him to be Him by whom the world was made? But in this world neither a greater world could be made nor one equal to it: and if He had made a lesser world in comparison with this, that too would have been deemed a small thing."
 
 As to the miracles worked by others, Christ did greater still. Hence on John 15:24: "If I had not done in [Douay: 'among'] them the works that no other men hath done," etc., Augustine says: "None of the works of Christ seem to be greater than the raising of the dead: which thing we know the ancient prophets also did . . . Yet Christ did some works 'which no other man hath done.' But we are told in answer that others did works which He did not, and which none other did . . . But to heal with so great a power so many defects and ailments and grievances of mortal men, this we read concerning none soever of the men of old. To say nothing of those, each of whom by His bidding, as they came in His way, He made whole . . . Mark saith (6:56): 'Whithersoever He entered, into towns or into villages or into cities, they laid the sick in the streets, and besought Him that they might touch but the hem of His garment: and as many as touched Him were made whole.' These things none other did in them; for when He saith 'In them,' it is not to be understood to mean 'Among them,' or 'In their presence,' but wholly 'In them,' because He healed them . . . Therefore whatever works He did in them are works that none ever did; since if ever any other man did any one of them, by His doing he did it; whereas these works He did, not by their doing, but by Himself."
 
@@ -7133,7 +7365,8 @@ Reply Obj. 3: When some particular work is proper to some agent, then that parti
 
 QUESTION 44
 
-OF (CHRIST'S) MIRACLES CONSIDERED SPECIFICALLY (In Four Articles)
+OF (CHRIST'S) MIRACLES CONSIDERED SPECIFICALLY
+(In Four Articles)
 
 We have now to consider each kind of miracle:
 
@@ -7176,7 +7409,8 @@ And for the same motives He allowed the man, who was being delivered from the de
 
 SECOND ARTICLE [III, Q. 44, Art. 2]
 
-Whether It Was Fitting That Christ Should Work Miracles in the Heavenly Bodies?
+Whether It Was Fitting That Christ Should Work Miracles in the
+Heavenly Bodies?
 
 Objection 1: It would seem that it was unfitting that Christ should work miracles in the heavenly bodies. For, as Dionysius says (Div.
 Nom. iv), "it beseems Divine providence not to destroy, but to preserve, nature." Now, the heavenly bodies are by nature incorruptible and unchangeable, as is proved _De Coelo_ i. Therefore it was unfitting that Christ should cause any change in the order of the heavenly bodies.
@@ -7206,7 +7440,8 @@ But, as Origen says (on Matt. 27:45), "against this the children of this world o
 
 Reply Obj. 3: Then, above all, was there need for miraculous proof of Christ's Godhead, when the weakness of human nature was most apparent in Him. Hence it was that at His birth a new star appeared in the heavens. Wherefore Maximus says (Serm. de Nativ. viii): "If thou disdain the manger, raise thine eyes a little and gaze on the new star in the heavens, proclaiming to the world the birth of our Lord."
 But in His Passion yet greater weakness appeared in His manhood.
-Therefore there was need for yet greater miracles in the greater lights of the world. And, as Chrysostom says (Hom. lxxxviii in Matth.): "This is the sign which He promised to them who sought for one saying: 'An evil and adulterous generation seeketh a sign; and a sign shall not be given it, but the sign of Jonas the prophet,' referring to His Cross . . . and Resurrection . . . For it was much more wonderful that this should happen when He was crucified than when He was walking on earth." _______________________
+Therefore there was need for yet greater miracles in the greater lights of the world. And, as Chrysostom says (Hom. lxxxviii in
+Matth.): "This is the sign which He promised to them who sought for one saying: 'An evil and adulterous generation seeketh a sign; and a sign shall not be given it, but the sign of Jonas the prophet,' referring to His Cross . . . and Resurrection . . . For it was much more wonderful that this should happen when He was crucified than when He was walking on earth." _______________________
 
 THIRD ARTICLE [III, Q. 44, Art. 3]
 
@@ -7238,7 +7473,8 @@ Reply Obj. 2: Christ came to save the world, not only by Divine power, but also 
 
 It is furthermore to be observed concerning Christ's miracles that generally what He did was most perfect. Hence on John 2:10, "Every man at first setteth forth good wine," Chrysostom says: "Christ's miracles are such as to far surpass the works of nature in splendor and usefulness." Likewise in an instant He conferred perfect health on the sick. Hence on Matt. 8:15, "She arose and ministered to them," Jerome says: "Health restored by our Lord returns wholly and instantly."
 
-There was, however, special reason for the contrary happening in the case of the man born blind, and this was his want of faith, as Chrysostom [*Victor of Antioch] says. Or as Bede observes on Mk. 8:23: "Whom He might have healed wholly and instantly by a single word, He heals little by little, to show the extent of human blindness, which hardly, and that only by degrees, can come back to the light: and to point out that each step forward in the way of perfection is due to the help of His grace."
+There was, however, special reason for the contrary happening in the case of the man born blind, and this was his want of faith, as
+Chrysostom [*Victor of Antioch] says. Or as Bede observes on Mk. 8:23: "Whom He might have healed wholly and instantly by a single word, He heals little by little, to show the extent of human blindness, which hardly, and that only by degrees, can come back to the light: and to point out that each step forward in the way of perfection is due to the help of His grace."
 
 Reply Obj. 3: As stated above (Q. 43, A. 2), Christ worked miracles by Divine power. Now "the works of God are perfect" (Deut. 32:4). But nothing is perfect except it attain its end. Now the end of the outward healing worked by Christ is the healing of the soul.
 Consequently it was not fitting that Christ should heal a man's body without healing his soul. Wherefore on John 7:23, "I have healed the whole man on a Sabbath day," Augustine says: "Because he was cured, so as to be whole in body; he believed, so as to be whole in soul."
@@ -7280,7 +7516,8 @@ Reply Obj. 4: The multiplication of the loaves was not effected by way of creati
 
 QUESTION 45
 
-OF CHRIST'S TRANSFIGURATION (In Four Articles)
+OF CHRIST'S TRANSFIGURATION
+(In Four Articles)
 
 We now consider Christ's transfiguration; and here there are four points of inquiry:
 
@@ -7395,9 +7632,11 @@ Reply Obj. 4: It was fitting that the disciples should be afraid and fall down o
 
 QUESTION 46
 
-THE PASSION OF CHRIST (In Twelve Articles)
+THE PASSION OF CHRIST
+(In Twelve Articles)
 
-In proper sequence we have now to consider all that relates to Christ's leaving the world. In the first place, His Passion; secondly, His death; thirdly, His burial; and, fourthly, His descent into hell.
+In proper sequence we have now to consider all that relates to
+Christ's leaving the world. In the first place, His Passion; secondly, His death; thirdly, His burial; and, fourthly, His descent into hell.
 
 With regard to the Passion, there arises a threefold consideration:
 (1) The Passion itself; (2) the efficient cause of the Passion;
@@ -7464,7 +7703,8 @@ Whether There Was Any Other Possible Way of Human Deliverance Besides the Passio
 Objection 1: It would seem that there was no other possible way of human deliverance besides Christ's Passion. For our Lord says (John 12:24): "Amen, amen I say to you, unless the grain of wheat falling into the ground dieth, itself remaineth alone; but if it die, it bringeth forth much fruit." Upon this St. Augustine (Tract. li) observes that "Christ called Himself the seed." Consequently, unless He suffered death, He would not otherwise have produced the fruit of our redemption.
 
 Obj. 2: Further, our Lord addresses the Father (Matt. 26:42): "My Father, if this chalice may not pass away but I must drink it, Thy will be done." But He spoke there of the chalice of the Passion.
-Therefore Christ's Passion could not pass away; hence Hilary says (Comm. 31 in Matth.): "Therefore the chalice cannot pass except He drink of it, because we cannot be restored except through His Passion."
+Therefore Christ's Passion could not pass away; hence Hilary says (Comm. 31 in Matth.): "Therefore the chalice cannot pass except He drink of it, because we cannot be restored except through His
+Passion."
 
 Obj. 3: Further, God's justice required that Christ should satisfy by the Passion in order that man might be delivered from sin. But Christ cannot let His justice pass; for it is written (2 Tim. 2:13): "If we believe not, He continueth faithful, He cannot deny Himself." But He would deny Himself were He to deny His justice, since He is justice itself. It seems impossible, then, for man to be delivered otherwise than by Christ's Passion.
 
@@ -7479,7 +7719,8 @@ Reply Obj. 1: Our Lord is speaking there presupposing God's foreknowledge and pr
 
 Reply Obj. 2: In the same way we must understand what is here objected to in the second instance: "If this chalice may not pass away but I must drink of it"--that is to say, because Thou hast so ordained it--hence He adds: "Thy will be done."
 
-Reply Obj. 3: Even this justice depends on the Divine will, requiring satisfaction for sin from the human race. But if He had willed to free man from sin without any satisfaction, He would not have acted against justice. For a judge, while preserving justice, cannot pardon fault without penalty, if he must visit fault committed against another--for instance, against another man, or against the State, or any Prince in higher authority. But God has no one higher than Himself, for He is the sovereign and common good of the whole universe. Consequently, if He forgive sin, which has the formality of fault in that it is committed against Himself, He wrongs no one: just as anyone else, overlooking a personal trespass, without satisfaction, acts mercifully and not unjustly. And so David exclaimed when he sought mercy: "To Thee only have I sinned" (Ps. 50:6), as if to say: "Thou canst pardon me without injustice."
+Reply Obj. 3: Even this justice depends on the Divine will, requiring satisfaction for sin from the human race. But if He had willed to free man from sin without any satisfaction, He would not have acted against justice. For a judge, while preserving justice, cannot pardon fault without penalty, if he must visit fault committed against another--for instance, against another man, or against the State, or any Prince in higher authority. But God has no one higher than
+Himself, for He is the sovereign and common good of the whole universe. Consequently, if He forgive sin, which has the formality of fault in that it is committed against Himself, He wrongs no one: just as anyone else, overlooking a personal trespass, without satisfaction, acts mercifully and not unjustly. And so David exclaimed when he sought mercy: "To Thee only have I sinned" (Ps. 50:6), as if to say: "Thou canst pardon me without injustice."
 
 Reply Obj. 4: Human faith, and even the Divine Scriptures upon which faith is based, are both based on the Divine foreknowledge and ordinance. And the same reason holds good of that necessity which comes of supposition, and of the necessity which arises of the Divine foreknowledge and will. _______________________
 
@@ -7489,7 +7730,8 @@ Whether There Was Any More Suitable Way of Delivering the Human Race Than by Chr
 
 Objection 1: It would seem that there was some other more suitable way of delivering the human race besides Christ's Passion. For nature in its operation imitates the Divine work, since it is moved and regulated by God. But nature never employs two agents where one will suffice. Therefore, since God could have liberated mankind solely by His Divine will, it does not seem fitting that Christ's Passion should have been added for the deliverance of the human race.
 
-Obj. 2: Further, natural actions are more suitably performed than deeds of violence, because violence is "a severance or lapse from what is according to nature," as is said in _De Coelo_ ii. But Christ's Passion brought about His death by violence. Therefore it would have been more appropriate had Christ died a natural death rather than suffer for man's deliverance.
+Obj. 2: Further, natural actions are more suitably performed than deeds of violence, because violence is "a severance or lapse from what is according to nature," as is said in _De Coelo_ ii. But
+Christ's Passion brought about His death by violence. Therefore it would have been more appropriate had Christ died a natural death rather than suffer for man's deliverance.
 
 Obj. 3: Further, it seems most fitting that whatsoever keeps something unjustly and by violence, should be deprived of it by some superior power; hence Isaias says (52:3): "You were sold gratis, and you shall be redeemed without money." But the devil possessed no right over man, whom he had deceived by guile, and whom he held subject in servitude by a sort of violence. Therefore it seems most suitable that Christ should have despoiled the devil solely by His power and without the Passion.
 
@@ -7537,7 +7779,8 @@ The fifth reason is because it is befitting the universal salvation of the entir
 Resurr., Orat. i) that "the shape of the cross extending out into four extremes from their central point of contact denotes the power and the providence diffused everywhere of Him who hung upon it."
 Chrysostom [*Athanasius, vide A. III, ad 2] also says that upon the cross "He dies with outstretched hands in order to draw with one hand the people of old, and with the other those who spring from the Gentiles."
 
-The sixth reason is because of the various virtues denoted by this class of death. Hence Augustine in his book on the grace of the Old and New Testament (Ep. cxl) says: "Not without purpose did He choose this class of death, that He might be a teacher of that breadth, and height, and length, and depth," of which the Apostle speaks (Eph. 3:18): "For breadth is in the beam, which is fixed transversely above; this appertains to good works, since the hands are stretched out upon it. Length is the tree's extent from the beam to the ground; and there it is planted--that is, it stands and abides--which is the note of longanimity. Height is in that portion of the tree which remains over from the transverse beam upwards to the top, and this is at the head of the Crucified, because He is the supreme desire of souls of good hope. But that part of the tree which is hidden from view to hold it fixed, and from which the entire rood springs, denotes the depth of gratuitous grace." And, as Augustine says (Tract. cxix in Joan.): "The tree upon which were fixed the members of Him dying was even the chair of the Master teaching."
+The sixth reason is because of the various virtues denoted by this class of death. Hence Augustine in his book on the grace of the Old and New Testament (Ep. cxl) says: "Not without purpose did He choose this class of death, that He might be a teacher of that breadth, and height, and length, and depth," of which the Apostle speaks (Eph. 3:18): "For breadth is in the beam, which is fixed transversely above; this appertains to good works, since the hands are stretched out upon it. Length is the tree's extent from the beam to the ground; and there it is planted--that is, it stands and abides--which is the note of longanimity. Height is in that portion of the tree which remains over from the transverse beam upwards to the top, and this is at the head of the Crucified, because He is the supreme desire of souls of good hope. But that part of the tree which is hidden from view to hold it fixed, and from which the entire rood springs, denotes the depth of gratuitous grace." And, as Augustine says
+(Tract. cxix in Joan.): "The tree upon which were fixed the members of Him dying was even the chair of the Master teaching."
 
 The seventh reason is because this kind of death responds to very many figures. For, as Augustine says in a sermon on the Passion (Serm. ci De Tempore), an ark of wood preserved the human race from the waters of the Deluge; at the exodus of God's people from Egypt, Moses with a rod divided the sea, overthrew Pharaoh and saved the people of God. the same Moses dipped his rod into the water, changing it from bitter to sweet; at the touch of a wooden rod a salutary spring gushed forth from a spiritual rock; likewise, in order to overcome Amalec, Moses stretched forth his arms with rod in hand; lastly, God's law is entrusted to the wooden Ark of the Covenant; all of which are like steps by which we mount to the wood of the cross.
 
@@ -7630,7 +7873,8 @@ Objection 1: It would seem that Christ did not suffer in His whole soul. For the
 
 Obj. 2: Further, every power of the soul is passive in regard to its proper object. But the higher part of reason has for its object the eternal types, "to the consideration and consultation of which it directs itself," as Augustine says (De Trin. xii). But Christ could suffer no hurt from the eternal types, since they are nowise opposed to Him. Therefore it seems that He did not suffer in His whole soul.
 
-Obj. 3: Further, a sensitive passion is said to be complete when it comes into contact with the reason. But there was none such in Christ, but only "pro-passions"; as Jerome remarks on Matt. 26:37.
+Obj. 3: Further, a sensitive passion is said to be complete when it comes into contact with the reason. But there was none such in
+Christ, but only "pro-passions"; as Jerome remarks on Matt. 26:37.
 Hence Dionysius says in a letter to John the Evangelist that "He endured only mentally the sufferings inflicted upon Him."
 Consequently it does not seem that Christ suffered in His whole soul.
 
@@ -7709,7 +7953,8 @@ Reply Obj. 2: As Augustine says (De Consensu Evang. iii): "'It was about the six
 
 Still, there are some who contend that this discrepancy is due to the error of a Greek transcriber: since the characters employed by them to represent 3 and 6 are somewhat alike.
 
-Reply Obj. 3: According to the author of De Qq. Vet. et Nov. Test., qu. lv, "our Lord willed to redeem and reform the world by His Passion, at the time of year at which He had created it--that is, at the equinox. It is then that day grows upon night; because by our Saviour's Passion we are brought from darkness to light." And since the perfect enlightening will come about at Christ's second coming, therefore the season of His second coming is compared (Matt. 24:32,
+Reply Obj. 3: According to the author of De Qq. Vet. et Nov. Test., qu. lv, "our Lord willed to redeem and reform the world by His
+Passion, at the time of year at which He had created it--that is, at the equinox. It is then that day grows upon night; because by our Saviour's Passion we are brought from darkness to light." And since the perfect enlightening will come about at Christ's second coming, therefore the season of His second coming is compared (Matt. 24:32,
 33) to the summer in these words: "When the branch thereof is now
 tender, and the leaves come forth, you know that summer is nigh: so you also, when you shall see all these things, know ye that it is nigh even at the doors." And then also shall be Christ's greatest exaltation.
 
@@ -7731,7 +7976,8 @@ _I answer that,_ According to the author of _De Qq. Vet. et Nov.
 Test.,_ qu. lv, "the Saviour did everything in its proper place and season," because, as all things are in His hands, so are all places: and consequently, since Christ suffered at a suitable time, so did He in a suitable place.
 
 Reply Obj. 1: Christ died most appropriately in Jerusalem. First of all, because Jerusalem was God's chosen place for the offering of sacrifices to Himself: and these figurative sacrifices foreshadowed Christ's Passion, which is a true sacrifice, according to Eph. 5:2:
-"He hath delivered Himself for us, an oblation and a sacrifice to God for an odor of sweetness." Hence Bede says in a Homily (xxiii): "When the Passion drew nigh, our Lord willed to draw nigh to the place of the Passion"--that is to say, to Jerusalem--whither He came five days before the Pasch; just as, according to the legal precept, the Paschal lamb was led to the place of immolation five days before the Pasch, which is the tenth day of the moon.
+"He hath delivered Himself for us, an oblation and a sacrifice to God for an odor of sweetness." Hence Bede says in a Homily (xxiii): "When the Passion drew nigh, our Lord willed to draw nigh to the place of the Passion"--that is to say, to Jerusalem--whither He came five days before the Pasch; just as, according to the legal precept, the
+Paschal lamb was led to the place of immolation five days before the Pasch, which is the tenth day of the moon.
 
 Secondly, because the virtue of His Passion was to be spread over the whole world, He wished to suffer in the center of the habitable world--that is, in Jerusalem. Accordingly it is written (Ps. 73:12):
 "But God is our King before ages: He hath wrought salvation in the midst of the earth"--that is, in Jerusalem, which is called "the navel of the earth" [*Cf. Jerome's comment on Ezech. 5:5].
@@ -7793,13 +8039,15 @@ _I answer that,_ As stated above (Q. 2, AA. 1, 2, 3, 6), the union of the human 
 
 Reply Obj. 1: The Lord of glory is said to be crucified, not as the Lord of glory, but as a man capable of suffering.
 
-Reply Obj. 2: As is said in a sermon of the Council of Ephesus [*P. iii, cap. 10], "Christ's death being, as it were, God's death"--namely, by union in Person--"destroyed death"; since He who suffered "was both God and man. For God's Nature was not wounded, nor did It undergo any change by those sufferings."
+Reply Obj. 2: As is said in a sermon of the Council of Ephesus
+[*P. iii, cap. 10], "Christ's death being, as it were, God's death"--namely, by union in Person--"destroyed death"; since He who suffered "was both God and man. For God's Nature was not wounded, nor did It undergo any change by those sufferings."
 
 Reply Obj. 3: As the passage quoted goes on to say: "The Jews did not crucify one who was simply a man; they inflicted their presumptions upon God. For suppose a prince to speak by word of mouth, and that his words are committed to writing on a parchment and sent out to the cities, and that some rebel tears up the document, he will be led forth to endure the death sentence, not for merely tearing up a document, but as destroying the imperial message. Let not the Jew, then, stand in security, as crucifying a mere man; since what he saw was as the parchment, but what was hidden under it was the imperial Word, the Son by nature, not the mere utterance of a tongue." _______________________
 
 QUESTION 47
 
-OF THE EFFICIENT CAUSE OF CHRIST'S PASSION (In Six Articles)
+OF THE EFFICIENT CAUSE OF CHRIST'S PASSION
+(In Six Articles)
 
 We have now to consider the efficient cause of Christ's Passion, concerning which there are six points of inquiry:
 
@@ -7822,7 +8070,8 @@ Whether Christ Was Slain by Another or by Himself?
 
 Objection 1: It would seem that Christ was not slain by another, but by Himself. For He says Himself (John 10:18): "No man taketh My life from Me, but I lay it down of Myself." But he is said to kill another who takes away his life. Consequently, Christ was not slain by others, but by Himself.
 
-Obj. 2: Further, those slain by others sink gradually from exhausted nature, and this is strikingly apparent in the crucified: for, as Augustine says (De Trin. iv): "Those who were crucified were tormented with a lingering death." But this did not happen in Christ's case, since "crying out, with a loud voice, He yielded up the ghost" (Matt. 27:50). Therefore Christ was not slain by others, but by Himself.
+Obj. 2: Further, those slain by others sink gradually from exhausted nature, and this is strikingly apparent in the crucified: for, as Augustine says (De Trin. iv): "Those who were crucified were tormented with a lingering death." But this did not happen in
+Christ's case, since "crying out, with a loud voice, He yielded up the ghost" (Matt. 27:50). Therefore Christ was not slain by others, but by Himself.
 
 Obj. 3: Further, those slain by others suffer a violent death, and hence die unwillingly, because violent is opposed to voluntary. But Augustine says (De Trin. iv): "Christ's spirit did not quit the flesh unwillingly, but because He willed it, when He willed it, and as He willed it." Consequently Christ was not slain by others, but by Himself.
 
@@ -7847,13 +8096,15 @@ For obedience is referred to a command. But we do not read that Christ was comma
 Obj. 2: Further, a man is said to do from obedience what he does from necessity of precept. But Christ did not suffer necessarily, but voluntarily. Therefore He did not suffer out of obedience.
 
 Obj. 3: Further, charity is a more excellent virtue than obedience.
-But we read that Christ suffered out of charity, according to Eph. 5:2: "Walk in love, as Christ also has loved us, and delivered Himself up for us." Therefore Christ's Passion ought to be ascribed rather to charity than to obedience.
+But we read that Christ suffered out of charity, according to Eph. 5:2: "Walk in love, as Christ also has loved us, and delivered
+Himself up for us." Therefore Christ's Passion ought to be ascribed rather to charity than to obedience.
 
 _On the contrary,_ It is written (Phil. 2:8): "He became obedient" to the Father "unto death."
 
 _I answer that,_ It was befitting that Christ should suffer out of obedience. First of all, because it was in keeping with human justification, that "as by the disobedience of one man, many were made sinners: so also by the obedience of one, many shall be made just," as is written Rom. 5:19. Secondly, it was suitable for reconciling man with God: hence it is written (Rom. 5:10): "We are reconciled to God by the death of His Son," in so far as Christ's death was a most acceptable sacrifice to God, according to Eph. 5:2:
 "He delivered Himself for us an oblation and a sacrifice to God for an odor of sweetness." Now obedience is preferred to all sacrifices. according to 1 Kings 15:22: "Obedience is better than sacrifices."
-Therefore it was fitting that the sacrifice of Christ's Passion and death should proceed from obedience. Thirdly, it was in keeping with His victory whereby He triumphed over death and its author; because a soldier cannot conquer unless he obey his captain. And so the Man-Christ secured the victory through being obedient to God, according to Prov. 21:28: "An obedient man shall speak of victory."
+Therefore it was fitting that the sacrifice of Christ's Passion and death should proceed from obedience. Thirdly, it was in keeping with His victory whereby He triumphed over death and its author; because a soldier cannot conquer unless he obey his captain. And so the
+Man-Christ secured the victory through being obedient to God, according to Prov. 21:28: "An obedient man shall speak of victory."
 
 Reply Obj. 1: Christ received a command from the Father to suffer.
 For it is written (John 10:18): "I have power to lay down My life, and I have power to take it up again: (and) this commandment have I received of My Father"--namely, of laying down His life and of resuming it again. "From which," as Chrysostom says (Hom. lix in Joan.), it is not to be understood "that at first He awaited the command, and that He had need to be told, but He showed the proceeding to be a voluntary one, and destroyed suspicion of opposition" to the Father. Yet because the Old Law was ended by Christ's death, according to His dying words, "It is consummated" (John 19:30), it may be understood that by His suffering He fulfilled all the precepts of the Old Law. He fulfilled those of the moral order which are founded on the precepts of charity, inasmuch as He suffered both out of love of the Father, according to John 14:31:
@@ -7876,14 +8127,16 @@ Consequently it does not appear that God the Father delivered Him up.
 Obj. 3: Further, Judas is held to be guilty because he betrayed Christ to the Jews, according to John 6:71: "One of you is a devil,"
   alluding to Judas, who was to betray Him. The Jews are likewise reviled for delivering Him up to Pilate; as we read in John 18:35:
 "Thy own nation, and the chief priests have delivered Thee up to me."
-Moreover, as is related in John 19:16: Pilate "delivered Him to them to be crucified"; and according to 2 Cor. 6:14: there is no "participation of justice with injustice." It seems, therefore, that God the Father did not deliver up Christ to His Passion.
+Moreover, as is related in John 19:16: Pilate "delivered Him to them to be crucified"; and according to 2 Cor. 6:14: there is no
+"participation of justice with injustice." It seems, therefore, that God the Father did not deliver up Christ to His Passion.
 
 _On the contrary,_ It is written (Rom. 8:32): "God hath not spared His own Son, but delivered Him up for us all."
 
 _I answer that,_ As observed above (A. 2), Christ suffered voluntarily out of obedience to the Father. Hence in three respects God the Father did deliver up Christ to the Passion. In the first way, because by His eternal will He preordained Christ's Passion for the deliverance of the human race, according to the words of Isaias (53:6): "The Lord hath laid on Him the iniquities of us all"; and again (Isa. 53:10): "The Lord was pleased to bruise Him in infirmity." Secondly, inasmuch as, by the infusion of charity, He inspired Him with the will to suffer for us; hence we read in the same passage: "He was offered because it was His own will" (Isa. 53:7). Thirdly, by not shielding Him from the Passion, but abandoning Him to His persecutors: thus we read (Matt. 27:46) that Christ, while hanging upon the cross, cried out: "My God, My God, why hast Thou forsaken Me?" because, to wit, He left Him to the power of His persecutors, as Augustine says (Ep. cxl).
 
 Reply Obj. 1: It is indeed a wicked and cruel act to hand over an innocent man to torment and to death against his will. Yet God the Father did not so deliver up Christ, but inspired Him with the will to suffer for us. God's "severity" (cf. Rom. 11:22) is thereby shown, for He would not remit sin without penalty: and the Apostle indicates this when (Rom. 8:32) he says: "God spared not even His own Son."
-Likewise His "goodness" (Rom. 11:22) shines forth, since by no penalty endured could man pay Him enough satisfaction: and the Apostle denotes this when he says: "He delivered Him up for us all": and, again (Rom. 3:25): "Whom"--that is to say, Christ--God "hath proposed to be a propitiation through faith in His blood."
+Likewise His "goodness" (Rom. 11:22) shines forth, since by no penalty endured could man pay Him enough satisfaction: and the
+Apostle denotes this when he says: "He delivered Him up for us all": and, again (Rom. 3:25): "Whom"--that is to say, Christ--God "hath proposed to be a propitiation through faith in His blood."
 
 Reply Obj. 2: Christ as God delivered Himself up to death by the same will and action as that by which the Father delivered Him up; but as man He gave Himself up by a will inspired of the Father. Consequently there is no contrariety in the Father delivering Him up and in Christ delivering Himself up.
 
@@ -7961,7 +8214,8 @@ Nevertheless, whoever slays a man not only does a wrong to the one slain, but li
 
 QUESTION 48
 
-OF THE EFFICIENCY OF CHRIST'S PASSION (In Six Articles)
+OF THE EFFICIENCY OF CHRIST'S PASSION
+(In Six Articles)
 
 We now have to consider Christ's Passion as to its effect; first of all, as to the manner in which it was brought about; and, secondly, as to the effect in itself. Under the first heading there are six points for inquiry:
 
@@ -7990,7 +8244,8 @@ Obj. 3: Further, the source of merit is charity. But Christ's charity was not ma
 
 _On the contrary,_ on the words of Phil. 2:9, "Therefore God exalted Him," etc., Augustine says (Tract. civ in Joan.): "The lowliness" of the Passion "merited glory; glory was the reward of lowliness." But He was glorified, not merely in Himself, but likewise in His faithful ones, as He says Himself (John 17:10). Therefore it appears that He merited the salvation of the faithful.
 
-_I answer that,_ As stated above (Q. 7, AA. 1, 9; Q. 8, AA. 1, 5), grace was bestowed upon Christ, not only as an individual, but inasmuch as He is the Head of the Church, so that it might overflow into His members; and therefore Christ's works are referred to Himself and to His members in the same way as the works of any other man in a state of grace are referred to himself. But it is evident that whosoever suffers for justice's sake, provided that he be in a state of grace, merits his salvation thereby, according to Matt. 5:10: "Blessed are they that suffer persecution for justice's sake."
+_I answer that,_ As stated above (Q. 7, AA. 1, 9; Q. 8, AA. 1, 5), grace was bestowed upon Christ, not only as an individual, but inasmuch as He is the Head of the Church, so that it might overflow into His members; and therefore Christ's works are referred to
+Himself and to His members in the same way as the works of any other man in a state of grace are referred to himself. But it is evident that whosoever suffers for justice's sake, provided that he be in a state of grace, merits his salvation thereby, according to Matt. 5:10: "Blessed are they that suffer persecution for justice's sake."
 Consequently Christ by His Passion merited salvation, not only for Himself, but likewise for all His members.
 
 Reply Obj. 1: Suffering, as such, is caused by an outward principle: but inasmuch as one bears it willingly, it has an inward principle.
@@ -8001,7 +8256,8 @@ Reply Obj. 3: Christ's Passion has a special effect, which His preceding merits 
 
 SECOND ARTICLE [III, Q. 48, Art. 2]
 
-Whether Christ's Passion Brought About Our Salvation by Way of Atonement?
+Whether Christ's Passion Brought About Our Salvation by Way of
+Atonement?
 
 Objection 1: It would seem that Christ's Passion did not bring about our salvation by way of atonement. For it seems that to make the atonement devolves on him who commits the sin; as is clear in the other parts of penance, because he who has done the wrong must grieve over it and confess it. But Christ never sinned, according to 1 Pet. 2:22: "Who did no sin." Therefore He made no atonement by His personal suffering.
 
@@ -8043,7 +8299,8 @@ Reply Obj. 3: Christ's Passion was indeed a malefice on His slayers' part; but o
 
 FOURTH ARTICLE [III, Q. 48, Art. 3]
 
-Whether Christ's Passion Brought About Our Salvation by Way of Redemption?
+Whether Christ's Passion Brought About Our Salvation by Way of
+Redemption?
 
 Objection 1: It would seem that Christ's Passion did not effect our salvation by way of redemption. For no one purchases or redeems what never ceased to belong to him. But men never ceased to belong to God according to Ps. 23:1: "The earth is the Lord's and the fulness thereof: the world and all they that dwell therein." Therefore it seems that Christ did not redeem us by His Passion.
 
@@ -8059,7 +8316,8 @@ Since, then, Christ's Passion was a sufficient and a superabundant atonement for
 
 Reply Obj. 1: Man is said to belong to God in two ways. First of all, in so far as he comes under God's power: in which way he never ceased to belong to God; according to Dan. 4:22: "The Most High ruleth over the kingdom of men, and giveth it to whomsoever he will." Secondly, by being united to Him in charity, according to Rom. 8:9: "If any man have not the Spirit of Christ, he is none of His." In the first way, then, man never ceased to belong to God, but in the second way he did cease because of sin. And therefore in so far as he was delivered from sin by the satisfaction of Christ's Passion, he is said to be redeemed by the Passion of Christ.
 
-Reply Obj. 2: Man by sinning became the bondsman both of God and of the devil. Through guilt he had offended God, and put himself under the devil by consenting to him; consequently he did not become God's servant on account of his guilt, but rather, by withdrawing from God's service, he, by God's just permission, fell under the devil's servitude on account of the offense perpetrated. But as to the penalty, man was chiefly bound to God as his sovereign judge, and to the devil as his torturer, according to Matt. 5:25: "Lest perhaps the adversary deliver thee to the judge, and the judge deliver thee to the officer"--that is, "to the relentless avenging angel," as Chrysostom says (Hom. xi). Consequently, although, after deceiving man, the devil, so far as in him lay, held him unjustly in bondage as to both sin and penalty, still it was just that man should suffer it, God so permitting it as to the sin and ordaining it as to the penalty. And therefore justice required man's redemption with regard to God, but not with regard to the devil.
+Reply Obj. 2: Man by sinning became the bondsman both of God and of the devil. Through guilt he had offended God, and put himself under the devil by consenting to him; consequently he did not become God's servant on account of his guilt, but rather, by withdrawing from God's service, he, by God's just permission, fell under the devil's servitude on account of the offense perpetrated. But as to the penalty, man was chiefly bound to God as his sovereign judge, and to the devil as his torturer, according to Matt. 5:25: "Lest perhaps the adversary deliver thee to the judge, and the judge deliver thee to the officer"--that is, "to the relentless avenging angel," as
+Chrysostom says (Hom. xi). Consequently, although, after deceiving man, the devil, so far as in him lay, held him unjustly in bondage as to both sin and penalty, still it was just that man should suffer it, God so permitting it as to the sin and ordaining it as to the penalty. And therefore justice required man's redemption with regard to God, but not with regard to the devil.
 
 Reply Obj. 3: Because, with regard to God, redemption was necessary for man's deliverance, but not with regard to the devil, the price had to be paid not to the devil, but to God. And therefore Christ is said to have paid the price of our redemption--His own precious blood--not to the devil, but to God. _______________________
 
@@ -8092,13 +8350,15 @@ Whether Christ's Passion Brought About Our Salvation Efficiently?
 
 Objection 1: It would seem that Christ's Passion did not bring about our salvation efficiently. For the efficient cause of our salvation is the greatness of the Divine power, according to Isa. 59:1: "Behold the hand of the Lord is not shortened that it cannot save." But "Christ was crucified through weakness," as it is written (2 Cor. 13:4). Therefore, Christ's Passion did not bring about our salvation efficiently.
 
-Obj. 2: Further, no corporeal agency acts efficiently except by contact: hence even Christ cleansed the leper by touching him "in order to show that His flesh had saving power," as Chrysostom [*Theophylact, Enarr. in Luc.] says. But Christ's Passion could not touch all mankind. Therefore it could not efficiently bring about the salvation of all men.
+Obj. 2: Further, no corporeal agency acts efficiently except by contact: hence even Christ cleansed the leper by touching him "in order to show that His flesh had saving power," as Chrysostom
+[*Theophylact, Enarr. in Luc.] says. But Christ's Passion could not touch all mankind. Therefore it could not efficiently bring about the salvation of all men.
 
 Obj. 3: Further, it does not seem to be consistent for the same agent to operate by way of merit and by way of efficiency, since he who merits awaits the result from someone else. But it was by way of merit that Christ's Passion accomplished our salvation. Therefore it was not by way of efficiency.
 
 _On the contrary,_ It is written (1 Cor. 1:18) that "the word of the cross to them that are saved . . . is the power of God." But God's power brings about our salvation efficiently. Therefore Christ's Passion on the cross accomplished our salvation efficiently.
 
-_I answer that,_ There is a twofold efficient agency--namely, the principal and the instrumental. Now the principal efficient cause of man's salvation is God. But since Christ's humanity is the "instrument of the Godhead," as stated above (Q. 43, A. 2), therefore all Christ's actions and sufferings operate instrumentally in virtue of His Godhead for the salvation of men. Consequently, then, Christ's Passion accomplishes man's salvation efficiently.
+_I answer that,_ There is a twofold efficient agency--namely, the principal and the instrumental. Now the principal efficient cause of man's salvation is God. But since Christ's humanity is the
+"instrument of the Godhead," as stated above (Q. 43, A. 2), therefore all Christ's actions and sufferings operate instrumentally in virtue of His Godhead for the salvation of men. Consequently, then, Christ's Passion accomplishes man's salvation efficiently.
 
 Reply Obj. 1: Christ's Passion in relation to His flesh is consistent with the infirmity which He took upon Himself, but in relation to the Godhead it draws infinite might from It, according to 1 Cor. 1:25:
 "The weakness of God is stronger than men"; because Christ's weakness, inasmuch as He is God, has a might exceeding all human power.
@@ -8109,7 +8369,8 @@ Reply Obj. 3: Christ's Passion, according as it is compared with His Godhead, op
 
 QUESTION 49
 
-OF THE EFFECTS OF CHRIST'S PASSION (In Six Articles)
+OF THE EFFECTS OF CHRIST'S PASSION
+(In Six Articles)
 
 We have now to consider what are the effects of Christ's Passion, concerning which there are six points of inquiry:
 
@@ -8148,7 +8409,8 @@ _I answer that,_ Christ's Passion is the proper cause of the forgiveness of sins
 
 Reply Obj. 1: Although Christ did not suffer as God, nevertheless His flesh is the instrument of the Godhead; and hence it is that His Passion has a kind of Divine Power of casting out sin, as was said above.
 
-Reply Obj. 2: Although Christ's Passion is corporeal, still it derives a kind of spiritual energy from the Godhead, to which the flesh is united as an instrument: and according to this power Christ's Passion is the cause of the forgiveness of sins.
+Reply Obj. 2: Although Christ's Passion is corporeal, still it derives a kind of spiritual energy from the Godhead, to which the flesh is united as an instrument: and according to this power
+Christ's Passion is the cause of the forgiveness of sins.
 
 Reply Obj. 3: Christ by His Passion delivered us from our sins causally--that is, by setting up the cause of our deliverance, from which cause all sins whatsoever, past, present, or to come, could be forgiven: just as if a doctor were to prepare a medicine by which all sicknesses can be cured even in future.
 
@@ -8240,12 +8502,14 @@ Obj. 3: Further, as it is written (Matt. 3:16), when Christ was baptized the hea
 
 Obj. 4: Further, it is written (Mic. 2:13): "For He shall go up that shall open the way before them." But to open the way to heaven seems to be nothing else than to throw open its gate. Therefore it seems that the gate of heaven was opened to us, not by Christ's Passion, but by His Ascension.
 
-_On the contrary,_ is the saying of the Apostle (Heb. 10:19): "We have [Vulg.: 'having a'] confidence in the entering into the Holies"--that is, of the heavenly places--"through the blood of Christ."
+_On the contrary,_ is the saying of the Apostle (Heb. 10:19): "We have [Vulg.: 'having a'] confidence in the entering into the
+Holies"--that is, of the heavenly places--"through the blood of Christ."
 
 _I answer that,_ The shutting of the gate is the obstacle which hinders men from entering in. But it is on account of sin that men were prevented from entering into the heavenly kingdom, since, according to Isa. 35:8: "It shall be called the holy way, and the unclean shall not pass over it." Now there is a twofold sin which prevents men from entering into the kingdom of heaven. The first is common to the whole race, for it is our first parents' sin, and by that sin heaven's entrance is closed to man. Hence we read in Gen. 3:24 that after our first parents' sin God "placed . . . cherubim and a flaming sword, turning every way, to keep the way of the tree of life." The other is the personal sin of each one of us, committed by our personal act.
 
 Now by Christ's Passion we have been delivered not only from the common sin of the whole human race, both as to its guilt and as to the debt of punishment, for which He paid the penalty on our behalf; but, furthermore, from the personal sins of individuals, who share in His Passion by faith and charity and the sacraments of faith.
-Consequently, then the gate of heaven's kingdom is thrown open to us through Christ's Passion. This is precisely what the Apostle says (Heb. 9:11, 12): "Christ being come a high-priest of the good things to come . . . by His own blood entered once into the Holies, having obtained eternal redemption." And this is foreshadowed (Num. 35:25, 28), where it is said that the slayer* "shall abide there"--that is to say, in the city of refuge--"until the death of the high-priest, that is anointed with the holy oil: but after he is dead, then shall he return home." [*The Septuagint has 'slayer', the Vulgate, 'innocent'--i.e. the man who has slain 'without hatred and enmity'.]
+Consequently, then the gate of heaven's kingdom is thrown open to us through Christ's Passion. This is precisely what the Apostle says (Heb. 9:11, 12): "Christ being come a high-priest of the good things to come . . . by His own blood entered once into the Holies, having obtained eternal redemption." And this is foreshadowed (Num. 35:25, 28), where it is said that the slayer* "shall abide there"--that is to say, in the city of refuge--"until the death of the high-priest, that is anointed with the holy oil: but after he is dead, then shall he return home." [*The Septuagint has 'slayer', the Vulgate,
+'innocent'--i.e. the man who has slain 'without hatred and enmity'.]
 
 Reply Obj. 1: The holy Fathers, by doing works of justice, merited to enter into the heavenly kingdom, through faith in Christ's Passion, according to Heb. 11:33: The saints "by faith conquered kingdoms, wrought justice," and each of them was thereby cleansed from sin, so far as the cleansing of the individual is concerned. Nevertheless the faith and righteousness of no one of them sufficed for removing the barrier arising from the guilt of the whole human race: but this was removed at the cost of Christ's blood. Consequently, before Christ's Passion no one could enter the kingdom of heaven by obtaining everlasting beatitude, which consists in the full enjoyment of God.
 
@@ -8271,7 +8535,8 @@ _On the contrary,_ It is written (Phil. 2:8): "He became obedient unto death, ev
 _I answer that,_ Merit implies a certain equality of justice: hence the Apostle says (Rom. 4:4): "Now to him that worketh, the reward is reckoned according to debt." But when anyone by reason of his unjust will ascribes to himself something beyond his due, it is only just that he be deprived of something else which is his due; thus, "when a man steals a sheep he shall pay back four" (Ex. 22:1). And he is said to deserve it, inasmuch as his unjust will is chastised thereby. So likewise when any man through his just will has stripped himself of what he ought to have, he deserves that something further be granted to him as the reward of his just will. And hence it is written (Luke 14:11): "He that humbleth himself shall be exalted."
 
 Now in His Passion Christ humbled Himself beneath His dignity in four respects. In the first place as to His Passion and death, to which He was not bound; secondly, as to the place, since His body was laid in a sepulchre and His soul in hell; thirdly, as to the shame and mockeries He endured; fourthly, as to His being delivered up to man's power, as He Himself said to Pilate (John 19:11): "Thou shouldst not have any power against Me, unless it were given thee from above."
-And, consequently, He merited a four-fold exaltation from His Passion. First of all, as to His glorious Resurrection: hence it is written (Ps. 138:1): "Thou hast known my sitting down"--that is, the lowliness of My Passion--"and My rising up." Secondly, as to His ascension into heaven: hence it is written (Eph. 4:9): "Now that He ascended, what is it, but because He also descended first into the lower parts of the earth? He that descended is the same also that ascended above all the heavens." Thirdly, as to the sitting on the right hand of the Father and the showing forth of His Godhead, according to Isa. 52:13: "He shall be exalted and extolled, and shall be exceeding high: as many have been astonished at him, so shall His visage be inglorious among men." Moreover (Phil. 2:8) it is written:
+And, consequently, He merited a four-fold exaltation from His
+Passion. First of all, as to His glorious Resurrection: hence it is written (Ps. 138:1): "Thou hast known my sitting down"--that is, the lowliness of My Passion--"and My rising up." Secondly, as to His ascension into heaven: hence it is written (Eph. 4:9): "Now that He ascended, what is it, but because He also descended first into the lower parts of the earth? He that descended is the same also that ascended above all the heavens." Thirdly, as to the sitting on the right hand of the Father and the showing forth of His Godhead, according to Isa. 52:13: "He shall be exalted and extolled, and shall be exceeding high: as many have been astonished at him, so shall His visage be inglorious among men." Moreover (Phil. 2:8) it is written:
 "He humbled Himself, becoming obedient unto death, even to the death of the cross: for which cause also God hath exalted Him, and hath given Him a name which is above all names"--that is to say, so that He shall be hailed as God by all; and all shall pay Him homage as God. And this is expressed in what follows: "That in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth." Fourthly, as to His judiciary power: for it is written (Job 36:17): "Thy cause hath been judged as that of the wicked cause and judgment Thou shalt recover."
 
 Reply Obj. 1: The source of meriting comes of the soul, while the body is the instrument of the meritorious work. And consequently the perfection of Christ's soul, which was the source of meriting, ought not to be acquired in Him by merit, like the perfection of the body, which was the subject of suffering, and was thereby the instrument of His merit.
@@ -8308,12 +8573,14 @@ Obj. 2: Further, death is a greater defect than sickness, because it is through 
 
 Obj. 3: Further, our Lord said (John 10:10): "I am come that they may have life, and may have it more abundantly." But one opposite does not lead to another. Therefore it seems that neither was it fitting for Christ to die.
 
-_On the contrary,_ It is written, (John 11:50): "It is expedient that one man should die for the people . . . that the whole nation perish not": which words were spoken prophetically by Caiphas, as the Evangelist testifies.
+_On the contrary,_ It is written, (John 11:50): "It is expedient that one man should die for the people . . . that the whole nation perish not": which words were spoken prophetically by Caiphas, as the
+Evangelist testifies.
 
 _I answer that,_ It was fitting for Christ to die. First of all to satisfy for the whole human race, which was sentenced to die on account of sin, according to Gen. 2:17: "In what day soever ye shall [Vulg.: 'thou shalt'] eat of it ye shall [Vulg.: 'thou shalt'] die the death." Now it is a fitting way of satisfying for another to submit oneself to the penalty deserved by that other. And so Christ resolved to die, that by dying He might atone for us, according to 1 Pet. 3:18: "Christ also died once for our sins." Secondly, in order to show the reality of the flesh assumed. For, as Eusebius says (Orat. de Laud. Constant. xv), "if, after dwelling among men Christ were suddenly to disappear from men's sight, as though shunning death, then by all men He would be likened to a phantom." Thirdly, that by dying He might deliver us from fearing death: hence it is written (Heb. 2:14, 15) that He communicated "to flesh and blood, that through death He might destroy him who had the empire of death and might deliver them who, through the fear of death, were all their lifetime subject to servitude." Fourthly, that by dying in the body to the likeness of sin--that is, to its penalty--He might set us the example of dying to sin spiritually. Hence it is written (Rom. 6:10):
 "For in that He died to sin, He died once, but in that He liveth, He liveth unto God: so do you also reckon that you are dead to sin, but alive unto God." Fifthly, that by rising from the dead, and manifesting His power whereby He overthrew death, He might instill into us the hope of rising from the dead. Hence the Apostle says (1 Cor. 15:12): "If Christ be preached that He rose again from the dead, how do some among you say, that there is no resurrection from the dead?"
 
-Reply Obj. 1: Christ is the fountain of life, as God, and not as man: but He died as man, and not as God. Hence Augustine [*Vigilius Tapsensis] says against Felician: "Far be it from us to suppose that Christ so felt death that He lost His life inasmuch as He is life in Himself; for, were it so, the fountain of life would have run dry.
+Reply Obj. 1: Christ is the fountain of life, as God, and not as man: but He died as man, and not as God. Hence Augustine [*Vigilius
+Tapsensis] says against Felician: "Far be it from us to suppose that Christ so felt death that He lost His life inasmuch as He is life in Himself; for, were it so, the fountain of life would have run dry.
 Accordingly, He experienced death by sharing in our human feeling, which of His own accord He had taken upon Himself, but He did not lose the power of His Nature, through which He gives life to all things."
 
 Reply Obj. 2: Christ did not suffer death which comes of sickness, lest He should seem to die of necessity from exhausted nature: but He endured death inflicted from without, to which He willingly surrendered Himself, that His death might be shown to be a voluntary one.
@@ -8335,7 +8602,8 @@ _On the contrary,_ As stated above (Q. 16, AA. 4, 5), the attributes of human na
 Therefore Christ's Godhead was not separated from the flesh when He died.
 
 _I answer that,_ What is bestowed through God's grace is never withdrawn except through fault. Hence it is written (Rom. 11:29):
-"The gifts and the calling of God are without repentance." But the grace of union whereby the Godhead was united to the flesh in Christ's Person, is greater than the grace of adoption whereby others are sanctified: also it is more enduring of itself, because this grace is ordained for personal union, whereas the grace of adoption is referred to a certain affective union. And yet we see that the grace of adoption is never lost without fault. Since, then there was no sin in Christ, it was impossible for the union of the Godhead with the flesh to be dissolved. Consequently, as before death Christ's flesh was united personally and hypostatically with the Word of God, it remained so after His death, so that the hypostasis of the Word of God was not different from that of Christ's flesh after death, as Damascene says (De Fide Orth. iii).
+"The gifts and the calling of God are without repentance." But the grace of union whereby the Godhead was united to the flesh in
+Christ's Person, is greater than the grace of adoption whereby others are sanctified: also it is more enduring of itself, because this grace is ordained for personal union, whereas the grace of adoption is referred to a certain affective union. And yet we see that the grace of adoption is never lost without fault. Since, then there was no sin in Christ, it was impossible for the union of the Godhead with the flesh to be dissolved. Consequently, as before death Christ's flesh was united personally and hypostatically with the Word of God, it remained so after His death, so that the hypostasis of the Word of God was not different from that of Christ's flesh after death, as Damascene says (De Fide Orth. iii).
 
 Reply Obj. 1: Such forsaking is not to be referred to the dissolving of the personal union, but to this, that God the Father gave Him up to the Passion: hence there "to forsake" means simply not to protect from persecutors. Or else He says there that He is forsaken, with reference to the prayer He had made: "Father, if it be possible, let this chalice pass away from Me," as Augustine explains it (De Gratia Novi Test.).
 
@@ -8360,7 +8628,8 @@ _On the contrary,_ Damascene says (De Fide Orth. iii): "Although Christ died as 
 
 _I answer that,_ The soul is united with the Word of God more immediately and more primarily than the body is, because it is through the soul that the body is united with the Word of God, as stated above (Q. 6, A. 1). Since, then, the Word of God was not separated from the body at Christ's death, much less was He separated from the soul. Accordingly, since what regards the body severed from the soul is affirmed of the Son of God--namely, that "it was buried"--so is it said of Him in the Creed that "He descended into hell," because His soul when separated from the body did go down into hell.
 
-Reply Obj. 1: Augustine (Tract. xlvii in Joan.), in commenting on the text of John, asks, since Christ is Word and soul and body, "whether He putteth down His soul, for that He is the Word? Or, for that He is a soul?" Or, again, "for that He is flesh?" And he says that, "should we say that the Word of God laid down His soul" . . . it would follow that "there was a time when that soul was severed from the Word"--which is untrue. "For death severed the body and soul . . . but that the soul was severed from the Word I do not affirm . . . But should we say that the soul laid itself down," it follows "that it is severed from itself: which is most absurd." It remains, therefore, that "the flesh itself layeth down its soul and taketh it again, not by its own power, but by the power of the Word dwelling in the flesh": because, as stated above (A. 2), the Godhead of the Word was not severed from the flesh in death.
+Reply Obj. 1: Augustine (Tract. xlvii in Joan.), in commenting on the text of John, asks, since Christ is Word and soul and body, "whether He putteth down His soul, for that He is the Word? Or, for that He is a soul?" Or, again, "for that He is flesh?" And he says that, "should we say that the Word of God laid down His soul" . . . it would follow that "there was a time when that soul was severed from the
+Word"--which is untrue. "For death severed the body and soul . . . but that the soul was severed from the Word I do not affirm . . . But should we say that the soul laid itself down," it follows "that it is severed from itself: which is most absurd." It remains, therefore, that "the flesh itself layeth down its soul and taketh it again, not by its own power, but by the power of the Word dwelling in the flesh": because, as stated above (A. 2), the Godhead of the Word was not severed from the flesh in death.
 
 Reply Obj. 2: In those words Athanasius never meant to say that the whole man was reassumed--that is, as to all his parts--as if the Word of God had laid aside the parts of human nature by His death; but that the totality of the assumed nature was restored once more in the resurrection by the resumed union of soul and body.
 
@@ -8402,14 +8671,17 @@ Whether Christ's Was Identically the Same Body Living and Dead?
 Objection 1: It would seem that Christ's was not identically the same body living and dead. For Christ truly died just as other men do. But the body of everyone else is not simply identically the same, dead and living, because there is an essential difference between them.
 Therefore neither is the body of Christ identically the same, dead and living.
 
-Obj. 2: Further, according to the Philosopher (Metaph. v, text. 12), things specifically diverse are also numerically diverse. But Christ's body, living and dead, was specifically diverse: because the eye or flesh of the dead is only called so equivocally, as is evident from the Philosopher (De Anima ii, text. 9; _Metaph._ vii). Therefore Christ's body was not simply identically the same, living and dead.
+Obj. 2: Further, according to the Philosopher (Metaph. v, text. 12), things specifically diverse are also numerically diverse. But
+Christ's body, living and dead, was specifically diverse: because the eye or flesh of the dead is only called so equivocally, as is evident from the Philosopher (De Anima ii, text. 9; _Metaph._ vii). Therefore Christ's body was not simply identically the same, living and dead.
 
-Obj. 3: Further, death is a kind of corruption. But what is corrupted by substantial corruption after being corrupted, exists no longer, since corruption is change from being to non-being. Therefore, Christ's body, after it was dead, did not remain identically the same, because death is a substantial corruption.
+Obj. 3: Further, death is a kind of corruption. But what is corrupted by substantial corruption after being corrupted, exists no longer, since corruption is change from being to non-being. Therefore,
+Christ's body, after it was dead, did not remain identically the same, because death is a substantial corruption.
 
 _On the contrary,_ Athanasius says (Epist. ad Epict.): "In that body which was circumcised and carried, which ate, and toiled, and was nailed on the tree, there was the impassible and incorporeal Word of God: the same was laid in the tomb." But Christ's living body was circumcised and nailed on the tree; and Christ's dead body was laid in the tomb. Therefore it was the same body living and dead.
 
 _I answer that,_ The expression "simply" can be taken in two senses.
-In the first instance by taking "simply" to be the same as "absolutely"; thus "that is said simply which is said without addition," as the Philosopher put it (Topic. ii): and in this way the dead and living body of Christ was simply identically the same: since a thing is said to be "simply" identically the same from the identity of the subject. But Christ's body living and dead was identical in its suppositum because alive and dead it had none other besides the Word of God, as was stated above (A. 2). And it is in this sense that Athanasius is speaking in the passage quoted.
+In the first instance by taking "simply" to be the same as
+"absolutely"; thus "that is said simply which is said without addition," as the Philosopher put it (Topic. ii): and in this way the dead and living body of Christ was simply identically the same: since a thing is said to be "simply" identically the same from the identity of the subject. But Christ's body living and dead was identical in its suppositum because alive and dead it had none other besides the Word of God, as was stated above (A. 2). And it is in this sense that Athanasius is speaking in the passage quoted.
 
 In another way "simply" is the same as "altogether" or "totally": in which sense the body of Christ, dead and alive, was not "simply" the same identically, because it was not "totally" the same, since life is of the essence of a living body; for it is an essential and not an accidental predicate: hence it follows that a body which ceases to be living does not remain totally the same. Moreover, if it were to be said that Christ's dead body did continue "totally" the same, it would follow that it was not corrupted--I mean, by the corruption of death: which is the heresy of the Gaianites, as Isidore says (Etym. viii), and is to be found in the Decretals (xxiv, qu. iii). And Damascene says (De Fide Orth. iii) that "the term 'corruption' denotes two things: in one way it is the separation of the soul from the body and other things of the sort; in another way, the complete dissolving into elements. Consequently it is impious to say with Julian and Gaian that the Lord's body was incorruptible after the first manner of corruption before the resurrection: because Christ's body would not be consubstantial with us, nor truly dead, nor would we have been saved in very truth. But in the second way Christ's body was incorrupt."
 
@@ -8441,7 +8713,8 @@ Reply Obj. 3: Christ's death was indeed corporeal; but the body was the instrume
 
 QUESTION 51
 
-OF CHRIST'S BURIAL (In Four Articles)
+OF CHRIST'S BURIAL
+(In Four Articles)
 
 We have now to consider Christ's burial, concerning which there are four points of inquiry:
 
@@ -8473,7 +8746,8 @@ Reply Obj. 1: Though buried, Christ proved Himself "free among the dead": since,
 
 Reply Obj. 2: As Christ's death wrought our salvation, so likewise did His burial. Hence Jerome says (Super Marc. xiv): "By Christ's burial we rise again"; and on Isa. 53:9: "He shall give the ungodly for His burial," a gloss says: "He shall give to God and the Father the Gentiles who were without godliness, because He purchased them by His death and burial."
 
-Reply Obj. 3: As is said in a discourse made at the Council of Ephesus [*P. iii, cap. 9], "Nothing that saves man is derogatory to God; showing Him to be not passible, but merciful": and in another discourse of the same Council [*P. iii, cap. 10]: "God does not repute anything as an injury which is an occasion of men's salvation.
+Reply Obj. 3: As is said in a discourse made at the Council of
+Ephesus [*P. iii, cap. 9], "Nothing that saves man is derogatory to God; showing Him to be not passible, but merciful": and in another discourse of the same Council [*P. iii, cap. 10]: "God does not repute anything as an injury which is an occasion of men's salvation.
 Thus thou shalt not deem God's Nature to be so vile, as though It may sometimes be subjected to injuries." _______________________
 
 SECOND ARTICLE [III, Q. 51, Art. 2]
@@ -8517,7 +8791,8 @@ Obj. 3: Further, as stated above (A. 1), Christ willed to be buried in order to 
 
 _On the contrary,_ It is written (Ps. 15:10): "Nor wilt Thou suffer Thy holy one to see corruption": and Damascene (De Fide Orth. iii) expounds this of the corruption which comes of dissolving into elements.
 
-_I answer that,_ It was not fitting for Christ's body to putrefy, or in any way be reduced to dust, since the putrefaction of any body comes of that body's infirmity of nature, which can no longer hold the body together. But as was said above (Q. 50, A. 1, ad 2), Christ's death ought not to come from weakness of nature, lest it might not be believed to be voluntary: and therefore He willed to die, not from sickness, but from suffering inflicted on Him, to which He gave Himself up willingly. And therefore, lest His death might be ascribed to infirmity of nature, Christ did not wish His body to putrefy in any way or dissolve no matter how; but for the manifestation of His Divine power He willed that His body should continue incorrupt. Hence Chrysostom says (Cont. Jud. et Gent. quod 'Christus sit Deus') that "with other men, especially with such as have wrought strenuously, their deeds shine forth in their lifetime; but as soon as they die, their deeds go with them. But it is quite the contrary with Christ: because previous to the cross all is sadness and weakness, but as soon as He is crucified, everything comes to light, in order that you may learn it was not an ordinary man that was crucified."
+_I answer that,_ It was not fitting for Christ's body to putrefy, or in any way be reduced to dust, since the putrefaction of any body comes of that body's infirmity of nature, which can no longer hold the body together. But as was said above (Q. 50, A. 1, ad 2),
+Christ's death ought not to come from weakness of nature, lest it might not be believed to be voluntary: and therefore He willed to die, not from sickness, but from suffering inflicted on Him, to which He gave Himself up willingly. And therefore, lest His death might be ascribed to infirmity of nature, Christ did not wish His body to putrefy in any way or dissolve no matter how; but for the manifestation of His Divine power He willed that His body should continue incorrupt. Hence Chrysostom says (Cont. Jud. et Gent. quod 'Christus sit Deus') that "with other men, especially with such as have wrought strenuously, their deeds shine forth in their lifetime; but as soon as they die, their deeds go with them. But it is quite the contrary with Christ: because previous to the cross all is sadness and weakness, but as soon as He is crucified, everything comes to light, in order that you may learn it was not an ordinary man that was crucified."
 
 Reply Obj. 1: Since Christ was not subject to sin, neither was He prone to die or to return to dust. Yet of His own will He endured death for our salvation, for the reasons alleged above (Q. 51, A. 1).
 But had His body putrefied or dissolved, this fact would have been detrimental to man's salvation, for it would not have seemed credible that the Divine power was in Him. Hence it is on His behalf that it is written (Ps. 19:10): "What profit is there in my blood, whilst I go down to corruption?" as if He were to say: "If My body corrupt, the profit of the blood shed will be lost."
@@ -8553,7 +8828,8 @@ Reply Obj. 3: The light prevailed so far in Christ's death (which is denoted by 
 
 QUESTION 52
 
-OF CHRIST'S DESCENT INTO HELL (In Eight Articles)
+OF CHRIST'S DESCENT INTO HELL
+(In Eight Articles)
 
 We have now to consider Christ's descent into hell; concerning which there are eight points of inquiry:
 
@@ -8580,7 +8856,8 @@ Whether It Was Fitting for Christ to Descend into Hell?
 
 Objection 1: It would seem that it was not fitting for Christ to descend into hell, because Augustine says (Ep. ad Evod. cliv.): "Nor could I find anywhere in the Scriptures hell mentioned as something good." But Christ's soul did not descend into any evil place, for neither do the souls of the just. Therefore it does not seem fitting for Christ's soul to descend into hell.
 
-Obj. 2: Further, it cannot belong to Christ to descend into hell according to His Divine Nature, which is altogether immovable; but only according to His assumed nature. But that which Christ did or suffered in His assumed nature is ordained for man's salvation: and to secure this it does not seem necessary for Christ to descend into hell, since He delivered us from both guilt and penalty by His Passion which He endured in this world, as stated above (Q. 49, AA. 1, 3). Consequently, it was not fitting that Christ should descend into hell.
+Obj. 2: Further, it cannot belong to Christ to descend into hell according to His Divine Nature, which is altogether immovable; but only according to His assumed nature. But that which Christ did or suffered in His assumed nature is ordained for man's salvation: and to secure this it does not seem necessary for Christ to descend into hell, since He delivered us from both guilt and penalty by His
+Passion which He endured in this world, as stated above (Q. 49, AA. 1, 3). Consequently, it was not fitting that Christ should descend into hell.
 
 Obj. 3: Further, by Christ's death His soul was separated from His body, and this was laid in the sepulchre, as stated above (Q. 51).
 But it seems that He descended into hell, not according to His soul only, because seemingly the soul, being incorporeal, cannot be a subject of local motion; for this belongs to bodies, as is proved in _Phys._ vi, text. 32; while descent implies corporeal motion.
@@ -8644,7 +8921,8 @@ Therefore, the whole Christ was not in hell.
 
 Obj. 2: Further, nothing can be termed whole when its parts are severed. But the soul and body, which are the parts of human nature, were separated at His death, as stated above (Q. 50, AA. 3, 4), and it was after death that He descended into hell. Therefore the whole (Christ) could not be in hell.
 
-Obj. 3: Further, the whole of a thing is said to be in a place when no part of it is outside such place. But there were parts of Christ outside hell; for instance, His body was in the grave, and His Godhead everywhere. Therefore the whole Christ was not in hell.
+Obj. 3: Further, the whole of a thing is said to be in a place when no part of it is outside such place. But there were parts of Christ outside hell; for instance, His body was in the grave, and His
+Godhead everywhere. Therefore the whole Christ was not in hell.
 
 _On the contrary,_ Augustine says (De Symbolo iii): "The whole Son is with the Father, the whole Son in heaven, on earth, in the Virgin's womb, on the Cross, in hell, in paradise, into which He brought the robber."
 
@@ -8716,7 +8994,8 @@ But in this world He delivered some persons of every state.
 Therefore, in hell also, He delivered some from the state of the lost.
 
 _On the contrary,_ It is written (Osee 13:14): "O death, I will be thy death; O hell, I will be thy bite": upon which the gloss says:
-"By leading forth the elect, and leaving there the reprobate." But only the reprobate are in the hell of the lost. Therefore, by Christ's descent into hell none were delivered from the hell of the lost.
+"By leading forth the elect, and leaving there the reprobate." But only the reprobate are in the hell of the lost. Therefore, by
+Christ's descent into hell none were delivered from the hell of the lost.
 
 _I answer that,_ As stated above (A. 5), when Christ descended into hell He worked by the power of His Passion. Consequently, His descent into hell brought the fruits of deliverance to them only who were united to His Passion through faith quickened by charity, whereby sins are taken away. Now those detained in the hell of the lost either had no faith in Christ's Passion, as infidels; or if they had faith, they had no conformity with the charity of the suffering Christ: hence they could not be cleansed from their sins. And on this account Christ's descent into hell brought them no deliverance from the debt of punishment in hell.
 
@@ -8751,20 +9030,25 @@ Reply Obj. 3: Baptism is applied to men in this life, in which man's state can b
 
 EIGHTH ARTICLE [III, Q. 52, Art. 8]
 
-Whether Christ by His Descent into Hell Delivered Souls from Purgatory?
+Whether Christ by His Descent into Hell Delivered Souls from
+Purgatory?
 
-Objection 1: It would seem that Christ by His descent into hell delivered souls from Purgatory--for Augustine says (Ep. ad Evod. clxiv): "Because evident testimonies speak of hell and its pains, there is no reason for believing that the Saviour came thither except to rescue men from those same pains: but I still wish to know whether it was all whom He found there, or some whom He deemed worthy of such a benefit. Yet I do not doubt that Christ went into hell, and granted this favor to them who were suffering from its pains." But, as stated above (A. 6), He did not confer the benefit of deliverance upon the lost: and there are no others in a state of penal suffering except those in Purgatory. Consequently Christ delivered souls from Purgatory.
+Objection 1: It would seem that Christ by His descent into hell delivered souls from Purgatory--for Augustine says (Ep. ad Evod. clxiv): "Because evident testimonies speak of hell and its pains, there is no reason for believing that the Saviour came thither except to rescue men from those same pains: but I still wish to know whether it was all whom He found there, or some whom He deemed worthy of such a benefit. Yet I do not doubt that Christ went into hell, and granted this favor to them who were suffering from its pains." But, as stated above (A. 6), He did not confer the benefit of deliverance upon the lost: and there are no others in a state of penal suffering except those in Purgatory. Consequently Christ delivered souls from
+Purgatory.
 
-Obj. 2: Further, the very presence of Christ's soul had no less effect than His sacraments have. But souls are delivered from Purgatory by the sacraments, especially by the sacrament of the Eucharist, as shall be shown later (Suppl., Q. 71, A. 9). Therefore much more were souls delivered from Purgatory by the presence of Christ descending into hell.
+Obj. 2: Further, the very presence of Christ's soul had no less effect than His sacraments have. But souls are delivered from
+Purgatory by the sacraments, especially by the sacrament of the Eucharist, as shall be shown later (Suppl., Q. 71, A. 9). Therefore much more were souls delivered from Purgatory by the presence of Christ descending into hell.
 
 Obj. 3: Further, as Augustine says (De Poenit. ix), those whom Christ healed in this life He healed completely. Also, our Lord says (John 7:23): "I have healed the whole man on the sabbath-day." But Christ delivered them who were in Purgatory from the punishment of the pain of loss, whereby they were excluded from glory. Therefore, He also delivered them from the punishment of Purgatory.
 
 _On the contrary,_ Gregory says (Moral. xiii): "Since our Creator and Redeemer, penetrating the bars of hell, brought out from thence the souls of the elect, He does not permit us to go thither, from whence He has already by descending set others free." But He permits us to go to Purgatory. Therefore, by descending into hell, He did not deliver souls from Purgatory.
 
 _I answer that,_ As we have stated more than once (A. 4, ad 2, AA. 5, 6, 7), Christ's descent into hell was one of deliverance in virtue of His Passion. Now Christ's Passion had a virtue which was neither temporal nor transitory, but everlasting, according to Heb. 10:14:
-"For by one oblation He hath perfected for ever them that are sanctified." And so it is evident that Christ's Passion had no greater efficacy then than it has now. Consequently, they who were such as those who are now in Purgatory, were not set free from Purgatory by Christ's descent into hell. But if any were found such as are now set free from Purgatory by virtue of Christ's Passion, then there was nothing to hinder them from being delivered from Purgatory by Christ's descent into hell.
+"For by one oblation He hath perfected for ever them that are sanctified." And so it is evident that Christ's Passion had no greater efficacy then than it has now. Consequently, they who were such as those who are now in Purgatory, were not set free from
+Purgatory by Christ's descent into hell. But if any were found such as are now set free from Purgatory by virtue of Christ's Passion, then there was nothing to hinder them from being delivered from Purgatory by Christ's descent into hell.
 
-Reply Obj. 1: From this passage of Augustine it cannot be concluded that all who were in Purgatory were delivered from it, but that such a benefit was bestowed upon some persons, that is to say, upon such as were already cleansed sufficiently, or who in life, by their faith and devotion towards Christ's death, so merited, that when He descended, they were delivered from the temporal punishment of Purgatory.
+Reply Obj. 1: From this passage of Augustine it cannot be concluded that all who were in Purgatory were delivered from it, but that such a benefit was bestowed upon some persons, that is to say, upon such as were already cleansed sufficiently, or who in life, by their faith and devotion towards Christ's death, so merited, that when He descended, they were delivered from the temporal punishment of
+Purgatory.
 
 Reply Obj. 2: Christ's power operates in the sacraments by way of healing and expiation. Consequently, the sacrament of the Eucharist delivers men from Purgatory inasmuch as it is a satisfactory sacrifice for sin. But Christ's descent into hell was not satisfactory; yet it operated in virtue of the Passion, which was satisfactory, as stated above (Q. 48, A. 2), but satisfactory in general, since its virtue had to be applied to each individual by something specially personal (Q. 49, A. 1, ad 4, 5). Consequently, it does not follow of necessity that all were delivered from Purgatory by Christ's descent into hell.
 
@@ -8772,9 +9056,11 @@ Reply Obj. 3: Those defects from which Christ altogether delivered men in this w
 
 QUESTION 53
 
-OF CHRIST'S RESURRECTION (In Four Articles)
+OF CHRIST'S RESURRECTION
+(In Four Articles)
 
-We have now to consider those things that concern Christ's Exaltation; and we shall deal with (1) His Resurrection; (2) His Ascension; (3) His sitting at the right hand of God the Father;
+We have now to consider those things that concern Christ's
+Exaltation; and we shall deal with (1) His Resurrection; (2) His Ascension; (3) His sitting at the right hand of God the Father;
 (4) His Judiciary Power. Under the first heading there is a fourfold consideration: (1) Christ's Resurrection in itself; (2) the quality of the Person rising; (3) the manifestation of the Resurrection;
 (4) its causality. Concerning the first there are four points of inquiry:
 
@@ -8861,7 +9147,8 @@ _On the contrary,_ It is written (1 Cor. 15:20): "Christ is risen from the dead,
 _I answer that,_ Resurrection is a restoring from death to life. Now a man is snatched from death in two ways: first of all, from actual death, so that he begins in any way to live anew after being actually dead: in another way, so that he is not only rescued from death, but from the necessity, nay more, from the possibility of dying again.
 Such is a true and perfect resurrection, because so long as a man lives, subject to the necessity of dying, death has dominion over him in a measure, according to Rom. 8:10: "The body indeed is dead because of sin." Furthermore, what has the possibility of existence, is said to exist in some respect, that is, in potentiality. Thus it is evident that the resurrection, whereby one is rescued from actual death only, is but an imperfect one.
 
-Consequently, speaking of perfect resurrection, Christ is the first of them who rise, because by rising He was the first to attain life utterly immortal, according to Rom. 6:9: "Christ rising from the dead dieth now no more." But by an imperfect resurrection, some others have risen before Christ, so as to be a kind of figure of His Resurrection.
+Consequently, speaking of perfect resurrection, Christ is the first of them who rise, because by rising He was the first to attain life utterly immortal, according to Rom. 6:9: "Christ rising from the dead dieth now no more." But by an imperfect resurrection, some others have risen before Christ, so as to be a kind of figure of His
+Resurrection.
 
 And thus the answer to the first objection is clear: because both those raised from the dead in the old Testament, and those raised by Christ, so returned to life that they had to die again.
 
@@ -8875,7 +9162,8 @@ FOURTH ARTICLE [III, Q. 53, Art. 4]
 
 Whether Christ Was the Cause of His Own Resurrection?
 
-Objection 1: It seems that Christ was not the cause of His own Resurrection. For whoever is raised up by another is not the cause of his own rising. But Christ was raised up by another, according to Acts 2:24: "Whom God hath raised up, having loosed the sorrows of hell": and Rom. 8:11: "He that raised up Jesus Christ from the dead, shall quicken also your mortal bodies." Therefore Christ is not the cause of His own Resurrection.
+Objection 1: It seems that Christ was not the cause of His own
+Resurrection. For whoever is raised up by another is not the cause of his own rising. But Christ was raised up by another, according to Acts 2:24: "Whom God hath raised up, having loosed the sorrows of hell": and Rom. 8:11: "He that raised up Jesus Christ from the dead, shall quicken also your mortal bodies." Therefore Christ is not the cause of His own Resurrection.
 
 Obj. 2: Further, no one is said to merit, or ask from another, that of which he is himself the cause. But Christ by His Passion merited the Resurrection, as Augustine says (Tract. civ in Joan.): "The lowliness of the Passion is the meritorious cause of the glory of the Resurrection." Moreover He asked the Father that He might be raised up again, according to Ps. 40:11: "But thou, O Lord, have mercy on me, and raise me up again." Therefore He was not the cause of His rising again.
 
@@ -8889,14 +9177,16 @@ But if we consider the body and soul of the dead Christ according to the power o
 
 Reply Obj. 1: The Divine power is the same thing as the operation of the Father and the Son; accordingly these two things are mutually consequent, that Christ was raised up by the Divine power of the Father, and by His own power.
 
-Reply Obj. 2: Christ by praying besought and merited His Resurrection, as man and not as God.
+Reply Obj. 2: Christ by praying besought and merited His
+Resurrection, as man and not as God.
 
 Reply Obj. 3: According to its created nature Christ's body is not more powerful than His soul; yet according to its Divine power it is more powerful. Again the soul by reason of the Godhead united to it is more powerful than the body in respect of its created nature.
 Consequently, it was by the Divine power that the body and soul mutually resumed each other, but not by the power of their created nature. _______________________
 
 QUESTION 54
 
-OF THE QUALITY OF CHRIST RISING AGAIN (In Four Articles)
+OF THE QUALITY OF CHRIST RISING AGAIN
+(In Four Articles)
 
 We have now to consider the quality of the rising Christ, which presents four points of inquiry:
 
@@ -8927,7 +9217,8 @@ Reply Obj. 1: Christ's body after His Resurrection, not by miracle but from its 
 Accordingly Augustine says in a sermon for Easter (ccxlvii) that some men argue in this fashion: "If it were a body; if what rose from the sepulchre were what hung upon the tree, how could it enter through closed doors?" And he answers: "If you understand how, it is no miracle: where reason fails, faith abounds." And (Tract. cxxi super Joan.) he says: "Closed doors were no obstacle to the substance of a Body wherein was the Godhead; for truly He could enter in by doors not open, in whose Birth His Mother's virginity remained inviolate."
 And Gregory says the same in a homily for the octave of Easter (xxvi in Evang.).
 
-Reply Obj. 2: As stated above (Q. 53, A. 3), Christ rose to the immortal life of glory. But such is the disposition of a glorified body that it is spiritual, i.e. subject to the spirit, as the Apostle says (1 Cor. 15:44). Now in order for the body to be entirely subject to the spirit, it is necessary for the body's every action to be subject to the will of the spirit. Again, that an object be seen is due to the action of the visible object upon the sight, as the Philosopher shows (De Anima ii). Consequently, whoever has a glorified body has it in his power to be seen when he so wishes, and not to be seen when he does not wish it. Moreover Christ had this not only from the condition of His glorified body, but also from the power of His Godhead, by which power it may happen that even bodies not glorified are miraculously unseen: as was by a miracle bestowed on the blessed Bartholomew, that "if he wished he could be seen, and not be seen if he did not wish it" [*Apocryphal Historia Apost. viii, 2]. Christ, then, is said to have vanished from the eyes of the disciples, not as though He were corrupted or dissolved into invisible elements; but because He ceased, of His own will, to be seen by them, either while He was present or while He was departing by the gift of agility.
+Reply Obj. 2: As stated above (Q. 53, A. 3), Christ rose to the immortal life of glory. But such is the disposition of a glorified body that it is spiritual, i.e. subject to the spirit, as the Apostle says (1 Cor. 15:44). Now in order for the body to be entirely subject to the spirit, it is necessary for the body's every action to be subject to the will of the spirit. Again, that an object be seen is due to the action of the visible object upon the sight, as the
+Philosopher shows (De Anima ii). Consequently, whoever has a glorified body has it in his power to be seen when he so wishes, and not to be seen when he does not wish it. Moreover Christ had this not only from the condition of His glorified body, but also from the power of His Godhead, by which power it may happen that even bodies not glorified are miraculously unseen: as was by a miracle bestowed on the blessed Bartholomew, that "if he wished he could be seen, and not be seen if he did not wish it" [*Apocryphal Historia Apost. viii, 2]. Christ, then, is said to have vanished from the eyes of the disciples, not as though He were corrupted or dissolved into invisible elements; but because He ceased, of His own will, to be seen by them, either while He was present or while He was departing by the gift of agility.
 
 Reply Obj. 3: As Severianus [*Peter Chrysologus: Serm. lxxxii] says in a sermon for Easter: "Let no one suppose that Christ changed His features at the Resurrection." This is to be understood of the outline of His members; since there was nothing out of keeping or deformed in the body of Christ which was conceived of the Holy Ghost, that had to be righted at the Resurrection. Nevertheless He received the glory of clarity in the Resurrection: accordingly the same writer adds: "but the semblance is changed, when, ceasing to be mortal, it becomes immortal; so that it acquired the glory of countenance, without losing the substance of the countenance." Yet He did not come to those disciples in glorified appearance; but, as it lay in His power for His body to be seen or not, so it was within His power to present to the eyes of the beholders His form either glorified or not glorified, or partly glorified and partly not, or in any fashion whatsoever. Still it requires but a slight difference for anyone to seem to appear another shape. _______________________
 
@@ -8952,9 +9243,11 @@ Consequently, when this mystery of Christ's Passion and death was finished, stra
 Reply Obj. 1: Whatever is received within a subject is received according to the subject's capacity. Therefore, since glory flows from the soul into the body, it follows that, as Augustine says (Ep. ad Dioscor. cxviii), the brightness or splendor of a glorified body is after the manner of natural color in the human body; just as variously colored glass derives its splendor from the sun's radiance, according to the mode of the color. But as it lies within the power of a glorified man whether his body be seen or not, as stated above (A. 1, ad 2), so is it in his power whether its splendor be seen or not. Accordingly it can be seen in its color without its brightness.
 And it was in this way that Christ's body appeared to the disciples after the Resurrection.
 
-Reply Obj. 2: We say that a body can be handled not only because of its resistance, but also on account of its density. But from rarity and density follow weight and lightness, heat and cold, and similar contraries, which are the principles of corruption in elementary bodies. Consequently, a body that can be handled by human touch is naturally corruptible. But if there be a body that resists touch, and yet is not disposed according to the qualities mentioned, which are the proper objects of human touch, such as a heavenly body, then such body cannot be said to be handled. But Christ's body after the Resurrection was truly made up of elements, and had tangible qualities such as the nature of a human body requires, and therefore it could naturally be handled; and if it had nothing beyond the nature of a human body, it would likewise be corruptible. But it had something else which made it incorruptible, and this was not the nature of a heavenly body, as some maintain, and into which we shall make fuller inquiry later (Suppl., Q. 82, A. 1), but it was glory flowing from a beatified soul: because, as Augustine says (Ep. ad Dioscor. cxviii): "God made the soul of such powerful nature, that from its fullest beatitude the fulness of health overflows into the body, that is, the vigor of incorruption." And therefore Gregory says (Hom. in Evang. xxvi): "Christ's body is shown to be of the same nature, but of different glory, after the Resurrection."
+Reply Obj. 2: We say that a body can be handled not only because of its resistance, but also on account of its density. But from rarity and density follow weight and lightness, heat and cold, and similar contraries, which are the principles of corruption in elementary bodies. Consequently, a body that can be handled by human touch is naturally corruptible. But if there be a body that resists touch, and yet is not disposed according to the qualities mentioned, which are the proper objects of human touch, such as a heavenly body, then such body cannot be said to be handled. But Christ's body after the
+Resurrection was truly made up of elements, and had tangible qualities such as the nature of a human body requires, and therefore it could naturally be handled; and if it had nothing beyond the nature of a human body, it would likewise be corruptible. But it had something else which made it incorruptible, and this was not the nature of a heavenly body, as some maintain, and into which we shall make fuller inquiry later (Suppl., Q. 82, A. 1), but it was glory flowing from a beatified soul: because, as Augustine says (Ep. ad Dioscor. cxviii): "God made the soul of such powerful nature, that from its fullest beatitude the fulness of health overflows into the body, that is, the vigor of incorruption." And therefore Gregory says (Hom. in Evang. xxvi): "Christ's body is shown to be of the same nature, but of different glory, after the Resurrection."
 
-Reply Obj. 3: As Augustine says (De Civ. Dei xiii): "After the Resurrection, our Saviour in spiritual but true flesh partook of meat with the disciples, not from need of food, but because it lay in His power." For as Bede says on Luke 24:41: "The thirsty earth sucks in the water, and the sun's burning ray absorbs it; the former from need, the latter by its power." Hence after the Resurrection He ate, "not as needing food, but in order thus to show the nature of His risen body." Nor does it follow that His was an animal body that stands in need of food. _______________________
+Reply Obj. 3: As Augustine says (De Civ. Dei xiii): "After the
+Resurrection, our Saviour in spiritual but true flesh partook of meat with the disciples, not from need of food, but because it lay in His power." For as Bede says on Luke 24:41: "The thirsty earth sucks in the water, and the sun's burning ray absorbs it; the former from need, the latter by its power." Hence after the Resurrection He ate, "not as needing food, but in order thus to show the nature of His risen body." Nor does it follow that His was an animal body that stands in need of food. _______________________
 
 THIRD ARTICLE [III, Q. 54, Art. 3]
 
@@ -8973,12 +9266,14 @@ Therefore Christ's body did not rise with the integrity of all its parts.
 
 _On the contrary,_ our Lord said (Luke 24:39) while addressing His disciples after the Resurrection: "A spirit hath not flesh and bones as you see Me to have."
 
-_I answer that,_ As stated above (A. 2), Christ's body in the Resurrection was "of the same nature, but differed in glory."
+_I answer that,_ As stated above (A. 2), Christ's body in the
+Resurrection was "of the same nature, but differed in glory."
 Accordingly, whatever goes with the nature of a human body, was entirely in the body of Christ when He rose again. Now it is clear that flesh, bones, blood, and other such things, are of the very nature of the human body. Consequently, all these things were in Christ's body when He rose again; and this also integrally, without any diminution; otherwise it would not have been a complete resurrection, if whatever was lost by death had not been restored.
 Hence our Lord assured His faithful ones by saying (Matt. 10:30):
 "The very hairs of your head are all numbered": and (Luke 21:18): "A hair of your head shall not perish."
 
-But to say that Christ's body had neither flesh, nor bones, nor the other natural parts of a human body, belongs to the error of Eutyches, Bishop of Constantinople, who maintained that "our body in that glory of the resurrection will be impalpable, and more subtle than wind and air: and that our Lord, after the hearts of the disciples who handled Him were confirmed, brought back to subtlety whatever could be handled in Him" [*St. Gregory, Moral. in Job 14:56]. Now Gregory condemns this in the same book, because Christ's body was not changed after the Resurrection, according to Rom. 6:9:
+But to say that Christ's body had neither flesh, nor bones, nor the other natural parts of a human body, belongs to the error of
+Eutyches, Bishop of Constantinople, who maintained that "our body in that glory of the resurrection will be impalpable, and more subtle than wind and air: and that our Lord, after the hearts of the disciples who handled Him were confirmed, brought back to subtlety whatever could be handled in Him" [*St. Gregory, Moral. in Job 14:56]. Now Gregory condemns this in the same book, because Christ's body was not changed after the Resurrection, according to Rom. 6:9:
 "Christ rising from the dead, dieth now no more." Accordingly, the very man who had said these things, himself retracted them at his death. For, if it be unbecoming for Christ to take a body of another nature in His conception, a heavenly one for instance, as Valentine asserted, it is much more unbecoming for Him at His Resurrection to resume a body of another nature, because in His Resurrection He resumed unto an everlasting life, the body which in His conception He had assumed to a mortal life.
 
 Reply Obj. 1: Flesh and blood are not to be taken there for the nature of flesh and blood, but, either for the guilt of flesh and blood, as Gregory says [*St. Gregory, Moral. in Job 14:56], or else for the corruption of flesh and blood: because, as Augustine says (Ad Consent., De Resur. Carn.), "there will be neither corruption there, nor mortality of flesh and blood." Therefore flesh according to its substance possesses the kingdom of God, according to Luke 24:39: "A spirit hath not flesh and bones, as you see Me to have." But flesh, if understood as to its corruption, will not possess it; hence it is straightway added in the words of the Apostle: "Neither shall corruption possess incorruption."
@@ -8997,7 +9292,8 @@ Therefore it was not fitting for Christ, the author of the resurrection, to rise
 Obj. 2: Further, Christ's body rose entire, as stated above (A. 3).
 But open scars are opposed to bodily integrity, since they interfere with the continuity of the tissue. It does not therefore seem fitting for the open wounds to remain in Christ's body; although the traces of the wounds might remain, which would satisfy the beholder; thus it was that Thomas believed, to whom it was said: "Because thou hast seen Me, Thomas, thou hast believed" (John 20:29).
 
-Obj. 3: Further, Damascene says (De Fide Orth. iv) that "some things are truly said of Christ after the Resurrection, which He did not have from nature but from special dispensation, such as the scars, in order to make it sure that it was the body which had suffered that rose again." Now when the cause ceases, the effect ceases. Therefore it seems that when the disciples were assured of the Resurrection, He bore the scars no longer. But it ill became the unchangeableness of His glory that He should assume anything which was not to remain in Him for ever. Consequently, it seems that He ought not at His Resurrection to have resumed a body with scars.
+Obj. 3: Further, Damascene says (De Fide Orth. iv) that "some things are truly said of Christ after the Resurrection, which He did not have from nature but from special dispensation, such as the scars, in order to make it sure that it was the body which had suffered that rose again." Now when the cause ceases, the effect ceases. Therefore it seems that when the disciples were assured of the Resurrection, He bore the scars no longer. But it ill became the unchangeableness of His glory that He should assume anything which was not to remain in Him for ever. Consequently, it seems that He ought not at His
+Resurrection to have resumed a body with scars.
 
 _On the contrary,_ Our Lord said to Thomas (John 20:27): "Put in thy finger hither, and see My hands; and bring hither thy hand, and put it into My side, and be not faithless but believing."
 
@@ -9011,11 +9307,13 @@ Reply Obj. 1: The scars that remained in Christ's body belong neither to corrupt
 Reply Obj. 2: Although those openings of the wounds break the continuity of the tissue, still the greater beauty of glory compensates for all this, so that the body is not less entire, but more perfected. Thomas, however, not only saw, but handled the wounds, because as Pope Leo [*Cf. Append. Opp. August., Serm. clxii] says: "It sufficed for his personal faith for him to have seen what he saw; but it was on our behalf that he touched what he beheld."
 
 Reply Obj. 3: Christ willed the scars of His wounds to remain on His body, not only to confirm the faith of His disciples, but for other reasons also. From these it seems that those scars will always remain on His body; because, as Augustine says (Ad Consent., De Resurr.
-Carn.): "I believe our Lord's body to be in heaven, such as it was when He ascended into heaven." And Gregory (Moral. xiv) says that "if aught could be changed in Christ's body after His Resurrection, contrary to Paul's truthful teaching, then the Lord after His Resurrection returned to death; and what fool would dare to say this, save he that denies the true resurrection of the flesh?" Accordingly, it is evident that the scars which Christ showed on His body after His Resurrection, have never since been removed from His body. _______________________
+Carn.): "I believe our Lord's body to be in heaven, such as it was when He ascended into heaven." And Gregory (Moral. xiv) says that "if aught could be changed in Christ's body after His Resurrection, contrary to Paul's truthful teaching, then the Lord after His
+Resurrection returned to death; and what fool would dare to say this, save he that denies the true resurrection of the flesh?" Accordingly, it is evident that the scars which Christ showed on His body after His Resurrection, have never since been removed from His body. _______________________
 
 QUESTION 55
 
-OF THE MANIFESTATION OF THE RESURRECTION (In Six Articles)
+OF THE MANIFESTATION OF THE RESURRECTION
+(In Six Articles)
 
 We have now to consider the manifestation of the Resurrection: concerning which there are six points of inquiry:
 
@@ -9056,7 +9354,9 @@ Reply Obj. 2: Just as Christ's Resurrection is for the common salvation of all, 
 
 Reply Obj. 3: A woman is not to be allowed to teach publicly in church; but she may be permitted to give familiar instruction to some privately. And therefore as Ambrose says on Luke 24:22, "a woman is sent to them who are of her household," but not to the people to bear witness to the Resurrection. But Christ appeared to the woman first, for this reason, that as a woman was the first to bring the source of death to man, so she might be the first to announce the dawn of Christ's glorious Resurrection. Hence Cyril says on John 20:17:
 "Woman who formerly was the minister of death, is the first to see and proclaim the adorable mystery of the Resurrection: thus womankind has procured absolution from ignominy, and removal of the curse."
-Hereby, moreover, it is shown, so far as the state of glory is concerned, that the female sex shall suffer no hurt; but if women burn with greater charity, they shall also attain greater glory from the Divine vision: because the women whose love for our Lord was more persistent--so much so that "when even the disciples withdrew" from the sepulchre "they did not depart" [*Gregory, Hom. xxv in Evang.]--were the first to see Him rising in glory. _______________________
+Hereby, moreover, it is shown, so far as the state of glory is concerned, that the female sex shall suffer no hurt; but if women burn with greater charity, they shall also attain greater glory from the Divine vision: because the women whose love for our Lord was more persistent--so much so that "when even the disciples withdrew" from the sepulchre "they did not depart" [*Gregory, Hom. xxv in
+Evang.]--were the first to see Him rising in glory.
+_______________________
 
 SECOND ARTICLE [III, Q. 55, Art. 2]
 
@@ -9079,7 +9379,8 @@ Accordingly, Hilary (Comment. Matth. cap. ult.) says: "An angel is therefore the
 Reply Obj. 1: The apostles were able to testify to the Resurrection even by sight, because from the testimony of their own eyes they saw Christ alive, whom they had known to be dead. But just as man comes from the hearing of faith to the beatific vision, so did men come to the sight of the risen Christ through the message already received from angels.
 
 Reply Obj. 2: Christ's Ascension as to its term wherefrom, was not above men's common knowledge, but only as to its term whereunto.
-Consequently, the disciples were able to behold Christ's Ascension as to the term wherefrom, that is, according as He was uplifted from the earth; but they did not behold Him as to the term whereunto, because they did not see how He was received into heaven. But Christ's Resurrection transcended common knowledge as to the term wherefrom, according as His soul returned from hell and His body from the closed sepulchre; and likewise as to the term whereunto, according as He attained to the life of glory. Consequently, the Resurrection ought not to be accomplished so as to be seen by man.
+Consequently, the disciples were able to behold Christ's Ascension as to the term wherefrom, that is, according as He was uplifted from the earth; but they did not behold Him as to the term whereunto, because they did not see how He was received into heaven. But Christ's
+Resurrection transcended common knowledge as to the term wherefrom, according as His soul returned from hell and His body from the closed sepulchre; and likewise as to the term whereunto, according as He attained to the life of glory. Consequently, the Resurrection ought not to be accomplished so as to be seen by man.
 
 Reply Obj. 3: Lazarus was raised so that he returned to the same life as before, which life is not beyond man's common ken. Consequently, there is no parity. _______________________
 
@@ -9087,7 +9388,8 @@ THIRD ARTICLE [III, Q. 55, Art. 3]
 
 Whether Christ Ought to Have Lived Constantly with His Disciples After the Resurrection?
 
-Objection 1: It would seem that Christ ought to have lived constantly with His Disciples, because He appeared to them after His Resurrection in order to confirm their faith in the Resurrection, and to bring them comfort in their disturbed state, according to John 20:20: "The disciples were glad when they saw the Lord." But they would have been more assured and consoled had He constantly shown them His presence. Therefore it seems that He ought to have lived constantly with them.
+Objection 1: It would seem that Christ ought to have lived constantly with His Disciples, because He appeared to them after His
+Resurrection in order to confirm their faith in the Resurrection, and to bring them comfort in their disturbed state, according to John 20:20: "The disciples were glad when they saw the Lord." But they would have been more assured and consoled had He constantly shown them His presence. Therefore it seems that He ought to have lived constantly with them.
 
 Obj. 2: Further, Christ rising from the dead did not at once ascend to heaven, but after forty days, as is narrated in Acts 1:3. But meanwhile He could have been in no more suitable place than where the disciples were met together. Therefore it seems that He ought to have lived with them continually.
 
@@ -9123,7 +9425,9 @@ Therefore if He appeared under another, it was not a true but a false apparition
 Obj. 2: Further, nothing can appear in another shape than the one it has, except the beholder's eyes be captivated by some illusions. But since such illusions are brought about by magical arts, they are unbecoming in Christ, according to what is written (2 Cor. 6:15):
 "What concord hath Christ with Belial?" Therefore it seems that Christ ought not to have appeared in another shape.
 
-Obj. 3: Further, just as our faith receives its surety from Scripture, so were the disciples assured of their faith in the Resurrection by Christ appearing to them. But, as Augustine says in an Epistle to Jerome (xxviii), if but one untruth be admitted into the Sacred Scripture, the whole authority of the Scriptures is weakened. Consequently, if Christ appeared to the disciples, in but one apparition, otherwise than He was, then whatever they saw in Christ after the Resurrection will be of less import, which is not fitting. Therefore He ought not to have appeared in another shape.
+Obj. 3: Further, just as our faith receives its surety from
+Scripture, so were the disciples assured of their faith in the
+Resurrection by Christ appearing to them. But, as Augustine says in an Epistle to Jerome (xxviii), if but one untruth be admitted into the Sacred Scripture, the whole authority of the Scriptures is weakened. Consequently, if Christ appeared to the disciples, in but one apparition, otherwise than He was, then whatever they saw in Christ after the Resurrection will be of less import, which is not fitting. Therefore He ought not to have appeared in another shape.
 
 _On the contrary,_ It is written (Mk. 16:12): "After that He appeared in another shape to two of them walking, as they were going into the country."
 
@@ -9133,7 +9437,8 @@ _I answer that,_ As stated above (AA. 1, 2), Christ's Resurrection was to be man
 Reply Obj. 1: As Augustine says (De Qq. Evang. ii), "not everything of which we make pretense is a falsehood; but when what we pretend has no meaning then is it a falsehood. But when our pretense has some signification, it is not a lie, but a figure of the truth; otherwise everything said figuratively by wise and holy men, or even by our Lord Himself, would be set down as a falsehood, because it is not customary to take such expressions in the literal sense. And deeds, like words, are feigned without falsehood, in order to denote something else." And so it happened here, as has been said.
 
 Reply Obj. 2: As Augustine says (De Consens. Evang. iii): "Our Lord could change His flesh so that His shape really was other than they were accustomed to behold; for, before His Passion He was transfigured on the mountain, so that His face shone like the sun.
-But it did not happen thus now." For not without reason do we "understand this hindrance in their eyes to have been of Satan's doing, lest Jesus might be recognized." Hence Luke says (24:16) that "their eyes were held, that they should not know Him."
+But it did not happen thus now." For not without reason do we
+"understand this hindrance in their eyes to have been of Satan's doing, lest Jesus might be recognized." Hence Luke says (24:16) that "their eyes were held, that they should not know Him."
 
 Reply Obj. 3: Such an argument would prove, if they had not been brought back from the sight of a strange shape to that of Christ's true countenance. For, as Augustine says (De Consens. Evang. iii):
 "The permission was granted by Christ," namely, that their eyes should be held fast in the aforesaid way, "until the Sacrament of the bread; that when they had shared in the unity of His body, the enemy's hindrance may be understood to have been taken away, so that Christ might be recognized." Hence he goes on to say that "'their eyes were opened, and they knew Him'; not that they were hitherto walking with their eyes shut; but there was something in them whereby they were not permitted to recognize what they saw. This could be caused by the darkness or by some kind of humor." _______________________
@@ -9181,11 +9486,14 @@ Therefore it seems that those proofs were insufficient for showing the quality o
 
 Obj. 5: [*This objection is wanting in the older codices, and in the text of the Leonine edition, which, however, gives it in a note as taken from one of the more recent codices of the Vatican.]
 
-Further, the angels introduced as witnesses for the Resurrection seem insufficient from the want of agreement on the part of the Evangelists. Because in Matthew's account the angel is described as sitting upon the stone rolled back, while Mark states that he was seen after the women had entered the tomb; and again, whereas these mention one angel, John says that there were two sitting, and Luke says that there were two standing. Consequently, the arguments for the Resurrection do not seem to agree.
+Further, the angels introduced as witnesses for the Resurrection seem insufficient from the want of agreement on the part of the
+Evangelists. Because in Matthew's account the angel is described as sitting upon the stone rolled back, while Mark states that he was seen after the women had entered the tomb; and again, whereas these mention one angel, John says that there were two sitting, and Luke says that there were two standing. Consequently, the arguments for the Resurrection do not seem to agree.
 
 _On the contrary,_ Christ, who is the Wisdom of God, "ordereth all things sweetly" and in a fitting manner, according to Wis. 8:1.
 
-_I answer that,_ Christ manifested His Resurrection in two ways: namely, by testimony; and by proof or sign: and each manifestation was sufficient in its own class. For in order to manifest His Resurrection He made use of a double testimony, neither of which can be rebutted. The first of these was the angels' testimony, who announced the Resurrection to the women, as is seen in all the Evangelists: the other was the testimony of the Scriptures, which He set before them to show the truth of the Resurrection, as is narrated in the last chapter of Luke.
+_I answer that,_ Christ manifested His Resurrection in two ways: namely, by testimony; and by proof or sign: and each manifestation was sufficient in its own class. For in order to manifest His
+Resurrection He made use of a double testimony, neither of which can be rebutted. The first of these was the angels' testimony, who announced the Resurrection to the women, as is seen in all the
+Evangelists: the other was the testimony of the Scriptures, which He set before them to show the truth of the Resurrection, as is narrated in the last chapter of Luke.
 
 Again, the proofs were sufficient for showing that the Resurrection was both true and glorious. That it was a true Resurrection He shows first on the part of the body; and this He shows in three respects; first of all, that it was a true and solid body, and not phantastic or rarefied, like the air. And He establishes this by offering His body to be handled; hence He says in the last chapter of Luke (39):
 "Handle and see; for a spirit hath not flesh and bones, as you see Me to have." Secondly, He shows that it was a human body, by presenting His true features for them to behold. Thirdly, He shows that it was identically the same body which He had before, by showing them the scars of the wounds; hence, as we read in the last chapter of Luke (39) he said to them: "See My hands and feet, that it is I Myself."
@@ -9198,7 +9506,8 @@ Reply Obj. 1: Each separate argument would not suffice of itself for showing per
 
 Reply Obj. 2: As was observed above, some proofs were employed by Christ to prove the truth of His human nature, and others to show forth His glory in rising again. But the condition of human nature, as considered in itself, namely, as to its present state, is opposite to the condition of glory, as is said in 1 Cor. 15:43: "It is sown in weakness, it shall rise in power." Consequently, the proofs brought forward for showing the condition of glory, seem to be in opposition to nature, not absolutely, but according to the present state, and conversely. Hence Gregory says (Hom. xxvi in Evang.): "The Lord manifested two wonders, which are mutually contrary according to human reason, when after the Resurrection He showed His body as incorruptible and at the same time palpable."
 
-Reply Obj. 3: As Augustine says (Tract. cxxi super Joan.), "these words of our Lord, 'Do not touch Me, for I am not yet ascended to My Father,'" show "that in that woman there is a figure of the Church of the Gentiles, which did not believe in Christ until He was ascended to the Father. Or Jesus would have men to believe in Him, i.e. to touch Him spiritually, as being Himself one with the Father. For to that man's innermost perceptions He is, in some sort, ascended unto the Father, who has become so far proficient in Him, as to recognize in Him the equal with the Father . . . whereas she as yet believed in Him but carnally, since she wept for Him as for a man." But when one reads elsewhere of Mary having touched Him, when with the other women, she "'came up and took hold of His feet,' that matters little," as Severianus says [*Chrysologus, Serm. lxxvi], "for, the first act relates to figure, the other to sex; the former is of Divine grace, the latter of human nature." Or as Chrysostom says (Hom. lxxxvi in Joan.): "This woman wanted to converse with Christ just as before the Passion, and out of joy was thinking of nothing great, although Christ's flesh had become much nobler by rising again." And therefore He said: "I have not yet ascended to My Father"; as if to say: "Do not suppose I am leading an earthly life; for if you see Me upon earth, it is because I have not yet ascended to My Father, but I am going to ascend shortly." Hence He goes on to say: "I ascend to My Father, and to your Father."
+Reply Obj. 3: As Augustine says (Tract. cxxi super Joan.), "these words of our Lord, 'Do not touch Me, for I am not yet ascended to My Father,'" show "that in that woman there is a figure of the Church of the Gentiles, which did not believe in Christ until He was ascended to the Father. Or Jesus would have men to believe in Him, i.e. to touch Him spiritually, as being Himself one with the Father. For to that man's innermost perceptions He is, in some sort, ascended unto the Father, who has become so far proficient in Him, as to recognize in Him the equal with the Father . . . whereas she as yet believed in Him but carnally, since she wept for Him as for a man." But when one reads elsewhere of Mary having touched Him, when with the other women, she "'came up and took hold of His feet,' that matters little," as Severianus says [*Chrysologus, Serm. lxxvi], "for, the first act relates to figure, the other to sex; the former is of Divine grace, the latter of human nature." Or as Chrysostom says (Hom. lxxxvi in Joan.): "This woman wanted to converse with Christ just as before the Passion, and out of joy was thinking of nothing great, although Christ's flesh had become much nobler by rising again." And therefore He said: "I have not yet ascended to My
+Father"; as if to say: "Do not suppose I am leading an earthly life; for if you see Me upon earth, it is because I have not yet ascended to My Father, but I am going to ascend shortly." Hence He goes on to say: "I ascend to My Father, and to your Father."
 
 Reply Obj. 4: As Augustine says _ad Orosium_ (Dial. lxv, Qq.): "Our Lord rose in clarified flesh; yet He did not wish to appear before the disciples in that condition of clarity, because their eyes could not gaze upon that brilliancy. For if before He died for us and rose again the disciples could not look upon Him when He was transfigured upon the mountain, how much less were they able to gaze upon Him when our Lord's flesh was glorified." It must also be borne in mind that after His Resurrection our Lord wished especially to show that He was the same as had died; which the manifestation of His brightness would have hindered considerably: because change of features shows more than anything else the difference in the person seen: and this is because sight specially judges of the common sensibles, among which is one and many, or the same and different. But before the Passion, lest His disciples might despise its weakness, Christ meant to show them the glory of His majesty; and this the brightness of the body specially indicates. Consequently, before the Passion He showed the disciples His glory by brightness, but after the Resurrection by other tokens.
 
@@ -9206,7 +9515,8 @@ Reply Obj. 5: As Augustine says (De Consens. Evang. iii): "We can understand one
 
 QUESTION 56
 
-OF THE CAUSALITY OF CHRIST'S RESURRECTION (In Two Articles)
+OF THE CAUSALITY OF CHRIST'S RESURRECTION
+(In Two Articles)
 
 We have now to consider the causality of Christ's Resurrection, concerning which there are two points of inquiry:
 
@@ -9219,9 +9529,11 @@ FIRST ARTICLE [III, Q. 56, Art. 1]
 
 Whether Christ's Resurrection Is the Cause of the Resurrection of Our Bodies?
 
-Objection 1: It would seem that Christ's Resurrection is not the cause of the resurrection of our bodies, because, given a sufficient cause, the effect must follow of necessity. If, then, Christ's Resurrection be the sufficient cause of the resurrection of our bodies, then all the dead should have risen again as soon as He rose.
+Objection 1: It would seem that Christ's Resurrection is not the cause of the resurrection of our bodies, because, given a sufficient cause, the effect must follow of necessity. If, then, Christ's
+Resurrection be the sufficient cause of the resurrection of our bodies, then all the dead should have risen again as soon as He rose.
 
-Obj. 2: Further, Divine justice is the cause of the resurrection of the dead, so that the body may be rewarded or punished together with the soul, since they shared in merit or sin, as Dionysius says (Eccles. Hier. vii) and Damascene (De Fide Orth. iv). But God's justice must necessarily be accomplished, even if Christ had not risen. Therefore the dead would rise again even though Christ did not. Consequently Christ's Resurrection is not the cause of the resurrection of our bodies.
+Obj. 2: Further, Divine justice is the cause of the resurrection of the dead, so that the body may be rewarded or punished together with the soul, since they shared in merit or sin, as Dionysius says
+(Eccles. Hier. vii) and Damascene (De Fide Orth. iv). But God's justice must necessarily be accomplished, even if Christ had not risen. Therefore the dead would rise again even though Christ did not. Consequently Christ's Resurrection is not the cause of the resurrection of our bodies.
 
 Obj. 3: Further, if Christ's Resurrection be the cause of the resurrection of our bodies, it would be either the exemplar, or the efficient, or the meritorious cause. Now it is not the exemplar cause; because it is God who will bring about the resurrection of our bodies, according to John 5:21: "The Father raiseth up the dead": and God has no need to look at any exemplar cause outside Himself. In like manner it is not the efficient cause; because an efficient cause acts only through contact, whether spiritual or corporeal. Now it is evident that Christ's Resurrection has no corporeal contact with the dead who shall rise again, owing to distance of time and place; and similarly it has no spiritual contact, which is through faith and charity, because even unbelievers and sinners shall rise again. Nor again is it the meritorious cause, because when Christ rose He was no longer a wayfarer, and consequently not in a state of merit.
 Therefore, Christ's Resurrection does not appear to be in any way the cause of ours.
@@ -9236,13 +9548,17 @@ And this is reasonable. Because the principle of human life-giving is the Word o
 
 Reply Obj. 1: As was stated above, Christ's Resurrection is the cause of ours through the power of the united Word, who operates according to His will. And consequently, it is not necessary for the effect to follow at once, but according as the Word of God disposes, namely, that first of all we be conformed to the suffering and dying Christ in this suffering and mortal life; and afterwards may come to share in the likeness of His Resurrection.
 
-Reply Obj. 2: God's justice is the first cause of our resurrection, whereas Christ's Resurrection is the secondary, and as it were the instrumental cause. But although the power of the principal cause is not restricted to one instrument determinately, nevertheless since it works through this instrument, such instrument causes the effect. So, then, the Divine justice in itself is not tied down to Christ's Resurrection as a means of bringing about our resurrection: because God could deliver us in some other way than through Christ's Passion and Resurrection, as already stated (Q. 46, A. 2). But having once decreed to deliver us in this way, it is evident that Christ's Resurrection is the cause of ours.
+Reply Obj. 2: God's justice is the first cause of our resurrection, whereas Christ's Resurrection is the secondary, and as it were the instrumental cause. But although the power of the principal cause is not restricted to one instrument determinately, nevertheless since it works through this instrument, such instrument causes the effect. So, then, the Divine justice in itself is not tied down to Christ's Resurrection as a means of bringing about our resurrection: because God could deliver us in some other way than through Christ's Passion and Resurrection, as already stated (Q. 46, A. 2). But having once decreed to deliver us in this way, it is evident that Christ's
+Resurrection is the cause of ours.
 
 Reply Obj. 3: Properly speaking, Christ's Resurrection is not the meritorious cause, but the efficient and exemplar cause of our resurrection. It is the efficient cause, inasmuch as Christ's humanity, according to which He rose again, is as it were the instrument of His Godhead, and works by Its power, as stated above (Q. 13, AA. 2, 3). And therefore, just as all other things which Christ did and endured in His humanity are profitable to our salvation through the power of the Godhead, as already stated (Q. 48, A. 6), so also is Christ's Resurrection the efficient cause of ours, through the Divine power whose office it is to quicken the dead; and this power by its presence is in touch with all places and times; and such virtual contact suffices for its efficiency. And since, as was stated above (ad 2), the primary cause of human resurrection is the Divine justice, from which Christ has "the power of passing judgment, because He is the Son of Man" (John 5:27); the efficient power of His Resurrection extends to the good and wicked alike, who are subject to His judgment.
 
-But just as the Resurrection of Christ's body, through its personal union with the Word, is first in point of time, so also is it first in dignity and perfection; as the gloss says on 1 Cor. 15:20, 23. But whatever is most perfect is always the exemplar, which the less perfect copies according to its mode; consequently Christ's Resurrection is the exemplar of ours. And this is necessary, not on the part of Him who rose again, who needs no exemplar, but on the part of them who are raised up, who must be likened to that Resurrection, according to Phil. 3:21: "He will reform the body of our lowness, made like to the body of His glory." Now although the efficiency of Christ's Resurrection extends to the resurrection of the good and wicked alike, still its exemplarity extends properly only to the just, who are made conformable with His Sonship, according to Rom. 8:29.
+But just as the Resurrection of Christ's body, through its personal union with the Word, is first in point of time, so also is it first in dignity and perfection; as the gloss says on 1 Cor. 15:20, 23. But whatever is most perfect is always the exemplar, which the less perfect copies according to its mode; consequently Christ's
+Resurrection is the exemplar of ours. And this is necessary, not on the part of Him who rose again, who needs no exemplar, but on the part of them who are raised up, who must be likened to that
+Resurrection, according to Phil. 3:21: "He will reform the body of our lowness, made like to the body of His glory." Now although the efficiency of Christ's Resurrection extends to the resurrection of the good and wicked alike, still its exemplarity extends properly only to the just, who are made conformable with His Sonship, according to Rom. 8:29.
 
-Reply Obj. 4: Considered on the part of their efficiency, which is dependent on the Divine power, both Christ's death and His Resurrection are the cause both of the destruction of death and of the renewal of life: but considered as exemplar causes, Christ's death--by which He withdrew from mortal life--is the cause of the destruction of our death; while His Resurrection, whereby He inaugurated immortal life, is the cause of the repairing of our life.
+Reply Obj. 4: Considered on the part of their efficiency, which is dependent on the Divine power, both Christ's death and His
+Resurrection are the cause both of the destruction of death and of the renewal of life: but considered as exemplar causes, Christ's death--by which He withdrew from mortal life--is the cause of the destruction of our death; while His Resurrection, whereby He inaugurated immortal life, is the cause of the repairing of our life.
 But Christ's Passion is furthermore a meritorious cause, as stated above (Q. 48, A. 1). _______________________
 
 SECOND ARTICLE [III, Q. 56, Art. 2]
@@ -9262,7 +9578,8 @@ Consequently, Christ's Passion even more than His Resurrection is the cause of t
 
 _On the contrary,_ The Apostle says (Rom. 4:25): "He rose again for our justification," which is nothing else than the resurrection of souls: and on Ps. 29:6: "In the evening weeping shall have place," the gloss says, "Christ's Resurrection is the cause of ours, both of the soul at present, and of the body in the future."
 
-_I answer that,_ As stated above, Christ's Resurrection works in virtue of the Godhead; now this virtue extends not only to the resurrection of bodies, but also to that of souls: for it comes of God that the soul lives by grace, and that the body lives by the soul. Consequently, Christ's Resurrection has instrumentally an effective power not only with regard to the resurrection of bodies, but also with respect to the resurrection of souls. In like fashion it is an exemplar cause with regard to the resurrection of souls, because even in our souls we must be conformed with the rising Christ: as the Apostle says (Rom. 6:4-11) "Christ is risen from the dead by the glory of the Father, so we also may walk in newness of life": and as He, "rising again from the dead, dieth now no more, so let us reckon that we (Vulg.: 'you')" are dead to sin, that we may "live together with Him."
+_I answer that,_ As stated above, Christ's Resurrection works in virtue of the Godhead; now this virtue extends not only to the resurrection of bodies, but also to that of souls: for it comes of God that the soul lives by grace, and that the body lives by the soul. Consequently, Christ's Resurrection has instrumentally an effective power not only with regard to the resurrection of bodies, but also with respect to the resurrection of souls. In like fashion it is an exemplar cause with regard to the resurrection of souls, because even in our souls we must be conformed with the rising
+Christ: as the Apostle says (Rom. 6:4-11) "Christ is risen from the dead by the glory of the Father, so we also may walk in newness of life": and as He, "rising again from the dead, dieth now no more, so let us reckon that we (Vulg.: 'you')" are dead to sin, that we may "live together with Him."
 
 Reply Obj. 1: Augustine says that the resurrection of souls is wrought by God's Substance, as to participation, because souls become good and just by sharing in the Divine goodness, but not by sharing in anything created. Accordingly, after saying that souls rise by the Divine Substance, he adds: the soul is beatified by a participation with God, and not by a participation with a holy soul. But our bodies are made glorious by sharing in the glory of Christ's body.
 
@@ -9275,7 +9592,8 @@ Consequently, as to efficacy, which comes of the Divine power, the Passion as we
 
 QUESTION 57
 
-OF THE ASCENSION OF CHRIST (In Six Articles)
+OF THE ASCENSION OF CHRIST
+(In Six Articles)
 
 We have now to consider Christ's Ascension: concerning which there are six points of inquiry:
 
@@ -9303,7 +9621,8 @@ Obj. 2: Further, whatever is moved, is moved on account of something better. But
 Obj. 3: Further, the Son of God took human flesh for our salvation.
 But it would have been more beneficial for men if He had tarried always with us upon earth; thus He said to His disciples (Luke 17:22): "The days will come when you shall desire to see one day of the Son of man; and you shall not see it." Therefore it seems unfitting for Christ to have ascended into heaven.
 
-Obj. 4: Further, as Gregory says (Moral. xiv), Christ's body was in no way changed after the Resurrection. But He did not ascend into heaven immediately after rising again, for He said after the Resurrection (John 20:17): "I am not yet ascended to My Father."
+Obj. 4: Further, as Gregory says (Moral. xiv), Christ's body was in no way changed after the Resurrection. But He did not ascend into heaven immediately after rising again, for He said after the
+Resurrection (John 20:17): "I am not yet ascended to My Father."
 Therefore it seems that neither should He have ascended after forty days.
 
 _On the contrary,_ Are the words of our Lord (John 20:17): "I ascend to My Father and to your Father."
@@ -9339,7 +9658,8 @@ Obj. 3: Further, by His Ascension Christ ascended to the Father. But it was not 
 _On the contrary,_ on Eph. 4:10: "That He ascended, what is it, but because He also descended," a gloss says: "It is clear that He descended and ascended according to His humanity."
 
 _I answer that,_ The expression "according to" can denote two things; the condition of the one who ascends, and the cause of his ascension.
-When taken to express the condition of the one ascending, the Ascension in no wise belongs to Christ according to the condition of His Divine Nature; both because there is nothing higher than the Divine Nature to which He can ascend; and because ascension is local motion, a thing not in keeping with the Divine Nature, which is immovable and outside all place. Yet the Ascension is in keeping with Christ according to His human nature, which is limited by place, and can be the subject of motion. In this sense, then, we can say that Christ ascended into heaven as man, but not as God.
+When taken to express the condition of the one ascending, the
+Ascension in no wise belongs to Christ according to the condition of His Divine Nature; both because there is nothing higher than the Divine Nature to which He can ascend; and because ascension is local motion, a thing not in keeping with the Divine Nature, which is immovable and outside all place. Yet the Ascension is in keeping with Christ according to His human nature, which is limited by place, and can be the subject of motion. In this sense, then, we can say that Christ ascended into heaven as man, but not as God.
 
 But if the phrase "according to" denote the cause of the Ascension, since Christ ascended into heaven in virtue of His Godhead, and not in virtue of His human nature, then it must be said that Christ ascended into heaven not as man, but as God. Hence Augustine says in a sermon on the Ascension: "It was our doing that the Son of man hung upon the cross; but it was His own doing that He ascended."
 
@@ -9468,7 +9788,8 @@ Reply Obj. 3: Christ by once ascending into heaven acquired for Himself and for 
 
 QUESTION 58
 
-OF CHRIST'S SITTING AT THE RIGHT HAND OF THE FATHER (In Four Articles)
+OF CHRIST'S SITTING AT THE RIGHT HAND OF THE FATHER
+(In Four Articles)
 
 We have now to consider Christ's sitting at the right hand of the Father, concerning which there are four points of inquiry:
 
@@ -9489,7 +9810,8 @@ Objection 1: It would seem unfitting that Christ should sit at the right hand of
 
 Obj. 2: Further, if anyone sits at another's right hand, then the latter is seated on his left. Consequently, if Christ sits at the right hand of the Father, it follows that the Father is seated on the left of the Son; which is unseemly.
 
-Obj. 3: Further, sitting and standing savor of opposition. But Stephen (Acts 7:55) said: "Behold, I see the heavens opened, and the Son of man standing on the right hand of God." Therefore it seems that Christ does not sit at the right hand of the Father.
+Obj. 3: Further, sitting and standing savor of opposition. But
+Stephen (Acts 7:55) said: "Behold, I see the heavens opened, and the Son of man standing on the right hand of God." Therefore it seems that Christ does not sit at the right hand of the Father.
 
 _On the contrary,_ It is written in the last chapter of Mark (16:19):
 "The Lord Jesus, after He had spoken to them, was taken up to heaven, and sitteth on the right hand of God."
@@ -9575,7 +9897,8 @@ Reply Obj. 4: As Chrysostom says (Hom. lxv in Matth.), "that place," to wit, sit
 
 QUESTION 59
 
-OF CHRIST'S JUDICIARY POWER (In Six Articles)
+OF CHRIST'S JUDICIARY POWER
+(In Six Articles)
 
 We have now to consider Christ's judiciary power. Under this head there are six points of inquiry:
 
@@ -9591,7 +9914,8 @@ We have now to consider Christ's judiciary power. Under this head there are six 
 
 (6) Whether His judiciary power extends likewise to the angels?
 
-It will be more suitable to consider the execution of the Last Judgment when we treat of things pertaining to the end of the world [*See Suppl., QQ. 88, seqq.]. For the present it will be enough to touch on those points that concern Christ's dignity. _______________________
+It will be more suitable to consider the execution of the Last
+Judgment when we treat of things pertaining to the end of the world [*See Suppl., QQ. 88, seqq.]. For the present it will be enough to touch on those points that concern Christ's dignity. _______________________
 
 FIRST ARTICLE [III, Q. 59, Art. 1]
 
@@ -9637,10 +9961,12 @@ And he proves this by the effect of the Resurrection: wherefore He adds: "Becaus
 But it must be observed that although the primary authority of judging rests with God, nevertheless the power to judge is committed to men with regard to those subject to their jurisdiction. Hence it is written (Deut. 1:16): "Judge that which is just"; and further on (Deut. 1:17): "Because it is the judgment of God," that is to say, it is by His authority that you judge. Now it was said before (Q. 8, AA. 1, 4) that Christ even in His human nature is Head of the entire Church, and that God has "put all things under His feet."
 Consequently, it belongs to Him, even according to His human nature, to exercise judiciary power. On this account, it seems that the authority of Scripture quoted above must be interpreted thus: "He gave Him power to do judgment, because He is the Son of Man"; not on account of the condition of His nature, for thus all men would have this kind of power, as Chrysostom objects (Hom. xxxix in Joan.); but because this belongs to the grace of the Head, which Christ received in His human nature.
 
-Now judiciary power belongs to Christ in this way according to His human nature on three accounts. First, because of His likeness and kinship with men; for, as God works through intermediary causes, as being closer to the effects, so He judges men through the Man Christ, that His judgment may be sweeter to men. Hence (Heb. 4:15) the Apostle says: "For we have not a high-priest, who cannot have compassion on our infirmities; but one tempted in all things like as we are, without sin. Let us go therefore with confidence to the throne of His grace." Secondly, because at the last judgment, as Augustine says (Tract. xix in Joan.), "there will be a resurrection of dead bodies, which God will raise up through the Son of Man"; just as by "the same Christ He raises souls," inasmuch as "He is the Son of God." Thirdly, because, as Augustine observes (De Verb. Dom., Serm. cxxvii): "It was but right that those who were to be judged should see their judge. But those to be judged were the good and the bad. It follows that the form of a servant should be shown in the judgment to both good and wicked, while the form of God should be kept for the good alone."
+Now judiciary power belongs to Christ in this way according to His human nature on three accounts. First, because of His likeness and kinship with men; for, as God works through intermediary causes, as being closer to the effects, so He judges men through the Man Christ, that His judgment may be sweeter to men. Hence (Heb. 4:15) the
+Apostle says: "For we have not a high-priest, who cannot have compassion on our infirmities; but one tempted in all things like as we are, without sin. Let us go therefore with confidence to the throne of His grace." Secondly, because at the last judgment, as Augustine says (Tract. xix in Joan.), "there will be a resurrection of dead bodies, which God will raise up through the Son of Man"; just as by "the same Christ He raises souls," inasmuch as "He is the Son of God." Thirdly, because, as Augustine observes (De Verb. Dom., Serm. cxxvii): "It was but right that those who were to be judged should see their judge. But those to be judged were the good and the bad. It follows that the form of a servant should be shown in the judgment to both good and wicked, while the form of God should be kept for the good alone."
 
 Reply Obj. 1: Judgment belongs to truth as its standard, while it belongs to the man imbued with truth, according as he is as it were one with truth, as a kind of law and "living justice" [*Aristotle, _Ethic._ v]. Hence Augustine quotes (De Verb. Dom., Serm. cxxvii) the saying of 1 Cor. 2:15: "The spiritual man judgeth all things."
-But beyond all creatures Christ's soul was more closely united with truth, and more full of truth; according to John 1:14: "We saw Him . . . full of grace and truth." And according to this it belongs principally to the soul of Christ to judge all things.
+But beyond all creatures Christ's soul was more closely united with truth, and more full of truth; according to John 1:14: "We saw
+Him . . . full of grace and truth." And according to this it belongs principally to the soul of Christ to judge all things.
 
 Reply Obj. 2: It belongs to God alone to bestow beatitude upon souls by a participation with Himself; but it is Christ's prerogative to bring them to such beatitude, inasmuch as He is their Head and the author of their salvation, according to Heb. 2:10: "Who had brought many children into glory, to perfect the author of their salvation by His Passion."
 
@@ -9665,7 +9991,8 @@ Reply Obj. 1: This argument holds good of judiciary power according as it is due
 
 Reply Obj. 2: This argument is based on the ground of His grace as Head.
 
-Reply Obj. 3: This argument holds good in regard to habitual grace, which perfects Christ's soul. But although judiciary power be Christ's due in these ways, it is not hindered from being His due from merit. _______________________
+Reply Obj. 3: This argument holds good in regard to habitual grace, which perfects Christ's soul. But although judiciary power be
+Christ's due in these ways, it is not hindered from being His due from merit. _______________________
 
 FOURTH ARTICLE [III, Q. 59, Art. 4]
 
@@ -9679,13 +10006,16 @@ Obj. 3: Further, Augustine says (De Civ. Dei xx) that it is part of Divine judgm
 
 _On the contrary,_ It is said (John 5:22): "The Father hath given all judgment to the Son."
 
-_I answer that,_ If we speak of Christ according to His Divine Nature, it is evident that every judgment of the Father belongs to the Son; for, as the Father does all things through His Word, so He judges all things through His Word.
+_I answer that,_ If we speak of Christ according to His Divine
+Nature, it is evident that every judgment of the Father belongs to the Son; for, as the Father does all things through His Word, so He judges all things through His Word.
 
 But if we speak of Christ in His human nature, thus again is it evident that all things are subject to His judgment. This is made clear if we consider first of all the relationship subsisting between Christ's soul and the Word of God; for, if "the spiritual man judgeth all things," as is said in 1 Cor. 2:15, inasmuch as his soul clings to the Word of God, how much more Christ's soul, which is filled with the truth of the Word of God, passes judgment upon all things.
 
-Secondly, the same appears from the merit of His death; because, according to Rom. 14:9: "To this end Christ died and rose again; that He might be Lord both of the dead and of the living." And therefore He has judgment over all men; and on this account the Apostle adds (Rom. 14:10): "We shall all stand before the judgment seat of Christ": and (Dan. 7:14) it is written that "He gave Him power, and glory, and a kingdom; and all peoples, tribes, and tongues shall serve Him."
+Secondly, the same appears from the merit of His death; because, according to Rom. 14:9: "To this end Christ died and rose again; that He might be Lord both of the dead and of the living." And therefore He has judgment over all men; and on this account the Apostle adds (Rom. 14:10): "We shall all stand before the judgment seat of
+Christ": and (Dan. 7:14) it is written that "He gave Him power, and glory, and a kingdom; and all peoples, tribes, and tongues shall serve Him."
 
-Thirdly, the same thing is evident from comparison of human affairs with the end of human salvation. For, to whomsoever the substance is entrusted, the accessory is likewise committed. Now all human affairs are ordered for the end of beatitude, which is everlasting salvation, to which men are admitted, or from which they are excluded by Christ's judgment, as is evident from Matt. 25:31, 40. Consequently, it is manifest that all human affairs are included in Christ's judiciary power.
+Thirdly, the same thing is evident from comparison of human affairs with the end of human salvation. For, to whomsoever the substance is entrusted, the accessory is likewise committed. Now all human affairs are ordered for the end of beatitude, which is everlasting salvation, to which men are admitted, or from which they are excluded by
+Christ's judgment, as is evident from Matt. 25:31, 40. Consequently, it is manifest that all human affairs are included in Christ's judiciary power.
 
 Reply Obj. 1: As was said above (A. 3, Obj. 1), judiciary power goes with royal dignity. Now Christ, although established king by God, did not wish while living on earth to govern temporarily an earthly kingdom; consequently He said (John 18:36): "My kingdom is not of this world." In like fashion He did not wish to exercise judiciary power over temporal concerns, since He came to raise men to Divine things. Hence Ambrose observes on this passage in Luke: "It is well that He who came down with a Divine purpose should hold Himself aloof from temporal concerns; nor does He deign to be a judge of quarrels and an arbiter of property, since He is judge of the quick and the dead, and the arbitrator of merits."
 
@@ -9747,7 +10077,8 @@ Hence it is written (Heb. 1:14): "They are [Vulg.: 'Are they not'] all ministeri
 
 Reply Obj. 1: This argument considers judgment as to the essential reward and chief punishment.
 
-Reply Obj. 2: As Augustine says (De Vera Relig. xxxi): "Although the spiritual man judgeth all things, still he is judged by Truth Itself." Consequently, although the angels judge, as being spiritual creatures, still they are judged by Christ, inasmuch as He is the Truth.
+Reply Obj. 2: As Augustine says (De Vera Relig. xxxi): "Although the spiritual man judgeth all things, still he is judged by Truth
+Itself." Consequently, although the angels judge, as being spiritual creatures, still they are judged by Christ, inasmuch as He is the Truth.
 
 Reply Obj. 3: Christ judges not only the angels, but also the administration of all creatures. For if, as Augustine says (De Trin. iii) the lower things are ruled by God through the higher, in a certain order, it must be said that all things are ruled by Christ's soul, which is above every creature. Hence the Apostle says (Heb. 2:5): "For God hath not subjected unto angels the world to come"--subject namely to Christ--"of whom we speak" [Douay: 'whereof we speak'] [*The words "subject namely to Christ" are from a gloss].
 Nor does it follow that God set another over the earth; since one and the same Person is God and Man, our Lord Jesus Christ.
@@ -9789,7 +10120,8 @@ Whether a Sacrament Is a Kind of Sign?
 
 Objection 1: It seems that a sacrament is not a kind of sign. For sacrament appears to be derived from "sacring" (_sacrando_); just as medicament, from _medicando_ (healing). But this seems to be of the nature of a cause rather than of a sign. Therefore a sacrament is a kind of cause rather than a kind of sign.
 
-Obj. 2: Further, sacrament seems to signify something hidden, according to Tob. 12:7: "It is good to hide the secret (_sacramentum_) of a king"; and Eph. 3:9: "What is the dispensation of the mystery (_sacramenti_) which hath been hidden from eternity in God." But that which is hidden, seems foreign to the nature of a sign; for "a sign is that which conveys something else to the mind, besides the species which it impresses on the senses," as Augustine explains (De Doctr. Christ. ii). Therefore it seems that a sacrament is not a kind of sign.
+Obj. 2: Further, sacrament seems to signify something hidden, according to Tob. 12:7: "It is good to hide the secret
+(_sacramentum_) of a king"; and Eph. 3:9: "What is the dispensation of the mystery (_sacramenti_) which hath been hidden from eternity in God." But that which is hidden, seems foreign to the nature of a sign; for "a sign is that which conveys something else to the mind, besides the species which it impresses on the senses," as Augustine explains (De Doctr. Christ. ii). Therefore it seems that a sacrament is not a kind of sign.
 
 Obj. 3: Further, an oath is sometimes called a sacrament: for it is written in the Decretals (Caus. xxii, qu. 5): "Children who have not attained the use of reason must not be obliged to swear: and whoever has foresworn himself once, must no more be a witness, nor be allowed to take a sacrament," i.e. an oath. But an oath is not a kind of sign, therefore it seems that a sacrament is not a kind of sign.
 
@@ -9809,7 +10141,8 @@ Whether Every Sign of a Holy Thing Is a Sacrament?
 
 Objection 1: It seems that not every sign of a sacred thing is a sacrament. For all sensible creatures are signs of sacred things; according to Rom. 1:20: "The invisible things of God are clearly seen being understood by the things that are made." And yet all sensible things cannot be called sacraments. Therefore not every sign of a sacred thing is a sacrament.
 
-Obj. 2: Further, whatever was done under the Old Law was a figure of Christ Who is the "Holy of Holies" (Dan. 9:24), according to 1 Cor. 10:11: "All (these) things happened to them in figure"; and Col. 2:17: "Which are a shadow of things to come, but the body is Christ's." And yet not all that was done by the Fathers of the Old Testament, not even all the ceremonies of the Law, were sacraments, but only in certain special cases, as stated in the Second Part (I-II, Q. 101, A. 4). Therefore it seems that not every sign of a sacred thing is a sacrament.
+Obj. 2: Further, whatever was done under the Old Law was a figure of Christ Who is the "Holy of Holies" (Dan. 9:24), according to 1 Cor. 10:11: "All (these) things happened to them in figure"; and Col. 2:17: "Which are a shadow of things to come, but the body is
+Christ's." And yet not all that was done by the Fathers of the Old Testament, not even all the ceremonies of the Law, were sacraments, but only in certain special cases, as stated in the Second Part (I-II, Q. 101, A. 4). Therefore it seems that not every sign of a sacred thing is a sacrament.
 
 Obj. 3: Further, even in the New Testament many things are done in sign of some sacred thing; yet they are not called sacraments; such as sprinkling with holy water, the consecration of an altar, and such like. Therefore not every sign of a sacred thing is a sacrament.
 
@@ -9883,7 +10216,8 @@ _On the contrary,_ our Lord said (John 3:5): "Unless a man be born again of wate
 _I answer that,_ In the use of the sacraments two things may be considered, namely, the worship of God, and the sanctification of man: the former of which pertains to man as referred to God, and the latter pertains to God in reference to man. Now it is not for anyone to determine that which is in the power of another, but only that which is in his own power. Since, therefore, the sanctification of man is in the power of God Who sanctifies, it is not for man to decide what things should be used for his sanctification, but this should be determined by Divine institution. Therefore in the sacraments of the New Law, by which man is sanctified according to 1 Cor. 6:11, "You are washed, you are sanctified," we must use those things which are determined by Divine institution.
 
 Reply Obj. 1: Though the same thing can be signified by divers signs, yet to determine which sign must be used belongs to the signifier.
-Now it is God Who signifies spiritual things to us by means of the sensible things in the sacraments, and of similitudes in the Scriptures. And consequently, just as the Holy Ghost decides by what similitudes spiritual things are to be signified in certain passages of Scripture, so also must it be determined by Divine institution what things are to be employed for the purpose of signification in this or that sacrament.
+Now it is God Who signifies spiritual things to us by means of the sensible things in the sacraments, and of similitudes in the
+Scriptures. And consequently, just as the Holy Ghost decides by what similitudes spiritual things are to be signified in certain passages of Scripture, so also must it be determined by Divine institution what things are to be employed for the purpose of signification in this or that sacrament.
 
 Reply Obj. 2: Sensible things are endowed with natural powers conducive to the health of the body: and therefore if two of them have the same virtue, it matters not which we use. Yet they are ordained unto sanctification not through any power that they possess naturally, but only in virtue of the Divine institution. And therefore it was necessary that God should determine the sensible things to be employed in the sacraments.
 
@@ -9912,7 +10246,8 @@ Reply Obj. 1: The sensible elements of the sacraments are called words by way of
 
 Reply Obj. 2: Although words and other sensible things are not in the same genus, considered in their natures, yet have they something in common as to the thing signified by them: which is more perfectly done in words than in other things. Wherefore in the sacraments, words and things, like form and matter, combine in the formation of one thing, in so far as the signification of things is completed by means of words, as above stated. And under words are comprised also sensible actions, such as cleansing and anointing and such like: because they have a like signification with the things.
 
-Reply Obj. 3: As Augustine says (Contra Faust. xix), the sacraments of things present should be different from sacraments of things to come. Now the sacraments of the Old Law foretold the coming of Christ. Consequently they did not signify Christ so clearly as the sacraments of the New Law, which flow from Christ Himself, and have a certain likeness to Him, as stated above. Nevertheless in the Old Law, certain words were used in things pertaining to the worship of God, both by the priests, who were the ministers of those sacraments, according to Num. 6:23, 24: "Thus shall you bless the children of Israel, and you shall say to them: The Lord bless thee," etc.; and by those who made use of those sacraments, according to Deut. 26:3: "I profess this day before the Lord thy God," etc. _______________________
+Reply Obj. 3: As Augustine says (Contra Faust. xix), the sacraments of things present should be different from sacraments of things to come. Now the sacraments of the Old Law foretold the coming of
+Christ. Consequently they did not signify Christ so clearly as the sacraments of the New Law, which flow from Christ Himself, and have a certain likeness to Him, as stated above. Nevertheless in the Old Law, certain words were used in things pertaining to the worship of God, both by the priests, who were the ministers of those sacraments, according to Num. 6:23, 24: "Thus shall you bless the children of Israel, and you shall say to them: The Lord bless thee," etc.; and by those who made use of those sacraments, according to Deut. 26:3: "I profess this day before the Lord thy God," etc. _______________________
 
 SEVENTH ARTICLE [III, Q. 60, Art. 7]
 
@@ -9940,9 +10275,11 @@ Nevertheless the princip[al] point to observe is the extent of the corruption en
 
 EIGHTH ARTICLE [III, Q. 60, Art. 8]
 
-Whether It Is Lawful to Add Anything to the Words in Which the Sacramental Form Consists?
+Whether It Is Lawful to Add Anything to the Words in Which the
+Sacramental Form Consists?
 
-Objection 1: It seems that it is not lawful to add anything to the words in which the sacramental form consists. For these sacramental words are not of less importance than are the words of Holy Scripture. But it is not lawful to add anything to, or to take anything from, the words of Holy Scripture: for it is written (Deut. 4:2): "You shall not add to the word that I speak to you, neither shall you take away from it"; and (Apoc. 22:18, 19): "I testify to everyone that heareth the words of the prophecy of this book: if any man shall add to these things, God shall add to him the plagues written in this book. And if any man shall take away . . . God shall take away his part out of the book of life." Therefore it seems that neither is it lawful to add anything to, or to take anything from, the sacramental forms.
+Objection 1: It seems that it is not lawful to add anything to the words in which the sacramental form consists. For these sacramental words are not of less importance than are the words of Holy
+Scripture. But it is not lawful to add anything to, or to take anything from, the words of Holy Scripture: for it is written (Deut. 4:2): "You shall not add to the word that I speak to you, neither shall you take away from it"; and (Apoc. 22:18, 19): "I testify to everyone that heareth the words of the prophecy of this book: if any man shall add to these things, God shall add to him the plagues written in this book. And if any man shall take away . . . God shall take away his part out of the book of life." Therefore it seems that neither is it lawful to add anything to, or to take anything from, the sacramental forms.
 
 Obj. 2: Further, in the sacraments words are by way of form, as stated above (A. 6, ad 2; A. 7). But any addition or subtraction in forms changes the species, as also in numbers (Metaph. viii).
 Therefore it seems that if anything be added to or subtracted from a sacramental form, it will not be the same sacrament.
@@ -9969,7 +10306,8 @@ The same is to be said of a change in the order of the words. Because if this de
 
 QUESTION 61
 
-OF THE NECESSITY OF THE SACRAMENTS (In Four Articles)
+OF THE NECESSITY OF THE SACRAMENTS
+(In Four Articles)
 
 We must now consider the necessity of the sacraments; concerning which there are four points of inquiry:
 
@@ -10040,16 +10378,19 @@ Objection 1: It seems that there should have been no sacraments after sin, befor
 
 Obj. 2: Further, sacraments should be suitable to the state of the human race, as Augustine declares (Contra Faust. xix). But the state of the human race underwent no change after sin until it was repaired by Christ. Neither, therefore, should the sacraments have been changed, so that besides the sacraments of the natural law, others should be instituted in the law of Moses.
 
-Obj. 3: Further, the nearer a thing approaches to that which is perfect, the more like it should it be. Now the perfection of human salvation was accomplished by Christ; to Whom the sacraments of the Old Law were nearer than those that preceded the Law. Therefore they should have borne a greater likeness to the sacraments of Christ. And yet the contrary is the case, since it was foretold that the priesthood of Christ would be "according to the order of Melchisedech, and not . . . according to the order of Aaron" (Heb. 7:11). Therefore sacraments were unsuitably instituted before Christ.
+Obj. 3: Further, the nearer a thing approaches to that which is perfect, the more like it should it be. Now the perfection of human salvation was accomplished by Christ; to Whom the sacraments of the Old Law were nearer than those that preceded the Law. Therefore they should have borne a greater likeness to the sacraments of Christ. And yet the contrary is the case, since it was foretold that the priesthood of Christ would be "according to the order of
+Melchisedech, and not . . . according to the order of Aaron" (Heb. 7:11). Therefore sacraments were unsuitably instituted before Christ.
 
 _On the contrary,_ Augustine says (Contra Faust. xix) that "the first sacraments which the Law commanded to be solemnized and observed were announcements of Christ's future coming." But it was necessary for man's salvation that Christ's coming should be announced beforehand.
 Therefore it was necessary that some sacraments should be instituted before Christ.
 
-_I answer that,_ Sacraments are necessary for man's salvation, in so far as they are sensible signs of invisible things whereby man is made holy. Now after sin no man can be made holy save through Christ, "Whom God hath proposed to be a propitiation, through faith in His blood, to the showing of His justice . . . that He Himself may be just, and the justifier of him who is of the faith of Jesus Christ" (Rom. 3:25, 26). Therefore before Christ's coming there was need for some visible signs whereby man might testify to his faith in the future coming of a Saviour. And these signs are called sacraments. It is therefore clear that some sacraments were necessary before Christ's coming.
+_I answer that,_ Sacraments are necessary for man's salvation, in so far as they are sensible signs of invisible things whereby man is made holy. Now after sin no man can be made holy save through Christ, "Whom God hath proposed to be a propitiation, through faith in His blood, to the showing of His justice . . . that He Himself may be just, and the justifier of him who is of the faith of Jesus Christ" (Rom. 3:25, 26). Therefore before Christ's coming there was need for some visible signs whereby man might testify to his faith in the future coming of a Saviour. And these signs are called sacraments. It is therefore clear that some sacraments were necessary before
+Christ's coming.
 
 Reply Obj. 1: Christ's Passion is the final cause of the old sacraments: for they were instituted in order to foreshadow it. Now the final cause precedes not in time, but in the intention of the agent. Consequently, there is no reason against the existence of sacraments before Christ's Passion.
 
-Reply Obj. 2: The state of the human race after sin and before Christ can be considered from two points of view. First, from that of faith: and thus it was always one and the same: since men were made righteous, through faith in the future coming of Christ. Secondly, according as sin was more or less intense, and knowledge concerning Christ more or less explicit. For as time went on sin gained a greater hold on man, so much so that it clouded man's reason, the consequence being that the precepts of the natural law were insufficient to make man live aright, and it became necessary to have a written code of fixed laws, and together with these certain sacraments of faith. For it was necessary, as time went on, that the knowledge of faith should be more and more unfolded, since, as Gregory says (Hom. vi in Ezech.): "With the advance of time there was an advance in the knowledge of Divine things." Consequently in the old Law there was also a need for certain fixed sacraments significative of man's faith in the future coming of Christ: which sacraments are compared to those that preceded the Law, as something determinate to that which is indeterminate: inasmuch as before the Law it was not laid down precisely of what sacraments men were to make use: whereas this was prescribed by the Law; and this was necessary both on account of the overclouding of the natural law, and for the clearer signification of faith.
+Reply Obj. 2: The state of the human race after sin and before Christ can be considered from two points of view. First, from that of faith: and thus it was always one and the same: since men were made righteous, through faith in the future coming of Christ. Secondly, according as sin was more or less intense, and knowledge concerning Christ more or less explicit. For as time went on sin gained a greater hold on man, so much so that it clouded man's reason, the consequence being that the precepts of the natural law were insufficient to make man live aright, and it became necessary to have a written code of fixed laws, and together with these certain sacraments of faith. For it was necessary, as time went on, that the knowledge of faith should be more and more unfolded, since, as
+Gregory says (Hom. vi in Ezech.): "With the advance of time there was an advance in the knowledge of Divine things." Consequently in the old Law there was also a need for certain fixed sacraments significative of man's faith in the future coming of Christ: which sacraments are compared to those that preceded the Law, as something determinate to that which is indeterminate: inasmuch as before the Law it was not laid down precisely of what sacraments men were to make use: whereas this was prescribed by the Law; and this was necessary both on account of the overclouding of the natural law, and for the clearer signification of faith.
 
 Reply Obj. 3: The sacrament of Melchisedech which preceded the Law is more like the Sacrament of the New Law in its matter: in so far as "he offered bread and wine" (Gen. 14:18), just as bread and wine are offered in the sacrifice of the New Testament. Nevertheless the sacraments of the Mosaic Law are more like the thing signified by the sacrament, i.e. the Passion of Christ: as clearly appears in the Paschal Lamb and such like. The reason of this was lest, if the sacraments retained the same appearance, it might seem to be the continuation of one and the same sacrament, where there was no interruption of time. _______________________
 
@@ -10076,7 +10417,8 @@ Reply Obj. 3: Just as the head of the house is not proved to have a changeable m
 
 QUESTION 62
 
-OF THE SACRAMENTS' PRINCIPAL EFFECT, WHICH IS GRACE (In Six Articles)
+OF THE SACRAMENTS' PRINCIPAL EFFECT, WHICH IS GRACE
+(In Six Articles)
 
 We have now to consider the effect of the sacraments. First of their principal effect, which is grace; secondly, of their secondary effect, which is a character. Concerning the first there are six points of inquiry:
 
@@ -10191,14 +10533,16 @@ Reply Obj. 4: Just as the one same power of the principal agent is instrumentall
 
 FIFTH ARTICLE [III, Q. 62, Art. 5]
 
-Whether the Sacraments of the New Law Derive Their Power from Christ's Passion?
+Whether the Sacraments of the New Law Derive Their Power from
+Christ's Passion?
 
 Objection 1: It seems that the sacraments of the New Law do not derive their power from Christ's Passion. For the power of the sacraments is in the causing of grace which is the principle of spiritual life in the soul. But as Augustine says (Tract. xix in Joan.): "The Word, as He was in the beginning with God, quickens souls; as He was made flesh, quickens bodies." Since, therefore, Christ's Passion pertains to the Word as made flesh, it seems that it cannot cause the power of the sacraments.
 
 Obj. 2: Further, the power of the sacraments seems to depend on faith. for as Augustine says (Tract. lxxx in Joan.), the Divine Word perfects the sacrament "not because it is spoken, but because it is believed." But our faith regards not only Christ's Passion, but also the other mysteries of His humanity, and in a yet higher measure, His Godhead. Therefore it seems that the power of the sacraments is not due specially to Christ's Passion.
 
 Obj. 3: Further, the sacraments are ordained unto man's justification, according to 1 Cor. 6:11: "You are washed . . . you are justified." Now justification is ascribed to the Resurrection, according to Rom. 4:25: "(Who) rose again for our justification."
-Therefore it seems that the sacraments derive their power from Christ's Resurrection rather than from His Passion.
+Therefore it seems that the sacraments derive their power from
+Christ's Resurrection rather than from His Passion.
 
 _On the contrary,_ on Rom. 5:14: "After the similitude of the transgression of Adam," etc., the gloss says: "From the side of Christ asleep on the Cross flowed the sacraments which brought salvation to the Church." Consequently, it seems that the sacraments derive their power from Christ's Passion.
 
@@ -10232,7 +10576,8 @@ _I answer that,_ It cannot be said that the sacraments of the Old Law conferred 
 
 But neither can it be said that they derived the power of conferring sanctifying grace from Christ's Passion. For as it was stated above (A. 5), the power of Christ's Passion is united to us by faith and the sacraments, but in different ways; because the link that comes from faith is produced by an act of the soul; whereas the link that comes from the sacraments, is produced by making use of exterior things. Now nothing hinders that which is subsequent in point of time, from causing movement, even before it exists in reality, in so far as it pre-exists in an act of the soul: thus the end, which is subsequent in point of time, moves the agent in so far as it is apprehended and desired by him. On the other hand, what does not yet actually exist, does not cause movement if we consider the use of exterior things. Consequently, the efficient cause cannot in point of time come into existence after causing movement, as does the final cause. It is therefore clear that the sacraments of the New Law do reasonably derive the power of justification from Christ's Passion, which is the cause of man's righteousness; whereas the sacraments of the Old Law did not.
 
-Nevertheless the Fathers of old were justified by faith in Christ's Passion, just as we are. And the sacraments of the old Law were a kind of protestation of that faith, inasmuch as they signified Christ's Passion and its effects. It is therefore manifest that the sacraments of the Old Law were not endowed with any power by which they conduced to the bestowal of justifying grace: and they merely signified faith by which men were justified.
+Nevertheless the Fathers of old were justified by faith in Christ's Passion, just as we are. And the sacraments of the old Law were a kind of protestation of that faith, inasmuch as they signified
+Christ's Passion and its effects. It is therefore manifest that the sacraments of the Old Law were not endowed with any power by which they conduced to the bestowal of justifying grace: and they merely signified faith by which men were justified.
 
 Reply Obj. 1: The Fathers of old had faith in the future Passion of Christ, which, inasmuch as it was apprehended by the mind, was able to justify them. But we have faith in the past Passion of Christ, which is able to justify, also by the real use of sacramental things as stated above.
 
@@ -10250,7 +10595,8 @@ Consequently grace was conferred in Circumcision in so far as it was a sign of C
 
 QUESTION 63
 
-OF THE OTHER EFFECT OF THE SACRAMENTS, WHICH IS A CHARACTER (In Six Articles)
+OF THE OTHER EFFECT OF THE SACRAMENTS, WHICH IS A CHARACTER
+(In Six Articles)
 
 We have now to consider the other effect of the sacraments, which is a character: and concerning this there are six points of inquiry:
 
@@ -10294,7 +10640,8 @@ Whether a Character Is a Spiritual Power?
 
 Objection 1: It seems that a character is not a spiritual power. For "character" seems to be the same thing as "figure"; hence (Heb. 1:3), where we read "figure of His substance," for "figure" the Greek has _charakter_. Now "figure" is in the fourth species of quality, and thus differs from power which is in the second species. Therefore character is not a spiritual power.
 
-Obj. 2: Further, Dionysius says (Eccl. Hier. ii): "The Divine Beatitude admits him that seeks happiness to a share in Itself, and grants this share to him by conferring on him Its light as a kind of seal." Consequently, it seems that a character is a kind of light.
+Obj. 2: Further, Dionysius says (Eccl. Hier. ii): "The Divine
+Beatitude admits him that seeks happiness to a share in Itself, and grants this share to him by conferring on him Its light as a kind of seal." Consequently, it seems that a character is a kind of light.
 Now light belongs rather to the third species of quality. Therefore a character is not a power, since this seems to belong to the second species.
 
 Obj. 3: Further, character is defined by some thus: "A character is a holy sign of the communion of faith and of the holy ordination conferred by a hierarch." Now a sign is in the genus of _relation,_ not of _power._ Therefore a character is not a spiritual power.
@@ -10418,7 +10765,8 @@ Reply Obj. 3: Although a character is a reality and a sacrament, it does not fol
 
 QUESTION 64
 
-OF THE CAUSES OF THE SACRAMENTS (In Ten Articles)
+OF THE CAUSES OF THE SACRAMENTS
+(In Ten Articles)
 
 In the next place we have to consider the causes of the sacraments, both as to authorship and as to ministration. Concerning which there are ten points of inquiry:
 
@@ -10473,7 +10821,8 @@ Whether the Sacraments Are Instituted by God Alone?
 
 Objection 1: It seems that the sacraments are not instituted by God alone. For those things which God has instituted are delivered to us in Holy Scripture. But in the sacraments certain things are done which are nowhere mentioned in Holy Scripture; for instance, the chrism with which men are confirmed, the oil with which priests are anointed, and many others, both words and actions, which we employ in the sacraments. Therefore the sacraments were not instituted by God alone.
 
-Obj. 2: Further, a sacrament is a kind of sign. Now sensible things have their own natural signification. Nor can it be said that God takes pleasure in certain significations and not in others; because He approves of all that He made. Moreover, it seems to be peculiar to the demons to be enticed to something by means of signs; for Augustine says (De Civ. Dei xxi): "The demons are enticed . . . by means of creatures, which were created not by them but by God, by various means of attraction according to their various natures, not as an animal is enticed by food, but as a spirit is drawn by a sign."
+Obj. 2: Further, a sacrament is a kind of sign. Now sensible things have their own natural signification. Nor can it be said that God takes pleasure in certain significations and not in others; because He approves of all that He made. Moreover, it seems to be peculiar to the demons to be enticed to something by means of signs; for
+Augustine says (De Civ. Dei xxi): "The demons are enticed . . . by means of creatures, which were created not by them but by God, by various means of attraction according to their various natures, not as an animal is enticed by food, but as a spirit is drawn by a sign."
 It seems, therefore, that there is no need for the sacraments to be instituted by God.
 
 Obj. 3: Further, the apostles were God's vicegerents on earth: hence the Apostle says (2 Cor. 2:10): "For what I have pardoned, if I have pardoned anything, for your sakes have I done it in the person of Christ," i.e. as though Christ Himself had pardoned. Therefore it seems that the apostles and their successors can institute new sacraments.
@@ -10492,7 +10841,8 @@ Reply Obj. 3: The apostles and their successors are God's vicars in governing th
 
 THIRD ARTICLE [III, Q. 64, Art. 3]
 
-Whether Christ As Man Had the Power of Producing the Inward Sacramental Effect?
+Whether Christ As Man Had the Power of Producing the Inward
+Sacramental Effect?
 
 Objection 1: It seems that Christ as man had the power of producing the interior sacramental effect. For John the Baptist said (John 1:33): "He, Who sent me to baptize in water, said to me: He upon Whom thou shalt see the Spirit descending and remaining upon Him, He it is that baptizeth with the Holy Ghost." But to baptize with the Holy Ghost is to confer inwardly the grace of the Holy Ghost. And the Holy Ghost descended upon Christ as man, not as God: for thus He Himself gives the Holy Ghost. Therefore it seems that Christ, as man, had the power of producing the inward sacramental effect.
 
@@ -10643,13 +10993,15 @@ Obj. 2: Further, if a minister of the Church has not the true faith, it seems th
 Obj. 3: Further, those who have not the true faith seem to be separated from the Church by excommunication: for it is written in the second canonical epistle of John (10): "If any man come to you, and bring not this doctrine, receive him not into the house, nor say to him; God speed you": and (Titus 3:10): "A man that is a heretic, after the first and second admonition avoid." But it seems that an excommunicate cannot confer a sacrament of the Church: since he is separated from the Church, to whose ministry the dispensation of the sacraments belongs. Therefore a sacrament requires of necessity that the minister should have the true faith.
 
 _On the contrary,_ Augustine says against the Donatist Petilian:
-"Remember that the evil lives of wicked men are not prejudicial to God's sacraments, by rendering them either invalid or less holy."
+"Remember that the evil lives of wicked men are not prejudicial to
+God's sacraments, by rendering them either invalid or less holy."
 
 _I answer that,_ As stated above (A. 5), since the minister works instrumentally in the sacraments, he acts not by his own but by Christ's power. Now just as charity belongs to a man's own power so also does faith. Wherefore, just as the validity of a sacrament does not require that the minister should have charity, and even sinners can confer sacraments, as stated above (A. 5); so neither is it necessary that he should have faith, and even an unbeliever can confer a true sacrament, provided that the other essentials be there.
 
 Reply Obj. 1: It may happen that a man's faith is defective in regard to something else, and not in regard to the reality of the sacrament which he confers: for instance, he may believe that it is unlawful to swear in any case whatever, and yet he may believe that baptism is an efficient cause of salvation. And thus such unbelief does not hinder the intention of conferring the sacrament. But if his faith be defective in regard to the very sacrament that he confers, although he believe that no inward effect is caused by the thing done outwardly, yet he does know that the Catholic Church intends to confer a sacrament by that which is outwardly done. Wherefore, his unbelief notwithstanding, he can intend to do what the Church does, albeit he esteem it to be nothing. And such an intention suffices for a sacrament: because as stated above (A. 8, ad 2) the minister of a sacrament acts in the person of the Church by whose faith any defect in the minister's faith is made good.
 
-Reply Obj. 2: Some heretics in conferring sacraments do not observe the form prescribed by the Church: and these confer neither the sacrament nor the reality of the sacrament. But some do observe the form prescribed by the Church: and these confer indeed the sacrament but not the reality. I say this in the supposition that they are outwardly cut off from the Church; because from the very fact that anyone receives the sacraments from them, he sins; and consequently is hindered from receiving the effect of the sacrament. Wherefore Augustine (Fulgentius, De Fide ad Pet.) says: "Be well assured and have no doubt whatever that those who are baptized outside the Church, unless they come back to the Church, will reap disaster from their Baptism." In this sense Pope Leo says that "the light of the sacraments was extinguished in the Church of Alexandria"; viz. in regard to the reality of the sacrament, not as to the sacrament itself.
+Reply Obj. 2: Some heretics in conferring sacraments do not observe the form prescribed by the Church: and these confer neither the sacrament nor the reality of the sacrament. But some do observe the form prescribed by the Church: and these confer indeed the sacrament but not the reality. I say this in the supposition that they are outwardly cut off from the Church; because from the very fact that anyone receives the sacraments from them, he sins; and consequently is hindered from receiving the effect of the sacrament. Wherefore Augustine (Fulgentius, De Fide ad Pet.) says: "Be well assured and have no doubt whatever that those who are baptized outside the
+Church, unless they come back to the Church, will reap disaster from their Baptism." In this sense Pope Leo says that "the light of the sacraments was extinguished in the Church of Alexandria"; viz. in regard to the reality of the sacrament, not as to the sacrament itself.
 
 Cyprian, however, thought that heretics do not confer even the sacrament: but in this respect we do not follow his opinion. Hence Augustine says (De unico Baptismo xiii): "Though the martyr Cyprian refused to recognize Baptism conferred by heretics or schismatics, yet so great are his merits, culminating in the crown of martyrdom, that the light of his charity dispels the darkness of his fault, and if anything needed pruning, the sickle of his passion cut it off."
 
@@ -10682,7 +11034,8 @@ Reply Obj. 3: A perverse intention perverts the action of the one who has such a
 
 QUESTION 65
 
-OF THE NUMBER OF THE SACRAMENTS (In Four Articles)
+OF THE NUMBER OF THE SACRAMENTS
+(In Four Articles)
 
 We have now to consider the number of the sacraments: and concerning this there are four points of inquiry:
 
@@ -10705,7 +11058,8 @@ Obj. 2: Further, a sacrament is intended as a remedy for the defect caused by si
 
 Obj. 3: Further, sacraments belong to the actions of the ecclesiastical hierarchy, as Dionysius explains (Eccl. Hier. v). But, as he says, there are three actions of the ecclesiastical hierarchy, namely, "to cleanse, to enlighten, to perfect." Therefore there should be no more than three sacraments.
 
-Obj. 4: Further, Augustine says (Contra Faust. xix) that the "sacraments" of the New Law are "less numerous" than those of the Old Law. But in the Old Law there was no sacrament corresponding to Confirmation and Extreme Unction. Therefore these should not be counted among the sacraments of the New Law.
+Obj. 4: Further, Augustine says (Contra Faust. xix) that the
+"sacraments" of the New Law are "less numerous" than those of the Old Law. But in the Old Law there was no sacrament corresponding to Confirmation and Extreme Unction. Therefore these should not be counted among the sacraments of the New Law.
 
 Obj. 5: Further, lust is not more grievous than other sins, as we have made clear in the Second Part (I-II, Q. 74, A. 5; II-II, Q. 154, A. 3). But there is no sacrament instituted as a remedy for other sins. Therefore neither should matrimony be instituted as a remedy for lust.
 
@@ -10759,7 +11113,8 @@ Objection 1: It seems that the order of the sacraments as given above is unbecom
 
 Obj. 2: Further, through the sacrament of order man receives the power of agent in sacramental actions. But the agent precedes his action. Therefore order should precede Baptism and the other sacraments.
 
-Obj. 3: Further, the Eucharist is a spiritual food; while Confirmation is compared to growth. But food causes, and consequently precedes, growth. Therefore the Eucharist precedes Confirmation.
+Obj. 3: Further, the Eucharist is a spiritual food; while
+Confirmation is compared to growth. But food causes, and consequently precedes, growth. Therefore the Eucharist precedes Confirmation.
 
 Obj. 4: Further, Penance prepares man for the Eucharist. But a disposition precedes perfection. Therefore Penance should precede the Eucharist.
 
@@ -10795,7 +11150,8 @@ Obj. 3: Further, those sacraments are greater that have the greater power. But s
 Obj. 4: Further, that seems to be greater, on which others depend without its depending on them. But the Eucharist depends on Baptism: since no one can receive the Eucharist except he has been baptized.
 Therefore Baptism is greater than the Eucharist.
 
-_On the contrary,_ Dionysius says (Eccl. Hier. iii) that "No one receives hierarchical perfection save by the most God-like Eucharist." Therefore this sacrament is greater than all the others and perfects them.
+_On the contrary,_ Dionysius says (Eccl. Hier. iii) that "No one receives hierarchical perfection save by the most God-like
+Eucharist." Therefore this sacrament is greater than all the others and perfects them.
 
 _I answer that,_ Absolutely speaking, the sacrament of the Eucharist is the greatest of all the sacraments: and this may be shown in three ways. First of all because it contains Christ Himself substantially: whereas the other sacraments contain a certain instrumental power which is a share of Christ's power, as we have shown above (Q. 62, A. 4, ad 3, A. 5). Now that which is essentially such is always of more account than that which is such by participation.
 
@@ -10808,7 +11164,8 @@ The remaining sacraments may be compared to one another in several ways. For on 
 Reply Obj. 1: Matrimony is ordained to the common good as regards the body. But the common spiritual good of the whole Church is contained substantially in the sacrament itself of the Eucharist.
 
 Reply Obj. 2: By order and Confirmation the faithful of Christ are deputed to certain special duties; and this can be done by the prince alone. Consequently the conferring of these sacraments belongs exclusively to a bishop, who is, as it were, a prince in the Church.
-But a man is not deputed to any duty by the sacrament of the Eucharist, rather is this sacrament the end of all duties, as stated above.
+But a man is not deputed to any duty by the sacrament of the
+Eucharist, rather is this sacrament the end of all duties, as stated above.
 
 Reply Obj. 3: The sacramental character, as stated above (Q. 63, A. 3), is a kind of participation in Christ's priesthood. Wherefore the sacrament that unites man to Christ Himself, is greater than a sacrament that imprints Christ's character.
 
@@ -10830,10 +11187,12 @@ _On the contrary,_ Children are saved by Baptism alone without the other sacrame
 _I answer that,_ Necessity of end, of which we speak now, is twofold.
 First, a thing may be necessary so that without it the end cannot be attained; thus food is necessary for human life. And this is simple necessity of end. Secondly, a thing is said to be necessary, if, without it, the end cannot be attained so becomingly: thus a horse is necessary for a journey. But this is not simple necessity of end.
 
-In the first way, three sacraments are necessary for salvation. Two of them are necessary to the individual; Baptism, simply and absolutely; Penance, in the case of mortal sin committed after Baptism; while the sacrament of order is necessary to the Church, since "where there is no governor the people shall fall" (Prov.
+In the first way, three sacraments are necessary for salvation. Two of them are necessary to the individual; Baptism, simply and absolutely; Penance, in the case of mortal sin committed after
+Baptism; while the sacrament of order is necessary to the Church, since "where there is no governor the people shall fall" (Prov.
 11:14).
 
-But in the second way the other sacraments are necessary. For in a sense Confirmation perfects Baptism; Extreme Unction perfects Penance; while Matrimony, by multiplying them, preserves the numbers in the Church.
+But in the second way the other sacraments are necessary. For in a sense Confirmation perfects Baptism; Extreme Unction perfects
+Penance; while Matrimony, by multiplying them, preserves the numbers in the Church.
 
 Reply Obj. 1: For a thing not to be superfluous it is enough if it be necessary either in the first or the second way. It is thus that the sacraments are necessary, as stated above.
 
@@ -10843,10 +11202,12 @@ Reply Obj. 3: Although contempt of any of the sacraments is a hindrance to salva
 
 QUESTION 66
 
-OF THE SACRAMENT OF BAPTISM (In Twelve Articles)
+OF THE SACRAMENT OF BAPTISM
+(In Twelve Articles)
 
 We have now to consider each sacrament specially: (1) Baptism;
-(2) Confirmation; (3) the Eucharist; (4) Penance; (5) Extreme Unction; (6) Order; (7) Matrimony.
+(2) Confirmation; (3) the Eucharist; (4) Penance; (5) Extreme
+Unction; (6) Order; (7) Matrimony.
 
 Concerning the first, our consideration will be twofold: (1) of Baptism itself; (2) of things preparatory to Baptism.
 
@@ -10886,21 +11247,25 @@ Whether Baptism Is the Mere Washing?
 
 Objection 1: It seems that Baptism is not the mere washing. For the washing of the body is something transitory: but Baptism is something permanent. Therefore Baptism is not the mere washing; but rather is it "the regeneration, the seal, the safeguarding, the enlightenment," as Damascene says (De Fide Orth. iv).
 
-Obj. 2: Further, Hugh of St. Victor says (De Sacram. ii) that "Baptism is water sanctified by God's word for the blotting out of sins." But the washing itself is not water, but a certain use of water.
+Obj. 2: Further, Hugh of St. Victor says (De Sacram. ii) that
+"Baptism is water sanctified by God's word for the blotting out of sins." But the washing itself is not water, but a certain use of water.
 
 Obj. 3: Further, Augustine says (Tract. lxxx super Joan.): "The word is added to the element, and this becomes a sacrament." Now, the element is the water. Therefore Baptism is the water and not the washing.
 
-_On the contrary,_ It is written (Ecclus. 34:30): "He that washeth himself (_baptizatur_) after touching the dead, if he touch him again, what does his washing avail?" It seems, therefore, that Baptism is the washing or bathing.
+_On the contrary,_ It is written (Ecclus. 34:30): "He that washeth himself (_baptizatur_) after touching the dead, if he touch him again, what does his washing avail?" It seems, therefore, that
+Baptism is the washing or bathing.
 
 _I answer that,_ In the sacrament of Baptism, three things may be considered: namely, that which is _sacrament only;_ that which is _reality and sacrament;_ and that which is _reality only._ That which is sacrament only, is something visible and outward; the sign, namely, of the inward effect: for such is the very nature of a sacrament. And this outward something that can be perceived by the sense is both the water itself and its use, which is the washing.
 Hence some have thought that the water itself is the sacrament: which seems to be the meaning of the passage quoted from Hugh of St.
-Victor. For in the general definition of a sacrament he says that it is "a material element": and in defining Baptism he says it is "water."
+Victor. For in the general definition of a sacrament he says that it is "a material element": and in defining Baptism he says it is
+"water."
 
 But this is not true. For since the sacraments of the New Law effect a certain sanctification, there the sacrament is completed where the sanctification is completed. Now, the sanctification is not completed in water; but a certain sanctifying instrumental virtue, not permanent but transient, passes from the water, in which it is, into man who is the subject of true sanctification. Consequently the sacrament is not completed in the very water, but in applying the water to man, i.e. in the washing. Hence the Master (iv, 3) says that "Baptism is the outward washing of the body done together with the prescribed form of words."
 
 The Baptismal character is both reality and sacrament: because it is something real signified by the outward washing; and a sacramental sign of the inward justification: and this last is the reality only, in this sacrament--namely, the reality signified and not signifying.
 
-Reply Obj. 1: That which is both sacrament and reality--i.e. the character--and that which is reality only--i.e. the inward justification--remain: the character remains and is indelible, as stated above (Q. 63, A. 5); the justification remains, but can be lost. Consequently Damascene defined Baptism, not as to that which is done outwardly, and is the sacrament only; but as to that which is inward. Hence he sets down two things as pertaining to the character--namely, "seal" and "safeguarding"; inasmuch as the character which is called a seal, so far as itself is concerned, safeguards the soul in good. He also sets down two things as pertaining to the ultimate reality of the sacrament--namely, "regeneration" which refers to the fact that man by being baptized begins the new life of righteousness; and "enlightenment," which refers especially to faith, by which man receives spiritual life, according to Habac 2 (Heb. 10:38; cf. Habac 2:4): "But (My) just man liveth by faith"; and Baptism is a sort of protestation of faith; whence it is called the "Sacrament of Faith." Likewise Dionysius defined Baptism by its relation to the other sacraments, saying (Eccl. Hier. ii) that it is "the principle that forms the habits of the soul for the reception of those most holy words and sacraments"; and again by its relation to heavenly glory, which is the universal end of all the sacraments, when he adds, "preparing the way for us, whereby we mount to the repose of the heavenly kingdom"; and again as to the beginning of spiritual life, when he adds, "the conferring of our most sacred and Godlike regeneration."
+Reply Obj. 1: That which is both sacrament and reality--i.e. the character--and that which is reality only--i.e. the inward justification--remain: the character remains and is indelible, as stated above (Q. 63, A. 5); the justification remains, but can be lost. Consequently Damascene defined Baptism, not as to that which is done outwardly, and is the sacrament only; but as to that which is inward. Hence he sets down two things as pertaining to the character--namely, "seal" and "safeguarding"; inasmuch as the character which is called a seal, so far as itself is concerned, safeguards the soul in good. He also sets down two things as pertaining to the ultimate reality of the sacrament--namely,
+"regeneration" which refers to the fact that man by being baptized begins the new life of righteousness; and "enlightenment," which refers especially to faith, by which man receives spiritual life, according to Habac 2 (Heb. 10:38; cf. Habac 2:4): "But (My) just man liveth by faith"; and Baptism is a sort of protestation of faith; whence it is called the "Sacrament of Faith." Likewise Dionysius defined Baptism by its relation to the other sacraments, saying (Eccl. Hier. ii) that it is "the principle that forms the habits of the soul for the reception of those most holy words and sacraments"; and again by its relation to heavenly glory, which is the universal end of all the sacraments, when he adds, "preparing the way for us, whereby we mount to the repose of the heavenly kingdom"; and again as to the beginning of spiritual life, when he adds, "the conferring of our most sacred and Godlike regeneration."
 
 Reply Obj. 2: As already stated, the opinion of Hugh of St. Victor on this question is not to be followed. Nevertheless the saying that "Baptism is water" may be verified in so far as water is the material principle of Baptism: and thus there would be "causal predication."
 
@@ -10917,9 +11282,12 @@ Obj. 2: Further, the sacraments of the New Law derive their efficacy from the ma
 
 Obj. 3: Further, Baptism is a necessary sacrament, as stated above (Q. 65, A. 4): wherefore, seemingly, it must have been binding on man as soon as it was instituted. But before Christ's Passion men were not bound to be baptized: for Circumcision was still in force, which was supplanted by Baptism. Therefore it seems that Baptism was not instituted before Christ's Passion.
 
-_On the contrary,_ Augustine says in a sermon on the Epiphany (Append. Serm., clxxxv): "As soon as Christ was plunged into the waters, the waters washed away the sins of all." But this was before Christ's Passion. Therefore Baptism was instituted before Christ's Passion.
+_On the contrary,_ Augustine says in a sermon on the Epiphany
+(Append. Serm., clxxxv): "As soon as Christ was plunged into the waters, the waters washed away the sins of all." But this was before Christ's Passion. Therefore Baptism was instituted before Christ's Passion.
 
-_I answer that,_ As stated above (Q. 62, A. 1), sacraments derive from their institution the power of conferring grace. Wherefore it seems that a sacrament is then instituted, when it receives the power of producing its effect. Now Baptism received this power when Christ was baptized. Consequently Baptism was truly instituted then, if we consider it as a sacrament. But the obligation of receiving this sacrament was proclaimed to mankind after the Passion and Resurrection. First, because Christ's Passion put an end to the figurative sacraments, which were supplanted by Baptism and the other sacraments of the New Law. Secondly, because by Baptism man is "made conformable" to Christ's Passion and Resurrection, in so far as he dies to sin and begins to live anew unto righteousness. Consequently it behooved Christ to suffer and to rise again, before proclaiming to man his obligation of conforming himself to Christ's Death and Resurrection.
+_I answer that,_ As stated above (Q. 62, A. 1), sacraments derive from their institution the power of conferring grace. Wherefore it seems that a sacrament is then instituted, when it receives the power of producing its effect. Now Baptism received this power when Christ was baptized. Consequently Baptism was truly instituted then, if we consider it as a sacrament. But the obligation of receiving this sacrament was proclaimed to mankind after the Passion and
+Resurrection. First, because Christ's Passion put an end to the figurative sacraments, which were supplanted by Baptism and the other sacraments of the New Law. Secondly, because by Baptism man is "made conformable" to Christ's Passion and Resurrection, in so far as he dies to sin and begins to live anew unto righteousness. Consequently it behooved Christ to suffer and to rise again, before proclaiming to man his obligation of conforming himself to Christ's Death and
+Resurrection.
 
 Reply Obj. 1: Even before Christ's Passion, Baptism, inasmuch as it foreshadowed it, derived its efficacy therefrom; but not in the same way as the sacraments of the Old Law. For these were mere figures: whereas Baptism derived the power of justifying from Christ Himself, to Whose power the Passion itself owed its saving virtue.
 
@@ -10935,13 +11303,15 @@ Objection 1: It seems that water is not the proper matter of Baptism.
 For Baptism, according to Dionysius (Eccl. Hier. v) and Damascene (De Fide Orth. iv), has a power of enlightening. But enlightenment is a special characteristic of fire. Therefore Baptism should be conferred with fire rather than with water: and all the more since John the Baptist said when foretelling Christ's Baptism (Matt. 3:11): "He shall baptize you in the Holy Ghost and fire."
 
 Obj. 2: Further, the washing away of sins is signified in Baptism.
-But many other things besides water are employed in washing, such as wine, oil, and such like. Therefore Baptism can be conferred with these also; and consequently water is not the proper matter of Baptism.
+But many other things besides water are employed in washing, such as wine, oil, and such like. Therefore Baptism can be conferred with these also; and consequently water is not the proper matter of
+Baptism.
 
 Obj. 3: Further, the sacraments of the Church flowed from the side of Christ hanging on the cross, as stated above (Q. 62, A. 5). But not only water flowed therefrom, but also blood. Therefore it seems that Baptism can also be conferred with blood. And this seems to be more in keeping with the effect of Baptism, because it is written (Apoc. 1:5): "(Who) washed us from our sins in His own blood."
 
 Obj. 4: Further, as Augustine (cf. Master of the Sentences, iv, 3) and Bede (Exposit. in Luc. iii, 21) say, Christ, by "the touch of His most pure flesh, endowed the waters with a regenerating and cleansing virtue." But all waters are not connected with the waters of the Jordan which Christ touched with His flesh. Consequently it seems that Baptism cannot be conferred with any water; and therefore water, as such, is not the proper matter of Baptism.
 
-Obj. 5: Further, if water, as such, were the proper matter of Baptism, there would be no need to do anything to the water before using it for Baptism. But in solemn Baptism the water which is used for baptizing, is exorcized and blessed. Therefore it seems that water, as such, is not the proper matter of Baptism.
+Obj. 5: Further, if water, as such, were the proper matter of
+Baptism, there would be no need to do anything to the water before using it for Baptism. But in solemn Baptism the water which is used for baptizing, is exorcized and blessed. Therefore it seems that water, as such, is not the proper matter of Baptism.
 
 _On the contrary,_ our Lord said (John 3:5): "Unless a man be born again of water and the Holy Ghost, he cannot enter into the kingdom of God."
 
@@ -10978,7 +11348,8 @@ Obj. 3: Further, the water that flowed from the side of Christ hanging on the cr
 
 Obj. 4: Further, lye does not seem to be pure water, for it has the properties of heating and drying, which are contrary to those of water. Nevertheless it seems that lye can be used for Baptism; for the water of the Baths can be so used, which has filtered through a sulphurous vein, just as lye percolates through ashes. Therefore it seems that plain water is not necessary for Baptism.
 
-Obj. 5: Further, rose-water is distilled from roses, just as chemical waters are distilled from certain bodies. But seemingly, such like waters may be used in Baptism; just as rain-water, which is distilled from vapors. Since, therefore, such waters are not pure and plain water, it seems that pure and plain water is not necessary for Baptism.
+Obj. 5: Further, rose-water is distilled from roses, just as chemical waters are distilled from certain bodies. But seemingly, such like waters may be used in Baptism; just as rain-water, which is distilled from vapors. Since, therefore, such waters are not pure and plain water, it seems that pure and plain water is not necessary for
+Baptism.
 
 _On the contrary,_ The proper matter of Baptism is water, as stated above (A. 3). But plain water alone has the nature of water.
 Therefore pure plain water is necessary for Baptism.
@@ -11026,7 +11397,8 @@ Obj. 7: Further, the Person of the Father is designated not only by the name Fat
 
 _On the contrary,_ our Lord said (Matt. 28:19): "Going . . . teach ye all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost."
 
-_I answer that,_ Baptism receives its consecration from its form, according to Eph. 5:26: "Cleansing it by the laver of water in the word of life." And Augustine says (De Unico Baptismo iv) that "Baptism is consecrated by the words of the Gospel." Consequently the cause of Baptism needs to be expressed in the baptismal form. Now this cause is twofold; the principal cause from which it derives its virtue, and this is the Blessed Trinity; and the instrumental cause, viz. the minister who confers the sacrament outwardly. Wherefore both causes should be expressed in the form of Baptism. Now the minister is designated by the words, "I baptize thee"; and the principal cause in the words, "in the name of the Father, and of the Son, and of the Holy Ghost." Therefore this is the suitable form of Baptism: "I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost."
+_I answer that,_ Baptism receives its consecration from its form, according to Eph. 5:26: "Cleansing it by the laver of water in the word of life." And Augustine says (De Unico Baptismo iv) that
+"Baptism is consecrated by the words of the Gospel." Consequently the cause of Baptism needs to be expressed in the baptismal form. Now this cause is twofold; the principal cause from which it derives its virtue, and this is the Blessed Trinity; and the instrumental cause, viz. the minister who confers the sacrament outwardly. Wherefore both causes should be expressed in the form of Baptism. Now the minister is designated by the words, "I baptize thee"; and the principal cause in the words, "in the name of the Father, and of the Son, and of the Holy Ghost." Therefore this is the suitable form of Baptism: "I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost."
 
 Reply Obj. 1: Action is attributed to an instrument as to the immediate agent; but to the principal agent inasmuch as the instrument acts in virtue thereof. Consequently it is fitting that in the baptismal form the minister should be mentioned as performing the act of baptizing, in the words, "I baptize thee"; indeed, our Lord attributed to the ministers the act of baptizing, when He said:
 "Baptizing them," etc. But the principal cause is indicated as conferring the sacrament by His own power, in the words, "in the name of the Father, and of the Son, and of the Holy Ghost": for Christ does not baptize without the Father and the Holy Ghost.
@@ -11058,7 +11430,8 @@ Whether Baptism Can Be Conferred in the Name of Christ?
 
 Objection 1: It seems that Baptism can be conferred in the name of Christ. For just as there is "one Faith," so is there "one Baptism" (Eph. 4:5). But it is related (Acts 8:12) that "in the name of Jesus Christ they were baptized, both men and women." Therefore now also can Baptism be conferred in the name of Christ.
 
-Obj. 2: Further, Ambrose says (De Spir. Sanct. i): "If you mention Christ, you designate both the Father by Whom He was anointed, and the Son Himself, Who was anointed, and the Holy Ghost with Whom He was anointed." But Baptism can be conferred in the name of the Trinity: therefore also in the name of Christ.
+Obj. 2: Further, Ambrose says (De Spir. Sanct. i): "If you mention Christ, you designate both the Father by Whom He was anointed, and the Son Himself, Who was anointed, and the Holy Ghost with Whom He was anointed." But Baptism can be conferred in the name of the
+Trinity: therefore also in the name of Christ.
 
 Obj. 3: Further, Pope Nicholas I, answering questions put to him by the Bulgars, said: "Those who have been baptized in the name of the Trinity, or only in the name of Christ, as we read in the Acts of the Apostles (it is all the same, as Blessed Ambrose saith), must not be rebaptized." But they would be baptized again if they had not been validly baptized with that form. Therefore Baptism can be celebrated in the name of Christ by using this form: "I baptize thee in the name of Christ."
 
@@ -11070,7 +11443,8 @@ And consequently whatever is lacking to the full invocation of the Trinity, dest
 
 Nor does it matter that in the name of one Person another is implied, as the name of the Son is implied in that of the Father, or that he who mentions the name of only one Person may believe aright in the Three; because just as a sacrament requires sensible matter, so does it require a sensible form. Hence, for the validity of the sacrament it is not enough to imply or to believe in the Trinity, unless the Trinity be expressed in sensible words. For this reason at Christ's Baptism, wherein was the source of the sanctification of our Baptism, the Trinity was present in sensible signs: viz. the Father in the voice, the Son in the human nature, the Holy Ghost in the dove.
 
-Reply Obj. 1: It was by a special revelation from Christ that in the primitive Church the apostles baptized in the name of Christ; in order that the name of Christ, which was hateful to Jews and Gentiles, might become an object of veneration, in that the Holy Ghost was given in Baptism at the invocation of that Name.
+Reply Obj. 1: It was by a special revelation from Christ that in the primitive Church the apostles baptized in the name of Christ; in order that the name of Christ, which was hateful to Jews and
+Gentiles, might become an object of veneration, in that the Holy Ghost was given in Baptism at the invocation of that Name.
 
 Reply Obj. 2: Ambrose here gives this reason why exception could, without inconsistency, be allowed in the primitive Church; namely, because the whole Trinity is implied in the name of Christ, and therefore the form prescribed by Christ in the Gospel was observed in its integrity, at least implicitly.
 
@@ -11080,7 +11454,8 @@ SEVENTH ARTICLE [III, Q. 66, Art. 7]
 
 Whether Immersion in Water Is Necessary for Baptism?
 
-Objection 1: It seems that immersion in water is necessary for Baptism. Because it is written (Eph. 4:5): "One faith, one baptism."
+Objection 1: It seems that immersion in water is necessary for
+Baptism. Because it is written (Eph. 4:5): "One faith, one baptism."
 But in many parts of the world the ordinary way of baptizing is by immersion. Therefore it seems that there can be no Baptism without immersion.
 
 Obj. 2: Further, the Apostle says (Rom. 6:3, 4): "All we who are baptized in Christ Jesus, are baptized in His death: for we are buried together with Him, by Baptism into death." But this is done by immersion: for Chrysostom says on John 3:5: "Unless a man be born again of water and the Holy Ghost," etc.: "When we dip our heads under the water as in a kind of tomb, our old man is buried, and being submerged, is hidden below, and thence he rises again renewed."
@@ -11110,12 +11485,16 @@ EIGHTH ARTICLE [III, Q. 66, Art. 8]
 Whether Trine Immersion Is Essential to Baptism?
 
 Objection 1: It seems that trine immersion is essential to Baptism.
-For Augustine says in a sermon on the Symbol, addressed to the Neophytes: "Rightly were you dipped three times, since you were baptized in the name of the Trinity. Rightly were you dipped three times, because you were baptized in the name of Jesus Christ, Who on the third day rose again from the dead. For that thrice repeated immersion reproduces the burial of the Lord by which you were buried with Christ in Baptism." Now both seem to be essential to Baptism, namely, that in Baptism the Trinity of Persons should be signified, and that we should be conformed to Christ's burial. Therefore it seems that trine immersion is essential to Baptism.
+For Augustine says in a sermon on the Symbol, addressed to the
+Neophytes: "Rightly were you dipped three times, since you were baptized in the name of the Trinity. Rightly were you dipped three times, because you were baptized in the name of Jesus Christ, Who on the third day rose again from the dead. For that thrice repeated immersion reproduces the burial of the Lord by which you were buried with Christ in Baptism." Now both seem to be essential to Baptism, namely, that in Baptism the Trinity of Persons should be signified, and that we should be conformed to Christ's burial. Therefore it seems that trine immersion is essential to Baptism.
 
-Obj. 2: Further, the sacraments derive their efficacy from Christ's mandate. But trine immersion was commanded by Christ: for Pope Pelagius II wrote to Bishop Gaudentius: "The Gospel precept given by our Lord God Himself, our Saviour Jesus Christ, admonishes us to confer the sacrament of Baptism to each one in the name of the Trinity and also with trine immersion." Therefore, just as it is essential to Baptism to call on the name of the Trinity, so is it essential to baptize by trine immersion.
+Obj. 2: Further, the sacraments derive their efficacy from Christ's mandate. But trine immersion was commanded by Christ: for Pope
+Pelagius II wrote to Bishop Gaudentius: "The Gospel precept given by our Lord God Himself, our Saviour Jesus Christ, admonishes us to confer the sacrament of Baptism to each one in the name of the
+Trinity and also with trine immersion." Therefore, just as it is essential to Baptism to call on the name of the Trinity, so is it essential to baptize by trine immersion.
 
 Obj. 3: Further, if trine immersion be not essential to Baptism, it follows that the sacrament of Baptism is conferred at the first immersion; so that if a second or third immersion be added, it seems that Baptism is conferred a second or third time, which is absurd.
-Therefore one immersion does not suffice for the sacrament of Baptism, and trine immersion is essential thereto.
+Therefore one immersion does not suffice for the sacrament of
+Baptism, and trine immersion is essential thereto.
 
 _On the contrary,_ Gregory wrote to the Bishop Leander: "It cannot be in any way reprehensible to baptize an infant with either a trine or a single immersion: since the Trinity can be represented in the three immersions, and the unity of the Godhead in one immersion."
 
@@ -11137,7 +11516,9 @@ Reply Obj. 2: Pope Pelagius understood the trine immersion to be ordained by Chr
 
 Reply Obj. 3: As stated above (Q. 64, A. 8), the intention is essential to Baptism. Consequently, one Baptism results from the intention of the Church's minister, who intends to confer one Baptism by a trine immersion. Wherefore Jerome says on Eph. 4:5, 6: "Though the Baptism," i.e. the immersion, "be thrice repeated, on account of the mystery of the Trinity, yet it is reputed as one Baptism."
 
-If, however, the intention were to confer one Baptism at each immersion together with the repetition of the words of the form, it would be a sin, in itself, because it would be a repetition of Baptism. _______________________
+If, however, the intention were to confer one Baptism at each immersion together with the repetition of the words of the form, it would be a sin, in itself, because it would be a repetition of
+Baptism.
+_______________________
 
 NINTH ARTICLE [III, Q. 66, Art. 9]
 
@@ -11228,10 +11609,14 @@ Obj. 3: Further, Damascene (De Fide Orth. iv) distinguishes several other kinds 
 
 _On the contrary,_ on Heb. 6:2, "Of the doctrine of Baptisms," the gloss says: "He uses the plural, because there is Baptism of Water, of Repentance, and of Blood."
 
-_I answer that,_ As stated above (Q. 62, A. 5), Baptism of Water has its efficacy from Christ's Passion, to which a man is conformed by Baptism, and also from the Holy Ghost, as first cause. Now although the effect depends on the first cause, the cause far surpasses the effect, nor does it depend on it. Consequently, a man may, without Baptism of Water, receive the sacramental effect from Christ's Passion, in so far as he is conformed to Christ by suffering for Him.
-Hence it is written (Apoc. 7:14): "These are they who are come out of great tribulation, and have washed their robes and have made them white in the blood of the Lamb." In like manner a man receives the effect of Baptism by the power of the Holy Ghost, not only without Baptism of Water, but also without Baptism of Blood: forasmuch as his heart is moved by the Holy Ghost to believe in and love God and to repent of his sins: wherefore this is also called Baptism of Repentance. Of this it is written (Isa. 4:4): "If the Lord shall wash away the filth of the daughters of Zion, and shall wash away the blood of Jerusalem out of the midst thereof, by the spirit of judgment, and by the spirit of burning." Thus, therefore, each of these other Baptisms is called Baptism, forasmuch as it takes the place of Baptism. Wherefore Augustine says (De Unico Baptismo Parvulorum iv): "The Blessed Cyprian argues with considerable reason from the thief to whom, though not baptized, it was said: 'Today shalt thou be with Me in Paradise' that suffering can take the place of Baptism. Having weighed this in my mind again and again, I perceive that not only can suffering for the name of Christ supply for what was lacking in Baptism, but even faith and conversion of heart, if perchance on account of the stress of the times the celebration of the mystery of Baptism is not practicable."
+_I answer that,_ As stated above (Q. 62, A. 5), Baptism of Water has its efficacy from Christ's Passion, to which a man is conformed by Baptism, and also from the Holy Ghost, as first cause. Now although the effect depends on the first cause, the cause far surpasses the effect, nor does it depend on it. Consequently, a man may, without Baptism of Water, receive the sacramental effect from Christ's
+Passion, in so far as he is conformed to Christ by suffering for Him.
+Hence it is written (Apoc. 7:14): "These are they who are come out of great tribulation, and have washed their robes and have made them white in the blood of the Lamb." In like manner a man receives the effect of Baptism by the power of the Holy Ghost, not only without Baptism of Water, but also without Baptism of Blood: forasmuch as his heart is moved by the Holy Ghost to believe in and love God and to repent of his sins: wherefore this is also called Baptism of
+Repentance. Of this it is written (Isa. 4:4): "If the Lord shall wash away the filth of the daughters of Zion, and shall wash away the blood of Jerusalem out of the midst thereof, by the spirit of judgment, and by the spirit of burning." Thus, therefore, each of these other Baptisms is called Baptism, forasmuch as it takes the place of Baptism. Wherefore Augustine says (De Unico Baptismo
+Parvulorum iv): "The Blessed Cyprian argues with considerable reason from the thief to whom, though not baptized, it was said: 'Today shalt thou be with Me in Paradise' that suffering can take the place of Baptism. Having weighed this in my mind again and again, I perceive that not only can suffering for the name of Christ supply for what was lacking in Baptism, but even faith and conversion of heart, if perchance on account of the stress of the times the celebration of the mystery of Baptism is not practicable."
 
-Reply Obj. 1: The other two Baptisms are included in the Baptism of Water, which derives its efficacy, both from Christ's Passion and from the Holy Ghost. Consequently for this reason the unity of Baptism is not destroyed.
+Reply Obj. 1: The other two Baptisms are included in the Baptism of Water, which derives its efficacy, both from Christ's Passion and from the Holy Ghost. Consequently for this reason the unity of
+Baptism is not destroyed.
 
 Reply Obj. 2: As stated above (Q. 60, A. 1), a sacrament is a kind of sign. The other two, however, are like the Baptism of Water, not, indeed, in the nature of sign, but in the baptismal effect.
 Consequently they are not sacraments.
@@ -11242,7 +11627,8 @@ TWELFTH ARTICLE [III, Q. 66, Art. 12]
 
 Whether the Baptism of Blood Is the Most Excellent of These?
 
-Objection 1: It seems that the Baptism of Blood is not the most excellent of these three. For the Baptism of Water impresses a character; which the Baptism of Blood cannot do. Therefore the Baptism of Blood is not more excellent than the Baptism of Water.
+Objection 1: It seems that the Baptism of Blood is not the most excellent of these three. For the Baptism of Water impresses a character; which the Baptism of Blood cannot do. Therefore the
+Baptism of Blood is not more excellent than the Baptism of Water.
 
 Obj. 2: Further, the Baptism of Blood is of no avail without the Baptism of the Spirit, which is by charity; for it is written (1 Cor. 13:3): "If I should deliver my body to be burned, and have not charity, it profiteth me nothing." But the Baptism of the Spirit avails without the Baptism of Blood; for not only the martyrs are saved. Therefore the Baptism of Blood is not the most excellent.
 
@@ -11250,7 +11636,8 @@ Obj. 3: Further, just as the Baptism of Water derives its efficacy from Christ's
 
 _On the contrary,_ Augustine (Ad Fortunatum) speaking of the comparison between Baptisms says: "The newly baptized confesses his faith in the presence of the priest: the martyr in the presence of the persecutor. The former is sprinkled with water, after he has confessed; the latter with his blood. The former receives the Holy Ghost by the imposition of the bishop's hands; the latter is made the temple of the Holy Ghost."
 
-_I answer that,_ As stated above (A. 11), the shedding of blood for Christ's sake, and the inward operation of the Holy Ghost, are called baptisms, in so far as they produce the effect of the Baptism of Water. Now the Baptism of Water derives its efficacy from Christ's Passion and from the Holy Ghost, as already stated (A. 11). These two causes act in each of these three Baptisms; most excellently, however, in the Baptism of Blood. For Christ's Passion acts in the Baptism of Water by way of a figurative representation; in the Baptism of the Spirit or of Repentance, by way of desire; but in the Baptism of Blood, by way of imitating the (Divine) act. In like manner, too, the power of the Holy Ghost acts in the Baptism of Water through a certain hidden power; in the Baptism of Repentance by moving the heart; but in the Baptism of Blood by the highest degree of fervor of dilection and love, according to John 15:13: "Greater love than this no man hath that a man lay down his life for his friends."
+_I answer that,_ As stated above (A. 11), the shedding of blood for Christ's sake, and the inward operation of the Holy Ghost, are called baptisms, in so far as they produce the effect of the Baptism of Water. Now the Baptism of Water derives its efficacy from Christ's Passion and from the Holy Ghost, as already stated (A. 11). These two causes act in each of these three Baptisms; most excellently, however, in the Baptism of Blood. For Christ's Passion acts in the Baptism of Water by way of a figurative representation; in the
+Baptism of the Spirit or of Repentance, by way of desire; but in the Baptism of Blood, by way of imitating the (Divine) act. In like manner, too, the power of the Holy Ghost acts in the Baptism of Water through a certain hidden power; in the Baptism of Repentance by moving the heart; but in the Baptism of Blood by the highest degree of fervor of dilection and love, according to John 15:13: "Greater love than this no man hath that a man lay down his life for his friends."
 
 Reply Obj. 1: A character is both reality and a sacrament. And we do not say that the Baptism of Blood is more excellent, considering the nature of a sacrament; but considering the sacramental effect.
 
@@ -11260,9 +11647,11 @@ Reply Obj. 3: The Baptism owes its pre-eminence not only to Christ's Passion, bu
 
 QUESTION 67
 
-OF THE MINISTERS BY WHOM THE SACRAMENT OF BAPTISM IS CONFERRED (In Eight Articles)
+OF THE MINISTERS BY WHOM THE SACRAMENT OF BAPTISM IS CONFERRED
+(In Eight Articles)
 
-We have now to consider the ministers by whom the sacrament of Baptism is conferred. And concerning this there are eight points of inquiry:
+We have now to consider the ministers by whom the sacrament of
+Baptism is conferred. And concerning this there are eight points of inquiry:
 
 (1) Whether it belongs to a deacon to baptize?
 
@@ -11316,7 +11705,8 @@ Obj. 3: Further, Isidore says (Epist. ad Ludifred.) that "it belongs to the bish
 _On the contrary,_ Isidore says (De Officiis. ii): "It is certain that Baptism was entrusted to priests alone."
 
 _I answer that,_ Priests are consecrated for the purpose of celebrating the sacrament of Christ's Body, as stated above (Q. 65, A. 3). Now that is the sacrament of ecclesiastical unity, according to the Apostle (1 Cor. 10:17): "We, being many, are one bread, one body, all that partake of one bread and one chalice." Moreover, by Baptism a man becomes a participator in ecclesiastical unity, wherefore also he receives the right to approach our Lord's Table.
-Consequently, just as it belongs to a priest to consecrate the Eucharist, which is the principal purpose of the priesthood, so it is the proper office of a priest to baptize: since it seems to belong to one and the same, to produce the whole and to dispose the part in the whole.
+Consequently, just as it belongs to a priest to consecrate the
+Eucharist, which is the principal purpose of the priesthood, so it is the proper office of a priest to baptize: since it seems to belong to one and the same, to produce the whole and to dispose the part in the whole.
 
 Reply Obj. 1: Our Lord enjoined on the apostles, whose place is taken by the bishops, both duties, namely, of teaching and of baptizing, but in different ways. Because Christ committed to them the duty of teaching, that they might exercise it themselves as being the most important duty of all: wherefore the apostles themselves said (Acts 6:2): "It is not reason that we should leave the word of God and serve tables." On the other hand, He entrusted the apostles with the office of baptizing, to be exercised vicariously; wherefore the Apostle says (1 Cor. 1:17): "Christ sent me not to baptize, but to preach the Gospel." And the reason for this was that the merit and wisdom of the minister have no bearing on the baptismal effect, as they have in teaching, as may be seen from what we have stated above (Q. 64, A. 1, ad 2; AA. 5, 9). A proof of this is found also in the fact that our Lord Himself did not baptize, but His disciples, as John relates (4:2). Nor does it follow from this that bishops cannot baptize; since what a lower power can do, that can also a higher power. Wherefore also the Apostle says (1 Cor. 1:14, 16) that he had baptized some.
 
@@ -11389,7 +11779,8 @@ _On the contrary,_ Isidore says: "The Roman Pontiff does not consider it to be t
 
 _I answer that,_ Augustine left this question without deciding it.
 For he says (Contra Ep. Parmen. ii): "This is indeed another question, whether even those can baptize who were never Christians; nor should anything be rashly asserted hereupon, without the authority of a sacred council such as suffices for so great a matter." But afterwards it was decided by the Church that the unbaptized, whether Jews or pagans, can confer the sacrament of Baptism, provided they baptize in the form of the Church. Wherefore Pope Nicolas I replies to the questions propounded by the Bulgars:
-"You say that many in your country have been baptized by someone, whether Christian or pagan you know not. If these were baptized in the name of the Trinity, they must not be rebaptized." But if the form of the Church be not observed, the sacrament of Baptism is not conferred. And thus is to be explained what Gregory II [*Gregory III] writes to Bishop Boniface: "Those whom you assert to have been baptized by pagans," namely, with a form not recognized by the Church, "we command you to rebaptize in the name of the Trinity." And the reason of this is that, just as on the part of the matter, as far as the essentials of the sacrament are concerned, any water will suffice, so, on the part of the minister, any man is competent.
+"You say that many in your country have been baptized by someone, whether Christian or pagan you know not. If these were baptized in the name of the Trinity, they must not be rebaptized." But if the form of the Church be not observed, the sacrament of Baptism is not conferred. And thus is to be explained what Gregory II [*Gregory III] writes to Bishop Boniface: "Those whom you assert to have been baptized by pagans," namely, with a form not recognized by the
+Church, "we command you to rebaptize in the name of the Trinity." And the reason of this is that, just as on the part of the matter, as far as the essentials of the sacrament are concerned, any water will suffice, so, on the part of the minister, any man is competent.
 Consequently, an unbaptized person can baptize in a case of urgency.
 So that two unbaptized persons may baptize one another, one baptizing the other and being afterwards baptized by him: and each would receive not only the sacrament but also the reality of the sacrament.
 But if this were done outside a case of urgency, each would sin grievously, both the baptizer and the baptized, and thus the baptismal effect would be frustrated, although the sacrament itself would not be invalidated.
@@ -11417,7 +11808,9 @@ _On the contrary,_ Where there is one agent there is one action. If, therefore, 
 
 _I answer that,_ The Sacrament of Baptism derives its power principally from its form, which the Apostle calls "the word of life" (Eph. 5:26). Consequently, if several were to baptize one at the same time, we must consider what form they would use. For were they to say: "We baptize thee in the name of the Father and of the Son and of the Holy Ghost," some maintain that the sacrament of Baptism would not be conferred, because the form of the Church would not be observed, i.e. "I baptize thee in the name of the Father and of the Son and of the Holy Ghost." But this reasoning is disproved by the form observed in the Greek Church. For they might say: "The servant of God, N . . ., is baptized in the name of the Father and of the Son and of the Holy Ghost," under which form the Greeks receive the sacrament of Baptism: and yet this form differs far more from the form that we use, than does this: "We baptize thee."
 
-The point to be observed, however, is this, that by this form, "We baptize thee," the intention expressed is that several concur in conferring one Baptism: and this seems contrary to the notion of a minister; for a man does not baptize save as a minister of Christ, and as standing in His place; wherefore just as there is one Christ, so should there be one minister to represent Christ. Hence the Apostle says pointedly (Eph. 4:5): "one Lord, one Faith, one Baptism." Consequently, an intention which is in opposition to this seems to annul the sacrament of Baptism.
+The point to be observed, however, is this, that by this form, "We baptize thee," the intention expressed is that several concur in conferring one Baptism: and this seems contrary to the notion of a minister; for a man does not baptize save as a minister of Christ, and as standing in His place; wherefore just as there is one Christ, so should there be one minister to represent Christ. Hence the
+Apostle says pointedly (Eph. 4:5): "one Lord, one Faith, one
+Baptism." Consequently, an intention which is in opposition to this seems to annul the sacrament of Baptism.
 
 On the other hand, if each were to say: "I baptize thee in the name of the Father and of the Son and of the Holy Ghost," each would signify his intention as though he were conferring Baptism independently of the other. This might occur in the case where both were striving to baptize someone; and then it is clear that whichever pronounced the words first would confer the sacrament of Baptism; while the other, however great his right to baptize, if he presume to utter the words, would be liable to be punished as a rebaptizer. If, however, they were to pronounce the words absolutely at the same time, and dipped or sprinkled the man together, they should be punished for baptizing in an improper manner, but not for rebaptizing: because each would intend to baptize an unbaptized person, and each, so far as he is concerned, would baptize. Nor would they confer several sacraments: but the one Christ baptizing inwardly would confer one sacrament by means of both together.
 
@@ -11444,14 +11837,16 @@ _I answer that,_ The spiritual regeneration, which takes place in Baptism, is in
 
 Reply Obj. 1: Christ was baptized not that He might be regenerated, but that He might regenerate others: wherefore after His Baptism He needed no tutor like other children.
 
-Reply Obj. 2: In carnal generation nothing is essential besides a father and a mother: yet to ease the latter in her travail, there is need for a midwife; and for the child to be suitably brought up there is need for a nurse and a tutor: while their place is taken in Baptism by him who raises the child from the sacred font.
+Reply Obj. 2: In carnal generation nothing is essential besides a father and a mother: yet to ease the latter in her travail, there is need for a midwife; and for the child to be suitably brought up there is need for a nurse and a tutor: while their place is taken in
+Baptism by him who raises the child from the sacred font.
 Consequently this is not essential to the sacrament, and in a case of necessity one alone can baptize with water.
 
 Reply Obj. 3: It is not on account of bodily weakness that the baptized is raised from the sacred font by the godparent, but on account of spiritual weakness, as stated above. _______________________
 
 EIGHTH ARTICLE [III, Q. 67, Art. 8]
 
-Whether He Who Raises Anyone from the Sacred Font Is Bound to Instruct Him?
+Whether He Who Raises Anyone from the Sacred Font Is Bound to
+Instruct Him?
 
 Objection 1: It seems that he who raises anyone from the sacred font is not bound to instruct him. For none but those who are themselves instructed can give instruction. But even the uneducated and ill-instructed are allowed to raise people from the sacred font.
 Therefore he who raises a baptized person from the font is not bound to instruct him.
@@ -11463,9 +11858,11 @@ Obj. 3: Further, it is better for several to instruct than for one only. If, the
 _On the contrary,_ Augustine says in a sermon for Easter (clxviii):
 "In the first place I admonish you, both men and women, who have raised children in Baptism, that ye stand before God as sureties for those whom you have been seen to raise from the sacred font."
 
-_I answer that,_ Every man is bound to fulfil those duties which he has undertaken to perform. Now it has been stated above (A. 7) that godparents take upon themselves the duties of a tutor. Consequently they are bound to watch over their godchildren when there is need for them to do so: for instance when and where children are brought up among unbelievers. But if they are brought up among Catholic Christians, the godparents may well be excused from this responsibility, since it may be presumed that the children will be carefully instructed by their parents. If, however, they perceive in any way that the contrary is the case, they would be bound, as far as they are able, to see to the spiritual welfare of their godchildren.
+_I answer that,_ Every man is bound to fulfil those duties which he has undertaken to perform. Now it has been stated above (A. 7) that godparents take upon themselves the duties of a tutor. Consequently they are bound to watch over their godchildren when there is need for them to do so: for instance when and where children are brought up among unbelievers. But if they are brought up among Catholic
+Christians, the godparents may well be excused from this responsibility, since it may be presumed that the children will be carefully instructed by their parents. If, however, they perceive in any way that the contrary is the case, they would be bound, as far as they are able, to see to the spiritual welfare of their godchildren.
 
-Reply Obj. 1: Where the danger is imminent, the godparent, as Dionysius says (Eccl. Hier. vii), should be someone "versed in holy things." But where the danger is not imminent, by reason of the children being brought up among Catholics, anyone is admitted to this position, because the things pertaining to the Christian rule of life and faith are known openly by all. Nevertheless an unbaptized person cannot be a godparent, as was decreed in the Council of Mainz, although an unbaptized person: because the person baptizing is essential to the sacrament, wherefore as the godparent is not, as stated above (A. 7, ad 2).
+Reply Obj. 1: Where the danger is imminent, the godparent, as
+Dionysius says (Eccl. Hier. vii), should be someone "versed in holy things." But where the danger is not imminent, by reason of the children being brought up among Catholics, anyone is admitted to this position, because the things pertaining to the Christian rule of life and faith are known openly by all. Nevertheless an unbaptized person cannot be a godparent, as was decreed in the Council of Mainz, although an unbaptized person: because the person baptizing is essential to the sacrament, wherefore as the godparent is not, as stated above (A. 7, ad 2).
 
 Reply Obj. 2: Just as spiritual generation is distinct from carnal generation, so is spiritual education distinct from that of the body; according to Heb. 12:9: "Moreover we have had fathers of our flesh for instructors, and we reverenced them: shall we not much more obey the Father of Spirits, and live?" Therefore the spiritual father should be distinct from the carnal father, unless necessity demanded otherwise.
 
@@ -11473,7 +11870,8 @@ Reply Obj. 3: Education would be full of confusion if there were more than one h
 
 QUESTION 68
 
-OF THOSE WHO RECEIVE BAPTISM (In Twelve Articles)
+OF THOSE WHO RECEIVE BAPTISM
+(In Twelve Articles)
 
 We have now to consider those who receive Baptism; concerning which there are twelve points of inquiry:
 
@@ -11557,14 +11955,16 @@ Therefore it seems that Baptism should be conferred not at once, but delayed unt
 
 Obj. 2: Further, we read in the decrees of the Council of Agde (Can. xxxiv): "If Jews whose bad faith often 'returns to the vomit,' wish to submit to the Law of the Catholic Church, let them for eight months enter the porch of the church with the catechumens; and if they are found to come in good faith then at last they may deserve the grace of Baptism." Therefore men should not be baptized at once, and Baptism should be deferred for a certain fixed time.
 
-Obj. 3: Further, as we read in Isa. 27:9, "this is all the fruit, that the sin . . . should be taken away." Now sin seems to be taken away, or at any rate lessened, if Baptism be deferred. First, because those who sin after Baptism, sin more grievously, according to Heb. 10:29: "How much more, do you think, he deserveth worse punishments, who hath . . . esteemed the blood of the testament," i.e. Baptism, "unclean, by which he was sanctified?" Secondly, because Baptism takes away past, but not future, sins: wherefore the more it is deferred, the more sins it takes away. Therefore it seems that Baptism should be deferred for a long time.
+Obj. 3: Further, as we read in Isa. 27:9, "this is all the fruit, that the sin . . . should be taken away." Now sin seems to be taken away, or at any rate lessened, if Baptism be deferred. First, because those who sin after Baptism, sin more grievously, according to Heb. 10:29: "How much more, do you think, he deserveth worse punishments, who hath . . . esteemed the blood of the testament," i.e. Baptism, "unclean, by which he was sanctified?" Secondly, because Baptism takes away past, but not future, sins: wherefore the more it is deferred, the more sins it takes away. Therefore it seems that
+Baptism should be deferred for a long time.
 
 _On the contrary,_ It is written (Ecclus. 5:8): "Delay not to be converted to the Lord, and defer it not from day to day." But the perfect conversion to God is of those who are regenerated in Christ by Baptism. Therefore Baptism should not be deferred from day to day.
 
 _I answer that,_ In this matter we must make a distinction and see whether those who are to be baptized are children or adults. For if they be children, Baptism should not be deferred. First, because in them we do not look for better instruction or fuller conversion.
 Secondly, because of the danger of death, for no other remedy is available for them besides the sacrament of Baptism.
 
-On the other hand, adults have a remedy in the mere desire for Baptism, as stated above (A. 2). And therefore Baptism should not be conferred on adults as soon as they are converted, but it should be deferred until some fixed time. First, as a safeguard to the Church, lest she be deceived through baptizing those who come to her under false pretenses, according to 1 John 4:1: "Believe not every spirit, but try the spirits, if they be of God." And those who approach Baptism are put to this test, when their faith and morals are subjected to proof for a space of time. Secondly, this is needful as being useful for those who are baptized; for they require a certain space of time in order to be fully instructed in the faith, and to be drilled in those things that pertain to the Christian mode of life.
+On the other hand, adults have a remedy in the mere desire for
+Baptism, as stated above (A. 2). And therefore Baptism should not be conferred on adults as soon as they are converted, but it should be deferred until some fixed time. First, as a safeguard to the Church, lest she be deceived through baptizing those who come to her under false pretenses, according to 1 John 4:1: "Believe not every spirit, but try the spirits, if they be of God." And those who approach Baptism are put to this test, when their faith and morals are subjected to proof for a space of time. Secondly, this is needful as being useful for those who are baptized; for they require a certain space of time in order to be fully instructed in the faith, and to be drilled in those things that pertain to the Christian mode of life.
 Thirdly, a certain reverence for the sacrament demands a delay whereby men are admitted to Baptism at the principal festivities, viz. of Easter and Pentecost, the result being that they receive the sacrament with greater devotion.
 
 There are, however, two reasons for forgoing this delay. First, when those who are to be baptized appear to be perfectly instructed in the faith and ready for Baptism; thus, Philip baptized the Eunuch at once (Acts 8); and Peter, Cornelius and those who were with him (Acts 10).
@@ -11630,7 +12030,8 @@ SIXTH ARTICLE [III, Q. 68, Art. 6]
 
 Whether Sinners Who Are Going to Be Baptized Are Bound to Confess Their Sins?
 
-Objection 1: It seems that sinners who are going to be baptized are bound to confess their sins. For it is written (Matt. 3:6) that many "were baptized" by John "in the Jordan confessing their sins." But Christ's Baptism is more perfect than John's. Therefore it seems that there is yet greater reason why they who are about to receive Christ's Baptism should confess their sins.
+Objection 1: It seems that sinners who are going to be baptized are bound to confess their sins. For it is written (Matt. 3:6) that many "were baptized" by John "in the Jordan confessing their sins." But Christ's Baptism is more perfect than John's. Therefore it seems that there is yet greater reason why they who are about to receive
+Christ's Baptism should confess their sins.
 
 Obj. 2: Further, it is written (Prov. 28:13): "He that hideth his sins, shall not prosper; but he that shall confess and forsake them, shall obtain mercy." Now for this is a man baptized, that he may obtain mercy for his sins. Therefore those who are going to be baptized should confess their sins.
 
@@ -11652,7 +12053,8 @@ Reply Obj. 3: Confession is a part of sacramental Penance, which is not required
 
 SEVENTH ARTICLE [III, Q. 68, Art. 7]
 
-Whether the Intention of Receiving the Sacrament of Baptism Is Required on the Part of the One Baptized?
+Whether the Intention of Receiving the Sacrament of Baptism Is
+Required on the Part of the One Baptized?
 
 Objection 1: It seems that the intention of receiving the sacrament of Baptism is not required on the part of the one baptized. For the one baptized is, as it were, "patient" in the sacrament. But an intention is required not on the part of the patient but on the part of the agent. Therefore it seems that the intention of receiving Baptism is not required on the part of the one baptized.
 
@@ -11763,7 +12165,8 @@ Obj. 4: Further, it happens at times that some part of the child comes forth fir
 
 _On the contrary,_ Augustine says (Ep. ad Dardan.): "No one can be born a second time unless he be born first." But Baptism is a spiritual regeneration. Therefore no one should be baptized before he is born from the womb.
 
-_I answer that,_ It is essential to Baptism that some part of the body of the person baptized be in some way washed with water, since Baptism is a kind of washing, as stated above (Q. 66, A. 1). But an infant's body, before being born from the womb, can nowise be washed with water; unless perchance it be said that the baptismal water, with which the mother's body is washed, reaches the child while yet in its mother's womb. But this is impossible: both because the child's soul, to the sanctification of which Baptism is ordained, is distinct from the soul of the mother; and because the body of the animated infant is already formed, and consequently distinct from the body of the mother. Therefore the Baptism which the mother receives does not overflow on to the child which is in her womb. Hence Augustine says (Cont. Julian. vi): "If what is conceived within a mother belonged to her body, so as to be considered a part thereof, we should not baptize an infant whose mother, through danger of death, was baptized while she bore it in her womb. Since, then, it," i.e. the infant, "is baptized, it certainly did not belong to the mother's body while it was in the womb." It follows, therefore, that a child can nowise be baptized while in its mother's womb.
+_I answer that,_ It is essential to Baptism that some part of the body of the person baptized be in some way washed with water, since Baptism is a kind of washing, as stated above (Q. 66, A. 1). But an infant's body, before being born from the womb, can nowise be washed with water; unless perchance it be said that the baptismal water, with which the mother's body is washed, reaches the child while yet in its mother's womb. But this is impossible: both because the child's soul, to the sanctification of which Baptism is ordained, is distinct from the soul of the mother; and because the body of the animated infant is already formed, and consequently distinct from the body of the mother. Therefore the Baptism which the mother receives does not overflow on to the child which is in her womb. Hence
+Augustine says (Cont. Julian. vi): "If what is conceived within a mother belonged to her body, so as to be considered a part thereof, we should not baptize an infant whose mother, through danger of death, was baptized while she bore it in her womb. Since, then, it," i.e. the infant, "is baptized, it certainly did not belong to the mother's body while it was in the womb." It follows, therefore, that a child can nowise be baptized while in its mother's womb.
 
 Reply Obj. 1: Children while in the mother's womb have not yet come forth into the world to live among other men. Consequently they cannot be subject to the action of man, so as to receive the sacrament, at the hands of man, unto salvation. They can, however, be subject to the action of God, in Whose sight they live, so as, by a kind of privilege, to receive the grace of sanctification; as was the case with those who were sanctified in the womb.
 
@@ -11798,11 +12201,13 @@ Reply Obj. 1: Imbeciles who never had, and have not now, the use of reason, are 
 
 Reply Obj. 2: Madmen and imbeciles lack the use of reason accidentally, i.e. through some impediment in a bodily organ; but not like irrational animals through want of a rational soul. Consequently the comparison does not hold.
 
-Reply Obj. 3: A person should not be baptized while asleep, except he be threatened with the danger of death. In which case he should be baptized, if previously he has manifested a desire to receive Baptism, as we have stated in reference to imbeciles: thus Augustine relates of his friend that "he was baptized while unconscious," because he was in danger of death (Confess. iv). _______________________
+Reply Obj. 3: A person should not be baptized while asleep, except he be threatened with the danger of death. In which case he should be baptized, if previously he has manifested a desire to receive
+Baptism, as we have stated in reference to imbeciles: thus Augustine relates of his friend that "he was baptized while unconscious," because he was in danger of death (Confess. iv). _______________________
 
 QUESTION 69
 
-OF THE EFFECTS OF BAPTISM (In Ten Articles)
+OF THE EFFECTS OF BAPTISM
+(In Ten Articles)
 
 We must now consider the effects of Baptism, concerning which there are ten points of inquiry:
 
@@ -11931,7 +12336,8 @@ Obj. 3: Further, fruitfulness pertains to active generation. But a man is regene
 
 _On the contrary,_ Augustine says in the book on Infant Baptism (De Pecc. Merit. et Remiss. i) that "the effect of Baptism is that the baptized are incorporated in Christ." And Dionysius (Eccl. Hier. ii) ascribes enlightenment to Baptism. And on Ps. 22:2, "He hath brought me up on the water of refreshment," a gloss says that "the sinner's soul, sterilized by drought, is made fruitful by Baptism."
 
-_I answer that,_ By Baptism man is born again unto the spiritual life, which is proper to the faithful of Christ, as the Apostle says (Gal. 2:20): "And that I live now in the flesh; I live in the faith of the Son of God." Now life is only in those members that are united to the head, from which they derive sense and movement. And therefore it follows of necessity that by Baptism man is incorporated in Christ, as one of His members. Again, just as the members derive sense and movement from the material head, so from their spiritual Head, i.e. Christ, do His members derive spiritual sense consisting in the knowledge of truth, and spiritual movement which results from the instinct of grace. Hence it is written (John 1:14, 16): "We have seen Him . . . full of grace and truth; and of His fulness we all have received." And it follows from this that the baptized are enlightened by Christ as to the knowledge of truth, and made fruitful by Him with the fruitfulness of good works by the infusion of grace.
+_I answer that,_ By Baptism man is born again unto the spiritual life, which is proper to the faithful of Christ, as the Apostle says (Gal. 2:20): "And that I live now in the flesh; I live in the faith of the Son of God." Now life is only in those members that are united to the head, from which they derive sense and movement. And therefore it follows of necessity that by Baptism man is incorporated in
+Christ, as one of His members. Again, just as the members derive sense and movement from the material head, so from their spiritual Head, i.e. Christ, do His members derive spiritual sense consisting in the knowledge of truth, and spiritual movement which results from the instinct of grace. Hence it is written (John 1:14, 16): "We have seen Him . . . full of grace and truth; and of His fulness we all have received." And it follows from this that the baptized are enlightened by Christ as to the knowledge of truth, and made fruitful by Him with the fruitfulness of good works by the infusion of grace.
 
 Reply Obj. 1: Adults who already believe in Christ are incorporated in Him mentally. But afterwards, when they are baptized, they are incorporated in Him, corporally, as it were, i.e. by the visible sacrament; without the desire of which they could not have been incorporated in Him even mentally.
 
@@ -11957,7 +12363,9 @@ Obj. 4: Further, what is done with a carnal intention does not seem to have a sp
 _On the contrary,_ Augustine says (Enchiridion lii): "When little children are baptized, they die to that sin which they contracted in birth: so that to them also may be applied the words: 'We are buried together with Him by Baptism unto death'": (and he continues thus) "'that as Christ is risen from the dead by the glory of the Father, so we also may walk in newness of life.'" Now newness of life is through grace and virtues. Therefore children receive grace and virtues in Baptism.
 
 _I answer that,_ Some of the early writers held that children do not receive grace and virtues in Baptism, but that they receive the imprint of the character of Christ, by the power of which they receive grace and virtue when they arrive at the perfect age. But this is evidently false, for two reasons. First, because children, like adults, are made members of Christ in Baptism; hence they must, of necessity, receive an influx of grace and virtues from the Head.
-Secondly, because, if this were true, children that die after Baptism, would not come to eternal life; since according to Rom. 6:23, "the grace of God is life everlasting." And consequently Baptism would not have profited them unto salvation.
+Secondly, because, if this were true, children that die after
+Baptism, would not come to eternal life; since according to Rom. 6:23, "the grace of God is life everlasting." And consequently
+Baptism would not have profited them unto salvation.
 
 Now the source of their error was that they did not recognize the distinction between habit and act. And so, seeing children to be incapable of acts of virtue, they thought that they had no virtues at all after Baptism. But this inability of children to act is not due to the absence of habits, but to an impediment on the part of the body: thus also when a man is asleep, though he may have the habits of virtue, yet is he hindered from virtuous acts through being asleep.
 
@@ -12007,12 +12415,14 @@ Obj. 3: Further, nature is perfected by grace, as matter by form. But a form is 
 Obj. 4: Further, in Baptism some receive not only spiritual, but also bodily health; thus Constantine was cleansed in Baptism from leprosy.
 But all the infirm do not receive bodily health in Baptism. Therefore it has not an equal effect in all.
 
-_On the contrary,_ It is written (Eph. 4:5): "One Faith, one Baptism." But a uniform cause has a uniform effect. Therefore Baptism has an equal effect in all.
+_On the contrary,_ It is written (Eph. 4:5): "One Faith, one
+Baptism." But a uniform cause has a uniform effect. Therefore Baptism has an equal effect in all.
 
 _I answer that,_ The effect of Baptism is twofold, the essential effect, and the accidental. The essential effect of Baptism is that for which Baptism was instituted, namely, the begetting of men unto spiritual life. Therefore, since all children are equally disposed to Baptism, because they are baptized not in their own faith, but in that of the Church, they all receive an equal effect in Baptism.
 Whereas adults, who approach Baptism in their own faith, are not equally disposed to Baptism; for some approach thereto with greater, some with less, devotion. And therefore some receive a greater, some a smaller share of the grace of newness; just as from the same fire, he receives more heat who approaches nearest to it, although the fire, as far as it is concerned, sends forth its heat equally to all.
 
-But the accidental effect of Baptism, is that to which Baptism is not ordained, but which the Divine power produces miraculously in Baptism: thus on Rom. 6:6, "that we may serve sin no longer," a gloss says: "this is not bestowed in Baptism, save by an ineffable miracle of the Creator, so that the law of sin, which is in our members, be absolutely destroyed." And such like effects are not equally received by all the baptized, even if they approach with equal devotion: but they are bestowed according to the ordering of Divine providence.
+But the accidental effect of Baptism, is that to which Baptism is not ordained, but which the Divine power produces miraculously in
+Baptism: thus on Rom. 6:6, "that we may serve sin no longer," a gloss says: "this is not bestowed in Baptism, save by an ineffable miracle of the Creator, so that the law of sin, which is in our members, be absolutely destroyed." And such like effects are not equally received by all the baptized, even if they approach with equal devotion: but they are bestowed according to the ordering of Divine providence.
 
 Reply Obj. 1: The least baptismal grace suffices to blot out all sins. Wherefore that in some more sins are loosed than in others is not due to the greater efficacy of Baptism, but to the condition of the recipient: for in each one it looses whatever it finds.
 
@@ -12070,7 +12480,8 @@ Reply Obj. 3: The effect of Baptism is to take away not future, but present and 
 
 QUESTION 70
 
-OF CIRCUMCISION (In Four Articles)
+OF CIRCUMCISION
+(In Four Articles)
 
 We have now to consider things that are preparatory to Baptism: and (1) that which preceded Baptism, viz. Circumcision, (2) those which accompany Baptism, viz. Catechism and Exorcism.
 
@@ -12127,11 +12538,15 @@ _I answer that,_ As stated above (A. 1) circumcision was a preparation for Bapti
 
 Reply Obj. 1: Immediately after the sin of our first parent, on account of the knowledge possessed by Adam, who was fully instructed about Divine things, both faith and natural reason flourished in man to such an extent, that there was no need for any signs of faith and salvation to be prescribed to him, but each one was wont to make protestation of his faith, by outward signs of his profession, according as he thought best. But about the time of Abraham faith was on the wane, many being given over to idolatry. Moreover, by the growth of carnal concupiscence natural reason was clouded even in regard to sins against nature. And therefore it was fitting that then, and not before, circumcision should be instituted, as a profession of faith and a remedy against carnal concupiscence.
 
-Reply Obj. 2: The observance of the Law was not to be promulgated until the people were already gathered together: because the law is ordained to the public good, as we have stated in the Second Part (I-II, Q. 90, A. 2). Now it behooved the body of the faithful to be gathered together by a sensible sign, which is necessary in order that men be united together in any religion, as Augustine says (Contra Faust. xix). Consequently, it was necessary for circumcision to be instituted before the giving of the Law. Those Fathers, however, who lived before the Law, taught their families concerning Divine things by way of paternal admonition. Hence the Lord said of Abraham (Gen. 18:19): "I know that he will command his children, and his household after him to keep the way of the Lord."
+Reply Obj. 2: The observance of the Law was not to be promulgated until the people were already gathered together: because the law is ordained to the public good, as we have stated in the Second Part (I-II, Q. 90, A. 2). Now it behooved the body of the faithful to be gathered together by a sensible sign, which is necessary in order that men be united together in any religion, as Augustine says
+(Contra Faust. xix). Consequently, it was necessary for circumcision to be instituted before the giving of the Law. Those Fathers, however, who lived before the Law, taught their families concerning Divine things by way of paternal admonition. Hence the Lord said of Abraham (Gen. 18:19): "I know that he will command his children, and his household after him to keep the way of the Lord."
 
 Reply Obj. 3: Baptism contains in itself the perfection of salvation, to which God calls all men, according to 1 Tim. 2:4: "Who will have all men to be saved." Wherefore Baptism is offered to all nations. On the other hand circumcision did not contain the perfection of salvation, but signified it as to be achieved by Christ, Who was to be born of the Jewish nation. For this reason circumcision was given to that nation alone.
 
-Reply Obj. 4: The institution of circumcision is as a sign of Abraham's faith, who believed that himself would be the father of Christ Who was promised to him: and for this reason it was suitable that it should be for males only. Again, original sin, against which circumcision was specially ordained, is contracted from the father, not from the mother, as was stated in the Second Part (I-II, Q. 81, A. 5). But Baptism contains the power of Christ, Who is the universal cause of salvation for all, and is "The Remission of all sins" (Post-Communion, Tuesday in Whitweek). _______________________
+Reply Obj. 4: The institution of circumcision is as a sign of
+Abraham's faith, who believed that himself would be the father of Christ Who was promised to him: and for this reason it was suitable that it should be for males only. Again, original sin, against which circumcision was specially ordained, is contracted from the father, not from the mother, as was stated in the Second Part (I-II, Q. 81, A. 5). But Baptism contains the power of Christ, Who is the universal cause of salvation for all, and is "The Remission of all sins"
+(Post-Communion, Tuesday in Whitweek).
+_______________________
 
 THIRD ARTICLE [III, Q. 70, Art. 3]
 
@@ -12142,7 +12557,8 @@ For circumcision, as stated above (AA. 1, 2), was a profession of faith. But fai
 
 Obj. 2: Further, in the sacraments we make use of such things as are in more frequent use; for instance, water, which is used for washing, and bread, which we use for nourishment. But, in cutting, we use an iron knife more commonly than a stone knife. Therefore circumcision should not have been performed with a stone knife.
 
-Obj. 3: Further, just as Baptism was instituted as a remedy against original sin, so also was circumcision, as Bede says (Hom. in Circum.). But now Baptism is not put off until the eighth day, lest children should be in danger of loss on account of original sin, if they should die before being baptized. On the other hand, sometimes Baptism is put off until after the eighth day. Therefore the eighth day should not have been fixed for circumcision, but this day should have been anticipated, just as sometimes it was deferred.
+Obj. 3: Further, just as Baptism was instituted as a remedy against original sin, so also was circumcision, as Bede says (Hom. in
+Circum.). But now Baptism is not put off until the eighth day, lest children should be in danger of loss on account of original sin, if they should die before being baptized. On the other hand, sometimes Baptism is put off until after the eighth day. Therefore the eighth day should not have been fixed for circumcision, but this day should have been anticipated, just as sometimes it was deferred.
 
 _On the contrary,_ The aforesaid rite of circumcision is fixed by a gloss on Rom. 4:11: "And he received the sign of circumcision."
 
@@ -12196,13 +12612,15 @@ Reply Obj. 3: There was an excuse for the people in the desert failing to fulfil
 
 It seems, however, that none of the uncircumcised died in the desert, for it is written (Ps. 104:37): "There was not among their tribes one that was feeble": and that those alone died in the desert, who had been circumcised in Egypt. If, however, some of the uncircumcised did die there, the same applies to them as to those who died before the institution of circumcision. And this applies also to those children who, at the time of the Law, died before the eighth day.
 
-Reply Obj. 4: Original sin was taken away in circumcision, in regard to the person; but on the part of the entire nature, there remained the obstacle to the entrance of the kingdom of heaven, which obstacle was removed by Christ's Passion. Consequently, before Christ's Passion not even Baptism gave entrance to the kingdom. But were circumcision to avail after Christ's Passion, it would give entrance to the kingdom.
+Reply Obj. 4: Original sin was taken away in circumcision, in regard to the person; but on the part of the entire nature, there remained the obstacle to the entrance of the kingdom of heaven, which obstacle was removed by Christ's Passion. Consequently, before Christ's
+Passion not even Baptism gave entrance to the kingdom. But were circumcision to avail after Christ's Passion, it would give entrance to the kingdom.
 
 Reply Obj. 5: When adults were circumcised, they received remission not only of original, but also of actual sin: yet not so as to be delivered from all debt of punishment, as in Baptism, in which grace is conferred more copiously. _______________________
 
 QUESTION 71
 
-OF THE PREPARATIONS THAT ACCOMPANY BAPTISM (In Four Articles)
+OF THE PREPARATIONS THAT ACCOMPANY BAPTISM
+(In Four Articles)
 
 We have now to consider the preparations that accompany Baptism: concerning which there are four points of inquiry:
 
@@ -12226,7 +12644,8 @@ Obj. 3: Further, a man, when catechized, confesses his faith. Now a child cannot
 
 _On the contrary,_ Rabanus says (De Instit. Cleric. i): "Before Baptism man should be prepared by catechism, in order that the catechumen may receive the rudiments of faith."
 
-_I answer that,_ As stated above (Q. 70, A. 1), Baptism is the Sacrament of Faith: since it is a profession of the Christian faith.
+_I answer that,_ As stated above (Q. 70, A. 1), Baptism is the
+Sacrament of Faith: since it is a profession of the Christian faith.
 Now in order that a man receive the faith, he must be instructed therein, according to Rom. 10:14: "How shall they believe Him, of Whom they have not heard? And how shall they hear without a preacher?" And therefore it is fitting that catechism should precede Baptism. Hence when our Lord bade His disciples to baptize, He made teaching to precede Baptism, saying: "Go ye . . . and teach all nations, baptizing them," etc.
 
 Reply Obj. 1: The life of grace unto which a man is regenerated, presupposes the life of the rational nature, in which man is capable of receiving instruction.
@@ -12317,7 +12736,8 @@ Another is that by which a man is taught the rudiments of faith, and how to comp
 
 QUESTION 72
 
-OF THE SACRAMENT OF CONFIRMATION (In Twelve Articles)
+OF THE SACRAMENT OF CONFIRMATION
+(In Twelve Articles)
 
 We have now to consider the Sacrament of Confirmation. Concerning this there are twelve points of inquiry:
 
@@ -12355,7 +12775,8 @@ Objection 1: It seems that Confirmation is not a sacrament. For sacraments deriv
 Obj. 2: Further, the sacraments of the New Law were foreshadowed in the Old Law; thus the Apostle says (1 Cor. 10:2-4), that "all in Moses were baptized, in the cloud and in the sea; and did all eat the same spiritual food, and all drank the same spiritual drink." But Confirmation was not foreshadowed in the old Testament. Therefore it is not a sacrament.
 
 Obj. 3: Further, the sacraments are ordained unto man's salvation.
-But man can be saved without Confirmation: since children that are baptized, who die before being confirmed, are saved. Therefore Confirmation is not a sacrament.
+But man can be saved without Confirmation: since children that are baptized, who die before being confirmed, are saved. Therefore
+Confirmation is not a sacrament.
 
 Obj. 4: Further, by all the sacraments of the Church, man is conformed to Christ, Who is the Author of the sacraments. But man cannot be conformed to Christ by Confirmation, since we read nowhere of Christ being confirmed.
 
@@ -12365,7 +12786,8 @@ _On the contrary,_ Pope Melchiades wrote to the bishops of Spain:
 _I answer that,_ The sacraments of the New Law are ordained unto special effects of grace: and therefore where there is a special effect of grace, there we find a special sacrament ordained for the purpose. But since sensible and material things bear a likeness to things spiritual and intelligible, from what occurs in the life of the body, we can perceive that which is special to the spiritual life. Now it is evident that in the life of the body a certain special perfection consists in man's attaining to the perfect age, and being able to perform the perfect actions of a man: hence the Apostle says (1 Cor. 13:11): "When I became a man, I put away the things of a child." And thence it is that besides the movement of generation whereby man receives life of the body, there is the movement of growth, whereby man is brought to the perfect age. So therefore does man receive spiritual life in Baptism, which is a spiritual regeneration: while in Confirmation man arrives at the perfect age, as it were, of the spiritual life. Hence Pope Melchiades says: "The Holy Ghost, Who comes down on the waters of Baptism bearing salvation in His flight, bestows at the font, the fulness of innocence; but in Confirmation He confers an increase of grace. In Baptism we are born again unto life; after Baptism we are strengthened." And therefore it is evident that Confirmation is a special sacrament.
 
 Reply Obj. 1: Concerning the institution of this sacrament there are three opinions. Some (Alexander of Hales, Summa Theol. P. IV, Q. IX;
-St. Bonaventure, Sent. iv, D, 7) have maintained that this sacrament was instituted neither by Christ, nor by the apostles; but later in the course of time by one of the councils. Others (Pierre de Tarentaise, Sent. iv, D, 7) held that it was instituted by the apostles. But this cannot be admitted; since the institution of a new sacrament belongs to the power of excellence, which belongs to Christ alone.
+St. Bonaventure, Sent. iv, D, 7) have maintained that this sacrament was instituted neither by Christ, nor by the apostles; but later in the course of time by one of the councils. Others (Pierre de
+Tarentaise, Sent. iv, D, 7) held that it was instituted by the apostles. But this cannot be admitted; since the institution of a new sacrament belongs to the power of excellence, which belongs to Christ alone.
 
 And therefore we must say that Christ instituted this sacrament not by bestowing, but by promising it, according to John 16:7: "If I go not, the Paraclete will not come to you, but if I go, I will send Him to you." And this was because in this sacrament the fulness of the Holy Ghost is bestowed, which was not to be given before Christ's Resurrection and Ascension; according to John 7:39: "As yet the Spirit was not given, because Jesus was not yet glorified."
 
@@ -12391,7 +12813,9 @@ Obj. 4: Further, it has been stated above (Q. 66, A. 3) that water is used as th
 _On the contrary,_ Gregory says (Registr. iv): "Let no priest dare to sign the baptized infants on the brow with the sacred chrism."
 Therefore chrism is the matter of this sacrament.
 
-_I answer that,_ Chrism is the fitting matter of this sacrament. For, as stated above (A. 1), in this sacrament the fulness of the Holy Ghost is given for the spiritual strength which belongs to the perfect age. Now when man comes to perfect age he begins at once to have intercourse with others; whereas until then he lives an individual life, as it were, confined to himself. Now the grace of the Holy Ghost is signified by oil; hence Christ is said to be "anointed with the oil of gladness" (Ps. 44:8), by reason of His being gifted with the fulness of the Holy Ghost. Consequently oil is a suitable matter of this sacrament. And balm is mixed with the oil, by reason of its fragrant odor, which spreads about: hence the Apostle says (2 Cor. 2:15): "We are the good odor of Christ," etc.
+_I answer that,_ Chrism is the fitting matter of this sacrament. For, as stated above (A. 1), in this sacrament the fulness of the Holy Ghost is given for the spiritual strength which belongs to the perfect age. Now when man comes to perfect age he begins at once to have intercourse with others; whereas until then he lives an individual life, as it were, confined to himself. Now the grace of the Holy Ghost is signified by oil; hence Christ is said to be
+"anointed with the oil of gladness" (Ps. 44:8), by reason of His being gifted with the fulness of the Holy Ghost. Consequently oil is a suitable matter of this sacrament. And balm is mixed with the oil, by reason of its fragrant odor, which spreads about: hence the
+Apostle says (2 Cor. 2:15): "We are the good odor of Christ," etc.
 And though many other things be fragrant, yet preference is given to balm, because it has a special odor of its own, and because it confers incorruptibility: hence it is written (Ecclus. 24:21): "My odor is as the purest balm."
 
 Reply Obj. 1: Christ, by the power which He exercises in the sacraments, bestowed on the apostles the reality of this sacrament, i.e. the fulness of the Holy Ghost, without the sacrament itself, because they had received "the first fruits of the Spirit" (Rom. 8:23). Nevertheless, something of keeping with the matter of this sacrament was displayed to the apostles in a sensible manner when they received the Holy Ghost. For that the Holy Ghost came down upon them in a sensible manner under the form of fire, refers to the same signification as oil: except in so far as fire has an active power, while oil has a passive power, as being the matter and incentive of fire. And this was quite fitting: for it was through the apostles that the grace of the Holy Ghost was to flow forth to others. Again, the Holy Ghost came down on the apostles in the shape of a tongue.
@@ -12421,7 +12845,8 @@ Obj. 2: Further, the same should not be consecrated twice. But the sacramental m
 
 Obj. 3: Further, every consecration employed in the sacraments is ordained to the bestowal of grace. But the sensible matter composed of oil and balm is not receptive of grace. Therefore it should not be consecrated.
 
-_On the contrary,_ Pope Innocent I says (Ep. ad Decent.): "Priests, when baptizing, may anoint the baptized with chrism, previously consecrated by a bishop: but they must not sign the brow with the same oil; this belongs to the bishop alone, when he gives the Paraclete." Now this is done in this sacrament. Therefore it is necessary for this sacrament that its matter be previously consecrated by a bishop.
+_On the contrary,_ Pope Innocent I says (Ep. ad Decent.): "Priests, when baptizing, may anoint the baptized with chrism, previously consecrated by a bishop: but they must not sign the brow with the same oil; this belongs to the bishop alone, when he gives the
+Paraclete." Now this is done in this sacrament. Therefore it is necessary for this sacrament that its matter be previously consecrated by a bishop.
 
 _I answer that,_ The entire sanctification of the sacraments is derived from Christ, as stated above (Q. 64, A. 3). But it must be observed that Christ did use certain sacraments having a corporeal matter, viz. Baptism, and also the Eucharist. And consequently, from Christ's very act in using them, the matter of these sacraments received a certain aptitude to the perfection of the sacrament. Hence Chrysostom (Chromatius, In Matth. 3:15) says that "the waters of Baptism could never wash away the sins of believers, had they not been sanctified by contact with our Lord's body." And again, our Lord Himself "taking bread . . . blessed . . . and in like manner the chalice" (Matt. 26:26, 27; Luke 22:19, 20). For this reason there is no need for the matter of these sacraments to be blessed previously, since Christ's blessing is enough. And if any blessing be used, it belongs to the solemnity of the sacrament, not to its essence. But Christ did not make use of visible anointings, so as not to slight the invisible unction whereby He was "anointed above" His "fellows" (Ps. 44:8). And hence both chrism, and the holy oil, and the oil of the sick are blessed before being put to sacramental use. This suffices for the reply to the First Objection.
 
@@ -12454,13 +12879,15 @@ Reply Obj. 3: Baptism is the regeneration unto the spiritual life, whereby man l
 
 But in the very word "baptize," which signifies "to cleanse," we can understand both the matter, which is the cleansing water, and the effect, which is salvation. Whereas these are not understood by the word "confirm"; and consequently they had to be expressed.
 
-Again, it has been said above (Q. 66, A. 5, ad 1) that the pronoun "I" is not necessary to the Baptismal form, because it is included in the first person of the verb. It is, however, included in order to express the intention. But this does not seem so necessary in Confirmation, which is conferred only by a minister of excellence, as we shall state later on (A. 11). _______________________
+Again, it has been said above (Q. 66, A. 5, ad 1) that the pronoun "I" is not necessary to the Baptismal form, because it is included in the first person of the verb. It is, however, included in order to express the intention. But this does not seem so necessary in
+Confirmation, which is conferred only by a minister of excellence, as we shall state later on (A. 11). _______________________
 
 FIFTH ARTICLE [III, Q. 72, Art. 5]
 
 Whether the Sacrament of Confirmation Imprints a Character?
 
-Objection 1: It seems that the sacrament of Confirmation does not imprint a character. For a character means a distinctive sign. But a man is not distinguished from unbelievers by the sacrament of Confirmation, for this is the effect of Baptism; nor from the rest of the faithful, because this sacrament is ordained to the spiritual combat, which is enjoined to all the faithful. Therefore a character is not imprinted in this sacrament.
+Objection 1: It seems that the sacrament of Confirmation does not imprint a character. For a character means a distinctive sign. But a man is not distinguished from unbelievers by the sacrament of
+Confirmation, for this is the effect of Baptism; nor from the rest of the faithful, because this sacrament is ordained to the spiritual combat, which is enjoined to all the faithful. Therefore a character is not imprinted in this sacrament.
 
 Obj. 2: Further, it was stated above (Q. 63, A. 2) that a character is a spiritual power. Now a power must be either active or passive.
 But the active power in the sacraments is conferred by the sacrament of order: while the passive or receptive power is conferred by the sacrament of Baptism. Therefore no character is imprinted by the sacrament of Confirmation.
@@ -12471,7 +12898,8 @@ _On the contrary,_ A character is imprinted in every sacrament that is not repea
 
 _I answer that,_ As stated above (Q. 63, A. 2), a character is a spiritual power ordained to certain sacred actions. Now it has been said above (A. 1; Q. 65, A. 1) that, just as Baptism is a spiritual regeneration unto Christian life, so also is Confirmation a certain spiritual growth bringing man to perfect spiritual age. But it is evident, from a comparison with the life of the body, that the action which is proper to man immediately after birth, is different from the action which is proper to him when he has come to perfect age. And therefore by the sacrament of Confirmation man is given a spiritual power in respect of sacred actions other than those in respect of which he receives power in Baptism. For in Baptism he receives power to do those things which pertain to his own salvation, forasmuch as he lives to himself: whereas in Confirmation he receives power to do those things which pertain to the spiritual combat with the enemies of the Faith. This is evident from the example of the apostles, who, before they received the fulness of the Holy Ghost, were in the "upper room . . . persevering . . . in prayer" (Acts 1:13, 14); whereas afterwards they went out and feared not to confess their faith in public, even in the face of the enemies of the Christian Faith. And therefore it is evident that a character is imprinted in the sacrament of Confirmation.
 
-Reply Obj. 1: All have to wage the spiritual combat with our invisible enemies. But to fight against visible foes, viz. against the persecutors of the Faith, by confessing Christ's name, belongs to the confirmed, who have already come spiritually to the age of virility, according to 1 John 2:14: "I write unto you, young men, because you are strong, and the word of God abideth in you, and you have overcome the wicked one." And therefore the character of Confirmation is a distinctive sign, not between unbelievers and believers, but between those who are grown up spiritually and those of whom it is written: "As new-born babes" (1 Pet. 2:2).
+Reply Obj. 1: All have to wage the spiritual combat with our invisible enemies. But to fight against visible foes, viz. against the persecutors of the Faith, by confessing Christ's name, belongs to the confirmed, who have already come spiritually to the age of virility, according to 1 John 2:14: "I write unto you, young men, because you are strong, and the word of God abideth in you, and you have overcome the wicked one." And therefore the character of
+Confirmation is a distinctive sign, not between unbelievers and believers, but between those who are grown up spiritually and those of whom it is written: "As new-born babes" (1 Pet. 2:2).
 
 Reply Obj. 2: All the sacraments are protestations of faith.
 Therefore just as he who is baptized receives the power of testifying to his faith by receiving the other sacraments; so he who is confirmed receives the power of publicly confessing his faith by words, as it were _ex officio._
@@ -12497,7 +12925,9 @@ Hence man can receive spiritual strength to confess the Faith of Christ publicly
 
 Reply Obj. 2: As Augustine says (Ep. cclxv), from our Lord's words, "'He that is washed, needeth not but to wash his feet' (John 13:10), we gather that Peter and Christ's other disciples had been baptized, either with John's Baptism, as some think; or with Christ's, which is more credible. For He did not refuse to administer Baptism, so as to have servants by whom to baptize others."
 
-Reply Obj. 3: Those who heard the preaching of Peter received the effect of Confirmation miraculously: but not the sacrament of Confirmation. Now it has been stated (ad 1) that the effect of Confirmation can be bestowed on man before Baptism, whereas the sacrament cannot. For just as the effect of Confirmation, which is spiritual strength, presupposes the effect of Baptism, which is justification, so the sacrament of Confirmation presupposes the sacrament of Baptism. _______________________
+Reply Obj. 3: Those who heard the preaching of Peter received the effect of Confirmation miraculously: but not the sacrament of
+Confirmation. Now it has been stated (ad 1) that the effect of
+Confirmation can be bestowed on man before Baptism, whereas the sacrament cannot. For just as the effect of Confirmation, which is spiritual strength, presupposes the effect of Baptism, which is justification, so the sacrament of Confirmation presupposes the sacrament of Baptism. _______________________
 
 SEVENTH ARTICLE [III, Q. 72, Art. 7]
 
@@ -12544,7 +12974,8 @@ Therefore this sacrament should not be given to those who are on the point of de
 _On the contrary,_ It is written (Acts 2:2) that the Holy Ghost in coming, "filled the whole house," whereby the Church is signified; and afterwards it is added that "they were all filled with the Holy Ghost." But this sacrament is given that we may receive that fulness.
 Therefore it should be given to all who belong to the Church.
 
-_I answer that,_ As stated above (A. 1), man is spiritually advanced by this sacrament to perfect age. Now the intention of nature is that everyone born corporally, should come to perfect age: yet this is sometimes hindered by reason of the corruptibility of the body, which is forestalled by death. But much more is it God's intention to bring all things to perfection, since nature shares in this intention inasmuch as it reflects Him: hence it is written (Deut. 32:4): "The works of God are perfect." Now the soul, to which spiritual birth and perfect spiritual age belong, is immortal; and just as it can in old age attain to spiritual birth, so can it attain to perfect (spiritual) age in youth or childhood; because the various ages of the body do not affect the soul. Therefore this sacrament should be given to all.
+_I answer that,_ As stated above (A. 1), man is spiritually advanced by this sacrament to perfect age. Now the intention of nature is that everyone born corporally, should come to perfect age: yet this is sometimes hindered by reason of the corruptibility of the body, which is forestalled by death. But much more is it God's intention to bring all things to perfection, since nature shares in this intention inasmuch as it reflects Him: hence it is written (Deut. 32:4): "The works of God are perfect." Now the soul, to which spiritual birth and perfect spiritual age belong, is immortal; and just as it can in old age attain to spiritual birth, so can it attain to perfect
+(spiritual) age in youth or childhood; because the various ages of the body do not affect the soul. Therefore this sacrament should be given to all.
 
 Reply Obj. 1: This sacrament is given in order to confer a certain excellence, not indeed, like the sacrament of order, of one man over another, but of man in regard to himself: thus the same man, when arrived at maturity, excels himself as he was when a boy.
 
@@ -12578,7 +13009,8 @@ Reply Obj. 2: The principle of fortitude is in the heart, but its sign appears o
 "Behold I have made . . . thy forehead harder than their foreheads."
 Hence the sacrament of the Eucharist, whereby man is confirmed in himself, belongs to the heart, according to Ps. 103:15: "That bread may strengthen man's heart." But the sacrament of Confirmation is required as a sign of fortitude against others; and for this reason it is given on the forehead.
 
-Reply Obj. 3: This sacrament is given that we may confess freely: but not that we may confess simply, for this is also the effect of Baptism. And therefore it should not be given on the mouth, but on the forehead, where appear the signs of those passions which hinder free confession. _______________________
+Reply Obj. 3: This sacrament is given that we may confess freely: but not that we may confess simply, for this is also the effect of
+Baptism. And therefore it should not be given on the mouth, but on the forehead, where appear the signs of those passions which hinder free confession. _______________________
 
 TENTH ARTICLE [III, Q. 72, Art. 10]
 
@@ -12634,7 +13066,8 @@ Objection 1: It seems that the rite of this sacrament is not appropriate. For th
 Obj. 2: Further, just as this sacrament requires devotion both in the giver and in the receiver, so also does the sacrament of Baptism. But in the sacrament of Baptism it is not necessary that it should be received or given fasting. Therefore it seems unfitting for the Council of Orleans to declare that "those who come to Confirmation should be fasting"; and the Council of Meaux, "that bishops should not give the Holy Ghost with imposition of the hand except they be fasting."
 
 Obj. 3: Further, chrism is a sign of the fulness of the Holy Ghost, as stated above (A. 2). But the fulness of the Holy Ghost was given to Christ's faithful on the day of Pentecost, as related in Acts 2:1.
-Therefore the chrism should be mixed and blessed on the day of Pentecost rather than on Maundy Thursday.
+Therefore the chrism should be mixed and blessed on the day of
+Pentecost rather than on Maundy Thursday.
 
 _On the contrary,_ Is the use of the Church, who is governed by the Holy Ghost.
 
@@ -12651,7 +13084,8 @@ Reply Obj. 3: According to the acts of the Council of Pope Martin, "it was lawfu
 
 QUESTION 73
 
-OF THE SACRAMENT OF THE EUCHARIST (In Six Articles)
+OF THE SACRAMENT OF THE EUCHARIST
+(In Six Articles)
 
 We have now to consider the sacrament of the Eucharist; and first of all we treat of the sacrament itself; secondly, of its matter; thirdly, of its form; fourthly, of its effects; fifthly, of the recipients of this sacrament; sixthly, of the minister; seventhly, of the rite.
 
@@ -12684,11 +13118,13 @@ Obj. 3: Further, sacraments of the New Law, as having matter, are perfected by t
 _On the contrary,_ It is said in the Collect [*Postcommunion "pro vivis et defunctis"]: "May this Thy Sacrament not make us deserving of punishment."
 
 _I answer that,_ The Church's sacraments are ordained for helping man in the spiritual life. But the spiritual life is analogous to the corporeal, since corporeal things bear a resemblance to spiritual.
-Now it is clear that just as generation is required for corporeal life, since thereby man receives life; and growth, whereby man is brought to maturity: so likewise food is required for the preservation of life. Consequently, just as for the spiritual life there had to be Baptism, which is spiritual generation; and Confirmation, which is spiritual growth: so there needed to be the sacrament of the Eucharist, which is spiritual food.
+Now it is clear that just as generation is required for corporeal life, since thereby man receives life; and growth, whereby man is brought to maturity: so likewise food is required for the preservation of life. Consequently, just as for the spiritual life there had to be Baptism, which is spiritual generation; and
+Confirmation, which is spiritual growth: so there needed to be the sacrament of the Eucharist, which is spiritual food.
 
 Reply Obj. 1: Perfection is twofold. The first lies within man himself; and he attains it by growth: such perfection belongs to Confirmation. The other is the perfection which comes to man from the addition of food, or clothing, or something of the kind; and such is the perfection befitting the Eucharist, which is the spiritual refreshment.
 
-Reply Obj. 2: The water of Baptism does not cause any spiritual effect by reason of the water, but by reason of the power of the Holy Ghost, which power is in the water. Hence on John 5:4, "An angel of the Lord at certain times," etc., Chrysostom observes: "The water does not act simply as such upon the baptized, but when it receives the grace of the Holy Ghost, then it looses all sins." But the true body of Christ bears the same relation to the species of the bread and wine, as the power of the Holy Ghost does to the water of Baptism: hence the species of the bread and wine produce no effect except from the virtue of Christ's true body.
+Reply Obj. 2: The water of Baptism does not cause any spiritual effect by reason of the water, but by reason of the power of the Holy Ghost, which power is in the water. Hence on John 5:4, "An angel of the Lord at certain times," etc., Chrysostom observes: "The water does not act simply as such upon the baptized, but when it receives the grace of the Holy Ghost, then it looses all sins." But the true body of Christ bears the same relation to the species of the bread and wine, as the power of the Holy Ghost does to the water of
+Baptism: hence the species of the bread and wine produce no effect except from the virtue of Christ's true body.
 
 Reply Obj. 3: A sacrament is so termed because it contains something sacred. Now a thing can be styled sacred from two causes; either absolutely, or in relation to something else. The difference between the Eucharist and other sacraments having sensible matter is that whereas the Eucharist contains something which is sacred absolutely, namely, Christ's own body; the baptismal water contains something which is sacred in relation to something else, namely, the sanctifying power: and the same holds good of chrism and such like.
 Consequently, the sacrament of the Eucharist is completed in the very consecration of the matter, whereas the other sacraments are completed in the application of the matter for the sanctifying of the individual. And from this follows another difference. For, in the sacrament of the Eucharist, what is both reality and sacrament is in the matter itself, but what is reality only, namely, the grace bestowed, is in the recipient; whereas in Baptism both are in the recipient, namely, the character, which is both reality and sacrament, and the grace of pardon of sins, which is reality only.
@@ -12753,7 +13189,8 @@ _On the contrary,_ is the use of these expressions by the faithful.
 
 _I answer that,_ This sacrament has a threefold significance. One with regard to the past, inasmuch as it is commemorative of our Lord's Passion, which was a true sacrifice, as stated above (Q. 48, A. 3), and in this respect it is called a "Sacrifice."
 
-With regard to the present it has another meaning, namely, that of Ecclesiastical unity, in which men are aggregated through this Sacrament; and in this respect it is called "Communion" or _Synaxis_.
+With regard to the present it has another meaning, namely, that of Ecclesiastical unity, in which men are aggregated through this
+Sacrament; and in this respect it is called "Communion" or _Synaxis_.
 For Damascene says (De Fide Orth. iv) that "it is called Communion because we communicate with Christ through it, both because we partake of His flesh and Godhead, and because we communicate with and are united to one another through it."
 
 With regard to the future it has a third meaning, inasmuch as this sacrament foreshadows the Divine fruition, which shall come to pass in heaven; and according to this it is called "Viaticum," because it supplies the way of winning thither. And in this respect it is also called the "Eucharist," that is, "good grace," because "the grace of God is life everlasting" (Rom. 6:23); or because it really contains Christ, Who is "full of grace."
@@ -12770,7 +13207,8 @@ FIFTH ARTICLE [III, Q. 73, Art. 5]
 
 Whether the Institution of This Sacrament Was Appropriate?
 
-Objection 1: It seems that the institution of this sacrament was not appropriate, because as the Philosopher says (De Gener. ii): "We are nourished by the things from whence we spring." But by Baptism, which is spiritual regeneration, we receive our spiritual being, as Dionysius says (Eccl. Hier. ii). Therefore we are also nourished by Baptism. Consequently there was no need to institute this sacrament as spiritual nourishment.
+Objection 1: It seems that the institution of this sacrament was not appropriate, because as the Philosopher says (De Gener. ii): "We are nourished by the things from whence we spring." But by Baptism, which is spiritual regeneration, we receive our spiritual being, as
+Dionysius says (Eccl. Hier. ii). Therefore we are also nourished by Baptism. Consequently there was no need to institute this sacrament as spiritual nourishment.
 
 Obj. 2: Further, men are united with Christ through this sacrament as the members with the head. But Christ is the Head of all men, even of those who have existed from the beginning of the world, as stated above (Q. 8, AA. 3, 6). Therefore the institution of this sacrament should not have been postponed till the Lord's supper.
 
@@ -12823,7 +13261,8 @@ _______________________
 
 QUESTION 74
 
-OF THE MATTER OF THIS SACRAMENT (In Eight Articles)
+OF THE MATTER OF THIS SACRAMENT
+(In Eight Articles)
 
 We have now to consider the matter of this sacrament: and first of all as to its species; secondly, the change of the bread and wine into the body of Christ; thirdly, the manner in which Christ's body exists in this sacrament; fourthly, the accidents of bread and wine which continue in this sacrament.
 
@@ -12860,13 +13299,16 @@ Obj. 3: Further, this sacrament is for both hale and weak. But to some weak pers
 
 _On the contrary,_ Pope Alexander I says (Ep. ad omnes orth. i): "In oblations of the sacraments only bread and wine mixed with water are to be offered."
 
-_I answer that,_ Some have fallen into various errors about the matter of this sacrament. Some, known as the Artotyrytae, as Augustine says (De Haeres. xxviii), "offer bread and cheese in this sacrament, contending that oblations were celebrated by men in the first ages, from fruits of the earth and sheep." Others, called Cataphrygae and Pepuziani, "are reputed to have made their Eucharistic bread with infants' blood drawn from tiny punctures over the entire body, and mixed with flour." Others, styled Aquarii, under guise of sobriety, offer nothing but water in this sacrament.
+_I answer that,_ Some have fallen into various errors about the matter of this sacrament. Some, known as the Artotyrytae, as
+Augustine says (De Haeres. xxviii), "offer bread and cheese in this sacrament, contending that oblations were celebrated by men in the first ages, from fruits of the earth and sheep." Others, called Cataphrygae and Pepuziani, "are reputed to have made their
+Eucharistic bread with infants' blood drawn from tiny punctures over the entire body, and mixed with flour." Others, styled Aquarii, under guise of sobriety, offer nothing but water in this sacrament.
 
 Now all these and similar errors are excluded by the fact that Christ instituted this sacrament under the species of bread and wine, as is evident from Matt. 26. Consequently, bread and wine are the proper matter of this sacrament. And the reasonableness of this is seen first, in the use of this sacrament, which is eating: for, as water is used in the sacrament of Baptism for the purpose of spiritual cleansing, since bodily cleansing is commonly done with water; so bread and wine, wherewith men are commonly fed, are employed in this sacrament for the use of spiritual eating.
 
 Secondly, in relation to Christ's Passion, in which the blood was separated from the body. And therefore in this sacrament, which is the memorial of our Lord's Passion, the bread is received apart as the sacrament of the body, and the wine as the sacrament of the blood.
 
-Thirdly, as to the effect, considered in each of the partakers. For, as Ambrose (Mag. Sent. iv, D, xi) says on 1 Cor. 11:20, this sacrament "avails for the defense of soul and body"; and therefore "Christ's body is offered" under the species of bread "for the health of the body, and the blood" under the species of wine "for the health of the soul," according to Lev. 17:14: "The life of the animal [Vulg.: 'of all flesh'] is in the blood."
+Thirdly, as to the effect, considered in each of the partakers. For, as Ambrose (Mag. Sent. iv, D, xi) says on 1 Cor. 11:20, this sacrament "avails for the defense of soul and body"; and therefore "Christ's body is offered" under the species of bread "for the health of the body, and the blood" under the species of wine "for the health of the soul," according to Lev. 17:14: "The life of the animal
+[Vulg.: 'of all flesh'] is in the blood."
 
 Fourthly, as to the effect with regard to the whole Church, which is made up of many believers, just "as bread is composed of many grains, and wine flows from many grapes," as the gloss observes on 1 Cor. 10:17: "We being many are . . . one body," etc.
 
@@ -13078,7 +13520,8 @@ FIRST ARTICLE [III, Q. 75, Art. 1]
 Whether the Body of Christ Be in This Sacrament in Very Truth, or Merely As in a Figure or Sign?
 
 Objection 1: It seems that the body of Christ is not in this sacrament in very truth, but only as in a figure, or sign. For it is written (John 6:54) that when our Lord had uttered these words:
-"Except you eat the flesh of the Son of Man, and drink His blood," etc., "Many of His disciples on hearing it said: 'this is a hard saying'": to whom He rejoined: "It is the spirit that quickeneth; the flesh profiteth nothing": as if He were to say, according to Augustine's exposition on Ps. 4 [*On Ps. 98:9]: "Give a spiritual meaning to what I have said. You are not to eat this body which you see, nor to drink the blood which they who crucify Me are to spill.
+"Except you eat the flesh of the Son of Man, and drink His blood," etc., "Many of His disciples on hearing it said: 'this is a hard saying'": to whom He rejoined: "It is the spirit that quickeneth; the flesh profiteth nothing": as if He were to say, according to
+Augustine's exposition on Ps. 4 [*On Ps. 98:9]: "Give a spiritual meaning to what I have said. You are not to eat this body which you see, nor to drink the blood which they who crucify Me are to spill.
 It is a mystery that I put before you: in its spiritual sense it will quicken you; but the flesh profiteth nothing."
 
 Obj. 2: Further, our Lord said (Matt. 28:20): "Behold I am with you all days even to the consummation of the world." Now in explaining this, Augustine makes this observation (Tract. xxx in Joan.): "The Lord is on high until the world be ended; nevertheless the truth of the Lord is here with us; for the body, in which He rose again, must be in one place; but His truth is spread abroad everywhere."
@@ -13103,7 +13546,8 @@ Thirdly, it belongs to the perfection of faith, which concerns His humanity just
 
 Some men accordingly, not paying heed to these things, have contended that Christ's body and blood are not in this sacrament except as in a sign, a thing to be rejected as heretical, since it is contrary to Christ's words. Hence Berengarius, who had been the first deviser of this heresy, was afterwards forced to withdraw his error, and to acknowledge the truth of the faith.
 
-Reply Obj. 1: From this authority the aforesaid heretics have taken occasion to err from evilly understanding Augustine's words. For when Augustine says: "You are not to eat this body which you see," he means not to exclude the truth of Christ's body, but that it was not to be eaten in this species in which it was seen by them. And by the words: "It is a mystery that I put before you; in its spiritual sense it will quicken you," he intends not that the body of Christ is in this sacrament merely according to mystical signification, but "spiritually," that is, invisibly, and by the power of the spirit.
+Reply Obj. 1: From this authority the aforesaid heretics have taken occasion to err from evilly understanding Augustine's words. For when Augustine says: "You are not to eat this body which you see," he means not to exclude the truth of Christ's body, but that it was not to be eaten in this species in which it was seen by them. And by the words: "It is a mystery that I put before you; in its spiritual sense it will quicken you," he intends not that the body of Christ is in this sacrament merely according to mystical signification, but
+"spiritually," that is, invisibly, and by the power of the spirit.
 Hence (Tract. xxvii), expounding John 6:64: "the flesh profiteth nothing," he says: "Yea, but as they understood it, for they understood that the flesh was to be eaten as it is divided piecemeal in a dead body, or as sold in the shambles, not as it is quickened by the spirit . . . Let the spirit draw nigh to the flesh . . . then the flesh profiteth very much: for if the flesh profiteth nothing, the Word had not been made flesh, that It might dwell among us."
 
 Reply Obj. 2: That saying of Augustine and all others like it are to be understood of Christ's body as it is beheld in its proper species; according as our Lord Himself says (Matt. 26:11): "But Me you have not always." Nevertheless He is invisibly under the species of this sacrament, wherever this sacrament is performed.
@@ -13126,7 +13570,8 @@ Obj. 3: Further, bread and wine are made use of in this sacrament, inasmuch as t
 
 _On the contrary,_ Ambrose says (De Sacram. iv): "Although the figure of the bread and wine be seen, still, after the Consecration, they are to be believed to be nothing else than the body end blood of Christ."
 
-_I answer that,_ Some have held that the substance of the bread and wine remains in this sacrament after the consecration. But this opinion cannot stand: first of all, because by such an opinion the truth of this sacrament is destroyed, to which it belongs that Christ's true body exists in this sacrament; which indeed was not there before the consecration. Now a thing cannot be in any place, where it was not previously, except by change of place, or by the conversion of another thing into itself; just as fire begins anew to be in some house, either because it is carried thither, or because it is generated there. Now it is evident that Christ's body does not begin to be present in this sacrament by local motion. First of all, because it would follow that it would cease to be in heaven: for what is moved locally does not come anew to some place unless it quit the former one. Secondly, because every body moved locally passes through all intermediary spaces, which cannot be said here. Thirdly, because it is not possible for one movement of the same body moved locally to be terminated in different places at the one time, whereas the body of Christ under this sacrament begins at the one time to be in several places. And consequently it remains that Christ's body cannot begin to be anew in this sacrament except by change of the substance of bread into itself. But what is changed into another thing, no longer remains after such change. Hence the conclusion is that, saving the truth of this sacrament, the substance of the bread cannot remain after the consecration.
+_I answer that,_ Some have held that the substance of the bread and wine remains in this sacrament after the consecration. But this opinion cannot stand: first of all, because by such an opinion the truth of this sacrament is destroyed, to which it belongs that
+Christ's true body exists in this sacrament; which indeed was not there before the consecration. Now a thing cannot be in any place, where it was not previously, except by change of place, or by the conversion of another thing into itself; just as fire begins anew to be in some house, either because it is carried thither, or because it is generated there. Now it is evident that Christ's body does not begin to be present in this sacrament by local motion. First of all, because it would follow that it would cease to be in heaven: for what is moved locally does not come anew to some place unless it quit the former one. Secondly, because every body moved locally passes through all intermediary spaces, which cannot be said here. Thirdly, because it is not possible for one movement of the same body moved locally to be terminated in different places at the one time, whereas the body of Christ under this sacrament begins at the one time to be in several places. And consequently it remains that Christ's body cannot begin to be anew in this sacrament except by change of the substance of bread into itself. But what is changed into another thing, no longer remains after such change. Hence the conclusion is that, saving the truth of this sacrament, the substance of the bread cannot remain after the consecration.
 
 Secondly, because this position is contrary to the form of this sacrament, in which it is said: "This is My body," which would not be true if the substance of the bread were to remain there; for the substance of bread never is the body of Christ. Rather should one say in that case: "Here is My body."
 
@@ -13246,7 +13691,8 @@ Reply Obj. 1: There is nothing to prevent art from making a thing whose form is 
 
 Reply Obj. 2: The soul is the form of the body, giving it the whole order of perfect being, i.e. being, corporeal being, and animated being, and so on. Therefore the form of the bread is changed into the form of Christ's body, according as the latter gives corporeal being, but not according as it bestows animated being.
 
-Reply Obj. 3: Some of the operations of bread follow it by reason of the accidents, such as to affect the senses, and such operations are found in the species of the bread after the consecration on account of the accidents which remain. But some other operations follow the bread either by reason of the matter, such as that it is changed into something else, or else by reason of the substantial form, such as an operation consequent upon its species, for instance, that it "strengthens man's heart" (Ps. 103:15); and such operations are found in this sacrament, not on account of the form or matter remaining, but because they are bestowed miraculously upon the accidents themselves, as will be said later (Q. 77, A. 3, ad 2, 3; AA. 5, 6). _______________________
+Reply Obj. 3: Some of the operations of bread follow it by reason of the accidents, such as to affect the senses, and such operations are found in the species of the bread after the consecration on account of the accidents which remain. But some other operations follow the bread either by reason of the matter, such as that it is changed into something else, or else by reason of the substantial form, such as an operation consequent upon its species, for instance, that it
+"strengthens man's heart" (Ps. 103:15); and such operations are found in this sacrament, not on account of the form or matter remaining, but because they are bestowed miraculously upon the accidents themselves, as will be said later (Q. 77, A. 3, ad 2, 3; AA. 5, 6). _______________________
 
 SEVENTH ARTICLE [III, Q. 75, Art. 7]
 
@@ -13275,7 +13721,8 @@ Some say therefore that the instant in which the bread was last, and the instant
 
 Hence others say that it is the same instant in fact, but another according to reason. But according to this it would follow that things really opposite would exist together; for diversity of reason does not change a thing objectively.
 
-And therefore it must be said that this change, as stated above, is wrought by Christ's words which are spoken by the priest, so that the last instant of pronouncing the words is the first instant in which Christ's body is in the sacrament; and that the substance of the bread is there during the whole preceding time. Of this time no instant is to be taken as proximately preceding the last one, because time is not made up of successive instants, as is proved in _Phys._ vi. And therefore a first instant can be assigned in which Christ's body is present; but a last instant cannot be assigned in which the substance of bread is there, but a last time can be assigned. And the same holds good in natural changes, as is evident from the Philosopher (Phys. viii).
+And therefore it must be said that this change, as stated above, is wrought by Christ's words which are spoken by the priest, so that the last instant of pronouncing the words is the first instant in which Christ's body is in the sacrament; and that the substance of the bread is there during the whole preceding time. Of this time no instant is to be taken as proximately preceding the last one, because time is not made up of successive instants, as is proved in _Phys._ vi. And therefore a first instant can be assigned in which Christ's body is present; but a last instant cannot be assigned in which the substance of bread is there, but a last time can be assigned. And the same holds good in natural changes, as is evident from the
+Philosopher (Phys. viii).
 
 Reply Obj. 2: In instantaneous changes a thing is "in becoming," and is "in being" simultaneously; just as becoming illuminated and to be actually illuminated are simultaneous: for in such, a thing is said to be "in being" according as it now is; but to be "in becoming," according as it was not before.
 
@@ -13301,7 +13748,8 @@ _I answer that,_ This conversion of bread into the body of Christ has something 
 Now the conversion, of which we are speaking, has this in common with creation, that in neither of them is there any common subject belonging to either of the extremes; the contrary of which appears in every natural transmutation.
 
 Again, this conversion has something in common with natural transmutation in two respects, although not in the same fashion.
-First of all because in both, one of the extremes passes into the other, as bread into Christ's body, and air into fire; whereas non-being is not converted into being. But this comes to pass differently on the one side and on the other; for in this sacrament the whole substance of the bread passes into the whole body of Christ; whereas in natural transmutation the matter of the one receives the form of the other, the previous form being laid aside.
+First of all because in both, one of the extremes passes into the other, as bread into Christ's body, and air into fire; whereas non-being is not converted into being. But this comes to pass differently on the one side and on the other; for in this sacrament the whole substance of the bread passes into the whole body of
+Christ; whereas in natural transmutation the matter of the one receives the form of the other, the previous form being laid aside.
 Secondly, they have this in common, that on both sides something remains the same; whereas this does not happen in creation: yet differently; for the same matter or subject remains in natural transmutation; whereas in this sacrament the same accidents remain.
 
 From these observations we can gather the various ways of speaking in such matters. For, because in no one of the aforesaid three things are the extremes coexistent, therefore in none of them can one extreme be predicated of the other by the substantive verb of the present tense: for we do not say, "Non-being is being" or, "Bread is the body of Christ," or, "Air is fire," or, "White is black." Yet because of the relationship of the extremes in all of them we can use the preposition _ex_ (out of), which denotes order; for we can truly and properly say that "being is made out of non-being," and "out of bread, the body of Christ," and "out of air, fire," and "out of white, black." But because in creation one of the extremes does not pass into the other, we cannot use the word "conversion" in creation, so as to say that "non-being is converted into being": we can, however, use the word in this sacrament, just as in natural transmutation. But since in this sacrament the whole substance is converted into the whole substance, on that account this conversion is properly termed transubstantiation.
@@ -13320,7 +13768,8 @@ Reply Obj. 4: As was observed above, potentiality belongs to the subject, wherea
 
 QUESTION 76
 
-OF THE WAY IN WHICH CHRIST IS IN THIS SACRAMENT (In Eight Articles)
+OF THE WAY IN WHICH CHRIST IS IN THIS SACRAMENT
+(In Eight Articles)
 
 We have now to consider the manner in which Christ exists in this sacrament; and under this head there are eight points of inquiry:
 
@@ -13397,7 +13846,8 @@ Obj. 2: Further, since Christ's is an organic body, it has parts determinately d
 
 Obj. 3: Further, Christ's body always retains the true nature of a body, nor is it ever changed into a spirit. Now it is the nature of a body for it to be "quantity having position" (Predic. iv). But it belongs to the nature of this quantity that the various parts exist in various parts of place. Therefore, apparently it is impossible for the entire Christ to be under every part of the species.
 
-_On the contrary,_ Augustine says in a sermon (Gregory, Sacramentarium): "Each receives Christ the Lord, Who is entire under every morsel, nor is He less in each portion, but bestows Himself entire under each."
+_On the contrary,_ Augustine says in a sermon (Gregory,
+Sacramentarium): "Each receives Christ the Lord, Who is entire under every morsel, nor is He less in each portion, but bestows Himself entire under each."
 
 _I answer that,_ As was observed above (A. 1, ad 3), because the substance of Christ's body is in this sacrament by the power of the sacrament, while dimensive quantity is there by reason of real concomitance, consequently Christ's body is in this sacrament substantively, that is, in the way in which substance is under dimensions, but not after the manner of dimensions, which means, not in the way in which the dimensive quantity of a body is under the dimensive quantity of place.
 
@@ -13444,7 +13894,8 @@ Obj. 2: Further, the place of the bread and wine is not empty, because nature ab
 
 Obj. 3: Further, as stated above (A. 4), the body of Christ is in this sacrament with its dimensive quantity, and with all its accidents. But to be in a place is an accident of a body; hence "where" is numbered among the nine kinds of accidents. Therefore Christ's body is in this sacrament locally.
 
-_On the contrary,_ The place and the object placed must be equal, as is clear from the Philosopher (Phys. iv). But the place, where this sacrament is, is much less than the body of Christ. Therefore Christ's body is not in this sacrament as in a place.
+_On the contrary,_ The place and the object placed must be equal, as is clear from the Philosopher (Phys. iv). But the place, where this sacrament is, is much less than the body of Christ. Therefore
+Christ's body is not in this sacrament as in a place.
 
 _I answer that,_ As stated above (A. 1, ad 3; A. 3), Christ's body is in this sacrament not after the proper manner of dimensive quantity, but rather after the manner of substance. But every body occupying a place is in the place according to the manner of dimensive quantity, namely, inasmuch as it is commensurate with the place according to its dimensive quantity. Hence it remains that Christ's body is not in this sacrament as in a place, but after the manner of substance, that is to say, in that way in which substance is contained by dimensions; because the substance of Christ's body succeeds the substance of bread in this sacrament: hence as the substance of bread was not locally under its dimensions, but after the manner of substance, so neither is the substance of Christ's body. Nevertheless the substance of Christ's body is not the subject of those dimensions, as was the substance of the bread: and therefore the substance of the bread was there locally by reason of its dimensions, because it was compared with that place through the medium of its own dimensions; but the substance of Christ's body is compared with that place through the medium of foreign dimensions, so that, on the contrary, the proper dimensions of Christ's body are compared with that place through the medium of substance; which is contrary to the notion of a located body.
 
@@ -13536,7 +13987,8 @@ Reply Obj. 3: The dimensions of the consecrated bread and wine continue, while a
 
 QUESTION 77
 
-OF THE ACCIDENTS WHICH REMAIN IN THIS SACRAMENT (In Eight Articles)
+OF THE ACCIDENTS WHICH REMAIN IN THIS SACRAMENT
+(In Eight Articles)
 
 We must now consider the accidents which remain in this sacrament; under which head there are eight points of inquiry:
 
@@ -13744,7 +14196,8 @@ Reply Obj. 1: As rarity and density remain under the sacramental species, as sta
 
 Reply Obj. 2: Hardness results from density; therefore, as density remains under the sacramental species, hardness remains there too, and the capability of sound as a consequence.
 
-Reply Obj. 3: What is eaten under its own species, is also broken and masticated under its own species; but Christ's body is eaten not under its proper, but under the sacramental species. Hence in explaining John 6:64, "The flesh profiteth nothing," Augustine (Tract. xxvii in Joan.) says that this is to be taken as referring to those who understood carnally: "for they understood the flesh, thus, as it is divided piecemeal, in a dead body, or as sold in the shambles." Consequently, Christ's very body is not broken, except according to its sacramental species. And the confession made by Berengarius is to be understood in this sense, that the breaking and the crushing with the teeth is to be referred to the sacramental species, under which the body of Christ truly is. _______________________
+Reply Obj. 3: What is eaten under its own species, is also broken and masticated under its own species; but Christ's body is eaten not under its proper, but under the sacramental species. Hence in explaining John 6:64, "The flesh profiteth nothing," Augustine
+(Tract. xxvii in Joan.) says that this is to be taken as referring to those who understood carnally: "for they understood the flesh, thus, as it is divided piecemeal, in a dead body, or as sold in the shambles." Consequently, Christ's very body is not broken, except according to its sacramental species. And the confession made by Berengarius is to be understood in this sense, that the breaking and the crushing with the teeth is to be referred to the sacramental species, under which the body of Christ truly is. _______________________
 
 EIGHTH ARTICLE [III, Q. 77, Art. 8]
 
@@ -13782,7 +14235,8 @@ Reply Obj. 4: Some have held that however slight be the mixing of extraneous liq
 
 QUESTION 78
 
-OF THE FORM OF THIS SACRAMENT (In Six Articles)
+OF THE FORM OF THIS SACRAMENT
+(In Six Articles)
 
 We must now consider the form of this sacrament; concerning which there are six points of inquiry:
 
@@ -13870,9 +14324,11 @@ Reply Obj. 2: God's word operated in the creation of things, and it is the same 
 
 Reply Obj. 3: The term _whence_ does not retain the nature of its substance in the _being_ of the conversion, as the term _whereunto_ does. Therefore there is no parallel.
 
-Reply Obj. 4: The pronoun "My," which implicitly points to the chief person, i.e. the person of the speaker, sufficiently indicates Christ's person, in Whose person these words are uttered, as stated above (A. 1).
+Reply Obj. 4: The pronoun "My," which implicitly points to the chief person, i.e. the person of the speaker, sufficiently indicates
+Christ's person, in Whose person these words are uttered, as stated above (A. 1).
 
-Reply Obj. 5: The conjunction "for" is set in this form according to the custom of the Roman Church, who derived it from Peter the Apostle; and this on account of the sequence with the words preceding: and therefore it is not part of the form, just as the words preceding the form are not. _______________________
+Reply Obj. 5: The conjunction "for" is set in this form according to the custom of the Roman Church, who derived it from Peter the
+Apostle; and this on account of the sequence with the words preceding: and therefore it is not part of the form, just as the words preceding the form are not. _______________________
 
 THIRD ARTICLE [III, Q. 78, Art. 3]
 
@@ -13908,7 +14364,8 @@ Consequently it must be said that all the aforesaid words belong to the substanc
 
 Reply Obj. 1: The expression "This is the chalice of My blood" is a figure of speech, which can be understood in two ways. First, as a figure of metonymy; because the container is put for the contained, so that the meaning is: "This is My blood contained in the chalice"; of which mention is now made, because Christ's blood is consecrated in this sacrament, inasmuch as it is the drink of the faithful, which is not implied under the notion of blood; consequently this had to be denoted by the vessel adapted for such usage.
 
-Secondly, it can be taken by way of metaphor, so that Christ's Passion is understood by the chalice by way of comparison, because, like a cup, it inebriates, according to Lam. 3:15: "He hath filled me with bitterness, he hath inebriated me with wormwood": hence our Lord Himself spoke of His Passion as a chalice, when He said (Matt. 26:39): "Let this chalice pass away from Me": so that the meaning is:
+Secondly, it can be taken by way of metaphor, so that Christ's
+Passion is understood by the chalice by way of comparison, because, like a cup, it inebriates, according to Lam. 3:15: "He hath filled me with bitterness, he hath inebriated me with wormwood": hence our Lord Himself spoke of His Passion as a chalice, when He said (Matt. 26:39): "Let this chalice pass away from Me": so that the meaning is:
 "This is the chalice of My Passion." This is denoted by the blood being consecrated apart from the body; because it was by the Passion that the blood was separated from the body.
 
 Reply Obj. 2: As was said above (ad 1; Q. 76, A. 2, ad 1), the blood consecrated apart expressly represents Christ's Passion, and therefore mention is made of the fruits of the Passion in the consecration of the blood rather than in that of the body, since the body is the subject of the Passion. This is also pointed out in our Lord's saying, "which shall be delivered up for you," as if to say, "which shall undergo the Passion for you."
@@ -13967,7 +14424,8 @@ Obj. 2: Further, the pronoun "this" appeals to the senses. But the sensible spec
 Obj. 3: Further, as was observed above (A. 4, ad 3), these words, by their signification, effect the change of the bread into the body of Christ. But an effective cause is understood as preceding its effect.
 Therefore the meaning of these words is understood as preceding the change of the bread into the body of Christ. But previous to the change this expression, "This is My body," is false. Therefore the expression is to be judged as false simply; and the same reason holds good of the other phrase: "This is the chalice of My blood," etc.
 
-_On the contrary,_ These words are pronounced in the person of Christ, Who says of Himself (John 14:6): "I am the truth."
+_On the contrary,_ These words are pronounced in the person of
+Christ, Who says of Himself (John 14:6): "I am the truth."
 
 _I answer that,_ There have been many opinions on this point. Some have said that in this expression, "This is My body," the word "this" implies demonstration as conceived, and not as exercised, because the whole phrase is taken materially, since it is uttered by a way of narration: for the priest relates that Christ said: "This is My body."
 
@@ -14014,7 +14472,8 @@ Reply Obj. 3: The various words in the form for consecrating the bread constitut
 
 QUESTION 79
 
-OF THE EFFECTS OF THIS SACRAMENT (In Eight Articles)
+OF THE EFFECTS OF THIS SACRAMENT
+(In Eight Articles)
 
 We must now consider the effects of this sacrament, and under this head there are eight points of inquiry:
 
@@ -14096,7 +14555,8 @@ THIRD ARTICLE [III, Q. 79, Art. 3]
 
 Whether the Forgiveness of Mortal Sin Is an Effect of This Sacrament?
 
-Objection 1: It seems that the forgiveness of mortal sin is an effect of this sacrament. For it is said in one of the Collects (Postcommunion, Pro vivis et defunctis): "May this sacrament be a cleansing from crimes." But mortal sins are called crimes. Therefore mortal sins are blotted out by this sacrament.
+Objection 1: It seems that the forgiveness of mortal sin is an effect of this sacrament. For it is said in one of the Collects
+(Postcommunion, Pro vivis et defunctis): "May this sacrament be a cleansing from crimes." But mortal sins are called crimes. Therefore mortal sins are blotted out by this sacrament.
 
 Obj. 2: Further, this sacrament, like Baptism, works by the power of Christ's Passion. But mortal sins are forgiven by Baptism, as stated above (Q. 69, A. 1). Therefore they are forgiven likewise by this sacrament, especially since in the form of this sacrament it is said:
 "Which shall be shed for many unto the forgiveness of sins."
@@ -14150,7 +14610,8 @@ FIFTH ARTICLE [III, Q. 79, Art. 5]
 
 Whether the Entire Punishment Due to Sin Is Forgiven Through This Sacrament?
 
-Objection 1: It seems that the entire punishment due to sin is forgiven through this sacrament. For through this sacrament man receives the effect of Christ's Passion within himself as stated above (AA. 1, 2), just as he does through Baptism. But through Baptism man receives forgiveness of all punishment, through the virtue of Christ's Passion, which satisfied sufficiently for all sins, as was explained above (Q. 69, A. 2). Therefore it seems the whole debt of punishment is forgiven through this sacrament.
+Objection 1: It seems that the entire punishment due to sin is forgiven through this sacrament. For through this sacrament man receives the effect of Christ's Passion within himself as stated above (AA. 1, 2), just as he does through Baptism. But through
+Baptism man receives forgiveness of all punishment, through the virtue of Christ's Passion, which satisfied sufficiently for all sins, as was explained above (Q. 69, A. 2). Therefore it seems the whole debt of punishment is forgiven through this sacrament.
 
 Obj. 2: Further, Pope Alexander I says (Ep. ad omnes orth.): "No sacrifice can be greater than the body and the blood of Christ." But man satisfied for his sins by the sacrifices of the old Law: for it is written (Lev. 4, 5): "If a man shall sin, let him offer" (so and so) "for his sin, and it shall be forgiven him." Therefore this sacrament avails much more for the forgiveness of all punishment.
 
@@ -14243,7 +14704,8 @@ Reply Obj. 3: This argument deals with past venial sins, which are taken away by
 
 QUESTION 80
 
-OF THE USE OR RECEIVING OF THIS SACRAMENT IN GENERAL (In Twelve Articles)
+OF THE USE OR RECEIVING OF THIS SACRAMENT IN GENERAL
+(In Twelve Articles)
 
 We have now to consider the use or receiving of this sacrament, first of all in general; secondly, how Christ used this sacrament.
 
@@ -14324,7 +14786,8 @@ THIRD ARTICLE [III, Q. 80, Art. 3]
 
 Whether the Just Man Alone May Eat Christ Sacramentally?
 
-Objection 1: It seems that none but the just man may eat Christ sacramentally. For Augustine says in his book _De Remedio Penitentiae_ (cf. Tract. in Joan. xxv, n. 12; xxvi, n. 1): "Why make ready tooth and belly? Believe, and thou hast eaten . . . For to believe in Him, this it is, to eat the living bread." But the sinner does not believe in Him; because he has not living faith, to which it belongs to believe "in God," as stated above in the Second Part (II-II, Q. 2, A. 2;  Q. 4, A. 5). Therefore the sinner cannot eat this sacrament, which is the living bread.
+Objection 1: It seems that none but the just man may eat Christ sacramentally. For Augustine says in his book _De Remedio
+Penitentiae_ (cf. Tract. in Joan. xxv, n. 12; xxvi, n. 1): "Why make ready tooth and belly? Believe, and thou hast eaten . . . For to believe in Him, this it is, to eat the living bread." But the sinner does not believe in Him; because he has not living faith, to which it belongs to believe "in God," as stated above in the Second Part (II-II, Q. 2, A. 2;  Q. 4, A. 5). Therefore the sinner cannot eat this sacrament, which is the living bread.
 
 Obj. 2: Further, this sacrament is specially called "the sacrament of charity," as stated above (Q. 78, A. 3, ad 6). But as unbelievers lack faith, so all sinners lack charity. Now unbelievers do not seem to be capable of eating this sacrament, since in the sacramental form it is called the "Mystery of Faith." Therefore, for like reason, the sinner cannot eat Christ's body sacramentally.
 
@@ -14334,7 +14797,8 @@ _On the contrary,_ Augustine (Tract. xxvi in Joan.), commenting on the words, "t
 
 _I answer that,_ In the past, some have erred upon this point, saying that Christ's body is not received sacramentally by sinners; but that directly the body is touched by the lips of sinners, it ceases to be under the sacramental species.
 
-But this is erroneous; because it detracts from the truth of this sacrament, to which truth it belongs that so long as the species last, Christ's body does not cease to be under them, as stated above (Q. 76, A. 6, ad 3; Q. 77, A. 8). But the species last so long as the substance of the bread would remain, if it were there, as was stated above (Q. 77, A. 4). Now it is clear that the substance of bread taken by a sinner does not at once cease to be, but it continues until digested by natural heat: hence Christ's body remains just as long under the sacramental species when taken by sinners. Hence it must be said that the sinner, and not merely the just, can eat Christ's body.
+But this is erroneous; because it detracts from the truth of this sacrament, to which truth it belongs that so long as the species last, Christ's body does not cease to be under them, as stated above (Q. 76, A. 6, ad 3; Q. 77, A. 8). But the species last so long as the substance of the bread would remain, if it were there, as was stated above (Q. 77, A. 4). Now it is clear that the substance of bread taken by a sinner does not at once cease to be, but it continues until digested by natural heat: hence Christ's body remains just as long under the sacramental species when taken by sinners. Hence it must be said that the sinner, and not merely the just, can eat
+Christ's body.
 
 Reply Obj. 1: Such words and similar expressions are to be understood of spiritual eating, which does not belong to sinners. Consequently, it is from such expressions being misunderstood that the above error seems to have arisen, through ignorance of the distinction between corporeal and spiritual eating.
 
@@ -14375,7 +14839,8 @@ Reply Obj. 3: By the greatest gifts Augustine understands the soul's virtues, "w
 
 Reply Obj. 4: Christ's body is not received by being seen, but only its sacrament, because sight does not penetrate to the substance of Christ's body, but only to the sacramental species, as stated above (Q. 76, A. 7). But he who eats, receives not only the sacramental species, but likewise Christ Himself Who is under them. Consequently, no one is forbidden to behold Christ's body, when once he has received Christ's sacrament, namely, Baptism: whereas the non-baptized are not to be allowed even to see this sacrament, as is clear from Dionysius (Eccl. Hier. vii). But only those are to be allowed to share in the eating who are united with Christ not merely sacramentally, but likewise really.
 
-Reply Obj. 5: The fact of a man being unconscious of his sin can come about in two ways. First of all through his own fault, either because through ignorance of the law (which ignorance does not excuse him), he thinks something not to be sinful which is a sin, as for example if one guilty of fornication were to deem simple fornication not to be a mortal sin; or because he neglects to examine his conscience, which is opposed to what the Apostle says (1 Cor. 11:28): "Let a man prove himself, and so let him eat of that bread, and drink of the chalice." And in this way nevertheless the sinner who receives Christ's body commits sin, although unconscious thereof, because the very ignorance is a sin on his part.
+Reply Obj. 5: The fact of a man being unconscious of his sin can come about in two ways. First of all through his own fault, either because through ignorance of the law (which ignorance does not excuse him), he thinks something not to be sinful which is a sin, as for example if one guilty of fornication were to deem simple fornication not to be a mortal sin; or because he neglects to examine his conscience, which is opposed to what the Apostle says (1 Cor. 11:28): "Let a man prove himself, and so let him eat of that bread, and drink of the chalice." And in this way nevertheless the sinner who receives
+Christ's body commits sin, although unconscious thereof, because the very ignorance is a sin on his part.
 
 Secondly, it may happen without fault on his part, as, for instance, when he has sorrowed over his sin, but is not sufficiently contrite: and in such a case he does not sin in receiving the body of Christ, because a man cannot know for certain whether he is truly contrite.
 It suffices, however, if he find in himself the marks of contrition, for instance, if he "grieve over past sins," and "propose to avoid them in the future" [*Cf. Rule of Augustine]. But if he be ignorant that what he did was a sinful act, through ignorance of the fact, which excuses, for instance, if a man approach a woman whom he believed to be his wife whereas she was not, he is not to be called a sinner on that account; in the same way if he has utterly forgotten his sin, general contrition suffices for blotting it out, as will be said hereafter (Suppl., Q. 2, A. 3, ad 2); hence he is no longer to be called a sinner. _______________________
@@ -14423,11 +14888,14 @@ Serm. lxxxii). Consequently, Christ's body is not to be given to occult sinners,
 
 _On the contrary,_ on Ps. 21:30: "All the fat ones of the earth have eaten and have adored," Augustine says: "Let not the dispenser hinder the fat ones of the earth," i.e. sinners, "from eating at the table of the Lord."
 
-_I answer that,_ A distinction must be made among sinners: some are secret; others are notorious, either from evidence of the fact, as public usurers, or public robbers, or from being denounced as evil men by some ecclesiastical or civil tribunal. Therefore Holy Communion ought not to be given to open sinners when they ask for it.
+_I answer that,_ A distinction must be made among sinners: some are secret; others are notorious, either from evidence of the fact, as public usurers, or public robbers, or from being denounced as evil men by some ecclesiastical or civil tribunal. Therefore Holy
+Communion ought not to be given to open sinners when they ask for it.
 Hence Cyprian writes to someone (Ep. lxi): "You were so kind as to consider that I ought to be consulted regarding actors, and that magician who continues to practice his disgraceful arts among you; as to whether I thought that Holy Communion ought to be given to such with the other Christians. I think that it is beseeming neither the Divine majesty, nor Christian discipline, for the Church's modesty and honor to be defiled by such shameful and infamous contagion."
 
-But if they be not open sinners, but occult, the Holy Communion should not be denied them if they ask for it. For since every Christian, from the fact that he is baptized, is admitted to the Lord's table, he may not be robbed of his right, except from some open cause. Hence on 1 Cor. 5:11, "If he who is called a brother among you," etc., Augustine's gloss remarks: "We cannot inhibit any person from Communion, except he has openly confessed, or has been named and convicted by some ecclesiastical or lay tribunal."
-Nevertheless a priest who has knowledge of the crime can privately warn the secret sinner, or warn all openly in public, from approaching the Lord's table, until they have repented of their sins and have been reconciled to the Church; because after repentance and reconciliation, Communion must not be refused even to public sinners, especially in the hour of death. Hence in the (3rd) Council of Carthage (Can. xxxv) we read: "Reconciliation is not to be denied to stage-players or actors, or others of the sort, or to apostates, after their conversion to God."
+But if they be not open sinners, but occult, the Holy Communion should not be denied them if they ask for it. For since every
+Christian, from the fact that he is baptized, is admitted to the Lord's table, he may not be robbed of his right, except from some open cause. Hence on 1 Cor. 5:11, "If he who is called a brother among you," etc., Augustine's gloss remarks: "We cannot inhibit any person from Communion, except he has openly confessed, or has been named and convicted by some ecclesiastical or lay tribunal."
+Nevertheless a priest who has knowledge of the crime can privately warn the secret sinner, or warn all openly in public, from approaching the Lord's table, until they have repented of their sins and have been reconciled to the Church; because after repentance and reconciliation, Communion must not be refused even to public sinners, especially in the hour of death. Hence in the (3rd) Council of
+Carthage (Can. xxxv) we read: "Reconciliation is not to be denied to stage-players or actors, or others of the sort, or to apostates, after their conversion to God."
 
 Reply Obj. 1: Holy things are forbidden to be given to dogs, that is, to notorious sinners: whereas hidden deeds may not be published, but are to be left to the Divine judgment.
 
@@ -14477,7 +14945,8 @@ Reply Obj. 1: A person is hindered necessarily, only by mortal sin, from receivi
 
 Reply Obj. 2: Conjugal intercourse, if it be without sin, (for instance, if it be done for the sake of begetting offspring, or of paying the marriage debt), does not prevent the receiving of this sacrament for any other reason than do those movements in question which happen without sin, as stated above; namely, on account of the defilement to the body and distraction to the mind. On this account Jerome expresses himself in the following terms in his commentary on Matthew (Epist. xxviii, among St. Jerome's works): "If the loaves of Proposition might not be eaten by them who had known their wives carnally, how much less may this bread which has come down from heaven be defiled and touched by them who shortly before have been in conjugal embraces? It is not that we condemn marriages, but that at the time when we are going to eat the flesh of the Lamb, we ought not to indulge in carnal acts." But since this is to be understood in the sense of decency, and not of necessity, Gregory says that such a person "is to be left to his own judgment." "But if," as Gregory says (Regist. xi), "it be not desire of begetting offspring, but lust that prevails," then such a one should be forbidden to approach this sacrament.
 
-Reply Obj. 3: As Gregory says in his Letter quoted above to Augustine, Bishop of the English, in the Old Testament some persons were termed polluted figuratively, which the people of the New Law understand spiritually. Hence such bodily uncleannesses, if perpetual or of long standing, do not hinder the receiving of this saving sacrament, as they prevented approaching those figurative sacraments; but if they pass speedily, like the uncleanness of the aforesaid movements, then from a sense of fittingness they hinder the receiving of this sacrament during the day on which it happens. Hence it is written (Deut. 23:10): "If there be among you any man, that is defiled in a dream by night, he shall go forth out of the camp; and he shall not return before he be washed with water in the evening."
+Reply Obj. 3: As Gregory says in his Letter quoted above to
+Augustine, Bishop of the English, in the Old Testament some persons were termed polluted figuratively, which the people of the New Law understand spiritually. Hence such bodily uncleannesses, if perpetual or of long standing, do not hinder the receiving of this saving sacrament, as they prevented approaching those figurative sacraments; but if they pass speedily, like the uncleanness of the aforesaid movements, then from a sense of fittingness they hinder the receiving of this sacrament during the day on which it happens. Hence it is written (Deut. 23:10): "If there be among you any man, that is defiled in a dream by night, he shall go forth out of the camp; and he shall not return before he be washed with water in the evening."
 
 Reply Obj. 4: Although the stain of guilt be taken away by contrition and confession nevertheless the bodily defilement is not taken away, nor the mental distraction which follows therefrom.
 
@@ -14504,7 +14973,8 @@ _On the contrary,_ Augustine says (Resp. ad Januar., Ep. liv): "It has pleased t
 
 _I answer that,_ A thing may prevent the receiving of this sacrament in two ways: first of all in itself, like mortal sin, which is repugnant to what is signified by this sacrament, as stated above (A. 4): secondly, on account of the Church's prohibition; and thus a man is prevented from taking this sacrament after receiving food or drink, for three reasons. First, as Augustine says (Resp. ad Januar., Ep. liv), "out of respect for this sacrament," so that it may enter into a mouth not yet contaminated by any food or drink. Secondly, because of its signification, i.e. to give us to understand that Christ, Who is the reality of this sacrament, and His charity, ought to be first of all established in our hearts, according to Matt. 6:33: "Seek first the kingdom of God." Thirdly, on account of the danger of vomiting and intemperance, which sometimes arise from over-indulging in food, as the Apostle says (1 Cor. 11:21): "One, indeed, is hungry, and another is drunk."
 
-Nevertheless the sick are exempted from this general rule, for they should be given Communion at once, even after food, should there be any doubt as to their danger, lest they die without Communion, because necessity has no law. Hence it is said in the Canon de Consecratione: "Let the priest at once take Communion to the sick person, lest he die without Communion."
+Nevertheless the sick are exempted from this general rule, for they should be given Communion at once, even after food, should there be any doubt as to their danger, lest they die without Communion, because necessity has no law. Hence it is said in the Canon de
+Consecratione: "Let the priest at once take Communion to the sick person, lest he die without Communion."
 
 Reply Obj. 1: As Augustine says in the same book, "the fact that our Lord gave this sacrament after taking food is no reason why the brethren should assemble after dinner or supper in order to partake of it, or receive it at meal-time, as did those whom the Apostle reproves and corrects. For our Saviour, in order the more strongly to commend the depth of this mystery, wished to fix it closely in the hearts and memories of the disciples; and on that account He gave no command for it to be received in that order, leaving this to the apostles, to whom He was about to entrust the government of the churches."
 
@@ -14542,7 +15012,9 @@ Either, then, they never had the use of reason, and have remained so from birth;
 
 Reply Obj. 1: Those lacking the use of reason can have devotion towards the sacrament; actual devotion in some cases, and past in others.
 
-Reply Obj. 2: Dionysius is speaking there of energumens who are not yet baptized, in whom the devil's power is not yet extinct, since it thrives in them through the presence of original sin. But as to baptized persons who are vexed in body by unclean spirits, the same reason holds good of them as of others who are demented. Hence Cassian says (Collat. vii): "We do not remember the most Holy Communion to have ever been denied by our elders to them who are vexed by unclean spirits."
+Reply Obj. 2: Dionysius is speaking there of energumens who are not yet baptized, in whom the devil's power is not yet extinct, since it thrives in them through the presence of original sin. But as to baptized persons who are vexed in body by unclean spirits, the same reason holds good of them as of others who are demented. Hence
+Cassian says (Collat. vii): "We do not remember the most Holy
+Communion to have ever been denied by our elders to them who are vexed by unclean spirits."
 
 Reply Obj. 3: The same reason holds good of newly born children as of the insane who never have had the use of reason: consequently, the sacred mysteries are not to be given to them. Although certain Greeks do the contrary, because Dionysius says (Eccl. Hier. ii) that Holy Communion is to be given to them who are baptized; not understanding that Dionysius is speaking there of the Baptism of adults. Nor do they suffer any loss of life from the fact of our Lord saying (John 6:54), "Except you eat the flesh of the Son of Man, and drink His blood, you shall not have life in you"; because, as Augustine writes to Boniface (Pseudo-Beda, Comment. in 1 Cor. 10:17), "then every one of the faithful becomes a partaker," i.e. spiritually, "of the body and blood of the Lord, when he is made a member of Christ's body in Baptism." But when children once begin to have some use of reason so as to be able to conceive some devotion for the sacrament, then it can be given to them. _______________________
 
@@ -14577,7 +15049,8 @@ Reply Obj. 3: Reverence for this sacrament consists in fear associated with love
 II-II, Q. 19, AA. 9, 11, 12); because the desire of receiving arises from love, while the humility of reverence springs from fear.
 Consequently, each of these belongs to the reverence due to this sacrament; both as to receiving it daily, and as to refraining from it sometimes. Hence Augustine says (Ep. liv): "If one says that the Eucharist should not be received daily, while another maintains the contrary, let each one do as according to his devotion he thinketh right; for Zaccheus and the Centurion did not contradict one another while the one received the Lord with joy, whereas the other said: 'Lord I am not worthy that Thou shouldst enter under my roof'; since both honored our Saviour, though not in the same way." But love and hope, whereunto the Scriptures constantly urge us, are preferable to fear. Hence, too, when Peter had said, "Depart from me, for I am a sinful man, O Lord," Jesus answered: "Fear not."
 
-Reply Obj. 4: Because our Lord said (Luke 11:3), "Give us this day our daily bread," we are not on that account to communicate several times daily, for, by one daily communion the unity of Christ's Passion is set forth.
+Reply Obj. 4: Because our Lord said (Luke 11:3), "Give us this day our daily bread," we are not on that account to communicate several times daily, for, by one daily communion the unity of Christ's
+Passion is set forth.
 
 Reply Obj. 5: Various statutes have emanated according to the various ages of the Church. In the primitive Church, when the devotion of the Christian faith was more flourishing, it was enacted that the faithful should communicate daily: hence Pope Anaclete says (Ep. i):
 "When the consecration is finished, let all communicate who do not wish to cut themselves off from the Church; for so the apostles have ordained, and the holy Roman Church holds." Later on, when the fervor of faith relaxed, Pope Fabian (Third Council of Tours, Canon 1) gave permission "that all should communicate, if not more frequently, at least three times in the year, namely, at Easter, Pentecost, and Christmas." Pope Soter likewise (Second Council of Chalon, Canon xlvii) declares that Communion should be received "on Holy Thursday," as is set forth in the Decretals (De Consecratione, dist. 2). Later on, when "iniquity abounded and charity grew cold" (Matt. 24:12), Pope Innocent III commanded that the faithful should communicate "at least once a year," namely, "at Easter." However, in De Eccles.
@@ -14587,7 +15060,8 @@ ELEVENTH ARTICLE [III, Q. 80, Art. 11]
 
 Whether It Is Lawful to Abstain Altogether from Communion?
 
-Objection 1: It seems to be lawful to abstain altogether from Communion. Because the Centurion is praised for saying (Matt. 8:8):
+Objection 1: It seems to be lawful to abstain altogether from
+Communion. Because the Centurion is praised for saying (Matt. 8:8):
 "Lord, I am not worthy that Thou shouldst enter under my roof"; and he who deems that he ought to refrain entirely from Communion can be compared to the Centurion, as stated above (A. 10, ad 3). Therefore, since we do not read of Christ entering his house, it seems to be lawful for any individual to abstain from Communion his whole life long.
 
 Obj. 2: Further, it is lawful for anyone to refrain from what is not of necessity for salvation. But this sacrament is not of necessity for salvation, as was stated above (Q. 73, A. 3). Therefore it is permissible to abstain from Communion altogether.
@@ -14602,7 +15076,9 @@ Now a desire would be vain except it were fulfilled when opportunity presented i
 
 Reply Obj. 1: As Gregory says: "He is truly humble, who is not obstinate in rejecting what is commanded for his good." Consequently, humility is not praiseworthy if anyone abstains altogether from Communion against the precept of Christ and the Church. Again the Centurion was not commanded to receive Christ into his house.
 
-Reply Obj. 2: This sacrament is said not to be as necessary as Baptism, with regard to children, who can be saved without the Eucharist, but not without the sacrament of Baptism: both, however, are of necessity with regard to adults.
+Reply Obj. 2: This sacrament is said not to be as necessary as
+Baptism, with regard to children, who can be saved without the
+Eucharist, but not without the sacrament of Baptism: both, however, are of necessity with regard to adults.
 
 Reply Obj. 3: Sinners suffer great loss in being kept back from receiving this sacrament, so that they are not better off on that account; and although while continuing in their sins they are not on that account excused from transgressing the precept, nevertheless, as Pope Innocent III says, penitents, "who refrain on the advice of their priest," are excused. _______________________
 
@@ -14656,7 +15132,8 @@ Obj. 3: Further, the receiving of this sacrament is twofold, namely, spiritual a
 
 _On the contrary,_ Jerome says (Ad Hedib., Ep. xxx), "The Lord Jesus Christ, Himself the guest and banquet, is both the partaker and what is eaten."
 
-_I answer that,_ Some have said that Christ during the supper gave His body and blood to His disciples, but did not partake of it Himself. But this seems improbable. Because Christ Himself was the first to fulfill what He required others to observe: hence He willed first to be baptized when imposing Baptism upon others: as we read in Acts 1:1: "Jesus began to do and to teach." Hence He first of all took His own body and blood, and afterwards gave it to be taken by the disciples. And hence the gloss upon Ruth 3:7, "When he had eaten and drunk, says: Christ ate and drank at the supper, when He gave to the disciples the sacrament of His body and blood. Hence, 'because the children partook [*Vulg.: 'are partakers' (Heb. 2:14)] of His flesh and blood, He also hath been partaker in the same.'"
+_I answer that,_ Some have said that Christ during the supper gave His body and blood to His disciples, but did not partake of it
+Himself. But this seems improbable. Because Christ Himself was the first to fulfill what He required others to observe: hence He willed first to be baptized when imposing Baptism upon others: as we read in Acts 1:1: "Jesus began to do and to teach." Hence He first of all took His own body and blood, and afterwards gave it to be taken by the disciples. And hence the gloss upon Ruth 3:7, "When he had eaten and drunk, says: Christ ate and drank at the supper, when He gave to the disciples the sacrament of His body and blood. Hence, 'because the children partook [*Vulg.: 'are partakers' (Heb. 2:14)] of His flesh and blood, He also hath been partaker in the same.'"
 
 Reply Obj. 1: We read in the Gospels how Christ "took the bread . . . and the chalice"; but it is not to be understood that He took them merely into His hands, as some say, but that He took them in the same way as He gave them to others to take. Hence when He said to the disciples, "Take ye and eat," and again, "Take ye and drink," it is to be understood that He Himself, in taking it, both ate and drank.
 Hence some have composed this rhyme:
@@ -14724,11 +15201,13 @@ Reply Obj. 1: Christ is said not to have given His mortal and passible body at t
 
 Reply Obj. 2: This argument would hold, if Christ's body, as it was passible, were also present in a passible manner in this sacrament.
 
-Reply Obj. 3: As stated above (Q. 76, A. 4), the accidents of Christ's body are in this sacrament by real concomitance, but not by the power of the sacrament, whereby the substance of Christ's body comes to be there. And therefore the power of the sacramental words extends to this, that the body, i.e. Christ's, is under this sacrament, whatever accidents really exist in it. _______________________
+Reply Obj. 3: As stated above (Q. 76, A. 4), the accidents of
+Christ's body are in this sacrament by real concomitance, but not by the power of the sacrament, whereby the substance of Christ's body comes to be there. And therefore the power of the sacramental words extends to this, that the body, i.e. Christ's, is under this sacrament, whatever accidents really exist in it. _______________________
 
 FOURTH ARTICLE [III, Q. 81, Art. 4]
 
-Whether, If This Sacrament Had Been Reserved in a Pyx, or Consecrated at the Moment of Christ's Death by One of the Apostles, Christ Himself Would Have Died There?
+Whether, If This Sacrament Had Been Reserved in a Pyx, or Consecrated at the Moment of Christ's Death by One of the Apostles, Christ
+Himself Would Have Died There?
 
 Objection 1: It seems that if this sacrament had been reserved in a pyx at the moment of Christ's death, or had then been consecrated by one of the apostles, that Christ would not have died there. For Christ's death happened through His Passion. But even then He was in this sacrament in an impassible manner. Therefore, He could not die in this sacrament.
 
@@ -14741,7 +15220,8 @@ _On the contrary,_ The same Christ Who was upon the cross would have been in thi
 
 _I answer that,_ Christ's body is substantially the same in this sacrament, as in its proper species, but not after the same fashion; because in its proper species it comes in contact with surrounding bodies by its own dimensions: but it does not do so as it is in this sacrament, as stated above (A. 3). And therefore, all that belongs to Christ, as He is in Himself, can be attributed to Him both in His proper species, and as He exists in the sacrament; such as to live, to die, to grieve, to be animate or inanimate, and the like; while all that belongs to Him in relation to outward bodies, can be attributed to Him as He exists in His proper species, but not as He is in this sacrament; such as to be mocked, to be spat upon, to be crucified, to be scourged, and the rest. Hence some have composed this verse:
 
-"Our Lord can grieve beneath the sacramental veils But cannot feel the piercing of the thorns and nails."
+"Our Lord can grieve beneath the sacramental veils
+But cannot feel the piercing of the thorns and nails."
 
 Reply Obj. 1: As was stated above, suffering belongs to a body that suffers in respect of some extrinsic body. And therefore Christ, as in this sacrament, cannot suffer; yet He can die.
 
@@ -14752,7 +15232,8 @@ And therefore, if this sacrament had been consecrated then, or reserved, when Hi
 
 QUESTION 82
 
-OF THE MINISTER OF THIS SACRAMENT (In Ten Articles)
+OF THE MINISTER OF THIS SACRAMENT
+(In Ten Articles)
 
 We now proceed to consider the minister of this sacrament: under which head there are ten points for our inquiry:
 
@@ -14784,9 +15265,11 @@ Whether the Consecration of This Sacrament Belongs to a Priest Alone?
 
 Objection 1: It seems that the consecration of this sacrament does not belong exclusively to a priest. Because it was said above (Q. 78, A. 4) that this sacrament is consecrated in virtue of the words, which are the form of this sacrament. But those words are not changed, whether spoken by a priest or by anyone else. Therefore, it seems that not only a priest, but anyone else, can consecrate this sacrament.
 
-Obj. 2: Further, the priest performs this sacrament in the person of Christ. But a devout layman is united with Christ through charity.
+Obj. 2: Further, the priest performs this sacrament in the person of
+Christ. But a devout layman is united with Christ through charity.
 Therefore, it seems that even a layman can perform this sacrament.
-Hence Chrysostom (Opus imperfectum in Matth., Hom. xliii) says that "every holy man is a priest."
+Hence Chrysostom (Opus imperfectum in Matth., Hom. xliii) says that
+"every holy man is a priest."
 
 Obj. 3: Further, as Baptism is ordained for the salvation of mankind, so also is this sacrament, as is clear from what was said above (Q. 74, A. 1; Q. 79, A. 2). But a layman can also baptize, as was stated above (Q. 67, A. 3). Consequently, the consecration of this sacrament is not proper to a priest.
 
@@ -14831,7 +15314,8 @@ THIRD ARTICLE [III, Q. 82, Art. 3]
 
 Whether Dispensing of This Sacrament Belongs to a Priest Alone?
 
-Objection 1: It seems that the dispensing of this sacrament does not belong to a priest alone. For Christ's blood belongs to this sacrament no less than His body. But Christ's blood is dispensed by deacons: hence the blessed Lawrence said to the blessed Sixtus (Office of St. Lawrence, Resp. at Matins): "Try whether you have chosen a fit minister, to whom you have entrusted the dispensing of the Lord's blood." Therefore, with equal reason the dispensing of Christ's body does not belong to priests only.
+Objection 1: It seems that the dispensing of this sacrament does not belong to a priest alone. For Christ's blood belongs to this sacrament no less than His body. But Christ's blood is dispensed by deacons: hence the blessed Lawrence said to the blessed Sixtus
+(Office of St. Lawrence, Resp. at Matins): "Try whether you have chosen a fit minister, to whom you have entrusted the dispensing of the Lord's blood." Therefore, with equal reason the dispensing of Christ's body does not belong to priests only.
 
 Obj. 2: Further, priests are the appointed ministers of the sacraments. But this sacrament is completed in the consecration of the matter, and not in the use, to which the dispensing belongs.
 Therefore it seems that it does not belong to a priest to dispense the Lord's body.
@@ -14869,7 +15353,8 @@ Reply Obj. 1: The consecration of chrism or of anything else is not a sacrifice,
 
 Reply Obj. 2: The sacrament of Baptism is accomplished in the use of the matter, and consequently no one can baptize himself, because the same person cannot be active and passive in a sacrament. Hence neither in this sacrament does the priest consecrate himself, but he consecrates the bread and wine, in which consecration the sacrament is completed. But the use thereof follows the sacrament, and therefore there is no parallel.
 
-Reply Obj. 3: If Christ's body appears miraculously upon the altar under the guise of flesh, or the blood under the guise of blood, it is not to be received. For Jerome says upon Leviticus (cf. De Consecr., dist. 2): "It is lawful to eat of this sacrifice which is wonderfully performed in memory of Christ: but it is not lawful for anyone to eat of that one which Christ offered on the altar of the cross." Nor does the priest transgress on that account, because miraculous events are not subject to human laws. Nevertheless the priest would be well advised to consecrate again and receive the Lord's body and blood. _______________________
+Reply Obj. 3: If Christ's body appears miraculously upon the altar under the guise of flesh, or the blood under the guise of blood, it is not to be received. For Jerome says upon Leviticus (cf. De
+Consecr., dist. 2): "It is lawful to eat of this sacrifice which is wonderfully performed in memory of Christ: but it is not lawful for anyone to eat of that one which Christ offered on the altar of the cross." Nor does the priest transgress on that account, because miraculous events are not subject to human laws. Nevertheless the priest would be well advised to consecrate again and receive the Lord's body and blood. _______________________
 
 FIFTH ARTICLE [III, Q. 82, Art. 5]
 
@@ -14885,7 +15370,8 @@ _On the contrary,_ Augustine (Paschasius) says (De Corp. Dom. xii):
 "Within the Catholic Church, in the mystery of the Lord's body and blood, nothing greater is done by a good priest, nothing less by an evil priest, because it is not by the merits of the consecrator that the sacrament is accomplished, but by the Creator's word, and by the power of the Holy Spirit."
 
 _I answer that,_ As was said above (AA. 1, 3), the priest consecrates this sacrament not by his own power, but as the minister of Christ, in Whose person he consecrates this sacrament. But from the fact of being wicked he does not cease to be Christ's minister; because our Lord has good and wicked ministers or servants. Hence (Matt. 24:45) our Lord says: "Who, thinkest thou, is a faithful and wise servant?" and afterwards He adds: "But if that evil servant shall say in his heart," etc. And the Apostle (1 Cor. 4:1) says: "Let a man so account of us as of the ministers of Christ"; and afterwards he adds: "I am not conscious to myself of anything; yet am I not hereby justified."
-He was therefore certain that he was Christ's minister; yet he was not certain that he was a just man. Consequently, a man can be Christ's minister even though he be not one of the just. And this belongs to Christ's excellence, Whom, as the true God, things both good and evil serve, since they are ordained by His providence for His glory. Hence it is evident that priests, even though they be not godly, but sinners, can consecrate the Eucharist.
+He was therefore certain that he was Christ's minister; yet he was not certain that he was a just man. Consequently, a man can be
+Christ's minister even though he be not one of the just. And this belongs to Christ's excellence, Whom, as the true God, things both good and evil serve, since they are ordained by His providence for His glory. Hence it is evident that priests, even though they be not godly, but sinners, can consecrate the Eucharist.
 
 Reply Obj. 1: In those words Jerome is condemning the error of priests who believed they could consecrate the Eucharist worthily, from the mere fact of being priests, even though they were sinners; and Jerome condemns this from the fact that persons defiled are forbidden to approach the altar; but this does not prevent the sacrifice, which they offer, from being a true sacrifice, if they do approach.
 
@@ -14897,7 +15383,8 @@ SIXTH ARTICLE [III, Q. 82, Art. 6]
 
 Whether the Mass of a Sinful Priest Is of Less Worth Than the Mass of a Good Priest?
 
-Objection 1: It seems that the mass of a sinful priest is not of less worth than that of a good priest. For Pope Gregory says in the Register: "Alas, into what a great snare they fall who believe that the Divine and hidden mysteries can be sanctified more by some than by others; since it is the one and the same Holy Ghost Who hallows those mysteries in a hidden and invisible manner." But these hidden mysteries are celebrated in the mass. Therefore the mass of a sinful priest is not of less value than the mass of a good priest.
+Objection 1: It seems that the mass of a sinful priest is not of less worth than that of a good priest. For Pope Gregory says in the
+Register: "Alas, into what a great snare they fall who believe that the Divine and hidden mysteries can be sanctified more by some than by others; since it is the one and the same Holy Ghost Who hallows those mysteries in a hidden and invisible manner." But these hidden mysteries are celebrated in the mass. Therefore the mass of a sinful priest is not of less value than the mass of a good priest.
 
 Obj. 2: Further, as Baptism is conferred by a minister through the power of Christ Who baptizes, so likewise this sacrament is consecrated in the person of Christ. But Baptism is no better when conferred by a better priest, as was said above (Q. 64, A. 1, ad 2).
 Therefore neither is a mass the better, which is celebrated by a better priest.
@@ -14919,13 +15406,16 @@ Reply Obj. 3: By reason of the power of the Holy Ghost, Who communicates to each
 
 SEVENTH ARTICLE [III, Q. 82, Art. 7]
 
-Whether Heretics, Schismatics, and Excommunicated Persons Can Consecrate?
+Whether Heretics, Schismatics, and Excommunicated Persons Can
+Consecrate?
 
 Objection 1: It seems that heretics, schismatics, and excommunicated persons are not able to consecrate the Eucharist. For Augustine says (Liber sentent. Prosperi xv) that "there is no such thing as a true sacrifice outside the Catholic Church": and Pope Leo I says (Ep. lxxx; cf. Decretal i, q. 1): Elsewhere "(i.e. than in the Church which is Christ's body) there is neither valid priesthood nor true sacrifice." But heretics, schismatics, and excommunicated persons are severed from the Church. Therefore they are unable to offer a true sacrifice.
 
-Obj. 2: Further (Decretal, caus. i, q. 1), Innocent I is quoted as saying: "Because we receive the laity of the Arians and other pestilential persons, if they seem to repent, it does not follow that their clergy have the dignity of the priesthood or of any other ministerial office, for we allow them to confer nothing save Baptism." But none can consecrate the Eucharist, unless he have the dignity of the priesthood. Therefore heretics and the like cannot consecrate the Eucharist.
+Obj. 2: Further (Decretal, caus. i, q. 1), Innocent I is quoted as saying: "Because we receive the laity of the Arians and other pestilential persons, if they seem to repent, it does not follow that their clergy have the dignity of the priesthood or of any other ministerial office, for we allow them to confer nothing save
+Baptism." But none can consecrate the Eucharist, unless he have the dignity of the priesthood. Therefore heretics and the like cannot consecrate the Eucharist.
 
-Obj. 3: Further, it does not seem feasible for one outside the Church to act on behalf of the Church. But when the priest consecrates the Eucharist, he does so in the person of the entire Church, as is evident from the fact of his putting up all prayers in the person of the Church. Therefore, it seems that those who are outside the Church, such as those who are heretics, schismatics, and excommunicate, are not able to consecrate the Eucharist.
+Obj. 3: Further, it does not seem feasible for one outside the Church to act on behalf of the Church. But when the priest consecrates the Eucharist, he does so in the person of the entire Church, as is evident from the fact of his putting up all prayers in the person of the Church. Therefore, it seems that those who are outside the
+Church, such as those who are heretics, schismatics, and excommunicate, are not able to consecrate the Eucharist.
 
 _On the contrary,_ Augustine says (Contra Parmen. ii): "Just as Baptism remains in them," i.e. in heretics, schismatics, and those who are excommunicate, "so do their orders remain intact." Now, by the power of his ordination, a priest can consecrate the Eucharist.
 Therefore, it seems that heretics, schismatics, and those who are excommunicate, can consecrate the Eucharist, since their orders remain entire.
@@ -14950,7 +15440,8 @@ Obj. 2: Further, he who gives can take away. But the bishop in ordaining gives t
 
 Obj. 3: Further, the priest, by degradation, loses either the power of consecrating, or the use of such power. But he does not lose merely the use, for thus the degraded one would lose no more than one excommunicated, who also lacks the use. Therefore it seems that he loses the power to consecrate, and in consequence that he cannot perform this sacrament.
 
-_On the contrary,_ Augustine (Contra Parmen. ii) proves that "apostates" from the faith "are not deprived of their Baptism," from the fact that "it is not restored to them when they return repentant; and therefore it is deemed that it cannot be lost." But in like fashion, if the degraded man be restored, he has not to be ordained over again. Consequently, he has not lost the power of consecrating, and so the degraded priest can perform this sacrament.
+_On the contrary,_ Augustine (Contra Parmen. ii) proves that
+"apostates" from the faith "are not deprived of their Baptism," from the fact that "it is not restored to them when they return repentant; and therefore it is deemed that it cannot be lost." But in like fashion, if the degraded man be restored, he has not to be ordained over again. Consequently, he has not lost the power of consecrating, and so the degraded priest can perform this sacrament.
 
 _I answer that,_ The power of consecrating the Eucharist belongs to the character of the priestly order. But every character is indelible, because it is given with a kind of consecration, as was said above (Q. 63, A. 5), just as the consecrations of all other things are perpetual, and cannot be lost or repeated. Hence it is clear that the power of consecrating is not lost by degradation. For, again, Augustine says (Contra Parmen. ii): "Both are sacraments," namely Baptism and order, "and both are given to a man with a kind of consecration; the former, when he is baptized; the latter when he is ordained; and therefore it is not lawful for Catholics to repeat either of them." And thus it is evident that the degraded priest can perform this sacrament.
 
@@ -14963,7 +15454,8 @@ Reply Obj. 3: Excommunication is medicinal. And therefore the ministry of the pr
 
 NINTH ARTICLE [III, Q. 82, Art. 9]
 
-Whether It Is Permissible to Receive Communion from Heretical, Excommunicate, or Sinful Priests, and to Hear Mass Said by Them?
+Whether It Is Permissible to Receive Communion from Heretical,
+Excommunicate, or Sinful Priests, and to Hear Mass Said by Them?
 
 Objection 1: It seems that one may lawfully receive Communion from heretical, excommunicate, or even sinful priests, and to hear mass said by them. Because, as Augustine says (Contra Petilian. iii), "we should not avoid God's sacraments, whether they be given by a good man or by a wicked one." But priests, even if they be sinful, or heretics, or excommunicate, perform a valid sacrament. Therefore it seems that one ought not to refrain from receiving Communion at their hands, or from hearing their mass.
 
@@ -14992,7 +15484,8 @@ However, this is to be understood of one who is notorious, either from being con
 
 TENTH ARTICLE [III, Q. 82, Art. 10]
 
-Whether It Is Lawful for a Priest to Refrain Entirely from Consecrating the Eucharist?
+Whether It Is Lawful for a Priest to Refrain Entirely from
+Consecrating the Eucharist?
 
 Objection 1: It seems to be lawful for a priest to refrain entirely from consecrating the Eucharist. Because, as it is the priest's office to consecrate the Eucharist, so it is likewise to baptize and administer the other sacraments. But the priest is not bound to act as a minister of the other sacraments, unless he has undertaken the care of souls. Therefore, it seems that likewise he is not bound to consecrate the Eucharist except he be charged with the care of souls.
 
@@ -15015,7 +15508,8 @@ Reply Obj. 3: Weakness or sickness contracted by a priest after his ordination d
 
 QUESTION 83
 
-OF THE RITE OF THIS SACRAMENT (In Six Articles)
+OF THE RITE OF THIS SACRAMENT
+(In Six Articles)
 
 We have now to consider the Rite of this sacrament, under which head there are six points of inquiry:
 
@@ -15077,7 +15571,8 @@ But since our Lord's Passion was celebrated from the third to the ninth hour, th
 
 Reply Obj. 1: Christ's Passion is recalled in this sacrament, inasmuch as its effect flows out to the faithful; but at Passion-tide Christ's Passion is recalled inasmuch as it was wrought in Him Who is our Head. This took place but once; whereas the faithful receive daily the fruits of His Passion: consequently, the former is commemorated but once in the year, whereas the latter takes place every day, both that we may partake of its fruit and in order that we may have a perpetual memorial.
 
-Reply Obj. 2: The figure ceases on the advent of the reality. But this sacrament is a figure and a representation of our Lord's Passion, as stated above. And therefore on the day on which our Lord's Passion is recalled as it was really accomplished, this sacrament is not consecrated. Nevertheless, lest the Church be deprived on that day of the fruit of the Passion offered to us by this sacrament, the body of Christ consecrated the day before is reserved to be consumed on that day; but the blood is not reserved, on account of danger, and because the blood is more specially the image of our Lord's Passion, as stated above (Q. 78, A. 3, ad 2). Nor is it true, as some affirm, that the wine is changed into blood when the particle of Christ's body is dropped into it. Because this cannot be done otherwise than by consecration under the due form of words.
+Reply Obj. 2: The figure ceases on the advent of the reality. But this sacrament is a figure and a representation of our Lord's
+Passion, as stated above. And therefore on the day on which our Lord's Passion is recalled as it was really accomplished, this sacrament is not consecrated. Nevertheless, lest the Church be deprived on that day of the fruit of the Passion offered to us by this sacrament, the body of Christ consecrated the day before is reserved to be consumed on that day; but the blood is not reserved, on account of danger, and because the blood is more specially the image of our Lord's Passion, as stated above (Q. 78, A. 3, ad 2). Nor is it true, as some affirm, that the wine is changed into blood when the particle of Christ's body is dropped into it. Because this cannot be done otherwise than by consecration under the due form of words.
 
 On Christmas Day, however, several masses are said on account of Christ's threefold nativity. Of these the first is His eternal birth, which is hidden in our regard, and therefore one mass is sung in the night, in the "Introit" of which we say: "The Lord said unto Me: Thou art My Son, this day have I begotten Thee." The second is His nativity in time, and the spiritual birth, whereby Christ rises "as the day-star in our [Vulg.: 'your'] hearts" (2 Pet. 1:19), and on this account the mass is sung at dawn, and in the "Introit" we say:
 "The light will shine on us today." The third is Christ's temporal and bodily birth, according as He went forth from the virginal womb, becoming visible to us through being clothed with flesh: and on that account the third mass is sung in broad daylight, in the "Introit" of which we say: "A child is born to us." Nevertheless, on the other hand, it can be said that His eternal generation, of itself, is in the full light, and on this account in the gospel of the third mass mention is made of His eternal birth. But regarding His birth in the body, He was literally born during the night, as a sign that He came to the darknesses of our infirmity; hence also in the midnight mass we say the gospel of Christ's nativity in the flesh.
@@ -15128,7 +15623,8 @@ _I answer that,_ There are two things to be considered regarding the equipment o
 Hence we consecrate those things which we make use of in this sacrament; both that we may show our reverence for the sacrament, and in order to represent the holiness which is the effect of the Passion of Christ, according to Heb. 13:12: "Jesus, that He might sanctify the people by His own blood," etc.
 
 Reply Obj. 1: This sacrament ought as a rule to be celebrated in a house, whereby the Church is signified, according to 1 Tim. 3:15:
-"That thou mayest know how thou oughtest to behave thyself in the house of God, which is the Church of the living God." Because "outside the Church there is no place for the true sacrifice," as Augustine says (Liber Sentent. Prosp. xv). And because the Church was not to be confined within the territories of the Jewish people, but was to be established throughout the whole world, therefore Christ's Passion was not celebrated within the city of the Jews, but in the open country, that so the whole world might serve as a house for Christ's Passion. Nevertheless, as is said in De Consecr., dist. 1, "if a church be not to hand, we permit travelers to celebrate mass in the open air, or in a tent, if there be a consecrated altar-table to hand, and the other requisites belonging to the sacred function."
+"That thou mayest know how thou oughtest to behave thyself in the house of God, which is the Church of the living God." Because
+"outside the Church there is no place for the true sacrifice," as Augustine says (Liber Sentent. Prosp. xv). And because the Church was not to be confined within the territories of the Jewish people, but was to be established throughout the whole world, therefore Christ's Passion was not celebrated within the city of the Jews, but in the open country, that so the whole world might serve as a house for Christ's Passion. Nevertheless, as is said in De Consecr., dist. 1, "if a church be not to hand, we permit travelers to celebrate mass in the open air, or in a tent, if there be a consecrated altar-table to hand, and the other requisites belonging to the sacred function."
 
 Reply Obj. 2: The house in which this sacrament is celebrated denotes the Church, and is termed a church; and so it is fittingly consecrated, both to represent the holiness which the Church acquired from the Passion, as well as to denote the holiness required of them who have to receive this sacrament. By the altar Christ Himself is signified, of Whom the Apostle says (Heb. 13:15): "Through Him we offer a sacrifice of praise to God." Hence the consecration of the altar signifies Christ's holiness, of which it was said (Luke 1:35):
 "The Holy one born of thee shall be called the Son of God." Hence we read in De Consecr., dist. 1: "It has seemed pleasing for the altars to be consecrated not merely with the anointing of chrism, but likewise with the priestly blessing."
@@ -15139,7 +15635,8 @@ Yet sometimes an altar is consecrated apart from the church, with the relics of 
 Reply Obj. 3: The church, altar, and other like inanimate things are consecrated, not because they are capable of receiving grace, but because they acquire special spiritual virtue from the consecration, whereby they are rendered fit for the Divine worship, so that man derives devotion therefrom, making him more fitted for Divine functions, unless this be hindered by want of reverence. Hence it is written (2 Macc. 3:38): "There is undoubtedly in that place a certain power of God; for He that hath His dwelling in the heavens is the visitor, and the protector of that place."
 
 Hence it is that such places are cleansed and exorcised before being consecrated, that the enemy's power may be driven forth. And for the same reason churches defiled by shedding of blood or seed are reconciled: because some machination of the enemy is apparent on account of the sin committed there. And for this reason we read in the same distinction: "Wherever you find churches of the Arians, consecrate them as Catholic churches without delay by means of devout prayers and rites." Hence, too, it is that some say with probability, that by entering a consecrated church one obtains forgiveness of venial sins, just as one does by the sprinkling of holy water; alleging the words of Ps. 84:2, 3: "Lord, Thou hast blessed Thy land . . . Thou hast forgiven the iniquity of Thy people." And therefore, in consequence of the virtue acquired by a church's consecration, the consecration is never repeated. Accordingly we find in the same distinction the following words quoted from the Council of Nicaea:
-"Churches which have once been consecrated, must not be consecrated again, except they be devastated by fire, or defiled by shedding of blood or of anyone's seed; because, just as a child once baptized in the name of the Father, and of the Son, and of the Holy Ghost, ought not to be baptized again, so neither ought a place, once dedicated to God, to be consecrated again, except owing to the causes mentioned above; provided that the consecrators held faith in the Holy Trinity": in fact, those outside the Church cannot consecrate. But, as we read in the same distinction: "Churches or altars of doubtful consecration are to be consecrated anew."
+"Churches which have once been consecrated, must not be consecrated again, except they be devastated by fire, or defiled by shedding of blood or of anyone's seed; because, just as a child once baptized in the name of the Father, and of the Son, and of the Holy Ghost, ought not to be baptized again, so neither ought a place, once dedicated to God, to be consecrated again, except owing to the causes mentioned above; provided that the consecrators held faith in the Holy
+Trinity": in fact, those outside the Church cannot consecrate. But, as we read in the same distinction: "Churches or altars of doubtful consecration are to be consecrated anew."
 
 And since they acquire special spiritual virtue from their consecration, we find it laid down in the same distinction that "the beams of a dedicated church ought not to be used for any other purpose, except it be for some other church, or else they are to be burned, or put to the use of brethren in some monastery: but on no account are they to be discarded for works of the laity." We read there, too, that "the altar covering, chair, candlesticks, and veil, are to be burned when warn out; and their ashes are to be placed in the baptistery, or in the walls, or else cast into the trenches beneath the flag-stones, so as not to be defiled by the feet of those that enter."
 
@@ -15152,7 +15649,8 @@ Consequently, out of reverence for the sacrament, it was enacted that the chalic
 
 Reply Obj. 7: Where it could be done without danger, the Church gave order for that thing to be used which more expressively represents Christ's Passion. But there was not so much danger regarding the body which is placed on the corporal, as there is with the blood contained in the chalice. And consequently, although the chalice is not made of stone, yet the corporal is made of linen, since Christ's body was wrapped therein. Hence we read in an Epistle of Pope Silvester, quoted in the same distinction: "By a unanimous decree we command that no one shall presume to celebrate the sacrifice of the altar upon a cloth of silk, or dyed material, but upon linen consecrated by the bishop; as Christ's body was buried in a clean linen winding-sheet." Moreover, linen material is becoming, owing to its cleanness, to denote purity of conscience, and, owing to the manifold labor with which it is prepared, to denote Christ's Passion.
 
-Reply Obj. 8: The dispensing of the sacraments belongs to the Church's ministers; but their consecration is from God Himself.
+Reply Obj. 8: The dispensing of the sacraments belongs to the
+Church's ministers; but their consecration is from God Himself.
 Consequently, the Church's ministers can make no ordinances regarding the form of the consecration, and the manner of celebrating. And therefore, if the priest pronounces the words of consecration over the proper matter with the intention of consecrating, then, without every one of the things mentioned above--namely, without house, and altar, consecrated chalice and corporal, and the other things instituted by the Church--he consecrates Christ's body in very truth; yet he is guilty of grave sin, in not following the rite of the Church. _______________________
 
 FOURTH ARTICLE [III, Q. 83, Art. 4]
@@ -15183,7 +15681,8 @@ _On the contrary,_ We find it stated in _De Consecr.,_ dist. 1, that "James, the
 
 _I answer that,_ Since the whole mystery of our salvation is comprised in this sacrament, therefore is it performed with greater solemnity than the other sacraments. And since it is written (Eccles. 4:17): "Keep thy foot when thou goest into the house of God"; and (Ecclus. 18:23): "Before prayer prepare thy soul," therefore the celebration of this mystery is preceded by a certain preparation in order that we may perform worthily that which follows after. The first part of this preparation is Divine praise, and consists in the "Introit": according to Ps. 49:23: "The sacrifice of praise shall glorify me; and there is the way by which I will show him the salvation of God": and this is taken for the most part from the Psalms, or, at least, is sung with a Psalm, because, as Dionysius says (Eccl. Hier. iii): "The Psalms comprise by way of praise whatever is contained in Sacred Scripture."
 
-The second part contains a reference to our present misery, by reason of which we pray for mercy, saying: "Lord, have mercy on us," thrice for the Person of the Father, and "Christ, have mercy on us," thrice for the Person of the Son, and "Lord, have mercy on us," thrice for the Person of the Holy Ghost; against the threefold misery of ignorance, sin, and punishment; or else to express the "circuminsession" of all the Divine Persons.
+The second part contains a reference to our present misery, by reason of which we pray for mercy, saying: "Lord, have mercy on us," thrice for the Person of the Father, and "Christ, have mercy on us," thrice for the Person of the Son, and "Lord, have mercy on us," thrice for the Person of the Holy Ghost; against the threefold misery of ignorance, sin, and punishment; or else to express the
+"circuminsession" of all the Divine Persons.
 
 The third part commemorates the heavenly glory, to the possession of which, after this life of misery, we are tending, in the words, "Glory be to God on high," which are sung on festival days, on which the heavenly glory is commemorated, but are omitted in those sorrowful offices which commemorate our unhappy state.
 
@@ -15217,7 +15716,8 @@ The additional word "all" is understood in the Gospels, although not expressed, 
 
 Reply Obj. 3: The Eucharist is the sacrament of the unity of the whole Church: and therefore in this sacrament, more than in the others, mention ought to be made of all that belongs to the salvation of the entire Church.
 
-Reply Obj. 4: There is a twofold instruction in the Faith: the first is for those receiving it for the first time, that is to say, for catechumens, and such instruction is given in connection with Baptism. The other is the instruction of the faithful who take part in this sacrament; and such instruction is given in connection with this sacrament. Nevertheless catechumens and unbelievers are not excluded therefrom. Hence in De Consecr., dist. 1, it is laid down:
+Reply Obj. 4: There is a twofold instruction in the Faith: the first is for those receiving it for the first time, that is to say, for catechumens, and such instruction is given in connection with
+Baptism. The other is the instruction of the faithful who take part in this sacrament; and such instruction is given in connection with this sacrament. Nevertheless catechumens and unbelievers are not excluded therefrom. Hence in De Consecr., dist. 1, it is laid down:
 "Let the bishop hinder no one from entering the church, and hearing the word of God, be they Gentiles, heretics, or Jews, until the mass of the Catechumens begins," in which the instruction regarding the Faith is contained.
 
 Reply Obj. 5: Greater devotion is required in this sacrament than in the others, for the reason that the entire Christ is contained therein. Moreover, this sacrament requires a more general devotion, i.e. on the part of the whole people, since for them it is offered; and not merely on the part of the recipients, as in the other sacraments. Hence Cyprian observes (De Orat. Domin. 31), "The priest, in saying the Preface, disposes the souls of the brethren by saying, 'Lift up your hearts,' and when the people answer--'We have lifted them up to the Lord,' let them remember that they are to think of nothing else but God."
@@ -15229,13 +15729,15 @@ Reply Obj. 7: The efficacy of the sacramental words can be hindered by the pries
 
 But the priest does not seem to pray there for the consecration to be fulfilled, but that it may be fruitful in our regard, hence he says expressively: "That it may become _to us_ the body and the blood."
 Again, the words preceding these have that meaning, when he says:
-"Vouchsafe to make this oblation blessed," i.e. according to Augustine (Paschasius, De Corp. et Sang. Dom. xii), "that we may receive a blessing," namely, through grace; "'enrolled,' i.e. that we may be enrolled in heaven; 'ratified,' i.e. that we may be incorporated in Christ; 'reasonable,' i.e. that we may be stripped of our animal sense; 'acceptable,' i.e. that we who in ourselves are displeasing, may, by its means, be made acceptable to His only Son."
+"Vouchsafe to make this oblation blessed," i.e. according to
+Augustine (Paschasius, De Corp. et Sang. Dom. xii), "that we may receive a blessing," namely, through grace; "'enrolled,' i.e. that we may be enrolled in heaven; 'ratified,' i.e. that we may be incorporated in Christ; 'reasonable,' i.e. that we may be stripped of our animal sense; 'acceptable,' i.e. that we who in ourselves are displeasing, may, by its means, be made acceptable to His only Son."
 
 Reply Obj. 8: Although this sacrament is of itself preferable to all ancient sacrifices, yet the sacrifices of the men of old were most acceptable to God on account of their devotion. Consequently the priest asks that this sacrifice may be accepted by God through the devotion of the offerers, just as the former sacrifices were accepted by Him.
 
 Reply Obj. 9: The priest does not pray that the sacramental species may be borne up to heaven; nor that Christ's true body may be borne thither, for it does not cease to be there; but he offers this prayer for Christ's mystical body, which is signified in this sacrament, that the angel standing by at the Divine mysteries may present to God the prayers of both priest and people, according to Apoc. 8:4: "And the smoke of the incense of the prayers of the saints ascended up before God, from the hand of the angel." But God's "altar on high" means either the Church triumphant, unto which we pray to be translated, or else God Himself, in Whom we ask to share; because it is said of this altar (Ex. 20:26): "Thou shalt not go up by steps unto My altar, i.e. thou shalt make no steps towards the Trinity." Or else by the angel we are to understand Christ Himself, Who is the "Angel of great counsel" (Isa. 9:6: Septuagint), Who unites His mystical body with God the Father and the Church triumphant.
 
-And from this the mass derives its name (_missa_); because the priest sends (_mittit_) his prayers up to God through the angel, as the people do through the priest, or else because Christ is the victim sent (_missa_) to us: accordingly the deacon on festival days "dismisses" the people at the end of the mass, by saying: "Ite, missa est," that is, the victim has been sent (_missa est_) to God through the angel, so that it may be accepted by God. _______________________
+And from this the mass derives its name (_missa_); because the priest sends (_mittit_) his prayers up to God through the angel, as the people do through the priest, or else because Christ is the victim sent (_missa_) to us: accordingly the deacon on festival days
+"dismisses" the people at the end of the mass, by saying: "Ite, missa est," that is, the victim has been sent (_missa est_) to God through the angel, so that it may be accepted by God. _______________________
 
 FIFTH ARTICLE [III, Q. 83, Art. 5]
 
@@ -15297,7 +15799,8 @@ Ninthly, the resurrection on the third day is represented by the three crosses m
 
 In short, we may say that the consecration of this sacrament, and the acceptance of this sacrifice, and its fruits, proceed from the virtue of the cross of Christ, and therefore wherever mention is made of these, the priest makes use of the sign of the cross.
 
-Reply Obj. 4: After the consecration, the priest makes the sign of the cross, not for the purpose of blessing and consecrating, but only for calling to mind the virtue of the cross, and the manner of Christ's suffering, as is evident from what has been said (ad 3).
+Reply Obj. 4: After the consecration, the priest makes the sign of the cross, not for the purpose of blessing and consecrating, but only for calling to mind the virtue of the cross, and the manner of
+Christ's suffering, as is evident from what has been said (ad 3).
 
 Reply Obj. 5: The actions performed by the priest in mass are not ridiculous gestures, since they are done so as to represent something else. The priest in extending his arms signifies the outstretching of Christ's arms upon the cross. He also lifts up his hands as he prays, to point out that his prayer is directed to God for the people, according to Lam. 3:41: "Let us lift up our hearts with our hands to the Lord in the heavens": and Ex. 17:11: "And when Moses lifted up his hands Israel overcame." That at times he joins his hands, and bows down, praying earnestly and humbly, denotes the humility and obedience of Christ, out of which He suffered. He closes his fingers, i.e. the thumb and first finger, after the consecration, because, with them, he had touched the consecrated body of Christ; so that if any particle cling to the fingers, it may not be scattered: and this belongs to the reverence for this sacrament.
 
@@ -15325,7 +15828,8 @@ Reply Obj. 12: Several persons ought to be present at the solemn celebration of 
 
 SIXTH ARTICLE [III, Q. 83, Art. 6]
 
-Whether the Defects Occurring During the Celebration of This Sacrament Can Be Sufficiently Met by Observing the Church's Statutes?
+Whether the Defects Occurring During the Celebration of This
+Sacrament Can Be Sufficiently Met by Observing the Church's Statutes?
 
 Objection 1: It seems that the defects occurring during the celebration of this sacrament cannot be sufficiently met by observing the statutes of the Church. For it sometimes happens that before or after the consecration the priest dies or goes mad, or is hindered by some other infirmity from receiving the sacrament and completing the mass. Consequently it seems impossible to observe the Church's statute, whereby the priest consecrating must communicate of his own sacrifice.
 
@@ -15368,7 +15872,8 @@ Reply Obj. 7: According to the decree, _De Consecr.,_ dist. ii, quoting a decree
 
 QUESTION 84
 
-OF THE SACRAMENT OF PENANCE (In Ten Articles)
+OF THE SACRAMENT OF PENANCE
+(In Ten Articles)
 
 We must now consider the Sacrament of Penance. We shall consider (1)Penance itself; (2) Its effect; (3) Its Parts; (4) The recipients of this sacrament; (5) The power of the ministers, which pertains to the keys; (6) The solemnization of this sacrament.
 
@@ -15502,9 +16007,11 @@ Now the sacrament of Penance is ordained, not that man may receive some abundanc
 
 Reply Obj. 1: That imposition of hands is not sacramental, but is intended for the working of miracles, namely, that by the contact of a sanctified man's hand, even bodily infirmity might be removed; even as we read of our Lord (Mk. 6:5) that He cured the sick, "laying His hands upon them," and (Matt. 8:3) that He cleansed a leper by touching him.
 
-Reply Obj. 2: It is not every reception of the Holy Ghost that requires an imposition of hands, since even in Baptism man receives the Holy Ghost, without any imposition of hands: it is at the reception of the fulness of the Holy Ghost which belongs to Confirmation that an imposition of hands is required.
+Reply Obj. 2: It is not every reception of the Holy Ghost that requires an imposition of hands, since even in Baptism man receives the Holy Ghost, without any imposition of hands: it is at the reception of the fulness of the Holy Ghost which belongs to
+Confirmation that an imposition of hands is required.
 
-Reply Obj. 3: In those sacraments which are perfected in the use of the matter, the minister has to perform some bodily action on the recipient of the sacrament, e.g. in Baptism, Confirmation, and Extreme Unction; whereas this sacrament does not consist in the use of matter employed outwardly, the matter being supplied by the part taken by the penitent: wherefore, just as in the Eucharist the priest perfects the sacrament by merely pronouncing the words over the matter, so the mere words which the priest while absolving pronounces over the penitent perfect the sacrament of absolution. If, indeed, any bodily act were necessary on the part of the priest, the sign of the cross, which is employed in the Eucharist, would not be less becoming than the imposition of hands, in token that sins are forgiven through the blood of Christ crucified; and yet this is not essential to this sacrament as neither is it to the Eucharist. _______________________
+Reply Obj. 3: In those sacraments which are perfected in the use of the matter, the minister has to perform some bodily action on the recipient of the sacrament, e.g. in Baptism, Confirmation, and
+Extreme Unction; whereas this sacrament does not consist in the use of matter employed outwardly, the matter being supplied by the part taken by the penitent: wherefore, just as in the Eucharist the priest perfects the sacrament by merely pronouncing the words over the matter, so the mere words which the priest while absolving pronounces over the penitent perfect the sacrament of absolution. If, indeed, any bodily act were necessary on the part of the priest, the sign of the cross, which is employed in the Eucharist, would not be less becoming than the imposition of hands, in token that sins are forgiven through the blood of Christ crucified; and yet this is not essential to this sacrament as neither is it to the Eucharist. _______________________
 
 FIFTH ARTICLE [III, Q. 84, Art. 5]
 
@@ -15593,7 +16100,8 @@ Objection 1: It would seem that Penance should not last till the end of life. Be
 
 Obj. 2: Further, Penance belongs to the state of beginners. But man ought to advance from that state to the state of the proficient, and, from this, on to the state of the perfect. Therefore man need not do Penance till the end of his life.
 
-Obj. 3: Further, man is bound to observe the laws of the Church in this as in the other sacraments. But the duration of repentance is fixed by the canons, so that, to wit, for such and such a sin one is bound to do penance for so many years. Therefore it seems that Penance should not be prolonged till the end of life.
+Obj. 3: Further, man is bound to observe the laws of the Church in this as in the other sacraments. But the duration of repentance is fixed by the canons, so that, to wit, for such and such a sin one is bound to do penance for so many years. Therefore it seems that
+Penance should not be prolonged till the end of life.
 
 _On the contrary,_ Augustine says in his book, _De Poenitentia_ [*De vera et falsa Poenitentia, the authorship of which is unknown]: "What remains for us to do, save to sorrow ever in this life? For when sorrow ceases, repentance fails; and if repentance fails, what becomes of pardon?"
 
@@ -15644,7 +16152,8 @@ Obj. 3: Further, the miracles whereby our Lord healed bodily diseases, signify t
 
 Obj. 4: Further, Gregory says (Hom. xxxiv in Evang.): "Penance consists in deploring past sins, and in not committing again those we have deplored": and Isidore says (De Summo Bono ii): "He is a mocker and no penitent who still does what he has repented of." If, therefore, a man is truly penitent, he will not sin again. Therefore Penance cannot be repeated.
 
-Obj. 5: Further, just as Baptism derives its efficacy from the Passion of Christ, so does Penance. Now Baptism is not repeated, on account of the unity of Christ's Passion and death. Therefore in like manner Penance is not repeated.
+Obj. 5: Further, just as Baptism derives its efficacy from the
+Passion of Christ, so does Penance. Now Baptism is not repeated, on account of the unity of Christ's Passion and death. Therefore in like manner Penance is not repeated.
 
 Obj. 6: Further, Ambrose says on Ps. 118:58, "I entreated Thy face," etc., that "facility of obtaining pardon is an incentive to sin." If, therefore, God frequently grants pardon through Penance, it seems that He affords man an incentive to sin, and thus He seems to take pleasure in sin, which is contrary to His goodness. Therefore Penance cannot be repeated.
 
@@ -15652,7 +16161,8 @@ _On the contrary,_ Man is induced to be merciful by the example of Divine mercy,
 "How often shall my brother off end against me, and I forgive him? till seven times?" Jesus answered: "I say not to thee, till seven times, but till seventy times seven times." Therefore also God over and over again, through Penance, grants pardon to sinners, especially as He teaches us to pray (Matt. 6:12): "Forgive us our trespasses, as we forgive them that trespass against us."
 
 _I answer that,_ As regards Penance, some have erred, saying that a man cannot obtain pardon of his sins through Penance a second time.
-Some of these, viz. the Novatians, went so far as to say that he who sins after the first Penance which is done in Baptism, cannot be restored again through Penance. There were also other heretics who, as Augustine relates in _De Poenitentia_ [*De vera et falsa Poenitentia, the authorship of which is unknown], said that, after Baptism, Penance is useful, not many times, but only once.
+Some of these, viz. the Novatians, went so far as to say that he who sins after the first Penance which is done in Baptism, cannot be restored again through Penance. There were also other heretics who, as Augustine relates in _De Poenitentia_ [*De vera et falsa
+Poenitentia, the authorship of which is unknown], said that, after Baptism, Penance is useful, not many times, but only once.
 
 These errors seem to have arisen from a twofold source: first from not knowing the nature of true Penance. For since true Penance requires charity, without which sins are not taken away, they thought that charity once possessed could not be lost, and that, consequently, Penance, if true, could never be removed by sin, so that it should be necessary to repeat it. But this was refuted in the Second Part (II, Q. 24, A. 11), where it was shown that on account of free-will charity, once possessed, can be lost, and that, consequently, after true Penance, a man can sin mortally.--Secondly, they erred in their estimation of the gravity of sin. For they deemed a sin committed by a man after he had received pardon, to be so grave that it could not be forgiven. In this they erred not only with regard to sin which, even after a sin has been forgiven, can be either more or less grievous than the first, which was forgiven, but much more did they err against the infinity of Divine mercy, which surpasses any number and magnitude of sins, according to Ps. 50:1, 2:
 "Have mercy on me, O God, according to Thy great mercy: and according to the multitude of Thy tender mercies, blot out my iniquity."
@@ -15674,7 +16184,8 @@ Reply Obj. 6: According to Augustine (De vera et falsa Poenitentia, the authorsh
 
 QUESTION 85
 
-OF PENANCE AS A VIRTUE (In Six Articles)
+OF PENANCE AS A VIRTUE
+(In Six Articles)
 
 We must now consider penance as a virtue, under which head there are six points of inquiry:
 
@@ -15763,7 +16274,8 @@ Reply Obj. 2: The mean of justice is the equality that is established between th
 Reply Obj. 3: As there is a kind of commutation in favors, when, to wit, a man gives thanks for a favor received, so also is there commutation in the matter of offenses, when, on account of an offense committed against another, a man is either punished against his will, which pertains to vindictive justice, or makes amends of his own accord, which belongs to penance, which regards the person of the sinner, just as vindictive justice regards the person of the judge.
 Therefore it is evident that both are comprised under commutative justice.
 
-Reply Obj. 4: Although penance is directly a species of justice, yet, in a fashion, it comprises things pertaining to all the virtues; for inasmuch as there is a justice of man towards God, it must have a share in matter pertaining to the theological virtues, the object of which is God. Consequently penance comprises faith in Christ's Passion, whereby we are cleansed of our sins, hope for pardon, and hatred of vice, which pertains to charity. Inasmuch as it is a moral virtue, it has a share of prudence, which directs all the moral virtues: but from the very nature of justice, it has not only something belonging to justice, but also something belonging to temperance and fortitude, inasmuch as those things which cause pleasure, and which pertain to temperance, and those which cause terror, which fortitude moderates, are objects of commutative justice. Accordingly it belongs to justice both to abstain from pleasure, which belongs to temperance, and to bear with hardships, which belongs to fortitude. _______________________
+Reply Obj. 4: Although penance is directly a species of justice, yet, in a fashion, it comprises things pertaining to all the virtues; for inasmuch as there is a justice of man towards God, it must have a share in matter pertaining to the theological virtues, the object of which is God. Consequently penance comprises faith in Christ's
+Passion, whereby we are cleansed of our sins, hope for pardon, and hatred of vice, which pertains to charity. Inasmuch as it is a moral virtue, it has a share of prudence, which directs all the moral virtues: but from the very nature of justice, it has not only something belonging to justice, but also something belonging to temperance and fortitude, inasmuch as those things which cause pleasure, and which pertain to temperance, and those which cause terror, which fortitude moderates, are objects of commutative justice. Accordingly it belongs to justice both to abstain from pleasure, which belongs to temperance, and to bear with hardships, which belongs to fortitude. _______________________
 
 FOURTH ARTICLE [III, Q. 85, Art. 4]
 
@@ -15840,7 +16352,8 @@ Reply Obj. 3: Penance opens the door to the other virtues, because it expels sin
 
 QUESTION 86
 
-OF THE EFFECT OF PENANCE, AS REGARDS THE PARDON OF MORTAL SIN (In Six Articles)
+OF THE EFFECT OF PENANCE, AS REGARDS THE PARDON OF MORTAL SIN
+(In Six Articles)
 
 We must now consider the effect of Penance; and (1) as regards the pardon of mortal sins; (2) as regards the pardon of venial sins;
 (3) as regards the return of sins which have been pardoned; (4) as regards the recovery of the virtues.
@@ -15863,7 +16376,8 @@ FIRST ARTICLE [III, Q. 86, Art. 1]
 
 Whether All Sins Are Taken Away by Penance?
 
-Objection 1: It would seem that not all sins are taken away by Penance. For the Apostle says (Heb. 12:17) that Esau "found no place of repentance, although with tears he had sought it," which a gloss explains as meaning that "he found no place of pardon and blessing through Penance": and it is related (2 Macc. 9:13) of Antiochus, that "this wicked man prayed to the Lord, of Whom he was not to obtain mercy." Therefore it does not seem that all sins are taken away by Penance.
+Objection 1: It would seem that not all sins are taken away by
+Penance. For the Apostle says (Heb. 12:17) that Esau "found no place of repentance, although with tears he had sought it," which a gloss explains as meaning that "he found no place of pardon and blessing through Penance": and it is related (2 Macc. 9:13) of Antiochus, that "this wicked man prayed to the Lord, of Whom he was not to obtain mercy." Therefore it does not seem that all sins are taken away by Penance.
 
 Obj. 2: Further, Augustine says (De Serm. Dom. in Monte i) that "so great is the stain of that sin (namely, when a man, after coming to the knowledge of God through the grace of Christ, resists fraternal charity, and by the brands of envy combats grace itself) that he is unable to humble himself in prayer, although he is forced by his wicked conscience to acknowledge and confess his sin." Therefore not every sin can be taken away by Penance.
 
@@ -16019,7 +16533,8 @@ Consequently it only follows that grace is a higher cause of the forgiveness of 
 
 QUESTION 87
 
-OF THE REMISSION OF VENIAL SIN (In Four Articles)
+OF THE REMISSION OF VENIAL SIN
+(In Four Articles)
 
 We must now consider the forgiveness of venial sins, under which head there are four points of inquiry:
 
@@ -16124,7 +16639,8 @@ Reply Obj. 3: Venial sin does not preclude every act of grace whereby all venial
 
 QUESTION 88
 
-OF THE RETURN OF SINS WHICH HAVE BEEN TAKEN AWAY BY PENANCE (In Four Articles)
+OF THE RETURN OF SINS WHICH HAVE BEEN TAKEN AWAY BY PENANCE
+(In Four Articles)
 
 We must now consider the return of sins which have been taken away by Penance: under which head there are four points of inquiry:
 
@@ -16154,7 +16670,8 @@ Obj. 4: Further, past sins are covered by grace, as the Apostle declares (Rom. 4
 
 _On the contrary,_ The Apostle says (Rom. 11:29): "The gifts and the calling of God are without repentance." Now the penitent's sins are taken away by a gift of God. Therefore the sins which have been taken away do not return through a subsequent sin, as though God repented His gift of forgiveness.
 
-Moreover, Augustine says (Lib. Resp. Prosperi i [*Cf. Prosper, Responsiones ad Capitula Gallorum ii]): "When he that turns away from Christ, comes to the end of this life a stranger to grace, whither does he go, except to perdition? Yet he does not fall back into that which had been forgiven, nor will he be condemned for original sin."
+Moreover, Augustine says (Lib. Resp. Prosperi i [*Cf. Prosper,
+Responsiones ad Capitula Gallorum ii]): "When he that turns away from Christ, comes to the end of this life a stranger to grace, whither does he go, except to perdition? Yet he does not fall back into that which had been forgiven, nor will he be condemned for original sin."
 
 _I answer that,_ As stated above (Q. 86, A. 4), mortal sin contains two things, aversion from God and adherence to a created good. Now, in mortal sin, whatever attaches to the aversion, is, considered in itself, common to all mortal sins, since man turns away from God by every mortal sin, so that, in consequence, the stain resulting from the privation of grace, and the debt of everlasting punishment are common to all mortal sins. This is what is meant by what is written (James 2:10): "Whosoever . . . shall offend in one point, is become guilty of all." On the other hand, as regards their adherence they are different from, and sometimes contrary to one another. Hence it is evident, that on the part of the adherence, a subsequent mortal sin does not cause the return of mortal sins previously dispelled, else it would follow that by a sin of wastefulness a man would be brought back to the habit or disposition of avarice previously dispelled, so that one contrary would be the cause of another, which is impossible. But if in mortal sins we consider that which attaches to the aversion absolutely, then a subsequent mortal sin [causes the return of that which was comprised in the mortal sins before they were pardoned, in so far as the subsequent mortal sin] [*The words in brackets are omitted in the Leonine edition.] deprives man of grace, and makes him deserving of everlasting punishment, just as he was before. Nevertheless, since the aversion of mortal sin is [in a way, caused by the adherence, those things which attach to the aversion are*] diversified somewhat in relation to various adherences, as it were to various causes, so that there will be a different aversion, a different stain, a different debt of punishment, according to the different acts of mortal sin from which they arise; hence the question is moved whether the stain and the debt of eternal punishment, as caused by acts of sins previously pardoned, return through a subsequent mortal sin.
 
@@ -16182,7 +16699,8 @@ Whether Sins That Have Been Forgiven, Return Through Ingratitude Which Is Shown 
 
 Objection 1: It would seem that sins do not return through ingratitude, which is shown especially in four kinds of sin, viz., hatred of one's neighbor, apostasy from faith, contempt of confession and regret for past repentance, and which have been expressed in the following verse:
 
-"Fratres odit, apostata fit, spernitque, fateri, Poenituisse piget, pristina culpa redit."
+"Fratres odit, apostata fit, spernitque, fateri,
+Poenituisse piget, pristina culpa redit."
 
 For the more grievous the sin committed against God after one has received the grace of pardon, the greater the ingratitude. But there are sins more grievous than these, such as blasphemy against God, and the sin against the Holy Ghost. Therefore it seems that sins already pardoned do not return through ingratitude as manifested in these sins, any more than as shown in other sins.
 
@@ -16193,9 +16711,11 @@ Obj. 3: Further, ingratitude is all the greater, according as one sins after rec
 "Whatever sins I have avoided committing, I owe it to Thy grace." Now innocence is a greater gift, than even the forgiveness of all sins.
 Therefore the first sin committed after innocence is no less an ingratitude to God, than a sin committed after repentance, so that seemingly ingratitude in respect of the aforesaid sins is not the chief cause of sins returning.
 
-_On the contrary,_ Gregory says (Moral. xviii [*Cf. Dial. iv]): "It is evident from the words of the Gospel that if we do not forgive from our hearts the offenses committed against us, we become once more accountable for what we rejoiced in as forgiven through Penance": so that ingratitude implied in the hatred of one's brother is a special cause of the return of sins already forgiven: and the same seems to apply to the others.
+_On the contrary,_ Gregory says (Moral. xviii [*Cf. Dial. iv]): "It is evident from the words of the Gospel that if we do not forgive from our hearts the offenses committed against us, we become once more accountable for what we rejoiced in as forgiven through
+Penance": so that ingratitude implied in the hatred of one's brother is a special cause of the return of sins already forgiven: and the same seems to apply to the others.
 
-_I answer that,_ As stated above (A. 1), sins pardoned through Penance are said to return, in so far as their debt of punishment, by reason of ingratitude, is virtually contained in the subsequent sin.
+_I answer that,_ As stated above (A. 1), sins pardoned through
+Penance are said to return, in so far as their debt of punishment, by reason of ingratitude, is virtually contained in the subsequent sin.
 Now one may be guilty of ingratitude in two ways: first by doing something against the favor received, and, in this way, man is ungrateful to God in every mortal sin whereby he offends God Who forgave his sins, so that by every subsequent mortal sin, the sins previously pardoned return, on account of the ingratitude. Secondly, one is guilty of ingratitude, by doing something not only against the favor itself, but also against the form of the favor received. If this form be considered on the part of the benefactor, it is the remission of something due to him; wherefore he who does not forgive his brother when he asks pardon, and persists in his hatred, acts against this form. If, however, this form be taken in regard to the penitent who receives this favor, we find on his part a twofold movement of the free-will. The first is the movement of the free-will towards God, and is an act of faith quickened by charity; and against this a man acts by apostatizing from the faith. The second is a movement of the free-will against sin, and is the act of penance.
 This act consists first, as we have stated above (Q. 85, AA. 2, 5) in man's detestation of his past sins; and against this a man acts when he regrets having done penance. Secondly, the act of penance consists in the penitent purposing to subject himself to the keys of the Church by confession, according to Ps. 31:5: "I said: I will confess against myself my injustice to the Lord: and Thou hast forgiven the wickedness of my sin": and against this a man acts when he scorns to confess as he had purposed to do.
 
@@ -16249,16 +16769,19 @@ Obj. 3: Further, a special effect proceeds from a special cause. Now ingratitude
 
 _On the contrary,_ That which is a sequel to every sin is not a special sin. Now by any mortal sin whatever, a man becomes ungrateful to God, as evidenced from what has been said (A. 1). Therefore ingratitude is not a special sin.
 
-_I answer that,_ The ingratitude of the sinner is sometimes a special sin; and sometimes it is not, but a circumstance arising from all mortal sins in common committed against God. For a sin takes its species according to the sinner's intention, wherefore the Philosopher says (Ethic. v, 2) that "he who commits adultery in order to steal is a thief rather than an adulterer."
+_I answer that,_ The ingratitude of the sinner is sometimes a special sin; and sometimes it is not, but a circumstance arising from all mortal sins in common committed against God. For a sin takes its species according to the sinner's intention, wherefore the
+Philosopher says (Ethic. v, 2) that "he who commits adultery in order to steal is a thief rather than an adulterer."
 
 If, therefore, a sinner commits a sin in contempt of God and of the favor received from Him, that sin is drawn to the species of ingratitude, and in this way a sinner's ingratitude is a special sin.
 If, however, a man, while intending to commit a sin, e.g. murder or adultery, is not withheld from it on account of its implying contempt of God, his ingratitude will not be a special sin, but will be drawn to the species of the other sin, as a circumstance thereof. And, as Augustine observes (De Nat. et Grat. xxix), not every sin implies contempt of God in His commandments. Therefore it is evident that the sinner's ingratitude is sometimes a special sin, sometimes not.
 
-This suffices for the Replies to the Objections: for the first (three) objections prove that ingratitude is in itself a special sin; while the last objection proves that ingratitude, as included in every sin, is not a special sin. _______________________
+This suffices for the Replies to the Objections: for the first
+(three) objections prove that ingratitude is in itself a special sin; while the last objection proves that ingratitude, as included in every sin, is not a special sin. _______________________
 
 QUESTION 89
 
-OF THE RECOVERY OF VIRTUE BY MEANS OF PENANCE (In Six Articles)
+OF THE RECOVERY OF VIRTUE BY MEANS OF PENANCE
+(In Six Articles)
 
 We must now consider the recovery of virtues by means of Penance, under which head there are six points of inquiry:
 
@@ -16300,7 +16823,8 @@ SECOND ARTICLE [III, Q. 89, Art. 2]
 
 Whether, After Penance, Man Rises Again to Equal Virtue?
 
-Objection 1: It would seem that, after Penance, man rises again to equal virtue. For the Apostle says (Rom. 8:28): "To them that love God all things work together unto good," whereupon a gloss of Augustine says that "this is so true that, if any such man goes astray and wanders from the path, God makes even this conduce to his good." But this would not be true if he rose again to lesser virtue.
+Objection 1: It would seem that, after Penance, man rises again to equal virtue. For the Apostle says (Rom. 8:28): "To them that love God all things work together unto good," whereupon a gloss of
+Augustine says that "this is so true that, if any such man goes astray and wanders from the path, God makes even this conduce to his good." But this would not be true if he rose again to lesser virtue.
 Therefore it seems that a penitent never rises again to lesser virtue.
 
 Obj. 2: Further, Ambrose says [*Cf. Hypognosticon iii, an anonymous work falsely ascribed to St. Augustine] that "Penance is a very good thing, for it restores every defect to a state of perfection." But this would not be true unless virtues were recovered in equal measure. Therefore equal virtue is always recovered through Penance.
@@ -16387,7 +16911,8 @@ Therefore meritorious deeds done before are revived by Penance.
 
 _I answer that,_ Some have said that meritorious works deadened by subsequent sin are not revived by the ensuing Penance, because they deemed such works to have passed away, so that they could not be revived. But that is no reason why they should not be revived: because they are conducive to eternal life (wherein their life consists) not only as actually existing, but also after they cease to exist actually, and as abiding in the Divine acceptance. Now, they abide thus, so far as they are concerned, even after they have been deadened by sin, because those works, according as they were done, will ever be acceptable to God and give joy to the saints, according to Apoc. 3:11: "Hold fast that which thou hast, that no man take thy crown." That they fail in their efficacy to bring the man, who did them, to eternal life, is due to the impediment of the supervening sin whereby he is become unworthy of eternal life. But this impediment is removed by Penance, inasmuch as sins are taken away thereby. Hence it follows that deeds previously deadened, recover, through Penance, their efficacy in bringing him, who did them, to eternal life, and, in other words, they are revived. It is therefore evident that deadened works are revived by Penance.
 
-Reply Obj. 1: The very works themselves of sin are removed by Penance, so that, by God's mercy, no further stain or debt of punishment is incurred on their account: on the other hand, works done in charity are not removed by God, since they abide in His acceptance, but they are hindered on the part of the man who does them; wherefore if this hindrance, on the part of the man who does those works, be removed, God on His side fulfills what those works deserved.
+Reply Obj. 1: The very works themselves of sin are removed by
+Penance, so that, by God's mercy, no further stain or debt of punishment is incurred on their account: on the other hand, works done in charity are not removed by God, since they abide in His acceptance, but they are hindered on the part of the man who does them; wherefore if this hindrance, on the part of the man who does those works, be removed, God on His side fulfills what those works deserved.
 
 Reply Obj. 2: Deeds done in charity are not in themselves deadened, as explained above, but only with regard to a supervening impediment on the part of the man who does them. On the other hand, an animal dies in itself, through being deprived of the principle of life: so that the comparison fails.
 
@@ -16418,7 +16943,8 @@ Reply Obj. 3: God remembers the good deeds a man does when in a state of sin, no
 
 QUESTION 90
 
-OF THE PARTS OF PENANCE, IN GENERAL (In Four Articles)
+OF THE PARTS OF PENANCE, IN GENERAL
+(In Four Articles)
 
 We must now consider the parts of Penance: (1) in general;
 (2) each one in particular.
@@ -16460,7 +16986,8 @@ Reply Obj. 3: Sins are the remote matter of Penance, inasmuch, to wit, as they a
 
 SECOND ARTICLE [III, Q. 90, Art. 2]
 
-Whether Contrition, Confession, and Satisfaction Are Fittingly Assigned As Parts of Penance?
+Whether Contrition, Confession, and Satisfaction Are Fittingly
+Assigned As Parts of Penance?
 
 Objection 1: It would seem that contrition, confession, and satisfaction are not fittingly assigned as parts of Penance. For contrition is in the heart, and so belongs to interior penance; while confession consists of words, and satisfaction in deeds; so that the two latter belong to interior penance. Now interior penance is not a sacrament, but only exterior penance which is perceptible by the senses. Therefore these three parts are not fittingly assigned to the sacrament of Penance.
 

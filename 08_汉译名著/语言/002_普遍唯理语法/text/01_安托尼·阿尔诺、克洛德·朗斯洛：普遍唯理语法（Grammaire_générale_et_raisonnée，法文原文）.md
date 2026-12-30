@@ -15,7 +15,8 @@ src_sha256: "81bd52ac48805a82804a6a3d317e58d715d3a64832b9924b189c6dc1f034669d"
 
 # 安托尼·阿尔诺、克洛德·朗斯洛：普遍唯理语法（Grammaire générale et raisonnée，法文原文）
 
-Ex Bibliothcca majori Coll. Rom Societ. Jesu
+Ex Bibliothcca majori Coll. Rom
+Societ. Jesu
 
 t
 
@@ -57,7 +58,8 @@ Les fondemens de l'art de parler y expliquez^ iïvne manière claire & naturelle
 
 Les rai fins de ce qui efi commun à toutes les langues, & des principales différences qui s'y rencontrent j
 
-Et plujieurs remarques nouueUes fur fa Zangze Françoife.
+Et plujieurs remarques nouueUes fur fa
+Zangze Françoife.
 
 A PARIS,
 
@@ -104,7 +106,8 @@ Onatrouué que les plus commodes de ces fignes, eftoient les fons & les voix.
 
 Mais parce que ces fons paflent , on a inuente d'autres ngnes pour les rendre durables & vifibles, qui ionc les cara&eres de récriture, que les Grecs appellent ^^a^m^ d'où eft venu le mot de Grammaire.
 * Ainfi l'on peut confîderer deux cho/es
-dans ces fignes : La premières ce qu'ils font par leur nature, c'eft à dire,en tant que fons Se caractères.
+dans ces fignes : La premières ce qu'ils font par leur nature, c'eft à dire,en tant que fons
+Se caractères.
 
 La féconde i leur fîgnifîcatïon ; c'eft à dire, la manière dont les hommes s'en ferment pour fignifter leurs penfées.
 
@@ -136,7 +139,8 @@ Grammaire gekerAib. 7
 
 dcnts,des lévres,de la langue, dfc palais i ne pouuoient néanmoins faire vn fon parfait, que par louuerture mefme de la' bouche* ceft à dirc,par leur vnion auec ces premiers* fbns , & à caufe de cela; on les appelle con* forints.
 
-L'on conte d'ordinaire cinq de ces voyek les, a, e*iyo> ornais outre que chacune de celles-là peut eftre breue ou longue, ce qui caufe vne variété alfez confiderable dans £e foni il femble qu à confidercr la différence des fons fimples, félon lesdiuerfes ou^ uertures de la bouche, on auroit encore pif adjoufter quatre ou cinq voyelles aux cin<$ précédentes. Car Ye ouuert, & Ye ferme font deux fons afTez differens pour fairedeux différentes voyelles , comme mer * AbtfmtYr Qomca^ le premier Ôc le dernier # dans netteté, dans ferré, ôcc.
+L'on conte d'ordinaire cinq de ces voyek les, a, e*iyo> ornais outre que chacune de celles-là peut eftre breue ou longue, ce qui caufe vne variété alfez confiderable dans £e foni il femble qu à confidercr la différence des fons fimples, félon lesdiuerfes ou^ uertures de la bouche, on auroit encore pif adjoufter quatre ou cinq voyelles aux cin<$ précédentes. Car Ye ouuert, & Ye ferme font deux fons afTez differens pour fairedeux différentes voyelles , comme mer *
+AbtfmtYr Qomca^ le premier Ôc le dernier # dans netteté, dans ferré, ôcc.
 
 Et de meimel'o ouuert ôcYo fermé , cofiv $c cotte, ho fie ôc hotu. Gar quoy que Ye ouuert, &P0 ouuert tiennent quelque chofe du long i ôc Ye^ôcYo ferme quelque chofe du bref i néanmoins ces deux voyelles fe^ varient dauantage,par eftre ouuertes & fermées, quVn a ouvn* ne varient, par eftrelongues ou breues ; ôc c eft vne des raifons pourquoy les Grecs ont pluftoft inuente
 
@@ -146,7 +150,8 @@ Digitized by
 
 8 Grammaire gênerai* deux figures à chacune de ces deux voyelles, qu aux crois autres.
 
-Déplus Vu, prononcé ^,camme faifoienc les Latins > & comme font encore les Italiens & les Efpagnols,avnfon très- différent de Vu , comme le prononçoient les Grecs, & comme le prononcent les François.
+Déplus Vu, prononcé ^,camme faifoienc les Latins > & comme font encore les Italiens & les Efpagnols,avnfon très- différent de Vu , comme le prononçoient les
+Grecs, & comme le prononcent les François.
 
 Eh, comme il eft dans feu , peu , fait çn4 corevn fon fimple,quoy que nous l'écrU uions auec deux voyelles.
 
@@ -168,7 +173,8 @@ SI nous faifons touchant les confones ce que nous auons fait touchant les voyell
 
 Digitized by
 
-io Grammaire générale MMfOIHMHKMt- m rtHKHHMHKJIH*
+io Grammaire générale
+MMfOIHMHKMt- m rtHKHHMHKJIH*
 
 CONSONES
 
@@ -308,7 +314,8 @@ Yh.
 
 Digitized by
 
-ix Grammaire générale S'il y a quelques autres fons (impies (côme pouuoit eftre i'afpirâtion de YAiin > parmy les Hébreux ) ils font fi difficiles à prononcer qu'on peut bien ne les pas comter en± tre les lettres qui entrent dans Fvfage ordinaire des Langues.
+ix Grammaire générale
+S'il y a quelques autres fons (impies (côme pouuoit eftre i'afpirâtion de YAiin > parmy les Hébreux ) ils font fi difficiles à prononcer qu'on peut bien ne les pas comter en± tre les lettres qui entrent dans Fvfage ordinaire des Langues.
 
 Pour toutes les autres qui fe trouuent dans les Alphabets Hébreux , Grecs, Latins^ des Langues vulgaires ; il eft aifé de monftrer que ce ne font point des fons Amples , & qu'ils fe rapportent à quelques- vns de ceux que nous auons marquez.
 
@@ -318,7 +325,8 @@ Maintenant Y Aie p h ne fert que pour l'Efcriture,& n'a aucun fon que celuy de l
 
 Le He n'en a gueres dauantage, & au
 
-Ïlus n'eft diftingue du Heth , que parce que 'vn eft vue afpiration moins forte , Ôc l'autre plus forte, quoy que plufieurs ne content pour afpiration que le He , & pronon-
+Ïlus n'eft diftingue du Heth , que parce que
+'vn eft vue afpiration moins forte , Ôc l'autre plus forte, quoy que plufieurs ne content pour afpiration que le He , & pronon-
 * cent le Heth y comme vn X. Cheth.
 
 Pour Y Afin , quelques -vns en font
@@ -335,7 +343,8 @@ Le Thau & le Teth, ou n'ont que le mefme fon > ou ne font distinguez que parce �
 ?~ue l'vn fe prononce auec afpiration , 6c autre fans afpiration i & ainfi l'vn des 1 deux n'eft pas vn fon Ample. m •
 
 l'en dis de mefmje du Cap h & du Coph.
-Le 7 fade , n'eft pas auflï vn fon fimple; mais vaut vn i> & vne De mefme dans Y Alphabet Grec, les trois afpirées <p , % , 0 , ne iont pas des fons fïmpies, mais compofez du auec l'afpi-
+Le 7 fade , n'eft pas auflï vn fon fimple; mais vaut vn i> & vne
+De mefme dans Y Alphabet Grec, les trois afpirées <p , % , 0 , ne iont pas des fons fïmpies, mais compofez du auec l'afpi-
 
 ration*
 
@@ -359,9 +368,13 @@ Des Syllabes.
 
 LA Syllabe eft vn fon complet , qui eft quelquefois compofé d'vne feule lettre, mais pour l'ordinaire de plufieurs.D où vient qu'on luy a donné le nom deiyllabe/ , comfrthtnpQi ajfemblage.
 Vne voyelle peut faire vne feule fyllabe.
-Deux voyelles au/H peuuent compofer vne fyllabe, ou entrer dans la mcfme fyllabe* Mais alors on les appelle diphtongues, parce que leurs deux fons fe joignent en vu Ion complet, comme mien* hier, ayant, eau* La plufpart des diphtongues fe font perdues dans la prononciation ordinaire du Latin. Car leur a, ôc leur œ > ne fe prononcent plus que comme vn e . Mais elles fe retiennent encore dans le Grec, par ccuxqui : prononcent bien.
+Deux voyelles au/H peuuent compofer vne fyllabe, ou entrer dans la mcfme fyllabe* Mais alors on les appelle diphtongues, parce que leurs deux fons fe joignent en vu
+Ion complet, comme mien* hier, ayant, eau*
+La plufpart des diphtongues fe font perdues dans la prononciation ordinaire du
+Latin. Car leur a, ôc leur œ > ne fe prononcent plus que comme vn e . Mais elles fe retiennent encore dans le Grec, par ccuxqui : prononcent bien.
 
-Pour les Langues vulgaires, quelquefois deux vpyelles ne font qu vn ion hmple, comme nous auons dit de en , comme encore en François fe» au. Mais elles ont pourtant de véritables diphthevigues 3 comme Ah ayants eue, fouets oi, foys ie, mUn, prev
+Pour les Langues vulgaires, quelquefois deux vpyelles ne font qu vn ion hmple, comme nous auons dit de en , comme encore en François fe» au. Mais elles ont pourtant de véritables diphthevigues 3 comme
+Ah ayants eue, fouets oi, foys ie, mUn, prev
 
 Digitized by
 
@@ -407,10 +420,12 @@ s'cft fait ainfi ( A ) puis ainfi ( " ) Se les comprenoic tous deux.
 
 On peut voir ce qu'on a dit fur les accens des Grecs & des Latins^ans les Nouuelles Méthodes pour les Langues Grecque & Latine.
 
-Les Hébreux ont beaucoup d'accens, qu'on croit auoir autrefois leruy à leur Mufique,& dont plufîeurs font maintenant le melme vfage que nos points & nos virgules.
+Les Hébreux ont beaucoup d'accens, qu'on croit auoir autrefois leruy à leur
+Mufique,& dont plufîeurs font maintenant le melme vfage que nos points & nos virgules.
 
 Mais l'accent qu'ils appellent naturel & de Grammaire 3 eft toufioursfur la pénultième, ou fur la dernière fyllabe des mots.
-Ceux qui font fur les précédentes , font appelles accens de Rhétorique, &n'empefchent pas que l'autre nefoit toufioursfur lVne des deux dernières ; où il faut remarquer que la mefme figure d accent > comme V«tnach,tk le felltik^qui marquent la diftinùion des périodes , ne laiffent pas auflï de marquer en mefme - temps l'accent naturel,
+Ceux qui font fur les précédentes , font appelles accens de Rhétorique, &n'empefchent pas que l'autre nefoit toufioursfur lVne des deux dernières ; où il faut remarquer que la mefme figure d accent > comme
+V«tnach,tk le felltik^qui marquent la diftinùion des périodes , ne laiffent pas auflï de marquer en mefme - temps l'accent naturel,
 
 ■
 
@@ -431,7 +446,8 @@ Des Lettres confiâmes comme carafteres. .
 
 NOus n'allons pas pu jufques icy parler des Lettres,que nous ne les ayôs marquées parleurs caractères, mais néanmoins nous ne les auons pas confîderées comme cara&eres, ceft à dire/elon le rapport que ces cara&eres ont auxfons.
 
-Nous auons déjadit que les fons ont efté prispar les hommes y pour eftre fignes des penfées,& qu'ils ont aulïï inuehté certaines figures pour eftre les fignes de ces ions* Mais quoy que ces figures ou caraderes félon, leur première inftitution ne fîgiiifient immédiatement que les fons y néanmoins les hommes portent fouuent leurs penfées des caraéteres à la chofe mcfmc lignifiée par les fons. Ce qui fait que les cara&eres peuuent eftre confiderez en ces deux ma.- nieres, ooxomme fignifiant Amplement le fbn y ou comme nous aidant à conceuoir ce. que le Ton fignifîe*.
+Nous auons déjadit que les fons ont efté prispar les hommes y pour eftre fignes des penfées,& qu'ils ont aulïï inuehté certaines figures pour eftre les fignes de ces ions*
+Mais quoy que ces figures ou caraderes félon, leur première inftitution ne fîgiiifient immédiatement que les fons y néanmoins les hommes portent fouuent leurs penfées des caraéteres à la chofe mcfmc lignifiée par les fons. Ce qui fait que les cara&eres peuuent eftre confiderez en ces deux ma.- nieres, ooxomme fignifiant Amplement le fbn y ou comme nous aidant à conceuoir ce. que le Ton fignifîe*.
 
 En les confiderant en la première maniefe^il auroit fallu- obferuer quatre chofes pour les mettre en leur perfeûion*.
 
@@ -443,7 +459,8 @@ ET iAIS'O^NEE; I$fc>
 
 i. Que tout fonfuft marqué par vne fi* gurc: c eftàdire, qu'on n& prononçait ricrv qui ne fuft écrit.
 
-3 . Que chaquefigure ne marquaft qu* fon , ou fimpie , ou double. Car eencft pas; contre la perfection de l'écriture qu'il y ait des lettres doubles, puis quelles la facili*- Cent en l'abrégeant.
+3 . Que chaquefigure ne marquaft qu* fon , ou fimpie , ou double. Car eencft pas; contre la perfection de l'écriture qu'il y ait des lettres doubles, puis quelles la facili*-
+Cent en l'abrégeant.
 
 4. Qu'vn mefme fon ne fuft point marqué
 par de différentes figures.
@@ -470,7 +487,9 @@ Digitized by Google
 
 ET RAISONN e'e* 11
 
-fcrentes fortes d'écriture > comme le Romain & l'Italique dans l'impreflïon du Latin & de plufieurs Langues vulgaires, qui peuuenteftre vtilement employez pour le iens, en diftinguant ou de certains mots , ou de"*certains difeours , quoy que cela ne change rien dans la prononciation. .sVoila ce qu'on peut apporter pour excufer la diuerhté qui fe trouue entre la prononciation & l'efcriture. Mais cela n'empefche pas qu'il n'y en ait plufieurs qui fe font faites fans raifon, & par la feule corruption qui s'eft glifTéedans les Langues. Car c'eft vn abus d'auoir donné , par exemple* au r, la prononciation de i'j, auant Ye & IV, dauoir prononcé autrement le g , deuanD ces deux mefmes voyelles, que deuant les autres; d'auoir adouey Y s, entre deux voyelles > dauoir donné' au/Ii au le (onde Ys y auant IV, fuiuy d'vne autre voyelle, comme gratia y atlio , ait ion. On peut voir ce qui en a eftédit dans le traitte des lettres, qui eft dans la nouuelle Méthode Latine. >. Quelques - vns fe font imaginez qu'ils pourroient corriger ce défaut dans les Langues vulgaires , eninuentant de non-Beaux caractères, comme a fait Ramus dans /a Grammaire pour la Langue Françoife, retranchant tous ceux qui nç fe prononcent
+fcrentes fortes d'écriture > comme le Romain & l'Italique dans l'impreflïon du Latin & de plufieurs Langues vulgaires, qui peuuenteftre vtilement employez pour le iens, en diftinguant ou de certains mots , ou de"*certains difeours , quoy que cela ne change rien dans la prononciation. .sVoila ce qu'on peut apporter pour excufer la diuerhté qui fe trouue entre la prononciation & l'efcriture. Mais cela n'empefche pas qu'il n'y en ait plufieurs qui fe font faites fans raifon, & par la feule corruption qui s'eft glifTéedans les Langues. Car c'eft vn abus d'auoir donné , par exemple* au r, la prononciation de i'j, auant Ye & IV, dauoir prononcé autrement le g , deuanD ces deux mefmes voyelles, que deuant les autres; d'auoir adouey Y s, entre deux voyelles > dauoir donné' au/Ii au le (onde Ys y auant IV, fuiuy d'vne autre voyelle, comme gratia y atlio , ait ion. On peut voir ce qui en a eftédit dans le traitte des lettres, qui eft dans la nouuelle Méthode Latine. >. Quelques - vns fe font imaginez qu'ils pourroient corriger ce défaut dans les
+Langues vulgaires , eninuentant de non-
+Beaux caractères, comme a fait Ramus dans /a Grammaire pour la Langue Françoife, retranchant tous ceux qui nç fe prononcent
 
 B il)
 
@@ -478,9 +497,11 @@ Digitiz
 
 ■ ■ I
 
-xi Grammaire genbrate oint , & écriuant chaque fon par la lettre qui cette prononciation eft propre, comme en mettant vne j, au lieu du c, deuanc Vc &17. Mais ils deuoient confidererqu outre que cela feroit fouuent def-auantageux aux Langues vulgaire*, pour les raifons que nous auons dites , ils tentoient vne chofe impoflïble. Car il ne faut pas s'imaginer qu'il l'oit facile de faire changer à toute vne Nation tant de caractères aufquels elle eft accouftumée depuis long-temps r puis que l'Empereur Claude ne pût pas mefme venir à bout d'en introduire vn^ qu'il vouloit mettre en vfage.-
+xi Grammaire genbrate oint , & écriuant chaque fon par la lettre qui cette prononciation eft propre, comme en mettant vne j, au lieu du c, deuanc Vc &17. Mais ils deuoient confidererqu outre que cela feroit fouuent def-auantageux aux Langues vulgaire*, pour les raifons que nous auons dites , ils tentoient vne chofe impoflïble. Car il ne faut pas s'imaginer qu'il l'oit facile de faire changer à toute vne
+Nation tant de caractères aufquels elle eft accouftumée depuis long-temps r puis que l'Empereur Claude ne pût pas mefme venir à bout d'en introduire vn^ qu'il vouloit mettre en vfage.-
 
-Tout ce que l'on pourrait faire de plus jpaifonnable, feroit de retrancher les lettres qui ne feruêt de rien ny à la prononciation, ny au fens, ny à l'analogie des Langues^ comme on a déjà commencé de faire, & conferuant celles qui font vtiies,y mettre des petites marques qui fiflent voir qu'elles ne Ce prononcent point , ou qui fiflent con - noiftre les diuerles prononciations d'vne mefme lettre. Vn point au dedans ou au deflbus de la lettre, pourrok fèruir pour le premier vfage, comme temps. Le r, a déjà Çbl cédille, dont on pourroit fe feruir deuant 1 v, & deuant l*/, auffi bien que deuant
+Tout ce que l'on pourrait faire de plus jpaifonnable, feroit de retrancher les lettres qui ne feruêt de rien ny à la prononciation, ny au fens, ny à l'analogie des Langues^ comme on a déjà commencé de faire, & conferuant celles qui font vtiies,y mettre des petites marques qui fiflent voir qu'elles ne Ce prononcent point , ou qui fiflent con - noiftre les diuerles prononciations d'vne mefme lettre. Vn point au dedans ou au deflbus de la lettre, pourrok fèruir pour le premier vfage, comme temps. Le r, a déjà
+Çbl cédille, dont on pourroit fe feruir deuant 1 v, & deuant l*/, auffi bien que deuant
 
 Je&autres voyelles, Le^. dont la -queue ne
 
@@ -488,7 +509,8 @@ Je&autres voyelles, Le^. dont la -queue ne
 
 Digitized by Google
 
-Rt raiso-nne'p, rç jeroit pas toute fermée , pourroit marque» Je fon qu'il adeuant Ye & deuant 17. Ce qui ne fou dit que pour exemple..
+Rt raiso-nne'p, rç jeroit pas toute fermée , pourroit marque»
+Je fon qu'il adeuant Ye & deuant 17. Ce qui ne fou dit que pour exemple..
 
 ; Chapitre VI.
 
@@ -508,11 +530,13 @@ Il femble donc que la voye la plus natu-
 
 Digitized
 
-*4 Grammaire générale crcnc à lire,n'apprillent d'abord aux enfkns àconnoiftre leurs lettres, que par le nom de leur prononciation. Et qu'ainfï pour apprendre à lire en Latin : par exemple ? on ne donnaft que le mefme nom d y e,àie lïmple, Y a ,ScYœ y parce qu'on les prononce d'vne mefme façon : & de mefme a IV , & à Yj : & encore à F* & à > félon qu'on les prononce aujourd'huy en France. Car les Italiens font Y an diphthongue.
+*4 Grammaire générale crcnc à lire,n'apprillent d'abord aux enfkns àconnoiftre leurs lettres, que par le nom de leur prononciation. Et qu'ainfï pour apprendre à lire en Latin : par exemple ? on ne donnaft que le mefme nom d y e,àie lïmple,
+Y a ,ScYœ y parce qu'on les prononce d'vne mefme façon : & de mefme a IV , & à Yj : & encore à F* & à > félon qu'on les prononce aujourd'huy en France. Car les Italiens font Y an diphthongue.
 
 Qujon ne leur nommait aufli les confort nés que par leur fon naturel , en y ad joutant feulement IV muet , qui eft neceffaire pour les prononcer. Par exemple qu'on donnaft pour nom à b * ce qu'on prononce dans la dernière fyllabe de tombe À A celuy de la dernière fyllabe de ronde y & ainfi des autres qui n ont quVn feul fon.
 
-Que pour celles qui cn*ont plufieurs, comme c,g> t, i> on les appellaft par le fon le plus naturel & plus ordinaire > qui eft au & le fon de que* Se au£ , le fon de gne , au t, le fon de la dernière fyllabe de forte, & â Xs> celuy de la dernière fyllabe de bottrfe.
+Que pour celles qui cn*ont plufieurs, comme c,g> t, i> on les appellaft par le fon le plus naturel & plus ordinaire > qui eft au & le fon de que* Se au£ , le fon de gne , au t, le fon de la dernière fyllabe de forte, & â
+Xs> celuy de la dernière fyllabe de bottrfe.
 Et enfuitte on leur apprendroit à prononcer àpart>& fans eppeler, les fyllabes ce, ci> ge y gi y tia , tie > m. Et on leur feroit entendre: que Y s , entre deux voyelles, fe prononce comme yn ^ > m-ifert? y mi/ire , comme
 
 s'il
@@ -537,7 +561,8 @@ GRAMMAIRE
 
 GENERALE.
 
-Oùileftparlé des principes & des raifons fiir le/quelles font ap^ puyées les diuerfes formes de la Signification dçs mots.
+Oùileftparlé des principes & des raifons fiir le/quelles font ap^ puyées les diuerfes formes de la
+Signification dçs mots.
 
 Chapitre I.
 
@@ -567,7 +592,8 @@ Digitized by Google
 
 28 Grammaire générais fimple regard de noftrc efprit fur les choies, foie d'vne manière purement intellectuelle i comme quand je connois Pcftrc, la durée , la penfçe, Dieu: foit auec des imagos corporelles , comme quand je m 'h magine yn quarré , vn rond , vn chien , vu chcual.
 
-Ivger , ceft affirmer qu'vne chofe que nous concluons, eft telle, ou n eft pas telles Comme lors qu'ayant conceu ce que c'eft qae la terre , & ce que c eft que rondeur, j'affirme de la terre quelle eft ronde.
+Ivger , ceft affirmer qu'vne chofe que nous concluons, eft telle, ou n eft pas telles
+Comme lors qu'ayant conceu ce que c'eft qae la terre , & ce que c eft que rondeur, j'affirme de la terre quelle eft ronde.
 
 Raisonner, eft feferuir de deux juge-* mens pour en faire vn troifiéme. Comme lors qu'ayant jugé que toute vertu eft loiia«* ble j &que la patience eft vue vertu, j'en pondus quç la patience eft louable.
 
@@ -596,7 +622,8 @@ Digitized
 
 30 Grammaire générale plus générale diftin&ion des mots, foit que les vns fignifient les objets des penfées, & les autres la forme & la manière de nos penfées , quoy que fouuent ils ne la fignifient pas feule, mais auec i objet, comme nous le ferons voir.
 
-Les mots de Ja première forte font ceu* que l'on a appeliez noms, articles, pronoms, participes, prepofitions , & adverbes. Ceux de la féconde , font les verbes* les conjon-Ihons , & les interjections. Qui font tous tirez par vttefuittenecelTairede la manière naturelle en laquelle nous exprfhions nos penfées, comme nous Talions monftrer.
+Les mots de Ja première forte font ceu* que l'on a appeliez noms, articles, pronoms, participes, prepofitions , & adverbes. Ceux de la féconde , font les verbes* les conjon-
+Ihons , & les interjections. Qui font tous tirez par vttefuittenecelTairede la manière naturelle en laquelle nous exprfhions nos penfées, comme nous Talions monftrer.
 
 Chapitre IL
 
@@ -604,7 +631,8 @@ Des noms , & premièrement des fnbfiantifs
 
 & adjeiïifs.
 
-LEs objets de nos penfées , font ou les xhofes, commet terre, le Soleil, l'eau:, le bois, ce qu'on appelle ordinairement fpibfiance. Ou la manière des chofes j comme d cftre r<W,d'eftre r*#£* ^eftre^^d'eftre JçaHant,6cc. ce qu'on appelle accident.
+LEs objets de nos penfées , font ou les xhofes, commet terre, le Soleil, l'eau:, le bois, ce qu'on appelle ordinairement fpibfiance. Ou la manière des chofes j comme d cftre r<W,d'eftre r*#£* ^eftre^^d'eftre
+JçaHant,6cc. ce qu'on appelle accident.
 
 Et il y a cette différence entre les chofes ou lesfubftances, & Ja manière des chofes ou les accidens j que les fubftances fublt-
 
@@ -620,7 +648,8 @@ e Voila la première origine des noms fftb* jtantifs & adjeftïfs. Mais on n en 
 
 OrcequifaitquVn nom né peut fubfîftcr par k>y -mefme, eft quand outre fa fi-, gnification diftin&e, il y en a encore vne confufç , qu'on peut appeller connotation d'vne choie, à laquelle conuient ce qui eft
 
-C.... i'» U1J
+C.... i'»
+U1J
 
 Digitized by Google
 
@@ -633,7 +662,10 @@ Et au contraire lors qu'on adjoufteaux mots qui lignifient les fubftances cette 
 
 Les Grecs & les Latinsont vne infinité de ces mots,ferrcH4, auretu, bouinas y vitu~ iinusy &c.
 
-Maisl'Hebreu,le François, & les autres Langues vulgaires en ont moins. Car le François l'explique par vndc > d'or, de fer, debœuf,&cc.
+Maisl'Hebreu,le François, & les autres
+Langues vulgaires en ont moins. Car le
+François l'explique par vndc > d'or, de fer,
+debœuf,&cc.
 
 Que fi Ton dépouille ces adjectifs formez des noms de fubftances , de leur ^onnota-
 
@@ -642,7 +674,8 @@ Digitized by Googl
 it hais onnb'e.
 tion , on en fait de nouucaux fubftantifs, qu'on appelle */>/?r*/>j , ou feparez. Ainft à' homme ayant fait humain, d'humain on fait humanité, &c.
 
-Mais il yavne autre forte de noms qui paflent pour fubftantifs , quoy qu'en effet ils foient adje&ifs, puis qu'ils fîgnifient vne forme accidentelle, & qu'ils marquent aufli vn fuiet auquel conuient cette forme. Tels font les noms des diuerfes profefïïons des hommes i comme Roy , Philofophi , Pcin* tre, Soldat, &c. Et ce qui fait que ces noms paflent pour fubftantifs,eft que ne pouuant auoir pour fujet que l'homme feul , au moins pour l'ordinaire & félon la première împofition des noms : il l^fepas efténerefTaire d'y joindre leur fubUantif , parce qu'on l'y peut fous- entendre fans aucune confufion,ie rapport ne s'en pouuant faire à aucun autre. Et par là ces mots ont eu dans Fvfage ce qui eft particulier aux fubftantifs, qui eft de iubfifter feuls dans le difeours.
+Mais il yavne autre forte de noms qui paflent pour fubftantifs , quoy qu'en effet ils foient adje&ifs, puis qu'ils fîgnifient vne forme accidentelle, & qu'ils marquent aufli vn fuiet auquel conuient cette forme. Tels font les noms des diuerfes profefïïons des hommes i comme Roy , Philofophi , Pcin* tre, Soldat, &c. Et ce qui fait que ces noms paflent pour fubftantifs,eft que ne pouuant auoir pour fujet que l'homme feul , au moins pour l'ordinaire & félon la première împofition des noms : il l^fepas efténerefTaire d'y joindre leur fubUantif , parce qu'on l'y peut fous- entendre fans aucune confufion,ie rapport ne s'en pouuant faire à aucun autre. Et par là ces mots ont eu dans
+Fvfage ce qui eft particulier aux fubftantifs, qui eft de iubfifter feuls dans le difeours.
 
 C'eft pour cette mefme raifon qu'on dit de certains noms ou pronoms , qu'ils font pris fubftantiuement , parce qu'ils fe rapportent à vn fubftantit fi gênerai , ou'il fe feus-entend facilement & determinement; comme, Trifte lupus ftabtdts> fup. negotinm: fatria , fup. terra: Ind&a , fup. Protêinci*.
 
@@ -653,7 +686,9 @@ n
 34. Grammaire gêner al i
 Voyez Nou. Meth. Latine,
 
-I'ay die que les adjeCcifs ont deux fïgnifications : Fvnc diftinCte , qui eft celle de la forme ; & l'autre confufe, qui eft celle du fujet. Mais il ne faut pas conclure de là, qu'ils fîgnifient plus directement la forme que le fujet , comme fi la fïgnification plus diftinCte eftoit auflï la plus directe. Car au contraire il eft certain qu'ils fîgnifient le fujet directement, & comme parlent les Grammairiens, in refto , quoy que plus confufément , & qu'ils ne fîgnifient la forme qu'indiredtement , & comme ils parlent encore, in obliqHo, quoy que plus dittinftement. Ainfi blanc, candidtts r Ggmfi$ducdément ce qui a de la blancheur ; habens C4ndoretn>mzis d'vne manière fort confufe,. ne marquant en particulier aucune des chofes qui peuuent auoir de la blancheur; & il ne fîgnific qu'indirectement la blancheur ; mais d'vne manière aufïï diftinCte que le mot mefme de blancheur,, candor.
+I'ay die que les adjeCcifs ont deux fïgnifications : Fvnc diftinCte , qui eft celle de la forme ; & l'autre confufe, qui eft celle du fujet. Mais il ne faut pas conclure de là, qu'ils fîgnifient plus directement la forme que le fujet , comme fi la fïgnification plus diftinCte eftoit auflï la plus directe. Car au contraire il eft certain qu'ils fîgnifient le fujet directement, & comme parlent les
+Grammairiens, in refto , quoy que plus confufément , & qu'ils ne fîgnifient la forme qu'indiredtement , & comme ils parlent encore, in obliqHo, quoy que plus dittinftement. Ainfi blanc, candidtts r Ggmfi$ducdément ce qui a de la blancheur ; habens
+C4ndoretn>mzis d'vne manière fort confufe,. ne marquant en particulier aucune des chofes qui peuuent auoir de la blancheur; & il ne fîgnific qu'indirectement la blancheur ; mais d'vne manière aufïï diftinCte que le mot mefme de blancheur,, candor.
 
 Digitized by Google
 
@@ -680,14 +715,17 @@ Digitized by Google
 
 uientàtous les hommes en gênerai }& de mefme du mot de lion, chien, chenal, &c.
 
-Cen eft pas qu'il narriuc fouuent que le mot propre ne conuienne à plufieurs > comme Pierre , Iean , Sec. mais ce n eft que par accident , parce que p lufieurs ont pris vn mefme nom. Et alors il faut y adjoûter d'autres noms qui le déterminent , & qui le font rentrer dans la qualité de nom propre, comme le nom de Lchjs qui conuient à plufieurs y eft propre au Roy qui règne aujourd'huy , en difant Zeuys tjHatorz^icme. Souuent mefme il n'eft pas neceflaire de rien adjoufter , parce que les cir confiances du difeours font allez voir de qui 1 on parle.
+Cen eft pas qu'il narriuc fouuent que le mot propre ne conuienne à plufieurs > comme Pierre , Iean , Sec. mais ce n eft que par accident , parce que p lufieurs ont pris vn mefme nom. Et alors il faut y adjoûter d'autres noms qui le déterminent , & qui le font rentrer dans la qualité de nom propre, comme le nom de Lchjs qui conuient à plufieurs y eft propre au
+Roy qui règne aujourd'huy , en difant
+Zeuys tjHatorz^icme. Souuent mefme il n'eft pas neceflaire de rien adjoufter , parce que les cir confiances du difeours font allez voir de qui 1 on parle.
 
 Chapitre IV.
 Des nombres fingttlier & plurier.
 
 LEs noms communs qui cbnuiennentl plufieurs peuuent eftrc pris en diuerfes façons.
 
-Car i . on peut ou les appliquer à vne des chofes aufqueiles ils conuiennenc , ou mefme les confiderer toutes dans vne certaine vnicé, qui eft appellée par les Philoibphes, Vvnitt vmHcrfclle.
+Car i . on peut ou les appliquer à vne des chofes aufqueiles ils conuiennenc , ou mefme les confiderer toutes dans vne certaine vnicé, qui eft appellée par les Philoibphes,
+Vvnitt vmHcrfclle.
 
 *
 
@@ -699,7 +737,8 @@ i. On les peut appliquer à piufieurs tous cnfemble,en les côfiderant corne piu
 
 Pour diftinguer ces deux fortes de manières de fignifier, on a inuenté les deux nombres. Le fingulier, homo > homme i Se le plurier, homines, hommes.
 
-Et mefme quelques langues, comme la Grecque , ont fait vn duel* lors que les noms conuiennent à deux.
+Et mefme quelques langues, comme la
+Grecque , ont fait vn duel* lors que les noms conuiennent à deux.
 
 Les Hébreux en ont auflî vn > mais feulement lors que les mots fignifient vne chofe double, ou par nature , comme les yeux , les mains, les pieds, &c. ou par arti comme des meules de moulin, des cy féaux, Sec.
 
@@ -712,7 +751,8 @@ Digitized
 
 3-3 G R A*M MAIRE GENERALE
 
-pour la rejctter tout à fait. Il fauc feulement prendre garde d'en vfer modérément* Tous lesadje&ifs au contraire doiuent auoir vriflurier, parce qu'il eft de leur na* ture d'enfermer toufiours vnje certaine fignification vague d' vn fuj et , qui fait qu'ils peuuent conuenir à plufieurs , au moins quant à la manière de fignifier ; quoy qu'en effet ils ne conuinflent qu'à v n.
+pour la rejctter tout à fait. Il fauc feulement prendre garde d'en vfer modérément*
+Tous lesadje&ifs au contraire doiuent auoir vriflurier, parce qu'il eft de leur na* ture d'enfermer toufiours vnje certaine fignification vague d' vn fuj et , qui fait qu'ils peuuent conuenir à plufieurs , au moins quant à la manière de fignifier ; quoy qu'en effet ils ne conuinflent qu'à v n.
 
 Quant aux fubftantifs qui font communs, & appellatifs, il femble que par leur nature ils deuroieut tous auoir vn plurier : néanmoins il y enaplufieurs quin'en ont point, foit par le fïmpie vfage,foit par quelque forte de raifon. Ainfi les nos de chaque metail, or , argent , fer > n'en ont point en pr efquc toutes les langues: dont la raifon eu , comme jepenfe, que la reflcmblance fi grande qui cft entre les parties des métaux* fait que l'on confîdere d'ordinaire chaque efpece de metail,non comme vne efpece qui ait fous foy plu/leurs indiuidus ; mais comme vn tout qui a feulement plufieurs parties.
 Ce qui paroift bien en noftre langue , en ce que pour marquer vn metail fîngulier,on adjouCkc la particule de partition de ïor, de l'argent y à* fer. On dit bien fers au plurier i mais c'eft pour fignifier des chailnes, j6c non feulement vne partie du met ail
@@ -721,7 +761,8 @@ Digitized by Google
 
 ET R A ISONNBI,
 
-pelle fer. Les Latins difentbien auffiara; mais c'eft pour fignifier de la monnoye , ou des in&rumens à faire fon comme des Cymbales. Et ainû des autres*
+pelle fer. Les Latins difentbien auffiara; mais c'eft pour fignifier de la monnoye , ou des in&rumens à faire fon comme des
+Cymbales. Et ainû des autres*
 
 Chapitre V. .
 Des Gtnrts.
@@ -734,9 +775,12 @@ Digitized
 
 40 Grammaire générale
 
-Mais il a fallu que cela aie pafle plus auanc. Car comme ces mefmes adje&ifs fe pouuoient attribuer à d autres qu'à des hommes ou à des femmes, ils ont efté obligez de leur donner Tvne ou l'autre desterminaifons, qu'ils auoient inuentées pour les hommes & pour les femmes. D'où il eft arriué que par rapport aux hommes & aux femmes, ils ont diftingui tous les autres noms fubftantifs en mafenlins & féminins* Quelquefois par quelque forte de raifon, comme lors que les offices d'hommes, R e x, Index y rbilofophnS) &c. (qui ne sot qu'improprement lubftantifs , comme nous auons dit, ) font du mafeulin , parce qu'on fous-entend homoiSc que les offices de femmes font de féminin , comme mater , vxor, regina,Scç, parce qu'on fous-entend m*- • lier.
+Mais il a fallu que cela aie pafle plus auanc. Car comme ces mefmes adje&ifs fe pouuoient attribuer à d autres qu'à des hommes ou à des femmes, ils ont efté obligez de leur donner Tvne ou l'autre desterminaifons, qu'ils auoient inuentées pour les hommes & pour les femmes. D'où il eft arriué que par rapport aux hommes & aux femmes, ils ont diftingui tous les autres noms fubftantifs en mafenlins & féminins*
+Quelquefois par quelque forte de raifon, comme lors que les offices d'hommes, R e x,
+Index y rbilofophnS) &c. (qui ne sot qu'improprement lubftantifs , comme nous auons dit, ) font du mafeulin , parce qu'on fous-entend homoiSc que les offices de femmes font de féminin , comme mater , vxor, regina,Scç, parce qu'on fous-entend m*- • lier.
 
-D autresfois auffi parvn pur caprice, Se vn vfaee fans raifbnice qui fait que cela, varie ielon les Langues , & dans les mots mefme qu vne Langue a empruntez d'vnc autre } comme arbor eft du féminin en Lajtin, & arbre du mafeulin en François ; dent mafeulin en L*tin , Se dent féminin en François.
+D autresfois auffi parvn pur caprice, Se vn vfaee fans raifbnice qui fait que cela, varie ielon les Langues , & dans les mots mefme qu vne Langue a empruntez d'vnc autre } comme arbor eft du féminin en Lajtin, & arbre du mafeulin en François ; dent mafeulin en L*tin , Se dent féminin en
+François.
 
 Quelquefois mefme cela a changé félon lt temps, CQmme alntu eft oit autrefois m af-
 
@@ -746,7 +790,8 @@ Digitized by Google
 
 culin en Latin , félon None > & depuis il eft deuenu féminin. Navire en François eftoic autrefois féminin > & depuis il eft deuenu mafculin.
 
-Cette variation d'vfage a fait aufli qu'vii mefme mot eftant mis par les vns en vn genre , & par les autres en l'autre , eft de* meure dont eux > comme hic finis , ou h&c finis en Latin} comme Comté & Duché en François*
+Cette variation d'vfage a fait aufli qu'vii mefme mot eftant mis par les vns en vn genre , & par les autres en l'autre , eft de* meure dont eux > comme hic finis , ou h&c finis en Latin} comme Comté & Duché en
+François*
 
 Mais ce qu'on appelle genre Commun f n'eft pas fi commun que les Grammairiens s'imaginent. Car il ne conuient propre^ ment qu'à quelques noms d'animaux , qui en Grec & en Latin fe joignent à dcsadjeôifs mafculins & féminins , félon qu'on veut fignifier le malle & la femelle} comme bos> canis,f*s.
 
@@ -758,7 +803,10 @@ On voit encore par là que ce que les
 
 Digitized
 
-4i Grammaire générale Grammairiens appellent Eftcene , n'eft point vn genre feparé. Car vulfts , quoy qu'il figniiïe également le mafle & k femelle dVn renard, efl véritablement féminin dans le Latin» Et d^ mefme vne aigle cft véritablement féminin dans k Françôrfi parce que le genre mafeulin ou femiriift dans va mot ne regarde pas proprement fa lignification ; mais feulement eftre de telle nature, qu'il fe doiue joindre à Tadje&if dans la terminaifon mafeuline ou féminine* Àinfî en Latin , ctiftodia , des gardes, ou des prifonniers, vigilU, des fèncinelles, &c Jont véritablement féminins, quoy qu'ils lignifient des hommes. Voila ce qui eft commun à toutes les Langues, pour le regard des Genres.
+4i Grammaire générale
+Grammairiens appellent Eftcene , n'eft point vn genre feparé. Car vulfts , quoy qu'il figniiïe également le mafle & k femelle dVn renard, efl véritablement féminin dans le Latin» Et d^ mefme vne aigle cft véritablement féminin dans k Françôrfi parce que le genre mafeulin ou femiriift dans va mot ne regarde pas proprement fa lignification ; mais feulement eftre de telle nature, qu'il fe doiue joindre à Tadje&if dans la terminaifon mafeuline ou féminine*
+Àinfî en Latin , ctiftodia , des gardes, ou des prifonniers, vigilU, des fèncinelles, &c
+Jont véritablement féminins, quoy qu'ils lignifient des hommes. Voila ce qui eft commun à toutes les Langues, pour le regard des Genres.
 
 Les Grecs & les Latins ont encore inuen* tê vit troiftéme genre auec le mafeulin Se _ féminin, qu'ils ont appelle Neutre, comme neftant ny de l'vn ny de l'autre. Ce qu'ils ifont pas regardé par la raifon , comme ils eufient peu faire, en attribuant le neutre aux noms des chofes qui n'auoient nul rapport au fexe mafeulin ou féminin ? mais par fantaifie, & enfuiuant feulement certaines «esminaifons* . 4
 
@@ -774,19 +822,24 @@ Chapitre VI.
 
 Des cas & des prepofitiens entant qnil ejk necejf zire d $ en far 1er pour entendra quelques cas-
 
-SI Ton confîderoit toufiours les choies feparément les vnes des autres , on n anroit donné aux noms que les deux ckangemens que nous venons de marquer , fçauoie du nombre pour toute forte de noms > & du genre pour les adjeâifs. Mais parce quoi* les regarde fouuent auec les diuers rapports qu'elles ont les vnes aux autres: vne des inuentions dont on s'eft feruy en quelques Langues pour marquer ces rapports,^ efté de donner encore aux noms diuerfes terminaifons,qu'ils ont appelle des Cas y du Latin cadere, tomber, comme eftant les diuerfes cheutes d'vn mefme mot.
+SI Ton confîderoit toufiours les choies feparément les vnes des autres , on n anroit donné aux noms que les deux ckangemens que nous venons de marquer , fçauoie du nombre pour toute forte de noms > & du genre pour les adjeâifs. Mais parce quoi* les regarde fouuent auec les diuers rapports qu'elles ont les vnes aux autres: vne des inuentions dont on s'eft feruy en quelques
+Langues pour marquer ces rapports,^ efté de donner encore aux noms diuerfes terminaifons,qu'ils ont appelle des Cas y du Latin cadere, tomber, comme eftant les diuerfes cheutes d'vn mefme mot.
 
-Il eft vray que de toutes les Langues il n'y a peut-eftre que la Grecque & la Latine* qui ayent proprement des cas dans les, Noms. Neanmoins-parce qu'auffi il y a peu: de langues qui nayent quelques fortes de cas dans les pronoms, &q.ue fans cela, on ne fçauxok bien entendre la liaifon du; <$L£*
+Il eft vray que de toutes les Langues il n'y a peut-eftre que la Grecque & la Latine* qui ayent proprement des cas dans les,
+Noms. Neanmoins-parce qu'auffi il y a peu: de langues qui nayent quelques fortes de cas dans les pronoms, &q.ue fans cela, on ne fçauxok bien entendre la liaifon du; <$L£*
 
 Digitized
 
 44 GRAMMAIRE GENERALE
 
-cours , qui s'appelle ConfiruUion y il eft prefque necelfaire pour apprendre quelque Langue que ce foie, de f çauoir ce qu on entend par ces Cas. C'eft pourquoy nous les expliquerons l'vn après l'autre le plus clairement quil nous fera po/ïiblc.
+cours , qui s'appelle ConfiruUion y il eft prefque necelfaire pour apprendre quelque
+Langue que ce foie, de f çauoir ce qu on entend par ces Cas. C'eft pourquoy nous les expliquerons l'vn après l'autre le plus clairement quil nous fera po/ïiblc.
 
 Dti Nominatif.
 
-La fimple pofition du nom s'appelle le Nominatif y qui n'eft pas proprement vn cas, mais la matière d'où fe forment les cas, par les diuers changemens qu'on donne à cette première terminaifon du nom. Son principal vfage eft d'eftre mis dans le difcours auant tous les verbes, pour cftre le fujetde la propofîtion. Dominas régit me, le Seigneur me conduit : Deus ex audit me, JDien m écorne. ,
+La fimple pofition du nom s'appelle le
+Nominatif y qui n'eft pas proprement vn cas, mais la matière d'où fe forment les cas, par les diuers changemens qu'on donne à cette première terminaifon du nom. Son principal vfage eft d'eftre mis dans le difcours auant tous les verbes, pour cftre le fujetde la propofîtion. Dominas régit me, le Seigneur me conduit : Deus ex audit me,
+JDien m écorne. ,
 
 Va Vocatif
 
@@ -831,7 +884,8 @@ Dufujet à l'accident ou l'attribut. Color roft- MifericordiaDei.
 
 De l'accident aufujet. Puer optim* indolis.
 
-De la eaufe efficiente à l'effet, OptsDtu Oratio Ciceronis.
+De la eaufe efficiente à l'effet, OptsDtu
+Oratio Ciceronis.
 
 De l'effet à la caufe. Creator mnndi.
 
@@ -839,7 +893,8 @@ De la caufe finale à l'effet, Potio faporis* . De la matière au compofé. #*#r
 
 De l'objet aux ades de noftre ame. Cogitatio betti. C oritemptm mortis.
 
-Dupofrefïéuràlachofepoircdéc. Pecus Melib&i. DifiitiA Crcefi.
+Dupofrefïéuràlachofepoircdéc. Pecus
+Melib&i. DifiitiA Crcefi.
 
 Du nom propre au commun ,ou de l'iniiuidu à Vciptce+Oppidfim Lugduni. *
 
@@ -859,9 +914,13 @@ Digitized by Google
 
 48 Grammaire générale
 
-On fe fcrt d'vne particule dans toutes les langues vulgaires pour exprimer le génitif, comme eft de dans lanoftre,D*#J* Die*i De 1, de Dieu.
+On fe fcrt d'vne particule dans toutes les langues vulgaires pour exprimer le génitif, comme eft de dans lanoftre,D*#J* Die*i
+De 1, de Dieu.
 
-Ce que nous auons«dit que le génitif feruoit à marquer le rapport du nom propre au nom commun ; ou ce qui eft la melme chofc, de Hndiuidu à lcfpete, eft bien plus ordinaire en François qu'en Latin. Car en Latin on met fouueni le nom commun & le nom propre au mefme genre, ce qu'on appelle Appofition , Vrbs Rom a :Flnmm Sequana \Mons Parnajftts. Au lieu qu'en François l'ordinaire dans ces rencontres eft de mettre le nom propre au génitif. La Ville de Rome : la RiHtere de Seine : le mont de JParnaJfe.
+Ce que nous auons«dit que le génitif feruoit à marquer le rapport du nom propre au nom commun ; ou ce qui eft la melme chofc, de Hndiuidu à lcfpete, eft bien plus ordinaire en François qu'en Latin. Car en
+Latin on met fouueni le nom commun & le nom propre au mefme genre, ce qu'on appelle Appofition , Vrbs Rom a :Flnmm Sequana \Mons Parnajftts. Au lieu qu'en
+François l'ordinaire dans ces rencontres eft de mettre le nom propre au génitif. La Ville de Rome : la RiHtere de Seine : le mont de
+JParnaJfe.
 
 Du Datif.
 
@@ -876,15 +935,19 @@ Digitized by Google
 8 if RAlS-ONK e'e. 4.5
 
 ■Pernitiofus Ecclefia : Pernicieux a l'Egliic.
-Ptmittm amico : Promettre à vn amy. ri/m eft Platoni : Il a femblé à Platon, Affinis Régi ; Allii au,Roy, &c.
+Ptmittm amico : Promettre à vn amy.
+ri/m eft Platoni : Il a femblé à Platon,
+Affinis Régi ; Allii au,Roy, &c.
 
 Les Langues vulgaires marquent encore ce cas par vnc particule , comme eft a en la noftre , ainfi qu'on peut voir dans les exemples çy-delïus.
 
 De V Accufatif*
 
-les vecbes qui lignifient des adionsqui palTent hors de ce qui agit, comme battre, romj>rc,?uertr t aimer,hatr,ont des fujets où ces choies font receuës, ou des objets qu'elles regardent. Car fi on bat , on bat quelju'vn * fi on aime, on aime quelque chofe, te. Et ainfi ces verbes demandent après ux vn nom quifoit le fujetou l'objet de adrion qu'ils lignifient. C'eft ce qui a fait Minéraux noms dans les Langues qui ont :s, cas, y ne nouuelle terminaifon, qu'on pelle VAccufaùf. Amo Z>e»m. Cafar en P.omfemm.
+les vecbes qui lignifient des adionsqui palTent hors de ce qui agit, comme battre, romj>rc,?uertr t aimer,hatr,ont des fujets où ces choies font receuës, ou des objets qu'elles regardent. Car fi on bat , on bat quelju'vn * fi on aime, on aime quelque chofe, te. Et ainfi ces verbes demandent après ux vn nom quifoit le fujetou l'objet de adrion qu'ils lignifient. C'eft ce qui a fait
+Minéraux noms dans les Langues qui ont :s, cas, y ne nouuelle terminaifon, qu'on pelle VAccufaùf. Amo Z>e»m. Cafar en P.omfemm.
 
-I ous n'auons rien dans noftreLangue qui Hngue ce cas duNominatif. Mais comme is mettons prefque toujours les mots das c ordre naturel,on recônoift leNominat.
+I ous n'auons rien dans noftreLangue qui
+Hngue ce cas duNominatif. Mais comme is mettons prefque toujours les mots das c ordre naturel,on recônoift leNominat.
 Acculatif , en ce que pour l'ordinaire le iiHaatif eft «Bac le verbe, & l'Accufàtif
 
 Digitized by Google
@@ -915,15 +978,18 @@ Chapitre VII.
 
 J)cs Articles,.
 
-T À lignification vague des noms com-X-imuns & appeliatits dont nous auons parlé cy-deflTus , ch. 4. na pas feulement engagé à les mettre en deux fortes de nombres , au fingulicr &au plurier pour la déterminer : Elle a fait aufli que prefque en joutes les JLangues on a inuenté de centaines particules,appellées Articles^ qui en déterminent la fignification d* vne autre manière^ tant dans le fingulier, que dans le plurier.
+T À lignification vague des noms com-
+X-imuns & appeliatits dont nous auons parlé cy-deflTus , ch. 4. na pas feulement engagé à les mettre en deux fortes de nombres , au fingulicr &au plurier pour la déterminer : Elle a fait aufli que prefque en joutes les JLangues on a inuenté de centaines particules,appellées Articles^ qui en déterminent la fignification d* vne autre manière^ tant dans le fingulier, que dans le plurier.
 
-Les Latins n'ont point d'article : ce qui a fait dire fans raifon à Iules Cefar S calage r dans fon liure des Caufes de la Langue Latine, que cette particule eftoit inutile,
+Les Latins n'ont point d'article : ce qui a fait dire fans raifon à Iules Cefar S calage r dans fon liure des Caufes de la Langue
+Latine, que cette particule eftoit inutile,
 
 2 uoy quelle foit tres-vtile pour rendre* le ifeours plus net , & éuiter plufieurs ambi-. guitez.
 
 Les Q recs en ont yn, S , ï> S-
 
-Les Langues nouuelles en ont deux ; l'vn «qu'on appelle défini i comme le , la* en François : & l'autre indéfini, vn , vne.
+Les Langues nouuelles en ont deux ; l'vn «qu'on appelle défini i comme le , la* en
+François : & l'autre indéfini, vn , vne.
 
 Ces articles n'ont point proprement de. f$s> npn plus que les noxns. Mais ce epi fait
 
@@ -962,7 +1028,8 @@ Remarquez qu'on adjoufte a , qui eft la particule du datif, pour en faire le dat
 
 Digitized by Google
 
-et ràisôkné'ê. 55 le génitif du fîngulicr , fçauoit d'vn.- Il eft donc vifible que félon cette analogie , ïé génitif plurier deuoit eftre formé de mef-^me 3 en adjouftant de, à des> ou de mais qu'on ne Ta pas fait pour vue raifon qui faits la plu/part des irregularitez des Langues, qui eft la cacophonie, ou atauuaife prononciation. Car de des , & encore plus de de eue trop choqué Poreillc, & elle euft eu peine à foufFrir qu'on euft dit : // eftaccufé de des crimes horribles -> ou > Il eft aceufe de des grands crimes* Et ainfi félon la parole d r vn ancien, Impetratum eft à Yatione vt peccarc JïfauitAtis cattfa ticeret.
+et ràisôkné'ê. 55 le génitif du fîngulicr , fçauoit d'vn.- Il eft donc vifible que félon cette analogie , ïé génitif plurier deuoit eftre formé de mef-^me 3 en adjouftant de, à des> ou de mais qu'on ne Ta pas fait pour vue raifon qui faits la plu/part des irregularitez des Langues, qui eft la cacophonie, ou atauuaife prononciation. Car de des , & encore plus de de eue trop choqué Poreillc, & elle euft eu peine à foufFrir qu'on euft dit : // eftaccufé de des crimes horribles -> ou > Il eft aceufe de des grands crimes* Et ainfi félon la parole d r vn ancien, Impetratum eft à Yatione vt peccarc
+JïfauitAtis cattfa ticeret.
 
 Cela fait voir que des eft quélque fois le génitif plurier de l'article le ; comme quand on dit : Le Sauveur des hommes y 8c quelquefois le nominatif ou Taccufatif , ou l'ablatif y ou le datif du plurier de l'article comme nous venons de le faire voir. Et que^eftauflî quelquefois la /impie marque de génitif fans article ; comme quand on dit : Ce font des feftins de Roy j & quelquefois, ou le génitif plurier du me/me article vtt, au Mm de des \ ou les autres cas du mefme article deuant les adje&ifs, comme nous Pauons monftré.
 
@@ -978,10 +1045,13 @@ des noms cômunsimais il eft difficile de marquer precifément en quoy confïfte
 
 JLe nom commun, comme Roy.
 
-ç ) 1 a fait vn feftin deRoyj I ou n'a quVne lignification < Ils ont fait des feftinsde k fort confufe, >Roys.
+ç ) 1 a fait vn feftin deRoyj
+I ou n'a quVne lignification < Ils ont fait des feftinsde
+k fort confufe, >Roys.
 Sans article -<
 
-^Loiiis XIV. e(ï Rojv f ou en a vne déterminée par < Louis XiV. & Philippe Vje fujet de la propofition tfV. ibnr Roys.
+^Loiiis XIV. e(ï Rojv f ou en a vne déterminée par < Louis XiV. & Philippe
+Vje fujet de la propofition tfV. ibnr Roys.
 
 s* ç\t Roy ne dépend point de fes
 
@@ -992,9 +1062,11 @@ We leurs fujecs*
 
 !
 
-Auec l'article J U lignifie ou ^
+Auec l'article J
+U lignifie ou ^
 
-f\.t Roy a fait U paix s c*êft i Vn ou plulîeurs fin- I dire le Royj guliers déterminez \ Louis XIV. à caufe des cirpar les circôftances < confiances du temps, de celuy qui parle, / Les Roys ont fonde les prinou du difeours ] cipales Abbayes de France, c,
+f\.t Roy a fait U paix s c*êft i
+Vn ou plulîeurs fin- I dire le Royj guliers déterminez \ Louis XIV. à caufe des cirpar les circôftances < confiances du temps, de celuy qui parle, / Les Roys ont fonde les prinou du difeours ] cipales Abbayes de France, c,
 
 Vje* Roys de France.
 
@@ -1020,10 +1092,14 @@ Digitized by Google
 
 cr iawohimVi 57' ils n'ont pas befoin de la détermination de l'article.
 
-Néanmoins l'vfagc rte s'accordànt pas* toufiours auec la raifon > on y en met quelquefois en Grec auxnoms propres des hô^ mesmefmes, i O/àiV™*. Ecles Italiens en* font vn vfage af&z ordinaire , V Ariofto>il Tajfoyï \Artfiotele:ce quenous imitôs quelquefois, mais feulement dans les noms pusementltaliens^en difant par exéplej' Ariofte,le Tallèiau lieu qtae n^us ne dirions pas* l'Ariftote, le Platon.Car nous nad joufton* point d'articles aux noms propres des hommes 3 fi ce n'eft par mépris > ou en parlant de perfbnnes fortbafles , le tel y la telle : oubien que d'appellatifis ils foient deuenus communs : Gomme , il y a des hommes quis'appellent/* JtojyleMaiftre, le Fente* le Clerc. Mais alors tout cela neft pris que comme vnfeul mot ; de forte que ces noms paflàns aux femmes , on ne change point l'article le en la ; mais vnc femme ngne,.
+Néanmoins l'vfagc rte s'accordànt pas* toufiours auec la raifon > on y en met quelquefois en Grec auxnoms propres des hô^ mesmefmes, i O/àiV™*. Ecles Italiens en* font vn vfage af&z ordinaire , V Ariofto>il
+Tajfoyï \Artfiotele:ce quenous imitôs quelquefois, mais feulement dans les noms pusementltaliens^en difant par exéplej' Ariofte,le Tallèiau lieu qtae n^us ne dirions pas* l'Ariftote, le Platon.Car nous nad joufton* point d'articles aux noms propres des hommes 3 fi ce n'eft par mépris > ou en parlant de perfbnnes fortbafles , le tel y la telle : oubien que d'appellatifis ils foient deuenus communs : Gomme , il y a des hommes quis'appellent/* JtojyleMaiftre, le Fente* le
+Clerc. Mais alors tout cela neft pris que comme vnfeul mot ; de forte que ces noms paflàns aux femmes , on ne change point l'article le en la ; mais vnc femme ngne,.
 Marie le Roj r Marie le Maiftre> &c.
 
-Nous ne mettons point au(E d'article* aux noms propres d«s villes ou villages, Paris y Rome , Milan y Gentilly , fi ce neft auffi que d'appellatifs ils foient deuenus» propres : Comme/* C appelle Je Blefli$ y> le CaStelet.
+Nous ne mettons point au(E d'article* aux noms propres d«s villes ou villages,
+Paris y Rome , Milan y Gentilly , fi ce neft auffi que d'appellatifs ils foient deuenus» propres : Comme/* C appelle Je Blefli$ y> le
+CaStelet.
 
 Digitized by Google
 
@@ -1050,9 +1126,11 @@ COmme Tes hommes ont efté obligez de parler fouuent desmefmes chofeS dans mcfme
 
 Premièrement ils ont reconnuqu'il eftoit fouuent inutile & de mauuaife grâce , de fe nommer foy-mcfme : & ainfi ils ont introduit le Pronom de la première perfonne > pour mettre au lieu dîi nom de ccluy qui: parle r Ego> moy^ je.
 
-Pour n'eftre pas auflî* obligé dé nommer celuy à qui on parle > ils ont trouué bon de le marquer par vn mot qu'ils ont appellé Pïonom de la féconde çtxConnc y toy y tH y ott *vom.-
+Pour n'eftre pas auflî* obligé dé nommer celuy à qui on parle > ils ont trouué bon de le marquer par vn mot qu'ils ont appellé
+Pïonom de la féconde çtxConnc y toy y tH y ott *vom.-
 
-Et pour n*eftre pas obligé non plus de re^ peter les noms des autres perfonnes ou des autres chofes dont on parle, ils ont inuenté les pronoms de la troifiéme perfonne ; ille % HUyillpfdy il^elk, luy^&c. Et de ceux-cy il
+Et pour n*eftre pas obligé non plus de re^ peter les noms des autres perfonnes ou des autres chofes dont on parle, ils ont inuenté les pronoms de la troifiéme perfonne ; ille %
+HUyillpfdy il^elk, luy^&c. Et de ceux-cy il
 
 Digitized by
 
@@ -1065,11 +1143,13 @@ Ces pronoms faifant l'office des autres noms, en ont aufli les proprietez : Comm
 
 Les nombres finguiier & plurier: Ie % n$Hs> Tu, vous: mais en François on fe ferc ordinairement du plurier vous au lieu <kt finguiier tu ou toy , lors mefme que Ton parle à vne feule perfonne : Kous estes vt* homme de promejfe.
 
-Les genres , ily elle , mais le pronom de la première perfonne eft toufîours commun. Et cetuy de la féconde aufli hors F Hébreu, & les Langues qui l'imitent , o& le mafeulin WIN cft diftingué du féminin.
+Les genres , ily elle , mais le pronom de la première perfonne eft toufîours commun. Et cetuy de la féconde aufli hors
+F Hébreu, & les Langues qui l'imitent , o& le mafeulin WIN cft diftingué du féminin.
 
 Les cas, Ego , moy. Et mefme nous auons déjà dit en paflantque les Langues qui n'ont point de cas dans les noms, en ont fouuent dans les pronoms.
 
-C'eft ce que nous voyons en la noftre, où Ton peut côfidercr les pronoms félon trois vfages que nous marquerons par cette Ta-
+C'eft ce que nous voyons en la noftre, où
+Ton peut côfidercr les pronoms félon trois vfages que nous marquerons par cette Ta-
 
 Digitized by
 
@@ -1141,7 +1221,8 @@ $x Grammaire generaiî pour eftre mis auant les verbes, fe mec aufE après les v
 Et ainfi quand k verbe eft à l'Impératif, il faut mettre moj , au lieu de me. Parité moy. Menez. - moy. C'eft i quoy Monsieur de Vaugelas femble n'auoir pas pris - garde, puis que cherchant la raifon pourquoy on èktmencz^-V y y Se qu'on ne dit pas men*z»-m*j % il*i'en a point trouué d'autre que La cacophonie. Au lieu qu'eftant clair que moy ne fe peut point apoftropher, il fSuidroit afin qu'on puft dire , mene^-my^ qu'on puft dire, menez»-me y comme on peut èitzmenez^-ïy , parce qu'on peut ,dire mettez^le. Or meneK-me n'eft pas François^ &: par confequent menez^-my ne 1 eft pas suffi.
 
 La 3. remarque eft que qu ad les proxiôs font auant les verbes ou après les verbes à l'Imper, onnemetpointaudatif la particules.
-Vous me donner Donnez^-moy y & non pas, Donnez, à moy. Si ce n'eft qu'on en redouble le pronom , où l'on adjoufte ordinairement mcfmt , qui ne fe j oint aux pronom»
+Vous me donner Donnez^-moy y & non pas,
+Donnez, à moy. Si ce n'eft qu'on en redouble le pronom , où l'on adjoufte ordinairement mcfmt , qui ne fe j oint aux pronom»
 
 Digitized by Google
 
@@ -1149,10 +1230,12 @@ ET R AIS O'N-Ne's. ,65
 
 qu'en la troifiefme forme : Dites le moy à moy: Je vous le donne à vous. lime le pro~ ptetàmoy-meffne: Dittes-leur k eux-mef. mes: Trompe^-la eUe-mefme ; Dittes-luy 4 tlle-mefme.
 
-La 4. eft y que dans le pronom il > le no~ minatif il on elle >ôc l'accufatif le ou la, fc Jifent indifféremment de toutes forces dç çhofes,£u lieu.que le datif, l'ablatif, le gcukif, 8c le pronom/o* ,fa, qui tient lieu du génitif, ne fe doiuent dire ordinairement que des pçrfbnnes.
+La 4. eft y que dans le pronom il > le no~ minatif il on elle >ôc l'accufatif le ou la, fc
+Jifent indifféremment de toutes forces dç çhofes,£u lieu.que le datif, l'ablatif, le gcukif, 8c le pronom/o* ,fa, qui tient lieu du génitif, ne fe doiuent dire ordinairement que des pçrfbnnes.
 
 Ainfi l'on dit fortfrien ^d'vne mai/on de campagne: Elle e& belle, je larendray belle: piais ceft mal parler que de dire i le luy ay adjoullévn pavillon. le ne puis vtme fans file. C* e$l pour £ amour d* elle que je quitte fouuent la ville* Sa fituation me plaiïl.
-Pour bien parljçr il faut dire- Vy ayadjouté vn pauillonJene puis viflre fans cela,ou y fans le diuerttjfement que fj prens. Elle e& faufe que je quitte fouuept la ville. La fi* Mationm en plflift.
+Pour bien parljçr il faut dire- Vy ayadjouté vn pauillonJene puis viflre fans cela,ou y fans le diuerttjfement que fj prens. Elle e& faufe que je quitte fouuept la ville. La fi*
+Mationm en plflift.
 
 le fçay bien que cette règle peut fouffrir des exceptions. Cari, les mots qui iL. gnifient vne multitude de perfonnes corn- ' nie EgUfe^peuple^mpagnieyny font poinf jGijets.
 
@@ -1166,7 +1249,8 @@ les regarde comme des perfonnes , par vne iïgure quon appelle Profopopée . 3 o
 
 3 . Les chofesfpirituelics v comme U volonté > la vertu, la vérité, peuuent fouffrir les expreflîons perfonnelles > & je ne crojr pas que ce fuft mal parler que de dire: L V mour de Dieu a fa mouuemens >fef defirs* fesjoyes, aujft bien que l'amour du monde; faymevniquement U vérité :ïay des ardeurs pour elle* que je ne puis exprimer. _ x
 4. LVfage aautorifé qu'on- (è férue du
-pronom fon eades chofestoutà fait propres ou elTentielles à celles dont on parle* Ainfi Ton dit optvne rimer e eft fortie de fou lit i qa'vn chenal a rompu fa bride, a mangé fon auoine> parce que Ton confîdere lauoine comme vne nourriture tout à fait propre au cheuâl. Que chaque chofe fuit l'inftintt de fa nature ^ue chaque chofe doit eftre en fon lieu : quvne maifou eft tombée d* elle -me fine \ n'y ayant rien de pluseflentiel à vne chofe ^ue ce quelle eft. Et cela :ine feroit croire que cette règle n'a pas de lieu dans les difeours de feience, où l'on ne parle que de ce qui eft propre aux chofes.: ^t qu'ainlî Ton peut dire dvn mot :fafi~ gwfieçtkit- principale eft telle* Et d'va
+pronom fon eades chofestoutà fait propres ou elTentielles à celles dont on parle*
+Ainfi Ton dit optvne rimer e eft fortie de fou lit i qa'vn chenal a rompu fa bride, a mangé fon auoine> parce que Ton confîdere lauoine comme vne nourriture tout à fait propre au cheuâl. Que chaque chofe fuit l'inftintt de fa nature ^ue chaque chofe doit eftre en fon lieu : quvne maifou eft tombée d* elle -me fine \ n'y ayant rien de pluseflentiel à vne chofe ^ue ce quelle eft. Et cela :ine feroit croire que cette règle n'a pas de lieu dans les difeours de feience, où l'on ne parle que de ce qui eft propre aux chofes.: ^t qu'ainlî Ton peut dire dvn mot :fafi~ gwfieçtkit- principale eft telle* Et d'va
 
 Triangle;
 
@@ -1174,9 +1258,12 @@ Triangle;
 
 Digitized by Google
 
-1 t HAIS tfN nb'b. 6$ Triangle: fon fins grand cofté eft celuy qui fouftient fon fin* grand angle*
+1 t HAIS tfN nb'b. 6$
+Triangle: fon fins grand cofté eft celuy qui fouftient fon fin* grand angle*
 
-Il peut y auoir encore d'autres difïïcultez fur eetce règle, ne l'ayant pas allez méditée pour rendre raifon de tout ce qu'on y peut oppofer. Mais au moins il eft certaine que pour bien parler on doit ordinairement y prendre garde, & que ceft vue faute de la négliger , fi ce n'eften des phrafes qui font autorifées par i'vfage r ou fi Ton' n'en a quelque raifon particulière. M r de Vaugelas^neanmoins ne Ta pas remarquée} mais vne autre toute lemblable touchant le JQniy qu'il monftre fort bien ne fedire que des perfonnes y hors le nominatif &c Faccufatif^^.
+Il peut y auoir encore d'autres difïïcultez fur eetce règle, ne l'ayant pas allez méditée pour rendre raifon de tout ce qu'on y peut oppofer. Mais au moins il eft certaine que pour bien parler on doit ordinairement y prendre garde, & que ceft vue faute de la négliger , fi ce n'eften des phrafes qui font autorifées par i'vfage r ou fi Ton' n'en a quelque raifon particulière. M r de
+Vaugelas^neanmoins ne Ta pas remarquée} mais vne autre toute lemblable touchant le JQniy qu'il monftre fort bien ne fedire que des perfonnes y hors le nominatif &c
+Faccufatif^^.
 
 Iufques icy nous auons expliqué les pronoms principaux & primitifs : mais il s'en forme d'autres qu'on appelle polfeflîfsy de mefme forte que nous auons dit qu'il fe faifoit des adjectifs des noms qui fignifienc des fubftanccs, en y adjouftant vne fignification confufe : comme de terre , terreftre.
 Ainfi meus , mon y fignifie diftin&emenc tnoy y & confufément quelque choie qui m'appartient 8c qui eft à moy* Mens liber mon liure, c'eft à dire, le lime de moy> comme le difent ordinairement les Grecs,
@@ -1212,7 +1299,8 @@ Ce qu'il a de propre eft que la proportion dans laquelle il entre ( qu'on peut a
 On ne peut bien entendre cecy, qu'on ne
 
 * fe fbuuicnne de ce que nous auons dit des le
-commencement de cedifeours : qu'en toute propofition il y a vn fu jet, qui eft ce dont on affirme quelque chofe,& vn attribut, qui eft ce qu'on affirme de quelque chofe. Mais ces deux termes peuuent eftre ou fimples , comme quand je dis , Dieu eft bon, ou compofez, comme quand je dis: Vn habile M agi sir at est vn hommevtile *l<t République. Car ce dont j'affirme n' eft pas * feulement vn magiftrat , mais vn habilâ magistrat .Et ce que j'affirme n'eft pas feulement qu'il eft homme, mais qu'il eft homme vtile à la République.
+commencement de cedifeours : qu'en toute propofition il y a vn fu jet, qui eft ce dont on affirme quelque chofe,& vn attribut, qui eft ce qu'on affirme de quelque chofe. Mais ces deux termes peuuent eftre ou fimples , comme quand je dis , Dieu eft bon, ou compofez, comme quand je dis: Vn habile M agi sir at est vn hommevtile *l<t
+République. Car ce dont j'affirme n' eft pas * feulement vn magiftrat , mais vn habilâ magistrat .Et ce que j'affirme n'eft pas feulement qu'il eft homme, mais qu'il eft homme vtile à la République.
 
 Cette vnion de plufieurs termes dans le fu jet Se dans l'attribut , eft quelquefois telle, qu'elle n'empefche pas que la proportion ne foit fimple, ne contenant en foy qu vn feul jugement, ou affirmation, came
 
@@ -1226,9 +1314,12 @@ Digitized
 
 quand je dis: La valeur £ Achille a eftê cattfe de la prife de Troye. Ce quiarriuc; toutîouLs coûtes les fois , que des deux fubûacifs qui entrée dans le fujet ou l'attribue de la proportion, l'vn eft regy par l'autre.
 
-M ais d'autrefois auffi ces fortes de proposions dont le fujet ou l'attribut font com pofez de pluiîeurs termes , enferment^ au moins dans noftre cfprit, plufieurs juge* mens dont on peut faire autant.de proportions : Comme quand je dis} DieuinmfibU a crée le monde vifible: il fepafïè trois jjugemens dans mon efprit renfermez danscette proportion. Car je juge premièrement que Dien efiinmfible. x. Qnilacrtc U monde. 3. QUc lemond; t fi vifible. Et de ces trois proportions y la féconde eft la principale & l'eflentielle de la proportion.^ Mais la première & la troiréme ne font qu- incidentes , & ne font quapartie de la. principale, dont la première en compofelefbjet,,& la féconde l'attribut..
+M ais d'autrefois auffi ces fortes de proposions dont le fujet ou l'attribut font com pofez de pluiîeurs termes , enferment^ au moins dans noftre cfprit, plufieurs juge* mens dont on peut faire autant.de proportions : Comme quand je dis} DieuinmfibU a crée le monde vifible: il fepafïè trois jjugemens dans mon efprit renfermez danscette proportion. Car je juge premièrement que Dien efiinmfible. x. Qnilacrtc
+U monde. 3. QUc lemond; t fi vifible. Et de ces trois proportions y la féconde eft la principale & l'eflentielle de la proportion.^
+Mais la première & la troiréme ne font qu- incidentes , & ne font quapartie de la. principale, dont la première en compofelefbjet,,& la féconde l'attribut..
 
-Or ces propofitions incidentes font fouuent dans noftre efprit, fans eftre exprimées par des paroles, comme dans l'exemple propofé. Mais quelquefois auffi on les marque expreflement ; & c*eft à quoy fert Jfc relatif: comme quand je réduis lemefme exemple à ces termes : Dit* Q£i c&
+Or ces propofitions incidentes font fouuent dans noftre efprit, fans eftre exprimées par des paroles, comme dans l'exemple propofé. Mais quelquefois auffi on les marque expreflement ; & c*eft à quoy fert
+Jfc relatif: comme quand je réduis lemefme exemple à ces termes : Dit* Q£i c&
 
 Digitized by Googl
 
@@ -1238,7 +1329,10 @@ inuifible a crée le monde Qjr i e& vifî-* ble.
 
 Voila donc ce que noufr auons dit eftrc* propre au Relatif , de faire que la propofïtion dans laquelle il entre, puiffe faire partie du fujet ou* de l'attribut d'vne autres proportion*.
 
-le dis premièrement que Te relatif fait: que la propofitioa où il entre y peutf*tre v &c. parce que celar n'arriue pas toujours,, ces proportions où eft le relatif ^demeurant quelquefois abfolucs j^quoy qu'alors* le dilcours ne foie pas acheué* Commet quand je dis Amplement : Dieu qui eft Saint : Vn homme qui aime Dieu. Surquoyr il faut remarquer que lors qu'on joint en*- femble deux noms, dont l'vn n'eftpasen* regime^mais conuient auec Fautre^oit pac Appofition, comme Vrbs Roma>(o\t comme ad j e&if, comme D eus fanftus , fur tout? fi céc adje&if eft vn participe , canis furrens: toutes ces façons de parler enferment: le relatif dans le fens , & le peuuent refoudre par le relatif :Vrbs qu* dicitur Roma» De tt s quiefi fanftus "y C anis quicurrit. Et qu'il dëpsd du génie des Langues de fe feruir de l'vne ou de l'autre manière* Et ainfi; nous voyons qu'en Latin on employé d'ordinaire le participe i Video canem çurrtn*
+le dis premièrement que Te relatif fait: que la propofitioa où il entre y peutf*tre v &c. parce que celar n'arriue pas toujours,, ces proportions où eft le relatif ^demeurant quelquefois abfolucs j^quoy qu'alors* le dilcours ne foie pas acheué* Commet quand je dis Amplement : Dieu qui eft
+Saint : Vn homme qui aime Dieu. Surquoyr il faut remarquer que lors qu'on joint en*- femble deux noms, dont l'vn n'eftpasen* regime^mais conuient auec Fautre^oit pac
+Appofition, comme Vrbs Roma>(o\t comme ad j e&if, comme D eus fanftus , fur tout? fi céc adje&if eft vn participe , canis furrens: toutes ces façons de parler enferment: le relatif dans le fens , & le peuuent refoudre par le relatif :Vrbs qu* dicitur Roma»
+De tt s quiefi fanftus "y C anis quicurrit. Et qu'il dëpsd du génie des Langues de fe feruir de l'vne ou de l'autre manière* Et ainfi; nous voyons qu'en Latin on employé d'ordinaire le participe i Video canem çurrtn*
 
 Digitized by Google
 
@@ -1260,7 +1354,8 @@ Digitized by Google
 
 ET RÂISO N N iV.
 
-trc partie y comme s'il y auoit : Ego ayn<r quem> ou Ego fum amans quetn. Etdemelme. Cnjtis cœhitn fedes eSl : duquel le ciel ettlethrofne. Ce qui eft toufîours commt fi Ton difoit; Cœlum efi fedes cujfss- Le Ciel cil le throf ne duquel.
+trc partie y comme s'il y auoit : Ego ayn<r quem> ou Ego fum amans quetn. Etdemelme. Cnjtis cœhitn fedes eSl : duquel le ciel ettlethrofne. Ce qui eft toufîours commt fi Ton difoit; Cœlum efi fedes cujfss- Le
+Ciel cil le throf ne duquel.
 
 I^eanmoins dans ces rencontres met mes ^ on met toufîours le relatif à la tête de la proportion ( quoy que félon le fens il ne deuft eftre qu'à la fin ) fi ce neft qu'il foit gouuerné par vne prepofition. Car la prepofition précède au moins ordinairement : Deus a quo mundus eSl conditus : Dieu par qui le monde a efté créé*
 
@@ -1270,11 +1365,13 @@ La première eft vne façon de parler fort ordinaire dans la Langue Hébraïque,
 
 7 2, Grammaire générale
 
-l'vnion de la proportion aucc vne autre i Se A autre vfage, qui eft de tenir la place du nom, ils l'expriment par le pronom demonftratif , comme s'il n'y auoit point de relatif : de forte qu'ils difent : que?» proji-€tt cum v entas. Et cela a pafle dans le Nou~ peau Teftamcnt, où S. Pierre faifant $ilufion à vn çaflage d'Ifaïe y dit de Iesvs->
+l'vnion de la proportion aucc vne autre i Se
+A autre vfage, qui eft de tenir la place du nom, ils l'expriment par le pronom demonftratif , comme s'il n'y auoit point de relatif : de forte qu'ils difent : que?» proji-€tt cum v entas. Et cela a pafle dans le Nou~ peau Teftamcnt, où S. Pierre faifant $ilufion à vn çaflage d'Ifaïe y dit de Iesvs->
 
 More ejns fanaù eftis. Les Grammairiens n'ayant pas bien diftinguéees deux vfàges du relatif, n'ont peu rendre aucune raifort de cette façon de parler, & ont efté réduits i dire que c'eftoit vn Plcinfifme&'tdiàitç; ▼ne fuperfluité inutile..
 
-La icconde qu'on peut expliquer par ce principe eft la célèbre difpute entre les Grammairiens, touchant la nature de grec , & du fHod, Latin après vn verbes comme quand Ciceron dit : Non t 'tbi obji-€%o oHodhominem fpcliaftt i ce qui eft encore plus commun das les Auteurs de la balle latinité, qui difent prcfque toùfiours par
+La icconde qu'on peut expliquer par ce principe eft la célèbre difpute entre les
+Grammairiens, touchant la nature de grec , & du fHod, Latin après vn verbes comme quand Ciceron dit : Non t 'tbi obji-€%o oHodhominem fpcliaftt i ce qui eft encore plus commun das les Auteurs de la balle latinité, qui difent prcfque toùfiours par
 
 ?uody ce qu'on diroit plus élégamment par infinitif. Duo quod telles eft rotund** yoxiXydicotelltirem ejfe rot un dam. Lesvns prétendent que ce quod eft vn aduerbe oir conjonction > & les autres que c'eft le relaliî mefine qui; qn^ quodJPovu: moy j e cr oy
 
@@ -1282,14 +1379,18 @@ Digitized by Google
 
 ET ItAlSONNEE. 75
 
-qjie c'eft le relatif , mais dépouillé de Ion vfage de- pronom ,.& ne retenant quefon autre vfage d'vnir la propoficion où il fe trouue , à vue autre j comme nous venons de dire de l'Hebraïfme, quem projicit cum Sientus. Car dans ce partage de Ciceron:
-Non tibi objicio quod hominem fpoliafîi; ces derniers mots , hominem fpoliafti^ font vne propofïtion entière : où le quod qui la précède n'adjoufte rien, Se ne fuppofe pour aucun nom ; mais tout ce qu'il fait, eff que cette propolition n'eft que partie de la proportion entière : Non tibi objicio quod ho* minem fholia&i : au lieu que fans le quod 9 ellefubufteroit par elle-mefme, ôc feroit toute feule vne propolition. Ccft ce que nous pourrons encore expliquer en parlant ât l'infinitif des verbes , où nous à ferons voir auffi que c'eft la manière de refbudre le que des François, ( qui vient de ce quod ) comme quand on dit , je fappofe que vous ferez, fage } le vous dis que vous auez, tort* Car ce que eft là tellement dépouillé de la nature de pronom , qu'il n'y fait office que de conjonûion, laquelle fait voir que çe$ propontions, vohs ferez, fage > vous auez* tort , ne font que partie des propositions entières, je fuppofe > Sec. je vous dis* Seç. . 3. N#us yenons de marquer deux rençonç
+qjie c'eft le relatif , mais dépouillé de Ion vfage de- pronom ,.& ne retenant quefon autre vfage d'vnir la propoficion où il fe trouue , à vue autre j comme nous venons de dire de l'Hebraïfme, quem projicit cum
+Sientus. Car dans ce partage de Ciceron:
+Non tibi objicio quod hominem fpoliafîi; ces derniers mots , hominem fpoliafti^ font vne propofïtion entière : où le quod qui la précède n'adjoufte rien, Se ne fuppofe pour aucun nom ; mais tout ce qu'il fait, eff que cette propolition n'eft que partie de la proportion entière : Non tibi objicio quod ho* minem fholia&i : au lieu que fans le quod 9 ellefubufteroit par elle-mefme, ôc feroit toute feule vne propolition. Ccft ce que nous pourrons encore expliquer en parlant ât l'infinitif des verbes , où nous à ferons voir auffi que c'eft la manière de refbudre le que des François, ( qui vient de ce quod ) comme quand on dit , je fappofe que vous ferez, fage } le vous dis que vous auez, tort*
+Car ce que eft là tellement dépouillé de la nature de pronom , qu'il n'y fait office que de conjonûion, laquelle fait voir que çe$ propontions, vohs ferez, fage > vous auez* tort , ne font que partie des propositions entières, je fuppofe > Sec. je vous dis* Seç. . 3. N#us yenons de marquer deux rençonç
 
 G
 
 Digitized
 
-74 Grammaire gênerais tres,oùle relatif perdant fon vfage de pranô, ne retient que celuy d' vnir deux proposions enfemble. Mais il lcm b le au contraire que les Latins fe feruent fbuuët du relatif, en ne luy donnant prefque que la force d'vn pronom demonftratif,& luy iaifTant fort peu de fon autre vfage , de lier la proportion dans laquelle on l'employé, à vne autre propofition. Ceft ce qui f^ic qu'ils cômencent tant de périodes par le relatif, qu'on ne fçauroit traduire dans les langues vulgaires, que par le pronom démontera* tif , parce que la force du relatif, comme jrelatif ,y eftant prefque toute perdue, on t rouueroit effrange qu'on y en mift vn. Par exemple. Pline commence ainfi fon Panégyrique: 2? acfapieter,P.C- majores in± ttitmrmt) vt rernm agendartim , ita dicen* di initiant k precatiombus capere ,<jHodni-Titt jyfithtlejtiû prouidenter hommes fine Dtornm irnmortaliumope^ confilio , honore^ attfpicarentar : Qvr mos^cut potins yuan*.
+74 Grammaire gênerais tres,oùle relatif perdant fon vfage de pranô, ne retient que celuy d' vnir deux proposions enfemble. Mais il lcm b le au contraire que les Latins fe feruent fbuuët du relatif, en ne luy donnant prefque que la force d'vn pronom demonftratif,& luy iaifTant fort peu de fon autre vfage , de lier la proportion dans laquelle on l'employé, à vne autre propofition. Ceft ce qui f^ic qu'ils cômencent tant de périodes par le relatif, qu'on ne fçauroit traduire dans les langues vulgaires, que par le pronom démontera* tif , parce que la force du relatif, comme jrelatif ,y eftant prefque toute perdue, on t rouueroit effrange qu'on y en mift vn. Par exemple. Pline commence ainfi fon Panégyrique: 2? acfapieter,P.C- majores in± ttitmrmt) vt rernm agendartim , ita dicen* di initiant k precatiombus capere ,<jHodni-
+Titt jyfithtlejtiû prouidenter hommes fine
+Dtornm irnmortaliumope^ confilio , honore^ attfpicarentar : Qvr mos^cut potins yuan*.
 Confnliy ajft quando magis v fur pandas colepdttfîjveeft, &c.
 
 I) eft certainque ce j^ffi, commence pliU tojX vnenouuelle période, qu'elle ne joint çelie-cy à la précédente ; d'où vient mpfinc «qu'il eft précédé d'vn ppint : Et ceft pour* ^up/.ço traduif^tnt cela enf rançois à on $ç
@@ -1298,13 +1399,17 @@ Digitized by Google
 
 ET K AlS O N NE'E. 7$
 
-mettrait jamais : Laquelle cou fiante , mais} Cette coufiume > commençant ainfi la féconde période : Et far qui cette covstvme doit- elletfire plufîoft obferue'e* qui f ar vn ConfuL Sec.
+mettrait jamais : Laquelle cou fiante , mais}
+Cette coufiume > commençant ainfi la féconde période : Et far qui cette covstvme doit- elletfire plufîoft obferue'e* qui f ar vn ConfuL Sec.
 
-Ciceron eft plein de femblaWes exemples. Orat. 5. in Verrem. Jtaque alù dues Romani ne cognofetrentur > capitibus ob~ Holut i s à carcere ad faltim* atqtte ad nteem rapiebantur : aljj cum à multis ciuibus £c~ fnanisrecognofcerentur 3 ab omnibus defenderentur yfecurtferiebantur. Qvo r vm egg deacerbijfima morte * crudelijjimoque cruciaw dicam* cum eum locum traftare ccepe~ ro. Ce qmrum * Ce traduirai: en François comme s'il y auoic, de tllorum morte.
+Ciceron eft plein de femblaWes exemples. Orat. 5. in Verrem. Jtaque alù dues
+Romani ne cognofetrentur > capitibus ob~
+Holut i s à carcere ad faltim* atqtte ad nteem rapiebantur : aljj cum à multis ciuibus £c~ fnanisrecognofcerentur 3 ab omnibus defenderentur yfecurtferiebantur. Qvo r vm egg deacerbijfima morte * crudelijjimoque cruciaw dicam* cum eum locum traftare ccepe~ ro. Ce qmrum * Ce traduirai: en François comme s'il y auoic, de tllorum morte.
 
 Chapitre IX.
 
-Examen d'vne Règle de la Langue Françoife : qui cfl q»on ne doit pas mettre U JL elat if après vn nom fans article.
+Examen d'vne Règle de la Langue Françoife : qui cfl q»on ne doit pas mettre U
+JL elat if après vn nom fans article.
 
 CE qui «n'a porté à entreprendre d'exa-. miner cette Regle,eft qu elle me donne iu jet de parler en payant de beaucoup de cl\ofe& alfez importantes pour bien rai* &nnec fur les langues, qui m -obligeroient
 
@@ -1346,7 +1451,8 @@ Digitized by Googl
 
 B T R A ISOKN EE, 79
 
-(ans article eft déterminé par quclqu autre chofe. Mais quand je dis par quelque autre chofe, je n y comprens pas le 7*0 que Von y joint. Car fi on l'y comprenoit, on ne pecheroit jamais contre cette règle, puis qu'on pourroit toufiours dire qu'on n'employé vn qm après vn nom fans article,que dans vne taçon déparier déterminée, parce qu'elle auroit efte déterminée par le qai mefme.
+(ans article eft déterminé par quclqu autre chofe. Mais quand je dis par quelque autre chofe, je n y comprens pas le 7*0 que
+Von y joint. Car fi on l'y comprenoit, on ne pecheroit jamais contre cette règle, puis qu'on pourroit toufiours dire qu'on n'employé vn qm après vn nom fans article,que dans vne taçon déparier déterminée, parce qu'elle auroit efte déterminée par le qai mefme.
 
 Ainfî pour rendre raifon de prefquetout ce qu'on peut oppofer à cette règle, il ne faut que confîderer les diuerfes manières dont vn nom fans article peut cftre détèr-i
 
@@ -1361,10 +1467,12 @@ Digitized by
 Se Grammaire générale point contre la règle de dire : Ciel qni con* noijfcz* mes maux. Soleil qni voyez* tontes chvfes.
 
 3. Ce ^quelque , placeurs , les noms de
-nombre, comme deux* trois, &c. tont> nul* AHcun> Sec. déterminent aufli bien que les articles. Cela eft trop clair pour s'y arrefter.
+nombre, comme deux* trois, &c. tont> nul*
+AHcun> Sec. déterminent aufli bien que les articles. Cela eft trop clair pour s'y arrefter.
 
 4. Dans lespropofîtions negatiues y les
-termes fur lefquels tombe la négation, font déterminez à eftre pris gehcralement par la négation mefme, dont le propre eft de tout ofter. C'eft la raifon pourquoy on dit affirmatiuement auec Particle : Il a de l'argent* dfi cœur , de la charité» de l'ambition >ôc negatiuement fans article. // ri a foint d % argent , de cœur > de charité \ d' ambition* Et c eft ce qui monftre auffi que ces façons déparier ne font pas contraires à la règle: // ri y a point d'injafiice qu'il ne commette.
+termes fur lefquels tombe la négation, font déterminez à eftre pris gehcralement par la négation mefme, dont le propre eft de tout ofter. C'eft la raifon pourquoy on dit affirmatiuement auec Particle : Il a de l'argent* dfi cœur , de la charité» de l'ambition >ôc negatiuement fans article. // ri a foint d % argent , de cœur > de charité \ d' ambition*
+Et c eft ce qui monftre auffi que ces façons déparier ne font pas contraires à la règle: // ri y a point d'injafiice qu'il ne commette.
 Jl ri y a homme qmfçache cela. Ny mefme celle-cy. Efi-il ville dans le Roy attme qui foit fins obéijfante ? Parce que l'affirmation auec vn interrogant fe réduit dans le feos à vue négation. Il ri y a point de ville qui foit pins obéijfante.
 
 5 • C'eft vne règle de Logique très- véritable, que dans lespropofîtions affirmatiues le lujet attire à foy l'attribut, ceftà
@@ -1378,7 +1486,8 @@ dire ,1e détermine. D où vient que ces raifonnemens font faux.L'homme eft anim
 6. Les mots, forte, efpece , genre & fem-
 blables , déterminent ceux qui les fuiuent; qui pour cette raifon ne doiuent point auoir d'article. Vne forte de fruit, & non pas d'vn fruit. C'eft pourquoy c'eft bien dit j vne forte de fruit qui eft meur en hyuer. Vne ef+ pece de bois qui eft fort dur.
 
-j. La particule en dans le fensde Yvt Iztin^v iuit vtRex, il vit en Roy , enferme en foy-mefme l'article, valant autant que comme vn Roy , en la manière d'vn Roy.
+j. La particule en dans le fensde Yvt
+Iztin^v iuit vtRex, il vit en Roy , enferme en foy-mefme l'article, valant autant que comme vn Roy , en la manière d'vn Roy.
 C'eft pourquoy ce n'eft point contre la règle de dire. 77 agit en Roy qui fç ait régner.
 Il parle en homme qui fç ait fes affaires: c'eft à dire, comme vn Roy ou comme vn homme, &c.
 
@@ -1415,7 +1524,8 @@ ns toutes les Langues qui font marquez par les Prepofkions. C ett pourquoy je me
 
 Digitized
 
-$4 Grammaire générale cipaux de ceux qui font marquez par les Prepofitions de la Langue Françoifc , fans m'ooligcr à en faire vn dénombrement exa& , comme il feroit neceflairc pour vnç grammaire particulière.
+$4 Grammaire générale cipaux de ceux qui font marquez par les
+Prepofitions de la Langue Françoifc , fans m'ooligcr à en faire vn dénombrement exa& , comme il feroit neceflairc pour vnç grammaire particulière.
 
 le croy dono qu'on peut réduire les prin^ cipaux de ces rapports à ceux
 
@@ -1466,10 +1576,12 @@ Digitized by Google
 
 «:.T RAIS O NNe'e, gj
 
-7 II y a quelques remarques! faire fur les Prepofitions, tant pour toutes les Langues^ que pour la Françoifcen particulier.
+7 II y a quelques remarques! faire fur les
+Prepofitions, tant pour toutes les Langues^ que pour la Françoifcen particulier.
 La i. eft qu'on n a fuiuy en aucuneLangue fur le fujet desPrepofitions ce que la raifort auroit déliré , qui eft quvn rapport ne fufl: marque que par vne prepofition, & qu vne mefme prepofition ne marquait qu vn feul rapport. Car il arriue au contraire dans? toutes les Langues , ce que nous auons veu dans ces exemples pris de la Françoife, qu'vn mefme rapport eft lignifié par plu-. lieursprepolîtions, comme par dans % en, a;
 
-qu vne mefme prepofition, comme en> a, marque diuers rapports. Ceft ce qui caufe iouuent des obfcuritez dans la Langue Hébraïque, & dans le Grec de l'Efcriture qui eft plein d'Hebraïfmes, parce que les Hébreux ayant peu dePrepofîtions, ils les employentàdefortdifferens vfages. Ainfi la prepofition D, qui eft appellée affixe, parce quelle fe joint auec les Mots,fe prenant en plufieurs fens , les Efcriuains du Nouueau Teftament qui l'ont rendue par c*' itt i prennent aulîî cet °» our»,en des fens fort differens, comme on voit particulièrement dans S. Paul , où cet tu fe prend quelquefois pour par. Nemo pot eft diceretDomirtHdefw^ifi in SpirttH fantto:
+qu vne mefme prepofition, comme en> a, marque diuers rapports. Ceft ce qui caufe iouuent des obfcuritez dans la Langue Hébraïque, & dans le Grec de l'Efcriture qui eft plein d'Hebraïfmes, parce que les Hébreux ayant peu dePrepofîtions, ils les employentàdefortdifferens vfages. Ainfi la prepofition D, qui eft appellée affixe, parce quelle fe joint auec les Mots,fe prenant en plufieurs fens , les Efcriuains du
+Nouueau Teftament qui l'ont rendue par c*' itt i prennent aulîî cet °» our»,en des fens fort differens, comme on voit particulièrement dans S. Paul , où cet tu fe prend quelquefois pour par. Nemo pot eft diceretDomirtHdefw^ifi in SpirttH fantto:
 
 Digitized
 
@@ -1478,7 +1590,9 @@ Omma veftra in charitate fiant. Et encore en d'autres manières.
 
 La i. remarque eft que de & a , ne font pas feulement des marques du génitif & du datif, mais auffi des prepofitions qui feruent encore à d'autres rapports. Car quand on dit ; Il eft fort y de U ville, ou, // eft al. le A fa maifon des champs > de ne marqué pas vn génitif, mais la prepofition ab ou ex, egreffus eft ex vrbe. Et a ne marque pas vn datif, mais la prepofition in. abiit in villam fiant.
 
-La 3. eft qu'il faut bien diftinguer ces Cinq prepofitions, dans, hors , fus , fotts, attant, de ces cinq mots qui ont la mefme Unification , mais qui ne font point prepofitions , au moins pour l'ordinaire» dedans, dehors y dejftts, défions, auparavant.
+La 3. eft qu'il faut bien diftinguer ces
+Cinq prepofitions, dans, hors , fus , fotts, attant, de ces cinq mots qui ont la mefme
+Unification , mais qui ne font point prepofitions , au moins pour l'ordinaire» dedans, dehors y dejftts, défions, auparavant.
 
 Le dernier de ces mots eft vn aduçrbe qui fc met abfoluroent , & nom deuantles noms. Car l'on dit bien : // eftoit venu aufarauant j mais il ne faut pas dire : // eftoit •venu auparauantdifner, mais auantdifner, ouauant que dedifner. Et pour les quatre autres , dedans , dehors , dejj'us , défions , je croy que ce font des noms,comme il fe voie jPnce qu'ony joint prefque toufioure l'ai-
 
@@ -1488,7 +1602,8 @@ ET HAIS ONNe'e, $j
 
 ticlc le dedans, le dehors, au dedans* an dehors ; & qu'ils regifl'ent le nom qui les fuit au génitif, qui eft le régime des noms fubftantifs; au dedans de U tnaifon > an dejftù dntoift.
 
-Il y a néanmoins vne exception que Monfieur de Vaugelas a judicieufement remarquée,quieftique ces mots redeuiennent prepofitions , quand on met enfemblc les deuxappofez , & qu on ne joint le nom
+Il y a néanmoins vne exception que
+Monfieur de Vaugelas a judicieufement remarquée,quieftique ces mots redeuiennent prepofitions , quand on met enfemblc les deuxappofez , & qu on ne joint le nom
 
 3u au dernier: comme, la pefte eft dedans & efaors la ville; Il y a des animaux dejjta & dejfous la terre.
 
@@ -1502,11 +1617,13 @@ Chapitre XI.
 
 Des Aduerbes.
 
-LE defir que les hommes ont d'abréger le difcours , eft ce qui a donne lieu aux Aduerbes.Car la piufpart de ces particules ne font que pour lignifier envnfeul mot, ce qu'on ne pourroit marquer que par vnc prepofition & vn nom : comme fapienter, iagement, pour cum fapientia y z\xtc fageffc: h odie pour in hoc die, aujourd'huy.
+LE defir que les hommes ont d'abréger le difcours , eft ce qui a donne lieu aux
+Aduerbes.Car la piufpart de ces particules ne font que pour lignifier envnfeul mot, ce qu'on ne pourroit marquer que par vnc prepofition & vn nom : comme fapienter, iagement, pour cum fapientia y z\xtc fageffc: h odie pour in hoc die, aujourd'huy.
 
 Et ceft pourquoy dans les Langues vulgaires, la piufpart de ces aduerbes s'expliquent d'ordinaire plus élégamment par le nom auec la prepofition : ainfi on dira plûtoft auec fagejfe , auec prudence , auec or~ gueil, auec modération , que fagement » prudemment j orgueilleufement, modérément, quoy qu'en Latin au contraire il foit d'or* dinaire plus élégant de fe feruir des Ad-, nerbes.
 
-De là vient auffi qu'on prend fouuent pour aduerbes ce qui eft vn nom. Comme infiar en Latin, comme primum, ou primo, partim, Sec. V. Nou. Meth. Lat. Et en François defftu, dejfom, dedans, qui font de vrays noms,comme nous l'avions fait voir au Chap. précèdent. ;: , Mais parce que ces particules fe joignent
+De là vient auffi qu'on prend fouuent pour aduerbes ce qui eft vn nom. Comme infiar en Latin, comme primum, ou primo, partim, Sec. V. Nou. Meth. Lat. Et en
+François defftu, dejfom, dedans, qui font de vrays noms,comme nous l'avions fait voir au Chap. précèdent. ;: , Mais parce que ces particules fe joignent
 
 Digitized by Google
 
@@ -1520,7 +1637,8 @@ Chapitre XII. * \ -,
 
 & ejfenttel. ' '
 
-IVfques icy nous auons expliqué les mots qui fienifient les objets des penfées. Il refte de parler de ceux qui fignifient Ja manière des penfées,qui font les Verbes, les Conjonctions, Se les Interjections.
+IVfques icy nous auons expliqué les mots qui fienifient les objets des penfées. Il refte de parler de ceux qui fignifient
+Ja manière des penfées,qui font les Verbes, les Conjonctions, Se les Interjections.
 
 La connoiflance de la nature du Verbe dépend de ce que nous auons dit au commencement de ce difcours,que le jugement que nous faifons des chofes (comme quand je dis, la terre eft ronde) enferme neceffaire^ ment deux termes ; Pvn appellé fu jet, qui eft ce dont on affirme, comme, terre j ôc l'autre appellé attribut, qui eft ce qu'on affirme , comme ronde : Et dé plus la liaifon entre ces deux termes, qui eft proprement l'action de noftre efprit qui affirme l'attribut du fuiet. .
 
@@ -1530,9 +1648,11 @@ H
 
 $6 GRA M M AIHE GENERALE
 
-nicre de noftre penfée , que d'en inuenter gui marquaient les objets de noftre pen-(ee.
+nicre de noftre penfée , que d'en inuenter gui marquaient les objets de noftre pen-
+(ee.
 
-Et c'eft proprement cequec'eftque le verbe, vn mot dont le principal vfage eft de fignifier l'affirmation : c'eft a dire , de marquée que le difeours où ce mot eft employé, eft le difeours d'vn homme qui ne cônçôit pas feulemët les chofes,mais qui en juge & qui les affirme. En quoy le verbe eft difthfgué de quelques noms qui fignifient auffi l'affirmation ; comme ajfirmans, affirmafio y parce qu'ils ne la fignifient qu'entant que par vne reflexion d'efprit elle eft deueiiu'c l'objet de noftre penfee; & ainfi ne marquent pas que celuyqui fefertde ces mots affirme, mais feulement qu'il conçoit Vne affirmation.
+Et c'eft proprement cequec'eftque le verbe, vn mot dont le principal vfage eft de fignifier l'affirmation : c'eft a dire , de marquée que le difeours où ce mot eft employé, eft le difeours d'vn homme qui ne cônçôit pas feulemët les chofes,mais qui en juge & qui les affirme. En quoy le verbe eft difthfgué de quelques noms qui fignifient auffi l'affirmation ; comme ajfirmans, affirmafio y parce qu'ils ne la fignifient qu'entant que par vne reflexion d'efprit elle eft deueiiu'c l'objet de noftre penfee; & ainfi ne marquent pas que celuyqui fefertde ces mots affirme, mais feulement qu'il conçoit
+Vne affirmation.
 
 - : I'ay dit que le principal vfage du Verbe
 eftoit de fignifier l'affirmation, parce aue nous ferons voir plus bas que l'on s'en tert encore pour fignifier d autres mouuemens de noftre ame > comme dejirer > prier T comtnanàer^ &c r Mais ce n'eft qu'en changeant d'inflexion & de Mode ; & ainfi nous ne confiderons leVerbe dans tout ceChâpitre que félon fa principale lignification, qui eft celle qu'il a a l'indicatif, nous referuant de parler des autres en vn autre endroit* . . J„
@@ -1544,7 +1664,8 @@ ET RAISONNE E. $1 \
 r Scion cela, Ton peut dire que le Verbe de luy- mefme ne deuroit point auoir d autre vfage, que de marquer la liaifon que nous faifons dans noftre efprit des deux termes d'vne proportion. Mais il n'y a que le verbe cfire qu'on appelle fubftantifqui foit demeuré dans cette fimplicitc, &: encore l'on peut dire qu'il n'y eft proprement demeuré que dans la troifiéme perfonne du prefent eft y ôcen de certaines rencontres.
 Car comme les hommes fe portent naturellement à abréger leurs exprefïïons,ils ont joint prefque toujours à l'affirmation d'autres lignifications dans vn mefme mot.
 
-i. Ils y ont joint celle de quelque attribut : de forte qu'alors deux mots font vne proportion : comme quand je dis: Petrtts vittit ,. Pierre vit : parce que le mot de vinit enferme feul l'affirmation, & de plus l'attribut d'eftre viuant } & ainfî c'eft la mefme chofe de dire Pierre vit , que de dire, Pierre efi viuant. Delà eft venue la grande diuerfitc de verbes dans chaque Langue ; au lieu que fi on s'eftoit contenté de donner au verbe la lignification générale de l'affirmation, fans y joindre aucun attribut particulier, on n'aurok eu befoin dans chaque Langue que d'vn feul Verbe, qui eft celuy qu'on appelle fubftantif.
+i. Ils y ont joint celle de quelque attribut : de forte qu'alors deux mots font vne proportion : comme quand je dis: Petrtts vittit ,. Pierre vit : parce que le mot de vinit enferme feul l'affirmation, & de plus l'attribut d'eftre viuant } & ainfî c'eft la mefme chofe de dire Pierre vit , que de dire, Pierre efi viuant. Delà eft venue la grande diuerfitc de verbes dans chaque
+Langue ; au lieu que fi on s'eftoit contenté de donner au verbe la lignification générale de l'affirmation, fans y joindre aucun attribut particulier, on n'aurok eu befoin dans chaque Langue que d'vn feul Verbe, qui eft celuy qu'on appelle fubftantif.
 
 H ij
 
@@ -1558,7 +1679,8 @@ Vn feul mot, comme quand je dis, vino^fedeo. Car ces verbes enferment dans euxme
 Je fois vivant , le fuis a fis. De là eft venue la différence des perfonnes, qui eft ordinairement dans tous les Verbes r
 
 3. Ils y ont encore joint vn rapport, aà
-temps, au regard duquel on affirme > de forte qu'vn feul mot , comme cœnafti , fi-* gnifie que j'affirme de celuy àquije parle, J'a&ion du fouper , non pour le temps prefentjmais pour le paffé.Et de là eft venue la diuerfité des temps, qui eft encore pour l'ordinaire commune à tous lès verbes.
+temps, au regard duquel on affirme > de forte qu'vn feul mot , comme cœnafti , fi-* gnifie que j'affirme de celuy àquije parle,
+J'a&ion du fouper , non pour le temps prefentjmais pour le paffé.Et de là eft venue la diuerfité des temps, qui eft encore pour l'ordinaire commune à tous lès verbes.
 
 La diuerfité de ces fignifications jointes en vn mefîntf mot, eft ce qui a empêché beaucou p de perfonnçs , d'ailleurs fort ha-
 
@@ -1572,7 +1694,8 @@ k D'autres, comme Buxtorfy ayant adjoufté la féconde, l'ont définy : Vox fie 
 
 D'autres s'eftant arreftez à la première de ces lignifications adjouftées, qui eft cel-
 
-attributs que les hommes ont joint à l'affirtnation dans vn mefme mot, font d'ordinaixe des aâions & des paffions , ont creu que TciTence du verbe confiftoit à fïgmfierdcf allions ou des paffions*
+attributs que les hommes ont joint à l'affirtnation dans vn mefme mot, font d'ordinaixe des aâions & des paffions , ont creu que
+TciTence du verbe confiftoit à fïgmfierdcf allions ou des paffions*
 - enfin Iules Cefar S<;aliger a creu trou-
 uer vn grand myftere dans fon liure des principes de la Langue Latine, en difant que la diftin&ion des chofes in permanent tes & fine nt es , en ce qui demeure & ce qui pafle jeftoit la vraye origine de ladiftinjftioo entre les Noms & lcsVerbes:lesnôs
 
@@ -1598,15 +1721,21 @@ Digitized by Google
 
 et ràisonne'e, " 5)J cle prétendre que fiuensne fignifiepas vne chofe qui pafle, auflï bien que finir.
 
-A quoy on peut adjoufter contre les deux premières définitions du Verbe, que les Participes fïgnifient aulli auec temps, puis qu'il y en a du prefent,du palfé & du futur, Kir tout en Grec. Et ceux qui croyent , non fans raifon, qu'vnVocatif eft vne vraye féconde perfonne, fur tout quand il a vne terminaifon différente du Nominatif,troulieront qu'il n'y auroit de ce cofté-là qu'vnc diflference du plus ou du moins entre lePai:- ticipe& le Verbe,
+A quoy on peut adjoufter contre les deux premières définitions du Verbe, que les
+Participes fïgnifient aulli auec temps, puis qu'il y en a du prefent,du palfé & du futur,
+Kir tout en Grec. Et ceux qui croyent , non fans raifon, qu'vnVocatif eft vne vraye féconde perfonne, fur tout quand il a vne terminaifon différente du Nominatif,troulieront qu'il n'y auroit de ce cofté-là qu'vnc diflference du plus ou du moins entre lePai:- ticipe& le Verbe,
 
-v Et ainfî laraifon elfentielle potirquoy vu Participe n'eft point vn verbe, c'eft qu'il ne Bgn&cpoint l'affirmation; d'où vient qu'il ne peut faire vnepropofition,cequieftle pronre du Verbe , qu'en y adjouftant vn verbe, c eft à dire, en y remettant ce qu'on en a ofté,en changeant le Verbe en participe. Carpourquoy eft-eeque Petrm viuit, I* terre vit> eft vne propofition , & que Petrm innens > Pierre viuant , n'en eft pas vne,fi vousn'yadjouftez^; Pctrus eft vivent , Pierre eft vinant\ fïnon parce que rmation qui eft enfermée dans viuit enaefté oftéepour en faire le participe vitiens. D où il paroift que l'affirmation qui fe trouue ou qui ne fe crouue pas dans v*
+v Et ainfî laraifon elfentielle potirquoy vu
+Participe n'eft point vn verbe, c'eft qu'il ne
+Bgn&cpoint l'affirmation; d'où vient qu'il ne peut faire vnepropofition,cequieftle pronre du Verbe , qu'en y adjouftant vn verbe, c eft à dire, en y remettant ce qu'on en a ofté,en changeant le Verbe en participe. Carpourquoy eft-eeque Petrm viuit,
+I* terre vit> eft vne propofition , & que Petrm innens > Pierre viuant , n'en eft pas vne,fi vousn'yadjouftez^; Pctrus eft vivent , Pierre eft vinant\ fïnon parce que rmation qui eft enfermée dans viuit enaefté oftéepour en faire le participe vitiens. D où il paroift que l'affirmation qui fe trouue ou qui ne fe crouue pas dans v*
 
 Digitized by Google
 
 $6 Grammaire générale mot , eft ce qui fait qu'il eft verbe ou qu'il n'eft pas verbe.
 
-Sur quoy on peut encore remarquer en pafTant, que l'Infinitif qui cft tres-fouuent nom, ainfi que nous dirons, comme lors ou'on dit , le boire, le manger , eft alors différent des Participes, en ce que les participes font des nomsadje<5tifs,&que l'Infinitif cft vn nom fubftantif , fait par abftra-#ion de cet adje&if ; de mcfme que de € an à i dus , fefait canâor ? &c de blanc vient blancheur. Ainfi rubet verbe, fïgnifie eft rouge y enfermant tout enfemble l'affirmation & l'attribut : rubens participe fignific Amplement rouge, fans affirmation j & r#- tere pris pour vn nom, fignifie rongeur.
+Sur quoy on peut encore remarquer en pafTant, que l'Infinitif qui cft tres-fouuent nom, ainfi que nous dirons, comme lors ou'on dit , le boire, le manger , eft alors différent des Participes, en ce que les participes font des nomsadje<5tifs,&que l'Infinitif cft vn nom fubftantif , fait par abftra-#ion de cet adje&if ; de mcfme que de € an à i dus , fefait canâor ? &c de blanc vient blancheur. Ainfi rubet verbe, fïgnifie eft rouge y enfermant tout enfemble l'affirmation & l'attribut : rubens participe fignific
+Amplement rouge, fans affirmation j & r#- tere pris pour vn nom, fignifie rongeur.
 
 Il doit donc demeurer pour confiant qu'à ne confiderer Amplement que ce qui eft cfientiel au Verbe, fa feule vraye définition cft , vox Jtgnificans affirmât ionem ; vn mot qui figntfie f affirmation. Car on ne fçauxoit trouucr de mot qui marque l'affirmation , qui ne foit Verbe ni de Verbe , qui ne férue à la marquer au moins dans l'Indicatif. Et il eft indubitable que fi on auoit innenté vn mot, comme feroit */^,qui marquait toufiours l'affirmation, fans auoir aucune différence ni de perfbnne , ni de ,<tcmp$; de forte que la diuerfité des per-
 
@@ -1625,7 +1754,8 @@ Car pour les autres, entant qu'ils en différent par l'vnion que les hommes ont 
 
 9$ Grammaire générale quelque attribut^ auecdefignation de la personne, dunombre y & du temps.
 
-Et Ton peut remarquer en partant que l'affirmation entant que conceue , pouuant eftre auiïi l'attribut du Verbe, comme dans le verbe affirmiez verbe fignifie deux affirmations, dont l'vne regarde la perfonnequi parle y Se l'autre la persône de qui on parle, foit que ce foit defoy*mefme,(bit que ce foit dVn autre. Car quand je dis, Petrm affirmât > affirmât & la mefme chofe que est affirmans : & alors eft marque mon aftirmation,ou le jugement que je fais touchant Pierre, & afjirmans , l'affirmacion que je conçois, & que j'attribue à Pierre.
+Et Ton peut remarquer en partant que l'affirmation entant que conceue , pouuant eftre auiïi l'attribut du Verbe, comme dans le verbe affirmiez verbe fignifie deux affirmations, dont l'vne regarde la perfonnequi parle y Se l'autre la persône de qui on parle, foit que ce foit defoy*mefme,(bit que ce foit dVn autre. Car quand je dis, Petrm affirmât > affirmât & la mefme chofe que est affirmans : & alors eft marque mon aftirmation,ou le jugement que je fais touchant
+Pierre, & afjirmans , l'affirmacion que je conçois, & que j'attribue à Pierre.
 
 Le verbe nego au contraire contient vnc affirmation & vue négation par la mefme raifon.
 
@@ -1655,7 +1785,8 @@ Digitized by Google
 
 ioo Grammaire générale ces pronoms, on a creu qu'il fuffiroit de donner au mot qui fîgnifie l'affirmation vne certaine terminaifon qui marquaft que c'eft de fby-mcfme qu'on parle i & c'eft ce qu'on a appelle la première perfonne du verbe, video, je voy*
 
-On a fait de mcfmc au regard de celuy à qui on addrefle la parole ; & c'eft ce qu'on a appelle la féconde perfonne j vides > m Doit, Et comme ces pronoms ont leur plurier, quand on parle de fby- mefme en fc joignant à d'autres , nos , nous ; ou de celuy à qui on parle, en le joignant aufli à d'autres , vos , vom i on a donne auffi deux terminaUons différentes au plurier : Videmns % notts v oyons, videtis, vous voyez».
+On a fait de mcfmc au regard de celuy à qui on addrefle la parole ; & c'eft ce qu'on a appelle la féconde perfonne j vides > m
+Doit, Et comme ces pronoms ont leur plurier, quand on parle de fby- mefme en fc joignant à d'autres , nos , nous ; ou de celuy à qui on parle, en le joignant aufli à d'autres , vos , vom i on a donne auffi deux terminaUons différentes au plurier : Videmns % notts v oyons, videtis, vous voyez».
 
 Mais parce que le fujet de la propofition ij'eft fouuentny foy- mefme, ny celuy à qui on parle, il a fallu neceflairement pourreferupr çes deux terminaifbns à ces deux fortes de perfonnes , en faire vne troifïéme qu'on joigniftàçousles autres fujetsde la propofition. Et c'eft ce qu'on a appelle troifîéme perfonne, tant au fingulier, qu'au plurier } quoy que le mot de perfonne, qui joe conuient proprement qu'aux fubftances jraifonnables & intelligentes , ne foit propre qu'aux deux premières : puis que la
 
@@ -1669,7 +1800,8 @@ ET RAISONN e'e. IOI
 
 On voit par là que naturellement c© qu'on appelle troifîéme perfonne,deuroit eftre le thème du verbe, comme il l'eftauf, fi dans toutes les Langues orientales. Car il eft plus naturel que le verbe fignifie premièrement l'affirmation > fans marquer particulièrement aucun fujet , & qu'enfuite il foit déterminé par vne nouuelie inflexion à renfermer pour fujet la première ou la féconde perfonne.
 
-Cette diuerfité de terminaifon pour les deux premières perfonnes fait voir que les Langues anciennes ont grande raifon de ne joindre aux verbes que rarement & pour des confïderations particulières y les pronoms de la première & de la féconde perfonne 3 fe contentant de dire , video , vides % widemus , videtis. Car c eft pour cela mefme que ces terminaifons ont efté originairement inuentées y pour fe difpenier de joindre ces pronom^ aux verbes. Et néanmoins les Langues vulgaires > & fur tout la noftre , ne laillent pas de les y joindre toûjours ; Ievoy y tu vois , nous voyons > vous voyez^* Ce qui eft peut-eftre venu de ce qu'il fe rencontre allez fouuent que quelques- vnes de ces pçrfonnes n'ont pas de terminaifon différente > comme tous los
+Cette diuerfité de terminaifon pour les deux premières perfonnes fait voir que les
+Langues anciennes ont grande raifon de ne joindre aux verbes que rarement & pour des confïderations particulières y les pronoms de la première & de la féconde perfonne 3 fe contentant de dire , video , vides % widemus , videtis. Car c eft pour cela mefme que ces terminaifons ont efté originairement inuentées y pour fe difpenier de joindre ces pronom^ aux verbes. Et néanmoins les Langues vulgaires > & fur tout la noftre , ne laillent pas de les y joindre toûjours ; Ievoy y tu vois , nous voyons > vous voyez^* Ce qui eft peut-eftre venu de ce qu'il fe rencontre allez fouuent que quelques- vnes de ces pçrfonnes n'ont pas de terminaifon différente > comme tous los
 
 Digitized by Google
 
@@ -1677,7 +1809,8 @@ loi Grammaire GENERALE verbes en er> aymer y ont la première & la troifiémc fe
 
 IlSy Sec.
 
-Mais outre les deux nombres fingulier & plurier, qui font dans les verbes comme dans les noms, les Grecsy ont adjoufté vn Duel, quand on parle de deux chofes: quoy qu'ils s'en feruent aflèz rarement*
+Mais outre les deux nombres fingulier & plurier, qui font dans les verbes comme dans les noms, les Grecsy ont adjoufté vn
+Duel, quand on parle de deux chofes: quoy qu'ils s'en feruent aflèz rarement*
 
 "Xes Langues Orientales ont mefme creu qu'il cftoit bon de diftinguer quand l'affirmation regardoit IVn ou l'autre fexe, le mafeulin ou le féminin. C*eft pourquoy le plus fouuent ils ont donné à vne mefme perfonne du Verbe deux diuerfes termijiaifons pour feruir aux deux genres. Ce qui fert fouuent pou* éuiter les équiuo^-
 
@@ -1692,11 +1825,15 @@ ET R A UO NNb'e, 105
 Chapitre XIV.
 Des divers Temps du Ferbe*
 
-V Ne autre choie que nous auons die auoir efté jointe à l'affirmation du Verbe eft la lignification du Temps. Car l'affirmation fepouuant faire félon les diuers temps , puis que Ton peut afleuret d'vne chofe qu'elle eft, ou qu'elle a efté, ou qu'elle fera : de là eft venu qu'on a encore donné d'autres inflexions au Verbe, pour Signifier ces temps diuers.
+V Ne autre choie que nous auons die auoir efté jointe à l'affirmation du
+Verbe eft la lignification du Temps. Car l'affirmation fepouuant faire félon les diuers temps , puis que Ton peut afleuret d'vne chofe qu'elle eft, ou qu'elle a efté, ou qu'elle fera : de là eft venu qu'on a encore donné d'autres inflexions au Verbe, pour
+Signifier ces temps diuers.
 
 Il n'y a que trois temps fïmples j le Pre~ fent> comme amo, fayme;Le P ajf ejeomme amaniyfay ajmé,8cle Fmttr, comme ama~ be*? aymeray*
 
-fc Mais parce que dans fe pa{fé,on peut marquer que lachof* ne vient qued'eftrc faite $ ou indéfiniment quelle a efté faite-Delà il eftarriué que dans la plufpart des Langues vulgaireSjily a deux fortes de prétérits l'vn qui marque la chofe precifémenc faite que pour cela on nomme définy» comme, j ai eferit , faj dit , fay fi*it r fay dtfné\ & l'autre qui la marque indetermU jiément faite > ôc que pour cela on nomme
+fc Mais parce que dans fe pa{fé,on peut marquer que lachof* ne vient qued'eftrc faite $ ou indéfiniment quelle a efté faite-
+Delà il eftarriué que dans la plufpart des
+Langues vulgaireSjily a deux fortes de prétérits l'vn qui marque la chofe precifémenc faite que pour cela on nomme définy» comme, j ai eferit , faj dit , fay fi*it r fay dtfné\ & l'autre qui la marque indetermU jiément faite > ôc que pour cela on nomme
 
 ' I iiij
 
@@ -1725,11 +1862,13 @@ Digitized
 
 106 Grammaire générale . Le troifiéme temps compofé eft celuy qui marque lauenir auec rapport aupafle, fçauoir le futur parfait, comme cœnaHero> faurAj foHpé, par où j c marque mon atfcio» de fouper comme future en foy ; & comme paflée au regard d'vne autre chofe à venir, qui la doit fuiure ; comme , quand fatiray foHpé il entrer*. Cela veut dire que mon fouper, qui n'eft pas encore venu , iera paffé, lors que fon entrée, qui n'eft pas encore venue, fera prefente.
 
-On auroit pû de mefiiic adjoufter encore vn quatrième temps compofé, fçauoir celuy qui euft marqué Tauenir auec rapport auprefent ; pour faireautant de futurs compolez, que de prétérits compofez. Et peut-eftre que le deuxième futur des Grecs marquoit cela dans fon origine ; d'où vient mefme qu'il conferue prefque toufioursia figuratiue du prefent. Néanmoins dans IVfage on la confondu auec le premier. Et en Xatin mefme on fe fert pour cela du futur fîmple j cum cœnabo y intrabis* vous entrerez quand je fouperay : par où je marque mon fouper comme futur en foy ; mais comme prefent à l'égard de voftre entrée. . Voila ce qui a donné lieu aux diuerfès inflexions des verbes, pour marquer les dîners temps. Sur quoy il faut remarquer que
+On auroit pû de mefiiic adjoufter encore vn quatrième temps compofé, fçauoir celuy qui euft marqué Tauenir auec rapport auprefent ; pour faireautant de futurs compolez, que de prétérits compofez. Et peut-eftre que le deuxième futur des Grecs marquoit cela dans fon origine ; d'où vient mefme qu'il conferue prefque toufioursia figuratiue du prefent. Néanmoins dans IVfage on la confondu auec le premier. Et en
+Xatin mefme on fe fert pour cela du futur fîmple j cum cœnabo y intrabis* vous entrerez quand je fouperay : par où je marque mon fouper comme futur en foy ; mais comme prefent à l'égard de voftre entrée. . Voila ce qui a donné lieu aux diuerfès inflexions des verbes, pour marquer les dîners temps. Sur quoy il faut remarquer que
 
 Digitized by Google
 
-et ràisonnb'b; 107 les Langues Orientales n'ont que le parte &le prefent, fans toutes les autres différences d'imparfait, de plus que parfait,&ç« Ce qui rend ces langues fu jettes à beaucoup dambiguicez qui ne £e rencontrent pas dans les autres.
+et ràisonnb'b; 107 les Langues Orientales n'ont que le parte &le prefent, fans toutes les autres différences d'imparfait, de plus que parfait,&ç«
+Ce qui rend ces langues fu jettes à beaucoup dambiguicez qui ne £e rencontrent pas dans les autres.
 
 Chapitre XW
 
@@ -1740,7 +1879,9 @@ Des dîners Modes o» manières des Verbes.
 * »
 m. m
 
-NOus auons déjà dit que les verbes font de ce genre de mots qui lignifient la manière & la forme de nos penlées, dont la principale eft l'affirmation. Ec nous auons auflï remarqué que les verbes reçoiuenc différentes inflexions , félon q ue l'affirmation regarde différentes performes Ôc differens temps. Mais les hommes ont trouue qu'il eftoit bon d'inuenter encore .d'autres inflexions pour expliquer plus diftin&ement ce qui fe paffoit dans leur e£- prie ; Car premièrement ils ont remarqué qu'outre les affirmations fimpies, comme H ayme,il aymoit , il y en auoit de conditionnées 8c de modifiées; comme (jHjoj qtfil mimaft y quand U aimerait* Et pour mieu*
+NOus auons déjà dit que les verbes font de ce genre de mots qui lignifient la manière & la forme de nos penlées, dont la principale eft l'affirmation. Ec nous auons auflï remarqué que les verbes reçoiuenc différentes inflexions , félon q ue l'affirmation regarde différentes performes
+Ôc differens temps. Mais les hommes ont trouue qu'il eftoit bon d'inuenter encore .d'autres inflexions pour expliquer plus diftin&ement ce qui fe paffoit dans leur e£- prie ; Car premièrement ils ont remarqué qu'outre les affirmations fimpies, comme
+H ayme,il aymoit , il y en auoit de conditionnées 8c de modifiées; comme (jHjoj qtfil mimaft y quand U aimerait* Et pour mieu*
 
 Digitized
 
@@ -1758,7 +1899,9 @@ ET RAISONNE 10^
 riens de les appeller le Mode Optatif. Et il y en a dans noilre langue ,& dans l'Efpagnole& l'Italienne, qui s'y pcuuent rapporter , puis qu'il y a des temps qui font triples. Mais en Latin les mefmes inflexions feruent pour le fubjon&if & pour l'optatif. Et c'eft pourquoy on fait fort bien de retrancher ce mode des conjuguaifons Latines, puis que ce neft pas feulement la manière differ ente de fïgnificr qui peut eftrc fort muitipliée > mais les différentes inflexions qui doiuent faire les modes.
 
 2. Nous voulons encore d'vne autre
-forte, lors que nous nous contentons d'accorder vne choie , quoy qu'abfolument nous ne la voulufïïons pas , comme quand Terence dit, Proftindat , perdat> perçut* Qt^il dépenfe y qu'il perde 3 qu'il perif* fe> &c. Les hommes auroient pu inuenter ■vne inflexion pour marquer ce mouuemët, auflï bien qu'ils en ont inuenté en Grec pour marquer le fimple defîr. Mais ils ne l'ont pas fait 3 & ils fe feruent pour cela du fubjon&if. Et en François nous y ad jouirons qtte. Qriil depenfe, &c. 3 . La troifîemc forte de vouloir efl quand ce que nous voulons, dépendant d'vne perfonne de qui nous pouuons l'obtenir , nous lny fignifions la volonté que nous auons
+forte, lors que nous nous contentons d'accorder vne choie , quoy qu'abfolument nous ne la voulufïïons pas , comme quand
+Terence dit, Proftindat , perdat> perçut*
+Qt^il dépenfe y qu'il perde 3 qu'il perif* fe> &c. Les hommes auroient pu inuenter ■vne inflexion pour marquer ce mouuemët, auflï bien qu'ils en ont inuenté en Grec pour marquer le fimple defîr. Mais ils ne l'ont pas fait 3 & ils fe feruent pour cela du fubjon&if. Et en François nous y ad jouirons qtte. Qriil depenfe, &c. 3 . La troifîemc forte de vouloir efl quand ce que nous voulons, dépendant d'vne perfonne de qui nous pouuons l'obtenir , nous lny fignifions la volonté que nous auons
 
 Digitized by Google
 
@@ -1778,10 +1921,12 @@ De V Infinitif.
 
 9
 
-IL y a encore vne inflexion au Verbe, qui ne reçoit point de nombre ny de perfonnes.qui eft celle qu'on appelle Infinitif} tjje* efire\amare, aimer. Mais il faut remarquer que quelquefois l'Infinitif retient 1 affirmation; comme quand je dis : fcio malttm tffefngUndtm ; Se que fouuent il la perd, &deuient nom (principalement en Grec & dans les Langues vulgaires ) comme quand on dit , le boire, le manger , Se de meime, je veux boire, vol» bibere. Car c'eft a dijre ; volo petfim, ou potionem.
+IL y a encore vne inflexion au Verbe, qui ne reçoit point de nombre ny de perfonnes.qui eft celle qu'on appelle Infinitif} tjje* efire\amare, aimer. Mais il faut remarquer que quelquefois l'Infinitif retient 1 affirmation; comme quand je dis : fcio malttm tffefngUndtm ; Se que fouuent il la perd, &deuient nom (principalement en
+Grec & dans les Langues vulgaires ) comme quand on dit , le boire, le manger , Se de meime, je veux boire, vol» bibere. Car c'eft a dijre ; volo petfim, ou potionem.
 
 > Cela eftantfuppofé, on demande ce que
-ç eft proprement que l'Infinitif, lors qu'il « eft point nom , Se qu'il retient fon affirmation i comme dans cet exemple,/™ ma~ Iftm ejfe fîtgiendum. le ne fçay fi perfonne a remarque ce que je vas dire. C'eft qu'il
+ç eft proprement que l'Infinitif, lors qu'il « eft point nom , Se qu'il retient fon affirmation i comme dans cet exemple,/™ ma~
+Iftm ejfe fîtgiendum. le ne fçay fi perfonne a remarque ce que je vas dire. C'eft qu'il
 
 que l'Infinitif eft entre les au-
 
@@ -1791,7 +1936,8 @@ Digi
 
 ut Grammaire générale très manières du Verbe,ce qu'eft le Relatif entre les autres pronoms. Car comme nous auons dit que le Relatif a de plus que les autres pronoms qu'il joint la propofition dans laquelle il entre , à vue autre propofition; je croy que l'Infinitif a pardeflTus l'affirmation du Verbe, cepouuoir de joindre la propofition où il eft a vn autre. Car fcio t vaut feule vne propofition, & fi vous ajoutiez , maint» efi fngienânm , ce feroit deux propositions feparées. Mais mettant ejfe,&u lieu d'<r/?, vous faites que la dernière propofition n'eftplus que partie de la premiere,comme nous auons expliqué plus au long dans le ch. 9. du Relatif.
 
-Et de là eft venu qu'en François nous rendons prefque toufiours l'infinitif par l'indicatir du Verbe, & la particule qne. Je ffay que le mal efi à fuir. Et alors ( comme nous auons dit dans le ch. du Relatif) ce que , ne fignifie que cette vnion dvne propofition auec vne autre, laquelle vnion eft en Latin enfermée dans l'infinitif, & en François aufli , quoy que plus rarement, comme quand on dit : // croit ff avoir ton* tes chofes.
+Et de là eft venu qu'en François nous rendons prefque toufiours l'infinitif par l'indicatir du Verbe, & la particule qne. Je ffay que le mal efi à fuir. Et alors ( comme nous auons dit dans le ch. du Relatif) ce que , ne fignifie que cette vnion dvne propofition auec vne autre, laquelle vnion eft en Latin enfermée dans l'infinitif, & en
+François aufli , quoy que plus rarement, comme quand on dit : // croit ff avoir ton* tes chofes.
 
 Cette manière de joindre les propofi-* tions par vn infinitif , ou le qnod & le qne % eft principalement en vfage quand on rapporte
 
@@ -1803,10 +1949,12 @@ tt RAIS GN_Ne'e. llf
 
 porte les difcours des autres: commefije veux rapporter que le Roy ma dit. Je vous
 
-donnera] "une charge: je ne feray pas ordinairement ce rapport en ces termes. Le Roy ma dit : le vous donner aj vr.e charge^ en laiflant les deux Proportions feparées, l'vne de moy , & l'autre du Roy: mais je les joindray enfemble par vn que. Le Roy ma dit qu'il me donnera vne charge. Ee alors comme ce neft plus qu'vne Propofïtion qui eft de moy , je change la première perfonne , je donneray ; en la troilîéme > il donnera , Se le pronom vous qui me fignifioit le Roy parlant, au pronom me qui me lignifie moy parlant.
+donnera] "une charge: je ne feray pas ordinairement ce rapport en ces termes. Le
+Roy ma dit : le vous donner aj vr.e charge^ en laiflant les deux Proportions feparées, l'vne de moy , & l'autre du Roy: mais je les joindray enfemble par vn que. Le Roy ma dit qu'il me donnera vne charge. Ee alors comme ce neft plus qu'vne Propofïtion qui eft de moy , je change la première perfonne , je donneray ; en la troilîéme > il donnera , Se le pronom vous qui me fignifioit le Roy parlant, au pronom me qui me lignifie moy parlant.
 
 Cette vnion des Proportions fe faiten^ ' core par le fi en François > & par an en Latin, quand le difcours qu'on rapporte eft interrogatif i comme fi on m 3 a demandé.
-JP ouuez^-vous faire celât le diray en le rapportant , On ma demandé fi je pouuois faire cela. Et quelquefois fans aucune particule en changeant feulement de perfonne^ comme,// ma demandé; Qui eftes-vousï Jl ma demandé ; qui feftois.
+JP ouuez^-vous faire celât le diray en le rapportant , On ma demandé fi je pouuois faire cela. Et quelquefois fans aucune particule en changeant feulement de perfonne^ comme,// ma demandé; Qui eftes-vousï
+Jl ma demandé ; qui feftois.
 
 Mais il faut remarquer que les Hébreux lors mcfme qu'ils parlent en vne autre Lague, comme les Euangeliftes, fe feruent peu de cette vnion des Propofitions, 8c v! *
 
@@ -1814,7 +1962,10 @@ Digitized by Google
 
 H4 Grammaire générale
 
-qu'ils rapportent prefque toufiours les di£ cours directement , & comme ils ont efte faits: de forte que Y fa» qnod y qu'ils ne lait fent.pas de mettre quelquefois ne fer c fourrent de rien,& ne lie point les Proportions, comme il fait dans les autres Auteurs. En voil&vn exemple dans le premier chapitre de S. Iean. Miferunt ludai ah HierofolimisSacerdotes&Lemtas ad Ioannem vt intirrogarent eum\Tn qms es ? Et eonfcjfus eft& nonnegauit^ & confejftts efi: quia ( S* ) non fum ego Chrtfivs. Et inurrogauerunt enm. Qnid ergs? Elias es tu$ JEt dixit. Non fum: Prapheta es tu i Et ire fpondit y non Selon Tvfage ordinaire de nôtres Langue, on auroit rapporté indire&s^ ment ces demandes & ces refponfes en cet~ Ce manière. Ils envoyèrent demander à le an qui il eftait. Et ilconfejfa qnil rieftoit f oint le Chr.ifi- Etilsluj demandèrent, qui sleftoitdonc. S'il eftoitElie. Et il dit* qui *vn.. S! il cfiatt Prophète & il ref pondit** qut non.-
+qu'ils rapportent prefque toufiours les di£ cours directement , & comme ils ont efte faits: de forte que Y fa» qnod y qu'ils ne lait fent.pas de mettre quelquefois ne fer c fourrent de rien,& ne lie point les Proportions, comme il fait dans les autres Auteurs. En voil&vn exemple dans le premier chapitre de S. Iean. Miferunt ludai ah
+HierofolimisSacerdotes&Lemtas ad Ioannem vt intirrogarent eum\Tn qms es ? Et eonfcjfus eft& nonnegauit^ & confejftts efi: quia ( S* ) non fum ego Chrtfivs. Et inurrogauerunt enm. Qnid ergs? Elias es tu$
+JEt dixit. Non fum: Prapheta es tu i Et ire fpondit y non Selon Tvfage ordinaire de nôtres Langue, on auroit rapporté indire&s^ ment ces demandes & ces refponfes en cet~
+Ce manière. Ils envoyèrent demander à le an qui il eftait. Et ilconfejfa qnil rieftoit f oint le Chr.ifi- Etilsluj demandèrent, qui sleftoitdonc. S'il eftoitElie. Et il dit* qui *vn.. S! il cfiatt Prophète & il ref pondit** qut non.-
 
 Digitized by Google
 
@@ -1828,7 +1979,8 @@ PajfifS) N entres.
 
 »
 
-NOus auonsdéja dit que les hommes ayant en vne infinité de rencontres quelque attribut particulier auec Paffirmation y en auoient fait ce grand nombre de-Verbes diiferens du fubftantif quiXe trouuent dans taupes les Languesv& quePoa pourroit appeller Ad jeU if s, pou* monftrer que la fignincation qui eft propre à chacune eft ajouftée à la lignification commune & tous les Verbes; qui eft cellede-Paffirmation. Mais eeft vne erreur commune decroire que tous ces verbes fignifient des; a&ions ou des paflions.- Car il n'y a tiecu qu'vn verbe nepuifleauoir pour fon attribut, s'il plaift aux hommes de joindre Tafvfirmation auec cet attributs Nous voy ons» mefme que le Verbe Cub&mtiffumjc</uis- r eft fouuent adje&if , parce qu au lieu de leprendre comme fignifiant Amplement Laffirmation^on y joint le plus gênerai de tous? hs> attributs , qui eft i'eftre; comme lors*
+NOus auonsdéja dit que les hommes ayant en vne infinité de rencontres quelque attribut particulier auec Paffirmation y en auoient fait ce grand nombre de-
+Verbes diiferens du fubftantif quiXe trouuent dans taupes les Languesv& quePoa pourroit appeller Ad jeU if s, pou* monftrer que la fignincation qui eft propre à chacune eft ajouftée à la lignification commune & tous les Verbes; qui eft cellede-Paffirmation. Mais eeft vne erreur commune decroire que tous ces verbes fignifient des; a&ions ou des paflions.- Car il n'y a tiecu qu'vn verbe nepuifleauoir pour fon attribut, s'il plaift aux hommes de joindre Tafvfirmation auec cet attributs Nous voy ons» mefme que le Verbe Cub&mtiffumjc</uis- r eft fouuent adje&if , parce qu au lieu de leprendre comme fignifiant Amplement Laffirmation^on y joint le plus gênerai de tous? hs> attributs , qui eft i'eftre; comme lors*
 
 Kijj
 
@@ -1843,7 +1995,9 @@ Cela n'empefche pas néanmoins qu'on ne puifTe retenir la diuifîon commune de c
 
 On appelle proprement A&ifs, ceux qui fignifient vne a&ion à laquelle eft oppofée vnc paflïon, comme battre, eftre battu , aimer, eftre aimé (foitquecesaétions fe terminent à vn fujet, ce qu'on appelle a&ion réelle j comme battre > rompre , tuer > noircir , &c. foit qu'elles fc terminent feulement à vn objet, ce qu'on appelle a&ion intentionnelle, comme aimer 3 connoiftre, <voir.
 
-De là il eft arriué qu'en plufieurs Langues les hommes fe font feruis du mefmc mot en luy donnant diuerfes inflexions , pour lignifier l*vn & l'autre ; appcllant Verbe Adif^celuy quia l'inflexion par laquelle ils ont marqué Pa&ion, & veibe paffif celuy qui a l'inflexion par laquelle ils ont marqué la paflion : amo , amorfrverbero* vérheror. C'cft ce qui a efté en vfage dans toutes lés Langues anciennes , Latine, Grecque, & Orientales , & qui plus eft ces dernières donnent à vn niçfme Verbe trois
+De là il eft arriué qu'en plufieurs Langues les hommes fe font feruis du mefmc mot en luy donnant diuerfes inflexions , pour lignifier l*vn & l'autre ; appcllant Verbe
+Adif^celuy quia l'inflexion par laquelle ils ont marqué Pa&ion, & veibe paffif celuy qui a l'inflexion par laquelle ils ont marqué la paflion : amo , amorfrverbero* vérheror. C'cft ce qui a efté en vfage dans toutes lés Langues anciennes , Latine,
+Grecque, & Orientales , & qui plus eft ces dernières donnent à vn niçfme Verbe trois
 
 Digitized by Google
 
@@ -1851,7 +2005,8 @@ Digitized by Google
 
 a&ifs,auec chacun leurpaffif, &vn réciproque qui tient de l'vn & de Fautrej comme leroit s 1 aimer , qui fïgnifie Tadion du verbe fur le fujet mefmedu verbe. Mais les Langues vulgaires de l'Europe n'ont point de paffi f; &c elles fe fer u eut au lieu de cela, dVn participe fait du verbe aéfcif , qui fe prend en fens pafïif ,auec le verbe fubftantif 3 je fais : comme je fuis *mé , je fuis battu, &c.
 
-t Voila pour ce qui eft des Verbes A&ife Se Pafliïs.
+t Voila pour ce qui eft des Verbes A&ife
+Se Pafliïs.
 
 Les Neutres , que quelques Grammairiens appellent Verba mtranfniua , verbes qui ne paffent point au dehors, font de deux lortes.
 
@@ -1873,7 +2028,8 @@ nff Grammaire gekeràie
 
 Lesautres Verbes neutres fîgnifient des tfâdons , mais qui ne paflent point dansvn fujet différent de ecluy qui agit , ou qui ne regardent point vn autre objet } comme dtfner y foHp€r y marcher y farler.
 
-Néanmoins ces dernières fortes de Verbes neutres deuien-nent quelquefois tranfîtifs, lors qu'on leur donne vn fujet, comme *mbtiUre v 'tam y où le chemin eft pris pour le fujet de cette adion. Souvient auffi dans Je Grec y & quelquefois auffi dans le Latin, on leur donc pour fujet le nom mefme formé du verbejcomme fttgnare pugnam, feruïrefirmtuttm^ viuere *vitam,&c.
+Néanmoins ces dernières fortes de Verbes neutres deuien-nent quelquefois tranfîtifs, lors qu'on leur donne vn fujet, comme *mbtiUre v 'tam y où le chemin eft pris pour le fujet de cette adion. Souvient auffi dans
+Je Grec y & quelquefois auffi dans le Latin, on leur donc pour fujet le nom mefme formé du verbejcomme fttgnare pugnam, feruïrefirmtuttm^ viuere *vitam,&c.
 - Mais je croy que ces dernières façons de
 parler ne font venues que de ce qu'on à voulu marquer quelque chofe de particulier y qui n'eftoit pas entièrement enfermé dans le verbe; comme quand on a voulu dire qu vne homme menoit vne vie heureufe. Ce qui neftoit pas enfermé dansie mot vlnerey on a dit viaere vitam bettar, de mefme ftrmre durant fermtatcm, & fem^ blabies. Ainfî quand on dit vinere vitam*. c eft fans doute vn pleonafme > qui eft venu «te ces autres façons de parler. C eft pourquoy auffi dans toutes les Langues nouuelles , on éuite comme vne faute > de joindre k nom àfon Verbe^ôc Ton ne dit pas , paœ:
 
@@ -1884,7 +2040,8 @@ rr kàfso n'N'eje. rr<j exemple, combattre vn grand combat.
 On peut refoudre par là cette queftion; fi tout verbe non paffif , régit touliours vn accufàtif, au moins fous- entendu. C'eftle fentiment de quelques Grammairiens fort habiles j mais pour moy je ne le croy pas.
 Car i. les verbes qui ne lignifient aucunfc aétion, mais quelque eftat,comme qmefchr % exiflit y ou quelque qualité y comme albet^ calet) n ont point d'accufàtif qu'ils puiflent régir : & pour les autres , il faut regarder fi l'adion qu'ils lignifient a vn fujet ou vn ob-
 |et, qui puiffeeftre différent de celuy qui
-agit. Car alors le verbe régit le fujet, où* cet objet à l'accufatif. Mais quand l'action fignifiée par le verbe n'a- ni âijet ni objet différent cte celuy qui agit > comme difoer* frandere, fonper, cœnare, &c. alors il- n'ya pas alfèz de raifon pour dire qu'ils gouuernent l'accufetif , quoy* que ces Grammar^ riens ayent creu qu'on y fous-entendoit Flnfînitifda verbe , commç vn nom formé ' par le Verbe y voulant par exemple que enrro foit ou cmro cnr/km^ oMcurro atrre* re: néanmoins cela ne paroît pas allez foli* de. Gar le verbe lignine tout ce que fïgni* fie Mnfiniuf pris comme nom r&r de plus.
+agit. Car alors le verbe régit le fujet, où* cet objet à l'accufatif. Mais quand l'action fignifiée par le verbe n'a- ni âijet ni objet différent cte celuy qui agit > comme difoer* frandere, fonper, cœnare, &c. alors il- n'ya pas alfèz de raifon pour dire qu'ils gouuernent l'accufetif , quoy* que ces Grammar^ riens ayent creu qu'on y fous-entendoit
+Flnfînitifda verbe , commç vn nom formé ' par le Verbe y voulant par exemple que enrro foit ou cmro cnr/km^ oMcurro atrre* re: néanmoins cela ne paroît pas allez foli* de. Gar le verbe lignine tout ce que fïgni* fie Mnfiniuf pris comme nom r&r de plus.
 Faffîrmation & la defignation de la perfon* nc&du temps, j côme l'adje&if candUm*
 
 Digitized by Google
@@ -1919,7 +2076,8 @@ Digitized by Google
 
 tu Grammaire c ener al* lignification fe perde prefque toute.
 
-Ce qu'il y a de propre au participe des verbes aâifs , c eft qu'il fîgnifie l'aâion du verbe, comme elle eft dans le verbe , c'eft à dire , dans le cours de l'action mefme : au lieu que les noms verbaux, qui fîgnifient suffi des actions, les fîgnifient pluftoft dans l'habitude , que non pas dansl'afte. D'où vient que les participes ont le mefme régime que le verbe, amans Denm } au lieu que Us noms yerbaux nont le régime que dès xiQtns>amator JDei. Et le participe mefme rentre dans ce dernier régime des noms, lors qu'il fîgnifie p lus l'habitude que l'aâre du verbe, parce qu'alors il a la nature dVn flmplç nom verbal comme am#ns vi rtmi*?
+Ce qu'il y a de propre au participe des verbes aâifs , c eft qu'il fîgnifie l'aâion du verbe, comme elle eft dans le verbe , c'eft à dire , dans le cours de l'action mefme : au lieu que les noms verbaux, qui fîgnifient suffi des actions, les fîgnifient pluftoft dans l'habitude , que non pas dansl'afte. D'où vient que les participes ont le mefme régime que le verbe, amans Denm } au lieu que
+Us noms yerbaux nont le régime que dès xiQtns>amator JDei. Et le participe mefme rentre dans ce dernier régime des noms, lors qu'il fîgnifie p lus l'habitude que l'aâre du verbe, parce qu'alors il a la nature dVn flmplç nom verbal comme am#ns vi rtmi*?
 
 <*»■■■■>>. . .. • ■ i . |
 
@@ -1939,7 +2097,9 @@ rondif, qui a diuers cas y dnw, di> do; aman* dum^amandiy amando\ niais qui n'a 
 
 Etvn autre en um, appelle Supin, qui l auflî deux cas tum > ta ; amatam > amatH* mais qui n a point aufïï de diuerfité , ny de • genre , ny de nombre , en quoy il diffère du participe en tus» amatm , amata, amatum.
 
-le fçay bien que les Grammairiens font tres-empefchez à expliquer la nature du Gérondif 3 &que detres-habiles ont creu que c'eftoit vn adje&if paffif , qui auoit pour fubftantif l'Infinitif du verbes de for-, te qu'ils prétendent par exemple, que tempas e&legendi Héros on librornm ( carTvit Se l'autre fe dit ) eft comme s'il y auoit tempm eft leiendi nv légère libros >yel librorttm , en forte qu'il y ait deux oraifbns, fçauoir tempus legendi rcC légère y qui eft de l , adje<3:iF& du fubftantif, comme s'il j auoit légende leiïionis : & légère libros qui eft du nom verbal qui gouuerne alors la cas de fon verbe ; ou qui comme fubftantif gouuerne le génitif, lors que Ton dit librorum pour libros. Mais tout confîderé je ne voy point que ce tour Toit neceflaire.
+le fçay bien que les Grammairiens font tres-empefchez à expliquer la nature du
+Gérondif 3 &que detres-habiles ont creu que c'eftoit vn adje&if paffif , qui auoit pour fubftantif l'Infinitif du verbes de for-, te qu'ils prétendent par exemple, que tempas e&legendi Héros on librornm ( carTvit
+Se l'autre fe dit ) eft comme s'il y auoit tempm eft leiendi nv légère libros >yel librorttm , en forte qu'il y ait deux oraifbns, fçauoir tempus legendi rcC légère y qui eft de l , adje<3:iF& du fubftantif, comme s'il j auoit légende leiïionis : & légère libros qui eft du nom verbal qui gouuerne alors la cas de fon verbe ; ou qui comme fubftantif gouuerne le génitif, lors que Ton dit librorum pour libros. Mais tout confîderé je ne voy point que ce tour Toit neceflaire.
 Car i. comme ils difent de légère >a\ic
 
 L 4
@@ -1960,7 +2120,8 @@ combattre.
 
 Maiscommeles mots ne conferuent pas toufiours toute la force pour laquelle ils ont efté inuentez , ce gérondif en dum perd jfbuuent celle & oportet , & ne conferue que celle de l'action du verbe. Quis taliafando tempérer à lachrjmis ,c'eftà dire, in f and» ou in fart talia.
 
-Pour ce qui eft du Supin, je fuis d'accord auec ces mefmes Grammairiens, que c'eft vn nom'fubftantif qui eft paffif (au lien que le gérondif, félon mon fentiment , eft toûjours actif ) & ainfî on peut voir ce qui en a efte dit dans la Nouueîle Méthode pour la Langue Latine* <
+Pour ce qui eft du Supin, je fuis d'accord auec ces mefmes Grammairiens, que c'eft vn nom'fubftantif qui eft paffif (au lien que le gérondif, félon mon fentiment , eft toûjours actif ) & ainfî on peut voir ce qui en a efte dit dans la Nouueîle Méthode pour la
+Langue Latine* <
 
 Chapitre XX.
 
@@ -1984,13 +2145,15 @@ Il y en a deux qui font communs à toutes ces Langues, EJfre> &c aHair. Quelques
 
 Es TR E.
 
-Pour le Verbe, effre> nous auons dit qui! fbrmoit tous les paflifs, auec le participe du verbe a<5tif 3 qui le prend alors paffïuementi Je fais aimé* feftois aimé,ÔCC. dont la raifon eft bien facile à rendre, parce que nous auons dit que tous les Verbes, hors le fubftantif, fignifient l'affirmation auec vn certain attribut qui eft affirmé* D'oùil&'cà*
+Pour le Verbe, effre> nous auons dit qui! fbrmoit tous les paflifs, auec le participe du verbe a<5tif 3 qui le prend alors paffïuementi
+Je fais aimé* feftois aimé,ÔCC. dont la raifon eft bien facile à rendre, parce que nous auons dit que tous les Verbes, hors le fubftantif, fignifient l'affirmation auec vn certain attribut qui eft affirmé* D'oùil&'cà*
 
 Digitized by Google
 
 Et RAIS O N N E'i. txj
 
-fuit que le Verbe paffif, comme amer^d* gnifie l'affirmation de l'amour paffif; & par confequenc aimé fignifiant céc amour panif, il eft clair qu'y joignant le Verbe fubftantif, qui marque l'affirmation , je fuis aime* vous eïies aimé , doit lignifier la mefme chofe qtfamor, *maris> en Latin. Et les Latins mefme fe feruent du Verbe fum comme auxiliaire dans tous les prétérits paffifs, & tous les temps qui en dépendent, amatut fum y amatus eram, &c. comme aufïï les G recs en la plufpart des Verbes.
+fuit que le Verbe paffif, comme amer^d* gnifie l'affirmation de l'amour paffif; & par confequenc aimé fignifiant céc amour panif, il eft clair qu'y joignant le Verbe fubftantif, qui marque l'affirmation , je fuis aime* vous eïies aimé , doit lignifier la mefme chofe qtfamor, *maris> en Latin. Et les Latins mefme fe feruent du Verbe fum comme auxiliaire dans tous les prétérits paffifs, & tous les temps qui en dépendent, amatut fum y amatus eram, &c. comme aufïï les
+G recs en la plufpart des Verbes.
 
 Mais ce mefme verbe, eftre, eft fbuuent auxiliaire d'vne autre manière plus irreguliere , dont nous parlerons après auoir expliqué le- Verbe.
 
@@ -2024,7 +2187,8 @@ Digitized by Google
 
 IT RAISONNE £•
 
-Temps du Verbe Aucir, Temps qu'ils forment dans Auoir, ayant, eu. les autres verbes efiant
+Temps du Verbe Aucir, Temps qu'ils forment dans
+Auoir, ayant, eu. les autres verbes efiant
 
 auxiliaires.
 
@@ -2042,7 +2206,8 @@ Futuîf i'aura> £ c Jtur parf. ou du fubjonû.£ quâd j'auray difné,'
 
 Infinitif prefen.fiuoir^ nftnitifdupreceri. £ ipres auoir difnç* Participe presét^ ayant Participe prétérit £ ayant difné. :
 
-Mais fi cette façon de parler de toutes les Langues vulgaires > qui paroift eftre venue des Allemands eft allez eftrageen elle-mefme i elle ne Peft pas moins dans la conftru-£fcion auecles noms, qui fe joignent à ces prétérits formez par ces Verbes auxiliaires &leparticip
+Mais fi cette façon de parler de toutes les
+Langues vulgaires > qui paroift eftre venue des Allemands eft allez eftrageen elle-mefme i elle ne Peft pas moins dans la conftru-£fcion auecles noms, qui fe joignent à ces prétérits formez par ces Verbes auxiliaires &leparticip
 
 Car 1. le Nominatif du Verbe ne caufe aucun changement dans le participe. Ceft pourquoy Pô dit aufli bien au plurier qu'au /ingulier, & au maiculin qu au féminin, // a aiméj ils ont aimé y elle a aimé, elles ont aime, & non point. Ils ont aimez» j e lie a aimie\ elles ont aimées.
 
@@ -2053,7 +2218,8 @@ Digitized by G
 j3o Grammaire générale caufe point aufïï de changement dans le participe > lors qu'il le fuit , comme c'eft le plus ordinaire. Ceftpourquoy il faut dire;^ // a aimé Dieu; il a aimé T Eglife\ il a aimé les Hures , il a aimé les Jcsences. Et non point, il a aimée fEglife y ou, ajmez» les li~ nres> ou aimées les fetences.
 
 3. Mais quand cet aceufatif précède le
-Verbe auxiliaire ( ce qui n arriuc gueres en profe que dans laccutatif du relatif, ou du / pronom : ) Ou mefme quand il eft après le Verbe auxiliaire 3 mais auant le participe;
+Verbe auxiliaire ( ce qui n arriuc gueres en profe que dans laccutatif du relatif, ou du / pronom : ) Ou mefme quand il eft après le
+Verbe auxiliaire 3 mais auant le participe;
 ( ce qui n'arriue gueres qu'en vers ) alors le participe fe doit accorder en genre & en nombre auec cet aceufatif. Ainfi il faut dire i la lettre que fay écritte : les linres qui fay le ris, les feiences que fay apprifes. Car que eft pour laquelle dans lepremier exemple, pour le/quels dans le fécond ,& pour le/quelles dans le troifiéme. Et de mefme: - fay écrit la lettre , & je l'ayenuoyée, ôcc. fay acheté des linres & je les ay leus. On dit de mefme en vers:Z,<* valeur £ Alexandre a la terre conquife , & non pas conquis \ parce que Taccufatif, la terre 5 précède le
 
 {participe , quoy qu'il fuiue le Verbe auxiliaire.
@@ -2072,7 +2238,8 @@ Or on peut confiderer deux chofes dans les participes : l'vnc d'eftre vrais noms
 
 Cela eftantfuppofé, je dis que nos deux participes aimant & aimé> entant qu'ils ont
 - le mefme régime que le Verbe,(bnt pluftofl:
-des Gérondifs que des participes. Car Monfïeur de Vaugelas a déjà remarqué que le participe en ant y lors qu'il a le régime du Verbe, n'a point de féminin, & qu'on ne dit point par exemple .fayvea v ne femme lifante V Efcriture , mais lifant C Efcriture.
+des Gérondifs que des participes. Car Monfïeur de Vaugelas a déjà remarqué que le participe en ant y lors qu'il a le régime du
+Verbe, n'a point de féminin, & qu'on ne dit point par exemple .fayvea v ne femme lifante V Efcriture , mais lifant C Efcriture.
 Que fi on le met quelquefois au plurier; faj VCH desbommei lifans l * Efcriture , je
 
 Digitized by Google
@@ -2083,7 +2250,8 @@ croy que cela eft veau d'vne faute, dont oh " nes'eftpasapperceu,àcaufe que le 
 
 Or je croy qu'on doit dire la mefme chofe de l'autre participe ^ aimé y fçauoir que quand il régit le cas du verbe , il eft Gérondif, & incapable de diuers genres , & de diuers nombres > & qu'alors il eft adif > & ne * diffère du participe ou pluftoft du Gérondif en ant> qu'en deux cho fes : LVne en ce que le Gérondif en ant eft du prefent , & le gérondif en ê y i y n y du pafTé : l'autre y en ce que s le gérondif en ant y toutfeul,ou plû-
 
-toft en fous- entendant la particule en y au lieu que l'autre eft toufiours accompagné du verbe auxiliaire, anotr * ou de celuy A'eftre qui tient fa place en quelques rencontres, comme nous dirons plus bas. Pay aimé Dieu, &c.
+toft en fous- entendant la particule en y au lieu que l'autre eft toufiours accompagné du verbe auxiliaire, anotr * ou de celuy
+A'eftre qui tient fa place en quelques rencontres, comme nous dirons plus bas. Pay aimé Dieu, &c.
 
 Mais ce dernier participe , outre cet v(age d'eftre G erondif a£tif, en a vn autre , qui eft d'eftre participe paffif, & alors il a les deux genres & les deux nombres félon lef-
 
@@ -2095,7 +2263,8 @@ quels il s'accorde auec leTubftantif, &n a point de régime. Et c'eft félon cé
 
 Ainfi pour refoudre la difficulté propofée, je dis que dans ces façons de parler,; nimé la chajfe, fay aimé les Hures , fay aimé les feiences, la raifbn pourquoy on ne die point; fay aimée la chajfe>fay aimez*, les livres i c'eft qu alors le mot aimé ayant le régime du verbe, eft gérondif, & n'a point de genre ny de nombre.
 
-Mais dans ces autres façons de parler , U chajfeqnil a ayme'e , les ennemis qnil a V aincvs , ou , il a dtffait les ennemis, il les a vainc v s, les mots atmé> vaincu^ ne font pas confiderés alors comme gouuernant quelque chofe : mais comme eftant régis eux-mefmes par le Verbe amir\ comme qui diroit, quant habeo amatam % qttos habe* viftos : & c'eft pourquoy eftant pris alors pour des participes paflifs qui ont des genres &c des nombres , il les faut accorder en genre & en nombre auec les noms fubftantifs , ou les pronoms aufquels ils fe rapportent.
+Mais dans ces autres façons de parler , U chajfeqnil a ayme'e , les ennemis qnil a
+V aincvs , ou , il a dtffait les ennemis, il les a vainc v s, les mots atmé> vaincu^ ne font pas confiderés alors comme gouuernant quelque chofe : mais comme eftant régis eux-mefmes par le Verbe amir\ comme qui diroit, quant habeo amatam % qttos habe* viftos : & c'eft pourquoy eftant pris alors pour des participes paflifs qui ont des genres &c des nombres , il les faut accorder en genre & en nombre auec les noms fubftantifs , ou les pronoms aufquels ils fe rapportent.
 
 m - Et ce qui confirme cette raifbn , eft que lors piefme quç le relatif ou le pronom que
 
@@ -2112,7 +2281,8 @@ Digitized by Google
 
 ET RAISONNE'!* 135
 
-auxiliaires pour le prétérit a&if. On peut dire néanmoins que l'action & lapaflïon fe trouuant alors dans le mefme fujet 5 on a voulu fe feruir du Verbe e îïre > qui marque plus la paillon 3 que du Verbe avoir > qui n'euft marqué que Taétion j & que c'eft comme fi on difoit, */ efituépar foy -mefme. . Mais il faut remarquer que quand le participe ( comme tui* ven* connu , ne fe rapporte qu'au réciproque fe y encore mefiné qu'eftant redoublé, il le précède & le fume* comme quand on dit : C*ton s'efi tué foymefme> alors ce participe s'accorde en genjee & en nombre auec les perfonnes ou les chofesdont on parle: Caton s'efi tHc'foj* mefme\ Lucrèce s'efi tuée foy-mefme : Les JSagunttns fe font tue** eux-mefmcs.
+auxiliaires pour le prétérit a&if. On peut dire néanmoins que l'action & lapaflïon fe trouuant alors dans le mefme fujet 5 on a voulu fe feruir du Verbe e îïre > qui marque plus la paillon 3 que du Verbe avoir > qui n'euft marqué que Taétion j & que c'eft comme fi on difoit, */ efituépar foy -mefme. . Mais il faut remarquer que quand le participe ( comme tui* ven* connu , ne fe rapporte qu'au réciproque fe y encore mefiné qu'eftant redoublé, il le précède & le fume* comme quand on dit : C*ton s'efi tué foymefme> alors ce participe s'accorde en genjee & en nombre auec les perfonnes ou les chofesdont on parle: Caton s'efi tHc'foj* mefme\ Lucrèce s'efi tuée foy-mefme : Les
+JSagunttns fe font tue** eux-mefmcs.
 
 Mais fi ce participe régit quelque chofe âc différent dureciproqueî comme lors que }tdis:Oedij>e iefi crevé les yettx s alors le participe ayant ce régime, deuient gérondif a&if, & n'a plus de genre ny de nombre; de forte qu'il faut dire :
 
@@ -2130,7 +2300,8 @@ Jefçay bien que ce dernier exemple eft
 
 Digitized by Google
 
-i$6 Grammaire générale contefté par Monfieur de Vaugelas y pu piuftoft par Malherbe , dont il auouë neanmoins que le fentiment en cela neft pas receu de tout le monde. Et auec raifon. Car puis qu'il faut dire par laueu de Malherbe: £lle s eft rendu lamaiftrcjfe> pourquoy faudroit-ildirei£0* s eft rendue Catholique^ C'eft, dit-il,que maiftrejfe eft vn fubftantif, & Catholique vn adjectif. Mzis gnerie neft pas moins vn adje&if que Catholique >ÔC néanmoins il auoué qu'il ne faut pas dire, elle s eâtrouuée guérie.
+i$6 Grammaire générale contefté par Monfieur de Vaugelas y pu piuftoft par Malherbe , dont il auouë neanmoins que le fentiment en cela neft pas receu de tout le monde. Et auec raifon. Car puis qu'il faut dire par laueu de Malherbe: £lle s eft rendu lamaiftrcjfe> pourquoy faudroit-ildirei£0* s eft rendue Catholique^
+C'eft, dit-il,que maiftrejfe eft vn fubftantif, & Catholique vn adjectif. Mzis gnerie neft pas moins vn adje&if que Catholique >ÔC néanmoins il auoué qu'il ne faut pas dire, elle s eâtrouuée guérie.
 
 Il n'y a donc aucun fondement raifonnable dans cette obferuation de Malherbe, que Monfieur de Vaugelas reconnoiftnétre point confirmée par vn vfagc gênerai, & non contefté i ce qui fuffit pour la faire rejetter, puisqu'elle ne fait que troubler l'analogie de la Langue, qui veut que ce qui paroift participe , s il gouuerne après foy le cas du V erbe, loit gérondif & indéclinable, & non participe. *" L'autre rencontre où le Verbe efire forme les prétérits, au lieu d'avoir eft en quelques verbes intranfitifs, c'eft à dire, dont l'adion nepaffe point hors de celuy qui agit , comme aller > partir, fortir, monter, defcendre % arriver 9 retourner» Car on dit , il eft allé, il eft partp il *ftforty % il eft monté jl eft defeen-
 
@@ -2141,7 +2312,8 @@ ET RAIS O NN E*E. 137
 d#> il est arrivé, il eft retourné: & non pas, il a allé , il a party , &c D'où vient auffi qu'alors le participe s'accorde en nombre & en genre, auec le nominatif du verbe:
 Cette femme eft allée àParis,ellesfont allées, ils font alle^ y ôcc.
 
-Mais lors que quelques-vns de ces Ver-, bes , d'intranntifs deuiennent tranfitifs & proprement a&ifs, qui eft lors qu'on y joint quelque mot qu'ils doiucnt régir, ils reprennent le Verbe amir , & le participe eftant gérondif, ne change plus de genre ny de nombre- Ainfi Ton doit dire. Cette femme a monté la montagne* Se non pas, eft monté ou eft montée, ou a montée- Que fi Von dit quelquefois, il eft forti le Royaume, c*eft par vne ellipfe. Cat ceft pour hors le Royaume*
+Mais lors que quelques-vns de ces Ver-, bes , d'intranntifs deuiennent tranfitifs & proprement a&ifs, qui eft lors qu'on y joint quelque mot qu'ils doiucnt régir, ils reprennent le Verbe amir , & le participe eftant gérondif, ne change plus de genre ny de nombre- Ainfi Ton doit dire. Cette femme a monté la montagne* Se non pas, eft monté ou eft montée, ou a montée- Que fi Von dit quelquefois, il eft forti le Royaume, c*eft par vne ellipfe. Cat ceft pour hors le
+Royaume*
 
 ■ \ » \
 
@@ -2149,7 +2321,8 @@ Chapitre XXII.
 
 D es confondions & interjetions.
 
-LA féconde forte des mots qui fignifienc la forme de nos penfées, Se non pas pro* prement les objets de nos penfées , font les Conjonctions, comme &> non, vehfi, ergo\ $c,non,ou,fi,donc. Car Ci on confîderc
+LA féconde forte des mots qui fignifienc la forme de nos penfées, Se non pas pro* prement les objets de nos penfées , font les
+Conjonctions, comme &> non, vehfi, ergo\ $c,non,ou,fi,donc. Car Ci on confîderc
 
 M
 
@@ -2188,7 +2361,8 @@ enfemble.
 
 *
 
-IL refte à dire vn mot de la Syntaxe on Conftru&ion des mots enfemble, dont il ne fera pas difficile de donner des notions générales, fuiuant les principes que nous auons eftablis.
+IL refte à dire vn mot de la Syntaxe on
+Conftru&ion des mots enfemble, dont il ne fera pas difficile de donner des notions générales, fuiuant les principes que nous auons eftablis.
 
 La Conftru&ion des mots fe diftingue généralement, en celle de Conuenance,quand les mots doiuent conuenir enfemble, & en celle de régime , quand Tvn des deux caufe vne variation dans l'autre.
 
@@ -2212,7 +2386,9 @@ Miij
 
 Digitized by
 
-141 Grammaire générale Langues. Car lesvnes font les régimes par les cas } les autres au lieu de cas , ne fe leruenc que de petites particules qui en tiennent lieu , &c qui ne marquent mefme que peu de ces cas , comme en François & en Efpagnol on n'a que De , ôc ~A y qui marquent le génitif & le datif, les Italiens y adjouftent Dh pour l'ablatif. Les autres^cas n'ont point de particules, mais le fimple^article qui mefme n'y eft pas toufîours^
+141 Grammaire générale
+Langues. Car lesvnes font les régimes par les cas } les autres au lieu de cas , ne fe leruenc que de petites particules qui en tiennent lieu , &c qui ne marquent mefme que peu de ces cas , comme en François & en
+Efpagnol on n'a que De , ôc ~A y qui marquent le génitif & le datif, les Italiens y adjouftent Dh pour l'ablatif. Les autres^cas n'ont point de particules, mais le fimple^article qui mefme n'y eft pas toufîours^
 
 On peut voir fur ce fujet ce que nous allions dit cy-delïiiSjdes prepofitions & des cas.
 
@@ -2232,7 +2408,9 @@ nitifs il foie à laccufacif Petrnm ejfe
 
 La 3. qu'il n'y peut auoir d'adîeéfcif 5 qui naît rapport à vn fubftantif, parce que i'adje&if marque confufément vn fubftantif qui eft le fujet de la forme qui eft marquée diftin&ementpar cet ad jeûif : Dodus fçanantyZ rapport à quelqu'vn qui foit fçauant.
 
-La 4. qu'il n'y a jamais de génitif dans le etifeours, qui ne foit gouuerné d'vn autre nom , parce que ce cas marquant toufiour9 ce qui eft comme le polfelfeur , il faut qu'il foit gouuerné de ta chofe polfedée. Ceft pourquoy ny en G rec ny en Latin aucun verbe ne gouuerné proprement le génitif comme on l'a fait voir dans les Nouuelles Méthodes pour ces Langues. Cette règle peut eftre plus difficilement appliquée aux Langues vulgaires, parce que la particule qui eft la marque du génitif, fe met fouuent pour la prepofition ex ou de.
+La 4. qu'il n'y a jamais de génitif dans le etifeours, qui ne foit gouuerné d'vn autre nom , parce que ce cas marquant toufiour9 ce qui eft comme le polfelfeur , il faut qu'il foit gouuerné de ta chofe polfedée. Ceft pourquoy ny en G rec ny en Latin aucun verbe ne gouuerné proprement le génitif comme on l'a fait voir dans les Nouuelles
+Méthodes pour ces Langues. Cette règle peut eftre plus difficilement appliquée aux
+Langues vulgaires, parce que la particule qui eft la marque du génitif, fe met fouuent pour la prepofition ex ou de.
 
 La 5. que le régime des Verbes eft foutient pris de diuerfes efpeces de rapports enfermez dans les cas, fuiuant le caprice de l'Vfage. Ce qui ne change pas le rapport fjjecihque à chaque cas j mais fait voir que 1 vfage en a peu choifir tel ou tel à fa fantailie.
 
@@ -2242,7 +2420,8 @@ Digitized
 
 144 GràMMÀJRE GENERALE
 
-Ton dit , of itHlari alicm* quoy que ce foit deux verbes d'aider 3 parce qu'il a pieu aux Latins de regarder le régime du premier verbe comme le terme où paffe fon adtionj & celuy du fécond , comme vn cas d'attribution , à laquelle l'action du verbe auoit rapport.
+Ton dit , of itHlari alicm* quoy que ce foit deux verbes d'aider 3 parce qu'il a pieu aux
+Latins de regarder le régime du premier verbe comme le terme où paffe fon adtionj & celuy du fécond , comme vn cas d'attribution , à laquelle l'action du verbe auoit rapport.
 
 Ainfi Ton dit en François 3 feruir quelquVh, & feruir à quelque chofe.
 
@@ -2262,9 +2441,11 @@ H5.
 
 Des figure s de conftruftion.
 
-Ce que nous auons die cy-deflus de la Syntaxe, fuftit pour en comprendre l'ordre naturel , lors que toutes les parties du discours font fimplemët exprimées, qu'il n'y a aucun mot de trop riy de trop peu, & qu'il eft conforme à l'expreflion naturelle de nos penfées.
+Ce que nous auons die cy-deflus de la
+Syntaxe, fuftit pour en comprendre l'ordre naturel , lors que toutes les parties du discours font fimplemët exprimées, qu'il n'y a aucun mot de trop riy de trop peu, & qu'il eft conforme à l'expreflion naturelle de nos penfées.
 
-Mais parce que les hommes fuiuent fouuent plus le fens de leurs penfées, que les mots dont ils feferuent pour les exprimer; ôc que fouuent pour abréger ils retranchent quelque chofe du difeours > ou bien que regardant à la grâce, ils y lailfent quelque mot qui femble fuperflu, ou qu'ils enrenuerfent l'ordre naturel: De là eft venu qu'ils ont introduit quatre façons de parler, qu'on nomme figurées , & qui font comme autant d'irregularitez dans la Grammaire, quoy qu'elles foient quelquefois des perfections Se des beaucez dans la Langue,
+Mais parce que les hommes fuiuent fouuent plus le fens de leurs penfées, que les mots dont ils feferuent pour les exprimer; ôc que fouuent pour abréger ils retranchent quelque chofe du difeours > ou bien que regardant à la grâce, ils y lailfent quelque mot qui femble fuperflu, ou qu'ils enrenuerfent l'ordre naturel: De là eft venu qu'ils ont introduit quatre façons de parler, qu'on nomme figurées , & qui font comme autant d'irregularitez dans la Grammaire, quoy qu'elles foient quelquefois des perfections
+Se des beaucez dans la Langue,
 
 Celle qui s'accorde plus auec nos penfées qu'auec les mots du difeours s'appelle s y l t iepse,ou Conception* comme quand je dis; il eft fix heures. Car félon les mots il fau* droit dite, elles font fix heures , comme on lcdifoit mcfme autrefois, & comme on dit
 
@@ -2287,13 +2468,15 @@ ou jibonàanct\ comn\tviH€rtvit4immagis tnajor y 8cc.
 
 Et celle <pi renuerfe Tordre naturel du difcours,s appelle h yperbate, ou Renmr^, jement*
 
-On peut voir des exemples de toutes ces figures dans les Grammaires des Langues particulières 5 & fur tout dans les N ouuelles Méthodes que Ton a faites pour la G recque & pour la Latine, où on en a p artc afTez amplement.
+On peut voir des exemples de toutes ces figures dans les Grammaires des Langues particulières 5 & fur tout dans les N ouuelles Méthodes que Ton a faites pour la
+G recque & pour la Latine, où on en a p artc afTez amplement.
 
 Iadjouteray feulement qu il ny a guère de Langue qui vfe moins de ces figures que la noftre : parce qu'elle aime particulièrement la netteté, & à exprimer les chofes au* tant qu'il fe peut, dans l'ordre le plus naturel & le plus de£ embarrafle , quoy qu'en ^hefme^temps elle ne cède à aucune en beau* té ni en élégance.
 
 AVERTISSEMENT.
 
-ONn'a point parlé dans cette Grammaire , de* mots Dériuez ny des Çompotez , dont il y auxoit encore beaucoup de choies très - curieufes à dire: parce que cela regarde pluftoft l'ouurage du Dictionnaikb Général , que de la Grammaire générale,
+ONn'a point parlé dans cette Grammaire , de* mots Dériuez ny des Çompotez , dont il y auxoit encore beaucoup de choies très - curieufes à dire: parce que cela regarde pluftoft l'ouurage du
+Dictionnaikb Général , que de la Grammaire générale,
 
 FIN.
 
@@ -2311,7 +2494,8 @@ Où il efi parlé des Lettres & des caractères
 
 de ï écriture.
 
-Chapitre 1. T*\ Es lettres comme fons, & première* JL/ ment des voyelles. page 6.
+Chapitre 1. T*\ Es lettres comme fons, & première*
+JL/ ment des voyelles. page 6.
 
 Chap. II. Des conformes, p. 9^
 
@@ -2321,7 +2505,8 @@ Hébraïques. p. xo
 
 Chap. III. Des fyllabes. p. 14
 
-Chap. IV. Des mots entant que fons , où il eft parlé de l'Accent. p.i< Chap. V. Des lettres confidexées comme carade-
+Chap. IV. Des mots entant que fons , où il eft parlé de l'Accent. p.i<
+Chap. V. Des lettres confidexées comme carade-
 
 res. p. it
 
@@ -2337,13 +2522,22 @@ SECONDE PARTIE.
 
 Où il eft parlé desprincipes&desraifbns, fur lefquelles font appuyées les diuerfes formes de la lignification des mots.
 
-Chapitré I. /~\ Vela connoiflancc de ce qui fe pafle V^dans noftre efpric,eft neceftaue pour comprendre les fondemens de là Grammaire , & que c'eft de là que dépend la diuermé des mots qui compofentledifcours. pag. x6 Chap. II. Des Noms , & premièrement des Sub-
+Chapitré I. /~\ Vela connoiflancc de ce qui fe pafle
+V^dans noftre efpric,eft neceftaue pour comprendre les fondemens de là
+Grammaire , & que c'eft de là que dépend la diuermé des mots qui compofentledifcours. pag. x6
+Chap. II. Des Noms , & premièrement des Sub-
 
 ftantifs & Adjedtifs. p. 30
 
-Chap. 111. Des nqms propres & appellatifs ou généraux, p. %6 Chap. IV. Des nombres, fingulier & pluriel, p. 36 Chap . V. Des Genres. s P-Chap. VI. Des Cas & des Prepofitions entant qu'à
+Chap. 111. Des nqms propres & appellatifs ou géné-
+raux, p. %6
+Chap. IV. Des nombres, fingulier & pluriel, p. 36
+Chap . V. Des Genres. s P-
+Chap. VI. Des Cas & des Prepofitions entant qu'à
 
-eft neceflaire d'en parler pour entendre les Cas. p. 4) I. Du Nominatif. p. 44 a. Du Vocatif. lbid 9 Du Génitif. p. 4 6
+eft neceflaire d'en parler pour entendre les Cas. p. 4)
+I. Du Nominatif. p. 44 a. Du Vocatif. lbid 9
+Du Génitif. p. 4 6
 4. Du Datif. p. 48
 j. De l'Accufàtif, p. 49
 6. Del' Ablatif. p ê jo
@@ -2362,17 +2556,25 @@ Chap. XI. Des Prepofitions. p. S)
 
 Chap. XII. DcsAduerbcs. p. 88
 
-Chap. XIII. Des Verbes : & de ce qui leur cft propre & efientiel. p. 89 Chap. XIV. De la diuerfité des perfonnes & des
+Chap. XIII. Des Verbes : & de ce qui leur cft propre & efientiel. p. 89
+Chap. XIV. De la diuerfité des perfonnes & des
 
 nombres dans les Verbes, p. 99
 Chap. XV. Des diuers temps du Verbe. p.ioj
 Chap. XVI. Des diuers Modes ou manières des
 
-Verbes. P-107 Chap. XVII. De l'Infinitif. p. nx
+Verbes. P-107
+Chap. XVII. De l'Infinitif. p. nx
 
 Chap. XVIII. Des Verbes qu'on peut appellerai.
 
-jeftifsj & de leurs différentes efpc* ces, AâifSjPaffifs, Neutres, p. ny Des Participes. p.120 Des Gérondif & Supins. p.iix Des Verbes auxiliaires des Langues vulgaires. p.izf Table du verbe auxiliaire Auoir&càzs temps qu'il
+jeftifsj & de leurs différentes efpc*
+ces, AâifSjPaffifs, Neutres, p. ny
+Des Participes. p.120
+Des Gérondif & Supins. p.iix
+Des Verbes auxiliaires des Langues
+vulgaires. p.izf
+Table du verbe auxiliaire Auoir&càzs temps qu'il
 
 forme. p. 119
 
@@ -2386,7 +2588,8 @@ P-IÎ7
 
 Chap. XXIII. Delà Syntaxe ou Conftruftion des
 
-mots cnfèmble p-i4° Des Figures de Conftruftion, P* 1 4J
+mots cnfèmble p-i4°
+Des Figures de Conftruftion, P* 1 4J
 
 Chap. XIX.
 Chap. XX.
@@ -2482,11 +2685,13 @@ auflî que
 en
 fe
 
-fopores Cas
+fopores
+Cas
 
 Wf, « «Hou de de, à des, ou </#
 
-de des y en mefme Ego, moy.
+de des y en mefme
+Ego, moy.
 l'attribut le Créateur, vn fuf'et en foy eu le ayant efi, plus pas
 
 joignant
@@ -2511,7 +2716,8 @@ A 4
 de de
 en
 
-▼n mefme Ego,mei,je,mr # tnoy de l'attribue cft le Créateur ou fujet paffée enfby ou par le
+▼n mefme
+Ego,mei,je,mr # tnoy de l'attribue cft le Créateur ou fujet paffée enfby ou par le
 
 ayant joint eftplus
 
@@ -2531,7 +2737,10 @@ Extrait du Primlege du Roj.
 
 »
 
-PAr grâce & Priuilege du Roy, en datte duz6.Aouft 1659. Signé Dv moley, Se (celle: Il eftpermisà Pierre le Petit, Imprimeur & Libraire ordinaire de fa Majefté, d'imprimer vn Liure intitulé , Grammaire générale & raifonnèe: Par le fieur i>. •7". pendant le temps & efpace de dix ans j Et détences font faites à tous Imprimeurs & Libraires de l'imprimer ,ny mefmes les Tables , ny d'en vendre de contrefaits, à peine de quinze cens liures d'amende, & de tous defpens, dommages &intereftsj comme il eftplus au long porté par l'original*
+PAr grâce & Priuilege du Roy, en datte duz6.Aouft 1659. Signé Dv moley,
+Se (celle: Il eftpermisà Pierre le Petit,
+Imprimeur & Libraire ordinaire de fa Majefté, d'imprimer vn Liure intitulé , Grammaire générale & raifonnèe: Par le fieur i>. •7". pendant le temps & efpace de dix ans j Et détences font faites à tous Imprimeurs &
+Libraires de l'imprimer ,ny mefmes les Tables , ny d'en vendre de contrefaits, à peine de quinze cens liures d'amende, & de tous defpens, dommages &intereftsj comme il eftplus au long porté par l'original*
 
 — I — — ' ' ■ ■ V ■ " ■' » .
 
@@ -2559,7 +2768,8 @@ LA LAN G VE ITALIENNE*
 
 A PARIS,
 
-Chez Pierre lb Pitit, Imprimeur^ Libraire ordinaire du Roy, rue S. Iacques,
+Chez Pierre lb Pitit, Imprimeur^
+Libraire ordinaire du Roy, rue S. Iacques,
 
 à la Croix d'Or.
 
@@ -2575,7 +2785,8 @@ ZXTRAICT DV PRIVILEGE.
 
 dn Roy.
 
-PAr grâce & Priuilegc du Roy, en dattedu 26.Aouft 16 jcj.Signé Dvmoley, & fcellé: Il eft permis à Pierre le Petit, Imprimeur &; Libraire ordinaire de fa Majefté , d'imprimer vn Liure intitulé , Non* uelle M ethode pour «[prendre facilement en pesé de temps la Langue Italienne :
+PAr grâce & Priuilegc du Roy, en dattedu 26.Aouft 16 jcj.Signé Dvmoley, & fcellé: Il eft permis à Pierre le Petit,
+Imprimeur &; Libraire ordinaire de fa Majefté , d'imprimer vn Liure intitulé , Non* uelle M ethode pour «[prendre facilement en pesé de temps la Langue Italienne :
 Par If Sieur D. T. pendant le temps & efpace de dix ans. Et deffences font faites à tous Imprimeurs & Libraires de l'imprimer , ny mefmes les T ah les > ny d'en vendre de contrefaits , à peine de quinze cens liures d'amande , & de tous defpeiis , dommages & interefts i comme il eft plus au long porté à l'original.
 
 t4cbeu€ d'imprimer four la première foif$ le zo. de Mars 9 t4éo.
@@ -2628,7 +2839,8 @@ s?
 
 PREFACE-
 
-Où il cft parlé de la décadence de la Langue Latine, & de la naiflance de l'Italienne.
+Où il cft parlé de la décadence de la Langue
+Latine, & de la naiflance de l'Italienne.
 
 Auec quelques Auu généraux pour bien montrer & bien apprendre cette Langue.
 
@@ -2636,7 +2848,8 @@ I, De V excellence de la Langue Italienne : & qu'on la doit confiderer , & comme
 
 O n cher Lecteyr. Apres les Nouuelles Méthodes pour les Langues Grecque & Latine , qui ont efté imprimées il mmWL m ,„, y a quelques années . j'ay creu ne pouuoir rien donner au Public qui fuit plus propre pour les accompagner, que celle que je vous prelènte aujourd'hui pour la parfaite connoillànce de la Langue Italienne.
 
-Cette Langue a cét auantage, qu'elle eft celle def la première Ville du monde, comme la Latine, dont elle tient, l'eftoit autrefois . Et quoy que la puiflance temporelle des Romains foit aujourd'huy beaucoup moindre qu'elle n'a efté dans lepaganifme : on peut dire néanmoins que leur Langue a tant de charmes, quelle s'eft prefque fait teceuoir en autant deprouinces que la Latine. L'on parle Italien dans la Grèce, dans les Ifles du Leuant, &c à la Porte du Grand-Seigneur- à la Cour de l'Empereur, & à celle du Roy de Pologne, & de la plufpart des Princes d'Allema* gne, Et tous ces peuples trouuent cette Langue
+Cette Langue a cét auantage, qu'elle eft celle def la première Ville du monde, comme la Latine, dont elle tient, l'eftoit autrefois . Et quoy que la puiflance temporelle des Romains foit aujourd'huy beaucoup moindre qu'elle n'a efté dans lepaganifme : on peut dire néanmoins que leur Langue a tant de charmes, quelle s'eft prefque fait teceuoir en autant deprouinces que la Latine. L'on parle Italien dans la Grèce, dans les Ifles du Leuant, &c à la Porte du Grand-
+Seigneur- à la Cour de l'Empereur, & à celle du Roy de Pologne, & de la plufpart des Princes d'Allema* gne, Et tous ces peuples trouuent cette Langue
 
 a i j
 
@@ -2652,9 +2865,13 @@ finedela tangue Italienne, & qu'elle eft née de la écadence de la Latine. r * 
 
 " II. De la, décadence de U Unpie Latine. ^
 
-[ Comme il n'y a rien qui dépende de plus de teftes r Se de plus de differens elprits que les Langues :auflîii n'y a rien qui foit fujet à plus de changemens dans JLes temps.
+[ Comme il n'y a rien qui dépende de plus de teftes r
+Se de plus de differens elprits que les Langues :auflîii
+n'y a rien qui foit fujet à plus de changemens dans
+JLes temps.
 
-C'eft ce qui eft arriué à la Latine plus qu'à aucune autre, parce que les Romains ayant lubjugué vne infinité de Prouinces tres-éloignées, il eftoit impofc fible d'empefeher que le mélange de Nations fi dinerfes nalteraft leur Langue , par le commerce qu'ils eftojient obligez d'auoir dans la Capitale de J'Empire.
+C'eft ce qui eft arriué à la Latine plus qu'à aucune autre, parce que les Romains ayant lubjugué vne infinité de Prouinces tres-éloignées, il eftoit impofc fible d'empefeher que le mélange de Nations fi dinerfes nalteraft leur Langue , par le commerce qu'ils eftojient obligez d'auoir dans la Capitale de
+J'Empire.
 
 . Ciceron s'en j^laignoit ltjy-mefine de fan temps, comme ii le marque en plufieurs endroits de fes Ou* urages,& emr'autres dans fon liure des illuftresOraiteurs r où il fait dire à Attique : Confluxerunt enim f$> Athenas & in hanc vrbem mxlti inquinaù,lo~ fptnm ex diuerfis lotis j m*£k exfurgandue *jfr
 
@@ -2662,11 +2879,14 @@ Digitized by
 
 PREFACE. tfi
 
-fer mo } & adhibend* tanquam obrujfa ratït , qu& mutari non poteft>nec vtendum prauijfima co?ijuetndini* régula. Ce qu'il dit enfaueur des liures que Cefar auoit fait de Y Analogie, qu'il témoignoit eftimer, & qu'il croyoit dcuoir feiuir àarrefter ce defordre* Néanmoins Quintilien fe plaint que toute la Lan- «S^jr** gue eftoit déjà changée de fon temps jCeft à dire, ^''^ cent ans après Ciceron : Quid multis ? Totus fene**** 9 * mutatui eft ferme Et Tertullien dans (on Apologie ^ efmt qu'il prefenta à l'Empereur Seuere au commence- ml. ment du troifïéme fiecle , reproche aux Romains qu'ils ne tenoient plus rien de leurs anceftres 5 non to ^ c ' pas mefme dans le langage. Iffo densque fermone r " * dit-il , proauis renunciajiis.
+fer mo } & adhibend* tanquam obrujfa ratït , qu& mutari non poteft>nec vtendum prauijfima co?ijuetndini* régula. Ce qu'il dit enfaueur des liures que Cefar auoit fait de Y Analogie, qu'il témoignoit eftimer, & qu'il croyoit dcuoir feiuir àarrefter ce defordre*
+Néanmoins Quintilien fe plaint que toute la Lan- «S^jr** gue eftoit déjà changée de fon temps jCeft à dire, ^''^ cent ans après Ciceron : Quid multis ? Totus fene**** 9 * mutatui eft ferme Et Tertullien dans (on Apologie ^ efmt qu'il prefenta à l'Empereur Seuere au commence- ml. ment du troifïéme fiecle , reproche aux Romains qu'ils ne tenoient plus rien de leurs anceftres 5 non to ^ c ' pas mefme dans le langage. Iffo densque fermone r " * dit-il , proauis renunciajiis.
 
-La pureté Latine qui s'alteroit ainfi dans Rome de jour en jour , reilentit encore vn plus grand affoibliUèment dans le quatrième ficelé, par le changement du fiege de l'Empire à Conftantinople.Mais elle receut enfin fon dernier coup par les courfes 8c les inuafions des Gots & des autres peuples du Septentrion , & fur tout des Lombards , qui s'eftant rendus maiftres d'vne grande partie de l'Italie, contribuèrent plus que les autres à en corrompre te Jangage.
+La pureté Latine qui s'alteroit ainfi dans Rome de jour en jour , reilentit encore vn plus grand affoibliUèment dans le quatrième ficelé, par le changement du fiege de l'Empire à Conftantinople.Mais elle receut enfin fon dernier coup par les courfes 8c les inuafions des Gots & des autres peuples du Septentrion , & fur tout des Lombards , qui s'eftant rendus maiftres d'vne grande partie de l'Italie, contribuèrent plus que les autres à en corrompre te
+Jangage.
 
-La langue Latine ainfîalterée, fubfîfta néanmoinsen quelque forte jufques au temps de S. Bernard 8c de l'Empereur Frédéric Barberoutfe : c'elt à dire, jufqu'au milieu du douzième fiecle, où elle s'entendoit& feparloit encore allez communément, quoy qu'auec beaucoup d'impureté & de mélange. Mais- r après cela , elle fe perdit entièrement ,. pour ce qui eft de l'vfage du peuple, & ne fe conferua que dans le Clergé, & dans les ades publics de judicature, ou. elle a lubfifté , dans la France mefme , jufques à François premier. Mais ce Prince en abolit mefme ce dernier vfage en ce Royaume, ayant creu qu'Ai eftoit de la xnajefté de fon Eftat, de faire entendre
+La langue Latine ainfîalterée, fubfîfta néanmoinsen quelque forte jufques au temps de S. Bernard 8c de l'Empereur Frédéric Barberoutfe : c'elt à dire, jufqu'au milieu du douzième fiecle, où elle s'entendoit& feparloit encore allez communément, quoy qu'auec beaucoup d'impureté & de mélange. Mais- r après cela , elle fe perdit entièrement ,. pour ce qui eft de l'vfage du peuple, & ne fe conferua que dans le Clergé, & dans les ades publics de judicature, ou. elle a lubfifté , dans la France mefme , jufques à
+François premier. Mais ce Prince en abolit mefme ce dernier vfage en ce Royaume, ayant creu qu'Ai eftoit de la xnajefté de fon Eftat, de faire entendre
 
 à iij
 
@@ -2674,14 +2894,18 @@ Digitized by Google
 
 iv P REFACE.
 
-fa Langue dans tous fes Parlemens ,&quec'cft:oit J'vnique moyen de la rendre parfaite, comme nous voyons qu'il eft arriué depuis.
+fa Langue dans tous fes Parlemens ,&quec'cft:oit
+J'vnique moyen de la rendre parfaite, comme nous voyons qu'il eft arriué depuis.
 
 111. De la naijfance de la Langue Italienne, & des
 frincifanx Auteurs a qui elle doit fon origine.
 
-Les Italiens commencèrent pluftoft à cultiuer la leur ; ceft à dire, celle qui eftoit née du mélange & de la confufion de tous les peuples qui auoient pat Jfé ou demeuré dans leur pays. Car dés le milieu du treizième fiecle il fe trouua parmy eux des efprits qui eflayerent à bien écrire en cette Langue, faifent choix des mots autant que le temps le leur pouuoit permettre, & éuitant auec foin ce qu'il y auoit de plus barbare & déplus groflier, pour ne fuiure que Icf expreffions les plus agréables & les plus coulantes. En quoy Ton dit qu'ils imitèrent beaucoup de choies des Prouençaux , qu'on croit auoir coin- * m ci 3 ce les premiers à bien parler depuis la décadence de l'Empire, & auoir introduit les Vers & les Rimes dans les Langues vulgaires, ainfi qu'elles (è pratiquent aucore aujourd'huy dans toutes les prouinces de l'Europe.
+Les Italiens commencèrent pluftoft à cultiuer la leur ; ceft à dire, celle qui eftoit née du mélange & de la confufion de tous les peuples qui auoient pat
+Jfé ou demeuré dans leur pays. Car dés le milieu du treizième fiecle il fe trouua parmy eux des efprits qui eflayerent à bien écrire en cette Langue, faifent choix des mots autant que le temps le leur pouuoit permettre, & éuitant auec foin ce qu'il y auoit de plus barbare & déplus groflier, pour ne fuiure que
+Icf expreffions les plus agréables & les plus coulantes. En quoy Ton dit qu'ils imitèrent beaucoup de choies des Prouençaux , qu'on croit auoir coin- * m ci 3 ce les premiers à bien parler depuis la décadence de l'Empire, & auoir introduit les Vers & les Rimes dans les Langues vulgaires, ainfi qu'elles (è pratiquent aucore aujourd'huy dans toutes les prouinces de l'Europe.
 
-Mais fans m'arrefter à ces premiers Auteurs 5 la Langue Italienne doit principalement fon origine au célèbre Dante : a Brunetto Latini fon Mai] ire, duquel eft defeendu la famille noble des Brunetti de Florence ; & à quelques autres qui les ont fuiuy.
+Mais fans m'arrefter à ces premiers Auteurs 5 la
+Langue Italienne doit principalement fon origine au célèbre Dante : a Brunetto Latini fon Mai] ire, duquel eft defeendu la famille noble des Brunetti de Florence ; & à quelques autres qui les ont fuiuy.
 
 Ce Brvnetto mourut en 1194. & Iean Villani
 
@@ -2707,13 +2931,15 @@ core trouué perfonne , dit le Cheualier Saluiati , qui
 
 ^ Tait pu pafier en ce genre, tant il eft propre dans les
 
-mots & dâs fes expreflions. Quoy que le fujet extraordinaire qu'il auoit choifi déparier de l'Enfer , du Purgatoire & du Paradis, l'ait fouuent obligé de fe
+mots & dâs fes expreflions. Quoy que le fujet extraordinaire qu'il auoit choifi déparier de l'Enfer , du
+Purgatoire & du Paradis, l'ait fouuent obligé de fe
 
 1 - feruir de mots & de façons de parler vn peu fïngu-
 
 1 lieres. Mais vne des chofes des plus eftimables dans
 
-ce Poète, eft que fon Ouurage,eft au/fi pur pour les mœurs que pour le langage. . Iean Vi l l an 1 viuoit en mefme-temps que Dante. Il a écrit l'hiftoire de Florence fa patrie depuis le commencement jufques à 1348. auec vne iiettetéfi naturelle, qu'il ne fe peut rien voir déplus pur ny de plus propre pour les mots. Matthieu fon frère la continua depuis , & en fuitte Philippe fon neueu , qui femblent auoir quelque chofe de plus élégant pour le tour & laphrafe,quoy que pour le choix des mots, ils foient beaucoup au dellbus de ce premier.
+ce Poète, eft que fon Ouurage,eft au/fi pur pour les mœurs que pour le langage. . Iean Vi l l an 1 viuoit en mefme-temps que
+Dante. Il a écrit l'hiftoire de Florence fa patrie depuis le commencement jufques à 1348. auec vne iiettetéfi naturelle, qu'il ne fe peut rien voir déplus pur ny de plus propre pour les mots. Matthieu fon frère la continua depuis , & en fuitte Philippe fon neueu , qui femblent auoir quelque chofe de plus élégant pour le tour & laphrafe,quoy que pour le choix des mots, ils foient beaucoup au dellbus de ce premier.
 
 Petrarqje qui a fleury vers le milieu de ce mefme fiecle, fit paroiftre tant de nobledë & de beauté dans fes vers, qu'il a toujours efté confideré • comme vn des principaux Maiftres delà Langue.
 Et s'il n'a pas efté fi exa&que Dante dans la propriété des mots, il l'a parte de beaucoup par les expreflions rclcuées & hardies , dont il a enrichy fes ouurages.
@@ -2728,7 +2954,8 @@ vi PREFACE.
 
 & de l'enfance de cette nouuclle Langue. Quoy qu'au jugement de Saluiati, fi profe paroiffe bien plus exafte &plus naturelle que fes vers.
 
-Il faut néanmoins prendre garde qu'il y a des endroits dans cét Autheur qui tont bien voir qu'il a efté moins fer upuleux a violer les règles de la pureté des moeurs, que nous auons receucs de Dieu-mefme 5 qu'à choquer celles de la pureté du langage* qui ne font nées que du caprice ou de la volonté des Jhommes. C'eft pourcjuoy je ne penfe pas qu'il y ait quelqu'vn fi peu éclairé parmy les Chreftiens , que de prétendre qu'on le doiue mettre indifféremment entre les mains de tout le monde. Une faut,pouc faire honte aux plus libres dans ces rencontres, que titu.i. ^ cs renuoyer au jugement d'vn fige Payen, qui part. t. lant de ce qu'on peut faire lire à la jeuneffe, dit que 53 non feulement on doit faire choix des auteurs > » mais mefine de certaines parties de chaque auteurs » parce qu'il y en a qui ont dit des chofes qui ne font
+Il faut néanmoins prendre garde qu'il y a des endroits dans cét Autheur qui tont bien voir qu'il a efté moins fer upuleux a violer les règles de la pureté des moeurs, que nous auons receucs de Dieu-mefme 5 qu'à choquer celles de la pureté du langage* qui ne font nées que du caprice ou de la volonté des
+Jhommes. C'eft pourcjuoy je ne penfe pas qu'il y ait quelqu'vn fi peu éclairé parmy les Chreftiens , que de prétendre qu'on le doiue mettre indifféremment entre les mains de tout le monde. Une faut,pouc faire honte aux plus libres dans ces rencontres, que titu.i. ^ cs renuoyer au jugement d'vn fige Payen, qui part. t. lant de ce qu'on peut faire lire à la jeuneffe, dit que 53 non feulement on doit faire choix des auteurs > » mais mefine de certaines parties de chaque auteurs » parce qu'il y en a qui ont dit des chofes qui ne font
 * pas allez honneftes.
 
 J V. De la décadence & du renouueUement de U Langue Italienne.
@@ -2741,7 +2968,8 @@ Digitized by Google
 
 PREFACE. vit
 
-entres Langues. Car la Latine eftoit prefquc de* me urce enleuelie dans la barbarie jufqu'alors 9 & il y auoit plus de 700. ans qu'on n'auoit entendu parler de la Grecque en Italie , quand ces fçauans Crées chaflez de leur pays furent fauorablement receus à Florence par 1 îllultre Maifon de M edic i\ à qui l'on doit prefque le reftabliflement des belles lettres dans l'Europe.
+entres Langues. Car la Latine eftoit prefquc de* me urce enleuelie dans la barbarie jufqu'alors 9 & il y auoit plus de 700. ans qu'on n'auoit entendu parler de la Grecque en Italie , quand ces fçauans
+Crées chaflez de leur pays furent fauorablement receus à Florence par 1 îllultre Maifon de M edic i\ à qui l'on doit prefque le reftabliflement des belles lettres dans l'Europe.
 
 Quelque temps après néanmoins les Italiens commencèrent auflï à Ce réueiller pour leur Langue naturelle.
 
@@ -2749,7 +2977,10 @@ Quelque temps après néanmoins les Italiens commencèrent auflï à Ce réueill
 
 Sannazar écriuit vn peu après fon Arcadie, auec vne délicateflè & vne naïueté merucilleufc, foit pour les vers, foit pour la profe, & on la vit paroitre dés l'année 1^14.
 
-Enuiron ce mefme-temps Bembb > qui fat fait depuis Cardinal par Paul III. en 15:39. donna fes Remarques fur la Langue, qu'il auoit tirées des Auteurs du fiecle de pureté , lefquelles ayant efté recrues auec vn applaudiflement gênerai de toute l'Italie , plufieurs furent poujfïèz par cét exemple à trauailler fur k mefme fa jet. ; FoRtvNio écriuit en mefme-temps que Bem~ befur la Grammaire de cette Langue. Et Iacqves^ Gabriel publia bien-toft après les reflexions , que Tryphon fon Oncle ( qu'on nom mou le SocrMte de fon temps ) auoit faites a- l'exemple de Bembc fon aipy.
+Enuiron ce mefme-temps Bembb > qui fat fait depuis Cardinal par Paul III. en 15:39. donna fes
+Remarques fur la Langue, qu'il auoit tirées des Auteurs du fiecle de pureté , lefquelles ayant efté recrues auec vn applaudiflement gênerai de toute l'Italie , plufieurs furent poujfïèz par cét exemple à trauailler fur k mefme fa jet. ; FoRtvNio écriuit en mefme-temps que Bem~ befur la Grammaire de cette Langue. Et Iacqves^
+Gabriel publia bien-toft après les reflexions , que
+Tryphon fon Oncle ( qu'on nom mou le SocrMte de fon temps ) auoit faites a- l'exemple de Bembc fon aipy.
 
 A l v n n o trauailla encore veilement dans le mefine dellèin, comm« on voit par les oLferuations qu'il fit fur Pétrarque : par fon liure intitulé^ £# f*hti<{ue du ms>nde v où il réduit fous certain*
 
@@ -2757,9 +2988,12 @@ Digitized
 
 Irm PREFACE.
 
-titres toutes les chofes de l'Vniucrs, marquant leurs noms , leurs epithetes , & leurs fynonymes : & pai celuy qu'il nomma, Les richejfes de la Langue vulgaire , qu'il publia en if4j. &qui eft le premier Didionnaire de la Langue Italienne , compofc de tous les mots de Boccace , de Pétrarque , & de Dante : Ouurage de grand trauail fans doute, quoy que Ton y remarque quelques fautes, dans l'interprétation de certains mots.
+titres toutes les chofes de l'Vniucrs, marquant leurs noms , leurs epithetes , & leurs fynonymes : & pai celuy qu'il nomma, Les richejfes de la Langue vulgaire , qu'il publia en if4j. &qui eft le premier
+Didionnaire de la Langue Italienne , compofc de tous les mots de Boccace , de Pétrarque , & de
+Dante : Ouurage de grand trauail fans doute, quoy que Ton y remarque quelques fautes, dans l'interprétation de certains mots.
 
-Apres ccux-cy font venus Corso , Acarisio, Dolce* Rvscelli, PERGÀMiNr , l'Auteur des Additions àBembe, le Cheualier Léonard Salviati Bvom Mattei, & quantité d'autres , qui ont vtilement écrit de temps en temps fur le melme fi*- jet : Cette Langue pouuant fe glorifier qu'on a plus trauaillé pour la perfectionner, qu'on n'a fait pour aucune autre : & pouuant conter jufques à cent ou fix-vingts Auteurs qui ont écrit pour la rétablir, la fixer, & l'embcHir. •
+Apres ccux-cy font venus Corso , Acarisio,
+Dolce* Rvscelli, PERGÀMiNr , l'Auteur des Additions àBembe, le Cheualier Léonard Salviati Bvom Mattei, & quantité d'autres , qui ont vtilement écrit de temps en temps fur le melme fi*- jet : Cette Langue pouuant fe glorifier qu'on a plus trauaillé pour la perfectionner, qu'on n'a fait pour aucune autre : & pouuant conter jufques à cent ou fix-vingts Auteurs qui ont écrit pour la rétablir, la fixer, & l'embcHir. •
 
 i
 
@@ -2784,7 +3018,10 @@ reflexions fur les fondemens & la perfe&ion de la % Langue Italienne.
 
 'r Mais vne des plus confiderables entreprifes de cet-
 
-y te Académie, a efté le Dictionnaire qui porte X fbn nom, qui eft vn Ouurage de prés de 40. années, \ tiré des plus excellens Auteurs du Siècle de pureté, f dont j'ay parlé, & qui a feruy de modèle à celuy que [ l'Académie Françoife a entrepris pour raffermille-1 ment de noftre Langue jfùiuant le projet d'vn des 1 plus anciens & des plus habiles de cette Compagnie, à qui le public fera aufli redeuable de la bonté qu'il a euedereuoir ce petit Ouurage auant qu'on Tait fait paroiftre.
+y te Académie, a efté le Dictionnaire qui porte
+X fbn nom, qui eft vn Ouurage de prés de 40. années, \ tiré des plus excellens Auteurs du Siècle de pureté, f dont j'ay parlé, & qui a feruy de modèle à celuy que
+[ l'Académie Françoife a entrepris pour raffermille-1 ment de noftre Langue jfùiuant le projet d'vn des 1 plus anciens & des plus habiles de cette Compagnie, à qui le public fera aufli redeuable de la bonté qu'il a euedereuoir ce petit Ouurage auant qu'on
+Tait fait paroiftre.
 
 Vne autre chofe que j'eftime encore tres-digne d'eftre remarquée en cette Académie de La Crufca, c'eft qu'elle a eii foin de procurer rétabliflement d'vn Profelfcur public, pour enfeigner auec exactitude la Langue vulgaire • de mefme que les Romains en établirent autrefois pour leur Langue naturelle. Ce Profelfcur eft toujours choifi parmy les plus habiles de l'Académie. Et les perfonnes de con-. dition & de mérite tiennent à honneur de faire cét exercice , ainfi qu'autrefois à Rome , où Quintilien ne fut employé à TinArudion de lajeunciïe, qu'après auoir paru plufîeurs années auec éclat dans le Barreau , comme vn des premiers hommes de fon temps.
 
@@ -2798,11 +3035,13 @@ V J. Que l'vfige ne laiffe pas de faite quelques changement dans la Langue Itali
 
 Mais comme j'ay dit cy-deflus, la Langue Italienne ne doit pas tellement eftre confiderée comme me Langue morte & renfermée dans tes auteurs, qu'on ne la regarde auffi comme vne Langue viuante qui règne dans la ville, oû abordent plus de Nations différentes . Et ainfi quelque foin qu'on ail pris de la fixer , elle n'a pas laiile d'eftre fujette à quelques changemens dans les temps, qui à la vérité ont eftc moindres que fi on y eullmoins trauaillé 5 mais qui toutefois ne laiflènt pas d'eftre fenfibles.
 
-On peut remarquer ces changemens, & dans les mots, puis qu'il y en a vne infinité dans le Poème dé Dante,que ceux qui ne fçauent que la Langue viuante n'entendent pas • & dans l'Analogie, puis que les derniers auteurs qui en ont traitté ne font pas entièrement conformes aux premiers. Mais on les remarque fur tout dans le tour , rexpreffion , la délicateffè & la phrafe : en forte qu'vnc peifbnae qui voudroir écrire aujourd'huy du ftyle de Pétrarque, qneFbn reuere tant pour fon antiquité & fuffifence , ne fcroit prefque pas goufté, '
+On peut remarquer ces changemens, & dans les mots, puis qu'il y en a vne infinité dans le Poème dé
+Dante,que ceux qui ne fçauent que la Langue viuante n'entendent pas • & dans l'Analogie, puis que les derniers auteurs qui en ont traitté ne font pas entièrement conformes aux premiers. Mais on les remarque fur tout dans le tour , rexpreffion , la délicateffè & la phrafe : en forte qu'vnc peifbnae qui voudroir écrire aujourd'huy du ftyle de Pétrarque, qneFbn reuere tant pour fon antiquité & fuffifence , ne fcroit prefque pas goufté, '
 
 „ VIL Bejfein & difpofition de cet Ouurage*
 
-I»ay tafché de renfermer dans ce petit liurc ce qui regarde l'vn & l'autre vfige de cette Langue, afin qu'il puft eftre vtile à toutes fortes de perfonnes* Pour venir a bout de ce deflein j,'ay recherché non feulement ce que les Grammairiens des derniers temps, foit Itahens, foit étrangers, auoient de meilleur 5 mais auffi ce que les Maiitres de la Langue, & les auteurs dont j'ay parlé cy - deffus auoient de plus curieux &de plus beau. l'en ay fait le choix$.& pour ne m'en fier pas à moy-mefme, j'en ay confia.
+I»ay tafché de renfermer dans ce petit liurc ce qui regarde l'vn & l'autre vfige de cette Langue, afin qu'il puft eftre vtile à toutes fortes de perfonnes*
+Pour venir a bout de ce deflein j,'ay recherché non feulement ce que les Grammairiens des derniers temps, foit Itahens, foit étrangers, auoient de meilleur 5 mais auffi ce que les Maiitres de la Langue, & les auteurs dont j'ay parlé cy - deffus auoient de plus curieux &de plus beau. l'en ay fait le choix$.& pour ne m'en fier pas à moy-mefme, j'en ay confia.
 
 PRETA C E. xt
 
@@ -2813,12 +3052,14 @@ t A première comprend ce qu'il j a de plus neceffaire pour les Noms 8c les Verb
 
 La seconde comprend quantité de remarques curieufes ftir la propriété des mots dans la liaifon du difcours,que les Grammairiens appellent Syntaxe,
 
-fit la troisi eu e, vne breue inftrudtion de la poésie It4Lxenne, dont perfonne que je fçache, n'auoit encore fait entendre les règles en noftrc Langue.
+fit la troisi eu e, vne breue inftrudtion de la poésie It4Lxenne, dont perfonne que je fçache, n'auoit encore fait entendre les règles en noftrc
+Langue.
 
 En la première partie j'ay renfermé toutes les Conjuguaifons régulières dans vne petite Table à part, l'ay compris les verbes irreguliers dans des Règles analogiques , ( ce que je ne croy pas auoir encore rffté fait jufques àprefent) par le moyen defquelles on peut aifement fçauoir leur prêtent, leur participe , & ce qu'ils ont de remarquable dans les autres temps. Et pour faciliter encore plus l'vfcge de ce pc* lit liure, j'ay remis en fiiitte ces meûnes verbes dan$ des Lis tes alphabetiques,dans kfquellesonle&pcur trouuer aifément, guand on en a affaire. -
 
 - Fa y mefme tafehéde renfermer ces règles des Ver*
-bes irreguliers ; conAme aulïï celles de^Noms-& des Pronoms , dans de petks vers de huit fyllabes, pouf les rendre plus aifées à retenir $ ainfi que j'auois fait -dans les Méthodes Grecque & Latine : l'expérience m -ayant -Ait voir qp'il n'y a guêpes de moyen d f apJ
+bes irreguliers ; conAme aulïï celles de^Noms-& des
+Pronoms , dans de petks vers de huit fyllabes, pouf les rendre plus aifées à retenir $ ainfi que j'auois fait -dans les Méthodes Grecque & Latine : l'expérience m -ayant -Ait voir qp'il n'y a guêpes de moyen d f apJ
 
 Digitized by Google
 
@@ -2826,12 +3067,14 @@ xii PREFACE.
 
 prendre plus aifément quelque chofe ; fur tout pouf ceux qui commencent. Que fi néanmoins il fe rencontre quelqu'vn qui approuue moins cette manie* re de règles en vers, il luyfera toûjours libre de les ' palier , puis qu'il trouuera la mefme chofe en fuitte expliquée en profe auffi nettement que dans aucune autre Grammaire, fi je ne me trompe. Et il s'en trouuera peut-eftre d'autres à qui le defiein que j'ay eti de feruir les enfans dans cét Ouurage, auffi bien que ceux qui font plus âgez , ne fera pas def-agreable.
 
-VIII. Manière de fe feruir de cette Novvklh Méthode, & etaff rendre facilement la Langue Italienne.
+VIII. Manière de fe feruir de cette Novvklh
+Méthode, & etaff rendre facilement la Langue Italienne.
 
 Mais je croy qu'il eft bon de remarquer pour toutes fortes de perfbnnes,que quiconque veut apprendre facilement vne Langue , doit toûjqjirs joindre au plultoft l'vfàge & l'exercice auec les préceptes.
 Ainfi ceux qui fe feruiront de cette Méthode pour monftrcr aux autres, doiuent prefque fe contenter d'abord de leur faire voir la declinaifon de l'Article, qui eft en la page 17. Les verbes auxiliaires dans les pages 3 6. & y}. Se les Conjugaifons des verbes réguliers en la page 41. Puis commencer à leur faire expliquer quelque Auteur.
 
-par là on voit qu'on trouue en j.ou 4. pages de ce petit liure vn abrégé gênerai de toute la Grammaire, plus court & plus méthodique qu'on ne trouueroit ailleurs : La petite table des Conjuguai-Ions comprenant en vne feule page, & dans vne dif* pofition trcs-faclle à retenir, ce que les Grammairiens ne difent pas en plufieurs , ny mefine en des tables beaucoup plus grandes 5 témoin celles qui 0i\t efté imprimées depuis quelques années à Paris.
+par là on voit qu'on trouue en j.ou 4. pages de ce petit liure vn abrégé gênerai de toute la Grammaire, plus court & plus méthodique qu'on ne trouueroit ailleurs : La petite table des Conjuguai-
+Ions comprenant en vne feule page, & dans vne dif* pofition trcs-faclle à retenir, ce que les Grammairiens ne difent pas en plufieurs , ny mefine en des tables beaucoup plus grandes 5 témoin celles qui 0i\t efté imprimées depuis quelques années à Paris.
 
 Apres cela on peu* leur toire apprendre , ou au moins lire awentiuemcnt les Règles des rerbes irre*
 
@@ -2861,17 +3104,21 @@ Digitized by Google
 
 Ton en retranche quelques endroits qui peuuent bleffer l'honnefteté. Mais le Tasse ha fiirpaffé dan s la grandeur du fiijet & la beauté du Poème Hetoïque, quoy qu'il fc foit donne vn peu plus de liberté pour ce qui eft de la Langue.
 
-On y peut joindre la tradu&ion qu'A nni bal CARoafaitederEneïde,où il s'eft étudié à rendre fidèlement dans la pureté de (à Langue , les plus grandes beautez du premier Poète des Latins.
+On y peut joindre la tradu&ion qu'A nni bal
+CARoafaitederEneïde,où il s'eft étudié à rendre fidèlement dans la pureté de (à Langue , les plus grandes beautez du premier Poète des Latins.
 
-Enfin l'on y peut adjoufter vne infinité d'autres auteurs,foit en vers, foit en profe,dont laLangue Italienne a toujours cii vne très-grande abondice, fans parler des perfonnes qui viaent encore aujourd'huy* Et l'on peut raefme, fi l'on veut, pa(Ter jufques 2
+Enfin l'on y peut adjoufter vne infinité d'autres auteurs,foit en vers, foit en profe,dont laLangue Italienne a toujours cii vne très-grande abondice, fans parler des perfonnes qui viaent encore aujourd'huy*
+Et l'on peut raefme, fi l'on veut, pa(Ter jufques 2
 Pétrarque & a Dante,|>our auoir vne parfaite intelli-
 gence de cette Langue : cequin'eft pas toûjours fi difficile qu'on fè l'imagine.
 
 X. En quoy conjifte la difficulté de parler purement^ çjp écrire exactement en cette Langue.
 
-Mais de la parla: ou de l'écrire exaâemem , ce n'eft pas vn trauail qui demande, ny peu de temps, n y peu de foin & d'application. Car outre les difficultés d'orthographe & de Grammaire, dont les Italiens font très- curieux : il faut encore remarquer
+Mais de la parla: ou de l'écrire exaâemem , ce n'eft pas vn trauail qui demande, ny peu de temps, n y peu de foin & d'application. Car outre les difficultés d'orthographe & de Grammaire, dont les
+Italiens font très- curieux : il faut encore remarquer
 
-2u'ils ont des mots particuliers prefque pour toutes >rtes de chofès , & qui expriment en vn fèul terme, ce que nous ne fça«rions dire qu'en plufieurs. De forte qu'à moins que de fçauoir parfaitement leur Langue, on dit Ibuuent par vne periphtafè ce qui a fon mot propre, en quoy l'on choque ceux qui eu dnt vne connoillancé plus exadte.
+2u'ils ont des mots particuliers prefque pour toutes >rtes de chofès , & qui expriment en vn fèul terme, ce que nous ne fça«rions dire qu'en plufieurs. De forte qu'à moins que de fçauoir parfaitement leur
+Langue, on dit Ibuuent par vne periphtafè ce qui a fon mot propre, en quoy l'on choque ceux qui eu dnt vne connoillancé plus exadte.
 
 De plus, cette Langue a encore quantité de mots qui fignifient prefque la mcfme choie ; mais dont l'application efl: fort différente i ce qui demande vne grande exactitude. Et enfin elle eft délicate dans fan toux 6c dans fes exprçlEons - 9 ce qu'on ne
 
@@ -2901,28 +3148,38 @@ Des Titres & des Matières contenues
 
 en ce Liure.
 
-PREFACE, i L De rexcellcnce de la Langue Italienne , ÔC qu'on la doit confiierer conune morte 6c comme viuante.
+PREFACE, i
+L De rexcellcnce de la
+Langue Italienne , ÔC qu'on
+la doit confiierer conune
+morte 6c comme viuante.
 Ibid.
 
-II. De la décadence de la "Langue Latine. n
+II. De la décadence de la
+"Langue Latine. n
 
 II!. De la naifiance de la Langue Italienne, ÔC des principaux auteurs à qui elle doit ion origine. iv
 
-IV. De la décadence ôedurenouuellement de la Langue Italienne. vi
+IV. De la décadence ôedurenouuellement de la Langue
+Italienne. vi
 
-V. De l'eltabliflement de l'Académie de La Cruft* , de Florence. vin
+V. De l'eltabliflement de l'Académie de La Cruft* , de
+Florence. vin
 
 VI. Que l'vfage ne JaiiTe pas de faire quelques changemens dans la Langue Italienne. . "x
 
 VII. DelTein ÔC difpofitton de cét Ouurnge. . Ibid.
 
-VII I. Manière de fe feruirde cette Nouuclle Méthodes ÔC d'apprendre facilement la Langue Italienne. xir
+VII I. Manière de fe feruirde cette Nouuclle Méthodes ÔC d'apprendre facilement la
+Langue Italienne. xir
 
 IX. Du choix qu'on peut faire des auteurs pour bien entendre l'Italien. xxri
 
-X. En quo y t on fil te 1 a difficulté de parler purement , ÔC écrire exa&cment en cette Langue, xi?
+X. En quo y t on fil te 1 a difficulté de parler purement , ÔC écrire exa&cment en cette
+Langue, xi?
 
-PREMIERE PARTIE De cette Nouuelle Méthode.
+PREMIERE PARTIE
+De cette Nouuelle Méthode.
 
 Deee qui regarde l'Analogie de la Langue.
 
@@ -2979,7 +3236,8 @@ VI. Comment les Pronoms ont IV. Verbes en ire. 6z cfté pris du Latin.' 31 C h a
 
 VII. Des Relatifs. 53 gemens qui arriuent dans les
 
-VIII. De quelques Noms qu'on mots. ^4 ' range encore parmi les Pro- 1. De rallongement au cornnoms. Ibid. mencemenc des mots. Ibid.
+VIII. De quelques Noms qu'on mots. ^4
+' range encore parmi les Pro- 1. De rallongement au cornnoms. Ibid. mencemenc des mots. Ibid.
 
 Chap. \ IT. Des Verbes. 34 II- & c l'allongement à la fin
 
@@ -3030,15 +3288,18 @@ t Des Articles. Jbid. fif par le verbe ejjere. Ibid.
 
 II. Des Noms. 74 IV. Manière d'accorder les
 
-III. Du Comparatif. 75 participes joints aux verbes Chap. II. Des Pronoms.Bii/. auxiliaires auec leur fub-
+III. Du Comparatif. 75 participes joints aux verbes
+Chap. II. Des Pronoms.Bii/. auxiliaires auec leur fub-
 
 I. Des Perfonnelsfc des De- ftantif. 8* . monftratifs. Ibid. Chap. V. Des particules wî,fij
 
-II. Des Relatifs. 79 fi>ci, ne>vi. 91 Çhap. III. Des verbes. 8 s II. Ordre auquel ces particu-
+II. Des Relatifs. 79 fi>ci, ne>vi. 91
+Çhap. III. Des verbes. 8 s II. Ordre auquel ces particu-
 
 II. De l'Infinitif. Jbid. les fe doiucnt mettre. 55
 
-III. Des Gérondifs. 84 Chap. VI. Des aduerbes 94 JV. Des temps ôt des modes. 1 1. De la manière de defigner
+III. Des Gérondifs. 84 Chap. VI. Des aduerbes 94
+JV. Des temps ôt des modes. 1 1. De la manière de defigner
 
 Sf le lieu oiï font les perfonnes
 
@@ -3203,7 +3464,8 @@ V. fe prononce comme ou, mefine dans qui oit que : ainfi quiui la , 3c quantunqu
 
 V. deuant n , fonne prefque comme 0 ; vn m.
 
-te double w, à 1a première fyllabe des mot* qui viennent de Vad latin , fe prononce par deux n>v coa(bnnes , 8c non par diphtongue, comme atH H^ar^ auifer, auuçnirf, avertir»
+te double w, à 1a première fyllabe des mot* qui viennent de Vad latin , fe prononce par deux n>v coa(bnnes , 8c non par diphtongue, comme atH
+H^ar^ auifer, auuçnirf, avertir»
 
 Digitized by Google
 
@@ -3221,7 +3483,8 @@ Les relferrées font celles dont les voyelles fe prononcent moins diftindtement;
 
 . L'on peut remarquer jufques a 17. diphthongues dans la langue Italienne, fijauoir
 
-Ae : aere, l'air. la : fiato, haleine. ai: amerai, tu aimeras, ie : pieno, flein. ao : Paolo , Paul. io : piouere, fleuuoir. au : aurora / aurore. iu : fchiuma, efcume m Ea: borea, levê'tboreas.Oï: oime, heltu. ci : coftei, celle-cy. ua:guafto, gafii. eo : Eolo , Eole. ue : quefito. cherche.
+Ae : aere, l'air. la : fiato, haleine. ai: amerai, tu aimeras, ie : pieno, flein. ao : Paolo , Paul. io : piouere, fleuuoir. au : aurora / aurore. iu : fchiuma, efcume m
+Ea: borea, levê'tboreas.Oï: oime, heltu. ci : coftei, celle-cy. ua:guafto, gafii. eo : Eolo , Eole. ue : quefito. cherche.
 
 eu: Europa, l'Europe. ui: guida, guide. uo: huopo.* befoin.
 
@@ -3231,7 +3494,8 @@ Des Triphthongues & Quadrifh tbongues.
 
 Eia : eia , o-fa. U oi, tuoi, les tiens ; fuoi, les
 
-iei : miei, les miens. Jiens: quoy qu'on faite auiE cm ÎUO : figliuolo, fils. derniers de deux f/ikbes dws las
+iei : miei, les miens. Jiens: quoy qu'on faite auiE cm
+ÎUO : figliuolo, fils. derniers de deux f/ikbes dws las
 
 jiai: guai, malheurs. .
 
@@ -3255,7 +3519,8 @@ Bu C & du G.
 
 Ces deux lettres ont grand rapport enfcmblc dani toutes les langues.
 
-Elles fe prononcent deuant a, 0, u, comme en ftançois ca,co , eu, ga, go,gu. Mais deuant 1Y& Vi , elles reçoiucnt vn fon plus doux, au (fi bien qu'en jioftre langue 5 quoy que d'vn? manière vn peu différente.
+Elles fe prononcent deuant a, 0, u, comme en ftançois ca,co , eu, ga, go,gu. Mais deuant 1Y&
+Vi , elles reçoiucnt vn fon plus doux, au (fi bien qu'en jioftre langue 5 quoy que d'vn? manière vn peu différente.
 
 JLe c deuant e Se i Ce prononce prefque comme noftre eh: cecità, aueuglcment, comme chechita^ linon qu'on y mefle quelque chofe du t, tchetchita: mais auec vne dehcateire fi grande, que ceux qui prononcent bien ne l'y font prefque point entendre. Et il vaut beaucoup mieux n'y point mettre du tout de t, que d'y en /nettre trop , veu que des perfonnCS habiles dans cette langue fouftiennent mefme qu'il n'y en faudroit que lors que le c eft double , comme accettare , accepter , atcbtttare. •
 
@@ -3267,27 +3532,32 @@ Digitized by
 
 me qu'en françois nous y inférions autrefois vn e y comme nuancer , il nuancez, au lieu dequoy on écrie a cette heure nuança. Ainfi r/#,fera tchafiojlçxi tebo^ & ciu fera tchou.
 
-Si Ton veut au contraire affermir la prononciation du £, auant IV, & IV, & luy donner le meime fon qu'auant les trois autres voyelles 3 onyinlère •vne h : comme vecchio, petit vieillard, occhiû t YoàL Et partant Ton dira par la prononciation.
+Si Ton veut au contraire affermir la prononciation du £, auant IV, & IV, & luy donner le meime fon qu'auant les trois autres voyelles 3 onyinlère •vne h : comme vecchio, petit vieillard, occhiû t YoàL
+Et partant Ton dira par la prononciation.
 
 . tcha tche tchi tcho cchuil
 
-Dovc£; cia, ce, ci, cio, ciu Forte; ca , che, chi, co, eu.
+Dovc£; cia, ce, ci, cio, ciu
+Forte; ca , che, chi, co, eu.
 
 Le g fuit la mefme analogie. Car lors qu'il eft deuant IV, ou IV, il àprefque la prononciation de noftre/ confonne,en y méfiant quelque choie du rf, fur tout lors qu'il eft double, comme fugge, fudje j il fuit : fuggi , fudjt ; fuyez.
 
 Au lieu que deuant a, o,u y 'A fe prononce comme en François ga y go, gou.
 
-Que fi Ton veut affermir fâ prononciation déliant IV, ou 17, on y infère encore vne h comme au c : & fi au contraire on veut adoucir les trois autres Voyelles , on y infère vn i , comme en françois nous y mettons vne e^ manger , il mangea, Ainfi Ton dira par la prononciation,
+Que fi Ton veut affermir fâ prononciation déliant IV, ou 17, on y infère encore vne h comme au c : & fi au contraire on veut adoucir les trois autres Voyelles , on y infère vn i , comme en françois nous y mettons vne e^ manger , il mangea,
+Ainfi Ton dira par la prononciation,
 
 dgea dge dgi dgco dgeou
 
-Dovce; gia, ge, gi, gio, giu Forte; ga, ghe, ghi, go, gu.
+Dovce; gia, ge, gi, gio, giu
+Forte; ga, ghe, ghi, go, gu.
 
 Du Gl.
 
 Gl deuant s fuiuy d'vne autre voyelle, fe prononce de mefme que nos deux U mouillées , dans les mots de fille, meilleur^ trauailler. Ainfi ils difentjfgliuola y meglio, trauagliare. Et de mcCme piglio.jc prends, voglio, je vcux y egli, luy, &c.
 
-Il en faut excepter les mots qui font purement Latinsjcomme Angli, les Anglois,»^%^«,negli-
+Il en faut excepter les mots qui font purement
+Latinsjcomme Angli, les Anglois,»^%^«,negli-
 
 S Novv. M et h. Italienne.
 
@@ -3305,7 +3575,8 @@ N.
 
 S pour l'ordinaire fé prononce fortement au milieu ies mots comme au commencement, mefme lors qu'elle y eft entre deux voyelles : Jk, par exemple, ayant la mefme force dans rojk-, rongée, ( oà \*o eft fermé) que dans falute y fanté.
 
-' 11 en faut excepter les noms fubftanrifs pris d» Jarin, où IV, par corruption fe prononce comme vn z françois,lors qu'elle y eft entre deux voyelles :comme r*^/*, r */à,accid en t $ cMfa^cxù&^fMujM, paufej ro~ fifyioCcy ( oi Y§ eft ôuuert 8c délié ). Et de mcCmc gui* ji. guilfc, manirre, façon^quifèmble venir du latin* vijk: 8c ainfi des autres.
+' 11 en faut excepter les noms fubftanrifs pris d»
+Jarin, où IV, par corruption fe prononce comme vn z françois,lors qu'elle y eft entre deux voyelles :comme r*^/*, r */à,accid en t $ cMfa^cxù&^fMujM, paufej ro~ fifyioCcy ( oi Y§ eft ôuuert 8c délié ). Et de mcCmc gui* ji. guilfc, manirre, façon^quifèmble venir du latin* vijk: 8c ainfi des autres.
 
 Sv.
 
@@ -3319,7 +3590,8 @@ Digitized by
 
 ■
 
-/.Part. Dl IA PRONpNCIÀTlOK. $ tement par vn comme en noftre langue : èc non comme vn c 7 ou comme vn z, » ainfi que nous le prononçons en quelques mots pris du latin. C'cll pourquoy ils àiient Jtmpatia y comme nous difons Jympatie . ofti* , comme nous diions hoftie , &c.
+/.Part. Dl IA PRONpNCIÀTlOK. $ tement par vn comme en noftre langue : èc non comme vn c 7 ou comme vn z, » ainfi que nous le prononçons en quelques mots pris du latin. C'cll pourquoy ils àiient Jtmpatia y comme nous difons
+Jympatie . ofti* , comme nous diions hoftie , &c.
 
 Auflî ceux qui font les plus exaûs dans la langue n'écriront jamais par vn t les mots pris du latin, où ce t cft doux dans la manière corrompue de le prononcer aujourd'huy. Mais ils les écriuent par vn
 
@@ -3336,7 +3608,8 @@ L'autre eft yn peu plus rorte,& fe prononce corn* me^jjce qui arriue prefque tou
 
 CHAPITRE IL
 
-Quelques règles importantes pour l'O RTOGRAPHE, Mt pour V analogie des mots pris du latin.
+Quelques règles importantes pour l'O RTOGRAPHE,
+Mt pour V analogie des mots pris du latin.
 
 T A langue ItaUcne a vne fi grande douceurg ! J-f qu'elle ne peut prefque Ibuftxir trois conlbnnes de fuite, à moins qu'il n'y en euft quelqu'vne liquide, c'eft à dire, l'vne de ces 4 , /, m, n. ou r, comme dans [emprt, toufiours,y^o/w, fepukre.
 
@@ -3368,7 +3641,8 @@ hondanz*, pris tfabundantia, abondance 5 obbedien-
 
 à'obedienti*, obeïflancc &c.
 
-C eft pourquoy dans les mots compofez les prepofîtions changent ordinairement leur confonne en celle du mot fimple $ comme excellente , ecceUen^ U, excellent ^obferuare , ojferuare, oMerucr ; admini* fimre,amminifirAre, adminiftrer 5 adjungere, aggiungère, ad jouter ^con lo, collo , auec luy.
+C eft pourquoy dans les mots compofez les prepofîtions changent ordinairement leur confonne en celle du mot fimple $ comme excellente , ecceUen^
+U, excellent ^obferuare , ojferuare, oMerucr ; admini* fimre,amminifirAre, adminiftrer 5 adjungere, aggiungère, ad jouter ^con lo, collo , auec luy.
 
 Cette analogie pafle auffi dans les mots fimples, où d'ordinaire les mots qui ont deux différentes çvnfoancs 4c fuite en latin , changent icy la premic-
 
@@ -3380,7 +3654,8 @@ L *
 
 L'2 eftant après £, jh dans le latin ou dans le françois, fc change icy eh / 5 comme flore, fior ^fleur, plaga, piaga, playe : & de mefinè bianco, blanc, éU t bled> auoine.
 
-» Elle fechange aufli en / lors qu'elle eft après cqxx g. Mais parce quecét i feroir changer la prononciation du c& du£, félon ce que nous auons dit cy-dcC (us : pour retenu celle qui luy eft propre on y adjoûte vue h claro, cbiaro, clair >gUnda,ghiarjda, glande* {lire, ghiro, vn loir, &c.
+» Elle fechange aufli en / lors qu'elle eft après cqxx g. Mais parce quecét i feroir changer la prononciation du c& du£, félon ce que nous auons dit cy-dcC
+(us : pour retenu celle qui luy eft propre on y adjoûte vue h claro, cbiaro, clair >gUnda,ghiarjda, glande* {lire, ghiro, vn loir, &c.
 
 * « •
 
@@ -3390,9 +3665,11 @@ Les mots latins qui ont deux voyelles après /, prennent icy vn^deuant, pour fai
 
 Vh femetauecler &le^ ? commenous auons dif,' four fortifier leur prononciation deuant Ye & Yi.
 
-Elle fc met encore dans les interjections , où elle S^fpire,/*^, eh.
+Elle fc met encore dans les interjections , où elle
+S^fpire,/*^, eh.
 
-Hors cela elle ne s'afpire point : mais elle fè mec néanmoins dans les mots pris du latin ou elle eft neceffaire pour les diftinguer de quelques autres^ comme hamo, ameçon, diltingué de amo % j'aime $ ho, hai, ha, j'ay, tu as, il a j diftinguez par Y h de 0 où ^ ai, article, aux ; a , prepofitipn : ou bien pour oftejr Kambiguité de refcriture 5 côme huomoÀome, hmfo > befoin, pour monftrer que Vv n'eft pas cpnfonne.
+Hors cela elle ne s'afpire point : mais elle fè mec néanmoins dans les mots pris du latin ou elle eft neceffaire pour les diftinguer de quelques autres^ comme hamo, ameçon, diltingué de amo % j'aime $ ho, hai, ha, j'ay, tu as, il a j diftinguez par Y h de 0 où ^ ai, article, aux ; a , prepofitipn : ou bien pour oftejr
+Kambiguité de refcriture 5 côme huomoÀome, hmfo > befoin, pour monftrer que Vv n'eft pas cpnfonne.
 - Ailleurs elle fe retranche par quelques Ameut*
 nouucaux , ^uidifeutpar exemple anm,WQit *#r*-
 
@@ -3413,7 +3690,8 @@ X. Qjril ne fe double jamais lors qu'il n'eft pas entre deux voyelles , qufcy qu
 z. Qu^cntre deux voyelles il Ce double, pour marquer la prononciation forte de r/- comme pezz*, pièce, morceau ypoigo, vn puits ; pu^^f» puanteur :
 Et qu'il s'y met fimplc pour marquer la prononciation douce de ds • comme razo , fufee ; refy frais ou fraifeheur ; rofy rude, groflîer.
 
-j. Que deuantl'i néanmoins; ou il eft toufîours Fort & fe prononce par * s-,ïl ne faut mettre qu'vn £ fcul, lors qu'il vient du latin efcritpar vn t feu^comxnepronuntiare.prononTtare .prononcer ; demonftratio, dimoftra^ione, dcmonftration : Et qu'il en faut mettre deux lors qu'il vient àupt ou du S latin» comme adoptio, adozzione , adoption; corruption f0rr#^*<w,corruption; Egyptim» Egi^zio, Egyptien : mSiêy a^zione y adion j conftruclio, conftruz.z.ione k conftru&ion.
+j. Que deuantl'i néanmoins; ou il eft toufîours
+Fort & fe prononce par * s-,ïl ne faut mettre qu'vn £ fcul, lors qu'il vient du latin efcritpar vn t feu^comxnepronuntiare.prononTtare .prononcer ; demonftratio, dimoftra^ione, dcmonftration : Et qu'il en faut mettre deux lors qu'il vient àupt ou du S latin» comme adoptio, adozzione , adoption; corruption f0rr#^*<w,corruption; Egyptim» Egi^zio, Egyptien : mSiêy a^zione y adion j conftruclio, conftruz.z.ione k conftru&ion.
 
 Voila ce que j'ay peu apprendre des plus exadls dans lalangue,touchant les règles de l'Orthographe.
 Ouoy que je n'ignore pas que quelques auteurs çc«* kbres en vfent quelquefois autrement,
@@ -3462,11 +3740,14 @@ a. La pénultième longue, foi t par nature ou par pofirion, porte ordinairement
 
 La fyllabe cil le plus fbuuent eftimée longue ou breue icy par naturc,lorsqu'elle eft telle dans le latinj comme amtco ê amy j vdito» ouy - ê amdre % aimer ; /e*- *w?,connoiftre. Elle eft encore longue lors qu'elle enferme vne diphthongue ; comme hubmv homme.
 
-Néanmoins il y a quelque exception ; par cxcm* Vlttfapfr** àrcondare , font icy longs, quoy qu'ils foient orefs en latin, fapïre, fçauoir j circundare , environner.
+Néanmoins il y a quelque exception ; par cxcm*
+Vlttfapfr** àrcondare , font icy longs, quoy qu'ils foient orefs en latin, fapïre, fçauoir j circundare , environner.
 
-Les noms polyfyllabes en amU , aucla, tuole^ te en moy ont l'accent fur l*antepenulticme, comme tduolo* yïï chou ifdaola, fable $ burlimle % burlcfquej Cirolamo , lerofme, &c.
+Les noms polyfyllabes en amU , aucla, tuole^ te en moy ont l'accent fur l*antepenulticme, comme tduolo* yïï chou ifdaola, fable $ burlimle % burlcfquej
+Cirolamo , lerofme, &c.
 
-Tous les autres mots ont ordinairemet l'accent fttf la pénultième, comme paroi* > parole, fi IddtoXol dat« Il y en a quelque peu d'exceptez qu'on apprendra par l" v&ge j comme mdfihera, mafque igiouane, jeune 5 pouero, pauure, & femblables.
+Tous les autres mots ont ordinairemet l'accent fttf la pénultième, comme paroi* > parole, fi IddtoXol dat«
+Il y en a quelque peu d'exceptez qu'on apprendra par l" v&ge j comme mdfihera, mafque igiouane, jeune 5 pouero, pauure, & femblables.
 
 111. DE L'ACCENT DES VERSES.
 
@@ -3485,14 +3766,16 @@ Exception de cette Régit.
 Toutes les 1. & y perC plur. retiennent l'accent de la i.& 3.fing. d'Où elles le forment: commetua, jaimois, (pris aamdbam] amduamo, nous aimions 3. amduano, ils aimoient. Ameréi, j'aimerois, amerebhftmo, non* aimerions r amerébbe, il airrjerou , *marélbono , ou -rebbero, ils aimeroient.
 Amdf$ y que yûmafte y arndjftmo t que nous aimaffions , &c.
 
-, Et cette maxime eft fi vraye que quelquefois mefmeils mettent l'accent fur la 4. fyllabe auant la fin, & quelquefois mefme fur la y. & 6. contre la couftume des anciens Grecs & des Latins, qui ne le reculoient jamais plus de trois fyllabes. Ainfi ils difent au plurier contdminano/ùs touillent h diJfipano 9 ils diffipcnt ; pris du fingulier contdminz, dîjfipa, & femblables. Ils difent encore mdndautfene, on vous en enuoye tenêndomiuelo , en me ly conferuant* tnandamiuifene > on y en enuoye pour moy. * Il faut feulement excepter de cette remarque, la i. plur. du prefeiu, qui rentre dans l'analogie générale de l'accent fut la pénultième 5 comme amtdmo* nous aimons, &c.
+, Et cette maxime eft fi vraye que quelquefois mefmeils mettent l'accent fur la 4. fyllabe auant la fin, & quelquefois mefme fur la y. & 6. contre la couftume des anciens Grecs & des Latins, qui ne le reculoient jamais plus de trois fyllabes. Ainfi ils difent au plurier contdminano/ùs touillent h diJfipano 9 ils diffipcnt ; pris du fingulier contdminz, dîjfipa, & femblables. Ils difent encore mdndautfene, on vous en enuoye tenêndomiuelo , en me ly conferuant* tnandamiuifene > on y en enuoye pour moy. *
+Il faut feulement excepter de cette remarque, la i. plur. du prefeiu, qui rentre dans l'analogie générale de l'accent fut la pénultième 5 comme amtdmo* nous aimons, &c.
 
 I V. De t Accent chconfle xe.
 L'Accent circonflexe eftantcompofé de l'aigu & dUgraue,commeon voit par fa figure qui eft telle f ) il marque auffi vue plus grade paufe C'eft pourquoy plufieurs le mettent lur les interjetions qui. marquant dr fir ou dou eur,lefquelles fe doiuer peîèr dauatag- . corne 0: Se fur les mots racourci> de quelques fylhbes iju'oii veut diflringuer de quelques autres mots fembhbles. Par exêple . orre ; uec cet accet citpout entière, cueillir, & corre&ns accent vient d&
 
 |tf Novv. Ms TH. Italiinnï.
 
-curroy courir : arnarotiX le temps pafle &'amû aimer i Se amaro, fignifie amer : fera eft pour ferono , ils firent, & fer» fignifie cruel : Et ainfi des autres. Ce qu'il eft bon de remarquer, quoy qu'on n'y foit pas toufiours fi exadt.
+curroy courir : arnarotiX le temps pafle &'amû aimer i
+Se amaro, fignifie amer : fera eft pour ferono , ils firent, & fer» fignifie cruel : Et ainfi des autres. Ce qu'il eft bon de remarquer, quoy qu'on n'y foit pas toufiours fi exadt.
 
 mmmmmmmmmmmm^^^^m mmmt mm mm «MaBWN mm,
 
@@ -3500,7 +3783,8 @@ CHAPITRE IV.
 DfJ Articles.
 
 LES Italiens ont deux articles pour le mafeulin, fçauoir ilJBc lo : Et vn pour le féminin, qui eft l*.
-L'article il, fe met deua t les noms qui commencent par vne confonne, comme il padre % le pere, ' il Hi , le Roy.
+L'article il, fe met deua t les noms qui commencent par vne confonne, comme il padre % le pere, ' il
+Hi , le Roy.
 
 L'article lo fc met deuant les noms qui commencent par vne yoyelle, où il perd fon o j comme / more, l'amour 5 rhuomo>ïhommc : Et deuant ceu^ qui commencent par s fuiuie dVne autre confonne, où il retient o 5 comme lo ftudio, l eft ude ; lo fcolare r l rcfcolierjfc />/f»^,lafplendeur.
 
@@ -3520,7 +3804,8 @@ Etdilluà
 
 /.Part. Des Articles. 17
 
-£/• d'il\\id>prenaut aujft la dernière fyUabe , dont on retranche le d j les Italiens & les Efpagnols, changeant * Il en o y en ont fait leur autre article rnafc» lo.
+£/• d'il\\id>prenaut aujft la dernière fyUabe , dont on retranche le d j les Italiens & les Efpagnols, changeant *
+Il en o y en ont fait leur autre article rnafc» lo.
 
 Règle I. Declinaifon des Articles,
 
@@ -3535,7 +3820,8 @@ EXE M*P LES.
 
 t. Les Italiens ne déclinent point en changeant de terminaifon, non plus que les François.
 
-Ainfi l'article eftant toufiours le mefme, peut cftre pris pour ce qu'on appelle Nominatif, Actufarif, on Vocatif, félon que la luitte du difeours le defire. z. Pour déterminer les trois autres cas, on fe fert de ces trois prepofitions De, A, Va, dans les articles.
+Ainfi l'article eftant toufiours le mefme, peut cftre pris pour ce qu'on appelle Nominatif, Actufarif, on
+Vocatif, félon que la luitte du difeours le defire. z. Pour déterminer les trois autres cas, on fe fert de ces trois prepofitions De, A, Va, dans les articles.
 J) e fert pour le génitif, A pour le Datif, 8c J>a , pour l'ablatif.
 
 % 4 Mais pour joindre ces particules à l'Article , on ofte i, du nominatif il,. 8c on redouble II, aux deux autres y lo, 8c la, quand il n'y a point d'autre confoi*e déliant. Et partant ces articles fe déclinent ainfi,
@@ -3550,14 +3836,16 @@ i
 
 II
 
-De* Da*
+De*
+Da*
 
 0»
 
 Lo
 D Ilo
 
-A **° Da 11 *»
+A **°
+Da 11 *»
 
 La
 
@@ -3578,7 +3866,8 @@ a*
 
 Gli
 
-DcgK AS 1 »
+DcgK
+AS 1 »
 
 i
 
@@ -3600,7 +3889,8 @@ Délit jptria , des cfprits , &c. au lieu dequoy Toa dit autfi gU , de^lh t ÔCc
 CHAPITRE Y..
 Des Noms.
 
-rrr^Ovs les noms prennent l'article deitati t eux,©** X cepté les noms propres , comme Pietroj Pierre:
+rrr^Ovs les noms prennent l'article deitati t eux,©**
+X cepté les noms propres , comme Pietroj Pierre:
 Tarigi^ Paris h & ceux que nous prenons indetermiiiement Bï, Prête} Roy , Preftre } Car autre chofe eft de dire Eg/i è R*,il eil Roy 5 & de dire Bgli i il 2& c'eft le Roy.
 
 Mais les fiirnoms prennent aulK l'article j corn» jne , il TaJfîAc Tafle j il Bembo, Bembe, &c,.
@@ -3641,13 +3931,15 @@ De jtof*» néanmoins vient fiume , par le changement i*t on i* Sanguis fang, of
 
 Pk/wj, poudre, fait polue U peintre, changeant Je premier u en 0.
 
-Marmor, marbre, deuient Italien- oiîant feulement IV finale ; ntdrmo. Piper, poivre, & Cicer, pois chiche , fuîucnt \z mefme analogie: mais ils changent Vi en e, faifant pepe, &c Ç€Ce. Mais ppe eft le plurier depi/>* i vne pjpc, vae tabacquierc.
+Marmor, marbre, deuient Italien- oiîant feulement IV finale ; ntdrmo. Piper, poivre, & Cicer, pois chiche , fuîucnt \z mefme analogie: mais ils changent Vi en e, faifant pepe, &c
+Ç€Ce. Mais ppe eft le plurier depi/>* i vne pjpc, vae tabacquierc.
 
 Règle IV. Genres ôc teyminaifonrdès noms Italiens,
 
 «
 
-h Mafcul'tns font l'es noms en OV Mbn ceux de ville & l'a mano;.
+h Mafcul'tns font l'es noms en OV
+Mbn ceux de ville & l'a mano;.
 
 ' B-ij
 
@@ -3666,7 +3958,8 @@ Les Italiens n'ont que deux genres dans les nome non plus que les François : & 
 1. O eftdumafculin j comme, il pepolo, le peuples
 hormis la mano, la main $ & les noms de villes,comme Tarant*, Ephefo, Otranto, Lepanto, Corintbo , qui font du féminin.
 
-z. A , eft toufiours du féminin, comme ta rofa , fi ce n'eft les noms d'hommes, mafculinspar leur lignification s comme il Papa y \t Pape,// toi ta» le Poète.
+z. A , eft toufiours du féminin, comme ta rofa , fi ce n'eft les noms d'hommes, mafculinspar leur lignification s comme il Papa y \t Pape,// toi ta» le
+Poète.
 
 3. E , tantoft fuit le mafeulin , & tantoft le femininj
 il principe, le prince j la madré, la mere.
@@ -3681,11 +3974,13 @@ AVERTISSEMENT-
 
 Règle V» Du pluriel des noms.
 
-D'AfenrininfE plurier i De* antres l'I fe doit former.
+D'AfenrininfE plurier i
+De* antres l'I fe doit former.
 
 EXEMPLES.
 
-Il ii y y a que deux terminaifons au plurier, fçauokt I. E, qui vient toufiours du féminin en ti^la SL*i*- < ma, la Reine j te Régine, fcs Reine*,
+Il ii y y a que deux terminaifons au plurier, fçauokt
+I. E, qui vient toufiours du féminin en ti^la SL*i*- < ma, la Reine j te Régine, fcs Reine*,
 
 Digitized by GoogI
 
@@ -3708,7 +4003,8 @@ Le nom pâti pareil, eft de tout genre, bc fe trouue tant ail finguU qu'au plur.
 
 Règle V I. Des noms qui ont vn graue à la Rîu
 
-Ceux dont la fin prend graue accent* N'admettent point ce changement.
+Ceux dont la fin prend graue accent*
+N'admettent point ce changement.
 
 EXEMPLES.
 
@@ -3720,7 +4016,8 @@ La raifon de cecy eft que ces mots font coupez, & que 11 dernière fyllabe qui r
 
 li No-rv. Meth. Itahehb
 
-crudcltade t U cttttde, ÔCc. Ec c'eft pour la m cime raifon qu'on die auiH au plurier Régi, les Roy s, comme venant du U"gUi> Jicr R<x?,au lieu duquel on a dit R«.
+crudcltade t U cttttde, ÔCc. Ec c'eft pour la m cime raifon qu'on die auiH au plurier Régi, les Roy s, comme venant du U"gUi>
+Jicr R<x?,au lieu duquel on a dit R«.
 
 R. VII. Des noms irtegulicrs au plurier»
 
@@ -3765,7 +4062,8 @@ ides noms en ïo -, comme fkuiè^ faut , fagcs ; occbià , occbh yeux, &c
 
 % Néanmoins de principio, &C tempio, on a fait principi], principes, ôc re»pi/, temples ; pour lès diftinguer de prinàpi,Qiinces,"8c temps, qui font les pluiicrs de principe OC de
 
-GTn pourroit mcfme joindre à ceux-cy- ejfercitij, exercices, & z/*/j/,Yices,pour ceux qui les e'criuent auec vn t, afin de les diflinguer d'efferciri, armées, & viti vignes. Qupy que la meilleure manière de les écrire foitde les mettreiucc vn^efltrâlgivUi comme nous auons dit cy-deflus. EtrJors ils ne prennent qu>4 I" & rentrent dans l'analogie de la règle des noms en io.
+GTn pourroit mcfme joindre à ceux-cy- ejfercitij, exercices, & z/*/j/,Yices,pour ceux qui les e'criuent auec vn t, afin de les diflinguer d'efferciri, armées, & viti vignes. Qupy que la meilleure manière de les écrire foitde les mettreiucc vn^efltrâlgivUi comme nous auons dit cy-deflus. EtrJors ils ne prennent qu>4
+I" & rentrent dans l'analogie de la règle des noms en io.
 
 On peut joindre encore aux precedens martirh les tourtncns,ôCmdrnri,\cs martyrs: le premier venant de martirio, pour lequel on dit auflî martiri, tounnent, martyre : Ôc le fécond de martyre, via martyr: Auec premij, venant de xccompenlcj pour le diflinguer de /wwi, fécondé perfônnedu verbe, premo » Et quelques autres* aufquels ïo fc prononce en , deux fyllabes au fingulicr : comme cwcilio> concile i plur. co**- cilij , ou concili,
 
@@ -3777,7 +4075,8 @@ F. Des Subjïantifs.
 
 Les fubftantifs mafeulins forment fbuuent detfféminins en effk : foiDceux en a, comme poeta, poete,poetef*. } prcfeta, prophète, prof etejfâ, propheteflb: foit ceux en e 5 principe, prince, principejfa, princefle.
 
-Quelques -vus changent feulement e ma r mar~ ebefe marquis, marchept, marquife 3 /^re,j[èigneur, Jignora, Dame 5 padrone, patron , maiftre , padron* r xnaiftreffe. Et quelques-vns fuiuent Tanalogie des ablatifs latins ; Imperadore, Empereur, Imperatri* tftt Impératrice s Elettore, Electeur, Elettrice ,Elc* etnee , &c.
+Quelques -vus changent feulement e ma r mar~ ebefe marquis, marchept, marquife 3 /^re,j[èigneur,
+Jignora, Dame 5 padrone, patron , maiftre , padron* r xnaiftreffe. Et quelques-vns fuiuent Tanalogie des ablatifs latins ; Imperadore, Empereur, Imperatri* tftt Impératrice s Elettore, Electeur, Elettrice ,Elc* etnee , &c.
 
 Plufieurs adjectifs en e &en o forment auflî des fubftantifs en e^a vdolceAom.dolce^a, douceur; grattde gtonA^gruniez,-**, grandeur y nett&> ner, ntt* têty, netteté ipolito, y oly, poli tetyi, polirefle,&c;
 Mais k motion des adjectifs ça cuxrmefinc5»fe fait fclon la règle fuiuante*. " " "
@@ -3804,7 +4103,8 @@ Rcgîc IX. Des degrez de compararfoit,?
 t. Fais de più le Comparatif.
 
 2. Afais forme le Superlatify
-Oftant la dernière voyelle, Ifliino mettant oh lien d'elle*
+Oftant la dernière voyelle,
+Ifliino mettant oh lien d'elle*
 
 EXEMPLES.
 
@@ -3857,7 +4157,8 @@ EXEMPLES,
 t. La plufpart des noms Italiens en forment d'autres d'eux-mefines, qui diminuent ou augmentent la lignification , fuiuaat les terminaifbns qui font dans la règle.
 
 1. Pour les D I M I N V T I F S , les trois premié- -
-les terminaifbns, fçauoir ino> etto, ello, marquent ordinairement quelque complaifance ou flatterie* Ain fi de vecebio, vieillard, Ton fait wcchino , vec~ chietto, o» vecchiarello ,pour dire vn bon petit vieillard , vn bon homme. Et les trois autres , fçauoir *v]tfo,vccio, Mo , enferment quelque rabaiflement «ou mefpris, comme vecchiu^zo , vn pauure vieillot; • yedxntuccio, vn pauure petit pédant » offiziuolo , petites heures , petit office.
+les terminaifbns, fçauoir ino> etto, ello, marquent ordinairement quelque complaifance ou flatterie*
+Ain fi de vecebio, vieillard, Ton fait wcchino , vec~ chietto, o» vecchiarello ,pour dire vn bon petit vieillard , vn bon homme. Et les trois autres , fçauoir *v]tfo,vccio, Mo , enferment quelque rabaiflement «ou mefpris, comme vecchiu^zo , vn pauure vieillot; • yedxntuccio, vn pauure petit pédant » offiziuolo , petites heures , petit office.
 
 %. Pour les A V G M E NT AT I F S au contraire, les deux dernières terminai fon s , otto & one 9 au-
 
@@ -3890,7 +4191,8 @@ Vndici 9 dodici, tredici, 3cc. Mai? on d.it diçijfette,
 ({ici otto, die in eue. k >
 
 Venti, vent vno, venti-due , &c.
-Trente, quarante , cinquante , fejfante , fettante, ef tente, nouante, &c.
+Trente, quarante , cinquante , fejfante , fettante,
+ef tente, nouante, &c.
 Cento, ducento ou dugtnto, tncento> &c.
 Mille , due mi la ,&c.
 
@@ -3948,7 +4250,8 @@ Amet- çïmoy Ate », .çà tcy Afe î fî r * /*?
 Me i 0(11 Iw.^Te J a i MjySe S b X.fe y foy
 I>a me, forme, Dzte y fur te, Da fe ,J>«r yôy
 
-RNoi IWIW P.Voi wiw 5e e ft le mefme Di noi Di voi au »plurier qu'au
+RNoi IWIW P.Voi wiw 5e e ft le mefme
+Di noi Di voi au »plurier qu'au
 
 ^u- 6r}* X" -»'-
 
@@ -3975,13 +4278,15 @@ Le Taflc s'en fert de mefme tres-fouuent. Annibal Caro l'a mis diuerfes fois dan
 Tmm v£nea* tua nos ad limina mifit.
 Il a traduit ' ' gj Troiano
 
-Ch % 'a te ne manda ————— Cét Enée de Troye, qui nous enuoye vers vous.
+Ch % 'a te ne manda —————
+Cét Enée de Troye, qui nous enuoye vers vous.
 
 Mais cela eft plus rare pour la profe , ou 1 vfage ordinaire de cette particule n'eft prefque plus, que de marquer relation , comme npftre m François •> Datcgliene , donnez-luy* en. Ci ne fe tarte, il nous en fit parc , &c.
 
 1 1. Du pronom %gU.
 
-j t Eglî> ci frend fes cas de lui, Comme Ella fait les fiens de Ici s
+j t Eglî> ci frend fes cas de lui,
+Comme Ella fait les fiens de Ici s
 
 Digitized by Google
 
@@ -3992,7 +4297,8 @@ IPart. Pronoms Personnels. %9
 , %, Eglino, eilino plurier,
 
 Elle, elleno vent former :
-Tons fes c** de loro faifant, 11, lo, la, gli, li, le, joignant.
+Tons fes c** de loro faifant,
+11, lo, la, gli, li, le, joignant.
 EXEMPLES.
 
 1. On peut joindre aux pronoms precedens fgll,-
@@ -4058,9 +4364,13 @@ Digitized by Google
 
 I V. Des Dcmonftratifs.
 
-/. Demonftratifs feront ceux-cjy Colûi , Coftui , Coccftui ;
+/. Demonftratifs feront ceux-cjy
+Colûi , Coftui , Coccftui ;
 
-JEn eï féminin faifaxt, JEn oro plurier terminant. &. Joins Cio. 3. foins Cotcftô, -tefti Quello,qaelli > qiïefto, quefti.
+JEn eï féminin faifaxt,
+JEn oro plurier terminant.
+&. Joins Cio. 3. foins Cotcftô, -tefti
+Quello,qaelli > qiïefto, quefti.
 
 4. Dont le féminin A faifant
 Leur plurier vn I puis E prend*
@@ -4071,7 +4381,8 @@ Eflb, Steflb y comme Ifteflb.
 EXEMPLES.
 
 1. Entre les demonftratifs il y en a trois qui fonr
-leur féminin en *7,&leur plurier en aro 7 fcauoir Colui 5 celuy-là > colei > celle-là ; coXoio^ceux ou cetles- là.
+leur féminin en *7,&leur plurier en aro 7 fcauoir
+Colui 5 celuy-là > colei > celle-là ; coXoio^ceux ou cetles- là.
 
 Coftui, celuy-cy : coftei , cclle-cy : coftoro , ceux ou cclles-cy.
 
@@ -4114,7 +4425,8 @@ Et cotefto vient de boc-iftud ; car de hoc on a fait coh j puis co > & de iftud 
 
 Eifo vient if'efto, changeant le tens.é* d'eiïb vient ifteiTo. *
 
-Colui$» Colei ont efté dits de mefme pour che lui, êelny , & chc lei y celle > où nous retenons encore ïc r Mais lui vient de huic, & lei, d'à datifs latins.
+Colui$» Colei ont efté dits de mefme pour che lui, êelny , & chc lei y celle > où nous retenons encore ïc r
+Mais lui vient de huic, & lei, d'à datifs latins.
 
 ; Coftui & coteftui ontefié forme^fur l'analogie des precedensy les tirant de clio pour hoc & </'iftud.
 * Cia a efté encore pris de hoc, dont on a fait chOj
@@ -4137,7 +4449,9 @@ EXEMPLES.
 
 ï. Le Relatif il quale r lequel, eft du genre cpm* xnun 5 il a au plurkr quali y & prend fes cas de luymefme en y joignant l'article il quale r la quale, del quale \ délia quale ,
 
-x. Mais il en forme encore d'autres de eut, auec les particules indéfinies, di y a y daço\ix Tvn & l'autre nombre , di cui y duquel, au defcjuels,&c. QueU quefois meûné on o b met ces particules Voi cuifortuna hafofioin mari il f rem Vous à qui la fortune a mis la bride en main.
+x. Mais il en forme encore d'autres de eut, auec les particules indéfinies, di y a y daço\ix Tvn & l'autre nombre , di cui y duquel, au defcjuels,&c. QueU quefois meûné on o b met ces particules
+Voi cuifortuna hafofioin mari il f rem
+Vous à qui la fortune a mis la bride en main.
 3. L'indéclinable cbe répond ail relatif françois qui
 ou que j comme il the mi fece rifolxere ; ce qui me fit refoudre : faro quel etn vorrete voi ; ie feray ce que vous voudrez.
 
@@ -4164,12 +4478,15 @@ jiltiO) autre $ fait au plurier altri : au fem. altra. plur. altre\ en quoy il f
 Ses cas obliques fè font à'altrui ( par mefme analogie que £0*1*, les prend de eut cy-deflus )H>r bi~ pgno d altrui-, il a befoin d'autruy , de quelqu'vn.
 J)are altrui , donner à quelqu'vn. Trouar altrui, trouuer qnclqu'vn.
 
-Mais altri fert auffi de fingulier indéclinable,/^/- tri t'amajfe j fi vn autre vous aimoit.
-Y tuer in altri >enfe ftejfo morire Viure en autruy, mourir en foy-mefine. ;
+Mais altri fert auffi de fingulier indéclinable,/^/-
+tri t'amajfe j fi vn autre vous aimoit.
+Y tuer in altri >enfe ftejfo morire
+Viure en autruy, mourir en foy-mefine. ;
 
 L
 
-CHAPITRE VIL Des Verbe?.
+CHAPITRE VIL
+Des Verbe?.
 
 E s Italiens ont des verbes auxiliaires, des acSift & des paflifs comme les François.
 On appelle verbes auxiliaires ceux qui peuuent feruir à former certains temps dans les autres verbes. Il y en a deux, fçauoir ho y yzy. } pour l'adif, & fane, je fuis , pour le paffif. # ,
@@ -4206,7 +4523,8 @@ Les verbes auxiliaires fe conjuguent aki fu
 
 H À V E R E.
 
-I N p x N t t 1 F 3 Hauére, *mir y pris du latin baherel^ Part ici pb act if • H^uinào^ayant^ouqui a*
+I N p x N t t 1 F 3 Hauére, *mir y pris du latin baherel^
+Part ici pb act if • H^uinào^ayant^ouqui a*
 
 *]Pakxicxfi passif j HavuîQ» ê*% de bd/ittw*
 
@@ -4214,7 +4532,8 @@ Digitized
 
 j6 Novt. Mit h. Italien*
 
-/. Prefent ou Indicatif* S in g. Ho, hai, ka s /^&c.
+/. Prefent ou Indicatif*
+S in g. Ho, hai, ka s /^&c.
 
 Pocc, Haegio, hauc
 
@@ -4226,7 +4545,8 @@ S i N G. Habbia, habbi 6» hâbbia*liâbbia s
 
 P jl v k. Habbiamo, habbiate, hâbbiano & hâbbino,
 
-/. Imparfait ou Indicatif Sx n g. Hauéua é» ua, hauéui, hauéua v j*uw.
+/. Imparfait ou Indicatif
+Sx n g. Hauéua é» ua, hauéui, hauéua v j*uw.
 
 ou hauea
 
@@ -4240,11 +4560,13 @@ Pltr. Hauercmmo^aueréitc é* fti,hauerébbono T » f ^ haucriano.
 
 Imparfait ou O-ptatif
 
-S i N G. Haucfli, hauéffi, hauéile } /V:^> Plvk. Hauéflimo, haucftc^» ffi, hauéffero;.
+S i N G. Haucfli, hauéffi, hauéile } /V:^>
+Plvk. Hauéflimo, haucftc^» ffi, hauéffero;.
 
 Temps parfait, ou
 
-S x N G. Hebbi & hauéi, haucfti, hebbe j Plvk, Hauémmo, hauéite & Ib , h&bbcro.
+S x N G. Hebbi & hauéi, haucfti, hebbe j
+Plvk, Hauémmo, hauéite & Ib , h&bbcro.
 
 JFWf#r, ou temps à venir.
 S x H «. Hauerè , hauerâi y hauerà $. f*ur*j+
@@ -4278,7 +4600,8 @@ Participe presint Effcndo f 00 fendo^ eftant, ou qui eft.
 * t r r. Siâmo , fiéte <w fete, fbnoi
 . Prefent ou Subjonftif
 
-S i N <$, Sia ; fii <w fia fie 4 fia, /* P lvk. Siâmo, sîate, sîano sieno.
+S i N <$, Sia ; fii <w fia fie 4 fia, /*
+P lvk. Siâmo, sîate, sîano sieno.
 
 r. Imparfait OU Indicatif
 
@@ -4333,7 +4656,8 @@ IL .Quelques obferuations pour apprendre facilement à conjuguer.
 
 Pour apprendre facilemerft à conjuguer ^ il eft aduantageux de fe faire d'abord vue image des temps, & fe l'imprimer dans l'efprit. Les remarques fuiuantes ne feruiront pas peu à ce dëflein > fi l'on
 |>rendjà peine de voir l'exemple de chaque chofè,
-a m dure qu'on les lit , fur la table des conjugal-Ions, que j'ay mifè en fuitte.
+a m dure qu'on les lit , fur la table des conjugal-
+Ions, que j'ay mifè en fuitte.
 
 La première perfonne de chaque temps fe forme toufiours de l'infinitif, changeant (à termîpaifon en celle qui eft propre à ce tempsjcomme nous l'expliquerons plus particulièrement cy-apres dans les règles particulières.
 
@@ -4366,7 +4690,8 @@ gardent auffi cette conforme.
 * Le j. imparfait eft en fit y 6c retieur par toutlei
 deux ffs arnafii , fit , fie } de mcfme qu'en françois jairnafie y tu aimafie y &c. Il en faut excepter la % m plur. qui, comme nous auons dit ,eft toufiours en #? ; & en ce temps particulièrement en fie i amafie^ que vous aimaffiëz. *
 
-Le futur eft en ro, 8c prend rut, ra , &c ; gardant Vnc r par toutes les perfonnes : de mefmc qu'erl françois y faimeray y tu aimera* y &c. Sa j. plur. a tounours deux nn^ ameranno, ils aimeront; mais fa première n'a qu'vne m y ameremo y nous aimerons : En quoy elle diffère du i. imparfait qui'en a deux y ameremmo , nous aimerions. Ce qu-ii faut bien remarquer , eftant facile de s'y tromper. Sa z. perf. plur. diffère de la i. du mefme imparfait, en ce qu'elle n'a point à% au lieu que celle-là en a vne 5 amer e te, vous aimerez , amerefie , vous aimeriez.
+Le futur eft en ro, 8c prend rut, ra , &c ; gardant
+Vnc r par toutes les perfonnes : de mefmc qu'erl françois y faimeray y tu aimera* y &c. Sa j. plur. a tounours deux nn^ ameranno, ils aimeront; mais fa première n'a qu'vne m y ameremo y nous aimerons : En quoy elle diffère du i. imparfait qui'en a deux y ameremmo , nous aimerions. Ce qu-ii faut bien remarquer , eftant facile de s'y tromper. Sa z. perf. plur. diffère de la i. du mefme imparfait, en ce qu'elle n'a point à% au lieu que celle-là en a vne 5 amer e te, vous aimerez , amerefie , vous aimeriez.
 
 La j.perfonne pkr.fe forme ordinairement de la ^ finguLen tous les temps s Ama y \\ aime: amanojXs aiment : Amerebbe y il aimerott 5 amerebbero y ils aimeroient,&c. Il en faut excepter leprefent des deux dernières conjuguaifons,où cette troifiéme fe forme de la i.fingul. W^jevoy • vedono y 'ûs voyent; fentojc fens y fentono ± ils fentcnt,&c.
 
@@ -4390,7 +4715,8 @@ tA fetuir.é*' Petrar,
 
 Au plvir.la i. perf. en iamo eft quelquefois en emo i MH& no, aimons 9 firiuemo t efcriuons.
 
-Dans la féconde Conjuguaifon, on die fouuent au premier Imparfait e «, Mmo , e*no , en oftant Tv confonne.Sc meûne dans U troifiéme >i* 9 ianQ,*cia* 9 pour i**, w髻*t
+Dans la féconde Conjuguaifon, on die fouuent au premier
+Imparfait e «, Mmo , e*no , en oftant Tv confonne.Sc meûne dans U troifiéme >i* 9 ianQ,*cia* 9 pour i**, w髻*t
 
 Digitized by Googl
 
@@ -4476,13 +4802,15 @@ Amabam , j'aimais ,
 
 rébbe:
 
-Tcm-c ^ Sent-iJ m
+Tcm-c ^
+Sent-iJ m
 
 Amarcm , Jaimtms >
 
 Am— a ^
 
-Tcm-c £ ffi ffi Sent- i ^
+Tcm-c £ ffi ffi
+Sent- i ^
 
 faimafe.
 
@@ -4601,7 +4929,9 @@ Vn g datant o Von a'fance :
 
 EXEMPLES.
 
-t. l'Infinitif, comme nous auons dit-, forme tous les temps du verbe. Ce qui fe fair ainfî , a. Oûtant re , & changeant la pénultième en o % Ton a le premier prefent 5 comme ama-re^arno^, WjU- re y vedo , fenti- re , [enta ,
+t. l'Infinitif, comme nous auons dit-, forme tous les temps du verbe. Ce qui fe fair ainfî , a. Oûtant re , & changeant la pénultième en o %
+Ton a le premier prefent 5 comme ama-re^arno^,
+WjU- re y vedo , fenti- re , [enta ,
 
 3. Si auant. cette mefme pénultième il fe rencon-
 tre vue n purë, c'eft adiré, détachée d'autre con-. faune - 9 alors on met vn ^deuant a au prêtent, comme tenere y tenir, tenp$ ventre , venir r vet/go : d'ôù. partranfpofîtion l*on fait aurti tegno y vegrto^ pour rendre la prononciation plus douce.
@@ -4617,10 +4947,12 @@ J
 
 lion ; puis Ton y "joint encore vn/ pour faire gli\ ainfi dolere, dolgo r tait doglio : Et de mefinc valere y wsglio y pouuoir, valoir 5 voleté y voglio y vouloir. Mais àceluy-cy Ton ne dit point volgo, parce que volgt fignifie tourner, & non vouloir.
 
-Ces verbes prennent auffi quelquefois vn u à cer~ î aines perfonnes r duoli , duole r vuole > Sec. Ce qui (jjt plus vne raifon d* orthographe y qu'vne irrégularité.
+Ces verbes prennent auffi quelquefois vn u à cer~ î aines perfonnes r duoli , duole r vuole > Sec. Ce qui
+(jjt plus vne raifon d* orthographe y qu'vne irrégularité.
 
 5. Mais tr pure de la pénultième de l'Infinitif Te
-c hange en * 5 ainli de parère , fembier , paroiffre^ Vient/***, de mot ire , mourir, mvio.
+c hange en * 5 ainli de parère , fembier , paroiffre^
+Vient/***, de mot ire , mourir, mvio.
 
 6 . Et le e pur fe redouble , prenant ci ; comme îiac-ere , ptac-cio , plaire.
 
@@ -4644,7 +4976,8 @@ EXEMPLES. •
 
 .a, Mauerc, auoir, prend ho, haï, h*.
 3. Leur 3. plur. eft en 0**0 ;.<m*jm r ils vont r hamu>:
-ils om. Les deux autres perf font rsguiïeres. 4.. Et tous les. monofyHabes fe conjuguent encore <L mefroe, comme Dc,Saï y a'a y jç donne ; 67*,j?*£ J f>i,,jc4erjaeu£e J .&c^
+ils om. Les deux autres perf font rsguiïeres. 4.. Et tous les. monofyHabes fe conjuguent encore <L mefroe, comme Dc,Saï y a'a y jç donne ; 67*,j?*£
+J f>i,,jc4erjaeu£e J .&c^
 
 Jigitized by Google
 
@@ -4660,7 +4993,9 @@ F
 Rcglc III. Exception pour les rerbes en ER Ej
 
 X. Potére, pofTo, puoi , w/tf po', pote, puoëj il peut.
-Mais douere, debbo -s'applique* Deggio-vo, deo poétique. • g. Siedo , feggo- ggio, - derc..
+Mais douere, debbo -s'applique*
+Deggio-vo, deo poétique.
+• g. Siedo , feggo- ggio, - derc..
 
 4. Et cado, caggio, cadere.
 
@@ -4684,7 +5019,8 @@ Le rcfte eft régulier. Plur. fottamo r ou pojfiamoi.
 
 Imparfait,/^* &v*, «ce. 3. Plur e«**0, &**w. a, Douere, deuoir, prend ^660 Sulegpo : &.mefme dénote dn dans les Poètes. Cela potëje refte eft facile. b*66i , & deï> tu dois ; rf#66r, deue , 8c rf^il doit Plur. 2066**100.,. nous deuons 5 <fe«ef0, ■vous deuez ydebbono , de'uono^oxi.deono >&. dans les. poètes, deggiono, Scdenno ,îls doiuent.
 
-Imparfait , doue ho de m* , ou 0*. Plur. euamo, H*te,uano ; ou douieno ,.ils doiuent; Cme dernière.
+Imparfait , doue ho de m* , ou 0*. Plur. euamo,
+H*te,uano ; ou douieno ,.ils doiuent; Cme dernière.
 
 fer tonne rentre dam i analogie du Franfots. j. Sidéré tfifftoii fût feu 0 o*f e S8°>
 
@@ -4712,7 +5048,10 @@ Plur. trahemmoy [àctrahere) ytraggono (de traggo.)
 
 Règle IV; Des Verbes en I R Ei-
 
-Ire i s c o tres-fouuent, D'oh quatre ferfonnes on prend* Sçauoir les trois du Jingulier * £t la troijicme du f lurten
+Ire i s c o tres-fouuent,
+D'oh quatre ferfonnes on prend*
+Sçauoir les trois du Jingulier *
+£t la troijicme du f lurten
 
 EX E M P LE S.
 
@@ -4790,11 +5129,15 @@ Coadire, confire } ou ajjaifinner.
 Confeguire,. conqueftcr,ou *à«
 
 t-nir.
-Defihire, defnin Differire , différer.
-Bigerire, digeren # Empire* emplir.
+Defihire, defnin
+Differire , différer.
+Bigerire, digeren #
+Empire* emplir.
 Iflaudire, exaucer*.
 ïlfrg jire , exécuter».
-Falltre, faillirai lîauorire, fau&rifn lemc^frapferr» b'xjfer..
+Falltre, faillirai
+lîauorire, fau&rifn
+lemc^frapferr» b'xjfer..
 
 Piacire , plaider.
 Profirrire, proférer*. , n
@@ -4841,7 +5184,8 @@ Règle V. De la formation des Imparfaits ÔCdufaturi
 
 , /• En YOy r e j, s S ï, , changeant K 2^
 
-Trois Imparfaits je formeraj ' Mais le fntttr on trotiHcra, x Re changeant en ro, rai, RA.
+Trois Imparfaits je formeraj
+' Mais le fntttr on trotiHcra, x Re changeant en ro, rai, RA.
 
 EXEMPLES-
 
@@ -4874,7 +5218,8 @@ ticipe paflif en to. Pour les former
 
 Dans la Première Conjuguaifon lïon changer* de l'infinitif cn# , & en to y comme Amare > am*i r tofnuto.
 
-%. Dans la Siconot, r* fe change auflî en i % c omjnc Rendere r rendre , rendes. Mais plufieurs changent aufli ère en etti y comme godere v fe rcjoUir, jouir y godet , godetti -, Et ceux-cy, comme encore plufieurs autres ont uto au participe s comme go* Auto , &c.
+%. Dans la Siconot, r* fe change auflî en i % c omjnc Rendere r rendre , rendes. Mais plufieurs changent aufli ère en etti y comme godere v fe rcjoUir, jouir y godet , godetti -, Et ceux-cy, comme encore plufieurs autres ont uto au participe s comme go*
+Auto , &c.
 
 9. Dans la Troisib'me; d'ire fe fait # , pardèux
 ii . ou par vn feul 5 comme fintire^fentii > ou fenti, cntendre:Le participe- cOicnJtOyfentito. 4, Plufieurs aufli font leur prétérit en i y en redoublant leur confonne figuratiue • comme Cadere 9 theo\r 9 cadds> f qui pcend aufli cadei &r cadette r par la règle précédente ) . Tenere y tenir , fflNK. Volere^, irouloir, wffi, (&mefmc w#r f par la R. fumante);
@@ -4887,7 +5232,8 @@ EXCEPTIONS POVR tE PRETERIT-
 Réglé VII; DeceuxquKfonc si, so,ou $i,To ;quîperdent n i ou qui fuiueno le Latin* .
 
 1. Tireurs en do, RO* font si* so :~
-Encc^GOy Gtio, VOy font si>io r Ter minai fon pttr s s doublant
+Encc^GOy Gtio, VOy font si>io r
+Ter minai fon pttr s s doublant
 
 4-. Ggo, xto* /* mefme faifanU-
 
@@ -4905,10 +5251,15 @@ tfm. PRETERIT ET PARTICIPE. 49
 
 EXEMPLES.
 
-I. Lès Verbes en Do&eiuo font/ au preterit a tcfoM participe. Comme Ardcrc, ardo, arfi, arfo , bruïler.
-Chiudere, chiudo, chiufî , chiu fo, fermer* Decidcre, decido, decifi, àzeifo, décider.
+I. Lès Verbes en Do&eiuo font/ au preterit a
+tcfoM participe. Comme
+Ardcrc, ardo, arfi, arfo , bruïler.
+Chiudere, chiudo, chiufî , chiu fo, fermer*
+Decidcre, decido, decifi, àzeifo, décider.
 Correre, corro, corfi, coi(6 y courir.
-Scorrere, feorro, feorfi, feorfo, parcourir, -a,. Ceux en co, go, g n o , & v o, font su to, comme,
+Scorrere, feorro, feorfi, feorfo, parcourir,
+-a,. Ceux en co, go, g n o , & v o, font su
+to, comme,
 
 Vinccre, vinco, vinfi , vinto, vaincre.
 
@@ -4927,10 +5278,18 @@ fc Volere, voglio,e£> vo $ Yolli, mais plufiofi yolli, [<y+
 iejfm R. 6 ) vouloir.
 Cogliere, colgo, colfï, colto, cueillir.
 Salirc, falgo, ou faglio, làlfi, folito, monter.
-Togliere, tolgo, ou toglio, tolû, tolto, ofier. j. Lors que la terminaifon eftpure en ceux-cy^c'eft à dire, qu'il y a vne yoyclle deuant do, r*, go % co y glio t &c. 1/, le double au prétérit, & par conièquent ou le t au participe 5 comme Concedere,conccdo, conceflî, conceflb, accorder* Cuocere, cuoeo, coffi/cotto, cuire.
+Togliere, tolgo, ou toglio, tolû, tolto, ofier.
+j. Lors que la terminaifon eftpure en ceux-cy^c'eft
+à dire, qu'il y a vne yoyclle deuant do, r*, go % co y glio t
+&c. 1/, le double au prétérit, & par conièquent
+ou le t au participe 5 comme
+Concedere,conccdo, conceflî, conceflb, accorder*
+Cuocere, cuoeo, coffi/cotto, cuire.
 Dire, [pour dicere) dico, diflï , detto, dirt.
 Muouére, muouo, molli, mollb,r*7»w.
-Scriuere, leriuo, fcriffi, feritto, eferire. \iucrc y viure>prend aufsi viffi* mais il a viuuto ViHuto, au participe.
+Scriuere, leriuo, fcriffi, feritto, eferire.
+\iucrc y viure>prend aufsi viffi* mais il a viuuto
+ViHuto, au participe.
 
 4. Ceux en ggo& tto en font de mefmcàcaufc
 de la double confbnne du prefent : ainfi,
@@ -4978,7 +5337,8 @@ Digitized by Google
 
 T. Part. Prétérit et Participe. 51
 
-foins crefcerc, conofcerel s Seppi de meftne a fapére. +. % Vedere, vidi, fait vifto \ Compire, compiefti, -pito.
+foins crefcerc, conofcerel s Seppi de meftne a fapére. +. % Vedere, vidi, fait vifto \
+Compire, compiefti, -pito.
 
 EXEMPLES.
 
@@ -5018,11 +5378,14 @@ Digitized by
 
 Règle Vlll. Des Verbes qui ont plufjcurs Prétérits.
 
-Pfujieurs. verbes de parfait changent^ Sons fcttçrfes Règles fe rangent.
+Pfujieurs. verbes de parfait changent^
+Sons fcttçrfes Règles fe rangent.
 
 EXEMPLES.
 
-Il faut icy prendre garde quVn mefme verbe peut ' fouuent former diuers prétérits & diners participes, ' ayant rapport à diuerfes relies. Nous en venons de voir des exemples cy-deflus r en voicy encore d'autres.
+Il faut icy prendre garde quVn mefme verbe peut
+' fouuent former diuers prétérits & diners participes,
+' ayant rapport à diuerfes relies. Nous en venons de voir des exemples cy-deflus r en voicy encore d'autres.
 
 ïonderc t /Wr*, fondo,fondei, fonduto,£>*r&* rg+ gle générale ;-fufi,fufb , par la règle y. n.s.
 
@@ -5068,7 +5431,8 @@ dans toutes les perfonnes.
 
 Delà i.perf. fing.viennent les troifiémes tant fin-
 
-gnliere que plurierc, &le refte fe forme toufiours dp Tinfinitif j ainfi.
+gnliere que plurierc, &le refte fe forme toufiours dp
+Tinfinitif j ainfi.
 
 Cadere, chcoif, hkcxdeiexddi, cadetti jetombajy d oiï vient cade, cadde> endette, il tomba ; piur.^<?- reno ou eadewo , exddero , cadettero , ils tombèrent.
 Mais de cadére mefmc vient eadefii, tu tombas, cademmo , nous tombafmes, & eadefte, vous tombâtes. Etainfides autres, dont on trouuexa allez d'ejccmples dans la liiic fuiuantç r
@@ -5093,11 +5457,14 @@ Viens de donner.
 h Vans 1% première Conjugutifon en a r f.
 
 Andars, aller, î. Présent, dai, dàj Plur. Diamo, date;
-Vo & vado, vai, va. Plur. An» danno. î. Pues. Dia, dia , diamo, andate, vanno. i.Pre- ou dii , dia. Plur. Diamo , iemt. Vada , a , a , Plur. diacc , dLmo & diino. 3. Im-Andiamo, iate, uadino. En parf. Deffi, deffi, defle, te verbe four andarc, andatc, Plur. deîfimo , defte dclfi j andaua, andato, les Poètes defimo deflero. Prêter. vfem fort de gire , gitc, giua, Dicdi & detti, defti, diedc,e>- gtto. Fvt. Andcro , & andro. dette. Plur. demmo , defte à* Imperat. Va, vada,andiamo, defti, diedero, è* dettcro.Fvr. &c. Daro. Imperat. Dà,dia coluû
+Vo & vado, vai, va. Plur. An» danno. î. Pues. Dia, dia , diamo, andate, vanno. i.Pre- ou dii , dia. Plur. Diamo , iemt. Vada , a , a , Plur. diacc , dLmo & diino. 3. Im-
+Andiamo, iate, uadino. En parf. Deffi, deffi, defle, te verbe four andarc, andatc, Plur. deîfimo , defte dclfi j andaua, andato, les Poètes defimo deflero. Prêter. vfem fort de gire , gitc, giua, Dicdi & detti, defti, diedc,e>- gtto. Fvt. Andcro , & andro. dette. Plur. demmo , defte à*
+Imperat. Va, vada,andiamo, defti, diedero, è* dettcro.Fvr. &c. Daro. Imperat. Dà,dia coluû
 
 Ce verbe cy eft fort en vfa- Plur» diamo, date, diano cogère ciproquementaucc la par- loro.
 
-ticulc nej tout de mcfme qu'en F are, faire, 1. Près. Fo é* François, & lors »l a ainfî à faccio,fai,fa: i.P/wr.facciamo, l'impératif: Vaitene , allez- fate^ fanno. 1. Près. Faccia* vous-en , cb'e^li fetie vada, x. Imparf. Faccua , vi, va. 2. qu'il s'en aille : andiancene, Imparf. Fârei & faria. 3. Imallons -nous-en : andatfucnc, parf. Facelfi. Prétérit. Feci allez vou^-cn : ch'effi Çene va- & fei, facefti, & fefti, féce, é* dino, qu'ils s'en aillent. fc. Plur. Facemmo, facefte, fe-
+ticulc nej tout de mcfme qu'en F are, faire, 1. Près. Fo é*
+François, & lors »l a ainfî à faccio,fai,fa: i.P/wr.facciamo, l'impératif: Vaitene , allez- fate^ fanno. 1. Près. Faccia* vous-en , cb'e^li fetie vada, x. Imparf. Faccua , vi, va. 2. qu'il s'en aille : andiancene, Imparf. Fârei & faria. 3. Imallons -nous-en : andatfucnc, parf. Facelfi. Prétérit. Feci allez vou^-cn : ch'effi Çene va- & fei, facefti, & fefti, féce, é* dino, qu'ils s'en aillent. fc. Plur. Facemmo, facefte, fe-
 
 Pare, ^»»«r.i, Près. D6, cero. Fvt. Faro. Impea, Fa^
 
@@ -5108,7 +5475,8 @@ Digitized by Google
 {accîa. Vlur. facciamo , fate, Plur. Suamo,ltiate, fliano, o*
 
 ftiino. 5.1mparf. Steffi. P*et.
-Stetci,fte{ti,{lette. Plur. Stemmo,{terte,ftettero. Fvt. Staro, Imper. Sea,ftia colui. Plur.
+Stetci,fte{ti,{lette. Plur. Stemmo,{terte,ftettero. Fvt. Staro,
+Imper. Sea,ftia colui. Plur.
 (i iamo, date , ftiano, ftiino coloio.
 
 facciano 1 , & faccino coloro
@@ -5128,7 +5496,8 @@ V. Sederc.
 
 Cad e'r e , cbeoir , tomber.
 i.Pres. Cado & caggto , cadi , cade. Plur. cadiamo & caggiamo , cadete , cadono, €^ caggiono. i.Pres. Cada ^ caggia. Prêt. Cadci, caddi,f^ cadetti , ta cadefti ; egti cadè, cadde,e^ cadette. P&r.cadcmmo, cadette, caderono,caddono,caddcro, & cadettero. Impbrat. Cadi, cacia, if c.ig^ia;
-Plur. cadiamo, cadctc,cadino, Partic. Caduto.
+Plur. cadiamo, cadctc,cadino,
+Partic. Caduto.
 
 C a p e'r e , prendre , comprendre, eflre compris ou contenu, auoir lieu, i . Présent. Capio, & capifeo. plut vfiic, capi, cape, capifee. Plur. capiamo, capîce, capiono, # capiicono. 1 m P a R F. Capiua , capia.
 
@@ -5136,7 +5505,8 @@ Do 1 e'à i, faire ma^dolcifi,
 
 long.
 
-fe plaindre, i. P k £ s. Dogtfo (> dolgo , doli , ou duoli » dole ou duole. Plur. dogl iamo, dolete, dolgono dogliono. i. Près. Dolga & doglia.PRET.Dolfi,d^dolci.FvT.
+fe plaindre, i. P k £ s. Dogtfo
+(> dolgo , doli , ou duoli » dole ou duole. Plur. dogl iamo, dolete, dolgono dogliono. i. Près. Dolga & doglia.PRET.Dolfi,d^dolci.FvT.
 
 Doleiôwdorro. Imper* Dcp glia ,colu i dogl ia eSrd olga . PUits dogliamOjdolctCjdolgano.
 
@@ -5246,12 +5616,17 @@ LPart. Listi SU <fo *iu>. ?r
 TTengo c£* tcgno , tieni, tiene.
 Tlur. tcniamo ou -gniamo, à* -ghiamo > tcnece , tcngono.
 2. Près. Tcnga. P/«r. tcnia-
-mo, tcniate, tcngano, &tenghino. Prêt. Tenni,-eili, -e * Tlur. tenemmo, efte, tennero. ïvT. Terro. Imper. Tieni, & tien, tenga colui. P/w. tcniamo , & -ghiamo , tcnece , _ tcngano , & ghino.
+mo, tcniate, tcngano, &tenghino. Prêt. Tenni,-eili, -e *
+Tlur. tenemmo, efte, tennero.
+ïvT. Terro. Imper. Tieni, & tien, tenga colui. P/w. tcniamo , & -ghiamo , tcnece , _ tcngano , & ghino.
 
-Value, 'valoir, t. PRES, v.igîio, vagli or/yali, vale, é* "val. PZw.vagliamo,valete,vagIiono,z.pRts. Vaglia. i.Imparf. Valerei & varrei. Prêt.
+Value, 'valoir, t. PRES, v.igîio, vagli or/yali, vale, é*
+"val. PZw.vagliamo,valete,vagIiono,z.pRts. Vaglia. i.Imparf. Valerei & varrei. Prêt.
 Vaifî. F v T. Valero var-
 
-veggiamo, vedete, vedono, é* veggono ou veggiono. Prêt* Vedcf, veddi , vidi, & viddi» Fvt. Vedcro vedro. Imper."
+veggiamo, vedete, vedono, é* veggono ou veggiono. Prêt*
+Vedcf, veddi , vidi, & viddi»
+Fvt. Vedcro vedro. Imper."
 Vedi tu, vegga ou veda colui;
 Plur. vediamo, vedete, vedano, & vedino, veggano à* veggino. Part, act, Vedendo , & quelquifois veggendo.
 Parti g. lAn, Vcduto à* vifto.
@@ -5262,7 +5637,8 @@ Prêt. Volfi. ou pluftofi volli,
 
 • — — — - — - — - w — s^r ^ ------ • w ■ VW« I J »
 
-to. L'Impératif n'eft point en Vautre appartenant proprement P A rt x c. Valuuo fr* verbe volgere. Fvt. Vor-
+to. L'Impératif n'eft point en Vautre appartenant proprement
+P A rt x c. Valuuo fr* verbe volgere. Fvt. Vor-
 
 valfb. ro. Imp^R. Vogli tu, voglia
 
@@ -5462,8 +5838,10 @@ detti , morfo & mordutO} mordre.
 
 Mvgnere , & mungerej mnngo, munfi, munco i traire, tirer.
 
-Mvovere, mouuoir, muouo, vi, ve. Plur» Mouiamo, mouete , muouono. i. Près. muoua, Plur. Mouiamo, mo. uiatc, mouino. Prêt. Molli, mouefti: mode, Plur. Mouemmo, mouefte, moflero. Imper, Muoui tu, muoua colui: Plur.
-Mouiamo, moucte , muouano & ino. Part. act. Mouendo, Pas s. Mofïb.
+Mvovere, mouuoir, muouo, vi, ve. Plur» Mouiamo, mouete , muouono. i. Près. muoua, Plur. Mouiamo, mo. uiatc, mouino. Prêt. Molli, mouefti: mode, Plur. Mouemmo, mouefte, moflero. Imper,
+Muoui tu, muoua colui: Plur.
+Mouiamo, moucte , muouano & ino. Part. act. Mouendo,
+Pas s. Mofïb.
 
 Nascere , nafco, nacqui, nato, n ai (ire.
 
@@ -5592,7 +5970,8 @@ Prêt. SccJfi. Fvt. Scerrô fr Svellerb, fuelgo, glî, glie:
 
 fccglierô. Part. SceltOicho'fir. Tiur. -gliamo , gliete , ftdgol
 
-Scendere. fcefi, fccfo i def no. Prit. Suelh. Part. Sud-Cendre, to; arracher»
+Scendere. fcefi, fccfo i def no. Prit. Suelh. Part. Sud-
+Cendre, to; arracher»
 
 Scioglîere, o« fdorrCjfcio- S vrgere fr forgere, furgo,
 
@@ -5692,7 +6071,8 @@ YxvEiLE > vwrrJ , iLBT. Vifli. volfi, volto.
 
 IF. Z>4»i £1 j. Conjuguai/on IRE.
 
-1/ prendre garde que plujieurs de ces irregu* tiers peuuent aujfi avoir le Frefent en iscoi y*i-MantU Règle IV, comme on peut voir cy~dejfns.
+1/ prendre garde que plujieurs de ces irregu* tiers peuuent aujfi avoir le Frefent en iscoi y*i-
+MantU Règle IV, comme on peut voir cy~dejfns.
 
 quelquefois dicemo , dite, diw ao.i.PREs.Dica,a,a; diciamo, ditCjdicanocJ'chino.i.lMPARF.
 Diceua.i.Direi,©» diria.j.DN ccfll Prêt. Difli,dicefti, difle:
@@ -5708,7 +6088,8 @@ V. Compire.
 Apparire , apparft, apparfoiparoiftre, fè monfirer.
 
 comparfo j comparoiftre.
-Compire, iendo , ito» iato ; emplir* Prêt.
+Compire, iendo , ito»
+iato ; emplir* Prêt.
 Compiei, éf iceci ; iefti ; té
 
 pire.
@@ -5730,7 +6111,9 @@ Coprire, c^cuoprire,ouopro, cuopri, cuopre,copriamo, copritCjCUOprOiio; Coperfi,
 Dire, pour diccre. I. Près.
 Dico , dici , ( & vulgairement di ) dicc : Plur. diciamo ,
 
-G nia ou gia. *. Girei , refti, rebbe. 3. Gifle, ffi, (Te. Parp. gii, fallayi gifti; gi 00 gio, Plur. gimmo, gifte, gieno, ou girno. Fvt. Giro. Pam, Gito i allé.
+G nia ou gia. *. Girei , refti, rebbe. 3. Gifle, ffi, (Te. Parp. gii, fallayi gifti; gi 00 gio,
+Plur. gimmo, gifte, gieno, ou girno. Fvt. Giro. Pam,
+Gito i allé.
 
 Mvorire, ou morire, mourir. I, Paes. Muoio, & moio,
 
@@ -5741,7 +6124,8 @@ Digitized by Google
 6*
 
 mori , muer c : Plur. muoriaxno ér muoiamo , monte , muoiono muorono.i.PREs.
-Muoia, (ou muora ) muoia, muoia : Plur. muoiamo, ( ou moriamo ) muoiate, muoiano, tSrmoiano. Prêt. Muorii, & Ydement morlî, muorifti,muori é* morfc : Plur. morimmo, morifte, muorirono. Imper.
+Muoia, (ou muora ) muoia, muoia : Plur. muoiamo, ( ou moriamo ) muoiate, muoiano, tSrmoiano. Prêt. Muorii, &
+Ydement morlî, muorifti,muori é* morfc : Plur. morimmo, morifte, muorirono. Imper.
 Maori, muoia: Plur. muoiamo ér nioriamo,mortte, muoiano.
 Part. act. Morcndo. Pass.
 Morto.
@@ -5761,7 +6145,9 @@ Soffairb, foffcrfi, fofferto; fouffrir.
 Vdire, Odo,odi, ode; vdiamo, vdite, odono. Imper, odi tu,odacolui, vdiamo, vdite, odano coloro. Part. Vditoi ouyr.
 
 Venir avenir. i.P Mf . Vengo;
-vieni, vienes Plur. veniamo, & -ghiano, venfte, vgono. i* Près . Vcnga,ga,ga. P/»r. veniamo , vcn i a te , vengano ér ghino» Prêt. Vcnni.lMPARF. Vcrrci ér venirei. F vt. Verr6. Impie.
+vieni, vienes Plur. veniamo, & -ghiano, venfte, vgono. i*
+Près . Vcnga,ga,ga. P/»r. veniamo , vcn i a te , vengano ér ghino»
+Prêt. Vcnni.lMPARF. Vcrrci ér venirei. F vt. Verr6. Impie.
 Vicni ér vien tu, venga colui;
 Veniamo, vcnitc> vengano ér* ghino. Part. Venuto, venu.
 
@@ -5779,11 +6165,13 @@ Des figures oh changement qm arriuent
 
 dans les mots.
 
-IL n'y a guère de langue qui fafTe plus fooffrir de figures ou changemens ifes mots que l'Italiene, Ces changemens fefont principalement au commencement des mots ou à la fin, loi t en les alongeant, foit en les diminuant, & cela encore en diuefr lès manières*
+IL n'y a guère de langue qui fafTe plus fooffrir de figures ou changemens ifes mots que l'Italiene,
+Ces changemens fefont principalement au commencement des mots ou à la fin, loi t en les alongeant, foit en les diminuant, & cela encore en diuefr lès manières*
 
 I. De l'aUongement au commencement de s mots.
 
-L'on adjoûte fouuent vn i & quelquefois vn m deuant les mots qui commencent par / jointe â Tne autre confonne, lors qu'ils font précédez d'vn monofyllabe finy aufli par confonne pour cuiterla rudefle de trois conformes de fuitte : comme in ifi*~ to pour in (lato en eflat : fer ifpofa pour efpoufe.
+L'on adjoûte fouuent vn i & quelquefois vn m deuant les mots qui commencent par / jointe â
+Tne autre confonne, lors qu'ils font précédez d'vn monofyllabe finy aufli par confonne pour cuiterla rudefle de trois conformes de fuitte : comme in ifi*~ to pour in (lato en eflat : fer ifpofa pour efpoufe.
 Quoy que les poètes , à qui tout femble permis en cette langue ,aufE bien que dans la Grecque, n'obferuent pastoufiours cette règle.
 
 JT J. De rallongement à la fin*
@@ -5818,7 +6206,8 @@ ues qui précèdent cette finale, comme caual pour ffiuallo, vn cheual,& caual p
 4. En retranchant deux fyllabes auant la fin,
 comme d'awaranno, ils aimeront , ont fait amaran\ puis tmar .
 
-y. En retranchant la confonne qui précède cette voyelle fînale,&n9 perdre.la voyelle,come d'anima-Ji, l'on fait animai, ou animz ; animaux.
+y. En retranchant la confonne qui précède cette voyelle fînale,&n9 perdre.la voyelle,come d'anima-
+Ji, l'on fait animai, ou animz ; animaux.
 
 F. Manière facile de retenir ces retranchement.
 
@@ -5855,7 +6244,8 @@ Dans les pronoms , $ pour io je, mojr.
 
 Les dovbles retranche mens lè font particulièrement dans le plurier des noms mafeulins, qui en reçoiuent déjà yn au fingul. comme Animait ^ animai, anima animaux 5 quali, quai, qua\ quels - tali,tai,ta\ tels 5 beOi, bei, bé, beaux $ queUi t quei t €jue y ceux.
 
-Demefme dans les Articles;*;//, ou aUi> ai, a% *ux\Degli ou délit, dei, de ; des 1 Dagli ou daUi>dai t da j des, par les. , Et dans les Pronoms egli, ei, e, luy.
+Demefme dans les Articles;*;//, ou aUi> ai, a% *ux\Degli ou délit, dei, de ; des 1 Dagli ou daUi>dai t da j des, par les. ,
+Et dans les Pronoms egli, ei, e, luy.
 On dit aufli me pour meglio, meilleur*
 
 Dans les Verbes.
@@ -5902,7 +6292,8 @@ Novv. Met h. It aliène
 
 fubftantif gouucrné de Cx prepofîtion , fitt'aequ* fous l'eau: ce font deux mots.
 
-Dans l'Italien laplufpart de ces mots compofez font indifFerens d'eftre écrits pu feparément , ott Conjointement,»*» dimeno,ow nondimeno , néanmoins. Il en faut feulement excepter quelques -vn* qui s'écriuent toufiours conjointement 5 comme inuitto, non vaincu ifopranome , furnom, &c.
+Dans l'Italien laplufpart de ces mots compofez font indifFerens d'eftre écrits pu feparément , ott
+Conjointement,»*» dimeno,ow nondimeno , néanmoins. Il en faut feulement excepter quelques -vn* qui s'écriuent toufiours conjointement 5 comme inuitto, non vaincu ifopranome , furnom, &c.
 
 Quand les mots qui compofènt s'écriuent fepatémcnt,on ne change rien dans leur écriture- comme pan boUito» du pain boiiilly. Mais quand on les écrit conjointement , la finale du premier mot rentre dans Tordre gênerai des autres fyllabes $ comme pambollito, où Ton voit 1'» changée en *», parce <jue ïn ne.peut pas eftre deuant &,en vn mcfme mot.
 
@@ -5926,7 +6317,8 @@ Quant au premier vfage de F Apoftrophe, il faut remarquer qu'il nefe met auant l
 
 Quant au fecond, le retranchement de la premie^ le voyelle du mot fuiuant n'arriue que dans-Farticfe ou pronom il :8c dans lesmoqqui commencent par les fyllabes im ou J#fuiuies d'vne autre confonde, 8c où céti ne porte pas. l'accent. Ainfi l'on dir io'i credo , je le croy y poux io il credo, 8c de mefihe iôl J/V*«*,jeledi{bis: mojirate mïl /«o^monftrer.- moy le lieu :fate mtlfauore y faites-moyla faucur: fottdl Cielo, (imsle Ciel : jk/r*7//w^furlefeu, &c.
 
-L'on dit de mefine lo'mperatore , Femperenr, ianuidia , Y enuie , Idntendimento , l'entend ement* fo'nfortumo , le malheur 5 Wnfidie , les embutekesj Untclligenze, les intelligences'
+L'on dit de mefine lo'mperatore , Femperenr, ianuidia , Y enuie , Idntendimento , l'entend ement* fo'nfortumo , le malheur 5 Wnfidie , les embutekesj
+Untclligenze, les intelligences'
 
 Maison ne doit pas dire lo'nutile pour l inutile, rinutil iJdniquitMpaw Liniquità y l'iniquité: parce que F» eft fuiuie d'vne yo]jd\ç- y r\y,lo Uegitimo pour tillegitimo , l'illégitime % ny lommaturo pour limenxturc, non meur-, ny lonnamerato pour tinnamotato, celuy qui amie : parce que la première fyllabe n'eft pas fuiuie d'vne autre confonne , mais de la redoublée,
 
@@ -5951,7 +6343,8 @@ L'Apoftrophe fè trouue encore tres-fouuent dan* la jon&ion de certaines particu
 
 Dans che*
 
-CV ad vrl ad vn defcritti,& dipint* hai Que tu as décrits & dépeints vn à vn»
+CV ad vrl ad vn defcritti,& dipint* hai
+Que tu as décrits & dépeints vn à vn»
 
 Si après rfo il fuk vn mot qui commence par alors che perd IV & TA tout enfèmble ^ parce qu'il ne pourrcMt pas former de prononciation autre* ment 5 comme
 
@@ -5987,7 +6380,8 @@ Mais quand le mot de deuant in fe termine en / r cét i final fouffre l'apoftrop
 
 Dans vna 0* vna.
 
-fe dit pour vna Se pourvu par apoftrophe* Il ne fe dit pourvu que lors que le mot fuiuant commence par vne voyelle, vri aitra cofa , vne au T tre chofe.
+fe dit pour vna Se pourvu par apoftrophe*
+Il ne fe dit pourvu que lors que le mot fuiuant commence par vne voyelle, vri aitra cofa , vne au T tre chofe.
 
 Mais il fe dit pour two deuant les mots comment cez & par voyelle & par confonne ^auec cette différence y qu'on marque l'apoftrophe deuant la voyek le ; comme vnhuemo, vn homme, vn' amante» y amant ^ 8c non deuant la confonne ±vn libro, va 1U ure, vn cauallo, vn cheuak
 
@@ -6001,7 +6395,8 @@ comme, vno fcritto+vrtécïit r vnoffirtto, vn effritât femblablcs.
 
 IV. De quelque* mots plus particuliers à remarquer.
 
-Frate, fanto , grande, fouffrent l'âpofïrophe de^ «am yne voyelle $ comme /r**' Andréa, frère An - àtéJantAmbrogio, faint Ambroife, grand' animo,vn grand courage. Et de plus perdent encore leur t 6û leur rf,deuant les mors qui commencent par vnô fionfonneyfra Paolo, frère Paul ; fan Bernard* , ûint Bernard,^*» dottore , grand docteur. *
+Frate, fanto , grande, fouffrent l'âpofïrophe de^ «am yne voyelle $ comme /r**' Andréa, frère An - àtéJantAmbrogio, faint Ambroife, grand' animo,vn grand courage. Et de plus perdent encore leur t 6û leur rf,deuant les mors qui commencent par vnô fionfonneyfra Paolo, frère Paul ; fan Bernard* , ûint
+Bernard,^*» dottore , grand docteur. *
 
 ftw* perd fa voyelle,lors qu'il eft joint à vn nom propre ; comme fuor Maria, îbeur Marie,/«^r Ipolita y fœur Hippolyce : finon il la retient. Et ce fèroit mç faute de dire car a fuor ; fuor ditale: au lieu» dequoy il faut dire, cara fuora t ma dtere fœur, fuora 4$ taie, (osai d'vn tel,&c
 
@@ -6029,7 +6424,8 @@ ITALIENNE,
 
 CO M PRENANT gVELgVES l, remarques curieujès fur la Syntaxe, & . fir la propriété des mots dans le dijcours.
 
-A Syntaxe de la langue Italienne a tant de rapport a celle de la noftre, & à celle de la Latine, pour ce qui eft de la cbnuenance des parties & du régime, que nous n'auons prefque aucune Règle particulière à en donnerais feulement à remarquer quelques proprietez des mots,' & quelques toiirs quiferuent à 1 clegajice Se à là beauté du difeours.
+A Syntaxe de la langue Italienne a tant de rapport a celle de la noftre, & à celle de la
+Latine, pour ce qui eft de la cbnuenance des parties & du régime, que nous n'auons prefque aucune Règle particulière à en donnerais feulement à remarquer quelques proprietez des mots,' & quelques toiirs quiferuent à 1 clegajice Se à là beauté du difeours.
 
 CHAPITRE PREMIE
 
@@ -6041,7 +6437,8 @@ Des Noms & des Articles.
 
 1. Des Articles.
 
-TL eft élégant de mettre quelquefois vn adje&if Xentre l'article & fon fubftantit ~: Ce qui eft .vnc he mi commuue aux Italiens auec les Grecs ; corn-
+TL eft élégant de mettre quelquefois vn adje&if
+Xentre l'article & fon fubftantit ~: Ce qui eft .vnc he mi commuue aux Italiens auec les Grecs ; corn-
 
 G
 
@@ -6051,9 +6448,11 @@ Digitized by
 
 me, il mio atnere, au lieu de dire Vamore mio, mon amour. Où Ton voit qu'alors f/prend la placedefr parçe qu'il fe trouue deuant vne çonfonne. L'on die • de meloie, il fu$ ingegno , (on efprit $ il nofirç.fcopo % noftre bue , &c.
 
-Pétrarque fe ferc ordinairement de l'article lo auec les mots d'vne lyllabe s comme kmio, le mien, la C0, le cœur, loqual^ lequel, &c. * w Auec Dij qui fc dit en profe, 8cJ>êi qui eft pour le vers, Pétrarque &Bocace vfent toufiours de l'article plurier mi.
+Pétrarque fe ferc ordinairement de l'article lo auec les mots d'vne lyllabe s comme kmio, le mien, la
+C0, le cœur, loqual^ lequel, &c. * w Auec Dij qui fc dit en profe, 8cJ>êi qui eft pour le vers, Pétrarque &Bocace vfent toufiours de l'article plurier mi.
 
-Bôcace fe fert ordinairement de li fans j-, au plurier ; & on le trouue mefme ainfi dans les autres Au* tlmirs, lors qu'il eft à l'accufatif deuant vn mot aiii iCommence par confonnc;comme/><?r/* campijpzt les champs:mais deuant vne voyelle il faut toufiours di-SCgli^bit au nominatif, gli animalités animaux,foit à l'accufatif, per gli herti , par les jardins.
+Bôcace fe fert ordinairement de li fans j-, au plurier ; & on le trouue mefme ainfi dans les autres Au* tlmirs, lors qu'il eft à l'accufatif deuant vn mot aiii iCommence par confonnc;comme/><?r/* campijpzt les champs:mais deuant vne voyelle il faut toufiours di-
+SCgli^bit au nominatif, gli animalités animaux,foit à l'accufatif, per gli herti , par les jardins.
 
 En yers la prepofition ne fc joint pas toufiours ^ l'article $ & alors 17 ne fp redouble point, de lo, à la, da le , &c.
 
@@ -6061,7 +6460,9 @@ IL Des Noms. '
 
 En làluant , parce qvf ils vfenx de vojlra Jtgnoria, ih font accorder l'adjeûif, ou auec je nom exprimé, fignoria , au féminin, ou auec la perfonne fous -entendue au mafculin ; comme V. S. e più don*, ou prié dotto di me. Voftre fèigneurie eft plus fçauantc que myy. Néanmoins auec les noms de pays, ils le mettent toufiours au mafculin, V. S.Italïano^Vft* giro, Spagmchj Uc
 
-Nu lia enferme quelquefois négation, comme nul-Uu en Latin : & quelquefois il fe prend pofitiue-../pciup our quelque chofe, de mefine que noftre r/m en françois, qui vient de res. Io non dicjo nulla , je ne Aïs rien : Vuoi tu natta, Ne voulez -vous rien ; c'elt à jtirej ne voulez -yws point cjuekpe chofe? sio fsjfa
+Nu lia enferme quelquefois négation, comme nul-
+Uu en Latin : & quelquefois il fe prend pofitiue-../pciup our quelque chofe, de mefine que noftre r/m en françois, qui vient de res. Io non dicjo nulla , je ne
+Aïs rien : Vuoi tu natta, Ne voulez -vous rien ; c'elt à jtirej ne voulez -yws point cjuekpe chofe? sio fsjfa
 
 Digitized by GoogI
 
@@ -6069,14 +6470,17 @@ Il Pan. Des Pronoms. 75
 
 far nutla fer voi, fi je puis faire quelque chofepour vous. Quoy qu'aujourd'huy niante (embleplus vfU tt par ceux qui font profdlion de bien parler.
 
-, Nefuno fe prend aufli quelquefois affirmatiuement pour quelqu'vn, de meûne que perfonne en François.
+, Nefuno fe prend aufli quelquefois affirmatiuement pour quelqu'vn, de meûne que perfonne en
+François.
 
 ■ 1 di tnieifiïi legger cht neffun ceruo. 1 Xugg" , j&c. Petr.
 
-Mes jours paflerent plus vifte quVn cerf qui fuit, III. Du Comparatif.
+Mes jours paflerent plus vifte quVn cerf qui fuit,
+III. Du Comparatif.
 
 * le comparatif gouucrheicy le génitif: en quoy il
-retombe dans le régime de la langue grecque. Coltii ipiu faggio di lui, celuy-là eft plus fagc que luy Vergilio Pi mtglior po'àa d'Ouidio , Virgile a efté meilleur poète qu'Ouide.
+retombe dans le régime de la langue grecque. Coltii ipiu faggio di lui, celuy-là eft plus fagc que luy
+Vergilio Pi mtglior po'àa d'Ouidio , Virgile a efté meilleur poète qu'Ouide.
 
 , Maïs ils fe feruent aufli de che pour la comparaif&n, demefmeque nous de que en françois. Ce/art' fu piufortunato che Pompeio, Cefar aeltcplus heu reux que Pompée.
 
@@ -6093,7 +6497,8 @@ I. Des perfonnels & des démonstratifs.
 
 LE pronom de la 3perfonnefe fous-entend quel, quefoisiçy, comme en Latin - ce que nous né faifons pas en François : btfigna^om egli bifcgn*> faut \il éft befoini
 
-Lui, leijoro, eui^altruL^k mettent pas ppa$ nominatif d'vn verbe aâif, par ceux qui parlent purement. Ceft potirquoy ils ne diront pas, par exemple 5 lui mi diffè, luy me dit, lei mi vide^ mais egli mi dijfe,\\ meàiueUa mivide, elle me vit : quoy que le Vulgaire en vfe quelquefois autrement.
+Lui, leijoro, eui^altruL^k mettent pas ppa$ nominatif d'vn verbe aâif, par ceux qui parlent purement. Ceft potirquoy ils ne diront pas, par exemple 5 lui mi diffè, luy me dit, lei mi vide^ mais egli mi dijfe,\\ meàiueUa mivide, elle me vit : quoy que le
+Vulgaire en vfe quelquefois autrement.
 
 G
 
@@ -6107,7 +6512,9 @@ Mais cela eft rare, & le plus ordinaire eft de ne mettre ces pronoms qu'auecles 
 
 Ardendo lei, che corne 'n ghiaccio ftajfî. Petr. , Eihnt toute bradante, elle qui auparauant eftoic toute de glace.
 
-I'aydic auec les particules des cas, parce qu'on nie met guère mefme ces pronoms pour PaccufàriF/ On ne die pas, par exemple, I0 amo lui, mais io U] amo, xvjioamo lei % mais h la amo y )c l'aime. Quoy qu'on txouue quelques exemples contraires dans Pante, Pétrarque, & Bocace, dans leTatfê, &dan$ quelques autres.
+I'aydic auec les particules des cas, parce qu'on nie met guère mefme ces pronoms pour PaccufàriF/
+On ne die pas, par exemple, I0 amo lui, mais io U] amo, xvjioamo lei % mais h la amo y )c l'aime. Quoy qu'on txouue quelques exemples contraires dans
+Pante, Pétrarque, & Bocace, dans leTatfê, &dan$ quelques autres.
 
 Au nominatif on fe fert à'egli, qui Ce prend mefinc quelquefois abfblument, comme noftre H f
 
@@ -6122,7 +6529,8 @@ Au plurier, ils fe fèruent du demonftratif au lieu -du perfbnnel $ c'eft à dir
 Ils fe feruent de mefme de l'article gli au datif pi\ liiu dlp k> ro \ comme dagli, pour da loro y donnes-
 * leur.
 
--Ils djfèm auffi au datif li pour lm x à luy : Se au fe-Pïiniï} le ppur lei , à elle; comme datli pour da à lui y donn.ez-.luy ; diUe^ pour di à lei y dites .-luy : C*, qui n'efi quvne contraction & y ne {yncope* & no*, pjff vn vfqgejfu plurier le & li , pour le fingultcr.
+-Ils djfèm auffi au datif li pour lm x à luy : Se au fe-
+Pïiniï} le ppur lei , à elle; comme datli pour da à lui y donn.ez-.luy ; diUe^ pour di à lei y dites .-luy : C*, qui n'efi quvne contraction & y ne {yncope* & no*, pjff vn vfqgejfu plurier le & li , pour le fingultcr.
 
 Digitized by Google
 
@@ -6149,17 +6557,21 @@ t Cofiui & colui fe mettfnt fouuent feuls ; mais que* fio & quelio veulent auoir
 
 Quel fi penfifo e Vlijfe ajfabil ombra,
 - Celuy que vous voyez fi penlif eft l'agréable
-ombre d'Vlyffe, BUo eft différent de quefio & queUo, en ce qu'il fe met fouuent feul, & eft beaucoup plus vfité au nominatif qu'aux autres cas^oùl'onfe fert pluftoft de
+ombre d'Vlyffe,
+BUo eft différent de quefio & queUo, en ce qu'il fe met fouuent feul, & eft beaucoup plus vfité au nominatif qu'aux autres cas^oùl'onfe fert pluftoft de
 
 G iij
 
 78 N ô v Vi M et h. Italien ni. s
 
-lus & lei, comme nous avions dit cy-dellbs, ~ Ces pronoms qucfto, qucjla, quejli,quejte: queffer, qnella > quelle quelle rello, {lia, elli, elle, fe difènt des choies animées & inanimées : Mais quefio fe dit d'vne perfonne ou d'vne choie proche 5 comme -auffi fon dénué \ cotefio : queUo fe dit d'vne vn peu éloignée 3 Scelîo des plus éloignées. Ce qu'il eft vriU -le de remarquer, quoy que quelquefois on n'y foit pas fi ezaft.
+lus & lei, comme nous avions dit cy-dellbs, ~
+Ces pronoms qucfto, qucjla, quejli,quejte: queffer, qnella > quelle quelle rello, {lia, elli, elle, fe difènt des choies animées & inanimées : Mais quefio fe dit d'vne perfonne ou d'vne choie proche 5 comme -auffi fon dénué \ cotefio : queUo fe dit d'vne vn peu éloignée 3 Scelîo des plus éloignées. Ce qu'il eft vriU -le de remarquer, quoy que quelquefois on n'y foit pas fi ezaft.
 
 Les Poètes fe feruent de ejto Se efis y an lieu de • quefto Se qtnfkA. „ f *
 
-. . te plurier quefti Se qu&Ui t quei, ou quegli, fe prend élégamment pour le fingdier au nominatif follement , lors qu'où les rapporte aux pe-rfonnes •qu'on a déjà nommées • comme JJj^Jîi mhafàt* ~to,Sec. Petr. Celuy-cy m'a fait, ficc, lo [on quclti cbe> &c.Dant. le fuis ecluy qui, &c. ii ' Cù quiria eftév[nry$ ']ue comme -vn fermé tthonneur de mt [me quel 'on dit en Franfou vous au UéH de tu , en parlant à quelquvn. De là vient qu'on vf<* f** ainfipour fmgulier, auec vn [uhfiantif Jingulier : car on ne dira pat, quefti huomo, quei libro> mai* tien quefti huomini, ces hommes- cyi quei libri, ces liurc$-là.
+. . te plurier quefti Se qu&Ui t quei, ou quegli, fe prend élégamment pour le fingdier au nominatif follement , lors qu'où les rapporte aux pe-rfonnes •qu'on a déjà nommées • comme JJj^Jîi mhafàt* ~to,Sec. Petr. Celuy-cy m'a fait, ficc, lo [on quclti cbe> &c.Dant. le fuis ecluy qui, &c. ii
+' Cù quiria eftév[nry$ ']ue comme -vn fermé tthonneur de mt [me quel 'on dit en Franfou vous au UéH de tu , en parlant à quelquvn. De là vient qu'on vf<* f** ainfipour fmgulier, auec vn [uhfiantif
+Jingulier : car on ne dira pat, quefti huomo, quei libro> mai* tien quefti huomini, ces hommes- cyi quei libri, ces liurc$-là.
 
 Egli ou es, & encore altri en fontdemefme: Es fon tiranni. Dante. Ils font des tyrans. Egli non feccarono - y ils ne firent point de faute. »
 - ■ L'onditaulîî ^&rf^5,^our ello ou fgB, luy 5 aj^
@@ -6226,7 +6638,8 @@ Celuy qui rçfufe mon afFettion éprouuera ma colère.
 
 //. Part. Dis Prôk cars/ 2t
 
-Chi che fia > & chi fi fia , lignifient qui que ce foie. Ainfi il femble que dans & première expreffipxv Ton fbus-entend y?, & dans la feconde che. Ces expreffions s'expliquent encore par quiconque, char cun , tout le monde.
+Chi che fia > & chi fi fia , lignifient qui que ce foie. Ainfi il femble que dans & première expreffipxv
+Ton fbus-entend y?, & dans la feconde che. Ces expreffions s'expliquent encore par quiconque, char cun , tout le monde.
 
 On vfe prefque dans le mefme fens de quai fi voglia , en tout genre & en tout cas $ mais cette expreffion fè dit des chofes & des perfbmies, au lieu que les deux autres précédentes ne fe difent que des per-
 - fonnes. Egli è attoà quai fi voglia fcien&a, il efi;
@@ -6236,18 +6649,22 @@ propre à toute forte de feiences, . '
 
 Lors que che fe prend pour les perfoimes, il ne (c t met gueres qu'au nominatif : aux autres cas on (è \ fert de eut. Mais lors qu'il fe prend pour les chofes, il fe met pour tous les cas. Eftant pris abfbluraent \ pournoftre que, il reçoit l'article : il che, ce que$ del che , dequoj.
 
-Che reçoit aû/Ti diuerfes fignifications , qu'il eft Ytile de feauoir. Car il marque *
+Che reçoit aû/Ti diuerfes fignifications , qu'il eft
+Ytile de feauoir. Car il marque *
 
 La qualité : Iddiosà chedolor mipajfailcuore, Die* fçait quelle douleur me perce le cœur. Che huomel fei tu} Quel homme eftes-vous ?
 
 Le temps :Dache io *acqui> des que je vins au monde, des ma naifTance.
 
-L'admiration ou l'excès : Che nobil Caualier parmi coftui! Que cét homme me paroift vn brauc Seigneur ! ; . . . , . ;
+L'admiration ou l'excès : Che nobil Caualier parmi coftui! Que cét homme me paroift vn brauc
+Seigneur ! ; . . . , . ;
 
 Les imprécations.
 
 Maledetto fia il dïche ti die 9 al mondo.
-Maudit (bit le jour qui te donna au monde* Il S'explique par diuerfes particules : Conducete lo à cafa che rifofi, menez-le au logis afin qu'il repofe.
+Maudit (bit le jour qui te donna au monde*
+Il S'explique par diuerfes particules : Conducete lo
+à cafa che rifofi, menez-le au logis afin qu'il repofe.
 
 Digitized by Google
 
@@ -6263,7 +6680,9 @@ X>*.r Verbes.
 
 i.
 
-LÉ nominatif eft prefquc toufioun dcuant le verbe, & l'accufatif après, comme en François,^ ce qui cft Tondre naturel : Néanmoins ils renuçrfent quelquefois la phrafe à l'imitation du Latin; ce qui ne fc peut diftmguer que par le fens , parce qu'ils n'ont pas des cas drflferens en tcrminaifonj Ainfi quand on dit \AlefpmArù Vira vinfe , cela peut fignifier, Alexandre a vaincu la colère : ou bien ,* li colère a vaincu Alexandre. Et alors, l'équiuoque (h doit démêler par le fens. Ainfi quand on dit, vincïtor Jileffznàrotira vinfe: l'cpithete vineitor, qui fait anttthefe , fait juger que ira eft là le nominatif du verbe, & que cela veut dire, que la colère a vaincu Alexandre, tout vi&orieux qu'il eftoit. Cet iuis eft tresneccflaire à remarquer , parce que quelquefois ctfci peut eau fer de grandes méprifes.
+LÉ nominatif eft prefquc toufioun dcuant le verbe, & l'accufatif après, comme en François,^ ce qui cft Tondre naturel : Néanmoins ils renuçrfent quelquefois la phrafe à l'imitation du Latin; ce qui ne fc peut diftmguer que par le fens , parce qu'ils n'ont pas des cas drflferens en tcrminaifonj
+Ainfi quand on dit \AlefpmArù Vira vinfe , cela peut fignifier, Alexandre a vaincu la colère : ou bien ,* li colère a vaincu Alexandre. Et alors, l'équiuoque (h doit démêler par le fens. Ainfi quand on dit, vincïtor
+Jileffznàrotira vinfe: l'cpithete vineitor, qui fait anttthefe , fait juger que ira eft là le nominatif du verbe, & que cela veut dire, que la colère a vaincu Alexandre, tout vi&orieux qu'il eftoit. Cet iuis eft tresneccflaire à remarquer , parce que quelquefois ctfci peut eau fer de grandes méprifes.
 
 Bembe & Açatifio remarquent que le verbe (ubftantif ejfere gouueme quelquefois l'accufatifj comme sio fojfi te ,fe ta fojfi me ;-& autres femblables dansPetr. &dansBocace. Mais cela femble con-. traire à l'idée naturelle que nous auons du verbe fubftantif, & il y a plus d'apparence de dire qu'alors on y doit fous -entendue vne prepofition 5 sio fojfi in i&\fe ta fofft in me ; fi j'enfle efté en vous, ou en voftre place, & fi vous auiez efté en la mieilne*
 
@@ -6279,7 +6698,8 @@ N a gucres oui en vfent plus fouuent en cette forte que l'Italienne. Ainfi ils d
 
 Ils fe ferueat auffi de 4$ y ou da, ou a pour noflre de : comme / nemici cercando di,ou a,ouda impedire s tonfigli , les ennemis taichant d'empêcher les defleins. • • -i
 
-Ils fe feruent encore élégamment iefino ou Jino /*,auec l'infinitif pour lefubjonôif ou optatif: comme fine a dire, jufqu'à dire, ou de forte qqe nous oibnsdire.
+Ils fe feruent encore élégamment iefino ou
+Jino /*,auec l'infinitif pour lefubjonôif ou optatif: comme fine a dire, jufqu'à dire, ou de forte qqe nous oibnsdire.
 
 « Ils fe feruent mefme de dien d'autres fens fort élegans aucc l'infinitif j comme parmi d'hauer'vd*- to la fua voce > il me femble auoir ouy fa voix; fredi tuforfe d'tidtrfolo il fuono , crois-tu cftre feul qui entende le bruit ? &c.
 
@@ -6304,10 +6724,15 @@ Le Gérondif latin en di s'explique par l'infinitif nuec l'article du génitif, 
 
 Mais au lieu que nous marquons toufiours la manière de l'aûion du verbe ( qui eft le gérondif en do des Latins ) par la particule en j amando, en aimant : eux la marquent ou par in > ou ne , ( qui répond à noftre en) ou par con aucc l'infinitif^ comme togliendo^ in togliendo, ou in torre y nel torte , con torre> en prenant :fiudiando 7 in Jtudiando, ou con lo fludiare, en étudiant.
 
-La fin de l'aftion qui eft exprimée en Latin pa* Je gérondif en dum , & que nous exprimons par tour en françois , comme ad amandurn , pour ai f mer, fe marque içy par fer t ou a y auec l'Infinitif comme
+La fin de l'aftion qui eft exprimée en Latin pa*
+Je gérondif en dum , & que nous exprimons par tour en françois , comme ad amandurn , pour ai f mer, fe marque içy par fer t ou a y auec l'Infinitif comme
 
-jîmare altrui fol fer auer del lene, Aymer autruy feulement pour auoir du bien. .
-Vanno à rendere omaggïo al Ri del culo> Ils vont pour rendre homage au Roy du ciel. t Les gérondifs fe prennent quelquefois paffiue* ment ■ comme
+jîmare altrui fol fer auer del lene,
+Aymer autruy feulement pour auoir du bien. .
+Vanno à rendere omaggïo al Ri del culo>
+Ils vont pour rendre homage au Roy du ciel. t
+Les gérondifs fe prennent quelquefois paffiue*
+ment ■ comme
 
 . Gufhmdo affligge fit* che non conforta. Petr. c'eft à àitCjingufiatione^ ou dum guftatun cela fait plus de mal en en mangeant, ou lors qu'on en mange t qu'il ne fait de bien vil che in luogo di miracolo hauendo : Boc. pour ejfendo bauutç ^ çç qui eftant tenH pour miracle.
 Les Gérondifs fe prennent auffi dans vne manière
@@ -6323,7 +6748,8 @@ AVERTISSEMENT.
 
 L'on voit par les exemples rapportez cy-deflus* {pour ne toucher icy qu'en paffant ce qui fe pourra dire plus particulièrement dans là Grammaire générale) que les gérondifs font proprement dés noms fubftantif*»de mefme que l'infinitif le deuient en ces rencontres, 0C que fludiando, étudiant, ou in ftudere, eft le mefme que in jtudto , dans l'étude , àC ûggenâoy en lifant, que m letttine.
 
-C'eft par ce principe mefme qu'on doit refoudré les autre* expreflions du gérondif i comme amaMdo s». Car de prétendre auec quelques Grammairiens qu'alors c'eft vn nominatif ab* foiu : d'où vient, difenoils , "qu'on ne dit point, tmando m« c'eft ne pas confîdercr aiTcz la nature dr ces expreiîîons, oui re* çoiuent quelquefois la prepofîtton, comme on voit cy-deflus** Et partant quand on dit viuendo io quel non fi fark i Je croy que c'eft, in viuendo di 19 * pour in vita di me. Car pourquoy to ne pourroit-ii pas eftre pour d'autres cas que le nominatif dans vne langue où les noms ne fe déclinent point?
+C'eft par ce principe mefme qu'on doit refoudré les autre* expreflions du gérondif i comme amaMdo s». Car de prétendre auec quelques Grammairiens qu'alors c'eft vn nominatif ab* foiu : d'où vient, difenoils , "qu'on ne dit point, tmando m« c'eft ne pas confîdercr aiTcz la nature dr ces expreiîîons, oui re* çoiuent quelquefois la prepofîtton, comme on voit cy-deflus**
+Et partant quand on dit viuendo io quel non fi fark i Je croy que c'eft, in viuendo di 19 * pour in vita di me. Car pourquoy to ne pourroit-ii pas eftre pour d'autres cas que le nominatif dans vne langue où les noms ne fe déclinent point?
 Que fi Ton dit qu'il ne s'en trouue pas d'exemple ; je demande fi on trouvera pluftoft des exemples où viuendo puifc fc eftre vn nominatif : ou 6 l'on peut çonecuoir en aucune langue vn nominatif qui n'ait pas rapport à vn verbe, au moins fous-entendu i ou yn cas abfolu qui ne dépende pat d'vne prepofitïon auflî fous-entenduë ? • • ' • : < t:. . -i •.'.-,'«.
 
 I V. Des temps des modes.
@@ -6336,7 +6762,8 @@ Di
 
 • *
 
-L'on traduit de nicfme par le premier imparfait, Ce qui eft quelquefois au troifiéme : Quando foffi cosiy fi cela eftoit : parendo loto che non conuentJfe % leur femblant qu'il n'eïtoit pas conuenable : pet fifper in quai di(pofiz.ione fojfero , pour fçauoir en quelle difpofition ils eftoient.
+L'on traduit de nicfme par le premier imparfait,
+Ce qui eft quelquefois au troifiéme : Quando foffi cosiy fi cela eftoit : parendo loto che non conuentJfe % leur femblant qu'il n'eïtoit pas conuenable : pet fifper in quai di(pofiz.ione fojfero , pour fçauoir en quelle difpofition ils eftoient.
 
 Et ce troifiéme imparfait fe traduit mefme par nôtre parfait: 6>ualreftajfe ,en quel eftat il demeura: eptangefe^ s'il pleura.
 
@@ -6346,7 +6773,8 @@ L'on prend auffi le premier imparfait pour le fécond ; Andai à veder sio lo tr
 
 Le prétérit indefiny fe prend quelquefois en parlant du où nous fommes : Viddi ft* rnanc, j'ay veu ce matin. Mais cela eft rare, mefme dans l'Italien : l'vfàge ordinaire de ce temps dans eette langue comme dans la noftre ,eftant de marquer vn eloignement au moins d 'vn jour.
 
-Tous les temps féconds & troifiémes eftant conditionnels , tiennent quelque chofe de l'auenir, & partant fepeuuent prendre quelquefois polir le futur en cette langue, auffi-bien qu'en toutes les autres : corne io vegga, lors que je verray. ; Et quelquefois mefme fe feruant du premier prefent pour le fécond, il faut le traduire auffi par le futur ; comme, Acciache quando Fietro viene pojfiate^ afin que quand Pierre viendra, vous puifliez, &c^ Car quando- marque afTez que vienecA la conditionnel pour venga , & que cette venue de Pierre h eft pas prefente, mais future,
+Tous les temps féconds & troifiémes eftant conditionnels , tiennent quelque chofe de l'auenir, & partant fepeuuent prendre quelquefois polir le futur en cette langue, auffi-bien qu'en toutes les autres : corne io vegga, lors que je verray. ; Et quelquefois mefme fe feruant du premier prefent pour le fécond, il faut le traduire auffi par le futur ; comme, Acciache quando Fietro viene pojfiate^ afin que quand Pierre viendra, vous puifliez, &c^
+Car quando- marque afTez que vienecA la conditionnel pour venga , & que cette venue de Pierre h eft pas prefente, mais future,
 
 ......
 
@@ -6379,7 +6807,9 @@ LEs temps foimez de j:e verbe auxiliaire H*»*-- f f» , aupir , tiennent tous d
 
 ; Quatre plus que parfaits, dont il y en a trois formez «le les trois imparfaits, Se m de Ion prétérit
 
-Le futur parfait ( c'eft à dire, qui tient du pafle 8c "de l'auenir ) lequel eft formé du futur fimple de ce '-Verbe auxiliaire.
+Le futur parfait ( c'eft à dire, qui tient du pafle 8c
+"de l'auenir ) lequel eft formé du futur fimple de ce
+'-Verbe auxiliaire.
 
 « Le prétérit infinitif formé de fon prefent infinitif
 - Le participe paflé , qui eft pluftoft vn Gérondif
@@ -6388,7 +6818,8 @@ formé de Ion participe prefent. Ce qu'on peut toit
 
 facilement dans la table fuiuantc
 
-'A* . .Wabbia fcrifco,} V^a* Ai.haueuo • iAMioio'lcritto/*w» «rii
+'A* . .Wabbia fcrifco,} V^a*
+Ai.haueuo • iAMioio'lcritto/*w» «rii
 
 Tsrf.fimp. hebbi . . . 4 J, c bbi feritto, '«7 /cm
 
@@ -6410,11 +6841,13 @@ Digitized by Google
 
 88 No v v. M et h. It alie nk i* : >
 
-Mais c'eft vnc feuwq¥e font ordi .airementles Grammairiens, d'embarrafler les conjuguaiionsdc ces tcmp> f qui regardent proprement la Syntaxe, & qui ne peuuent faire aucune peine, puis qu'on •n'a qu'a les expliquer mot à mot, lors qu'on les rencontre : domine hmeuo % j'auois 9 Jcritto t écrit. Et sunfi des autres.
+Mais c'eft vnc feuwq¥e font ordi .airementles
+Grammairiens, d'embarrafler les conjuguaiionsdc ces tcmp> f qui regardent proprement la Syntaxe, & qui ne peuuent faire aucune peine, puis qu'on •n'a qu'a les expliquer mot à mot, lors qu'on les rencontre : domine hmeuo % j'auois 9 Jcritto t écrit. Et sunfi des autres.
 
 l > '
 
-IL Temps du verbe Effere forme^ par eïreonlocution de fes temps mejmes , & du Tarticipt ftato,
+IL Temps du verbe Effere forme^ par eïreonlocution de fes temps mejmes , & du
+Tarticipt ftato,
 
 le verbe efire, quoy qu'auxiliaire, a de commun aucc les autres verbes, d'auoir befoin d'vn verbe au» xiliaire pour formef fon prétérit définy , & les a adires temps qui en dépendent dans la Langue Latine. ' Mais en François & en EQ>agnol, il les forme auec •te verbe auoir • comme fay efté, fauois efté, jaurois efté, &c. Au lieu qu'en Italien , auflî bien qu'en Allemand , d'où ces façons de parler font venues $ le -verbe ejfere eft auxiliaire a ;îuy-mcfme , fono ft*to 9 je fuis efté 3 era ftato, j'eftois dkc- t faro ft*to ^ jeftray efté. Ce qu'imitent encore les V valons, qui commencent a parler François.
 
@@ -6465,11 +6898,13 @@ ejft hftnno hamtto molta faticx,\\$ ont en beaucoup de peine.
 3. . Qojnd l'accufatif du verbe fuît le vcrbe,alors
 le participe peut encore demeurer gérondif, comme en feançois* ne changeant ny de .genre; ny de- nombre -, comtac éoho rèceuuto la vofira Ittteta , j'aj receu voftre lettre. r '* k\j
 
-Mais en quoy la langue Italienne diffère de la pôx uejCeft qu'il leur eft auffi permis d'accorder ? Je participe auec le nom qui le fuit: ia ho rtceuuta .vna vofira lettera t j'ay receu vne de vos lettres* hauendo veduta vna donna» Bac. ayant veu vne femme : hauendo vdite moite cofe , ayant ouy plufieurs chofes : Egli ha dette btllijftme $ofe ^ il a dk de trcs-belles chofes. , ' 4- Quand Taccu&tif du nom ou du relatif pre*- cède le verbe auxiliaire, ou mefine feulement le participe, alors en Italien , aufli-bien qu'en François ,1e participe fe doit accorder auec Faccu&tif qui le précède j comme, la lettera che voimi hauete mandat la lettre que vous nVauez esiuQjécJIauendoadunque il finifcalco le tau oie mejfe. .Boc. le Maiftre i'hoftdi ayant donc ferqy les tables : Veduto la grande mol-11 1 mime de le tauole mefe. là. ayant veu la grande multitude des tables mites.
+Mais en quoy la langue Italienne diffère de la pôx uejCeft qu'il leur eft auffi permis d'accorder ? Je participe auec le nom qui le fuit: ia ho rtceuuta .vna vofira lettera t j'ay receu vne de vos lettres* hauendo veduta vna donna» Bac. ayant veu vne femme : hauendo vdite moite cofe , ayant ouy plufieurs chofes : Egli ha dette btllijftme $ofe ^ il a dk de trcs-belles chofes. ,
+' 4- Quand Taccu&tif du nom ou du relatif pre*- cède le verbe auxiliaire, ou mefine feulement le participe, alors en Italien , aufli-bien qu'en François ,1e participe fe doit accorder auec Faccu&tif qui le précède j comme, la lettera che voimi hauete mandat la lettre que vous nVauez esiuQjécJIauendoadunque il finifcalco le tau oie mejfe. .Boc. le Maiftre i'hoftdi ayant donc ferqy les tables : Veduto la grande mol-11 1 mime de le tauole mefe. là. ayant veu la grande multitude des tables mites.
 
 AVERTISSE MEN T.
 
-Autrefois ees règles n'éftorent pas tcufîours obferuc'es. Car Ott trouue dans Pétrarque, p*ff*rc i quitta, pour paffata , elfc «û paflec , cHa cft. morte. Dont placeurs Grammairiens ont voulu conclure que l'vn &: l'autre ic pouuoit encore, dite. Mais Tautheur des additions à Bembe les réfute, & i&ûftîent que ce n'dt au plus qu'vnc licence poétique, & qu'on feroic vne faute en profe de dite autrement qucpajfàt*
+Autrefois ees règles n'éftorent pas tcufîours obferuc'es. Car
+Ott trouue dans Pétrarque, p*ff*rc i quitta, pour paffata , elfc «û paflec , cHa cft. morte. Dont placeurs Grammairiens ont voulu conclure que l'vn &: l'autre ic pouuoit encore, dite. Mais Tautheur des additions à Bembe les réfute, & i&ûftîent que ce n'dt au plus qu'vnc licence poétique, & qu'on feroic vne faute en profe de dite autrement qucpajfàt*
 
 Et quant aux autres, cxemp'cs de Bocace qu'on rapporte jour autoi%r cette ancienne façon de parler, oû\ parlant d\- ue'ferTmxe \\ dit miraiola, tommendatola , Sec. le mefrne au* ifcutr psccçnd. que Les font cor sontçus) & qu'il fous tire
 
@@ -6573,7 +7008,8 @@ Pétrarque vie mefnre quelquefois de ceux de la troifiéme perfonne //& /*,auccl
 
 Que fignifie ou , foit pour le repos , foit pour te mouuemcnti Et quelquefois on y adjoufte vn i au commencement, doùe y où.
 
-Itii^ vient è'iûi latin • mais il fe dît & du lieu où Ton eft^ du lieu où Ton va, comme là en François.
+Itii^ vient è'iûi latin • mais il fe dît & du lieu où
+Ton eft^ du lieu où Ton va, comme là en François.
 
 G£uiui % là y Cc dit de mefme du repos & du moument.
 
@@ -6589,7 +7025,8 @@ Digitized by Google
 
 • -II. Part Difs Â^VîRBis. £5
 
-diuerfes propriété* dans l'vfage de ces aduerbes^ <ju*il cft bon de remarquer, quoy que les autres n'y Soient pas toufiours fi fcrupuleux.
+diuerfes propriété* dans l'vfage de ces aduerbes^ <ju*il cft bon de remarquer, quoy que les autres n'y
+Soient pas toufiours fi fcrupuleux.
 
 r Toute cette fubtilité n'eft fondée que fur ce que lesaduerbe* en)iquhccfi\ ù f eftant propres au heu ^ie repos : x ceux en/? ; ^«à, cofià la, ou fttô propres au mp'iucment , quand on veut marquer vn lie» moins éloigné , on fe fert de ceux en i : & fi Ton
 
@@ -6609,7 +7046,8 @@ Si la perfonne dont on parle,' & celle à qui on pa* le font prés de nous , on 
 - Si la perfonne a qui on parle eft prés de nous, 8t
 -«J^on ky parle d'vne perfonne qui foit plus prés de luy que de nous, oii dira, cotefio cofth celuy4à : mais s a îl eft k)in de nous,.& la perfonne prés de iuy, on di-~*a, eotefio eoftà*
 
-Si la perfonne à qui on parle eft prés de nous, & -que celle dont on parle ne foit pas au mefmc lieu, XBak pourtant en va* a«*re p*u, éiDign6>. nojuâ
+Si la perfonne à qui on parle eft prés de nous, & -que celle dont on parle ne foit pas au mefmc lieu,
+XBak pourtant en va* a«*re p*u, éiDign6>. nojuâ
 
 Digitized by Google
 
@@ -6646,16 +7084,19 @@ Il.Part. Des Prépositions. 97
 a pour le datif : da pour l'ablatif.
 
 1. Celles qui répondant aux prepofitions latines
-tt joignent immédiatement au Nom; comme fer fne , pour moy • con Pietro , auec Pierre. Ce que pour plus grande netteté j'appelleray toufiours Accufatif : parce quel'ablatit a vne particule qui le détermine.
+tt joignent immédiatement au Nom; comme fer fne , pour moy • con Pietro , auec Pierre. Ce que pour plus grande netteté j'appelleray toufiours
+Accufatif : parce quel'ablatit a vne particule qui le détermine.
 
 3. Celles qui nefè joignent pas immédiatement
 au nom, mais rcçoiuent entre deux vne particule rleterminatiue des cas • fbit auec l'article, ou ianç l'article j comme , infine à Roma , jufques à Rome: innan^i al giudice , deuant le juge. Ce qui ne répugne point à la nature des prepofitions.
 
 Mais lors que deuant vn mot, on trçuue déjà vne prepofition détcrminatiue d'vn cas s II y a grande apparence que ce mot nVft pas vne prepofition iuy-mcfme, mais vn nom, quoy qu'vfitépeut eftre fcukrrïent en vn ou deux cas.
 
-Ainfi, aWmccntro , deuant, à l'oppofite ; à pie, au bas : accanto , alUto^ à cofté: à front e , vis à vis, .en tefte: appetio> contre, au prix, en comparahon: di nafcofto, en cachette , à Tinfceu : & lemblables; ne (ont pas de véritables pr.epofitions : fi ce n'elfc peut-eftre qu'on les vouluft prendre comme des compofez de deux mots qui n'en font plus qu\n. Et Ton doit dire la melme chofè de intorno , autour , à f entôur : perentro par dedans, & {èmblables.
+Ainfi, aWmccntro , deuant, à l'oppofite ; à pie, au bas : accanto , alUto^ à cofté: à front e , vis à vis, .en tefte: appetio> contre, au prix, en comparahon: di nafcofto, en cachette , à Tinfceu : & lemblables; ne (ont pas de véritables pr.epofitions : fi ce n'elfc peut-eftre qu'on les vouluft prendre comme des compofez de deux mots qui n'en font plus qu\n. Et
+Ton doit dire la melme chofè de intorno , autour , à f entôur : perentro par dedans, & {èmblables.
 
-De plus , les Grammairiens mettent encore au nombre des Prepofitions diuers mois qui font de purs aduerbes ; comme , eccetto , excepié^ dt qua, deçà : di là , delà, &c. De forte que le nombre des véritables prepofitions eft beaucoup moindre que Ton ne fc l'imagine.
+De plus , les Grammairiens mettent encore au nombre des Prepofitions diuers mois qui font de purs aduerbes ; comme , eccetto , excepié^ dt qua, deçà : di là , delà, &c. De forte que le nombre des véritables prepofitions eft beaucoup moindre que
+Ton ne fc l'imagine.
 
 CHa po(ç, on peut remarquer quant au régime des prepofitions, qu'il y en a qui fe joignent à vn cas feulement, d'autres à deux, 6c d'autres à trois.
 Et qu'entre ccUes qui fc joignent à vn feul cas, il y en
@@ -6664,7 +7105,8 @@ Digitized by Google
 
 5)8 NOVV. M -£ T H. 1 T A X i E W Jff t*\
 
-a qui fè joignent immédiatement au nom, que je fuppofe alors efhre toufiaurs à faceufetif, & d'autres qui ne s'y joignent que par rentremife des particules qui déterminent les autres cas„ Surquoy vpicy ce que l'on eftime le plus leur dans lViàge, Celles -cy font mieux auec
+a qui fè joignent immédiatement au nom, que je fuppofe alors efhre toufiaurs à faceufetif, & d'autres qui ne s'y joignent que par rentremife des particules qui déterminent les autres cas„ Surquoy vpicy ce que l'on eftime le plus leur dans lViàge,
+Celles -cy font mieux auec
 
 JJAceufatif feuL
 
@@ -6693,9 +7135,11 @@ Le Génitif fetd*
 
 Fwr* , /W, hors, dehors.
 
-I* Gtnitif & Datif Çirca 3 pojur, touchant ipregb, auprès, contre.
+I* Gtnitif & Datif
+Çirca 3 pojur, touchant ipregb, auprès, contre.
 
-Les Génitif, Datif, & Ablatif Si?, fin, juf(jues/r giu^iufp, au j?a.s %
+Les Génitif, Datif, & Ablatif
+Si?, fin, juf(jues/r giu^iufp, au j?a.s %
 
 Digitized by Googl<
 
@@ -6711,7 +7155,8 @@ L'Ablatif fetd.
 
 longe, lunge, »gs ïoing.
 
-OBSERVATIONS Jur quelques prepofittons particulières.
+OBSERVATIONS
+Jur quelques prepofittons particulières.
 
 Sur Con.
 
@@ -6719,7 +7164,8 @@ Au lieu de dire con */, ou con lo> ou con la on dit eoU oM co'l auant les confon
 
 Sur In.
 
-Aulieudei»/*, inta, inli, inle y onditnelounello Zcnell h neUaynelli ou ne' 8c ne lie.
+Aulieudei»/*, inta, inli, inle y onditnelounello
+Zcnell h neUaynelli ou ne' 8c ne lie.
 
 Sur Per.
 
@@ -6745,7 +7191,9 @@ A Se ad marquent le lieu ou Ton va, venant de
 Y ad latin j comme andare à Roma, à l'orto , aller à
 Rome, au jardin , ad attftro , du codé dvt midy,&c.
 
-Da marque auiïi le lieu de départ ; da Fiorenza, de Florence 5 dalla Chiefa^At TEglife. Elle marque auffi la perfonne chez qui on va, comme io vengo da voi, je m'en vais chez vous , io voglio andar da Fietro, je veux aller chez Pierre. Elle fïgnifie encore l'interualle du lieu ou du temps. Da quell 1 ora> non ti ho mai veduto,)t ne vous ay point veu depuis cette heure-là . Da cafa tua à cafa mia : de Yoflxe logis au mien, Et lemblables,
+Da marque auiïi le lieu de départ ; da Fiorenza, de Florence 5 dalla Chiefa^At TEglife. Elle marque auffi la perfonne chez qui on va, comme io vengo da voi, je m'en vais chez vous , io voglio andar da
+Fietro, je veux aller chez Pierre. Elle fïgnifie encore l'interualle du lieu ou du temps. Da quell 1 ora> non ti ho mai veduto,)t ne vous ay point veu depuis cette heure-là . Da cafa tua à cafa mia : de
+Yoflxe logis au mien, Et lemblables,
 
 101
 
@@ -6780,13 +7228,17 @@ CHAPITRE PREMIER.
 
 l>es Fers en particulier!
 
-JET PREMIEREMENT Du nombre des fyllabes*
+JET PREMIEREMENT
+Du nombre des fyllabes*
 
 LE s vers Italiens, aufli -bien que les François, ne confident que dans le nombre des fyllabes^&: dans la rime : Et il y en a mcfms fans lime, ce .qui n'eft pas en François.
 
-Les vers, eftant confiderez félon le nombre des fyllabcs,peuuenteftre diftinguez en grands. & petits. % Mais il faut faire icy vne obferuation gencrale,qui eftquc la nature des vers Italiens, de quelque nombre de fyllabes qu'ils foient,eft d'auoir Taccent-fur la pénultième. Maison eh trouue quelquefti; qui le font fur Tantepenultiémê que l'on appelle Cimecioli, c'eft, àdire gliifans , parce que leur cadençc finale pâlie vide : & ces vers ont vne fyllabe de plus que l'efpece ordinaire à laquelle on les rapporte. De forte que fi les vers ordinaires font de onze fyllabes, les fdruceioli feront de douze : fi les ordinaires font de huit (yllabes,les fdruceioli feront de neuf, &c.
+Les vers, eftant confiderez félon le nombre des fyllabcs,peuuenteftre diftinguez en grands. & petits. %
+Mais il faut faire icy vne obferuation gencrale,qui eftquc la nature des vers Italiens, de quelque nombre de fyllabes qu'ils foient,eft d'auoir Taccent-fur la pénultième. Maison eh trouue quelquefti; qui le font fur Tantepenultiémê que l'on appelle Cimecioli, c'eft, àdire gliifans , parce que leur cadençc finale pâlie vide : & ces vers ont vne fyllabe de plus que l'efpece ordinaire à laquelle on les rapporte. De forte que fi les vers ordinaires font de onze fyllabes, les fdruceioli feront de douze : fi les ordinaires font de huit (yllabes,les fdruceioli feront de neuf, &c.
 
-Et au contraire Ton en trouue auifi qui font leur accent fur la dernière qui font appeliez cadenti , Se ceux-cy ont vne fyllabe de moins que les vers ordinaires dela melme efpcce. De forte que files.vcrs Ordinaires font de onze, fyllabes, ceux-là feront 4e dix 5 fi les ordinaires font dç huit fyllabes , ceux r là Jfcront de fept.
+Et au contraire Ton en trouue auifi qui font leur accent fur la dernière qui font appeliez cadenti , Se ceux-cy ont vne fyllabe de moins que les vers ordinaires dela melme efpcce. De forte que files.vcrs
+Ordinaires font de onze, fyllabes, ceux-là feront 4e dix 5 fi les ordinaires font dç huit fyllabes , ceux r là
+Jfcront de fept.
 
 Des grands Vers.
 ta nature des grands Vers eft d'eftre cornpofe*
@@ -6795,7 +7247,8 @@ Digitized by Google
 
 ///. Part. Dbs grjikds V i k, s. 103
 
-de onze lyllabes, qui fait qju'on les appelle endcca^ JjfOabi; qui font les vers Héroïques $ comme*
+de onze lyllabes, qui fait qju'on les appelle endcca^
+JjfOabi; qui font les vers Héroïques $ comme*
 
 A cader va chi troppo in alto fait» Petr.
 
@@ -6817,7 +7270,8 @@ Ees grand* vers Italiens auffi-bien que les François fe diuifent en deux partie
 
 Le lieu ou fc fait ce partage s'appelle Cefure, c'eft a dire , diuifion.
 
-Ce partage n'eft pas toufiours égal dans les vers Italiens, comme il left dans les noltres s c'eft à dire, que leur premier hemiftiche ne contienr pas toujours mefrne nombre de fyllabes, comme le noftre.
+Ce partage n'eft pas toufiours égal dans les vers
+Italiens, comme il left dans les noltres s c'eft à dire, que leur premier hemiftiche ne contienr pas toujours mefrne nombre de fyllabes, comme le noftre.
 
 Cette inégalité dépend de l'accent qui domine dans l'hemiftiche. Car la cefure eft toufiours à la fin du mot où fe trouue cét accent.
 
@@ -6833,11 +7287,13 @@ Digitized by Google
 
 A la quatrième, comme
 
-Perfut'ion non crefce il ver nèfcema* A la fixiéme, comme
+Perfut'ion non crefce il ver nèfcema*
+A la fixiéme, comme
 
 : Non altro ch'vn fofpb brève èla morte. Vtt.
 
-Q^nnd l'accent eft à la pénultième fyllabe du mot, la celure alors eft à la cinquième ou à la feptiéme fyllabe du vers* , A la cinquième, comme
+Q^nnd l'accent eft à la pénultième fyllabe du mot, la celure alors eft à la cinquième ou à la feptiéme fyllabe du vers* ,
+A la cinquième, comme
 
 Che non s'acqnïft* liberù per pangere.Vctt^ . Miferchtffémeinmortalcofafone. Idem.
 
@@ -6884,9 +7340,15 @@ Tre^arfocp il frofrio bonore>&i\Ghct.
 
 Ou de fèpt , comme
 
-Concorron d'ogri* Infor no \Augei canori e bianchiy Quei che V Athefi ameno u4ddolcifcon col canto, Quei che del Mincio altero Intenerifcon Vaure>&c* Marino*
+Concorron d'ogri* Infor no
+\Augei canori e bianchiy
+Quei che V Athefi ameno
+u4ddolcifcon col canto,
+Quei che del Mincio altero
+Intenerifcon Vaure>&c* Marino*
 
-Ou de fix , comme Leone tremendo
+Ou de fix , comme
+Leone tremendo
 
 Sbrarîb combat tend* •
 
@@ -6915,7 +7377,12 @@ Valta quitte
 T)i cjuefta Dea, &c. Marina.
 Ou m fdruccioli, qui font fix fyllibcs,.
 
-JLimpidi ri ho h , Fertili pafcoli, Frajfmi e platani * • Rouerie falici , Hedere e pampini S'atiri e Driadu &c. Marino:
+JLimpidi ri ho h ,
+Fertili pafcoli,
+Frajfmi e platani *
+• Rouerie falici ,
+Hedere e pampini
+S'atiri e Driadu &c. Marino:
 
 Ou de quatre en fdrMCchlu
 
@@ -6944,7 +7411,8 @@ ky çinq^oufix chofes,fans lefquelles les perfonnes qui ne font pas allez verfé
 
 1* Tomes lesfoisLqu'vn mot finit pat vue voyetle, & que le mot fuiuant commence aulfi par vive voyelle, cela fe mange comme en Latin, & ne fait qu'vnc fyllabe j. comme
 
-Afol'to egli ofro col fenno> e con la manè* Dijfe ella^e giuftoy ejfere à me cornue ne • Se fttifola a l % hanor, fola à le fene. TaflT.
+Afol'to egli ofro col fenno> e con la manè*
+Dijfe ella^e giuftoy ejfere à me cornue ne • Se fttifola a l % hanor, fola à le fene. TaflT.
 
 mot, lors me fine que le mot fuiuant commence par vneconfonne. Voicy vn exemple del'vn & de l'autre façon dans m vers de Pétrarque qui eft pour cela mefine fort eftimé,
 
@@ -6955,7 +7423,8 @@ pour fini, frondt> herbe , Sec.
 3. Il y a fouuentpluficurs voyelles , qui ne font
 toutes enfemWe qu'vne fyllabe, foit dans vn mefinc mot, foit en mots differens, comme
 
-Dijfe e ai venti jp'tego le vele e andanne One il deftino, drc. Taflb.
+Dijfe e ai venti jp'tego le vele e andanne
+One il deftino, drc. Taflb.
 
 Gar pour mefurer ce vers, il faut confiderer que IV final de dijfe y &clts trois autres voyelles qui le fuiuent^ne font qu'vne fyllabe : que IV & Ye dans fpege n'fen font encore qu ? vne,non plus que la dernière de vele auec 1> & lWqui lafuiuent de forte qu!ii faut ainû mefurer ce vers.
 
@@ -7003,7 +7472,8 @@ Tiac-\cia-\uiho-\m*i \di\ quef-\to ha\uer\mer-\ce-\de.
 Ce qui fuffit pour nous feruir d'exemples.
 
 6. Les mots qui font pris du Latin fe prononcent
-d'ordinaire auec toutes leurs fyllabes , comme en Latin * comme opinion e, condixÂonej religion*, & fem-
+d'ordinaire auec toutes leurs fyllabes , comme en
+Latin * comme opinion e, condixÂonej religion*, & fem-
 
 i
 
@@ -7082,9 +7552,11 @@ Des Stances de fa vers appelle es Scftine.
 
 *
 
-Ils ont auflî vnc autre forte de fiances compofeet <le fix <vers, dont le i. rime auec le le z. auec le 4, Et les deux derniers enfcmhJe^ comme
+Ils ont auflî vnc autre forte de fiances compofeet <le fix <vers, dont le i. rime auec le le z. auec le 4,
+Et les deux derniers enfcmhJe^ comme
 
-JDiue cheî facro & honorato fonte , Doue gloria fi beue in gnardia hauetc,
+JDiue cheî facro & honorato fonte ,
+Doue gloria fi beue in gnardia hauetc,
 - Dalvoftro ombrofo e folttario monte
 V n Temfio mœo à fabricar feendete,
 Vn Temf io on immortal pofcia /adori
@@ -7105,12 +7577,19 @@ De voftri nom h ciïigli htbbi fernuUa
 m Novv. M e th. Italienne.
 
 Bencbe la gente cio ne fa 9 ne crede ;
-Cieca che fempre al vent o fi trafinlla* £ pur di falfe openion fi pafce* JLodando piu Imorirvecchio chen culla 3 Quanti fon già felici morti in fafce ;
-Quanti miferi in vltima vtctkiex^K.a ? , îAlcun dice*beato } chinonnafce* &e*
+Cieca che fempre al vent o fi trafinlla*
+£ pur di falfe openion fi pafce*
+JLodando piu Imorirvecchio chen culla 3
+Quanti fon già felici morti in fafce ;
+Quanti miferi in vltima vtctkiex^K.a ?
+, îAlcun dice*beato } chinonnafce* &e*
 
-On fait auflï des eglogues en terfy rima de verf Jdrucciolixomme eft TArcadie de Sannaza*.
+On fait auflï des eglogues en terfy rima de verf
+Jdrucciolixomme eft TArcadie de Sannaza*.
 
-O purafedey S dolce vfanx*a vetera* Hor conofca ben io do il monào infiabile "lato peggiori piu,quato pin anuetera,&cc.
+O purafedey S dolce vfanx*a vetera*
+Hor conofca ben io do il monào infiabile
+"lato peggiori piu,quato pin anuetera,&cc.
 
 Des Quadrins, appelle^Quztemztùy eu quartarima,
 
@@ -7140,11 +7619,16 @@ Digitized by Google
 
 lÎLPart. Ovvrages envers. 115
 
-Chefamofe gia vn tempo hor fconofcime* JVon ferbate di voi altro chel nome î &c.
+Chefamofe gia vn tempo hor fconofcime*
+JVon ferbate di voi altro chel nome î &c.
 
 Ou bien de ceux dont le premier rime auec le troifiéme, & le fécond auec le quatrième j mais ce n'eft que par quelque bizarrerie des Poètes - y comme en ces vers compofèz de mots qui ont tous l'accent fur la dernière.
 
-V anità qui non ce per çhi non s à S'a/cvn ve che fia qui fatio cosi Girfen puo che far a gran carità ji chi fa che manc ha da fiar in pic Cramta qui ce rit quanta mai fit
+V anità qui non ce per çhi non s à
+S'a/cvn ve che fia qui fatio cosi
+Girfen puo che far a gran carità
+ji chi fa che manc ha da fiar in pic
+Cramta qui ce rit quanta mai fit
 
 landar chi non fa per noi non fà,
 T *A rhumor de VaHtor fiace ajfai piu
@@ -7179,7 +7663,8 @@ Sa mal miogrado,il lamentar che vale \-
 
 O vhm morte, o diletofo maie
 
-Corne puoi tantoinme s to nol confento ? ' E s. ioV confento agran torto midoglio,,
+Corne puoi tantoinme s to nol confento ? '
+E s. ioV confento agran torto midoglio,,
 
 Fra fi contrari vend, in fragil barca,
 
@@ -7197,9 +7682,13 @@ Emule a l\te oue ïvn faltro > agguaglia*
 Si che di lor quai perdra quai ptU:vagli*<
 Tende meerto il giudicio in doppia parte.
 
-Jïvn cantanâo d* Amor tarmi e di M'art* Lorecchic appag*,e gÇ inteltetti abbagli*\< tialtro mentre del canto i fenfi intaglia. ■ Sa ftkernir gli occhi, e fa fpirar It carte.
+Jïvn cantanâo d* Amor tarmi e di M'art*
+Lorecchic appag*,e gÇ inteltetti abbagli*\<
+tialtro mentre del canto i fenfi intaglia. ■
+Sa ftkernir gli occhi, e fa fpirar It carte.
 
-Siernernon ben fi puo quai più viuace Efprima, imprima iltttfiri forme, ekellfa
+Siernernon ben fi puo quai più viuace
+Efprima, imprima iltttfiri forme, ekellfa
 
 , OJa M*tf pâtura, , k U loquace.
 
@@ -7207,7 +7696,8 @@ IhttnJp k) qwjlèe mermigljè e quclfa
 
 ///. Part. Meslànge des vers. 115
 
-Dubhiofo arbitra // mando> ammtra e tace Laleglorie à! Apollon qnï d'Apellc. Màr.
+Dubhiofo arbitra // mando> ammtra e tace
+Laleglorie à! Apollon qnï d'Apellc. Màr.
 
 21. Des (murages méfiez, de grands & de petits ve #
 
@@ -7317,13 +7807,18 @@ III. Part. Vers SCIOLTI. 117
 
 Des vers fans ryme> appeliez, Scioîti* ceft à dire , déliez.
 
-Comme les Italiens ont confèrué beaucoup de chofes, en toute leur langue, de la latine $ il femble qu'ils en ayent retenu auui cette forte de vers. L'outirage le plus célèbre en ces fortes de vers eft l'excellente tradu&ion de l'Enéide de Virgile par Annibal Caro. Elle ètt de vers de fuitte comme Virgile mefnie, n'y pouuant pas auoir de diuerfité de ltancc, ce qui dépend de la rime.
+Comme les Italiens ont confèrué beaucoup de chofes, en toute leur langue, de la latine $ il femble qu'ils en ayent retenu auui cette forte de vers. L'outirage le plus célèbre en ces fortes de vers eft l'excellente tradu&ion de l'Enéide de Virgile par Annibal
+Caro. Elle ètt de vers de fuitte comme Virgile mefnie, n'y pouuant pas auoir de diuerfité de ltancc, ce qui dépend de la rime.
 
 Le corps de l'ouurage eft de vers héroïques, de _onze fyllabes > comme ceux-cy.
 
-JEtgikJa Dio merci* Ufciano i Peni La lorfierez,z,a : EtiaRegina in frima S'imbeue £vno affetto* & d'vna mente • Verfo i Trofani affabile, &benigna.
+JEtgikJa Dio merci* Ufciano i Peni
+La lorfierez,z,a : EtiaRegina in frima
+S'imbeue £vno affetto* & d'vna mente
+• Verfo i Trofani affabile, &benigna.
 
-Mais il y mefle quelquefois des vers de douze fyllabes, appeliez fdrucciolty principalement quand il fait parler les Dieux 5 comme dans la réponfe de la Si bille au 6.
+Mais il y mefle quelquefois des vers de douze fyllabes, appeliez fdrucciolty principalement quand il fait parler les Dieux 5 comme dans la réponfe de la
+Si bille au 6.
 
 Verranno i Teucri al regno di Lauinh,
 Di cio iaffido. Ma bentofto d'ejferui
@@ -7350,11 +7845,19 @@ les beautez & les grâces du plus excellent des Portes Latins;
 
 Il y auflï des Vers Héroïques qvi lbnt jcfclii à la fin du vers, mais où la fin du vers précèdent rime auec le milieu du vers fuiuant , , & ainfi de fuite comme dans Sannazare.
 
-Men^do vn porno gli agni prejfo vn fiumo Vidi vn bel lume in mez>o di quelï onde Che con due biondc trecce allor mi ftriûfcv JE mi dipinfc vn voltain me&o'l corc, Che di colore aua»z,a latte e rofe, toi fi nafeofe in modo dtntro a l'aima *' Chrd'altra falma non m'aggrana ilpefe,&c.
+Men^do vn porno gli agni prejfo vn fiumo
+Vidi vn bel lume in mez>o di quelï onde
+Che con due biondc trecce allor mi ftriûfcv
+JE mi dipinfc vn voltain me&o'l corc,
+Che di colore aua»z,a latte e rofe,
+toi fi nafeofe in modo dtntro a l'aima *'
+Chrd'altra falma non m'aggrana ilpefe,&c.
 
-On Eut encore plulieurs comportions de toutes fortes de vers fans rime ou auec rime $ comme font lè Paficr fidûy l'Amintc du Taflè, & autres en diuers Auteurs 3 comme dans Marin,
+On Eut encore plulieurs comportions de toutes fortes de vers fans rime ou auec rime $ comme font lè Paficr fidûy l'Amintc du Taflè, & autres en diuers
+Auteurs 3 comme dans Marin,
 
-Mra l'anno crefeente Qïunto *V et *> virile
+Mra l'anno crefeente
+Qïunto *V et *> virile
 
 £^ando il giorno à la notteAfirea pareggiai . £d a-lo Dio ridente
 
@@ -7381,7 +7884,10 @@ Des licences f vendues.
 
 LEs Pôete*.Italiens (c donnent bien plus de liberté que les François qui n'en ont prefcjue point dans nos vers. Car les Italiens non feulement peuuent eftendre les dipiitbongues en diuifant les deux voyelles y faire contra&ion de plufîeurs voyelles qui fe fuiuent en diuers mots j pratiquer ou* omettre la fynalephe; comme nous auons veo cydcflbs chap. i; pag, 107:
 
-Mais ils peuucnt encoie prattiquer toutes les figures des mots , dont nous auons parlé cy-deffus i; part. chap. 10. Et le faire v non leulement dans Its mots qui font aufli en vfage dans la profe;? comme pote* pour potena^ il pouuoitj vo y pour voglio/jç veux >opre y pour epere, ceuurc, & femblables : mais encore en beaucoup d'autres qui leurr font particuliers, & oûils changent mcfmerortho-» graphe, comme Prenze y çout principe , prince 5 domlno , pour dornînio, domaine - y fui pour fuoi, fiensj, Uttre , pour lettere.: lettres ; difnor y pour difonore, , des-honneur ,fue, pour fù'> il fut \ feo, pom fe* il fit; poteo , pour pote, il pût \jcompuo> pour corne, fuo , comme il peut 3 u , pour oue > oà\ dielti , pour diedeloti, il vous le donna y moftrarfi, pour mofir^ ronfiAls fe monftrerent$fr* $ow pronro$çoxnmc danss TalTe,.
+Mais ils peuucnt encoie prattiquer toutes les figures des mots , dont nous auons parlé cy-deffus i; part. chap. 10. Et le faire v non leulement dans
+Its mots qui font aufli en vfage dans la profe;? comme pote* pour potena^ il pouuoitj vo y pour voglio/jç veux >opre y pour epere, ceuurc, & femblables : mais encore en beaucoup d'autres qui leurr font particuliers, & oûils changent mcfmerortho-» graphe, comme Prenze y çout principe , prince 5 domlno , pour dornînio, domaine - y fui pour fuoi, fiensj,
+Uttre , pour lettere.: lettres ; difnor y pour difonore, , des-honneur ,fue, pour fù'> il fut \ feo, pom fe* il fit; poteo , pour pote, il pût \jcompuo> pour corne, fuo , comme il peut 3 u , pour oue > oà\ dielti , pour diedeloti, il vous le donna y moftrarfi, pour mofir^ ronfiAls fe monftrerent$fr* $ow pronro$çoxnmc danss
+TalTe,.
 
 Patente di COtlfiglio &pro di mzno*.
 
@@ -7419,7 +7925,8 @@ LA LANGVE ESPAGNOLE,
 
 A PARIS,
 
-Chez PierrbiePetit, Imprimeur Ôc Libraire ordinaire du Roy, rue S. Iacques* '
+Chez PierrbiePetit, Imprimeur Ôc
+Libraire ordinaire du Roy, rue S. Iacques* '
 
 â la Croix d'Or.
 
@@ -7447,7 +7954,8 @@ A DAM JE,
 
 Puis comme
 
-comme l tnuiolable & facrè lien, qui *n la réuni fant pour jamais auec h-JP*2ne, affermira cette heureufe Paix
+comme l tnuiolable & facrè lien, qui *n la réuni fant pour jamais auec h-
+JP*2ne, affermira cette heureufe Paix
 
 ■I
 
@@ -7455,7 +7963,11 @@ Digitized by Google
 
 EP IST RE.
 
-qui va rendre le calme à toute t Europe, VOSTRE M AI ESTÉ ne fçauroitne point receuoirfauorablement les hommages de ceux qui tiennent à tant de gloire de deuenir fes fujets. Ainfî pom m'acquiter en quelque forte du mien enuers K. M. j'ay creu luy deuoir offrir ce petit Ouurage que fa feule confideration m'a fait entreprendre, jlm'a femblé, MADAME^ que V. M. fçachantfi parfaitement noftre langue } je deuois facilitera tout le monde le moyen d'apprendre celle qui fe glorifie d'efire la première quelle a fceu'è 3 & 4*t efttrop belle pour ne mériter pas auffibien que la Francoife que les autres nations fe donnent le foin de l'apprendre. Nous fouuons mefme efperer, MADAME, de la re union de ces deux puijfantes Monarchies, que portant les langues qu' elles parlent auM loin qu'elles porteront leurs armes pour l'augmentation de la Eoy, elles s' efiendrontjufques dan$ les parties du mande les plus reculées.
+qui va rendre le calme à toute t Europe,
+VOSTRE M AI ESTÉ ne fçauroitne point receuoirfauorablement les hommages de ceux qui tiennent à tant de gloire de deuenir fes fujets. Ainfî pom m'acquiter en quelque forte du mien enuers
+K. M. j'ay creu luy deuoir offrir ce petit Ouurage que fa feule confideration m'a fait entreprendre, jlm'a femblé,
+MADAME^ que V. M. fçachantfi parfaitement noftre langue } je deuois facilitera tout le monde le moyen d'apprendre celle qui fe glorifie d'efire la première quelle a fceu'è 3 & 4*t efttrop belle pour ne mériter pas auffibien que la Francoife que les autres nations fe donnent le foin de l'apprendre. Nous fouuons mefme efperer, MADAME, de la re union de ces deux puijfantes
+Monarchies, que portant les langues qu' elles parlent auM loin qu'elles porteront leurs armes pour l'augmentation de la Eoy, elles s' efiendrontjufques dan$ les parties du mande les plus reculées.
 Mais en attendant l'aççompliffcment
 
 Digitized by Go
@@ -7490,9 +8002,14 @@ Digitized by Google |
 
 PREFACE.
 
-l'Italienne j & elles ont toutes deu* viv ft grand rapport,que ceux qui en fçauent vney n'ont nulle peine à apprendre l'aut-re. Mais l'Efpagnole participe aufli de la Langue Gotique & de PArabefque,ayant pris quelque chofe de ces Nations Iqui ont occupé Ion pays. Elle eft vn peu plus ferrée dans fon tour & fes expre/Sons que l'Italienne 5 mais elle eft bien plus analogique dans fes Conjugaifons , & reçoit bien moins de varie tez & de licences dans tout le refte de la Grammaire: En forte que Ton peut dire qua la langue Italienne , quoy que toute Latine dans fes mots tient plus du génie & de la liberté des Grecs; & que PEfpagnole,quay que mêlée de beaucoup de mots Arabes,, approche plus de l'exactitude &c de lagrauité des Latins. *
+l'Italienne j & elles ont toutes deu* viv ft grand rapport,que ceux qui en fçauent vney n'ont nulle peine à apprendre l'aut-re. Mais l'Efpagnole participe aufli de la Langue
+Gotique & de PArabefque,ayant pris quelque chofe de ces Nations Iqui ont occupé
+Ion pays. Elle eft vn peu plus ferrée dans fon tour & fes expre/Sons que l'Italienne 5 mais elle eft bien plus analogique dans fes
+Conjugaifons , & reçoit bien moins de varie tez & de licences dans tout le refte de la
+Grammaire: En forte que Ton peut dire qua la langue Italienne , quoy que toute Latine dans fes mots tient plus du génie & de la liberté des Grecs; & que PEfpagnole,quay que mêlée de beaucoup de mots Arabes,, approche plus de l'exactitude &c de lagrauité des Latins. *
 
-L'on remarque auflî que les Efpagnols ont conferué beaucoup de mots de la lanfgue qui leur eftoit naturelle auant que leur pays euft efté fubjngué par les Romains^ ceft à dire, de celle que nous voyons encore aujourd'huy dans la Bifcaye, dans le Bearn , & aux enuirons des Pyrénées, tant deçà que delà. Ceux qui ont voulu mefme rechercher les cho fes de plus haut ont trouuéquelorsque l'Europe a efté premieremêt habitée, les Scythes & les Celtes jceifc
+L'on remarque auflî que les Efpagnols ont conferué beaucoup de mots de la lanfgue qui leur eftoit naturelle auant que leur pays euft efté fubjngué par les Romains^ ceft à dire, de celle que nous voyons encore aujourd'huy dans la Bifcaye, dans le
+Bearn , & aux enuirons des Pyrénées, tant deçà que delà. Ceux qui ont voulu mefme rechercher les cho fes de plus haut ont trouuéquelorsque l'Europe a efté premieremêt habitée, les Scythes & les Celtes jceifc
 
 a iJ |
 
@@ -7511,7 +8028,8 @@ PREFACE.
 
 cii la gloirc^de donner à Rome trois Empe - reurs, Trajan^ Hadrien, & Theodoze.
 
-le puis encore rapporter Martial lî renommé pour les Epigrammes > Qvintilien qui fut chbify pour auoir lelbin de l'éducation des Neueux de l'Empereur Domitien , & qui entre tous les anciens, iious a lailïe les plus belles reiglesd? l'Eloquence y & les plus belles maximes pour former vn habile homme. Et nous y pouuons joindre encore Lvcain, Mêla,
+le puis encore rapporter Martial lî renommé pour les Epigrammes > Qvintilien qui fut chbify pour auoir lelbin de l'éducation des Neueux de l'Empereur
+Domitien , & qui entre tous les anciens, iious a lailïe les plus belles reiglesd? l'Eloquence y & les plus belles maximes pour former vn habile homme. Et nous y pouuons joindre encore Lvcain, Mêla,
 
 PORTIVS IATRO3 CoLVMELLE,& plu-
 
@@ -7529,11 +8047,13 @@ forte que s'eftant rendus maiftres abfbluj & paihbles polfelFeurs de tout le pay
 
 Il eft vray que quelques trois cens ans après les Sarauns &les Maures d'Afrique ayant palféla mer , repouflerent les Gots dans les parties feptentrionales & montagneufesde l'Efpagne,&fe rendirent maîtres de tout le refte de ces Prouinces, où ayant demeuré plus de 800. ans, ils y répandirent aufli beaucoup leur langue. Mats les anciens Gots, de qui font defeendus par les femmes les Rois qui régnent encore aujourd'huy, n'ayant pourtant point quitté le pays fe déliurerent peuàpeu de leur tyrannie. Ce qui fut enfin exécuté par Ferdinand & Ifabelle qui efteignirent la domination des Maures en Efpagne: & Philippe III, les en a entièrement chaflèz en ce fïecle.
 
-Voila en peu de mots quel a efte le mélange 8c la fucceflion des nations qui ont donné lieu à la langue des Efpagnols, laquelle , comme j'ay dit , tient toufiours néanmoins beaucoup plus de la Romainp que a aucune autre : d ou vient que paimy eux parler Roman,veut dire parler la lague vulgaire; & que dans les actes publics la Langue Latine a toufiours efté en vfage
+Voila en peu de mots quel a efte le mélange 8c la fucceflion des nations qui ont donné lieu à la langue des Efpagnols, laquelle , comme j'ay dit , tient toufiours néanmoins beaucoup plus de la Romainp que a aucune autre : d ou vient que paimy eux parler Roman,veut dire parler la lague vulgaire; & que dans les actes publics la
+Langue Latine a toufiours efté en vfage
 
 PREFACE.
 
-jufquefrà Àlphonfe IV. Roy de Camille qui vers la fin du treziéme fiecle commanda qu'on les fift en langue Caftillane , don-. liane auffi ordre de traduire l'Efcriturc Sainte, & tous les bons Hures en fa langue; ce qui feruit extrêmement à l'enrichir & à l'embellir.
+jufquefrà Àlphonfe IV. Roy de Camille qui vers la fin du treziéme fiecle commanda qu'on les fift en langue Caftillane , don-. liane auffi ordre de traduire l'Efcriturc
+Sainte, & tous les bons Hures en fa langue; ce qui feruit extrêmement à l'enrichir & à l'embellir.
 
 Ceft proprement depuis ce temps-là que nousdeuons compter le commencement de la langue Efpagnole. Qj.e fi elle n'a pas cii tant d'hommes habiles que l'Italienne qui ayent trauaillé depuis à lacuitiuer &à la fixer par leurs Obferuations & leurs Remarques : On peut dire auffi qu'elle n'en a pas tant eu befoin , puis qu'elle n'eft pas fujette à tant de changemens, d'irregularitez, & de licences.
 
@@ -7543,12 +8063,15 @@ Eui&prcs de mille ans. Les Grands & toute iNoblelTe qui ne fongeoient qu'à comb
 
 PREFACE.
 
-n'eftoient pas alliables auec les exercices des armes , & qu'elles eftoient inuciles à vne nation belliqueufe. NebrifTe s'efforça de defabufer les grands & d'inftruirc luymefme la jeunefle dans la connoiflanee, tant des Langues anciennes, que de celle qui leur eftoit naturelle. Il n oublia aucune peine ny aucun trauail pour reiïflïr dans ce deflein, ayant écrit auec foin fur la Grammaire, & fur tous les arts libéraux, & ayant aufli dreiré vn ample Di&ionnaire pour fa Langue, qu'il fit d'Efpagnol en Latin, & de Latin en Efpagnol j auquel tous ceux qui ont trauaillé depuis fur cette mefme Langue, ont toufiours eii recours.
+n'eftoient pas alliables auec les exercices des armes , & qu'elles eftoient inuciles à vne nation belliqueufe. NebrifTe s'efforça de defabufer les grands & d'inftruirc luymefme la jeunefle dans la connoiflanee, tant des Langues anciennes, que de celle qui leur eftoit naturelle. Il n oublia aucune peine ny aucun trauail pour reiïflïr dans ce deflein, ayant écrit auec foin fur la Grammaire, & fur tous les arts libéraux, & ayant aufli dreiré vn ample Di&ionnaire pour fa
+Langue, qu'il fit d'Efpagnol en Latin, & de
+Latin en Efpagnol j auquel tous ceux qui ont trauaillé depuis fur cette mefme Langue, ont toufiours eii recours.
 
 Miranda dans le fîecle pafTé fut aufli cftimé pour Pouurage qu'il compofa en .
 Italien, pour faciliter Pvlagede fa Langue aux Italiens, & qu'il intitula: Les Objernations de la Langue Caftillane , qui ont efté imprimées à Venife, il y a prés de cent ans.
 
-Et nous auons eu au commencement de cefïecle-cy le Trefor de la Langue Efpagnole compofé par le Licentié Sebastien Covarrvvias ,qui eft particulièrement eftimé pour les Etymologies des mots, dont il rend raifon auec beaucoup de fuffifance.
+Et nous auons eu au commencement de cefïecle-cy le Trefor de la Langue Efpagnole compofé par le Licentié Sebastien
+Covarrvvias ,qui eft particulièrement eftimé pour les Etymologies des mots, dont il rend raifon auec beaucoup de fuffifance.
 
 C'eft de ces naturels Efpagnols quej'ay
 
@@ -7556,7 +8079,8 @@ Digitized by Googl
 
 PREFACE.
 
-tire particulièrement le petit ouurage que je donne icy au public, en y mêlant aufli ce que )zy pu tirer des Eftrangers qui ont trauailléfurlemelmefujetauecpius de foinj ôc des perfonnes habiles que j'ay pu consulter cette Langue. r L'ordre que j'ay luiuy dans cette Grammaire Efpagnole eft le mefine que celuy que j'auois gardé dans l'Italienne. Ce qui me diipenfe d en rendre icy raifon en particulier, parce que leLe&eur peut voir ce que j'en ay dit dans la Préface de cet autre Ouurage*
+tire particulièrement le petit ouurage que je donne icy au public, en y mêlant aufli ce que )zy pu tirer des Eftrangers qui ont trauailléfurlemelmefujetauecpius de foinj ôc des perfonnes habiles que j'ay pu consulter cette Langue. r L'ordre que j'ay luiuy dans cette Grammaire Efpagnole eft le mefine que celuy que j'auois gardé dans l'Italienne. Ce qui me diipenfe d en rendre icy raifon en particulier, parce que leLe&eur peut voir ce que j'en ay dit dans la Préface de cet autre
+Ouurage*
 
 I'auertiray feulement que je mefuisdiG: penfé de mettre icy les Règles en petits vers François, comme j'auois fait celles de la Langue Italienne : non feulement parce que je voy que plufieurs perfonnes n'eftiment pas moins ces règles en profe qu'en vers i mais auffi parce que celles delà langue Efpagnole eftant bien plus courtes, plus confiantes &plus analogiques, Un y a point de perfonne à qui il ne foit plus facile de les retenir.
 
@@ -7568,32 +8092,43 @@ Digitized by Google
 
 PREFACE.
 
-F Artt Taètiça EfpanoU, à l'imitation de celuy que Tempo qui viuoitdu temps de Pétrarque, fit pour la Poëfie Italienne, de laquelle Dolce a encore écrit depuis plus particulièrement, ïe n'auois veu aucun de ces Auteurs lor*
+F Artt Taètiça EfpanoU, à l'imitation de celuy que Tempo qui viuoitdu temps de
+Pétrarque, fit pour la Poëfie Italienne, de laquelle Dolce a encore écrit depuis plus particulièrement, ïe n'auois veu aucun de ces Auteurs lor*
 
-Sue je me misa travailler fur la poëfie Itaenne, non plus que PApollon du fieur Benze Dupuis , qui n'a fait prefque que les fuiure, & j'auouc que fi je lesauois veus dcslors, j'en aurois pu tirer beaucoup de fbulagtraetit.
+Sue je me misa travailler fur la poëfie Itaenne, non plus que PApollon du fieur
+Benze Dupuis , qui n'a fait prefque que les fuiure, & j'auouc que fi je lesauois veus dcslors, j'en aurois pu tirer beaucoup de fbulagtraetit.
 
 Mais j'eftimerois auoir fait peu de chofe <îe confulter ces règles mortes de la Langue, fi en mefme-temps je n'en auois fait juge l'vn des plus habiles hommes de l'Académie Françoife dont la modeftie m'em-©efchedereleufcr le mérite, & à qui le Publie fera redeuable de la bonté qu'il a eue de reuoir <cette Grammaire Efpagnole auec encore plus de foin qu'il n'auoit fait l'Italienne.
 
-, Ces .deux Langues font aujourd'huy les plus eftimées de tous les honneftes gens , ôc l'on peut dire ce me femble,quen l'Efpagnole n'eft pas fi abondante que l'Italienne en multitude d'auteurs, au moins ne luy cede-t'elle guère dansTexcellence des bops Ziuresc Les ouuragesdc Grenade &fon
+, Ces .deux Langues font aujourd'huy les plus eftimées de tous les honneftes gens , ôc l'on peut dire ce me femble,quen l'Efpagnole n'eft pas fi abondante que l'Italienne en multitude d'auteurs, au moins ne luy cede-t'elle guère dansTexcellence des bops
+Ziuresc Les ouuragesdc Grenade &fon
 
 Digitized by Google
 
 PREFACE.
 
-Catechifme font des pièces auflï eftimables pour la langue que pour la pieté. RrB ad eneira a écrit Ja vie des Saints auec vne grande pureté de langage. Les Lettres de D'Av ha , ôc fes traittez Ipirituels , méritent d'eftre leus de toutes les personnes pieufes. Et les ouurages de Sainte Thïrese eftant tres-purs m leur langue, font écrits dVne manière fi édifiante & fî folide, qu'on peut dire que fes liures font jiullî merurilleux que fa vie. <Ju v> : Ton veut palTer aux liures profanes, le : KlilteMARiANA eftlvndeceux quia
+Catechifme font des pièces auflï eftimables pour la langue que pour la pieté. RrB ad eneira a écrit Ja vie des Saints auec vne grande pureté de langage. Les Lettres de
+D'Av ha , ôc fes traittez Ipirituels , méritent d'eftre leus de toutes les personnes pieufes. Et les ouurages de Sainte Thïrese eftant tres-purs m leur langue, font écrits dVne manière fi édifiante & fî folide, qu'on peut dire que fes liures font jiullî merurilleux que fa vie. <Ju v> : Ton veut palTer aux liures profanes, le : KlilteMARiANA eftlvndeceux quia
 
 auec plus de foixe & de pureté, & vn j premiers qui a-rendu fa Langue capable d'eftre nombrée & d'entrer dans la régularité du ftyle. La profe de Monteha yor eft très- éloquente, & celle de Lo*- pe de Vega n'eft pas moins dans l'approbation. La première partiede Lazarillo .
 
 pour vn chcf-d'œuurede la Langue.
-L'hiftoire de lean IL de Portugal écrite depuis vingt ans par vn Portugais eft fort Castillane & dVn air qui tient des bons Auteurs. Et Ton peut joindre à ceux-cy l'kiftoire du Royaume de Grenade , qui eft encore auantageufe pour ceux qui cornmeheent , en ce que dans quelques édition* les mots difficiles font expliquez à la purge 'x» jioftre langue.
+L'hiftoire de lean IL de Portugal écrite depuis vingt ans par vn Portugais eft fort
+Castillane & dVn air qui tient des bons
+Auteurs. Et Ton peut joindre à ceux-cy l'kiftoire du Royaume de Grenade , qui eft encore auantageufe pour ceux qui cornmeheent , en ce que dans quelques édition* les mots difficiles font expliquez à la purge
+'x» jioftre langue.
 
 Digitized by Google
 
 PREFACE.
 
-L'Héros de Gracien , & fes autres petits ouurages font aufïï fort eftimez én ce temps, quoy que cet Auteur foit vn peu enflé dans fes métaphores & forcé dans fes figures , aufïï bien que Maluezzi parmy les Italiens. C eft vne manière d'écrire où plufieurs auteurs modernes de ces deux Langues font tombez , par vne affectation qui les fera toufiours moins eftimer que les anciens , par ceux qui fçauent juger de la beauté du ftîle & de la naïueté auec laquelle on doit tafeher dépeindre & reprefenter les chofes en écriuant : ce qui fait ÎVne des principales parties de l'éloquece.
+L'Héros de Gracien , & fes autres petits ouurages font aufïï fort eftimez én ce temps, quoy que cet Auteur foit vn peu enflé dans fes métaphores & forcé dans fes figures , aufïï bien que Maluezzi parmy les
+Italiens. C eft vne manière d'écrire où plufieurs auteurs modernes de ces deux
+Langues font tombez , par vne affectation qui les fera toufiours moins eftimer que les anciens , par ceux qui fçauent juger de la beauté du ftîle & de la naïueté auec laquelle on doit tafeher dépeindre & reprefenter les chofes en écriuant : ce qui fait
+ÎVne des principales parties de l'éloquece.
 
-Pour les Poëtes, Boscan & Garcillasso ,qui ontparu prefquedésle com^ mencement du quinzième fiecle > font regardez comme les premiers & comme ceux qui ont commencé à mêler l'érudition auec la beauté du naturel. Ce font eux qui ont introduit la forme de la Poefie Italienne 4ans leur Langue, s'y eftant formez par la communication qu'ils eurent auec les plus cxcellens Poètes Italiens de leur temps das les voyages qu'ils firent à Naples. GEOR-GES DE "Kl ONTEM AY O R & VlLLAME-
+Pour les Poëtes, Boscan & Garcillasso ,qui ontparu prefquedésle com^ mencement du quinzième fiecle > font regardez comme les premiers & comme ceux qui ont commencé à mêler l'érudition auec la beauté du naturel. Ce font eux qui ont introduit la forme de la Poefie Italienne 4ans leur Langue, s'y eftant formez par la communication qu'ils eurent auec les plus cxcellens Poètes Italiens de leur temps das les voyages qu'ils firent à Naples. GEOR-
+GES DE "Kl ONTEM AY O R & VlLLAME-
 
 diaka font encore fort eftimez aufïï bien
 
@@ -7605,11 +8140,13 @@ Digitized by Google
 
 PREFACE.
 
-Ët fïl'on veut pafler dans des ouurages plus anciens, on peut prendre Ivan de Mena, Iorge ManrxQve, & les Romancez imprimez fans nom d'Auteur. Pourueu que dans les vns & les autres on ait toufiours foin déuiter ce qui peut blelfer Thonnetteté.
+Ët fïl'on veut pafler dans des ouurages plus anciens, on peut prendre Ivan de Mena,
+Iorge ManrxQve, & les Romancez imprimez fans nom d'Auteur. Pourueu que dans les vns & les autres on ait toufiours foin déuiter ce qui peut blelfer Thonnetteté.
 
 Ceux qui commencent peuuent mefme bien-toft entrer dans la le&ure de ces Poètes , parce que la poëfie de cette Langue ayant beaucoup moins de licences que celle de l'Italienne, ils la trouueront prefque auflï facile que la profe.
 
-Mais ce que ceux qui veulent s'auancer doiuent faire d'abord dans les auteurs de l'vne ôc de l'autre efpece : c eft de remarquer particulièrement les mots qui font plus éloignez de noftre langue ou de la Latine, fur tout ceux qui viennent de V Arabe^ dont la plulpart commencent par u4l\ & en mefme- temps remarquer aum les applications particulières des autres mots , auec la phrafe & les tours qui sot propres à cette Langue, & qui, comme j ay dit, font vu peu plus ferrez que ceux de l'Italienne, Car tout confifte dans Pvfage & dans la leéfcure, dans laquelle j'ofedire quon fe peut donner entrée, fçachant feulement la Table des Verbes Auxiliaires qui eft en la page
+Mais ce que ceux qui veulent s'auancer doiuent faire d'abord dans les auteurs de l'vne ôc de l'autre efpece : c eft de remarquer particulièrement les mots qui font plus éloignez de noftre langue ou de la Latine, fur tout ceux qui viennent de V Arabe^ dont la plulpart commencent par u4l\ & en mefme- temps remarquer aum les applications particulières des autres mots , auec la phrafe & les tours qui sot propres à cette
+Langue, & qui, comme j ay dit, font vu peu plus ferrez que ceux de l'Italienne, Car tout confifte dans Pvfage & dans la leéfcure, dans laquelle j'ofedire quon fe peut donner entrée, fçachant feulement la Table des Verbes Auxiliaires qui eft en la page
 
 C
 
@@ -7621,7 +8158,8 @@ PREFACE.
 48. A quoy l'on pourra joindre enuiicce
 quelque légère connoiflance des obferuations que j'ay données fur les Verbes ^réguliers^: fur la Syntaxe.
 
-La joye où eft maintenant la France de fe voir vnie auec l'Efpagne par le lien d' vne paix fi long- temps fouhaittée & fi heureureufement conclue > nous fait efperer que le mélange qui fe fera à la Cour des deux "Nations, donnera moyen aux François de a'inftruirc plus parfaitement dans ladélicacefTe de cette belle langue : mais j'ofe cftre que ce petit Abrégé ne fera pas inutile pour y donner au moins la première entrée; qui eft Tvnique but que je me fuis propofé.
+La joye où eft maintenant la France de fe voir vnie auec l'Efpagne par le lien d' vne paix fi long- temps fouhaittée & fi heureureufement conclue > nous fait efperer que le mélange qui fe fera à la Cour des deux
+"Nations, donnera moyen aux François de a'inftruirc plus parfaitement dans ladélicacefTe de cette belle langue : mais j'ofe cftre que ce petit Abrégé ne fera pas inutile pour y donner au moins la première entrée; qui eft Tvnique but que je me fuis propofé.
 
 Digitized by Goo
 
@@ -7635,9 +8173,11 @@ Dtt Pièces & des Titres de ce l'ittre*-
 
 > lettre à* la Screniflîme Infante d'Eff agne. p; r
 
-Préface od Ton fait voir l'origine ôc le progrez de la langue JEfpagnole.. * 4
+Préface od Ton fait voir l'origine ôc le progrez de la langue
+JEfpagnole.. * 4
 
-PREMIERE PARTIE De cette Nouuelle Méthode.
+PREMIERE PARTIE
+De cette Nouuelle Méthode.
 
 De ce qui regarde P Analogie de la langue
 
@@ -7656,13 +8196,17 @@ II. Des Diphthongues. p. a
 III. D es Confonnes. 3
 
 IV . Recapitulation des règles de la prononciation. 9.
-Cbap.II. DesAccens. p. xi II. Des Accens des verbes. i€ Chap. III. Ob&ruations gerales fur le changement des lettres , dans les mots pris du Latin. p. 18
+Cbap.II. DesAccens. p. xi
+II. Des Accens des verbes. i€
+Chap. III. Ob&ruations gerales fur le changement des lettres , dans les mots pris du
+Latin. p. 18
 
 I. Des Voyelles; ibid.
 
 II. Des confonnes.^ 10
 
-III. Quelques obïeruations particulières furlesnomspris du Latin. 1* III. Autres obferuations far les verbes. 1-9
+III. Quelques obïeruations particulières furlesnomspris du Latin. 1*
+III. Autres obferuations far les verbes. 1-9
 
 t JK Des Noms* 50
 
@@ -7703,7 +8247,8 @@ TABLE.
 
 Ijaîres. 45 V. De ceux qui infèrent ï de-
 
-II. Formation régulière des uant e à la pénultième. Sx Temps pour toutes fortes de * Remarque fur les imperxverbes. 44 ûf* d ece * àeux der-
+II. Formation régulière des uant e à la pénultième. Sx
+Temps pour toutes fortes de * Remarque fur les imperxverbes. 44 ûf* d ece * àeux der-
 
 III. Remarques pour ap- nïeres Obfruaitons. . ibid. prendre facilement à conju- VI. Des Verbes en cet ou guer. 45 /ter. ibid.
 
@@ -7711,7 +8256,10 @@ IV. Pour diftinguer certains VII. Desverbes en<er ou^r.5 j temps les vnsdes autr
 
 V. Table des Conjuguaifons précédez d* vue des liquides /, xegulicres. 48 ou ». S 4
 
-VI. Obferuation fur Plm- IX. Des verbes en ver. ibid. peratif. 49 * Remarque fur quelques ir-Chap. VU. Obfcruations régularités de l'Impératif & pour conjuguer les verbes qui du Prefent des verbes, ibid. ont quelque chofe de parti- Chap. VIII. Lifte des verculier. ibid. bes irreguiiers. s 5 I. De ceux qui font vnetranf- Chap. IX. Des Particules inpofition de IV . ibid. déclinables. 60 IL De ceux en ir pur. 51 I. Des Aduerbes. ibid.
+VI. Obferuation fur Plm- IX. Des verbes en ver. ibid. peratif. 49 * Remarque fur quelques ir-
+Chap. VU. Obfcruations régularités de l'Impératif & pour conjuguer les verbes qui du Prefent des verbes, ibid. ont quelque chofe de parti- Chap. VIII. Lifte des verculier. ibid. bes irreguiiers. s 5
+I. De ceux qui font vnetranf- Chap. IX. Des Particules inpofition de IV . ibid. déclinables. 60
+IL De ceux en ir pur. 51 I. Des Aduerbes. ibid.
 
 III. De ceux en er pur. ibid. II. Des Prepofitions. 61
 
@@ -7719,14 +8267,16 @@ IV. De ceux qui changent 0 en 111. Des Conjon&ions. 62.
 
 SECONDE PARTIE.
 
-De quelques Remarques curieufes fur la Syntaxe & la Itaifon du difeours.
+De quelques Remarques curieufes fur la
+Syntaxe & la Itaifon du difeours.
 
 Chap.I. T*\ Es Noms & des IV. Autres remarques fur les
 JlJ Articles. *3 particules perfonnclles & re-
 I. Des Articles. ibid. latiues. <>$
 IL Des Noms adje£Ufs. *4 V. Des PolTeiïifs. ibid. .
 111. Des Comparaifons. 6$ VI. Des Demonftratifs. 70
-Cbap. II. Des Pronoms, ibid. VII. Des Relatifs & Interro-I. Des Pluricrs de ceux de la garifs. ibid. j. 6c 1. perfonne. ibid. VIII. Article change en Dell. Des particules pcrfonnels raonftratif & Relatif. 71 mi , n , fi. 66 Chafh W. De la forme de lll. Remarques particulières faluer. 7* ifc/V , «7, Cba t . IV, Des Verbes, 7 i
+Cbap. II. Des Pronoms, ibid. VII. Des Relatifs & Interro-
+I. Des Pluricrs de ceux de la garifs. ibid. j. 6c 1. perfonne. ibid. VIII. Article change en Dell. Des particules pcrfonnels raonftratif & Relatif. 71 mi , n , fi. 66 Chafh W. De la forme de lll. Remarques particulières faluer. 7* ifc/V , «7, Cba t . IV, Des Verbes, 7 i
 
 Digitized by Google
 
@@ -7744,7 +8294,8 @@ L B.
 
 VI. De l'Infinitif. $0
 
-VII. Des Participes & Gérondifs. 81 Cbap. V. Des Particules indéclinables. 8}
+VII. Des Participes & Gérondifs. 81
+Cbap. V. Des Particules indéclinables. 8}
 
 I. Des Aduerbes. ibid.
 
@@ -7758,13 +8309,18 @@ Comprenant vne breue inftmHion de U
 
 Po'èfit Effagnole.
 
-Chap.I. "T\Es Versenpar-J— / ticulicr. 87
+Chap.I. "T\Es Versenpar-
+J— / ticulicr. 87
 
 I. Du nombre des Syllabes, ibid.
 
-II. Auis pour mefurer les vers Efpagnols. 89 Chap» 11. De la Rime. 91 Chu p. 111. Des Ouurages en
+II. Auis pour mefurer les
+vers Efpagnols. 89
+Chap» 11. De la Rime. 91
+Chu p. 111. Des Ouurages en
 
-vers , ÔC premièrement des manières anciennes. 94 I. Des Couplets ou Rondelets. 9%
+vers , ÔC premièrement des manières anciennes. 94
+I. Des Couplets ou Rondelets. 9%
 
 i.De ceux degrâd art. ibid.
 
@@ -7781,7 +8337,8 @@ III. Des Romancés. 103
 
 IV. Des Seguidilles. 107
 
-V. Des G lofes. 109 Chap. IV. Des manières nouuelles des vers que les Efpagnols ont imitées des Italiens.
+V. Des G lofes. 109
+Chap. IV. Des manières nouuelles des vers que les Efpagnols ont imitées des Italiens.
 
 I. Des O&aucs.
 
@@ -7812,7 +8369,8 @@ ZXTRAICT Dr PRIVILEGE
 
 d* Roy.
 
-PAr grâce & Priuilege du Roy , en datrte du z6. Aouft 1 659. Signé Dymoliy, & fcellérll eft permis à Pierre le Peti Imprimeur & Libraire ordinaire de fà Majefté , d'imprimer vn Liure intitulé, Nouvelle Méthode pour apprendre facilement en peu de temps la Langue Efpagnole:
+PAr grâce & Priuilege du Roy , en datrte du z6. Aouft 1 659. Signé Dymoliy, & fcellérll eft permis à Pierre le Peti
+Imprimeur & Libraire ordinaire de fà Majefté , d'imprimer vn Liure intitulé, Nouvelle Méthode pour apprendre facilement en peu de temps la Langue Efpagnole:
 JPar le Sieur D. T. pendant le temps & efpacededixàns.. Et deflfences font faites à tous Imprimeurs & Libraires de l'imprimer y ny mefmes les Tables , ny d'en vendre de contrefaits y à peine de quinze cens liures d'amande 3 Se de tous defpens > doramages & interefts > comme il eft plus au long porté à l'original.
 
 ulcheué d'imprimer pour la première fois > le 2.0. dtMary> 1660.
@@ -7871,7 +8429,8 @@ O
 
 I/O , d'ordinaire eft plein , & fe prononce dans le creux delà bouche , tenant de l'oméga des Grecs, fur tout lors qu'il eft final • cpmme en ces mots ; cuerpo , corps >fspo , crapaud , &c. Mais il eft clair &ouuert deuant» à la dernière fyllabe , comme aceion i ce qui fe prononce en touchant le haut du
 
-{niais du bout de la langue ; comme le font auffi es Anglois,contre la couftume des François & des Italiens.
+{niais du bout de la langue ; comme le font auffi es Anglois,contre la couftume des François & des
+Italiens.
 
 V
 
@@ -7945,7 +8504,8 @@ LT , n'a rien de particulier, finon qu'on s'en (ère au lieu du^/?, dans les mot
 
 G.
 
-Le G , deuant Va & V#, retient la «îefme prononciation qu'aux autres Langues j mais deuant Ve & Vi , il Ce prononce auec vne afpiration qui fe tire du creux de la bouche • muger , vne femme •> régir , régir , gouuemer. Ce qui eft entre noftre ch , & le % des Grecs > prcfque comme s'il y auoit moukher, rekhir.
+Le G , deuant Va & V#, retient la «îefme prononciation qu'aux autres Langues j mais deuant Ve &
+Vi , il Ce prononce auec vne afpiration qui fe tire du creux de la bouche • muger , vne femme •> régir , régir , gouuemer. Ce qui eft entre noftre ch , & le % des Grecs > prcfque comme s'il y auoit moukher, rekhir.
 
 .Quand ils veulent donner au qui commence vn mow la mefme prononciation deuant Ve 8cVi 9 qu'il a deuant les autres voyelles • ils y ajouftent vn u , comme nous faifons en noftre langue 5 & alors cét h n'eft qu'yne voyelle liquide ou coulante , laquelle ne fe prononce pas , mais fert à addoucir la prononciation dug, commeguerra, guerre ,guifa, guife > façon , guia , guide.
 
@@ -7958,7 +8518,9 @@ Digitized by Google
 &oùariar : ^w/w'^guerir, comme s'il y zu&t gouarir.
 Et fèmblables.
 
-Que fi lc^n'eft pas au commencement du mot, Vu n'cft jamais liquide $ & ainfi il le faut encore prononcer comme en Latin & en Italien , Aguar, aguo> ague ( d'aquari ) trempe^ aiîec de l'eau : antiguedad ( à'antiquitas ) antiquité. Et de mefme i/#rguença , vctgongnefagHeb>ayeïû'degitellû, j'egorge, Aufquels on peut joindre gueuo , vn œuf.
+Que fi lc^n'eft pas au commencement du mot,
+Vu n'cft jamais liquide $ & ainfi il le faut encore prononcer comme en Latin & en Italien , Aguar, aguo> ague ( d'aquari ) trempe^ aiîec de l'eau : antiguedad ( à'antiquitas ) antiquité. Et de mefme i/#rguença , vctgongnefagHeb>ayeïû'degitellû, j'egorge,
+Aufquels on peut joindre gueuo , vn œuf.
 
 H. *
 
@@ -7973,11 +8535,13 @@ Parce qu'alors Yh , n'eft: plus fimple afpiration , mais confonne , dit Miranda*
 par l'vfage * comme , haUgar > fejtcr, kallar, trouu :* , helas , pour ecce illas, les voyfa. Et fèmblables.
 
 I. confonne ou jota.
-VI confonne ft prononce vn peu du gofier , Se fait vn fon moyen entre le x des Grecs, & noftre eh. Hsjo , fils • ïuan , Iean $ lefus, Iefus , prefque comme s'il y auoit ikbo , khouan , kbefus. Ce qui reuient entièrement à la prononciation du^ deuant Vë & l'i marquée cy-deflus. Mais cét / dans la bonne orthographe , ne fe met guère que deuant les trois autres voyelles a , 0 , h, fi ce n'eft dans les mots eftrangcrs , comme y lefas , lerufaltm.
+VI confonne ft prononce vn peu du gofier , Se fait vn fon moyen entre le x des Grecs, & noftre eh. Hsjo , fils • ïuan , Iean $ lefus, Iefus , prefque comme s'il y auoit ikbo , khouan , kbefus. Ce qui reuient entièrement à la prononciation du^ deuant
+Vë & l'i marquée cy-deflus. Mais cét / dans la bonne orthographe , ne fe met guère que deuant les trois autres voyelles a , 0 , h, fi ce n'eft dans les mots eftrangcrs , comme y lefas , lerufaltm.
 
 AVERTISSEMENT.
 
-Et parce que le g , n*a pas cette prononciarion deuant Va & Yo 1 le* verbes terminez en g€r ôc en gir à l'infinitif, foat
+Et parce que le g , n*a pas cette prononciarion deuant Va &
+Yo 1 le* verbes terminez en g€r ôc en gir à l'infinitif, foat
 
 A iij
 
@@ -7985,7 +8549,8 @@ Digitized by Google
 
 ( Novv. Méthode Espagnol*,,
 
-obligez de le changer en j confonne en conjugant j comme Hg*t% contraindre, cojo , coy*. R^r, gouuerner > Re/a, r*/\i t &c. afin df confcruer tousjours la mefme prononciation.
+obligez de le changer en j confonne en conjugant j comme
+Hg*t% contraindre, cojo , coy*. R^r, gouuerner > Re/a, r*/\i t &c. afin df confcruer tousjours la mefme prononciation.
 
 Les deux//, dans les mots Efpagnols , font nos deux // mouillées , ou le gli des Italiens. Ainfi ils difent, alla , ^//« , comme les Italiens ^//*, & nous fille : & alors ces deux // font toujours en mefme fyllabe , tant en Efpagnol qu'en François.
 Mais les Efpagnols ont cela de particulier , qu'ils commencent mefme des mots par ces deux II mouillées ; ce que nous ne faifons pas : lUmtrfUz fnsn : crier, llegar y approcher.
@@ -8005,7 +8570,8 @@ L'N , eft de deux fortes 3 l'vne fimple , & l'autre ton tilde > 5 auec vn titre.
 
 1/n fimple ft prononce comme la noftre.
 
-L'n auec vn titre , fait le fon particulier que nous marquons par noftre^» , comme Sehor , Seigneur* Mais ils prononcent le£», comme en Latin,<%- no % cnfèparant le/del'»; & non comme les Italiens qui difènt di-gno ; comme nous difons A-gnez.1 ce qu'ils font meûne pafler dans le Latin ; mais fins raifon.
+L'n auec vn titre , fait le fon particulier que nous marquons par noftre^» , comme Sehor , Seigneur*
+Mais ils prononcent le£», comme en Latin,<%- no % cnfèparant le/del'»; & non comme les Italiens qui difènt di-gno ; comme nous difons A-gnez.1 ce qu'ils font meûne pafler dans le Latin ; mais fins raifon.
 
 AVERTISSEMENT.
 
@@ -8023,7 +8589,8 @@ Lés Portugais afin de rendre cetre prononciation plus fer-* mt , y adjouflent v
 
 P.
 
-Le P , fe prononce toufiours de mefine qu'en François.
+Le P , fe prononce toufiours de mefine qu'en
+François.
 
 LeQ^fe prononce aufli comme en François,ayant toufiours vn u liquide après luy , c'eft à dire, qui ne fe prononce pas } que , quintal :& ce n'eft quand il y a vn a après. Car alors il fe prononce comme en Latin , faifant la première (yllabe en quarenta , quarefma , de mefme que dans quadragefima. Ce qui reuient à l'analogie du^ , dont nous
 
@@ -8037,11 +8604,13 @@ Il faut néanmoins excepter de cette règle qunfi , & qualidad % — qui font to
 
 R.
 
-I/R feule au commencement des mots fe pro* nonce fort , & prefque comme s'il y en auoit deux, Rpm*> razon, comme Rroma y rra^on.
+I/R feule au commencement des mots fe pro* nonce fort , & prefque comme s'il y en auoit deux,
+Rpm*> razon, comme Rroma y rra^on.
 
 AVERTISSEMENT.
 
-Cela vient de l'afptration naturelle a cette lettre , quetn Grecs ont mefme tousjours marquée de l'efprit rude en cci rencontres. Et de là vicm au ifi qu'au milieu des mots, eftant entre deux voyelles , clic Ce redouble , ammar , appuyer <> fer.
+Cela vient de l'afptration naturelle a cette lettre , quetn
+Grecs ont mefme tousjours marquée de l'efprit rude en cci rencontres. Et de là vicm au ifi qu'au milieu des mots, eftant entre deux voyelles , clic Ce redouble , ammar , appuyer <> fer.
 
 A iiij
 
@@ -8079,11 +8648,13 @@ eft encore détaché de la voyelle fumante ■ comme exsmen > examen , examiner 
 
 AVERTISSEMENT. i
 
-ta prononciation tfpirée de Yx , eft fcmblable à celle de l'/ conforme deuanc a, o, u t &c à celle du g , deuant Pi & Ve, dont nous auons parié cy-deflus. La raifon eft que cette lettre ayant efté prife du x des Grecs , qui n'eft proprement que * le c afpiré i &C le c ayant par fa nature très-grande affinité auec le£,ilaefté prefquc neceflairc de donner cette mefme prononciation au g deuant P* & P j , veu qu'autrement il s'y amolliroit , comme en noftre langue, D'oil il cft encore arriué que 1'} confonne ayant partout le mefme Ton qu'a le £ deuant Vt ècVi, iis'eftauflï attribué cette prononciation. £t delà'éft Tenu qu'il eft prefque indifferend d'écrire Hxe ras , ou figeras, < ou Hjera s , des cifeaux ; Et femblablcs. Quoy que comme j'ay dit cy-deiïus le g (oit mieux deuant Ve àc Vi , & le jota deuanc les trois autres voyelles , a , o , «.
+ta prononciation tfpirée de Yx , eft fcmblable à celle de l'/ conforme deuanc a, o, u t &c à celle du g , deuant Pi & Ve, dont nous auons parié cy-deflus. La raifon eft que cette lettre ayant efté prife du x des Grecs , qui n'eft proprement que * le c afpiré i &C le c ayant par fa nature très-grande affinité auec le£,ilaefté prefquc neceflairc de donner cette mefme prononciation au g deuant P* & P j , veu qu'autrement il s'y amolliroit , comme en noftre langue, D'oil il cft encore arriué que 1'} confonne ayant partout le mefme Ton qu'a le £ deuant Vt ècVi, iis'eftauflï attribué cette prononciation. £t delà'éft
+Tenu qu'il eft prefque indifferend d'écrire Hxe ras , ou figeras, < ou Hjera s , des cifeaux ; Et femblablcs. Quoy que comme j'ay dit cy-deiïus le g (oit mieux deuant Ve àc Vi , & le jota deuanc les trois autres voyelles , a , o , «.
 
 z.
 
-LeZ, que les Efpagnols nomment*/, Ce prononce prefque comme vne S grade , finon qu'ils luy donnent quelque chofe duï,ou du f,commc les ^ Grecs v alteza , prefque comme altetzA , hauteffe.
+LeZ, que les Efpagnols nomment*/, Ce prononce prefque comme vne S grade , finon qu'ils luy donnent quelque chofe duï,ou du f,commc les ^
+Grecs v alteza , prefque comme altetzA , hauteffe.
 
 AVERTISSEMENT.
 
@@ -8098,7 +8669,8 @@ Digitized by Google
 
 x© Novv. Méthode Espagnole,
 
-jrc de la prononciation , j'en drefleray icy vne petite Table en abbregé.
+jrc de la prononciation , j'en drefleray icy vne petite
+Table en abbregé.
 
 Les voyelles (e prononcent comme en François, hors Vu , qui fè prononce comme s'il y auoit oh.
 
@@ -8134,7 +8706,8 @@ j. Les mots ou l'on veut mettre quelque diflinftion 5 comme lappa , forte d'herb
 4. Les mots pris des noms verbaux latins en 8iû f
 changent ordinairement le <5? du latin en deux ce, comme e le Stio , elecci* , élection , &c. Voyez le chapitre j.
 
-CHAPITRE IL Des Accens*
+CHAPITRE IL
+Des Accens*
 
 Encore qu'il fbit (buuent plus court & plus auantageux pour apprendre les accens des langues viuantes,de s'en rapporter à l'vfage 5 j'en donneray néanmoins icy quelques règles des plus communes pour l'Efpagnole , qui ne feruiront pas peu pour fe former vne idée générale de k manière dont on la doit prononcer.
 
@@ -8213,12 +8786,15 @@ Digitized by Google
 
 14 Novv. Méthode Espagnole,
 
-dntesy dcuant ; agitas y à quatre pattes . emoncef^ alors. Comme encore ces noms des Iours : Lunes % Martes , luiues , & Viérnes , Lundy , Mardy , &c.
+dntesy dcuant ; agitas y à quatre pattes . emoncef^
+alors. Comme encore ces noms des Iours : Lunes %
+Martes , luiues , & Viérnes , Lundy , Mardy , &c.
 Mtércoles, Mercredy, Ta fur l'antépénultième.
 
 Ceux-cy l'ont iur la dernière $ amis , de l'anisdejpués , depuis 5 jamas , jamais. Comme encore cous les noms de pays j Bolomis , Boulonnois • C#- fotfr y de Cologne ,&c Enquoy il faut coniulter i'vfage.
 
-Les mots qui fîniflènt par voyelle , ont le plus (inraent l'accent fur la pénultième : comme,
+Les mots qui fîniflènt par voyelle , ont le plus
+(inraent l'accent fur la pénultième : comme,
 
 i. Ceux qui ont cette pénultième longue par nature ou par pofition.
 
@@ -8244,7 +8820,8 @@ pagnols , qui d'ordinairemarquent quelque office, profeffion , qualité, lieu 5 
 
 Les autres noms en ** pris du Latin , ont ordinairement l'accent iiir l'antépénultième ; comme, ftufénaa, abfence $ miféria, miferej rdbia, ragej ejciria^ V écume du metail : En quoy ils rentrent dans la règle z.
 
-Mais on doit joindre à ceuz-cy , academia , académie} blasfimi*, blafpheme : parce que quoy qu'ils (oient originairement Grecs , ils font deuenus tous Latins , & que les Efp agn ois imitent toû 3 Jours les Latins.
+Mais on doit joindre à ceuz-cy , academia , académie} blasfimi*, blafpheme : parce que quoy qu'ils (oient originairement Grecs , ils font deuenus tous Latins , & que les Efp agn ois imitent toû 3
+Jours les Latins.
 
 10.
 
@@ -8317,7 +8894,8 @@ S. Le 1. futur a l'accent fur la finale , & la retient par tout fur la fyllabe q
 Le i~ futur au contraire l'a fur la pénultième > & la retient de mefme par tout yamdre , j'auray aimé r ares, dre % amdremos&ç.
 
 9. L'Impératif fuit l'accent du 1. & 2. prêtent
-d'où fes perfonnes font prifes. Mais fa t. plur. fc terminant en d , amdd y aimez , a l'accent fiu 1» Snalc fuiuant la régie /
+d'où fes perfonnes font prifes. Mais fa t. plur. fc terminant en d , amdd y aimez , a l'accent fiu 1»
+Snalc fuiuant la régie /
 
 Digitized by Google
 
@@ -8325,9 +8903,11 @@ iS Novv. Méthode Espagnole,
 
 CHAPITRE III.
 
-Obferuations générales fur le changement des lettres dans les mots pris du Latin, Ce qui a beaucoup de rapport auec noftre langue.
+Obferuations générales fur le changement des lettres dans les mots pris du Latin,
+Ce qui a beaucoup de rapport auec noftre langue.
 
-Ce Chapitre peat-efire p a fié par ceux qui commencent : mais il doit eflre leu anec Join par ceux qni font vn feu nuancez^, & qui ont quelque connoijfance du Latin*
+Ce Chapitre peat-efire p a fié par ceux qui commencent : mais il doit eflre leu anec
+Join par ceux qni font vn feu nuancez^, & qui ont quelque connoijfance du Latin*
 
 *
 
@@ -8347,7 +8927,8 @@ L'E fe rejette dans tous les mots Latins finis ea le ou re $ quaU , quai y quel 
 
 L'E , s'infère fouuent ; far tout dans les mots qui changent Yo tnh^bano 9 buena % bon. Voyez * cyaprès .
 
-Il s'adjoate deuant tous les mots qui commencent par* jointe à vne autre confonne ; comme* fctmno, efctnt, vn banc >Jt(tre, efiar , çttre^'ar-I citer.
+Il s'adjoate deuant tous les mots qui commencent par* jointe à vne autre confonne ; comme* fctmno, efctnt, vn banc >Jt(tre, efiar , çttre^'ar-
+I citer.
 
 Digitized by Googl
 
@@ -8367,7 +8948,8 @@ a
 
 L'O feperd quelquefois , laborare , Ubrar. trauailler.
 
-Il fe met pour IV Latitij Epifcopo, ob'tfpo , Euefquej Vtper*,vihora , vue viperej
+Il fe met pour IV Latitij Epifcopo, ob'tfpo , Euefquej
+Vtper*,vihora , vue viperej
 
 Pour Va» j aurum, oro , or v faunes r toro toreau 5 thefaurus , tbeforo , trefor.
 
@@ -8425,7 +9007,8 @@ Quelquefois il feptrd$& afin que la fyllabe ne
 
 Dans les mots où il a le fon d'vn z , il fe changé quelquefois en * * décembre , décembre ,,decembrc$,. decem \ diez, , dix , dicere , dexJr , dire,
 
-D. \ LeD,fe perd fouuent -audire , oyt , pour nous aoons fait de mcfmc euir pour oudir. Cadere y . caèr y choir ividere , veer > voir ; )W*ks , fieles , fidèles; judicium ^juizio, jugement 5 crudele y cruel^ pour oW*/, cruel. •
+D. \
+LeD,fe perd fouuent -audire , oyt , pour nous aoons fait de mcfmc euir pour oudir. Cadere y . caèr y choir ividere , veer > voir ; )W*ks , fieles , fidèles; judicium ^juizio, jugement 5 crudele y cruel^ pour oW*/, cruel. •
 
 L'F , fe change fouuent en h , & alors cette h , fe prononce , parce qu'elle eft confonne , comme nous l'auons remarqué au chapitre i.ferrum , hierro y fer ; ficus , higo , figue y fumus y humo , famée^ faba y haua, feuc 5 faslidiû, baftio , degouft 5 taxer, àefacere , faire ; , de deftin 3 jtafer». de /<*/pr , mauuaife odeur. Et. femblables.
 
@@ -8458,7 +9041,8 @@ AVERTIS SEMENT.
 
 s,
 
-Cela vient peut-dire de ce que d'abord ils'eft changé en y confonne , gemma, jema : puis Vi confonne en y , qui vaut Vi voyelle ; yema . Ou bien ca efté encore pour changer vnc prononciation forte en vne douce, comme il arriue fouuent.
+Cela vient peut-dire de ce que d'abord ils'eft changé en y confonne , gemma, jema : puis Vi confonne en y , qui vaut
+Vi voyelle ; yema . Ou bien ca efté encore pour changer vnc prononciation forte en vne douce, comme il arriue fouuent.
 Voyez cy-deflus 1/, &lcc #
 
 H. l
@@ -8470,7 +9054,8 @@ AVERTISSEMENT.
 
 »
 
-Cependant à proprement parler c*eft vn abus. Car comme Miranda remarque fort bien , il elt bon de conferuer toujours l'etymologie des mots. Outre que cela peut fouuent faire confufîon. Néanmoins dans les langues, il faut touliours céder à Tvfage.
+Cependant à proprement parler c*eft vn abus. Car comme
+Miranda remarque fort bien , il elt bon de conferuer toujours l'etymologie des mots. Outre que cela peut fouuent faire confufîon. Néanmoins dans les langues, il faut touliours céder à Tvfage.
 
 I. confonne.
 L'I confonne quelquefois feperd; comme, pefor, peor , pire : & quelquefois il fe change en voyelle i comme , major , major, plus grand.
@@ -8488,7 +9073,8 @@ miraclo , pour mirscuh ; miracle , prodige i pelipQ % de f 0rô/# , pour pericul
 
 L , fè perd fouuent deuant 1 5 puis le t fe change en cfc ; , de multus , beaucoup, dont nous verrons la raifbn cy-aprcs parlant du T,
 
-Deux U , le changent en / conforine 5 ajo , Z**m ,del'ail : ce quin'eft que mettre vne prononciation forte pour vne plus douce. Et quelquefois auffilïfimple jointe à Xi voyelle icomme , mejor t de mtlior , meilleur.
+Deux U , le changent en / conforine 5 ajo ,
+Z**m ,del'ail : ce quin'eft que mettre vne prononciation forte pour vne plus douce. Et quelquefois auffilïfimple jointe à Xi voyelle icomme , mejor t de mtlior , meilleur.
 
 AVERTISSEMENT.
 
@@ -8559,7 +9145,8 @@ Où il y a encore le changement de r en à la pénultième , dont nous parlerons
 
 T.
 
-T , fe change prefque toufiours en d , pour adoucir. Carlerf, n'ef tqu'vne diminution du t y comme le g du c , félon Quintilien mefîne. Ainfi de deitate, deité , ils font deidad j de pâtre , padre t pere ^ d*amate , , aimez ; d'amabatis , amabsdes , vous aimiez $ d'amajfetis ? amajfedes , vous aimaffiez 5 d'amato , amado, aimé ; d'Imperator, Emperadcr Empereur. Mais deuant r,le t demeure:
+T , fe change prefque toufiours en d , pour adoucir. Carlerf, n'ef tqu'vne diminution du t y comme le g du c , félon Quintilien mefîne. Ainfi de deitate, deité , ils font deidad j de pâtre , padre t pere ^ d*amate , , aimez ; d'amabatis , amabsdes , vous aimiez $ d'amajfetis ? amajfedes , vous aimaffiez 5 d'amato , amado, aimé ; d'Imperator,
+Emperadcr Empereur. Mais deuant r,le t demeure:
 Impératrice , Emperatriz , Impératrice ; nutrice^ >*/*f r*x,nourrice , àcaufe que la rudeffe du * s'accorde mieux auec celle de IV. -
 
 Le * , fe change en c , dans les mots où nous luy donnons la prononciation de cette lettre 5 comme. difpofithy difpoficion , di/pofitioiij verificatio , ve* rificacion 9 vérification.
@@ -8584,12 +9171,14 @@ Il en faut excepter quelques noms verbaux , qui retiennent le S du latin, comme 
 
 X.
 
-L'X, (échange en fi ttxttu , tefto, texte : ce qui It'eft qu'vn adoucilTement dans la parole.
+L'X, (échange en fi ttxttu , tefto, texte : ce qui
+It'eft qu'vn adoucilTement dans la parole.
 
 Z .
 
 - Le a * ou le / auec fa cédille , ou bien e fimple
-deuant Ve & Yi s'écriuent fouuent l'vn pour l'autrei XistsMa; kiaan* , ou ci fana , zizanie - } zilindr*, ovl cdtndro, cylindre.
+deuant Ve & Yi s'écriuent fouuent l'vn pour l'autrei
+XistsMa; kiaan* , ou ci fana , zizanie - } zilindr*, ovl cdtndro, cylindre.
 
 •
 
@@ -8615,7 +9204,10 @@ Ceux qui ont vn e à la pénultième, mettenr vn i deuânt e : Certo, cierto , c
 
 L'Ablatif en me Se mine fe change en hre\ fame, hambre, faim j nomine , nombre, nom $ hominr, hombre, homme ; lumine % lumbre, lumière, 1
 
-• Ceux en dine fuiuant la mefme analogie font timbre ; comme certitudine, cert$dumbre,cetthudç-'conjuetudine, coftumbre , couftume 5 multitudtne, "mnehedambre 9 multitude j quoy. qu'on dife auifi
+• Ceux en dine fuiuant la mefme analogie font
+timbre ; comme certitudine, cert$dumbre,cetthudç-
+'conjuetudine, coftumbre , couftume 5 multitudtne,
+"mnehedambre 9 multitude j quoy. qu'on dife auifi
 
 iS Novv. Méthode Espagnole*
 
@@ -8625,14 +9217,18 @@ L'ablatif en b i n fe change en ble ; xmabili, pmahle , aimable. En quoy la lang
 
 Les ablatifs en le 9 li, ne, ni, one , are r rejettent W & l'# final ; fale,fal 9 à\x fel ; mele % miel t àn miel $ feUe % fiel , vne peau ,fragili >fragil, fragile } quali , quai, quel j examine ^examen, examen , commun*, comun, commun $ rtiigione , religion , religion j jfor*, Jfor, £eur,&c.
 
-Les ablatifs en venant des noms en x , rejet - jtent IV final , & changent c en z .* parce que le r auroit le mefme fon dans le mot entier. Ainfî de face» ils font P*Z» p^tixj de voce y voz, ou boz , voix : fi J'orj n'aime mieux les prendre des nominatifs latins, fax y vox, changeant* en z. De mefme de faix , vient hoz > faux. Où l'on voit o pour parce que al te change fouuent en au; comme on peut xemarquer meftpe icy dans le mot françois ; faix, faux :$c au en tf,comme nous auons dit cy -deiïus.
+Les ablatifs en venant des noms en x , rejet - jtent IV final , & changent c en z .* parce que le r auroit le mefme fon dans le mot entier. Ainfî de face» ils font P*Z» p^tixj de voce y voz, ou boz , voix : fi
+J'orj n'aime mieux les prendre des nominatifs latins, fax y vox, changeant* en z. De mefme de faix , vient hoz > faux. Où l'on voit o pour parce que al te change fouuent en au; comme on peut xemarquer meftpe icy dans le mot françois ; faix, faux :$c au en tf,comme nous auons dit cy -deiïus.
 Par la mefme analogie de calx vient çoz, vn épefon. Etfemblables.
 
-Les noms Latins en enfis , Se les Italiens enefe,fe fpïït icy en es y comme Mediolanenfis, Milanefe y Mifanes, Milanojs : Colonien fis, Colonie fi , Colonies , dç Çologne.
+Les noms Latins en enfis , Se les Italiens enefe,fe fpïït icy en es y comme Mediolanenfis, Milanefe y Mifanes, Milanojs : Colonien fis, Colonie fi , Colonies , dç
+Çologne.
 
-Les noms d'offices ou de meftiers, que les Latins terminent en arius , ou les Italiens en aro ou aso 9 Çciaro, 8c que nous faifons en ier f fe terminent icy ien m% comme CanceBarius, CanceJliero , Chancelier , Çanc$tlero ; fornarius ,fornaio .fournier , boulanger , hornero. Et de mefme, cçmfturier ,cofturero; coutellier, cuchiUero, &e, .
+Les noms d'offices ou de meftiers, que les Latins terminent en arius , ou les Italiens en aro ou aso 9
+Çciaro, 8c que nous faifons en ier f fe terminent icy ien m% comme CanceBarius, CanceJliero , Chancelier , Çanc$tlero ; fornarius ,fornaio .fournier , boulanger , hornero. Et de mefme, cçmfturier ,cofturero; coutellier, cuchiUero, &e, .
 
-, Lçs Denominatifs formez d'autres noms , foit Latins, foit Efpagnols , fe font en ofo , .comme nous les fajfohs en eux : ou en ero , comme nous en ter : on en ifb , h laquée terr$inatfQi]i nous n'ex> auous
+, Lçs Denominatifs formez d'autres noms , foit
+Latins, foit Efpagnols , fe font en ofo , .comme nous les fajfohs en eux : ou en ero , comme nous en ter : on en ifb , h laquée terr$inatfQi]i nous n'ex> auous
 
 Digitized by Google
 
@@ -8668,13 +9264,16 @@ Des Noms.
 
 ■
 
-jf E s Efpagnols ne déclinent point par change-JL/ ment de terminaifbns , non plus que les Italiens ny les François : mais ils ont deux particules pour marquer les cas , comme nous 5 fçauoir de pour le Génitif &, Ablatif, Se a pour le Datif.
+jf E s Efpagnols ne déclinent point par change-
+JL/ ment de terminaifbns , non plus que les Italiens ny les François : mais ils ont deux particules pour marquer les cas , comme nous 5 fçauoir de pour le Génitif &, Ablatif, Se a pour le Datif.
 
-La marque du plurier eft s y auffi-bien qu'en, François. Ainfi ils ne font que l'adjouftcr après, les voyelles « $ alma\ ame ; aimas , amesj.
+La marque du plurier eft s y auffi-bien qu'en,
+François. Ainfi ils ne font que l'adjouftcr après, les voyelles « $ alma\ ame ; aimas , amesj.
 
 cjfritu y efprit ; efpritus , efprits.
 
-Mais après Yy & les confonnes , ils adjouftent/^ R<y , Roy , Reyes y Roys y virgen , vierge ,. verg$nes % vierges. Et ceux qui finiffent en x le changent quelquefois en/ > comme , carcax, carcois , carca~ ges y relox , horloge , reloges > 3 ce qui tient plus dft l'analogie latine.
+Mais après Yy & les confonnes , ils adjouftent/^
+R<y , Roy , Reyes y Roys y virgen , vierge ,. verg$nes % vierges. Et ceux qui finiffent en x le changent quelquefois en/ > comme , carcax, carcois , carca~ ges y relox , horloge , reloges > 3 ce qui tient plus dft l'analogie latine.
 
 . IL DES ARTICLES.
 
@@ -8703,7 +9302,8 @@ Al Ojp, à tmk Alos Ojos,auxyeuXr
 
 t ; m AVERTISSEMENT.
 
-tes articles Efpagnols, Italiens , & François , font pris <fa ■pronom Latin, ftff > iUa, iUud. Voyez Nouuclie Méthode Italienne.
+tes articles Efpagnols, Italiens , & François , font pris <fa ■pronom Latin, ftff > iUa, iUud. Voyez Nouuclie Méthode
+Italienne.
 
 DES GENRE Si
 
@@ -8740,7 +9340,8 @@ V > mafeulin 5 el efpirhu , Y efprit. ' %
 
 Noms finis en confonnes.
 
-D .ordinairement eft féminin j verdad > la Terité 5 , motte , gazon $ , vigne y lid>diCpute 5 vîrtnd, vertu 5 **W > bière j > luth , &c.
+D .ordinairement eft féminin j verdad > la
+Terité 5 , motte , gazon $ , vigne y lid>diCpute 5 vîrtnd, vertu 5 **W > bière j > luth , &c.
 
 Excepte ardid , ftratagéme. Mais c'eft parce qu'il lignifie proprement vn homme nn & adroit.
 
@@ -8805,7 +9406,8 @@ Digitized by Google
 
 f4 Navv. ïMethodi Espagnole,
 
-Il y en a quelques -yiis irreguliers : comme, Bueno , bon ytnejor.y meilleur , kbont/fimo , .ticsbon , au lieu duquel Gueuare vfe de rehneno.
+Il y en a quelques -yiis irreguliers : comme,
+Bueno , bon ytnejor.y meilleur , kbont/fimo , .ticsbon , au lieu duquel Gueuare vfe de rehneno.
 
 MdUy méchant 5 peor , pire 9 peflimo > tres-ipé-«chant.
 
@@ -8855,7 +9457,8 @@ ejo.
 
 Cucbillejo , petit coufleau $ rapactjo , petit goujat.
 
-Hidalgo , gentil-homme; hidalgott, gentillatre, AVERTISSEMENT.
+Hidalgo , gentil-homme; hidalgott, gentillatre,
+AVERTISSEMENT.
 
 Vn mefme nom peut former des diminutifs de diuerfes terminaifons i comme , afno , afne s a/*///© , & afnico petit afne; /oco , fou i lofuillo ôc /o^«i/o , petit fou ; rapa^ t goujat , valet ; rapa^uelo & rapacejo % petit valet , &c.
 
@@ -8867,7 +9470,8 @@ Digitized by Google
 
 quelque comparaîfon, ou quelque forte d'augmentation dans leur diminution i comme , grande^tllo , grandelet , vn peu grand i grojje^uelo, vn peu gros, groiTec.
 
-Il y a des diminutifs qui forment encore d'eux mefmes d*autres diminutifs ; comme , chiquiro , chiquitico , trespetit ; fequcnuelo , pequetiito, fort petit. A infi les Latins ont diti, humunào , bomuncuius , & encore homtdus , & homullMf 9 Lucret. pour homuUdus. %
+Il y a des diminutifs qui forment encore d'eux mefmes d*autres diminutifs ; comme , chiquiro , chiquitico , trespetit ; fequcnuelo , pequetiito, fort petit. A infi les Latins ont diti, humunào , bomuncuius , & encore homtdus , & homullMf 9
+Lucret. pour homuUdus. %
 
 VU- DES AUGMENTATIFS-
 
@@ -8887,11 +9491,13 @@ acho.
 
 on* -
 
-jtleton , grande aifle Jorû\on , grofTe bague, &c Ceux qui font habiles dans la langue, en peuvent me(meforgeràplaifir,en fuiuant l'analogie des autres qui font en vfage,
+jtleton , grande aifle Jorû\on , grofTe bague, &c
+Ceux qui font habiles dans la langue, en peuvent me(meforgeràplaifir,en fuiuant l'analogie des autres qui font en vfage,
 
 Digitized by Google
 
-/. Pan. Des Noms de Nombres. 37 VI II. DES NOMS DE NOMBRE.
+/. Pan. Des Noms de Nombres. 37
+VI II. DES NOMS DE NOMBRE.
 
 Les noms de nombre (ont indéclinables jufques à cent , hors *vno , vn : fem. vna , vne , plur. vnes 9 *unas. Dos , deux : très y 3 : quatro , 4: cinco , f. feys , 6: > 7 : 1 8: ^tieue > 9« , 10: vnze y n: 11: trtzû^iy. catorze, 14:
 
@@ -8924,7 +9530,8 @@ Se y ou fi >{oj y luy. Il n'a point de nomina-, & eft de tout nombre , comme en 
 
 //- Des dérivatifs ou fojfejftfs.
 
-Les pofleflifs deriuez des pronoms précèdent, ou des ablatifs latins , font 5 Mio , tuyo , fiyo , nue fit 0 , vue fi ro jneus , tuus , fuus , nofter , vefter tnien , tien , fien , nofire , voftre.
+Les pofleflifs deriuez des pronoms précèdent, ou des ablatifs latins , font 5
+Mio , tuyo , fiyo , nue fit 0 , vue fi ro jneus , tuus , fuus , nofter , vefter tnien , tien , fien , nofire , voftre.
 
 Leurs féminins font r 10** , * , fuy* , nueftra , vueftrs.
 
@@ -8947,7 +9554,8 @@ Fe m. effa. P/«r # eiTas } if fa , celle-là.
 El , o« ello, P/«r. ellos ; ille y celuy-là.
 
 Fem. Ëllà. P/«r. ellas , Hla , celle-là.
-Efte , etfe y $cel y (émettent deuantles (ùbftantifs } comme , efte libro , ce liure. Efto 9 eJfo y Sc ello fc nomment abfolus , parce qu'on les met feuls & Tans fubftantifs au fingulier : mais au plurier, ils rentrent dans la lignification de efte, ejfo e /, qui ne forment point ce nombre d'eux-mcfmes.
+Efte , etfe y $cel y (émettent deuantles (ùbftantifs } comme , efte libro , ce liure. Efto 9 eJfo y Sc ello fc nomment abfolus , parce qu'on les met feuls &
+Tans fubftantifs au fingulier : mais au plurier, ils rentrent dans la lignification de efte, ejfo e /, qui ne forment point ce nombre d'eux-mcfmes.
 - Les particules des cas font ordinairement con-
 traction auec ces pronoms i comme , itfte\
 
@@ -8988,7 +9596,8 @@ noftregr»* François.
 
 Leurs compofez font : premièrement de FarticleJ 3uec quai*
 
-t Elqetal y los quales , laquai, UfquaUs yloqual. i. àt'qne & de tal , quêtai^ pour quai. : • j; de quai , ou quien , aucc quiera , V. Synt. „ Lo ,lo$ , mafe 9 la , , fem. & le , /« , des deu* genres , font aufli relatifs : mais feulement après le verbe , où ils tiennent lieu de datif ou d'acculàtif. V. Sym. * On y peut joindre
+t Elqetal y los quales , laquai, UfquaUs yloqual. i. àt'qne & de tal , quêtai^ pour quai. : • j; de quai , ou quien , aucc quiera , V. Synt. „ Lo ,lo$ , mafe 9 la , , fem. & le , /« , des deu* genres , font aufli relatifs : mais feulement après le verbe , où ils tiennent lieu de datif ou d'acculàtif. V. Sym. *
+On y peut joindre
 
 Cuyo, a Plur. Cuyos , as , à qui , duquel.
 Mifino , a , P(ur. niifmos , as , iffi, a , raeûaei
@@ -9002,7 +9611,9 @@ Digitized by Google
 
 //. Des dérivatifs oh pojfejfifs.
 
-Les poffcffifs deriuez des pronoms prcceden** ^u des ablatifs latins , font j Mio j tuyo , fuyo , nuefiro , vue fi ro meus , tuus , fuus , nofter , vefter M» , tien , fien , nofire , vofir*.
+Les poffcffifs deriuez des pronoms prcceden** ^u des ablatifs latins , font j
+Mio j tuyo , fuyo , nuefiro , vue fi ro meus , tuus , fuus , nofter , vefter
+M» , tien , fien , nofire , vofir*.
 
 Leurs féminins font y m* , tuya , fuy a , , vueftrs.
 
@@ -9027,7 +9638,8 @@ Tem. effa. Plur. eflas j *>j& , celle-là. —
 Ek <w ello , Plur. ellos ille , celuy -là.
 * Tem. Ëllâ. P/«r. eilas } #//a, celle-là. ~ .
 
-Ejfa, ejfe^&cely (émettent deuantles lûbftantifs 5 comme , efto libro , ce liure. Eficefii^Sc ello fc nomment abfolus , parce qu'on les met feuk & Tans fubftantifs au fingulier : mais au plurier , ils rentrent dans la lignification de efie ^efie^ôc el y qui ne forment point ce nombre d'eux-mcfmes. \ Les particules des cas font ordinairement contraction auec ces pronoms i comme , défie)
+Ejfa, ejfe^&cely (émettent deuantles lûbftantifs 5 comme , efto libro , ce liure. Eficefii^Sc ello fc nomment abfolus , parce qu'on les met feuk &
+Tans fubftantifs au fingulier : mais au plurier , ils rentrent dans la lignification de efie ^efie^ôc el y qui ne forment point ce nombre d'eux-mcfmes. \ Les particules des cas font ordinairement contraction auec ces pronoms i comme , défie)
 
 , 1. Part. Des Pronoms."!
 
@@ -9070,10 +9682,12 @@ Les comppf e de ceiuy-cy Tonr,. \
 
 Novv. Méthode Espagnole;
 
-Yo miûno, rh$y-mefme , demi mifmo, de mcy^ rnefme. Flur. nosotros rnifmos , nous-mefmes.
+Yo miûno, rh$y-mefme , demi mifmo, de mcy^
+rnefme. Flur. nosotros rnifmos , nous-mefmes.
 Tu mifino,^- me/me ,dc ti miûno,* toy-mefme.
 Flur. vos-otros mifmos y vous-mefmes.
-El mifmo, lHj-me}me<> del mifmo, deluy-mefme. tlnr, ellos mifmos : eux-mefmes.
+El mifmo, lHj-me}me<> del mifmo, deluy-mefme.
+tlnr, ellos mifmos : eux-mefmes.
 
 AVERTISSEMENT.
 
@@ -9091,7 +9705,8 @@ Outre ces pronoms il s'en trouue encore dans les Grammairiens qu'on peut pluftof
 
 autres noms. 1
 
-Mais nadie Se cad*-vno r n*ont point de pluner, LWn femblc venir du Grec , {nSiit mllus , & l'autre de jc*8 vn * vn -
+Mais nadie Se cad*-vno r n*ont point de pluner,
+LWn femblc venir du Grec , {nSiit mllus , & l'autre de jc*8 vn * vn -
 
 AVERTISSEMENT.
 
@@ -9111,12 +9726,15 @@ A% 1. & î. Ce nom fait quelquefois om au darit ou ablaûi", pris d'aheri , qui 
 
 Entrambor n'a point de unguiicr ; au féminin il a cmramh as > entrumbas-aquas , entre deux eaux.
 
-CHAPITRE VL Des Verbes*
+CHAPITRE VL
+Des Verbes*
 
-LE s verbes gfcuuent effre iqr diuifez en actife ôcpaflïfs , comme en Latin. V* Mais le paffif fie fe fait que dofarticipe joint auec yn verbe auxiliaire , comme en italien & er>
+LE s verbes gfcuuent effre iqr diuifez en actife ôcpaflïfs , comme en Latin. V*
+Mais le paffif fie fe fait que dofarticipe joint auec yn verbe auxiliaire , comme en italien & er>
 * français y fer am*di\ eftreaimé.'
 
-Ces verbes auxiliaires, foru- ainfi appeliez parce unis feruenr à former noh feulement tout lepaff: mais auffi diuers temps de l'actit Les Efpagnols en ont deux ordinaires , b*u$r y auoirpour l'aftif ,&/*r, eftre pour le paffif. Et Us le feruent encore quelquefois de unerçouz Taftif
+Ces verbes auxiliaires, foru- ainfi appeliez parce unis feruenr à former noh feulement tout lepaff: mais auffi diuers temps de l'actit
+Les Efpagnols en ont deux ordinaires , b*u$r y auoirpour l'aftif ,&/*r, eftre pour le paffif. Et Us le feruent encore quelquefois de unerçouz Taftif
 - & de */?*r pour le paffif.
 
 Les Efpagnols ont neuf temps fimples , fins parler de ceux qui fe font par circonlocution , fçauoir deux prefens r deux futurs , quatre imparfaits % & vn parfait ou paflTé.
@@ -9130,7 +9748,8 @@ Digitized by Google
 
 liens,& à noftre je fuffe , qui marque ou le prelènt t . ou Ti tnparfait , ou vn temps indéterminé.
 
-Les verbes ont encore vu Impératif, 1 Vn Infinitif, qui doit éftre confîderê dans les langues vulgaires,commele Thème du verbe.
+Les verbes ont encore vu Impératif,
+1 Vn Infinitif, qui doit éftre confîderê dans les langues vulgaires,commele Thème du verbe.
 
 Vn Gérondif &vn Participe, comme on peut *oiricy , commençant par les verbes auxiliaires.
 
@@ -9224,9 +9843,11 @@ P L VME*$
 
 * I. EM
 
-%2 i. er-a ^ S t. Seri-a >-as a^
+%2 i. er-a ^
+S t. Seri-a >-as a^
 |£ $. Fuér-a 3
-*5 4. Fuéff-c -es -e prtt. Fu-i .ffti *e Jmpsratif Sci&Ct
+*5 4. Fuéff-c -es -e prtt. Fu-i .ffti *e
+Jmpsratif Sci&Ct
 
 XTofêtros
 
@@ -9252,7 +9873,8 @@ cdçs
 
 ades
 
-édes Mes fed
+édes
+Mes fed
 
 fon -au
 
@@ -9283,7 +9905,8 @@ Le z. prefent fait du premier , changeant o en
 
 pour là première conjugailon$. comme y amo y sme y que j'aime :&a pour les deux autres, tema 9 . hg* y Jèvta, que je craigne que je life, que je fente. Ce qui fuit l'analogie Latine^ amem y legam t fentiam.
 
-Ici. Yuw fe formede l'Infinitif,, çaadjouftant • ▼n è marqué d'vn accent graue, après r- f amar 9 . *m#Mi , j'aimeray • temer > îemert y ktr y ieen >fentir >% Itteire*
+Ici. Yuw fe formede l'Infinitif,, çaadjouftant • ▼n è marqué d'vn accent graue, après r- f amar 9 . *m#Mi , j'aimeray • temer > îemert y ktr y ieen >fentir >%
+Itteire*
 
 Digitized by Google
 
@@ -9293,7 +9916,8 @@ J\ Part. Formatioîc des Temps. 4$
 
 Leu ImparÎTaitic-formeaufltderinfinitif • changeant r en va pour la première conjug. amar % amaua, j'aimois *ce qui reuient au Latin , ama* bam : & er ou ir en ia ou y a pour les deux autres eonjugaifbns > te mer , terni* » leer , leya , fentir*. fentia.
 
-Le Imparfait feforme du p Futur, changeant r en te : amare y j'aimeray 5 amaria> j'aimeroisj remcr ia , fentiria , &c. Ainfi ce futur & cet imparfait fuiuem toufiours mefme analogie , tant ea François , qu'en Italien & en Efpagnol.
+Le Imparfait feforme du p Futur, changeant r en te : amare y j'aimeray 5 amaria> j'aimeroisj remcr ia , fentiria , &c. Ainfi ce futur & cet imparfait fuiuem toufiours mefme analogie , tant ea
+François , qu'en Italien & en Efpagnol.
 
 Le 3« Imparfaitfe prend du 1. Futur , changeant* e en* $ comme*, amare , amar a y tetniére > terniéra^^ /entière , /entier a , &c. où Ton retient, toufiours Te mefme accent.
 
@@ -9325,13 +9949,15 @@ IV . Pour diftlnguer certains temps lu vns des amrts.
 
 Mais parce qu'il y a diuers temps qui font prefque femblables en certaines perfonnes , & qu'il eft ayfé de cônfondre , il faut remarquer que,
 
-Les deux Futurs font en te j mais le premier a l'accent fur la fin , & fe conjugue par as , a -, amar\ amaràs ^ amarà j comme en françois j'aimeray, tu aimeras , il aimera. Sa i. plur. reprend* , pour tentrer dans l'analogie générale à tous les teiïips,. qui eft de la former de lai. fing. en adjouftant mos j amare } amarémos : & la }. plur. eft en an, parce qu'elle fe fait par tout de la $. fing. en adjouftant & ; amara , amaran % ^ Le i. Futur a l'accent fur la pénultième , & fe conjugue par es , gardant cét e à toutes les perfonnes^
+Les deux Futurs font en te j mais le premier a l'accent fur la fin , & fe conjugue par as , a -, amar\ amaràs ^ amarà j comme en françois j'aimeray, tu aimeras , il aimera. Sa i. plur. reprend* , pour tentrer dans l'analogie générale à tous les teiïips,. qui eft de la former de lai. fing. en adjouftant mos j amare } amarémos : & la }. plur. eft en an, parce qu'elle fe fait par tout de la $. fing. en adjouftant & ; amara , amaran % ^
+Le i. Futur a l'accent fur la pénultième , & fe conjugue par es , gardant cét e à toutes les perfonnes^
 
 amdre , amdres > amdre. *
 
 Le j. Imparfait eft znra,fic fe con juge par as r dc inelme que le i. Futur > dont il ne diffère à la z. &
 3. fing. & à la j. plur. que par l'accent qu'il a tou-
-jours fur la pénultième 9 amara y amdras^ôtc. ce qu'il faut bien remarquer. Mais il garde Va à la première & x.plur. enquoy il diffère encore du 'Futur. * / < - * m : w '
+jours fur la pénultième 9 amara y amdras^ôtc. ce qu'il faut bien remarquer. Mais il garde Va à la première & x.plur. enquoy il diffère encore du
+'Futur. * / < - * m : w '
 
 Le" Parfait qui a toufîours vne analogie partial.
 Jicreprefque en toutes les langucs,foit icy faa,gcr«~
@@ -9411,7 +10037,8 @@ Vi Am- a -n
 
 5 Sub- té J - r( * cs ^ laimois , ïaimerois > faurois aimé.
 
-• Am- * -s , ^ 3 Tem.ic C{f c ffes (Te: nemos fledes Hca
+• Am- * -s , ^
+3 Tem.ic C{f c ffes (Te: nemos fledes Hca
 
 *2 Sub- «i ^
 
@@ -9433,7 +10060,9 @@ O B S E R VA TI 0 i\T
 
 fkr £ Impératif*
 
-I/Imperatif fc prend du 1. & 1. prefent 5 & ainfi ne J>eut faire aucune peine. Sa t. perf. fing. eft la 3. du l prefent , rnn* y terne , fuie. Et (a i. plur. fe fait de celle du fing. enadjouftant d , amad, tetned : finon qu en la 3. conjug. elle prend vn i § fubid,&cc Ce qui vient de l'analogie du Latin , changeant t en en perdant Ye final > amate,amad ^ubit« ,
+I/Imperatif fc prend du 1. & 1. prefent 5 & ainfi ne
+J>eut faire aucune peine. Sa t. perf. fing. eft la 3. du l prefent , rnn* y terne , fuie. Et (a i. plur. fe fait de celle du fing. enadjouftant d , amad, tetned : finon qu en la 3. conjug. elle prend vn i § fubid,&cc
+Ce qui vient de l'analogie du Latin , changeant t en en perdant Ye final > amate,amad ^ubit« ,
 
 Toutes les autres perfbnnes fe prennent du 1. prefent, & (ont pluftoft fubjonftiues ou optatiues, qu'imperatiues. Et par confequentnouspouuons réduire l'Impératif en cette forte.
 
@@ -9475,7 +10104,8 @@ Toutes les fois que Yl n eft pas après la?. . figuratiue, ou qu'il y cft auec v
 
 EXEMPLES.
 
-Pedir^pris iepetere, demander; pidiendo,pcdido* prefent i. Pido , x. pida. Imparf i. pedià, x. pedilia , 3. pidiera , 4. pidieffe. Parf. Pedi, ifte, i6 : périmas , ilks y . leron. Fut. z. pedirè , x. pidiere, Imperat. Pide^pl. pedid.
+Pedir^pris iepetere, demander; pidiendo,pcdido* prefent i. Pido , x. pida. Imparf i. pedià, x. pedilia , 3. pidiera , 4. pidieffe. Parf. Pedi, ifte, i6 : périmas , ilks y . leron. Fut. z. pedirè , x. pidiere,
+Imperat. Pide^pl. pedid.
 
 Siguir de jequor , future > figuiendo, ftguido.
 Pref. i. Sigo , x. figa. Imparf 1. leguia , x, feguiria*
@@ -9507,7 +10137,8 @@ Ptrf rey , pu ri , ifte , &c.
 
 De ceux en er /#r.
 
-Ceux en *r p recédé d'vrie voyelle , in terpofent y % ou y -jf , en plufieurs temp s ; comme, Leer ( ptis de légère) lire y leyendo.
+Ceux en *r p recédé d'vrie voyelle , in terpofent y % ou y -jf , en plufieurs temp s ; comme,
+Leer ( ptis de légère) lire y leyendo.
 
 Imftrf. 1. leya 3. leyera , Fut. 1. leyere.
 
@@ -9533,7 +10164,9 @@ Acordar > de rteordari y fe refouuenir.
 Acuerdo , as , a « acordamos , ays , acuerdan,
 Acuerde , es , e j acordemos , eys , acuerden.
 
-Confolar , de confolari , confeler. - Confuelo , as , a } confolamos , ays , confiielan, 2 Confuelc, es , e , confolcmos , -eys ,-uelcn,
+Confolar , de confolari , confeler. -
+Confuelo , as , a } confolamos , ays , confiielan,
+2 Confuelc, es , e , confolcmos , -eys ,-uelcn,
 
 r • •
 
@@ -9556,13 +10189,15 @@ Plufîeurs verbes ayant vn *.auant confonne à la penukiéme de l'infinitif, inf
 Arrepentar , ftrtptntir > tfirt nrnrry.
 Arrepiento, as a, arrepentamos, ays, arrepientan,
 
-Perder , de perdere ^perdre y ' Pierdo , es , e , perdamos , ays , pierdan.
+Perder , de perdere ^perdre y '
+Pierdo , es , e , perdamos , ays , pierdan.
 
 Sentir , àtftntirt y fentir.
 Siento , es , e , fentimos , is , fienten,
 Sienta^as, a.
 
-Herir àeferire , frapptr , hiriendo , herido, Hiero , es , e , herimos , is hieren.
+Herir àeferire , frapptr , hiriendo , herido,
+Hiero , es , e , herimos , is hieren.
 
 AVERTISSEMENT.
 
@@ -9570,7 +10205,9 @@ AVERTISSEMENT.
 
 SnrU formation deV Impératif des verbts de ces deux dernieref QbferHations.*,
 
-Nous auons dit cy-deflus quePlmperatif formoitfafeconde perfonne plur, de la t. fing. en adjouftant d , ama , amad+ Mais il faut remarquer que les verbes compris dans les deux Obfcruations précédentes , ayant reccii ue àc te au fingulier, parce qu'il fe prend toufiours fur le pref. Indicatif , ils remettent p pour iie , & e pour te au pluricr ; parce qu'il fuit toujours l'analogie de Tlnfînicif à cette 1. perfonne Ainfî de holgar fc réjouir , l'on fait budga^ réjouis toy : comme cjtt dit à l'indicatif, huelgo t ds , f. Mais au plurier de cet Impératif on dit holgad , réjouiflez-vous j ôc de mefme d e nender, entendre , l'on fait inùende , & intended , entendez. £tainfî des autres.
+Nous auons dit cy-deflus quePlmperatif formoitfafeconde perfonne plur, de la t. fing. en adjouftant d , ama , amad+
+Mais il faut remarquer que les verbes compris dans les deux
+Obfcruations précédentes , ayant reccii ue àc te au fingulier, parce qu'il fe prend toufiours fur le pref. Indicatif , ils remettent p pour iie , & e pour te au pluricr ; parce qu'il fuit toujours l'analogie de Tlnfînicif à cette 1. perfonne Ainfî de holgar fc réjouir , l'on fait budga^ réjouis toy : comme cjtt dit à l'indicatif, huelgo t ds , f. Mais au plurier de cet Impératif on dit holgad , réjouiflez-vous j ôc de mefme d e nender, entendre , l'on fait inùende , & intended , entendez. £tainfî des autres.
 
 VI* Des verbes en cet ou feer.
 • Les verbes dont l'Infinitif eft çn çcr pu far* fonî
@@ -9589,14 +10226,19 @@ Et de mefme ennegrefeer , noircir , engrandefc cer , agrandir , efearneicer , ra
 Ainfi tous les verbes en cer , s'écriuent à l'Infinitif & aux autres temps, ou par c feul , ou par [c.
 On les trouue mefme hors l'Infinitif auec vn x> feul, au lieu dur feul, excepté que la 1 per£ du i. preC& tout iez. pref. s'écriuent toufiours par fc y ou «-comme, —
 
-Merefcer , eu cer ( pris de mer e fce latin ( mériter Merefco , fees , fce 5 feemos , feeys , feen.
-M , Merefco , ces , ce ; cemos , ceys , cen. ou , Merezco , zes , ze 5 zemos , zeys , zen« Merefca , {cas , fea - feamos , fcays , fean. eu , Merezca , zcas , zca 5 zcamos , zcays , zcan. 1
+Merefcer , eu cer ( pris de mer e fce latin ( mériter
+Merefco , fees , fce 5 feemos , feeys , feen.
+M , Merefco , ces , ce ; cemos , ceys , cen.
+ou , Merezco , zes , ze 5 zemos , zeys , zen«
+Merefca , {cas , fea - feamos , fcays , fean.
+eu , Merezca , zcas , zca 5 zcamos , zcays , zcan. 1
 
 §
 
 VII* Des verbes en zer 0* zir*
 
-Ceux qui ont l'Infinitif en zer ou tir , font leur X pref. en changeant er ou ir en go y prenant g y à la 1. perf feulement : Et font le x. prefenten g*, 9 qui retient le g dans toute^fes perfonnes.
+Ceux qui ont l'Infinitif en zer ou tir , font leur
+X pref. en changeant er ou ir en go y prenant g y à la 1. perf feulement : Et font le x. prefenten g*, 9 qui retient le g dans toute^fes perfonnes.
 
 Introduzir à* introducere* introduire.
 Introduzgo , zes , ze 5 zimos -, zis , zen.
@@ -9633,7 +10275,8 @@ Valgo valga valdré , comme en fr an fois, je vxuaray.
 Salir ( de falire ) faillir , fortir.
 Salgo falga : fut. faldré , as , je fauteray %
 
-Poner ( àcponere ) mettre^ Pongo ponga : fut. pondxé , &c.
+Poner ( àcponere ) mettre^
+Pongo ponga : fut. pondxé , &c.
 
 Venir [devenir*) venir.
 Vengo & venga :fut. vendré., je viendray , &C.
@@ -9646,7 +10289,8 @@ Les verbes en ver y font leurs participes en uienj do, ou iselto j comme.
 
 Abfoluer ( de abfoluere ) abfoudre , abfoluiendo, absuelto.
 
-Refoluer (de refoluere) r*7à#ir*,refoluicdo,resiielto« Boluer (de voluere) rouler, boluiendo, biielto^ yoluer , le mefme , volmendo , viielto,
+Refoluer (de refoluere) r*7à#ir*,refoluicdo,resiielto«
+Boluer (de voluere) rouler, boluiendo, biielto^ yoluer , le mefme , volmendo , viielto,
 
 AVERTISSEMENT
 
@@ -9656,7 +10300,8 @@ Sur quelques autres irrégularité* de l'Impératif
 
 ■•
 
-L'Impératif perd quelquefois fon e final 5 comme, teti,$oui $eHe y tenez ; ha^> pour ba^c , faites 5 pon , pour pont, mettez, Pon , fe trouue mefme à la j. perf. plur. du 1. pref. pour ponen i comme , Dcdo fian y no pon , prefto Uegan al hondon* Prou. Quand on prend toufiours & qu'on ne met rien» on trouuc bien-toft le fond.
+L'Impératif perd quelquefois fon e final 5 comme, teti,$oui $eHe y tenez ; ha^> pour ba^c , faites 5 pon , pour pont, mettez, Pon , fe trouue mefme à la j. perf. plur. du 1. pref. pour ponen i comme , Dcdo fian y no pon , prefto Uegan al hondon*
+Prou. Quand on prend toufiours & qu'on ne met rien» on trouuc bien-toft le fond.
 
 Digitized by Google
 
@@ -9705,7 +10350,8 @@ prend lerefle de fes temps de )ours la tnefme prononciation.
 
 Anduuîr, inufitê. Et partant Quepo , cabes , cabc -, emos,
 
-ainfi. cys , en, Prefent 1. Ando , as , &c, Quepa , quepas , a > amos,
+ainfi. cys , en,
+Prefent 1. Ando , as , &c, Quepa , quepas , a > amos,
 
 a. ande , es , àcc. ays , an.
 
@@ -9829,7 +10475,8 @@ Huclo, es, ÔCc,
 
 Irregviiers. 57
 
-7/ /«** i'obfiru. 6* mais il prend encore vn h an commencement , pour empefeher que l'une /bit pris pour con-Çoïsne , & le dijtinguer de vélo , vn voile.
+7/ /«** i'obfiru. 6* mais il prend encore vn h an commencement , pour empefeher que l'une /bit pris pour con-
+Çoïsne , & le dijtinguer de vélo , vn voile.
 
 O yr ( de audire , en oflant d ) ouïr , oyendo , oydo.
 
@@ -9839,7 +10486,8 @@ Oygo , oyes , oye ; oymos, oys , oyen.
 
 Oyga, gas,a; gamosjays.an.
 Tout le refte eft régulier.
-Plaze* ( de placere) plazicndo^lzzito; plaire, agréer.
+Plaze* ( de placere) pla-
+zicndo^lzzito; plaire, agréer.
 
 Il fuit l'analogie de lobferu. 7. Mais il change /'a e H e , a la r. perf. du t. pref. auffi en tout le 2. Et en u au parfait , qu'il termine en e; comme ceux de la 1, conjug. ainfi.
 
@@ -9871,7 +10519,8 @@ Il fuit l'Analogie del'Obferu t. Mais il prend quelquefois un à du futur ; awfi
 
 Pongo , poncs , e » emos, eys s ponen : & quelqutfois pon.
 
-Ponga , eas , a , oCc, Tut. i. Pondre , ou plus (ouuent , pornc , as , par metathefè , & o fiant à.
+Ponga , eas , a , oCc,
+Tut. i. Pondre , ou plus (ouuent , pornc , as , par metathefè , & o fiant à.
 Imper. Pon , pongamos, poned.
 
 pRENDER(ir prcnder c) prendre j prendiendo, prend ido , & prefo , pris de prenfum en perdant ».
@@ -9887,10 +10536,12 @@ Qujera, as, a ; queramos, rays , quieran.
 lmparf. i. Queria , lequel efi régulier. 2.. c^uerria , purjyncopepour quercria. 3. quinera.
 4. quifiefle s pris du latin,
 quaeneram ÔcquacfiuifTe.
-fut. 1. Qucrre.as. i. Quifiere , es , fuiuant l'analogie de leurs imparfaits» Parf. Quife , ifte , ifo , àcc.
+fut. 1. Qucrre.as. i. Quifiere , es , fuiuant l'analogie de leurs imparfaits»
+Parf. Quife , ifte , ifo , àcc.
 Imper. Quicr ( pour quiere) queramos , quered.
 
-Saeer ( de fapere ) iàbicn-'do , fabido , Jçauêir , auoir gouft , fentir*
+Saeer ( de fapere ) iàbicn-
+'do , fabido , Jçauêir , auoir gouft , fentir*
 
 1. PrfjC Sé\ fabes,fabé;emos,
 cys , en.
@@ -9978,7 +10629,8 @@ Vco , vces , vce 5 emos, eys , en.
 Vea,as,a; amos, &c.
 Tut. 1. Veréjâsj je verray 9 x. Viére , es.
 
-Imparf 1. Veya on via, i» Veria. j. Viera.4. ViefTe,pw de videram &> vidifTem , f * çftant d
+Imparf 1. Veya on via, i»
+Veria. j. Viera.4. ViefTe,pw de videram &> vidifTem , f * çftant d
 
 TarfVidé & vi , vifté , vid6 viôj vimos > iftes , ieron : du latin , vidi , ©à /*©* voit fouuent vnefyncope du d.
 
@@ -10011,10 +10663,13 @@ Mais ils s'en forme auffi des verbes ; comme, afloxar ,lafcher 5 afloxadamente ,
 
 Les adjedtifs fe prennent aulli quelquefois aduerbialement s parce qu'ils font tirez des ablatifs latins , qui ont la me/me force que les aduerbcs; comme , poco , peu -, mucho , beaucoup ; claro, clairement $ alto y hautement 5 fax* , baflementdertcho. droitemcnt ,primtro, pluItoft,auant toutes çhofès.
 
-Les aduerbes marquent Ov le liev j comme.
-Do, e^donde. Comp. ado , adonde Dedonde , pordonde, d'où , par oit.
+Les aduerbes marquent
+Ov le liev j comme.
+Do, e^donde. Comp. ado , adonde
+Dedonde , pordonde, d'où , par oit.
 Dedo, doquier, d'où , par tout.
-A qui , Hic >icy,zy,8c ally , ib\ , là : aca , bue, là-, aUa,
+A qui , Hic >icy,zy,8c ally , ib\ , là : aca , bue, là-,
+aUa,
 
 Leurs compofèz font , Deaqui ou daqui , d'icy.
 De ay , de alli , delà.
@@ -10027,7 +10682,9 @@ I. Part. Pàrticvles indeclin. 61
 
 Ov le temps j comme,
 
-Oy , aujourd' buy $ m a uan a , demain >, ahora , ou ' agora (pour hachera) à cette heure , maintenant^ hiego , fur le champ s antes , deuant 5 defpues , apres^ entonces, alors $ jamas, jamais y lequel dans les Poètes Ce prend aufli quelquefois pour toujiours t comme en noftre langue,à jamais.
+Oy , aujourd' buy $ m a uan a , demain >, ahora , ou
+' agora (pour hachera) à cette heure , maintenant^ hiego , fur le champ s antes , deuant 5 defpues , apres^ entonces, alors $ jamas, jamais y lequel dans les
+Poètes Ce prend aufli quelquefois pour toujiours t comme en noftre langue,à jamais.
 
 Con mano jamas vencedora. luan de Men*.
 
@@ -10077,11 +10734,13 @@ GRAMMAIRE
 
 COMPRENANT £>VEL<%VES remarques curieufis for la Syntaxe % & for La propriété du dijcours.
 
-E pafferay icy dans la Conftru&ion , ce que cette langue a de commun auecla Latine , ou auec la noftre , comme j'ay fait dans la Grammaire Italienne : & je m'arrefteray principalement à ce qui regarde les idiotifmes & façons de parler ou difficiles , ou élégantes , qui luy font propres,
+E pafferay icy dans la Conftru&ion , ce que cette langue a de commun auecla
+Latine , ou auec la noftre , comme j'ay fait dans la Grammaire Italienne : & je m'arrefteray principalement à ce qui regarde les idiotifmes & façons de parler ou difficiles , ou élégantes , qui luy font propres,
 
 « *
 
-CHAPITRE PREMIER» Des Noms é" des Articles.
+CHAPITRE PREMIER»
+Des Noms é" des Articles.
 
 /. Dis Articles.
 
@@ -10130,7 +10789,8 @@ Des Comparai] ans*
 
 ' Dans la comparaifon , mas ( pris de m agi s ] demande vn que après foy, comme noftre en ftançois • Es mas amargo que la hiel , il eft plus amer que le fiel. Ou bien le génitif, de mefme que fi» en Italien. Mas de lo que ofo rogar , plus que je n'ofe demander.
 
-CHAPITRE IU 1 Des Pronoms.
+CHAPITRE IU
+1 Des Pronoms.
 
 l. Des pluviers de la i. & 2. perfonnt.
 
@@ -10138,7 +10798,9 @@ m ■
 
 4 -
 
-NOsôcvos font difterens de nofotros & vofotros* Car ces deux derniers ie difent dansTylagecommun } de mclme que nous dirions en françois, -nous & vous. Et ft ce font des femmes , elles 1 Pffotras Se vofotras*
+NOsôcvos font difterens de nofotros & vofotros*
+Car ces deux derniers ie difent dansTylagecommun } de mclme que nous dirions en françois, -nous & vous. Et ft ce font des femmes , elles 1
+Pffotras Se vofotras*
 
 F
 
@@ -10146,7 +10808,9 @@ Digitized by Google
 
 66 Now. Méthode Espagnole,
 
-demande néanmoins le verbe au plurier > de mefmc qu'en françois $ comme , Nos for la gracia de JDtos Rey de C a fi: lia , m an dam os , y ordenamos, Nous par la grâce de Dieu Roy de Caftille, mandons & ordonnons , &c.
+demande néanmoins le verbe au plurier > de mefmc qu'en françois $ comme , Nos for la gracia de
+JDtos Rey de C a fi: lia , m an dam os , y ordenamos,
+Nous par la grâce de Dieu Roy de Caftille, mandons & ordonnons , &c.
 
 Vos (e dit par les perfonnes de condition , en parlant à ceux qui leur lont beaucoup inférieurs , encore qu'il n'y ait qu'vne feule perlonne > & fe joint auffi auec vn verbe plur. comme en françois. Car comme nous difons ^vâusauez , les Elpagnols difent vos baueys y qui efl néanmoins vn terme de mépris parmy eux,ou de grande familiarité • comme en françois , tu as. Et ils appellent cela y tratar de vos.
 
@@ -10172,7 +10836,9 @@ Meftoy entre las tinteblas efpantando. ' le m'épouuantc dans les ténèbres.
 
 Où Ton voit par le françois mefme qu'il faut fbufentendrejw,au commencement : & qu'ainfi il faut dire ,yo me efpanto , ouy* meftoy efpantando y je m'épouuente , & non pas^y* efpanto me , ny yo eftoy ejpantando me.
 
-Me, te $ fe y fe mettent quelquefois comme vn Datif y par vne efpece de pleonalme j comme, O miSenor , y adende es me Ueuan ? O mon Sauueur,&od me vont-ils vous emporter? S^uien te me cubrïo de dolor ? Qui eft-ce qui m'eft venu te
+Me, te $ fe y fe mettent quelquefois comme vn
+Datif y par vne efpece de pleonalme j comme,
+O miSenor , y adende es me Ueuan ? O mon Sauueur,&od me vont-ils vous emporter? S^uien te me cubrïo de dolor ? Qui eft-ce qui m'eft venu te
 
 couurir de douleur?
 
@@ -10180,9 +10846,11 @@ couurir de douleur?
 
 Remarques particulières fttr fe.
 
-Mais ce n'eft pas la mefme conftru&ion, quand pn dit ,par exemple; No fabe U que fe dize , il ne fçait ce qu'il dit. Enquoy prefque! tous les Grammairiens fe font trompez: Car c'eft à dire proprement } il ne (çay ce que foy dit , où foy eft pour luy, ouiliyo fe la embiare y jduy enuoyeray: tufelodaw,vous le luy donnerez,ou Ton voit le réciproque pour le demonftratif , id fibi dabis 9 de mefme que Terence a dit } Timet ne déferas fe ; elle craint que vous ne l'abandonniez.
+Mais ce n'eft pas la mefme conftru&ion, quand pn dit ,par exemple; No fabe U que fe dize , il ne fçait ce qu'il dit. Enquoy prefque! tous les Grammairiens fe font trompez: Car c'eft à dire proprement } il ne (çay ce que foy dit , où foy eft pour luy, ouiliyo fe la embiare y jduy enuoyeray: tufelodaw,vous le luy donnerez,ou Ton voit le réciproque pour le demonftratif , id fibi dabis 9 de mefme que
+Terence a dit } Timet ne déferas fe ; elle craint que vous ne l'abandonniez.
 
-. Se deuant la j. perfonne du verbe , fe traduit d'ordinaire par on j comme, No fe efcriue otra cofa % il ne s'écrit rien autre chofe; ou pluftoft , on n'écrit rien autre chofe- parce que nbftre langue affe£te particulièrement les expreflions adliues : No fi le cueze el pan, le pain ne fe cuit pas pour luy; ou on ne luy cuit pas de pain r le y tenant là lieu de Datif. Ceft à dire , 1/ a la. plus grande imf attente du monde , que telle chofe arriue. Ou (èlon aautres;
+. Se deuant la j. perfonne du verbe , fe traduit d'ordinaire par on j comme, No fe efcriue otra cofa % il ne s'écrit rien autre chofe; ou pluftoft , on n'écrit rien autre chofe- parce que nbftre langue affe£te particulièrement les expreflions adliues : No fi le cueze el pan, le pain ne fe cuit pas pour luy; ou on ne luy cuit pas de pain r le y tenant là lieu de
+Datif. Ceft à dire , 1/ a la. plus grande imf attente du monde , que telle chofe arriue. Ou (èlon aautres;
 H eft mal dans je s 0 faites > il eft réduit à l'extrémité.
 
 Digitized by Google
@@ -10193,7 +10861,8 @@ Ils mettent auffi fe en vn fens que nous expliques par noftre particule en\Da fe
 
 IV. Autres remarques fat les f articules ferfonnelles & fur les relauues.
 
-Les monolyllabes , la y le , lo , Us , les , los , me y te» fe , nos & vos , fe joignent fouuent aux verbes f fur tout aux Impératifs & Infinitifs , & encore aux Participes^ forte qu'elles ne font qu'va feul mot;, comme y o } remofla , nous l'entendrons $ wremofla, nous la verrons , digale , dites luy y hablele , parlezluy qmeroyr x verle , je veux luy ailer rendre vilîte ; hazerfe , fe faire > y dandote, vous donnant, &c
+Les monolyllabes , la y le , lo , Us , les , los , me y te» fe , nos & vos , fe joignent fouuent aux verbes f fur tout aux Impératifs & Infinitifs , & encore aux
+Participes^ forte qu'elles ne font qu'va feul mot;, comme y o } remofla , nous l'entendrons $ wremofla, nous la verrons , digale , dites luy y hablele , parlezluy qmeroyr x verle , je veux luy ailer rendre vilîte ; hazerfe , fe faire > y dandote, vous donnant, &c
 
 Et quelquefois meftne il fe fait (yncope , fiir tout au fingulier des Impératifs , comme , guardate, guarte , gardez-vous.
 
@@ -10212,7 +10881,8 @@ II. Part. Des Possesifs. 69
 
 (bnne pour, vueftro , parce qu'il a rapport à vueftr* mer ci d , qu'on foufentend : Cfifjw é caballo} À qui eft ce cheual • 1; /jvy* , cei t le fien : c'eft à dire, à voftre grandeur } ou en vn mot , c'eft le voftre.
 
-Cuyo , pl. cuyos . fem. cuya , as , vient de , a , latin , & s'accorde dans les interrogations, comme lu y , auec le fubftantif qui le fuit, comme, Cuyo es efie efpejo ? cujum eftiftud fpeculum ? A qui eft ce miroir ? Bt Ton répond par les trois perfonnés j mio , tuyo , /Xry*.
+Cuyo , pl. cuyos . fem. cuya , as , vient de , a , latin , & s'accorde dans les interrogations, comme lu y , auec le fubftantif qui le fuit, comme,
+Cuyo es efie efpejo ? cujum eftiftud fpeculum ? A qui eft ce miroir ? Bt Ton répond par les trois perfonnés j mio , tuyo , /Xry*.
 
 Mais il fe dit auflï (ans interrogation. Oygamos fanto Pablo ^cuyas palabras fon^^ien nopermane tnlacaridad espérât do. Efcoutons S. Paul , dont le* paroles font 5 Ccluy qui ne perfifte pas dans la charité, eft perdu.
 
@@ -10226,7 +10896,8 @@ Les Efpagrïols vfent aufli de mi , tu , fu , au lieu de mio , tuyo , fuyo ; aue
 
 Le poffeffif fu , pl. fus , fe prend (ouuent pour noftre motfrançois % ùur 9 comme le fuus des Latins ; los hombres , con fus mugeres : viri cum fuit tnuliertbus >, les hommes auec leurs femmes.
 
-Ce pronom fe met encore par vne imitation •fTez particulière de la phrafe latine 5 comme , no Uni* fu firms del autor I non erat fuum authoris chirograpbum :lefeing de l'autheur n'y eftoit pas:
+Ce pronom fe met encore par vne imitation •fTez particulière de la phrafe latine 5 comme , no
+Uni* fu firms del autor I non erat fuum authoris chirograpbum :lefeing de l'autheur n'y eftoit pas:
 C'eft ainii que Ciceron a dit , tuum bominis fimflicis peftus vidimus , & fcmblables ; ou la phrafe wft double , tusm f€ftm , quod efl pe&us bominis
 
 Digitized
@@ -10286,7 +10957,8 @@ L'Article auec le j#e,.deuient fbuuent demonftra-r lif 3 comme,.
 El que, celuy qui^ ou celuy que.
 La que , celle qui , ou celle que.
 Lo que, ce qui , ou ce que.
-Il deuient aufli tres-fouuent relatif, & eft de toutes perfonnes y comme,
+Il deuient aufli tres-fouuent relatif, & eft de tou-
+tes perfonnes y comme,
 
 Après les pronoms perfonnels ; nofotros los «rtholicos ^ nous qui femmes Catholiques ; vofotros las virgenes j vous qui eftes vierges • vos los que eflays en los monefierios, aueys de viuir vna vida angelica , fino quereys condenaros , vous qui eftes dans des Monafteres , vous deuez menet vne vie angelique , fi vous ne voulez vous condamner vous-mefmes.
 
@@ -10301,7 +10973,8 @@ yz Now. Méthode Espagnole,
 vida efpiritual , los que fomos ejpirituales , y renafeidos en Cbrtftopor el baptifmo.. Viuons d'vne viefpirituellejnous quifbmmes fpirituels,& renezen Iefus-Chriftparlebaptefme. Obfernadbien los mandamientos de Dios, ô Cxtholuos , los que h fueredes en verdad : gardez bien les comman démens de Dieu , ô Catholiques , vous qui Teftes véritablement.
 
 Ils dilènt de mefine j Gjuanto dixeres todo la a* pmeuo , tout ce que vous direz, je l'approuueray.
-Muchos efian aficionados * los Efpanoles , yo tam bien lo ftoy , pluficurs font affe&ionnezenuers les-E(pagnols , & je le fuis auffi. Et femblables^où Ton voit que l'article deuient relatif, aull>bien qu'en noftre langue.
+Muchos efian aficionados * los Efpanoles , yo tam bien lo ftoy , pluficurs font affe&ionnezenuers les-
+E(pagnols , & je le fuis auffi. Et femblables^où Ton voit que l'article deuient relatif, aull>bien qu'en noftre langue.
 
 L'article*/ par metathefe fait/* , qui fè met fouuent à la fin des verbes , ou il eft encore relatif comme en françois , ûamadle , appeliez le. Voyez cy-deifus nomb. 4.
 
@@ -10378,7 +11051,8 @@ III. Du Prétérit & des temps formez^ par circonlocution des participes en do a
 
 les verbes auxiliaires.
 
-Les Efpagnols ont deux prétérits , comme les Italiens comme nous - l'vn formé par circonlocution du verbe auxiliaire & du participe; comme , hé amado > j'ay aimé 5 & l'autre tiré du verbe mefine - t comme , ami , j 'aimay $ & celuy-cy s'appelle indefiny , parce qu'il a vne fignifîcation plus vague & moins bornée dans le pafle.
+Les Efpagnols ont deux prétérits , comme les
+Italiens comme nous - l'vn formé par circonlocution du verbe auxiliaire & du participe; comme , hé amado > j'ay aimé 5 & l'autre tiré du verbe mefine - t comme , ami , j 'aimay $ & celuy-cy s'appelle indefiny , parce qu'il a vne fignifîcation plus vague & moins bornée dans le pafle.
 
 Mais ils fe fèruent quelquefois de ce dernier aulieu de Vautre^ ce qui ne feroit pas permis en noftre langue 5 comme , yo vi efta m an ma alSenor N. j'ay veu ce matin Monfieur vn tel. Car nous ne pouuons pas dire , je vis ce matin : eftant necelTaire qu'il y ait toufïours au moins vn jour d'interualle pour fe feruir de ce prétérit indefiny enfrançois.
 
@@ -10409,7 +11083,8 @@ ClRCONLOCVTlON.
 
 - •
 
-Trerem f 1 ' He VarF. -f 1 ' He * mad ? ' f * y aimé , L i.aya * J Li. aya amado , jV^caime
+Trerem f 1 ' He VarF. -f 1 ' He * mad ? ' f * y aimé ,
+L i.aya * J Li. aya amado , jV^caime
 
 {i.vuicra^ OWe
 * ÉamacW 0 „
@@ -10417,7 +11092,8 @@ tVUicxTe^ Caimé rarf.jwF* > uc 3* vueamado,;**™»/*»
 
 [aime*
 
-Tutur x. vuiere FwWr purf. vuiere amado, fauray aime, Jnfinitif.h&\icï Tret.infin, hauer amado , i«o*r aimé fart.pref hauiendo Fret. parf. hauiendo amado, ayant&imé.
+Tutur x. vuiere FwWr purf. vuiere amado, fauray aime,
+Jnfinitif.h&\icï Tret.infin, hauer amado , i«o*r aimé fart.pref hauiendo Fret. parf. hauiendo amado, ayant&imé.
 
 Et de mefme des autres verbes , où il faut remarquer que ce verbe Hauer eft auffi auxiliaire de foy-mefme,& des autres verbes auxiliaires , dans les temps que nous venons de marquer. Car on dit • he auido , j'ay eu • he tenido , j'ay tenu % he fido, he eftado , j'ay efté. Vuiera nuido , j'euffe eu $ vuier* fido , >'eufle efté , &c.
 
@@ -10434,7 +11110,9 @@ Mais les Efpagnols joignent indifféremment le verbe hauer ou fer, pour auxiliai
 
 Quelques-vns remarquent cette différence entre hauer 8c fer joints aux verbes neutres, <\uc hauer marque quelque a&ion ou mouuement , & fer quelque repos ■ comme , quien ha venido aca ? qui eft venu icy ? Ce qui fe dit d'vne perfbnne qui n'eft plus fur le lieu. Sea V. M. bien venido , foyez le bien venu : ce qui fe dit d'vne perfonne qui eft arriué Se prefèpt fur le lieu.
 
-Les Efpagnols difent encore parla j.perf. du verbe h.iuer^ auflî-bien que les François, ce que les Latins difent par le verbe fum 5 comme , catorfe anos ha y il y a quatorze ans , funt qiiatuordecim (tnni.
+Les Efpagnols difent encore parla j.perf. du verbe h.iuer^ auflî-bien que les François, ce que les
+Latins difent par le verbe fum 5 comme , catorfe anos ha y il y a quatorze ans , funt qiiatuordecim
+(tnni.
 
 IV . Temps formez* par circonlocution de r Infinitif avec les verbes auxiliaires*
 
@@ -10443,7 +11121,8 @@ Ayez compaiïion des pauures , & les Dieux qui font fort riches l'auront de vous
 
 ment auec les particules y me 9 te,fe,leAa Ao 9l las %
 
-y* • • • * G ly i
+y* • • • *
+G ly i
 
 1
 
@@ -10451,7 +11130,8 @@ Digitized by Google
 
 78 Novv. Méthode Espagnoii,
 
-dont'nous auons parlé cy-deflus , jointes à la fin Je l'Infinitif en mefme mot i comme , guisrme bas y pour guiarss me , vous me conduirez : darte he mi hifs , pour te dire , je vous donneray ma -fille j efcriuir le hss , vous luy écrirez.
+dont'nous auons parlé cy-deflus , jointes à la fin
+Je l'Infinitif en mefme mot i comme , guisrme bas y pour guiarss me , vous me conduirez : darte he mi hifs , pour te dire , je vous donneray ma -fille j efcriuir le hss , vous luy écrirez.
 
 Qne fi deux de ces particules fe trouuent de fuitte , alors la première le joint toujours à l'Infinitif, êc la féconde demeure ftparéej comme, darte U /£, je vous la donneray 5 embiarle Is A*j,vous la luy enuoyerez.
 
@@ -10469,7 +11149,8 @@ V. Temps Subjonctifs.
 
 ■y
 
-Nous diuifons tous les temps en Indicatift & Subjonctifs.
+Nous diuifons tous les temps en Indicatift &
+Subjonctifs.
 
 Nous appelions Svbionctifs les temps qui n'affirment pas Amplement & dire&cmet la chofe, çomme font les Indicatifs , mais auec modification ou dépendance ; (bit qu'ils marquent quelque condition , quelque poflibilité , quelque
 
@@ -10483,13 +11164,16 @@ AVERTISSEMENT.
 
 »
 
-Ainfi c'eft vnc chofc fort inutile parmy les Grammairiens de faire icy vn mode Optatif , ôc de difputcr fi cet Optatif a vn futur ou non ; comme quand on dit , OxaU yo ame , Dieu veuille que j'aime * Car quand ame ne feroit là que le prefenr Subjonctif, c'eft vne chofe générale en toutes les langues,, comme je i'ay fait voir dans la Meth. Lat. que tous les temps Subjonctifs tiennent quelque chofe de l'auenir.
+Ainfi c'eft vnc chofc fort inutile parmy les Grammairiens de faire icy vn mode Optatif , ôc de difputcr fi cet Optatif a vn futur ou non ; comme quand on dit , OxaU yo ame , Dieu veuille que j'aime * Car quand ame ne feroit là que le prefenr
+Subjonctif, c'eft vne chofe générale en toutes les langues,, comme je i'ay fait voir dans la Meth. Lat. que tous les temps
+Subjonctifs tiennent quelque chofe de l'auenir.
 
 L'autre difpute que font icylts Grammairiens,fçauoiriï le futur de l'Optant & celuy du Subjonctif font femblables k ecluy de l'Indicatif , ou non,n'eftpas moins inutile. Parce qu'il cftfouuentaiTcz indiffèrent de feferuir des temps Indicatifs , ou des Subjonctifs , foit parce que le fens eft fouuenc le mefme , foit parce qu'il eft aflez déterminé par quelque particule, & parti fuitte du difeours; enquoy néanmoins il faut fuiure lVfagc. Voyez Nouu. Mcth. Lat. Remarques fur les verbes ch. i.
 
 Quant à ce mot OxaU , dont les Grammairiens fe feruent auec leur Optatif , les Efpagnols le tiennent des Maures, qui l'auoient pris des Arabes , & ceux-cy des Hébreux. Car AU 9
 
-Î[Ui en Arabe & en langue Tùrquefque fignifîe Dieu , vient de Hébreu t^ft. Et les Poètes Caftillans s'en feruent encore en
+Î[Ui en Arabe & en langue Tùrquefque fignifîe Dieu , vient de
+Hébreu t^ft. Et les Poètes Caftillans s'en feruent encore en
 
 cette figniheation. Comme en la 6. part des Romances.
 
@@ -10498,7 +11182,8 @@ Poira fer que *4la permita.
 
 Il pourra arriuer que Dieu permette que mon affliction prenne fin.
 
-La particule fi eftant jointe auec le imparfait luy donne quelquefois la force du plus que parfait Subjon&if ; comme ,fifuerades alla non aconteciera eflo- y fi vous euffiez efté là , cela ne feroit pas arriuéjj? no Uouier* , no hazier* lodo % s'il ncult point pieu , il ne feroit pas crotté.
+La particule fi eftant jointe auec le imparfait luy donne quelquefois la force du plus que parfait
+Subjon&if ; comme ,fifuerades alla non aconteciera eflo- y fi vous euffiez efté là , cela ne feroit pas arriuéjj? no Uouier* , no hazier* lodo % s'il ncult point pieu , il ne feroit pas crotté.
 
 G..., iuj
 
@@ -10508,11 +11193,14 @@ Digitized by Google
 
 VL De l'Infinitif.
 
-L'Infinitif des verbes auxiliaires , fer , eftar , Se *uer, fe met élégamment auec le nom qui tient lieu d'accufatif , par rapport à la langue latine , au heu du fubjonftificomme,^ es mucho fer elhombre deuotoquandono fientepefadumbre : ni as fient tempo Gainer fit ad fe fufre con paciencia; Non eft magnum, hominem ejfe deuotum , quando , &c. Ce n'ell pas grand choft à vn homme d'eftre deuor,** qu'il foie deuot lors qu'il ne fent aucune contradiction j mais pluftoft defcfttpporterluy-mefme dans le temps de l'aduerfîté. A no eftar yo alli le mataran - pour tn non ejfe me ibi \ fi je ne me fuite trouué là , ils Tauroient tué.
+L'Infinitif des verbes auxiliaires , fer , eftar , Se *uer, fe met élégamment auec le nom qui tient lieu d'accufatif , par rapport à la langue latine , au heu du fubjonftificomme,^ es mucho fer elhombre deuotoquandono fientepefadumbre : ni as fient tempo
+Gainer fit ad fe fufre con paciencia; Non eft magnum, hominem ejfe deuotum , quando , &c. Ce n'ell pas grand choft à vn homme d'eftre deuor,** qu'il foie deuot lors qu'il ne fent aucune contradiction j mais pluftoft defcfttpporterluy-mefme dans le temps de l'aduerfîté. A no eftar yo alli le mataran - pour tn non ejfe me ibi \ fi je ne me fuite trouué là , ils
+Tauroient tué.
 
 Tous les Infinitifs £ mettent élégamment auec hafta , qui fignifient vfque, jufquesà 9 $c fon aceufauf ■ yo beueré à la fuente diuina > bafta hartar me ? vfque fatiari me, pour vfque dum fàtier. le boira y de ia fontaine diurne , jufques à m'en raiiâfier.
 
-L'Infinitif venant à perdre l'affirmation qui eft propre au verbe , afouuem la force d'vn nom en Efpagnol , comme dans toutes les langues. D'où vient qu'il prend fouuent vn article deuant foy.
+L'Infinitif venant à perdre l'affirmation qui eft propre au verbe , afouuem la force d'vn nom en
+Efpagnol , comme dans toutes les langues. D'où vient qu'il prend fouuent vn article deuant foy.
 
 Con vn calUr attentoalas palabras. Bofcan. i Auec vn filence attentif aux paroles.
 
@@ -10521,13 +11209,15 @@ El corner y el rafear todo à comenpar. Prou*
 Manger & fe grater,c'eft toufîours à recommencer.
 
 Que fi outre l'article , il a encore deuant foy la prepolition*;* , alors il a la force du Gérondif latin:
-En cl andar^y en elbeuer fe conoce lamuger. Prou/ ' La femme fe connoift au marcher & au boire* pour, en marchant & en bernant : c'eft à dire, dans la conuerfation.
+En cl andar^y en elbeuer fe conoce lamuger. Prou/ '
+La femme fe connoift au marcher & au boire* pour, en marchant & en bernant : c'eft à dire, dans la conuerfation.
 
 Digitized by Google
 
 //. Part* De l'Infinitif. Si
 
-. Xes verbes , deuer , tener> Scauer , fe joignant auec l'Infinitif d'vn autre verbe , veulent fouuent la particule de entre deux $ comme , deue de fer^'û doit eftre $ ri*»* de hazer , il eft obligé de faire, El Sacerdote deue de fer adornade de todas virtudes,y a de dar al os otros exemple de bu en a, vida.
+. Xes verbes , deuer , tener> Scauer , fe joignant auec l'Infinitif d'vn autre verbe , veulent fouuent la particule de entre deux $ comme , deue de fer^'û doit eftre $ ri*»* de hazer , il eft obligé de faire,
+El Sacerdote deue de fer adornade de todas virtudes,y a de dar al os otros exemple de bu en a, vida.
 Su conuerfacien no ha de fer cen los copmnes exercicios de los hombres , mas con los Angeles en el cielo,y con los per fêtes en la tierra. Le Preftre doi; eftre orné de toutes les vertus , & eft obligé de donner aux autres l'exemple d'vne bonne vie. Sa conuerfation ne doit pas eftre parmy les exercices ordinaires des hommes - mais ou auec les Anges dans le Ciel , ou auec les parfaits dans la terre.
 
 Quelquefois on obmet le de 5 comme, Quanto es mas encombrada la grandeza del bombre, y mas largo fu poder , tante mayor deue fer fu agradecimiento y bumildad para con Dîos ,y que mas efirecha fera li cuenta que fe le pedira , y mas rigorofo el juyfio ; porque les poderojos poderefamente fer an atormentados , fi ne h*%en lo que deuen. Plus la grandeur de l'homme eft éleuée , & plus fon pouuoir eft étendu : plus fa reconnoiffance & ion humilité enuers Dieu doiuent eftre grandes 5 parce que le compte qu'on. lujr demandera fera d'autant plus grand > & le jugement plus rigoureux : dautant que , comme il eft écrit , les puiffans feront puiffamment tourmentez , s'ils ne font ce qu'ils doiuenr.
@@ -10550,7 +11240,8 @@ Le Gérondif ou Participe en do eft plus fréquent, &fe doit refoudre comme le G
 
 Il fe prend pour tous les temps 5 defcubrieron les fubito en faliendo, ils les découurirent aufli-toil c» fortant. Où il marque le prêtent.
 
-Aquiquiero acoftarme,y en cayendo, La ficfta,ire feguiendo mi corcillo. Bofcan. le veux me repofer icy , Se quand le chaud fera paffé , aller après mon cheureuil. Ou il marque le futur.
+Aquiquiero acoftarme,y en cayendo,
+La ficfta,ire feguiendo mi corcillo. Bofcan. le veux me repofer icy , Se quand le chaud fera paffé , aller après mon cheureuil. Ou il marque le futur.
 
 Que la eafara muy freftû.
 
@@ -10563,7 +11254,8 @@ Ils font encore cette circonlocution par le verbe sndaty aller ; comme, el fe yu
 
 Digitized by Google
 
-//. Part, Dis Advérk$; *$ CHAPITRE V.
+//. Part, Dis Advérk$; *$
+CHAPITRE V.
 
 'Des ParticttUs indéclinables* /. Des Muerhs.
 
@@ -10605,13 +11297,16 @@ Digitized by
 
 //. Part. Des Prépositions. S$
 
-d'auprès y deUnte , deuant , en prefence 5 dejpue^ depuis , après 5 detras , deflus , audeflus , derrière; emfos , après vne perfonne $ rez , *rays , le long 3 Ainfi Ton àix^Cerca de fit ca[a, auprez de fon logis, Cetca de mi , en mon pouuoir , &c.
+d'auprès y deUnte , deuant , en prefence 5 dejpue^ depuis , après 5 detras , deflus , audeflus , derrière; emfos , après vne perfonne $ rez , *rays , le long 3
+Ainfi Ton àix^Cerca de fit ca[a, auprez de fon logis,
+Cetca de mi , en mon pouuoir , &c.
 
 AVERTISSEMENT.
 
 >
 
-Les Grammairiens font encore pafler icy pour prepofition s beaucoup de mots qui ne le font pas : comme , dejla parte, deçà» défie cabotât ce cofté là s qui font proprement trois mots j de efta farte , de efte cabo : d'oii vient que efie s'accorde auec fon fubllantif , & que ce feroit faute dédire deftt farte , par exemple , pour défia parte. Et de m cime défunte , en {rente , tout droit , vis à vis * à l'opofite : qui viennent de f rente , pris de fronte , le front j en torno , autour > alcn- . tour; encima, fur, au haut. Car comme j'ay_dit dans la Grammaire Italienne ; ce qui a deuanc foy vne prepofition
+Les Grammairiens font encore pafler icy pour prepofition s beaucoup de mots qui ne le font pas : comme , dejla parte, deçà» défie cabotât ce cofté là s qui font proprement trois mots j de efta farte , de efte cabo : d'oii vient que efie s'accorde auec fon fubllantif , & que ce feroit faute dédire deftt farte , par exemple , pour défia parte. Et de m cime défunte , en {rente , tout droit , vis à vis * à l'opofite : qui viennent de f rente , pris de fronte , le front j en torno , autour > alcn- . tour; encima, fur, au haut. Car comme j'ay_dit dans la
+Grammaire Italienne ; ce qui a deuanc foy vne prepofition
 
 2ui le gouuerne , ne me femble pas proprement prepofition; ce n'eft qu'on les veuille prendre pour vn fcul motcompofé , comme j'ay mis cy-deflus , acerca , touchant , decerca 9 de prés j detras , derrière , &c quelques autres y parce que leur lignification femble marquer qu'ils font prepolîtio as.
 
@@ -10637,7 +11332,8 @@ ESPAGNOLE-
 
 #
 
-Comprenant vne breue inftruftion fir U Poejie de cette Langue. ,
+Comprenant vne breue inftruftion fir U
+Poejie de cette Langue. ,
 
 O vs n'auons icy que deux choies à coufiderer dans la Poè'fie Éfpagnole ; les ver S en particulier , & les ouurages en vers.
 Les vers en particulier , comme ceux de toutes les autres langues vulgaires > ne confident généralement parlant , que dans le nombre des fyllabes , & dans la rime. Aquoy Ton peut citf» core joindre l'Accent & la Cefùre , pour quelque? efpeces particulières.
@@ -10650,7 +11346,8 @@ Des vers en particHlier.
 
 $Lt premièrement du nornbre des Syllabes^
 
-Y Es vers Efpagnols , auflî-bien que les Ita-JL/ liens , ont pour l'ordinaire l'accent fur la pénultième.
+Y Es vers Efpagnols , auflî-bien que les Ita-
+JL/ liens , ont pour l'ordinaire l'accent fur la pénultième.
 
 Digitized by Goc
 
@@ -10658,18 +11355,23 @@ Digitized by Goc
 
 Quelquefois néanmoins ils en font dont l'accent tombe (ur la dernière fyllabe du vers,qu'à caufe de cela ils nomment ve rs aigus. Mais il en aniue alors comme à nos vers mafculins au regard des féminins j qui eft que ces vers ont vne fyllabe de moins que ceux de mefme efpece , qui aur oient l'accent fur la pénultième : De forte que files ordinaires font d'onze fyllabes , ceux-cy qui ont l'accent fur la dernière , n'en auront que dix.
 
-Et quelquefois au contraire ils en font dont l'accent fe trouue fur l'antépénultième , & alors ils ont vne fyllabe de plus que l'efpece à laquelle on les rapporte. De forte que fi les ordinaires ont onze lyllabes , ceux-cy que les Italiens appellent [druccioli , en auront douze.
+Et quelquefois au contraire ils en font dont l'accent fe trouue fur l'antépénultième , & alors ils ont vne fyllabe de plus que l'efpece à laquelle on les rapporte. De forte que fi les ordinaires ont onze lyllabes , ceux-cy que les Italiens appellent
+[druccioli , en auront douze.
 
 De plus les Efpagnols diuifent d'ordinaire leurs vers en entiers , & en rompus , qui font comme partie de ces entiers.
 
 Ces deux obferuations générales eftant fiippofces,on peut réduire les vers Efpagnols à fept ou huit efpeces.
 
-La i. & la i. font du vers entier de huit fyllabes & de fon rompu de quatre, ayant l'vn & l'autre l'accent fur la pénultième 5 qu'ils appellent verfes de RedondtlU mayor , parce qu'ils en compofent leurs grands rondelets. ; comme, Cauallero
+La i. & la i. font du vers entier de huit fyllabes & de fon rompu de quatre, ayant l'vn & l'autre l'accent fur la pénultième 5 qu'ils appellent verfes de RedondtlU mayor , parce qu'ils en compofent leurs grands rondelets. ; comme,
+Cauallero
 - No créas al lifongero
-Ni te midas Con mentiras conocidas.
-La 3. & la 4. font du vers entier Italien d'on-i ze fyllabes : comme,
+Ni te midas
+Con mentiras conocidas.
+La 3. & la 4. font du vers entier Italien d'on-i
+ze fyllabes : comme,
 
-Amor quepudohazer que Dios mûrie Jfe m Et de fon rompu de fept : comme,
+Amor quepudohazer que Dios mûrie Jfe m
+Et de fon rompu de fept : comme,
 
 Mas blanc 0 queelArmino.
 ÏA f, des vers de douze fyllabes : comme,
@@ -10706,7 +11408,8 @@ Ella fer dida
 
 Sera h alla dû.
 
-Ams pour mefnrer les vers JEfpagnols.
+Ams pour mefnrer les vers
+JEfpagnols.
 
 11 n'y a que deux obferuations à faire pour mefurer les vers Efpagnols.
 
@@ -10718,20 +11421,32 @@ No viendoos f or no ofenderos . Peroya fernando en mi
 
 No fuedo dexar deveros
 
-Acordandome que os v4 n Con dejfeofo cuydada .
+Acordandome que os v4 n
+Con dejfeofo cuydada .
 
 Digitized by Google
 
 Novv. Méthode Espagnole,
 
-Voy como Ioçq a bufcaros Y dejpues que os he topado Daria por no hallaros El bien de aueros hallado.
-Quelquefois mefme cela fe fait de la finale d'vn vers a l'égard du commencement d'vn autre ; fçauoir d'vn entier & d'vn rompu : comme, El inuincible foldado En la batalla.
-Qd le rompu feroit trop long d'vne fyîlabe fi oit nefaifoit elifion d'en auec foldado.
+Voy como Ioçq a bufcaros
+Y dejpues que os he topado
+Daria por no hallaros
+El bien de aueros hallado.
+Quelquefois mefme cela fe fait de la finale d'vn
+vers a l'égard du commencement d'vn autre ; fça-
+uoir d'vn entier & d'vn rompu : comme,
+El inuincible foldado
+En la batalla.
+Qd le rompu feroit trop long d'vne fyîlabe fi oit
+nefaifoit elifion d'en auec foldado.
 
 Cetce elifîon ne fëfait point quand le mot fuiuant commence par vne h alpirée , non plus qu'en ftançois : comme,
 
 Mas que kare SeHora.
-On ne la fait point auflî quand le premier mot cft d'vne feule voyelle , ou que l'accent le trouue fur la voyelle qui deuroit eftre mangée : comme, O aima defuenturada De tu aima cuydadofi Peroyj* tornando en mi.
+On ne la fait point auflî quand le premier mot cft d'vne feule voyelle , ou que l'accent le trouue fur la voyelle qui deuroit eftre mangée : comme,
+O aima defuenturada
+De tu aima cuydadofi
+Peroyj* tornando en mi.
 La féconde obferuation efl: de la prononciation des diphthongues en vne feule fyllabe , comme leur nom le fignifie.
 
 Mais il faut remarquer que tous les mots ou U y a deux voyelles defùittc ,ne font pas toufiours diphthongue dans les vers E(pagnols 3 car lors que l'accent eftfiir la première de ces voyelles , l'éleuement de la voix qui s'y fait les diuifè ordinairement de fyllabes en cette langue : comme alegrta, de]fe'o y &cc. . ,
@@ -10744,7 +11459,8 @@ I
 
 IIL Part. De la Rime. 91
 
-deux fortes de diphthongues , fçauoir Jes Eftenduës & les Referrées 5 quoy qu'ils ne diuifent pas tomt à fait la diphthongue pour l'accent. V. Non* Meth. lui. t. fart. ch. 1. e£» 3. f art ' Ia
+deux fortes de diphthongues , fçauoir Jes Eftenduës & les Referrées 5 quoy qu'ils ne diuifent pas tomt à fait la diphthongue pour l'accent. V. Non*
+Meth. lui. t. fart. ch. 1. e£» 3. f art ' Ia
 
 Que fi l'accent n'eft fur pas vne des deux voyel - les , mais fur la (yllabe précédente : ces voyelles alors font au(fi diphthongue f parce qu'il n'y a rien qui les (èpare : comme , vicie , gracia ,gloria y fi ce n'eft dans la ter minait on des vers fdruccioles , ou elles paffent pour deux fyllabcs , par Dierefe.
 
@@ -10756,18 +11472,42 @@ De la Rime*
 LE s Efpagnols ont deux fortes de rimes y l'vne appellée Contenante >& l'autre AfTonante.
 La rime confonante commence toufiours comme en Italien ? à la fyllabe o£ eft l'accent. Et ainfi il y éh a de trois fortes félon les trois fortes de termU naifons des vers. .
 
-La première , qui eft la rime des (druccioles oit coiilans r c'eftàdire,des vers qui ont l'accent fiir l'antépénultième , fe prend depuis la voyelle de cette antépénultième (yllabe ; comme, Siluano mio , vna aficioa rarijjîm*,
+La première , qui eft la rime des (druccioles oit coiilans r c'eftàdire,des vers qui ont l'accent fiir l'antépénultième , fe prend depuis la voyelle de cette antépénultième (yllabe ; comme,
+Siluano mio , vna aficioa rarijjîm*,
 
-Vna beldad r que ciega luego ew viendol*, Vnjefoj diferecion exuUntiJpm*^
+Vna beldad r que ciega luego ew viendol*,
+Vnjefoj diferecion exuUntiJpm*^
 
 Digitized by Google
 
 $i Novv. Méthode Espagnole,
 
-Con vna dulce'habia , que en oyendola y Las duras penas mu eue enternectendolas, 6)ue fentiria m amador perdiendola?
-La féconde forte , qui eft la rime de ceux qui ont t'accent fur la pénultième , fè prend depuis la voyelle de cette penultéme fyllabe : comme, N o mas Ninfa cruel , y a eftas vengadx, No prueues tu furor en vn rendtdo^ La culpa acofta mia efia pagadz, Ablanda y a ejfh peebo endure ci do, Y refufeita vn aima ftpultada, 'En la tiniebla efeura de tu oluido, Que no cabe en tu fer valory fuerte, Que vn paftor como yo pueda ofenderte.
-La }. qui eft la rime de ceux qui ont l'accent fut la dernière, fe prend feulement depuis la voyelle de cette dernière fyllabe : comme, Mas aunque muera par tu No te lo dare a entender Y Torque no me quiero ver, Como te vifte por mi.
-S'il fe rencontre vne diphthongue à la fyllabe d'où fe prend la rime, il fofiir que la rime fe faite de la dernière voyelle de la diphthongue-par exemple , fuerte rime auec ofenderte - 9 fuelo , auec crelà; fuego , auec ciego ; muerdo , auec pierdo > ruydo y
+Con vna dulce'habia , que en oyendola y
+Las duras penas mu eue enternectendolas,
+6)ue fentiria m amador perdiendola?
+La féconde forte , qui eft la rime de ceux qui ont
+t'accent fur la pénultième , fè prend depuis la voy-
+elle de cette penultéme fyllabe : comme,
+N o mas Ninfa cruel , y a eftas vengadx,
+No prueues tu furor en vn rendtdo^
+La culpa acofta mia efia pagadz,
+Ablanda y a ejfh peebo endure ci do,
+Y refufeita vn aima ftpultada,
+'En la tiniebla efeura de tu oluido,
+Que no cabe en tu fer valory fuerte,
+Que vn paftor como yo pueda ofenderte.
+La }. qui eft la rime de ceux qui ont l'accent fut
+la dernière, fe prend feulement depuis la voyelle
+de cette dernière fyllabe : comme,
+Mas aunque muera par tu
+No te lo dare a entender Y
+Torque no me quiero ver,
+Como te vifte por mi.
+S'il fe rencontre vne diphthongue à la fyllabe
+d'où fe prend la rime, il fofiir que la rime fe faite
+de la dernière voyelle de la diphthongue-par exem-
+ple , fuerte rime auec ofenderte - 9 fuelo , auec crelà;
+fuego , auec ciego ; muerdo , auec pierdo > ruydo y
 * ûucepido ,tierra, zuccgxerra; mayor , auec doUr%.
 naeiè , auec gouerno 5 &fèmblables.
 
@@ -10777,26 +11517,39 @@ Q^py que les lettres de la terminaifon foient différentes , fi elles reçoiuent
 
 Ainfi Ton rime abrazo , auec guardabrafo . laz.o y auec mafo > regazo , auec picaço , & fèmblables.
 
-Larimeaflbnante n'eft pas proprement vne rime, mais feulement quelque reflemblancc de fon # Car Ton n'y confidere pour les vers qui ont l'accent fur la pénultième , finon qu'il y ait les mefmes voyelles dans la pénultième & dans la dernière fyllabe , fans prendre gaide aux confones. Ainfi Ces mots , ligera , cubterta , tierr* , mefa , tumenta, pena, lieu a, peuuent rimer enfèmble par rime allouante^ caufe de Ye pénultième, & de Vs final qu'ils xeçoiuent.
+Larimeaflbnante n'eft pas proprement vne rime, mais feulement quelque reflemblancc de fon #
+Car Ton n'y confidere pour les vers qui ont l'accent fur la pénultième , finon qu'il y ait les mefmes voyelles dans la pénultième & dans la dernière fyllabe , fans prendre gaide aux confones. Ainfi
+Ces mots , ligera , cubterta , tierr* , mefa , tumenta, pena, lieu a, peuuent rimer enfèmble par rime allouante^ caufe de Ye pénultième, & de Vs final qu'ils xeçoiuent.
 
 Et pour les vers qui ont l'accent fur la dernière;, on regarde feulement qu'ils ayent la mefme voyelle dans la dernière fyllabe , encore mefme que cette voyelle fojt précédée ou fuiuie de confone différente 3 comme , caracol , dolor, carafon , D4 w*,, nmo , amaro , nacio , &c. lefquels peuuent tous cftre receus pour rimer enfemble. Mais cette forte de rinien'cft prefquevfiiée quepotir les Romances^ & encore feulement dans le 2. 6c 4. vers des quadrains , les autres n'eftant point du tout rimez, „ comme on peut voir en cette defeeme d'Orphée, aux enfers , tirée de Queuedo.
-A bufear a, fu muger Orfeo baxv al infiernâ §{ue por fu muger no pu do Bax/ir a otra paru Orfeo % .
-Dizen que baxh cantando Tyo por certo lo tengo Que como baxaua btuda Cantaria de content 0.
-T>fzen que todas Us penas En verle fe fufpendieron Que no dexa para nadie • 'El que es cafado, fi es necio.
+A bufear a, fu muger
+Orfeo baxv al infiernâ §{ue por fu muger no pu do
+Bax/ir a otra paru Orfeo % .
+Dizen que baxh cantando
+Tyo por certo lo tengo
+Que como baxaua btuda
+Cantaria de content 0.
+T>fzen que todas Us penas
+En verle fe fufpendieron
+Que no dexa para nadie • 'El que es cafado, fi es necio.
 Mfin pndkcon fu bs>*z.
 
 Digitized
 
 5>4 Novv. Méthode Espagnole^
 
-G rangent Us tri fies reynos Aunque el darle fu muger
+G rangent Us tri fies reynos
+Aunque el darle fu muger
 
-Mas fue cafiigo que premio # Tufieronla en fu poder
+Mas fue cafiigo que premio #
+Tufieronla en fu poder
 
 Mas con tal ley fe la dieron •
 
-Que boluiendola a mirât Seperdieffen al momento.
-Tua el delante guiando % Que las mugeres fofpecho
+Que boluiendola a mirât
+Seperdieffen al momento.
+Tua el delante guiando
+% Que las mugeres fofpecho
 
 Que faben yrfe y Ueuar
 
@@ -10828,7 +11581,8 @@ Des manières anciennes*
 
 L'ON peut diftinguer deux fartes de poefieEfpagnole^ Tvne ancienne qui leur ett propre^ èc l'autre nouuelle , qui eft imitée des Italiens, v
 
-On doit rapporter à l'ancienne les Couplets ou Rondelets , qui répondent à nos Stances : Les Villanelles,qui répondent à nos Ballades :les Ro.^ œanecs „les Seguidilles y $c les Glofes.
+On doit rapporter à l'ancienne les Couplets ou
+Rondelets , qui répondent à nos Stances : Les Villanelles,qui répondent à nos Ballades :les Ro.^ œanecs „les Seguidilles y $c les Glofes.
 
 ♦
 
@@ -10846,9 +11600,11 @@ Des Complets on Rondelet r#
 
 Ef premièrement de ceux du Grand art.
 
-Ce que les Efpagnols appellent Copias & Redon* dittas , eft proprement ce que nous appellent Stances en François: & c'eft comme la matière dont ils compofent les autres ouurages en vers. •
+Ce que les Efpagnols appellent Copias & Redon* dittas , eft proprement ce que nous appellent
+Stances en François: & c'eft comme la matière dont ils compofent les autres ouurages en vers. •
 
-Us diftinguent trois fortes de Rondelets. Ceux qu'ils appellent Rondelets de Grand art,les Grands Rondelets, & les Petits Rondelets.
+Us diftinguent trois fortes de Rondelets. Ceux qu'ils appellent Rondelets de Grand art,les Grands
+Rondelets, & les Petits Rondelets.
 
 Les Rondelets de Grand an ne font autre choie que des Stances de grands vers de douze fy 11abes y ou d'onze , lors que l'accent eft fur la dernière du vers.
 
@@ -10856,7 +11612,8 @@ Les plus communs font de huit vers , dont le le 4. le s & le S. riment enfemble 
 
 Ces Rondelets ont quelque chofè de grand , te furent fort cftimezdans le commencement , c*eflr à dire , du temps de Iean de Mena , que quelque?- vns en eftiment eftre l'auteur ; & ils font fort propres à introduire vn personnage dont le difcours îbk vn peu animé de zele ou de paffion. C'eft ainfi que cét Auteur s'en ferc pour faire parlfcr S. Ambroife , qui s'enfuit de Milan , lors qu'on le youlUç faire Euefque. . O montes de Kitria >y ^ppto pohlados
 
-De fantos V atones , al mundo y a muerto* Do eftando Us cuerfos caydos , e yertos
+De fantos V atones , al mundo y a muerto*
+Do eftando Us cuerfos caydos , e yertos
 
 . Los animos trden en Dios abrafadot.
 
@@ -10866,9 +11623,22 @@ Digitized by Google
 
 $6 Novv. Méthode Espagnole,
 
-Vichofos vofotros , a qui en los cuydados JDel mundo no turban el dulce repofo Que en vida os quemays en fuego amorofr T en muerte viuïs en Dios trasformzdos* O quien ejla noche paffara de buelo il golf o Ti/reno, y al Nilo ttegara Y en ejfos defiertos la vida pajfara Subiendoy baxando mil vezes al ciedo.
-O quien fe abraçara con Hios en el fuelo T a folas tuuiera coloquios con el Oyendo palabras mas dulce s que miel Con que fe banxra el aima en confuelo.
-Il s'en fait aufli de cinq vers , dont le i. répond au 3. & 4. & le fécond au y. comme celuy-cy de Caftillejo i vn de fes amis à qui il demandoit confeil.!
+Vichofos vofotros , a qui en los cuydados
+JDel mundo no turban el dulce repofo
+Que en vida os quemays en fuego amorofr
+T en muerte viuïs en Dios trasformzdos*
+O quien ejla noche paffara de buelo
+il golf o Ti/reno, y al Nilo ttegara
+Y en ejfos defiertos la vida pajfara
+Subiendoy baxando mil vezes al ciedo.
+O quien fe abraçara con Hios en el fuelo
+T a folas tuuiera coloquios con el
+Oyendo palabras mas dulce s que miel
+Con que fe banxra el aima en confuelo.
+Il s'en fait aufli de cinq vers , dont le i. répond
+au 3. & 4. & le fécond au y. comme celuy-cy de
+Caftillejo i vn de fes amis à qui il demandoit
+confeil.!
 
 Fues foys omendge, do quifo el faber
 Hazer fu morada ,teniendo for cierto
@@ -10882,7 +11652,11 @@ Les grands Rondelets font des Stances de ver9 de huit fyllabes , ou de £ept qua
 
 Ces Rondelets font limples ou doubles.
 Des fimples les vns font appeliez quartetes , ou: •quadrains , & font composez de quatre vers qui riment, ou le & auec le 4. &les deux autres eaV fcmble , ou alternatiuement : comme,.
-Siempre viene el defengano Quanào el dolor es mortat For no conocer el mal En el principio del dvào. êfee el fuego qjie prende en paja
+Siempre viene el defengano
+Quanào el dolor es mortat
+For no conocer el mal
+En el principio del dvào.
+êfee el fuego qjie prende en paja
 
 O en algun
 
@@ -10897,7 +11671,8 @@ Si al principio no fe ataja
 Quema la caja y al dtano.
 Les autres s'appellent Quintilles , ou Quintillas^ & font compofez de cinq vers , dedeux rimes feulement que le poète range àdiferetion.
 
-Ainfi on peut faire rimer les impairs cnfemble, & les pairs cnfemble : comme, S in enganarme me engano
+Ainfi on peut faire rimer les impairs cnfemble, & les pairs cnfemble : comme,
+S in enganarme me engano
 
 X a mi grado , a tnt defpecho
 
@@ -10916,7 +11691,8 @@ Lo que me enfada , de s hago;
 
 No tengo fermez.* en nada. [ "
 
-Ou le 1. auec le j. & 4. & le t. auec le comme T>s la gloria défie fuelo,
+Ou le 1. auec le j. & 4. & le t. auec le comme
+T>s la gloria défie fuelo,
 
 Edtficio fin cimiento^
 
@@ -10926,7 +11702,8 @@ Flor que marïhit* el yelo^'
 
 T paja que lleua el viento. * * -
 
-Ou le c. auec le 1. & 4, & le 3. auec le f . comme, La vida humana tan breue,
+Ou le c. auec le 1. & 4, & le 3. auec le f . comme,
+La vida humana tan breue,
 
 Que a penas hombre fe muew
 
@@ -10949,9 +11726,11 @@ I
 $8 Novv. Méthode Espagnole,
 
 Delplazer^ que fiemfre dura.
-Les Rondelets doubles font compofez de deux Rondelets {impies , oui peuuent eftre de trois fortes ; ou de deux quadrains , ou de deux cinquains: ou d' vn de quatre vers , & d'vn de cinq.
+Les Rondelets doubles font compofez de deux
+Rondelets {impies , oui peuuent eftre de trois fortes ; ou de deux quadrains , ou de deux cinquains: ou d' vn de quatre vers , & d'vn de cinq.
 
-Les Rondelets compofèz de deux quadrains Rappellent oebauas^ oftaues, & rimçxu comme ks quadrains du (onnet : comme, §uien con el muni* fe cafa,
+Les Rondelets compofèz de deux quadrains
+Rappellent oebauas^ oftaues, & rimçxu comme ks quadrains du (onnet : comme, §uien con el muni* fe cafa,
 
 Ama bien > que poco dura-, ' *
 
@@ -10965,8 +11744,18 @@ Su tiquez.* tan inftable,
 Que antes de Uegar fe paff*.
 Les Rondelets compofez de deux cinquains,
 * f appeltentD^«***r dizains. Ccft ce qu'on ap-
-pelle Copia Real t le Rondelet royal, à caufe de la îrrauité. Voicy l'exemple qu en donne Reugifo* gui*» fe atreue a nauegar % Mn tan poligrofo mar, jyonde el ftloto es incierto 9 X ay pelgros en el puerto, * Ko menos que en alta mar.
-Vende nauegas de fuerte> £hte te ves çada momento, Entre las ondas y el vient*, Tragando fa dura muçrte, O viunndo con tormento.
+pelle Copia Real t le Rondelet royal, à caufe de la
+îrrauité. Voicy l'exemple qu en donne Reugifo*
+gui*» fe atreue a nauegar %
+Mn tan poligrofo mar,
+jyonde el ftloto es incierto 9
+X ay pelgros en el puerto, *
+Ko menos que en alta mar.
+Vende nauegas de fuerte>
+£hte te ves çada momento,
+Entre las ondas y el vient*,
+Tragando fa dura muçrte,
+O viunndo con tormento.
 
 JII. Des Petits Randtlets.
 
@@ -10980,12 +11769,20 @@ qui riment ou alterna ti uemem , ou le i . auec le 4. & le x. auec le 3. Ou dont
 
 Quelquefois néanmoins on en fait auffi de 4, de 5. &dc 10. vers.
 
-Ces Rondelets font principalement propres poux les plaintes , & fe chantoient autrefois aux funérailles des morts. A caufe dcqùoy les Efpagnols les appellent Endechas, Dexome mi psdre.
-Lleno de amargura, Nino delieato;
+Ces Rondelets font principalement propres
+poux les plaintes , & fe chantoient autrefois aux
+funérailles des morts. A caufe dcqùoy les Efpa-
+gnols les appellent Endechas,
+Dexome mi psdre.
+Lleno de amargura,
+Nino delieato;
 Tobre y fin ventura.
-El criado antiguo, Que antes me fcruis, Si por mi pejjaua.
+El criado antiguo,
+Que antes me fcruis,
+Si por mi pejjaua.
 No me cône ci a.
-Aprefent Ton s'en (ert dans les Romances fie Vtilanclles , pour exprimer quelque paflïon,
+Aprefent Ton s'en (ert dans les Romances fie
+Vtilanclles , pour exprimer quelque paflïon,
 
 ï
 
@@ -10995,7 +11792,8 @@ IV. Des Rondelets méfiez, de vers rompus.
 
 *
 
-Outre ces trois fortes de Rondelets , il y en a d'autres qui rccoiuent des vers rompus meflez aueedes entiers , comme nous voyons que dans nos Stances on meflefouuent de petits vers auec des grands. Ce qui eft fort propre pour marquer uelque pa(Tion ou quelque transport capable 'interrompre la voix.
+Outre ces trois fortes de Rondelets , il y en a d'autres qui rccoiuent des vers rompus meflez aueedes entiers , comme nous voyons que dans nos Stances on meflefouuent de petits vers auec des grands. Ce qui eft fort propre pour marquer uelque pa(Tion ou quelque transport capable
+'interrompre la voix.
 Ce meflange fepeut faire en tant de manières, qu'il feroit inutile de les rapporter toutes.
 
 11 y en a où l'on entrelafTe dans le Rondelet deux vers rompus qui riment enfèmble, fçauoir le-troifiéme , & le fixiéme : comme eu cet exemple de Don George Manrique.
@@ -11007,14 +11805,23 @@ t
 
 ioo Novv. Méthode Espagnole^
 
-Como de/pues de acordado Dà dolor
+Como de/pues de acordado
+Dà dolor
 
 Como à nueftro parecer
 Qualquiera tiempo pajfado
 Tue mejor.
 
-. 11 y en a qui après trois vers entiers mettent va rompu. Le premier vers de la première Stance c fiant libre , & celuy de fes fui □ an te s rimant toujours auec le rompu qui les précède : comme, La muette lo arrafa todo Y al mas alto Emperador Tguala con el paftor T el mas chico.
-Va mas feguro que el rico For que vi menos cargado lo que pone en cuydado T en aprieto. te paffc les aatres fortes qu'on peut voir dans Rengifo , & dans le fieur Benfc du Puis qui les ;aj>portc,
+. 11 y en a qui après trois vers entiers mettent va rompu. Le premier vers de la première Stance c fiant libre , & celuy de fes fui □ an te s rimant toujours auec le rompu qui les précède : comme,
+La muette lo arrafa todo
+Y al mas alto Emperador
+Tguala con el paftor
+T el mas chico.
+Va mas feguro que el rico
+For que vi menos cargado lo que pone en cuydado
+T en aprieto.
+te paffc les aatres fortes qu'on peut voir dans
+Rengifo , & dans le fieur Benfc du Puis qui les ;aj>portc,
 
 //. Des Fil Une lies.
 
@@ -11128,10 +11935,16 @@ Les Romances feruerçt à chanter les a&ions glorieufes des Grands perfonnages y
 
 Ils fe font de vers de grand Rondelet, ou depctit Rondelet , c»eft à dire , de 8. oude 6, fyllabes.
 
-Ces vers font difpofez par quadrains , dont le i. ▼ers & le j. font libres &fàns rimes , &lc i. Srle 4. n'ont entr'eux qu' vnerime aflbnante. C'eft pourquoy , dit Rengifo , il n y a rien de fi facile que de faire des Romances , quant à la verfification 5 & il n'y a rien de fi difficile , quant à la grandeur de Texpreflion ; parce qu'il faut que le lujct foit tel^ & les termes fi grands & fi nobles , qu'ils puiflent emporter refput , fans tirer prefquc aucun aide de la verfification.
+Ces vers font difpofez par quadrains , dont le i. ▼ers & le j. font libres &fàns rimes , &lc i. Srle 4. n'ont entr'eux qu' vnerime aflbnante. C'eft pourquoy , dit Rengifo , il n y a rien de fi facile que de faire des Romances , quant à la verfification 5 & il n'y a rien de fi difficile , quant à la grandeur de
+Texpreflion ; parce qu'il faut que le lujct foit tel^ & les termes fi grands & fi nobles , qu'ils puiflent emporter refput , fans tirer prefquc aucun aide de la verfification.
 
-En voicy vn fait nouuellement , fur le fujet de l'ambaffade de M. le Marefchal Duc de Grammont , qui m'a paru fort beau & fort plein dcfprit.
-Quadrilla de ci en galanes» Va por la puena de Alcala* Y por las caBes de Madrid Con gran pompa y con brio p*Jf* 4
+En voicy vn fait nouuellement , fur le fujet de
+l'ambaffade de M. le Marefchal Duc de Gram-
+mont , qui m'a paru fort beau & fort plein dcfprit.
+Quadrilla de ci en galanes»
+Va por la puena de Alcala*
+Y por las caBes de Madrid
+Con gran pompa y con brio p*Jf* 4
 
 Es el 'Du que de A gr amont*
 Capo de efia tropa braua,
@@ -11143,7 +11956,8 @@ A fu lindo trage y cara,
 Ta pareee fer Efpahol
 Al fojfttgo y la palabra.
 
-Va por la pofta correndô Que de a/rnor las Embaxtdas*
+Va por la pofta correndô
+Que de a/rnor las Embaxtdas*
 
 I mj
 
@@ -11155,9 +11969,13 @@ Digitized by Google
 
 J04 Novv. Méthode Espagnole,
 
-Deuen yr à toda prieffa-T fi fe puede con alas.
+Deuen yr à toda prieffa-
+T fi fe puede con alas.
 
-For ver el tropel bizarro tes Senores y las Damas, • Salen luego a los balcones Tfe affoman a las ventants. -
+For ver el tropel bizarro
+tes Senores y las Damas, •
+Salen luego a los balcones
+Tfe affoman a las ventants. -
 
 Fer la rica plateria
 Cotre la quadrilla vfana,
@@ -11169,9 +11987,18 @@ JÏaJpi el Bu que graue y galan,
 Que quien a vn fol va bufcando
 For la del fol deue pajfar. '* * •
 
-, El Duquepor fu Rey bufca ' / • A la lnfanta el fol de Ejpana> 1 Vn fol que tuuo fu oriente ponde el del cielo fe tapa.
+, El Duquepor fu Rey bufca ' / •
+A la lnfanta el fol de Ejpana> 1
+Vn fol que tuuo fu oriente
+ponde el del cielo fe tapa.
 - - §&} e *U* efconde el pianet*
-Viendo fu luz afrentada, For los claros efplendores De los ojos de la Infant a. r.ApeafeM fauio Duque T llegado al Real alcapar, Con fu admirable ayre y gratta Afft a la Frinctfa habla. "
+Viendo fu luz afrentada,
+For los claros efplendores
+De los ojos de la Infant a.
+r.ApeafeM fauio Duque
+T llegado al Real alcapar,
+Con fu admirable ayre y gratta
+Afft a la Frinctfa habla. "
 
 El Rcy mi Senor famofo
 For la gloria ie fus armas»
@@ -11191,16 +12018,19 @@ Digitized by Google
 
 777. Pdrt* Des Romances. 105
 
-Y Infant a oyendo efia habla 9 Mas el roficler no borra
+Y Infant a oyendo efia habla 9
+Mas el roficler no borra
 
 Los lyrios de fié cars alba, .
 gue en fu pecbo tienen rayiez,
 
-Y los fembra amor en fu aima. * A tu Rey con mi aima butine . .
+Y los fembra amor en fu aima. *
+A tu Rey con mi aima butine . .
 
 Dife la Infant a turbada,
 
-Y fea nueftro amor cafio La dulce prenda de la pœz.
+Y fea nueftro amor cafio
+La dulce prenda de la pœz.
 
 Se buelue el gloriofo Dit que
 
@@ -11210,9 +12040,17 @@ Lleua al pueblo el go%o y la paz> . ~
 
 Y al Rey palabras de Huma.
 
-Il y a des Romances où Ton reprend vnvers après chaque quadrain de mcfmc affonance , que les z. & 4. vers. D'autres où Ton ne reprend ces vers qu'après deux quadrains. En voicy vn au S. Sacrement, où les affonantes fbnt*& a> Se le vers répété, Amayna , amayna la vel* % for nnefiro mar nauegando * En vna naue limera Viene disfrafado Chrifio De baxo de blanca vêla* Ll aima afiigiday trifie Conociendo la reftna Al maeftro de la noue
+Il y a des Romances où Ton reprend vnvers après chaque quadrain de mcfmc affonance , que les z. & 4. vers. D'autres où Ton ne reprend ces vers qu'après deux quadrains. En voicy vn au
+S. Sacrement, où les affonantes fbnt*& a> Se le vers répété, Amayna , amayna la vel* % for nnefiro mar nauegando *
+En vna naue limera
+Viene disfrafado Chrifio
+De baxo de blanca vêla*
+Ll aima afiigiday trifie
+Conociendo la reftna
+Al maeftro de la noue
 
-Y a los grumetes vo^ea, Amayna , amayna la vcla;
+Y a los grumetes vo^ea,
+Amayna , amayna la vcla;
 
 . J J*a naue qtfiere fietar - , torque la fuya fe anega <5}ue en el de aquefte mundo .
 
@@ -11222,17 +12060,20 @@ Le pide que fe detenga
 
 Y per todo el mar falade
 
-Solo aquefta voz refuena, - Amayna, amayna la. vclau
+Solo aquefta voz refuena, -
+Amayna, amayna la. vclau
 
 Digitized by Google
 
 io6 Novv. Methodi Espagnole,
 
-En lo mas alto fe pone Sentado fobre cubierta
+En lo mas alto fe pone
+Sentado fobre cubierta
 
 T del cïelo y mar las aguas
 
-Con fus lagrimas aumentx, T en fus penfamientos dite
+Con fus lagrimas aumentx,
+T en fus penfamientos dite
 
 €^ne es enfonces quien la lieu*
 
@@ -11272,7 +12113,9 @@ Vna y ou a vez les ruega
 Y a los grumetes vozea,
 
 Amayna , amayna la vela.
-Quelquefois néanmoins le i. & le 4. riment par rimes confonantes. Comme dans le fuiuant de George de Montemayor. guanto y$ trijte nact
+Quelquefois néanmoins le i. & le 4. riment par rimes confonantes. Comme dans le fuiuant de
+George de Montemayor.
+guanto y$ trijte nact
 
 Luego nact defdichada
 
@@ -11303,7 +12146,8 @@ Oluide >yfuy 0 lui dada
 
 Efio caufo vn cafamiento
 
-Que a mi me tiene canfada* Cafarayo cen la tiérra
+Que a mi me tiene canfada*
+Cafarayo cen la tiérra
 
 }Uù me viera fepultad*
 
@@ -11311,9 +12155,27 @@ Entre tenta defuentura ' • v
 
 IF. Des Segnidillcs.
 
-Les Seguidillcs fefont de vers de petit Rondelet ou de fix fyliabcsv Elles font peu différentes des Romances , rimant de mefmc le i. & * vers paraflananccs : hormis que raflbnancc n'cft pas luiuie comme dans les Romances. L'exemple lUi-Mant d* Lope de Vega peut fuffire pour en fairq comprendre Ja difpoliiioiu A la dina dana Reyna foberana A la dana dina Senora diuina.
-Reyna delos cieles Honefta Se fiera Cuya blanca f rente , Ejtrellas adornan.
-A quien Us dos rayos De la lima bermofa Sir tien de chapinss A effet pies que adoratil Virgen que a Dios difits Carne y fangre feU
+Les Seguidillcs fefont de vers de petit Ronde-
+let ou de fix fyliabcsv Elles font peu différentes
+des Romances , rimant de mefmc le i. & * vers
+paraflananccs : hormis que raflbnancc n'cft pas
+luiuie comme dans les Romances. L'exemple lUi-
+Mant d* Lope de Vega peut fuffire pour en fairq
+comprendre Ja difpoliiioiu
+A la dina dana
+Reyna foberana
+A la dana dina
+Senora diuina.
+Reyna delos cieles
+Honefta Se fiera
+Cuya blanca f rente ,
+Ejtrellas adornan.
+A quien Us dos rayos
+De la lima bermofa
+Sir tien de chapinss
+A effet pies que adoratil
+Virgen que a Dios difits
+Carne y fangre feU
 
 Digitized
 
@@ -11321,23 +12183,27 @@ io8 Novv. Méthode Espagnole,
 
 Ejfa monedica
 
-De gracia y de gloria* Medalla diuina
+De gracia y de gloria*
+Medalla diuina
 
 De las très perfonas *
 
 A un qu e en alla visa - •<
 
-La fegunda fola. • Oyreys la ventura
+La fegunda fola. •
+Oyreys la ventura
 
 Qa e *l atefira
 
 Para vueftro hijo
 
-Dios en carne humant A la dina dan a
+Dios en carne humant
+A la dina dan a
 
 Reyr a foberana
 
-A la dana dina » ■ SeSora diuina. " * Vos que foys la dina
+A la dana dina » ■ SeSora diuina. " *
+Vos que foys la dina
 
 Entre las mugeres
 
@@ -11400,7 +12266,8 @@ Ce qu'ils appellent Glofcs , eft quand ils prennent d'abord quelque mot ou quelq
 
 Texte*
 
-Si el que da lauida Uora Como Ce puede reyr . .
+Si el que da lauida Uora
+Como Ce puede reyr . .
 
 El trifte , que ha de morit«
 
@@ -11436,17 +12303,24 @@ Si alos teforos mortales
 Tien el honArt inclination
 - T dexa Us celefiiales
 
-Tenga fus bienes por malts Torque fipienfa reyr Lo que es tan jufto fentit jîrguyo de fu plazer
+Tenga fus bienes por malts
+Torque fipienfa reyr
+Lo que es tan jufto fentit
+jîrguyo de fu plazer
 
-Ces Glofcs font particulièrement eftimées ,lor$ que Ton vous donne des vers desja faits , & que Ton vous détermine vn fujet fort différent de celuy de fes vers , pour les y faire entrer.
+Ces Glofcs font particulièrement eftimées ,lor$ que Ton vous donne des vers desja faits , & que
+Ton vous détermine vn fujet fort différent de celuy de fes vers , pour les y faire entrer.
 
-Quelquefois on ne reprend que le dernier vers du texte , comme on voit en cét exemple de fainte Therefe , qu'elle cemnpofa dans vn tranfpoit de l'amour diuin , & qui fait aflez voir de quelle ferucur d'efpiit cette grande Sainte eftoit animée.
+Quelquefois on ne reprend que le dernier vers du texte , comme on voit en cét exemple de fainte
+Therefe , qu'elle cemnpofa dans vn tranfpoit de l'amour diuin , & qui fait aflez voir de quelle ferucur d'efpiit cette grande Sainte eftoit animée.
 
-Que no deue de faber Hl trifte que ha de morir.
+Que no deue de faber
+Hl trifte que ha de morir.
 
 Digitized by Google
 
-'-///. Tart. G l os e s Texte.
+'-///. Tart. G l os e s
+Texte.
 
 9
 
@@ -11477,7 +12351,8 @@ Solo efperar la fait d a
 Me caufa vn dolor tan fiero,
 Que muero porque no muero,
 
-jîylque vida tan amargal Do no [e goxA il Senorl
+jîylque vida tan amargal
+Do no [e goxA il Senorl
 
 Y fi es dulce el arnor ,
 
@@ -11510,7 +12385,8 @@ Vengaya la dulce muerf*
 
 Venga el mcrir muy ligero,
 
-Que mucro porque no muer o 4 AqueUa vida de arriba
+Que mucro porque no muer o 4
+AqueUa vida de arriba
 
 Es la vida verdadera
 
@@ -11535,7 +12411,8 @@ Quiero muriendo alcanfarle:
 
 Pues a el folo es el que quiero,
 
-Que muero porque no muero« Ejtando aufente de ti
+Que muero porque no muero«
+Ejtando aufente de ti
 
 Que vida puedo ienert
 
@@ -11595,11 +12472,19 @@ En efie lazo tan fuerte:
 Mtra que muero por verte y
 T viuir fin ti no pue do,
 
-Qj£ muero porquc rio muero, ■ Llor»re mi muerte ya T lamentare mi vida En tanto que detenida, Por mis pecadas efià, O mi Vios , quant o fera, guando yo digo de vero» ~;ue muero porque no muero.
+Qj£ muero porquc rio muero, ■
+Llor»re mi muerte ya
+T lamentare mi vida
+En tanto que detenida,
+Por mis pecadas efià,
+O mi Vios , quant o fera,
+guando yo digo de vero»
+~;ue muero porque no muero.
 
 CHAPITRE IV. ^
 
-Des manières nounelles de vers que les Eftagnols ont imitées des Italiens.
+Des manières nounelles de vers que les
+Eftagnols ont imitées des Italiens.
 
 LEs Efpagnols ont efté long- temps qu'ils ne connoidoicnt aucune forme de PoèïF- qu -
 
@@ -11607,17 +12492,23 @@ Digitized by Google
 
 ii4 Novv. Méthode Espagnole,
 
-les anciennes que nous venons d'expliquer , & qui fans douce ont quelque chofè d'affA agréable, & affez. conforme au génie de cette langue. Maintenant néanmoins ils les ontprefque toutes quittées /pour fuiure celles qu'ils ont imitées des Italiens.
+les anciennes que nous venons d'expliquer , & qui fans douce ont quelque chofè d'affA agréable, & affez. conforme au génie de cette langue. Maintenant néanmoins ils les ontprefque toutes quittées /pour fuiure celles qu'ils ont imitées des
+Italiens.
 
 Bofcan & Garcillas fon amy, furent les premiers qui tentèrent de les introduire dans leur langue.
-Bofcan fit premièrement des Sonnets , puis des Chantons , des Rimes tierces , des Oftaues r & des vers libres. Garcillas compofà aufli do&ement en toutes ces fortes de rimes , & particulièrement en rimes tierces. Et cette nouuelle forme de pocïîc fut d'abord trouuée fi eftrange , que Chriftoual Caftillejo écriuircontre , quoy que depuis elle ayt emporté le deifiis.
+Bofcan fit premièrement des Sonnets , puis des
+Chantons , des Rimes tierces , des Oftaues r & des vers libres. Garcillas compofà aufli do&ement en toutes ces fortes de rimes , & particulièrement en rimes tierces. Et cette nouuelle forme de pocïîc fut d'abord trouuée fi eftrange , que Chriftoual
+Caftillejo écriuircontre , quoy que depuis elle ayt emporté le deifiis.
 
-Mais comme nous auons dèsja expliqué ces fortes de vers dans la Grammake Iralienne ,il fuffira d'en parler icy en peu de mots Suppliant le Le&eur de voir particulièrement en cette Grammaire, ce que nous auons dit de l'Accent. & de Ja Ce(ùic,
+Mais comme nous auons dèsja expliqué ces fortes de vers dans la Grammake Iralienne ,il fuffira d'en parler icy en peu de mots Suppliant le
+Le&eur de voir particulièrement en cette Grammaire, ce que nous auons dit de l'Accent. & de
+Ja Ce(ùic,
 
 /• Des Ottaues.
 
 Les O&aues des Efpagnols font de mefme que celles des Italiens , de Jiuiâ: vers entiers, d'onze fyllabes , dont le premier xime auec le 3. & le y.
-Xe fécond auec le 4. & le 6. Et les deux derniers enfemble. En voicy yn exemple tiré d'Alonfo de Ercilla.
+Xe fécond auec le 4. & le 6. Et les deux derniers enfemble. En voicy yn exemple tiré d'Alonfo de
+Ercilla.
 
 Saïga mi trabajada voz ,y romp*
 JEl fon confufo * y mifero Immêntv
@@ -11630,17 +12521,32 @@ Digitized by Google
 
 ///• Part. Man. novv. de vers 115
 
-Derrame en todo el orbe de la tierra Las armas y el furor , y nueua guerra.
+Derrame en todo el orbe de la tierra
+Las armas y el furor , y nueua guerra.
 
 Ils y mefloicnt autrefois atfez fouoent des vers de dix fyllabcs , qui ont l'accent fur la dernièremais maintenant ils réuitét le plus qu'ils peuueuu
 
 //. Des Rimes tierces.
 
-Les rimes tierce* des Efpagnols font difpofées comme celles des Italiens , en des Stances de trois vers, dont le 1 rime au j. le x. au premier de la Stance fuiuante , & ainfi jufques à la fin , où ils adjouftent vn vers de plus dans la dernière Scance , pourferuir de dernière rime , comme en cet exemple.
+Les rimes tierce* des Efpagnols font difpofées comme celles des Italiens , en des Stances de trois vers, dont le 1 rime au j. le x. au premier de la
+Stance fuiuante , & ainfi jufques à la fin , où ils adjouftent vn vers de plus dans la dernière Scance , pourferuir de dernière rime , comme en cet exemple.
 
-Sientome a las rtberas defios rios, Vonde ejlcy defterrado^y Uoro tantôt Que los bazen crecer los ojos mios* Si alguna vez por confolarme canto.
-Es cofa para mi de tant* pena y Qve tengo por mejor holuermt al Uan+o* gjien puede confolar Je en tierra agen# s Si de fu car a patria el dulce nombre Cada momenio en fus orejas fuena, X no pnede querer que no fe nombre ?
-Ils ont encore vne autre forte de rimes tierces, où le premier vers eft libre , & les deux autres riment enfemble. Lors qu'on n'en fait qu'vne ou deux , elles font bonnes au lieu de quadrains : cju^ fi elles font continuées , elles feruent pour mufique.
+Sientome a las rtberas defios rios,
+Vonde ejlcy defterrado^y Uoro tantôt
+Que los bazen crecer los ojos mios*
+Si alguna vez por confolarme canto.
+Es cofa para mi de tant* pena y
+Qve tengo por mejor holuermt al Uan+o*
+gjien puede confolar Je en tierra agen# s
+Si de fu car a patria el dulce nombre
+Cada momenio en fus orejas fuena,
+X no pnede querer que no fe nombre ?
+Ils ont encore vne autre forte de rimes tierces,
+où le premier vers eft libre , & les deux autres ri-
+ment enfemble. Lors qu'on n'en fait qu'vne ou
+deux , elles font bonnes au lieu de quadrains : cju^
+fi elles font continuées , elles feruent pour
+mufique.
 
 La magcjlad y gloria de los Reyes r
 El cttro y y la corona desfalece,
@@ -11663,11 +12569,20 @@ Les fonnets fimples, qui font les plus vfitez, font de meftne que les nottres & 
 Les fix derniers vers n'ont quelquefois que deux différentes rimes , comme les Italiens , tel qu eft
 
 celuy~cy. ;
-El ayre frefco delfauor humano fine agor* os da de cara, y os recréa, Tôt bien que afpire , y fauorable os Jea, Que os fi rua ,y os adore el mundo vano, K La fortuna fe os ri* , y pare vfano^
+El ayre frefco delfauor humano
+fine agor* os da de cara, y os recréa,
+Tôt bien que afpire , y fauorable os Jea,
+Que os fi rua ,y os adore el mundo vano,
+K La fortuna fe os ri* , y pare vfano^
 
-Que en v:s toda fe emplee , y en vos créa, S* ruedd âsfuba , quanto fe defta, .
-X *IU la tenga que d* vuefira mano. ^ Tendrèys la vida , el tiempo > y la memorta, §Ne no pajfe ? ay que rio , que pajfa preJlo y Qje el tiempo vente , y figue la vitoria.
-St îodo en breue torna de otro gefio y Bufcad la ceifiial , y eterna gloria, Yenfola aquefta empnfa echad el refto.
+Que en v:s toda fe emplee , y en vos créa,
+S* ruedd âsfuba , quanto fe defta, .
+X *IU la tenga que d* vuefira mano. ^
+Tendrèys la vida , el tiempo > y la memorta, §Ne no pajfe ? ay que rio , que pajfa preJlo y
+Qje el tiempo vente , y figue la vitoria.
+St îodo en breue torna de otro gefio y
+Bufcad la ceifiial , y eterna gloria,
+Yenfola aquefta empnfa echad el refto.
 Le fonnet double, eft celuy où ils méfient des ▼ers rompus , qui ont les mefmes rimes que les entiers ,&ainfi elles font doubles : dont Rengifo en fon liure de arte poitica .rapporte trois différentes manières. Mais il n'y a pas de doute qu'on n'en puiffe faire encore d'autres , par les diuers meflanges qu'on peut faire des vers entiers & des rompus.
 C eft pourquoy je me contenteray den don-
 
@@ -11718,7 +12633,9 @@ Digitized by Google
 
 u8 Novv. Méthode Espagmole >
 
-Mas eftas tan herotcas hazanas Defcubren el ardor de tus entrants 6^ue para amar mil mundos [on bâfrantes, T *un délias infinito amor fobrdra.
+Mas eftas tan herotcas hazanas
+Defcubren el ardor de tus entrants 6^ue para amar mil mundos [on bâfrantes,
+T *un délias infinito amor fobrdra.
 Le (onnec à queue prend vn vers rompu de 4. ou f . (yllabes , après chaque deux vers des quadrains , & vn après chaque Tercet j ce qu'on appelle la queue du fonnet, &ces vers rompus riment toufiours entr'eux , & non auec les vers du fonnet : Comme en cet exemple , fur les perfeâions de la Vierge.
 
 Los ojos de koneft'tjfim* paloma
@@ -11732,7 +12649,8 @@ Los labiés quai carmin desbecho en goma».
 Palabras y menées de donzeUas
 No arrogantes,
 
-Hl feebo quai conficionada pâma , Los pies quales rubis , que dan centeOas
+Hl feebo quai conficionada pâma ,
+Los pies quales rubis , que dan centeOas
 + O diamantes.
 
 la eftatura quai de vna hermofa palma
@@ -11760,16 +12678,34 @@ Lo mucho que a Dios tient s enojado,
 La mala vida r el t tempo mal gxfiado*
 Si no u quieres ver en apretura^
 - Zlamando te efia y m la fepultura,
-Lugar efirecho , do fera enterrado Deleyte, honra, mando y hermofura* T quanto en efta vida es efiimado: . El aima es immort aL y fiempre dura,.
+Lugar efirecho , do fera enterrado
+Deleyte, honra, mando y hermofura*
+T quanto en efta vida es efiimado:
+. El aima es immort aL y fiempre dura,.
 
 En fola ella emplea tu cuydado.
 Le fonnct cnchaifné eft celuy dans leqpel outre* ta rime ordinaire , chaque vers rime auec le commencement du fuiuant -..comme en celuy-cy *qui s'adriefitfà k Sageflè.
 
-] tfuguiera a Dios que en ù > fabiduria, . r ' (Guia del aima ,y celefiial lumbrera\ Huuiera yo empleado el largo dia La fria noche , el tiempo que perdiera.
-Tuuhra son tu duloe compama Alegria en lo aduerfo ,y pa^ entera, Viera lo que no v$ , quanto creya 6Hie via , lo que ver jamas qutfiera.
-Vencido de ignorancia , pobre y ciego Entrego a tt el ingenio enuegecido, "DeJpecUdo del ocioy vano juego.
-Ruego te le recibas > que aunque ha Jido Ferdido por ~fu gran defafojfiego-Sojfiego ha de haltar a ti rendido.
-Lefonnet par répétition fait encore plus^ue le précèdent j car il reprend, le mot entier qui a fin y le vers , au commencement du fuiuant : comme» Guarda mundo tu flaca fortaleza Forraleza de carne no la quiercn^ Quiere feruir a aquel en qu 'un Ji efptr*,
+] tfuguiera a Dios que en ù > fabiduria,
+. r ' (Guia del aima ,y celefiial lumbrera\
+Huuiera yo empleado el largo dia
+La fria noche , el tiempo que perdiera.
+Tuuhra son tu duloe compama
+Alegria en lo aduerfo ,y pa^ entera,
+Viera lo que no v$ , quanto creya
+6Hie via , lo que ver jamas qutfiera.
+Vencido de ignorancia , pobre y ciego
+Entrego a tt el ingenio enuegecido,
+"DeJpecUdo del ocioy vano juego.
+Ruego te le recibas > que aunque ha Jido
+Ferdido por ~fu gran defafojfiego-
+Sojfiego ha de haltar a ti rendido.
+Lefonnet par répétition fait encore plus^ue le
+précèdent j car il reprend, le mot entier qui a fin y
+le vers , au commencement du fuiuant : comme»
+Guarda mundo tu flaca fortaleza
+Forraleza de carne no la quiercn^
+Quiere feruir a aquel en qu 'un Ji efptr*,
 
 Digitized by
 
@@ -11781,11 +12717,13 @@ Vêlez* no consente vn Cauallero y ^
 
 Cmallero en la ftngre % no en dinero>
 
-Dinero que efcurece la noblez*» Nobleza verdadera en dios fe hatt*
+Dinero que efcurece la noblez*»
+Nobleza verdadera en dios fe hatt*
 
 Hellala el que fi mifmo defpreciando^
 
-Treciando a folo dios en el fe honra y Honra Dios a los fuyos > quando calla^
+Treciando a folo dios en el fe honra y
+Honra Dios a los fuyos > quando calla^
 
 Calla y porque en filencio eftà ayudando y
 
@@ -11793,7 +12731,8 @@ Dando p'aciencia y honra en la desbonr*.
 
 IF. Des Rimes enchaifnées.
 
-Les rimes enchaifnées que Garcillaflb a lèpre- < mier introduites dans l'Etpagnol , à l'imitation de Sannalar oui s'en eftoit feruy en Italien , font lors que la fin du vers précédant rime auec le milieu du luiuant $ comme en cét exemple. ;
+Les rimes enchaifnées que Garcillaflb a lèpre- < mier introduites dans l'Etpagnol , à l'imitation de
+Sannalar oui s'en eftoit feruy en Italien , font lors que la fin du vers précédant rime auec le milieu du luiuant $ comme en cét exemple. ;
 
 uittx bergers fnr la naijfance du Sauveur*
 
@@ -11829,11 +12768,20 @@ Et fini tus Ubor efi ineptiarum.
 
 V. Des vers libres & non rimez**
 
-Les Efpagnols ont encore pris des Italiens les vers appeîlez/bWf/Vc'eft à dire, defliez- parce qu'ils» font libres & fens rimes : dont ils compofent quelquefois des poèmes héroïques entiers. En voicy viv exemple tire du commencement de Thiftoire de Leandre Se de Hero , eferire par Bofcan.
-Canta con voz fuaue y dolorofa, O Mufa , Us ameres laftîmeros, Que en fuaue dolor fueron cr fados:
-Canta tambien la trifie mar en medio Y* fefio de vn* farte , y de otra Abydi>
+Les Efpagnols ont encore pris des Italiens les
+vers appeîlez/bWf/Vc'eft à dire, defliez- parce qu'ils»
+font libres & fens rimes : dont ils compofent quel-
+quefois des poèmes héroïques entiers. En voicy viv
+exemple tire du commencement de Thiftoire de
+Leandre Se de Hero , eferire par Bofcan.
+Canta con voz fuaue y dolorofa,
+O Mufa , Us ameres laftîmeros,
+Que en fuaue dolor fueron cr fados:
+Canta tambien la trifie mar en medio
+Y* fefio de vn* farte , y de otra Abydi>
 
-Y amor aca y alla yendo y veniendo T aquella diligente lymbrezillip
+Y amor aca y alla yendo y veniendo
+T aquella diligente lymbrezillip
 
 Teftigo fiel , y dulce mejptgeraf 1 .
 
@@ -11849,8 +12797,13 @@ Y alcanfaren alla natables nombres
 Pero comienf* y a de cantar Mu fi
 SI precejfo y el fin deftos amantes
 
-'El mirar > el hablar , el entender fe % , « El yr del vno , el eftera r de! otro^ SI dejfear y el acudir conforme Lalumbre mucrta>ya Leandro muerto;
-Pour rendre ces vers beaux , il faut toufiour& prendre garde qu'ils ayent l'accent fur la penul*. tiàuc ^aùn qjw cela tienne glus des vers héroïques
+'El mirar > el hablar , el entender fe % , «
+El yr del vno , el eftera r de! otro^
+SI dejfear y el acudir conforme
+Lalumbre mucrta>ya Leandro muerto;
+Pour rendre ces vers beaux , il faut toufiour&
+prendre garde qu'ils ayent l'accent fur la penul*.
+tiàuc ^aùn qjw cela tienne glus des vers héroïques
 
 Digitized by Google
 
@@ -11862,17 +12815,21 @@ des Latins. C'eftpourquoy les mots qui ont l'accent fur la dernière ne doiuent 
 
 •
 
-Cela fait voir que la langue Efpagnole, & l'Italienne ont quelque chofe dans le fon àc Tarrcngement des mots qui le fouftient mieux que dans la noftre , puis qu'elles peuuenc faire des vers qui contentent l'oreille , ôc qui fc faU fent fencir pour vers , (ans y employer des rimes -, ce que no.is ne fçaurions faire. Ce qui vient principalement de ce qu'ils font fort fonner leurs accens fur leurs mots , au liea que nous n'en faifons prefque point. Car cette manière d'accent fait prefque l'effet de la quantité des anciens. D'où Vient que les vers Héroïques , Lyriques , ÔC autres qu'ils ont imité des Latins , ont efté quelquefois plus heuicufeinent employez en leur langue qu'en la noftre, quoy qu*aj refent ils s'en feruent peu.
+Cela fait voir que la langue Efpagnole, & l'Italienne ont quelque chofe dans le fon àc Tarrcngement des mots qui le fouftient mieux que dans la noftre , puis qu'elles peuuenc faire des vers qui contentent l'oreille , ôc qui fc faU fent fencir pour vers , (ans y employer des rimes -, ce que no.is ne fçaurions faire. Ce qui vient principalement de ce qu'ils font fort fonner leurs accens fur leurs mots , au liea que nous n'en faifons prefque point. Car cette manière d'accent fait prefque l'effet de la quantité des anciens. D'où
+Vient que les vers Héroïques , Lyriques , ÔC autres qu'ils ont imité des Latins , ont efté quelquefois plus heuicufeinent employez en leur langue qu'en la noftre, quoy qu*aj refent ils s'en feruent peu.
 
 VL De la Comédie.
 
-les Efpagnols faifoient autrefois leurs Corne* «lies en profè^comme font encore quelquefois les Italiens. Depuis ils les ont faites en vers : mais ils n'y mettent que trois ou quatre A&es. Lope «le Vega Carpio eft celuy qui y a le mieux reuffi.
+les Efpagnols faifoient autrefois leurs Corne* «lies en profè^comme font encore quelquefois les
+Italiens. Depuis ils les ont faites en vers : mais ils n'y mettent que trois ou quatre A&es. Lope «le Vega Carpio eft celuy qui y a le mieux reuffi.
 
-Elles ne font pas compofees d'vnemefmefuittc de rimes , comme les noftres , mais de diuerfes fortes ; comme de Quadrains , de Dixains > de Sonnets , de Romances , d'OÉUues , de Terzets, de Rondelets, &c.
+Elles ne font pas compofees d'vnemefmefuittc de rimes , comme les noftres , mais de diuerfes fortes ; comme de Quadrains , de Dixains > de
+Sonnets , de Romances , d'OÉUues , de Terzets, de Rondelets, &c.
 
 Digitized by Googl
 
-Laboratorio Restaura
+Laboratorio
+Restaura
 
 ROM A
 

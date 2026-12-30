@@ -131,7 +131,8 @@ This  second  volume  completes  the  translation  of  the principal  Upanishads
 
 These  eleven  have  sometimes^  been  called  the  old  and genuine  Upanishads,  though  I should  be  satisfied  to  call them  the  eleven  classical  Upanishads,  or  the  fundamental Upanishads  of  the  Veddnta  philosophy.
 
-Vidy4ra«ya®,  in  his  ‘ Elucidation  of  the  meaning  of  all the  Upanishads,’  Sarvopanishadarth^nubhfiti-praklya,  confines himself  likewise  to  those  treatises,  dropping,  however, the  t.rd,  and  adding  the  Maitr^ya»a-upanishad,  of  which I have  given  a translation  in  this  volume,  atfd  the  Nnsi^«hottara-tapaniya-upanishad,  the  translation  of  which had  to  be  reserved  for  the  next  volume.
+Vidy4ra«ya®,  in  his  ‘ Elucidation  of  the  meaning  of  all the  Upanishads,’  Sarvopanishadarth^nubhfiti-praklya,  confines himself  likewise  to  those  treatises,  dropping,  however, the  t.rd,  and  adding  the  Maitr^ya»a-upanishad,  of  which
+I have  given  a translation  in  this  volume,  atfd  the  Nnsi^«hottara-tapaniya-upanishad,  the  translation  of  which had  to  be  reserved  for  the  next  volume.
 
 ^ See  Deussen,Ved^ta,^nleitung,  p,  38.  iS'onkara  occasionally  refers  also to  the  Paingi^  Agnirahasya,  and  Narayanfya  Upanishads.
 
@@ -142,7 +143,9 @@ Hall,  Indeir  to  the  Rihliojrrftnhv  of  the  Indian  Phifosonhical  Svstems.
 
 X LJPANLSHADS.
 
-It  is  more  difficult  to  determine  which  of  the  Upanishads were  chosen  hy  ^Sankara  or  deserving  the  honour  of  a special commentary.  We  possess  his  commentaries  on  the  eleven Upanishads  mentioned  before  \ with  the  exception  6f  the Kaushitaki  ^-upanishad.  We  likewise  possess  his  commentary on  the  MAw^iikya-upanishad,  but  we  do  not  know  for certain  whether  he  left  commentaries  on  any  of  the  other Upanishads.  Some  more  or  less  authoritative  statements have  been  made  that  he  wrote  commentaries  on  some  of  the minor  Upanishads,  such  as  the  Atharva^iras,  Atharva-^ikhd, and  the  Nr/siwhatS.pani  But  as,  besides  ^ahkari^arya,  the disciple  of  Govinda,  there  is  ^ai&ardnanda,  the  disciple  of Ananddtman,  another  writer  of  commentaries  on  the  Upanishads, it  is  possible  that  the  two  names  may  have  been confounded  by  less  careful  copyists  \
+It  is  more  difficult  to  determine  which  of  the  Upanishads were  chosen  hy  ^Sankara  or  deserving  the  honour  of  a special commentary.  We  possess  his  commentaries  on  the  eleven
+Upanishads  mentioned  before  \ with  the  exception  6f  the
+Kaushitaki  ^-upanishad.  We  likewise  possess  his  commentary on  the  MAw^iikya-upanishad,  but  we  do  not  know  for certain  whether  he  left  commentaries  on  any  of  the  other Upanishads.  Some  more  or  less  authoritative  statements have  been  made  that  he  wrote  commentaries  on  some  of  the minor  Upanishads,  such  as  the  Atharva^iras,  Atharva-^ikhd, and  the  Nr/siwhatS.pani  But  as,  besides  ^ahkari^arya,  the disciple  of  Govinda,  there  is  ^ai&ardnanda,  the  disciple  of Ananddtman,  another  writer  of  commentaries  on  the  Upanishads, it  is  possible  that  the  two  names  may  have  been confounded  by  less  careful  copyists  \
 
 With  regard  to  the  Nr/siw^hatdpani  all  uncertainty  might seem  to  be  removed,  after  Professor  Rdmamaya  Tarkaratna  has  actually  published  its  text  with  the  commentary of  5ahkar4Mrya  in  the  Bibliotheca  Indica,  Calcutta,  1871.
 But  some  uncertainty  still  remains.  While  at  the  end  of each  Kha//(/a  of  the  Nr/siwha-pfirvatipanl  we  read  that tlie  BhSshya  was  the  work  of  the  Paramaha/«sa-parivrd-^akay&arya  ^'ri-.Sahkara,  the  pupil  of  Govinda,  we  have  no such  information  for  the  N/'/si/A^ha-uttaratcipani,  but  are told  on  the  contrary  that  the  words  5*rt-Govindabhagavat &c.  have  been  added  at  the  end  by  the  editor,  because  he thought  fit  to  do  so.  This  is,  to  say  the  least,  very  suspicious, and  we  must  wait  for  further  confirmation.  There  is  another commentary  on  this  Upanishad  by  NdrAyawabha/^,  the  son of  Bha^/a  Ratndkara  who  is  well  known  as  the  author  of Dipik&s  on  several  Upanishads.
@@ -270,7 +273,8 @@ Sha/^akra-upanishad,  with  commentary  by  Nir5.ya«a.
 
 Lastly,  Harai&andraVidyibhhshawa  and  Vijvanitha  .S&sti have  published  in  the  Bibliotheca  Indica  an  edition  of  th Gopdlatclpant-upanishad,  with  commentary  by  Vi jvervara.
 
-These  editions  of  the  text  and  commentaries  of  the Upanishads  are  no  doubt  very  useful,  yet  there  are  many passages  where  the  text  is  doubtful,  still  more  where  the commentaries  leave  us  without  any  help.
+These  editions  of  the  text  and  commentaries  of  the
+Upanishads  are  no  doubt  very  useful,  yet  there  are  many passages  where  the  text  is  doubtful,  still  more  where  the commentaries  leave  us  without  any  help.
 
 Whatever  other  scholars  may  think  of  the  difficulty of  translating  the  Upanishads,  I can  only  repeat  what  I have  said  before,  that  I know  of  few  Sanskrit  texts  presenting more  formidable  problems  to  the  translator  than these  philosophical  treatises.  It  may  be  said  that  most  of them  had  been  translated  before.  No  doubt  they  have been,  and  a careful  comparison  of  my  own  translation  with those  of  my  predecessors  will  show,  I believe,  that  a small advance,  at  all  events,  has  now  been  made  towards  a truer understanding  of  these  ancient  texts.  But  I know  full  well how  much  still  remains  to  be  done,  both  in  restoring  a correct text,  and  in  discovering  the  original  meaning  of  the Upanishads  ; and  I have  again  and  again  had  to  translate certain  passages  tentatively  only,  or  following  the  commentators, though  conscious  all  the  time  that  the  meaning which  they  extract  from*the  text  cannot  be  the  right  one.  „
 
@@ -315,7 +319,8 @@ INTRODUCTION.
 
 XV
 
-what  cannot  be  known,  rather  than  by  unknown,  as  every  one would  be  inclined  to  translate  these  words  at  first  sight?  If he  Jiad  done  so,  he  would  have  seen  in  a moment,  that  without thfe  change  which  I introduced  in  the  idiom,  the  translation would  not  have  conveyed  the  sense  of  the  original,  nay, would  have  conveyed  no  sense  at  all.  What  could  Svetaketu  have  answered,  if  his  father  had  asked  him,  whether he  had  not  asked  for  that  instruction  by  which  what  is  not heard  becomes  heard,  what  is  not  comprehended  becomes comprehended,  what  is  not  known  becomes  known?  He would  have  answered,  ‘Yes,  I have  asked  for  it ; and  from the  first  day  on  which  I learnt  the  ^ikshi,  the  ABC, I have  every  day  heard  something  which  I had  not  heard before,  I have  comprehended  something  which  I had  not comprehended  before,  I have  known  something  which  I had not  known  before.’  Then  why  does  he  say  in  reply, ‘What •is  that  instruction?’  Surely  Mr.  Nehemiah  Goreh  knew that  the  instruction  which  the  father  refers  to,  is  the  instruction regarding  Brahman,  and  that  in  all  which  follows  the father  tries  to  lead  his  son  by  slow  degrees  to  a knowledge of  Brahinan^.  Now  that  Brahman  is  called  again  and  again ‘ that  which  cannot  be  seen,  cannot  be  heard,  cannot  be  perceived, cannot  be  conceived,’  in  the  ordinary  sense  of  these words ; can  be  learnt,  in  fact,  from  the  Veda  only^  It  was in  order  to  bring  out  this  meaning  that  I translated  a^rutam not  by  ‘ not  heard,’  but  by  ‘ not  hearable,’  or,  in  better  English, by ‘what  cannot  be  heard V .
+what  cannot  be  known,  rather  than  by  unknown,  as  every  one would  be  inclined  to  translate  these  words  at  first  sight?  If he  Jiad  done  so,  he  would  have  seen  in  a moment,  that  without thfe  change  which  I introduced  in  the  idiom,  the  translation would  not  have  conveyed  the  sense  of  the  original,  nay, would  have  conveyed  no  sense  at  all.  What  could  Svetaketu  have  answered,  if  his  father  had  asked  him,  whether he  had  not  asked  for  that  instruction  by  which  what  is  not heard  becomes  heard,  what  is  not  comprehended  becomes comprehended,  what  is  not  known  becomes  known?  He would  have  answered,  ‘Yes,  I have  asked  for  it ; and  from the  first  day  on  which  I learnt  the  ^ikshi,  the  ABC,
+I have  every  day  heard  something  which  I had  not  heard before,  I have  comprehended  something  which  I had  not comprehended  before,  I have  known  something  which  I had not  known  before.’  Then  why  does  he  say  in  reply, ‘What •is  that  instruction?’  Surely  Mr.  Nehemiah  Goreh  knew that  the  instruction  which  the  father  refers  to,  is  the  instruction regarding  Brahman,  and  that  in  all  which  follows  the father  tries  to  lead  his  son  by  slow  degrees  to  a knowledge of  Brahinan^.  Now  that  Brahman  is  called  again  and  again ‘ that  which  cannot  be  seen,  cannot  be  heard,  cannot  be  perceived, cannot  be  conceived,’  in  the  ordinary  sense  of  these words ; can  be  learnt,  in  fact,  from  the  Veda  only^  It  was in  order  to  bring  out  this  meaning  that  I translated  a^rutam not  by  ‘ not  heard,’  but  by  ‘ not  hearable,’  or,  in  better  English, by ‘what  cannot  be  heard V .
 
 ^ In  the  Ved^ta-Sdra,  Sadaiianda  lays  great  stress  on  the  fact  that  in  this  very chapter  of  the  XHndogya-upanishad,  the  principal  subject  of  the  whole  chapter is  mentioned  both  in  the  beginning  and  in  the  end.  Tatra  prakara/iapratipSdyasyarthasya  tadS.dyantayor  upddanam  upakramasawhdram,  Yath^  ISTMndogyashash/Aaprapd/Aake  prakarawapratipddyasySdvitiyavastuna  ekam  ev^- dvittyam  (VI,  2,  i)  itydd^v  aitad^tmyam  idaiw  sarvam  (VI,  16,  3)  ity  ante  Aa pratip&danam.  * The  beginning  with  and  ending  with  * imply  that  the  matter
 to  be  declared  in  any  given  section  is  declared  both  at  the  beginning  and  at  t||gp
@@ -354,7 +359,8 @@ IIJ^TRODUCTION.  XVil
 
 able  becomes  conceived,  and  the  unknowable  becomes thoroughly  known.’^’
 
-^Dr.  Ballantyne  therefore  felt  exactly  what  I felt,  that  in our  flassage  a strictly  literal  translation  would  be  wrong, would  convey  no  meaning,  or  a wrong  meaning ; and Mr.  Nehemiah  Goreh  will  see  that  he  ought  not  to  express blame,  without  trying  to  find  out  whether  those  whom  he blames  for  want  of  exactness,  were  not  in  reality  more scrupulously  exact  in  their  translation  than  he  has  proved himself  to  be.
+^Dr.  Ballantyne  therefore  felt  exactly  what  I felt,  that  in our  flassage  a strictly  literal  translation  would  be  wrong, would  convey  no  meaning,  or  a wrong  meaning ; and
+Mr.  Nehemiah  Goreh  will  see  that  he  ought  not  to  express blame,  without  trying  to  find  out  whether  those  whom  he blames  for  want  of  exactness,  were  not  in  reality  more scrupulously  exact  in  their  translation  than  he  has  proved himself  to  be.
 
 Mr.  Nehemiah  Gorch  has,  no  doubt,  great  advantages  in interpreting  the  Upanishads,  and  when  he  writes  without any  theological  bias,  his  remarks  are  often  very  useful.
 Thus  he  objects  rightly,  I think,  to  my  translation  of  a sentence  in  the  same  chapter  of  the  ^/^dndogya-upanishad, where  the  father,  in  answer  to  his  son’s  question,  replies : ‘ Sad  eva,  Somya,  idam  agra  dsid  ekam  evadvitiyam.’  I had  tried  several  translations  of  these  words,  and  yet  I see now  that  the  one  I proposed  in  the  end  is  liable  to  be  misunderstood. I had  translated  : ‘ In  the  beginning,  my  dear, there  was  that  only  which  is,  one  only,  without  a second.* The  more  faithful  translation  would  have  been : ' The  being alone  was  this  in  the  beginning.’  But  ^ the  being’  does  not mean  in  English  that  which  is,  to  op,  and  therefore,  to  avoid any  misunderstanding,  I translated  ‘ that  which  is.’  I might have  said,  however,  ‘ The  existent,  the  real,  the  true  (satyam) was  this  in  the  beginning,’  just  as  in  the  Aitareya-upani*- shad  we  read:  ‘The  Self  was  all^this,  one  .alone,  in  the beginning^.’  But  in  that  case  I should  have  sacrificed  the gender,  and  this  in  our  passage  is  of  great  importance, being  neuter,  and  not  masculine.  •
@@ -378,14 +384,18 @@ thought,  may  I be  many,  may  I grow  forth.  It  sent  forth fire.’  This 
 This  becomes  clearer  still  in  another  passage,  Maitr.  Up.
 VI,  17,  where  we  read : Brahma  ha  vd  idam  agra  asid  eko ’nanta/is,  ‘ In  the  beginning  Brahman  was  all  this.  He  was one,  and  infinite.’  Here  the  transition  from  the  neuter  to the  masculine  gender  shows  that  Brahman  only  can  be  the subject,  both  in  the  first  and  in  the  second  sentence.
 
-In  English  it  may  seem  to  make  little  difference  whether we  say,  ‘ Brahman  was  this,’  or  ‘ this  was  Brahman.’  In Sanskrit  too  we  find,  Brahnla  khalv  idam  vdva  sarvam, ‘ Brahman  indeed  is  all  this’  (Maitr.  Up.  IV,  6),  and  Sarvaw khalv  idam  Brahma,  ‘ all  this  is  Brahman  indeed  ’ (K/iSind.
-Up.  111,14,1).  But  the  logical  meaning  is  always  that Brahman  was  all  this,  i.  e.  all  that  we  see  now.  Brahman being  the  subject,  idam  the  predicate.  Brahman  becomes idam,  not  idam  Brahman.
+In  English  it  may  seem  to  make  little  difference  whether we  say,  ‘ Brahman  was  this,’  or  ‘ this  was  Brahman.’  In Sanskrit  too  we  find,  Brahnla  khalv  idam  vdva  sarvam,
+‘ Brahman  indeed  is  all  this’  (Maitr.  Up.  IV,  6),  and  Sarvaw khalv  idam  Brahma,  ‘ all  this  is  Brahman  indeed  ’ (K/iSind.
+Up.  111,14,1).  But  the  logical  meaning  is  always  that
+Brahman  was  all  this,  i.  e.  all  that  we  see  now.  Brahman being  the  subject,  idam  the  predicate.  Brahman  becomes idam,  not  idam  Brahman.
 
 , Thus  the  Pawi^adaji,  I,  18,  says  :
 
-Ek^da.yendriyair  yuktya  jastrewapy  avagamyate Y&vat  Vimkxd  bhaved  etad  ida;;^.yabdodita//^  ^agat, which  Mr.  A.Venis  (Pandit, V,  p.  667)  translates:  ‘Whatever may*  be  apprehended  through  the  eleven  organs,  by argument  and  revelation,  i.  e.  the  world  of  phenomena,  is expressed  by  the  word  idam,  this.’  The  Paw>&adarf  then goes  on  :
+Ek^da.yendriyair  yuktya  jastrewapy  avagamyate
+Y&vat  Vimkxd  bhaved  etad  ida;;^.yabdodita//^  ^agat, which  Mr.  A.Venis  (Pandit, V,  p.  667)  translates:  ‘Whatever may*  be  apprehended  through  the  eleven  organs,  by argument  and  revelation,  i.  e.  the  world  of  phenomena,  is expressed  by  the  word  idam,  this.’  The  Paw>&adarf  then goes  on  :
 
-• Idaw  sarvam  purd  s/"/sh/er  ckam  evadvitiyakam Sad  evAsin  ndmarfipe  ndstam  jty  Aruwer  va/ta^.
+• Idaw  sarvam  purd  s/"/sh/er  ckam  evadvitiyakam
+Sad  evAsin  ndmarfipe  ndstam  jty  Aruwer  va/ta^.
 
 This  Mr.  Venis  transj^tes : ‘Previous  to  creatfbn,  all  this
 
@@ -442,11 +452,13 @@ xxii  UPANISIIADSf
 wealth.  He  had  a son,  called  Na^iketas.  While  he  was still  a boy,  faith  entered  into  him  at  the  time  when  the cows  that  were-  to  be  given  (by  his  father)  as  presents  <to the  priests,  were  brought  in.  He  said  : ‘‘Father,  to  whom wilt  thou  give  me.?’  He  said  so  a second  and  third  time.
 The  father  turned  round  and  said  to  him:  ‘To  Death,  I give  thee.’
 
-Then  a voice  said  to  the  young  Gautama,  as  he  stood up : ‘ He  (thy  father)  said.  Go  away  to  the  house  of  Death, I give  thee'  to  Death.’  Go  therefore  to  Death  when  he  is not  at  home,  and  dwell  in  his  house  for  three  nights  without eating.  If  he  should  ask  thee,  ‘Boy,  how  many  nights hast  thou  been  here  ? ’ say,  ‘ Three.’  When  he  asks  thee, ‘What  didst  thou  eat  the  first  night?’  say,  ‘Thy  offspring.’ ‘What  didst  thou  eat  the  second  night?’  say, ‘Thy  cattle.’  ‘What  didst  thou  eat  the  third  night?’ say,  ‘Thy  good  works.’
+Then  a voice  said  to  the  young  Gautama,  as  he  stood up : ‘ He  (thy  father)  said.  Go  away  to  the  house  of  Death, I give  thee'  to  Death.’  Go  therefore  to  Death  when  he  is not  at  home,  and  dwell  in  his  house  for  three  nights  without eating.  If  he  should  ask  thee,  ‘Boy,  how  many  nights hast  thou  been  here  ? ’ say,  ‘ Three.’  When  he  asks  thee, ‘What  didst  thou  eat  the  first  night?’  say,  ‘Thy  offspring.’ ‘What  didst  thou  eat  the  second  night?’  say,
+‘Thy  cattle.’  ‘What  didst  thou  eat  the  third  night?’ say,  ‘Thy  good  works.’
 
 He  went  to  Death,  while  he  was  away  from  home,  and he  dwelt  in  his  house  for  three  nights  without  eating.  When Death  returned,  he  asked : ‘ Boy,  how  many  nights  hast thou  been  here  ? ’ He  answered  : ‘ Three.’  ‘ What  didst thou  eat  the  first  night  ?’  ‘ Thy  offspring.’  ‘ What  didst  thou eat  the  second  night?’  ‘Thy  cattle.’  ‘ W’hat  didst  thou  eat the  third  night  ? ’ ‘ Thy  good  works.’
 
-Then  he  said:  ‘My  respect  to  thee,  O venerable  sirl Choose  a boon.’
+Then  he  said:  ‘My  respect  to  thee,  O venerable  sirl
+Choose  a boon.’
 
 •‘May  I return  living  to  my  father,’ he  said.
 
@@ -460,7 +472,8 @@ Then  he  explained  to  him  this  Ntl/l’iketa  fire  (sacrifice), and  hence
 
 ‘Tell  me  the  conquest  of  death  again.’
 
-Then  he  explained  to  him  this  (chief)  Na>&iketa  fire (sacrifice),  and  hence  he  conquered  death  again
+Then  he  explained  to  him  this  (chief)  Na>&iketa  fire
+(sacrifice),  and  hence  he  conquered  death  again
 
 This  story,  which  in  the  Br4hma«a  is  told  in  order  to explain  the  name  of  certain  sacrificial  ceremony  called
 
@@ -470,7 +483,8 @@ INTRODUCTION.  ■ , Xiciu
 
 N4>&iketa,  was  used  as  a peg  on  which  to  hang  the  doctrines of  the  Upanishad.  In  its  original  form  it  may  havje  constituted ®ne  Adhydya  only,  and  the  very  fact  of  its^»division  into  two AdfiyAyas  may  show  that  the  compilers  of  the  Upanishad were  still  aware  of  its  gradual  origin.  We  have  no  means, however,  of  determining  its  original  form,  nor  should  we  even be  justified  in  maintaining  that  the  first  Adhy.lya  ever  existed by  itself,  and  that  the  second  was  added  at  a much  later time.  Whatever  its  component  elements  may  have  been before  it  was  an  Upanishad,  when  it  was  an  Upanishad  it consisted  of  six  Vallts,  neither  more  nor  less.
 
-The  name  of  vallt,  lit.  creeper,  as  a subdivision  ofya Vedic  work,  is  important.  It  occurs  again  in  the  Taittirlya Upanishads.  Professor  Weber  thinks  that  valli,  creeper,  in the  sense  of  chapter,  is  based  on  a modem  metaphor,  and was  primarily  intended  for  a creeper,  attached  to  the  .rdkh^s or  branches  of  the  Veda  More  likely,  however,  it  was used  in  the  same  sense  as  parvan,  a joint,  a shoot,  a branch,  i.  e.  a division.
+The  name  of  vallt,  lit.  creeper,  as  a subdivision  ofya
+Vedic  work,  is  important.  It  occurs  again  in  the  Taittirlya Upanishads.  Professor  Weber  thinks  that  valli,  creeper,  in the  sense  of  chapter,  is  based  on  a modem  metaphor,  and was  primarily  intended  for  a creeper,  attached  to  the  .rdkh^s or  branches  of  the  Veda  More  likely,  however,  it  was used  in  the  same  sense  as  parvan,  a joint,  a shoot,  a branch,  i.  e.  a division.
 
 Various  attempts  have  been  made  to  distinguish  the more  modern  from  the  more  ancient  portions  of  our  Upanlshad^  No  doubt  there  are  peculiarities  of  metre,  grammar, language,  and  thought  which  indicate  the  mofife primitive  or  the  more  modem  character  of  certain  verses.
 There  are  repetitions  which  offend  us,  and  there  are several  passages  which  are  clearly  taken  over  from  other Upanishads,  where  they  seem  to  have  had  their  original place.  Thirty-five  years  ago,  when  I first  worked  at  this Upanishad,  I saw  no  difficulty  in  re-establishing  what  I thought  the  original  text  of  the  Upanishad  must  have been.  I now  feel  that  we  know  so  little  «f  the  time  and the  circumstances  when  these  half-prose  and  half-metrical Upanishads  were  first  put  together,  that  I should  hesitate
@@ -504,7 +518,8 @@ XXV
 
 or  copyists  or  printers,  we  have  a right  to  remove  those later  alterations,  whether  they  be  improvements  or  corrup-• tions.  But  where,  as  in  our  case,  we  can  never  hope  to  gain access  to  original  documents,  and  where  we  can  only  hope, by  pointing  out  what  is  clearly  more  modern  than  the  rest or,  it  may  be,  faulty,  to  gain  an  approximate  conception of  what  the  original  composer  may  have  had  in  his  mind, before  handing  his  composition  over  to  the  safe  keeping of  oral  tradition,  it  is  almost  a duty  to  discourage,  as much  as  lies  in  our  power,  the  work  of  reconstructing  an old  text  by  so-called  conjectural  emendations  or  critical omissions.
 
-I have  little  doubt,  for  instance,  that  the  three  verses 16-18  in  the  first  ValH  of  the  Ka^4a-upanishad  are  later additions,  but  I should  not  therefore  venture  to  remove them.  Death  had  granted  three  boons  to  Na^iketas,  and no  more.  In  a later  portion,  however,  of  the  Upanishad (II,  3),  the  expression  sr/nkd  vittamayi  occurs,  which  I have translated  by  ‘ the  road  which  Jpads  to  wealth.’  As  it  is said  that  Na^iketas  did  not  choose  that  sWiikS,  some  reader must  have  supposed  that  a srmk&  was  offered  him  by  Death.
+I have  little  doubt,  for  instance,  that  the  three  verses 16-18  in  the  first  ValH  of  the  Ka^4a-upanishad  are  later additions,  but  I should  not  therefore  venture  to  remove them.  Death  had  granted  three  boons  to  Na^iketas,  and no  more.  In  a later  portion,  however,  of  the  Upanishad
+(II,  3),  the  expression  sr/nkd  vittamayi  occurs,  which  I have translated  by  ‘ the  road  which  Jpads  to  wealth.’  As  it  is said  that  Na^iketas  did  not  choose  that  sWiikS,  some  reader must  have  supposed  that  a srmk&  was  offered  him  by  Death.
 S^vnkd,  however,  meant  commonly  a string  or  necklace,  and hence  arose  the  idea  that  Death  must  have  offered  a necklace as  an  additional  gift  to  Na^iketas.  Besides  this,  there was  another  honour  done  to  Na^iketas  by  Mrftyu,  namely, his  allowing  the  sacrifice  which  he  had  taught  him,  to  be called  by  his  name.  This  also,  it  was  supposed,  ought  tojiave been  distinctly  mentioned  befijre,  and  hence  the  insertion of  the  three  verses  16-18.  They  are  clumsily  put  in,  for after  punar  ev4ha,‘he  said  again,’ verse  16  ought  not  to  have commenced  by  tarn  abravit,  ‘ he  said  to  him.’  They  contain nothing  new,  for  the  fact  that  the  sacrifice  is  to  be  called after  Na,^iketas  was  sufficiently  indicated  by  verse  19,  ‘This, O Na^iketas,  is  thy  fire  which  leads  to  heaven,  which  thou hast  chosen  as  thy  second  boon.’  But  so  anxious  was  the interpolator  to  impress  upon  his  hearers  the  fact  that  the sacrifice  should  in  future  go  bj*  that  name,  that,  in  spite
 
 of  the  metre,  he  inserted  tavsiva,  ‘flf  thee  alone,’  in
@@ -521,12 +536,16 @@ II.
 
 THE  MUiVZ>AKA-UPANISHAD.
 
-This  is  an  Upanishad  of  the  Atharva-vcda.  It  is  a Mantra-upanishad,  i.  e.  it  has  the  form  of  a Mantra.  But, as  the  commentators  observe,  though  it  is  written  in verse,  it  is  not,  like  other  Mantras,  to  be  used  for  sacrificial purposes.  Its  only  object  is  to  teach  the  highest knowledge,  the  knowledge  of  Brahman,  which  cannot be  obtained  cither  by  sacrifices  or  by  worship  (up&sana), but  by  such  teaching  only  as  is  imparted  in  the Upanishad.  A man  may  a hundred  times  restrain  his breath,  &c.,  but  without  the  Upanishad  his  ignorance does  not  cease.  Nor  is  it  right  to  continue  for  ever  in  the performance  of  sacrificial  and  other  good  works,  if  one wishes  to  obtain  the  highest  knowledge  of  Brahman.  The Sannydsin  alone,  who  has  given  up  everything,  is  qualified to  know  and  to  become  Brahman.  And  though  it  might seem  from  Vedic  legends  that  Gr/hasthas  also  who  continued to  live  with  their  families,  performing  all  the  duties required  of  them  by  law,  had  been  in  possession  of  the  highest knowledge,  this,  we  are  told,  is  a mistake.  Works  and  knowledge can  be  as  little  together  as  darkness  and  light.
+This  is  an  Upanishad  of  the  Atharva-vcda.  It  is  a
+Mantra-upanishad,  i.  e.  it  has  the  form  of  a Mantra.  But, as  the  commentators  observe,  though  it  is  written  in verse,  it  is  not,  like  other  Mantras,  to  be  used  for  sacrificial purposes.  Its  only  object  is  to  teach  the  highest knowledge,  the  knowledge  of  Brahman,  which  cannot be  obtained  cither  by  sacrifices  or  by  worship  (up&sana), but  by  such  teaching  only  as  is  imparted  in  the
+Upanishad.  A man  may  a hundred  times  restrain  his breath,  &c.,  but  without  the  Upanishad  his  ignorance does  not  cease.  Nor  is  it  right  to  continue  for  ever  in  the performance  of  sacrificial  and  other  good  works,  if  one wishes  to  obtain  the  highest  knowledge  of  Brahman.  The
+Sannydsin  alone,  who  has  given  up  everything,  is  qualified to  know  and  to  become  Brahman.  And  though  it  might seem  from  Vedic  legends  that  Gr/hasthas  also  who  continued to  live  with  their  families,  performing  all  the  duties required  of  them  by  law,  had  been  in  possession  of  the  highest knowledge,  this,  we  are  told,  is  a mistake.  Works  and  knowledge can  be  as  little  together  as  darkness  and  light.
 
 This  Upanishad  too  has  been  often  translated  since  it first  appeared  in  the  Persian  translation  of  Dara  Shukoh.
 My  9wn  copy  of  the  text  and  6'ankara’s  commentary  from the  MS.  in  the  Chambers  Collection  was  made  in  October
 1844.  Both  are  now  best  accessible  in  the  Bibliotheca
-Indica,  where  Dr.  Rocr  has  published  the  text,  the  corncommentary  by^^ahkara,  a gloss  by  Ananda^aS,na,  and  an English  translation  with  notes.
+Indica,  where  Dr.  Rocr  has  published  the  text,  the  corncommentary  by^^ahkara,  a gloss  by  Ananda^aS,na,  and  an
+English  translation  with  notes.
 
 The  title  of  the.  Upanishad,  Mm/daka,  has  not  yet  been explained.  The  Upanishad  is  called  Mu»^aka-upanishad, and  its  three  chapters  are  each  called  Muw^fakam.  Native commentators  explain  it  as  the  shaving  Upanishad,  that  is, as  the  Upanishad  which  cwts  off  the  errors  of  the  mind,  like a razor.  Anothd"  Upanrehad  also  is  called  KshurikA,,  the razor,  a name  which  is  explained  ^in  the  text  itself  as
 
@@ -559,7 +578,9 @@ UPANISMADSI
 
 6‘iksh&-valltj  the  Brahminanda-vallt,  and  the  Bhngu.-valW^ Properly,  however,  it  is  only  the  second  Anuvdka  of  the seventh  Prap^/Z/aka  which  deserves  and  receives  in  the  text itself  the  name  of  ^’ikshddhyAya,  while  the  rest  of  the  first Valli  ought  to  go  by  the  name  of  Sa;«hitA-upanishad  or Scl;/;hiti-upanishad.  *
 
-ScLyawa^  in  his  commentary  on  the  Taittiriya-drawyaka, explains  the  seventh  chapter,  the  ^'iksh^dhyfiya  (twelve anuvdkas),  as  Sa/«hiti-upanishad.  His  commentary,  however, is  called  .Sikshd-bhashya.  The  same  Sdyawa  treats  the eighth  and  ninth  Prapd//«akas  as  the  Vdruwy-upanishad The  Ananda-valli  and  Bhr/gu-valli  are  quoted  among  the Upanishads  of  the  Atharvawa®.
+ScLyawa^  in  his  commentary  on  the  Taittiriya-drawyaka, explains  the  seventh  chapter,  the  ^'iksh^dhyfiya  (twelve anuvdkas),  as  Sa/«hiti-upanishad.  His  commentary,  however, is  called  .Sikshd-bhashya.  The  same  Sdyawa  treats  the eighth  and  ninth  Prapd//«akas  as  the  Vdruwy-upanishad
+The  Ananda-valli  and  Bhr/gu-valli  are  quoted  among  the
+Upanishads  of  the  Atharvawa®.
 
 At  the  end  of  each  ValH  there  is  an  index  of  the  Anuvdkas which  it  contains.  That  at  the  end  of  the  first  Valli is  intelligible.  It  gives  the  Pratikas,  i.  e the  initial  words, of  each  Anuvdka,  and  states  their  number  as  twelve.  At  the end  of  the  first  Anuvdka,  we  have  the  final  words  ‘ satyam vadishydmi,’  and  pa«Z’a  /^a,  i.  c.  five  short  paragraphs  at  the end.  At  the  end  of  the  second  Anuvdka,  where  we  expect the  final  words,  we  have  the  initial,  i.  e.  .viksham,  and  then pa«/6a,  i.  e.  five  sections  in  the  Anuvdka.  At  the  end  of  the third  Anuvdka,  we  have  the  final  words,  but  no  number  of sections.  At  the  end  of  the  fourth  Anuvdka,  we  have  the final  words  of  the  three  sections,  followed  by  one  paragraph ; at  the  end  of  the  fifth  Anuvdka,  three  final  words, juid  two  paragraphs,  though  the  first  paragraph  belongs clearly  to  the  third  s^tion.  In  the  sixth  Anuvdka,  we have  the  final  words  of  the  two  Anuvdkas,  and  one  paragraph. In  the  seventh  Anuvdka,  there  is  the  final  word
 
@@ -594,13 +615,15 @@ In  the  second  Valll  the  index  to  each  Anuvclka  is  given at  the  end  
 
 5th  AnuvSka : pratlka : vi^winam,  and  other  catchwords ; last  word,  pu^>f/ia.  Sections,  22.
 
-6thAnuvika:  pratlka:  asanneva,  then  atha  (deest  in Taitt.  Ar.  7).  Sections,  28.
+6thAnuvika:  pratlka:  asanneva,  then  atha  (deest  in
+Taitt.  Ar.  7).  Sections,  28.
 
 7thAnuv3,ka:  pratlka:  asat.  Sections,  16.  ,
 
 SthAnuv^ka:  pratlka:  bhlshd§mat,  and  other  catchwords ; last  word,  upasankrdmati.  Sections,  51.
 
-9th  Anuvdka : pratlka:  yata/« — kutaj^’ana;  then  tam (deest  in  Taitt.  Ar.).  Sections,  ii.  •
+9th  Anuvdka : pratlka:  yata/« — kutaj^’ana;  then  tam
+(deest  in  Taitt.  Ar.).  Sections,  ii.  •
 
 In  the  third  Valll  the  Anukramawl  stands  at  the  end.
 
@@ -645,7 +668,8 @@ IV.
 
 THE  Bi?/HADARAA^YAKA.UPANISHAD.
 
-Tins  Upanishad  has  been  so  often  edited  and  discussed that  it  calls  for  no  special  remarks.  It  forms  part  of  the 6’atapatha-brAhma;/a.  In  the  MAdhyandina-jrakhA  of  that Brdhmawa,  which  has  been  edited  by  Professor  Weber, the  Upanishad,  consisting  of  six  adhydyas,  begins  with the  fourth  adhyfiya  (or  third  prapd/Z/aka)  of  the  fourteenth book.
+Tins  Upanishad  has  been  so  often  edited  and  discussed that  it  calls  for  no  special  remarks.  It  forms  part  of  the 6’atapatha-brAhma;/a.  In  the  MAdhyandina-jrakhA  of  that
+Brdhmawa,  which  has  been  edited  by  Professor  Weber, the  Upanishad,  consisting  of  six  adhydyas,  begins  with the  fourth  adhyfiya  (or  third  prapd/Z/aka)  of  the  fourteenth book.
 
 There  is  a commentary  on  the  Br/hadara;^yaka-upanishad by  Dvivcdasyrindraya/zasiinu  Dvivedaganga,  which  has  been carefully  edited  by  Weber  in  his  great  edition  of  the ^'atapatha-brahmawa  from  a MS.  in  the  Bodleian  Library, formerly  belonging  to  Dr.  Mill,  in  which  the  Upanishad  is called  Madhyandiniya-brdhmawa-upanishad.
 
@@ -683,7 +707,8 @@ xxxu
 
 UPANISllADS.
 
-it  is  distinctly  referred  to  as  ^ta  or  revealed  It  is  one of  the  twelve  Upanishads  chosen  by  Vidydrawya  in  his Sarvopanishad-arthcLnabhfttiprak^ja,  and  it  was  singled  out by  Sankara  as  \yorthy  of  a special  commentary.  *
+it  is  distinctly  referred  to  as  ^ta  or  revealed  It  is  one of  the  twelve  Upanishads  chosen  by  Vidydrawya  in  his
+Sarvopanishad-arthcLnabhfttiprak^ja,  and  it  was  singled  out by  Sankara  as  \yorthy  of  a special  commentary.  *
 
 The  6‘vetdjvatara-upanishad  seems  to  me  one  of  the most  difficult,  and  at  the  same  time  one  of  the  most interesting  works  of  its  kind.  Whether  on  that  and  on other  grounds  it  should  be  assigned  to  a more  ancient  or  to a more  modern  period  is  what,  in  the  present  state  of  our knowledge,  or,  to  be  honest,  of  our  ignorance  of  minute chronology  during  the  Vedic  period,  no  true  scholar  would venture  to  assert.  We  must  be  satisfied  to  know  that,  as a class,  the  Upanishads  are  presupposed  by  the  Kalpasfltras,  that  some  of  them,  called  Mantra-upanishads,  form part  of  the  more  modern  Saw/hitas,  and  that  there  are portions  even  in  the  Rig'Veda-sa?«hitd for  which  the name  of  Upanishad  is  claimed  by  the  Anukrama«is.  We find  them  most  frequent,  however,  during  the  Brdhmawaperiod,  in  the  Brdhma«as  themselves,  and,  more  especially, in  those  portions  which  are  called  Arawyakas,  while  a large number  of  them  is  referred  to  the  Atharva-veda.  That, in  imitation  of  older  Upanishads,  similar  treatises  were composed  to  a comparatively  recent  time,  has,  of  course, long  been  known  ^
 
@@ -774,7 +799,8 @@ Xxxviii
 
 UPANISHADS.
 
-In  our  Upanishad,  however,  Ijv'ara  is  the  creator,  and though,  philosophically  speaking,  we  should  say  that  he  was conceived  as  pheriomenal,  yet  we  must  never  forget^  that the  phenomenal  is  the  form  of  the  real,  and  t^vara  therefore an  aspect  of  Brahman ‘ This  God,’  says  Pramdda D^sa  Mitra^,  ‘is  the  spirit  conscious  of  the  universe.
+In  our  Upanishad,  however,  Ijv'ara  is  the  creator,  and though,  philosophically  speaking,  we  should  say  that  he  was conceived  as  pheriomenal,  yet  we  must  never  forget^  that the  phenomenal  is  the  form  of  the  real,  and  t^vara  therefore an  aspect  of  Brahman ‘ This  God,’  says  Pramdda
+D^sa  Mitra^,  ‘is  the  spirit  conscious  of  the  universe.
 Whilst  an  extremely  limited  portion,  and  that  only  of  the material  universe,  enters  into  my  consciousness,  the  whole of  the  conscious  universe,  together,  of  course,  with  the material  one  that  hangs  upon  it,  enters  into  the  consciousness of  God.’  And  again,  ‘Whilst  we  (the  ^iv^tmans) are  subject  to  MAyd,  Mdyd  is  subject  to  Ijvara.  If  wc truly  know  Ijvara,  we  know  him  as  Brahman ; if  we  truly know  ourselves,  we  know  ourselves  as  Brahman.  This being  so,  we  must  not  be  surprised  if  sometimes  we  find Ijvara  sharply  distinguished  from  Brahman,  whilst  at  other times  Ijvara  and  Brahman  are  interchanged.’
 
 Another  argument  in  support  of  the  sectarian  character of  the  ^’vetfijvatara-upanishad  is  brought  forward,  not  by European  students  only,  but  by  native  scholars,  namely, that  the  very  name  of  Kapila,  the  reputed  founder  of  the Saiikhya  philosophy,  occurs  in  it.  Now  it  is  quite  true that  if  we  read  the  second  verse  of  the  fifth  Adhyaya  by itself,  the  occurrence  of  the  word  Kapila  may  seem  startling.
@@ -792,11 +818,18 @@ INTRODUCTION.
 
 XXXIX
 
-the  personified  Brahman.  Thus  we  read  before,  III,  4, ‘ He  the  creator  and  supporter  of  the  gods,  Rudra,  the  great seer  (maharshi),  the  lord  of  all,  formerly  gave  birth  to Hira«yagarbha and  in  IV,  ii,  we  have  the  very  expression which  is  used  here,  namely,  ‘that  he  saw  Hirawyagarbha  being  born.’  Unfortunately,  a new  adjective  is applied  in  our  verse  to  Hira«yagarbha,  namely,  kapila, and  this  has  called  forth  interpretations  totally  at  variance with  the  general  tenor  of  the  Upanishad.  If,  instead  of kapilam,  reddish,  fiery*,  any  other  epithet  had  been  used of  Hirawyagarbha,  no  one,  I believe,  would  have  hesitated for  a moment  to  recognise  the  fact  that  our  text  simply repeats  the  description  of  Hira«yagarbha  in  his  relation to  Brahman,  for  the  other  epithet  ?'«shim,  like  maharshim, is  too  often  applied  to  Brahman  himself  and  to  Hira/zyagarbha  to  require  any  explanation.
+the  personified  Brahman.  Thus  we  read  before,  III,  4,
+‘ He  the  creator  and  supporter  of  the  gods,  Rudra,  the  great seer  (maharshi),  the  lord  of  all,  formerly  gave  birth  to Hira«yagarbha and  in  IV,  ii,  we  have  the  very  expression which  is  used  here,  namely,  ‘that  he  saw  Hirawyagarbha  being  born.’  Unfortunately,  a new  adjective  is applied  in  our  verse  to  Hira«yagarbha,  namely,  kapila, and  this  has  called  forth  interpretations  totally  at  variance with  the  general  tenor  of  the  Upanishad.  If,  instead  of kapilam,  reddish,  fiery*,  any  other  epithet  had  been  used of  Hirawyagarbha,  no  one,  I believe,  would  have  hesitated for  a moment  to  recognise  the  fact  that  our  text  simply repeats  the  description  of  Hira«yagarbha  in  his  relation to  Brahman,  for  the  other  epithet  ?'«shim,  like  maharshim, is  too  often  applied  to  Brahman  himself  and  to  Hira/zyagarbha  to  require  any  explanation.
 
-But  it  is  a well  known  fact  that  the  Hindus,  even  as  early as  the  Brdhmawa-period,  were  fond  of  tracing  their  various branches  of  knowledge  back  to  Brahman  or  to  Brahman Svayambhfl  and  then  through  Pr^apati,  who  even  in  the Rig-veda  (X,  \%i,  10)  replaces  Hira/zyagarbha,  and  sometimes through  the  Devas,  such  as  Mr/tyu,  Vdyu,  Indra, Agni®,  &c.,to  the  various  ancestors  of  their  ancient  families.
+But  it  is  a well  known  fact  that  the  Hindus,  even  as  early as  the  Brdhmawa-period,  were  fond  of  tracing  their  various branches  of  knowledge  back  to  Brahman  or  to  Brahman
+Svayambhfl  and  then  through  Pr^apati,  who  even  in  the
+Rig-veda  (X,  \%i,  10)  replaces  Hira/zyagarbha,  and  sometimes through  the  Devas,  such  as  Mr/tyu,  Vdyu,  Indra,
+Agni®,  &c.,to  the  various  ancestors  of  their  ancient  families.
 
-In  the  beginning  of  the  Muwz/akopanishad  we  are  told that  Brahman  told  it  to  Atharvan,  Atharvan  to  Aiigir, Aiigir  to  Satyaviha  Bhiradvd^a,  BhdradvS,^  to  Ahgiras, Angiras  to  6'aunaka.  Manu,  the  ancient  lawgiver,  is  called both  Haira«yagarbha  and  SvSyambhuva,  as  descended  from Svayambhu  or  from  Hira«yagarbha®.  Nothing  therefore was  more  natural  than  that  the  same  tendency  should  have led  some  one  to  assign  the  authorship  of  a great  philosophical system  like  the  Sankhya  to  Hirazzyagarbha,  if  not to  Brahman  Svayambhfl.  And  if  the  name  of  Hira«yagarbha  had  been  used  already  for  the  ancestors  of  other sages,  and  the  inspirers  of  other  systems,  what  could  be more  natural  than  that  .another  name  of  the  same  Hisanya-
+In  the  beginning  of  the  Muwz/akopanishad  we  are  told that  Brahman  told  it  to  Atharvan,  Atharvan  to  Aiigir,
+Aiigir  to  Satyaviha  Bhiradvd^a,  BhdradvS,^  to  Ahgiras,
+Angiras  to  6'aunaka.  Manu,  the  ancient  lawgiver,  is  called both  Haira«yagarbha  and  SvSyambhuva,  as  descended  from
+Svayambhu  or  from  Hira«yagarbha®.  Nothing  therefore was  more  natural  than  that  the  same  tendency  should  have led  some  one  to  assign  the  authorship  of  a great  philosophical system  like  the  Sankhya  to  Hirazzyagarbha,  if  not to  Brahman  Svayambhfl.  And  if  the  name  of  Hira«yagarbha  had  been  used  already  for  the  ancestors  of  other sages,  and  the  inspirers  of  other  systems,  what  could  be more  natural  than  that  .another  name  of  the  same  Hisanya-
 
 ‘ Other  colours,  instead  of  kapila,  are  ntia,  harita,  lohiti^sha;  see  IV,  i;  4.
 
@@ -828,7 +861,11 @@ Paramarshi,  a portion  of  Vishwu,  intended  to  destroy  error in  the  Kr/ta
 
 Vi^«dn4tman  explains  the  verse  rightly,  and  without  any reference  to  Kapila,  the  Sdhkhya  teacher.
 
-.Sahkardnanda  goes  a step  further,  and  being  evidently fully  aware  of  the  misuse  that  had  been  made  of  this passage,  even  in  certain  passages  of  the  Mahdbhdrata (XII,  13254, 13703),  and  elsewhere,  declares  distinctly  that kapila  cannot  be  meant  for  the  teacher  of  the  Sdnkhya (na  tu  sdhkhyaprawetd  kapila/ir,  ndmamdtrasdmyena  tadgrahawc  sydd  atiprasanga/i).  He  is  fully  aware  of  the  true interpretation,  viz.  avydkr/tasya  prathamakdryabh(lta/« kapila;»  vi^’itravar7/a7«  ^«dnakriydi‘aktydtmaka;«  Hirawyagarbham  ityartha^,  but  he  yields  to  another  temptation, and  seems  to  prefer  another  view  which  makes  Kapila Vdsudevasydvatdrabhdta?«  Sagaraputrd«d;«  dagdhdram,  dn Avatdra  of  Vdsudeva,  the  burner  of  the  sons  of  Sagara.  .
+.Sahkardnanda  goes  a step  further,  and  being  evidently fully  aware  of  the  misuse  that  had  been  made  of  this passage,  even  in  certain  passages  of  the  Mahdbhdrata
+(XII,  13254, 13703),  and  elsewhere,  declares  distinctly  that kapila  cannot  be  meant  for  the  teacher  of  the  Sdnkhya
+(na  tu  sdhkhyaprawetd  kapila/ir,  ndmamdtrasdmyena  tadgrahawc  sydd  atiprasanga/i).  He  is  fully  aware  of  the  true interpretation,  viz.  avydkr/tasya  prathamakdryabh(lta/« kapila;»  vi^’itravar7/a7«  ^«dnakriydi‘aktydtmaka;«  Hirawyagarbham  ityartha^,  but  he  yields  to  another  temptation, and  seems  to  prefer  another  view  which  makes  Kapila
+Vdsudevasydvatdrabhdta?«  Sagaraputrd«d;«  dagdhdram,  dn
+Avatdra  of  Vdsudeva,  the  burner  of  the  sons  of  Sagara.  .
 What  vast  conclusions  may  be  drawn  from  no  facts,  may be  seen  in  Weber’s  Indische  Studien,  vol.  i,  p.  430,  and  even in  his  History  of  Indian  Literature,  published  in  1878.
 
 Far  more  difficult  to  explain  than  these  supposed  allusions to  the  authors  and  to  the  teaching  of  the  Sdnkhya philosophy  are  the  frequent  references  in  the  5'vetdjvataraupanishad  to  definite  numbers,  which  are  supposed  lo  point to  certain  classes  of  subjects  as  arranged  in  the  Sdnkhya and  other  systems  of  philosophy.  The  Sdnkhya  philosophy is  fond  of  counting  and  arranging,  and  its  very  name,  is sometimes  supposed  to  have  been  chosen  because  it  numbers (sankhyd)  the  subjects  of  which  it  treats.  It  is  certainly true  that  if  we  meet,  as  we  do  in  the  5'vetdjvatara-upanishad,  with  classes  of  things^,  numbered  as  ofle,  two,  three, five,  eight,  sixteen,  twenty,  forty-eight,  fifty  and  more,  and if  some  of  these  numbers  agree  with  those  recognised  in the  later  Sdnkhya  and  Yoga  systems,  we  feel  doubtful  as  to whether  these  coincidences  are  accidental,  or  whether,  if  not accidental,  they  are  due  to  borrowing  on  the  part  ofi  those later  systems,  or  on  the  part  of  the  Upanishads.  I feel
@@ -849,7 +886,8 @@ VI.
 
 PRA5;V^A-UPANISHAD.
 
-This  Upanishad  is  called  the  Pra^na  or  Sha/-praj«aupanishad,  and  at  the  end  of  a chapter  we  find  occasionally iti  praj/?aprativa^anam,  i.  e.  thus  ends  the  answer  to  the question.  It  is  ascribed  to  the  Atharva-veda,  and  occasionally to  the  PippalAda-^AkhA,  one  of  the  most  important jAkhAs  of  that  Veda*  PippalAda  is  mentioned  in  the Upanishad  as 'the  name  of  the  principal  teacher.
+This  Upanishad  is  called  the  Pra^na  or  Sha/-praj«aupanishad,  and  at  the  end  of  a chapter  we  find  occasionally iti  praj/?aprativa^anam,  i.  e.  thus  ends  the  answer  to  the question.  It  is  ascribed  to  the  Atharva-veda,  and  occasionally to  the  PippalAda-^AkhA,  one  of  the  most  important jAkhAs  of  that  Veda*  PippalAda  is  mentioned  in  the
+Upanishad  as 'the  name  of  the  principal  teacher.
 
 5ankai^,  in  the  beginning  of  his  commentary,  says:
 
@@ -857,8 +895,11 @@ INTRODUCTION.
 
 xliii
 
-Mantroktasy^lrthasya  vistar^nuvadtdam  BrAhraa«am  Arabhyate,  which  would  mean  ‘ this  Brdhma«a  is  commenced as  more  fully  repeating  what  has  been  declared  in  the Mantra.’  This,  however,  does  not,  I believe,  refer  to  a Mantra  or  hymn  in  the  Atharva-veda-saw/hiti,  but  to  the Mu«</aka-upanishad,  which,  as  written  in  verse,  is  sometimes spoken  of  as  a Mantra,  or  Mantropanishad.  This is  also  the  opinion  of  Anandagiri,  who  says,  ‘ one  might think  that  it  was  mere  repetition  (punarukti),  if  the essence  of  the  Self,  which  has  been,  explained  by  the Mantras,  were  to  be  taught  here  again  by  the  Brihmawa.’
-For  he  adds,  ‘ by  the  Mantras  “ Brahma  dev^n3.m,”  &c.,’ and  this  is  evidently  meant  for  the  beginning  of  the Mu«</aka-upanishad,  ‘ Brahmi  devin&m.’  Anandagiri  refers again  to  the  Mu«^/aka  in  order  to  show  that  the  PrarSa  is not  a mere  repetition,  and  if  6'ahkara  calls  the  beginning of  it  a Brdhmawa,  this  must  be  taken  in  the  more  general sense  of  ‘ what  is  not  Mantra^.’  Mantropanishad  is  a name used  of  several  Upanishads  which  are  written  in  verse,  and some  of  which,  like  the  1 have  kept  their  place  in  the Sa;//hitds.
+Mantroktasy^lrthasya  vistar^nuvadtdam  BrAhraa«am  Arabhyate,  which  would  mean  ‘ this  Brdhma«a  is  commenced as  more  fully  repeating  what  has  been  declared  in  the
+Mantra.’  This,  however,  does  not,  I believe,  refer  to  a Mantra  or  hymn  in  the  Atharva-veda-saw/hiti,  but  to  the Mu«</aka-upanishad,  which,  as  written  in  verse,  is  sometimes spoken  of  as  a Mantra,  or  Mantropanishad.  This is  also  the  opinion  of  Anandagiri,  who  says,  ‘ one  might think  that  it  was  mere  repetition  (punarukti),  if  the essence  of  the  Self,  which  has  been,  explained  by  the
+Mantras,  were  to  be  taught  here  again  by  the  Brihmawa.’
+For  he  adds,  ‘ by  the  Mantras  “ Brahma  dev^n3.m,”  &c.,’ and  this  is  evidently  meant  for  the  beginning  of  the
+Mu«</aka-upanishad,  ‘ Brahmi  devin&m.’  Anandagiri  refers again  to  the  Mu«^/aka  in  order  to  show  that  the  PrarSa  is not  a mere  repetition,  and  if  6'ahkara  calls  the  beginning of  it  a Brdhmawa,  this  must  be  taken  in  the  more  general sense  of  ‘ what  is  not  Mantra^.’  Mantropanishad  is  a name used  of  several  Upanishads  which  are  written  in  verse,  and some  of  which,  like  the  1 have  kept  their  place  in  the Sa;//hitds.
 
 VII.
 
@@ -866,7 +907,8 @@ maitrAyaaa-brAhmaa'a-upanishad.
 
 In  the  case  of  this  Upanishad  we  must  first  of  all  attempt to  settle  its  right  title.  Professor  Cowell,  in  his  edition  and translation  of  it,  calls  it  Maitri  or  MaitrAyawiya-upanishad, and  states  that  it  belongs  to  the  Maitriiyawiya-J&khcl  of  the Black  Yagur-veda,  and  that  it  formed  the  concluding  portion of  a lost  Brihma»a  of  that  .Sdkha,  being  preceded  by the  sacrificial  (karma)  portion,  which  consisted  of  four  books.
 
-In  his  MSS.  the  title  varied  between  Maitry-upanishad and  Maitrt-jdkhd-upanishad.  A Poona  MS.  calls  it  Maitr4- yawiya-jdkha-upanishad,  and  a MS.  copied  for  Baron  von Eckstein,  MaitrAya«iyopanishad.  I myself  in  the  Alphabetical List  of  the  Upahishads,  published  in  the  Jourftal  of
+In  his  MSS.  the  title  varied  between  Maitry-upanishad and  Maitrt-jdkhd-upanishad.  A Poona  MS.  calls  it  Maitr4- yawiya-jdkha-upanishad,  and  a MS.  copied  for  Baron  von
+Eckstein,  MaitrAya«iyopanishad.  I myself  in  the  Alphabetical List  of  the  Upahishads,  published  in  the  Jourftal  of
 
 ' MantravyatiriktabhSge  tu  brS]una»a.vabdii&,  Ri'g-veda,  SS^na’s  Introduction, vol.  i,  p.  23.
 
@@ -878,15 +920,19 @@ the  German  Oriental  Society,  called  it,  No.  104,  Maitr&ya«a or  Maitri-
 
 In  a MS.  which  I received  from  Dr.  Burnell,  the  title  of our  Upanishad  is  Maitrciya«i-br4hma//a-upanishad,  varying with  Maitrdya«i-brdhma«a-upanishad,  and  5'rlya^ujsSkh&- ycim  Maitr^yawlya-brdhmawa-upanishad.
 
-The  next  question  is  by  what  name  this  Upanishad  is quoted  by  native  authorities.  VidyArawya,  in  his  Sarvopanishad-arth4nubhiltiprak^\  v.  i,  speaks  of  the  Maitrdya«iyan4mni  y^ushl  .rdkh^l,  and  he  mentions  Maitra  (not Maitri)  as  the  author  of  that  .Siklid  (w.  55, 150).
+The  next  question  is  by  what  name  this  Upanishad  is quoted  by  native  authorities.  VidyArawya,  in  his  Sarvopanishad-arth4nubhiltiprak^\  v.  i,  speaks  of  the  Maitrdya«iyan4mni  y^ushl  .rdkh^l,  and  he  mentions  Maitra  (not
+Maitri)  as  the  author  of  that  .Siklid  (w.  55, 150).
 
-In  the  Muktik^-upanishad  2 we  meet  with  the  name  of Maitrdyawi  as  the  twenty-fourth  Upanishad,  with  the name  of  Maitreyi  as  the  twenty-ninth ; and  again,  in  the list  of  the  sixteen  Upanishads  of  the  Sama-veda,  we  find Maitrdya«i  and  Maitreyi  as  the  fourth  and  fifth.
+In  the  Muktik^-upanishad  2 we  meet  with  the  name  of
+Maitrdyawi  as  the  twenty-fourth  Upanishad,  with  the name  of  Maitreyi  as  the  twenty-ninth ; and  again,  in  the list  of  the  sixteen  Upanishads  of  the  Sama-veda,  we  find Maitrdya«i  and  Maitreyi  as  the  fourth  and  fifth.
 
-Looking  at  all  this  evidence,  I think  we  should  come  to the  conclusion  that  our  Upanishad  derives  its  name  from the  6'4khd  of  the  Maitrdyawas,  and  may  therefore  be  called Maitrdyawa-upanishad  or  Maitrdya«i  Upanishad.  Maitrdyawa-brdhmawa-upanishad  seems  likewise  correct,  and Maitrdya«i-brdhma«a- upanishad,  like  I([Aushitaki-brdhma»a-upanishad  and  Vd^asaneyi-sa?«hitqpamshad,  might be  defended,  if  Maitrdyanin  were  known  as  la  farther  derivative of  Maitrayawa.  If  the  name  is  formed  from  the teacher  Maitri  or  Maitra,  the  title  of  Maitri-upanishad
+Looking  at  all  this  evidence,  I think  we  should  come  to the  conclusion  that  our  Upanishad  derives  its  name  from the  6'4khd  of  the  Maitrdyawas,  and  may  therefore  be  called Maitrdyawa-upanishad  or  Maitrdya«i  Upanishad.  Maitrdyawa-brdhmawa-upanishad  seems  likewise  correct,  and
+Maitrdya«i-brdhma«a- upanishad,  like  I([Aushitaki-brdhma»a-upanishad  and  Vd^asaneyi-sa?«hitqpamshad,  might be  defended,  if  Maitrdyanin  were  known  as  la  farther  derivative of  Maitrayawa.  If  the  name  is  formed  from  the teacher  Maitri  or  Maitra,  the  title  of  Maitri-upanishad
 would  also  be  correct,  |jut  I doubt  whetiler  M^M^upani-
 shad  would  admit  of  any  grammatical  justifics^^i*^
 
-Besides  this  Maitrdya«a-brdhma«a-upanishad;  !‘^owever, I possess  a«MS.  of  what  is  called  the  Maitfeyoj^^^ad, sent  to  me  likewise  by  the  late  Dr.  Burnell.  It  i^yery short,  and  contains  no  more  than  the  substance  of  the  first Prapd/^aka  of  the  Maitrdya«a-brdhma«a-upanishad.  I give
+Besides  this  Maitrdya«a-brdhma«a-upanishad;  !‘^owever,
+I possess  a«MS.  of  what  is  called  the  Maitfeyoj^^^ad, sent  to  me  likewise  by  the  late  Dr.  Burnell.  It  i^yery short,  and  contains  no  more  than  the  substance  of  the  first Prapd/^aka  of  the  Maitrdya«a-brdhma«a-upanishad.  I give
 
 * Set  Cowell,  Maitr.  Up.  pref.  p.  iv.  •
 
@@ -909,11 +955,13 @@ Bhagavann,  asthi,fearmasndyum^g^dmdMsajuklajo«itajreshmdJTudashikdvi7/mdtrapit
 
 Kdmakrodhalobhamohabhayavishddershesh/aviyogdnish-/hsamprayogakshutpipdsd^’ardmWtyurogaj'okddyair  abhihate  ’smi7t  ^/7ar}re  ki7«  kdmabhogai/7.  3
 
-SarvaTW'^edai^  kshayish«u  pajydmo  yatheme  dawjamaj'akddayas  tf/«avan  * najyata  yodbhdtapradhva»/sina^.  4 Atha  kim  etair  vd  pare  ’nye  dhamarthardx  (sic)  j^akravartina^  SudyumnabhdridyumnakuvalaydjvayauvandjvavaddhWydfvdjvapati^  ja.rabindur  haru^andro  ’wbarisho , nanukastyifi^tir  yaydtir  auara^^yokshasenddayo  rnaruta-
+SarvaTW'^edai^  kshayish«u  pajydmo  yatheme  dawjamaj'akddayas  tf/«avan  * najyata  yodbhdtapradhva»/sina^.  4
+Atha  kim  etair  vd  pare  ’nye  dhamarthardx  (sic)  j^akravartina^  SudyumnabhdridyumnakuvalaydjvayauvandjvavaddhWydfvdjvapati^  ja.rabindur  haru^andro  ’wbarisho , nanukastyifi^tir  yaydtir  auara^^yokshasenddayo  rnaruta-
 bharatapt4|||^'tayo  rd^no  mishato  bandhuvargasya  ma-
 hatim  tyaktvdsmdl  lokdd  amuw  lokam  praydnti.  5.
 
-e^tair  vd  pare  ’nye  gandharvdsurayakshardkshasabhdra^77apijd^oragrahddind;«  nirodhanam  pajydma^.  6 Atha  kim  etair  vdnydndw  j’oshaT^a//;  mahdr/^avdnd;;;
+e^tair  vd  pare  ’nye  gandharvdsurayakshardkshasabhdra^77apijd^oragrahddind;«  nirodhanam  pajydma^.  6
+Atha  kim  etair  vdnydndw  j’oshaT^a//;  mahdr/^avdnd;;;
 
 ' One  expects  dsthlya.
 
@@ -953,11 +1001,13 @@ Professor  Cowell  (Preface,  p.  vi)  mentions  a MS.,  copied
 
 INTRODUCTION.  xlvii
 
-for  Baron  Eckstein,  apparently  from  a Telugu  original, which  contains  the  first  five  chapters  only,  numbered  as four.  The  verses  given  in- VI,  34  (P-  I77).  beginning  with atreme  jrlok^  bhavanti,  are  placed  after  IV,  3.  In  my  own MS.  these  verses  are  inserted  at  the  beginning  of  the  fifth chapter^.  Tl^en  follows  in  Baron  Eckstein’s  MS.  as  IV,  5, what  is  given  in  the  printed  text  as  V,  i,  2 (pp.  69-76),  In my  own  MS.,  which  likewise  comes  from  the  South,  the Upanishad  does  not  go  beyond  VI,  8,  which  is  called  the sixth  chapter  and  the  end  of  the  Upanishad.
+for  Baron  Eckstein,  apparently  from  a Telugu  original, which  contains  the  first  five  chapters  only,  numbered  as four.  The  verses  given  in- VI,  34  (P-  I77).  beginning  with atreme  jrlok^  bhavanti,  are  placed  after  IV,  3.  In  my  own MS.  these  verses  are  inserted  at  the  beginning  of  the  fifth chapter^.  Tl^en  follows  in  Baron  Eckstein’s  MS.  as  IV,  5, what  is  given  in  the  printed  text  as  V,  i,  2 (pp.  69-76),  In my  own  MS.,  which  likewise  comes  from  the  South,  the
+Upanishad  does  not  go  beyond  VI,  8,  which  is  called  the sixth  chapter  and  the  end  of  the  Upanishad.
 
 We  have  in  fact  in  our  Upanishad  the  first  specimen  of that  peculiar  Indian  style,  so  common  in  the  later  fables  ' and  stories,  which  delights  in  enclosing  one  story  within another.  The  kernel  of  our  Upanishad  is  really  the  dialogue between  the  Valakhilyas  and  Pra^Apati  Kratu.  This  is called  by  the  commentator  (see  p.  331,  note)  a Vyakhyina, i,  e.  a fuller  explanation  of  the  Sutra  which  comes  before, and  which  expresses  in  the  few  words,  ‘ He  is  the  Self,  this is  the  immortal,  the  fearless,  this  is  Brahman,’  the  gist  of the  whole  Upanishad.
 
-This  dialogue,  or  at  all  events  the  doctrine  which  it  was meant  to  illustrate,  was  communicated  by  Maitri  (or  Maitra) to  ^akSyanya,  and  by  6'akayanya  to  Kirig  Brfhadratha Aikshvdka,  also  called  Marut  (II,  1 ; VI,  30).  This  dialogue might  seem  to  come  to  an  end  in  VI,  29,  and  likewise  the dialogue  between  .ScLkdyanya  and  Br/hadratha ; but  it  is carried  on  again  to  the  end  of  VI,  30,  and  followed  afterwards by  a number  of  paragraphs  which  may  probably  be considered  as  later  additions.
+This  dialogue,  or  at  all  events  the  doctrine  which  it  was meant  to  illustrate,  was  communicated  by  Maitri  (or  Maitra) to  ^akSyanya,  and  by  6'akayanya  to  Kirig  Brfhadratha
+Aikshvdka,  also  called  Marut  (II,  1 ; VI,  30).  This  dialogue might  seem  to  come  to  an  end  in  VI,  29,  and  likewise  the dialogue  between  .ScLkdyanya  and  Br/hadratha ; but  it  is carried  on  again  to  the  end  of  VI,  30,  and  followed  afterwards by  a number  of  paragraphs  which  may  probably  be considered  as  later  additions.
 
 But  though  admitting  all  this,  I cannot  bring  myself  to follow  Professor  Cowell  in  considering,  as  h«  does,  even the  earlier  portion  of  the  Upanishad  as  dating  from  a late period,  while  the  latter  portions  are  called  by  him  comparatively modern,  on  account  of  frequent  Vaish»ava  quotations. What  imparts  to  this  Upanishad,  according  to  my opinion,  an  exceptionally  genuine  and  ancient  character, is  the  preservation  in  it  of  that  peculiar  Sandhi  which,
 
@@ -1020,7 +1070,8 @@ I,  4,  vanaspatayodbhdta,  instead  of  vanaspataya udbhdta.  (Comm.  Sandhis  
 II,  6,  devaush«yam,  instead  of  deva  aushwyam.
 (Comm.  Sandhij  ^Mndasa^.)
 
-VI,  24,  atamdvish/dm,  instead  of  atama-dvish/5am (Comm.  Sandhir  ^’^dndasa//) ; cf.  A'^dnd.  Up.
+VI,  24,  atamdvish/dm,  instead  of  atama-dvish/5am
+(Comm.  Sandhir  ^’^dndasa//) ; cf.  A'^dnd.  Up.
 VI,  8,  3,  a^andyeti  (Comm,  visar^ntyalopa^).
 
 IV.  Final  e before  i becomes  a,  and  is  then  contracted.
@@ -1085,9 +1136,11 @@ INTRODUCTION.
 
 li
 
-As  to  Bauddha  doctrines,  including  the  very  name  of Nirv4«a  (p.  xlvi,  1. 19),  we  must  remember,  as  I have  often remarked,  that  there  were  Bauddhas  before  Buddha.  Bnhaspati,  who  is  frequently  quoted  in  later  philosophical  writings as  the  author  of  an  heretical  philosophy,  denying  the  authority of  the  Vedas,  is  mentioned  by  name  in  our  Upanishad (VII,  9),  but  we  are  told  that  this  Br/haspati,  having  become 6'ukra,  promulgated  his  erroneous  doctrines  in  order  to  mislead the  Asuras,  and  thus  to  insure  the  safety  of  Indra,  i.e.  of the  old  faith.
+As  to  Bauddha  doctrines,  including  the  very  name  of
+Nirv4«a  (p.  xlvi,  1. 19),  we  must  remember,  as  I have  often remarked,  that  there  were  Bauddhas  before  Buddha.  Bnhaspati,  who  is  frequently  quoted  in  later  philosophical  writings as  the  author  of  an  heretical  philosophy,  denying  the  authority of  the  Vedas,  is  mentioned  by  name  in  our  Upanishad (VII,  9),  but  we  are  told  that  this  Br/haspati,  having  become 6'ukra,  promulgated  his  erroneous  doctrines  in  order  to  mislead the  Asuras,  and  thus  to  insure  the  safety  of  Indra,  i.e.  of the  old  faith.
 
-The  fact  that  the  teacher  of  King  Br/hadratha  in  our Upanishad  is  called  .Sjikayanya,  can  never  be  used  in  support of  the  idea  that,  being  a descendant  of  vS'aka^  he  must have  been,  like  5akyamuni,  a teacher  of  Buddhist  doctrines.
+The  fact  that  the  teacher  of  King  Br/hadratha  in  our
+Upanishad  is  called  .Sjikayanya,  can  never  be  used  in  support of  the  idea  that,  being  a descendant  of  vS'aka^  he  must have  been,  like  5akyamuni,  a teacher  of  Buddhist  doctrines.
 He  is  the  very  opposite  in  our  Upanishad,  and  warns  his hearers  against  such  doctrines  as  we  should  identify  with the  doctrines  of  Buddha.  As  I have  pointed  out  on  several occasions,  the  breaking  through  the  law  of  the  Asrdrms  is the  chief  complaint  which  orthodox  Brahmans  make  against Buddhists  and  their  predecessors,  and  this  is  what  wS'akdyanya  condemns.  A Brahman  may  become  a Sannyasin, which  is  much  the  same  as  a Buddhist  Bhikshu,  if  he  has first  passed  through  the  three  stages  of  a student,  a householder, and  a V^naprastha.  But  to  become  a Bhikshu without  that  previous  discipline,  was  heresy  in  the  eyes  of the  Brahmans,  and  it  was  exactly  that  heresy  which  the Bauddhas  preached  and  practised.  That  this  social  laxity ,was  gaining  ground  at  the  time  when  our  Upanishad  was written  is  clear  (see  VII,  8).  We  hear  of  people  who  wear  red dresses  (like  the  Buddhists)  without  having  a right  to  them  ; wc  even  hear  of  books,  different  from  the  Vedas,  against which  the  true  Brahmans  are  warned.  All  this  points  to times  when  what  we  call  Buddhism  was  in  the  air,  say  the sixth  century  B.  c.,  the  very  time  to  which  I have  always assigned  the  origin  of  the  genuine  and  classical  Upanishads.
 
 The  Upanishads  are  to  my  mind  the  germs  of  Buddhi3m,
@@ -1234,7 +1287,8 @@ shall  be  named  after  thee,  take  also  this  manycoloured  chain  2.’
 knowing  the  three,  piles  up  the  Nd/{’iketa  sacrifice,  he, having  first  thrown  off  the  chains  of  death,  rejoices in  the  world  of  heaven,  beyond  the  reach  of  grief.’
 
 19.  ‘This,  O Nay^iketas,  is  thy  fire  which  leads
-to  heaven,  and  which  thou  hast  chosen  as  thy  second boon.  That  fire  all  men  will  proclaim  *.  Choose  now, O Na^'iketas,  thy  third  boon.’
+to  heaven,  and  which  thou  hast  chosen  as  thy  second boon.  That  fire  all  men  will  proclaim  *.  Choose  now,
+O Na^'iketas,  thy  third  boon.’
 
 20.  Na/C’iketas  said : ‘ There.is  that  doubt,  when  a
 man  is  dead, — some  saying,  he  is ; others,  he  is  not.
@@ -1256,7 +1310,9 @@ verses  15-18.
 KAraA-UPANISHAD,
 
 have  doubted  formerly ; it  is  not  easy  to  understand.
-That  subject  is  subtle.  Choose  another  boon,  O Na^iketas,  do  not  press  me,  and  let  me  off  that boon.’
+That  subject  is  subtle.  Choose  another  boon,  O
+Na^iketas,  do  not  press  me,  and  let  me  off  that
+boon.’
 
 22.  Na/’iketas  said:  ‘On  this  point  even  the  gods
 have  doubted  indeed,  and  thou.  Death,  hast  declared it  to  be  not  easy  to  understand,  and  another  teacher like  thee  is  not  to  be  found  : — surely  no  other  boon is  like  unto  this.’
@@ -1364,7 +1420,8 @@ KArffA-UPANISIIAD.
 
 there  is  no  fear,  that  which  is  magnified  by  praise, the  wide  abode,  the  rest  \ yet  being  wise  thou  hast with  firm  resolve  dismissed  it  all.’
 
-1 2.  ‘ The  wise  who,  by  means  of  meditation  on  his Self,  recognises  the  Ancient,  who  is  difficult  to  be seen,  who  has  entered  into  the  dark,  who  is  hidden in  the  cave,  who  dwells  in  the  abyss,  as  God,  he indeed  leaves  joy  and  sorrow  far  behind^.’
+1 2.  ‘ The  wise  who,  by  means  of  meditation  on  his
+Self,  recognises  the  Ancient,  who  is  difficult  to  be seen,  who  has  entered  into  the  dark,  who  is  hidden in  the  cave,  who  dwells  in  the  abyss,  as  God,  he indeed  leaves  joy  and  sorrow  far  behind^.’
 
 13.  ‘A  mortal  who  has  heard  this  and  embraced
 it,  who  has  separated  from  it  all  qualities,  and  has thus  reached  the  subtle  Being,  rejoices,  because  he has  obtained  what  is  a cause  for  rejoicing.  The house  (of  Brahman)  is  open,  I believe,  O Na^’iketas.’
@@ -1434,7 +1491,8 @@ KAr77A-UPANISIIAD.
 
 Third  VallJ.
 
-1 . ‘ There  are  the  two  \ drinking  their  reward  in the  world  of  their  own  works,  entered  into  the  cave (of  the  heart),  dwelling  on  the  highest  summit  (the ether  in  the  heart).  Those  who  know  Brahman  call them  shade  and  light ; likewise,  those  householders who  perform  the  Tri«S./('iketa  sacrifice.’
+1 . ‘ There  are  the  two  \ drinking  their  reward  in the  world  of  their  own  works,  entered  into  the  cave
+(of  the  heart),  dwelling  on  the  highest  summit  (the ether  in  the  heart).  Those  who  know  Brahman  call them  shade  and  light ; likewise,  those  householders who  perform  the  Tri«S./('iketa  sacrifice.’
 
 2.  ‘ May  we  be  able  to  master  that  NS>^iketa  rite
 which  is  a bridge  for  sacrificers ; also  that  which  is the  highest,  imperishable  Brahman  for  those  who wish  to  cross  over  to  the  fearless  shore
@@ -1478,12 +1536,15 @@ rioteer, and  who  holds  the  reins  of  the  mind,  he reaches  the  end  of  
 10.  ‘ Beyond  the  senses  there  are  the  objects,  beyond
 the  objects  there  is  the  mind,  beyond  the  mind  there is  the  intellect,  the  Great  Self  is  beyond  the  intellect’
 
-1 1.  ‘ Beyond  the  Great  there  is  the  Undeveloped, beyond  the  Undeveloped  there  is  the  Person (purusha).  Beyond  tlie  Person  there  is  nothing — this  is  the  goal,  the  highest  road.’
+1 1.  ‘ Beyond  the  Great  there  is  the  Undeveloped, beyond  the  Undeveloped  there  is  the  Person
+(purusha).  Beyond  tlie  Person  there  is  nothing — this  is  the  goal,  the  highest  road.’
 
 1 2.  ‘ That  Self  is  hidden  in  all  beings  and  does  not shine  forth,  'but  it  is  seen  by  subtle  seers  through their  sharp  and  subtle  intellect.*’  •
 
 13.  ‘A  wise  man  should  keep  down  speech  and
-mind  ^ ; he  should  keep  them  within  the  Self  which is  knowledge ; he  should  keep  knowledge  within  the Self  which  is  the  Great;  and  he  should  keep  that (the  Great)  within  the  Self  which  is  the  Quiet.’
+mind  ^ ; he  should  keep  them  within  the  Self  which is  knowledge ; he  should  keep  knowledge  within  the
+Self  which  is  the  Great;  and  he  should  keep  that
+(the  Great)  within  the  Self  which  is  the  Quiet.’
 
 14.  ‘ Rise,  awake ! having  obtained  your  boons  ^
 
@@ -1548,7 +1609,8 @@ the  two  fire-sticks,  well-gjuarded  like  a child  (in  the womb)  by  the  m
 it  goes  to  set,  there  all  the  Devas  are  contained,  and no  one  goes  beyond.  This  is  that^’
 
 10.  ‘ What  is  here  (visible  in  the  world),  the  same
-is  there  (invisible  in  Brahman) ; and  what  is  there, the  same  is  here.  He  who  sees  any  difference  here (between  Brahman  and  the  world),  goes  from  death to  death.’
+is  there  (invisible  in  Brahman) ; and  what  is  there, the  same  is  here.  He  who  sees  any  difference  here
+(between  Brahman  and  the  world),  goes  from  death to  death.’
 
 11.  ‘Even  by  the  mind  this  (Brahman)  is  to  be
 obtained,  and  then  there  is  no  difference  whatsoever.
@@ -1593,7 +1655,8 @@ in  the  body,  is  torn  away  and  freed  from  the  body, what  remains  then
 by  the  breath  that  goes  down.  We  live  by  another, in  whom  these  two  repose.’
 
 6.  ‘ Well  then,  O Gautama,  I shall  tell  thee  this
-mystery,  the  old  Brahman,  and  what  happens  to  the Self,  after  reaching  death.’
+mystery,  the  old  Brahman,  and  what  happens  to  the
+Self,  after  reaching  death.’
 
 ^ Seven  apertures  in  the  head,  the  navel,  two  below,  and  the  one at  the  top  of  the  head  through  which  the  Self  escapes.  Cf.  5vet.
 Up.  Ill,  18;  Bhag.  Gita  V,  13.
@@ -1637,7 +1700,8 @@ who  makes  the  one  form  manifold.  The  wise  who perceive  him  within  the
 
 KArffA-UPANISHAD.
 
-eternal  thoughts,  who,  though  one,  fulfils  the  desires of  many.  The  wise  who  perceive  him  within  their Self,  to  them  belongs  eternal  peace,  not  to  others  b’
+eternal  thoughts,  who,  though  one,  fulfils  the  desires of  many.  The  wise  who  perceive  him  within  their
+Self,  to  them  belongs  eternal  peace,  not  to  others  b’
 
 14.  -They  perceive  that  highest  indescribable
 pleasure,  saying,  This  is  that.  How  then  can  I understand  it  ? Has  it  its  own  light,  or  does  it reflect  light  ? '
@@ -1664,7 +1728,8 @@ That  Brahman  is  a great  terror,  like  a drawn  sword.
 Those  who  know  it  become  immortal.’
 
 3.  ‘ P'rom  terror  of  Brahman  fire  burns,  from  terror
-the  sun  burns,  from  terror  Indra  and  VAyu,  and Death,  as  the  fifth,  run  away  ®.’
+the  sun  burns,  from  terror  Indra  and  VAyu,  and
+Death,  as  the  fifth,  run  away  ®.’
 
 4.  ‘If  a man  could  not  understand  it  before  the
 falling  asunder  of  his  body,  then  he  has  to  take  body again  in  the  worlds  of  creation
@@ -1690,7 +1755,8 @@ KAr//A-UPANISHAD.
 here  in  this  body ; as  in  a dream,  in  the  world  of the  Fathers;  as  in  the  water,  he  is  seen  about  in  the world  of  the  Gandharvas ; as  in  light  and  shade  \ in the  world  of  Brahmd.’
 
 6.  ‘ Having  understood  that  the  senses  are  distinct®
-(from  the  Atman),  and  that  their  rising  and  setting (their  waking  and  sleeping)  belongs  to  thiem  in  their distinct  existence  (and  not  to  the  Atman),  a wise man  grieves  no  more/
+(from  the  Atman),  and  that  their  rising  and  setting
+(their  waking  and  sleeping)  belongs  to  thiem  in  their distinct  existence  (and  not  to  the  Atman),  a wise man  grieves  no  more/
 
 7.  ‘ Beyond  the  senses  is  the  mind,  beyond  the
 mind  is  the  highest  (created)  Being®,  higher  than that  Being  is  the  Great  Self,  higher  than  the  Great, the  highest  Undeveloped/
@@ -1724,18 +1790,24 @@ n aduyAya,  6 vallI,  17,
 by  mind,  or  by  the  eye.  How  can  it  be  apprehended except  by  him  who  says ; “ He  is  ? ” ’
 
 13.  ‘By  the  words  “ He  is,”  is  he  to  be  apprehended,
-and  by  (admitting)  the  reality  of  both  (the  invisible Brahman  and  the  visible  world,  as  coming  from Brahman).  When  he  has  been  apprehended  by  the words  “ He  is,”  then  his  reality  reveals  itself,’
+and  by  (admitting)  the  reality  of  both  (the  invisible
+Brahman  and  the  visible  world,  as  coming  from
+Brahman).  When  he  has  been  apprehended  by  the
+words  “ He  is,”  then  his  reality  reveals  itself,’
 
 14.  ‘ When  all  desires  that  dwell  in  his  heart  cease,
-then  the  mortal  becomes  immortal,  and  obtains Brahman.’
+then  the  mortal  becomes  immortal,  and  obtains
+Brahman.’
 
 15.  ‘When  all  the  ties^  of  the  heart  are  severed
 here  on  earth,  then  the  mortal  becomes  immortal — here  ends  the  teaching
 
 16.  ‘ There  are  a hundred  and  one  arteries  of  the
-heart®,  one  of  them  penetrates  the  crown  of  the  head^ Moving  upwards  by  it,  a man  (at  his  death)  I'eaches the  Immortal  ® ; the  other  arteries  serve  for  departing in  different  directions.’
+heart®,  one  of  them  penetrates  the  crown  of  the  head^
+Moving  upwards  by  it,  a man  (at  his  death)  I'eaches the  Immortal  ® ; the  other  arteries  serve  for  departing in  different  directions.’
 
-1 7.  ‘ The  Person  not  larger  than  a thumb,  the  inner Self,  is  always  settled  in  the  heart  of  men  Let  a man  draw  that  .Self  forth  from  his  body  with  steadi-
+1 7.  ‘ The  Person  not  larger  than  a thumb,  the  inner
+Self,  is  always  settled  in  the  heart  of  men  Let  a man  draw  that  .Self  forth  from  his  body  with  steadi-
 
 ’ Ignorance,  passion,  &c.  Cf.  Up.  II,  r,  10;  II,  2,  9.
 
@@ -1756,7 +1828,9 @@ KArHA-UPANISHAD.
 
 ness,  as  one  draws  the  pitli  from  a reed\  Let him  know  that  Self  as  the  Bright,  as  the  Immortal; yes,  as  the  Bright,  as  the  Immortal  •
 
-1 8.  Having  received  this  knowledge  taught  by Death  and  the  whole  rule  of  Yoga  (meditation), Na>^:iketa  became  free  from  passion  ® and  death,  and obtained  Brahman.  Thus  it  will  be  with  another also  who  knows  thus  what  relates  to  the  Self.
+1 8.  Having  received  this  knowledge  taught  by
+Death  and  the  whole  rule  of  Yoga  (meditation),
+Na>^:iketa  became  free  from  passion  ® and  death,  and obtained  Brahman.  Thus  it  will  be  with  another also  who  knows  thus  what  relates  to  the  Self.
 
 19.  May  He  protect  us  both!  May  He  enjoy  us
 both  I May  we  acquire  strength  together ! May  our knowledge  become  bright ! May  we  never  quarrel  * !
@@ -1792,7 +1866,9 @@ Aiigiras  respectfully  and  asked : ‘ Sir,  what  is  that through  which,  i
 be  known,  this  is  what  all  who  know  Brahman  tell  us, the  higher  and  the  lower  knowledge.’
 
 5.  ‘ The  lower  knowledge  is  the  .^fg-veda,  Ya^ir-
-veda,  Sama-veda,  Atharva-veda,  .Siksha  (phonetics), Kalpa  (ceremonial),  VyAkarawa  (grammar),  Nirukta (etymology),  AT^andas  (metre),  G^yotisha  (astronomy)  ^ ;
+veda,  Sama-veda,  Atharva-veda,  .Siksha  (phonetics),
+Kalpa  (ceremonial),  VyAkarawa  (grammar),  Nirukta
+(etymology),  AT^andas  (metre),  G^yotisha  (astronomy)  ^ ;
 
 ^ The  change  between  Atharva  and  Atharvan,  like  that  between Na^’iketas  and  Nd^iketa,  shows  the  freedom  of  the  phraseology  of the  Upanishad,  and  cannot  be  used  for  fixing  the  date  of  the  constituent elements  of  the  Upanishad.
 
@@ -1803,7 +1879,8 @@ jdstrd/fi.
 
 MUiVBAKA-UPANISHAD.
 
-but  the  higher  knowledge  is  that  by  which  the Indestructible  (Brahman)  is  apprehended.’
+but  the  higher  knowledge  is  that  by  which  the
+Indestructible  (Brahman)  is  apprehended.’
 
 6.  ‘ That  which  cannot  be  seen,  nor  seized;  which
 has  no  family  and  no  caste  no  eyes  nor  ears,  no hands  nor  feet,  the  eternal,  the  omnipresent  (allpervading),  infinitesimal,  that  which,  is  imperishable, that  it  is  which  the  wise  regard  as  the  source  of all  beings.’
@@ -1874,13 +1951,16 @@ I MUJVBAKA,  2 KHAiVi)A,  7.
 by  the  new-moon  and  full-moon  sacrifices,  by  the four-months’  sacrifices,  and  by  the  harvest  sacrifice, if  it  is»  unattended  by  guests,  not  offered  at  all,  or without  the  Vairvadeva  ceremony,  or  not  offered according  to  rule,  then  it  destroys  his  seven  worlds
 
 4.  K^li  (black),  KarAlt  (terrific),  Manq^fav^  (swift
-as  thought),  Sulohit4  (very  red),  Sudhflmravarwd (purple),  SphuUngini  (sparkling),  and  the  brilliant Vi^varftpl  ^ (having  all  forms),  all  these  playing  about are  called  the  seven  tongues  (of  fire).
+as  thought),  Sulohit4  (very  red),  Sudhflmravarwd
+(purple),  SphuUngini  (sparkling),  and  the  brilliant
+Vi^varftpl  ^ (having  all  forms),  all  these  playing  about are  called  the  seven  tongues  (of  fire).
 
 5.  If  a man  performs  his  sacred  works  when  these
 flames  are  shining,  and  the  oblations  follow  at  the right  time,  then  they  lead  him  as  sun-rays  to  where the  one  Lord  of  the  Devas  dwells.
 
 6.  Come  hither,  come  hither!  the  brilliant  obla-
-tions say  to  him,  and  carry  the  sacrificer  on  the  rays of  the  sun,  while  they  utter  pleasant  speech  and praise  him,  saying ; ‘ This  is  thy  holy  Brahma-world (Svarga),  gained  by  thy  good  works.’
+tions say  to  him,  and  carry  the  sacrificer  on  the  rays of  the  sun,  while  they  utter  pleasant  speech  and praise  him,  saying ; ‘ This  is  thy  holy  Brahma-world
+(Svarga),  gained  by  thy  good  works.’
 
 7.  But  frail,  in  truth,  are  those  boats,  the  sacri-
 fices, the  eighteen,  in  which  this  lower  ceremonial has  been  told®.  Fools  who  praise  this  as  the  highest good,  are  subject  again  and  again  to  old  age  and death.
@@ -1909,7 +1989,9 @@ best,  these  fools  know  no  higher  good,  and  having enjoyed  (their  rewar
 in  the  forest,  tranquil,  wise,  and  living  on  alms, depart  free  from  passion  through  the  sun  to  where that  immortal  Person  dwells  whose  nature  is  imperishable®.
 
 12.  Let  a Brdhma«a,  after  he  has  examined  all
-these  worlds  which  are  gained  by  works,  acquire freedom  from  all  desires.  Nothing  that  is  eternal (not  made)  can  be  gained  by  what  is  not  eternal (made).  Let  him,  in  order  to  understand  this,  take
+these  worlds  which  are  gained  by  works,  acquire freedom  from  all  desires.  Nothing  that  is  eternal
+(not  made)  can  be  gained  by  what  is  not  eternal
+(made).  Let  him,  in  order  to  understand  this,  take
 
 * Cf.  Ka//5.  Up.  II,  6.
 
@@ -1922,7 +2004,8 @@ I MUi\r/)AKA,  2 KHANDA,  1 3.  33
 fuel  in  his  hand  and  approach  a Guru  who  is  learned and  dwells  entirely  in  Brahman.
 
 13.  .To  that  pupil  who  has  approached  him  re-
-spectfully, whose  thoughts  are  not  troubled  by  any desires,  and  who  has  obtained  perfect  peace,  the wise  teacher  truly  told  that  knowledge  of  Brahman through  which  he  knows  the  eternal  and  true Person.
+spectfully, whose  thoughts  are  not  troubled  by  any desires,  and  who  has  obtained  perfect  peace,  the wise  teacher  truly  told  that  knowledge  of  Brahman through  which  he  knows  the  eternal  and  true
+Person.
 
 •D
 
@@ -1937,16 +2020,19 @@ First  KHAiVDA.
 1 . This  is  the  truth.  As  from  a blazing  fire  sparks, being  like  unto  fire’,  fly  forth  a thousandfold,  thus  are various  beings  brought  forth  from  the  Imperishable, my  friend,  and  return  thither  also.
 
 2.  That  heavenly  Person  is  without  body,  he  is
-both  without  and  within,  not  produced,  without breath  and  without  mind,  pure,  higher  than  the  high Imperishable^.
+both  without  and  within,  not  produced,  without breath  and  without  mind,  pure,  higher  than  the  high
+Imperishable^.
 
 3.  From  him  (when  entering  on  creation)  is  born
 breath,  mind,  and  all  organs  of  sense,  ether,  air,  light, water,  and  the  earth,  the  support  of  all.
 
 4.  Fire  (the  sky)  is  his  head,  his  eyes  the  sun  and
-the  moon,  the  quarters  his  ears,  his  speech  the  Vedas disclosed,  the  wind  his  breath,  his  heart  the  universe; from  his  feet  came  the  earth ; he  is  indeed  the  inner Self  of  all  things
+the  moon,  the  quarters  his  ears,  his  speech  the  Vedas disclosed,  the  wind  his  breath,  his  heart  the  universe; from  his  feet  came  the  earth ; he  is  indeed  the  inner
+Self  of  all  things
 
 5.  From  him  comes  Agni  (fire)*,  the  sun  being  the
-fuel ; from  the  moon  (Soma)  comes  rain  (Par^nya) ; from  the  earth  herbs ; and  man  gives  seed  unto  the* woman.  Thus  many  beings  are  begotten  from  the Person  (purusha).
+fuel ; from  the  moon  (Soma)  comes  rain  (Par^nya) ; from  the  earth  herbs ; and  man  gives  seed  unto  the* woman.  Thus  many  beings  are  begotten  from  the
+Person  (purusha).
 
 6.  From  him  come  the  Rik,  the  Sdman,  the
 
@@ -1996,10 +2082,12 @@ the  great  weapon,  let  him  place  on  it  the  arrow, sharpened  by  devotio
 is  called  its  aim.  It  is  to  be  hit  by  a man  who  is not  thoughtless ; and  then,  as  the  arrow  (becomes  one with  the  target),  he  will  become  one  with  Brahman.
 
 5.  In  him  the  heaven,  the  earth,  and  the  sky  are
-woven,  the  mind  also  with  all  the  senses.  Know him  alone  as  the  Self,  and  leave  off  other  words  I ■ He  is  the  bridge  of  the  Immortal.
+woven,  the  mind  also  with  all  the  senses.  Know him  alone  as  the  Self,  and  leave  off  other  words  I ■
+He  is  the  bridge  of  the  Immortal.
 
 6.  He  moves  about  becoming  manifold  within
-the  heart  where  the  arteries  meet,,  like  spokes fastened  to  the  nave.  Meditate  on  the  Self  as Om  ! Hail  to  you,  that  you  may  cross  beyond  (the sea  of)  darkness  I
+the  heart  where  the  arteries  meet,,  like  spokes fastened  to  the  nave.  Meditate  on  the  Self  as
+Om  ! Hail  to  you,  that  you  may  cross  beyond  (the sea  of)  darkness  I
 
 7.  He  who  understands  all  and  who  knows  all,  he
 to  Avhom  all  this  glory  in  the  world  belongs,  the
@@ -2041,7 +2129,8 @@ bewildered  by  his  own  impotence  (an-l^d).  But  wheh he  sees  the  other  
 lord  (of  the  world)  as  the  Person  who  has  his  source in  Brahman,  then  he  is  wise,  and  shaking  off  good and  evil,  he  reaches  the  highest  oneness,  free  from passions ;
 
 4.  For  he  is  the  Breath  shining  forth  in  all, beings,
-and  he  who  understands  this  becomes  truly  wise, not  a talker  only.  He  revels  in  the  Self,  he  delights in  the  Self,  and  having  performed  his  works  (truthfulness, penance,  meditation,  &c.)  he  rests,  6rmly established  in  Brahman,  the  best  of  those  who  know' Brahman  ®.
+and  he  who  understands  this  becomes  truly  wise, not  a talker  only.  He  revels  in  the  Self,  he  delights in  the  Self,  and  having  performed  his  works  (truthfulness, penance,  meditation,  &c.)  he  rests,  6rmly established  in  Brahman,  the  best  of  those  who  know'
+Brahman  ®.
 
 ’ Cf.  Rv.  1, 164,  20;  Nir.  XIV,  30;  -Svet. Up.  IV,  6;  Ka/-4.  Up.
 Ill,  J.
@@ -2056,10 +2145,12 @@ Ill  MUA-DAKA,  I KHAiVBA,  lO.
 39
 
 5.  By  truthfulriess,  indeed,  by  penance,  right  know-
-ledge, and  abstinence  must  that  Self  be  gained;  the Self  whom  spotless  anchorites  gain  is  pure,  and  like a light  within  the  body.
+ledge, and  abstinence  must  that  Self  be  gained;  the
+Self  whom  spotless  anchorites  gain  is  pure,  and  like a light  within  the  body.
 
 6.  The  true  prevails,  not  the  untrue ; by  the  true
-the  path  is  laid  out,  the  way  of  the  gods  (devayAna/5), on  which  the  old  sages,  satisfied  in  their  desires, prbceed  to  where  there  is  that  highest  place  of  the True  One.
+the  path  is  laid  out,  the  way  of  the  gods  (devayAna/5), on  which  the  old  sages,  satisfied  in  their  desires, prbceed  to  where  there  is  that  highest  place  of  the
+True  One.
 
 7.  That  (true  Brahman)  shines  forth  grand,  divine,
 inconceivable,  smaller  than  small ; it  is  far  beyond what  is  far  and  yet  near  here,  it  is  hidden  in  the cave  (of  the  heart)  among  those  who  see  it  even here.
@@ -2086,7 +2177,8 @@ those  desires  he  obtains.  Therefore  let  every  man who  desires  happiness
 Second  Kiianda.
 
 1.  He  (the  knower  of  the  Self)  knows  that  high-
-est home  of  Brahman^,  in  which  all  is  contained  and shines  brightly.  The  wise  who,  without  desiring happiness,  worship  that  Person®,  transcend  this  seed, (they  are  not  born  again.)
+est home  of  Brahman^,  in  which  all  is  contained  and shines  brightly.  The  wise  who,  without  desiring happiness,  worship  that  Person®,  transcend  this  seed,
+(they  are  not  born  again.)
 
 2.  He  who  forms  desires  in  his  mind,  is  born  again
 through  his  desires  here  and  there.  But  to  him whose  desires  are  fulfilled  and  who  is  conscious  of the  true  Self  (within  himself)  all  desires  vanish,  even here  on  earth.
@@ -2117,7 +2209,8 @@ away,  and  they  are  tranquil.  The  wise,  having reached  Him  who  is  omni
 ledge of  theVedinta^,and  having  purified  their  nature by  the  Yoga^  of  renunciation,  all  anchorites,  enjoying the  highest  immortality,  become  free  at  the  time  of the  great  end  (death)  in  the  worlds  of  Brahm^.
 
 7.  Their  fifteen  parts'*  enter  into  their  elements,
-their  Devas  (the  senses)  into  their  (corresponding) Devas^  Their  deeds  and  their  Self  with  all  his knowledge  become  all  one  in  the  highest  Imperishable.
+their  Devas  (the  senses)  into  their  (corresponding)
+Devas^  Their  deeds  and  their  Self  with  all  his knowledge  become  all  one  in  the  highest  Imperishable.
 
 8.  As  the  flowing  rivers  disappear  in  the  sea®,
 losing  their  name  and  their  form,  thus  a wise  man,
@@ -2144,9 +2237,12 @@ verse : ‘ Let  a man  tell  this  science  of  Brahman  to those  only  who  h
 
 MUiVDAKA-UPANISHAD.
 
-an  oblation  the  one  jff/shi  (Agni),  full  of  faith,  and by  whom  the  rite  of  (carrying  fire  on)  the  head has  been  performed,  according  to  the  rule  (of  the Atharvawas).’
+an  oblation  the  one  jff/shi  (Agni),  full  of  faith,  and by  whom  the  rite  of  (carrying  fire  on)  the  head has  been  performed,  according  to  the  rule  (of  the
+Atharvawas).’
 
-'ll.  The  ^z*shi  Ahgiras  formerly  told  this  true (science  ; a man  who  has  not  performed  the (proper)  rites,  does  not  read  it.  Adoration  to  the highest  ./?zshis ! Adoration  to  the  highest  ^^shis !
+'ll.  The  ^z*shi  Ahgiras  formerly  told  this  true
+(science  ; a man  who  has  not  performed  the
+(proper)  rites,  does  not  read  it.  Adoration  to  the highest  ./?zshis ! Adoration  to  the  highest  ^^shis !
 
 ^ To  ^aunaka,  cf.  I,  r,  3.
 
@@ -2164,9 +2260,11 @@ First  Anuvaka^
 
 I.  Hari//,  OmI  May  Mitra  be  propitious  to  us, and  Varuwa,  Aryaman  also,  Indra,  Br/haspati,  and the  wide-striding  Vish?2u
 
-Adoration  to  Brahman ! Adoration  to  thee,  O VAyu  (air)!  Thou  indeed  art  the  visible  Brahman.
+Adoration  to  Brahman ! Adoration  to  thee,  O
+VAyu  (air)!  Thou  indeed  art  the  visible  Brahman.
 I shall  proclaim  thee  alone  as  the  visible  Brahman.
-I shall  proclaim  the  right.  I shall  proclaim  the  true (scil.  Brahman).
+I shall  proclaim  the  right.  I shall  proclaim  the  true
+(scil.  Brahman).
 
 (1-5)*  May  it  protect  me!  May  it  protect  the teacher ! yes,  may  it  protect  me,  and  may  it  protect the  teacher ! Om ! Peace  I peace ! peace  1
 
@@ -2196,12 +2294,14 @@ First,  with  regard  to  the  worlds.  The  earth  is the  former  element,  he
 2.  That  union  takes  place  through  VAyu(air).  So
 much  with  regard  to  the  worlds.
 
-Next,  with  regard  to  the  heavenly  lights.  Agni (fire)  is  the  former  element,  Aditya  (the  sun)  the latter,  water  their  union.  That  union  takes  place through  lightning.  So  much  with  regard  to  the heavenly  lights.
+Next,  with  regard  to  the  heavenly  lights.  Agni
+(fire)  is  the  former  element,  Aditya  (the  sun)  the latter,  water  their  union.  That  union  takes  place through  lightning.  So  much  with  regard  to  the heavenly  lights.
 
 Next,  with  regard  to  knowledge.  The  teacher  is the  former  element,
 
 3.  The  pupil  the  latter,  knowledge  their  union.
-That  union  takes  place  through  the  recitation  of  the Veda.  So  much  with  regard  to  knowledge.
+That  union  takes  place  through  the  recitation  of  the
+Veda.  So  much  with  regard  to  knowledge.
 
 Next,  with  regard  to  offspring.  The  mother  is « *
 
@@ -2223,7 +2323,8 @@ Fourth  Anuvaka.
 
 I.  May  he^  who  is  the  strong  bull  of  the  Vedas, assuming  all  forms,  who  has  risen  from  the  Vedas, from  the  Immortal,  may  that  Indra  (lord)  strengthen me  with  wisdom ! May  1,0  God,  become  an  upholder of  the  Immortal !
 
-May  my  body  be  able,  my  tongue  sweet,  may I hear  much  with  my  ears!  Thou  (Om)  art  the shrine  (of  Brahman),  covered  by  wisdom.  Guard what  I have  learnt^.
+May  my  body  be  able,  my  tongue  sweet,  may
+I hear  much  with  my  ears!  Thou  (Om)  art  the shrine  (of  Brahman),  covered  by  wisdom.  Guard what  I have  learnt^.
 
 She  (6rl,  happiness)  brings  near  and  spreads,
 
@@ -2242,7 +2343,8 @@ her  cattle^!  SvelhA®!  May  the  Brahman-students come  to  me,  Svdhd ! May 
 May  they  practise  restraint,  Sv^h^ ! May  they  enjoy peace,  Svdh^!
 
 3.  May  I be  a glory  among  men,  Sv^hd!  May
-I be  better  than  the  richest,  Svdhd!  May  I enter into  thee,  O treasure  (Om),  Svdhi ! Thou,  O treasure  ®,  enter  into  me,  Svdhd ! In  thee,  consisting of  a thousand  branches,  in  thee,  O treasure, I am  cleansed,  Svdh^  ! As  water  runs  downward,  as the  months  go  to  the  year,  so,  O preserver  of  the world,  may  Brahman-students  always  come  to  me from  all  sides,  Sv^h^l !
+I be  better  than  the  richest,  Svdhd!  May  I enter into  thee,  O treasure  (Om),  Svdhi ! Thou,  O treasure  ®,  enter  into  me,  Svdhd ! In  thee,  consisting of  a thousand  branches,  in  thee,  O treasure,
+I am  cleansed,  Svdh^  ! As  water  runs  downward,  as the  months  go  to  the  year,  so,  O preserver  of  the world,  may  Brahman-students  always  come  to  me from  all  sides,  Sv^h^l !
 
 (i)  Thou  art  a refuge ! Enlighten  me ! Take  possession of  me !
 
@@ -2251,12 +2353,14 @@ Fifth  AnuvAka.
 #
 
 1.  Bhfi,  Bhuvas,  Suvas*,  these  are  the  three  sacred
-interjections  (vydhWti).  Mihd>^amasya  taught  a fourth,  viz.  Mahas,  which  is  Brahman,  which  is  the Self.  The  others  (devatAs)  are  its  members.
+interjections  (vydhWti).  Mihd>^amasya  taught  a fourth,  viz.  Mahas,  which  is  Brahman,  which  is  the
+Self.  The  others  (devatAs)  are  its  members.
 
 Bh<i  is  this  world,  Bhuvas  is  the  sky,  Suvas  is the  other  world.
 
 2.  Mahas  is  the  sun.  All  the  worlds  are  increased
-by  the  sun.  Bhd  is  Agni  (fire),  Bhuvas  is  Vdyu (air),  Suvas  is  Aditya  (sun).  Mahas  is  the  moon.  All the  heavenly  lights  are  increased  by  the  moon.
+by  the  sun.  Bhd  is  Agni  (fire),  Bhuvas  is  Vdyu
+(air),  Suvas  is  Aditya  (sun).  Mahas  is  the  moon.  All the  heavenly  lights  are  increased  by  the  moon.
 
 * The  construction  is  not  right.  Woolly,  lomafS,  is  explained
 as  ‘ possessed  of  woolly  sheep.’
@@ -2272,12 +2376,14 @@ I VALLi,  6 ANUvAkA,  2.
 
 49
 
-BhA  is  the  i?£^-verses,  Bhuvas  is  the  SAman-verses, Suvas  is  the  Ya^fus-verses.
+BhA  is  the  i?£^-verses,  Bhuvas  is  the  SAman-verses,
+Suvas  is  the  Ya^fus-verses.
 
 3.  Mahas  is  Brahman.  All  the  Vedas  are  increased
 by  the  Brahman.
 
-(1-2)  BhA  is  PrA«a  (up-breathing),  Bhuvas  is ApAna  (down-breathing),  Suvas  is  Vydna  (backbreathing).  Mahas  is  food.  All  breathings  are increased  by  food.
+(1-2)  BhA  is  PrA«a  (up-breathing),  Bhuvas  is
+ApAna  (down-breathing),  Suvas  is  Vydna  (backbreathing).  Mahas  is  food.  All  breathings  are increased  by  food.
 
 Thus  there  are  these  four  times  four,  the  four  and four  sacred  interjections.  He  who  knows  these,
 
@@ -2288,10 +2394,12 @@ Sixth  Anuvaka.
 1.  There  is  the  ether  within  the  heart,  and  in  it
 there  is  the  Person  (purusha)  consisting  of  mind, immortal,  golden.
 
-Between  the  two  palates  there  hangs  the  uvula, like  a nipple — that  is  the  starting-point  of  Indra  (the lord)^.  Where  the  root  of  the  hair  divides,  there he  opens  the  two  sides  of  the  head,  and  saying  Bhd, he  enters  Agni  (the  fire);  saying  Bhuvas,  he  enters VAyu  (air) ;
+Between  the  two  palates  there  hangs  the  uvula, like  a nipple — that  is  the  starting-point  of  Indra  (the lord)^.  Where  the  root  of  the  hair  divides,  there he  opens  the  two  sides  of  the  head,  and  saying  Bhd, he  enters  Agni  (the  fire);  saying  Bhuvas,  he  enters
+VAyu  (air) ;
 
 2.  Saying  Suvas,  he  enters  Aditya  (sun) ; saying
-Mahas,  he  enters  Brahman.  He  there  obtains  lordship,  he  reaches  the  lord  of  the  mind.  He  becomes lord  of  speech,  lord  of  sight,  lord  of  hearing,  lord  of knowledge.  Nay,  more  than  this.  There  is  the Brahman  whose  body  is  ether,  whose  nature  is  true, rejoicing  in  the  senses  (prd«a),  delighted  in  the  mind, perfect  in  peace,  and  immortal.
+Mahas,  he  enters  Brahman.  He  there  obtains  lordship,  he  reaches  the  lord  of  the  mind.  He  becomes lord  of  speech,  lord  of  sight,  lord  of  hearing,  lord  of knowledge.  Nay,  more  than  this.  There  is  the
+Brahman  whose  body  is  ether,  whose  nature  is  true, rejoicing  in  the  senses  (prd«a),  delighted  in  the  mind, perfect  in  peace,  and  immortal.
 
 (i)  Worship  thus,  0‘Prd^fnayogya!
 
@@ -2306,9 +2414,12 @@ TAlTTIRtYAKA-UPANISHAD.
 
 Seventh  AnuvAka.
 
-I.  ‘The  earth,  the  sky,  heaven,  the  four  quarters, and  the  intermediate  quarters,’ — ‘ Agni  (fire),  VAyu (air),  Aditya  (sun),  Aandramas  (moon),  and  the stars,’ — ‘Water,  herbs,  trees,  ether,  the  universal  Self (vir^),’ — so  much  with  reference  to  material  objects (bhilta).
+I.  ‘The  earth,  the  sky,  heaven,  the  four  quarters, and  the  intermediate  quarters,’ — ‘ Agni  (fire),  VAyu
+(air),  Aditya  (sun),  Aandramas  (moon),  and  the stars,’ — ‘Water,  herbs,  trees,  ether,  the  universal  Self (vir^),’ — so  much  with  reference  to  material  objects
+(bhilta).
 
-Now  with  reference  to  the  self  (the  body) : ‘PrA/«a (up-breathing),  ApAna  (down-breathing),  VyAna  (backbreathing),  Udina  (out-breathing),  and  Samd»a  (onbreathing),’ — ‘The  eye,  the  ear,  mind,  speech,  and touch,’ — ‘ The  skin,  flesh,  muscle,  bone,  and  marrow.’
+Now  with  reference  to  the  self  (the  body) : ‘PrA/«a
+(up-breathing),  ApAna  (down-breathing),  VyAna  (backbreathing),  Udina  (out-breathing),  and  Samd»a  (onbreathing),’ — ‘The  eye,  the  ear,  mind,  speech,  and touch,’ — ‘ The  skin,  flesh,  muscle,  bone,  and  marrow.’
 Having  dwelt  on  this  (fivefold  arrangement  of  the worlds,  the  gods,  beings,  breathings,  senses,  and elements  of  the  body),  a Rishi  said;  ‘Whatever exists  is  fivefold  (pAnkta)^.’
 
 (i)  By  means  of  the  one  fivefold  set  (that  referring to  the  body)  he  completes  the  other  fivefold  set.
@@ -2324,7 +2435,8 @@ told,  ‘ Om,  speak,’  they  speak.  4.  After  Om  they sing  SAmans.  5.  
 7.  After  Om  the  Brahman-priest  gives  orders.
 
 8.  After  Om  he  (the  sacrificer)  allows  the  perform-
-ance of  the  Agnihotra.  9.  When  a BrAhma^ea  is goings  to  begin  his  lecture,  he  says,  10.  ‘ Om,  may I acquire  Brahman  (the  Veda).'  He  thus  acquires the  Veda.
+ance of  the  Agnihotra.  9.  When  a BrAhma^ea  is goings  to  begin  his  lecture,  he  says,  10.  ‘ Om,  may
+I acquire  Brahman  (the  Veda).'  He  thus  acquires the  Veda.
 
 ^ Cf.  Ar.  Up.  I,  4, 17.
 
@@ -2336,7 +2448,8 @@ I.  (What  is  necessary?)  The  right,  and  learning and  practising  the  Ved
 Man’s  duty,  and  learning  and  practising  the  Veda.
 Children,  and  learning  and  practising  the  Veda.
 
-(i-6)  Marriage,  and  learning  and  practising  the Veda.  Children’s  children,  and  learning  and  practising the  Veda.
+(i-6)  Marriage,  and  learning  and  practising  the
+Veda.  Children’s  children,  and  learning  and  practising the  Veda.
 
 Satyava^as  RAthitara  thinks  that  the  true  only is  necessary.  Taponitya  Paura^ish/i  thinks  that penance  only  is  necessary.  Ndka  Maudgalya  thinks that  learning  and  practising  the  Veda  only  are  necessary,— ^for  that  is  penance,  that  is  penance.
 
@@ -2362,10 +2475,12 @@ Eleventh  AnuvAka.
 1.  After  having  taught  the  Veda,  the  teacher  in-
 structs the  pupil : * Say  what  is  true ! Do  thy  duty !
 Do  not  neglect  the  study  of  the  Vedal  After having  brought  to  thy  teacher  his  proper  reward, do  not  cut  off  the  line  of  children ! Do  not  swerve from  the  truth ! Do  not  swerve  from  duty!  Do  not neglect  what  is  useful!  Do  not  neglect  greatness!
-Do  not  neglect  the  learning  and  teaching  of  the Veda !
+Do  not  neglect  the  learning  and  teaching  of  the
+Veda !
 
 2.  ‘ Do  not  neglect  the  (sacrificial)  works  due  to  the
-Gods  and  Fathers ! Let  thy  mother  be  to  thee  like unto  a god ! Let  thy  father  be  to  thee  like  unto  a god ! Let  thy  teacher  be  to  thee  like  unto  a god  I Let  thy  guest  be  to  thee  like  unto  a god !
+Gods  and  Fathers ! Let  thy  mother  be  to  thee  like unto  a god ! Let  thy  father  be  to  thee  like  unto  a god ! Let  thy  teacher  be  to  thee  like  unto  a god  I
+Let  thy  guest  be  to  thee  like  unto  a god !
 Whatever  actions  are  blameless,  those  should  be regarded,  not  others.  Whatever  good  works  have been  performed  by  us,  those  should  be  observed  by thee, —
 
 3.  ‘Not  others.  And  there  are  some  BrAhma«as
@@ -2382,14 +2497,21 @@ be  any  doubt  in  thy  mind  with  regard  to  any  sacred act  or  with  rega
 possess  good  judgment  conduct  themselves  therein, whether  they  be  appointed  or  not  ^ as  long  as  they are  not  too  severe,  but  devoted  to  duty.  And  with regard  to  things  that  have  been  spoken  against, as  Brdhma«as  who  possess  good  judgment  conduct themselves  therein,  whether  they  be  appointed  or not,  as  long  as  they  are  not  too  severe,  but  devoted to  duty,
 
 (1-7)  Thus  conduct  thyself.  ‘This  is  the  rule.
-This  is  the  teaching.  This  is  the  true  purport (Upanishad)  of  the  Veda.  This  is  the  command.
+This  is  the  teaching.  This  is  the  true  purport
+(Upanishad)  of  the  Veda.  This  is  the  command.
 Thus  should  you  observe.  Thus  should  this  be observed.’
 
 Twelfth  AnuvAka.
 
-I.  May  Mitra  be  propitious  to  us,  and  Varu«a, Aryaman  also,  Indra,  BWhaspati,  and  the  widestriding  Vish«u ! Adoration  to  Brahman  I Adoration to  thee,  O VAyu ! Thou  indeed  art  the  visible Brahman.  I proclaimed  thee  alone  as  the  visible Brahman.
+I.  May  Mitra  be  propitious  to  us,  and  Varu«a,
+Aryaman  also,  Indra,  BWhaspati,  and  the  wide-
+striding  Vish«u ! Adoration  to  Brahman  I Adora-
+tion to  thee,  O VAyu ! Thou  indeed  art  the  visible
+Brahman.  I proclaimed  thee  alone  as  the  visible
+Brahman.
 
-(1-5)  I proclaimed  the  right.  I proclaimed  the true.  It  protected  me.  It  protected  the  teacher.
+(1-5)  I proclaimed  the  right.  I proclaimed  the
+true.  It  protected  me.  It  protected  the  teacher.
 Yes,  it  protected  me,  it  protected  the  teacher.  Om!
 Peace!  peace!  peace!
 
@@ -2407,7 +2529,8 @@ May  we  acquire  strength  together ! May  our  knowledge become  bright!  May 
 
 First  AnuvAka.
 
-He  who  knows  the  Brahman  attains  the  highest (Brahman).  On  this  the  following  verse  is  recorded ;
+He  who  knows  the  Brahman  attains  the  highest
+(Brahman).  On  this  the  following  verse  is  recorded ;
 
 ‘ He  who  knows  Brahman,  which  is  (i.  e.  cause, not  effect),  which  is  conscious,  which  is  without end,  as  hidden  in  the  depth  (of  the  heart),  in  the highest  ether,  he  enjoys  all  blessings,  at  one  with the  omniscient  Brahman.’
 
@@ -2455,7 +2578,8 @@ Third  AnuvAka.
 
 ‘The  Devas  breathe  after  breath  (pr4«a),  so  do men  and  cattle.  Breath  is  the  life  of  beings,  therefore it  is  called  sarvAyusha  (all-enlivening).’
 
-They  who  worship  breath  as  Brahman,  obtain the  full  life.  For  breath  is  the  life  of  all  beings,  and therefore  it  is  called  sarvdyusha.  The  embodied Self  of  this  (consisting  of  breath)  is  the  same  as  that of  the  former  (consisting  of  food).
+They  who  worship  breath  as  Brahman,  obtain the  full  life.  For  breath  is  the  life  of  all  beings,  and therefore  it  is  called  sarvdyusha.  The  embodied
+Self  of  this  (consisting  of  breath)  is  the  same  as  that of  the  former  (consisting  of  food).
 
 Different  from  this,  which  consists  of  breath,  is  the other,  the  inner  Self,  which  consists  of  mind.  The former  is  filled  by  this.  It  also  has  the  shape  of man.  Like  the  human  shape  of  the  former  is  the human  shape  of  the  latter.  Ya^s  is  its  head.  Rik is  its  right  arm.  SAman  is  its  left  arm.  The  doctrine (Adexa,  i.e.  the  Brdhmawa)  is  its  trunk.  The  Atharv^ngiras  (Atharva-hymns)  the  seat  (the  support).
 
@@ -2488,7 +2612,8 @@ On  this  there  is  also  the  following  .Sloka ;
 
 Sixth  Anuvaka.
 
-‘ He  who  knows  the  Brahman  as  non-existing, becomes  himself  non-existing.  He  who  knows  the Brahman  as  existing,  him  we  know  himself  as  existing.’ The  embodied  Self  of  this  (bliss)  is  the  same as  that  of  the  former  (understanding).
+‘ He  who  knows  the  Brahman  as  non-existing, becomes  himself  non-existing.  He  who  knows  the
+Brahman  as  existing,  him  we  know  himself  as  existing.’ The  embodied  Self  of  this  (bliss)  is  the  same as  that  of  the  former  (understanding).
 
 Thereupon  follow  the  questions  of  the  pupil :
 
@@ -2499,7 +2624,8 @@ from  Brahman,  the  question  is  supposed  to  be  asked  by  the  pupil, whet
 
 58  taittir!yaka-upanishad.
 
-The  atsswer  is : He  wished,  may  I be  many^, may  I grow  forth.  He  brooded  over  himself  (like a man  performing  penance).  After  he  had  thus brooded,  he  sent  forth  (created)  all,  whatever  there is.  Having  sent  forth,  he  entered  into  it.  Having entered  it,  he  beccime  sat  (what  is  manifest)  and tyat  (what  is  not  manifest),  defined  and  undefined, supported  and  not  supported,  (endowed  with)  knowledge and  without  knowledge  (as  stones),  real  and unreal®.  The  Sattya  (true)  became  all  this  whatsoever, and  therefore  the  wise  call  it  (the  Brahman) Sat-tya  (the  true).
+The  atsswer  is : He  wished,  may  I be  many^, may  I grow  forth.  He  brooded  over  himself  (like a man  performing  penance).  After  he  had  thus brooded,  he  sent  forth  (created)  all,  whatever  there is.  Having  sent  forth,  he  entered  into  it.  Having entered  it,  he  beccime  sat  (what  is  manifest)  and tyat  (what  is  not  manifest),  defined  and  undefined, supported  and  not  supported,  (endowed  with)  knowledge and  without  knowledge  (as  stones),  real  and unreal®.  The  Sattya  (true)  became  all  this  whatsoever, and  therefore  the  wise  call  it  (the  Brahman)
+Sat-tya  (the  true).
 
 On  this  there  is  also  this  51oka :
 
@@ -2532,7 +2658,8 @@ Eighth  AnuvAka.
 
 (i)  ‘ From  terror  of  it  (Brahman)  the  wind  blows, from  terror  the  sun  rises;  from  terror  of  it  Agni and  Indra,  yea  Death  runs  as  the  fifth®.’
 
-Now  this  is  an  examination  of  (what  is  meant  by) Bliss  (dnanda) :
+Now  this  is  an  examination  of  (what  is  meant  by)
+Bliss  (dnanda) :
 
 Let  there  be  a noble  young  man,  who  is  well read  (in  the  Veda),  very  swift,  firm,  and  strong,  and let  the  whole  world  be  full  of  wealth  for  him,  that  is one  measure  of  human  bliss.
 
@@ -2552,17 +2679,21 @@ taittirJyaka-upanishad.
 
 and  likewise  of  a great  sage  (learned  in  the  Vedas) who  is  free  from  desires.
 
-One  hundred  times  that  bliss  of  human  Gandharvas  is  one  measure  of  the  bliss  of  divine Gandharvas  (genii),  and  likewise  of  a great  sage who  is  free  from  desires.
+One  hundred  times  that  bliss  of  human  Gandharvas  is  one  measure  of  the  bliss  of  divine
+Gandharvas  (genii),  and  likewise  of  a great  sage who  is  free  from  desires.
 
 One  hundred  times  that  bliss  of  divine  Gandharvas is  one  measure  of  the  bliss  of  the  Fathers,  enjoying their  long  estate,  and  likewise  of  a great  sage  who  is free  from  desires.
 
-One  hundred  times  that  bliss  of  the  Fathers  is one  measure  of  the  bliss  of  the  Devas,  born  in  the A^^lna  heaven  (through  the  merit  of  their  lawful works),  (3)  and  likewise  of  a great  sage  who  is  free from  desires.
+One  hundred  times  that  bliss  of  the  Fathers  is one  measure  of  the  bliss  of  the  Devas,  born  in  the
+A^^lna  heaven  (through  the  merit  of  their  lawful works),  (3)  and  likewise  of  a great  sage  who  is  free from  desires.
 
 One  hundred  times  that  bliss  of  the  Devas  born in  the  A^na  heaven  is  one  measure  of  the  bliss  of the  sacrificial  Devas,  who  go  to  the  Devas  by  means of  their  Vaidik  sacrifices,  and  likewise  of  a great sage  who  is  free  from  desires.
 
-One  hundred  times  that  bliss  of  the  sacrificial Devas  is  one  measure  of  the  bliss  of  the  (thirty-three) Devas,  and  likewise  of  a great  sage  who  is  free  from desires.
+One  hundred  times  that  bliss  of  the  sacrificial
+Devas  is  one  measure  of  the  bliss  of  the  (thirty-three) Devas,  and  likewise  of  a great  sage  who  is  free  from desires.
 
-One  hundred  times  that  bliss  of  the  (thirty-three) Devas  is  one  measure  of  the  bliss  of  Indra,  (4)  and likewise  of  a great  sage  who  is  free  from  desires.
+One  hundred  times  that  bliss  of  the  (thirty-three)
+Devas  is  one  measure  of  the  bliss  of  Indra,  (4)  and likewise  of  a great  sage  who  is  free  from  desires.
 
 One  hundred  times  that  bliss  of  Indra  is  one measure  of  the  bliss  of  B^'fhaspati,  and  likewise  of a great  sage  who  is  free  from  desires.
 
@@ -2580,15 +2711,20 @@ measure  of  ^the  bliss  of  Brahman,  and  likewise  of a great  sage  who  is
 
 » Cf.  Ill,  lo,  4.
 
-• In  giving  the  various  degrees  of  happiness,  the  author  of  the Upanishad  gives  us  at  the  same  time  the  various  classes  of  human and  divine  beings  which  we  must  suppose  were  recognised  in  his time.  We  have  Men,  human  Gandharvas,  divine  Gandharvas, Fathers  (pitara^  /iiralokaloki^),  born  Gods  (^na^g'd  dev^W),  Gods by  merit  (karmadevSA),  Gods,  Indra,  Bnhaspati,  Pra^^pati,  Brahman. Such  a list  would  seem  to  be  the  invention  of  an  individual rather  than  the  result  of  an  old  tradition,  if  it  did  not  occur  in  a very similar  form  in  the  .Shtapatha-br^hmana,  Mddhyandina-fdkhi  XIV, 7, 1,31,  Ki«va-jdkhS  (Brjh.  Ar.Up.  IV,  3, 32).  Here,  too,the  highest measure  of  happiness  is  ascribed  to  the  Brahmaloka,  and  other beings  are  supposed  to  share  a certain  measure  only  of  its  supreme happiness.  The  scale  begins  in  the  Mddhyandina-jdkh&  with  men, who  are  followed  by  the  Fathers  (pitaro  ^talokdA),  the  Gods  by merit  (karmadevdA),  the  Gods  by  birth  (S^nadevS^,  with  whom the  .Srotriya  is  joined),  the  world  of  Gods,  the  world  of  Gandharvas, the  world  of  Pra^Spati,  the  world  of  Brahman.  In  the  Brjhad-Sra»yaka-upanishad  we  have  Men,  Fathers,  Gandharvas,  Gods  by merit,  Gods  by  birth,  Prs^g’Spati,  and  Brahman.  If  we  place  the three  lists  side  by  side,  we  find —
+• In  giving  the  various  degrees  of  happiness,  the  author  of  the Upanishad  gives  us  at  the  same  time  the  various  classes  of  human and  divine  beings  which  we  must  suppose  were  recognised  in  his time.  We  have  Men,  human  Gandharvas,  divine  Gandharvas,
+Fathers  (pitara^  /iiralokaloki^),  born  Gods  (^na^g'd  dev^W),  Gods by  merit  (karmadevSA),  Gods,  Indra,  Bnhaspati,  Pra^^pati,  Brahman. Such  a list  would  seem  to  be  the  invention  of  an  individual rather  than  the  result  of  an  old  tradition,  if  it  did  not  occur  in  a very similar  form  in  the  .Shtapatha-br^hmana,  Mddhyandina-fdkhi  XIV, 7, 1,31,  Ki«va-jdkhS  (Brjh.  Ar.Up.  IV,  3, 32).  Here,  too,the  highest measure  of  happiness  is  ascribed  to  the  Brahmaloka,  and  other beings  are  supposed  to  share  a certain  measure  only  of  its  supreme happiness.  The  scale  begins  in  the  Mddhyandina-jdkh&  with  men, who  are  followed  by  the  Fathers  (pitaro  ^talokdA),  the  Gods  by merit  (karmadevdA),  the  Gods  by  birth  (S^nadevS^,  with  whom the  .Srotriya  is  joined),  the  world  of  Gods,  the  world  of  Gandharvas, the  world  of  Pra^Spati,  the  world  of  Brahman.  In  the  Brjhad-Sra»yaka-upanishad  we  have  Men,  Fathers,  Gandharvas,  Gods  by merit,  Gods  by  birth,  Prs^g’Spati,  and  Brahman.  If  we  place  the three  lists  side  by  side,  we  find —
 
 TAITTIRIYA-UPAN.
 
 Men
 
-Human  Gandharvas (and  5rotriya) Divine  Gandharvas Fathers  (^iraloka)
+Human  Gandharvas
+(and  5rotriya)
+Divine  Gandharvas
+Fathers  (^iraloka)
 
-Gods  by  birth Gods  by  merit
+Gods  by  birth
+Gods  by  merit
 
 Gods
 
@@ -2607,7 +2743,10 @@ Men
 
 Fathers  (^taloka)
 
-Gods  by  merit Gods  by  birth (and  .Srotriya) Gods
+Gods  by  merit
+Gods  by  birth
+(and  .Srotriya)
+Gods
 
 Gandharvas
 
@@ -2621,7 +2760,11 @@ BR/HADARASr.-UPAN.
 
 Men
 
-Fathers  (^taloka) Gandharvas Gods  by  merit Gods  by  birth (and  iStotriya)
+Fathers  (^taloka)
+Gandharvas
+Gods  by  merit
+Gods  by  birth
+(and  iStotriya)
 
 Pr^pati
 
@@ -2633,7 +2776,8 @@ commentators  do
 
 62  TAiTTIRtyAKA-UPANISHAD.
 
-He  who  knows  this,  when  he  has  departed  this world,  reaches  and  comprehends  the  Self  which  consists of  food,  the  Self  which  consists  of  breath,  the Self  which  consists  of  mind,  the  Self  which  consists of  understanding,  the  Self  which  consists  of  bliss.
+He  who  knows  this,  when  he  has  departed  this world,  reaches  and  comprehends  the  Self  which  consists of  food,  the  Self  which  consists  of  breath,  the
+Self  which  consists  of  mind,  the  Self  which  consists of  understanding,  the  Self  which  consists  of  bliss.
 On  this  there  is  also  this  »Sloka :
 
 rtyaka-upanishad  explains  the  human  Gandharvas  as  men  who have  become  Gandharvas,  a kind  of  fairies ; divine  Gandharvas,  as Gandharvas  by  birth.  The  Fathers  or  Manes  are  called  Al'iraloka, because  they  remain  long,  though  not  for  ever,  in  their  world.  The ^na^  Gods  are  explained  as  bprn  in  the  world  of  the  Devas through  their  good  works  (smSrta),  while  the  Karmadevas  are  explained as  born  there  through  their  sacred  works  (vaidika).  The Gods  are  the  thirty-three,  whose  lord  is  Indra,  and  whose  teacher BrAaspati.  Praj^apati  is  Vira^,  Brahman  Hirawyagarbha.  Dvivedagahga,  in  his  commentary  on  the  «Satapatha>brdhma;2a,  explains the  Fathers  as  those  who,  proceeding  on  the  Southern  path,  have conquered  their  world,  more  particularly  by  having  themselves offered  in  their  life  sacrifices  to  their  Fathers.  The  ICarmadevas, according  to  him,  are  those  who  have  become  Devas  by  sacred works  (jrauta),  the  A^nadevas  those  who  were  gods  before  there were  men.  The  Gods  are  Indra  and  the  rest,  while  the  Gandharvas are  not  explained.  Prs^apati  is  Vir^,  Brahman  is  Hira«yagarbha.
@@ -2654,7 +2798,8 @@ Ninth  AnuvAka*.
 
 ‘ He  who  knows  the  bliss  of  that  Brahman,  from whence  all  speech,  with  the  mind,  turns  away  unable to  reach  it,  he  fears  nothing
 
-He  does  not  distress  himself  with  the  thought, Why  did  I not  do  what  is  good  ? Why  did  I do what  is  bad  ? He  who  thus  knows  these  two  (good and  bad),  frees  himself.  He  who  knows  both,  frees himself®.  This  is  the  Upanishad^
+He  does  not  distress  himself  with  the  thought,
+Why  did  I not  do  what  is  good  ? Why  did  I do what  is  bad  ? He  who  thus  knows  these  two  (good and  bad),  frees  himself.  He  who  knows  both,  frees himself®.  This  is  the  Upanishad^
 
 » Cf.  II,  4-
 
@@ -2691,7 +2836,8 @@ Second  Anuvaka.
 
 He  perceived  that  food  is  Brahman,  for  from  food these  beings  are  produced ; by  food,  when  born,  they live ; and  into  food  they  enter  at  their  death.
 
-Having  perceived  this,  he  went  again  to  his  father Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him:  ‘Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
+Having  perceived  this,  he  went  again  to  his  father
+Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him:  ‘Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
 
 He  performed  penance.  Having  performed
 
@@ -2706,7 +2852,8 @@ Third  AnuvAka.
 
 He  perceived  that  breath  ^ is  Brahman,  for  from breath  these  beings  are  born ; by  breath,  when  born, they  live ; into  breath  they  enter  at  their  death.
 
-Having  perceived  this,  he  went  again  to  his  father Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him : ‘ Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
+Having  perceived  this,  he  went  again  to  his  father
+Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him : ‘ Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
 
 He  performed  penance.  Having  performed
 
@@ -2716,7 +2863,8 @@ FouitTH  AnuvAka.
 
 He  perceived  that  mind  (manas)  is  Brahman,  for from  mind  these  beings  are  born ; by  mind,  when born,  they  live ; into  mind  they  enter  at  their  death.
 
-Having  perceived  this,  he  went  again  to  his  father Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him : ‘Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
+Having  perceived  this,  he  went  again  to  his  father
+Varu«a,  saying : ‘ Sir,  teach  me  Brahman.’  He  said to  him : ‘Try  to  know  Brahman  by  penance,  for penance  is  (the  means  of  knowing)  Brahman.’
 
 He  performed  penance.  Having  performed
 
@@ -2724,9 +2872,11 @@ penance —
 
 Fifth  AnuvAka.
 
-He  perceived  that  understanding  (vi^wdna)  was Brahman,  for  from  understanding  these  beings  are born ; by  understanding,  when  born,  they  live ; into understanding  they  enter  at  their  death.
+He  perceived  that  understanding  (vi^wdna)  was
+Brahman,  for  from  understanding  these  beings  are born ; by  understanding,  when  born,  they  live ; into understanding  they  enter  at  their  death.
 
-Having  perceived  this,  he  went  again  to  his  father Varu«a,  saying;  ‘Sir, teach  me  Brahman.’  He  said to  him : ‘ Try  to  know  Brahman  by  penance,  for penance  is  (the  me^ns  6f  knowing)  Brahman.’
+Having  perceived  this,  he  went  again  to  his  father
+Varu«a,  saying;  ‘Sir, teach  me  Brahman.’  He  said to  him : ‘ Try  to  know  Brahman  by  penance,  for penance  is  (the  me^ns  6f  knowing)  Brahman.’
 
 66  TAITTIRivAKA-UPANISHAD.
 
@@ -2761,7 +2911,8 @@ on  %od  He  who  knows  this  food  resting  on  food, rests^  exalted,  become
 
 Ninth  AnuvAka.
 
-Let  him  acquire  much  food,  that  is  the  rule.  Earth is  food,  the  ether  eats  the  food.  The  ether  rests on  the  earth,  the  earth  rests  on  the  ether.  This  is the  food  resting  on  food.  He  who  knows  this  food resting  on  food,  rests  exalted,  becomes  rich  in  food, and  able  to  eat  food  (healthy),  becomes  great  by offspring,  cattle,  and  the  splendour  of  his  knowledge (of  Brahman),  great  by  fame.
+Let  him  acquire  much  food,  that  is  the  rule.  Earth is  food,  the  ether  eats  the  food.  The  ether  rests on  the  earth,  the  earth  rests  on  the  ether.  This  is the  food  resting  on  food.  He  who  knows  this  food resting  on  food,  rests  exalted,  becomes  rich  in  food, and  able  to  eat  food  (healthy),  becomes  great  by offspring,  cattle,  and  the  splendour  of  his  knowledge
+(of  Brahman),  great  by  fame.
 
 Tenth  AnuvAka.
 
@@ -2786,7 +2937,8 @@ Brahman)  with  reference  to  the  Devas,  viz.  as  satisfaction in  rain ; as
 
 . 3.  As  glory  in  cattle;  as  light  in  the  stars;  as
 
-procreation,  immortality,  and  bliss  in  the  member ; as  everything  in  the  ether.  Let  him  worship  that (Brahman)  as  support,  and  he  becomes  supported.
+procreation,  immortality,  and  bliss  in  the  member ; as  everything  in  the  ether.  Let  him  worship  that
+(Brahman)  as  support,  and  he  becomes  supported.
 Let  him  worship  that  (Brahman)  as  greatness  (maha^), and  he  becomes  great.  Let  him  worship  that  (Brahman) as  mind,  and  he  becomes  endowed  with  mind.
 
 4.  Let  him  worship  that  (Brahman)  as  adoration,
@@ -2808,9 +2960,13 @@ sun,  moon,  and  lightning  in  the  god  of  the  air  (vfiyu)  is  described.
 ■III  vall!,  io  anuvAka,  6.
 
 6.  ‘I  am  food  (object),  I am  food,  I am  food ! I am
-the  eater  of  food  (subject),  I am  the  eater  of  food, I am  the  eater  of  food ! I am  the  poet  (who  joins the  two  together),  I am  the  poet,  I am  the  poet!
-I am  the  first-born  of  the  Right  (rita).  Before  the Devas  I was  in  the  centre  of  all  that  is  immortal.
-He  who  gives  me  away,  he  alone  preserves  me:  him who  eats  food,  I eat  as  food.
+the  eater  of  food  (subject),  I am  the  eater  of  food,
+I am  the  eater  of  food ! I am  the  poet  (who  joins
+the  two  together),  I am  the  poet,  I am  the  poet!
+I am  the  first-born  of  the  Right  (rita).  Before  the
+Devas  I was  in  the  centre  of  all  that  is  immortal.
+He  who  gives  me  away,  he  alone  preserves  me:  him
+who  eats  food,  I eat  as  food.
 
 ‘ I overcome  the  whole  world,  I,  endowed  with golden  light  \ He  who  knows  this,  (attains  all  this).’
 This  is  the  Upanishad®.
@@ -2900,7 +3056,8 @@ Then  the  tail  was  the  Western  quarter,  and  the  two legs  this  and  tha
 The  sides  Were  the  Southern  and  Northern  quarters, the  back  heaven,  the  belly  the  sky,  the  dust  ♦ e earth.  Thus  he  (Mmyu,  as  arka)  stands  firm  in the  water,  and  he  who  knows  this  stands  firm  wherever he  goes.
 
 4,  He  desired^,  ‘ Let  a second  body  be  born  of me,’  and  he  (Death  or  Hunger)  embraced  Speech in  his  mind.  Then  the  seed  became  the  year.
-Before  that  time  there  was  no  year.  Speech®  bore him  so  long  as  a year,  and  after  that  time  sent him  forth.  Then  when  he  was  born,  he  (Death) opened  his  mouth,  as  if  to  swallow  him.  He  cried Bhd«!  and  that  became  speech®.
+Before  that  time  there  was  no  year.  Speech®  bore him  so  long  as  a year,  and  after  that  time  sent him  forth.  Then  when  he  was  born,  he  (Death) opened  his  mouth,  as  if  to  swallow  him.  He  cried
+Bhd«!  and  that  became  speech®.
 
 5.  He  thought,  Tf  I kill  him,  I shall  have  but  little
 food.’  He  therefore  brought  forth  by  that  speech and  by  that  body  (the  year)  all  whatsoever  exists, the  Rik,  the  Ya^s,  the  SAman,  the  metres,  the sacrifices,  men,  and  animals.
@@ -2925,12 +3082,14 @@ sacrifice.  He  toiled  and  performed  penance.  And while  he  toiled  and  pe
 
 7.  He  desired  that  this  body  should  be  fit  for  sacri-
 fice (medhya),  and  that  he  should  be  embodied  by  it.
-Then  he  became  a horse  (arva),  because  it  swelled (arvat),  and  was  fit  for  sacrifice  (medhya) ; and  this is  why  the  horse-sacrifice  is  called  Arva-medha.
+Then  he  became  a horse  (arva),  because  it  swelled
+(arvat),  and  was  fit  for  sacrifice  (medhya) ; and  this is  why  the  horse-sacrifice  is  called  Arva-medha.
 
 Verily  he  who  knows  him  thus,  knows  the  Asvamedha.  Then,  letting  the  horse  free,  he  thought and  at  the  end  of  a year  he  offered  it  up  for  himself, while  he  gave  up  the  (other)  animals  to  the  deities.
 Therefore  the  sacrificers  offered  up  the  purified horse  belonging  to  Pra^Apati,  (as  dedicated)  to  all the  deities.
 
-Verily  the  shining  sun  is  the  Arvamedha-sacrifice,  and  his  body  is  the  year ; Agni  is  the  sacrificial fire  (arka),  and  these  worlds  are  his  bodies.  These two  are  the  sacrificial  fire  and  the  Arvamedha-sacrifice,  and  they  are  again  one  deity,  viz.  Death.  He (who  knows  this)  overcomes  another  death,  death does  not  reach  him,  death  is  his  Self,  he  becomes one  of  those  deities.
+Verily  the  shining  sun  is  the  Arvamedha-sacrifice,  and  his  body  is  the  year ; Agni  is  the  sacrificial fire  (arka),  and  these  worlds  are  his  bodies.  These two  are  the  sacrificial  fire  and  the  Arvamedha-sacrifice,  and  they  are  again  one  deity,  viz.  Death.  He
+(who  knows  this)  overcomes  another  death,  death does  not  reach  him,  death  is  his  Self,  he  becomes one  of  those  deities.
 
 ^ Or  glory  (senses)  and  power.  Comm.
 
@@ -2945,7 +3104,9 @@ pati,  the  Devas  and  the  Asuras^.  Now  the  Devas were  indeed  the  younge
 The  Devas,  who  were  struggling  in  these  worlds, said : ‘Well,  let  us  overcome  the  Asuras  atthe  sacrifices (the  6^yotish/oma)  by  means  of  the  udgitha.’
 
 2.  They  said  to  speech  (V^) : ‘Do  thou  sing  out
-for  us  (the  udgitha).’  ‘ Yes,’  said  speech,  and  sang (the  udgitha).  Whatever  delight  there  is  in  speech, that  she  obtained  for  the  Devas  by  singing  (the  three pavamAnas) ; but  that  she  pronounced  well  (in  the other  nine  pavamAnas),  that  was  for  herself.  The Asuras  knew:  ‘Verily,  through  this  singer  they  will overcome  us.’  They  therefore  rushed  at  the  singer and  pierced  her  with  evil.  That  evil  which  consists in  saying  what  is  bad,  that  is  that  evil.
+for  us  (the  udgitha).’  ‘ Yes,’  said  speech,  and  sang
+(the  udgitha).  Whatever  delight  there  is  in  speech, that  she  obtained  for  the  Devas  by  singing  (the  three pavamAnas) ; but  that  she  pronounced  well  (in  the other  nine  pavamAnas),  that  was  for  herself.  The
+Asuras  knew:  ‘Verily,  through  this  singer  they  will overcome  us.’  They  therefore  rushed  at  the  singer and  pierced  her  with  evil.  That  evil  which  consists in  saying  what  is  bad,  that  is  that  evil.
 
 3.  Then  they  (the  Devas)  said  to  breath  (scent) :
 
@@ -2985,11 +3146,13 @@ Thus  they  overwhelmed  these  deities  with  evils, thus  they  pierced  them 
 th^  will  overcome  us/  They  therefore  rushed  at him  and  pierced  him  with  evil.  Now  as  a ball  of earth  will  be  scattered  when  hitting  a stone,  thus they  perished,  scattered  in  all  directions.  Hencethe  Devas  rose,  the  Asuras  fell.  He  who  knows this,  rises  by  his  self,  and  the  enemy  who  hates him  falls.
 
 8.  Then  they  (the  Devas)  said : ‘ Where  was  he
-then  who  thus  stuck  to  us^.^’  It  was  (the  breath) within -the  mouth  (dsye  *ntar*),  and  therefore  called Ayisya ; he  was  the-  sap  (rasa)  of  the  limbs  (ahga); and  therefore  called  Ahgirasa.
+then  who  thus  stuck  to  us^.^’  It  was  (the  breath) within -the  mouth  (dsye  *ntar*),  and  therefore  called
+Ayisya ; he  was  the-  sap  (rasa)  of  the  limbs  (ahga); and  therefore  called  Ahgirasa.
 
 9.  That  deity  was  called  Dhr,  because  Death  was
 
-far  (dhran)  from  it.  From  him  who  knows  this, Death  is  far  off.  ,
+far  (dhran)  from  it.  From  him  who  knows  this,
+Death  is  far  off.  ,
 
 10.  That  deity,  after  having  taken  away  the  evil
 of  those  deities,  viz.  death,  sent  it  to  where  the end  of  the  quarters  of  the  earth  is.  There  he deposited  their  sins.  Therefore  let  no  one  go  to a man,  let  no  one  go  to  the  end  (of  the  quarters of  the  earth®),  that  he  may  not  meet  there  with evil,  with  death.
@@ -3014,7 +3177,8 @@ I adhyAya,  3 brAhmaata,  i8.  8i
 VAyu  (air).  That  VAyu,  after  having  stepped  beyond death,  blows.
 
 14.  Then  he  carried  the  eye  across.  When  the
-eye  had  become  freed  from  death,  it  became  Aditya (the  sun).  That  Aditya,  after  having  stepped  beyond death,  bums.
+eye  had  become  freed  from  death,  it  became  Aditya
+(the  sun).  That  Aditya,  after  having  stepped  beyond death,  bums.
 
 15.  Then  he  carried  the  ear  across.  When  the
 ear  had  become  freed  from  death,  it  became  the quarters  (space).  These  are  our  quarters  (space),, which  have  stepped  beyond  death.
@@ -3058,7 +3222,8 @@ is  Brahman  (Ya^ur-veda),  and  he  is  her  lord;  therefore he  is  Brahmawas
 He  (breath)  is  also  SAman  (the  Udgitha),  for speech  is  SAman  (SAma-veda),  and  that  is  both speech  (sA)  and  breath  (ama)'.  This  is  why  SAman is  called  SAman.
 
 22.  Or  because  he  is  equal  (sama)  to  a grub,  equal
-to  a gnat,  equal  to  an  elephant,  equal  to  these  three worlds,  nay,  equal  to  this  universe,  therefore  he  is SAman.  He  who  thus  knows  this  SAman,  obtains union  and  oneness  with  SAman.
+to  a gnat,  equal  to  an  elephant,  equal  to  these  three worlds,  nay,  equal  to  this  universe,  therefore  he  is
+SAman.  He  who  thus  knows  this  SAman,  obtains union  and  oneness  with  SAman.
 
 23.  He  (breath)  is  Udgitha  Breath  verily  is  Ut,
 for  by  breath  this  universe  is  upheld  (uttabdha) ; and speech  is  GithA,  song.  And  because  he  is  ut  and githA,  therefore  he  (breath)  is  Udgitha.
@@ -3073,18 +3238,21 @@ I ADHYAYA,  3 BrAhMAJVA,  2 7.
 83
 
 24.  And  thus  Brahmadatta  A'aikitdneya  (the
-grandson  of  ATikit^lna),  while  taking  Soma  (rd^an), said : ‘ May  this  Soma  strike  my  head  off,  if  AyAsya Ahgirasa  sang  another  Udgftha  than  this.  He  sang it  indeed  as  speech  and  breath.’
+grandson  of  ATikit^lna),  while  taking  Soma  (rd^an), said : ‘ May  this  Soma  strike  my  head  off,  if  AyAsya
+Ahgirasa  sang  another  Udgftha  than  this.  He  sang it  indeed  as  speech  and  breath.’
 
 25.  He  who  knows  what  is  the  property  of  this
 Sdman,  obtains  property.  Now  verily  its  property is  tone  only.  Therefore  let  a priest,  who  is  going  to perform  the  sacrificial  work  of  a Sllma-singer,  desire that  his  voice  may  have  a good  tone,  and  let  him perform  the  sacrifice  with  a voice  that  is  in  good tone.  Therefore  people  (who  want  a priest)  for  a sacrifice,  look  out  for  one  who  possesses  a good voice,  as  for  one  who  possesses  property.  He  who thus  knows  what  is  the  property  of  that  S^man, obtains  property.
 
 26.  He  who  knows  what  is  the  gold  of  that
-SAman,  obtains  gold.  Now  verily  its  gold  is  tone only.  He  who  thus  knows  what  is  the  gold  of  that Siman,  obtains  gold.
+SAman,  obtains  gold.  Now  verily  its  gold  is  tone only.  He  who  thus  knows  what  is  the  gold  of  that
+Siman,  obtains  gold.
 
 27.  He  who  knows  what  is  the  support  of  that
 Salman,  he  is  supported.  Now  verily  its  support is  speech  only.  For,  as  supported  in  speech,  that breath  is  sung  as  that  Sdman.  Some  say  the support  is  in  food.
 
-Next  follows  the  Abhydroha*  (the  ascension)  of the  Pavamdna  verses.  Verily  the  Prastot^/  begins to  sing  the  Sdman,  and  when  he  begins,  then  let  him (the  sacrificer)  recite  these  (three  Ya^s-verses):
+Next  follows  the  Abhydroha*  (the  ascension)  of the  Pavamdna  verses.  Verily  the  Prastot^/  begins to  sing  the  Sdman,  and  when  he  begins,  then  let  him
+(the  sacrificer)  recite  these  (three  Ya^s-verses):
 
 * Lead  me  from  the  unreal  to  the  real ! Lead  me
 
@@ -3103,7 +3271,8 @@ Now  when  he  says,  ‘ Lead  me  from  the  unreal  to the  real,’  the  un
 
 When  he  says,  ‘ Lead  me  from  darkness  to  light,’ darkness  is  verily  death,  light  immortality.  He therefore  says,  ‘Lead  me  from  death  to  immortality, make  me  immortal.’
 
-When  he  says,  ‘ Lead  me  from  death  to  immortality,’ there  is  nothing  there,  as  it  were,  hidden (obscure,  requiring  explanation)
+When  he  says,  ‘ Lead  me  from  death  to  immortality,’ there  is  nothing  there,  as  it  were,  hidden
+(obscure,  requiring  explanation)
 
 28.  Next  come  the  other  Stotras  with  which  the
 priest  may  obtain  food  for  himself  by  singing  them.
@@ -3122,7 +3291,8 @@ That  Pra«a  cannot  be  defeated  by  the  Asuras,  i.  e.  by  the  senses wh
 
 Fourth  Brahma;va’.
 
-1 . In  the  beginning  this  was  Self  alone,  in  the  shape of  a person  (purusha).  He  looking  round  saw  nothing but  his  Self.  He  first  said,  ‘This  is  I;’  therefore he  became  I by  name.  Therefore  even  now,  if  a man  is  asked,  he  first  says,  ‘ This  is  I,’  and  then pronounces  the  other  name  which  he  may  have.  And because  before  (pfirva)  all  this,  he  (the  Self)  burnt down  (ush)  all  evils,  therefore  he  was  a person (pur-usha).  Verily  he  who  knows  this,  burns  down every  one  who  tries  to  be  before  him.
+1 . In  the  beginning  this  was  Self  alone,  in  the  shape of  a person  (purusha).  He  looking  round  saw  nothing but  his  Self.  He  first  said,  ‘This  is  I;’  therefore he  became  I by  name.  Therefore  even  now,  if  a man  is  asked,  he  first  says,  ‘ This  is  I,’  and  then pronounces  the  other  name  which  he  may  have.  And because  before  (pfirva)  all  this,  he  (the  Self)  burnt down  (ush)  all  evils,  therefore  he  was  a person
+(pur-usha).  Verily  he  who  knows  this,  burns  down every  one  who  tries  to  be  before  him.
 
 2.  He  feared,  and  therefore  any  one  who  is  lonely
 fears.  He  thought,  ‘As  there  is  nothing  but  myself, why  should  I fear?’  Thence  his  fear  passed  away.
@@ -3130,7 +3300,8 @@ For  what  should  he  have  feared  ? Verily  fear  arises from  a second  only
 
 3.  But  he  fdt  no  delight.  Therefore  a man  who
 is  lonely  feels  no  delight.  He  wished  for  a second.
-He  was  so  large  as  man  and  wife  together.  He  then made  this  his  Self  to  fall  in  two  (pat),  and  thence arose  husband  (pati)  and  wife  (patni).  Therefore Yi^wavalkya  said  : ‘ We  two^  are  thus  (each  of  us) like  half  a shells’  Therefore  the  void  which  was
+He  was  so  large  as  man  and  wife  together.  He  then made  this  his  Self  to  fall  in  two  (pat),  and  thence arose  husband  (pati)  and  wife  (patni).  Therefore
+Yi^wavalkya  said  : ‘ We  two^  are  thus  (each  of  us) like  half  a shells’  Therefore  the  void  which  was
 
 * Called  I'urushavidhabrShmawa  (MSdhyandina-iSkhd,  p.  1050).
 See  Muir,  Original  Sanskrit  Texts,  vol.  i,  p.  24.
@@ -3162,7 +3333,8 @@ the  mouth,  as  from  the  fire-hole,  and  from  the  hands he  created  fire 
 
 And  when  they  say,  ‘ Sacrifice  to  this  or  sacrifice  to that  god,’  each  god  is  but  his  manifestation,  for  he is  all  gods.
 
-Now,  whatever  there  is  moist,  that  he  created from  seed ; this  is  Soma.  So  far  verily  is  this  universe either  food  or  eater.  Soma  indeed  is  food, Agni  eater.  This  is  the  highest  creation  of  Brah-
+Now,  whatever  there  is  moist,  that  he  created from  seed ; this  is  Soma.  So  far  verily  is  this  universe either  food  or  eater.  Soma  indeed  is  food,
+Agni  eater.  This  is  the  highest  creation  of  Brah-
 
 ' The  reading  avir  itaro,  i.  e.  itar^  u,  is  not  found  in  the  Kdnva text.  See  Boehtlingk,  Chrestomathie,  p.  357.
 
@@ -3175,7 +3347,8 @@ I ADHyAyA,  4 BRAlIMAiVA,  7.
 man,  when  he  created  the  gods  from  his  better  partS and  when  he,  who  was  (then)  mortal^,  created  the  immortals. Therefore  it  was  the  highest  creation.  And he  who  knows  this,  lives  in  this  his  highest  creation,
 
 7.  Now  all  this  was  then  undeveloped.  It  became
-developed  by  form  and  name,  so  that  one  could  say, ‘ He,  called  so  and  so,  is  such  a one^’  Therefore  at present  also  all  this  is  developed  by  name  and  form,  so that  one  can  say, ‘He,  called  so  and  so,  is  such  a one.’
+developed  by  form  and  name,  so  that  one  could  say,
+‘ He,  called  so  and  so,  is  such  a one^’  Therefore  at present  also  all  this  is  developed  by  name  and  form,  so that  one  can  say, ‘He,  called  so  and  so,  is  such  a one.’
 
 He  (Brahman  or  the  Self)  entered  thither,  to  the very  tips  of  the  finger-nails,  as  a razor  might  be fitted  in  a razor-case,  or  as  fire  in  a fire-place  *.
 
@@ -3207,10 +3380,12 @@ And  if  one  were  to  say  to  one  who  declares  another than  the  Self  de
 ledge of  Brahman  they  will  become  everything,  what then  diJ  that  Brahman  know,  from  whence  all  this sprang  ? ’
 
 10.  Verily  in  the  beginning  this  was  Brahman,  that
-Brahman  knew  (its)  Self  only,  saying,  ‘ I am  Brahman.’ From  it  all  this  sprang.  Thus,  whatever Deva  was  awakened  (so  as  to  know  Brahman),  he indeed  became  that  (Brahman) ; and  the  same  with i?fshis  and  men.  The  7?zshi  VAmadeva  saw  and understood  it,  singing,  ‘ I was  Manu  (moon),  I was  the sun.’  Therefore  now  also  he  who  thus  knows  that he  is  Brahman,  becomes  all  this,  and  even  the  Devas cannot  prevent  it,  for  he  himself  is  their  Self.
+Brahman  knew  (its)  Self  only,  saying,  ‘ I am  Brahman.’ From  it  all  this  sprang.  Thus,  whatever
+Deva  was  awakened  (so  as  to  know  Brahman),  he indeed  became  that  (Brahman) ; and  the  same  with i?fshis  and  men.  The  7?zshi  VAmadeva  saw  and understood  it,  singing,  ‘ I was  Manu  (moon),  I was  the sun.’  Therefore  now  also  he  who  thus  knows  that he  is  Brahman,  becomes  all  this,  and  even  the  Devas cannot  prevent  it,  for  he  himself  is  their  Self.
 
 Now  if  a man  worships  another  deity,  thinking the  deity  is  one  and  he  another,  he  does  not  know.
-He  is  like  a beast  for  the  Devas.  For  verily,  as many  beasts  nourish  a man,  thus  does  every  man nourish  the  Devas.  If  only  one  beast  is  taken away,  it  is  not  pleasant ; how  much  more  when  many are  taken ! Therefore  it  is  not  pleasant  to  the Devas  that  men  should  know  this.
+He  is  like  a beast  for  the  Devas.  For  verily,  as many  beasts  nourish  a man,  thus  does  every  man nourish  the  Devas.  If  only  one  beast  is  taken away,  it  is  not  pleasant ; how  much  more  when  many are  taken ! Therefore  it  is  not  pleasant  to  the
+Devas  that  men  should  know  this.
 
 1 1.  Verily  in  the  beginning  this  was  Brahman,  one
 
@@ -3221,18 +3396,23 @@ I adhyAya,  4 brAhmajva,  14.
 
 89
 
-only.  That  being  one,  was  not  strong  enough.  It created  still  further  the  most  excellent  Kshatra (power),  viz.  those  Kshatras  (powers)  among  the Devas, — Indra,  Varu«a,  Soma,  Rudra,  Pai^nya, Yama,  M?'2'tyu,  l^Ana.  Therefore  there  is  nothing beyond  the  Kshatra,  and  therefore  at  the  RA^sAya sacrifice  the  BrAhmawa  sits  down  below  the  Kshatriya.
+only.  That  being  one,  was  not  strong  enough.  It created  still  further  the  most  excellent  Kshatra
+(power),  viz.  those  Kshatras  (powers)  among  the
+Devas, — Indra,  Varu«a,  Soma,  Rudra,  Pai^nya,
+Yama,  M?'2'tyu,  l^Ana.  Therefore  there  is  nothing beyond  the  Kshatra,  and  therefore  at  the  RA^sAya sacrifice  the  BrAhmawa  sits  down  below  the  Kshatriya.
 He  confers  that  glory  on  the  Kshatra  alone.  But  Brahman is  (nevertheless)  the  birth-place  of  the  Kshatra.
 Therefore  though  a king  is  exalted,  he  sits  down  at the  end  (of  the  sacrifice)  below  the  Brahman,  as  his birth-place.  He  who  injures  him,  injures  his  own birth-place.  He  becomes  worse,  because  he  has injured  one  better  than  himself.
 
 12.  He^  was  not  strong  enough.  He  created  the
-Vii"  (people),  the  classes  of  Devas  which  in  their different  orders  are  called  Vasus,  Rudras,  Adityas, Vi^e  Devas,  Maruts.
+Vii"  (people),  the  classes  of  Devas  which  in  their different  orders  are  called  Vasus,  Rudras,  Adityas,
+Vi^e  Devas,  Maruts.
 
 13.  He  was  not  strong  enough.  He  created  the
 6'fidra  colour  (caste),  as  Pfishan  (as  nourisher).  This earth  verily  is  Pfishan  (the  nourisher) ; for  the  earth nourishes  all  this  whatsoever.
 
 14.  He  was  not  strong  enough.  He  created  still
-further  the  most  excellent  Law  (dharma).  Law  is the  Kshatra  (power)  of  the  Kshatra  2,  therefore  there is  nothing  higher  than  the  Law.  Thenceforth  even a weak  man  rules  a stronger  with  the  help  of  the Law,  as  with  the  help  of  a king.  Thus  the  Law  is what  is  called  the  true.  And  if  a man  declares  what is  true,  they  say  he  declares  the  Law;  and  if  he declares  the  Law,  they  say  he  declares  what  is  true.
+further  the  most  excellent  Law  (dharma).  Law  is the  Kshatra  (power)  of  the  Kshatra  2,  therefore  there is  nothing  higher  than  the  Law.  Thenceforth  even a weak  man  rules  a stronger  with  the  help  of  the
+Law,  as  with  the  help  of  a king.  Thus  the  Law  is what  is  called  the  true.  And  if  a man  declares  what is  true,  they  say  he  declares  the  Law;  and  if  he declares  the  Law,  they  say  he  declares  what  is  true.
 Thus  both  are  the  same.
 
 * Observe  the  change  from  tad,  it,  to  ^a,  he.
@@ -3243,12 +3423,17 @@ Thus  both  are  the  same.
 
 b/z/hadArajvyaka-upanishad.
 
-1 5.  There  are  then  this  Brahman,  Kshatra,  Vij, and  iy^dra.  Among  the  Devas  that  Brahman  existed as  Agni  (fire)  only,  among  men  as  BrAlima«a,  as Kshatriya  through  the  (divine)  Kshatriya,  as  Vai^ya through  the  (divine)  Vaijya,  as  kSCldra  through  the (divine)  3iidra.  Therefore  people  wish  for  their future  state  among  the  Devas  through  Agni  (the sacrificial  fire)  only;  and  among  men  through  the Br4hma«a,  for  in  these  two  forms  did  Brahman exist.
+1 5.  There  are  then  this  Brahman,  Kshatra,  Vij, and  iy^dra.  Among  the  Devas  that  Brahman  existed as  Agni  (fire)  only,  among  men  as  BrAlima«a,  as
+Kshatriya  through  the  (divine)  Kshatriya,  as  Vai^ya through  the  (divine)  Vaijya,  as  kSCldra  through  the
+(divine)  3iidra.  Therefore  people  wish  for  their future  state  among  the  Devas  through  Agni  (the sacrificial  fire)  only;  and  among  men  through  the
+Br4hma«a,  for  in  these  two  forms  did  Brahman exist.
 
-Now  if  a man  departs  this  life  without  having seen  his  true  future  life  (in  the  Self),  then  that Self,  not  being  known,  does  not  receive  and  bless him,  as  if  the  Veda  had  not  been  read,  or  as  if  a good  work  had  not  been  done.  Nay,  even  if  one who  does  not  know  that  (Self),  should  perform  here on  earth  some  great  holy  work,  it  will  perish  for him  in  the  end.  Let  a man  worship  the  Self  only as  his  true  state.  If  a man  worships  the  Self  only  as his  true  state,  his  work  does  not  perish,  for  whatever he  desires  that  he  gets  from  that  Self.
+Now  if  a man  departs  this  life  without  having seen  his  true  future  life  (in  the  Self),  then  that
+Self,  not  being  known,  does  not  receive  and  bless him,  as  if  the  Veda  had  not  been  read,  or  as  if  a good  work  had  not  been  done.  Nay,  even  if  one who  does  not  know  that  (Self),  should  perform  here on  earth  some  great  holy  work,  it  will  perish  for him  in  the  end.  Let  a man  worship  the  Self  only as  his  true  state.  If  a man  worships  the  Self  only  as his  true  state,  his  work  does  not  perish,  for  whatever he  desires  that  he  gets  from  that  Self.
 
 16.  Now  verily  this  Self  (of  the  ignorant  man)  is
-the  world  ^ of  all  creatures.  In  so  far  as  man  sacrifices and  pours  out  libations,  he  is  the  world  of  the Devas ; in  so  far  as  he  repeats  the  hymns,  &c.,  he  is the  world  of  the  i?fshis  ; in  so  far  as  he  offers  cakes to  the  Fathers  and  tries  to  obtain  offspring,  he  is  the world  of  the  Fathers ; in  so  far  as  he  gives  shelter  and food  to  men,  he  is  the  world  of  men ; in  so  far  as  he finds  fodder  and  water  for  the  animals,  he  is  the  world of  the  animals ; in  so  far  as  quadrupeds,  birds,  and even  ants  live  in  his  houses,  he  is  their  world.  And as  every  one  wishes  his  own  world  not  to  be  injured.
+the  world  ^ of  all  creatures.  In  so  far  as  man  sacrifices and  pours  out  libations,  he  is  the  world  of  the
+Devas ; in  so  far  as  he  repeats  the  hymns,  &c.,  he  is the  world  of  the  i?fshis  ; in  so  far  as  he  offers  cakes to  the  Fathers  and  tries  to  obtain  offspring,  he  is  the world  of  the  Fathers ; in  so  far  as  he  gives  shelter  and food  to  men,  he  is  the  world  of  men ; in  so  far  as  he finds  fodder  and  water  for  the  animals,  he  is  the  world of  the  animals ; in  so  far  as  quadrupeds,  birds,  and even  ants  live  in  his  houses,  he  is  their  world.  And as  every  one  wishes  his  own  world  not  to  be  injured.
 
 * Is  enjoyed  by  them  all.  Comm.
 
@@ -3261,7 +3446,8 @@ thus  all  beings  wish  that  he  who  knows  this  should not  be  injured.  V
 17.  In  the  beginning  this  was  Self  alone,  one  only.
 He  desired,  ‘ Let  there  be  a wife  for  me  that  I may have  offspring,  and  let  there  be  wealth  for  me  that  I may  offer  sacrifices.’  Verily  this  is  the  whole  desire, and,  even  if  wishing  for  more,  he  would  not  find  it.
 Therefore  now  also  a lonely  person  desires,  ‘Let there  be  a wife  for  me  that  I may  have  offspring,  and let  there  be  wealth  for  me  that  I may  offer  sacrifices.’
-And  so  long  as  he  does  not  obtain  either  of  these things,  he  thinks  he  is  incomplete.  Now  his  completeness (is  made  up  as  follows):  mind  is  his  self (husband);  speech  the  wife  ; breath  the  child ; the eye  all  worldly  wealth,  for  he  finds  it  with  the  eye; the  ear  his  divine  wealth,  for  he  hears  it  with  the ear.  The  body  (Atman)  is  his  work,  for  with  the body  he  works.  This  is  the  fivefold^  sacrifice,  for fivefold  is  the  animal,  fivefold  man,  fivefold  all  this whatsoever.  He  who  knows  this,  obtains  all  this.
+And  so  long  as  he  does  not  obtain  either  of  these things,  he  thinks  he  is  incomplete.  Now  his  completeness (is  made  up  as  follows):  mind  is  his  self
+(husband);  speech  the  wife  ; breath  the  child ; the eye  all  worldly  wealth,  for  he  finds  it  with  the  eye; the  ear  his  divine  wealth,  for  he  hears  it  with  the ear.  The  body  (Atman)  is  his  work,  for  with  the body  he  works.  This  is  the  fivefold^  sacrifice,  for fivefold  is  the  animal,  fivefold  man,  fivefold  all  this whatsoever.  He  who  knows  this,  obtains  all  this.
 
 Fifth  BrAhmawa®.
 
@@ -3283,9 +3469,11 @@ BJUHADARAJVyAKA-UPANISHAD.
 ‘ He  goes  even  to  the  Devas,  he  lives  on strength.’  (4)
 
 2.  When  it  is  said,  that  ‘ the  father  produced  by
-knowledge  and  penance  the  seven  kinds  of  food,’  it is  clear  that  (it  was  he  who)  did  so.  When  it  is said,  that  ‘ one  of  his  (foods)  was  common,’  then  that is  that  common  food  of  his  which  is  eaten.  He  who worships  (eats)  that  (common  food),  is  not  removed from  evil,  for  verily  that  food  is  mixed  (property)  ^ When  it  is  said,  that  ‘two  he  assigned  to  the  Devas,’ that  is  the  huta,  which  is  sacrificed  in  fire,  and  the prahuta,  which  is  given  away  at  a sacrifice.  But they  also  say,  the  new-moon  and  full-moon  sacrifices are  here  intended,  and  therefore  one  should  not  offer them  as  an  ish/i  or  with  a wish.
+knowledge  and  penance  the  seven  kinds  of  food,’  it is  clear  that  (it  was  he  who)  did  so.  When  it  is said,  that  ‘ one  of  his  (foods)  was  common,’  then  that is  that  common  food  of  his  which  is  eaten.  He  who worships  (eats)  that  (common  food),  is  not  removed from  evil,  for  verily  that  food  is  mixed  (property)  ^
+When  it  is  said,  that  ‘two  he  assigned  to  the  Devas,’ that  is  the  huta,  which  is  sacrificed  in  fire,  and  the prahuta,  which  is  given  away  at  a sacrifice.  But they  also  say,  the  new-moon  and  full-moon  sacrifices are  here  intended,  and  therefore  one  should  not  offer them  as  an  ish/i  or  with  a wish.
 
-When  it  is  said,  that  ‘one  he  gave  to  animals,’ that  is  milk.  For  in  the  beginning  (in  their  infancy) both  men  and  animals  live  on  milk.  And  therefore they  either  make  a new-born  child  lick  gh^fta (butter),  or  they  make  it  take  the  breast.  And they  call  a new-born  creature  ‘atrf«ida,’  i.  e..  not eating  herbs.  When  it  is  said,  that  ‘in  it  all  rests, whatsoever  breathes  and  breathes  not,’  we  see  that all  this,  whatsoever  breathes  and  breathes  not,  rests and  depends  on  milk.
+When  it  is  said,  that  ‘one  he  gave  to  animals,’ that  is  milk.  For  in  the  beginning  (in  their  infancy) both  men  and  animals  live  on  milk.  And  therefore they  either  make  a new-born  child  lick  gh^fta
+(butter),  or  they  make  it  take  the  breast.  And they  call  a new-born  creature  ‘atrf«ida,’  i.  e..  not eating  herbs.  When  it  is  said,  that  ‘in  it  all  rests, whatsoever  breathes  and  breathes  not,’  we  see  that all  this,  whatsoever  breathes  and  breathes  not,  rests and  depends  on  milk.
 
 And  when  it  is  said  (in  another  Br&hma«a),  that a man  who  sacrifices  with  milk  a whole  year  overcomes death  again,  let  him  not  think  so.  No,  on
 
@@ -3309,7 +3497,8 @@ When  it  is  said,  that  ‘ he  eats  food  with  his  face,’ then  face  m
 When  it  is  said,  that  ‘he  goes  even  to  the  Devas, he  lives  on  strength,’  that  is  meant  as  praise.
 
 3.  When  it  is  said,  that  ‘he  made  three  for  him-
-self,’ that  means  that  he  made  mind,  speech,  and breath  for  himself.  As  people  say,  ‘My  mind  was elsewhere,  I did  not  see ; my  mind  was  elsewhere, I did  not  hear,'  it  is  clear  that  a man  sees  with  his mind  and  hears  with  his  mind^  Desire,  representation, doubt,  faith,  want  of  faith,  memory  ^ forgetfulness, shame,  reflexion,  fear,  all  this  is  mind.  Therefore even  if  a man  is  touched  on  the  back,  he  knows it  through  the  mind.
+self,’ that  means  that  he  made  mind,  speech,  and breath  for  himself.  As  people  say,  ‘My  mind  was elsewhere,  I did  not  see ; my  mind  was  elsewhere,
+I did  not  hear,'  it  is  clear  that  a man  sees  with  his mind  and  hears  with  his  mind^  Desire,  representation, doubt,  faith,  want  of  faith,  memory  ^ forgetfulness, shame,  reflexion,  fear,  all  this  is  mind.  Therefore even  if  a man  is  touched  on  the  back,  he  knows it  through  the  mind.
 
 Whatever  sound  there  is,  that  is  speech.  Speech indeed  is  intended  for  an  end  or  object,  it  is  nothing by  itself.
 
@@ -3376,7 +3565,8 @@ sixteen  digits.  The  nights  ^ indeed  are  his  fifteen digits,  the  fixed  
 teen digits,  who  is  the  year,  is  the  same  as  a man who  knows  this.  His  wealth  constitutes  the  fifteen digits,  his  Self  the  sixteenth  digit.  He  is  increased and  decreased  by  that  wealth.  His  Self  is  the  nave, his  wealth  the  felly.  Therefore  even  if  he  loses everything,  if  he  lives  but  with  his  Self,  people  say, he  lost  the  felly  (which  can  be  restored  again).
 
 16.  Next  there  are  verily  three  worlds,  the  world
-of  men,  the  world  of  the  Fathers,  the  world  of  the Devas.  The  world  of  . men  can  be  gained  by  a son
+of  men,  the  world  of  the  Fathers,  the  world  of  the
+Devas.  The  world  of  . men  can  be  gained  by  a son
 
 ^ Meant  for  nychthemera.
 
@@ -3389,7 +3579,8 @@ only,  not  by  any  other  work.  By  sacrifice  the  world of  the  Fathers,  
 17.  Next  follows  the  handing  over.  When  a man
 thinks  he  is  going  to  depart,  he  says  to  his  son : ‘ Thou  art  Brahman  (the  Veda,  so  far  as  acquired  by the  father) ; thou  art  the  sacrifice  (so  far  as  performed by  the  father) ; thou  art  the  world.’  The  son  answers : ‘ I am  Brahman,  I am  the  sacrifice,  I am  the  world.’
 Whatever  has  been  learnt  (by  the  father)  that,  taken as  one,  is  Brahman.  Whatever  sacrifices  there  are, they,  taken  as  one,  are  the  sacrifice.  Whatever worlds  there  are,  they,  taken  as  one,  are  the  world.
-Verily  here  ends  this  (what  has  to  be  done  by  a father,  viz.  study,  sacrifice,  &c.)  ‘ He  (the  son),  being all  this,  preserved  me  from  this  worlds’  thus  he thinks.  Therefore  they  call  a son  who  is  instructed (to  do  all  this),  a world-son  (lokya),  and  therefore they  instruct  him.
+Verily  here  ends  this  (what  has  to  be  done  by  a father,  viz.  study,  sacrifice,  &c.)  ‘ He  (the  son),  being all  this,  preserved  me  from  this  worlds’  thus  he thinks.  Therefore  they  call  a son  who  is  instructed
+(to  do  all  this),  a world-son  (lokya),  and  therefore they  instruct  him.
 
 When  a father  who  knows  this,  departs  this  world, then  he  enters  into  his  son  together  with  his  own .spirits  (with  speech,  mind,  and  breath).  If  there  is anything  done  amiss  by  the  father,  of  all  that  the  son delivers  him,  and  therefore  he  is  called  Putra,  son^.
 By  help  of  his  son  the  father  stands  firm  in  this world  ^ Then  these  divine  immortal  spirits  (speech, mind,  and  breath)  enter  into  him.
@@ -3436,7 +3627,9 @@ In  whatever  family  there  is  a man  who  knows this,  they  call  that  fami
 
 22.  Now  with  regard  to  the  deities.
 
-Agni  (fire)  held,  I shall  burn;  Aditya  (the  sun) held,  I shall  warm ; Aandramas  (the  moon)  held, I shall  shine ; and  thus  also  the  other  deities,  each according  to  the  deity.  And  as  it  was  with  the central  breath  among  the  breaths,  so  it  was  with Viyu,  the  wind  among  those  deities.  The  other deities  fade,  not  Vdyu.  Vayu  is  the  deity  that never  sets.
+Agni  (fire)  held,  I shall  burn;  Aditya  (the  sun) held,  I shall  warm ; Aandramas  (the  moon)  held,
+I shall  shine ; and  thus  also  the  other  deities,  each according  to  the  deity.  And  as  it  was  with  the central  breath  among  the  breaths,  so  it  was  with
+Viyu,  the  wind  among  those  deities.  The  other deities  fade,  not  Vdyu.  Vayu  is  the  deity  that never  sets.
 
 23.  And  here  there  is  this  ^S’loka ;
 
@@ -3444,7 +3637,8 @@ Agni  (fire)  held,  I shall  burn;  Aditya  (the  sun) held,  I shall  warm ; A
 
 ‘ Him  the  Devas  made  the  law,  he  only  is  to-day, and  he  to-morrow  also’  (whatever  these  Devas  determined then,  that  they  perform  to-day  also  ^).
 
-Therefore  let  a man  perform  one  observance  only, let  him  breathe  up  and  let  him  breathe  down,  that the  evil  death  may  not  reach  him.  And  when  he performs  it,  let  him  try  to  finish  it.  Then  he  obtains through  it  union  and  oneness  with  that  deity (with  pr^l?2a).
+Therefore  let  a man  perform  one  observance  only, let  him  breathe  up  and  let  him  breathe  down,  that the  evil  death  may  not  reach  him.  And  when  he performs  it,  let  him  try  to  finish  it.  Then  he  obtains through  it  union  and  oneness  with  that  deity
+(with  pr^l?2a).
 
 * The  prd«a-yrata  and  vdyu-vrata.  Comm.
 
@@ -3455,7 +3649,8 @@ I adhyAya,  6 brAhmawa,  3.
 Sixth  BrAhmaata^
 
 1.  Verily  this  is  a triad,  name,  form,  and  work.
-Of  these  names,  that  which  is  called  Speech  is  the Uktha  (hymn,  supposed  to  mean  also  origin),  for from  it  all  names  arise.  It  is  their  Sdman  (song, supposed  to  mean  also  sameness),  for  it  is  the  same as  all  names.  It  is  their  Brahman  (prayer,  supposed to  mean  also  support),  for  it  supports  all  names.
+Of  these  names,  that  which  is  called  Speech  is  the
+Uktha  (hymn,  supposed  to  mean  also  origin),  for from  it  all  names  arise.  It  is  their  Sdman  (song, supposed  to  mean  also  sameness),  for  it  is  the  same as  all  names.  It  is  their  Brahman  (prayer,  supposed to  mean  also  support),  for  it  supports  all  names.
 
 2.  Next,  of  tlie  forms,  that  which  is  called  Eye  is
 the  Uktha  (hymn),  for  from  it  all  forms  arise.  It  is their  Sdman  (song),  for  it  is  the  same  as  all  forms.  It is  their  Brahman  (prayer),  for  it  supports  all  forms.
@@ -3463,7 +3658,8 @@ the  Uktha  (hymn),  for  from  it  all  forms  arise.  It  is their  Sdman  (so
 3.  Next,  of  the  works,  that  which  is  called  Body  is
 the  Uktha  (hymn),  for  from  it  all  works  arise.  It  is their  Sdman  (song),  for  it  is  the  same  as  all  works.  It is  their  Brahman  (prayer),  for  it  supports  all  works.
 
-That  being  a triad  is  one,  viz.  this  Self ; and  the Self,  being  one,  is  that  triad.  This  is  the  immortal, covered  by  the  true.  Verily  breath  is  the  immortal, name  and  form  are  the  true,  and  by  them  the  immortal is  covered.
+That  being  a triad  is  one,  viz.  this  Self ; and  the
+Self,  being  one,  is  that  triad.  This  is  the  immortal, covered  by  the  true.  Verily  breath  is  the  immortal, name  and  form  are  the  true,  and  by  them  the  immortal is  covered.
 
 ' JNIadhyandina  text,  p.  1058.
 
@@ -3474,7 +3670,8 @@ SECOND  ADHYAYA».
 First  Brahmajva^.
 
 1.  There®  was  forriierly  the  proud  Gdrgya  B4l4ki*,
-a man  of  great  reading.  He  said  to  A^ta^atru  of KAji,  ‘Shall  I tell  you  Brahman  ?’  A^dtaiatru  said: ‘We  give  a thousand  (cows)  for  that  speech  (of yours),  for  verily  all  people  run  away,  saying,  6^anaka (the  king  of  Mithild)  is  our  father  (patron)®.’
+a man  of  great  reading.  He  said  to  A^ta^atru  of
+KAji,  ‘Shall  I tell  you  Brahman  ?’  A^dtaiatru  said: ‘We  give  a thousand  (cows)  for  that  speech  (of yours),  for  verily  all  people  run  away,  saying,  6^anaka (the  king  of  Mithild)  is  our  father  (patron)®.’
 
 2.  Gdrgya  said ; ‘The  person  that  is  in  the  sun ®,
 that  I adore  as  Brahman.’  A^dtavatru  said  to  him  : ‘No,  no ! Do  not  speak  to  me  on  this.  I adore  him
@@ -3579,7 +3776,8 @@ GArgya  did  not  know  this  ?
 1 7.  A^ta^atru  said : ‘ When  this  man  was  thus asleep,  then  the  intelligent  person  (purusha),  having through  the  intelligence  of  the  senses  (pr^/as)  absorbed within  himself  all  intelligence,  lies  in  the ether,  which  is  in  the  heart  b When  he  takes  in these  different  kinds  of  intelligence,  then  it  is  said that  the  man  sleeps  (svapiti)  Then  the  breath is  kept  in,  speech  is  kept  in,  the  ear  is  kept  in,  the eye  is  kept  in,  the  mind  is  kept  in.
 
 18.  But  when  he  moves  about  in  sleep  (and
-dream),  then  these  are  his  worlds.  Me  is,  as  it  were, a great  king;  he  is,  as  it  were,  a great  Br4hma«a ; he rises,  as  it  were,  and  he  falls.  And  as  a great  king might  keep  in  his  own  subjects,  and  move  about, according  to  his  pleasure,  within  his  own  domain, thus  does  that  person  (who  is  endowed  with  intelligence) keep  in  the  various  senses  (pra?jas)  and  move about,  according  to  his  pleasure,  within  his  own  body (while  dreaming).
+dream),  then  these  are  his  worlds.  Me  is,  as  it  were, a great  king;  he  is,  as  it  were,  a great  Br4hma«a ; he rises,  as  it  were,  and  he  falls.  And  as  a great  king might  keep  in  his  own  subjects,  and  move  about, according  to  his  pleasure,  within  his  own  domain, thus  does  that  person  (who  is  endowed  with  intelligence) keep  in  the  various  senses  (pra?jas)  and  move about,  according  to  his  pleasure,  within  his  own  body
+(while  dreaming).
 
 1 9.  Next,  when  he  is  in  profound  sleep,  and  knows
 
@@ -3600,7 +3798,8 @@ small  sparks  come  forth  from  fire,  thus  do  all  senses, all  worlds,  al
 Second  BrAhmana^
 
 1.  Verily  he  who  knows  the  babe®  with  his  place*
-his  chamber  his  post  ®,  and  his  rope  he  keeps  off the  seven  relatives  * who  hate  him.  Verily  by  the young  is  meant  the  inner  life,  by  his  place  this (body)  by  his  chamber  this  (head),  by  his  post  the vital  breath,  by  his  rope  the  food.
+his  chamber  his  post  ®,  and  his  rope  he  keeps  off the  seven  relatives  * who  hate  him.  Verily  by  the young  is  meant  the  inner  life,  by  his  place  this
+(body)  by  his  chamber  this  (head),  by  his  post  the vital  breath,  by  his  rope  the  food.
 
 2.  Then  the  seven  imperishable  ones^”  approach
 him.  There  are  the  red  lines  in  the  eye,  and  by them  Rudra  clings  to  him.  There  is  the  water
@@ -3634,7 +3833,10 @@ There  is  the  white  eye-ball,  and  by  it  Indra  clings  to him.  With  the
 ‘ There  * is  a cup  having  its  mouth  below  and  its bottom  above.  Manifold  glory  has  been  placed  into it.  On  its  lip  sit  the  seven  ^/shis,  the  tongue  as the  eighth  communicates  with  Brahman.’  What  is called  the  cup  having  its  mouth  below  and  its  bottom above  is  this  head,  for  its  mouth  (the  mouth)  is below,  its  bottom  (the  skull)  is  above.  When  it  is said  that  manifold  glory  has  been  placed  into  it, the  senses  verily  are  manifold  glory,  and  he  therefore means  the  senses.  When  he  says  that  the seven  i?/shis  sit  on  its  lip,  the  ^/shis  are  verily  the (active)  senses,  and  he  means  the  senses.  And when  he  says  that  the  tongue  as  the  eighth  communicates with  Brahman,  it  is  because  the  tongue, as  the  eighth,  does  communicate  with  Brahman.
 
 4.  These  two  (the  two  ears)  are  the  /tlfshis  Gau-
-tama and  Bharadv^a ; the  right  Gautama,  the  left BharadvAfa.  These  two  (the  eyes)  are  the  i?/shis VBvdmitra  and  G^amadagni ; the  right  Vi^vAmitra, the  left  Gamadagni.  These  two  (the  nostrils)  are the  i?fshis  Vasish/^a  and  Ka^yapa ; the  right  Vasish/^a,  the  left  Kajyapa.  The  tongue  is  Atri,  for with  the  tongue  food  is  eaten,  and  Atri  is  meant  for Atti,  eating.  He  who  knows  this,  becomes  an  eater of  everything,  and  everything  becomes  his  food.
+tama and  Bharadv^a ; the  right  Gautama,  the  left
+BharadvAfa.  These  two  (the  eyes)  are  the  i?/shis
+VBvdmitra  and  G^amadagni ; the  right  Vi^vAmitra, the  left  Gamadagni.  These  two  (the  nostrils)  are the  i?fshis  Vasish/^a  and  Ka^yapa ; the  right  Vasish/^a,  the  left  Kajyapa.  The  tongue  is  Atri,  for with  the  tongue  food  is  eaten,  and  Atri  is  meant  for
+Atti,  eating.  He  who  knows  this,  becomes  an  eater of  everything,  and  everything  becomes  his  food.
 
 * Cf.  Atharva-veda-saz»h.  X,  8,  9.
 
@@ -3673,7 +3875,8 @@ BJWHADARAiVYAKA-UPANISHAD.
 
 like  cochineal,  like  the  flame  of  .fire,  th#  white lotus,  like  sudden  lightning.  He  who  knows  this, his  glory  is  like  unto  sudden  lightning.
 
-Next  follows  the  teaching  (of  Brahman)  by  No, nO^!  for  there  is  nothing  else  higher  than  this  (if one  says) : ‘It  is  not  so.'  Then  comes  the  name ‘the  True  of  the  True,'  the  senses  being  the  True, and  he  (the  Brahman)  the  True  of  them.
+Next  follows  the  teaching  (of  Brahman)  by  No, nO^!  for  there  is  nothing  else  higher  than  this  (if one  says) : ‘It  is  not  so.'  Then  comes  the  name
+‘the  True  of  the  True,'  the  senses  being  the  True, and  he  (the  Brahman)  the  True  of  them.
 
 Fourth  BRAiiMAiVA^.
 
@@ -3702,10 +3905,12 @@ II  adhyAya,  4 brAhmajva,  5.  109
 ‘like  the  life  of  rich people  "v^iit  be  thy  life.  But  there  is  no  hope  of immortality  by  wealth.’  <
 
 3.  And  Maifreyl  said:  ‘What  should  I do  with
-that  by  which  I do  not  become  immortal  ? What  my Lord  knoweth  (of  immortality),  tell  that  to  me\’
+that  by  which  I do  not  become  immortal  ? What  my
+Lord  knoweth  (of  immortality),  tell  that  to  me\’
 
 4.  Y^wavalkya  replied : ‘ Thou  who  art  truly  dear
-to  me,  thou  speakest  dear  words®.  Come,  sit  down, I will  explain  it  to  thee,  and  mark  well  what  I say.’
+to  me,  thou  speakest  dear  words®.  Come,  sit  down,
+I will  explain  it  to  thee,  and  mark  well  what  I say.’
 
 5.  And  he  said  : ‘Verily,  a husband  is  not  dear,  that
 you  may  love  the  husband ; but  that  you  may  love the  Self,  therefore  a husband  is  dear.
@@ -3740,7 +3945,11 @@ IIO  BmiADARAiVYAKA-VPANISHAD.
 ‘ Verily,  the  Self  is  to  be  seen,  to  be  heard,  to be  perceived,  to  be  marked,  O Maitreyl ! When we  see,  hear,  perceive,  and  know  the  Self^  then all  this  is  known.
 
 6.  ‘ Whosoever  looks  for  the  Brahman-class  else-
-w’here  than  in  the  Self,  was®  abandoned  by  the Brahman-class.  Whosoever  looks  for  the  Kshatraclass  elsewhere  than  in  the  Self,  was  abandoned  by the  Kshatra-class.  Whosoever  looks  for  the  worlds elsewhere  than  in  the  Self,  was  abandoned  by  the worlds.  Wliosoever  looks  for  the  Devas  elsewhere than  in  the  Self,  was  abandoned  by  the  Devas  ^ Whosoever  looks  for  creatures  elsewhere  than  in  the Self,  was  abandoned  by  the  creatures.  Whosoever looks  for  anything  elsewhere  than  in  the  Self,  was abandoned  by  everything.  This  Brahman-class,  this Kshatra-class,  these  worlds,  these  Devas®,  these® creatures,  this  everything,  all  is  that  Self.
+w’here  than  in  the  Self,  was®  abandoned  by  the
+Brahman-class.  Whosoever  looks  for  the  Kshatraclass  elsewhere  than  in  the  Self,  was  abandoned  by the  Kshatra-class.  Whosoever  looks  for  the  worlds elsewhere  than  in  the  Self,  was  abandoned  by  the worlds.  Wliosoever  looks  for  the  Devas  elsewhere than  in  the  Self,  was  abandoned  by  the  Devas  ^
+Whosoever  looks  for  creatures  elsewhere  than  in  the
+Self,  was  abandoned  by  the  creatures.  Whosoever looks  for  anything  elsewhere  than  in  the  Self,  was abandoned  by  everything.  This  Brahman-class,  this
+Kshatra-class,  these  worlds,  these  Devas®,  these® creatures,  this  everything,  all  is  that  Self.
 
 7.  ‘ Now  as'^  the  sounds  of  a drum,  when  beaten.
 
@@ -3769,7 +3978,9 @@ blown,  cannot  be  seized  externally  (by  themselves), but  the  sound  is  s
 cannot  be  seized  externally  (by  themselves),  but  the sound  is  seized,  when  the  lute  is  seized  or  the player  of  the  lute;
 
 10.  ‘As  clouds  of  smoke  proceed  by  themselves
-out  of  a lighted  fire  kindled  with  damp  fuel,  thus, verily,  O Maitreyi,  has  been  breathed  forth  from this  great  Being  what  we  have  as  7??g-veda,  Ya^rveda,  SAma-veda,  AtharvAngirasas,  ItihAsa  (legends), PurAwa  (cosmogonies),  VidyA  (knowledge),  the  Upanishads,  Ylokas  (verses),  SAtras  (prose  rules),  AnuvyAkhyAnas  (glosses),  VyAkhyAnas  (commentaries)  ^ From  him  alone  all  these  were  breathed  forth.
+out  of  a lighted  fire  kindled  with  damp  fuel,  thus, verily,  O Maitreyi,  has  been  breathed  forth  from this  great  Being  what  we  have  as  7??g-veda,  Ya^rveda,  SAma-veda,  AtharvAngirasas,  ItihAsa  (legends),
+PurAwa  (cosmogonies),  VidyA  (knowledge),  the  Upanishads,  Ylokas  (verses),  SAtras  (prose  rules),  AnuvyAkhyAnas  (glosses),  VyAkhyAnas  (commentaries)  ^
+From  him  alone  all  these  were  breathed  forth.
 
 11.  ‘As  all  waters  find  their  centre  in  the  sea,
 all  touches  in  the  skin,  all  tastes  in  the  tongue,  all smells  in  the  nose,  all  colours  in  the  eye,  all  sounds in  the  ear,  all  percepts  in  the  mind,  all  knowledge  in the  heart,  all  actions  in  the  hands,  all  movements  in the  feet,  and  all  the  Vedas  in  speech, —
@@ -3786,7 +3997,8 @@ II2
 
 B/imADARAiVYAKA-UPANISHAD.
 
-out  again,  but  wherever  we  taste  (the  water)  it  is salt, — thus  verily,  O Maitreyl,  does  this  great  Being, endless,  unlimited,  consisting  of  nothing  but  knowledge^, rise  from  out  these  elements,  and  vanish  again in  them.  When  he  has  departed,  there  is  no  more knowledge  (name),  I say,  O Maitreyl.’  Thus  spoke YA^wavalkya.
+out  again,  but  wherever  we  taste  (the  water)  it  is salt, — thus  verily,  O Maitreyl,  does  this  great  Being, endless,  unlimited,  consisting  of  nothing  but  knowledge^, rise  from  out  these  elements,  and  vanish  again in  them.  When  he  has  departed,  there  is  no  more knowledge  (name),  I say,  O Maitreyl.’  Thus  spoke
+YA^wavalkya.
 
 13.  Then  Maitreyt  said;  ‘Here  thou  hast  be-
 wildered me.  Sir,  when  thou  sayest  that  having departed,  there  is  no  more  knowl^ge®.’
@@ -3817,15 +4029,19 @@ w Salute,  B.  » Hear,  B.
 
 II  ADHYAyA,  5 BRAHMAiVA,  2.  II^
 
-How,  O beloved,  should  he  know  (himself),  the Knower^?’
+How,  O beloved,  should  he  know  (himself),  the
+Knower^?’
 
 Fifth  BrAhmaiva®.
 
 1.  This  earth  is  the  honey  (madhu,  the  effect)  of
-all  beings,  and  all  beings  are  the  honey  (madhu,  the effect)  of  this  earth.  Likewise  this  bright,  immortal person  in  this  earth,  and  that  bright  immortal  person incorporated  in  the  body  (both  are  madhu).  He indeed  is  the  same  as  that  Self,  that  Immortal,  that Brahman,  that  All.
+all  beings,  and  all  beings  are  the  honey  (madhu,  the effect)  of  this  earth.  Likewise  this  bright,  immortal person  in  this  earth,  and  that  bright  immortal  person incorporated  in  the  body  (both  are  madhu).  He indeed  is  the  same  as  that  Self,  that  Immortal,  that
+Brahman,  that  All.
 
 2.  This  water  is  the  honey  of  all  beings,  and  all
-beings  are  the  honey  of  this  water.  Likewise  this bright,  immortal  person  in  this  water,  and  that bright,  immortal  person,  existing  as  seed  in  the  body (both  are  madhu).  He  indeed  is  the  same  as  that Self,  that  Immortal,  that  Brahman,  that  All.
+beings  are  the  honey  of  this  water.  Likewise  this bright,  immortal  person  in  this  water,  and  that bright,  immortal  person,  existing  as  seed  in  the  body
+(both  are  madhu).  He  indeed  is  the  same  as  that
+Self,  that  Immortal,  that  Brahman,  that  All.
 
 ’ Instead  of  the  last  line,  B.  adds  (IV,  5,  15) : ‘ That  Self  is  to be  described  by  No,  no ! He  is  incomprehensible,  for  he  cannot be  comprehended ; he  is  imperishable,  for  he  cannot  perish ; he  is unattached,  for  he  does  not  attach  himself ; unfettered,  he  does not  sutler,  he  does  not  fail.  How,  O beloved,  should  he  know  the Knower?  Thus,  O Maitreyi,  thou  hast  been  instructed.  Thus far  goes  immortality.'  Having  said  so,  Yajj^mavalkya  went  away (into  the  forest).  15.  See  also  -OSnd.  Up.  VII,  24,  i.
 
@@ -3844,7 +4060,9 @@ beings  are  the  honey  of  this  fire.  Likewise  this bright,  immortal  pers
 beings  are  the  honey  of  this  air.  Likewise  this bright,  immortal  person  in  this  air,  and  that  bright, immortal  person  existing  as  breath  in  the  body  (both are  madhu).  He  indeed  is  the  same  as  that  Self, that  Immortal,  that  Brahman,  that  All.
 
 5.  This  sun  is  the  honey  of  all  beings,  and  all
-beings  are  the  honey  of  this  sun.  Likewise  this bright,  immortal  person  in  this  sun,  and  that  bright, immortal  person  existing  as  the  eye  in  the  body (both  are  madhu).  He  indeed  is  the  same  as  that Self,  that  Immortal,  that  Brahman,  that  All.
+beings  are  the  honey  of  this  sun.  Likewise  this bright,  immortal  person  in  this  sun,  and  that  bright, immortal  person  existing  as  the  eye  in  the  body
+(both  are  madhu).  He  indeed  is  the  same  as  that
+Self,  that  Immortal,  that  Brahman,  that  All.
 
 6.  This  space  {d\sz.h,  the  quarters)  is  the  honey  of
 all  beings,  and  all  beings  are  the  honey  of  this space.  Likewise  this  bright,  immortal  person  in  this space,  and  that  bright,  immortal  person  existing  as the  ear  in  the  body  (both  are  madhu).  He  indeed is  the  same  as  that  Self,  that  Immortal,  that  Brahman, that  All.
@@ -3864,9 +4082,13 @@ that  bright,  immortal  person  existing  as  light  in  the body  (both  are  
 beings  are  the  honey  of  this  thunder.  Likewise  this bright,  immortal  person  in  this  thunder,  and  that bright,  immortal  person  existing  as  sound  and  voice in  the  body  (both  are  madhu).  He  indeed  is  the same  as  that  Self,  that  Immortal,  that  Brahman, that  All.
 
 10.  This  ether  is  the  honey  of  all  beings,  and  all
-beings  are  the  honey  of  this  ether.  Likewise  this bright,  immortal  person  in  this  ether,  and  that  bright, immortal  person  existing  as  heart-ether  in  the  body (both  are  madhu).  He  indeed  is  the  same  as  that Self,  that  Immortal,  that  Brahman,  that  All.
+beings  are  the  honey  of  this  ether.  Likewise  this bright,  immortal  person  in  this  ether,  and  that  bright, immortal  person  existing  as  heart-ether  in  the  body
+(both  are  madhu).  He  indeed  is  the  same  as  that
+Self,  that  Immortal,  that  Brahman,  that  All.
 
-1 1.  This  law  (dharma^)  is  the  honey  of  all  beings, and  all  beings  are  the  honey  of  this  law.  Likewise this  bright,  jmmortal  person  in  this  law,  and  that bright,  immortal  person  existing  as  law  in  the  body (both  are  madhu).  He  indeed  is  the  same  as  that Self,  that  Immortal,  that  Brahman,  that  All.
+1 1.  This  law  (dharma^)  is  the  honey  of  all  beings, and  all  beings  are  the  honey  of  this  law.  Likewise this  bright,  jmmortal  person  in  this  law,  and  that bright,  immortal  person  existing  as  law  in  the  body
+(both  are  madhu).  He  indeed  is  the  same  as  that
+Self,  that  Immortal,  that  Brahman,  that  All.
 
 12.  This  true®  (satyam)  is  the  honey  of  all  beings,
 and  all  beings  are  the  honey  of  this  true.  Likewise this  bright,  immortal  person  in  what  is  true,  and  that bright,  immortal  person  existing  as  the  true  in  the body  (both  are  madhu).  He  indeed  is  the  same  as that  Self,  that  Immortal,  that  Brahman,  that  All.
@@ -3885,10 +4107,13 @@ BJ?7IIADARAiVYAKA-UPANISHAD.
 
 Il6
 
-this  bright,  immortal  person  in  mankind,  and  that bright,  immortal  person  existing  as  man  in  the  body (both  are  madhu).  He  indeed  is  the  same  as  that Self,  that  Immortal,  that  Brahman,  that  All.
+this  bright,  immortal  person  in  mankind,  and  that bright,  immortal  person  existing  as  man  in  the  body
+(both  are  madhu).  He  indeed  is  the  same  as  that
+Self,  that  Immortal,  that  Brahman,  that  All.
 
 14.  This  Self  is  the  honey  of  all  beings,  and  all
-beings  are  the  honey  of  this  Self.  Likewise  this bright,  immortal  person  in  this  Self,  and  that  bright, immortal  person,  the  Self  (both  are  madhu).  He indeed  is  the  same  as  that  Self,  that  Immortal,  that Brahman,  that  All.
+beings  are  the  honey  of  this  Self.  Likewise  this bright,  immortal  person  in  this  Self,  and  that  bright, immortal  person,  the  Self  (both  are  madhu).  He indeed  is  the  same  as  that  Self,  that  Immortal,  that
+Brahman,  that  All.
 
 15.  And  verily  this  Self  is  the  lord  of  all  beings,
 the  king  of  all  beings.  And  as  all  spokes  are  contained in  the  axle  and  in  the  felly  of  a wheel,  all beings,  and  all  those  seifs  (of  the  earth,  water,  &c.) are  contained  in  that  Self.
@@ -3896,12 +4121,14 @@ the  king  of  all  beings.  And  as  all  spokes  are  contained in  the  axle 
 16.  Verily  Dadhya-^  Atharvawa  proclaimed  this
 honey  (the  madhu-vidyA)  to  the  two  A.yvins,  and  a /?fshi,  seeing  this,  said  (Rv.  1, 116, 12) :
 
-‘ O ye  two  heroes  (Ajvins),  I make  manifest  that fearful  deed  of  yours  (which  you  performed)  for  the sake  of  gain’,  like  as  thunder^  makes  manifest  the rain.  The  honey  (madhu-vidya)  which  Dadhya/^r Atharvawa  proclaimed  to  you  through  the  head  of a horse,’  ...
+‘ O ye  two  heroes  (Ajvins),  I make  manifest  that fearful  deed  of  yours  (which  you  performed)  for  the sake  of  gain’,  like  as  thunder^  makes  manifest  the rain.  The  honey  (madhu-vidya)  which  Dadhya/^r
+Atharvawa  proclaimed  to  you  through  the  head  of a horse,’  ...
 
 17.  Verily  Dadhya/C’  Atharva«a^  proclaimed  this
 honey  to  the  two  Alvins,  and  a JRzshi,  seeing  this, said  (Rv.  1, 1 17,  22);
 
-‘ O Alvins,  you  fixed  a horse’s  head  on  Atharva«a Dadhya/^,  and  he,  wishing  to  be  true  (to  his  promise).
+‘ O Alvins,  you  fixed  a horse’s  head  on  Atharva«a
+Dadhya/^,  and  he,  wishing  to  be  true  (to  his  promise).
 
 ’ The  translation  here  follows  the  commentary.
 
@@ -3922,9 +4149,11 @@ honey  to  the  two  Alvins,  and  a i!^/shi,  seeing  this, said :
 19.  Verily  Dadhya/(’  Atharva/^a  proclaimed  this
 honey  to  the  two  Alvins,  and  a j^^shi,  seeing  this, said  (Rv.  VI,  47, 18) :
 
-‘ He  (the  Lord)  became  like  unto  every  form^,  and this  is  meant  to  reveal  the  (true)  form  of  him  (the Atman).  Indra  (the  Lord)  appears  multiform  through the  MAyds  (appearances),  for  his  horses  (senses)  are yoked,  hundreds  and  ten.’
+‘ He  (the  Lord)  became  like  unto  every  form^,  and this  is  meant  to  reveal  the  (true)  form  of  him  (the
+Atman).  Indra  (the  Lord)  appears  multiform  through the  MAyds  (appearances),  for  his  horses  (senses)  are yoked,  hundreds  and  ten.’
 
-This  (Atman)  is  the  horses,  this  (Atman)  is  the ten,  and  the  thousands,  many  and  endless.  This  is the  Brahman,  without  cause  and  without  effect,  without anything  inside  or  outside  ; this  Self  is  Brahman, omnipresent  and  omniscient.  This  is  the  teaching (of  the  Upanishads),
+This  (Atman)  is  the  horses,  this  (Atman)  is  the ten,  and  the  thousands,  many  and  endless.  This  is the  Brahman,  without  cause  and  without  effect,  without anything  inside  or  outside  ; this  Self  is  Brahman, omnipresent  and  omniscient.  This  is  the  teaching
+(of  the  Upanishads),
 
 * Sankara  explains  Tvash/r/as  the  sun,  and  the  sun  as  the  head
 of  the  sacrifice  which,  having  been  cut  off,  was  to  be  replaced  by the  pravargya  rite.  The  knowledge  of  this  rite  forms  the  honey of  Tvash/r/.  The  other  honey  which  is  to  be  kept  secret  is  the knowledge  of  the  Self,  as  taught  before  in  the  Madhu-brahma«a.
@@ -4097,7 +4326,8 @@ First  BrAiimaiva^
 Adoration  to  the  Highest  Self  (Paramdtman) !
 
 1.  6'anaka  Vaideha  (the  king  of  the  Videhas)  sacri-
-ficed with  a sacrifice  at  which  many  presents  were offered  to  the  priests  of(the  A^vamedha).  BrAhma«as of  the  Kurus  and  the  PAw^alas  had  come  thither, and  franaka  Vaideha  wished  to  know,  which  of  those Brdhmawas  was  the  best  read.  So  he  enclosed  a thousand  cows,  and  ten  pddas  (of  gold)  ^ were  fastened to  each  pair  of  horns.
+ficed with  a sacrifice  at  which  many  presents  were offered  to  the  priests  of(the  A^vamedha).  BrAhma«as of  the  Kurus  and  the  PAw^alas  had  come  thither, and  franaka  Vaideha  wished  to  know,  which  of  those
+Brdhmawas  was  the  best  read.  So  he  enclosed  a thousand  cows,  and  ten  pddas  (of  gold)  ^ were  fastened to  each  pair  of  horns.
 
 2.  And  6^anaka  spoke  to  them  : ‘Ye  venerable
 Brahmawas,  he  who  among  you  is  the  wisest,  let him  drive  away  these  cows.’
@@ -4108,7 +4338,8 @@ He  replied:  ‘O  glory  of  the  SamanV^i’^d  drove them  away.
 
 The  Brahma?/as  became  angry  and  said  : ‘ How could  he  call  himself  the  wisest  among  us  ?’
 
-Now  there  was  A^vala,  the  Woiri  priest  of  6^anaka Vaideha.  He  asked  him:  ‘Are  you  indeed  the
+Now  there  was  A^vala,  the  Woiri  priest  of  6^anaka
+Vaideha.  He  asked  him:  ‘Are  you  indeed  the
 
 * Mddhyandina  text,  p.  1067.
 
@@ -4127,7 +4358,9 @@ Then  Ajvala,  the  Yiotri  priest,  undertook  to question  him.
 3.  ‘ YA/’wavalkya,’  he  said,  ‘ everything  here  (con-
 nected with  the  sacrifice)  is  reached  by  death,  everything  is  overcome  by  death.  By  what  means  then is  the  sacrificer  freed  beyond  the  reach  of  death  ?’
 
-Y^l^wavalkya  said ; ‘ By  the  Wotri  priest,  who  is Agni  (fire),  who  is  speech.  For  speech  is  the  Yiotri of  the  sacrifice  (or  the  sacrificer),  and  speech  is Agni,  and  he  is  the  Hotri.  This  constitutes  freedom, and  perfect  freedom  (from  death).’
+Y^l^wavalkya  said ; ‘ By  the  Wotri  priest,  who  is
+Agni  (fire),  who  is  speech.  For  speech  is  the  Yiotri of  the  sacrifice  (or  the  sacrificer),  and  speech  is
+Agni,  and  he  is  the  Hotri.  This  constitutes  freedom, and  perfect  freedom  (from  death).’
 
 4.  ‘ Y^^wavalkya,’  he  said,  ‘everything  here  is
 reached  by  day  and  night,  everything  is  overcome  by day  and  night.  By  what  means  then  is  the  sacrificer freed  beyond  the  reach  of  day  and  night  ?’
@@ -4195,7 +4428,8 @@ does  the  Brahman  priest  on  the  right  protect  to-day this  sacrifice  ? �
 
 ‘And  which  is  it?’
 
-‘ The  mind  alone ; for  the  mind  is  endless,  and  the Vi^vedevas  are  endless,  and  he  thereby  gains  the endless  world.’
+‘ The  mind  alone ; for  the  mind  is  endless,  and  the
+Vi^vedevas  are  endless,  and  he  thereby  gains  the endless  world.’
 
 10.  ‘ Ydfwavalkya,’  he  said,  ‘how  many  Stotriya
 hymns  will  the  Udgdt/'/  priest  employ  to-day  at  this sacrifice  ? ’
@@ -4206,7 +4440,8 @@ hymns  will  the  Udgdt/'/  priest  employ  to-day  at  this sacrifice  ? ’
 
 ‘ Those  which  are  called  PuronuvAkyA,  Ya^yA,  and, thirdly,  Yasyd.’
 
-‘ And  what  arc  these  with  regard  to  the  body (adhydtmam)  ?’
+‘ And  what  arc  these  with  regard  to  the  body
+(adhydtmam)  ?’
 
 ‘ The  Puronuvdkya  is  Prdwa  (up-breathing),  the
 Ykgy^  the  Apdna  (down-breathing),  the  iSasyd  the
@@ -4233,7 +4468,8 @@ valkya,’  he  said,  ‘how  many  Grahas  are  there,  and how  many  Atigrah
 
 ‘ Eight  Grahas,’  he  replied,  ‘ and  eight  Atigrahas.’
 
-‘And  what  are  these  eight  Grahas  and  eight Atigrahas  ? ’
+‘And  what  are  these  eight  Grahas  and  eight
+Atigrahas  ? ’
 
 2.  ‘ PrA«a  (breath)  is  one  Graha,  and  that  is  seized
 by  ApAna  (down-breathing)  as  die  AtigrAlia  *,  for  one smells  with  the  ApAna.’
@@ -4308,7 +4544,8 @@ Ill  ADHyAYA,  3 BRAHMAiVA,  2.
 blood  and  the  seed  are  deposited  in  the  water,  where is  then  that  person  ?’
 
 Y^wavalkya  said:  ‘Take  my  hand,  my  friend.
-We  two  alone  shall  know  of  this ; let  this  question 'k)f  ours  not  be  (discussed)  in  public.’  Then  these two  went  out  and  argued,  and  what  they  said  was karman  (work),  what  they  praised  was  karman*, viz.  that  a man  becomes  good  by  good  work,  and bad  by  bad  work.  After  that  (JAratkArava  ArtabhAga  held  his  peace.
+We  two  alone  shall  know  of  this ; let  this  question
+'k)f  ours  not  be  (discussed)  in  public.’  Then  these two  went  out  and  argued,  and  what  they  said  was karman  (work),  what  they  praised  was  karman*, viz.  that  a man  becomes  good  by  good  work,  and bad  by  bad  work.  After  that  (JAratkArava  ArtabhAga  held  his  peace.
 
 Third  BrAhmaya^
 
@@ -4370,7 +4607,8 @@ Yd^^avalkya  replied:  ‘This,  thy  Self,  who  is within  all’
 
 ‘Which  Self,  O Yd^#avalkya,  is  within  all  ?’
 
-YA^«avalkya  replied : ‘ Thou  couldst  not  see  the (true)  seer  of  sight,  thou  couldst  not  hear  the  (true) hearer  of  hearing,  nor  perceive  the  perceiver  of  perception, nor  know  the  knower  of  knowledge.  This is  thy  Self,  who  is  within  all.  Everything  also  is  of^ evil’  After  that  Ushasta  KAkrAyana  held  his  peace.
+YA^«avalkya  replied : ‘ Thou  couldst  not  see  the
+(true)  seer  of  sight,  thou  couldst  not  hear  the  (true) hearer  of  hearing,  nor  perceive  the  perceiver  of  perception, nor  know  the  knower  of  knowledge.  This is  thy  Self,  who  is  within  all.  Everything  also  is  of^ evil’  After  that  Ushasta  KAkrAyana  held  his  peace.
 
 Fifth  BrAhmajvaI
 
@@ -4391,7 +4629,9 @@ YA^wavalkya  replied : ‘ He  who  overcomes  hunger ,and  thirst,  sorrow,  pa
 
 1 30  bh/hadAranyaka-upanishad.
 
-wish  to  stand  by  real  strength  ^ ; after  he  has  done with  that  strength  and  learning,  he  becomes  a Muni (a  Yogin) ; and  after  he  has  done  with  what  is  not the  knowledge  of  a Muni,  and  with  what  is  the knowledge  of  a Muni,  he  is  a Brfihma«a.  By  whatever means  he  has  become  a BrAhma«a,  he  is  such indeed*.  Everything  else  is  of  evil,’  After  that Kahola  Kaushitakeya  held  his  peace.
+wish  to  stand  by  real  strength  ^ ; after  he  has  done with  that  strength  and  learning,  he  becomes  a Muni
+(a  Yogin) ; and  after  he  has  done  with  what  is  not the  knowledge  of  a Muni,  and  with  what  is  the knowledge  of  a Muni,  he  is  a Brfihma«a.  By  whatever means  he  has  become  a BrAhma«a,  he  is  such indeed*.  Everything  else  is  of  evil,’  After  that
+Kahola  Kaushitakeya  held  his  peace.
 
 Sixth  BrAiimaiva®.
 
@@ -4410,7 +4650,8 @@ I.  Then  G&rgi  VA^aknavi  asked.  ‘ Y^»avalkya,’ she  said,  ‘everythin
 ^ Knowledge  of  the  Self,  which  enables  us  to  dispense  with  all other  knowledge,
 
 * Mr.  Gough  proposes  as  an  alternative  rendering:  ‘Let  a
-Br&hma«a  renounce  learning  and  become  as  a child;  and  after renouncing  learning  and  a childlike  mind,  let  him  become  a quietist;  and  when  he  has  made  an  end  of  quietism  and  nonquietism, he  shall  become  a Brdhmawa,  a Brahmawa  indeed/ Deussen  takes  a similar  view,  but  I doubt  whether  ‘the  knowledge of  babes'  is  not  a Christian  rather  than  an  Indian  idea,  in  spite  of ♦yahkara’s  remarks  on  Ved.  Sfltra,  III,  4,  50,  which  are  strangely  at variance  with  his  commentary  here.  Possibly  the  text  may  be  corrupt, for  tish/Aaset  too  is  a very  peculiar  form.  We  might  conjecture balyena,  as  we  have  abalyam,  in  IV,  4,  i.  In  Kaush.  Up.  Ill,  3, SbSlyam  stands  for  Sbalyam,  possibly  for  ^b^lyam.  The  construction of  kena  syad  yena  sySt  tenedma  eva,  however,  is  well  known.
+Br&hma«a  renounce  learning  and  become  as  a child;  and  after renouncing  learning  and  a childlike  mind,  let  him  become  a quietist;  and  when  he  has  made  an  end  of  quietism  and  nonquietism, he  shall  become  a Brdhmawa,  a Brahmawa  indeed/
+Deussen  takes  a similar  view,  but  I doubt  whether  ‘the  knowledge of  babes'  is  not  a Christian  rather  than  an  Indian  idea,  in  spite  of ♦yahkara’s  remarks  on  Ved.  Sfltra,  III,  4,  50,  which  are  strangely  at variance  with  his  commentary  here.  Possibly  the  text  may  be  corrupt, for  tish/Aaset  too  is  a very  peculiar  form.  We  might  conjecture balyena,  as  we  have  abalyam,  in  IV,  4,  i.  In  Kaush.  Up.  Ill,  3, SbSlyam  stands  for  Sbalyam,  possibly  for  ^b^lyam.  The  construction of  kena  syad  yena  sySt  tenedma  eva,  however,  is  well  known.
 
 ® Mddhyandina  text,  p.  1072.
 
@@ -4428,7 +4669,8 @@ m adhvAya,  6 brAhmajva,  i.  131
 
 ‘ In  the  worlds  of  the  Nakshatras  (stars),  O GArgl,’ he  replied.
 
-‘ In  what  then  are  the  worlds  of  the  Nakshatras (stars)  woven,  like  warp  and  woof?’
+‘ In  what  then  are  the  worlds  of  the  Nakshatras
+(stars)  woven,  like  warp  and  woof?’
 
 ‘ In  the  worlds  of  the  Devas  (gods),  O Gargi,’  he replied.
 
@@ -4458,8 +4700,13 @@ BlJ/IIADARAJVyAKA-UPANISHAD.
 
 Seventh  BrAhmana^
 
-I.  Then  Udddlaka  Arum^  asked.  ‘ YA^»avalkya/ he  said,  ‘ we  dwelt  among  the  Madras  in  the  houses of  Pata»/^ala  Kdpya,  studying  the  sacrifice.  His wife  was  possessed  of  a Gandharva,  and  we  asked him:  “Who  art  thou?”  He  answered:  “I  am Kabandha  Atharvawa.”  And  he  said  to  Pata«-^ala KApya  and  to  (us)  students ; “Dost  thou  know,  KApya, that  thread  by  which  this  world  and  the  other  world, and  all  beings  are  strung  together?”  And  Pata«/^ala KApya  replied  : “ I do  not  know  it,  Sir.”  He  said again  to  Pataw/l’ala  KApya  and  to  (us)  students;
-“ Dost  thou  know,  KApya,  that  puller  (ruler)  within (antaryAmin),  who  within  pulls  (rules)  this  world  and the  other  world  and  all  beings  ? ” And  Pataw^ala KApya  replied : “ I do  not  know  it.  Sir.”  He  said again  to  Pataw/fala  KApya  and  to  (us)  students :
+I.  Then  Udddlaka  Arum^  asked.  ‘ YA^»avalkya/ he  said,  ‘ we  dwelt  among  the  Madras  in  the  houses of  Pata»/^ala  Kdpya,  studying  the  sacrifice.  His wife  was  possessed  of  a Gandharva,  and  we  asked him:  “Who  art  thou?”  He  answered:  “I  am
+Kabandha  Atharvawa.”  And  he  said  to  Pata«-^ala
+KApya  and  to  (us)  students ; “Dost  thou  know,  KApya, that  thread  by  which  this  world  and  the  other  world, and  all  beings  are  strung  together?”  And  Pata«/^ala
+KApya  replied  : “ I do  not  know  it,  Sir.”  He  said again  to  Pataw/l’ala  KApya  and  to  (us)  students;
+“ Dost  thou  know,  KApya,  that  puller  (ruler)  within
+(antaryAmin),  who  within  pulls  (rules)  this  world  and the  other  world  and  all  beings  ? ” And  Pataw^ala
+KApya  replied : “ I do  not  know  it.  Sir.”  He  said again  to  Pataw/fala  KApya  and  to  (us)  students :
 “ He,  O KApya,  who  knows  that  thread  and  him  who pulls  (it)  within,  he  knows  Brahman,  he  knows  the worlds,  he  knows  the  Dcvas,  he  knows  the  Vedas, he  knows  the  Bhfitas  (creatures),  he  knows  the  Self, he  knows  everything.”  Thus  did  he  (the  Gandharva) say  to  them,  and  I know  it.  If  thou,  O YA^wavalkya, without  knowing  that  string  and  the  p^ler  within, drivest  away  those  Brahma-cows  (the  cows  offered as  a prize  to  him  who  best  knows  Brahman),  thy head  will  fall  off.’
 
 Y^wavalkya  said : ‘ O Gautama,  I believe  I know that  thread  and  the  puller  within.’
@@ -4486,7 +4733,8 @@ and  within  the  earth  whom  the  earth  does  not know,  whose  body  the  ea
 water,  whom  the  water  does  not  know,  whose  body the  water  is,  and  who  pulls  (rules)  the  water  within, he  is  thy  Self,  the  puller  (ruler)  within,  the  immortal.’
 
 5.  ‘ He  who  dwells  in  the  fire,  and  within  the  fire,
-whom  the  fire  does  not  know,  whose  body  the  fire is,  and  who  pulls  (rules)  the  fire  within,  he  is  thy Self,  the  puller  (ruler)  within,  the  immortal.’
+whom  the  fire  does  not  know,  whose  body  the  fire is,  and  who  pulls  (rules)  the  fire  within,  he  is  thy
+Self,  the  puller  (ruler)  within,  the  immortal.’
 
 6.  ‘He  who  dwells  in  the  sky,  and  within  the
 sky,  whom  the  sky  does  not  know,  whose  body  the sky  is,  and  who  pulls  (rules)  the  sky  within,  he  is  thy Self,  the  puller  (ruler)  within,  the  immortal.’
@@ -4517,7 +4765,8 @@ dra-tSrakam),  and  within  the  moon  and  stars,  whom the  moon  and  stars  
 within  the  ether,  whom  the  ether  does  not  know, whose  body  the  ether  is,  and  who  pulls  (rules)  the ether  within,  he  is  thy  Self,  the  puller  (ruler)  within, the  immortal.’
 
 13.  ‘He  who  dwells  in  the  darkness  (tamas),  and
-within  the  darkness,  whom  the  darkness  does  not know,  whose  body  the  darkness  is,  and  who  pulls (rules)  the  darkness  within,  he  is  thy  Self,  the  puller (ruler)  within,  the  immortal.’*
+within  the  darkness,  whom  the  darkness  does  not know,  whose  body  the  darkness  is,  and  who  pulls
+(rules)  the  darkness  within,  he  is  thy  Self,  the  puller (ruler)  within,  the  immortal.’*
 
 14.  ‘He  who  dwells  in  the  light  (te^s),  and  within
 the  light,  whom  the  light  does  not  know,  whose
@@ -4529,7 +4778,9 @@ body  the  light  is,  and  who  pulls  (rules)  the  light within,  he  is  thy
 So  far  with  respect  to  the  gods  (adhidaivatam) ; now  with  respect  to  beings  (adhibhfttam).
 
 15.  Y^wavalkya  said:  ‘He  who  dwells  in  all
-beings,  and  within  all  beings,  whom  all  beings  do not  know,  whose  body  all  beings  are,  and  who  pulls (rules)  all  beings  within,  he  is  thy  Self,  the  puller (ruler)  within,  the  immortal.’
+beings,  and  within  all  beings,  whom  all  beings  do not  know,  whose  body  all  beings  are,  and  who  pulls
+(rules)  all  beings  within,  he  is  thy  Self,  the  puller
+(ruler)  within,  the  immortal.’
 
 16.  ‘He  who  dwells  in  the  breath  (prA«a),  and
 within  the  breath,  whom  the  breath  does  not  know, whose  body  the  breath  is,  and  who  pulls  (rules)  the breath  within,  he  is  thy  Self,  the  puller  (ruler)  within, the  immortal.’
@@ -4559,7 +4810,8 @@ knowledge,  whom  knowledge  does  not  know,  whose body  knowledge  is,  and  
 23.  -He  who  dwells  in  the  seed,  and  within
 the  seed,  whom  the  seed  does  not  know,  whose body  the  seed  is,  and  who  pulls  (rules)  the  seed within,  he  is  thy  Self,  the  puller  (ruler)  within, the  immortal;  unseen,  but  seeing;  unheard,  but hearing ; unperceived,  but  perceiving ; unknown,  but knowing.  There  is  no  other  seer  but  he,  there is  no  other  hearer  but  he,  there  is  no  other  perceiver  but  he,  there  is  no  other  knower  but  he.
 This  is  thy  Self,  the  ruler  within,  the  immortal.
-Everything  else  is  of  evil.’  After  that  UddAlaka Aru«i  held  his  peace.
+Everything  else  is  of  evil.’  After  that  UddAlaka
+Aru«i  held  his  peace.
 
 Eighth  BrAhmaiva^
 
@@ -4622,12 +4874,15 @@ glts-chment  without  taste,  without  smell,  without eyes,  without  ears,  wi
 
 9.  ‘ By  the  command  of  that  Akshara  (the  im-
 perishable),. O GArgl,  sun  and  moon  stand  apart®.
-By  the  command  of  that  Akshara,  O Gdrgl, heaven  and  earth  stand  apart  By  the  command  of that  Akshara,  O G4rgl,  what  are  called  moments (nimesha),  hours  (muhOrta),  days  and  nights,  halfmonths, months,  seasons,  years,  all  stand  apart.
+By  the  command  of  that  Akshara,  O Gdrgl, heaven  and  earth  stand  apart  By  the  command  of that  Akshara,  O G4rgl,  what  are  called  moments
+(nimesha),  hours  (muhOrta),  days  and  nights,  halfmonths, months,  seasons,  years,  all  stand  apart.
 
 f By  the  command  of  that  Akshara,  O Gargi,  some rivers  flow  to  the  East  from  the  white  mountains, others  to  the  West,  or  to  any  other  quarter.  By the  command  of  that  Akshara,  O GArgi,  men  praise those  who  give,  the  gods  follow  the  sacrificer,  the fathers  the  Darvi-offering.’
 
 10.  ‘Whosoever,  O Gfirgl,  without  knowing  that
-Akshara  (the  imperishable),  offers  oblations  in  this world,  sacrifices,  and  performs  penance  for  a thousand years,  his  work  will  have  an  end.  Whosoever, O Gcirgi,  without  knowing  this  Akshara,  departs  this world,  he  is  miserable  (like  a slave)®.  But  he,  O Gdrgi,  who  departs  this  world,  knowing  this  Akshara, he  is  a Brdhma«a.’
+Akshara  (the  imperishable),  offers  oblations  in  this world,  sacrifices,  and  performs  penance  for  a thousand years,  his  work  will  have  an  end.  Whosoever,
+O Gcirgi,  without  knowing  this  Akshara,  departs  this world,  he  is  miserable  (like  a slave)®.  But  he,  O
+Gdrgi,  who  departs  this  world,  knowing  this  Akshara, he  is  a Brdhma«a.’
 
 11.  ‘That  Brahman,’  O GargJ,  ‘is  unseen,  but
 seeing ; unheard,  but  hearing ; unperceived,  but  perceiving ; unknown,  but  knowing.  There  is  nothing
@@ -4643,11 +4898,13 @@ Ill  adhyAya,  9 brAiimajva,  i.  139
 that  sees  but  it,  nothing  that  hears  but  it,  nothing that  perceives  but  it,  nothing  that  knows  but  it.  In that  Akshara  then,  O Gdrgl,  the  ether  is  woven, like  warp  and  woof.’
 
 12.  Then  said  GArgl : ‘Venerable  BrAhmans,  you
-may  consider  it  a great  thing,  if  you  get  off  by  bowing before  him.  No  one,  I believe,  will  defeat  him  in any  argument  concerning  Brahman,’  After  that VA^aknavl  held  her  peace.
+may  consider  it  a great  thing,  if  you  get  off  by  bowing before  him.  No  one,  I believe,  will  defeat  him  in any  argument  concerning  Brahman,’  After  that
+VA^aknavl  held  her  peace.
 
 Ninth  BrAhmana^.
 
-I . Then  Vidagdha  ►S'akalya  asked  him “ : ‘ How  many gods  are  there,  O YA^wavalkya  ?’  He  replied  with this  very  Nivid®:  ‘As  many  as  are  mentioned  in  the Nivid  of  the  hymn  of  praise  addressed  to  theVijvedevas,  viz.  three  and  three  hundred,  three  and three  thousand
+I . Then  Vidagdha  ►S'akalya  asked  him “ : ‘ How  many gods  are  there,  O YA^wavalkya  ?’  He  replied  with this  very  Nivid®:  ‘As  many  as  are  mentioned  in  the
+Nivid  of  the  hymn  of  praise  addressed  to  theVijvedevas,  viz.  three  and  three  hundred,  three  and three  thousand
 
 ‘ Yes,’  he  said,  and  asked  again  : ‘ How  many  gods are  there  really,  O Y^wavalkya
 
@@ -4694,13 +4951,16 @@ various  powers  of  them,  in  reality  there  are  only thirty-three  gods
 
 He  asked ; ‘ Who  are  those  thirty-three?’
 
-Ya^?2avalkya  replied : ‘The  eight  Vasus, the  eleven Rudras,  the  twelve  Adityas.  They  make  thirty-one, and  Indra  and  Praj^pati  make  the  thirty-three  “.’
+Ya^?2avalkya  replied : ‘The  eight  Vasus, the  eleven
+Rudras,  the  twelve  Adityas.  They  make  thirty-one, and  Indra  and  Praj^pati  make  the  thirty-three  “.’
 
 3.  He  asked  : ‘ Who  are  the  Vasus.’
 
 Y^fwavalkya  replied : . ‘ Agni  (fire),  Prfthivi
 
-(earth),  VAyu  (air),  Antariksha  (sky),  Aditya  (sun), Dyu  (heaven),  A'andramas  (moon),  the  Nakshatras (stars),  these  are  the  Vasus,  for  in  them  all  that dwells  (this  world)  ® rests ; and  therefore  they  are called  Vasus.’
+(earth),  VAyu  (air),  Antariksha  (sky),  Aditya  (sun),
+Dyu  (heaven),  A'andramas  (moon),  the  Nakshatras
+(stars),  these  are  the  Vasus,  for  in  them  all  that dwells  (this  world)  ® rests ; and  therefore  they  are called  Vasus.’
 
 ^ ‘ The  glories  of  these  are  three  and  thirty/  Gough,  p.  172.
 
@@ -4721,7 +4981,8 @@ When  they  depart  from  this  mortal  body,  they  make us  cry  (rodayanti), 
 5.  He  asked : ‘ Who  are  the  Adityas  ?
 YA^^avalkya  replied : ‘ The  twelve  months  of  the
 
-year,  and  they  are  Adityas,  because  they  move  along (yanti),  taking  up  everything  ^ (ddadan&A).  Because they  move  alon^f,  taking  up  everything,  therefore they  are  called  Adityas.’
+year,  and  they  are  Adityas,  because  they  move  along
+(yanti),  taking  up  everything  ^ (ddadan&A).  Because they  move  alon^f,  taking  up  everything,  therefore they  are  called  Adityas.’
 
 6.  He  asked:  ‘And  who  is  Indra,  and  who  is
 Prafdpati  ?’
@@ -4738,7 +4999,8 @@ Yd^wavalkya  replied : ‘ The  (sacrificial)  animals.’
 
 Yd^wavalkya  replied : ‘ Agni  (fire),  P^'fthivi  (earth),
 
-Vdyu  (air),  Antariksha  (sky),  Aditya  (sun),  Dyu (heaven),  they  are  the  six,  for  they  are  all®  this, the  six.’
+Vdyu  (air),  Antariksha  (sky),  Aditya  (sun),  Dyu
+(heaven),  they  are  the  six,  for  they  are  all®  this, the  six.’
 
 8.  He  asked : ‘Who  are  the  three  gods?’
 
@@ -4769,7 +5031,9 @@ like  one  only,  should  be  called  one  and  a half  (adhyardha)?’  And  th
 
 He  asked : ‘Who  is  the  one  god?’
 
-YA^wavalkya  replied:  ‘Breath  (prd«a),  and  he  is Brahman  (the  ShtrAtman),  and  they  call  him  That (tyad).’
+YA^wavalkya  replied:  ‘Breath  (prd«a),  and  he  is
+Brahman  (the  ShtrAtman),  and  they  call  him  That
+(tyad).’
 
 10.  .Sakalya  said’:  ‘Whosoever  knows  that  person
 (or  god)  whose  dwelling  (body)  is  the  earth,  whose sight  (world)  is  fire^,  whose  mind  is  light, — the  prin-
@@ -4784,15 +5048,18 @@ Ill  adhyAya,  9 brAhmawa,  i 3.
 
 143
 
-ciple  of  every  (living)  self,  he  indeed  is  a teacher, O Y^wavalkya/
+ciple  of  every  (living)  self,  he  indeed  is  a teacher,
+O Y^wavalkya/
 
 YA^wavalkya  said : ‘ I know  that  person,  the  principle of  every  self,  of  whom  thou  speakest.  This corporeal  (material,  earthy)  person,  “ he  is  he.”  But tell  me’,  ^JAkalya,  who  is  his  devatd^  (deity)
 
 ^SAkalya  replied  : ‘ The  Immortal®.’
 
-1 1.  Ydkalya  said  : ‘Whosoever  knows  that  person whose  dwelling  is  love  (a  body  capable  of  sensual love),  whose  sight  is  the  heart,  whose  mind  is  light, — the  principle  of  every  self,  he  indeed  is  a teacher, O Yd^wavalkya.’
+1 1.  Ydkalya  said  : ‘Whosoever  knows  that  person whose  dwelling  is  love  (a  body  capable  of  sensual love),  whose  sight  is  the  heart,  whose  mind  is  light, — the  principle  of  every  self,  he  indeed  is  a teacher,
+O Yd^wavalkya.’
 
-Yd^wavalkya  replied  : ‘ I know  that  person,  the principle  of  every  self,  of  whom  thou  speakest.  This love-made  (loving)  person,  “ he  is  he.”  But  tell  me, Ydkalya,  who  is  his  devatd  ?’
+Yd^wavalkya  replied  : ‘ I know  that  person,  the principle  of  every  self,  of  whom  thou  speakest.  This love-made  (loving)  person,  “ he  is  he.”  But  tell  me,
+Ydkalya,  who  is  his  devatd  ?’
 
 ►Sdkalya  replied  : ‘ The  women
 
@@ -4861,7 +5128,8 @@ iSAkalya  replied  : ‘ Pra^Apati.’
 18.  YA^wavalkya  said:  ‘6'Akalya,  did  those  BrAh-
 ma«as  (who  themselves  shrank  from  the  contest) make  thee  the  victim*?’
 
-.SAkalya  said:  ‘ YA^wavalkya,  because  thou  hast decried  the  BrAhmawas  of  the  Kuru-Pa«/C’Alas,  what  ^ Brahman  dost  thou  know?’
+.SAkalya  said:  ‘ YA^wavalkya,  because  thou  hast decried  the  BrAhmawas  of  the  Kuru-Pa«/C’Alas,  what  ^
+Brahman  dost  thou  know?’
 
 19.  YA^^avalkya  said  : ‘ I know  the  quarters  with
 their  deities  and  their  abodes.’
@@ -4957,7 +5225,10 @@ Ya^wavalkya  said  : ‘ In  the  DikshA  ^.’
 
 K^dkalya  said : ‘In  what  does  the  Dlkshd  abide?’
 
-YA^wavalkya  said:  ‘In  the  True;  and  therefore they  say  to  one  who  has  performed  the  Dlkshd, Speak  what  is  true,  for  in  the  True  indeed  the Dlksha  abides.’
+YA^wavalkya  said:  ‘In  the  True;  and  therefore
+they  say  to  one  who  has  performed  the  Dlkshd,
+Speak  what  is  true,  for  in  the  True  indeed  the
+Dlksha  abides.’
 
 6'akalya  said : ‘And  in  what  does  the  True  abide?’
 
@@ -4977,7 +5248,10 @@ L..2
 
 Yd^»avalkya  said:  ‘Agni.’
 
-■ kSakalya  said  : ‘In  what  does  that  Agni  abide/ YA^wavalkya  said : ‘In  speech/ iSilkalya  said : ‘And  in  what  does  speech  abide  V Y^wavalkya  said : ‘In  the  heart/
+■ kSakalya  said  : ‘In  what  does  that  Agni  abide/
+YA^wavalkya  said : ‘In  speech/
+iSilkalya  said : ‘And  in  what  does  speech  abide  V
+Y^wavalkya  said : ‘In  the  heart/
 
 ^iikalya  said : ‘And  in  what  does  the  heart  abide?’
 
@@ -5092,7 +5366,8 @@ FOURTH  ADHYAYA.
 First  BrAhmaiva.
 
 1.  Wheii  Ganaka  Vaideha  was  sitting  (to  give
-audience),  YA^;1avalkya  approached,  and  6^anaka Vaideha  said:  ‘ YA^»avalkya,  for  what  object  did .you  come,  wishing  for  cattle,  or  for  subtle  questions,’?’
+audience),  YA^;1avalkya  approached,  and  6^anaka
+Vaideha  said:  ‘ YA^»avalkya,  for  what  object  did .you  come,  wishing  for  cattle,  or  for  subtle  questions,’?’
 
 Yifwavalkya  replied : ‘ For  both,  Your  Majesty ;
 
@@ -5127,7 +5402,10 @@ Y^^»avalkya  said:  ‘ The  tongue  is  its  body,  ether its  place,  and  on
 
 G^anaka  Vaideha  said:  ‘ What  is  the  nature  of  that knowledge  ? ’
 
-Y^wavalkya  replied:  ‘Your  Majesty,  speech  itself (is  knowledge).  For  through  speech.  Your  Majesty, a friend  is  known  (to  be  a friend),  and  likewise  the jRtg-veda.,  Ya^ir-veda,  SAma-veda,  the  AtharvAngirasas,  the  ItihAsa  (tradition),  PurA/?a-vidyA  (knowledge of  the  past),  the  Upanishads,  5’lokas  (verses), SAtras  (rules),  AnuvyAkhyAnas  and  VyAkhyAnas (commentaries  ^ &c.);  what  is  sacrificed,  what  is poured  out,  what  is  (to  be)  eaten  and  drunk,  this world  and  the  other  world,  and  all  creatures.  By speech  alone,Your  Majesty,  Brahman  is  known, speech indeed,  O King,  is  the  Highest  Brahman.  Speech does  not  desert  him  who  worships  that  (Brahman) with  such  knowledge,  all  creatures  approach  him, and  having  become  a god,  he  goes  to  the  gods.’
+Y^wavalkya  replied:  ‘Your  Majesty,  speech  itself
+(is  knowledge).  For  through  speech.  Your  Majesty, a friend  is  known  (to  be  a friend),  and  likewise  the jRtg-veda.,  Ya^ir-veda,  SAma-veda,  the  AtharvAngirasas,  the  ItihAsa  (tradition),  PurA/?a-vidyA  (knowledge of  the  past),  the  Upanishads,  5’lokas  (verses),
+SAtras  (rules),  AnuvyAkhyAnas  and  VyAkhyAnas
+(commentaries  ^ &c.);  what  is  sacrificed,  what  is poured  out,  what  is  (to  be)  eaten  and  drunk,  this world  and  the  other  world,  and  all  creatures.  By speech  alone,Your  Majesty,  Brahman  is  known, speech indeed,  O King,  is  the  Highest  Brahman.  Speech does  not  desert  him  who  worships  that  (Brahman) with  such  knowledge,  all  creatures  approach  him, and  having  become  a god,  he  goes  to  the  gods.’
 
 Ganaka  Vaideha  said : ‘ I shall  give  you  (for this)  a thousand  cows  with  a bull  as  big  as  an  „ elephant.’
 
@@ -5159,8 +5437,10 @@ Y^wavalkya  said : ‘ Breath  is  its  body,  ether  its place,  and  one  shou
 
 G^anaka  Vaideha  said:  ‘What  is  the  nature  of  that which  is  dear  ? ’
 
-YA^wavalkya  replied:  ‘Your  Majesty,  life  itself (is  that  which  is  dear);’  because  for  the  sake  of  life.
-Your  Majesty,  a man  sacrifices  even  for  him  who  is unworthy  of  sacrifice,  he  accepts  presents  from  him who  is  not  worthy  to  bestow  presents,  nay,  he  goes to  a country,  even  when  there  is  fear  of  being  hurt for  the  sake  of  life.  Life,  O King,  is  the  Highest Brahman,  Life  does  not  desert  him  who  worships that  (Brahman)  with  such  knowledge,  all  creatures approach  him,  and  having  become  a god,  he  goes  to the  gods.’
+YA^wavalkya  replied:  ‘Your  Majesty,  life  itself
+(is  that  which  is  dear);’  because  for  the  sake  of  life.
+Your  Majesty,  a man  sacrifices  even  for  him  who  is unworthy  of  sacrifice,  he  accepts  presents  from  him who  is  not  worthy  to  bestow  presents,  nay,  he  goes to  a country,  even  when  there  is  fear  of  being  hurt for  the  sake  of  life.  Life,  O King,  is  the  Highest
+Brahman,  Life  does  not  desert  him  who  worships that  (Brahman)  with  such  knowledge,  all  creatures approach  him,  and  having  become  a god,  he  goes  to the  gods.’
 
 Ganaka  Vaideha  said:  ‘I  shall  give  you  (for  this) a thousand  cows  with  a bull  as  big  as  an  elephant’
 
@@ -5188,7 +5468,9 @@ Yd^wavalkya  said ; ‘ The  eye  is  its  body,  ether  its place,  and  one  s
 
 G^anaka  Vaideha  said;  ‘What  is  the  nature  of  that which  is  true  ? ’
 
-YA^wavalkya  replied : ‘ Your  Majesty,  sight  itself (is  that  which  is  true)  ; for  if  they  say  to  a man  who sees  with  his  eye,  “ Didst  thou  see  ?”  and  he  says,  “ I saw,”  then  it  is  true.  Sight,  O King,  is  the  Highest Brahman.  Sight  does  not  desert  him  who  worships that  (Brahman)  with  such  knowledge,  all  creatures approach  him,  and  having  become  a god,  he  goes  to the  gods.’
+YA^wavalkya  replied : ‘ Your  Majesty,  sight  itself
+(is  that  which  is  true)  ; for  if  they  say  to  a man  who sees  with  his  eye,  “ Didst  thou  see  ?”  and  he  says,  “ I saw,”  then  it  is  true.  Sight,  O King,  is  the  Highest
+Brahman.  Sight  does  not  desert  him  who  worships that  (Brahman)  with  such  knowledge,  all  creatures approach  him,  and  having  become  a god,  he  goes  to the  gods.’
 
 Ganaka  Vaideha  said;  ‘I  shall  give  you  (for  this) a thousand  cows  with  a bull  as  big  as  an  elephant.’
 
@@ -5213,7 +5495,8 @@ YA^wavalkya  said:  ‘The  ear  is  its  body,  ether  its place,  and  we  sho
 
 6^anaka  Vaideha  said ; ‘What  is  the  nature  of  that which  is. endless  ?’
 
-YA^wavalkya  replied:  ‘Your  Majesty,  space (dija/5)  itself  (is  that  which  is  endless),  and  therefore to  whatever  space  (quarter)  he  goes,  he  never  comes to  the  end  of  it.  For  space  is  endless.  Space  indeed, O King,  is  hearing  \ and  hearing  indeed,  O King,  is the  Highest  Brahman.  Hearing  does  not  desert him  who  worships  that  (Brahman)  with  such  knowledge, all  creatures  approach  him,  and  having  become a god,  he  goes  to  the  gods.’
+YA^wavalkya  replied:  ‘Your  Majesty,  space
+(dija/5)  itself  (is  that  which  is  endless),  and  therefore to  whatever  space  (quarter)  he  goes,  he  never  comes to  the  end  of  it.  For  space  is  endless.  Space  indeed, O King,  is  hearing  \ and  hearing  indeed,  O King,  is the  Highest  Brahman.  Hearing  does  not  desert him  who  worships  that  (Brahman)  with  such  knowledge, all  creatures  approach  him,  and  having  become a god,  he  goes  to  the  gods.’
 
 G^anaka  Vaideha  said:  ‘I  shall  give  you  (for  this) a thousand  cows  with  a bull  as  big  as  an  elephant’
 
@@ -5259,7 +5542,8 @@ Y^wavalkya  said : ‘ As  one  who  had  (the  benefit
 
 158  B/?/HADARAHnrAKA-UPANISHAD.
 
-pf  a good)  father,  mother,  and  teacher  might  tell,  so did  Vidagdha  •S'ikalya  tell  you  that  the  heart  is Brahman ; for  what  is  the  use  of  a person  without  a heart  ? But  did  he  tell  you  the  body  and  the  restingplace  of  that  Brahman  ? '
+pf  a good)  father,  mother,  and  teacher  might  tell,  so did  Vidagdha  •S'ikalya  tell  you  that  the  heart  is
+Brahman ; for  what  is  the  use  of  a person  without  a heart  ? But  did  he  tell  you  the  body  and  the  restingplace  of  that  Brahman  ? '
 
 (kanaka  Vaideha  said  : ‘ He  did  not  tell  me.’
 
@@ -5287,7 +5571,8 @@ IV  adhyAya,  2 brAhma^va,  3.  159
 
 finished  by  these  Upanishads^.  You  are  honourable, and  wealthy,  you  have  learnt  the  Vedas  and been  told  the  Upanishads.  Whither  then  will  you go  when  departing  hence  ? ’
 
-G^anaka  Vaideha  said:  ‘Sir,  I do  not  know  whither I shall  go/
+G^anaka  Vaideha  said:  ‘Sir,  I do  not  know  whither
+I shall  go/
 
 Yd^wavalkya  said : ‘ Then  I shall  tell  you  this, whither  you  will  go/
 
@@ -5316,7 +5601,9 @@ Hita,  a name  frequently  giVen  to  these  na^fis;  see  IV,  3,  20; iTAand. 
 
 l6o  BilJHADARAi'rYAKA-UPANISHAD.
 
-firmly  within  the  heart.  Through  these  indeed  that (Food)  flows  on  flowing,  and  he  (the  Tai^sa)  receives as  it  were  purer  food^  than  the  corporeal  Self  (the VawvAnara).
+firmly  within  the  heart.  Through  these  indeed  that
+(Food)  flows  on  flowing,  and  he  (the  Tai^sa)  receives as  it  were  purer  food^  than  the  corporeal  Self  (the
+VawvAnara).
 
 4.  ‘His  (the  Tai^sa’s)  Eastern  quarter  are  the
 prAwas  (breath)  which  go  to  the  East;
@@ -5332,7 +5619,8 @@ go  upward ;
 
 ‘ His  Lower  (Nadir)  quarter  are  the  prAwas  which go  downward ;
 
-‘All  the  quarters  are  all  the  prdwas.  And  he  (the Atman  in  that  state)  can  only  be  described  by  No^ no ! He  is  incomprehensible,  for  he  cannot  be  comprehended ; he  is  undecaying,  for  he  cannot  decay ; he  is  not  attached,  for  he  does  not  attach  himself; he  is  unbound,  he  does  not  suffer,  he  does  not  perish.
+‘All  the  quarters  are  all  the  prdwas.  And  he  (the
+Atman  in  that  state)  can  only  be  described  by  No^ no ! He  is  incomprehensible,  for  he  cannot  be  comprehended ; he  is  undecaying,  for  he  cannot  decay ; he  is  not  attached,  for  he  does  not  attach  himself; he  is  unbound,  he  does  not  suffer,  he  does  not  perish.
 O fPanaka,  you  have  indeed  reached  fearlessness,’ — thus  said  Y^^^avalkya.
 
 Then  franaka  said : ‘ May  that  fearlessness  come to  you  also  who  teachest  us  fearlessness.  I bow  to you.  Here  are  the  Videhas,  and  here  am  I (thy slave),’
@@ -5387,7 +5675,8 @@ for,  having  fire  alone  for  his  light,  man  sits,  moves about,  does  his
 5.  6^anaka  Vaideha  said;  ‘When  the  sun  has  set,
 O YSjfwavalkya,  and  the  moon  has  set,  and  the  fire is  gone  out,  what  is  then  the  light  of  man?’
 
-Ydfwavalkya  replied : ‘ Sound  indeed  is  his  light ; for,  having  sound  alone  for  his  light,  man  sits,  moves about,  does  his  work,  and  returns.^  Therefore,  O King,  when  one  cannot  see  even  one’s  own  hand, yet  when  a sound  is  raised,  one  goes  towards  it.’
+Ydfwavalkya  replied : ‘ Sound  indeed  is  his  light ; for,  having  sound  alone  for  his  light,  man  sits,  moves about,  does  his  work,  and  returns.^  Therefore,  O
+King,  when  one  cannot  see  even  one’s  own  hand, yet  when  a sound  is  raised,  one  goes  towards  it.’
 
 6^anaka  Vaideha  said:  ‘So  indeed  it  is,  O YA^wavalkya.’
 
@@ -5454,7 +5743,8 @@ lower  nest,  the  immortal  moves  away  from  the  nest ; that  immortal  one 
 14.  ‘ People  may  see  his  playground  but  himself
 no  one  ever  sees.  Therefore  they  say,  “ Let  no  one wake  a man  suddenly,  for  it  is  not  easy  to  remedy, if  he  does  not  get  back  (rightly  to  his  body).”
 
-‘Here  some  people  (object  and)  say;  ‘‘No,  this (sleep)  is  the  same  as  the  place  of  waking,  for  what he  sees  while  awake,  that  only  he  sees  when  asleep®.”
+‘Here  some  people  (object  and)  say;  ‘‘No,  this
+(sleep)  is  the  same  as  the  place  of  waking,  for  what he  sees  while  awake,  that  only  he  sees  when  asleep®.”
 
 * The  Midhyandinas  read  paurusha,  as  an  adjective  to  ekahawsa,
 but  Dvivedajj.a\ga  explains  paurusha  as  a synonym  of  purusha, which  is  the  reading  of  the  Kdwvas.
@@ -5506,10 +5796,12 @@ which  are  as  small  as  a hair  divided  a thousandfold, full  of  white,  bl
 
 l68  Bll/HADARAJVyAKA-UPANISHAD.
 
-when,  as  it  were,  they  kill  him,  when,  as  it  were, they  overcome  him,  when,  as  it  were,  an  elephant chases  him,  when,  as  it  were,  he  falls  into  a well, he  fancies,  through  ignorance,  that  danger  which  he (commonly)  sees  in  waking.  But  when  he  fancies that  he  is,  as  it  were,  a god,  or  that  he  is,  as  it were,  a king  S or  “ I am  this  altogether,”  that  is  his highest  world
+when,  as  it  were,  they  kill  him,  when,  as  it  were, they  overcome  him,  when,  as  it  were,  an  elephant chases  him,  when,  as  it  were,  he  falls  into  a well, he  fancies,  through  ignorance,  that  danger  which  he
+(commonly)  sees  in  waking.  But  when  he  fancies that  he  is,  as  it  were,  a god,  or  that  he  is,  as  it were,  a king  S or  “ I am  this  altogether,”  that  is  his highest  world
 
 21.  ‘This  indeed  is  his  (true)  form,  free  from
-desires,  free  from  evil,  free  from  fear®.  Now  as  a man,  when  embraced  by  a beloved  wife,  knows nothing  that  is  without,  nothing  that  is  within,  thus this  person,  when  embraced  by  the  intelligent  (pr^wa) Self,  knows  nothing  that  is  without,  nothing  that  is within.  This  indeed  is  his  (true)  form,  in  which his  wishes  are  fulfilled,  in  which  the  Self  (only)  is
+desires,  free  from  evil,  free  from  fear®.  Now  as  a man,  when  embraced  by  a beloved  wife,  knows nothing  that  is  without,  nothing  that  is  within,  thus this  person,  when  embraced  by  the  intelligent  (pr^wa)
+Self,  knows  nothing  that  is  without,  nothing  that  is within.  This  indeed  is  his  (true)  form,  in  which his  wishes  are  fulfilled,  in  which  the  Self  (only)  is
 
 predominate,  with  little  bile  only,  it  is  green ; and  if  the  three  elements are  equal,  it  is  red.  See  also  Anandagiri's  gloss,  where Sujruta  is  quoted.  Why  this  should  be  inserted  here,  is  not  quite clear,  except  that  in  sleep  the  purusha  is  supposed  to  move  about in  the  veins.
 
@@ -5599,10 +5891,14 @@ Brahman.
 172  bwhadArajvyaka-upanishad.
 
 is  the  highest  blessing  of  men.  Now  a hundred of  these  human  blessings  make  one  blessing  of  the fathers  who  have  conquered  the  world  (of  the  fathers).
-A hundred  blessings  of  the  fathers  who  have  conquered this  world  make  one  blessing  in  the  Gandharva  world,  A hundred  blessings  in  the  Gandharva world  make  one  blessing  of  the  Devas  by  merit (work,  sacrifice),  who  obtain  their  godhead  by  merit.
-A hundred  blessings  of  the  Devas  by  merit  make one  blessing  of  the  Devas  by  birth,  also  (of)  a ■Srotriya^  who  is  without  sin,  and  not  overcome  by desire.  A hundred  blessings  of  the  Devas  by  birth make  one  blessing  in  the  world  of  Pra^dpati,  also (of)  a iSrotriya  who  is  without  sin,  and  not  overcome by  desire.  A hundred  blessings  in  the  world  of Pra^pati  make  one  blessing  in  the  world  of  Brahman, also  (of)  a ^Srotriya  who  is  without  sin,  and not  overcome  by  desire.  And  this  is  the  highest blessing*.
+A hundred  blessings  of  the  fathers  who  have  conquered this  world  make  one  blessing  in  the  Gandharva  world,  A hundred  blessings  in  the  Gandharva world  make  one  blessing  of  the  Devas  by  merit
+(work,  sacrifice),  who  obtain  their  godhead  by  merit.
+A hundred  blessings  of  the  Devas  by  merit  make one  blessing  of  the  Devas  by  birth,  also  (of)  a ■Srotriya^  who  is  without  sin,  and  not  overcome  by desire.  A hundred  blessings  of  the  Devas  by  birth make  one  blessing  in  the  world  of  Pra^dpati,  also
+(of)  a iSrotriya  who  is  without  sin,  and  not  overcome by  desire.  A hundred  blessings  in  the  world  of
+Pra^pati  make  one  blessing  in  the  world  of  Brahman, also  (of)  a ^Srotriya  who  is  without  sin,  and not  overcome  by  desire.  And  this  is  the  highest blessing*.
 
-‘ This  is  the  Brahma-world,  O king,’  thus  spake Y^^wavalkya.
+‘ This  is  the  Brahma-world,  O king,’  thus  spake
+Y^^wavalkya.
 
 (7anaka  Vaideha  said : ‘ I give  you,  Sir,  a thousand.
 Speak  on  for  the  sake  of  (my)  emancipation.’
@@ -5630,7 +5926,8 @@ groaning,  thus  does  this  corporeal  Self,  mounted  by the  intelligent  Sel
 old  age,  or  becomes  weak  through  illness,  at  that time  that  person,  after  separating  himself  from  his members,  as  an  Amra  (mango),  or  Udumbara  (fig), or  Pippala-fruit  is  separated  from  the  stalk,  hastens back  again  as  he  came,  to  the  place  from  which  he started,  to  (new)  life.
 
 37.  ‘And  as  policemen,  magistrates,  eqlierries,
-and  governors  wait  for  a king  who  is  coming  back, with  food  and  drink,  saying,  “He  comes  back,  he approaches,”  thus  do  all  the  elements  wait  on  him who  knows  this,  saying,  “ That  Brahman  comes,  that Brahman  approaches.”
+and  governors  wait  for  a king  who  is  coming  back, with  food  and  drink,  saying,  “He  comes  back,  he approaches,”  thus  do  all  the  elements  wait  on  him who  knows  this,  saying,  “ That  Brahman  comes,  that
+Brahman  approaches.”
 
 38.  ‘And  as  policemen,  magistrates,  equerries,  and
 governors  gather  round  a king  who  is  departing, thus  do  all  the  senses  (prdwas)  gather  round  the  Self at  the  time  of  death,  when  a man  is  thus  going  to expire.’
@@ -5651,7 +5948,8 @@ yatraitad  bhavati;  etad  iti  kriydvlreshawam  (irdhv6A^AvSst  yatrordhvo^^^vd
 unconsciousness,  then  gather  those  senses  ,(pr4«as) around  him,  and  he,  talcing  with  him  those  elements of  light,  descends  into  the  heart  When  that  person in  the  eye  * turns  away,  then  he  ceases  to  know  any forms.
 
 2.  He  has  become  one,”  they  say,  “ he  does  not
-see*.”  “He  has  become  one,”  they  say,  “he  does not  smell.”  “ He  has  become  one,”  they  say,  “ he does  not  taste.”  “ He  has  become  one,”  they  say, “he  does  not  speak.”  “He  has  become  one,”  the'y say,  “ he  does  not  hear.”  “He  has  become  one,”  they say,  “he  does  not  think.”  “He  has  become  one,’^^ they  say,  “he  does  not  touch.”  “He  has  become one,”  they  say,  “ he  does  not  know.”  The  point  of  his heart®  becomes  lighted  up,  and  by  that  light  the  Self departs,  either  through  the  eye^,  or  through  the skull®,  or  through  other  places  of  the  body.  And when  he  thus  departs,  life  (the  chief  pr^/a)  departs after  him,  and  when  life  thus  departs,  all  the  other
+see*.”  “He  has  become  one,”  they  say,  “he  does not  smell.”  “ He  has  become  one,”  they  say,  “ he does  not  taste.”  “ He  has  become  one,”  they  say,
+“he  does  not  speak.”  “He  has  become  one,”  the'y say,  “ he  does  not  hear.”  “He  has  become  one,”  they say,  “he  does  not  think.”  “He  has  become  one,’^^ they  say,  “he  does  not  touch.”  “He  has  become one,”  they  say,  “ he  does  not  know.”  The  point  of  his heart®  becomes  lighted  up,  and  by  that  light  the  Self departs,  either  through  the  eye^,  or  through  the skull®,  or  through  other  places  of  the  body.  And when  he  thus  departs,  life  (the  chief  pr^/a)  departs after  him,  and  when  life  thus  departs,  all  the  other
 
 marishyan  abalyam  etya  sammohati.  Here  abSlyam  should  certainly be  ibalyam,  as  in  the  commentary ; but  should  it  not  be &b&Iyam,  as  here.  See  also  Brib.  Up.  Ill,  5,  i,  note.
 
@@ -5815,7 +6113,8 @@ l8o  BJyHADARAiVYAKA-UPANISHAD.
 
 we  who  have  this  Self  and  this  world  (of  Brahman)^  ?
 And  they,  having  risen  above  the  desire  for  sons, wealth,  and  new  worlds,  wander  about  as  mendicants.
-For  desire  for  sons  is  desire  for  wealth,  and  desire for  wealth  is  desire  for  worlds.  Both  these  are  indeed desires  only.  He,  the  Self,  is  to  be  described  by  No, no® ! He  is  incomprehensible,  for  he  cannot  be  comprehended; he  is  imperishable,  for  he  cannot  perish ; he  is  unattached,  for  he  does  not  attach  himself; unfettered,  he  does  not  suffer,  he  does  not  fail.  Him (who  knows),  these  two  do  not  overcome,  whether he  says  that  for  some  reason  he  has  done  evil,  or  for some  reason  he  has  done  good — he  overcomes  both, and  neither  what  he  has  done,  nor  what  he  has omitted  to  do,  burns  (affects)  him.
+For  desire  for  sons  is  desire  for  wealth,  and  desire for  wealth  is  desire  for  worlds.  Both  these  are  indeed desires  only.  He,  the  Self,  is  to  be  described  by  No, no® ! He  is  incomprehensible,  for  he  cannot  be  comprehended; he  is  imperishable,  for  he  cannot  perish ; he  is  unattached,  for  he  does  not  attach  himself; unfettered,  he  does  not  suffer,  he  does  not  fail.  Him
+(who  knows),  these  two  do  not  overcome,  whether he  says  that  for  some  reason  he  has  done  evil,  or  for some  reason  he  has  done  good — he  overcomes  both, and  neither  what  he  has  done,  nor  what  he  has omitted  to  do,  burns  (affects)  him.
 
 23.  ‘ This  has  been  told  by  a verse  {Rik) : “ This
 eternal  greatness  of  the  BrAhma«a  does  not  grow larger  by  work,  nor  does  it  grow  smaller.  Let  man try  to  find  (know)  its  trace,  for  having  found  (known) it,  he  is  not  sullied  by  any  evil  deed.”
@@ -5837,12 +6136,14 @@ IV  ADHYAyA,  5 5-  l8l
 Strongs  the  giver  of  wealth.  He  who  knows  this obtains  wealth.
 
 25.  This  great,  unborn  Self,  undecaying,  undying,
-immortal,  fearless,  is  indeed  Brahman.  Fearless  is Brahman,  and  he  who  knows  this  becomes  verily  the fearless  Brahman.
+immortal,  fearless,  is  indeed  Brahman.  Fearless  is
+Brahman,  and  he  who  knows  this  becomes  verily  the fearless  Brahman.
 
 Fifth  BrAiimava^
 
 1.  Y^wavalkya  had  two  wives,  Mai  trey  t and
-KAtyAyanl.  Of  these  Maitreyl  was  conversant  with Brahman,  but  KAtyAyani  possessed  such  knowledge only  as  women  possess.  And  YA/wavalkya,  when he  wished  to  get  ready  for  another  state  of  life  (when he  wished  to  give  up  the  state  of  a householder,  and retire  into  the  forest),
+KAtyAyanl.  Of  these  Maitreyl  was  conversant  with
+Brahman,  but  KAtyAyani  possessed  such  knowledge only  as  women  possess.  And  YA/wavalkya,  when he  wished  to  get  ready  for  another  state  of  life  (when he  wished  to  give  up  the  state  of  a householder,  and retire  into  the  forest),
 
 2.  Said,  ‘Maitreyi,  verily  I am  going  away  from
 this  my  house  (into  the  forest).  Forsooth,  let  me make  a settlement  between  thee  and  that  KAtyiyanl.'
@@ -5903,10 +6204,12 @@ IV  ADHYAYA,  5 BRAlIMAiVA.  8.  183
 
 ‘ Verily,  everything  is  not  dear,  that  you  may  love everything ; but  that  you  may  love  the  Self,  therefore everything  is  dear.
 
-‘Verily,  the  Self  is  to  be  seen,  to  be  heard,  to  be perceived,  to  be  marked,  O Maitreyi ! When  the Self  has  been  seen,  heard,  perceived,  and  known, then  all  this  is  known.’
+‘Verily,  the  Self  is  to  be  seen,  to  be  heard,  to  be perceived,  to  be  marked,  O Maitreyi ! When  the
+Self  has  been  seen,  heard,  perceived,  and  known, then  all  this  is  known.’
 
 7.  ‘ Whosoever  looks  for  the  Brahman-class  else- ,
-where  than  in  the  Self,  was  abandoned  by  the Brahman-class.  Whosoever  looks  for  the  Kshatraclass  elsewhere  than  in  the  Self,  was  abandoned  by the  Kshatra-class.  Whosoever  looks  for  the  worlds elsewhere  than  in  the  Self,  was  abandoned  by  the worlds.  W’hosoever  looks  for  the  Devas  elsewhere than  in  the  Self,  was  abandoned  by  the  Devas.
+where  than  in  the  Self,  was  abandoned  by  the
+Brahman-class.  Whosoever  looks  for  the  Kshatraclass  elsewhere  than  in  the  Self,  was  abandoned  by the  Kshatra-class.  Whosoever  looks  for  the  worlds elsewhere  than  in  the  Self,  was  abandoned  by  the worlds.  W’hosoever  looks  for  the  Devas  elsewhere than  in  the  Self,  was  abandoned  by  the  Devas.
 Whosoever  looks  for  the  Vedas  elsewhere  than  in the  Self,  was  abandoned  by  the  Vedas.  Whosoever looks  for  the  creatures  elsewhere  than  in  the  Self, was  abandoned  by  the  creatures.  Whosoever  looks for  anything  elsewhere  than  in  the  Self,  was  abandoned by  anything.
 
 ‘ This  Brahman-class,  this  Kshatra-class,  these worlds,  these  Devas,  these  Vedas,  all  these  beings, this  everything,  all  is  that  Self.
@@ -5924,13 +6227,15 @@ BlUHADARAiVYAKA-UPANISHAD.
 cannot  be  seized  externally  (by  themselves),  but  the sound  is  seized,  when  the  lute  is  seized,  or  the  player of  the  lute ;
 
 11.  ‘As  clouds  of  smoke  proceed  by  themselves
-out  of  lighted  fire  kindled  with  damp  fuel,  thus verily,  O Maitrey!,  has  been  breathed  forth  from this  great  Being  what  we  have  as  i?fg-veda,  Ya^rveda,  SAma-veda,  Atharv^ngirasas,  Itihdsa,  Pur^i^a, Vidyd,  the  Upanishads,  6'lokas,  Sfitras,  Anuvydkhydnas,  VyAkhyinas,  what  is  sacrificed,  what  is poured  out,  food,  drink  S this  world  and  the  other world,  and  all  creatures.  From  him  alone  all  these were  breathed  forth.
+out  of  lighted  fire  kindled  with  damp  fuel,  thus verily,  O Maitrey!,  has  been  breathed  forth  from this  great  Being  what  we  have  as  i?fg-veda,  Ya^rveda,  SAma-veda,  Atharv^ngirasas,  Itihdsa,  Pur^i^a,
+Vidyd,  the  Upanishads,  6'lokas,  Sfitras,  Anuvydkhydnas,  VyAkhyinas,  what  is  sacrificed,  what  is poured  out,  food,  drink  S this  world  and  the  other world,  and  all  creatures.  From  him  alone  all  these were  breathed  forth.
 
 12.  ‘As  all  waters  find  their  centre  in  the  sea,
 all  touches  in  the  skin,  all  tastes  in  the  tongue,  all smells  in  the  nose,  all  colours  in  the  eye,  all  sounds in  the  ear,  all  percepts  in  the  mind,  all  knowledge  in the  heart,  all  actions  in  the  hands,  all  movements  in the  feet,  and  all  the  Vedas  in  speech, —
 
 13.  ‘As  a mass  of  salt  has  neither  inside  nor
-outside,  but  is  altogether  a mass  of  taste,  thus  indeed has  that  Self  neither  inside  nor  outside,  but  is  altogether a mass  of  knowledge ; and  having  risen  from out  lliese  elements,  vanishes  again  in  them.  When he  has  departed,  there  is  no  more  knowledge  (name), I say,  O Maitreyi,’ — thus  spoke  Y^/javalkya.
+outside,  but  is  altogether  a mass  of  taste,  thus  indeed has  that  Self  neither  inside  nor  outside,  but  is  altogether a mass  of  knowledge ; and  having  risen  from out  lliese  elements,  vanishes  again  in  them.  When he  has  departed,  there  is  no  more  knowledge  (name),
+I say,  O Maitreyi,’ — thus  spoke  Y^/javalkya.
 
 * Explained  by  annadSnanimittam  and  peyadlnanimittam  dhar-
 m^Stam.  See  before,  IV,  i,  2.
@@ -6089,7 +6394,8 @@ bhrava,
 
 54.  Vipra/^itti  from  Vyash/i,
 
-^ The  MAdhyandina  text  has,  r.  BhdradvS^,  2.  BhAradvS^, AsurA3ra»a,  and  Ydska.
+^ The  MAdhyandina  text  has,  r.  BhdradvS^,  2.  BhAradvS^,
+AsurA3ra»a,  and  Ydska.
 
 * Vipra^itti,  MAdhyandina  text.  "
 
@@ -6121,12 +6427,14 @@ On  grasping  the  fulness  of  this  full  (visible  Brahman) there  is  left  
 
 Om  (is)  ether,  (is)  Brahman  *.  ‘ There  is  the  old
 
-ether  (the  invisible),  and  the  (visible)  ether  of  the atmosphere,’  thus  said  KauravyAya«iputra.  This (the  Om)  is  the  Veda  (the  means  of  knowledge), thus  the  BrAhma^as  know.  One  knows  through  it all  that  has  to  be  known.
+ether  (the  invisible),  and  the  (visible)  ether  of  the atmosphere,’  thus  said  KauravyAya«iputra.  This
+(the  Om)  is  the  Veda  (the  means  of  knowledge), thus  the  BrAhma^as  know.  One  knows  through  it all  that  has  to  be  known.
 
 Second  BrAhmana.
 
 1.  The  threefold  descendants  of  Pra^pati,  gods,
-men,  and  Asuras  (evil  spirits),  dwelt  as  Brahma^Arins  (students)  with  their  father  Pra^pati,  Having finished  their  studentship  the  gods  said;  ‘Tell  us (something).  Sir.’  He  told  them  the  syllable  Da.
+men,  and  Asuras  (evil  spirits),  dwelt  as  Brahma^Arins  (students)  with  their  father  Pra^pati,  Having finished  their  studentship  the  gods  said;  ‘Tell  us
+(something).  Sir.’  He  told  them  the  syllable  Da.
 Then  he  said : ‘Did  you  understand ?’  They  said ; ‘We  did  understand.  You  told  us  “ DAmyata,”  Be subdued.’  ‘Yes,’  he  said,  ‘you  have  understood.’
 
 2.  Then  the  men  said  to  him  : ‘Tell  us  something,
@@ -6148,11 +6456,14 @@ Sir.’  He  told  them  the  same  syllable  Da.  Then  he said : ‘Did  you  
 
 3.  Then  the  Asuras  said  to  him  : ‘Tell  us  some-
 thing, Sir.’  He  told*  them  the  same  syllable  Da.
-Then  he  said : ‘ Did  you  understand  ?’  They  said  : ‘We  did  understand.  You  told  us, “Dayadham,”  Be merciful.’  ‘ Yes,’  he  said,  ‘ you  have  understood.’
+Then  he  said : ‘ Did  you  understand  ?’  They  said  :
+‘We  did  understand.  You  told  us, “Dayadham,”  Be
+merciful.’  ‘ Yes,’  he  said,  ‘ you  have  understood.’
 
 The  divine  voice  of  thunder  repeats  the  same.
 Da  Da  Da,  that  is,  Be  subdued.  Give,  Be  merciful.
-Therefore  let  that  triad  be  taught.  Subduing,  Giving, and  Mercy.
+Therefore  let  that  triad  be  taught.  Subduing,  Giving,
+and  Mercy.
 
 Third  BiiAHMAiVA.
 
@@ -6181,7 +6492,8 @@ Fifth  BRAiiMAiVA.
 
 1.  In . the  beginning  this  (world)  was  water.
 Water  produced  the  true  and  the  true  is  Brahman.
-Brahman  produced  Pra^Apati^  Pra^pati  the  Devas (gods).  The  Devas  adore  the  true  (satyam)  alone.
+Brahman  produced  Pra^Apati^  Pra^pati  the  Devas
+(gods).  The  Devas  adore  the  true  (satyam)  alone.
 This  satyam  consists  of  three  syllables.  One  syllable is  sa,  another  t(i),  the  third  ® yam.  The  first and  last  syllables  are  true,  in  the  middle  there  is  the untrue  *.  This  untrue  is  on  both  sides  enclosed  by the  true,  and  thus  the  true  preponderates.  The untrue  does  not  hurt  him  who  knows  this.
 
 2.  Now  what  is  the  true,  that  is  the  Aditya  (the
@@ -6204,7 +6516,8 @@ having  nothing  in  common  with  mrz'tyu,  death,  whereas  t occurs  in mr/ty
 3.  Now  of  the  person  in  that  (solar)  orb  BhM  is
 the  head,  for  the  head  is  one,  and  that  syllable  is one;  Bhuva^  the  two  arms,  for  the  arms  are  two, and  these  syllables  are  two ; Svar  the  foot,  for  the feet  are  two,  and  these  syllables  are  two*.  Its secret  name  is  Ahar  (day),  and  he  who  knows  this, destroys  (hanti)  evil  and  leaves  (^h^ti)  it.
 
-4,  Of  the  person  in  the  right  eye  BhM  is  the  head, for  the  head  is  one,  and  that  syllable  is  one ; Bhuva^ the  two  arms,  for  the  arms  are  two,  and  these  syllables are  two;  Svar  the  foot,  for  the  feet  are  t^\"0,  and these  syllables  are  two.  Its  secret  name  is  Aham (ego),  and  he  who  knows  this,  destroys  (hanti)  evil and  leaves  (^ahdti)  it.
+4,  Of  the  person  in  the  right  eye  BhM  is  the  head, for  the  head  is  one,  and  that  syllable  is  one ; Bhuva^ the  two  arms,  for  the  arms  are  two,  and  these  syllables are  two;  Svar  the  foot,  for  the  feet  are  t^\"0,  and these  syllables  are  two.  Its  secret  name  is  Aham
+(ego),  and  he  who  knows  this,  destroys  (hanti)  evil and  leaves  (^ahdti)  it.
 
 Sixth  BrAhmajva.
 
@@ -6212,7 +6525,8 @@ I.  That  person,  under  the  form  of  mind  (manas), being  light  indeed  is
 
 Seventh  BrAhmawa.
 
-I.  They,  say  that  lightning  is  Brahman,  because lightning  (vidyut)  is  called  so  from  cutting  off (vidAnit)*.  Whosoever  knows  this,  that  lightning is  Brahman,  him  (that  Brahman)  cuts  off  from  evil, for  lightning  indeed  is  Brahman.
+I.  They,  say  that  lightning  is  Brahman,  because lightning  (vidyut)  is  called  so  from  cutting  off
+(vidAnit)*.  Whosoever  knows  this,  that  lightning is  Brahman,  him  (that  Brahman)  cuts  off  from  evil, for  lightning  indeed  is  Brahman.
 
 ^ Svar  has  to  be  pronounced  suvar.
 
@@ -6315,13 +6629,15 @@ O 2 .
 Fourteenth  Brahmana.
 
 1.  The  words  BhAmi  (earth),  Antariksha  (sky),  and
-Dyu^  (heaven)  form  eight  syllables.  One  foot  of  the Gdyatrl  consists  of  eight  syllables.  This  (one  foot) of  it  is  that  (i.  e.  the  three  worlds).  And  he  who  thus knows  that  foot  of  it,  conquers  as  far  as  the  three worlds  extend.
+Dyu^  (heaven)  form  eight  syllables.  One  foot  of  the
+Gdyatrl  consists  of  eight  syllables.  This  (one  foot) of  it  is  that  (i.  e.  the  three  worlds).  And  he  who  thus knows  that  foot  of  it,  conquers  as  far  as  the  three worlds  extend.
 
 2.  The  iiifkas,  the  Ya^j^»«shi,  and  the  SAmAni  form
 eight  syllables.  One  foot  (the  second)  of  the  GAyatrl consists  of  eight  syllables.  This  (one  foot)  of  it  is that  (i.e.  the  three  Vedas,  the  i'?/g-veda,  Ya^r-veda, and  Sdma-veda).  And  he  who  thus  knows  that  foot of  it,  conquers  as  far  as  that  threefold  knowledge extends.
 
 3.  The  Prdwa  (the  up-breathing),  the  ApAna  (the
-down-breathing),  and  the  Vy&na  (the  back-breathing) form  eight  syllables.  One  foot  (the  third)  of  the GAyatrl  consists  of  eight  syllables.  This  (one  foot) of  it  is  that  (i.  e.  the  three  vital  breaths).  And  he  who thus  know\s  that  foot  of  it,  concpiers  as  far  as  there is  anything  that  breathes.  And  of  that  (Gayatrl, or ’speech)  this  indeed  is  the  fourth  (turiya),  the bright  (dar^ata)  foot,  shining  high  above  the  skies®.
+down-breathing),  and  the  Vy&na  (the  back-breathing) form  eight  syllables.  One  foot  (the  third)  of  the
+GAyatrl  consists  of  eight  syllables.  This  (one  foot) of  it  is  that  (i.  e.  the  three  vital  breaths).  And  he  who thus  know\s  that  foot  of  it,  concpiers  as  far  as  there is  anything  that  breathes.  And  of  that  (Gayatrl, or ’speech)  this  indeed  is  the  fourth  (turiya),  the bright  (dar^ata)  foot,  shining  high  above  the  skies®.
 What  is  here  called  turiya  (the  fourth)  is  meant  for ^’aturtha '(die  fourth);  what  is  called  darjatam pad  am  (the  bright  foot)  is  meant  for  him  who  is as  it  were  seen  (the  person  in  the  sun) ; and  what is  called  parora^^as  (he  who  shines  high  above  the
 
 obtains  the  nature  of  the  Kshatra,  or  he  obtains  the  Kshatra  which protects  (Kshatram  Stram).
@@ -6335,7 +6651,10 @@ V adhyAya,  14  brAhma^va,  5.  197
 skies)  is  meant  for  him  who  shines  higher  and  higher above  every  sky.  And  he  who  thus  knows  that  foot of  the  GAyatri,  shines  thus  himself  also  with  happiness and  glory.
 
 4.  That  GAyatrl  (as  described  before  with  its  three
-feet)  rests  on  that  fourth  foot,  the  bright  one,  high above  the  sky.  And  that  again  rests  on  the  True*(satyam),  and  the  True  is  the  eye,  for  the  eye  is  (known to  be)  true.  And  therefore  even  now,  if  two  persons come  disputing,  the  one  saying,  I saw,  the  other, I heard,  then  we  should  trust  the  one  who  says,  I saw.  And  the  I'rue  again  rests  on  force  (balam), and  force  is  life  {prana),  and  that  (the  T rue)  rests  on life\  Therefore  they  say,  force  is  stronger  than  the True.  Thus  does  that  GAyatri  rest  with  respect  to the  self  (as  life).  That  Gdyatrl  protects  (tatre)  the vital  breaths  (gayas);  the  gayas  are  the  prawas (vital  breaths),  and  it  protects  them.  And  because it  protects  (tatre)  the  vital  breaths  (gayas),  therefore it  is  called  Gayatrl.  And  that  Savitri  verse  which the  teacher  teaches  ^ that  is  it  (the  life,  the  prawa,  and indirectly  the  Gayatrl) ; and  whomsoever  he  teaches, he  protects  his  vital  breaths.
+feet)  rests  on  that  fourth  foot,  the  bright  one,  high above  the  sky.  And  that  again  rests  on  the  True*(satyam),  and  the  True  is  the  eye,  for  the  eye  is  (known to  be)  true.  And  therefore  even  now,  if  two  persons come  disputing,  the  one  saying,  I saw,  the  other,
+I heard,  then  we  should  trust  the  one  who  says,  I saw.  And  the  I'rue  again  rests  on  force  (balam), and  force  is  life  {prana),  and  that  (the  T rue)  rests  on life\  Therefore  they  say,  force  is  stronger  than  the
+True.  Thus  does  that  GAyatri  rest  with  respect  to the  self  (as  life).  That  Gdyatrl  protects  (tatre)  the vital  breaths  (gayas);  the  gayas  are  the  prawas
+(vital  breaths),  and  it  protects  them.  And  because it  protects  (tatre)  the  vital  breaths  (gayas),  therefore it  is  called  Gayatrl.  And  that  Savitri  verse  which the  teacher  teaches  ^ that  is  it  (the  life,  the  prawa,  and indirectly  the  Gayatrl) ; and  whomsoever  he  teaches, he  protects  his  vital  breaths.
 
 5.  Some  teach  that  SAvitrl  as  an  Anush/ubh®  verse,
 saying  that  speech  is  Anush/ubh,  and  that  we  teach
@@ -6351,7 +6670,8 @@ Tat  savitur  vrMmahe  vaya;«  devasya  bhq^nam .Sresh/j^aff?  sarvadhdtamam  t
 
 1 98  b/s/hadArajvyaka-upanishad.
 
-that  speech.  Let  no  one  do  this,  but  let  him  teach the  Gdyatrl  as  Sdvitrl^  And  even  if  one  who  knows this  receives  what  seems  to  be  much  as  his  reward (as  a teacher),  yet  this  is  not  equal  to  one  foot  of  the Gdyatri.
+that  speech.  Let  no  one  do  this,  but  let  him  teach the  Gdyatrl  as  Sdvitrl^  And  even  if  one  who  knows this  receives  what  seems  to  be  much  as  his  reward
+(as  a teacher),  yet  this  is  not  equal  to  one  foot  of  the Gdyatri.
 
 6,  If  a man  (a  teacher)  were  to  receive  as  his  fee these  three  w’^orlds  full  of  all  things,  he  would  obtain that  first  foot  of  the  Gayatr!.  And  if  a man  were  to receive  as  his  fee  everything  as  far  as  this  threefold knowledge  extends,  he  would  obtain  that  second foot  of  the  Gayatrl.  And  if  a man  were  to  receive as  his  fee  everything  whatsoever  breathes,  he  would obtain  that  third  foot  of  the  Gayatri.  But  ‘that  fourth bright  foot,  shining  high  above  the  skies®',  cannot be  obtained  by  anybody — whence  then  could  one receive  such  a fe^?
 
@@ -6376,7 +6696,8 @@ V ADHYAyA,  15  BRAnMAiVA,  2.  I99
 one  and  says,  ‘ May  he  not  obtain  this,'  or  ‘ May  this wish  not  be  accomplished  to  him,'  then  that  wish  is not  accomplished  to  him  against  whom  he  thus  prays, or  if  he  says,  ‘ May  I obtain  this.'
 
 8.  And  thus  6'anaka  Vaideha  spoke  on  this  point
-to  BuflTila  A.rvatarA^vi M ‘How  is  it  that  thou  who spokest  thus  as  knowing  the  GAyatrl,  hast  become an  elephant  and  earnest  me  ?'  He  answered : ‘Your Majesty,  I did  not  know  its  mouth.  Agni,  fire,  is indeed  its  mouth ; and  if  people  pile  even  what  seems much  (wood)  on  the  fire,  it  consumes  it  all.  And thus  a man  who  knows  this,  even  if  he  commits  what seems  much  evil,  consumes  it  all  and  becomes  pure, clean,  and  free  from  decay  and  death.'
+to  BuflTila  A.rvatarA^vi M ‘How  is  it  that  thou  who spokest  thus  as  knowing  the  GAyatrl,  hast  become an  elephant  and  earnest  me  ?'  He  answered : ‘Your
+Majesty,  I did  not  know  its  mouth.  Agni,  fire,  is indeed  its  mouth ; and  if  people  pile  even  what  seems much  (wood)  on  the  fire,  it  consumes  it  all.  And thus  a man  who  knows  this,  even  if  he  commits  what seems  much  evil,  consumes  it  all  and  becomes  pure, clean,  and  free  from  decay  and  death.'
 
 Fifteenth  BrAhmana.
 
@@ -6463,7 +6784,8 @@ offspring  and  cattle.  Seed  indeed  is  generation.  He who  knows  this,  be
 ther as  to  who  was  the  best,  went  to  Brahman* and  said  : ‘ Who  is  the  richest  of  us  ?’  He  replied  : ‘ He  by  whose  departure  this  body  seems  worst,  he is  the  richest.’
 
 8.  The  tongue  (speech)  departed,  and  having
-been  absent  for  a year,  it  came  back  and  said : ‘ How  have  you  been  able  to  live  without  me They  replied  ; ‘ Like  unto  people,  not  speaking  with the  tongue,  but  breathing  with  breath,  seeing  with the  eye,  hearing  with  the  ear,  knowing  with  the mind,  generating  with  seed.  Thus  we  have  lived.’
+been  absent  for  a year,  it  came  back  and  said : ‘ How  have  you  been  able  to  live  without  me
+They  replied  ; ‘ Like  unto  people,  not  speaking  with the  tongue,  but  breathing  with  breath,  seeing  with the  eye,  hearing  with  the  ear,  knowing  with  the mind,  generating  with  seed.  Thus  we  have  lived.’
 Then  speech  entered  in.
 
 9.  The  eye  (sight)  departed,  and  having  been
@@ -6500,7 +6822,8 @@ then  thou  art  the  richest  by  it.’  The  eye  said ;
 
 204  bji/hadAraotaka-upanisiiad.
 
-They  replied:  ‘ Whatever  there  is,  even  unto  dogs, worms,  insects,  and  birds’,  that  is  thy  food,  and  water thy  dress.  He  who  thus  knows  the  food  of  Ana  (the breath)  by  him  nothing  is  eaten  that  is  not  (proper) food,  nothing  is  received  that  is  not  (proper)  food. kSrotriyas  (Vedic  theologians)  who  know  this,  rinse the  mouth  with  water  when  they  are  going  to  eat,  and rinse  the  mouth  with  water  after  they  have  eaten, thinking  that  thereby  they  make  the  breath  dressed (with  water).’
+They  replied:  ‘ Whatever  there  is,  even  unto  dogs, worms,  insects,  and  birds’,  that  is  thy  food,  and  water thy  dress.  He  who  thus  knows  the  food  of  Ana  (the breath)  by  him  nothing  is  eaten  that  is  not  (proper) food,  nothing  is  received  that  is  not  (proper)  food. kSrotriyas  (Vedic  theologians)  who  know  this,  rinse the  mouth  with  water  when  they  are  going  to  eat,  and rinse  the  mouth  with  water  after  they  have  eaten, thinking  that  thereby  they  make  the  breath  dressed
+(with  water).’
 
 Second  BrAhmana®.
 
@@ -6536,7 +6859,8 @@ VI  ADHYAyA,  2 BRAHMAJV^A,  4-  205
 ‘ ’Do  you  know  at  the  offering  of  which  libation the  waters  become  endowed  with  a human  voice and  rise  and  speak  ?’  ‘No,’  he  replied.
 
 ‘ Do  you  know  the  access  to  the  path  leading  to the  Devas  and  to  the  path  leading  to  the  Fathers, i.  e.  by  what  deeds  men  gain  access  to  the  path  leading to  the  Devas  or  to  that  leading  to  the  Fathers  ?
-For  we  have  heard  even  the  saying  of  a 7?/shi : “ I heard  of  two  paths  for  men,  one  leading  to  the Fathers,  the  other  leading  to  the  Devas.  On  those paths  all  that  lives  moves  on,  whatever  there  is  between father  (sky)  and  mother  (earth).”  ’
+For  we  have  heard  even  the  saying  of  a 7?/shi : “ I heard  of  two  paths  for  men,  one  leading  to  the
+Fathers,  the  other  leading  to  the  Devas.  On  those paths  all  that  lives  moves  on,  whatever  there  is  between father  (sky)  and  mother  (earth).”  ’
 
 iSVetaketu  said : ‘ I do  not  know  even  one  of  all these  questions.’
 
@@ -6572,7 +6896,8 @@ The  king  said  : ‘ Gautama,  do  you  wish  (for  instruction from  me)  in 
 
 Gautama  replied  : ‘ I come  to  you  as  a pupil.’
 
-In  word  only  have  former  sages  (though  Brahmans) come  as  pupils  (to  people  of  lower  rank),  but Gautama  actually  dwelt  as  a pupil  (of  PravAha^a, who  was  a RA^anya)  in  order  to  obtain  the  fame  of having  respectfully  served  his  master
+In  word  only  have  former  sages  (though  Brahmans) come  as  pupils  (to  people  of  lower  rank),  but
+Gautama  actually  dwelt  as  a pupil  (of  PravAha^a, who  was  a RA^anya)  in  order  to  obtain  the  fame  of having  respectfully  served  his  master
 
 ’ Abhyavaddnya  is  explained  as  niggardly,  or  unwilling  to  give, an'd  derived  from  vad^nya,  liberal,  a-vadanya,  illiberal,  and  abhi, towards.  This,  however,  is  an  impossible  form  in  Sanskrit.
 Vaddnya  means  liberal,  and  stands  for  avad&nya,  this  being derived  from  avadana,  lit.  what  is  cut  oflF,  then  a morsel,  a gift.  In abhyavaddnya  the  original  a reappears,  so  that  abhyavaddnya means,  not  niggardly,  but  on  the  contrary,  liberal,  i.  e.  giving  more than  is  required.  Avaddnya  has  never  been  met  with  in  the  sense of  niggardly,  and  though  a rule  of  Pd«ini  sanctions  the  formation  of a-vaddnya,  it  does  not  say  in  what  sense.  Abhyavadd  in  the  sense of  cutting  off  in  addition  occurs  in  A'atap.  Br.  II,  5,  2,  40 ; avaddnam karoti,  in  the  sense  of  making  a present,  occurs  Maitr.  Up.VI,  33,
@@ -6585,10 +6910,12 @@ Vt  ADHyAyA/4  BRAhMAJVA,  tl.  20 J'
 neither  you  nor  your  forefathers,  because  this  knowledge has  before  now  never  dwelt  with  any  Brahma«a^  But  T shall  tell  it  to  you,  for  who  could refuse  you  when  you  speak  thus  ?
 
 9.  ‘ The  altar  (fire),  O Gautama,  is  that  world
-(heaven)^;  the  fuel  is  the  sun  itself,  the  smoke  his rays,  the  light  the  day,  the  coals  the  quarters,  the sparks  the  intermediate  quarters.  On  that  altar the  Devas  offer  the  xraddha  libation  (consisting  of water®).  From  that  oblation  rises  Soma,  the  king (the  moon).
+(heaven)^;  the  fuel  is  the  sun  itself,  the  smoke  his rays,  the  light  the  day,  the  coals  the  quarters,  the sparks  the  intermediate  quarters.  On  that  altar the  Devas  offer  the  xraddha  libation  (consisting  of water®).  From  that  oblation  rises  Soma,  the  king
+(the  moon).
 
 10.  ‘ The  altar,  O Gautama,  is  Par^anya  (the  god
-of  rain) ; the  fuel  is  the  year  itself,  the  smoke  the clouds,  the  light  the  lightning,  the  coals  the  thunder- , bolt,  the  sparks  the  thunderings.  On  that  altar  the Devas  offer  Soma,  the  king  (the  moon).  From  that oblation  rises  rain.
+of  rain) ; the  fuel  is  the  year  itself,  the  smoke  the clouds,  the  light  the  lightning,  the  coals  the  thunder- , bolt,  the  sparks  the  thunderings.  On  that  altar  the
+Devas  offer  Soma,  the  king  (the  moon).  From  that oblation  rises  rain.
 
 11.  ' The  altar,  O Gautama,  is  this  world ^ ; the
 fuel  is  the  earth  itself,  the  smoke  the  fire,  the  light the  night,  the  coals  the  moon,  the  sparks  the  stars.
@@ -6618,7 +6945,8 @@ altar  the  Devas  offer  seed.  From  that  oblation rises  man.  He  lives  so
 14.  ‘ They  take  him  to  the  fire  (the  funeral  pile),
 and  then  the  altar-fire  is  indeed  fire,  the  fuel  fuel, the  smoke  smoke,  the  light  light,  the  coals  coals,  the sparks  sparks.  In  that  very  altar-fire  the  Devas offer  man,  and  from  that  oblation  man  rises,  brilliant in  colour.
 
-1 5.  ‘ Those  who  thus  know  this  (even  G^diasthas), and  those  who  in  the  forest  worship  faith  and  the True  ® (Brahman  Hira;?yagarbha),  go  to  light  (ar-/is),  from  light  to  day,  from  day  to  the  increasing half,  from  the  increasing  half  to  the  six  months when  the  sun  goes  to  the  north,  from  those  six months  to  the  world  of  the  Devas  (Devaloka),  from the  world  of  the  Devas  to  the  sun,  from  the  sun  to  the place  of  lightning.  When  they" have  thus  reached  the place  of  lightning  a spirit*  comes  near  them,  and  leads them  to  the  worlds  of  the  (conditioned)  Brahman.
+1 5.  ‘ Those  who  thus  know  this  (even  G^diasthas), and  those  who  in  the  forest  worship  faith  and  the
+True  ® (Brahman  Hira;?yagarbha),  go  to  light  (ar-/is),  from  light  to  day,  from  day  to  the  increasing half,  from  the  increasing  half  to  the  six  months when  the  sun  goes  to  the  north,  from  those  six months  to  the  world  of  the  Devas  (Devaloka),  from the  world  of  the  Devas  to  the  sun,  from  the  sun  to  the place  of  lightning.  When  they" have  thus  reached  the place  of  lightning  a spirit*  comes  near  them,  and  leads them  to  the  worlds  of  the  (conditioned)  Brahman.
 In  these  worlds  of  Brahman  they  dwell  exalted  for ages.  There  is  no  returning  for  them.
 
 ‘ TasyS  upastha  eva  samil,  lomdni  dhflmo,  yonir  ar^r,  yad anta^karoti  te  ’ngar^,  abhinand^  visphulihg^.
@@ -6664,7 +6992,8 @@ the  Best,  pours  ghee  into  the  fire,  and  throws  what remains  into  the 
 
 He  then  says,  Svdha  to  Breath,  Svdhd  to  her  who is  the  richest,  pours  ghee  into  the  fire,  and  throws what  remains  into  the  Mantha  (mortar).
 
-He  then  says,  Svdhd  to  Speech,  Svdhd  to  the Support,  pours  ghee  into  the  fire,  and  throws  what remains  into  the  Mantha  (mortar).
+He  then  says,  Svdhd  to  Speech,  Svdhd  to  the
+Support,  pours  ghee  into  the  fire,  and  throws  what remains  into  the  Mantha  (mortar).
 
 He  then  says,  Svahd  to  the  Eye,  Svdhd  to  Success, pours  ghee  into  the  fire,  and  throws  what  remains into  the  Mantha  (mortar).
 
@@ -6688,23 +7017,30 @@ He  then  says,  SvAhA  to  the  Mind,  SvAhA  to  Offspring, pours  ghee  into 
 He  then  says,  SvAhito  Seed, pours  ghee  into  the  fire, and  throws  what  remains  into  the  Mantha  (mortar).
 
 3.  He  then  says,  SvahA  to  Agni  (fire),  pours  ghee
-into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  SvdhA  to  Soma,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha (mortar).
+He  then  says,  SvdhA  to  Soma,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha
+(mortar).
 
-He  then  says,  BhA^  (earth),  SvAhd,  pours  ghee into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  BhA^  (earth),  SvAhd,  pours  ghee into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  Bhuva,^  (sky),  SvdhA,  pours  ghee into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  Bhuva,^  (sky),  SvdhA,  pours  ghee into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  Sva^  (heaven),  Svdh.i,  pours  ghee into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  Sva^  (heaven),  Svdh.i,  pours  ghee into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  BhAr,  Bhuva^,  Sva>^,  SvAhA,  pours ghee  into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  BhAr,  Bhuva^,  Sva>^,  SvAhA,  pours ghee  into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
 He  then  says,  Svaha  to  Brahman  (the  priesthood), pours  ghee  into  the  fire,  and  throws  what  remains into  the  Mantha  (mortar).
 
 He  then  says,  SvMia  to  Kshatra  (the  knighthood), pours  ghee  into  the  fire,  and  throws  what  remains into  the  Mantha  (mortar).
 
-He  then  says,  SvAhA  to  the  Past,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha (mortar).
+He  then  says,  SvAhA  to  the  Past,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha
+(mortar).
 
 p 2*
 
@@ -6712,17 +7048,24 @@ p 2*
 
 BJmiADARAJVyAKA-UPANISIIAO.
 
-He  then  says,  Svdh^i  to  the  Future,  pours  ghee into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  Svdh^i  to  the  Future,  pours  ghee into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  SvihA  to  the  Universe,  pours  ghee into  the  fire,  and  throws  w’hat  remains  into  the Mantha  (mortar).
+He  then  says,  SvihA  to  the  Universe,  pours  ghee into  the  fire,  and  throws  w’hat  remains  into  the
+Mantha  (mortar).
 
-He  then  says,  Svdhi  to  all  things,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha (mortar).
+He  then  says,  Svdhi  to  all  things,  pours  ghee  into the  fire,  and  throws  what  remains  into  the  Mantha
+(mortar).
 
-He  then  says,  SvAhA,  to  Pra^pati,  pours  ghee into  the  fire,  and  throws  what  remains  into  the Mantha  (mortar).
+He  then  says,  SvAhA,  to  Pra^pati,  pours  ghee into  the  fire,  and  throws  what  remains  into  the
+Mantha  (mortar).
 
 4.  Then  he  touches  it  (the  Mantha,  which  is  dedi-
-cated to  Prdwa,  breath),  saying : ‘ Thou  art  fleet  (as breath).  Thou  art  burning  (as  fire).  Thou  art  full (as  Brahman).  Thou  art  firm  (as  the  sky).  Thou art  the  abode  of  all  (as  the  earth).  Thou  hast  been saluted  with  Hin  (at  the  beginning  of  the  sacrifice by  the  prastotr2).  Thou  art  saluted  with  Hin  (in the  middle  of  the  sacrifice  by  the  prastotrz).  Thou hast  been  sung  (by  the  udgttrz  at  the  beginning  of the  sacrifice).  Thou  art  sung  (by  the  udgttrz  in  the middle  of  the  sacrifice).  Thou  hast  been  celebrated (by  the  adhvaryu  at  the  beginning  of  the  sacrifice).
-Thou  art  celebrated  again  (by  the  agnidhra  in  the middle  of  the  sacrifice).  Thou  art  bright  in  the  wet (cloud).  Thou  art  great.  Thou  art  powerful.  Thou art  food  (as  Soma).  Thou  art  light  (as  Agni,  fire, the  eater).  Thou  art  the  end.  Thou  art  the  absorption (of  all  things).’
+cated to  Prdwa,  breath),  saying : ‘ Thou  art  fleet  (as breath).  Thou  art  burning  (as  fire).  Thou  art  full
+(as  Brahman).  Thou  art  firm  (as  the  sky).  Thou art  the  abode  of  all  (as  the  earth).  Thou  hast  been saluted  with  Hin  (at  the  beginning  of  the  sacrifice by  the  prastotr2).  Thou  art  saluted  with  Hin  (in the  middle  of  the  sacrifice  by  the  prastotrz).  Thou hast  been  sung  (by  the  udgttrz  at  the  beginning  of the  sacrifice).  Thou  art  sung  (by  the  udgttrz  in  the middle  of  the  sacrifice).  Thou  hast  been  celebrated
+(by  the  adhvaryu  at  the  beginning  of  the  sacrifice).
+Thou  art  celebrated  again  (by  the  agnidhra  in  the middle  of  the  sacrifice).  Thou  art  bright  in  the  wet
+(cloud).  Thou  art  great.  Thou  art  powerful.  Thou art  food  (as  Soma).  Thou  art  light  (as  Agni,  fire, the  eater).  Thou  art  the  end.  Thou  art  the  absorption (of  all  things).’
 
 5.  Then  he  holds  it  (the  Mantha)  forth,  saying :
 
@@ -6737,9 +7080,11 @@ VI  adhyAya,  3 brAhma^a,  7.
 indeed  a king,  a ruler,  the  highest  lordv  May  that king,  that  ruler  make  me  the  highest  lord/
 
 6.  Then  he  eats  it,  saying:  ‘Tat  savitur  vare-
-»yam  ^ (We  meditate  on  that  adorable  light) — The winds  drop  honey  for  the  righteous,  the  rivers  drop honey,  may  our  plants  be  sweet  as  honey!  Bhd^ (earth)  SvAh^i !
+»yam  ^ (We  meditate  on  that  adorable  light) — The winds  drop  honey  for  the  righteous,  the  rivers  drop honey,  may  our  plants  be  sweet  as  honey!  Bhd^
+(earth)  SvAh^i !
 
-‘Bhargo  devasya  dhimahi  (of  the  divine Savitr/) — May  the  night  be  honey  in  the  morning, may  the  air  above  the  earth,  may  heaven,  our  father, be  honey  ! Bhuva^^  (sky)  SvAha  I
+‘Bhargo  devasya  dhimahi  (of  the  divine
+Savitr/) — May  the  night  be  honey  in  the  morning, may  the  air  above  the  earth,  may  heaven,  our  father, be  honey  ! Bhuva^^  (sky)  SvAha  I
 
 ‘ Dhiyo  yo  na^  pro^’odayAt  (who  should  rouse our  thoughts) — May  the  tree  be  full  of  honey,  may the  sun  be  full  of  honey,  may  our  cows  be  sweet  like honey  ! Sva;^  (heaven)  SvAha  I ’
 
@@ -6772,16 +7117,19 @@ it  on  a dry  stick,  branches  would  grow,  and  leaves spring  forth/
 10.  Kxllsi  Bhdgavitti  told  the  same  to  his  pupil
 Cclnaki  Ayasthhwa,  and  said : ‘ If  a man  were  to pour  it  on  a dry  stick,  branches  would  grow,  and leaves  spring  forth/
 
-1 1 . 6^^naki  Ayasthuwa  told  the  same  to  his  pupil Satyakdma  C^b^la,  and  said  : ‘ If  a man  were  to pour  it  on  a dry  stick,  branches  would  grow,  and leaves  spring  forth/
+1 1 . 6^^naki  Ayasthuwa  told  the  same  to  his  pupil
+Satyakdma  C^b^la,  and  said  : ‘ If  a man  were  to pour  it  on  a dry  stick,  branches  would  grow,  and leaves  spring  forth/
 
 1 2.  SatyakAma  (r^bila  told  the  same  to  his  pupils, and  said : ‘ If  a man  were  to  pour  it  on  a dry  stick, branches  would  grow,  and  leaves  spring  forth/
 
 Let  no  one  tell  this  ^ to  any  one,  except  to  a son or  to  a pupil
 
 13.  Four  things  are  made  of  the  wood  of  the
-Udumbara  tree,  the  sacrificial  ladle  (sruva),  the  cup (/tamasa),  the  fuel,  and  the  two  churning  sticks.
+Udumbara  tree,  the  sacrificial  ladle  (sruva),  the  cup
+(/tamasa),  the  fuel,  and  the  two  churning  sticks.
 
-There  are  ten  kinds  of  village  (cultivated)  seeds, viz.  rice  and  barley  (brthiyav^s),  sesamum  and  kidneybeans  (tilamdshds),  millet  and  panic  seed  (a?«upriyangavas),  wheat  (godhhmds),  lentils  (mashrds),  pulse (khalvds),  and  vetches  (khalakulds  ®).  After  having
+There  are  ten  kinds  of  village  (cultivated)  seeds, viz.  rice  and  barley  (brthiyav^s),  sesamum  and  kidneybeans  (tilamdshds),  millet  and  panic  seed  (a?«upriyangavas),  wheat  (godhhmds),  lentils  (mashrds),  pulse
+(khalvds),  and  vetches  (khalakulds  ®).  After  having
 
 ^ The  Mantha-doctrine  with  the  pra;iadarjana.  Comm.
 
@@ -6958,7 +7306,8 @@ he  should  live  to  his  full  age,  then,  after  having  prepared boiled  ri
 cording to  the  rule  of  the  Sthdllp^ka  (pot-boiling), performed  the  preparation  of  the  Afya  (clarified butter*),  he  sacrifices  from  the  Sth4lipika  bit  by  bit, saying  ; ‘ This  is  for  Agni,  SvMid ! This  is  for  Anumati,  Sv^hd ! This  is  for  the  divine  Szyitri,  the  true creator,  Sv^hA !’  Having  sacrificed,  he  takes  out  the rest  of  the  rice  and  eats  it,  and  after  having  eaten, he  gives  it  to  his  wife.  Then  he  washes  his  hands, fills  a water-jar,  and  sprinkles  her  thrice  with  it, saying : ‘ Rise  hence,  O VixvAvasu  seek  another blooming  girl,  a wife  with  her  husband.'
 
 20.  Then  he  embraces  her,  and  says  : ‘ I am  Ama
-(breath),  thou  art  Sd  (speech)  ®.  Thou  art  Sd  (speech), I am  Ama  (breath).  I am  the  Sdman,  thou  art  the Rik  *.  I am  the  sky,  thou  art  the  earth.  Come,  let us  strive  together,  that  a male  child  may  be begotten  ®.'
+(breath),  thou  art  Sd  (speech)  ®.  Thou  art  Sd  (speech), I am  Ama  (breath).  I am  the  Sdman,  thou  art  the
+Rik  *.  I am  the  sky,  thou  art  the  earth.  Come,  let us  strive  together,  that  a male  child  may  be begotten  ®.'
 
 ^ Kzvwm  mpayitvS.
 
@@ -6975,13 +7324,15 @@ cording to  the  rule  of  the  Sthdllp^ka  (pot-boiling), performed  the  prepa
 VI  ADHyAyA,  4 BR^HMAiVA,  23.  221
 
 21.  AthAsyi  ArCl  vihipayati,  vi^hithA?»  dyAvApW-
-thivi  iti  tasyAm  artha/«  nish/Aya  mukhena  mukhaw sandhelya  trir  enAm  anulomim  ^ anumArsh/i,  Vish«ur yoniw  kalpayatu,  Tvash/d  r<ipA»i  piw^atu,  Asiw^tu Pra^Apatir  DhAtA  garbha^z  dadhatu  te.  Garbha»« dhehi  SintvAli,  garbhaw  dhehi  pmhush^uke,  garbhaw te  Afvinau  devAv  AdhattAm  pushkarasra^u.
+thivi  iti  tasyAm  artha/«  nish/Aya  mukhena  mukhaw sandhelya  trir  enAm  anulomim  ^ anumArsh/i,  Vish«ur yoniw  kalpayatu,  Tvash/d  r<ipA»i  piw^atu,  Asiw^tu
+Pra^Apatir  DhAtA  garbha^z  dadhatu  te.  Garbha»« dhehi  SintvAli,  garbhaw  dhehi  pmhush^uke,  garbhaw te  Afvinau  devAv  AdhattAm  pushkarasra^u.
 
 22.  Hira«mayl  ara«l  y^hyam  nirmanthatAm®  arvi-
 nau®,  tarn  te  garbhaz»  havAmahe*  da^ame  mAsi sAtave.  YathcignigarbhA  pmhivl,  yathi  dyaur  indre»a  garbhi«i,  vAyur  6\s^m  yathi  garbha  evaw garbha»«  dadhAmi  te  ’sAv  iti®.
 
 23.  Soshyantlm® adbhir  abhyukshati.  Yathivdjm^’
-pushkari«i»/  samiw^yati  sarvata^,  evA  te  garbha e^tu  sahAvaitu  ^rAyu^iA.  IndrasyAyaw?  vraga/u Viritak  sArga/a^  * saparwraya^  ®,  tarn  indra  nir^ahi garbhe«a  sAvarAzw  saheti.
+pushkari«i»/  samiw^yati  sarvata^,  evA  te  garbha e^tu  sahAvaitu  ^rAyu^iA.  IndrasyAyaw?  vraga/u
+Viritak  sArga/a^  * saparwraya^  ®,  tarn  indra  nir^ahi garbhe«a  sAvarAzw  saheti.
 
 was  an  old  proverbial  formula,  and  that  it  meant  originally  no  more than  ‘ I am  he,  and  thou  art  she.’  But  this  meaning  was  soon  forgotten. In  the  A"i^and.  Up.  I,  6,  i,  we  find  sS.  explained  as  earth, ama  as  fire  (Sacred  Books  of  the  East,  vol.  i,  p.  13).  In  the  Ait.
 BrShmawa  sS  is  explained  as  JRjk,  ama  as  S^man.  I have  therefore in  our  passage  also  followed  the  inteipretation  of  the  commentary, instead  of  rendering  it, ' I am  he,  and  thou  art  she ; thou  art  she, and  I am  he/
@@ -7008,11 +7359,15 @@ Savardm-  is  the  reading  given  by  Poley,  Roer,  A.  and  B.
 
 Bie/HADARAi^TYAKA-UPANISHAD.
 
-24  When  the  child  is  born,  he  prepares  the  fire, places  the  child  on  his  lap,  and  having  poured  prtshadS^a,  i.  e.  dadhi  (thick  milk)  mixed  with  ghrtta, (clarified  butter)  into  a metal  jug,  he  sacrifices  bit  by bit  of  that  pWshadA^a,  saying : ‘ May  I,  as  I increase in  this  my  house,  nourish  a thousand  ! May fortune  never  fail  in  his  race,  with  offspring  and cattle,  SvAhA!’
+24  When  the  child  is  born,  he  prepares  the  fire, places  the  child  on  his  lap,  and  having  poured  prtshadS^a,  i.  e.  dadhi  (thick  milk)  mixed  with  ghrtta,
+(clarified  butter)  into  a metal  jug,  he  sacrifices  bit  by bit  of  that  pWshadA^a,  saying : ‘ May  I,  as  I increase in  this  my  house,  nourish  a thousand  ! May fortune  never  fail  in  his  race,  with  offspring  and cattle,  SvAhA!’
 
 ‘ I offer  to  thee  in  my  mind  the  vital  breaths  which are  in  me,  SvAhA ! *
 
-‘ Whatever  ^ in  my  work  I have  done  too  much, or  whatever  I have  here  done  too  little,  may  the  wise Agni  Svish/ak;^/t  make  this  right  and  proper  for  us, Sv^hi ! ’
+‘ Whatever  ^ in  my  work  I have  done  too  much,
+or  whatever  I have  here  done  too  little,  may  the  wise
+Agni  Svish/ak;^/t  make  this  right  and  proper  for  us,
+Sv^hi ! ’
 
 25,  Then  putting  his  mouth  near  the  child’s right  ear,  he  says  thrice,  Speech,  speech®!  After
 
@@ -7027,7 +7382,8 @@ Weber)  writes:  nirgamyamdnamd/;;saperf  sd-avaraxabdava^yd,  ta;« sSvaraw  >^
 
 VI  ADHYAyA,  4 BR^HMAiVA,  28.  223
 
-that  he  pours  together  thick  milk,  honey,  and  clarified butter,  and  feeds  the  child  with  (a  ladle  of) pure  gold  S saying  : ‘ I give  thee  BhM,  I give  thee Bhuva^,  I give  thee  Sva^  Bhfir,  Bhuva^^,  Sva^,  I give  thee  all
+that  he  pours  together  thick  milk,  honey,  and  clarified butter,  and  feeds  the  child  with  (a  ladle  of) pure  gold  S saying  : ‘ I give  thee  BhM,  I give  thee
+Bhuva^,  I give  thee  Sva^  Bhfir,  Bhuva^^,  Sva^,  I give  thee  all
 
 26 ^ Then  he  gives  him  his  name,  saying:  ‘Thou art  Veda but  this  is  his  secret  name®.
 
@@ -7200,14 +7556,16 @@ C15]  ‘ Q.
 
 52.  Ambhiwi  from  Aditya,  the  Sun.
 
-As  coming  from  Aditya,  the  Sun,  these  pure* Ya^s  verses  have  been  proclaimed  by  Y^«avalkya  Va^saneya.
+As  coming  from  Aditya,  the  Sun,  these  pure*
+Ya^s  verses  have  been  proclaimed  by  Y^«avalkya  Va^saneya.
 
 * VaidabhMtputra,  M.  * BhSluktputra,  M.
 
 * Kdrjakcj’iputra  after  35  in  M.
 
 * They  are  called  jukldni,  white  or  pure,  because  they  are  not
-mixed  with  Brdhmawas,  avydmurdm  brdhmawena  (doshair  asanktr-«ani,  paurusheyatvadoshadvdrabhdvdd  ityarthaA).  Or  they  are  aydtaydmdni,  unimpaired.  Anandagiri  adds,  Pra^patim  drabhj'a Sdi^lviputraparyanta/w  (No.  36)  Vdigasaneyijdkhdsu  sarvdsv  eko vaxnra  itydha  samdnam  iti.  Dvivedagahga  says : Vd^jdkhdva/JMin-
+mixed  with  Brdhmawas,  avydmurdm  brdhmawena  (doshair  asanktr-«ani,  paurusheyatvadoshadvdrabhdvdd  ityarthaA).  Or  they  are  aydtaydmdni,  unimpaired.  Anandagiri  adds,  Pra^patim  drabhj'a
+Sdi^lviputraparyanta/w  (No.  36)  Vdigasaneyijdkhdsu  sarvdsv  eko vaxnra  itydha  samdnam  iti.  Dvivedagahga  says : Vd^jdkhdva/JMin-
 
 VI  ADHyAyA,  5 BRAH^IAiVA,  4.  227
 
@@ -7257,7 +7615,8 @@ UPANISHAD.
 
 FIRST  ADHYAYA.
 
-I.  The  Brahma-students  say : Is  Brahman  the cause ' ? Whence  are  we  born  ? Whereby  do  we live,  and  whither  do  we  go  ? O ye  who  know Brahman,  (tell  us)  at  whose  command  we  abide, whether  in  pain  or  in  pleasure  ?
+I.  The  Brahma-students  say : Is  Brahman  the cause ' ? Whence  are  we  born  ? Whereby  do  we live,  and  whither  do  we  go  ? O ye  who  know
+Brahman,  (tell  us)  at  whose  command  we  abide, whether  in  pain  or  in  pleasure  ?
 
 * This  translation  seems  the  one  which  -S'ahkara  himself  prefers,
 for  on  p.  277,  when  recapitulating,  he  says,  kim  brahma  karawam ahosvit  kSl^di.  In  comparing  former  translations,  whether  by Weber,  Roer,  Gough,  and  others,  it  will  be  seen  that  my  own  differs considerably  from  every  one  of  them,  and  differs  equally  from -Sankara’s  interpretation.  It  would  occupy  too  much  space  to  criticise former  translations,  nor  would  it  seem  fair,  considering  how long  ago  they  were  made,  and  how  imperfect  were  the  materials which  were  then  accessible.  All  I wish  my  readers  to  understand is  that,  if  I differ  from  my  predecessors,  I do  so  after  having  carefully examined  their  renderings.  Unfortunately,  Roer’s  edition  of both  the  text  and  the  commentary  is  often  far  from  correct.
@@ -7344,7 +7703,8 @@ I adhyAya,  ro.
 
 235
 
-Highest  Brahman,  and  in  it  there  is  the  triads  The Highest  Brahman  is  the  safe  support,  it  is  imperishable. The  Brahma-students*,  when  they  have  known what  is  within  this  (world),  are  devoted  and  merged in  the  Brahman,  free  from  birth  ®.
+Highest  Brahman,  and  in  it  there  is  the  triads  The
+Highest  Brahman  is  the  safe  support,  it  is  imperishable. The  Brahma-students*,  when  they  have  known what  is  within  this  (world),  are  devoted  and  merged in  the  Brahman,  free  from  birth  ®.
 
 8.  The  Lord  (ira)  supports  all  this  together,  the
 perishable  and  the  imperishable,  the  developed  and the  undeveloped.  The  (living)  self,  not  being  a lord, is  bound*,  because  he  has  to  enjoy  (the  fruits  of works) ; but  when  he  has  known  the  god  (deva),  he is  freed  from  all  fetters.
@@ -7397,7 +7757,8 @@ vidual soul,  or  rather  the  individual  souls.
 
 A blissful  state  in  the  Brahma-world,  which,  however,  is  not yet  perfect  freedom,  but  may  lead  on  to  it.  Thus  it  is  said  in  the •Sivadharmottara :
 
-Dhydndd  airvaryam  atulam  airvarydt  sukham  uttamam, (rndnena  tat  paritya^a  videho  muktim  dpnuydt.
+Dhydndd  airvaryam  atulam  airvarydt  sukham  uttamam,
+(rndnena  tat  paritya^a  videho  muktim  dpnuydt.
 
 * This  alone-ness,  kevalatvam,  is  produced  by  the  knowledge
 that  the  individual  self  is  one  with  the  divine  self,  and  that  both  the individual  and  the  divine  self  are  only  phenomenal  forms  of  the true  Self,  the  Brahman.
@@ -7713,9 +8074,12 @@ the  whole  world,  of  all  that  rests  and  of  all  that moves.
 19.  Grasping  without  hands,  hasting  without  feet,
 he  sees  without  eyes,  he  hears  without  ears.  He knows  what  can  be  known,  but  no  one  knows  him ; they  call  him  the  first,  the  great  person  (purusha).
 
-20^.  The  Self,  smaller  than  small,  greater  than great,  is  hidden  in  the  heart  of  the  creature.  A man who  has  left  all  grief  behind,  sees  the  majesty,  the Lord,  the  passionless,  by  the  grace  of  the  creator (the  Lord).
+20^.  The  Self,  smaller  than  small,  greater  than great,  is  hidden  in  the  heart  of  the  creature.  A man who  has  left  all  grief  behind,  sees  the  majesty,  the
+Lord,  the  passionless,  by  the  grace  of  the  creator
+(the  Lord).
 
-21^.  I know®  this  undecaying,  ancient  one,  the  self of  all  things,  being  infinite  and  omnipresent.  They declare  that  in  him  all  birth  is  stopped,  for  the Brahma-students  proclaim  him  to  be  eternal ^
+21^.  I know®  this  undecaying,  ancient  one,  the  self of  all  things,  being  infinite  and  omnipresent.  They declare  that  in  him  all  birth  is  stopped,  for  the
+Brahma-students  proclaim  him  to  be  eternal ^
 
 ‘ Cf.  Taitt.  Ar.  X,  12  (10),  p.  800;  Ka/^.  Up.  II,  20;  above, p.  II.  The  tran.slation  liad  to  be  slightly  altered,  because  the .Svetltvataras,  as  Taittiriyas,  read  akratum  for  akralu^,  and  ijam for  atmana//.
 
@@ -7735,7 +8099,8 @@ FOURTH  ADHYAyA.
 purpose^  by  means  of  his  power  (jakti)  produces endless  colours^,  in  whom  all  this  comes  together  in the  beginning,  and  comes  asunder  in  the  end — may he,  the  god,  endow  us  with  good  thoughts
 
 2.  That  (Self)  indeed  is  Agni  (fire),  it  is  Aditya
-(sun),  it  is  VAyu  (wind),  it  is  Aandramas  (moon) ; the same  also  is  the  starry  firmament'*,  it  is  Brahman (Hirawyagarbha),  it  is  water,  it  is  Pra§"Apati  (Vird^).
+(sun),  it  is  VAyu  (wind),  it  is  Aandramas  (moon) ; the same  also  is  the  starry  firmament'*,  it  is  Brahman
+(Hirawyagarbha),  it  is  water,  it  is  Pra§"Apati  (Vird^).
 
 3.  Thou  art  woman,  thou  art  man;  thou  art  youth,
 thou  art  maiden ; thou,  as  an  old  man,  totterest  ® along  on  thy  staff ; thou  art  born  with  thy  face  turned everywhere.
@@ -7800,7 +8165,10 @@ the  great  Lord  the  Mdyin  (maker) ; the  whole  world is  filled  with  what
 11.  If  a man  has  discerned  him,  who  being  one
 only,  rules  over  every  germ  (cause),  in  whom  all this  comes  together  and  comes  asunder  again,  who is  the  lord,  the  bestower  of  blessing,  the  adorable god,  then  he  passes  for  ever  into  that  peace.
 
-12^.  He,  the  creator  and  supporter  of  the  gods, Rudra,  the  great  seer,  the  lord  of  all,  who  saw^ Hirawyagarbha  being  born,  may  he  endow  us  with good  thoughts.
+12^.  He,  the  creator  and  supporter  of  the  gods,
+Rudra,  the  great  seer,  the  lord  of  all,  who  saw^
+Hirawyagarbha  being  born,  may  he  endow  us  with
+good  thoughts.
 
 13.  He  who  is  the  sovereign  of  the  gods,  he  in
 whom  all  the  worlds  ^ rest,  he  who  rules  over  all  twofooted  and  four-footed  beings,  to  that  god^  let  us sacrifice  an  oblation.
@@ -7833,7 +8201,8 @@ all  beings,  like  the  subtile  film  that  rises  from  out the  clarified  b
 Self*  always  dwelling  in  the  heart  of  man,  is  perceived by  the  heart,  the  soul,  the  mind® ; — they  who know  it  become  immortal.
 
 18.  When  the  light  has  risen®,  there  is  no  day,  no
-night,  neither  existence  nor  non-existence  ’ ; ^Siva (the  blessed)  alone  is  there.  That  is  the  eternal, the  adorable  light  of  Savitn®, — and  the  ancient wisdom  proceeded  thence.
+night,  neither  existence  nor  non-existence  ’ ; ^Siva
+(the  blessed)  alone  is  there.  That  is  the  eternal, the  adorable  light  of  Savitn®, — and  the  ancient wisdom  proceeded  thence.
 
 19.  No  one  has  grasped  him  above,  or  across,  or
 in  the  middle  There  is  no  image  of  him  whose name  is  Great  Glory.
@@ -7884,7 +8253,8 @@ V ADHYAYA,  3.
 
 FIFTH  ADHYAYA.
 
-T.  In  the  imperishable  and  infinite  Highest Brahman  ^ wherein  the  two,  knowledge  and  ignorance, are  hidden^,  the  one,  ignorance,  perishes the  other, knowledge,  is  immortal ; but  he  who  controls  both, knowledge  and  ignorance,  is  another  ^
+T.  In  the  imperishable  and  infinite  Highest
+Brahman  ^ wherein  the  two,  knowledge  and  ignorance, are  hidden^,  the  one,  ignorance,  perishes the  other, knowledge,  is  immortal ; but  he  who  controls  both, knowledge  and  ignorance,  is  another  ^
 
 2.  It  is  he  who,  being  one  only,  rules  over  every
 germ  (cause),  over  all  forms,  and  over  all  germs ; it is  he  who,  in  the  beginning,  bears ^ in  his  thoughts the  wise  son,  the  fiery,  whom  he  wishes  to  look  on® while  he  is  born^.
@@ -7967,7 +8337,8 @@ II®.  By  means  of  thoughts,  touching,  seeing,  and
 
 ® A.  and  B.  read  yu^yate.  A.  explains  yttg'yate  by  sambadhyate.  B.  explains  adyate  bhakshyate  tirobluttaA  kriyate.  .Sankara explains  rakshyate,  sawzrakshyate,  tattaddharman  atmany  adhyasySbhimanyate.
 
-® The  MSS.  vary  considerably.  Instead  of  mohair,  A.  and  B. read  homair.  They  read  gr^samhuvrish/ya  ^^tma.  A.  reads Stmavivr/'ddhi^anma,  B.  £itmanivmldha;^anmd.  A.  has  abhisamprapadye,  B.  abhisamprapadyate.  My  translation  follows  -Sankara, who  seems  to  have  read  dtmavivr/ddhijg'anma,  taking  the  whole  line
+® The  MSS.  vary  considerably.  Instead  of  mohair,  A.  and  B. read  homair.  They  read  gr^samhuvrish/ya  ^^tma.  A.  reads
+Stmavivr/'ddhi^anma,  B.  £itmanivmldha;^anmd.  A.  has  abhisamprapadye,  B.  abhisamprapadyate.  My  translation  follows  -Sankara, who  seems  to  have  read  dtmavivr/ddhijg'anma,  taking  the  whole  line
 
 C'5]  • S
 
@@ -8091,7 +8462,8 @@ no  one  is  seen  like  unto  him  or  better ; his  high power  is  revealed  
 of  his,  not  even  a sign  of  him^.  He  is  the  cause, the  lord  of  the  lords  of  tjie  organs  and  there  is  of him  neither  parent  nor  lord.
 
 10.  That  only  god  w'ho  spontaneously  covered
-liimself,  like  a spider,  with  threads  drawn  from the  first  cause  (pradhfina),  grant  us  entrance  into Brahman
+liimself,  like  a spider,  with  threads  drawn  from the  first  cause  (pradhfina),  grant  us  entrance  into
+Brahman
 
 1 1.  He  is  the  one  God,  hidden  in  all  beings,  all-
 
@@ -8111,7 +8483,8 @@ pervading,  the  self  within  all  beings,  watching  over all  works,  dwellin
 
 12^.  He  is  the  one  ruler  of  many  who  (seem  to act,  but  really  do)  not  act  ; he  makes  the  one  seed manifold.  The  wise  who  perceive  him  within  their ^ self,  to  them  belongs  eternal  happiness,  not  to  others.
 
-13  He  is  the  eternal  among  eternals,  the  thinker among  thinkers,  who,  though  one,  fulfils  the  desires of  many.  He  who  has  known  that  cause  which  is to  be  apprehended  by  6ankhya  (philosophy)  and Yoga  (religious  discipline),  he  is  freed  from  all fetters.
+13  He  is  the  eternal  among  eternals,  the  thinker among  thinkers,  who,  though  one,  fulfils  the  desires of  many.  He  who  has  known  that  cause  which  is to  be  apprehended  by  6ankhya  (philosophy)  and
+Yoga  (religious  discipline),  he  is  freed  from  all fetters.
 
 ' All  the  MSS.  seem  to  read  ^’etd,  not  /fettd.
 
@@ -8220,7 +8593,10 @@ First  Question.
 
 Adoration  to  the  Highest  Self!  Hari/5,  Om !
 
-1 . Suke.sas  ^ BharadvA^  and  ^Saivya  Satyakdma, and  Saurydya«in®  Gdrgya,  and  Kausalya^  A^valdyana,  and  Bh^rgava  Vaidarbhi®,  and  Kabandhin Kdtydyana,  these  were  devoted  to  Brahman,  firm  in Brahman,  seeking  for  the  Highest  Brahman.  They thought  that  the  venerable  Pippaldda  could  tell  them all  that,  and  they  therefore  took  fuel  in  their  hands (like  pupils),  and  approached  him.
+1 . Suke.sas  ^ BharadvA^  and  ^Saivya  Satyakdma, and  Saurydya«in®  Gdrgya,  and  Kausalya^  A^valdyana,  and  Bh^rgava  Vaidarbhi®,  and  Kabandhin
+Kdtydyana,  these  were  devoted  to  Brahman,  firm  in
+Brahman,  seeking  for  the  Highest  Brahman.  They thought  that  the  venerable  Pippaldda  could  tell  them all  that,  and  they  therefore  took  fuel  in  their  hands
+(like  pupils),  and  approached  him.
 
 2.  That  7?fshi  said  to  them : ‘ Stay  here  a year
 longer,  with  penance,  abstinence,  and  faith ; then you  may  ask  questions  according  to  your  pleasure, and  if  we  know  them,  we  shall  tell  you  all.’
@@ -8251,7 +8627,8 @@ was  desirous  of  creatures  (pr^d^).  He  performed penance  ^ and  having  pe
 5 The  sun  is  spirit,  matter  is  the  moon.  All this,  what  has  body  and  what  has  no  body,  is  matter, and  therefore  body  indeed  is  matter.
 
 6.  Now  Aditya,  the  sun,  when  he  rises,  goes
-toward  the  East,  and  thus  receives  the  Eastern spirits  into  his  rays.  And  when  he  illuminates  the South,  the  West,  the  North,  the  Zenith,  the  Nadir, the  intermediate  quarters,  and  everything,  he  thus receives  all  spirits  into  his  rays.
+toward  the  East,  and  thus  receives  the  Eastern spirits  into  his  rays.  And  when  he  illuminates  the
+South,  the  West,  the  North,  the  Zenith,  the  Nadir, the  intermediate  quarters,  and  everything,  he  thus receives  all  spirits  into  his  rays.
 
 7.  Thus  he  rises,  as  Vaixvdnara,  (belonging  to  all
 men,)  assuming  all  forms,  as  spirit,  as  fire.  This has  been  said  in  the  following  verse :
@@ -8292,7 +8669,8 @@ spirit,  its  night  matter.  Those  who  unite  in  love by  day  waste  their 
 14.  Food  is  Pra^apati,  Hence  proceeds  seed,
 and  from  it  these  creatures  are  born.
 
-*15.  Those  therefore  who  observe  this  rule  of Pra^dpati  (as  laid  down  in  § 13),  produce  a pair, and  to  them  belongs  this  Brahma-world  here  *.  But
+*15.  Those  therefore  who  observe  this  rule  of
+Pra^dpati  (as  laid  down  in  § 13),  produce  a pair, and  to  them  belongs  this  Brahma-world  here  *.  But
 
 * Rig-veda  I,  164, 12,  We  ought  to  read  upare  vi^akshawam.
 
@@ -8341,7 +8719,10 @@ II  QUESTION,  lO.
 as  he  went  out,  all  the  others  went  out,  and  as  he returned,  all  the  others  returned.  As  bees  go  out when  their  queen  ^ goes  out,  and  return  when  she returns,  thus  (did)  speech,  mind,  eye,  and  ear ; and, being  satisfied,  they  praise  Prdwa,  saying :
 
 5.  He  is  Agni  (fire),  he  shines  as  SArya  (sun),
-he  is  Pa^nya  (rain),  the  powerful  (Indra),  he  iS Vdyu  (wind),  he  is  the  earth,  he  is  matter,  he  is God — he  is  what  is  and  what  is  not,  and  what is  immortal.
+he  is  Pa^nya  (rain),  the  powerful  (Indra),  he  iS
+Vdyu  (wind),  he  is  the  earth,  he  is  matter,  he  is
+God — he  is  what  is  and  what  is  not,  and  what
+is  immortal.
 
 6.  As  spokes  in  the  nave  of  a wheel,  everything
 is  fixed  in  Prawa,  the  verses  of  the  /?/g-veda,  Ya^rveda,  Sdma-veda,  the  sacrifice,  the  Kshatriyas,  and the  Brdhmans.
@@ -8369,7 +8750,8 @@ these  creatures  of  thine  are  delighted  *,  hoping  that there  will  be  f
 
 2^6  PRA<S^A-UPANISHAD.
 
-1 1.  Thou  art  a Vrdtya  O Pr4«a,  the  only  Rishx the  consumer  of  everything,  the  good  lord.  We  are the  givers  of  what  thou  hast  to  consume,  thou,  O M^tarijva  ®,  art  our  father.
+1 1.  Thou  art  a Vrdtya  O Pr4«a,  the  only  Rishx the  consumer  of  everything,  the  good  lord.  We  are the  givers  of  what  thou  hast  to  consume,  thou,  O
+M^tarijva  ®,  art  our  father.
 
 12.  Make  propitious  that  body  of  thine  which
 dwells  in  speech,  in  the  ear,  in  the  eye,  and  which pervades  the  mind ; do  not  go  away !
@@ -8403,13 +8785,15 @@ Ill  QUESTION,  6.
 spread  out  over  it  (the  Brahman)  By  the  work  of the  mind  “ does  it  come  into  this  body.
 
 4.  As  a king  commands  officials)  saying  to  them  ;
-Rule  these  villages  Or  those,  so  does  that  Pra«a (spirit)  dispose  the  other  prd«as,  each  for  their separate  work.
+Rule  these  villages  Or  those,  so  does  that  Pra«a
+(spirit)  dispose  the  other  prd«as,  each  for  their separate  work.
 
 5.  The  Apina  (the  down-breathing)  in  ‘the  organs
 of  excretion  and  generation;  the  Yxknz.  himself dwells  in  eye  and  ear,  passing  through  mouth  and nose.  In  the  middle  is  the  Samdna®  (the  onbreathing)  ; it  carries  what  has  been  sacrificed  as food  equally  (over  the  body),  and  the  seven  lights proceed  from  it.
 
 6.  The  Self^  is  in  the  heart.  There  are  the  loi
-arteries,  and  in  each  of  them  there  are  a hundred (smaller  veins),  and  for  each  of  these  "branches there  are  72,000®.  In  these  theVydna(the  backbreathing)  moves.
+arteries,  and  in  each  of  them  there  are  a hundred
+(smaller  veins),  and  for  each  of  these  "branches there  are  72,000®.  In  these  theVydna(the  backbreathing)  moves.
 
 ^ Over  Brahman,  i.  e.  the  Self,  the  parama  purusha,  the  akshara, the  satya.  The  pra«a  being  called  a shadow,  is  thereby  implied  to be  unreal  (anrfta).  .Sankara.
 
@@ -8429,7 +8813,9 @@ PRA5^A-UPANISHAD.
 breathing)  leads  (us)  upwards  to  the  good  world  by good  work,  to  the  bad  world  by  bad  work,  to  the world  of  men  by  both.
 
 8.  The  sun  rises  as  the  external  Prdwa,  for  it
-assists  the  Pra«a  in  the  eye  The  deity  that  exists m the  eafth,  is  there  in  support  of  man’s  Apina (down-breathing).  The  ether  between  (sun  and earth)  is  the  Samdna  (on-breathing),  the  air  is  Vydna (back-breathing).
+assists  the  Pra«a  in  the  eye  The  deity  that  exists m the  eafth,  is  there  in  support  of  man’s  Apina
+(down-breathing).  The  ether  between  (sun  and earth)  is  the  Samdna  (on-breathing),  the  air  is  Vydna
+(back-breathing).
 
 9.  Light  is  the  Uddna  (out-breathing),  and  there-
 fore he  whose  light  has  gone  out  comes  to  a new birth'  with  his  senses  absorbed  in  the  mind.
@@ -8468,7 +8854,8 @@ sun,  when  it  sets,  are  gathered  up  in  that  disc  of light,  and  as  th
 Therefore  at  that  time  that  man  does  not  hear,  see, smell,  taste,  touch,  he  does  not  speak,  he  does  not take,  does  not  enjoy,  does  not  evacuate,  does  not move  about.  He  sleeps,  that  is  what  people  say.
 
 3.  The  fires  of  the  prAwas  are,  as  it  were  awake
-in  that  town  (the  body).  The  Apana  is  the  Girhapatya  fire,  the  Vyana  the  Anvdharyapa/C’ana  fire ; and because  it  is  taken  out  of  the  Garhapatya  fire,  which is  fire  for  taking  out“,  therefore  the  Prd«a  is  the Ahavaniya  fire  \
+in  that  town  (the  body).  The  Apana  is  the  Girhapatya  fire,  the  Vyana  the  Anvdharyapa/C’ana  fire ; and because  it  is  taken  out  of  the  Garhapatya  fire,  which is  fire  for  taking  out“,  therefore  the  Prd«a  is  the
+Ahavaniya  fire  \
 
 ’ See  note  to  verse  5.  ® We  ought  to  read  agnaya  iva.
 
@@ -8483,7 +8870,8 @@ Now  the  ApSna  is  identified  with  the  Gfirhapatya  fire,  no  reason bein^
 PRASiVA-UPANiSHAD.
 
 4.  Because  it  carries  equally  these  two  oblations,
-the  out-breathing  and  the  in-breathing,  the  Samina is  he  (the  Hotri  priest)  ^ The  mind  is  the  sacrificer,  the  Uddna  is  the  reward  of  the  sacrifice,  and it  leads  the  sacrificer  every  day  (in  deep  sleep)  to Brahman.
+the  out-breathing  and  the  in-breathing,  the  Samina is  he  (the  Hotri  priest)  ^ The  mind  is  the  sacrificer,  the  Uddna  is  the  reward  of  the  sacrifice,  and it  leads  the  sacrificer  every  day  (in  deep  sleep)  to
+Brahman.
 
 5.  There  that  god®  (the  mind)  enjoys  in  sleep
 greatness.  What  has  been  seen,  he  ® sees  again  ;
@@ -8519,7 +8907,8 @@ perceives,  conceives,  acts,  he  whose  essence  is  knowledge S the  person, 
 (what  is)  the  highest  and  indestructible,  hcf  without a shadow,  without  a body,  without  colour,  bright, — yes,  O friend,  he  who  knows  it,  becomes  all-knowing, becomes  all.  On  this  there  is  this  KS’loka  :
 
 11.  He,  O friend,  who  knows  that  indestructible
-being  wherein  the  true  knower,  the  vital  spirits (pri«as),  together  with  all  the  powers  (deva),  and the  elements  rest,  he,  being  all-knowing,  has  penetrated all.’
+being  wherein  the  true  knower,  the  vital  spirits
+(pri«as),  together  with  all  the  powers  (deva),  and the  elements  rest,  he,  being  all-knowing,  has  penetrated all.’
 
 Fifth  Question.
 
@@ -8581,7 +8970,8 @@ Sixth  Question.
 
 1 . Then  Suke^as  Bhiradvi^  asked  him,  saying :
 
-‘ Sir,  Hirawyandbha,  the  prince  of  Kosali^,  came  to me  and  asked  this  question : Do  you  know  the person  of  sixteen  parts,  O Bharadv^fa  ? I said  to the  prince : I do  not  know  him ; if  I knew  him, how  should  I not  tell  you  ? Surely,  he  who  speaks what  is  untrue  withers  away  to  the  very  root ; therefore  I will  not  say  what  is  untrue.  Then  he mounted  his  chariot  and  went  away  silently.  Now I ask  you,  where  is  that  person  ? ’
+‘ Sir,  Hirawyandbha,  the  prince  of  Kosali^,  came  to me  and  asked  this  question : Do  you  know  the person  of  sixteen  parts,  O Bharadv^fa  ? I said  to the  prince : I do  not  know  him ; if  I knew  him, how  should  I not  tell  you  ? Surely,  he  who  speaks what  is  untrue  withers  away  to  the  very  root ; therefore  I will  not  say  what  is  untrue.  Then  he mounted  his  chariot  and  went  away  silently.  Now
+I ask  you,  where  is  that  person  ? ’
 
 2.  He  replied ; ‘Friend,  that  person  is  here  within
 the  body,  he  in  whom  these  sixteen  parts  arise.
@@ -8632,7 +9022,8 @@ See  before,  p.  259.
 
 “ Cf.  Mu«^f.  Up.  IV,  2,  8 ; A'Aand,  Up.  VIII,  10.
 
-M A I T R A Y A A^A-B  R A H M AA^A-U PAN  IS  HAD.
+M A I T R A Y A A^A-B  R A H M AA^A-
+U PAN  IS  HAD.
 
 maitrAyati/a-brAhma^va-
 
@@ -8667,9 +9058,11 @@ MAITRlYAiVA-BRAHMAiVA-UPANISnAD.
 
 like  a fire  without  smoke.  He  said  to  the  King : ‘ Rise,  rise ! Choose  a boon !'
 
-The  King,  bowing  before  him,  said : ‘ O Saint,  I know  not  the  Self,  thou  knowest  the  essence  (of  the Self).  We  have  heard  so.  Teach  it  us.'
+The  King,  bowing  before  him,  said : ‘ O Saint,  I know  not  the  Self,  thou  knowest  the  essence  (of  the
+Self).  We  have  heard  so.  Teach  it  us.'
 
-5tlkAyanya  replied : ‘ This  was  achieved  of  yore  ; . but  what  thou  askest  is  difficult  to  obtain  O Aikshvdka,  choose  other  pleasures.’
+5tlkAyanya  replied : ‘ This  was  achieved  of  yore  ; . but  what  thou  askest  is  difficult  to  obtain  O
+Aikshvdka,  choose  other  pleasures.’
 
 The  King,  touching  the  Saint’s  feet  with  his  head, recited  this  Githd ;
 
@@ -8697,7 +9090,9 @@ I PRAPAr//AKA,  4.
 
 28^
 
-growing  and  decaying.  And  what  of  these  ? There are  other  great  ones,  mighty  wielders  of  bows,  rulers of  empires,  Sudyumna,  Bhflridyumna,  Indradyumna, Kuyalay^fva,  YauvanS.Jva,  Vadhrya^va,  A^vapati^, 6ajabindu,  Haru^andra,  Ambarisha^,  Nahusha, Andnata,  •Sarydti,  Yayati,  Anara^ya  Ukshasena &c.,  and  kings  such  as  Marutta,  Bharata*{Daushyanti),  and  others,  who  before  the  eyes  of  their  whole family  surrendered  the  greatest  happiness,  and passed  on  from  this  world  to  that.  And  what  of these  ? There  are  other  great  ones.  We  see  the destruction®  of  Gandharvas,  Asuras®.,  Yakshas,  Rdkshasas,  Bhtltas,  Gawas,  Pi.?d>6as,  snakes,  and  vampires. And  what  of  these  ? There  is  the  drying up  of  other  great  oceans,  the  falling  of  mountains, the  moving  of  the  pole-star,  the  cutting  of  the  windropes  (that  hold  the  stars),  the  submergence  of  the earth,  and  the  departure  of  the  gods  (suras)  from their  place.  In  such  a world  as  this,  what  is  the use  of  the  enjoyment  of  pleasures,  if  he  who  has fed  on  them  is  seen®  to  return  (to  this  world)  again
+growing  and  decaying.  And  what  of  these  ? There are  other  great  ones,  mighty  wielders  of  bows,  rulers of  empires,  Sudyumna,  Bhflridyumna,  Indradyumna,
+Kuyalay^fva,  YauvanS.Jva,  Vadhrya^va,  A^vapati^, 6ajabindu,  Haru^andra,  Ambarisha^,  Nahusha,
+Andnata,  •Sarydti,  Yayati,  Anara^ya  Ukshasena &c.,  and  kings  such  as  Marutta,  Bharata*{Daushyanti),  and  others,  who  before  the  eyes  of  their  whole family  surrendered  the  greatest  happiness,  and passed  on  from  this  world  to  that.  And  what  of these  ? There  are  other  great  ones.  We  see  the destruction®  of  Gandharvas,  Asuras®.,  Yakshas,  Rdkshasas,  Bhtltas,  Gawas,  Pi.?d>6as,  snakes,  and  vampires. And  what  of  these  ? There  is  the  drying up  of  other  great  oceans,  the  falling  of  mountains, the  moving  of  the  pole-star,  the  cutting  of  the  windropes  (that  hold  the  stars),  the  submergence  of  the earth,  and  the  departure  of  the  gods  (suras)  from their  place.  In  such  a world  as  this,  what  is  the use  of  the  enjoyment  of  pleasures,  if  he  who  has fed  on  them  is  seen®  to  return  (to  this  world)  again
 
 ^ M.  carries  on  ajvapatijajabinduharij^andrambarisha.
 
@@ -8724,7 +9119,8 @@ and  again!  Deign  therefore  to  take  me  out!  In this  world  I am  like  a
 Second  PrapAt^taka.
 
 1.  Then  the  Saint  6'AkAyanya,  well  pleased,  said
-to  the  King : ‘ Great  King  Brfhadratha,  thou  banner of  the  race  of  IkshvAku,  quickly  obtaining  a knowledge of  Self,  thou  art  happy,  and  art  renowned  by the  name  of  Marut,  the  wind  K This  indeed  is  thy SelfV
+to  the  King : ‘ Great  King  Brfhadratha,  thou  banner of  the  race  of  IkshvAku,  quickly  obtaining  a knowledge of  Self,  thou  art  happy,  and  art  renowned  by the  name  of  Marut,  the  wind  K This  indeed  is  thy
+SelfV
 
 ‘ Which  O Saint,’  said  the  King.
 
@@ -8752,7 +9148,8 @@ II  PRAPAraAKA,  4.
 
 2gt
 
-light  comes  forth  in  his  own  form,  he  is  the  Self  ^ (thus  said  ►S’Akdyanya) ; this  is  the  immortal,  the fearless,  this  is  Brahman.’
+light  comes  forth  in  his  own  form,  he  is  the  Self  ^
+(thus  said  ►S’Akdyanya) ; this  is  the  immortal,  the fearless,  this  is  Brahman.’
 
 3.  ‘ Now  then  this  is  the  science  of  Brahman,  and
 the  science  of  all  Upanishads,  O King,  which  was told  us  by  the  Saint  Maitri  \ I shall  tell  it  to  thee  :
@@ -8785,7 +9182,9 @@ They  said : ‘ O Saint,  How  has  this  been  made intelligent  by  such  a b
 5.  ‘ That  Self  which  is  very  small,  invisible,  in-
 comprehensible, called  Purusha,  dwells  of  his  own
 
-• will  here  in  part®;  just  as  a man  who  is  fast  asleep awakes  of  his  own  will  ®.  And  this  part  (of  the  Self) which  is  entirely  intelligent,  reflected  in  man  (as  the sun  in  different  vessels  of  water),  knowing  the  body (kshetra^wa),  attested  by  his  conceiving,  willing,  and believing is  Pra^Apati  (lord  of  creatures),  called Vii'va.  By  him,  the  intelligent,  is  this  body  made intelligent,  and  he  is  the  driver  thereof.’
+• will  here  in  part®;  just  as  a man  who  is  fast  asleep awakes  of  his  own  will  ®.  And  this  part  (of  the  Self) which  is  entirely  intelligent,  reflected  in  man  (as  the sun  in  different  vessels  of  water),  knowing  the  body
+(kshetra^wa),  attested  by  his  conceiving,  willing,  and believing is  Pra^Apati  (lord  of  creatures),  called
+Vii'va.  By  him,  the  intelligent,  is  this  body  made intelligent,  and  he  is  the  driver  thereof.’
 
 They  said  to  him : ‘ O Saint  if  this  has  been made  intelligent  by  such  a being  as  this,  which  has no  desires,  and  if  he  is  the  driver  thereof,  how  was it  ?’  He  answered  them  and  said  :
 
@@ -8814,7 +9213,10 @@ II  PKAPArHAKA,  6.
 
 creatures.  He  looked  on  them  and  saw  they  were, like  a stone,  without  understanding,  and  standing like  a lifeless  post.  He  had  no  happiness.  He thought,  I shall  enter*  within,  that  they  may  awake.
 Making  himself  like  air  (vdyu)*  he  entered  within.
-Being  one,  he  could  not  do  it.  Then  dividing  himself fivefold,  he  is  called  PrAwa,  ApAna,  "Barndna, Uddna,  Vydna.  Now  that®  air  which  rises  upwards, is  Prd«a.  That  which  moves  downwards, is  Apana.  That  by  which  these  two  are  supposed to  be  held,  is  Vyfina.  That^  which  carries  the grosser  material  of  food  to  the  ApSna,  and  brings the  subtler  material  to  each  limb,  has  the  name Samdna.  [After  these  (Prawa, Apdna, Samana)  comes the  work  of  the  Vydna,  and  between  them  (the  Prdwa, Apana,  and  Samdna  on  one  side  and  the  Vydna  on the  other)  comes  the  rising  of  the  Udana.]  That which  brings  up  or  carries  down®  what  has  been drunk  and  eaten,  is  the  Uddna®.
+Being  one,  he  could  not  do  it.  Then  dividing  himself fivefold,  he  is  called  PrAwa,  ApAna,  "Barndna,
+Uddna,  Vydna.  Now  that®  air  which  rises  upwards, is  Prd«a.  That  which  moves  downwards, is  Apana.  That  by  which  these  two  are  supposed to  be  held,  is  Vyfina.  That^  which  carries  the grosser  material  of  food  to  the  ApSna,  and  brings the  subtler  material  to  each  limb,  has  the  name
+Samdna.  [After  these  (Prawa, Apdna, Samana)  comes the  work  of  the  Vydna,  and  between  them  (the  Prdwa,
+Apana,  and  Samdna  on  one  side  and  the  Vydna  on the  other)  comes  the  rising  of  the  Udana.]  That which  brings  up  or  carries  down®  what  has  been drunk  and  eaten,  is  the  Uddna®.
 
 Now  the  Upaw^^u- vessel  (or  prd«a)  depends  on the  A ntarydma- vessel  (apdna)  and  the  Antarydma-
 
@@ -8837,7 +9239,10 @@ Here  the  commentator  explains  that  the  pra;ja  and  apSna,  the  upbreathi
 
 vessel  (apina)  on  the  UpA»^5u-vessel  ^ (prA«a),  and between  these  two  the  self-resplendent  (Self)  produced heat^.  This  heat  is  the  purusha  (person), and  this  purusha  is  Agni  VaijvAnara.  And  thus it  is  said  elsewhere  ® : “ Agni  Vai^vAnara  is  the  fire within  man  by  which  the  food  that  is  eaten  is  cooked, i.e.  digested.  Its  noise  is  that  which  one  hears,  if one  covers  one’s  ears.  When  a man  is  on  the  point of  departing  this  life,  he  does  not  hear  that  noise.”
 
-Now  he^,  having  divided  himself  fivefold.  Is hidden  in  a secret  place  (buddhi),  assuming  the nature  of  mind,  having  the  pra^/as  as  his  body,  resplendent, having  true  concepts,  and  free  like  ether Feeling  even  thus  that  he  has  not  attained  his  object, he  thinks  from  within  the  interior  of  the  heart  ®, “ Let  me  enjoy  objects,”  Therefore,  having  first broken  open  these  five  apertures  (of  the  senses),  he enjoys  the  objects  by  means  of  the  five  reins.  This means  that  these  perceptive  organs  (ear,  skin, eye,  tongue,  nose)  are  his  reins ; the  active  organs (tongue  (for  speaking),  hands,  feet,  anus,  generative organ)  his  horses ; the  body  his  chariot,  the  mind the  charioteer,  the  whip  being  the  temperament.
+Now  he^,  having  divided  himself  fivefold.  Is hidden  in  a secret  place  (buddhi),  assuming  the nature  of  mind,  having  the  pra^/as  as  his  body,  resplendent, having  true  concepts,  and  free  like  ether
+Feeling  even  thus  that  he  has  not  attained  his  object, he  thinks  from  within  the  interior  of  the  heart  ®,
+“ Let  me  enjoy  objects,”  Therefore,  having  first broken  open  these  five  apertures  (of  the  senses),  he enjoys  the  objects  by  means  of  the  five  reins.  This means  that  these  perceptive  organs  (ear,  skin, eye,  tongue,  nose)  are  his  reins ; the  active  organs
+(tongue  (for  speaking),  hands,  feet,  anus,  generative organ)  his  horses ; the  body  his  chariot,  the  mind the  charioteer,  the  whip  being  the  temperament.
 Driven  by  that  whip,  this  body  goes  round  like  the
 
 'Two  sacrificial  vessels  (graha)  placed  on  cither  side  of  the  stone on  which  the  Soma  is  squeezed,  and  here  compared  to  the  Prdwa and  Apana,  l>etwcen  which  the  Self  (feitanyatma)  assumes  heat.
@@ -8862,11 +9267,13 @@ wheel  driven  by  the  potter.  This  body  is  made intelligent,  and  he  is 
 
 This  ^ is  indeed  the  Self,  who  seeming  to  be  filled with  desires,  and  seeming  to  be  overcome  ® by  bright or  dark  fruits  of  action,  wanders  about  in  every
 * body  (himself  remaining  free).  Because  he  is  not
-manifest,  because  he  is  infinitely  small,  because  h^ is  invisible,  because  he  cannot  be  grasped,  because he  is  attached  to  nothing,  therefore  he,  seeming  to be  changing,  an  agent  in  that  which  is  not  (praknti), is  in  reality  not  an  agent  and  unchanging.  He  is pure,  firm,  stable,  undefiled  unmoved,  free  from desire,  remaining  a spectator,  resting  in  himself Having  concealed  himself  in  the  cloak  of  the  three qualities  he  appears  as  the  enjoyer  of  Wta,  as  the enjoyer  of  rita.  (of  his  good  works).’  •
+manifest,  because  he  is  infinitely  small,  because  h^ is  invisible,  because  he  cannot  be  grasped,  because he  is  attached  to  nothing,  therefore  he,  seeming  to be  changing,  an  agent  in  that  which  is  not  (praknti), is  in  reality  not  an  agent  and  unchanging.  He  is pure,  firm,  stable,  undefiled  unmoved,  free  from desire,  remaining  a spectator,  resting  in  himself
+Having  concealed  himself  in  the  cloak  of  the  three qualities  he  appears  as  the  enjoyer  of  Wta,  as  the enjoyer  of  rita.  (of  his  good  works).’  •
 
 Third  PRAPAr/MKA.
 
-I.  The  Vdlakhilyas  said  to  Pra^Apati  Kratu; ‘ O Saint,  if  thou  thus  showest  the  greatness  of  that Self,  then  who  is  that  other  different  one,  also  called Self*,  who  really  overcome  by  bright  and  dark fruits  of  action,  enters  on  a good  or  bad  birth  ?
+I.  The  Vdlakhilyas  said  to  Pra^Apati  Kratu; ‘ O Saint,  if  thou  thus  showest  the  greatness  of  that
+Self,  then  who  is  that  other  different  one,  also  called Self*,  who  really  overcome  by  bright  and  dark fruits  of  action,  enters  on  a good  or  bad  birth  ?
 
 * M.  reads : Sa  vd  esha  atmeti  horann  iva  sitdsitai//.  This  seems
 better  than  manti  kavaya/i,  which  hardly  construes.
@@ -8883,7 +9290,9 @@ C96  MAITRAVAiVA-BRAlIMAiVA-UPANISHAD.
 Downward  or  upward  is  his  course*,  and  overcome by  the  pairs  (distinction  between  hot  and  cold,  pleasure and  pain,  &c.)  he  roams  about^’
 
 2.  Pra^pati  Kratu  replied  : ‘There  is  indeed  that
-other®  different  one,  called  the  elemental  Self  (BhAtdtmA),  who,  overcome  by  bright  and  dark  fruits  of •action,  enters  on  a good  or  bad  birth  : downward  or upward  is  his  course,  and  overcome  by  the  pairs  he roams  about.  And  this  is  his  explanation  : The  five Tanmdtras*  (sound,  touch,  form,  taste,  smell)  are called  Bhfita;  also  the  five  Mahabhfitas  (gross  elements) are  called  Bhfita.  Then  the  aggregate®  of  all these  is  called  jarlra,  body®.  And  lastly  he  of  whom it  was. said  that  he  dwelt  in  the  body*,  he  is  called BhfitAtmA,  the  elemental  Self.  Thus  his  immortal Self®  is  .like  a drop  of  water  on  a lotus  leaf®,  and he  himself  is  overcome  by  the  qualities  of  nature.
+other®  different  one,  called  the  elemental  Self  (BhAtdtmA),  who,  overcome  by  bright  and  dark  fruits  of •action,  enters  on  a good  or  bad  birth  : downward  or upward  is  his  course,  and  overcome  by  the  pairs  he roams  about.  And  this  is  his  explanation  : The  five
+Tanmdtras*  (sound,  touch,  form,  taste,  smell)  are called  Bhfita;  also  the  five  Mahabhfitas  (gross  elements) are  called  Bhfita.  Then  the  aggregate®  of  all these  is  called  jarlra,  body®.  And  lastly  he  of  whom it  was. said  that  he  dwelt  in  the  body*,  he  is  called BhfitAtmA,  the  elemental  Self.  Thus  his  immortal
+Self®  is  .like  a drop  of  water  on  a lotus  leaf®,  and he  himself  is  overcome  by  the  qualities  of  nature.
 Then’®,  because  he  is  thus  overcome,  he  becomes bewildered,  and  because  he  is  bewildered,  he  saw not  the  creator,  the  holy  Lord,  abiding  within himself.  Carried  along  by  the  waves  of  the  qualities”, darkened  in  his  imaginations,  unstable,  fickle,
 
 ^ M.  reads  here  and  afterwards  avakam  hrdhvaw  va  gatidvandvai^.
@@ -8913,7 +9322,8 @@ crippled,  full  of  desires,  vacillating,  he  enters  into belief,  believing
 They  asked  : ‘ Which  is  it  ?’  And  he  answered them :
 
 3.  ‘ This  also  has  elsewhere  been  said : He  v/ho
-acts,  is  the  elemental  Self ; he  who  causes  to  act  by means  of  the  organs*,  is  the  inner  man  (anta/Jpurusha).  Now  as  even  a ball  of  iron,  pervaded  (overcome) by  fire,  and  hammered  by  smiths,  becomes manifold  (assumes  different  forms,  such  as  crooked, round,  large,  small®),  thus  the  elemental  Self,  pervaded (overcome)  by  the  inner  man,  and  hammered by  the  qualities,  becomes  manifold^.  And  the  four tribes  (mammals,  birds,  &c.),  the  fourteen  worlds (Bhfir,  &c.),  with  all  the  number  of  beings,  multiplied eighty-four  times®,  all  this  appears  as  manifoldness. And  those  multiplied  things  are  impelled  by man  (puru.sha)  as  the  wheel  by  the  potter®.  And  as when  the  ball  of  iron  is  hammered,  the  fire  is  not overcome,  so  the  (inner)  man  is  not  overcome,  but the  elemental  Self  is  overcome,  because  it  has  united itself  (with  the  elements).
+acts,  is  the  elemental  Self ; he  who  causes  to  act  by means  of  the  organs*,  is  the  inner  man  (anta/Jpurusha).  Now  as  even  a ball  of  iron,  pervaded  (overcome) by  fire,  and  hammered  by  smiths,  becomes manifold  (assumes  different  forms,  such  as  crooked, round,  large,  small®),  thus  the  elemental  Self,  pervaded (overcome)  by  the  inner  man,  and  hammered by  the  qualities,  becomes  manifold^.  And  the  four tribes  (mammals,  birds,  &c.),  the  fourteen  worlds
+(Bhfir,  &c.),  with  all  the  number  of  beings,  multiplied eighty-four  times®,  all  this  appears  as  manifoldness. And  those  multiplied  things  are  impelled  by man  (puru.sha)  as  the  wheel  by  the  potter®.  And  as when  the  ball  of  iron  is  hammered,  the  fire  is  not overcome,  so  the  (inner)  man  is  not  overcome,  but the  elemental  Self  is  overcome,  because  it  has  united itself  (with  the  elements).
 
 ^ M.  reads  aham  so  matnedam.  * M.  anta>5kara«ai>6.
 
@@ -8962,7 +9372,9 @@ By  these  he  is  filled,  by  these  he  is  overcome, and  therefore  this  e
 Fourth  Prapatitaka.
 
 1.  The  Vdlakhilyas,  whose  passions  were  subdued,
-approached  him  full  of  amazement  and  said : ‘ O Saint,  we  bow  before  thee ; teach  thou,*  for  thou art  the  way,  and  there  is  no  other  for  us.  What process  is  there  for  the  elemental  Self,  by  which, after  leaving  this  (identity  with  the  elemental  body), he  obtains  union*  with  the  (true)  Self?’  Pra^pati Kratu  said  to  them  :
+approached  him  full  of  amazement  and  said : ‘ O
+Saint,  we  bow  before  thee ; teach  thou,*  for  thou art  the  way,  and  there  is  no  other  for  us.  What process  is  there  for  the  elemental  Self,  by  which, after  leaving  this  (identity  with  the  elemental  body), he  obtains  union*  with  the  (true)  Self?’  Pra^pati
+Kratu  said  to  them  :
 
 2.  ‘It  has  been  said  elsewhere : Like  the  waves
 in  large  rivers,  that  which  has  been  done  before,  cannot be  turned  back,  and,  like  the  tide  of  the  sea,  the approach  of  death  is  hard  to  stem.  Bound®  by  the fetters  of  the  fruits  of  good  and  evil,  like  a cripple ; without  freedom,  like  a man  in  prison ; beset  by  many fears,  like  one  standing  before  Yama  (the  judge  of
@@ -9025,11 +9437,16 @@ mas,  but  he  must  have  obeyed  them  first,  before  he  can  become  a real
 MAITRAvAiVA-BRAnMAiVA-UPANISHAD.
 
 5.  The  VAlakhilyas  said : ‘ O Saint,  thou  art  the
-teacher,  thou  art  the  teacher  What  thou  hast  said, has  been  properly  laid  up  in  our  mind.  Now  answer us  a further  question : Agni,  VAyu,  Aditya,  Time (kala)  which  is  Breath  (prA«a^),  Food  (anna),Brahmd^ Rudra,  Vish«u,  thus  do  some  meditate  on  one,  some on  another.  Say  which  of  these  is  the  best  for  us.’
+teacher,  thou  art  the  teacher  What  thou  hast  said, has  been  properly  laid  up  in  our  mind.  Now  answer us  a further  question : Agni,  VAyu,  Aditya,  Time
+(kala)  which  is  Breath  (prA«a^),  Food  (anna),Brahmd^
+Rudra,  Vish«u,  thus  do  some  meditate  on  one,  some on  another.  Say  which  of  these  is  the  best  for  us.’
 He  said  to  them;
 
 6.  ‘ These  are  but  the  chief  manifestations  of  the
-highest,  the  immortal,  the  incorporeal  Brahman.  He who  is  devoted  to  one,  rejoices  here  in  his  world (presence),  thus  he  said.  Brahman  indeed  is  all  this, and  a man  may  meditate  on,  worship,  or  discard  also those  which  * are  its  chief  manifestations.  With  these (deities)  he  proceeds  to  higher  and  higher  worlds, and  whetj.  all  things  perish,  he  becomes  one  with  the Purusha,  yes,  with  the  Purusha.’
+highest,  the  immortal,  the  incorporeal  Brahman.  He who  is  devoted  to  one,  rejoices  here  in  his  world
+(presence),  thus  he  said.  Brahman  indeed  is  all  this, and  a man  may  meditate  on,  worship,  or  discard  also those  which  * are  its  chief  manifestations.  With  these
+(deities)  he  proceeds  to  higher  and  higher  worlds, and  whetj.  all  things  perish,  he  becomes  one  with  the
+Purusha,  yes,  with  the  Purusha.’
 
 explained  by  the  commentator,  viz.  as  ratham  prdpito  rathitvaw  ka. prilpita  iti  ySvat.  Nevertheless  the  reading  of  M.  seems  to  me  preferable, viz.  atha  yai^  paripftrwo  ’bhibhhto  'yam  tathaitair  ^’a,  taiA sarvair  vimukta  svatmany  eva  sSyug'yam  upaiti.  I should  prefer vimuktas  tv  dtmany  eva,  and  translate,  ‘But  then,  freed  from  all those  things  by  which  he  was  filled  and  likewise  was  overcome  by them,  he  obtains  union  with  the  Self.’
 
@@ -9050,9 +9467,12 @@ Fifth  PrapAt/iaka
 
 1.  Next  follows  Kutsdyana’s  hymn  of  praise  :
 
-‘ Thou  art  BrahmA,  and  thou  art  Vish«u,  thou art  Rudra,  thou  Pra^Apati**,  thou  art  Agni,  Varu«a, Vdyu,  thou  art  Indra,  thou  the  Moon.
+‘ Thou  art  BrahmA,  and  thou  art  Vish«u,  thou art  Rudra,  thou  Pra^Apati**,  thou  art  Agni,  Varu«a,
+Vdyu,  thou  art  Indra,  thou  the  Moon.
 
-Thou  art  Anna  ® (the  food  or  the  eater),  thou  art Yama,  thou  art  the  Earth,  thou  art  All,  thou  art the  Imperishable.  In  thee  all  things  exist  in  many forms,  whether  for  their  natural  or  for  their  own (higher)  ends.
+Thou  art  Anna  ® (the  food  or  the  eater),  thou  art
+Yama,  thou  art  the  Earth,  thou  art  All,  thou  art the  Imperishable.  In  thee  all  things  exist  in  many forms,  whether  for  their  natural  or  for  their  own
+(higher)  ends.
 
 Lord  of  the  U niverse,  glory  to  thee ! Thou  art the  Self  of  All,  thou  art  the  maker  of  All,  the enjoyer  of  All ; thou  art  all  life,  and  the  lord  of  all pleasure  and  joy*.  Glory  to  thee,  the  tranquil,  the deeply  hidden,  the  incomprehensible,  the  immeasurable, without  beginning  and  without  end.’
 
@@ -9062,7 +9482,8 @@ this.  It  was  in  the  Highest,  and,  moved  by  the  Highest, it  becomes  u
 * At  the  beginning  of  the  fifth  Prapfi/^aka  my  MS.  gives  the
 51okas  which  in  the  printed  edition  are  found  in  "VI,  34,  p.  178, Atreme  riokfi  bhavanti,  yathd  nirindhano  vahnir,  &c.,  to  nirvishayaw* smr-ftam.  Then  follows  as  § 2,  Atha  yathedaw  Kautsyfiyanistutis, tvam,  &c.
 
-® The  commentator  explains  Brahmfi  by  Hirarfyagarbha  and P^^§’fipati  by  Vir^.
+® The  commentator  explains  Brahmfi  by  Hirarfyagarbha  and
+P^^§’fipati  by  Vir^.
 
 ® M.  reads  tvam  Manus,  tvam  Yamaj  ia  tvam,  prfthivt  tvam  athd-^yuta^,  which  is  so  clearly  the  right  reading  that  it  is  difficult  to understand  how  the  mistakes  arose  which  are  presupposed  by  the commentary.  See  Taitt.  Up.  II,  2.
 
@@ -9073,7 +9494,9 @@ It  may  have  been  tat  pare  ’sthdt.
 
 3^04  maitrAyawa-brAhma/i^a-upanishad.
 
-(ra^s)^.  Then  this  obscurity,  being  moved,  becomes uneven.  Thus  it  becomes  goodness  (sattva).  Then this  goodness,  being  moved,  the  essence  flowed  forth This  is  that  part  (or  state  of  Self)  which  is  entirely intelligent,  reflected  in  man  (as  the  sun  is  in  different vessels  of  water)  knowing  the  body  (kshetra^«a), jittested  by  his  conceiving,  willing,  and  believing,  it  is Pra^pati,  called  Vijva.  His  manifestations  have been  declared  before®.  Now  that  part  of  him  which belongs  to  darkness,  that,  O students  *,  is  he  who  is called  Rudra.  That  part  of  him  which  belongs  to obscurity,  that,  O students,  is  he  who  is  called Brahmd.  That  part  of  him  which  belongs  to  goodness, that,  O students,  is  he  who  is  called  Vish«u.
+(ra^s)^.  Then  this  obscurity,  being  moved,  becomes uneven.  Thus  it  becomes  goodness  (sattva).  Then this  goodness,  being  moved,  the  essence  flowed  forth
+This  is  that  part  (or  state  of  Self)  which  is  entirely intelligent,  reflected  in  man  (as  the  sun  is  in  different vessels  of  water)  knowing  the  body  (kshetra^«a), jittested  by  his  conceiving,  willing,  and  believing,  it  is Pra^pati,  called  Vijva.  His  manifestations  have been  declared  before®.  Now  that  part  of  him  which belongs  to  darkness,  that,  O students  *,  is  he  who  is called  Rudra.  That  part  of  him  which  belongs  to obscurity,  that,  O students,  is  he  who  is  called
+Brahmd.  That  part  of  him  which  belongs  to  goodness, that,  O students,  is  he  who  is  called  Vish«u.
 He  being  one,  becomes  three,  becomes  eight®,  becomes eleven®,  becomes  twelve,  becomes  infinite.
 Because he  thus  came  to  be,  he  is  the  Being  (neut.), he  moves  about,  having  entered  all  beings,  he  has become  the  Lord  of  all  beings.  He  is  the  Self within  and  without,  yes,  within  and  without.’
 
@@ -9098,7 +9521,8 @@ VI  PRAPArJSrAKA,  I.
 
 Sixth  PrapAtj? aka  ^
 
-I.  He  (the  Self)  bears  the  Self  in  two  ways®,  as he  who  is  PrA«a  (breath),  and  as  he  who  is  Aditya (the  sun).  Therefore  there  are  two  paths  for  him within  and  without,  and  they  both  turn  back  in  a day  and  night.  The  Sun  is  the  outer  Self,  •the  innei* Self  is  Breath.  Hence  the  motion  of  the  inner  Self is  inferred  from  the  motion  of  the  outer  Self*.  For thus  it  is  said  ;
+I.  He  (the  Self)  bears  the  Self  in  two  ways®,  as he  who  is  PrA«a  (breath),  and  as  he  who  is  Aditya
+(the  sun).  Therefore  there  are  two  paths  for  him within  and  without,  and  they  both  turn  back  in  a day  and  night.  The  Sun  is  the  outer  Self,  •the  innei* Self  is  Breath.  Hence  the  motion  of  the  inner  Self is  inferred  from  the  motion  of  the  outer  Self*.  For thus  it  is  said  ;
 
 ‘ He  who  knows,  and  has  thrown  off  all  evil,  the overseer  of  the  senses®,  the  pure-minded,  firmly
 
@@ -9123,7 +9547,8 @@ grounded  (in  the  Self)  and  looking  away  (from all  earthly  objects),  he
 2.  And  he  who  having  entered  the  inner  lotus  of
 the  heart,  devours  food,  the  same,  having  gone  to the  sky  as  the  fire  of  the  sun,  called  Time,  and  being invisible,  devours  all  beings  as  his  food.
 
-What  is  that  lotus  and  of  what  is  it  made  ? (the Valakhilyas  ask^.)
+What  is  that  lotus  and  of  what  is  it  made  ? (the
+Valakhilyas  ask^.)
 
 That  lotus  is  the  same  as  the  ether;  the  four quarters,  .-and  the  four  intermediate  points  are  its leaves  \
 
@@ -9185,13 +9610,17 @@ Ajvattha,  lit.  fig-tree,  then  frequently  used  metaphorically  as  a name  
 
 5.  And  thus  it  has  been  said  elsewhere  : This  Om®
 is  the  sound-endowed  body  of  him  (Prdwdditydtman).
-This  is  his  gender-endowed  body,  viz.  feminine, masculine;  neuter.  This  is  his  light-endowed  body, viz.  Agni,  Vdyu,  Aditya.  This  is  his  lord-endowed body,  viz.  BrahmA,  Rudra,  Vish«u.  This  is  his  mouthendowed  body,  viz.  Garhapatya,  Dakshiw^gni,  Ahavaniya®.  This  is  his  knowledge-endowed  body,  viz.  Ri^, Ya^us,  Siman.  This  is  his  world-endowed  body,  viz.
-Bhu^,  Bhuva/^,  Svar.  This  is  his  time-endowed  body, viz.  Past,  Present,  Future.  This  is  his  heat-endowed body,  viz.  Breath,  Fire,  Sun.  This  is  his  growthendowed 'body,  viz.  Food,  Water,  Moon.  This  is his  thought-endowed  body,  viz.  intellect,  mind,  personality. This  is  his  breath-endowed  body,  viz.  Prdwa, Apdna,  Vydna.  Therefore  by  the  aforesaid  syllable Om  are  all  these  here  enumerated  bodies  praised  and identified  (with  the  PrawddityAtman).  For  thus  it is  said* :
+This  is  his  gender-endowed  body,  viz.  feminine, masculine;  neuter.  This  is  his  light-endowed  body, viz.  Agni,  Vdyu,  Aditya.  This  is  his  lord-endowed body,  viz.  BrahmA,  Rudra,  Vish«u.  This  is  his  mouthendowed  body,  viz.  Garhapatya,  Dakshiw^gni,  Ahavaniya®.  This  is  his  knowledge-endowed  body,  viz.  Ri^,
+Ya^us,  Siman.  This  is  his  world-endowed  body,  viz.
+Bhu^,  Bhuva/^,  Svar.  This  is  his  time-endowed  body, viz.  Past,  Present,  Future.  This  is  his  heat-endowed body,  viz.  Breath,  Fire,  Sun.  This  is  his  growthendowed 'body,  viz.  Food,  Water,  Moon.  This  is his  thought-endowed  body,  viz.  intellect,  mind,  personality. This  is  his  breath-endowed  body,  viz.  Prdwa,
+Apdna,  Vydna.  Therefore  by  the  aforesaid  syllable
+Om  are  all  these  here  enumerated  bodies  praised  and identified  (with  the  PrawddityAtman).  For  thus  it is  said* :
 
 ‘ O Satyakama,  the  syllable  Om  is  the  high  and the  low  Brahman.’
 
 6.  This®  (world)  was  unuttered®.  Then  forsooth
-Pra^apati,  having  brooded,  uttered  it  in  the  words Bhfi/«,  Bhuva//,  Svar.  This  is  the  grossest  body  of that  Pra^pati,  consisting  of  the  three  worlds''.  Of that  body  Svar  is  the  head,  Bhuva/^  the  navel,  Bhfi^
+Pra^apati,  having  brooded,  uttered  it  in  the  words
+Bhfi/«,  Bhuva//,  Svar.  This  is  the  grossest  body  of that  Pra^pati,  consisting  of  the  three  worlds''.  Of that  body  Svar  is  the  head,  Bhuva/^  the  navel,  Bhfi^
 
 * Ka//4.  Up.  II,  16.  * M.  reads  tanfir  yom  iti.
 
@@ -9205,12 +9634,14 @@ Pra^apati,  having  brooded,  uttered  it  in  the  words Bhfi/«,  Bhuva//,  Sv
 
 VI  prapAthaka,  7.
 
-the  feet,  the  sun  the  eye.  For  in  the  eye  is  fixed man’s  great  measure,  because  with  the  eye  he  makes all  measurements.  The  eye  is  truth  (satyam),  for the  person  (purusha)  dwelling  in  the  eye  proceeds  to all  things  (knows  all  objects  with  certainty).  Therefore let  a man  worship  with  the  Vydhrftis,  Bhfi^, Bhuva/i,  Svar,  for  thus  Pra^^dpati,  the  Self  of  All,  is worshipped  as  the  (sun,  the)  Eye  of  AlP.  P'or thus  it  is  sp-id  :
+the  feet,  the  sun  the  eye.  For  in  the  eye  is  fixed man’s  great  measure,  because  with  the  eye  he  makes all  measurements.  The  eye  is  truth  (satyam),  for the  person  (purusha)  dwelling  in  the  eye  proceeds  to all  things  (knows  all  objects  with  certainty).  Therefore let  a man  worship  with  the  Vydhrftis,  Bhfi^,
+Bhuva/i,  Svar,  for  thus  Pra^^dpati,  the  Self  of  All,  is worshipped  as  the  (sun,  the)  Eye  of  AlP.  P'or thus  it  is  sp-id  :
 
 ‘ This  (the  sun) is  Pra^dpati’s  all-supporting  body,  for in  it  this  all  ^ is  hid  (by  the  light  of  the  sun) ; and  in  this all  it  (the  light)  is  hid.  Therefore  this  is  worshipped'*.’
 
 7.  (The  Sdvitrt  begins*;)  Tat  Savitur  varewyam,
-i.e.  ‘this  of  Savit^z,  to  be  chosen.’  Here  the  Aditya (sun)  is  Savit/V,  and  the  same  is  to  be  chosen  by  the love(r)  of  Self,  thus  say  the  Brahma-teachers.
+i.e.  ‘this  of  Savit^z,  to  be  chosen.’  Here  the  Aditya
+(sun)  is  Savit/V,  and  the  same  is  to  be  chosen  by  the love(r)  of  Self,  thus  say  the  Brahma-teachers.
 
 (Then  follows  the  next  foot  in  the  Sdvitri) : Bhargo devasya  dhimahi,  i.e.  ‘the  splendour  of  the  god  we meditate  on.’  Here  the  god  is  Savitrz,  and  therefore he  who  is  called  his  splendour,  him  I meditate  on, thus  say  the  Brahma-teachers.
 
@@ -9229,7 +9660,10 @@ which  had  been  mentioned  in  VI,  2,*after  the  Om  and  the  Vydhr/tis, as
 
 (Then  follows  the  last  foot) : Dhiyo  yo  na^  pra/&odayAt,  i.e.  ‘who  should  stir  up  our  thoughts.’  Here the  dhiya^  are  thoughts,  and  he  should  stir  these  up for  us,  thus  say  the  Brahma-teachers.
 
-(He  now  explains  the  word  bhargas).  Now  he who  is  called  bhargas  is  he  who  is  placed  in  yonder Aditya  (sfin),  or  he  who  is  the  pupil  in  the  eyeK And  he  is  so  called,  because  his  going  (gati)  is  by rays  (bhAbhi/5);  or  because  he  parches  (bhar^ayati) and  makes  the  world  to  shrivel  up.  Rudra  is  called Bhargas,  thus  say  the  Brahma-teachers.  Or  bha means  that  he  lights  up  these  worlds ; ra,  that  he delights  these  beings,  ga  that  these  creatures  go  to him  and  come  from  him ; therefore  being  a bha-ra-ga, he  Is  called  Bhargas.
+(He  now  explains  the  word  bhargas).  Now  he who  is  called  bhargas  is  he  who  is  placed  in  yonder
+Aditya  (sfin),  or  he  who  is  the  pupil  in  the  eyeK
+And  he  is  so  called,  because  his  going  (gati)  is  by rays  (bhAbhi/5);  or  because  he  parches  (bhar^ayati) and  makes  the  world  to  shrivel  up.  Rudra  is  called
+Bhargas,  thus  say  the  Brahma-teachers.  Or  bha means  that  he  lights  up  these  worlds ; ra,  that  he delights  these  beings,  ga  that  these  creatures  go  to him  and  come  from  him ; therefore  being  a bha-ra-ga, he  Is  called  Bhargas.
 
 S<irya“'(sun)  is  so  called,  because  Soma  is  continually squeezed  out  (su).  Savitr/  (sun)  is  so  called, because  he  brings  forth  (su).  Aditya  (sun)  is  so called,  because  he  takes  up  (ddA,  scil.  vapour,  or the  life  of  man).  Pavana®  is  so  called,  because  he purifies  (pu).  Apas,  water,  is  so  called,  because  it nourishes  (pya).
 
@@ -9305,7 +9739,8 @@ VI  PRAPArfl’AKA,  10.
 five  vital  airs,  having  entered  (the  body),  himself satisfied,  satisfy  all,  he  who  protects  all.'  ‘Thou art  Vwva  (all),  thou  art  Vawvinara  (fire),  all  that  is born  is  upheld  by  thee ; may  all  offerings  enter  into thee ; creatures  live  where  thou  grantest  immortality to  all.’  He  who  eats  according  to  this  rule,  does not  in  turn  become  food  for  others.  * •
 
 10.  There  is  something  else  to  be  known.  There
-is  a further  modification  of  this  Self-sacrifice  (the eating),  namely,  the  food  and  the  eater  thereof.  This is  the  explanation.  The  thinking  Purusha  (person), when  he  abides  within  the  Pradhdna  (nature),  is  the feeder  who  feeds  on  the  food  supplied  by  Prakmi (nature).  The  elemental  Self'  is  truly  his  food,  his maker  being  PradhAna  (nature*).  Therefore  what is  composed  of  the  three  qualities  (guwas)  i^the  food, but  the  person  within  is  the  feeder.  And  for  this  the evidence  is  supplied  by  the  senses.  For  animals spring  from  seed,  and  as  the  seed  is  the  food,  therefore it  is  clear  that  what  is  food  is  Pradhdna  (the seed  or  cause  of  everything).  Therefore,  as  .has been  said,  the  Purusha  (person)  is  the  eater,  Prakrzti,  the  food  ; and  abiding  within  it  he  feeds.  All that  begins  with  the  Mahat*  (power  of  intellect)  and ends  with  the  Vi^eshas  (elements^),  being  developed from  the  distinction  of  nature  with  its  three  qualities, is  the  sign  (that  there  must  be  a Purusha,  an  intel-
+is  a further  modification  of  this  Self-sacrifice  (the eating),  namely,  the  food  and  the  eater  thereof.  This is  the  explanation.  The  thinking  Purusha  (person), when  he  abides  within  the  Pradhdna  (nature),  is  the feeder  who  feeds  on  the  food  supplied  by  Prakmi
+(nature).  The  elemental  Self'  is  truly  his  food,  his maker  being  PradhAna  (nature*).  Therefore  what is  composed  of  the  three  qualities  (guwas)  i^the  food, but  the  person  within  is  the  feeder.  And  for  this  the evidence  is  supplied  by  the  senses.  For  animals spring  from  seed,  and  as  the  seed  is  the  food,  therefore it  is  clear  that  what  is  food  is  Pradhdna  (the seed  or  cause  of  everything).  Therefore,  as  .has been  said,  the  Purusha  (person)  is  the  eater,  Prakrzti,  the  food  ; and  abiding  within  it  he  feeds.  All that  begins  with  the  Mahat*  (power  of  intellect)  and ends  with  the  Vi^eshas  (elements^),  being  developed from  the  distinction  of  nature  with  its  three  qualities, is  the  sign  (that  there  must  be  a Purusha,  an  intel-
 
 ’ See  before,  III,  3.
 
@@ -9321,11 +9756,14 @@ to  the  five  gross  elements,  occurs  in  the  Sdn^iya-kdrikd,  ver.  38.
 
 MAITRAYAiVA-BRAHMAjyA-UPANISHAD.
 
-ligent  subject).  And  in  this  manner  the  way  with its  fourteen  steps  has  been  explained^.  (This  is comprehended  in  the  following  verse) : ‘ This  world is  indeed  the  food,  called  pleasure,  pain,  and  error (the  result  of  the  three  qualities) ; there  is  no  laying hold  of  the  taste  of  the  seed  (cause),  so  long  as  there is  no  development  (in  the  shape  of  effect).’  And  in its  three  stages  also  it  has  the  character  of  food,  as childhood,  youth,  and  old  age ; for,  because  tliese are  developed,  therefore  there  is  in  them  the  character of  food
+ligent  subject).  And  in  this  manner  the  way  with its  fourteen  steps  has  been  explained^.  (This  is comprehended  in  the  following  verse) : ‘ This  world is  indeed  the  food,  called  pleasure,  pain,  and  error
+(the  result  of  the  three  qualities) ; there  is  no  laying hold  of  the  taste  of  the  seed  (cause),  so  long  as  there is  no  development  (in  the  shape  of  effect).’  And  in its  three  stages  also  it  has  the  character  of  food,  as childhood,  youth,  and  old  age ; for,  because  tliese are  developed,  therefore  there  is  in  them  the  character of  food
 
-And  in  the  following  manner  does  the  perception of  PradhAna  (nature)  take  place,  after  it  has  become manifest : — Intellect  and  the  rest,  such  as  determination, conception,  consciousness,  are  for  the  tasting  (of the  effects  of  Pradhana).  Then  there  are  the  five (perceptive  organs)  intended  for  the  (five)  objects  of senses,  for  to  taste  them.  And  thus  are  all  acts  of the  five  active  organs,  and  the  acts  of  the  five  Prawas or  vital  airs  (for  the  tasting  of  their  corresponding objects).  Thus  what  is  manifest  (of  nature)  is  food, and  what  is  not  manifest  is  food.  The  enjoyer  of  it is  without  qualities,  but  because  he  has  the  quality of  being  an  enjoyer,  it  follows  that  he  possesses intelligence.
+And  in  the  following  manner  does  the  perception of  PradhAna  (nature)  take  place,  after  it  has  become manifest : — Intellect  and  the  rest,  such  as  determination, conception,  consciousness,  are  for  the  tasting  (of the  effects  of  Pradhana).  Then  there  are  the  five
+(perceptive  organs)  intended  for  the  (five)  objects  of senses,  for  to  taste  them.  And  thus  are  all  acts  of the  five  active  organs,  and  the  acts  of  the  five  Prawas or  vital  airs  (for  the  tasting  of  their  corresponding objects).  Thus  what  is  manifest  (of  nature)  is  food, and  what  is  not  manifest  is  food.  The  enjoyer  of  it is  without  qualities,  but  because  he  has  the  quality of  being  an  enjoyer,  it  follows  that  he  possesses intelligence.
 
-As  Agni  (fire)  is  the  food-eater  among  the  gods, and  Soma  the  food,  so  he  who  knows  this  eats  food by  Agni  (is  not  defiled  by  food,  as  little  as  Agni,  the sacrificial  fire).  This  elemental  Self,  called  Soma (food),  is  also  called  Agni,  as  having  undeveloped nature  for  its  mouth  (as  enjoying  through  nature, and  being  independent  of  it),  because  it  ia  said,  ‘ The
+As  Agni  (fire)  is  the  food-eater  among  the  gods, and  Soma  the  food,  so  he  who  knows  this  eats  food by  Agni  (is  not  defiled  by  food,  as  little  as  Agni,  the sacrificial  fire).  This  elemental  Self,  called  Soma
+(food),  is  also  called  Agni,  as  having  undeveloped nature  for  its  mouth  (as  enjoying  through  nature, and  being  independent  of  it),  because  it  ia  said,  ‘ The
 
 ’ Five  receptive,  five  active  organs,  and  four  kinds  of  consciousness.
 
@@ -9342,7 +9780,8 @@ this  Prdwa  (tliis  body)  subsists  on  food.  If  it  eats not,  it  cannot  
 
 ‘ If  it  eats,  then  in  full  possession  of  the  vital  airs, it  can  perceive,  hear,  touch,  speak,  taste,  smell,  see,’ And  thus  it  is  said  :
 
-‘From  food  are  born  all  creatures  that*  live  on earth ; afterwards  they  live  on  food,  and  in  the  end (when  they  die)  they  return  to  it“.’
+‘From  food  are  born  all  creatures  that*  live  on earth ; afterwards  they  live  on  food,  and  in  the  end
+(when  they  die)  they  return  to  it“.’
 
 1 2.  And  thus  it  is  said  elsewhere ; Surely  all  these creatures  run  about  day  and  night,  wishing  to  catch food.  The  sun  takes  food  with  his  rays,  and  by  it he  shines.  These  vital  airs  digest,  when  sprinkled with  food.  Fire  flares  up  by  food,  and  by  Brahmd j^Pr^apati),  desirous  of  food,  has  all  this  been  made.
 Therefore  let  a man  worship  food  as  his  Self.  P'or thus  it  is  said  :
@@ -9350,7 +9789,8 @@ Therefore  let  a man  worship  food  as  his  Self.  P'or thus  it  is  said  :
 ‘ From  food  creatures  are  born,  by  food  they  grow when  born ; because  it  is  eaten  and  because  it  eats creatures,  therefore  it  is  called  food  (annam).’
 
 13.  And  thus  it  is  said  elsewhere;  This  food  is
-the  body  of  the  blessed  Vish«u,  called  Vi^vabhr/t (all-sustainipg).  Breath  is  thfe  essence  of  food,  mind of  breath,  knowledge  of  mind,  joy  of  knowledge.  He
+the  body  of  the  blessed  Vish«u,  called  Vi^vabhr/t
+(all-sustainipg).  Breath  is  thfe  essence  of  food,  mind of  breath,  knowledge  of  mind,  joy  of  knowledge.  He
 
 * iTMnd.  Up.  VII,  9, 1.
 
@@ -9362,7 +9802,11 @@ who  knows  this  is  possessed  of  food,  breath,  mind, knowledge,  and  joy.
 
 ••  14.  Atid  thus  it  has  been  said  elsewhere : Food
 
-is  the  cause  of  all  this,  time  of  food,  and  the  sun  is the  cause  of  time*.  The  (visible)  form  of  time  is the  year,  consisting  of  twelve  months,  made  up  of Nimeshas  (twinklings)  and  other  measures.  Of  the year  one  half  (when  the  sun  moves  northward) belongs  to  Agni,  the  other  to  Varuwa  (when  the sun  moves  southward).  That  which  belongs  to Agni  begins  with  the  asterism  of  Maghd  and  ends with  half  of  the  asterism  of  6ravishMd,  the  sun stepping  down  northward.  That  which  belongs  to Soma  (instead  of  Varu«a)  begins  with  the  asterism (of  A^leshd),  sacred  to  the  Serpents,  and  ends  with half  of  the  asterism  of  5’ravish//id,  the  sun  stepping up  southward.  And  then  there  (are  the  months) one  by  one,  belonging  to  the  year,  each  consisting of  nine-fourths  of  astcrisms  (two  asterisms  and  a quarter  being  the  twelfth  part  of  the  passage  of  the sun  through  the  twenty-seven  Nakshatras),  each determined  by  the  sun  moving  together  with  the asterisms.  Because  time  is  imperceptible  by  sense, therefore  this  (the  progress  of  the  sun,  &c.)  is  its evidence,  and  by  it  alone  is  time  proved  to  exist.
+is  the  cause  of  all  this,  time  of  food,  and  the  sun  is the  cause  of  time*.  The  (visible)  form  of  time  is the  year,  consisting  of  twelve  months,  made  up  of
+Nimeshas  (twinklings)  and  other  measures.  Of  the year  one  half  (when  the  sun  moves  northward) belongs  to  Agni,  the  other  to  Varuwa  (when  the sun  moves  southward).  That  which  belongs  to
+Agni  begins  with  the  asterism  of  Maghd  and  ends with  half  of  the  asterism  of  6ravishMd,  the  sun stepping  down  northward.  That  which  belongs  to
+Soma  (instead  of  Varu«a)  begins  with  the  asterism
+(of  A^leshd),  sacred  to  the  Serpents,  and  ends  with half  of  the  asterism  of  5’ravish//id,  the  sun  stepping up  southward.  And  then  there  (are  the  months) one  by  one,  belonging  to  the  year,  each  consisting of  nine-fourths  of  astcrisms  (two  asterisms  and  a quarter  being  the  twelfth  part  of  the  passage  of  the sun  through  the  twenty-seven  Nakshatras),  each determined  by  the  sun  moving  together  with  the asterisms.  Because  time  is  imperceptible  by  sense, therefore  this  (the  progress  of  the  sun,  &c.)  is  its evidence,  and  by  it  alone  is  time  proved  to  exist.
 Without  proof  there  is  no  apprehension  of  what  is to  be  proved ; but  even  what  is  to  be  proved  can become  proof,  for  the  'sake  of  making  itself  known,
 
 * As  food  depends  on  time,  therefore  time  is  praised,  which  again
@@ -9374,14 +9818,16 @@ VI  PRApArHAJCA,  1 6.
 
 if  the  parts  (the  twinklings,  &c.)  can  be  distinguished from  the  whole  (time^).  For  thus  it  is  said:
 
-‘As  many  portions  of  time  as  there  are,  through them  the  sun  proceeds:  he  who  worships  time  as Brahman,  from  him  time  moves  away  very  far.’  And thus  it  is  said  :
+‘As  many  portions  of  time  as  there  are,  through them  the  sun  proceeds:  he  who  worships  time  as
+Brahman,  from  him  time  moves  away  very  far.’  And thus  it  is  said  :
 
 ‘ From  time  all  beings  flow,  from  time  they  grow  ; in  time  they  obtain  rest ; time  is  visible  (sun)  and invisible  (moments).’
 
 15,  There  are  two  forms  of  Brahman,  time  and non-time.  That  which  was  before  the  (existence  of the)  sun  is  non-time  and  has  no  parts.  That  which had  its  beginning  from  the  sun  is  time  and  has parts.  Of  that  which  has  parts,  the  year  is  the form,  and  from  the  year  are  born  all  creatures ; when  produced  by  the  year  they  grow,  and  ,go  again to  rest  in  the  year.  Therefore  the  year  is  Pra^ipati,  is  time,  is  food,  is  the  nest  of  Brahman,  is  Self.
 Thus  it  is  said  :
 
-‘ Time  ripens  and  dissolves  all  beings  in  the  great Self,  but  he  who  knows  into  w'hat  time  itself  is  dissolved, he  is  the  knower  of  the  Veda.’  ^
+‘ Time  ripens  and  dissolves  all  beings  in  the  great
+Self,  but  he  who  knows  into  w'hat  time  itself  is  dissolved, he  is  the  knower  of  the  Veda.’  ^
 
 16.  This  manifest  time  is  the  great  ocean  of
 creatures.  He  who  is  called  Savitrf  (the  sun,  as  begetter) dwells  in  it,  from  whence  the  moon,  stars, planets,  the  year,  and  the  rest  are  begotten.  From them  again  comes  all  this,  and  thus,  whatever  of* good  or  evil  is  seen  in  this  world,  comes  from  them.
@@ -9395,7 +9841,8 @@ Some’  say  the  sun  is  Brahman,  and  thus  it  is  said  :
 ‘ The  sacrificer,  the  deity  that  enjoys  the  sacrifice, » the  oblation,  the  hymn,  the  sacrifice,  Vish«u,  Pra^- pati,  all  this  is  the  Lord,  the  witness,  that  shines  in yonder  orb.’
 
 17.  In  the  beginning  Brahman  was  all  this^  He
-was  one,  and  infinite  ; infinite  in  the  East,  infinite  in fhe  South,  infinite  in  the  West,  infinite  in  the  North, above  and  below  and  everywhere  infinite.  East  and the  other  regions  do  not  exist  for  him,  nor  across,  nor below,  nor  above.  The  Highest  Self  is  not  to  be fixed,  he  is  unlimited,  unborn,  not  to  be  reasoned about,  not  to  be  conceived.  He  is  like  the  ether (everywhere),  and  at  the  destruction  of  the  universe, he  alone  is  awake.  Thus  from  that  ether  he  wakes all  this  world,  which  consists  of  thought  only,  and by  him  t^lone  is  all  this  meditated  on,  and  in  him  it is  dissolved.  His  is  that  luminous  form  which shines  in  the  sun,  and  the  manifold  light  in  the smokeless  fire,  and  the  heat  which  in  the  stomach digests  the  food.  Thus  it  is  said  :
+was  one,  and  infinite  ; infinite  in  the  East,  infinite  in fhe  South,  infinite  in  the  West,  infinite  in  the  North, above  and  below  and  everywhere  infinite.  East  and the  other  regions  do  not  exist  for  him,  nor  across,  nor below,  nor  above.  The  Highest  Self  is  not  to  be fixed,  he  is  unlimited,  unborn,  not  to  be  reasoned about,  not  to  be  conceived.  He  is  like  the  ether
+(everywhere),  and  at  the  destruction  of  the  universe, he  alone  is  awake.  Thus  from  that  ether  he  wakes all  this  world,  which  consists  of  thought  only,  and by  him  t^lone  is  all  this  meditated  on,  and  in  him  it is  dissolved.  His  is  that  luminous  form  which shines  in  the  sun,  and  the  manifold  light  in  the smokeless  fire,  and  the  heat  which  in  the  stomach digests  the  food.  Thus  it  is  said  :
 
 ‘ He  who  is  in  the  fire,  and  he  who  is  in  the  heart, and  he  who  is  in  the  sun,  they  are  one  and  the same.’
 
@@ -9413,12 +9860,16 @@ and  the  mode  of  meditation,  the  Upanishad  now  teaches  the  Yoga ‘ whi
 
 VI  PRAPAraAKA,  20.
 
-this  Yoga,  he  beholds  the  gold-coloured  maker,  the lord,  the  person,  Brahman,  the  cause,  then  the  sage, leaving  behind  good  and  evil,  makes  everything (breath,  organs  of  sense,  body,  &c.)  to  be  one  in the  Highest  Indestructible  (in  the  pratyagdtman  or Brahman).  And  thus  it  is  said  :
+this  Yoga,  he  beholds  the  gold-coloured  maker,  the lord,  the  person,  Brahman,  the  cause,  then  the  sage, leaving  behind  good  and  evil,  makes  everything
+(breath,  organs  of  sense,  body,  &c.)  to  be  one  in the  Highest  Indestructible  (in  the  pratyagdtman  or
+Brahman).  And  thus  it  is  said  :
 
-‘ As  birds  and  deer  do  not  approach  at  burning^ mountain,  so  sins  never  approach  those  who  know Brahman.’
+‘ As  birds  and  deer  do  not  approach  at  burning^ mountain,  so  sins  never  approach  those  who  know
+Brahman.’
 
 19.  And  thus  it  is  said  elsewhere ; When  he  who
-knows  has,  while  he  is  still  Prawa  (breath),  restrained his  mind,  and  placed  all  objects  of  the  senses  far away  from  himself,  then  let  him  remain  without  any conceptions.  And  because  the  living  person,  called Prdwa  (breath),  has  been  produced  here  on  earth from  that  which  is  not  Prdwa  (the  thinking  Self), therefore  let  this  Prdwa  merge  the  Prawa  (himself) in  what  is  called  the  fourth^.  And  thus  it  is  said :
+knows  has,  while  he  is  still  Prawa  (breath),  restrained his  mind,  and  placed  all  objects  of  the  senses  far away  from  himself,  then  let  him  remain  without  any conceptions.  And  because  the  living  person,  called
+Prdwa  (breath),  has  been  produced  here  on  earth from  that  which  is  not  Prdwa  (the  thinking  Self), therefore  let  this  Prdwa  merge  the  Prawa  (himself) in  what  is  called  the  fourth^.  And  thus  it  is  said :
 
 ‘What  is  without  thought,  though  placed  in  the centre  of  thought,  what  cannot  be  thought,  the hidden,  the  highest — let  a man  merge  his  thought there  : then  will  this  living  being  (lihga)  be  without attachment  V
 
@@ -9433,11 +9884,14 @@ is  the  superior  fixed  attention  (dhdrawd)  for  him, viz.  if  he  presses 
 
 maitrAyajva-biUhmajva-upanishad.
 
-Brahman  by  discrimination  (tarka).  And  when, after  the  cessation  of  mind^,  he  sees  his  own  Self, smaller  than  small,  and  shining,  as  the  Highest  Self^, then  having  seen  his  Self  as  the  Self,  he  becomes Self-less,  and  because  he  is  Self-less,  he  is  without limit,  without  cause,  absorbed  in  thought.  This  is the  highest  mystery,  viz.  final  liberation.  And  thus it  is  said :
+Brahman  by  discrimination  (tarka).  And  when, after  the  cessation  of  mind^,  he  sees  his  own  Self, smaller  than  small,  and  shining,  as  the  Highest  Self^, then  having  seen  his  Self  as  the  Self,  he  becomes
+Self-less,  and  because  he  is  Self-less,  he  is  without limit,  without  cause,  absorbed  in  thought.  This  is the  highest  mystery,  viz.  final  liberation.  And  thus it  is  said :
 
-‘ Through  the  serenity  of  the  thought  he  kills  all actions,  good  or  bad ; his  Self  serene,  abiding  in  the Self,  obtains  imperishable  bliss.’
+‘ Through  the  serenity  of  the  thought  he  kills  all actions,  good  or  bad ; his  Self  serene,  abiding  in  the
+Self,  obtains  imperishable  bliss.’
 
-i.21.  And  thus  it  has  been  said  elsewhere:  The artery,  called  SusHumnd,  going  upwards  (from  the heart  to  the  Brahmarandhra),  serving  as  the  passage of  the  Pri«a,  is  divided  within  the  palate.  Through that  artery,  when  it  has  been  joined  by  the  breath (held  in  subjection),  by  the  sacred  syllable  Om,  and by  the  mind  (absorbed  in  the  contemplation  of  Brahman), let  him  proceed  upwards  and  after  turning the  tip  of  the  tongue  to  the  palate,  without^  using any  of  the  organs  of  sense,  let  greatness  perceive greatness®.  From  thence  he  goes  to  selflessness, and  through  selflessness  he  ceases  to  be  an  enjoyer of  pleasure  and  pain,  he  obtains  aloneness  (kevalatva, final  deliverance).  And  thus  it  is  said  :
+i.21.  And  thus  it  has  been  said  elsewhere:  The artery,  called  SusHumnd,  going  upwards  (from  the heart  to  the  Brahmarandhra),  serving  as  the  passage of  the  Pri«a,  is  divided  within  the  palate.  Through that  artery,  when  it  has  been  joined  by  the  breath
+(held  in  subjection),  by  the  sacred  syllable  Om,  and by  the  mind  (absorbed  in  the  contemplation  of  Brahman), let  him  proceed  upwards  and  after  turning the  tip  of  the  tongue  to  the  palate,  without^  using any  of  the  organs  of  sense,  let  greatness  perceive greatness®.  From  thence  he  goes  to  selflessness, and  through  selflessness  he  ceases  to  be  an  enjoyer of  pleasure  and  pain,  he  obtains  aloneness  (kevalatva, final  deliverance).  And  thus  it  is  said  :
 
 ^ The  commentator  remarks  that  this  process  is  called  Lambikayoga,  and  the  state  produced  by  it  Unmani  or  Unmanibhdva ; see amanibhava,  in  VI,  34,  ver.  7.
 
@@ -9478,7 +9932,9 @@ syllable  Om  is  what  is  called  the  word.  And  its  end is  the  silent,  
 
 < 24.  And  thus  it  has  been  said  elsewhere : The body  is  the  bow,  the  syllable  Om  is  the  arrow,  its point  is  the  mind.  Having  cut  through  the  darkness, which  consists  of  ignorance®,  it  approaches  that which  is.  not  covered  by  darkness*.  Then  having cut  through  that  which  was  covered  (the  personal soul),  he  saw  Brahman,  flashing  like  a wheel  on  fire, bright  like  the  sun,  vigorous,  beyond  all  darkness, that  which  shines  forth  in  yonder  sun,  in  the  moon, in  the  fire,  in  the  lightning^.  And  having  seen him,  he  obtains  immortality.  And  thus  it  has  been said :
 
-‘ Meditation  is  directed  to  the  highest  Being (Brahman)  within,  and  (before)  to  the  objects  (body, Om,  mind) ; thence  the  indistinct  understanding  becomes distinct.
+‘ Meditation  is  directed  to  the  highest  Being
+(Brahman)  within,  and  (before)  to  the  objects  (body,
+Om,  mind) ; thence  the  indistinct  understanding  becomes distinct.
 
 And  when  the  works  of  the  mind  are  dissolved,
 
@@ -9500,14 +9956,18 @@ then  that  bliss  which  requires  no  other  witness,  that is  Brahman  (Atma
 who  has  his  senses  hidden  as  in  sleep,  and  who, while  in  the  cavern  of  his  senses  (his  body),  but  no longer  ruled  by  them,  sees,  as  in  a dreanr,  with  the purest  intellect.  Him  who  is  called  Prawava  (Om), the  leader  the  bright,  the  sleepless,  free  from  old age,  from  death,  and  sorrow,  he  is  himself  also called  Prawava,  and  becomes  a leader,  bright,  sleepless, free  from  old  age,  from  death,  and  sorrow.
 And  thus  it  is  said :
 
-‘ Because  in  this  manner  he  joins  the  PrS.«a (breath),  the  Om,  and  this  Universe  in  its  manifold forms,  or  because  they  join  themselves  (to  hirrt), therefore  this  (process  of  meditation)  is  called  Yoga (joining).
+‘ Because  in  this  manner  he  joins  the  PrS.«a
+(breath),  the  Om,  and  this  Universe  in  its  manifold forms,  or  because  they  join  themselves  (to  hirrt), therefore  this  (process  of  meditation)  is  called  Yoga
+(joining).
 
 The  oneness  of  breath,  mind,  and  senses,  and then  the  surrendering  of  all  conceptions,  that  is called  Yoga.’  ^
 
 26.  And  thus  it  has  also  been  said  elsewhere :
-As  a sportsman,  after  drawing  out  the  denizens  of the  waters  with  a net,  offers  them  (as  a sacrifice) in  the  fire  of  his  stomach,  thus  are  these  Pr^was (vital  airs),  after  they  have  been  drawn  out  with  the syllable  Om,  offered  in  the  faultless  fire  (Brahman)
+As  a sportsman,  after  drawing  out  the  denizens  of the  waters  with  a net,  offers  them  (as  a sacrifice) in  the  fire  of  his  stomach,  thus  are  these  Pr^was
+(vital  airs),  after  they  have  been  drawn  out  with  the syllable  Om,  offered  in  the  faultless  fire  (Brahman)
 
-Hence  he  is  like  a heated  vessel  (full  of  clarified butter) ; for  as  the  clarified  butter  in  the  heated vessel  lights  up,  when  touched  with  grass  and  sticks, thus  does  this  being  which  is  called  Not-breath (Atman)  light  up,  when  touched  b}^  the  Prawas  (the
+Hence  he  is  like  a heated  vessel  (full  of  clarified butter) ; for  as  the  clarified  butter  in  the  heated vessel  lights  up,  when  touched  with  grass  and  sticks, thus  does  this  being  which  is  called  Not-breath
+(Atman)  light  up,  when  touched  b}^  the  Prawas  (the
 
 * Cf.  VI,  4.  * Cf.  ;S'vetSmtara-u^anishad  III,  10.
 
@@ -9538,8 +9998,11 @@ VI  trapXthAka,  28.
 ‘The  shrine  which  consists  of  the  ether  in  the heart,  the  blissful,  the  highest  retreat,  that  is  our own,  that  is  our  goal,  and  that  is  the  heat  and  brightness of  the  fire  and  the  sun.’
 
 28.  And  thus  it  has  been  said  elsewhere : After
-having  left  behind  the  body,  the  organs  of  sense,  and the  objects  of  sense  (as  no  longer  belongfng  to  us), and  having  seized  the  bow  whose  stick  is  fortitude and  whose  string  is  asceticism,  having  struck  down also  with  the  arrow,  which  consists  in  freedom  from egotism,  the  first  guardian  of  the  door  of  Brahman — (for  if  man  looks  at  the  world  egotistically,  then, taking  the  diadem  of  passion,  the  earrings  of  greed and  envy,  and  the  staff  of  sloth,  sleep,  and  sin,  and having  seized  the  bow  whose  string  is  anger,  and whose  stick  is  lust,  he  destroys  with  the  arrow which  consists  of  wishes,  all  beings) — having  therefore killed  that  guardian,  he  crosses  by  means  of  the boat  Om  to  the  other  side  of  the  ether  within  the heart,  and  when  the  ether  becomes  revealed  (as Brahman),  he  enters  slowly,  as  a miner  seej^iog minerals  in  a mine,  into  the  Hall  of  Brahman.
-After  that  let  him,  by  means  of  the  doctrine  of  his teacher, ‘break  through  the  shrine  of  Brahman,  which Qonsists  of  the  four  nets  (of  food,  breath,  mind,  knowledge, till  he  reaches  the  last  shrine,  that  of  blessed-^ ness  and  identity  with  Brahman).  Thenceforth  pure.
+having  left  behind  the  body,  the  organs  of  sense,  and the  objects  of  sense  (as  no  longer  belongfng  to  us), and  having  seized  the  bow  whose  stick  is  fortitude and  whose  string  is  asceticism,  having  struck  down also  with  the  arrow,  which  consists  in  freedom  from egotism,  the  first  guardian  of  the  door  of  Brahman —
+(for  if  man  looks  at  the  world  egotistically,  then, taking  the  diadem  of  passion,  the  earrings  of  greed and  envy,  and  the  staff  of  sloth,  sleep,  and  sin,  and having  seized  the  bow  whose  string  is  anger,  and whose  stick  is  lust,  he  destroys  with  the  arrow which  consists  of  wishes,  all  beings) — having  therefore killed  that  guardian,  he  crosses  by  means  of  the boat  Om  to  the  other  side  of  the  ether  within  the heart,  and  when  the  ether  becomes  revealed  (as
+Brahman),  he  enters  slowly,  as  a miner  seej^iog minerals  in  a mine,  into  the  Hall  of  Brahman.
+After  that  let  him,  by  means  of  the  doctrine  of  his teacher, ‘break  through  the  shrine  of  Brahman,  which
+Qonsists  of  the  four  nets  (of  food,  breath,  mind,  knowledge, till  he  reaches  the  last  shrine,  that  of  blessed-^ ness  and  identity  with  Brahman).  Thenceforth  pure.
 
 similes  are  intended  to  show  how,  as  soon  as  the  impediment  is remove^,  tlie  worshipper  obtains  his  true  form,  i.e.  becomes  Brahman. Afterwards  he  explains  ^ittam,  thought,  by  the  individual •thinker,  and  declares  that^  he  vanishes  together  with  the  thought, which  forms  tfie  d^raya,  the  place,  or  the  upadhi,  the  outward  form.
 Or  again,  he  says  that  the  ^itta,  the  mind,  vanishes  with  its  outward sign,  viz.  the  thoughts  and  imaginations.  ^
@@ -9573,9 +10036,11 @@ VI  PRAPAra^KA,  30.
 32f
 
 30.  Om ! Having  settled  down  in  a pure  place
-let  him,  being  pure  himself,  and  firm  in  goodness, study  the  truth,  speak  the  truth,  think  the  truth, and  offer  sacrifice  to  the  truth  Henceforth  he  has become  another ; by  obtaining  the  reward  of  Brahman his  fetters  are  cut  asunder,  he  knows  no  hope, no  fear  from  others  as  little  as  from  himself,  he knows  no  desires ; and  having  attained  imperishable, infinite  happiness,  he  stands  blessed  in  the  true Brahman,  who  longs  for  a true  man^.  Freedom from  desires  is,  as  it  were,  the  highest  prize  to  be taken  from  the  best  treasure  (Brahman).  Foi»  a man  full  of  all  desires,  being  possessed  of  will, imagination,  and  belief,  is  a slave ; but  he  who  is the  opposite,  is  free.
+let  him,  being  pure  himself,  and  firm  in  goodness, study  the  truth,  speak  the  truth,  think  the  truth, and  offer  sacrifice  to  the  truth  Henceforth  he  has become  another ; by  obtaining  the  reward  of  Brahman his  fetters  are  cut  asunder,  he  knows  no  hope, no  fear  from  others  as  little  as  from  himself,  he knows  no  desires ; and  having  attained  imperishable, infinite  happiness,  he  stands  blessed  in  the  true
+Brahman,  who  longs  for  a true  man^.  Freedom from  desires  is,  as  it  were,  the  highest  prize  to  be taken  from  the  best  treasure  (Brahman).  Foi»  a man  full  of  all  desires,  being  possessed  of  will, imagination,  and  belief,  is  a slave ; but  he  who  is the  opposite,  is  free.
 
-Here  some  say,  it  is  the  Gnna.^  (i.  e.  the  so-called Mahat,  the  principle  of  intellect  which,  according  to the  Sankhyas,  is  the  result  of  the  Gu«as  or  qualities), which,  through  the  differences  of  nature  (acquired  in the  former  states  of  existence),  goes  into  bondage  to the  will,  and  that  deliverance  takes  place  (for  theGu^a) when  the  fault  of  the  will  has  been  removed.  (Butthis is  not  our  view),  because  (call  it  gu«a,  intellect,  buddhi, manas,  mind,  ahankara,  egotism,  it  is  not  the  mind that  acts,  but)  he  sees  by  the  mind  (as  his  instrument), he  hears  by  the  mind;  and  all  that  we  call
+Here  some  say,  it  is  the  Gnna.^  (i.  e.  the  so-called
+Mahat,  the  principle  of  intellect  which,  according  to the  Sankhyas,  is  the  result  of  the  Gu«as  or  qualities), which,  through  the  differences  of  nature  (acquired  in the  former  states  of  existence),  goes  into  bondage  to the  will,  and  that  deliverance  takes  place  (for  theGu^a) when  the  fault  of  the  will  has  been  removed.  (Butthis is  not  our  view),  because  (call  it  gu«a,  intellect,  buddhi, manas,  mind,  ahankara,  egotism,  it  is  not  the  mind that  acts,  but)  he  sees  by  the  mind  (as  his  instrument), he  hears  by  the  mind;  and  all  that  we  call
 
 ' The  truth  or  the  true  are  explained  by,  (i)  the  b(^ok  which teaches  the  Highest  Self;  (2)  by  Brahman,  who  is  to  be  spoken about;  (3)  by  Brahman,  who  is  to  be  meditated  on  ; (4)  by  Brahman,  jvho  is  to  be  worshipped  in  thought.
 
@@ -9618,9 +10083,13 @@ Therefore  it  is  said  that  the  holy  Aditya  (sun)  is the  cause  of  new 
 31.  Some  one  asks:  ‘Of  what  nature  are  those
 organs  of  sense  that  go  forth  (towards  their  objects)? Who  sends  them  out  here,  or  \fho  holds them  back  ?’
 
-Another  answers  : ‘ Their  nature  is  the  Self ; the Self  sends  them  out,  or  holds  them  back ; also  the Apsaras  (enticing  objects  of  sense),  and  the  solar rays  (and  other  deities  presiding  over  the  senspr^’
+Another  answers  : ‘ Their  nature  is  the  Self ; the
+Self  sends  them  out,  or  holds  them  back ; also  the
+Apsaras  (enticing  objects  of  sense),  and  the  solar
+rays  (and  other  deities  presiding  over  the  senspr^’
 
-Now  the  Self  devours  the  objects  by  the  five  rays (the  organs  of  sense) ; then  who  is  the  Self  ?
+Now  the  Self  devours  the  objects  by  the  five  rays
+(the  organs  of  sense) ; then  who  is  the  Self  ?
 
 He  who  has  been  defined  by  the  terms  pure,  clean, undeveloped,  tranquil®,  &c.,  who  is  to  be  apprehended independently  by  his  own  peculiar  signs.  That  sign, of  him  who  has  no  signs,  is  like  what  the  pervading
 
@@ -9639,7 +10108,12 @@ heat  is  of  fire,  the  purest  taste  of  water ; thus  say some’.  It  is 
 
 ‘ As  the  sparks  from  the  fire,  and  as  the  rays  from the  sun,  thus  do  his  Pra«as  and  the  rest  in  proper order  again  and  again  proceed  from  him  here  on earth.’
 
-'32.  From  this  very  Self,  abiding  within  his  Self, come  forth  all  Prdwas  (speech,  &c.),  all  worlds,  all Vedas,  all  gods,  and  all  beings ; its  Upanishad  (revelation)'’ is  that  it  is  ‘the  true  of  the  true.’  Now  as  from  a fire  of  gretn  wood,  when  kindled,  clouds  of  smoke  come forth  by  themselves  (though  belonging  to  the  fire), thus  from  that  great  Being  has  been  breathed  forth all  this  which  is  the  .^fg-veda,  the  Ya^r-veda,  the Sdma-veda,  the  Atharvdngirasas  (Atharva-veda),  the Itihfisa  (legendary  stories),  the  Pura/«a  (accounts  of the  creation,  &c.),  Vidyd  (ceremonial  doctrines),  the Upanishads,  the  ^Slokas  (verses  interspersed  in  the Upanishads,  &c.),  the  Sutras  (compendious  statements), the  Anuvyakhyanas  (explanatory  notes),  the ^Vyakhyanas  (elucidations)® — all  these  things  are  his.
+'32.  From  this  very  Self,  abiding  within  his  Self, come  forth  all  Prdwas  (speech,  &c.),  all  worlds,  all
+Vedas,  all  gods,  and  all  beings ; its  Upanishad  (revelation)'’ is  that  it  is  ‘the  true  of  the  true.’  Now  as  from  a fire  of  gretn  wood,  when  kindled,  clouds  of  smoke  come forth  by  themselves  (though  belonging  to  the  fire), thus  from  that  great  Being  has  been  breathed  forth all  this  which  is  the  .^fg-veda,  the  Ya^r-veda,  the
+Sdma-veda,  the  Atharvdngirasas  (Atharva-veda),  the
+Itihfisa  (legendary  stories),  the  Pura/«a  (accounts  of the  creation,  &c.),  Vidyd  (ceremonial  doctrines),  the
+Upanishads,  the  ^Slokas  (verses  interspersed  in  the
+Upanishads,  &c.),  the  Sutras  (compendious  statements), the  Anuvyakhyanas  (explanatory  notes),  the ^Vyakhyanas  (elucidations)® — all  these  things  are  his.
 
 * See  iS'vct.  Up.  VI,  13.  ® See  Ken.  Up.  2.
 
@@ -9656,10 +10130,14 @@ VI  PRApAr^r!V.KA,  33.
 
 33.  This  fire  (the  Garhapatya-fire)  with  five
 .bricks  is  the  year.  And  its  five  bricks  are  spring, summer,  rainy  season,  autumn,  winter ; and  by  them the  fire  has  a head,  two  sides,  a centre,  and  a tail.
-This  earth  (the  Gdrhapatya-fire)  here  is  the  first sacrificial  pile  for  Pra.^Apati,  who  knows  the  Purusha (the  Vira^).  It  presented  the  sacrificet'  to  Va/u (the  wind)  by  lifting  him  with  the  hands  to  the  sky.
+This  earth  (the  Gdrhapatya-fire)  here  is  the  first sacrificial  pile  for  Pra.^Apati,  who  knows  the  Purusha
+(the  Vira^).  It  presented  the  sacrificet'  to  Va/u
+(the  wind)  by  lifting  him  with  the  hands  to  the  sky.
 That  Vdyu  is  Pra//a  (Hirawyagarbha).  ,
 
-Prdwa  is  Agni  (the  Dakshi«agni-fire),  and  its  bricks are  the  five  vital  breaths,  PrAwa,  Vydna,  Apina, Samdna,  U dana ; and  by  then!  the  fire  has  a heftd, two  sides,  a centre,  and  a tail.  This  sky  (the Dakshi«dgni-fire)  here  is  the  second  sacrificial  pile for  Pra.^'dpati,  who  knows  the  Purusha.  It  presented the  sacrificer  to  Indra,  by  lifting ‘him  with the  hands  to  heaven.  That  Indra  is  Aditya,  the sun.
+Prdwa  is  Agni  (the  Dakshi«agni-fire),  and  its  bricks are  the  five  vital  breaths,  PrAwa,  Vydna,  Apina,
+Samdna,  U dana ; and  by  then!  the  fire  has  a heftd, two  sides,  a centre,  and  a tail.  This  sky  (the
+Dakshi«dgni-fire)  here  is  the  second  sacrificial  pile for  Pra.^'dpati,  who  knows  the  Purusha.  It  presented the  sacrificer  to  Indra,  by  lifting ‘him  with the  hands  to  heaven.  That  Indra  is  Aditya,  the sun.
 
 That  (Indra)  is  the  Agni  (the  Ahavanlya-fire), and  its  bricks  are  the  Rik,  the  Vanish,  the  Sdman, the  Atharvahgirasas,  the  Itihasa,  and  the  Purdwii; and  by  them  the  fire  has  a head,  two  sides,  a tail, and  a centre.  This  heaven  (Ahavaniya-fire)  is  the third  sacrificial  pile  for  Pra.^dpati,  who  knows  the
 
@@ -9672,9 +10150,14 @@ MAITRAYA;»^A-BRAHMAJyA-UPANISHAD.
 Purusha.  With  the  hands  It  makes  a present  of the  sacrificer  to  the  Knower  of  the  Self  (Pra^pati) ; then  the  Knower  of  the  Self,  lifting  him  up,  presented him  to  Brahman.  In  him  he  becomes  full of  happiness  and  joy.
 
 34.  The  earth  is  the  GArhapatya-fire,  the  sky  the
-Dakshi«a-fire,  the  heaven  the  Ahavantya-fire ; and therefore  they  are  also  the  PavamAna  (pure),  the P^vaka  (purifying),  and  the  6'u/’i  (bright)^.  By  this (by  the  three  deities,  Pavamdna,  PAvaka,  and  iSu^i) the  sacrifice  (of  the  three  fires,  the  Girhapatya, Dkkshiwa,  and  Ahavantya)  is  manifested.  And  because the  digestive  fire  also  is  a compound  of  the Pavamana,  Pdvaka,  and  .Su/^i,  therefore  that  fire  is to  receive  oblations,  is  to  be  laid  with  bricks,  is  to be*  praised,  and  to  be  meditated  on.  The  sacrificer, when  he  has  seized  the  oblation,  wishes®  to  perform his  meditation  of  the  deity :
+Dakshi«a-fire,  the  heaven  the  Ahavantya-fire ; and therefore  they  are  also  the  PavamAna  (pure),  the
+P^vaka  (purifying),  and  the  6'u/’i  (bright)^.  By  this
+(by  the  three  deities,  Pavamdna,  PAvaka,  and  iSu^i) the  sacrifice  (of  the  three  fires,  the  Girhapatya,
+Dkkshiwa,  and  Ahavantya)  is  manifested.  And  because the  digestive  fire  also  is  a compound  of  the
+Pavamana,  Pdvaka,  and  .Su/^i,  therefore  that  fire  is to  receive  oblations,  is  to  be  laid  with  bricks,  is  to be*  praised,  and  to  be  meditated  on.  The  sacrificer, when  he  has  seized  the  oblation,  wishes®  to  perform his  meditation  of  the  deity :
 
-‘ The  gold-coloured  bird  abides  in  the  heart,  and In  the  sun — a diver  bird,  a swan,  strong  in  splendour ; hjj]i,we  worship  in  the  fire.'
+‘ The  gold-coloured  bird  abides  in  the  heart,  and
+In  the  sun — a diver  bird,  a swan,  strong  in  splendour ; hjj]i,we  worship  in  the  fire.'
 
 Having  recited  the  verse,  he  discovers  its  meaning, viz.  the  adorable  splendour  of  Savitrz  (sun)  is  to be  meditated  on  by  him  who,  abiding  within  his mind,  meditates  thereon.  Here  he  attains  the  place of  rest  for  the  mind,  he  holds  it  within  his  own  Self.
 On  this  there  are  the  following  verses :
@@ -9698,7 +10181,8 @@ place  thus  do  the  thoughts,  when  all  activity  ceases, become  quiet®  i
 
 (4)  By  the  serenity  of  his  thoughts  a man  blots  oUt all  actions,  whether  good  or  bad.  Dwelling  within his  Self  with  serene  thoughts,  he  obtains  imperjghable  happiness.
 
-(5)  If  the  thoughts  of  a man  were  so  fixed  on Brahman  as  they  are  on  the  things  of  this  world, who  would  not  then  be  freed  from  bondage  ? .
+(5)  If  the  thoughts  of  a man  were  so  fixed  on
+Brahman  as  they  are  on  the  things  of  this  world, who  would  not  then  be  freed  from  bondage  ? .
 
 (6)  The  mind,  it  is  said,  is  of  two  kinds,  pure  or impure;  impure  from  the  contact  with  lust,  pure when  free  from  lust'^.
 
@@ -9730,7 +10214,9 @@ place  thus  do  the  thoughts,  when  all  activity  ceases, become  quiet®  i
 
 '(ii)  Mind  alone  is  the  cause  of  bondage  and liberty  for  men ; if  attached  to  the  world,  it  becomes behind ; if  free  from  the  world,  that  is  liberty  *.
 
-Therefore  those  who  do  not  offer  the  Agnihotra (as  described  above),  who  do  not  lay  the  fires  (with the  bricks,  as  described  above),  who  are  ignorant  (of the  mind  being  the  cause  of  the  round  of  births),  who do  not  meditate  (on  the  Self  in  the  solar  orb)  are debarred  from  remembering  the  ethereal  place  of Brahman.  Therefore  that  fire  is  to  receive  oblations, is  to  be  laid  with  bricks,  is  to  be  praised,  to be  meditated  on.
+Therefore  those  who  do  not  offer  the  Agnihotra
+(as  described  above),  who  do  not  lay  the  fires  (with the  bricks,  as  described  above),  who  are  ignorant  (of the  mind  being  the  cause  of  the  round  of  births),  who do  not  meditate  (on  the  Self  in  the  solar  orb)  are debarred  from  remembering  the  ethereal  place  of
+Brahman.  Therefore  that  fire  is  to  receive  oblations, is  to  be  laid  with  bricks,  is  to  be  praised,  to be  meditated  on.
 
 *35*.  Adoration  to  Agni,  the  dweller  on  earth,  who remembers  his  world.  Grant  that  world  to  this  thy worshipper !
 
@@ -9756,9 +10242,11 @@ He  who  is  the  person  in  the  sun,  I am  he^  *
 
 And  wRat  is  meant  by  the  true  one  is  the  essence of  the  sun,  that  which  .is  bright,  personal,  sexless*; a portion  (only)  of  the  light  which  pervades  the ether ; which  is,  as  it  were,  in  the  midst  of  the  sun, and  in  the  eye,  and  in  the  fire.  That  is  Brahman, that  is  immortal,  that  is  splendour.  ^ ,
 
-That  is  the  true  one,  a portion  (only)  of  the  light which  pervades  the  ether,  which  is  in  the  midst  of the  sun,  the  immortal,  of  which  Soma  (the  moon) and  the  vital  breaths  also  are  offshoots : that  is Brahman,  that  is  immortal,  that  is  splendour.
+That  is  the  true  one,  a portion  (only)  of  the  light which  pervades  the  ether,  which  is  in  the  midst  of the  sun,  the  immortal,  of  which  Soma  (the  moon) and  the  vital  breaths  also  are  offshoots : that  is
+Brahman,  that  is  immortal,  that  is  splendour.
 
-That  is  the  true  one,  a portion  (only)  of  the  light which  pervades  the  ether,  which  in  the  midst  of  the sun  shines  as  Ya^s,  viz.  as  Om,  as  water,  light, essence,  immortal.  Brahman,  Bhh//,  Bhuva4,  Svar, Om.
+That  is  the  true  one,  a portion  (only)  of  the  light which  pervades  the  ether,  which  in  the  midst  of  the sun  shines  as  Ya^s,  viz.  as  Om,  as  water,  light, essence,  immortal.  Brahman,  Bhh//,  Bhuva4,  Svar,
+Om.
 
 ‘ 7'he  eight-footed ^ the  bright,  the  swan,  bound*
 
@@ -9778,7 +10266,8 @@ y *
 with  three  threads,  the  infinitely  small,  the  imperishable, blind  for  good  and  evil,  kindled  with  light — he who  sees  him,  sees  everything.’
 
 A portion  (only)  of  the  light  which  pervades  the ether,  are  the  two  rays  rising  in  the  midst  of  the sun.  That  is  the  knower*  (the  Sun),  the  true  one.
-That  is  the  Ya/us,  that  is  the  heat,  that  is  Agni (fire),  that  is  VAyu  (wind),  that  is  breath,  that  is water,  that  is  the  moon,  that  is  bright,  that  is  immortal, that  is  the  place  of  Brahman,  that  is  the  ocean of  light.  In  that  ocean  the  sacrificers  are  'dissolved^ like  salt,  and  that  is  oneness  with  Brahman,  for  all desires  are  there  fulfilled.  And  here  they  quote :
+That  is  the  Ya/us,  that  is  the  heat,  that  is  Agni
+(fire),  that  is  VAyu  (wind),  that  is  breath,  that  is water,  that  is  the  moon,  that  is  bright,  that  is  immortal, that  is  the  place  of  Brahman,  that  is  the  ocean of  light.  In  that  ocean  the  sacrificers  are  'dissolved^ like  salt,  and  that  is  oneness  with  Brahman,  for  all desires  are  there  fulfilled.  And  here  they  quote :
 
 ‘ Like  a lamp,  moved  by  a gentle  wind,  he  who dwells  within  the  gods  shines  forth.  He  who  knows this,  he  is  the  knower,  he  knows  the  difference  (between the  high  and  the  highest  Brahman) ; having obtained  unity,  he  becomes  identified  with  it.
 
@@ -9795,7 +10284,8 @@ VI  PRAPAn/AKA,  37.  317
 
 is  the  Ahavanlya-fire ; and  this  is  done  to  increase our  bodily  vigour,  to  gain  the  world  of  purity,  and for  the  sake  of  immortality.  And  here  they  quote ;
 
-‘ Let  him  who  longs  for  heaven,  offer  an  Agnihotra.  By  an  Agnish/oma  he  wins  the  kingdom of  Yama ; by  Uktha,  the  kingdom  of  Soma ; by a Shoflfasin-sacrifice,  the  kingdom  of  Sftrya ; by  an AtirAtra-sacrifice,  the  kingdom  of  Indra ; by  the sacrifices  beginning  with  the  twelve-night  sacrifice and  ending  with  the  thousand  years’  sacrifice,  the world  of  Pr^Apati,  .
+‘ Let  him  who  longs  for  heaven,  offer  an  Agnihotra.  By  an  Agnish/oma  he  wins  the  kingdom of  Yama ; by  Uktha,  the  kingdom  of  Soma ; by a Shoflfasin-sacrifice,  the  kingdom  of  Sftrya ; by  an
+AtirAtra-sacrifice,  the  kingdom  of  Indra ; by  the sacrifices  beginning  with  the  twelve-night  sacrifice and  ending  with  the  thousand  years’  sacrifice,  the world  of  Pr^Apati,  .
 
 As  a lamp  burns  so  long  as  the  vessel  that  hoJds the  wick  is  filled  with  oil,  these  two,  the  Self  and  the bright  Sun,  remain  so  long  as  the  egg  (of  the  world) and  he  who  dwells  within  it  hold  together.’
 
@@ -9819,17 +10309,25 @@ And  thus  he  said : ,
 MAITRAVAA'A-BE^AHMAiVA-UPANISHAD.
 
 38.  He  who  offers  the  Agnihotra  breaks  through
-net  of  desire.  Then,  cutting  through  bewildermeh^ never  approving  of  anger,  meditating  on  one  desir^ (that  of  liberty),  he  breaks  through  the  shrine  'of Brahman  with  its  four  nets,  and  proceeds  thence  to the  ether.  For  having  there  broken  through  the (four)  spheres  of  the  Sun,  the  Moon,  the  Fire,  and Goodness,  he  then,  being  purified  himself,  beholds dwelling  in  goodness,  immovable,  immortal,  indestructible, firm,  bearing  the  name  of  Vish«u,  the highest  abode,  endowed  with  love  of  truth  and  omniccience,  the  self-dependent  Intelligence  (Brahman), standing  in  its  own  greatness.  And  here  they  quote :
+net  of  desire.  Then,  cutting  through  bewildermeh^ never  approving  of  anger,  meditating  on  one  desir^
+(that  of  liberty),  he  breaks  through  the  shrine  'of
+Brahman  with  its  four  nets,  and  proceeds  thence  to the  ether.  For  having  there  broken  through  the
+(four)  spheres  of  the  Sun,  the  Moon,  the  Fire,  and
+Goodness,  he  then,  being  purified  himself,  beholds dwelling  in  goodness,  immovable,  immortal,  indestructible, firm,  bearing  the  name  of  Vish«u,  the highest  abode,  endowed  with  love  of  truth  and  omniccience,  the  self-dependent  Intelligence  (Brahman), standing  in  its  own  greatness.  And  here  they  quote :
 
 ‘ In  the  midst  of  the  sun  stands  the  moon,  in the  midst  of  the  moon  the  fire,  in  the  midst  of  fire goodness,  in  the  midst  of  goodness  the  Eternal.’
 
-Having  meditated  on  him  who  has  the  breadth of  a thumb  within  the  span  (of  the  heart)  in  the body,  who  is  smaller  than  small,  he  obtains  the nature  of  the  Highest;  there  all  desires  are  fulfilM^* And  on  this  they  quote:
+Having  meditated  on  him  who  has  the  breadth of  a thumb  within  the  span  (of  the  heart)  in  the body,  who  is  smaller  than  small,  he  obtains  the nature  of  the  Highest;  there  all  desires  are  fulfilM^*
+And  on  this  they  quote:
 
-' ‘ Having  the  breadth  of  a thumb  within  the  span (of  the  heart)  in  the  body,  like  the  flame  of  a lamp, burning  twofold  or  threefold,  that  glorified  Brahman, the  great  God,  has  entered  into  all  the  worlds.  Om  J Adoration  to  Brahman ! Adoration!’  I.
+' ‘ Having  the  breadth  of  a thumb  within  the  span
+(of  the  heart)  in  the  body,  like  the  flame  of  a lamp, burning  twofold  or  threefold,  that  glorified  Brahman, the  great  God,  has  entered  into  all  the  worlds.  Om  J
+Adoration  to  Brahman ! Adoration!’  I.
 
 Seventh  PrapAtnaka.
 
-I.  Agni,  the  GAyatra  (metre),  the  Trivnt  (hymn), the  Rathantara  (song),  the  spring,  the  upward  breath (pr4«a),  the  Nakshatras,  the  Vasus  (deities) — these rise  in  the  East  they  warm,  they  rain,  fShtey  praise  ^
+I.  Agni,  the  GAyatra  (metre),  the  Trivnt  (hymn), the  Rathantara  (song),  the  spring,  the  upward  breath
+(pr4«a),  the  Nakshatras,  the  Vasus  (deities) — these rise  in  the  East  they  warm,  they  rain,  fShtey  praise  ^
 
 Other  MSS.  read  sruvanli,  which  seems  better.
 
@@ -9839,7 +10337,8 @@ VII  PRAPAr^AKA,  4.  359
 
 2.  Indra,  the  Trish^ubh  (metre),  the  PawA’adaJa
 
-(hymn),  the  Brihzt  (song),  the  summer,  the  throughgoing  breath  (VyAna),  Soma,  the  Rudras — these  rise in  the  South ; they  warm,  they  rain,  they  praise,  they enter  again  into  him,  they  look  out  from  him.  He (the  sun)  is  without  end  or  beginning,  unmeasured, unlimited,  not  to  be  moved  by  another,  self-dependeftt,  without  sign,  without  form,  of  endless  power,
+(hymn),  the  Brihzt  (song),  the  summer,  the  throughgoing  breath  (VyAna),  Soma,  the  Rudras — these  rise in  the  South ; they  warm,  they  rain,  they  praise,  they enter  again  into  him,  they  look  out  from  him.  He
+(the  sun)  is  without  end  or  beginning,  unmeasured, unlimited,  not  to  be  moved  by  another,  self-dependeftt,  without  sign,  without  form,  of  endless  power,
 ||ie  creator,  the  maker  of  light.  ^
 
 3.  The  Maruts,  the  6^agatl  (metre),  the  Saptadara,
@@ -9857,7 +10356,9 @@ ikavwwa  (hymn),  the  Vaird^  (song),  the  autumn, he  equal  breath  (samAna)
 /praise^  they  enter  again  into  him,  they  look  out  from him.  He  is  pure  within,  purifying,  undeveloped, tranquil,  breathless,  selfless,  endless.
 
 5.  Mitr4-Varu»au,  the  Pahkti  (metre),  the  Tri»a-
-vatrayastriwja  (hymns),  the  .SAkvara-raivata  (songs), the  snowy  and  dewy  seasons,  the  out-going  breath (udclria),  the  Angiras,  the  Moon — these  rise  above ; they  warm,  they  rain,  they  praise,  they  enter  again into  him,  they  look  out  from  him — who  is  called F^rawava  (Om),  the  leader,  consisting  of  light,  without sleep,  old  age,  death,  and  sorrow.
+vatrayastriwja  (hymns),  the  .SAkvara-raivata  (songs), the  snowy  and  dewy  seasons,  the  out-going  breath
+(udclria),  the  Angiras,  the  Moon — these  rise  above ; they  warm,  they  rain,  they  praise,  they  enter  again into  him,  they  look  out  from  him — who  is  called
+F^rawava  (Om),  the  leader,  consisting  of  light,  without sleep,  old  age,  death,  and  sorrow.
 
 6.  kSani  (Saturn),  Rahu  and  Ketu  (the  ascending
 and  descending  nodes),  the  serpents,  Rakshas,  Yakshas,  men,  birds,  ^arabhas,  elephants,  &c. — ^these  rise below ; they  warm,  they  rain,  they  praise,  they  enter agkin  into  him,  they  look  out  from  him — he  who  is wise,  who  keeps  things  in  their  right  place,  the  centre of  all,  the  imperishable,  the  pure,  the  purifier,  the bright,  the  patient,  the  tranquil.
@@ -9866,7 +10367,8 @@ and  descending  nodes),  the  serpents,  Rakshas,  Yakshas,  men,  birds,  ^ara
 within  the  heart,  kindled  like  fire,  endowed  with all  forms.  Of  him  is  all  this  food,  within  him  all creatures  are  woven.  That  Self  is  free  from  sin^, free  from  old  age,  from  death  and  grief,  from  hunger and  thirst,  imagining  nothing  but  what  it  ought  to imagine,  and  desiring  nothing  but  what  it  ought
 
 * to  desire.  He  is  the  highest  lord,  he  is  the  supreme
-master  of  all  beings,  the  guardian  of  all  beings,  a boundary  keeping  all  thiqgs  apart  in  their  right places*.  He  the  Self,  the  lord,  is  indeed  .Sambhu, Bhava,  Rudra,  PrafApati,  the  creator  of  all,  Hifa»ya-
+master  of  all  beings,  the  guardian  of  all  beings,  a boundary  keeping  all  thiqgs  apart  in  their  right places*.  He  the  Self,  the  lord,  is  indeed  .Sambhu,
+Bhava,  Rudra,  PrafApati,  the  creator  of  all,  Hifa»ya-
 
 ‘ See  ArAand.Up.yiII,7, 1.  ‘ v ‘
 
@@ -9880,7 +10382,8 @@ vii  prapAzwaka,  8.
 garbha,  the  true,  breath,  the  swan,  the  ruler,  the eternal,  Vishnu,  Ndrdya«a.  And  he  who  abides  in the  fire,  and  he  who  abides  in  the  heart,  and  he  who abides  in  the  sun,  they  are  one  and  the  same.  To thee  who  art  this,  endowed  with  all  forms,  settled  in the  true  ether,  be  adoration !
 
 8.  Now  follow  the  impediments  in  the  way  of  know-
-ledge, O King  * ! This  is  indeed  the  origin  of  the  net of  bewilderment,  that  one  who  is  worthy  of  heaven lives  witl^  those  who  are  not  worthy  of  heaven.  That is  it.  Though  they  have  been  told  that  there  is  a grove  before  them,  they  cling  to  a small  shrub.  And others  also  who  are  always  merry,  always  abroad, always  begging,  always  making  a living  by  handiwork; and  others  who  are  begging  in  towns,  performing sacrifices  for  those  who  are  not  nlloWed  to offer  sacrifices,  who  make  themselves  the  pupils  of 6'fidras,  and  iS'fidras  who  know  the  sacred  books ; and  others  who  are  malignant,  who  use  bad  language, dancers,  prize-fighters,  travelling  mendicajjJS)  actors, those  who  have  been  degraded  in  the  king’s  service ; and  others  who  for  money  pretend  that  they  can  lay (the  evil  influences)  of  Yakshas,  Rdkshasas,  ghosts, goblins,  devils,  serpents,  imps,  &c. ; and  others  who falsely  wear  red  dresses  ^ earrings,  and  skulls ; and  , others  who 'wish  to  entice  by  the  jugglery  of  false arguments,  mere  comparisons  and  paralogisms,  the believers  in  the  Veda — with  all  these  he  should  not
+ledge, O King  * ! This  is  indeed  the  origin  of  the  net of  bewilderment,  that  one  who  is  worthy  of  heaven lives  witl^  those  who  are  not  worthy  of  heaven.  That is  it.  Though  they  have  been  told  that  there  is  a grove  before  them,  they  cling  to  a small  shrub.  And others  also  who  are  always  merry,  always  abroad, always  begging,  always  making  a living  by  handiwork; and  others  who  are  begging  in  towns,  performing sacrifices  for  those  who  are  not  nlloWed  to offer  sacrifices,  who  make  themselves  the  pupils  of 6'fidras,  and  iS'fidras  who  know  the  sacred  books ; and  others  who  are  malignant,  who  use  bad  language, dancers,  prize-fighters,  travelling  mendicajjJS)  actors, those  who  have  been  degraded  in  the  king’s  service ; and  others  who  for  money  pretend  that  they  can  lay
+(the  evil  influences)  of  Yakshas,  Rdkshasas,  ghosts, goblins,  devils,  serpents,  imps,  &c. ; and  others  who falsely  wear  red  dresses  ^ earrings,  and  skulls ; and  , others  who 'wish  to  entice  by  the  jugglery  of  false arguments,  mere  comparisons  and  paralogisms,  the believers  in  the  Veda — with  all  these  he  should  not
 
 ^ This  king  is  not  meant  fcA  Brzhadratha.
 
@@ -9893,11 +10396,13 @@ live  together.  They  are  clearly  thieves,  and  unworthy »of  heaven.  And 
 
 ‘ The  world  unsettled  by  the  paralogisms  of  the denial  of  Self,  by  false  comparisons  and  arguments, does  not  know  what  is  the  difference  between  Veda and  philosophy’.’
 
-•9.  Bnhaspati,  having  become  ■S'ukra,  brought  forth that  false  knowledge  for  the  safety  of  Indra  and  for th.e  destruction  of  the  Asuras.  By  it  they  show  that good  is  evil,  and  that  evil  is  good.  They  say  that  we ought  to  ponder  on  the  (new)  law,  which  upsets  the Veda  and  the  other  sacred  books  Therefore  let  no one  ponder  on  that  false  knowledge : it  is  wrong,  it is,  as  it  were,  barren.  Its  reward  lasts  only  as  long as  the  pleasure  lasts,  as  with  one  who  has  fallen  from his*  caste.  • Let  that  false  science  not  be  attempted, for  thus  it  is  said :
+•9.  Bnhaspati,  having  become  ■S'ukra,  brought  forth that  false  knowledge  for  the  safety  of  Indra  and  for th.e  destruction  of  the  Asuras.  By  it  they  show  that good  is  evil,  and  that  evil  is  good.  They  say  that  we ought  to  ponder  on  the  (new)  law,  which  upsets  the
+Veda  and  the  other  sacred  books  Therefore  let  no one  ponder  on  that  false  knowledge : it  is  wrong,  it is,  as  it  were,  barren.  Its  reward  lasts  only  as  long as  the  pleasure  lasts,  as  with  one  who  has  fallen  from his*  caste.  • Let  that  false  science  not  be  attempted, for  thus  it  is  said :
 
 (1)  Widely  opposed  and  divergent  are  these  two, the  one  known  as  false  knowledge,  the  other  as knowledg''.  I (Yama)  believe  Na>^iketas  to  be possessed  by  a desire  of  knowledge;  even  many pleasures  do  not  move  thee*.
 
-(2)  He  who  knows  at  the  same  time  both  the imperfect  (sacrifice,  &c.)  and  the  perfect  knowledge (of  the  Self),  he  crosses  death  by  means  of  the imperfect,  and  obtains  immortality  by  nieans  of  the perfect  knowledge*.
+(2)  He  who  knows  at  the  same  time  both  the imperfect  (sacrifice,  &c.)  and  the  perfect  knowledge
+(of  the  Self),  he  crosses  death  by  means  of  the imperfect,  and  obtains  immortality  by  nieans  of  the perfect  knowledge*.
 
 .{3)  Those  who  are  wrapped  up®  in  the  midst  of
 
@@ -9962,7 +10467,8 @@ vii  prapAzwaka,  II.  3f5
 
 (5)  Brought  forth  by  the  touch  of  the  fire,  as  with
 
-a churning-stick,  it  is  at  first  a minim,  from  the minim  it  becomes  in  the  throat  a double  minim ; on  the  tip  of  the  tongue  know  that  it*is  a treble minim,  and,  when  uttered,  they  call  it  the  alphabet ((TTOixeia)  \ ,
+a churning-stick,  it  is  at  first  a minim,  from  the minim  it  becomes  in  the  throat  a double  minim ; on  the  tip  of  the  tongue  know  that  it*is  a treble minim,  and,  when  uttered,  they  call  it  the  alphabet
+((TTOixeia)  \ ,
 
 (6)  He  who  sees  this,  does  not  see  death,  nor  disease, nor  misery,  for  seeing  he  sees  all  (objectively, not  as  affecting  him  subjectively) ; he  become^  all everywhere  (he  becomes  Brahman).
 
@@ -9972,11 +10478,13 @@ a churning-stick,  it  is  at  first  a minim,  from  the minim  it  becomes  in
 
 ' A comparison  of  this  verse  with  KMnd,  Up.  VII,  26^shdws the  great  freedom  with  which  the  wording  of  these  ancient  verses was  treated.  Instead  of —
 
-Na  pajyan  mr/lyum  pajyati  na  rogaw  nota  duAkhatSm, Sarvaw  hi  pajyan  pa^yati  sarvam  apnoti  sarvaja>4,
+Na  pajyan  mr/lyum  pajyati  na  rogaw  nota  duAkhatSm,
+Sarvaw  hi  pajyan  pa^yati  sarvam  apnoti  sarvaja>4,
 
 .the  A^-4Sndogya  Up.  reads :
 
-Na  pajyo*  mr/tyum  paryati  na  rog?im  nota  du^khatSm, Sarva;;^  ha  pajya^  pajyati  sarvam  Apnoti  sarvaja^.
+Na  pajyo*  mr/tyum  paryati  na  rog?im  nota  du^khatSm,
+Sarva;;^  ha  pajya^  pajyati  sarvam  Apnoti  sarvaja^.
 
 ^ The  conditions  here  described  are  sometimes  called  the  Vijva (Vawvdnara),  Tajg^asa,  Pra^Tla,  and  Turtya.  In  the  first  state  the Self  is  awake,  and  enjoys  the  ^orld ; in  the  second  he  sees  everything as  in  a dream ; in  the  third  the  two  former  states  cease,  vSid he  is  absorbed  in  sleep;  in  the  fourth  he  becomes  again  the  pure Self.  In  the  first  state  the  Self  haij  the  disguise  of  a coarse  material body ; in  thfc*  second  of*  a subtle  material  body ; in  the  third  its disguise  is  potential  only;  in  the  fourth  it  has  no  disguise,  either potential  or  realised.
 
@@ -10209,7 +10717,8 @@ PUBLISHED  FOR  THE  UNIVERSITY  BY
 
 HENEY  PROWDE,
 
-AT  THE*  OXFORD  UNIVERSITY  PRESS  WAREHOUSE, AMEN  CORNER,  LONDON.
+AT  THE*  OXFORD  UNIVERSITY  PRESS  WAREHOUSE,
+AMEN  CORNER,  LONDON.
 
 ALSO  TO  BE  HAD  AT  THE
 
@@ -10377,7 +10886,8 @@ The  Holy  Bible  in  the  earliest  English  Versions,
 made  from  the  Latin  Vulgate  by  John  Wycliffe  and  his  followers: edited  by  the  Rev.  J.  Forshall  and  Sir  F.  Madden.  4 vols.  1850.
 Royal  4to.  cloth,  3/.  35.
 
-Also  reprinted  from  the  above,  with  Introduction  and Glossary  by  W.  W.  Skeat,  M.A.
+Also  reprinted  from  the  above,  with  Introduction  and
+Glossary  by  W.  W.  Skeat,  M.A.
 
 The  New  Testament  in  English,  according  to
 
@@ -10402,7 +10912,8 @@ S
 
 Origenis  Hexaplorum  quae  supersunt;  sive,
 
-Veterum  Interprctum  Graecorum  in  totum  Vetus  Testamentum Fragmenta.  Kdidit  Fridericus  Field,  A.M.  a vols.  1875.  410. cloth,  5/.  5s,
+Veterum  Interprctum  Graecorum  in  totum  Vetus  Testamentum
+Fragmenta.  Kdidit  Fridericus  Field,  A.M.  a vols.  1875.  410. cloth,  5/.  5s,
 
 Libri  Psalntorum  Versio  antiqua  Latiija,  cum
 
@@ -10803,7 +11314,9 @@ MATHEMATICS,  PHYSICAL  SCIENCE,  &c.
 
 Astronomical  Observations  made  at  the  Uni-
 
-versity  Observatory,  Oxford,  under  the  direction  of  C.  Pritchard, M.A.,  Savilian  Professor  of  Astronomy,  No.  i.  1878.  Royal  8vo. ‘paper  covers,  3s,  6rf,
+versity  Observatory,  Oxford,  under  the  direction  of  C.  Pritchard,
+M.A.,  Savilian  Professor  of  Astronomy,  No.  i.  1878.  Royal  8vo.
+‘paper  covers,  3s,  6rf,
 
 Treatise  on  Infinitesimal  Calculus.  By  Bartho-
 
@@ -10909,7 +11422,8 @@ quities  in  the  University  Galleries^  Oxford.  By  W,  S.  W.  Vaux,  M.A., 
 
 ^ Ibntrtti  S3ooi^8  of  lEast.
 
-Translated  by  various  Oriental  Scholars,  and  edited  by F.  Max  Muller.
+Translated  by  various  Oriental  Scholars,  and  edited  by
+F.  Max  Muller.
 
 Vol.  I.  The  Upanishads.  Translated  by  F.  Max
 
@@ -11055,7 +11569,8 @@ Description  of  Sukhavatt,  the  Land  of  Bliss.  Edited  by  F.  Max Muller, 
 
 Mediaeval  and  Modern  Series.  Vol.  I.  Part  I.
 
-Sinomma  Bartholomei';  A Glossary  from  a Fourteenth-Century MS.  in  the  Library  of  Pembroke  College,  Oxford.  Edited  by  J.
+Sinomma  Bartholomei';  A Glossary  from  a Fourteenth-Century
+MS.  in  the  Library  of  Pembroke  College,  Oxford.  Edited  by  J.
 L.  G.  Mowat,  M.A.,  Fellow  of  Pembroke  College.  Small  4to. 3s.
 
 v.  •
@@ -11154,7 +11669,8 @@ Skeat,  M.A.  Third  Edition.  Extra  fcap.  8vo.  cloth,  ^s.  6i/,
 Chaucer.  The  Prioresses  Tale;  Sir  Thopas ;
 
 The  Monkes  Tale;  The  Clerkes  Tale;  The  Squieres  Tale,  See.
-Edited  by  W.  W.  Skeat,  M.A.  Second  Edition.  Extra  fcap. 8 VO.  cloth,
+Edited  by  W.  W.  Skeat,  M.A.  Second  Edition.  Extra  fcap.
+8 VO.  cloth,
 
 jChamer.  The  Tale  'of  the  Man  of  Lawe;
 
@@ -11284,7 +11800,8 @@ it
 
 5.  Bacon.
 
-I.  Advancement  of  Learning.  Edited  by  W.  Aldis  Wright, M.A.  Second  Edition.  Extra  fcap.  8vo.  cloth,  4J.
+I.  Advancement  of  Learning.  Edited  by  W.  Aldis  Wright,
+M.A.  Second  Edition.  Extra  fcap.  8vo.  cloth,  4J.
 
 II.  The  Essays.  With  Introduction  and  Notes.  By  J.  R.
 Thursficld,  M.A.,  Fellow  and  formerly  Tutor  of  Jesus
@@ -11854,7 +12371,8 @@ scribed  in  Extracts  from  the  best  Memoirs  of  the  Seventeenth Century.  
 
 V.  GEEMAN.
 
-LA^rae’S  aemon  Course.  By  HERMANN  liANCE, Teacher  of  Modern  Languages,  Manchester :
+LA^rae’S  aemon  Course.  By  HERMANN  liANCE,
+Teacher  of  Modern  Languages,  Manchester :
 
 The  Germans  at  Home;  a Practical  IntroSuc-
 
@@ -11914,7 +12432,8 @@ atCritic^l  Introduction  and  Notes.  Second  Edition.  Extra  fcap. 8vo.  clot
 
 Modern  German  Reader.  A Graduated  Collec-
 
-tion  of  Prose  Extracts  from  Modern  German  writers Part  I.  With  English  Notes,  a Grammatical  Appendix,  and  a complete Vocabulary.  Third  Edition.  Extra  fcap.  8vo.  cloth,  2s.  6(f.
+tion  of  Prose  Extracts  from  Modern  German  writers
+Part  I.  With  English  Notes,  a Grammatical  Appendix,  and  a complete Vocabulary.  Third  Edition.  Extra  fcap.  8vo.  cloth,  2s.  6(f.
 Parts  II  and  111  in  Preparation.
 
 Lessing's  Nathan  der  Weise.  With  Introduc-
@@ -11953,7 +12472,9 @@ Cambridge.  Crown  8vo.  cloth,  6</.  ,
 
 Answers  to  the  Examples  in  Figures  made  Easy,
 
-together  with  two  thousand  additional  Examples  formed  from  the Tables  in  the  same,  with  Answers.  By  the  same  Author.  Crown 8 VO.  cloth,  Is.
+together  with  two  thousand  additional  Examples  formed  from  the
+Tables  in  the  same,  with  Answers.  By  the  same  Author.  Crown
+8 VO.  cloth,  Is.
 
 TJu  Scholars  Arithmetic;  with  Answers  to
 

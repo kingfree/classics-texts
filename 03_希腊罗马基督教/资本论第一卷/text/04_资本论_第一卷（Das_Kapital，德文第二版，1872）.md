@@ -107,13 +107,15 @@ An  und  für  sich  handelt  es  sich  nicht  uin  den  höheren oder  niedrige
 
 Aber  abgesehn  hiervon.  Wo  die  kapitalistische  Produktion völlig  bei  uns  eingebürgert  ist,  z.  B.  in  den  eigentlichen  Fabriken, sind  die  Zustände  viel  schlechter  als  in  England,  weil  das Gegengewicht  der  Fabrikgesetze  fehlt.  In  allen  andren  Sphären quält  uns,  gleich  dem  ganzen  übrigen  kontinentalen  Westeuropa, nicht  nur  die  Entwicklung  der  kapitalistischen  Produktion,  sondern auch  der  Mangel  ihrer  Entwicklung.  Neben  den  modernen Nothständeu  drückt  uns  eine  ganze  Reihe  vererbter  Nothstände, entspringend  aus  der  Fortvegetation  alterthtimlicher,  überlebter Produktionsweisen  mit  ihrem  Gefolg  von  zeitwidrigen  gesellschaftlichen und  politischen  Verhältnissen.  Wir  leiden  nicht nur  von  den  Lebenden,  sondern  auch  von  den  Todten.  Le  mort saisit  le  vif!
 
-Im  Vergleich  zur  englischen  ist  die  sociale  Statistik  Deutschlands und  des  übrigen  kontinentalen  Westeuropa^  elend.  Dennoch lüftet  sie  den  Schleier  grade  genug,  um  hinter  demselben ein  Medusenhaupt  ahnen  zu  lassen.  Wir  würden  vor  unsren eignen  Zuständen  erschrecken,  wenn  unsre  Regierungen  und Parlamente,  wie  in  England,  periodische  Untersuchungskommissionen  Uber  die  ökonomischen  Verhältnisse  bestallten,  wenn diese  Kommissionen  mit  derselben  Machtvollkommenheit,  wie in  England,  zur  Erforschung  der  Wahrheit  ausgerüstet  würden, wenn  es  gelänge,  zu  diesem  Behuf  ebenso  sachverständige, unparteiische  und  rücksichtslose  Männer  zu  finden,  wie  die
+Im  Vergleich  zur  englischen  ist  die  sociale  Statistik  Deutschlands und  des  übrigen  kontinentalen  Westeuropa^  elend.  Dennoch lüftet  sie  den  Schleier  grade  genug,  um  hinter  demselben ein  Medusenhaupt  ahnen  zu  lassen.  Wir  würden  vor  unsren eignen  Zuständen  erschrecken,  wenn  unsre  Regierungen  und
+Parlamente,  wie  in  England,  periodische  Untersuchungskommissionen  Uber  die  ökonomischen  Verhältnisse  bestallten,  wenn diese  Kommissionen  mit  derselben  Machtvollkommenheit,  wie in  England,  zur  Erforschung  der  Wahrheit  ausgerüstet  würden, wenn  es  gelänge,  zu  diesem  Behuf  ebenso  sachverständige, unparteiische  und  rücksichtslose  Männer  zu  finden,  wie  die
 
 Digitized  by  Google
 
 G
 
-Fabrikinspektoren  Englands  sind,  seine  ärztlichen  Berichterstatter Uber  „Public  Health“  (Oeffentliche  Gesundheit),  seine  Untersuchungskommissäre  über  die  Exploitation  der  Weiber  und Kinder,  über  Wohuungs-  und  Nahrungszustände  u.  s.  w.#  Perseus brauchte  eine  Nebelkappe  zur  Verfolgung  von  Ungeheuern.  Wir ziehen  die  Nebelkappe  tief  über  Aug'  und  Ohr,  um  die  Existenz der  Ungeheuer  wegleugnen  zu  können.
+Fabrikinspektoren  Englands  sind,  seine  ärztlichen  Berichterstatter Uber  „Public  Health“  (Oeffentliche  Gesundheit),  seine  Untersuchungskommissäre  über  die  Exploitation  der  Weiber  und
+Kinder,  über  Wohuungs-  und  Nahrungszustände  u.  s.  w.#  Perseus brauchte  eine  Nebelkappe  zur  Verfolgung  von  Ungeheuern.  Wir ziehen  die  Nebelkappe  tief  über  Aug'  und  Ohr,  um  die  Existenz der  Ungeheuer  wegleugnen  zu  können.
 
 Man  muss  sich  nicht  darüber  täuschen.  Wie  der  amerikanische Unabhängigkeitskrieg  des  18.  Jahrhunderts  die  Sturmglocke für  die  europäische  Mittelklasse  läutete,  so  der  aiuerika-
 | nische  Bürgerkrieg  des  19.  Jahrhunderts  für  die  europäische
@@ -124,7 +126,8 @@ i
 oder  humaneren  Formen  bewegen,  je  nach  dem  Entwicklungsgrad der  Arbeiterklasse  selbst.  Von  höheren  Motiven  abgesehn, gebietet  also  den  jetzt  herrschenden  Klassen  ihr  eigenstes \ Interesse  die  Wegräumung  aller  gesetzlich  kontrolirbareu  Hindernisse, welche  die  Entwicklung  der  Arbeiterklasse  hemmen.
 Ich  habe  desswegen  u.  a.  der  Geschichte,  dem  Inhalt  und  den Resultaten  der  englischen  Fabrikgesetzgebung  einen  so  ausführlichen Platz  in  diesem  Bande  eingeräumt,  r Eine  Nation  soll und  kann  von  der  anderen  lernen.  Auch  wenn  eine  Gesellschaft dem  Naturgesetz  ihrer  Bewegung  auf  die  Spur  gekommen  ist, — und  es  ist  der  letzte  Endzweck  dieses  Werks,  das  ökonomische Bewegungsgesetz  der  modernen  Gesellschaft  zu  enthüllen — kann  sie  naturgemässe  Entwicklungsphasen  weder überspringen,  noch  wegdekretiren.  Aber  sie  kann  die  Geburtswehen abkürzen  und  mildern.
 
-Zur  Vermeidung  möglicher  Missverständnisse  ein  Wort.  Die Gestalten  von  Kapitalist  und  Grundeigeutlmmer  zeichne  ich keineswegs  in  rosigem  Licht.  Aber  es  handelt-  sich  hier  um die  Personen  nur,  soweit  sie  die  Personifikation  ökonomischer Kategorien  sind,  Träger  von  bestimmten  Klassenverhältnissen und  Interessen.  Weniger  als  jeder  andre  kann  mein  Standpunkt, der  die  Entwicklung  der  ökonomischen  Gesellschafts-
+Zur  Vermeidung  möglicher  Missverständnisse  ein  Wort.  Die
+Gestalten  von  Kapitalist  und  Grundeigeutlmmer  zeichne  ich keineswegs  in  rosigem  Licht.  Aber  es  handelt-  sich  hier  um die  Personen  nur,  soweit  sie  die  Personifikation  ökonomischer Kategorien  sind,  Träger  von  bestimmten  Klassenverhältnissen und  Interessen.  Weniger  als  jeder  andre  kann  mein  Standpunkt, der  die  Entwicklung  der  ökonomischen  Gesellschafts-
 
 Digitized  by  Google
 
@@ -132,9 +135,11 @@ Digitized  by  Google
 
 formation  als  einen  naturgeschicbtlichen  Process  auffasst,  den Einzelnen  verantwortlich  machen  fUr  Verhältnisse,  deren  Geschöpf er  social  bleibt,  so  sehr  er  sich  auch  subjektiv  Uber  sie erheben  mag.
 
-Auf  dem  Gebiet  der  politischen  Oekonomie  begegnet  die freie  wissenschaftliche  Forschung  nicht  nur  demselben  Feinde, wie  auf  allen  anderen  Gebieten.  Die  eigentümliche  Natur  des Stoffes,  den  sie  behandelt,  ruft  wider  sie  die  heftigsten,  kleinlichsten und  gehässigsten  Leidenschaften  der  menschlichen Brust,  die  Furien  des  Privatinteresses,  auf  den  Kampfplatz.
+Auf  dem  Gebiet  der  politischen  Oekonomie  begegnet  die freie  wissenschaftliche  Forschung  nicht  nur  demselben  Feinde, wie  auf  allen  anderen  Gebieten.  Die  eigentümliche  Natur  des Stoffes,  den  sie  behandelt,  ruft  wider  sie  die  heftigsten,  kleinlichsten und  gehässigsten  Leidenschaften  der  menschlichen
+Brust,  die  Furien  des  Privatinteresses,  auf  den  Kampfplatz.
 Die  englische  Hochkirche  z.  B.  verzeiht  eher  den  Angriff  auf 38  von  ihren  39  Glaubensartikeln  als  auf  1/39  ihres  Geldeinkommens. Heutzutage  ist  der  Atheismus  selbst  eine  culpa  levis, verglichen  mit  der  Kritik  überlieferter  Eigenthumsverhältnisse.
-Jedoch  ist  hier  ein  Fortschritt  unverkennbar.  Ich  verweise z.  B.  auf  das  in  den  letzten  Wochen  veröffentlichte  Blaubuch: r Correspondence  with  Her  Majesty’s  Missions  Abroad,  regarding Industrial  Questions  and  Trade’s  Unions.“  Die  auswärtigen Vertreter  der  englischen  Krone  sprechen  es  hier  mit  dürren Worten  aus,  dass  in  Deutschland,  Frankreich,  kurz  allen  Kulturstaaten des  europäischen  Kontinents,  eine  Umwandlung  der bestehenden  Verhältnisse  von  Kapital  und  Arbeit  ebenso  fühlbar und  ebenso  unvermeidlich  ist  als  in  England.  Gleichzeitig  erklärte jenseits  des  atlantischen  Oceans  Herr  Wade,  Vicepräsident  der  Vereinigten  Staaten  von  Nordamerika,  in  öffentlichen Meetings:  Nach  Beseitigung  der  Sklaverei  trete  die  Umwandlung der  Kapital-  und  Grundeigenthumsverhältnisse  auf  die Tagesordnung!  Es  sind  diess  Zeichen  der  Zeit,  die  sich  nicht verstecken  lassen  durch  Purpurmäntel  oder  schwarze  Kutten.
+Jedoch  ist  hier  ein  Fortschritt  unverkennbar.  Ich  verweise z.  B.  auf  das  in  den  letzten  Wochen  veröffentlichte  Blaubuch: r Correspondence  with  Her  Majesty’s  Missions  Abroad,  regarding Industrial  Questions  and  Trade’s  Unions.“  Die  auswärtigen Vertreter  der  englischen  Krone  sprechen  es  hier  mit  dürren Worten  aus,  dass  in  Deutschland,  Frankreich,  kurz  allen  Kulturstaaten des  europäischen  Kontinents,  eine  Umwandlung  der bestehenden  Verhältnisse  von  Kapital  und  Arbeit  ebenso  fühlbar und  ebenso  unvermeidlich  ist  als  in  England.  Gleichzeitig  erklärte jenseits  des  atlantischen  Oceans  Herr  Wade,  Vicepräsident  der  Vereinigten  Staaten  von  Nordamerika,  in  öffentlichen Meetings:  Nach  Beseitigung  der  Sklaverei  trete  die  Umwandlung der  Kapital-  und  Grundeigenthumsverhältnisse  auf  die
+Tagesordnung!  Es  sind  diess  Zeichen  der  Zeit,  die  sich  nicht verstecken  lassen  durch  Purpurmäntel  oder  schwarze  Kutten.
 Sie  bedeuten  nicht,  dass  morgen  Wunder  geschehn  werden.
 Sie  zeigen,  wie  selbst  in  den  herrschenden  Klassen  die  Ahnung aufdämmert,  dass  die  jetzige  Gesellschaft  kein  fester  Krystall, sondern  ein  umwandlungsfähiger  und  beständig  im  Process  der Umwandlung  begriffener  Organismus  is.
 
@@ -225,7 +230,8 @@ Ein  einfaches  geometrisches  Beispiel  veranschauliche  diess.  Um  den Fläch
 
 T)  „Nothing  can  have  an  intrinsick  value“  (N.  Barbon  1.  c.  p.  16),  oder  wie Butler  sagt : 9*
 
-„The  value  of  a thing Is  just  ns  mueb  as  it  will  bring.“
+„The  value  of  a thing
+Is  just  ns  mueb  as  it  will  bring.“
 
 Digitized  by  Google
 
@@ -663,7 +669,8 @@ Indess  geht  die  einzelne  Werthform  von  selbst  in  eine  vollständigere F
 
 B.  Totale  oder  entfaltete  Werthform.
 
-z Waare  A = u W’aare  B oder  ==  v Waare  C oder  = w Waare D oder  = x Waare  E oder  = etc.
+z Waare  A = u W’aare  B oder  ==  v Waare  C oder  = w Waare
+D oder  = x Waare  E oder  = etc.
 
 (20  Ellen  Leinwand  = l Rock  oder  = 10  Pfd.  Thee  oder  = 40  Pfd.  Kaffee  oder = 1 Quarter  Weizen  oder  = 2 Unzen  Gold  oder  = */*  Tonne  Eisen  oder  = etc.)
 
@@ -731,7 +738,8 @@ C.  Allgemeine  Werthform.
 
 1 Rock  =
 
-10  Pfd.  Thee  = 40  Pfd.  Kaffee  =
+10  Pfd.  Thee  =
+40  Pfd.  Kaffee  =
 
 1 Qrtr.  Weizen  =
 
@@ -1248,7 +1256,8 @@ Digilized  by  Google
 
 73
 
-Der  Werthausdruck  einer  Waare  in  Gold  — x Waare  A = y Geldwaare  — ist  ihre  Geldform  oder  ihr  Preis.  Eine  vereinzelte Gleichung,  wie  1 Tonne  Eisen  = 2 Unzen  Gold,  genügt  jetzt  um  den Eisenwerth  gesellschaftlich  gültig  darzustellen.  Die  Gleichung  braucht nicht  länger  in  Reih  und  Glied  mit  den  Werthgleichungen  der  andren Waaren  aufzumarschiren , weil  die  Aequivalentwaare , das  Gold,  bereits den  Charakter  von  Geld  besitzt.  Die  allgemeine  relative  Werthform der  Waaren  hat  daher  jetzt  wieder  die  Gestalt  ihrer  ursprünglichen,  einfachen oder  einzelnen  relativen  Werthform.  Andrerseits  wird  der  entfaltete relative  Wertkausdruck  oder  die  eudlose  Reihe  relativer  Werthausdrücke zur  specifisch  relativen  Werthform  der  Geldwaare.  Diese Reihe  ist  aber  jetzt  schon  gesellschaftlich  gegeben  in  den  Warenpreisen. Man  lese  die  Quotationen  eines  Preiskurants  rückwärts  und man  findet  die  Werthgrösse  des  Geldes  in  allen  möglichen  Waaren dargestellt.  Geld  hat  dagegen  keinen  Preis.  Um  an  dieser  einheitlichen relativen  Werthform  der  andren  Waaren  theilzunekmen,  müsste es  auf  sich  selbst  als  sein  eignes  Aeq ui  valent  bezogen  werden.
+Der  Werthausdruck  einer  Waare  in  Gold  — x Waare  A = y
+Geldwaare  — ist  ihre  Geldform  oder  ihr  Preis.  Eine  vereinzelte Gleichung,  wie  1 Tonne  Eisen  = 2 Unzen  Gold,  genügt  jetzt  um  den Eisenwerth  gesellschaftlich  gültig  darzustellen.  Die  Gleichung  braucht nicht  länger  in  Reih  und  Glied  mit  den  Werthgleichungen  der  andren Waaren  aufzumarschiren , weil  die  Aequivalentwaare , das  Gold,  bereits den  Charakter  von  Geld  besitzt.  Die  allgemeine  relative  Werthform der  Waaren  hat  daher  jetzt  wieder  die  Gestalt  ihrer  ursprünglichen,  einfachen oder  einzelnen  relativen  Werthform.  Andrerseits  wird  der  entfaltete relative  Wertkausdruck  oder  die  eudlose  Reihe  relativer  Werthausdrücke zur  specifisch  relativen  Werthform  der  Geldwaare.  Diese Reihe  ist  aber  jetzt  schon  gesellschaftlich  gegeben  in  den  Warenpreisen. Man  lese  die  Quotationen  eines  Preiskurants  rückwärts  und man  findet  die  Werthgrösse  des  Geldes  in  allen  möglichen  Waaren dargestellt.  Geld  hat  dagegen  keinen  Preis.  Um  an  dieser  einheitlichen relativen  Werthform  der  andren  Waaren  theilzunekmen,  müsste es  auf  sich  selbst  als  sein  eignes  Aeq ui  valent  bezogen  werden.
 
 Der  Preis  oder  die  Geldform  der  Waaren  ist,  wie  ihre  Werthform  überhaupt,  eine  von  ihrer  handgreiflich  reellen  Körperform  untersehiedne,  also  nur  ideelle  oder  vorgestellte  Form.  Der  Werth  von Eisen,  Leinwand,  Weizen  u.  s.  w.  existirt,  obgleich  unsichtbar,  in diesen  Dingen  selbst;  er  wird  vorgestellt  durch  ihre  Gleichheit  mit Gold,  eine  Beziehung  zum  Gold,  die  so  zu  sagen  nur  in  ihren  Köpfen spuckt.  Der  Waarenhüter  muss  daher  seine  Zunge  in  ihren  Kopf stecken  oder  ihnen  Papierzettel  umhängen,  um  ihre  Preise  der  Aussen-
 
@@ -1388,7 +1397,8 @@ Gold  verwandeln,  obgleich  -diese  Transsubstantiation  ihr  „saurer“  ank
 Für  ihre  Preisgebung  genügt  es,  vorgestelites  Gold  ihr  gleichzusetzen.
 Durch  Gold  ist  sie  zu  ersetzen,  damit  sie  ihrem  Besitzer  den  Dienst eines  allgemeinen  Aequivalents  leiste.  Träte  der  Besitzer  de«  Eisens z.  B.  dem  Besitzer  einer  weltlustigen  Waare  gegenüber,  und  verwiese ihn  auf  den  Eißenpreis,  der  Geldform  sei,  so  würde  der  Weltlustige  antworten, wie  im  Himmel  der  heilige  Petrus  dem  Dante,  der  ihm  die Glaubensformeln  hergesagt :
 
-„Assai  bene  e trascorsa D’esta  moneta  gi'a  la  lega  e’l  peso,
+„Assai  bene  e trascorsa
+D’esta  moneta  gi'a  la  lega  e’l  peso,
 
 Ma  dimmi  se  tu  l’bai  nella  tua  borsa.  “
 
@@ -1450,7 +1460,8 @@ W — G — W.
 
 Nach  ihrem  stofflichen  Inhalt  ist  die  Bewegung  W — W,  Austausch von  Waare  gegen  Waare,  Stoffwechsel  der  gesellschaftlichen Arbeit,  in  dessen  Resultat  der  Process  selbst  erlischt.
 
-W — G.  Erste  Metamorphose  der  Waare  oder  Verkauf.  Das Ueberspringen  des  Waarenwerths  aus  dem  Waarenleib  in  den  Goldleib ist,  wie  ich  es  anderswo  bezeichnet,  der  salto  mortale  der  Waare.
+W — G.  Erste  Metamorphose  der  Waare  oder  Verkauf.  Das
+Ueberspringen  des  Waarenwerths  aus  dem  Waarenleib  in  den  Goldleib ist,  wie  ich  es  anderswo  bezeichnet,  der  salto  mortale  der  Waare.
 Misslingt  er,  so  ist  zwar  nicht  die  Waare  geprellt,  wohl  aber  der Waarenbesitzer.  Die  gesellschaftliche  Theilung  der  Arbeit  macht  seine Arbeit  ebenso  einseitig  als  seine  Bedürfnisse  vielseitig.  Eben  desswegen  dient  ihm  sein  Produkt  nur  als  Tauschwerth.  Allgemeine,  gesellschaftlich gültige  Aequi valentform  erhält  es  aber  nur  im  Geld  und das  Geld  befindet  sich  in  fremder  Tasche.  Um  es  herauszuziehn, muss  die  Waare  vor  allem  Gebrauchswerth  für  den  Geldbesitzer  sein, die  auf  sie  verausgabte  Arbeit  also  in  gesellschaftlich  nützlicher  Form verausgabt  sein  oder  sich  als  Glied  der  gesellschaftlichen  Theilung der  Arbeit  bewahren.  Aber  die  Theilung  der  Arbeit  ist  ein  naturwüchsiger Produktionsorganismus,  dessen  Fäden  hinter  dem  Rücken der  Waarenproducenten  gewebt  wurden  und  sich  fortweben.  Vielleicht ist  die  Waare  Produkt  einer  neuen  Arbeitsweise,  die  ein  neu  aufgekommenes Bedürfniss  zu  befriedigen  vorgiebt  oder  auf  eigne  Faust ein  Bedürfhiss  erst  hervorrufen  will.  Gestern  noch  eine  Funktion unter  den  vielen  Funktionen  eines  und  desselben  Waarenproducenten, reisst  sich  eine  besondre  Arbeits Verrichtung  heute  vielleicht  los  von diesem  Zusammenhang,  verselbstständigt  sich  und  schickt  eben  desswegen  ihr  Theilprodukt  als  selbstständige  Waare  zu  Markt.  Die  Umstände mögen  reif  oder  unreif  sein  für  diesen  Scheidungsprocess.  Das Produkt  befriedigt  heute  ein  gesellschaftliches  Bedürfniss.  Morgen wird  es  vielleicht  ganz  oder  theil weise  von  einer  ähnlichen  Produktenart  aus  seinem  Platze  verdrängt.  Ist  auch  die  Arbeit,  wie  die  unsres Leinwebers,  patentirtes  Glied  der  gesellschaftlichen  Arbeitstlieilung, go  ist  damit  noch  keineswegs  der  Gebrauchswerth  grade  seiner  20 Ellen  Leinwand  garantirt.  Wenn  das  gesellschaftliche  Bedürfniss  für
 
 Digilized  by  Google
@@ -1494,7 +1505,8 @@ Digitized  by  Google
 89
 
 dass  die  zwei  Goldfüchse,  wogegen  unser  Leinweber  seine  Waare. veräussert,  die  verwandelte  Gestalt  eines  Quarters  Weizen  sind.  Der Verkauf  der  Leinwand,  W — G,  ist  zugleich  ihr  Kauf,  G — W.
-Aber  als  Verkauf  der  Leinwand  beginnt  dieser  Process  eine  Bewegung, die  mit  seinem  Gegentheil  endet,  mit  dem  Kauf  der  Bibel;  als  Kauf der  Leinwand  endet  er  eine  Bewegung,  die  mit  seinem  Gegentheil begann,  mit  dem  Verkauf  des  Weizens.  W — G (Leinwand  — Geld), diese  erste  Phase  von  W — G — W (Leinwand  — Geld  — Bibel), ist  zugleich  G — W (Geld  — Leinwand),  die  letzte  Phase  einer  andren Bewegung  W — G — W (Weizen  — Geld  — Leinwand).  Die  erste Metamorphose  einer  Waare,  ihre  Verwandlung  aus  der  Waarenform in  Geld,  ist  stet«  zugleich  zweite  entgegengesetzte  Metamorphose  einer andren  Waare,  ihre  Rückverwandlung  aus  der  Geldform  in  Waare 69).
+Aber  als  Verkauf  der  Leinwand  beginnt  dieser  Process  eine  Bewegung, die  mit  seinem  Gegentheil  endet,  mit  dem  Kauf  der  Bibel;  als  Kauf der  Leinwand  endet  er  eine  Bewegung,  die  mit  seinem  Gegentheil begann,  mit  dem  Verkauf  des  Weizens.  W — G (Leinwand  — Geld), diese  erste  Phase  von  W — G — W (Leinwand  — Geld  — Bibel), ist  zugleich  G — W (Geld  — Leinwand),  die  letzte  Phase  einer  andren Bewegung  W — G — W (Weizen  — Geld  — Leinwand).  Die  erste
+Metamorphose  einer  Waare,  ihre  Verwandlung  aus  der  Waarenform in  Geld,  ist  stet«  zugleich  zweite  entgegengesetzte  Metamorphose  einer andren  Waare,  ihre  Rückverwandlung  aus  der  Geldform  in  Waare 69).
 
 G — W.  Zweite  oder  Schlussmetamorphose  der  Waare:  Kauf.
 — Weil  die  entäusserte  Gestalt  aller  andren  Waaren  oder  das  Produkt ihrer  allgemeinen  Veräusserung,  ist  Geld  die  absolut  veräusserliche  Waare.  Es  liest  alle  Preise  rückwärts  und  spiegelt  sich  so in  allen  Waarenleibera  als  dem  hingebenden  Material  seiner  eignen Waarenwerdung.  Zugleich  zeigen  die  Preise,  die  Liebesaugen,  womit ihm  die  Waaren  winken,  die  Schranke  seiner  Verwandlungsfahigkeit, nämlich  seine  eigne  Quantität.  Da  die  Waare  in  ihrer  Geldwerdung verschwindet,  sieht  man  dem  Geld  nicht  an,  wie  es  in  die  Hände seines  Besitzers  gelangt  oder  was  in  es  verwandelt  ist.  Non  ölet, wessen  Ursprungs  auch  immer.  Wenn  es  einerseits  verkaufte  Waare repräsentirt,  so  andrerseits  kaufbare  Waaren70).
@@ -1875,9 +1887,11 @@ Thon  common  whore  of  mankind.“
 
 92)  jiOvöiv  yctQ  avd-oiitnoioiv  olov  aQyvQog
 
-Knxoy  yo/.uojua  tß  knote  * zovro  xai  nökeig JJoQ&ti,  rexf*  dyÖQag  i^ayiottjoty  d öfuoy.
+Knxoy  yo/.uojua  tß  knote  * zovro  xai  nökeig
+JJoQ&ti,  rexf*  dyÖQag  i^ayiottjoty  d öfuoy.
 
-Tod3  ixdiddaxei  xni  nn^ukknooti  rpQivag XQr/Otdg  7tQog  aloyon  dv&wnoig  tyety,
+Tod3  ixdiddaxei  xni  nn^ukknooti  rpQivag
+XQr/Otdg  7tQog  aloyon  dv&wnoig  tyety,
 
 Kai  7invtog  tQyov  dvaatßetay  tldeyni.“
 
@@ -1897,7 +1911,9 @@ Neben  der  unmittelbaren  Form  des  Schatzes  läuft  seine  ästhetische Form
 
 f Die  Schatzbildung  erfüllt  verschiedne  Funktionen  in  der  Oekonomie der  metallischen  Cirkulation.  Die  nächste  Funktion  entspringt  aus den  Umlaufsbedingungen  der  Gold-  oder  Silbermünze.  Man  hat  gesehn,  wie  mit  den  beständigen  Schwankungen  der  Waarencirkulation im  Umfang,  Preisen  und  Geschwindigkeit  die  Umlaufsmasse  des  Geldes  rastlos ebbt  und  fluthet.  Sie  muss  also  der  Kontraktion  und  Expansion  fähig sein.  Bald  muss  Geld  als  Münze  attrahirt,  bald  Münze  als  Geld  repellirt  werden.  Damit  die  wirklich  umlaufende  Geldmasse  dem  Sättigangsgrad  der  Cirkulationsspliäre  stets  entspreche,  muss  das  in  einem Lande  befindliche  Gold-  oder  Silberquantum  grösser  sein  als  das  in Münzfunktion  begriffene.  Diese  Bedingung  wird  erfüllt  durch  die
 
-•*)  „Accrescere  quanto  piü  si  puö  il  numero  de’  venditori  d’ogni  merce, 'liminaire  quanto  piü  si  pnö  il  numero  dei  compratori,  questi  sono  i cardini  sui 'jQ&li  si  raggirano  tutte  le  operazioni  di  economia  politica.“  (Verri  1.  c.  p.  52.)
+•*)  „Accrescere  quanto  piü  si  puö  il  numero  de’  venditori  d’ogni  merce,
+'liminaire  quanto  piü  si  pnö  il  numero  dei  compratori,  questi  sono  i cardini  sui
+'jQ&li  si  raggirano  tutte  le  operazioni  di  economia  politica.“  (Verri  1.  c.  p.  52.)
 
 8*
 
@@ -2260,7 +2276,8 @@ Digilized  by  Google
 
 ln  G — W — G dagegen  ist  der  Rückfluss  des  Geldes  durch  die Art  seiner  Verausgabung  selbst  bedingt.  Ohne  diesen  Rückfluss  ist die  Operation  missglückt  oder  der  Process  unterbrochen  und  noch nicht  fertig,  weil  seine  zweite  Phase,  der  den  Kauf  ergänzende  und abschliessende  Verkauf  fehlt.
 
-Der  Kreislauf  W — G — W geht  aus  von  dem  Extrem  einer Waare  und  schliesst  ab  mit  dem  Extrem  einer  andren  Waare,  die aus  der  Cirkulation  heraus  und  der  Konsumtion  anheimfallt.  Konsumtion, Befriedigung  von  Bedürfnissen,  mit  einem  Wort,  Gebrauchswerth ist  daher  sein  Endzweck.  Der  Kreislauf  G — W — G geht dagegen  aus  von  dem  Extrem  des  Geldes  und  kehrt  schliesslich  zurück zu  demselben  Extrem.  Sein  treibendes  Motiv  und  bestimmender Zweck  ist  daher  der  Tauschwerth  selbst.
+Der  Kreislauf  W — G — W geht  aus  von  dem  Extrem  einer
+Waare  und  schliesst  ab  mit  dem  Extrem  einer  andren  Waare,  die aus  der  Cirkulation  heraus  und  der  Konsumtion  anheimfallt.  Konsumtion, Befriedigung  von  Bedürfnissen,  mit  einem  Wort,  Gebrauchswerth ist  daher  sein  Endzweck.  Der  Kreislauf  G — W — G geht dagegen  aus  von  dem  Extrem  des  Geldes  und  kehrt  schliesslich  zurück zu  demselben  Extrem.  Sein  treibendes  Motiv  und  bestimmender Zweck  ist  daher  der  Tauschwerth  selbst.
 
 In  der  einfachen  Waarencirkulation  haben  beide  Extreme  dieselbe ökonomische  Form.  Sie  sind  beide  Waare.  Sie  sind  auch  Waaren von  derselben  Werthgrösse.  Aber  sie  sind  qualitativ  verschiedne Gebrauchswerthe,  z.  B.  Korn  und  Kleider.  Der  Produktenaustausch, der  Wechsel  der  verschiednen  Stoffe,  worin  sich  die  gesellschaftliche Arbeit  darstellt,  bildet  hier  den  Inhalt  der  Bewegung.  Anders  in der  Cirkulation  G — W — G.  Sie  scheint  auf  den  ersten  Blick  inhaltslos, weil  tautologisch.  Beide  Extreme  haben  dieselbe  ökonomische Form.  Sie  sind  beide  Geld,  also  keine  qualitativ  unterschiedne  Gebrauchswerthe, denn  Geld  ist  eben  die  verwandelte  Gestalt  der  Waareu, worin  ihre  besondren  Gebrauchswerthe  ausgelöscht  sind.  Erst  100 Pfd.  St.  gegen  Baumwolle  und  dann  wieder  dieselbe  Baumwolle  gegen 100  Pfd.  St.  austauschen,  also  auf  einem  Umweg  Geld  gegen  Geld, dasselbe  gegen  dasselbe,  scheint  eine  ebenso  zwecklose  als  abgeschmackte Operation  4).  Eine  Geldsumme  kann  sich  von  der  andren  Geldsumme
 
@@ -2939,7 +2956,8 @@ Die  Werthe  der  Produktionsmittel,  der  Baumwolle  und  der  Spin«
 
 del,  ausgedrückt  in  dem  Preise  von  12  sh.,  bilden  also  Bestandteile des  Garnwertlm,  oder  des  Werths  des  Produkts.
 
-Nur  sind  zwei  Bedingungen  zu  erfüllen.  Einmal  müssen Baumwolle  und  Spindel  wirklich  zur  Produktion  eines  Gebrauchs* werths  gedient  haben.  Es  muss  in  unsrem  Fall  Garn  aus  ihnen  geworden sein.  Welcher  Gebrauchs werth  ihn  trägt,  ist  dem  Werth gleichgültig,  aber  ein  Gebrauchs  werth  muss  ihn  tragen.  Zweitens  ist vorausgesetzt,  dass  nur  die  unter  den  gegebenen  gesellschaftlichen Produktionsbedingungen  notwendige  Arbeitszeit  verwandt  wurde.
+Nur  sind  zwei  Bedingungen  zu  erfüllen.  Einmal  müssen
+Baumwolle  und  Spindel  wirklich  zur  Produktion  eines  Gebrauchs* werths  gedient  haben.  Es  muss  in  unsrem  Fall  Garn  aus  ihnen  geworden sein.  Welcher  Gebrauchs werth  ihn  trägt,  ist  dem  Werth gleichgültig,  aber  ein  Gebrauchs  werth  muss  ihn  tragen.  Zweitens  ist vorausgesetzt,  dass  nur  die  unter  den  gegebenen  gesellschaftlichen Produktionsbedingungen  notwendige  Arbeitszeit  verwandt  wurde.
 Wäre  also  nur  1 Pfund  Baumwolle  nöthig,  um  1 Pfund  Garn zu  spinnen,  so  darf  nur  1 Pfund  Baumwolle  verzehrt  sein  in der  Bildung  von  1 Pfund  Garn.  Ebenso  verhält  es  sich  mit  der Spindel.  Hat  der  Kapitalist  die  Phantasie  goldne  statt  eiserne Spindeln  anzuwenden,  so  zählt  im  Garnwerth  dennoch  nur  die  gesellschaftlich notwendige  Arbeit,  d.  h.  die  zur  Produktion  eiserner Spindeln  notwendige  Arbeitszeit.
 
 Wir  wissen  jetzt  welchen  Theil  des  Garnwerths  die  Produktionsmittel, Baumwolle  und  Spindel,  bilden.  Er  ist  gleich  12  sh., oder  die  Materiatur  von  zwei  Arbeitstagen.  Es  handelt  sich  also  nun um  den  Wertteil,  welchen  die  Arbeit  des  Spinners  selbst  der  Baumwolle zusetzt.
@@ -3680,7 +3698,8 @@ Länge  der  noth  wendigen  Arbeitszeit  vor,  sage  6 Stunden.  Je  nachdem di
 die  drei  verschiedne  Arbeitstage  von  7,  9 und  12  Stunden  vorstellen.
 Die  Verlängrungslinie  b c stellt  die  Länge  der  Mehrarbeit  vor.  Da der  Arbeitstag  = a b + b c oder  a c ist,  variirt  er  mit  der  variablen Grösse  b c.  Da  a b gegeben  ist,  kann  das  Verhältnis«  von  b c zu a b stets  gemessen  werden.  Es  beträgt  in  Arbeitstag  I */6,  in  Arbeitstag II  3/6  und  in  Arbeitstag  ill  6/#  von  a b.  Da  ferner  die  Proportion
 
-c,  a Arbeitstag  III
+c,  a
+Arbeitstag  III
 
 Arbeitstag  11
 
@@ -4357,7 +4376,8 @@ Digitized  by  Google
 262
 
 5.  Der  Kampf  um  den  Normalarbeitstag.  Zwangs-
-gesetze zur  Verlängerung  des  Arbeitstags  von  der Mitte  des  14.  bis  zu  Ende  des  17.  Jahrhunderts.
+gesetze zur  Verlängerung  des  Arbeitstags  von  der
+Mitte  des  14.  bis  zu  Ende  des  17.  Jahrhunderts.
 
 „Was  ist  ein  Arbeitstag?“  Wie  gross  ist  die  Zeit,  während deren  das  Kapital  die  Arbeitskraft,  deren  Tageswerth  es  zahlt,  konsumiren  darf?  Wie  weit  kann  der  Arbeitstag  verlängert  werden  über die  zur  Reproduktion  der  Arbeitskraft  selbst  nothwendige  Arbeitszeit?
 Auf  diese  Fragen , man  hat  es  gesehn , antwortet  das  Kapital : der Arbeitstag  zählt  täglich  volle  24  Stunden  nach  Abzug  der  wenigen Ruhestunden,  ohne  welche  die  Arbeitskraft  ihren  erneuerten  Dienst absolut  versagt.  Es  versteht  sich  zunächst  von  selbst,  dass  der Arbeiter  seinen  ganzen  Lebenstag  durch  nichts  ist  ausser  Arbeitskraft, dass  daher  alle  seine  disponible  Zeit  von  Natur  und  Rechtewegen Arbeitszeit  ist,  also  der  Selbstverwerthung  des  Kapitals  angehört. • Zeit  zu  menschlicher  Bildung , zu  geistiger  Entwicklung , zur Erfüllung  socialer  Funktionen,  zu  geselligem  Verkehr,  zum  freien  Spiel der  physischen  und  geistigen  Leibeskräfte,  selbst  die  Feierzeit  des Sonntags  — und  wäre  es  im  Lande  der  Sabbathheiligen  ,04)  — reiner Firlefanz!  Aber  in  seinem  masslos  blinden  Trieb,  seinem  Wehrwolfe-Heisshunger  nach  Mehrarbeit,  überrennt  das  Kapital  nicht  nur  die
@@ -4899,15 +4919,22 @@ Zum  Beweis  u.  a.  folgende  Tabelle  aus  seinem  Bericht  von  1861:
 
 Procentssitz
 
-der  in  der Manufaktur beschäftigten erwach-•«nen Männer.
+der  in  der
+Manufaktur beschäftigten erwach-•«nen
+Männer.
 
-Sterblichkeitsrate vonLungenaffektion  für je  100,000 Männer.
+Sterblichkeitsrate vonLungenaffektion  für je  100,000
+Männer.
 
 Name  des  Distrikts.
 
-Sterblichkeitsrate von Lungenaffektion für je  100.000 Frauenzimmer.
+Sterblichkeitsrate von
+Lungenaffektion für je  100.000
+Frauenzimmer.
 
-Procentsats der  in  der Manufaktur beschäftigten erwachsenen Frauenzimmer.
+Procentsats der  in  der
+Manufaktur beschäftigten erwachsenen
+Frauenzimmer.
 
 Art  der  weiblichen
 
@@ -5484,7 +5511,8 @@ Digitized  by  Google
 
 328
 
-thurns,  der  *u$rden  Arbeiten  der  Industriellen  herkommt,  in  der 1 !•-*]  1 Vermehrung  des  Tauschwerths  ihres  Machwerks  besteht“6).
+thurns,  der  *u$rden  Arbeiten  der  Industriellen  herkommt,  in  der 1 !•-*]  1
+Vermehrung  des  Tauschwerths  ihres  Machwerks  besteht“6).
 
 “Dekonomie  der  Arbeit  durch  Entwicklung  der  Produktivkraft  der Arbeit7)  bezweckt  in  der  kapitalistischen  Produktion  also  durchaus nicht  Verkürzung  des  Arbeitstags.  Sie  bezweckt  nur  Verkürzung  der für  Produktion  eines  bestimmten  Waarenquantums  noth wendigen  Arbeitszeit. Dass  der  Arbeiter  bei  gesteigerter  Produktivkraft  seiner Arbeit  in  einer  Stunde  z.  B.  10  mal  mehr  Waare  als  früher  prodncirt,  also  für  jedes  Stück  Waare  10  mal  weniger  Arbeitszeit  braucht, verhindert  durchaus  nicht,  ihn  nach  wie  vor  12  Stunden  arbeiten und  in  den  12  Stunden  1200  statt  früher  120  Stück  produciren  zu lassen.  Ja  sein  Arbeitstag  mag  gleichzeitig  verlängert  werden,  so dass  er  jetzt  in  14  Stunden  1400  Stück  producirt  u.  s.  w.  Man kann  daher  bei  Oekonomen  vom  Schlag  eines  Mac  Culloch,  Ure, Senior  und  tutti  quanti  auf  einer  Seite  lesen,  dass  der  Arbeiter  dem Kapital  für  die  Entwicklung  der  Produktivkräfte  Dank  schuldet,  weil sie  die  noth  wendige  Arbeitszeit  verkürzt,  und  auf  der  nächsten  Seite,
 
@@ -6642,7 +6670,8 @@ Digitized  by
 
 die  Produktion  für  den  Kapitalisten  vertheueni  würde,118).  In  England werden  gelegentlich  statt  der  Pferde  immer  noch  Weiber  zum Ziehn  u.  s.  w.  bei  den  Kanalbauten  verwandt  110),  weil  die  zur  Produktion von  Pferden  und  Maschinen  erheischte  Arbeit  ein  mathematisch gegebnes  Quantum,  die  zur  Erhaltung  von  Weibern  der  Surpluspopulation dagegen  unter  aller  Berechnung  steht.  Man  findet  daher  nirgendwo schamlosere  Verschwendung  von  Menschenkraft  für  Lumpereien, als  grade  in  England,  dem  Land  der  Maschinen.
 
-3 . Nächste  Wirkungen  des  maschinenmässigen Betriebs  auf  den  Arbeiter.
+3 . Nächste  Wirkungen  des  maschinenmässigen
+Betriebs  auf  den  Arbeiter.
 
 Den  Ausgangspunkt  der  grossen  Industrie  bildet,  wie  gezeigt, die  Revolution  des  Arbeitsmittels,  und  das  umgewälzte  Arbeitsmittel erhält  seine  meist  entwickelte  Gestalt  im  gegliederten  Maschinensystem der  Fabrik.  Bevor  wir  zusehn , wie  diesem  objektiven  Organismus Menschenmaterial  einverleibt  wird,  betrachten  wir  einige  allgemeine Rückwirkungen  jener  Revolution  auf  den.  Arbeiter  selbst.
 
@@ -6912,7 +6941,8 @@ Die  masslose  Verlängerung  des  Arbeitstags,  welche  die  Maschinerie in  de
 
 ,5fl)  Ich  gebe  hi.er  die  Stollbergsche  Uebereetzung  des  Gedichts , weil  « ganz  so  wie  die  früheren  Citate  über  Theilnng  der  Arbeit  den  Gegensatz  der antiken  Anschauung  zur  modernen  charakterisirt.
 
-„Schonet  der  mahlenden  Hand,  o Müllerinnen,  und  schlafet Sanft ! es  verkünde  der  Hahn  euch  den  Morgen  umsonst !
+„Schonet  der  mahlenden  Hand,  o Müllerinnen,  und  schlafet
+Sanft ! es  verkünde  der  Hahn  euch  den  Morgen  umsonst !
 
 Däo  hat  die  Arbeit  der  Mädchen  den  Nymphen  befohlen,
 
@@ -8244,7 +8274,8 @@ tern und  Arbeiterinnen  wird  jetzt  nutzlos  gefoltert  und  verkürzt durch  
 Personeneabl aller  Altersstufen, in  den  resp.
 Industrien  angewandt.
 
-Industrien  verglichen in  Hetug  auf Gesundheit.
+Industrien  verglichen in  Hetug  auf
+Gesundheit.
 
 Sterblichkeitsrate  auf  100,000  Männer  in  den resp.  Industrien  tu  den  angegebnen  Altersstufen.
 
@@ -9381,7 +9412,8 @@ fällt  nach  der  früher  gegebnen  Entwicklung  fort.
 
 Mehrarbeit
 
-Bezahlte  Arbeit Der  Kapitalist
+Bezahlte  Arbeit
+Der  Kapitalist
 
 ist  nur  populärer  Ausdruck  für  — ,
 
@@ -9413,7 +9445,8 @@ in  Arbeitslohn.
 
 Auf  der  Oberfläche  der  bürgerlichen  Gesellschaft  erscheint  der Lohn  des  Arbeiters  als  Preis  der  Arbeit,  ein  bestimmtes  Quantum Geld,  das  für  ein  bestimmtes  Quantum  Arbeit  gezahlt  wird.  Man spricht  hier  vom  Werth  der  Arbeit  und  nennt  seinen  Geldausdruck ihren  nothwendigen  oder  natürlichen  Preis.  Man  spricht  andrerseits von  Marktpreisen  der  Arbeit,  d.  h.  über  oder  unter  ihrem  nothwendigen Preis  oscillirenden  Preisen.
 
-Aber  was  ist  der  Werth  einer  Waare?  Gegenständliche Form  der  ihrer  Produktion  verausgabten  gesellschaftlichen  Arbeit.
+Aber  was  ist  der  Werth  einer  Waare?  Gegenständliche
+Form  der  ihrer  Produktion  verausgabten  gesellschaftlichen  Arbeit.
 Und  wodurch  messen  wir  die  Grösse  ihres  Werths?  Durch  die Grösse  der  in  ihr  enthaltnen  Arbeit.  Wodurch  wäre  also  der  Werth z.  13.  eines  zwölfstündigen  Arbeitstags  bestimmt?  Durch  die  in  einem . Arbeitstag  von  12  Stunden  enthaltnen  12  Arbeitsstunden,  was  eine abgeschmackte  Tautologie  ist21).
 
 ai)  „Mr.  Ricardo , ingeniously  enough , avoids  a difficulty  which , on  a first  view,  threatens  to  encumber  his  doctrine,  that  value  depcnds  on  the  quantity  of  Iabour  employed  in  production.  If  this  principle  is  rigidly  adhered  to, it  follows  tbat  tbe  value  of  Iabour  depends  on  the  quantity  of  Iabour  employed in  producing  it  — wbich  is  evidently  absurd.  By  a dexterous  turn,  therefore, Mr.  Ricardo  makcs  the  value  of  Iabour  depend  on  the  quantity  of  laboar  required  to  produce  wages,  or,  to  give  him  the  benefit  of  his  own  language,  he maintains,  that  the  value  of  Iabour  is  to  be  estimated  by  the  quantity  of  Iabour reqnired  to  produce  wages;  by  which  he  tneans  the  quantity  of  Iabour  required to  produce  the  money  or  commodities  given  to  the  labourer.  This  is  similar to  saying,  that  the  value  of  cloth  is  estimated , not  by  the  quantity  of  Iabour bestowed  on  its  production,  but  by  the  quantity  of  Iabour  bestowed  on  the
@@ -9443,7 +9476,8 @@ Digitized  by  Google
 
 557
 
-Es  nützt  nichts  den  Austausch  von  mehr  gegen  weniger Arbeit  aus  dem  Formunterschied  herzuleiten,  dass  sie  das  einemal  vergegenständlicht,  das  andremal  lebendig  ist24).  Diess  ist um  so  abgeschmackter,  als  der  Werth  einer  Waare  nicht  durch das  Quantum  wirklich  in  ihr  vergegenständlichter,  sondern  durch das  Quantum  der  zu  ihrer  Produktion  nothwendigen  lebendigen Arbeit  bestimmt  wird.  Eine  Waare  stelle  6 Arbeitsstunden  dar.
+Es  nützt  nichts  den  Austausch  von  mehr  gegen  weniger
+Arbeit  aus  dem  Formunterschied  herzuleiten,  dass  sie  das  einemal  vergegenständlicht,  das  andremal  lebendig  ist24).  Diess  ist um  so  abgeschmackter,  als  der  Werth  einer  Waare  nicht  durch das  Quantum  wirklich  in  ihr  vergegenständlichter,  sondern  durch das  Quantum  der  zu  ihrer  Produktion  nothwendigen  lebendigen Arbeit  bestimmt  wird.  Eine  Waare  stelle  6 Arbeitsstunden  dar.
 Werden  Erfindungen  gemacht,  wodurch  sie  in  3 Stunden  producirt werden  kann,  so  sinkt  der  Werth  auch  der  bereits  producirten  Waare um  die  Hälfte.  Sie  stellt  jetzt  3 statt  früher  6 Stunden  nothwendige gesellschaftliche  Arbeit  dar.  Es  ist  also  das  zu  ihrer  Produktion erheischte  Quantum  Arbeit,  nicht  deren  gegenständliche  Form,  wodurch ihre  Werthgrösse  bestimmt  wird.
 
 Was  dem  Geldbesitzer  auf  dem  Waarenmarkt  direkt  gegenübertritt, ist  in  der  That  nicht  die  Arbeit,  sondern  der  Arbeiter.  Was letztrer  verkauft,  ist  seine  Arbeitskraft.  Sobald  seine  Arbeit  wirklich beginnt,  hat  sie  bereits  aufgehört  ihm  zu  gehören,  kann  also  nicht mehr  von  ihm  verkauft  werden.  Die  Arbeit  ist  die  Substanz  und das  immanente  Mass  der  Werthe,  aber  sie  selbst  hat  keinen  Werth  25).
@@ -9690,7 +9724,9 @@ Die  Niedrigkeit  des  Arbeitspreises  wirkt  hier  als  Sporn  zur  Verlängeru
 
 Umgekehrt  aber  producirt  ihrerseits  die  Verlängerung  der  Arbeitszeit einen  Fall  im  Arbeitspreise  und  damit  im  Tages-  oder  Wochenlohn.
 
-Die  Bestimmung  des  Arbeitspreises  durch Tageswerth  der  Arbeitskraft Arbeitstag  von  gegebner  Stundenzahl ergiebt,  dass  blosse  Verlängerung  des  Arbeitstags  den  Arbeitspreis senkt,  wenn  keine  Kompensation  eintritt.  Aber  dieselben  Umstände, welche  den  Kapitalisten  befähigen,  den  Arbeitstag  auf  die  Dauer  zn verlängern,  befähigen  ihn  erst  und  zwingen  ihn  schliesslich,  den Arbeitspreis  auch  nominell  zu  senken,  bis  der  Gesammtpreis  der  ver-
+Die  Bestimmung  des  Arbeitspreises  durch
+Tageswerth  der  Arbeitskraft
+Arbeitstag  von  gegebner  Stundenzahl ergiebt,  dass  blosse  Verlängerung  des  Arbeitstags  den  Arbeitspreis senkt,  wenn  keine  Kompensation  eintritt.  Aber  dieselben  Umstände, welche  den  Kapitalisten  befähigen,  den  Arbeitstag  auf  die  Dauer  zn verlängern,  befähigen  ihn  erst  und  zwingen  ihn  schliesslich,  den Arbeitspreis  auch  nominell  zu  senken,  bis  der  Gesammtpreis  der  ver-
 
 30)  ,,It  )8  a very  notable  tbing,  too,  that  where  long  hours  are  the  rule,
 small  wages  are  also  so.“  („Rep.  of  Insp.  of  Fact.  3 Ist  Oct  1863“,  p-  9*J „The  work  which  obtains  the  scanty  pittance  of  food  is  for  the  most  part  excessively  prolonged.“  („Public  Health,  Sixth  Rep.  1864“,  p.  15.)
@@ -9753,7 +9789,8 @@ Der  Stücklohn  ist  nichts  als  eine  verwandelte  Form  des  Zeitlohns, wie 
 
 Beim  Stücklohn  sieht  es  auf  den  ersten  Blick  aus,  als  ob  der vom  Arbeiter  verkaufte  Gebrauchswerth  nicht  die  Funktion  seiner Arbeitskraft  sei,  lebendige  Arbeit,  sondern  bereits  im  Produkt  vergegenständlichte Arbeit,  und  als  ob  der  Preis  dieser  Arbeit  nicht wie  beim  Zeitlohn  durch  die  Bruchzahl
 
-Tageswerth  der  Arbeitskraft Arbeitstag  von  gegebner  Stundenzahl sondern  durch  die  Leistungsfähigkeit  des  Produceuten  bestimmt  werde45).
+Tageswerth  der  Arbeitskraft
+Arbeitstag  von  gegebner  Stundenzahl sondern  durch  die  Leistungsfähigkeit  des  Produceuten  bestimmt  werde45).
 
 *5)  „The  System  of  piecc-work  illustrates  an  epoch  in  tho  history  of  the working  man ; it  is  half-way  botween  the  position  of  the  merc  day-labourer, depending  upon  the  will  of  the  capitalist  and  the  cooperative  artizan,  who  in the  not  distant  futurc  promiscs  to  combinc  the  artizan  and  the  capitalist  in  his own  person.  Piece-workcrs  are  in  fact  their  own  masters,  even  whilst  working upon  the  Capital  of  the  employer.  “ (John  Watts : „Trade  Societies  and  Strikes, Machinery  and  Cooperative  Societies.  Manchester  1865“,  p.  52,  53.)  Ich citire  diess  Schriftchen,  weil  es  eine  wahre  Gosse  aller  längst  verfaulten , apo-
 
@@ -10455,7 +10492,8 @@ Digilized  by  Google
 622
 
 4.  Umstände,  welche  unabhängig  von  der  proportio-
-neilen T h e i l u n g des  Mehr werths  in  Kapital  und  Revenue den  Umfang  der  Akkumulation  bestimmen:  Exploitationsgrad der  Arbeitskraft.  — Produktiv  kr  alt der  Arbeit.  — Grösse  des  vorgeschossnen  Kapitals.  — Wachsende  Differenz  zwischen  angewandtem  und
+neilen T h e i l u n g des  Mehr werths  in  Kapital  und  Revenue den  Umfang  der  Akkumulation  bestimmen:  Exploitationsgrad der  Arbeitskraft.  — Produktiv  kr  alt der  Arbeit.  — Grösse  des  vorgeschossnen  Kapitals.  —
+Wachsende  Differenz  zwischen  angewandtem  und
 
 konsurairtem  Kapital.
 
@@ -11503,7 +11541,8 @@ Fünf  städtische  Geschäftszweige  28,876  Gran
 
 Arbeitslose  Lancashire Fabrikarbeiter  29,211  Gran
 
-Minimalquantum,  vorgeschlagen  für  ' die  Lancashire  Arbeiter  auf  gleiche Zahl  männlicher  und  weiblicher  28,600  Gran
+Minimalquantum,  vorgeschlagen  für  ' die  Lancashire  Arbeiter  auf  gleiche
+Zahl  männlicher  und  weiblicher  28,600  Gran
 
 Wocheudurchschnitt an  Stickstoff.
 
@@ -11837,7 +11876,8 @@ m
 
 Personen
 
-Robert’s  Court.  Nr.  33 Back  Prattstreet,  vernutzt  als
+Robert’s  Court.  Nr.  33
+Back  Prattstreet,  vernutzt  als
 
 1
 
@@ -12320,7 +12360,8 @@ B .
 
 s a •*>  ® 5 .c  h.  .a
 
-*>  c _ O v xs
+*>  c _
+O v xs
 
 st  S «
 
@@ -13066,7 +13107,8 @@ und  Pächter  macht,  so  (lass  (las  Minimum  des  Arbeitslohns  sich  zum Na
 
 Sous  les  cotnbles,  dans  les  dccornbres,
 
-Nous  vivons  avec  les  hiboux Et  les  larrons,  amis  des  ombres.“
+Nous  vivons  avec  les  hiboux
+Et  les  larrons,  amis  des  ombres.“
 
 *■')  Der  „Sechste“  und  schliessliche  „Report“  der  „Child.  Empl.  C omm.“ publicirt  Ende  März  1867,  behandelt  nur  das  agrikole  Gangsystem.
 
@@ -13357,7 +13399,8 @@ e
 
 <
 
-sland  und Klee.
+sland  und
+Klee.
 
 -
 
@@ -15414,7 +15457,8 @@ Drei  unsrer  Kinder  besuchen  Schule,  wofür  wir  1 d.  per  Kopf wöchentli
 
 In  der  That,  das  Elend  Irlands  ist  wieder  Tagesthema  in  England. Ende  1866  und  Anfang  1867  machte  sich  in  der  Times  einer der  irischen  Landmagnaten,  Lord  Dufferin,  an  die  Lösung.  „Wie menschlich  von  solch’  grossem  Herrn!“
 
-Aus  Tabelle  E sah  man,  dass  während  1864  von  4,368,610 Pfd.  St.  Gesammtprofit  3 Plusmacher  nur  262,610,  dieselben  3 Virtuosen der  „Entsagung**  1865  von  4.669,979  Pfd.  St.  Gesammtprofit
+Aus  Tabelle  E sah  man,  dass  während  1864  von  4,368,610
+Pfd.  St.  Gesammtprofit  3 Plusmacher  nur  262,610,  dieselben  3 Virtuosen der  „Entsagung**  1865  von  4.669,979  Pfd.  St.  Gesammtprofit
 
 „Reports  of  Insp.  of  Fact.  for  31st  Oct.  1666.“  Lond.  1867,  p.  96. i87«)  Note  z.  2.  Ausg,  Ueber  die  Bewegung  des  Lohns  der  irischen  Agrikulturarbeiter vgl. : „Agricultural  Labourers“  (Ireland)  Return  to  an  Order  of
 
@@ -15532,7 +15576,8 @@ Digitized  by  Google
 
 Diese  einbringliche  Methode  hat  wie  alles  Gute  in  dieser  Welt ihren  Missstand.  Mit  der  Akkumulation  der  Grundrente  in  Irland hält  Schritt  die  Akkumulation  der  Irländer  in  Amerika.  Der  durch Schaf  und  Ochs  beseitigte  Ire  ersteht  auf  der  andren  Seite  des  Ocean* als  Fenian.  Und  gegenüber  der  alten  Seekönigin  erhebt  sich  drohend und  drohender  die  junge  Riesenrepubiik.
 
-Aeerba  fata  Romanoä  agunt Scelusque  fratcrnae  necis.
+Aeerba  fata  Romanoä  agunt
+Scelusque  fratcrnae  necis.
 
 Vierundzwanzigstes  Kapitel.
 
@@ -17083,7 +17128,8 @@ tion  S.  91  — Unterschied  zwischen  Waarencirkulation  und
 
 Produktcnsaustausch  S.  91.)
 
-b)  Der  Umlauf  des  Geldes.  (Waarenmctamorphose  und  Geldumlauf S.  94.  — Doppelter  Stellenwechsel  des  Geldes  S.  96. — Quantität  des  umlaufenden  Geldes  S.  97.  — Umlaufsgeschwindigkeit S.  99.  — Fluss  und  Stockuug  des  Umlaufs S.  101.  — Faktoren,  welche  die  Masse  des  umlaufenden  Geldes bestimmen  S.  102.)
+b)  Der  Umlauf  des  Geldes.  (Waarenmctamorphose  und  Geldumlauf S.  94.  — Doppelter  Stellenwechsel  des  Geldes  S.  96. — Quantität  des  umlaufenden  Geldes  S.  97.  — Umlaufsgeschwindigkeit S.  99.  — Fluss  und  Stockuug  des  Umlaufs
+S.  101.  — Faktoren,  welche  die  Masse  des  umlaufenden  Geldes bestimmen  S.  102.)
 
 c)  Die  Münze,  das  Werthzeichen  (Münze  und  Barren,  Verschleiss
 
@@ -17165,7 +17211,8 @@ Achtes  Kapitel.  Der  Arbeitstag
 
 rung des  Arbeitstags  von  der  Mitte  des  14.  bis  Ende  des  17.  Jahrhunderts
 
-(Rücksichtslosigkeit  des  Kapitals  gegen  Gesundheit  und  Lebensdauer des  Arbeiters  S.  262.  — Englische  Arbeiterstatuten S.  269.  — Schranken  des  Arbeitstags  im  17.  Jahrhundert  bis zur  Epoche  der  grossen  Industrie  S.  273.)
+(Rücksichtslosigkeit  des  Kapitals  gegen  Gesundheit  und  Lebensdauer des  Arbeiters  S.  262.  — Englische  Arbeiterstatuten
+S.  269.  — Schranken  des  Arbeitstags  im  17.  Jahrhundert  bis zur  Epoche  der  grossen  Industrie  S.  273.)
 
 6)  Der  Kampf  um  den  Normalarbeitstag.  Zwangsgesetzliche  Beschrän-
 kung der  Arbeitszeit.  Englische  Fabrikgesetzgebung  1833 — 64  .
@@ -17392,7 +17439,8 @@ a)  England  von  1846  — 66
 
 b)  Die  schlechtbczahlten  Schichten  der  britischen  industriellen
 
-Arbeiterklasse  (Nahrungsverhiiltnisse  S.  681.  — Wohnungszustand S.  685.  — London^S.  687.  — Newcastle  upou  Tyne S.  690.  — Bradford  S.  691.  — Bristol  S.  692.)  .
+Arbeiterklasse  (Nahrungsverhiiltnisse  S.  681.  — Wohnungszustand S.  685.  — London^S.  687.  — Newcastle  upou  Tyne
+S.  690.  — Bradford  S.  691.  — Bristol  S.  692.)  .
 
 c)  Das  Wandervolk  (Wohnungsverhältnisse  S.  692.  — Eisen-
 

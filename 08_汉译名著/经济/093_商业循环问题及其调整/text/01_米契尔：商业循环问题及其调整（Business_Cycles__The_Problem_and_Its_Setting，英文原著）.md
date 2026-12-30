@@ -19,7 +19,8 @@ BUSINESS  CYCLES
 
 The  Problem  and  Its  Setting
 
-Philura  Gould  Baldwin MEMORIAL  Library
+Philura  Gould  Baldwin
+MEMORIAL  Library
 
 \
 
@@ -42,7 +43,8 @@ in  the  results.     152   pages,   (Fifth  printing)    $1.58   postpaid.
 Volume  II.  A  report  giving  in  full  the  method  and  estimates  on  which  the  results
 shown  in  Volume  I  are  based.     440  pages,   (Second  printing)   $5.15  postpaid.
 
-DISTRIBUTION  OF  INCOME  BY  STATES  IN  1919 By  Oswald  W.  Knauth
+DISTRIBUTION  OF  INCOME  BY  STATES  IN  1919
+By  Oswald  W.  Knauth
 
 A  study  of  the  share  of  each  state  in  the  national  income  with  a  special  analysis  of
 the  amount  and  relative  importance  of   farmers'   income.   32   pages,    (Out  of  print.)
@@ -164,7 +166,8 @@ Gray  Silver,  American  Farm  Bureau  Federation.
 
 Oswald  W.  Knauth,  Recording  Secretary.  Gustav  R.  Stahl,  Executive  Secretary.
 
-RESEARCH  STAFF Edwin  F.  Gay,  Director.  Wesley  C.  Mitchell,  Director.
+RESEARCH  STAFF
+Edwin  F.  Gay,  Director.  Wesley  C.  Mitchell,  Director.
 
 WiLLFORD  I.  King.      Frederick  C.  Mills.      Frederick  R.  Macaulay.     Harry  Jerome.
 Leo  Wolman.  Willard  L.  Thorp.       Walter  F.  Willcox.  Simon  Kuznets.
@@ -182,7 +185,8 @@ IN    THE
 
 NATIONAL  BUREAU  OF  ECONOMIC  RESEARCH
 
-With  a  Foreword  by EDWIN  F.  GAY
+With  a  Foreword  by
+EDWIN  F.  GAY
 
 DIRECTOR     OF     RESEARCH
 
@@ -194,7 +198,8 @@ BEBtA.  OHIO
 
 NEW  YORK
 
-NATIONAL  BUREAU  OF  ECONOMIC RESEARCH,  INC.
+NATIONAL  BUREAU  OF  ECONOMIC
+RESEARCH,  INC.
 
 1928
 
@@ -250,7 +255,8 @@ Edwin  F.  Gay.
 
 RESOLUTION
 
-ON  THE  Relation  of  the  Directors  to  the Economic  Work  of  the  Bureau
+ON  THE  Relation  of  the  Directors  to  the
+Economic  Work  of  the  Bureau
 
 1 — ^The  object  of  the  Bureau  is  to  ascertain  and  to  present  to  the  public  important economic  facts  and  the  interpretation  thereof  in  a  scientific  and  impartial  manner, free  from  bias  and  propaganda.  The  Board  of  Directors  is  charged  with  the responsibility  of  ensuring  and  guaranteemg  to  the  pubhc  that  the  work  of  the Bureau  IS  carried  out  in  strict  conformity  with  this  object.
 
@@ -2393,7 +2399,10 @@ A  List  op  Crises  in  England  from  1558  to  1720 From  William  R.  Scott,
 The  "number  of  years  between  crises"  is  counted  from  the  beginning  of  one    crisis
 to  the  beginning  of  the  next.
 
-No.  of Years between Dates  of  Crises  Crises  Remarks
+No.  of
+Years
+between
+Dates  of  Crises  Crises  Remarks
 
 155S-9 Famine  1556-8.
 
@@ -2407,7 +2416,8 @@ interruption  of  trade  with  Flanders,  famine.
 
 1569  (Jan.)  to  1574  * 6      Seizures   of   English   goods   in   Flanders,    January,
 
-1569,  followed  by  failures.  Norfolk's  insurrection, December,  1569,  followed  by  failures.  Bad  harvests from  1571  to  1574.  It  is  shghtly  uncertain whether  the  years  1570-4  should  be  classed  as  a part  of  the  crisis  or  of  the  subsequent  depression.
+1569,  followed  by  failures.  Norfolk's  insurrection,
+December,  1569,  followed  by  failures.  Bad  harvests from  1571  to  1574.  It  is  shghtly  uncertain whether  the  years  1570-4  should  be  classed  as  a part  of  the  crisis  or  of  the  subsequent  depression.
 
 1586-7  * 17      Babington  plot,  failures,  bad  harvest,  1587.
 
@@ -2465,7 +2475,10 @@ ECONOMIC  ORGANIZATION  AND  BUSINESS  CYCLES     77
 
 A  List  op  Crises  in  England  prom  1558  to  1720— Contintied
 
-No.  of Years between Dates  of  Crises  Crises  Remarks
+No.  of
+Years
+between
+Dates  of  Crises  Crises  Remarks
 
 4      Depression  in  cloth  trade,  failure  of  Corporation
 
@@ -2475,7 +2488,8 @@ bank  [1685,  on  news  of  Monmouth's  rebellion], foreign  trade  still  fairl
 
 1696-7  * 8      The  financial  strain  of  the  war,  exaggerated  ideas  of
 
-the  nature  of  credit,  bad  harvests,  suspension  of cash  payments  by  Bank  of  England,  failure  of Land  bank  schemes.
+the  nature  of  credit,  bad  harvests,  suspension  of cash  payments  by  Bank  of  England,  failure  of
+Land  bank  schemes.
 
 1701  (Feb.)  * 5      Tension  between  East  India  companies,   political
 
@@ -2616,7 +2630,8 @@ TABLE   1
 
 A  Conspectus  op  the  Population  of  the  United  States  in  1920
 
-Not  accounted for, Keeping  10  years
+Not  accounted for,
+Keeping  10  years
 
 Total  Attending       House  Gainful        of  age
 
@@ -2648,7 +2663,8 @@ Males 2,500,000                                                1,500,000    1,00
 
 Females 2,400,000                           1,300,000         200,000       900,000
 
-In  Percentages  of  the  Total Population
+In  Percentages  of  the  Total
+Population
 
 Totals 100.0%  20.6%  21.3%  39.4%  4.4%
 
@@ -2665,7 +2681,8 @@ Under  5  years 11.0
 
 BUSINESS  CYCLES
 
-TABLE  1  — Continued A  Conspectus  of  the  Population  op  the  United  States  in  1920
+TABLE  1  — Continued
+A  Conspectus  of  the  Population  op  the  United  States  in  1920
 
 10-19  years  of  age
 
@@ -2687,7 +2704,8 @@ Females
 
 In  Percentages  of  the  Age  and
 
-Sex  Classes Under  10  years  of  age
+Sex  Classes
+Under  10  years  of  age
 
 Under  5  years
 
@@ -2739,7 +2757,8 @@ Males
 
 Females
 
-Total Number
+Total
+Number
 
 10.0
 8.9
@@ -2776,7 +2795,8 @@ Total Number
 2.4
 2.3
 
-Attending School
+Attending
+School
 
 9.3
 3.5
@@ -2814,7 +2834,8 @@ House
 
 54.2
 
-Gainful Workers
+Gainful
+Workers
 
 .6
 4.2
@@ -3097,9 +3118,11 @@ We  may  begin  our  canvass  of  economic  resources  with  an  item  on which 
 
 The  figures  for  1922-23  are  as  follows :
 
-Estimates  of  National  Income  in  the  United  States In  billions  of  Dollars.
+Estimates  of  National  Income  in  the  United  States
+In  billions  of  Dollars.
 
-Federal  Trade Ingalls
+Federal  Trade
+Ingalls
 
 1922    60.5
 
@@ -3254,7 +3277,8 @@ Motor  cars  and  trucks 2.0
 
 Products  and  merchandise
 
-Furniture  and  personal  effects  (including  automobiles) Gold  and  silver  coin  and  bullion
+Furniture  and  personal  effects  (including  automobiles)
+Gold  and  silver  coin  and  bullion
 
 Total  man-made  equipment 209  231
 
@@ -3734,7 +3758,8 @@ Minimum 91  86  92  92  89  84  92  94
 
 Range 21  31  20  17  24  29  .         14  12
 
-Cyclical  Fluctuations (Seasonals  eUminated)
+Cyclical  Fluctuations
+(Seasonals  eUminated)
 
 Average 73.7         29.9         19.8         20.2  9.9         34.1         46.0         40.0
 
@@ -3828,7 +3853,8 @@ Average  circulation of  the funds  withdrawn before they  are redeposited
 
 Once
 
-Twice Three  times
+Twice
+Three  times
 
 Volume  of  payments made  outside of  banks  by coin  and  paper money
 
@@ -4041,7 +4067,8 @@ TABLE
 
 4
 
-[ncome  Received United  States,
+[ncome  Received
+United  States,
 
 IN  Money  by  Individuals
 1919-1926
@@ -4225,7 +4252,8 @@ Percentage  Rise  (+)  or  Fall  (— )  from  Value  in  Preceding  Year
 
 Total +19%        -13%  +7%        +18%  +1%
 
-Salaries,  wages,  commissions,  etc. ..  +42  —10  —1  +4  —4 Business,  trade,  profits  on  sales  of
+Salaries,  wages,  commissions,  etc. ..  +42  —10  —1  +4  —4
+Business,  trade,  profits  on  sales  of
 
 property,  etc -12  -29  +26  +43  +5
 
@@ -4282,7 +4310,8 @@ Statistics.
 
 Average  Percentage
 
-Expenditures  of  Total Payments  made  to
+Expenditures  of  Total
+Payments  made  to
 
 Retail  shops $994.37  66.1
 
@@ -4596,7 +4625,8 @@ The  United  States,  1920
 
 Total  Administrators,
 
-Persons  Supervisors,  and Gainfully  Technical
+Persons  Supervisors,  and
+Gainfully  Technical
 
 Occupied  Experts        Percentage
 
@@ -4842,7 +4872,8 @@ Propobtion  op  Gainfully  Employed  Males  Engaged  in  Agricultural  Pursuits
 
 IN  Various  Countries
 
-Per  Cent  in Country  Date  Agriculture
+Per  Cent  in
+Country  Date  Agriculture
 
 China 1911  75.0"
 
@@ -5288,7 +5319,10 @@ Ixii,  p.  249/.
 •*  Economic  Cycles:   Their  Law  and  Cause,  New  York,  1914.
 
 *  "Construction  of  a  Business  Barometer  Based  upon  Annual  Data"  (presented  in
-part  to  a  meeting  of  the  American  Statistical  Association,  August  11,  1915),  American Economic  Review,  December,  1916,  vol.  vi,  pp.  739-769.  See  a  supplemental  paper "On  the  Variate  Difference  Correlation  Method  and  Curve-fitting."  Publications  of  the American  Statistical  Association,  June,  1917,  vol.  xv,  pp.  602-642.
+part  to  a  meeting  of  the  American  Statistical  Association,  August  11,  1915),  American
+Economic  Review,  December,  1916,  vol.  vi,  pp.  739-769.  See  a  supplemental  paper
+"On  the  Variate  Difference  Correlation  Method  and  Curve-fitting."  Publications  of  the
+American  Statistical  Association,  June,  1917,  vol.  xv,  pp.  602-642.
 
 THE  CONTRIBUTION  OF  STATISTICS  201
 
@@ -5528,7 +5562,8 @@ Only  the  Relative  Slope,  Not  the  Vertical  Position,  of  These  Curves  I
 
 SCALCOr
 
-PCRCCNTAC^ CHANCE
+PCRCCNTAC^
+CHANCE
 
 •0 — I  c
 
@@ -6007,7 +6042,8 @@ ciation, December,  1922,  vol.  xviii,  pp.  471-479.
 
 To  illustrate  his  suggestion,  Mr.  Prescott  publishes  the  following  copyrighted diagram,  of  which  the  caption  is  significant.
 
-CURVE  OF  PROGRESS  OR  LAW OP  GROWTH  (R.  B.  PRESCOTT)
+CURVE  OF  PROGRESS  OR  LAW
+OP  GROWTH  (R.  B.  PRESCOTT)
 
 THE  CONTRIBUTION  OF  STATISTICS  225
 
@@ -6024,7 +6060,8 @@ to  deposits,  marriage  rates,  and  credit  ratios.    Some  of  these  series
 are  highly  important  in  the  study  of  business  cycles.  It  is  a  simple task  to  find  empirical  trend  lines  which  fit  the  data  reasonably  well.
 For  example,  in  Chart  1  the  British  unemployment  series  suggests  the use  of  a  horizontal  line,  and  the  British  index  of  wholesale  prices  suggests a  series  of  oblique  lines  which  meet  each  other  at  certain  wellknown  dates.  But  it  is  exceedingly  difiicult  to  rationalize  the  procedure, as  one  can  in  devising  trends  for  quantities  which  grow  or decay.  Yet  it  may  be  that  certain  recent  investigations  are  laying foundations  on  which  can  be  built  a  rational  analysis  even  of  changing price  trends.
 
-(3)  The  Hypotheses  of  "Secondary  Trends"  and  of "Long  Waves"
+(3)  The  Hypotheses  of  "Secondary  Trends"  and  of
+"Long  Waves"
 
 In  studying  the  relations  between  the  data  points  of  his  industrial series,  and  the  logistic  or  Gompertz  trend  lines  he  had  fitted,  Dr.
 Kuznets  observed  that  the  annual  deviations  tended  to  have  positive values  during  the  periods  when  wholesale-price  indexes  followed  rising trends,  and  to  have  negative  values  when  the  trend  of  the  price  indexes was  declining.  Of  course,  this  observation  seems  to  be  a  statistical version  of  the  familiar  statement  that  a  long-period  rise  of  wholesale prices  stimulates,  and  that  a  long-period  fall  of  wholesale  prices retards,  industrial  progress.  But  Kuznets  went  further,  extending  his analysis  to  the  wholesale  prices  of  various  great  staples.  In  dealing with  these  series  he  had  to  use  empirical  trends.  Again  he  found  that the  annual  deviations  swerved  upward  from  their  long-period  trends when  the  general  level  of  wholesale  prices  was  rising,  and  swerved downward  when  the  general  level  of  prices  was  sagging.
@@ -6523,7 +6560,8 @@ ExAMPLHS  OF  Seasonal  Variations  Which  Have  Changed  in  the  Course  of  T
 
 UN
 
-employment  in  british  trade  unions (bowley-smith)
+employment  in  british  trade  unions
+(bowley-smith)
 
 +  1.0
 
@@ -6565,7 +6603,8 @@ Carry  the  chain  through  the  twelve  months  back  to  January.  (5) If,  as
 
 The  data  from  which  Chart  5  is  drawn  are  as  follows:
 
-Seasonal  Variations  of Percentage  of  Members  Interest  Rates  on  Prime
+Seasonal  Variations  of
+Percentage  of  Members  Interest  Rates  on  Prime
 
 Unemployed  in  British  Commercial  Paper  in
 
@@ -6884,7 +6923,8 @@ JAN.        APR.       JULY         OCT.        JAN.
 
 JAN.         APR.       JULY  OCT         JAN.
 
-BANK  CLEARINGS NEW  YORK  CITY
+BANK  CLEARINGS
+NEW  YORK  CITY
 
 140
 
@@ -6900,7 +6940,8 @@ JAN.  1903 -JAN.  19 1 7
 
 V
 
-BANK  CLEARINGS OUTSIDE  NEW  YORK  CITr
+BANK  CLEARINGS
+OUTSIDE  NEW  YORK  CITr
 
 140
 
@@ -7030,7 +7071,9 @@ L    1  .
 
 ,     ,
 
-DIVIDEND  PAYMENTS BY  INDUSTRIAL  CORPORATIONS U.S.
+DIVIDEND  PAYMENTS
+BY  INDUSTRIAL  CORPORATIONS
+U.S.
 160       I 1 1 1 1  160
 
 40
@@ -7125,7 +7168,8 @@ OCT.  JAN.
 in
 
 SIMPLE  MONTHiy  MEAN   (RUBINOW);
-ADJUSTED  FOR  SECULAR  TREND  (CHAPIN) (MUNICIPAL  LODGING  HOUSE  REGISTRATION,  NEW  YORK  CITV)
+ADJUSTED  FOR  SECULAR  TREND  (CHAPIN)
+(MUNICIPAL  LODGING  HOUSE  REGISTRATION,  NEW  YORK  CITV)
 
 IV
 ADJUSTED  RATIOS  TO  ORDINATES  OF  SECULAR  TREND.
@@ -7220,7 +7264,8 @@ i         1
 
 1     1
 
-PROGRESSIVE  LINK-RELATIVE  METHOD  (CRUM) (COMMERCIAL  PAPER  RATES)
+PROGRESSIVE  LINK-RELATIVE  METHOD  (CRUM)
+(COMMERCIAL  PAPER  RATES)
 
 /
 
@@ -7436,7 +7481,8 @@ AprU 915     "  X         .80       =      732     "  700    "
 
 Results  after  eliminating  the  secular  trend  corrected  for  seasonal  variations.
 
-In  percentages 1926  In  tons  of  adjusted  trend
+In  percentages
+1926  In  tons  of  adjusted  trend
 
 January -—10  tons  99
 
@@ -7462,7 +7508,8 @@ SECULAR    TREND
 
 SEASONAL  VARIATIONS
 
-SECULAR  TREND  CORRECTED FDR  SEASONAL  VARIATIONS
+SECULAR  TREND  CORRECTED
+FDR  SEASONAL  VARIATIONS
 
 JAN.         ftS        MAP.        APR
 
@@ -7766,7 +7813,8 @@ Conditions  following  the  Civil  War  in  the  United  States,"  Review  of  E
 
 Preliminary  vol.  ii,  Supplement,  July,  1920.
 
-Standard Deviations
+Standard
+Deviations
 
 Call-loan  rate  on  the  New  York  Stock  Exchange,  monthly,  1866-80. . . .  38.7
 
@@ -7808,7 +7856,8 @@ Standard  deviations,  arranged  in  order  of  magnitude,  of  the  relative  d
 Compiled  from  articles  by  Warren  M,  Persons,  Review  of  Economic  Statistics,    Pre-
 liminary vol.  i,  pp.  36  and  191.
 
-Standard Deviations
+Standard
+Deviations
 
 Shares  traded  on  the  New  York  Stock  Exchange 49.6
 
@@ -7920,7 +7969,8 @@ Western  states.
 
 New  England  states 2.98
 
-Eastern  states,  excluding  New  York  City Middle  Western  states
+Eastern  states,  excluding  New  York  City
+Middle  Western  states
 
 Money  in  National  Banks
 
@@ -7928,7 +7978,8 @@ Money  in  circulation  not  in  banks
 
 Standard  Deviations
 
-Outside New  York
+Outside
+New  York
 
 City              BostoD
 
@@ -7958,7 +8009,8 @@ Individual deposits  less
 clearing-house       Loans  and
 exchanges           discounts
 
-Investments, except  securities against  notes  and U.  S.  deposits
+Investments, except  securities against  notes  and
+U.  S.  deposits
 
 7.09
 
@@ -8003,7 +8055,8 @@ Standard  deviations  of  the  monthly  velocity  after  adjustment  for  season
 From  W.  Randolph  Burgess,  "Velocity  of  Bank  Deposits,"  Journal  of  the  American
 Staiistical  Association.  June,  1923,  vol.  xviii,  p.  738.
 
-Standard Deviations
+Standard
+Deviations
 
 New  York  City 5.98
 
@@ -8013,7 +8066,8 @@ Albany 4.36
 
 Boston 3.64
 
-Standard Deviations
+Standard
+Deviations
 
 Chicago 2.79
 
@@ -8040,7 +8094,8 @@ From  Simon  S.  Kuznets,  Cyclical  Fluctuations:  Retail  and  Wholesale   Tra
 
 Standard  Deviations
 
-Retail  Wholesale Sales  Sales
+Retail  Wholesale
+Sales  Sales
 
 Mail-order  houses 16.4  ....
 
@@ -8095,7 +8150,8 @@ Standard  deviations,  arranged  in  order  of  magnitude,  of  the  percentage 
 
 From  Norman  J.  Silberhng,  "British  Prices  and  British  Cycles,  1779-1850,"  Review of  Economic  Statistics,  October,  1923,  Preliminary  vol.  v,  Supplement  2,  pp.  254-257.
 
-Standard Deviations
+Standard
+Deviations
 
 Quarterly  average  market  rate  of  discount  in  London,  best  bills,  1824-1850     30.3
 General  commodity  prices  at  wholesale,  by  quarters,  1779-1850 5.3
@@ -8138,7 +8194,8 @@ Standard  deviations  of  the  percentage  deviations  from  secular  trends.
 Compiled  from  Persons,  SilberUng,  and  Berridge,   "An  Index  of   British   Economic
 Conditions,"  Review  of  Economic  Statistics,  Prehminary  vol.  iv.  Supplement  2,  June,  1922, p.  189.
 
-Standard Deviations
+Standard
+Deviations
 
 Stores  of  Cleveland  pig-iron  in  public  warehouses 64.8
 
@@ -8173,7 +8230,8 @@ I.    British  Series,  by  Years,  various  dates — 1913
 Standard  deviations  of  the  percentage  deviations  from  secular  trends.
 From  Dorothy  S.  Thomas,  Social  Aspects  of  the  Business  Cycle,  London,  1925,  pp.  187, 200,  203  and  211.
 
-Standard Deviations
+Standard
+Deviations
 
 Percentage  unemployed,  "all  trades,"  1860-1913 54.6
 
@@ -8218,7 +8276,8 @@ seasonal  variations.
 
 From  Dorothy  S.  Thomas,  unpublished  data.
 
-Standard Deviations
+Standard
+Deviations
 
 Unemployed  iron  founders,  1855-1914 60.52
 
@@ -8240,7 +8299,8 @@ Standard  deviations,  arranged  in  order  of  magnitude,  of  the  percentage 
 
 Compiled  from  Emerson  W.  Axe  and  Harold  M.  Fhnn,  "An  Index  of  General  Business Conditions  for  Germany,  1898-1914,"  Review  of  Economic  Statistics,  October,  1925, vol.  vii,  p.  287.
 
-Standard Deviations
+Standard
+Deviations
 
 Market  discount  rates  in  Berlin,  1868-1914 27.90
 
@@ -8292,7 +8352,8 @@ York  clearings.
 
 Regarding  prices  we  have  no  standard  deviations  for  retail  index numbers,  which  would  presumably  be  small;  but  it  does  appear  that
 
-The  cyclical-irregular  fluctuations  of  wholesale-price  index numbers  have  low  standard  deviations  when  many  commodities are  included,  and  moderate  standard  deviations (approaching  10.0)  only  when  the  indexes  are  made  on  purpose to  exhibit  cyclical  fluctuations  in  a  clear  light.  The "general  level  of  wholesale  prices"  is  one  of  the  relatively stable  factors  in  business,  when  monetary  systems  are  not subject  to  grave  disturbances,  such  as  those  caused  by  paper standards  and  great  wars.
+The  cyclical-irregular  fluctuations  of  wholesale-price  index numbers  have  low  standard  deviations  when  many  commodities are  included,  and  moderate  standard  deviations
+(approaching  10.0)  only  when  the  indexes  are  made  on  purpose to  exhibit  cyclical  fluctuations  in  a  clear  light.  The "general  level  of  wholesale  prices"  is  one  of  the  relatively stable  factors  in  business,  when  monetary  systems  are  not subject  to  grave  disturbances,  such  as  those  caused  by  paper standards  and  great  wars.
 
 Stock  prices  are  highly  variable  as  compared  with  wholesale commodity  prices,  at  least  in  the  United  States.  (The  British and  German  materials  in  the  table  do  not  admit  of  satisfactory comparisons  with  other  series.)
 
@@ -8411,7 +8472,10 @@ B.    American  Series,  by  Months,  January,  1902,  to  December,  1908
 Compiled  from  Alvin  H.  Hansen,  Cycles  of  Prosperity  and  Depression  in  the  United  States,
 Great  Britain  and  Germany,  Madison,  Wisconsin,  1921,  pp.  26,  30,  33,  38,  39
 
-Comparison  with  Series Chosen  as  Standard for  the  Group Groups  based  upon  Time-Sequence  Lead  or  lag  Coefficient
+Comparison  with  Series
+Chosen  as  Standard
+for  the  Group
+Groups  based  upon  Time-Sequence  Lead  or  lag  Coefficient
 
 of  Fluctuations  in  months  of  correlation
 
@@ -8496,7 +8560,8 @@ Based  upon  American  data,  by  Months,  1903-14,  and  1919-23 From  Frederic
 
 Coefficient  of
 
-Stock  prices  concurrent  with  business  index Stock  prices  preceding  general  business  by
+Stock  prices  concurrent  with  business  index
+Stock  prices  preceding  general  business  by
 
 1  mo. .
 
@@ -8866,7 +8931,8 @@ erf   c3   Si   JT  i-^
 
 "  g  o  ft^:3 •go  o.SS
 
-— '  co^  O  f3 O)  ^  g  ^.^
+— '  co^  O  f3
+O)  ^  g  ^.^
 "5-0    ;3   <D    0)
 
 Ht3  S  S  a>
@@ -9058,7 +9124,8 @@ Since  this  chapter  was  written,  Mr.  Snyder  has  assembled  in  a  book  h
 
 CHART  12.
 
-Carl  Snyder's  Index  of  the  Volume  op  Trade United  States,  by  Months,  1919-April,  1925.
+Carl  Snyder's  Index  of  the  Volume  op  Trade
+United  States,  by  Months,  1919-April,  1925.
 
 TOTAL  VOLUME  OF  TRADE
 
@@ -9382,7 +9449,8 @@ By  Quarters,  1855  to  June,  1914.
 
 1870-1874
 
-STANDARD OEVIATIONJ •t-3
+STANDARD
+OEVIATIONJ •t-3
 
 +2
 +  1
@@ -9519,7 +9587,8 @@ I.
 
 The  Adjusted  Index  of  German  Economic  Conditions,  A — Speculation,  B — Business, and  C— Money:  Bi-Monthly,  1898-1914.
 
-STANDARD DEVIATIONS
+STANDARD
+DEVIATIONS
 
 +3
 
@@ -9618,7 +9687,8 @@ V
 
 1898  *99  1900 '01    '02  '03  '04  '05  '06  '07  *08  '09  MO    'II    '12   '13  '14
 
-STANDARD DtVIATlONS
+STANDARD
+DtVIATlONS
 
 +  3
 
@@ -9633,9 +9703,11 @@ II.
 
 Volume  of  Business  Activity:  Monthly,  1898-1914.
 
-STANDARD DEVIATIONS
+STANDARD
+DEVIATIONS
 
-STANDARD DEVIATIONS
+STANDARD
+DEVIATIONS
 
 +3
 
@@ -9763,7 +9835,8 @@ Based  upon  9  series.
 An  index  of  business  cycles  in  Great  Britain,  1854-1913,  com-
 piled by  Dorothy  S.  Thomas.    Based  upon  7  series.
 
-"Industrial  Composites"  for  Great  Britain,  Germany  and Italy,  1870-1913,  compiled  by  Harry  Jerome.  Based  upon 5,  4  and  2  series  respectively.^
+"Industrial  Composites"  for  Great  Britain,  Germany  and
+Italy,  1870-1913,  compiled  by  Harry  Jerome.  Based  upon 5,  4  and  2  series  respectively.^
 
 *For  detailed  methods  of  construction  and  results  see  Ogburn  and  Thomas,  "The Influence  of  the  Business  Cycle  on  Certain  Social  Conditions,"  Journal  of  the American  Statistical  Association,  September,  1922,  vol.  xviii,  pp.  324-340,  Reprinted, without  the  tables,  in  the  book  next  cited,  pp.  53-77.  Thomas,  Social  Aspects  of  the Business  Cycle,  London,  1925,  pp.  12-19,  and  166-188.  Jerome,  Migration  and  Business Cycles,  National  Bureau  of  Economic  Research,  New  York,  1926,  p.  175.
 
@@ -11269,7 +11342,8 @@ Index -17  Nov.,  1907
 -11  Aug.,    1893
 -  9  Nov.,  1890
 
-Frickej Clearings  '.
+Frickej
+Clearings  '.
 -27  Nov., —  19  June, -14  July,
 
 ;ndex
@@ -11309,7 +11383,8 @@ Clearings  Index
 +  6  Nov.,     1879
 +  6  May,      1890
 
-Snyder's  Deposits Index
+Snyder's  Deposits
+Index
 
 Persons'  Index of  Trade
 
@@ -11481,7 +11556,8 @@ Trough. . . .  Nov.,  Dec.  '00  Sept.  '00  Sept.  '00  Sept.  '00
 
 Crest Sept. '02  May '01  June '01  Apr.   '01
 
-Sept.  '02  May  '01 July  '03
+Sept.  '02  May  '01
+July  '03
 
 Trough.... Dec.  '03  May  '04  July  '04  Apr.,  May '04      July      '04
 
@@ -12414,7 +12490,8 @@ secured  in  nine  different  groupings  of  the  observations.    The  central
 
 Two  measures  of  the  central  tendencies  of  the  arrays  may  be  added.
 
-Observations  taken From  trough  From  crest  In  both
+Observations  taken
+From  trough  From  crest  In  both
 
 to  trough  to  crest  ways
 
@@ -13260,7 +13337,8 @@ Data  from  Table  17
 Averages  of  five  groupings  of  the  observations.     See  text
 Scales  of  Percentage
 
-Deviations  Number  of  Observations Central  points  of  the
+Deviations  Number  of  Observations
+Central  points  of  the
 
 groups  averaged  Actual  Numbers  Percentages  of  Totals
 
@@ -14448,7 +14526,8 @@ Recession  late  in  year,  pros-  1923
 
 pect  of  Civil  War 3
 
-*The  dates  thus  marked  show  the  commonly frequently  listed  are  1819,  a  case  of  financial  strain The  "rich  man's  panic"  of  1903  is  omitted  in  some
+*The  dates  thus  marked  show  the  commonly frequently  listed  are  1819,  a  case  of  financial  strain
+The  "rich  man's  panic"  of  1903  is  omitted  in  some
 
 1796*
 1802
@@ -14848,7 +14927,9 @@ A  systematic  summary  of  our  evidence  concerning  the  duration  of busines
 TABLE  25
 Dates  of  Business  Recessions  in  Fifteen  Countries  :   Various  Years  to  1925
 
-Duration of Cycles in  years France
+Duration of
+Cycles in  years
+France
 1838
 
 1847    early   9
@@ -14871,12 +14952,14 @@ Duration of Cycles in  years France
 
 1890    early    8
 
-Duration of Cycles in  years
+Duration of
+Cycles in  years
 1900    late  summer  .  11
 
 1908    early    7
 
-1913  early  summer.  5 1918  November  ...  5
+1913  early  summer.  5
+1918  November  ...  5
 1920    summer    2
 
 Germany
@@ -14888,7 +14971,8 @@ Germany
 
 1870    July 4
 
-Duration of Cycles inyeari
+Duration of
+Cycles inyeari
 
 1873    autumn 3
 
@@ -14922,7 +15006,8 @@ TABLE   25— (Continued)
 
 Dates  of  Business  Recessions  in  Fifteen  Countries
 
-Duration of Cycles in  years
+Duration of
+Cycles in  years
 
 Austria
 1866
@@ -14993,7 +15078,8 @@ Netherlands
 
 1920  autumn 4
 
-Duration of Cycles in  years
+Duration of
+Cycles in  years
 
 Italy
 
@@ -15068,7 +15154,8 @@ South  Africa
 
 1903    early    3
 
-Duration of Cycles in  yearf
+Duration of
+Cycles in  yearf
 
 1913 10
 
@@ -15630,7 +15717,8 @@ Duration in
 
 Duration in  Years
 
-United States
+United
+States
 
 England
 
@@ -16262,7 +16350,8 @@ ber    Cent
 
 105      100.0
 
-Duration in Years
+Duration in
+Years
 
 1
 
@@ -16320,11 +16409,16 @@ English-
 Speaking
 Countries
 
-Countries except United States
+Countries
+except
+United
+States
 
-All Countries
+All
+Countries
 
-Duration in Years
+Duration in
+Years
 
 Num-  Per
 
@@ -16614,7 +16708,8 @@ Duration in  Years
 
 Totals   ..
 
-European  and  Non-European  Countries
+European  and  Non-
+European  Countries
 
 Eight
 
@@ -16715,7 +16810,8 @@ ber    Cent
 
 50      100.0
 
-Industrial  and  Non-Industrial  Countries
+Industrial  and  Non-
+Industrial  Countries
 
 Seven
 Industrial
@@ -16915,7 +17011,8 @@ ber    Cent
 
 105      100.0
 
-Duration in Years
+Duration in
+Years
 
 1
 2
@@ -16957,9 +17054,11 @@ There  follow  ten  figures  in  which  all  of  the  observations  are broken  
 Chart   24.     Percentage   Distribution   of  Business   Cycles   in   Various   Countries   and
 Various  Periods  According  to  their  Approximate  Duration  in  Years.
 
-Figure  A United  States:  179G-1923
+Figure  A
+United  States:  179G-1923
 
-FiavBE  B England:  1793-1920.
+FiavBE  B
+England:  1793-1920.
 
 22  cycles
 
@@ -16989,21 +17088,26 @@ I    23456789  10
 
 I    23456789  10
 
-Fioimi  E United  States,  England,  France,  Gennanyv 1 Austria:  1873 -to  1920-25
+Fioimi  E
+United  States,  England,  France,  Gennanyv
+1 Austria:  1873 -to  1920-25
 
 20-
 
 47  cycles
 
-Average  duration — 5.2  yekra Standard  deviation — 2.6  years -CoeflBcient  of  variation— 48  per  cent
+Average  duration — 5.2  yekra
+Standard  deviation — 2.6  years -CoeflBcient  of  variation— 48  per  cent
 
 FlOURE  F
 
-United  States,  England,  France,  Germany, Austria:  full  period  _______
+United  States,  England,  France,  Germany,
+Austria:  full  period  _______
 
 94  cycles
 
-Average  duration — 5.0  years Standard  deviation — ^2.4  years cient  of  variation — 47  per  <
+Average  duration — 5.0  years
+Standard  deviation — ^2.4  years cient  of  variation — 47  per  <
 
 2  3  4  5  6  7  8  9  10  II
 
@@ -17063,11 +17167,13 @@ J920-25.
 
 TSeydet
 
-Average  duration — 5.9  yean Standard  deviation— 2-5  years jCoefficient  of  variation— 43  per  oeat.
+Average  duration — 5.9  yean
+Standard  deviation— 2-5  years jCoefficient  of  variation— 43  per  oeat.
 
 61  cycles
 
-Average  duration — 5.0  years Standard  deviation — 2.2  years
+Average  duration — 5.0  years
+Standard  deviation — 2.2  years
 .Coefficient  of  variation— 44  per  wnf .         O/N
 
 20
@@ -17136,7 +17242,8 @@ nt  of  vamtion — H  per  eeat
 
 82  cycles
 
-Average  duration— 4.7  years 8tuid&rd  deviation — ^2.2  yean Coefficient  of  X
+Average  duration— 4.7  years 8tuid&rd  deviation — ^2.2  yean
+Coefficient  of  X
 
 Percent
 -20
@@ -17179,9 +17286,11 @@ tlttAa  to  1920-25
 
 134  cycles
 
-Average  duration — 5.4  years Standard  deviation — 2.5  years -Coefficient  of  variation— 45  per  cent
+Average  duration — 5.4  years
+Standard  deviation — 2.5  years -Coefficient  of  variation— 45  per  cent
 
-Fiocub  R All  Countries:  various  dates  to  1920-25.
+Fiocub  R
+All  Countries:  various  dates  to  1920-25.
 
 ICC  cycles
 
@@ -17235,7 +17344,8 @@ FlOCKB  U
 8»veo    Industrial    Countfies — England,    France.
 Germany,  Austria,  Netherlands,  Sweden,  Unttea i890-92  to  1920-2S:
 
-ftovtz  V Ten  Non-Industrial  Countries— Russia,  Italy,  Aiw gentina,  Brazil,  Canada,  South  Africa,  India,
+ftovtz  V
+Ten  Non-Industrial  Countries— Russia,  Italy,  Aiw gentina,  Brazil,  Canada,  South  Africa,  India,
 .^Australia,  Japan,  China:   1888-91  to  1920-25,_
 
 43  cycles
@@ -17248,7 +17358,8 @@ QtADdiLrd  deviation — Z4  cycles
 
 03  cycles
 
-Average  duration — 6.3  years Standard  deviat:«ri— 2.5  years jQpefficieot  of  vanation— 47  per  oeol.
+Average  duration — 6.3  years
+Standard  deviat:«ri— 2.5  years jQpefficieot  of  vanation— 47  per  oeol.
 
 23456789  10  II
 
@@ -17264,11 +17375,13 @@ J920-25
 
 Standard  derviation — 2.6  years .Coefficient  ot  vftriatioit— 44  per  c«ot
 
-Ttavnt  X All  Countries:  1888-92  to  1920-25.
+Ttavnt  X
+All  Countries:  1888-92  to  1920-25.
 
 106  cycles
 
-Average  duration— 5.2  years Standard  deviation — 2.4  years jOoefficieot  of  variation— 47  per  cegt-
+Average  duration— 5.2  years
+Standard  deviation — 2.4  years jOoefficieot  of  variation— 47  per  cegt-
 
 I    2  3  4  5  6  7  8  9  10  II  12
 
@@ -17393,7 +17506,8 @@ TABLE  29.
 
 Kelative  Duration  of  the  Prosperous  and  Depressed  Phases  in  the  Business  Cycles OP  Seventeen  Countries  during  Various  Periods
 
-Years  of  Prosperity per  Year Period  of  Depression
+Years  of  Prosperity per  Year
+Period  of  Depression
 
 United  States    1790-1925  1.50
 
@@ -17463,11 +17577,17 @@ England  and  the  United  States,  1790-1925
 
 England
 
-Years  of Prosperity per  Year  of Depression
+Years  of
+Prosperity
+per  Year  of
+Depression
 
 United  States
 
-Years  of Prosperity per  Year  of Depression
+Years  of
+Prosperity
+per  Year  of
+Depression
 
 1790-1815  Prices  rising    . .
 
@@ -17581,7 +17701,8 @@ South  Africa.
 
 China
 
-United  States England  ....
+United  States
+England  ....
 
 France
 
@@ -17913,7 +18034,8 @@ i(
 
 1793)
 
-THE  CONTRIBUTION  OF  BUSINESS  ANNALS On  this  basis,  Dr.  Mills  gets  the  following  results :
+THE  CONTRIBUTION  OF  BUSINESS  ANNALS
+On  this  basis,  Dr.  Mills  gets  the  following  results :
 
 415
 
@@ -18225,9 +18347,11 @@ later  by  years.     See  Table  16,  Chart  20,  and  context  in  Chapter  II
 The  Annals  yield  a  single  set  of  measurements  of  the  duration  of  32  cycles.
 See  Table  27.
 
-Measurements  made  from Business  Indexes
+Measurements  made  from
+Business  Indexes
 
-Measurements  made  from Business  Annals
+Measurements  made  from
+Business  Annals
 
 RCtNT
 40
@@ -18489,7 +18613,8 @@ Germany Revival
 
 THE  CONTRIBUTION  OF  BUSINESS  ANNALS        427
 
-TABLE  32— (Continued) Conspectus  of  Business  Fluctuations  in  Various  Countries
+TABLE  32— (Continued)
+Conspectus  of  Business  Fluctuations  in  Various  Countries
 
 1854
 
@@ -18559,11 +18684,13 @@ de-  Depression
 1860
 Prosperity ;
 
-cession Prosperity
+cession
+Prosperity
 
 Prosperity;
 
-cession Revival
+cession
+Revival
 
 1861
 re-  Mild  depression;
@@ -18624,7 +18751,8 @@ sion
 
 BUSINESS  CYCLES
 
-TABLE  32~{Continued) Coi^sPECTus  OF  Business  Fluctuations  in  Various  Countries
+TABLE  32~{Continued)
+Coi^sPECTus  OF  Business  Fluctuations  in  Various  Countries
 
 1870  1871  1872  1873
 
@@ -18955,7 +19083,8 @@ pression
 
 432  BUSINESS  CYCLES
 
-TABLE  32— (Continued) Conspectus  op  Business  Fluctuations  in  Various  Countries
+TABLE  32— (Continued)
+Conspectus  op  Business  Fluctuations  in  Various  Countries
 
 1902  1903  1904  1905
 
@@ -19265,7 +19394,8 @@ sion
 
 Germany....    War        activity;  Depression  Depression  Revival,  spring
 
-disorganization, November
+disorganization,
+November
 
 Austria ^^^        activity;  Depression  Slow  revival  Revival
 
@@ -19330,7 +19460,8 @@ pression
 
 THE  CONTRIBUTION  OF  BUSINESS  ANNALS        437
 
-TABLE  32— (Continued) Conspectus  of  Business  Fluctuations  in  Various  Countries
+TABLE  32— (Continued)
+Conspectus  of  Business  Fluctuations  in  Various  Countries
 
 1922  1923  1924  1925
 
@@ -19469,7 +19600,8 @@ of
 
 Dates
 
-Number of Years
+Number of
+Years
 
 Agreement
 
@@ -19586,7 +19718,8 @@ U               U
 32
 22
 
-German  and  Austrian  cycles German  and  American  cycles
+German  and  Austrian  cycles
+German  and  American  cycles
 
 u          u
 
@@ -20477,7 +20610,12 @@ Aftalion,  Albert,  7n,  29n,  52,  55,  90n, 361n..  379n.,  380,  385n.,  453n
 
 Aggregative  Indexes  of  Trade,  316,  317
 
-Agriculture Business-cycle,  hazard  in,  87-89 Capitalization  of,  97 Relative  importance  in  different  countries, 175-177 Savings  in,  153
+Agriculture
+Business-cycle,  hazard  in,  87-89
+Capitalization  of,  97
+Relative  importance  in  different  coun-
+tries, 175-177
+Savings  in,  153
 
 Altschul,  Eugen,  196n.
 
@@ -20855,7 +20993,8 @@ Engineers  and  Industrial  Management,
 
 England,  Minnie  T.,  22,  50,  93.
 
-England Agriculture,  176.
+England
+Agriculture,  176.
 
 Business  annals,  4,  5,  362,  363,  371-374,
 376,  379,  380,  385,  390,  393,  398,  402,
@@ -21067,9 +21206,11 @@ Individualism   in  the  Business  Economy,
 Industrial  Equipment  and  Business  Cycles,
 
 8,  27,  29-31,  44,  51,  52,  90,  96,  97,  182.
-Industrial  Relations  among  Business  Enterprises, 101.
+Industrial  Relations  among  Business  En-
+terprises, 101.
 Industrial  Technique,  92-94,  159-162.
-Industry  and  Business,  105-107, Index  Numbers  of  Prices,  191,  193n.,  195,
+Industry  and  Business,  105-107,
+Index  Numbers  of  Prices,  191,  193n.,  195,
 
 196,   204,  206-208,  210,  211,  218,  220,
 
@@ -21091,7 +21232,8 @@ Interdependence   of  Business  Enterprises,
 International   Aspect  of  Business  Cycles,
 
 438-450,  456.
-International  Differences  in  Economic  Organization, 174-180.
+International  Differences  in  Economic  Or-
+ganization, 174-180.
 Interrelations  among  Prices,  113-115.
 Induction  in  Economic  Theory,  192,  193.
 "Industrialization"    and    Business    Cycles,
@@ -21236,7 +21378,8 @@ Manorial  Economy,  67,  69.
 
 Mansfield,  Chief  Justice,  71.
 
-Manufacturing Business-cycle  hazard,  87,  89.
+Manufacturing
+Business-cycle  hazard,  87,  89.
 Capitalization    compared    with    agricul-
 ture, 97.
 
@@ -21274,7 +21417,8 @@ Miller,  H.  E.,  7n.,  lln.
 Mills,  F.  C,  108n.,  189n.,  213n.,  263n., 284,  285,  288n.,  324n.,  359,  362n.,  413,
 414,  415,   416,  418,  420n.
 
-Mills'  Hypothesis  concerning  Duration  of Business  Cycles,  412-416,  418.
+Mills'  Hypothesis  concerning  Duration  of
+Business  Cycles,  412-416,  418.
 
 Mills,  John,  9,  11,  378n.,  384.
 
@@ -21348,7 +21492,8 @@ Occupations  of  the  American  Population, 82-85,  88,  89,  161n.
 
 Ogburn,  W.  F.,  303n.
 
-Ogburn  and  Thomas'  Annual  Index  of Business,  303.
+Ogburn  and  Thomas'  Annual  Index  of
+Business,  303.
 
 Organic  and  Inorganic  Industries,  15,  16, 50,  Addenda.
 
@@ -21372,13 +21517,15 @@ Parallelism  of  Cycles  in  Different  Countries, 438-450,  456.
 
 Payments
 
-Among  business  enterprises,  149-151, Estimated  total  volume  in  U.  S.,  149.
+Among  business  enterprises,  149-151,
+Estimated  total  volume  in  U.  S.,  149.
 How  made,  117-128,  184.
 Timing  of  sales  and  payments,  131,  132.
 Volume    of    payments   and    production,
 140.
 
-(See  Bank  Clearings,  Indexes  of  Business Conditions,  Pecuniary  Volume  of Business) .
+(See  Bank  Clearings,  Indexes  of  Business Conditions,  Pecuniary  Volume  of
+Business) .
 
 Pearson,  Karl,  197,  254n.,  262.
 
@@ -21412,7 +21559,8 @@ Pervushin,  S.  a.,  255n.
 Petty,  Sir  William,  190.
 
 Phases  of  Business  Cycles,  58,  78-80,  378.
-(See  Crises,  Depression,  Prosperity, Revival).
+(See  Crises,  Depression,  Prosperity,
+Revival).
 
 Pig-iron  Production,  210,  211,  217,  222,
 227    235    248
@@ -21608,7 +21756,8 @@ Snyder's    "Index    of   Volume    of    Trade,"
 
 295,  296,  298,  309-311,  315,  319.
 Soetbeier,  Adolf,  195,  196n.
-Sombart,  Werner,  15,  16n.,  50,  86n.,  Addenda.
+Sombart,  Werner,  15,  16n.,  50,  86n.,  Ad-
+denda.
 South  Africa,  82,  176,  362,  380,  392,  394,
 
 398,  410,  412,  414n.,  429-437,  438,  442-
@@ -21651,7 +21800,8 @@ Sweden,  154n.,  176,  362,  392,  394,  398,  410,
 
 412,  414n.,  429-437,  442-445.
 Switzerland,  5,   176,  396.
-Synchronism  of  Cycles  in  Different  Countries, 438-450.
+Synchronism  of  Cycles  in  Different  Coun-
+tries, 438-450.
 
 Takizawa,  Matsuyo,  75n.,  Addenda.
 Technical  Experts,  159-162,  185.

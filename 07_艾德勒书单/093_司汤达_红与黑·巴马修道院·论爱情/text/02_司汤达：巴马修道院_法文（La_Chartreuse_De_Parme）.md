@@ -857,7 +857,8 @@ Le colonel Le Baron, du 6^{e} dragons, commandant la seconde brigade de la premi
 
 Au quartier général, près le pont de la Sainte, le 19 juin 1815.
 
-RIGHT Pour le colonel Le Baron, blessé au bras droit, et par son ordre, le maréchal des logis,
+RIGHT
+Pour le colonel Le Baron, blessé au bras droit, et par son ordre, le maréchal des logis,
               LA ROSE.
 
 Il y avait à peine une demi-heure que Fabrice était en sentinelle au pont, quand il vit arriver six chasseurs montés et trois à pied; il leur communique l’ordre du colonel.
@@ -1612,7 +1613,8 @@ Comment peindre ses excuses et son désespoir quand, après avoir reconduit le c
 
 Il se crut obligé, en forme d’excuse, de lui raconter toute l’anecdote du curé, ses torts, ses réponses, etc.
 
-«Est-il bien possible, se disait Fabrice en revenant au palais Sanseverina, que ce soit là l’homme qui a fait hâter le supplice de ce pauvre comte Palanza!»
+«Est-il bien possible, se disait Fabrice en revenant au palais
+Sanseverina, que ce soit là l’homme qui a fait hâter le supplice de ce pauvre comte Palanza!»
 
 --Que pense Votre Excellence, lui dit en riant le comte Mosca, en le voyant rentrer chez la duchesse (le comte ne voulait pas que Fabrice l’appelât Excellence).
 
@@ -1810,7 +1812,8 @@ L’abbé faisait-il son métier de savant; ou bien, comme il pensait souvent à
 
 --Oui, reprit l’abbé d’un ton sérieux, mais point triste: cinq mois et demi ou six mois et demi après que je t’aurai revu, ma vie ayant trouvé son complément de bonheur, s’éteindra.
 
-CENTER Come face al mancar dell alimento
+CENTER
+Come face al mancar dell alimento
 
 (comme la petite lampe quand l’huile vient à manquer). Avant le moment suprême, je passerai probablement un ou deux mois sans parler, après quoi je serai reçu dans le sein de notre père; si toutefois il trouve que j’ai rempli mon devoir dans le poste où il m’avait placé en sentinelle.
 
@@ -2245,7 +2248,8 @@ Cette chambre, fort grande et fort belle, avait de la toile grise au lieu de vit
 «Eh quoi! continua Ludovic en voyant sa chemise toute tachée de sang et des blessures serrées avec des mouchoirs, le porco s’est donc défendu?
 En voilà cent fois plus qu’il n’en faut pour vous faire arrêter: je n’ai point acheté de chemise. Il ouvrit sans façon l’armoire du mari et donna une de ses chemises à Fabrice qui bientôt fut habillé en riche bourgeois de campagne. Ludovic décrocha un filet suspendu à la muraille, plaça les habits de Fabrice dans le panier où l’on met le poisson, descendit en courant et sortit rapidement par une porte de derrière; Fabrice le suivait.
 
---Théodolinde, cria-t-il en passant près de la boutique, cache ce qui est en haut, nous allons attendre dans les saules; et toi, Pierre-Antoine, envoie-nous bien vite une barque, on paie bien.
+--Théodolinde, cria-t-il en passant près de la boutique, cache ce qui est en haut, nous allons attendre dans les saules; et toi,
+Pierre-Antoine, envoie-nous bien vite une barque, on paie bien.
 
 Ludovic fit passer plus de vingt fossés à Fabrice. Il y avait des planches fort longues et fort élastiques qui servaient de ponts sur les plus larges de ces fossés; Ludovic retirait ces planches après avoir passé. Arrivé au dernier canal, il tira la planche avec empressement.
 

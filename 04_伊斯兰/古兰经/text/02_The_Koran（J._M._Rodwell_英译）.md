@@ -264,7 +264,10 @@ I have nowhere attempted to represent the rhymes of the original. The "Proben" o
 
 	1  In the Name of Allah, the Merciful, the Compassionate!
 	2  Praise be to Allah, who the three worlds made.
-	3  The Merciful, the Compassionate, 4  The King of the day of Fate. 5  Thee alone do we worship, and of thee alone do we ask aid. 6  Guide us to the path that is straight-
+	3  The Merciful, the Compassionate,
+	4  The King of the day of Fate.
+	5  Thee alone do we worship, and of thee alone do we ask aid.
+	6  Guide us to the path that is straight-
 	7  	The path of those to whom thy love is great,
 		Not those on whom is hate,
 		Nor they that deviate.		Amen.

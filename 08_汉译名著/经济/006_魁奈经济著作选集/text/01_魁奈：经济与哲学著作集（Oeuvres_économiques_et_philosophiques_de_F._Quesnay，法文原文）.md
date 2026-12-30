@@ -130,7 +130,8 @@ Nisa(|ue 399
 
 VL  QFESTRIN  SFR  LES  DEFILS  par  M.  N 107
 
-VIL  REFÉTrrU)N  DE  LA  QUESTR)N  AU  SUJET  DU  BÉNÉFICE QUE  LA  FABRIQUE  DES  BAS  DE  SOIE,  ÉTABLIE  A  NIMES,
+VIL  REFÉTrrU)N  DE  LA  QUESTR)N  AU  SUJET  DU  BÉNÉFICE
+QUE  LA  FABRIQUE  DES  BAS  DE  SOIE,  ÉTABLIE  A  NIMES,
 
 IMiODUIT  A  LA  FRANCE,  réponse  par  M.  N 409
 
@@ -156,7 +157,9 @@ par  M.  H 510
 
 XIV.  SUR  LES  TRAVAUX  DES  ARTISANS,  second  dialogue    .     .       526
 
-ÈPHÉMÈRIDES  DU  CITOYEN  OU  BIBLIOTHÈQUE  MAI-SONNÉE DES  SCIENCES  MORALES  ET  POLITIQUES (1767  et  1768),  extrait:
+ÈPHÉMÈRIDES  DU  CITOYEN  OU  BIBLIOTHÈQUE  MAI-
+SONNÉE DES  SCIENCES  MORALES  ET  POLITIQUES
+(1767  et  1768),  extrait:
 
 L  ANALYSE  DU  GOUVERNEMENT  DES  INCAS  DE  PÉROU,  par
 
@@ -217,7 +220,8 @@ VIII
 
 PAGES
 
-III.  LETTRE  DE  M.  ALPHA  SUR  LE  LANGAGE  DE  LA  SCIENCE ÉCONOMIQUE «C»!
+III.  LETTRE  DE  M.  ALPHA  SUR  LE  LANGAGE  DE  LA  SCIENCE
+ÉCONOMIQUE «C»!
 
 IV.  Ll-rn^RES  DTX  FERMIER  ET  D'UN  PROPRIÉTAIRE  par  M.  A.
 
@@ -3298,7 +3302,8 @@ Le  produit  total  de  l'arpent  est IKi
 
 Dont  il  y  aurait  de  produit  net  40  liv.  distribuées  ainsi:
 
-Pour  le  fermage  de  deux  années  ^2  ou Pour  la  taille  '/^  ou
+Pour  le  fermage  de  deux  années  ^2  ou
+Pour  la  taille  '/^  ou
 
 20  liv.
 10^)
@@ -3335,7 +3340,8 @@ pour  le>  fermier
 
 Pour  la  dinic  .
 
-Pour  les  frais Produit  total
+Pour  les  frais
+Produit  total
 
 jblé  .      100,000,0001
 
@@ -3814,7 +3820,8 @@ Mais  la  rherte  et  Tabondance  des  i)roductioiis  de  l'agriculture h'auj:me
 
 QT ^KSTTOXS  T>:TfîRESS^V2vrTES
 
-s  ni  LA POPULATION,  L'AGRICULTURE  ET  LE  COMMERCE
+s  ni  LA
+POPULATION,  L'AGRICULTURE  ET  LE  COMMERCE
 
 Proposées  aux  Acaremière  indication  relative  à  cet  auteur  se trouve  dans  le  ^('ntalogue  des  icrits  composên  suivant  les  principes  de la  science  économique^' ,  que  Dupont  a  publié  dans  le  numéro  de  février 1768  des  Ephénu'ridfs,  à  la  demande  de  l'abbé  Baudeau  qui  alors  rédiifeait  encore  cet  ouvra^re.  Ce  catalogue  mentionne  au  nombre  des  écrits ayant  paru  en  1758,  les  ^(^ucstions  intéressantes  sur  ta  population^  l'agriculture et  le  commerce,  proposées  aux  Académies  et  autres  Sociétés  savantes det*  prorinces,  pur  }\.  Quesnay ,  et  publiées  par  M.  le  marquis  de  Mirabeau". —  Nous  rencontrons  ensuite  à  ce  sujet  un  renseit-mement  complémentaire du  même  auteur  (iJupont)  dans  sa  , Notice  abrégée"  (voir  pa^'e  15i)  où  il  dit en  parlant  de  la  , Quatrième  partie  de  l'Ami  des  hommes"  :  „Le  volume  est tenniné  par  des  (Questions  intéressantes  snr  hi  jiojmlation ,  Vagricidture  et le  rommerrf,  j/ro/foséca  aux  Aradétnifs  et  atitrrs  Sociétés  sarantfs  des  procinceff.  (Jes  «juestions,  (pie  l'Ami  des  hommes  crut  devoir  joindre  à  sou ouvrage,  ont  été  rédigées  par  .VI.M.  i^uesnay  et  de  Marirelt."  Cette  dernière indiralion  concorde  avec  celle  que  donne  le  marquis  de  Mirabeau  dans  son
 ArertÏJfMemfnt  qui    précède   les  „Questions"   et    où  il   parle  de  „deux  auteurs
@@ -4383,7 +4390,8 @@ XVIL
 S'il  y  a  dans  la  |>rovince  des  cidres,   biéies  ou  autres    boisions,
 quel  est  l'avantage  de  ces  pi-oductionsV
 
-.1/.7;A7;.s  lULlTlEUS, Bois.  tulaie>  et  revenant.-.
+.1/.7;A7;.s  lULlTlEUS,
+Bois.  tulaie>  et  revenant.-.
 
 AinKM.   L
 
@@ -4620,7 +4628,8 @@ V.
 Si  cette  espèce   de   commerce   est  un  bien   ou  un  mal:  ce  qu'il
 y  a  d'avantageux  ou  de  d  pai)eteries.
 P'actures  de  parchemin.
-Tanneries, Cianteries.
+Tanneries,
+Cianteries.
 
 XIV.
 
@@ -5949,7 +5958,8 @@ Il  y  a  cependant  des  gens  qui  pensent  de  bonne  foi  que,  de  cette ma
 h'' étranger^  me  dites-vous,  consommera  les  marchandises  quil  vous achète,  et  il  ne  lui  en  restera  rien.  N'est-ce  donc  rien  que  de  satisfaire à  l'emploi  final  de  toute  richesse,  que  de  jouir?  Quand  vous  aurez dépensé  l'argent  que  l'étranger  vous  aura  donné  en  payement,  il ne  vous  en  restera  pas  davantage,  et  vous  serez  encore  au  pair.
 Si  vous  vouliez  ne  pas  dépenser  cet  argent,  ce  serait  vous  qui auriez  perdu  au  marché,  car  l'étranger  aurait  joui,  et  vous  vous seriez  privé  de  jouissance.  Vous  mériteriez  alors  qu'on  vous  dise  de votre  argent,  comme  La  Fontaine  à  l'avare  de  sa  fable:
 
-Mettez  une  pierre  à  la  place, Elle  vous  vaudra  tout  autant.
+Mettez  une  pierre  à  la  place,
+Elle  vous  vaudra  tout  autant.
 
 M.  H.  —  Mais  vous,  qui  connaissez  si  bien  la  nécessité  d'avoir des  capitaux  en  avances  pour  l'agriculture,  pour  la  construction des  bâtiments,  pour  l'exploitation  et  l'amélioration  des  terres,  pour l'établissement  de  manufactures  profitables,  etc.,  ne  pensez-vous  pas que  la  formation  du  capital  de  ces  avances  exige  que  l'on  accumule beaucoup  d'argent  ;  et  que  par  conséquent  la  balance  du  commerce, qui  accroît  la  masse  de  notre  numéraire,  rend  cette  accumulation plus  facile  et  doit  accroître  ainsi  les  avances  de  tous  nos  travaux utiles;  d'oii  suivra  l'accroissement  des  productions  et  de  la  population V
 
@@ -6978,7 +6988,8 @@ EPHEMERIDES  DU  CITOYEN
 
 ou
 
-BIBLIOTHÈQUE  EAISONNÉE DES  SCIENCES  MORALES  ET  POLITIQUES  (')
+BIBLIOTHÈQUE  EAISONNÉE
+DES  SCIENCES  MORALES  ET  POLITIQUES  (')
 
 Qnid  pulchrum,  qnid  turpe,  quid  utile, qnid  non.  Horace.
 
@@ -7149,7 +7160,8 @@ mensuelles.     A.  0.
 
 CHAPITRE   PREMIER
 
-§  1" Introduction.
+§  1"
+Introduction.
 
 C'est  au  fameux  Marc  Paul,  Vénitien,  qu'on  dut,  dans  le  13"  siècle, les  premières  connaissances  de  la  Chine;  mais  tout  ce  qu'il  rapportait de  l'ancienneté  de  cette  monarchie,  de  la  sagesse  de  ses lois  et  de  son  gouvernement,  de  la  fertilité,  de  l'opulence,  du  commerce florissant,  de  la  multitude  prodigieuse  d'habitants  qu'il  attribuait à  cet  empire,  de  la  sagesse  de  ce  peuple,  de  sa  politesse, de  son  goût  pour  les  arts  et  les  sciences,  parut  incroyable.  Tous ces  récits  passèrent  pour  autant  de  fables.  Une  relation  si  extraordinaire semblait  plutôt  le  fruit  d'une  imagination  enjouée  que  le rapport  d'un  observateur  fidèle.
 
@@ -7360,7 +7372,8 @@ Enfin,  rien  n'est  plus  propre  à  retenir  dans  le  devoir  tous  C(*ux qu
 
 622
 
-CHAPITRE  VIL DÉFAUTS  ATTRIBUÉS  AU  GOUVERNEMENT  DE  LA  CHINE.
+CHAPITRE  VIL
+DÉFAUTS  ATTRIBUÉS  AU  GOUVERNEMENT  DE  LA  CHINE.
 
 Le  despotisme  ou  le  pouvoir  absolu  du  souverain  de  la  Chine est  fort  exagéré  par  nos  auteurs  politiques,  ou  du  moins  leur  estil  fort  suspect.  M.  de  Montesquieu  a  surtout  hasardé  beaucoup  de conjectures,  qu'il  a  fait  valoir  avec  tant  d'adresse  qu'on  pourrait les  regarder  comme  autant  de  sophismes  spécieux  contre  ce  gouvernement: nous  pourrions,  en  renvoyant  nos  lecteurs  au  Recueil des  mélanges  intéressants  et  curieux^  pages  164  et  suivantes,  tome  V, nous  dispenser  d'entrer  dans  aucun  examen  des  raisonnements  de M.  de  Montesquieu,  que  l'auteur  de  ce  recueil  a  très  savamment discutés  et  réfutés;  mais  il  semblerait  peut-être  que  nous  chercherions à  les  éluder  si  nous  négligions  de  les  exposer  ici;  on  pourra du  moins  les  comparer  avec  les  faits  rassemblés  dans  notre  compilation.
 
@@ -7615,7 +7628,8 @@ Ce  n'est  que  par  ce  libre  exercice  de  la  raison  que  les  hommes peuve
 Le  droit  de  Vimpôt  a  une  hase  assurée.
 L'impôt,  cette  source  de  dissensions  et  d'oppositions  suscitées par  l'ignorance,  l'inquiétude  et  l'avidité,  est  essentiellement  déterminé pas  des  lois  et  des  règles  immuables,  dont  le  prince  et  les sujets  ne  peuvent  s'écarter  qua  leur  désavantage:  ces  lois  et  ces règles,  comme  nous  le  verrons  ci-après,  se  démontrent  évidennnent par  le  calcul,  avec  une  exactitude  rigoureuse,  qui  proscrit  toute injustice,  tout  arbitraire  et  toute  malversation.  Bannissez  l'ignorance, reconnaissez  Tordre  par  essence,  vous  adorerez  la  divine providence  qui  vous  a  mis  le  flambeau  à  la  main  pour  marcher avec  sûreté  dans  ce  labyrinthe  entrecoupé  de  fausses  routes  ouvertes à  l'iniquité.  L'homme  est  doué  de  l'intelligence  nécessaire  pour acquérir  la  science  dont  il  a  besoin  pour  connaître  les  voies  qui lui  sont  prescrites  par  la  sagesse  suprême,  et  qui  constituent  le gouvernement  parfait  des  empires.  La  science  est  donc  la  condition essentielle  de  l'institution  régulière  des  sociétés  et  de  l'ordre  qui assure  la  prospérité  des  nations  et  qui  prescrit  à  toute  puissance liumaine,  l'observation  des  lois  établies  par  l'Auteur  de  la  nature pour  assujettir  tous  les  hommes  à  la  raison ,  les  contenir  dans leur  devoir,  et  leur  assurer  la  jouissance  des  biens  qu'il  leur  a destinés  pour  satisfaire  à  leurs  besoins.
 
-§  8- Le  droit  naturel.
+§  8-
+Le  droit  naturel.
 
 Les  lois  physiques  qui  constituent  l'ordre  naturel  le  plus  avantageux au  genre  humain,  et  qui  constatent  exactement  le  droit  naturel de  tous  les  hommes,  sont  des  lois  perpétuelles,  inaltérables et  décisivement  les  meilleures  lois  possibles.  Leur  évidence  subjugue impérieusement  toute  intelligence  et  toute  raison  humaine,  avec une  précision  qui  se  démontre  géométriquement  et  arithmétiquement dans  les  détails,  et  qui  ne  laisse  aucun  subterfuge  h  l'erreur,  à l'imposture  et  aux  prétentions  illicites.
 
@@ -7663,7 +7677,8 @@ formeraient  que  des  obstacles   aux  recherches   indispensables  pour
 
 pourvoir  à  leurs  besoins,  et  ne  susciteraient  que  des  guerres  aussi inutiles  que  redoutables.  Quels  motifs  en  effet  pourraient,  en  pareils cas,  exciter  des  guerres  entre  les  hommes?  Une  volée  d'oiseaux arrive  en  un  endroit  oîi  elle  trouve  un  bien  ou  une  subsistance commune  à  tous  ;  il  n'y  a  point  de  dispute  entre  eux  pour  le  partage; la  portion  de  chacun  est  dévolue  à  son  activité  à  chercher à  satisfaire  à  son  besoin.  Ainsi  les  bêtes  réunies  sont  donc  dévouées à  cette  loi  paisible,  prescrite  par  la  nature,  qui  a  décidé que  le  droit  de  chaque  individu  se  borne,  dans  l'ordre  naturel,  à ce  qu'il  peut  obtenir  par  son  travail  ;  ainsi  le  droit  de  tous  à  tout est  une  chimère.  La  hberté  personnelle  et  la  propriété,  ou  l'assurance de  jouir  des  productions  que  chacun  se  procure  d'abord  par ses  recherches  pour  ses  besoins,  sont  donc  dès  lors  assurées  aux hommes  par  les  lois  naturelles,  qui  constituent  l'ordre  essentiel  des sociétés  régulières.  Les  nations  hyperborées  réduites  à  vivre  dans cet  état  primitif,  en  observent  exactement  et  constamment  les  lois prescrites  par  la  nature,  et  n'ont  besoin  d'aucune  autorité  supérieure pour  les  contenir  dans  leurs  devoirs  réciproques.
 
-§  15- Les  guerres  de  nation  contre  nation.
+§  15-
+Les  guerres  de  nation  contre  nation.
 
 Les  sauvages  de  l'Amérique ,  qui  restent  dans  ce  même  état, sont  moins  paisibles,  et  se  livrent  souvent  des  guerres  de  nation contre  nation;  mais  l'ordre  est  observé  avec  beaucoup  d'union  et de  tranquiUité  dans  chaque  nation.  Les  guerres  que  ces  nations se  font  entre  elles  n'ont  d'autre  objet  que  des  inquiétudes  et  des haines  réciproques  ,  qui  leur  font  braver  les  dangers  d'une  vengeance cruelle.
 

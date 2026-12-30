@@ -57,7 +57,8 @@ Tu portais alors ta cendre à la montagne; veux-tu aujourd'hui porter ton feu da
 
 Oui, je reconnais Zarathoustra.  Son oeil est limpide et sur sa lèvre ne se creuse aucun pli de dégoût.  Ne s'avance-t-il pas comme un danseur?
 
-Zarathoustra s'est transformé, Zarathoustra s'est fait enfant, Zarathoustra s'est éveillé: que vas-tu faire maintenant auprès de ceux qui dorment?
+Zarathoustra s'est transformé, Zarathoustra s'est fait enfant,
+Zarathoustra s'est éveillé: que vas-tu faire maintenant auprès de ceux qui dorment?
 
 Tu vivais dans la solitude comme dans la mer et la mer te portait.
 Malheur à toi, tu veux donc atterrir?  Malheur à toi, tu veux de nouveau traîner toi-même ton corps?"
@@ -282,7 +283,8 @@ Quand Zarathoustra eut dit cela, le moribond ne répondit plus; mais il remua la
 
 7.
 
-Cependant le soir tombait et la place publique se voilait d'ombres: alors la foule commença à se disperser, car la curiosité et la frayeur mêmes se fatiguent.  Zarathoustra, assis par terre à côté du mort, était noyé dans ses pensées: ainsi il oubliait le temps.  Mais, enfin, la nuit vint et un vent froid passa sur le solitaire.  Alors Zarathoustra se leva et il dit à son coeur:
+Cependant le soir tombait et la place publique se voilait d'ombres: alors la foule commença à se disperser, car la curiosité et la frayeur mêmes se fatiguent.  Zarathoustra, assis par terre à côté du mort, était noyé dans ses pensées: ainsi il oubliait le temps.  Mais, enfin, la nuit vint et un vent froid passa sur le solitaire.  Alors
+Zarathoustra se leva et il dit à son coeur:
 
 "En vérité, Zarathoustra a fait une belle pêche aujourd'hui!  Il n'a pas attrapé d'homme, mais un cadavre.
 
@@ -302,7 +304,8 @@ Quand Zarathoustra eut dit cela à son coeur, il chargea le cadavre sur ses épa
 
 Après avoir dit ces choses, l'homme disparut; et Zarathoustra continua son chemin par les rues obscures.
 
-A la porte de la ville il rencontra les fossoyeurs: ils éclairèrent sa figure de leur flambeau, reconnurent Zarathoustra et se moquèrent beaucoup de lui.  "Zarathoustra emporte le chien mort: bravo, Zarathoustra s'est fait fossoyeur!  Car nous avons les mains trop propres pour ce gibier. Zarathoustra veut-il donc voler sa pâture au diable?  Allons!  Bon appétit!  Pourvu que le diable ne soit pas plus habile voleur que Zarathoustra! - il les volera tous deux, il les mangera tous deux!"  Et ils riaient entre eux en rapprochant leurs têtes.
+A la porte de la ville il rencontra les fossoyeurs: ils éclairèrent sa figure de leur flambeau, reconnurent Zarathoustra et se moquèrent beaucoup de lui.  "Zarathoustra emporte le chien mort: bravo,
+Zarathoustra s'est fait fossoyeur!  Car nous avons les mains trop propres pour ce gibier. Zarathoustra veut-il donc voler sa pâture au diable?  Allons!  Bon appétit!  Pourvu que le diable ne soit pas plus habile voleur que Zarathoustra! - il les volera tous deux, il les mangera tous deux!"  Et ils riaient entre eux en rapprochant leurs têtes.
 
 Zarathoustra ne répondit pas un mot et passa son chemin.  Lorsqu'il eut marché pendant deux heures, le long des bois et des marécages, il avait tellement entendu hurler des loups affamés que la faim s'était emparée de lui.  Aussi s'arrêta-t-il à une maison isolée, où brûlait une lumière.
 
@@ -811,7 +814,8 @@ Zarathoustra mit son bras autour de l'arbre contre lequel le jeune homme était 
 
 Mais le vent que nous ne voyons pas l'agite et le courbe comme il veut. De même nous sommes courbés et agités par des mains invisibles.
 
-Alors le jeune homme se leva stupéfait et il dit: "J'entends Zarathoustra et justement je pensais à lui."  Zarathoustra répondit:
+Alors le jeune homme se leva stupéfait et il dit: "J'entends
+Zarathoustra et justement je pensais à lui."  Zarathoustra répondit:
 
 "Pourquoi t'effrayes-tu? - Il es est de l'homme comme de l'arbre.
 
@@ -1647,7 +1651,8 @@ Il y en a qui ne prennent jamais de saveur, ils pourrissent déjà en été.  C'
 
 Il y en a beaucoup trop qui vivent et trop longtemps ils restent suspendus à leur branche.  Qu'une tempête vienne et secoue de l'arbre tout ce qui est pourri et mangé par le ver?
 
-Viennent les prédicateurs de la mort _rapide!_  Ce seraient eux les vraies tempêtes qui secoueraient l'arbre de la vie!  Mais je n'entends prêcher que la mort lente et la patience avec tout ce qui est "terrestre".
+Viennent les prédicateurs de la mort _rapide!_  Ce seraient eux les vraies tempêtes qui secoueraient l'arbre de la vie!  Mais je n'entends prêcher que la mort lente et la patience avec tout ce qui est
+"terrestre".
 
 Hélas! vous prêchez la patience avec ce qui est terrestre?  C'est le terrestre qui a trop de patience avec vous, blasphémateurs!
 
@@ -1780,7 +1785,8 @@ On n'a que peu de reconnaissance pour un maître, quand on reste toujours élèv
 
 Vous me vénérez; mais que serait-ce si votre vénération s'écroulait un jour?  Prenez garde à ne pas être tués par une statue!
 
-Vous dites que vous croyez en  Zarathoustra?  Mais qu'importe Zarathoustra!  Vous êtes mes croyants: mais qu'importent tous les croyants!
+Vous dites que vous croyez en  Zarathoustra?  Mais qu'importe
+Zarathoustra!  Vous êtes mes croyants: mais qu'importent tous les croyants!
 
 Vous ne vous étiez pas encore cherchés: alors vous m'avez trouvé.
 Ainsi font tous les croyants; c'est pourquoi la foi est si peu de chose.
@@ -2511,7 +2517,8 @@ Ainsi parlait Zarathoustra.
 
 LE CHANT DE LA DANSE
 
-Un soir Zarathoustra traversa la forêt avec ses disciples; et voici qu'en cherchant une fontaine il parvint sur une verte prairie, bordée d'arbres et de buissons silencieux: et dans cette clairière des jeunes filles dansaient entre elles.  Dès qu'elles eurent reconnu Zarathoustra, elles cessèrent leurs danses; mais Zarathoustra s'approcha d'elles avec un geste amical et dit ces paroles:
+Un soir Zarathoustra traversa la forêt avec ses disciples; et voici qu'en cherchant une fontaine il parvint sur une verte prairie, bordée d'arbres et de buissons silencieux: et dans cette clairière des jeunes filles dansaient entre elles.  Dès qu'elles eurent reconnu
+Zarathoustra, elles cessèrent leurs danses; mais Zarathoustra s'approcha d'elles avec un geste amical et dit ces paroles:
 
 "Ne cessez pas vos danses, charmantes jeunes filles!  Ce n'est point un trouble-fête au mauvais oeil qui est venu parmi vous, ce n'est point un ennemi des jeunes filles!
 
@@ -3361,7 +3368,8 @@ Le présent et le passé sur la terre - hélas! mes amis - voilà pour _moi_ les
 
 Visionnaire, volontaire, créateur, avenir lui-même et pont vers l'avenir - hélas! en quelque sorte aussi un infirme, debout sur ce pont: Zarathoustra est tout cela.
 
-Et vous aussi, vous vous demandez souvent: "Qui est pour nous Zarathoustra? comment pouvons-nous le nommer?"  Et comme chez moi, vos réponses ont été des questions.
+Et vous aussi, vous vous demandez souvent: "Qui est pour nous
+Zarathoustra? comment pouvons-nous le nommer?"  Et comme chez moi, vos réponses ont été des questions.
 
 Est-il celui qui promet ou celui qui accomplit? un conquérant ou bien un héritier? l'automne ou bien le soc d'une charrue? un médecin ou bien un convalescent?
 
@@ -3408,7 +3416,9 @@ Et ainsi un nuage après l'autre s'est accumulé sur l'esprit: jusqu'à ce que l
 
 "Ceci est la justice même, qu'il faille que le temps dévore ses enfants": ainsi a proclamé la folie.
 
-"Les choses sont ordonnées moralement d'après le droit et le châtiment. Hélas! où trouver la délivrance du fleuve des choses et de "l'existence", ce châtiment?"  Ainsi a proclamé la folie.
+"Les choses sont ordonnées moralement d'après le droit et le châtiment.
+ Hélas! où trouver la délivrance du fleuve des choses et de
+"l'existence", ce châtiment?"  Ainsi a proclamé la folie.
 
 "Peut-il y avoir rédemption s'il y a un droit éternel?  Hélas! on ne peut soulever la pierre du passé: il faut aussi que tous les châtiments soient éternels!"  Ainsi a proclamé la folie.
 
@@ -3630,7 +3640,8 @@ TROISIÈME PARTIE
 _"Vous regardez en haut quand vous aspirez à l'élévation.  Et moi je regarde en bas puisque je suis élevé.
 Qui de vous peut en même temps rire et être élevé.
 Celui qui plane sur les hautes montagnes se rit de toutes les tragédies de la scène det de la vie."
-Zarathoustra, Lire et Ecrire._
+Zarathoustra,
+Lire et Ecrire._
 
 LE VOYAGEUR
 
@@ -3714,7 +3725,8 @@ DE LA VISION ET DE L'ÉNIGME
 
 1.
 
-Lorsque, parmi les matelots, il fut notoire que Zarathoustra se trouvait sur le vaisseau - car en même temps que lui un homme des Iles Bienheureuses était venu à bord, - il y eut une grande curiosité et une grande attente.  Mais Zarathoustra se tut pendant deux jours et il fut glacé et sourd de tristesse, en sorte qu'il ne répondit ni aux regards ni aux questions.  Le soir du second jour, cependant, ses oreilles s'ouvrirent de nouveau bien qu'il se tût encore: car on pouvait entendre bien des choses étranges et dangereuses sur ce vaisseau qui venait de loin et qui voulait aller plus loin encore.  Mais Zarathoustra était l'ami de tous ceux qui font de longs voyages et qui ne daignent pas vivre sans danger.  Et voici! tout en écoutant, sa propre langue finit par être déliée et la glace de son coeur se brisa:
+Lorsque, parmi les matelots, il fut notoire que Zarathoustra se trouvait sur le vaisseau - car en même temps que lui un homme des Iles Bienheureuses était venu à bord, - il y eut une grande curiosité et une grande attente.  Mais Zarathoustra se tut pendant deux jours et il fut glacé et sourd de tristesse, en sorte qu'il ne répondit ni aux regards ni aux questions.  Le soir du second jour, cependant, ses oreilles s'ouvrirent de nouveau bien qu'il se tût encore: car on pouvait entendre bien des choses étranges et dangereuses sur ce vaisseau qui venait de loin et qui voulait aller plus loin encore.  Mais
+Zarathoustra était l'ami de tous ceux qui font de longs voyages et qui ne daignent pas vivre sans danger.  Et voici! tout en écoutant, sa propre langue finit par être déliée et la glace de son coeur se brisa:
 - alors il commença à parler ainsi:
 
 A vous, chercheurs hardis et aventureux, qui que vous soyez, vous qui vous êtes embarqués avec des voiles pleines d'astuce, sur les mers épouvantables, -
@@ -4397,7 +4409,8 @@ Maintenant menace-moi  du doigt, ainsi qu'une mère menace, et souris-moi comme 
 
 "Avec droiture et franchise, tu peux parler ici à toutes choses: et, en vérité, elles croient recevoir des louanges, lorsqu'on parle à toutes choses - avec droiture.
 
-"Autre chose, cependant, est l'abandon.  Car te souviens-tu, ô Zarathoustra?  Lorsque ton oiseau se mit à crier au-dessus de toi, lorsque tu étais dans la forêt, sans savoir où aller, incertain, tout près d'un cadavre: - lorsque tu disais: que mes animaux me conduisent!
+"Autre chose, cependant, est l'abandon.  Car te souviens-tu, ô
+Zarathoustra?  Lorsque ton oiseau se mit à crier au-dessus de toi, lorsque tu étais dans la forêt, sans savoir où aller, incertain, tout près d'un cadavre: - lorsque tu disais: que mes animaux me conduisent!
 J'ai trouvé plus de danger parmi les hommes que parmi les animaux: - c'était _là_ de l'abandon!
 
 "Et te souviens-tu, ô Zarathoustra?  Lorsque tu étais assis sur ton île, fontaine de vin parmi les seaux vides, donnant à ceux qui ont soif et le répandant sans compter: - jusqu'à ce que tu fus enfin seul altéré parmi les hommes ivres et que tu te plaignis nuitamment: "N'y a-t-il pas plus de bonheur à prendre qu'à donner?  Et n'y a-t-il pas plus de bonheur encore à voler qu'à prendre?" - C'était _là_ de l'abandon!
@@ -5157,7 +5170,8 @@ Frotte tes yeux, afin d'en chasser le sommeil, toute myopie et tout aveuglement.
 
 Et quand une fois tu serras éveillé, tu le resteras à jamais.  Ce n'est pas _mon_ habitude de tirer de leur sommeil d'antiques aïeules, pour leur dire - de se rendormir!
 
-Tu bouges, tu t'étires et tu râles?  Debout! debout! ce n'est point râler - mais parler qu'il te faut!  Zarathoustra t'appelle, Zarathoustra l'impie!
+Tu bouges, tu t'étires et tu râles?  Debout! debout! ce n'est point râler - mais parler qu'il te faut!  Zarathoustra t'appelle,
+Zarathoustra l'impie!
 
 Moi Zarathoustra, l'affirmateur de la vie, l'affirmateur de la douleur, l'affirmateur du cercle éternel - c'est toi que j'appelle, toi la plus profonde de mes pensées!
 
@@ -5427,9 +5441,24 @@ Ainsi parlait Zarathoustra.
 
 3.
 
-_Un!_ O homme prends garde!
-_Deux!_ Que dit minuit profond?
-_Trois!_ "J'ai dormi, j'ai dormi -, _Quatre!_ "D'un rêve profond je me suis éveillé: - _Cinq!_ "Le monde est profond, _Six!_ "Et plus profond que ne pensait le jour. _Sept!_ "Profonde est sa douleur -, _Huit!_ "La joie - plus profonde que l'affliction. _Neuf!_ "La douleur dit: Passe et finis! _Dix!_ "Mais toute joie veut l'éternité - _Onze!_ " - veut la profonde éternité!" _Douze!_
+_Un!_
+O homme prends garde!
+_Deux!_
+Que dit minuit profond?
+_Trois!_
+"J'ai dormi, j'ai dormi -, _Quatre!_
+"D'un rêve profond je me suis éveillé: - _Cinq!_
+"Le monde est profond, _Six!_
+"Et plus profond que ne pensait le jour.
+_Sept!_
+"Profonde est sa douleur -, _Huit!_
+"La joie - plus profonde que l'affliction.
+_Neuf!_
+"La douleur dit: Passe et finis!
+_Dix!_
+"Mais toute joie veut l'éternité - _Onze!_
+" - veut la profonde éternité!"
+_Douze!_
 
 LES SEPT SCEAUX
 
@@ -5716,10 +5745,13 @@ Et quand ils sont les derniers même, et plutôt des animaux que des hommes: alo
 
 (Mais à ce moment il arriva que l'âne, lui aussi, prit la parole: il prononça distinctement et avec mauvaise intention I-A.)
 
-_Autrefois - je crois que c'était en l'an un - La sibylle dit, ivre sans avoir bu de vin:
+_Autrefois - je crois que c'était en l'an un -
+La sibylle dit, ivre sans avoir bu de vin:
 "Malheur, maintenant cela va mal!
 "Déclin!  Déclin!  Jamais le monde n'est tombé si bas!
-Rome s'est abaissée à la fille, à la maison publique, Le César de Rome s'est abaissé à la bête, Dieu lui-même s'est fait juif!"_
+Rome s'est abaissée à la fille, à la maison publique,
+Le César de Rome s'est abaissé à la bête,
+Dieu lui-même s'est fait juif!"_
 
 2.
 
@@ -5759,7 +5791,8 @@ Comme un voyageur qui rêve de choses lointaines, sur une route solitaire, se he
 
 Et pourtant!  Et pourtant! - combien il s'en est fallu de peu qu'ils ne se caressent, ce chien et ce solitaire!  Ne sont-ils pas tous deux - solitaires?"
 
--"Qui que tu sois, répondit, toujours avec colère, celui que Zarathoustra venait de heurter, tu t'approches encore trop de moi, non seulement avec ton pied, mais encore avec ta parabole!
+-"Qui que tu sois, répondit, toujours avec colère, celui que
+Zarathoustra venait de heurter, tu t'approches encore trop de moi, non seulement avec ton pied, mais encore avec ta parabole!
 
 Regarde, suis-je donc un chien?" - et, tout en disant cela, celui qui était assis se leva en retirant son bras nu du marécage.  Car il avait commencé par être couché par terre tout de son long, caché et méconnaissable, comme quelqu'un qui guette un gibier des marécages.
 
@@ -5845,9 +5878,13 @@ je me courbe et je me tords, tourmenté par tous les martyres éternels, frappé
 Frappe plus fort!
 Frappe encore une fois!
 Transperce, brise ce coeur!
-Pourquoi me tourmenter de flèches épointées?
-Que regardes-tu encore, toi que ne fatigue point la souffrance humaine, avec un éclair divin dans tes yeux narquois?
-Tu ne veux pas tuer, martyriser seulement, martyriser?
+Pourquoi me tourmenter
+de flèches épointées?
+Que regardes-tu encore,
+toi que ne fatigue point la souffrance humaine,
+avec un éclair divin dans tes yeux narquois?
+Tu ne veux pas tuer,
+martyriser seulement, martyriser?
 Pourquoi - _me_ martyriser?
 Dieu narquois, inconnu? -
 
@@ -5895,7 +5932,9 @@ Moi - tout entier?...
 Ah!  Ah!
 Et tu me martyrises, fou que tu es, tu tortures ma fierté?
 Donne-moi de _l'amour_.  Qui me chauffe encore?
-qui m'aime encore? - Donne des mains chaudes, donne des coeurs-réchauds. donne-moi, à moi le plus solitaire, que la glace, hélas! la glace fait sept fois languir après des ennemis, après des ennemis même, donne, oui abandonne-_toi_ - à moi, toi le plus cruel ennemi! -
+qui m'aime encore? -
+Donne des mains chaudes, donne des coeurs-réchauds.
+donne-moi, à moi le plus solitaire, que la glace, hélas! la glace fait sept fois languir après des ennemis, après des ennemis même, donne, oui abandonne-_toi_ - à moi, toi le plus cruel ennemi! -
 
 Parti!
 Il a fui lui-même, mon seul compagnon, mon grand ennemi, mon inconnu, mon dieu-bourreau!...
@@ -5905,7 +5944,9 @@ Reviens!
 _avec_ tous les supplices!
 O reviens au dernier de tous les solitaires!
 Toutes mes larmes prennent vers toi leur cours!
-Et la dernière flamme de mon coeur - s'éveille pour _toi!_ O, reviens, Mon dieu inconnu! ma _douleur!_ mon dernier bonheur!
+Et la dernière flamme de mon coeur - s'éveille pour _toi!_
+O, reviens,
+Mon dieu inconnu! ma _douleur!_ mon dernier bonheur!
 
 2.
 
@@ -6218,7 +6259,8 @@ C'est ici l'homme sans dégoût, c'est Zarathoustra lui-même, celui qui a surmo
 
 Et, en parlant ainsi, il baisait les mains de celui à qui il s'adressait, et ses yeux débordaient de larmes, et il se comportait tout comme si un présent ou un trésor précieux lui fût soudain tombé du ciel.  Les vaches cependant contemplaient tout cela avec étonnement.
 
-"Ne parle pas de moi, homme singulier et charmant! répondit Zarathoustra, en se défendant de ses caresses, parle-moi d'abord de toi!  N'est-tu pas le mendiant volontaire, qui jadis jeta loin de lui une grande richesse, - qui eut honte de la richesse et des riches, et qui s'enfuit chez les plus pauvres, afin de leur donner son abondance et son coeur?  Mais ils ne l'accueillirent point."
+"Ne parle pas de moi, homme singulier et charmant! répondit
+Zarathoustra, en se défendant de ses caresses, parle-moi d'abord de toi!  N'est-tu pas le mendiant volontaire, qui jadis jeta loin de lui une grande richesse, - qui eut honte de la richesse et des riches, et qui s'enfuit chez les plus pauvres, afin de leur donner son abondance et son coeur?  Mais ils ne l'accueillirent point."
 
 "Ils ne m'accueillirent point, dit le mendiant volontaire, tu le sais bien.  C'est pourquoi j'ai fini par aller auprès des animaux et auprès de ces vaches."
 
@@ -6236,7 +6278,8 @@ Convoitise lubrique, envie fielleuse, âpre soif de vengeance, fierté populaci�
 
 "Et pourquoi n'est-il pas chez les riches?" demanda Zarathoustra pour l'éprouver, tandis qu'il empêchait les vaches de flairer familièrement le pacifique apôtre.
 
-"Pourquoi me tentes-tu? Répondit celui-ci.  Tu le sais encore mieux que moi.  Qu'est-ce donc qui m'a poussé vers les plus pauvres, ô Zarathoustra?  N'était-ce pas le dégoût de nos plus riches? - de ces forçats de la richesse, qui, l'oeil froid, le coeur dévoré de pensées de lucre, savent tirer profit de chaque tas d'ordure - de toute cette racaille dont l'ignominie crie vers le ciel, - de cette populace dorée et falsifiée, dont les ancêtres avaient les doigts crochus, vautours ou chiffonniers, de cette gent complaisante aux femmes, lubrique et oublieuse: - car ils ne diffèrent guère des prostituées. -
+"Pourquoi me tentes-tu? Répondit celui-ci.  Tu le sais encore mieux que moi.  Qu'est-ce donc qui m'a poussé vers les plus pauvres, ô
+Zarathoustra?  N'était-ce pas le dégoût de nos plus riches? - de ces forçats de la richesse, qui, l'oeil froid, le coeur dévoré de pensées de lucre, savent tirer profit de chaque tas d'ordure - de toute cette racaille dont l'ignominie crie vers le ciel, - de cette populace dorée et falsifiée, dont les ancêtres avaient les doigts crochus, vautours ou chiffonniers, de cette gent complaisante aux femmes, lubrique et oublieuse: - car ils ne diffèrent guère des prostituées. -
 
 Populace en haut!  Populace en bas!  Qu'importe aujourd'hui encore les "pauvres" et les "riches"!  J'ai désappris de fair cette distinction et je me suis enfui, bien loin, toujours plus loin, jusqu'à ce que je sois venu auprès de ces vaches."
 
@@ -6352,7 +6395,8 @@ Ainsi parlait Zarathoustra.
 EN PLEIN MIDI
 
 - Et Zarathoustra se remit à courir et à courir encore, mais il ne
-trouva plus personne.  Il demeurait seul, et il ne faisait toujours que se trouver lui-même.  Alors il jouit de sa solitude, il savoura sa solitude et il pensa à de bonnes choses - pendant des heures entières.  A l'heure de midi cependant, lorsque le soleil se trouva tout juste au-dessus de la tête de Zarathoustra, il passa devant un vieil arbre chenu et noueux qui était entièrement embrassé par le riche amour d'un cep de vigne, de telle sorte que l'on n'en voyait pas le tronc: de cet arbre pendaient des raisins jaunes, s'offrant au voyageur en abondance.  Alors Zarathoustra eut envie d'étancher sa soif légère en détachant une grappe de raisin, et comme il étendait déjà la main pour la saisir, un autre désir, plus violent encore, s'empara de lui: le désir de se coucher au pied de l'arbre, à l'heure du plein midi, pour dormir.
+trouva plus personne.  Il demeurait seul, et il ne faisait toujours que se trouver lui-même.  Alors il jouit de sa solitude, il savoura sa solitude et il pensa à de bonnes choses - pendant des heures entières.  A l'heure de midi cependant, lorsque le soleil se trouva tout juste au-dessus de la tête de Zarathoustra, il passa devant un vieil arbre chenu et noueux qui était entièrement embrassé par le riche amour d'un cep de vigne, de telle sorte que l'on n'en voyait pas le tronc: de cet arbre pendaient des raisins jaunes, s'offrant au voyageur en abondance.  Alors
+Zarathoustra eut envie d'étancher sa soif légère en détachant une grappe de raisin, et comme il étendait déjà la main pour la saisir, un autre désir, plus violent encore, s'empara de lui: le désir de se coucher au pied de l'arbre, à l'heure du plein midi, pour dormir.
 
 C'est ce que fit Zarathoustra; et aussitôt qu'il fut étendu par terre, dans le silence et le secret de l'herbe multicolore, sa légère soif était déjà oubliée et il s'endormit.  Car, comme dit le proverbe de Zarathoustra: "Une chose est plus nécessaire que l'autre."  Ses yeux cependant restèrent ouverts: - car il ne se fatiguait point de regarder et de louer l'arbre et l'amour du cep de vigne.  Mais, en s'endormant, Zarathoustra parla ainsi à son coeur:
 
@@ -6419,7 +6463,8 @@ LA SALUTATION
 
 Il était déjà très tard dans l'après-midi, lorsque Zarathoustra, après de longues recherches infructueuses et de vaines courses, revint à sa caverne.  Mais lorsqu'il se trouva en face d'elle, à peine éloigné de vingt pas, il arriva ce à quoi il s'attendait le moins à ce moment: il entendit de nouveau le grand _cri de détresse_.  Et, chose étrange! à ce moment le cri venait de sa propre caverne.  Mais c'était un long cri, singulier et multiple, et Zarathoustra distinguait parfaitement qu'il se composait de beaucoup de voix: quoique, à distance, il ressemblât au cri d'une seule bouche.
 
-Alors Zarathoustra s'élança vers sa caverne et quel ne fut pas le spectacle qui l'attendait après ce concert!  Car ils étaient tous assis les uns près des autres, ceux auprès desquels il avait passé dans la journée: le roi de droite et le roi de gauche, le vieil enchanteur, le pape, le mendiant volontaire, l'ombre, le consciencieux de l'esprit, le triste devin et l'âne; le plus laid des hommes cependant s'était mis une couronne sur la tête et avait ceint deux écharpes de pourpre, - car il aimait à se déguiser et à faire le beau, comme tous ceux qui sont laids.  Mais au milieu de cette triste compagnie, l'aigle de Zarathoustra était debout, inquiet et les plumes hérissées, car il devait répondre à trop de choses auxquelles sa fierté n'avait pas de réponse; et le serpent rusé s'était enlacé autour de son cou.
+Alors Zarathoustra s'élança vers sa caverne et quel ne fut pas le spectacle qui l'attendait après ce concert!  Car ils étaient tous assis les uns près des autres, ceux auprès desquels il avait passé dans la journée: le roi de droite et le roi de gauche, le vieil enchanteur, le pape, le mendiant volontaire, l'ombre, le consciencieux de l'esprit, le triste devin et l'âne; le plus laid des hommes cependant s'était mis une couronne sur la tête et avait ceint deux écharpes de pourpre, - car il aimait à se déguiser et à faire le beau, comme tous ceux qui sont laids.  Mais au milieu de cette triste compagnie, l'aigle de
+Zarathoustra était debout, inquiet et les plumes hérissées, car il devait répondre à trop de choses auxquelles sa fierté n'avait pas de réponse; et le serpent rusé s'était enlacé autour de son cou.
 
 C'est avec un grand étonnement que Zarathoustra regarda tout cela; puis il dévisagea l'un après l'autre chacun de ses hôtes, avec une curiosité bienveillante, lisant dans leurs âmes et s'étonnant derechef.  Pendant ce temps, ceux qui étaient réunis s'étaient levés de leur siège, et ils attendaient avec respect que Zarathoustra prît la parole.  Zarathoustra cependant parla ainsi:
 
@@ -6441,7 +6486,8 @@ La seconde cependant, c'est mon petit doigt.  Et si vous avez mon petit doigt, v
 
 Ainsi parlait Zarathoustra et il riait d'amour et de méchanceté.  Après cette salutation ses hôtes s'inclinèrent de nouveau, silencieusement et pleins de respect; mais le roi de droite lui répondit au nom de tous.
 
-"A la façon dont tu nous as présenté ta main et ton salut, ô Zarathoustra, nous reconnaissons que tu es Zarathoustra.  Tu t'es abaissé devant nous; un peu plus tu aurais blessé notre respect - : mais qui donc saurait comme toi s'abaisser avec une telle fierté? _Ceci_ nous redresse nous-mêmes, réconfortant nos yeux et nos coeurs.
+"A la façon dont tu nous as présenté ta main et ton salut, ô
+Zarathoustra, nous reconnaissons que tu es Zarathoustra.  Tu t'es abaissé devant nous; un peu plus tu aurais blessé notre respect - : mais qui donc saurait comme toi s'abaisser avec une telle fierté? _Ceci_ nous redresse nous-mêmes, réconfortant nos yeux et nos coeurs.
 
 Rien que pour en être spectateurs nous monterions volontiers sur des montagnes plus hautes que celle-ci.  Car nous sommes venus, avides de spectacle, nous voulions voir ce qui rend clair des yeux troubles.
 
@@ -6457,7 +6503,8 @@ Et en vérité, beaucoup de regards se dirigent aujourd'hui vers ta montagne et 
 
 Et tous ceux à qui tu as jamais distillé dans l'oreille ton miel et ta chanson: tous ceux qui sont cachés, solitaires et solitaires à deux, ils ont tout à coup dit à leur coeur:
 
-"Zarathoustra vit-il encore?  Il ne vaut plus la peine de vivre.  Tout est égal, tout en vain: à moins que - nous ne vivions avec Zarathoustra!"
+"Zarathoustra vit-il encore?  Il ne vaut plus la peine de vivre.  Tout est égal, tout en vain: à moins que - nous ne vivions avec
+Zarathoustra!"
 
 "Pourquoi ne vient-il pas, celui qui s'est annoncé si longtemps? ainsi demandent beaucoup de gens; la solitude l'a-t-elle dévoré?  Ou bien est-ce nous qui devons venir auprès de lui?"
 
@@ -6843,7 +6890,8 @@ Dans l'air clarifié, quand déjà la consolation de la rosée descend sur terre
 - car la rosée consolatrice porte
 des chaussures fines, comme tous les doux consolateurs - songes-tu alors, songes-tu, coeur chaud, comme tu avais soif jadis, soif de larmes divines, de gouttes de rosée, altéré et fatigué, comme tu avais soif, puisque dans l'herbe, sur des sentes jaunies, des rayons du soleil couchant, méchamment, au travers des arbres noirs, couraient autour de toi, des rayons de soleil, ardents et éblouissants, malicieux.
 
-"Le prétendant de la _vérité_? toi? - ainsi se moquaient-ils - Non!  Poète seulement!
+"Le prétendant de la _vérité_? toi? - ainsi se moquaient-ils -
+Non!  Poète seulement!
 Une bête rusée, sauvage, rampante, qui doit mentir:
 qui doit mentir sciemment, volontairement, envieuse de butin, masquée de couleurs, .....masque pour elle-même, butin pour elle-même -
 
@@ -6968,7 +7016,8 @@ _Le désert grandit: malheur à celui qui recèle des déserts!_
 Solennel!
 Un digne commencement!
 D'une solennité africaine!
-Digne d'un lion, ou bien d'un hurleur moral...
+Digne d'un lion,
+ou bien d'un hurleur moral...
 - mais ce n'est rien pour vous,
 mes délicieuses amies, aux pieds de qui il est donné de s'asseoir, sous des palmiers à un Européen.  Selah.
 
@@ -6984,9 +7033,11 @@ Amen!
 
 Me voilà donc assis, dans cette plus petite de toutes les oasis, semblable à une datte, brun, édulcoré, doré, ardent d'une bouche ronde de jeune fille, plus encore de dents canines, de dents féminines, froides, blanches comme neige, tranchantes car c'est après elle que languit le coeur de toutes les chaudes dattes.  Selah.
 
-Semblable à ces fruits du midi, trop semblable, je suis couché là, entouré de petits insectes ailés qui jouent autour de moi, et aussi d'idées et de désirs plus petits encore, plus fous et plus méchants, cerné par vous, petites chattes, jeunes filles, muettes et pleines d'appréhensions, Doudou et Souleika
+Semblable à ces fruits du midi, trop semblable, je suis couché là, entouré de petits insectes ailés qui jouent autour de moi, et aussi d'idées et de désirs plus petits encore, plus fous et plus méchants, cerné par vous, petites chattes, jeunes filles, muettes et pleines d'appréhensions,
+Doudou et Souleika
 - _ensphinxé_, si je mets dans _un_ mot nouveau
-beaucoup de sentiments (que Dieu me pardonne cette faute de langage!)
+beaucoup de sentiments
+(que Dieu me pardonne cette faute de langage!)
 - je suis assis là, respirant le meilleur air,
 de l'air de paradis, en vérité, de l'air clair, léger et rayé d'or, aussi bon qu'il en est jamais tombé de la lune - était-ce par hasard, ou bien par présomption, que cela est arrivé? comme content les vieux poètes.
 Mais moi, le douteur, j'en doute, c'est que je viens de l'Europe qui est plus incrédule que toutes les épouses.
@@ -7004,7 +7055,8 @@ dans le saint voisinage de leurs charmantes et mignonnes jupes de chiffons, jupe
 Oui, si vous voulez me croire tout à fait, mes belles amies: je vous dirai qu'elle l'a _perdue_!...
 Hou!  Hou!  Hou!  Hou!  Hou!...
 Elle s'est allée pour toujours l'autre jambe!
-O quel dommage pour l'autre jambe si gracieuse Où - peut-elle s'arrêter, abandonnée, en deuil?
+O quel dommage pour l'autre jambe si gracieuse
+Où - peut-elle s'arrêter, abandonnée, en deuil?
 Cette jambe solitaire?
 Craignant peut-être un monstre méchant, un lion jaune et bouclé d'or?  Ou bien déjà rongé, grignoté - hélas! hélas! misérablement grignoté!  Selah.
 
@@ -7017,9 +7069,11 @@ Une maxime embaumée?
 une maxime solennelle...
 
 Ah! monte, dignité!
-Souffle, souffle de nouveau Soufflet de la vertu!
+Souffle, souffle de nouveau
+Soufflet de la vertu!
 Ah!
-Hurler encore une fois, hurler moralement!
+Hurler encore une fois,
+hurler moralement!
 en lion moral, hurler devant les filles du désert!
 - Car les hurlements de la vertu,
 délicieuse jeunes filles, sont plus que toute chose les ardeurs de l'Européen, les fringales de l'Européen!
@@ -7192,7 +7246,8 @@ Mais nous ne voulons pas du tout entrer dans le royaume des cieux: nous sommes d
 
 3.
 
-Et de nouveau Zarathoustra commença à parler.  "O mes nouveaux amis, dit-il, - hommes singuliers, vous qui êtes les hommes supérieurs, comme vous me plaisez bien maintenant, - depuis que vous êtes redevenus joyeux.  Vous êtes en vérité tous épanouis: il me semble que pour des fleurs comme vous il faut des _fêtes nouvelles_, - une brave petite folie, un culte ou une fête de l'âne, un vieux fou, un joyeux Zarathoustra, un tourbillon qui, par son souffle, vous éclaire l'âme.
+Et de nouveau Zarathoustra commença à parler.  "O mes nouveaux amis, dit-il, - hommes singuliers, vous qui êtes les hommes supérieurs, comme vous me plaisez bien maintenant, - depuis que vous êtes redevenus joyeux.  Vous êtes en vérité tous épanouis: il me semble que pour des fleurs comme vous il faut des _fêtes nouvelles_, - une brave petite folie, un culte ou une fête de l'âne, un vieux fou, un joyeux
+Zarathoustra, un tourbillon qui, par son souffle, vous éclaire l'âme.
 
 N'oubliez pas cette nuit et cette fête de l'âne, ô hommes supérieurs.
 C'est -là_ ce que vous avez inventé chez moi et c'est pour moi un bon signe, - il n'y a que les convalescents pour inventer de pareilles choses!
@@ -7217,7 +7272,8 @@ Et il me suffit pas d'avoir témoigné cela.  Il vaut la peine de vivre sur la t
 
 Mes amis, que vous en semble?  Ne voulez-vous pas, comme moi, dire à la mort: "Est-ce là la vie, eh bien, pour l'amour de Zarathoustra, encore une fois!" -
 
-Ainsi parlait le plus laid des hommes; mais il n'était pas loin de minuit.  Et que pensez-vous qui se passa alors?  Dès que les hommes supérieurs entendirent sa question, ils eurent soudain conscience de leur transformation et de leur guérison, et ils comprirent quel était celui qui la leur avait procurée: alors ils s'élancèrent vers Zarathoustra, pleins de reconnaissance, de respect et d'amour, en luis baisant la main, selon la particularité de chacun:  de sort que quelques-uns riaient et que d'autres pleuraient.  Le vieil enchanteur cependant dansait de plaisir; et si, comme le croient certains conteurs, il était alors ivre de vin doux, il était certainement plus ivre encore de la vie douce, et il avait abdiqué toute lassitude.  Il y en a même quelques-uns qui racontent qu'alors l'âne se mit à danser: car ce n'est pas en vain que le plus laid des hommes lui avait donné du vin à boire.  Que cela se soit passé, ainsi ou autrement, peu importe; si l'âne n'a pas vraiment dansé  ce soir-là, il se passa pourtant alors des choses plus grandes et plus étranges que ne le serait la danse d'un âne.  En un mot, comme dit le proverbe de Zarathoustra: "Qu'importe!"
+Ainsi parlait le plus laid des hommes; mais il n'était pas loin de minuit.  Et que pensez-vous qui se passa alors?  Dès que les hommes supérieurs entendirent sa question, ils eurent soudain conscience de leur transformation et de leur guérison, et ils comprirent quel était celui qui la leur avait procurée: alors ils s'élancèrent vers
+Zarathoustra, pleins de reconnaissance, de respect et d'amour, en luis baisant la main, selon la particularité de chacun:  de sort que quelques-uns riaient et que d'autres pleuraient.  Le vieil enchanteur cependant dansait de plaisir; et si, comme le croient certains conteurs, il était alors ivre de vin doux, il était certainement plus ivre encore de la vie douce, et il avait abdiqué toute lassitude.  Il y en a même quelques-uns qui racontent qu'alors l'âne se mit à danser: car ce n'est pas en vain que le plus laid des hommes lui avait donné du vin à boire.  Que cela se soit passé, ainsi ou autrement, peu importe; si l'âne n'a pas vraiment dansé  ce soir-là, il se passa pourtant alors des choses plus grandes et plus étranges que ne le serait la danse d'un âne.  En un mot, comme dit le proverbe de Zarathoustra: "Qu'importe!"
 
 2.
 
@@ -7335,9 +7391,15 @@ Chantez maintenant vous-mêmes le chant, dont le nom est "encore une fois", dont
 
 O homme!  Prends garde!
 Que dit minuit profond?
-"J'ai dormi, j'ai dormi, - "D'un profond sommeil je me suis éveillé: - "Le monde est profond, "et plus profond que ne pensait le jour "Profonde est sa douleur, - "La joie plus profonde que la peine.
+"J'ai dormi, j'ai dormi, -
+"D'un profond sommeil je me suis éveillé: -
+"Le monde est profond,
+"et plus profond que ne pensait le jour
+"Profonde est sa douleur, -
+"La joie plus profonde que la peine.
 "La douleur dit: passe et finis!
-"Mais toute joie veut l'éternité, " - veut la profonde éternité!"
+"Mais toute joie veut l'éternité,
+" - veut la profonde éternité!"
 
 LE SIGNE
 
@@ -7549,7 +7611,8 @@ Il ne s'agit pas du tout d'un droit du plus fort, car les plus forts et les plus
 
 35.
 
-_Nouvelle taxation_ de l'homme: en première ligne les questions: combien de puissance y a-t-il en lui?
+_Nouvelle taxation_ de l'homme: en première ligne les questions:
+combien de puissance y a-t-il en lui?
 Combien de multiplicité d'instincts?
 Combien de facultés communicantes et réceptives?
 Le dominateur comme type supérieur.
@@ -7615,7 +7678,8 @@ L'un des mouvements est inconditionné: le nivellement de l'humanité, les grand
 
 L'autre mouvement, mon mouvement, est, au contraire, l'accentuation de tous les contrastes et de tous les abîmes, la suppression de l'égalité, la création d'êtres tout-puissants.
 
-Celui-là engendre le dernier homme, mon mouvement engendre le Surhumain.  Ce n'est _nullement_ le but de considérer la dernière espèce comme si elle devait être la maîtresse de la première.  Tout au contraire les deux espèces doivent coexister, - d'une manière aussi séparée que possible; l'une _ne se préoccupant pas de l'autre, à l'exemple des dieux épicuriens_.
+Celui-là engendre le dernier homme, mon mouvement engendre le
+Surhumain.  Ce n'est _nullement_ le but de considérer la dernière espèce comme si elle devait être la maîtresse de la première.  Tout au contraire les deux espèces doivent coexister, - d'une manière aussi séparée que possible; l'une _ne se préoccupant pas de l'autre, à l'exemple des dieux épicuriens_.
 
 47.
 
@@ -7903,7 +7967,8 @@ Cette "oeuvre de dix jours" tombe pour la première partie sur la fin du mois de
 
 Au cours d'un "printemps mélancolique" à Rome, dans une _loggia_ qui domine la Piazza Barbarini, "d'où l'on aperçoit tout Rome et d'où l'on entend mugir au-dessous de soi la Fontanas", le _Chant de la Nuit_ de la deuxième partie fut composé au mois de mai.  La _seconde partie_ elle-même fut écrite, de nouveau en dix jours, à Sils Maria, entre le 17 juin et le 6 juillet 1883: la première rédaction fut terminée avant le 6 juillet et le manuscrit définitif avant le milieu du même mois.
 
-"L'hiver suivant, sous le ciel alcyonien de Nice, qui, pour la première fois, rayonna alors dans ma vie, j'ai trouvé le _troisième Zarathoustra_.  Cette partie décisive qui porte le titre: "_Des vieilles et des nouvelles Tables_, fut composée pendant une montée des plus pénibles de la gare au merveilleux village maure Eza, bâti au milieu des rochers -".  Cette fois encore "l'oeuvre de dix jours" fut terminée fin janvier, la mise au net au milieu du mois de février.
+"L'hiver suivant, sous le ciel alcyonien de Nice, qui, pour la première fois, rayonna alors dans ma vie, j'ai trouvé le _troisième
+Zarathoustra_.  Cette partie décisive qui porte le titre: "_Des vieilles et des nouvelles Tables_, fut composée pendant une montée des plus pénibles de la gare au merveilleux village maure Eza, bâti au milieu des rochers -".  Cette fois encore "l'oeuvre de dix jours" fut terminée fin janvier, la mise au net au milieu du mois de février.
 
 La _quatrième partie_ fut commencée à Menton, en novembre 1884, et achevée, après une longue interruption, de fin janvier à mi-février 1885: le 12 février le manuscrit fut envoyé à l'impression.  Cette partie s'appelle d'ailleurs injustement "quatrième et _dernière_ partie": "son titre véritable (écrit Nietzsche à Georges Brandès), par rapport à ce qui précède à ce qui _suit_, devrait être: _La tentation de Zarathoustra_, un intermède".  Nietzsche a en effet laissé des ébauches de nouvelles parties d'après lesquelles l'oeuvre entière ne devait se clore que par la mort de Zarathoustra.  Ces plans et d'autres fragments seront publiés dans les oeuvres posthumes.
 

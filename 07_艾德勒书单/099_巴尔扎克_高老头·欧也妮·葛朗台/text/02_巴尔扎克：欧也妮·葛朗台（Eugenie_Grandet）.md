@@ -53,7 +53,8 @@ In this country, as in Touraine, atmospheric vicissitudes control commercial lif
 On Saturdays after midday, in the fine season, not one sou’s worth of merchandise can be bought from these worthy traders. Each has his vineyard, his enclosure of fields, and all spend two days in the country. This being foreseen, and purchases, sales, and profits provided for, the merchants have ten or twelve hours to spend in parties of pleasure, in making observations, in criticisms, and in continual spying. A housewife cannot buy a partridge without the neighbors asking the husband if it were cooked to a turn. A young girl never puts her head near a window that she is not seen by idling groups in the street.
 Consciences are held in the light; and the houses, dark, silent, impenetrable as they seem, hide no mysteries. Life is almost wholly in the open air; every household sits at its own threshold, breakfasts, dines, and quarrels there. No one can pass along the street without being examined; in fact formerly, when a stranger entered a provincial town he was bantered and made game of from door to door. From this came many good stories, and the nickname _copieux_, which was applied to the inhabitants of Angers, who excelled in such urban sarcasms.
 
-The ancient mansions of the old town of Saumur are at the top of this hilly street, and were formerly occupied by the nobility of the neighborhood. The melancholy dwelling where the events of the following history took place is one of these mansions,--venerable relics of a century in which men and things bore the characteristics of simplicity which French manners and customs are losing day by day. Follow the windings of the picturesque thoroughfare, whose irregularities awaken recollections that plunge the mind mechanically into reverie, and you will see a somewhat dark recess, in the centre of which is hidden the door of the house of Monsieur Grandet. It is impossible to understand the force of this provincial expression--the house of Monsieur Grandet--without giving the biography of Monsieur Grandet himself.
+The ancient mansions of the old town of Saumur are at the top of this hilly street, and were formerly occupied by the nobility of the neighborhood. The melancholy dwelling where the events of the following history took place is one of these mansions,--venerable relics of a century in which men and things bore the characteristics of simplicity which French manners and customs are losing day by day. Follow the windings of the picturesque thoroughfare, whose irregularities awaken recollections that plunge the mind mechanically into reverie, and you will see a somewhat dark recess, in the centre of which is hidden the door of the house of Monsieur Grandet. It is impossible to understand the force of this provincial expression--the house of Monsieur
+Grandet--without giving the biography of Monsieur Grandet himself.
 
 Monsieur Grandet enjoyed a reputation in Saumur whose causes and effects can never be fully understood by those who have not, at one time or another, lived in the provinces. In 1789 Monsieur Grandet--still called by certain persons le Pere Grandet, though the number of such old persons has perceptibly diminished--was a master-cooper, able to read, write, and cipher. At the period when the French Republic offered for sale the church property in the arrondissement of Saumur, the cooper, then forty years of age, had just married the daughter of a rich wood-merchant. Supplied with the ready money of his own fortune and his wife’s _dot_, in all about two thousand louis-d’or, Grandet went to the newly established “district,” where, with the help of two hundred double louis given by his father-in-law to the surly republican who presided over the sales of the national domain, he obtained for a song, legally if not legitimately, one of the finest vineyards in the arrondissement, an old abbey, and several farms. The inhabitants of Saumur were so little revolutionary that they thought Pere Grandet a bold man, a republican, and a patriot with a mind open to all the new ideas; though in point of fact it was open only to vineyards. He was appointed a member of the administration of Saumur, and his pacific influence made itself felt politically and commercially. Politically, he protected the ci-devant nobles, and prevented, to the extent of his power, the sale of the lands and property of the _emigres_; commercially, he furnished the Republican armies with two or three thousand puncheons of white wine, and took his pay in splendid fields belonging to a community of women whose lands had been reserved for the last lot.
 
@@ -397,7 +398,8 @@ Eugenie, prompted by a thought often born in the heart of a young girl when sent
 
 “Mamma,” she said, “my cousin will never bear the smell of a tallow candle; suppose we buy a wax one?” And she darted, swift as a bird, to get the five-franc piece which she had just received for her monthly expenses. “Here, Nanon,” she cried, “quick!”
 
-“What will your father say?” This terrible remonstrance was uttered by Madame Grandet as she beheld her daughter armed with an old Sevres sugar-basin which Grandet had brought home from the chateau of Froidfond. “And where will you get the sugar? Are you crazy?”
+“What will your father say?” This terrible remonstrance was uttered by Madame Grandet as she beheld her daughter armed with an old
+Sevres sugar-basin which Grandet had brought home from the chateau of Froidfond. “And where will you get the sugar? Are you crazy?”
 
 “Mamma, Nanon can buy some sugar as well as the candle.”
 
@@ -1551,7 +1553,8 @@ There is honor down here in the provinces. If you save your name--for it is your
 
 “A noble man!” cried the president, interrupting his uncle.
 
-“Certainly,” answered the old man, “my b-b-brother’s name was G-G-Grandet, like m-m-mine. Th-that’s c-c-certain; I d-d-don’t d-d-deny it. And th-th-this l-l-liquidation might be, in m-m-many ways, v-v-very advan-t-t-tageous t-t-to the interests of m-m-my n-n-nephew, whom I l-l-love. But I must consider. I don’t k-k-know the t-t-tricks of P-P-Paris. I b-b-belong to Sau-m-mur, d-d-don’t you see? M-m-my vines, my d-d-drains--in short, I’ve my own b-b-business. I never g-g-give n-n-notes. What are n-n-notes? I t-t-take a good m-m-many, but I have never s-s-signed one. I d-d-don’t understand such things. I have h-h-heard say that n-n-notes c-c-can be b-b-bought up.”
+“Certainly,” answered the old man, “my b-b-brother’s name was
+G-G-Grandet, like m-m-mine. Th-that’s c-c-certain; I d-d-don’t d-d-deny it. And th-th-this l-l-liquidation might be, in m-m-many ways, v-v-very advan-t-t-tageous t-t-to the interests of m-m-my n-n-nephew, whom I l-l-love. But I must consider. I don’t k-k-know the t-t-tricks of P-P-Paris. I b-b-belong to Sau-m-mur, d-d-don’t you see? M-m-my vines, my d-d-drains--in short, I’ve my own b-b-business. I never g-g-give n-n-notes. What are n-n-notes? I t-t-take a good m-m-many, but I have never s-s-signed one. I d-d-don’t understand such things. I have h-h-heard say that n-n-notes c-c-can be b-b-bought up.”
 
 “Of course,” said the president. “Notes can be bought in the market, less so much per cent. Don’t you understand?”
 
@@ -2386,7 +2389,8 @@ Grandet seized the coin and slipped it into his breeches’ pocket.
 
 “And this is mine.”
 
-“It must be something bad if you can’t tell it to your father, Mademoiselle Grandet.”
+“It must be something bad if you can’t tell it to your father,
+Mademoiselle Grandet.”
 
 “It is good, and I cannot tell it to my father.”
 

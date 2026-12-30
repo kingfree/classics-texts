@@ -487,7 +487,8 @@ Le boc de Charles s’arrêta devant le perron du milieu; des domestiques parure
 
 Il était pavé de dalles en marbre, très haut, et le bruit des pas, avec celui des voix, y retentissait comme dans une église. En face montait un escalier droit, et à gauche une galerie donnant sur le jardin conduisait à la salle de billard dont on entendait, dès la porte, caramboler les boules d’ivoire. Comme elle la traversait pour aller au salon, Emma vit autour du jeu des hommes à figure grave, le menton posé sur de hautes cravates, décorés tous, et qui souriaient silencieusement, en poussant leur queue. Sur la boiserie sombre du lambris, de grands cadres dorés portaient, au bas de leur bordure, des noms écrits en lettres noires. Elle lut: «Jean-Antoine d’Andervilliers d’Yverbonville, comte de la Vaubyessard et baron de la Fresnaye, tué à la bataille de Coutras, le 20 octobre 1587.» Et sur un autre: «Jean-Antoine-Henry-Guy d’Andervilliers de la Vaubyessard, amiral de France et chevalier de l’ordre de Saint-Michel, blessé au combat de la Hougue-Saint-Vaast, le 29 mai 1692, mort à la Vaubyessard le 23 janvier 1693.» Puis on distinguait à peine ceux qui suivaient, car la lumière des lampes, rabattue sur le tapis vert du billard, laissait flotter une ombre dans l’appartement. Brunissant les toiles horizontales, elle se brisait contre elles en arêtes fines, selon les craquelures du vernis; et de tous ces grands carrés noirs bordés d’or sortaient, çà et là, quelque portion plus claire de la peinture, un front pâle, deux yeux qui vous regardaient, des perruques se déroulant sur l’épaule poudrée des habits rouges, ou bien la boucle d’une jarretière au haut d’un mollet rebondi.
 
-Le Marquis ouvrit la porte du salon; une des dames se leva (la Marquise elle-même), vint à la rencontre d’Emma et la fit asseoir près d’elle, sur une causeuse, où elle se mit à lui parler amicalement, comme si elle la connaissait depuis longtemps. C’était une femme de la quarantaine environ, à belles épaules, à nez busqué, à la voix traînante, et portant, ce soir-là, sur ses cheveux châtains, un simple fichu de guipure qui retombait par derrière, en triangle. Une jeune personne blonde se tenait à côté, dans une chaise à dossier long; et des messieurs, qui avaient une petite fleur à la boutonnière de leur habit, causaient avec les dames, tout autour de la cheminée.
+Le Marquis ouvrit la porte du salon; une des dames se leva (la
+Marquise elle-même), vint à la rencontre d’Emma et la fit asseoir près d’elle, sur une causeuse, où elle se mit à lui parler amicalement, comme si elle la connaissait depuis longtemps. C’était une femme de la quarantaine environ, à belles épaules, à nez busqué, à la voix traînante, et portant, ce soir-là, sur ses cheveux châtains, un simple fichu de guipure qui retombait par derrière, en triangle. Une jeune personne blonde se tenait à côté, dans une chaise à dossier long; et des messieurs, qui avaient une petite fleur à la boutonnière de leur habit, causaient avec les dames, tout autour de la cheminée.
 
 À sept heures, on servit le dîner. Les hommes, plus nombreux, s’assirent à la première table, dans le vestibule, et les dames à la seconde, dans la salle à manger, avec le Marquis et la Marquise.
 
@@ -716,7 +717,8 @@ Dès lors, elle but du vinaigre pour se faire maigrir, contracta une petite toux
 Il en coûtait à Charles d’abandonner Tostes après quatre ans de séjour et au moment où il commençait à s’y poser. S’il le fallait, cependant!
 Il la conduisit à Rouen voir son ancien maître. C’était une maladie nerveuse: on devait la changer d’air.
 
-Après s’être tourné de côté et d’autre, Charles apprit qu’il y avait dans l’arrondissement de Neufchâtel, un fort bourg nommé Yonville-l’Abbaye, dont le médecin, qui était un réfugié polonais, venait de décamper la semaine précédente. Alors il écrivit au pharmacien de l’endroit pour savoir quel était le chiffre de la population, la distance où se trouvait le confrère le plus voisin, combien par année gagnait son prédécesseur, etc.; et, les réponses ayant été satisfaisantes, il se résolut à déménager vers le printemps, si la santé d’Emma ne s’améliorait pas.
+Après s’être tourné de côté et d’autre, Charles apprit qu’il y avait dans l’arrondissement de Neufchâtel, un fort bourg nommé
+Yonville-l’Abbaye, dont le médecin, qui était un réfugié polonais, venait de décamper la semaine précédente. Alors il écrivit au pharmacien de l’endroit pour savoir quel était le chiffre de la population, la distance où se trouvait le confrère le plus voisin, combien par année gagnait son prédécesseur, etc.; et, les réponses ayant été satisfaisantes, il se résolut à déménager vers le printemps, si la santé d’Emma ne s’améliorait pas.
 
 Un jour qu’en prévision de son départ elle faisait des rangements dans un tiroir, elle se piqua les doigts à quelque chose. C’était un fil de fer de son bouquet de mariage. Les boutons d’oranger étaient jaunes de poussière, et les rubans de satin, à liséré d’argent, s’effiloquaient par le bord. Elle le jeta dans le feu. Il s’enflamma plus vite qu’une paille sèche. Puis ce fut comme un buisson rouge sur les cendres, et qui se rongeait lentement. Elle le regarda brûler. Les petites baies de carton éclataient, les fils d’archal se tordaient, le galon se fondait; et les corolles de papier, racornies, se balançant le long de la plaque comme des papillons noirs, enfin s’envolèrent par la cheminée.
 
@@ -921,7 +923,8 @@ Quant à moi, vivant ici, loin du monde, c’est ma seule distraction; mais Yonv
 
 — Si Madame veut me faire l’honneur d’en user, dit le pharmacien, qui venait d’entendre ces derniers mots, j’ai moi-même à sa disposition une bibliothèque composée des meilleurs auteurs: Voltaire, Rousseau, Delille, Walter Scott, l’Écho des feuilletons, etc., et je reçois, de plus, différentes feuilles périodiques, parmi lesquelles le Fanal de Rouen, quotidiennement, ayant l’avantage d’en être le correspondant pour les circonscriptions de Buchy, Forges, Neufchâtel, Yonville et les alentours.
 
-Depuis deux heures et demie, on était à table; car la servante Artémise, traînant nonchalamment sur les carreaux ses savates de lisière, apportait les assiettes les unes après les autres, oubliait tout, n’entendait à rien et sans cesse laissait entrebâillée la porte du billard, qui battait contre le mur du bout de sa clenche.
+Depuis deux heures et demie, on était à table; car la servante
+Artémise, traînant nonchalamment sur les carreaux ses savates de lisière, apportait les assiettes les unes après les autres, oubliait tout, n’entendait à rien et sans cesse laissait entrebâillée la porte du billard, qui battait contre le mur du bout de sa clenche.
 
 Sans qu’il s’en aperçût, tout en causant, Léon avait posé son pied sur un des barreaux de la chaise où madame Bovary était assise. Elle portait une petite cravate de soie bleue, qui tenait droit comme une fraise un col de batiste tuyauté; et, selon les mouvements de tête qu’elle faisait, le bas de son visage s’enfonçait dans le linge ou en sortait avec douceur. C’est ainsi, l’un près de l’autre, pendant que Charles et le pharmacien devisaient, qu’ils entrèrent dans une de ces vagues conversations où le hasard des phrases vous ramène toujours au centre fixe d’une sympathie commune. Spectacles de Paris, titres de romans, quadrilles nouveaux, et le monde qu’ils ne connaissaient pas, Tostes où elle avait vécu, Yonville où ils étaient, ils examinèrent tout, parlèrent de tout jusqu’à la fin du dîner.
 
@@ -4701,7 +4704,8 @@ La famille Lormeaux n’habitait plus Rouen.
 
 Où est-elle donc?
 
-Une idée lui vint. Il demanda, dans un café, l’Annuaire; et chercha vite le nom de mademoiselle Lempereur, qui demeurait rue de la Renelle-des-Maroquiniers, n° 74.
+Une idée lui vint. Il demanda, dans un café, l’Annuaire; et chercha vite le nom de mademoiselle Lempereur, qui demeurait rue de la
+Renelle-des-Maroquiniers, n° 74.
 
 Comme il entrait dans cette rue, Emma parut elle-même à l’autre bout; il se jeta sur elle plutôt qu’il ne l’embrassa, en s’écriant:
 
@@ -5250,7 +5254,8 @@ Emma n’eut point l’air d’accueillir cet espoir avec autant de joie qu’il
 
 Il serra sa main, mais il la sentit tout inerte. Emma n’avait plus la force d’aucun sentiment.
 
-Quatre heures sonnèrent; et elle se leva pour s’en retourner à Yonville, obéissant comme un automate à l’impulsion des habitudes.
+Quatre heures sonnèrent; et elle se leva pour s’en retourner à
+Yonville, obéissant comme un automate à l’impulsion des habitudes.
 
 Il faisait beau; c’était un de ces jours du mois de mars clairs et âpres, où le soleil reluit dans un ciel tout blanc. Des Rouennais endimanchés se promenaient d’un air heureux. Elle arriva sur la place du Parvis. On sortait des vêpres; la foule s’écoulait par les trois portails, comme un fleuve par les trois arches d’un pont, et, au milieu, plus immobile qu’un roc, se tenait le suisse.
 

@@ -25,11 +25,15 @@ Five years of Tolstoy’s life were devoted to the writing of War and Peace (186
 
 Within its pages he marshalled a panoramic array of kings, princes, and nobles as they
 
-lived and moved during the times of the great Napoleonic wars. The leading characters principally belong to the highest Russian society, linked together by an inflexible code of laws and customs, and affected in varying degrees by the vitiated moral atmosphere of the Russian court.
+lived and moved during the times of the great
+Napoleonic wars. The leading characters principally belong to the highest Russian society, linked together by an inflexible code of laws and customs, and affected in varying degrees by the vitiated moral atmosphere of the
+Russian court.
 
-This volume is one of The Modern Library “Giants”
+This volume is one of
+The Modern Library “Giants”
 
-The “Giants” will include titles that belong obviously in the Modern Library series, but whose text is much too long for the usual Modern Library format. Many of them have been available hitherto only in two or three
+The “Giants” will include titles that belong obviously in the Modern Library series, but whose text is much too long for the usual
+Modern Library format. Many of them have been available hitherto only in two or three
 
 expensive volumes.
 
@@ -61,7 +65,8 @@ IS PUBLISHED By
 RANDOM HOUSE, INC.
 BENNETT A.CERF * DONALD S.KLOPFER + ROBERT K. HAAS
 
-Manufactured in the United States of America Printed by Parkway Printing Company Bound by H. Wolff
+Manufactured in the United States of America
+Printed by Parkway Printing Company Bound by H. Wolff
 
 PATRE ES “OCONEE
 
@@ -768,7 +773,8 @@ Anatole with his. swaggering air came up to the window. He was longing to break 
 
 “All out, or they'll think I’m holding on,” said Dolohov.
 
-“The Englishman’s bragging... it’s a fine feat ... eh?” said Anatole.
+“The Englishman’s bragging... it’s a fine feat ... eh?” said
+Anatole.
 
 “Fine,” said Pierre, looking at Dolohov, who with the bottle in his hand had gone up to the window, from which the light of the sky could be seen and the glow of morning and of evening melting into it. Dolohov jumped up on to the window, holding the bottle of rum in his hand.
 “Listen!” he shouted, standing on the sill and facing the room. Every one was silent.
@@ -926,7 +932,8 @@ The prince jumped up, and swaying from side to side, held his arms out wide roun
 
 The dark-eyed little girl, plain, but full of life, with her wide mouth, her childish bare shoulders, which shrugged and panted in her bodice from her rapid motion, her black hair brushed back, her slender bare arms and little legs in lace-edged long drawers and open slippers, was at that charming stage when the girl is no longer a child, while the child is not yet a young girl. Wriggling away from her father, she ran up to her mother, and taking no notice whatever of her severe remarks, she hid her flushed face in her mother’s lace kerchief and broke into laughter. As she laughed she uttered some incoherent phrases about the doll, which was poking out from her petticoat.
 
-“Do: you ;sée?..4+. My doll .2.... Mimi... you see...) 72 And Natasha could say no more, it all seemed to her so funny. She sank on her mother’s lap, and went off into such a loud peal of laughter that every one, even the prim visitor, could not help laughing too.
+“Do: you ;sée?..4+. My doll .2.... Mimi... you see...) 72 And
+Natasha could say no more, it all seemed to her so funny. She sank on her mother’s lap, and went off into such a loud peal of laughter that every one, even the prim visitor, could not help laughing too.
 
 “Come, run along, run along with your monstrosity!” said her mother, pushing her daughter off with a pretence of anger. “This is my younger girl,” she said to the visitor. Natasha, pulling her face away from her mother’s lace kerchief for a minute, peeped down at her through tears of laughter, and hid her face again.
 
@@ -1097,7 +1104,8 @@ The handsome young countess smiled scornfully, apparently not in the least morti
 She stopped and smiled contemptuously at them. Sonya was sitting close beside Nikolay, who was copying out some verses for her, the first he had ever written. Boris and Natasha were sitting in the other window, and were silent when Vera came in. Sonya and Natasha looked at Vera with guilty, happy faces.
 
 It was an amusing and touching sight to see these little girls in love, but the sight of them did not apparently arouse any agreeable feeling in Vera. ‘“‘How often have I asked you,” she said, “not to take my things?
-You have a room of your own.” She took the inkstand away from Nikolay
+You have a room of your own.” She took the inkstand away from
+Nikolay
 
 “One minute, one minute,” he said, dipping his pen in.
 
@@ -1529,7 +1537,8 @@ Marya Dmitryevna always spoke Russian.
 
 “Health and happiness to the lady whose name-day we are keeping _ and to her children,” she said in her loud, rich voice that dominated all other sounds. “Well, you old sinner,” she turned to the count who was. kissing her hand, “I suppose you are tired of Moscow—nowhere to go out with the dogs? Well, my good man, what’s to be done? these nestlings will grow up. .. .” She pointed to the girls. “Willy-nilly, you must look out for young men for them.”
 
-“Well, my Cossack?” (Marya Dmitryevna used to call Natasha a Cossack) she said, stroking the hand of Natasha, who came up to kiss her hand gaily without shyness. “I know you’re a wicked girl, but I like you.”
+“Well, my Cossack?” (Marya Dmitryevna used to call Natasha a
+Cossack) she said, stroking the hand of Natasha, who came up to kiss her hand gaily without shyness. “I know you’re a wicked girl, but I like you.”
 
 She took out of her huge reticule some amber earrings with drops, and giving them to Natasha, whose beaming birthday face flushed rosy ted, she turned away immediately and addressed Pierre.
 
@@ -1578,7 +1587,8 @@ WAR AND PEACE 55
 
 “You're a true hussar, young man,” the colonel shouted, thumping on the table again.
 
-“What are you making such a noise about over there?” Marya Dmitryevna’s bass voice was suddenly heard asking across the table.
+“What are you making such a noise about over there?” Marya
+Dmitryevna’s bass voice was suddenly heard asking across the table.
 “What are you thumping the table for?” she addressed the colonel.
 “Whom are you so hot against? You imagine, I suppose, that the French are before you?” .
 
@@ -1877,7 +1887,8 @@ There was obviously some sudden change in the princess’s ideas; her thin lips 
 
 “Yes, I knew it long ago, but I’d forgotten that I could expect nothing in this house but baseness, deceit, envy, scheming, nothing but ingratitude, the blackest ingratitude . . .”
 
-“Do you or do you not know where that will is?” asked: Prince Vassily, the twitching of his cheeks more marked than ever.
+“Do you or do you not know where that will is?” asked: Prince
+Vassily, the twitching of his cheeks more marked than ever.
 
 Wi ApRe eA GNe Deny Pere Ay Ok 65
 
@@ -2082,7 +2093,8 @@ Anna Mihalovna did not heed him.
 
 “Remember that you will have to answer for all the consequences,” said Prince Vassily sternly; ‘“you don’t know what you are doing.”
 
-“Infamous woman,” shrieked the princess, suddenly pouncing on Anna Mihalovna and tearing the portfolio from her. Prince Vassily bowed his head and flung up his hands.
+“Infamous woman,” shrieked the princess, suddenly pouncing on
+Anna Mihalovna and tearing the portfolio from her. Prince Vassily bowed his head and flung up his hands.
 
 At that instant the door, the dreadful door at which Pierre had gazed so long, and which had opened so softly, was flung rapidly, noisily open, peer against the wall, and the second princess ran out wringing her
 
@@ -2395,7 +2407,8 @@ Mihail Ivanovitch, utterly at a loss to conjecture when “you and I” had said
 “why, didn’t Suvorov himself fall into the trap Moreau laid for him, and wasn’t he unable to get out of it too?”
 
 “Who told you that? Who said so?” cried the prince. “Suvorov!” And he flung away his plate, which Tihon very neatly caught. ‘‘Suvorov! .. .
-Think again, Prince Andrey. There were two men—Friedrich and Suvorov . . . Moreau! Moreau would have been a prisoner if Suvorov’s hands had been free, but his hands were tied by the Hofskriegswurst-
+Think again, Prince Andrey. There were two men—Friedrich and
+Suvorov . . . Moreau! Moreau would have been a prisoner if Suvorov’s hands had been free, but his hands were tied by the Hofskriegswurst-
 schnappsrath; the devil himself would have been in a tight place. Ah, |
 you'll find out what these Hofskriegswurstschnappsraths are like! © Suvorov couldn’t get the better of them, so how is Mihail Kutuzov going to do it? No, my dear,” he went on; “so you and your generals
 
@@ -2896,7 +2909,8 @@ WAR SASN D UPoE A CE 105
 
 precious object over his head in both hands, holding it there some seconds, and all at once with a desperate movement flinging it away.
 
-“Ah, the threshold of my cottage, My new cottage.”
+“Ah, the threshold of my cottage,
+My new cottage.”
 
 Here twenty voices caught up the refrain, and the castanet player, in spite of the weight of his weapon and knapsack, bounded nimbly forward, and walked backwards facing the company, shaking his shoulders, and seeming to menace some one with the castanets. The soldiers stepped out in time to the song, swinging their arms and unconsciously falling into step. Behind the company came the sound of wheels, the rumble of springs, and the tramp of horses. Kutuzov and his suite were going back to the town. The commander-in-chief made a sign for the soldiers to go on freely, and he and all his suite looked as though they took pleasure in the sound of the singing, and the spectacle of the dancing soldier and the gaily, smartly marching men. In the second row from the right flank, beside which the carriage passed, they could not help noticing the blue-eyed soldier, Dolohov, who marched with a special jauntiness and grace in time to the song, and looked at the faces of the persons driving by with an expression that seemed to pity every one who was not at that moment marching in the ranks. The cornet of hussars, the officer of Kutuzov’s suite, who had mimicked the general, fell back from the carriage and rode up to Dolohov.
 
@@ -2914,7 +2928,8 @@ The cornet of hussars, Zherkov, had at one time belonged to the fast set in Pete
 
 They were silent.
 
-“My gay goshawk I took with me, From my right sleeve I set him free,”
+“My gay goshawk I took with me,
+From my right sleeve I set him free,”
 
 ‘said the song, arousing an involuntary sensation of courage and cheerfulness. Their conversation would most likely have been different, if they had not been talking while the song was singing.
 
@@ -2924,7 +2939,8 @@ They were silent.
 
 “Devil knows; they say so.”
 
-“Tm glad,” Dolohov made a brief, sharp reply, as was required to fit in with the tune. i “T say, come round to us some evening; we’ll have a game of faro,
+“Tm glad,” Dolohov made a brief, sharp reply, as was required to fit in with the tune. i
+“T say, come round to us some evening; we’ll have a game of faro,
 
 said Zherkov.
 “Ts money so plentiful among you?”
@@ -2932,12 +2948,16 @@ said Zherkov.
 “T can’t; I’ve sworn not to. I won’t drink or play till I’m promoted.”
 “Well, but in the first action . . .”
 “Then we shall see.” Again they paused.
-“You come, if you want anything; one can always be of use on the Statler Dolohov grinned. “Don’t trouble yourself. What I want, I’m not going to ask for; I take it for myself.”
+“You come, if you want anything; one can always be of use on the
+Statler
+Dolohov grinned. “Don’t trouble yourself. What I want, I’m not
+going to ask for; I take it for myself.”
 “Oh, well, Ionly .. .”
 “Well, and I only.”
 “Good-bye.”
 “Good-bye.”
-“And far and free To his own country.”
+“And far and free
+To his own country.”
 
 Zherkov put spurs to his horse, which three times picked up its legs excitedly, not knowing which to start from, then galloped off round the company, and overtook the carriage, keeping time too to the song.
 
@@ -3265,7 +3285,8 @@ x16 WHAZR) SAUNGD! UP EG AGC TE
 
 “Denisov, let him be; I know who has taken it,” said Rostov, going towards the door without raising his eyes. ;
 
-Denisov stopped, thought a moment, and evidently understanding Rostov’s hint, he clutched him by the arm.
+Denisov stopped, thought a moment, and evidently understanding
+Rostov’s hint, he clutched him by the arm.
 
 “Nonsense!” he roared so that the, veins stood out on his neck and forehead like cords. “I tell you, you’ve gone out of your mind; I won’t allow it. The purse is here; I’ll flay the skin off this rascal, and it will be here.”
 
@@ -3828,7 +3849,8 @@ He went on reading to the end, without raising his eyes at the opening of the do
 
 Prince Andrey felt that either the minister of war took less interest in the doings of Kutuzov’s army than in any other subject demanding his attention, or that he wanted to make the Russian attaché feel this, “But that’s a matter of complete indifference to me,” thought he. The minister of war put the other remaining papers together, making their edges level, and lifted his head. He had an intellectual and characteristic head. But the instant he turned to Prince Andrey, the shrewd and determined expression of the war minister’s face changed in a manner evidently conscious and habitual. On his face was left the stupid smile— hypocritical, and not disguising its hypocrisy—of a man who receives many petitioners, one after another.
 
-“From General—Field Marshal Kutuzov?” he queried. “Good news, I hope? Has there been an engagement with Mortier? A victory? It was high time!” "
+“From General—Field Marshal Kutuzov?” he queried. “Good news,
+I hope? Has there been an engagement with Mortier? A victory? It was high time!” "
 
 He took the despatch, which was addressed to him, and began to reac it with a mournful expression.
 
@@ -4010,7 +4032,8 @@ XII
 
 AT the levée the Emperor Francis only looked intently into Prince Andrey’s face, and nodded his long head to him as he stood in the place assigned him among the Austrian officers. But after the levée the ad. jutant of the previous evening ceremoniously communicated to Bolkonsky the Emperor’s desire to give him an audience. The Emperor Francis received him, standing in the middle of the room. Prince Andrey was struck by the fact that before beginning the conversation, the Emperor seemed embarrassed, didn’t know what to say, and reddened.
 
-“Tell me when the battle began,” he asked hurriedly. Prince Andrey answered. The question was followed by others, as simple: “Was Kutuzov well?” “How long was it since he left Krems?” and so on. The Emperor spoke as though his sole aim was to put a certain number of questions. The answers to these questions, as was only too evident, could have no interest for him.
+“Tell me when the battle began,” he asked hurriedly. Prince Andrey answered. The question was followed by others, as simple: “Was
+Kutuzov well?” “How long was it since he left Krems?” and so on. The Emperor spoke as though his sole aim was to put a certain number of questions. The answers to these questions, as was only too evident, could have no interest for him.
 
 “At what o’clock did the battle begin?” asked the Emperor.
 
@@ -4806,7 +4829,8 @@ An infantry soldier came up to the fire, squatted on his heels, held his hands t
 
 WEAD RY TAGN DSP oR Ay COE 177
 
-“You don’t mind, your honour?” he said, looking inquiringly at Tushin, “Here I’ve got lost from my company, your honour; I don’t know myself where I am. It’s dreadful!”
+“You don’t mind, your honour?” he said, looking inquiringly at
+Tushin, “Here I’ve got lost from my company, your honour; I don’t know myself where I am. It’s dreadful!”
 
 With the soldier an infantry officer approached the fire with a bandaged face. He asked Tushin to have the cannon moved a very little, so as to let a store waggon pass by. After the officer two soldiers ran up to the fire. They were swearing desperately and fighting, trying to pull a boot from one another.
 
@@ -4884,7 +4908,8 @@ The silence was rather a lengthy one. Prince Bagration, though he had no wish to
 
 “Your excellency,” Prince Andrey broke the silence with his abrupt voice, ‘“you sent me to Captain Tushin’s battery. I went there and found two-thirds of the men and horses killed, two cannons disabled and no forces near to defend them.”
 
-Prince Bagration and Tushin looked now with equal intensity at Bolkonsky, as he went on speaking with suppressed emotion.
+Prince Bagration and Tushin looked now with equal intensity at
+Bolkonsky, as he went on speaking with suppressed emotion.
 
 “And if your excellency will permit me to express my opinion,” he went on, ‘‘we owe the success of the day more to the action of that battery and the heroic steadiness of Captain Tushin and his men than to anything else,” said Prince Andrey, and he got up at once and walked away from the table, without waiting for a reply.
 
@@ -5040,7 +5065,8 @@ On Ellen’s name-day, Prince Vassily was giving a little supper party of just t
 “So that he never got further with it than ‘Sergey Kuzmitch’?” one
 
 lady asked.
-‘No, no, not a syllable,” Prince Vassily answered laughing. “ ‘Sergey Kuzmitch . . . from all sides.’ ‘From all sides . . . Sergey Kuzmitch.
+‘No, no, not a syllable,” Prince Vassily answered laughing. “ ‘Sergey
+Kuzmitch . . . from all sides.’ ‘From all sides . . . Sergey Kuzmitch.
 
 . . 2 Poor Vyazmitinov could not get any further. Several times he started upon the letter again, but no sooner did he utter ‘Sergey,’ .. .
 than eaisnifi ees) “Kuz .2ee-ahiig  « itch’—tears: «| )...\.and “from: all
@@ -5157,7 +5183,8 @@ Prince Nikolay Andreitch scowled and said nothing.
 
 A fortnight after receiving the letter, Prince Vassily’s servants arrived one evening in advance of him, and the following day he came himself with his son.
 
-Old Bolkonsky had always had a poor opinion of Prince Vassily’s character, and this opinion had grown stronger of late since Prince Vassily had, under the new reigns of Paul and Alexander, advanced to high rank and honours. Now from the letter and the little princess’s hints, he saw what the object of the visit was, and his poor opinion of Prince Vassily passed into a feeling of ill-will and contempt in the old prince’s heart. He snorted indignantly whenever he spoke of him. On the day of Prince Vassily’s arrival, the old prince was particularly discontented and out of humour. Whether he was out of humour because Prince Vassily was coming, or whether he was particularly displeased at Prince Vassily’s coming because he was out of humour, no one can say.
+Old Bolkonsky had always had a poor opinion of Prince Vassily’s character, and this opinion had grown stronger of late since Prince Vassily had, under the new reigns of Paul and Alexander, advanced to high rank and honours. Now from the letter and the little princess’s hints, he saw what the object of the visit was, and his poor opinion of Prince Vassily passed into a feeling of ill-will and contempt in the old prince’s heart. He snorted indignantly whenever he spoke of him. On the day of Prince Vassily’s arrival, the old prince was particularly discontented and out of humour. Whether he was out of humour because
+Prince Vassily was coming, or whether he was particularly displeased at Prince Vassily’s coming because he was out of humour, no one can say.
 But he was out of humour, and early in the morning Tihon had dissuaded the architect from going to the prince with his report.
 
 “Listen how he’s walking,” said Tihon, calling the attention of the architect to the sound of the prince’s footsteps. “Stepping flat on his heels . . . then we know .. .”
@@ -5317,7 +5344,8 @@ Wace Re 2A SNe DP PE Ay CoE, 201
 
 ity. His manner seemed to say to them: “I know you, I know, but why trouble my head about you? You’d be pleased enough, of course!’ Possibly he did not think this on meeting women (it is probable, indeed, that he did not, for he thought very little at any time), but that was the effect of his air and his manner. Princess Marya felt it, and as though to show him she did not even venture to think of inviting his attention, she turned to his father. The conversation was general and animated, thanks to the voice and the little downy lip, that flew up and down over the white teeth of the little princess. She met Prince Vassily in that playful tone so often adopted by chatty and lively persons, the point of which consists in the assumption that there exists a sort of long-established series of jokes and amusing, partly private, humorous reminiscences between the persons so addressed and oneself, even when no such reminiscences are really shared, as indeed was the case with Prince Vassily and the little princess. Prince Vassily readily fell in with this tone; the little princess embellished their supposed common reminiscences with all sorts of droll incidents that had never occurred, and drew Anatole too into them, though she had scarcely known him. Mademoiselle Bourienne too succeeded in taking a part in them, and even Princess Marya felt with pleasure that she was being made to share in their gaiety.
 
-“Well, anyway, we shall take advantage of you to the utmost now wu have got you, dear prince,” said the little princess, in French, of course, to Prince Vassily. “Here it is not as it used to be at our evenings at Annette’s, where you always ran away. Do you remember our dear Annette?”
+“Well, anyway, we shall take advantage of you to the utmost now wu have got you, dear prince,” said the little princess, in French, of course, to Prince Vassily. “Here it is not as it used to be at our evenings at Annette’s, where you always ran away. Do you remember our dear
+Annette?”
 
 “Ah yes, but then you mustn’t talk to me about politics, like Annette!”
 
@@ -5430,7 +5458,8 @@ After tea the party moved into the divan-room, and Princess Marya was asked to p
 
 “How she loves me!” thought Princess Marya. “How happy I am now and how happy I may be with such a friend and such a husband! Can he possibly be my husband?” she thought, not daring to glance at his face, but still feeling his eyes fastened upon her.
 
-When the party broke up after supper, Anatole kissed Princess Marya’s hand. She was herself at a loss to know how she had the hardihood, but she looked straight with her short-sighted eyes at the handsome face as it came close to her. After the princess, he bent over the hand of Mademoiselle Bourienne (it was a breach of etiquette, but he did everything with the same ease and simplicity) and Mademoiselle Bourienne crimsoned and glanced in dismay at the princess.
+When the party broke up after supper, Anatole kissed Princess
+Marya’s hand. She was herself at a loss to know how she had the hardihood, but she looked straight with her short-sighted eyes at the handsome face as it came close to her. After the princess, he bent over the hand of Mademoiselle Bourienne (it was a breach of etiquette, but he did everything with the same ease and simplicity) and Mademoiselle Bourienne crimsoned and glanced in dismay at the princess.
 
 “Quelle délicatesse!” thought Princess Marya. “Can Amélie” (Made-
 
@@ -5782,7 +5811,8 @@ Old -Gavrila brought in the wine.
 
 “Shouldn’t we send for Alphonse Karlitch now?” said Boris. “He'll drink with you, but I can’t.”
 
-“Send for him, send for him. Well, how do you get on with the Teuton?” said Rostov, with a contemptuous smile.
+“Send for him, send for him. Well, how do you get on with the
+Teuton?” said Rostov, with a contemptuous smile.
 
 ‘““He’s a very, very nice, honest, and pleasant fellow,” said Boris.
 
@@ -6157,7 +6187,8 @@ The commanders are: Herr General Wimpfen, le comte de Langeron, le prince de Lic
 “Mihail Ilarionovitch has come out, I think,” said Prince Andrey.
 “Good luck and success to you, gentlemen,” he added, and went out, after shaking hands with Dolgorukov and Bilibin.
 
-On returning home Prince Andrey could not refrain from asking Kutuzov, who sat near him in silence, what he thought about the coming battle. Kutuzov looked sternly at his adjutant, and after a pause, answered: “TI think the battle will be lost, and I said so to Count Tolstoy and asked him to give that message to the Tsar. And what do you suppose was the answer he gave me? ‘Eh, mon cher général, je me méle de riz et de cotelettes, mélez-vous des affaires de la guerre.’ Yes. .
+On returning home Prince Andrey could not refrain from asking
+Kutuzov, who sat near him in silence, what he thought about the coming battle. Kutuzov looked sternly at his adjutant, and after a pause, answered: “TI think the battle will be lost, and I said so to Count Tolstoy and asked him to give that message to the Tsar. And what do you suppose was the answer he gave me? ‘Eh, mon cher général, je me méle de riz et de cotelettes, mélez-vous des affaires de la guerre.’ Yes. .
 That’s the answer I got!”
 
 XII
@@ -6322,7 +6353,8 @@ Dolgorukov was still insisting on his opinion that the French were retreating, a
 
 “The picket’s on the hill, your excellency, still where it was in the evening,” Rostov announced, his hand to his cap, unable to restrain the smile of delight that had been called up by his expedition and the whiz of the bullets.
 
-“Very good, very good,” said Bagration, “I thank you, monsieur Vofficier.”
+“Very good, very good,” said Bagration, “I thank you, monsieur
+Vofficier.”
 
 “Your excellency,” said Rostov, “may I ask a favour?”
 
@@ -6857,7 +6889,8 @@ the praise of a great general is a soldier’s best reward,” said Repnin.
 
 I bestow it upon you with pleasure,” said Napoleon. “Who is this
 
-young man beside you?” Prince Repnin gave his name, Lieutenant Suhtelen.
+young man beside you?” Prince Repnin gave his name, Lieutenant
+Suhtelen.
 
 WAR = A NeDs—_P -E cA CoE 267
 
@@ -7719,7 +7752,8 @@ A levy was decreed, not only of ten recruits for active service, but of nine mil
 
 XI
 
-ON the third day after Christmas Nikolay dined at home, which he had rarely done of late. This was a farewell dinner in Nikolay’s honour, as he was to set off with Denisov after the baptism festival to rejoin his regiment. Twenty persons were dining, among them Dolohov and Denisov.
+ON the third day after Christmas Nikolay dined at home, which he had rarely done of late. This was a farewell dinner in Nikolay’s honour, as he was to set off with Denisov after the baptism festival to rejoin his regiment. Twenty persons were dining, among them Dolohov and
+Denisov.
 
 Never had the love in the air of the Rostovs’ house, never had the atmosphere of being in love, made itself so strongly felt as during those Christmas holidays. “Seize the moment of happiness, love and be loved!
 That is the only thing real in the world; the rest is all nonsense. And that is the one thing we are interested in here,” was the sentiment that: atmosphere was eloquent of.
@@ -9172,7 +9206,8 @@ All were silent, only the pilgrim woman talked on in her measured voice, drawing
 
 “How? Was the star in the holy image?” asked Pierw.
 
-“And didn’t they make the holy mother a geners)?” said Prince Andrey, smiling.
+“And didn’t they make the holy mother a geners)?” said Prince
+Andrey, smiling.
 
 Pelageyushka turned suddenly pale and flung up Jer hands.
 
@@ -9689,7 +9724,8 @@ It was little Bonaparte speaking, looking up straight into Alexander’s eyes. A
 
 “As your majesty commands.”
 
-The Emperor frowned, with a look of displeasure, and, looking ‘ound, said: ‘‘Well, we must give him an answer.”
+The Emperor frowned, with a look of displeasure, and, looking
+‘ound, said: ‘‘Well, we must give him an answer.”
 
 Kozlovsky scanned the ranks with a resolute air, taking in Rostov, too, in that glance.
 
@@ -10570,7 +10606,8 @@ Wik 2 AN DS BP EAC E 421
 her there, at the ball, in the brightly lighted halls—music, flowers, dancing, the Tsar, all the brilliant young people of Petersburg. The prospect before her was so splendid that she could not even believe that it would come to pass: so incongruous it seemed with the chilliness, darkness, and closeness of the carriage. She could only grasp all that awaited her when, walking over the red cloth, she went into the vesti- — bule, took off her cloak, and walked beside Sonya in front of her mother between the flowers up the lighted staircase. Only then she remembered how she must behave at a ball, and tried to assume the majestic manner that she considered indispensable for a girl at a ball. But luckily she felt that there was a mist before her eyes; she could see nothing clearly, her pulse beat a hundred times a minute, and the blood throbbed at her heart. She was unable to assume the manner that would have made her absurd; and moved on, thrilling with excitement, and trying with all her might simply to conceal it. And it was just in this mood that she looked her best. In front and behind them walked guests dressed in similar ball-dresses and conversing in similarly subdued tones.
 The looking-glasses on the staircases reflected ladies in white, blue, and pink dresses, with diamonds and pearls on their bare arms and necks.
 
-Natasha looked into the looking-glasses and could not distinguish herself from the rest. All was mingled into one brilliant procession. At the entrance into the first room, the regular hum of voices, footsteps, greetings, deafened Natasha; the light and brilliance dazzled her still more. The host and hostess who had been already standing at the door for half an hour, saying exactly the same words to every guest on arrival, Charmé de vous voir, gave the same greeting to the Rostovs and Madame Peronsky. The two young girls in their white dresses, with’ roses alike in their black hair, made curtsies just alike, but unconsciously the hostess’s eyes rested longer on the slender figure of Natasha.
+Natasha looked into the looking-glasses and could not distinguish herself from the rest. All was mingled into one brilliant procession. At the entrance into the first room, the regular hum of voices, footsteps, greetings, deafened Natasha; the light and brilliance dazzled her still more. The host and hostess who had been already standing at the door for half an hour, saying exactly the same words to every guest on arrival, Charmé de vous voir, gave the same greeting to the Rostovs and
+Madame Peronsky. The two young girls in their white dresses, with’ roses alike in their black hair, made curtsies just alike, but unconsciously the hostess’s eyes rested longer on the slender figure of Natasha.
 She looked at her, and smiled at her a smile that was something more than the smile of welcome she had for all. Looking at her, the hostess was reminded perhaps of her golden days of girlhood, gone never to return, of her own first ball. The host too followed Natasha with his eyes, and asked the count which of the girls was his daughter.
 
 “Charming!” he said, kissing his own finger-tips.
@@ -10687,7 +10724,8 @@ Like all men who have grown up in society, Prince Andrey liked meeting anything 
 
 “If she goes first to her cousin and then to another lady, she will be my wife,” Prince Andrey—greatly to his own surprise—caught himself saying mentally, as he watched her. She did go first to her cousin.
 
-‘What nonsense does sometimes come into one’s mind!” thought Prince Andrey, “but one thing’s certain, that girl is so charming, so original, that she won’t be dancing here a month before she will be married. . . . She’s a rare thing here,” he thought, as Natasha settled herself beside him, sticking in the rose that was falling out of her bodice.
+‘What nonsense does sometimes come into one’s mind!” thought
+Prince Andrey, “but one thing’s certain, that girl is so charming, so original, that she won’t be dancing here a month before she will be married. . . . She’s a rare thing here,” he thought, as Natasha settled herself beside him, sticking in the rose that was falling out of her bodice.
 
 At the end of the cotillion, the old count in his blue frock coat went up to the young people who had been dancing. He invited Prince Andrey to come and see them, and asked his daughter whether she were enjoying herself. Natasha did not at once answer, she only smiled a smile that said reproachfully: “How can you ask such a question?”
 
@@ -10700,7 +10738,8 @@ There was a broad furrow right across his forehead, as he stood in a window, sta
 
 Pierre smiled an absent-minded smile, obviously not grasping what was said to him. “Yes, I’m very glad,” he said.
 
-“How can people be discontented at anything!” thought Natasha, “Especially any one as nice as Bezuhov.”
+“How can people be discontented at anything!” thought Natasha,
+“Especially any one as nice as Bezuhov.”
 
 In Natasha’s eyes all the people at the ball were particularly kind, sweet, good people, loving one another; none were capable of wronging one another, and so all must be happy.
 
@@ -10822,7 +10861,8 @@ Berg got up, and cautiously embracing his wife so as not to crush the lace berth
 At that moment they were informed that Count Bezuhov had arrived.
 Both the young couple exchanged glances of self-satisfaction, each mentally claiming the credit of this visit.
 
-“See what comes of knowing how to make acquaintances,” thought Berg. ‘“‘See what comes of behaving properly!”
+“See what comes of knowing how to make acquaintances,” thought
+Berg. ‘“‘See what comes of behaving properly!”
 
 “But, please, when I am entertaining guests,” said Vera, “don’t you interrupt me, because I know with what to entertain each of them, and what to say in the company of different people.”
 
@@ -11059,7 +11099,8 @@ He glanced at her again, and that glance convinced her that she was not mistaken
 
 “Run away, Natasha; I will call you,” the countess whispered.
 
-With frightened and imploring eyes Natasha glanced at Prince Andrey and at her mother, and went out.
+With frightened and imploring eyes Natasha glanced at Prince
+Andrey and at her mother, and went out.
 
 “T have come, countess, to ask for your daughter’s hand,” said Prince Andrey.
 
@@ -11207,7 +11248,8 @@ He was constantly wounding Princess Marya’s feelings, but his daughter needed 
 In the winter Prince Andrey had come to Bleak Hills, had been gay, gentle, and affectionate, as Princess Marya had not seen him for years.
 She felt that something had happened to him, but he said nothing to his sister of his love. Before his departure, Prince Andrey had a long conversation with his father, and Princess Marya noticed that they were ill pleased with each other at parting.
 
-Soon after Prince Andrey had gone, Princess Marya wrote from Bleak Hills to her friend in Petersburg, Julie Karagin, whom Princess Marya had dreamed—as girls always do dream—of marrying to her brother. She was at this time in mourning for the death of a brother, who had been killed in Turkey.
+Soon after Prince Andrey had gone, Princess Marya wrote from
+Bleak Hills to her friend in Petersburg, Julie Karagin, whom Princess Marya had dreamed—as girls always do dream—of marrying to her brother. She was at this time in mourning for the death of a brother, who had been killed in Turkey.
 
 “Sorrow, it seems, is our common lot, my sweet and tender friend ulie. : “Your loss is so terrible that I can only explain it to myself, as a special sign of the grace of God, who in His love for you would chasten you and your incomparable mother.
 “Ah, my dear, religion, and religion alone can—I don’t say comfort us—but save us from despair. Religion alone can interpret to us what,
@@ -11438,7 +11480,8 @@ After making inquiries and, extracting from Danilo an admission that the dogs we
 
 “No hindrance bars a Russian’s path!” declaimed Petya; “let’s go!”
 
-“But you mustn’t, you know; mamma said you were not to,” said Nikolay to Natasha.
+“But you mustn’t, you know; mamma said you were not to,” said
+Nikolay to Natasha.
 
 “No, I’m going, I must go,” said Natasha stoutly. “Danilo, bid them saddle my horse, and tell Mihailo to come with my leash,” she said to the huntsman.
 
@@ -11854,7 +11897,8 @@ understand it. Where is he now?” Natasha wondered, and her face became serious
 
 The uncle played another song and waltz. Then, after a pause, he cleared his throat and began to sing his favourite hunting song:—
 
-“When there fall at evening glow The first flakes of winter snow.” .
+“When there fall at evening glow
+The first flakes of winter snow.” .
 
 The uncle sang, as peasants sing, in full and naive conviction that in a song the whole value rests in the words, that the tune comes of itself, and that a tune apart is nothing, that the tune is only for the sake of the verse. And this gave the uncle’s unself-conscious singing a peculiar charm, like the song of birds. Natasha was in ecstasies over the uncle’s singing. She made up her mind not to learn the harp any longer, but to play only on the guitar. She asked the uncle for the guitar and at once struck the chords of the song.
 
@@ -12025,7 +12069,8 @@ tened. “I don’t know. A storm?” she said timidly, afraid of being wrong.
 
 “To change the water in my glass. I am just finishing colouring the design.”
 
-“You always find something to do, but I can’t, you know,” said Natasha. “And where’s Nikolenka?”
+“You always find something to do, but I can’t, you know,” said
+Natasha. “And where’s Nikolenka?”
 
 “T think he’s asleep.”
 
@@ -12069,7 +12114,8 @@ Awfully funny we used to be. I had a wooden doll then, and I wanted to give it y
 
 “Yes, yes, I do remember something too,” Sonya answered timidly.
 
-“You know I have often asked both papa and mamma about that Negro,” said Natasha. ‘“They say there never was a Negro at all. But you remember him!”
+“You know I have often asked both papa and mamma about that
+Negro,” said Natasha. ‘“They say there never was a Negro at all. But you remember him!”
 
 “Of course, I do. I remember his teeth, as if it were to-day.”
 
@@ -12748,7 +12794,8 @@ Julie was particularly gracious to Boris. She deplored his early disillusionment
 
 In another place he sketched a tomb and inscribed below it:—
 
-“Death is helpful, and death is tranquil, Ah, there is no other refuge from sorrow!”
+“Death is helpful, and death is tranquil,
+Ah, there is no other refuge from sorrow!”
 
 Julie said that couplet was exquisite.
 
@@ -12758,7 +12805,8 @@ Upon that Boris wrote her the following verses in French:—
 
 “Poisonous nourishment of a soul too sensitive,
 
-Thou, without whom happiness would be impossible to me, Tender melancholy, ah, come and console me,
+Thou, without whom happiness would be impossible to me,
+Tender melancholy, ah, come and console me,
 
 Come, calm the torments of my gloomy retreat,
 
@@ -12830,7 +12878,8 @@ for? Shinshin?”—she crooked one finger. “The tearful Anna Mihalovna ——
 
 “Very good, very good, they’ll be safe enough with me. I’m as safe as the Mortgage Bank. I’ll take them where they must go, and scold them and pet them too,” said Marya Dmitryevna, putting her big hand on the cheek of her favourite and god-daughter Natasha.
 
-Next morning Marya Dmitryevna bore the young ladies off to Iversky chapel and to Madame Aubert-Chalmey, who was so frightened of Marya Dmitryevna that she always sold her dresses at a loss simply to get rid of her as soon as possible. Marya Dmitryevna ordered almost the whole trousseau. On their return, she sent every one out of the room but Natasha, and called her favourite to sit beside her arm-chair,
+Next morning Marya Dmitryevna bore the young ladies off to Iversky chapel and to Madame Aubert-Chalmey, who was so frightened of
+Marya Dmitryevna that she always sold her dresses at a loss simply to get rid of her as soon as possible. Marya Dmitryevna ordered almost the whole trousseau. On their return, she sent every one out of the room but Natasha, and called her favourite to sit beside her arm-chair,
 
 “Well, now we can have a chat. I congratulate you on your betrothed.
 A fine fellow you have hooked! I’m glad of it for your sake, and I have known him since he was that high’”—she held her hand a yard from the floor. Natasha flushed joyfully. “I like him and all his family. Now, listen! You know, of course, that old Prince Nikolay was very much against his son’s marrying. He’s a whimsical old fellow! Of course, Prince Andrey is not a child, he can get on without him, but to enter a family against the father’s will is not a nice thing to do. One wants peace and love in a family. You’re a clever girl, you’ll know how to manage things. You must use your wits and your kind heart. And every thing will come right.”
@@ -12882,7 +12931,8 @@ B20" WH AYR? PA N* Do “PSE *ACPE
 
 Mademoiselle Bourienne was the first to recover herself after this apparition, and began talking about the prince’s ill-health. Natasha and Princess Marya gazed dumbly at one another, and the longer they gazed dumbly at one another without saying what they wanted to say, the more unfavourably each felt disposed to the other.
 
-When the count returned, Natasha showed a discourteous relief at seeing him, and made haste to get away. At that moment she almost hated that stiff, oldish princess, who could put her in such an awkward position, and spend half an hour with her without saying a word about Prince Andrey. “I couldn’t be the first to speak of him before that Frenchwoman,” thought Natasha. Princess Marya meanwhile was tortured by the very same feeling. She knew what she had to say to Natasha, but she could not do it, both because Mademoiselle Bourienne prevented her, and because—she did not know herself why—it was difficult for her to begin to speak of the marriage. The count was already going out of the room when Princess Marya moved rapidly up to Natasha, took her hand, and, with a heavy sigh, said: ‘““Wait a moment, I want . . .” Natasha’s expression as she looked at Princess Marya was ironical, though she did not know why.
+When the count returned, Natasha showed a discourteous relief at seeing him, and made haste to get away. At that moment she almost hated that stiff, oldish princess, who could put her in such an awkward position, and spend half an hour with her without saying a word about Prince Andrey. “I couldn’t be the first to speak of him before that Frenchwoman,” thought Natasha. Princess Marya meanwhile was tortured by the very same feeling. She knew what she had to say to Natasha, but she could not do it, both because Mademoiselle Bourienne prevented her, and because—she did not know herself why—it was difficult for her to begin to speak of the marriage. The count was already going out of the room when Princess Marya moved rapidly up to
+Natasha, took her hand, and, with a heavy sigh, said: ‘““Wait a moment, I want . . .” Natasha’s expression as she looked at Princess Marya was ironical, though she did not know why.
 
 “Dear Natalie,” said Princess Marya, “do believe how glad I am that my brother has found such happiness . . .” She paused, feeling she was telling a lie. Natasha noticed the pause, and guessed the reason of it.
 
@@ -13143,7 +13193,8 @@ XII
 THE next day the Rostovs did not go anywhere, and no one came to see them. Marya Dmitryevna had a discussion with Natasha’s father, which she kept secret from her. Natasha guessed they were talking of the old prince and making some plan, and she felt worried and humiliated by it.
 Every minute she expected Prince Andrey, and twice that day she sent a man to Vosdvizhenka to inquire whether he had not arrived. He had not arrived. She felt more dreary now than during the first days in Moscow. To her impatience and pining for him there were now added the unpleasant recollections of her interview with Princess Marya and the old prince, and a vague dread and restlessness, of which she did not know the cause. She was continually fancying either that he would never come or that something would happen to her before he came. She could not brood calmly for long hours over his image by herself as she had done before. As soon as she began to think of him, her memory of him was mingled with the recollection of the old prince and Princess Marya, and of the theatre and of Kuragin. Again the question presented itself whether she had not been to blame, whether she had not broken her faith to Prince Andrey, and again she found herself going over in the minutest detail every word, every gesture, every shade in the play of expression on the face of that man, who had known how to awaken in her a terrible feeling that was beyond her comprehension. In the eyes of those about her, Natasha seemed livelier than usual, but she was far from being as serene and happy as before.
 
-On Sunday morning Marya Dmitryevna invited her guests to go to Mass to her parish church of Uspenya on Mogiltse.
+On Sunday morning Marya Dmitryevna invited her guests to go to
+Mass to her parish church of Uspenya on Mogiltse.
 
 “T don’t like those fashionable churches,” she said, obviously priding herself on her independence of thought. ‘““God is the same everywhere.
 Our parish priest is an excellent man, and conducts the service in a suitable way, so that is all as it should be, and his deacon too. Is there something holier about it when there are concerts in the choir? I don’t like it; it’s simply self-indulgence!”’
@@ -13156,7 +13207,8 @@ an
 
 WAL AON SD PLR TASC Ry 533
 
-where the covers had been removed from the furniture, the servant an. nounced that the carriage was ready, and Marya Dmitryevna, dressed in her best shawl in which she paid calls, rose with a stern air, and announced that she was going to call on Prince Nikolay Andreitch Bolkonsky to ask for an explanation of his conduct about Natasha. After Marya Dmitryevna had gone, a dressmaker waited upon the Rostovs from Madame Chalmey, and Natasha, very glad of a diversion, went into a room adjoining the drawing-room, and shutting the door between, began trying on her new dresses. Just as she had put on a bodice basted together, with the sleeves not yet tacked in, and was turning her head to look at the fit of the back in the looking-glass, she caught the sound of her father’s voice in the drawing-room in eager conversation with another voice, a woman’s voice, which made her flush red. It was the voice of Ellen. Before Natasha had time to take off the bodice she was trying on, the door opened, and Countess Bezuhov walked into the room, wearing a dark heliotrope velvet gown with a high collar, and beaming with a good-natured and friendly smile.
+where the covers had been removed from the furniture, the servant an. nounced that the carriage was ready, and Marya Dmitryevna, dressed in her best shawl in which she paid calls, rose with a stern air, and announced that she was going to call on Prince Nikolay Andreitch Bolkonsky to ask for an explanation of his conduct about Natasha. After Marya Dmitryevna had gone, a dressmaker waited upon the Rostovs from
+Madame Chalmey, and Natasha, very glad of a diversion, went into a room adjoining the drawing-room, and shutting the door between, began trying on her new dresses. Just as she had put on a bodice basted together, with the sleeves not yet tacked in, and was turning her head to look at the fit of the back in the looking-glass, she caught the sound of her father’s voice in the drawing-room in eager conversation with another voice, a woman’s voice, which made her flush red. It was the voice of Ellen. Before Natasha had time to take off the bodice she was trying on, the door opened, and Countess Bezuhov walked into the room, wearing a dark heliotrope velvet gown with a high collar, and beaming with a good-natured and friendly smile.
 
 “Q my enchantress!” she said to the blushing Natasha. “Charming!
 No, this is really beyond anything, count,” she said to Count Ilya Andreitch, who had followed her in. “How can you be in Moscow, and go nowhere? No, I won’t let you off! This evening we have Mademoiselle George giving a recitation, and a few people are coming; and if you don’t bring your lovely girls, who are much prettier than Mademoiselle George, I give up knowing you! My husband’s not here, he has gone away to Tver, or I should have sent him for you. You must come, you positively must, before nine o’clock.”
@@ -13165,7 +13217,8 @@ She nodded to the dressmaker, who knew her, and was curtseying respectfully, and
 
 “But anything suits you, my charmer!” she declared. The smile of pleasure never left Natasha’s face. She felt happy, and as it were blossoming out under the praises of this charming Countess Bezuhov, who had seemed to her before a lady so unapproachable and dignified, and was now being so kind to her. Natasha’s spirits rose, and she felt almost in love with this handsome and good-natured woman, Ellen, for her part, was genuine in her admiration of Natasha, and in her desire to make her enjoy herself. Anatole had begged her to throw him with Natasha, and it was with that object she had come to the Rostovs’. The idea of throwing her brother and Natasha together amused her.
 
-Although Ellen had once owed Natasha a grudge for carrying off Boris from her in Petersburg, she thought no more of that now, and with all her heart wished Natasha nothing but good. As she was leaving the Rostovs’, she drew her protégée aside.
+Although Ellen had once owed Natasha a grudge for carrying off
+Boris from her in Petersburg, she thought no more of that now, and with all her heart wished Natasha nothing but good. As she was leaving the Rostovs’, she drew her protégée aside.
 
 534 WAR AND PEACE
 
@@ -13297,7 +13350,8 @@ But he is good-hearted and generous, and will come to love the woman who makes h
 After reading the letter, Natasha sat down to the writing-table to answer it. ‘Dear princess,” she began, writing rapidly and mechanically in French, and there she stopped. What more could she write after what had happened the day before? ‘“‘Yes, yes, all that had happened, and now everything was different,” she thought, sitting before the letter she had begun. “Must I refuse him? Must I really? That’s awful! .. .”
 And to avoid these horrible thoughts, she went in to Sonya, and began looking through embroidery designs with her.
 
-After dinner Natasha went to her own room and took up Princess Marya’s letter again. “Can everything be over?” she thought. “Can all this have happened so quickly and have destroyed all that went before?”
+After dinner Natasha went to her own room and took up Princess
+Marya’s letter again. “Can everything be over?” she thought. “Can all this have happened so quickly and have destroyed all that went before?”
 She recalled in all its past strength her love for Prince Andrey, and at the same time she felt that she loved Kuragin. She vividly pictured herself the wife of Prince Andrey, of her happiness with him, called up the nicture she had so often dwelt on in her imagination, and at the same time, all aglow with emotion, she recalled every detail of her interview the previous evening with Anatole.
 
 “Why could not that be as well?” she wondered sometimes in complete bewilderment. “It’s only so that I could be perfectly happy: as it is, I have to choose, and without either of them I can’t be happy. There’s one thing,” she thought, “to tell Prince Andrey what has happened; to hide it from him—are equally impossible. But with kim nothing is spoilt. But can I part for ever from the happiness of Prince Andrey’s love, which I have been living on for so long?”
@@ -13594,7 +13648,8 @@ What sort of horses have you come with? Eh?”
 
 “Come, Balaga, do you hear? You may kill all three of them; only get there in three hours. Eh?”
 
-; We AR 2 ACNEDS BP. EA CE 547 “Tf I kill them, how are we to get there?” said Balaga, winking.
+; We AR 2 ACNEDS BP. EA CE 547
+“Tf I kill them, how are we to get there?” said Balaga, winking.
 “None of your jokes now. I’ll smash your face in!” cried Anatole
 
 suddenly, rolling his eyes.
@@ -13781,7 +13836,8 @@ XIX
 
 fRom the day of his wife’s arrival in Moscow, Pierre had been intending to go away somewhere else, simply not to be with her. Soon after the Rostovs’ arrival in Moscow, the impression made upon him by Natasha had impelled him to hasten in carrying out his intention. He went to Tver to see the widow of Osip Alexyevitch, who had long before promised to give him papers of the deceased’s.
 
-When Pierre came back to Moscow, he was handed a letter from Marya Dmitryevna, who summoned him to her on a matter of great importance, concerning Andrey Bolkonsky and his betrothed. Pierre had foeen avoiding Natasha. It seemed to him that. he had for her a feeling stronger than a married man should have for a girl betrothed to his friend. And some fate was continually throwing him into her company.
+When Pierre came back to Moscow, he was handed a letter from
+Marya Dmitryevna, who summoned him to her on a matter of great importance, concerning Andrey Bolkonsky and his betrothed. Pierre had foeen avoiding Natasha. It seemed to him that. he had for her a feeling stronger than a married man should have for a girl betrothed to his friend. And some fate was continually throwing him into her company.
 
 “What has happened? And what do they want with me?” he thought as he dressed to go to Marya Dmitryevna’s. “If only Prince Andrey ‘would make haste home and marry her,” thought Pierre on the way to the house.
 
@@ -13910,7 +13966,8 @@ Anatole sat at the table, scowling and biting his lips.
 
 Pierre paused and glanced at Anatole, more with inquiry now than with wrath.
 
-“I don’t know about that. Eh?” said Anatole, growing bolder as Pierre gained control over his rage. “I don’t know about that, and I
+“I don’t know about that. Eh?” said Anatole, growing bolder as
+Pierre gained control over his rage. “I don’t know about that, and I
 
 WA RS A NED PO EVA-C E Boy
 
@@ -14219,7 +14276,8 @@ him everywhere, wearied him and hindered his attending to the military problems 
 “Vive V’Empereur!” the Poles shouted with the same enthusiasm, breaking their line and squeezing against each other to get a view of him. Napoleon looked up and down the river, got off his horse, and sat down on a log that lay on the bank. At a mute sign from him, they handed him the field-glass. He propped it on the back of a page who ran up delighted. He began looking at the other side, then, with absorbed attention, scrutinised the map that was unfolded on the logs.
 Without raising his head he said something, and two of his adjutants galloped off to the Polish Uhlans.
 
-“What? what did he say?” was heard in the ranks of the Polish Uhlans as an adjutant galloped up to them. They were commanded to look for a fording-place and to cross to the other side. The colonel of the Polish Uhlans, a handsome old man, flushing red and stammering from excitement, asked the adjutant whether he would be permitted to swim across the river with his men instead of seeking for a ford. In obvious dread of a refusal, like a boy asking permission to get on a horse, he asked to be allowed to swim across the river before the Emperor’s eyes. The adjutant replied that probably the Emperor would not be displeased at this excess of zeal.
+“What? what did he say?” was heard in the ranks of the Polish
+Uhlans as an adjutant galloped up to them. They were commanded to look for a fording-place and to cross to the other side. The colonel of the Polish Uhlans, a handsome old man, flushing red and stammering from excitement, asked the adjutant whether he would be permitted to swim across the river with his men instead of seeking for a ford. In obvious dread of a refusal, like a boy asking permission to get on a horse, he asked to be allowed to swim across the river before the Emperor’s eyes. The adjutant replied that probably the Emperor would not be displeased at this excess of zeal.
 
 No sooner had the adjutant said this than the old whiskered officer, with happy face and sparkling eyes, brandished his sabre in the air shouting “Vive ?Empereur!’” and commanding his men to follow him, he set spurs to his horse and galloped down to the river. He gave a vicious thrust to his horse, that floundered under him, and plunged into the water, making for the most rapid part of the current. Hundreds of Uhlans galloped in after him. It was cold and dangerous in the middle in the rapid current. The Uhlans clung to one another, falling off their horses. Some of the horses were drowned, some, too, of the men; the others struggled to swim across, some in the saddle, others clinging to their horse’s manes. They tried to swim straight across, and although there was a ford half a verst away they were proud to be swimming and drowning in the river before the eyes of that man sitting on the log and not even looking at what they were doing. When the adjutant, on going back, close a favourable moment and ventured to call the Emperor’s attention to the devotion of the Poles to his person, the little man in the grey overcoat got up, and summoning Berthier, he began walking up and down the bank with him, giving him instructions, and casting now and then a glance of displeasure at the drowning Uhlans who had interrupted his thoughts.
 
@@ -14282,7 +14340,8 @@ MONSIEUR MON FRERE,—I learnt yesterday that in spite of the loyalty with which
 
 542 W AQR=2AN DP AGE
 
-would never have led me to suppose that the action of my ambassador could serve as a ground for invasion. And, indeed, he received no authorisation from me in his action, as has been made known by him; and as soon as I heard of it I immediately expressed my displeasure to Prince Kurakin, commanding him to perform the duties entrusted to him as before. If your majesty is not inclined to shed the blood of your subjects for such a misunderstanding, and if you consent to withdraw your troops from Russian territory, I will pass over the whole incident unnoticed, and agreement between us will be possible. In the opposite case, T shall be forced to repel an invasion which has been in no way provoked on my side. Your Majesty has it in your power to preserve humanity from the disasters of another war.—I am, etc., (Signed) ALEXANDER.
+would never have led me to suppose that the action of my ambassador could serve as a ground for invasion. And, indeed, he received no authorisation from me in his action, as has been made known by him; and as soon as I heard of it I immediately expressed my displeasure to Prince Kurakin, commanding him to perform the duties entrusted to him as before. If your majesty is not inclined to shed the blood of your subjects for such a misunderstanding, and if you consent to withdraw your troops from Russian territory, I will pass over the whole incident unnoticed, and agreement between us will be possible. In the opposite case, T shall be forced to repel an invasion which has been in no way provoked on my side. Your Majesty has it in your power to preserve humanity from the disasters of another war.—I am, etc.,
+(Signed) ALEXANDER.
 
 IV
 
@@ -14423,7 +14482,8 @@ It was obvious that he took no interest in Balashov’s personality. It was plai
 
 “T do not, and did not, desire war,” he said, “but you have forced me to it. Even now” (he threw emphasis on the word) “I am ready to receive any explanations you can give me.” And he began briefly and clearly explaining the grounds of his displeasure with the Russian government.
 
-Judging from the studiously composed and amicable tone of the French Emperor, Balashov was thoroughly persuaded that he was desirous of peace, and intended to enter into negotiations.
+Judging from the studiously composed and amicable tone of the
+French Emperor, Balashov was thoroughly persuaded that he was desirous of peace, and intended to enter into negotiations.
 
 “Sire! The Emperor, my sovereign,” Balashov began, meaning to utter the speech he had prepared long before as soon as Napoleon had finished speaking, and looked inquiringly at him. But the look the Emperor turned upon him disconcerted him. ‘You are embarrassed; recover yourself,”’ Napoleon seemed to say, as with a hardly perceptible smile he scanned Balashov’s sword and uniform. Balashov regained his composure, and began to speak. He said that the Emperor Alexander did not regard Kurakin’s asking for his passport a sufficient cause for war; that Kurakin had acted on his own initiative without the Tsar’s consent; that the Tsar did not desire war, and that he had no relations with England.
 
@@ -14712,7 +14772,8 @@ x
 
 That day news had reached the Tsar’s quarters of a fresh advance on Napoleon’s part that might be regarded as menacing the army—news . that turned out in the sequel to be false. And that morning Colonel Michaud had accompanied the Tsar on a tour of inspection about the Drissa fortifications; and had tried to convince the Tsar that the fortified camp, constructed on Pfuhl’s theory, and hitherto regarded as the chef d@ceuvre of tactical science, destined to overthrow Napoleon—that that camp was a senseless absurdity that would lead to the destruction of the Russian army.
 
-Prince Andrey arrived at Bennigsen’s quarters, a small manor-house on the very bank of the river. Neither Bennigsen nor the Tsar was there; but Tchernishev, the Tsar’s aid-de-camp, received Bolkonsky, and informed him that the Tsar had set om with General Bennigsen and Marchese Paulucci to make his second inspection that day of the fortifications of the Drissa camp, of the utility of which they were beginning to entertain grave doubts.
+Prince Andrey arrived at Bennigsen’s quarters, a small manor-house on the very bank of the river. Neither Bennigsen nor the Tsar was there; but Tchernishev, the Tsar’s aid-de-camp, received Bolkonsky, and informed him that the Tsar had set om with General Bennigsen and
+Marchese Paulucci to make his second inspection that day of the fortifications of the Drissa camp, of the utility of which they were beginning to entertain grave doubts.
 
 Tchernishev sat in the window of the outer room with a French novel. ‘This room had once probably been the main hall; there was still an organ in it, on which were piled rugs of some sort, and in the corner of the room was a folding bedstead belonging to Bennigsen’s adjutant. The owner of the bedstead, too, was there. Apparently exhausted by work or festivities, he sat dozing on the folded bed. Two doors led from the room: one straight in front opening into the drawing-room, another on the right opening into the study. From the first door came the sound of voices speaking German and occasionally French. In the drawing-room there was being held, by the Tsar’s desire, not a military council—the ‘Tsar loved to have things vague—but a meeting of a few persons, whose opinions he wished to hear in the present difficult position. It was not a military council, but a sort of council for the elucidation of certain questions for the benefit of the Tsar personally. To this sort of semicouncil had been bidden the Swedish general, Armfeldt, the general on the staff Woltzogen, Wintzengerode (whom Napoleon had called a renegade French subject), Michaud, Toll, Count Stein—by no means 2 military man—and finally Pfuhl, who was, so Prince Andrey had heard, da cheville ouvriére of everything. Prince Andrey had the opportunity of
 
@@ -14734,7 +14795,8 @@ Pfuhl was evidently one of these men. He had a science—the theory of the obliq
 
 In 1806 Pfuhl had been one of those responsible for the plan of campaign that ended in Jena and Auerstadt. But in the failure of that war he did not see the slightest evidence of the weakness of his theory. On the contrary, the whole failure was to his thinking entirely due to the departures that had been made from his theory, and he used to say with his characteristic gleeful sarcasm: ‘‘Didn’t I always say the whole thing was going to the devil?” Pfuhl was one of those theorists who so love their theory that they lose sight of the object of the theory—its application to practice. His love for his theory led him to hate all practical considerations, and he would not hear of them. He positively rejoiced in failure, for failure, being due to some departure in practice from the purity of the abstract theory, only convinced him of the correctness of kis theory.
 
-He said a few words about the present war to Prince Andrey and Tchernishev with the expression of a man who knows beforehand that everything will go wrong, and is not, indeed, displeased at this being so. The uncombed wisps of hairs sticking out straight from his head behind, and the hurriedly brushed locks in front, seemed to suggest this with a peculiar eloquence.
+He said a few words about the present war to Prince Andrey and
+Tchernishev with the expression of a man who knows beforehand that everything will go wrong, and is not, indeed, displeased at this being so. The uncombed wisps of hairs sticking out straight from his head behind, and the hurriedly brushed locks in front, seemed to suggest this with a peculiar eloquence.
 
 He went on into the next room, and the querulous bass notes of his _ voice were at once audible there.
 
@@ -14960,7 +15022,8 @@ WoASR? A NiD* PB EcA‘CUOE 609
 
 The hussars remained for about an hour in the same spot. The cannons began firing. Count Osterman, with his suite behind the squadron, rode up; he stopped to say a word to the colonel of the regiment, and rode off to the cannons on the hill.
 
-After Osterman had ridden away, the command rang out among the Ublans, “Form in column; make ready to charge!” The infantry in front parted in two to let the cavalry pass through. The Uhlans galloped off, the streamers on their lances waving, and trotted downhill towards the French cavalry, who came into sight below on the left.
+After Osterman had ridden away, the command rang out among the
+Ublans, “Form in column; make ready to charge!” The infantry in front parted in two to let the cavalry pass through. The Uhlans galloped off, the streamers on their lances waving, and trotted downhill towards the French cavalry, who came into sight below on the left.
 
 As soon as the Uhlans had started downhill, the hussars received the order to ride off uphill to cover the battery. Just as the hussars were moving into the place of the Uhlans, there came fiying from the outposts some cannon-balls, hissing and whistling out of the distance, and hitting nothing.
 
@@ -15057,7 +15120,8 @@ She crossed herself, bowed to the ground, and when she did not follow, simply pr
 
 During the week she spent in this way, that feeling grew stronger with every day. And the joy of “communication,” as Agrafena Ivanoyna liked to call taking the Communion, seemed to her so great that she fancied she could not live till that blissful Sunday.
 
-But the happy day did come. And when on that memorable Sunday Natasha returned from the Sacrament wearing a white muslin dress, for the first time for many months she felt at peace, and not oppressed by the life that lay before her.
+But the happy day did come. And when on that memorable Sunday
+Natasha returned from the Sacrament wearing a white muslin dress, for the first time for many months she felt at peace, and not oppressed by the life that lay before her.
 
 The doctor came that day to see Natasha, and gave directions for the powders to be continued that he had begun prescribing a fortnight ago. “She must certainly go on taking them morning and evening,” he said, with visible and simple-hearted satisfaction at the success of his treatment. “Please, don’t forget them. You may set your mind at rest, countess,” the doctor said playfully, as he deftly received the gold in the hollow of his palm. “She will soon be singing and dancing again. The last medicine has done her great, great good. She is very much better.”
 
@@ -15097,7 +15161,8 @@ before the altar screen; with his thumb held out apart from the rest, he pulled 
 
 “For the world of angels and the souls of all spiritual beings who live above us,” prayed Natasha.
 
-When they prayed for the army, she thought of her brother and Denisov. When they prayed for all travelling by sea and by land, she thought of Prince Andrey, and prayed for him, and prayed that God would forgive her the wrong she had done him. When they prayed for all who love us, she prayed for all her family, her father and mother, and Sonya—for the first time feeling all the shortcomings in her behaviour to them, and all the strength of her own love for them. When they prayed for those who hate us, she tried to think of enemies, to pray for them. She reckoned as enemies all her father’s creditors, and every one who had business relations with him; and always at the thought of enemies who hated her she thought of Anatole, who had done her so cruel an injury, and though he had not hated her, she prayed gladly for him, as an enemy. It was only at her prayers that she felt able to think calmly and clearly either of Prince Andrey or of Anatole, with a sense that her feelings for them were as nothing compared with her feeling of worship and awe of God. When they prayed for the Imperial family and the Synod, she bowed and crossed herself more devoutly than ever, telling herself that if she did not comprehend, she could not doubt, and anyway loved the Holy Synod and prayed for it.
+When they prayed for the army, she thought of her brother and
+Denisov. When they prayed for all travelling by sea and by land, she thought of Prince Andrey, and prayed for him, and prayed that God would forgive her the wrong she had done him. When they prayed for all who love us, she prayed for all her family, her father and mother, and Sonya—for the first time feeling all the shortcomings in her behaviour to them, and all the strength of her own love for them. When they prayed for those who hate us, she tried to think of enemies, to pray for them. She reckoned as enemies all her father’s creditors, and every one who had business relations with him; and always at the thought of enemies who hated her she thought of Anatole, who had done her so cruel an injury, and though he had not hated her, she prayed gladly for him, as an enemy. It was only at her prayers that she felt able to think calmly and clearly either of Prince Andrey or of Anatole, with a sense that her feelings for them were as nothing compared with her feeling of worship and awe of God. When they prayed for the Imperial family and the Synod, she bowed and crossed herself more devoutly than ever, telling herself that if she did not comprehend, she could not doubt, and anyway loved the Holy Synod and prayed for it.
 
 When the litany was over, the deacon crossed his stole over his breast and pronounced:
 
@@ -15149,7 +15214,8 @@ And in the fifth verse of the same chapter: “And there was given unto him a mo
 
 If the French alphabet is treated like the Hebrew system of enumeration, by which the first ten letters represent the units, and the next the tens, and so on, the letters have the following value: —
 
-aimee fe hath «bow nse pi gucdte'ss “bes al: eves Iwi yore I 23456789 10 20 30 40 50 60 70 80 90 100 TIO 120 130 140 150 160
+aimee fe hath «bow nse pi gucdte'ss “bes al: eves Iwi yore
+I 23456789 10 20 30 40 50 60 70 80 90 100 TIO 120 130 140 150 160
 
 Turning out the words l’empereur Napoléon into ciphers on this system, it happens that the sum of these numbers equals 666, and Napoleon is thereby seen to be the beast prophesied in the Apocalypse. Moreover, working out in the same way the words quarante-deux, that is, the term for which the beast was permitted to continue, the sum of these numbers again equals 666, from which it is deduced that the terms of Napoleon’s power had come in 1812, when the French Emperor reached his fortysecond year. This prophecy made a great impression on Pierre. He frequently asked himself what would put an end to the power of the beast, that is, of Napoleon; and he tried by the same system of turning letters into figures, and reckoning them up to find an answer to this question.
 He wrote down as an answer, l’empereur Alexandre? La nation russe?
@@ -15630,7 +15696,8 @@ But she had no notion of the significance of this war, which seemed to her exact
 
 “J write to you in Russian, my sweet friend,” Julie wrote, “because I feel a hatred for all the French and for their language too; I can’t bear to hear it spoken. . . . In Moscow we are all wild with enthusiasm for our adored Emperor.
 
-“My poor husband is enduring hardships and hunger in wretched Jewish taverns, but the news I get from him only increases my ardour.
+“My poor husband is enduring hardships and hunger in wretched
+Jewish taverns, but the news I get from him only increases my ardour.
 
 “You have doubtless heard of the heroic action of Raevsky, who embraced his two sons and said, ‘We will die together, but we will not flinch!’ And though the enemy were twice as strong, we did not in fact flinch. We kill time here as best we can; but in war, as in war. Princess Alina and Sophie spend whole days with me, and we, unhappy widows of living husbands, have delightful talks over scraping lint. We only want you, my darling, to make us complete,” etc., etc.
 
@@ -15642,7 +15709,8 @@ On the first of August a second letter came from Prince Andrey. In his first let
 
 At dinner that day, on Dessalle’s observing that he had heard that the French had already entered Vitebsk, the old prince recollected Prince Andrey’s letter.
 
-“T have heard from Prince Andrey to-day,” he said to Princess Marya; “have you read the letter?”
+“T have heard from Prince Andrey to-day,” he said to Princess
+Marya; “have you read the letter?”
 
 “No, mon peére,” the princess answered timidly. She could not possibly have read the letter, of which indeed she had not heard till that instant.
 
@@ -15679,7 +15747,8 @@ Dessalle looked in amazement at the prince, who was talking of the Niemen, when 
 
 “When the snows thaw they’ll drown in the marshes of Poland. It’s only that they can’t see it,” said the old prince, obviously thinking of the campaign of 1807, which seemed to him so recent. ‘““Bennigsen ought to have entered Prussia earlier, and things would have taken quite anotherturn?. );:.:!.”7
 
-“But, prince!” said Dessalle timidly, “the letter speaks of Vitebsk act”
+“But, prince!” said Dessalle timidly, “the letter speaks of
+Vitebsk act”
 
 “Ah, the letter? Yes, . . .” said the prince, with displeasure. “Yes ... yes...” His face suddenly assumed a gloomy expression. He paused, “Yes, he writes, the French have been beaten. On what river was it?”
 
@@ -15775,7 +15844,8 @@ _His daughter put chintz-covered, down pillows under him and behind his back. Hi
 
 “There, there, women’s fuss! Women folk, women folk!” said Alpatitch, puffing and talking rapidly, just as the old prince used to talk. He sat down in the gig, giving the counting-house clerk his last directions about the work to be done in the fields; and then dropping his imitation of the prince, Alpatitch took his hat off his bald head and crossed himself three times,
 
-“If there’s anything ... you turn back, Yakov Alpatitch; for Christ’s sake, think of us,” his wife called to “him, alluding to the rumours of war and of the enemy near.
+“If there’s anything ... you turn back, Yakov Alpatitch; for
+Christ’s sake, think of us,” his wife called to “him, alluding to the rumours of war and of the enemy near.
 
 “Ah, these women and their fuss!” Alpatitch muttered to himself as he drove off, looking about him at the fields. He saw rye turning yellow, thick oats still green, and here and there patches still black, where they were only just beginning the second ploughing. Alpatitch drove on, admiring the crop of corn, singularly fine that season, staring at the rye fields, in some of which reaping was already beginning, meditating like a true husbandman on the sowing and the harvest, and wondering whether he had forgotten any of the prince’s instructions. He stopped twice to feed his horses on the way, and towards the evening of the 4th of August reached the town.
 
@@ -16128,7 +16198,8 @@ I have known him a long while.”
 
 “They do say,” observed the ‘‘man of great abilities,” who had not acquired a courtier’s tact, “that his excellency even made it an express condition that the Emperor himself should not be with the army.”
 
-He had hardly uttered the words when Anna Pavlovna and Prince Vassily simultaneously turned their backs on him, and looked mournfully at one another, with a sigh at his naiveté.
+He had hardly uttered the words when Anna Pavlovna and Prince
+Vassily simultaneously turned their backs on him, and looked mournfully at one another, with a sigh at his naiveté.
 
 VII
 
@@ -16297,7 +16368,8 @@ Unconsciously imitating her father, she tried to speak more by signs, as he spok
 
 ‘“‘And I was wishing, wishing for his death!” thought Princess Marya,
 
-He paused, “Thanks ... to you... child, dear one! for all, for all . . . forgive ... thanks! ... forgive! ... thanks! .. .” And tears flowed
+He paused,
+“Thanks ... to you... child, dear one! for all, for all . . . forgive ... thanks! ... forgive! ... thanks! .. .” And tears flowed
 
 from his eyes. “Call Andryusha,” he said suddenly, and a look of childish and deprecating misgiving came into his face at the question. He seemed to be himself aware that his question had no meaning. So at least it seemed to Princess Marya.
 
@@ -16456,7 +16528,8 @@ The sun was setting, and the slanting rays lighted up the room through the open 
 
 “Ves, now you can admire the sunset at your ease! He is not here, and there is no one to hinder you,” she said to herself, and sinking into a chair, she let her head fall on the window-sill.
 
-Some one spoke her name in a soft and tender voice from the garden and kissed her on the head. She looked up. It was Mademoiselle Bourienne in a black dress and pleureuses. She softly approached Princess Marya, kissed her with a sigh, and promptly burst into tears. Princess Marya looked round at her. All her old conflicts with her, her jealousy of her, recurred to Princess Marya’s mind. She remembered too that he had changed of late to Mademoiselle Bourienne, could not bear the sight of her, and therefore how unjust had been the censure that she had in her heart passed upon her. “Yes, and is it for me, for me, after desiring his death, to pass judgment on any one?” she thought.
+Some one spoke her name in a soft and tender voice from the garden and kissed her on the head. She looked up. It was Mademoiselle
+Bourienne in a black dress and pleureuses. She softly approached Princess Marya, kissed her with a sigh, and promptly burst into tears. Princess Marya looked round at her. All her old conflicts with her, her jealousy of her, recurred to Princess Marya’s mind. She remembered too that he had changed of late to Mademoiselle Bourienne, could not bear the sight of her, and therefore how unjust had been the censure that she had in her heart passed upon her. “Yes, and is it for me, for me, after desiring his death, to pass judgment on any one?” she thought.
 
 Princess Marya pictured vividly to herself Mademoiselle Bourienne’s position, estranged from her of late, though dependent on her, and living among strangers. And she felt sorry for her. She looked at her in gentle inquiry and held out her hand to her. Mademoiselle Bourienne at once began kissing her hand with tears and talking of the princess’s sorrow, making herself a partner in that sorrow. She said that her. only consolation in her sorrow was that the princess permitted her to share it with her. She said that all their former misunderstandings must sink into nothing before their great sorrow: that she felt herself guiltless in regard to every one, and that ke from above saw her love and gratitude. The princess heard her without heeding her words, though she looked at her now and then and listened to the sound of her voice.
 
@@ -16489,7 +16562,8 @@ ee Marya read the document and her face worked with tearless sobs.
 
 With the proclamation in her hand, Princess Marya got up from the window, and with a pale face walked out of the room into Prince Andrey’s former study.
 
-“Dunyasha! send Alpatitch to me, Dronushka, or somebody!” said Princess Marya. “And tell Amalya Karlovna not to come to me,” she added, hearing Mademoiselle Bourienne’s voice. “To set off at once! as quick as possible!” said Princess Marya, appalled at the idea that she might be left in the power of the French.
+“Dunyasha! send Alpatitch to me, Dronushka, or somebody!” said
+Princess Marya. “And tell Amalya Karlovna not to come to me,” she added, hearing Mademoiselle Bourienne’s voice. “To set off at once! as quick as possible!” said Princess Marya, appalled at the idea that she might be left in the power of the French.
 
 “That Prince Andrey should know that she was in the power of the French! That she, the daughter of Prince Nikolay Andreitch Bolkonsky, should stoop to ask General Rameau to grant her his protection, and should take advantage of his good offices.” The idea appalled her, made her shudder and turn crimson. She felt a rush of vindictive wrath and pride of which she had had no conception. All the bitterness, and still more the humiliation of her position rose vividly to her imagination.
 “They, the French, would take up their quarters in the house: M. le Général Rameau would occupy Prince Andrey’s study; would amuse himself by looking through and reading his letters and papers; Mademoiselle Bourienne would do the honours of Bogutcharovo; I should be given a room as.a favour; the soldiers would break open my father’s newly dug grave to take his crosses and decorations; they would tell me of their victories over the Russians, would affect hypocritical sympathy with my grief, . . .” thought Princess Marya, thinking not the thoughts natural to her, but feeling it a duty to think as her father and brother would have done. To her personally it did not matter where she stayed and what happened to her, but, at the same time, she felt herself the representative of her dead father and Prince Andrey. Unconsciously she thought their thoughts and felt their feelings. What they would have said, what they would have done now, she felt it incumbent upon her to
@@ -16515,7 +16589,8 @@ They were silent.
 
 “Dronushka, Alpatitch has gone off somewhere, I have no one to turn to. Is it true, as I’m told, that it is impossible for me to go away?”
 
-“Why shouldn’t you go away, your excellency? You can go,” said Dron.
+“Why shouldn’t you go away, your excellency? You can go,” said
+Dron.
 
 “T have been told there is danger from the enemy. My good friend, I can do nothing, I know nothing about it, I have nobody. I want to set off without fail to-night or to-morrow morning early.”
 
@@ -16875,7 +16950,8 @@ But Sonya? And his promise? And that was why it made Rostov angry to be rallied 
 
 XV
 
-On receiving the chief command of the army, Kutuzov remembered Prince Andrey and sent him a summons to headquarters.
+On receiving the chief command of the army, Kutuzov remembered
+Prince Andrey and sent him a summons to headquarters.
 
 Prince Andrey reached Tsarevo-Zaimishtche on the very day and at the very hour when Kutuzov was making his first inspection of the troops. Prince Andrey stopped in the village at the house of the priest, where the commander-in-chief’s carriage was standing, and sat down on a bench at the gate to await his highness, as every one now called Kutuzov. From the plain beyond the village came the sounds of regimental music, and the roar of a vast multitude, shouting ‘““Hurrah!” to the new commander-in-chief. At the gate, some ten paces from Prince Andrey, stood two orderlies, a courier, and a butler, taking advantage of their master’s absence to enjoy the fine weather. A swarthy, little lieutenantcolonel of hussars, his face covered with bushy moustaches and whiskers, rode up to the gate, and glancing at Prince Andrey asked whether his highness were putting up here and whether he would soon be back.
 
@@ -17205,7 +17281,8 @@ To divert his mind that day, Pierre drove out to the village of Vorontsovo, to l
 
 ‘‘As soon as Leppich is ready, get together a crew for his car consisting of thoroughly trustworthy and intelligent men, and send a courier to General Kutuzov to prepare him for it. I have mentioned it to him. Impress upon Leppich, please, to take careful note where he descends the first time, that he may not go astray and fall into the hands of the enemy. It is essential that he should regulate his movements in accordance with the movements of the commander-in-chief.”
 
-On his way home from Vorontsovo, Pierre drove through Bolotny Square, and seeing a crowd at Lobnoye Place, stopped and got out of his chaise. The crowd were watching the flogging of a French cook, accused of being a spy. The flogging was just over, and the man who had admin-
+On his way home from Vorontsovo, Pierre drove through Bolotny
+Square, and seeing a crowd at Lobnoye Place, stopped and got out of his chaise. The crowd were watching the flogging of a French cook, accused of being a spy. The flogging was just over, and the man who had admin-
 
 WrAcR? A NeDs P EA, CoE 703
 
@@ -17368,7 +17445,8 @@ But the doctor interrupted, and moved toward his gig.
 “I would have shown you the way, but by God, you see” (the doctor made a significant gesture), “I’m racing to the commander of the corps.
 We’re in such a fix, you see . . . you know, count, there’s to be a battle to-morrow; with a hundred thousand troops, we must reckon on twenty thousand wounded at least; and we haven’t the stretchers, nor beds, nor attendants, nor doctors for six thousand. There are ten thousand carts; but we want other things; one must manage as one can.”
 
-The strange idea that of those thousands of men, alive and well, young and old, who had been staring with such light-hearted amusement at his hat, twenty thousand were inevitably doomed to wounds and death (perhaps the very men whom he had seen) made a great impression on Pierre.
+The strange idea that of those thousands of men, alive and well, young and old, who had been staring with such light-hearted amusement at his hat, twenty thousand were inevitably doomed to wounds and death (perhaps the very men whom he had seen) made a great impression on
+Pierre.
 
 “They will die, perhaps, to-morrow; how can they think of anything but death?” And suddenly, by some latent connection of ideas, he saw a vivid picture of the hillside of Mozhaisk, the carts of wounded men, the chimes, the slanting sunshine, and the singing of the cavalry regiment.
 
@@ -17451,7 +17529,8 @@ their shakoes off and their muskets lowered. Behind the infantry came the sounds
 
 Soldiers and peasants came running down bareheaded to meet it, overtaking Pierre.
 
-“They are bringing the Holy Mother! Our defender . . . the Holy Mother of Iversky! .. .”
+“They are bringing the Holy Mother! Our defender . . . the Holy
+Mother of Iversky! .. .”
 “The Holy Mother of Smolensk . . .”’ another corrected.
 
 The militiamen who had been in the village and those who had been working at the battery, flinging down their spades, ran to meet the procession. The battalion marching along the dusty road was followed by priests in church robes, a little old man in a hood with attendant deacons and choristers. Behind them came soldiers and officers bearing a huge holy picture, with tarnished face in a setting of silver. This was the holy ikon that had been brought away from Smolensk, and had accompanied the army ever since. Behind, before, and all around it, walked or ran crowds of soldiers with bared heads, bowing to theearth.
@@ -17887,7 +17966,8 @@ This disposition, of which the French speak with enthusiasm, and other historian
 
 “At the same time General Pernetti, in command of the artillery of the 1st corps, with thirty cannons of Compans’s division, and all the howitzers of Desaix and Friant’s division, will move forward, open fire, and shower shells on the enemy’s battery, against which there will be at once in action:
 
-24 cannons of the artillery of the Guards, 30 cannons of Compans’s division, and 8 cannons of Friant and Desaix’s division In all 62 cannons.
+24 cannons of the artillery of the Guards, 30 cannons of Compans’s division, and 8 cannons of Friant and Desaix’s division
+In all 62 cannons.
 
 “General Fouché, in command of the artillery of the 3rd corps, will place all the sixteen howitzers of the 3rd and 8th corps at the flanks of the battery, told off to bombard the left fortification, making forty guns in all aimed against it. /
 
@@ -18337,7 +18417,8 @@ XXXIV
 
 NAPOLEON’S generals, Davoust, Ney, and Murat, who were close to that region of fire, and sometimes even rode into it, several times led immense masses of orderly troops into that region. But instead of what had invariably happened in all their previous battles, instead of hearing that the enemy were in flight, the disciplined masses of troops came back in undisciplined, panic-stricken crowds. They formed them in good order again, but their number was steadily dwindling. In the middle of the day Murat sent his adjutant to Napoleon with a request for reinforcements.
 
-Napoleon was sitting under the redoubt, drinking punch, when Murat’s adjutant galloped to him with the message that the Russians would be routed if his majesty would let them have another division.
+Napoleon was sitting under the redoubt, drinking punch, when
+Murat’s adjutant galloped to him with the message that the Russians would be routed if his majesty would let them have another division.
 
 “Reinforcements?” said Napoleon, with stern astonishment, staring, as though failing to comprehend his words, at the handsome, boyish adjutant, who wore his black hair in floating curls, like Murat’s own.
 “Reinforcements!” thought Napoleon. “How can they want reinforcements when they have half the army already, concentrated against one weak, unsupported flank of the Russians?”
@@ -18653,7 +18734,8 @@ An adjutant came to say that by the Emperor’s orders two hundred guns had been
 
 “Sire?” repeated the adjutant, who had not caught the words.
 
-“They want even more!” Napoleon croaked hoarsely, frowning, “Well, let them have it then.”
+“They want even more!” Napoleon croaked hoarsely, frowning,
+“Well, let them have it then.”
 
 Already, without orders from him, what he did not really want was being done, and he gave the order to do it simply because he thought the order was expected of him. And he passed back again into his old _ artificial world, peopled by the phantoms of some unreal greatness, and again (as a horse running in a rolling wheel may imagine it is acting on its own account) he fell back into submissively performing the cruel, gloomy, irksome, and inhuman part destined for him.
 
@@ -18723,7 +18805,8 @@ Pe ARYL Ee Ve N
 
 I
 
-OR THE human mind the absolute continuity of motion is incon-Beare. The laws of motion of any kind only become comprehensible to man when he examines units of this motion, arbitrarily selected.
+OR THE human mind the absolute continuity of motion is incon-
+Beare. The laws of motion of any kind only become comprehensible to man when he examines units of this motion, arbitrarily selected.
 But at the same time it is from this arbitrary division of continuous motion into discontinuous units that a great number of human errors proceeds.
 
 We all know the so-called sophism of the ancients, proving that Achilles would never overtake the tortoise, though Achilles walked ten times as fast as the tortoise As soon as Achilles passes over the space separating him from the tortoise, the tortoise advances one-tenth of that space:
@@ -19102,7 +19185,9 @@ This letter was brought to Pierre’s house at the time when he was on the field
 
 Vill
 
-At the end of the day of Borodino, Pierre ran for a second time from Raevsky’s battery, and with crowds of soldiers crossed the ravine on the ' way to Knyazkovo. There he reached an ambulance tent, and seeing
+At the end of the day of Borodino, Pierre ran for a second time from
+Raevsky’s battery, and with crowds of soldiers crossed the ravine on the
+' way to Knyazkovo. There he reached an ambulance tent, and seeing
 
 784 WAR AND PBA CE
 
@@ -19215,9 +19300,11 @@ The troops were marching out, leaving tens of thousands of wounded behind. The w
 
 x
 
-On the 30th Pierre returned to Moscow. Almost at the city gates he was met by an adjutant of Count Rastoptchin’s. pee “Why, we have been looking for you everywhere,” said the adjutant.
+On the 30th Pierre returned to Moscow. Almost at the city gates he was met by an adjutant of Count Rastoptchin’s. pee
+“Why, we have been looking for you everywhere,” said the adjutant.
 
-788 WAR AND PEACE “The count urgently wants to see you. He begs you to come to him at once on very important business.” Instead of going home, Pierre hailed a cab-driver and drove to the governor’s. :
+788 WAR AND PEACE
+“The count urgently wants to see you. He begs you to come to him at once on very important business.” Instead of going home, Pierre hailed a cab-driver and drove to the governor’s. :
 
 Count Rastoptchin had only that morning arrived from his summer villa at Sokolniky. The ante-room and waiting-room in the count’s house were full of officials, who had been summoned by him, or had come to him for instructions. Vassiltchekov and Platov had already seen the count, and informed him that the defence of Moscow was out of the question, and the city would be surrendered. Though the news was being concealed from the citizens, the heads of various departments and officials of different kinds knew that Moscow would soon be in the hands of the enemy, just as Count Rastoptchin knew it. And all of them to escape personal responsibility had come to the governor to inquire how to act in regard to the offices in their charge.
 
@@ -20075,7 +20162,8 @@ But meanwhile fearful screams, coming from an immense crowd, were heard near the
 XXII
 
 THE town itself meanwhile was deserted. There was scarcely a creature in the streets. The gates and the shops were all closed; here and there near pot-houses could be heard solitary shouts or drunken singing. No one was driving in the streets, and footsteps were rarely heard. Povarsky Street was perfectly still and deserted. In the immense courtyard of the Rostovs’ house a few wisps of straw were lying about, litter out of the waggons that had gone away, and not a man was to be seen. In the Rostovs’ house—abandoned with all its wealth—there were two persons in the great drawing-room. These were the porter, Ignat, and the little page, Mishka, the grandson of Vassilitch, who had remained in Moscow with his grandfather. Mishka had opened the clavichord, and was strumming with one finger. The porter, with his arms akimbo and a gleeful smile on his face, was standing before the great looking-glass.
-“That’s fine, eh, Uncle Ignat?” said the boy, beginning to bang with both hands at once on the keys. , Ed “Ay, ay!” answered Ignat, admiring the broadening grin on his visage in the glass. ;
+“That’s fine, eh, Uncle Ignat?” said the boy, beginning to bang with both hands at once on the keys. , Ed
+“Ay, ay!” answered Ignat, admiring the broadening grin on his visage in the glass. ;
 “Shameless fellows! Shameless, upon my word!” they heard behind them the voice of Mavra Kuzminishna, who had softly entered. “The fat-faced fellow grinning at himself! So this is what you are at! It’s not
 
 820 W PAROE Ae NODS Per eA eE
@@ -20351,7 +20439,8 @@ For several seconds, while the young man was taking up his position on the step,
 
 Rastoptchin, waiting for him to be on the spot he had directed, scowled, and passed his hand over his face.
 
-“Lads!” he said, with a metallic ring in his voice, “this man, Vereshtchagin, is the wretch by whose doing Moscow is lost.”
+“Lads!” he said, with a metallic ring in his voice, “this man,
+Vereshtchagin, is the wretch by whose doing Moscow is lost.”
 
 The young man in the fox-lined coat stood in a resigned pose, clasping his hands together in front of his body, and bending a little forward.
 His wasted young face, with its look of hopelessness and the hideous disfigurement of the half-shaven head, was turned downwards. At the count’s first words he slowly lifted his head and looked up from below at
@@ -20487,7 +20576,8 @@ Nothing more stirred behind the barricade, and the French infantry soldiers with
 Murat was informed that the way had been cleared. The French entered the gates, and began pitching their camp on Senate-house Square.
 The soldiers flung the chairs out of the windows of the Senate-house into the square, and began making fires.
 
-Other detachments marched across the Kremlin and encamped in Moroseyka, Lubyanka, and Pokrovka. Others pitched their camps in Vosdvizhenka, Znamenka, Nikolskaya, and Tverskaya. Not finding citizens to entertain them, the French everywhere bivouacked as in a camp pitched in a town, instead of quartering themselves on the houses.
+Other detachments marched across the Kremlin and encamped in
+Moroseyka, Lubyanka, and Pokrovka. Others pitched their camps in Vosdvizhenka, Znamenka, Nikolskaya, and Tverskaya. Not finding citizens to entertain them, the French everywhere bivouacked as in a camp pitched in a town, instead of quartering themselves on the houses.
 
 Tattered, hungry, and exhausted, as they were, and dwindled to onethird their original numbers, the French soldiers yet entered Moscow in good discipline. It was a harassed and exhausted, yet still active and menacing army. But it was an army only up to the moment when the soldiers of the army dispersed all over the town. As soon as the soldiers began to disperse about the wealthy, deserted houses, the army was lost for ever, and in its place was a multitude of men, neither citizens nor
 soldiers, but something nondescript between, known as marauders. When |
@@ -20567,7 +20657,8 @@ There now, if you please, sir, . . .” Gerasim was saying, cautiously trying to
 “That’s not the thing, str. You come into your room and rest a little.
 Let me have the pistol now.”
 
-“Away, base slave! Dou’t touch me! Do you see?” screamed Makar Alexyevitch, brandishing the pistol. “Run them down!”
+“Away, base slave! Dou’t touch me! Do you see?” screamed Makar
+Alexyevitch, brandishing the pistol. “Run them down!”
 
 “Take hold!” Gerasim whispered to the porter.
 
@@ -20796,7 +20887,8 @@ Eh, M. Pierre?” he said, warming up. “Another glass.”
 
 Pierre again emptied his glass, and filled himself a third.
 
-“OQ women! women!” and the captain, gazing with moist eyes at Pierre, began talking of love and his adventures with the fair sex. They were very numerous, as might readily be believed, judging from the officer’s conceited, handsome face and the eager enthusiasm with which he talked of women. Although all Ramballe’s accounts of his love affairs were characterised by that peculiar nastiness in which the French find the unique charm and poetry of love, the captain told his stories with
+“OQ women! women!” and the captain, gazing with moist eyes at
+Pierre, began talking of love and his adventures with the fair sex. They were very numerous, as might readily be believed, judging from the officer’s conceited, handsome face and the eager enthusiasm with which he talked of women. Although all Ramballe’s accounts of his love affairs were characterised by that peculiar nastiness in which the French find the unique charm and poetry of love, the captain told his stories with
 
 WARS ACNe DPS E AIC E 849
 
@@ -21058,7 +21150,8 @@ With a swift but circumspect movement, Natasha came nearer, still kneeling, and 
 
 “T love you,” said Prince Andrey.
 
-SVOTeIVe. 5.5, 5" “Forgive what?” asked Prince Andrey.
+SVOTeIVe. 5.5, 5"
+“Forgive what?” asked Prince Andrey.
 “Forgive me for what I di . . . id,’ Natasha murmured in a hardly
 
 audible, broken whisper, and again and again she softly put her lips to his hand.
@@ -21103,7 +21196,8 @@ had sensibly increased during the night. Moscow was on fire at various points. T
 
 Pierre’s way lay across a side street to Povarsky, and from there across Arbaty to the chapel of Nikola Yavlenny, where he had long before in his fancy fixed on the spot at which the deed ought to be done.
 Most of the houses had their gates and shutters closed. The streets and lanes were deserted; there was a smell of burning and smoke in the air.
-Now and then he met Russians with uneasy and timid faces, and Frenchmen with a look of the camp about them, walking in the middle — of the road. Both looked at Pierre with surprise. Apart from his great height and stoutness, and the look of gloomy concentration and suffering in his face and whole figure, Russians stared at Pierre because they could not make out to what class he belonged. Frenchmen looked after him with surprise, because, while all other Russians’stared timidly and inquisitively at them, Pierre walked by without noticing them. At the gates of a house, three Frenchmen, disputing about something with some Russians, who did not understand their meaning, stopped Pierre to ask whether he knew French.
+Now and then he met Russians with uneasy and timid faces, and
+Frenchmen with a look of the camp about them, walking in the middle — of the road. Both looked at Pierre with surprise. Apart from his great height and stoutness, and the look of gloomy concentration and suffering in his face and whole figure, Russians stared at Pierre because they could not make out to what class he belonged. Frenchmen looked after him with surprise, because, while all other Russians’stared timidly and inquisitively at them, Pierre walked by without noticing them. At the gates of a house, three Frenchmen, disputing about something with some Russians, who did not understand their meaning, stopped Pierre to ask whether he knew French.
 
 Pierre shook his head and walked on. In another lane a sentinel, on guard by a green caisson, shouted at him, and it was only at the repetition of his menacing shout, and the sound of his picking up his gun, that Pierre grasped that he ought to have passed the street on the other side. He heard and saw nothing around him. With haste and horror he bore within him his intention as something strange and fearful to him, fearing—from the experience of the previous night—to lose it. But Pierre was not destined to carry his design in safety to the spot to which he was bending his steps. Moreover, if he had not been detained on the road, his design could not have been carried out, because Napoleon had four hours earlier left the Dorogomilov suburb, and crossed Arbaty to the Kremlin; and he was by then sitting in the royal study in the Kremlin palace in the gloomiest temper, giving circumstantial orders for immediately extinguishing the fires, preventing pillage, and reassuring the inhabitants. But Pierre knew nothing of that; entirely engrossed in what lay before him, he was suffering the anguish men suffer when they persist in undertaking a task impossible for them—not from its inherent difficulties, but from its incompatibility with their own nature.
 He was tortured by the dread that he would be weak at the decisive moment, and so would lose his respect for himself.
@@ -21176,7 +21270,8 @@ masses, there drawing out and lighted up by gleaming sparks; and the flames—he
 
 scales over the walls; the sense of the heat and smoke and rapidity of movement, all produced on Pierre the usual stimulating effect of a conflagration. That effect was particularly strong on Pierre, because all at once, at the sight of the fire, he felt himself set free from the ideas weighing upon him. He felt young, gay, ready, and resolute. He ran round the lodge ou the side of the house, and was about to run into that part which was still standing, when he heard several voices shouting immediately above his head, followed by the crash and bang of something heavy falling close by.
 
-Pierre looked round, and saw at the windows of the house some French soldiers, who had just dropped out a drawer of a chest, filled with some metallic objects. Some more French soldiers standing below went up to the drawer.
+Pierre looked round, and saw at the windows of the house some
+French soldiers, who had just dropped out a drawer of a chest, filled with some metallic objects. Some more French soldiers standing below went up to the drawer.
 
 “Well, what does that fellow want?” one of the French soldiers shouted, referring to Pierre.
 
@@ -21188,7 +21283,8 @@ Pierre looked round, and saw at the windows of the house some French soldiers, w
 
 “Where is it?” asked Pierre.
 
-“This way!” the French soldier shouted to him from the window ‘pointing to the garden behind the house. “Wait, I’ll come down.”
+“This way!” the French soldier shouted to him from the window
+‘pointing to the garden behind the house. “Wait, I’ll come down.”
 
 And in a minute the Frenchman, a black-eyed fellow, with a patch on his cheek, in his shirt-sleeves, did in fact jump out of a window on the ground floor, and slapping Pierre on the shoulder, he ran with him to the garden. “Make haste. you fellows,” he shouted to his comrades, “‘it’s beginning to get hot.’’ Running behind the house to a sanded path, the Frenchman pulled Pierre by the arm, and pointed out to him a circular space. Under a garden seat lay a girl of three years old, in a pink frock.
 
@@ -22092,7 +22188,8 @@ After a short pause, Platon got up.
 
 “Eh?” said Platon (he was already half asleep). “Recited? I prayed to God..Don’t you pray, too?”
 
-“Yes, I do,” said Pierre. “But what was it you said—Frola and Lavra?”
+“Yes, I do,” said Pierre. “But what was it you said—Frola and
+Lavra?”
 
 “Eh, to be sure,” Platon answered quickly. “They’re the horses’ saints. One must think of the poor beasts, too,” he said. “Why, the little
 
@@ -22613,7 +22710,8 @@ The deserter made no reply to these words, and with a resolute air mounted his h
 
 928 W ARAN DSP EAS Cer
 
-the smouldering camp-fires. On the open copse on Count Orlov-Denisov’s right our columns ought to have been visible. Count Orlov-Denisov looked in that direction; but although they could have been seen even if a long distance away, these columns were not in sight.
+the smouldering camp-fires. On the open copse on Count Orlov-
+Denisov’s right our columns ought to have been visible. Count Orlov-Denisov looked in that direction; but although they could have been seen even if a long distance away, these columns were not in sight.
 Count Orlov-Denisov fancied, and his adjutant, who was extremely long-sighted, confirmed the idea, that they were beginning to move in the French camp.
 
 “Oh, of course it’s too late,” said Count Orlov, staring at the camp.
@@ -22727,7 +22825,8 @@ tinually being issued by him from the time he entered Moscow to the time he left
 
 IX
 
-On the military side, immediately on entering Moscow, Napoleon gives General Sebastiani strict orders to keep a watch on the movements of the Russian army, sends detachments along the various roads, and charges Murat to find Kutuzov. Then he gives careful instructions for the fortification of the Kremlin; then he makes a plan of the coming campaign over the whole map of Russia; that was'a work of genius, indeed. On the diplomatic side, Napoleon summons to his presence Captain Yakovlev, who had been robbed and reduced to rags and did not know how to get out of Moscow, expounds to him minutely his whole policy and his magnanimity; and after writing a letter to the Emperor Alexander, in which he considers it his duty to inform his friend and brother that Rastoptchin had performed his duties very badly in Moscow, he despatches Yakovlev with it to Petersburg.
+On the military side, immediately on entering Moscow, Napoleon gives General Sebastiani strict orders to keep a watch on the movements of the Russian army, sends detachments along the various roads, and charges Murat to find Kutuzov. Then he gives careful instructions for the fortification of the Kremlin; then he makes a plan of the coming campaign over the whole map of Russia; that was'a work of genius, indeed. On the diplomatic side, Napoleon summons to his presence
+Captain Yakovlev, who had been robbed and reduced to rags and did not know how to get out of Moscow, expounds to him minutely his whole policy and his magnanimity; and after writing a letter to the Emperor Alexander, in which he considers it his duty to inform his friend and brother that Rastoptchin had performed his duties very badly in Moscow, he despatches Yakovlev with it to Petersburg.
 
 Expounding his views and his magnanimity with equal minuteness to Tutolmin, he despatches that old man too to Petersburg to open negotiations.
 
@@ -23212,7 +23311,8 @@ Bolhovitinov told him all and paused, awaiting instructions. Toll was beginning 
 
 XVIII
 
-From that time up to the end of the campaign, all Kutuzov’s activity was limited to trying by the exercise of authority, by guile and by entreaties, to hold his army back from useless attacks, manceuvres, and skirmishes with the perishing enemy. Dohturov marched to Maley Yaroslavets, but Kutuzov lingered with the main army, and gave orders for the clearing of the Kaluga, retreat beyond which seemed to Kutuzov quite possible.
+From that time up to the end of the campaign, all Kutuzov’s activity was limited to trying by the exercise of authority, by guile and by entreaties, to hold his army back from useless attacks, manceuvres, and skirmishes with the perishing enemy. Dohturov marched to Maley
+Yaroslavets, but Kutuzov lingered with the main army, and gave orders for the clearing of the Kaluga, retreat beyond which seemed to Kutuzov quite possible.
 
 Everywhere Kutuzov retreated, but the enemy, without waiting for him to retire, fled back in the opposite direction.
 
@@ -23864,7 +23964,8 @@ xX
 ON reaching the hut in the wood, Petya found Denisov in the porch.
 He was waiting for Petya’s return in great uneasiness, anxiety, and vexation with himself for having let him go.
 
-“Thank God!” he cried. “Well, thank God!” he repeated, hearing Petya’s ecstatic account. “And, damn you, you have prevented my sleeping!” he added. “Well, thank God; now, go to bed. We can still get a nap before morning.”
+“Thank God!” he cried. “Well, thank God!” he repeated, hearing
+Petya’s ecstatic account. “And, damn you, you have prevented my sleeping!” he added. “Well, thank God; now, go to bed. We can still get a nap before morning.”
 
 “Yes ... no,” said Petya. “I’m not sleepy yet. Besides, I know what I am; if once I go to sleep, it will be all up with me. And besides, it’s not my habit to sleep before a battle.”’
 
@@ -24001,7 +24102,8 @@ dered, Dolohov got off his horse and went up to Petya, who lay motionless with o
 
 “I’m fond of sweet things. They are capital raisins, take them all,” came into his mind. And the Cossacks looked round in surprise at the sound like the howl of a dog, that Denisov uttered as he turned away, walked.to the fence and clutched at it.
 
-Among the Russian prisoners rescued by Denisov and Dolohov was Pierre Bezuhov.
+Among the Russian prisoners rescued by Denisov and Dolohov was
+Pierre Bezuhov.
 
 XII
 
@@ -24184,7 +24286,8 @@ XVI
 
 _ roasted to death by the camp-fires, while the Emperor, and kings, and dukes, still drove on with their stolen booty in fur cloaks and closed carriages. But in its essentials, the process of the flight and disintegration of the French army went on unchanged.
 
-From Moscow to Vyazma of the seventy-three thousands of the French army (not reckoning the Guards, who had done nothing but pillage all through the war), only thirty-six thousand were left, though only five thousand had been killed in battle. Here we have the first term of. a progression, by which the remaining terms are determined with mathematical exactness. The French army went on melting away and disappearing in the same ratio from Moscow to Vyazma, from Vyazma to Smolensk, from Smolensk to the Berezina, from the Berezina to Vilna, apart from the greater or less degree of cold, the pursuit and barring of the way, and all other conditions taken separately. After Vyazma, instead of three columns, the French troops formed a single mass, and so they marched on to the end. This is how Berthier wrote to the Emperor (and we know that generals feel it permissible to depart rather widely from the truth in describing the condition of their armies) :—
+From Moscow to Vyazma of the seventy-three thousands of the
+French army (not reckoning the Guards, who had done nothing but pillage all through the war), only thirty-six thousand were left, though only five thousand had been killed in battle. Here we have the first term of. a progression, by which the remaining terms are determined with mathematical exactness. The French army went on melting away and disappearing in the same ratio from Moscow to Vyazma, from Vyazma to Smolensk, from Smolensk to the Berezina, from the Berezina to Vilna, apart from the greater or less degree of cold, the pursuit and barring of the way, and all other conditions taken separately. After Vyazma, instead of three columns, the French troops formed a single mass, and so they marched on to the end. This is how Berthier wrote to the Emperor (and we know that generals feel it permissible to depart rather widely from the truth in describing the condition of their armies) :—
 
 “T think it my duty to report to your majesty the condition of the ‘various corps under my observation on the march the last two or three days. They are almost disbanded. Hardly a quarter of the men remain with the flags of their regiments; the rest wander off on their own account in different directions, trying to seek food and to escape discipline.
 All think only of Smolensk, where they hope to recover. During the last few days many soldiers have been observed to throw away their cartridges and muskets. In such a condition of affairs, whatever your further plans may be, the interests of your majesty’s service make it essential to muster the army at Smolensk, and to rid them of ineffectives,
@@ -25146,7 +25249,8 @@ But in January Savelitch came from Moscow, talked to him of the position of the 
 
 Villarsky was going to Moscow, and they agreed to make the journey together.
 
-During the whole period of his convalescence in Orel, Pierre had enjoyed the feeling of joyful freedom and life. But when he found himself on this journey on the open road, and saw hundreds of new faces, that feeling was intensified. During the journey he felt like a schoolboy in the holidays. All the people he saw—the driver, the overseer of the posting station, the peasants on the road, or in the village—all had a new significance for him. The presence and the observations of Villarsky, who was continually deploring the poverty and the ignorance and the backwardness of Russia, compared with Europe, only heightened Pierre’s pleasure in it. Where Villarsky saw deadness, Pierre saw the extraordinary mighty force of vitality, the force which sustained the life of that homogeneous, original, and unique people over that immense expanse of snow. He did not contest Villarsky’s opinions, and smiled gleefully, as he listened, appearing to agree with him as the easiest means of avoiding arguments which could lead to nothing,
+During the whole period of his convalescence in Orel, Pierre had enjoyed the feeling of joyful freedom and life. But when he found himself on this journey on the open road, and saw hundreds of new faces, that feeling was intensified. During the journey he felt like a schoolboy in the holidays. All the people he saw—the driver, the overseer of the posting station, the peasants on the road, or in the village—all had a new significance for him. The presence and the observations of Villarsky, who was continually deploring the poverty and the ignorance and the backwardness of Russia, compared with Europe, only heightened
+Pierre’s pleasure in it. Where Villarsky saw deadness, Pierre saw the extraordinary mighty force of vitality, the force which sustained the life of that homogeneous, original, and unique people over that immense expanse of snow. He did not contest Villarsky’s opinions, and smiled gleefully, as he listened, appearing to agree with him as the easiest means of avoiding arguments which could lead to nothing,
 
 XIV
 
@@ -25184,7 +25288,8 @@ XV
 
 AT the end of January Pierre arrived in Moscow and settled in the lodge of his mansion, as that had escaped the fire. He called on Count Rastoptchin and several acquaintances, and was intending in three days to set off to Petersburg. Every one was triumphant at victory; the ruined and reviving city was bubbling over with life. Every one was glad to see Pierre; cverybody was eager to see him, and to ask him about all he had seen. Pierre had a particularly friendly feeling towards every one he met. But unconsciously he was a little on his guard with people to: avoid fettering his freedom in any way. To all the questions put to him —important or trivial—whether they asked him where he meant to live, whether he were going to build, when he was starting for Petersburg, or whether he could take a parcel there for someone, he answered, “Yes,. very possibly,” “I dare say I may,” and so on.
 
-He heard that the Rostovs were in Kostroma, and the thought of Natasha rarely came to his mind, and when it did occur to him it was as. a pleasant memory of time long past. He felt himself set free, not only from the cares of daily life, but also from that feeling which, it seemed to him, he had voluntarily brought upon himself,
+He heard that the Rostovs were in Kostroma, and the thought of
+Natasha rarely came to his mind, and when it did occur to him it was as. a pleasant memory of time long past. He felt himself set free, not only from the cares of daily life, but also from that feeling which, it seemed to him, he had voluntarily brought upon himself,
 
 The third day after his arrival in Moscow he learnt from the Drubetskoys that Princess Marya was in Moscow. The death, the sufferings, and the last days of Prince Andrey had often engaged Pierre’s thoughts, and now recurred to him with fresh vividness. He heard at dinner that.
 Princess Marya was in Moscow, and living in her own house in Vosdviz~
@@ -25562,7 +25667,8 @@ Pierre looked into her eyes.
 
 She had hardly uttered the words, when Pierre leaped up, and with a face of consternation clutched at Princess Marya’s hand.
 
-“What makes you think so? You think I may hope? You think SOpR- ee
+“What makes you think so? You think I may hope? You think
+SOpR- ee
 
 “Ves, I think so,” said Princess Marya, smiling. “Write to her parents. And leave it to me. I will tell her when it is possible. I desire it to come to pass. And I have a feeling in my heart that it will be so.”
 
@@ -25665,7 +25771,8 @@ Poa Rat lee Ong E
 
 I
 
-EVEN YEARS had passed by. The storm-tossed, historic ocean of G Europe was subsiding within its shores. It seemed to have grown calm; but the mysterious forces moving humanity (mysterious, because the laws controlling their action are unknown to us) were still at work.
+EVEN YEARS had passed by. The storm-tossed, historic ocean of
+G Europe was subsiding within its shores. It seemed to have grown calm; but the mysterious forces moving humanity (mysterious, because the laws controlling their action are unknown to us) were still at work.
 
 Although the surface of the ocean of history seemed motionless, the movement of humanity was as uninterrupted as the flow of time. Various series of groups of men were joining together and separating; the causes were being prepared that would bring about the formation and the dissolution of empires and the migrations of peoples.
 
@@ -25891,7 +25998,8 @@ Remembering her intimate relations with the whole family—almost as one of them
 
 Nikolay was the first to meet her, since it was impossible to reach the countess’s room without passing through his room. Instead of the expression of delight Princess Marya had expected to see on his face at the first glance at her, he met her with a look of chilliness, stiffness, and pride that she had never seen before. Nikolay inquired after her health, conducted her to his mother, and, after staying five minutes, went out of the room.
 | When Princess Marya left the countess, Nikolay again met her, and
-‘with marked formality and stiffness led her to the hall. He made no ‘reply to her remarks about the countess’s health. “What is it to you?
+‘with marked formality and stiffness led her to the hall. He made no
+‘reply to her remarks about the countess’s health. “What is it to you?
 Leave me in peace,” his expression seemed to say.
 
 ““And why should she stroll in here? What does she want? I can’t endure these ladies and all these civilities!”” he said aloud before Sonya, obviously unable to restrain his vexation, after the princess’s carriage had rolled away from the house.
@@ -26123,7 +26231,8 @@ an infliction, so to-day I’ll go and rest.” And saying nothing more to Count
 
 “That’s how it always is,” thought his wife. ‘““He talks to everybody put not to me. I see, I see that I am repulsive to him, especially in this condition.” She looked down at her high waist and then into the lookingglass at her sallow and sunken face, in which the eyes looked bigger than aver.
 
-And everything jarred upon her: Denisov’s shout and guffaw and Natasha’s chatter, and above all the hasty glance Sonya stole at her.
+And everything jarred upon her: Denisov’s shout and guffaw and
+Natasha’s chatter, and above all the hasty glance Sonya stole at her.
 
 Sonya was always the first excuse Countess Marya pitched on for her irritability.
 
@@ -26451,7 +26560,8 @@ The children with their tutors and governesses had already had tea, and their vo
 not being a member of the family, did not understand Pierre’s circumspectness, and, moreover, being dissatisfied with the course of events, took a very great interest in all that was going forward at Petersburg.
 He was continually trying to get Pierre to tell him about the recent scandal about the Semyonovsky regiment, or about Araktcheev, or about the Bible Society. Pierre was sometimes led on into beginning to talk about those subjects, but Nikolay and Natasha always brought him back to the health of Prince Ivan and Countess Marya Antonovna.
 
-“Well, what is all this idiocy, Gossner and Madame Tatarinov,” Denisov asked, “is that still going on?”
+“Well, what is all this idiocy, Gossner and Madame Tatarinov,”
+Denisov asked, “is that still going on?”
 
 “Going on?” said Pierre. “Worse than ever. The Bible Society is now the whole government.”
 
@@ -26701,7 +26811,8 @@ Natasha knew why he made this remark about Mitenka’s likeness to Nikolay. He d
 
 “Tt’s a weakness of Nikolay’s, that if anything is not generally accepted, he will never agree with it. And I see that that’s just what you value to ouvrir une carriére,’ she said, repeating a phrase Pierre had once uttered.
 
-“No, the real thing is that to Nikolay,” said Pierre, “thoughts and ideas are an amusement, almost a pastime. Here he’s forming a library and has made it a rule not to buy a new book till he has read through the last he has bought—Sismondi and Rousseau and Montesquieu,” Pierre added with a smile. ‘““You know how I ,” he was beginning to soften his criticism; but Natasha interrupted, giving him thereby to understand that that was not necessary.
+“No, the real thing is that to Nikolay,” said Pierre, “thoughts and ideas are an amusement, almost a pastime. Here he’s forming a library and has made it a rule not to buy a new book till he has read through the last he has bought—Sismondi and Rousseau and Montesquieu,”
+Pierre added with a smile. ‘““You know how I ,” he was beginning to soften his criticism; but Natasha interrupted, giving him thereby to understand that that was not necessary.
 
 “So you say ideas to him are not serious... .
 
@@ -26811,7 +26922,8 @@ IIOL
 
 game point again: to the recognition, that is (1) that peoples are led by individual persons; and (2) that there is a certain goal towards which humanity and the peoples constituting it are moving.
 
-In all the works of the more modern historians, from Gibbon to Buckle, in spite of their apparent differences and the apparent novelty of their views, these two old inevitable positions lie at the basis of the argument.
+In all the works of the more modern historians, from Gibbon to
+Buckle, in spite of their apparent differences and the apparent novelty of their views, these two old inevitable positions lie at the basis of the argument.
 
 In the first place the historian describes the conduct of separate persons who, in his opinion, lead humanity (one regards as such only monarchs, military generals, and ministers of state; another includes besides monarchs, orators, scientific men, reformers, philosophers, and poets). Secondly, the goal towards which humanity is being led is known to the historian. To one this goal is the greatness of the Roman, or the Spanish, or the French state; for another, it is freedom, equality, a certain sort of civilisation in a little corner of the world called Europe.
 
@@ -26877,7 +26989,8 @@ To find the component forces that make up the composite or resultant force, it i
 
 1106 WAR AND PEACE
 
-The historian describing the campaign of 1813, or the restoration of the Bourbons, says bluntly that these events were produced by the will of Alexander. But the philosophic historian Gervinus, controverting the view of the special historian of those events, seeks to prove that the campaign of 1813 and the restoration of the Bourbons was due not only to Alexander, but also to the work of Stein, Metternich, Madame de Staél, Talleyrand, Fichte, Chateaubriand, and others. The historian obviously analyses the power of Alexander into component forces. Talleyrand, Chateaubriand, and so on, and the sum of these component forces, that is, the effect on one another of Chateaubriand, Talleyrand, Madame de Staél, and others is obviously not equal to the resultant effect, that is, the phenomenon of millions of Frenchmen submitting to the Bourbons. Such and such words being said to one another by Chateaubriand, Madame de Staél, and others, only affects their relation to one another, and does not account for the submission of millions. And therefore to explain how the submission of millions followed from their relation to one another, that is, how from component forces equal to a given quantity A, there followed a resultant equal to a thousand times A, the historian is inevitably bound to admit that force of power, which he has renounced, accepting it in the resultant force, that is, he is obliged to admit an unexplained force that acts on the resultant of those components. And this is just what the philosophic historians do. And consequently they not only contradict the writers of historical memoirs, but also contradict themselves.
+The historian describing the campaign of 1813, or the restoration of the Bourbons, says bluntly that these events were produced by the will of Alexander. But the philosophic historian Gervinus, controverting the view of the special historian of those events, seeks to prove that the campaign of 1813 and the restoration of the Bourbons was due not only to Alexander, but also to the work of Stein, Metternich, Madame de Staél, Talleyrand, Fichte, Chateaubriand, and others. The historian obviously analyses the power of Alexander into component forces. Talleyrand, Chateaubriand, and so on, and the sum of these component forces, that is, the effect on one another of Chateaubriand, Talleyrand, Madame de Staél, and others is obviously not equal to the resultant effect, that is, the phenomenon of millions of Frenchmen submitting to the Bourbons. Such and such words being said to one another by
+Chateaubriand, Madame de Staél, and others, only affects their relation to one another, and does not account for the submission of millions. And therefore to explain how the submission of millions followed from their relation to one another, that is, how from component forces equal to a given quantity A, there followed a resultant equal to a thousand times A, the historian is inevitably bound to admit that force of power, which he has renounced, accepting it in the resultant force, that is, he is obliged to admit an unexplained force that acts on the resultant of those components. And this is just what the philosophic historians do. And consequently they not only contradict the writers of historical memoirs, but also contradict themselves.
 
 Country people who have no clear idea of the cause of rain say: The wind has blown away the rain, or the wind is blowing up for rain, according as they are in want of rain or of fair weather. In the same way, philosophic historians at times, when they wish it to be so, when it fits in with their theory, say that power is the result of events; and at times, when they want to prove something else, they say power produces the events.
 
@@ -26991,7 +27104,8 @@ Being confronted with this difficulty, historians of this class invent the most 
 
 History proves this at every turn. Is the ferment of the peoples of the west towards the end of last century, and their rush to the east, explained by the activity of Louis xtv., Louis xv., and Louis xv1., or their mistresses and ministers, or by the life of Napoleon, of Rousseau, of Diderot, of Beaumarchais, and others?
 
-The movement of the Russian people to the east, to Kazan and Siberia, is that expressed in the details of the morbid life of John tv. and his correspondence with Kurbsky?
+The movement of the Russian people to the east, to Kazan and
+Siberia, is that expressed in the details of the morbid life of John tv. and his correspondence with Kurbsky?
 
 Is the movement of the peoples at the time of the Crusades explained by the life and activity of certain Godfreys and Louis’ and their ladies?
 
@@ -27504,7 +27618,8 @@ uf the planets’ motion, so in history the difficulty of recognising the subjec
 
 In the first case, we had to surmount the sensation of an unreal immobility in space, and to admit a motion we could not perceive of by sense. In the present case, it is as essential to surmount a consciousness of an unreal freedom and to recognise a dependence not perceived by our senses.
 
-BPG Big Me arp A complete list of the titles in
+BPG Big Me arp
+A complete list of the titles in
 
 _
 
@@ -27512,7 +27627,8 @@ Modern Library will be found on the reverse side of this
 
 jacket.
 
-The best-selling titles in the Modern Library Giant series are:
+The best-selling titles in the Modern
+Library Giant series are:
 
 Gl War ann Peace, by Count Leo Tolstoy.
 G3 Les Miserantes, by Victor Hugo.
@@ -27532,9 +27648,11 @@ G25 CompLere Prays or Gitpert AND SULLIVAN.
 
 G26 Capirat, by Karl Marx.
 
-G27 Tue Oricin or Species and Tue Descent OF Man, by Charles Darwin.
+G27 Tue Oricin or Species and Tue Descent OF
+Man, by Charles Darwin.
 
-G29 THe Conquest or Mexico and Tue Con-Quest oF Peru, by William H. Prescott.
+G29 THe Conquest or Mexico and Tue Con-
+Quest oF Peru, by William H. Prescott.
 
 G32 Tse Weattu or Nations, by Adam Smith.
 G38 Jrean-CuristorHe, by Romain Rolland.
@@ -27545,7 +27663,8 @@ G44 U.S. A., by John Dos Passos.
 
 G48 Tue Merrororitan Opera GuiIneE.
 
-Tom Sawyer and Huckteserry Finn, by Mark Twain.
+Tom Sawyer and Huckteserry Finn, by
+Mark Twain.
 
 Leaves or Grass, by Walt Whitman.
 
@@ -27557,7 +27676,8 @@ Tue Comp ete Novets or JANE AUSTEN.
 
 Tue Suortr Srories or Ernest HEMINGWAY.
 
-A Gumwe to Great OrcHEstTRAL Music, by Sigmund Spaeth.
+A Gumwe to Great OrcHEstTRAL Music, by
+Sigmund Spaeth.
 
 Tue Poems, Prose AND PLAys ofr PUSHKIN.
 
@@ -27565,7 +27685,8 @@ Mosy Dick, by Herman Melville.
 
 Tue Compiete Works or RABELAIS.
 
-AnTHOLOGY or Famous ENGLISH AND AMERI-CAN Poetry.
+AnTHOLOGY or Famous ENGLISH AND AMERI-
+CAN Poetry.
 
 Aw ANTHOLOGY oF Famous AMERICAN STORIES.
 
@@ -27621,13 +27742,18 @@ fully satisfied. There are no strings to this offer!
 
 fae
 
-All Modern Library books (except a few clearly titled volumes of selections and anthologies) are COMPLETE AND UNABRIDGED!
+All Modern Library books
+(except a few clearly titled volumes of selections and anthologies) are
+COMPLETE AND
+UNABRIDGED!
 Sturdy cloth bindings;
 clear, large type.
 
 44a
 
-The New, York Times called the (<4 Modern Library The greatest book a COMEREE EEE ee bargain in America today.”
+The New, York Times called the
+(<4
+Modern Library The greatest book a COMEREE EEE ee bargain in America today.”
 THE MODERN LIBRARY
 
 &) Look over the list of Modern Library TITLES WILL BE FOUND titles on the inside of this jacket. You
@@ -27636,7 +27762,8 @@ will find dozens of titles you have always wanted to read and own, and that you 
 
 soul-satisfying editions at such low prices.
 
-ON THE REVERSE SIDE OF THIS JACKET
+ON THE REVERSE SIDE
+OF THIS JACKET
 
 TDA ee eee ere eee eeeeetesitirbeitbtititiiLtittitibteidet titi tt ittLts IWIN Atietihitttsitidisadinitsitiisttitihhhih hhh hdbh hhh bebeddbeclededth
 

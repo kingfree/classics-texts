@@ -85,13 +85,15 @@ PRINTED  FOR  BALDWIN,  CRADOCK,  AND  JOY,
 
 "ii^rii'-'..  i  "
 
-C.  Baldwin,  Printer, New  Bridge-street,  London.
+C.  Baldwin,  Printer,
+New  Bridge-street,  London.
 
 s
 
 PREFACE.
 
-There  are  few  things  of  which  I  have occasion  to  advertize  the  Reader,  before,  he enters  upon  the  perusal  of  the  following Work.
+There  are  few  things  of  which  I  have occasion  to  advertize  the  Reader,  before,  he enters  upon  the  perusal  of  the  following
+Work.
 
 My  object  has  been  to  compose  a  schoolbook  of  Political  Economy;  to  detach  the essential  principles  of  the  science  from  all extraneous  topics,  to  state  the  propositions clearly  and  in  their  logical  order,  and  to subjoin  its  demonstration  to  each.
 
@@ -142,9 +144,11 @@ VI  CONTENTS.
 
 CHAPTER  III.
 
-Page Interchange 63
+Page
+Interchange 63
 
-Section  I.  Nature  of  the  advantage  derived  from  the Interchange  of  Commodities :  And  the  principal  agents employed  in  it , 63
+Section  I.  Nature  of  the  advantage  derived  from  the
+Interchange  of  Commodities :  And  the  principal  agents employed  in  it , 63
 
 Section  II.  What  determines  the  quantity  in  which commodities  exchange  for  one  another 66
 
@@ -163,9 +167,11 @@ Section  VIII.     What  regulates  the  quantity  of  Money.    99
 
 Section  IX.     Substitutes  for  Money 104?
 
-Section  X.  Advantages  derived  from  the  use  of  Paper Money ]  08
+Section  X.  Advantages  derived  from  the  use  of  Paper
+Money ]  08
 
-Section  XI.  Inconveniences  to  which  the  use  of  Paper Money  is  liable 110
+Section  XI.  Inconveniences  to  which  the  use  of  Paper
+Money  is  liable 110
 
 Section  XII.  The  value  of  the  precious  metals  determines whether  a  country  shall  export  or  import 128
 
@@ -249,7 +255,8 @@ _ —   30,-5  from  the  bottom,  J^or  assurance,  read  reliance.
 
 ——208,    —      3,  a/ier stock,  insert;
 
-or  THE UNIVERSITY
+or  THE
+UNIVERSITY
 
 OF
 
@@ -276,13 +283,15 @@ B
 
 Those  things  which  are  produced  in  sufficient abundance  for  the  satisfaction  of  all,  without  the  intervention of  human  lahoiu- ;  as  air,  the  light  of  the sun,  and  water  in  most  regions  of  the  globe,  are  not subjects  of  care  or  providence ;  and  therefore,  accurately speaking;  do  not  form  part  of  the  subject  of domestic  economy.  The  art  of  him  who  manages  a family  consists  in  regulating  the  supply  and  consumption of  those  things  which  cannot  be  obtained  but with  cost,  in  other  words,  with  human  labour,  "  the original  purchase-money  which  is  given  for  every thing."
 
-The  same  is  the  case  with  Political  Economy.  It also  has  two  grand  objects,  the  Consumption  of  the Community,  and  that  supply  upon  which  the  consumption depends.  Those  things  which  are  supplied without  the  intervention  of  human  labour,  as  nothing is  required  in  order  to  obtain  them,  it  is  not  necessary to  take  into  the  account.  Had  all  things  desired for  consumption  been  found  without  the  intervention of  human  labour,  the  Science  of  Political  Economy would  not  have  existed.  No  science  is  implied in  putting  forth  the  hand,  and  using.  When  labour, however,  is  to  be  employed,  and  the  objects  of  desire can  be  multiplied  only  by  a  preconcerted  plan  of  operations, it  becomes  an  object  of  importance  to  ascertain by  what  means  they  may  be  produced  with greatest  ease  and  in  greatest  abundance,  and  upon
+The  same  is  the  case  with  Political  Economy.  It also  has  two  grand  objects,  the  Consumption  of  the
+Community,  and  that  supply  upon  which  the  consumption depends.  Those  things  which  are  supplied without  the  intervention  of  human  labour,  as  nothing is  required  in  order  to  obtain  them,  it  is  not  necessary to  take  into  the  account.  Had  all  things  desired for  consumption  been  found  without  the  intervention of  human  labour,  the  Science  of  Political  Economy would  not  have  existed.  No  science  is  implied in  putting  forth  the  hand,  and  using.  When  labour, however,  is  to  be  employed,  and  the  objects  of  desire can  be  multiplied  only  by  a  preconcerted  plan  of  operations, it  becomes  an  object  of  importance  to  ascertain by  what  means  they  may  be  produced  with greatest  ease  and  in  greatest  abundance,  and  upon
 
 INTRODUCTION.  3
 
 these  discoveries,  when  made,  to  frame  a  system  of rules  skilfully  adapted  to  the  end.
 
-It  is  not  indeed  pretended,  that  writers  on  Political Economy  have  always  limited  their  disquisitions  to this  class  of  objects.  It  seems,  however,  important  to detach  the  science  from  all  considerations  not  essential to  it :  I  therefore  premise,  that,  in  the  following pages,  I  have  this  alone  in  view ;  namely,  to  ascertain the  laws  according  to  which  the  production  and  consumption are  regulated,  of  those  commodities  which the  intervention  of  human  labour  is  necessary  to  procure.
+It  is  not  indeed  pretended,  that  writers  on  Political
+Economy  have  always  limited  their  disquisitions  to this  class  of  objects.  It  seems,  however,  important  to detach  the  science  from  all  considerations  not  essential to  it :  I  therefore  premise,  that,  in  the  following pages,  I  have  this  alone  in  view ;  namely,  to  ascertain the  laws  according  to  which  the  production  and  consumption are  regulated,  of  those  commodities  which the  intervention  of  human  labour  is  necessary  to  procure.
 
 Though  the  Science  of  Political  Economy  in  this manner  divides  itself  into  two  grand  inquiries,  that which  relates  to  Production,  and  that  which  relates to  Consumption — ^it  is  evident  that,  before  things  are consumed,  they  require  to  be  distributed.  The  laws of  Distribution,  therefore,  constitute  an  intermediate inquiry  between  that  which  relates  to  Production  and that  which  relates  to  Consumption.  When  commodities are  produced  and  distributed,  it  is  highly  con-' venient,  for  the  sake  both  of  re-production  and  consumption, that  portions  of  them  should  be  exchanged for  one  another.  To  ascertain,  therefore,  the  laws according  to  which  commodities  are  exchanged  for one  another  is  a  second  inquiry,  preliminary  to  that which  relates  to  the  last  great  topic  of  political  economy. Consumption.
 
@@ -327,7 +336,8 @@ It  often  happens  that  labour  is  employed  upon certain  materials  which  
 
 Labour  may  be  also  very  much,  in  many  cases,  promoted by  the  use  of  certain  machines.  The  man who  scratched  up  the  earth  with  his  nails,  or  with  a stick,  was  very  much  aided  when  he  obtained  the use  of  a  spade ;  the  man  who  dug  with  a  spade was  very  much  aided  when  he  obtained  the  use  of  a plough.  The  use  of  instruments  has  been  carried much  farther  in  manufacturing  than  agricultural operations;  from  the  spindle  and  distaff,  the  distance is  immense  to  the  vast  and  operose  machinery which  fills  a  modern  manufactory.
 
-The  food,  and  other  articles  consumed  by  the  labourers, the  raw  material  on  which  they  operate, and  the  instruments  of  all  sorts  wiiich  are  employed in  aiding  their  labours,  are  denominated  capital.  The requisites  to  production,  then,  are  two — Labour  and Capital.
+The  food,  and  other  articles  consumed  by  the  labourers, the  raw  material  on  which  they  operate, and  the  instruments  of  all  sorts  wiiich  are  employed in  aiding  their  labours,  are  denominated  capital.  The requisites  to  production,  then,  are  two — Labour  and
+Capital.
 
 It  most  frequently  happens,  that  the  persons  who are  willing  to  bestow  their  labour  are  poor,  and  not possessed  of  so  much  as  even  food  sufficient  to  maintain them  during  the  series  of  operations  which  are
 
@@ -418,7 +428,8 @@ In  applying  capital,  either  to  lands  of  various  degrees of  fertility,  
 
 18  CHAP.  II — DISTRIBUTION.
 
-Taking  for  illustration  the  three  stages  mentioned a^ove,  of  ten  quarters,  eight  quarters,  and  six  quarters, we  perceive  that  rent  is  the  difference  between SIX  quarters  and  eight  quarters  for  the  portion  of capital  which  yields  only  eight  quarters  :  the  difference  between  six  quarters  and  ten  quarters  for  the portion  of  capital  which  yields  ten  quarters  ;  and  if tliree  doses  of  capital,  one  yielding  ten,  and  another eight,  and  another  six  quarters,  are  applied  to  the same  portion  of  land,  its  rent  will  be  four  quarters for  dose  No.  1,  and  two  quarters  for  dose  No.  2, making  together  six  quarters  for  the  whole.
+Taking  for  illustration  the  three  stages  mentioned a^ove,  of  ten  quarters,  eight  quarters,  and  six  quarters, we  perceive  that  rent  is  the  difference  between
+SIX  quarters  and  eight  quarters  for  the  portion  of capital  which  yields  only  eight  quarters  :  the  difference  between  six  quarters  and  ten  quarters  for  the portion  of  capital  which  yields  ten  quarters  ;  and  if tliree  doses  of  capital,  one  yielding  ten,  and  another eight,  and  another  six  quarters,  are  applied  to  the same  portion  of  land,  its  rent  will  be  four  quarters for  dose  No.  1,  and  two  quarters  for  dose  No.  2, making  together  six  quarters  for  the  whole.
 
 If  these  conclusions  are  well  supported,  the  doctrine of  rent  is  simple,  and  the  consequences,  as  we sliall  see  hereafter,  are  exceedingly  important.  There is  but  one  objection  which  it  seems  possible  to  make to  them.  It  may  be  said,  that  after  land  is  appropriated, there  is  no  portion  of  it  which  does  not  pay  rent ; no  owner  being  disposed  to  give  the  use  of  it  for  nothing. This  objection  has,  indeed,  been  raised.  And it  has  been  urged,  that  some  rent  is  paid  even  for the  most  barren  of  the  Scottish  mountains.
 
@@ -440,7 +451,8 @@ c2
 
 shall  not  be  far  wrong  in  our  conclusion,  by  leaving this  penny  out  of  the  question.  A  very  slight  advantage, in  simplifying  our  language  on  the  subject, would  justify  us  in  that  omission.
 
-But  it  is  not  true  that  our  conclusions  stand  in need  of  any  such  correction,  even  for  metaphysical exactness.  There  is  land,  such  as  the  sands  of Arabia,  which  yields  nothing.  Land  is  found  at  all the  intermediate  stages  from  this  to  the  highest  fertility. Some  land,  though  not  absolutely  incapable of  yielding  any  thing  for  the  accommodation  of  man, could  not  be  made  to  yield  what  would  maintain  the labourers  required  for  its  cultivation.  That  is  land which  can  never  be  cultivated.  There  is  land,  the annual  produce  of  which  would  just  maintain  the  labour necessary  for  its  cultivation,  and  no  more.  That is  land  which  is  just  capable  of  being  cultivated,  but obviously  incapable  of  ever  paying  rent.  The  objection, therefore,  is  not  only  practically  immaterial,  it is  metaphysically  unsound.
+But  it  is  not  true  that  our  conclusions  stand  in need  of  any  such  correction,  even  for  metaphysical exactness.  There  is  land,  such  as  the  sands  of
+Arabia,  which  yields  nothing.  Land  is  found  at  all the  intermediate  stages  from  this  to  the  highest  fertility. Some  land,  though  not  absolutely  incapable of  yielding  any  thing  for  the  accommodation  of  man, could  not  be  made  to  yield  what  would  maintain  the labourers  required  for  its  cultivation.  That  is  land which  can  never  be  cultivated.  There  is  land,  the annual  produce  of  which  would  just  maintain  the  labour necessary  for  its  cultivation,  and  no  more.  That is  land  which  is  just  capable  of  being  cultivated,  but obviously  incapable  of  ever  paying  rent.  The  objection, therefore,  is  not  only  practically  immaterial,  it is  metaphysically  unsound.
 
 It  may  be  asserted,  that  there  is  no  country,  of  any considerable  extent,  in  which  there  is  not  land  incapable of  yielding  rent ;  that  is,  incapable  of  yielding to  human  labour  more  than  would  be  necessary  for the  maintenance  of  that  labour.  That  such,  at  least, is  the  case  in  this  country,  seems  very  unlikely  to  be disputed.  There  are  parts  of  its  mountains  where nothing  less  tender  than  heath,  others  where  nothing
 
@@ -454,7 +466,8 @@ I  assert,  that  in  the  greater  part  of  this  island, there  is  hardly  a
 
 22  CHAP,  il — DISTRIBUTION.
 
-afford  any  rent.  Of  course  I  do  not  request  admissibii to  this  affirmation  upon  my  authority ;  I  rest  it  upon an  appeal  to  the  experience  of  those  men  who  are Dest  acquainted  with  the  circumstances.  If  the  state of  the  facts  corresponds  with  the  affirmation,  it  follows demonstratively,  that  the  last  portion  of  the land  which  is  placed  under  cultivation  yields  no  rent.
+afford  any  rent.  Of  course  I  do  not  request  admissibii to  this  affirmation  upon  my  authority ;  I  rest  it  upon an  appeal  to  the  experience  of  those  men  who  are
+Dest  acquainted  with  the  circumstances.  If  the  state of  the  facts  corresponds  with  the  affirmation,  it  follows demonstratively,  that  the  last  portion  of  the land  which  is  placed  under  cultivation  yields  no  rent.
 In  such  farms  as  those  we  have  now  described,  the tenant  has  bargained  for  a  certain  sum  to  the  landlord. That  sum,  of  course,  was  calculated  upon  the produce  of  that  land  which  yielded  not  only  the  proper return  for  the  capital  with  which  it  was  cultivated, but  something  more.  As  the  motive  of  the  tenant to  cultivate  is  wholly  constituted  by  the  proper  return to  his  capital,  if  there  is  any  portion  of  the  barren land  included  in  his  farm  which  will  just  yield  the profit  of  stock,  and  no  more,  though  it  will  not  affi3rd any  thing  for  rent,  it  affords  to  him  the  adequate motive  for  cultivation.  It  can  hardly  be  denied  that in  the  insensible  degrees  by  which  land  declines  from greater  to  less  fertility,  there  will,  in  all  considerable farms,  be  generally  found  a  portion  with  this  particular degree  of  fertility,  and  no  more.  That  particular degree  of  fertility  is  an  adequate  motive  for  its cultivation.
 
 The  conclusion,  however,  may  be  established  by the  clearest  evidence,  without  regard  to  the  question, whether  all  land  pays  or  does  not  pay  rent.  On  land which  pays  the  highest  rent,  we  have  seen  that  ca-
@@ -499,7 +512,8 @@ the  labourer  and  capitalist  together.  When  prepared, the  commodity,  or  
 Instead,  however,  of  waiting  till  the  commodity is  produced,  and  abiding  all  the  delay  and  uncertainties of  the  market  in  which  the  value  of  it  is realized,  it  has  been  found  to  suit  much  better  the convenience  of  the  labourers  to  receive  their  share  in advance.  The  shape  under  which  it  has  been  found most  convenient  for  all  parties  that  they  should  receive it,  is  that  of  wages.  When  the  share  of  the commodity  which  belongs  to  the  labourer  has  been all  received  in  the  shape  of  wages,  the  commodity itself  belongs  to  the  capitalist,  he  having,  in  reality, bought  the  share  of  the  labourer  and  paid  for  it  in ^vance  J
 
 1.  That  the  rate  of  wages  depends  on  the  propor-
-tion between  Fopulalion,  and  Employ me7it,  in Qther  words,  Capital,
+tion between  Fopulalion,  and  Employ me7it,  in
+Qther  words,  Capital,
 
 We  come  now  to  the  question  as  to  what  deter-
 mines the  share  of  the  labourer,  or  the  proportion  in    y|  4
@@ -560,7 +574,8 @@ rapidly.
 
 The  natural  tendency  of  population  to  increase  is to  be  collected  from  two  sets  of  circumstances ;  the physiological  constitution  of  the  female  of  the  human -species,  and  the  statements  respecting  the  rate  of procreation  in  different  countries.
 
-The  facts  respecting  the  physiological  constitution of  the  human  female  are  well  ascertained,  and  are indubitable  grounds  of  conclusion.  The  statements Tespecting  the  rate  of  procreation  in  different  countries will  be  found  to  be,  either  suppositions  with respect  to  matters  of  fact,  upon  the  conformity  of which  suppositions  to  any  real  matters  of  fact  we can  have  no  assurance ;  or  statements  of  facts,  of  such -a  nature,  as  prove  nothing  with  regard  to  the  points in  dispute.
+The  facts  respecting  the  physiological  constitution of  the  human  female  are  well  ascertained,  and  are indubitable  grounds  of  conclusion.  The  statements
+Tespecting  the  rate  of  procreation  in  different  countries will  be  found  to  be,  either  suppositions  with respect  to  matters  of  fact,  upon  the  conformity  of which  suppositions  to  any  real  matters  of  fact  we can  have  no  assurance ;  or  statements  of  facts,  of  such -a  nature,  as  prove  nothing  with  regard  to  the  points in  dispute.
 
 That  the  rate  of  increase  in  the  numbers  of  mankind depends  upon  the  constitution  of  the  female^
 
@@ -698,7 +713,8 @@ turns  upon  the  same  land,  the  produce  of  it  is  continually diminishing
 If  the  return  to  capital  is,  however,  continually  decreasing, the  annual  fund  from  which  savings  are made  is  continually  diminishing.  The  difficulty  of making  savings  is  thus  continually  augmented,  and at  last  they  must  totally  cease.
 
 It  thus  sufficiently  appears  that  there  is  a  tendency in  population  to  increase  faster  than  capital.  If  this be  established,  it  is  of  no  consequence  to  the  present pm-pose  to  inquire  about  the  rapidity  of  the  increase.
-How  slow  soever  the  increase  of  population,  provided that  of  capital  is  still  slower,  wages  will  be  reduced so  low^  that  a  portion  of  the  population  will  regularly die  from  the  consequences  of  want.  Neither  can  this dreadful  consequence  be  otherwise  averted  than  by finding  means  to  prevent  the  increase  of  capital  from Mling  short  of  that  of  popidation.
+How  slow  soever  the  increase  of  population,  provided that  of  capital  is  still  slower,  wages  will  be  reduced so  low^  that  a  portion  of  the  population  will  regularly die  from  the  consequences  of  want.  Neither  can  this dreadful  consequence  be  otherwise  averted  than  by finding  means  to  prevent  the  increase  of  capital  from
+Mling  short  of  that  of  popidation.
 
 4.  TJiat  forcible  means  employed  to  make  capital  in-
 crease  faster  than  its  natural  tendency  would not  produce  desirable  effects.
@@ -747,7 +763,8 @@ might  lend  it  to  be  employed  by  others ;  or  it  might retain  the  empl
 The  simplest  mode,  perhaps,  would  be,  to  lend it  to  those  manufacturers  and  capitalists  who  might apply  for  it,  and  could  give  security  for  the  repayment. The  interest  of  what  was  thus  laid  out in  one  year  might  be  employed  as  capital  the  next.
 Every  annual  portion  would  thus  make  compound interest,  and,  so  long  as  interest  remained  pretty high,  would  double  itself  in  a  small  number  of years.  If  wages  appeared  likely  to  fall,  a  higher income  tax  would  be  required.  If  wages  rose  higher than  seemed  to  be  necessary  for  the  most  desirable condition  of  the  labourer,  the  income  tax  might  be reduced.
 
-Without  waiting  to  inquire  whether  a  machinery capable  of  producing  these  effects  be  or  be  not Joracticable,  we  may  proceed  to  another  consideration, which  seems  calculated  to  decide  the  merits  of the  scheme.
+Without  waiting  to  inquire  whether  a  machinery capable  of  producing  these  effects  be  or  be  not
+Joracticable,  we  may  proceed  to  another  consideration, which  seems  calculated  to  decide  the  merits  of the  scheme.
 
 According  to  the  progress  above  supposed,  the  increase of  population  would  be  rapid.  The  progress would  also  be  rapid,  in  the  necessity  of  applying  capital to  land  of  a  worse  and  worse  quality,  or  in  doses attended  with  a  less  and  less  return.
 
@@ -814,8 +831,10 @@ The  best  mode,  perhaps,  which  could  be  invented for  employing,  by  gove
 
 SECT.  II — WAGES.  5^
 
-converted  into  capital  should  be  employed  by  government in  making  certain  establishments ;  each  of  a  mixed nature,  partly  for  agricultural,  partly  for  manufacturing industry ;  in  erecting  the  houses,  in  providing  the instruments  or  machinery,  the  previous  subsistence, and  raw  materials  which  might  be  required.  In  these establishments,  Mr.  Owen  is  of  opinion  that  laboiu* might  be  employed  under  great  advantages,  and  with unexampled  means  of  felicity  to  the  individuals  employed. Mr.  Owen,  however,  must  intend  one  of  two things ; — either  that  population  should  go  on,  or  that it  should  stop.  If  it  is  to  go  on,  capital  of  course holding  pace  with  it,  all  the  evils  which  would  as above  result  from  the  forcible  increase  of  capital  when lent  by  government,  would  result  from  its  forcible increase  when  employed  in  those  establishments.  If Mr.  Owen  means  that  population  should  not  go  on, and  if  expedients  can  be  employed  to  limit  sufficiently the  number  of  births,  there  is  no  occasion  for  these establishments,  still  less  for  the  forcible  and  painful abduction  of  a  part  of  their  income  from  the  people.
-The  limitation  of  the  number  of  births,  by  raising wages,  will  accomplish  every  thing  which  we  desire, without  trouble  and  without  interference.  The  limitation of  the  numbers,  if  that  object  can  be  attained, may  be  carried  so  far  as  not  only  to  raise  the  condition of  the  labourer  to  any  state  of  comfort  and  enjoyment which  may  be  desired,  but  to  prevent  entirely I  the  accumulation  of  capital.
+converted  into  capital  should  be  employed  by  government in  making  certain  establishments ;  each  of  a  mixed nature,  partly  for  agricultural,  partly  for  manufacturing industry ;  in  erecting  the  houses,  in  providing  the instruments  or  machinery,  the  previous  subsistence, and  raw  materials  which  might  be  required.  In  these establishments,  Mr.  Owen  is  of  opinion  that  laboiu* might  be  employed  under  great  advantages,  and  with unexampled  means  of  felicity  to  the  individuals  employed. Mr.  Owen,  however,  must  intend  one  of  two things ; — either  that  population  should  go  on,  or  that it  should  stop.  If  it  is  to  go  on,  capital  of  course holding  pace  with  it,  all  the  evils  which  would  as above  result  from  the  forcible  increase  of  capital  when lent  by  government,  would  result  from  its  forcible increase  when  employed  in  those  establishments.  If
+Mr.  Owen  means  that  population  should  not  go  on, and  if  expedients  can  be  employed  to  limit  sufficiently the  number  of  births,  there  is  no  occasion  for  these establishments,  still  less  for  the  forcible  and  painful abduction  of  a  part  of  their  income  from  the  people.
+The  limitation  of  the  number  of  births,  by  raising wages,  will  accomplish  every  thing  which  we  desire, without  trouble  and  without  interference.  The  limitation of  the  numbers,  if  that  object  can  be  attained, may  be  carried  so  far  as  not  only  to  raise  the  condition of  the  labourer  to  any  state  of  comfort  and  enjoyment which  may  be  desired,  but  to  prevent  entirely
+I  the  accumulation  of  capital.
 I
 
 54        '  CHAP.   II — DISTRIBUTIOK,
@@ -844,7 +863,8 @@ duces  all  the  owners  of  capital  to  limit  their  own receipts  from  thei
 ^  It  thus  fully  appears,  that  all  which  can  be  considered as  the  produce  of  the  joint  operations  of capital  and  labour  upon  the  land,  is  the  return  to  that portion  of  capital  which  is  applied  without  paying  any rent,  and  which  measures  the  quantity  of  the  produce, allowed  to  remain,  after  the  rent  is  deducted,  as  the return  to  all  the  other  portions  of  labour  and  capital employed  upon  the  land.  All,  therefore,  which  can be  considered  as  the  real  product  of  labour  and  capital remains  to  be  shared  between  the  labourer  and capitalist,  after  the  rent  is  withdrawn.  It  follows that,  in  considering  what  regulates  wages  and  profits, rent  may  be  left  altogether  out  of  the  question.
 Rent  is  the  effect,  and  not  the  cause,  of  the  diminished produce  which  the  capitalists  and  labourers have  to  divide  between  them.
 
-When  any  thing  is  to  be  divided  wholly  between two  parties,  that  which  regulates  the  share  of  one, regulates  also,  it  is  very  evident,  the  share  of  the other ;  for  whatever  is  withheld  from  the  one,  the other  receives ;  whatever,  therefore,  increases  the share  of  the  one  diminishes  that  of  the  other,  and 'vice  versa.  We  might,  therefore,  with  equal  propriety, it  should  seem,  affirm  that  wages  determine
+When  any  thing  is  to  be  divided  wholly  between two  parties,  that  which  regulates  the  share  of  one, regulates  also,  it  is  very  evident,  the  share  of  the other ;  for  whatever  is  withheld  from  the  one,  the other  receives ;  whatever,  therefore,  increases  the share  of  the  one  diminishes  that  of  the  other,  and
+'vice  versa.  We  might,  therefore,  with  equal  propriety, it  should  seem,  affirm  that  wages  determine
 profits,    or  that  profits  determine  wages ;    and,    in
 
 SECT.    Ill — PROFITS.  57
@@ -917,13 +937,15 @@ NATURE  OF  THE  ADVANTAGE  DERIVED  FROM
 THE  INTERCHANGE  OF  COMMODITIES,  AND
 THE    PRINCIPAL    AGENTS   EMPLOYED    IN   IT.
 
-When  two  men  have  more  than  they  need,  one, for  example,  of  food,  another  of  cloth,  while  the first  desires  more  of  cloth  than  he  possesses,  the second  more  of  food ;  it  will  be  a  great  accommodation to  both,  if  they  can  perform  an  exchange  of  a I  part  of  the  food  of  the  one  for  a  part  of  the  cloth  of the  other ;  and  so  in  other  cases.
+When  two  men  have  more  than  they  need,  one, for  example,  of  food,  another  of  cloth,  while  the first  desires  more  of  cloth  than  he  possesses,  the second  more  of  food ;  it  will  be  a  great  accommodation to  both,  if  they  can  perform  an  exchange  of  a
+I  part  of  the  food  of  the  one  for  a  part  of  the  cloth  of the  other ;  and  so  in  other  cases.
 
 64  CHAP.    Ill — INTERCHANGE.
 
 In  performing  exchanges  there  are  t\to  sets  of persons,  the  intervention  of  whom  is  of  great  advantage :  the  first  are  Carriers,  the  second  Merchants.
 
-When  the  division  and  distribution  of  labour  has been  carried  to  any  considerable  extent,  goods  are produced  at  some,  often  at  a  very  considerable distance,  from  the  place  w^here  they  are  wanted  for consumption.  It  is  necessary  that  they  should  be conveyed  from  the  one  place  to  the  other.  Carriers are  of  two  sorts :  Carriers  by  Land,  and  Carriers  by Water.  For  the  business  of  carriage,  both  capital and  labour  are  required.  In  land  carriage,  the  waggons or  carts,  the  horses  or  other  cattle,  and  the  maintenance both  of  them  and  of  the  necessary  number of  men ; — ^in  carriage  by  water,  the  ships,  and  the maintenance  of  the  men  who  navigate  them,  constitute the  capital  required.
+When  the  division  and  distribution  of  labour  has been  carried  to  any  considerable  extent,  goods  are produced  at  some,  often  at  a  very  considerable distance,  from  the  place  w^here  they  are  wanted  for consumption.  It  is  necessary  that  they  should  be conveyed  from  the  one  place  to  the  other.  Carriers are  of  two  sorts :  Carriers  by  Land,  and  Carriers  by
+Water.  For  the  business  of  carriage,  both  capital and  labour  are  required.  In  land  carriage,  the  waggons or  carts,  the  horses  or  other  cattle,  and  the  maintenance both  of  them  and  of  the  necessary  number of  men ; — ^in  carriage  by  water,  the  ships,  and  the maintenance  of  the  men  who  navigate  them,  constitute the  capital  required.
 
 In  procuring  articles,  as  men  have  occasion  to consume  them,  it  would  be  very  inconvenient  to repair,  in  each  instance,  to  the  several  manufacturers and  producers  of  each,  who  may  often  live  at  a  very considerable  distance  one  from  another.  A  great  deal of  trouble  is  saved  to  consumers,  when  they  find assembled  in  one  place  the  whole,  or  any  considerable proportion,  of  the  articles  which  they  use.  This  convenience gives  rise  to  the  class  of  merchants,  who
 buy  from   the  manufacturers,   and   keep  ready   for
@@ -954,7 +976,8 @@ SECT.    II — EXCHANGEABLE   VALUE.  67
 
 proportion  of  supply  to  demand,  it  is  evidently  necessary to  ascertain  upon  what  that  proportion  depends.
 
-Demand  creates,  and  the  loss  of  demand  annihilates, supply.  When  an  increased  demand  arises  for any  commodity,  an  increase  of  supply,  if  the  supply is  capable  of  increase,  follows,  as  a  regular  effect, If  the  demand  for  any  commodity  altogether  ceases, the  commodity  is  no  longer  produced.
+Demand  creates,  and  the  loss  of  demand  annihilates, supply.  When  an  increased  demand  arises  for any  commodity,  an  increase  of  supply,  if  the  supply is  capable  of  increase,  follows,  as  a  regular  effect,
+If  the  demand  for  any  commodity  altogether  ceases, the  commodity  is  no  longer  produced.
 
 The  connexion,  here,  of  causes  and  effects,  is easily  explained.  If  corn  is  brought  to  market,  the cost  of  bringing  it  has  been  so  much.  If  cloth  is brought  to  market,  the  cost  of  bringing  it  has  been so  much.  For  the  benefit  of  simplicity,  the  number of  commodities  in  the  market  are  here  supposed  to be  two :  it  is  of  no  consequence,  with  regard  to  the result,  whether  they  are  understood  to  be  few  or many.
 
@@ -1072,7 +1095,8 @@ SECT.  Ill — EXCHANGEABLE   VALUE.  79
 
 he  only  5  per  cent.  Instead  of  1000/.,  he  would  have to  pay  1050/,  in  wages.  The  commodity  would  not rise  in  value  to  indemnify  him,  because  we  have  supposed that  all  commodities  are  in  the  same  situation ; it  would,  therefore,  be  of  the  value  of  1100/.,  as before>  of  which  50/.  alone  would  remain  for  himself.
 
-If  all  commodities  corresponded  with  the  case No.  2,  profits  would  fall  only  half  as  much  as  wages rose.  If  we  suppose  that  1000/.  were  paid  in  wages, and  1000/.  employed  in  fixed  capital ;  that  profits,  as before,  were  10  per  cent.,  and  this  the  whole  expenditure; the  value  of  the  commodity  would  be  1200/. because  that  is  the  sum  which  would  replace  the capital  expended  and  pay  the  profits  of  the  whole.  In this  case  the  commodity  might  be  considered  as divided  into  ISOO  parts,  of  which  200  would  belong  to the  capitalist.  If  wages  rose  5  per  cent.,  and  instead of  1000/.  as  wages,  he  paid  1050/.,  he  would  still retain  150/.  as  profits ;  in  other  words,  he  would sustain  a  reduction  of  only  2 a.  per  cent.
+If  all  commodities  corresponded  with  the  case
+No.  2,  profits  would  fall  only  half  as  much  as  wages rose.  If  we  suppose  that  1000/.  were  paid  in  wages, and  1000/.  employed  in  fixed  capital ;  that  profits,  as before,  were  10  per  cent.,  and  this  the  whole  expenditure; the  value  of  the  commodity  would  be  1200/. because  that  is  the  sum  which  would  replace  the capital  expended  and  pay  the  profits  of  the  whole.  In this  case  the  commodity  might  be  considered  as divided  into  ISOO  parts,  of  which  200  would  belong  to the  capitalist.  If  wages  rose  5  per  cent.,  and  instead of  1000/.  as  wages,  he  paid  1050/.,  he  would  still retain  150/.  as  profits ;  in  other  words,  he  would sustain  a  reduction  of  only  2 a.  per  cent.
 
 The  case  would  be  precisely  the  same,  if  we  supposed the  1000/.  of  capital,  which  is  not  employed  in the  payment  of  wages,  to  be  employed,  in  any  proportion, in  the  shape  of  circulating  capital  consumed in  the  course  of  the  productive  process,  and  requiring to-be  replaced.  Thus,  while  1000/.  were  employed  in the  payment  of  wages,  500/.  might  be  employed  as  fixed capital  in  durable  machinery,  500/.  in  rav/  material.
 
@@ -1092,11 +1116,13 @@ SECT.  Ill — EXCHANGEABLE  VALUE.     SI
 
 that  all  commodities  made  with  a  less  proportion  of labour  to  capital,  will  fall  in  value,  as  compared  with those  which  are  made  with  a  greater.  Thus,  if  No.  1 is  taken  as  the  standard,  that  in  which  commodities are  produced  wholly  by  labour ;  all  commodities belonging  to  that  case  will  be  said  to  remain  of  the same  value  ;  all  belonging  to  any  of  the  other  cases will  be  said  to  fall  in  value.  If  No.  2  is  taken  as  the standard,  all  commodities  appertaining  to  that  case %vill  be  said  to  remain  of  the  same  value  ;  all  belonging to  any  case  nearer  the  first  extreme,  will  be  said to  rise  in  value;  all  to  any  nearer  the  last  extreme, to  fall.
 
-Those  capitalists,  who  produce  articles  of  case  No.  1, have  sustained  an  additional  cost  of  5  per  cent. ; but  they  exchange  their  commodity  against  other commodities.  If  they  exchange  them  against  those of  case  No.  2,  where  the  capitalists  have  sustained an  additional  cost  of  only  2 1  P^^^  cent.,  they  will receive  24-  per  cent,  additional  quantity.  Thus,  in obtaining  goods  produced  under  the  circumstances  of case  No.  2,  they  obtain  a  certain  degree  of  compensation, and  sustain,  by  the  rise  of  wages,  a  disadvantage of  only  24  per  cent.  In  this  exchange, however,  the  result,  with  respect  to  the  capitalists who  produce  goods  under  the  circumstances  of  case No.  2,  is  reversed.  They  have  already  sustained  a disadvantage  of  24-  per  cent.,  in  the  production  of their  goods,  and  are  made  to  sustain  another  disadvantage of  2^  per  cent,  in  obtaining,  by  exchange.
+Those  capitalists,  who  produce  articles  of  case  No.  1, have  sustained  an  additional  cost  of  5  per  cent. ; but  they  exchange  their  commodity  against  other commodities.  If  they  exchange  them  against  those of  case  No.  2,  where  the  capitalists  have  sustained an  additional  cost  of  only  2 1  P^^^  cent.,  they  will receive  24-  per  cent,  additional  quantity.  Thus,  in obtaining  goods  produced  under  the  circumstances  of case  No.  2,  they  obtain  a  certain  degree  of  compensation, and  sustain,  by  the  rise  of  wages,  a  disadvantage of  only  24  per  cent.  In  this  exchange, however,  the  result,  with  respect  to  the  capitalists who  produce  goods  under  the  circumstances  of  case
+No.  2,  is  reversed.  They  have  already  sustained  a disadvantage  of  24-  per  cent.,  in  the  production  of their  goods,  and  are  made  to  sustain  another  disadvantage of  2^  per  cent,  in  obtaining,  by  exchange.
 
 82  CHAP.  Ill — INTERCHANGE.
 
-the  goods  produced  under  the  cucumstances  of  case No.  1.
+the  goods  produced  under  the  cucumstances  of  case
+No.  1.
 
 The  result,  then,  upon  the  whole,  is,  that  all  producers, who  possess  themselves,  either  by  production or  exchange,  of  goods  produced  under  the  circumstances of  case  No.  2,  sustain  a  disadvantage  of  2-^ per  cent. ;  those  who  possess  themselves  of  goods in  cases  approaching  the  first  extreme,  sustain  a greater ;  those  in  cases  approaching  the  last,  a  less disadvantage ;  that,  if  the  cases  on  the  one  side  are equal  to  those  on  the  other,  a  loss  of  2^  per  cent,  is sustained  upon  the  whole ;  that  this,  accordingly,  is the  extent  to  which,  in  practice,  it  may  be  supposed that  profits  are  reduced.
 
@@ -1123,20 +1149,26 @@ tlie  manufacture  of  which  requires  a  strong  motive power,  where  a  suff
 
 These  are  all  obvious  causes.  There  is  another  cause which  requires  rather  more  explanation.  If  two countries  can  both  of  them  produce  two  commodities, corn,  for  example,  and  cloth,  but  not  both  commodities with  the  same  comparative  facility,  the  two countries  will  find  their  advantage  in  confining  themselves, each  to  one  of  the  commodities,  and  bartering  for  the  other.  If  one  of  the  countries  can  produce one  of  the  commodities  with  peculiar  advantages, and  the  other  the  other  with  peculiar  advantages, the  motive  is  immediately  apparent,  which should  induce  each  to  confine  itself  to  the  commodity which  it  has  peculiar  advantages  for  producing.  But the  motive  may  no  less  decidedly  exist,  where  one  of tlie  two  countries  has  facilities  superior  to  the  other in  producing  both  commodities.
 
-By  superior  facilities,  we  mean  the  power  of  producing the  same  effect  with  less  labour.  The  conclusion, too,  will  be  the  same,  whether  we  suppose  the labour  to  be  more  or  less  highly  paid.  Suppose  that Poland,  for  example,  can  produce  corn  and  cloth  with less  labour  than  England,  it  will  not  follow  that  it may  not  be  the  interest  of  Poland  to  import  one  of ,
+By  superior  facilities,  we  mean  the  power  of  producing the  same  effect  with  less  labour.  The  conclusion, too,  will  be  the  same,  whether  we  suppose  the labour  to  be  more  or  less  highly  paid.  Suppose  that
+Poland,  for  example,  can  produce  corn  and  cloth  with less  labour  than  England,  it  will  not  follow  that  it may  not  be  the  interest  of  Poland  to  import  one  of ,
 
 SECT.  IV— FOREIGN  TUADE.  85
 
-the  commodities  from  England.  If  the  degree  in which  it  can  produce  with  less  labour,  is  the  same in  both  cases ;  if,  for  example,  the  same  quantity  of corn  and  cloth  which  Poland  can  produce,  each  with 100  days'  labour,  requires  each  150  days'  labour  in England,  Poland  will  have  no  motive  to  import  either from  England.  But  if,  while  the  same  quantity  of cloth  which,  in  Poland,  is  produced  with  100  days' labour,  can  be  produced  in  England  with  150  days' labour,  the  facts  are  such,  that  the  corn  which  is produced  in  Poland  with  100  days'  labour,  requires 200  days'  labour  in  England ;  in  that  case,  it  will  be the  interest  of  Poland  to  import  her  cloth  from England.  The  evidence  of  these  propositions  may thus  be  traced.
+the  commodities  from  England.  If  the  degree  in which  it  can  produce  with  less  labour,  is  the  same in  both  cases ;  if,  for  example,  the  same  quantity  of corn  and  cloth  which  Poland  can  produce,  each  with 100  days'  labour,  requires  each  150  days'  labour  in
+England,  Poland  will  have  no  motive  to  import  either from  England.  But  if,  while  the  same  quantity  of cloth  which,  in  Poland,  is  produced  with  100  days' labour,  can  be  produced  in  England  with  150  days' labour,  the  facts  are  such,  that  the  corn  which  is produced  in  Poland  with  100  days'  labour,  requires 200  days'  labour  in  England ;  in  that  case,  it  will  be the  interest  of  Poland  to  import  her  cloth  from
+England.  The  evidence  of  these  propositions  may thus  be  traced.
 
-If  the  cloth  and  the  corn,  each  of  which  required 100  days'  labour  in  Poland,  required  each  150  days' labour  in  England,  it  would  follow,  that  the  cloth  of 150  days'  labour  in  England,  if  sent  to  Poland, would  be  equal  to  the  cloth  of  100  days'  labour  in Poland :  if  exchanged  for  corn,  therefore,  it  would exchange  for  the  corn  of  only  100  days'  labour.  But the  corn  of  100  days'  labour  in  Poland  was  supposed  to be  the  same  quantity  with  that  of  150  days'  labour  in England.  With  150  days'  labour  in  cloth,  therefore, England  would  only  get  as  much  com  in  Poland  as she  could  raise  with  150  days'  labour  at  home;  and she  would,  on  importing  it,  have  the  cost  of  carriage
+If  the  cloth  and  the  corn,  each  of  which  required 100  days'  labour  in  Poland,  required  each  150  days' labour  in  England,  it  would  follow,  that  the  cloth  of 150  days'  labour  in  England,  if  sent  to  Poland, would  be  equal  to  the  cloth  of  100  days'  labour  in
+Poland :  if  exchanged  for  corn,  therefore,  it  would exchange  for  the  corn  of  only  100  days'  labour.  But the  corn  of  100  days'  labour  in  Poland  was  supposed  to be  the  same  quantity  with  that  of  150  days'  labour  in England.  With  150  days'  labour  in  cloth,  therefore,
+England  would  only  get  as  much  com  in  Poland  as she  could  raise  with  150  days'  labour  at  home;  and she  would,  on  importing  it,  have  the  cost  of  carriage
 
 86  CHAP.  Ill — INTERCHANGE,
 
 besides.     In  these  circumstances  no  exchange  would
 take  place.
 
-If,  on  the  other  hand,  while  the  cloth  produced with  100  days'  labour  in  Poland  was  produced  with 150  days'  labour  in  England,  the  corn  which  was produced  in  Poland  with  100  days'  labour  could  not be  produced  in  England  with  less  than  200  days' labour ;  an  adequate  motive  to  exchange  would  immediately arise.  With  a  quantity  of  cloth  which England  produced  with  150  days'  labour,  she  would be  able  to  pui'chase  as  much  corn  in  Poland  as  was there  produced  witli  100  days'  labour;  but  the  quantity, which  was  there  produced  with  100  days'  labour, would  be  as  great  as  the  quantity  produced  in  England with  200  days'  labour.  England,  therefore, would  obtain  her  corn  with  less  labour,  through  the medium  of  her  cloth.
+If,  on  the  other  hand,  while  the  cloth  produced with  100  days'  labour  in  Poland  was  produced  with 150  days'  labour  in  England,  the  corn  which  was produced  in  Poland  with  100  days'  labour  could  not be  produced  in  England  with  less  than  200  days' labour ;  an  adequate  motive  to  exchange  would  immediately arise.  With  a  quantity  of  cloth  which
+England  produced  with  150  days'  labour,  she  would be  able  to  pui'chase  as  much  corn  in  Poland  as  was there  produced  witli  100  days'  labour;  but  the  quantity, which  was  there  produced  with  100  days'  labour, would  be  as  great  as  the  quantity  produced  in  England with  200  days'  labour.  England,  therefore, would  obtain  her  corn  with  less  labour,  through  the medium  of  her  cloth.
 
 Poland  would  profit  in  the  same  manner.  A  quantity of  corn  which  cost  her  100  days'  labour,  being equal  to  the  quantity  produced  in  England  by  200 days'  labour,  would  purchase,  in  England,  the  produce of  200  days'  labour  in  any  other  commodity ; for  example,  in  cloth.  But  the  produce  of  150  days' labour  in  England  in  the  article  of  cloth,  is  equal  to the  produce  of  100  days'  labour  in  Poland.  If,  with the  produce  of  100  days'  labour,  she  can  purchase, not  the  produce  of  150,  but  the  produce  of  200,  she
 
@@ -1330,7 +1362,10 @@ The  only  substitute  for  money,  of  sufficient  importance to  require  expl
 
 The  use  of  this  species  of  obligation,  as  a  substitute for  money,  seems  to  have  originated  in  the invention  of  bills  of  exchange,  ascribed  to  the  Jews in  the  feudal  and  barbarous  ages.
 
-When  two  countries,  as  England  and  Holland, traded  with  one  another ;  when  England,  for  example, imported  Dutch  goods,  and  Holland  im^ ported  English  goods,  the  question  immediately arose,  how  payment  was  to  be  made  for  them.  If England  was  under  the  necessity  of  sending  gold and  silver  for  the  goods  which  she  had  brought  from Holland,  the  expense  was  considerable.  If  Holland was  under  the  necessity  of  sending  gold  and  silver  to England,  the  expense  was  also  considerable.  It  was very  obvious,  however,  that  if  there  were  two  indi..
+When  two  countries,  as  England  and  Holland, traded  with  one  another ;  when  England,  for  example, imported  Dutch  goods,  and  Holland  im^ ported  English  goods,  the  question  immediately arose,  how  payment  was  to  be  made  for  them.  If
+England  was  under  the  necessity  of  sending  gold and  silver  for  the  goods  which  she  had  brought  from
+Holland,  the  expense  was  considerable.  If  Holland was  under  the  necessity  of  sending  gold  and  silver  to
+England,  the  expense  was  also  considerable.  It  was very  obvious,  however,  that  if  there  were  two  indi..
 
 SECT.    IX — PAPER  MONEY  105
 
@@ -1448,7 +1483,8 @@ powers  might  be  granted  for  taking  the  necessary steps  to  protect  the 
 
 As  a  great  profit  attends  the  issuing  of  notes  in favourable  circumstances,  it  is  desirable  that  the benefit,  if  unattended  with  preponderant  evil,  should accrue  to  the  public.  The  profit,  it  is  observable, arising  from  the  interest  upon  the  notes  as  they  are lent,  is  altogether  distinct  from  the  other  benefit, arising  from  the  conversion  of  a  costly  medium  of exchange  into  instruments  of  production.
 
-The  issuing  of  notes  is  one  of  that  small  number of  businesses  which  it  suits  a  government  to  conduct ; a  business  which  may  be  reduced  to  a  strict  routine, and  falls  within  the  compass  of  a  small  number  of  clear and  definite  rules.  As  the  public  would,  in  this  case, be  its  own  banker,  and  could  not  fail  in  payments  to itself,  the  evils,  liable  to  arise  from  the  failure  of  the parties  who  issue  notes  to  fulfill  their  engagements, could  not  possibly  have  place.  The  people,  in  this case,  would  provide  the  funds  to  fulfill  the  engagements, and  the  people  would  receive  them.  Political  ^ Economy  does  not  contemplate  the  misapplication  of the  funds  provided  by  the  people.  The  cases  of  national bankruptcy,  and  of  the  non-payment  of  a  government paper,  by  which  the  people  of  various  countries have  suffered,  have  all  been  cases  in  which  the  Many have  been  plundered  for  the  benefit  of  the  Few.  When the  people,  as  a  body,  are  to  recei^  the  payment
+The  issuing  of  notes  is  one  of  that  small  number of  businesses  which  it  suits  a  government  to  conduct ; a  business  which  may  be  reduced  to  a  strict  routine, and  falls  within  the  compass  of  a  small  number  of  clear and  definite  rules.  As  the  public  would,  in  this  case, be  its  own  banker,  and  could  not  fail  in  payments  to itself,  the  evils,  liable  to  arise  from  the  failure  of  the parties  who  issue  notes  to  fulfill  their  engagements, could  not  possibly  have  place.  The  people,  in  this case,  would  provide  the  funds  to  fulfill  the  engagements, and  the  people  would  receive  them.  Political  ^
+Economy  does  not  contemplate  the  misapplication  of the  funds  provided  by  the  people.  The  cases  of  national bankruptcy,  and  of  the  non-payment  of  a  government paper,  by  which  the  people  of  various  countries have  suffered,  have  all  been  cases  in  which  the  Many have  been  plundered  for  the  benefit  of  the  Few.  When the  people,  as  a  body,  are  to  recei^  the  payment
 
 I
 
@@ -1506,7 +1542,8 @@ Experience  is  in  favour  of  all  these  conclusions ; since  it  has  been  
 
 118  CHAP.  Ill — INTERCHANGE.
 
-an  evil  of  great  magnitude,  under  so  imperfect  a  system of  banking  as  that  which  is  created  by  the  existence of  a  great  monopolizing  establishment,  like  the Bank  of  England  ;  under  such  a  system  of  banking as  that  which  we  have  been  just  contemplating, it  would  be  inconsiderable.  Where  one  great  bank supplies  the  circulation  of  a  great  part  of  the  country, there  is  opportunity  for  the  circulation  of  a  great amount  of  forged  notes,  and  motive  to  incur  both  a great  risk  and  a  great  expense.  But  if  every  bank supplied  only  a  small  district,  only  a  small  amount of  the  forged  notes  of  such  a  bank  could  find  their way  into  the  circulation.  Banks,  too,  which  are  subject to  the  useful  principle  of  competition,  are  afraid to  discredit  their  own  notes  and  render  the  people shy  of  taking  them,  by  refusing  payment  of  such  as are  forged ;  they  choose  rather  to  pay  them  in  silence, and  exert  themselves  as  well  as  they  can  to  detect  the authors  of  the  forgery,  and  circumscribe  its  amount.
+an  evil  of  great  magnitude,  under  so  imperfect  a  system of  banking  as  that  which  is  created  by  the  existence of  a  great  monopolizing  establishment,  like  the
+Bank  of  England  ;  under  such  a  system  of  banking as  that  which  we  have  been  just  contemplating, it  would  be  inconsiderable.  Where  one  great  bank supplies  the  circulation  of  a  great  part  of  the  country, there  is  opportunity  for  the  circulation  of  a  great amount  of  forged  notes,  and  motive  to  incur  both  a great  risk  and  a  great  expense.  But  if  every  bank supplied  only  a  small  district,  only  a  small  amount of  the  forged  notes  of  such  a  bank  could  find  their way  into  the  circulation.  Banks,  too,  which  are  subject to  the  useful  principle  of  competition,  are  afraid to  discredit  their  own  notes  and  render  the  people shy  of  taking  them,  by  refusing  payment  of  such  as are  forged ;  they  choose  rather  to  pay  them  in  silence, and  exert  themselves  as  well  as  they  can  to  detect  the authors  of  the  forgery,  and  circumscribe  its  amount.
 In  this  manner  the  public  are  exempted  from  loss ; and  if  a  loss  is  willingly  sustained  by  the  banks,  it is  only  because  they  find  compensation.
 
 3.  The  last  of  the  three  inconveniences,  liable
@@ -1656,15 +1693,21 @@ K  2
 
 132  CHAP,  hi — INTERCHANGE,  *
 
-is  habitual,  and  has  no  tendency  to  produce  a transit  of  the  metals,  resolves  itself  into  cost  of carriage.  Com,  butchers'-meat,  and  other  commodities, which  are  produced  in  Wales,  are  cheaper  than  in London,  because  the  supply  of  London  comes  from  a distance,  and  the  original  price  is  enhanced  by  cost of  carriage.  But,  as  there  are  certain  commodities which  thus  are  cheaper  in  Wales  than  in  London, so  there  are  others  which  are  cheaper  in  London  than in  Wales.  Such  are  all  the  commodities  which  are either  manufactured  in  London,  or  imported  into London,  from  abroad.  Just  as  the  corn,  and  other commodities,  which  come  from  Wales  to  London,  are enhanced  by  the  cost  of  carriage ;  so  those  commodities which  are  sent  from  London  to  Wales,  are  dearer in  Wales  than  in  London,  by  the  whole  of  the  cost which  is  incurred  in  transporting  them.  The  fact, therefore,  is,  that  in  Wales  some  commodities  are cheaper,  and  some  are  dearer,  than  in  London ;  but those  which  are  cheaper  are  the  articles  of  principal importance ;  they  are  the  necessaries  of  life,  the  articles, the  consumption  of  which  constitutes  the  principal part  of  almost  every  man's  expenditure.  What is  more,  they  are  the  articles  the  money-value  of which  determines  the  money-value  of  labour ;  every thing  which  a  man  has  done  for  him,  therefore,  is  done cheaper  than  it  is  in  London.  And,  lastly,  the  gross commodities,  which  are  the  produce  of  Wales,  cost much  more  for  carriage,  in  proportion  to  their  value, than  the  fine  commodities  which  are  received  from
+is  habitual,  and  has  no  tendency  to  produce  a transit  of  the  metals,  resolves  itself  into  cost  of carriage.  Com,  butchers'-meat,  and  other  commodities, which  are  produced  in  Wales,  are  cheaper  than  in
+London,  because  the  supply  of  London  comes  from  a distance,  and  the  original  price  is  enhanced  by  cost of  carriage.  But,  as  there  are  certain  commodities which  thus  are  cheaper  in  Wales  than  in  London, so  there  are  others  which  are  cheaper  in  London  than in  Wales.  Such  are  all  the  commodities  which  are either  manufactured  in  London,  or  imported  into
+London,  from  abroad.  Just  as  the  corn,  and  other commodities,  which  come  from  Wales  to  London,  are enhanced  by  the  cost  of  carriage ;  so  those  commodities which  are  sent  from  London  to  Wales,  are  dearer in  Wales  than  in  London,  by  the  whole  of  the  cost which  is  incurred  in  transporting  them.  The  fact, therefore,  is,  that  in  Wales  some  commodities  are cheaper,  and  some  are  dearer,  than  in  London ;  but those  which  are  cheaper  are  the  articles  of  principal importance ;  they  are  the  necessaries  of  life,  the  articles, the  consumption  of  which  constitutes  the  principal part  of  almost  every  man's  expenditure.  What is  more,  they  are  the  articles  the  money-value  of which  determines  the  money-value  of  labour ;  every thing  which  a  man  has  done  for  him,  therefore,  is  done cheaper  than  it  is  in  London.  And,  lastly,  the  gross commodities,  which  are  the  produce  of  Wales,  cost much  more  for  carriage,  in  proportion  to  their  value, than  the  fine  commodities  which  are  received  from
 
 SECT.  XIII— FOREIGN    TKADE.  J 33
 
-London:  the  cost  of  the  gross  commodities  in  London is  much  more  raised  above  the  price  of  them  in Wales,  than  the  price  of  the  fine  commodities  in Wales  is  raised  above  the  price  of  them  in  London.
+London:  the  cost  of  the  gross  commodities  in  London is  much  more  raised  above  the  price  of  them  in
+Wales,  than  the  price  of  the  fine  commodities  in
+Wales  is  raised  above  the  price  of  them  in  London.
 The  cost  of  living,  therefore,  is  greater  in  London than  in  Wales,  for  this  reason,  solely,  because  people in  London  pay  more  for  carriage.  If  the  value  of  the metal  in  Wales  rose  ever  so  little  above  that  limit, a  profit  equal  to  that  rise  would  immediately  operate as  a  motive  for  sending  it  to  Wales.
 
 From  two  places  in  the  same  country,  let  us transfer  the  consideration  to  two  different  countries.
-The  cost  of  living  is  higher ;  in  other  words,  the  value of  the  precious  metals  is  lower  in  England,  than  in Poland,  The  difference  here,  also,  resolves  itself wholly  into  the  cost  of  carriage.  Let  us  suppose  that England  receives  a  considerable  portion  of  her  supply of  corn  from  Poland,  and  sends  her  the  whole,  or  the greater  part,  of  her  fine  manufactures :  corn,  it  is evident,  will  be  dearer  in  England;  but  fine  manufactures will  be  dearer  in  Poland.  For  the  same  reasons that  money,  as  we  have  shown,  goes  farther  in  Wales than  in  London,  it  is  easy  to  see  that  it  will,  in  this case,  go  farther  in  Poland  than  in  England:  in  other words,  the  value  of  gold  in  Poland  will  be  greater than  in  England,  just  so  much  as  to  compensate  for the  greater  cost  of  carriage  which  England  sustains.
+The  cost  of  living  is  higher ;  in  other  words,  the  value of  the  precious  metals  is  lower  in  England,  than  in
+Poland,  The  difference  here,  also,  resolves  itself wholly  into  the  cost  of  carriage.  Let  us  suppose  that
+England  receives  a  considerable  portion  of  her  supply of  corn  from  Poland,  and  sends  her  the  whole,  or  the greater  part,  of  her  fine  manufactures :  corn,  it  is evident,  will  be  dearer  in  England;  but  fine  manufactures will  be  dearer  in  Poland.  For  the  same  reasons that  money,  as  we  have  shown,  goes  farther  in  Wales than  in  London,  it  is  easy  to  see  that  it  will,  in  this case,  go  farther  in  Poland  than  in  England:  in  other words,  the  value  of  gold  in  Poland  will  be  greater than  in  England,  just  so  much  as  to  compensate  for the  greater  cost  of  carriage  which  England  sustains.
 The  moment  it  rises  above  that  value,  a  profit  may be  made  by  sending  it  to  England.
 
 134  CHAP.  Ill — INTERCHANGE.
@@ -1677,7 +1720,8 @@ AMONG  THE  NATIONS  OF  THE  GLOBE.
 
 In  the  country  of  the  mines,  whence  gold  distributes itself  to  the  rest  of  the  world,  gold  is  in  relative plenty.  As  an  addition  is  constantly  making  to the  quantity  already  possessed,  there  is  a  constant tendency  in  the  gold  of  that  country  to  fall in  relative  value ;  in  other  words,  a  constant  tendency in  the  price  of  other  things  to  rise.  As  soon as  any  commodities  have  risen  sufficiently  high  to enable  them  to  be  imported,  they  will  come  in  from that  country,  be  it  what  it  may,  from  which,  prime cost  and  cost  of  carriage  taken  together,  they  come the  cheapest ;  and  gold  will  go  out  in  exchange.
 
-By  this  importation  of  gold  into  that  second Qountry,  it  becomes  relatively  plentiful  there,  and prices  rise.  Some  commodity,  or  commodities, become  there  at  last  so  dear,  that  they  can  be imported,  with  profit,  from  another  country:  commodities, as  in  the  previous  instance,  come  in,  and gold  goes  out.  It  is  unnecessary  to  trace  the  opera-
+By  this  importation  of  gold  into  that  second
+Qountry,  it  becomes  relatively  plentiful  there,  and prices  rise.  Some  commodity,  or  commodities, become  there  at  last  so  dear,  that  they  can  be imported,  with  profit,  from  another  country:  commodities, as  in  the  previous  instance,  come  in,  and gold  goes  out.  It  is  unnecessary  to  trace  the  opera-
 tion farther.     In  this  manner  gold  proceeds  from
 
 SECT.   XIV — FOREIGN   TRADE.  135
@@ -1686,9 +1730,12 @@ country  to  country,   through   the  whole   connected
 chain  of  the  commercial  world.
 
 In  a  preceding  section*  we  found  that  it  is  the interest  of  two  nations  to  exchange  with  one  another two  sorts  of  commodities,  as  often  as  the  relative  cost of  producing  them  is  different  in  the  two  countries.
-If  four  quarters  of  corn,  for  example,  and  20  yards of  cloth,  cost,  each,  the  same  quantity  of  labour  in England,  but  not  the  same  quantity  in  Poland,  it would  be  the  interest  of  the  two  countries,  the  ©ne to  produce  corn,  the  other  to  produce  cloth,  and  to exchange  them  with  one  another.
+If  four  quarters  of  corn,  for  example,  and  20  yards of  cloth,  cost,  each,  the  same  quantity  of  labour  in
+England,  but  not  the  same  quantity  in  Poland,  it would  be  the  interest  of  the  two  countries,  the  ©ne to  produce  corn,  the  other  to  produce  cloth,  and  to exchange  them  with  one  another.
 
-Suppose,  while  four  quarters  of  com  and  90  yards of  cloth  required  the  same  quantity  of  labour  in  England ;  that  in  Poland  20  yards  of  cloth  required  twice as  much  labour  as  four  quarters  of  corn.  In  these circumstances,  cloth,  as  compared  with  corn,  would be  twice  as  dear  in  Poland  as  in  England ;  in  other words,  four  quarters  of  com,  which  in  England  would be  of  equal  value  with  20  yards  of  cloth,  would  in Poland  be  equal  to  no  more  than  10  yards.  If Poland,  therefore,  should  send  corn  to  England;  the quantity  of  labour  which  produced  four  quarters,  or 10  yards  of  cloth,  in  Poland,  would  purchase  20 yards  in  England.  In  like  manner,  if  England should  send  cloth  to  Poland ;  the  same  quantity  of labour  which  produced  20  yards  of  cloth,  woidd obtain,  not  four  quarters,  only,  of  corn,  all  it  could
+Suppose,  while  four  quarters  of  com  and  90  yards of  cloth  required  the  same  quantity  of  labour  in  England ;  that  in  Poland  20  yards  of  cloth  required  twice as  much  labour  as  four  quarters  of  corn.  In  these circumstances,  cloth,  as  compared  with  corn,  would be  twice  as  dear  in  Poland  as  in  England ;  in  other words,  four  quarters  of  com,  which  in  England  would be  of  equal  value  with  20  yards  of  cloth,  would  in
+Poland  be  equal  to  no  more  than  10  yards.  If
+Poland,  therefore,  should  send  corn  to  England;  the quantity  of  labour  which  produced  four  quarters,  or 10  yards  of  cloth,  in  Poland,  would  purchase  20 yards  in  England.  In  like  manner,  if  England should  send  cloth  to  Poland ;  the  same  quantity  of labour  which  produced  20  yards  of  cloth,  woidd obtain,  not  four  quarters,  only,  of  corn,  all  it  could
 
 ♦P.  84—88.
 
@@ -1727,22 +1774,26 @@ BILLS  OF   EXCHANGE.
 
 The  moneys  of  different  countries  are  different ; that  is  to  say,  they  consist  of  different  portions  of  the precious  metals,  and  go  by  different  names.  The pound  sterling,  for  example,  is  tho  money  of  England, the  dollar  is  the  money  of  certain  other  countries ; and  the  pound  sterling  contains  one  quantity  of  the precious  metal,  the  dollar  contains  a  less  quantity ; and  so  of  other  varieties.
 
-The  purchases  which  are  made  by  one  country  in another  country  are,  like  other  purchases,  made  by money.  If  the  Dutch  merchant,  for  example,  purchase goods  in  England,  he  buys  them  at  so  many  pounds sterling.  If  the  English  merchant  buys  goods  in Holland,  he  buys  them  at  so  many  guilders.  To  pay the  pound  sterling,  the  Dutch  merchant  must  either send  the  English  money,  or  an  equivalent.  The direct  equivalent  is  a  quantity  of  the  precious  metal equal  to  what  is  contained  in  the  pounds  sterling  due.
+The  purchases  which  are  made  by  one  country  in another  country  are,  like  other  purchases,  made  by money.  If  the  Dutch  merchant,  for  example,  purchase goods  in  England,  he  buys  them  at  so  many  pounds sterling.  If  the  English  merchant  buys  goods  in
+Holland,  he  buys  them  at  so  many  guilders.  To  pay the  pound  sterling,  the  Dutch  merchant  must  either send  the  English  money,  or  an  equivalent.  The direct  equivalent  is  a  quantity  of  the  precious  metal equal  to  what  is  contained  in  the  pounds  sterling  due.
 If  the  Dutch  merchant  has  no  other  medium  but
 
 140  CHAP.  III^^INTERCHANGE.
 
 guilders,  he  must  send  as  many  guilders  as  contain an  equal  quantity  of  the  precious  metals.
 
-When  the  language  now  used  by  the  merchants  of Europe  was  established,  a  computation  was  made  of the  quantity  of  one  currency  which  contained  the same  quantity  of  the  precious  metal,  as  a  certain  given quantity  of  another.  This  was  called  the  par  of exchange.  The  guilder  contained  not  quite  so  much of  the  metal  as  two  shillings  English ;  but  to  simplify our  language,  let  us  suppose  that  it  contained just  as  much.  The  par  of  exchange  was  then,  10 guilders  to  1/. ;  or,  in  the  abridged  language  of  the merchants,  10.
+When  the  language  now  used  by  the  merchants  of
+Europe  was  established,  a  computation  was  made  of the  quantity  of  one  currency  which  contained  the same  quantity  of  the  precious  metal,  as  a  certain  given quantity  of  another.  This  was  called  the  par  of exchange.  The  guilder  contained  not  quite  so  much of  the  metal  as  two  shillings  English ;  but  to  simplify our  language,  let  us  suppose  that  it  contained just  as  much.  The  par  of  exchange  was  then,  10 guilders  to  1/. ;  or,  in  the  abridged  language  of  the merchants,  10.
 
 The  business  of  exchange,  however,  between  country and  country,  is  carried  on,  not  by  transmitting  currency or  the  metals,  but,  in  a  much  greater  degree, by  the  instrumentality  of  bills.  The  language  which the  merchants  have  adopted  for  caiTying  on  the  traffic of  bills,  is  very  elliptical  and  abridged ;  and  beings in  several  respects,  not  well  chosen,  is  a  source  of obscurity  and  misapprehension.
 
-The  simple  transaction  is  this.  The  merchant  in London,  to  whom  a  merchant  in  Amsterdam  owes  a sum  of  money,  writes  a  line  to  the  merchant  in  Amsterdam, directing  him  to  pay  the  money.  The  writing of  this  line  is  called  drawing ;  the  line  itself  is called  a  bill ;  and  the  person  whom  the  line  is  written
+The  simple  transaction  is  this.  The  merchant  in
+London,  to  whom  a  merchant  in  Amsterdam  owes  a sum  of  money,  writes  a  line  to  the  merchant  in  Amsterdam, directing  him  to  pay  the  money.  The  writing of  this  line  is  called  drawing ;  the  line  itself  is called  a  bill ;  and  the  person  whom  the  line  is  written
 
 SECT.  XV — THE    EXCHANGE.  141
 
-fo,  is  said  to  be  drawn  upon.  If  the  merchant  in London,  at  the  same  time  that  he  has  money  to  receive from  Amsterdam,  has  money  to  pay  in  Amsterdam, he  draws  his  bill  upon  his  debtor  in  Amsterdam,  to the  order  of  his  creditor ;  or,  in  other  words,  his  line written  to  the  person  who  owes  him  money  in  Amsterdam, is  a  line  directing  him  to  pay  the  amount to  that  other  person  to  whom  he  is  indebted.  If the  sum  to  be  received  is  equal  to  the  sum  to  be paid,  the  bill  discharges  the  debt;  if  it  is  less,  it pays  as  far  as  it  goes,  and  the  difference  constitutes a  balance.
+fo,  is  said  to  be  drawn  upon.  If  the  merchant  in
+London,  at  the  same  time  that  he  has  money  to  receive from  Amsterdam,  has  money  to  pay  in  Amsterdam, he  draws  his  bill  upon  his  debtor  in  Amsterdam,  to the  order  of  his  creditor ;  or,  in  other  words,  his  line written  to  the  person  who  owes  him  money  in  Amsterdam, is  a  line  directing  him  to  pay  the  amount to  that  other  person  to  whom  he  is  indebted.  If the  sum  to  be  received  is  equal  to  the  sum  to  be paid,  the  bill  discharges  the  debt;  if  it  is  less,  it pays  as  far  as  it  goes,  and  the  difference  constitutes a  balance.
 
 It  so  happens,  in  the  course  of  business,  that  the individuals  who  import  goods  from  Holland,  for example,  are  not  the  same  individuals  who  export goods  to  Holland.  The  merchants  who  import  corn,  or butter,  or  tallow,  from  Holland,  are  one  set  of  merchants ;  the  merchants  who  export  cottons  and  hardware to  Holland,  are  merchants  of  another  description. The  individuals,  therefore,  who  have  money to  receive  from  Holland,  have  nothing  to  do  with  any payments  in  Holland ;  they  make  a  demand  for  their money,  and  expect  it  shall  be  paid.  There  are  other individuals,  however,  who  have  money  to  pay  in  Holland, and  who,  to  save  themselves  the  expense  of sending  money,  are  desirous  of  obtaining  from  the individuals,  who  have  money  to  receive  from  Holland, orders  upon  their  debtors,  that  is,  bills  drawn  upon
 them,  for  the  sum.    The  English  exporters,  who  have
@@ -1769,7 +1820,8 @@ Dutch   merchant   who   exports   goods   to  England.
 
 144  CHAP,   in — INTERCHANGE.
 
-It  is  also  a  discouragement  to  the  English  merchant who  imports  goods  from  Holland,  and  who,  in  addition to  the  10,000  guilders  which  his  goods  have cost,  must  pay  something  more  than  1,000/.,  or 10,000  guilders,  for  a  bill  to  pay  them.  On  the other  hand,  there  is  an  encouragement  to  the  English merchant  who  exports  goods  to  Holland,  inasmuch as  he  receives  for  his  bill  of  10,000  guilders  on Holland,  rather  more  than  1,000/.,  which  is  the value  of  his  goods ;  he  is,  therefore,  stimulated,  by this  increase  of  profit,  to  increase  the  quantity  of his  trade.
+It  is  also  a  discouragement  to  the  English  merchant who  imports  goods  from  Holland,  and  who,  in  addition to  the  10,000  guilders  which  his  goods  have cost,  must  pay  something  more  than  1,000/.,  or 10,000  guilders,  for  a  bill  to  pay  them.  On  the other  hand,  there  is  an  encouragement  to  the  English merchant  who  exports  goods  to  Holland,  inasmuch as  he  receives  for  his  bill  of  10,000  guilders  on
+Holland,  rather  more  than  1,000/.,  which  is  the value  of  his  goods ;  he  is,  therefore,  stimulated,  by this  increase  of  profit,  to  increase  the  quantity  of his  trade.
 
 It  is  very  easy  to  see  what  is  the  limit  to  this variation  in  the  price  of  bills,  called,  in  the  language of  merchants,  the  exchange.  The  motive  to  the pm'chase  of  a  bill  is  the  obligation  of  paying  a  debt.
 The  merchant,  however,  on  whom  it  is  incumbent to  pay  a  debt  in  Holland,  can  pay  it  without  a  bill, by  sending  the  metal.  To  send  the  metal  is  attended with  a  certain  cost.  If  he  can  obtain  the  bill without  paying  beyond  this  cost,  he  will  purchase the  bill.  This  cost,  therefore,  is  the  utmost  amount of  the  premium  which  he  will  pay  for  a  bill,  and  the limit  to  the  rise  of  its  price.  As  the  cost  of  sending the  metal,  which  is  a  great  value  in  a  small  bulk,  is never  considerable,  the  exchange  can  never  vary  from par  to  a  considerable  amount.
@@ -1781,9 +1833,12 @@ SECT.  XV — THE   liXCHANGE,  145
 transferred   from  one  country  to  another,  by  means
 of  bills  of  exchange.
 
-If  a  balance  is  due  by  England  to  Holland,  and by  Hamburgh  to  England,  the  holder  of  a  bill  at Amsterdam  for  1,000/.,  upon  England,  will  probably not  send  his  bill  to  England,  where  it  wall fetch  him  only  1,000/. ;  but  to  Hamburgh,  where it  will  fetch  something  more.  A  debt,  which England  owed  to  Holland,  is  thus  paid  by  a credit  which  she  had  at  Hamburgh.  In  England, the  merchants,  who  have  imported  from  Holland, pay  for  the  goods  which  they  have  imported,  by paying  the  merchants,  who  have  exported  to  Hamburgh, for  the  goods  which  they  have  exported.
+If  a  balance  is  due  by  England  to  Holland,  and by  Hamburgh  to  England,  the  holder  of  a  bill  at
+Amsterdam  for  1,000/.,  upon  England,  will  probably not  send  his  bill  to  England,  where  it  wall fetch  him  only  1,000/. ;  but  to  Hamburgh,  where it  will  fetch  something  more.  A  debt,  which
+England  owed  to  Holland,  is  thus  paid  by  a credit  which  she  had  at  Hamburgh.  In  England, the  merchants,  who  have  imported  from  Holland, pay  for  the  goods  which  they  have  imported,  by paying  the  merchants,  who  have  exported  to  Hamburgh, for  the  goods  which  they  have  exported.
 
-Such  are  the  transactions  between  country  and country,  by  means  of  bills  of  exchange ;  and  such is  the  language  in  which  they  are  expressed.  There are  two  states  of  things  in  which  these  operations take  place :  The  First,  when  the  currency  of  both countries  remains  the  same  as  at  the  time  when  the par  of  exchange  was  originally  computed  ;  when  10 guilders  of  Holland,  for  example,  contained  as  much of  the  precious  metal  as  1/.  sterling;  and  the  par of  exchange,  of  course,  w^as  said  to  be  10 :  The Second,  when  the  relative  value  of  the  two  currencies does  not  remain  the  same ;  as,  for  example,  when 1/.,  instead  of  being  equal  to  10  guilders,  becomes equal  to  12,  or  to  no  more  than  8.
+Such  are  the  transactions  between  country  and country,  by  means  of  bills  of  exchange ;  and  such is  the  language  in  which  they  are  expressed.  There are  two  states  of  things  in  which  these  operations take  place :  The  First,  when  the  currency  of  both countries  remains  the  same  as  at  the  time  when  the par  of  exchange  was  originally  computed  ;  when  10 guilders  of  Holland,  for  example,  contained  as  much of  the  precious  metal  as  1/.  sterling;  and  the  par of  exchange,  of  course,  w^as  said  to  be  10 :  The
+Second,  when  the  relative  value  of  the  two  currencies does  not  remain  the  same ;  as,  for  example,  when 1/.,  instead  of  being  equal  to  10  guilders,  becomes equal  to  12,  or  to  no  more  than  8.
 
 I.
 
@@ -1822,13 +1877,15 @@ with  respect  to  the  20  per  cent.  Every  thing  which raises  the  exchang
 
 When  the  currencies  of  two  countries  are  metallic, a  change  in  their  relative  value  can  only  happen  by a  change  in  the  relative  quantity  of  the  metal  they contain ;  there  being  checks,  as  we  have  already seen,  which  prevent  any  considerable  difference  between the  value  of  a  metallic  currency  and  that  of the  metal  which  it  contains.  There  is,  however, another  case,  namely,  that  of  a  paper  money,  not convertible  into  the  metallic.  This  requires  to  be considered  by  itself.
 
-Let  us  resume  the  former  supposition,  that  the pound  sterling  contains  as  much  of  the  precious metal  as  10  guilders ;  and  let  us  suppose  that  a paper  money,  not  payable  in  the  metals,  is  issued  in England  in  such  quantity,  that  a  pound  in  that money  is  reduced  20  per  cent,  below  the  value  of  the metal  contained  in  a  pound  sterling  :  it  is  easy  to  see
+Let  us  resume  the  former  supposition,  that  the pound  sterling  contains  as  much  of  the  precious metal  as  10  guilders ;  and  let  us  suppose  that  a paper  money,  not  payable  in  the  metals,  is  issued  in
+England  in  such  quantity,  that  a  pound  in  that money  is  reduced  20  per  cent,  below  the  value  of  the metal  contained  in  a  pound  sterling  :  it  is  easy  to  see
 
 L  2
 
 148  CHAP.    Ill — INTERCHANGE.
 
-that  a  bill  for  100/.  sterling,  in  tliis  case,  is  of  the same  value,  exactly,  as  a  bill  for  100/.  sterling when  the  currency  was  degraded  by  losing  20  per cent  of  its  metal.  A  bill  for  100/.,  in  both  cases, is  equal  not  to  100  times  10  guilders,  but  400  times 8  guilders.  The  reason  is,  that  the  bill  will  in England  buy  only  as  much  of  the  metal  as  is contained  in  100  times  8  guilders.  It  will  exchange, therefore,  of  course,  only  for  a  bill  of  800  guilders.
+that  a  bill  for  100/.  sterling,  in  tliis  case,  is  of  the same  value,  exactly,  as  a  bill  for  100/.  sterling when  the  currency  was  degraded  by  losing  20  per cent  of  its  metal.  A  bill  for  100/.,  in  both  cases, is  equal  not  to  100  times  10  guilders,  but  400  times 8  guilders.  The  reason  is,  that  the  bill  will  in
+England  buy  only  as  much  of  the  metal  as  is contained  in  100  times  8  guilders.  It  will  exchange, therefore,  of  course,  only  for  a  bill  of  800  guilders.
 
 The  facts  may  be  expressed  in  the  form  of  a  general rule.  A  bill  drawn  upon  any  country  is  equal  in  value, when  it  arrives  in  that  country,  to  all  the  precious metal  which  the  money  for  which  it  is  drawn  can  purchase in  the  market :  a  bill  for  100/.,  for  example,  is equal  to  all  the  metal  which  it  can  purchase,  whether it  is  the  same  quantity  which  would  be  purchased  by 100/.  sterling,  or  less.  To  whatever  amount  the portion  which  it  can  purchase  is  less  than  what  could be  purchased  by  100/.  of  the  coins,  to  that  amount the  paper  money  is  degraded  below  what  would  be  the value  of  the  coins,  if  they  circulated  in  its  stead.  The exchange,  therefore,  against  any  country,  can  never exceed  the  amount  of  two  sums;  the  difference  between the  value  of  the  degraded  and  the  undegraded ciuTency,  or  the  difference  between  the  nominal  amount of  the  currency  and  the  quantity  of  the  precious metal  which  it  can  piu'chase,  for  the  first  item ; and  tlie  expense  of  sending  the  metal,  when  pur-
 chased, as  the  second.    It  thus  appears  how  perfectly
@@ -1846,7 +1903,8 @@ expressed  in  guilders  containing  a  certain  quantity of  the  metal.  The  
 
 An  objection,  however,  is  urged  against  this  con» elusion,  Some  persons  affirm  that  the  amount  of  an unfavourable  exchange  may  extend  far  beyond  the cost  of  sending  bullion  and  the  depreciation  of  the currency,  the  two  circumstances  by  which  we  have said  that  it  must  always  be  limited.
 
-The  argument  in  favour  of  this  affirmation  is, that  in  a  case  of  great  foreign  payments,  either  on account  of  government,  or  unusual  importations,  as  of corn  in  a  time  of  scarcity,  there  may  be  a  great (difficulty  in  procuring  metal  to  pay  the  balance,  It may  be  necessary  to  bring  it  from  a  foreign  country, and  of  course,  to  send  goods  in  order  to  pay  for  it.
+The  argument  in  favour  of  this  affirmation  is, that  in  a  case  of  great  foreign  payments,  either  on account  of  government,  or  unusual  importations,  as  of corn  in  a  time  of  scarcity,  there  may  be  a  great
+(difficulty  in  procuring  metal  to  pay  the  balance,  It may  be  necessary  to  bring  it  from  a  foreign  country, and  of  course,  to  send  goods  in  order  to  pay  for  it.
 In  that  case,  the  importer  of  the  bullion  has  to  incur the  whole  expense  of  sending  abroad  the  goods,  in addition  to  the  expense  of  transporting  the  metal.
 For  a  bill  of  exchange,  therefore,  he  will  give  a premium,  equal  not  only  to  the  cost  pf  remitting the  gold,  but  to  the  additional  an4  much  greater cost  of  sending  the  goods  which  arc  to  purchase  the gold.
 
@@ -1869,10 +1927,12 @@ How  then  stand  the  facts  ?  An  English  importer owes  a  certain  sum  of
 
 sending  united ;  and  not  otherwise.  But  the  gold costs  him  as  much  paper  as  the  paper  would  be  worth if  it  were  not  depreciated,  and  as  much  more  as  the depreciation  amounts  to.  The  cost  of  the  bill,  therefore, never  can  exceed  the  quantity  of  paper  which includes  the  two,  together  with  the  cost  of  sending the  gold  ;  in  other  words,  the  premium  upon  it  never can  exceed  the  amount  of  the  depreciation,  and  the cost  of  remitting  the  bullion  together.
 
-That  bullion,  when  wanted  on  any  particular emergency  and  imported  by  the  exportation  of  some British  commodity,  must  have  its  cost  enhanced  by the  cost  of  sending  the  goods  which  paid  for  it, is  a  notion  which,  after  what  has  been  established, hardly  requires  refutation.
+That  bullion,  when  wanted  on  any  particular emergency  and  imported  by  the  exportation  of  some
+British  commodity,  must  have  its  cost  enhanced  by the  cost  of  sending  the  goods  which  paid  for  it, is  a  notion  which,  after  what  has  been  established, hardly  requires  refutation.
 
 The  cause  why  things  are  more  dear  in  one  place, less  dear  in  another,  has  already  been  explained.
-When  carried  from  one  place  to  another,  they  are dearer  by  the  expense  of  carriage  in  the  place  to which  they  are  brought,  than  in  that  from  which they  come.  The  goods  which  go  to  the  country  of the  mines  are  dearer  by  the  cost  of  carriage  than in  the  countries  from  which  they  are  sent :  and  the bullion  which  goes  to  these  countries  is  dearer  by the  cost  of  carry ijng  the  bullion  ;  just  as  we  saw,  that the  goods  which  went  from  London  to  Wales  were dearer  in  Wales  than  in  London ;  but  the  goods which  came  from  Wales  to  London  were  dearer  in London  than  in  Wales.
+When  carried  from  one  place  to  another,  they  are dearer  by  the  expense  of  carriage  in  the  place  to which  they  are  brought,  than  in  that  from  which they  come.  The  goods  which  go  to  the  country  of the  mines  are  dearer  by  the  cost  of  carriage  than in  the  countries  from  which  they  are  sent :  and  the bullion  which  goes  to  these  countries  is  dearer  by the  cost  of  carry ijng  the  bullion  ;  just  as  we  saw,  that the  goods  which  went  from  London  to  Wales  were dearer  in  Wales  than  in  London ;  but  the  goods which  came  from  Wales  to  London  were  dearer  in
+London  than  in  Wales.
 
 SECT.    XV — THE    EXCHANGE.  153
 
@@ -1889,7 +1949,9 @@ If  England  in  a  season  of  scarcity  sends  to  Poland for  corn,  the  cor
 free  of  the  cost  of  carriage,  therefore  as  cheap  as  in England.  The  facts,  it  is  evident,  will  be  these:
 The  corn  will  be  dearer  in  England  than  in  Poland, fey  the  cost  of  bringing  it  from  Poland ;  And  the cloth  ^ill  be  dearer  in  Poland  than  in  England,  by iht  eost  of  caiTying  the  cloth.
 
-If  we  suppose  that  the  money  of  Poland,  call  it  a lix-dollar,  is  such,  that  it  is  equal  to  one-fourth  of  a pound  sterling,  it  will  be  easy  to  trace  all  the  possible cases  of  the  exchange.  If  the  quantity  of  corn  bought in  Poland  for  England  cost  one  million  of  rix  dollars ; and  if  the  cloth  which  in  like  manner  is  bought  in England  for  Poland  costs  250,000/. ;  bills  drawn  upon Poland,  for  the  said  250,000/.,  will  exactly  pay  for  the one  million  of  dollars,  and  the  exchange  will  be  at pax,  being  in  no  degree  affected  by  the  cost  of  earriage  either  of  the  corn  or  the  cloth.  If  the  value  of  the cloth  imported  by  Poland  were  less  than  250,000/.
+If  we  suppose  that  the  money  of  Poland,  call  it  a lix-dollar,  is  such,  that  it  is  equal  to  one-fourth  of  a pound  sterling,  it  will  be  easy  to  trace  all  the  possible cases  of  the  exchange.  If  the  quantity  of  corn  bought in  Poland  for  England  cost  one  million  of  rix  dollars ; and  if  the  cloth  which  in  like  manner  is  bought  in
+England  for  Poland  costs  250,000/. ;  bills  drawn  upon
+Poland,  for  the  said  250,000/.,  will  exactly  pay  for  the one  million  of  dollars,  and  the  exchange  will  be  at pax,  being  in  no  degree  affected  by  the  cost  of  earriage  either  of  the  corn  or  the  cloth.  If  the  value  of  the cloth  imported  by  Poland  were  less  than  250,000/.
 England  would  no  doubt  have  a  balance  to  pay,  and bills  on  Poland  would  bear  a  premium.  They  coidd  not, however,  bear  a  premium  beyond  the  charge  of  sending bullion;  because  at  this  additional  cost  the  English  im« porter  would  discharge  his  debt  without  the  medium  of a  bill.  It  thus  appeai-s  that,  in  constituting  an  unfavourable exchange,  the  cost  of  carrying  the  bullion from  the  country  which  owes  the  balance,  is  the  only circumstance  to  which  any  effect  is  to  be  allowed.
 
 Thib   balance  may  have  accrued  at  a  time  wheu
@@ -2492,7 +2554,8 @@ P  2
 
 SECTION  Fill
 
-TAXES  ON  commodities;  either  some  particular COMMODITIES  ;  OR  ALL  COMMODITIES EQUALLY.
+TAXES  ON  commodities;  either  some  particular COMMODITIES  ;  OR  ALL  COMMODITIES
+EQUALLY.
 
 Taxes  on  commodities  may  either  affect  some particular  kinds,  or  all  commodities  equally.
 
@@ -2657,7 +2720,8 @@ of  falling  upon  nobody.     It  falls  not  upon  the  man
 
 SECT.    XIV — TAXES   ON    MONEY.  227
 
-who  carries  bullion  to  be  coined,  because  he  carries it  only  when  the  coins  are  equal  in  value  to  the tax  and  bullion  together.  It  falls  not  upon  the persons  to  whom  the  coins  are  paid  as  the  medium '  of  exchange ;  because  they  are  of  the  same  value  to them,  as  if  they  contained  the  whole  of  the  bullion for  which  they  would  exchange.
+who  carries  bullion  to  be  coined,  because  he  carries it  only  when  the  coins  are  equal  in  value  to  the tax  and  bullion  together.  It  falls  not  upon  the persons  to  whom  the  coins  are  paid  as  the  medium
+'  of  exchange ;  because  they  are  of  the  same  value  to them,  as  if  they  contained  the  whole  of  the  bullion for  which  they  would  exchange.
 
 This  is  a  tax,  therefore,  which  ought  always  to  be carried  as  far  as  the  peculiar  limit  to  which  it  is  subject will  admit.  The  limit  to  which  it  is  subject,  is the  mducement  to  illicit  coining.  If  the  tax  is raised  so  high,  as  to  pay  the  coiner  for  his  expenses and  the  risk  of  detection,  illicit  coinage  is  ensured.
 
@@ -2680,7 +2744,8 @@ only  3/.  of  coins,  but  an  ounce  of  bullion,   if  pre-
 
 SECT.  XIV — TAXES   ON   MONEY.  229
 
-ferred ;  it  is  evident  that  the  bank,  in  that  case,  has an  interest  in  preventing  the  currency  from  sinking in  value.  If  the  currency  is  so  high  in  value,  that Si.  of  currency  is  really  equal  in  value  to  an  ounce  of bulHon,  the  hank  loses  nothing  by  being  obliged  to give  for  it  an  ounce  of  bullion  ;  if  it  is  so  depressed in  value,  that  3/.  of  it  is  not  worth  an  ounce  of  bullion, it  does  lose.  The  check  upon  the  issue  of  paper is  thus  made  to  operate  earlier.
+ferred ;  it  is  evident  that  the  bank,  in  that  case,  has an  interest  in  preventing  the  currency  from  sinking in  value.  If  the  currency  is  so  high  in  value,  that
+Si.  of  currency  is  really  equal  in  value  to  an  ounce  of bulHon,  the  hank  loses  nothing  by  being  obliged  to give  for  it  an  ounce  of  bullion  ;  if  it  is  so  depressed in  value,  that  3/.  of  it  is  not  worth  an  ounce  of  bullion, it  does  lose.  The  check  upon  the  issue  of  paper is  thus  made  to  operate  earlier.
 
 A  tax  upon  the  precious  metals,  when  imported,  or extracted  from  the  mines,  would,  as  far  as  the  metals were  destined  to  the  ordinary  purposes  of  use  o^ ornament,  fall  upon  the  consumers ;  it  would,  as  far as  the  metals  were  used  for  currency,  fall  upon  nobody.
 
@@ -2716,7 +2781,8 @@ In  England  the  same  quantity  of  labour  that  pro-
 
 232  CHAP.    IV— CONSUMPTION.
 
-duced  one  yard  of  broad  cloth,  would  produce  only seven  yards  of  linen.  But  in  Germany,  one  yard  of this  cloth  would  purchase  twelve  yards  of  linen, England,  therefore,  by  exporting  broad  cloth  in exchange  for  linen,  would  gain  the  whole  of  the difference  between  seven  yards  of  linen  .  and twelve.
+duced  one  yard  of  broad  cloth,  would  produce  only seven  yards  of  linen.  But  in  Germany,  one  yard  of this  cloth  would  purchase  twelve  yards  of  linen,
+England,  therefore,  by  exporting  broad  cloth  in exchange  for  linen,  would  gain  the  whole  of  the difference  between  seven  yards  of  linen  .  and twelve.
 
 If,  in  these  circumstances,  a  tax  in  England  were laid  upon  broad  cloth,  which  raised  the  price  to twenty-four  shillings,  what  would  be  the  consequences  ?
 

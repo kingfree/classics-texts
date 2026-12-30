@@ -237,7 +237,8 @@ Y en aquel tiempo, como Cortés envió aquel oro y el tiro, y las riquezas que h
 
 Dejemos esto, y digamos en qué paró el pleito de Martin Cortés con el Ribera sobre los tantos mil pesos que enviaba Cortés á su padre, y es, que andando en el pleito, y pasando Ribera por la villa de Cadahalso, comió ó almorzó unos torreznos, y ansí como los comió murió súpitamente y sin confesion; perdónele Dios, amen.
 
-Dejemos lo acaecido en Castilla, y volvamos á decir de la Nueva-España, cómo Cortés estaba siempre entendido en la ciudad de Méjico que fuese muy bien poblada de los naturales mejicanos, como de ántes estaba, y les dió franquezas y libertades que no pagasen tributo á su majestad hasta que tuviesen hechas sus casas y aderezadas calzadas y puentes, y todos los edificios y caños por donde solia venir el agua de Chalputepeque para entrar en Méjico, y en la poblacion de los españoles tuviesen hechas iglesias y hospitales, de los cuales cuidaba como superior y vicario el buen Padre Fray Bartolomé de Olmedo, y habia él mismo recogido en un hospital todos los indios enfermos y los curaba con mucha caridad, y otras cosas que convenian.
+Dejemos lo acaecido en Castilla, y volvamos á decir de la Nueva-España, cómo Cortés estaba siempre entendido en la ciudad de Méjico que fuese muy bien poblada de los naturales mejicanos, como de ántes estaba, y les dió franquezas y libertades que no pagasen tributo á su majestad hasta que tuviesen hechas sus casas y aderezadas calzadas y puentes, y todos los edificios y caños por donde solia venir el agua de
+Chalputepeque para entrar en Méjico, y en la poblacion de los españoles tuviesen hechas iglesias y hospitales, de los cuales cuidaba como superior y vicario el buen Padre Fray Bartolomé de Olmedo, y habia él mismo recogido en un hospital todos los indios enfermos y los curaba con mucha caridad, y otras cosas que convenian.
 
 Y en aquel tiempo vinieron de Castilla al puerto de Veracruz doce frailes franciscos, y por Vicario general de ellos un muy buen religioso que se decia Fray Martin de Valencia, y era natural de una villa de tierra de campo que se decia Valencia de don Juan; y este muy reverendo religioso venia nombrado por el Santo Padre para ser vicario, y lo que en su venida y recebimiento se hizo diré adelante.
 
@@ -416,7 +417,8 @@ Despues de despedidos el factor y el veedor, lo primero que mandó Cortés fué 
 
 Ya he dicho otras veces que estaba poblada aquella villa de los conquistadores más antiguos de Méjico, y todos los más hijosdalgo, que se habian hallado en las conquistas pasadas de Méjico, y en el tiempo que habiamos de reposar de los grandes trabajos y procurar de haber algunos bienes y granjerías, nos mandó ir jornada de más de quinientas leguas, y toda la más tierra por donde íbamos de guerra, y dejamos perdido cuanto teniamos, y estuvimos en el viaje más de dos años y tres meses.
 
-Pues volviendo á nuestra plática, ya estábamos todos apercebidos con nuestras armas y caballos, que no le osábamos decir de no; é ya que alguno se lo decia, por fuerza le hacia ir; y éramos por todos, ansí los de Guacacualco como los de Méjico, sobre ducientos y cincuenta soldados, y los ciento y treinta de á caballo, y los demas escopeteros y ballesteros, sin otros muchos soldados nuevamente venidos de Castilla; y luego me mandó á mí que fuese por capitan de treinta españoles y de tres mil indios mejicanos, y fuese á unos pueblos que estaban de guerra, que se decian Cimatan, é que en aquellos pueblos mantuviese los tres mil indios mejicanos, y si los naturales de aquella provincia estuviesen de paz ó se viniesen á someter al servicio de su majestad, que no les hiciese enojo ni fuerza ninguna, salvo mandar dar de comer á aquellas gentes; y si no quisiesen venir, que los enviase á llamar tres veces de paz, de manera que lo entendiesen muy bien, é por ante un escribano que iba conmigo é testigos; y si no quisiesen venir, que les diese guerra, y para ello me dió poder y sus instrucciones, las cuales tengo hoy dia firmadas de su nombre y de su secretario Alonso Valiente; y ansí hice aquel viaje como lo mandó, quedando de paz aquellos pueblos; mas dende á pocos meses, como vieron que quedaban pocos españoles en Guacacualco, é íbamos los conquistadores con Cortés, se tornaron á alzar, y luego salí con mis soldados españoles é indios mejicanos al pueblo donde Cortés mandó que saliese, que se decia Iquinuapa.
+Pues volviendo á nuestra plática, ya estábamos todos apercebidos con nuestras armas y caballos, que no le osábamos decir de no; é ya que alguno se lo decia, por fuerza le hacia ir; y éramos por todos, ansí los de Guacacualco como los de Méjico, sobre ducientos y cincuenta soldados, y los ciento y treinta de á caballo, y los demas escopeteros y ballesteros, sin otros muchos soldados nuevamente venidos de
+Castilla; y luego me mandó á mí que fuese por capitan de treinta españoles y de tres mil indios mejicanos, y fuese á unos pueblos que estaban de guerra, que se decian Cimatan, é que en aquellos pueblos mantuviese los tres mil indios mejicanos, y si los naturales de aquella provincia estuviesen de paz ó se viniesen á someter al servicio de su majestad, que no les hiciese enojo ni fuerza ninguna, salvo mandar dar de comer á aquellas gentes; y si no quisiesen venir, que los enviase á llamar tres veces de paz, de manera que lo entendiesen muy bien, é por ante un escribano que iba conmigo é testigos; y si no quisiesen venir, que les diese guerra, y para ello me dió poder y sus instrucciones, las cuales tengo hoy dia firmadas de su nombre y de su secretario Alonso Valiente; y ansí hice aquel viaje como lo mandó, quedando de paz aquellos pueblos; mas dende á pocos meses, como vieron que quedaban pocos españoles en Guacacualco, é íbamos los conquistadores con Cortés, se tornaron á alzar, y luego salí con mis soldados españoles é indios mejicanos al pueblo donde Cortés mandó que saliese, que se decia Iquinuapa.
 
 Volvamos á Cortés y á su viaje: que salió de Guacacualco y fué á Tonala, que hay ocho leguas, y luego pasó un rio en canoas y fué á otro pueblo que se dice el Ayagualulco, y pasó otro rio en canoas, y dende el Ayagualulco pasó siete leguas de allí un estero que entra en el mar, y le hicieron una puente que habia de largo cerca de medio cuarto de legua; cosa espantosa cómo la hicieron en el estero, porque siempre Cortés enviaba adelante dos capitanes de los vecinos de Guacacualco, y uno dellos se decia Francisco de Medina, hombre diligente, que sabia muy bien mandar á los naturales desta tierra.
 
@@ -660,7 +662,8 @@ Y una noche vinieron muchos indios guerreros de los pueblos cercanos y de las es
 
 Dejemos de contar cuentos, y quiero decir que luego Sandoval acordó que fuésemos á otros pueblos que agora están cerca de unas minas que descubrieron dende á tres años; y dende allí fuimos á otro pueblo que se dice Quinistan, y otro dia á hora de Misa fuimos á Naco, y en aquella sazon era buen pueblo y hallámosle despoblado de aquel mismo dia; y despues de nos aposentar en unos patios muy grandes, adonde habian degollado al maestre de campo Cristóbal de Olí, otras veces por mí nombrado, que estaba el pueblo bien bastecido de maíz y de frisoles y ají, y tambien hallamos un poco de sal, que era la cosa que más deseábamos, y allí asentamos nuestro fardaje, como si hubiéramos de estar en él para siempre.
 
-Hay en este pueblo la mejor agua que habiamos visto en toda la Nueva-España, y un árbol que en mitad de la siesta, por recio sol que hiciese, parecia que la sombra del árbol refrescaba el corazon, y caia dél uno como rocío muy delgado que confortaba las cabezas; y aqueste pueblo en aquella sazon fué muy poblado y en buen asiento, y habia fruta de los zapotes colorados y de los chicos, y estaba en comarca de otros pueblos chicos.
+Hay en este pueblo la mejor agua que habiamos visto en toda la
+Nueva-España, y un árbol que en mitad de la siesta, por recio sol que hiciese, parecia que la sombra del árbol refrescaba el corazon, y caia dél uno como rocío muy delgado que confortaba las cabezas; y aqueste pueblo en aquella sazon fué muy poblado y en buen asiento, y habia fruta de los zapotes colorados y de los chicos, y estaba en comarca de otros pueblos chicos.
 
 Y dejallo hé aquí, y diré lo que allí nos avino.
 
@@ -1105,7 +1108,8 @@ Dejemos á su majestad embarcado con buen viaje, y volvamos á Cortés y las gra
 
 Quiero traer á la memoria otras cosas que á Cortés le acaecieron en Castilla el tiempo que estuvo en la córte, y fué, que triunfaba con mucha alegría, y segun dijeron muchas personas que vinieron de allá, que estaban en su compañía, que hubo fama que la serenísima Emperatriz doña Isabel, nuestra señora, no estaba tan bien en los negocios de Cortés como al principio que llegó á la córte, cuando alcanzó á saber que habia sido ingrato al Cardenal y al Real Consejo de Indias, y aun al comendador mayor de Leon y con la señora doña María de Mendoza, y alcanzó á saber que tenia otras muy ricas piedras, mejores que las que le hubo dado; y con todo esto que le informaron, mandó á los del Real Consejo de Indias que en todo fuese ayudado; y entónces capituló Cortés que enviaria por ciertos años por la mar del Sur dos navíos de armada bien abastecidos, y con setenta soldados y capitanes con todo género de armas, á su costa, á descubrir islas é otras tierras, y que de lo que descubriese le harian ciertas mercedes; á las cuales capitulaciones me remito, porque ya no se me acuerdan.
 
-Y tambien en aquel instante estaba en la córte un don Pedro de la Cueva, comendador mayor de Alcántara, hermano del duque de Alburquerque, porque este caballero fué el que su majestad habia mandado que fuese á la Nueva-España con gran copia de soldados á cortar la cabeza á Cortés si le hallase culpado, é á otras cualesquier personas que hubiesen hecho alguna cosa en deservicio de su majestad; y como vió á Cortés, y supo que su majestad le habia hecho marqués, y era casado con la señora doña Juana de Zúñiga, se holgó mucho dello, y se comunicaba cada dia el comendador don Pedro de la Cueva con el marqués don Fernando Cortés; y dijo al mismo Cortés que si por ventura fuera á la Nueva-España y llevara los soldados que su majestad le mandaba, que por más leal y justificado que le hallase, que por fuerza habia de pagar la costa de los soldados, y aun su huida, y que fueran más de trescientos mil pesos; y que lo hizo mejor de venir ante su majestad.
+Y tambien en aquel instante estaba en la córte un don Pedro de la Cueva, comendador mayor de Alcántara, hermano del duque de
+Alburquerque, porque este caballero fué el que su majestad habia mandado que fuese á la Nueva-España con gran copia de soldados á cortar la cabeza á Cortés si le hallase culpado, é á otras cualesquier personas que hubiesen hecho alguna cosa en deservicio de su majestad; y como vió á Cortés, y supo que su majestad le habia hecho marqués, y era casado con la señora doña Juana de Zúñiga, se holgó mucho dello, y se comunicaba cada dia el comendador don Pedro de la Cueva con el marqués don Fernando Cortés; y dijo al mismo Cortés que si por ventura fuera á la Nueva-España y llevara los soldados que su majestad le mandaba, que por más leal y justificado que le hallase, que por fuerza habia de pagar la costa de los soldados, y aun su huida, y que fueran más de trescientos mil pesos; y que lo hizo mejor de venir ante su majestad.
 
 Y porque tuvieron otras muchas pláticas, que aquí no relato, las cuales de Castilla nos escribieron personas que se hallaron presentes á ellas, y de todo lo demas por mí relatado en el capítulo que dello habla; y demas desto, nuestros procuradores lo escribieron, y aun el mismo marqués escribió los grandes favores que de su majestad alcanzó, y no declaró la causa por que no le dieron la gobernacion.
 
@@ -1260,7 +1264,8 @@ Los cuales dos navíos con buen viaje llegaron donde Cortés estaba, y cuando vi
 
 Y demas desto, luego se vinieron todos los soldados y capitanes que habia dejado en aquella isla ó bahía que llaman la California; y esto de su venida no sé de qué manera fué, si ellos de hecho se vinieron, ó el Virey y la Audiencia Real les dió licencia para ello; y desde á pocos meses, como Cortés estaba algo más reposado, envió otros navíos bien bastecidos, así de pan y carne como de buenos marineros, y sesenta soldados y buenos pilotos, y fué en ellos por capitan el Francisco de Ulloa, otras veces por mí nombrado; y aquestos navíos que envió, fué que la Audiencia Real de Méjico se lo mandaba expresamente que los enviase, para cumplir Cortés lo capitulado con su majestad, segun dicho tengo en los capítulos pasados que dello hablan.
 
-Volvamos á nuestra relacion, y es que salieron del puerto de la Natividad por el mes de Junio de mil y quinientos y treinta y tantos años, y esto de los años no me acuerdo bien; y le mandó Cortés al capitan que corriesen la costa adelante y acabasen de bajar la California, y procurasen de buscar al capitan Diego Hurtado, que nunca más pareció; y tardó en el viaje en ir y venir siete meses, y sé que no hizo cosa que de contar sea; y volvió al puerto de Xalisco, y dende á pocos dias que el Ulloa estaba en tierra descansando, un soldado de los que habia llevado en su capitanía le aguardó en parte que le dió de estocadas, donde le mató; y en esto que he dicho paró los viajes y descubrimientos que el marqués hizo; y aun le oí decir muchas veces que habia gastado en las armadas sobre trecientos mil pesos de oro; y para que su majestad le pagase alguna cosa dello, y sobre el contar de los vasallos, determinó de ir á Castilla, y para demandar á Nuño de Guzman cierta cantidad de pesos de oro de los que la Real audiencia le hubo sentenciado al Nuño de Guzman que pagase á Cortés de cuando le mandó vender sus bienes; porque en aquel tiempo el Nuño de Guzman fué preso á Castilla; y si miramos en ello, en cosa ninguna tuvo ventura despues que ganó la Nueva-España, y dicen que son maldiciones que le echaron.
+Volvamos á nuestra relacion, y es que salieron del puerto de la Natividad por el mes de Junio de mil y quinientos y treinta y tantos años, y esto de los años no me acuerdo bien; y le mandó Cortés al capitan que corriesen la costa adelante y acabasen de bajar la
+California, y procurasen de buscar al capitan Diego Hurtado, que nunca más pareció; y tardó en el viaje en ir y venir siete meses, y sé que no hizo cosa que de contar sea; y volvió al puerto de Xalisco, y dende á pocos dias que el Ulloa estaba en tierra descansando, un soldado de los que habia llevado en su capitanía le aguardó en parte que le dió de estocadas, donde le mató; y en esto que he dicho paró los viajes y descubrimientos que el marqués hizo; y aun le oí decir muchas veces que habia gastado en las armadas sobre trecientos mil pesos de oro; y para que su majestad le pagase alguna cosa dello, y sobre el contar de los vasallos, determinó de ir á Castilla, y para demandar á Nuño de Guzman cierta cantidad de pesos de oro de los que la Real audiencia le hubo sentenciado al Nuño de Guzman que pagase á Cortés de cuando le mandó vender sus bienes; porque en aquel tiempo el Nuño de Guzman fué preso á Castilla; y si miramos en ello, en cosa ninguna tuvo ventura despues que ganó la Nueva-España, y dicen que son maldiciones que le echaron.
 
 CAPÍTULO CCI.
 
@@ -1269,7 +1274,8 @@ DE LAS PACES DEL CRISTIANÍSIMO EMPERADOR NUESTRO SEÑOR, DE GLORIOSA
 MEMORIA, CON EL REY FRANCISCO DE FRANCIA, CUANDO LAS VISTAS DE
 AGUAS-MUERTAS.
 
-En el año de 38 vino nueva á Méjico que el Cristianísimo Emperador nuestro señor, de gloriosa memoria, fué á Francia, y el Rey Francisco de Francia le hizo gran recebimiento en un puerto que se dice Aguas-Muertas, donde se hicieron paces y se abrazaron los Reyes con gran amor, estando presente madama Leonor, Reina de Francia, mujer del Rey Francisco y hermana del Emperador, de felice recordacion, nuestro señor, donde se hizo gran solemnidad y fiestas en aquellas paces, y por honra y alegría dellas, el Virey don Antonio de Mendoza y el marqués del Valle y la Real audiencia y ciertos caballeros conquistadores hicieron grandes fiestas.
+En el año de 38 vino nueva á Méjico que el Cristianísimo Emperador nuestro señor, de gloriosa memoria, fué á Francia, y el Rey Francisco de Francia le hizo gran recebimiento en un puerto que se dice
+Aguas-Muertas, donde se hicieron paces y se abrazaron los Reyes con gran amor, estando presente madama Leonor, Reina de Francia, mujer del Rey Francisco y hermana del Emperador, de felice recordacion, nuestro señor, donde se hizo gran solemnidad y fiestas en aquellas paces, y por honra y alegría dellas, el Virey don Antonio de Mendoza y el marqués del Valle y la Real audiencia y ciertos caballeros conquistadores hicieron grandes fiestas.
 
 En esta sazon habian hecho amistades el marqués del Valle y el Visorey don Antonio de Mendoza, que estaban algo amordazados sobre el contar de los vasallos del marquesado y sobre que el Virey favoreció mucho al Nuño de Guzman para que no pagase la cantidad de pesos de oro que se debia á Cortés desde el tiempo que fué el Nuño de Guzman presidente en Méjico; y acordaron de hacer grandes fiestas y regocijos, y fueron tales, que otras como ellas, á lo que á mí me parece, no he visto hacer en Castilla, así de justas y juegos de cañas, correr toros, encontrarse unos caballeros con otros, y otros grandes disfraces que habia; é todo esto que he dicho no es nada para las muchas invenciones de otros juegos, como se solian hacer en Roma cuando entraban triunfando los cónsules y capitanes que habian vencido batallas, y los epitafios y carteles que sobre cada cosa habia; y el inventor de aquellas cosas fué un caballero romano que se decia Luis de Leon, persona que decian que era de linaje de los patricios, natural de Roma.
 
@@ -1367,7 +1373,8 @@ Y tambien tuvo dos hijos varones bastardos, que se decian don Martin Cortés, qu
 
 La letra y blason que traia en sus armas é reposteros fueron de muy esforzado varon y conforme á sus heróicos hechos, y estaban en latin, y como yo no sé latin, no lo declaro; y traia en ellos siete cabezas de Reyes presos en una cadena, é á lo que á mí me parece, segun vi y entiendo, fueron los Reyes que agora diré: Montezuma, gran señor de Méjico, é Cacamatzin, su sobrino de Montezuma, que tambien fué gran señor de Tezcuco, é á Coadlabaca, que ansimismo era señor de Iztapalapa y de otros pueblos, y al señor de Tacuba é al señor de Cuyoacan, é á otro gran cacique de dos provincias que se decian Tulapa, junto á Matalcingo.
 
-Este que dicho tengo, decian que era hijo de una su hermana de Montezuma, y muy propincuo heredero de Méjico; y el postrer Rey fué Guatemuz, el que nos dió guerra é defendia la ciudad cuando la ganamos á ella y á sus provincias; y estos siete grandes caciques son los que el marqués traia en sus reposteros y blasones por armas, porque de otros Reyes yo no me acuerdo que se hubiesen preso que fuesen Reyes, como dicho tengo en el capítulo que dello habla; pasaré adelante, y diré su proporcion y condicion de Cortés.
+Este que dicho tengo, decian que era hijo de una su hermana de
+Montezuma, y muy propincuo heredero de Méjico; y el postrer Rey fué Guatemuz, el que nos dió guerra é defendia la ciudad cuando la ganamos á ella y á sus provincias; y estos siete grandes caciques son los que el marqués traia en sus reposteros y blasones por armas, porque de otros Reyes yo no me acuerdo que se hubiesen preso que fuesen Reyes, como dicho tengo en el capítulo que dello habla; pasaré adelante, y diré su proporcion y condicion de Cortés.
 
 Fué de buena estatura y cuerpo y bien proporcionado y membrudo, y la color de la cara tiraba algo á cenicienta, é no muy alegre; y si tuviera el rostro más largo, mejor le pareciera; los ojos en el mirar amorosos, y por otra graves; las barbas tenia algo prietas y pocas y rasas, y el cabello que en aquel tiempo se usaba era de la misma manera que las barbas, y tenia el pecho alto y la espalda de buena manera, y era cenceño y de poca barriga y algo estevado, y las piernas y muslos bien sacados, y era buen jinete y diestro de todas armas, ansí á pié como á caballo, y sabia muy bien menearlas, y sobre todo, corazon y ánimo, que es lo que hace al caso.
 
@@ -1457,7 +1464,8 @@ Y tambien dijo Cortés que tuvo muy buenos y valerosos soldados, y que peleábam
 
 Volvamos á nuestra relacion: pasó otro muy buen capitan y bien animoso, que se decia Juan Velazquez de Leon, murió en las puentes.
 
-Pasó D. Francisco de Montejo, que despues de ganado Méjico fué Adelantado de Yucatan, murió en Castilla.
+Pasó D. Francisco de Montejo, que despues de ganado Méjico fué
+Adelantado de Yucatan, murió en Castilla.
 
 Y pasó Luis Marin, capitan que fué en lo de Méjico, persona preeminente y bien esforzado, murió de su muerte.
 
@@ -1767,7 +1775,8 @@ Y pasó otro soldado que se decia Diego Hernandez, natural de Salces de los Gall
 
 É pasaron dos buenos soldados que se decian por sobrenombre San Juan; al uno llamábamos San Juan el Entonado, porque era muy presuntuoso, murió en poder de indios; y el otro se decia San Juan de Vichilla, era gallego, murió de su muerte.
 
-É pasó otro buen soldado que se decia Izquierdo, natural de Castromocho, fué vecino en la villa de San Miguel, sujeta á Guatimala, murió de su muerte.
+É pasó otro buen soldado que se decia Izquierdo, natural de
+Castromocho, fué vecino en la villa de San Miguel, sujeta á Guatimala, murió de su muerte.
 
 É pasó un Aparicio Martin, que casó con una que se decia la Medina, natural de Medina de Rioseco, vecino que fué de San Miguel, murió de su muerte.
 
@@ -1841,7 +1850,8 @@ Este fué el que estuvo malo de pensamiento cómo sacaban dos quintos del oro, e
 
 É tambien pasó otro Lorenzo Ginovés, vecino que fué de Guaxaca, marido de una portuguesa vieja, murió de su muerte.
 
-É pasó otro soldado que se decia Enrique, natural de tierra de Palencia; este soldado se ahogó de cansado é del peso de las armas é del calor que le daban.
+É pasó otro soldado que se decia Enrique, natural de tierra de
+Palencia; este soldado se ahogó de cansado é del peso de las armas é del calor que le daban.
 
 É pasó otro soldado que se decia Cristóbal de Jaén, era carpintero, murió en poder de indios.
 
@@ -1891,13 +1901,15 @@ Otros tres soldados que murieron en las guerras que tuvimos en lo de Tabasco; el
 
 É pasó otro buen soldado é ballestero, era hombre ya anciano, que jugaba mucho á los naipes, murió en poder de indios.
 
-É pasó otro soldado anciano que trajo un su hijo que se decia Orteguilla, paje que fué del gran Montezuma, así al viejo como al hijo mataron los indios.
+É pasó otro soldado anciano que trajo un su hijo que se decia
+Orteguilla, paje que fué del gran Montezuma, así al viejo como al hijo mataron los indios.
 
 É pasó otro soldado que se decia Fulano de Gaona, natural de Medina de Rioseco, murió en poder de indios.
 
 É pasó otro soldado que se decia Juan de Cáceres, que despues de ganado Méjico fué hombre muy rico y vecino de Méjico, murió de su muerte.
 
-Pasó otro soldado que se decia Gonzalo Hurones, natural de las Garrovillas, murió de su muerte.
+Pasó otro soldado que se decia Gonzalo Hurones, natural de las
+Garrovillas, murió de su muerte.
 
 É pasó otro soldado, ya hombre anciano, que se decia Ramirez el viejo, murió de su muerte, vecino que fué de Méjico.
 
@@ -1930,7 +1942,8 @@ Pasó un Alonso Rodriguez, que dejó buenas minas en la isla de Cuba, estaba ric
 É tambien pasó un Pedro de Palma, primer marido que tuvo Elvira Lopez la Larga; murió ahorcado él y otro soldado que se decia Trebejo, natural de Fuenteguinaldo, los cuales mandó ahorcar Gil Gonzalez de Ávila ó Francisco de las Casas, y juntamente con ellos á un Clérigo de Misa, por revoltosos y hombres amotinadores de ejércitos cuando se venian á la Nueva-España desde Naco, despues que hubieron degollado á Cristóbal de Olí, como dicho tengo en el capítulo que dello habla.
 Estos soldados y Clérigo eran de los que habian ido con Cristóbal de Olí, puesto que eran de los que pasaron con Cortés. Á mí me enseñaron un árbol gordo donde los ahorcaron, viniendo que veniamos de las Higueras en compañía de Luis Marin.
 
-É volviendo á nuestro cuento, tambien pasó un Fray Juan de las Varillas, mercenario, buen teólogo y virtuoso, é murió su muerte.
+É volviendo á nuestro cuento, tambien pasó un Fray Juan de las
+Varillas, mercenario, buen teólogo y virtuoso, é murió su muerte.
 
 Un Andrés de Mola Levantisco, murió en poder de indios.
 

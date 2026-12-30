@@ -768,7 +768,8 @@ Mr. Peggotty went occasionally to a public-house called The Willing Mind. I disc
 
 Mrs. Gummidge had been in a low state all day, and had burst into tears in the forenoon, when the fire smoked. ‘I am a lone lorn creetur’,’ were Mrs. Gummidge’s words, when that unpleasant occurrence took place, ‘and everythink goes contrary with me.’
 
-‘Oh, it’ll soon leave off,’ said Peggotty--I again mean our Peggotty--‘and besides, you know, it’s not more disagreeable to you than to us.’
+‘Oh, it’ll soon leave off,’ said Peggotty--I again mean our
+Peggotty--‘and besides, you know, it’s not more disagreeable to you than to us.’
 
 ‘I feel it more,’ said Mrs. Gummidge.
 
@@ -862,7 +863,10 @@ Peggotty cried out No! with an astonishing volume of voice; and then sat down, a
 
 I gave her a hug to take away the turn, or to give her another turn in the right direction, and then stood before her, looking at her in anxious inquiry.
 
-‘You see, dear, I should have told you before now,’ said Peggotty, ‘but I hadn’t an opportunity. I ought to have made it, perhaps, but I couldn’t azackly’--that was always the substitute for exactly, in Peggotty’s militia of words--‘bring my mind to it.’
+‘You see, dear, I should have told you before now,’ said Peggotty,
+‘but I hadn’t an opportunity. I ought to have made it, perhaps, but
+I couldn’t azackly’--that was always the substitute for exactly, in
+Peggotty’s militia of words--‘bring my mind to it.’
 
 ‘Go on, Peggotty,’ said I, more frightened than before.
 
@@ -1582,7 +1586,8 @@ I was not considered as being formally received into the school, however, until 
 
 ‘You had better give it to me to take care of,’ he said. ‘At least, you can if you like. You needn’t if you don’t like.’
 
-I hastened to comply with his friendly suggestion, and opening Peggotty’s purse, turned it upside down into his hand.
+I hastened to comply with his friendly suggestion, and opening
+Peggotty’s purse, turned it upside down into his hand.
 
 ‘Do you want to spend anything now?’ he asked me.
 
@@ -1771,7 +1776,8 @@ Here Steerforth struck in.
 
 Without considering, perhaps, whether there were any consequences to be taken, I felt quite in a glow at this gallant speech. It made an impression on the boys too, for there was a low stir among them, though no one spoke a word.
 
-‘I am surprised, Steerforth--although your candour does you honour,’ said Mr. Creakle, ‘does you honour, certainly--I am surprised, Steerforth, I must say, that you should attach such an epithet to any person employed and paid in Salem House, sir.’
+‘I am surprised, Steerforth--although your candour does you honour,’ said Mr. Creakle, ‘does you honour, certainly--I am surprised,
+Steerforth, I must say, that you should attach such an epithet to any person employed and paid in Salem House, sir.’
 
 Steerforth gave a short laugh.
 
@@ -1781,7 +1787,8 @@ If Mr. Mell looked homely, in my eyes, before the handsome boy, it would be quit
 
 ‘Deny that he is a beggar, Steerforth?’ cried Mr. Creakle. ‘Why, where does he go a-begging?’
 
-‘If he is not a beggar himself, his near relation’s one,’ said Steerforth. ‘It’s all the same.’
+‘If he is not a beggar himself, his near relation’s one,’ said
+Steerforth. ‘It’s all the same.’
 
 He glanced at me, and Mr. Mell’s hand gently patted me upon the shoulder. I looked up with a flush upon my face and remorse in my heart, but Mr. Mell’s eyes were fixed on Steerforth. He continued to pat me kindly on the shoulder, but he looked at him.
 
@@ -2191,7 +2198,8 @@ I stood still, and hung my head.
 
 ‘I beg your pardon, my dear Jane,’ said my mother, ‘but are you quite sure--I am certain you’ll excuse me, my dear Jane--that you understand Davy?’
 
-‘I should be somewhat ashamed of myself, Clara,’ returned Miss Murdstone, ‘if I could not understand the boy, or any boy. I don’t profess to be profound; but I do lay claim to common sense.’
+‘I should be somewhat ashamed of myself, Clara,’ returned Miss
+Murdstone, ‘if I could not understand the boy, or any boy. I don’t profess to be profound; but I do lay claim to common sense.’
 
 ‘No doubt, my dear Jane,’ returned my mother, ‘your understanding is very vigorous--’
 
@@ -3005,7 +3013,8 @@ He said he thought it was human nature.
 Mr. Micawber returned to the King’s Bench when his case was over, as some fees were to be settled, and some formalities observed, before he could be actually released. The club received him with transport, and held an harmonic meeting that evening in his honour; while Mrs. Micawber and I had a lamb’s fry in private, surrounded by the sleeping family.
 
 ‘On such an occasion I will give you, Master Copperfield,’ said Mrs.
-Micawber, ‘in a little more flip,’ for we had been having some already, ‘the memory of my papa and mama.’
+Micawber, ‘in a little more flip,’ for we had been having some already,
+‘the memory of my papa and mama.’
 
 ‘Are they dead, ma’am?’ I inquired, after drinking the toast in a wine-glass.
 
@@ -3678,7 +3687,9 @@ Murdstone, ‘rather than by letter. This unhappy boy who has run away from his 
 
 ‘Or if the poor child, his mother, had been alive, he would still have gone into the respectable business, would he?’ said my aunt.
 
-‘I believe,’ said Mr. Murdstone, with an inclination of his head, ‘that Clara would have disputed nothing which myself and my sister Jane Murdstone were agreed was for the best.’
+‘I believe,’ said Mr. Murdstone, with an inclination of his head,
+‘that Clara would have disputed nothing which myself and my sister Jane
+Murdstone were agreed was for the best.’
 
 Miss Murdstone confirmed this with an audible murmur.
 
@@ -4005,7 +4016,8 @@ Agnes was in the drawing-room, waiting for her father, who was detained by someo
 
 She nodded ‘Yes,’ and went to the door to listen for his coming up, that she might meet him on the stairs. But, as he was not there, she came back again.
 
-‘Mama has been dead ever since I was born,’ she said, in her quiet way. ‘I only know her picture, downstairs. I saw you looking at it yesterday.
+‘Mama has been dead ever since I was born,’ she said, in her quiet way.
+‘I only know her picture, downstairs. I saw you looking at it yesterday.
 Did you think whose it was?’
 
 I told her yes, because it was so like herself.
@@ -5219,7 +5231,8 @@ The little fellow, who was holding her apron, gave such a lusty shout, that the 
 ‘My mother,’ I rejoined.
 
 ‘To--be--sure,’ said Mr. Omer, touching my waistcoat with his forefinger, ‘and there was a little child too! There was two parties.
-The little party was laid along with the other party. Over at Blunderstone it was, of course. Dear me! And how have you been since?’
+The little party was laid along with the other party. Over at
+Blunderstone it was, of course. Dear me! And how have you been since?’
 
 Very well, I thanked him, as I hoped he had been too.
 
@@ -5320,7 +5333,9 @@ He received me with absolute enthusiasm. He was too rheumatic to be shaken hands
 
 ‘Yes, very well,’ I returned.
 
-‘It was as true,’ said Mr. Barkis, ‘as turnips is. It was as true,’ said Mr. Barkis, nodding his nightcap, which was his only means of emphasis, ‘as taxes is. And nothing’s truer than them.’
+‘It was as true,’ said Mr. Barkis, ‘as turnips is. It was as true,’ said
+Mr. Barkis, nodding his nightcap, which was his only means of emphasis,
+‘as taxes is. And nothing’s truer than them.’
 
 Mr. Barkis turned his eyes upon me, as if for my assent to this result of his reflections in bed; and I gave it.
 
@@ -6030,7 +6045,9 @@ She stopped for a moment to take my hand between hers, and went on:
 It was the first time I had heard my aunt refer to her past history.
 There was a magnanimity in her quiet way of doing so, and of dismissing it, which would have exalted her in my respect and affection, if anything could.
 
-‘All is agreed and understood between us, now, Trot,’ said my aunt, ‘and we need talk of this no more. Give me a kiss, and we’ll go to the Commons after breakfast tomorrow.’
+‘All is agreed and understood between us, now, Trot,’ said my aunt,
+‘and we need talk of this no more. Give me a kiss, and we’ll go to the
+Commons after breakfast tomorrow.’
 
 We had a long chat by the fire before we went to bed. I slept in a room on the same floor with my aunt’s, and was a little disturbed in the course of the night by her knocking at my door as often as she was agitated by a distant sound of hackney-coaches or market-carts, and inquiring, ‘if I heard the engines?’ But towards morning she slept better, and suffered me to do so too.
 
@@ -6206,7 +6223,8 @@ These preparations happily completed, I bought a little dessert in Covent Garden
 One of Steerforth’s friends was named Grainger, and the other Markham.
 They were both very gay and lively fellows; Grainger, something older than Steerforth; Markham, youthful-looking, and I should say not more than twenty. I observed that the latter always spoke of himself indefinitely, as ‘a man’, and seldom or never in the first person singular.
 
-‘A man might get on very well here, Mr. Copperfield,’ said Markham--meaning himself.
+‘A man might get on very well here, Mr. Copperfield,’ said
+Markham--meaning himself.
 
 ‘It’s not a bad situation,’ said I, ‘and the rooms are really commodious.’
 
@@ -7211,7 +7229,8 @@ In the fervour of this impression, I congratulated Mr. Micawber on the treasure 
 He was full of eloquence. He gave us to understand that in our children we lived again, and that, under the pressure of pecuniary difficulties, any accession to their number was doubly welcome. He said that Mrs.
 Micawber had latterly had her doubts on this point, but that he had dispelled them, and reassured her. As to her family, they were totally unworthy of her, and their sentiments were utterly indifferent to him, and they might--I quote his own expression--go to the Devil.
 
-Mr. Micawber then delivered a warm eulogy on Traddles. He said Traddles’s was a character, to the steady virtues of which he (Mr.
+Mr. Micawber then delivered a warm eulogy on Traddles. He said
+Traddles’s was a character, to the steady virtues of which he (Mr.
 Micawber) could lay no claim, but which, he thanked Heaven, he could admire. He feelingly alluded to the young lady, unknown, whom Traddles had honoured with his affection, and who had reciprocated that affection by honouring and blessing Traddles with her affection. Mr. Micawber pledged her. So did I. Traddles thanked us both, by saying, with a simplicity and honesty I had sense enough to be quite charmed with, ‘I am very much obliged to you indeed. And I do assure you, she’s the dearest girl!--’
 
 Mr. Micawber took an early opportunity, after that, of hinting, with the utmost delicacy and ceremony, at the state of my affections. Nothing but the serious assurance of his friend Copperfield to the contrary, he observed, could deprive him of the impression that his friend Copperfield loved and was beloved. After feeling very hot and uncomfortable for some time, and after a good deal of blushing, stammering, and denying, I said, having my glass in my hand, ‘Well! I would give them D.!’ which so excited and gratified Mr. Micawber, that he ran with a glass of punch into my bedroom, in order that Mrs.
@@ -7378,7 +7397,8 @@ It was an amusing case; and sent me up to Highgate, on the box of the stage-coac
 
 Mrs. Steerforth was pleased to see me, and so was Rosa Dartle. I was agreeably surprised to find that Littimer was not there, and that we were attended by a modest little parlour-maid, with blue ribbons in her cap, whose eye it was much more pleasant, and much less disconcerting, to catch by accident, than the eye of that respectable man. But what I particularly observed, before I had been half-an-hour in the house, was the close and attentive watch Miss Dartle kept upon me; and the lurking manner in which she seemed to compare my face with Steerforth’s, and Steerforth’s with mine, and to lie in wait for something to come out between the two. So surely as I looked towards her, did I see that eager visage, with its gaunt black eyes and searching brow, intent on mine; or passing suddenly from mine to Steerforth’s; or comprehending both of us at once. In this lynx-like scrutiny she was so far from faltering when she saw I observed it, that at such a time she only fixed her piercing look upon me with a more intent expression still. Blameless as I was, and knew that I was, in reference to any wrong she could possibly suspect me of, I shrunk before her strange eyes, quite unable to endure their hungry lustre.
 
-All day, she seemed to pervade the whole house. If I talked to Steerforth in his room, I heard her dress rustle in the little gallery outside. When he and I engaged in some of our old exercises on the lawn behind the house, I saw her face pass from window to window, like a wandering light, until it fixed itself in one, and watched us. When we all four went out walking in the afternoon, she closed her thin hand on my arm like a spring, to keep me back, while Steerforth and his mother went on out of hearing: and then spoke to me.
+All day, she seemed to pervade the whole house. If I talked to
+Steerforth in his room, I heard her dress rustle in the little gallery outside. When he and I engaged in some of our old exercises on the lawn behind the house, I saw her face pass from window to window, like a wandering light, until it fixed itself in one, and watched us. When we all four went out walking in the afternoon, she closed her thin hand on my arm like a spring, to keep me back, while Steerforth and his mother went on out of hearing: and then spoke to me.
 
 ‘You have been a long time,’ she said, ‘without coming here. Is your profession really so engaging and interesting as to absorb your whole attention? I ask because I always want to be informed, when I am ignorant. Is it really, though?’
 
@@ -9883,7 +9903,8 @@ All this time he was squeezing my hand with his damp fishy fingers, while I made
 
 ‘Before we leave the subject, you ought to understand,’ said I, breaking a pretty long silence, ‘that I believe Agnes Wickfield to be as far above you, and as far removed from all your aspirations, as that moon herself!’
 
-‘Peaceful! Ain’t she!’ said Uriah. ‘Very! Now confess, Master Copperfield, that you haven’t liked me quite as I have liked you. All along you’ve thought me too umble now, I shouldn’t wonder?’
+‘Peaceful! Ain’t she!’ said Uriah. ‘Very! Now confess, Master
+Copperfield, that you haven’t liked me quite as I have liked you. All along you’ve thought me too umble now, I shouldn’t wonder?’
 
 ‘I am not fond of professions of humility,’ I returned, ‘or professions of anything else.’ ‘There now!’ said Uriah, looking flabby and lead-coloured in the moonlight. ‘Didn’t I know it! But how little you think of the rightful umbleness of a person in my station, Master Copperfield! Father and me was both brought up at a foundation school for boys; and mother, she was likewise brought up at a public, sort of charitable, establishment. They taught us all a deal of umbleness--not much else that I know of, from morning to night. We was to be umble to this person, and umble to that; and to pull off our caps here, and to make bows there; and always to know our place, and abase ourselves before our betters. And we had such a lot of betters! Father got the monitor-medal by being umble. So did I. Father got made a sexton by being umble. He had the character, among the gentlefolks, of being such a well-behaved man, that they were determined to bring him in. “Be umble, Uriah,” says father to me, “and you’ll get on. It was what was always being dinned into you and me at school; it’s what goes down best.
 Be umble,” says father, “and you’ll do!” And really it ain’t done bad!’
@@ -9951,7 +9972,8 @@ The door opened, and Agnes, gliding in, without a vestige of colour in her face,
 
 He laid his head upon her shoulder, as if he were oppressed with heavy shame, and went out with her. Her eyes met mine for but an instant, yet I saw how much she knew of what had passed.
 
-‘I didn’t expect he’d cut up so rough, Master Copperfield,’ said Uriah. ‘But it’s nothing. I’ll be friends with him tomorrow. It’s for his good.
+‘I didn’t expect he’d cut up so rough, Master Copperfield,’ said Uriah.
+‘But it’s nothing. I’ll be friends with him tomorrow. It’s for his good.
 I’m umbly anxious for his good.’
 
 I gave him no answer, and went upstairs into the quiet room where Agnes had so often sat beside me at my books. Nobody came near me until late at night. I took up a book, and tried to read. I heard the clocks strike twelve, and was still reading, without knowing what I read, when Agnes touched me.
@@ -10277,7 +10299,9 @@ Now, although I had not received any express encouragement as yet, I fancied tha
 
 ‘Entirely, ma’am,’ said Traddles.
 
-Miss Clarissa looked at Miss Lavinia, and shook her head gravely. Miss Lavinia looked consciously at Miss Clarissa, and heaved a little sigh. ‘Sister Lavinia,’ said Miss Clarissa, ‘take my smelling-bottle.’
+Miss Clarissa looked at Miss Lavinia, and shook her head gravely. Miss
+Lavinia looked consciously at Miss Clarissa, and heaved a little sigh.
+‘Sister Lavinia,’ said Miss Clarissa, ‘take my smelling-bottle.’
 
 Miss Lavinia revived herself with a few whiffs of aromatic vinegar--Traddles and I looking on with great solicitude the while; and then went on to say, rather faintly:
 
@@ -10642,7 +10666,9 @@ Come, partner!’
 
 ‘I had, at one time, certainly,’ said Mr. Wickfield. ‘I--God forgive me--I thought YOU had.’
 
-‘No, no, no!’ returned the Doctor, in a tone of most pathetic grief. ‘I thought, at one time,’ said Mr. Wickfield, ‘that you wished to send Maldon abroad to effect a desirable separation.’
+‘No, no, no!’ returned the Doctor, in a tone of most pathetic grief.
+‘I thought, at one time,’ said Mr. Wickfield, ‘that you wished to send
+Maldon abroad to effect a desirable separation.’
 
 ‘No, no, no!’ returned the Doctor. ‘To give Annie pleasure, by making some provision for the companion of her childhood. Nothing else.’
 
@@ -12215,7 +12241,8 @@ Micawber.’
 ‘No?’ cried Traddles. ‘You don’t say so? And I have received one from Mrs. Micawber!’
 
 With that, Traddles, who was flushed with walking, and whose hair, under the combined effects of exercise and excitement, stood on end as if he saw a cheerful ghost, produced his letter and made an exchange with me.
-I watched him into the heart of Mr. Micawber’s letter, and returned the elevation of eyebrows with which he said “‘Wielding the thunderbolt, or directing the devouring and avenging flame!” Bless me, Copperfield!’--and then entered on the perusal of Mrs. Micawber’s epistle.
+I watched him into the heart of Mr. Micawber’s letter, and returned the elevation of eyebrows with which he said “‘Wielding the thunderbolt, or directing the devouring and avenging flame!” Bless me,
+Copperfield!’--and then entered on the perusal of Mrs. Micawber’s epistle.
 
 It ran thus:
 
@@ -12363,7 +12390,8 @@ I never saw a man so hot in my life. I tried to calm him, that we might come to 
 
 I really had some fear of Mr. Micawber’s dying on the spot. The manner in which he struggled through these inarticulate sentences, and, whenever he found himself getting near the name of Heep, fought his way on to it, dashed at it in a fainting state, and brought it out with a vehemence little less than marvellous, was frightful; but now, when he sank into a chair, steaming, and looked at us, with every possible colour in his face that had no business there, and an endless procession of lumps following one another in hot haste up his throat, whence they seemed to shoot into his forehead, he had the appearance of being in the last extremity. I would have gone to his assistance, but he waved me off, and wouldn’t hear a word.
 
-‘No, Copperfield!--No communication--a--until--Miss Wickfield--a--redress from wrongs inflicted by consummate scoundrel--HEEP!’ (I am quite convinced he could not have uttered three words, but for the amazing energy with which this word inspired him when he felt it coming.) ‘Inviolable secret--a--from the whole world--a--no exceptions--this day week--a--at breakfast-time--a--everybody present--including aunt--a--and extremely friendly gentleman--to be at the hotel at Canterbury--a--where--Mrs. Micawber and myself--Auld Lang Syne in chorus--and--a--will expose intolerable ruffian--HEEP! No more to say--a--or listen to persuasion--go immediately--not capable--a--bear society--upon the track of devoted and doomed traitor--HEEP!’
+‘No, Copperfield!--No communication--a--until--Miss
+Wickfield--a--redress from wrongs inflicted by consummate scoundrel--HEEP!’ (I am quite convinced he could not have uttered three words, but for the amazing energy with which this word inspired him when he felt it coming.) ‘Inviolable secret--a--from the whole world--a--no exceptions--this day week--a--at breakfast-time--a--everybody present--including aunt--a--and extremely friendly gentleman--to be at the hotel at Canterbury--a--where--Mrs. Micawber and myself--Auld Lang Syne in chorus--and--a--will expose intolerable ruffian--HEEP! No more to say--a--or listen to persuasion--go immediately--not capable--a--bear society--upon the track of devoted and doomed traitor--HEEP!’
 
 With this last repetition of the magic word that had kept him going at all, and in which he surpassed all his previous efforts, Mr. Micawber rushed out of the house; leaving us in a state of excitement, hope, and wonder, that reduced us to a condition little better than his own. But even then his passion for writing letters was too strong to be resisted; for while we were yet in the height of our excitement, hope, and wonder, the following pastoral note was brought to me from a neighbouring tavern, at which he had called to write it:--
 
@@ -14767,7 +14795,9 @@ He was tender of the very slippers she had been warming, as he put them on, and 
 ‘I positively sometimes can’t believe it,’ said Traddles. ‘Then our pleasures! Dear me, they are inexpensive, but they are quite wonderful!
 When we are at home here, of an evening, and shut the outer door, and draw those curtains--which she made--where could we be more snug? When it’s fine, and we go out for a walk in the evening, the streets abound in enjoyment for us. We look into the glittering windows of the jewellers’ shops; and I show Sophy which of the diamond-eyed serpents, coiled up on white satin rising grounds, I would give her if I could afford it; and Sophy shows me which of the gold watches that are capped and jewelled and engine-turned, and possessed of the horizontal lever-escape-movement, and all sorts of things, she would buy for me if she could afford it; and we pick out the spoons and forks, fish-slices, butter-knives, and sugar-tongs, we should both prefer if we could both afford it; and really we go away as if we had got them! Then, when we stroll into the squares, and great streets, and see a house to let, sometimes we look up at it, and say, how would THAT do, if I was made a judge? And we parcel it out--such a room for us, such rooms for the girls, and so forth; until we settle to our satisfaction that it would do, or it wouldn’t do, as the case may be. Sometimes, we go at half-price to the pit of the theatre--the very smell of which is cheap, in my opinion, at the money--and there we thoroughly enjoy the play: which Sophy believes every word of, and so do I. In walking home, perhaps we buy a little bit of something at a cook’s-shop, or a little lobster at the fishmongers, and bring it here, and make a splendid supper, chatting about what we have seen. Now, you know, Copperfield, if I was Lord Chancellor, we couldn’t do this!’
 
-‘You would do something, whatever you were, my dear Traddles,’ thought I, ‘that would be pleasant and amiable. And by the way,’ I said aloud, ‘I suppose you never draw any skeletons now?’
+‘You would do something, whatever you were, my dear Traddles,’ thought
+I, ‘that would be pleasant and amiable. And by the way,’ I said aloud,
+‘I suppose you never draw any skeletons now?’
 
 ‘Really,’ replied Traddles, laughing, and reddening, ‘I can’t wholly deny that I do, my dear Copperfield. For being in one of the back rows of the King’s Bench the other day, with a pen in my hand, the fancy came into my head to try how I had preserved that accomplishment. And I am afraid there’s a skeleton--in a wig--on the ledge of the desk.’
 
@@ -14777,7 +14807,8 @@ After we had both laughed heartily, Traddles wound up by looking with a smile at
 
 ‘From Creakle the schoolmaster?’ exclaimed Traddles. ‘No!’
 
-‘Among the persons who are attracted to me in my rising fame and fortune,’ said I, looking over my letters, ‘and who discover that they were always much attached to me, is the self-same Creakle. He is not a schoolmaster now, Traddles. He is retired. He is a Middlesex Magistrate.’
+‘Among the persons who are attracted to me in my rising fame and fortune,’ said I, looking over my letters, ‘and who discover that they were always much attached to me, is the self-same Creakle. He is not a schoolmaster now, Traddles. He is retired. He is a Middlesex
+Magistrate.’
 
 I thought Traddles might be surprised to hear it, but he was not so at all.
 
@@ -15274,7 +15305,8 @@ Nor have I been debarred,
 
 ‘I cannot, therefore, allow of the departure from this place of an individual whom we mutually respect and esteem, without, my dear Sir, taking this public opportunity of thanking you, on my own behalf, and, I may undertake to add, on that of the whole of the Inhabitants of Port Middlebay, for the gratification of which you are the ministering agent.
 
-‘Go on, my dear Sir! You are not unknown here, you are not unappreciated. Though “remote”, we are neither “unfriended”, “melancholy”, nor (I may add) “slow”. Go on, my dear Sir, in your Eagle course! The inhabitants of Port Middlebay may at least aspire to watch it, with delight, with entertainment, with instruction!
+‘Go on, my dear Sir! You are not unknown here, you are not unappreciated. Though “remote”, we are neither “unfriended”,
+“melancholy”, nor (I may add) “slow”. Go on, my dear Sir, in your Eagle course! The inhabitants of Port Middlebay may at least aspire to watch it, with delight, with entertainment, with instruction!
 
 ‘Among the eyes elevated towards you from this portion of the globe, will ever be found, while it has light and life,
 

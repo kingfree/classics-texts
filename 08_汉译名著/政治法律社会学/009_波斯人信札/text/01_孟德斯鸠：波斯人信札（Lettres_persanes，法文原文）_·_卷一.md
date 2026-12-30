@@ -63,11 +63,13 @@ Qui donc proclamera l'iniquité de l'intolérance, l'inanité des menues pratiqu
 
 Ce sera, contraste piquant, un homme né et nourri dans un «milieu unique pour énerver, éteindre, admirable pour étouffer», où la routine réactionnaire est une religion, où la cruauté froide, indifférente, machinale est une seconde nature, où l'infatuation est une monomanie.
 Une fatalité de famille condamnait Montesquieu à la magistrature.
-Affublé à vingt-cinq ans d'une perruque de conseiller, coiffé à vingt-sept ans d'un bonnet de président à mortier, il semblait «calfeutré au foyer» dès vingt-six ans par un mariage fort calme et l'éducation de trois enfants. Il n'avait «guère plus de trente ans quand son petit roman esquissa déjà le _Credo_ de 89.» Le prisonnier de la robe s'était émancipé; cette robe, qu'il porta douze ans (1714-1726), «dont il n'osait s'arracher» couvrait «un merveilleux fonds de haine» pour l'atroce passé dont elle le faisait complice. «Son esprit vaste, vif et doux, sous ce poids qui le contenait, n'en fut pas accablé, mais s'étendit en dessous de tous côtés,» étudiant les sociétés, les lois qui président au développement des nations, l'éclosion lente mais sûre de la justice, idéal qui se dégage des moeurs passagères et changeantes. Dans le recueillement d'une quasi-captivité, ou parmi les distractions ordinaires d'une vie calme et mondaine, en allant de son hôtel au parlement, du parlement à son hôtel, parfois à Paris, il aiguisait et fourbissait l'arme qui allait «décapiter un monde,» ses petites phrases pimpantes et sèches, si fortes dans leur dédaigneuse concision, mesurées et audacieuses.
+Affublé à vingt-cinq ans d'une perruque de conseiller, coiffé à vingt-sept ans d'un bonnet de président à mortier, il semblait «calfeutré au foyer» dès vingt-six ans par un mariage fort calme et l'éducation de trois enfants. Il n'avait «guère plus de trente ans quand son petit roman esquissa déjà le _Credo_ de 89.» Le prisonnier de la robe s'était émancipé; cette robe, qu'il porta douze ans
+(1714-1726), «dont il n'osait s'arracher» couvrait «un merveilleux fonds de haine» pour l'atroce passé dont elle le faisait complice. «Son esprit vaste, vif et doux, sous ce poids qui le contenait, n'en fut pas accablé, mais s'étendit en dessous de tous côtés,» étudiant les sociétés, les lois qui président au développement des nations, l'éclosion lente mais sûre de la justice, idéal qui se dégage des moeurs passagères et changeantes. Dans le recueillement d'une quasi-captivité, ou parmi les distractions ordinaires d'une vie calme et mondaine, en allant de son hôtel au parlement, du parlement à son hôtel, parfois à Paris, il aiguisait et fourbissait l'arme qui allait «décapiter un monde,» ses petites phrases pimpantes et sèches, si fortes dans leur dédaigneuse concision, mesurées et audacieuses.
 
 Mais comment relier tant de pensées éparses sur des sujets si vastes, réduire en un livre le sommaire d'une bibliothèque critique, et en un livre attrayant, se faire lire et accepter? On était «dans un moment singulier d'inattention où personne n'avait envie de regarder. Ecrit au plus fort du système, le livre est publié dans la débâcle: la terreur du visa, quand chacun se croit ruiné. La difficulté était grande pour se faire écouter de gens préoccupés si fortement. Quel cadre assez piquant, quel style assez mordant pouvait s'emparer du public? _Le petit roman_ fit cela.»
 
-Il est probable que, dès 1718, Montesquieu s'était arrêté à l'idée de lettres écrites par des Orientaux voyageant en Europe. Déjà Charles Rivière du Fresny, dans ses _Amusements sérieux et comiques_, Amsterdam, 1705, avait promené un Siamois à Paris. C'était un artifice ingénieux et simple. Les moeurs de l'Orient, matière à comparaison et à contraste, étaient suffisamment connues par les _Mille et une nuits_, par les récits de Chardin et de Tavernier, par les _Mémoires du serrail_ de Mme de Villedieu (Catherine des Jardins, femme galante morte en 1683). L'auteur causait de son projet avec ses amis, leur en communiquait des fragments, profitait de leurs conseils, rédigeait d'après leurs indications plaisantes ou sérieuses des épisodes et des réflexions, esquissait des caractères.
+Il est probable que, dès 1718, Montesquieu s'était arrêté à l'idée de lettres écrites par des Orientaux voyageant en Europe. Déjà Charles Rivière du Fresny, dans ses _Amusements sérieux et comiques_,
+Amsterdam, 1705, avait promené un Siamois à Paris. C'était un artifice ingénieux et simple. Les moeurs de l'Orient, matière à comparaison et à contraste, étaient suffisamment connues par les _Mille et une nuits_, par les récits de Chardin et de Tavernier, par les _Mémoires du serrail_ de Mme de Villedieu (Catherine des Jardins, femme galante morte en 1683). L'auteur causait de son projet avec ses amis, leur en communiquait des fragments, profitait de leurs conseils, rédigeait d'après leurs indications plaisantes ou sérieuses des épisodes et des réflexions, esquissait des caractères.
 
 A en croire une note manuscrite au verso du feuillet de garde de l'édition 1758 (Amsterdam et Leipsik, Arkstée et Merkus, trois volumes in-4), la première des OEuvres complètes (Arsenal, 20 911 B.), «deux personnes ont travaillé avec M. le président Montesquieu aux _Lettres persannes_: M. Bel, conseiller au Parlement de Bordeaux, qui a fourni les articles badins, et M. Barbaud, président, qui a écrit les réflexions morales.» Ce dernier était secrétaire perpétuel de l'Académie de Bordeaux, à laquelle il légua sa maison et sa bibliothèque. Jean-Jacques Bel, membre de la même Académie, possédait une fort belle bibliothèque qu'il voulait rendre publique, en y attachant, à ses frais, deux bibliothécaires. On a de lui le _Dictionnaire néologique_ (en collaboration avec Desfontaines), des lettres critiques sur la Mariamne de Voltaire, et une ironique apologie de Lamothe-Houdart. Il mourut à quarante-cinq ans (1738), d'un excès de travail, à Paris, où «il passoit la plupart de son temps.» Ces deux hommes étaient évidemment des lettrés, et il leur suffit, pour être sauvés de l'oubli, d'avoir touché aux _Lettres persanes_. Quant à leur part de collaboration, il semble qu'on soit fondé à la restreindre à un échange d'idées. Le style de Montesquieu est partout le même, d'une concision forte qui n'exclut ni l'afféterie, ni la sécheresse. Et dans son premier ouvrage se retrouvent en germe aussi bien la curiosité galante du _Temple de Gnide_, que la gravité quelque peu impérieuse de l'_Esprit des lois_ et de la _Grandeur et décadence des Romains_, avec un charme de plus, l'expansive mobilité de la jeunesse et le mélange contrasté des sujets et des tons.
 
@@ -75,7 +77,8 @@ Une occasion se présenta, Montesquieu la saisit.
 
 «L'ambassadeur turc arrivait (mars 1721), avec tout son monde équivoque. La question débattue partout était: «A-t-il, n'a-t-il pas un sérail? Et qu'est-ce donc que la vie du sérail? Vous le voulez...
 Eh! bien, apprenez-le. Le nouveau livre vous le dira. Dès le commencement, cinq ou six lettres vous saisissent par cette curiosité d'être confident du mystère, au fond du sérail même, et ce qui est piquant, d'un sérail veuf, et des humbles aveux que ces belles délaissées écrivent en grand secret. Avec un tel prologue, on ne lâchera pas le livre. Mais nulle mollesse orientale. Il ne s'en doute même pas. A cent lieues du sérail mystique des soufis, du sérail voluptueux du Ramayan, celui-ci est français, je veux dire amusant et sec. La flamme même, s'il y en a quelque peu, est sèche encore, esprit, dispute et jalousie. Ces disputes ne troublent guère les sens.
-Le tout est une vraie satire contre l'injustice polygamique, le dur veuvage où elle tient la femme; même la polygamie chrétienne (quoiqu'on en plaisante parfois comme d'une chose qui est dans les moeurs), il la flétrit très-âprement dans la lettre sur l'homme à bonnes fortunes (XLVIII). C'est un coup de théâtre de voir comme, après ces cinq ou six premières lettres de femmes, maître de son lecteur, il l'emporte sur un pic d'où l'on voit toute la terre,» la marche inéluctable des sociétés humaines vers le droit, vers la libre pensée, vers la république. «Le régent rit et tout le monde. Et qui sait? les évêques, tous les pères de l'Église, Dubois, Tencin, etc., et la France entière rit, et l'Europe. C'est là bien autre chose qu'un succès littéraire.»
+Le tout est une vraie satire contre l'injustice polygamique, le dur veuvage où elle tient la femme; même la polygamie chrétienne
+(quoiqu'on en plaisante parfois comme d'une chose qui est dans les moeurs), il la flétrit très-âprement dans la lettre sur l'homme à bonnes fortunes (XLVIII). C'est un coup de théâtre de voir comme, après ces cinq ou six premières lettres de femmes, maître de son lecteur, il l'emporte sur un pic d'où l'on voit toute la terre,» la marche inéluctable des sociétés humaines vers le droit, vers la libre pensée, vers la république. «Le régent rit et tout le monde. Et qui sait? les évêques, tous les pères de l'Église, Dubois, Tencin, etc., et la France entière rit, et l'Europe. C'est là bien autre chose qu'un succès littéraire.»
 
 La vogue tout d'abord fut grande. Il parut en 1721 trois éditions au moins des _Lettres persanes_, deux chez Brunel, Amsterdam, une à Cologne chez Pierre Marteau (voir la bibliographie à la fin du tome II), toutes fidèles au texte publié chez Brunel par les soins du secrétaire de Montesquieu.
 
@@ -155,11 +158,13 @@ Sous le masque léger de ses Persans, Montesquieu traite avec une extrême liber
 Il définit le pape «une vieille idole qu'on encense par habitude, un grand magicien,» qui fait croire «que trois ne sont qu'un, que le pain qu'on mange n'est pas du pain,» les évêques, des gens de loi qui dispensent, à prix d'argent, d'obéir à la loi; les prêtres et les dervis, des eunuques volontaires enrichis par leur voeu de pauvreté.
 Il s'indigne contre l'hypocrite férocité de l'inquisition (XXIX, LXXVIII); il maudit l'intolérance, le prosélytisme, «esprit de vertige, éclipse entière de la raison humaine» (LXXXV).
 
-Enfin, il bat, les uns sur le dos des autres, christianisme, mahométisme, judaïsme, et les humilie devant la pureté et la spiritualité (quelque peu supposées) du mazdéisme (LXVII). C'est que Montesquieu tient à extraire de toutes les religions positives un fond commun, naturel, sorte d'innocente théophilanthropie à laquelle se cramponnent, aujourd'hui encore, un certain nombre d'esprits à demi émancipés, et dont les pompes sentimentales et champêtres s'étalent dans l'épisode des Troglodytes (XII). Cette religion naturelle a ses dangers pour les âmes tendres et, pratiquée par Rousseau ou Robespierre, nous ramène tout droit aux orthodoxies dont nous sortons à peine, après tant de siècles d'abaissement intellectuel. Mais, dans l'esprit d'un Montesquieu, elle n'a rien de contraignant, car elle n'existe pas, n'étant qu'un mot pour caractériser et sanctifier le respect des lois, l'exercice de la justice, l'amour des hommes et la pratique de la vertu.
+Enfin, il bat, les uns sur le dos des autres, christianisme, mahométisme, judaïsme, et les humilie devant la pureté et la spiritualité (quelque peu supposées) du mazdéisme (LXVII). C'est que Montesquieu tient à extraire de toutes les religions positives un fond commun, naturel, sorte d'innocente théophilanthropie à laquelle se cramponnent, aujourd'hui encore, un certain nombre d'esprits à demi émancipés, et dont les pompes sentimentales et champêtres s'étalent dans l'épisode des Troglodytes (XII). Cette religion naturelle a ses dangers pour les âmes tendres et, pratiquée par Rousseau ou
+Robespierre, nous ramène tout droit aux orthodoxies dont nous sortons à peine, après tant de siècles d'abaissement intellectuel. Mais, dans l'esprit d'un Montesquieu, elle n'a rien de contraignant, car elle n'existe pas, n'étant qu'un mot pour caractériser et sanctifier le respect des lois, l'exercice de la justice, l'amour des hommes et la pratique de la vertu.
 
 Les dévots ne s'y trompaient pas. L'homme qui a écrit: «Dans l'état présent où est l'Europe, il n'est pas possible que la religion catholique y subsiste cinq cents ans» (CXVII); l'homme qui voit dans «l'idée de la divinité... une énumération de toutes les perfections différentes que l'homme est capable d'avoir et d'imaginer» (LXIX); cet homme est un impie, et l'abbé Gaultier a raison quand il s'écrie: «Si le Persan avance quelque impiété, on dit; C'est un Persan! mais ce Persan qui parle est un François très-connu, qui met dans la bouche du Persan ce qu'il pense, lui François, en matière de religion.» Et il ajoute: «Est-il rien de plus humiliant pour nous, qu'un livre qui contient ces blasphèmes ait été lu, recherché, applaudi dans le royaume, et que les éditions se soient multipliées, sans que la puissance spirituelle _ni la temporelle_ se soient armées pour venger la majesté de Dieu de l'outrage d'un chétif mortel?... Est-ce à dire que Descartes, Newton, et les philosophes modernes» (sauf Malebranche) «ont raisonné mieux que Moïse?... Les philosophes _athées ou déistes_ font le monde éternel... Un déiste compte pour rien tous les miracles sur lesquels la religion chrétienne est fondée!... Encore une fois, à quoi mènent ces connoissances?» (Maudite galère!)
 
-Le digne père n'en revient pas. Il lâche des phrases dignes de Molière: «Voilà ce qu'on ne peut entendre sans se boucher les oreilles!» Et ce ne sont que des: Chétif mortel! Fantaisies d'un petit écrivain! Discours plein d'impiété! L'impiété saute aux yeux! Plaisant réformateur! Ame de boue! Les hommes transformés en étalons!
+Le digne père n'en revient pas. Il lâche des phrases dignes de
+Molière: «Voilà ce qu'on ne peut entendre sans se boucher les oreilles!» Et ce ne sont que des: Chétif mortel! Fantaisies d'un petit écrivain! Discours plein d'impiété! L'impiété saute aux yeux! Plaisant réformateur! Ame de boue! Les hommes transformés en étalons!
 Dérangement de l'esprit et corruption du coeur! Avec les pourceaux, on se tait!
 
 L'abbé, cessez de gémir. Les Lettres persanes sont bien et dûment _convaincues d'impiété_.
@@ -170,7 +175,8 @@ En morale sociale, il se prononce pour la liberté et l'égalité, seules compat
 
 En législation, il réclame des pénalités sagement graduées, et des châtiments modérés, aussi redoutés et moins dangereux que les supplices insensés et les tortures arbitraires (LXXX).
 
-En politique intérieure, ennemi déclaré du despotisme, qui anéantit le ressort moral, les forces vives des sociétés, et provoque des révolutions toujours légitimes (LXXX, LXXXIX, CII, CIII), il juge avec une sévère clairvoyance ce Louis XIV qui a fait illusion à Voltaire lui-même (XXIV, XXXVII, XCII). Pour lui, le gouvernement «le plus parfait est celui qui va à son but à moins de frais; celui qui conduit les hommes de la manière qui convient le mieux à leur penchant et à leur inclination» (LXXV). De là à la république il n'y a qu'un pas, et Montesquieu le fait. Son histoire des Troglodytes (XI-XIV) conclut énergiquement à la république. Les républiques de Suisse et de Hollande sont placées haut dans son estime (CXXII). C'est de lui qu'est cette noble pensée: «Le sanctuaire de l'honneur, de la réputation et de la vertu semble être établi dans les républiques et dans les pays où l'on peut prononcer le mot de patrie.» Il est moins net et moins affirmatif dans l'Esprit des lois.
+En politique intérieure, ennemi déclaré du despotisme, qui anéantit le ressort moral, les forces vives des sociétés, et provoque des révolutions toujours légitimes (LXXX, LXXXIX, CII, CIII), il juge avec une sévère clairvoyance ce Louis XIV qui a fait illusion à Voltaire lui-même (XXIV, XXXVII, XCII). Pour lui, le gouvernement «le plus parfait est celui qui va à son but à moins de frais; celui qui conduit les hommes de la manière qui convient le mieux à leur penchant et à leur inclination» (LXXV). De là à la république il n'y a qu'un pas, et Montesquieu le fait. Son histoire des Troglodytes (XI-XIV) conclut énergiquement à la république. Les républiques de Suisse et de
+Hollande sont placées haut dans son estime (CXXII). C'est de lui qu'est cette noble pensée: «Le sanctuaire de l'honneur, de la réputation et de la vertu semble être établi dans les républiques et dans les pays où l'on peut prononcer le mot de patrie.» Il est moins net et moins affirmatif dans l'Esprit des lois.
 
 Sa politique extérieure est dominée tout entière par la nécessité de la Justice. Il n'admet point de différence originelle entre le droit privé et le droit public.
 
@@ -227,7 +233,8 @@ Mais ce n'est pas tout ce que j'ai fait pour lui. J'ai retranché les longs comp
 
 Si la plupart de ceux qui nous ont donné des recueils de lettres avoient fait de même; ils auroient vu leur ouvrage s'évanouir.
 
-Il y a une chose qui m'a souvent étonné: c'est de voir ces Persans quelquefois aussi instruits que moi-même des moeurs et des manières de la nation, jusqu'à en connoître les plus fines circonstances, et à remarquer des choses qui, je suis sûr, ont échappé à bien des Allemands qui ont voyagé en France. J'attribue cela au long séjour qu'ils y ont fait: sans compter qu'il est plus facile à un Asiatique de s'instruire des moeurs des François dans un an, qu'il ne l'est à un François de s'instruire des moeurs des Asiatiques dans quatre; parce que les uns se livrent autant que les autres se communiquent peu.
+Il y a une chose qui m'a souvent étonné: c'est de voir ces Persans quelquefois aussi instruits que moi-même des moeurs et des manières de la nation, jusqu'à en connoître les plus fines circonstances, et à remarquer des choses qui, je suis sûr, ont échappé à bien des
+Allemands qui ont voyagé en France. J'attribue cela au long séjour qu'ils y ont fait: sans compter qu'il est plus facile à un Asiatique de s'instruire des moeurs des François dans un an, qu'il ne l'est à un François de s'instruire des moeurs des Asiatiques dans quatre; parce que les uns se livrent autant que les autres se communiquent peu.
 
 L'usage a permis à tout traducteur, et même au plus barbare commentateur, d'orner la tête de sa version, ou de sa glose, du panégyrique de l'original, et d'en relever l'utilité, le mérite et l'excellence. Je ne l'ai point fait: on en devinera facilement les raisons. Une des meilleures est que ce seroit une chose très-ennuyeuse, placée dans un lieu déjà très-ennuyeux de lui-même, je veux dire une préface.
 
@@ -352,7 +359,8 @@ Je parus à la cour dès ma plus tendre jeunesse; je le puis dire, mon coeur ne 
 
 Mais quand je vis que ma sincérité m'avoit fait des ennemis; que je m'étois attiré la jalousie des ministres sans avoir la faveur du prince; que, dans une cour corrompue, je ne me soutenois plus que par une foible vertu, je résolus de la quitter. Je feignis un grand attachement pour les sciences; et, à force de le feindre, il me vint réellement. Je ne me mêlai plus d'aucunes affaires, et je me retirai dans une maison de campagne. Mais ce parti même avoit ses inconvénients: je restois toujours exposé à la malice de mes ennemis, et je m'étois presque ôté les moyens de m'en garantir. Quelques avis secrets me firent penser à moi sérieusement: je résolus de m'exiler de ma patrie, et ma retraite même de la cour m'en fournit un prétexte plausible. J'allai au roi; je lui marquai l'envie que j'avois de m'instruire dans les sciences de l'Occident; je lui insinuai qu'il pourroit tirer de l'utilité de mes voyages: je trouvai grâce devant ses yeux; je partis, et je dérobai une victime à mes ennemis.
 
-Voilà, Rustan, le véritable motif de mon voyage. Laisse parler Ispahan; ne me défends que devant ceux qui m'aiment. Laisse à mes ennemis leurs interprétations malignes: je suis trop heureux que ce soit le seul mal qu'ils me puissent faire.
+Voilà, Rustan, le véritable motif de mon voyage. Laisse parler
+Ispahan; ne me défends que devant ceux qui m'aiment. Laisse à mes ennemis leurs interprétations malignes: je suis trop heureux que ce soit le seul mal qu'ils me puissent faire.
 
 On parle de moi à présent: peut-être ne serai-je que trop oublié, et que mes amis... Non, Rustan, je ne veux point me livrer à cette triste pensée: je leur serai toujours cher; je compte sur leur fidélité, comme sur la tienne.
 
@@ -575,7 +583,8 @@ Profanes, qui n'entrez jamais dans les secrets de l'Éternel, vos lumières ress
 
 Aussi le zénith de votre esprit ne va pas au nadir de celui du moindre des immaums[3]. Votre vaine philosophie est cet éclair qui annonce l'orage et l'obscurité: vous êtes au milieu de la tempête, et vous errez au gré des vents.
 
-[Note 3: Ce mot est plus en usage chez les Turcs que chez les Persans.]
+[Note 3: Ce mot est plus en usage chez les Turcs que chez les
+Persans.]
 
 Il est bien facile de répondre à votre difficulté: il ne faut pour cela que vous raconter ce qui arriva un jour à notre saint prophète, lorsque, tenté par les chrétiens, éprouvé par les juifs, il confondit également et les uns et les autres.
 
@@ -602,7 +611,8 @@ A Ispahan.
 
 Nous n'avons séjourné que huit jours à Tocat: après trente-cinq jours de marche, nous sommes arrivés à Smyrne.
 
-De Tocat à Smyrne, on ne trouve pas une seule ville qui mérite qu'on la nomme. J'ai vu avec étonnement la foiblesse de l'empire des Osmanlins. Ce corps malade ne se soutient pas par un régime doux et tempéré, mais par des remèdes violents, qui l'épuisent et le minent sans cesse.
+De Tocat à Smyrne, on ne trouve pas une seule ville qui mérite qu'on la nomme. J'ai vu avec étonnement la foiblesse de l'empire des
+Osmanlins. Ce corps malade ne se soutient pas par un régime doux et tempéré, mais par des remèdes violents, qui l'épuisent et le minent sans cesse.
 
 Les pachas, qui n'obtiennent leurs emplois qu'à force d'argent, entrent ruinés dans les provinces, et les ravagent comme des pays de conquête. Une milice insolente n'est soumise qu'à ses caprices. Les places sont démantelées, les villes désertes, les campagnes désolées, la culture des terres et le commerce entièrement abandonnés.
 
@@ -1457,7 +1467,8 @@ USBEK A RHÉDI.
 
 A Venise.
 
-J'entrai l'autre jour dans une église fameuse qu'on appelle Notre-Dame: pendant que j'admirois ce superbe édifice, j'eus occasion de m'entretenir avec un ecclésiastique que la curiosité y avoit attiré comme moi. La conversation tomba sur la tranquillité de sa profession.
+J'entrai l'autre jour dans une église fameuse qu'on appelle
+Notre-Dame: pendant que j'admirois ce superbe édifice, j'eus occasion de m'entretenir avec un ecclésiastique que la curiosité y avoit attiré comme moi. La conversation tomba sur la tranquillité de sa profession.
 La plupart des gens, me dit-il, envient le bonheur de notre état, et ils ont raison: cependant il a ses désagréments; nous ne sommes point si séparés du monde, que nous n'y soyons appelés en mille occasions: là, nous avons un rôle très-difficile à soutenir.
 
 Les gens du monde sont étonnants; ils ne peuvent souffrir notre approbation, ni nos censures; si nous les voulons corriger, ils nous trouvent ridicules; si nous les approuvons, ils nous regardent comme des gens au-dessous de notre caractère. Il n'y a rien de si humiliant de penser qu'on a scandalisé les impies mêmes: nous sommes donc obligés de tenir une conduite équivoque, et d'imposer aux libertins, non pas par un caractère décidé, mais par l'incertitude où nous les mettons de la manière dont nous recevons leurs discours. Il faut avoir beaucoup d'esprit pour cela; cet état de neutralité est difficile: les gens du monde, qui hasardent tout, qui se livrent à toutes leurs saillies, qui, selon le succès, les poussent ou les abandonnent, réussissent bien mieux.
@@ -1967,7 +1978,8 @@ Si, dans un gouvernement doux, le peuple est aussi soumis que dans un gouverneme
 
 Compte, mon cher Rhédi, que dans un État les peines plus ou moins cruelles ne font pas que l'on obéisse plus aux lois. Dans les pays où les châtiments sont modérés, on les craint comme dans ceux où ils sont tyranniques et affreux.
 
-Soit que le gouvernement soit doux, soit qu'il soit cruel, on punit toujours par degrés; on inflige un châtiment plus ou moins grand à un crime plus ou moins grand. L'imagination se plie d'elle-même aux moeurs du pays où l'on vit: huit jours de prison, ou une légère amende, frappent autant l'esprit d'un Européen nourri dans un pays de douceur, que la perte d'un bras intimide un Asiatique. Ils attachent un certain degré de crainte à un certain degré de peine, et chacun la partage à sa façon: le désespoir de l'infamie vient désoler un François qu'on vient de condamner à une peine qui n'ôteroit pas un quart d'heure de sommeil à un Turc.
+Soit que le gouvernement soit doux, soit qu'il soit cruel, on punit toujours par degrés; on inflige un châtiment plus ou moins grand à un crime plus ou moins grand. L'imagination se plie d'elle-même aux moeurs du pays où l'on vit: huit jours de prison, ou une légère amende, frappent autant l'esprit d'un Européen nourri dans un pays de douceur, que la perte d'un bras intimide un Asiatique. Ils attachent un certain degré de crainte à un certain degré de peine, et chacun la partage à sa façon: le désespoir de l'infamie vient désoler un
+François qu'on vient de condamner à une peine qui n'ôteroit pas un quart d'heure de sommeil à un Turc.
 
 D'ailleurs je ne vois pas que la police, la justice et l'équité soient mieux observées en Turquie, en Perse, chez le Mogol, que dans les républiques de Hollande, de Venise, et dans l'Angleterre même; je ne vois pas qu'on y commette moins de crimes; et que les hommes, intimidés par la grandeur des châtiments, y soient plus soumis aux lois.
 
@@ -2110,7 +2122,8 @@ On a beau dire qu'il n'est pas de l'intérêt du prince de souffrir plusieurs re
 
 J'avoue que les histoires sont remplies des guerres de religion: mais, qu'on y prenne bien garde, ce n'est point la multiplicité des religions qui a produit ces guerres, c'est l'esprit d'intolérance qui animoit celle qui se croyoit la dominante.
 
-C'est cet esprit de prosélytisme, que les Juifs ont pris des Égyptiens, et qui d'eux est passé, comme une maladie épidémique et populaire, aux mahométans et aux chrétiens.
+C'est cet esprit de prosélytisme, que les Juifs ont pris des
+Égyptiens, et qui d'eux est passé, comme une maladie épidémique et populaire, aux mahométans et aux chrétiens.
 
 C'est enfin cet esprit de vertige, dont les progrès ne peuvent être regardés que comme une éclipse entière de la raison humaine.
 
@@ -2725,7 +2738,8 @@ Lettre XVII. Usbek au même.
 Il l'interroge sur certaines prohibitions relatives aux
 viandes immondes                                            38
 
-Lettre XVIII. Méhémet-Ali, serviteur des prophètes, à Usbek.
+Lettre XVIII. Méhémet-Ali, serviteur des prophètes, à
+Usbek.
 Légendes mahométanes sur l'éléphant, le cochon, le
 rat, le lion et le chat                                     40
 
@@ -2805,7 +2819,8 @@ Vanité des pompes et cérémonies funèbres                    84
 Lettre XLI. Le premier eunuque noir à Usbek (_Roman_).
 Il veut mutiler un esclave                                  85
 
-Lettre XLII. Pharan à Usbek, son souverain seigneur (_Roman_).
+Lettre XLII. Pharan à Usbek, son souverain seigneur
+(_Roman_).
 Il ne veut pas être mutilé                                  85
 
 Lettre XLIII. Usbek à Pharan (_Roman_).
@@ -2930,7 +2945,8 @@ Lettre LXXVII. Ibben à Usbek.
 Justification des lois qui flétrissent le suicide          169
 
 Lettre LXXVIII. Rica à Usbek.
-Lettre d'un Français sur les moeurs, le flegme, la dévotion, la jalousie, la politesse, la littérature des
+Lettre d'un Français sur les moeurs, le flegme, la
+dévotion, la jalousie, la politesse, la littérature des
 Espagnols et des Portugais                                 170
 
 Lettre LXXIX. Usbek à Rhédi.
@@ -2941,7 +2957,8 @@ Lettre LXXX. Le grand eunuque à Usbek (_Roman_).
 Examen et achat d'une Circassienne                         176
 
 Lettre LXXXI. Usbek à Rhédi.
-Supériorité rationnelle des gouvernements doux, des pénalités modérées et des institutions républicaines.
+Supériorité rationnelle des gouvernements doux,
+des pénalités modérées et des institutions républicaines.
 Périls du despotisme pour le despote lui-même              177
 
 Lettre LXXXII. Nargum, envoyé de Perse en Moscovie, à
@@ -2995,7 +3012,8 @@ Les Merveilles de l'architecture, 3e édit.          _Ibid._
 
 Les Parcs et les Jardins, 2e édit.                  _Ibid._
 
-La Pensée nouvelle, en collaboration avec MM. Louis Asseline, A. Coudereau, Ch. Letourneau, P. Lacombe, etc. 2 vol. gr. in-8o.
+La Pensée nouvelle, en collaboration avec MM. Louis
+Asseline, A. Coudereau, Ch. Letourneau, P. Lacombe, etc. 2 vol. gr. in-8o.
 
 Napoléon Ier (in-32).                         Bureaux de l'_Éclipse_.
 

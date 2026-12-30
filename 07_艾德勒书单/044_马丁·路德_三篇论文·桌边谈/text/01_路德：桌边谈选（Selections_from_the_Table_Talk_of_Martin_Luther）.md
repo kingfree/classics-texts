@@ -315,7 +315,8 @@ Without such a devil, we are but only speculators of divinity, and according to 
 
 Tyrants, sectaries, seducers, and heretics do nothing else but drive us into the Bible, to make us read more diligently therein, and with more fervency to sharpen our prayers.
 
-_Of the Advice of the Bishop of Salzburg_, _how to qualify the Controversy between the Protestants and Papists_, _propounded to Luther shortly before his Death_; _touching which_, _Luther discoursed as followeth_:
+_Of the Advice of the Bishop of Salzburg_, _how to qualify the
+Controversy between the Protestants and Papists_, _propounded to Luther shortly before his Death_; _touching which_, _Luther discoursed as followeth_:
 
 At the Imperial Assembly at Augsburg, in the year 1530, the Bishop of Salzburg said unto me, “Four ways and means there are to make a reconciliation or union between us and you Protestants.  One is, that ye yield unto us.  To that you say you cannot.  The second is, that we yield unto you; but that we will not do.  The third is, that the one party, by force, should be compelled to yield to the other; but thereupon a great combustion and tumult might be raised.  Therefore the fourth way or means were to be applauded and used, namely, that now being here assembled together, the one party should strive to thrust out the other, and that party which shall have the advantage, and be the stronger, the same should put the other party into a bag and expel them.”  Whereupon I, said Luther, answered him and said, “This, indeed, were a very substantial course to settle unity and peace, wonderful wisely considered of, found out and expounded by such a holy and Christian-like Bishop as you are.”
 And thereupon I took letters out of my pocket, which shortly before I had received from Rome, and gave the same to the Bishop to read, which letter related a pretty passage that fell out there five weeks before, between some Cardinals and the Pope’s Fool, written as followeth:—
@@ -595,7 +596,8 @@ OF THE LORD CHRIST.
 
 _That Christ warreth with great Potentates_.
 
-On the 18th of August, 1535, Luther, receiving letters from Frankfort relating to the great preparations of the Emperor against the Protestants, said: Our Saviour Christ will not wage wars with beggars, but with great and powerful Kings and Princes, as it is written, “Kings of the earth stand up, and the rulers take counsel together against the Lord, and against his anointed.”  Well, on, said Luther, they will find their counsels altogether vain and frivolous, for Christ shall win the field.  We see also how the Prophets contended and strove with Kings, as the Kings of Babel and Assyria, etc.  In like manner Daniel, one of the chief Prophets, wrestled and strove with Kings, and they again resisted the Prophets.  All those Kings are gone, and lie in the ashes, but Christ remaineth, still, and will remain a King for ever.
+On the 18th of August, 1535, Luther, receiving letters from Frankfort relating to the great preparations of the Emperor against the
+Protestants, said: Our Saviour Christ will not wage wars with beggars, but with great and powerful Kings and Princes, as it is written, “Kings of the earth stand up, and the rulers take counsel together against the Lord, and against his anointed.”  Well, on, said Luther, they will find their counsels altogether vain and frivolous, for Christ shall win the field.  We see also how the Prophets contended and strove with Kings, as the Kings of Babel and Assyria, etc.  In like manner Daniel, one of the chief Prophets, wrestled and strove with Kings, and they again resisted the Prophets.  All those Kings are gone, and lie in the ashes, but Christ remaineth, still, and will remain a King for ever.
 
 _That it doth not follow because Christ did this and that_, _therefore we must also do the same_.
 
@@ -652,7 +654,8 @@ OF SINS AND OF FREE-WILL.
 
 _Of the Fall of the Ungodly_, _and how they are surprised in their Ungodliness and False Doctrine_.
 
-Our Lord God, said Luther, suffereth the ungodly to be surprised and taken captive in very slight and small things, when they think not of it, when they are most secure, and live in delight and pleasure, in springing and leaping for joy.  In such a manner was the Pope surprised by me, in and about his indulgences and pardons, which was altogether a slight thing.  The Venetians, likewise, were taken napping by Emperor Maximilian.
+Our Lord God, said Luther, suffereth the ungodly to be surprised and taken captive in very slight and small things, when they think not of it, when they are most secure, and live in delight and pleasure, in springing and leaping for joy.  In such a manner was the Pope surprised by me, in and about his indulgences and pardons, which was altogether a slight thing.  The Venetians, likewise, were taken napping by Emperor
+Maximilian.
 
 That which falleth in Heaven is devilish, but that which stumbleth on earth is human.
 
@@ -759,7 +762,8 @@ We must judge charitably in everything.
 
 There are no good works without the Ten Commandments.
 
-To fear God, and to trust in him, is the fulfilling of all the Commandments.
+To fear God, and to trust in him, is the fulfilling of all the
+Commandments.
 
 The first Commandment driveth on all the rest.
 
@@ -1246,7 +1250,8 @@ _Of the Assembly of the Princes at Brunswick_, _1531_.
 
 When the Princes (professing the Augustinian Confession) held an assembly at Brunswick, then Luther received three letters, wherein was shown that the Prince Elector of Saxony journeyed five days through the Marquisate of Brandenburg, whereas Prince Henry of Brunswick would neither give him convoy nor permit him to go through his country.  But the Prince Elector of Brandenburg, in his country, gave him princely entertainment in every place, and many went out of Brunswick to meet and to receive him.  But the Landgrave of Hessen went on the other side, through Goslar, without a convoy.  Christianus, King of Denmark, the second day of the assembly, delivered up the Confession of his Faith, and was held and esteemed a second David.  Whereupon Luther said, God of his mercy assist him for the sanctifying of his name.  But, said he, the pride of the Duke of Brunswick may easily redound to his own hurt and prejudice, who, contrary to all law and equity, denied a safe convoy to one of his best and truest friends.  Moses likewise desired a safe convoy to the King of the Amorites; but being denied, he thereby took occasion to raise war against him.  The Lord of Heaven grant us peace.  The same day other letters came to Luther from Brunswick, showing that the King of Denmark in person, the Ambassadors of England and France, and of many Imperial cities, were arrived there, among whom, some carried themselves very strangely towards those of the Protestant League.  Luther said, under the name and colour of the Gospel, they seek their own particular advantages, but in the least danger they are afraid.  These politic and terrestrial leagues and unions have no hand nor share in the Gospel: God alone preserveth and defendeth the same in times of persecution.  Let us put trust and confidence in him, and with him; let us erect and establish an everlasting league, for the world is the world, and will remain the world.
 
-_Of the Convention and Assembly of the Protestant State at Frankfort-on-the-Main_, _1539_.
+_Of the Convention and Assembly of the Protestant State at
+Frankfort-on-the-Main_, _1539_.
 
 God, of his infinite mercy, said Luther, assist them at Frankfort-on-the-Main, that they may Christian-like consult and conclude, to the end that God’s honour, the good and profit of the commonwealth may be furthered.  Indeed, it is a very small assembly; it hath a strange aspect to be held in an Imperial city; but forasmuch as they are thereunto constrained by the adversaries, they must be content.
 

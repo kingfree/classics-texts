@@ -470,7 +470,8 @@ Par un mouvement presque instinctif, et dont certainement elle ne se rendit pas 
 
 L'heure que Julien passa dans sa chambre parut un instant à Mme de Rênal. Les enfants auxquels l'on avait annoncé le nouveau précepteur, accablaient leur mère de questions. Enfin Julien parut. C'était un autre homme. C'eût été mal parler que de dire qu'il était grave; c'était la gravité incarnée. Il fut présenté aux enfants, et leur parla d'un air qui étonna M. de Rênal lui-même.
 
---Je suis ici, messieurs, leur dit-il en finissant son allocution, pour vous apprendre le latin. Vous savez ce que c'est que de réciter une leçon. Voici la sainte Bible dit-il en leur montrant un petit volume in-32, relié en noir. C'est particulièrement l'histoire de Notre-Seigneur Jésus-Christ, c'est la partie qu'on appelle le Nouveau Testament. Je vous ferai souvent réciter des leçons faites-moi réciter la mienne.
+--Je suis ici, messieurs, leur dit-il en finissant son allocution, pour vous apprendre le latin. Vous savez ce que c'est que de réciter une leçon. Voici la sainte Bible dit-il en leur montrant un petit volume in-32, relié en noir. C'est particulièrement l'histoire de
+Notre-Seigneur Jésus-Christ, c'est la partie qu'on appelle le Nouveau Testament. Je vous ferai souvent réciter des leçons faites-moi réciter la mienne.
 
 Adolphe, l'aîné des enfants, avait pris le livre.
 
@@ -1528,7 +1529,8 @@ Bientôt M. Chélan suivi des deux curés les plus âgés, entra par une fort gr
 Mais cette fois, il resta à son rang le dernier de tous, et ne put voir l'évêque que par-dessus les épaules des ecclésiastiques qui se pressaient en foule à cette porte.
 
 L'évêque traversait lentement la salle; lorsqu'il fut arrivé sur le seuil, les curés se formèrent en procession. Après un petit moment de désordre, la procession commença à marcher en entonnant un psaume.
-L'évêque s'avançait le dernier entre M. Chélan et un autre curé fort vieux. Julien se glissa tout à fait près de Monseigneur, comme attaché à l'abbé Chélan. On suivit les longs corridors de l'abbaye de Bray-le-Haut; malgré le soleil éclatant, ils étaient sombres et humides.
+L'évêque s'avançait le dernier entre M. Chélan et un autre curé fort vieux. Julien se glissa tout à fait près de Monseigneur, comme attaché à l'abbé Chélan. On suivit les longs corridors de l'abbaye de
+Bray-le-Haut; malgré le soleil éclatant, ils étaient sombres et humides.
 On arriva enfin au portique du cloître. Julien était stupéfait d'admiration pour une si belle cérémonie. L'ambition réveillée par le jeune âge de l'évêque, la sensibilité et la politesse exquise de ce prélat se disputaient son coeur. Cette politesse était bien autre chose que celle de M. de Rênal, même dans ses bons jours. Plus on s'élève vers le premier rang de la société, se dit Julien, plus on trouve de ces manières charmantes.
 
 On entrait dans l'église par une porte latérale; tout à coup un bruit épouvantable fit retentir ses voûtes antiques Julien crut qu'elles s'écroulaient. C'était encore la petite pièce de canon; traînée par huit chevaux au galop, elle venait d'arriver; et à peine arrivée, mise en batterie par les canonniers de Leipzig, elle tirait cinq coups par minute, comme si les Prussiens eussent été devant elle.
@@ -2964,7 +2966,8 @@ C'est encore un don de Mme de Rubempré; il provient du fameux comte son bisaïe
 
 Comme il achevait de parler, onze heures trois quarts sonnèrent, aussitôt la grosse cloche se fit entendre. Elle sonnait à pleine volée, ces sons si pleins et si solennels émurent Julien. Son imagination n'était plus sur la terre.
 
-L'odeur de l'encens et des feuilles de roses jetées devant le Saint-Sacrement par les petits enfants déguisés en saint Jean acheva de l'exalter.
+L'odeur de l'encens et des feuilles de roses jetées devant le
+Saint-Sacrement par les petits enfants déguisés en saint Jean acheva de l'exalter.
 
 Les sons si graves de cette cloche n'auraient dû réveiller chez Julien que l'idée du travail de vingt hommes payés à cinquante centimes, et aides peut-être par quinze ou vingt fidèles. Il eût dû penser à l'usure des cordes, à celle de la charpente, au danger de la cloche elle-même, qui tombe tous les deux siècles, et réfléchir au moyen de diminuer le salaire des sonneurs ou de les payer par quelque indulgence ou autre grâce tirée des trésors de l'église, et qui n'aplatit pas sa bourse.
 
@@ -3642,7 +3645,8 @@ Afin d'avoir un appui et de gagner pourtant quelques-uns de mes procès, je me f
 
 Ici l'attention de Julien redoubla. Il avait compris du premier mot que le bonapartiste Falcoz était l'ancien ami d'enfance de M. de Rênal, par lui répudié en 1816, et le philosophe Saint-Giraud devait être frère de ce chef de bureau à la préfecture de..., qui savait se faire adjuger à bon compte les maisons des communes.
 
---Et tout cela c'est ton Bonaparte qui l'a fait, continuait Saint-Giraud: un honnête homme, inoffensif s'il en fut, avec quarante ans et cinq cent mille francs, ne peut pas s'établir en province et y trouver la paix, ses prêtres et ses nobles l'en chassent.
+--Et tout cela c'est ton Bonaparte qui l'a fait, continuait
+Saint-Giraud: un honnête homme, inoffensif s'il en fut, avec quarante ans et cinq cent mille francs, ne peut pas s'établir en province et y trouver la paix, ses prêtres et ses nobles l'en chassent.
 
 --Ah! ne dis pas de mal de lui, s'écria Falcoz, jamais la France n'a été si haut dans l'estime des peuples que pendant les treize ans qu'il a régné. Alors, il y avait de la grandeur dans tout ce qu'on faisait.
 
@@ -3667,7 +3671,8 @@ Que serait-il arrivé la nuit de son arrivée à Verrières si au moment où il 
 
 Mais aussi quelles délices, les deux premières heures, quand son amie voulait sincèrement le renvoyer et qu'il plaidait sa cause, assis auprès d'elle dans l'obscurité! Une âme comme celle de Julien est suivie par de tels souvenirs durant toute une vie. Le reste de l'entrevue se confondait déjà avec les premières époques de leurs amours, quatorze mois auparavant.
 
-Julien fut réveillé de sa rêverie profonde, parce que la voiture s'arrêta. On venait d'entrer dans la cour des postes, rue J.-J.-Rousseau.
+Julien fut réveillé de sa rêverie profonde, parce que la voiture s'arrêta. On venait d'entrer dans la cour des postes, rue
+J.-J.-Rousseau.
 
 --Je veux aller à la Malmaison, dit-il à un cabriolet qui s'approcha.
 
@@ -3762,7 +3767,8 @@ La gravité du portier et surtout la propreté de la cour l'avaient frappé d'ad
 
 --Quelle architecture magnifique! dit-il à son ami.
 
-Il s'agissait d'un de ces hôtels à façade si plate du faubourg Saint-Germain, bâtis vers le temps de la mort de Voltaire. Jamais la mode et le beau n'ont été si loin l'un de l'autre.
+Il s'agissait d'un de ces hôtels à façade si plate du faubourg
+Saint-Germain, bâtis vers le temps de la mort de Voltaire. Jamais la mode et le beau n'ont été si loin l'un de l'autre.
 
 CHAPITRE II
 
@@ -3795,7 +3801,8 @@ On était remonté en fiacre, le cocher arrêta près du boulevard; l'abbé intr
 Le monsieur sourit et lui mit la main sur l'épaule. Julien tressaillit et fit un saut en arrière. Il rougit de colère. L'abbé Pirard, malgré sa gravité, rit aux larmes. Le monsieur était un tailleur.
 
 --Je vous rends votre liberté pour deux jours, lui dit l'abbé en sortant; c'est alors seulement que vous pourrez être présenté à Mme de la Mole. Un autre vous garderait comme une jeune fille en ces premiers moments de votre séjour dans cette nouvelle Babylone. Perdez-vous tout de suite si vous avez à vous perdre, et je serai délivré de la faiblesse que j'ai de penser à vous. Après-demain matin, ce tailleur vous portera deux habits; vous donnerez cinq francs au garçon qui vous les essaiera.
-Du reste, ne faites pas connaître le son de votre voix à ces Parisiens-là. Si vous dites un mot, ils trouveront le secret de se moquer de vous. C'est leur talent. Après-demain soyez chez moi à midi...
+Du reste, ne faites pas connaître le son de votre voix à ces
+Parisiens-là. Si vous dites un mot, ils trouveront le secret de se moquer de vous. C'est leur talent. Après-demain soyez chez moi à midi...
 Allez, perdez-vous... J'oubliais, allez commander des bottes, des chemises, un chapeau aux adresses que voici.
 
 Julien regardait l'écriture de ces adresses.
@@ -4028,7 +4035,8 @@ Les amis de Mathilde étaient ce jour-là en hostilité continue avec les gens q
 
 --Ah! voici M. Descoulis, dit Mathilde, il n'a plus de perruque; est-ce qu'il voudrait arriver à la préfecture par le génie? il étale ce front chauve qu'il dit rempli de hautes pensées.
 
---C'est un homme qui connaît toute la terre, dit le marquis de Croisenois; il vient aussi chez mon oncle le cardinal. Il est capable de cultiver un mensonge auprès de chacun de ses amis, pendant des années de suite, et il a deux ou trois cents amis. Il sait alimenter l'amitié, c'est son talent. Tel que vous le voyez, il est déjà crotté, à la porte d'un de ses amis, dès les sept heures du matin, en hiver.
+--C'est un homme qui connaît toute la terre, dit le marquis de
+Croisenois; il vient aussi chez mon oncle le cardinal. Il est capable de cultiver un mensonge auprès de chacun de ses amis, pendant des années de suite, et il a deux ou trois cents amis. Il sait alimenter l'amitié, c'est son talent. Tel que vous le voyez, il est déjà crotté, à la porte d'un de ses amis, dès les sept heures du matin, en hiver.
 
 Il se brouille de temps en temps, et il écrit sept ou huit lettres pour la brouillerie. Puis il se réconcilie, et il a sept ou huit lettres pour les transports d'amitié. Mais c'est dans l'épanchement franc et sincère de l'honnête homme qui ne garde rien sur le coeur, qu'il brille le plus.
 Cette manoeuvre paraît, quand il a quelque service à demander. Un des grands vicaires de mon oncle est admirable quand il raconte la vie de M.
@@ -4325,7 +4333,8 @@ Il alla demander conseil à l'abbé Pirard, qui, moins poli que le marquis, ne l
 
 --Puisque vous ne vous ennuyez pas trop dans les visites que vous avez la bonté de faire à un pauvre vieillard malade, lui dit le marquis, il faudrait lui parler de tous les petits incidents de votre vie, mais franchement et sans songer à autre chose qu'à raconter clairement et d'une façon amusante. Car il faut s'amuser continua le marquis; il n'y a que cela de réel dans la vie. Un homme ne peut pas me sauver la vie à la guerre tous les jours, ou me faire tous les jours cadeau d'un million; mais si j'avais Rivarol, ici, auprès de ma chaise longue, tous les jours il m'ôterait une heure de souffrances et d'ennui. Je l'ai beaucoup vu à Hambourg, pendant l'émigration.
 
-Et le marquis conta à Julien les anecdotes de Rivarol avec les Hambourgeois qui s'associaient quatre pour comprendre un bon mot.
+Et le marquis conta à Julien les anecdotes de Rivarol avec les
+Hambourgeois qui s'associaient quatre pour comprendre un bon mot.
 
 M. de La Mole, réduit à la société de ce petit abbé, voulut l'émoustiller. Il piqua d'honneur l'orgueil de Julien. Puisqu'on lui demandait la vérité, Julien résolut de tout dire; mais en taisant deux choses: son admiration fanatique pour un nom qui donnait de l'humeur au marquis, et la parfaite incrédulité qui n'allait pas trop bien à un futur curé. Sa petite affaire avec le chevalier de Beauvoisis arriva fort à propos. Le marquis rit aux larmes de la scène dans le café de la rue Saint-Honoré avec le cocher qui l'accablait d'injures sales. Ce fut l'époque d'une franchise parfaite dans les relations entre le maître et le protégé.
 
@@ -4983,7 +4992,8 @@ Mon petit Julien, au contraire, n'aime à agir que seul. Jamais, dans cet être 
 
 Si, avec sa pauvreté, Julien était noble, mon amour ne serait qu'une sottise vulgaire, une mésalliance plate; je n'en voudrais pas; il n'aurait point ce qui caractérise les grandes passions: l'immensité de la difficulté à vaincre et la noire incertitude de l'événement.
 
-Mlle de La Mole était si préoccupée de ces beaux raisonnements, que le lendemain, sans s'en douter, elle vantait Julien au marquis de Croisenois et à son frère. Son éloquence alla si loin, qu'elle les piqua.
+Mlle de La Mole était si préoccupée de ces beaux raisonnements, que le lendemain, sans s'en douter, elle vantait Julien au marquis de
+Croisenois et à son frère. Son éloquence alla si loin, qu'elle les piqua.
 
 --Prenez bien garde à ce jeune homme qui a tant d'énergie, s'écria son frère; si la révolution recommence, il nous fera tous guillotiner.
 
@@ -7334,7 +7344,8 @@ Cependant l'habitude l'emporta il résolut de gagner du temps et d'écrire à sa
     LETTRE
 
 «Gardez-vous de faire de nouvelles folies voici un brevet de lieutenant de hussards, pour M. le chevalier Julien Sorel de La Vernaye. Vous voyez ce que je fais pour lui. Ne me contrariez pas, ne m'interrogez pas.
-Qu'il parte dans vingt-quatre heures, pour se faire recevoir à Strasbourg, où est son régiment. Voici un mandat sur mon banquier; qu'on m'obéisse.»
+Qu'il parte dans vingt-quatre heures, pour se faire recevoir à
+Strasbourg, où est son régiment. Voici un mandat sur mon banquier; qu'on m'obéisse.»
 
        *       *       *       *       *
 
@@ -7868,7 +7879,8 @@ Cet entretien fut coupé par un interrogatoire, suivi d'une conférence avec l'a
 
 Après tout, se disait Julien, quand il fut parvenu à se délivrer de ces deux êtres, il faut que je sois brave, et apparemment plus brave que ces deux hommes. Ils regardent comme le comble des maux, comme le roi des épouvantements, ce duel à issue malheureuse, dont je ne m'occuperai sérieusement que le jour même.
 
-C'est que j'ai connu un plus grand malheur, continua Julien en philosophant avec lui-même. Je souffrais bien autrement durant mon premier voyage à Strasbourg, quand je me croyais abandonné par Mathilde... Et pouvoir dire que j'ai désiré avec tant de passion cette intimité parfaite qui aujourd'hui me laisse si froid!... Dans le fait, je suis plus heureux seul que quand cette fille si belle partage ma solitude...
+C'est que j'ai connu un plus grand malheur, continua Julien en philosophant avec lui-même. Je souffrais bien autrement durant mon premier voyage à Strasbourg, quand je me croyais abandonné par
+Mathilde... Et pouvoir dire que j'ai désiré avec tant de passion cette intimité parfaite qui aujourd'hui me laisse si froid!... Dans le fait, je suis plus heureux seul que quand cette fille si belle partage ma solitude...
 
 L'avocat, homme de règle et de formalités, le croyait fou et pensait avec le public que c'était la jalousie qui lui avait mis le pistolet à la main. Un jour, il hasarda de faire entendre à Julien que cette allégation, vraie ou fausse, serait un excellent moyen de plaidoirie.
 Mais l'accusé redevint en un clin d'oeil un être passionné et incisif.

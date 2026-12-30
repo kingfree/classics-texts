@@ -41,7 +41,8 @@ REV. WALTER W. SKEAT, M.A.
 
 LITT.D., LL.D., D.C.L., PH.D.
 
-ELRINGTON AND BOSWORTH PROFESSOR OF ANGLO-SAXON AND FELLOW OF CHRIST'S COLLEGE, CAMBRIDGE
+ELRINGTON AND BOSWORTH PROFESSOR OF ANGLO-SAXON
+AND FELLOW OF CHRIST'S COLLEGE, CAMBRIDGE
 
 * *
 
@@ -1563,7 +1564,8 @@ There are many more such glosses, of lesser interest.
 
 8. MS. Harl. 4912 (B. M.). On vellum; rather large pages, with wide
 margins; five stanzas on the page. Imperfect; ends at IV. 686. A poor copy.
-In III. 49, it retains the rare reading 'gladnes,' but miswritten as 'glanes.'
+In III. 49, it retains the rare reading 'gladnes,' but miswritten as
+'glanes.'
 
 9. MS. Addit. 12044 (B. M.). On vellum; five stanzas to the page. Last leaf
 gone; ends at V. 1820. Not a good copy. In III. 17, it has 'Comeued hem,' an obvious error for 'Comeueden,' which is the true reading. In V. 8, it has 'golden dressed,' error for 'golden tressed.' Note this correct form 'golden'; for it is miswritten as 'gold' or 'golde' in nearly all other copies.
@@ -2476,7 +2478,8 @@ A. mouthe. 42. A. wepen. 43. C. A. gerdouns; Ed. guerdons. 44. C. _om._ nat. 45.
 
 METRE VI.
 
-_Cum Phebi radiis graue Cancri sidus inestuat._
+_Cum Phebi radiis graue
+Cancri sidus inestuat._
 
   Whan that the hevy sterre of the Cancre eschaufeth by the
   bemes of Phebus, _that is to seyn, whan that Phebus the sonne is
@@ -19848,7 +19851,8 @@ etiam dispensari credo.'
 209. _egren him_: 'eum ... exacerbare possit.'
 
 219. _shal be cause_: 'ut exercitii bonis, et malis esset caussa
-supplicii.' Hence _continuacion_ seems to mean 'endurance' or 'continuance.'
+supplicii.' Hence _continuacion_ seems to mean 'endurance' or
+'continuance.'
 
 242. _sin that_: the original is in Greek, with (in MS. C.) the false
 gloss:--'fortissimus in mundo Deus omnia regit.' The Greek is--[Greek:
@@ -22432,7 +22436,8 @@ OF
 
 PIERS THE PLOWMAN
 
-In two Volumes, demy 8vo, pp. civ + 1112, uniform with this Edition, price £1 11s. 6d.
+In two Volumes, demy 8vo, pp. civ + 1112, uniform with this
+Edition, price £1 11s. 6d.
 
 THE VISION OF WILLIAM
 
@@ -22458,7 +22463,8 @@ BY THE REV.
 
 WALTER W. SKEAT, LITT.D., LL.D.
 
-ELRINGTON AND BOSWORTH PROFESSOR OF ANGLO-SAXON AND FELLOW OF CHRIST'S COLLEGE, CAMBRIDGE
+ELRINGTON AND BOSWORTH PROFESSOR OF ANGLO-SAXON
+AND FELLOW OF CHRIST'S COLLEGE, CAMBRIDGE
 
 OXFORD
 

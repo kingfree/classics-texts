@@ -40,11 +40,15 @@ tONDON
 
 GEORGE ALLEN & UNWIN LTD
 
-FIRST PUBLISHED IN 1924 REPRINTED I 9 2 5, I929, I 9 3
+FIRST PUBLISHED IN 1924
+REPRINTED I 9 2 5, I929, I 9 3
 
-jfWi book is copyright under the Berne Convention, Apart from any fair dealing for the purposes of private study , research , criticism or review as permitted under the Copyright Act 19 11, no portion may be reproduced by any process without •written Permission, Enquiry should be made to the publisher
+jfWi book is copyright under the Berne Convention,
+Apart from any fair dealing for the purposes of private study , research , criticism or review as permitted under the Copyright Act 19 11, no portion may be reproduced by any process without •written
+Permission, Enquiry should be made to the publisher
 
-PRINTED IN GREAT BRITAIN BY UNWIN BROTHERS LTD., WOKING AND LONDON
+PRINTED IN GREAT BRITAIN BY
+UNWIN BROTHERS LTD., WOKING AND LONDON
 
 To my old f fiend and ever-willing helper
 
@@ -54,16 +58,19 @@ PREFACE
 
 II faut beaucoup de philosophic pour savoir observer une fois ce qu’om voit tons les jours. — Rousseatt.
 
-This book has taken long in making, and like other pet children, it has borne many names. When I gave the first crude sketch of it as a series of lectures at Columbia University in 1909-10, I called it an Introduction to English Grammar ; in the preface of the second volume of my Modern English Grammar (1914) I was rash enough to refer to “ a forthcoming book on The Basis of Grammar ” ; in Language (1922) I spoke of it again as “ a future work, to be called, probably, The Logic of Grammar ” and now at last I venture to present it under the perhaps too ambitious title of “ The Philosophy of Grammar.” It is an attempt at a connected presentation of my views of the general principles of grammar, views at which I have arrived after long years in which I have studied various languages and have been preparing an extensive work on English Grammar, of which I have so far been able to bring out only two volumes.
+This book has taken long in making, and like other pet children, it has borne many names. When I gave the first crude sketch of it as a series of lectures at Columbia University in 1909-10, I called it an Introduction to English Grammar ; in the preface of the second volume of my Modern English Grammar (1914) I was rash enough to refer to “ a forthcoming book on The Basis of Grammar ” ; in Language (1922) I spoke of it again as “ a future work, to be called, probably, The Logic of Grammar ” and now at last I venture to present it under the perhaps too ambitious title of “ The Philosophy of Grammar.” It is an attempt at a connected presentation of my views of the general principles of grammar, views at which I have arrived after long years in which I have studied various languages and have been preparing an extensive work on English
+Grammar, of which I have so far been able to bring out only two volumes.
 
 I am firmly convinced that many of the shortcomings of current grammatical theory are due to the fact that grammar has been chiefly studied in connexion with ancient languages known only through the medium of writing, and that a correct apprehension of the essential nature of language can only be obtained when the study is based in the first place on direct observation of living speech and only secondarily on written and printed documents.
 In more than one sense a modern grammarian should be novarum rerum studiosus.
 
-Though my concern has been primarily with linguistic study, I have ventured here and there to encroach on the territory of logic, and hope that some parts of my work may contain things of interest to logicians ; for instance, the definition of proper names (Oh. IV), the discussion of the relation between substantive and adjective (Chs, V and VII), the definition of c abstracts ’ as nexuswords (Ch. X), the relation of subject and predicate (Ch. XI), and the tripartitions in the chapter on Negation (Ch. XXIV).
+Though my concern has been primarily with linguistic study,
+I have ventured here and there to encroach on the territory of logic, and hope that some parts of my work may contain things of interest to logicians ; for instance, the definition of proper names (Oh. IV), the discussion of the relation between substantive and adjective (Chs, V and VII), the definition of c abstracts ’ as nexuswords (Ch. X), the relation of subject and predicate (Ch. XI), and the tripartitions in the chapter on Negation (Ch. XXIV).
 
 b JL JO-JCji X iXAJUV^kJV^* jljl j. v*
 
-I have had many difficulties to contend with in writing this book; one of these is the proper arrangement of my chapters, inasmuch as the subjects they deal with interlock and overlap in the most bewildering w r ay. My endeavour has been to avoid as far as possible references to subsequent sections, but it is to be feared that the order in wiiich different topics are presented may here and there appear rather arbitrary. I must also ask the reader's indulgence for my inconsistency in sometimes indicating and sometimes not indicating the exact place where 1 have found a passage which 1 quote as an example of some grammatical phenomenon. This has not been found as necessary here as in my Grammar , where it is my principle to give exact references to all passages quoted; but many of the phenomena mentioned in this volume are such that examples may be easily found in almost any book written in the language concerned.
+I have had many difficulties to contend with in writing this book; one of these is the proper arrangement of my chapters, inasmuch as the subjects they deal with interlock and overlap in the most bewildering w r ay. My endeavour has been to avoid as far as possible references to subsequent sections, but it is to be feared that the order in wiiich different topics are presented may here and there appear rather arbitrary. I must also ask the reader's indulgence for my inconsistency in sometimes indicating and sometimes not indicating the exact place where 1 have found a passage which 1 quote as an example of some grammatical phenomenon. This has not been found as necessary here as in my
+Grammar , where it is my principle to give exact references to all passages quoted; but many of the phenomena mentioned in this volume are such that examples may be easily found in almost any book written in the language concerned.
 
 OTTO JESPERSEN.
 
@@ -298,7 +305,8 @@ Dan. = Danish.
 
 Delbruck GNS = B. Delbrilck, Grundlagen der Neuhochdeuischen Satzlehre, Berlin 1920.
 
-Synt. = Vergleichende Syntax der Indogermaniscken Sprachen , Strassburg 1893.
+Synt. = Vergleichende Syntax der Indogermaniscken Sprachen ,
+Strassburg 1893.
 
 Deutschbein SNS = M. Deutschbein, System der Neuenglischen Syntax , Co then 1917 .
 
@@ -464,7 +472,8 @@ PHONETIC SYMBOLS
 
 I stands before the stressed syllable.
 
-• indicates length of the preceding sound, [a*] as in alms . [y] as in Fr. vu.
+• indicates length of the preceding sound,
+[a*] as in alms . [y] as in Fr. vu.
 
 [ai] as in tee.
 
@@ -513,7 +522,8 @@ fr] a" in feel ; Fr. Mie.
 
 [3] as in measure.
 
-[’] in Russian palatalization, Danish glottal stop.
+[’] in Russian palatalization,
+Danish glottal stop.
 
 THE PHILOSOPHY OF GRAMMAR
 
@@ -579,7 +589,8 @@ If, then, free expressions are defined as expressions created on the spur of the
 <c Long live the King ! ” Is tMs a formula or a free expression ?
 It is impossible to frame an indefinite number of other sentences on the same pattern. Combinations such as “ Late die the King ! ” or u Soon come the train ! ” are not used nowadays to express a wish. On the other hand, we may say “ Long live the Queen }/ or “ the President ” or “ Mr. Johnson/’ In other words, the type, in which an adverb is placed first, then a subjunctive, and lastly a subject, the whole being the expression of a wish, has totally gone out of the language as a living force. But those phrases which can still be used are a survival of that type, and the sentence “ Long live the King ” must therefore be analyzed as consisting of a formula u Long live,” which is living though the type is dead, + a subject wMch is variable. We accordingly have a sentence type whose use is much more restricted in our own days than it was in older English.
 
-In a paper on etMcs by J. Royce I find the principle laid down “ Loyal is that loyally does/’ This is at once felt as unnatural, as the author has taken as a pattern the proverb “ Handsome is that handsome does ” without any regard to the fact that whatever it was at the time when the sentence was first framed, it is now to all intents and purposes notMng but a formula, as shown by the use of that without any antecedent and by the wordorder.
+In a paper on etMcs by J. Royce I find the principle laid down
+“ Loyal is that loyally does/’ This is at once felt as unnatural, as the author has taken as a pattern the proverb “ Handsome is that handsome does ” without any regard to the fact that whatever it was at the time when the sentence was first framed, it is now to all intents and purposes notMng but a formula, as shown by the use of that without any antecedent and by the wordorder.
 
 The distinction between formulas and free expressions pervades all parts of grammar. Take morphology or accidence : here w© have the same distinction with regard to flexional forms. The plural eyen was going out of use in the sixteenth century ; now the form is dead, but once not onlv that word, but the type according
 
@@ -588,9 +599,11 @@ FORMULAS AND FREE EXPRESSIONS
 21
 
 to which it was formed, were living elements of the English language.
-The only surviving instance of a plural formed through the addition of -en to the singular is oxen, which is living as a formula, though its type is extinct. Meanwhile, shoen, fone , eyen , Jcine have been supplanted by shoes , foes, eyes , cows ; that is, the plural of these words has been reshaped in accordance with the living type found in Icings, lines, stones, etc. This type is now so universal that all new words have to conform to it : bicycles, gphotos, kodaks, aeroplanes, hooligans , ions, stunts, etc. When eyes was first uttered instead of eyen, it was an analogical formation on the type of the numerous words which already had -s in the plural. But now when a child says eyes for the first time, it is impossible to decide whether he is reproducing a plural form already heard, or whether he has learned only the singular eye and then has himself added ~s (phonetically [z]) in accordance with the type he has deduced from numerous similar words. The result in either case would be the same. If it were not the fact that the result of the individual’s free combination of existing elements is in the vast majority of instances identical with the traditional form, the life of any language would be hampered ; a language would be a difficult thing to handle if its speakers had the burden imposed on them of remembering every little item separately.
+The only surviving instance of a plural formed through the addition of -en to the singular is oxen, which is living as a formula, though its type is extinct. Meanwhile, shoen, fone , eyen , Jcine have been supplanted by shoes , foes, eyes , cows ; that is, the plural of these words has been reshaped in accordance with the living type found in
+Icings, lines, stones, etc. This type is now so universal that all new words have to conform to it : bicycles, gphotos, kodaks, aeroplanes, hooligans , ions, stunts, etc. When eyes was first uttered instead of eyen, it was an analogical formation on the type of the numerous words which already had -s in the plural. But now when a child says eyes for the first time, it is impossible to decide whether he is reproducing a plural form already heard, or whether he has learned only the singular eye and then has himself added ~s (phonetically [z]) in accordance with the type he has deduced from numerous similar words. The result in either case would be the same. If it were not the fact that the result of the individual’s free combination of existing elements is in the vast majority of instances identical with the traditional form, the life of any language would be hampered ; a language would be a difficult thing to handle if its speakers had the burden imposed on them of remembering every little item separately.
 
-It will be seen that in morphology what was above called a “type ” is the same thing as the principle of what are generally called regular formations, while irregular forms are “ formulas.”
+It will be seen that in morphology what was above called a
+“type ” is the same thing as the principle of what are generally called regular formations, while irregular forms are “ formulas.”
 
 In the theory of word-formation it is customary to distinguish between productive and unproductive suffixes. An example of a productive suffix is -ness, because it is possible to form new words like weariness , closeness, perverseness , etc. On the contrary -lock in wedlock is unproductive, and so is -th in width, breadth, health , for Ruskin’s attempt to construct a word illth on the analogy of wealth has met with no success, and no other word with this ending seems to have come into existence for several hundred years. This is a further application of what we said above : the type adjective
 + -ness is still living, while wedlock and the words mentioned in 4h
@@ -625,7 +638,8 @@ But in others this is not so, and a free formation, in which the speaker was thi
 
 24 LIVING GRAMMAR
 
-five and * demonstrative , etc., sometimes with changes of meaning, the free formation following not only the accent, but also the signification of the word from which it is derived, while the formula has been more or less isolated. (Examples see MEG Ch. V.) The British advertisement [od'vo’tizmont] shows the traditional formula,
+five and * demonstrative , etc., sometimes with changes of meaning, the free formation following not only the accent, but also the signification of the word from which it is derived, while the formula has been more or less isolated. (Examples see MEG Ch. V.) The
+British advertisement [od'vo’tizmont] shows the traditional formula,
 the American pronunciation [ | sed va 1 taizmont] or [ 1 aed va , taizmant]
 is a free formation on the basis of the verb.
 
@@ -673,14 +687,17 @@ If, on the other hand, before beginning my story I know exactly whom I am going 
 
 (1) There I saw Tom Brown, and Mrs. Hart, and Miss Johnstone, and Colonel Dutton.
 
-(2) There I saw Tom Brown, Mrs. Hart, Miss Johnstone, and Colonel Dutton, —
+(2) There I saw Tom Brown, Mrs. Hart, Miss Johnstone, and
+Colonel Dutton, —
 
 namely that in the former I pronounce each name with a falling tone, as if I were going to finish the sentence there, while in the latter all the names except the last have a rising tone.
 It is clear that the latter construction, which requires a comprehensive conception of the sentence as a whole, is more appropriate in the written language, and the former in ordinary speech. But writers may occasionally resort to conversational style in this as well as in other respects. Defoe is one of the great examples of colloquial diction in English literature, and in him I find {Robinson Crusoe , 2. 178) “ our God made the whole world, and you, and I, and all things,” — where again the form “ I ” instead of me is characteristic of this style, in which sentences come into existence only step by step.
 
-Many irregularities in syntax can be explained on the same principle, e.g. sentences like “ Hee that rewards me, heaven reward Mm” (Sh.). When a writer uses the pronoun thou, he will have no difficulty in adding the proper ending -st to the verb if it follows immediately upon the pronoun ; but if it does not he will be apt to forget it and use the form that is suitable to the you which may be at the back of his mind. Thus in Shakespeare (Tp. I. 2. 333) “ Thou stroahst me, and made much of me.” Byron apostrophizes Sulla (Ch. H. IV. 83) : “ Thou, who didst subdue Thy country’s foes ere thou wouldst pause to feel The wrath of thy own wrongs, or reap the due Of hoarded vengeance . . . thou who with thy frown Annihilated senates . . . thou didst lay down,” etc. In Byron such transitions are not uncommon.
+Many irregularities in syntax can be explained on the same principle, e.g. sentences like “ Hee that rewards me, heaven reward Mm” (Sh.). When a writer uses the pronoun thou, he will have no difficulty in adding the proper ending -st to the verb if it follows immediately upon the pronoun ; but if it does not he will be apt to forget it and use the form that is suitable to the you which may be at the back of his mind. Thus in
+Shakespeare (Tp. I. 2. 333) “ Thou stroahst me, and made much of me.” Byron apostrophizes Sulla (Ch. H. IV. 83) : “ Thou, who didst subdue Thy country’s foes ere thou wouldst pause to feel The wrath of thy own wrongs, or reap the due Of hoarded vengeance . . . thou who with thy frown Annihilated senates . . . thou didst lay down,” etc. In Byron such transitions are not uncommon.
 
-In a similar way the power of if to require a subjunctive is often exhausted when a second verb comes at some distance from the conjunction, as in Shakespeare (Hml V. 2. 245) If Hamlet from himselfe be tane away, And when he’s not himselfe, do’s wrong Laertes, Then Hamlet does it not j (Meas. III. 2. 37) if he be a whoremonger, and comes before Mm, he were as good go a mile on
+In a similar way the power of if to require a subjunctive is often exhausted when a second verb comes at some distance from the conjunction, as in Shakespeare (Hml V. 2. 245) If Hamlet from himselfe be tane away, And when he’s not himselfe, do’s wrong
+Laertes, Then Hamlet does it not j (Meas. III. 2. 37) if he be a whoremonger, and comes before Mm, he were as good go a mile on
 Ms errand | Buskin : But if the mass of good things be inexhaust-
 ible, and there are horses for everybody, — why is not every beggar
 
@@ -715,7 +732,8 @@ Some editors give up every attempt to make sense of lines 20-1, while others thi
 
 You have seen
 
-Sunshine and rain at once ; her smiles and tears Were like —
+Sunshine and rain at once ; her smiles and tears
+Were like —
 
 [pronounced in a rising tone, and with a small pause after like; he is trying to find a beautiful comparison, but does not succeed to
 
@@ -751,7 +769,8 @@ Usual Division of Grammar. New System. Morphology.
 Descriptive and Historical Linguistics.
 
 There are two ways of treating linguistic phenomena which may b© called the descriptive and the historical. They correspond to what in physics are called statics and dynamics (or kinetics) and differ in that the one views phenomena as being in equilibrium, and the other views them as being in motion. It is the pride of the linguistic science of the last hundred years or so that it has superseded older methods by historical grammar, in which phenomena are not only described, but explained, and it cannot be denied that the new point of view, by showing the inter-connexion of grammatical phenomena previously isolated, has obtained many new and important results. Where formerly we saw only arbitrary rules and inexplicable exceptions, we now in very many cases see the reasons.
-The plural feet from foot was formerly only mentioned as one of a few exceptions to the rule that plurals in English substantives were formed in -s : now we know that the long [r] of the plural is the regular development of Proto-English [oe*], and that this [oe*], wherever it was found, through [e*] (still represented in the E spelling) became [i*] in Present English (cp. feed, green , sweet, etc.).
+The plural feet from foot was formerly only mentioned as one of a few exceptions to the rule that plurals in English substantives were formed in -s : now we know that the long [r] of the plural is the regular development of Proto-English [oe*], and that this
+[oe*], wherever it was found, through [e*] (still represented in the E spelling) became [i*] in Present English (cp. feed, green , sweet, etc.).
 Further, the [oe*] of foe't has been shown to be a mutation of the original vowel [o*], which was preserved in the singular fo% where it has now through a regular raising become [u] in the spoken language, though the spelling still keeps oo. The mutation in question was caused by an i in the following syllable ; now the ending in a number of plurals was 4z in Proto-Gothonic (urgermanisch). Finally this ending, which was dropped after leaving a trace in the mutated vowel, is seen to be the regular development of the plural ending found, for instance, in Latin -es. Accordingly what from the one-sided (static) Modem English point of view is an isolated fact, is seen to be (dynamically) related to a great number of other facts in the older stages of the same language and in other languages of the same family. Irregularities in one staere are in manv instances recognized as survivals of regularities
 
 DESCRIPTIVE AND HISTORICAL LINGUISTICS 31
@@ -819,7 +838,8 @@ Sounds.
 
 If next we proceed to grammar, the first part of nearly all scientific treatises consists of a theory of sounds without regard to the meanings that may be attached to them. It is a simple consequence of the nature of the spoken language that it is possible to have a theory of human speech-sounds in general, the way in which they are produced by the organs of speech, and the way in which they are combined to form syllables and higher units.
 By the side of this we have the theory of what is peculiar to the one particular language with winch the grammarian is concerned.
-For the general theory of sounds the word phonetics is in common use, though the same term is often used of the theory of the sounds of a particular language, as when we speak of 44 English Phonetics,” etc. It would, perhaps, be advisable to restrict the word 44 phonetics ” to universal or general phonetics and to use the word phonology of the phenomena peculiar to a particular language (e.g. 44 English Phonology”), but this question of terminology is not very important. Some writers would discriminate between the two words by using 44 phonetics” of descriptive (static), and 44 phonology ” of historical (dynamic) 44 lautlehre,” but this terminology is reversed by some (de Saussure, Seehehaye),
+For the general theory of sounds the word phonetics is in common use, though the same term is often used of the theory of the sounds of a particular language, as when we speak of 44 English Phonetics,” etc. It would, perhaps, be advisable to restrict the word 44 phonetics ” to universal or general phonetics and to use the word phonology of the phenomena peculiar to a particular language
+(e.g. 44 English Phonology”), but this question of terminology is not very important. Some writers would discriminate between the two words by using 44 phonetics” of descriptive (static), and 44 phonology ” of historical (dynamic) 44 lautlehre,” but this terminology is reversed by some (de Saussure, Seehehaye),
 
 It lies outside the scope of this work to say much about phonetics
 
@@ -849,7 +869,8 @@ After thus limiting our field we come to what is by common consent reckoned as t
 
 This division with its subdivisions as commonly treated offers many points for attack. The following survey of the traditional scheme will show that a consistent system of grammar cannot be built up on that basis.
 
-In the traditional scheme Morphology is generally divided into chapters, each dealing with one of the usually recognized “parts of speech.” Substantives, as the most noble class, are placed first, then adjectives, etc., prepositions and conjunctions last. The grammarian has something to say about each of these classes. In the case of substantives, we get their flexion (inflexion), i.e. the changes undergone by these words, but nothing is said about the significance of these changes or the functions of any given form except what is implied in such names as genitive, plural, etc. The arrangement is paradigmatic, all the forms of some single word being placed together ; thus there is no attempt to bring together the same ending if it is found in various paradigms ; in OE, for instance, the dative plural is given separately in each of the several classes in spite of the fact that it ends in ~um in all words.
+In the traditional scheme Morphology is generally divided into chapters, each dealing with one of the usually recognized
+“parts of speech.” Substantives, as the most noble class, are placed first, then adjectives, etc., prepositions and conjunctions last. The grammarian has something to say about each of these classes. In the case of substantives, we get their flexion (inflexion), i.e. the changes undergone by these words, but nothing is said about the significance of these changes or the functions of any given form except what is implied in such names as genitive, plural, etc. The arrangement is paradigmatic, all the forms of some single word being placed together ; thus there is no attempt to bring together the same ending if it is found in various paradigms ; in OE, for instance, the dative plural is given separately in each of the several classes in spite of the fact that it ends in ~um in all words.
 
 Next we come to adjectives, where the arrangement is the same, apart from the fact that (in languages of the same type as Latin, OE, etc.) many adjectives have separate forms for the three genders and the paradigms are therefore fuller than those of the substantives. As the endings, on the other hand, are generally the same as in the corresponding classes of substantives, much of what is said in this chapter is necessarily a repetition of what the reader knows from the first chapter.
 
@@ -877,7 +898,8 @@ m
 
 discussion on the substantivizing of adjectives (shown by a plural in -$) the three things being consequently treated as if they had nothing to do with one another.
 
-The third part, Syntax, to a very great extent is taken up with detailing the signification (i.e. function) of those flexional forms which were dealt with from another point of view in the first part (cases of nouns, tenses, and moods of verbs, etc.), but not of those treated in the section Word-formation. In some chapters on syntax, on the other hand, we find that the formal and functional sides of each phenomenon are treated in one and the same place (the construction of sentences, word-order).
+The third part, Syntax, to a very great extent is taken up with detailing the signification (i.e. function) of those flexional forms which were dealt with from another point of view in the first part (cases of nouns, tenses, and moods of verbs, etc.), but not of those treated in the section Word-formation. In some chapters on syntax, on the other hand, we find that the formal and functional sides of each phenomenon are treated in one and the same place
+(the construction of sentences, word-order).
 
 It needs no more than this short synopsis of the various chapters of ordinary grammars to show how inconsistent and confused they really are ; the whole system, if system it can be called, is a survival from the days when grammatical science was in its infancy, and only the fact that we have all of us been accustomed to it from our childhood can account for the vogue it still enjoys. Many grammarians have modified the system here and there, improving the arrangement in many details, but as a w r hole it has not yet been superseded by a more scientific one. Nor is the task an easy one, as seen perhaps best by the failure of the two best thought-out attempts at establishing a consistent system of arrangement of grammatical facts, those by John Ries (Was ist syntax ? Marburg,
 1894) and Adolf Noreen (Vart sprak, Stockholm, 1903 fL, not
@@ -945,7 +967,8 @@ CHAPTER III
 
 SYSTEMATIC GRAMMAR — continued
 
-Syntax. Universal Grammar ? Differences of Languages. What Categories to Recognize. Syntactic Categories. Syntax and Logic, Notional Categories.
+Syntax. Universal Grammar ? Differences of Languages. What Categories to Recognize. Syntactic Categories. Syntax and Logic, Notional
+Categories.
 
 Syntax.
 
@@ -982,7 +1005,8 @@ UNIVERSAL GRAMMAR?
 
 logical categories, or are they merely linguistic categories ? If the former, then it is evident that they are universal, i.e. belong to all languages in common ; if the latter, then they, or at any rate some of them, are peculiar to one or more languages as distinct from the rest. Our question thus is the old one : Can there be such a thing as a universal (or general) grammar ?
 
-The attitude of grammarians with regard to this question has varied a good deal at different times. Some centuries ago it was the common belief that grammar was but applied logic, and that it would therefore be possible to find out the principles underlying all the various grammars of existing languages ; people consequently tried to eliminate from a language everything that was not strictly conformable to the rules of logic, and to measure everything by the canon of their so-called general or philosophical grammar. Unfortunately they were too often under the delusion that Latin grammar was the perfect model of logical consistency, and they therefore laboured to find in every language the distinctions recognized in Latin. Not unfrequently a priori speculation and pure logic led them to find in a language what they would never have dreamt of if it had not been for the Latin grammar in which they had been steeped from their earliest school-days. This confusion of logic and Latin grammar with its consequence, a Procrustean method of dealing with all languages, has been the most fruitful source of mistakes in the province of grammar. What Sayce wrote long ago in the article “ Grammar ” in the ninth edition of the Encycbpcedia Britannica, “ The endeavour to find the distinctions of Latin grammar in that of English has only resulted in grotesque errors, and a total misapprehension of the usage of the English language these words are still worth taking to heart, and should never be forgotten by any grammarian, no matter what language he is studying.
+The attitude of grammarians with regard to this question has varied a good deal at different times. Some centuries ago it was the common belief that grammar was but applied logic, and that it would therefore be possible to find out the principles underlying all the various grammars of existing languages ; people consequently tried to eliminate from a language everything that was not strictly conformable to the rules of logic, and to measure everything by the canon of their so-called general or philosophical grammar. Unfortunately they were too often under the delusion that Latin grammar was the perfect model of logical consistency, and they therefore laboured to find in every language the distinctions recognized in Latin. Not unfrequently a priori speculation and pure logic led them to find in a language what they would never have dreamt of if it had not been for the Latin grammar in which they had been steeped from their earliest school-days. This confusion of logic and Latin grammar with its consequence, a
+Procrustean method of dealing with all languages, has been the most fruitful source of mistakes in the province of grammar. What Sayce wrote long ago in the article “ Grammar ” in the ninth edition of the Encycbpcedia Britannica, “ The endeavour to find the distinctions of Latin grammar in that of English has only resulted in grotesque errors, and a total misapprehension of the usage of the English language these words are still worth taking to heart, and should never be forgotten by any grammarian, no matter what language he is studying.
 
 In the nineteenth century, with the rise of comparative and historical linguistics, and with the wider outlook that came from an increased interest in various exotic languages, the earlier attempts at a philosophical grammar were discountenanced, and it is rare to find utterances like this of Stuart Mill :
 
@@ -992,7 +1016,8 @@ In the nineteenth century, with the rise of comparative and historical linguisti
 
 Such ideas are least to be expected from philologists and linguists ; the latest occurrence I have come across is in Bally (St 156) : “ la gramma-ire qui n’est que la logique appliquee au langage.”
 
-Much more frequently found are such views as the following : “ A universal grammar is no more conceivable than a universal form of political Constitution or of religion, or than a universal plant or animal form ; the only thing, therefore, that we have to do is to notice what categories the actually existing languages offer us, without starting from a ready-made system of categories ” (Steinthal, Charakteristik , 104 1). Similarly, Benfey says that after the results achieved by modem linguistics universal and philosophical grammars have suddenly disappeared so completely that their methods and views are now only to be traced in such books as are unaffected by real science (Gesch. d. sprachwiss. 306). And according to Madvig (1856, p. 20, K1 p. 121), grammatical categories have nothing to do with the real relations of things in themselves.
+Much more frequently found are such views as the following : “ A universal grammar is no more conceivable than a universal form of political Constitution or of religion, or than a universal plant or animal form ; the only thing, therefore, that we have to do is to notice what categories the actually existing languages offer us, without starting from a ready-made system of categories ”
+(Steinthal, Charakteristik , 104 1). Similarly, Benfey says that after the results achieved by modem linguistics universal and philosophical grammars have suddenly disappeared so completely that their methods and views are now only to be traced in such books as are unaffected by real science (Gesch. d. sprachwiss. 306). And according to Madvig (1856, p. 20, K1 p. 121), grammatical categories have nothing to do with the real relations of things in themselves.
 
 In spite of the aversion thus felt by most modern linguists to the idea of a grammar arrived at by a process of deductive reasoning and applicable to all languages, the belief that there are grammatical notions or categories of a universal character will crop up here and there in linguistic literature. Thus C. Alphonso Smith, in his interesting Studies in English Syntax , says (p. 10) that there is a kind of uniformity of linguistic processes which is not in individual words, or sounds, or inflexions, but in word relations ; that is, in syntax. “ Polynesian words, for example, are not our words, hut the Polynesians have their subjunctive mood, their passive voice, their array of tenses and cases, because the principles of syntax are psychical and therefore universal. 5 ’ And on p. 20 :
 “ One comes almost to believe that the norms of syntax are indestructible, so persistently do they reappear in unexpected places.”
@@ -1021,13 +1046,17 @@ The principle here advocated is that we should recognize in the syntax of any la
 WHAT CATEGORIES TO RECOGNIZE
 
 number 5 or 4 no-number * or something equivalent % It might be said that cut in “ I cut my finger every day 55 is not in the present tense, and cut in 44 I cut my finger yesterday 55 is not in the past tense (or preterit), because the form in both sentences is identical.
-Further, if we compare 44 our l ring’s love for his subjects 55 and 44 our Icings love their subjects, 5 ’ we see that the two forms are the same (apart from the purely conventional distinction made in writing, but not in speaking, by means of the apostrophe), and a strict formalist thus would not be entitled to state anything with regard to the case and number of kings. And what about love % There is nothing in the form to show us that it is a substantive in the singular in one phrase and a verb in the plural in the other, and we should have to invent a separate name for the strange category thus created. The true moral to be drawn from such examples is, however, I think, that it is wrong to treat each separate linguistic item on its own merits ; we should rather look at the language as a whole. Sheep in many sheep is a plural, because in many lambs and hundreds of other similar cases the English language recognizes a plural in its substantives ; cut in one sentence is in the present and in the other in the past tense, because a difference at once arises if we substitute he for I (he cuts, he cut), or another verb for cut (I tear, I tore) ; kings in one instance is a genitive singular and in the other a nominative plural, as seen in 44 the man's love for his subjects 55 and 44 the men love their subjects , 55 and finally love is a substantive and a verb respectively as shown by the form in such collocations as 44 our king’s admiration for his subjects 55 and 44 our kings admire their subjects . 55 In other words, while we should be careful to keep out of the grammar of any language such distinctions or categories as are found in other languages, but are not formally expressed in the language in question, we should be no less averse to deny in a particular case the existence of distinctions elsewhere made in the same language, because they happen there to have no outward sign. The question, how many and what grammatical categories a language distinguishes, must be settled for the whole of that language, or at any rate for whole classes of words, by considering what grammatical functions find expression in form, even if they do not find such expression in all and every case where it might be expected : the categories thus established are then to be applied to the more or less exceptional cases where there is no external form to guide us. In English, for instance, we shall have to recognize a plural in substantives, pronouns, and verbs, but not in adjectives any more than in adverbs ; in Danish, on the other hand, a plural in substantives, adjectives, and pronouns, but no longer in verbs. There will be a special reason to remember this principle when we come
+Further, if we compare 44 our l ring’s love for his subjects 55 and 44 our Icings love their subjects, 5 ’ we see that the two forms are the same (apart from the purely conventional distinction made in writing, but not in speaking, by means of the apostrophe), and a strict formalist thus would not be entitled to state anything with regard to the case and number of kings. And what about love %
+There is nothing in the form to show us that it is a substantive in the singular in one phrase and a verb in the plural in the other, and we should have to invent a separate name for the strange category thus created. The true moral to be drawn from such examples is, however, I think, that it is wrong to treat each separate linguistic item on its own merits ; we should rather look at the language as a whole. Sheep in many sheep is a plural, because in many lambs and hundreds of other similar cases the English language recognizes a plural in its substantives ; cut in one sentence is in the present and in the other in the past tense, because a difference at once arises if we substitute he for I (he cuts, he cut), or another verb for cut (I tear, I tore) ; kings in one instance is a genitive singular and in the other a nominative plural, as seen in 44 the man's love for his subjects 55 and 44 the men love their subjects , 55 and finally love is a substantive and a verb respectively as shown by the form in such collocations as 44 our king’s admiration for his subjects 55 and 44 our kings admire their subjects . 55 In other words, while we should be careful to keep out of the grammar of any language such distinctions or categories as are found in other languages, but are not formally expressed in the language in question, we should be no less averse to deny in a particular case the existence of distinctions elsewhere made in the same language, because they happen there to have no outward sign. The question, how many and what grammatical categories a language distinguishes, must be settled for the whole of that language, or at any rate for whole classes of words, by considering what grammatical functions find expression in form, even if they do not find such expression in all and every case where it might be expected : the categories thus established are then to be applied to the more or less exceptional cases where there is no external form to guide us. In English, for instance, we shall have to recognize a plural in substantives, pronouns, and verbs, but not in adjectives any more than in adverbs ; in Danish, on the other hand, a plural in substantives, adjectives, and pronouns, but no longer in verbs. There will be a special reason to remember this principle when we come
 
 52 ' SYSTEMATIC GRAMMAR
 
-to consider the question how many cases we are to admit in English.
+to consider the question how many cases we are to admit in
+English.
 
-The principle laid down in the last tew paragraphs is not unfrequently sinned against in grammatical literature. Many writers will discourse on the facility with which English can turn substantives into verbs, and vice versa — but English never confounds the two classes of words, even if it uses the same form now as a substantive, and now as a verb : a finger and a find are substantives, and finger and find in you finger this and find that are verbs, in flexion and in function and everything. An annotator on the passage in Hamlet , where the ghost is said to go “ slow and stately ” says with regard to slow : “ Adjectives are often used for adverbs ”■ — no, slow really is an adverb, just as long in “ he stayed long ” is an adverb, even if the form is the same as in u a long stay/’ where it is an adjective. The substantive in five snipe or a few antelope or twenty sail is often called a singular (sometimes a “ collective singular ”), although it is no more a singular than sheep in five sheep : a form which is always recognized as a plural, probably because grammarians know that this word has had an unchanged plural from Old English times. But history really has nothing to do with our question. Snipe is now one form of the plural of that word (“the unchanged plural ”), and the fact that there exists another form, snipes , should not make us blind to the real value of the form snipe .
+The principle laid down in the last tew paragraphs is not unfrequently sinned against in grammatical literature. Many writers will discourse on the facility with which English can turn substantives into verbs, and vice versa — but English never confounds the two classes of words, even if it uses the same form now as a substantive, and now as a verb : a finger and a find are substantives, and finger and find in you finger this and find that are verbs, in flexion and in function and everything. An annotator on the passage in Hamlet , where the ghost is said to go “ slow and stately ” says with regard to slow : “ Adjectives are often used for adverbs ”■ — no, slow really is an adverb, just as long in “ he stayed long ” is an adverb, even if the form is the same as in u a long stay/’ where it is an adjective. The substantive in five snipe or a few antelope or twenty sail is often called a singular (sometimes a “ collective singular ”), although it is no more a singular than sheep in five sheep : a form which is always recognized as a plural, probably because grammarians know that this word has had an unchanged plural from
+Old English times. But history really has nothing to do with our question. Snipe is now one form of the plural of that word
+(“the unchanged plural ”), and the fact that there exists another form, snipes , should not make us blind to the real value of the form snipe .
 
 Syntactic Categories,
 
@@ -1070,7 +1099,8 @@ We are able to establish all these syntactic ideas and categories without for on
 or to the sphere of thought, Now, some of the categories enumerated above bear evident relations to something that is found in the sphere of tilings : thus the grammatical category of number evidently corresponds to the distinction found in the outside world between 4 4 one ” and 44 more than one ” ; to account for the various grammatical tenses, present, imperfect, etc., one must refer to the outside notion of 44 time ” ; the difference between the three grammatical persons corresponds to the natural distinction between the speaker, the person spoken to, and something outside of both.
 In some of the other categories the correspondence with something outside the sphere of speech is not so obvious, and it may be that those writers who want to establish such correspondence, who think, for instance, that the grammatical distinction between substantive and adjective corresponds to an external distinction between substance and quality, or who try to establish a 44 logical ” system of cases or moods, are under a fundamental delusion. This will be examined in some of the following chapters, where we shall see that such questions involve some very intricate problems.
 
-The outside world, as reflected in the human mind, is extremely complicated, and it is not to be expected that men should always have stumbled upon the simplest or the most precise way of denoting the myriads of phenomena and the manifold relations between them that call for communication. The correspondence between external and grammatical categories is therefore never complete, and we find the most curious and unexpected overlappings and intersections everywhere. From a sphere which would seem to be comparatively simple I shall here give one concrete illustration which appears to me highly characteristic of the way in which actual language may sometimes fall short of logical exigencies and yet be understood. Take a commonplace truth and one of Shakespeare’s bits of proverbial wisdom :
+The outside world, as reflected in the human mind, is extremely complicated, and it is not to be expected that men should always have stumbled upon the simplest or the most precise way of denoting the myriads of phenomena and the manifold relations between them that call for communication. The correspondence between external and grammatical categories is therefore never complete, and we find the most curious and unexpected overlappings and intersections everywhere. From a sphere which would seem to be comparatively simple I shall here give one concrete illustration which appears to me highly characteristic of the way in which actual language may sometimes fall short of logical exigencies and yet be understood. Take a commonplace truth and one of
+Shakespeare’s bits of proverbial wisdom :
 
 (1) Man is mortal.
 
@@ -1083,7 +1113,8 @@ SYNTAX AND LOGIC
 
 55
 
-distinction between now and then, something meant to be true for all time. A logician would have preferred a construction of language in which both sentences were in the same universal number (“ omnial,” as Breal calls it) and in the same universal or generic tense, but the subject of the former in the common gender and that of the latter in the masculine gender, for then the meaning would have been unmistakable : “ all human beings have been, are, and always will be mortal,’ 5 and “ all male human beings have been, are, and always will be deceitful.” But as a matter of fact, this is not the way of the English language, and grammar has to state facts, not desires.
+distinction between now and then, something meant to be true for all time. A logician would have preferred a construction of language in which both sentences were in the same universal number
+(“ omnial,” as Breal calls it) and in the same universal or generic tense, but the subject of the former in the common gender and that of the latter in the masculine gender, for then the meaning would have been unmistakable : “ all human beings have been, are, and always will be mortal,’ 5 and “ all male human beings have been, are, and always will be deceitful.” But as a matter of fact, this is not the way of the English language, and grammar has to state facts, not desires.
 
 Notional Categories.
 
@@ -1093,7 +1124,8 @@ This is by no means an easy task, and one of the great difficulties that stand i
 
 Grammar.
 
-Gender (syntactic) :
+Gender
+(syntactic) :
 
 (1) masculine "I
 
@@ -1210,7 +1242,8 @@ OM Systems,
 
 It is customary to begin the teaching of grammar by dividing words into certain classes, generally called “ parts of speech ” — substantives, adjectives, verbs, etc. — and by giving definitions of these classes. The division in the main goes back to the Greek and Latin grammarians with a few additions and modifications, but the definitions are very far from having attained the degree of exactitude found in Euclidean geometry. Most of the definitions given even in recent books are little better than sham definitions in which it is extremely easy to pick holes ; nor has it been possible to come to a general arrangement as to what the distinction is to be based on — whether on form (and form -changes) or on meaning or on function in the sentence, or on all of these combined.
 
-The most ingenious system in this respect is certainly that of Varro, who distinguishes four parts of speech, one which has cases (nouns, nomina), one which has tenses (verbs), one which has both cases and tenses (participles), and one which has neither (particles).
+The most ingenious system in this respect is certainly that of
+Varro, who distinguishes four parts of speech, one which has cases (nouns, nomina), one which has tenses (verbs), one which has both cases and tenses (participles), and one which has neither (particles).
 If this scheme is now generally abandoned, the reason evidently is that it is so manifestly made to fit Latin (and Greek) only and that it is not suitable either to modem languages evolved out of a linguistic structure similar to Latin (English, for instance) or to languages of a totally different type, such as Eskimo.
 
 A mathematical regularity similar to that in Varro’s scheme is found in the following system : some nouns distinguish tense like verbs and distinguish gender like ordinary nouns (participles), others distinguish neither gender nor tense (personal pronouns).
@@ -1218,7 +1251,8 @@ Verbs are the only words combining tense distinction with lack of genders. Thus 
 
 f ordinary : with gender, without tense
 
-nouns -j personal pronouns : without gender, without tense [participles : with gender and with tense
+nouns -j personal pronouns : without gender, without tense
+[participles : with gender and with tense
 
 verbs : without gender, with tense . 1
 
@@ -1232,7 +1266,8 @@ TMs system, again, fits only the ancient languages of our family, and differs ma
 
 Definitions.
 
-Let us now cast a glance at some of the definitions found in J. Hall and E. A. Sonncnschein’s Grammar (London, 1902). 44 Nouns name. Pronouns identify without naming.” I cannot see that who in Who killed Cock Robin f identifies ; it rather asks some one else to identify. And none in Then none was for a party — whose identity is established by that pronoun ? 44 Adjectives are used with Nouns, to describe, identify or enumerate.” 1 But cannot adjectives be used without nouns ? (the absent are always at fault.
+Let us now cast a glance at some of the definitions found in
+J. Hall and E. A. Sonncnschein’s Grammar (London, 1902). 44 Nouns name. Pronouns identify without naming.” I cannot see that who in Who killed Cock Robin f identifies ; it rather asks some one else to identify. And none in Then none was for a party — whose identity is established by that pronoun ? 44 Adjectives are used with Nouns, to describe, identify or enumerate.” 1 But cannot adjectives be used without nouns ? (the absent are always at fault.
 He was angry). On the other hand, is poet in Browning the poet an adjective ? 44 By means of Verbs something is said about some-
 
 thing or somebody ” : You scoundrel — here something is said about 44 you ” just as much as in You are a scoundrel , and in the latter sentence it is not the verb are , but the predicative that says something. 44 Conjunctions connect groups of words or single words ” — but so does of in a man of honour without being on that account a conjunction. Not a single one of these definitions is either exhaustive or cogent. 2
@@ -1244,9 +1279,11 @@ If we take it in the usual signification, then, according to the definition coat
 
 6a
 
-PARTS OF SPEECH The Basis of Classification.
+PARTS OF SPEECH
+The Basis of Classification.
 
-Some grammarians, feeling the failure of such definitions as those just given have been led to despair of solving the difficulty by the method of examining the meaning of words belonging to the various classes : and therefore maintain that the only criterion should be the form of words. This is the line taken, for instance, by J. Zeitlin (“ On the Parts of Speech. The Noun,” in The English Journal , March 1914), though unfortunately he deals only with nouns. He takes 44 form ” in rather a wide sense, and says that 44 in English the noun does still possess certain formal characteristics which attach to no other class of words. These are the prefixing of an article or demonstrative, the use of an inflexional sign to denote possession and plurality, and union with prepositions to mark relations originally indicated by inflexional endings.”
+Some grammarians, feeling the failure of such definitions as those just given have been led to despair of solving the difficulty by the method of examining the meaning of words belonging to the various classes : and therefore maintain that the only criterion should be the form of words. This is the line taken, for instance, by J. Zeitlin (“ On the Parts of Speech. The Noun,” in The
+English Journal , March 1914), though unfortunately he deals only with nouns. He takes 44 form ” in rather a wide sense, and says that 44 in English the noun does still possess certain formal characteristics which attach to no other class of words. These are the prefixing of an article or demonstrative, the use of an inflexional sign to denote possession and plurality, and union with prepositions to mark relations originally indicated by inflexional endings.”
 He is careful to add that the absence of all the features enumerated should not exclude a word from being a noun, for this should be described 44 as a word which has, or in any given usage may have ” those formal signs.
 
 If form in the strictest sense were taken as the sole test, we should arrive at the absurd result that must in English, being indeclinable, belonged to the same class as the } then , for , as, enough , etc. Our only justification for classing must as a verb is that w© recognize its use in combinations like 1 must (go), must we (go) ? as parallel to that of I shall (go), shall we (go) ? — in other words, that we take into consideration its meaning and function in the sentence. And if Zeitlin were to say that the use of must with a nominative like I is “formal ” (in the same way as 44 union with prepositions ” was one of the 44 formal ” tests by which he recognized a noun), I should not quarrel with him for taking such tilings into account, but perhaps for calling them formal considerations.
@@ -1322,9 +1359,12 @@ A proper name would naturally seem to be a name that can only be used in speakin
 
 PROPER NAMES 65
 
-A more serious difficulty encounters us when we reflect that John and Smith by common consent are reckoned among proper names, and yet it is indubitable that there are many individuals that are called John , and many that are called Smith , and even a considerable number that are called John S?nith. Rome similarly is a proper name, yet there are at least five towns of that name in North America besides the original Rome in Italy. How then are we to keep up the distinction between proper and common names %
+A more serious difficulty encounters us when we reflect that
+John and Smith by common consent are reckoned among proper names, and yet it is indubitable that there are many individuals that are called John , and many that are called Smith , and even a considerable number that are called John S?nith. Rome similarly is a proper name, yet there are at least five towns of that name in North America besides the original Rome in Italy. How then are we to keep up the distinction between proper and common names %
 
-A well-known attempt at a solution is that of John Stuart Mill (System of Logic , I, Oh. II). According to him proper names are not connotative ; they denote the individuals who are called by them ; but they do not indicate or imply any attributes as belonging to those individuals, they answer the purpose of showing what thing it is we are talking about, but not of telling anything about it. On the other hand, such a name as man, besides denoting Peter, James, John, and an indefinite number of other individuals, connotes certain attributes, corporeity, animal life, rationality, . and a certain external form, which for distinction we call the human.
+A well-known attempt at a solution is that of John Stuart
+Mill (System of Logic , I, Oh. II). According to him proper names are not connotative ; they denote the individuals who are called by them ; but they do not indicate or imply any attributes as belonging to those individuals, they answer the purpose of showing what thing it is we are talking about, but not of telling anything about it. On the other hand, such a name as man, besides denoting
+Peter, James, John, and an indefinite number of other individuals, connotes certain attributes, corporeity, animal life, rationality, . and a certain external form, which for distinction we call the human.
 Whenever, therefore, the names given to objects convey any information, that is, whenever they have any meaning, the meaning resides not in what whey denote , but in what they connote . The only names of objects which connote nothing are proper names ; and these have, strictly speaking, no signification.
 
 Similarly a recent Danish writer (H. Bertelsen, Foellesnavne og egennavne , 1911) says that John is a proper name, because there is nothing else besides the name that is common to all John’s in contradistinction to Henry’s and Richard’s, and that while a common name indicates by singling out something that is peculiar to the individual persons or things to whom the name is applied, the opposite is true of a proper name. Accordingly, the distinction has nothing to do with, or at any rate has no definite relation to, the number of individuals to whom a name is given. I do not think, however, that this view gets to the bottom of the problem.
@@ -1337,11 +1377,14 @@ What in my view is of prime importance is the way in which names are actually em
 
 PARTS OF SPEECH
 
-purpose of calling up in the mind of the hearer the exact meaning which I intend. Mill and his followers lay too much stress on what might be called the dictionary value of the name, and too little on its contexual value in the particular situation in which it is spoken or written. It is true that it is quite impossible to tell the meaning of John when nothing but the name is before us, but much the same thing may be said of a great many 44 common names.” If I am asked to give the meaning of jar or sound or palm or tract , the only honest answer is. Show me the context, and I will tell you the meaning. In one connexion pipe is understood to mean a tobacco-pipe, in another a water-pipe, in a third a boatswain’s whistle, in another one of the tubes of an organ, and in the same way John, in each separate sentence in which it is used, has one distinct meaning, which is shown by the context and situation ; and if this meaning is more special in each case than that of pipe or the other words mentioned, this is only another side of the important fact that the number of characteristic traits is greater in the case of a proper name than in the case of a common name. In Mill’s terminology, but in absolute contrast to his view, I should venture to say that proper names (as actually used) “ connote ” the greatest number of attributes.
+purpose of calling up in the mind of the hearer the exact meaning which I intend. Mill and his followers lay too much stress on what might be called the dictionary value of the name, and too little on its contexual value in the particular situation in which it is spoken or written. It is true that it is quite impossible to tell the meaning of John when nothing but the name is before us, but much the same thing may be said of a great many 44 common names.” If I am asked to give the meaning of jar or sound or palm or tract , the only honest answer is. Show me the context, and I will tell you the meaning. In one connexion pipe is understood to mean a tobacco-pipe, in another a water-pipe, in a third a boatswain’s whistle, in another one of the tubes of an organ, and in the same way John, in each separate sentence in which it is used, has one distinct meaning, which is shown by the context and situation ; and if this meaning is more special in each case than that of pipe or the other words mentioned, this is only another side of the important fact that the number of characteristic traits is greater in the case of a proper name than in the case of a common name. In Mill’s terminology, but in absolute contrast to his view, I should venture to say that proper names (as actually used)
+“ connote ” the greatest number of attributes.
 
-The first time you hear of a person or read his name in a newspaper, he is “ a mere name ” to you, but the more you hear and see of him the more will the name mean to you. Observe also the way in which your familiarity with a person in a novel grows the farther you read. But exactly the same thing happens with a “ common name ” that is new to you, say ichneumon : here again, the meaning or connotation grows along with the growth of your knowledge. This can only be denied on the assumption that the connotation of a name is something inherent in the name, something with an existence independent of any human mind knowing and using the name : but that is surely absurd and contrary to all right ideas of the essence of language and human psychology.
+The first time you hear of a person or read his name in a newspaper, he is “ a mere name ” to you, but the more you hear and see of him the more will the name mean to you. Observe also the way in which your familiarity with a person in a novel grows the farther you read. But exactly the same thing happens with a
+“ common name ” that is new to you, say ichneumon : here again, the meaning or connotation grows along with the growth of your knowledge. This can only be denied on the assumption that the connotation of a name is something inherent in the name, something with an existence independent of any human mind knowing and using the name : but that is surely absurd and contrary to all right ideas of the essence of language and human psychology.
 
-If proper names as actually understood did not connote many attributes, we should be at a loss to understand or explain the everyday phenomenon of a proper name becoming a common name. A young Danish girl was asked by a Frenchman what her father was, and in her ignorance of the French word for 4 sculptor 9 got out of the difficulty by saying : 44 II est un Thorvaldsen en miniature.” Oscar Wilde writes : “ Every great man nowadays has his disciples, and it is always Judas who writes the biography ” (Intentions, 81) — a transition to speaking of a Judas. Walter Pater says that France was about to become an Italy more Italian than Italy itself (Renaissance, 133). In this way C cesar became the general name for Roman emperors, German- Kaisers and
+If proper names as actually understood did not connote many attributes, we should be at a loss to understand or explain the everyday phenomenon of a proper name becoming a common name. A young Danish girl was asked by a Frenchman what her father was, and in her ignorance of the French word for 4 sculptor 9 got out of the difficulty by saying : 44 II est un Thorvaldsen en miniature.” Oscar Wilde writes : “ Every great man nowadays has his disciples, and it is always Judas who writes the biography ” (Intentions, 81) — a transition to speaking of a Judas. Walter
+Pater says that France was about to become an Italy more Italian than Italy itself (Renaissance, 133). In this way C cesar became the general name for Roman emperors, German- Kaisers and
 
 ACTUAL MEANING OF PROPER NAMES 67
 
@@ -1352,7 +1395,8 @@ Logicians, of course, see this, but they dismiss it with some remark like this (
 If we take the view suggested above, this difficulty vanishes at once. For what has happened is simply this, that out of the complex of quahties characteristic of the bearer of the name concerned (and, as I should say, really connoted by the name) one quahty is selected as the best known, and used to characterize some other being or thing possessed of the same quality. But this is exactly the same process that we see so very often in common names, as when a bell-shaped flower is called a bell, however different it is in other respects from a real bell, or when some pohtician is called an old fox , or when we say that pearl, or jewel , of a woman.
 The transference in the case of original proper names is due to the same cause as in the case of common names, viz. their connotativeness, and the difference between the two classes is thus seen to be one of degree only.
 
-The difference between Crczsus as apphed to the one individual and as used for a very rich man may be compared to that between human (connoting everything belonging to man) and humane (selecting one particular quality).
+The difference between Crczsus as apphed to the one individual and as used for a very rich man may be compared to that between human (connoting everything belonging to man) and humane
+(selecting one particular quality).
 
 With our modem European system of composite personal names we have a transference of names of a somewhat different kind, when a child through the mere fact of his birth acquires his father’s family name. Here it would be rash to assert that Tymperleys, for instance, of the same family have nothing in common but their name ; they may sometimes be recognized by their nose or by their gait, but their common inheritance, physical and psychical, may be much more extensive, and so the name Tymperley may get a sense not essentially different from that of such “ common
 
@@ -1405,8 +1449,11 @@ Linguistically it is utterly impossible to draw a sharp line of demarcation betw
 
 PARTS OF SPEECH
 
-always been such (e.g. Rasselas), most of them have originated, totally or partially, in common names specialized. Is “ the Union 55 as applied to one particular students 5 union at Oxford or Cambridge a proper name ? Or the u British Academy 55 or the “ Royal Insurance Company , 55 or — from another sphere — 44 Men and Women 55 or “Outspoken Essays 55 or “Essays and Reviews 55 as book-titles ? The more arbitrary the name is, the more inclined we are to recognize it at once as a proper name, but it is no indispensable condition. The Dover road (meaning 4 the road that leads to Dover 5 ) is not originally a proper name, while Dover Street which has no connexion with Dover and might just as well have been baptized Lincoln Street , is a proper name from the first. But the Dover Road may in course of time become a proper name, if the original reason for the name is forgotten and the road has become an ordinary street ; and the transition may to some extent be marked linguistically by the dropping of the definite article.
-One of the London parks is still by many called 44 the Green Park , 55 but others omit the article, and then Green Park is frankly a proper name ; compare also Central Park in New York, New College , Newcastle . Thus, the absence of the article in English (though not in Italian or German) becomes one of the exterior marks by which we may know proper from common names.
+always been such (e.g. Rasselas), most of them have originated, totally or partially, in common names specialized. Is “ the Union 55 as applied to one particular students 5 union at Oxford or Cambridge a proper name ? Or the u British Academy 55 or the “ Royal
+Insurance Company , 55 or — from another sphere — 44 Men and
+Women 55 or “Outspoken Essays 55 or “Essays and Reviews 55 as book-titles ? The more arbitrary the name is, the more inclined we are to recognize it at once as a proper name, but it is no indispensable condition. The Dover road (meaning 4 the road that leads to Dover 5 ) is not originally a proper name, while Dover Street which has no connexion with Dover and might just as well have been baptized Lincoln Street , is a proper name from the first. But the Dover Road may in course of time become a proper name, if the original reason for the name is forgotten and the road has become an ordinary street ; and the transition may to some extent be marked linguistically by the dropping of the definite article.
+One of the London parks is still by many called 44 the Green Park , 55 but others omit the article, and then Green Park is frankly a proper name ; compare also Central Park in New York, New College ,
+Newcastle . Thus, the absence of the article in English (though not in Italian or German) becomes one of the exterior marks by which we may know proper from common names.
 
 In the familiar use of such words as father , mother , cook , nurse without the article we accordingly have an approximation to proper names ; no doubt they are felt as such by children up to a certain age, and this is justified if the mother or an aunt in speaking to the child says father not of her own, but of the child’s father.
 
@@ -1439,9 +1486,12 @@ SURVEY OF FORMS
 
 in -a and feminine substantives in -us, but only bonus in the masculine and bona in the feminine {bonus poeta, bona fagus). On the whole substantives present many more irregularities in their flexion (indeclinable or defective words, words in which one stem supplements another) than adjectives. The same characteristic difference is still found in German grammar : substantives are more individualistic and conservative, while adjectives are more subject to the influence of analogy.
 
-In the Romanic languages, apart from the disappearance of the neuter gender, the same relations obtain between the two classes as in Latin, though in spoken French the distinctions between the masculine and feminine forms have largely been obliterated — donne and donnee , poll and polie, menu and menue, grec and grecque being pronounced the same. It is also noteworthy that there is no invariable rule for the position of adjectives, which are in some cases placed before, and in others after their substantives. As a consequence of this, one may here and there be in doubt which of two collocated words is the substantive and which the adjective, thus in un savant aveugle , un philosophe grec (see below) ; such combinations as un peuple ami, une nation amie (also une maUresse femme) may be taken either as a substantive (peuple, nation, femme) with an adjective, or else as two substantives joined very much like English boy. messenger , woman writer .
+In the Romanic languages, apart from the disappearance of the neuter gender, the same relations obtain between the two classes as in Latin, though in spoken French the distinctions between the masculine and feminine forms have largely been obliterated — donne and donnee , poll and polie, menu and menue, grec and grecque being pronounced the same. It is also noteworthy that there is no invariable rule for the position of adjectives, which are in some cases placed before, and in others after their substantives. As a consequence of this, one may here and there be in doubt which of two collocated words is the substantive and which the adjective, thus in un savant aveugle , un philosophe grec (see below) ; such combinations as un peuple ami, une nation amie
+(also une maUresse femme) may be taken either as a substantive
+(peuple, nation, femme) with an adjective, or else as two substantives joined very much like English boy. messenger , woman writer .
 
-In the Gothonie (Germanic) languages similar doubts cannot, as a rule, exist. At a very early date, adjectives took over some endings from the pronouns, and then they developed the peculiar distinction between a strong and a weak declension, the latter originally an -w-flexion transferred from one class of substantives and gradually extended to all adjectives and chiefly used after a defining word, such as the definite article. This state of things is preserved with some degree of fidelity in German, where we still have such distinctly adjectival forms as tin alter mann , der alte mann , alte manner , die alien manner , etc. Icelandic still keeps the old complicated system of adjective flexion, but the other Scandinavian languages have greatly simplified it, though retaining the distinction between strong and weak forms, e.g. Dan. en gammel mand, den gamle mand 6 an old man, the old man.’
+In the Gothonie (Germanic) languages similar doubts cannot, as a rule, exist. At a very early date, adjectives took over some endings from the pronouns, and then they developed the peculiar distinction between a strong and a weak declension, the latter originally an -w-flexion transferred from one class of substantives and gradually extended to all adjectives and chiefly used after a defining word, such as the definite article. This state of things is preserved with some degree of fidelity in German, where we still have such distinctly adjectival forms as tin alter mann , der alte mann , alte manner , die alien manner , etc. Icelandic still keeps the old complicated system of adjective flexion, but the other
+Scandinavian languages have greatly simplified it, though retaining the distinction between strong and weak forms, e.g. Dan. en gammel mand, den gamle mand 6 an old man, the old man.’
 
 In Old English things were pretty much the same as in German.
 But in course of time, phonetic and othe. developments have brought about a system that is radically different from the older one. Some endings, such as those containing r, have completely disappeared; this has also happened to the endings -e and -en, which formerly played a very important rdle in both substantives and adjectives. While -s was formerly used in the genitive of adjectives in the sg. (m. and n.), it has now been completely
@@ -1494,7 +1544,8 @@ Inversely, when a substantive is made into an adjective, we find that its meanin
 The Latin adjective ridiculus according to Breal (MSL 6. 171) is evolved from a neuter substantive ridiculum 4 objet de risee, 5 formed in the same way as curriculum, cubiculum, vehiculum.
 When applied to persons it took masculine and feminine endings, ridiculus, ridicula, and it is this formal trait which made it into an adjective ; but at the same time its signification became slightly more general and eliminated the element of 4 thing. 5
 
-A gradual transition from substantive to adjective is seen in the so-called weak adjectives in Gothonic. As Osthoff has pointed out, these go back to an old substantive-formation parallel to that found in Gr. strabon 4 the squint-eyed man 5 corresponding to the adj. strabos 4 squinting, 5 or Lat. Cato Catonis 4 the sly one, 5 cp. adj, catus, Macro cp. adj. macer. In Gothonic this was gradually extended, but at first these forms, like the Greek and Latin words mentioned, were nicknames or distinguishing names, thus individual in their application. As Osthoff says, Latin M. Porcius Cato, Abudius Rufo, transferred into German, meant something like M. Porcius der Kluge, Abudius der Bote , just as in OHG we have
+A gradual transition from substantive to adjective is seen in the so-called weak adjectives in Gothonic. As Osthoff has pointed out, these go back to an old substantive-formation parallel to that found in Gr. strabon 4 the squint-eyed man 5 corresponding to the adj. strabos 4 squinting, 5 or Lat. Cato Catonis 4 the sly one, 5 cp. adj, catus, Macro cp. adj. macer. In Gothonic this was gradually extended, but at first these forms, like the Greek and Latin words mentioned, were nicknames or distinguishing names, thus individual in their application. As Osthoff says, Latin M. Porcius Cato, Abudius Rufo, transferred into German, meant something like
+M. Porcius der Kluge, Abudius der Bote , just as in OHG we have
 
 amiss expressly to state what will appear from the following disquisitions and exemplifications, that I do not mean to say that the “extension” of any substantive is always and under all circumstances less than that of any adjective : very often a numerical comparison of the instances in which two words are applicable is excluded by the very nature of the case.
 
@@ -1504,7 +1555,8 @@ SPECIALIZATION .... 77
 
 with the same ending Ludowig ther snello , and as we still in German have the weak form of the adjective in Karl der Grosse , Friederich der Weise, August der Starke. The definite article was not at first required, cf. ON Brage Gamle ( 4 the old one 5 ) and only later Are enn (hinn) gamle. Thus also in Beowulf beahsele beorhta, originally to be interpreted as two substantives in apposition, c ringhall — the bright one 5 ; hrefen blaea 4 raven, the black being. 5 A combina-
 tion like 44 J»ser se goda sset | Beowulf 55 is at first like 44 there the
-good one sat, (namely) Beowulf, 55 parallel to 44 $>aer se cyning s©t, Beowulf, 55 but later se goda was connected more directly with Beowulf or some other substantive ; this formation was extended to neuters (not yet in the oldest English epic) and finally became the regular way of making an adjective definite before its substantive. The number of words that require the weak form of an adjective has been constantly growing, especially in German.
+good one sat, (namely) Beowulf, 55 parallel to 44 $>aer se cyning s©t, Beowulf, 55 but later se goda was connected more directly with
+Beowulf or some other substantive ; this formation was extended to neuters (not yet in the oldest English epic) and finally became the regular way of making an adjective definite before its substantive. The number of words that require the weak form of an adjective has been constantly growing, especially in German.
 By this gradual development, which has made these forms just as much real adjectives as the old 46 strong 55 forms, the old individualizing force has been lost, and the words have become more general in their meaning than they were once, though it may be said still that {der) gute (maun) is more special than (ein) guter (mann).
 
 Bally {Traite de stylistique frangaise , 305) calls attention to another effect of substantivizing an adjective: 44 Vous &tes un impertinent 55 est plus familier et plus energique que 44 Vous etes impertinent. 55 Here the substantivizing is effected simply by adding the indefinite article. The same effect is observed in other languages, compare 44 He is a bore 55 with 44 He is tedious 55 ; 44 Er ist ein prahlhans 55 with 44 Er ist prahlerisch, 55 etc. It is the same with terms of endearment : 44 You are a dear 55 is more affectionate than 44 You are dear, 55 which is hardly ever said. The explanation is obvious : these substantives are more vigorous because they are more special than the adjectives, though seemingly embodying the same idea.
@@ -1520,7 +1572,9 @@ Interchange ol the Two Classes,
 
 Let ns now turn to those cases in which an adjectival and a substantival element of the same group can more or less naturally be made to exchange places. Couturat, who is on the whole inclined to make light of the difference between the two classes of words, possibly on account of the slight formal difference found in his own mother-tongue, adduces such examples as : 44 un sage scepiique est un scepiique sage , un philosophe grec est un Grec philosopher and says that the difference is only a nuance, according as one of the qualities is looked upon as more essential or simply as more important or interesting under the circumstances : for it is evident that one is a Greek before being a philosopher, 44 et neanmoins nous parlons plut6t des philosophes gres que des Grecs philosoph.es ” {Revue de Metaphysique et de Morale , 1912, 9).
 
-Now it may be difficult to say which of these two ideas is the more important or interesting, but if we apply the above-mentioned criterion we shall easily see why in choosing between the two ways of designating the Greeks who are philosophers (— the philosophers who are Greeks), we naturally make philosopher (the more special idea) the substantive and Greek (the more general one) the adjective and say the Greek philosophers {les philosophes grecs) rather than les Grecs philosophes (in English the conversion is not so complete and the philosophical Greeks does not exactly cover the French expression). A famous German book is called 44 Griechische denker.” 44 Denkende griechen ” would be a much weaker title, because the adjective denkend is much more vague in its application than the substantive denker , which at once singles out those who think more deeply and more professionally than ordinary 44 thinking ” people.
+Now it may be difficult to say which of these two ideas is the more important or interesting, but if we apply the above-mentioned criterion we shall easily see why in choosing between the two ways of designating the Greeks who are philosophers (— the philosophers who are Greeks), we naturally make philosopher
+(the more special idea) the substantive and Greek (the more general one) the adjective and say the Greek philosophers {les philosophes grecs) rather than les Grecs philosophes (in English the conversion is not so complete and the philosophical Greeks does not exactly cover the French expression). A famous German book is called
+44 Griechische denker.” 44 Denkende griechen ” would be a much weaker title, because the adjective denkend is much more vague in its application than the substantive denker , which at once singles out those who think more deeply and more professionally than ordinary 44 thinking ” people.
 
 Another example : Air. Galsworthy somewhere writes : 44 Having been a Conservative Liberal in politics till well past sixty, it was not until Disraeli's time that he became a Liberal Conservative.”
 The words conservative and liberal are made into substantives (and then take -s in the plural) when they mean members of two political parties ; evidently this is a more special idea than that which is attached to the same words as general adjectives. 1
@@ -1576,7 +1630,8 @@ Pronouns. Verbs- Particles. Summary. Word.
 
 Pronouns.
 
-Pronouns are everywhere recognized as one of the word* classes, but what constitutes their distinctive peculiarity ? The old definition is embodied in the term itself : pronouns stand instead of the name of a person or thing. This is expanded by Sweet (NEG § 196) : a pronoun is a substitute for a noun and is used partly for the sake of brevity, partly to avoid the repetition of a noun, and partly to avoid the necessity of definite statement.
+Pronouns are everywhere recognized as one of the word* classes, but what constitutes their distinctive peculiarity ? The old definition is embodied in the term itself : pronouns stand instead of the name of a person or thing. This is expanded by Sweet
+(NEG § 196) : a pronoun is a substitute for a noun and is used partly for the sake of brevity, partly to avoid the repetition of a noun, and partly to avoid the necessity of definite statement.
 But this does not suit all cases, and the definition breaks down in the very first pronoun ; it is very unnatural to the unsophisticated mind to say that 44 I see you 55 stands instead of “ Otto Jespersen sees Mary Brown/’ on the contrary most people will say that in Bellum Gallicum the writer uses the word G cesar instead of 44 I.” We may also say 44 1, Otto Jespersen, hereby declare . . ./’ which would be preposterous if 44 1 ” were simply a substitute for the name. And grammatically it is very important that 44 1 ” is the first person, and the name is in the third, as shown in many languages by the form of the verb. Further : no one doubts that nobody and the interrogative who are pronouns, but it is not easy to see what nouns they can be said to be substitutes for.
 
 It is true that he, she , and it are most often used instead of naming the person or thing mentioned, and it would indeed be possible to establish a class of words used for similar purposes, but then not all of them are reckoned among pronouns, viz. :
@@ -1627,7 +1682,8 @@ PRONOUNS 85
 when, where, whence , etc., which share some of the peculiarities of pronouns and are evidently formed from them (note also such formations as whenever , cf. whoever , and somewhere , etc.).
 
 Numerals are often given as a separate part of speech ; it would probably be better to treat them as a separate sub-class under the pronouns, with which they have some points in common.
-One besides being a numeral is, in English as well as in some other languages, an indefinite pronoun (“ one never knows ”), cf. also the combination oneself. Its weak form is the so-called 44 indefinite article,” and if its counterpart the “ definite article” is justly reckoned among pronouns, the same should be the case with a , an, Fr. un, etc. To establish a separate “ part of speech ” for the two “ articles,” as is done in some grammars, is irrational. E. other was originally an ordinal meaning 4 second * as anden still does in Danish ; now it is generally classed among pronouns, and this is justified by its use in each other, one another . Most numerals are indeclinable, but in languages where some of them are declined, these often present anomalies comparable to those found in other pronouns. If we include numerals among pronouns, we might include also the indefinite numerals many, few : logically these stand in the same series as all , some and the negative none , no, which are always reckoned among indefinite pronouns. But then we must also include much, little as in much harm, little gold (with mass-words, cf; Ch. XIV). 1 All these quantifiers, as they might be called, differ from ordinary qualifying adjectives in being capable of standing alone (without articles) as “ primaries ” as when we say “some (many, all, both, two) were absent,” “all (much, little) is true ” ; they are always placed before qualifiers and cannot be transcribed in the form of a predicative : “ a nice young lady ” is the same as “ a lady who is nice and young,” hut such a transposition is impossible with “ many ladies,” “much wine,” etc., just as it is impossible with “no ladies,” “what ladies,” “ that wine,” and other pronouns.
+One besides being a numeral is, in English as well as in some other languages, an indefinite pronoun (“ one never knows ”), cf. also the combination oneself. Its weak form is the so-called 44 indefinite article,” and if its counterpart the “ definite article” is justly reckoned among pronouns, the same should be the case with a , an, Fr. un, etc. To establish a separate “ part of speech ” for the two “ articles,” as is done in some grammars, is irrational. E. other was originally an ordinal meaning 4 second * as anden still does in Danish ; now it is generally classed among pronouns, and this is justified by its use in each other, one another . Most numerals are indeclinable, but in languages where some of them are declined, these often present anomalies comparable to those found in other pronouns. If we include numerals among pronouns, we might include also the indefinite numerals many, few : logically these stand in the same series as all , some and the negative none , no, which are always reckoned among indefinite pronouns. But then we must also include much, little as in much harm, little gold (with mass-words, cf; Ch. XIV). 1 All these quantifiers, as they might be called, differ from ordinary qualifying adjectives in being capable of standing alone (without articles) as “ primaries ” as when we say “some (many, all, both, two) were absent,” “all
+(much, little) is true ” ; they are always placed before qualifiers and cannot be transcribed in the form of a predicative : “ a nice young lady ” is the same as “ a lady who is nice and young,” hut such a transposition is impossible with “ many ladies,” “much wine,” etc., just as it is impossible with “no ladies,” “what ladies,” “ that wine,” and other pronouns.
 
 A final word may be added about the names of some of the sub-classes. Relative pronouns : in these days when everything has been shown to be relative, it would perhaps be possible to introduce a more pertinent name, e.g. connective or conjunctive pronouns, as their business is to join sentences in pretty much the same way as conjunctions do : indeed it may be questioned whether E. that is not the conjunction rather than a pronoun ; compare the possibility of omitting that : “ I know the man (that) you mentioned ” and “ I know (that) you mentioned the man,” and the impossibility of having a preposition before that : “the man that you spoke about ” as against “ the man about whom
 
@@ -1641,7 +1697,8 @@ yon spoke. 5 ’ — Personal pronouns : if this refers to person in the sense o
 
 Verbs®
 
-Verbs in most languages, at any rate those of the Aryan, Semitic, and Ugro-finnic types, have so many distinctive features that it is quite necessary to recognize them as a separate class of words, even if here and there one or more of those distinguishing traits that are generally given as characteristic of verbs may be found wanting. Such traits are the distinctions of persons (first, second, third), of tense, of mood, and of voice (cf. above, p. 58).
+Verbs in most languages, at any rate those of the Aryan,
+Semitic, and Ugro-finnic types, have so many distinctive features that it is quite necessary to recognize them as a separate class of words, even if here and there one or more of those distinguishing traits that are generally given as characteristic of verbs may be found wanting. Such traits are the distinctions of persons (first, second, third), of tense, of mood, and of voice (cf. above, p. 58).
 As for their meaning, verbs are what Sweet calls phenomenon words and may be broadly divided into those that denote action (he eats, breathes, kills , speaks, etc.), those that denote some process (he becomes, grows, loses, dies, etc.), and those that denote some state or condition (he sleeps , remains, waits , lives, suffers, etc.), though there are some verbs which it is difficult to include in any one of these classes (he resists, scorns, pleases). It is nearly always easy to see whether a given idea is verbal or no, and if we combine a verb with a pronoun as in the examples given (or with a noun : the man eats, etc.) we discover that the verb imparts to the combination a special character of finish and makes it a (more or less) complete piece of communication — a character which is wanting if we combine a noun or pronoun with an adjective or adverb. The verb is a lif e-giving element, which makes it particularly valuable in building up sentences : a sentence nearly always contains a verb, and only exceptionally do we find combinations without a verb which might be called complete sentences. Some grammarians even go so far as to require the presence of a verb in order to call a given piece of communication a sentence. We shall discuss this question in a later chapter.
 
 VERBS
@@ -1667,7 +1724,8 @@ PARTS OF SPEECH
 
 by different names and therefore not perceived as essentially the same wherever found, namely that between a word complete in itself (or used for the moment as such) and one completed by some addition, generally of a restrictive nature. Thus we have the complete verb in he sings , he plays, he begins ; and the same verb followed by a complement in he sings a song , he plays the piano , he begins work . In this case it is usual to call the verb intransitive in one case and transitive in the other, while the complement is termed its object. In other verbs where these names are not generally used, the distinction is really the same : he can is complete ; in he can sing the verb can is completed by the addition of an infinitive. For this latter distinction we have no settled term, and the terms used by some, independent and auxiliary verb, are not quite adequate ; for while on the one hand we have an antiquated use of can with a different kind of complement in “ He could the Bible in the holy tongue,” we have on the other hand such combinations as “ He is able,” “ he is able to sing,” and “ he wants to sing.” A further case in point is seen in he grows, where the verb is complete, and he grows bigger, where it is complemented by a “ predicative ” ; cp. Troy ivas and Troy was a town. Yet in spite of these differences in verbs no one thinks of assigning them to different parts of speech : sing, play, begin, can, grow, be are always verbs, whether in a particular combination they are complete or incomplete.
 
-If now we turn to such words as on or in, we find what is to my mind an exact parallel to the instances just mentioned in their employment in combinations like “put your cap on ” and “ put your cap on your head,” “ he was in ” and “ he was in the house ” ; yet on and in in the former sentences are termed adverbs, and in the latter prepositions, and these are reckoned as two different parts of speech. Would it not be more natural to include them in one class and to say that on and in are sometimes complete in themselves and sometimes followed by a complement (or object) !
+If now we turn to such words as on or in, we find what is to my mind an exact parallel to the instances just mentioned in their employment in combinations like “put your cap on ” and
+“ put your cap on your head,” “ he was in ” and “ he was in the house ” ; yet on and in in the former sentences are termed adverbs, and in the latter prepositions, and these are reckoned as two different parts of speech. Would it not be more natural to include them in one class and to say that on and in are sometimes complete in themselves and sometimes followed by a complement (or object) !
 Take other examples : “ he climbs up ” and “ he climbs np a tree,” “he falls down ” and “he falls down the steps ” (cf. “he ascends, or descends ” with or without the complement “ the steps ” expressed) ; “ he had been there before ” and “ he had been there before breakfast.” 1 Is near in “it was near one o’clock ” a preposition or an adverb according to the usual system ?
 (Cf . the two synonyms almost and about, the former called an adverb, the latter a preposition.) The close correspondence between the object of a transitive verb and that of a “ preposition ” is seen in those cases in which a preposition is nothing but a verbal form in a special use, as for example concerning (6. betreffend) and past 1 Cf. also “the house opposite ours” and “ the house opposite,’*
 
@@ -1699,7 +1757,8 @@ In other cases, again, a particular word has only one use, either with an ordina
 
 PARTS OF SPEECH
 
-The definition of a conjunction as a sentence-preposition does not apply to some words which are always reckoned among conjunctions, such as and in “ he and I are great friends/’ “ she sang and danced/’ and or in 44 was it blue or green ? ” etc. The same words may be used to connect sentences, as in “ she sang, and he danced/’ 44 he is mad, or I am much mistaken.” In both cases they are coordinating connectives, while prepositions and the conjunctions hitherto considered are subordinating connectives, hut though this is an important distinction there is no reason on that account to separate them into two word-classes. And and with mean nearly the same thing, the chief difference between them being that the former coordinates and the latter subordinates ; this has some grammatical consequences — notice for example the form of the verb in “ he and his wife are coming ” as against 44 he with his wife is coming ” (“ he is coming with his wife ”) and the possessive pronoun in Banish : 44 ban og bans kone kommer/’ but “ han kommer ined sin kone.” But the slightness of the notional difference makes people apt to infringe the strict rule, as in Shakespeare’s “ Bon Alphonso, With other gentlemen of good esteeme Are journying ” (see MEG II, 6.53 ff.). 1 * * * Both, either and neither are so far peculiar in that they c anticipate ’ an and , or, nor, following, hut they need not, of course, be considered as a class apart.
+The definition of a conjunction as a sentence-preposition does not apply to some words which are always reckoned among conjunctions, such as and in “ he and I are great friends/’ “ she sang and danced/’ and or in 44 was it blue or green ? ” etc. The same words may be used to connect sentences, as in “ she sang, and he danced/’ 44 he is mad, or I am much mistaken.” In both cases they are coordinating connectives, while prepositions and the conjunctions hitherto considered are subordinating connectives, hut though this is an important distinction there is no reason on that account to separate them into two word-classes. And and with mean nearly the same thing, the chief difference between them being that the former coordinates and the latter subordinates ; this has some grammatical consequences — notice for example the form of the verb in “ he and his wife are coming ” as against 44 he with his wife is coming ” (“ he is coming with his wife ”) and the possessive pronoun in Banish : 44 ban og bans kone kommer/’ but “ han kommer ined sin kone.” But the slightness of the notional difference makes people apt to infringe the strict rule, as in Shakespeare’s “ Bon Alphonso, With other gentlemen of good esteeme
+Are journying ” (see MEG II, 6.53 ff.). 1 * * * Both, either and neither are so far peculiar in that they c anticipate ’ an and , or, nor, following, hut they need not, of course, be considered as a class apart.
 
 As the last 64 part of speech ” the usual lists give interjections, under which name are comprised both words which are never used otherwise (some containing sounds not found in ordinary words, e.g. an inhaled / produced by sudden pain, or the suctionstop inadequately written tut , and others formed by means of ordinary sounds, e.g. hullo, oh), and on the other hand words from the ordinary language, e.g. Well ! Why ! Fiddlesticks ! Nonsense / Come ! and the Elizabethan Go to ! The only thing that these elements have in common is their ability to stand alone as a complete 44 utterance/ 5 otherwise they may be assigned to various word-classes. They should not therefore be isolated from their ordinary uses. Those interjections which cannot be used except as interjections may most conveniently be classed with other 4 particles.’
 
@@ -1715,7 +1774,8 @@ to say like I instead of like me, ibid. 62.
 
 91
 
-PARTS OF SPEECH Summary.
+PARTS OF SPEECH
+Summary.
 
 The net result of our inquiry is that the following word-classes, and only these, are grammatically distinct enough for us to recognize them as separate “ parts of speech,” viz. :
 
@@ -1768,11 +1828,13 @@ This little boy picked up a green apple and immediately ate it.
 
 Here the word-classes are quite fixed and allow of no transposition : substantives (boy, apple), adjectives (little, green), pronouns (this, it), verbs {picked , ate), particles (up, and , immediately ).
 
-I therefore venture to maintain that the demarcation of these five classes is consonant with reason, though we are unable to define them so rigidly as to be left with no doubtful or borderline cases. Only we must beware of imagining that these classes are absolutely notional : they are grammatical classes and as such will vary to some extent — but only to some extent — from language to language. They may not fit such languages as Eskimo and Chinese (two extremes) in the same way as they fit Latin or English, but in these and the other languages which form the chief subject of this book the old terms substantive, adjective, etc., are indispensable : they will therefore be retained in the senses and with the provisos indicated in these chapters*
+I therefore venture to maintain that the demarcation of these five classes is consonant with reason, though we are unable to define them so rigidly as to be left with no doubtful or borderline cases. Only we must beware of imagining that these classes are absolutely notional : they are grammatical classes and as such will vary to some extent — but only to some extent — from language to language. They may not fit such languages as Eskimo and
+Chinese (two extremes) in the same way as they fit Latin or English, but in these and the other languages which form the chief subject of this book the old terms substantive, adjective, etc., are indispensable : they will therefore be retained in the senses and with the provisos indicated in these chapters*
 
 Word.
 
-What is a word ? and what is one word (not two or more) f These are very difficult problems, which cannot be left untouched in this volume . 1
+What is a word ? and what is one word (not two or more) f
+These are very difficult problems, which cannot be left untouched in this volume . 1
 
 Words are linguistic units, but they are not phonetic units : no merely phonetic analysis of a string of spoken sounds can reveal to us the number of words it is made up of, or the division between word and word. This has long been recognized by phoneticians and is indisputable : a maze sounds exactly like amaze, in sight like incite, a sister like assist her, Fr. a semble like assemble, it Vemporte like il en porte, etc. Nor can the spelling be decisive, because spelling is often perfectly arbitrary and dependent on fashion or, in some countries, on ministerial decrees not always well advised. Does at any rate change its character, if written, as it now is occasionally, at anyrate ? Or any one, some one if written anyone, someone % (No one is parallel, but the spelling noone could never become popular, because it would be read as noon.) There is hardly sufficient reason for German official spellings
 
@@ -1790,7 +1852,11 @@ All this shows the difficulty of deciding whether certain combinations are to be
 
 On the other hand, words are not notional units, for, as Moreen remarks, the word triangle and the combination three-sided rectilinear figure have exactly the same meaning, just as “ Armitage ” and “ the old doctor in the grey suit whom we met on the bridge ” may designate the same man. As, consequently, neither sound nor meaning in itself shows us what is one word and what is more than one word, we must look out for grammatical (syntactic) criteria to decide the question.
 
-In the following cases purely linguistic criteria show that what was originally two words has become one. G. grossmacht and Ban. stormagt differ from E. great power as shown by their flexion : die europdischen grossmachte , de europceiske stormagter, but in English with a different word-order we say the great European Powers. 1 The numerals 5 + 10 both in Lat. quindecim and E. fifteen differ in sound from the uncompounded numerals ; Lat. duodecim also in not having a dative form duobusdecim , etc. Er. quinze , douze must, of course, be considered units, even in a higher degree, because they have lost all similarity with cinq, deux and dix. Dan. een og iyve ‘ one and twenty ’ is one word in spite of the spelling, because the same form is used before a neuter : een og tyve dr (but ei dr). E. breakfast, vouchsafe were two words until people began saying he breakfasted, he vouchsafes instead of the earlier he broke fast , he vouches safe ; cp. p. 24. Each other might claim to be spelt as one word, because it takes a preposition before the whole combination {with each other) instead of the old construction each with other. . In French je m’enfuis has become je m’enfuis , and is now rightly so written because the perfect is je me suis enfui ; but the parallel expression je m'en vais is always written separately : it is true that colloquially je me suis en-alle is often said instead of the orthodox je m 7 en suis alU, but the amalgamation cannot be complete as with enfuis, because the use of different stems (vais, alii, irai) prevents the fusion into one form. Fr. republique , E. republic, are units, which Lat. res publica cannot be on account of its flexion : rem publicam. The absence of inner flexion m G. jedermann , jedermanns, die mitternacht ( jeder is originally nom.,
+In the following cases purely linguistic criteria show that what was originally two words has become one. G. grossmacht and
+Ban. stormagt differ from E. great power as shown by their flexion : die europdischen grossmachte , de europceiske stormagter, but in English with a different word-order we say the great European
+Powers. 1 The numerals 5 + 10 both in Lat. quindecim and E. fifteen differ in sound from the uncompounded numerals ; Lat. duodecim also in not having a dative form duobusdecim , etc. Er. quinze , douze must, of course, be considered units, even in a higher degree, because they have lost all similarity with cinq, deux and dix. Dan. een og iyve ‘ one and twenty ’ is one word in spite of the spelling, because the same form is used before a neuter : een og tyve dr (but ei dr). E. breakfast, vouchsafe were two words until people began saying he breakfasted, he vouchsafes instead of the earlier he broke fast , he vouches safe ; cp. p. 24. Each other might claim to be spelt as one word, because it takes a preposition before the whole combination {with each other) instead of the old construction each with other. . In French je m’enfuis has become je m’enfuis , and is now rightly so written because the perfect is je me suis enfui ; but the parallel expression je m'en vais is always written separately : it is true that colloquially je me suis en-alle is often said instead of the orthodox je m 7 en suis alU, but the amalgamation cannot be complete as with enfuis, because the use of different stems
+(vais, alii, irai) prevents the fusion into one form. Fr. republique , E. republic, are units, which Lat. res publica cannot be on account of its flexion : rem publicam. The absence of inner flexion m
+G. jedermann , jedermanns, die mitternacht ( jeder is originally nom.,
 
 * It may perhaps be said that Lat. Jorsitan is more of a unit when it is
 followed by an indicative than when it is followed by a subjunctive in consequence of its origin : fors sit an. Fr. peut4tre is now one word, as seen by the possibility of saying U est peutMrc riche.
@@ -1803,7 +1869,8 @@ milter dat.) shows completed unification, as does also the flexion in Lat. ipsum
 
 In all these cases a complete amalgamation of what was at first two words must be recognized, because we have unmistakable linguistic criteria by which to show that native instinct really treats the combination as a unity ; but this is not the case in E. he loves , which has sometimes been thought to be as much a unit as Lat. amat (ama-t) : in English we can separate the elements (he never loves) and isolate each of them, while in amat this is impossible ; similarly, Fr. il a aime is not a unit in the same way as Lat. amavit, because we can say il n’ a pas aime , a-t-il aime , etc. (see my criticism of various scholars, Language , p. 422 fL).
 
-Sometimes we have the opposite movement, from word-units to looser combinations. The cohesion between the two elements of English compound substantives is looser than it was formerly (and than it is in German and Danish). While G. steinmauer and Dan. stenmur are in every respect one word, E. stone wall and similar combinations are now rather to be considered two, stone being an adjunct and wall a primary. This is shown not only by the equal (or varying) stress, but also in other ways : by coordina-
+Sometimes we have the opposite movement, from word-units to looser combinations. The cohesion between the two elements of English compound substantives is looser than it was formerly (and than it is in German and Danish). While G. steinmauer and
+Dan. stenmur are in every respect one word, E. stone wall and similar combinations are now rather to be considered two, stone being an adjunct and wall a primary. This is shown not only by the equal (or varying) stress, but also in other ways : by coordina-
 tion with adjectives : his personal and party interests | among the
 evening and weekly papers | a Yorkshire young lady ; by the use
 of one : five gold watches, and seven silver ones ; by the use of adverbs : a purely family gathering ; by isolation : any position,
@@ -1819,7 +1886,8 @@ WORD
 
 95
 
-with other words, which are undoubtedly complete words ; consequently je, tu , etc., are not themselves parts of words, but whole words. In the same way an 9 hei 9 statt in G. <c ich nehme es an, wir wohnten der versammlung bei, es findet nur selten statt ” are words, and a consistent orthography would have to write “ an zu nehmen, bei zu wohnen, es hat statt gef unden ” instead of the usual forms in one word : the position of the words is the same as in 4fi gern zu nehmen, dort zu wohnen, er hat etwas gef unden,” etc. 1
+with other words, which are undoubtedly complete words ; consequently je, tu , etc., are not themselves parts of words, but whole words. In the same way an 9 hei 9 statt in G. <c ich nehme es an, wir wohnten der versammlung bei, es findet nur selten statt ” are words, and a consistent orthography would have to write
+“ an zu nehmen, bei zu wohnen, es hat statt gef unden ” instead of the usual forms in one word : the position of the words is the same as in 4fi gern zu nehmen, dort zu wohnen, er hat etwas gef unden,” etc. 1
 
 We should never forget that words are nearly always used in connected speech, where they are more or less closely linked with other words : these are generally helpful, and often quite indispensable, to show the particular meaning in which the given word is to be understood. Isolated words, as we find them in dictionaries and philological treatises, are abstractions, which in that form have little to do with real living speech. It is true that in answers and retorts words occur isolated, even words which cannot otherwise stand by themselves, e.g. if : “ If I were rich enough . .
 
@@ -1854,7 +1922,8 @@ SUBORDINATION.
 
 97
 
-If now we compare the combination a furiously barking dog (a dog harking furiously), in which dog is primary, barking secondary, and furiously tertiary, with the dog barks furiously, it is evident that the same subordination obtains in the latter as in the former combination. Yet there is a fundamental difference between them, which calls for separate terms for the two kinds of combination : we shall call the former kind junction, and the latter nexus .
+If now we compare the combination a furiously barking dog
+(a dog harking furiously), in which dog is primary, barking secondary, and furiously tertiary, with the dog barks furiously, it is evident that the same subordination obtains in the latter as in the former combination. Yet there is a fundamental difference between them, which calls for separate terms for the two kinds of combination : we shall call the former kind junction, and the latter nexus .
 The difference has already been mentioned on p. 87, and there will be occasion for a fuller discussion of it in Ch. VIII, where we shall see that there are other types of nexus besides the one seen in the dog barks . It should be noted that the dog is a primary not only when it is the subject, as in the dog barks, but also when it is the object of a verb, as in I see the dog, or of a preposition, as in he runs after the dog .
 
 As regards terminology, the words primary, secondary , and tertiary are applicable to nexus as -well as to junction, but it will be useful to have the special names adjunct for a secondary word in a junction, and adnex for a secondary word in a nexus. For tertiary we may use the term subjunct, and quaternary words, in the rare cases in which a special name is needed, may be termed sub-sub juncts. 1
@@ -1901,7 +1970,8 @@ til Nielsen | Fr. ce fripon de valet | un amour d’enfant | celui qui
 avail un si drole de nom | It. quel ciarlatano d’un dottore | quel pover
 uomo di tuo padre , etc. This is connected with, the Scandinavian use of a possessive pronoun dit fee 4 you fool ’ and to the Spanish
 Pobrecitos de nosotros ! | Desdichada de mi ! Cf. on this and similar
-phenomena Grimm, Personenwechsel , Schuchardt Br. 197, Tegner G. 115 £L, Sandfeld in Dania VII.
+phenomena Grimm, Personenwechsel , Schuchardt Br. 197, Tegner
+G. 115 £L, Sandfeld in Dania VII.
 
 Substantives as Subjuncts (subnexes). The use is rare, except in word groups, where it is extremely frequent (see p. 102). Ex-
 amples : emotions, part religious . . . but part human (Stevenson) |
@@ -1912,7 +1982,8 @@ Adjectives.
 
 Adjectives as Primaries : you had better bow to the impossible
 (sg.) | ye have the poor (pi.) always with you (MEG II, Oh. XI) —
-but in savages, regulars , Christians , the moderns , etc., we have real substantives, as shown by the plural ending ; so also in “ the child is a dear” as shown by the article (MEG Ch. IX).
+but in savages, regulars , Christians , the moderns , etc., we have real substantives, as shown by the plural ending ; so also in
+“ the child is a dear” as shown by the article (MEG Ch. IX).
 G. beamter is generally reckoned a substantive, but is rather an adjective primary, as seen from the flexion : der beamte, ein beamter .
 
 Adjectives as Adjuncts : no examples are here necessary.
@@ -1948,7 +2019,8 @@ any longer J nothing loth | somewhat paler than usual.” 1
 
 Verbs*
 
-Finite forms of verbs can only stand as secondary words (adnexes), never either as primaries or as tertiaries. But participles, like adjectives, can stand as primaries (the living are more valuable than the dead) and as adjuncts (the living dog). Infinitives, according to circumstances, may belong to each of the three ranks ; in some positions they require in English to (el. G. zu, Dan. at). I ought strictly to have entered such combinations as to go, etc., under the heading “ rank of word groups.”
+Finite forms of verbs can only stand as secondary words
+(adnexes), never either as primaries or as tertiaries. But participles, like adjectives, can stand as primaries (the living are more valuable than the dead) and as adjuncts (the living dog). Infinitives, according to circumstances, may belong to each of the three ranks ; in some positions they require in English to (el. G. zu, Dan. at). I ought strictly to have entered such combinations as to go, etc., under the heading “ rank of word groups.”
 
 Infinitives as Primaries : to see is to believe (cf . seeing is believing) |
 she wants to rest (cf. she wants some rest , with the corresponding
@@ -1991,9 +2063,12 @@ Adverbs as Subjuncts. No examples needed, as this is the ordinary employment of 
 
 When a substantive is formed from an adjective or verb, a defining word is, as it were, lifted up to a higher plane, becoming secondary instead of tertiary, and wherever possible, this is shown by the use of an adjective instead of an adverb form.
 
-absolutely novel utterly dark perfectly strange describes accurately I firmly believe judges severely reads carefully XI + III
+absolutely novel utterly dark perfectly strange describes accurately
+I firmly believe judges severely reads carefully
+XI + III
 
-absolute novelty utter darkness perfect stranger accurate description my firm belief, a firm believer severe judges careful reader I + XI
+absolute novelty utter darkness perfect stranger accurate description my firm belief, a firm believer severe judges careful reader
+I + XI
 
 It is worth noting that adjectives indicating size {great, small) are used as shifted equivalents of adverbs of degree {much, little ) : a great adm rer of Tennyson , Fr. un grand admirateur de Tennyson .
 On these shifted sub j unct-adj uncts, cf. MEG II, 12. 2, and on nexuswords, p. 137, below. Curme (GG 136) mentions G. die geistig armen, efwas liingst beJeanntes , where geistig and langst remain uninflected like adverbs “though modifying a substantive 99 : the explanation is that armen and bekanntes are not substantives, but merely adjective primaries, as indicated by their flexion.
@@ -2005,7 +2080,8 @@ THE THREE RANKS
 
 Word Groups*
 
-Word groups consisting of two or more words, the mutual relation of which may be of the most different character, in many instances occupy the same rank as a single word. In some cases it is indeed difficult to decide whether we have one word or two words, cf. p. 93 f. To-day was originally two words, now there is a growing tendency to spell it without the hyphen today , and as a matter of fact the possibility of saying from today shows that to is no longer felt to have its original signification. Tomorrow , too, is now one word, and it is even possible to say 4 4 1 look forward to tomorrow For our purpose in this chapter it is, however, of no consequence at all whether we reckon these and other doubtful cases as one word or two words, for we see that a word group (just as much as a single word) may be either a primary or an adjunct or a subjunet.
+Word groups consisting of two or more words, the mutual relation of which may be of the most different character, in many instances occupy the same rank as a single word. In some cases it is indeed difficult to decide whether we have one word or two words, cf. p. 93 f. To-day was originally two words, now there is a growing tendency to spell it without the hyphen today , and as a matter of fact the possibility of saying from today shows that to is no longer felt to have its original signification. Tomorrow , too, is now one word, and it is even possible to say 4 4 1 look forward to tomorrow For our purpose in this chapter it is, however, of no consequence at all whether we reckon these and other doubtful cases as one word or two words, for we see that a word group
+(just as much as a single word) may be either a primary or an adjunct or a subjunet.
 
 Word groups of various kinds as Primaries : Sunday afternoon
 was fine | I spent Sunday afternoon at home | we met the kind
@@ -2025,7 +2101,8 @@ north and south | he used to laugh a good deal | five feet high he
 wants things his own ivay j tilings shall go man-of-war fashion he ran upstairs three steps at a time, Cf. the “ absolute construction ” in the chapter on Nexus (IX).
 
 As will have been seen already by these examples, the group, whether primary, secondary, or tertiary, may itself contain elements standing to one another in the relation of subordination indicated by the three ranks. The rank of the group is one thing, the rank within the group another. In this way more or less complicated relations may come into existence, which, however, are always easy to analyze from the point of view developed in this chapter.
-Some illustrations will make this clear. “ We met the kind old Archbishop of York ” : the last six words together form one group primary, the object of met ; but the group itself consists of a
+Some illustrations will make this clear. “ We met the kind old
+Archbishop of York ” : the last six words together form one group primary, the object of met ; but the group itself consists of a
 
 WORD GROUPS
 
@@ -2189,7 +2266,8 @@ But there is an interesting exception to this rule : with names indicating close
 that noble heart of hers | this great America of yours , etc. As a
 partitive explanation 2 is excluded here, we may call this construction 4 4 pseudo-partitive.”
 
-Next we come to non-restrictive adjuncts as in my dear little Ann ! As the adjuncts here are used not to tell which among several Anns I am speaking of (or to), but simply to characterize
+Next we come to non-restrictive adjuncts as in my dear little
+Ann ! As the adjuncts here are used not to tell which among several Anns I am speaking of (or to), but simply to characterize
 
 1 Of., however, the partitive article in “ J’ai eu de ses nouvelles.”
 
@@ -2293,7 +2371,9 @@ Finite Verb.
 
 In attempting to classify the various kinds of nexus we shall first very briefly mention the three kinds which contain a finite verb :
 first the ordinary complete sentences, as in “ the dog barks ” | “ the
-rose is red.” Second, the same combinations in subordinate clauses, that is, as parts of a sentence, as in “ she is afraid when the dog barks j I see that the rose is redd* Third, the very interesting phenomenon seen in “ Arthur whom they say is kill’d to-night ” (Shakesp., John IV, 2. 165). The nexus whom is kill’d is the object of they say, whence the use of the accusative whom. In the Appendix I shall give other examples of this construction as well as my reasons for defending the form whom, which is generally considered as a gross error.
+rose is red.” Second, the same combinations in subordinate clauses, that is, as parts of a sentence, as in “ she is afraid when the dog barks j I see that the rose is redd* Third, the very interesting phenomenon seen in “ Arthur whom they say is kill’d to-night ”
+(Shakesp., John IV, 2. 165). The nexus whom is kill’d is the object of they say, whence the use of the accusative whom. In the
+Appendix I shall give other examples of this construction as well as my reasons for defending the form whom, which is generally considered as a gross error.
 
 Infinitival Nexus.
 
@@ -2329,7 +2409,8 @@ combinations like : Lo ! swich it is a millere to be fals (Chaucer) |
 And verelye one man to lyue in pleasure , whyles all other wepe ... that is the parte of a iayler (More). In pronouns we find the nominative : Thow to lye by our moder is to muche shame for vs to suffre (Malory). In Spanish we have a nominative : Es causa bastante Para tener hambre yo ? ‘Is that reason enough for me to
 be hungry ? 51 | Que importara, si esta rnuerto Mi honor, el quedar yo
 vivo ! ‘ What matters it that I remain alive, if my honour is dead ? ’ (both from Calderon, Ale. de Zal. 1. 308 and 2. 840). In the same way in Italian, and in Portuguese also with eu c I.’ 1 * * An Italian combination like “ prima di narrarci il poeta la favola,” in which the infinitive has both a subject and two objects, reminds one strongly of a subordinate clause ( cc before the poet tells us the story”), from which it differs only in not having a finite verb.
-Similarly in Arabic, according to Steinthal, Char alder isiilc, 267, I transcribe his translation of one example : ‘ es ist gemeldet-mir die todtung (nominat.) Mahmud (nominat.) seinen-bruder, d. h. dass Mahmud seinen bruder getddtet hat.’
+Similarly in Arabic, according to Steinthal, Char alder isiilc, 267, I transcribe his translation of one example : ‘ es ist gemeldet-mir die todtung (nominat.) Mahmud (nominat.) seinen-bruder, d. h. dass
+Mahmud seinen bruder getddtet hat.’
 
 The following instances show another way in which a nominative may be the notional subject of an infinitive. If the object of he believes in “he believes me to be guilty ” is the whole nexus consisting of the four last words, it is necessary to say that in the passive construction “ I am believed to be guilty ” the subject is not “ I ” alone, but the nexus I to be guilty , although these words
 
@@ -2389,7 +2470,8 @@ and care A few paternal acres bound (Pope) | Thrice blest whose
 lives are faithful prayers (Tennyson) | Dan. Lykkelig den, hvis lykke
 folk foragter ! (Rordam) ; cf . also Gothic Hails piudans iudaie
 (Joh. 19. 3) | ON. Heill pu nu Vafprupner | All haile Macbeth ! 2
-Another frequent form is: Now I am in Arden, the more fool 17 (Sk.).
+Another frequent form is: Now I am in Arden, the more fool
+17 (Sk.).
 
 1 Is witness the way in which he behaved to be classed here, witness ^ being taken as a substantive ? One might perhaps take witness as a verb in the subjunctive.
 
@@ -2397,7 +2479,8 @@ Another frequent form is: Now I am in Arden, the more fool 17 (Sk.).
 
 122 VARIOUS KINDS OF NEXUS
 
-Very often the subject that follows the predicative is an infinitive or a whole clause: Gr. Argaleon, basileia, dienekeds agoreusai ‘ difficult, your Majesty, to speak at length ■ (Od. 7. 241) { Needless
+Very often the subject that follows the predicative is an infinitive or a whole clause: Gr. Argaleon, basileia, dienekeds agoreusai
+‘ difficult, your Majesty, to speak at length ■ (Od. 7. 241) { Needless
 to say, his case is irrefutable j Fr. Inutile d’insister davantage |
 What a pity that he should die so young j Wie schade dass er so
 frah sterben sollte | Quel dommage qu 5 il soit mort si tot | Skade at
@@ -2449,7 +2532,8 @@ In the passive turn corresponding to sentences with nexusobjects, we must consis
 structions like 44 han blev drukket under bordet | pakken onskes
 (bedes) bragt til mit kontor, literally, 4 the parcel is wished (asked) brought to my office.’ Cf. ON. at bi$ja, at Baldr vseri gr&tinn 6r Helju 4 to ask that Baldr should be wept out of Hades.’
 
-Analogous constructions are sometimes found with active verbs, as in Greek : allous men pantas elanthane dakrua leibSn (Od. 8. 532) 4 he escaped the attention of the others shedding tears, i.e. the fact that he shed . . j hos de epausato lalon (Luk. 5. 4 ; the E. translation 44 when he had left of! speaking ” is only seemingly in accordance with the Greek text, for speaking is the verbal substantive as object of left, not a participle in the nom. as lalon). 1
+Analogous constructions are sometimes found with active verbs, as in Greek : allous men pantas elanthane dakrua leibSn
+(Od. 8. 532) 4 he escaped the attention of the others shedding tears, i.e. the fact that he shed . . j hos de epausato lalon (Luk. 5. 4 ; the E. translation 44 when he had left of! speaking ” is only seemingly in accordance with the Greek text, for speaking is the verbal substantive as object of left, not a participle in the nom. as lalon). 1
 
 A nexus may be the object of a preposition. In English tMa is particularly frequent after with as in : I sat at work in the school -
 
@@ -2494,7 +2578,8 @@ But in cases like the following it may be doubtful whether we have a participle 
 (Goldsmith) | And is a wench having a bastard all your news ?
 (Fielding).
 
-French examples have been collected by Sandfeld Jensen (Biscetningeme i moderne fransk, 1909, p. 120) and E. Lerch (Prddikative partizipia fur verbalsubstantiva im franzos 1912), e.g. le verrou pousse Favait surprise 4 the fact that the door was bolted ’ j c’etait son reve accompli 4 das war die erfullung ihres traumes.’
+French examples have been collected by Sandfeld Jensen
+(Biscetningeme i moderne fransk, 1909, p. 120) and E. Lerch (Prddikative partizipia fur verbalsubstantiva im franzos 1912), e.g. le verrou pousse Favait surprise 4 the fact that the door was bolted ’ j c’etait son reve accompli 4 das war die erfullung ihres traumes.’
 The adnex need not be a participle, as is seen by some relative clauses analyzed by Sandfeld Jensen : Deux jurys qui condamnent un homme, 9a vous impressionne, in which ga (singular) clearly shows the character of the combination. Cf. now Brunot PL 208.
 
 I am inclined to include here some combinations with 44 quantifiers,” which are not to be taken in the usual way, e.g. the proverb
@@ -2510,7 +2595,8 @@ evidently quite different from the adjuncts in “ too many people are poor ” 
 
 lexus Subjunct
 
-W© next come to nexus subjuncts. None of the usual names (duo ablativi, ablativi consequential ablativi absoluti, absolute participles) get at the essence of the phenomenon : “ absolute ” must mean 4 standing out of the syntactic connexion/ but do these words stand more outside than other subjuncts ? Participle should not be mentioned in the name, for no participle is required, e.g.
+W© next come to nexus subjuncts. None of the usual names
+(duo ablativi, ablativi consequential ablativi absoluti, absolute participles) get at the essence of the phenomenon : “ absolute ” must mean 4 standing out of the syntactic connexion/ but do these words stand more outside than other subjuncts ? Participle should not be mentioned in the name, for no participle is required, e.g.
 dinner over | Scipione autore , etc. Brugmann (KG. § 815) makes
 an attempt at explaining the various cases employed (gen. in Gr., and Sanskrit, abl. in Lat., dat. in Gothic, O.H.G., QE., ON., etc.) ; he thinks that the participle to begin with was an ordinary adjunct, which later through a <c verschiebung der syntaktischen gliederung ” was felt together with some other word to be “ eine art von (ternporalem oder dgl.) nebensatz.” In my view what is characteristic of the construction is contained in two things : (1) that there are two members standing to another in the peculiar relation here termed nexus, thus parallel to the relation between subject and verb in “ the dog barks,” and (2) that this combination plays the part of a subjunct in the sentence. I am not here concerned with the question how the Latin ablative is to be explained, whether as originally local or temporal or instrumental ; in the language as we know it the temporal Tarquinio rege only differs from hoc tempore in this, that rege stands in another relation to its primary Tarquinio than hoc (adjunct) to its primary tempore . The same difference is seen in me invito as against hoc modo 9 both combinations denoting manner. 1
 
@@ -2564,7 +2650,8 @@ To begin with, the subject-part of this nexus-subjunct was everywhere put in som
 10. 1 Met' oligas hemeras shhizon tis xula ... epesen he axine. To
 the same friend I am indebted for an early mediaeval Latin example :
 Peregrinatio Silvise 16. 7 benedicens nos episcopus profecti surnus.
-In Romanic languages the case is not shown in substantives, but vrith pronouns we have the nominative, e.g. It. essendo egli Cristiano, to Saracina (Ariosto), Sp. Rosario no se opondra, queriendolo yo (Galdos, D. Perf. 121). In English the nominative has prevailed in the standard language : For, he being dead , with him is beautie slaine (Sh. Ven. 1019). In G. the nominative is found now and then, see Paul Gr. 3. 281 and 283, who gives the following example from Grillparzer : der wurf geworfen , fliegt der stein, and Curme GG 554, w r ho has examples from Schiller, Auerbach, Hauptmann, etc.
+In Romanic languages the case is not shown in substantives, but vrith pronouns we have the nominative, e.g. It. essendo egli Cristiano, to Saracina (Ariosto), Sp. Rosario no se opondra, queriendolo yo (Galdos, D. Perf. 121). In English the nominative has prevailed in the standard language : For, he being dead , with him is beautie slaine (Sh. Ven. 1019). In G. the nominative is found now and then, see Paul Gr. 3. 281 and 283, who gives the following example from Grillparzer : der wurf geworfen , fliegt der stein, and Curme GG 554, w r ho has examples from Schiller, Auerbach,
+Hauptmann, etc.
 
 In this notwithstanding {notwithstanding this) and notwithstanding all our efforts we have properly a nexus-subjunct with this and all our efforts as primaries and the negative participle as adnex, but the construction is now practically to be considered as containing a preposition and its object ; thus also G. ungeachtet unserer bemiihungen , Dan. uagtet vore ansirengelser . In the same way Fr. pendant ce temps , E. during that time (orig. ‘ while that time dures or lasts ’).
 German here goes still further in- metanalysis : the old genitive nexus-subjunct wdhrendes hrieges , pi. wdhrender hriege , is dissolved into wahrend des hrieges , wahrend der hriege : in this way wdhrend has become a preposition governing the genitive.
@@ -2580,7 +2667,8 @@ NEXUS SUBJUNCT 129
 i hacerlo | oidos los reos 4 the defendants (being) heard ’ (thus also in
 the examples quoted above, p. 127). The primary here follows after the participle as the object does in a finite sentence. It is therefore apprehended as an object, and as objects denoting living beings are in Spanish provided with the preposition d, this peculiarity is extended to the noun in these combinations, the result being :
 
-(3) oido d bs reos. It is noteworthy here that the participle is no longer in the plural : the construction is thus parallel to that in an active sentence like he oido d hs reos 4 1 have heard the defendants,’ and may to a certain extent be looked upon as a preterit of the active participle oyendo d bs reos ; in other words, the participle is used in an active sense and with no subject expressed. Popular instinct in Spanish has thus finally led to a form which shows the same conception as that which according to Curme (and possibly Paul, above, p. 127) was the starting-point for the German construction.
+(3) oido d bs reos. It is noteworthy here that the participle is no longer in the plural : the construction is thus parallel to that in an active sentence like he oido d hs reos 4 1 have heard the defendants,’ and may to a certain extent be looked upon as a preterit of the active participle oyendo d bs reos ; in other words, the participle is used in an active sense and with no subject expressed. Popular instinct in Spanish has thus finally led to a form which shows the same conception as that which according to Curme (and possibly
+Paul, above, p. 127) was the starting-point for the German construction.
 
 A nexus is very often expressed by means of a genitive and an 86 abstract substantive ” as in I doubt the Doctor's cleverness, which means the same thing as 4 1 doubt that the Doctor is clever.’ The parallelism with verbal substantives, as in the Doctor's arrival , is obvious, but nevertheless traditional grammatical terminology restricts the use of the name 4 subjective genitive ’ to the latter combination, though it might just as well be applied to cases like the Doctor’s cleverness A On both kinds of substantives see the next chapter;
 
@@ -2648,9 +2736,11 @@ kill'd
 
 10. 1 dance !
 
-Happy the man } whose However great the loss
+Happy the man } whose
+However great the loss
 
-he makes her happy with the window open violati hospites she was made happy everything considered the doctor's cleverness He a gentleman !
+he makes her happy with the window open violati hospites she was made happy everything considered the doctor's cleverness
+He a gentleman !
 
 In I and 10 the nexus forms a complete sentence, in all the other instances it forms only part of a sentence, either the subject, the object or a subjunct.
 
@@ -2683,7 +2773,8 @@ Durham.
 
 CHAPTER X
 
-NEXUS-SUBSTANTIVES. FINAL WORDS ON NEXUS
+NEXUS-SUBSTANTIVES. FINAL WORDS
+ON NEXUS
 
 M Abstracts.** Infinitives and Gerunds. Final Words on Nexus.
 
@@ -2732,7 +2823,9 @@ else
 
 136 NEXUS-SUBSTANTIVES, ETC.
 
-The difference may be slight, but it is nevertheless a real why should all nations have separate words- for the two Observe that we use different verbs in the two cases : being gefl = having whiteness ; the minister is (becomes) wise, he p° ^ (acquires) wisdom. In Ido Couturat ingeniously CI ^ a ending ~eso for these nouns, which is the root of the verb es l-ni 9 rsrri+1^ -fk a. cmKofanf htta *vnrlincr • hlrm rJ-£>s~n 6 the being DU “ ’
+The difference may be slight, but it is nevertheless a real why should all nations have separate words- for the two
+Observe that we use different verbs in the two cases : being gefl = having whiteness ; the minister is (becomes) wise, he p° ^
+(acquires) wisdom. In Ido Couturat ingeniously CI ^ a ending ~eso for these nouns, which is the root of the verb es l-ni 9 rsrri+1^ -fk a. cmKofanf htta *vnrlincr • hlrm rJ-£>s~n 6 the being DU “ ’
 
 blind-es-o «»*" — “ i, ar) g
 
@@ -2742,9 +2835,12 @@ i.e. 1 2 * 4 blindness, 5 superbeso ‘pride/ etc. esacwj
 
 say that the idea of 4 being * is smuggled into the word, ge $ as our linguistic habits incline us to smuggle a (neither exp { nor necessary) ‘ is ’ into such Russian sentences as dom no house (is) new ’ ; but Couturat rightly perceived the cardma that in such substantives the adjectival element enters as a p ^ . tive. This then is what is really characteristic of these form they are predicative-substantives. 1 ntives
 
-There is evidently great similarity between the subs a ^al here considered, which are formed from adjectives, an ^ rr i v al, substantives (nouns of action, nomina actionis) like coming, ^ j eg movement , change , existence , repose , sleep, love , etc. 2 But the ex ^ show that the name “noun of action ” is not adequate, nn count such states as rest and sleep as actions. My ov [f ^ already been indicated: starting from the fact that I a Doctor’s arrival ” = “ I saw the Doctor arrive, I saw t „ Doctor arrived ” and that “ I doubt the Doctor’s clever ^ ■=ss “ I doubt that the Doctor is clever ” we have to reC 5^tives separate class of words w r hich we shall term nexus-subs a . ^ and subdivide into verbal nexus-words (arrival) and p re nexus-words (cleverness). m . gg or
+There is evidently great similarity between the subs a ^al here considered, which are formed from adjectives, an ^ rr i v al, substantives (nouns of action, nomina actionis) like coming, ^ j eg movement , change , existence , repose , sleep, love , etc. 2 But the ex ^ show that the name “noun of action ” is not adequate, nn count such states as rest and sleep as actions. My ov [f ^ already been indicated: starting from the fact that I a
+Doctor’s arrival ” = “ I saw the Doctor arrive, I saw t „
+Doctor arrived ” and that “ I doubt the Doctor’s clever ^ ■=ss “ I doubt that the Doctor is clever ” we have to reC 5^tives separate class of words w r hich we shall term nexus-subs a . ^ and subdivide into verbal nexus-words (arrival) and p re nexus-words (cleverness). m . gg or
 
-The task then remains of investigating the use of this c > ^ the purpose for which these words are employed in actual ^ So far as I can see, their use lies in the power they affor ugeg
+The task then remains of investigating the use of this c > ^ the purpose for which these words are employed in actual ^
+So far as I can see, their use lies in the power they affor ugeg
 avoiding many clumsy expressions, because subordinate | or
 would otherwise be necessary to render the same idea.
 instance, to express without the italicized substantives the to . ^
@@ -2779,7 +2875,8 @@ Similar shiftings are observed in the sentence u we noticed the Doctor’s (II) 
 (If really i s here referred to the verb was, it has the rank III.)
 
 Predicative-nouns are also very handy in the frequent combinations in which they are made the object of the preposition with , as they enable us to get rid of long-winded subjunct combinations :
-“ He worked with positively surprising rapidity ” (instead of “ positively surprisingly rapidly ”), “ with absolute freedom,” “with approximate accuracy,” etc. CL the shiftings mentioned above, p. 91.
+“ He worked with positively surprising rapidity ” (instead of
+“ positively surprisingly rapidly ”), “ with absolute freedom,” “with approximate accuracy,” etc. CL the shiftings mentioned above, p. 91.
 
 We are now in a position to get a clearer view of a grammatical phenomenon which is generally termed “the cognate object.” 1
 
@@ -2835,7 +2932,8 @@ TTa w«a oil lrir>flrjess
 
 189
 
-be abused. This is well brought out in an interesting paper by Hermann Jacobi on the Nominal Style in Sanskrit (IF 14. 236 ff.).
+be abused. This is well brought out in an interesting paper by
+Hermann Jacobi on the Nominal Style in Sanskrit (IF 14. 236 ff.).
 When languages begin to grow old (alternde sprachen ! !) they tend, he says, to nominal expressions, especially when they have for a long time served as vehicles for scientific thinking. It seems possible to express ideas with greater precision and adequacy by means of nouns than by means of the more pictorial verbs (die mehr der sphare der anschauung sich nahernden verba). “ Sanskrit had become the privileged vehicle for the higher education in India ; it had become unintelligible to the lower classes of the people and had ceased to be used for all purposes of human life.
 While Sanskrit was increasingly diverted from the practical details of everyday life and was simultaneously used more and more to serve the interests of the higher life of the intellect, abstract methods of diction were more and more needed as the sphere of ideas to be expressed became narrower and narrower/ 5 and that led naturally to the preference for substantives, i.e. our nexus -substantives.
 
@@ -2857,7 +2955,8 @@ In some languages the infinitive can be used with the definite article. This sub
 
 A development corresponding to what we have here observed in the infinitive is found in some other verbal substantives. An object in the accusative is seen in rare cases in Sanskrit, Greek and Latin as in the often-quoted Plautine sentence C£ Quid tibi hanc curatiost rem % ” (Delbriick, Synt. 1. 386). In some Slavic languages, for instance Bulgarian, it has become quite a common thing to add an object in the accusative to the verbal substantive in -anije and corresponding endings. In Danish the verbal substantive in ~en can take an object, though only if verb and object enter into a close semantic union which is shown by unity-stress on the latter : denne sJciften tilstand , tagen del i lykken, etc., examples in my Fonef/ik, 565.
 
-The most interesting case in point is the English form in -ing, where we witness a long historical development by which what was originally a pure substantive formed only from some particular verbs comes to be formed from any verb and acquires more and more of the characteristics of the finite verb (GS § 197 ££.). It can take an object in the accusative (on seeing him) and an adverb (he proposed our immediately drinking a bottle together ), it develops a perfect (happy in having found a friend) and a passive ( for fear of
+The most interesting case in point is the English form in -ing, where we witness a long historical development by which what was originally a pure substantive formed only from some particular verbs comes to be formed from any verb and acquires more and more of the characteristics of the finite verb (GS § 197 ££.). It can take an object in the accusative (on seeing him) and an adverb
+(he proposed our immediately drinking a bottle together ), it develops a perfect (happy in having found a friend) and a passive ( for fear of
 
 1 The combination with to (to do, etc.) originally was an ordinary prepositional group (OE to donne , the latter word in the dative), which was properly used with the ordinary meaning of to, e.g. in sentences corresponding to the modern “I went to see the Duke,” or “he was forced to go ” ; to see and to go were thus subjuncts. But gradually the use of these combinations was extended, and their grammatical import changed in many cases s in “ I wish to see the Duke ” to see is now a primary, the object of
 
@@ -2867,12 +2966,14 @@ INFINITIVES AND GERUNDS
 
 being hilled ). As for the subject, which originally had always to be put in the genitive and is still often found so, it is now often put in the common case (he insisted on the Chamber carrying out his policy j without one blow being struck) and may even exceptionally in colloquial speech be put in the nominative ( Instead of he converting the Zulus, the Zulu chief converted him, with strong stress on he). When an Englishman now says “ There is some possibility of the place having never been inspected by the police,” he deviates in four grammatical points from the construction that would have been possible to one of his ancestors six hundred years ago (common case, perfect, passive, adverb).
 
-Here we may mention also the Latin Gerund. The development of this form is rather interesting. Latin had a passive participle in -ndus (the 44 gerundive ”) which might be used in the same way as other participles and adjectives so as to imply a nexus (cf. above, p. 125), thus in 44 elegantia augetur legendis oratoribus et poeiis” 4 elegance is increased through read orators and poets,’ i.e. through the fact that they are read, through reading them.
+Here we may mention also the Latin Gerund. The development of this form is rather interesting. Latin had a passive participle in -ndus (the 44 gerundive ”) which might be used in the same way as other participles and adjectives so as to imply a nexus
+(cf. above, p. 125), thus in 44 elegantia augetur legendis oratoribus et poeiis” 4 elegance is increased through read orators and poets,’ i.e. through the fact that they are read, through reading them.
 By the side of cupiditas libri legendi, which is to be interpreted in this way, it became possible to say cupiditas legendi without any substantive as primary ; this further led to legendi being felt as a kind of genitive of the infinitive and admitting an object in the accusative. Thus was created what is now given as a separate form of the verbs, inflected in the various cases (except the nominative) of the singular like an ordinary neuter substantive and termed the “gerund” (see, e.g., Sommer, Handb . d, lat. laut- u. formenlehre 631). The original and the derived constructions are found side by side in Caesar’s 44 neque consilii habendi neque arma capiendi spatio dato.” 1
 
 Final Words on Nexus.
 
-As I have emphasized the existence of two notions in a nexus (as opposed to junctions, where the two members together formed one notion), the reader may be surprised to And that I am here putting the question whether it is not possible to have a nexus consisting of only one member, and still more to find that I am answering that question in the affirmative. We do find cases in which we have either a primary alone or a secondary alone, and which nevertheless offer so close an analogy to an ordinary nexus that it is impossible to separate them from undoubted instances of nexus. But an accurate analysis will show that the usual two
+As I have emphasized the existence of two notions in a nexus
+(as opposed to junctions, where the two members together formed one notion), the reader may be surprised to And that I am here putting the question whether it is not possible to have a nexus consisting of only one member, and still more to find that I am answering that question in the affirmative. We do find cases in which we have either a primary alone or a secondary alone, and which nevertheless offer so close an analogy to an ordinary nexus that it is impossible to separate them from undoubted instances of nexus. But an accurate analysis will show that the usual two
 
 * Agent-nouns (e.g. believer) and participles (e.g. a believing Christian ;
 believed), presuppose a nexus, but do not signify the nexus itself in the same
@@ -2881,7 +2982,8 @@ believed), presuppose a nexus, but do not signify the nexus itself in the same
 
 members are everywhere present to the mind, and that it is only in the linguistic expression that one ol them may now and then be absent.
 
-First we may have a primary alone or, in other words, a nexus without an adnex. This is seen in such an English sentence as (Did they ran ?) Yes, I made them : this means the same thing as I made them run , and thus, however paradoxical it may sound, it is an accusative-with-infinitive without the infinitive ; them implies a real nexus and is different from the object in (Who made these frames ? ) 1 made them. In the same way in colloquial English we may have an isolated to standing as a representative of an infinitive with to : I told them to (= I told them to ran). Psychologically these are cases of aposiopesis ( 4 stop-short sentences 5 or 4 pull-up sentences, 5 as I have called them, Language , 251) : the infinitive is left out as in (Will you play 1) Yes, I will , or Yes, I am going to (1 am willing to, anxious to).
+First we may have a primary alone or, in other words, a nexus without an adnex. This is seen in such an English sentence as
+(Did they ran ?) Yes, I made them : this means the same thing as I made them run , and thus, however paradoxical it may sound, it is an accusative-with-infinitive without the infinitive ; them implies a real nexus and is different from the object in (Who made these frames ? ) 1 made them. In the same way in colloquial English we may have an isolated to standing as a representative of an infinitive with to : I told them to (= I told them to ran). Psychologically these are cases of aposiopesis ( 4 stop-short sentences 5 or 4 pull-up sentences, 5 as I have called them, Language , 251) : the infinitive is left out as in (Will you play 1) Yes, I will , or Yes, I am going to (1 am willing to, anxious to).
 
 Next we have the secondary part of a nexus alone, without any primary. This is extremely frequent in exclamations, where it is not necessary to tell the hearer what one is speaking about ; they form complete pieces of communication and should unhesi-
 tatingly be termed 44 sentences. 55 Thus, for instance, Beautiful |
@@ -2925,7 +3027,8 @@ I think that by laying stress on the notion of nexus and the inherent necessity 
 144 NEXUS-SUBSTANTIVES, ETC.
 
 definite subject, sometimes expressed and sometimes to be gathered from the context, and that on the other hand the subject of a finite verb is very often just as indefinite as that of an isolated infinitive.
-I venture to hope that the reader will find that the numerous phenomena brought together in this and the preceding chapter throw so much light on one another that it warrants my grouping of these constructions in a separate class, for which the term “ nexus ” may not be found inappropriate.
+I venture to hope that the reader will find that the numerous phenomena brought together in this and the preceding chapter throw so much light on one another that it warrants my grouping of these constructions in a separate class, for which the term
+“ nexus ” may not be found inappropriate.
 
 CHAPTER XI
 
@@ -2948,7 +3051,8 @@ Others say that the role of the predicate is to specify or deter** mine what was
 5. 163, Stout AP 2. 213). But this description is far more
 true of an adjunct as blushing in the blushing girl than of blushes in the girl blushes. What is here made determinate is not the girl but the whole situation.
 
-Another definition that is frequently given is that the subject is what you talk about, and the predicate is what is said about this subject. This is true about many, perhaps most, sentences, though the man in the street would probably be inclined to say that it does not help him very much, for in such a sentence as “John promised Mary a gold ring ” he would say that there are four things of which something is said, and which might therefore all of them be said to be “ subjects/’ namely (1) John, (2) a promise, (3) Mary, and (4) a ring. This popular definition, according to which subject is identified with subject-matter or topic, is really unsatisfactory, as may perhaps be best appreciated if we see where it leads a distinguished psychologist like Stout, who in a famous passage (AP 2. 212 if.) starts from it and then lands us at a point which is admittedly very far from the grammarian’s conception of subject and predicate : “ The predicate of a sentence is the determination of what was previously indeterminate.
+Another definition that is frequently given is that the subject is what you talk about, and the predicate is what is said about this subject. This is true about many, perhaps most, sentences, though the man in the street would probably be inclined to say that it does not help him very much, for in such a sentence as
+“John promised Mary a gold ring ” he would say that there are four things of which something is said, and which might therefore all of them be said to be “ subjects/’ namely (1) John, (2) a promise, (3) Mary, and (4) a ring. This popular definition, according to which subject is identified with subject-matter or topic, is really unsatisfactory, as may perhaps be best appreciated if we see where it leads a distinguished psychologist like Stout, who in a famous passage (AP 2. 212 if.) starts from it and then lands us at a point which is admittedly very far from the grammarian’s conception of subject and predicate : “ The predicate of a sentence is the determination of what was previously indeterminate.
 The subject is the previous qualification of the general topic to which the new qualification is attached. The subject is that product of previous thinking which forms the immediate basis and starting-point of further development. The further development is the predicate. Sentences are in the process of thinking what steps are in the process of walking. The foot on which the weight of the body rests corresponds to the subject. The foot which is moved forward in order to occupy new ground corresponds to the predicate. ... All answers to questions are, as such, predicates, and all predicates may be regarded as answers to possible questions. If the statement “ I am hungry ” be a reply to the question, “ Who is hungry ? ” then “ I ” is the predicate. If it be an answer to the question, “ Is there anything amiss with you ? ” then “ hungry ” is the predicate. If the question is, C£ Ar© you really hungry ? ” then “ am ” is the predicate.
 Every fresh step in a train of thought may be regarded as an answer to a question. The subject is, so to speak, the formulation of the question; the predication is the answer.”
 
@@ -2966,7 +3070,8 @@ The confusion arising from the ambiguity of the word “ subject ” is also res
 (1) Sequence in time. Thus G. v. d. Gabelentz (Zeitschr. f. volkerpsychologie u. sprachwissensch. VI and VIII and shorter in Spr. 348 ft) : the hearer first apprehends a word A and asks full of expectation : What about this A % Then he receives the next word or idea B, adds together these two and asks : Now, what about this (A -f B) ? The answer is the next idea 0, and so forth. Each successive word is the predicate of the subject contained in what he has already heard. It is as with the two rolls of paper in a telegraphic apparatus, on the one side there is the roll filled with writing, which is continually expanding, on the other side the blank roll, which is continually gliding over and swelling the other.
 The speaker knows beforehand both what is contained in one roll and what is to fill the empty paper. What now makes him mention A first, and then B, etc. ? Evidently he will place first what makes him think : his 4 psychological subject/ and next what he thinks about it ; his ‘ psychological predicate ? ; after that both together may be made the subject of further thinking and speech. (Similarly, Mauthner, Kritik der sprache , 3. 217 ff.)
 
-Tills is interesting, and Gabelentz’s clever analysis from this point of view of the sentence “ Habemus senatusconsultum in te vehemens et grave ” might be quoted in any study of the psychological effect of word-order; but the analogy between this and the subject-predicate relation is far too loose for the same name to be applied to both. Wegener's name “exposition ” for what Gabelentz calls psychological subject is much more to the point.
+Tills is interesting, and Gabelentz’s clever analysis from this point of view of the sentence “ Habemus senatusconsultum in te vehemens et grave ” might be quoted in any study of the psychological effect of word-order; but the analogy between this and the subject-predicate relation is far too loose for the same name to be applied to both. Wegener's name “exposition ” for what
+Gabelentz calls psychological subject is much more to the point.
 But it should always be remembered that word-order in actual language is not exclusively determined by psychological reasons, but is often purely conventional and determined by idiomatic rules peculiar to the language in question and independent of the will of the individual speaker.
 
 (2) Novelty and importance. Paul (Gr. 3. 12) seems first to agree with Gabelentz when defining the psychological subject as the idea or erroun of ideas that is first present in the mind of the
@@ -3099,7 +3204,8 @@ A says : 44 The sailor shot an albatross,” i.e. one individual of that species
 This will make us understand why it is that predicatives are often used either without any article or with the indefinite article, though the rules are somewhat different in different languages.
 In English one says :
 
-J aim was a tailor, and John was a liar,
+J aim was a tailor, and
+John was a liar,
 
 where German and Danish would have the indefinite article in the latter sentence, but not in the former, where the predicative denotes a profession : Bans war schneider, Hans war ein lugner ;
 Jem var skrsedder, Jens var en lognhals. In English the predicative stands without an article if its sense is limited : Mr. X is
@@ -3166,7 +3272,8 @@ people present | there was no moon | there came a beggar , etc.
 The weak there also takes the place of the subject in combinations like “ Let there be light ” and “ on account of there being no money in the box.” Cf. also from a modem novel ; No other little girl ever fell in love with you, did there ?
 
 The indefiniteness here spoken of is not always formally indicated, thus those is notionally indefinite in “ there are those who believe it ” (= there are some who ; sunt qui credunt) and thus different from the definite those with which we begin a sentence :
-“ Those who believe it are very stupid.” “ In Brown’s room there was the greatest disorder ” = a very great disorder, different from “ The greatest disorder was in Brown’s room,” i.e. greater than in the other rooms. Note also the different word-order in “ There [fia] was found the greatest disorder ” and “ There [$€*9] the greatest disorder was found,” though the former sentence may also be read with stressed there .
+“ Those who believe it are very stupid.” “ In Brown’s room there was the greatest disorder ” = a very great disorder, different from “ The greatest disorder was in Brown’s room,” i.e. greater than in the other rooms. Note also the different word-order in
+“ There [fia] was found the greatest disorder ” and “ There [$€*9] the greatest disorder was found,” though the former sentence may also be read with stressed there .
 
 Sentences corresponding to English sentences with there is or there are , in which the existence of something is asserted or denied — if we want a term for them, we may call them existential sentences — present some striking peculiarities in many languages.
 Whether or not a word like there is used to introduce them, the verb precedes the subject, and the latter is hardly treated grammatically like a real subject. In Banish it has the same form as an object, though the verb is is : der er dem som tror, even with the passive der gives dem. In Danish the verb was here put in the singular before a plural word, even at a time when the distinction between sg. er and pi. ere was generally observed ; in English there is the same tendency to use there's before plurals, though in the literary language it is not now quite so strong as it was formerly ; in Italian, too, one finds v’S instead of vi sono . :■ ■ ? ./ ■ ■ ■ ; '
@@ -3226,7 +3333,9 @@ bill | pay six shillings | pay the cabman | I shall miss the train | I
 shall miss you | entertain guests | entertain the idea J fill a pipe | fill
 an office, etc., etc. (CL Spr. L, 83.)
 
-If we compare instances in which the same verb is used “ intransitively ” (or “ absolutely ”), i.e. without an object, and “transitively,” i.e. with an object, 2 * as in
+If we compare instances in which the same verb is used
+“ intransitively ” (or “ absolutely ”), i.e. without an object, and
+“transitively,” i.e. with an object, 2 * as in
 
 she sings well she sings French songs
 
@@ -3318,7 +3427,9 @@ The logical kinship between subject and object also accounts for the fact that t
 
 Reciprocity*
 
-Some verbs by virtue of their meaning make it possible to reverse the relation between subject and object. If A meets B, B also meets A (note that where we say I met an old man, the Germans usually, though having the same word-order, will make an old man into the subject ; mir begegnete ein alter mann ). When in geometry one line cuts (intersects) another line, the second line also cuts the former. If Mary resembles Ann, Ann also resembles Mary ; and if Jack marries Jill, Jill also marries Jack.
+Some verbs by virtue of their meaning make it possible to reverse the relation between subject and object. If A meets B,
+B also meets A (note that where we say I met an old man, the
+Germans usually, though having the same word-order, will make an old man into the subject ; mir begegnete ein alter mann ). When in geometry one line cuts (intersects) another line, the second line also cuts the former. If Mary resembles Ann, Ann also resembles Mary ; and if Jack marries Jill, Jill also marries Jack.
 In such cases we often make the two words into one connected subject and use each other as object ; the old man and I met each
 other | the two lines cut one another | Mary and Ann resemble
 each other | Jack and Jill marry one another. Reciprocity may,
@@ -3351,11 +3462,13 @@ Where the active verb has two objects, one of them may be made the subject in th
 
 ■ TWO OBJECTS' \ , ■ ' leg
 
-dative case to be made a subject in the passive. CL, however, Fr. je veux tire obSi . In English there is a growing tendency to make the person into the subject of the passive verb; this is quite natural because there is now no formal difference between dative and accusative, and because for emotional reasons one always tends to place the name of the person first. Thus people will naturally say ; the girl was promised an apple [ he was awarded a gold medal , etc. Grammarians have opposed this tendency, chiefly because they have had in their heads the rules of Latin grammar, but the native speech-instinct cannot be put down by pedantic schoolmasters. Curiously enough the pedants seem to have had fewer objections to constructions like : he was taken no notice of, which find their explanation in a following paragraph.
+dative case to be made a subject in the passive. CL, however,
+Fr. je veux tire obSi . In English there is a growing tendency to make the person into the subject of the passive verb; this is quite natural because there is now no formal difference between dative and accusative, and because for emotional reasons one always tends to place the name of the person first. Thus people will naturally say ; the girl was promised an apple [ he was awarded a gold medal , etc. Grammarians have opposed this tendency, chiefly because they have had in their heads the rules of Latin grammar, but the native speech-instinct cannot be put down by pedantic schoolmasters. Curiously enough the pedants seem to have had fewer objections to constructions like : he was taken no notice of, which find their explanation in a following paragraph.
 
 Adjectives and Adverbs with Objects,
 
-Verbs are not the only words that can take an object. In English there are a few adjectives which can do the same : he
+Verbs are not the only words that can take an object. In
+English there are a few adjectives which can do the same : he
 is not worth his salt | he is like his father ; Dan. han er det franske
 sprog mcegtig , G. (with gen.) er 1st der franzdsischen sprache mdchtig ;
 Lat. avidus laudis | plenus timoris. We have also English com-
@@ -3364,7 +3477,8 @@ These adjectives, however, cannot take a substantive as their
 object except with a preposition : conscious of evil | anxious for
 our safety , where we may say that the whole groups o* evil , for our safety are notional objects, even if we do not acknowledge them as grammatical objects. The same remark applies to o/-groups after such adjectives as suggestive, indicative , etc. In Latin we have the rule that participles in -ns take their object in the accusative when the verbal feeling is strong: amans patriam, but in the genitive (like adjectives such as tenax) when they denote a more constant characteristic ; amans patrice.
 
-If an adverb takes an object, the adverb becomes what is commonly termed a preposition; see Oh. VI. Observe that the German preposition nach is nothing but a phonetic variant of the adverb nah.
+If an adverb takes an object, the adverb becomes what is commonly termed a preposition; see Oh. VI. Observe that the
+German preposition nach is nothing but a phonetic variant of the adverb nah.
 
 When a verb is followed by an adverb (preposition) with its object, the latter may often be looked upon as the object of the whole combination verb + adverb ; hence we find vacillations, e.g. G. er Iduft ihr nach (um ihr nachzulaufen) : er Iduft nach ihr (urn nach ihr zu laufen ), Fr. il lui court apris = il court apres die .
 In OE. he him cefter rad (cefterrdd) £ he rode after him/ mfk : r may be taken as a postpositive preposition ; notice also that the inseparable Dan. (at) efterfalge, (at) efterstrasbe = the separable G.
@@ -3395,7 +3509,8 @@ Jill : O a = &.
 
 It is customary in English to speak about the active and passive voice (Fr. voix). William James, in his Talks to Teachers, p. 152, relates how one of his relatives was trying to explain to a little girl what was meant by the passive voice. “ Suppose that you kill me : you who do the killing are in the active voice, and I, who am killed, am in the passive voice.” “ But how can you speak if you’re killed ? ” said the child. “ Oh, well, you may suppose that I am not yet quite dead ! ” The next day the child was asked, in class, to explain the passive voice, and said, 68 It’s the kind of voice you speak with when you ain’t quite dead.”
 The anecdote shows not only the bad blunders that may be committed in the teaching of grammar (absurd examples, stupid explanations), but also the drawback of the traditional term voice.
-Some grammarians in Germany and elsewhere use the word genus (genus verbi), which has the inconvenience that it is also used of gender (genus substantivi). It would be best, probably, to use
+Some grammarians in Germany and elsewhere use the word genus
+(genus verbi), which has the inconvenience that it is also used of gender (genus substantivi). It would be best, probably, to use
 
 1 Op. A sells it to B = B buys it from A ; thus also give ; receive ; A has (possesses), it =it belongs to A.
 
@@ -3437,7 +3552,8 @@ Op. the use in the genitive : nan*up niaqua Pedip takuva.
 head was large 9 | Pedip niaqua nan*up takuva* 4 the bear saw
 Pele’s head.’
 
-Similar rules are found in Basque, in some languages of the Caucasus, and in some Amerindian languages. On this basis it has been conjectured that the primitive Aryan language had one form, characterized by -s, and used as an active (energetic, subjective or possessive) case, thus only with names of animate beings (masculine and feminine), and on the other side a form with no ending or with -wi, which was used as a passive or objective case, serving also as the subject of intransitive verbs and coming naturally to be used as a 4 nominative ’ of names of inanimate things (neuter). The -5-case later was differentiated into a nominative and a genitive, the latter being characterized in some instances by a different accent, in others by the addition of a second suffix.
+Similar rules are found in Basque, in some languages of the
+Caucasus, and in some Amerindian languages. On this basis it has been conjectured that the primitive Aryan language had one form, characterized by -s, and used as an active (energetic, subjective or possessive) case, thus only with names of animate beings (masculine and feminine), and on the other side a form with no ending or with -wi, which was used as a passive or objective case, serving also as the subject of intransitive verbs and coming naturally to be used as a 4 nominative ’ of names of inanimate things (neuter). The -5-case later was differentiated into a nominative and a genitive, the latter being characterized in some instances by a different accent, in others by the addition of a second suffix.
 
 PASSIVE it> 7
 
@@ -3504,7 +3620,8 @@ i Brugraann IF 5. 117, H. Pedersen KZ 40. 157 l
 170 OBJECT. ACTIVE AND PASSIVE
 
 * possesses ’ the feeling); in the second we call it an objective genitive.
-In the first dei is, in the symbols used above, S a , in the second O a , but as we have seen that O a = S p , we may just as well say that dei in both cases is a subjective genitive, but that amor in the first case is an active, and in the second case a passive word. In both cases we have a nexus, in which the genitive indicates the primary, and amor the secondary element ; the nexus in itself is neither active nor passive, the only thing expressed being a connexion between the two elements God and love, in which it is left to the hearer whether he will take it as meaning the fact that God loves, or the fact that God is loved. In the same way odium Ccesaris, timor hostium are ambiguous. So also in Greek, e.g. 2 Cor. 5. 14 he gar agape ton Khristou sunekhei hemas (in A.V. : the lone of Christ constreineth vs).
+In the first dei is, in the symbols used above, S a , in the second O a , but as we have seen that O a = S p , we may just as well say that dei in both cases is a subjective genitive, but that amor in the first case is an active, and in the second case a passive word. In both cases we have a nexus, in which the genitive indicates the primary, and amor the secondary element ; the nexus in itself is neither active nor passive, the only thing expressed being a connexion between the two elements God and love, in which it is left to the hearer whether he will take it as meaning the fact that God loves, or the fact that God is loved. In the same way odium Ccesaris, timor hostium are ambiguous. So also in Greek, e.g. 2 Cor. 5. 14 he gar agape ton Khristou sunekhei hemas (in
+A.V. : the lone of Christ constreineth vs).
 
 English sometimes presents the same ambiguity. Hodgson {Errors in the Use of Engl. 91) has the following anecdote : An attorney, not celebrated for his probity, was robbed one night on his way from Wicklow to Dublin. His father, meeting Baron ■O’Grady the next day, said : “ My lord, have you heard of my son's robbery 1 ” “ No, indeed,” replied the Baron, “ pray whom did he rob ? ”
 
@@ -3540,7 +3657,8 @@ won praise by his release of his prisoners | her reception of her guests .
 
 In the nineteenth century the construction with by began to be common as an unambiguous means of denoting S® ; it is the same by that is used with the passive verb, but curiously enough this recent use is not mentioned in the NEB : the purchase, by
 the rich , of power to tax the poor (Ruskin) | a plea for the educa-
-tion by the State of neglected country girls j the massacre of Christians by Chinese . If by is used, the genitive may be used for S p : Ms expulsion from power by the Tories (Thackeray).
+tion by the State of neglected country girls j the massacre of
+Christians by Chinese . If by is used, the genitive may be used for S p : Ms expulsion from power by the Tories (Thackeray).
 
 For S p there is also a growing tendency to use other preposi-
 tions than the ambiguous of, thus : your love for my daughter | the
@@ -3614,7 +3732,8 @@ I called the boy bad names.
 
 I called the boy a scoundrel.
 
-If we are to speak of separate datives and accusatives in English, I for one do not know where in this list the dative goes out and the accusative comes in, and I find no guidance in those grammars that speak of these two cases.
+If we are to speak of separate datives and accusatives in
+English, I for one do not know where in this list the dative goes out and the accusative comes in, and I find no guidance in those grammars that speak of these two cases.
 
 Someone might suggest that we have a criterion in the possibility of a word's being made the subject of a passive sentence, as this is allowable with accusatives only. This would be a purely linguistic test — but it is not applicable. In the first place it is not every “ accusative ” that can be made the subject of a passive sentence ; witness the second “ accusatives ” in “ they made Brown Mayor,” “ they appointed Kirkman professor.” Secondly, a ££ dative ” is made the subject of the passive sentences ££ he was
 awarded a medal ” | ££ she was refused admittance,” as has been
@@ -3626,7 +3745,8 @@ NUMBER OF ENGLISH CASES 175
 
 invoked, thus when the rule is given that the case after any preposition is the accusative (§ 169, 489) : “In OE. some prepositions took the dative . . . but a change passed over the language, so that in late Old English there was a strong tendency to use the accusative after all prepositions.”' This is at any rate not the whole truth, for the dative was kept very late in some instances ; see, e.g., Chaucer's of towne , yeer by yere , by weste , etc., with the e sounded. We have traces of this to this day in some forms, thus the dat. sg. in alive (on life), Atterbury (cet tycere byrig), the dat. pi. in (by) inchmeal , on foot, which may be looked on as a continuation of OE. on fotum , ME. on fofen , on foie , at any rate when used of more than one person, as in “ they are on foot.” Apart from such isolated survivals the plain historical truth is that in most pronouns it was only the dative that survived, in the plurals of substantives the accusative {= nom,), and in the singulars of substantives a form in which nominative, accusative, and dative are indistinguishabiy mingled — but whatever their origin, from an early period these forms (him, Icings, king) were used indiscriminately both where formerly a dative, and where an accusative was required. 1 . : --v^
 
-To return to the way in which Professor Sonnenschein distributes the two cases in modem English, In “he asked me a question ” both me and question are said to be direct objects, probably because OE. ascian took two accusatives ; in teach Mm French we are left at liberty to call him an accusative or a dative, though the former seems to be preferred, in spite of the fact that teach is OE. toecan , which takes a dative and an accusative. We should probably never have heard of two accusatives with this verb, had it not been for the fact that Lat. doceo and G. lehren have this construction 2 — but that surely is quite irrelevant to English grammar, otherwise we may expect some day to hear that use takes the ablative like Lat. utor.
+To return to the way in which Professor Sonnenschein distributes the two cases in modem English, In “he asked me a question ” both me and question are said to be direct objects, probably because OE. ascian took two accusatives ; in teach Mm
+French we are left at liberty to call him an accusative or a dative, though the former seems to be preferred, in spite of the fact that teach is OE. toecan , which takes a dative and an accusative. We should probably never have heard of two accusatives with this verb, had it not been for the fact that Lat. doceo and G. lehren have this construction 2 — but that surely is quite irrelevant to English grammar, otherwise we may expect some day to hear that use takes the ablative like Lat. utor.
 
 Sometimes the rules given are evidently incomplete. In § 173 the dative as indirect object seems to be recognized only where the same sentence also contains an object in the accusative, as in “ Forgive us our trespasses,” but if we have simply “ Forgive us,” are we to say that us is in the accusative ? Is him in “ I
 
@@ -3636,13 +3756,17 @@ Sometimes the rules given are evidently incomplete. In § 173 the dative as indi
 
 176 CASE
 
-paid him ” in the accusative, because it is the only object, or is it in the dative, because it is the indirect object in 44 I paid him a shilling 55 ? Such questions arise by the score as soon as you begin to put asunder what nature has joined together into one case, mi while in German it is possible to answer them because the form actually used guides us, we have nothing to go by in English. In hit him a blow who is to say whether him is the indirect object (dative) and a blow the direct object (“ aec.’ 5 ), or else him the direct object (“ acc.”) and a blow a subjunct (“ instrumental 55 or “ adverbial ”) % Most people when asked about the simple sentence hit him (without the addition a blow) would probably say that him was the direct object, and thus in the 46 accusative. 55
+paid him ” in the accusative, because it is the only object, or is it in the dative, because it is the indirect object in 44 I paid him a shilling 55 ? Such questions arise by the score as soon as you begin to put asunder what nature has joined together into one case, mi while in German it is possible to answer them because the form actually used guides us, we have nothing to go by in
+English. In hit him a blow who is to say whether him is the indirect object (dative) and a blow the direct object (“ aec.’ 5 ), or else him the direct object (“ acc.”) and a blow a subjunct (“ instrumental 55 or “ adverbial ”) % Most people when asked about the simple sentence hit him (without the addition a blow) would probably say that him was the direct object, and thus in the 46 accusative. 55
 
 Sonnensehein recognizes u adverbial 55 uses of both cases, but it is not possible to discover any reasons for the distribution. 46 Near him 55 — dative, why ? If because of OE. syntax, then him in to him, from him should also be a dative ; here, however, it is said to be an accusative because of the fiction that all prepositions take the accusative, but why is it not the same with near, which is recognized as a preposition by the NED ! 46 He blew his pipe three times 55 — accusative, why ? (In OE. it would be a dative.)
 And thus we might go on, for there is nothing to justify the perfectly arbitrary assignation of words to one or the other case.
 The rules have to be learned by rote by the pupils, for they cannot be understood.
 
-Professor Sonnensehein says that a study of the history of English grammars has led him emphatically to deny the view held by many scholars that progress in English grammar has actually been due to its gradual emancipation from Latin grammar. In Modern Language Teaching , March 1915, he said that a straight line led from the earliest grammarians, who did not see any analogy between English and Latin grammar, to a gradually increasing recognition of the same cases as in Latin, a full understanding of the agreement of the two languages having only been made possible after comparative grammar had cleared up the relationship between them. But this view of a steady 4 progress 5 towards the Sonnenscheinian system is far from representing the whole truth, for it has been overlooked that Sonnensehein 5 s system is found full-fledged as early as 1586, when Bullokar said that English has five cases, and that in the sentence 46 How, John, Robert gives Richard a shirt, 55 John is vocative, Robert nominative, shirt accusative, and Richard dative (or, as it is quaintly called, gainative) — four cases being thus recognized besides the genitive. In 1920 Professor Sonnensehein himself, in the Preface to the second volume of Ms Grammar, mentions some early grammarians (Gil 1619,
+Professor Sonnensehein says that a study of the history of
+English grammars has led him emphatically to deny the view held by many scholars that progress in English grammar has actually been due to its gradual emancipation from Latin grammar. In
+Modern Language Teaching , March 1915, he said that a straight line led from the earliest grammarians, who did not see any analogy between English and Latin grammar, to a gradually increasing recognition of the same cases as in Latin, a full understanding of the agreement of the two languages having only been made possible after comparative grammar had cleared up the relationship between them. But this view of a steady 4 progress 5 towards the Sonnenscheinian system is far from representing the whole truth, for it has been overlooked that Sonnensehein 5 s system is found full-fledged as early as 1586, when Bullokar said that English has five cases, and that in the sentence 46 How, John, Robert gives Richard a shirt, 55 John is vocative, Robert nominative, shirt accusative, and Richard dative (or, as it is quaintly called, gainative) — four cases being thus recognized besides the genitive. In 1920
+Professor Sonnensehein himself, in the Preface to the second volume of Ms Grammar, mentions some early grammarians (Gil 1619,
 
 177
 
@@ -3659,12 +3783,16 @@ He very formally translates the Latin Grammar into English (as so many have done
 
 CASE
 
-should have used the form domus , and in the others the form domum . And thus in all the other instances, exactly as above (p. 51 ) we recognized cut as a preterit in I cut my finger yesterday , though there is nothing in the form of that particular verb to show that it is not the present. But with English nouns it is impossible to argue in the same way : there is a fundamental incongruity between the Latin system where the case-distinctions are generally, though not always , expressed in form, and the English System where they are never thus expressed. To put the English accusative and dative, which are always identical in form, on the same footing as these two cases in Latin, which are different in more than ninety instances out of a hundred, is simply turning all scientific principles upside down.
+should have used the form domus , and in the others the form domum . And thus in all the other instances, exactly as above
+(p. 51 ) we recognized cut as a preterit in I cut my finger yesterday , though there is nothing in the form of that particular verb to show that it is not the present. But with English nouns it is impossible to argue in the same way : there is a fundamental incongruity between the Latin system where the case-distinctions are generally, though not always , expressed in form, and the
+English System where they are never thus expressed. To put the English accusative and dative, which are always identical in form, on the same footing as these two cases in Latin, which are different in more than ninety instances out of a hundred, is simply turning all scientific principles upside down.
 
-It is quite true that we should base our grammatical treatment of English on the established facts of comparative and historical grammar, but one of the most important truths of that science is the differentiation which in course of time has tom asunder languages that were at first closely akin, thereby rendering it impossible to apply everywhere exactly the same categories. We do not speak of a dual number in English grammar as we do in Greek, although here the notional category is clear enough ; why then speak of a dative case, when there is just as little foundation from a formal point of view, and when the meaning of the dative in those languages that possess it is vague and indistinct from a notional point of view ?
+It is quite true that we should base our grammatical treatment of English on the established facts of comparative and historical grammar, but one of the most important truths of that science is the differentiation which in course of time has tom asunder languages that were at first closely akin, thereby rendering it impossible to apply everywhere exactly the same categories. We do not speak of a dual number in English grammar as we do in
+Greek, although here the notional category is clear enough ; why then speak of a dative case, when there is just as little foundation from a formal point of view, and when the meaning of the dative in those languages that possess it is vague and indistinct from a notional point of view ?
 
 Professor Sonnenschein says that cases <fi denote categories of meaning.” But he does not, and cannot, specify what the particular meaning of the dative is. 1 If we look through the rules of any German, Latin, or Greek grammar, we shall find in each a great variety of uses, or functions, i.e. meanings assigned to the dative, but many of them differ from one language to another.
-Nor is this strange, if we consider the way these languages have developed out of the Proto-Aryan language which is the common “ ancestor ” of all of them. As Paul says, it is really perfectly gratuitous (es ist im grunde reine willkur) to call the case we have in German (and Old English) a dative, for besides the functions of the dative it fulfils the functions of the old locative, ablative, and instrumental. Formally it corresponds to the old dative only in the singular of part of the words, in some words it represents the old locative, while in all words the dative plural is an old instrumental. The Greek dative in the third declension in
+Nor is this strange, if we consider the way these languages have developed out of the Proto-Aryan language which is the common
+“ ancestor ” of all of them. As Paul says, it is really perfectly gratuitous (es ist im grunde reine willkur) to call the case we have in German (and Old English) a dative, for besides the functions of the dative it fulfils the functions of the old locative, ablative, and instrumental. Formally it corresponds to the old dative only in the singular of part of the words, in some words it represents the old locative, while in all words the dative plural is an old instrumental. The Greek dative in the third declension in
 
 1 It cannot even be said that the chief meaning of the dative in German is that of the indirect object. I counted all the datives in some pages of a recent German book, and found that out of 157 datives only 3 (three) were indirect objects in sentences containing another object, and that 18 were objects of verbs having no accusative objects.
 
@@ -3677,7 +3805,8 @@ the singular is an old locative, and the dative of all words has taken over the 
 But if no clear-cut meaning can be attached to the dative as actually found in any of the old languages of our family, the same is true of the accusative. Some scholars have maintained a u loealistic JS case- theory and have seen in the accusative primarily a case denoting movement to or towards, from which the other uses have gradually developed : Eomam ire 6 go to Rome J led to Eomam peiere , and this to the other accusatives of the object, thus finally even to Eomam linquere £ leave Rome/ Others consider the objective use the original function, and others again think that the accusative was the maid of all work who stepped in where neither the nominative nor any of the special eases was required. The only thing certain is that the accusative combined the connotation of a (direct) object with that of movement towards a place and that of spatial and temporal extension. It may even originally have had further uses which are now lost to us.
 
 That the meanings of the accusative and dative cannot be kept strictly distinct, is shown also by the fact that the same verb may in the same language take sometimes one case and sometimes the other. Thus in German we find vacillation between them after rufen, gelten , nachahmen, foelfen, hleiden , liebhosen , versichern and others (many examples in Andresen, Sprachgebramh , 267 fi).
-In OE., folgian and scildan vacillated in the same way. The object after onfon ‘take, receive ’ is now in the accusative, now in the dative, and now in the genitive. If we were to go by linguistic history, we should say that of the three synonyms in English, help governs the dative, and aid and assist the accusative.
+In OE., folgian and scildan vacillated in the same way. The object after onfon ‘take, receive ’ is now in the accusative, now in the dative, and now in the genitive. If we were to go by linguistic history, we should say that of the three synonyms in
+English, help governs the dative, and aid and assist the accusative.
 There is, of course, no foundation in the history of language for what seems to be at the root of Sonnensckein’s rule, that (apart from his ce adverbial ” uses) a dative is found only when the verb has also another object (which then is said to be in the accusative) : that rule is iound in no language and in Sonnensckein’s grammar it
 
 180
@@ -3744,7 +3873,8 @@ Though there is no such formal distinction in the English substantives, I can im
 
 NOMINATIVE AND OBLIQUE
 
-that sheep in many sheep , though not distinct in form from the singular, is a plural, because lambs in many lambs is distinct from the singular lamb, and that cut in some sentences must be similarly recognized as a preterit, so I ought to say that Peter and son are in the nominative in those combinations in which we should use the form he, and in the oblique case wherever we should use the form him. This looks like a strong argument ; yet I do not think it is decisive. In the case of sheep and cut the parallel was with words belonging to the same word-class, where the conditions are practically the same, but here the argument is drawn from another word-class, the pronouns, which present a great many peculiarities of their own and keep up distinctions found nowhere else. If we were to distinguish cases on the strength of their being distinct in some pronouns, we might just as well distinguish gender in English substantives on account of the distinctions seen in he, she, it, and who , what, and split up adjectives and genitives into two “ states ” or whatever you would call them, according as they corresponded to my (adjunct) or to mine (non-adjunct). But as a matter of fact, no grammarian thinks of making such distinctions, any more than Old English grammars speak of a dual number in substantives, while naturally recognizing it in the personal pronouns, where it has distinct forms. Thus we see that distinctions which are appropriate and unavoidable in one wordclass cannot always be transferred to other parts of speech.
+that sheep in many sheep , though not distinct in form from the singular, is a plural, because lambs in many lambs is distinct from the singular lamb, and that cut in some sentences must be similarly recognized as a preterit, so I ought to say that Peter and son are in the nominative in those combinations in which we should use the form he, and in the oblique case wherever we should use the form him. This looks like a strong argument ; yet I do not think it is decisive. In the case of sheep and cut the parallel was with words belonging to the same word-class, where the conditions are practically the same, but here the argument is drawn from another word-class, the pronouns, which present a great many peculiarities of their own and keep up distinctions found nowhere else. If we were to distinguish cases on the strength of their being distinct in some pronouns, we might just as well distinguish gender in
+English substantives on account of the distinctions seen in he, she, it, and who , what, and split up adjectives and genitives into two “ states ” or whatever you would call them, according as they corresponded to my (adjunct) or to mine (non-adjunct). But as a matter of fact, no grammarian thinks of making such distinctions, any more than Old English grammars speak of a dual number in substantives, while naturally recognizing it in the personal pronouns, where it has distinct forms. Thus we see that distinctions which are appropriate and unavoidable in one wordclass cannot always be transferred to other parts of speech.
 
 With regard to the meaning of the nominative as distinct from the other cases, we are accustomed from the grammar of Latin and other languages to look upon it as self-evident that not only the subject of a sentence, but also the predicative, is put in the nominative. Erom a logical point of view this, however, is not the only natural thing, for subject and predicative are not to be regarded as notionally identical or even necessarily closely akin.
 Here as elsewhere it serves to broaden one’s view to see how the same ideas are expressed in other languages. In Finnish the predicative is (1) in the nominative, e.g. pojat ovat iloiset ‘ the boys are glad/ (2) in the partitive “if the subject is regarded as referred to a class in common with which the subject shares the quality in question ” (Eliot), “ to denote qualities which are found always or habitually in the subject ” (Setala), e.g. pojat ovat ibisia 4 boys are (naturally) glad/ (3) in the essive to denote the state in which the subject is at a given time, e.g. isdni on Jcipeand 6 my father is (now) ill/ 1 and (4) in the translative after verbs signifying to become (change into a state), e.g. isdni on jo tullut vanhaksi
@@ -3758,12 +3888,14 @@ Here as elsewhere it serves to broaden one’s view to see how the same ideas ar
 
 CASE
 
-Even in our West-European languages the predicative does not always stand in the nominative. In Danish for a couple of centuries it has been recognized as good grammar to use the accusative (or rather oblique case) and thus to look upon the predicative as a kind of object : det er mig. And in English we have colloquially the same use : it's me, The habitual omission of the relative pronoun in such sentences as this : 44 Swinburne could not have been the great poet he was without his study of the Elizabethans 99 (thus also in Danish) also seems to show that popular instinct classes the predicative with the object. 1
+Even in our West-European languages the predicative does not always stand in the nominative. In Danish for a couple of centuries it has been recognized as good grammar to use the accusative (or rather oblique case) and thus to look upon the predicative as a kind of object : det er mig. And in English we have colloquially the same use : it's me, The habitual omission of the relative pronoun in such sentences as this : 44 Swinburne could not have been the great poet he was without his study of the
+Elizabethans 99 (thus also in Danish) also seems to show that popular instinct classes the predicative with the object. 1
 
 In English and Danish this cannot be separated from the tendency to restrict the use of the nominative to its use in immediate connexion with a (finite) verb to which it serves as subject
 (I do | do I), and to use the oblique form everywhere else, thus
 e.g. after than and as (he is older than me | not so old as me) and
-when the pronoun stands by itself (Who is that? — Me!), This tendency has prevailed in French, where we have moi when the word is isolated, and the nom. je, acc. me in connexion with a verbal form, and similarly with the other personal pronouns ; cf. also the isolated lui, lei , loro in Italian. 2 * (Of. on this development in English Progr. in Language , Ch. VII, reprinted ChE Oh. II)
+when the pronoun stands by itself (Who is that? — Me!), This tendency has prevailed in French, where we have moi when the word is isolated, and the nom. je, acc. me in connexion with a verbal form, and similarly with the other personal pronouns ; cf. also the isolated lui, lei , loro in Italian. 2 * (Of. on this development in English Progr. in Language , Ch. VII, reprinted ChE
+Oh. II)
 
 Vocative.
 
@@ -3829,7 +3961,8 @@ Many of the notions, however, are ill-defined and pass imperceptibly into one an
 
 Prepositional Groups.
 
-The reader will have observed that in this chapter I speak only of the so-called synthetic cases, not of the “ analytic cases/ 9 which consist of a preposition and its object ; these, as I maintain, should not be separated from any other prepositional group. In English, to a man is no more a dative case than by a man is an instrumental case, or in a man a locative case, etc. Deutschbein is an extreme representative of the opposite view, for in his SMS, p. 278 fl, he gives as examples of the English dative, among
+The reader will have observed that in this chapter I speak only of the so-called synthetic cases, not of the “ analytic cases/ 9 which consist of a preposition and its object ; these, as I maintain, should not be separated from any other prepositional group. In
+English, to a man is no more a dative case than by a man is an instrumental case, or in a man a locative case, etc. Deutschbein is an extreme representative of the opposite view, for in his SMS, p. 278 fl, he gives as examples of the English dative, among
 others : he came to London | this happened to him | complain to
 ' the magistrate j adhere to someone] the ancient Trojans were fools
 to your father j he behaved respectfully to her | you are like
@@ -3872,7 +4005,8 @@ arrival at Cowes of the German Emperor, wh wffl eyen use two parallel prepositio
 
 such a term as “ split genitive (Anglia, , gil 0 t the
 
-examples like “the celebrated picture by G rea “ onable to Duchess of Devonshire,” where it would be jr of the of-
+examples like “the celebrated picture by G rea “ onable to
+Duchess of Devonshire,” where it would be jr of the of-
 
 call by Gainsborough a genitive as to use tha ", j 3
 
@@ -3966,7 +4100,8 @@ COUNTING 189
 
 is too great, it is impossible to use words like two or three. A pear and an apple are two fruits ; a brick and a castle can barely be called two things ; a brick and a musical sound are not two, a man and a truth and the taste of an apple do not make three, and so on.
 
-What objects can be counted together, generally depends on the linguistic expression. In the majority of cases the classification is so natural that it is practically identical in most languages ; but in some cases there are differences called forth by varieties of linguistic structure. Thus in English there is no difficulty in saying “ Tom and Mary are cousins/' as cousin means both a male and a female cousin ; Danish (like German and other languages) has different words, and therefore must say “ T. og M. er f setter og kusine,” and E. five cousins cannot be translated exactly into Danish. On the other hand, English has no comprehensive term for what the Germans call geschwister , Dan. s 0 skende. Sometimes, however, a numeral is placed before such a collocation as brothers and sisters : “ they have ten brothers and sisters/' which may be «3 2 brothers + 8 sisters or any other combinations ; u we have twenty cocks and hens ” (= Dan. tyve hens). The natural need for a linguistic term which will cover male and female beings of the same kind has in some languages led to the syntactical rule that the masculine plural serves for both sexes ; Italian gli zii , Span, los padres (see p. 233).
+What objects can be counted together, generally depends on the linguistic expression. In the majority of cases the classification is so natural that it is practically identical in most languages ; but in some cases there are differences called forth by varieties of linguistic structure. Thus in English there is no difficulty in saying “ Tom and Mary are cousins/' as cousin means both a male and a female cousin ; Danish (like German and other languages) has different words, and therefore must say “ T. og M. er f setter og kusine,” and E. five cousins cannot be translated exactly into
+Danish. On the other hand, English has no comprehensive term for what the Germans call geschwister , Dan. s 0 skende. Sometimes, however, a numeral is placed before such a collocation as brothers and sisters : “ they have ten brothers and sisters/' which may be «3 2 brothers + 8 sisters or any other combinations ; u we have twenty cocks and hens ” (= Dan. tyve hens). The natural need for a linguistic term which will cover male and female beings of the same kind has in some languages led to the syntactical rule that the masculine plural serves for both sexes ; Italian gli zii , Span, los padres (see p. 233).
 
 In some cases it is not possible to tell beforehand what to reckon as one object : with regard to some composite things different languages have different points of view ; compare un pantabn — a pair of trousers, et par buxer, ein paar hosen ; eine brille — a pair of spectacles, une paire de lunettes, et par briller ; en sax, eine schere — a pair of scissors, une paire de dseaux.
 
@@ -3990,7 +4125,8 @@ The formal Plural.
 The simplest and easiest use of the plural is that seen, e.g., in horses = (one) horse + (another) horse + (a third) horse. . . .
 (We might use the formula : Apl. = Aa + Ab + Ac . . .) This may be called the normal plural and calls for very few remarks, as in most languages grammar and logic here agree in the vast majority of cases.
 
-There are, however, instances in which different languages do not agree, chiefly on account of formal peculiarities. English and French have the plural of the substantive in the eighteenth and nineteenth centuries , les siecles dix-huitieme et dix~neuvieme, while German and Danish have the singular, the reason being not that the English and French are in themselves more logical than other nations, but a purely formal one : in French the article, which shows the number, is placed before the substantive and is not in immediate contact with the adjectives ; in English the article is the same in both numbers, and can therefore be placed before the (singular) adjective as if it were in the singular itself without hindering the use of the natural plural in centuries . In German, on the other hand, you have to choose at once between the singular and the plural form of the article, but the latter form, die , would he felt as incongruous before the adjective achzehnte , which is in the neuter singular; if, on the other hand, you begin with the (singular) article das , it would be equally odd to end with the plural of the substantive (das 18te und 19te jahrJmnderte ), whence the grammatically consistent, if logically reprehensible use of the singular throughout. It is the same in Danish. In English, too, when the indefinite article is used, the singular is preferred for the same reason : uw upper and a lower shelf. Sometimes the singular may be used to avoid misunderstandings, as when Thackeray writes “ The elder and younger son of the house of Crawley were never at home together ” the form sons might have implied the
+There are, however, instances in which different languages do not agree, chiefly on account of formal peculiarities. English and French have the plural of the substantive in the eighteenth and nineteenth centuries , les siecles dix-huitieme et dix~neuvieme, while German and Danish have the singular, the reason being not that the English and French are in themselves more logical than other nations, but a purely formal one : in French the article, which shows the number, is placed before the substantive and is not in immediate contact with the adjectives ; in English the article is the same in both numbers, and can therefore be placed before the (singular) adjective as if it were in the singular itself without hindering the use of the natural plural in centuries . In German, on the other hand, you have to choose at once between the singular and the plural form of the article, but the latter form, die , would he felt as incongruous before the adjective achzehnte , which is in the neuter singular; if, on the other hand, you begin with the
+(singular) article das , it would be equally odd to end with the plural of the substantive (das 18te und 19te jahrJmnderte ), whence the grammatically consistent, if logically reprehensible use of the singular throughout. It is the same in Danish. In English, too, when the indefinite article is used, the singular is preferred for the same reason : uw upper and a lower shelf. Sometimes the singular may be used to avoid misunderstandings, as when Thackeray writes “ The elder and younger son of the house of Crawley were never at home together ” the form sons might have implied the
 
 THE NORMAL PLURAL / 191
 
@@ -4039,14 +4175,16 @@ PLURAL OP APPROXIMATION 193
 
 nous (or vans) metres Frangais , i.e. 4 1 (or thou) and the other Frenchmen/ In Spanish nosotros, vosotros have been generalised and are used instead of nos, vos , when isolated or emphatic.
 
-In most grammars the rule is given that if the words composing the subject are of different persons, then the plural verb is of the first person rather than the second or third, and of the second person rather than the third. It will be seen that this rule when given in a Latin grammar (with examples like “ si tu et Tullia valetis, ego et Cicero valemus ”) is really superfluous, as the first person plural by definition is nothing else than the first person singular plus someone else, and the second person plural correspondingly. In an English grammar (with examples like “ he and I are friends ; you and they would agree on that point ; he and his brother were to have come, 5 ’ Onions, AS 21) it is even more superfluous, as no English verb ever distinguishes persons in the plural
+In most grammars the rule is given that if the words composing the subject are of different persons, then the plural verb is of the first person rather than the second or third, and of the second person rather than the third. It will be seen that this rule when given in a Latin grammar (with examples like “ si tu et Tullia valetis, ego et Cicero valemus ”) is really superfluous, as the first person plural by definition is nothing else than the first person singular plus someone else, and the second person plural correspondingly. In an English grammar (with examples like “ he and
+I are friends ; you and they would agree on that point ; he and his brother were to have come, 5 ’ Onions, AS 21) it is even more superfluous, as no English verb ever distinguishes persons in the plural
 
 A third instance of the plural of approximation is seen in the
 Vincent Grummleses , meaning Vincent Crummies and his family,
 Fr. les Paul = Paul et sa femme ; “ Et Mme de Rosen les signalait :
 Tiens ... les un tel ” (Daudet, LTmmortel 160). 1
 
-When a person speaks of himself as “ we ” instead of “ I ” it may in some cases be due to a modest reluctance to obtrude his own person on his hearers or readers ; he hides his own opinion or action behind that of others. Rut the practice may even more frequently be due to a sense of superiority, as in the :** plural of majesty.” This was particularly influential in the case of the Roman emperors who spoke of themselves as nos 2 and required to be addressed as vos. This in course of time led to the French way of addressing all superiors (and later through courtesy also equals, especially strangers) with the plural pronoun vans. In the Middle Ages this fashion spread to many countries ; in English it eventually led to the old singular thou being practically superseded by you, which is now the sole pronoun of the second person and no longer a sign of deference or respect. You now is a common-number form, and the same is true to some extent of It. voi , Russian vy, etc. The use of the “ plural of social inequality ” entails several anomalies, as the German Sie (and in imitation of that, Dan. De) in speaking to one person, Russian oni, one (‘ they, 5 m. and f.) in speaking of one person of superior standing ; grammatical irregularities are seen, e.g., in the singular self in the royal ourself , Fr. vous-meme, and in the singular of the predicative in Dan. De er sa god , Russ, vy segodnja ne takaja leak veera (Pedersen RG 90) 4 you are not the
+When a person speaks of himself as “ we ” instead of “ I ” it may in some cases be due to a modest reluctance to obtrude his own person on his hearers or readers ; he hides his own opinion or action behind that of others. Rut the practice may even more frequently be due to a sense of superiority, as in the :** plural of majesty.” This was particularly influential in the case of the
+Roman emperors who spoke of themselves as nos 2 and required to be addressed as vos. This in course of time led to the French way of addressing all superiors (and later through courtesy also equals, especially strangers) with the plural pronoun vans. In the Middle Ages this fashion spread to many countries ; in English it eventually led to the old singular thou being practically superseded by you, which is now the sole pronoun of the second person and no longer a sign of deference or respect. You now is a common-number form, and the same is true to some extent of It. voi , Russian vy, etc. The use of the “ plural of social inequality ” entails several anomalies, as the German Sie (and in imitation of that, Dan. De) in speaking to one person, Russian oni, one (‘ they, 5 m. and f.) in speaking of one person of superior standing ; grammatical irregularities are seen, e.g., in the singular self in the royal ourself , Fr. vous-meme, and in the singular of the predicative in Dan. De er sa god , Russ, vy segodnja ne takaja leak veera (Pedersen RG 90) 4 you are not the
 
 1 On the German Earners in the sense 4 the Rosner family/ which ia originally the genitive, but is often apprehended as a plural form, and on Dan. de gamle Suhrs , see MEG II, 4. 42; cf. Tiseliua in Sprdh och stil 7. 126 ff.
 
@@ -4129,7 +4267,8 @@ many Italian words ( frutta , uova, paja), but lias generally again become a fem
 Wherever we have a plural of any of the words mentioned in this section, we may speak of a u plural raised to the second power,” e.g. decads, hundreds , two elevens (two teams of eleven each), sixpences , crowds , etc. But the same term, a plural raised to the second power, may be applied to other cases as well, e.g. E. children , where the plural ending -en is added to the original pi. childer , possibly at first with the idea that several sets (families) of children were meant, as in the Sc. dialectal shuins mentioned by Murray as meaning the shoes of several people, while shuin means one pair only (Dial of the Southern Counties , 161 ; see also MEG II, 5. 793).
 TMs logical meaning of a double plural (a plural of a plural) cannot, however, be supposed to have been in all cases present to the minds of those who created double plurals : often they were probably from the very first simple redundancies, and at any rate they are now felt as simple plurals in such cases as children , kine 9 breeches , etc. Breton has plurals of plurals : bugd child, pi. bugale , but bugale~ou 4 plusieurs bandes d’enfants/ her 4 stocking/ pi. lerou 4 pair of stockings/ but lereier 6 several pairs of stockings/ daou-fagad-ou, 1 eyes of several persons 3 (H. Pedersen, GKS 2. 71). We have a double plural in form, but not in sense, in G. trdnen, zahren 4 tears/ Here the old plural form tram ( trehene ), zdhre (adhere) has now become a singular. • ,''////;;■
 
-In Latin the use of a separate set of numerals serves to indicate the plural of a plural. Litera is a letter (buchstabe), pi. literce may stand for 4 letters (buchstaben) * or for the composite unit 4 a letter (epistle) 3 or the logical plural of this 4 letters (epistles) * ; now quinque litem means 4 fiinf buchstaben/ but quince litem 4 fiinf briefe/ Gastra 4 a camp 3 is originally the pi, of casirum 4 a fort 3 ; duo casira 4 two forts/ bina castra 4 two camps/ Similarly, in Russian the word for 4 a watch 3 or 4 clock 3 is easy, formally the pi. of cas 4 hour 3 ; two hours is dva casa 9 but 4 two watches 3 is dvoe casov ; with higher numerals stuk 4 pieces 3 is inserted ; dvadtsaf pjatf §tuk 6asov f sto Mule casov 4 25, 100 watches or clocks/
+In Latin the use of a separate set of numerals serves to indicate the plural of a plural. Litera is a letter (buchstabe), pi. literce may stand for 4 letters (buchstaben) * or for the composite unit 4 a letter (epistle) 3 or the logical plural of this 4 letters (epistles) * ; now quinque litem means 4 fiinf buchstaben/ but quince litem 4 fiinf briefe/ Gastra 4 a camp 3 is originally the pi, of casirum 4 a fort 3 ; duo casira 4 two forts/ bina castra 4 two camps/ Similarly, in
+Russian the word for 4 a watch 3 or 4 clock 3 is easy, formally the pi. of cas 4 hour 3 ; two hours is dva casa 9 but 4 two watches 3 is dvoe casov ; with higher numerals stuk 4 pieces 3 is inserted ; dvadtsaf pjatf §tuk 6asov f sto Mule casov 4 25, 100 watches or clocks/
 
 In this connexion we may also notice that when we say my spectacles , his trousers , her scissors , no one can tell whether one pair or more pairs are meant, thus whether the correct translation into other languages would be meine brille, son pantalon, ihre schere , or meine brillen , ses pantalons , ihre scheren. (But when we say 44 he deals in spectacles; the soldiers wore khaki trousers/ 3 etc., the meaning is obviously plural.) The plural forms spectacles , trousers , scissors , in themselves thus from a notional point of view denote a 4 common number. 3
 
@@ -4158,9 +4297,11 @@ MASS-WORDS
 ; As there is no separate grammatical u common-iramber,”
 
 languages must in the case of mass-words choose one of the two existing formal numbers ; either the singular, as in the examples hitherto adduced, or the plural, e.g. victuals , dregs , lees— proceeds, belongings , sweepings — measles , rickets , throes and such colloquial names of unpleasant states of mind as the blues , creeps , sulks , etc.
-In many cases there is some vacillation between the two numbers (coal(s), brain (s), and others), and where one language has a singular, another may have a plural. It is curious that while Southern English and Standard Danish looks upon porridge and gmtl as ! singulars, the same w T ords are in Scotland and Jutland treated as
+In many cases there is some vacillation between the two numbers (coal(s), brain (s), and others), and where one language has a singular, another may have a plural. It is curious that while Southern
+English and Standard Danish looks upon porridge and gmtl as ! singulars, the same w T ords are in Scotland and Jutland treated as
 
-plurals. Corresponding to the E. plurals lees , dregs , German and other languages have singular mass-words : hefe. With immaterial mass-words it is the same : much knowledge must be rendered in German vide Jcenntnisse , in Danish mange kundskaber .
+plurals. Corresponding to the E. plurals lees , dregs , German and other languages have singular mass-words : hefe. With immaterial mass-words it is the same : much knowledge must be rendered in
+German vide Jcenntnisse , in Danish mange kundskaber .
 
 The delimitation of mass-words offers some difficult problems, because many words have several meanings. Some things adapt themselves naturally to different points of view, as seen, for instance, in fruit, hair {much fruit , many fruits : “ shee hath more hair then
 * wit, and more faults then haires” Shakespeare) ; cf. also a little
@@ -4201,7 +4342,8 @@ NUMBER
 
 table-cloth, or a covering for a horse) it is a thing- word and has developed the new plural cloths , while the old plural clothes is now separated from cloth and must be termed a distinct word : a massword with plural form.
 
-A name of a tree, e.g. oah, may be made a mass-word, not only to denote the wood or timber obtained from the tree, but also to denote a mass of growing trees (cf . barley , wheat) : “ oak and beech began to take the place of willow and elm. 55 A corresponding usage is also found in other languages. A related case is seen in the use offish, not only to denote the “ flesh 55 of fish which we eat, but also the living animals as an object for fishing ; this is found in other languages besides English, thus in Danish (fish), Russian (ryba, Asboth, Gramm. 68), Magyar (Simonyi US. 259). In English and Danish this has been one of the causes that have led to the use of the unchanged plural as in many fish , mange fish
+A name of a tree, e.g. oah, may be made a mass-word, not only to denote the wood or timber obtained from the tree, but also to denote a mass of growing trees (cf . barley , wheat) : “ oak and beech began to take the place of willow and elm. 55 A corresponding usage is also found in other languages. A related case is seen in the use offish, not only to denote the “ flesh 55 of fish which we eat, but also the living animals as an object for fishing ; this is found in other languages besides English, thus in Danish (fish), Russian (ryba, Asboth, Gramm. 68), Magyar (Simonyi US. 259). In English and
+Danish this has been one of the causes that have led to the use of the unchanged plural as in many fish , mange fish
 
 Mass-words are often made into names for countables, though languages differ considerably in this respect. Thus in E., but not in Danish, tin is used for a receptacle made of tin (for sardines, etc.).
 In English, bread is only a mass-word, but the corresponding word in many languages is used for what in E. is called a loaf : un pen de pain, un petit pain = a little bread , a small loaf .
@@ -4290,7 +4432,8 @@ tongues” (e.g. Vendryes L 273).
 NUMBER
 
 (3) The singular with the definite article : the dog is vigilant.
-Tims also with a (neuter) adjective in philosophic parlance : the beautiful = 4 everything that is beautiful/ Chaucer said 44 The lyf so short, the craft so long to lerne,” where modern English has no article (Longfellow : Art is long, but life is fleeting) ; Chaucer here agrees with Greek (Hippokrates “ Ho bios brakhus, he de tekhne makre ”), French, Danish and German usage (Wagner in Goethe’s Faust says : 44 Ach gott ! die kunst 1st lang ; Und kurz ist unser leben ”).
+Tims also with a (neuter) adjective in philosophic parlance : the beautiful = 4 everything that is beautiful/ Chaucer said 44 The lyf so short, the craft so long to lerne,” where modern English has no article (Longfellow : Art is long, but life is fleeting) ; Chaucer here agrees with Greek (Hippokrates “ Ho bios brakhus, he de tekhne makre ”), French, Danish and German usage (Wagner in Goethe’s
+Faust says : 44 Ach gott ! die kunst 1st lang ; Und kurz ist unser leben ”).
 
 (4) The plural without any article : dogs are vigilant | old people
 are apt to catch cold | I like oysters.
@@ -4299,7 +4442,8 @@ are apt to catch cold | I like oysters.
 some languages, e.g. Er. les vieillards sont bavards | j’aime les
 huttres .
 
-One and the same generic truth is differently expressed in the G. proverb 44 Ein ungliick kommt nie allein ” and E. 44 Misfortunes never come singly ” (cf. Shakespeare : “ When sorrows come, they come not single spies, But in battalions ”). — Compare also twice a tveek with deux fois la semaine . .
+One and the same generic truth is differently expressed in the
+G. proverb 44 Ein ungliick kommt nie allein ” and E. 44 Misfortunes never come singly ” (cf. Shakespeare : “ When sorrows come, they come not single spies, But in battalions ”). — Compare also twice a tveek with deux fois la semaine . .
 
 With these 44 generic ” expressions we may class the expressions for the 44 indefinite ” or better the 44 generic person 55 :
 
@@ -4309,7 +4453,8 @@ With these 44 generic ” expressions we may class the expressions for the 44 in
 
 (3) The singular with the definite article. French Von , which is now apprehended as a phonetic variant of the simple on.
 
-(4) The plural without any article. Fellows and peogde are often used in such a way that they may be rendered by Fr. on (fellows say, people say = on dit), cf . also the ME. men when followed
+(4) The plural without any article. Fellows and peogde are often used in such a way that they may be rendered by Fr. on
+(fellows say, people say = on dit), cf . also the ME. men when followed
 
 THE GENERIC SINGULAR AND PLURAL 205
 
@@ -4339,7 +4484,10 @@ The existence of a dual is generally (Levy-Bruhl, Meillet) looked upon as a mark
 
 The Greek dual was lost at an early period in the colonies, where the civilization was relatively advanced, while it was kept more tenaciously in continental Greece, e.g. in Lacedaemon, Boeotia, and Attica. In Homer duals are frequent, but they appear to be an artificial archaism used for poetical purposes, especially for the sake of the metre, while the plural is often used in speaking of two even in the same breath as the dual (cp. collocations like ampho hheiras , Od. 8. 135). In Gothic dual forms are found only in the pronouns of the first and second persons and in the corresponding forms of verbs, but these latter are few in number ; and in the other old Gothonic languages only the pronouns ‘ we 5 and 4 ye ’ keep the old distinction, which was later generally given up. (Inversely the duals vift, ju$ have ousted the old plurals ver, fir, in modem Icelandic, and possibly also in Dan. vi, 1.) Isolated traces of the old dual have been found in the forms of a few substantives, such as door (originally the two leaves) and breast, but even in these cases from the oldest times the forms were understood not as duals, but as singulars. The only words which may now b© said to be in the dual are two and both, but it should be noted that the latter when used as a “ conjunction ” is often applied to more than two, as in “ both London, Paris, and Amsterdam ” ; though this is found in many good writers, some grammarians object to it. 1
 
-According to Gauthiot, the dual forms Sanskrit aim, Gr. osse 9 Lithuanian aid do not properly mean ‘the two eyes/ not even ‘ the eye and the other eye/ but / the eye in so far as it is double/ thus mitrd is ‘ Mitra, in so far as he is double/ i.e. Mitra and Varuna, for Varuna is the double of Mitra. Similarly we have Sanskr. dlianl ‘the day and (the night)/ piidrdu ‘ the father and (the mother)/ mdtdrdu ‘ the mother and (the father)/ and then also pit&rdu matdrau ‘ father and mother ’ (both in the dual), and, somewhat differently, Gr. Aiante Teukron te ‘ Aias (dual) and Teukros/ Ugro-Finnic has parallels to most of these constructions, thus both words are put in the plural in combinations like
+According to Gauthiot, the dual forms Sanskrit aim, Gr. osse 9
+Lithuanian aid do not properly mean ‘the two eyes/ not even
+‘ the eye and the other eye/ but / the eye in so far as it is double/ thus mitrd is ‘ Mitra, in so far as he is double/ i.e. Mitra and Varuna, for Varuna is the double of Mitra. Similarly we have Sanskr. dlianl ‘the day and (the night)/ piidrdu ‘ the father and (the mother)/ mdtdrdu ‘ the mother and (the father)/ and then also pit&rdu matdrau ‘ father and mother ’ (both in the dual), and, somewhat differently, Gr. Aiante Teukron te ‘ Aias (dual) and
+Teukros/ Ugro-Finnic has parallels to most of these constructions, thus both words are put in the plural in combinations like
 
 1 Another extension of the dual is seen when the substantive is put in the dual with a number like 52, as in Odyssey 8. 35 Jcourd de dud kai pentekanta (also ib. 48, attraction).
 
@@ -4378,7 +4526,8 @@ There seems to be a strong tendency everywhere to use the singular form of the v
 
 NUMBER IN SECONDARY WORDS 209
 
-when the verb precedes the subject ; the reason may often be that at the moment of his uttering the verb the speaker has not made up his mind what words are to follow. From OE I may quote 44 Eac waes gesewen on tSsem wage atifred ealle da heargas,” from Shakespeare “ that spirit upon whose weal depends and rests The lives of many.” This is particularly frequent with there is (Thackeray : there's some things I can’t resist). It is the same in other languages. In literary Danish it was the rale to have der er with a plural subject at the time when ere was the form otherwise always required when the subject was in the plural. Similarly very often in Italian (“ in teatro c’era quattro o sei person© ”). The same tendency to use the singular when the verb precedes is seen in the same language when Evviva is used with a plural subject (Rovetta ;
+when the verb precedes the subject ; the reason may often be that at the moment of his uttering the verb the speaker has not made up his mind what words are to follow. From OE I may quote
+44 Eac waes gesewen on tSsem wage atifred ealle da heargas,” from Shakespeare “ that spirit upon whose weal depends and rests The lives of many.” This is particularly frequent with there is (Thackeray : there's some things I can’t resist). It is the same in other languages. In literary Danish it was the rale to have der er with a plural subject at the time when ere was the form otherwise always required when the subject was in the plural. Similarly very often in Italian (“ in teatro c’era quattro o sei person© ”). The same tendency to use the singular when the verb precedes is seen in the same language when Evviva is used with a plural subject (Rovetta ;
 Evviva le bionde al potere !)
 
 Those languages which have kept the old rule of concord in secondary words are very often thereby involved in difficulties, and grammars have to give more or less intricate rales which are not always observed in ordinary life — even by the “ best writers.”
@@ -4419,7 +4568,8 @@ PLURAL OF THE VERBAL IDEA
 his mother for hours | he talked of his mother over and over
 again, etc.
 
-Having mentioned the plural of such verbal substantives as walk shot, kiss, we may remind the reader of the other kind of “nexus substantives/’ those containing a predicative, such as stupidity, kindness, folly. These also may be put in the plural, though, as remarked above, they are then changed from masswords into countables (as they are indeed when the singular is used with the indefinite article : a stupidity = 6 a stupid act, an instance of being stupid ’).
+Having mentioned the plural of such verbal substantives as walk shot, kiss, we may remind the reader of the other kind of
+“nexus substantives/’ those containing a predicative, such as stupidity, kindness, folly. These also may be put in the plural, though, as remarked above, they are then changed from masswords into countables (as they are indeed when the singular is used with the indefinite article : a stupidity = 6 a stupid act, an instance of being stupid ’).
 
 Adverbs, of course, have no distinct number, the only exceptions being such adverbs as twice, thrice, often, which may be said to be plurals of once because logically these adverbs are equivalent to ‘ two times, three times, many times ’ ; the plural idea thus refers to the substantival idea contained in the subjimct, just as in group subjuncts like “ at two (three, many) places.” Similarly the groups now and then, here and there may be said to contain a plural idea, as they signify the same thing as 4 at various times, at various places,’ but this, of course, does not affect the truth of the general assertion that the notion of number is inapplicable to adverbs.
 
@@ -4446,7 +4596,8 @@ Pronouns.
 
 Definitions.
 
-In the NED 44 person ” as used in grammar is defined as follows : 44 Each of the three classes of personal pronouns, and corresponding distinctions in verbs, denoting or indicating respectively the person speaking (first person), the person spoken to (second person ), and the person or thing spoken of (third person)” But though the same definition is found in other good dictionaries and in most grammars, it is evidently wrong, for when I say 44 I am ill 55 or 44 you must go ” it is undoubtedly 44 1 ” and 44 you ” that are spoken of ; the real contrast thus is between (1) the speaker, (2) spoken to, and (3) neither speaker nor spoken to. In the first person one speaks of oneself, in the second of the person to whom the speech is addressed, and in the third of neither.
+In the NED 44 person ” as used in grammar is defined as follows : 44 Each of the three classes of personal pronouns, and corresponding distinctions in verbs, denoting or indicating respectively the person speaking (first person), the person spoken to (second person ), and the person or thing spoken of (third person)” But though the same definition is found in other good dictionaries and in most grammars, it is evidently wrong, for when I say 44 I am ill 55 or 44 you must go ” it is undoubtedly 44 1 ” and 44 you ” that are spoken of ; the real contrast thus is between (1) the speaker,
+(2) spoken to, and (3) neither speaker nor spoken to. In the first person one speaks of oneself, in the second of the person to whom the speech is addressed, and in the third of neither.
 
 Further, it is important to remember that in this use the word 44 person ” qualified with one of the first three ordinals means something quite different from the ordinary signification of 44 person ” and does not imply 44 personality ” as a human or rational being ; 44 the horse runs ” and 44 the sun shines ” are in the third person ; and if in a fable we make the horse say 44 1 run ” or the sun say 44 1 shine/’ both sentences are in the first person. This use of the word 44 person,” which goes back to Latin grammarians and through them to Greek (prosopon) is one of the many inconveniences of traditional grammatical terminology which are too firmly rooted to be now abolished, however strange it may be to an unsophisticated mind to be taught that 44 impersonal verbs ” are always put in the 44 third person ” : pluit, it rains. Some people have objected to the inclusion of a pronoun like it among 44 personal pronouns,” but the inclusion is justified if we take the expression 44 personal pronoun ” to mean pronoun indicating person in the sense here mentioned. But when we come to speak of the distinction between the two interrogative pronouns who and what, and find that the former refers to persons and the latter to anything
 
@@ -4458,7 +4609,8 @@ that is not a person, we might feel inclined to call who a personal pronoun, —
 
 It is a simple consequence of the definition that the first person, strictly speaking, is found in the singular only ; 1 in a preceding chapter (p. 192) mention has already been made of the fact that the so-called first person plural “ we 55 is really “ I + someone else or some others,” and in some works dealing with Amerindian languages the figures \ and l are conveniently used to designate “ we ” according as the others that are added to “ I ” are of the second or third persons respectively.
 
-For the curiosity of the matter I may quote here a sentence to illustrate the emotional value of the three persons. “ With Ruskin the people are always ‘ You ■ ; with Carlyle they are even farther away, they are ‘ they ’ ; but with Morris the people are always ‘ We 5 ” (William Morris , by Bruce Glacier).
+For the curiosity of the matter I may quote here a sentence to illustrate the emotional value of the three persons. “ With
+Ruskin the people are always ‘ You ■ ; with Carlyle they are even farther away, they are ‘ they ’ ; but with Morris the people are always ‘ We 5 ” (William Morris , by Bruce Glacier).
 
 In many languages the distinction between the three persons is found not only in pronouns, but in verbs as well, thus in Latin (amo, amas , amat), Italian, Hebrew, Finnish, etc. In such languages many sentences have no explicit indication of the subject, and ego amo, tu amas is at first said only when it is necessary or desirable to lay special stress on the idea “ I, thou.” In course of time, however, it became more and more usual to add the pronoun even when no special emphasis was intended, and this paved the way for the gradual obscuration of the sound of the personal endings in the verbs, as these became more and more superfluous for the right understanding of the sentences. Thus in Fr. fame, tu aimes, il aime , je veux, tu veux, il veut, je vis, tu vis, il vit are identical in sound. In English we have the same form in I can , you can, he can, I saw, you saw, he saw, and even in the plural we can , you can , they can, we saw, you saw, they saw — phonetic and analogical levellings have gone hand in hand to wipe out old personal distinctions. These, however, have not disappeared entirely, survivals being found in Fr. f an, tu as, il a, nous avons, vous avez, ils ont, and in E. I go, he goes , and generally in the third person singular of the present tense. In modem Danish all these distinctions have disappeared : jeg ser, du ser, han ser, vi ser, I ser , de ser, and so in all verbs and all tenses, exactly as in Chinese and some other languages. This must be considered the ideal or logical state of language, as the distinction rightly belongs to the primary idea only and need not be repeated in secondary words.
 
@@ -4475,7 +4627,8 @@ Any imperative (and we might add, any vocative) is virtually in the second perso
 
 The local adverb corresponding to the first person is here, and where we have two adverbs for 4 not-here, 5 as in northern English dialects there and yonder (yon, yond), we might say that there corresponds to the second, and yonder to the third person ; 1 but very often there is only one adverb for both ideas, as in Standard English there (yonder being obsolete). The connexion between the first person and 4 here 5 is seen in Italian, where the adverb ci 4 here 5 is used very extensively as a pronoun of the first person plural in the oblique cases instead of ni 4 us. 5 In German we have the two adverbs of movement, hin for a movement towards, and her for a movement away from, the speaker.
 
-In his pamphlet Les Langues Ouralo-AMatques (Bruxelles, 1893), W. Bang thinks it incontestable that the human mind before having the conception of 44 1 55 and 44 thou 55 had that of 44 here 55 and 44 there. 55 He therefore sets up two classes of pronominal elements, one for here, I, now, elements beginning with n-, and another for not~I, there, elements beginning with t-, d-, s n - ; this again falls into two sub-classes :
+In his pamphlet Les Langues Ouralo-AMatques (Bruxelles, 1893),
+W. Bang thinks it incontestable that the human mind before having the conception of 44 1 55 and 44 thou 55 had that of 44 here 55 and 44 there. 55 He therefore sets up two classes of pronominal elements, one for here, I, now, elements beginning with n-, and another for not~I, there, elements beginning with t-, d-, s n - ; this again falls into two sub-classes :
 
 44 (a) la personne la plus rapprochee, Ik, toi, naguere, tout a Fheure,
 
@@ -4485,17 +4638,20 @@ DEFINITION'S 215
 
 (6) la personne la plus ©Soignee, Bt-bas, lui, autrefois, plus taid”
 
-I mention this as an interesting view, though in this volume I generally keep aloof from speculations about primitive grammar and the origin of grammatical elements.
+I mention this as an interesting view, though in this volume
+I generally keep aloof from speculations about primitive grammar and the origin of grammatical elements.
 
 Common and Generic Person.
 
 We have seen above (p. 198) that it is, or would be, convenient In some cases to have a form for a 4 4 common number ” ; in the same way the want of a 44 common person ” is also sometimes felt.
-As already remarked, we is really a case in point, as it stands for 44 1 and you ” or 44 I and someone else,” and the plural you, ye also often stands for 44 thou and someone else 57 and thus combines the second and third persons. But this does not cover the instances in which the two persons are not joined by means of and, but separated, for instance, by a disjunctive conjunction. Here we have considerable difficulties in those languages which distinguish persons in their verbs : 64 either you or I are (or am or is ?) wrong ” ; see the examples given in Language , p. 335 f. Note also the use of our in 44 Clive and I went each to our habitation” (Thackeray, Newc. 297), where it would also be possible to say : 44 . . . each to his home,” and where Danish certainly would use its reflexive pronoun of the third person : “C. og jeg gik hver til sit hjem ” (cp. 44 vi tog hver sin hat ”), but a common-person form would be more logical.
+As already remarked, we is really a case in point, as it stands for 44 1 and you ” or 44 I and someone else,” and the plural you, ye also often stands for 44 thou and someone else 57 and thus combines the second and third persons. But this does not cover the instances in which the two persons are not joined by means of and, but separated, for instance, by a disjunctive conjunction. Here we have considerable difficulties in those languages which distinguish persons in their verbs : 64 either you or I are (or am or is ?) wrong ” ; see the examples given in Language , p. 335 f. Note also the use of our in 44 Clive and I went each to our habitation” (Thackeray,
+Newc. 297), where it would also be possible to say : 44 . . . each to his home,” and where Danish certainly would use its reflexive pronoun of the third person : “C. og jeg gik hver til sit hjem ” (cp. 44 vi tog hver sin hat ”), but a common-person form would be more logical.
 
 A curious case in which a common-person form would have solved the difficulty is mentioned by Waekernagel (VS 107) :
 Uter meruistis calf am (Plautus) 4 which of you two has deserved blame ? 7 — liter w r ould require the third person singular, but the verb is put in the second person plural because two men are addressed.
 
-As a 44 common person ” in a still wider sense may he considered what I should like to call the 44 generic person ” as in Fr. on. In the chapter on number (p. 204) I have already considered the use in this sense of the generic singular and plural with or without the article in various languages, and in the chapter on the relation between subject and object I have spoken of the development of It. si and its construction (p. 161) ; this is the place to point out that for this notional 44 all-persons 77 or 44 no-person ” each of the three grammatical persons is, as a matter of fact, found in actual language :
+As a 44 common person ” in a still wider sense may he considered what I should like to call the 44 generic person ” as in Fr. on. In the chapter on number (p. 204) I have already considered the use in this sense of the generic singular and plural with or without the article in various languages, and in the chapter on the relation between subject and object I have spoken of the development of
+It. si and its construction (p. 161) ; this is the place to point out that for this notional 44 all-persons 77 or 44 no-person ” each of the three grammatical persons is, as a matter of fact, found in actual language :
 
 (1) as we know = comme on sait,
 
@@ -4533,9 +4689,13 @@ inharmonious, and that therefore the form" nous on has been preferred as more sa
 
 Motional and Grammatical Person.
 
-In the vast majority of cases there is complete agreement between notional and grammatical person, i.e. the pronoun “ I ” and the corresponding verbal forms are used where the speaker really speaks of himself, and so with the other persons. Still, deviations are by no means rare ; servility, deference, or simply politeness, may make the speaker avoid the direct mention of his own personality, and thus we may have such third -person substitutes for 54 1 ” as your humble servant *, c£. Spanish “ Disponga V,, caballero, de este su servidor ” In languages of the east tins is carried to an extreme, and words meaning originally 4 slave * or 4 subject 9 or 4 servant s have become the normal expressions for “I” (see, e.g., Fr, Muller, Gr. II, 2. 121). In Western Europe, with its greater self-assertion, such expressions are chiefly used in jocular speech, thus E. yours truly (from the subscription in letters), this child (vulgarly this baby). A distinctively self-assertive jocular substitute for “I” is number one. Some writers avoid the mention of 44 I ” as much as possible by using passive constructions, etc., and when such devices are not possible, they say the author , the (present) writer , or the reviewer. A famous example of self-effacement in order to produce the impression of absolute objectivity is Caesar, who in his commentaries throughout uses Caesar instead of the first pronoun. But it is, of course, different when the same trick of using one’s own name instead of the personal pronoun is used by Marlowe’s Faustus or Shakespeare’s Julius Caesar or Cordelia or Richard II, or Lessing’s Saladin, or Oehlenschlager’s Hakon (many examples from German, Old Norse, Greek, etc,, in Grimm’s Personenwechsel , 7 ff.). In some cases this may be a kind of introduction of oneself to the audience, but generally it is the outcome of pride or haughtiness. Still another ease is found when grown-up people in talking to small children say “ papa ” or 46 Aunt Mary ” instead of 44 1 ” in order to be more easily understood. 1 , .
+In the vast majority of cases there is complete agreement between notional and grammatical person, i.e. the pronoun “ I ” and the corresponding verbal forms are used where the speaker really speaks of himself, and so with the other persons. Still, deviations are by no means rare ; servility, deference, or simply politeness, may make the speaker avoid the direct mention of his own personality, and thus we may have such third -person substitutes for 54 1 ” as your humble servant *, c£. Spanish “ Disponga V,, caballero, de este su servidor ” In languages of the east tins is carried to an extreme, and words meaning originally 4 slave * or 4 subject 9 or 4 servant s have become the normal expressions for “I” (see, e.g., Fr, Muller, Gr. II, 2. 121). In Western Europe, with its greater self-assertion, such expressions are chiefly used in jocular speech, thus E. yours truly (from the subscription in letters), this child (vulgarly this baby). A distinctively self-assertive jocular substitute for “I” is number one. Some writers avoid the mention of 44 I ” as much as possible by using passive constructions, etc., and when such devices are not possible, they say the author , the (present) writer , or the reviewer. A famous example of self-effacement in order to produce the impression of absolute objectivity is Caesar, who in his commentaries throughout uses
+Caesar instead of the first pronoun. But it is, of course, different when the same trick of using one’s own name instead of the personal pronoun is used by Marlowe’s Faustus or Shakespeare’s Julius
+Caesar or Cordelia or Richard II, or Lessing’s Saladin, or Oehlenschlager’s Hakon (many examples from German, Old Norse, Greek, etc,, in Grimm’s Personenwechsel , 7 ff.). In some cases this may be a kind of introduction of oneself to the audience, but generally it is the outcome of pride or haughtiness. Still another ease is found when grown-up people in talking to small children say
+“ papa ” or 46 Aunt Mary ” instead of 44 1 ” in order to be more easily understood. 1 , .
 
-Present company may sometimes be used instead of we,” “ us ” ; 44 You fancy yourself above present company.”
+Present company may sometimes be used instead of we,”
+“ us ” ; 44 You fancy yourself above present company.”
 
 Among substitutes for notional second person I shall first mention the paternal we, often used by teachers and doctors
 
@@ -4545,10 +4705,13 @@ Among substitutes for notional second person I shall first mention the paternal 
 
 PERSON
 
-(“ Well, and how are we to-day ? ”) and denoting kindness through identifying the interests of speaker and hearer. This seems to be common in many countries, e.g. in Denmark, in Germany (Grimm, Personenwechsel , 19), in Prance (Bourget, Disc. 94 “ He bien, nous deviendrons un grand savant comme le pere V’ \ Maupassant, Fort c. 1. m. 224 “ Oui, nous avons de Fanemie, des troubles nerveux ”• — immediately followed by vous). The usual tinge of protection in this we is absent from the frequent Danish 6< Jeg skal sige os ” (Let me tel! you).
+(“ Well, and how are we to-day ? ”) and denoting kindness through identifying the interests of speaker and hearer. This seems to be common in many countries, e.g. in Denmark, in Germany (Grimm,
+Personenwechsel , 19), in Prance (Bourget, Disc. 94 “ He bien, nous deviendrons un grand savant comme le pere V’ \ Maupassant,
+Fort c. 1. m. 224 “ Oui, nous avons de Fanemie, des troubles nerveux ”• — immediately followed by vous). The usual tinge of protection in this we is absent from the frequent Danish 6< Jeg skal sige os ” (Let me tel! you).
 
 Next we have the deferential substitutes consisting of a possessive pronoun and the name of a quality : your highness ( = you that are so high), your excellency , your Majesty , your Lordship , etc. It is well known that in Spanish vuestra merced ‘ your grace/ shortened into listed, has become the usual polite word for 4 you.’
-In French, Monsieur , Madame , Mademoiselle may be used instead of vous {Monsieur disire t etc.). In countries in which great stress is laid upon titles the simple and natural personal pronouns have often to give way to such expressions as abound in German and Swedish : “ Was wunscht (wunschen) der herr lieutenant ? ”
+In French, Monsieur , Madame , Mademoiselle may be used instead of vous {Monsieur disire t etc.). In countries in which great stress is laid upon titles the simple and natural personal pronouns have often to give way to such expressions as abound in German and
+Swedish : “ Was wunscht (wunschen) der herr lieutenant ? ”
 
 “ Barf ich dem gnadigen fraulein etwas wein einschenken ? ” etc.
 In Sweden it is not easy to carry on a polite conversation with a person whose title one is ignorant of or happens to have forgotten ; and I am sorry to say that my own countrymen of late years have begun more and more to imitate their neighbours to the South and to the East in this respect, and to ask “ Hvad mener professoren ? ” instead of “ Hvad mener De ? ”
@@ -4561,7 +4724,8 @@ There is a different use of the third person for a notional second person which 
 
 NOTIONAL AND GRAMMATICAL PERSON 219
 
-who says to Marchbanks : “ Poor boy ! have I been cruel ? Did I make it slice nasty little red onions ? ”
+who says to Marchbanks : “ Poor boy ! have I been cruel ? Did
+I make it slice nasty little red onions ? ”
 
 With the English possessive compounds with self ( myself , yourself) we have a conflict between the grammatical person (third) and the notional person (first, second) ; the verb is generally made to agree with the notional person {myself am, yourself are), though occasionally the third person is used (Shakespeare sometimes has my self hath , thy self is, etc.).
 
@@ -4597,25 +4761,32 @@ In English the auxiliary shall (should) is often used in reported speech to show
 
 PERSON
 
-he should soon recover ” — contrast with this the continuation “ but the Doctor knew that he would die.”
+he should soon recover ” — contrast with this the continuation
+“ but the Doctor knew that he would die.”
 
 There is a rather unusual case of a shifted personal (possessive) pronoun in the Merchant of Venice (II. 8. 23) : Shylock exclaims “ My stones, my daughter, my ducats,” and when the street-boys mimic him, this is reported : “ Why all the boyes in Venice follow him, Crying Ms stones, his daughter, and his ducats.” Here the direct speech would be more natural. In Icelandic sagas it is quite usual to find that the beginning of a reported speech only is shifted, and that after one sentence the rest is given in the exact form in which the speech had been made.
 
 Fourth Person.
 
-Should we recognize a fourth person by the side of the third % TMs was the opinion of Rask (Vejledning 1811, 96, Prisskr. 1818, 241), who said that in “ he beats him ” him is in the fourth, while in “ he beats himself ” himself is in the third person like the subject.
+Should we recognize a fourth person by the side of the third %
+TMs was the opinion of Rask (Vejledning 1811, 96, Prisskr. 1818, 241), who said that in “ he beats him ” him is in the fourth, while in “ he beats himself ” himself is in the third person like the subject.
 (Inversely, Thalbitzer, in Handbook of American Ind. Lang. 1021, denotes by <c fourth person ” the reflexive.) Yet it is easy to see that if we accept the definition of “ person ” given above, both these are in the tMrd person, and that no fourth “ person ” is thinkable, however true it is that the same pronoun or verbal form (in the third person) may refer to different beings or things, in the same or in successive sentences.
 
-Some Amerindian languages have very subtle distinctions, see Uhlenbeck, Grammatische onderscheidingen in het Algonkinsch (Akad. van Wetenseh., Amsterdam, 1909) : in CMppeway the first time a third person is mentioned tMs is not especially marked, but the subordinate second tertia persona, also called obviativus , is marked by a suffix -n, and the third tertia persona (called super - obviativus , by Uhlenbeck suhobviativus) by the suffix -ini. In “ Joseph took the boy and his mother ” the boy is the second, and his mother the third tertia persona, and it is exactly indicated whether his refers to Joseph or to the boy. This makes Brinton (Essays of an Americanist, Philadelphia, 1890, 324) regret the poverty of English, where the sentence “John told Robert’s son that he must help Mm ” is capable of six different meanings wMch in CMppeway would be carefully distinguished. Nevertheless, it must be said that nearly always the meaning of such pronouns as he and Ms -will be made sufficiently clear by the situation and context, even in such sentences as these (Alford) : “ Jack was very respectful to Tom, and always took off his hat when he met him.”
+Some Amerindian languages have very subtle distinctions, see
+Uhlenbeck, Grammatische onderscheidingen in het Algonkinsch
+(Akad. van Wetenseh., Amsterdam, 1909) : in CMppeway the first time a third person is mentioned tMs is not especially marked, but the subordinate second tertia persona, also called obviativus , is marked by a suffix -n, and the third tertia persona (called super - obviativus , by Uhlenbeck suhobviativus) by the suffix -ini. In “ Joseph took the boy and his mother ” the boy is the second, and his mother the third tertia persona, and it is exactly indicated whether his refers to Joseph or to the boy. This makes Brinton (Essays of an Americanist, Philadelphia, 1890, 324) regret the poverty of English, where the sentence “John told Robert’s son that he must help Mm ” is capable of six different meanings wMch in
+CMppeway would be carefully distinguished. Nevertheless, it must be said that nearly always the meaning of such pronouns as he and Ms -will be made sufficiently clear by the situation and context, even in such sentences as these (Alford) : “ Jack was very respectful to Tom, and always took off his hat when he met him.”
 “Jack was very rude to Tom, and always knocked off Ms hat when he met him.” Sully relates how a little girl of five was much
 
 FOURTH PERSON 221
 
-puzzled by the old hymn : “ And Satan trembles when he sees The weakest saint upon his knees.”—’ 14 Whatever, she asked, did they want to sit on Satan’s knees for ? ”
+puzzled by the old hymn : “ And Satan trembles when he sees
+The weakest saint upon his knees.”—’ 14 Whatever, she asked, did they want to sit on Satan’s knees for ? ”
 
 Note also the fun that was made of the Kaiser’s telegram (1914) to the Crown Princess : “ Freue micli init dir fiber Wilhelm’s ersten sieg. Wie herrlich hat Gott ihm zu seite gestanden. Ihm sei dank und ehre. Ich habe ihm eisernes kreuz zweiter und erster klasse verlielien.”
 
-In the spoken language extra stress serves in many cases to remove any ambiguity and to show who is meant. In John Stuart Mill’s Essay on Poetry we read : “ Shelley is the very reverse of all this. Where Wordsworth is strong, he is weak ; where Wordsworth is weak, he is strong.” This makes nonsense if read with unstressed he, for that would mean Wordsworth, but it gives perfect sense if read with stressed he, which then comes to mean Shelley ; it might even be readily understood if after stressing the first he we substitute a weak he for the second Wordsworth, This clarifying stress is indicated by the italicizing of they in Lamb’s sentence :
+In the spoken language extra stress serves in many cases to remove any ambiguity and to show who is meant. In John Stuart
+Mill’s Essay on Poetry we read : “ Shelley is the very reverse of all this. Where Wordsworth is strong, he is weak ; where Wordsworth is weak, he is strong.” This makes nonsense if read with unstressed he, for that would mean Wordsworth, but it gives perfect sense if read with stressed he, which then comes to mean Shelley ; it might even be readily understood if after stressing the first he we substitute a weak he for the second Wordsworth, This clarifying stress is indicated by the italicizing of they in Lamb’s sentence :
 “Children love to listen to stories about their elders, when they were children.” In Somersetshire dialect Bill cut's vinger means 4 his own,’ Bill cut ees vinger means 4 the other person’s/
 
 Reflexive and Reciprocal Pronouns*
@@ -4654,7 +4825,8 @@ REFLEXIVE AND RECIPROCAL PRONOUNS 228
 
 the old Gothonic languages, e.g. Gothic Lk 6. 18 qemun hailjan
 sit sauJite seinaizo ‘ they came to be healed of their diseases J |
-Mk 15. 29 wiyondans haubida seina 6 shaking their heads/ The OE, poetical sin is found corresponding to c his ’ and 6 her/ hut only rarely referring to a plural subject, and the pronoun seems to have disappeared pretty early from ordinary conversational language. ON sinn may refer to plural as well as to singular subjects ; this use is still found in Norwegian : de vaster sine 'hander ‘ they wash their hands/ and in Swedish.
+Mk 15. 29 wiyondans haubida seina 6 shaking their heads/ The
+OE, poetical sin is found corresponding to c his ’ and 6 her/ hut only rarely referring to a plural subject, and the pronoun seems to have disappeared pretty early from ordinary conversational language. ON sinn may refer to plural as well as to singular subjects ; this use is still found in Norwegian : de vaster sine 'hander ‘ they wash their hands/ and in Swedish.
 
 (3) But in Danish sin is used only with a subject in the singular : han (hun) vaster sine Jicender ; de vaster deres Jicender.
 
@@ -4714,7 +4886,8 @@ CHAPTER XVII
 
 SEX AND GENDER
 
-Various Languages. Aryan Gender. Sex. Common Sex. Animat© and Inanimate. Conceptional Neuter,
+Various Languages. Aryan Gender. Sex. Common Sex. Animat© and
+Inanimate. Conceptional Neuter,
 
 Farious Languages.
 
@@ -4750,7 +4923,8 @@ There is a sevenfold division of parts of the human body, but this division is t
 
 Algonkin languages have a distinction between animate and inanimate, though the distribution presents many points that to us appear strange, as when parts of the human body are generally looked upon as inanimate, while various parts of the bodies of animals are reckoned among animate things. (See J. P. B. Josselin de Jong, Be W aardeeringsonderscheiding van Levend en Levenloos , Leiden, 1913, which compares this system and the Aryan genders, and discusses the theories advanced about the origin of the latter.)
 
-In Hamitic languages we have a partition into two classes, one comprising names of persons, of big or important things, and of males, and the other those of things, small things, and females, sometimes with the curious rule that words of the first class in the plural belong to the second class, and vice versa. By interchange of the same prefixes we thus turn man into small man, brother into sister, and he-dog into bitch or small dog ; in Bedauyo undo 4 excrement ’ is masculine of a horse, ox, or camel, feminine of smaller animals. A woman’s breast is masculine, a man’s (because smaller), feminine. (Meinhof, Spr. der Eamiten , 23, and passim ; Die mod. sprachforsch . in Afrika , 134 S.)
+In Hamitic languages we have a partition into two classes, one comprising names of persons, of big or important things, and of males, and the other those of things, small things, and females, sometimes with the curious rule that words of the first class in the plural belong to the second class, and vice versa. By interchange of the same prefixes we thus turn man into small man, brother into sister, and he-dog into bitch or small dog ; in Bedauyo undo 4 excrement ’ is masculine of a horse, ox, or camel, feminine of smaller animals. A woman’s breast is masculine, a man’s
+(because smaller), feminine. (Meinhof, Spr. der Eamiten , 23, and passim ; Die mod. sprachforsch . in Afrika , 134 S.)
 
 The genders of the Semitic languages are generally considered as most similar to the Aryan genders, though there is no neuter, and though in Semitic even verbal forms are made to agree with the gender (sex) of the subject. Thus Arabic Jcatabta 4 thou (m.) hast written/ Jcaiabti e thou (f.) hast written/ Icataba 4 he has written/ Icatabat 4 she has written/ plural 2. pers. hztabtum (m.), hitabtmna (L), 3. pers. Jcatabu (m.), Jcatabna (1); in the first person no such distinction is found : Jcatabtu 4 1 have written/ Jcatabna 4 we have written. 5 : t ■
 
@@ -4762,7 +4936,8 @@ Our own family of Aryan languages in the earliest historically accessible forms 
 
 SEX AND GENDER
 
-a subdivision of masculine, characterized chiefly by making no distinction between the nominative and the accusative. The distribution of words into these three classes is partly rational, partly irrational. It is rational in so far as many names of male beings are of the masculine gender, many names of females being feminine, and many names of sexless things neuter. But by the side of this we find in some cases names of male beings as feminines or neuters, names of female beings as masculines or neuters, and names of things or ideas without a natural sex as either feminines or masculines. 1 I have spoken about various attempts to explain the origin of this singular system or want of system in Language , p. 391 ff ., 2 3 and of the practical disadvantages of it, ibid. 346 ff. It may be possible to assign reasons why some words have a certain gender ; thus Handel Jakob has recently pointed out (Bulletin de V Acad, polonaise des Sciences, 1919-20, p. 17 ff.) that words meaning 4 earth ’ (Gr Jchthon, Mora, Lat. terra , Slav, ziemia , G. erde) are made £., because the earth is thought of as a mother producing plants, etc. ; similarly names of trees, because these bring forth fruits ; he adduces some Semitic parallels. But the main problem remains, why is this classification extended to all words, even where it is not possible to see any connexion with natural sex ? Why, to take only one instance, is the common Aryan word for 4 foot 9 ( pous , pes, fot, etc.) m., while the various unconnected words for 4 hand * are f. (Jcheir, mantis , handus , ruJca) % Words for 4 table, thought, fruit, thunder/ etc., are in one language m., in another f. It is certainly impossible to find any single governing-principle in this chaos.
+a subdivision of masculine, characterized chiefly by making no distinction between the nominative and the accusative. The distribution of words into these three classes is partly rational, partly irrational. It is rational in so far as many names of male beings are of the masculine gender, many names of females being feminine, and many names of sexless things neuter. But by the side of this we find in some cases names of male beings as feminines or neuters, names of female beings as masculines or neuters, and names of things or ideas without a natural sex as either feminines or masculines. 1 I have spoken about various attempts to explain the origin of this singular system or want of system in Language , p. 391 ff ., 2 3 and of the practical disadvantages of it, ibid. 346 ff. It may be possible to assign reasons why some words have a certain gender ; thus
+Handel Jakob has recently pointed out (Bulletin de V Acad, polonaise des Sciences, 1919-20, p. 17 ff.) that words meaning 4 earth ’ (Gr Jchthon, Mora, Lat. terra , Slav, ziemia , G. erde) are made £., because the earth is thought of as a mother producing plants, etc. ; similarly names of trees, because these bring forth fruits ; he adduces some Semitic parallels. But the main problem remains, why is this classification extended to all words, even where it is not possible to see any connexion with natural sex ? Why, to take only one instance, is the common Aryan word for 4 foot 9 ( pous , pes, fot, etc.) m., while the various unconnected words for 4 hand * are f. (Jcheir, mantis , handus , ruJca) % Words for 4 table, thought, fruit, thunder/ etc., are in one language m., in another f. It is certainly impossible to find any single governing-principle in this chaos.
 
 Gender is shown partly by form, as when in Latin the nom. and acc. are distinguished in rex regem m., lex legem f., while the two cases are identical in regnum n., but it is chiefly a syntactic phenomenon, different forms of adjectives and pronouns being required with the different genders : ille rex bonus est , ilia lex bona est, illud regnum bonum est}
 
@@ -4813,7 +4988,8 @@ It is often desirable, and even necessary, in speaking of living beings to have 
 
 Alb all are men — women and all !
 
-Note also such quotations as the following : Atrabiliar old men, especially old women, hint that they know what they know (Carlyle) j the deification of the Babe. It is not likely that Man — the human male — left to himself would have done this. . . . But to woman it was natural. — The generic singular man sometimes means both sexes (God made the country, and man made the town) and sometimes only one (Man is destined to be a prey to woman), see many quotations MEG II, 5. 4. This is decidedly a defect in the English language, and the tendency recently has been to use unambiguous, if clumsy, expressions like a human being (“ Marriage is not what it was. It’s become a different thing because women have become human beings/* Wells) or the shorter human , pi. humans (frequent in recent books by Galsworthy, W. J/ Locke, Carpenter, and others). Note that the derivatives manly , mannish , manful as well as compounds like man-servant refer to male man, hut manlike and manhood generally to both sexes (manhood suffrage, etc.). The old compound mankind (now stressed on the second syllable) comprises all human beings, but the younger mankind (stressed on the first syllable) is opposed to womankind, (The stress-difference, as made in NED, is not, however, recognized by everybody.)
+Note also such quotations as the following : Atrabiliar old men, especially old women, hint that they know what they know (Carlyle) j the deification of the Babe. It is not likely that Man — the human male — left to himself would have done this. . . . But to woman it was natural. — The generic singular man sometimes means both sexes (God made the country, and man made the town) and sometimes only one (Man is destined to be a prey to woman), see many quotations MEG II, 5. 4. This is decidedly a defect in the English language, and the tendency recently has been to use unambiguous, if clumsy, expressions like a human being
+(“ Marriage is not what it was. It’s become a different thing because women have become human beings/* Wells) or the shorter human , pi. humans (frequent in recent books by Galsworthy, W. J/ Locke, Carpenter, and others). Note that the derivatives manly , mannish , manful as well as compounds like man-servant refer to male man, hut manlike and manhood generally to both sexes (manhood suffrage, etc.). The old compound mankind (now stressed on the second syllable) comprises all human beings, but the younger mankind (stressed on the first syllable) is opposed to womankind, (The stress-difference, as made in NED, is not, however, recognized by everybody.)
 
 282
 
@@ -4842,7 +5018,9 @@ With regard to animals, only those few that have the greatest importance to men 
 
 In pronouns and adjectives, where a common-sex form^ is not available, as it is in somebody , everybody, each, the masculine is most often used, as in Fr, quelqu’nn, chacun, Jean et Marie etaient tres contents d’eux-mimes ; some incongruity is inevitable in sentences like c< Was Maria und Fritz so zueinander zog, war, dass jeder von ihnen am anderen sah, wie er ungliicklich war or “ Dona Perfecta . . . su hermano . . . pasaron unos pocos afios sin que imo y otro se vieran ” (Galdos, D. Perf. 32).
 
-It seems to be of special importance to have a common-sex interrogative pronoun, because in asking “ Who did it \ 5) one does not know beforehand whether it is a he or a she ; hence nmst languages have only one form here (not infrequently a form which has a masculine ending), thus Gr. iis, Goth, hwas (the fern, form hwo given in grammars, probably never occurs as an interrogative primary), OE, hca, E. who, G. wer, Du. wie, Ban. (hvo), hvem, Buss, kto, etc. Exceptions are ON. m. hverr, t hver, m. hvarr, L hv&r and Lat. m. quis, f . qim, but in modem Icelandic the difference has disappeared, at any rate in the nominative (hver, hvor), an in the Romanic languages only the masculine form survives as a common-sex form : It. chi, Fr. qui, Sp. quiin.
+It seems to be of special importance to have a common-sex interrogative pronoun, because in asking “ Who did it \ 5) one does not know beforehand whether it is a he or a she ; hence nmst languages have only one form here (not infrequently a form which has a masculine ending), thus Gr. iis, Goth, hwas (the fern, form hwo given in grammars, probably never occurs as an interrogative primary), OE, hca, E. who, G. wer, Du. wie, Ban. (hvo), hvem,
+Buss, kto, etc. Exceptions are ON. m. hverr, t hver, m. hvarr,
+L hv&r and Lat. m. quis, f . qim, but in modem Icelandic the difference has disappeared, at any rate in the nominative (hver, hvor), an in the Romanic languages only the masculine form survives as a common-sex form : It. chi, Fr. qui, Sp. quiin.
 
 In the personal pronouns for the third person he and she are distinguished in English as in the other languages of our family , when a common-sex pronoun is wanted, he may be use ^/ r n f }e ^ of he or she, but colloquially the pi. they is often used ( Wo o y prevents you, do they ? ” etc., Lang. 347, MEG II, 5. 56). the plural most Gothonic languages have now generalized one form for both sexes (E. they, G. sie, Ban. de, etc.), which is very natural as one has very often to talk of groups of persons of difreren sex.
 Thus also in Russian except in the nom., where oni, one are ep apart. In the Romanic languages the two sexes are kep a Pf r * eglino , elleno ; ellos, elks; Us (eux), dies, except in the a ive . loro, les, lew, and in the Fr. ace. with verbs vies. ON. has separa e forms in the nom. and aec, ; peir, ^(zr ; pd, peer, but no m e dat. : peim ; in the nom. and acc. it has also a separate orm or
@@ -4940,7 +5118,9 @@ Some of the distinctions tabulated on p. 234 are comparatively recent ; thus the
 
 ANIMATE AND INANIMATE ' 237
 
-used as primaries, they are inanimate ; note also the difference in such dictionary definitions as “ Rubber— one who, or that which mbs/ 9 When the prop-word one is anaphorical (i.e. refers to a word mentioned already) it may be either animate or inanimate (this cake . . . the only one I care for), but when it does not in that way refer to a word just mentioned, it is always personal ( 6 the great ones of the earth '). All these things are dealt with in greater detail in MEG, Vol. II, passim.
+used as primaries, they are inanimate ; note also the difference in such dictionary definitions as “ Rubber— one who, or that which mbs/ 9 When the prop-word one is anaphorical (i.e. refers to a word mentioned already) it may be either animate or inanimate
+(this cake . . . the only one I care for), but when it does not in that way refer to a word just mentioned, it is always personal
+( 6 the great ones of the earth '). All these things are dealt with in greater detail in MEG, Vol. II, passim.
 
 It is also worth mentioning that collectives can take the verb in the plural only if they denote living beings ( family , police ), but otherwise always take it in the singular {library, forest). It is also noteworthy that the genitive (in ~s) is extinct except in the case of names of living beings (the man's foot, but the foot of a mountain) — apart from some survivals of set phrases (out of harm's
 way | a boat's length from the ship). 1 * *
@@ -4971,8 +5151,10 @@ In Spanish we have the rule that the object takes the preposition a before it if
 
 hand many animates seem never to have had -a, e.g. pater, G. hum.) '
 
-The distinction between animate (or personal) and inanimate (or impersonal) is sometimes shown indirectly in the way in which some case-forms are allowed to survive while others disappear.
-The dative is more often used in words denoting living beings than with inanimates ; hence the acc. forms found in the oldest English, meo, fee, usic , eowic were early ousted by the dat. me, fe, us, eow (now me, thee , us, you), and somewhat later the old datives hire (her), him, hem (mod. 'em), hwam (whom) displace the old accusatives heo, him, hie, hwane ; them also is a dative. On the other hand, in the neuter it is the old accusatives hit (it), that, what that are preserved at the cost of the datives. Similarly in Dan. the old datives ham, hende, dem, hvem have ousted the accusatives (though it is true that in mig, dig the acc. has outlived the dative) ; in North German wem instead of wen, in Fr. lui, It. lui, lei, loro (when not used with a verb) we see the same tendency, while the acc. has carried the day in G. was, Fr. quoi, etc.
+The distinction between animate (or personal) and inanimate
+(or impersonal) is sometimes shown indirectly in the way in which some case-forms are allowed to survive while others disappear.
+The dative is more often used in words denoting living beings than with inanimates ; hence the acc. forms found in the oldest English, meo, fee, usic , eowic were early ousted by the dat. me, fe, us, eow (now me, thee , us, you), and somewhat later the old datives hire (her), him, hem (mod. 'em), hwam (whom) displace the old accusatives heo, him, hie, hwane ; them also is a dative. On the other hand, in the neuter it is the old accusatives hit (it), that, what that are preserved at the cost of the datives. Similarly in Dan. the old datives ham, hende, dem, hvem have ousted the accusatives
+(though it is true that in mig, dig the acc. has outlived the dative) ; in North German wem instead of wen, in Fr. lui, It. lui, lei, loro (when not used with a verb) we see the same tendency, while the acc. has carried the day in G. was, Fr. quoi, etc.
 
 In substantives the old nominative has sometimes prevailed over the oblique cases in names of living beings, while the inverse is the case in names of inanimates. Thus it has been remarked by Behaghel, Bojunga and Tegner that in the G. ^-declension the old nom. without ~n has held its own in names of living beings only ; hole, erbe, hnabe , while inanimates have generalized the oblique cases : bogen, magen, tropfen. In Swedish similarly the acc. has prevailed over the nom. in words like maga, bdga, strupa, aga , vana, while names of persons have retained and generalized the nom. in -e; gubbe , granne, bonds (Tegner G. 221). Another nom. ending has likewise been preserved in names of persons only : slarver, spjuver, luver (ibid. 225). Old French had a distinction between a nominative and an oblique case ; generally the latter has been generalized, but it has been remarked by Breal (MSL 6.
 170) that all the old nominatives that have been preserved denote
@@ -4984,9 +5166,11 @@ As lifeless things are naturally reputed inferior in value to living beings, and
 
 SEX AND GENDER
 
-from pais, G. fischlein, frdulein, biibchen, mddchen, etc. 1 I suppose that when Italian has so many diminutives in -mo from feminines they were originally not real masculines but neuters : casino, tavolino, ombrellino from casa, tavola , ombrella, also donnino , manino by the side of donnina , manina, and I venture the conjecture that it is the Jame depreciatory neuter that is behind the curious occurrence of some forms in -o for smaller things by the side of words in -a for bigger things : btico 4 a small hole/ coltello 4 a small knife/ by the side of burn, coltella, etc. In the dialects of South-Eastern Jutland some names for young animals, which otherwise in Danish are of the common gender, have become neuter : et Icalv, hvalp, gris, kylling (M. Kristensen, Nydansk, 1906, 57). In Swedish individ is always en if used of a human being, often also of higher animals, but in speaking of a lower animal ett individ is said (Tegner G. 39) ; in Danish it is always neuter as Lat. and 6.
+from pais, G. fischlein, frdulein, biibchen, mddchen, etc. 1 I suppose that when Italian has so many diminutives in -mo from feminines they were originally not real masculines but neuters : casino, tavolino, ombrellino from casa, tavola , ombrella, also donnino , manino by the side of donnina , manina, and I venture the conjecture that it is the Jame depreciatory neuter that is behind the curious occurrence of some forms in -o for smaller things by the side of words in -a for bigger things : btico 4 a small hole/ coltello 4 a small knife/ by the side of burn, coltella, etc. In the dialects of South-Eastern Jutland some names for young animals, which otherwise in Danish are of the common gender, have become neuter : et
+Icalv, hvalp, gris, kylling (M. Kristensen, Nydansk, 1906, 57). In Swedish individ is always en if used of a human being, often also of higher animals, but in speaking of a lower animal ett individ is said (Tegner G. 39) ; in Danish it is always neuter as Lat. and 6.
 
-Here and there we find a tendency to establish a grammatical distinction between thing-words (countables) and mass-words (uncountables) apart from the difference dealt with hi the chapter on Number (XIV, p. 198 £.). In the south-western dialects of England 44 full shapen things ” are referred to as he, acc. en (from OE. hine) and take the pronominal adjuncts theme, thik, while 64 unshapen quantities ” are referred to as it and take this, that : Come
+Here and there we find a tendency to establish a grammatical distinction between thing-words (countables) and mass-words
+(uncountables) apart from the difference dealt with hi the chapter on Number (XIV, p. 198 £.). In the south-western dialects of England 44 full shapen things ” are referred to as he, acc. en (from OE. hine) and take the pronominal adjuncts theme, thik, while 64 unshapen quantities ” are referred to as it and take this, that : Come
 under thedse tree by this water | goo under thik tree, an tit on that
 grass (Barnes, Dorset Gr. 20, Ellis EEF. 5. 85, Wright, Dial. Gr . § 393, 416 fL). In other languages there is a tendency to use the neuter gender preferably with mass-words, thus G. das gift, das kies 4 poison, gravel * has taken or is taking the place of the older die gift, der kies . In the same way we have now in Danish stmet for older simen 4 dust.’ But in Danish this is carried further.
 Neuter forms of adjuncts are used to indicate quantity with masswords even where these in other respects are of the common gender.
@@ -5003,7 +5187,8 @@ Conceptiona! Neuter. :
 Before concluding this chapter on gender we still have to consider something which for want of a better name I propose to term C£ the conceptional neuter/’ It might be said to be the reai or notional or universal neuter in opposition to the specified or concrete neuter winch we have when in English we refer to a previously mentioned house or worm, etc., as it, and to the arbitrary neuter which we have when in German we refer to a previously mentioned haus or mddchen as es because the word happens to be of the neuter gender. It will appear from the following paragraphs that there are certain natural or notional functions for a neuter gender to fulfil, even though in many languages, which have not otherwise a neuter gender, there is nothing but a few pronominal forms to show the existence of this neuter in their grammatical system.
 
 The first application of this unspecified or conceptional neuter is seen in such sentences as E. it mins, G. es regnet, Dan. det regner, Fr. il pleut (colloquially ga pleut), further it snows, thunders, etc., where it is difficult or impossible to define what it stands for : the whole situation of the atmosphere, if you like, but at any rat© something thought of as definite in the same way as we use the definite article in “ the weather is fine ■■ or ££ the day is bright.”
-Many languages here have no pronoun, Lat. pluit, It. piove, etc., and Brugmann and others see in the use of it a purely grammatical device, called forth by the habit of always having an express subject (he comes, il vient , where Lat. or It. has often merely the verbal form venit, viene). There is undoubtedly much truth in this consideration, but it does not give the whole truth, and Grimm (W orierbuch) is not wholly wrong when he speaks of ££ das geisterhafte, gespenstige, unsichtbare, ungeheure ” as expressed in the ££ impersonals ” ; Spitzer uses the expression ££ das grosse neutrum der natur,” and thinks that this it is just as much an outcome of man’s mythopoetic imagination as Juppiter tonat. 1 I may here adduce on the one hand the following bit of conversation from one of Bennett’s novels : <£ It only began to rain in earnest just as we got to the gate. Very thoughtful of it, I'm sure ! ” and on the other hand, from a totally different sphere, Brownings use of That with a capital letter as a synonym for God : <£ Rejoice we are allied To That which doth provide And not partake, effect and not receive ! ” (Rabbi Ben Ezra) and Hardy’s similar use of It :
+Many languages here have no pronoun, Lat. pluit, It. piove, etc., and Brugmann and others see in the use of it a purely grammatical device, called forth by the habit of always having an express subject (he comes, il vient , where Lat. or It. has often merely the verbal form venit, viene). There is undoubtedly much truth in this consideration, but it does not give the whole truth, and Grimm
+(W orierbuch) is not wholly wrong when he speaks of ££ das geisterhafte, gespenstige, unsichtbare, ungeheure ” as expressed in the ££ impersonals ” ; Spitzer uses the expression ££ das grosse neutrum der natur,” and thinks that this it is just as much an outcome of man’s mythopoetic imagination as Juppiter tonat. 1 I may here adduce on the one hand the following bit of conversation from one of Bennett’s novels : <£ It only began to rain in earnest just as we got to the gate. Very thoughtful of it, I'm sure ! ” and on the other hand, from a totally different sphere, Brownings use of That with a capital letter as a synonym for God : <£ Rejoice we are allied To That which doth provide And not partake, effect and not receive ! ” (Rabbi Ben Ezra) and Hardy’s similar use of It :
 
 1 In an article “ Das synthetische unci das symbolisehe neutralpronomen in franzcsischen *’ In Idealistische neuphilologie. Festschrift fur Karl Vossler
 1922. The great neuter of Nature is seen also (without any pronoun) in
@@ -5013,7 +5198,8 @@ Russian oica deremm uhilo ‘it killed my father with a tree, my father was stru
 
 SEX AND GENDER
 
-“ Why doth It so and so, and ever so, This viewless, voiceless Turner of the Wheel ? ” which he justifies by saying that “ the abandonment of the masculine pronoun in allusion to the First or Fundamental Energy seemed a necessary and logical consequence of the long abandonment by thinkers of the anthropomorphic conception of the same 55 (The Dynasts).
+“ Why doth It so and so, and ever so, This viewless, voiceless
+Turner of the Wheel ? ” which he justifies by saying that “ the abandonment of the masculine pronoun in allusion to the First or Fundamental Energy seemed a necessary and logical consequence of the long abandonment by thinkers of the anthropomorphic conception of the same 55 (The Dynasts).
 
 I find the same unspecified or conceptional it (though not the great neuter of Nature) as an object in idiomatic combinations
 like to lord it j you are going it ! \ we am walk it perfectly well | lei
@@ -5059,7 +5245,8 @@ Indication of Distance. Secondaries and Tertiaries.
 
 Comparative and Superlative.
 
-If all ordinary grammars we are taught that there are three “ degrees of comparison,”
+If all ordinary grammars we are taught that there are three
+“ degrees of comparison,”
 
 1. positive : old dangerously
 
@@ -5086,7 +5273,8 @@ A is older than the other boys, or
 A is the oldest boy (i the oldest of, or among , all the boys).
 
 In both cases A is compared with B, C, and D ; but the result is in the former case given with regard to these three (the other boys), in the latter with regard to all the boys, himself included .
-The comparative must thus be supplemented by a member (expressed or understood), added by means of than and different from the object compared, hence the frequent use of the word other . This kind of supplement is not possible in the case of a superlative, which, on the other hand, is often followed by of or among all. But as both forms really express the same idea, we should not be surprised to find a rather frequent confusion, resulting in such blendings as the best of all others; see, e.g., a king, whose memory of all others we most adore (Bacon) j parents are the last of all others to be trusted with the education of their own children (Swift).
+The comparative must thus be supplemented by a member
+(expressed or understood), added by means of than and different from the object compared, hence the frequent use of the word other . This kind of supplement is not possible in the case of a superlative, which, on the other hand, is often followed by of or among all. But as both forms really express the same idea, we should not be surprised to find a rather frequent confusion, resulting in such blendings as the best of all others; see, e.g., a king, whose memory of all others we most adore (Bacon) j parents are the last of all others to be trusted with the education of their own children (Swift).
 
 Now we can see how easy it was for languages that formerly possessed a real superlative, to give up this form and content themselves with the comparative. In the Romanic languages the only expression for the superlative idea is the comparative rendered definite either by the article or by some other defining word : le plus grand malheur j man meilleur ami , etc. (Sometimes no defining word is required, as in “ la vie, dans tout ce qu’elle a de plus intensify) In Russian, the comparative similarly is often used as a kind of superlative, which is facilitated by the fact that the second member of comparison is added in the genitive, and that the same case is used as a partitive and thus corresponds both to Eng. than and of : Mc$e vsego = 4 better than all J or 4 best of all * j bogdce vs&c = 4 richer than all * or 4 richest of all/ (Besides, the superlative may be expressed by nai- placed before the comparative or bv sdmyj 4 self * (H. Pedersen EG, p. 89 ; cf. Vondrdk SG 1. 494 and 2. 71 ff.)
 
@@ -5158,7 +5346,8 @@ A similarly weakened comparative is found. in Dan. fiere, as in 46 ved flere lej
 Latent Comparisons.
 
 In some linguistic expressions the comparative idea is latent.
-Thus in the verb prefer : I prefer A to B = I like A better than B (je prefere A a B J ich ziehe A dem B vor) ; in Ido the ordinary comparative connective is in this case used : me preferas A kam B = me prizas A plu kam B. This may be found very rarely in English, too, as in Thackeray Sk 138 preferring a solitude, and to be a bachelor, than to put up with one of these for a companion. — Further we have a latent comparative in too (trop, Dan. for , G. zti), which means 4 more than enough/ or 4 more than decent, or proper, or good.’ Here, also, the distance may be indicated : an hour
+Thus in the verb prefer : I prefer A to B = I like A better than B (je prefere A a B J ich ziehe A dem B vor) ; in Ido the ordinary comparative connective is in this case used : me preferas A kam B = me prizas A plu kam B. This may be found very rarely in
+English, too, as in Thackeray Sk 138 preferring a solitude, and to be a bachelor, than to put up with one of these for a companion. — Further we have a latent comparative in too (trop, Dan. for , G. zti), which means 4 more than enough/ or 4 more than decent, or proper, or good.’ Here, also, the distance may be indicated : an hour
 too late | en time for sent | eine stunde zu spat | trop tarcl d'une
 heure . — Cf. also outlast » 4 last longer than/ . outlive (survive), Dan. overleve, G. iiberleben ; exceed.
 
@@ -5210,7 +5399,9 @@ It is, accordingly, possible to combine the two kinds of com parison as in the s
 The distance with a comparative is in some instances indicated by means of the form the from the OE. instrumental case J This is a demonstrative pronoun in such combinations as 44 I like Mm
 all the better on account of Ms shyness ” | “ that makes it all
 the worse ” | “so much the better (in the two last examples all
-and so much also indicate the distance in addition to the, wMch is hardly felt to be more than an unmeaning expletive). But in “ the more, the merrier ” and similar collocations of two members, the first the is relative, while the second the is demonstrative ; the first member may be called the determinant, and the second the determined. In ordinary E. the two members have exactly the same construction, and there is nothing to show which is the dependent and which the principal clause in 44 the more he gets, the more he wants ” ; but in Dan. and G. (and formerly also in E.) the word-order in such cases shows that the first is the deter min ant, and the second the determined ; cf . “ jo mere han far, des mere ensker han ” and “ je mehr er bekommt, desto mehr wiinseht er.” The same relation between the two is sometimes indicated by the addition of that after the former the, e.g. The nearer that he came, the more she fled (Marlowe).
+and so much also indicate the distance in addition to the, wMch is hardly felt to be more than an unmeaning expletive). But in
+“ the more, the merrier ” and similar collocations of two members, the first the is relative, while the second the is demonstrative ; the first member may be called the determinant, and the second the determined. In ordinary E. the two members have exactly the same construction, and there is nothing to show which is the dependent and which the principal clause in 44 the more he gets, the more he wants ” ; but in Dan. and G. (and formerly also in
+E.) the word-order in such cases shows that the first is the deter min ant, and the second the determined ; cf . “ jo mere han far, des mere ensker han ” and “ je mehr er bekommt, desto mehr wiinseht er.” The same relation between the two is sometimes indicated by the addition of that after the former the, e.g. The nearer that he came, the more she fled (Marlowe).
 
 In the Russian construction with chn . . * tim, the former is shown by the form to be a relative, and the latter, a demonstrative pronoun in the instrumental denoting difference. , But in French there is as little formal, difference between the two as in English, and there is not even a word like the : “ plus on est de fous, plus on rit.” The two parts are therefore, even more than in English, felt to be grammatically on an equality, and this often manifests itself in the insertion of et as between two independent sentences ;
 “ plus il a, et plus il desire.” 1
@@ -5266,7 +5457,8 @@ Let us, however, confine ourselves in the first’ place to those time-distincti
 
 In Madvig’s Latin Grammar we find the following system,;
 Anything said may be referred either simply to one of the three' chief tenses, present, past, and future, or be indicated relatively with regard to some definite point (past or future) as present, past or future at that time. Thus we get the following nine divisions, which I mention here in Madvig’s terms and with Ms examples, adding only the numbers I, II, III and 1, 2, 3 for later references.
-I preens II prseteritum III futurum , 1 scribo "■■■ scripsi . scribam In prseterito 2 scribebam scripseram scripturus eram (fui)
+I preens II prseteritum III futurum , 1 scribo "■■■ scripsi . scribam
+In prseterito 2 scribebam scripseram scripturus eram (fui)
 
 in future 3 scribam scripsero scripturus era
 
@@ -5278,7 +5470,8 @@ The first line has no special designation ; parallel to the others it should be 
 
 Closely connected systems with three times three tenses are found in other works (by Matzen, Kroman, Noreen, see details and criticism in Tid og tempus , 374) and are there given as purely logical systems without any regard to the way in which those nine categories are represented in actual language. Madvig probably meant Ms system as an empirical one for Latin exclusively (in his Greek Syntax he does not give the scheme and would have had difficulties in finding a place for the aorist in it), but even as a description of the Latin tenses the system has certain drawbacks.
 Scribam is found in two places, as praesens in futuro (1 3) and as futurum in present! (III 1) while other forms are given only once.
-In the III series it would be natural to expect 1. script-urns sum , parallel with the other forms, and the reason for the discrepancy evidently is that scripturus mm implies a near future, and Madvig did not want to have the element of distance in time mixed up with Ms system. It is, however, difficult to keep this element, of nearness apart from the other composite forms with scripturus 9 and in Ms Greek Syntax, § 118, Madvig applies the terms futurum in prsesenii and futurum in prseterito to the combinations with melld and emdlon , which admittedly imply nearness in time, and the same element is also present in the Ill-series as given by Kroman and Noreen. If, on the other hand, tMs element is discarded, there is no necessity for having both a prsesens in futuro and a futurum in present!. These must be regarded as one, represented by scribam , but then analogy would require us to identify also 1 2 prsesend in prseterito with II I praeteritum in present! ; the difference between scribebam and scripsi is not indicated with sufficient precision by their places in the system, as shown incidentally by Madvig’s placing scripturus cram and scripturus fui at one and the same place (III 2). These two are not synonymous, being distinguished exactly in the same way as scribebam and scripsi , but the distinction, to which we shall have to revert, has really nothing directly to do with the other time-distinctions contained in the scheme. It would be best, therefore, to reduce the scheme from nine to seven places, merging into one 1 2 and II 1 and in the same way 13 and IXIL
+In the III series it would be natural to expect 1. script-urns sum , parallel with the other forms, and the reason for the discrepancy evidently is that scripturus mm implies a near future, and Madvig did not want to have the element of distance in time mixed up with Ms system. It is, however, difficult to keep this element, of nearness apart from the other composite forms with scripturus 9 and in Ms Greek Syntax, § 118, Madvig applies the terms futurum in prsesenii and futurum in prseterito to the combinations with melld and emdlon , which admittedly imply nearness in time, and the same element is also present in the Ill-series as given by
+Kroman and Noreen. If, on the other hand, tMs element is discarded, there is no necessity for having both a prsesens in futuro and a futurum in present!. These must be regarded as one, represented by scribam , but then analogy would require us to identify also 1 2 prsesend in prseterito with II I praeteritum in present! ; the difference between scribebam and scripsi is not indicated with sufficient precision by their places in the system, as shown incidentally by Madvig’s placing scripturus cram and scripturus fui at one and the same place (III 2). These two are not synonymous, being distinguished exactly in the same way as scribebam and scripsi , but the distinction, to which we shall have to revert, has really nothing directly to do with the other time-distinctions contained in the scheme. It would be best, therefore, to reduce the scheme from nine to seven places, merging into one 1 2 and II 1 and in the same way 13 and IXIL
 
 Seven Tenses, / '
 
@@ -5286,9 +5479,11 @@ If now we want to arrange these seven tenses in a consistent scheme we encounter
 
 zoo TIMID AND Ti&NSJfi
 
-tense-distinctions. In Banish, and also in German, it is very convenient to use native terms for the former, and Latin terms for the latter ; thus nutid, fortid, fremtid ( jetztzeit , vorzeit , zukunfi) of the three chief divisions of time, and prcesens, prceleritum, futurum for the three verbal tenses. But in English we cannot do exactly the same thing, because there are no native (Anglo-Saxon) words corresponding tc present and future, which thus must be used both for natural time and for grammatical tense (for it would hardly do to distinguish between present and prcesens, between future and futurum ). We may, however, reserve the word past (past time) for the notional past and use preterit about the corresponding tense. Wherever it is required for the sake of clearness, I shall say present time or present tense, future time or future tense respectively. For subdivisions I would propose the employment of the prefixes before and after as notional and the prefixes ante and post as syntactic designations (e.g. before-past , ante-preterit).
+tense-distinctions. In Banish, and also in German, it is very convenient to use native terms for the former, and Latin terms for the latter ; thus nutid, fortid, fremtid ( jetztzeit , vorzeit , zukunfi) of the three chief divisions of time, and prcesens, prceleritum, futurum for the three verbal tenses. But in English we cannot do exactly the same thing, because there are no native (Anglo-Saxon) words corresponding tc present and future, which thus must be used both for natural time and for grammatical tense (for it would hardly do to distinguish between present and prcesens, between future and futurum ). We may, however, reserve the word past
+(past time) for the notional past and use preterit about the corresponding tense. Wherever it is required for the sake of clearness, I shall say present time or present tense, future time or future tense respectively. For subdivisions I would propose the employment of the prefixes before and after as notional and the prefixes ante and post as syntactic designations (e.g. before-past , ante-preterit).
 
-The next question that arises is how to arrange the seven “ times ” recognized above % One method would be to place them in a triangle :
+The next question that arises is how to arrange the seven
+“ times ” recognized above % One method would be to place them in a triangle :
 
 present
 
@@ -5400,16 +5595,20 @@ The system thus attained seems to be logically impregnable, but, as we shall see
 Main Divisions of Time.
 
 (A) Simple past time . — For this there is in English one tense, the preterit, e.g. wrote. Other languages have two tenses, e.g.
-Lat. scripsi , scribebam ; on the difference see below, p,275. While in these languages the distance of time from the present moment is quite immaterial, some languages have separate preterits for the distant and for the near past. The latter is expressed in French by means of the periphrasis je viens d'icrire.
+Lat. scripsi , scribebam ; on the difference see below, p,275. While in these languages the distance of time from the present moment is quite immaterial, some languages have separate preterits for the distant and for the near past. The latter is expressed in
+French by means of the periphrasis je viens d'icrire.
 
 % A somewhat similar arrangement, in which an attempt him been made to comprise a great many distinctions, which according to my view have nothing to do with the simple straight time-line, is found in Sheffield GTh
 131. For criticism see “Ti d og Tempus,” 383 f#
 
-Among expressions for the simple past we must here also mention the so-called historic present, which it would be better to call the unhistoric present, or, taking a hint thrown out by rugmann, the dramatic present. The speaker in using it steps ou side the frame of history, visualizing and representing what appened in the past as if it were present before his eyes. As JSoreen has it it serves to produce an artistic illusion. But however artistic this trick is, it must not be imagined that it is not popular m its origin ; one need only listen to the way in which peope of the humblest ranks relate incidents that they have witnessed themselves to see how natural, nay inevitable, this form is. e Sweet thinks that in English it is due to literary influence rom French and Latin, and that in the Icelandic sagas, where it is extreme t y frequent, it was borrowed from Irish (Philol. Soc.
+Among expressions for the simple past we must here also mention the so-called historic present, which it would be better to call the unhistoric present, or, taking a hint thrown out by rugmann, the dramatic present. The speaker in using it steps ou side the frame of history, visualizing and representing what appened in the past as if it were present before his eyes. As
+JSoreen has it it serves to produce an artistic illusion. But however artistic this trick is, it must not be imagined that it is not popular m its origin ; one need only listen to the way in which peope of the humblest ranks relate incidents that they have witnessed themselves to see how natural, nay inevitable, this form is. e Sweet thinks that in English it is due to literary influence rom French and Latin, and that in the Icelandic sagas, where it is extreme t y frequent, it was borrowed from Irish (Philol. Soc.
 Proceedings lSSo-87, p. x i v> NEG S 2228). Einenke! and others
 
 . S,^ a V tS r U f - m Middie En g !ish is due to Old French. But m . e English it is especially frequent in popular poetry, where foreign influence of a syntactic character is highly improbable.
-The non-occurrence or rare occurrence of this present in Old English must, I think, be explained by the fact that Old English 1 era ure gives us none of those vivid narratives in natural prose for which Iceland is Justly famous. On the whole the dramatic presen lemngs to that class of everyday expressions which crop up comparatively late in writing, because they were looked upon as bemg below the dignity of literature. It is never found in ; om er , u is frequent in Herodotus. Delbruck is no doubt (Synt 2^261 ) te ^ ^ ^ is “ gewiss “aitvolkstumlioh ”
+The non-occurrence or rare occurrence of this present in Old
+English must, I think, be explained by the fact that Old English 1 era ure gives us none of those vivid narratives in natural prose for which Iceland is Justly famous. On the whole the dramatic presen lemngs to that class of everyday expressions which crop up comparatively late in writing, because they were looked upon as bemg below the dignity of literature. It is never found in ; om er , u is frequent in Herodotus. Delbruck is no doubt
+(Synt 2^261 ) te ^ ^ ^ is “ gewiss “aitvolkstumlioh ”
 
 ^ re f en ^ tlTne - — For this those languages that have tense distmc ions m their verbs generally use the present tense.
 
@@ -5425,7 +5624,8 @@ SHn y nr“t3 »ght ” along the line figured above.
 
 f - ^ sentences as he is hungry | he is ill | he is dead.” This
 
-“ here ” whZh & ap j^ eils with the corresponding spatial word J Wdlng t0 circumstances means very different inEmvinp ^ tv 0 ***" “ this hoase . in this town, in this country,
+“ here ” whZh & ap j^ eils with the corresponding spatial word
+J Wdlng t0 circumstances means very different inEmvinp ^ tv 0 ***" “ this hoase . in this town, in this country,
 
 if P ’ thlS world )= and with the word “ we,” which may embrace a varying number of individuals beside the speaker, the
 
@@ -5473,7 +5673,8 @@ third person the = 4* ?eu 4 that ’ from ifea and has' now
 
 become a, pure temporal particle. 1
 
-(3) Thought, intention. ON. mun. This cannot easily be 'kept apart from volition.
+(3) Thought, intention. ON. mun. This cannot easily be
+'kept apart from volition.
 
 (4) Obligation. This is the original meaning of OE. seeal, now shall, Dutch zal In English the meaning of obligation is nearly effaced, but the use of the auxiliary is restricted to the first person in assertions and to the second person in questions, though in some classes of subordinate clauses it is used in all three persons. 35 The meaning of obligation also clung at first to the Romanic form from scribere-habeo 4 1 have to write/ which has now become a pure future tense, ^ It. seriverd , Fr. ierirai , etc. Under this head we may also place E, is to as in 44 he is to start to-morrow.”
 
@@ -5496,7 +5697,8 @@ in the future, and the so-called future imperative being used chiefly with regar
 
 Subordinate Divisions of Time.
 
-Next we come to consider the subordinate divisions of time, Le. points in time anterior or posterior to some other point (past or future) mentioned or implied in the sentence concerned.
+Next we come to consider the subordinate divisions of time,
+Le. points in time anterior or posterior to some other point (past or future) mentioned or implied in the sentence concerned.
 
 (Aa). Before-past time. This requires to be mentioned so frequently that many languages have developed special tenses for it : ante-preterit (pluperfect, past perfect), either simple as Lat. scripseram or periphrastic, as E. had \ written and the corresponding forms in the other Gothonic and in the Romanic languages. In OE. before-past was often indicated by means of the simple preterit with the adverb car : peel pe he car seeds ‘ what he had said/ literally 4 that which he before said/
 
@@ -5510,16 +5712,19 @@ He came before 1 had written the letter = either I finished writing the letter a
 
 c
 
-(Ac). After-past time. I know of no language which possesses a simple tense (post-preterit) for this notion. A usual expression is by a verb denoting destiny or obligation, in E. most often was to : Next year she gave birth to a son who was to cause her great anxiety j It was Monday night. On Wednesday morning Monmouth was to die (Macaulay) j he was not destined to arrive there as soon as he had hoped to do (Kingsley). Similarly in other languages . Dan. : Nsnste ar fedte hun en son som skulde volde hende store bekymringer j G. Im naehsten jahre gebahr me einen sohn, der ihr grosse bekummemis verursachen sottte j Fr, Quand Jacques donna k Pelecteur Fr4d4ric sa fill© qui devaii iire la tige des rois actuels d’Angleterre (Jusserand) j Je ne prevoyais point
+(Ac). After-past time. I know of no language which possesses a simple tense (post-preterit) for this notion. A usual expression is by a verb denoting destiny or obligation, in E. most often was to : Next year she gave birth to a son who was to cause her great anxiety j It was Monday night. On Wednesday morning Monmouth was to die (Macaulay) j he was not destined to arrive there as soon as he had hoped to do (Kingsley). Similarly in other languages . Dan. : Nsnste ar fedte hun en son som skulde volde hende store bekymringer j G. Im naehsten jahre gebahr me einen sohn, der ihr grosse bekummemis verursachen sottte j Fr, Quand
+Jacques donna k Pelecteur Fr4d4ric sa fill© qui devaii iire la tige des rois actuels d’Angleterre (Jusserand) j Je ne prevoyais point
 
 ■*** **.*.** ¥ x>JA\JUlk3 kJJP XXiVlJdi
 
 SSU3
 
-tons les malheurs qui allaient nous frapper coup sur coup (Sarcey). Sometimes in Fr. the future is used, which corresponds to the dramatic present : Irrite de Pobstination de Biron et voulant donner a la noblesse un de ces exemples que Richelieu multipliera , Henri IV laissa exeeuter la sentence. Gr. : ten hodon hei de emetten ernoi kaka kede’ esesthai (Od. 8. 165 5 the expedition that was to bring about sufferings ’ ; cf. ibid. 7. 270, 8. 510). 1
+tons les malheurs qui allaient nous frapper coup sur coup
+(Sarcey). Sometimes in Fr. the future is used, which corresponds to the dramatic present : Irrite de Pobstination de Biron et voulant donner a la noblesse un de ces exemples que Richelieu multipliera , Henri IV laissa exeeuter la sentence. Gr. : ten hodon hei de emetten ernoi kaka kede’ esesthai (Od. 8. 165 5 the expedition that was to bring about sufferings ’ ; cf. ibid. 7. 270, 8. 510). 1
 
 (Ca). Before-future time. The corresponding tense (the antefuture) is usually termed futurum exaetum or the future perfect.
-Lat. scripsero , in our modem languages periphrastic : I shall have written (he loill have written ), er wird geschrieben haben , il aura ecrit , etc. In Dan, the element of futurity is generally left unexpressed : Hvis du kommer klokken 7, kar han shrevet brevet (. . . hat vi spist, . . . er solen gaet ned). Thus also in E. and G. after conjunctions of time I shall be glad when her marriage has taken place J ich werde froh sein wenn die hochzeit stattgef unden hat .
+Lat. scripsero , in our modem languages periphrastic : I shall have written (he loill have written ), er wird geschrieben haben , il aura ecrit , etc. In Dan, the element of futurity is generally left unexpressed : Hvis du kommer klokken 7, kar han shrevet brevet
+(. . . hat vi spist, . . . er solen gaet ned). Thus also in E. and G. after conjunctions of time I shall be glad when her marriage has taken place J ich werde froh sein wenn die hochzeit stattgef unden hat .
 
 As above, under Aa, we may here give a graphical representation of the time-relation :
 
@@ -5527,7 +5732,8 @@ As above, under Aa, we may here give a graphical representation of the time-rela
 
 He will come before 2 (shall) have written the 1 letter == either I shall finish writing the letter after he has come , or I shall write the letter after he has come : — y— or c *
 
-(Cc), After-future. This has chiefly a theoretic interest,, and I doubt very much whether forms like I shall be going to write (■which implies nearness in time to the chief future time) or scrip - turns era are of very frequent occurrence. Madvig has an example from Cicero : “ Orator eorum, apud quos aliquid aget aut acturus erit, meiites sensusque degustet oportet,” but it will be seen that here the future aget , which drags the after-future along with it, is really a generic present, put in the future tense on account of oporlet : it is (now and always) the duty of the' orator to consider those before whom, he ie talking or will talk (is going to talk).
+(Cc), After-future. This has chiefly a theoretic interest,, and I doubt very much whether forms like I shall be going to write
+(■which implies nearness in time to the chief future time) or scrip - turns era are of very frequent occurrence. Madvig has an example from Cicero : “ Orator eorum, apud quos aliquid aget aut acturus erit, meiites sensusque degustet oportet,” but it will be seen that here the future aget , which drags the after-future along with it, is really a generic present, put in the future tense on account of oporlet : it is (now and always) the duty of the' orator to consider those before whom, he ie talking or will talk (is going to talk).
 Otherwise it must be said that the natural expression for what at some future time is still to come is a negative sentence : If 3 t ou come at seven, we shall not yet have dined (. . . the sun will not yet have set ) j si in viens a sept Mures, nous n'aurons pas encore dine (. . . Ie soldi ne se sera pas encore coucM). In Dan. , generally with the element of futurity unexpressed : hvis du
 
 1 The use of came in the following quotation from Dickens is to be compared with C nr. £», p. 20 i above : the influence for all good which she came 1 to exorcise over me at a later time « , •
@@ -5555,7 +5761,8 @@ Non-temporal Use of Tenses,
 
 What is usually a grammatical sign for a time relation may. sometimes be used for other notional purposes. Thus a future tense is often used to express a mere supposition or surmise with regard to the present time : il dormira deja = he will already be asleep = er wird schon schlafen (I suppose that he is asleep) and in the same •way il Vaura vu = he will have seen it = er wird es gesehen haben (he has probably seen it). It is true that we can assert nothing with regard to a future time but mere suppositions and surmises, and this truth is here linguistically reversed as if futurity and supposition w T ere identical. Or it may be that the idea is this : 6 it will (some time in the future) appear that he is already (at the present moment) asleep/ in the same way as w© may use hope , which implies the future, with a subordinate clause in the present or perfect : “ I hope he is already asleep/' “ I hope he has paid his b ill,” i.e. that it will turn out later that he is now asleep or has now paid.
 
-The most important non-temporal use of preterit forms is to indicate unreality or impossibility. This is found in wishes and in conditional sentences. If we want to find a logical connexion between this use and the normal temporal use of the preterit, we may say that the common link is that something is in all these cases denied with regard to the present time. “ At that time' he had money enough/’ I wish he' had money enough/’ and “ If he had money enough ” — each of these sentences is in its own way a contrast to “ he has money enough.’"
+The most important non-temporal use of preterit forms is to indicate unreality or impossibility. This is found in wishes and in conditional sentences. If we want to find a logical connexion between this use and the normal temporal use of the preterit, we may say that the common link is that something is in all these cases denied with regard to the present time. “ At that time' he had money enough/’ I wish he' had money enough/’ and
+“ If he had money enough ” — each of these sentences is in its own way a contrast to “ he has money enough.’"
 
 u I wish he had money enough ” expresses by its preterit a wish with regard to the present time, and at the same time its impossibility or unreality (unfortunately he has not money enough) ; in the same w?ay the ante-preterit in “I wish he had had money enough ” expresses a wish with regard to some past period and at the same time denies that he had money enough then. But with regard to future time it is not as a rule possible to deny anything so categorically, and the corresponding tenseshifting (would instead of will) therefore merely serves to express uncertainty of fulfilment : “ I wish he would send the money tomorrow/’ whereas “I hope he will send the money to-morrow.” expresses 'the wish' 'without saying anything about the probability
 
@@ -5622,9 +5829,11 @@ TIME AND TENSE
 
 exclusively as. real presents, e.g, Lat. odi, memini ; in the Gothonic languages the so-called prseteritoprsesentia, which would be better called perfectoprsesentia, 1 e.g. E. can , may , Gothic wait, corresponding to Gr. oida, ON. veil , OE. wat, obsolete E. wot, etc. But apart from these what were perfects in the Gothonic languages have lost the present-element and have become pure preterits, as E. drove , sang , held , etc. To express the perfect-meaning compounds with have were then formed : I have driven, sung, held , etc. In quite recent times one of these combinations has become a pure present (thus a new perfectopresent verb) : I have got (Fve got) : the retrospective element is quite absent in Fve got no time j you've got to do it. 2
 
-The Latin perfect, which originated in an amalgamation of old preterits (aorists) and perfects, 3 combines the syntactic functions of those two tenses*. In Romanic verbs, however, we witness the same development as in the majority of the Gothonic verbs, the old perfect forms having lost their perfect-function and having become, pure preterits, though with this diSeren.ce from the Gothonic verbs, that they are aorists (now termed passe defini , passi Mstorique, past historic), because , side by side with them there are imperfects (see below). The real perfect as in Gothonic Is expressed periphrastically : ho scritto , ai icrit , etc. (On have as an element in the perfect of many languages see Meillet LIT 189.)
+The Latin perfect, which originated in an amalgamation of old preterits (aorists) and perfects, 3 combines the syntactic functions of those two tenses*. In Romanic verbs, however, we witness the same development as in the majority of the Gothonic verbs, the old perfect forms having lost their perfect-function and having become, pure preterits, though with this diSeren.ce from the
+Gothonic verbs, that they are aorists (now termed passe defini , passi Mstorique, past historic), because , side by side with them there are imperfects (see below). The real perfect as in Gothonic Is expressed periphrastically : ho scritto , ai icrit , etc. (On have as an element in the perfect of many languages see Meillet LIT 189.)
 
-Now, In spite of the . employment of the present-tense form have in these new perfects, it appears difficult to keep up the sharp distinction between the idea of the present result of past events and that of these past events themselves ; the perfect tends to become a mere preterit, though the tendency is not equally strong in all languages. English is more strict than most languages, and does not allow the use of the perfect if a definite point in the, past is meant, whether this be expressly mentioned or not. Sentences containing words like yesterday or in 1879 require the simple preterit, so also sentences about people who are dead, except when something is stated as the present effect of their doings, e.g. in Newton has explained the movements of the moon (the movements of the moon ' have been explained — namely by Newton). On the other hand 1 : Newton believed in an omnipotent God . “We can say 4 England has had many able rulers/ but if we substitute Assyria for England the tense must be changed ” (Bradley ME. 87).
+Now, In spite of the . employment of the present-tense form have in these new perfects, it appears difficult to keep up the sharp distinction between the idea of the present result of past events and that of these past events themselves ; the perfect tends to become a mere preterit, though the tendency is not equally strong in all languages. English is more strict than most languages, and does not allow the use of the perfect if a definite point in the, past is meant, whether this be expressly mentioned or not. Sentences containing words like yesterday or in 1879 require the simple preterit, so also sentences about people who are dead, except when something is stated as the present effect of their doings, e.g. in Newton has explained the movements of the moon (the movements of the moon ' have been explained — namely by Newton). On the other hand 1 : Newton believed in an omnipotent God . “We can say 4 England has had many able rulers/ but if we substitute
+Assyria for England the tense must be changed ” (Bradley ME. 87).
 
 German is much more lax in this respect, and South German tends to use the compound perfect everywhere ; ich habe ikn gesiern gesehen. On the other hand, Germans (North Germans ?)
 
@@ -5634,7 +5843,8 @@ l must is a real preteritopresent verb, while its old present mot was a perfecto
 
 THE PERFECT 271
 
-will often say : Waren Sie in Berlin ? where an Englishman would have to say 44 Have you been in Berlin ? ” When an Englishman hears a German ask 44 Were you in Berlin ? ” his natural inclination is to retort : 44 When ? 33 Danish steers a middle course between the strictness of English and the laxity of German ; a Dane, for instance, will always ask 44 Har De vseret i Berlin ? ” but has no objection to combinations like ce jeg har set ham igar 33 {I have seen him yesterday). If, however, the indication of time precedes, the preterit is required : “ igar sae jeg ham 53 — the psychological reason being that in the former case the sentence was at first framed as it would be without any time-indication, and the indication is as it were an afterthought, added to sentence when virtually completed 44 jeg har set ham, 33 whereas if we begin with 44 yesterday 33 the tense naturally follows suit.
+will often say : Waren Sie in Berlin ? where an Englishman would have to say 44 Have you been in Berlin ? ” When an Englishman hears a German ask 44 Were you in Berlin ? ” his natural inclination is to retort : 44 When ? 33 Danish steers a middle course between the strictness of English and the laxity of German ; a
+Dane, for instance, will always ask 44 Har De vseret i Berlin ? ” but has no objection to combinations like ce jeg har set ham igar 33 {I have seen him yesterday). If, however, the indication of time precedes, the preterit is required : “ igar sae jeg ham 53 — the psychological reason being that in the former case the sentence was at first framed as it would be without any time-indication, and the indication is as it were an afterthought, added to sentence when virtually completed 44 jeg har set ham, 33 whereas if we begin with 44 yesterday 33 the tense naturally follows suit.
 
 In Spanish the distinction seems to be accurately observed ;
 Hanssen (Sp. gr. 95) has examples corresponding to the English
@@ -5664,11 +5874,13 @@ deux ans. Note the difference in the preposition used in the different cases. In
 Corresponding expressions are found with reference to the past and to the future time : in 19.12 I had known him for two
 years | i 1912 havde jeg kendt ham i to ar J j in 1912 kannte ich
 ihn seit zwei jahren j en 1912 je le eonnaissais depuis deux ans | j
-next month I shall have known him for two years ( naeste maned Ear jeg (vil jeg ha) kendt ham i to ar j j im naehsten monat werde ich ihn seit Z'wei jahren kennen j le rnois prochain je le connalirai depuis deux ans. It goes without saying that these latter expressions are not very frequent.
+next month I shall have known him for two years ( naeste maned
+Ear jeg (vil jeg ha) kendt ham i to ar j j im naehsten monat werde ich ihn seit Z'wei jahren kennen j le rnois prochain je le connalirai depuis deux ans. It goes without saying that these latter expressions are not very frequent.
 
 Passive Tenses.
 
-It will be well to keep in mind the double-sided character of the perfect w T hen we come to treat of the tenses in the periphrastic passive of the Romanic and Gothonic verbs. In classical Latin., where we had the real present passive in, -r : scribitur, the composite form scriptum est is a perfect ‘ it is written, i.e, has been written, exists now after having been written/ But in the Romanic languages the r-passive has disappeared, and the meaning of the periphrasis has been partly modified. This subject has been treated by Diez (GRS 3. 202) better ; than by anybody else. He quotes from early documents examples like quae ibi sunt aspecta for aspiduniur , est possessum for possiietur^ and then goes on to 'divide verbs into two classes. In the first the action is either confined to one single moment, e.g. catch, surprise, awake, leave, end, kill, or imply a final aim (endzweck), e.g. make, bring about, adorn, construct, beat ; here the passive participle denotes the action as accomplished and finished, and the combination with sum in Romanic as. in Latin is a perfect. Ex. U nemico e battuto, Vennemi est baitu «= hostis victim est ; era battuto, to sono abandmwt®. somreso : la msa e iolta via. Diez calls these verbs
+It will be well to keep in mind the double-sided character of the perfect w T hen we come to treat of the tenses in the periphrastic passive of the Romanic and Gothonic verbs. In classical Latin., where we had the real present passive in, -r : scribitur, the composite form scriptum est is a perfect ‘ it is written, i.e, has been written, exists now after having been written/ But in the
+Romanic languages the r-passive has disappeared, and the meaning of the periphrasis has been partly modified. This subject has been treated by Diez (GRS 3. 202) better ; than by anybody else. He quotes from early documents examples like quae ibi sunt aspecta for aspiduniur , est possessum for possiietur^ and then goes on to 'divide verbs into two classes. In the first the action is either confined to one single moment, e.g. catch, surprise, awake, leave, end, kill, or imply a final aim (endzweck), e.g. make, bring about, adorn, construct, beat ; here the passive participle denotes the action as accomplished and finished, and the combination with sum in Romanic as. in Latin is a perfect. Ex. U nemico e battuto, Vennemi est baitu «= hostis victim est ; era battuto, to sono abandmwt®. somreso : la msa e iolta via. Diez calls these verbs
 
 PASSIVE TENSES 273
 
@@ -5700,7 +5912,8 @@ I take a final example from a paper by Curme, only modifying it slightly : When 
 
 There is evidently a source of ambiguity here, 1 but it must be recognized that some correctives have been developed in the course of the last few centuries. In the first place the combinations has been , had ' been with a participle, which were rare in Elizabethan English, have become increasingly frequent. Shakespeare very often has is, where a modern writer would undoubtedly use has been , e.g. Soim. 76 Spending againe what is already spent . . , .
 So is my loue still telling what is told j John IV. 2. 165 Arthur, whom they say is kilVd to-night on your suggestion. Thus also in the Authorized Version, e.g. Matt. 5. 10 Blessed are they which are persecuted for righteousness sake, in the Revised Version :
-Blessed are they that have been persecuted In the second place the verbs become and, especially in colloquial speech, get, are more and more used where be would be ambiguous, e.g. taking it into Ms head rather late in life that he must get married (Dickens) j u I am engaged to Mr. W, — 64 You are not engaged to anyone.
+Blessed are they that have been persecuted In the second place the verbs become and, especially in colloquial speech, get, are more and more used where be would be ambiguous, e.g. taking it into
+Ms head rather late in life that he must get married (Dickens) j u I am engaged to Mr. W, — 64 You are not engaged to anyone.
 
 1 There is no exact English way of rendering Goethe's Was fceute nicht geschieht, ist morgen nicht get an.”
 
@@ -5739,7 +5952,9 @@ TIME AND TENSE
 
 other durative. An indication of length of duration may be added to both, e.g. in: ebasileuse tessera kai pentekonta etea 4 he reigned fifty -four years ’ j Lueullus multos annos Ashe prsefnit J Louis XIV regna soixante-douze ans et mourut en 1715 j De re tour de ces campagnes il fut longtemps malade ; 11 languit pendant des annees entieres.
 
-The two tenses correspond to the two meanings of E. then, (1) next, after that, as in 44 then he w T ent to France ” (Ban .d&rpa), and (2) 4 at that time 5 as in 44 then he lived in France 55 (Ban. dengang ), The aorist carries the narrative on, it tells us what happened next, while the imperfect lingers over the conditions as they were at that time and expatiates on them with more or less of prolixity. One tense gives movement, the other a pause. One Latin grammarian, whom I have seen quoted I forget where, expresses this tersely : Perfecto procedit, Imperfecto insistit oratio. Kruger similarly says that the aorist grips (zusammenfasst) and concentrates, the imperfect discloses (entfaltet). Sarauw expands this (KZ 38. 151), saying that in the former 44 abstraction is made from what is inessential, from the circumstances under which the action took place and from interruptions that may have occurred, and what was really a whole series of actions is condensed into one action, the duration of which is not, however, abbreviated.” It is noteworthy that, as Sarauw emphasizes, an aorist was formed from the imperfective as well as from the perfective verbs in Old Slavic. In the same way French uses its aorist (passe historique) with any verb, no matter what its meaning is. We may perhaps be allowed with some exaggeration to say in the biblical phrase that the imperfect is used by Mm to whom one day is as a thousand years, and the aorist by him to whom a thousand years are as one day. At any rate we see that terms like the G. 44 aktionsart J? are very wide of the mark : the distinction has no reference to the action itself, and we get much nearer the truth of the matter if we say that it is a difference in the speed of the narrative ; if the speaker wants in his presentation of the facts to hurry on towards the present moment, he will choose the aorist ; if, on the other hand, he lingers and takes a look round, he 'will use the imperfect. This tense-distinction is really, therefore, a tempo-distinction : the imperfect is lento and the aorist allegro, or perhaps we should say ritardando and accelerando respectively.
+The two tenses correspond to the two meanings of E. then,
+(1) next, after that, as in 44 then he w T ent to France ” (Ban .d&rpa), and (2) 4 at that time 5 as in 44 then he lived in France 55 (Ban. dengang ), The aorist carries the narrative on, it tells us what happened next, while the imperfect lingers over the conditions as they were at that time and expatiates on them with more or less of prolixity. One tense gives movement, the other a pause. One
+Latin grammarian, whom I have seen quoted I forget where, expresses this tersely : Perfecto procedit, Imperfecto insistit oratio. Kruger similarly says that the aorist grips (zusammenfasst) and concentrates, the imperfect discloses (entfaltet). Sarauw expands this (KZ 38. 151), saying that in the former 44 abstraction is made from what is inessential, from the circumstances under which the action took place and from interruptions that may have occurred, and what was really a whole series of actions is condensed into one action, the duration of which is not, however, abbreviated.” It is noteworthy that, as Sarauw emphasizes, an aorist was formed from the imperfective as well as from the perfective verbs in Old Slavic. In the same way French uses its aorist (passe historique) with any verb, no matter what its meaning is. We may perhaps be allowed with some exaggeration to say in the biblical phrase that the imperfect is used by Mm to whom one day is as a thousand years, and the aorist by him to whom a thousand years are as one day. At any rate we see that terms like the G. 44 aktionsart J? are very wide of the mark : the distinction has no reference to the action itself, and we get much nearer the truth of the matter if we say that it is a difference in the speed of the narrative ; if the speaker wants in his presentation of the facts to hurry on towards the present moment, he will choose the aorist ; if, on the other hand, he lingers and takes a look round, he 'will use the imperfect. This tense-distinction is really, therefore, a tempo-distinction : the imperfect is lento and the aorist allegro, or perhaps we should say ritardando and accelerando respectively.
 
 TMs will make us understand also that there is often a distinctive emotional colouring in the imperfect which is wanting in the aorist tense.
 
@@ -5786,7 +6001,9 @@ Very much has been written by grammarians about these combinations, which have b
 
 tii© formation without prejudging anything with regard to its employment.
 
-With regard to the ' historical development of these forms I have given a preliminary account of my researches in Tid og T empus, pp. 406-420 with criticism of earlier views, and shall here give only a very short summary. My main result is that the modem construction owes very little to the OE. construction wees feohtende, which in ME. plays no important role, but that it arose chiefly through aphesis from the construction of the verbal substantive with the preposition on : is on hunting e, is a-kunting, is hunting (as burst out o?i weeping , a weeping , weeping ; set the dock on going, a going , going). This explains the fact that these forms become more common just when aphesis {in back from on bmc , aback , etc,, etc,) became particularly frequent, while it also explains the us© of the prep, of before an object (still heard in vu gar speech), and the passive signification in the house was building , and — last, not least — it helps us to understand the exact meaning of the expanded tenses in Modem English, which is much more precise than was that of the OB. and ME. participial combinations. We must remember that the preposition on was often used where now we say in ; he is on hunting means 4 he is in (the middle of) the action of hunting, 5 and thus contains two elements, first 4 being, 5 with which is connected the time -indication, and second 4 hunting, 5 which forms as it were a frame round 4 is. 5 The action described by the word hunting has begun before the moment denoted by is [was), but has not yet ceased ; cf, Er. 11 Mail & m raser, quand est venu son feeau-frere.
+With regard to the ' historical development of these forms
+I have given a preliminary account of my researches in Tid og
+T empus, pp. 406-420 with criticism of earlier views, and shall here give only a very short summary. My main result is that the modem construction owes very little to the OE. construction wees feohtende, which in ME. plays no important role, but that it arose chiefly through aphesis from the construction of the verbal substantive with the preposition on : is on hunting e, is a-kunting, is hunting (as burst out o?i weeping , a weeping , weeping ; set the dock on going, a going , going). This explains the fact that these forms become more common just when aphesis {in back from on bmc , aback , etc,, etc,) became particularly frequent, while it also explains the us© of the prep, of before an object (still heard in vu gar speech), and the passive signification in the house was building , and — last, not least — it helps us to understand the exact meaning of the expanded tenses in Modem English, which is much more precise than was that of the OB. and ME. participial combinations. We must remember that the preposition on was often used where now we say in ; he is on hunting means 4 he is in (the middle of) the action of hunting, 5 and thus contains two elements, first 4 being, 5 with which is connected the time -indication, and second 4 hunting, 5 which forms as it were a frame round 4 is. 5 The action described by the word hunting has begun before the moment denoted by is [was), but has not yet ceased ; cf, Er. 11 Mail & m raser, quand est venu son feeau-frere.
 
 The purport of the expanded tenses is not to express duration in itself, but relative duration, compared with the shorter time occupied by some other action, Methuselah lived to be more than nine hundred years old 55 — here we have the unexpanded lived indicating a very long time, “ He was raising hie hand to strike her, when he stopped short 55 — an action of very short duration expressed by means of the expanded tense.
 We may represent the relatively long duration by means of a line, in which a point shows the shorter time, either the present moment (which need not always be indicated) or some time in the past, which in most cases has to be specially indicated ;
@@ -5844,9 +6061,11 @@ prose reads like poetry | it lookes ill, it eaies drily, marry 5 tis a
 wither’d pear (Sh.) ). This latter use may assist in explaining some examples of is -ing {preparing, brewing , maturing ), but not all, and in particular not the one which is perhaps of most frequent occurrence : the house is building , for it is impossible to say the house builds in a passive sense. The chief source of the construction is in my view the combination on with the verbal substantive In -ing, which as other verbal substantives is in itself neither active nor passive (see above, p. 172) and therefore admits the passive interpretation (cp. the house is in construction). Combinations with the preposition a were not at all rare in former times in the passive
 signification : as this was a doyng (Malory) | there is some ill
 a-brewing towards my rest (Sh.) | while my mittimus ivas a making
-(Bunyan). This naturally explains the construction in : while grace is saying J while meat was bringing in. There is decidedly a difference between u my periwigg that was mending there ” (Pepys) and “ he is now mending rapidly/’ for in the latter, but not in the former case, the unexpanded forms mends, mended , may be used. Compare also “ while something is dressing for our dinner 99 (Pepys) and “ while George was dressing for dinner 99 cf. George dresses for dinner).
+(Bunyan). This naturally explains the construction in : while grace is saying J while meat was bringing in. There is decidedly a difference between u my periwigg that was mending there ”
+(Pepys) and “ he is now mending rapidly/’ for in the latter, but not in the former case, the unexpanded forms mends, mended , may be used. Compare also “ while something is dressing for our dinner 99 (Pepys) and “ while George was dressing for dinner 99 cf. George dresses for dinner).
 
-Just as the ambiguity of some other combinations with the substantive in -ing in its original use as neither active nor passive gave rise to the comparatively recent construction with being (foxes enjoy hunting, but do not enjoy being hunted), it was quite natural that the older construction is building should be restricted to the active sense, and that a new is being built should come into existence. It is well known that this clumsy, but unambiguous construction began to appear towards the end of the eighteenth century,' and that it met with violent opposition in the nineteenth century before it was finally acknowledged as a legitimate part of the English language.
+Just as the ambiguity of some other combinations with the substantive in -ing in its original use as neither active nor passive gave rise to the comparatively recent construction with being
+(foxes enjoy hunting, but do not enjoy being hunted), it was quite natural that the older construction is building should be restricted to the active sense, and that a new is being built should come into existence. It is well known that this clumsy, but unambiguous construction began to appear towards the end of the eighteenth century,' and that it met with violent opposition in the nineteenth century before it was finally acknowledged as a legitimate part of the English language.
 
 Terms for the Tenses.
 
@@ -5864,7 +6083,8 @@ necessity for such terms as the “ Future Perfect in the Past ” for would hav
 
 Time-Relations in Nouns (including Infinitives)*
 
-After thus dealing in detail with time-relations as expressed by means of tenses in finite verbs, it remains to examine whether similar grammatical phenomena may not be found outside this domain. It is, of course, possible to imagine a language so constructed that we might see from the form of the word whether the sunset we are speaking about belongs to the past, to the present, or to the future. In such a language the words for 6 bride, wife, widow * would be three tense-forms of the same root. We may find a first feeble approximation to this in the prefix ex which in recent times has come into common use in several European languages ; ex-king, ex-mi , etc. Otherwise we must have recourse to adjuncts of various kinds : the late Lord Mayor ; a future Prim© Minister ; an owner, present or prospective , of property ; he dreamt of home, or of what was home once ; the life to come; she was already the expectant mother of his child, etc.
+After thus dealing in detail with time-relations as expressed by means of tenses in finite verbs, it remains to examine whether similar grammatical phenomena may not be found outside this domain. It is, of course, possible to imagine a language so constructed that we might see from the form of the word whether the sunset we are speaking about belongs to the past, to the present, or to the future. In such a language the words for 6 bride, wife, widow * would be three tense-forms of the same root. We may find a first feeble approximation to this in the prefix ex which in recent times has come into common use in several
+European languages ; ex-king, ex-mi , etc. Otherwise we must have recourse to adjuncts of various kinds : the late Lord Mayor ; a future Prim© Minister ; an owner, present or prospective , of property ; he dreamt of home, or of what was home once ; the life to come; she was already the expectant mother of his child, etc.
 In a novel I find the combination “ governors and ex-governors and prospective governors.” 1 vT\ :
 
 •, , , I;; : y,; 1 ' CL :Wiih an adjective : ■** this august or once-augUBt body.”
@@ -5874,7 +6094,8 @@ TIME-RELATIONS IN NOUNS 28®
 In some far-off languages tense-distinctions of substantives are better represented. Thus, in the Alaska Eskimo we find that ningla 4 cold, frost/ has a preterit ninglithluh and a future ningli - kak, and from puyolc 6 smoke ? is formed a preterit puyuthlulc 4 what has been smoke/ and a future puyoqkak 4 what will become smoke/ an ingenious name for gunpowder (Barnum, Grammatical Funda -
 | mentals of the Innuit Language of Alaska , Boston, 1901, p. 17).
 
-Similarly in other American languages. Thus the prefix -men in Athapascan (Hupa) denotes past time both in substantives and verbs, e.g. xontaneen 4 a house in ruins/ xoutneen 4 his deceased wife * (Boas, Handbook of American Indian Languages , Washington, 1911, pp. 105, 111; cf. also Uhlenbeck, Grammatische onderscheidingen in het Algonkinsch, Amsterdam Ac. 1909).
+Similarly in other American languages. Thus the prefix -men in
+Athapascan (Hupa) denotes past time both in substantives and verbs, e.g. xontaneen 4 a house in ruins/ xoutneen 4 his deceased wife * (Boas, Handbook of American Indian Languages , Washington, 1911, pp. 105, 111; cf. also Uhlenbeck, Grammatische onderscheidingen in het Algonkinsch, Amsterdam Ac. 1909).
 
 ; It would seem natural to have tense-indications in those nouns
 
@@ -5886,7 +6107,8 @@ tives : though creator most often means 4 he who has created ’ j
 
 this is by no means necessary, and baker, liar, beggar , reader , etc., 1
 
-tell us nothing of the time when the action takes place. 1 In most, cases habitual action is implied, but there are exceptions (in English more often than in Banish), e.g. the speaker, the sitter = the person who sits for his portrait. ' ' /// ^
+tell us nothing of the time when the action takes place. 1 In most, cases habitual action is implied, but there are exceptions (in
+English more often than in Banish), e.g. the speaker, the sitter = the person who sits for his portrait. ' ' /// ^
 
 With active participles some languages have developed tense- /'j
 
@@ -5983,7 +6205,8 @@ my own classification, which after all may not be much better than previous atte
 
 (4) The distinction between finished and unfinished. This latter is one of the functions of the expanded forms in English : he was writing a letter , as compared with he wrote a letter ; in Dan. it is often expressed by means of the preposition pa : han slcrev pa et brev ; cf. G* an etivas arbeiten .
 
-(5) The distinction between what takes place only once, and repeated or habitual action or happening. As already remarked, tins really belongs to the chapter about “number/ 5 Habitual action is very frequently not expressed separately (“ he doesn't drink 55 ); in some languages we have suffixes to express it, in which case we speak of iterative or frequentative verbs. Many E. verbs in -er and -le belong here : totter , chatter , babble , etc.
+(5) The distinction between what takes place only once, and repeated or habitual action or happening. As already remarked, tins really belongs to the chapter about “number/ 5 Habitual action is very frequently not expressed separately (“ he doesn't drink 55 ); in some languages we have suffixes to express it, in which case we speak of iterative or frequentative verbs. Many
+E. verbs in -er and -le belong here : totter , chatter , babble , etc.
 
 (6) The distinction between stability and change. Sometimes we have a pair of corresponding verbs, such as have : get, be : become (and its synonyms : get, turn, grow ).*■' Hence the two kinds of passive mentioned p. 274 above (be married, get married ). Most verbs derived from adjectives denote a change (becoming) ; ripen, slow (down), and a change is also implied in the transitive verbs of corresponding formation : flatten, ivmken, etc., .(causatives).®,
 
@@ -6026,7 +6249,8 @@ Two Kinds, Shifting of Tenses. Shifting of Mood. Questions in Indirect Speech. I
 
 Two Kinds.
 
-When one wishes to report what someone else says or has said (thinks or has thought) — or what one has said or thought onese'H on some previous occasion — two ways are open to one.
+When one wishes to report what someone else says or has said
+(thinks or has thought) — or what one has said or thought onese'H on some previous occasion — two ways are open to one.
 
 Either one gives, or purports to give, the exact words of the speaker (or writer)';: direct speech (oratio recta).
 
@@ -6047,7 +6271,10 @@ TWO KINDS
 
 291
 
-dipped ungenerously into a generous mother’s purse ; basely and recklessly spilt her little cruse. Oh ! it was a coward hand that could strike and rob a creature so tender. . . . Poor Arthur Pendennis felt perfectly convinced that all England would remark the absence of his name from the examination lists, and talk about Ms misfortune. His wounded tutor, his many duns, the undergraduates of Ms own time and the years below him, whom he had patronised and scorned — how could he bear to look any of them in the face now ? ” A few pages farther on we read of Ms mother : 46 All that the Rector could say could not bring Helen to feel any indignation or particular unhappiness, except that the boy should be unhappy. What was this degree that they made such an outcry about, and what good would it do Pen ? Why did Doctor Portman and his uncle insist upon sending the boy to a place where there was so much temptation to be risked, and so little good to be won ? Why didn’t they leave him at home with his mother 1 As for his debts, of course they must be paid ; — his debts ! — wasn’t his father’s money all his, and hadn’t he a right to spend it 1 In this way the widow met the virtuous Doctor,” etc.
+dipped ungenerously into a generous mother’s purse ; basely and recklessly spilt her little cruse. Oh ! it was a coward hand that could strike and rob a creature so tender. . . . Poor Arthur
+Pendennis felt perfectly convinced that all England would remark the absence of his name from the examination lists, and talk about Ms misfortune. His wounded tutor, his many duns, the undergraduates of Ms own time and the years below him, whom he had patronised and scorned — how could he bear to look any of them in the face now ? ” A few pages farther on we read of Ms mother : 46 All that the Rector could say could not bring Helen to feel any indignation or particular unhappiness, except that the boy should be unhappy. What was this degree that they made such an outcry about, and what good would it do Pen ? Why did Doctor
+Portman and his uncle insist upon sending the boy to a place where there was so much temptation to be risked, and so little good to be won ? Why didn’t they leave him at home with his mother 1 As for his debts, of course they must be paid ; — his debts ! — wasn’t his father’s money all his, and hadn’t he a right to spend it 1 In this way the widow met the virtuous
+Doctor,” etc.
 
 It is not easy to find an adequate descriptive name for indirect discourse of this kind. Lorck rightly rejects Tobler’s term (mingling of direct and indirect discourse), Kalepky’s (veiled speech, versehleierte rede) and Rally’s (style indirect fibre), but his own term a erlebte rede,” wMch might perhaps be rendered 44 experienced speech,” does not seem much better. I have found no better term than 46 represented speech (In German I should say 44 vorgestellte rede ” and in Danish 44 forestillet tale.”) 1
 
@@ -6112,7 +6339,8 @@ way in which must can he used as a preterit in modem colloquial speech.
 
 It will be been that the indirect preterit and the indirect perfect are formally identical with the ante-preterit (before-past) ; and the indirect future is formally identical with the conditional ; thus also in French fecrirais fulfils the two functions of conditional (j’ecrirais si je savais son adresse) and of indirect simple future (il disait qu’il ecrirait le plus tot possible = the direct: j’ecrirai le plus tot possible).
 
-If we now ask what is the relation between these indirect tenses and the series of tenses established above (p. 257), the answer is that they should not be placed in that series, where they have nothing to do, being orientated with another zero-point (“ then ”) than that of the original series (“ now ”). A sentence like 44 (He said that) he should come as soon as he could 99 tells us nothing about the moment of his coming in its relation to the present time, but only in its relation to the time when he spoke.
+If we now ask what is the relation between these indirect tenses and the series of tenses established above (p. 257), the answer is that they should not be placed in that series, where they have nothing to do, being orientated with another zero-point
+(“ then ”) than that of the original series (“ now ”). A sentence like 44 (He said that) he should come as soon as he could 99 tells us nothing about the moment of his coming in its relation to the present time, but only in its relation to the time when he spoke.
 He may already have come, or he may be coming just now, or at some future time — all this is left undecided, and the only thing we are now told is that when he spoke he mentioned his coming as due to happen at some time which then belonged to the future.
 
 Nor is it necessary to have special terms for the tenses arising from this shifting. The NEB (shall 14b) speaks of the 44 anterior future 99 or 44 future in the past 99 in 44 he had expected that he should be able to push forward ” — this is simply a shifted (or indirect) future, and of the 44 anterior future perfect,” no example is given, but the reference must be to cases like 44 he said that he should have dined by eight,” which is = the direct : 44 1 shall have dined by eight,” thus a shifted (or indirect) before-future time (or, if it is to be designated as a tense : a shifted or indirect antefuture tense).
@@ -6147,7 +6375,9 @@ gentlemen concerned (though he says here , which implies his own standpoint) : A
 Shifting of Mood,
 
 The shifting of mood from the indicative to some other mood in indirect speech is not found in modem English and Danish, but in other related languages. Latin makes an extensive use of the accusative with infinitive in what in direct discourse would b© a principal clause, as well as in the more independent of subordinate clauses, and of the subjunctive in other dependent clauses. Other languages have other rules, and the use of the subjunctive, or optative, mood in indirect speech shows such marked divergencies in the various ancient languages of our family that it seems to have developed independently at different places for different reasons.
-T. Frank (in Journal of Engl . and Qerm. PhiloL 7. 64 ff.j, while rejecting earlier "" metaphysical ” explanations from the nature of “ subjectivity ” and "" potentiality,” gives good reasons for supposing that the use of the subjunctive in the Gothonic languages is a gradual extension by analogy from its use in clauses dependent on such verbs as Goth, wenjan , OE. wenan , G. wdhnen , which at first meant 44 hope, desire ” and therefore naturally required the optative. It was retained when the verbs came to mean "imagine, think/ and then transferred to other verbs meaning "think, say/ etc.
+T. Frank (in Journal of Engl . and Qerm. PhiloL 7. 64 ff.j, while rejecting earlier "" metaphysical ” explanations from the nature of “ subjectivity ” and "" potentiality,” gives good reasons for supposing that the use of the subjunctive in the Gothonic languages is a gradual extension by analogy from its use in clauses dependent on such verbs as Goth, wenjan , OE. wenan , G. wdhnen , which at first meant 44 hope, desire ” and therefore naturally required the optative. It was retained when the verbs came to mean
+"imagine, think/ and then transferred to other verbs meaning
+"think, say/ etc.
 
 v The development of the forms of indirect discourse in German" ■is', .particularly instructive, because it is governed by-: various;. and, often cbnfficting 'tendencies : the tendency to harmonize;, the hens®
 
@@ -6224,13 +6454,16 @@ INDIRECT REQUESTS 299
 
 Indirect Requests.
 
-Such requests (commands, etc.) as in direct speech are expressed in the imperative have to be changed. In dependent speech either the element of request is expressed in the main verb, e.g. when 44 Come at once ” is made into 44 He ordered (commanded, told, asked, implored) me (her) to come at once ” or the main verb does not express the element of request, which must therefore find expression otherwise in the dependent clause: 44 He said (wrote) that I (she) was to come at once.” The latter is the form' generally employed in represented speech, though occasionally the imperative may be retained, as in the following passage from Dickens : 44 Mr. Spenlow argued the matter with me. He said, Look at the world, there was good and evil in that ; look at the ecclesiastical law, there was good and evil in that. It was all part of a system. Very good. There you were.” Imperatives with let us are differently rendered in the two kinds of indirect discourse : 44 He proposed that we (they) were to go ” and 44 Let. us (them) go.”
+Such requests (commands, etc.) as in direct speech are expressed in the imperative have to be changed. In dependent speech either the element of request is expressed in the main verb, e.g. when 44 Come at once ” is made into 44 He ordered (commanded, told, asked, implored) me (her) to come at once ” or the main verb does not express the element of request, which must therefore find expression otherwise in the dependent clause: 44 He said
+(wrote) that I (she) was to come at once.” The latter is the form' generally employed in represented speech, though occasionally the imperative may be retained, as in the following passage from Dickens : 44 Mr. Spenlow argued the matter with me. He said,
+Look at the world, there was good and evil in that ; look at the ecclesiastical law, there was good and evil in that. It was all part of a system. Very good. There you were.” Imperatives with let us are differently rendered in the two kinds of indirect discourse : 44 He proposed that we (they) were to go ” and 44 Let. us (them) go.”
 
 Final Remarks.
 
 The distinction between direct and indirect speech is not always strictly maintained. A direct quotation may be introduced by the conjunction ( 4 that ’) usually reserved for indirect quotation ; thus not unfrequently in Greek. The Greek 44 kai legon autol, hoti ean theleis, dunasai me katharisai ” was imitated by Wulfila ; 44 jah qipands du imma patei jabai wileis, magt mik gahrainjan ” (Mark 1. 40, thus also ib. 1. 37). I take a modem instance from Tennyson : 44 she thought that peradventure he will fight for me.” 1 In French we have 44 je crois que non,” although non belongs to direct speech.
 
-Human forgetfulness or incapacity to keep up for a long time the changed attitude of mind implied in indirect discourse causes the frequent phenomenon that a reported speech begins indirectly and is then suddenly continued in the direct form. Examples from Greek writers like Xenophon are given in handbooks of Greek syntax. In Icelandic sagas they abound, e.g. Vols. 1 : segir at BreSi hafi riCit fra honum a skdginn, ok var hann senn 6r augliti m<Jr, ok veit ek ekki til bans 4 he says that B. rode from' him into the wood, and I soon lost sight of Mm, and I .know. notMng : about Mm ’ J ib. 6 mselti at hann skyldi gera til brauS peira, en ek man seek j a eldivM 4 he said that he [the other] was to prepare
+Human forgetfulness or incapacity to keep up for a long time the changed attitude of mind implied in indirect discourse causes the frequent phenomenon that a reported speech begins indirectly and is then suddenly continued in the direct form. Examples from Greek writers like Xenophon are given in handbooks of
+Greek syntax. In Icelandic sagas they abound, e.g. Vols. 1 : segir at BreSi hafi riCit fra honum a skdginn, ok var hann senn 6r augliti m<Jr, ok veit ek ekki til bans 4 he says that B. rode from' him into the wood, and I soon lost sight of Mm, and I .know. notMng : about Mm ’ J ib. 6 mselti at hann skyldi gera til brauS peira, en ek man seek j a eldivM 4 he said that he [the other] was to prepare
 
 "'also' from 'Dickons : she sat sobbing and mumuring behind it, that, if I was uneasy, why had I evey married f (I is a shifted you ; the .question is in “ represented indirect discourse, 55 )
 
@@ -6269,7 +6502,8 @@ A further objection to the classification given by Sonnenschein is that it is ex
 
 CLASSIFICATION OF UTTERANCES
 
-mentioned ; 44 Waiter, another bottle I ” cannot be separated from 44 desires 95 containing an imperative ; and among statements w© must reckon also the “ nominal 95 sentences considered above (p. 121). It might perhaps also be said that the term 44 desire 99 is not the best term to include 44 commands, requests, entreaties, and wishes/ 9 and at the same time exclude 44 1 want a cigar 95 and 44 Will you give me a light, please % 99 etc. Nationally these are really desires to be classed with the imperative 44 Give me/ 9 though formally they are 44 statements 99 and 44 questions/ 9 The classification is thus seen to be faulty because it is neither frankly notional nor frankly syntactic, but alternates between the two points of view : both are important, but they should be kept strictly apart in this as in other domains of grammatical theory.
+mentioned ; 44 Waiter, another bottle I ” cannot be separated from 44 desires 95 containing an imperative ; and among statements w© must reckon also the “ nominal 95 sentences considered above
+(p. 121). It might perhaps also be said that the term 44 desire 99 is not the best term to include 44 commands, requests, entreaties, and wishes/ 9 and at the same time exclude 44 1 want a cigar 95 and 44 Will you give me a light, please % 99 etc. Nationally these are really desires to be classed with the imperative 44 Give me/ 9 though formally they are 44 statements 99 and 44 questions/ 9 The classification is thus seen to be faulty because it is neither frankly notional nor frankly syntactic, but alternates between the two points of view : both are important, but they should be kept strictly apart in this as in other domains of grammatical theory.
 
 If, then, we attempt a purely notional classification of utterances, without regard to their grammatical form, it seems natural to divide them into two main classes, according as the speaker does not or does want to exert an influence on the will of the hearer directly through Ms utterance. In the former class we must include not only ordinary statements and exclamations, but also such wishes as 44 God save the King/ 9 etc. With regard to this class it is, of course, immaterial whether there is a hearer or not ; such an utterance as 44 What a nuisance ! 99 is the same whether it is spoken in soliloquy or to someone else.
 
@@ -6295,7 +6529,8 @@ a different intonation, if sherry or
 
 port is taken as on© comprehensive term for strong wines, the answer to this question (Do you drink [such strong wines as] sherry or port ?) is then naturally yes or no (cf. LPh 15, 54), Questions with neither — nor (Have you neither seen nor heard it ?) are nexusquestions because neither — nor is a negative both — and, not a negative either — or.
 
-Mention may here be made of the phenomenon which I have termed s< questions raised to the second power ” (LPh 15. 52), One person asks “ Is that true 1 ” but instead of answering this, the other returns 46 Is that true % 55 — meaning “ How can you ask ? s> Here most languages use the same form as in indirect
+Mention may here be made of the phenomenon which I have termed s< questions raised to the second power ” (LPh 15. 52),
+One person asks “ Is that true 1 ” but instead of answering this, the other returns 46 Is that true % 55 — meaning “ How can you ask ? s> Here most languages use the same form as in indirect
 questions : 4C Om det er sandt % j Ob das wahr ist ? | Si c’est
 vrai ? ” 1 though the sentences differ from ordinary indirect questions by having a much more marked rising of the interrogatory tone, I find the same form in Oaxtom (Reynard 21, imitation ■from French ?) 44 Loue ye wel myes [mice] ? Yf I loue hem wei, said the catt, I loue myes better than ony thing.” But otherwise the English form of the question (inversion without conjunction) is here the same as in direct questions ; I have collected a great many examples from, the time of the earliest comedies to that of 'the latest novels. As the retorted question generally implies that it was superfluous to ask, it amounts to the same thing as an affirmation : st Do 1 remember it ? ” = Certainly I remember it, and the curious consequence is that it often does not matter whether there is a negative or not in the question, as 44 Don’t I remember it ? ” is also equivalent to an affirmation.
 
@@ -6308,7 +6543,8 @@ two interrogative words, A says ; Why are you doing this ? and B asks i Why am I
 
 QUESTIONS 305
 
-The formal means by which questions are expressed, are (1) tone; (2) separate interrogative words, whether pronouns or particles, e.g. Lat. num, enclitic - ne (originally the negative word), Dan. mon (originally an auxiliary verb), Fr. ti (Lang. 358)— in spoken French we may count [csk©] as an interrogative particle ;
+The formal means by which questions are expressed, are
+(1) tone; (2) separate interrogative words, whether pronouns or particles, e.g. Lat. num, enclitic - ne (originally the negative word), Dan. mon (originally an auxiliary verb), Fr. ti (Lang. 358)— in spoken French we may count [csk©] as an interrogative particle ;
 (3) word-order.
 
 But it should be noted that what from a formal point of view is a question very often is used for something which notionally is not a question, i.e. a request to solve some doabt in the mind of the speaker. Besides the so-called rhetorical questions, which retain part of the notional value of questions, we must here mention expressions of surprise, e.g. “ What ! are you here ? ” which certainly is not said in order to be informed whether the other person is here. Further “ Isn't he stupid I ” ] G. “ 1st das unglaublich 1 ” In exclamations of this kind the tone is modified, and in so far they cannot be said to have the complete form of questions. This is even more true of conditional clauses having the same word-order as questions and developed out of original questions, e.g. “ Had he been here, I should have given him a piece of my mind”
@@ -6325,7 +6561,9 @@ According to traditional logic every sentence forms a trinity of Subject, Copula
 
 more or less emotional colouring which form the chief subjectmatter of the researches of the grammarian.
 
-Instead of the old 4 threeness ’ it is now more customary to 'postulate a 4 twoness 5 : every sentence is said to be composed of two parts, Subject and Predicate. In 44 the sun shines ” the mn is subject and shines predicate. Each of these two parts may be composite : in 44 The youngest brother of the boy whom we have just seen once told me a funny story about his sister in Ireland ” all the words up to seen constitute the subject, and the rest the predicate. Opinions vary as to how this 4 twoness J is brought about psychologically, whether by the bringing together of two. ideas existing already separately in the mind of the speaker, or by the breaking up of one idea (gesamtvorstellung) into two special ideas for the purpose of communication. This question need not, however, occupy us here. On the other hand, it is important to keep in mind that the two parts of the sentence, subject and predicate, are the same as the two parts of a nexus, primary and adnex, but that, as we have seen, it is not every nexus that constitutes a sentence : only an independent nexus forms a sentence.
+Instead of the old 4 threeness ’ it is now more customary to
+'postulate a 4 twoness 5 : every sentence is said to be composed of two parts, Subject and Predicate. In 44 the sun shines ” the mn is subject and shines predicate. Each of these two parts may be composite : in 44 The youngest brother of the boy whom we have just seen once told me a funny story about his sister in
+Ireland ” all the words up to seen constitute the subject, and the rest the predicate. Opinions vary as to how this 4 twoness J is brought about psychologically, whether by the bringing together of two. ideas existing already separately in the mind of the speaker, or by the breaking up of one idea (gesamtvorstellung) into two special ideas for the purpose of communication. This question need not, however, occupy us here. On the other hand, it is important to keep in mind that the two parts of the sentence, subject and predicate, are the same as the two parts of a nexus, primary and adnex, but that, as we have seen, it is not every nexus that constitutes a sentence : only an independent nexus forms a sentence.
 
 It is, however, being more and more recognized by linguists that besides such two-member sentences as just mentioned we have one-member sentences. These may consist of one single word, e.g. 44 Come ! ” or 44 Splendid ! ” or 44 What ? ” — or of two words, or more than two words, which then must not stand to one another in the relation of subject and predicate, e.g. 44 Come along ! ” J 44 A capital idea ! ” j 44 Poor little Ann ! ” j 44 What fun!” Here we must first guard against a misconception found in no less a grammarian than Sweet, who says (NEQ § 452) that 44 from a grammatical point of view these condensed sentences are hardly sentences at all, but rather something intermediate between word and sentence.” This presupposes that word and sentence are steps in one ascending hierarchy instead of belonging to two different spheres ; a one-word sentence is at once a word and a sentence, just as a one-room house is from one point of view a room and from another a house, but not something between the two.
 
@@ -6368,7 +6606,8 @@ It will be noticed that sentence as here defined is a purely notional category :
 
 It would probably be better to divide sentences into the following classes :
 
-(1) Inarticulate sentences : 44 Thanks ! ” (Thanks very much j Many thanks) j 44 What t ” j 44 Off ! ”
+(1) Inarticulate sentences : 44 Thanks ! ” (Thanks very much j
+Many thanks) j 44 What t ” j 44 Off ! ”
 
 (2) Semi-articulate sentences : 44 Thank you ! ” (Thank you very much) j 44 What to do ? ” J 44 Off with his head ! ” z
 
@@ -6388,7 +6627,8 @@ SENTENCE
 
 In the practice of any speedi-community there will always be strong forces marking for order and regularity, for uniformity, for fixed patterns. Through wholesale imitation of the wordcombinations in most frequent use certain types will tend to become practically universal. Hence some words which at first may have been rare and have been thought more or less superfluous become more and more frequent and at last may come to be thought necessary because they make the whole sentence conform to the most usual patterns. As most sentences have a subject (Petrus venit), subjects come to be introduced where at first there were none : je mens, il vient , il pleut as against venio , venit, pluit , and in the same way E. I come, he comes, it rains. As most sentences have something placed before the verb, the empty there came to be used in there are many, etc. As most sentences contain a verb, a verb was inserted in places where it was not at first necessary to have one, hence the use of the £ copula 5 is and of does in “ So John does ! ” As some verbs generally take a predicative, an empty so (G. es, Dan. det) is used, e.g. in u In France the population is stationary, and in England it is rapidly becoming so,” cp. also “ To make men happy, and to keep them so ” (Pope). As most adjuncts are followed by a primary, one is used to prop up the adjunct in “ a grey horse instead of the white one 55 ] "birds love their young ones,” etc. In all these cases we have practically the same tendency to round off sentences so as to make them conform to a prevalent type.
 
-Although this uniformizing tendency has not been carried through with perfect consistency, it has nevertheless been made the basis of the grammarian’s assumption that every sentence, or every normal sentence, must contain a subject and a finite verb ; but as soon as we see that it is merely a tendency, and not a law of language, it becomes urgent to give a definition of ‘sentence 5 which does not require the presence of those two constituents.
+Although this uniformizing tendency has not been carried through with perfect consistency, it has nevertheless been made the basis of the grammarian’s assumption that every sentence, or every normal sentence, must contain a subject and a finite verb ; but as soon as we see that it is merely a tendency, and not a law of language, it becomes urgent to give a definition of
+‘sentence 5 which does not require the presence of those two constituents.
 
 In all speech activity there are three tilings to be distinguished, expression, suppression, and impression. Expression is what the speaker gives, suppression is what he does not give, though he might have given it, and impression is what the hearer receives.
 It is important to notice that an impression is often produced not only by what is said expressly, but also by what is suppressed.
@@ -6400,7 +6640,8 @@ stands for something like : “ Would you please sell me two thirdclass tickets 
 
 As in the structure of compounds, so also In the structure of sentences much is left to the sympathetic imagination of the hearer, and what from the point of view of the trained thinker, or the pedantic schoolmaster, is only part of an utterance, is frequently the only thing said, and the only thing required to make the meaning clear to the hearer. This is especially true of certain types of sentences ‘in which suppressions of the same kind have occurred so often that at last no one thinks of what is left out, the remainder becoming a regular idiomatic expression which the grammarian must recognize as a complete sentence. There are two types of suppression which require particular attention (cf. Lang. 273).
 
-(1) The beginning of a sentence fails out by what we might learnedly term prosiopesis : the speaker begins to articulate, or thinks lie begins to articulate, but produces no audible sound (either for want of expiration, or because he does not put his vocal chords in the right position) till one or two syllables after the beginning of what he intended to say. Examples are such forms of salutation as . Morning instead of Good morning, G. (Guten) tag, etc. Further : colloquial See ? for Do you see ? j (Do you)
+(1) The beginning of a sentence fails out by what we might learnedly term prosiopesis : the speaker begins to articulate, or thinks lie begins to articulate, but produces no audible sound
+(either for want of expiration, or because he does not put his vocal chords in the right position) till one or two syllables after the beginning of what he intended to say. Examples are such forms of salutation as . Morning instead of Good morning, G. (Guten) tag, etc. Further : colloquial See ? for Do you see ? j (Do you)
 remember that chap ? | (Will) that do ? | (I’m a )frmd not j (When
 you) come to think of it J (I shall) see you again this afternoon j (God) bless you I Similar examples occur in all languages.
 
@@ -6416,7 +6657,8 @@ ch’egli 6 divenuto ministro ! In all such cases the fact that something is lef
 
 In other cases, however, the suppression is so violent that this condition is not fulfilled. I should not recognize as sentences signboards (“ J. C. Mason, Bookseller ”), book-titles (“ Men. and Women ”), head-lines in newspapers ( ce New Conferences in Paris ” or “ Killed Ms father-in-law ”), indication of speaker in plays (“ Hamlet ”), entries in diaries (“ Tuesday. Bain and fog. Chess with uncle Tom, walk with the girls ”) and similar short expressions. It is, however, important to observe that all these phenomena occur in writing only and thus fall outside language proper : spoken language may indulge in many suppressions, but the result is always distinguished from that exemplified in this .paragraph.
 
-With regard to suppression a few final remarks may not be out of place here. 1 It has been said (C. Alphonse Smith, Studies in Engl. Syntax , .1906, p. 3) that “ verbs denote activity and change : they are hustling and fussy/’ and that therefor© the omission of verbs gives the impression of calm. TMs is exemplified by Tennyson’s In Memoriam, XI (Calm and deep peace on this Mgh wold, etc.). But as a matter of fact the impression there is produced in the first place by the constant repetition of the word calm and its synonyms, and secondly by the fact that the verb omitted is one of rest, “ is.” If verbs of motion are omitted, their suppression may inversely strengthen the impression of unrest, as in the following example : “ Then rapidly to the door, down the steps, out into the street, and without looking to right or left into the automobile, and in three minutes to Wall Street with utter disregard of police regulations and speed limits/’ or in Longfellow’s description of Paul Revere’s ride : “ A hurry of hoofs in a village street, A shape in the moonlight, a bulk in the dark, And beneath, from the pebbles, in passing, a spark Struck out by a steed flying fearless and fleet.” As in these cases a feeling of terseness and of vigour is also produced by the omission of verbs in a great many proverbial locutions, apophthegms, party devices, and similar sayings. G. “ Ende gut, alles gut ” is more pithy than E. “ All is well that ends well,” Fr. “Tout est bien qui Unit bien,” Ban. “ Nar ended er god, er alting godt.”
+With regard to suppression a few final remarks may not be out of place here. 1 It has been said (C. Alphonse Smith, Studies in Engl. Syntax , .1906, p. 3) that “ verbs denote activity and change : they are hustling and fussy/’ and that therefor© the omission of verbs gives the impression of calm. TMs is exemplified by Tennyson’s In Memoriam, XI (Calm and deep peace on this
+Mgh wold, etc.). But as a matter of fact the impression there is produced in the first place by the constant repetition of the word calm and its synonyms, and secondly by the fact that the verb omitted is one of rest, “ is.” If verbs of motion are omitted, their suppression may inversely strengthen the impression of unrest, as in the following example : “ Then rapidly to the door, down the steps, out into the street, and without looking to right or left into the automobile, and in three minutes to Wall Street with utter disregard of police regulations and speed limits/’ or in Longfellow’s description of Paul Revere’s ride : “ A hurry of hoofs in a village street, A shape in the moonlight, a bulk in the dark, And beneath, from the pebbles, in passing, a spark Struck out by a steed flying fearless and fleet.” As in these cases a feeling of terseness and of vigour is also produced by the omission of verbs in a great many proverbial locutions, apophthegms, party devices, and similar sayings. G. “ Ende gut, alles gut ” is more pithy than E. “ All is well that ends well,” Fr. “Tout est bien qui Unit bien,” Ban. “ Nar ended er god, er alting godt.”
 Cp. also : “ Like master, like man” j “Everyman to Ms taste ” j No 1 : cure, no pay ”, J “ Once a clergyman, always a clergyman ” j 'Least; said, ^soonest ■ mended,” “One man, one vote,”' etc.; , By
 
 of “When in France, he was taken prisoner”
@@ -6463,7 +6705,8 @@ aufs pferd, In’s feld, in die freiheit gezogen 1 ”) — in other words, impe
 Yor can it be said that imperatives are exclusively used to express requests. An imperative very often means permission, which is not a request, because. 'it does not say that the speaker w f ants the hearer to 'behave in a certain way. But a permissive 44 Take that (if you like) ! i? may also be expressed in other ways :
 44 1 allow you to take that ” | 44 You may take that ” | 44 1 have
 no objection to your taking that ” | 4i I don’t mind if you take
-that.” — On prohibition = negative command or permission see Ch. XXIV.
+that.” — On prohibition = negative command or permission see
+Ch. XXIV.
 
 A further use of the imperative is seen in Hamlet’s 44 Vse euerie man after Ms des&rt, and who should' scape whipping”- — the first part is no more a real request to use every man after his desert than the second is a real question ; together the two sentences mean : if we used . . no one would escape punishment. Other examples : Spoil foe Vie hands, make devils (Stevenson) J Give you women but rope enough, you’ll do your own business (Richardson ; the use of you as an indirect object shows that no request to the person addressed is meant).
 
@@ -6491,7 +6734,9 @@ Indicative and Subjunctive.
 
 If we pass on to the Indicative and the Subjunctive, the first remark that obtrudes itself is that the treatment of this subject has been needlessly complicated by those writers who speak of combinations with auxiliary verbs, e.g. may he come J he may come J if he should come j he tvould come , as if they were subjunctives of the verb come , or subjunctive equivalents. Scholars would hardly have used these expressions if they had had only the English language to deal with, for it is merely the fact that such combinations in some cases serve to translate simple subjunctives in German or Latin that suggests the use of such terms, exactly as people will call to the boy a dative case. It is equally wrong to speak of bless in God bless you as an optative, while the same form in if he bless you is called a subjunctive ; we should use the term 4 optative 7 only where the language concerned has a separate form, as is the case in Greek — but there, of course, the optative is not exclusively an 44 optative 7f in the sense just alluded to, i.e. a mood of wish, but has other meanings as well, A precise terminology is a conditio sine qua non if one wants to understand grammatical facts . 3
 
-The view here presented is in direct opposition to that taken by Professor Sonnenschein. Though my objections to Ms treatment 'bf;;the' : : theory ;of 'moods are essentially the same as those X had
+The view here presented is in direct opposition to that taken by
+Professor Sonnenschein. Though my objections to Ms treatment
+'bf;;the' : : theory ;of 'moods are essentially the same as those X had
 
 .b ■ 'On peculiar use bf.'th© imperative in narrative .style ' see Brugmaim, Versch. 79.
 
@@ -6506,7 +6751,8 @@ against Ms theory of cases, it may not be superfluous to review what tie says of
 
 Moods then, according to Professor Sonnenschein, denote categories of meaning , not of form. The indicative mood speaks of a matter of fact (S'. § 211). But if I say 46 Twice four is seven ” I use the indicative to express ihe opposite of a fact. This objection might be called captious, for the meaning evidently is that the indicative is used to represent something as a fact ; yet even in that form the statement cannot be always maintained, cf. the frequent use of the indicative in conditional clauses : 64 if he is ill,” and after wish : fi< I wish he wasn’t ill.”
 
-Next, we are told that “ the meaning of the subjunctive is quite different from that of the indicative ” {§ 214). Nevertheless we read in § 315 that in 44 Take care that you are not caught ” the indicative is 4t used with the meaning of the subjunctive,” Similar contradictions are found in other places : in § 219 the author admits that it would be possible to use earnest and falls instead of the subjunctives in 44 stint not to ride, Until thou come to fair Tweedside ” and 44 Who stands, if freedom fall ? ”, but he says that 46 these present indicatives would be used with a special meaning ; they would, in fact, be equivalent to subjunctives Similarly in § 234 ; “ the past indicative is sometimes used after 4 as if,’ but it always has the meaning of a past subjunctive,” But as the distinction of moods is by definition one of meaning, the simple inference is that this indicative is a subjunctive ! Inversely, in § 303 (note) S. speaks of a subjunctive without any clear
+Next, we are told that “ the meaning of the subjunctive is quite different from that of the indicative ” {§ 214). Nevertheless we read in § 315 that in 44 Take care that you are not caught ” the indicative is 4t used with the meaning of the subjunctive,” Similar contradictions are found in other places : in § 219 the author admits that it would be possible to use earnest and falls instead of the subjunctives in 44 stint not to ride, Until thou come to fair Tweedside ” and 44 Who stands, if freedom fall ? ”, but he says that 46 these present indicatives would be used with a special meaning ; they would, in fact, be equivalent to subjunctives
+Similarly in § 234 ; “ the past indicative is sometimes used after 4 as if,’ but it always has the meaning of a past subjunctive,” But as the distinction of moods is by definition one of meaning, the simple inference is that this indicative is a subjunctive ! Inversely, in § 303 (note) S. speaks of a subjunctive without any clear
 
 1 Professor Sonnenschein goes on to says "The English subjunctive, properly understood, is an admirable clue to the uses of the mood in 'other languages,” The same educational fallacy as above (see p. 180} ! The pupil who has mastered Sonnenschein’s intricate rules for conditional sentences in English " need only be told ” that Latin and German employ the same moods— -to be led astray, at any rate in some cases l
 
@@ -6653,7 +6899,8 @@ Contradictory and Contrary*
 Logicians distinguish between contradictory terms, such as white and not-white , rich and not-rich , and contrary terms, such as white and black y rich and poor. Two contradictory terms together comprise everything in existence, as any middle term is excluded, while two contrary terms admit one or more middle terms. Tor contradictory terms language generally employs either derivatives like unhappy, impossible , disorder or composite expressions containing the adverb not. On the other hand, separate roots are very often used to express the most necessary contrary terms.
 Hence such pahs as young — old, good — bad, big — small, etc. Intermediate stages may be expressed, negatively, e.g. neither young nor old , but in some cases we have special expressions for the intermediate stage, e.g. indifferent in the comparatively recent sense of 4 what is between good and bad/ Sometimes we have even a whole long string of words with shades of meaning partially overlapping, e.g. hot (sweltering), warm , tepid, lukewarm, mild , fresh, cool, chilly, cold , frosty, icy ; though each adjective at the head of this list is a contrast to each of those at the tail, it is impossible to draw a sharp line between two halves of the list.
 
-If now we take two simple sentences like “ John is rich and “John is not rich,” these are to my mind contrary terms, not contradictory, because they admit the intermediate “ perhaps John is rich ” or “ he may be rich, he is possibly rich,’* and as a kind of subdivision of this middle term we must mention “ John is probably rich ” or “ No doubt John is rich {for no doubt as actually used in ordinary speech implies some little doubt). We therefore may set up a tripartition ;
+If now we take two simple sentences like “ John is rich and
+“John is not rich,” these are to my mind contrary terms, not contradictory, because they admit the intermediate “ perhaps John is rich ” or “ he may be rich, he is possibly rich,’* and as a kind of subdivision of this middle term we must mention “ John is probably rich ” or “ No doubt John is rich {for no doubt as actually used in ordinary speech implies some little doubt). We therefore may set up a tripartition ;
 
 A. Positive. .
 
@@ -6687,7 +6934,8 @@ firo hund^i 1
 
 two s
 
-or three *7#* several V \ < island-st^A'i Not ^ ■
+or three *7#* several V \ < island-st^A'i
+Not ^ ■
 
 generally!^
 
@@ -6758,7 +7006,8 @@ The imperative ( u Take that i ”) may mean either A or B, see above under Requ
 
 The Meaning of Negation.
 
-If we now want to inquire into the meaning of negation, the first point of importance is to emphasize the difference between a linguistic negative and a mathematical negative ; — 4 means, not everything different from + 4, but a point as much below 0 as 4 is above 0. A linguistic negative, on the contrary, changes a term into the contradictory term, at any rate theoretically, for on closer inspection we shall find that in practice this rule requires some very important qualifications ; to understand these the division made above into A, B, and C-categories will prove useful and should constantly be borne in mind. Let us first look at quantities in the E-category (above, p. 324) : neither all nor nothing. ‘7 " Here the general rule .in all (or most) languages is that r nol means 4 less than/ or in other words 4 between the term qualified and nothing/ Thus not good means s inferior/ but does not comprise ‘ excellent J ; not lukewarm indicates a lower temperature than lukewarm , something between lukewarm and icy, not something between lukewarm and hot. This is especially obvious if we
+If we now want to inquire into the meaning of negation, the first point of importance is to emphasize the difference between a linguistic negative and a mathematical negative ; — 4 means, not everything different from + 4, but a point as much below 0 as 4 is above 0. A linguistic negative, on the contrary, changes a term into the contradictory term, at any rate theoretically, for on closer inspection we shall find that in practice this rule requires some very important qualifications ; to understand these the division made above into A, B, and C-categories will prove useful and should constantly be borne in mind. Let us first look at quantities in the E-category (above, p. 324) : neither all nor nothing. ‘7 " Here the general rule .in all (or most) languages is that r nol means 4 less than/ or in other words 4 between the term qualified and nothing/ Thus not good means s inferior/ but does not comprise
+‘ excellent J ; not lukewarm indicates a lower temperature than lukewarm , something between lukewarm and icy, not something between lukewarm and hot. This is especially obvious if we
 
 826
 
@@ -6906,7 +7155,8 @@ Other writers speak of a difference between qualitative and quantitative negatio
 Cp. also . Fr* il n ilait pas sans . itre frappL
 
 On the other hand, if two (or more than two) negatives are attached to- different words,, they have not the same effect upon one another, and the total result, therefore, may very well be negative.
-We see this in a great variety of languages, where cumulative negation in this way is of everyday occurrence. Examples from Old and Middle English have already been given ; they abound in these periods, but are somewhat rarer in Elizabethan English ; in dialectal and vulgar English of our own day they are frequent, and many examples may be culled from representations of popular language in novels and plays, e.g. 44 Nobody never went and hinted no such thing, said Peggotty 55 j 14 1 can't do nothing without my staff 55 (Hardy).
+We see this in a great variety of languages, where cumulative negation in this way is of everyday occurrence. Examples from
+Old and Middle English have already been given ; they abound in these periods, but are somewhat rarer in Elizabethan English ; in dialectal and vulgar English of our own day they are frequent, and many examples may be culled from representations of popular language in novels and plays, e.g. 44 Nobody never went and hinted no such thing, said Peggotty 55 j 14 1 can't do nothing without my staff 55 (Hardy).
 
 In other languages we find the same phenomenon more or less regularly. Thus in Middle High German : mi m-kan ich niemanne gesagen. In French : on ne le voit milk part. In Spanish : aqui no vienen nunca soldados 4 here not come never soldiers/ In
 
@@ -7028,7 +7278,8 @@ Further may be mentioned : (you) see if I don’t j catch me going there ! j Mr.
 himself | When the devil was ill, the devil a monk would be ; When
 the devil got well, the devil a monk was he. Similar idiomatic and ironical expressions seem to be frequent in all languages.
 
-A notional negative is also implied in the use of the preterit (subjunctive) in clauses of rejected condition (p. 265).
+A notional negative is also implied in the use of the preterit
+(subjunctive) in clauses of rejected condition (p. 265).
 
 Note. — The whole subject of this chapter has been treated with much fuller illustration from many languages and with discussion of some points here omitted (negative conjunctions, prefixes, the contraction of not into etc.) in “Negation in English and Other Languages,” Det kgl. Dansk© Videnskabemes Seiskabs Historisk-Filologiske Meddelelser I, 5 (Copenhagen,
 1917).
@@ -7144,7 +7395,8 @@ The study of linguistic history is of the utmost importance to the grammarian : 
 But linguistic history has hitherto perhaps been too much occupied with trying to find out the ultimate origin of each phenomenon, while disregarding many things nearer our own days which are still waiting for careful investigation.
 
 Grammatical phenomena can and should be considered from various (often supplementary) points of view. Take the concord between a substantive and its adjective (in gender, number and case) and between a subject and its verb (in number and person).
-The traditional grammarian of the old type states the rules and looks upon deviations as blunders, which he thinks himself justified in branding as illogical. The linguistic psychologist finds out the reasons why the rules are broken in this or that case : it may be that if the verb comes long after its subject, there is no more mental energy left to remember what was the number of the subject, or that if the verb precedes the subject, the speaker has not yet made up his mind as to what the subject is to be, etc. The historian examines Ms texts over various centuries and finds a growing tendency to neglect the forms distinctive of number, etc. And then the linguistic philosopher may step in and say that the demand for grammatical concord in these cases is simply a consequence of the imperfection of language, for the ideas of number, gender (sex), case and person belong logically only to primary words and not to secondary ones like adjective (adjunct) and verb. So far, then, from a language suffering any loss when it gradually discards those endings in adjectives and verbs which indicated tMs agreement with the primary, the tendency must, on the contrary, be considered a progressive one, and full stability can be found in that language alone which has abandoned all these clumsy remnants of a bygone past. (But don’t let me be tempted to say more of this than I have already said in the fourth book of Language.)
+The traditional grammarian of the old type states the rules and looks upon deviations as blunders, which he thinks himself justified in branding as illogical. The linguistic psychologist finds out the reasons why the rules are broken in this or that case : it may be that if the verb comes long after its subject, there is no more mental energy left to remember what was the number of the subject, or that if the verb precedes the subject, the speaker has not yet made up his mind as to what the subject is to be, etc. The historian examines Ms texts over various centuries and finds a growing tendency to neglect the forms distinctive of number, etc. And then the linguistic philosopher may step in and say that the demand for grammatical concord in these cases is simply a consequence of the imperfection of language, for the ideas of number, gender
+(sex), case and person belong logically only to primary words and not to secondary ones like adjective (adjunct) and verb. So far, then, from a language suffering any loss when it gradually discards those endings in adjectives and verbs which indicated tMs agreement with the primary, the tendency must, on the contrary, be considered a progressive one, and full stability can be found in that language alone which has abandoned all these clumsy remnants of a bygone past. (But don’t let me be tempted to say more of this than I have already said in the fourth book of Language.)
 
 346
 
@@ -7153,7 +7405,10 @@ CONCLUSION
 My concern in this volume has been with what might be called the higher theory of grammar. But it is clear that if my views are accepted, even if they are accepted only partially, they must have practical consequences. First they must influence those grammars that are written for advanced students (the second volume of my own Modern English Grammar already bears witness to tins influence, as does August Western’s Norsk Siksmaa hrammat i k) ; and through such grammars the new .views may also in course of time penetrate to elementary grammars and influence the whole teaching of grammar from the very earliest stage. But how that should be brought about, 'and how many of the new views and terms may advantageously be adopted in primary schools— -those arc questions on which I should not like to pronounce .before I have seen how this book is received by those scholars to whom it is addressed. Let me only express the hope that elementary teaching of grammar in future may be a more living thing than it. has been up to now, with less half-understood or unintelligible precept, fewer “ don’t s,” fewer definitions, and infinitely more observation of actual living facts. This is the only way in which grammar can be made a useful and interesting part of the school curriculum.
 
 In elementary schools the only grammar that can be taught is that of the pupils* own mother-tongue. But in higher schools and in the universities foreign languages are taken up, and they may be made to throw light on each: other and on the mother-tongue.
-This involves comparative grammar, one part of which is the historical grammar of one’s own language. The great vivifying influence of comparative and historical grammar is universally recognized, but I may be allowed to point out here before I close that the way in which the facts of grammar are viewed in this volume may open out a new method in comparative grammar, or a new kind of comparative grammar. As this subject is always taught now, it starts from the sounds and forms, compares thorn in various related languages or in various periods of the same language in order to establish those correspondencies which are known under the name o! phonetic laws, and to supplement them by developments through analogy, etc. In the scheme given above in Oh. Ill, this means starting from A (form), and proceeding to B (function) and G (notion or inner meaning). Even Comparative Syntax goes in the same direction, and is tied down by forms, as it is chiefly occupied in examining what has been the use made by, different languages of the forms and form categories which Comparative Morphology has ascertained. But we can obtain new and fruitful points of view, and in fact arrive at a new kind of Comparative Syntax by following the method of this volume, Le. starting from 0 (notion or inner meaning) and examining how each of the
+This involves comparative grammar, one part of which is the historical grammar of one’s own language. The great vivifying influence of comparative and historical grammar is universally recognized, but I may be allowed to point out here before I close that the way in which the facts of grammar are viewed in this volume may open out a new method in comparative grammar, or a new kind of comparative grammar. As this subject is always taught now, it starts from the sounds and forms, compares thorn in various related languages or in various periods of the same language in order to establish those correspondencies which are known under the name o! phonetic laws, and to supplement them by developments through analogy, etc. In the scheme given above in
+Oh. Ill, this means starting from A (form), and proceeding to
+B (function) and G (notion or inner meaning). Even Comparative
+Syntax goes in the same direction, and is tied down by forms, as it is chiefly occupied in examining what has been the use made by, different languages of the forms and form categories which Comparative Morphology has ascertained. But we can obtain new and fruitful points of view, and in fact arrive at a new kind of Comparative Syntax by following the method of this volume, Le. starting from 0 (notion or inner meaning) and examining how each of the
 
 THE SOUL OF GRAMMAR
 
@@ -7305,7 +7560,8 @@ composite tilings, sing, and plural,
 
 compound words, formal ar and free, 221 ; loos© "in. English, 82 94,'
 
-98, 102 ; number’ in first part, 208 ; suppression in, 310 conceptions! neuter, 241 'concession, 319 conclusive verbs, 273 concord, 72 ft, 20711,'; difficulties,
+98, 102 ; number’ in first part, 208 ; suppression in, 310 conceptions! neuter, 241
+'concession, 319 conclusive verbs, 273 concord, 72 ft, 20711,'; difficulties,
 209, 215, 345
 
 concrete, 83, 133 $ ff; 'V...- . V-
@@ -7329,7 +7585,8 @@ definite article, 85, 109 ; tenses, 277 definitions of parts of speech, 58 ff, ;
 
 definitive genitive, 98 denotation, 65
 
-dependent clauses, 105 ; speech, 290 * questions, 297 deprecation-nexus, 1 .29 '■devil, negation, 337 dictionary and grammar, 31 ff, different than , 250 diminutives, 239 direct speech, 290 ,
+dependent clauses, 105 ; speech, 290 * questions, 297 deprecation-nexus, 1 .29
+'■devil, negation, 337 dictionary and grammar, 31 ff, different than , 250 diminutives, 239 direct speech, 290 ,
 
 : disjunctive questions, 303 distance with comparatives, 250 ff distinctive forms, 298, 338 ff
 distributive numerals, 189, 197 ; «||,
@@ -7354,7 +7611,8 @@ empty words, 33 epistolary tenses, 295 '
 | epithet, see adjunct
 equality, 246 trsterer, 250
 
-«$, 25; genitive and accusative, 181 Esperanto, 61, 208 n., 294 m# 321 n, essive, IBS, 280 eskir, 280
+«$, 25; genitive and accusative, 181
+Esperanto, 61, 208 n., 294 m# 321 n, essive, IBS, 280 eskir, 280
 
 every, 202, 324 ff. ; negatived, 320 ff,
 282
@@ -7386,7 +7644,8 @@ gender, 55 f., 226 ff. ; changes, 228 ;
 sex, 228, 230 ; common sex, 231 ;
 stronger than number and case, 338 f.
 
-general facts, 32 ; grammar, 47 generic person, 215 ff., 142, 143, 161 (107), 204 number, 203 ; time, 259, 279- ff.
+general facts, 32 ; grammar, 47 generic person, 215 ff., 142, 143, 161
+(107), 204 number, 203 ; time, 259, 279- ff.
 
 genitive, 45 ; .adjunct, 98; 1 definitive, 98 ; . restrictive, 110 ; origin, 168 ; subjective and . objective,
 
@@ -7416,7 +7675,8 @@ hope with present, 265 ; shall hope,
 
 human (being), 231 hypothetical, 321 ; of* unreality
 
-I, plural, 192, 213 ; substitutes, 217 Ido, 41, 61, 136, 208 n., 224 n., 232,
+I, plural, 192, 213 ; substitutes, 217
+Ido, 41, 61, 136, 208 n., 224 n., 232,
 
 294 n., 321 n.
 
@@ -7450,7 +7710,8 @@ predicative, 280 interjection, 90
 interrogative word-order, 26, 297 f. ;
 pronoun, 198, 233, 305 ; conjunction, 297, 305 ; cf. question into with predicative, 131 intonation, see tone intransitive, 88, 158 irregular, 30 isolability, 93 ff., 95 is to, 261 iit, 25 £., ■
 
-children and animals, '235 : s'^$«r 235 ' ;
+children and animals, '235 : s'^$«r
+235 ' ;
 
 iterative, 210,'.' 277, 287 i; >
 
@@ -7492,7 +7753,8 @@ movement, for future, 261 ; expanded forms, 279 much, 85, 324 ; negatived, 326, 
 names, common and proper, 64 ff.
 national character 'and grammar,
 
-, 187, 314 m; ef. 206 Mature, she, 235 near future, 255, 281 ; past, 257 necessity, 325 ; negatived, 328 need., 326 ; 1 need have, 288 negation, 322 ff. ; meaning, 325 ff, j comparatives, 247 ; in questions, 304, v323>; 1 nexal and special,
+, 187, 314 m; ef. 206
+Mature, she, 235 near future, 255, 281 ; past, 257 necessity, 325 ; negatived, 328 need., 326 ; 1 need have, 288 negation, 322 ff. ; meaning, 325 ff, j comparatives, 247 ; in questions, 304, v323>; 1 nexal and special,
 
 ; 3291 ; double 331 ff. ; strengthening and weakening, 335 1 ; implied, 336 f. neither — nor, 304, 334 neuter, 56 ; a subdivision of masculine, 227,; disappears, 229; for both sexes, 207, 234 ; depreciatory, 239; mass-words, 240; conceptional or unspecified, 241 ;
 
@@ -7555,7 +7817,8 @@ partitive, 110 n. ; article, 114, 181;
 case, 180 f.
 parts of speech, 58 ff.
 passive, 184 ff. ; use, 167 ; adjectives, 168; substantives, 189 ff. ; tenses, 272 ff. ; participles, 272 ff., 283 f. ;
-Latin, 161 n. ; Scandinavian and Russian, 225
+Latin, 161 n. ; Scandinavian and
+Russian, 225
 
 passe defini, 270 £., 275 ff.
 past, 256, 257 £., 262 ; perfect, 262 ;
@@ -7579,12 +7842,15 @@ philosophical grammar, 47 phonetics and phonology, 35 f. phrase, 95 pluperfect, 
 
 ' unchanged,. 52 ; of proper names, of abstracts,; 200, 211 ; of aeoondaiyvv^ ; of ad-
 
-verbs, 211 plus, 249, 336 [plusuurs,:"2M ' : ' ■■■
+verbs, 211 plus, 249, 336
+[plusuurs,:"2M ' : ' ■■■
 
-; positive (comparison), 244 $ „ (opposed '■ to negative), 322, 324. ;
+; positive (comparison), 244 $ „ (opposed
+'■ to negative), 322, 324. ;
 
 possessive, restrictive, 110 f., 153;
-reflexive, 222 f. ; peculiar use in Danish, 99
+reflexive, 222 f. ; peculiar use in
+Danish, 99
 
 possibility, 325; negatived, 328;
 
@@ -7709,7 +7975,8 @@ syntax, 45 ff. ; comparative, 346 1.
 
 tag-questions* 302, 323, 329 teaching grammar, 62 tempo of narrative, 276- tense, 254 ff., 58 ; non-temporal, 265 ; passive, 272 ; names, 281 1; indirect speech, 292 ff. ; stronger than mood, 340 terminative, 273
 
-terminology, 341 ff., 55 1, 72, 85, 87 ff., 961, 1051, 147 ff., 2551* 281 U 286 (cl also 35, 40, 46, 511, 62, 83, 80, 1.04 nu, 1081, 111 , 122, 126, 129, 131, 133 ff.,
+terminology, 341 ff., 55 1, 72, 85, 87 ff., 961, 1051, 147 ff., 2551*
+281 U 286 (cl also 35, 40, 46, 511, 62, 83, 80, 1.04 nu, 1081, 111 , 122, 126, 129, 131, 133 ff.,
 186, 212, 224, 244, 2831, 301,
 303, 315)
 
@@ -7771,9 +8038,11 @@ ye, you, 192, 193 ; substitutes for you, 217 1 yonder, 214
 
 zeitwort, 59, 254
 
-GEORGE ALLEN & UNWIN LTD London: 40 Museum Street , W.C.i
+GEORGE ALLEN & UNWIN LTD
+London: 40 Museum Street , W.C.i
 
-Auckland: Haddon Hall » City Road Sydney * N.S.W,: Bradbury House , 55 Sfreef
+Auckland: Haddon Hall » City Road
+Sydney * N.S.W,: Bradbury House , 55 Sfreef
 
 Cape Totwi; 58-60 Long' Street
 Bombay: 13 Graham Road, Ballard Estate, Bombay 1

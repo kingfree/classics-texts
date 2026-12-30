@@ -15,7 +15,8 @@ src_sha256: "695664cc6de0b3d348f7f157c57526ec8491539956c96b0256033a089e89f644"
 
 # 阿基米德全集（The Works of Archimedes，T. L. Heath 英译，1897）
 
-Digitized by the Internet Archive in 2022 with funding from Kahle/Austin Foundation
+Digitized by the Internet Archive in 2022 with funding from
+Kahle/Austin Foundation
 
 https://archive.org/details/worksofarchimedeOOO0Otihe
 
@@ -75,11 +76,16 @@ Michel Chasles has drawn an instructive distinction between the predominant feat
 
 V1 PREFACE.
 
-spiral, the surface and volume of a sphere and a segment of a sphere, and the volume of any segments of the solids of revolution of the second degree, whether he is seen finding the centre of gravity of a parabolic segment, calculating arithmetical approximations to the value of 7, inventing a system for expressing in words any number up to that which we should write down with 1 followed by 80,000 billion ciphers, or inventing the whole science of hydrostatics and at the same time carrying it so far as to give a most complete investigation of the positions of rest and stability of a right segment of a paraboloid of revolution floating in a fluid, the intelligent reader cannot fail to be struck by the remarkable range of subjects and the mastery of treatment. And if these are such as to create genuine enthusiasm in the student of Archimedes, the style and method are no less irresistibly attractive. One feature which will probably most impress the mathematician accustomed to the rapidity and directness secured by the generality of modern methods is the deliberation with which Archimedes approaches the solution of any one of his main problems. Yet this very characteristic, with its incidental effects, is calculated to excite the more admiration because the method suggests the tactics of some great strategist who foresees everything, eliminates everything not immediately conducive to the execution of his plan, masters every position in its order, and then suddenly (when the very elaboration of the scheme has almost obscured, in the mind of the spectator, its ultimate object) strikes the final blow. Thus we read in Archimedes proposition after proposition the bearing of which is not immediately obvious but which we find infallibly used later on; and we are led on by such easy stages that the difficulty of the original problem, as presented at the outset, is scarcely appreciated. As Plutarch says, “it is not possible to find in geometry more difficult and troublesome questions, or more simple and lucid explanations.” But it is decidedly a rhetorical exaggeration when Plutarch goes on to say that we are deceived
+spiral, the surface and volume of a sphere and a segment of a sphere, and the volume of any segments of the solids of revolution of the second degree, whether he is seen finding the centre of gravity of a parabolic segment, calculating arithmetical approximations to the value of 7, inventing a system for expressing in words any number up to that which we should write down with 1 followed by 80,000 billion ciphers, or inventing the whole science of hydrostatics and at the same time carrying it so far as to give a most complete investigation of the positions of rest and stability of a right segment of a paraboloid of revolution floating in a fluid, the intelligent reader cannot fail to be struck by the remarkable range of subjects and the mastery of treatment. And if these are such as to create genuine enthusiasm in the student of
+Archimedes, the style and method are no less irresistibly attractive. One feature which will probably most impress the mathematician accustomed to the rapidity and directness secured by the generality of modern methods is the deliberation with which Archimedes approaches the solution of any one of his main problems. Yet this very characteristic, with its incidental effects, is calculated to excite the more admiration because the method suggests the tactics of some great strategist who foresees everything, eliminates everything not immediately conducive to the execution of his plan, masters every position in its order, and then suddenly (when the very elaboration of the scheme has almost obscured, in the mind of the spectator, its ultimate object) strikes the final blow. Thus we read in
+Archimedes proposition after proposition the bearing of which is not immediately obvious but which we find infallibly used later on; and we are led on by such easy stages that the difficulty of the original problem, as presented at the outset, is scarcely appreciated. As Plutarch says, “it is not possible to find in geometry more difficult and troublesome questions, or more simple and lucid explanations.” But it is decidedly a rhetorical exaggeration when Plutarch goes on to say that we are deceived
 
 PREFACE. vil
 
-by the easiness of the successive steps into the belief that anyone could have discovered them for himself. On the contrary, the studied simplicity and the perfect finish of the treatises involve at the same time an element of mystery. Though each step depends upon the preceding ones, we are left in the dark as to how they were suggested to Archimedes. There is, in fact, much truth in a remark of Wallis to the effect that he seems “as it were of set purpose to have covered up the traces of his investigation as if he had grudged posterity the secret of his method of inquiry while he wished to extort from them assent to his results.” Wallis adds with equal reason that not only Archimedes but nearly all the ancients so hid away from posterity their method of Analysis (though it is certain that they had one) that more modern mathematicians found it easier to invent a new Analysis than to seek out the old. This is no doubt the reason why Archimedes and other Greek geometers have received so little attention during the present century and why Archimedes is for the most part only vaguely remembered as the inventor of a screw, while even mathematicians scarcely know him except as the discoverer of the principle in hydrostatics which bears his name. It is only of recent years that we have had a satisfactory edition of the Greek text, that of Heiberg brought out in 1880-1, and I know of no complete translation since the German one of Nizze, published in 1824, which is now out of print and so rare that I had some difficulty in procuring a copy.
+by the easiness of the successive steps into the belief that anyone could have discovered them for himself. On the contrary, the studied simplicity and the perfect finish of the treatises involve at the same time an element of mystery. Though each step depends upon the preceding ones, we are left in the dark as to how they were suggested to Archimedes. There is, in fact, much truth in a remark of Wallis to the effect that he seems
+“as it were of set purpose to have covered up the traces of his investigation as if he had grudged posterity the secret of his method of inquiry while he wished to extort from them assent to his results.” Wallis adds with equal reason that not only
+Archimedes but nearly all the ancients so hid away from posterity their method of Analysis (though it is certain that they had one) that more modern mathematicians found it easier to invent a new Analysis than to seek out the old. This is no doubt the reason why Archimedes and other Greek geometers have received so little attention during the present century and why Archimedes is for the most part only vaguely remembered as the inventor of a screw, while even mathematicians scarcely know him except as the discoverer of the principle in hydrostatics which bears his name. It is only of recent years that we have had a satisfactory edition of the Greek text, that of
+Heiberg brought out in 1880-1, and I know of no complete translation since the German one of Nizze, published in 1824, which is now out of print and so rare that I had some difficulty in procuring a copy.
 
 The plan of this work is then the same as that which I followed in editing the Conics of Apollonius. In this case, however, there has been less need as well as less opportunity for compression, and it has been possible to retain the numbering of the propositions and to enunciate them in a manner more nearly approaching the original without thereby making the enunciations obscure. Moreover, the subject matter is not so complicated as to necessitate absolute uniformity in the notation used (which is the only means whereby Apollonius can be made
 
@@ -88,11 +94,16 @@ vill PREFACE.
 even tolerably readable), though I have tried to secure as much uniformity as was fairly possible. My main object has been to present a perfectly faithful reproduction of the treatises as they have come down to us, neither adding anything nor leaving out anything essential or important.* The notes are for the most part intended to throw light on particular points in the text or to supply proofs of propositions assumed by Archimedes as known; sometimes I have thought it right to insert within square brackets after certain propositions, and in the same type, notes designed to bring out the exact significance of those propositions, in cases where to place such notes in the Introduction or at the bottom of the page might lead to their being overlooked.
 
 Much of the Introduction is, as will be seen, historical; the rest 1s devoted partly to giving a more general view of certain methods employed by Archimedes and of their mathematical significance than would be possible in notes to separate propositions, and partly to the discussion of certain questions arising out of the subject matter upon which we have no positive historical data to guide us. In these latter cases, where it is necessary to put forward hypotheses for the purpose of explaining obscure points, I have been careful to call attention to their speculative character, though I have given the historical evidence where such can be quoted in support of a particular hypothesis, my object being to place side by side the authentic information which we possess and the inferences which have been or may be drawn from it, in order that the reader may be in a position to judge for himself how far he can accept the latter as probable.
-Perhaps I may be thought to owe an apology for the length of one chapter on the so-called vevoecs, or inclinationes, which goes somewhat beyond what is necessary for the elucidation of Archimedes; but the subject is interesting, and I thought it well to make my account of it as complete as possible in order to round off, as it were, my studies in Apollonius and Archimedes.
+Perhaps I may be thought to owe an apology for the length of one chapter on the so-called vevoecs, or inclinationes, which goes somewhat beyond what is necessary for the elucidation of
+Archimedes; but the subject is interesting, and I thought it well to make my account of it as complete as possible in order to round off, as it were, my studies in Apollonius and
+Archimedes.
 
 PREFACE. 1x
 
-I have had one disappointment in preparing this book fox the press. I was particularly anxious to place on or opposite the title-page a portrait of Archimedes, and I was encouraged in this idea by the fact that the title-page of Torelli’s edition bears a representation in medallion form on which are endorsed the words Archimedis effigies marmorea in veteri anaglypho Romae asservato. Caution was however suggested when I found two more portraits wholly unlike this but still claiming to represent Archimedes, one of them appearing at the beginning of Peyrard’s French translation of 1807, and the other in Gronovius’ Thesaurus Graecarum Antiquitatum ; and I thought it well to inquire further into the matter. I am now informed by Dr A. 8. Murray of the British Museum that there does not appear to be any authority for any one of the three, and that writers on iconography apparently do not recognise an Archimedes among existing portraits. I was, therefore, reluctantly obliged to give up my idea.
+I have had one disappointment in preparing this book fox the press. I was particularly anxious to place on or opposite the title-page a portrait of Archimedes, and I was encouraged in this idea by the fact that the title-page of Torelli’s edition bears a representation in medallion form on which are endorsed the words Archimedis effigies marmorea in veteri anaglypho
+Romae asservato. Caution was however suggested when I found two more portraits wholly unlike this but still claiming to represent Archimedes, one of them appearing at the beginning of Peyrard’s French translation of 1807, and the other in
+Gronovius’ Thesaurus Graecarum Antiquitatum ; and I thought it well to inquire further into the matter. I am now informed by Dr A. 8. Murray of the British Museum that there does not appear to be any authority for any one of the three, and that writers on iconography apparently do not recognise an
+Archimedes among existing portraits. I was, therefore, reluctantly obliged to give up my idea.
 
 The proof sheets have, as on the former occasion, been read over by my brother, Dr R. 8S. Heath, Principal of Mason College, Birmingham ; and I desire to take this opportunity of thanking him for undertaking what might well have seemed, to any one less genuinely interested in Greek geometry, a thankless task.
 
@@ -101,7 +112,8 @@ fied We? w BD Eo
 March, 1897.
 
 - F 7 a =>. : wy vi 7 . . “4
-; 7 a : P 7 A = ee 7 re nee VA 7e aa mic) ee a ni 7 Pm , = « _ a 7 ,
+; 7 a : P
+7 A = ee 7 re nee VA 7e aa mic) ee a ni 7 Pm , = « _ a 7 ,
 
 LIST OF THE PRINCIPAL WORKS CONSULTED.
 
@@ -127,9 +139,11 @@ G. Frrepietn, Procli Diadochi in primum Euclidis elementorum librum commentarii.
 
 James Gow, A short history of Greek Mathematics. (Cambridge, 1884.)
 
-Strcmunp GtnrHer, Abriss der Geschichte der Mathematik und der Naturwissenschaften im Altertum in Iwan von Miiller’s Handbuch der klassischen Altertumswissenschaft, Vv. 1.
+Strcmunp GtnrHer, Abriss der Geschichte der Mathematik und der
+Naturwissenschaften im Altertum in Iwan von Miiller’s Handbuch der klassischen Altertumswissenschaft, Vv. 1.
 
-HERMANN Hanken, Zur Geschichte der Mathematik in Alterthum und Mittelalter. (Leipzig, 1874.)
+HERMANN Hanken, Zur Geschichte der Mathematik in Alterthum und
+Mittelalter. (Leipzig, 1874.)
 
 J. L. Hutpere, Litterargeschichtliche Studien tiber Euklid. (Leipzig,
 1882.)
@@ -186,7 +200,8 @@ INTRODUCTION.
 
 ARCHIMEDES
 
-MANUSCRIPTS AND PRINCIPAL EDITIONS—ORDER OF COMPOSITION—DIALECT—LOST WORKS
+MANUSCRIPTS AND PRINCIPAL EDITIONS—ORDER
+OF COMPOSITION—DIALECT—LOST WORKS
 
 RELATION OF ARCHIMEDES TO HIS PREDECESSORS
 
@@ -256,7 +271,8 @@ Nevoes referred to by Archimedes
 
 Mechanical constructions: the conchoid of Nicomedes
 
-Pappus’ solution of ihe vevous refereed és in Props. 8, 9 On Spirals .
+Pappus’ solution of ihe vevous refereed és in
+Props. 8, 9 On Spirals .
 
 The problem of the two mean proponent
 
@@ -266,7 +282,8 @@ On certain plane vetoes
 
 CUBIC EQUATIONS
 
-ANTICIPATIONS BY ARCHIMEDES OF THE INTE-GRAL CALCULUS
+ANTICIPATIONS BY ARCHIMEDES OF THE INTE-
+GRAL CALCULUS
 
 CHarter VIII. THe TERMINOLOGY oF ARCHIMEDES .
 
@@ -282,7 +299,8 @@ BOOK II.
 
 MEASUREMENT OF A CIRCLE
 
-ON CONOIDS ON SPIRALS
+ON CONOIDS
+ON SPIRALS
 
 AND SPHEROIDS
 
@@ -335,7 +353,9 @@ Archimedeae (1879). The preface to Torelli’s edition also gives the main point
 
 Xvl INTRODUCTION.
 
-son Gelon. It appears from a passage of Diodorus* that he spent a considerable time at Alexandria, where it may be inferred that he studied with the successors of Euclid. It may have been at Alexandria that he made the acquaintance of Conon of Samos (for whom he had the highest regard both as a mathematician and as a personal friend) and of ‘Eratosthenes. To the former he was in the habit of communicating his discoveries before their publication, and it is to the latter that the famous Cattle-problem purports to have been sent. Another friend, to whom he dedicated several of his works, was Dositheus of Pelusium, a pupil of Conon, presumably at Alexandria though at a date subsequent to Archimedes’ sojourn there.
+son Gelon. It appears from a passage of Diodorus* that he spent a considerable time at Alexandria, where it may be inferred that he studied with the successors of Euclid. It may have been at
+Alexandria that he made the acquaintance of Conon of Samos
+(for whom he had the highest regard both as a mathematician and as a personal friend) and of ‘Eratosthenes. To the former he was in the habit of communicating his discoveries before their publication, and it is to the latter that the famous Cattle-problem purports to have been sent. Another friend, to whom he dedicated several of his works, was Dositheus of Pelusium, a pupil of Conon, presumably at Alexandria though at a date subsequent to Archimedes’ sojourn there.
 
 After his return to Syracuse he lived a life entirely devoted to mathematical research. Incidentally he made himself famous by a variety of ingenious mechanical inventions. These things were however merely the ‘‘diversions of geometry at play t,” and he attached no importance to them. In the words of Plutarch, “he possessed so high a spirit, so profound a soul, and such treasures of scientific knowledge that, though these inventions had obtained for him the renown of more than human sagacity, he yet would not deign to leave behind him any written work on such subjects, but, regarding as ignoble and sordid the business of mechanics and every sort of art which is directed to use and profit, he placed his whole ambition in those speculations in whose beauty and subtlety there is no admixture of the common needs of lifet.” In fact he wrote only one such mechanical book, On Sphere-making§, to which allusion will be made later. ;
 
@@ -358,7 +378,10 @@ ARCHIMEDES. XVil
 
 catapults so ingeniously constructed as to be equally serviceable at long or short ramges, machines for discharging showers of missiles through holes made in the walls, and others consisting of long moveable poles projecting beyond the walls which either dropped heavy weights upon the enemy’s ships, or grappled the prows by means of an iron hand or a beak like that of a crane, then lifted them’ into the air and let them fall again*. Marcellus is said to have derided his own engineers and artificers with the words, ‘Shall weenot make an end of fighting against this geometrical Briareus who, sitting at ease by the sea, plays pitch and toss with our ships to our confusion, and by the multitude of missiles that he hurls at us outdoes the hundred-handed giants of mythology?t”;; but the exhortation had no effect, the Romans being in such abject, terror that “if they did but see a piece of rope or wood projecting above the wall, they would cry ‘there it is again,’ declaring that Archimedes was setting some engine in motion against them, and would turn their backs and run away, insomuch hat Marcellus desisted from all conflicts and assaults, putting all is hope in a long siege t.”
 
-If we are rightly informed, Archimedes died, as he had lived, ‘bsorbed in mathematical contemplation. The accounts of the ‘xact circumstances of his death differ in some details. Thus ivy says simply that, amid the scenes of confusion that followed
+If we are rightly informed, Archimedes died, as he had lived,
+‘bsorbed in mathematical contemplation. The accounts of the
+‘xact circumstances of his death differ in some details. Thus
+ivy says simply that, amid the scenes of confusion that followed
 
 \ he capture of Syracuse, he was found intent on some figures which
 
@@ -380,7 +403,8 @@ H. A. b
 
 |
 xviii INTRODUCTION.
-Marcellus, he refused to do so until he had worked out his problem to a demonstration; whereat the soldier was so enraged that he drew his sword and slew him, Others say that the Roman ran up to him with a drawn sword offering to ‘kill him; and, when Archimedes saw him, he begged him earnestly to wait a short time in order that he might not leave his problem incomplete and unsolved, but the other took no notice and killed him. Again there is a third account to the effect that, as he was carrying to Marcellus some of his mathematical instruments, sundials, spheres, and angles adjusted to the apparent size of the sun tq the sight, some soldiers met him and, being under the impression that he carried gold in the vessel, slew him*.” The most picturesque version of the story is perhaps that which represents him as saying to a Roman soldier who came too close, ‘Stand away, fellow, frona my diagram,” whereat the man was so enraged that he killed him?. The addition made to this story by Zonaras, representing him ahs saying mapa Keparav kal pn mapa ypaypav, while it no doubt recalls the second version given by Plutarch, is perhaps the most far-fetched of the touches put to the picture by later hands.
+Marcellus, he refused to do so until he had worked out his problem to a demonstration; whereat the soldier was so enraged that he drew his sword and slew him, Others say that the Roman ran up to him with a drawn sword offering to ‘kill him; and, when
+Archimedes saw him, he begged him earnestly to wait a short time in order that he might not leave his problem incomplete and unsolved, but the other took no notice and killed him. Again there is a third account to the effect that, as he was carrying to Marcellus some of his mathematical instruments, sundials, spheres, and angles adjusted to the apparent size of the sun tq the sight, some soldiers met him and, being under the impression that he carried gold in the vessel, slew him*.” The most picturesque version of the story is perhaps that which represents him as saying to a Roman soldier who came too close, ‘Stand away, fellow, frona my diagram,” whereat the man was so enraged that he killed him?. The addition made to this story by Zonaras, representing him ahs saying mapa Keparav kal pn mapa ypaypav, while it no doubt recalls the second version given by Plutarch, is perhaps the most far-fetched of the touches put to the picture by later hands.
 
 Archimedes is said to have requested his friends and relatives to place upon his tomb a representation of a cylinder cireumseribing a sphere within it, together with an inscription giving the ratio which the cylinder bears to the sphere? ; from which we may infer that he himself regarded the discovery of this ratio {On the Sphere and Cylinder, 1. 33, 34] as his greatest achievement. Civers. when quaestor in Sicily, found the tomb in a neglected state and restored it§.
 
@@ -402,7 +426,8 @@ ARCHIMEDES. X1x
 
 anointing himself, in the oil on his body*. Of the same kind is the well-known story that, when he discovered in a bath the solution of the question referred to him by Hieron as to whether a certain crown supposed to have been made of gold did not in reality contain a certain proportion of silver, he ran naked through the street to his home shouting edpyxa, ebpyxat.’
 
-According to Pappus{ it was in connexion with his discovery of the solution of the problem Zo move a given weight by a given force that Archimédes uttered the famous saying, “Give me a place to stand on, and I can move the earth (80s pow rot od Kal Kw Thv yqv).” Plutarch represents him as declaring to Hieron that any given weight could be moved by a given force, and boasting, in reliance on the cogency of his demonstration, that, if he were given another earth, he would cross over to it and move this one. ‘And when Hieron was struck with amazement and asked him to reduce the problem to practice and to give an illustration of some great weight moved by a small force, he fixed upon a ship of burden with three masts from the king’s arsenal which had only been drawn up with great labour and many men ; and loading her with many passengers and a full freight, sitting himself the while far off, with no great endeavour but only holding the end of a compound pulley (roAveracros) quietly in his hand and pulling at it, he drew the ship along smoothly and safely as if she were moving through the sea§.” According to Proclus the ship was one which Hieron had had made to send to king Ptolemy, and, when all the Syracusans with their combined strength were unable to launch it, Archimedes contrived a mechanical device which enabled Hieron to move it by himself, insomuch that the latter declared that “from that day forth Archimedes was to be believed in every-
+According to Pappus{ it was in connexion with his discovery of the solution of the problem Zo move a given weight by a given force that Archimédes uttered the famous saying, “Give me a place to stand on, and I can move the earth (80s pow rot od Kal Kw Thv yqv).” Plutarch represents him as declaring to Hieron that any given weight could be moved by a given force, and boasting, in reliance on the cogency of his demonstration, that, if he were given another earth, he would cross over to it and move this one. ‘And when Hieron was struck with amazement and asked him to reduce the problem to practice and to give an illustration of some great weight moved by a small force, he fixed upon a ship of burden with three masts from the king’s arsenal which had only been drawn up with great labour and many men ; and loading her with many passengers and a full freight, sitting himself the while far off, with no great endeavour but only holding the end of a compound pulley (roAveracros) quietly in his hand and pulling at it, he drew the ship along smoothly and safely as if she were moving through the sea§.” According to Proclus the ship was one which Hieron had had made to send to king Ptolemy, and, when all the Syracusans with their combined strength were unable to launch it, Archimedes contrived a mechanical device which enabled Hieron to move it by himself, insomuch that the latter declared that
+“from that day forth Archimedes was to be believed in every-
 thing that he might say |.” While however it is thus established
 that Archimedes invented some mechanical contrivance for moving a large ship and thus gave a practical illustration of his thesis, it is not certain whether the machine used was simply a compound
 
@@ -419,7 +444,8 @@ Archimedes probably solved this problem, see the note following On floating bodi
 
 XX INTRODUCTION.
 
-pulley (wodvoracros) as stated by Plutarch; for Athenaeus*, in describing the same incident, says that a hela was used. This term must be supposed to refer to a machine similar to the xoyAtas described by Pappus, in which a cog-wheel with oblique teeth moves on a cylindrical helix turned by a handley. Pappus, however, describes it in connexion with the BapovAkds of Heron, and, while he distinctly refers to Heron as his authority, he gives no hint that Archimedes invented either the BapovAxes or the particular xoyAias; on the other hand, the rodvoracros is mentioned by Galent, and the tpicracros (triple pulley) by Oribasius§, as one of the inventions of Archimedes, the tpicracrtos being so called either from its having three wheels (Vitruvius) or three ropes (Oribasius). Nevertheless, it may well be that though the ship could easily be kept in motion, when once started, by the rpéoractos or toAvoracrtos, Archimedes was obliged to use an appliance similar to the ckoxyAéas to give the first impulse.
+pulley (wodvoracros) as stated by Plutarch; for Athenaeus*, in describing the same incident, says that a hela was used. This term must be supposed to refer to a machine similar to the xoyAtas described by Pappus, in which a cog-wheel with oblique teeth moves on a cylindrical helix turned by a handley. Pappus, however, describes it in connexion with the BapovAkds of Heron, and, while he distinctly refers to Heron as his authority, he gives no hint that Archimedes invented either the BapovAxes or the particular xoyAias; on the other hand, the rodvoracros is mentioned by Galent, and the tpicracros (triple pulley) by Oribasius§, as one of the inventions of Archimedes, the tpicracrtos being so called either from its having three wheels (Vitruvius) or three ropes
+(Oribasius). Nevertheless, it may well be that though the ship could easily be kept in motion, when once started, by the rpéoractos or toAvoracrtos, Archimedes was obliged to use an appliance similar to the ckoxyAéas to give the first impulse.
 
 The name of yet another instrument appears in connexion with the phrase about moving the earth. Tzetzes’ version is, ‘“ Give me a place to stand on (ra Bo), and I will move the whole earth
 with a xapioriwy ||”; but, as in another passage] he uses the word
@@ -448,7 +474,8 @@ ARCHIMEDES. XX]
 water-screw* (also called «oyAias) which was apparently invented by him in Egypt, for the purpose of irrigating fields. It was also used for pumping water out of mines or from the hold of ships. F
 
 Another invention was that of a sphere constructed so as to imitate the motions of the sun, the moon, and the five planets in the heavens. Cicero actually saw this contrivance and gives a description of ity, stating that it represented the periods of the moon and the apparent motion of the sun with such accuracy that it would even (over a short period) show the eclipses of the sun and moon. Hultsch conjectures that it was moved by water t.
-We know, as above stated, from Pappus that Archimedes wrote a book on the construction of such a sphere (rept odatporoitas), and Pappus speaks in one place of “those who understand the making of spheres and produce a model of the heavens by means of the regular circular motion of water.” In any case it is certain that Archimedes was much occupied with astronomy. Livy calls him “unicus spectator caeli siderumque.” Hipparchus says§, “From these observations it is clear that the differences in the years are altogether small, but, as to the solstices, I almost think (ov dredri~w) that both I and Archimedes have erred to the extent of a quarter of a day both in the observation and in the deduction therefrom.” It appears therefore that Archimedes had considered the question of the length of the year, as Ammianus
+We know, as above stated, from Pappus that Archimedes wrote a book on the construction of such a sphere (rept odatporoitas), and Pappus speaks in one place of “those who understand the making of spheres and produce a model of the heavens by means of the regular circular motion of water.” In any case it is certain that Archimedes was much occupied with astronomy. Livy calls him “unicus spectator caeli siderumque.” Hipparchus says§,
+“From these observations it is clear that the differences in the years are altogether small, but, as to the solstices, I almost think (ov dredri~w) that both I and Archimedes have erred to the extent of a quarter of a day both in the observation and in the deduction therefrom.” It appears therefore that Archimedes had considered the question of the length of the year, as Ammianus
 also states||. Macrobius says that he discovered the distances of
 the planets]. Archimedes himself describes in the Sand-reckoner the apparatus by which he measured the apparent diameter of the sun, or the angle subtended by it at the eye.
 
@@ -480,12 +507,15 @@ CHAPTER II.
 
 “
 
-MANUSCRIPTS AND PRINCIPAL EDITIONS—ORDER OF COMPOSITION—-DIALECT—LOST WORKS.
+MANUSCRIPTS AND PRINCIPAL EDITIONS—ORDER OF
+COMPOSITION—-DIALECT—LOST WORKS.
 
 THE sources of the text and versions are very fully described by Heiberg in the Prolegomena to Vol. m1. of his edition of Archimedes, where the editor supplements and to some extent amends what he had previously written on the same subject in his dissertation entitled Quaestiones Archimedeae (1879). It will therefore suffice here to state briefly the main points of the discussion.
 
-The MSS. of the best class all had a common origin in a MS. which, so far as is known, is no longer extant. It is described in one of the copies made from it (to be mentioned later and dating from some time between a.p. 1499 and 1531) as ‘most ancient’ (zadavotarov), and all the evidence goes to show that it was written as early as the 9th or 10th century. At one time it was in the possession of George Valla, who taught at Venice between the years 1486 and 1499; and many important inferences with regard to its readings can be drawn from some translations of parts of Archimedes and Eutocius made by Valla himself and published in his book entitled de expetendis et fugiendis rebus (Venice, 1501).
-It appears to have been carefully copied from an original belonging to some one well versed in mathematics, and it contained figures drawn for the most part with great care and accuracy, but there was considerable confusion between the letters in the figures and those in the text. This MS., after the death of Valla in 1499, became the property of Albertus Pius Carpensis (Alberto Pio, prince of Carpi). Part of his library passed through various hands and ultimately reached the Vatican; but the fate of the Valla MS. appears to have been different, for we hear of its being in the possession of Cardinal Rodolphus Pius (Rodolfo Pio), a nephew of Albertus, in 1544, after which it seems to have disappeared.
+The MSS. of the best class all had a common origin in a MS. which, so far as is known, is no longer extant. It is described in one of the copies made from it (to be mentioned later and dating from some time between a.p. 1499 and 1531) as ‘most ancient’
+(zadavotarov), and all the evidence goes to show that it was written as early as the 9th or 10th century. At one time it was in the possession of George Valla, who taught at Venice between the years 1486 and 1499; and many important inferences with regard to its readings can be drawn from some translations of parts of Archimedes and Eutocius made by Valla himself and published in his book entitled de expetendis et fugiendis rebus (Venice, 1501).
+It appears to have been carefully copied from an original belonging to some one well versed in mathematics, and it contained figures drawn for the most part with great care and accuracy, but there was considerable confusion between the letters in the figures and those in the text. This MS., after the death of Valla in 1499, became the property of Albertus Pius Carpensis (Alberto Pio, prince of Carpi). Part of his library passed through various hands and ultimately reached the Vatican; but the fate of the Valla
+MS. appears to have been different, for we hear of its being in the possession of Cardinal Rodolphus Pius (Rodolfo Pio), a nephew of Albertus, in 1544, after which it seems to have disappeared.
 
 XXIV INTRODUCTION.
 
@@ -497,11 +527,15 @@ B (=Codex Parisinus 2360, olim Mediceus).
 C (=Codex Parisinus 2361, Fonteblandensis).
 
 Of these it is certain that B was copied from the Valla MS.
-This is proved by a note on the copy itself, which states that the archetype formerly belonged to George Valla and afterwards to Albertus Pius. From this it may also be inferred that B was written before the death of Albertus in 1531; for, if at the date of B the Valla MS. had passed to Rodolphus Pius, the name of the latter would presumably have been mentioned. The note referred to also gives a list of peculiar abbreviations used in the archetype, which list is of importance for the purpose of comparison with F and other MSS.
+This is proved by a note on the copy itself, which states that the archetype formerly belonged to George Valla and afterwards to
+Albertus Pius. From this it may also be inferred that B was written before the death of Albertus in 1531; for, if at the date of B the Valla MS. had passed to Rodolphus Pius, the name of the latter would presumably have been mentioned. The note referred to also gives a list of peculiar abbreviations used in the archetype, which list is of importance for the purpose of comparison with F and other MSS.
 
-From a note on C it appears that that MS. was written by one Christophorus Auverus at Rome in 1544, at the expense of Georgius Armagniacus (Georges d’Armagnac), Bishop of Rodez, then on a mission from King Francis I. to Pope Paul ITI. Further, a certain Guilelmus Philander, in a letter to Francis I. published in an edition of Vitruvius (1552), mentions that he was allowed, by the kindness of Cardinal Rodolphus Pius, acting at the instance of Georgius Armagniacus, to see and make extracts from a volume of Archimedes which was destined to adorn the library founded by Francis at Fontainebleau. He adds that the volume had been the property of George Valla. We can therefore hardly doubt that C was the copy which Georgius Armagniacus had made in order to present it to the library at Fontainebleau.
+From a note on C it appears that that MS. was written by one Christophorus Auverus at Rome in 1544, at the expense of
+Georgius Armagniacus (Georges d’Armagnac), Bishop of Rodez, then on a mission from King Francis I. to Pope Paul ITI. Further, a certain Guilelmus Philander, in a letter to Francis I. published in an edition of Vitruvius (1552), mentions that he was allowed, by the kindness of Cardinal Rodolphus Pius, acting at the instance of Georgius Armagniacus, to see and make extracts from a volume of Archimedes which was destined to adorn the library founded by Francis at Fontainebleau. He adds that the volume had been the property of George Valla. We can therefore hardly doubt that C was the copy which Georgius Armagniacus had made in order to present it to the library at Fontainebleau.
 
-Now F, B and C all contain the same works of Archimedes and Eutocius, and in the same order, viz. (1) two Books de sphaera et cylindro, (2) de dimensione circuli, (3) de conoidibus, (4) de lineis spiralibus, (5) de planis aeque ponderantibus, (6) arenarius, (7) quadratura parabolae, and the commentaries of Eutocius on (1) (2) and (5). At the end of the quadratura parabolae both F and B give the following lines:
+Now F, B and C all contain the same works of Archimedes and Eutocius, and in the same order, viz. (1) two Books de sphaera et cylindro, (2) de dimensione circuli, (3) de conoidibus, (4) de lineis spiralibus, (5) de planis aeque ponderantibus, (6) arenarius, (7) quadratura parabolae, and the commentaries of Eutocius on
+(1) (2) and (5). At the end of the quadratura parabolae both
+F and B give the following lines:
 
 edtuxoins A€ov yewmeTpa
 
@@ -512,23 +546,29 @@ MANUSCRIPTS. XXV
 
 and the contents only differing in the one respect that the last fragment repi érpwy is slightly longer in F than in C.
 
-A short preface to C states that the first page of the archetype was so rubbed and worn with age that not even the name of Archimedes could be read upon it, while there was no copy at Rome by means of which the defect could be made good, and further that the last page of Heron’s de mensuris was similarly obliterated. Now in F the first page was apparently left blank at first and afterwards written in by a different hand with many
+A short preface to C states that the first page of the archetype was so rubbed and worn with age that not even the name of
+Archimedes could be read upon it, while there was no copy at
+Rome by means of which the defect could be made good, and further that the last page of Heron’s de mensuris was similarly obliterated. Now in F the first page was apparently left blank at first and afterwards written in by a different hand with many
 gaps, while in B there are similar deficiencies and a note attached |
 by the copyist is to the effect that the first page of the archetype was indistinct. In another place (p. 4 of Vol. 11, ed. Heiberg) all three MSS. have the same lacuna, and the scribe of B notes that one whole page or even two are missing.
 
 Now C could not have been copied from F because the last page of the fragment zepi pérpwv is perfectly distinct in F; and, on the other hand, the archetype of F must have been illegible at the end because there is no word réAos at the end of F, nor any other of the signs by which copyists usually marked the completion of their task. Again, Valla’s translations show that his MS. had certain readings corresponding to correct readings in B and C instead of incorrect readings given by F. Hence F cannot have been Valla’s MS. itself.
 
-The positive evidence about F is as follows. Valla’s translations, with the exception of the few readings just referred to, agree completely with the text of F. From a letter written at Venice in 1491 by Angelus Politianus (Angelo Poliziano) to Laurentius Mediceus (Lorenzo de’ Medici), it appears that the former had found a MS. at Venice containing works by Archimedes and Heron and proposed to have it copied. As G. Valla then lived at Venice, the MS. can hardly have been any other but his, and no doubt F was actually copied from it in 1491 or soon after. - Confirmatory evidence for this origin of F is found in the fact that the form of most of the letters in it is older than the 15th century, and the abbreviations etc., while they all savour of an ancient archetype, agree marvellously with the description which the note to B above referred to gives of the abbreviations used in Valla’s MS. Further, it is remarkable that the corrupt passage corresponding to the illegible first page of the archetype just takes up one page of F, no more and no less.
+The positive evidence about F is as follows. Valla’s translations, with the exception of the few readings just referred to, agree completely with the text of F. From a letter written at
+Venice in 1491 by Angelus Politianus (Angelo Poliziano) to Laurentius Mediceus (Lorenzo de’ Medici), it appears that the former had found a MS. at Venice containing works by Archimedes and
+Heron and proposed to have it copied. As G. Valla then lived at Venice, the MS. can hardly have been any other but his, and no doubt F was actually copied from it in 1491 or soon after. - Confirmatory evidence for this origin of F is found in the fact that the form of most of the letters in it is older than the 15th century, and the abbreviations etc., while they all savour of an ancient archetype, agree marvellously with the description which the note to B above referred to gives of the abbreviations used in Valla’s MS. Further, it is remarkable that the corrupt passage corresponding to the illegible first page of the archetype just takes up one page of F, no more and no less.
 
 XXV1 INTRODUCTION.
 
-The natural inference from all the evidence is that F, B and C all had their origin in the Valla MS.; and of the three F is the most trustworthy. For (1) the extreme care with which the copyist of F kept to the original is illustrated by a number of mistakes in it which correspond to Valla’s readings but are corrected in B and ©, and (2) there is no doubt that the writer of B was somewhat of an expert and made many alterations on his own authority, not always with success.
+The natural inference from all the evidence is that F, B and
+C all had their origin in the Valla MS.; and of the three F is the most trustworthy. For (1) the extreme care with which the copyist of F kept to the original is illustrated by a number of mistakes in it which correspond to Valla’s readings but are corrected in B and ©, and (2) there is no doubt that the writer of B was somewhat of an expert and made many alterations on his own authority, not always with success.
 
 Passing to other MSS., we know that Pope Nicholas V. had a MS. of Archimedes which he caused to be translated into Latin.
 The translation was made by Jacobus Cremonensis (Jacopo Cassiani*), and one copy of this was written out by Joannes Regiomontanus (Johann Miiller of Konigsberg, near Hassfurt, in Franconia), about 1461, who not only noted in the margin a number of corrections of the Latin but added also in many places Greek readings from another MS. This copy by Regiomontanus is preserved at Nurnberg and was the source of the Latin translation given in the editio princeps of Thomas Gechauff Venatorius (Basel, 1544); it is called N® by Heiberg. (Another copy of the same translation is alluded to by Regiomontanus, and this is doubtless the Latin MS. 327 of 15th c¢. still extant at Venice.) From the fact that the translation of Jacobus Cremonensis has the same lacuna as that in F, B and C above referred to (Vol. 111, ed.
 Heiberg, p. 4), it seems clear that the translator had before him either the Valla MS. itself or (more likely) a copy of it, though the order of the books in the translation differs in one respect from that in our MSS., viz. that the arenarius comes after instead of before the quadratura parabolae.
 
-It is probable that the Greek MS. used by Regiomontanus was V (= Codex Venetus Marcianus cccv, of the 15th c.), which is still extant and contains the same books of Archimedes and Eutocius with the same fragment of Heron as F has, and in the same order. If the above conclusion that F dates from 1491 or thereabouts is correct, then, as V belonged to Cardinal Bessarione who died in 1472, it cannot have been copied from F, and the simplest way of accounting for its similarity to F is to suppose that it too was derived from
+It is probable that the Greek MS. used by Regiomontanus was V
+(= Codex Venetus Marcianus cccv, of the 15th c.), which is still extant and contains the same books of Archimedes and Eutocius with the same fragment of Heron as F has, and in the same order. If the above conclusion that F dates from 1491 or thereabouts is correct, then, as V belonged to Cardinal Bessarione who died in 1472, it cannot have been copied from F, and the simplest way of accounting for its similarity to F is to suppose that it too was derived from
 
 Valla’s MS.
 
@@ -558,9 +598,13 @@ XXV1l1 INTRODUCTION.
 
 identical ; and this probability is confirmed by a considerable agreement between the mistakes in Tartaglia and in Valla’s versions.
 
-But in the case of the quadratura parabolae and the diumensio circuli Tartaglia adopted bodily, without alluding in any way to the source of it, another Latin translation published by Lucas Gauricus ‘Iuphanensis ex regno Neapolitano” (Luca Gaurico of Gifuni) in 1503, and he copied it so faithfully as to reproduce most obvious errors and perverse punctuation, only filling up a few gaps and changing some figures and letters. This translation by Gauricus is seen, by means of a comparison with Valla’s readings and with the translation of Jacobus Cremonensis, to have been made from the same MS. as the latter, viz. that of Pope Nicolas V.
+But in the case of the quadratura parabolae and the diumensio circuli Tartaglia adopted bodily, without alluding in any way to the source of it, another Latin translation published by Lucas
+Gauricus ‘Iuphanensis ex regno Neapolitano” (Luca Gaurico of
+Gifuni) in 1503, and he copied it so faithfully as to reproduce most obvious errors and perverse punctuation, only filling up a few gaps and changing some figures and letters. This translation by Gauricus is seen, by means of a comparison with Valla’s readings and with the translation of Jacobus Cremonensis, to have been made from the same MS. as the latter, viz. that of Pope Nicolas V.
 
-Even where Tartaglia used the Valla MS. he does not seem to have taken very great pains to decipher it when it was not easily legible—it may be that he was unused to deciphering MSS8.—and in such cases he did not hesitate to draw from other sources. In one place (de planor. equilib. 11. 9) he actually gives as the Archimedean proof a paraphrase of Eutocius somewhat retouched and abridged, and in many other instances he has inserted corrections and interpolations from another Greek MS. which he once names. ‘This MS. appears to have been a copy made from F, with interpolations due to some one not unskilled in the subject-matter; and this interpolated copy of F was apparently also the source of the Niirnberg MS. now to be mentioned.
+Even where Tartaglia used the Valla MS. he does not seem to have taken very great pains to decipher it when it was not easily legible—it may be that he was unused to deciphering
+MSS8.—and in such cases he did not hesitate to draw from other sources. In one place (de planor. equilib. 11. 9) he actually gives as the Archimedean proof a paraphrase of Eutocius somewhat retouched and abridged, and in many other instances he has inserted corrections and interpolations from another Greek
+MS. which he once names. ‘This MS. appears to have been a copy made from F, with interpolations due to some one not unskilled in the subject-matter; and this interpolated copy of F was apparently also the source of the Niirnberg MS. now to be mentioned.
 
 N* (= Codex Norimbergensis) was written in the 16th century and brought from Rome to Niirnberg by Wilibald Pirckheymer.
 It contains the same works of Archimedes and Eutocius, and in the same order, as F, but was evidently not copied from F direct, while, on the other hand, it agrees so closely with Tartaglia’s version as to suggest a common origin. N* was used by Venatorius in preparing the editio princeps, and Venatorius corrected many mistakes in it with his own hand by notes in the margin or on slips attached thereto; he also made many alterations in the body of it, erasing the original, and sometimes wrote on it directions to the printer, so that it was probably actually used to print from. The character of the MS. shows it to belong to the same class as the others; it agrees with them in the more important errors and in having a similar lacuna at the beginning.
@@ -571,15 +615,18 @@ EDITIONS AND TRANSLATIONS. Sx1x
 It remains to enumerate the principal editions of the Greek text and the published Latin versions which are based, wholly or partially, upon direct collation of the MSS. These are as follows, in addition to Gaurico’s and Tartaglia’s translations.
 
 1. The editio princeps published at Basel in 1544 by Thomas
-Gechauff Venatorius under the title Archimedis opera quae quidem exstant omnia nunc primum graece et latine in lucem edita. Adiecta quoque sunt Hutocw Ascalonitae commentaria item graece et latine nunquam antea excusa. The Greek text and the Latin version in this edition were taken from different sources, that of the Greek text being N*, while the translation was Joannes Regiomontanus’ revised copy (N°) of the Latin version made by Jacobus Cremonensis from the MS. of Pope Nicolas V. The revision by Regiomontanus was effected by the aid of (1) another copy of the same translation still extant, (2) other Greek MSS., one of which was probably V, while another may have been Valla’s MS. itself.
+Gechauff Venatorius under the title Archimedis opera quae quidem exstant omnia nunc primum graece et latine in lucem edita. Adiecta quoque sunt Hutocw Ascalonitae commentaria item graece et latine nunquam antea excusa. The Greek text and the Latin version in this edition were taken from different sources, that of the Greek text being N*, while the translation was Joannes Regiomontanus’ revised copy (N°) of the Latin version made by Jacobus Cremonensis from the MS. of Pope Nicolas V. The revision by
+Regiomontanus was effected by the aid of (1) another copy of the same translation still extant, (2) other Greek MSS., one of which was probably V, while another may have been Valla’s MS. itself.
 
 2. A translation by F. Commandinus (containing the following
-works, circult dimensio, de lineis sprralibus, quadratura parabolae, de conoidibus et sphaeroidibus, de arenae numero) appeared at Venice in 1558 under the title Archimedis opera nonnulla wm latinum conversa et commentariis illustrata. For this translation several MSS. were used, among which was V, but none preferable to those which we now possess.
+works, circult dimensio, de lineis sprralibus, quadratura parabolae, de conoidibus et sphaeroidibus, de arenae numero) appeared at
+Venice in 1558 under the title Archimedis opera nonnulla wm latinum conversa et commentariis illustrata. For this translation several MSS. were used, among which was V, but none preferable to those which we now possess.
 
 3. D. Rivault’s edition, Archimedis opera quae exstant graece
 et latine novis demonstr. et comment. illustr. (Paris, 1615), gives only the propositions in Greek, while the proofs are in Latin and somewhat retouched. Rivault followed the Basel editio princeps with the assistance of B.
 
-4, Torelli’s edition (Oxford, 1792) entitled "Apxipndovs ta ow-Copeva peta tov Eiroxiov “Acxadwvitov tropvnydtwv, Archimedis quae supersunt omnia cum Kutocii Ascalonitae commentaris ex recensione J. Torelli Veronensis cum nova versione latina. Accedunt lectiones variantes ex codd. Mediceo et Parisiensibus. Torelli followed the Basel editio princeps in the main, but also collated V. The book was brought out after Torelli’s death by Abram Robertson, who added the collation of five more MSS., F, A, B, C, D, with the Basel edition. The collation however was not well done, and the edition was not properly corrected when in the press.
+4, Torelli’s edition (Oxford, 1792) entitled "Apxipndovs ta ow-Copeva peta tov Eiroxiov “Acxadwvitov tropvnydtwv, Archimedis quae supersunt omnia cum Kutocii Ascalonitae commentaris ex recensione J. Torelli Veronensis cum nova versione latina. Accedunt lectiones variantes ex codd. Mediceo et Parisiensibus. Torelli followed the Basel editio princeps in the main, but also collated V. The book was brought out after Torelli’s death by Abram
+Robertson, who added the collation of five more MSS., F, A, B, C, D, with the Basel edition. The collation however was not well done, and the edition was not properly corrected when in the press.
 
 XXX INTRODUCTION.
 
@@ -592,7 +639,10 @@ The relation of all the MSS. and the above editions and translations is well sho
 
 Codex Uallae saec. 1x—x
 
-Cod. Nicolai V F Tartalea Vv B C ce. 1453 ce. 1491 a. 1543 saec. Xv c. 1500 a. 1544 Ste ee ———— Cod. Tartaleae 1 Ed. Riualti
+Cod. Nicolai V F Tartalea Vv B C
+ce. 1453 ce. 1491 a. 1543 saec. Xv c. 1500 a. 1544
+Ste ee ————
+Cod. Tartaleae 1 Ed. Riualti
 | a. 1615
 N® saec. xvi 4 =
 | A, D Commandinus
@@ -601,7 +651,9 @@ Ed. Basil. 1544 saec. XVI 1558
 Gauricus Cremonensis ¢. 1460
 WN
 
-Cod. Uenet. 327 IND Se: 1461 saec. XV The remaining editions which give portions of Archimedes in Greek, and the rest of the translations of the complete works or parts of them which appeared before Heiberg’s edition, were not based upon any fresh collation of the original sources, though some excellent corrections of the text were made by some of the editors, notably Wallis and Nizze. The following books may be mentioned.
+Cod. Uenet. 327 IND Se: 1461 saec. XV
+The remaining editions which give portions of Archimedes in
+Greek, and the rest of the translations of the complete works or parts of them which appeared before Heiberg’s edition, were not based upon any fresh collation of the original sources, though some excellent corrections of the text were made by some of the editors, notably Wallis and Nizze. The following books may be mentioned.
 
 Joh. Chr. Sturm, Des wnvergleichlichen Archimedis Kunstbiicher, dibersetzt und erldutert (Nurnberg, 1670). This translation embraced all the works extant in Greek and followed three years after the same author’s separate translation of the Sand-reckoner.
 It appears from Sturm’s preface that he principally used the edition of Rivault.
@@ -612,13 +664,15 @@ Theodosii sphaerica methodo novo ilustrata et demonstrata (London,
 
 Wallis, Archimedis arenarius et dimensio circulr, Eutocit in hance commentarw cum versione et notis (Oxford, 1678), also given in Wallis’ Opera, Vol. 111. pp. 509—546, =
 
-Karl Friedr, Hauber, Archimeds zwei Biicher wiber Kugel wnd Cylinder. Ebendesselben Kreismessung. Uebersetzt mit Anmerkungen u. s. w. begleitet (Tiibingen, 1798).
+Karl Friedr, Hauber, Archimeds zwei Biicher wiber Kugel wnd
+Cylinder. Ebendesselben Kreismessung. Uebersetzt mit Anmerkungen u. s. w. begleitet (Tiibingen, 1798).
 
 TRANSLATIONS—ORDER OF WORKS. XXX1
 
 BF. Peyrard, Guvres @Archiméde, tradwites littéralement, avec un commentaire, survies dun mémoire du traducteur, sur un nouveau mirow ardent, et d’wn autre mémoire de M. Delambre, sur Varithmétique des Grecs. (Second edition, Paris, 1808.)
 
-Ernst Nizze, Archimedes von Syrakus vorhandene Werke, aus dem Griechischen tibersetzt und mit erliuternden und kritischen Anmerkungen begleitet (Stralsund, 1824).
+Ernst Nizze, Archimedes von Syrakus vorhandene Werke, aus dem
+Griechischen tibersetzt und mit erliuternden und kritischen Anmerkungen begleitet (Stralsund, 1824).
 
 The MSS. give the several treatises in the following order.
 
@@ -637,7 +691,8 @@ Waupirns, The Sand-reckoner.
 
 al
 
-TeTpaywvicuos TapaBorys (a name substituted later for that given to the treatise by Archimedes himself, which must undoubtedly have been rtetpaywwopos tis Tod opboywviov Kovov toynst), Quadrature of the Parabola.
+TeTpaywvicuos TapaBorys (a name substituted later for that given to the treatise by Archimedes himself, which must undoubtedly have been rtetpaywwopos tis Tod opboywviov
+Kovov toynst), Quadrature of the Parabola.
 
 To these should be added
 
@@ -658,7 +713,8 @@ medes always used the old term ‘section of a right-angled cone.’ Cf. Eutociu
 
 XXX INTRODUCTION.
 
-The books were not, however, written in the above order; and Archimedes himself, partly through his prefatory letters and partly by the use in later works of properties proved in earlier treatises, gives indications sufficient to enable the chronological sequence to be stated approximately as follows:
+The books were not, however, written in the above order; and
+Archimedes himself, partly through his prefatory letters and partly by the use in later works of properties proved in earlier treatises, gives indications sufficient to enable the chronological sequence to be stated approximately as follows:
 
 fl
 
@@ -679,7 +735,8 @@ On the equilibrium of planes, I.
 
 It should however be observed that, with regard to (7), no more is certain than that it was written after (6), and with regard to (8) no more than that it was later than (4) and before (9).
 
-In addition to the above we have a collection of Lemmas (Liber Assumptorum) which has reached us through the Arabic. The collection was first edited by S. Foster, Miscellanea (London, 1659), and next by Borelli in a book published at Florence, 1661, in which the title is given as Liber assumptorum Archimedis interprete Thebit ben Kora et exponente doctore Almochtasso Abilhasan. The Lemmas cannot, however, have been written by Archimedes in their present form, because his name is quoted in them more than once. The probability is that they were propositions collected by some Greek writer* of a later date for the purpose of elucidating some ancient work, though it is quite likely that some of the propositions were of Archimedean origin, e.g. those concerning the geometrical figures called respectively apBydost (literally
+In addition to the above we have a collection of Lemmas (Liber
+Assumptorum) which has reached us through the Arabic. The collection was first edited by S. Foster, Miscellanea (London, 1659), and next by Borelli in a book published at Florence, 1661, in which the title is given as Liber assumptorum Archimedis interprete Thebit ben Kora et exponente doctore Almochtasso Abilhasan. The Lemmas cannot, however, have been written by Archimedes in their present form, because his name is quoted in them more than once. The probability is that they were propositions collected by some Greek writer* of a later date for the purpose of elucidating some ancient work, though it is quite likely that some of the propositions were of Archimedean origin, e.g. those concerning the geometrical figures called respectively apBydost (literally
 
 * It would seem that the compiler of the Liber Asswmptorum must have
 drawn, to a considerable extent, from the same sources as Pappus. The number of propositions appearing substantially in the same form in both collections is, I think, even greater than has yet been noticed. ‘Tannery (La Géométrie grecque, p. 162) mentions, as instances, Lemmas 1, 4, 5, 6; but it will be seen from the notes in this work that there are several other coincidences.
@@ -706,10 +763,12 @@ accepting as a salinum one of the small silver bowls in the Roman ministerlum H.
 
 XXX1V INTRODUCTION,
 
-Archimedes is further credited with the authorship of the Catile-problem enunciated in the epigram edited by Lessing in
+Archimedes is further credited with the authorship of the
+Catile-problem enunciated in the epigram edited by Lessing in
 1773. According to the heading prefixed to the epigram it was
 communicated by Archimedes to the mathematicians at Alexandria in a letter to Eratosthenes*. There is also in the Scholia to Plato’s Charmides 165 & a reference to the problem ‘called by Archimedes the Cattle-problem” (ro KAyGev tr “Apxiuydovs Boexov zpdBAnpa).
-The question whether Archimedes really propounded the problem, or whether his name was only prefixed to it in order to mark the extraordinary difficulty of it, has been much debated. A complete account of the arguments for and against is given in an article by Krumbiegel in the Zeitschrift fiir Mathematik und Physik (Hist. litt. Abtheilwng) xxv. (1880), p. 121 sq., to which Amthor added (ibid. p. 153 sq.) a discussion of the problem itself. The general result of Krumbiegel’s investigation is to show (1) that
+The question whether Archimedes really propounded the problem, or whether his name was only prefixed to it in order to mark the extraordinary difficulty of it, has been much debated. A complete account of the arguments for and against is given in an article by Krumbiegel in the Zeitschrift fiir Mathematik und Physik
+(Hist. litt. Abtheilwng) xxv. (1880), p. 121 sq., to which Amthor added (ibid. p. 153 sq.) a discussion of the problem itself. The general result of Krumbiegel’s investigation is to show (1) that
 
 at the Museum which was found at Chaourse (Aisne) in France and is of a section sufficiently like the curve in the Salinon.
 
@@ -742,7 +801,8 @@ XXXV1 INTRODUCTION.
 
 ordinary editions of the time such as that of Isidorus of Miletus, the teacher of Eutocius, to which the latter several times alludes.
 
-In these circumstances the wonder is that so many more books have survived to the present day. As it is, they have lost to a considerable extent their original form. Archimedes wrote in the Doric dialect*, but in the best knéwn books (On the Sphere and Cylinder and the Measurement of a circle) practically all traces of that dialect have disappeared, while a partial loss of Doric forms has taken place in other books, of which however the Sandreckoner has suffered least. Moreover in all the books, except the Sand-reckoner, alterations and additions were first of all made by an interpolator who was acquainted with the Doric dialect, and then, at a date subsequent to that of Eutocius, the book On the Sphere and Cylinder and the Measurement of a circle were completely recast.
+In these circumstances the wonder is that so many more books have survived to the present day. As it is, they have lost to a considerable extent their original form. Archimedes wrote in the Doric dialect*, but in the best knéwn books (On the Sphere and
+Cylinder and the Measurement of a circle) practically all traces of that dialect have disappeared, while a partial loss of Doric forms has taken place in other books, of which however the Sandreckoner has suffered least. Moreover in all the books, except the Sand-reckoner, alterations and additions were first of all made by an interpolator who was acquainted with the Doric dialect, and then, at a date subsequent to that of Eutocius, the book On the Sphere and Cylinder and the Measurement of a circle were completely recast.
 
 Of the lost works of Archimedes the following can be identified.
 
@@ -763,7 +823,8 @@ LOST WORKS. XXXVll
 than those which could be expressed in the ordinary Greek notation. This system embraced all numbers up to the enormous figure which we should now represent by a 1 followed by 80,000 billion ciphers ; and, in setting out the same system in the Sandreckoner, Archimedes explains that he does so for the benefit of those who had not had the opportunity of seeing the earlier work addressed to Zeuxippus.
 
 3. wept Cvyav, On balances or levers, in which Pappus says (VIII.
-p. 1068) that Archimedes proved that “ greater circles overpower (kataxpatotor) lesser circles when they revolve about the same centre.” It was doubtless in this book that Archimedes proved the theorem assumed by him in the Quadrature of the Parabola, Prop. 6, viz. that, if a body hangs at rest from a point, the centre of gravity of the body and the point of suspension are in the same vertical line.
+p. 1068) that Archimedes proved that “ greater circles overpower (kataxpatotor) lesser circles when they revolve about the same centre.” It was doubtless in this book that Archimedes proved the theorem assumed by him in the Quadrature of the Parabola,
+Prop. 6, viz. that, if a body hangs at rest from a point, the centre of gravity of the body and the point of suspension are in the same vertical line.
 
 4, xevtpoBapixa, On centres of gravity. This work is mentioned by Simplicius on Aristot. de caelo 1. (Scholia in Arist. 508 a 30).
 Archimedes may be referring to it when he says (On the equilibrium of planes 1. 4) that it has before, been proved that the centre of _ gravity of two bodies taken together lies on the line joining the centres of gravity of the separate bodies. In the treatise On floating bodies Archimedes assumes that the centre of gravity of a segment of a paraboloid of revolution is on the axis of the segment at a distance from the vertex equal to $rds of its length. This may perhaps have been proved in the xevrpoBapixd, if it was not made the subject of a separate work.
@@ -804,7 +865,8 @@ In like manner, he speaks, in the preface of his treatise On the
 
 xl . INTRODUCTION,
 
-Sphere and Cylinder, of his discoveries with reference to those solids as supplementing the theorems about the pyramid, the cone and the cylinder proved by Eudoxus. He does not hesitate to say that certain problems baffled him for’a long time, and that the solution of some took him many years to effect; and in one place (in the preface to the book Oh Spirals) he positively insists, for the sake of pointing a moral, on specifying two propositions which he had enunciated and which proved on further investigation to be wrong. The same preface contains a generous eulogy of Conon, declaring that, but for his untimely death, Conon would have solved certain problems before him and would have enriched geometry by many other discoveries in the meantime,
+Sphere and Cylinder, of his discoveries with reference to those solids as supplementing the theorems about the pyramid, the cone and the cylinder proved by Eudoxus. He does not hesitate to say that certain problems baffled him for’a long time, and that the solution of some took him many years to effect; and in one place (in the preface to the book Oh Spirals) he positively insists, for the sake of pointing a moral, on specifying two propositions which he had enunciated and which proved on further investigation to be wrong. The same preface contains a generous eulogy of
+Conon, declaring that, but for his untimely death, Conon would have solved certain problems before him and would have enriched geometry by many other discoveries in the meantime,
 
 In some of his subjects Archimedes had no fore-runners, e.g. in hydrostatics, where he invented the whole science, and (so far as mathematical demonstration was concerned) in his mechanical investigations. In these cases therefore he had, in laying the foundations of the subject, to adopt a form more closely resembling that of an elementary textbook, but in the later parts he at once applied himself to specialised investigations.
 
@@ -812,7 +874,8 @@ Thus the historian of mathematics, in dealing with Archimedes’ obligations to 
 
 §1. Use of traditional geometrical methods.
 
-In my edition of the Conics of Apollonius*, I endeavoured, following the lead given in Zeuthen’s work, Die Lehre von den Kegelschnitten im Altertum, to give some account of what has been fitly called the geometrical algebra which played such an important part in the works of the Greek geometers. The two main methods included under the term were (1) the use of the theory of proportions, and (2) the method of application of areas, and it was shown that, while both methods are fully expounded in the Hlements of Euclid, the second was much the older of the two, being attributed by the pupils of Eudemus (quoted by Proclus) to the
+In my edition of the Conics of Apollonius*, I endeavoured, following the lead given in Zeuthen’s work, Die Lehre von den
+Kegelschnitten im Altertum, to give some account of what has been fitly called the geometrical algebra which played such an important part in the works of the Greek geometers. The two main methods included under the term were (1) the use of the theory of proportions, and (2) the method of application of areas, and it was shown that, while both methods are fully expounded in the Hlements of Euclid, the second was much the older of the two, being attributed by the pupils of Eudemus (quoted by Proclus) to the
 
 * Apollonius of Perga, pp. ci sqq.
 
@@ -820,7 +883,8 @@ RELATION OF ARCHIMEDES TO HIS PREDECESSORS. xli
 
 Pythagoreans. It was pointed out that the application of areas, as set forth in the second Book of Euclid and extended in the sixth, was made by Apollonius the means of expressing what he takes as the fundamental properties of the conic sections, namely the properties which we express by the Cartesian equations
 
-y? = pe, : = po, Y = px + a
+y? = pe, : = po,
+Y = px + a
 
 referred to any diameter and the tangent at its extremity as axes ; and the latter equation was compared with the results obtained in the 27th, 28th and 29th Props. of Euclid’s Book v1, which are equivalent to the solution, by geometrical means, of the quadratic equations
 
@@ -855,11 +919,13 @@ It is easy to see that this last expression is equal to w. a, for it reduces to
 h.hy— th, (h — a) —a (h—2)!
 =a(h, +h) -2’,
 
-=ax—a, since h,+h=a, SALON
+=ax—a, since h,+h=a,
+SALON
 
 It will readily be understood that the transformation of rectangles and squares in accordance with the methods of Euclid, Book 1, is just as important to Archimedes as to other geometers, and there is no need to enlarge on that form of geometrical algebra.
 
-The theory of proportions, as expounded in the fifth and sixth Books of Euclid, including the transformation of ratios (denoted by the terms componendo, dividendo, etc.) and the composition or multiplication of ratios, made it possible for the ancient geometers to deal with magnitudes in general and to work out relations between them with an effectiveness not much inferior to that of modern algebra, Thus the addition and subtraction of ratios could be effected by procedure equivalent to what we should in algebra
+The theory of proportions, as expounded in the fifth and sixth
+Books of Euclid, including the transformation of ratios (denoted by the terms componendo, dividendo, etc.) and the composition or multiplication of ratios, made it possible for the ancient geometers to deal with magnitudes in general and to work out relations between them with an effectiveness not much inferior to that of modern algebra, Thus the addition and subtraction of ratios could be effected by procedure equivalent to what we should in algebra
 
 * The object of Archimedes was no doubt to make the Lemma in Prop. 2
 (dealing with the summation of a series of terms of the form a.ra + (ra)?, where r successively takes the values 1, 2, 3,...) serve for the hyperboloid of revolution and the spheroid as well,
@@ -874,7 +940,8 @@ a My Gn,
 
 We have then, by multiplication,
 
-ioe fs Gy. \ hy hy
+ioe fs
+Gy. \ hy hy
 
 It is easy to understand how powerful such a method as that of proportions would become in the hands of an Archimedes, and a few
 
@@ -906,7 +973,8 @@ x
 Zoe
 zn
 
-and the result, after the elimination of y and z, is stated by Archimedes in a form equivalent to
+and the result, after the elimination of y and z, is stated by
+Archimedes in a form equivalent to
 
 M+n a+n 4@?
 
@@ -951,7 +1019,10 @@ half spheroid 4 BB’ as Di Sie ns arte sian ene ene gad cone ABB’ : (8);
 
 and he seeks to prove that
 
-segment A’PP’ 2a-«a Deane LPP eae The method is as follows. cone ABB’ ih (oF hand wo
+segment A’PP’ 2a-«a
+Deane LPP eae
+The method is as follows.
+cone ABB’ ih (oF hand wo
 
 We have a = —= ; Ai cone APP’ a-x y a-x &-#
 
@@ -974,13 +1045,15 @@ It follows from (8) that spheroid _ Aza segmt. APP’ (a—«a) (2a+2)’
 
 segmt. A’PP’ 42a — (a—«) (2a+ 2) whence r= 7 segmt. A PP (a—«) (2a + @)
 
-is 2 (2a—x)+(2a+2) (z =a~@) (a—«) (2a + «)
+is 2 (2a—x)+(2a+2) (z =a~@)
+(a—«) (2a + «)
 
 Now we have to obtain the ratio of the segment A’PP’ to the cone
 A’PP', and the comparison between the segment APP’ and the cone
 A’PP’ is made by combining two ratios ex aequali, Thus
 
-segmt. APP’ re Vas ConemAlPPe eB iaeeay LA)
+segmt. APP’ re Vas
+ConemAlPPe eB iaeeay LA)
 
 aa cone A _a-2 cone A'/PP’ a+a°
 
@@ -1012,7 +1085,8 @@ Archimedes wishes to arrive at, and, in order to prove that the required ratio i
 
 RELATION OF ARCHIMEDES TO HIS PREDECESSORS,  xlvii
 
-Qa—«a a Now = 1 + a—2 a-—2
+Qa—«a a
+Now = 1 + a—2 a-—2
 
 lI
 —
@@ -1062,7 +1136,8 @@ Archimedes quotes the theorem that circles are to one another as the squares on 
 
 xlvii INTRODUCTION.
 
-any given magnitude of those which are comparable with one another (r&v mpos GAAnAa eyopevwv).” We know that Hippocrates of Chios proved the theorem that circles are to one another as the squares on their diameters, but no clear conclusion can ‘be established as to the method which he used. On the other hand, Eudoxus (who is _ mmentioned in the preface to The Sphere and Cylinder as having proved two theorems in solid geometry to be mentioned presently) is generally credited with the invention of the method of exhaustion by which Euclid proves the proposition in question in x11, 2. The lemma stated by Archimedes to have been used in the original proof is not however found in that form in Euclid and is not used in the proof of xil. 2, where the lemma used is that proved by him in x. 1, viz. that “Given two unequal magnitudes, if from the greater [a part] be subtracted greater than the half, if from the remainder [a part] greater than the half be subtracted, and so on continually, there will be left some magnitude which will be less than the lesser given magnitude.” This last lemma is frequently assumed by Archimedes, and the application of it to equilateral polygons inscribed in a circle or sector in the manner of x11. 2 is referred to as having been handed down in the Hlements*, by which it is clear that only Euclid’s Hlements can be meant. The apparent difficulty caused by the mention of ¢wo lemmas in connexion with the theorem in question can, however, I think, be explained by reference to the proof of x. 1 in Euclid. He there takes the lesser magnitude and says that it is possible, by multiplying it, to make it some time exceed the greater, and this statement he clearly bases on the 4th definition of Book v. to the effect that ‘‘ magnitudes are said to bear a ratio to one another, which can, if multiplied, exceed one another.”
+any given magnitude of those which are comparable with one another (r&v mpos GAAnAa eyopevwv).” We know that Hippocrates of Chios proved the theorem that circles are to one another as the squares on their diameters, but no clear conclusion can ‘be established as to the method which he used. On the other hand, Eudoxus (who is _ mmentioned in the preface to The Sphere and Cylinder as having proved two theorems in solid geometry to be mentioned presently) is generally credited with the invention of the method of exhaustion by which Euclid proves the proposition in question in x11, 2. The lemma stated by Archimedes to have been used in the original proof is not however found in that form in Euclid and is not used in the proof of xil. 2, where the lemma used is that proved by him in x. 1, viz. that “Given two unequal magnitudes, if from the greater [a part] be subtracted greater than the half, if from the remainder [a part] greater than the half be subtracted, and so on continually, there will be left some magnitude which will be less than the lesser given magnitude.” This last lemma is frequently assumed by
+Archimedes, and the application of it to equilateral polygons inscribed in a circle or sector in the manner of x11. 2 is referred to as having been handed down in the Hlements*, by which it is clear that only Euclid’s Hlements can be meant. The apparent difficulty caused by the mention of ¢wo lemmas in connexion with the theorem in question can, however, I think, be explained by reference to the proof of x. 1 in Euclid. He there takes the lesser magnitude and says that it is possible, by multiplying it, to make it some time exceed the greater, and this statement he clearly bases on the 4th definition of Book v. to the effect that ‘‘ magnitudes are said to bear a ratio to one another, which can, if multiplied, exceed one another.”
 Since then the smaller magnitude in x. 1 may be regarded as the difference between some two unequal magnitudes, it is clear that the lemma first quoted by Archimedes is in substance used to prove the lemma in x. 1 which appears to play so much larger a part in the investigations in quadrature and cubature which have come down to us.
 
 The two theorems which Archimedes attributes to Eudoxus by namet are
@@ -1094,7 +1169,8 @@ In the preface to the Quadrature of the Parabola he says that earlier geometers 
 
 (8) Spheres have to one another the triplicate ratio of their diameters ; and he adds that this proposition and the first of those which he attributes to Eudoxus, numbered (1) above, were proved by means of the same lemma, viz. that the difference between any two unequal magnitudes can be so multiplied as to exceed any given magnitude, while (if the text of Heiberg is right) the second of the propositions of Eudoxus, numbered (2), was proved by means of “a lemma similar to that aforesaid.” As a matter of fact, all the propositions (1) to (8) are given in Euclid’s twelfth Book, except (5), which, however, is an easy deduction from (2) ; and (1), (2), (3), and (7) all depend upon the same lemma [x. 1] as that used in Eucl. xit. 2.
 
-The proofs of the above seven propositions, excluding (5), as given by Euclid are too long to quote here, but the following sketch will show the line taken in the proofs and the order of the propositions. Suppose ABCD to be a pyramid with a triangular base, and suppose it to be cut by two planes, one bisecting AB, AC, AD in F, G, EF respectively, and the other bisecting BC, BD, BA in H, K, F respectively. These planes are then each parallel to one face, and they cut off two pyramids each similar to the original
+The proofs of the above seven propositions, excluding (5), as given by Euclid are too long to quote here, but the following sketch will show the line taken in the proofs and the order of the propositions. Suppose ABCD to be a pyramid with a triangular base, and suppose it to be cut by two planes, one bisecting AB, AC,
+AD in F, G, EF respectively, and the other bisecting BC, BD, BA in H, K, F respectively. These planes are then each parallel to one face, and they cut off two pyramids each similar to the original
 
 * Lemmas placed between Props. 16 and 17 of Book 1. On the Sphere and
 Cylinder.
@@ -1113,7 +1189,8 @@ are greater than one half of the original pyramid [xu. 3]. It is next proved [xu
 
 RELATION OF ARCHIMEDES TO HIS PREDECESSORS. hi
 
-is true of the pyramids [xu. 8]. A corollary gives the obvious extension to the case of similar pyramids with polygonal bases, The proposition [x11. 9] that, in equal pyramids with triangular bases, the bases are reciprocally proportional to the heights is proved by the same method of completing the parallelepipeds and using x1. 34; and similarly for the converse. It is next proved [x11. 10] that, if in the circle which is the base of a cylinder a square be described, and then polygons be successively described by bisecting the ares remaining in each case, and so doubling the number of sides, and if prisms of the same height as the cylinder be erected on the square and the polygons as bases respectively, the prism with the square base will be greater than half the cylinder, the next prism will add to it more than half of the remainder, and so on. And each prism is triple of the pyramid with the same base and altitude. Thus the same method of exhaustion as that in xu. 2 proves that any cone is one third part of the cylinder with the same base and equal height. Exactly the same method is used to prove [x11. 11] that cones and cylinders which have the same height are to one another as their bases, and [x11. 12] that similar cones and cylinders are to one another in the triplicate ratio of the diameters of their bases (the latter proposition depending of course on the similar proposition x11. 8 for pyramids). The next three propositions are proved without fresh recourse to x. 1. Thus the criterion of equimultiples laid down in Def. 5 of Book v. is used to prove [x1 13] that, if a cylinder be cut by a plane parallel to its bases, the resulting cylinders are to one another as their axes. It is an easy deduction [xu. 14] that cones and cylinders which have equal bases are proportional to their heights, and [xu. 15] that in equal cones and cylinders the bases are reciprocally proportional to the heights, and, conversely, that cones or cylinders having this property are equal. Lastly, to prove that spheres are to one another in the triplicate ratio of their diameters [x1. 18], a new procedure is adopted, involving two preliminary propositions. In the first of these [x11. 16] it is proved, by an application of the usual lemma x. l, that, if two concentric circles are given (however nearly equal), an equilateral polygon can be inscribed in the outer circle whose sides do not touch the inner ; the second proposition [x11. 17] uses the result of the first to prove that, given two concentric spheres, it is possible to inscribe a certain polyhedron in the outer
+is true of the pyramids [xu. 8]. A corollary gives the obvious extension to the case of similar pyramids with polygonal bases, The proposition [x11. 9] that, in equal pyramids with triangular bases, the bases are reciprocally proportional to the heights is proved by the same method of completing the parallelepipeds and using x1. 34; and similarly for the converse. It is next proved [x11. 10] that, if in the circle which is the base of a cylinder a square be described, and then polygons be successively described by bisecting the ares remaining in each case, and so doubling the number of sides, and if prisms of the same height as the cylinder be erected on the square and the polygons as bases respectively, the prism with the square base will be greater than half the cylinder, the next prism will add to it more than half of the remainder, and so on. And each prism is triple of the pyramid with the same base and altitude. Thus the same method of exhaustion as that in xu. 2 proves that any cone is one third part of the cylinder with the same base and equal height. Exactly the same method is used to prove [x11. 11] that cones and cylinders which have the same height are to one another as their bases, and
+[x11. 12] that similar cones and cylinders are to one another in the triplicate ratio of the diameters of their bases (the latter proposition depending of course on the similar proposition x11. 8 for pyramids). The next three propositions are proved without fresh recourse to x. 1. Thus the criterion of equimultiples laid down in Def. 5 of Book v. is used to prove [x1 13] that, if a cylinder be cut by a plane parallel to its bases, the resulting cylinders are to one another as their axes. It is an easy deduction [xu. 14] that cones and cylinders which have equal bases are proportional to their heights, and [xu. 15] that in equal cones and cylinders the bases are reciprocally proportional to the heights, and, conversely, that cones or cylinders having this property are equal. Lastly, to prove that spheres are to one another in the triplicate ratio of their diameters [x1. 18], a new procedure is adopted, involving two preliminary propositions. In the first of these [x11. 16] it is proved, by an application of the usual lemma x. l, that, if two concentric circles are given (however nearly equal), an equilateral polygon can be inscribed in the outer circle whose sides do not touch the inner ; the second proposition [x11. 17] uses the result of the first to prove that, given two concentric spheres, it is possible to inscribe a certain polyhedron in the outer
 
 a2
 
@@ -1133,7 +1210,9 @@ and Aristaeus.
 
 (a) if PV be the diameter of a segment and QVq the chord parallel to the tangent at P, then QV=Vq;
 
-(6) if the tangent at @ meet VP produced in 7, then 1A ee ES (c) if two chords QVq, Q'V’q' each parallel to the tangent at P meet the diameter PV in V, V' respectively, PY SP VASO Oe
+(6) if the tangent at @ meet VP produced in 7, then 1A ee ES
+(c) if two chords QVq, Q'V’q' each parallel to the tangent at P meet the diameter PV in V, V' respectively,
+PY SP VASO Oe
 
 2, If straight lines drawn from the same point touch any conic section whatever, and if two chords parallel to the respective tangents intersect one another, then the rectangles under the segments of the chords are to one another as the squares on the parallel tangents respectively.
 
@@ -1144,13 +1223,16 @@ RELATION OF ARCHIMEDES TO HIS PREDECESSORS. hii
 
 QQ’ any chord not perpendicular to the axis which is bisected in V’ by the diameter PV, » the parameter of the ordinates to PV, and if QD be drawn perpendicular to PV, then
 
-OV" OD3=0 <Dys [On Conoids and Spheroids, Prop. 3, which see. ]
+OV" OD3=0 <Dys
+[On Conoids and Spheroids, Prop. 3, which see. ]
 
 The properties of a parabola, PV’=p,. AN, and QV?=p.PV, were already well known before the time of Archimedes. In fact the former property was used by Menaechmus, the discoverer of conic sections, in his duplication of the cube.
 
 It may be taken as certain that the following properties of the ellipse and hyperbola were proved in the Conics of Euclid.
 
-l. For the ellipse Poway A Vt NV PAN A aCe 2 OA and Vk en WN OE Vee he Vous (1) iO de (Either proposition could in fact be derived from the proposition
+l. For the ellipse
+Poway A Vt NV PAN A aCe 2 OA and Vk en WN OE Vee he Vous (1) iO de
+(Either proposition could in fact be derived from the proposition
 
 about the rectangles under the segments of intersecting chords above referred to.)
 
@@ -1167,13 +1249,15 @@ This property, in the particular case of the rectangular hyperbola, was known to
 
 It is probable also that the property of the subnormal of the parabola (VG=4 ,) was known to Archimedes’ predecessors. It is tacitly assumed, On floating bodies, 11. 4, etc.
 
-From the assumption that, in the hyperbola, 47’< AWN (where N is the foot of the ordinate from P, and 7’ the point in which the
+From the assumption that, in the hyperbola, 47’< AWN (where
+N is the foot of the ordinate from P, and 7’ the point in which the
 
 liv INTRODUCTION.
 
 tangent at P meets the transverse axis) we may perhaps infer that the harmonic property
 
-LE LP T= 2a) ele We or at least the particular case of it, VAS SAAN eA
+LE LP T= 2a) ele We or at least the particular case of it,
+VAS SAAN eA
 
 was known before Archimedes’ time.
 
@@ -1205,7 +1289,8 @@ RELATION OF ARCHIMEDES TO HIS PREDECESSORS. lv
 Suppose that the plane of the paper represents the plane section through the axis AV which intersects the given plane section at right angles, and let 4’O be the line of intersection.
 Let POP’ be any double ordinate to AV in the section through the axis, meeting A’O and 4NV at right angles in O, WV respectively. Draw A’ perpendicular to AJ.
 
-Suppose a perpendicular drawn from 0 to A’O in the plane of‘the given section parallel to the axis, and let y be the length intercepted by the surface on this perpendicular.
+Suppose a perpendicular drawn from 0 to
+A’O in the plane of‘the given section parallel to the axis, and let y be the length intercepted by the surface on this perpendicular.
 
 Then, since the extremity of y is on the circular section whose diameter is PP’,
 
@@ -1230,21 +1315,27 @@ the given plane section at right angles in A’O. Let the hyperbola
 lvi INTRODUCTION.
 
 PAP’ in the plane of the paper represent the plane section through the axis, and let C be the centre (or the vertex of the enveloping cone). Draw OC’ perpendicular to CA, and produce OA’ to meet it in C’. Let the rest of the construction be as before.
-Suppose that Wham ONaty, QO=%
+Suppose that
+Wham ONaty, QO=%
 
 and let y have the same meaning as before.
-Then f=2=PO OP aE N =A a And, by the property of the original hyperbola, PN’®: CN?-CA?=A'M? : CM? -—CA? (which is constant).
+Then f=2=PO OP aE N =A a
+And, by the property of the original hyperbola,
+PN’®: CN?-CA?=A'M? : CM? -—CA? (which is constant).
 Thus A’M?: CM’?—CA’?=PN? : CN?—-CA?
-=PN*—A'’M* : CN*—-CM ay? 3 °—@*,
+=PN*—A'’M* : CN*—-CM
+ay? 3 °—@*,
 
 whence it appears that the section is a hyperbola similar to the original one.
 
 3. Section of a hyperboloid of revolution by a plane passing
 through the centre (or the vertex of the enveloping cone).
 
-I think there can be no doubt that Archimedes would have proved his proposition about this section by means of the same general property of conics which he uses to prove Props. 3 and 12—14 of the same treatise, and which he enunciates at the beginning of Prop. 3 as a known theorem proved in the “elements of conics,” viz. that the rectangles under the segments of intersecting chords are as the squares of the parallel tangents.
+I think there can be no doubt that Archimedes would have proved his proposition about this section by means of the same general property of conics which he uses to prove Props. 3 and 12—14 of the same treatise, and which he enunciates at the beginning of
+Prop. 3 as a known theorem proved in the “elements of conics,” viz. that the rectangles under the segments of intersecting chords are as the squares of the parallel tangents.
 
-Let the plane of the paper represent the plane section through the axis which intersects the given plane passing through the centre at right angles. Let C'A’O be the line of intersection, C being the centre, and A’ being the point where CA’O meets the surface. Suppose CAIN to be the axis of the hyperboloid, and POp, P'O'p’ two double ordinates to it in the plane section through the axis, meeting CA’O in O, O’ respectively ; similarly let 4’JZ be the ordinate from A’. Draw the tangents at A and dA’ to the section through the axis meeting in 7’, and let QOq, Q'0'q’ be the two double ordinates in the same section which are parallel to the tangent at A’ and pass through O, O’ respectively.
+Let the plane of the paper represent the plane section through the axis which intersects the given plane passing through the centre at right angles. Let C'A’O be the line of intersection, C being the centre, and A’ being the point where CA’O meets the surface. Suppose CAIN to be the axis of the hyperboloid, and
+POp, P'O'p’ two double ordinates to it in the plane section through the axis, meeting CA’O in O, O’ respectively ; similarly let 4’JZ be the ordinate from A’. Draw the tangents at A and dA’ to the section through the axis meeting in 7’, and let QOq, Q'0'q’ be the two double ordinates in the same section which are parallel to the tangent at A’ and pass through O, O’ respectively.
 
 Suppose, as before, that y, y’ are the lengths cut off by the
 
@@ -1260,7 +1351,11 @@ Then, by the property of the intersecting chords, we have, since
 Q0 = 049,
 POMOp OC ZzTA OTA?
 
-mPOU, Os 0 One Also y= PO. Op, y7=P'0' . 0'n', and, by the property of the hyperbola, QO” 948 =a PDO 8k oh It follows, ew aequali, that (oN ees eet) Heater Mille Rt ae OETA EI 7 (a), and therefore that the section is a hyperbola.
+mPOU, Os 0 One
+Also y= PO. Op, y7=P'0' . 0'n', and, by the property of the hyperbola,
+QO” 948 =a PDO 8k oh
+It follows, ew aequali, that
+(oN ees eet) Heater Mille Rt ae OETA EI 7 (a), and therefore that the section is a hyperbola.
 
 To prove that this hyperbola is not similar to the generating hyperbola, we draw CC’ perpendicular to Cd, and Cd’ parallel to CA meeting CC’ in C’ and Pp in U.
 
@@ -1317,13 +1412,15 @@ before it was finally pronounced that the hyperbola represented by the equation 
 
 RELATION OF ARCHIMEDES TO HIS PREDECESSORS. ix
 
-We are now in a position to consider the meaning of Archimedes’ remark that “the proofs of all these properties are manifest.” In the first place, it is not likely that “‘manifest”” means “known” as having been proved by earlier geometers ; for Archimedes’ habit is to be precise in stating the fact whenever he uses important propositions due to his immediate predecessors, as witness his references to Eudoxus, to the Hlements [of Euclid], and to the “elements of conics.” When we consider the remark with reference to the cases of the sections parallel to the axes of the surfaces respectively, a natural interpretation of it is to suppose that Archimedes meant simply that the theorems are such as can easily be deduced from the fundamental properties of the three conics now expressed by their equations, coupled with the consideration that the sections by planes perpendicular to the axes are circles. But I think that this particular explanation of the ‘‘ manifest” character of the proofs is not so applicable to the third of the theorems stating that any plane section of a hyperboloid of revolution through the vertex of the enveloping cone but not through the axis is a hyperbola. This fact is indeed no more “manifest” in the ordinary sense of the term than is the like theorem about the spheroid, viz. that any section through the centre but not through the axis is an ellipse. But this latter theorem is not given along with the other in Prop. 11 as being “manifest”; the proof of it is included in the more general proposition (14) that any section of a spheroid not perpendicular to the axis is an ellipse, and that parallel sections are similar. Nor, seeing that the propositions are essentially similar in character, can I think it possible that Archimedes wished it to be understood, as Zeuthen suggests, that the proposition about the hyperboloid alone, and not the other, should be proved directly by means of the geometrical equivalent of the Cartesian equation of the conic, and not by means of the property of the rectangles under the segments of intersecting chords, used earlier [Prop. 3] with reference to the parabola and later for the case of the spheroid and the elliptic sections of the conoids and spheroids generally. This is the more unlikely, I think, because the proof by means of the equation of the conic alone would present much more difficulty to the Greek, and therefore could hardly be called “ manifest.”
+We are now in a position to consider the meaning of Archimedes’ remark that “the proofs of all these properties are manifest.” In the first place, it is not likely that “‘manifest”” means “known” as having been proved by earlier geometers ; for Archimedes’ habit is to be precise in stating the fact whenever he uses important propositions due to his immediate predecessors, as witness his references to Eudoxus, to the Hlements [of Euclid], and to the
+“elements of conics.” When we consider the remark with reference to the cases of the sections parallel to the axes of the surfaces respectively, a natural interpretation of it is to suppose that Archimedes meant simply that the theorems are such as can easily be deduced from the fundamental properties of the three conics now expressed by their equations, coupled with the consideration that the sections by planes perpendicular to the axes are circles. But I think that this particular explanation of the ‘‘ manifest” character of the proofs is not so applicable to the third of the theorems stating that any plane section of a hyperboloid of revolution through the vertex of the enveloping cone but not through the axis is a hyperbola. This fact is indeed no more “manifest” in the ordinary sense of the term than is the like theorem about the spheroid, viz. that any section through the centre but not through the axis is an ellipse. But this latter theorem is not given along with the other in Prop. 11 as being “manifest”; the proof of it is included in the more general proposition (14) that any section of a spheroid not perpendicular to the axis is an ellipse, and that parallel sections are similar. Nor, seeing that the propositions are essentially similar in character, can I think it possible that Archimedes wished it to be understood, as Zeuthen suggests, that the proposition about the hyperboloid alone, and not the other, should be proved directly by means of the geometrical equivalent of the Cartesian equation of the conic, and not by means of the property of the rectangles under the segments of intersecting chords, used earlier [Prop. 3] with reference to the parabola and later for the case of the spheroid and the elliptic sections of the conoids and spheroids generally. This is the more unlikely, I think, because the proof by means of the equation of the conic alone would present much more difficulty to the Greek, and therefore could hardly be called “ manifest.”
 
 It seems necessary therefore to seek for another explanation, and I think it is the following. The theorems, numbered 1, 2, and
 
 lx INTRODUCTION.
 
-4 above, about sections of conoids and spheroids parallel to the axis are used afterwards in Props. 15-17 relating to tangent planes ; whereas the theorem (3) about the section of the hyperboloid by a plane through the centre but not through the axis is not used in connexion with tangent planes, but only for formally proving that a straight line drawn from any point on a hyperboloid parallel to any transverse diameter of the hyperboloid falls, on the convex side of the surface, without it, and on the concave side within it. Hence it does not seem so probable that the four theorems were collected in Prop. 11 on account of the use made of them later, as that they were inserted in the particular place with special reference to the three propositions (12—14) immediately following and treating of the elliptic sections of the three surfaces. The main object of the whole treatise was the determination of the volumes of segments of the three solids cut off by planes, and hence it was first necessary to determine all the sections which were ellipses or circles and therefore could form the bases of the segments. Thus in Props. 12-14 Archimedes addresses himself to finding the elliptic sections, but, before he does this, he gives the theorems grouped in Prop. 11 by way of clearing the ground, so as to enable the propositions about elliptic sections to be enunciated with the utmost precision. Prop. 11 contains, in fact, explanations directed to defining the scope of the three following propositions rather than theorems definitely enunciated for their own sake; Archimedes thinks it necessary to explain, before passing to elliptic sections, that sections perpendicular to the axis of each surface are not ellipses but circles, and that some sections of each of the two conoids are neither ellipses nor circles, but parabolas and hyperbolas respectively. It is as if he had said, ‘“‘ My object being to find the volumes of segments of the three solids cut off by circular or elliptic sections, I proceed to consider the various elliptic sections ; but I should first explain that sections at right angles to the axis are not ellipses but circles, while sections of the conoids by planes drawn in a certain manner are neither ellipses nor circles, but parabolas and hyperbolas respectively. With these last sections I am not concerned in the next propositions, and I need not therefore cumber my book with the proofs ; but, as some of them can be easily supplied by the help of the ordinary properties of conics, and others by means of the methods illustrated in the propositions now about to be given, I leave them as an exercise for
+4 above, about sections of conoids and spheroids parallel to the axis are used afterwards in Props. 15-17 relating to tangent planes ; whereas the theorem (3) about the section of the hyperboloid by a plane through the centre but not through the axis is not used in connexion with tangent planes, but only for formally proving that a straight line drawn from any point on a hyperboloid parallel to any transverse diameter of the hyperboloid falls, on the convex side of the surface, without it, and on the concave side within it. Hence it does not seem so probable that the four theorems were collected in Prop. 11 on account of the use made of them later, as that they were inserted in the particular place with special reference to the three propositions (12—14) immediately following and treating of the elliptic sections of the three surfaces. The main object of the whole treatise was the determination of the volumes of segments of the three solids cut off by planes, and hence it was first necessary to determine all the sections which were ellipses or circles and therefore could form the bases of the segments. Thus in Props. 12-14
+Archimedes addresses himself to finding the elliptic sections, but, before he does this, he gives the theorems grouped in Prop. 11 by way of clearing the ground, so as to enable the propositions about elliptic sections to be enunciated with the utmost precision. Prop. 11 contains, in fact, explanations directed to defining the scope of the three following propositions rather than theorems definitely enunciated for their own sake; Archimedes thinks it necessary to explain, before passing to elliptic sections, that sections perpendicular to the axis of each surface are not ellipses but circles, and that some sections of each of the two conoids are neither ellipses nor circles, but parabolas and hyperbolas respectively. It is as if he had said, ‘“‘ My object being to find the volumes of segments of the three solids cut off by circular or elliptic sections, I proceed to consider the various elliptic sections ; but I should first explain that sections at right angles to the axis are not ellipses but circles, while sections of the conoids by planes drawn in a certain manner are neither ellipses nor circles, but parabolas and hyperbolas respectively. With these last sections I am not concerned in the next propositions, and I need not therefore cumber my book with the proofs ; but, as some of them can be easily supplied by the help of the ordinary properties of conics, and others by means of the methods illustrated in the propositions now about to be given, I leave them as an exercise for
 
 the reader.” This will, I think, completely explain the assumption
 
@@ -1355,9 +1452,11 @@ The text of this lemma and the attached figure are not satisfactory as they stan
 
 E
 
-If now AB be no longer given in position and A, B be no longer given but lie on straight lines AE, HB given in position}, the point C raised above [the plane containing AH, HB) is on a surface given in position. And this was proved.”
+If now AB be no longer given in position and A, B be no longer given but lie on straight lines
+AE, HB given in position}, the point C raised above [the plane containing AH, HB) is on a surface given in position. And this was proved.”
 
-According to this interpretation, it is asserted that, if 4 moves with one extremity on each of the lines 4#, HB which are fixed, while DC is in a fixed direction and 4D. DB: DC? is constant, then C’ lies on a certain surface. So far as the first sentence is concerned, AB remains of constant length, but it is not made precisely clear whether, when AB is no longer given in position, its length may also vary§. If however AB remains of constant length for all positions which it assumes, the surface which is the locus of C would be a complicated one which we cannot suppose that Euclid could have profitably investigated. It may, therefore, be that Pappus purposely left the enunciation somewhat vague in order to make it appear to cover several surface-loci which, though belonging to the same type, were separately discussed by Euclid as involving
+According to this interpretation, it is asserted that, if 4 moves with one extremity on each of the lines 4#, HB which are fixed, while DC is in a fixed direction and 4D. DB: DC? is constant, then C’ lies on a certain surface. So far as the first sentence is concerned, AB remains of constant length, but it is not made precisely clear whether, when AB is no longer given in position, its length may also vary§. If however AB remains of constant length for all positions which it assumes, the surface which is the locus of C would be a complicated one which we cannot suppose that Euclid could have profitably investigated. It may, therefore, be that
+Pappus purposely left the enunciation somewhat vague in order to make it appear to cover several surface-loci which, though belonging to the same type, were separately discussed by Euclid as involving
 
 * Pappus, p. 1004.
 
@@ -1375,7 +1474,8 @@ It is at least open to conjecture, as Zeuthen has pointed out*, that two cases o
 
 (1) In the first case, where the length of AB is constant and the two fixed lines parallel, we should have a surface described by a conic moving bodily+. This surface would be a cylindrical surface, though it would only have been called a “ cylinder” by the ancients in the case where the moving conic was an ellipse, since the essence of a “cylinder” was that it could be bounded between two parallel circular sections. If then the moving conic was an ellipse, it would not be difficult to find the circular sections of the cylinder ; this could be done by first taking a section at right angles to the axis, after which it could be proved, after the manner of Archimedes, On Conoids and Spheroids, Prop. 9, first that the section is an ellipse or a circle, and then, in the former case, that a section made by a plane drawn at a certain inclination to the ellipse and passing through, or parallel to, the major axis is a circle. There was nothing to prevent Euclid from investigating the surface similarly generated by a moving hyperbola or parabola; but there would be no circular sections, and hence the surfaces might perhaps not have been considered as of very great importance,
 
-(2) In the second case, where AH, BE meet at a point and AB moves always parallel to itself, the surface generated is of course a cone. Some particular cases of this sort may easily have been discussed by Euclid, but he could hardly have dealt with the general case, where DC has any direction whatever, up to the point of showing that the surface was really a cone in the sense in which the Greeks understood the term, or (in other words) of finding the circular sections. To do this it would have been necessary to determine the principal planes, or to solve the dis-
+(2) In the second case, where AH, BE meet at a point and
+AB moves always parallel to itself, the surface generated is of course a cone. Some particular cases of this sort may easily have been discussed by Euclid, but he could hardly have dealt with the general case, where DC has any direction whatever, up to the point of showing that the surface was really a cone in the sense in which the Greeks understood the term, or (in other words) of finding the circular sections. To do this it would have been necessary to determine the principal planes, or to solve the dis-
 
 * Zeuthen, Die Lehre von den Kegelschnitten, pp. 425 sqq.
 + This would give a surface generated by a moving line, defoduKds ypaumrs
@@ -1404,7 +1504,8 @@ RELATION OF ARCHIMEDES TO HIS PREDECESSORS, lxv
 
 could, in that case at least, be found by the same method as that used by Archimedes (On Conoids and Spheroids, Prop. 8) in the rather more general case where the perpendicular from the vertex of the cone on the plane of the given elliptic section does not necessarily pass through the focus.
 
-(2) Another natural conjecture would be to suppose that, by means of the proposition given by Pappus, Euclid found the locus of a point whose distance from a given point is in a given ratio to tts distance from a fixed plane. This would have given surfaces identical with the conoids and spheroids discussed by Archimedes excluding the spheroid generated by the revolution of an ellipse about the minor axis. We are thus brought to the same point as Chasles who conjectured that the Suzfuce-loci of Euclid dealt with surfaces of revolution of the second degree and sections of the same*, Recent writers have generally regarded this theory as improbable. Thus Heiberg says that the conoids and spheroids were without any doubt discovered by Archimedes himself ; otherwise he would not have held it necessary to give exact definitions of them in his introductory letter to Dositheus ; hence they could not have been the subject of Euclid’s treatiset. I confess I think that the argument of Heiberg, so far from being conclusive against the probability of Chasles’ conjecture, is not of any great weight.
+(2) Another natural conjecture would be to suppose that, by means of the proposition given by Pappus, Euclid found the locus of a point whose distance from a given point is in a given ratio to tts distance from a fixed plane. This would have given surfaces identical with the conoids and spheroids discussed by Archimedes excluding the spheroid generated by the revolution of an ellipse about the minor axis. We are thus brought to the same point as
+Chasles who conjectured that the Suzfuce-loci of Euclid dealt with surfaces of revolution of the second degree and sections of the same*, Recent writers have generally regarded this theory as improbable. Thus Heiberg says that the conoids and spheroids were without any doubt discovered by Archimedes himself ; otherwise he would not have held it necessary to give exact definitions of them in his introductory letter to Dositheus ; hence they could not have been the subject of Euclid’s treatiset. I confess I think that the argument of Heiberg, so far from being conclusive against the probability of Chasles’ conjecture, is not of any great weight.
 To suppose that Euclid found, by means of the theorem enunciated and proved by Pappus, the locus of a point whose distance from a given point is in a given ratio to its distance from a fixed plane does not oblige us to assume either that he gave a name to the loci or that he investigated them further than to show that sections through the perpendicular from the given point on the given plane were conics, while sections at right angles to the same perpendicular were circles; and of course these facts would readily suggest themselves. Seeing however that the object of Archimedes was to find the volumes of segments of each surface, it is not surprising that he should have preferred to give a definition of them which would indicate their form more directly than a description of them as loci would have done; and we have a parallel case in the distinction drawn between conics as such and conics regarded as loci, which is illustrated by the different titles of Euclid’s Conics and the Solid Loci of Aristaeus, and also by the fact that Apollonius,
 
 * Anercu historique, pp. 273, 4.
@@ -1413,9 +1514,11 @@ To suppose that Euclid found, by means of the theorem enunciated and proved by P
 Ixvi . INTRODUCTION.
 
 though he speaks in his preface of some of the theorems in his |
-Conics as useful for the synthesis of ‘solid loci’ and goes on to mention the ‘locus with respect to three or four lines,’ yet enunciates no proposition stating that the locus of such and such a point is a conic. There was a further special reason for defining the conoids and spheroids as surfaces described by the revolution of a conic about its axis, namely that this definition enabled Archimedes to include the spheroid which he calls ‘flat’ (érurAard adatpoeidés), ie. the spheroid described by the revolution of an ellipse about its minor axis, which is not one of the loci which the hypothesis assumes Euclid to have discovered. Archimedes’ new definition had the incidental effect of making the nature of the sections through and perpendicular to the axis of revolution even more obvious than it would be from Euclid’s supposed way of treating the surfaces; and this would account for Archimedes’ omission to state that the two classes of sections had been known before, for there would have been no point in attributing to Euclid the proof of propositions which, with the new definition of the surfaces, became self-evident. The further definitions given by Archimedes may be explained on the same principle. Thus the axis, as defined by him, has special reference to his definition of the surfaces, since it means the axis of revolution, whereas the axis of a conic is for Archimedes a diameter. The enveloping cone of the hyperboloid, which is generated by the revolution of the asymptotes about the axis, and the centre regarded as the point of intersection of the asymptotes were useful to Archimedes’ discussion of the surfaces, but need not have been brought into Euclid’s description of the surfaces as loci. Similarly with the axis and vertex of a segment of each surface. And, generally, it seems to me that all the definitions given by Archimedes can be explained in lke manner without prejudice to the supposed discovery of three of the surfaces by Euclid.
+Conics as useful for the synthesis of ‘solid loci’ and goes on to mention the ‘locus with respect to three or four lines,’ yet enunciates no proposition stating that the locus of such and such a point is a conic. There was a further special reason for defining the conoids and spheroids as surfaces described by the revolution of a conic about its axis, namely that this definition enabled Archimedes to include the spheroid which he calls ‘flat’ (érurAard adatpoeidés), ie. the spheroid described by the revolution of an ellipse about its minor axis, which is not one of the loci which the hypothesis assumes Euclid to have discovered. Archimedes’ new definition had the incidental effect of making the nature of the sections through and perpendicular to the axis of revolution even more obvious than it would be from Euclid’s supposed way of treating the surfaces; and this would account for Archimedes’ omission to state that the two classes of sections had been known before, for there would have been no point in attributing to Euclid the proof of propositions which, with the new definition of the surfaces, became self-evident. The further definitions given by Archimedes may be explained on the same principle. Thus the axis, as defined by him, has special reference to his definition of the surfaces, since it means the axis of revolution, whereas the axis of a conic is for Archimedes a diameter. The enveloping cone of the hyperboloid, which is generated by the revolution of the asymptotes about the axis, and the centre regarded as the point of intersection of the asymptotes were useful to Archimedes’ discussion of the surfaces, but need not have been brought into
+Euclid’s description of the surfaces as loci. Similarly with the axis and vertex of a segment of each surface. And, generally, it seems to me that all the definitions given by Archimedes can be explained in lke manner without prejudice to the supposed discovery of three of the surfaces by Euclid.
 
-I think, then, that we may still regard it as possible that Euclid’s Swrface-loci was concerned, not only with cones, cylinders and (probably) spheres, but also (to a limited extent) with three other surfaces of revolution of the second degree, viz. the paraboloid, the hyperboloid and the prolate spheroid. Unfortunately however we are confined to the statement of possibilities; and certainty
+I think, then, that we may still regard it as possible that
+Euclid’s Swrface-loci was concerned, not only with cones, cylinders and (probably) spheres, but also (to a limited extent) with three other surfaces of revolution of the second degree, viz. the paraboloid, the hyperboloid and the prolate spheroid. Unfortunately however we are confined to the statement of possibilities; and certainty
 
 can hardly be attained unless as the result of the discovery of fresh documents.
 
@@ -1423,7 +1526,9 @@ RELATION OF ARCHIMEDES TO HIS PREDECESSORS. lxvii
 
 § 5. Two mean proportionals in continued proportion.
 
-Archimedes assumes the construction of two mean proportionals in two propositions (On the Sphere and Cylinder 1. 1, 5). Perhaps he was content to use the constructions given by Archytas, Menaechmus*, and Eudoxus. It is worth noting, however, that Archimedes does not introduce the two geometric means where they are merely convenient but not necessary ; thus, when (On the
+Archimedes assumes the construction of two mean proportionals in two propositions (On the Sphere and Cylinder 1. 1, 5). Perhaps he was content to use the constructions given by Archytas,
+Menaechmus*, and Eudoxus. It is worth noting, however, that
+Archimedes does not introduce the two geometric means where they are merely convenient but not necessary ; thus, when (On the
 
 Sphere and Cylinder 1. 34) he has to substitute for a ratio (fy,
 af
@@ -1431,7 +1536,8 @@ where B>y, a ratio between lines, and it is sufficient for his
 purpose that the required ratio cannot be greater than (Fy but
 VY
 
-may be less, he takes two arithmetic means between B, y, as 6, «, and then assumestf as a known result that Bier
+may be less, he takes two arithmetic means between B, y, as 6, «, and then assumestf as a known result that
+Bier
 a?
 * The constructions of Archytas and Menaechmus are given by Eutocius
 [Archimedes, Vol. 1. pp. 92—102]; or see Apollonius of Perga, pp. xix—xxill.
@@ -1443,7 +1549,8 @@ e2
 CHAPTER IV.
 ARITHMETIC IN ARCHIMEDES.
 
-Two of the treatises, the Measurement of a circle and the Sand-reckoner, are mostly arithmetical in content. Of the Sandreckoner nothing need be said here, because the system for expressing numbers of any magnitude which it unfolds and applies cannot be better described than in the book itself; in the Measurement of a circle, however, which involves a great deal of manipulation of numbers of considerable size though expressible by means of the ordinary Greek notation for numerals, Archimedes merely gives the results of the various arithmetical operations, multiplication, extraction of the square root, etc., without setting out any of the operations themselves. Various interesting questions are accordingly involved, and, for the convenience of the reader, I shall first give a short account of the Greek system of numerals and of the methods by which other Greek mathematicians usually performed the various operations included under the general term Aoyotixy (the art of calculating), in order to lead up to an explanation (1) of the way in which Archimedes worked out approximations to the square roots of large numbers, (2) of his method of arriving at the two approximate
+Two of the treatises, the Measurement of a circle and the
+Sand-reckoner, are mostly arithmetical in content. Of the Sandreckoner nothing need be said here, because the system for expressing numbers of any magnitude which it unfolds and applies cannot be better described than in the book itself; in the Measurement of a circle, however, which involves a great deal of manipulation of numbers of considerable size though expressible by means of the ordinary Greek notation for numerals, Archimedes merely gives the results of the various arithmetical operations, multiplication, extraction of the square root, etc., without setting out any of the operations themselves. Various interesting questions are accordingly involved, and, for the convenience of the reader, I shall first give a short account of the Greek system of numerals and of the methods by which other Greek mathematicians usually performed the various operations included under the general term Aoyotixy (the art of calculating), in order to lead up to an explanation (1) of the way in which Archimedes worked out approximations to the square roots of large numbers, (2) of his method of arriving at the two approximate
 
 values of /3 which he simply sets down without any hint as to how they were obtained*.
 
@@ -1488,7 +1595,8 @@ lxx INTRODUCTION.
 
 tptrov, 4, there was no need to express the numerator, and the symbol was y’; similarly ¢”=4, ve’= ';, and so on. When the numerator was not unity and a certain number of fourths, fifths, etc., had to be expressed, the ordinary numeral was used for the numerator; thus 6’ 1” = %, ’ ow” =19. In Heron’s Geometry the denominator was written twice in the latter class of fractions ; thus
 
-© a v, > / (S00 méumra) was B'e"e", 3 (Aewta tpiaxoorotpita Ky OF eiKkoouTpla
+© a v, > /
+(S00 méumra) was B'e"e", 3 (Aewta tpiaxoorotpita Ky OF eiKkoouTpla
 
 oto
 
@@ -1500,7 +1608,8 @@ A favourite way of expressing fractions with numerators greater than unity was t
 # was written L’S’=4h4+1; 15 was Cd’qts”=4+4+34+ 7%;
 Eutocius writes L”é6” or $+ ,4, for 33, and so on. Sometimes the same fraction was separated into several different sums; thus in Heron (p. 119, ed. Hultsch) 122 is variously expressed as
 
-(0) 3+7+ye+3i2+a2 (6) $+et+ie+szt+rim and (c) $+¢+artriztoar .
+(0) 3+7+ye+3i2+a2
+(6) $+et+ie+szt+rim and (c) $+¢+artriztoar .
 
 Seaagesimal fractions. This system has to be mentioned because the only instances of the working out of some arithmetical operations which have been handed down to us are calculations expressed in terms of such fractions; and moreover they are of special interest as having much in common with the modern system of decimal fractions, with the difference of course that the submultiple is 60 instead of 10, The scheme of sexagesimal fractions was used by the Greeks in astronomical calculations and appears fully developed in the ovvragis of Ptolemy. The circumference of a circle, and along with it the four right angles subtended by it at the centre, are divided into 360 parts (tyypara or potpac) or as we should say degrees, each potpa into 60 parts called (first) siatieths, (xpdra) é€nxoord, or minutes (herd), each of these again into devrepa éEnxoord. (seconds), and so on. A similar division of the radius of the circle into 60
 
@@ -1516,13 +1625,15 @@ with év poply or poplov, e.g. 7s . 0 wop. Ny. aos = 3,069,000/331,776.
 
 ARITHMETIC IN ARCHIMEDES. ]xxi
 
-parts (tu2maTa) was also made, and these were each subdivided into sixtieths, and so on. Thus a convenient fractional system was available for general arithmetical calculations, expressed in units of any magnitude or character, so many of the fractions which we should represent by 5, so many of those which we should write (zo) (gln)®, and so on to any extent. It is therefore not surprising that Ptolemy should say in one place “In general we shall use the method of numbers according to the sexagesimal manner because of the inconvenience of the [ordinary] fractions.” For it is clear that the successive submultiples by 60 formed a sort of frame with fixed compartments into which any fractions whatever could be located, and it is easy to see that e.g. in additions and subtractions the sexagesimal fractions were almost as easy to work with as decimals are now, 60 units of one denomination being equal to one unit of the next higher denomination, and “carrying” and “borrowing” being no less simple than it is when the number of units of one denomination necessary to make one of the next higher is 10 instead of 60. In expressing the units of the circumference, degrees, wotpat or the symbol was generally used along with the ordinary numeral which had a stroke above it ; minutes, seconds, etc. were expressed by one, two, etc. accents affixed to the numerals. Thus fi B= 2°, powpav pl pf’ p” =47° 4240’. Also where there was no unit in any particular denomination O was used, signifying otdeuéa potpa, ovdev é€nxoorov and the like; thus Oa’ 8” 0’ =0° 12" 0’. Similarly, for the units representing the divisions of the radius the word tyjpara or some equivalent was used, and the fractions were represented as before ; thus tynpdrwv €¢ 8 ve’ = 67 (units) 4°55”,
+parts (tu2maTa) was also made, and these were each subdivided into sixtieths, and so on. Thus a convenient fractional system was available for general arithmetical calculations, expressed in units of any magnitude or character, so many of the fractions which we should represent by 5, so many of those which we should write
+(zo) (gln)®, and so on to any extent. It is therefore not surprising that Ptolemy should say in one place “In general we shall use the method of numbers according to the sexagesimal manner because of the inconvenience of the [ordinary] fractions.” For it is clear that the successive submultiples by 60 formed a sort of frame with fixed compartments into which any fractions whatever could be located, and it is easy to see that e.g. in additions and subtractions the sexagesimal fractions were almost as easy to work with as decimals are now, 60 units of one denomination being equal to one unit of the next higher denomination, and “carrying” and “borrowing” being no less simple than it is when the number of units of one denomination necessary to make one of the next higher is 10 instead of 60. In expressing the units of the circumference, degrees, wotpat or the symbol was generally used along with the ordinary numeral which had a stroke above it ; minutes, seconds, etc. were expressed by one, two, etc. accents affixed to the numerals. Thus fi B= 2°, powpav pl pf’ p” =47° 4240’. Also where there was no unit in any particular denomination O was used, signifying otdeuéa potpa, ovdev é€nxoorov and the like; thus Oa’ 8” 0’ =0° 12" 0’. Similarly, for the units representing the divisions of the radius the word tyjpara or some equivalent was used, and the fractions were represented as before ; thus tynpdrwv €¢ 8 ve’ = 67 (units) 4°55”,
 
 § 2. Addition and Subtraction.
 
 There is no doubt that, in writing down numbers for these purposes, the several powers of 10 were kept separate in a manner corresponding practically to our system of numerals, and the hundreds, thousands, etc., were written in separate vertical rows, The following would therefore be a typical form of a sum in addition ;
 
-ound = 1424 p.y 103 Mora’ 12281
+ound = 1424 p.y 103
+Mora’ 12281
 
 M X-- 30030
 
@@ -1550,9 +1661,15 @@ MM 490000 56000
 Mee, 56000 6400
 é
 2) ood M nv’ sum 608400
-yey V8" 30134 $ [= 30133] Be sy! ee" x 301344 a» 7% 5 MM 6 ad’ 9,000,000 30,000 9,000 1500 750
+yey V8" 30134 $ [= 30133]
+Be sy! ee" x 301344
+a» 7% 5
+MM 6 ad’ 9,000,000 30,000 9,000 1500 750
 Y
-MpAe f’ ” 30,000 100 30 5 24 tONG a se 8" 9,000 30 9 1h 444 ad’ ea! 8!" " lb 500 5 13 4 + ‘ Re 8g” _ 750 23 Fee
+MpAe f’ ” 30,000 100 30 5 24
+tONG a se 8" 9,000 30 9 1h 444
+ad’ ea! 8!" " lb 500 5 13 4 +
+‘ Re 8g” _ 750 23 Fee
 [op00 | M Byrd's” (9,041,250 + 30, 1374 +9, 0414 +1506+34+44+2
 "HTB een
 
@@ -1570,7 +1687,8 @@ The multiplication of 37° 4’ 55” (in the sexagesimal system) by itself is p
 
 § 4. Division.
 
-The operation of dividing by a number of one digit only was easy for the Greeks as for us, and what we call “long division” was with them performed, mutatis mutandis, in the same way as now “with the help of multiplication and subtraction. Suppose, for instance, that the operation in the first case of multiplication given
+The operation of dividing by a number of one digit only was easy for the Greeks as for us, and what we call “long division” was with them performed, mutatis mutandis, in the same way as now
+“with the help of multiplication and subtraction. Suppose, for instance, that the operation in the first case of multiplication given
 
 above had to be reversed and that vee (608,400) had to be divided by wx’ (780). The terms involving the different powers of 10 would be mentally kept separate as in addition and subtraction, and the first question would be, how many times will 7 hundreds go into 60 myriads, due allowance being made for the fact that the 7 hundreds have 80 behind them and that 780 is not far short of 8 hundreds?
 The answer is 7 hundreds or y’, and this multiplied by the divisor
@@ -1622,7 +1740,8 @@ Thus there would be so many units, so many tens, so many hundreds, etc., and it 
 
 2.204 2?= 44.
 
-The same procedure is illustrated by Theon’s explanation of Ptolemy’s method of extracting square roots according to the sexagesimal system of fractions. The problem is to find approximately the square root of 4500 potpa: or degrees, and a geometrical figure is used which makes clear the essentially Euclidean basis of the whole method. Nesselmann gives a complete reproduction of the passage of Theon, but the following purely arithmetical representation of its purport will probably be found clearer, when looked at side by side with the figure.
+The same procedure is illustrated by Theon’s explanation of
+Ptolemy’s method of extracting square roots according to the sexagesimal system of fractions. The problem is to find approximately the square root of 4500 potpa: or degrees, and a geometrical figure is used which makes clear the essentially Euclidean basis of the whole method. Nesselmann gives a complete reproduction of the passage of Theon, but the following purely arithmetical representation of its purport will probably be found clearer, when looked at side by side with the figure.
 
 Ptolemy has first found the integral part of 4500 to be 67.
 
@@ -1654,13 +1773,16 @@ a n K 6
 3
 ioe) € ce
 $
-4’ 268’ 16” 6 x 55” 3688” 40’” B Y 2.67.4 4\2, 2 oy Now 11 — — Wa (a) is the remainder, and this is equal to
+4’ 268’ 16” 6 x 55” 3688” 40’”
+B Y 2.67.4 4\2, 2 oy
+Now 11 — — Wa (a) is the remainder, and this is equal to
 
 11. 60°—2.67.4.60-16 7424
 
 60° = GORE
 
-4\ y : 7424 Thus we must suppose that 2 (67 + xa) 602 approximates to Bor?
+4\ y : 7424
+Thus we must suppose that 2 (67 + xa) 602 approximates to Bor?
 
 or that 8048y is approximately equal to 7424. 60,
 
@@ -1670,7 +1792,8 @@ Therefore y is approximately equal to 55. We have then to subtract
 
 2/( at BB\? 449640 3025 _ 60 ( ) .
 
-Fa 5 cecil Peahatierey Bla ae ee “* 60) 608 * \60? 60° * 608°
+Fa 5 cecil Peahatierey Bla ae ee
+“* 60) 608 * \60? 60° * 608°
 
 from the remainder tees above found.
 
@@ -1715,7 +1838,8 @@ From a passage in Proclus’ commentary on Eucl. 1.* we learn that it was Pythag
 
 lxxvill INTRODUCTION,
 
-which he proved to us, with reference to those of 3 or 5 [square] feet that they are incommensurable in length with the side of one square foot, and proceeded similarly to select, one by one, each [of the other incommensurable roots] as far as the root of 17 square feet, beyond which for some reason he did not go,” The reason why /2 is not mentioned as an incommensurable square root must be, as Cantor says, that it was before known to be such. We may therefore conclude that it was the square root of 2 which was geometrically constructed by Pythagoras and proved to be incommensurable with the side of a square in which it represented the diagonal. A clue to the method by which Pythagoras investigated the value of /2 is found by Cantor and Hultsch in the famous passage of Plato (Rep. vu. 546 B, ©) about the ‘geometrical’ or ‘nuptial’ number.
+which he proved to us, with reference to those of 3 or 5 [square] feet that they are incommensurable in length with the side of one square foot, and proceeded similarly to select, one by one, each [of the other incommensurable roots] as far as the root of 17 square feet, beyond which for some reason he did not go,” The reason why /2 is not mentioned as an incommensurable square root must be, as Cantor says, that it was before known to be such. We may therefore conclude that it was the square root of 2 which was geometrically constructed by Pythagoras and proved to be incommensurable with the side of a square in which it represented the diagonal. A clue to the method by which Pythagoras investigated the value of /2 is found by Cantor and Hultsch in the famous passage of Plato
+(Rep. vu. 546 B, ©) about the ‘geometrical’ or ‘nuptial’ number.
 Thus, when Plato contrasts the fn7) and appytos diapmetpos tis mepmraoos, he is referring to the diagonal of a square whose side contains five units of length ; the appyros diapertpos, or the irrational diagonal, is then J/50 itself, and the nearest rational number is
 
 V50—1, which is the fnr7 Siauerpos. We have herein the explanation of the way in which Pythagoras must have made the first and most readily comprehensible approximation to J2; he must have taken, instead of 2, an improper fraction equal to it but such that the denominator was a square in any case, while the numerator was as near as possible to a complete square. Thus , and the first approximation to /2 was
@@ -1737,7 +1861,8 @@ ARITHMETIC IN ARCHIMEDES. lxxix
 
 a 1\2 greater than ./50 to the extent of Ga) . Thus we may properly
 
-assign to Pythagoras the discovery of the fact represented by id 1 Ea ( 14 = /50 = (he
+assign to Pythagoras the discovery of the fact represented by id 1 Ea
+( 14 = /50 = (he
 
 The consequential result that J3> 5 /50=1 is used by
 
@@ -1758,18 +1883,26 @@ AB BC sis: 1).
 
 If R denote a right angle, the angles KBE, ae
 
-HBE, FBE are respectively 3°9R, 32R, 2R. B e Then HE ;:FE > ZHBE: LFEBE.
+HBE, FBE are respectively 3°9R, 32R, 2R. B e
+Then HE ;:FE > ZHBE: LFEBE.
 
 [This is assumed as a known lemma by Aristarchus as well as Archimedes. ]
 
 Therefore ISH OU hd Dies AS) trp ean ganes ape poodeonabAsy Gad (a).
-Now, by construction, BK?=2BE?, Also [Eucl. vi. 3] BK: BE=KH ;: HE; whence KH=N2HE. : =~ 50-1 And, since N2 > \/ 95?
+Now, by construction, BK?=2BE?,
+Also [Eucl. vi. 3] BK: BE=KH ;: HE;
+whence KH=N2HE.
+: =~ 50-1
+And, since N2 > \/ 95?
 
 IEE S NEON SB Gy.
 so that JRO, DUGG DS ABYSS) rons cncbodondonocdondsionnroDedsoce (B).
-From (a) and (8), ex aequali, TGR BJS) S= Mee Ab Therefore, since BF > BE (or KE),
+From (a) and (8), ex aequali,
+TGR BJS) S= Mee Ab
+Therefore, since BF > BE (or KE),
 
-BF: FE > 18:1, so that, by similar triangles, JAIB? Gh JEXC! > Ae) BAL,
+BF: FE > 18:1, so that, by similar triangles,
+JAIB? Gh JEXC! > Ae) BAL,
 
 lxxx INTRODUCTION.
 
@@ -1777,7 +1910,8 @@ afterwards in Archimedes, as the perpendicular from an angular point of an equil
 
 for 2, Theodorus started from the identity 3 = 2 . It would then
 
-= 481 7 Se, i677” beg:
+= 481 7
+Se, i677” beg:
 
 To investigate /48 further, Theodorus would put it in the form
 
@@ -1804,24 +1938,32 @@ the two fractions 153 and R90 We first divide both denominators into their small
 
 780 =252-3.5. 13,
 
-LDS Ode We observe also that 2.2.13 = 52, while 3.17 =51, and we may therefore show the NT between the numbers thus, ; T0600 s 153=3. 51, For convenience of comparison we multiply the numerator and denominator of — by 5; the two original fractions are then 1351 ree 1325
+LDS Ode
+We observe also that 2.2.13 = 52, while 3.17 =51, and we may therefore show the NT between the numbers thus, ; T0600 s 153=3. 51,
+For convenience of comparison we multiply the numerator and denominator of — by 5; the two original fractions are then 1351 ree 1325
 
 15.52 To).
-so that we can put Archimedes’ assumption in the form Bae ae oe
+so that we can put Archimedes’ assumption in the form
+Bae ae oe
 
 and this is seen to be ae to
 
-1 ay I Sa Green
+1 ay I
+Sa Green
 
-UNE , Now 26— oe =, / 26° —l+ (55) , and the latter expression is an approximation to /26?—1.
+UNE ,
+Now 26— oe =, / 26° —l+ (55) , and the latter expression
+is an approximation to /26?—1.
 We have then | i= 25> 20a -1.
 
 As hes was compared with 15,/3, and we want an ap-
 
 proximation to ./3 itself, we one by 15 and so obtain
 
-1 m4 26 — o— 75 (28 35) > 7g N21.
-jl ees 676-1 _ fi = gol] But 13 ¥26 sie ea 395 595 => and it follows
+1 m4 26 — o—
+75 (28 35) > 7g N21.
+jl ees 676-1 _ fi = gol]
+But 13 ¥26 sie ea 395 595 => and it follows
 
 that = (26 - 55) > /3 3.
 
@@ -1842,7 +1984,8 @@ Hultsch proves this pair of inequalities in a series of propositions formulated 
 
 (1) Certain approximations given by Heron show that he knew and frequently used the formula
 
-—=— b Ne? SE bwa at Syn
+—=— b
+Ne? SE bwa at Syn
 2a
 (where the sign «& denotes ‘‘is approximately equal to”).
 
@@ -1856,7 +1999,8 @@ N75 08 + 7.
 
 Saal is used by the Arabian
 
-Alkarkhi (11th century) who drew from Greek sources (Cantor, Vai Lo sq.)
+Alkarkhi (11th century) who drew from Greek sources (Cantor,
+Vai Lo sq.)
 It can therefore hardly be accidental that the formula aty> NP Eb> aby gives us what we want in order to obtain the two Archimedean approximations to V3, and that in direct connexion with one another*,
 
 * Most of the a priori theories as to the origin of the approximations are
@@ -1900,7 +2044,8 @@ ee (26 : ),
 15 52-1
 1326-1 265
 
-fo Wee lS The complete result would therefore be
+fo Wee lS
+The complete result would therefore be
 
 1351 265
 780 > NB > 153°
@@ -1950,9 +2095,14 @@ approximation would have given where again the numbers
 
 Archimedes gives in the Measwrement of a circle the following approximate values:
 
-(1) 30133 > /9082321, (2) 18382, > 3380929, (3) 10093 > 71018405, (4) 20174 > 40692841, (5) 5911 < /349450,
+(1) 30133 > /9082321,
+(2) 18382, > 3380929,
+(3) 10093 > 71018405,
+(4) 20174 > 40692841,
+(5) 5911 < /349450,
 
-(6) 11722 < /137394333, (7) 2339} < 5472132...
+(6) 11722 < /137394333,
+(7) 2339} < 5472132...
 
 There is no doubt that in obtaining the integral portion of the square root of these numbers Archimedes used the method based on the Euclidean theorem (a+b)? = a?+2ab+0? which has
 
@@ -1972,9 +2122,11 @@ tens to Br, the hundreds to M, and the thousands to M. Thus it would be clear th
 1000x + 100y + 10z + w,
 
 where a, y, 2, w can only have one or other of the values 0, 1, 2,...9.
-Supposing then that a is found, the remainder V — (1000z)’, where WV is the given number, must next contain 2.1000”.100y and (100y)?, then 2(1000”+100y).10z and (10z)’, after which the remainder must contain two more numbers similarly formed.
+Supposing then that a is found, the remainder V — (1000z)’, where WV is the given number, must next contain 2.1000”.100y and
+(100y)?, then 2(1000”+100y).10z and (10z)’, after which the remainder must contain two more numbers similarly formed.
 
-In the particular case (1) clearly x=3. The subtraction of (3000)? leaves 82321, which must contain 2.3000.100y. But, even if y is as small as 1, this product would be 600,000, which is greater than 82321. Hence there is no digit representing hundreds in the square root. To find z, we know that 82321 must contain
+In the particular case (1) clearly x=3. The subtraction of
+(3000)? leaves 82321, which must contain 2.3000.100y. But, even if y is as small as 1, this product would be 600,000, which is greater than 82321. Hence there is no digit representing hundreds in the square root. To find z, we know that 82321 must contain
 
 2. 3000. 10z + (10z)’,
 
@@ -2043,7 +2195,8 @@ The usual process for extraction of the square root gave as the integral part of
 /3380929 = 1838" + 2685 = 1839" — 2. 1838 — 1 + 2685
 
 “ = 1839° — 992.
-The Archimedean formula then gave 992 SROADOR ee eh D) 1839 — 5 F399 > V3380929.
+The Archimedean formula then gave
+992 SROADOR ee eh D) 1839 — 5 F399 > V3380929.
 
 It could not have escaped Archimedes that : was a near approxima-
 
@@ -2090,7 +2243,8 @@ while the subsequent work did not require any change in it.
 
 Ixxxvill INTRODUCTION.
 
-(4) »/4069284.2, The usual process gave 4069284,3, = 2017? + 995.3, ; it followed that 36.995 +]
+(4) »/4069284.2,
+The usual process gave 4069284,3, = 2017? + 995.3, ; it followed that 36.995 +]
 
 2017 + 55-5. 2017 7 1009284:
 
@@ -2102,7 +2256,8 @@ In the case of this and the two following roots an approximation had to be obtai
 
 b
 
-b as at—>/J/e@+b>at a 20 Jus —%at+1
+b as at—>/J/e@+b>at a
+20 Jus —%at+1
 
 In the particular case of ./349450 the integral part of the root is
 591, and the remainder is 169, This gave the result
@@ -2118,9 +2273,11 @@ Why then did Archimedes take, instead of this approximation, another which was n
 to use for his approximations fractions of the form oa only. But he
 could not have failed to see that to take the nearest fraction of this
 
-form, 7 instead of : might conceivably affect his final result and make it less near the truth than it need be. As a matter of fact, as Hultsch shows, it does not affect the result to take 5914 and to work onwards from that figure. Hence we must suppose that Archimedes had satisfied himself, by taking 5914 and proceeding on that basis for some distance, that he would not be introducing any appreciable error in taking the more convenient though less accurate approximation 5914.
+form, 7 instead of : might conceivably affect his final result and make it less near the truth than it need be. As a matter of fact, as Hultsch shows, it does not affect the result to take 5914 and to work onwards from that figure. Hence we must suppose that
+Archimedes had satisfied himself, by taking 5914 and proceeding on that basis for some distance, that he would not be introducing any appreciable error in taking the more convenient though less accurate approximation 5914.
 
-ARITHMETIC IN ARCHIMEDES. Ixxx1x (6) ,/187394333.
+ARITHMETIC IN ARCHIMEDES. Ixxx1x
+(6) ,/187394333.
 
 In this case the integral portion of the root is 1172, and the remainder 35933, Thus, if R denote the root,
 
@@ -2133,7 +2290,8 @@ Helbig 2 See
 Now 2.1172+1=2345; the fraction accordingly becomes ee 1 359 4 re ; : and 7 (= 3513) satisfies the necessary conditions, viz, that it must be approximately equal to, but not greater than, the given fraction.
 Here again Archimedes would have taken 1172} as the approximate value but that, for the same reason as in the last case, 11724 was more convenient.
 
-(7) »/54721324, The integral portion of the root is here 2339, and the remainder 1211,4, so that, if & is the exact root,
+(7) »/54721324,
+The integral portion of the root is here 2339, and the remainder 1211,4, so that, if & is the exact root,
 12115),
 2. 2339+1
 > 23391, a fortiori.
@@ -2154,7 +2312,8 @@ Tacos only necessary to make the eral change of diminishing the de-
 
 : : ‘ ; 1 nominator by 1 in order to obtain the simple 37.
 
-f tak 2841 = 1137 ana As regards the lower limit for 7, we see tha 20174 = 8069?
+f tak 2841 = 1137 ana
+As regards the lower limit for 7, we see tha 20174 = 8069?
 
 Hultsch ingeniously suggests the method of trying the effect of increasing the denominator of the latter fraction by 1. This
 
@@ -2162,7 +2321,8 @@ XC INTRODUCTION.
 
 ae pee and, if we divide 2690 by 379, the quotient
 
-is between 7 and 8, so that jee 7 ~ 2690 ~ 8° Now it is a known proposition (proved in Pappus VII. p. 689)
+is between 7 and 8, so that jee 7 ~ 2690 ~ 8°
+Now it is a known proposition (proved in Pappus VII. p. 689)
 
 a@ ate that, if ¢ Na * then Na aR eb
 
@@ -2170,7 +2330,8 @@ Similarly it may be proved that
 
 produces
 
-a+e ¢ bid da It follows in the above case that 3719p W379 1 hol 2690 ~ 2690+8~ 8?
+a+e ¢ bid da
+It follows in the above case that 3719p W379 1 hol 2690 ~ 2690+8~ 8?
 Ve
 it
 
@@ -2206,9 +2367,12 @@ The side- and diagonal-numbers are formed as follows. We start with two units, a
 
 1.141=2,  2.141=3.
 
-Of these numbers the first is a side- and the second a diagonal-number respectively, or (as we may say) Gn=2, d,=3.
-In the same way as these numbers were formed from a,=1, d,=1, successive pairs of numbers are formed from a, d,, and so on, in accordance with ‘the formula On41=An tn, An 41 =n +d, whence we have dg=1.24+3=5, d,=2.24+3=7, 4=1.54+7=12, dy=2.5+7=17, and so on.
-Theon states, with reference to these numbers, the general proposition which we should express by the equation d,? = 2a,” apJle The proof (no doubt omitted because it was well-known) is simple. For we have :
+Of these numbers the first is a side- and the second a diagonal-number respectively, or (as we may say)
+Gn=2, d,=3.
+In the same way as these numbers were formed from a,=1, d,=1, successive pairs of numbers are formed from a, d,, and so on, in accordance with ‘the formula
+On41=An tn, An 41 =n +d, whence we have dg=1.24+3=5, d,=2.24+3=7, 4=1.54+7=12, dy=2.5+7=17, and so on.
+Theon states, with reference to these numbers, the general proposition which we should express by the equation d,? = 2a,” apJle
+The proof (no doubt omitted because it was well-known) is simple. For we have :
 Dy? — Lin? = (2Ay — 1 + Ay — 1)? — 2 (Gn + En -1)
 
 a 24,1" i Danie
@@ -2260,19 +2424,23 @@ Now obviously the equation m—3n?=1 is satisfied by the values m=2, n=1; hence 
 
 Next, addressing himself to the other equation
 
-ue? — 3y?= —2, Zeuthen uses the identity
+ue? — 3y?= —2,
+Zeuthen uses the identity
 
 (m+3n)2—3 (m+n)? = — 2 (m?—3n?).
 
 Thus, if we know one solution of the equation m?—3n?=1, we ean proceed to substitute
 + «£=m-+3n, Y=mMtn.
 Suppose m=2, n=1, as before ; we then have #=5, n=3.
-If we put #,=%,+3y,=14, y,=7,+y,=8, we obtain pesca ETS Tae (and m=7, n=4 is seen to be a solution of m?—3n?=1).
+If we put #,=%,+3y,=14, y,=7,+y,=8, we obtain pesca
+ETS Tae
+(and m=7, n=4 is seen to be a solution of m?—3n?=1).
 Starting again from 7, y,, we have
 
 Ga Oy Y= 22,
 
-and ye y, i (m=19, n=11 being a solution of the equation m?—3n?= - 2); #,= 104, Y4= 60,
+and ye y, i
+(m=19, n=11 being a solution of the equation m?—3n?= - 2); #,= 104, Y4= 60,
 26
 whence se yal a
 
@@ -2295,7 +2463,8 @@ Tannery's first solution.
 
 Tannery asks himself the question how Diophantus would have set about solving the two indeterminate equations. He takes the first equation in the generalised form
 
-v—ay=1, and then, assuming one solution (p, q) of the equation to be known, he supposes Pi=ML—P, H=L+4.
+v—ay=1, and then, assuming one solution (p, q) of the equation to be known, he supposes
+Pi=ML—P, H=L+4.
 
 Then pag? = mx? — 2px +p? — ax?—Lagu — ag?=1, whence, since p?—ag?=1, by hypothesis, mp+a eon ee q
 ma
@@ -2311,7 +2480,8 @@ deux couples d’équations du premier degré & deux inconnues.” Thus (1) for 
 
 ww 3y?2=
 
-the first three solutions are (p=1,¢=0), (p=2,qg=1), (p=, ¢=4),
+the first three solutions are
+(p=1,¢=0), (p=2,qg=1), (p=, ¢=4),
 
 2=a 7=2a+pP whence em and Anos AN
 
@@ -2369,9 +2539,17 @@ S,=S)+D), D,=aS8,+ Do;
 S,=S,+D,, D,=a8S,+D,,
 S;=S.+D,, D;=aS,+Dz;
 
-Sn=SratDriy  Dn=ASp~tDn-- It follows that GAS y2= Sp)? + 248 yy Dn + OD”, Dia =— C4 Senet ee ete By subtraction, D2 — aS? = (1 — @) (Dp? — WS”) =(1—a)? (Dp? — aSy_,”), similarly, =(1-—a)"(D,?— a8,?).
-This corresponds to the most general form of the “ Pellian” equation a? — ay” = (const.).
-If now we put Dy) =S)=1, we have DS (l-a)**}
+Sn=SratDriy  Dn=ASp~tDn--
+It follows that
+GAS y2= Sp)? + 248 yy Dn + OD”,
+Dia =— C4 Senet ee ete
+By subtraction, D2 — aS? = (1 — @) (Dp? — WS”)
+=(1—a)? (Dp? — aSy_,”), similarly,
+=(1-—a)"(D,?— a8,?).
+This corresponds to the most general form of the “ Pellian” equation
+a? — ay” = (const.).
+If now we put Dy) =S)=1, we have
+DS (l-a)**}
 
 v 2 sa [<a ee
 Se
@@ -2400,11 +2578,16 @@ the place of a) somewhat near to unity. Thus suppose a= a so that
 
 Va= ; 4/3, and we then have (putting D)=S)=1)
 
-52 = O26 26 Si=2:; eerie and V30 3-58 or 15”
+52 = O26 26
+Si=2:; eerie and V30 3-58 or 15”
 
-102 « , 54452 106 5 106 265 No= 25” D,= 25 => 25 ) and VB0 5. 102” or 153? g.-208 py _ 102.27 106 __ 5404 See 5 25025 485.95"
+102 « , 54452 106 5 106 265
+No= 25” D,= 25 => 25 ) and VB0 5. 102” or 153?
+g.-208 py _ 102.27 106 __ 5404
+See 5 25025 485.95"
 
-hee 25a) N30 5 -508°3? OT Fag"
+hee 25a)
+N30 5 -508°3? OT Fag"
 
 This is one of the very few instances of success in bringing out the two Archimedean approximations in immediate sequence without any foreign values intervening. No other methods appear to connect the two values in this direct way except those of Hunrath and Hultsch depending on the formula
 
@@ -2423,7 +2606,8 @@ square root of a large number, e.g. /349450 or 4/571?+ 23409, the first of the k
 
 (1) Using the formula
 
-eae b VP +boats,
+eae b
+VP +boats,
 
 we try the effect of putting for 1/571" + 23409 the expression
 
@@ -2447,7 +2631,8 @@ xeVlil INTRODUCTION.
 whence — = 169,
 Ne
 F T1691 bas m 11827 7?
-so that (349450 >591 (2) Bearing in mind that
+so that (349450 >591
+(2) Bearing in mind that
 b
 2
 Va+beoatse rs:
@@ -2459,7 +2644,10 @@ Assuming then that /3 = G 4 5 , Squaring and neglecting ap We obtain
 
 25 10 _
 Sa
-whence m=15, and we get as the second approximation Hi 26 3 +75 8 is We have now 262—3.15?=1,
+whence m=15, and we get as the second approximation
+Hi 26
+3 +75 8 is
+We have now 262—3.15?=1,
 
 and can proceed to find other approximations by means of Tannery’s first method.
 
@@ -2470,13 +2658,15 @@ and, neglecting = we get
 26? | 52 _
 Looe Tbe man whence 7= —15.52= — 780, and
 
-= 2 1 1 1351 V3.0 (145 +75 807 a0 ):
+= 2 1 1 1351
+V3.0 (145 +75 807 a0 ):
 
 It is however to be observed that this method only connects a with
 - and not with the intermediate approximation os 3? to obtain which
 Tannery implicitly uses a particular case of the formula of Hunrath and Hultsch.
 
-Rodet’s method was apparently invented to explain the approximation in the Culvastitras* Ul 1
+Rodet’s method was apparently invented to explain the approximation in the Culvastitras*
+Ul 1
 
 1
 V2e01+5 373. 4. 3.4.34?
@@ -2493,7 +2683,8 @@ the other two successive approximations
 
 applied to 4/3, only gives the same results as the simpler method.
 
-Lastly, with reference to the third class of solutions, it may be mentioned (1) that Oppermann used the formula
+Lastly, with reference to the third class of solutions, it may be mentioned
+(1) that Oppermann used the formula
 
 “
 
@@ -2507,15 +2698,18 @@ a+b?
 
 ea
 
-97 =_ 168 Ree lee nae
+97 =_ 168
+Ree lee nae
 
 but only led to one of the Archimedean approximations, and that by combining the last two ratios, thus
 
 97+168 265
 
-56+97 153’ (2) that Schénborn came somewhat near to the formula successfully used by Hunrath and Hultsch when he provedt that
+56+97 153’
+(2) that Schénborn came somewhat near to the formula successfully used by Hunrath and Hultsch when he provedt that
 
-ae dees b EE, ne NE Mea ray
+ae dees b
+EE, ne NE Mea ray
 
 * Cantor had already pointed this out in his first edition of 1880.
 + Zeitschrift fiir Math. wu. Physik (Hist. litt, Abtheilung) xxvii, (1883),
@@ -2526,7 +2720,8 @@ p. 169 sq.
 CHAPTER V.
 ON THE PROBLEMS KNOWN AS NETYZ2EIS.
 
-THE word veto.s, commonly wclinatio in Latin, is difficult to translate satisfactorily, but its meaning will be gathered from some general remarks by Pappus having reference to the two Books of Apollonius entitled vetoes (now lost). Pappus says*, “A line is said to verge (vevew) towards a point if, being produced, it reach the point,” and he gives, among particular cases of the general form of the problem, the following.
+THE word veto.s, commonly wclinatio in Latin, is difficult to translate satisfactorily, but its meaning will be gathered from some general remarks by Pappus having reference to the two Books of
+Apollonius entitled vetoes (now lost). Pappus says*, “A line is said to verge (vevew) towards a point if, being produced, it reach the point,” and he gives, among particular cases of the general form of the problem, the following.
 
 “Two lines being given in position, to place between them a straight line given in length and verging towards a given point.”
 
@@ -2534,7 +2729,8 @@ THE word veto.s, commonly wclinatio in Latin, is difficult to translate satisfac
 
 Thus a straight line has to be laid across two lines or curves so that it passes through a given point and the intercept on it between the lines or curves is equal to a given lengtht.
 
-§1. The following allusions to particular vevoes are found in Archimedes. The proofs of Props. 5, 6, 7 of the book On Spirals use respectively three particular cases of the general theorem that,
+§1. The following allusions to particular vevoes are found in
+Archimedes. The proofs of Props. 5, 6, 7 of the book On Spirals use respectively three particular cases of the general theorem that,
 
 * Pappus (ed. Hultsch) vir. p. 670.
 
@@ -2556,7 +2752,8 @@ length. In each particular case the fact is merely stated as true without any ex
 Again, (4) Props. 8 and 9 each assume (as before, without proof, _ and without giving any solution of the implied problem) that, 1f AZ, BC be two chords of a circle intersecting at right angles in a point D such that BD > DC, then it is possible to draw through A another line ARP, meeting BC in Kk and the circle again in P, such that PR = DE.
 
 Lastly, with the assumptions in Props.
-5, 6, 7 should be compared Prop. 8 of the Liber Assumptorum, which may well be due to Archimedes, whatever may be said of the composition of the whole book. This proposition proves that, ¢f in the first figure APR is so drawn that PR is equal to the radius OP, then the are AB is three times the are PC. In other words, if an arc AB of a circle be taken subtending any angle at the centre O, an arc equal to one-third of the given are can be found, 2.¢, the given angle can be trisected, if only APR can be drawn through A im such a manner
+5, 6, 7 should be compared Prop. 8 of the
+Liber Assumptorum, which may well be due to Archimedes, whatever may be said of the composition of the whole book. This proposition proves that, ¢f in the first figure APR is so drawn that PR is equal to the radius OP, then the are AB is three times the are PC. In other words, if an arc AB of a circle be taken subtending any angle at the centre O, an arc equal to one-third of the given are can be found, 2.¢, the given angle can be trisected, if only APR can be drawn through A im such a manner
 
 E
 
@@ -2572,7 +2769,8 @@ The resulting equation, after rationalisation, is an equation of the fourth degr
 
 y? = (wa)? + 0?
 
-ky =x? — 0 } In other words, if we have a rectangular system of coordinate axes, the values of x and y satisfying the conditions of the problem can be determined as the coordinates of the points of intersection of a certain rectangular hyperbola and a certain parabola.
+ky =x? — 0 }
+In other words, if we have a rectangular system of coordinate axes, the values of x and y satisfying the conditions of the problem can be determined as the coordinates of the points of intersection of a certain rectangular hyperbola and a certain parabola.
 
 In one particular case, that namely in which D coincides with O the middle point of SC, or in which A is one extremity of the diameter bisecting BC at right angles, a=0, and the equations reduce to the single equation
 
@@ -2608,7 +2806,8 @@ civ INTRODUCTION.
 
 and (2) when Archimedes assumes in his work on the spiral a vedo.ts of a solid character with reference to a circle; for it is possible without calling in the aid of anything solid to find the [proof of the] theorem given by the latter [Archimedes], that is, to prove that the circumference of the circle arrived at in the first revolution is equal to the straight line drawn at right angles to the initial line to meet the tangent to the spiral.”
 
-The “solid vedous” referred to in this passage is that assumed to be possible in Props. 8 and 9 of the book On Spirals, and is mentioned again by Pappus in another place where he shows how to solve the problem by means of conics*. This solution will be given later, but, when Pappus objects to the procedure of Archimedes as unorthodox, the objection appears strained if we consider what precisely it is that Archimedes assumes. It is not the actual solution which is assumed, but only its possibility ; and its possibility can be perceived without any use of conics. For in the particular case it is only necessary, as a condition of possibility, that DH in the second figure above should not be the maximum length which the intercept PR could have’as APR revolves about A from the position ADF in the direction of the centre of the circle; and that DZ is not the maximum length which PA can have is almost self-evident. In fact, if P, instead of moving along the circle, moved along the straight line through Z parallel to BC, and if ARP moved from the position ADJZ in the direction of the centre, the length of PR would continually increase, and @ fortiori, so long as P is on the are of the circle cut off by the parallel through # to BC, PR must be greater in length than DZ’; and on the other hand, as ARP moves further in the direction of B, it must sometime intercept a length PR equal to DE before P reaches B, when PR vanishes. Since, then, Archimedes’ method merely depends upon the theoretical possibility of a solution of the veto.s, and this possibility could be inferred from quite elementary considerations, he had no occasion to use conic sections for the purpose immediately in view, and he cannot fairly be said to have solved a plane problem by the use of conics.
+The “solid vedous” referred to in this passage is that assumed to be possible in Props. 8 and 9 of the book On Spirals, and is mentioned again by Pappus in another place where he shows how to solve the problem by means of conics*. This solution will be given later, but, when Pappus objects to the procedure of Archimedes as unorthodox, the objection appears strained if we consider what precisely it is that Archimedes assumes. It is not the actual solution which is assumed, but only its possibility ; and its possibility can be perceived without any use of conics. For in the particular case it is only necessary, as a condition of possibility, that DH in the second figure above should not be the maximum length which the intercept PR could have’as APR revolves about A from the position ADF in the direction of the centre of the circle; and that DZ is not the maximum length which PA can have is almost self-evident. In fact, if P, instead of moving along the circle, moved along the straight line through Z parallel to BC, and if ARP moved from the position ADJZ in the direction of the centre, the length of PR would continually increase, and @ fortiori, so long as P is on the are of the circle cut off by the parallel through # to BC, PR must be greater in length than DZ’; and on the other hand, as ARP moves further in the direction of B, it must sometime intercept a length PR equal to DE before P reaches B, when PR vanishes. Since, then,
+Archimedes’ method merely depends upon the theoretical possibility of a solution of the veto.s, and this possibility could be inferred from quite elementary considerations, he had no occasion to use conic sections for the purpose immediately in view, and he cannot fairly be said to have solved a plane problem by the use of conics.
 
 At the same time we may safely assume that Archimedes was in possession of a solution of the vedous referred to. But there is no evidence to show how he solved it, whether by means of conics, or otherwise. That he would have been able to effect the solution,
 
@@ -2621,7 +2820,8 @@ as Pappus does, by the use of conics cannot be doubted. A precedent for the intr
 Whenever a problem did not admit of solution by means of the straight line and circle, its solution, where possible, by means of conics was of the greatest theoretical importance. First, the possibility of such a solution enabled the problem to be classified as a “solid problem”; hence the importance attached by Pappus to solution by means of conics. But, secondly, the method had other great advantages, particularly in view of the requirement that the solution of a problem should be accompanied by a d.opicpos giving the criterion for the possibility of a real solution. Often too the d.opiopds involved (as frequently in Apollonius) the determination of the number of solutions as well as the limits for their possibility.
 Thus, in any case where the solution of a problem depended on the intersections of two conics, the theory of conics afforded an effective means of investigating diopurpol.
 
-§ 2. But though the solution of ‘solid problems” by means of conics had such advantages, it was not the only method open to Archimedes. An alternative would be the use of some mechanical construction such as was often used by the Greek geometers and is recognised by Pappus himself as a legitimate substitute for conics, which are not easy to draw in a planet. Thus in Apollonius’ solution of the problem of the two mean proportionals as given by Eutocius a ruler is supposed to be moved about a point until the points at which the ruler crosses two given straight lines at right angles are equidistant from a certain other fixed point; and the same construction is also given under Heron’s name. Another version of Apollonius’ solution is that given by Ioannes Philoponus,
+§ 2. But though the solution of ‘solid problems” by means of conics had such advantages, it was not the only method open to
+Archimedes. An alternative would be the use of some mechanical construction such as was often used by the Greek geometers and is recognised by Pappus himself as a legitimate substitute for conics, which are not easy to draw in a planet. Thus in Apollonius’ solution of the problem of the two mean proportionals as given by Eutocius a ruler is supposed to be moved about a point until the points at which the ruler crosses two given straight lines at right angles are equidistant from a certain other fixed point; and the same construction is also given under Heron’s name. Another version of Apollonius’ solution is that given by Ioannes Philoponus,
 
 which assumes that, given a circle with diameter OC and two
 
@@ -2632,7 +2832,10 @@ evi INTRODUCTION.
 
 straight lines OD, O# through O and at right angles to one another, a line can be drawn through C, meeting the circle again in / and the two lines in D, # respectively, such that the intercepts CD, PH are equal. This solution was no doubt discovered by means of the intersection of the circle with a rectangular hyperbola drawn with OD, OF as asymptotes and passing through C; and this supposition accords with Pappus’ statement that Apollonius solved the problem by means of the sections of the cone*. The equivalent mechanical construction is given by Eutocius as that of Philo Byzantinus, who turns a ruler about C until CD, FF are equal ft.
 
-Now clearly a similar method could be used for the purpose of effecting a vetous. We have only to suppose a ruler (or any object with a straight edge) with two marks made on it at a distance equal to the given length which the problem requires to be intercepted between two curves by a line passing through the fixed point; then, if the ruler be so moved that it always passes through the fixed point, while one of the marked points on it follows the course of one of the curves, it is only necessary to move the ruler until the second marked point falls on the other curve. Some such operation as this may have led Nicomedes to the discovery of his curve, the conchoid, which he introduced (according to Pappus) into his doubling of the cube, and by which he also trisected an angle (according to the same authority). From the fact that Nicomedes is said to have spoken disrespectfully of Eratosthenes’ mechanical solution of the duplication problem, and therefore must have lived later than Eratosthenes, it is concluded that his date must have been subsequent to 200 B.c., while on the other hand he must have written earlier than 70 B.c., since Geminus knew the name of the curve about that date; Tannery places him between Archimedes and Apollonius. While therefore there appears to be no evidence of the use, before the time of Nicomedes, of such a mechanical method of solving a vedov.s, the interval between Archimedes and the discovery of the conchoid can hardly have been very long. As a matter of fact, the conchoid of Nicomedes can be used to solve not only all the vevoecs mentioned in Archimedes but any case of such a problem where one of the curves is a straight
+Now clearly a similar method could be used for the purpose of effecting a vetous. We have only to suppose a ruler (or any object with a straight edge) with two marks made on it at a distance equal to the given length which the problem requires to be intercepted between two curves by a line passing through the fixed point; then, if the ruler be so moved that it always passes through the fixed point, while one of the marked points on it follows the course of one of the curves, it is only necessary to move the ruler until the second marked point falls on the other curve. Some such operation as this may have led Nicomedes to the discovery of his curve, the conchoid, which he introduced (according to Pappus) into his doubling of the cube, and by which he also trisected an angle (according to the same authority). From the fact that
+Nicomedes is said to have spoken disrespectfully of Eratosthenes’ mechanical solution of the duplication problem, and therefore must have lived later than Eratosthenes, it is concluded that his date must have been subsequent to 200 B.c., while on the other hand he must have written earlier than 70 B.c., since Geminus knew the name of the curve about that date; Tannery places him between
+Archimedes and Apollonius. While therefore there appears to be no evidence of the use, before the time of Nicomedes, of such a mechanical method of solving a vedov.s, the interval between
+Archimedes and the discovery of the conchoid can hardly have been very long. As a matter of fact, the conchoid of Nicomedes can be used to solve not only all the vevoecs mentioned in Archimedes but any case of such a problem where one of the curves is a straight
 
 * Pappus in. p. 56.
 + For fuller details see Apollonius of Perga, pp. exxv—exxvii.
@@ -2652,11 +2855,14 @@ evil INTRODUCTION.
 
 (1) If from a given point A any straight line be drawn meeting a straight line BC given in position in #, and if RY be drawn perpendicular to BC and bearing a given ratio to AR, the locus of Q is a hyperbola.
 
-For draw AD perpendicular to BC, and on AD produced take A’ such that Qk: RA=A'D : DA = (the given ratio).
+For draw AD perpendicular to BC, and on AD produced take A’ such that
+Qk: RA=A'D : DA = (the given ratio).
 Measure DA” along DA equal to DA’.
-Then, if QV be perpendicular to AX, (AR? — AD?) : (QR? — A'D?) = (const.), or QN® 3 AV Ad N=. (comets)
+Then, if QV be perpendicular to AX,
+(AR? — AD?) : (QR? — A'D?) = (const.), or QN® 3 AV Ad N=. (comets)
 
-(2) If BC be given in length, and if AQ, a straight line drawn at right angles to BC from any point # on it, be such that BR. RC=k. RQ, where & is a straight line of given length, then the locus of Q isa parabola.
+(2) If BC be given in length, and if AQ, a straight line drawn at right angles to BC from any point # on it, be such that
+BR. RC=k. RQ, where & is a straight line of given length, then the locus of Q isa parabola.
 
 Let O be the middle point of BC, and let OK be drawn at right angles to it and of such length that
 
@@ -2670,7 +2876,8 @@ ON THE PROBLEMS KNOWN AS NEYSEIS. C1x
 
 In the particular case referred to by Archimedes (with the slight generalisation that the given length & to which PR is to be equal is not necessarily equal to DH) we have
 
-(1) the given ratio RY: AR is unity, or RQ=AR, whence A” coincides with 4, and, by the first lemma, QN?=AN . A'N, so that Q lies on a rectangular hyperbola.
+(1) the given ratio RY: AR is unity, or RQ=AR, whence A” coincides with 4, and, by the first lemma,
+QN?=AN . A'N, so that Q lies on a rectangular hyperbola.
 
 (2) BR. ROAR. RP=k. AR=k. RQ, and, by the second lemma, @ les on a certain parabola.
 
@@ -2697,10 +2904,20 @@ From # draw £F at right angles to BC, and take a point / on £F |
 such that CY is equal to AD. Join HF, and through C' draw CG parallel to HF. If we produce BC to K, the straight lines CG, CK
 
 form an angle, and we now draw from the given point F a straight |
-lme FG@K, meeting CG, CK in G, K respectively, such that the intercept GX is equal to AD or FC. (This is the vedous to which the problem is reduced, and it can be solved by means of a conchoid with / as pole.)
+lme FG@K, meeting CG, CK in G, K respectively, such that the
+intercept GX is equal to AD or FC. (This is the vedous to which
+the problem is reduced, and it can be solved by means of a conchoid
+with / as pole.)
 Join XZ and produce it to meet BA produced in M.
-Then shall CX, A be the required mean proportionals between CL, LA, or CL: CK =CK VAM a AMerAL, We have, by Eucl. 1. 6, BK . KC + CE? = ER’.
-If we add LI? to each side, BE. KC+ Cre = Pix Now, by parallels, MA: ABS ML eLE,
+Then shall CX, A be the required mean proportionals between
+CL, LA, or
+CL: CK =CK VAM a AMerAL,
+We have, by Eucl. 1. 6,
+BK . KC + CE? = ER’.
+If we add LI? to each side,
+BE. KC+ Cre = Pix
+Now, by parallels,
+MA: ABS ML eLE,
 
 = DC Uk
 
@@ -2717,9 +2934,11 @@ whence, componendo,
 MD:AD=FE : GK.
 But GK = AD; therefore WD = FK, and MD? = FR?.
 
-Again, MD*=BM . MA + AD?, and FK*=BK . KC + CF’, from above, while “ MD? = FK?, and AD?=CF’; _ therefore BM .MA=BK. KC. — Hence CK: MA=BM: BRY ; is ee : : o : by parallels, that is, LG: CK=CK:; MA= MA: AL,
+Again, MD*=BM . MA + AD?, and FK*=BK . KC + CF’, from above, while “ MD? = FK?, and AD?=CF’; _ therefore BM .MA=BK. KC. —
+Hence CK: MA=BM: BRY ; is ee : : o : by parallels, that is, LG: CK=CK:; MA= MA: AL,
 
-§ 5. The second important problem which can be reduced to a ‘solid’ vedo. is the trisection of any angle. One method of reducing it to a vetou.s has been mentioned above as following from Prop. 8 of the Liber Assumptorum. This method is not mentioned by Pappus, who describes (iv. p. 272 sq.) another way of effecting the reduction, introducing it with the words, “The earlier geometers, when they sought to solve the aforesaid problem about the [trisection of the] angle, a problem by nature ‘solid,’ by ‘plane’ methods, were unable to discover the solution; for they were not yet accustomed to the use of the sections of the cone, , and were for that reason at a loss. Later, however, they trisected an angle by means S conics, having used for the ge! of it the following vetats.’
+§ 5. The second important problem which can be reduced to a ‘solid’ vedo. is the trisection of any angle. One method of reducing it to a vetou.s has been mentioned above as following from Prop. 8 of the Liber Assumptorum. This method is not mentioned by Pappus, who describes (iv. p. 272 sq.) another way of effecting the reduction, introducing it with the words, “The earlier geometers, when they sought to solve the aforesaid problem about the [trisection of the] angle, a problem by nature ‘solid,’ by
+‘plane’ methods, were unable to discover the solution; for they were not yet accustomed to the use of the sections of the cone, , and were for that reason at a loss. Later, however, they trisected an angle by means S conics, having used for the ge! of it the following vetats.’
 
 The vetdo.s is thus enunciated: Given a rectangle ABCD, let it be required to draw through A a straight line AQ, meeting CD in Q and BC produced in R, such that the intercept QA is equal to a given length, & suppose.
 
@@ -2788,7 +3007,8 @@ t+ Apollonius of Perga, p. Cxxv, Cxxvi.
 
 ON THE PROBLEMS KNOWN AS NEYSEIS. CXV
 
-to this method as an instance of discovering the solution of a ‘plane’ problem by means of conics*, the objection having reference to the use of a hyperbola where the same points could be obtained as the intersections of the parabola with a certain circle. Now the proof of this latter fact would present no difficulty to Apollonius, and Pappus must have been aware that it would not; if therefore he objects in the circumstances to the use of the hyperbola, it is at least arguable that he would equally have objected had Apollonius brought in the hyperbola and used its properties for the purpose of proving the problem to be ‘plane’ in the particular case.
+to this method as an instance of discovering the solution of a
+‘plane’ problem by means of conics*, the objection having reference to the use of a hyperbola where the same points could be obtained as the intersections of the parabola with a certain circle. Now the proof of this latter fact would present no difficulty to Apollonius, and Pappus must have been aware that it would not; if therefore he objects in the circumstances to the use of the hyperbola, it is at least arguable that he would equally have objected had Apollonius brought in the hyperbola and used its properties for the purpose of proving the problem to be ‘plane’ in the particular case.
 
 (2) The solution of the general problem by means of conics brings in the auxiliary point P and the straight line CP. We should therefore naturally expect to find some trace of these in the particular solutions of the vetdov.s for a rhombus and square; but they do not appear in the corresponding demonstrations and figures given by Pappus.
 
@@ -2807,7 +3027,8 @@ CXxvl INTRODUCTION.
 therefore that the corresponding vetovs, ie. that for a square, was a ‘plane’ problem in the particular case where the given length to which the required intercept was to be equal was double of the diagonal of the square. This fact would naturally suggest the question whether the problem was still plane if & had any other value; and, when once this question was thoroughly investigated, the proof that the problem was ‘plane,’ and the solution of it, could hardly have evaded for long the pursuit of geometers so ingenious as the Greeks. This will, I think, be clear when the solution given by Pappus and reproduced below is examined. Again, after it had been proved that the vedov.s with reference to a square was ‘plane,’ what more natural than the further inquiry as to whether the intermediate case between that of the square and parallelogram, that of the rhombus, might perhaps be a ‘plane’ problem ?
 
 As regards the actual solution of the plane vevoes with respect to the rhombus and square, i.e. the cases in general where the fixed point B lies on one of the bisectors of the angles between the two given straight lines, Zeuthen says that only in one of the cases have we a positive statement that the Greeks solved the vedors by means of the circle and ruler, the case, namely, where ACLD is a square*.
-This appears to be a misapprehension, for not only does Pappus mention the case of the rhombus as one of the plane vevoes which the Greeks had solved, but it is clear, from a proposition given by him later, how it was actually solved. The proposition is stated by Pappus to be “involved” (zapafewpovjevov, meaning presumably “the subject of concurrent investigation”) in the 8th problem of Apollonius’ first Book of vevcers, and is enunciated in the following form}. Given a rhombus AD with diameter BC produced to EB, if EF be w mean proportional between BE, EC, and if a circle be described with centre E and radius EF cutting CD in K and AC produced in H, BKH shall be a straight line. The proof is as follows.
+This appears to be a misapprehension, for not only does Pappus mention the case of the rhombus as one of the plane vevoes which the Greeks had solved, but it is clear, from a proposition given by him later, how it was actually solved. The proposition is stated by Pappus to be “involved” (zapafewpovjevov, meaning presumably “the subject of concurrent investigation”) in the 8th problem of Apollonius’ first Book of vevcers, and is enunciated in the following form}. Given a rhombus AD with diameter BC produced to EB, if EF be w mean proportional between BE, EC, and if a circle be described with centre E and radius EF cutting CD in K and AC produced in
+H, BKH shall be a straight line. The proof is as follows.
 
 Let the circle cut AC in Z, and join HE, KE, LE. Let LK meet BC in WM,
 
@@ -2824,7 +3045,9 @@ Also HK = EL, and CE is common to the triangles HCK, ECL.
 Therefore the said triangles are equal in all respects, and
 
 ECKE=LCLE=2 CHE.
-Now, by hypothesis, i EB: EF=EF: EC, or EB: EK=EK: EC (since HY = ELK),
+Now, by hypothesis, i
+EB: EF=EF: EC,
+or EB: EK=EK: EC (since HY = ELK),
 
 and the angle CZK is common to the triangles BEX, KEC; therefore the triangles BEX, KEC are similar, and
 
@@ -2850,19 +3073,23 @@ Bisect KH at NV, and draw NE at right angles to KH meeting BC produced in £,
 Draw KW perpendicular to BC and produce it to meet CA in L.
 Then, from the property of the rhombus, the triangles KOM, LCM are equal in all respects.
 
-Therefore KM= ML; and accordingly, if WN be joined, AN, LH are parallel.
+Therefore KM= ML; and accordingly, if WN be joined, AN,
+LH are parallel.
 
 Now, since the angles at M/, WV are right, a circle can be described about LUKN.
 
 Therefore LCEK=z2zMNK, in the same segment, =. CHK, by parallels.
-Hence a circle can be described about CHHK. It follows that LBCD=LCEK+cLCKE =ACHK +L CHE =f Kime Bo.
+Hence a circle can be described about CHHK. It follows that
+LBCD=LCEK+cLCKE =ACHK +L CHE =f Kime Bo.
 Therefore the triangles HKH, DBC are similar.
 Lastly, LCKN=LCBK+z8BCK;
 
 and, subtracting from these equals the equal angles HAN, BCK respectively, we have
 
 4 EKC =c EBK.
-Hence the triangles HBK, EKC are similar, and BE: EK = EK: EC, or BE. EC = ER?.
+Hence the triangles HBK, EKC are similar, and
+BE: EK = EK: EC,
+or BE. EC = ER?.
 But, by similar triangles, 2K: KH = DC : CB,
 
 and the ratio DCU’: CB is given, while X// is also given (= h).
@@ -2878,7 +3105,8 @@ If k be the given length, take a straight line p such that
 pi] ABER.
 Apply to BC a rectangle exceeding by a square figure and equal to the area p”. Let BE. EC be this rectangle, and with E as centre and radius equal to p describe a circle cutting AC produced in H and CD in K.
 
-HK is then equal to 4, and verges towards B, as proved by Pappus; the problem is therefore solved.
+HK is then equal to 4, and verges towards B, as proved by
+Pappus; the problem is therefore solved.
 
 The construction used by Apollonius for the ‘plane’ vedous with reference to the rhombus having been thus restored by means of the theorem given by Pappus, we are enabled to understand the purpose
 
@@ -2888,16 +3116,19 @@ Samuel Horsley gives the same construction in his restoration of Apollonii Perga
 
 CXX INTRODUCTION.
 
-for which Pappus, while still on the subject of the “8th problem ” of Apollonius, adds a solution for the particular case of the square (which he calls a ‘problem after Heraclitus”) with an introductory lemma. It seems clear that Apollonius did not treat the case of the square separately from the rhombus because the solution for the rhombus was equally applicable to the square, and this supposition is confirmed by the fact that, in setting out the main problems discussed in the vevoets, Pappus only mentions the rhombus and not the square. Being however acquainted with a solution by one Heraclitus of the vedors relating to a square which was not on the same lines as that of Apollonius, while it was not applicable to the case of the rhombus, Pappus adds it as an alternative method for the square which is worth noting*. This is no doubt the explanation of the heading to the lemma prefixed to Heraclitus’ problem which Hultsch found so much difficulty in explaining and put in brackets as an interpolation by a writer who misunderstood the figure and the object of the theorem. The words mean “Lemma useful for the [problem] with reference to squares taking the place of the rhombus” (literally “having the same property as the rhombus”), ie. a lemma useful for Heraclitus’ solution of the
+for which Pappus, while still on the subject of the “8th problem ” of Apollonius, adds a solution for the particular case of the square (which he calls a ‘problem after Heraclitus”) with an introductory lemma. It seems clear that Apollonius did not treat the case of the square separately from the rhombus because the solution for the rhombus was equally applicable to the square, and this supposition is confirmed by the fact that, in setting out the main problems discussed in the vevoets, Pappus only mentions the rhombus and not the square. Being however acquainted with a solution by one
+Heraclitus of the vedors relating to a square which was not on the same lines as that of Apollonius, while it was not applicable to the case of the rhombus, Pappus adds it as an alternative method for the square which is worth noting*. This is no doubt the explanation of the heading to the lemma prefixed to Heraclitus’ problem which Hultsch found so much difficulty in explaining and put in brackets as an interpolation by a writer who misunderstood the figure and the object of the theorem. The words mean “Lemma useful for the [problem] with reference to squares taking the place of the rhombus” (literally “having the same property as the rhombus”), ie. a lemma useful for Heraclitus’ solution of the
 
 * This view of the matter receives strong support from the following
-facts. In Pappus’ summary (p. 670) of the contents of the vedcers of Apollonius “two cases” of the vefo.s with reference to the rhombus are mentioned last among the particular problems given in the first of the two Books. As we have seen, one case (that given above) was the subject of the ‘‘8th problem” of Apollonius, and it is equally clear that the other case was dealt with in the “9th problem.” The other case is clearly that in which the line to be drawn through B, instead of crossing the exterior angle of the rhombus at C, lies across the angle C itself, i.e. meets CA, CD both produced. In the former case the solution of the problem is always possible whatever be the length of k; but in the second case clearly the problem is not capable of solution if k, the given length, is less than a certain minimum. Hence the problem requires a diopicuds to determine the minimum K length of k, Accordingly we find Pappus giving, after the interposition of the case of the square, a ‘‘lemma useful for the diopiouds of the 9th problem,” which proves that, if CH=CK and B be the middle point of HK, then Hi is the least straight line which can be drawn through B to meet OH, CK. Pappus adds that the diopicuds for the rhombus is then evident; if HK be the line drawn through B perpendicular to CB and meeting CA, CD produced in H, K, then, in order that the problem may admit of solution, the given length k must be not less than HK.
+facts. In Pappus’ summary (p. 670) of the contents of the vedcers of Apollonius “two cases” of the vefo.s with reference to the rhombus are mentioned last among the particular problems given in the first of the two Books. As we have seen, one case (that given above) was the subject of the ‘‘8th problem” of Apollonius, and it is equally clear that the other case was dealt with in the “9th problem.” The other case is clearly that in which the line to be drawn through B, instead of crossing the exterior angle of the rhombus at C, lies across the angle
+C itself, i.e. meets CA, CD both produced. In the former case the solution of the problem is always possible whatever be the length of k; but in the second case clearly the problem is not capable of solution if k, the given length, is less than a certain minimum. Hence the problem requires a diopicuds to determine the minimum K length of k, Accordingly we find Pappus giving, after the interposition of the case of the square, a ‘‘lemma useful for the diopiouds of the 9th problem,” which proves that, if CH=CK and B be the middle point of HK, then Hi is the least straight line which can be drawn through B to meet OH, CK. Pappus adds that the diopicuds for the rhombus is then evident; if HK be the line drawn through B perpendicular to CB and meeting CA, CD produced in H, K, then, in order that the problem may admit of solution, the given length k must be not less than HK.
 
 ON THE PROBLEMS KNOWN AS NEYZEIS. CXX1
 
 vedo.s in the particular case of a square*. The lemma is as follows.
 
-ABCD being a square, suppose BHE drawn so as to meet CD in H and AD produced in E, and let EF be drawn perpendicular to BE meeting BC produced in F. To prove that
+ABCD being a square, suppose BHE drawn so as to meet CD in
+H and AD produced in E, and let EF be drawn perpendicular to BE meeting BC produced in F. To prove that
 
 CF?’ = BC? + HE’.
 
@@ -2917,8 +3148,11 @@ Therefore the triangles BCH, HGF are equal in all respects, and
 EF= BH.
 Now BF? = BE? + EF’, or BC .BF+BF.FC=BH.BE+BE. EH + EF’.
 
-But, the angles HCF, HEF being right, the points C, H, H, F are concyclic, and therefore BC, BR = BH OBE.
-Subtracting these equals, we have BF. FC=BE.EH+ EF? =BE.EHH+ BH’ = BH. HE + EH’ + BH’
+But, the angles HCF, HEF being right, the points C, H, H, F are concyclic, and therefore
+BC, BR = BH OBE.
+Subtracting these equals, we have
+BF. FC=BE.EH+ EF?
+=BE.EHH+ BH’ = BH. HE + EH’ + BH’
 - EB.BH+ HH*
 =VBVBCa LA”.
 
@@ -2928,15 +3162,19 @@ Thus he is obliged to translate r@ pou8w as ‘a rhombus,” which is one object
 
 xxii INTRODUCTION.
 
-Take away the common part BC’. CF, and CF’ = BC’ + EH’.
+Take away the common part BC’. CF, and
+CF’ = BC’ + EH’.
 Heraclitus’ analysis and construction are now as follows.
-Suppose that we have drawn BHE so that HEH has a given length &. 4
+Suppose that we have drawn BHE so that HEH has a given
+length &. 4
 
-Since CL? = BO? + HH", or BC* ie, and BC and & are both given, CF is given, and therefore B/ is given.
+Since CL? = BO? + HH", or BC* ie, and BC and & are both given,
+CF is given, and therefore B/ is given.
 
 Thus the semicircle on BY as diameter is given, and therefore also #, its intersection with the given line ADH; hence SE£ is given.
 
-To effect the construction, we first find a square equal to the sum of the given square and the square on &. We then produce BC to F so that CF is equal to the side of the square so found. If a semicircle be now described on BF as diameter, it will pass above D (since CF’ > CD, and therefore BC .CY > CD"), and will therefore meet AD produced in some point Z.
+To effect the construction, we first find a square equal to the sum of the given square and the square on &. We then produce
+BC to F so that CF is equal to the side of the square so found. If a semicircle be now described on BF as diameter, it will pass above D (since CF’ > CD, and therefore BC .CY > CD"), and will therefore meet AD produced in some point Z.
 
 Join BE meeting CD in ZH.
 
@@ -2947,12 +3185,15 @@ CHAPTER VI.
 CUBIC EQUATIONS.
 
 Ir has often been explained how the Greek geometers were able to solve geometrically all forms of the quadratic equation which give positive roots ; while they could take no account of others because the conception of a negative quantity was unknown to them. The quadratic equation was regarded as a simple equation connecting areas, and its geometrical expression was facilitated by the methods which they possessed of transforming any rectilineal areas whatever into parallelograms, rectangles, and ultimately squares, of equal area ; its solution then depended on the principle of application of areas, the discovery of which is attributed to the Pythagoreans.
-Thus any plane problem which could be reduced to the geometrical equivalent of a quadratic equation with a positive root was at once solved. A particular form of the equation was the pure quadratic, which meant for the Greeks the problem of finding a square equal to a given rectilineal area. This area could be transformed into a rectangle, and the general form of the equation thus became a = ab, so that it was only necessary to find a mean proportional between @ and 6. In the particular case where the area was given as the suin of two or more squares, or as the difference of two squares, an alternative method depended on the Pythagorean theorem of Eucl. 1. 47 (applied, if necessary, any number of times successively).
-The connexion between the two methods is seen by comparing Eucl. vi. 13, where the mean proportional between a and 6 is found, and Eucl. 11. 14, where the same problem is solved without the use of proportions by means of I. 47, and where in fact the formula used is
+Thus any plane problem which could be reduced to the geometrical equivalent of a quadratic equation with a positive root was at once solved. A particular form of the equation was the pure quadratic, which meant for the Greeks the problem of finding a square equal to a given rectilineal area. This area could be transformed into a rectangle, and the general form of the equation thus became a = ab, so that it was only necessary to find a mean proportional between @ and 6. In the particular case where the area was given as the suin of two or more squares, or as the difference of two squares, an alternative method depended on the Pythagorean theorem of
+Eucl. 1. 47 (applied, if necessary, any number of times successively).
+The connexion between the two methods is seen by comparing
+Eucl. vi. 13, where the mean proportional between a and 6 is found, and Eucl. 11. 14, where the same problem is solved without the use of proportions by means of I. 47, and where in fact the formula used is
 
 CXX1V INTRODUCTION.
 
-The choice between the two methods was equally patent when the equation to be solved was a? =pa*, where p is any integer; hence the ‘multiplication’ of squares was seen to, be dependent on the finding of a mean proportional. The equation «= 2a’ was the simplest equation of the kind, and the discovery of a geometrical construction for the side of a square equal to twice a given square was specially important, as it was the beginning of the theory of incommensurables or ‘irrationals’ (dAéywov mpaypareta) which was invented by Pythagoras. There is every reason to believe that this successful doubling of the square was what suggested the question whether a construction could not be found for the doubling of the cube, and the stories of the tomb erected by Minos for his son and of the oracle bidding the Delians to double a cubical altar were no doubt intended to invest the purely mathematical problem with an element of romance. It may then have been the connexion between the doubling of the square and the finding of one mean proportional which suggested the reduction of the doubling of the cube to the problem of finding two mean proportionals between two unequal straight lines. This reduction, attributed to Hippocrates of Chios, showed at the same time the possibility of maltiplying the cube by any ratio. Thus, if «, y are two mean proportionals between a, 6, we have a:v=ns y=ye 6, and we derive at once GLb=0 TR;
+The choice between the two methods was equally patent when the equation to be solved was a? =pa*, where p is any integer; hence the ‘multiplication’ of squares was seen to, be dependent on the finding of a mean proportional. The equation «= 2a’ was the simplest equation of the kind, and the discovery of a geometrical construction for the side of a square equal to twice a given square was specially important, as it was the beginning of the theory of incommensurables or ‘irrationals’ (dAéywov mpaypareta) which was invented by Pythagoras. There is every reason to believe that this successful doubling of the square was what suggested the question whether a construction could not be found for the doubling of the cube, and the stories of the tomb erected by Minos for his son and of the oracle bidding the Delians to double a cubical altar were no doubt intended to invest the purely mathematical problem with an element of romance. It may then have been the connexion between the doubling of the square and the finding of one mean proportional which suggested the reduction of the doubling of the cube to the problem of finding two mean proportionals between two unequal straight lines. This reduction, attributed to Hippocrates of Chios, showed at the same time the possibility of maltiplying the cube by any ratio. Thus, if «, y are two mean proportionals between a, 6, we have a:v=ns y=ye 6, and we derive at once
+GLb=0 TR;
 
 whence a cube (2%) is obtained which bears to a* the ratio 6: a,
 ‘s
@@ -2962,7 +3203,8 @@ We have then only to find a mean proportional a@ between ¢ and d,
 
 while any fraction — can be transformed into a ratio between lines
 
-; weniett b oe and the equation becomes a*=a?.b=a*.— which is exactly the (a7
+; weniett b oe and the equation becomes a*=a?.b=a*.— which is exactly the
+(a7
 
 multiplication of a cube by a ratio between lines which the two mean proportionals enable us to effect.
 
@@ -3010,7 +3252,8 @@ possible value of a’ (a—«), and it is proved that this maximum
 
 value for a real solution is that corresponding to the value x = ; a.
 
-es : ‘ : 4 This is established by showing that, if 0°c =97 a’, the curves touch
+es : ‘ : 4
+This is established by showing that, if 0°c =97 a’, the curves touch
 
 9
 at the point for which «= 3 If on the other hand 0’c < i a”, it
@@ -3040,7 +3283,9 @@ Hence it is clear that not only did Archimedes solve the cubic equation (3) by m
 
 a>
 
-Sh Gh old which can again be put in Archimedes’ form thus, Ce = en, and the conics used by Menaechmus are respectively xe = ay, xy = ab, which were of course suggested by the two mean proportionals satisfying the equations ih RENE EO reales The case above described is not the only one where we may assume Archimedes to have solved a problem by first reducing it to a cubic equation and then solving that. At the end of the preface to the book On Conoids and Spheroids he says that the results therein obtained may be used for discovering many theorems and problems, and, as instances of the latter, he mentions the following, “from a given spheroidal figure or conoid to cut off, by a plane drawn parallel to a given plane, a segment which shall be equal to a given cone or cylinder, or to a given sphere.” Though Archimedes does not give the solutions, the following considerations may satisfy us as to his method.
+Sh Gh old which can again be put in Archimedes’ form thus,
+Ce = en, and the conics used by Menaechmus are respectively xe = ay, xy = ab, which were of course suggested by the two mean proportionals satisfying the equations ih RENE EO reales
+The case above described is not the only one where we may assume Archimedes to have solved a problem by first reducing it to a cubic equation and then solving that. At the end of the preface to the book On Conoids and Spheroids he says that the results therein obtained may be used for discovering many theorems and problems, and, as instances of the latter, he mentions the following, “from a given spheroidal figure or conoid to cut off, by a plane drawn parallel to a given plane, a segment which shall be equal to a given cone or cylinder, or to a given sphere.” Though Archimedes does not give the solutions, the following considerations may satisfy us as to his method.
 
 (1) The case of the ‘right-angled conoid’ (the paraboloid of revolution) is a ‘plane’ problem and therefore does not concern us here.
 
@@ -3048,9 +3293,12 @@ Sh Gh old which can again be put in Archimedes’ form thus, Ce = en, and the co
 
 CXXVill INTRODUCTION.
 
-(2) In the case of the spheroid, the volume of the whole spheroid could be easily ascertained, and, by means of that, the ratio between the required segment and the remaining segment ; after which the problem could be solved in exactly the same way as the similar one in the case of the sphere above described, since the results in On Conoids and Spheroids, Props. 29—32, correspond to those of On the Sphere and Cylinder 1. 2. Or Archimedes may have proceeded in this case by a more direct method, which we may represent thus. Let a plane be drawn through the axis of the spheroid perpendicular to the given plane (and therefore to the base of the required segment). This plane will cut the elliptical base of the segment in one of its axes, which we will call 2y. Let « be the length of the axis of the segment (or the length intercepted within the segment of the diameter of the spheroid passing through the centre of the base of the segment). Then the area of the base of the segment will vary as z° (since all sections of the spheroid parallel to the given plane must be similar), and therefore the volume of the cone which has the same vertex and base as the required segment will vary as yx. And the ratio of the volume of the segment to that of the cone is (On Conoids and Spheroids, Props. 29—32) the ratio (3a —ax) : (2a—«a), where 2a is the length of the diameter of the spheroid which passes through the vertex of the segment. Therefore
+(2) In the case of the spheroid, the volume of the whole spheroid could be easily ascertained, and, by means of that, the ratio between the required segment and the remaining segment ; after which the problem could be solved in exactly the same way as the similar one in the case of the sphere above described, since the results in On Conoids and Spheroids, Props. 29—32, correspond to those of On the Sphere and Cylinder 1. 2. Or
+Archimedes may have proceeded in this case by a more direct method, which we may represent thus. Let a plane be drawn through the axis of the spheroid perpendicular to the given plane (and therefore to the base of the required segment). This plane will cut the elliptical base of the segment in one of its axes, which we will call 2y. Let « be the length of the axis of the segment (or the length intercepted within the segment of the diameter of the spheroid passing through the centre of the base of the segment). Then the area of the base of the segment will vary as z° (since all sections of the spheroid parallel to the given plane must be similar), and therefore the volume of the cone which has the same vertex and base as the required segment will vary as yx. And the ratio of the volume of the segment to that of the cone is (On Conoids and Spheroids, Props. 29—32) the ratio
+(3a —ax) : (2a—«a), where 2a is the length of the diameter of the spheroid which passes through the vertex of the segment. Therefore
 
->». oa-2 Ye. 5 =(, 2a-—x
+>». oa-2
+Ye. 5 =(, 2a-—x
 
 where C' is a known volume. Further, since a, y are the coordinates of a point on the elliptical section of the spheroid made by the plane through the axis perpendicular to the cutting plane, referred to a diameter of that ellipse and the tangent at the extremity of the diameter, the ratio y’ :«(2a—«) is given. Hence the equation can be put in the form x? (3a —2) = be,
 
@@ -3106,12 +3354,16 @@ solve the original problem directly, without in any way bringing in the cubic. T
 
 (3a—k) : (2a-—k)=h:k.
 
-Also, if 2’ be the height of the cone similarly related to the remaining segment of the sphere, (a+k):k=h': (2a—k).
-From these equations we derive (h—k):k=a: (2a—h), and (h'—2a+k) : (2a -—k)=a:k.
+Also, if 2’ be the height of the cone similarly related to the remaining segment of the sphere,
+(a+k):k=h': (2a—k).
+From these equations we derive
+(h—k):k=a: (2a—h), and (h'—2a+k) : (2a -—k)=a:k.
 
 Slightly generalising these equations by substituting for a in the third term of each proportion another length 6, and adding the condition that the segments (and therefore the cones) are to bear to each other the ratio m: 7, Diocles sets himself to solve the three equations
 
-(h—k) : k=6: (2a—hk) (hi'—2a+h):(Qa—h)=b 2b be sreeeereeseeees (A). and h:V=m:in
+(h—k) : k=6: (2a—hk)
+(hi'—2a+h):(Qa—h)=b 2b be sreeeereeseeees (A).
+and h:V=m:in
 
 Suppose m>n, so that k>a. The problem then is to divide straight line of length 2a into two parts & and (2a—) of which k is the greater, and which are such that the three given equations are all simultaneously satisfied.
 
@@ -3121,12 +3373,15 @@ Imagine two coordinate axes such that the origin is the middle point of the give
 
 CXXXil INTRODUCTION.
 
-and @ is positive when measured along that half of the given straight line which is to contain the required point of division. Then the conics drawn by Diocles are (1) the ellipse represented by the equation
+and @ is positive when measured along that half of the given straight line which is to contain the required point of division. Then the conics drawn by Diocles are
+(1) the ellipse represented by the equation
 n
 
-o 4 9 (y+a—2)'=" (ab) 2,
+o 4 9
+(y+a—2)'=" (ab) 2,
 
-and (2) the rectangular hyperbola (w+ a) (y + 6) = 2ab.
+and (2) the rectangular hyperbola
+(w+ a) (y + 6) = 2ab.
 
 One intersection between these conics gives a value of x between 0 and a, and leads to the solution required. Treating the equations algebraically, and eliminating y by means of the second equation
 
@@ -3157,14 +3412,16 @@ a-—x h'=a-x%2+—.),
 
 Gtx
 
-whence, by means of the third equation, we derive 9 m 2 (a+@)?(a+b—2)=—(a-x)?(a+b+2),
+whence, by means of the third equation, we derive 9 m 2
+(a+@)?(a+b—2)=—(a-x)?(a+b+2),
 n
 
 which is the same equation as that found by elimination above (B).
 
 CUBIC EQUATIONS. CXXXiil
 
-I have purposely postponed, until the evidence respecting the Greek treatment of the cubic equation was complete, any allusion to an interesting hypothesis of Zeuthen’s* which, if it could be accepted as proved, would explain some difficulties involved in Pappus’ account of the orthodox classification of problems and loci.
+I have purposely postponed, until the evidence respecting the
+Greek treatment of the cubic equation was complete, any allusion to an interesting hypothesis of Zeuthen’s* which, if it could be accepted as proved, would explain some difficulties involved in Pappus’ account of the orthodox classification of problems and loci.
 I have already quoted the passage in which Pappus distinguishes the problems which are plane (ézireda), those which are solid (oreped) and those which are linear (ypappixd)t. Parallel to this division of problems into three orders or classes is the distinction between three classes of locz}. The first class consists of plane loci (réou éméredor) which are exclusively straight lines and circles, the second of solid loci (rowot otepeot) which are conic sections$, and the third of linear loci (rorou ypappixot). It is at the same time clearly implied by Pappus that problems were originally called plane, solid or linear respectively for the specific reason that they required for their solution the geometrical loci which bore the corresponding names.
 But there are some logical defects in the classification both as regards the problems and the loci.
 
@@ -3183,7 +3440,8 @@ This agrees with the statement of Pappus that ‘ plane’ problems may
 
 CXXX1V INTRODUCTION.
 
-properly be so called because the lines by means of which they are solved “have their origin in a plane.” But, though this may be regarded as a satisfactory distinction when ‘plane’ and ‘solid’ loci are merely considered in relation to one another, it becomes at once logically defective when the third or ‘linear’ class is also brought in. For, on the one hand, Pappus shows how the ‘quadratrix’ (a ‘linear’ curve) can be produced by a construction in three dimensions (“by means of surface-loci,” d:d tov mpds emipavetass torwv); and, on the other hand, other ‘linear’ loci, the conchoid and cissoid, have their origin in a plane. If then Pappus’ account of the origin of the terms ‘plane’ and ‘solid’ as applied to problems and loci is literally correct, it would seem necessary to assume that the third name of ‘linear’ problems and loci was not invented until a period when the terms ‘plane’ and ‘solid loci’ had been so long recognised and used that their origin was forgotten.
+properly be so called because the lines by means of which they are solved “have their origin in a plane.” But, though this may be regarded as a satisfactory distinction when ‘plane’ and ‘solid’ loci are merely considered in relation to one another, it becomes at once logically defective when the third or ‘linear’ class is also brought in. For, on the one hand, Pappus shows how the ‘quadratrix’ (a
+‘linear’ curve) can be produced by a construction in three dimensions (“by means of surface-loci,” d:d tov mpds emipavetass torwv); and, on the other hand, other ‘linear’ loci, the conchoid and cissoid, have their origin in a plane. If then Pappus’ account of the origin of the terms ‘plane’ and ‘solid’ as applied to problems and loci is literally correct, it would seem necessary to assume that the third name of ‘linear’ problems and loci was not invented until a period when the terms ‘plane’ and ‘solid loci’ had been so long recognised and used that their origin was forgotten.
 
 To get rid of these difficulties, Zeuthen suggests that the terms ‘plane’ and ‘solid’ were first applied to problems, and that they came afterwards to be applied to the geometrical loci which were used for the purpose of solving them, On this interpretation, when problems which could be solved by means of the straight line and circle were called ‘plane,’ the term is supposed to have had reference, not to any particular property of the straight line or circle, but to the fact that the problems were such as depend on an equation of a degree not higher than the second. The solution of a quadratic equation took the geometrical form of application of areas, and the term ‘plane’ became a natural one to apply to the class of problems so soon as the Greeks found themselves confronted with a new class of problems to which, in contrast, the term ‘solid’ could be applied.
 This would happen when the operations by which problems were reduced to applications of areas were tried upon problems which depend on the solution of a cubic equation. Zeuthen, then, supposes that the Greeks sought to give this equation a similar shape to that which the reduced ‘plane’ problem took, that is, to form a simple equation between solids corresponding to the cubic equation
@@ -3195,7 +3453,8 @@ Zeuthen further explains the term ‘linear problem’ as having
 
 CUBIC EQUATIONS. CXXXV
 
-been invented afterwards to describe the cases which, being equivalent to algebraical equations of an order higher than the third, would not admit of reduction to a simple relation between lengths, areas and volumes, and either could not be reduced to an equation at all or could only be represented as such by the use of compound ratios. The term ‘linear’ may perhaps have been applied because, in such cases, recourse was had to new classes of curves, directly and without any intermediate step in the shape of an equation. Or, possibly, the term may not have been used at all until a time when the original source of the names ‘plane’ and ‘solid’ problems had been forgotten.
+been invented afterwards to describe the cases which, being equivalent to algebraical equations of an order higher than the third, would not admit of reduction to a simple relation between lengths, areas and volumes, and either could not be reduced to an equation at all or could only be represented as such by the use of compound ratios. The term ‘linear’ may perhaps have been applied because, in such cases, recourse was had to new classes of curves, directly and without any intermediate step in the shape of an equation. Or, possibly, the term may not have been used at all until a time when the original source of the names ‘plane’ and
+‘solid’ problems had been forgotten.
 
 On these assumptions, it would still be necessary to explain how Pappus came to give a more extended meaning to the term ‘solid problem,’ which according to him equally includes*those problems which, though solved by the same method of conics as was used to solve the equivalent of cubics, do not reduce to cubic equations but to biquadratics. This is explained by the supposition that, the cubic equation having by the time of Apollonius been obscured from view owing to the attention given to the method of solution by means of conics and the discovery that the latter method was one admitting of wider application, the possibility of solution by means of conics came itself to be regarded as the criterion determining the class of problem, and the name ‘solid problem’ came to be used in the sense given to it by Pappus through a natural misapprehension. A similar supposition would account, in Zeuthen’s view, for a circumstance which would otherwise seem strange, viz. that Apollonius does not use the expression ‘solid problem,’ though it might have been looked for in the preface to the fourth Book of the Conics. The term may have been avoided by Apollonius because it then had the more restricted meaning attributed to it by Zeuthen and therefore would not have been applicable to all the problems which Apollonius had in view.
 
@@ -3238,7 +3497,8 @@ The two problems of the duplication of the cube and the trisection of an angle, 
 
 CXXXVill INTRODUCTION.
 
-next question is whether it had been proved before the date of Aristaeus’ Solid Loci that the trisection of an angle could be effected by means of the same conics, either in the form of the vedois above described directly and without the reduction to a cubic equation, or in the form of the subsidiary cubic (8). Now (1) the solution of the cubic would be somewhat difficult in the days when conics were still a new thing. The solution of the equation (f) as such would involve the drawing of the conics which we should represent by the equations ny =a, ba = 3a’ + 3by — y’,
+next question is whether it had been proved before the date of
+Aristaeus’ Solid Loci that the trisection of an angle could be effected by means of the same conics, either in the form of the vedois above described directly and without the reduction to a cubic equation, or in the form of the subsidiary cubic (8). Now (1) the solution of the cubic would be somewhat difficult in the days when conics were still a new thing. The solution of the equation (f) as such would involve the drawing of the conics which we should represent by the equations ny =a, ba = 3a’ + 3by — y’,
 
 and the construction would be decidedly more difficult than that used by Archimedes in connexion with his cubic, which only requires the construction of the conics
 
@@ -3251,7 +3511,8 @@ CUBIC EQUATIONS. CX XX1x
 
 when the Greeks were still hoping to be able to reduce the general cubic equation to the pure form. I think however that the traditional explanation of the term is more natural than this would be. Conics were the first curves of general interest for the description of which recourse to solid figures was necessary as distinct from the ordinary construction of plane figures in a plane*; hence the use of the term ‘solid locus’ for conics on the mere ground of their solid origin would be a natural way of describing the new class of curves in the first instance, and the term would be likely to remain in use, even when the solid origin was no longer thought of, just as the individual conics continued to be called “ sections of a right-angled, obtuse-angled, and acute-angled” cone respectively.
 While therefore, as I have said, the two problems mentioned might naturally have been called ‘solid problems’ before the discovery of ‘solid loci,’ I do not think there is sufficient evidence to show that ‘solid problem’ was then or later a technical term for a problem capable of reduction to a cubic equation in the sense of implying that the geometrical equivalent of the general cubic equation was investigated for its own sake, independently of its applications, and that it ever occupied such a recognised position in Greek geometry that a problem would be considered solved so soon as it was reduced to a cubic equation. If this had been so, and if the technical term for such a cubic was ‘solid problem,’ I find it hard to see how Archimedes could have failed to imply something of the kind when arriving at his cubic equation. Instead of this, his words rather suggest that he had attacked it as res integra.
-Again, if the general cubic had been regarded over any length of time as a problem of independent interest which was solved by means of the intersections of conics, the fact could hardly have been unknown to Nicoteles who is mentioned in the preface to Book Iv. of the Conics of Apollonius as having had a controversy with Conon respecting the investigations in which the latter discussed the maximum number of points of intersection between two conics. Now Nicoteles is stated by Apollonius to have maintained that no use
+Again, if the general cubic had been regarded over any length of time as a problem of independent interest which was solved by means of the intersections of conics, the fact could hardly have been unknown to Nicoteles who is mentioned in the preface to Book Iv. of the Conics of Apollonius as having had a controversy with Conon respecting the investigations in which the latter discussed the maximum number of points of intersection between two conics. Now
+Nicoteles is stated by Apollonius to have maintained that no use
 
 * Tt is true that Archytas’ solution of the problem of the two mean propor-
 tionals used a curve of double curvature drawn on a cylinder; but this was not such a curve as was likely to be investigated for itself or even to be regarded as a locus, strictly speaking; hence the solid origin of this isolated curve would not be likely to suggest objections to the appropriation of the term ‘solid locus’ to conics.
@@ -3276,7 +3537,8 @@ CUBIC EQUATIONS. exli
 in solving was the multiplication of the cube, corresponding to the solution of a pure cubic equation in algebra, and it was found that this could be effected by means of curves obtained by making plane sections of a solid figure, namely the cone. Thus curves having a solid origin were found to solve one particular solid problem, which could not but seem an appropriate result; and hence the conic, ag being the simplest curve so connected with a solid problem, was considered to be properly termed a ‘solid locus,’ whether because of its application or (more probably) because of its origin.
 
 4. Further investigation showed that the general cubic equation
-could not be reduced, by means of stereometric methods, to the simpler form, the pure cubic; and it was found necessary to try the method of conics directly either (1) upon the derivative cubic equation or (2) upon the original problem which led to it. In practice, as e.g. in the case of the trisection of an angle, it was found that the cubic was often more difficult to solve in that manner than the original problem was. Hence the reduction of it to a cubic was dropped as an unnecessary complication, and the geometrical equivalent of a cubic equation stated as an independent problem never obtained a permanent footing as the ‘solid problem’ par excellence.
+could not be reduced, by means of stereometric methods, to the simpler form, the pure cubic; and it was found necessary to try the method of conics directly either (1) upon the derivative cubic equation or (2) upon the original problem which led to it. In practice, as e.g. in the case of the trisection of an angle, it was found that the cubic was often more difficult to solve in that manner than the original problem was. Hence the reduction of it to a cubic was dropped as an unnecessary complication, and the geometrical equivalent of a cubic equation stated as an independent problem never obtained a permanent footing as the
+‘solid problem’ par excellence.
 
 5. It followed that solution by conics came to be regarded as
 the criterion for distinguishing a certain class of problem, and, as conics had retained their old name of ‘solid loci,’ the corresponding term ‘solid problem’ came to be used in the wider sense in which Pappus interprets it, according to which it includes a problem depending on a biquadratic as well as a problem reducible to a cubic equation.
@@ -3310,14 +3572,17 @@ exliv INTRODUCTION.
 
 Having obtained this result, we should nowadays suppose » to increase indefinitely and should infer at once that (})"~* becomes indefinitely small, and that the limit of the sum on the left-hand side is the area of the parabolic segment, which must therefore be equal to 44. Archimedes does not avow that he inferred the result in this way; he merely states that the area of the segment is equal to 4A, and then verifies it in the orthodox manner by proving that it cannot be either greater or less than $A.
 
-I pass now to the extensions by Archimedes of the method of exhaustion which are the immediate subject of this chapter. It will be noticed, as an essential feature of all of them, that Archimedes takes both an inscribed figure and a circumscribed figure in relation to the curve or surface of which he is investigating the area or the solid content, and then, as it were, compresses the two figures into one so that they coincide with one another and with the curvilinear figure to be measured; but again it must be understood that he does not describe his method in this way or say at any time that the given curve or surface is the limiting form of the circumscribed or inscribed figure. I will take the cases in the order in which they come in the text of this book.
+I pass now to the extensions by Archimedes of the method of exhaustion which are the immediate subject of this chapter. It will be noticed, as an essential feature of all of them, that
+Archimedes takes both an inscribed figure and a circumscribed figure in relation to the curve or surface of which he is investigating the area or the solid content, and then, as it were, compresses the two figures into one so that they coincide with one another and with the curvilinear figure to be measured; but again it must be understood that he does not describe his method in this way or say at any time that the given curve or surface is the limiting form of the circumscribed or inscribed figure. I will take the cases in the order in which they come in the text of this book.
 
 1. Surface of a sphere or spherical segment.
 
 The first step is to prove (On the Sphere and Cylinder 1. 21, 22) that, if in a circle or a segment of a circle there be inscribed polygons, whose sides AB, BC, CD, ... are all equal, as shown in the respective figures, then
 
-(a) for the circle (BB 4.00 SAA SAB BA;
-(6) for the segment (BB'+CC'+...+ KK'+ IM): AM=A'B: BA.
+(a) for the circle
+(BB 4.00 SAA SAB BA;
+(6) for the segment
+(BB'+CC'+...+ KK'+ IM): AM=A'B: BA.
 
 Next it is proved that, if the polygons revolve about the diameter AA’, the surface described by the equal sides of the polygon in a complete revolution is [1. 24, 35]
 
@@ -3333,7 +3598,9 @@ ARCHIMEDES’ ANTICIPATIONS OF THE INTEGRAL CALCULUS. cxlv
 
 and (b) a circle with radius ,/ AM. A'B ;
 
-they are therefore respectively [1. 25, 37] less than (a) acircle with radius 4A’, (6) a circle with radius AL.
+they are therefore respectively [1. 25, 37] less than
+(a) acircle with radius 4A’,
+(6) a circle with radius AL.
 
 Archimedes now proceeds to take polygons circumscribed to the circle or segment«of a circle (supposed in this case to be less than a semicircle) so that their sides are parallel to those of the inscribed polygons before mentioned (cf. the figures on pp. 38, 51); and he proves by like steps [1. 30, 40] that, if the polygons revolve about the diameter as before, the surfaces described by the equal sides during a complete revolution are greater than the same circles respectively.
 
@@ -3370,7 +3637,9 @@ exlvi INTRODUCTION.
 
 polygons are respectively (if a be the radius of the great circle of the sphere)
 
-= OF . Lor ; T A T 47a? sin —- 4sin +sin +... +sin (2n—1)—}, or 47a’ cos — An, Qn In 2 May, : dn’ and LR Ar RT Wager ee Lee : a. ,
+= OF . Lor ; T A T 47a? sin —- 4sin +sin +... +sin (2n—1)—}, or 47a’ cos —
+An, Qn In 2 May, : dn’ and
+LR Ar RT Wager ee Lee : a. ,
 wa’. 2sin —| 2 jsin—+ sin +... +sin(m—1)—} +sina |,
 2n n n n 2 a or ma’. 2 cos =— (1 — cos a).
 2n
@@ -3390,7 +3659,8 @@ Thus Archimedes’ procedure is the equivalent of a genuine integration in each 
 
 2. Volume of a sphere or a sector of a sphere.
 
-The method does not need to be separately set out in detail here, because it depends directly on the preceding case. The investigation proceeds concurrently with that of the surface of a sphere or a segment of a sphere. The same inscribed and circumscribed figures are used, the sector of a sphere being of course compared with the solid figure made up of the figure inscribed or circumscribed to the segment and of the cone which has the same base as that figure and has its vertex at the centre of the sphere. It is then proved, (1) for the figure inscribed or circumscribed to the sphere, that its volume is equal to that of a cone with base equal to the surface of the figure and height equal to the perpendicular from the centre of the sphere on any one of the equal sides of the revolving polygon, (2) for the figure inscribed or circumscribed to the sector, that the
+The method does not need to be separately set out in detail here, because it depends directly on the preceding case. The investigation proceeds concurrently with that of the surface of a sphere or a segment of a sphere. The same inscribed and circumscribed figures are used, the sector of a sphere being of course compared with the solid figure made up of the figure inscribed or circumscribed to the segment and of the cone which has the same base as that figure and has its vertex at the centre of the sphere. It is then proved,
+(1) for the figure inscribed or circumscribed to the sphere, that its volume is equal to that of a cone with base equal to the surface of the figure and height equal to the perpendicular from the centre of the sphere on any one of the equal sides of the revolving polygon, (2) for the figure inscribed or circumscribed to the sector, that the
 
 ARCHIMEDES’ ANTICIPATIONS OF THE INTEGRAL CALOULUS. exlvii
 
@@ -3410,7 +3680,8 @@ Nae Ais YAS soe eg and h+2h+3h+...4(n-l)h< nh
 
 Next he inscribes and circumscribes to the segment of the paraboloid figures made up of small cylinders (as shown in the figure of On Conoids and Spheroids, Props. 21, 22) whose axes lie along the axis of the segment and divide it into any number of equal parts. If c is the length of the axis AD of the segment, and if there are 7 cylinders in the circumscribed figure and their axes are each of length h, so that c=nh, Archimedes proves that
 
-1 cylinder CH _ wh (1) inscribed fig. h+2h+3h+...+(n—-1p)h
+1 cylinder CH _ wh
+(1) inscribed fig. h+2h+3h+...+(n—-1p)h
 > 2, by the Lemma,
 3 cylinder CH < nh poe (2) circumscribed fig. h+2h+3h+...+nh <2.
 
@@ -3517,7 +3788,8 @@ cylinder HB’ nm (cb + b°) — circumscribed fig. (cb + 6°) —S,_,
 
 . J / 9) and in the limit tinder 28 (c + b) / (5 ~ =) :
 
-segment 4 BB’ — 3 Accordingly we have the limit taken of the expression n (cb +b’) — 8S, Oy
+segment 4 BB’ — 3
+Accordingly we have the limit taken of the expression n (cb +b’) — 8S, Oy
 
 Ae ens and the integration performed is the same as that in the case of the hyperboloid above, with ¢ substituted for a.
 Archimedes discusses, as a separate case, the volume of half a spheroid [Props. 27, 28]. It differs from that just given in that c vanishes and 6= 4a, so that it is necessary to find the limit of
@@ -3551,7 +3823,8 @@ Since, then, similar sectors are to one another as the square of their radii, an
 
 (circumscribed fig.) > dra’.
 
-A similar procedure for the inscribed figure leads, by the use of the second formula, to the result that (inscribed fig.) < da’.
+A similar procedure for the inscribed figure leads, by the use of the second formula, to the result that
+(inscribed fig.) < da’.
 The conclusion, arrived at in the usual manner, is that
 
 (area of spiral) = 47a’ ;
@@ -3612,7 +3885,8 @@ same thing as proving that, in the limit, when m becomes indefinitely great and 
 
 limit of 4 [b°+(b +A)? +... + {0 + (m— 2) Ab] = (c—b) {ob + $ (c — )¥} =3(°— 2);
 
-that is, with our notation, A [ wae = 3 (8 -B).
+that is, with our notation,
+A [ wae = 3 (8 -B).
 
 (3) Archimedes works out separately [Prop. 25], by exactly the same method, the particular case where the area is that described in any one complete turn of the spiral beginning from the initial line. This is equivalent to substituting (n—1)a for 6 and na for ¢, where a is the radius vector to the end of the first complete turn of the spiral.
 
@@ -3654,7 +3928,8 @@ that is, of the areas of the triangles oF, Q0,R,, QOD, ...
 
 Suppose now that the area of the triangle Qq/’ is denoted by A, and it follows that
 
-_1\2 __ 9)2 (circumscribed fig.) = A 1 ig a ¥ We, ‘ener +
+_1\2 __ 9)2
+(circumscribed fig.) = A 1 ig a ¥ We, ‘ener +
 
 nv n> nv i ° 9 9 9 9 = 5: A {A? + 27A? +... + 7A, wh? :
 Similarly we obtain
@@ -3680,7 +3955,8 @@ the same as that which corresponds to Archimedes’ squaring of the spiral.
 “ CHAPTER VIII.
 THE TERMINOLOGY OF ARCHIMEDES.
 
-So far as the language of Archimedes is that of Greek geometry in general, it must necessarily have much in common with that of Euclid and Apollonius, and it is therefore inevitable that the present chapter should repeat many of the explanations of terms of general application which I have already given in the corresponding chapter of my edition of Apollonius’ Conics*. But I think it will be best to make this chapter so far as possible complete and selfcontained, even at the cost of some slight repetition, which will however be relieved (1) by the fact that all the particular phrases quoted by way of illustration will be taken from the text of Archimedes instead of Apollonius, and (2) by the addition of a large amount of entirely different matter corresponding to the great variety of subjects dealt with by Archimedes as compared with the limitation of the work of Apollonius to the one subject of conics,
+So far as the language of Archimedes is that of Greek geometry in general, it must necessarily have much in common with that of Euclid and Apollonius, and it is therefore inevitable that the present chapter should repeat many of the explanations of terms of general application which I have already given in the corresponding chapter of my edition of Apollonius’ Conics*. But I think it will be best to make this chapter so far as possible complete and selfcontained, even at the cost of some slight repetition, which will however be relieved (1) by the fact that all the particular phrases quoted by way of illustration will be taken from the text of
+Archimedes instead of Apollonius, and (2) by the addition of a large amount of entirely different matter corresponding to the great variety of subjects dealt with by Archimedes as compared with the limitation of the work of Apollonius to the one subject of conics,
 
 One element of difficulty in the present case arises out of the circumstance that, whereas Archimedes wrote in the Doric dialect, the original language has been in some books completely, and in others partially, transformed into the ordinary dialect of Greek. Uniformity of dialect cannot therefore be preserved in the quotations about to be made; but I have thought it best, when explaining single words, to use the ordinary form, and, when illustrating their use by quoting phrases or sentences, to give the latter as they appear in Heiberg’s text, whether in Doric or Attic in the particular case.
 Lest the casual reader should imagine the paroxytone words evOeiar, dvapérpor, recital, mecovvra., eooeitar, duvavra, dmrérat, Kkadelobat, xetoGa1 and the like to be misprints, I add that the quotations in Doric from Heiberg’s text have the unfamiliar Doric accents.
@@ -3699,7 +3975,8 @@ A point is onpetov, the point B ro B onpetov or 7o B simply; a point on (a line 
 
 At a point (e.g. of an angle) zpds (with dat.), having rts vertex at the centre of the sphere Kopupynv EXwV ™pos TO KEVTPw THs opaipas ; of lines meeting in a point, touching or dividing at a point, etc., xara (with acc.), thus AE is bisected at Z is a AE diya tewvérar kata 70 Z; of a point falling on or being placed on another émé or xara (with ace.), thus Z will fall on T, 76 pev Z emt 76 T rreceirat, so that B hes on A, date 76 pev E xara 70 A KeloOau.
 
-Particular points are extremity mépas, vertew xopydy, centre Kevtpov, point of division d.alpecis, point of meeting ovurtwors, pornt of section topn, point of bisection d.yotopia, the middle point ro pecov ; the points of division H, I, K, ta tradv diapeciwy capeta ta H, I, K; let B be its middle point péecov dé avtas éotw 76 B; the point of section in which (a circle) cuts a toud, Ka av Téuver.
+Particular points are extremity mépas, vertew xopydy, centre
+Kevtpov, point of division d.alpecis, point of meeting ovurtwors, pornt of section topn, point of bisection d.yotopia, the middle point ro pecov ; the points of division H, I, K, ta tradv diapeciwy capeta ta H, I, K; let B be its middle point péecov dé avtas éotw 76 B; the point of section in which (a circle) cuts a toud, Ka av Téuver.
 
 A tine is ypoppy, a curved line xayrvin ypaupa, a straight line evOeia with or without ypaypy. The straight line @IKA, ¢ OIKA ev0eia ; but sometimes the older expression is used, the straight line on which (éxi with gen. or dat. of the pronoun) are placed certain letters, thus let it be the straight line M, éotw éf & 75 M, other straight lines K, A, dddot ypappal, ep av ra K, A. The straight lines between the points at peraés tdv onpetwv edbetar, of the lines which have the sume extremities the straight line is the least rév ta
 
@@ -3724,7 +4001,8 @@ A straight line produced is the (straight line) in the same straight line with i
 
 For lines passing through points we find the following expressions: will pass through N, n&e dua tod N ; will pass through the centre dia Tod Kévtpov Topevoerat, will fall through @ weceirat dia Tod @, verging towards B vevovoa ert 76 B, pass through the same point éml TO avTo capetov épxovtat; the dragonals of the parallelogram fall (i.e. meet) at @, xara d& 76 O ai diaperpor rod mapaddynhoypappov mimtovte; EZ (passes) through the points bisecting AB, TA, émt 8& trav dtxotopiay trav AB, TA a EZ. The verb «iyi is also used of passing through, thus éocetras on abra dud. Tod O.
 
-For lines in relation to other lines we have perpendicular to KaBeros eri (with acc.), parallel to mapadddndos with dat. or rapa (with acc.); let KA be (drawn) from K parallel to TA, dro rod K mapa tav TA eorw a KA,
+For lines in relation to other lines we have perpendicular to
+KaBeros eri (with acc.), parallel to mapadddndos with dat. or rapa (with acc.); let KA be (drawn) from K parallel to TA, dro rod K mapa tav TA eorw a KA,
 
 Lines meeting one another cuprinrovoa &hAnas; the point im which ZH, MN produced meet one another and AT, 76 onpeiov, Ka’ 6 oupBadrrovow éxBardopevar ai ZH, MN adAdAydais te kai rH AT; so as to meet the tangent wore eumeceiv Ta erupavoveg, let straight lines be drawn parallel to AT to meet the section of the cone axOwv cifetau mapa tav AV éore orl tov Tod Kovov Tomdy, to draw a straight line to meet its circumference moti tov mepipeperav aitod roryBadeiv edbciar, the line drawn to meet & roturecovaa, let AE, AA be drawn fron the point A to meet the spiral and produced to meet the circumference of the circle motumurtévtwv ard tov A oapetov moti Tay eAuka at AE, AA Kal éxrurTovtwy mot) Tov TOD KiKAov Tepipeperav ; wirtil it meets OA in
 
@@ -3740,7 +4018,8 @@ The word ciOeia itself is also often used in the sense of distance ; ef. the ter
 
 The word for join is éem€evyviw or érilevyvupe ; the straight line joining the points of contact 4 ras ddas érevyvvovca eibeta, BA when joined & BA émlevyGeioa ; let EZ join the points of bisection of AA, BI, 4 8¢ EZ emlevyvvérw tas dixotopias tav AA, BI. In one case the word seems to be used in the sense of drawing simply, «t xa
 
-evdcia éerilevxO ypaypa év émimedw AD YRC: De
+evdcia éerilevxO ypaypa év émimedw
+AD YRC: De
 
 Angles.
 
@@ -3754,7 +4033,8 @@ THE TERMINOLOGY OF ARCHIMEDES. clix
 
 Making the angle K equal to the angle ®, ywviav rowdoa tov K toav T2 @; the angle into which the sun fits and which has its vertex at the eye ywvia, eis av 6 aAtos évappoler tiv Kopupay €xoveav Trott Ta oper; of the sides subtending the right angle (hypotenuses) trav t7d Tav dpbav yoviav vrotewovcay, they subtend the same angle évrt ixd
 
-Tee , TAV QUTQV yowveav.
+Tee ,
+TAV QUTQV yowveav.
 
 If a line through an angular point of a polygon divides it exactly symmetrieally, the opposite angles of the polygon, ai drevavtiov ywviat ToD ToAvywvov, are those answering to each other on each side of the bisecting line.
 
@@ -3790,7 +4070,8 @@ A parallelogram rapaddAndA\Jypappov ; for a parallelogram on a straight line as 
 
 Rectangles.
 
-The word generally used for a rectangle is xwpiov (space or area) without any further description. As in the case of angles, the yectangles contained by straight lines are generally expressed more shortly than by the phrase ra zeprexdueva Xwpla vd; either Xwpiov may be omitted or both ywpfov and zreprexdpevor, thus the rectangle AT, TE may be any of the following, 76 urd rév AT, TE, 7d vd AT, TE, 76 v76 ATE, and the rectangle wnder @K, AH is 76, vrd tHs @K xal t7s AH. Rectangles ©, I, K, A, xwpia év ots ra (or ed’ dv exaotov Tov) O, I, K, A.
+The word generally used for a rectangle is xwpiov (space or area) without any further description. As in the case of angles, the yectangles contained by straight lines are generally expressed more shortly than by the phrase ra zeprexdueva Xwpla vd; either Xwpiov may be omitted or both ywpfov and zreprexdpevor, thus the rectangle AT, TE may be any of the following, 76 urd rév AT, TE, 7d vd
+AT, TE, 76 v76 ATE, and the rectangle wnder @K, AH is 76, vrd tHs @K xal t7s AH. Rectangles ©, I, K, A, xwpia év ots ra (or ed’ dv exaotov Tov) O, I, K, A.
 
 To apply a rectangle to a straight line (in the technical sense) is rapaBaddew, and raparirtw is generally used in place of the passive; the participle tapaxe/uevos is also used in the sense of applied to. In each case applying to a straight line is expressed by zapa (with acc.).
 Examples are, areas which we can apply to a given straight line (i.e. which we can transform into a rectangle of the same area) xwpia, & duvdueba mapa trav Sobetcav cifeiav rapaBareiv, let w rectangle be applied to each of them raparertwxérw map éxdotav aitav ywplov ; of there be applied to each of them a rectangle exceeding by a square Jigure, and the sides of the eacesses exceed each other by an equal amount (i.e. form an arithmetical progression) ef ka map’ éxdorav avTav mapaméon te Xwpiov bmrepBddrdov €tde Tetpaywvw, ewvte S€ at mhevpal tov imepBAnudrov 7h low ddAdAav trepexovoat.
@@ -3801,7 +4082,8 @@ Squares.
 
 ee ; ‘ es
 
-A square is retpdywvov, a square on a straight line is a square ee PO aa nmeeys. TRG RAN Gna e \ n (erected) from it (amd). The square on TH, 75 ard ras TH TETPAYWVOY,
+A square is retpdywvov, a square on a straight line is a square ee PO aa nmeeys. TRG RAN Gna e \ n
+(erected) from it (amd). The square on TH, 75 ard ras TH TETPAYWVOY,
 
 THE TERMINOLOGY OF ARCHIMEDES. elxi
 
@@ -3811,7 +4093,8 @@ With reference to squares, a most important part is played by the word dvvayis a
 
 A gnomon is yvopwv, and its breadth (xAaros) is the breadth of each end; a gnomon of breadth equal to BI, yvopwv rAdros exw ivov 7a BI, (a gnomon) whose breadth is greater by one segment than the breadth of the gnomon last taken away ob wdaros évi tTyadpate peiCov
 
-la cal A td f Tov mAdTEOS TOV TPO aiTov adatpovpévov yvwovos.
+la cal A td f
+Tov mAdTEOS TOV TPO aiTov adatpovpévov yvwovos.
 
 Polygons.
 
@@ -3834,7 +4117,8 @@ Though the circumference of a circle is also sometimes called its perimeter (n T
 
 The radius is 7 éx tod Kévtpov simply, and this expression without the article is used as a predicate as if it were one word ; thus the circle whose radius is @E is 6 KvKXos ot ék Tod KévTpoU a @E; BE is a radius of the circle n 8¢ BE ék tod Kévtpov éott Tod KUKXov.
 
-» A diameter is dudpetpos, the circle on AE as diameter 6 wept Pisuerpor tHv AE kukXos.
+» A diameter is dudpetpos, the circle on AE as diameter 6 wept
+Pisuerpor tHv AE kukXos.
 
 For drawing a chord of a circle there is no special technical term, but we find such phrases as the following: édv eis tov KUKAov eveia ypoppy euréon if in a circle a straight line be placed, and the chord is then the straight line so placed » éurecodtoa, or quite commonly 7 év 76 KikAw (edGeia) simply. For the chord subtending one 656th part of the circumference of a circle we have the following interesting phrase, & vroteivovea ev tuaua Siaipebeicas Tas Too ABT KvKAOV TEpipepelas es XVS’.
 
@@ -3867,14 +4151,16 @@ clxiv INTRODUCTION.
 
 Spheres, etc.
 
-In connexion with a sphere (cdaipa) a number of terms are used on the analogy of the older and similar terms connected with the circle. Thus the centre is xévrpov, the radius y ex Tod KévTpov, the diameter 4 Superpos. Two seyments, tynpata odaipas or Tyypata opaipixd, are formed when a sphere is cut by a plane; a hemisphere is jpuraipiov ; the segment of the sphere at T, 70 xara 70 T tyjpa ths odaipas; the segment on the side of ABT, 76 azo ABT tuna; the segment including the circumference BAA, 76 xara. thv BAA mepipépevav tyyya. The curved surface of a sphere or segment is érifavera ; thus of spherical segments bounded by equal surfaces the hemisphere is greatest is trav TH ton eripaveia Tepiexopévov TpaipiKav Tunparov petlov eat. 76 nprcpaipiov. The terms base (Bacis), vertex (kopudy) and height (vos) are also used with reference to a segment of a sphere.
+In connexion with a sphere (cdaipa) a number of terms are used on the analogy of the older and similar terms connected with the circle. Thus the centre is xévrpov, the radius y ex Tod KévTpov, the diameter 4 Superpos. Two seyments, tynpata odaipas or
+Tyypata opaipixd, are formed when a sphere is cut by a plane; a hemisphere is jpuraipiov ; the segment of the sphere at T, 70 xara 70 T tyjpa ths odaipas; the segment on the side of ABT, 76 azo ABT tuna; the segment including the circumference BAA, 76 xara. thv BAA mepipépevav tyyya. The curved surface of a sphere or segment is érifavera ; thus of spherical segments bounded by equal surfaces the hemisphere is greatest is trav TH ton eripaveia Tepiexopévov TpaipiKav Tunparov petlov eat. 76 nprcpaipiov. The terms base (Bacis), vertex (kopudy) and height (vos) are also used with reference to a segment of a sphere.
 
 Another term borrowed from the geometry of the circle is the word sector (rowevs) qualified with the adjective orepeds (solid).
 A solid sector (ropedts orepeds) is defined by Archimedes as the figure bounded by a cone which has its vertex at the centre of a sphere and the part of the surface of the sphere within the cone, The segment of the sphere included in the sector is tO tyHypa THs spaipas TO ev TH TOMEL OF TO KATA TOV TOME.
 
 A great circle of a sphere is 6 péytatos KiKAos TaV ev TH odhaipa and often 6 péyiortos KuKdos alone.
 
-Let a sphere be cut by a plane not through the centre retpncbw ahaipa pi) dia Tod Kévtpov érimédw ; a sphere cut by a plane through the centre m the circle EZH®, odaipa ériredw rerunuevn Sia Tod Kévtpov Kata tov EZH® kv«dov.
+Let a sphere be cut by a plane not through the centre retpncbw ahaipa pi) dia Tod Kévtpov érimédw ; a sphere cut by a plane through the centre m the circle EZH®, odaipa ériredw rerunuevn Sia Tod
+Kévtpov Kata tov EZH® kv«dov.
 
 Prisms and pyramids,
 
@@ -3884,7 +4170,8 @@ The surface is, as usual, éripdveca and, when any particular face or a base is 
 
 THE TERMINOLOGY OF ARCHIMEDES. elxv
 
-Thus the surface of the prism consisting of the parallelograms (i.e. excluding the bases) 7 émipaveca rod mpicparos Wy é« Tar rapah\yoypaypwv cvykey.evy ; the surface (of a pyramid) eaciuding the base or the triangle AEDT, 7 eéripavera ywpls THs Bacews or rod AET rprysvov.
+Thus the surface of the prism consisting of the parallelograms
+(i.e. excluding the bases) 7 émipaveca rod mpicparos Wy é« Tar rapah\yoypaypwv cvykey.evy ; the surface (of a pyramid) eaciuding the base or the triangle AEDT, 7 eéripavera ywpls THs Bacews or rod AET rprysvov.
 
 The triangles bounding the pyramid ta wepiéxovta tplywva tHVv mupauida (as distinct from the base, which may be polygonal).
 
@@ -3901,7 +4188,8 @@ cone be cut by a plane meeting all the generators of the cone «i xa kGvos érim
 
 The surface of the cone excluding the base n émipavera Tod Kovov xopls THs Bacews ; the conical surface between (two generators) AA, AB, Kwviky eripavera y peTtags Tov AAB, *
 
-There is no special name for what we call a frustwm of a cone or the portion intercepted between two planes parallel to the base ; the surface of such a frustum is simply the surface of the cone between the parallel planes 4 eripdve tod Kwvov petags Tov TapadAnhwv érurédwv.
+There is no special name for what we call a frustwm of a cone or the portion intercepted between two planes parallel to the base ; the surface of such a frustum is simply the surface of the cone between the parallel planes 4 eripdve tod Kwvov petags Tov
+TapadAnhwv érurédwv.
 
 A curious term is segment of a cone (arétpapya Kwvov), which is used of the portion of any circular cone, right or oblique, cut off towards the vertex by any plane which makes an elliptic and not a circular section. With reference to a segment of a cone the amis (agwv) is defined as the straight line drawn from the vertex of the cone to the centre of the elliptic base.
 
@@ -3930,7 +4218,8 @@ TOMY.
 
 The parabola.
 
-Only the axis of a complete parabola is called a diameter, and the other diameters are simply lines parallel to the diameter. Thus parallel to the diameter or itself the diameter is rapa trav duaperpov 7 atta didpetpos; AZ ts parallel to the diameter & AZ rapa tav Suipetpov éotr. Once the term principal or original (diameter) is used, apyixa (sc. didperpos).
+Only the axis of a complete parabola is called a diameter, and the other diameters are simply lines parallel to the diameter. Thus parallel to the diameter or itself the diameter is rapa trav duaperpov 7 atta didpetpos; AZ ts parallel to the diameter & AZ rapa tav
+Suipetpov éotr. Once the term principal or original (diameter) is used, apyixa (sc. didperpos).
 
 A segment of a parabola is tyujya, which is more fully described as the segment bounded by a straight line and a section of a rightangled cone Tapa TO Treptexopevov 76 Te evOelas Kal dpHoywviov Kwvov touas. The word diperpos is again used with reference to a segment of a parabola in the sense of our word aais ; Archimedes defines the diameter of any segment as the line bisecting all the straight lines (chords) drawn parallel to its base trav dixa téuvovoav Tas evOelas mdcas Tas Tapa Tav Baowy adrod ayouéevas.
 
@@ -3942,7 +4231,8 @@ elxvili INTRODUCTION.
 
 of the right-angled cone from which the curve was originally derived by means of a section perpendicular to a generator*. Or, again, the equivalent of our word parameter (rap’ dv duvavrat ai dad Tas Touas) is used by Archimedes as by Apollonius, meaning the straight line to which the rectangle which has its breadth equal to the abscissa of a point and is equal to the square of the ordinate must be applied as base. The full phrase states that the ordinates have their squares equal to the rectangles applied to the line equal to N (or the parameter) which have as their breadth the lines which they (the ordinates) cut off from AZ (the diameter) towards the extremity A, Suvdvra. Ta Tapa Tov toav Ta N wapamirrovra wAatos éxovta, as airat aToAapBavovre amd tas AZ roti 76 A zrépas.
 
-Ordinates are the lines drawn from the section to the diameter (of the segment) parallel to the base (of the segment) ai aro tas Topas éxt trav AZ dyouevar rapa tav AE, or simply ai amd ras rouds. Once also the regular phrase drawn ordinate-wise tetaypévws Katyypnevn 1S used to describe an ordinate, as in Apollonius.
+Ordinates are the lines drawn from the section to the diameter
+(of the segment) parallel to the base (of the segment) ai aro tas Topas éxt trav AZ dyouevar rapa tav AE, or simply ai amd ras rouds. Once also the regular phrase drawn ordinate-wise tetaypévws Katyypnevn 1S used to describe an ordinate, as in Apollonius.
 
 The hyperbola.
 
@@ -3970,9 +4260,11 @@ THE TERMINOLOGY OF ARCHIMEDES. elxix
 
 Conoids and Spheroids,
 
-There is a remarkable similarity between the language in which Archimedes describes the genesis of his solids of revolution and that used by Euclid in defining the sphere. Thus Euclid says: when, the diameter of a semicircle remaining fiwed, the semicircle revolves and returns to the same position from which it began to move, the included Jigure is a sphere &paipa éorww, dtav yuixvkdlov pevovons THs Siawérpov meprevexOev TO yuixvKAvoy eis TO adTd Taw aroKkatactaby, bev HpEaTo Pepecbar, 7d weprnpbev cx#ua; and he proceeds to state that the axis of the sphere is the fixed straight line about which the semicircle turns agwv dé THs ohaipas éoriv n péevovea Weta, Tepl yy TO HuLKUKALOV otpéepera. Compare with this e.g. Archimedes’ definition of the right-angled conoid (paraboloid of revolution): 7f a section of a right-angled cone, with its diameter (axis) remaining fixed, revolves and returns to the position from which it started, the figure included by the section of the right-angled cone is called a right-angled conoid, and its axis is defined as the diameter which has remained fixed, €l Ka 6pGoywviov KOVOU TOMA pevovoas TOS dtaprerpov eprevexeioa. aroxatactaby madw, lev dppacev, TO wepradbey cynwa bd Tas TOD dpHoywviov Kwdvov Topas dpHoywviov Kwvoedes Karefoba1, Kal a€ove. pev avTod Tav pepevaxodoay Oudpetpov KaAcioGa1, and it will be seen that the several phrases used are practically identical with those of Euclid, except that dpyacev takes the place of npéatro pépecOar; and even the latter phrase occurs in Archimedes’ description of the genesis of the spiral later on.
+There is a remarkable similarity between the language in which
+Archimedes describes the genesis of his solids of revolution and that used by Euclid in defining the sphere. Thus Euclid says: when, the diameter of a semicircle remaining fiwed, the semicircle revolves and returns to the same position from which it began to move, the included Jigure is a sphere &paipa éorww, dtav yuixvkdlov pevovons THs Siawérpov meprevexOev TO yuixvKAvoy eis TO adTd Taw aroKkatactaby, bev HpEaTo Pepecbar, 7d weprnpbev cx#ua; and he proceeds to state that the axis of the sphere is the fixed straight line about which the semicircle turns agwv dé THs ohaipas éoriv n péevovea Weta, Tepl yy TO HuLKUKALOV otpéepera. Compare with this e.g. Archimedes’ definition of the right-angled conoid (paraboloid of revolution): 7f a section of a right-angled cone, with its diameter (axis) remaining fixed, revolves and returns to the position from which it started, the figure included by the section of the right-angled cone is called a right-angled conoid, and its axis is defined as the diameter which has remained fixed, €l Ka 6pGoywviov KOVOU TOMA pevovoas TOS dtaprerpov eprevexeioa. aroxatactaby madw, lev dppacev, TO wepradbey cynwa bd Tas TOD dpHoywviov Kwdvov Topas dpHoywviov Kwvoedes Karefoba1, Kal a€ove. pev avTod Tav pepevaxodoay Oudpetpov KaAcioGa1, and it will be seen that the several phrases used are practically identical with those of Euclid, except that dpyacev takes the place of npéatro pépecOar; and even the latter phrase occurs in Archimedes’ description of the genesis of the spiral later on.
 
-The words conoid kwvoeadés (oxjua) and spheroid odaipoedes (cxjya) are simply adapted from xévos and c¢aipa, meaning that the respective figures have the appearance (etdos) of, or resemble, cones and spheres; and in this respect the names are perhaps more satisfactory than paraboloid, hyperboloid and ellipsoid, which can only be said to resemble the respective conics in a different sense.
+The words conoid kwvoeadés (oxjua) and spheroid odaipoedes
+(cxjya) are simply adapted from xévos and c¢aipa, meaning that the respective figures have the appearance (etdos) of, or resemble, cones and spheres; and in this respect the names are perhaps more satisfactory than paraboloid, hyperboloid and ellipsoid, which can only be said to resemble the respective conics in a different sense.
 But when xwvoedés is qualified by the adjective right-angled épHoyaviov to denote the paraboloid of revolution, and by apfrvysviov obtuse-angled to denote the hyperboloid of revolution, the expressions are less logical, as the solids do not resemble riyhtangled and obtuse-angled cones respectively; in fact, since the angle between the asymptotes of the generating hyperbola may be acute, a hyperboloid of revolution would in that case more resemble an acute-angled cone. The terms right-angled and obtuse-angled
 
 elxx INTRODUCTION.
@@ -3981,7 +4273,9 @@ were merely transferred to the conoids from the names for the respective conics 
 
 It is unnecessary to give separately the definition of each conoid and spheroid; the phraseology is in all cases the same as that given above for the paraboloid. But it may be remarked that Archimedes does not mention the conjugate axis of a hyperbola or the figure obtained by causing a hyperbola to revolve about that axis; the conjugate axis of a hyperbola first appears in Apollonius, who was apparently the first to conceive of the two branches of a hyperbola as one curve. Thus there is only one obtuse-angled conoid in Archimedes, whereas there are two kinds of spheroids according as the revolution takes place about the greater diameter (axis) or lesser diameter of the generating section of an acuteangled cone (ellipse); the spheroid is in the former case oblong (mapapakes odapoeidés) and in the latter case flat (émurdary opatpoeidés).
 
-A special feature is, however, to be observed in the description of the obtuse-angled conoid (hyperboloid of revolution), namely that the asymptotes of the hyperbola are supposed to revolve about the axis at the same time as the curve, and Archimedes explains that they will include an isosceles cone (kdvov icooxedea repiiaovvtat), which he thereupon defines as the cone enveloping the conoid (weptexwv 7d Kwvoedés). Also in a spheroid the term diameter (Suderpos) is appropriated to the straight line drawn through the centre at right angles to the avis (a 8a tod Kévtpov Tor dpbas dyonéva TO agovr). The centre of a spheroid is the middle point of the avis td péoov tod a€ovos.
+A special feature is, however, to be observed in the description of the obtuse-angled conoid (hyperboloid of revolution), namely that the asymptotes of the hyperbola are supposed to revolve about the axis at the same time as the curve, and Archimedes explains that they will include an isosceles cone (kdvov icooxedea repiiaovvtat), which he thereupon defines as the cone enveloping the conoid
+(weptexwv 7d Kwvoedés). Also in a spheroid the term diameter
+(Suderpos) is appropriated to the straight line drawn through the centre at right angles to the avis (a 8a tod Kévtpov Tor dpbas dyonéva TO agovr). The centre of a spheroid is the middle point of the avis td péoov tod a€ovos.
 
 The following terms are used of all the conoids and spheroids.
 The verte (kopudy) is the point at which the axis meets the surface rd gapetov, Kal? 6 arrérar 6 agwv tas émipaveias, the spheroid having of course two vertices. A segment (tudua) is a part cut off by a plane, and the base (Gdous) of the segment is defined as the plane ( figure) imeluded by the section of the conoid (or spheroid) in the cutting plane 76 érimedov 10 repthapOev ixd Tas TOD Kwvoedéos (or odarpoeidéos) Topas ev TH drrotéuvovts emumédw. The vertex of a segment is the point at whach the tangent plane parallel to the base of the segment meets the surface, 75 capetov, Kal 8 amrérar tO éxireSov 1d erupavtov (tod kovoeidéos). The amis (agwv) of a segment is differently defined for the three surfaces ; (a) in the paraboloid it is the straight line cut off within the segment from the line drawn through the vertex of the
@@ -4028,7 +4322,8 @@ The oragin of the spiral is dpya tas €dixos, the initial line dpa tas mepipopa
 7 ? . . .
 distance,’ and so on. The area added by the spiral in any turn is 76
 
-/ \ nw ¢ Xwplov 70 rotiAadbey bd tas edukos ev tut Tepipopa.
+/ \ nw ¢
+Xwplov 70 rotiAadbey bd tas edukos ev tut Tepipopa.
 The first circle, kixhos mpdros, is the circle described with the a 7 ? * AD . : first distance’ as radius and the origin as centre, the second circle
 
 THE TERMINOLOGY OF ARCHIMEDES. elxxlil
@@ -4043,7 +4338,8 @@ Tangents, etc.
 
 Though the word arroua: is sometimes used in Archimedes of a line touching a curve, its general meaning is not to touch but simply to meet; e.g. the axis of a conoid or spheroid meets (amrerar) the surface in the vertex. (The word is also often used elsewhere than in Archimedes of points lying on a locus; e.g. in Pappus, p. 664, the point will lie on a straight line given in position aperar 7d onpetov Gécer Sedopevys €dOeias.)
 
-To touch a curve or surface is generally épartec Oar or érupavew (with gen.). A tangent is éparropevyn or éxupatovoa (sc. edfeta) and a tangent plane érufpatov érimedov. Let tangents be drawn to the circle ABI, tod ABT kixXovu éharropevar 7xGwcav; if straight lines be drawn touching the circles éov axOdciv tives erupadvovoo tav Kikrov. The full phrase of touching without cutting is sometimes found in Archimedes; if a plane touch (any of) the conoidal figures without cutting the conoid & xa trav Kwvoedéwv oxynpatwv émiredov eharrytar pn téuvov TO Kwvoedes. The simple word yavew is occasionally used (participially), the tangent planes ta érimeda ta Wavovra.
+To touch a curve or surface is generally épartec Oar or érupavew (with gen.). A tangent is éparropevyn or éxupatovoa (sc. edfeta) and a tangent plane érufpatov érimedov. Let tangents be drawn to the circle ABI, tod ABT kixXovu éharropevar 7xGwcav; if straight lines be drawn touching the circles éov axOdciv tives erupadvovoo tav Kikrov. The full phrase of touching without cutting is sometimes found in
+Archimedes; if a plane touch (any of) the conoidal figures without cutting the conoid & xa trav Kwvoedéwv oxynpatwv émiredov eharrytar pn téuvov TO Kwvoedes. The simple word yavew is occasionally used (participially), the tangent planes ta érimeda ta Wavovra.
 
 To touch at a point is expressed by xaré (with acc.) ; the points at which the sides...towch (or meet) the circle onpeia, xaf & arrovrac Tod KvKAov ai wXevpai.... Let them touch the circle at the middle points of the circumferences cut off by the sides of the inscribed polygon érujavérwcay tod KiKhov Kati péoa Tov mepipeperdv THY dmorepvopevov id Tod eyyeypappévov Torvydvou meupar.
 
@@ -4127,7 +4423,8 @@ by petpetobar vre.
 
 Proportions.
 
-A ratio is Aéyos, proportional is expressed by the phrase in proportion dvddoyov, and a proportion is dvadoyia. We find in Archimedes some uses of the verb Aéyw which seem to throw light on the definition found in Euclid of the relation or ratio between two magnitudes. One passage (On Conoids and Spheroids, Prop. 1) says if the terms similarly placed have, two and two, the sume ratio and the first magnitudes are taken in relation to some other magnitudes in any ratios whatever «i xa Kata dbo Tov abrov Adyov EXwvTe
+A ratio is Aéyos, proportional is expressed by the phrase in proportion dvddoyov, and a proportion is dvadoyia. We find in
+Archimedes some uses of the verb Aéyw which seem to throw light on the definition found in Euclid of the relation or ratio between two magnitudes. One passage (On Conoids and Spheroids, Prop. 1) says if the terms similarly placed have, two and two, the sume ratio and the first magnitudes are taken in relation to some other magnitudes in any ratios whatever «i xa Kata dbo Tov abrov Adyov EXwvTe
 
 H, A, m
 
@@ -4179,7 +4476,8 @@ correspond respectively to the ratio a :4—b and to the inference that a:a—b=
 celxxx INTRODUCTION.
 
 6. 8v cov ex aequali (sc. distantia) is applied e.g. to the
-inference from the proportions Gio ce A ee— Ash Uy) etc
+inference from the proportions
+Gio ce A ee— Ash Uy) etc
 
 that G20 naw),
 
@@ -4200,7 +4498,8 @@ THE TERMINOLOGY OF ARCHIMEDES, clxex xl
 
 yeappa ev rg AA, tooavtdkis cvyKeicbw 6 xpdvos 6 ZH év 7d xpovw 76 AH.
 
-Submultiples are denoted by the ordinal number followed by Hépos ; one-seventh is €Bdouov p€pos and so on, one-half being however juwovs. When the denominator is a large number, a circumlocutory phrase is used ; thus less than ~},th part of a right angle édartov 7 diaipeeioas tas dpOas cis péd TovTwv ev pépos.
+Submultiples are denoted by the ordinal number followed by
+Hépos ; one-seventh is €Bdouov p€pos and so on, one-half being however juwovs. When the denominator is a large number, a circumlocutory phrase is used ; thus less than ~},th part of a right angle édartov 7 diaipeeioas tas dpOas cis péd TovTwv ev pépos.
 
 When the numerator of a fraction is not unity, it is expressed by the ordinal number, and the denominator by a compound substantive denoting such and such a submultiple; e.g. two-thirds dv0 tpitapopia, three-fifths tpia weurrapopia.
 
@@ -4233,7 +4532,8 @@ In a problem the analysis dvadvois and synthesis otvOeorrs are distinguished, th
 
 THE TERMINOLOGY OF ARCHIMEDES. elxxxiil
 
-A notable term in connexion with problems is the d:opiopds (determination), which means the determination of the limits within which a solution is possible*. If a solution is always possible, the problem does not involve a dtoptapos, oik exer diopicpov ; otherwise it does involve it, éyer duopurpov.
+A notable term in connexion with problems is the d:opiopds
+(determination), which means the determination of the limits within which a solution is possible*. If a solution is always possible, the problem does not involve a dtoptapos, oik exer diopicpov ; otherwise it does involve it, éyer duopurpov.
 
 Data and hypotheses.
 
@@ -4287,24 +4587,29 @@ ovK apa OvK ete KevTpov Tod Bapeos ToD AEZ tprywvov 76 N capeiov. éorw apa, the
 
 Thus @ rhombus will have been formed éarar 8) yeyovds poufos ; two unequal straight lines have been found satisfying the requirement
 
-€ / IN: »” Ov Ma a »” lal in ear (- EUPYMEVAL ELOLY APA OVO EVVELAL AVLOOL TOLOVO AL TO € LTAY[LG.
+€ / IN: »” Ov Ma a »” lal in ear (-
+EUPYMEVAL ELOLY APA OVO EVVELAL AVLOOL TOLOVO AL TO € LTAY[LG.
 
 Direction, concavity, convexity.
 
-In the same direction ért ta aita, in the other direction ért Ta Erepa, concave in the same direction éri 7a. adta Koihy ; in the same direction as ért ta atta with the dative or éf a, thus in the same direction as the vertex of the cone ért ra aita Ta Tod Kwvov Kopvdé, drawn in the same direction as (that of) the convex side of it émi ra atta dyopévat, ep a evte Ta KupTa adtod. For on the same side of ént Ta avta is followed by the genitive, they fall on the same side of the line éri ta. adta rirtovar THS ypaypns.
+In the same direction ért ta aita, in the other direction ért
+Ta Erepa, concave in the same direction éri 7a. adta Koihy ; in the same direction as ért ta atta with the dative or éf a, thus in the same direction as the vertex of the cone ért ra aita Ta Tod Kwvov Kopvdé, drawn in the same direction as (that of) the convex side of it émi ra atta dyopévat, ep a evte Ta KupTa adtod. For on the same side of ént Ta avta is followed by the genitive, they fall on the same side of the line éri ta. adta rirtovar THS ypaypns.
 
 On each side of ef Exarepa (with gen.); on each side of the plane of the base ép Exarepa Tod émimédov THs Bacews.
 
 Miscellaneous.
 
-Property otprtwpa. Proceeding thus continually, ae rodro TOLOvVTES, Gel TovVTOV yevouevov, OY TovTov éENs ywouevov. In the elements év TH ororxewwioer.
+Property otprtwpa. Proceeding thus continually, ae rodro
+TOLOvVTES, Gel TovVTOV yevouevov, OY TovTov éENs ywouevov. In the elements év TH ororxewwioer.
 
-One special difference between our terminology and the Greek is that whereas we speak of any circle, any straight line and the like, the Greeks say every circle, every straight line, etc. Thus any pyramid is one third part of the prism with the same base as the pyramid and equal height raéca rupapis tpitov pépos éorl Tov mpio patos Tod Tav aitav Baow éexovros Ta mupapids Kat vos icov, TI define the diameter of any segment as S.petpov Kadéw ravtds Tyapatos. To exceed any assigned (magnitude) of those which are comparable with one another trepéxew Tmavtds tod mpotebévtos Tav mpdos GAAnAG Aeyopevenv.
+One special difference between our terminology and the Greek is that whereas we speak of any circle, any straight line and the like, the Greeks say every circle, every straight line, etc. Thus any pyramid is one third part of the prism with the same base as the pyramid and equal height raéca rupapis tpitov pépos éorl Tov mpio patos Tod Tav aitav Baow éexovros Ta mupapids Kat vos icov, TI define the diameter of any segment as S.petpov Kadéw ravtds Tyapatos. To exceed any assigned (magnitude) of those which are comparable with one another trepéxew Tmavtds tod mpotebévtos Tav mpdos GAAnAG
+Aeyopevenv.
 
 Another noteworthy difference is illustrated in the last sentence.
 The Greeks did not speak as we do of a@ given area, a given ratic etc., but of the given area, the given ratio, and the like. Thus /¢ is possible...to leave certain segments less than a given area Svvarov éotw...Aeirew Twa Tynpata, amep EoTar elagoova TOD TpoKEIpEevov xoplov ; to divide a given sphere by a plane so that the segments have to one another an assigned ratio trav d00etcav opaipav émimédw Tepeiv,
 
-lal / / a Wore TA TUduaTA avTas ToT aAAaXa TOV TAX GévTa AOYyoV ExELV.
+lal / / a
+Wore TA TUduaTA avTas ToT aAAaXa TOV TAX GévTa AOYyoV ExELV.
 
 1315 NG ”
 
@@ -4314,7 +4619,8 @@ Magnitudes in arithmetical progression are said to exceed each other by an equal
 
 Terms of a geometrical progression are simply im (continued) proportion avddoyov, the serves is then 9 avadoyia, the proportion, and a term of the series is tis tav év 74 aira avadoyia. Mumbers in geometrical progression beginning from unity are apiO.ol avadoyov amo povados. Let the term A of the progression be taken which is distant the same number of terms from © as A is distant from unity \ehapOw ék tas avadoyias 6 A aréxwv dd tod © toc ovrovus, doous
 
-c 2 \ V4 > / 6 A amd povados améxet.
+c 2 \ V4 > /
+6 A amd povados améxet.
 
 THE WORKS OF
 
@@ -4325,8 +4631,10 @@ BOOK I.
 
 ‘“ ARCHIMEDES to Dositheus greeting.
 
-On a former occasion I sent you the investigations which I had up to that time completed, including the proofs, showing that any segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base with the segment and equal height.
-Since then certain theorems not hitherto demonstrated (ave-Aéy«Tov) have occurred to me, and I have worked out the proofs of them. They are these: first, that the surface of any sphere is four times its greatest circle (rod weyiorov KUKXov); next, that the surface of any segment of a sphere is equal to a circle whose radius (7 é« tod xévtpov) is equal to the straight line drawn from the vertex (ckopuv¢y) of the segment to the circumference of the circle which is the base of the segment; and, further, that any cylinder having its base equal to the greatest circle of those in the sphere, and height equal to the diameter of the sphere, is itself [7.e. in content] half as large again as the sphere, and its surface also [including its bases] is half as large again as the surface of the sphere. Now these properties were all along naturally inherent in the figures referred to (av7j 77 pices TpovTipyev Tepi Ta cipnueva oxnpata), but remained unknown to those who were before my time engaged in the study of geometry. Having, however, now discovered that the properties are true of these figures, I cannot feel any hesitation
+On a former occasion I sent you the investigations which
+I had up to that time completed, including the proofs, showing that any segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base with the segment and equal height.
+Since then certain theorems not hitherto demonstrated (ave-
+Aéy«Tov) have occurred to me, and I have worked out the proofs of them. They are these: first, that the surface of any sphere is four times its greatest circle (rod weyiorov KUKXov); next, that the surface of any segment of a sphere is equal to a circle whose radius (7 é« tod xévtpov) is equal to the straight line drawn from the vertex (ckopuv¢y) of the segment to the circumference of the circle which is the base of the segment; and, further, that any cylinder having its base equal to the greatest circle of those in the sphere, and height equal to the diameter of the sphere, is itself [7.e. in content] half as large again as the sphere, and its surface also [including its bases] is half as large again as the surface of the sphere. Now these properties were all along naturally inherent in the figures referred to (av7j 77 pices TpovTipyev Tepi Ta cipnueva oxnpata), but remained unknown to those who were before my time engaged in the study of geometry. Having, however, now discovered that the properties are true of these figures, I cannot feel any hesitation
 
 HEA
 
@@ -4416,7 +4724,9 @@ Let AB, D represent the two unequal magnitudes, AB being the greater.
 
 Suppose BC measured along BA equal to D, and let GH be any straight line. e
 
-Then, if CA be added to itself a sufficient ‘ number of times, the sum will exceed D. Let 1 AF be this sum, and take # on GH produced ‘ such that GH is the same multiple of H# that AF is of AC,
+Then, if CA be added to itself a sufficient ‘ number of times, the sum will exceed D. Let 1
+AF be this sum, and take # on GH produced ‘ such that GH is the same multiple of H# that
+AF is of AC,
 
 Thus eee Ty ae OA
 But, since AF'> D (or CB), |
@@ -4441,23 +4751,29 @@ Find [Prop. 2] two straight lines #, KL, of which F is the greater, such that
 
 i M
 
-Draw LM perpendicular to LK and of such length that KM=F.
+Draw LM perpendicular to LK and of such length that
+KM=F.
 
-In the given circle let CH, DG be two diameters at right angles. Then, bisecting the angle DOC, bisecting the half again, and so on, we shall arrive ultimately at an angle (as NOC) less than twice the angle LAM.
+In the given circle let CH, DG be two diameters at right angles. Then, bisecting the angle DOC, bisecting the half again, and so on, we shall arrive ultimately at an angle (as
+NOC) less than twice the angle LAM.
 
 Join NC, which (by the construction) will be the side of a regular polygon inscribed in the circle. Let OP be the radius of the circle bisecting the angle NOC (and therefore bisecting
 
-NC at right angles, in H, say), and let the tangent at P meet OC, ON produced in S, 7’ respectively.
+NC at right angles, in H, say), and let the tangent at P meet
+OC, ON produced in S, 7’ respectively.
 
-Now, since ZCON <2z2LKM, ZHOC<ZLKM,
+Now, since ZCON <2z2LKM,
+ZHOC<ZLKM,
 
 ON THE SPHERE AND CYLINDER I. is
 
 and the angles at H, L are right;
-therefore MK: LK >OC : OH SOL Ul.
+therefore MK: LK >OC : OH
+SOL Ul.
 Hence ST: ON < MK: LK
 es
-therefore, a fortior, by (1), ide CN <A ores Thus two polygons are found satisfying the given condition.
+therefore, a fortior, by (1), ide CN <A ores
+Thus two polygons are found satisfying the given condition.
 
 Proposition 4.
 
@@ -4503,7 +4819,8 @@ The proof for the circle (which, as Archimedes says, can be equally applied to a
 
 Let A be the given circle and B the given area.
 
-Now, there being two unequal magnitudes A + B and A, let a polygon (C) be circumscribed about the circle and a polygon (J) inscribed in it [as in Prop. 5], so that
+Now, there being two unequal magnitudes A + B and A, let a polygon (C) be circumscribed about the circle and a polygon
+(J) inscribed in it [as in Prop. 5], so that
 
 OPT eA TA, Genesstastoets cere nes (1).
 The circumscribed polygon (C) shall be that required.
@@ -4511,7 +4828,8 @@ The circumscribed polygon (C) shall be that required.
 10 ARCHIMEDES
 
 For the circle (A) is greater than the inscribed polygon (Z).
-Therefore, from (1), a fortior, C+ A< ABA;
+Therefore, from (1), a fortior,
+C+ A< ABA;
 whence C<A+B, or C-A<B.
 
 Proposition 7.
@@ -4540,7 +4858,8 @@ Then A OAC + A OBC> A OAB.
 
 Let the excess of the sum of the first two triangles over the third be equal to the area D.
 
-Then D is either less than the sum of the segments AC, CFB, or not less.
+Then D is either less than the sum of the segments AC,
+CFB, or not less.
 
 I. Let D be not less than the sum of the segments referred to.
 
@@ -4562,11 +4881,13 @@ Therefore, since D is not less than the sum of the segments, we have, by additio
 
 Taking away the common part D, we have the required result.
 
-II. Let D be less than the sum of the segments ALC, CFB.
+II. Let D be less than the sum of the segments ALC,
+CFB.
 
 If now we bisect the arcs AC, CB, then bisect the halves, and so on, we shall ultimately leave segments which are together less than JD. [Prop. 6]
 
-Let AGH, EHC, CKF, FLB be those segments, and join OE, OF.
+Let AGH, EHC, CKF, FLB be those segments, and join
+OE, OF.
 
 Then, as before,
 
@@ -4576,9 +4897,11 @@ Therefore (surface OAGHC) + (segments AGE, EHC)
 >AOAE+A0EC
 > AOAC, a fortiori.
 
-Similarly for the part of the surface of the cone bounded by OC, OB and the arc CFB.
+Similarly for the part of the surface of the cone bounded by
+OC, OB and the arc CFB.
 
-Hence, by addition, (surface OAGHHCKFLB)+(segments AGE, EHO, CKF, FLB) >AOAC+ AOBC
+Hence, by addition,
+(surface OAGHHCKFLB)+(segments AGE, EHO, CKF, FLB) >AOAC+ AOBC
 > AOAB + D, by hypothesis.
 
 But the sum of the segments is less than D, and the required result follows.
@@ -4593,18 +4916,24 @@ Let ABC be the circular base of the cone, O its apex, AD,
 BD the two tangents to the circle meeting in D. Join OA,
 OB, OD.
 
-Let ECF be drawn touching the circle at C, the middle point of the are ACB, and therefore parallel to AB. Join OE, OF.
+Let ECF be drawn touching the circle at C, the middle point of the are ACB, and therefore parallel to AB. Join
+OE, OF.
 
-Then ED+DF> EF, and, adding A# + FB to each side, AD+DB>AE+ EF + FB.
+Then ED+DF> EF, and, adding A# + FB to each side,
+AD+DB>AE+ EF + FB.
 
-Now OA, OC, OB, being generators of the cone, are equal, and they are respectively perpendicular to the tangents at A, C, B.
+Now OA, OC, OB, being generators of the cone, are equal, and they are respectively perpendicular to the tangents at A,
+C, B.
 
 14 ARCHIMEDES
 
-It follows that AOAD+ AODB>AOAE+A OEF +A OFB.
-Let the area G be equal to the excess of the first sum over the second.
+It follows that
+AOAD+ AODB>AOAE+A OEF +A OFB.
+Let the area G be equal to the excess of the first sum over
+the second.
 
-G is then either less, or not less, than the sum of the spaces EAHC, FCKB remaining between the circle and the tangents, which sum we will call LZ.
+G is then either less, or not less, than the sum of the spaces
+EAHC, FCKB remaining between the circle and the tangents, which sum we will call LZ.
 
 T. Let G be not less than L.
 
@@ -4616,11 +4945,15 @@ We have now two surfaces
 
 These two surfaces have the same extremities, viz. the perimeter of the triangle OAB, and, since the former includes the latter, the former is the greater [Asswmptions, 4].
 
-That is, the surface of the pyramid exclusive of the face OAB is greater than the sum of the surface OACB and the segment ACB.
+That is, the surface of the pyramid exclusive of the face
+OAB is greater than the sum of the surface OACB and the segment ACB.
 
-Taking away the segment from each sum, we have AOAE+A 0EF+A O0FB+I >the surface OA HCKB.
+Taking away the segment from each sum, we have
+AOAE+A 0EF+A O0FB+I >the surface OA HCKB.
 And G is not less than L.
-It follows that AOAE+A OFF +A OFB+ G, which is by hypothesis equal to AOAD+A ODB, is greater
+It follows that
+AOAE+A OFF +A OFB+ G,
+which is by hypothesis equal to AOAD+A ODB, is greater
 
 than the same surface.
 
@@ -4649,7 +4982,8 @@ AOAP+ AOPQ+...+M> the part OACB of the
 surface of the cone.
 Hence, a fortiori,
 
-AOAE+ AOEF+ A OFB+G, which is by hypothesis equal to AOAD+A ODB, is greater than the part OACB of the surface of the cone.
+AOAE+ AOEF+ A OFB+G, which is by hypothesis equal to
+AOAD+A ODB, is greater than the part OACB of the surface of the cone.
 
 Proposition 11.
 
@@ -4665,7 +4999,8 @@ If at the extremities of two generators of any right cylinder tangents be drawn 
 
 “From the properties thus proved it is clear (1) that, ef a pyramid be inscribed in an isosceles cone, the surface of the pyramid excluding the base is less than the surface of the cone [eacluding the base], and (2) that, if a pyramid be circumscribed about an isosceles cone, the surface of the pyramid excluding the base is greater than the surface of the cone eacluding the base.
 
-“Tt is also clear from what has been proved both (1) that, of a prism be inscribed in a right cylinder, the surface of the prism made up of its parallelograms [i.e. excluding its bases] is less than the surface of the cylinder excluding its bases, and (2) that, of a prism be circumscribed about a right cylinder, the surface of the prism made up of rts parallelograms is greater than the surface of the cylinder excluding its bases.”
+“Tt is also clear from what has been proved both (1) that, of a prism be inscribed in a right cylinder, the surface of the prism made up of its parallelograms [i.e. excluding its bases] is less than the surface of the cylinder excluding its bases, and
+(2) that, of a prism be circumscribed about a right cylinder, the surface of the prism made up of rts parallelograms is greater than the surface of the cylinder excluding its bases.”
 
 Proposition 13.
 
@@ -4673,7 +5008,8 @@ The surface of any right cylinder excluding the bases is equal to a circle whose
 
 Let the base of the cylinder be the circle A, and make CD equal to the diameter of this circle, and HF equal to the height of the cylinder.
 
-ON THE SPHERE AND CYLINDER I. 17 Let H be a mean proportional between CD, HF, and B a circle with radius equal to H.
+ON THE SPHERE AND CYLINDER I. 17
+Let H be a mean proportional between CD, HF, and B a circle with radius equal to H.
 
 Then the circle B shall be equal to the surface of the cylinder (excluding the bases), which we will call S.
 
@@ -4681,7 +5017,8 @@ For, if not, B must be either greater or less than S.
 
 I. Suppose B< 8.
 
-Then it is possible to circumscribe a regular polygon about B, and to inscribe another in it, such that the ratio of the former to the latter is less than the ratio S : B.
+Then it is possible to circumscribe a regular polygon about
+B, and to inscribe another in it, such that the ratio of the former to the latter is less than the ratio S : B.
 
 Suppose this done, and circumscribe about A a polygon similar to that described about B; then erect on the polygon about A a prism of the same height as the cylinder. The prism will therefore be circumscribed to the cylinder.
 
@@ -4699,7 +5036,8 @@ Thus
 
 A KDM : (polygon about B) = MD*: H* =MD?:CD.EF = MDeNE
 
-SNK OM EEN (since DK = FL).
+SNK OM EEN
+(since DK = FL).
 Therefore (polygon about B)=A LFN =f EL = (surface of prism about A), from above.
 But (polygon about B) : (polygon in B)<S: B.
 
@@ -4707,7 +5045,9 @@ H, A. 2
 
 18 ARCHIMEDES
 
-Therefore (surface of prism about A): (polygon in B)<S :B, and, alternately, (surface of prism about A): S< (polygon in B): B;
+Therefore
+(surface of prism about A): (polygon in B)<S :B, and, alternately,
+(surface of prism about A): S< (polygon in B): B;
 
 which is impossible, since the surface of the prism is greater than S, while the polygon inscribed in B is less than B.
 
@@ -4725,14 +5065,20 @@ Again, let DK, FL, drawn as before, be each equal to the perimeter of the polygo
 
 Then, in this case,
 
-A KDM > (polygon inscribed in A) (since the perpendicular from the centre on a side of the polygon is less than the radius of A).
+A KDM > (polygon inscribed in A)
+(since the perpendicular from the centre on a side of the polygon is less than the radius of A).
 
 Also ALFN = C1 EL =surface of prism (excluding bases).
-Now (polygon in A) : (polygon in B)= MD’: H®, = AKDM: ALFN, as before.
-And A KDM > (polygon in A), Therefore A LFN, or (surface of prism) > (polygon in B).
-But this is impossible, because (polygon about B) : (polygon in B)< B: S, < (polygon about B): 8, a fortiori, so that (polygon in B) > 8,
+Now
+(polygon in A) : (polygon in B)= MD’: H®, = AKDM: ALFN, as before.
+And A KDM > (polygon in A),
+Therefore
+A LFN, or (surface of prism) > (polygon in B).
+But this is impossible, because
+(polygon about B) : (polygon in B)< B: S, < (polygon about B): 8, a fortiori, so that (polygon in B) > 8,
 > (surface of prism), a fortior?.
-Hence B is neither greater nor less than S, and therefore B=,
+Hence B is neither greater nor less than S, and therefore
+B=,
 
 ON THE SPHERE AND CYLINDER I, 19
 
@@ -4759,15 +5105,18 @@ Let a regular polygon be described about B and a similar one inscribed in it suc
 
 less than the ratio S: B.
 Describe about A another similar polygon, and on it set up a pyramid with apex the same as that of the cone.
-Then (polygon about A) : (polygon about B) SRO TH =e) = (polygon about A) : (surface of pyramid excluding base).
+Then (polygon about A) : (polygon about B)
+SRO TH =e) = (polygon about A) : (surface of pyramid excluding base).
 
 9-9
 
 20 ARCHIMEDES
 
-Therefore (surface of pyramid) = (polygon about B).
+Therefore
+(surface of pyramid) = (polygon about B).
 Now (polygon about B) : (polygon in B)<S: B.
-Therefore (surface of pyramid) : (polygon in B) <S: B, which is impossible, (because the surface of the pyramid is -greater than S, while the polygon in B is less than B).
+Therefore
+(surface of pyramid) : (polygon in B) <S: B, which is impossible, (because the surface of the pyramid is -greater than S, while the polygon in B is less than B).
 Hence B¢€S.
 
 II. Suppose B> 5S.
@@ -4776,16 +5125,19 @@ Take regular polygons circumscribed and inscribed to B such that the ratio of th
 
 Tnscribe in A a similar polygon to that inscribed in B, and erect a pyramid on the polygon inscribed in A with apex the same as that of the cone.
 
-In this case (polygon in A): (polygon in B) = C? : E” =C:D
+In this case
+(polygon in A): (polygon in B) = C? : E” =C:D
 > (polygon in A) : (surface of pyramid excluding base).
 
 This is clear because the ratio of C to D is greater than the ratio of the perpendicular from the centre of A on a side of the
 
 polygon to the perpendicular from the apex of the cone on the same side*,
 
-Therefore (surface of pyramid) > (polygon in B).
+Therefore
+(surface of pyramid) > (polygon in B).
 But (polygon about B) : (polygon in B)< B: 8.
-Therefore, a fortiort, (polygon about B) : (surface of pyramid) < B: 8; which is impossible.
+Therefore, a fortiort,
+(polygon about B) : (surface of pyramid) < B: 8; which is impossible.
 Since therefore B is neither greater nor less than S,
 
 B=.
@@ -4878,7 +5230,8 @@ B
 
 perpendicular from G on FD; and suppose that the base of the cone OAB is equal to the surface of the cone DEF, and that OC = GH.
 
-Then, since the base of OAB is equal to the surface of DEF,
+Then, since the base of OAB is equal to the surface of
+DEF,
 
 (base of cone OAB) : (base of cone DEF) =(surface of DEF) : (base of DEF)
 
@@ -4907,7 +5260,8 @@ Let FHK be another cone with base equal to the surface of the cone OAB and heigh
 
 Then shall the cone FHK be equal to the rhombus.
 
-Construct a third cone LMN with base (the circle about MN) equal to the base of OAB and height LP equal to OD.
+Construct a third cone LMN with base (the circle about
+MN) equal to the base of OAB and height LP equal to OD.
 
 Then, since LP= OD;
 LP: CD = 0D GD,
@@ -4920,7 +5274,9 @@ It follows that
 
 ON THE SPHERE AND CYLINDER I. 25
 
-Again, since AB= MN, and (surface of OA B) = (base of FHK), (base of FHK) : (base of LM N) = (surface of O.AB): (base of OAB) =OB BG [Prop. 15]
+Again, since AB= MN, and
+(surface of OA B) = (base of FHK),
+(base of FHK) : (base of LM N) = (surface of O.AB): (base of OAB) =OB BG [Prop. 15]
 = OD: DE, by similar triangles, |
 : = LP : FG, by hypothesis.
 Thus, in the cones FHK, LMN, the bases are reciprocally proportional to the heights.
@@ -4932,7 +5288,8 @@ Proposition 19.
 
 If an isosceles cone be cut by a plane parallel to the base, and on the resulting circular section a cone be described having as its apex the centre of the base [of the first cone], and if the rhombus so formed be taken away from the whole cone, the part remaining will be equal to the cone with base equal to the surface of the portion of the first cone between the parallel planes and with height equal to the perpendicular drawn from the centre of the base of the first cone on one side of that cone.
 
-Let the cone OAB be cut by a plane parallel to the base in the circle on DE as diameter. Let C be the centre of the base of the cone, and with C as apex and the circle about DE as base describe a cone, making with the cone ODE the rhombus ODCE.
+Let the cone OAB be cut by a plane parallel to the base in the circle on DE as diameter. Let C be the centre of the base of the cone, and with C as apex and the circle about DE as base describe a cone, making with the cone ODE the rhombus
+ODCE.
 
 Take a cone FGH with base equal to the surface of the frustum DABE and height equal to the perpendicular (CK) from C on AO.
 
@@ -4942,7 +5299,8 @@ Take (1) a cone LMN with base equal to the surface of the cone OAB, and height e
 
 26 ARCHIMEDES
 
-(2) a cone PQR with base equal to the surface of the cone ODE and height equal to CX.
+(2) a cone PQR with base equal to the surface of the cone
+ODE and height equal to CX.
 
 {e)
 
@@ -4950,9 +5308,11 @@ Take (1) a cone LMN with base equal to the surface of the cone OAB, and height e
 
 M N Q R
 
-Now, since the surface of the cone OAB is equal to the surface of the cone ODE together with that of the frustum DABE, we have, by the construction,
+Now, since the surface of the cone OAB is equal to the surface of the cone ODE together with that of the frustum
+DABE, we have, by the construction,
 
-‘(base of DMN) = (base of FGH) + (base of PQR) and, since the heights of the three cones are equal, (cone LMN)=(cone FGH) + (cone PQR).
+‘(base of DMN) = (base of FGH) + (base of PQR) and, since the heights of the three cones are equal,
+(cone LMN)=(cone FGH) + (cone PQR).
 
 But the cone LMN is equal to the cone OAB [Prop. 17], and the cone PQR is equal to the rhombus ODCE [Prop. 18].
 
@@ -4979,11 +5339,13 @@ Take a cone FGH with base equal to the surface of the frustum DABE and height eq
 
 The cone FGH shall be equal to the difference between the rhombi OACB, ODCE.
 
-For take (1) a cone ZMN with base equal to the surface of OAB and height equal to CK,
+For take (1) a cone ZMN with base equal to the surface of
+OAB and height equal to CK,
 
 (2) a cone PQR, with base equal to the surface of ODE, and height equal to CK.
 
-Then, since the surface of OAB is equal to the surface of ODE together with that of the frustum DABZ#, we have, by construction,
+Then, since the surface of OAB is equal to the surface of
+ODE together with that of the frustum DABZ#, we have, by construction,
 
 (base of LMN)=(base of PQR) + (base of FGH), and the three cones are of equal height ; therefore (cone LMN)=(cone PQR) + (cone FGH).
 
@@ -4997,9 +5359,11 @@ Proposition 21.
 
 A regular polygon of an even number of sides being inscribed in a circle, as ABC...A’...C’B’A,.so that AA’ 1s a diameter, if two angular points next but one to each other, as B, B’, be joined, and the other lines parallel to BB’ and joining pairs of angular points be drawn, as CO’, DD’..., then
 
-(BB. CC' + 032) AA =A BBA het BB. CC. DD... meet AAC ing /,. (Gat. enieles CB’, DC’,... be joined meeting AA’ in K, L,... respectively.
+(BB. CC' + 032) AA =A BBA het BB. CC. DD... meet AAC ing /,. (Gat. enieles
+CB’, DC’,... be joined meeting AA’ in K, L,... respectively.
 
-Then clearly CB’, DO’,... are parallel to one another and to AB.
+Then clearly CB’, DO’,... are parallel to one another and to
+AB.
 
 Hence, by similar triangles,
 
@@ -5021,7 +5385,8 @@ If aw polygon. be inscribed in a segment of a circle LAL’ so that all its side
 
 where M is the middle point of LL’ and AA’ is the diameter through M.
 
-Joining CB’, DC’,...LK’, as in the last proposition, and supposing that they meet AWM in P, Q,...R, while BB’, CO KK’ meet AM in F, G,... H, we have, by similar triangles,
+Joining CB’, DC’,...LK’, as in the last proposition, and supposing that they meet AWM in P, Q,...R, while BB’, CO
+KK’ meet AM in F, G,... H, we have, by similar triangles,
 
 BF: FA=B'F: FP =CG:PG =C’G: GQ
 
@@ -5029,14 +5394,18 @@ est eereeseee
 
 30 ARCHIMEDES
 
-and, summing the antecedents and consequents, we obtain (BB’ +00’ +...+ LM): AM=BF: FA = AB: BA.
+and, summing the antecedents and consequents, we obtain
+(BB’ +00’ +...+ LM): AM=BF: FA = AB: BA.
 
 Proposition 23.
 
 Take a great circle ABC... of a sphere, and inscribe in it a regular polygon whose sides are a multiple of four in number.
 Let AA’, MM’ be diameters at right angles and joining opposite angular points of the polygon.
 
-Then, if the polygon and great circle revolve together about the diameter AA’, the angular points of the polygon, except A, A’, will describe circles on the surface of the sphere at right angles to the diameter AA’. Also the sides of the polygon will describe portions of conical surfaces, e.g. BC will describe a surface forming part of a cone whose base is a circle about CC’ as diameter and whose apex is the point in which CB, C’B’ produced meet each other and the diameter 4A’.
+Then, if the polygon and great circle revolve together about the diameter AA’, the angular points of the polygon, except A,
+A’, will describe circles on the surface of the sphere at right angles to the diameter AA’. Also the sides of the polygon will describe portions of conical surfaces, e.g. BC will describe a surface forming part of a cone whose base is a circle about
+CC’ as diameter and whose apex is the point in which CB,
+C’B’ produced meet each other and the diameter 4A’.
 
 Comparing the hemisphere MAM’ and that half of the figure described by the revolution of the polygon which is included in the hemisphere, we see that the surface of the hemisphere and the surface of the inscribed figure have the same boundaries in one plane (viz. the circle on MM’ as
 
@@ -5074,7 +5443,8 @@ The surface of the figure inscribed in a sphere as in the last propositions, con
 
 Let AB...A’...B’A be a regular polygon inscribed in a great circle, the number of its sides being a multiple of four.
 
-As before, let BB’ be drawn subtending two sides, and CC...YY" parallel to BR’.
+As before, let BB’ be drawn subtending two sides, and
+CC...YY" parallel to BR’.
 
 Let R be a circle such that the square of its radius is equal
 
@@ -5083,7 +5453,8 @@ AB(BB’ + CC’ +...4+ YY’),
 
 so that the surface of the figure inscribed in the sphere is equal to fh. [Prop. 24]
 
-ON THE SPHERE AND CYLINDER I. 33 Now ep OC EN VY) SAA = AB TAB, [Prop, 2h) whence AB(BB’+O0'+.,..4+ YY’)=AA’.A’B.
+ON THE SPHERE AND CYLINDER I. 33
+Now ep OC EN VY) SAA = AB TAB, [Prop, 2h) whence AB(BB’+O0'+.,..4+ YY’)=AA’.A’B.
 Hence (radius of R)’= AA’. A’B <AA®,
 
 Therefore the surface of the inscribed figure, or the circle R, is less than four times the circle AMA’M’.
@@ -5100,17 +5471,21 @@ rat, Ay 3
 
 34 ARCHIMEDES
 
-Then OBAB’ is a solid rhombus, and its volume is equal to a cone whose base is equal to the surface of the cone ABB’ and whose height is equal to the perpendicular from O on AB [Prop. 18]. Let the length of the perpendicular be p.
+Then OBAB’ is a solid rhombus, and its volume is equal to a cone whose base is equal to the surface of the cone ABB’ and whose height is equal to the perpendicular from O on AB
+[Prop. 18]. Let the length of the perpendicular be p.
 
-Again, if CB, C’B’ produced meet in 7’, the portion of the solid figure which is described by the revolution of the triangle BOC about AA’ is equal to the difference between the rhombi OCTC' and OBTB’, i.e. to a cone whose base is equal to the surface of the frustum BB’C’C and whose height is p [ Prop. 20].
+Again, if CB, C’B’ produced meet in 7’, the portion of the solid figure which is described by the revolution of the triangle BOC about AA’ is equal to the difference between the rhombi
+OCTC' and OBTB’, i.e. to a cone whose base is equal to the surface of the frustum BB’C’C and whose height is p [ Prop. 20].
 
 Proceeding in this manner, and adding, we prove that, since cones of equal height are to one another as their bases, the volume of the solid of revolution is equal to a cone with height p and base equal to the sum of the surfaces of the cone BAB’, the frustum BB’O'C, etc., i.e. a cone with height p and base equal to the surface of the solid.
 
 Proposition 27.
 
-The figure inscribed in the sphere as before is less than Jour times the cone whose base ws equal to a great circle of the sphere and whose height is equal to the radius of the sphere.
+The figure inscribed in the sphere as before is less than
+Jour times the cone whose base ws equal to a great circle of the sphere and whose height is equal to the radius of the sphere.
 
-By Prop. 26 the volume of the solid figure is equal to a cone whose base is equal to the surface of the solid and whose height is p, the perpendicular from O on any side of the polygon. Let R be such a cone.
+By Prop. 26 the volume of the solid figure is equal to a cone whose base is equal to the surface of the solid and whose height is p, the perpendicular from O on any side of the polygon. Let
+R be such a cone.
 
 Take also a cone S with base equal to the great circle, and height equal to the radius, of the sphere.
 
@@ -5132,7 +5507,8 @@ If the great circle and the circumscribed polygon revolve together about AA’, 
 
 Let any side, as BM, touch the inner circle in K, and let A’ be the point of contact of the circle with B’M’.
 
-Then the circle described by the revolution of KK’ about AA’ is the boundary in one plane of two surfaces
+Then the circle described by the revolution of KK’ about
+AA’ is the boundary in one plane of two surfaces
 
 (1) the surface formed by the revolution of the circular segment Kak’, and
 
@@ -5140,7 +5516,8 @@ Then the circle described by the revolution of KK’ about AA’ is the boundary
 
 36 ARCHIMEDES
 
-(2) the surface formed by the revolution of the part KB...A...BK' of the polygon.
+(2) the surface formed by the revolution of the part
+KB...A...BK' of the polygon.
 
 Now the second surface entirely includes the first, and they are both concave in the same direction ;
 
@@ -5194,17 +5571,20 @@ Hence, by the proposition, the volume of the solid is greater than four times th
 
 Proposition 32.
 
-Tf a regular polygon with 4n sides be inscribed in a great circle of a sphere, as ab...a’..,b’a, and a similar polygon AB...A’...B’A be described about the great circle, and if the polygons revolve with the great circle about the diameters aa’, AA’ respectively, so that they describe the surfaces of solid figures inscribed in and circumscribed to the sphere respectively, then
+Tf a regular polygon with 4n sides be inscribed in a great circle of a sphere, as ab...a’..,b’a, and a similar polygon
+AB...A’...B’A be described about the great circle, and if the polygons revolve with the great circle about the diameters aa’, AA’ respectively, so that they describe the surfaces of solid figures inscribed in and circumscribed to the sphere respectively, then
 
 (1) the surfaces of the circumscribed and inscribed figures are to one another in the duplicate ratio of their sides, and
 
 (2) the figures themselves [1.e. their volumes] are in the triplicate ratio of their sides.
 
-(1) Let AA’, aa’ be in the same straight line, and let MmOm'M’ be a diameter at right angles to them.
+(1) Let AA’, aa’ be in the same straight line, and let
+MmOm'M’ be a diameter at right angles to them.
 
 Join BB’, CO’,... and bb’, cc’,... which will all be parallel to one another and MM’.
 
-Suppose R, S to be circles such that R= (surface of circumscribed solid),
+Suppose R, S to be circles such that
+R= (surface of circumscribed solid),
 
 S=(surface of inscribed solid).
 
@@ -5216,13 +5596,16 @@ Then (radius of R)’ = AB(BB’ +00’ +...) [Prop. 29]
 
 And, since the polygons are similar, the rectangles in these two equations are similar, and are therefore in the ratio of
 
-AB 00" Hence (surface of circumscribed solid) : (surface of inscribed solid) =AB*: ab’,
+AB 00"
+Hence
+(surface of circumscribed solid) : (surface of inscribed solid) =AB*: ab’,
 
 (2) Take a cone V whose base is the circle R and whose height is equal to Oa, and a cone W whose base is the circle S and whose height is equal to the perpendicular from O on ab, which we will call p.
 
 Then V, W are respectively equal to the volumes of the circumscribed and inscribed figures. [Props. 31, 26]
 
-Now, since the polygons are similar, AB-ab=O0c:p = (height of cone V) : (height of cone W);
+Now, since the polygons are similar,
+AB-ab=O0c:p = (height of cone V) : (height of cone W);
 
 and, as shown above, the bases of the cones (the circles R, S) are in the ratio of AB? to ab’.
 
@@ -5258,14 +5641,17 @@ scribed solid is greater than that of the sphere [Prop. 28], while the surface o
 Therefore C is not less than the surface of the sphere.
 
 II. Suppose C greater than the surface of the sphere.
-Take lines 8, y, of which 8 is the greater, such that B:y<C: (surface of sphere).
-Circumscribe and inscribe to the great circle similar regular polygons, as before, such that their sides are in a ratio less than
+Take lines 8, y, of which 8 is the greater, such that
+B:y<C: (surface of sphere).
+Circumscribe and inscribe to the great circle similar regular
+polygons, as before, such that their sides are in a ratio less than
 
 that of 8 to 8, and suppose solids of revolution generated in the usual manner.
 
 ON THE SPHERE AND QYLINDER I. 41
 
-Then, in this case, (surface of circumscribed solid) : (surface of inscribed solid) < C: (surface of sphere).
+Then, in this case,
+(surface of circumscribed solid) : (surface of inscribed solid) < C: (surface of sphere).
 But this is impossible, because the surface of the circum-
 
 scribed solid is greater than C [Prop. 30], while the surface of the inscribed solid is less than that of the sphere [Prop. 23].
@@ -5288,7 +5674,8 @@ Suppose V to be a cone whose base is equal to four times the great circle and wh
 
 Then, by hypothesis, the sphere is greater than V; and two
 
-lines B, y can be found (of which @ is the greater) such that B :y<(volume of sphere) : V.
+lines B, y can be found (of which @ is the greater) such that
+B :y<(volume of sphere) : V.
 
 Between @ and y place two arithmetic means 6, e.
 
@@ -5310,11 +5697,16 @@ But this is impossible, since the volume of the circumscribed
 
 Eutocius proves the property in his commentary as follows.
 
-Take x such that foe West) 8a Thus B-6:B=6-2:5 and, since B>6, B-d>6-x2.
+Take x such that foe West) 8a
+Thus B-6:B=6-2:5
+and, since B>6, B-d>6-x2.
 But, by hypothesis, B-d=5-«.
-Therefore 6-—e>6 -2, or t>e Again, suppose One ys
+Therefore 6-—e>6 -2,
+or t>e
+Again, suppose One ys
 
-and, as before, we have so that, a fortiori, Therefore
+and, as before, we have so that, a fortiori,
+Therefore
 
 d6-x>x-y, d-e>u-y.
 €-y>2-Y;
@@ -5349,7 +5741,8 @@ For the cylinder is three times the cone with the same base and height [Eucl. x1
 But the sphere is four times the latter cone [Prop. 34].
 Therefore the cylinder is 3 of the sphere.
 
-Again, the surface of a cylinder (excluding the bases) is equal to a circle whose radius is a mean proportional between the height of the cylinder and the diameter of its base [Prop. 13].
+Again, the surface of a cylinder (excluding the bases) is equal to a circle whose radius is a mean proportional between the height of the cylinder and the diameter of its base
+[Prop. 13].
 
 44 ARCHIMEDES
 
@@ -5357,13 +5750,15 @@ In this case the height is equal to the diameter of the base and therefore the c
 
 Therefore the surface of the cylinder with the bases is equal to six times the great circle.
 
-And the surface of the sphere is four times the great circle [Prop. 33]; whence
+And the surface of the sphere is four times the great circle
+[Prop. 33]; whence
 
 (surface of cylinder with bases) = 3. (surface of sphere).
 
 Proposition 35.
 
-If in a segment of a circle LAL’ (where A is the nuaddle pont of the arc) a polygon LK...A...K'L’ be inscribed of which LL’ is one side, while the other sides are 2n in number and all equal, and if the polygon revolve with the segment about the diameter AM, generating a solid figure inscribed in a segment of a sphere, then the surface of the inscribed solid is equal to a circle the square on whose radius is equal to the rectangle
+If in a segment of a circle LAL’ (where A is the nuaddle pont of the arc) a polygon LK...A...K'L’ be inscribed of which
+LL’ is one side, while the other sides are 2n in number and all equal, and if the polygon revolve with the segment about the diameter AM, generating a solid figure inscribed in a segment of a sphere, then the surface of the inscribed solid is equal to a circle the square on whose radius is equal to the rectangle
 
 AB (BB’ +00" + < + KK +7).
 
@@ -5373,9 +5768,11 @@ A’
 
 The surface of the inscribed figure is made up of portions of surfaces of cones,
 
-ON THE SPHERE AND CYLINDER I. 45 If we take these successively, the surface of the cone BAB’
+ON THE SPHERE AND CYLINDER I. 45
+If we take these successively, the surface of the cone BAB’
 
-is equal to a circle whose radius is VAB.4 BB’ [Prop. 14]
+is equal to a circle whose radius is
+VAB.4 BB’ [Prop. 14]
 
 The surface of the frustum of a cone BCO’B’ is equal to a circle whose radius is
 
@@ -5414,23 +5811,28 @@ Hence the surface of the inscribed solid is less than the circle whose radius is
 
 Proposition 38.
 
-The solid figure described as before in a segment of a sphere less than a hemisphere, together with the cone whose base is the base of the segment and whose apex is the centre of the sphere, ws equal to a cone whose base is equal to the surface of the inscribed solid and whose height is equal to the perpendicular Srom the centre of the sphere on any side of the polygon.
+The solid figure described as before in a segment of a sphere less than a hemisphere, together with the cone whose base is the base of the segment and whose apex is the centre of the sphere, ws equal to a cone whose base is equal to the surface of the inscribed solid and whose height is equal to the perpendicular
+Srom the centre of the sphere on any side of the polygon.
 
 Let O be the centre of the sphere, and p the length of the perpendicular from O on AB.
 
 Suppose cones described with O as apex, and with the circles on BB’, CC’,... as diameters as bases.
 Then the rhombus OBAB' is equal to a cone whose base is equal to the surface of the cone BAB’, and whose height is p.
-[Prop. 18] Again, if CB, O’B’ meet in 7, the solid described by the triangle BOC as the polygon revolves about AO is the difference
+[Prop. 18]
+Again, if CB, O’B’ meet in 7, the solid described by the triangle BOC as the polygon revolves about AO is the difference
 
 ON THE SPHERE AND CYLINDER I. 47
 
-between the rhombi OCTC’ and OBTB’, and is therefore equal to a cone whose base is equal to the surface of the frustum BCC’B' and whose height is p. [Prop. 20]
+between the rhombi OCTC’ and OBTB’, and is therefore equal to a cone whose base is equal to the surface of the frustum
+BCC’B' and whose height is p. [Prop. 20]
 
-Similarly for the part of the solid described by the triangle COD as the polygon revolves ; and so on.
+Similarly for the part of the solid described by the triangle
+COD as the polygon revolves ; and so on.
 
 Hence, by addition, the solid figure inscribed in the segment together with the cone OLLI’ is equal to a cone whose base is the surface of the inscribed solid and whose height is p.
 
-Cor. The cone whose base is a circle with radius equal to AL and whose height is equal to the radius of the sphere is greater than the sum of the inscribed solid and the cone OLL’.
+Cor. The cone whose base is a circle with radius equal to
+AL and whose height is equal to the radius of the sphere is greater than the sum of the inscribed solid and the cone OLL’.
 
 For, by the proposition, the inscribed solid together with the cone OLL’ is equal to a cone with base equal to the surface of the solid and with height p.
 
@@ -5438,7 +5840,8 @@ This latter cone is less than a cone with height equal to OA and with base equal
 
 Proposition 39.
 
-Let lal’ be a segment of a great circle of a sphere, being less than a semicircle. Let O be the centre of the sphere, and join Ol, Ol’. Suppose a polygon circumscribed about the sector Olal’ such that its sides, excluding the two radii, are 2n in number
+Let lal’ be a segment of a great circle of a sphere, being less than a semicircle. Let O be the centre of the sphere, and join
+Ol, Ol’. Suppose a polygon circumscribed about the sector Olal’ such that its sides, excluding the two radii, are 2n in number
 
 48 ARCHIMEDES
 
@@ -5475,7 +5878,8 @@ Proposition 40.
 
 The surface of the figure circumscribed to the sector as before is greater than a circle whose radius is equal to al.
 
-Let the diameter AaO meet the great circle and the circle circumscribing the revolving polygon again in a’, A’, Join A'B, and let ON be drawn to N, the point of contact of AB with the inner circle.
+Let the diameter AaO meet the great circle and the circle circumscribing the revolving polygon again in a’, A’, Join
+A'B, and let ON be drawn to N, the point of contact of AB with the inner circle.
 
 A’
 
@@ -5503,7 +5907,8 @@ Cor. 1. The volume of the figure circumscribed about the sector together with th
 
 For the figure is inscribed in the outer sphere which has the same centre as the inner. Hence the proof of Prop. 38 applies.
 
-Cor. 2. The volume of the circumscribed figure with the cone OLL’ ts greater than the cone whose base is a circle with radius equal to al and whose height is equal to the radius (Oa) of the unner sphere.
+Cor. 2. The volume of the circumscribed figure with the cone
+OLL’ ts greater than the cone whose base is a circle with radius equal to al and whose height is equal to the radius (Oa) of the unner sphere.
 
 For the volume of the figure with the cone OLLI’ is equal to a cone whose base is equal to the surface of the figure and whose height is equal to ON.
 
@@ -5516,7 +5921,8 @@ Let lal’ be a segment of a great circle of a sphere which is less than a semic
 
 Suppose a polygon inscribed in the sector Olal’ such that the sides lk,... ba, ab’,... kU are 2n in number and all equal, Let a similar polygon be circumscribed about the sector so that its sides are parallel to those of the first polygon; and draw the circle circumscribing the outer polygon.
 
-Now let the polygons and circles revolve together about OaA, the radius bisecting the segment lal’.
+Now let the polygons and circles revolve together about
+OaA, the radius bisecting the segment lal’.
 
 ON THE SPHERE AND CYLINDER I. 51
 
@@ -5529,7 +5935,8 @@ AB (BB' +0" +... sg. coe
 7
 
 [Prop. 39, Cor.]
-and ab (30 +o’ +...+hkhi + 5) : [Prop. 35] But these rectangles are in the ratio of AB* to ab’. Therefore so are the surfaces.
+and ab (30 +o’ +...+hkhi + 5) : [Prop. 35]
+But these rectangles are in the ratio of AB* to ab’. Therefore so are the surfaces.
 
 (2) Let OnN be drawn perpendicular to ab and AB; and suppose the circles which are equal to the surfaces of the outer and inner solids of revolution to be denoted by S, s respectively.
 
@@ -5547,7 +5954,8 @@ Therefore the volume of the circumscribed solid together with the cone OLL’ is
 
 Proposition 42.
 
-If lal’ be a segment of a sphere less than a hemisphere and Oa the radius perpendicular to the base of the segment, the surface of the segment is equal to.a circle whose radius ws equal to al.
+If lal’ be a segment of a sphere less than a hemisphere and
+Oa the radius perpendicular to the base of the segment, the surface of the segment is equal to.a circle whose radius ws equal to al.
 
 Let R be a circle whose radius is equal to al. Then the surface of the segment, which we will call S, must, if it be not equal to R, be either greater or less than R.
 
@@ -5558,22 +5966,27 @@ I. Suppose, if possible, S > R.
 Let lal’ be a segment of a great circle which is less than a semicircle. Join OJ, Ol’, and let similar polygons with 2n equal sides be circumscribed and inscribed to the sector, as in the previous propositions, but such that
 
 (circumscribed polygon) : (inscribed polygon) <S: RB.
-[Prop. 6] Let the polygons now revolve with the segment about OaA,
+[Prop. 6]
+Let the polygons now revolve with the segment about OaA,
 
 generating solids of revolution circumscribed and inscribed to the segment of the sphere.
 
-Then (surface of outer solid) : (surface of inner solid) = A B* + ab" [Prop. 41] = (circumscribed polygon) : (inscribed polygon) <S: R, by hypothesis.
+Then
+(surface of outer solid) : (surface of inner solid) = A B* + ab" [Prop. 41] = (circumscribed polygon) : (inscribed polygon) <S: R, by hypothesis.
 But the surface of the outer solid is greater than S [Prop. 39].
 
 ON THE SPHERE AND CYLINDER I. 53
 
-Therefore the surface of the inner solid is greater than R; which is impossible, by Prop. 37, II. Suppose, if possible, S< R.
+Therefore the surface of the inner solid is greater than R; which is impossible, by Prop. 37,
+II. Suppose, if possible, S< R.
 
 In this case we circumscribe and inscribe polygons such that their ratio is less than R: S; and we arrive at the result that _ (surface of outer solid) : (surface of inner solid)
 
-. lee ooe But the surface of the outer solid is greater than R [Prop. 40].
+. lee ooe
+But the surface of the outer solid is greater than R [Prop. 40].
 Therefore the surface of the inner solid is greater than S: which is impossible [Prop. 36].
-Hence, since S is neither greater nor less than R, S= Kt.
+Hence, since S is neither greater nor less than R,
+S= Kt.
 
 Proposition 43.
 
@@ -5604,7 +6017,9 @@ Then, if S is not equal to R, it must be either greater or less.
 
 I. Suppose, if possible, that S> R.
 
-Find two straight lines 8, y, of which 8 is the greater, such that Symone. and let 6, e be two arithmetic means between 8, ¥.
+Find two straight lines 8, y, of which 8 is the greater, such that
+Symone.
+and let 6, e be two arithmetic means between 8, ¥.
 
 Let lal’ be a segment of a great circle of the sphere.
 Join Ol, Ol, and let similar polygons with 2n equal sides be circumscribed and inscribed to the sector of the circle as before, but such that their sides are in a ratio less than 6: 8.
@@ -5612,7 +6027,8 @@ Join Ol, Ol, and let similar polygons with 2n equal sides be circumscribed and i
 
 ON THE SPHERE AND CYLINDER I. 5d
 
-Then let the two polygons revolve with the segment about OaA, generating two solids of revolution.
+Then let the two polygons revolve with the segment about
+OaA, generating two solids of revolution.
 
 Denoting the volumes of these solids by V, v respectively, we have
 
@@ -5652,7 +6068,8 @@ BOOK. II.
 
 “ ARCHIMEDES to Dositheus greeting.
 
-On a former occasion you asked me to write out the proofs of the problems the enunciations of which I had myself sent to Conon. In point of fact they depend for the most part on the theorems of which I have already sent you the demonstrations, namely (1) that the surface of any sphere is four times the greatest circle in the sphere, (2) that the surface of any segment of a sphere is equal to a circle whose radius is equal to the straight line drawn from the vertex of the segment to the circumference of its base, (3) that the cylinder whose base is the greatest circle in any sphere and whose height is equal to the diameter of the sphere is itself in magnitude half as large again as the sphere, while its surface [including the two bases] is half as large again as the surface of the sphere, and (4) that any solid sector is equal to a cone whose base is the circle which is equal to the surface of the segment of the sphere included in the sector, and whose height is equal to the radius of the sphere. Such then of the theorems and problems as depend on these theorems I have written out in the book which I send herewith; those which are discovered by means of a different sort of investigation, those namely which relate to spirals and the conoids, I will endeavour to send you soon,
+On a former occasion you asked me to write out the proofs of the problems the enunciations of which I had myself sent to
+Conon. In point of fact they depend for the most part on the theorems of which I have already sent you the demonstrations, namely (1) that the surface of any sphere is four times the greatest circle in the sphere, (2) that the surface of any segment of a sphere is equal to a circle whose radius is equal to the straight line drawn from the vertex of the segment to the circumference of its base, (3) that the cylinder whose base is the greatest circle in any sphere and whose height is equal to the diameter of the sphere is itself in magnitude half as large again as the sphere, while its surface [including the two bases] is half as large again as the surface of the sphere, and (4) that any solid sector is equal to a cone whose base is the circle which is equal to the surface of the segment of the sphere included in the sector, and whose height is equal to the radius of the sphere. Such then of the theorems and problems as depend on these theorems I have written out in the book which I send herewith; those which are discovered by means of a different sort of investigation, those namely which relate to spirals and the conoids, I will endeavour to send you soon,
 
 ON THE SPHERE AND CYLINDER II. 57
 
@@ -5686,7 +6103,8 @@ Suppose JLN to be such a line that °
 Ep c= A Bie MUN os torts eae (2)
 Hence AB: HEF=EF: MN,
 
-and, combining (1) and (2), we have AB: MN =EF: OD, or AB 2 EE = iN OD.
+and, combining (1) and (2), we have
+AB: MN =EF: OD, or AB 2 EE = iN OD.
 Therefore AB: HF=EF:MN=MN : OD, and EF, MN are two mean proportionals between AB, OD.
 
 The synthesis of the problem is therefore as follows. Take two mean proportionals EF, MN between AB and OD, and describe a cylinder whose base is a circle on EF as diameter and whose height CG is equal to EF.
@@ -5723,13 +6141,15 @@ Let C be a cone whose base is equal to the surface of the segment BAB’ of the 
 Then the cone C is equal to the solid sector OBAB’ [I. 44].
 Now, since HM: MA=OA’+ A'M: A’'M,
 
-dividendo, HA:AM=0OA: A’M, and, alternately, HA: AO=AM: MA’, so that HO: 0A=AA’': A’M = AB*: BM
+dividendo, HA:AM=0OA: A’M, and, alternately, HA: AO=AM: MA’, so that
+HO: 0A=AA’': A’M = AB*: BM
 
 = (base of cone C) : (circle on BB’ as diameter).
 
 60 ARCHIMEDES
 
-But OA is equal to the height of the cone C; therefore, since cones are equal if their bases and heights are reciprocally proportional, it follows that the cone C (or the solid sector OBAB’) is equal to a cone whose base is the circle on BB’ as diameter and whose height is equal to OH.
+But OA is equal to the height of the cone C; therefore, since cones are equal if their bases and heights are reciprocally proportional, it follows that the cone C (or the solid sector
+OBAB’) is equal to a cone whose base is the circle on BB’ as diameter and whose height is equal to OH.
 
 And this latter cone is equal to the sum of two others having the same base and with heights OM, MH, i.e. to the solid rhombus OBHB’.
 
@@ -5744,9 +6164,17 @@ Alternative proof of the latter property.
 
 Suppose D to be a cone whose base is equal to the surface of the whole sphere and whose height is equal to OA.
 
-Thus D is equal to the volume of the sphere. [1. 33, 34] Now, since OA’+ A’M: A’M=HM: MA, dividendo and alternando, as before, OAT AH=A'M: MA.
-Again,since H’M:MA'=0A+AM: AM, TAS S04 =A Me MA = OA : AH, from above.
-Componendo, Tg ORS TOP. NOI 2 EE OC Bee enna cen CL), Alternately, LOS OTT ead A arene ace eae (2), and, componendo, HH’: HO=OH: HA, = H'0 : OA, from (1),
+Thus D is equal to the volume of the sphere. [1. 33, 34]
+Now, since OA’+ A’M: A’M=HM: MA,
+dividendo and alternando, as before,
+OAT AH=A'M: MA.
+Again,since H’M:MA'=0A+AM: AM,
+TAS S04 =A Me MA
+= OA : AH, from above.
+Componendo, Tg ORS TOP. NOI 2 EE OC Bee enna cen CL),
+Alternately, LOS OTT ead A arene ace eae (2),
+and, componendo, HH’: HO=OH: HA,
+= H'0 : OA, from (1),
 
 whence foal MOV. We We AOL AOE Ren on ee (3).
 Next, since H’0: OH = 0A: AH, by (2), = A'M: MA,
@@ -5755,7 +6183,9 @@ Next, since H’0: OH = 0A: AH, by (2), = A'M: MA,
 
 ON THE SPHERE AND CYLINDER II. 61
 
-whence, by means of (3), PER iO A AAC ee OLA, or HES OA = AA BM.
+whence, by means of (3),
+PER iO A AAC ee OLA,
+or HES OA = AA BM.
 Now the cone D, which is equal to the sphere, has for its base
 
 a circle whose radius is equal to 4A’, and for its height a line equal to OA.
@@ -5800,7 +6230,8 @@ A\ 1 ve 7
 
 To cut a given sphere by a plane so that the volumes of the segments are to one another in a gwen ratio.
 
-Suppose the problem solved, and let the required plane cut the great circle ABA’ at right angles in the line BB’. Let AA’ be that diameter of the great circle which bisects BB’ at right angles (in J), and let O be the centre of the sphere.
+Suppose the problem solved, and let the required plane cut the great circle ABA’ at right angles in the line BB’. Let
+AA’ be that diameter of the great circle which bisects BB’ at right angles (in J), and let O be the centre of the sphere.
 
 Take H on OA produced, and H’ on OA’ produced, such that
 
@@ -5834,20 +6265,28 @@ A'M: MA=04A'+ A'M: HM
 SOA HATIR AAG, Saves cotaee ()s and, from (2), A’M: MA=H’M:0A+AM sew ALE] GNC) Avorn, gcse set Ne (6).
 Thus HA:AOQ=0A': A’H whence OH: OA'=0H*: AU’, or OH? OH = 0A AH,
 
-It follows that Tas OED = OH Al or HH’ {H'A’=0H”, Therefore HH’: HA =0H”® :H’A® = AA”: A’M’, by means of (6)
+It follows that
+Tas OED = OH Al or HH’ {H'A’=0H”,
+Therefore HH’: HA =0H”® :H’A® = AA”: A’M’, by means of (6)
 
 64 ARCHIMEDES
 
 (c) To express the ratios A’H’: H’M and HH’: H’M more simply we make the following construction. Produce OA to D so that OA = AD. (D will lie beyond H, for A’M> MA, and therefore, by (5), OA > AH.)
 
-Then ACH TM = OA AOA AM =A Det DMs oe eee (7) Now divide AD at E so that PRT Ss HM eA ee DE aes, ea ete (8).
+Then ACH TM = OA AOA AM
+=A Det DMs oe eee (7)
+Now divide AD at E so that
+PRT Ss HM eA ee DE aes, ea ete (8).
 
-Thus, using equations (8), (7) and the value of HH’: H’A’ above found, we have ADA t= elie = (i iHeAs) (a =(A AO Ar ).( AD ADE), But AD: DE=(DM > DE).(AD: DM).
+Thus, using equations (8), (7) and the value of HH’: H’A’ above found, we have
+ADA t= elie = (i iHeAs) (a =(A AO Ar ).( AD ADE),
+But AD: DE=(DM > DE).(AD: DM).
 
 Therefore VED DH = AAC Age ce ee ee eee (9).
 And D is given, since AD=OA. Also AD: DE (being equal to HH’: H'M) is a given ratio. Therefore DE is given.
 
-Hence the problem reduces itself to the problem of dividing A'D into two parts at M so that
+Hence the problem reduces itself to the problem of dividing
+A'D into two parts at M so that
 
 MD : (a given length) = (a given area) : A’M’.
 
@@ -5865,7 +6304,8 @@ AAS ASM: =e eae
 
 given at the end*.”
 
-The synthesis of the main problem will be as follows. Let R:S be the given ratio, R being less than S. AA’ being a
+The synthesis of the main problem will be as follows. Let
+R:S be the given ratio, R being less than S. AA’ being a
 
 * See the note following this proposition. ~
 
@@ -5880,11 +6320,17 @@ Through M erect a plane perpendicular to 4A’; this plane
 
 will then divide the sphere into segments which will be to one another as R to 8.
 
-Take H on A'’A produced, and H’ on AA’ produced, so that OAL ACM. ACM = FM 3M Aces, (1), OA AM AM MM Ae ee eee (2).
+Take H on A'’A produced, and H’ on AA’ produced, so that
+OAL ACM. ACM = FM 3M Aces, (1),
+OA AM AM MM Ae ee eee (2).
 We have then to show that a Fed = Ter 9 Ot A Lary 1).
 (a) We first find the value of HH’: H’A’ as follows.
-As was shown in the analysis (0), ET eH Aves OF: or TORT Av OH! HAG Swi Wiles Ne = MD: DE, by construction.
-(8) Next we have HASH M—OA- OA AM =A): DM,
+As was shown in the analysis (0),
+ET eH Aves OF:
+or TORT Av OH! HAG
+Swi Wiles Ne = MD: DE, by construction.
+(8) Next we have
+HASH M—OA- OA AM =A): DM,
 
 Therefore HH’: H’M=(HH’: H’A’),(H’A’: HM) =(MD: DE).(AD: DM) =AD* DE,
 
@@ -5901,7 +6347,8 @@ He As 5
 The investigation which follows may be thus reproduced.
 The general problem is:
 
-Given two straight lines AB, AC and an area D, to divide AB at M so that
+Given two straight lines AB, AC and an area D, to divide
+AB at M so that
 
 AM? AO= DB?
 
@@ -5909,7 +6356,9 @@ ON THE SPHERE AND CYLINDER II. 67
 
 Analysis.
 
-Suppose J found, and suppose AC placed at right angles to AB. Join CM and produce it. Draw “BN through B parallel to AC meeting CM in NV, and through CO draw CHE parallel to AB meeting HBN in LE. Complete the parallelogram CEN F, and through M draw PMH parallel to AC meeting FN in P.
+Suppose J found, and suppose AC placed at right angles to
+AB. Join CM and produce it. Draw “BN through B parallel to AC meeting CM in NV, and through CO draw CHE parallel to
+AB meeting HBN in LE. Complete the parallelogram CEN F, and through M draw PMH parallel to AC meeting FN in P.
 
 Measure EL along HN so that
 
@@ -5935,8 +6384,11 @@ Hence, if a rectangular hyperbola be described with CH, CF as asymptotes and pas
 And the hyperbola is given in position.
 
 Therefore P lies on a given hyperbola.
-Thus P is determined as the intersection of the parabola and hyperbola. And since P is thus given, M is also given.
-Stopiamos., Now, since AM:AC=D: MB’, AM. MB’? = AC.D.
+Thus P is determined as the intersection of the parabola
+and hyperbola. And since P is thus given, M is also given.
+Stopiamos.,
+Now, since AM:AC=D: MB’,
+AM. MB’? = AC.D.
 
 But AC. Dis given, and tt will be proved later that the maximum value of AM. MB? ts that which it assumes when BM = 2AM.
 
@@ -5959,10 +6411,15 @@ Thus AC. D is either equal to, or less than, AO. OB.
 
 Place AC at right angles to AB. Join CO, and produce it to R. Draw EBR through B parallel to AC meeting CO in R, and through C draw CE parallel to AB meeting HBR in L. Complete the parallelogram CHRF, and through O draw QOK parallel to AC meeting FR in Q and CH in Kk.
 
-Then, since ACD AO 50B87 measure RQ’ along RQ so that AG yD = AGa) he or AQ 4ACee De OGR* Measure HL along HR so that D=CE.EL (or AB. EL).
+Then, since
+ACD AO 50B87 measure RQ’ along RQ so that
+AG yD = AGa) he or AQ 4ACee De OGR*
+Measure HL along HR so that
+D=CE.EL (or AB. EL).
 Now, since AO: AC=D: Q’R?, by hypothesis, =CE.EL: Q’R’, and AO: AC=CE : ER, by similar triangles, =CE.EL: EL.ER,
 
-it follows that OR? =EL,ER,
+it follows that
+OR? =EL,ER,
 
 ON THE SPHERE AND CYLINDER II. 69
 
@@ -5977,15 +6434,19 @@ and, if we describe a rectangular hyperbola with asymptotes
 
 CE, CF and passing through B, it will also pass through Q.
 
-Let the parabola and hyperbola intersect at P, and through P draw PMH parallel to AC meeting AB in M and CH in H, and GPW parallel to AB meeting CF in G and LR in NV.
+Let the parabola and hyperbola intersect at P, and through
+P draw PMH parallel to AC meeting AB in M and CH in H, and GPW parallel to AB meeting CF in G and LR in NV.
 
 Then shall MW be the required point of division.
 Since PG. Pik=ABUBE, rect. GM = rect. ME, and therefore CIN is a straight line.
 
 Thus A BaD B= PGE = A Mic HIN viccotsies (1).
-Again, by the property of the parabola, PN’ = EL.EN, or VIS ae TLD LUN tee deleetocernccsn tert (2).
+Again, by the property of the parabola,
+PN’ = EL.EN,
+or VIS ae TLD LUN tee deleetocernccsn tert (2).
 
-From (1) and (2) AM: EL=AB.BE: MB’,
+From (1) and (2)
+AM: EL=AB.BE: MB’,
 
 or AM.AB:AB.EL=AB.AC: MB’.
 Alternately,
@@ -5994,7 +6455,8 @@ AM.AB:AB.AC=AB.EL: MB’, or AME ACs De MB
 
 Proof of dsopiapos.
 
-It remains to be proved that, if AB be dinded at O so that BO =2A0, then AO. OB? is the maximum value of AM. MB’,
+It remains to be proved that, if AB be dinded at O so that
+BO =2A0, then AO. OB? is the maximum value of AM. MB’,
 
 or AO.OB2> AM MB’, where M is any point on AB other than O.
 
@@ -6008,12 +6470,16 @@ Through O draw POH parallel to AC meeting FN in P and C# in H.
 
 With vertex #, axis EN, and parameter HL’, describe a parabola. This will pass through P, as shown in the analysis above, and beyond P will meet the diameter CF of the parabola in some point.
 
-Next draw a rectangular hyperbola with asymptotes CZ, CF and passing through B.
+Next draw a rectangular hyperbola with asymptotes CZ,
+CF and passing through B.
 This hyperbola will also pass through P, as shown in the analysis.
 
-Produce NE to T so that TE=EN. Join TP meeting CE in Y, and produce it to meet CF in W. Thus 7'P will touch the parabola at P.
+Produce NE to T so that
+TE=EN. Join TP meeting
+CE in Y, and produce it to meet CF in W. Thus 7'P will touch the parabola at P.
 
-Then, since BO=2A0) TP =2PW.
+Then, since BO=2A0)
+TP =2PW.
 
 And Pree PY,
 
@@ -6030,7 +6496,8 @@ ON THE SPHERE AND CYLINDER II. 71
 Now take any point M on AB, and through M draw QMK parallel to AC meeting the hyperbola in Q and CZ in K.
 Lastly, draw GqQR through Q parallel to AB meeting OF in G, the parabola in g, and HN in R.
 
-Then, since, by the property of the hyperbola, the rectangles GK, AF are equal, CMR is a straight line.
+Then, since, by the property of the hyperbola, the rectangles
+GK, AF are equal, CMR is a straight line.
 
 By the property of the parabola,
 
@@ -6045,7 +6512,8 @@ Therefore AM.MB’<CE.EL’'.AC ed OB.
 
 If AC. D< AO. OB’, there are two solutions because there will be two points of intersection between the parabola and the hyperbola.
 
-For, if we draw with vertex H# and axis HN a parabola whose parameter is equal to HZ, the parabola will pass through the point Q (see the last figure); and, since the parabola meets the diameter CF beyond Q, it must meet the hyperbola again (which has CF for its asymptote).
+For, if we draw with vertex H# and axis HN a parabola whose parameter is equal to HZ, the parabola will pass through the point Q (see the last figure); and, since the parabola meets the diameter CF beyond Q, it must meet the hyperbola again
+(which has CF for its asymptote).
 
 [If we put AB=a, BM=«a2, AC =c, and D=D’, the proportion
 
@@ -6062,7 +6530,8 @@ Thus the solution of the cubic equation and the conditions
 
 under which there are no positive solutions, or one, or two positive solutions are obtained by the use of the two conics.]
 
-[For the sake of completeness, and for their intrinsic interest, the solutions of the original problem in Prop. 4 given by Dionysodorus and Diocles are here appended.
+[For the sake of completeness, and for their intrinsic interest, the solutions of the original problem in Prop. 4 given by
+Dionysodorus and Diocles are here appended.
 
 Dionysodorus’ solution.
 
@@ -6079,7 +6548,8 @@ HATA = OF “RD.
 
 ON THE SPHERE AND CYLINDER II. 73
 
-and produce AH to K so that AS set Ay ATION ret eosens coves (a).
+and produce AH to K so that
+AS set Ay ATION ret eosens coves (a).
 
 With vertex #’, axis FA, and parameter equal to AH describe a parabola. This will pass through KX, by the equation (a).
 
@@ -6087,10 +6557,16 @@ Draw A’K’ parallel to dA and meeting the parabola in K’ ; and with A’F, 
 
 hyperbola passing through H. This hyperbola will meet the parabola at some point, as P, between K and Kk’.
 
-Draw PM perpendicular to AA’ meeting the great circle in B, B’, and from H, P draw HL, PR both parallel to AA’ and meeting A’K’ in L, # respectively.
-Then, by the property of the hyperbola, Tel = AN ae dy,
+Draw PM perpendicular to AA’ meeting the great circle in
+B, B’, and from H, P draw HL, PR both parallel to AA’ and
+meeting A’K’ in L, # respectively.
+Then, by the property of the hyperbola,
+Tel = AN ae dy,
 
-Le. PM. MA’= HAV AA’, or Eira eA A AM, and Dea aA Ale AMG, Also, by the property of the parabola, PM’ = FM. AH, Le. PM ee Meet eT AT, or PMA = Pie A
+Le. PM. MA’= HAV AA’, or Eira eA A AM, and Dea aA Ale AMG,
+Also, by the property of the parabola,
+PM’ = FM. AH,
+Le. PM ee Meet eT AT, or PMA = Pie A
 
 = AA”: A’M”, from above.
 
@@ -6108,7 +6584,8 @@ But (1) c(AA’), FA =the sphere. [I. 34]
 
 (2) c(A’M), FM can be proved equal to the segment of the sphere whose vertex is A’ and height A’M.
 
-For take G on AA’ produced such that GM:MA’'=FM: MA
+For take G on AA’ produced such that
+GM:MA’'=FM: MA
 
 =O0A+AM: AM.
 
@@ -6125,15 +6602,18 @@ Therefore
 so that c(A M), FM =c(BM), MG
 
 =the segment A’BB’.
-We have therefore, from the equation (8) above, (the sphere) : (segmt. A’BB’) = CE : ED,
+We have therefore, from the equation (8) above,
+(the sphere) : (segmt. A’BB’) = CE : ED,
 
 whence (segmt. ABB’): (segmt. A’BB’)=CD: DE.
 
 Diocles’ solution.
 
-Diocles starts, like Archimedes, from the property, proved in Prop. 2, that, if the plane of section cut a diameter AA’ of the sphere at right angles in M, and if H, H’ be taken on OA, OA’ produced respectively so that
+Diocles starts, like Archimedes, from the property, proved in
+Prop. 2, that, if the plane of section cut a diameter AA’ of the sphere at right angles in M, and if H, H’ be taken on OA, OA’ produced respectively so that
 
-OA’ + A'M: A'M=HM : MA, OA+AM:AM=H’'M: MA’, then the cones HBB’, H’BB’ are respectively equal to the segments ABB’, A’BB’,
+OA’ + A'M: A'M=HM : MA,
+OA+AM:AM=H’'M: MA’, then the cones HBB’, H’BB’ are respectively equal to the segments ABB’, A’BB’,
 
 ON THE SPHERE AND CYLINDER II. (iss
 
@@ -6151,13 +6631,16 @@ he proceeds to state the problem in the following form, slightly generalising it
 
 Gwen a straight line AA’, its extremities A, A’, a ratio 0: D, and another straight line as AK, to divide AA’ at M and to find two points H, H’ on A’A and AA’ produced respectively so that the following relations may hold simultaneously,
 
-CUD eM MELE ae be ee (a), pe Ae AM a A KAM Ue cones (8), TAC ACM aA KAM ln a. Se eee (y).
+CUD eM MELE ae be ee (a), pe Ae AM a A KAM Ue cones (8),
+TAC ACM aA KAM ln a. Se eee (y).
 
 Analysis.
 
 Suppose the problem solved and the points M, H, H’ all found.
 
-Place AK at right angles to AA’, and draw A’K’ parallel and equal to AK. Jom KM, K’M, and produce them to meet K’'A’, KA respectively in #, F. Join KK’, draw EG through E parallel to A’A meeting KF in G, and through M draw QM N parallel to AK meeting HG in Q and KK’ in N.
+Place AK at right angles to AA’, and draw A’K’ parallel and equal to AK. Jom KM, K’M, and produce them to meet
+K’'A’, KA respectively in #, F. Join KK’, draw EG through
+E parallel to A’A meeting KF in G, and through M draw QM N parallel to AK meeting HG in Q and KK’ in N.
 
 Now HA: AM=A’K : AM, by (8),
 
@@ -6171,14 +6654,20 @@ FA+AM: A’'K'+A’M=AM: A'M =AK+AM: HA’+ A’'M, by similar triangles.
 
 76 ARCHIMEDES
 
-Therefore (FA + AM).(BA'+ A’M)=(KA+ AM).(K'A'+ AM).
-Take AR along AH and A’R’ along A’H’ such that A= ARAL, Then, since FA + AM= HM, HA’ + A’M = ME’, we have AM. ME = RM Meese (8).
+Therefore
+(FA + AM).(BA'+ A’M)=(KA+ AM).(K'A'+ AM).
+Take AR along AH and A’R’ along A’H’ such that
+A= ARAL,
+Then, since FA + AM= HM, HA’ + A’M = ME’, we have
+AM. ME = RM Meese (8).
 
 (Thus, if R falls between A. and H, R’ falls on the side of dak remote from A’, and vice versa.)
 
 Now C: D=HM: MH’, by hypothesis, = HM.MH’: MH" = RM.MR’: MH”, by (8).
-Measure MV along MN so that MV=<A’M. Join A’V and produce it both ways. Draw RP, R’P’ perpendicular to RR’ meeting A’V produced in P, P’ respectively. Then, the angle MA'V being half a right angle, PP’ is given in position, and, since f, R’ are given, so are P, P’.
-And, by parallels, PeV ete =i Monk,
+Measure MV along MN so that MV=<A’M. Join A’V and produce it both ways. Draw RP, R’P’ perpendicular to RR’ meeting A’V produced in P, P’ respectively. Then, the angle
+MA'V being half a right angle, PP’ is given in position, and, since f, R’ are given, so are P, P’.
+And, by parallels,
+PeV ete =i Monk,
 
 ON THE SPHERE AND CYLINDER II. U7
 
@@ -6191,7 +6680,8 @@ And it was shown that
 
 RM. MR: MH? =C; D.
 
-Hence Ua NEC eal 1 Wo Meee Yay BY But MH’ = A'M + A’E= VM + MQ= QV.
+Hence Ua NEC eal 1 Wo Meee Yay BY
+But MH’ = A'M + A’E= VM + MQ= QV.
 
 Therefore QV? SPV .P’V =D: 2C, a given ratio:
 Thus, if we take a line p such that
@@ -6206,7 +6696,8 @@ Hence Q lies on an ellipse given in position.
 Again, since HK is a diagonal of the parallelogram GK’,
 GOON = AA CALKe
 
-If therefore a rectangular hyperbola be described with AG, KK’ as asymptotes and passing through A’, it will also pass through Q.
+If therefore a rectangular hyperbola be described with AG,
+KK’ as asymptotes and passing through A’, it will also pass through Q.
 
 Hence Q lies on a given rectangular hyperbola.
 
@@ -6233,28 +6724,38 @@ Make AR (measured along A’A produced) and A’R’
 
 (measured along AA’ produced) each equal to AK, and through R, R’ draw perpendiculars to RR’.
 
-Then through A’ draw PP’ making an angle (A A’P) with AA’ equal to half a right angle and meeting the perpendiculars just drawn in P, P’ respectively.
+Then through A’ draw PP’ making an angle (A A’P) with
+AA’ equal to half a right angle and meeting the perpendiculars just drawn in P, P’ respectively.
 
-Take a length p such that DEC =) Ll.
+Take a length p such that
+DEC =) Ll.
 
 and with PP’ as diameter and p as the corresponding parameter describe an ellipse such that the ordinates to PP’ are inclined to it at an angle equal to AA’P, ie. are parallel to AK.
 
 With asymptotes KA, KK’ draw a rectangular hyperbola passing through A’.
 
-Let the hyperbola and ellipse meet in Q, and from Q draw QMVN perpendicular to AA’ meeting AA’ in M, PP’ in V and KK'in N. Also draw GQE parallel to A.A’ meeting AK, A’K’ respectively in G, £.
+Let the hyperbola and ellipse meet in Q, and from Q draw
+QMVN perpendicular to AA’ meeting AA’ in M, PP’ in V
+and KK'in N. Also draw GQE parallel to A.A’ meeting AK,
+A’K’ respectively in G, £.
 
 Produce KA, K’M to meet in F.
-Then, from the property of the hyperbola, GO RON ea AAs AR and, since these rectangles are equal, HME is a straight line.
+Then, from the property of the hyperbola,
+GO RON ea AAs AR
+and, since these rectangles are equal, HME is a straight line.
 
 Measure AH along AR equal to AF, and A’H’ along A’R’ equal to A’E.
 
-From the property of the ellipse, OVS PV ae Vener Pr: =D :;20¢.
+From the property of the ellipse,
+OVS PV ae Vener Pr:
+=D :;20¢.
 
 * Here too the Greek text repeats the same error as that noted on 18 ihe
 
 ON THE SPHERE AND CYLINDER II. 79
 
-And, by parallels, PVAPVsRM RM;
+And, by parallels,
+PVAPVsRM RM;
 or PVE Cee Pa RM MR ie i.
 while P’V?=2R’M’, since the angle RA’P is half a right
 
@@ -6264,9 +6765,12 @@ Therefore EY oe Vie DR Mea whence OV? 22hM. MR = De 2C.
 But QV=EA'+ A’M= MA’.
 
 Therefore PAM MS = CoD.
-Again, by similar triangles, FA+AM:k’'A'’+A’M=AM:A'M =KA+AM: EA’ +A'M.
-Therefore (FA +AM).(BA’+ A'M) =(KA+AM).(K'A'+A’'N) or HM MiIP=RM.MR’.
-It follows that AMI ME © MH? = 2D, or EM OULD ce Ce) eee teas cere (a).
+Again, by similar triangles,
+FA+AM:k’'A'’+A’M=AM:A'M =KA+AM: EA’ +A'M.
+Therefore
+(FA +AM).(BA’+ A'M) =(KA+AM).(K'A'+A’'N) or HM MiIP=RM.MR’.
+It follows that
+AMI ME © MH? = 2D, or EM OULD ce Ce) eee teas cere (a).
 Also HA? AM= FA AM;
 = A’k’: A’M, by similar
 
@@ -6290,7 +6794,8 @@ Analysis. Suppose the problem solved, and let def be the required segment, d bei
 
 aq’
 
-Let M, G,g be the points where BB’, EF, ef are bisected at right angles by AA’, DD’, dd’ respectively, and produce OA, CD, cd respectively to H, K, k, so that
+Let M, G,g be the points where BB’, EF, ef are bisected at right angles by AA’, DD’, dd’ respectively, and produce OA,
+CD, cd respectively to H, K, k, so that
 
 OA'+ A'’M: A’/M=HM:MA
 CDE D'G = D'G=KG~ GD | :
@@ -6300,7 +6805,9 @@ same bases as the respective segments. The cones will then be equal to the segme
 
 Therefore, by hypothesis, the cone HBB’ =the cone kef,
 
-ON THE SPHERE AND CYLINDER II. 81 Hence (circle on diameter BB’) : (circle on diameter ef )=kg : HM, so that Beep te kg Ma ries, 58 (1).
+ON THE SPHERE AND CYLINDER II. 81
+Hence
+(circle on diameter BB’) : (circle on diameter ef )=kg : HM, so that Beep te kg Ma ries, 58 (1).
 
 But, since the segments DEF, def are similar, so are the cones KEF, kef.
 
@@ -6326,7 +6833,8 @@ Take H, K in the same way as before, and construct the
 
 cones HBB’, KEF, which are therefore equal to the respective segments ABB’, DEF.
 
-Let R be a straight line such that KG: EF=HM -h, and between BB’, R take two mean proportionals ef, S.
+Let R be a straight line such that
+KG: EF=HM -h, and between BB’, R take two mean proportionals ef, S.
 
 On ef as base describe a segment of a circle with vertex d and similar to the segment of a circle DHF. Complete the circle, and let dd’ be the diameter through d, and ¢ the centre.
 Conceive a sphere constructed of which def is a great circle, and through ef draw a plane at right angles to dd’.
@@ -6340,9 +6848,11 @@ For the segments DEF, def of the spheres are similar, like the circular segments
 Produce cd to k so that cd’+d'g:d'g=kq: gd.
 The cones KEF, kef are then similar.
 Therefore kg: ef =KG: EF=HM: Rk, whence kg: HM =ef: R.
-But, since BB’, ef, S, R are in continued proportion, DBP ef 2 = DB OS
+But, since BB’, ef, S, R are in continued proportion,
+DBP ef 2 = DB OS
 =f
-=ko 2 HM, Thus the bases of the cones HBB’, kef are reciprocally proportional to their heights. The cones are therefore equal,
+=ko 2 HM,
+Thus the bases of the cones HBB’, kef are reciprocally proportional to their heights. The cones are therefore equal,
 
 and def is the segment required, being equal in volume to the cone hef. [Prop. 2]
 
@@ -6350,7 +6860,8 @@ Proposition 6. (Problem.)
 
 Given two segments of spheres, to find a third segment of a sphere sumilar to one of the gwen segments and having its surface equal to that of the other.
 
-Let ABB’ be the segment to whose surface the surface of the required segment is to be equal, A BA’B’ the great circle whose plane cuts the plane of the base of the segment ABB’ at right angles in BB’, Let AA’ be the diameter which bisects BB’ at right angles.
+Let ABB’ be the segment to whose surface the surface of the required segment is to be equal, A BA’B’ the great circle whose plane cuts the plane of the base of the segment ABB’ at right angles in BB’, Let AA’ be the diameter which bisects
+BB’ at right angles.
 
 Let DEF be the segment to which the required segment is to be similar, DE'D’F the great circle cutting the base of the segment at right angles in HF. Let DD’ be the diameter bisecting HF at right angles in G.
 
@@ -6374,7 +6885,8 @@ whence ad. df= DD. DF, or Cad2AB= DD DF,
 But AB, D'D, DF are all given;
 therefore d’d is given.
 Accordingly the synthesis is as follows.
-Take d’d such that DORI SHES VET DES 00 ee NAE DOP COA Ch:
+Take d’d such that
+DORI SHES VET DES 00 ee NAE DOP COA Ch:
 
 Describe a circle on d’d as diameter, and conceive a sphere constructed of which this circle is a great circle.
 
@@ -6403,7 +6915,8 @@ It is required to draw a plane at right angles to AA’ cutting off a segment, a
 
 Analysis.
 
-Suppose the problem solved, and let the plane of section cut the plane of the great circle in BB’, and the diameter AA’ in M. Let O be the centre of the sphere.
+Suppose the problem solved, and let the plane of section cut the plane of the great circle in BB’, and the diameter
+AA’ in M. Let O be the centre of the sphere.
 
 nn
 
@@ -6417,11 +6930,13 @@ Thus the cone HBB’ is equal to the segment ABB’. [Prop. 2]
 
 Therefore the given ratio must be equal to the ratio of the cone HBB’ to the cone ABB’, ve. to the ratio HM : MA.
 
-Hence the ratio OA’+ A’M: A’M is given; and therefore A’M is given.
+Hence the ratio OA’+ A’M: A’M is given; and therefore
+A’M is given.
 
 Srtopramos.
 
-Now ' OA’: A’M > OA': A'A, so that OA’+ A’M: A’M>O0A'’4+A'’A:A'A Sess
+Now ' OA’: A’M > OA': A'A, so that OA’+ A’M: A’M>O0A'’4+A'’A:A'A
+Sess
 
 Thus, in order that a solution may be possible, tt is a
 necessary condition that the given ratio must be greater than
@@ -6433,7 +6948,8 @@ Let AA’ be a diameter of a great circle of the sphere, O the centre.
 
 Take a line DE, and a point F on it, such that DH: EF is equal to the given ratio, being greater than 3: 2.
 
-Now, since OA AAs AA = 3.2 2, DE: EF > OA'+A’A: A’A,
+Now, since OA AAs AA = 3.2 2,
+DE: EF > OA'+A’A: A’A,
 
 so that DEVEE>O0A: AA.
 Hence a point M can be found on AA’ such that
@@ -6462,11 +6978,13 @@ Join A’B, AB.
 
 As usual, take H on OA produced, and H’ on OA’ produced, so that
 
-OA’ + A'M: A'M = AM : MA... .ccecerees: CL), OA+AM:AM = A’M: MA’.........:... (2), and conceive cones drawn each with the same base as the two segments and with apices H, H’ respectively. The cones are
+OA’ + A'M: A'M = AM : MA... .ccecerees: CL),
+OA+AM:AM = A’M: MA’.........:... (2), and conceive cones drawn each with the same base as the two segments and with apices H, H’ respectively. The cones are
 
 then respectively equal to the segments [Prop. 2], and they are in the ratio of their heights HM, H’M.
 
-Also (surface of A’ BB’): (surface of ABB’) = A’B?: AB? [I. 42, 43] = AM AM.
+Also
+(surface of A’ BB’): (surface of ABB’) = A’B?: AB? [I. 42, 43] = AM AM.
 * This is expressed in Archimedes’ phrase by saying that the greater seg-
 ment has to the lesser a ratio “less than the duplicate (SurAdovov) of that which
 
@@ -6474,10 +6992,14 @@ the surface of the greater segment has to the surface of the lesser, but greater
 
 ON THE SPHERE AND CYLINDER II. 87
 
-We have therefore to prove (a) that H'M : MH < A'M’ : MA’, (b) that A’M: MH > A’'M}: MA}.
-(a) From (2) above, A’M: AM=H'M:0A+AM =H’ A’: OA’, since OA = O04".
+We have therefore to prove
+(a) that H'M : MH < A'M’ : MA’,
+(b) that A’M: MH > A’'M}: MA}.
+(a) From (2) above,
+A’M: AM=H'M:0A+AM =H’ A’: OA’, since OA = O04".
 
-Since A’M> AM, H’'A'>OA’; therefore, if we take K on H’A’ so that OA’=A’K, K will fall between H’ and A’.
+Since A’M> AM, H’'A'>OA’; therefore, if we take K on
+H’A’ so that OA’=A’K, K will fall between H’ and A’.
 
 And, by (1), AM AM = 1M MH,
 
@@ -6485,11 +7007,18 @@ Thus KM: MH =H'A’: A'K, since A'K = 04’,
 > H’M : MK.
 Therefore H’/M.MH< KM’.
 
-It follows that A’M.MH : MH’?< KM’: MH’, or A’M: MH <KM’: MH’ < AMNTAMesby (LD:
-(ie omee OAC 0 A) AM.MA <A 0:04;
+It follows that
+A’M.MH : MH’?< KM’: MH’, or A’M: MH <KM’: MH’ < AMNTAMesby (LD:
+(ie omee OAC 0 A)
+AM.MA <A 0:04;
 or AlIMesOAL< OA AM < H'A’: A’'M, by means of (2).
-Therefore A’M’< H’A’. OA’ He AG, Aye Take a point NV on A’A such that AgNe eA Ah Thus AeA, Keel NG AIS ae eb ae escent (3).
-Also He All (Nizer A Ne ATS and, componendo, HONG: ASN =a BA’ K, whence A'N*?: A'K*=H'N’: NK’.
+Therefore A’M’< H’A’. OA’
+He AG, Aye
+Take a point NV on A’A such that
+AgNe eA Ah
+Thus AeA, Keel NG AIS ae eb ae escent (3).
+Also He All (Nizer A Ne ATS and, componendo,
+HONG: ASN =a BA’ K, whence A'N*?: A'K*=H'N’: NK’.
 
 88 ARCHIMEDES
 Therefore, by (3),
@@ -6503,7 +7032,8 @@ Therefore H’M’?: MK’?>H'A’: A’K = HAS OA:
 >KM: MH.
 Hence $H’M’: MH’=(H’'M’: MK’). (KM: MH?)
 > (KM : MH).(KM’: MH”).
-It follows that H'M: MH > KM? : MH?
+It follows that
+H'M: MH > KM? : MH?
 > AM? : AM}, by (1).
 
 [The text of Archimedes adds an alternative proof of this proposition, which is here omitted because it is in fact neither clearer nor shorter than the above. ]
@@ -6520,30 +7050,39 @@ ON THE SPHERE AND CYLINDER II. 89
 
 Suppose the surfaces of the segment ABB’ and of the hemisphere DEE’ to be equal.
 
-Since the surfaces are equal, AB = DE. [I. 42, 43] Now, in Fig.1, AB’>2AM? and <2A0’, and, in Fig. 2, AB’? <2AM’ and >2A0’.
-Hence, if R be taken on AA’ such that Ah*=+AB* FR will fall between O and M.
+Since the surfaces are equal, AB = DE. [I. 42, 43]
+Now, in Fig.1, AB’>2AM? and <2A0’,
+and, in Fig. 2, AB’? <2AM’ and >2A0’.
+Hence, if R be taken on AA’ such that
+Ah*=+AB*
+FR will fall between O and M.
 Also, since AB?= DE’, AR=CD.
 
-Produce OA’ to K so that OA’ = A’K, and produce A’A to H so that ahora Mi ASLAM:
+Produce OA’ to K so that OA’ = A’K, and produce A’A to
+H so that ahora Mi ASLAM:
 
 or, componendo, A’K+A’M: A'M=HM: MA............ (1).
 
 Thus the cone HBB’ is equal to the segment ABB’.
 [Prop. 2]
 
-Again, produce CD to F so that CD= DF, and the cone FEE’ will be equal to the hemisphere DEE’. [Prop. 2]
+Again, produce CD to F so that CD= DF, and the cone
+FEE’ will be equal to the hemisphere DEE’. [Prop. 2]
 
 Now AR,RA’>AM.MA’, and Ah =sAb =,AMOAA = AM. AK,
 
 90 ARCHIMEDES
 
-Hence AR.RA’+RA’?>AM.MA’+ AM. A’K, or AA’,.AR>AM.MK
+Hence
+AR.RA’+RA’?>AM.MA’+ AM. A’K, or AA’,.AR>AM.MK
 > HM .A'M, by (1).
 Therefore AA’: A’M>HM: AR,
 
-or AB*: BM? > HM: AR, 1.€. AR’?: BM’ >HM: 2AR, since AB? =2A4 R?, SHAM Cr
+or AB*: BM? > HM: AR, 1.€. AR’?: BM’ >HM: 2AR, since AB? =2A4 R?,
+SHAM Cr
 
-Thus, since AR = CD, or CE, (circle on diam. HZ’) : (circle on diam. BB’)> HM: CF.
+Thus, since AR = CD, or CE,
+(circle on diam. HZ’) : (circle on diam. BB’)> HM: CF.
 Tt follows that
 
 (the cone FEE’) > (the cone HBB’),
@@ -6585,11 +7124,13 @@ Circumscribe a square, and let two adjacent sides, touching the circle in Z, H, 
 Then the angle TAG is a right angle.
 Therefore LG > GA ene ak
 
-It follows that the triangle FTG is greater than half the area TEAH.
+It follows that the triangle FTG is greater than half the area
+TEAH.
 
 Sunilarly, if the are AH be bisected and the tangent at the point of bisection be drawn, it will cut off from the area GAH more than one-half.
 
-Thus, by continuing the process, we shall ultimately arrive at a circumscribed polygon such that the spaces intercepted between it and the circle are together less than the excess of K over the area of the circle.
+Thus, by continuing the process, we shall ultimately arrive at a circumscribed polygon such that the spaces intercepted between it and the circle are together less than the excess of
+K over the area of the circle.
 
 Thus the area of the polygon will be less than K.
 
@@ -6618,10 +7159,15 @@ I. Let AB be the diameter of any circle, O its centre, AC the tangent at A; and 
 
 94 ARCHIMEDES
 
-Then OA - AC [Eno > 265357. eee (1), and OC 2 CA [= 22 1) =3002103 re care (2).
-First, draw OD bisecting the angle AOC and meeting AC in D.
-Now CO! OA=CD SDA; [Eucl. VI. 3] so that [CO+0A:O0A=CA: DA, or] C0+0A:CA=O0A: AD.
-Therefore [by (1) and (2)] OA PAD SUI LSS ac asrecenae a (3).
+Then OA - AC [Eno > 265357. eee (1),
+and OC 2 CA [= 22 1) =3002103 re care (2).
+First, draw OD bisecting the angle AOC and meeting AC
+in D.
+Now CO! OA=CD SDA; [Eucl. VI. 3]
+so that [CO+0A:O0A=CA: DA, or]
+C0+0A:CA=O0A: AD.
+Therefore [by (1) and (2)]
+OA PAD SUI LSS ac asrecenae a (3).
 Hence OD* 4A D*(=(OA- EAD) AD
 > (571? + 158%) : 1537]
 > 349450 : 23409,
@@ -6630,19 +7176,22 @@ so that ODE DAS OTe U3 eamcuars ees eee (4).
 mi>on m
 
 Secondly, let OF bisect the angle AOD, meeting AD in LE.
-[Then DO 0A = DE EA, so that DO+0A:DA=0A: AE] Therefore OA : AH [>(591$+571) : 158, by (3) and (4)]
+[Then DO 0A = DE EA, so that DO+0A:DA=0A: AE]
+Therefore OA : AH [>(591$+571) : 158, by (3) and (4)]
 > L1G 268 ae ee ee (5).
 
 MEASUREMENT OF A CIRCLE. 95
 
-[It follows that OE? ; BA* > {(11624)? + 153%} : 153°
+[It follows that
+OE? ; BA* > {(11624)? + 153%} : 153°
 > (135053483 + 23409) ; 23409
 > 1873894383 : 23409. ]
 Thus OLS BA SUG LEGS aisvcruns crews sty (6).
 
 Thirdly, let OF bisect the angle AO# and meet AF in F.
 
-We thus obtain the result [corresponding to (3) and (5) above] that OA : AF [> (11623 + 11724) : 153]
+We thus obtain the result [corresponding to (3) and (5) above] that
+OA : AF [> (11623 + 11724) : 153]
 
 SPOTS Ne. (7).
 [Therefore OF”: FA’ > {(23344)? + 1537} : 153?
@@ -6658,12 +7207,14 @@ OA : AG [> (23344 + 23394) : 153, by means of (7) and (8)]
 Now the angle AOC, which is one-third of a night angle, has been bisected four times, and it follows that
 
 ZAOG= x (a right angle).
-Make the angle AOH on the other side of OA equal to the angle AOG, and let GA produced meet OH in H.
+Make the angle AOH on the other side of OA equal to the
+angle AOG, and let GA produced meet OH in H.
 Then Z GOH = 3; (a right angle).
 
 Thus GH is one side of a regular polygon of 96 sides circumscribed to the given circle.
 
-And, since OA : AG > 46734 : 153, while apb=204. G4.=24G, it follows that AB : (perimeter of polygon of 96 sides) [> 46734 : 153 x 96]
+And, since OA : AG > 46734 : 153, while apb=204. G4.=24G, it follows that
+AB : (perimeter of polygon of 96 sides) [> 46734 : 153 x 96]
 > 46734 : 14688.
 
 96 ARCHIMEDES
@@ -6688,7 +7239,9 @@ It follows that the triangles ADB, [ACd], BDd are similar.
 
 But
 
-O° A Therefore AD: DB=BD: Dd [= AC: Cd] = Abe bd [Eucl. VI. 3] =AB+AC: Bd+Cd
+O° A
+Therefore AD: DB=BD: Dd
+[= AC: Cd] = Abe bd [Eucl. VI. 3] =AB+AC: Bd+Cd
 
 =AB+AC: BO or BA+AC:BC=AD: DB.
 
@@ -6697,11 +7250,13 @@ MEASUREMENT OF A CIRCLE. 97
 [But AC : CB<1351 : 780, from above, while BAe = Or] = 1560 : 780.]
 Therefore ADORED 7.9 VA GS SOM ace ke GLY:
 [Hence AB’: BD’ < (2911? + 780°) : 780?
-< 9082321 : 608400. ] Thus ABS BD Z30loPN7 80 see eae (2).
+< 9082321 : 608400. ]
+Thus ABS BD Z30loPN7 80 see eae (2).
 
 Secondly, let AE bisect the angle BAD, meeting the circle in £; and let BE be joined.
 
-Then we prove, in the same way as before, that AF: EB[=BA+AD: BD < (30132 + 2911) : 780, by (1) and (2)] < 59243 : 780 < 59242 x 4 : 780 x +5 cae or egy 4. anaes Sang ty ete (3).
+Then we prove, in the same way as before, that
+AF: EB[=BA+AD: BD < (30132 + 2911) : 780, by (1) and (2)] < 59243 : 780 < 59242 x 4 : 780 x +5 cae or egy 4. anaes Sang ty ete (3).
 [Hence AB’: BE? < (1823? + 240°) : 240?
 < 3380929 : 57600.]
 
@@ -6711,7 +7266,8 @@ Thirdly, let AF bisect the angle BALE, meeting the circle in F,
 Thus AF: FB[=BA+AE: BE
 
 < 36612, : 240, by (3) and (4)] < 3661.4 x 41: 240 x Ht <a OOT GOO st eee tae meee ey:
-[It follows that AB’*: BF’ < (1007? + 667) : 66" < 1018405 : 4356.]
+[It follows that
+AB’*: BF’ < (1007? + 667) : 66" < 1018405 : 4356.]
 
 Therefore FARE ea Merce OO 0452, OO cto en antes ee scores (6).
 Fourthly, \et the angle BAF be bisected by AG meeting the circle in G.
@@ -6726,9 +7282,11 @@ Then AG: GB[=BA+AF: BF]
 Therefore AB BG =< 20114 2.66;
 whence BEEVAB > 66 201Tde.. ccceseme sen ee (H);
 [Now the angle BAG which is the result of the fourth bisection of the angle BAC, or of one-third of a right angle, is equal to one-fortyeighth of a right angle.
-Thus the angle subtended by BG at the centre is 34 (a right angle),.]
+Thus the angle subtended by BG at the centre is
+34 (a right angle),.]
 Therefore BG is a side of a regular inscribed polygon of 96 sides.
-It follows from (7) that (perimeter of polygon) : AB [> 96 x 66 : 20171]
+It follows from (7) that
+(perimeter of polygon) : AB [> 96 x 66 : 20171]
 > 6336 : 20174.
 6336
 20174
@@ -6763,7 +7321,8 @@ Univ. of Arizona Library
 
 100 ARCHIMEDES
 
-return to the position from which it started, the figure comprehended by the section of the right-angled cone is called a rightangled conoid, and the diameter which has remained fixed is called its axis, while its vertex is the point in which the axis meets (@mrterav) the surface of the conoid. And if a plane touch the right-angled conoid, and another plane drawn parallel to the tangent plane cut off a segment of the conoid, the base of the segment cut off is defined as the portion intercepted by the section of the conoid on the cutting plane, the vertex [of the segment] as the point in which the first plane touches the conoid, and the axis [of the segment] as the portion cut off within the segment from the line drawn through the vertex of the segment parallel to the axis of the conoid.
+return to the position from which it started, the figure comprehended by the section of the right-angled cone is called a rightangled conoid, and the diameter which has remained fixed is called its axis, while its vertex is the point in which the axis meets (@mrterav) the surface of the conoid. And if a plane touch the right-angled conoid, and another plane drawn parallel to the tangent plane cut off a segment of the conoid, the base of the segment cut off is defined as the portion intercepted by the section of the conoid on the cutting plane, the vertex
+[of the segment] as the point in which the first plane touches the conoid, and the axis [of the segment] as the portion cut off within the segment from the line drawn through the vertex of the segment parallel to the axis of the conoid.
 
 The questions propounded for consideration were
 
@@ -6783,7 +7342,8 @@ The following questions are propounded for consideration,
 
 (1) why, if a segment be cut off from the obtuse-angled conoid by a plane at right angles to the axis, the segment so cut off has to the cone which has the same base as the segment and the same axis the ratio which the line equal to the sum of the axis of the segment and three times the line adjacent to the axis bears to the line equal to the sum of the axis of the segment and twice the line adjacent to the axis, and
 
-(2) why, if a segment of the obtuse-angled conoid be cut off by a plane not at right angles to the axis, the segment so cut off will bear to the figure which has the same base as the segment and the same axis, being a segment of a cone* (amotpapma Kevov), the ratio which the line equal to the sum of the axis of the segment and three times the line adjacent to the axis bears to the line equal to the sum of the axis of the segment and twice the line adjacent to the axis.
+(2) why, if a segment of the obtuse-angled conoid be cut off by a plane not at right angles to the axis, the segment so cut off will bear to the figure which has the same base as the segment and the same axis, being a segment of a cone*
+(amotpapma Kevov), the ratio which the line equal to the sum of the axis of the segment and three times the line adjacent to the axis bears to the line equal to the sum of the axis of the segment and twice the line adjacent to the axis.
 
 * A segment of a cone is defined later (p. 104).
 
@@ -6816,7 +7376,8 @@ Such, for example, are the theorems
 
 spheroidal figures and conoids have to one another the triplicate ratio of their axes, and
 
-(2) that in equal spheroidal figures the squares on the ‘diameters’ are reciprocally proportional to the axes, and, if in spheroidal figures the squares on the ‘ diameters’ are reciprocally proportional to the axes, the spheroids are equal,
+(2) that in equal spheroidal figures the squares on the
+‘diameters’ are reciprocally proportional to the axes, and, if in spheroidal figures the squares on the ‘ diameters’ are reciprocally proportional to the axes, the spheroids are equal,
 
 Such also is the problem, From a given spheroidal figure or conoid to cut off a segment by a plane drawn parallel to a given plane so that the segment cut off is equal to a given cone or cylinder or to a given sphere.
 
@@ -6838,7 +7399,8 @@ Lemma.
 If in an ascending arithmetical progression consisting of the magnitudes A,, As, ... An the common difference be equai to the least term A,, then
 
 n.An<2(A,+A.+...+A,), and >2(A,+A,+...+ An).
-[The proof of this is given incidentally in the treatise On Spirals, Prop. 11. By placing lines side by side to represent the terms of the progression and then producing each so as to
+[The proof of this is given incidentally in the treatise On
+Spirals, Prop. 11. By placing lines side by side to represent the terms of the progression and then producing each so as to
 
 make it equal to the greatest term, Archimedes gives the equivalent of the following proof.
 
@@ -6861,7 +7423,10 @@ If A,, B,, C,,...K, and A,, B,, C,,...K, be two serves of magnitudes such that
 
 106 ARCHIMEDES
 
-and 1f-A,, By, C,,%3. Ke-and A Bi Uj. de, be two other series such that A Apa A (8) Be bya be be and so on J oe Ee ;
+and 1f-A,, By, C,,%3. Ke-and A Bi Uj. de, be two other series
+such that
+A Apa A (8)
+Be bya be be and so on J oe Ee ;
 
 then (A, +B,+0,+...+K)):(Ast+ B+ +... + Ks) =(A,+B,4+C,+...+Ks):(Ast Bit... + Ky).
 
@@ -6873,11 +7438,17 @@ and A, Be =A b,,
 
 while Be Be b. oe
 
-we have, ex aequaln, Ae? By = Apis i Gy Sunilarly BC, = B,2C,, and s0,0n
+we have, ex aequaln, Ae? By = Apis i Gy
+Sunilarly BC, = B,2C,, and s0,0n
 
-Again, it follows from equations (a) that A AG a) Be Bee Com Ce maa.
-Therefore A,:A,=(4,4+B,+0,+...4+ K)):(4,+ B+... + A), or (4,4+ 8,4+0,+...+ K)):4,=(4,4+ B+ C, 4+... + Ke): Ao; and Ari Aca Ano As while from equations (y) it follows in like manner that A;:(A4;+B;+0;+...+ Ks)=Ay:(A,+ Bp + OC, +... + Ky).
-By the last three equations, ew aequali, (4,+ 8, +C,+...+K)):(4,+ B+ C+... +K;) =(A,+ B+ C,+...4+ K,):(A,4+B,4+0,+...4+ K,).
+Again, it follows from equations (a) that
+A AG a) Be Bee Com Ce maa.
+Therefore
+A,:A,=(4,4+B,+0,+...4+ K)):(4,+ B+... + A), or (4,4+ 8,4+0,+...+ K)):4,=(4,4+ B+ C, 4+... + Ke): Ao; and Ari Aca Ano As while from equations (y) it follows in like manner that
+A;:(A4;+B;+0;+...+ Ks)=Ay:(A,+ Bp + OC, +... + Ky).
+By the last three equations, ew aequali,
+(4,+ 8, +C,+...+K)):(4,+ B+ C+... +K;)
+=(A,+ B+ C,+...4+ K,):(A,4+B,4+0,+...4+ K,).
 Cor. If any terms in the third and fourth series corresponding to terms in the first and second be left out, the
 
 result is the same. For example, if the last terms K;, K, are absent,
@@ -6903,7 +7474,9 @@ An An 4A,.-2 Ag Ae Ai
 
 Let the lines 4,, A,4, An, ..-4, be placed in a row from left to right. Produce An, An», ...A, until they are each equal to A,, so that the parts produced are respectively equalitocds Alf A.
 
-Taking each line successively, we have 2A,2°=2A,?, (At A) = A Ae 2 AS Aa, (Ay ray eaeAs tA et AG An
+Taking each line successively, we have 2A,2°=2A,?,
+(At A) = A Ae 2 AS Aa,
+(Ay ray eaeAs tA et AG An
 
 Pome meee ee eee ers et ee seseru serene seeeesreeseseees
 
@@ -6911,12 +7484,16 @@ Pome meee ee eee ers et ee seseru serene seeeesreeseseees
 
 108 ARCHIMEDES
 
-And, by addition, (n+1)A,?=2(AP+ AP +... + An’) 4D Ay Aya + tags Ag ab ce Pp oA Therefore, in order to obtain the required result, we have to prove that 2(A,. An +Azg. Anot-.-tAna-4)+Ai(A14+A,+Agt... +An) Fay ees Sis gee Sr yr le andad A Set: (a).
+And, by addition,
+(n+1)A,?=2(AP+ AP +... + An’) 4D Ay Aya + tags Ag ab ce Pp oA
+Therefore, in order to obtain the required result, we have to prove that 2(A,. An +Azg. Anot-.-tAna-4)+Ai(A14+A,+Agt... +An)
+Fay ees Sis gee Sr yr le andad A Set: (a).
 Now 2A,. An .=A,.4An_-», because A,=2A,, 2A,.An3=A,.6An_3, because A; = 3A,,
 
 Seow meee ea erer ee rereeeeeeeses
 
-ZA ey PA Ae 2 (= bee It follows that 2(A,.An1~+Ay.Anot...+An1-A1)+Ai(A, + Aot+... + An) = A,{An+3An 1+ 5An t+... +(2n—1) Aj}.
+ZA ey PA Ae 2 (= bee
+It follows that 2(A,.An1~+Ay.Anot...+An1-A1)+Ai(A, + Aot+... + An) = A,{An+3An 1+ 5An t+... +(2n—1) Aj}.
 And this last expression can be proved to be equal to
 | AeA oro Ane
 
@@ -6928,13 +7505,16 @@ Hor 4) = A, A,)
 
 because (n —1) An = An + Ai
 
-ees tera ees hs FP US OO DHOSOaE shah ade aad
+ees tera ees hs
+FP US OO DHOSOaE shah ade aad
 
 Similarly A*,, = A,{An++2(Ano+ Ans+... +A},
 
 COOP e merce essere seeseresece
 
-A,’ = A,(A, + 24,), Ay Sms whence, by addition, A? +A,’+ A?+...+4,?
+A,’ = A,(A, + 24,),
+Ay Sms whence, by addition,
+A? +A,’+ A?+...+4,?
 = A,{|An+38An.+5An. +... +(Qn—1)Aj}.
 
 ON CONOIDS AND SPHEROIDS. 109
@@ -6942,9 +7522,14 @@ ON CONOIDS AND SPHEROIDS. 109
 Thus the equation marked (a) above is true; and it follows that
 
 (n+1)A,?+4,(4, +4, + Ast... + An) =3(AP4+ AP 4+...+4,).
-Cor. 1. From this it 1s evrdent that Nein <O(Ay bAy aos PAG) cosccscsstes (1).
-Also Ay =A, {Ant 2(AnitAnot...+A,)}, as above, so that A,’ >A,(A,+4An,it+...+A)), and therefore An’ +A,(A,4+ 4,+...+4n)< 24)’.
-It follows from the proposition that Were 8 (Aa cA ce mtgi TREO yan) coer nce ua eee (2).
+Cor. 1. From this it 1s evrdent that
+Nein <O(Ay bAy aos PAG) cosccscsstes (1).
+Also Ay =A, {Ant 2(AnitAnot...+A,)}, as above,
+so that A,’ >A,(A,+4An,it+...+A)),
+and therefore
+An’ +A,(A,4+ 4,+...+4n)< 24)’.
+It follows from the proposition that
+Were 8 (Aa cA ce mtgi TREO yan) coer nce ua eee (2).
 Cor. 2. All these results will hold if we substitute similar
 
 Jigures for squares on all the lines; for similar figures are in the duplicate ratio of their sides.
@@ -6976,7 +7561,8 @@ then ne Ay? (Ay+ dat on + An) < (tne): (S45),
 and nyt (Apt Ag+ oo + Ana) > (a+ ma): (54+).
 
 For, by the Lemma immediately preceding Prop. 1, n.ann<2(ar+a.2e#+...+a.n2), and >2(an+a.204+...+a.n—12).
-Also, by the Lemma preceding this proposition, n.(nty <3 {a + (2x)? + (Ba) + ... + (na)"} and Sg 4. (2a) een el Hence an’a  n(nx)? i a a a ee [((aw 4- x") + {a. 2a 4 (2x)"} +... + fa. nx +(ne)}], and
+Also, by the Lemma preceding this proposition, n.(nty <3 {a + (2x)? + (Ba) + ... + (na)"} and Sg 4. (2a) een el
+Hence an’a  n(nx)? i a a a ee [((aw 4- x") + {a. 2a 4 (2x)"} +... + fa. nx +(ne)}], and
 > [(aw + a”) + fa. Qe + (20)"}+...4+ fa.n-lvt(n—12)}],
 OTe EN)
 
@@ -6999,9 +7585,11 @@ ON CONOIDS AND SPHEROIDS. 111
 
 Proposition 3.
 
-(1) Jf TP, TP’ be two tangents to any conic meeting in T, and uf Qq, Q’q be any two chords parallel respectively to TP, TP’ and meeting in O, then
+(1) Jf TP, TP’ be two tangents to any conic meeting in T, and uf Qq, Q’q be any two chords parallel respectively to TP,
+TP’ and meeting in O, then
 
-QO70G>. 0 0. Og=TP*: FP™ “ And this is proved in the elements of conics*.”
+QO70G>. 0 0. Og=TP*: FP™
+“ And this is proved in the elements of conics*.”
 
 (2) If QQ’ bea chord of a parabola bisected in V by the diameter PV, and if PV be of constant length, then the areas of
 
@@ -7051,13 +7639,15 @@ where p is the parameter of the ordinates to PV.
 Let QQ’ meet the axis in O, and let QM, Q’M’, PN be ordinates to the axis.
 
 Then AM: AM’=QM?: Q'M?=0M?: OM”, whence AM: MM’=O0OM?: OM?- OM” =O0M?:(OM-OM'). MM’, so that OM?=AM.(OM-OM’).
-That is to say, (AM - AO)?=AM.(AM+AM'-240), or AO?=AM.AM’, And, since QM?=p,.4M, and Q’M”"?=p,. AM’, it foliows that OMe SMM 1p Ais cane ae te co ee ae ee (a).
+That is to say, (AM - AO)?=AM.(AM+AM'-240), or AO?=AM.AM’,
+And, since QM?=p,.4M, and Q’M”"?=p,. AM’, it foliows that OMe SMM 1p Ais cane ae te co ee ae ee (a).
 Now QV2: QD2=QP?: ae)
 
 = M—-Q'M'\?
 =Q) >: (eee) +QM.Q’M’
 
-=QV?:(PN?+ QM. Q'M’) =p.PV:py.(AN+4A0), by (a).
+=QV?:(PN?+ QM. Q'M’)
+=p.PV:py.(AN+4A0), by (a).
 But PV=TO=AN+A0.
 Therefore OV2: OD2=pripa.
 
@@ -7068,9 +7658,11 @@ The area of any ellipse is to that of the auailiary circle as the minor axis to 
 
 Let AA’ be the major and BB’ the minor axis of the ellipse, and let BB’ meet the auxiliary circle in 3, b’.
 
-Suppose O tobe such a circle that (circle AbA’b’): O=CA : CB.
+Suppose O tobe such a circle that
+(circle AbA’b’): O=CA : CB.
 Then shall O be equal to the area of the ellipse.
-For, if not, O must be either greater or less than the ellipse.
+For, if not, O must be either greater or less than the
+ellipse.
 I. If possible, let O be greater than the ellipse.
 
 We can then inscribe in the circle O an equilateral polygon of 4n sides such that its area is greater than that of the ellipse.
@@ -7079,7 +7671,8 @@ We can then inscribe in the circle O an equilateral polygon of 4n sides such tha
 Sf ee
 
 Let this be done, and inscribe in the auxiliary circle of the ellipse the polygon AefbghA’... similar to that inscribed in 0.
-Let the perpendiculars eM, fN,... on AA’ meet the ellipse in E, F,... respectively. Join AH, EF, FB.....
+Let the perpendiculars eM, fN,... on AA’ meet the ellipse in
+E, F,... respectively. Join AH, EF, FB.....
 
 Suppose that P’ denotes the area of the polygon inscribed in the auxiliary circle, and P that of the polygon inscribed in the ellipse.
 
@@ -7087,12 +7680,16 @@ H. A. 8
 
 114 ARCHIMEDES
 
-Then, since all the lines eM, fN,... are cut in the same proportions at LH, F,..., Le. eM: EM=fN: FN=...=00C: BC,
+Then, since all the lines eM, fN,... are cut in the same proportions at LH, F,...,
+Le. eM: EM=fN: FN=...=00C: BC,
 
 the pairs of triangles, as eA M, #AM, and the pairs of trapeziums, as eMNf, EMNF, are all in the same ratio to one another as b0 to BO, or as CA to CB.
 
-Therefore, by addition, Pe Pa CAZCB:
-Now P’ : (polygon inscribed in 0) = (circle AbA’b’): O = (CA: CB, by hypothesis.
+Therefore, by addition,
+Pe Pa CAZCB:
+Now P’ : (polygon inscribed in 0)
+= (circle AbA’b’): O
+= (CA: CB, by hypothesis.
 Therefore P is equal to the polygon inscribed in 0.
 
 But this is impossible, because the latter polygon is by hypothesis greater than the ellipse, and a fortiori greater than P.
@@ -7120,7 +7717,10 @@ If AA’, BB’ be the major and minor axis of an ellipse
 respectively, and if d be the diameter of any circle, then
 
 (area of ellipse) : (area of circle)= AA’. BB’: d’.
-For (area of ellipse) : (area of auxiliary circle) = BB’: AA’ [Prop. 4] =4A bb Ane And (area of aux. circle) : (area of circle with diam. d)= AA”: d’.
+For
+(area of ellipse) : (area of auxiliary circle) = BB’: AA’ [Prop. 4] =4A bb Ane
+And
+(area of aux. circle) : (area of circle with diam. d)= AA”: d’.
 
 Therefore the required result follows ex aequalv.
 
@@ -7142,7 +7742,9 @@ where CA is half the major axis of the ellipse.
 
 116 ARCHIMEDES
 
-“ And this is possible, since BE ED EO = DCRCB GO x [Both the construction and this proposition are assumed as
+“ And this is possible, since
+BE ED EO = DCRCB GO x
+[Both the construction and this proposition are assumed as
 known. |
 
 Now conceive a circle with BD as diameter lying in a plane at right angles to that of the paper, and describe a cone with this circle for its base and with vertex O.
@@ -7151,19 +7753,22 @@ We have therefore to prove that the given ellipse is a section of the cone, or, 
 
 Draw PN perpendicular to BB’. Join ON and produce it to meet BD in M, and let MQ be drawn in the plane of the circle on BD as diameter perpendicular to BD and meeting the circle in Q. Also let FG, HK be drawn through £, M respectively parallel to BB’.
 
-We have then QOM’?: HM,.MK=BM.MD:HM.MK =BE.ED: FE. EG = (BE. ED: E0*).(HO’: FE. EG) =(CA™s CO" (CO? BU CCR ) = CA 2 Cb er) 2 BN NDS
+We have then
+QOM’?: HM,.MK=BM.MD:HM.MK =BE.ED: FE. EG = (BE. ED: E0*).(HO’: FE. EG) =(CA™s CO" (CO? BU CCR ) = CA 2 Cb er) 2 BN NDS
 
 ON CONOIDS AND SPHEROIDS. 117
 
 Therefore QM’: PN?’ =HM.MK : BN. NB’ = O0OM?: ON*; whence, since PN, QM are parallel, OPQ is a straight line.
 
-But Q is on the circumference of the circle on BD as diameter; therefore OQ is a generator of the cone, and hence P lies on the cone.
+But Q is on the circumference of the circle on BD as diameter; therefore OQ is a generator of the cone, and hence
+P lies on the cone.
 
 Thus the cone passes through all points on the ellipse.
 
 Proposition 8.
 
-Given an ellipse, a plane through one of its axes AA’ and perpendicular to the plane of the ellipse, and a line CO drawn Jrom C, the centre, in the given plane through AA’ but not perpendicular to AA’, it 1s possible to find a cone with vertex O such that the gwen ellipse is a section of it [or, in other words, to find the circular sections of the cone with vertex O whose surface passes through the circumference of the ellipse].
+Given an ellipse, a plane through one of its axes AA’ and perpendicular to the plane of the ellipse, and a line CO drawn
+Jrom C, the centre, in the given plane through AA’ but not perpendicular to AA’, it 1s possible to find a cone with vertex O such that the gwen ellipse is a section of it [or, in other words, to find the circular sections of the cone with vertex O whose surface passes through the circumference of the ellipse].
 
 By hypothesis, 0A, OA’ are unequal. Produce OA’ to D so that OA=OD. Join AD, and draw FG through C parallel to it.
 
@@ -7183,11 +7788,15 @@ Draw PN perpendicular to AA’. Join ON, and produce it to meet AD in M. Through
 
 K
 
-Lastly, draw MQ perpendicular to the plane of the paper (and therefore perpendicular to both HK and AD) meeting the ellipse or circle about AD (and therefore the surface of the cone)
+Lastly, draw MQ perpendicular to the plane of the paper
+(and therefore perpendicular to both HK and AD) meeting the ellipse or circle about AD (and therefore the surface of the cone)
 
 in Q.
-Then QM’?: HM.MK =(QM’: DM.MA).(DM.MA: HM.MK) =\(Ge ced.) (2 Gas A Gea) =(CB 2 FC.CG) FC CG <A'C,GA) = CB OA: = PN*:A'N.NA.
-Therefore, alternately, OMe APN = HMM KAN NA = OM. ON* Thus, since PN, QM are parallel, OPQ is a straight line ; and, Q being on the surface of the cone, it follows that P is also on the surface of the cone.
+Then
+QM’?: HM.MK =(QM’: DM.MA).(DM.MA: HM.MK) =\(Ge ced.) (2 Gas A Gea) =(CB 2 FC.CG) FC CG <A'C,GA) = CB OA: = PN*:A'N.NA.
+Therefore, alternately,
+OMe APN = HMM KAN NA = OM. ON*
+Thus, since PN, QM are parallel, OPQ is a straight line ; and, Q being on the surface of the cone, it follows that P is also on the surface of the cone.
 
 Similarly all points on the ellipse are also on the cone, and the ellipse is therefore a section of the cone.
 
@@ -7201,7 +7810,8 @@ Let AA’ be an axis of the ellipse, and suppose the plane of the ellipse to be 
 
 Draw AD, A’E parallel to CO, and let DEH be the line through O perpendicular to both AD and A’E.
 
-We have now three different cases according as the other axis BB’ of the ellipse is (1) equal to, (2) greater than, or (3) less than, DE.
+We have now three different cases according as the other axis BB’ of the ellipse is (1) equal to, (2) greater than, or
+(3) less than, DE.
 
 (1) Suppose BB’ = DE.
 
@@ -7209,13 +7819,17 @@ Draw a plane through DF at right angles to OC, and in this plane describe a circ
 
 This cylinder shall be the cylinder required, or its surface shall pass through every point P of the ellipse.
 
-For, if P be any point on the ellipse, draw PN perpendicular to AA’; through NV draw NM parallel to CO meeting DE in M, and through M, in the plane of the circle on DE as diameter, draw MQ perpendicular to DE, meeting the circle in Q.
+For, if P be any point on the ellipse, draw PN perpendicular to AA’; through NV draw NM parallel to CO meeting DE in
+M, and through M, in the plane of the circle on DE as diameter, draw MQ perpendicular to DE, meeting the circle in Q.
 
 120 ARCHIMEDES
 
 Then, since DE =BB.
-PN ANN Ag DO ged COAG And DM.ME: AN.NA'=D0?: AC’, since AD, NM, CO, A’E are parallel.
-Therefore PN’=DM;.ME = QM’,
+PN ANN Ag DO ged COAG
+And DM.ME: AN.NA'=D0?: AC’,
+since AD, NM, CO, A’E are parallel.
+Therefore PN’=DM;.ME
+= QM’,
 
 by the property of the circle.
 
@@ -7242,14 +7856,18 @@ ON CONOIDS AND SPHEROIDS. 121
 
 We have then to prove that, if P be any point on the given ellipse, P lies on the cylinder so described.
 
-Draw PN perpendicular to A.A’, and through V draw VM parallel to CO meeting DE in M. In the plane of the circle on DE as diameter draw MQ perpendicular to DE and meeting the circle in Q.
+Draw PN perpendicular to A.A’, and through V draw VM parallel to CO meeting DE in M. In the plane of the circle on
+DE as diameter draw MQ perpendicular to DE and meeting the circle in Q.
 
 Lastly, draw QH perpendicular to NM produced. QH will then be perpendicular to the plane containing AC, DE, ie. the plane of the paper.
 
 Now QH*: QM*= KR? : OR’, by similar triangles.
 And QM’: AN.NA’=DM.ME: AN.NA’ = Ol eo Ad
 
-Hence, ex aequali, since OR = OD, OH ANGNA mK Re CA: = ODetCA, see Na AV NAG Thus QH=PN. And QH, PN are also parallel. Accordingly
+Hence, ex aequali, since OR = OD,
+OH ANGNA mK Re CA:
+= ODetCA, see Na AV NAG
+Thus QH=PN. And QH, PN are also parallel. Accordingly
 
 PQ is parallel to MN, and therefore to CO, so that PQ is a generator, and the cylinder passes through P.
 
@@ -7294,7 +7912,8 @@ Proposition 12.
 
 If a paraboloid of revolution be cut by a plane neither parallel nor perpendicular to the axis, and if the plane through the axis perpendicular to the cutting plane intersect it in a straight line of which the portion intercepted within the paraboloid is RR, the section of the paraboloid will be an ellipse whose major axis is RR’ and whose minor axis is equal to the perpendicular distance between the lines through R, R’ parallel to the axis of the paraboloid.
 
-Suppose the cutting plane to be perpendicular to the plane of the paper, and let the latter be the plane through the axis ANF of the paraboloid which intersects the cutting plane at right angles in RR’. Let AH be parallel to the axis of the paraboloid, and &’H perpendicular to RH.
+Suppose the cutting plane to be perpendicular to the plane of the paper, and let the latter be the plane through the axis
+ANF of the paraboloid which intersects the cutting plane at right angles in RR’. Let AH be parallel to the axis of the paraboloid, and &’H perpendicular to RH.
 
 Let Q be any point on the section made by the cutting plane, and from Q draw QM perpendicular to RR’. QM will therefore be perpendicular to the plane of the paper.
 
@@ -7306,7 +7925,8 @@ Again, if PT be that tangent to the parabolic section in the
 
 124 ARCHIMEDES
 
-plane of the paper which is parallel to RR’, and if the tangent at A meet PT in O, then, from the property of the parabola, DM.ME: RM. MR'= AO’: OP? [Prop. 3 (1)] = AQ’: OT’, since AN= AT.
+plane of the paper which is parallel to RR’, and if the tangent at A meet PT in O, then, from the property of the parabola,
+DM.ME: RM. MR'= AO’: OP? [Prop. 3 (1)] = AQ’: OT’, since AN= AT.
 Therefore QM?: RM.MR’=<0?: OF?
 =i ole, by similar triangles.
 Hence Q lies on an ellipse whose major axis is RR’ and whose minor axis is equal to A’H.
@@ -7327,14 +7947,19 @@ through the axis ANF which intersects the cutting plane at right angles in RR’
 
 Take any point on the section made by the cutting plane, as @, and draw QV perpendicular to RR’. QM will then be perpendicular to the plane of the paper.
 
-Through M draw DFE at right angles to the axis ANF meeting the hyperbola or ellipse in D, #; and through QM, DE \et a plane be described. This plane will accordingly be perpendicular to the axis and will cut the hyperboloid or spheroid in a circular section.
+Through M draw DFE at right angles to the axis ANF meeting the hyperbola or ellipse in D, #; and through QM,
+DE \et a plane be described. This plane will accordingly be perpendicular to the axis and will cut the hyperboloid or spheroid in a circular section.
 
 Thus QM’?= DM. ME.
 
 Let PT be that tangent to the hyperbola or ellipse which is parallel to RR’, and let the tangent at A meet P7' in O.
 
-Then, by the property of the hyperbola or ellipse, DMSME ARM. Mie= OA OP. or QM’: RM, MR’ = OA’; OP’.
-Now (1) in the hyperbola OA < OP, because AT < AN*, and accordingly O7'< OP, while OA < OT, (2) in the ellipse, if A.’ be the diameter parallel to RR’, and BB’ the minor axis, BOAO BLK, CK = OA ORs and BC.CB’< KC.CK’, so that OA < OP.
+Then, by the property of the hyperbola or ellipse,
+DMSME ARM. Mie= OA OP.
+or QM’: RM, MR’ = OA’; OP’.
+Now (1) in the hyperbola OA < OP, because AT < AN*, and accordingly O7'< OP, while OA < OT,
+(2) in the ellipse, if A.’ be the diameter parallel to RR’, and BB’ the minor axis,
+BOAO BLK, CK = OA ORs and BC.CB’< KC.CK’, so that OA < OP.
 Hence in both cases the locus of @ is an ellipse whose major axis is RR’.
 Cor. 1. If the spheroid be a ‘flat’ spheroid, the section will
 
@@ -7372,7 +7997,8 @@ That the plane through the point of contact and the axis is perpendicular to the
 For, if two planes through the axis cut it in two conics, the tangents at the vertex in both conics will be perpendicular to the axis of the conoid. And all such tangents will be in the tangent plane, which must therefore be perpendicular to the axis and to any plane through the axis.
 
 If the point of contact P is not the vertex, draw the plane passing through the axis AW and the point P.
-It will cut the conoid in a conic whose axis is AWN and the tangent plane in a line DPE touching the conic at P. Draw PNP’ perpendicular to the axis, and draw a plane through it also perpendicular to the axis. This plane will make a circular section and meet the tangent plane in a tangent to the circle, which will therefore be at right angles to PN. Hence the tangent to the circle will be at right angles to the plane containing PN, AN; and it follows that this last plane is perpendicular to the tangent plane.
+It will cut the conoid in a conic whose axis is
+AWN and the tangent plane in a line DPE touching the conic at P. Draw PNP’ perpendicular to the axis, and draw a plane through it also perpendicular to the axis. This plane will make a circular section and meet the tangent plane in a tangent to the circle, which will therefore be at right angles to PN. Hence the tangent to the circle will be at right angles to the plane containing PN, AN; and it follows that this last plane is perpendicular to the tangent plane.
 
 E
 
@@ -7417,7 +8043,8 @@ Given a segment cut off by a plane from a paraboloid or hyperboloid of revolutio
 
 Let the plane base of the segment be perpendicular to the plane of the paper, and let the plane of the paper be the plane through the axis of the conoid or spheroid which cuts the base of the segment at right angles in BC. The section in the plane of the paper is then a conic BAC. [Prop. 11]
 
-Let HAF be that tangent to the conic which is parallel to BC, and let A be the point of contact. Through HAF draw a plane parallel to the plane through BC bounding the segment. The plane so drawn will then touch the conoid or spheroid at A. [Prop. 16]
+Let HAF be that tangent to the conic which is parallel to
+BC, and let A be the point of contact. Through HAF draw a plane parallel to the plane through BC bounding the segment. The plane so drawn will then touch the conoid or spheroid at A. [Prop. 16]
 
 (1) If the base of the segment is at right angles to the axis of the conoid or spheroid, A will be the vertex of the conoid or spheroid, and its axis AD will bisect BC at right angles.
 
@@ -7445,7 +8072,8 @@ B D c
 
 Dividing this cylinder or frustum continually into equal parts by planes parallel to the base, we shall at length arrive at a cylinder or frustum less in volume than any given solid.
 
-Let this cylinder or frustum be that whose axis is OD, and let AD be divided into parts equal to OD, at L, M,.... Through L, M.,... draw lines parallel to BC meeting the conic in P, Q,..., and through these lines draw planes parallel to the base of the segment. These will cut the conoid or spheroid in circles or similar ellipses. On each of these circles or ellipses describe two cylinders or frusta of cylinders each with axis equal to OD, one of them lying in the direction of A and the other in the direction of D, as shown in the figure.
+Let this cylinder or frustum be that whose axis is OD, and let AD be divided into parts equal to OD, at L, M,.... Through
+L, M.,... draw lines parallel to BC meeting the conic in P, Q,..., and through these lines draw planes parallel to the base of the segment. These will cut the conoid or spheroid in circles or similar ellipses. On each of these circles or ellipses describe two cylinders or frusta of cylinders each with axis equal to OD, one of them lying in the direction of A and the other in the direction of D, as shown in the figure.
 
 Then the cylinders or frusta of cylinders drawn in the direction of A make up a circumscribed figure, and those in the direction of D an inscribed figure, in relation to the segment.
 
@@ -7468,7 +8096,8 @@ Any segment of a paraboloid of revolution is half as large again as the cone or 
 
 Let the base of the segment be perpendicular to the plane of the paper, and let the plane of the paper be the plane through the axis of the paraboloid which cuts the base of the segment at right angles in BC and makes the parabolic section BAC.
 
-Let HF be that tangent to the parabola which is parallel to BC, and let A be the point of contact.
+Let HF be that tangent to the parabola which is parallel to
+BC, and let A be the point of contact.
 
 Then (1), if the plane of the base of the segment is perpendicular to the axis of the paraboloid, that axis is the line AD bisecting BC at right angles in D.
 
@@ -7480,7 +8109,8 @@ The base of the segment will be a circle with diameter BC or an ellipse with BC 
 
 Accordingly a cylinder or a frustum of a cylinder can be found passing through the circle or ellipse and having AD for
 its axis |Prop. 9]; and likewise a cone or a segment of a cone
-can be drawn passing through the circle or ellipse and having A for vertex and AD for axis. [Prop. 8]
+can be drawn passing through the circle or ellipse and having
+A for vertex and AD for axis. [Prop. 8]
 
 Suppose X to be a cone equal to } (cone or segment of cone ABC). The cone X is therefore equal to half the cylinder or frustum of a cylinder HC. [Cf. Prop. 10]
 
@@ -7494,7 +8124,8 @@ We can then inscribe and circumscribe, as in the last o==2
 
 132 ARCHIMEDES
 
-proposition, figures made up of cylinders or frusta of cylinders with equal height and such that (circumscribed fig.) — (inscribed fig.) < (segment) — X.
+proposition, figures made up of cylinders or frusta of cylinders with equal height and such that
+(circumscribed fig.) — (inscribed fig.) < (segment) — X.
 
 Let the greatest of the cylinders or frusta forming the circumscribed figure be that whase base is the circle or ellipse about BC and whose axis is OD, and let the smallest of them be that whose base is the circle or ellipse about PP’ and whose axis is AL.
 
@@ -7502,7 +8133,8 @@ Let the greatest of the cylinders forming the inscribed figure be that whose bas
 
 Produce all the plane bases of the cylinders or frusta to meet the surface of the complete cylinder or frustum EC.
 
-Now, since (circumscribed fig.) — (inser. fig.) < (segment) — X, it follows that (anseribed figure) XG, ~ sce eee (a).
+Now, since
+(circumscribed fig.) — (inser. fig.) < (segment) — X, it follows that (anseribed figure) XG, ~ sce eee (a).
 
 Next, comparing successively the cylinders or frusta with heights equal to OD and respectively forming parts of the complete cylinder or frustum HC and of the inscribed figure, we have
 
@@ -7514,16 +8146,27 @@ And (second cylinder or frustum in #C) : (second in inser. fig.)
 ON CONOIDS AND SPHEROIDS. 133
 
 Hence [Prop. 1] (cylinder or frustum EC) : (inscribed figure) =(BD+ HO+...):(T0+SN+...), where BD, HO,... are all equal, and BD, 70, SN,... diminish in arithmetical progression.
-But [Lemma preceding Prop. 1] BD+HO+...>2(TO+S8SN+...).
-Therefore (cylinder or frustum C) > 2 (inscribed fig.), or X > (inscribed fig.) ; which is impossible, by (a) above, II. If possible, let the segment be less than X.
-In this case we inscribe and circumscribe figures as before, but such that (circumser. fig.) — (inser. fig.) < X — (segment), whence it follows that (crrcumseribed figure) < X <..2000. sonnet (8).
-And, comparing the cylinders or frusta making up the complete cylinder or frustum CE and the circumscribed figure respectively, we have (first cylinder or frustum in CZ) : (first in circumscr. fig.)
-ID Wis Oe = BD BD, (second in CZ) : (second in circumser. fig.) =HOlhO? =A) AO = 1 Or) 0.
+But [Lemma preceding Prop. 1]
+BD+HO+...>2(TO+S8SN+...).
+Therefore (cylinder or frustum C) > 2 (inscribed fig.), or X > (inscribed fig.) ; which is impossible, by (a) above,
+II. If possible, let the segment be less than X.
+In this case we inscribe and circumscribe figures as before, but such that
+(circumser. fig.) — (inser. fig.) < X — (segment), whence it follows that
+(crrcumseribed figure) < X <..2000. sonnet (8).
+And, comparing the cylinders or frusta making up the complete cylinder or frustum CE and the circumscribed figure respectively, we have
+(first cylinder or frustum in CZ) : (first in circumscr. fig.)
+ID Wis Oe = BD BD,
+(second in CZ) : (second in circumser. fig.)
+=HOlhO?
+=A) AO = 1 Or) 0.
 
 and so on.
-Hence [Prop. 1] (cylinder or frustum CZ) : (circumscribed fig.) =(BD + HO+...): (BD TO ...),
+Hence [Prop. 1]
+(cylinder or frustum CZ) : (circumscribed fig.)
+=(BD + HO+...): (BD TO ...),
 
-yd, [Lemma preceding Prop. 1] and it follows that X < (circumscribed fig.) ;
+yd, [Lemma preceding Prop. 1] and it follows that
+X < (circumscribed fig.) ;
 
 which is impossible, by (8).
 Thus the segment, being neither greater nor less than X, is equal to it, and therefore to $ (cone or segment of cone ABC).
@@ -7540,13 +8183,17 @@ Let AN, PV be the equal axes of the segments, and A, P their respective vertices
 
 Draw QL parallel to AN or PV and Q’L perpendicular to QL.
 
-Now, since the segments of the parabolic section cut off by BB’, QQ’ have equal axes, the triangles A BB’, PQQ’ are equal [Prop. 3]. Also, if QD be perpendicular to PV, QD = BN (as in the same Prop. 3).
+Now, since the segments of the parabolic section cut off by
+BB’, QQ’ have equal axes, the triangles A BB’, PQQ’ are equal
+[Prop. 3]. Also, if QD be perpendicular to PV, QD = BN (as in the same Prop. 3).
 
-Conceive two cones drawn with the same bases as the segments and with A, P as vertices respectively. The height of the cone PQQ’ is then PK, where PK is perpendicular to QQ’.
+Conceive two cones drawn with the same bases as the segments and with A, P as vertices respectively. The height of the cone PQQ’ is then PK, where PK is perpendicular to
+QQ’.
 
 ON CONOIDS AND SPHEROIDS. 135
 
-Now the cones are in the ratio compounded of the ratios of their bases and of their heights, i.e. the ratio compounded of (1) the ratio of the circle about BB’ to the ellipse about QQ’, and (2) the ratio of AN to PK.
+Now the cones are in the ratio compounded of the ratios of their bases and of their heights, i.e. the ratio compounded of
+(1) the ratio of the circle about BB’ to the ellipse about QQ’, and (2) the ratio of AN to PK.
 
 That is to say, we have, by means of Props. 5, 12,
 
@@ -7574,7 +8221,8 @@ dicular to the axis, making circular
 
 : P sections on Pp, P’p’ as diameters respectively. With these circles as bases and with the common vertex A let two cones be described. ‘ : lee
 
-Now the segments of the paraboloid whose bases are the circles about Pp, P’p’ are equal to the given segments respectively, since their respective axes are equal [Prop. 23]; and, since the P segments APp, AP’p’ are half as large p!
+Now the segments of the paraboloid whose bases are the circles about Pp,
+P’p’ are equal to the given segments respectively, since their respective axes are equal [Prop. 23]; and, since the P segments APp, AP’p’ are half as large p!
 
 136 ARCHIMEDES
 
@@ -7608,14 +8256,18 @@ H
 
 a| \AA’
 
-Then we can draw a cylinder or a frustum of a cylinder EBB’'F passing through the circle or ellipse about BB’ and having AD for its axis; also we can describe a cone or a segment of a cone through the circle or ellipse and having A for its vertex.
+Then we can draw a cylinder or a frustum of a cylinder
+EBB’'F passing through the circle or ellipse about BB’ and having AD for its axis; also we can describe a cone or a segment of a cone through the circle or ellipse and having A for its vertex.
 
-We have to prove that (segment ABB’): (cone or segment of cone ABB’)= HD: A’D.
+We have to prove that
+(segment ABB’): (cone or segment of cone ABB’)= HD: A’D.
 
 138 ARCHIMEDES
 
-Let V be a cone such that V : (cone or segment of cone ABB’) = HD: A’D....... (a) and we have to prove that V is equal to the segment.
-Now ’ (cylinder or frustum 4B’) : (cone or segmt. of cone ABB) =sre
+Let V be a cone such that
+V : (cone or segment of cone ABB’) = HD: A’D....... (a) and we have to prove that V is equal to the segment.
+Now ’
+(cylinder or frustum 4B’) : (cone or segmt. of cone ABB) =sre
 
 Therefore, by means of (a),
 
@@ -7649,7 +8301,8 @@ Comparing now the successive cylinders or frusta (1) in the complete cylinder or
 
 =S: (ap +p’).
 
-Again (second cylinder or frustum in #B’) : (second in inser. fig.)
+Again
+(second cylinder or frustum in #B’) : (second in inser. fig.)
 
 is
 =A Dea DANA MM,
@@ -7659,21 +8312,28 @@ and so on.
 
 The last cylinder or frustum in the complete cylinder or frustum LB’ has no cylinder or frustum corresponding to it in the inscribed figure.
 
-Combining the proportions, we have [Prop. 1] (cylinder or frustum 4B’): (inscribed figure) = (sum of all the spaces 8): (ap + p’)+(aq+q°) +... eed >(a+b): E + 3) [Prop. 2] SAD) we sincea=AA’ b= AD, >(ZB’): V, by (8) above.
+Combining the proportions, we have [Prop. 1]
+(cylinder or frustum 4B’): (inscribed figure) = (sum of all the spaces 8): (ap + p’)+(aq+q°) +... eed >(a+b): E + 3) [Prop. 2]
+SAD) we sincea=AA’ b= AD, >(ZB’): V, by (8) above.
 Hence (inscribed figure) < V.
 
 But this is impossible, because, by (vy) above, the inscribed figure is greater than V.
 
-140 ARCHIMEDES II. Next suppose, if possible, that the segment is less than V.
-In this case we circumscribe and inscribe figures such that (circumscribed fig.) — (inscribed fig.) < V—(segment), whence we derive V > (circdmegerbed figure)... ...--scensee (6).
+140 ARCHIMEDES
+II. Next suppose, if possible, that the segment is less than V.
+In this case we circumscribe and inscribe figures such that
+(circumscribed fig.) — (inscribed fig.) < V—(segment), whence we derive
+V > (circdmegerbed figure)... ...--scensee (6).
 
 We now compare successive cylinders or frusta in the complete cylinder or frustum and in the circumscribed figure ; and we have
 
-(first cylinder or frustum in /'B’) : (first in circumscribed fig.) coped! =S: (ab +0’), (second in #B’) : (second in circumscribed fig.)
+(first cylinder or frustum in /'B’) : (first in circumscribed fig.) coped! =S: (ab +0’),
+(second in #B’) : (second in circumscribed fig.)
 
 =S:(ap+p’), and so on.
 
-Hence [Prop. 1] (cylinder or frustum /'B’) : (circumscribed fig.) = (sum of all spaces S) : (ab + 6’) + (ap +p’) +...
+Hence [Prop. 1]
+(cylinder or frustum /'B’) : (circumscribed fig.) = (sum of all spaces S) : (ab + 6’) + (ap +p’) +...
 
 <(a+b): é x 3) [Prop. 2]
 
@@ -7685,7 +8345,8 @@ Hence the circumscribed figure is greater than V; which is impossible, by (6) ab
 
 Thus the segment is neither greater nor less than V, and is therefore equal to it.
 
-Therefore, by (a), (segment ABB’): (cone or segment of cone ABB’) =(AD+3CA):(AD+2CA),.
+Therefore, by (a),
+(segment ABB’): (cone or segment of cone ABB’) =(AD+3CA):(AD+2CA),.
 
 ON CONOIDS AND SPHEROIDS. 141
 
@@ -7693,7 +8354,8 @@ Propositions 27, 28, 29, 30.
 
 (1) In any spheroid whose centre is C, if a plane meeting the awis cut off a segment not greater than half the spheroid and having A for its vertex and AD for its axis, and if A’D be the axis of the remaining segment of the spheroid, then
 
-( first segmt.) :(cone or segmt. of cone with same base and axis) =CA+ AD: A’D [=3CA —AD: 2CA — AD].
+( first segmt.) :(cone or segmt. of cone with same base and axis) =CA+ AD: A’D
+[=3CA —AD: 2CA — AD].
 
 (2) As a particular case, if the plane passes through the centre, so that the segment is half the spheroid, half the spheroid is double of the cone or segment of a cone which has the same vertex and axis.
 
@@ -7709,12 +8371,15 @@ Then (1) if the base of the segments be perpendicular to the axis of the spheroi
 
 142 ARCHIMEDES
 
-We can now draw a cylinder or a frustum of a cylinder EBB’F through the circle or ellipse about BB’ and having AD for its axis; and we can also draw a cone or a segment of a cone passing through the circle or ellipse about BB’ and having A for its vertex.
+We can now draw a cylinder or a frustum of a cylinder
+EBB’F through the circle or ellipse about BB’ and having AD for its axis; and we can also draw a cone or a segment of a cone passing through the circle or ellipse about BB’ and having A for its vertex.
 
 We have then to show that, if CA’ be produced to H so that CA’ = A’,
 
 (segment ABB’) : (cone or segment of cone ABB’)= HD: AD.
-Let V be such a cone that V : (cone or segment of cone ABB’)= HD: A’D ... (a); and we have to show that the segment ABB’ is equal to V.
+Let V be such a cone that
+V : (cone or segment of cone ABB’)= HD: A’D ... (a);
+and we have to show that the segment ABB’ is equal to V.
 
 ON CONOIDS AND SPHEROIDS. 143
 
@@ -7724,7 +8389,8 @@ But, since
 
 oe 1 = - di,
 
-we have, by the aid of (a), (cylinder or frustum 4B’): V =A’) : —...... (8).
+we have, by the aid of (a),
+(cylinder or frustum 4B’): V =A’) : —...... (8).
 
 Now, if the segment ABB’ is not equal to V, it must be either greater or less.
 
@@ -7736,7 +8402,8 @@ Let figures be inscribed and circumscribed to the segment consisting of cylinder
 
 (anseribed) fie. \i) Vacs. cece enees (y).
 
-Produce all the planes forming the bases of the cylinders or frusta to meet the surface of the complete cylinder or frustum EB’. Thus, if ND be the axis of the greatest cylinder or frustum of a cylinder in the circumscribed figure, the complete cylinder or frustum #B’ will be divided into cylinders or frusta of cylinders each equal to the greatest of those in the circum-
+Produce all the planes forming the bases of the cylinders or frusta to meet the surface of the complete cylinder or frustum
+EB’. Thus, if ND be the axis of the greatest cylinder or frustum of a cylinder in the circumscribed figure, the complete cylinder or frustum #B’ will be divided into cylinders or frusta of cylinders each equal to the greatest of those in the circum-
 
 scribed figure.
 
@@ -7759,7 +8426,8 @@ Also, after the gnomons are taken away from the successive rectangles, the remai
 
 For brevity, let DN be denoted by z, and aa’ or 2CD by c, so that R,=ca+a’, R,=c.2x+ (2e)’,...
 
-Then, comparing successively the cylinders or frusta of cylinders (1) in the complete cylinder or frustum #B’ and (2) in the inscribed figure, we have
+Then, comparing successively the cylinders or frusta of cylinders (1) in the complete cylinder or frustum #B’ and
+(2) in the inscribed figure, we have
 
 (first cylinder or frustum in #'B’) : (first in inscribed fig.)
 
@@ -7769,7 +8437,8 @@ Then, comparing successively the cylinders or frusta of cylinders (1) in the com
 
 The last of the cylinders or feusta in the cylinder or frustum #B’ has none corresponding to it in the inscribed figure, and there is no corresponding gnomon.
 
-Combining the proportions, we have [by Prop. 1] (cylinder or frustum /B’) : (inscribed fig.)
+Combining the proportions, we have [by Prop. 1]
+(cylinder or frustum /B’) : (inscribed fig.)
 
 = (sum of all spaces S) : (sum of gnomons).
 
@@ -7784,9 +8453,14 @@ R,=c. 2x + (2e)',
 Ce i er ee ee ry
 
 where b=nz=AD.
-Hence [Prop. 2] (sum of all spaces S) : (R,+R,+...4+ Rn) < (c+): (5+ an
+Hence [Prop. 2]
+(sum of all spaces S) : (R,+R,+...4+ Rn) < (c+): (5+ an
 
-It follows that (sum of all spaces 8): (sum of gnomons) >(c + b): 5 oA =) SAD: EY, Thus (cylinder or frustum #8’) : (inscribed Real Sarah ANS a
+It follows that
+(sum of all spaces 8): (sum of gnomons) >(c + b): 5 oA =)
+SAD: EY,
+Thus (cylinder or frustum #8’) : (inscribed Real
+Sarah ANS a
 
 > (cylinder or frustum £B’): V,
 from (8) above.
@@ -7807,7 +8481,8 @@ In this case we compare the cylinders or frusta in (#B’)
 
 with those in the circumscribed figure.
 
-Thus (first cylinder or frustum in #B’) : (first in circumscribed fig.)
+Thus
+(first cylinder or frustum in #B’) : (first in circumscribed fig.)
 
 =S 28:
 (second in HB’) : (second in circumscribed fig.) =f: (first gnomon),
@@ -7818,12 +8493,14 @@ i¢ts IN 10
 146 ARCHIMEDES
 
 Lastly (last in #B’) : (last in circumscribed fig.) = : (last gnomon).
-Now {S +(all the gnomons)} = nS — (A, + Ree oe ee And nS:R, + R,4+...+ js (c +b): (5 +3) [Prop. 2] so that
+Now {S +(all the gnomons)} = nS — (A, + Ree oe ee
+And nS:R, + R,4+...+ js (c +b): (5 +3) [Prop. 2] so that
 
 2b
 n8 : {S +(all the gnomons)} < (c +6): . ae 5) :
 
-It follows that, if we combine the above proportions as in Prop. 1, we obtain
+It follows that, if we combine the above proportions as in
+Prop. 1, we obtain
 
 (cylinder or frustum 4B’) : (circumscribed fig.)
 
@@ -7842,20 +8519,23 @@ Thus, since the segment ABS’ is neither greater nor less than V, it is equal t
 
 (b’), so that the gnomons are simply the differences between 0” and a”, b’ and (2z)’, and so on.
 
-Instead therefore of Prop. 2 we use the Lemma to Prop. 2, Cor. 1, given above [On Spirals, Prop. 10], and instead of the
+Instead therefore of Prop. 2 we use the Lemma to Prop. 2,
+Cor. 1, given above [On Spirals, Prop. 10], and instead of the
 
 : 2b :
 ratio (c +b): 5 te =) we obtain the ratio 3 : 2, whence
 
 (segment ABB’) : (cone or segment of cone ABB’) =2 : 1,
 
-[This result can also be obtained by simply substituting CA for AD in the ratio (30A — AD): (204 — AD),]
+[This result can also be obtained by simply substituting
+CA for AD in the ratio (30A — AD): (204 — AD),]
 
 ON CONOIDS AND SPHEROIDS. 147
 
 Propositions 31, 32.
 
-If a plane divide a spheroid into two wnequal segments, and of AN, A'N be the axes of the lesser and greater segments respectively, while C is the centre of the spheroid, then (greater segmt.) : (cone or segmt. of cone with same base and axis)
+If a plane divide a spheroid into two wnequal segments, and of AN, A'N be the axes of the lesser and greater segments respectively, while C is the centre of the spheroid, then
+(greater segmt.) : (cone or segmt. of cone with same base and axis)
 
 =CA+AN: AN.
 
@@ -7874,18 +8554,23 @@ the base of the segments will be an ellipse of which PP’ is an axis, and the s
 
 Draw a plane through C parallel to the base of the segments and meeting the plane of the paper in BB’.
 
-Construct three cones or segments of cones, two having A for their common vertex and the plane sections through PP’, BB’ for their respective bases, and a third having the plane section through PP’ for its base and A’ for its vertex.
+Construct three cones or segments of cones, two having A for their common vertex and the plane sections through PP’,
+BB’ for their respective bases, and a third having the plane section through PP’ for its base and A’ for its vertex.
 
 Produce C'A to H and CA’ to H’ so that
 
 AH = A'H’ = (A.
-We have then to prove that (segment A’PP’) : (cone or segment of cone A’PP’) =CA+AN:AN =NH : AN.
+We have then to prove that
+(segment A’PP’) : (cone or segment of cone A’PP’) =CA+AN:AN =NH : AN.
 
 Now half the spheroid is double of the cone or segment of a cone ABB’ [Props. 27, 28]. Therefore
 
 (the spheroid) = 4 (cone or segment of cone A BB’).
-But (cone or segmt. of cone ABB’) : (cone.or segmt. of cone APP’) = (CA AWC = Eva) =(CA:AN).(CA.CA’: AN. A’N)...(a).
-If we measure AK along AA’ so that AK VAC =AC™ AN, we have AK ANAC. AN=GACAN, and the compound ratio in (a) becomes (AK ANE CALAN )is(CAVCA 4 Aacmy),
+But
+(cone or segmt. of cone ABB’) : (cone.or segmt. of cone APP’) = (CA AWC = Eva) =(CA:AN).(CA.CA’: AN. A’N)...(a).
+If we measure AK along AA’ so that
+AK VAC =AC™ AN, we have AK ANAC. AN=GACAN, and the compound ratio in (a) becomes
+(AK ANE CALAN )is(CAVCA 4 Aacmy),
 
 10) AK .CAUSAN ACN.
 Thus
@@ -7896,36 +8581,48 @@ ON CONOIDS AND SPHEROIDS. 149
 
 But (cone or segment of cone APP’) : (segment APP’) = A’N : NH’ [Props. 29, 30] =AN.A'N: AN.NH’.
 
-Therefore, ex aequalt, (cone or segment of cone ABB’) : (segment APP’) =AK.CA':AN.NH’,
+Therefore, ex aequalt,
+(cone or segment of cone ABB’) : (segment APP’) =AK.CA':AN.NH’,
 
-so that (spheroid) : (segment APP’) SHH TAK vAN NGG since HH’ =4CA’.
+so that (spheroid) : (segment APP’)
+SHH TAK vAN NGG since HH’ =4CA’.
 
 Hence (segment A’PP’) : (segment APP’) =(HH -AK—AN NH) AN INE’ =(AK.NH+NH’.NK): AN.NH.
 
-Further, (segment APP’) : (cone or segment of cone APP’)
+Further,
+(segment APP’) : (cone or segment of cone APP’)
 
-SNE 2 ACN, SAIN NE AN AGN,
+SNE 2 ACN,
+SAIN NE AN AGN,
 
 and
 
-(cone or segmt. of cone APP’) : (cone or segmt. of cone A’PP’) =AN:A'N SAN eA Nia Ne
+(cone or segmt. of cone APP’) : (cone or segmt. of cone A’PP’) =AN:A'N
+SAN eA Nia Ne
 
-From the last three proportions we obtain, ex aequalz, (segment A’PP’) : (cone or segment of cone A’PP’) =(AK.NH+NH’.NK): A’N* =(AK.NH+NH’.NK) :(CA’*+NH’.CN) =(AK.NH+NH’.NK):(AK.AN+NH’.CN)...(8).
-But Ake NA AK AN = NH AN =CA+AN:AN =AK+CA:CA (since AK : AC=AC: AN) =Hk:CA =HK—-—NH:CA—AN =NK: CN = NH’.NK : NH’.CN.
+From the last three proportions we obtain, ex aequalz,
+(segment A’PP’) : (cone or segment of cone A’PP’) =(AK.NH+NH’.NK): A’N* =(AK.NH+NH’.NK) :(CA’*+NH’.CN) =(AK.NH+NH’.NK):(AK.AN+NH’.CN)...(8).
+But
+Ake NA AK AN = NH AN =CA+AN:AN =AK+CA:CA
+(since AK : AC=AC: AN) =Hk:CA =HK—-—NH:CA—AN =NK: CN = NH’.NK : NH’.CN.
 
 150 ARCHIMEDES.
 
-Hence the ratio in (8) is equal to the ratio AK NH RAKE AN sor NA SAN,
+Hence the ratio in (8) is equal to the ratio
+AK NH RAKE AN sor NA SAN,
 
-Therefore (segment A’PP’) : (cone or segment of cone A’PP’) \  =NH:AN =CA+AN: AN.
+Therefore
+(segment A’PP’) : (cone or segment of cone A’PP’) \  =NH:AN =CA+AN: AN.
 
 [If (a, y) be the coordinates of P referred to the conjugate diameters A.A’, BB’ as axes of a, y, and if 2a, 2b be the lengths of the diameters respectively, we have, since
 
-(spheroid) — (lesser segment) = (greater segment), 2a+ a” A+2
+(spheroid) — (lesser segment) = (greater segment), 2a+ a”
+A+2
 
 4. ab? —
 
-z Se ae LY (a-—2)= Ss, (a+2);
+z Se ae
+LY (a-—2)= Ss, (a+2);
 
 and the above proposition is the geometrical proof of the truth
 of this equation where «, y are connected by the equation
@@ -7947,7 +8644,8 @@ is perhaps 7édous 6é roridedueva. The meaning appears to be simply ‘ wrong.�
 152 ARCHIMEDES
 
 What are the problems I mean, and what are those of which you have already received the proofs, and those of which the proofs are contained in this book respectively, I think it proper to specify. The first of the problems was, Given a sphere, to find a plane area equal to the surface, of the sphere; and this was first made manifest on the publication of the book concerning the sphere, for, when it is once proved that the surface of any sphere is four times the greatest circle in the sphere, it is clear that it is possible to find a plane area equal to the surface of the sphere.
-The second was, Given a cone or a cylinder, to find a sphere equal to the cone or cylinder ; the third, lo cut a given sphere by a plane so that the segments of it have to one another an assigned ratio; the fourth, To cut a given sphere by a plane so that the segments of the surface have to one another an assigned ratio; the fifth, To make a given segment of a sphere similar to a given segment of a sphere*; the sixth, Given two segments of either the same or different spheres, to find a segment of a sphere which shall be similar to one of the segments and have its surface equal to the surface of the other segment. The seventh was, From a given sphere to cut off a segment by a plane so that the segment bears to the cone which has the same base as the segment and equal height an assigned ratio greater than that of three to two. Of all the propositions just enumerated Heracleides brought you the proofs. The proposition stated next after these was wrong, viz. that, if a sphere be cut by a plane into unequal parts, the greater segment will have to the less the duplicate ratio of that which the greater surface has to the less. That this is wrong is obvious by what I sent you before ; for it included this proposition: If a sphere be cut into unequal parts by a plane at mght angles to any diameter in the sphere, the greater segment of the surface will have to the less the same ratio as the greater segment of the diameter has to the less, while the greater segment of the sphere has to the less a ratio less than the duplicate ratio of that which the
+The second was, Given a cone or a cylinder, to find a sphere equal to the cone or cylinder ; the third, lo cut a given sphere by a plane so that the segments of it have to one another an assigned ratio; the fourth, To cut a given sphere by a plane so that the segments of the surface have to one another an assigned ratio; the fifth, To make a given segment of a sphere similar to a given segment of a sphere*; the sixth, Given two segments of either the same or different spheres, to find a segment of a sphere which shall be similar to one of the segments and have its surface equal to the surface of the other segment. The seventh was, From a given sphere to cut off a segment by a plane so that the segment bears to the cone which has the same base as the segment and equal height an assigned ratio greater than that of three to two. Of all the propositions just enumerated
+Heracleides brought you the proofs. The proposition stated next after these was wrong, viz. that, if a sphere be cut by a plane into unequal parts, the greater segment will have to the less the duplicate ratio of that which the greater surface has to the less. That this is wrong is obvious by what I sent you before ; for it included this proposition: If a sphere be cut into unequal parts by a plane at mght angles to any diameter in the sphere, the greater segment of the surface will have to the less the same ratio as the greater segment of the diameter has to the less, while the greater segment of the sphere has to the less a ratio less than the duplicate ratio of that which the
 
 * 70 dodev rudua opalpas To SoOevTe Tudware opalpas suowwsoat, ie. to make a
 segment of a sphere similar to one given segment and equal in content to another given segment. [Cf. On the Sphere and Cylinder, II. 5.]
@@ -7980,7 +8678,8 @@ Proposition 1.
 
 If a point move at a uniform rate along any line, and two lengths be taken on it, they will be proportional to the times of describing then.
 
-Two unequal lengths are taken on a straight line, and two lengths on another straight line representing the times; and they are proved to be proportional by taking equimultiples of each length and the corresponding time after the manner of Eucl. V. Def. 5.
+Two unequal lengths are taken on a straight line, and two lengths on another straight line representing the times; and they are proved to be proportional by taking equimultiples of each length and the corresponding time after the manner of
+Eucl. V. Def. 5.
 
 fe
 Proposition 2.
@@ -8017,7 +8716,8 @@ Hence we have only to divide J into n equal parts and add one of them tol. The r
 
 Proposition 5.
 
-Given a circle with centre O, and the tangent to it at a point A, it is possible to draw from O a straight line OPF, meeting the curcle in P and the tangent in F, such that, if c be the circwm-Serence of any given circle whatever,
+Given a circle with centre O, and the tangent to it at a point
+A, it is possible to draw from O a straight line OPF, meeting the curcle in P and the tangent in F, such that, if c be the circwm-Serence of any given circle whatever,
 
 BPs OP = (area P). <6
 
@@ -8066,8 +8766,10 @@ D:H=OB: PH,
 =
 
 and let PH be so placed that it passes through B and P lies on the circumference of the circle, while H is on the line OH*.
-(PH will fall outside BT, because PH > BL.) Join OP meeting AB in F.
-We now have EPS PR= OPS PH =O PH = J)) 2 Je,
+(PH will fall outside BT, because PH > BL.) Join OP meeting
+AB in F.
+We now have
+EPS PR= OPS PH =O PH = J)) 2 Je,
 
 Proposition 7.
 
@@ -8087,17 +8789,27 @@ In this case, D:E>BM: MO
 
 E
 
-Take a line PH (less than B7') such that DoE = OB PH, and place PH so that P, H are on the circle and on OT respectively, while HP produced passes through B*.
-Then NAG MON ea eae k SN PIT,
+Take a line PH (less than B7') such that
+DoE = OB PH,
+and place PH so that P, H are on the circle and on OT respec-
+tively, while HP produced passes through B*.
+Then NAG MON ea eae k
+SN PIT,
 
 Proposition 8.
 
 Given a circle with centre O, a chord AB less than the diameter, the tangent at B, and the perpendicular OM from O on AB, it is possible to draw from O a straight line OFP, meeting the chord AB in F, the circle in P and the tangent in G,
 
-such that FP] BG=D EE,
+such that
+FP] BG=D EE,
 
 where D: E is any given ratio less than BM : MO.
-If OT be drawn parallel to AB meeting the tangent at Bin 7, BM SMO =0B = BL, so that Une BURCS (Ohara 109 Take a point C on 7'B produced such that DH = OB >) BC, whence BC > BT.
+If OT be drawn parallel to AB meeting the tangent at Bin 7,
+BM SMO =0B = BL,
+so that Une BURCS (Ohara 109
+Take a point C on 7'B produced such that
+DH = OB >) BC,
+whence BC > BT.
 
 * PH is described in the Greek as vevoucay émi (verging to) the point B. As
 before the construction is assumed.
@@ -8115,7 +8827,8 @@ Let OGQ meet AB in F and the original circle in P.
 Now OG. GT =06G .GQ;
 and OF: O0G=BT: GT, so that OF .GT=0OG. BT.
 
-it follows that OG.GT: OF.GT=0G4.GQ: 0G. BT,
+it follows that
+OG.GT: OF.GT=0G4.GQ: 0G. BT,
 
 or CG OF =GO2kT = BK: BT, by construction, = BG SOB = BOOP:
 Hence OP: OF = BOC 2G, and therefore Pi OP = BG ane. or PF: BG=OP: BC = OB eB. me Dok.
@@ -8129,7 +8842,8 @@ Proposition 9.
 
 Given a circle with centre O, a chord AB less than the diameter, the tangent at B, and the perpendicular OM from O on AB, it is possible to draw from O a straight line OPGF, meeting the circle in P, the tangent in G, and AB produced in F,
 
-such that FP: BG=D: #,
+such that
+FP: BG=D: #,
 
 where D: E is any given ratio greater than BM : MO.
 
@@ -8137,7 +8851,8 @@ Let OT be drawn parallel to 4B meeting the tangent at B ae ie
 
 Then D:H>BM: MO
 > OB : BT, by similar triangles.
-Produce TB to C so that De ha OB 2 BC, whence Jai Wied ag
+Produce TB to C so that
+De ha OB 2 BC, whence Jai Wied ag
 
 Describe a miele through the points O, 7, C, and produce OB to meet this circle in K.
 
@@ -8146,7 +8861,8 @@ Then, since 7B > BOC, and OB is perpendicular to C7, it is possible to draw from
 H. A. 1
 
 162 ARCHIMEDES circle about OTC in Q, such that GQ=Bk*. Let OQ meet the original circle in P and AB produced in F.
-We now prove, exactly as in the last proposition, that CGO = BiG nT = pO 2.0L.
+We now prove, exactly as in the last proposition, that
+CGO = BiG nT = pO 2.0L.
 
 Thus, as before,
 
@@ -8155,7 +8871,8 @@ OR OF = BCG,
 and OP: PF = BC «BG,
 
 whence Pie BGs OR .2nC.
-= OB ABC SUN IS,
+= OB ABC
+SUN IS,
 
 Proposition 10.
 
@@ -8167,7 +8884,8 @@ If A,, Az, A;,...An be n lines forming an ascending arithmetical progression in 
 
 9, and it is there pointed out that the result is equivalent to
 
-SwrADs [tte ee ee OE DF
+SwrADs
+[tte ee ee OE DF
 
 Cor. 1. It follows from this proposition that n. A, <38(AP+ AP+...+ An’),
 
@@ -8190,11 +8908,13 @@ If Ay, As,...An be n lines forming an ascending arithmetical progression [in whi
 
 = As, A, +4 (An — A,)"} 5 but
 
-eee CA ete dt) SA A eee
+eee CA ete dt)
+SA A eee
 
 [Archimedes sets out the terms side by side in the manner shown in the figure, where BCO=A,, DE=A,_,,...RS = A,, and produces DH, FG,...RS until they are respectively equal to BC or A,, so that 6 y , +
 ELH, GI,...SU in the figure are re- |
-spectively equal to A,, A,...A,. He y further measures lengths Bk, DLJ, or FM,...PV along BC, DE, FG, ...PQ re-
+spectively equal to A,, A,...A,. He y further measures lengths Bk, DLJ, or
+FM,...PV along BC, DE, FG, ...PQ re-
 
 P
 
@@ -8204,7 +8924,8 @@ spectively each equal to RS.
 
 The figure makes the relations between the terms easier to see with K+ uf
 
-the eye, but the use of so large a is BeeDae
+the eye, but the use of so large a is
+BeeDae
 
 number of letters makes the proof somewhat difficult to follow, and it may be more clearly represented as follows.]
 
@@ -8222,17 +8943,23 @@ A,, and is assumed in the more general form in Props, 25 and 26. But, as Archime
 
 In order therefore to prove the desired result, we have only to show that
 
-(n—1) An. Ai+$(m—1) Ani?< (An? + Ana’ +... + ia) but SAR + Ae a Ae I. To prove the first inequality, we have (n—1)An.A,+4(n—-1) Any’ =(n—1) A? +(n—1) A). Anat} (n—1) Ba Deena nb And At Ana tee ty =(Anit Ai)?+(Anot+Ai)?+...+ (41+ Ar)?
+(n—1) An. Ai+$(m—1) Ani?< (An? + Ana’ +... + ia) but SAR + Ae a Ae
+I. To prove the first inequality, we have
+(n—1)An.A,+4(n—-1) Any’ =(n—1) A? +(n—1) A). Anat} (n—1) Ba Deena nb
+And
+At Ana tee ty =(Anit Ai)?+(Anot+Ai)?+...+ (41+ Ar)?
 (Age Ay Fee eA) +(n—1)A/?
 +2A,(An st+tAnot... +A) =(Agay + Akiak con Ag) +(n—1) A?
 HA Ana Ayn Agee stds +A, +A,g +...+An.+ An} =(A,-4 + Ane te Ae) +(n—1) A?
 He ThA a Ay Sebi Mien as <b eduewen de aene eee (2).
 
-Comparing the right-hand sides of (1) and (2), we see that (n—1) A,’ is common to both sides, and
+Comparing the right-hand sides of (1) and (2), we see that
+(n—1) A,’ is common to both sides, and
 
 (n= 1) Al An <a while, by Prop. 10, Cor. 1,
 
-(= 1) AR? Ap Aas ee It follows therefore that
+(= 1) AR? Ap Aas ee
+It follows therefore that
 
 (n=l) Ay As+4 (i — 1) dy (Ane AY):
 
@@ -8244,7 +8971,8 @@ II. We have now, in order to prove the second result, to show that
 
 ON SPIRALS. 165
 
-The right-hand side is equal to (An + Ai)'+ (Ans +A, +...4+(4, +4) +42
+The right-hand side is equal to
+(An + Ai)'+ (Ans +A, +...4+(4, +4) +42
 
 =A, +A, + AY +(n—1)A/?
 + 2A,(Anot Anot ... +A)
@@ -8259,8 +8987,10 @@ Seino eA A Gee ieetaaene renee (3).
 
 Comparing this expression with the right-hand side of (1) above, we see that (n—1) A,” is common to both sides, and
 
-(n—1)A,.An.>(n—2)A,. Ano, while, by Prop. 10, Cor. 1, 4 (n—1) An? > (Ane + Ans +... + Ay’).
-Hence (n—1) An. A,+3(n—1) Any? > (An? + An’ +... + Ar’); and the second required result follows.
+(n—1)A,.An.>(n—2)A,. Ano, while, by Prop. 10, Cor. 1,
+4 (n—1) An? > (Ane + Ans +... + Ay’).
+Hence
+(n—1) An. A,+3(n—1) Any? > (An? + An’ +... + Ar’); and the second required result follows.
 
 Cor. The results in the above proposition are equally true of similar figures be substituted for squares on the several lines.
 
@@ -8273,7 +9003,8 @@ rate about one extremity which remains fixed and return to the position from whi
 
 166 ARCHIMEDES
 
-fixed while the straight line revolves be called the origin* (apya) of the spiral.
+fixed while the straight line revolves be called the origin*
+(apya) of the spiral.
 
 3. And let the position of the line from which the straight
 line began to revolve be called the initial line* in the revolution (apya Tas mepipopas).
@@ -8314,13 +9045,15 @@ OQ, or
 OP + 0Q = 20R.
 But in any triangle POQ, if the bisector of the angle POQ
 
-meets PQ in K, OF +00 > 20K*.
+meets PQ in K,
+OF +00 > 20K*.
 
 Therefore OK < OR, and it follows that some point on BC between P and Q lies within the spiral. Hence BC cuts the spiral; which is contrary to the hypothesis.
 
 Proposition 14.
 
-If O be the origin, and P, Q two points on the first turn of the spiral, and if OP, OQ produced meet the ‘first circle’ AKP’Q’ in P’, Q’ respectively, OA being the initial line, then
+If O be the origin, and P, Q two points on the first turn of the spiral, and if OP, OQ produced meet the ‘first circle’
+AKP’Q’ in P’, Q’ respectively, OA being the initial line, then
 
 OP: 0Q=(are AKP’): (are AKQ’).
 
@@ -8346,15 +9079,18 @@ Hence OP: OQ=(are AKP’): (arc AKQ’). [Prop. 2]
 
 Proposition 15.
 
-If P, Q be points on the second turn of the spiral, and OP, OQ meet the ‘first circle’ AKP’Q’ in P’, Q’, as in the last proposition, and vf c be the circumference of the first circle, then
+If P, Q be points on the second turn of the spiral, and OP,
+OQ meet the ‘first circle’ AKP’Q’ in P’, Q’, as in the last proposition, and vf c be the circumference of the first circle, then
 
 OP : OQ=c+ (arc AKP’) :c+(are AKQ’).
 
-For, while the moving point on OA describes the distance OP, the point A describes the whole of the circumference of the ‘first circle’ together with the arc AKP’; and, while the moving point on OA describes the distance OQ, the point A
+For, while the moving point on OA describes the distance
+OP, the point A describes the whole of the circumference of the ‘first circle’ together with the arc AKP’; and, while the moving point on OA describes the distance OQ, the point A
 
 describes the whole circumference of the ‘first circle’ together with the are AKQ’.
 
-Cor. Similarly, if P, Q are on the nth turn of the spiral, OP : OQ =(n—-1)¢+(are AKP’) : (n—1)¢+(arc AKQ’).
+Cor. Similarly, if P, Q are on the nth turn of the spiral,
+OP : OQ =(n—-1)¢+(are AKP’) : (n—1)¢+(arc AKQ’).
 
 ON SPIRALS. 169
 
@@ -8364,7 +9100,8 @@ If BC be the tangent at P, any point on the spiral, PC being the ‘ forward’ 
 
 I. Suppose P to be on the first turn of the spiral.
 
-Let OA be the initial line, AKP’ the ‘first circle” Draw the circle DEP with centre O and radius OP, meeting OA in D. This circle must then, in the ‘forward’ direction from P,
+Let OA be the initial line, AKP’ the ‘first circle” Draw the circle DEP with centre O and radius OP, meeting OA in
+D. This circle must then, in the ‘forward’ direction from P,
 
 fall within the spiral, and in the ‘backward’ direction outside it, since the radii vectores of the spiral are on the ‘ forward’ side greater, and on the ‘ backward’ side less, than OP. Hence the angle OPC cannot be acute, since it cannot be less than the angle between OP and the tangent to the circle at P, which is a right angle.
 
@@ -8380,15 +9117,19 @@ COM OO (arc LO) (are DLP Yo iasnsasese(L).
 
 Suppose that OC meets the spiral in R and the ‘ first circle ’ in R’; and produce OP to meet the ‘first circle’ in P’.
 
-From (1) it follows, componendo, that CO : OQ < (arc DEQ) : (arc DLP) < (arc AKR’): (arc AK P’) < Ol OF; [Prop. 14] But this is impossible, because OQ = OP, and OR < OC.
+From (1) it follows, componendo, that
+CO : OQ < (arc DEQ) : (arc DLP) < (arc AKR’): (arc AK P’) < Ol OF; [Prop. 14]
+But this is impossible, because OQ = OP, and OR < OC.
 
 Hence the angle OPC is not a right angle. It was also proved not to be acute.
 
 Therefore the angle OPC is obtuse, and the angle OPB consequently acute.
 
-II. If P is on the second, or the nth turn, the proof is the same, except that in the proportion (1) above we have to substitute for the arc DLP an are equal to (p+are DLP) or (n—1.p+are DIP), where p is the perimeter of the circle
+II. If P is on the second, or the nth turn, the proof is the same, except that in the proportion (1) above we have to substitute for the arc DLP an are equal to (p+are DLP) or
+(n—1.p+are DIP), where p is the perimeter of the circle
 
-DLP through P. Similarly, in the later steps, p or (n—1) p will be added to each of the ares DIQ and DIP, and ¢ o1 (n—1)c to each of the arcs AKR’, AKP’, where c is the circumference of the ‘first circle’ AKP’.
+DLP through P. Similarly, in the later steps, p or (n—1) p will be added to each of the ares DIQ and DIP, and ¢ o1
+(n—1)c to each of the arcs AKR’, AKP’, where c is the circumference of the ‘first circle’ AKP’.
 
 ON SPIRALS. 171
 
@@ -8396,9 +9137,11 @@ Propositions 18, 19.
 
 I. Lf OA be the initial line, A the end of the first turn of the spiral, and uf the tangent to the spiral at A be drawn, the straight line OB drawn from O perpendicular to OA will meet the said tangent in some point B, and OB will be equal to the circumference of the ‘ first circle.
 
-Il. Jf A’ be the end of the second turn, the perpendicular OB will meet the tangent at A’ in some point B’, and OB’ will be equal to 2 (circumference of ‘ second circle’).
+Il. Jf A’ be the end of the second turn, the perpendicular
+OB will meet the tangent at A’ in some point B’, and OB’ will be equal to 2 (circumference of ‘ second circle’).
 
-III. Generally, of A, be the end of the nth turn, and OB meet the tangent at A, in B,, then OB, = Nn;
+III. Generally, of A, be the end of the nth turn, and OB meet the tangent at A, in B,, then
+OB, = Nn;
 
 where Cy is the circumference of the ‘nth circle.’
 
@@ -8407,7 +9150,8 @@ And the angles CAO, BOA are together less than two right angles; therefore OB wi
 
 Then, if c be the circumference of the first circle, we have
 
-to prove that OB =c.
+to prove that
+OB =c.
 
 If not, OB must be either greater or less than c.
 
@@ -8417,30 +9161,45 @@ If not, OB must be either greater or less than c.
 
 Measure along OB a length OD less than OB but greater than c.
 
-We have then a circle AKC,a chord AC in it less than the diameter, and a ratio AO: OD which is greater than the ratio AO: OB or (what is, by similar triangles, equal to it) the ratio of $AC to the perpendicular from 0 on AC. Therefore [Prop. 7] we can draw a straight line OPF, meeting the circle in P and CA produced in F, such that
+We have then a circle AKC,a chord AC in it less than the diameter, and a ratio AO: OD which is greater than the ratio AO: OB or (what is, by similar triangles, equal to it) the ratio of $AC to the perpendicular from 0 on AC. Therefore
+[Prop. 7] we can draw a straight line OPF, meeting the circle in P and CA produced in F, such that
 
 FP: PA=A0: OD.
-Thus, alternately, since AO = PO, PP PO = PALZOD < (are PA): ¢, since (arc PA) > PA, and OD >«.
+Thus, alternately, since AO = PO,
+PP PO = PALZOD < (are PA): ¢, since (arc PA) > PA, and OD >«.
 
-Componendo, FO: PO <(c+are PA) :c = 00 20A;, where OF meets the spiral in Q. [Prop. 15] Therefore, since OA = OP, FO < OQ; which is impossible.
+Componendo,
+FO: PO <(c+are PA) :c
+= 00 20A;,
+where OF meets the spiral in Q. [Prop. 15]
+Therefore, since OA = OP, FO < OQ; which is impossible.
 Hence. OBE
 
 (2) If possible, suppose OB < ¢.
 
 Measure OF along OB so that OZ is greater than OB but less than c.
 
-In this case, since the ratio AO: OZ is less than the ratio AO: OB (or the ratio of 440 to the perpendicular from O on AC), we can [Prop. 8] draw a line OF’P’G, meeting AC in
+In this case, since the ratio AO: OZ is less than the ratio
+AO: OB (or the ratio of 440 to the perpendicular from O on AC), we can [Prop. 8] draw a line OF’P’G, meeting AC in
 
 F’, the circle in P’, and the tangent at A to the circle in G, such that
 
-EP OTA Gaon Oe On, Let OP'G cut the spiral in Q’.
-Then we have, alternately, EP OA Gee dard, A) c. because AG > (are AP’), and OF <c.
+EP OTA Gaon Oe On,
+Let OP'G cut the spiral in Q’.
+Then we have, alternately,
+EP OA Gee
+dard, A) c.
+because AG > (are AP’), and OF <c.
 
 ON SPIRALS. 173
 
-Therefore F°O: PO <(arc AKP’): ¢ =) as UAL [Prop. 14] But this is impossible, since OA = OP’, and 0Q' < OF".
+Therefore
+F°O: PO <(arc AKP’): ¢
+=) as UAL [Prop. 14]
+But this is impossible, since OA = OP’, and 0Q' < OF".
 Hence OB €c.
-Since therefore OB is neither greater nor less than c, OB=c.
+Since therefore OB is neither greater nor less than c,
+OB=c.
 
 Il. Let A’K’C’ be the ‘second circle, A’O’ being the tangent to the spiral at A’ (which will cut the second circle, since the ‘backward’ angle O.A’C’ is acute). Thus, as before, the perpendicular OB’ to OA’ will meet A’C’ produced in some point B’.
 
@@ -8459,7 +9218,10 @@ PE A= ACOs OD
 174 ARCHIMEDES
 
 Let OF meet the spiral in Q.
-We now have, since A’0 = PO, EP} PO = PA TOL (GEE TA eh) ace because (arc A’P) > A’P and OD’ > 2c".
+We now have, since A’0 = PO,
+EP} PO = PA TOL
+(GEE TA eh) ace
+because (arc A’P) > A’P and OD’ > 2c".
 Therefore FO: PO <(2¢ + arc AP) : 2¢
 
 00204. [Prop. 15, Cor.]
@@ -8495,13 +9257,19 @@ If now OT is not equal to the are KRP, it must be either greater or less.
 
 Measure OU along OT less than OT but greater than the arc KRP.
 
-Then, since the ratio PO: OU is greater than the ratio PO: OT, or (what is, by similar triangles, equal to it) the ratio of 4PR to the perpendicular from O on P&, we can draw a line OQF, meeting the circle in Q and RP produced in F, such that
+Then, since the ratio PO: OU is greater than the ratio
+PO: OT, or (what is, by similar triangles, equal to it) the ratio of 4PR to the perpendicular from O on P&, we can draw a line OQF, meeting the circle in Q and RP produced in F, such that
 
-HORE = tO eee [Prop. 7] Let OF meet the spiral in Q’.
-We have then FO] O00 = PQ): OU.
+HORE = tO eee [Prop. 7]
+Let OF meet the spiral in Q’.
+We have then
+FO] O00 = PQ): OU.
 < (are PQ) : (arc ARP), by hypothesis.
 
-Componendo, FO : QO < (are KRQ) : (arc KRP) =00% OF. [Prop. 14] But QO0= OP.
+Componendo,
+FO : QO < (are KRQ) : (arc KRP)
+=00% OF. [Prop. 14]
+But QO0= OP.
 
 176 ARCHIMEDES
 
@@ -8509,11 +9277,13 @@ Therefore FO < 0Q'; which is impossible.
 
 Hence OT + (arc KEP).
 
-(2) The proof that OT ¢ (are K RP) follows the method of Prop. 18, I. (2), exactly as the above follows that of Prop. 18, eas ;
+(2) The proof that OT ¢ (are K RP) follows the method of
+Prop. 18, I. (2), exactly as the above follows that of Prop. 18, eas ;
 
 Since then OT is neither greater nor less than the are KAP, it is equal to it.
 
-TI. If P be on the second turn, the same method shows that OT=p+(are KRP);
+TI. If P be on the second turn, the same method shows that
+OT=p+(are KRP);
 
 and, similarly, we have, for a point P on the nth turn,
 
@@ -8527,7 +9297,8 @@ For let BC be any arc of the spiral, O the origin. Draw the circle with centre O
 
 Then, by bisecting the angle BOO, bisecting the resulting angles, and so on continually, we shall ultimately arrive at an angle COr cutting off a sector of the circle less than any assigned area. Let COr be this sector.
 
-Let the other lines dividing the angle BOC into equal parts meet the spiral in P, Q, and let Or meet it in R. With O as centre and radu OB, OP, OQ, OR respectively describe arcs of circles Bp’, bBq’, pQr’, qRc’, each meeting the adjacent radii as shown in the figure. In each case the are in the ‘forward’ direction from each point will fall within, and the are in the ‘backward’ direction outside, the spiral,
+Let the other lines dividing the angle BOC into equal parts meet the spiral in P, Q, and let Or meet it in R. With O as centre and radu OB, OP, OQ, OR respectively describe arcs of circles Bp’, bBq’, pQr’, qRc’, each meeting the adjacent radii as shown in the figure. In each case the are in the ‘forward’ direction from each point will fall within, and the are in the
+‘backward’ direction outside, the spiral,
 
 ON SPIRALS, Ge |
 
@@ -8535,11 +9306,14 @@ We have now a circumscribed figure and an inscribed figure each consisting of si
 
 The sector OCr in the circumscribed figure stands alone.
 
-And (sector ORq) = (sector ORc’), (sector OQp) = (sector OQr’), (sector OPb) = (sector OP’), while the sector OBp’ in the inscribed figure stands alone.
+And (sector ORq) = (sector ORc’),
+(sector OQp) = (sector OQr’),
+(sector OPb) = (sector OP’), while the sector OBp’ in the inscribed figure stands alone.
 
 Hence, if the equal sectors be taken away, the difference between the circumscribed and inscribed figures is equal to the difference between the sectors OCr and OBp’; and this difference is less than the sector OC?r, which is itself less than any assigned area.
 
-The proof is exactly the same whatever be the number of angles into which the angle BOC is divided, the only difference being that, when the arc begins from the origin, the smallest sectors OPb, OPq’ in each figure are equal, and there is therefore no inscribed sector standing by itself, so that the difference between the circumscribed and inscribed figures is equal to the sector OCr itself.
+The proof is exactly the same whatever be the number of angles into which the angle BOC is divided, the only difference being that, when the arc begins from the origin, the smallest sectors OPb, OPq’ in each figure are equal, and there is therefore no inscribed sector standing by itself, so that the difference between the circumscribed and inscribed figures is equal to the sector
+OCr itself.
 
 H. A. Wy)
 
@@ -8562,7 +9336,8 @@ watial line. |
 
 Let O be the origin, OA the initial line, A the extremity of the first turn.
 
-Draw the ‘first circle, i.e. the circle with O as centre and OA as radius.
+Draw the ‘first circle, i.e. the circle with O as centre and
+OA as radius.
 
 Then, if C, be the area of the first circle, R, that of the first turn of the spiral bounded by OA, we have to prove that
 
@@ -8598,9 +9373,11 @@ II. If possible, suppose R, > $C.
 
 We can then inscribe a figure made up of similar sectors of
 
-circles such that, if f be its area, R,-f< Rh, — 44, whence f> 1C,.
+circles such that, if f be its area,
+R,-f< Rh, — 44, whence f> 1C,.
 
-If there are (n — 1) sectors, their radii, as OP, OQ,..., form an ascending arithmetical progression in which the least term is equal to the common difference, and the greatest term, as OY, is equal to (n—1) OP.
+If there are (n — 1) sectors, their radii, as OP, OQ,..., form an ascending arithmetical progression in which the least term is equal to the common difference, and the greatest term, as
+OY, is equal to (n—1) OP.
 
 12—2
 
@@ -8608,9 +9385,12 @@ If there are (n — 1) sectors, their radii, as OP, OQ,..., form an ascending ar
 
 Thus [Prop. 10, Cor. 1] n.0A?>3(OP? + 0Q’+...+ OY"),
 
-whence CO, > 3f, or f<4Gi;
-which is impossible, since f> 4$C,- Therefore R, + 4C,.
-Since then R, is neither greater nor less than $C, R= 4C;.
+whence CO, > 3f,
+or f<4Gi;
+which is impossible, since f> 4$C,-
+Therefore R, + 4C,.
+Since then R, is neither greater nor less than $C,
+R= 4C;.
 
 [Archimedes does not actually find the area of the spiral cut off by the radius vector OP, where P is any point on the first turn; but, in order to do this, we have only to substitute
 
@@ -8618,9 +9398,11 @@ PL
 
 L
 
-in the above proof the area of the sector KLP of the circle drawn with O as centre and OP as radius for the area C, of the ‘first circle’, while the two figures made up of similar sectors have to be circumscribed about and inscribed in the portion OEP of the spiral. The same method of proof then applies exactly, and the area of OH P is seen to be 4 (sector KLIP).
+in the above proof the area of the sector KLP of the circle drawn with O as centre and OP as radius for the area C, of the ‘first circle’, while the two figures made up of similar sectors have to be circumscribed about and inscribed in the portion
+OEP of the spiral. The same method of proof then applies exactly, and the area of OH P is seen to be 4 (sector KLIP).
 
-We can prove also, by the same method, that, if P be a point on the second, or any later turn, as the nth, the complete area described by the radius vector from the beginning up to the time when it reaches the position OP is, if C denote the area of the complete circle with O as centre and OP as radius, 4 (C+ sector KLP) or  (n—1.C + sector KLP) respectively.
+We can prove also, by the same method, that, if P be a point on the second, or any later turn, as the nth, the complete area described by the radius vector from the beginning up to the time when it reaches the position OP is, if C denote the area of the complete circle with O as centre and OP as radius,
+4 (C+ sector KLP) or  (n—1.C + sector KLP) respectively.
 
 The area so described by the radius vector is of course not the same thing as the area bounded by the last complete turn
 
@@ -8628,7 +9410,8 @@ ON SPIRALS. 181
 
 of the spiral ending at P and the intercepted portion of the radius vector OP. Thus, suppose R, to be the area bounded by the first turn of the spiral and OA, (the first turn ending at A, on the initial line), R, the area added to this by the second complete turn ending at A, on the initial line, and so on. R, has then been described twice by the radius vector when it arrives at the position 0.4,; when the radius vector arrives at the position OA,, it has described R, three times, the ring R, twice, and the ring R, once; and so on.
 
-Thus, generally, if C,, denote the area of the ‘nth circle, we shall have 4n0,, = Rn + 2Raa + 38Raot... +nR, while the actual area bounded by the outside, or the complete nth, turn and the intercepted portion of OA, will be equal to Rat Brat Ryot... +h.
+Thus, generally, if C,, denote the area of the ‘nth circle, we shall have 4n0,, = Rn + 2Raa + 38Raot... +nR, while the actual area bounded by the outside, or the complete nth, turn and the intercepted portion of OA, will be equal to
+Rat Brat Ryot... +h.
 
 It can now be seen that the results of the later Props. 25 and 26 may be obtained from the extension of Prop, 24 just given.
 
@@ -8658,14 +9441,16 @@ ae) (circle with rad. OC) + (sector BuO.
 
 =OB: OC,
 
-so that (n + ) (circle B’MC) : (sector B’MO)=OB : (OC — OB).
+so that
+(n + ) (circle B’MC) : (sector B’MO)=OB : (OC — OB).
 
 Thus —2te2 BEC a i( OB ) (1 OB ) +3}
 
 Co
 
 sector B’/MC OC 0O)F OC?
-_ 1, OB(OC + OB) + OC” 3 OC# - _ OC. OB+14(00— OBy
+_ 1, OB(OC + OB) + OC”
+3 OC# - _ OC. OB+14(00— OBy
 OC
 
 The result of Prop. 25 is a particular case of this, and the
@@ -8684,7 +9469,8 @@ Propositions 25, 26, 27.
 
 [Prop. 27.] If R, be the area of the first turn of the spiral bounded by the initial line, R, the area of the ring added by the second complete turn, R; that of the ring added by the third turn, and so on, then
 
-Be=2h,, f= 3he kh, =A, ..., i, = (0 — Lie Also t= Olly.
+Be=2h,, f= 3he kh, =A, ..., i, = (0 — Lie
+Also t= Olly.
 
 [Archimedes’ proof of Prop. 25 is, mutatis mutandis, the same as his proof of the more general Prop. 26. The latter will accordingly be given here, and applied to Prop. 25 as a particular case. ]
 
@@ -8692,7 +9478,8 @@ Let BC be an arc measured in the ‘forward’ direction on any turn of the spir
 
 Take a circle such that the square of its radius is equal to OC.OB+1(00— OB)’, and let o be a sector in it whose central angle is equal to the angle BOC.
 
-Thus a: (sector OB’C) = {0C. OB +4(0C — OB)} : OC”, and we have therefore to prove that (area of spiral OBC) =c.
+Thus a: (sector OB’C) = {0C. OB +4(0C — OB)} : OC”, and we have therefore to prove that
+(area of spiral OBC) =c.
 
 For, if not, the area of the spiral OBC (which we will call S) must be either greater or less than o.
 
@@ -8706,12 +9493,14 @@ F-S<a-S,
 
 whence F<ao.
 
-Let the radii of the successive sectors, starting from OB, be OP, 0Q,...0C. Produce OP, OQ,... to meet the circle GB.
+Let the radii of the successive sectors, starting from OB, be OP, 0Q,...0C. Produce OP, OQ,... to meet the circle
+GB.
 
 If then the lines OB, OP, OQ,... OC be n in number, the number of sectors in the circumscribed figure will be (n — 1), and the sector OB’C will also be divided into (n—1) equal sectors. Also OB, OP, OQ,...OC will form an ascending arithmetical progression of » terms.
 
 Therefore [see Prop. 11 and Cor.]
-(n—1) OC? : (OP? + 0Q? +... + OC") < 0C? : {OC. OB + 4(0C — OB)*} < (sector OB’C) : , by hypothesis, Hence, since similar sectors are as the squares of their radii, (sector OB’C) : F< (sector OB’C) : c, so that F>c.
+(n—1) OC? : (OP? + 0Q? +... + OC") < 0C? : {OC. OB + 4(0C — OB)*} < (sector OB’C) : , by hypothesis,
+Hence, since similar sectors are as the squares of their radii, (sector OB’C) : F< (sector OB’C) : c, so that F>c.
 But this is impossible, because F < o.
 Therefore S<o.
 
@@ -8729,7 +9518,8 @@ We shall have in this case [see Prop. 11 and Cor.]
 
 (n—1) OC? : (OB? + OP? +...+ OY”)
 > 00? : {00.0B + 4(00 — OB)’},
-whence (sector OB’C) : f > (sector OB’C) : a, so that i But this is impossible, because f > o.
+whence (sector OB’C) : f > (sector OB’C) : a, so that i
+But this is impossible, because f > o.
 
 Therefore So.
 
@@ -8745,47 +9535,74 @@ Thus
 
 =(2+4):4 (since r,= 27)
 
-= (foils Again, the area of the spiral bounded by OA, is equal to R, +R, (ie. the area bounded by the first turn and OA,, together with the ring added by the second turn). Also the ‘second circle’ is four times the ‘first circle, and therefore equal to 12 R,.
-Hence (RR) eR 2, or Ry + KR, = 71h, Thus Bile O ieee ek tatene si nts Ci:
+= (foils
+Again, the area of the spiral bounded by OA, is equal to
+R, +R, (ie. the area bounded by the first turn and OA,,
+together with the ring added by the second turn). Also the
+‘second circle’ is four times the ‘first circle, and therefore
+equal to 12 R,.
+Hence (RR) eR 2,
+or Ry + KR, = 71h,
+Thus Bile O ieee ek tatene si nts Ci:
 
-186 ARCHIMEDES Next, for the third turn, we have (R, + R, + Rs): (‘third circle’) = {ryrz + $ (13 — Tee =(8.2+4):3°
+186 ARCHIMEDES
+Next, for the third turn, we have
+(R, + R, + Rs): (‘third circle’) = {ryrz + $ (13 — Tee =(8.2+4):3°
 
-Piedad ref and (‘third circle’) = 9 (‘first circle’) = 2d Las therefore Rett, ait geel Ole and, by (1) above, it follows that Ree li = AM rt, eA CON ce (2),
+Piedad ref and (‘third circle’) = 9 (‘first circle’) = 2d Las therefore Rett, ait geel Ole and, by (1) above, it follows that
+Ree li = AM rt, eA CON ce (2),
 
 and so on.
-Generally, we have (Rf, + B+... +R.) : (ath circle) = {rrr + 4 (12 — Taa)} 2 Tn (R, + BR, +...+ Ry) : (n— 1th circle) = 1a Png bt Ce — ee) ee and (nth circle) : (n—] 1th Circle vest), in es Therefore (Rh, + R,+...+ Ry): (R,+ RB, +...+ Ra.) ={n(n-1) +4}: {(@-I(m-2+¥ = {8n(n—1)4+1}: {8 (m—-—1)(m—-2) 41.
+Generally, we have
+(Rf, + B+... +R.) : (ath circle) = {rrr + 4 (12 — Taa)} 2 Tn
+(R, + BR, +...+ Ry) : (n— 1th circle) = 1a Png bt Ce — ee) ee and (nth circle) : (n—] 1th Circle vest), in es
+Therefore
+(Rh, + R,+...+ Ry): (R,+ RB, +...+ Ra.)
+={n(n-1) +4}: {(@-I(m-2+¥ = {8n(n—1)4+1}: {8 (m—-—1)(m—-2) 41.
 
-Dirimendo, R, : (f+ B,+...+ Ras)
+Dirimendo,
+R, : (f+ B,+...+ Ras)
 
 =6(n—1): {3(n—1)(n—2) 41} ......... (a).
 Similarly
 
-Raa: (Ri + By +... + Ra») = 6 (n —2): {3 (n — 2) (n— 3) + 1}, from which we derive Ry: (Ry + Byo+...+ Ra.) = 6 (n— 2): {6 (n — 2) + 3(m— 2) (n—3) +1} =6(n—2).3(3 (7 —1)(n—2) 4-1)... ai (2).
+Raa: (Ri + By +... + Ra») = 6 (n —2): {3 (n — 2) (n— 3) + 1}, from which we derive
+Ry: (Ry + Byo+...+ Ra.)
+= 6 (n— 2): {6 (n — 2) + 3(m— 2) (n—3) +1} =6(n—2).3(3 (7 —1)(n—2) 4-1)... ai (2).
 
 ON SPIRALS. 187
 
 Combining (a) and (8), we obtain
 
-Fit tenes = (8 — 1) 2 (1 — 2), Thus
+Fit tenes = (8 — 1) 2 (1 — 2),
+Thus
 
 R,, R;, Ry, ... Ry are in the ratio of the successive numbers 1, 2,3...(n—1).
 
 Proposition 28.
 
-If O be the origin and BC any arc measured in the ‘forward’ direction on any turn of the spiral, let two circles be drawn (1) with centre O, and radius OB, meeting OC in OC’, and (2) with centre O and radius OC, meeting OB produced in B’.
-Then, of E denote the area bounded by the larger circular are B’C, the line B’B, and the spiral BC, while F denotes the area bounded by the smaller arc BO’, the line CC’ and the spiral BC,
+If O be the origin and BC any arc measured in the ‘forward’ direction on any turn of the spiral, let two circles be drawn
+(1) with centre O, and radius OB, meeting OC in OC’, and
+(2) with centre O and radius OC, meeting OB produced in B’.
+Then, of E denote the area bounded by the larger circular are
+B’C, the line B’B, and the spiral BC, while F denotes the area bounded by the smaller arc BO’, the line CC’ and the spiral BC,
 
 E:F={0B+2(0C— OB)} : {OB +4(OC— OB).
 
 Let o denote the area of the lesser sector OBC’; then the larger sector OB’C is equal too + H+ #.
 
-Thus [Prop. 26] (o+ F):(o + F+£)={0C.0B+4(0C— OBY 0G Ly) whence E:(o+F)={0C(00 — OB) —4(0C — OBY} : {0C.0B +4(0C — OBY} = {OB (OC — OB) + 3 (OC — OBY} :{0C.0B+ 4 (OC — OBY’}......ee (2),
+Thus [Prop. 26]
+(o+ F):(o + F+£)={0C.0B+4(0C— OBY 0G Ly) whence
+E:(o+F)={0C(00 — OB) —4(0C — OBY} : {0C.0B +4(0C — OBY} = {OB (OC — OB) + 3 (OC — OBY} :{0C.0B+ 4 (OC — OBY’}......ee (2),
 
 188 ARCHIMEDES ON SPIRALS.
-Again (c+ F+H):c=O0C: OB’.
-Therefore, by the first proportion above, ea aequalt, (c+ F):¢={00.0B+4(0C— OB)*} : OB’, whence :
+Again
+(c+ F+H):c=O0C: OB’.
+Therefore, by the first proportion above, ea aequalt,
+(c+ F):¢={00.0B+4(0C— OB)*} : OB’, whence :
 (c+ fF): F={0C.0B+14(00 — OB)’} : {OB (OC — OB) + 4(0C — OBY.
-Combining this with (2) above, we obtain E: F={OB(0C — OB) + (00 — OB)Y} : {OB (OC — OB) + 4(0C — OB)} = {0B + 2(0C — OB)} : {0B + 1(0C— OB)}.
+Combining this with (2) above, we obtain
+E: F={OB(0C — OB) + (00 — OB)Y} : {OB (OC — OB) + 4(0C — OB)} = {0B + 2(0C — OB)} : {0B + 1(0C— OB)}.
 
 ON THE EQUILIBRIUM OF PLANES
 OR
@@ -8847,7 +9664,8 @@ towards B [Post. 3]. But this is impossible, for (1) if AC = CB, the equal remai
 
 Hence AC < OB.
 
-Conversely, if the weights balance, and AC<OB, then A> B.
+Conversely, if the weights balance, and AC<OB, then
+A> B.
 
 Proposition 4.
 
@@ -8875,13 +9693,15 @@ I. Suppose the magnitudes A, B to be commensurable, and the points A, B to be th
 
 A; B=DC: CE,
 
-We have then to prove that, if A be placed at # and B at D, C is the centre of gravity of the two taken together.
+We have then to prove that, if A be placed at # and B at
+D, C is the centre of gravity of the two taken together.
 
 lilo
 
 aNS
 
-Since A, B are commensurable, so are DC, CE. Let N be a common measure of DC, CH. Make DH, DK each equal to CE, and EL (on CE produced) equal to CD. Then HH =CD, since DH=CE. Therefore ZH is bisected at H, as HK is bisected at D.
+Since A, B are commensurable, so are DC, CE. Let N be a common measure of DC, CH. Make DH, DK each equal to
+CE, and EL (on CE produced) equal to CD. Then HH =CD, since DH=CE. Therefore ZH is bisected at H, as HK is bisected at D.
 
 Thus LH, HK must each contain NV an even number of times.
 
@@ -8898,11 +9718,13 @@ ON THE EQUILIBRIUM OF PLANES I. 193"
 
 Divide LH, HK into parts each equal to NV, and A, B into parts each equal to 0. The parts of A will therefore be equal in number to those of LH, and the parts of B equal in number to those of HK. Place one of the parts of A at the middle point of each of the parts V of ZH, and one of the parts of B at the middle point of each of the parts V of HK.
 
-Then the centre of gravity of the parts of A placed at equal distances on LH will be at L, the middle point of LH [Prop. 5, Cor. 2], and the centre of gravity of the parts of B placed at equal distances along HK will be at D, the middle point of HK.
+Then the centre of gravity of the parts of A placed at equal distances on LH will be at L, the middle point of LH [Prop. 5,
+Cor. 2], and the centre of gravity of the parts of B placed at equal distances along HK will be at D, the middle point of HK.
 
 Thus we may suppose A itself applied at #, and B itself apphed at D.
 
-But the system formed by the parts O of A and B together is a system of equal magnitudes even in number and placed at equal distances along LX. And, since LE = CD, and EC = Dk, LC= CK, so that Cis the middle point of LK. Therefore C is the centre of gravity of the system ranged along LK.
+But the system formed by the parts O of A and B together is a system of equal magnitudes even in number and placed at equal distances along LX. And, since LE = CD, and EC = Dk,
+LC= CK, so that Cis the middle point of LK. Therefore C is the centre of gravity of the system ranged along LK.
 
 Therefore A acting at # and B acting at D balance about the point C.
 
@@ -8928,7 +9750,8 @@ A and B will not balance [Prop. 6], but D will be depressed.
 
 But this is impossible, since the deduction a@ was an insufficient deduction from (A +) to produce equilibrium, so that HL was still depressed.
 
-Therefore (A +a) is not too great to balance B; and similarly it may be proved that B is not too great to balance (A + @).
+Therefore (A +a) is not too great to balance B; and similarly it may be proved that B is not too great to balance
+(A + @).
 
 Hence (A+a), B taken together have their centre of gravity at C.
 
@@ -8936,7 +9759,8 @@ Proposition 8.
 
 If AB be a magnitude whose centre of gravity is C, and AD a part of wt whose centre of gravity is F, then the centre of gravity of the remaining part will be a point G on FC produced
 
-such that GO> CF=(AD a Dez).
+such that
+GO> CF=(AD a Dez).
 
 D B
 
@@ -8950,7 +9774,8 @@ The centre of gravity of any parallelogram lies on the straight line joining the
 
 Let ABCD be a parallelogram, and let EF join the middle points of the opposite sides AD, BC.
 
-If the centre of gravity does not lie on HF, suppose it to be H, and draw HK parallel to AD or BC meeting EF in K.
+If the centre of gravity does not lie on HF, suppose it to be
+H, and draw HK parallel to AD or BC meeting EF in K.
 
 ON THE EQUILIBRIUM OF PLANES I. 195
 
@@ -8975,7 +9800,8 @@ For, by the last proposition, the centre of gravity les on each of the lines whi
 Alternative proof.
 
 Let ABCD be the given parallelogram, and BD a diagonal.
-Then the triangles ABD, CDB are equal and similar, so that [Post. 4], if one be applied to the other, their centres of gravity will fall one upon the other.
+Then the triangles ABD, CDB are equal and similar, so that
+[Post. 4], if one be applied to the other, their centres of gravity will fall one upon the other.
 
 13—2
 
@@ -8983,11 +9809,16 @@ Then the triangles ABD, CDB are equal and similar, so that [Post. 4], if one be 
 
 Suppose F' to be the centre of gravity of the triangle ABD.
 Let G be the middle point of BD.
-Join FG and produce it to H, so that PG = GH.
+Join FG and produce it to H, so
+that PG = GH.
 
-If we then apply the triangle ABD to the triangle CDB so that AD falls on CB and AB on CD,the 8 c point F will fall on H.
+If we then apply the triangle
+ABD to the triangle CDB so that
+AD falls on CB and AB on CD,the 8 c
+point F will fall on H.
 
-But [by Post. 4] # will fall on the centre of gravity of CDB. Therefore H is the centre of gravity of CDB.
+But [by Post. 4] # will fall on the centre of gravity of
+CDB. Therefore H is the centre of gravity of CDB.
 
 Hence, since F’, H are the centres of gravity of the two equal triangles, the centre of gravity of the whole parallelogram is at the middle point of FH, 1. at the middle point of BD, which is the intersection of the two diagonals.
 
@@ -9016,9 +9847,13 @@ A
 
 g
 
-a) ad ¢ B D Cc Take G on AD such that ad -ag=AD: AG, and join gb, gc, GB, GC.
+a) ad ¢ B D Cc
+Take G on AD such that ad -ag=AD: AG, and join gb, gc, GB, GC.
 Then, since the triangles are similar, and bd, BD are the halves of be, BC respectively, ap: bd =AB: BD; and the angles abd, ABD are equal.
-Therefore the triangles abd, ABD are similar, and Z0aU =" DAL), Also ba: ad=BA : AD, while, from above, 00 =A eG Therefore ba: ag= BA: AG, while the angles bag, BAG are equal.
+Therefore the triangles abd, ABD are similar, and
+Z0aU =" DAL),
+Also ba: ad=BA : AD, while, from above, 00 =A eG
+Therefore ba: ag= BA: AG, while the angles bag, BAG are equal.
 Hence the triangles bag, BAG are similar, and
 
 Zabg = 2 ABG.
@@ -9060,12 +9895,18 @@ AADC : (sum of triangles on AN, NVP,...)
 SC (AN Ne oa.)
 
 =
-=n: 1 =A SAN, Similarly A ABD : (sum of triangles on AM, ML,...)\=AB: AM.
+=n: 1
+=A SAN,
+Similarly
+A ABD : (sum of triangles on AM, ML,...)\=AB: AM.
 And AC AN= Ab AM,
 
-It follows that A ABC: (sum of all the small As)=CA: AN
+It follows that
+A ABC: (sum of all the small As)=CA: AN
 > VO: OF, by parallels.
-Suppose OV produced to X so that A ABC: (sum of small As)= XO : OH, whence, dividendo, (sum of parallelograms) : (sum of small As)= XH: HO.
+Suppose OV produced to X so that
+A ABC: (sum of small As)= XO : OH, whence, dividendo,
+(sum of parallelograms) : (sum of small As)= XH: HO.
 
 Since then the centre of gravity of the triangle ABC is at H, and the centre of gravity of the part of it made up of the parallelograms is at O, it follows from Prop. 8 that the centre of gravity of the remaining portion consisting of all the small triangles taken together is at X.
 
@@ -9075,17 +9916,24 @@ Therefore the centre of gravity of the triangle cannot but lie on AD.
 
 Alternative proof.
 
-Suppose, if possible, that H, not lying on AD, is the centre of gravity of the triangle ABC. Join AH, BH, CH. Let E, F be the middle points of CA, AB respectively, and join DE, EF, FD. Wet EF meet AD in M.
+Suppose, if possible, that H, not lying on AD, is the centre
+of gravity of the triangle ABC. Join AH, BH, CH. Let
+E, F be the middle points of CA, AB respectively, and join
+DE, EF, FD. Wet EF meet AD in M.
 
 200 ARCHIMEDES
 
-Draw FK, EL parallel to AH meeting BH, CH in K, L respectively. Join KD, HD, LD, KL. Let KL meet DH in N, and join MN.
+Draw FK, EL parallel to AH meeting BH, CH in K, L respectively. Join KD, HD, LD, KL. Let KL meet DH in
+N, and join MN.
 
 Since DE is parallel to AB, the triangles ABC, EDC are similar.
 
 And, since CH= EA, and EL is parallel to AH, it follows that CL=LH. And CD=DB. Therefore BH is parallel to DL.
 
-Thus in the similar and similarly situated triangles ABC, EDC the straight lines AH, BH are respectively parallel to EL, DL; and it follows that H, LZ are similarly situated with respect to the triangles respectively.
+Thus in the similar and similarly situated triangles ABC,
+EDC the straight lines AH, BH are respectively parallel to
+EL, DL; and it follows that H, LZ are similarly situated with
+respect to the triangles respectively.
 
 But H is, by hypothesis, the centre of gravity of ABC.
 Therefore LZ is the centre of gravity of HDC. [Prop. 11]
@@ -9094,9 +9942,11 @@ Similarly the point AK is the centre of gravity of the triangle FBD.
 
 And the triangles FBD, EDC are equal, so that the centre of gravity of both together is at the middle point of KZ, i.e. at the point JV.
 
-The remainder of the triangle ABO, after the triangles FBD, EDC are deducted, is the parallelogram AFDE, and the centre of gravity of this parallelogram is at M, the intersection of its diagonals.
+The remainder of the triangle ABO, after the triangles FBD,
+EDC are deducted, is the parallelogram AFDE, and the centre of gravity of this parallelogram is at M, the intersection of its diagonals.
 
-It follows that the centre of gravity of the whole triangle ABC must le on MN; that is, MN must pass through H, which is impossible (since MN is parallel to 4H).
+It follows that the centre of gravity of the whole triangle
+ABC must le on MN; that is, MN must pass through H, which is impossible (since MN is parallel to 4H).
 
 Therefore the centre of gravity of the triangle ABC cannot but le on AD.
 
@@ -9108,7 +9958,8 @@ It follows at once from the last proposition that the centre of gravity of any t
 
 Proposition 15.
 
-If AD, BC be the two parallel sides of a trapezium ABCD, AD being the smaller, and if AD, BC be bisected at H, F respectively, then the centre of gravity of the trapezium ws at a point G on EF such that
+If AD, BC be the two parallel sides of a trapezium ABCD,
+AD being the smaller, and if AD, BC be bisected at H, F respectively, then the centre of gravity of the trapezium ws at a point G on EF such that
 
 GE: GF=(2BC+ AD): (2AD+ BC).
 
@@ -9116,7 +9967,8 @@ Produce BA, CD to meet at O. Then FE produced will
 
 also pass through O, since AH = HD, and BF = FC.
 
-Now the centre of gravity of the triangle OAD will le on OE, and that of the triangle OBC will le on OF. [Prop. 13]
+Now the centre of gravity of the triangle OAD will le on
+OE, and that of the triangle OBC will le on OF. [Prop. 13]
 
 It follows that the centre of gravity of the remainder, the trapezium ABCD, will also lie on OF. [ Prop. 8]
 
@@ -9150,7 +10002,8 @@ DL DBC =A ABD=KG GH
 But A DBC: A ABD=BC: AD.
 Therefore BC: AD=VG: GW.
 
-It follows that (2BC0+ AD):(2AD+ BO)=(2VG+ GW): (2GW+VG)
+It follows that
+(2BC0+ AD):(2AD+ BO)=(2VG+ GW): (2GW+VG)
 
 =EHG : GF, ©. ESD:
 
@@ -9210,23 +10063,29 @@ pairs of angles in order, will be parallel to the base of the segment,
 
 And these properties will have to be proved in their proper places (€év tats ta&eou).”
 
-[The last words indicate an intention to give these propositions in their proper connexion with systematic proofs; but the intention does not appear to have been carried out, or at least we know of no lost work of Archimedes in which they could have appeared. The results can however be easily derived from propositions given in the Quadrature of the Parabola as follows.
+[The last words indicate an intention to give these propositions in their proper connexion with systematic proofs; but the intention does not appear to have been carried out, or at least we know of no lost work of Archimedes in which they could have appeared. The results can however be easily derived from propositions given in the Quadrature of the
+Parabola as follows.
 
 (1) Let BRQPApgrb be a figure inscribed ‘in the recognised manner’ in the parabolic segment BAb of which Bb is the base, A the vertex and AO the diameter.
 
-Bisect each of the lines BQ, BA, QA, Ag, Ab, gb, and through the middle points draw lines parallel to AO meeting Bb in G, F, £, e, fg respectively.
+Bisect each of the lines BQ, BA, QA, Ag, Ab, gb, and through the middle points draw lines parallel to AO meeting
+Bb in G, F, £, e, fg respectively.
 
 206 ARCHIMEDES
 
-These lines will then pass through the vertices R, Q, P, p,q rv of the respective parabolic segments [Quadrature of the Parabola, Prop. 18], ie. through the angular points of the inscribed figure (since the triangles and segments are of equal height).
+These lines will then pass through the vertices R, Q, P, p,q rv of the respective parabolic segments [Quadrature of the
+Parabola, Prop. 18], ie. through the angular points of the inscribed figure (since the triangles and segments are of equal height).
 
-Also BG=@F=FE=E0, and Oe=ef=fg=gb. But BO = Ob, and therefore all the parts mto which Bb is divided are equal.
+Also BG=@F=FE=E0, and Oe=ef=fg=gb. But
+BO = Ob, and therefore all the parts mto which Bb is divided are equal.
 
-If now AB, RG meet in L, and Ab, rg in 1, we have BG: GL = BO: OA, by parallels, =60:0A
+If now AB, RG meet in L, and Ab, rg in 1, we have
+BG: GL = BO: OA, by parallels, =60:0A
 
 = bg > gl, whence GL = gl.
 
-Again [zbed., Prop. 4] GL: LR=BO : 06 =b0: Og
+Again [zbed., Prop. 4]
+GL: LR=BO : 06 =b0: Og
 
 =Ol lr;
 and, since GL =gl, LR=lIr.
@@ -9239,7 +10098,10 @@ Similarly it may be shown that Pp, Qq are each parallel to Bo.
 (2) Since RGgr is a parallelogram, and RG, rg are parallel to AO, while GO= Og, it follows that Rr is bisected by AO.
 
 And similarly for Pp, Qq.
-(3) Lastly, if V, W,X be the points of bisection of Py, Qy, Rr, AV: AW SAX = A0=PV*-OW* RX BO. =] 54.59.16) whence AY AVG all gee) ed ess ee Fe
+(3) Lastly, if V, W,X be the points of bisection of Py,
+Qy, Rr,
+AV: AW SAX = A0=PV*-OW* RX BO.
+=] 54.59.16) whence AY AVG all gee) ed ess ee Fe
 
 ON THE EQUILIBRIUM OF PLANES II. 207
 
@@ -9257,12 +10119,14 @@ If BAB’, bab’ be two similar parabolic segments whose diameters are AO, ao r
 
 [Archimedes enunciates this proposition as true of similar segments, but it is equally true of segments which are not similar, as the course of the proof will show.]
 
-Suppose BRQPAP’Q'R’B’, brqpap’qr'b’ to be the two figures inscribed ‘in the recognised manner. Join PP’, QQ’, RR’ meeting AO in L, M, N, and pp’, qq’, rr’ meeting ao in l, m, n.
+Suppose BRQPAP’Q'R’B’, brqpap’qr'b’ to be the two figures inscribed ‘in the recognised manner. Join PP’, QQ’,
+RR’ meeting AO in L, M, N, and pp’, qq’, rr’ meeting ao in l, m, n.
 
 Then [Lemma (3)]
 
 AW Re BOE I Wa INGO) = eo Ocal, =al:lm:mn : no, so that AO, ao are divided in the same proportion.
-Also, by reversing the proof of Lemma (3), we see that PP pp =Q0 290 =A 2 tr = BB: 0b:
+Also, by reversing the proof of Lemma (3), we see that
+PP pp =Q0 290 =A 2 tr = BB: 0b:
 
 Since then RR’: BB'=rr’: bb’, and these ratios respec-
 
@@ -9281,8 +10145,10 @@ Moreover the corresponding trapezia and triangles are, each to each, in the same
 Therefore the centres of gravity of the complete inscribed figures divide AO, ao in the same proportion.
 
 Proposition 4.
-The centre of gravity of any parabolic segment cut off by a straight line lies on the diameter of the segment.
-Let BAB’ be a parabolic segment, A its vertex and AO its diameter.
+The centre of gravity of any parabolic segment cut off by a
+straight line lies on the diameter of the segment.
+Let BAB’ be a parabolic segment, A its vertex and AO its
+diameter.
 Then, if the centre of gravity of the segment does not lie on
 
 AO, suppose it to be, if possible, the point F. Draw FE parallel to AO meeting BB’ in £.
@@ -9300,7 +10166,8 @@ Let the inscribed figure be drawn accordingly ; its centre of gravity then lies 
 
 Join HF and produce it to meet in K the line through B parallel to AO.
 
-Then we have (inscribed figure) : (remainder of segmt.) > A ABB’: S
+Then we have
+(inscribed figure) : (remainder of segmt.) > A ABB’: S
 > BE: HO
 Sod SL ad id a &
 
@@ -9329,7 +10196,8 @@ F is then the centre of gravity of the triangle ABB’.
 Bisect AB, AB’ in D, D" respectively, and join DD’ meeting AO in £.
 Draw DQ, D’Q’ parallel to OA to meet the curve. QD, Q'D’ will then be the diameters of the segments whose bases are AB, AB’, and the centres of gravity of those segments will le respectively on QD, Q'D’ [Prop. 4]. Let them be H, H’, and join HH’ meeting AO in K.
 
-Now QD, Q’D’ are equal*, and therefore the segments of which they are the diameters are equal [On Conoids and Spheroids, Prop. 3}.
+Now QD, Q’D’ are equal*, and therefore the segments of which they are the diameters are equal [On Conoids and
+Spheroids, Prop. 3}.
 
 * This may either be inferred from Lemma (1) above (since QQ’, DD’ are
 both parallel to BB’), or from Prop. 19 of the Quadrature of the Parabola, which applies equally to Q or Q’.
@@ -9342,17 +10210,22 @@ Hence the centre of gravity of the equal segments AQB,
 AQ’B’ taken together is K, where K lies between H and A.
 And the centre of gravity of the triangle ABB’ is F.
 
-It follows that the centre of gravity of the whole segment BAB’ lies between K and F, and is therefore nearer to the vertex A than F is.
+It follows that the centre of gravity of the whole segment
+BAB’ lies between K and F, and is therefore nearer to the vertex A than F is.
 
 Secondly, take the five-sided figure BQAQ’B’ inscribed ‘in the recognised manner, QD, Q’D’ being, as before, the diameters of the segments AQB, AQ’B’.
 
 Then, by the first part of this proposition, the centre of gravity of the segment AQB (lying of course on QD) is nearer to @ than the centre of gravity of the triangle AQB is. Let the centre of gravity of the segment be H, and that of the triangle J.
 
-Similarly let H’ be the centre of gravity of the segment AQ’B’,and J’ that of the triangle AQ’B’.
+Similarly let H’ be the centre of gravity of the segment
+AQ’B’,and J’ that of the triangle AQ’B’.
 
 It follows that the centre of gravity of the two segments AQB, AQ’ B’ taken together is K, the middle point of HH’, and that of the two triangles AQB, AQ’B’ is J, the middle point of IL’.
 
-If now the centre of gravity of the triangle ABB’ be F, the centre of gravity of the whole segment BAB’ (i.e. that of the triangle ABB’ and the two segments AQB, AQ’B’ taken together) is a point G on KF determined by the proportion (sum of segments AQB, AQ’B’): AABB’=FG: GK. [I1.6, 7]
+If now the centre of gravity of the triangle ABB’ be F, the centre of gravity of the whole segment BAB’ (i.e. that of the triangle ABB’ and the two segments
+AQB, AQ’B’ taken together) is a point
+G on KF determined by the proportion
+(sum of segments AQB, AQ’B’): AABB’=FG: GK. [I1.6, 7]
 
 * There is clearly some interpolation in the text here, which has the words
 kal érel mapadrd\ndoypaymov éorc 70 OZHI. It is not yet proved that H’D'DH is a parallelogram ; this can only be inferred from the fact that H, H’ divide QD, Q'D’ respectively in the same ratio. But this latter property does not appear till Prop. 7, and is then only enunciated of similar segments. The interpolation must have been made before Eutovius’ time, because he has a note on the phrase, and explains it by gravely assuming that H, H’ divide QD, Q’D’ respectively in the same ratio.
@@ -9365,7 +10238,8 @@ And the centre of gravity of the inscribed figure BQAQ’B’ is a point F’ on
 
 (AAQBS AAQ BS) AASB a iE TP TG
 
-[Hence TUG AGA Ga Ee 4 i Aes BY by or Gig: PG ahh E and, componendo, FK:FG<FL: FF’, while FK> FL] Therefore FG > FI’, or G lies nearer than F” to the vertex A.
+[Hence TUG AGA Ga Ee 4 i Aes BY by or Gig: PG ahh E and, componendo, FK:FG<FL: FF’, while FK> FL]
+Therefore FG > FI’, or G lies nearer than F” to the vertex A.
 
 Using this last result, and proceeding in the same way, we can prove the proposition for any figure inscribed ‘in the recognised manner.’
 
@@ -9375,15 +10249,18 @@ Given a segment of a parabola cut off by a straight line, rt ws possible to insc
 
 Let BAB’ be the segment, AO its diameter, G its centre of gravity, and ABB’ the triangle inscribed ‘in the recognised manner,’
 
-Let D be the assigned length and S an area such that AGE DAB HS
+Let D be the assigned length and S an area such that
+AGE DAB HS
 
 In the segment inscribe ‘in the recognised manner’ a figure such that the sum of the segments left over is less than WN.
 Let F be the centre of gravity of the inscribed figure.
 
 We shall prove that F@ < D.
 For, if not, #G must be either equal to, or greater than, D.
-And clearly (inscribed fig.) : (sum of remaining segmts.)
-SABES A GD
+And clearly
+(inscribed fig.) : (sum of remaining segmts.)
+SABES
+A GD
 > AG: FG, by hypothesis (since FG < D).
 
 ON THE EQUILIBRIUM OF PLANES II, 213
@@ -9402,7 +10279,8 @@ Proposition 7.
 
 If there be two similar parabolic segments, their centres of gravity dinde their diameters in the same ratio.
 
-[This proposition, though enunciated of similar segments only, like Prop. 3 on which it depends, is equally true of any segments. This fact did not escape Archimedes, who uses the proposition in its more general form for the proof of Prop. 8 immediately following. ]
+[This proposition, though enunciated of similar segments only, like Prop. 3 on which it depends, is equally true of any segments. This fact did not escape Archimedes, who uses the proposition in its more general form for the proof of
+Prop. 8 immediately following. ]
 
 Let BAB’, bab’ be the two similar segments, AO, ao thei diameters, and G, g their centres of gravity respectively.
 
@@ -9424,25 +10302,30 @@ But APO ai oO
 
 < ag : go, by hypothesis.
 Therefore af : fo<ag : go; which is impossible.
-It follows that G, g cannot but divide AO, ao in the same ratio,
+It follows that G, g cannot but divide AO, ao in the same
+ratio,
 
 Proposition 8.
 
 If AO be the diameter of a parabolic segment, and G tts
 
-centre of gravity, then AG=8 GO.
+centre of gravity, then
+AG=8 GO.
 
 Let the segment be BAB’. Inscribe the triangle ABB’ ‘in the recognised manner,’ and let #’ be its centre of gravity.
 
 Bisect AB, AB’ in D, D’, and draw DQ, D’Q’ parallel to OA to meet the curve, so that QD, Q’D’ are the diameters of the segments AQB, AQ’B’ respectively,
 
-Let H, H’ be the centres of gravity of the segments AQB, AQ’B' respectively. Join QQ’, HH’ meeting AO in V, K respectively,
+Let H, H’ be the centres of gravity of the segments AQB,
+AQ’B' respectively. Join QQ’, HH’ meeting AO in V, K respectively,
 
 ON THE EQUILIBRIUM OF PLANES II. DAL)
 
-Kis then the centre of gravity of the two segments AQB, AQ’ B’ taken together.
+Kis then the centre of gravity of the two segments AQB,
+AQ’ B’ taken together.
 
-Now AG<GQ0s0H fH), [Prop. 7] whence AO: 0G=QD: HD.
+Now AG<GQ0s0H fH),
+[Prop. 7] whence AO: 0G=QD: HD.
 But AO=4QD [as is easily proved by means of Lemma (3), p. 206].
 Therefore OG=4HD;
 and, by subtraction, AG=4Q4H.
@@ -9450,8 +10333,14 @@ Also, by Lemma (2), QQ’ is paral-
 
 lel to BB’ and therefore to DD’. It follows from Prop. 7 that HH’ is also parallel to QQ’ or DD’,
 
-and hence OH= Vi, Therefore AG=4VK, and AV+KG=3VK.
-Measuring VL along VK so that VL =1AYV, we have Gee SL atawenie cc doe smit wesc e es (1) Again AO=4AV [Lemma (3)] =3AlL, since AV=3V ZL, whence Adv) AO = OF cssscessuuastaoe. (2).
+and hence OH= Vi,
+Therefore AG=4VK,
+and AV+KG=3VK.
+Measuring VL along VK so that VL =1AYV, we have
+Gee SL atawenie cc doe smit wesc e es (1)
+Again AO=4AV [Lemma (3)]
+=3AlL, since AV=3V ZL,
+whence Adv) AO = OF cssscessuuastaoe. (2).
 Now, by I. 6, 7,
 
 A ABB’ : (sum of segmts. AQB, AQ’B’)=KG : GF, and A ABB’ =3 (sum of segments AQB, AQ’B’)
@@ -9466,7 +10355,8 @@ Therefore LF=LK+KG4+GF
 
 216 ARCHIMEDES
 
-And, from (2), LF=(AO—-AL- OF)=1A0= OF.
+And, from (2),
+LF=(AO—-AL- OF)=1A0= OF.
 
 Therefore OF=5GF, and OG = 6GF.
 But AO =30F = 15GF.
@@ -9479,10 +10369,13 @@ Proposition 9 (Lemma).
 
 If a, b, ¢, d be four lines in continued proportion and in descending order of magnitude, and if d:(a—d)=x:2(a—-oc), and (2a+4b+6c+3d) : (5a+10b+10¢ + 5d)=y : (a—c), it is required to prove that
 
-e+y=2a, [The following is the proof given by Archimedes, with the only difference that it is set out in A
+e+y=2a,
+[The following is the proof given by Archimedes, with the only difference that it is set out in A
 
 algebraical instead of geometrical notation.
-This is done in the particular case simply in order to make the proof easier to follow. r Archimedes exhibits his lines in the figure reproduced in the margin, but, now that it is A possible to use algebraical notation, there is H no advantage in using the figure and the more cumbrous notation which only obscures the course of the proof. The relation between Archimedes’ figure and the letters used below is as follows; B AB=a, TB=6, AB=c, EB=d, ZH =a, HO=y, AO =z.)
+This is done in the particular case simply in order to make the proof easier to follow. r
+Archimedes exhibits his lines in the figure reproduced in the margin, but, now that it is A possible to use algebraical notation, there is H no advantage in using the figure and the more cumbrous notation which only obscures the course of the proof. The relation between Archimedes’ figure and the letters used below is as follows; B
+AB=a, TB=6, AB=c, EB=d, ZH =a, HO=y, AO =z.)
 
 We have sist g =e (1),
 
@@ -9498,7 +10391,8 @@ Now
 
 ON THE EQUILIBRIUM OF PLANES II. 214
 
-And, in like manner, Dee b+e ¢_a-—c d wd esd
+And, in like manner,
+Dee b+e ¢_a-—c d wd esd
 
 It follows from the last two relations that
 
@@ -9510,18 +10404,23 @@ Suppose z to be so taken that
 ye Shana shoe etiere (4),
 
 so that z¢<(c—d).
-a-c+z_ 2a+4b+6ce+3d a—c 2(a+d)+4(b+c) And, by hypothesis, a-—c_ 5(a+d)+10(b+c)
+a-c+z_ 2a+4b+6ce+3d a—c 2(a+d)+4(b+c)
+And, by hypothesis, a-—c_ 5(a+d)+10(b+c)
 
 Therefore
 
-y 2a+4b4+ 6c+3d ” a—c+z 5(a+d)+10(b+c) 5 “ so that Je SOUSA IUE aN) GOR C53) Again, dividing (8) by (4) crosswise, we obtain ne 2a+3b+¢ c—-d 2(a+d)+4(b+e)’ e—-d—-z 6+3¢+2d whence ide SOC ea rey (6).
+y 2a+4b4+ 6c+3d ” a—c+z 5(a+d)+10(b+c) 5 “ so that Je SOUSA IUE aN) GOR C53)
+Again, dividing (8) by (4) crosswise, we obtain ne 2a+3b+¢ c—-d 2(a+d)+4(b+e)’ e—-d—-z 6+3¢+2d whence ide SOC ea rey (6).
 But, by (2), ec—d_ a—b 3(b-c) 2(¢-—d) i> = 6 ae 30 (asco ae: e—d_ (a—b)+3(b—c)+2(c—d) so that Fe eer a ae (7).
 
-Combining (6) and (7), we have c—-d-z SG=))F80— or 2(c—d) d 2(a+d)+4(b+¢) C—z 3a + 6b + 3¢
+Combining (6) and (7), we have c—-d-z SG=))F80— or 2(c—d) d 2(a+d)+4(b+¢)
+C—z 3a + 6b + 3¢
 
-whence d aoe Leah ao) Fs Me ene oe And, since [by (1)]
+whence d aoe Leah ao) Fs Me ene oe
+And, since [by (1)]
 
-e~d b—c  a—b Cad eb hoe ab
+e~d b—c  a—b
+Cad eb hoe ab
 
 218 ARCHIMEDES
 
@@ -9540,19 +10439,30 @@ d  2(at+d)+4(b+c)’ and it follows, ex aequali, that
 
 But, by (8),
 
-C—28 23(G-e) +60) b> B® a  8{2(a+c)+4b} 3°2 2 : a-c+z 95 And, by (5), ee, Therefore 2 - ARES or a+y=?a
+C—28 23(G-e) +60) b> B® a  8{2(a+c)+4b} 3°2 2 : a-c+z 95
+And, by (5), ee,
+Therefore 2 -
+ARES or a+y=?a
 
 Proposition 10.
 
 If PP'B'B be the portion of a parabola intercepted between two parallel chords PP’, BB’ bisected respectively in N, O by the diameter ANO (N being nearer than O to A, the vertex of the segments), and if NO be divided into five equal parts of which LM is the middle one (L being nearer than M to N), then, if G be a point on LM such that
 
-LG: GM=BO*.(2PN + BO): PN*.(2B0+ PN), G will be the centre of gravity of the area PP’ B' B.
-Take a line ao equal to AO, and an on it equal to AN. Let p, ¢ be points on the line ao such that GO SOP = GG SUNG ...<Svnaus ceeneeerces (1), Q0 2 ONS OG Op ese ccnetpooene (2), [whence ao : aq = aq : an=an : ap, or ao, ag, an, ap are lines in continued proportion and in descending order of magnitude].
+LG: GM=BO*.(2PN + BO): PN*.(2B0+ PN),
+G will be the centre of gravity of the area PP’ B' B.
+Take a line ao equal to AO, and an on it equal to AN. Let
+p, ¢ be points on the line ao such that
+GO SOP = GG SUNG ...<Svnaus ceeneeerces (1),
+Q0 2 ONS OG Op ese ccnetpooene (2),
+[whence ao : aq = aq : an=an : ap, or ao, ag, an, ap are lines in
+continued proportion and in descending order of magnitude].
 Measure along GA a length GF such that
 
 ON THE EQUILIBRIUM OF PLANES II. 219
 
-Then, since PN, BO are ordinates to ANO, BO? : PN? =A: AN = ao: an = ao’: aq’, by (1), so that BOLPN S002 09 and BOS PN = 00 Lae = (ao: aqg).(aq : an).(an: ap) SON CUD ninsk eens oho oad osname (5).
+Then, since PN, BO are ordinates to ANO,
+BO? : PN? =A: AN = ao: an = ao’: aq’, by (1), so that BOLPN S002 09 and BOS PN = 00 Lae = (ao: aqg).(aq : an).(an: ap)
+SON CUD ninsk eens oho oad osname (5).
 
 B'
 Thus (segment BAB’) : (segment PAP’) sh A Dg it abe = ROle PNY
@@ -9561,16 +10471,24 @@ Thus (segment BAB’) : (segment PAP’) sh A Dg it abe = ROle PNY
 
 (area PP’B’B) : (segment PAP’) =op : ap = O17 Gaby (3),
 
-Now BO? .(2PN + BO): BO? =(2PN + BO): BO =(2aq+ ao) : ao, by (4), BO EN =00.:ap, by (5), and PN*:PN’.2BO+PN)=PN : (2B0+ PN) =aq: (2a0+aq), by (4), = ap: (2an+ ap), by (2).
+Now BO? .(2PN + BO): BO? =(2PN + BO): BO =(2aq+ ao) : ao, by (4),
+BO EN =00.:ap, by (5), and PN*:PN’.2BO+PN)=PN : (2B0+ PN) =aq: (2a0+aq), by (4), = ap: (2an+ ap), by (2).
 
 220 ARCHIMEDES.
 
-Hence, ex aequalt, BO’ .(2PN + BO): PN’.(2B0 + PN) = (2aq + ao) : (2an + ap), so that, by hypothesis, LG : GM =(2aq + ao) : (2an + ap).
-Componendo, and multiplying the antecedents by 5, ON : GM= {5 (ao+ap)+10 (aq +an)} : (2an + ap).
-Bat ON: OU=5 22 = {5 (ao +ap)+10(aq+an)} : {2(ao+ap)+4(ag+an)}.
+Hence, ex aequalt,
+BO’ .(2PN + BO): PN’.(2B0 + PN) = (2aq + ao) : (2an + ap),
+so that, by hypothesis,
+LG : GM =(2aq + ao) : (2an + ap).
+Componendo, and multiplying the antecedents by 5,
+ON : GM= {5 (ao+ap)+10 (aq +an)} : (2an + ap).
+Bat ON: OU=5 22
+= {5 (ao +ap)+10(aq+an)} : {2(ao+ap)+4(ag+an)}.
 
-It follows that ON : OG = {5 (ao + ap)+10 (aq +an)} : (2a0 + 4aq + Gan + 8ap).
-Therefore (2a0 + 4aq + Gan + 8ap) : {5 (ao+ap)+10(aqg+an)} = 0G: ON
+It follows that
+ON : OG = {5 (ao + ap)+10 (aq +an)} : (2a0 + 4aq + Gan + 8ap).
+Therefore
+(2a0 + 4aq + Gan + 8ap) : {5 (ao+ap)+10(aqg+an)} = 0G: ON
 
 = OG : on.
 And ap : (ao —ap)=ap : op = GF: OL, by hypothesis, = GF : Son,
@@ -9583,25 +10501,30 @@ Thus F’ is the centre of gravity of the segment BAB’. [Prop. 8]
 Let H be the centre of gravity of the segment PAP’, so that AH =3 AN.
 
 And, since AP =3A0, we have, by subtraction, HF =20N.
-But, by (6) above, (area PP’B’B) : (segment PAP’)=30N: GF et ORIG,
+But, by (6) above,
+(area PP’B’B) : (segment PAP’)=30N: GF et ORIG,
 
-Thus, since #’, H are the centres of gravity of the segments BAB’, PAP’ respectively, it follows [by I. 6, 7] that G is the centre of gravity of the area PP’B’B,
+Thus, since #’, H are the centres of gravity of the segments
+BAB’, PAP’ respectively, it follows [by I. 6, 7] that G is the centre of gravity of the area PP’B’B,
 
 THE SAND-RECKONER.
 
-“THERE are some, king Gelon, who think that the number of the sand is infinite in multitude; and I mean by the sand not only that which exists about Syracuse and the rest of Sicily but also that which is found in every region whether inhabited or uninhabited. Again there are some who, without regarding it as infinite, yet think that no number has been named which is great enough to exceed its multitude. And it is clear that they who hold this view, if they imagined a mass made up of sand in other respects as large as the mass of the earth, including in it all the seas and the hollows of the earth filled up to a height equal to that of the highest of the mountains, would be many times further still from recognising that any number could be expressed which exceeded the multitude of the sand so taken. But I will try to show you by means of geometrical proofs, which you will be able to follow, that, of the numbers named by me and given in the work which I sent to Zeuxippus, some exceed not only the number of the mass of sand equal in magnitude to the earth filled up in the way described, but also that of a mass equal in magnitude to the universe. Now you are aware that ‘universe’ is the name given by most astronomers to the sphere whose centre is the centre of the earth and whose radius is equal to the straight line between the centre of the sun and the centre of the earth.
+“THERE are some, king Gelon, who think that the number of the sand is infinite in multitude; and I mean by the sand not only that which exists about Syracuse and the rest of Sicily but also that which is found in every region whether inhabited or uninhabited. Again there are some who, without regarding it as infinite, yet think that no number has been named which is great enough to exceed its multitude. And it is clear that they who hold this view, if they imagined a mass made up of sand in other respects as large as the mass of the earth, including in it all the seas and the hollows of the earth filled up to a height equal to that of the highest of the mountains, would be many times further still from recognising that any number could be expressed which exceeded the multitude of the sand so taken. But I will try to show you by means of geometrical proofs, which you will be able to follow, that, of the numbers named by me and given in the work which I sent to
+Zeuxippus, some exceed not only the number of the mass of sand equal in magnitude to the earth filled up in the way described, but also that of a mass equal in magnitude to the universe. Now you are aware that ‘universe’ is the name given by most astronomers to the sphere whose centre is the centre of the earth and whose radius is equal to the straight line between the centre of the sun and the centre of the earth.
 This is the common account (Ta ypadopeva), as you have heard from astronomers. But Aristarchus of Samos brought out a
 
 MOIR ARCHIMEDES
 
 book consisting of some hypotheses, in which the premisses lead to the result that the universe is many times greater than that now so called. His hypotheses are that the fixed stars and the sun remain unmoved, that the earth revolves about the sun in the circumference of a circle, the sun lying in the middle of the orbit, and that the sphere of the fixed stars, situated about the same centre as the sun, is so great that the circle in which he supposes the earth to revolve bears such a proportion to the distance of the fixed stars as the centre of the sphere bears to its surface. Now it is easy to see that this is impossible; for, since the centre of the sphere has no magnitude, we cannot conceive it to bear any ratio whatever to the surface of the sphere. We must however take Aristarchus to mean this: since we conceive the earth to be, as it were, the centre of the universe, the ratio which the earth bears to what we describe as the ‘universe’ is the same as the ratio which the sphere containing the circle in which he supposes the earth to revolve bears to the sphere of the fixed stars. For he adapts the proofs of his results to a hypothesis of this kind, and in particular he appears to suppose the magnitude of the sphere in which he represents the earth as moving to be equal to what we call the ‘ universe.’
 
-I say then that, even if a sphere were made up of the sand, as great as Aristarchus supposes the sphere of the fixed stars to be, I shall still prove that, of the numbers named in the Principles*, some exceed in multitude the number of the sand which is equal in magnitude to the sphere referred to, provided that the following assumptions be made.
+I say then that, even if a sphere were made up of the sand, as great as Aristarchus supposes the sphere of the fixed stars to be, I shall still prove that, of the numbers named in the
+Principles*, some exceed in multitude the number of the sand which is equal in magnitude to the sphere referred to, provided that the following assumptions be made.
 
 1. The perimeter of the earth is about 3,000,000 stadia and
 not greater.
 
-It is true that some have tried, as you are of course aware, to prove that the said perimeter is about 300,000 stadia. But I go further and, putting the magnitude of the earth at ten times the size that my predecessors thought it, I suppose its perimeter to be about 3,000,000 stadia and not greater.
+It is true that some have tried, as you are of course aware, to prove that the said perimeter is about 300,000 stadia. But
+I go further and, putting the magnitude of the earth at ten times the size that my predecessors thought it, I suppose its perimeter to be about 3,000,000 stadia and not greater.
 
 *Apxal was apparently the title of the work sent to Zeuxippus. Cf. the note attached to the enumeration of lost works of Archimedes in the Introduction, Chapter II., ad jin.
 
@@ -9675,20 +10598,25 @@ Again, since CA =CO, and AWM is perpendicular to CO, while OF is perpendicular t
 
 AM = OF.
 Therefore AB=2AM = (diameter of sun).
-Thus (diameter of sun) < 73,00, by (a), and, a fortior, (diameter of earth) < 71,00. [Assumption 2]
+Thus (diameter of sun) < 73,00, by (a), and, a fortior,
+(diameter of earth) < 71,00. [Assumption 2]
 
 H. A. 15
 
 226 ARCHIMEDES
 
-Hence CH + OK < 33,00, so that HK > 23,00, or COM ea LOOr 09, And CO>CF, while HK < EQ.
+Hence CH + OK < 33,00, so that HK > 23,00, or COM ea LOOr 09,
+And CO>CF, while HK < EQ.
 Therefore CREO NOOO Oe fas caer eter (B).
 
 Now in the right-angled triangles CFO, LQO, of the sides about the right angles,
 
 OF = OQ, but EQ < CF (since EO < CO).
-Therefore ZOEQ: ZOCF>CO: EO, but < CF: EQ*.
-Doubling the angles, Ze EQ LACB A ORZ EO < 100 : 99, by (8) above.
+Therefore ZOEQ: ZOCF>CO: EO,
+but < CF: EQ*.
+Doubling the angles,
+Ze EQ LACB A ORZ EO
+< 100 : 99, by (8) above.
 
 But — ZPEQ > xt5h, by hypothesis.
 Therefore ZACB > 3235R
@@ -9696,7 +10624,8 @@ Therefore ZACB > 3235R
 
 It follows that the arc AB is greater than ,1,th of the circumference of the great circle AOB.
 
-Hence, a fortiort, AB >(side of chiliagon inscribed in great circle),
+Hence, a fortiort,
+AB >(side of chiliagon inscribed in great circle),
 
 and AB is equal to the diameter of the sun, as proved above.
 
@@ -9756,7 +10685,9 @@ We can go on in this way till we reach the 100,000,000th order of the second per
 
 III. Taking P’ as the unit of the first order of the third period, we proceed in the same way till we reach the 100,000,000th order of the third period ending with P*.
 
-IV. Taking P* as the unit of the first order of the fourth period, we continue the same process until we arrive at the 100,000,000th order of the 100,000,000th period ending with P10,000,00, This last number is expressed by Archimedes as “a myriad-myriad units of the myriad-myriad-th order of the myriad-myriad-th period (ai wuptaxiopupiocras Tmeptodov mupia-KigpuplooT@y apLOuay pupiar wupiddes),” which is easily seen to be 100,000,000 times the product of (100,000,000) and
+IV. Taking P* as the unit of the first order of the fourth period, we continue the same process until we arrive at the 100,000,000th order of the 100,000,000th period ending with
+P10,000,00, This last number is expressed by Archimedes as “a myriad-myriad units of the myriad-myriad-th order of the myriad-myriad-th period (ai wuptaxiopupiocras Tmeptodov mupia-
+KigpuplooT@y apLOuay pupiar wupiddes),” which is easily seen to be 100,000,000 times the product of (100,000,000) and
 
 P%,990,999 he), P200,000,000
 
@@ -9775,7 +10706,8 @@ SECOND PERIOD.
 First order. Numbers from P.1 to P.108,
 Second order. ¥ re 2-107 to PS LOY.
 
-(108)th order. :: » — P.108- 82 to P.108: (or PSY,
+(108)th order. :: » — P.108- 82 to
+P.108: (or PSY,
 
 (10*)TH PERIOD.
 First order.
@@ -9783,7 +10715,8 @@ Second order.
 
 : SAE tore elo >» SP LP YO toe hae
 
-(10*)th order. a » P1081 108-00) to Ee 10S Geri
+(10*)th order. a » P1081 108-00) to
+Ee 10S Geri
 
 The prodigious extent of this scheme will be appreciated when it is considered that the last number in the first period would be represented now by 1 followed by 800,000,000 ciphers, while the last number of the (10°)th period would require 100,000,000 times as many ciphers, i.e. 80,000 million millions of ciphers. ]
 
@@ -9802,17 +10735,20 @@ A,,.A, will be a term in the same series and will be as many terms distant from 
 
 Take the term which is distant from A, by the same number of terms as A,, is distant from A,. This number of terms is m (the first and last being both counted). Thus the term to be taken is m terms distant from A,, and is therefore the term Amini.
 
-We have therefore to prove that 7s : Ay, = Ae Now terms equally distant from other terms in the continued proportion are proportional.
+We have therefore to prove that 7s : Ay, = Ae
+Now terms equally distant from other terms in the continued proportion are proportional.
 
 Am — Amsn—
 Thus ie ioe
 But Am= Am. A, since A, = 1.
 Therefore A cr tA A pic tone taa eden eee Cone (1):
 
-The second result is now obvious, since A,, is m terms distant from A,, A, is n terms distant from A,, and A,» is (m+n—1) terms distant from A,.
+The second result is now obvious, since A,, is m terms distant from A,, A, is n terms distant from A,, and A,» is
+(m+n—1) terms distant from A,.
 
 Application to the number of the sand.
-By Assumption 5 [p. 227], (diam. of poppy-seed) ¢ ,j, (finger-breadth) ;
+By Assumption 5 [p. 227],
+(diam. of poppy-seed) ¢ ,j, (finger-breadth) ;
 
 and, since spheres are to one another in the triplicate ratio of their diameters, it follows that
 
@@ -9842,7 +10778,9 @@ Diameter of sphere.
 
 (2) 10,000 finger-breadths
 
-(3) 1 stadium (< 10,000 finger-breadths) (4) 100 stadia
+(3) 1 stadium
+(< 10,000 finger-breadths)
+(4) 100 stadia
 
 (5) 10,000 stadia
 
@@ -9909,21 +10847,26 @@ From this we can prove further that a sphere of the size attributed by Aristarch
 For, by hypothesis, :
 
 (earth) : (‘ universe’) = (‘ universe’) : (sphere of fixed stars).
-And [p. 227] (diameter of ‘ universe’) < 10,000 (diam. of earth) ; whence (diam. of sphere of fixed stars) < 10,000 (diam. of ‘ universe’).
-Therefore (sphere of fixed stars) < (10,000)’. (‘universe’).
+And [p. 227]
+(diameter of ‘ universe’) < 10,000 (diam. of earth) ; whence
+(diam. of sphere of fixed stars) < 10,000 (diam. of ‘ universe’).
+Therefore
+(sphere of fixed stars) < (10,000)’. (‘universe’).
 It follows that the number of grains of sand which would be contained in a sphere equal to the sphere of the fixed stars < (10,000) x 1,000 units of seventh order < (13th term of series) x (52nd term of series) < 64th term of series [i.e. 10°]
 
 < [10’ or] 10,000,000 units of etghth order of numbers.
 
 Conclusion.
 
-“TI conceive that these things, king Gelon, will appear incredible to the great majority of people who have not studied mathematics, but that to those who are conversant therewith and have given thought to the question of the distances and sizes of the earth the sun and moon and the whole universe the proof will carry conviction. And it was for this reason that I thought the subject would be not inappropriate for your consideration.”
+“TI conceive that these things, king Gelon, will appear incredible to the great majority of people who have not studied mathematics, but that to those who are conversant therewith and have given thought to the question of the distances and sizes of the earth the sun and moon and the whole universe the proof will carry conviction. And it was for this reason that
+I thought the subject would be not inappropriate for your consideration.”
 
 QUADRATURE OF THE PARABOLA.
 
 “ ARCHIMEDES to Dositheus greeting.
 
-“When I heard that Conon, who was my friend in his lifetime, was dead, but that you were acquainted with Conon and withal versed in geometry, while I grieved for the loss not only of a friend but of an admirable mathematician, I set myself the task of communicating to you, as I had intended to send to Conon, a certain geometrical theorem which had not been investigated before but has now been investigated by me, and which I first discovered by means of mechanics and then exhibited by means of geometry. Now some of the earlier geometers tried to prove it possible to find a rectilineal area equal to a given circle and a given segment of a circle; and after that they endeavoured to square the area bounded by the section of the whole cone* and a straight line, assuming lemmas not easily conceded, so that it was recognised by most people that the problem was not solved. But I am not aware that any one of my predecessors has attempted to square the segment bounded by a straight line and a section of a rightangled cone [a parabola], of which problem I have now discovered the solution. For it is here shown that every segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base and equal height with the segment, and for the demonstration
+“When I heard that Conon, who was my friend in his lifetime, was dead, but that you were acquainted with Conon and withal versed in geometry, while I grieved for the loss not only of a friend but of an admirable mathematician, I set myself the task of communicating to you, as I had intended to send to
+Conon, a certain geometrical theorem which had not been investigated before but has now been investigated by me, and which I first discovered by means of mechanics and then exhibited by means of geometry. Now some of the earlier geometers tried to prove it possible to find a rectilineal area equal to a given circle and a given segment of a circle; and after that they endeavoured to square the area bounded by the section of the whole cone* and a straight line, assuming lemmas not easily conceded, so that it was recognised by most people that the problem was not solved. But I am not aware that any one of my predecessors has attempted to square the segment bounded by a straight line and a section of a rightangled cone [a parabola], of which problem I have now discovered the solution. For it is here shown that every segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base and equal height with the segment, and for the demonstration
 
 * There appears to be some corruption here: the expression in the text is
 Tas Oov ToO Kdvov Tovas, and it is not easy to give a natural and intelligible meaning to it. The section of ‘the whole cone’ might perhaps mean a section cutting right through it, i.e. an ellipse, and the ‘ straight line’ might be an axis or a diameter. But Heiberg objects to the suggestion to read ras dfvywvlou Kdvou Touas, in view of the addition of cal evdeias, on the ground that the former
@@ -9955,7 +10898,8 @@ PV = PT.
 
 Proposition 3S.
 
-If from a point on a parabola a straight line be drawn which ts either itself the axis or parallel to the axis, as PV, and if from two other points Q, Q’ on the parabola straight lines be drawn parallel to the tangent at P and meeting PV in V, V’ respectively, then
+If from a point on a parabola a straight line be drawn which ts either itself the axis or parallel to the axis, as PV, and if from two other points Q, Q’ on the parabola straight lines be drawn parallel to the tangent at P and meeting PV in
+V, V’ respectively, then
 
 PV: PV’ =QV?: Q’V2.
 
@@ -9979,7 +10923,8 @@ PO PIG EOP ie
 
 In other words, PQ, PF, PK are in continued proportion ;
 
-therefore POR i =P yer ie
+therefore
+POR i =P yer ie
 
 = PQ+PF:PF+PK
 
@@ -10011,17 +10956,23 @@ If Qq be the base of any segment of a parabola, P the vertex of the segment, and
 
 Let the diameter through R meet QP in F.
 
-Then, by Prop. 4, OV V0 = OF FR:
+Then, by Prop. 4,
+OV V0 = OF FR:
 
-Since QV = Vq, it follows that Vis Ol OR OBS... sists sees dy:
-Also, if VP meet the tangent in 7’, PT =PY, and therefore HF = OF.
-Accordingly, doubling the antecedents in (1), we have Qg- 90 = O02: OR, whence 00: 0qg=ER: RO.
+Since QV = Vq, it follows that
+Vis Ol OR OBS... sists sees dy:
+Also, if VP meet the tangent in 7’,
+PT =PY, and therefore HF = OF.
+Accordingly, doubling the antecedents in (1), we have
+Qg- 90 = O02: OR,
+whence 00: 0qg=ER: RO.
 
 238 ARCHIMEDES
 
 Propositions 6, 7*.
 
-Suppose a lever AOB placed horizontally and supported at its middle point O. Let a triangle BOD in which the angle C is right or obtuse be suspended from B and O, so that C is attached to O and CD is in the same vertical line with O. Then, of P be ‘such an area as, when suspended from A, will keep the system in equilibrium,
+Suppose a lever AOB placed horizontally and supported at its middle point O. Let a triangle BOD in which the angle C is right or obtuse be suspended from B and O, so that C is attached to O and CD is in the same vertical line with O. Then, of P be
+‘such an area as, when suspended from A, will keep the system in equilibrium,
 
 P=tABCD.
 
@@ -10038,7 +10989,8 @@ Hence, if the angular points B, C be set free and the triangle be suspended by a
 
 Therefore, as before, there will be equilibrium.
 
-Thus P:ABCD=0OE: AO Ss Ibbes} or P= ABCD.
+Thus P:ABCD=0OE: AO
+Ss Ibbes} or P= ABCD.
 
 * In Prop. 6 Archimedes takes the separate case in which the angle BCD of
 the triangle is a right angle so that C coincides with O in the figure and F with E, He then proves, in Prop. 7, the same property for the triangle in which BCD is an obtuse angle, by treating the triangle as the difference between two right-angled triangles BOD, BOC and using the result of Prop. 6. I have combined the two propositions in one proof, for the sake of brevity. The same remark applies to the propositions following Props. 6, 7.
@@ -10053,7 +11005,9 @@ Propositions 8, 9.
 Suppose a lever AOB placed horizontally and supported at ats nuiddle point O. Let a triangle BCD, right-angled or obtuseangled at O, be suspended from the points B, E on OB, the angular point C being so attached to E that the side CD is in the same vertical line with E. Let Q be an area such that
 
 AO: OE=ABCD: Q.
-Then, if an area P suspended from A keep the system in equilibrium, P<ABCD but >Q.
+Then, if an area P suspended from A keep the system in
+equilibrium,
+P<ABCD but >Q.
 
 Take G the centre of gravity of the triangle BCD, and draw
 
@@ -10066,12 +11020,14 @@ We may now suppose the triangle BCD suspended from H, and, since there is equili
 D
 
 PBC Dire msl oN OL &, Miles, Ose tae, Ch);
-whence DEIN AON UD, Also ABCD: 0 =A0.; OL.
+whence DEIN AON UD,
+Also ABCD: 0 =A0.; OL.
 Therefore, by (1), ABCD:Q>ABCD: P, and PS).
 
 Propositions 10, 11.
 
-Suppose a lever AOB placed horizontally and supported at O, its middle point. Let CDEF be a trapezium which can be so placed that its parallel sides CD, FE are vertical, while C ts vertically below O, and the other sides CF, DE meet in B. Let EF meet BO in H, and let the trapezium be suspended by attaching F to H and Cto O. Further, suppose Q to be an area such that
+Suppose a lever AOB placed horizontally and supported at O, its middle point. Let CDEF be a trapezium which can be so placed that its parallel sides CD, FE are vertical, while C ts vertically below O, and the other sides CF, DE meet in B. Let
+EF meet BO in H, and let the trapezium be suspended by attaching F to H and Cto O. Further, suppose Q to be an area such that
 
 AO: OH = (trapezium CDEF) : Q.
 
@@ -10081,8 +11037,12 @@ Then, if P be the area which, when suspended from A, keeps the
 
 system in equilibrium,
 
-fe ead) The same is true in the particular case where the angles at C, F are right, and Oe ay C, F coincide with O, H respectively.
-Divide OH in K so that (2CD+ FE): (2FE+CD)=HK : KO.
+fe ead)
+The same is true in the particular case where the angles at
+C, F are right, and Oe ay C, F coincide with O, H
+respectively.
+Divide OH in K so that
+(2CD+ FE): (2FE+CD)=HK : KO.
 
 A
 
@@ -10092,8 +11052,11 @@ Thus we may suppose the trapezium suspended from K, and the equilibrium will rem
 
 Therefore
 
-AO: OK = (trapezium CDEF) : P, and, by hypothesis, AO: OH =(trapezium CDEF) : Q.
-Since OK < OH, it follows that Pm.
+AO: OK = (trapezium CDEF) : P,
+and, by hypothesis,
+AO: OH =(trapezium CDEF) : Q.
+Since OK < OH, it follows that
+Pm.
 
 Propositions 12, 13.
 
@@ -10103,7 +11066,8 @@ AO: OH = (trapezium CDEP) : Q, and AO: OL = (trapezium CDEF) : R.
 
 QUADRATURE OF THE PARABOLA. 241
 
-If then an area P suspended from A keep the system in equilibrium, P>KR but < Q:
+If then an area P suspended from A keep the system in equilibrium,
+P>KR but < Q:
 Take the centre of gravity G of the trapezium, as in the last propositions, and let the line through @ parallel to DC meet OB in K.
 
 A fe) [en AS H B
@@ -10112,24 +11076,31 @@ Then we may suppose the trapezium suspended from K, and there will still be equi
 
 Therefore (trapezium CDEF): P= AO: OK.
 
-Hence (trapezium CDEF) : P > (trapezium CDEF) : Q,
+Hence
+(trapezium CDEF) : P > (trapezium CDEF) : Q,
 
 but < (trapezium CDEF) : R.
 It follows that DE EM) 1 SVs eae
 
 Propositions 14, 15.
 
-Let Qg be the base of any segment of a parabola. Then, 1f two lines be drawn from Q, g, each parallel to the axis of the parabola and on the same side of Qq as the segment is, either (1) the angles so formed at Q, q are both right angles, or (2) one is acute and the other obtuse. In the latter case let the angle at q be the obtuse angle.
+Let Qg be the base of any segment of a parabola. Then, 1f two lines be drawn from Q, g, each parallel to the axis of the parabola and on the same side of Qq as the segment is, either
+(1) the angles so formed at Q, q are both right angles, or
+(2) one is acute and the other obtuse. In the latter case let the angle at q be the obtuse angle.
 
-Divide Qg into any number of equal parts at the points O,, O:,... On. Draw through q, 0,, O,,... On diameters of the parabola meeting the tangent at Qin #, &,, F,,... Bn and the parabola itself in g, R,, R,, ... Rn. Join QR,, QR, ... QR, mectingegl 00, 0,05, 3. Only nF, Py, yy Ppa
+Divide Qg into any number of equal parts at the points
+O,, O:,... On. Draw through q, 0,, O,,... On diameters of the parabola meeting the tangent at Qin #, &,, F,,... Bn and the parabola itself in g, R,, R,, ... Rn. Join QR,, QR, ... QR, mectingegl 00, 0,05, 3. Only nF, Py, yy Ppa
 
 H. A. 16
 
 242, ARCHIMEDES
 
-Let the diameters Hg, £,0,,... #,0, meet a straight line _ QOA drawn through Q perpendicular to the diameters in the points O, H,, H,,... H, respectively. (In the particular case where Qg is itself perpendicular to the diameters q will coincide with O, O, with H,, and so on.)
+Let the diameters Hg, £,0,,... #,0, meet a straight line _
+QOA drawn through Q perpendicular to the diameters in the points O, H,, H,,... H, respectively. (In the particular case where Qg is itself perpendicular to the diameters q will coincide with O, O, with H,, and so on.)
 
-It is required to prove that (1) A £qQ<3(sum of trapezia FO,, F,Oz,...Fn+~On and A E,OnQ), (2) AEqQ>3(sumof trapezia R, 03, R,0;,...Rn»zOnand A R,OnQ).
+It is required to prove that
+(1) A £qQ<3(sum of trapezia FO,, F,Oz,...Fn+~On and A E,OnQ),
+(2) AEqQ>3(sumof trapezia R, 03, R,0;,...Rn»zOnand A R,OnQ).
 
 ro) Hy Ho Hn-1 Hn Q
 
@@ -10137,22 +11108,28 @@ Suppose AO made equal to OQ, and conceive QOA as a lever placed horizontally and
 
 QUADRATURE OF THE PARABOLA, 243 from A, and so on, the triangle #,0,Q being in like manner balanced by Pris.
 
-Then P,+P,+...+Pni will balance the whole triangle EqQ as drawn, and therefore
+Then P,+P,+...+Pni will balance the whole triangle
+EqQ as drawn, and therefore
 
-Pi+ Pot... t+ Pry =tALqQ. [Props. 6, 7] Again AO? OH, =Q0 : OH; = Q¢y : qO, = £0, : O.R, [by means of Prop. 5]
+Pi+ Pot... t+ Pry =tALqQ. [Props. 6, 7]
+Again AO? OH, =Q0 : OH;
+= Q¢y : qO, = £0, : O.R, [by means of Prop. 5]
 
 = (trapezium #O,): (trapezium FO,) ;
 whence [Props. 10, 11]
 
 CEO i> Ee.
-Next TARO WEN OY § Bee OREO ce CL Oye On) tccne: soon: (a), while ASOT = 1.0) <0 Rk. a= COAG EG MG) soatare ren (8);
+Next TARO WEN OY § Bee OREO ce
+CL Oye On) tccne: soon: (a), while ASOT = 1.0) <0 Rk. a= COAG EG MG) soatare ren (8);
 
-and, since (a) and (8) are simultaneously true, we have, by Props. 12, 13,
+and, since (a) and (8) are simultaneously true, we have, by
+Props. 12, 13,
 
 CHO; ) = Pa (i03).
 Similarly it may be proved that
 
-(2,0;) > P; > (£05), and so on, Lastly [Props. 8, 9]
+(2,0;) > P; > (£05), and so on,
+Lastly [Props. 8, 9]
 
 AE,O,0 > Pate &B,0,9.
 
@@ -10191,7 +11168,8 @@ or less than 1 A XqQ.
 I. Suppose the area of the segment greater than 4 AXqQ.
 Then the excess can, if continually added to itself, be made to exceed A#qQ. And it is possible to find a submultiple of the triangle HqQ less than the said excess of the segment over 4 ALgQ.
 
-Let the triangle F¢Q be such a submultiple of the triangle EqQ. Divide Eq into equal parts each equal to gf, and let all the points of division including F be joined to Q meeting the parabola in f,, Ry, ...
+Let the triangle F¢Q be such a submultiple of the triangle
+EqQ. Divide Eq into equal parts each equal to gf, and let all the points of division including F be joined to Q meeting the parabola in f,, Ry, ...
 
 Q
 
@@ -10227,15 +11205,22 @@ Subtracting, we have
 ie pea Oh +A R,,0,Q), whence, a fortiort, by (a),
 
 4A EqQ < (R,0,4+ B03 +... + RnarOn + ARO Q).
-But this is impossible, since [Props. 14, 15] LA EqQ > (RO, + B.0; +... + Rn Ont AR,OnQ).
-Therefore (area of segment) +4+A LqQ.
-II. If possible, suppose the area of the segment less than $A £qQ.
+But this is impossible, since [Props. 14, 15]
+LA EqQ > (RO, + B.0; +... + Rn Ont AR,OnQ).
+Therefore
+(area of segment) +4+A LqQ.
+II. If possible, suppose the area of the segment less than
+$A £qQ.
 Take a submultiple of the triangle HqQ, as the triangle
 
 FqQ, less than the excess of A HqQ over the area of the segment, and make the same construction as before.
 
-Since AFqQ< it AL GQ — (area of segment), it follows that A FqQ + (area of segment) < LA HqQ < (FO, + F,O. +... + Fai0n + AF,0nQ).
-[ Props. 14, 15] Subtracting from each side the area of the segment, we have A FqQ < (sum of spaces gF'R,, RFR, ... HrRnQ) <(FO,+ FD, +...+ FriDrit AEL,R,Q), a fortior; which is impossible, because, by (8) above, A FqQ = FO, + FD, +... + PraDnat+ AEnRnQ.
+Since AFqQ< it AL GQ — (area of segment), it follows that
+A FqQ + (area of segment) < LA HqQ < (FO, + F,O. +... + Fai0n + AF,0nQ).
+[ Props. 14, 15]
+Subtracting from each side the area of the segment, we have
+A FqQ < (sum of spaces gF'R,, RFR, ... HrRnQ) <(FO,+ FD, +...+ FriDrit AEL,R,Q), a fortior; which is impossible, because, by (8) above,
+A FqQ = FO, + FD, +... + PraDnat+ AEnRnQ.
 Hence (area of segment) ¢ 4A HqQ.
 Since then the area of the segment is neither less nor greater than 4A HqQ, it is equal to it.
 
@@ -10245,9 +11230,11 @@ Proposition 17.
 
 It is now manifest that the area’ of any segment of a parabola is four-thirds of the triangle which has the same base as the segment and equal height. *
 
-Let Qq be the base of the segment, P its vertex. Then PQ is the inscribed triangle with the same base as the segment and equal vie be height.
+Let Qq be the base of the segment, P its vertex. Then
+PQ is the inscribed triangle with the same base as the segment and equal vie be height.
 
-Since P is the vertex* of the segment, the diameter through P bisects Qq. Let V be the point of bisection.
+Since P is the vertex* of the segment, the diameter through P bisects
+Qq. Let V be the point of bisection.
 
 Let VP, and gH drawn parallel to it, meet the tangent at Q in 7’, E re- ic spectively,
 
@@ -10280,11 +11267,13 @@ For Qq is parallel to the tangent at P [Prop. 1]. Therefore, of all the perpendi
 
 Proposition 19.
 
-If Qq be a chord of a parabola bisected in V by the diameter PV, and if RM be a diameter bisecting QV in M, and RW be the ordinate from R to PV, then
+If Qq be a chord of a parabola bisected in V by the diameter
+PV, and if RM be a diameter bisecting QV in M, and RW be the ordinate from R to PV, then
 
 PV =4RM.
 
-For, by the property of the parabola, Vere Wee OV ae Ww =4RW =: RW, so that PV-=4PYW, whence PV =4RM.
+For, by the property of the parabola,
+Vere Wee OV ae Ww =4RW =: RW, so that PV-=4PYW, whence PV =4RM.
 
 248 ARCHIMEDES
 
@@ -10304,10 +11293,14 @@ If Qq be the base, and P the vertex, of any parabolic segment, and if R be the v
 
 APUG SL ERG:
 
-The diameter through R& will bisect the chord PQ, and therefore also QV, where PV is the diameter bisecting Qg. Let the diameter through & bisect PQ in Y and QVin M. Join PM.
+The diameter through R& will bisect the chord PQ, and therefore also QV, where PV is the diameter bisecting Qg. Let the diameter through & bisect PQ in Y and
+QVin M. Join PM.
 
-By Prop, 19) PV =4£RM.
-Also PY = 2 M, Therefore YM =2hY, and DNPOMe 2 PRO.
+By Prop, 19)
+PV =4£RM.
+Also PY = 2 M,
+Therefore YM =2hY,
+and DNPOMe 2 PRO.
 Hence APOV =4 24 2RY,
 
 and APQ¢=S8APRQ,
@@ -10322,18 +11315,22 @@ APQg = 8A Pr¢.
 
 Proposition 22.
 
-If there be a series of areas A, B, C, D, ... each of which is Jour times the neat in order, and vf the largest, A, be equal to the triangle PQg inscribed in a parabolic segment PQq and having the same base with rt and equal height, then
+If there be a series of areas A, B, C, D, ... each of which is
+Jour times the neat in order, and vf the largest, A, be equal to the triangle PQg inscribed in a parabolic segment PQq and having the same base with rt and equal height, then
 
 (A+B+C0+D+...)< (area of segment PQq).
 
-For, since APQq =8APRQ =8APaqr, where R, rv are the vertices of the segments cut off by PQ, Pq, as in the last proposition,
+For, since APQq =8APRQ =8APaqr, where R, rv are the vertices of the segments cut off by PQ,
+Pq, as in the last proposition,
 
 A PQ¢ =4(APQR+ APgqr).
 
 Q
 
 R
-Therefore, since A PQq = 4, APQR + APgqr= B. P Vv In like manner we prove that the \ triangles similarly inscribed in the remaining segments are together equal to the area C, and so on. q
+Therefore, since A PQq = 4,
+APQR + APgqr= B. P Vv
+In like manner we prove that the \ triangles similarly inscribed in the remaining segments are together equal to the area C, and so on. q
 
 Therefore A+B+C+D+... is equal to the area of a certain inscribed polygon, and is therefore less than the area of the segment.
 
@@ -10350,7 +11347,10 @@ Take areas b, c, d, ... such that
 b=1B, c=1C,
 
 d = 1D, and so on.
-Then, since b=4B, and B=}HA, B+b=i4 Similarly C+ 6=45B.
+Then, since b=4B,
+and B=}HA,
+B+b=i4
+Similarly C+ 6=45B.
 
 Oe ee
 
@@ -10358,7 +11358,8 @@ B+C+D+...4+Z4+b+c+d+...42=3(A+B+C+H...
 
 But db+ct+dt+...4y=4(B+O+D+...+Y).
 
-Therefore, by subtraction, B+C04+D+...4+Z+4+2=1A or A+B+4+C+4+...4Z4+4Z=4A.
+Therefore, by subtraction,
+B+C04+D+...4+Z+4+2=1A or A+B+4+C+4+...4Z4+4Z=4A.
 
 +Y).
 
@@ -10378,7 +11379,8 @@ Suppose K=4APQq,
 
 where P is the vertex of the segment; and we have then to prove that the area of the segment is equal to K,
 
-For, if the segment be not equal to K, it must either be greater or less.
+For, if the segment be not equal to
+K, it must either be greater or less.
 
 I. Suppose the area of the segment greater than K.
 
@@ -10440,7 +11442,8 @@ For, if not, some of the lines drawn from O to the curve will be unequal. Take o
 
 EA P 12) DF
 
-Draw OGH making with OB an angle equal to the angle HOB, and meeting the surface in H and the circle in G. Draw also in the plane an arc of a circle PQR with centre O and within the fluid.
+Draw OGH making with OB an angle equal to the angle
+HOB, and meeting the surface in H and the circle in G. Draw also in the plane an arc of a circle PQR with centre O and within the fluid.
 
 Then the parts of the flud along PQR are uniform and continuous, and the part PQ is compressed by the part between it and AB, while the part QR is compressed by the part between QR and BH. Therefore the parts along PQ, QR will be unequally compressed, and the part which is compressed the less will be set in motion by that which is compressed the more.
 
@@ -10465,7 +11468,9 @@ Draw through OQ, the centre of the earth, and through the
 solid a plane cutting the surface of the fluid in the circle
 ABCD. |
 
-Conceive a pyramid with vertex O and base a, parallelogram at the surface of the fluid, such that it includes the immersed portion of the solid. Let this pyramid be cut by the plane of ABCD in OL, OM.. Also let a sphere within the fluid and below GH be described with centre O, and let the plane of ABCD cut this sphere in PQR.
+Conceive a pyramid with vertex O and base a, parallelogram at the surface of the fluid, such that it includes the immersed portion of the solid. Let this pyramid be cut by the plane of
+ABCD in OL, OM.. Also let a sphere within the fluid and below GH be described with centre O, and let the plane of
+ABCD cut this sphere in PQR.
 
 Conceive also another pyramid in the fluid with vertex 0, continuous with the former’ pyramid and equal and similar to it. Let the pyramid so described be cut in OM, ON by the plane of ABCD.
 
@@ -10536,11 +11541,13 @@ Take a solid B lighter than the same volume of the fluid, and such that the weig
 Let A and B be now combined into one solid and immersed.
 Then, since (A+B) will be of the same weight as the same volume of fluid, both weights being equal to (@+H)+G, it follows that (4 +8) will remain stationary in the fluid.
 
-Therefore the force which causes A by itself to sink must be equal to the upward force exerted by the fluid on B by itself. This latter is equal to the difference between (G+ ZH ) and G [Prop. 6]. Hence A is depressed by a force equal to H, i.e. its weight in the fluid is H, or the difference between (G+H) and G.
+Therefore the force which causes A by itself to sink must be equal to the upward force exerted by the fluid on B by itself. This latter is equal to the difference between (G+ ZH ) and G [Prop. 6]. Hence A is depressed by a force equal to
+H, i.e. its weight in the fluid is H, or the difference between (G+H) and G.
 
 [This proposition may, I think, safely be regarded as decisive of the question how Archimedes determined the proportions of , gold and silver contained in the famous crown (ef. Introduction, Chapter I.). The proposition suggests in fact the following method.
 
-Let W represent the weight of the crown, w, and w, the weights of the gold and silver in it respectively, so that W =u, 4+ Wr.
+Let W represent the weight of the crown, w, and w, the weights of the gold and silver in it respectively, so that
+W =u, 4+ Wr.
 
 (1) Take a weight W of pure gold and weigh it in a fluid.
 The apparent loss of weight is then equal to the weight of the fluid displaced. If F, denote this weight, F, is thus known as the result of, the operation of weighing.
@@ -10561,11 +11568,13 @@ of gold is W
 
 M1
 
-We £ It follows that v: F,+ W: fo= Lf, or WF, + w,F, = (w+ w,) F,
+We £
+It follows that v: F,+ W: fo= Lf, or WF, + w,F, = (w+ w,) F,
 Men wm  ,-F |
 whence Milend laa ah
 
-This procedure corresponds pretty closely to that described in the poem de ponderibus et mensuris (written probably about 500 A.D.)* purporting to explain Archimedes’ method. According to the author of this poem, we first take two equal weights of pure gold and pure silver respectively and weigh them against each other when both immersed in water; this gives the relation between their weights in water and therefore between their loss of weight in water. Next we take the mixture of gold and silver and an equal weight of pure silver and weigh them against each other in water in the same manner.
+This procedure corresponds pretty closely to that described in the poem de ponderibus et mensuris (written probably about
+500 A.D.)* purporting to explain Archimedes’ method. According to the author of this poem, we first take two equal weights of pure gold and pure silver respectively and weigh them against each other when both immersed in water; this gives the relation between their weights in water and therefore between their loss of weight in water. Next we take the mixture of gold and silver and an equal weight of pure silver and weigh them against each other in water in the same manner.
 
 The other version of the method used by Archimedes is that given by Vitruvius}, according to which he measured successively the volwmes of fluid displaced by three equal weights, (1) the crown, (2) the same weight of gold, (3) the same weight of silver, respectively. Thus, if as before the weight of the crown is W, and it contains weights w, and wy, of gold and silver respectively,
 
@@ -10591,7 +11600,8 @@ whence, since W=w,+ uw,
 as
 Ww, V-V,’
 
-and this ratio is obviously equal to that before obtained, viz. oF ] F-F,
+and this ratio is obviously equal to that before obtained, viz. oF ]
+F-F,
 
 Postulate 2.
 
@@ -10639,7 +11649,8 @@ Let (4 +8) be the solid, B the portion immersed in the fluid.
 
 Let (C+ D) be an equal volume of the fluid, C being equal in volume to A and B to D.
 
-Further suppose the line # to represent the weight of the solid (A + B), (+ G) to represent the weight of (C+D), and G that of D.
+Further suppose the line # to represent the weight of the solid (A + B), (+ G) to represent the weight of (C+D), and
+G that of D.
 
 Then weight of (A + B) : weight of (C+ D)=F : (F+@)...(1).
 
@@ -10654,11 +11665,13 @@ Proposition 2.
 
 If a right segment of a paraboloid of revolution whose axis is not greater than 2p (where p is the principal parameter of the generating parabola), and whose specific gravity is less than that of a fluid, be placed in the fluid with its axis inclined to the vertical at any angle, but so that the base of the segment does not touch the surface of the fluid, the segment of the paraboloid will not remain in that position but will return to the position in which its axis is vertical.
 
-Let the axis of the segment of the paraboloid be AJ, and through AW draw a plane perpendicular to the surface of the fluid. Let the plane intersect the paraboloid in the parabola BAB’, the base of the segment of the paraboloid in BB’, and the plane of the surface of the fluid in the chord QQ’ of the parabola.
+Let the axis of the segment of the paraboloid be AJ, and through AW draw a plane perpendicular to the surface of the fluid. Let the plane intersect the paraboloid in the parabola
+BAB’, the base of the segment of the paraboloid in BB’, and the plane of the surface of the fluid in the chord QQ’ of the parabola.
 
 Then, since the axis A is placed in a position not perpendicular to QQ’, BB’ will not be parallel to QQ’.
 
-Draw the tangent PT’ to the parabola which is parallel to QQ’, and let P be the point of contact*.
+Draw the tangent PT’ to the parabola which is parallel to
+QQ’, and let P be the point of contact*.
 
 [From P draw PV parallel to AN meeting QQ’ in JV.
 Then PV will be a diameter of the parabola, and also the axis of the portion of the paraboloid immersed in the fluid.
@@ -10668,7 +11681,8 @@ in brackets as supplied by Commandinus.
 
 ON FLOATING BODIES II. 265
 
-Let C be the centre of gravity of the paraboloid BAB’, and F that of the portion immersed in the fluid. Join FC and produce it to H so that H is the centre of gravity of the remaining portion of the paraboloid above the surface.
+Let C be the centre of gravity of the paraboloid BAB’, and
+F that of the portion immersed in the fluid. Join FC and produce it to H so that H is the centre of gravity of the remaining portion of the paraboloid above the surface.
 
 B’
 
@@ -10679,7 +11693,8 @@ Then, since AN =3AC*, and AN +#p, it follows that AC + f.
 Therefore, if CP be joined, the angle CPT is acutet.
 Hence, if CK be drawn perpendicular to PT, K will fall between
 
-Pand 7. And,if FL, HM be drawn parallel to CK to meet PT, they will each be perpendicular to the surface of the fluid.
+Pand 7. And,if FL, HM be drawn parallel to CK to meet
+PT, they will each be perpendicular to the surface of the fluid.
 
 Now the force acting on the immersed portion of the segment of the paraboloid will act upwards along LF, while the weight of the portion outside the fluid will act downwards along HM.
 
@@ -10786,13 +11801,16 @@ That is, . AN-AR=300 =a), or AR =(AN — $p).
 
 Thus (AN —3p): AN? =AR’: AN’, and therefore the ratio of the specific gravity of the solid to that of the fluid is, by the enunciation, not less than the ratio make: AN.
 
-But, by Prop. 1, the former ratio is equal to the ratio of the immersed portion to the whole solid, Le. to the ratio PV?: AN? [On Conoids and Spheroids, Prop. 24).
+But, by Prop. 1, the former ratio is equal to the ratio of the immersed portion to the whole solid, Le. to the ratio
+PV?: AN? [On Conoids and Spheroids, Prop. 24).
 
 Hence 22 TANGA Te av or PV + AR.
 
-It follows that PF (=2PV)+¢ gAR
+It follows that
+PF (=2PV)+¢ gAR
 
-egal(Oh If, therefore, OK be drawn from O perpendicular to OA, it will meet PF between P and F.
+egal(Oh
+If, therefore, OK be drawn from O perpendicular to OA, it will meet PF between P and F.
 
 Also, if CK be joined, the triangle ACO is equal and similar to the triangle formed by the normal, the subnormal and the ordinate at P (since CO=4p or the subnormal, and KO is equal to the ordinate).
 
@@ -10810,7 +11828,8 @@ eae {i (cot* 6+ 2) —5 (h- Dh,
 
 and the minimum value of the expression within the bracket, for different values of 0, is
 
-eee ES (hh), corresponding to the position in which AJ is vertical, or @= a
+eee
+ES (hh), corresponding to the position in which AJ is vertical, or @= a
 
 Therefore there will be stable equilibrium in that position only, provided that k< (h— {p),
 
@@ -10822,9 +11841,12 @@ Proposition 5.
 
 Given a right segment of a paraboloid of revolution such that us axis AN is greater than 3p (where p is the parameter), and its specific gravity is less than that of a fluid but in a ratio to wt not greater than the ratio {AN*—(AN—8p)}: AN, if the segment be placed in the fluid with its axis inclined at any angle to the vertical, but so that rts base is completely submerged, wt will not remain wm that position but will return to the position in which AN is vertical.
 
-Let a plane be drawn through AW, as placed, perpendicular to the surface of the fluid and cutting the segment of the paraboloid in the parabola BAB’, the base of the segment in BB’, and the plane of the surface of the fluid in the chord QQ’ of the parabola.
+Let a plane be drawn through AW, as placed, perpendicular to the surface of the fluid and cutting the segment of the paraboloid in the parabola BAB’, the base of the segment in
+BB’, and the plane of the surface of the fluid in the chord
+QQ’ of the parabola.
 
-Draw the tangent PZ’ parallel to QQ’, and the diameter PV, bisecting QQ’, will accordingly be the axis of the portion of the paraboloid above the surface of the fluid.
+Draw the tangent PZ’ parallel to QQ’, and the diameter
+PV, bisecting QQ’, will accordingly be the axis of the portion of the paraboloid above the surface of the fluid.
 
 ON FLOATING BODIES II. 271
 
@@ -10835,15 +11857,19 @@ As in the last proposition, AC > a and we measure CO along
 CA equal to x and OR along OC equal to $40.
 Then AN =3AC, and AR =3A0;
 
-and we derive, as before, AR=(AN — 8p).
-Now, by hypothesis, (spec. gravity of solid) : (spec. gravity of fluid)
+and we derive, as before,
+AR=(AN — 8p).
+Now, by hypothesis,
+(spec. gravity of solid) : (spec. gravity of fluid)
 > {AN?— (AN —3p)} : AN?
 > (AN? — AR’): AN’.
 
-Therefore (portion submerged) : (whole solid)
+Therefore
+(portion submerged) : (whole solid)
 > (AN? — AR’): AN’,
 
-and (whole solid) : (portion above surface) eA Ache, Thus AN SPY AN] A i, whence PY «AR, and PF £3AR
+and (whole solid) : (portion above surface) eA Ache,
+Thus AN SPY AN] A i, whence PY «AR, and PF £3AR
 
 ¢ AO.
 
@@ -10873,7 +11899,8 @@ Measure CO along CA equal to $p. Also draw KR perpendicular to AC meeting the pa
 
 Draw the tangent PT parallel to BQ, and through P draw the diameter PV bisecting BQ in V and meeting KR in J.
 
-Then 1 ol NY edb eae KM: AK, “for this ts proved.” *
+Then 1 ol NY edb eae KM: AK,
+“for this ts proved.” *
 
 And CK =4,AM=240;
 whence AK =AC-CK =2A0 =2AM.
@@ -10902,14 +11929,16 @@ We have to prove that PV. AK oy~ PI.KM, or in other words that
 (PV .AK-—PI.KM) is positive or zero.
 Now PV.AK-PI.KM=AK.PV-(AK-AN)(AM- AK) =AK*-AK(AM+AN-PV)+4AM.AN
 
-=AK*-AK.UM+4AM.AN, (since AN=AT).
+=AK*-AK.UM+4AM.AN,
+(since AN=AT).
 
 Now UM : BM=NT: PN.
 Therefore UM? :p.AM=4AN?: p.AN, whence UM?2=44AM . AN,
 2
 or AM. AN=UE :
 é UM?
-Therefore PV.AK-PI.KM=AK?-AK.UM+ ie UM \?2 =(ax-).
+Therefore PV.AK-PI.KM=AK?-AK.UM+ ie
+UM \?2 =(ax-).
 
 and accordingly (PV. AK — PI. KM) cannot be negative.
 H. A. 18
@@ -10920,13 +11949,16 @@ Then, since CO =1p, CL must be perpendicular to PT and therefore to the surface 
 
 And the forces acting on the immersed portion of the paraboloid and the portion above the surface act respectively upwards and downwards along lines through F and # parallel to CL.
 
-Hence the paraboloid cannot remain in the position in which B just touches the surface, but must turn in the direction of increasing the angle PTM.
+Hence the paraboloid cannot remain in the position in which
+B just touches the surface, but must turn in the direction of increasing the angle PTM.
 
 The proof is the same in the case where the point J is not on VP but on VP produced, as in the second figure*.
 
 B
 
-[With the notation used on p. 266, if the base BB’ touch the surface of the fluid at B, we have BM=BV sin 6+ PN, and, by the property of the parabola, BV? =(p+4AN) PV = pk (1 + cot? @).
+[With the notation used on p. 266, if the base BB’ touch the surface of the fluid at B, we have
+BM=BV sin 6+ PN, and, by the property of the parabola,
+BV? =(p+4AN) PV = pk (1 + cot? @).
 
 Therefore Vph = pk +5 cot 0.
 
@@ -10955,11 +11987,13 @@ Therefore (2)° ph < Bp’, or h<4Pp.]
 
 Proposition 7.
 
-Given a right segment of a paraboloid of revolution lighter than a fluid and such that its axis AM is greater than }p, but AM :$p<15: 4, of the segment be placed in the fluid so that its base ws entirely submerged, vt will never rest in such a position that the base touches the surface of the fluid at one point only.
+Given a right segment of a paraboloid of revolution lighter than a fluid and such that its axis AM is greater than }p, but
+AM :$p<15: 4, of the segment be placed in the fluid so that its base ws entirely submerged, vt will never rest in such a position that the base touches the surface of the fluid at one point only.
 
 Suppose the solid so placed that one point of the base only (B) touches the surface of the fluid. Let the plane through B and the axis AM cut the solid in the parabolic segment BAB’ and the plane of the surface of the fluid in the chord BQ of the parabola.
 
-Let C be the centre of gravity of the segment, so that AC =2CM; and measure CK along CA such that
+Let C be the centre of gravity of the segment, so that
+AC =2CM; and measure CK along CA such that
 
 AM: CKi=15 «4.
 It follows that CK <p.
@@ -10980,13 +12014,16 @@ and PL ae = DIY.
 
 Let F be the centre of gravity of the portion of the solid above the surface; join FO and produce it to H, the centre of gravity of the portion submerged.
 
-Draw OL perpendicular to PV; and, as before, since CO=tp, CL is perpendicular to the tangent PY. And the lines through H, #’ parallel to CZ are perpendicular to the surface of the fluid; thus the proposition is established as before.
+Draw OL perpendicular to PV; and, as before, since
+CO=tp, CL is perpendicular to the tangent PY. And the lines through H, #’ parallel to CZ are perpendicular to the surface of the fluid; thus the proposition is established as before.
 
-The proof is the same if the point J is not on VP but on VP produced.
+The proof is the same if the point J is not on VP but on
+VP produced.
 
 Proposition 8.
 
-Given a solid in the form of a right segment of a paraboloid of revolution whose avis AM is greater than }p, but such that AM :3p<15: 4, and whose specific gravity bears to that of a fiud a ratio less than (AM—} py: AM, then, if the solid be placed in the fluid so that its base does not touch the fluid and its axis is inclined at an angle to the vertical, the solid will not return to the position in which its axis is vertical and will not
+Given a solid in the form of a right segment of a paraboloid of revolution whose avis AM is greater than }p, but such that
+AM :3p<15: 4, and whose specific gravity bears to that of a fiud a ratio less than (AM—} py: AM, then, if the solid be placed in the fluid so that its base does not touch the fluid and its axis is inclined at an angle to the vertical, the solid will not return to the position in which its axis is vertical and will not
 
 ON FLOATING BODIES Il. QTE
 
@@ -10994,11 +12031,13 @@ remain in any position except that in which its axis makes with the surface of t
 
 Let am be taken equal to the axis AM, and let ¢ be a point on am such that ac=2cm. Measure co along ca equal to 4p, and or along oc equal to 4 ao.
 
-Let X + Y be a straight line such that (spec. gr. of solid) : (spec. gr. of fluid) =(X + VY)’: am?...... (a), and suppose X = 2Y.
+Let X + Y be a straight line such that
+(spec. gr. of solid) : (spec. gr. of fluid) =(X + VY)’: am?...... (a), and suppose X = 2Y.
 
 Now ar =8a0=3(2am—}tp) =am—% p =AM-—p.
 
-Therefore, by hypothesis, (X+Y)?: am’? <ar’: am’, whence (X + Y)<ar, and therefore X < ao.
+Therefore, by hypothesis,
+(X+Y)?: am’? <ar’: am’, whence (X + Y)<ar, and therefore X < ao.
 
 Measure ob along oa equal to X, and draw bd perpendicular to ab and of such length that
 
@@ -11016,7 +12055,9 @@ Measure AO along AM equal to ao, and OC along OM equal to oc, and draw OL perpen
 
 I. Suppose the angle O7'P greater than the angle dab.
 
-Thus PN? YNT- > ab = 0% But PNOONT =p 4A, = CO oN LT. and db? : ba? =4co : ab, by (8).
+Thus PN? YNT- > ab = 0%
+But PNOONT =p 4A, = CO oN LT.
+and db? : ba? =4co : ab, by (8).
 Therefore NT < 2ab, or AN <ab, whence NO>bo (since ao= AO) ade
 
 Now (X + Y)’ : am’ =(spec. gr. of solid) : (spec. gr. of fluid) = (portion immersed) : (rest of solid) = A so that X+Y=PY.
@@ -11031,7 +12072,8 @@ Join FC and produce it to H, the centre of gravity of the portion of the solid a
 
 ON FLOATING BODIES II. 279
 
-Now, since CO = $p, CL is perpendicular to the surface of the fluid; therefore so are the parallels to CZ through F and H. But the force on the immersed portion acts upwards through F and that on the rest of the solid downwards through H,
+Now, since CO = $p, CL is perpendicular to the surface of the fluid; therefore so are the parallels to CZ through F and
+H. But the force on the immersed portion acts upwards through F and that on the rest of the solid downwards through H,
 
 Therefore the solid will not rest but turn in the direction of diminishing the angle M7'P.
 
@@ -11052,18 +12094,21 @@ III. When the angle MTP is equal to the angle dab, equalities replace inequaliti
 
 280 ARCHIMEDES
 
-[With the notation before used ee one [P(oot* +2) = 5-H}, and a position of equilibrium is obtained by equating to zero the expression within the bracket. Wehave then Poh Gee (he eye 4 cot 8 = 3 (h k) 3"
+[With the notation before used ee one [P(oot* +2) = 5-H}, and a position of equilibrium is obtained by equating to zero the expression within the bracket. Wehave then
+Poh Gee (he eye 4 cot 8 = 3 (h k) 3"
 
 It is easy to verify that the angle @ satisfying this equation is the identical angle determined by Archimedes. For, in the above proposition,
 
-= Re ae P whence ab =sh—G—ghk=sglh—k)—o-Also bd? =f ab.
+= Re ae P whence ab =sh—G—ghk=sglh—k)—o-
+Also bd? =f ab.
 
 It follows that , ; erie hee P\
 cot? dab = ab*/bd SF '5 (h—k) - 3} |
 
 Proposition 9.
 
-Given a solid in the form of a right segment of a paraboloid of revolution whose axis AM is greater than }p, but such that AM :}p<15:4, and whose specific gravity bears to that of a
+Given a solid in the form of a right segment of a paraboloid of revolution whose axis AM is greater than }p, but such that
+AM :}p<15:4, and whose specific gravity bears to that of a
 
 fluid a ratio greater than |AM*—(AM—$p)*} : AM’, then, if
 
@@ -11075,7 +12120,9 @@ Take am equal to AM, and take ¢ on am such that ac = 2em.
 
 Measure co along ca equal to }p, and ar along ac such that ar = 3a0.
 
-ON FLOATING BODIES II. 281 Let X + Y be such a line that (spec. gr. of solid) : (spec. gr. of fluid) = {am?—(X + Y)*} : am’, and suppose X =2Y.
+ON FLOATING BODIES II. 281
+Let X + Y be such a line that
+(spec. gr. of solid) : (spec. gr. of fluid) = {am?—(X + Y)*} : am’, and suppose X =2Y.
 
 Now ar = a0 =3 (2 1 = $ (Jam — zp) =AM-— ip.
 
@@ -11086,7 +12133,8 @@ Make ob (measured along oa) equal to X, and draw bd perpendicular to ba and of s
 bd’? =4co. ab.
 Join ad.
 
-Now suppose the solid placed as in the figure with its axis AM inclined to the vertical. Let the plane through AM perpendicular to the surface of the fluid cut the solid in the parabola BAB’ and the surface of the fluid in QQ’.
+Now suppose the solid placed as in the figure with its axis
+AM inclined to the vertical. Let the plane through AM perpendicular to the surface of the fluid cut the solid in the parabola BAB’ and the surface of the fluid in QQ’.
 
 Let PT be the tangent parallel to QQ’, PV the diameter bisecting QQ’ (or the axis of the portion of the paraboloid above the surface), PN the ordinate from P.
 
@@ -11109,8 +12157,11 @@ Again, since the specific gravity of the solid is to that of the fluid as the im
 
 AM?—(X+Y)?: AM’=AM*— PV?: AM’,
 
-or (X + Yi) ASP Ve AM That is, XA4+Y=PV.
-And PI (or N Oy aX Sahl, so that PL>2LYV.
+or (X + Yi) ASP Ve AM
+That is, XA4+Y=PV.
+And PI (or N Oy aX
+Sahl,
+so that PL>2LYV.
 
 Take F on PV so that PF=2FV. Then Fis the centre of gravity of the portion of the solid above the surface.
 
@@ -11134,15 +12185,18 @@ III. If the angle M7'P is equal to the angle dab, the solid will rest in that po
 
 Proposition 10.
 
-Gwen a solid in the form of a right segment of a paraboloid of revolution in which the axis AM is of a length such that AM :4p>15:4, and supposing the solid placed in a fluid of greater specific gravity so that rts base is entirely above the surface of the fluid, to investigate the positions of rest.
+Gwen a solid in the form of a right segment of a paraboloid of revolution in which the axis AM is of a length such that
+AM :4p>15:4, and supposing the solid placed in a fluid of greater specific gravity so that rts base is entirely above the surface of the fluid, to investigate the positions of rest.
 
 (Preliminary.)
 
-Suppose the segment of the paraboloid to be cut by a plane through its axis AM in the parabolic segment BAB, of which BB, is the base.
+Suppose the segment of the paraboloid to be cut by a plane through its axis AM in the parabolic segment BAB, of which
+BB, is the base.
 
 Divide AM at C so that AC = 20M, and measure CK along
 
-OA so that PALM es OC Rter 1S) Ase Zee eee (a),
+OA so that
+PALM es OC Rter 1S) Ase Zee eee (a),
 
 whence, by the hypothesis, CK > $p.
 Suppose CO measured along C'A equal to $p, and take a point R on AM such that MR = 3C0.
@@ -11152,13 +12206,17 @@ Thus AR=AM-MkR = 3(AC —CO) = 8A0.
 
 Join BA, draw KA, perpendicular to AM meeting BA in A,
 
-bisect BA in A;,and draw A,M,, A,M, parallel to AM meeting BM in M,, M, respectively.
+bisect BA in A;,and draw A,M,, A,M, parallel to AM meeting
+BM in M,, M, respectively.
 
 B Ms M2 D M Bo Bi
 
 be en Se ee
 
-On A,M,, A;M; as axes describe parabolic segments similar to the segment BAB,. (It follows, by similar triangles, that BM will be the base of the segment whose axis is A,/M/, and BB, the base of that whose axis is A,M,, where BB, = 2BM,.)
+On A,M,, A;M; as axes describe parabolic segments similar
+to the segment BAB,. (It follows, by similar triangles, that
+BM will be the base of the segment whose axis is A,/M/, and
+BB, the base of that whose axis is A,M,, where BB, = 2BM,.)
 
 The parabola BA,B, will then pass through C.
 
@@ -11174,7 +12232,9 @@ ON FLOATING BODIES II. 285
 
 Thus C is seen to be on the parabola BA,B, by the converse of Prop. 4 of the Quadrature of the Parabola.]
 
-Also, if a perpendicular to AM be drawn from 0, it will meet the parabola BA,B, in two points, as Q,, P,. Let Q:Q,Q;D be drawn through Q, parallel to AM meeting the parabolas BAB,, BA,M respectively in Q,, Q; and BM in D; and let P,P.P; be the corresponding parallel to AM through P,. Let the tangents to the outer parabola at P,, Q, meet MA produced in 7,, U respectively.
+Also, if a perpendicular to AM be drawn from 0, it will meet the parabola BA,B, in two points, as Q,, P,. Let Q:Q,Q;D be drawn through Q, parallel to AM meeting the parabolas
+BAB,, BA,M respectively in Q,, Q; and BM in D; and let
+P,P.P; be the corresponding parallel to AM through P,. Let the tangents to the outer parabola at P,, Q, meet MA produced in 7,, U respectively.
 
 Then, since the three parabolic segments are similar and similarly situated, with their bases in the same straight line and having one common extremity, and since Q,Q.Q;D is a diameter common to all three segments, it follows that
 
@@ -11195,14 +12255,19 @@ Now, by the proposition quoted, if DQ;Q,Q, produced meet the tangent BT’ in H,
 whence HQ;: HD=BD: BM.
 Similarly JIKO}, 8 JID IBV ONG ISTE and EQ,: ED=BD: BB,.
 
-The first two proportions are equivalent to £Q,: ED=BD.BB,: BM. BB, and EQ, : ED=BD.BM : BM .BB,.
-By subtraction, Q.Q3: ED=BD.MB,: BM. BB.
+The first two proportions are equivalent to
+£Q,: ED=BD.BB,: BM. BB,
+and EQ, : ED=BD.BM : BM .BB,.
+By subtraction,
+Q.Q3: ED=BD.MB,: BM. BB.
 Similarly 0105; HD=BD. BLB,: BB, .BB,.
-It follows that Q19> ? Q20;= (BoB, : BB) .(BM : MB).
+It follows that
+Q19> ? Q20;= (BoB, : BB) .(BM : MB).
 
 286 ARCHIMEDES
 
-It follows that QQ. : 0:0; = ated,
+It follows that
+QQ. : 0:0; = ated,
 
 De QiQs = 2Q.0s.
 Similarly PrP ee LP a ‘|
@@ -11211,26 +12276,34 @@ Also, since MR =38C0 = 3p,
 AR=AM—MR = AM — 3p.
 (Enunciation.)
 
-If the segment of the paraboloid be placed in the fluid with its base entirely above the surface, then (L) of (spec. gr. of solid) : (spec. gr. of fluid) ¢ AR? : AM?
+If the segment of the paraboloid be placed in the fluid with its base entirely above the surface, then
+(L) of
+(spec. gr. of solid) : (spec. gr. of fluid) ¢ AR? : AM?
 [< (AM — 3p): AM"), the solid will rest in the position in which its axis AM is vertical;
-(IL) if (spec. gr. of solid) : (spec. gr. of fluid) < AR’ : AM’ but = 0,05: Ale the solid will not rest with its base touching the surface of the fluid in one point only, but in such a position that its base does not touch the surface at any point and its axis makes with the surface an angle greater than U;
+(IL) if
+(spec. gr. of solid) : (spec. gr. of fluid) < AR’ : AM’ but = 0,05: Ale the solid will not rest with its base touching the surface of the fluid in one point only, but in such a position that its base does not touch the surface at any point and its axis makes with the surface an angle greater than U;
 (IIa)
 
 (spec. gr. of solid) : (spec. gr. of fluid) = QQ" : AMP, the solid will rest and remain in the position in which the base touches the surface of the fluid at one point only and the axis makes with the surface an angle equal to U ;
-(IIT. b) if (spec. gr. of solid) : (spec. gr. of fluid) = P,P? : AM’, the solid will rest with its base touching the surface of the fluid at one point only and with its avis inclined to the surface at an angle equal to T; ;
-(LY.) of (spec. gr. of solid) : (spec. gr. of fluid) > P,P,’ : AM? but < Q,Q;' : ADM?,
+(IIT. b) if
+(spec. gr. of solid) : (spec. gr. of fluid) = P,P? : AM’, the solid will rest with its base touching the surface of the fluid at one point only and with its avis inclined to the surface at an angle equal to T; ;
+(LY.) of
+(spec. gr. of solid) : (spec. gr. of fluid) > P,P,’ : AM? but < Q,Q;' : ADM?,
 
 ON FLOATING BODIES IU. 287
 
 the solid will rest and remain in a position with its base more submerged ;
 
-(V.) of (spec. gr. of solid) : (spec. gr. of flud) < P,P? : AM’, the solid will rest in a position in which rts axis rs inclined to the
+(V.) of
+(spec. gr. of solid) : (spec. gr. of flud) < P,P? : AM’, the solid will rest in a position in which rts axis rs inclined to the
 
 surface of the flud at an angle less than T,, but so that the base does not even touch the surface at one point.
 
 (Proof.)
-(1.) Since AM > 3p, and (spec. gr. of solid) : (spec. gr. of fluid) ¢ (AM — 3p): AM’, it follows, by Prop. 4, that the solid will be in stable equilibrium with its axis vertical.
-(IL.) In this case (spec. gr. of solid) : (spec. gr. of fluid) < AR*: AM? but > Q,Q;" : AM”.
+(1.) Since AM > 3p, and
+(spec. gr. of solid) : (spec. gr. of fluid) ¢ (AM — 3p): AM’, it follows, by Prop. 4, that the solid will be in stable equilibrium with its axis vertical.
+(IL.) In this case
+(spec. gr. of solid) : (spec. gr. of fluid) < AR*: AM? but > Q,Q;" : AM”.
 
 By
 
@@ -11259,15 +12332,24 @@ Qy
 
 Suppose the problem solved, and let ERR,O, paralleljto the axes, meet the parabolas in R, R, and BQ, in O, making the intercept RR, equal to U.
 
-Then, we have, as usual, ER, : EO=B0: BQ, =BO.BQ,: BQ,. BQ:; and ER: EO=B0O: BQ, By subtraction, meee ts RR, : EO=BO. QQ, : BQ, - BQe:
-BQ, BQ, QQ.
-And the ratio BO: OF is known. Therefore BO?, or OH, can be found, and therefore O,
+Then, we have, as usual,
+ER, : EO=B0: BQ,
+=BO.BQ,: BQ,. BQ:;
+and ER: EO=B0O: BQ,
+By subtraction, meee ts
+RR, : EO=BO. QQ, : BQ, - BQe:
+BQ, BQ,
+QQ.
+And the ratio BO: OF is known. Therefore BO?, or OH, can be found, and
+therefore O,
 
 or BO.OE=l. , Which is known,
 
 ON FLOATING BODIES II. 289
 
-segments with bases BM, BB, in the same straight line, BV’, BQ’ are drawn making the same angle with the bases, SVE = Da Obie = Il 394, so that BV es VANS Suppose the segment of the paraboloid placed in the fluid, as described, with its axis inclined at an angle to the vertical, and with its base touching the surface at one point B only.
+segments with bases BM, BB, in the same straight line, BV’, BQ’ are drawn making the same angle with the bases,
+SVE = Da Obie = Il 394, so that BV es VANS
+Suppose the segment of the paraboloid placed in the fluid, as described, with its axis inclined at an angle to the vertical, and with its base touching the surface at one point B only.
 Let the solid be cut by a plane through the axis and per-
 
 B’
@@ -11279,19 +12361,26 @@ Take the points C, O on AM as before described. Draw
 * To prove this, suppose that, in the figure on the opposite page, BR, is
 produced to meet the outer parabola in Ry.
 
-We have, as before, ER, : EO=BO: BQ,
+We have, as before,
+ER, : EO=BO: BQ,
 
-ER: EO=BO: BQs, whence HR, : HR=BQ, : BQ,.
-And, since R, is a point within the outer parabola, ER: ER,=BR, : BR,, in like manner.
+ER: EO=BO: BQs,
+whence HR, : HR=BQ, : BQ,.
+And, since R, is a point within the outer parabola,
+ER: ER,=BR, : BR,, in like manner.
 Hence BOWER Oy = Bins Dia.
 H. A. 19
 
 290 ARCHIMEDES
 
-the tangent parallel to BQ touching the parabola in P and meeting AM in 7; and let PV be the diameter bisecting BQ (i.e. the axis of the immersed portion of the solid).
-Then P : AM* =(spec. gr. of solid) : (spec. gr. of fluid) = (portion immersed) : (whole solid) = Vea whence P'V’=l=PV.
-Thus the segments in the two figures, namely BP’Q’, BPQ, are equal and similar.
-Therefore LZ PEN = Zire Also AT=4AT, AN—=ANTEN =F N.
+the tangent parallel to BQ touching the parabola in P and meeting AM in 7; and let PV be the diameter bisecting BQ
+(i.e. the axis of the immersed portion of the solid).
+Then
+P : AM* =(spec. gr. of solid) : (spec. gr. of fluid) = (portion immersed) : (whole solid) = Vea whence P'V’=l=PV.
+Thus the segments in the two figures, namely BP’Q’,
+BPQ, are equal and similar.
+Therefore LZ PEN = Zire
+Also AT=4AT, AN—=ANTEN =F N.
 Now, in the first figure, P’I < 21V’.
 Therefore, if OZ be perpendicular to PV in the second figure;
 PL < 2LV.
@@ -11299,11 +12388,13 @@ Take F on LV so that PF = 2F'V, i.e. so that F is the centre of gravity of the i
 
 centre of gravity of the whole solid. Join FC and produce it to H, the centre of gravity of the portion above the surface.
 
-Now, since CO = tp, CL is perpendicular to the tangent at P and to the surface of the fluid. Thus, as before, we prove that the solid will not rest with B touching the surface, but will turn in the direction of increasing the angle PTV.
+Now, since CO = tp, CL is perpendicular to the tangent at
+P and to the surface of the fluid. Thus, as before, we prove that the solid will not rest with B touching the surface, but will turn in the direction of increasing the angle PTV.
 
 Hence, in the position of rest, the axis AM must make with the surface of the fluid an angle greater than the angle U which the tangent at Q, makes with AM.
 
-(III. a) In this case (spec. gr. of solid) : (spec. gr. of fluid) = Q,Q,? : AM’.
+(III. a) In this case
+(spec. gr. of solid) : (spec. gr. of fluid) = Q,Q,? : AM’.
 
 Let the segment of the paraboloid be placed in the fluid so that its base nowhere touches the surface of the fluid, and its axis is inclined at an angle to the vertical.
 
@@ -11334,7 +12425,8 @@ Therefore Le OPENS whence AN’> AN, and therefore NON or Oye EE
 
 where OL is perpendicular to PV.
 
-It follows, since Q,Q. = 2Q.Q;, that PL S25 V.
+It follows, since Q,Q. = 2Q.Q;, that
+PL S25 V.
 
 Therefore F, the centre of gravity of the immersed portion of the solid, is between P and L, while, as before, CZ is perpendicular to the surface of the fluid.
 
@@ -11342,25 +12434,30 @@ Producing FC to H, the centre of gravity of the portion of the solid above the s
 
 When this is the case, we shall have a segment BPQ equal and similar to the segment BQ,g, the angle PTN will be equal to the angle U, and AW will be equal to AN’.
 
-Hence in this case PL =2LV, and F, L coincide, so that F, C, H are all in one vertical straight line.
+Hence in this case PL =2LV, and F, L coincide, so that F,
+C, H are all in one vertical straight line.
 
 Thus the paraboloid will remain in the position in which one point B of the base touches the surface of the fluid, and the axis makes with the surface an angle equal to U.
 
 ON FLOATING BODIES II. 293
 
-(III. b) In the case where (spec. gr. of solid) : (spec. gr. of fluid) = P,P,?: AM’,
+(III. b) In the case where
+(spec. gr. of solid) : (spec. gr. of fluid) = P,P,?: AM’,
 
 we can prove in the same way that, if the solid be placed in the fluid so that its axis is inclined to the vertical and its base does not anywhere touch the surface of the fluid, the solid will take up and rest in the position in which one point only of the base touches the surface,and the axis is inclined to it at an angle equal to 7, (in the figure on p. 284).
 
-(IV.) In this case (spec. gr. of solid) : (spec. gr. of fluid) > P,P: AM* but< 0,003 AM
+(IV.) In this case
+(spec. gr. of solid) : (spec. gr. of fluid) > P,P: AM* but< 0,003 AM
 
 Suppose the ratio to be equal to 1’: AM’, so that 1 is greater than P,P, but less than Q,Q).
 
-Place P’V’ between the parabolas BP,Q,, BP;Q; so that P’V’ is equal tol and parallel to AM, and let P’V’ meet the intermediate parabola in F’ and OQ,P, in J.
+Place P’V’ between the parabolas BP,Q,, BP;Q; so that
+P’V’ is equal tol and parallel to AM, and let P’V’ meet the intermediate parabola in F’ and OQ,P, in J.
 
 Join BV’ and produce it to meet the outer parabola in g.
 
-Then, as before, BV’ = V'gq, and accordingly the tangent P’T’ at P’ is parallel to Bg. Let P’N’ be the ordinate of P’.
+Then, as before, BV’ = V'gq, and accordingly the tangent
+P’T’ at P’ is parallel to Bg. Let P’N’ be the ordinate of P’.
 
 294 ARCHIMEDES
 
@@ -11374,7 +12471,8 @@ Then, as before, we have PV =1 = P’V’.
 
 Thus the segments BP’q, QPQ’ of the paraboloid are equal in volume; and it follows that the angle between QQ’ and BB’ is less than the angle B,Bq.
 
-Therefore 7a etd ON pak lead ail MANY and hence AN’>AN, so that NO>WN’O, Le. Pip See
+Therefore 7a etd ON pak lead ail MANY and hence AN’>AN, so that NO>WN’O,
+Le. Pip See
 
 > P’F’, a fortiori,
 Thus PL >2LV, so that F, the centre of gravity of the
@@ -11387,11 +12485,15 @@ If then we produce FC to H, the centre of gravity of the portion of the solid ab
 
 2, Next let the paraboloid be so placed in the fluid that its base touches the surface of the fluid at one point B only, and let the construction proceed as before.
 
-Then PV = P’V’, and the segments BPQ, BP’g are equal and similar, so that LN = 2 een It follows that AN= ANNO NO; and therefore Pek= PT.
+Then PV = P’V’, and the segments BPQ, BP’g are equal and similar, so that
+LN = 2 een
+It follows that AN= ANNO NO;
+and therefore Pek= PT.
 
 whence PES 2LV,
 
-Thus F again lies between P and J, and, as before, the paraboloid will turn in the direction of diminishing the angle PTN, i.e. so that the base will be more submerged.
+Thus F again lies between P and J, and, as before, the paraboloid will turn in the direction of diminishing the angle
+PTN, i.e. so that the base will be more submerged.
 
 (V.) In this case
 
@@ -11447,7 +12549,8 @@ For let it be placed so that the angle P7'N is not less than 7.
 
 Then, with the same construction as before, PV =1= P’V’.
 
-And, since Zola P, AN+AN,,
+And, since Zola P,
+AN+AN,,
 
 and therefore VO ¢ NV,0, where P,N, is the ordinate of P,.
 Hence VEN a een ee
@@ -11471,7 +12574,9 @@ Vph = Vpk +5 COLE ui Sk Chee ae (2), and h—k=" ph cot 0 -f COU G! tastes (3).
 
 Therefore, to find the relation between h and the angle 6 at which the axis of the paraboloid is inclined to the surface of the fluid in a position of equilibrium with B just touching the surface, we eliminate & and equate the expression in (1) to zero; thus
 
-Def ee F (cot? + 2)— 5 (vpn cot @—P cot” 6) = 0; or 5p cot? 0 — 8V ph cot 04+ 6p =0 wc... eee (4).
+Def ee
+F (cot? + 2)— 5 (vpn cot @—P cot” 6) = 0;
+or 5p cot? 0 — 8V ph cot 04+ 6p =0 wc... eee (4).
 
 ON FLOATING BODIES II, 295
 
@@ -11481,13 +12586,17 @@ The lower sign corresponds to the angle U, and the uppe sign to the angle 7, in 
 
 In the first figure of Archimedes (p. 284 above) we have
 
-AK =#h, M,D* = 3p. OK =3p (gh — 3h — 4p) 3p (4h =4 72 Ges a5
+AK =#h,
+M,D* = 3p. OK =3p (gh — 3h — 4p)
+3p (4h =4
+72 Ges a5
 
 If P, P,P; meet BM in D’, it follows that
 
 a bee =MD 4M,
 
-MeD* 3 l => ey ee cee 5) £19 MD) aa and MD’ = MM, F M,D
+MeD* 3 l => ey ee cee 5) £19
+MD) aa and MD’ = MM, F M,D
 
 Bp (4h _p = Eph F ve (rs a
 
@@ -11509,7 +12618,8 @@ The lower sign corresponds to the angle U and the upper to
 
 the angle 7), and, in order to verify the results of Archimedes,
 
-we have simply to show that the two values of k are equal to Q,9;, Pi Ps respectively.
+we have simply to show that the two values of k are equal to
+Q,9;, Pi Ps respectively.
 
 Now it is easily seen that
 Q, 93 = h/2 — MD?/p + 2M, D?/p,
@@ -11518,7 +12628,8 @@ Therefore, using the values of MD, MD’, M;D, M;D' above
 
 found, we have
 
-eet =5 +3 (45-3) 2) aU ay ee 4h Ide) 15
+eet =5 +3 (45-3) 2) aU ay ee 4h
+Ide) 15
 
 =12h-—2.0+ pe
 
@@ -11538,7 +12649,9 @@ aed ©
 A
 S. :
 E
-Then, since OH =CD= CA, and OF = OA, we have, by subtraction,
+Then, since OH =CD= CA,
+and OF = OA,
+we have, by subtraction,
 
 HF =CO0O = DH.
 Therefore ZHDF=2HFD.
@@ -11548,7 +12661,9 @@ Therefore ZHDF=2HFD.
 Thus both the triangles CAD, HDF are isosceles, and the third angles ACD, DHF in each are equal. Therefore the equal angles in each are equal to one another, and
 
 ZADC=2DFH.
-Add to each the angle CDF, and it follows that ZADC+2C0DF=2C0DF4+2DFH = (two right angles).
+Add to each the angle CDF, and it follows that
+ZADC+2C0DF=2C0DF4+2DFH
+= (two right angles).
 Hence ADF is a straight line.
 
 The same proof applies if the circles touch externally*.
@@ -11559,7 +12674,8 @@ Let AB be the diameter of a semicircle, and let the tangents to it at B and at a
 
 DF=FE.
 
-Produce AD to meet BZ produced in H. Then the angle ADB in the semicircle is right; therefore the angle BDH is also right. And 7'B, TD are equal.
+Produce AD to meet BZ produced in H. Then the angle
+ADB in the semicircle is right; therefore the angle BDH is also right. And 7'B, TD are equal.
 
 A E B
 
@@ -11577,7 +12693,10 @@ BOOK OF LEMMAS. 303
 
 Proposition 3.
 
-Let P be any point on a segment of a circle whose base is AB, and let PN be perpendicular to AB. Take D on AB so that AN=ND, If now PQ be an are equal to the arc PA, and BQ be joined,
+Let P be any point on a segment of a circle whose base is
+AB, and let PN be perpendicular to AB. Take D on AB so
+that AN=ND, If now PQ be an are equal to the arc PA, and
+BQ be joined,
 
 BQ, BD shall be equal*.
 
@@ -11588,7 +12707,10 @@ though the proposition is equally true of any segment. But the case where the se
 Measure BD along BA equal to BQ. The perpendicular PN is now drawn, and it is proved that PA=PD, and AN=ND.
 
 Then AN=43(BA-BD)=3}(BA-BQ)=}(BA-NBA?— AQ?)
-And, by similar triangles, AN ZAP=AP es Therefore AP?=AB.AN =} (4B -J/AB?- AQ?). A This gives 4P in terms of AQ and the known diameter 4B. If we divide by
+And, by similar triangles, AN ZAP=AP es
+Therefore AP?=AB.AN
+=} (4B -J/AB?- AQ?). A
+This gives 4P in terms of AQ and the known diameter 4B. If we divide by
 
 AB? throughout, it is seen at once that the proposition gives a geometrical proof of the formula
 
@@ -11603,17 +12725,23 @@ AB+BQ:AQ=BP: PA, or, if we divide the first two terms of the proposition by AB,
 Then, since the arcs PA, PQ are equal,
 
 PA= Po.
-But, since AN = ND, and the angles at WV are night, PA =P, Therefore PQ =PD; and ZEOD=ZEDY,
+But, since AN = ND, and the angles at WV are night,
+PA =P,
+Therefore PQ =PD;
+and ZEOD=ZEDY,
 
-Now, since A, P, Q, B are concyclic, ZPAD + Z PQB = (two right angles), whence ZPDA+Z PQB =(two right angles)
+Now, since A, P, Q, B are concyclic,
+ZPAD + Z PQB = (two right angles), whence ZPDA+Z PQB =(two right angles)
 - - =2PDA PAPE,
 
 Therefore ZPOR=Z FP DE:
-and, since the parts, the angles PQD, PDQ, are equal, ZBQD=Z BPO, and BQ=BD.
+and, since the parts, the angles PQD, PDQ, are equal,
+ZBQD=Z BPO, and BQ=BD.
 
 Proposition 4. J
 
-If AB be the diameter of a semicircle and N any point on AB, and if semicircles be described within the first semicircle and having AN, BN as diameters respectively, the figure included between the circumferences of the three semicircles is “what Archimedes called an adp8nros*” ; and its area is equal to the circle on PN as diameter, where PN is perpendicular to AB and meets the original semicircle in P.
+If AB be the diameter of a semicircle and N any point on AB, and if semicircles be described within the first semicircle and having AN, BN as diameters respectively, the figure included between the circumferences of the three semicircles is “what
+Archimedes called an adp8nros*” ; and its area is equal to the circle on PN as diameter, where PN is perpendicular to AB and meets the original semicircle in P.
 
 For AB’? =AN’+NB*+2AN.NB = AN’+ NB’? +2PN’.
 
@@ -11626,7 +12754,8 @@ on the Liber Assumptorum in the Introduction, Chapter IT.
 
 BOOK OF LEMMAS. 305
 
-Hence (semicircle on AB) = (sum of semicircles on AV, NB)
+Hence
+(semicircle on AB) = (sum of semicircles on AV, NB)
 
 + 2 (semicircle on PJ).
 
@@ -11668,7 +12797,8 @@ In like manner, if d is the diameter of the other circle, we can prove that AC C
 Therefore d = HE, and the circles are equal*.
 
 * The property upon which this result depends, viz. that
-AB: BC=AC: HE, appears as an intermediate step in a proposition of Pappus (p. 230, ed. Hultsch) which proves that, in the figure above, AB: BC=CE?: HE?.
+AB: BC=AC: HE, appears as an intermediate step in a proposition of Pappus (p. 230, ed. Hultsch) which proves that, in the figure above,
+AB: BC=CE?: HE?.
 The truth of the latter proposition is easily seen. For, since the angle CEH is a right angle, and WG is perpendicular to CH,
 60 Oba ON s ede OL CaP CD a |
 rl Ce ire
@@ -11683,9 +12813,11 @@ semicircles are equal. The proof is similar and presents no difficulty. ]
 
 Proposition 6.
 
-Let AB, the diameter of a semicircle, be divided at C so that AC=3CB [or in any ratio]. Describe semicircles within the first semicircle and on AC, CB as diameters, and swppose a circle drawn touching all three semicircles. If GH be the diameter of this circle, to find the relation between GH and AB.
+Let AB, the diameter of a semicircle, be divided at C so that
+AC=3CB [or in any ratio]. Describe semicircles within the first semicircle and on AC, CB as diameters, and swppose a circle drawn touching all three semicircles. If GH be the diameter of this circle, to find the relation between GH and AB.
 
-Let GH be that diameter of the circle which is parallel to AB, and let the circle touch the semicircles on AB, AC, CB in D, E, F respectively.
+Let GH be that diameter of the circle which is parallel to
+AB, and let the circle touch the semicircles on AB, AC, CB in D, E, F respectively.
 
 Join AG, GD and BH, HD. Then, by Prop. 1, AGD, BHD
 
@@ -11701,7 +12833,8 @@ Let AD meet the semicircle on AC in J, and let BD meet the semicircle on CB in K
 
 308 ARCHIMEDES
 
-respectively in L, M, and let GL, HM produced meet AB in N, P respectively.
+respectively in L, M, and let GL, HM produced meet AB in
+N, P respectively.
 
 Now, in the triangle AGC, the perpendiculars from 4, C on the opposite sides meet in Z. Therefore, by the properties of triangles, GLN is perpendicular to HC
 
@@ -11716,9 +12849,12 @@ and BC:CA=BM: MG = BP: PN.
 Hence AN:NP=NP: PB,
 
 or AN, NP, PB are in continued proportion*.
-Now, in the case where AC = 8 CB, AN =3 NP =2 PB, whence BP: PN: NA: AB=4:6:9:19.
+Now, in the case where AC = 8 CB,
+AN =3 NP =2 PB,
+whence BP: PN: NA: AB=4:6:9:19.
 Therefore GH = NP =, AB.
-And similarly GH can be found when AC: CB is equal to any other given ratio‘.
+And similarly GH can be found when AC: CB is equal to
+any other given ratio‘.
 
 * This same property appears incidentally in Pappus (p. 226) as an inter-
 mediate step in the proof of the “‘ ancient proposition ” alluded to below.
@@ -11741,13 +12877,16 @@ If AB be any chord of a circle whose centre is O, and if AB be produced to C so 
 
 Draw the chord EF parallel to AB, and join OB, OF.
 
-Let an dp8ndos be formed by three semicircles on AB, AC, CB as diameters, and let a series of circles be described, the first of which touches all three semicircles, while the second touches the first and two of the semicircles forming one end of the &pBdos, the third touches the second and the same two semicircles, and soon. Let the diameters of the successive circles be d,, d,, dy,... their centres O,, O2, O3,... and O,N,, O,N,, O3N3,... the perpendiculars from the centres on AB, Then it is to be proved that OLN, = d, ’
+Let an dp8ndos be formed by three semicircles on AB, AC, CB as diameters, and let a series of circles be described, the first of which touches all three semicircles, while the second touches the first and two of the semicircles forming one end of the &pBdos, the third touches the second and the same two semicircles, and soon. Let the diameters of the successive circles be d,, d,, dy,... their centres O,, O2, O3,... and O,N,, O,N,, O3N3,... the perpendiculars from the centres on AB, Then it is to be proved that
+OLN, = d, ’
 
 310 ARCHIMEDES
 
-Then, since the angles OZF, OFE are equal, Z£COF =220EF = 2 Z BCO, by parallels,
+Then, since the angles OZF, OFE are equal,
+Z£COF =220EF = 2 Z BCO, by parallels,
 
-= 22 BOD, since BC = BO, Therefore
+= 22 BOD, since BC = BO,
+Therefore
 
 “ABO = 3 ZbOD, so that the arc BF is equal to three times the arc BD.
 
@@ -11755,17 +12894,22 @@ Hence the arc AL, which is equal to the arc BF, is equal to three times the arc 
 
 Proposition 9.
 
-If in a circle two chords AB, CD which do not pass through the centre intersect at right angles, then (arc AD)+(are CB)=(are AC)+ (are DB).
+If in a circle two chords AB, CD which do not pass through the centre intersect at right angles, then
+(arc AD)+(are CB)=(are AC)+ (are DB).
 
-Let the chords intersect at O, and draw the diameter HF parallel to AB intersecting CD in H. EF will thus bisect CD at right angles in H, and
+Let the chords intersect at O, and draw the diameter HF parallel to AB intersecting CD in
+H. EF will thus bisect CD at right angles in H, and
 
 (arc HD) =(are EC).
 Also EDF, ECF are semi-
 
-circles, while (arc ED) = (are HA) + (arc AD).
-Therefore (sum of arcs CF, HA, AD) =(are of a semicircle).
+circles, while
+(arc ED) = (are HA) + (arc AD).
+Therefore
+(sum of arcs CF, HA, AD) =(are of a semicircle).
 And the arcs AH, BF are equal.
-Therefore (arc CB) + (are AD) = (are of a semicircle).
+Therefore
+(arc CB) + (are AD) = (are of a semicircle).
 
 * This proposition gives a method of reducing the trisection of any angle,
 i.e. of any circular arc, to a problem of the kind known as vetoes. Suppose that AF is the arc to be trisected, and that ’D is the diameter through F of the circle of which AH isan are. In order then to find an are equal to one-third of AH, we have only to draw through A a line ABC, meeting the circle again in B and ED produced in C, such that BC is equal to the radius of the circle. For a discussion of this and other vevcevs see the Introduction, Chapter V.
@@ -11776,7 +12920,8 @@ Hence the remainder of the circumference, the sum of the ares AC, DB, is also eq
 
 Proposition 10.
 
-Suppose that TA, TB are two tangents to a circle, while TC cuts it. Let BD be the chord through B parallel to TC, and let AD meet TC in E. Then, if EH be drawn perpendicular to BD, ut will brsect it in H.
+Suppose that TA, TB are two tangents to a circle, while TC cuts it. Let BD be the chord through B parallel to TC, and let
+AD meet TC in E. Then, if EH be drawn perpendicular to BD, ut will brsect it in H.
 
 Let AB meet TC in F, and join BE.
 
@@ -11793,7 +12938,9 @@ Hence the triangles HAT, AFT have one angle equal and another (at 7’) common. 
 
 lea Ales
 
-Therefore Ey Poel eg =D.
+Therefore
+Ey Poel eg
+=D.
 It follows that the triangles HBT’, BFT are similar.
 Therefore ZLEB=ZIBE
 = | ALD
@@ -11810,14 +12957,18 @@ It follows that BH =HD*.
 
 Proposition ll.
 
-If two chords AB, CD in a circle intersect at right angles in a point O, not being the centre, then AO? + BO’ + CO? + DO* = (diameter)’.
+If two chords AB, CD in a circle intersect at right angles in
+a point O, not being the centre, then
+AO? + BO’ + CO? + DO* = (diameter)’.
 Draw the diameter CH, and join AC, CB, AD, BE.
 
-Then the angle CAO is equal e to the angle CHB in the same segment, and the angles AOC, HBC ; Vl are right; therefore the triangles AOC, EBC are similar, and
+Then the angle CAO is equal e to the angle CHB in the same segment, and the angles AOC, HBC ; Vl are right; therefore the triangles
+AOC, EBC are similar, and
 
 ZACO =Z ECB.
 
-It follows that the subtended arcs, and therefore the chords AD, BE, are equal. DE
+It follows that the subtended arcs, and therefore the chords AD,
+BE, are equal. DE
 
 * The figure of this proposition curiously recalls the figure of a problem
 given by Pappus (pp. 836-8) among his lemmas to the first Book of the treatise of Apollonius On Contacts (repli érapav). The problem is, Given a circle and two points H, F (neither of which is necessarily, as in this case, the middle point of the chord of the circle drawn through HE, F), to draw through E, F respectively two chords AD, AB having a common extremity A and such that DB is parallel to EF. The analysis is as follows. Suppose the problem solved, BD being parallel to FH. Let BT, the tangent at B, meet EF produced in T. (2 is not in general the pole of 4B, so that 74 is not generally the tangent at 4.)
@@ -11835,7 +12986,8 @@ Thus, to make the construction, we have only to find the length of FT from the d
 
 BOOK OF LEMMAS. Sille
 
-Thus (AO? + DO’) + (BO? + CO’) = AD? + BC?
+Thus
+(AO? + DO’) + (BO? + CO’) = AD? + BC?
 = Bk’ + BC’ = Ch"
 
 Proposition 12.
@@ -11848,21 +13000,30 @@ ZPAB+ 2 PBA =(a right angle)
 
 = 2 AQB.
 
-Add to each side the angle RBQ, and ZPAB+2QBA = (exterior) Z PRY.
-But ali = 74h AB and alo he Ab An in the alternate segments ; therefore ZEPRAZTOR=Z eR.
+Add to each side the angle RBQ, and
+ZPAB+2QBA = (exterior) Z PRY.
+But ali = 74h AB and alo he Ab An
+in the alternate segments ;
+therefore ZEPRAZTOR=Z eR.
 It follows from this that 7P = 7TQ=TR.
-[For, if PT be produced to O so that TO= TQ, we have ZLO0G=Z 100, And, by hypothesis, 2 PRQ=ZTPR+T7QR.
+[For, if PT be produced to O so that TO= TQ, we have
+ZLO0G=Z 100,
+And, by hypothesis, 2 PRQ=ZTPR+T7QR.
 By addition, 2 POQ+2 PRQ=2ZTPR+ OQR.
 
 314 ARCHIMEDES
 
 It follows that, in the quadrilateral OPRQ, the opposite angles are together equal to two right angles. Therefore a
 
-circle will go round OPQR, and T is its centre, because TP=TO0=TQ. Therefore TR=TP.]
+circle will go round OPQR, and T is its centre, because
+TP=TO0=TQ. Therefore TR=TP.]
 
 Thus ZTRP=2TPR=2 PAM.
-Adding to each the angle PRM, ZPAM+2ZPRM=ZTRP+2ZPRM = (two right angles).
-Therefore ZAPR+2Z AMR = (two right angles), whence Z AMR =(a right angle)*.
+Adding to each the angle PRM,
+ZPAM+2ZPRM=ZTRP+2ZPRM
+= (two right angles).
+Therefore ZAPR+2Z AMR = (two right angles),
+whence Z AMR =(a right angle)*.
 
 Proposition 13.
 
@@ -11870,7 +13031,8 @@ If a diameter AB of a circle meet any chord CD, not a diameter, in E, and if AM,
 
 CN =DM+.
 
-Let O be the centre of the circle, and OH perpendicular to CD. Join BM, and produce HO to meet BM in kK.
+Let O be the centre of the circle, and OH perpendicular to
+CD. Join BM, and produce HO to meet BM in kK.
 
 Then CH = HD.
 And, by parallels,
@@ -11898,7 +13060,8 @@ circle, meet the opposite semicircles in C, F respectively.
 
 Then shall the area of the figure bounded by the circumferences of all the semicircles (“which Archimedes calls ‘Salinon’”*) be equal to the area of the circle on CF as diameter ft.
 
-By Eucl. 1. 10, since £D is bisected at O and produced to A, EA’ + AD? =2(HO’ + 0A’),
+By Eucl. 1. 10, since £D is bisected at O and produced to A,
+EA’ + AD? =2(HO’ + 0A’),
 
 and CF=0A+0E=EA,
 
@@ -11912,9 +13075,12 @@ with Hippocrates’ attempt to square the circle by means of lunes, but points o
 
 316 ARCHIMEDES
 
-Therefore AB? + DE? =4 (EO + OA’) =2 (CF? + AD”).
-But circles (and therefore semicircles) are to one another as the squares on their radii (or diameters).
-Therefore (sum of semicircles on AB, DE)
+Therefore
+AB? + DE? =4 (EO + OA’) =2 (CF? + AD”).
+But circles (and therefore semicircles) are to one another as
+the squares on their radii (or diameters).
+Therefore
+(sum of semicircles on AB, DE)
 
 =(circle on CF’) + (sum of semicircles on AD, BEL).
 Therefore
@@ -11923,12 +13089,15 @@ Therefore
 
 Proposition 15.
 
-Let AB be the diameter of a circle, AC a side of an inscribed regular pentagon, D the middle point of the are AC.
-Join OD and produce it to meet BA produced in E; join AC, DB meeting in F, and draw FM perpendicular to AB. Then
+Let AB be the diameter of a circle, AC a side of an in-
+scribed regular pentagon, D the middle point of the are AC.
+Join OD and produce it to meet BA produced in E; join AC,
+DB meeting in F, and draw FM perpendicular to AB. Then
 
 EM =(radius of circle)*.
 
-Let O be the centre of the circle, and join DA, DM, DO, CB.
+Let O be the centre of the circle, and join DA, DM, DO,
+CB.
 
 Now Z ABC =2 (right angle), and ZABD=2 DBC =1 (right angle), whence Z AOD =2 (right angle).
 
@@ -11937,9 +13106,11 @@ lemmas required for the comparison of the five regular polyhedra. His enunciatio
 
 In the course of the proof it is first shown that 4D, DM, MO are all equal, as in the proposition above,
 
-Then, the triangles ODA, DAM being similar, OA: AD=AD: AM, or (since 4D = OM) OA: OM=OM: MA.
+Then, the triangles ODA, DAM being similar,
+OA: AD=AD: AM, or (since 4D = OM) OA: OM=OM: MA.
 
-BOOK OF LEMMAS. 317 Further, the triangles FOB, FMB are equal in all respects.
+BOOK OF LEMMAS. 317
+Further, the triangles FOB, FMB are equal in all respects.
 
 Therefore, in the triangles DCB, DMB, the sides CB, ME being equal and BD common, while the angles CBD, MBD ave
 
@@ -11970,8 +13141,10 @@ Again Z EDA =(supplement of ADC) = DA
 
 318 ARCHIMEDES
 
-Therefore, in the triangles HDA, ODM, ADA ZA0 DM:
-ZHAD=ZLOMD, and the sides AD, MD are equal. :
+Therefore, in the triangles HDA, ODM,
+ADA ZA0 DM:
+ZHAD=ZLOMD,
+and the sides AD, MD are equal. :
 Hence the triangles are equal in all respects, and
 
 EA = MO.
@@ -11991,7 +13164,8 @@ Ane + 4 black % e Ps
 
 Y,y FF yellow " r -
 
-LZ, 2% : » dappled _,, ys ‘ First part.
+LZ, 2% : » dappled _,, ys ‘
+First part.
 
 (1) 1 oe Gee ea a aa Scene (a),
 DOTS Cuca cr SW AA ool RPE ere Me on (8),
@@ -12009,12 +13183,15 @@ Y+Z =a triangular number...............(t).
 
 320 ARCHIMEDES
 
-[There is an ambiguity in the language which expresses the condition (0). Literally the lines mean “ When the white bulls joined in number with the black, they stood firm (éuzredov) with depth and breadth of equal measurement (éoouertpor eis Babos ets evpos Te); and the plains ef Thrinakia, far-stretching all ways, were filled with their multitude” (reading, with Krumbiegel, 7A Govs instead of wAtvOov). Considering that, if the bulls were packed together so as to form a square figure, the number of them need not be a square number, since a bull is longer than it is broad, it is clear that one possible interpretation would be to take the ‘square’ to be a square figure, and to understand condition (@) to be simply
+[There is an ambiguity in the language which expresses the condition (0). Literally the lines mean “ When the white bulls joined in number with the black, they stood firm (éuzredov) with depth and breadth of equal measurement (éoouertpor eis
+Babos ets evpos Te); and the plains ef Thrinakia, far-stretching all ways, were filled with their multitude” (reading, with
+Krumbiegel, 7A Govs instead of wAtvOov). Considering that, if the bulls were packed together so as to form a square figure, the number of them need not be a square number, since a bull is longer than it is broad, it is clear that one possible interpretation would be to take the ‘square’ to be a square figure, and to understand condition (@) to be simply
 
 W+X=a rectangle (i.e. a product of two factors).
 The problem may therefore be stated in two forms:
 (1) the simpler one in which, for the condition (@), there is substituted the mere requirement that _ W+X =a product of two whole numbers ;
-(2) the complete problem in which all the conditions have to be satisfied including the requirement (@) that W + X =a square number.
+(2) the complete problem in which all the conditions have to be satisfied including the requirement (@) that
+W + X =a square number.
 
 The simpler problem was solved by Jul. Fr. Wurm and may
 
@@ -12024,9 +13201,12 @@ Wurm’s Problem.
 
 The solution of this is given (together with a discussion of the complete problem) by Amthor in the Zeitschrift fiir Math. u. Physik (Hist. litt. Abtheilung), xxv. (1880), p. 156 sqq.
 
-Multiply (a) by 336, (8) by 280, (y) by 126, and add; thus 297 Wi= 742Y, or 3°. 11 W=2.7-68Y «see Then from (y) and (8) we obtain 891Z=1580Y, or 3*.11Z=27.5.79Y.......(8’), and 99x = 178Y, or'3*, 1X 22.80 F co weno
+Multiply (a) by 336, (8) by 280, (y) by 126, and add; thus
+297 Wi= 742Y, or 3°. 11 W=2.7-68Y «see
+Then from (y) and (8) we obtain 891Z=1580Y, or 3*.11Z=27.5.79Y.......(8’), and 99x = 178Y, or'3*, 1X 22.80 F co weno
 
-Again, if we multiply (6) by 4800, (e) by 2800, (£) by 1260, (n) by 462, and add, we obtain
+Again, if we multiply (6) by 4800, (e) by 2800, (£) by 1260,
+(n) by 462, and add, we obtain
 
 4657w = 2800.X + 12607 + 462Y +143 W ;
 
@@ -12053,9 +13233,12 @@ Therefore the equations (a’), (8’),...(m’) give the following values for a
 
 W =2.3.7.53.4657n =10366482n
 
-X =2.37.89.4657n = 7460514 Vi 3* 11.4657 = 4149387n Z=2.5.79.4657n = 7358060n\ (A), = 6d. Oo. 1, 2o.dlan = 62063607 @=2.37.17.15991n = 4893246n
+X =2.37.89.4657n = 7460514
+Vi 3* 11.4657 = 4149387n
+Z=2.5.79.4657n = 7358060n\ (A), = 6d. Oo. 1, 2o.dlan = 62063607 @=2.37.17.15991n = 4893246n
 
-y = 8° .13. 46489n 5439213n Z=oeogroed li s6ln= 3b15820n
+y = 8° .13. 46489n 5439213n
+Z=oeogroed li s6ln= 3b15820n
 
 If now n= 1, the numbers are the smallest which will satisfy the seven equations (a), (8),..-(7); and we have next to find such an integral value for n that the equation (v) will be satisfied also. [The modified equation (@) requiring that W +X must be a product of two factors is then simultaneously
 satisfied. |
@@ -12068,7 +13251,8 @@ H, A, 21
 
 322 ARCHIMEDES
 
-Putting for Y, Z their values as above ascertained, we have Ce = (8.11 +2?.5.79). 4657
+Putting for Y, Z their values as above ascertained, we have
+Ce = (8.11 +2?.5.79). 4657
 
 = 2471. 46574 = 7.353. 4657n.
 
@@ -12078,7 +13262,14 @@ s(28 +1)=7.353. 4657n.
 
 Asn need not be a prime number, we suppose n = u. v, where wu is the factor in n which divides s without a remainder and v the factor which divides 2s +1 without a remainder; we then have the following sixteen alternative pairs of simultaneous ' equations :
 
-(1) s= u, ~ 28+1=7.3853. 46572, (2) = Zu, %+1T= 358.4657, (3) s= 353u, W%+1= 7.4657, (4) — 4657u, 2%t+1= 7. 353u, (5) = 72858u, 2+1= 46570, (6) c= 7.4657u, 2s+1= 3530, (7) s= 353.4657u, 2%+1= Tv, (8) s=7.353.4657u, %+1= v.
+(1) s= u, ~ 28+1=7.3853. 46572,
+(2) = Zu, %+1T= 358.4657,
+(3) s= 353u, W%+1= 7.4657,
+(4) — 4657u, 2%t+1= 7. 353u,
+(5) = 72858u, 2+1= 46570,
+(6) c= 7.4657u, 2s+1= 3530,
+(7) s= 353.4657u, 2%+1= Tv,
+(8) s=7.353.4657u, %+1= v.
 
 In order to find the least value of » which satisfies all the conditions of the problem, we have to choose from the various positive integral solutions of these pairs of equations that particular one which gives the smallest value for the product uv or n.
 
@@ -12095,14 +13286,19 @@ Thus Y 4+ Z= 2471. 4657n = 2471. 4657 . 117423 = 1351238949081 _ 1643921 . 16439
 5) ,
 
 which is a triangular number, as required.
-The number in equation (@) which has to be the product of two integers is now W+X =2.3.(7.534 3.89). 4657n = 2°.3.11.29.4657n = 2?.3.11.29.4657 . 117423 = 2? 3°. 11.29.4657. 4349 = (2’. 3*. 4349). (11. 29. 4657) = 1409076 . 1485583, which is a rectangular number with nearly equal factors.
+The number in equation (@) which has to be the product of two integers is now
+W+X =2.3.(7.534 3.89). 4657n = 2°.3.11.29.4657n = 2?.3.11.29.4657 . 117423 = 2? 3°. 11.29.4657. 4349 = (2’. 3*. 4349). (11. 29. 4657) = 1409076 . 1485583, which is a rectangular number with nearly equal factors.
 The solution is then as follows (substituting for n its value
 117423):
-W = 1217263415886 X = 876035935422 Y= 487233469701 Z= 864005479380 w= 846192410280 x= 574579625058 y = 638688708099
+W = 1217263415886
+X = 876035935422
+Y= 487233469701
+Z= 864005479380 w= 846192410280 x= 574579625058 y = 638688708099
 
 z= 412838131860 and the sum = 5916837175686
 
-324 ARCHIMEDES The complete problem.
+324 ARCHIMEDES
+The complete problem.
 
 In this case the seven original equations (a), (8),...(7) have to be satisfied, and the following further conditions must hold,
 
@@ -12114,7 +13310,10 @@ Using the values found above (A), we have in the first place p'=2.3.(7.53+ 3.89)
 
 Thus the first 8 equations (a), (@),...(7), (@) are satisfied by the following values :
 
-We 273i 211529, 09.4007 06 = 46200808287018 . &* A =2,3°.11.29.89. 46577. = = 33249638308986 . &” toa 11294650" e = 18492776362863 . &° Piers? oll 20249. 46050, = 32793026546940. &°
+We 273i 211529, 09.4007 06 = 46200808287018 . &*
+A =2,3°.11.29.89. 46577. = = 33249638308986 . &”
+toa 11294650" e = 18492776362863 . &°
+Piers? oll 20249. 46050, = 32793026546940. &°
 
 w= 2°.3?.5.7.11.23. 29.373. 4657 . E° = 32116937723640. @=2.3°.11.17.29.15991. 4657.2? =21807969217254 08" y=3°.11.13.29. 46489 . 4657 . & = 24241207098537 . &° 2=2?.3'.5.7.11*.29.761.4657.é =15669127269180. £
 
@@ -12129,7 +13328,8 @@ Substituting the ascertained values of Y, Z, we have
 
 7
 
-THE CATTLE-PROBLEM. 325 Multiply by 8, and put 2gtl=t, 2.4657.&=4, and we have the “ Pellian” equation
+THE CATTLE-PROBLEM. 325
+Multiply by 8, and put 2gtl=t, 2.4657.&=4, and we have the “ Pellian” equation
 Gea = 2 oi, LI 29 353A |
 that is, CP — 4729494 =1.
 
@@ -12143,7 +13343,8 @@ whence, by substitution of the value of & so found in the last system of equatio
 
 It would require too much space to enter on the solution o! the “ Pellian” equation t — 4729494 uw? = 1,
 
-and the curious reader is referred to Amthor’s paper itself Suffice it to say that he develops V4729494 in the form of a continued fraction as far as the period which occurs after 91 convergents, and, after an arduous piece of work, arrives at the conclusion that
+and the curious reader is referred to Amthor’s paper itself
+Suffice it to say that he develops V4729494 in the form of a continued fraction as far as the period which occurs after 91 convergents, and, after an arduous piece of work, arrives at the conclusion that
 
 W = 1598 (206541,
 
@@ -12155,7 +13356,8 @@ One may well be excused for doubting whether Archimedes solved the complete prob
 
 326 ARCHIMEDES
 
-size of the numbers and the great difficulties inherent in the work. By way of giving an idea of the space which would be required for merely writing down the results when obtained, Amthor remarks that the large seven-figured logarithmic tables contain on one page 50 lines with 50“figures or so in each, say altogether 2500 figures; therefore one of the eight unknown quantities would, when found, occupy 824 such pages, and to write down all the eight numbers would require a volume of 660 pages !]
+size of the numbers and the great difficulties inherent in the work. By way of giving an idea of the space which would be required for merely writing down the results when obtained,
+Amthor remarks that the large seven-figured logarithmic tables contain on one page 50 lines with 50“figures or so in each, say altogether 2500 figures; therefore one of the eight unknown quantities would, when found, occupy 824 such pages, and to write down all the eight numbers would require a volume of 660 pages !]
 
 CAMBRIDGE ! PRINTED BY J. AND CG, F, CLAY, AT THE UNIVERSITY PRESS.
 
@@ -12205,4 +13407,5 @@ F “pe ncbats
 at
 bases
 
-: tae Lehi tee ders nervy £ Bia Ded
+: tae
+Lehi tee ders nervy £ Bia Ded

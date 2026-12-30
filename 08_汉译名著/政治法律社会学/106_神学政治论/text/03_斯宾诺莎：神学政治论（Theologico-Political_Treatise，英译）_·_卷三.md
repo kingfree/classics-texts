@@ -25,7 +25,8 @@ by Baruch Spinoza
 
 TABLE OF CONTENTS:
 
-CHAPTER XI - An Inquiry whether the Apostles wrote their Epistles as Apostles and Prophets, or merely as Teachers, and an Explanation of what is meant by Apostle.
+CHAPTER XI - An Inquiry whether the Apostles wrote their
+Epistles as Apostles and Prophets, or merely as Teachers, and an Explanation of what is meant by Apostle.
 
 The epistles not in the prophetic style.
 
@@ -51,7 +52,8 @@ As different men are disposed to obedience by different opinions, universal fait
 
 Fundamental distinction between faith and philosophy - the key-stone of the present treatise.
 
-CHAPTER XV - Theology is shown not to be subservient to Reason, nor Reason to Theology: a Definition of the reason which enables us to accept the Authority of the Bible.
+CHAPTER XV - Theology is shown not to be subservient to
+Reason, nor Reason to Theology: a Definition of the reason which enables us to accept the Authority of the Bible.
 
 Theory that Scripture must be accommodated to Reason - maintained by Maimonides - already refuted in Chapter vii.
 

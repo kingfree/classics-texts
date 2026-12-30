@@ -27,7 +27,8 @@ TRANSLATED, WITH NOTES, BY
 
 F. P. B. OSMASTON, B.A.
 
-AUTHOR OF "THE ART AND GENIUS OF TINTORET," "AN ESSAY ON THE FUTURE OF POETRY," AND OTHER WORKS
+AUTHOR OF "THE ART AND GENIUS OF TINTORET," "AN ESSAY
+ON THE FUTURE OF POETRY," AND OTHER WORKS
 
 VOL II
 
@@ -58,7 +59,8 @@ accepted as symbol. Term symbol necessarily open to ambiguity 10
 
 (_a_) Ambiguity in particular case whether the concrete fact _is_ set before us as a symbol. Difference between a symbol and a simile. Illustrations 10
 
-(_b_) Ambiguity extends to-entire worlds of Art, _e.g_, Oriental art. Two theories with regard to mythos discussed and contrasted 14
+(_b_) Ambiguity extends to-entire worlds of Art, _e.g_,
+Oriental art. Two theories with regard to mythos discussed and contrasted 14
 
 (_c_) The problems of mythology in the present treatise limited to the question, "How far symbolism is entitled to rank as a form of Art?" Will only consider symbol in so far as it belongs to Art in its own right and itself proceeds from the notion of the Ideal, the unfolding of which it commences] 19
 
@@ -100,15 +102,18 @@ existence as adequate to the significance. Art and general outlook of ancient Eg
 
 [(_a_) The inward import held independent of immediate existence in the embalmed corpse 76
 
-(_b_) Doctrine of immortality of the soul as held by Egyptians 76
+(_b_) Doctrine of immortality of the soul as held by
+Egyptians 76
 
-(_c_) Superterranean and subterranean modes of Egyptian art. The Pyramids] 77
+(_c_) Superterranean and subterranean modes of
+Egyptian art. The Pyramids] 77
 
 2.  Worship of animals, as the vision of a secreted soul.
 Symbolical and non-symbolical aspects of this cult 78
 
 3.  Works of Egyptian art are objective riddles. The
-Sphinx symbolic of the genius of Egypt. Memnons, Isis, and Osiris 79
+Sphinx symbolic of the genius of Egypt. Memnons,
+Isis, and Osiris 79
 
 CHAPTER II
 
@@ -126,7 +131,8 @@ of such poetry as in Goethe 92
 B.  The Art of the Sublime 97
 
 1.  God as Creator and Lord of a subject World. He
-is Creator, not Generator. His Dwelling not in Nature 100
+is Creator, not Generator. His Dwelling not in
+Nature 100
 
 2.  Nature and the human form cut off from the Divine
 (_entgöttert_) 101
@@ -201,11 +207,13 @@ Introduction and Division of subject 189
 
 1. The Degradation of Animalism as such 191
 
-(_a_) The sacrifice of animals. How regarded by the Greeks 192
+(_a_) The sacrifice of animals. How regarded by the
+Greeks 192
 
 (_b_)  The Chase, or examples of such in heroic times 194
 
-(_c_)  Tales of metamorphosis. Illustrations both from Greek and Egyptian traditions 194
+(_c_)  Tales of metamorphosis. Illustrations both from
+Greek and Egyptian traditions 194
 
 2. The Contest between the older and later Dynasties of
 Gods 201
@@ -324,7 +332,8 @@ the Romantic Principle 283
 
 3. The romantic mode of exposition in relation to its content 291
 
-(_a_) The content of romantic viewed relatively to the Divine extremely restricted. Nature divested of its association, symbolic or otherwise, with Divinity 291
+(_a_) The content of romantic viewed relatively to the
+Divine extremely restricted. Nature divested of its association, symbolic or otherwise, with Divinity 291
 
 (_b_)  Religion the premiss of romantic art in a far more enhanced degree than in symbolic art. Influence of the romantic principle on the medium adopted 293
 
@@ -410,7 +419,8 @@ Introduction 325
 
 CHAPTER III
 
-THE FORMAL SELF-STABILITY OF PARTICULAR INDIVIDUALITIES
+THE FORMAL SELF-STABILITY OF PARTICULAR
+INDIVIDUALITIES
 
 Introduction 350
 
@@ -426,9 +436,11 @@ Introduction 350
 
 (_a_)  The contingent nature of ends and collisions 368
 
-[(_α_) Christian Chivalry in its conflict with Moors, Arabs, and Mohammedans. Crusades. Holy Grail 369
+[(_α_) Christian Chivalry in its conflict with Moors,
+Arabs, and Mohammedans. Crusades. Holy Grail 369
 
-(_β_) The universal spirit of adventure in the personal experience of individuals. Dante and the "Divine Comedy" 371
+(_β_) The universal spirit of adventure in the personal experience of individuals. Dante and the "Divine
+Comedy" 371
 
 (_γ_) The contingency within the soul due to love, honour, and fidelity] 371
 
@@ -440,7 +452,8 @@ Introduction 350
 
 (_a_)  The artistic imitation of what is directly presented by Nature 379
 
-[(_α_) Naturalism in poetry. Diderot, Goethe, and Schiller 381
+[(_α_) Naturalism in poetry. Diderot, Goethe, and
+Schiller 381
 
 (_β_) Dutch _genre_ painting 382
 
@@ -676,7 +689,10 @@ C. In the _third_ stage we meet with the visible and complete _collapse_ of thos
 
 [Footnote 32: The principal clause of this sentence has no end as printed. The auxiliary must be omitted either before _in diesem Dienste_ or _eine positive._ I prefer the first alternative.]
 
-[Footnote 33: The relative here agrees, I think, with _die Dienstbarkeit_ rather than _die Kreatur_ or _die Poesie._ Hegel says "compatible with itself and its significance," we should rather say "its sense of its own insignificance."]
+[Footnote 33: The relative here agrees, I think, with _die
+Dienstbarkeit_ rather than _die Kreatur_ or _die Poesie._ Hegel says
+"compatible with itself and its significance," we should rather say
+"its sense of its own insignificance."]
 
 [Footnote 34: Hegel's words are _sondern in einem subjectiven Dritten_, _welches in beiden Seiten nach seiner subjectiven Anschauung_, etc.
 This "subjective third" is, as explained below, the way in which the relation between the image and the absolute significance ceases to be regarded as identical.]
@@ -790,7 +806,8 @@ Speaking in a general way we cannot consider even these personifications to be a
 
 If we turn now to the more important examples of the imaginative sense on the plane we are now considering, we have first to draw attention to Trimûrtis, the triformed Godhead. This Deity includes in the first place _Brahmâ_, the activity which brings forth and procreates, the creator of the world, Lord of all the gods and much more beside. On the one hand he is to be kept distinct from Brahman (as Neuter), that is from the ultimate Being, and is the first-born of such. In another aspect, however, he again seems to fall into union with this abstract Godhead, as generally happens with Hindoo thought where the lines of difference are rarely held secure, and part are allowed to vanish and the rest simply to get confused with each other. The form with which he is most closely identified has much that is symbolical about it; he is formed with four heads and four hands, and with the latter are his sceptre and ring[48]. He is of a red colour, an obvious suggestion of sunlight, since these Divinities invariably carry qualities which are of universal significance in Nature and which are thus personified in them. The _second_ Deity of this triune Trimûrtis, is Vishnu, the preserving Godhead, the _third_ Sivas, the destructive Power. The symbols employed to represent these gods are countless. For by reason of the universality of the significances they express they comprehend an infinite number of varied activities. In part these are related to particular phenomena of Nature, mainly the elementary, such as, for example, the quality of "fiery,"[49] which is an attribute of Vishnu, and frequently we have set before us shapes of the most antagonistic description.
 
-In the conception of this triform god we have the fact at once brought home to us in the clearest way that the form of Spirit is not yet able to assert itself in its Truth if for no other reason than this, that here it is not the spiritual which constitutes the truly permeating significance. That is to say, this trinity of gods would only be Spirit if the third god were an essentially concrete unity, a unity which returned upon itself from the differentiation and reduplication of its substance. For God, according to the true conception of Godhead, is Spirit as this active and absolute self-differentiation and Unity, a conception which is generally what constitutes the notion of Spirit. In this Trimûrtis, however, the triune God is not by any means such a concrete totality, but merely a passage from this to that, a metamorphosis, a procreator, a destroyer, and so forth. We must be accordingly very careful not to imagine that we have discovered the highest Truth in these most primordial gropings of man's reason, and in this one note of concord which, no doubt, as mere rhythmic expression[50], contains the triune form of Deity, that is, the fundamental conception of Christian theology, believe that we already have before us a recognition of the Christian doctrine of the Trinity.
+In the conception of this triform god we have the fact at once brought home to us in the clearest way that the form of Spirit is not yet able to assert itself in its Truth if for no other reason than this, that here it is not the spiritual which constitutes the truly permeating significance. That is to say, this trinity of gods would only be Spirit if the third god were an essentially concrete unity, a unity which returned upon itself from the differentiation and reduplication of its substance. For God, according to the true conception of
+Godhead, is Spirit as this active and absolute self-differentiation and Unity, a conception which is generally what constitutes the notion of Spirit. In this Trimûrtis, however, the triune God is not by any means such a concrete totality, but merely a passage from this to that, a metamorphosis, a procreator, a destroyer, and so forth. We must be accordingly very careful not to imagine that we have discovered the highest Truth in these most primordial gropings of man's reason, and in this one note of concord which, no doubt, as mere rhythmic expression[50], contains the triune form of Deity, that is, the fundamental conception of Christian theology, believe that we already have before us a recognition of the Christian doctrine of the Trinity.
 
 Starting from such fundamental conceptions as those of Brahman and Trimûrtis, Hindoo imagination expatiates still further without let in a countless number of the most varied formed Divinities. For those primary significances of universal application which are apprehended as essential Deity are of such a kind that they may be rediscovered in an infinite number of phenomena, which are again personified and symbolized as gods, and each and all combine in throwing the greatest obstacles in the way of any intelligible system by reason of the indefinite character and confusing volubility[51] of this type of imagination, which fails utterly to grasp the real nature of anything that it discovers, and merely wrests everything that it touches from its own appropriate sphere. For these gods of subordinate rank, at the head of which we may place such a Divinity as Indrus, who represents the Air and the Heavens, the chief material is furnished by the general forces of Nature, such as stars, rivers, and mountains conceived in the various phases of their activity, their change, their influence on mankind, whether beneficent or hurtful, preservative or destructive.
 One of the most important subjects, however, of Hindoo imagination and art is the origin of gods and the rest of creation, in other words its Theogony and Cosmogony. For this type of imagination is generally rooted in the continual effort to carry over that which is most removed from sense into the very heart of the external world, or in the reverse process once more to expunge that which stands nearest to sense and Nature by means of the barest abstraction. Consequently the origin of the gods is referred back to the primordial Godhead[52], and at the same time the workings and existence of Brahmâ, Vishnu, and Sivas are represented as actual in mountains, streams, and human events.
@@ -881,7 +898,8 @@ conformation is symbolical and hieroglyphical, expressing not itself but indicat
 
 (_a_) Precisely as Egyptian belief[63] surmises a mysterious Inwardness of content in the animal form, we find the human figure represented in such a way that the most characteristic intension[64] of subjectivity is still asserted through an external relation, and consequently is unable to unfold into the freedom of Beauty. Particularly remarkable in this respect are those colossal figures of _Memnon_ which, reposing on themselves, motionless, with arms glued to the body, feet close together, inflexible, stiff and lifeless, are set up face to face with the sun, waiting for his ray to strike them, animate them, and make them resonant. Herodotus, at any rate, informs us that these Memnonic figures emitted a musical note on the sun's rising. The higher criticism has no doubt expressed itself as sceptical on the latter point; the fact, however, of a distinct note has recently been once more established both by Frenchmen and Englishmen; and though it appears that this echo is no result of previous mechanical ingenuity, we have an explanation of it in the fact that, as sometimes happens with minerals which make a crackling noise in water, the tone of these images of stone is actually produced by the collective action of the dew, the morning cool, and the subsequent impact of the sun's rays, to the extent, that is, that tiny fractures appear in the stone which then again disappear. In any case we may attribute to these colossal shapes the symbolical import, that they do not possess the spiritual principle of Life free in themselves, and consequently require that their animation should be brought to them externally by Light, which alone is able to unbar the music of their life, instead of having the power to accept the same from that real soul of Inwardness, which essentially carries with it measure and beauty. In contrast to them the human voice is the echo of personal feeling and the soul's self, without any external stimulant, just as the height of human art generally consists in the fact that the Inward of Spirit supplies the form thereof from its own substance. The Inward or soul of the human form is in Egypt still a mute, and in its animation it is the relation to external nature which alone commands attention.
 
-(_b_) A further type of symbolical conception is to be found in Isis and Osiris. Osiris is an object of procreation and birth, and is done to death by Typhon. Isis seeks for the scattered members, finds, collects, and buries them. This mythos of the god has, then, in the first place as its content purely _natural significance._ From one point of view, that is to say, Osiris is the sun, and his life-history stands as symbolic for his yearly course; from another, however, he signifies the rise and fall of the Nile, which is necessarily the source of all fruitfulness in Egypt. For in Egypt there may not be a drop of rain for years together, and it is the Nile which primarily waters the land by its floods. In winter time it flows but a shallow stream within its bed; then, however, with the summer-solstice ("Herod.," II, 19) it begins for a hundred days to rise, pours over its banks and streams far and wide over the land. Finally the water dries up beneath the sun's heat and the scorching desert winds, and once more retires to its course. Under such conditions the tillage of the soil is carried out with ease; the most luxurious vegetation springs up. Everything buds and ripens. The sun and Nile, and the way both of them become weak or strong, these are the conspicuous forces of Nature in this land, which the Egyptian has symbolically depicted under a human form in the myths of Isis and Osiris. To this type of symbolism, too, belongs the symbolical representation of the zodiac, which is associated with the year's course, just as the number of the twelve gods is bound up with the months. Conversely, however, Osiris typifies under another aspect the entirely _human._ He is held sacred as the founder of agriculture, of the division of the soil, property and laws, and his worship is consequently to an equal extent related to human activities, which are connected in the closest manner with ethical and judicial functions.
+(_b_) A further type of symbolical conception is to be found in Isis and Osiris. Osiris is an object of procreation and birth, and is done to death by Typhon. Isis seeks for the scattered members, finds, collects, and buries them. This mythos of the god has, then, in the first place as its content purely _natural significance._ From one point of view, that is to say, Osiris is the sun, and his life-history stands as symbolic for his yearly course; from another, however, he signifies the rise and fall of the Nile, which is necessarily the source of all fruitfulness in Egypt. For in Egypt there may not be a drop of rain for years together, and it is the Nile which primarily waters the land by its floods. In winter time it flows but a shallow stream within its bed; then, however, with the summer-solstice
+("Herod.," II, 19) it begins for a hundred days to rise, pours over its banks and streams far and wide over the land. Finally the water dries up beneath the sun's heat and the scorching desert winds, and once more retires to its course. Under such conditions the tillage of the soil is carried out with ease; the most luxurious vegetation springs up. Everything buds and ripens. The sun and Nile, and the way both of them become weak or strong, these are the conspicuous forces of Nature in this land, which the Egyptian has symbolically depicted under a human form in the myths of Isis and Osiris. To this type of symbolism, too, belongs the symbolical representation of the zodiac, which is associated with the year's course, just as the number of the twelve gods is bound up with the months. Conversely, however, Osiris typifies under another aspect the entirely _human._ He is held sacred as the founder of agriculture, of the division of the soil, property and laws, and his worship is consequently to an equal extent related to human activities, which are connected in the closest manner with ethical and judicial functions.
 
 In the same way he is judge of the Dead, and secures as such a significance wholly released from the mere life of Nature, an import under which the symbolical tends to pass away for the reason that here the Inward and Spiritual is of itself content of the human form, which, under such a mode of relation, begins to conserve the Inward essentially belonging to it, one, that is, which through its external form signifies merely its own substance. This spiritual process, however, assumes again in equal measure as its content the external life of Nature, and, for example, in temples, number of steps, floors, and pillars, in labyrinths and their passages, windings and chambers, represents the same in an external manner. Osiris is thus quite as much the natural as he is the spiritual life in the different phases of his process[65] and its transformations; and his symbolical embodiments are partly symbolic of the elements of Nature; while again in part these changes of Nature are themselves merely symbols of spiritual activities and their various phases. For this reason, too, the human form persists here as no mere personification, such as we found to be the-case previously, because here the natural aspect, albeit from one point of view it appears as the real significance, yet from another is itself merely asserted as a symbol of the Spirit; and, generally speaking, at this stage of conception, where we find that the Inward struggles to come forth from the sense-vision of Nature, it is in a position of subordinance.
 
@@ -1307,7 +1325,8 @@ For the reason, however, that the meaning that is thus rendered intelligible und
 
 (_β_) The metaphor is mainly used in the expressions of speech, which we may usefully consider in this relation under the following aspects.
 
-(_αα_) In the first place every language includes within its own compass a host of metaphors. They arise from the fact that a word, which in the first instance merely designates something entirely sensuous, is carried over into a spiritual sphere. "_Grasp"_, "_comprehend"_[92], and generally a number of words connected with the processes of thought, have in regard to their original meaning a content that is wholly sensuous, which is consequently abandoned and exchanged for the meaning applicable to mind; the first meaning is sensuous, the second spiritual.
+(_αα_) In the first place every language includes within its own compass a host of metaphors. They arise from the fact that a word, which in the first instance merely designates something entirely sensuous, is carried over into a spiritual sphere. "_Grasp"_,
+"_comprehend"_[92], and generally a number of words connected with the processes of thought, have in regard to their original meaning a content that is wholly sensuous, which is consequently abandoned and exchanged for the meaning applicable to mind; the first meaning is sensuous, the second spiritual.
 
 (_ββ_) By degrees, however, the metaphorical aspect disappears in the general use of such a word, which as the current coin of language is converted from an expression which is not strictly accurate to one that is so, the effect of this process being that image and import, owing to the habitual frequency with which the latter is only conceived in the former, cease to differ from one another, and the image merely immediately presents the abstract significance itself instead of a concrete mode of vision[93].
 
@@ -1965,7 +1984,8 @@ This invincible consistency[172] is in its relation to the content of the Greek 
 3. THE POSITIVE CONSERVATION OF THE CONDITIONS SET UP THROUGH NEGATION
 
 Despite, then, the victory of the new gods that which came before them still remains in the classical type of art partly preserved and revered in the original form in which we have already recognized it, partly under a transmuted mode. It is only the limited Jewish national god which is unable to tolerate other gods in its company for the reason that it purports as _the_ one god to include everything, although in regard to the definition of its form it fails to pass beyond its exclusiveness wherein the god is merely the God of His own people. Such a god manifests his universality in fact only through his creation of Nature and as Lord of the heavens and the earth. For the rest he remains the god of Abraham, who led his people Israel out of Egypt, gave them laws on Sinai, and divided the land of Canaan among the Jews.
-And through this narrow identification of him with the Jewish nation he is in a quite peculiar way the god of this folk; and consequently, speaking generally, neither stands in positive consonance with Nature, nor appears truly as absolute Spirit referable back from his determinate character and objectivity to his universality. Consequently this austere, national god is so jealous, and ordains in his jealousy that men shall see elsewhere merely false idols. The Greeks, on the contrary, discovered their gods among other nations and accepted what was foreign among themselves. For the god of classical art has spiritual and bodily individuality and is for this reason not the one and only one, but merely a _particular_ godhead, which, as everything else that shares particularity, has a circle of particularity which surrounds it or in opposition to it as its Other, from which it is the result, and which is qualified to preserve its validity and worth.
+And through this narrow identification of him with the Jewish nation he is in a quite peculiar way the god of this folk; and consequently, speaking generally, neither stands in positive consonance with
+Nature, nor appears truly as absolute Spirit referable back from his determinate character and objectivity to his universality. Consequently this austere, national god is so jealous, and ordains in his jealousy that men shall see elsewhere merely false idols. The Greeks, on the contrary, discovered their gods among other nations and accepted what was foreign among themselves. For the god of classical art has spiritual and bodily individuality and is for this reason not the one and only one, but merely a _particular_ godhead, which, as everything else that shares particularity, has a circle of particularity which surrounds it or in opposition to it as its Other, from which it is the result, and which is qualified to preserve its validity and worth.
 The process here is analogous to that of the particular divisions of Nature. Although the world of vegetation is the truth of the geological image of Nature, the animal again the higher truth of the vegetable, yet the mountains and the flooded land persist as the solid basis of trees, shrubs, and flowers, which in their turn do not lose their existence alongside the world of animals.
 
 (_a_) The earliest form under which among the Greeks we come upon this ancient residue, are the _Mysteries._ The Greek Mysteries were nothing secret in the sense that the Greek nation was not in a general way aware of their content. On the contrary, the majority of the Athenians and a large number of foreigners were among the initiated in the Eleusinian mysteries; but they were not permitted to speak of that in which they had been instructed through initiation. In our own times people have been at great pains to discover more nearly the type of conceptions which prevailed in these mysteries, and to investigate the kind of religious services which were used in their celebration. It appears, however, that on the whole there was no extensive wisdom or profound knowledge concealed in the Mysteries. They merely preserved the old traditions, the basis, that is, of what was latterly reconstructed by the genuine type of art, and consequently, so far from containing the true, higher, and more valuable content, rather unfolded that which was of less significance and of inferior rank. Whatever it was, this holiness was not clearly expressed in the mysteries, but merely handed down in its symbolical features. And in fact this character of secrecy and reticence is bound up with the old telluric, sidereal, and Titanic deposit; Spirit alone is the revealed and the self-revealer. Consonant, too, with this it is the symbolical mode of expression which constitutes the other aspect of secrecy in the mysteries, because in symbolism the interpretation remains obscure, and contains a something other than the external image, which it purports to display, in fact offers to the view. In this sense, for example, the mysteries of Demeter and Bacchus were, it is true, spiritually interpreted, and contained a profounder sense. The form of the same remained quite externally isolate from this content, so that it was impossible clearly to disengage it from it. Consequently the Mysteries had very little influence over art; for though we are told of Aeschylus, that he willfully betrayed something which attached to the Demeter mysteries, this merely amounts to an assertion on his part that Artemis had been the daughter of Ceres, which is not very profound wisdom after all.
@@ -2265,7 +2285,8 @@ It is true that sculpture in its complete plastic perfection accepts the gods as
 
 2. THE DISSOLUTION OF THE GODS THROUGH THEIR ANTHROPOMORPHISM
 
-For the reason, then, that the principle of self-determinate Necessity[197] does not appertain to the particular gods, does not supply in other words the content of their self-determination, and only floats over them as an undefined abstraction, the aspect of their insularity as individuals has consequently free play and is unable to escape from Destiny, is moreover at liberty to branch out into the external fabric of the human condition, into the finite consistency of anthropomorphism, possibilities which convert the gods into the reverse of that condition which truly constitutes the notion of what they are essentially and in virtue of their divine nature. The overthrow of these gods of beauty is consequently quite inevitably brought about for art through their own nature. The human consciousness is at last quite unable to find repose in them, and is fain compelled to take leave of them. And, moreover, if we look more closely we shall find that the mode and type of Greek anthropomorphism supplies us with a general example of how the gods vanish away from the faiths of religion no less than those of poetry.
+For the reason, then, that the principle of self-determinate
+Necessity[197] does not appertain to the particular gods, does not supply in other words the content of their self-determination, and only floats over them as an undefined abstraction, the aspect of their insularity as individuals has consequently free play and is unable to escape from Destiny, is moreover at liberty to branch out into the external fabric of the human condition, into the finite consistency of anthropomorphism, possibilities which convert the gods into the reverse of that condition which truly constitutes the notion of what they are essentially and in virtue of their divine nature. The overthrow of these gods of beauty is consequently quite inevitably brought about for art through their own nature. The human consciousness is at last quite unable to find repose in them, and is fain compelled to take leave of them. And, moreover, if we look more closely we shall find that the mode and type of Greek anthropomorphism supplies us with a general example of how the gods vanish away from the faiths of religion no less than those of poetry.
 
 (_a_) Spiritual individuality here makes its appearance in the human form, it is true, as Ideal; but for all that it is in the immediately visible, that is, the bodily presence, not within humanity in all its essential explication, under the mode in which it is conscious of itself in its own self-conscious world as distinct from God, while in the same breath it annuls the distinction, and is, by its own act, as one with God, essentially infinite and absolute self-consciousness.
 
@@ -2490,7 +2511,8 @@ Hegel's point of view seems neither to be that of mysticism nor mere absorption.
 
 [Footnote 221: Reason or Spirit are perhaps preferable.]
 
-[Footnote 222: The German words are _das Innerliche_ and _die Innigkeit._]
+[Footnote 222: The German words are _das Innerliche_ and _die
+Innigkeit._]
 
 [Footnote 223: This is obviously not wholly independent of form.]
 
@@ -2837,7 +2859,8 @@ Now that we have examined the aspect of the inward soul-life, which may, at this
 
 It is, as we have more than once pointed out, a fundamental determinant of romantic art, that the spiritual sense, in other words, the soul in its aspect of self-reflection, should constitute a whole, and relates itself for this reason to the external world, not, in its own reality, inter-penetrated by this world, but as though related to something purely external and separated from it, which goes on its way independently disjoined from Spirit, is thus evolved, and thus disposes of itself as a finite and continuously fluid, changing, and complicate object of contingent causality[286]. To the self-absorbed soul it is as wholly a matter of indifference what particular circumstances it confronts, as it is an affair of chance what those circumstances are which appear before it. For in its action it is less a matter of importance that it should carry out a work whose essential basis is rooted in itself and owes its subsistency to its own character than that it should generally make itself effective in action.
 
-(_a_) We have, in short, before us here a process which we may from one point of view describe as the rejection of the Divine from Nature. Spirit has here withdrawn itself from the externality of phenomena, which, for the reason that the inward life no longer sees itself reflected in this sphere[287], is now independently clothed on its part under a relation of indifference exterior to the subject of consciousness. Relatively to its truth Spirit is, no doubt, in its own medium mediated and reconciled with the Absolute: but in so far as we now take up our position on the ground of self-subsistent individuality, which proceeds from itself as it discovers itself in its immediacy, this divesting of the Divine[288] affects character in its active capacity. It moves forward, that is to say, with its own contingent aims into a world equally subject to chance, with which it fails to unite itself in an essentially harmonious whole. This relative character of purpose in an environment which is relative, whose determination and development does not subsist in the individual mind, but is defined externally and contingently and is responsible for collisions equally adventitious, which appear as offshoots that are unexpectedly interwoven with it, creates that to which we give the name of "the adventurous," which supplies the _fundamental type_ of romance for the mode of its events and actions.
+(_a_) We have, in short, before us here a process which we may from one point of view describe as the rejection of the Divine from
+Nature. Spirit has here withdrawn itself from the externality of phenomena, which, for the reason that the inward life no longer sees itself reflected in this sphere[287], is now independently clothed on its part under a relation of indifference exterior to the subject of consciousness. Relatively to its truth Spirit is, no doubt, in its own medium mediated and reconciled with the Absolute: but in so far as we now take up our position on the ground of self-subsistent individuality, which proceeds from itself as it discovers itself in its immediacy, this divesting of the Divine[288] affects character in its active capacity. It moves forward, that is to say, with its own contingent aims into a world equally subject to chance, with which it fails to unite itself in an essentially harmonious whole. This relative character of purpose in an environment which is relative, whose determination and development does not subsist in the individual mind, but is defined externally and contingently and is responsible for collisions equally adventitious, which appear as offshoots that are unexpectedly interwoven with it, creates that to which we give the name of "the adventurous," which supplies the _fundamental type_ of romance for the mode of its events and actions.
 
 It is necessary that the action and dramatic event in so far as they apply strictly to the Ideal and classic art, should be referable to an essentially true or, in other words, independently explicit and necessary end, in whose conformation that which is also the determinating factor for the external form, for the particular type and mode of execution, is an object of real existence. In the case of the acts and events of romantic art this is not the case. For, although essentially universal and substantive ends are also presented in their manner of realization by this type, the definition of the action which is referable to such ends, and the principle of co-ordination and articulation which appears in its progress on its spiritual side[289] is not the direct result of those ends themselves; this aspect of realization is inevitably left independent and subject to the operation of contingency.
 
@@ -3040,7 +3063,8 @@ $/
 
 [Footnote 296: _Sich schrauben_, like the winding smoke from a bottle--the corkscrew---ironical of course.]
 
-[Footnote 297: One of the finest illustrations of such a universality of interest may be found in Ruskin's description of Tintoret's "Adoration of the Magi."]
+[Footnote 297: One of the finest illustrations of such a universality of interest may be found in Ruskin's description of Tintoret's
+"Adoration of the Magi."]
 
 [Footnote 298: _Genialität_ and _genial_ mean a good deal more than our English words geniality and genial--they refer directly to genius.]
 

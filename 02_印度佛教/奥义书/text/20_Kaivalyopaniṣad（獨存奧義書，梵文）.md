@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "build.mjs/url"
 note: "GRETIL 文件：sa_kaivalyopaniSad.txt；Atharva 系小奧義書"
 cleaned: "2026-12-30"
-clean_ops: "trailingWs,blankCollapse,reflow"
+clean_ops: "trailingWs,blankCollapse"
 src_sha256: "15d0fd879c002812cb4442b9d54efe04d90b1102b66ca112b547957635800081"
 ---
 
@@ -44,9 +44,13 @@ Kaivalyopaniṣad
 ## Notes:
    This file has been created by mass conversion of GRETIL's Sanskrit corpus from kaivup_u.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:
 
-	 Kaivalya-Upanisad Based on the ed. by Ramamaya Tarkaratna:
+	 Kaivalya-Upanisad
+Based on the ed. by Ramamaya Tarkaratna:
 The Arthavana Upanisads, Calucutta 1872, pp. 456-464.
-(Bibliotheca Indica, 76) GRETIL version With additional material from the TITUS version typed by Anshuman Pandey, ed. by Jost Gippert by 22.10.1999
+(Bibliotheca Indica, 76)
+GRETIL version
+With additional material from the TITUS version
+typed by Anshuman Pandey, ed. by Jost Gippert by 22.10.1999
 
 ## Revisions:
    - 2020-07-31: TEI encoding by mass conversion of GRETIL's Sanskrit corpus

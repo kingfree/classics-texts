@@ -43,7 +43,8 @@ RICHARD  JONES
 
 REPRINTS  OF  ECONOMIC  CLASSICS
 
-Augustus  M.  KelleVy  Bookseller New  Tork  ig64
+Augustus  M.  KelleVy  Bookseller
+New  Tork  ig64
 
 Library  of  Congress  Catalogue  Card  Number
 64  -  24343
@@ -106,7 +107,9 @@ a
 
 n  PREFACE.
 
-and  obscure  mass  of  our  mercantile  literature,  a  dim line  of  twilight  truth  upon  these  subjects; — a  suspicion rather  hinted  at  than  revealed,  that  after  all, the  accumulating  gold  and  silver  might  not,  when nations  were  in  question,  be  the  only  mode  of  increasing their  real  wealth.  But  still  it  was  not  till Galiani  in  Italy,  Harris  in  England,  Quesnay  in France,  and  above  all  Smith  in  Scotland,  had  published their  respective  works,  that  it  became  admitted to  be  an  established  principle,  systematically examined  and  demonstratively  proved,  that  national wealth  may  consist  not  only  of  gold  and  silver,  but of  all  such  things  at  least  as  men  are  content  to give  gold  and  silver  in  exchange  for.
+and  obscure  mass  of  our  mercantile  literature,  a  dim line  of  twilight  truth  upon  these  subjects; — a  suspicion rather  hinted  at  than  revealed,  that  after  all, the  accumulating  gold  and  silver  might  not,  when nations  were  in  question,  be  the  only  mode  of  increasing their  real  wealth.  But  still  it  was  not  till
+Galiani  in  Italy,  Harris  in  England,  Quesnay  in
+France,  and  above  all  Smith  in  Scotland,  had  published their  respective  works,  that  it  became  admitted to  be  an  established  principle,  systematically examined  and  demonstratively  proved,  that  national wealth  may  consist  not  only  of  gold  and  silver,  but of  all  such  things  at  least  as  men  are  content  to give  gold  and  silver  in  exchange  for.
 
 The  circumstances  which  encourage  and  make easy,  or  which  discourage  and  obstruct  the  production of  wealth,  taking  this  new  and  enlarged  view of  it,  became  at  once  the  objects  of  anxious  enqmry  and  speculation.  In  this  new  path  Smith took  the  lead;  and  nothing  which  has  been  done since  his  time  in  this  direction,  will  bear  a  comparison with  the  results  of  his  labors.  But  to  those engaged  in  the  pursuit  of  this  branch  of  political economy,  another  soon  presented  itself.  It  was not  possible  to  investigate  carefully  the  circumstances which  affect  the  production  of  national wealth,  without  being  struck  by  the  importance  and
 influence    of  those   which    are    connected   with    its
@@ -123,7 +126,8 @@ IV  PREFACE.
 
 course  of  the  distribution  of  wealth,  and  to  unfold the  laws  which  limit  and  determine  rents,  wages and  profits,  have  hitherto  led  to  little  besides  contradictory opinions;  and  startling,  and  in  some  instances, unhappily,  disgusting  and  most  mischievous paradoxes.
 
-The  germ  of  the  doctrines  of  the  earliest  leading writers  on  these  points,  the  French  economists, may  be  traced  pretty  clearly  to  some  hasty,  and  certainly very  erroneous  opinions,  of  our  own  great Locke.  That  sect  of  philosophers  at  last  fancied they  could  rigidly  demonstrate,  that  a  portion  of the  rent,  (the  produit  net,)  constituted  a  peculiar fund,  from  which  alone  all  the  revenues  of  the  state must  directly  or  indirectly  be  derived;  and  this strange  and  futile  dogma  came  from  their  hands based  on  reasonings  and  assumptions,  from  which it  appeared  to  result  that  the  amount  of  wages, and  the  rate  of  profits,  are  determined  by  causes which  keep  them  beyond  the  reach  of  change,  and preserve  them  untouched  amidst  the  workings  of any  possible  scheme  of  taxation.  Mixed  with  some absurdities,  and  much  rash  and  sophisticated  reasoning, the  writings  of  the  economists  contain  many truths ;  and  some  of  a  high  order  and  lasting  importance :  but  even  these  could  not  save  their  reputation ;  and  by  being  interwoven  in  a  mass  of  error,
+The  germ  of  the  doctrines  of  the  earliest  leading writers  on  these  points,  the  French  economists, may  be  traced  pretty  clearly  to  some  hasty,  and  certainly very  erroneous  opinions,  of  our  own  great
+Locke.  That  sect  of  philosophers  at  last  fancied they  could  rigidly  demonstrate,  that  a  portion  of the  rent,  (the  produit  net,)  constituted  a  peculiar fund,  from  which  alone  all  the  revenues  of  the  state must  directly  or  indirectly  be  derived;  and  this strange  and  futile  dogma  came  from  their  hands based  on  reasonings  and  assumptions,  from  which it  appeared  to  result  that  the  amount  of  wages, and  the  rate  of  profits,  are  determined  by  causes which  keep  them  beyond  the  reach  of  change,  and preserve  them  untouched  amidst  the  workings  of any  possible  scheme  of  taxation.  Mixed  with  some absurdities,  and  much  rash  and  sophisticated  reasoning, the  writings  of  the  economists  contain  many truths ;  and  some  of  a  high  order  and  lasting  importance :  but  even  these  could  not  save  their  reputation ;  and  by  being  interwoven  in  a  mass  of  error,
 were    for   a   time   less   current,    and    therefore    less
 
 PREFACE.  V
@@ -132,7 +136,8 @@ useful,  than  they  must  otherwise  have  been.  The system  found,  it  is  t
 
 VI  PREFACE.
 
-Mr.  Malthus  was  the  first  philosopher,  after Smith,  who  laid  foundations  for  the  farther  progress of  knowledge.  The  earliest  distinct  views  of those  laws  which  govern  the  revenues  of  the  landed proprietors,  and  the  wages  of  the  laborers  in  the most  advanced  stages  of  civilization',  will  always be  to  be  traced  in  his  works  on  population,  and on  rent:  and  enough  will  remain  to  leave  him  the character  of  a  powerful  and  original  enquirer  after truth,  when  time  and  the  labors  of  many  other minds  have  corrected  some  essential  errors,  and some  hasty  extensions  of  principles, — true  in  themselves, though  of  more  local  or  limited  application, than  amidst  the  fervor  of  discovery  they  appeared to  their  author  to  be.  But  Mr.  Malthus  has  been singularly  unfortunate  in  his  successors ;  under  their treatment,  his  works,  instead  of  being  made  the foundations  of  a  superstructure  of  useful  truth,  have been  used  to  give  the  semblance  of  plausibility  to a  mass  of  error,  ingenious  and  harmless  in  some  of its  parts,  but  as  a  whole,  most  delusive,  and  unfortunately most  mischievous.
+Mr.  Malthus  was  the  first  philosopher,  after
+Smith,  who  laid  foundations  for  the  farther  progress of  knowledge.  The  earliest  distinct  views  of those  laws  which  govern  the  revenues  of  the  landed proprietors,  and  the  wages  of  the  laborers  in  the most  advanced  stages  of  civilization',  will  always be  to  be  traced  in  his  works  on  population,  and on  rent:  and  enough  will  remain  to  leave  him  the character  of  a  powerful  and  original  enquirer  after truth,  when  time  and  the  labors  of  many  other minds  have  corrected  some  essential  errors,  and some  hasty  extensions  of  principles, — true  in  themselves, though  of  more  local  or  limited  application, than  amidst  the  fervor  of  discovery  they  appeared to  their  author  to  be.  But  Mr.  Malthus  has  been singularly  unfortunate  in  his  successors ;  under  their treatment,  his  works,  instead  of  being  made  the foundations  of  a  superstructure  of  useful  truth,  have been  used  to  give  the  semblance  of  plausibility  to a  mass  of  error,  ingenious  and  harmless  in  some  of its  parts,  but  as  a  whole,  most  delusive,  and  unfortunately most  mischievous.
 
 On  the  subject  of  rent,  Mr.  INI al thus,  discarding the  errors  of  the  economists,  shewed  satisfactorily, that  where  land  is  cultivated  by  capitalists
 
@@ -297,7 +302,8 @@ XXll  PllEFACE.
 
 nomy.  Difficult  as  the  task  may  be,  we  may  well hope  thus  to  obtain  at  last  a  distinct  view  of  the laws,  according  to  which  the  produce  of  their  land and  labor  is  divided  among  the  several  classes which  compose  communities  of  men,  under  all  their varieties  of  form  and  circumstances ;  and  of  the  extent to  which  the  influence  of  peculiar  modes  of that  division  is  felt,  when  reacting  on  the  productive powers,  as  well  as  on  the  political  and  moral character  and  structure  of  nations.
 
-Nor  ought  the  passing  theories,  which  have successively  been  adopted  and  disappeared  on  these branches  of  political  economy,  to  daunt  our  hopes for  the  future.  There  has  obviously  been  repeated here  an  error,  which  has  been  committed  so  frequently in  the  pursuit  of  other  objects  of  human attainment,  that  the  very  effort  of  exposing  it has  become  wearisome.  The  warning  voice  of  the great  prophet  of  that  wisdom  which  man  earns  as "the  servant  and  interpreter  of  nature \"  has again  been  raised  in  vain.  Men  have  preferred  the way  of  anticipation  to  that  of  i?iduction^;  they  have shrunk  from  the  inevitable  conditions,  the  appointed labors,  by  which  knowledge  can  alone  be  safely
+Nor  ought  the  passing  theories,  which  have successively  been  adopted  and  disappeared  on  these branches  of  political  economy,  to  daunt  our  hopes for  the  future.  There  has  obviously  been  repeated here  an  error,  which  has  been  committed  so  frequently in  the  pursuit  of  other  objects  of  human attainment,  that  the  very  effort  of  exposing  it has  become  wearisome.  The  warning  voice  of  the great  prophet  of  that  wisdom  which  man  earns  as
+"the  servant  and  interpreter  of  nature \"  has again  been  raised  in  vain.  Men  have  preferred  the way  of  anticipation  to  that  of  i?iduction^;  they  have shrunk  from  the  inevitable  conditions,  the  appointed labors,  by  which  knowledge  can  alone  be  safely
 acquired;   in  their  effort  to  establish  general  princi-
 
 '  Nov.  Org.  Ap.  1.
@@ -522,7 +528,8 @@ xl  PREFACE.
 It  is,  assuredly  not  by  indulging  and  encouraging such  errors  that  the  boundary  of  human  knowledge in  this  direction  will  be  successfully  or  safely  approached. The  portions  of  truth  which  can  in  the first  instance  be  safely  attained,  must  necessarily be  narrow  principles,  grounded  upon  a  limited  field of  experience,  cautiously  and  patiently  worked  out.
 Wider  generalities  of  more  scientific  simplicity,  can only  be  approached  after  these  intermediate  truths have  been  mastered.  This  is  the  appointed  course of  true  and  permanent  science.  To  spring  at  once from  partial  and  broken  observations  to  the  most general  axioms;  to  dart  from  a  state  of  ignorance and  confusion  upon  the  fundamental  and  ultimate elements  of  systematic  knowledge,  without  touching the  ground  during  the  intermediate  flight:  this  is the  course  of  a  rash  theorist,  and  not  of  a  philosopher; and  those  who  have  often  tracked  that course,  must  know  but  too  well,  that  the  very simplicity  and  commanding  aspect  of  propositions so  attained,  is  much  oftener  a  warning  of  the  insecurity of  their  application,  than  any  evidence  of their  truth.
 
-It  will  not  be  thought,  I  hope,  that  these many  warnings  come  of  faintheartedness.  Did I  not  distinctly  see  in  the  far  distance  a  goal worthy  of  the  toil,  I  should  not  have  applied  my
+It  will  not  be  thought,  I  hope,  that  these many  warnings  come  of  faintheartedness.  Did
+I  not  distinctly  see  in  the  far  distance  a  goal worthy  of  the  toil,  I  should  not  have  applied  my
 shoulder  to   the  humble   task  of  advancing   the  car
 
 PREFACE.
@@ -532,7 +539,8 @@ xU
 of  knowledge  one  span's  length  in  its  career.
 I  firmly  believe  that  the  day  will  come  when  the most  intricate  practical  problems  connected  with the  whole  subject  of  the  "  Distribution  of  Wealth** will  be  readily  solved  by  the  application  of  principles firmly  established  and  thoroughly  understood; nor  do  I  think  that  this  confidence  is  tinged  with rashness.  If,  in  the  road  to  truth  through  observation and  induction,  men  can  advance  only  by  slow and  laborious  steps,  it  is  at  least  the  privilege  of those  who  tread  it,  to  see  through  its  long  vista, a  cheering  spectacle  of  final  triumphs.  While viewing  the  destined  progress  of  a  career  so  full of  majesty  and  promise,  they  may  forget  without presumption,  both  their  own  individual  feebleness, and  that  of  their  fellow  men  ;  and  look  forward to  conquests  to  be  won  by  the  united  efforts  of the  race,  and  by  the  growing  discoveries  of  successive generations.
 
-Before  I  close  this  Preface,  the  grateful  task remains  to  be  performed,  of  returning  my  thanks to  the  University  of  Cambridge,  and  to  the Syndics  of  its  Press,  for  having  extended  their assistance  to  my  attempt.  These  pages  were printed  at  their  press,  and  at  their  expence.  The aid  thus  given  is  in  itself  an  obligation :  but  the feelings  with  which  it  is  received,  are  in  my  case
+Before  I  close  this  Preface,  the  grateful  task remains  to  be  performed,  of  returning  my  thanks to  the  University  of  Cambridge,  and  to  the
+Syndics  of  its  Press,  for  having  extended  their assistance  to  my  attempt.  These  pages  were printed  at  their  press,  and  at  their  expence.  The aid  thus  given  is  in  itself  an  obligation :  but  the feelings  with  which  it  is  received,  are  in  my  case
 considerably    heightened,    by     its    being    in    some
 
 xlii  PREFACE.
@@ -901,8 +909,25 @@ land.     "  The  tenure  by  which  the  great  body  of  the    ^^  }'
 Rents
 
 "  This  was  cultivated  by  the  joint  labor  of  the  whole:
-"  its  produce  was  deposited  in  a  common  storehouse, "  and  divided  among  them  according  to  their  respec-"tive  exigencies^"  While  in  Peru  "all  the  lands "  capable  of  cultivation  were  divided  into  three "shares.  One  was  consecrated  to  the  Sun,  and "the  produce  of  it  was  applied  to  the  erection  of "  temples,  and  furnishing  what  was  requisite  towards "  celebrating  the  public  rites  of  religion.  The  second "  belonged  to  the  Inca,  and  was  set  apart  as  the  pro-"  vision  made  by  the  community  for  the  support  of "government.  The  third  and  largest  share  was "reserved  for  the  maintenance  of  the  people  among "  whom  it  was  parcelled  out.  Neither  individuals, "  however,  nor  communities  had  a  right  of  exclusive "property  in  the  portion  set  apart  for  their  use.
-"They  possessed  it  only  for  a  year,  at  the  expira-"  tion  of  which,  a  new  division  was  made  in  propor-"  tion  to  the  rank,  the  number,  and  the  exigencies "of  each  family^."
+"  its  produce  was  deposited  in  a  common  storehouse,
+"  and  divided  among  them  according  to  their  respec-
+"tive  exigencies^"  While  in  Peru  "all  the  lands
+"  capable  of  cultivation  were  divided  into  three
+"shares.  One  was  consecrated  to  the  Sun,  and
+"the  produce  of  it  was  applied  to  the  erection  of
+"  temples,  and  furnishing  what  was  requisite  towards
+"  celebrating  the  public  rites  of  religion.  The  second
+"  belonged  to  the  Inca,  and  was  set  apart  as  the  pro-
+"  vision  made  by  the  community  for  the  support  of
+"government.  The  third  and  largest  share  was
+"reserved  for  the  maintenance  of  the  people  among
+"  whom  it  was  parcelled  out.  Neither  individuals,
+"  however,  nor  communities  had  a  right  of  exclusive
+"property  in  the  portion  set  apart  for  their  use.
+"They  possessed  it  only  for  a  year,  at  the  expira-
+"  tion  of  which,  a  new  division  was  made  in  propor-
+"  tion  to  the  rank,  the  number,  and  the  exigencies
+"of  each  family^."
 
 Throughout  Asia,  the  sovereigns  have  ever been  in  the  possession  of  an  exclusive  title  to  the soil  of  their  dominions,  and  they  have  preserved that  title  in  a  state  of  singular  and  inauspicious integrity,  undivided,  as  well  as  unimpaired.  The
 people    are   there    universally    the    tenants    of    the
@@ -928,7 +953,8 @@ form  which  society  assumes  beneath  their  feet.
 
 In  modern  Europe  the  same  rights  once  prevailed, but  here  they  were  soon  moderated,  and finally  disappeared.  The  subordinate  chiefs,  who followed  in  crowds  the  leaders  of  the  barbarian irruptions,  were  little  accustomed  to  tolerate  constant dependence  and  regular  government,  and  utterly unfit  to  become  its  support  and  agents.  Yet  even by  them,  the  abstract  right  of  the  sovereign  to  the soil  was  very  generally  recognized.  Traces  of  it  are still  preserved  in  the  language  of  our  laws  ;  the  highest title  a  subject  can  claim  is  that  of  tenant  of the  fee,  and  the  terms  of  this  tenancy  made  originally the  only  difference  in  the  extent  of  interests in  estates.
 
-The  steps  by  which  beneficiaries  became  the  real proprietors  are  familiar  .to  almost  all  classes  of  readers  ; it  is  enough  for  our  present  purpose  to  see  that  in Europe,  as  in  Asia  and  South  America,  the  soil was  practically  appropriated  by  the  sovereign  or a  limited  number  of  individuals,  at  a  time  when the  bulk  of  the  people  were  wholly  dependent  on the  occupation  of  portions  of  it  for  their  subsistence, and  when  they  became  therefore,  inevitably,  tributary to  its  owners.
+The  steps  by  which  beneficiaries  became  the  real proprietors  are  familiar  .to  almost  all  classes  of  readers  ; it  is  enough  for  our  present  purpose  to  see  that  in
+Europe,  as  in  Asia  and  South  America,  the  soil was  practically  appropriated  by  the  sovereign  or a  limited  number  of  individuals,  at  a  time  when the  bulk  of  the  people  were  wholly  dependent  on the  occupation  of  portions  of  it  for  their  subsistence, and  when  they  became  therefore,  inevitably,  tributary to  its  owners.
 
 Rent.  9
 
@@ -1025,7 +1051,8 @@ If  we  consider  principally  the  numbers  of  the human  race  whose  fate  t
 
 SECTION    11.
 
-On  Peasant  Rents :  oji  their  Separation  into  Labor, Metayer,  Ryot,  and  Cottier  Rents.
+On  Peasant  Rents :  oji  their  Separation  into  Labor,
+Metayer,  Ryot,  and  Cottier  Rents.
 
 While  the  laborer  is  confined  to  the  culture    ^^ok  i.
 of  the  soil  on  his  own  account,  because  it  is  in  that    sect.  2.
@@ -1037,9 +1064,11 @@ on  which  he  is  to  subsist,  the  form  and  amount  of  Rems"divi.
 the  Rents  he  pays  are  determined  by  a  direct  contract between  himself  and  the  proprietor.  The  provisions of  these  contracts  are  influenced  sometimes  by  the laws,  and  almost  always  by  the  long  established usages,  of  the  countries  in  which  they  are  made.
 The  main  object  in  all  is,  to  secure  a  revenue  to  the proprietors  with  the  least  practicable  amount  of trouble  or  risk  on  their  part.
 
-Though  governed  in  common  by  some  important principles,  the  variety  in  the  minuter  details  of  this class  of  Rents  is  of  course  almost  infinite.  But men  will  be  driven  in  similar  situations  to  very similar  expedients,  and  the  general  mass  of  peasant rents  may  be  separated  into  four  great  divisions, comprising  1st,  Labor  Rents,  Sidly,  Metayer  Rents, 3dly,  Ryot  Rents  (borrowing  the  last  term  from  the country  in  which  we  are  most  familiar  with  them, India).
+Though  governed  in  common  by  some  important principles,  the  variety  in  the  minuter  details  of  this class  of  Rents  is  of  course  almost  infinite.  But men  will  be  driven  in  similar  situations  to  very similar  expedients,  and  the  general  mass  of  peasant rents  may  be  separated  into  four  great  divisions, comprising  1st,  Labor  Rents,  Sidly,  Metayer  Rents, 3dly,  Ryot  Rents  (borrowing  the  last  term  from  the country  in  which  we  are  most  familiar  with  them,
+India).
 
-These  three  will  be  found  occupying  in  contiguous masses  the  breadth  of  the  old  world,  from the  Canary  Islands  to  the  shores  of  China  and  the Pacific,  and  deciding,  each  in  its  own  sphere,  not merely  the  economical  relations  of  the  landlords  and
+These  three  will  be  found  occupying  in  contiguous masses  the  breadth  of  the  old  world,  from the  Canary  Islands  to  the  shores  of  China  and  the
+Pacific,  and  deciding,  each  in  its  own  sphere,  not merely  the  economical  relations  of  the  landlords  and
 
 sion.
 
@@ -1052,7 +1081,8 @@ Sect.  2.
 
 '  To  these  must  be  added  a  fourth  division,  that
 
-Peasant  of  Cottici  Rcuts,  or  Reuts  paid  by  a  laborer  exsion.  '  tracting  his  own  wages  from  the  land,  but  paying his  rent  in  money,  as  in  Ireland  and  part  of  Scotland. This  class  is  small,  but  peculiarly  interesting to  Englishmen,  from  the  fact  of  its  prevalence in  the  sister  island,  and  from  the  influence  it  has exercised,  and  seems  likely  for  some  time  yet  to exercise,  over  the  progress  and  circumstances  of  the Irish  people.
+Peasant  of  Cottici  Rcuts,  or  Reuts  paid  by  a  laborer  exsion.  '  tracting  his  own  wages  from  the  land,  but  paying his  rent  in  money,  as  in  Ireland  and  part  of  Scotland. This  class  is  small,  but  peculiarly  interesting to  Englishmen,  from  the  fact  of  its  prevalence in  the  sister  island,  and  from  the  influence  it  has exercised,  and  seems  likely  for  some  time  yet  to exercise,  over  the  progress  and  circumstances  of  the
+Irish  people.
 
 CHAP.  II.     SECT.  I.
 
@@ -1115,7 +1145,8 @@ principally  prevail,  were  the  nations  of  Eastern  Eu-  serf°Rents rope,  
 
 13  2
 
-Labor  or Serf  Rent*.
+Labor  or
+Serf  Rent*.
 
 20  Rent.
 
@@ -1136,7 +1167,8 @@ Book  1.  In  Russia  the  peasants,  who  are  settled  on  the
 
 great  or  small,  as  his  discretion  or  convenience  dic-
 
-^'"".  tate,  from  which  they  extract  their  wages.  They Russia.  are  bound  to  work  on  the  demesnes  of  the  landowner three  days  in  the  week.  The  obligation  would be  light,  were  it  not  for  the  results  it  has  led  to.
+^'"".  tate,  from  which  they  extract  their  wages.  They
+Russia.  are  bound  to  work  on  the  demesnes  of  the  landowner three  days  in  the  week.  The  obligation  would be  light,  were  it  not  for  the  results  it  has  led  to.
 In  Russia  this  mode  of  occupying  the  soil  has established  the  complete  personal  bondage  of  the
 peasant :  he   has    become,  with    all    his    family    and
 
@@ -1196,16 +1228,20 @@ ture  for  subsistence,  and  some  of  their  first  tenants  i*^?' .
 
 I  K€nts  m
 
-were  doubtless  already  slaves.  But  when  we  observe,  i^"ssianot  a  portion  of  the  people,  in  a  state  of  slavery, but  the  whole  body  of  peasantry  in  a  wholly  agricultural nation,  as  in  Russia  and  formerly  in Hungary,  it  is  then  impossible  not  to  believe that  such  extensive  servitude  has  closed  gradually round  their  ,race.  The  Russians  themselves  contend, that  the  bondage  of  their  peasantry  was  not complete,  till  so  late  as  the  reign  of  Czar  Boris GodounofF,  who  mounted  the  throne  in  1603\
+were  doubtless  already  slaves.  But  when  we  observe,  i^"ssianot  a  portion  of  the  people,  in  a  state  of  slavery, but  the  whole  body  of  peasantry  in  a  wholly  agricultural nation,  as  in  Russia  and  formerly  in
+Hungary,  it  is  then  impossible  not  to  believe that  such  extensive  servitude  has  closed  gradually round  their  ,race.  The  Russians  themselves  contend, that  the  bondage  of  their  peasantry  was  not complete,  till  so  late  as  the  reign  of  Czar  Boris
+GodounofF,  who  mounted  the  throne  in  1603\
 
-In  the  Georgian  provinces  of  Russia,  the  owner receives  from  the  peasants  a  mixture  of  produce  rents and  labor:  they  work  for  him  only  one  day  in the  week  instead  of  three,  and  pay  one  seventh  of the  crops  raised  on  their  allotments'^.  With  this and  perhaps  other  local  exceptions,  the  body  of Russian  serfs  who  are  actual  cultivators,  pay  labor rents,  nominally  at  the  rate  of  three  days  labor  in the  week,  for  their  allotments,  but  in  fact  their condition  has  degenerated  into  a  state  of  complete
+In  the  Georgian  provinces  of  Russia,  the  owner receives  from  the  peasants  a  mixture  of  produce  rents and  labor:  they  work  for  him  only  one  day  in the  week  instead  of  three,  and  pay  one  seventh  of the  crops  raised  on  their  allotments'^.  With  this and  perhaps  other  local  exceptions,  the  body  of
+Russian  serfs  who  are  actual  cultivators,  pay  labor rents,  nominally  at  the  rate  of  three  days  labor  in the  week,  for  their  allotments,  but  in  fact  their condition  has  degenerated  into  a  state  of  complete
 
 '  General  Boltin  was  encouraged  by  Catharine  II.  to  publish (in  Russia)  some  researches  on  the  origin  of  slavery  in Russia,  and  as  such  was  his  conclusion,  it  rests  certainly  on  no niean  authority.  Before  the  time  of  Boris  Godounoff,  General Boltin  asserts,  that  the  only  real  slaves  in  Russia  were  prisoners taken  from  an  enemy,  and  that  the  peasants  were  reduced  to
 slavery  (asservis)  after  that  epoch.     Storch,  Vol.  VI.  p.  310.
 
 2  See  Gamba,  Voy.  dans  la  Russ.  Tom.  II.  p.  84.
 
-Labor Rents  in
+Labor
+Rents  in
 
 24  Rent.
 
@@ -1305,7 +1341,8 @@ SECTION    III.
 
 On  Labor  Rents  in  Hungary.
 
-In  Hungary,  the  nobles  alone  are  allowed  to become  the  proprietors  of  land,  either  by  inheritance or  purchase.  They  constitute  about  one  part  in twenty-one  of  a  population  of  eight  millions.^  Of the  other  inhabitants,  a  great  majority  are  peasants ; for  in  1777  there  were  only  30,921  artizans  in Hungary,  and  their  number  is  said  to  be  not  much increased."  These  peasants  occupy  about  half  the cultivated  surface  of  the  country,^  and  all  pay  labor rents.
+In  Hungary,  the  nobles  alone  are  allowed  to become  the  proprietors  of  land,  either  by  inheritance or  purchase.  They  constitute  about  one  part  in twenty-one  of  a  population  of  eight  millions.^  Of the  other  inhabitants,  a  great  majority  are  peasants ; for  in  1777  there  were  only  30,921  artizans  in
+Hungary,  and  their  number  is  said  to  be  not  much increased."  These  peasants  occupy  about  half  the cultivated  surface  of  the  country,^  and  all  pay  labor rents.
 
 Till  the  reign  of  Maria  Theresa,  iheir  situation
 was  nearly  similar  to  that  of  the  Russian  serf.     They
@@ -1370,7 +1407,8 @@ s^a  3.    ^^  originated  in  a  compromise  between  the  wish  of
 
 the  Empress  to  secure  the   peasants  some  interest
 
-Rems  in  ^^  ^"^^  ^^^^'  ^^^  ^^^  dislikc  of  the  nobles  to  establish Hungary.  ^^  independence  of  their  serfs.  The  diet  only confirmed  the  urbarium  at  first  provisionally,  till something  better  could  be  devised \  It  appears  from Schmalz,  that  similar  attempts  on  the  part  of  the sovereign,  to  secure  to  the  peasants,  as  a  body, the  occupation  of  any  land  once  cultivated  by  them, were  common  throughout  Germany,  and  originated in  the  exemption  of  the  lands  cultivated  by  the nobles  from  direct  taxation :  when  land  once  got into  the  hands  of  the  peasant,  it  was  available  to the  public  revenue :  hence  many  laws  existed  in different  states,  which  forbade  its  resumption  by  the proprietor,  without  securing  a  definite  interest  in  it to  any  individual  tenant.  Such  laws  necessarily created  complicated  and  anomalous  interests  in  the soil,  and  in  many  instances  left  in  no  hands  any authority  over  it,  which  could  be  a  sufficient  basis for  the  most  obvious  improvements'.
+Rems  in  ^^  ^"^^  ^^^^'  ^^^  ^^^  dislikc  of  the  nobles  to  establish Hungary.  ^^  independence  of  their  serfs.  The  diet  only confirmed  the  urbarium  at  first  provisionally,  till something  better  could  be  devised \  It  appears  from
+Schmalz,  that  similar  attempts  on  the  part  of  the sovereign,  to  secure  to  the  peasants,  as  a  body, the  occupation  of  any  land  once  cultivated  by  them, were  common  throughout  Germany,  and  originated in  the  exemption  of  the  lands  cultivated  by  the nobles  from  direct  taxation :  when  land  once  got into  the  hands  of  the  peasant,  it  was  available  to the  public  revenue :  hence  many  laws  existed  in different  states,  which  forbade  its  resumption  by  the proprietor,  without  securing  a  definite  interest  in  it to  any  individual  tenant.  Such  laws  necessarily created  complicated  and  anomalous  interests  in  the soil,  and  in  many  instances  left  in  no  hands  any authority  over  it,  which  could  be  a  sufficient  basis for  the  most  obvious  improvements'.
 
 '  Storch.  Vol.  VI.  p.  308.
 
@@ -1417,7 +1455,8 @@ freedom    of    the    peasantry.      This    boon    has    never
 
 Kcnts  in
 
-Poland.  for  them  ;  it  secured  them  no  interest  in  the  land they  occupied :  it  did  not  even  stipulate,  like  the Hungarian  regulations,  that  a  definite  portion  of the  soil  should  be  unalienably  devoted  to  the maintenance  of  their  class ;  but  it  left  them  to arrange  their  contracts  with  the  landowners  as they  could.  Finding  that  their  dependence  on  the proprietors  for  subsistence  remained  undiminished, the  peasants  shewed  no  very  grateful  sense  of  the boon  bestowed  upon  them :  they  feared  that  they should  now  be  deprived  of  all  claim  upon  the proprietors  for  assistance,  when  calamity  or  infirmity overtook  them.  This  loss  they  thought  more  than balanced  the  value  of  an  increase,  to  them  at  first merely  nominal,  in  their  political  rights.  It  is only  since  they  have  discovered  that  the  connection between  them  and  the  owners  of  the  estates  on which  they  reside  is  little  altered  in  practice,  and that  their  old  masters  very  generally  continue,  from expediency  or  humanity,  the  occasional  aid  they formerly  lent  them,  that  they  have  become  re-
+Poland.  for  them  ;  it  secured  them  no  interest  in  the  land they  occupied :  it  did  not  even  stipulate,  like  the
+Hungarian  regulations,  that  a  definite  portion  of the  soil  should  be  unalienably  devoted  to  the maintenance  of  their  class ;  but  it  left  them  to arrange  their  contracts  with  the  landowners  as they  could.  Finding  that  their  dependence  on  the proprietors  for  subsistence  remained  undiminished, the  peasants  shewed  no  very  grateful  sense  of  the boon  bestowed  upon  them :  they  feared  that  they should  now  be  deprived  of  all  claim  upon  the proprietors  for  assistance,  when  calamity  or  infirmity overtook  them.  This  loss  they  thought  more  than balanced  the  value  of  an  increase,  to  them  at  first merely  nominal,  in  their  political  rights.  It  is only  since  they  have  discovered  that  the  connection between  them  and  the  owners  of  the  estates  on which  they  reside  is  little  altered  in  practice,  and that  their  old  masters  very  generally  continue,  from expediency  or  humanity,  the  occasional  aid  they formerly  lent  them,  that  they  have  become  re-
 conciled   to    their  new  character    of  freemen.
 
 But  although  bestowed  upon  a  people  so  far  sunk as  to  be  ignorant  of  its  value,  the  gift  of  freedom has  already  developed  its  importance  among  them.
@@ -1472,7 +1511,8 @@ Rentsin  'pj]j    ^\^q   reiffu    of  Alexander  the  condition   of
 
 Ivivoniaand  "
 
-Esthonia.  the  Livonian  peasantry  was  similar  to  that  of  the Russian  slave.  The  servile  condition  of  the  cultivators had  attracted  some  attention  under  the  Empress Catharine,  and  she  had  encouraged  the  men of  letters  in  her  dominions  to  communicate  their ideas  on  the  best  means  of  gradually  modifying it.  M.  de  Boltin,  M.  de  Kaisarof,  and  JNI.  de Stroinovsl^y,  successively  wrote  upon  the  subject.
+Esthonia.  the  Livonian  peasantry  was  similar  to  that  of  the Russian  slave.  The  servile  condition  of  the  cultivators had  attracted  some  attention  under  the  Empress Catharine,  and  she  had  encouraged  the  men of  letters  in  her  dominions  to  communicate  their ideas  on  the  best  means  of  gradually  modifying it.  M.  de  Boltin,  M.  de  Kaisarof,  and  JNI.  de
+Stroinovsl^y,  successively  wrote  upon  the  subject.
 The  work  of  the  last  written  in  Polish  was  translated into  Russian  :  it  entered  into  a  detailed  account of  the  measures  proper  to  prepare  and  forward what  was  treated  as  a  great  and  useful  reform.
 Nor  were  these  notions  confined  to  literary  men, or  to  individuals.  In  1805  the  whole  body  of  proprietors in  Esthonia  agreed  among  themselves  on some  preliminary  regulations  for  the  peasantry  on their  estates,  which,  it  was  avowed,  were  meant  to
 pave  the  way  to  their  ultimate  emancipation.      These
@@ -1486,7 +1526,8 @@ peror.     The    alterations    in    I^ivonia    began    a    year    sect.  
 
 earlier^  and  seem  to  have  originated  in  minds  equally
 
-alive  to  the  importance  of  a  change,  and  to  the  Rents^in practical  reasons  for  its  being  effected  gradually.  EsthSJTia*."** Their  object  aj^pears  to  have  been,  to  elevate  the serf  by  degrees,  and  while  that  elevation  was  in progress,  to  retain  considerable  control  over  him, partly  for  his  own  advantage,  partly  to  secure  the interests  of  the  proprietors.  The  personal  liberty at  first  conceded  to  the  peasant  was  much  less  complete than  that  of  the  Hungarian  and  Pole,  for he  was  still  attached  to  the  glebe,  and  had  no power  of  chusing  his  employment  or  residence.  But a  benefit  was  bestowed  more  important  in  the  outset than  freedom  itself,  to  persons  so  wholly  dependant on  the  soil  for  subsistence ;  a  benefit  which had  been  withheld  from  him  in  Hungary  and Poland :  every  individual  peasant  was  invested  with a  secure  interest  in  the  allotment  of  land  which he  cultivated.
+alive  to  the  importance  of  a  change,  and  to  the  Rents^in practical  reasons  for  its  being  effected  gradually.  EsthSJTia*."** Their  object  aj^pears  to  have  been,  to  elevate  the serf  by  degrees,  and  while  that  elevation  was  in progress,  to  retain  considerable  control  over  him, partly  for  his  own  advantage,  partly  to  secure  the interests  of  the  proprietors.  The  personal  liberty at  first  conceded  to  the  peasant  was  much  less  complete than  that  of  the  Hungarian  and  Pole,  for he  was  still  attached  to  the  glebe,  and  had  no power  of  chusing  his  employment  or  residence.  But a  benefit  was  bestowed  more  important  in  the  outset than  freedom  itself,  to  persons  so  wholly  dependant on  the  soil  for  subsistence ;  a  benefit  which had  been  withheld  from  him  in  Hungary  and
+Poland :  every  individual  peasant  was  invested  with a  secure  interest  in  the  allotment  of  land  which he  cultivated.
 
 The  edict  of  the  Emperor  finally  legalizing  these regulations  appeared  in  1804.  The  Livonian  serf was  declared  the  hereditary  farmer  of  the  land  lie occupied.  The  rent  was  fixed  in  labor,  to  be  performed on  the  domain  of  the  proprietor.  It  was  to leave  the  peasant  master  of  at  least  two-thirds  of his  time.  If  this  labor  rent  should  at  any  time  be commuted  for  a  money  payment,  the  amount  of that  payment  was  limited  and  fixed,  and  it  was never  to  be  increased.  A  lease  was  to  be  granted on  these  terms,  irrevocable,  and  only  subject  to  for-
 
@@ -1506,7 +1547,8 @@ He  was  enabled  to  acquire  property  in  moveables or  land,  and  to  mm'ry
 With  all  these  privileges,  however,  he  remains attached  to  the  soil.  He  can  no  longer  be  sold away  from  it,  but  he  is  sold  with  it,  or  rather  the benefits  arising  from  his  compulsory  occupation  of  his allotment  are  sold  v»ith  the  rest  of  the  estate :  he is  subject  to  a  correctional  discipline  of  fifteen  lashes.
 
 On  the  whole,  these  regulations  do  credit  to  the good  feelings  and  good  sense  of  the  framers  of  them.
-The  emancipation  of  the  serf  is  incomplete ;  but  it would  have  been  evidently  rash  to  have  abandoned at  once  all  control  over  the  industry  of  so  rude a  race ;  on  whose  exertions  the  subsistence  of  the proprietors  themselves,  and  the  whole  cultivation  of the  country,  must  for  some  time  depend'.  The successful  results  to  be  looked  for  from  such  an experiment  could  not  be  expected  to  appear  at once ;  but  it  is  unpleasant  to  observe  the  little effect  apparently  produced  in  fifteen  years.  Von Halen,  who  travelled  through  Livonia  in  1819,  observes, "Along  the  high  road  through  Livqnia,  are
+The  emancipation  of  the  serf  is  incomplete ;  but  it would  have  been  evidently  rash  to  have  abandoned at  once  all  control  over  the  industry  of  so  rude a  race ;  on  whose  exertions  the  subsistence  of  the proprietors  themselves,  and  the  whole  cultivation  of the  country,  must  for  some  time  depend'.  The successful  results  to  be  looked  for  from  such  an experiment  could  not  be  expected  to  appear  at once ;  but  it  is  unpleasant  to  observe  the  little effect  apparently  produced  in  fifteen  years.  Von
+Halen,  who  travelled  through  Livonia  in  1819,  observes, "Along  the  high  road  through  Livqnia,  are
 
 *  For  an  instance  of  the  bad  results  of  a  benevolent  but
 ill-judged  attempt  at  a  hasty  and  complete  emancipation,  see Burnett,  page  106.
@@ -1545,7 +1587,8 @@ successive    steps    of  that   slow   demolition,  the  pro-
 gress of  which   Germany  now  in   its  different  parts
 exhibits  in  many  various  stages.
 
-We  may  take  England  for  such  a  previous instance.  Thirteen  hundred  years  have  elapsed since  the  final  establishment  of  the  Saxons.  Eight hundred  of  these  had  passed  away  and  the  Normans had  been  for  two  centuries  settled  here,  and  a  very large  proportion  of  the  body  of  cultivators  was  still precisely  in  the  situation  of  the  Russian  serf\ During  the  next  three  hundred,  the  unlimited  labor rents  paid  by  the  villeins  for  the  lands  allotted  to them  were  gradually  commuted  for  definite  services, still  payable  in  kind ;  and  they  had  a  legal  right to  the  hereditary  occupation  of  their  copyholds.
+We  may  take  England  for  such  a  previous instance.  Thirteen  hundred  years  have  elapsed since  the  final  establishment  of  the  Saxons.  Eight hundred  of  these  had  passed  away  and  the  Normans had  been  for  two  centuries  settled  here,  and  a  very large  proportion  of  the  body  of  cultivators  was  still precisely  in  the  situation  of  the  Russian  serf\
+During  the  next  three  hundred,  the  unlimited  labor rents  paid  by  the  villeins  for  the  lands  allotted  to them  were  gradually  commuted  for  definite  services, still  payable  in  kind ;  and  they  had  a  legal  right to  the  hereditary  occupation  of  their  copyholds.
 Two  hundred  years  have  barely  elapsed  since  the change  to  this  extent  became  quite  universal,  or since  the  personal  bondage  of  the  villeins  ceased to  exist  among  us.  The  last  claim  of  villenage recorded  in  our  courts  was  in  the  15th  of  James  I.
 1618.     Instances  probably  existed   some    time  after
 
@@ -1564,7 +1607,9 @@ were  excepted  and  reserved^.
 
 Throughout  Germany  similar  changes  are  now taking  place,  on  the  land ;  they  are  perfected  perhaps no  where,  and  in  some  large  districts  they  exhibit themselves  in  very  backward  stages.  A  short  description of  the  condition  of  one  state  will  make that  of  others  intelligible ;  allowance  must  of  course be  made  for  an  indefinite  variety  of  modifications in  the  practice  and  phraseology  of  different  districts.
 
-The  domain  lands,  those  which  in  Hungary Poland  and  many  German  states  are  still  cultivated by  the  nobles  themselves,  are  generally  in Hanover  let  for  a  money  rent  to  persons  who occupy  the  domain  as  a  farm,  and  have  the  benefit of  the  services  which  the  peasant  tenants  are  bound to  perform.  Some  of  these  larger  tenants,  under  the name  of  Amtmen,  exercise  the  important  territorial jurisdiction,  still  invested  in  the  nobles,  and  kept alive  and  distinct  even  on  the  demesnal  possessions of  the  crown^.  The  amtmen  are  not  usually  practical farmers  themselves,  but  lawyers  or  officers  of government,  the  only  classes  which  seem  to  possess capital  for  such  undertakings.  They  reside  some-
+The  domain  lands,  those  which  in  Hungary
+Poland  and  many  German  states  are  still  cultivated by  the  nobles  themselves,  are  generally  in
+Hanover  let  for  a  money  rent  to  persons  who occupy  the  domain  as  a  farm,  and  have  the  benefit of  the  services  which  the  peasant  tenants  are  bound to  perform.  Some  of  these  larger  tenants,  under  the name  of  Amtmen,  exercise  the  important  territorial jurisdiction,  still  invested  in  the  nobles,  and  kept alive  and  distinct  even  on  the  demesnal  possessions of  the  crown^.  The  amtmen  are  not  usually  practical farmers  themselves,  but  lawyers  or  officers  of government,  the  only  classes  which  seem  to  possess capital  for  such  undertakings.  They  reside  some-
 times in   towns,  and   employ  stewards  or  bailiffs  to
 
 2  See  12th  Charles  II.  c.  24.
@@ -1603,7 +1648,8 @@ ranged  as  to   leave   one   third  always   in  fallow,   for  i"^^*"".
 the  proprietor's  flocks  to  range  over.  But  still  the  Germany, conditions  on  which  he  holds  the  land  are  fixed;  and it  descends  to  his  children.  He  is  much  in  the position  in  which  the  Livonian  proprietors  have lately  placed  their  serf  tenants,  except  that  he  is not  tied  to  the  soil.
 
 The  meyer  tenant  is  a  bauer  whose  labor  rents have  been  commuted  for  money  or  a  corn  rent,  and in  some  cases  for  a  definite  portion  of  the  crops  : though  he  is  still  liable  to  some  trifling  services.
-The  proprietor  cannot  raise  the  rent,  nor  can  he refuse  to  renew  the  lease,  unless  the  heir  be  an idiot,  or  the  rent  in  arrear :  but  as  this  tenure  in many  instances  is  modern,  the  rent  often  amounts to  nearly  the  full  value  of  the  land.  This  tenure is  gradually*  displacing  that  of  the  leibeigeners,  and the  tenant  under  it  is  much  in  the  position  of  the English  copyholder,  when  he  had  ceased  to  perform services  in  kind,  and  before  his  quit  rents  had  become a  mere  nominal  payment.  The  meyer  pays  a  fine on  alienation.
+The  proprietor  cannot  raise  the  rent,  nor  can  he refuse  to  renew  the  lease,  unless  the  heir  be  an idiot,  or  the  rent  in  arrear :  but  as  this  tenure  in many  instances  is  modern,  the  rent  often  amounts to  nearly  the  full  value  of  the  land.  This  tenure is  gradually*  displacing  that  of  the  leibeigeners,  and the  tenant  under  it  is  much  in  the  position  of  the
+English  copyholder,  when  he  had  ceased  to  perform services  in  kind,  and  before  his  quit  rents  had  become a  mere  nominal  payment.  The  meyer  pays  a  fine on  alienation.
 
 In  some  cases  the  whole  of  an  estate  is  occupied by  meycrs  and  leibeigeners,  and  the  proprietor has  no  domain  land  at  all.
 
@@ -1632,7 +1678,8 @@ dominions  of  Austria.      Since   1810   it  has    ceased
 
 in  Prussia,  and  very  lately  in  INIecklenburg  \
 
-The  higher  classes  have  partaken  largely  for many  generations  of  the  general  civilization  of Europe.  To  their  lothing  at  the  degraded  condition of  their  inferiors,  the  latter  owe  an  emancipation from  personal  thraldom,  of  which  in  some cases  they  hardly  yet  feel  the  full  value.  At  the moment  in  which  they  became  free  men  they  become in  some  instances  small  proprietors,  subject  to a  perpetual  rent  charge.  To  their  forcible  investment with  this  character  in  Prussia,  we  shall  hereafter have  occasion  to  advert.
+The  higher  classes  have  partaken  largely  for many  generations  of  the  general  civilization  of
+Europe.  To  their  lothing  at  the  degraded  condition of  their  inferiors,  the  latter  owe  an  emancipation from  personal  thraldom,  of  which  in  some cases  they  hardly  yet  feel  the  full  value.  At  the moment  in  which  they  became  free  men  they  become in  some  instances  small  proprietors,  subject  to a  perpetual  rent  charge.  To  their  forcible  investment with  this  character  in  Prussia,  we  shall  hereafter have  occasion  to  advert.
 
 SECTION   VII.
 
@@ -1654,7 +1701,8 @@ but  they  are  thinly  scattered,  and  cease  to  give  any
 peculiar  form  and  complexion   to  the  relations   be-  t^^Zm
 tween  the  different  orders  of  society.  Germany.
 
-Of  these  fragments  however,  one  of  the  most interesting  to  us,  subsists,  under  a  very  primitive form,  in  a  corner  of  our  own  island.  In  the northern  Highlands,  the  chief  seems  never  to  have been  able  to  introduce  either  produce  or  money rents,  exclusively,  that  is,  to  trust  his  people  with the  task  of  producing  subsistence  for  himself  and his  households.  Each  chief  therefore  kept  in  his hands  a  considerable  domain ;  the  remainder  of  his country  was  parcelled  out  among  the  tacksmen  or inferior  gentry  of  the  clan,  and  these  again  divided it  among  a  race  of  tenants,  who  paid  a  large proportion  of  the  stipulated  rent  in  labor,  poultry, eggs,  and  articles  of  domestic  produce,  exactly  similar to  those  which  form  a  part  of  the  dues  of  the Hungarian  peasant.  .In  their  rent  rolls,  servitude is  included  as  a  prominent  and  important  article.
+Of  these  fragments  however,  one  of  the  most interesting  to  us,  subsists,  under  a  very  primitive form,  in  a  corner  of  our  own  island.  In  the northern  Highlands,  the  chief  seems  never  to  have been  able  to  introduce  either  produce  or  money rents,  exclusively,  that  is,  to  trust  his  people  with the  task  of  producing  subsistence  for  himself  and his  households.  Each  chief  therefore  kept  in  his hands  a  considerable  domain ;  the  remainder  of  his country  was  parcelled  out  among  the  tacksmen  or inferior  gentry  of  the  clan,  and  these  again  divided it  among  a  race  of  tenants,  who  paid  a  large proportion  of  the  stipulated  rent  in  labor,  poultry, eggs,  and  articles  of  domestic  produce,  exactly  similar to  those  which  form  a  part  of  the  dues  of  the
+Hungarian  peasant.  .In  their  rent  rolls,  servitude is  included  as  a  prominent  and  important  article.
 The  interest  of  the  proprietors  has  led  them,  since 1745,  to  substitute  for  this  race  of  tenantry,  extensive sheep  farmers.  The  cultivation  of  the  old tenantry  appears  to  have  been  slothful,  ignorant, and  inefficient,  and  their  situation  extremely  miserable :  but  still  these  northern  serfs,  whose  spirit had  never  been  subdued  by  personal  bondage,  clung fondly  to  their  homes,  and  have  been  removed,  we know,  only  by  a  difficult  and  painful  process.
 
 The    agent    of    the    Marquis    of    Stafford    has
@@ -1670,7 +1718,8 @@ R^^'in      stances   this  system   had  produced   there ^     Its  last
 Germany,    rclics   are  howcver  fast  wearing  away,  and  when  a
 few  leases  to  existing  tacksmen  have  expired,  labor rents  will  finally  disappear  from  Great  Britain.
 
-It  has  been  common  to  speak  of  the  services due  from  serfs  throughout  Europe  as  feudal  services, and  of  the  relation  between  them  and  the proprietors  as  part  of  the  feudal  system.  This  is by  no  means  correct.  The  feudal  ties  originated  in a  plan  of  military  defence,  made  necessary  by  the circumstances,  and  congenial  to  the  habits,  of  the barbaiians  who  had  quartered  themselves  in  Western Europe.  The  granter  of  a  feud  deliberately  divested himself  on  certain  specified  conditions,  of  all  right to  the  possession  of  the  land  which  he  abandoned to  his  vassal.  The  object  in  labor  rents  was  produce alone :  they  arose  in  Europe  as  in  the  Society  Islands, from  a  mode  of  cultivation  which  the  rudeness  of the  people  made  necessary,  if  any  rent  at  all  was  to be  exacted  from  them :  and  the  proprietor  never  deliberately divested  himself  of  the  right  of  resuming,
+It  has  been  common  to  speak  of  the  services due  from  serfs  throughout  Europe  as  feudal  services, and  of  the  relation  between  them  and  the proprietors  as  part  of  the  feudal  system.  This  is by  no  means  correct.  The  feudal  ties  originated  in a  plan  of  military  defence,  made  necessary  by  the circumstances,  and  congenial  to  the  habits,  of  the barbaiians  who  had  quartered  themselves  in  Western
+Europe.  The  granter  of  a  feud  deliberately  divested himself  on  certain  specified  conditions,  of  all  right to  the  possession  of  the  land  which  he  abandoned to  his  vassal.  The  object  in  labor  rents  was  produce alone :  they  arose  in  Europe  as  in  the  Society  Islands, from  a  mode  of  cultivation  which  the  rudeness  of the  people  made  necessary,  if  any  rent  at  all  was  to be  exacted  from  them :  and  the  proprietor  never  deliberately divested  himself  of  the  right  of  resuming,
 
 '  Those  who  wish  thoroughly  to  understand  the  spirit  and effects  of  the  eld  Highland  modes  of  dividing  and  cultivating the  soil,  and  the  consequences  of  the  violent  change  effected since  1745,  may  consult  the  work  of  Lord  Selkirk,  published in  1805,  entitled  "Observations  on  the  present  state  of  the Highlands  of  Scotland,  with  a  view  of  the  causes  and  probable consequences  of  Emigration;"  it  will  be  found  able,  interesting, and  instructive.
 
@@ -1681,7 +1730,8 @@ occupied  by  his   serfs;    though   usage  and  prescrip-    „*^'"'
 
 tion    permitted,   in    the  course  of  ages,  a  claim  to
 
-hereditary  occupation  on  their  part  to  establish  itself.  ^^^  • The  feudal  system,  with  its  scheme  of  military  ser-  Germany. vice,  and  nicely  graduated  scale  of  fealty  and  limited obedience,  never  made  much  way  to  the  east  of Prussia.  But  it  is  precisely  in  those  eastern  parts of  Europe,  that  labor  rents  have  prevailed  the  most widely  and  the  longest.  It  would  not  indeed  be difficult  to  shew,  were  this  the  place  for  it,  that the  multiplication  of  the  feudal  vassals  who  were freemen  by  virtue  of  their  tenure  and  their  swords, prevented  labor  rents  from  ever  prevailing  so  exclusively over  the  surface  of  western  Europe,  as they  have  always  prevailed,  and  do  now  prevail, over  its  eastern  division.
+hereditary  occupation  on  their  part  to  establish  itself.  ^^^  • The  feudal  system,  with  its  scheme  of  military  ser-  Germany. vice,  and  nicely  graduated  scale  of  fealty  and  limited obedience,  never  made  much  way  to  the  east  of
+Prussia.  But  it  is  precisely  in  those  eastern  parts of  Europe,  that  labor  rents  have  prevailed  the  most widely  and  the  longest.  It  would  not  indeed  be difficult  to  shew,  were  this  the  place  for  it,  that the  multiplication  of  the  feudal  vassals  who  were freemen  by  virtue  of  their  tenure  and  their  swords, prevented  labor  rents  from  ever  prevailing  so  exclusively over  the  surface  of  western  Europe,  as they  have  always  prevailed,  and  do  now  prevail, over  its  eastern  division.
 
 [ifl^
 
@@ -1777,8 +1827,11 @@ for  changes   of  any  kind  do  not  readily  make  their
 
 way,  schemes  and  plans  for  the  commutation  of  labor rents  are  as  popular  as  in  the  more  stirring  German provinces  of  the  north.
 
-Labor  rents  have  another  bad  effect  on  the  national industry :  the  indolence  and  carelessness  of the  serfs  are  apt  to  corrupt  the  free  laborers  who may  come  in  contact  with  them.  "The  existence of  forced  labor,"  says  Schmalz,  who  lived  in  the midst  of  it,  "habituates  men  to  indolence;  every "where  the  work  done  by  forced  labor  is  ill  done:
-"  wherever  it  prevails,  day  laborers  and  even  domes-"tic  servants  perform  their  work  ill\"  A  striking example  of  the  mischievous  influence  of  the  habits formed  by  these  labor  rents,  occurred  lately  in  the north  of  Germany.  A  new  road  is  at  this  time making,  which  is  to  connect  Hamburgh  and  the Elbe,  with  Berlin ;  it  passes  over  the  sterile  sands of  which  so  much  of  the  north  of  Germany  consists, and  the  materials  for  it  are  supplied  by  those  isolated blocks  of  granite,  of  which  the  presence  on the  surface  of  those  sands  forms  a  notorious  geological puzzle.  These  blocks,  transported  to  the  line of  road,  are  broken  to  the  proper  size  by  workmen, some  of  whom  are  Prussian  free  laborers,  others  leibeigeners  of  the  Mecklenburg  territory,  through  a
+Labor  rents  have  another  bad  effect  on  the  national industry :  the  indolence  and  carelessness  of the  serfs  are  apt  to  corrupt  the  free  laborers  who may  come  in  contact  with  them.  "The  existence of  forced  labor,"  says  Schmalz,  who  lived  in  the midst  of  it,  "habituates  men  to  indolence;  every
+"where  the  work  done  by  forced  labor  is  ill  done:
+"  wherever  it  prevails,  day  laborers  and  even  domes-
+"tic  servants  perform  their  work  ill\"  A  striking example  of  the  mischievous  influence  of  the  habits formed  by  these  labor  rents,  occurred  lately  in  the north  of  Germany.  A  new  road  is  at  this  time making,  which  is  to  connect  Hamburgh  and  the
+Elbe,  with  Berlin ;  it  passes  over  the  sterile  sands of  which  so  much  of  the  north  of  Germany  consists, and  the  materials  for  it  are  supplied  by  those  isolated blocks  of  granite,  of  which  the  presence  on the  surface  of  those  sands  forms  a  notorious  geological puzzle.  These  blocks,  transported  to  the  line of  road,  are  broken  to  the  proper  size  by  workmen, some  of  whom  are  Prussian  free  laborers,  others  leibeigeners  of  the  Mecklenburg  territory,  through  a
 part  of  which  the  road  passes.      They  are  paid  a
 
 *  Schmalz,  Vol.  II.  p.  107.
@@ -1791,7 +1844,8 @@ Book  I.    stipulated  sum  for  breaking  a  certain  quantity,  and
 
 at  first  be  prevailed  upon  to  break  more  than  one
 
-third  of  the  quantity  which  formed  the  ordinary task  of  the  Prussians.  The  men  were  mixed,  in the  hope  that  the  example  and  the  gains  of  the more  industrious,  would  animate  the  sluggish.  A contrary  effect  followed ;  the  leibeigeners  did  not improve,  but  the  exertions  of  the  other  laborers  sensibly slackened,  and  at  the  time  my  informant  (the English  engineer  who  superintended  the  road)  was speaking  to  me,  the  men  were  again  at  work  in separate  gangs,  carefully  kept  asunder.
+third  of  the  quantity  which  formed  the  ordinary task  of  the  Prussians.  The  men  were  mixed,  in the  hope  that  the  example  and  the  gains  of  the more  industrious,  would  animate  the  sluggish.  A contrary  effect  followed ;  the  leibeigeners  did  not improve,  but  the  exertions  of  the  other  laborers  sensibly slackened,  and  at  the  time  my  informant  (the
+English  engineer  who  superintended  the  road)  was speaking  to  me,  the  men  were  again  at  work  in separate  gangs,  carefully  kept  asunder.
 
 In  Prussia,  before  1811,  two  thirds  of  the  whole population  consisted  of  leibeigeners,  or  of  an  enslaved serf  tenantry,  in  a  yet  more  backward  stated  In other  parts  of  eastern  and  northern  Europe,  similar classes  compose  a  yet  larger  proportion  of  the  people. Upon  their  hands,  either  as  principals,  or  as the  most  essential  instruments,  rests  the  task  of making  the  soil  productive,  the  only  species  of industry  yet  carried  on  to  any  great  extent.  The inefficiency  of  this  large  portion  of  the  productive laborers  of  the  community,  their  dislike  to  steady exertions  when  working  for  others,  their  want  of skill,  means,  and  energy,  when  employed  on  their own  allotments,  must  have  a  disastrous  influence  on the  annual  produce  of  the  land  and  labor  of  their territory,  and  tend  to  keep  their  country  in  a  state
 
@@ -1870,7 +1924,8 @@ the  proprietors,  even  where  the  personal  freedom  of  ^Xs*
 
 the  serf  has  been  recognized.     The  Hungarian  noble
 
-still  exercises  criminal  and  civil  jurisdiction  by  his officers.  Even  in  Germany,  where  the  authority of  the  general  government  has  made  more  way, and  where  the  system  of  labor  rents  is  in  a  m.ore advanced  stage  of  decomposition,  the  whole  country till  very  recently  was  covered  by  domainial  tribunals, which  were  at  one  time  divided  and  multiplied- to  such  excess,  that  the  jurisdiction  of  some of  them  is  said  to  have  comprehended  only  a  dwelling-house, and  as  much  ground  as  is  found  within the  line  marked  by  the  water-drip  from  the  eaves.* On  the  estates  of  the  sovereign  and  of  large  proprietors, this  authority  is  usually  administered  by the  Amtmen,  who,  either  as  tenants  or  stewards, have  charge  of  the  domain.
+still  exercises  criminal  and  civil  jurisdiction  by  his officers.  Even  in  Germany,  where  the  authority of  the  general  government  has  made  more  way, and  where  the  system  of  labor  rents  is  in  a  m.ore advanced  stage  of  decomposition,  the  whole  country till  very  recently  was  covered  by  domainial  tribunals, which  were  at  one  time  divided  and  multiplied- to  such  excess,  that  the  jurisdiction  of  some of  them  is  said  to  have  comprehended  only  a  dwelling-house, and  as  much  ground  as  is  found  within the  line  marked  by  the  water-drip  from  the  eaves.*
+On  the  estates  of  the  sovereign  and  of  large  proprietors, this  authority  is  usually  administered  by the  Amtmen,  who,  either  as  tenants  or  stewards, have  charge  of  the  domain.
 
 In  the  west  of  Europe,  as  in  France  for  instance, the  pride  of  the  nobility,  and  the  connivance  or indolence  of  the  government,  kept  these  tribunals in  existence,  long  after  the  altered  relations  of  the cultivators  and  their  landlords  had  made  them  useless :  but  in  the  east  of  Europe  it  would  really  be difficult  to  dispense  with  them :  and  where  the
 sovereigns  are  alive  to  the  inconvenience   of  these
@@ -1919,7 +1974,8 @@ Sect.  8.  •'
 stitution   of   countries   in   which   labor   rents  prevail
 
 utterly  nugatory.  The  government  of  such  countries must  be  shared  by  the  sovereign  and  the  aristocracy :  it  may  be  shared  very  unequally ;  they  may control  each  other  in  different  degrees ;  but  on  their joint  authority  alone  the  public  power  must  rest.
-Tracing  back  the  history  of  our  own  country  we observe,  that  while  a  similar  system  prevailed  in England,  the  absence  of  any  efficient  third  estate, made  our  government  a  rude  mixture-  of  monarchy and  a  landed  aristocracy,  struggling  fiercely,  and each  threatening  to  extinguish  the  other  in  its  turn.
+Tracing  back  the  history  of  our  own  country  we observe,  that  while  a  similar  system  prevailed  in
+England,  the  absence  of  any  efficient  third  estate, made  our  government  a  rude  mixture-  of  monarchy and  a  landed  aristocracy,  struggling  fiercely,  and each  threatening  to  extinguish  the  other  in  its  turn.
 It  is  the  very  same  want  of  a  third  estate,  which makes  it  so  difficult  to  establish  in  many  continental nations,  those  imitations  of  the  actual  English  Constitution, which  we  have  seen  of  late  frequently  attempted. Before  the  people  of  eastern  Europe can  have  governments,  of  which  the  springs  and weights  really  resemble  those  of  the  English,  a space  of  time  must  elapse  sufficient  to  introduce very  different  ingredients  into  their  social  elements.
 Till  then,  we  may  expect  to  see  yet  more  wellmeant  attempts  of  sovereigns  and  nobles  end  in disappointment.  And  when  society  has  undergone the  necessary  change,  serf  rents,  we  may  venture to  predict,  will  have  been  superseded,  and  will  liave ceased  to  exist:  except  perhaps  in  some  obsolete shapes  and  names,  from  which,  as  in  the  case  of the  copyholds  of  England,  all  life  and  power  have departed.
 
@@ -2017,7 +2073,8 @@ tution    of    Poland,    and     in     the     decrees     of    the
 sovereigns    of  smaller    districts.     The    ameliorations
 produced  by  these  steps  are  valuable,  if,  after  having worked  successfully  for  some  time,  they  prepare  the
 
-Labor Rents.
+Labor
+Rents.
 
 Rents.  Q6
 
@@ -2025,7 +2082,8 @@ way  for  two  great  measures  which  are  the  aim  of  booki. all  parties  i
 
 E
 
-Labor RentM.
+Labor
+RentM.
 
 66  RenU.
 
@@ -2065,7 +2123,8 @@ E  2
 
 68  Reyits.
 
-Book  I Chap.  ii.
+Book  I
+Chap.  ii.
 
 their  own  domains.     That  the  condition  of  the  pea-
 Sect  8.     sants  will  be  at  first  improved,  supposing  them  not
@@ -2164,7 +2223,10 @@ vanced,  when  compared  with  that  in  which  serf  rents     "!
 prevail ;  backward,  when  compared  with  that  in  which    Rents.
 rents  paid  by  capitalists  make  their  appearance.
 
-It  is  found  springing  up  in  various  parts  of  the world,  engrafted  occasionally  on  the  serf  rents  we have  been  reviewing,  and  more  often  on  the  system of  ryot  rents  we  have  yet  to  examine.  But  it  is in  the  western  division  of  continental  Europe,  in Italy,  Savoy,  Piedmont,  the  Valteline,  France,  and Spain,  that  the  pure  metayer  tenantry  are  the  most common,  and  it  is  there  that  they  influence  most decidedly  the  systems  of  cultivation  and  those  important relations  between  the  different  orders  of society,  which  originate  in  the  appropriation  of  the soil.  Into  those  countries,  once  provinces  of  the Roman  Empire,  they  were  introduced  by  the  Romans, and,  to  discover  their  origin  in  Europe,  we must  turn  back  our  eyes  for  an  instant  on  the classical  nations  of  antiquity.
+It  is  found  springing  up  in  various  parts  of  the world,  engrafted  occasionally  on  the  serf  rents  we have  been  reviewing,  and  more  often  on  the  system of  ryot  rents  we  have  yet  to  examine.  But  it  is in  the  western  division  of  continental  Europe,  in
+Italy,  Savoy,  Piedmont,  the  Valteline,  France,  and
+Spain,  that  the  pure  metayer  tenantry  are  the  most common,  and  it  is  there  that  they  influence  most decidedly  the  systems  of  cultivation  and  those  important relations  between  the  different  orders  of society,  which  originate  in  the  appropriation  of  the soil.  Into  those  countries,  once  provinces  of  the
+Roman  Empire,  they  were  introduced  by  the  Romans, and,  to  discover  their  origin  in  Europe,  we must  turn  back  our  eyes  for  an  instant  on  the classical  nations  of  antiquity.
 
 SECTION  II.
 
@@ -2189,7 +2251,8 @@ remarked,  that   relics    of  a   system   which    even    in
 
 SJi^  those  days  bore  the  marks  of  antiquity,  and  was becoming  obsolete,  were  still  to  be  seen  in  many districts  of  Greece.
 
-Irruptions  from  other  countries,  as  to  the  details of  which  the  learned  dispute  in  vain,  had,  previous to  the  aera  of  historical  certainty,  filled  several  provinces of  Greece  with  foreign  masters.  These  people, in  some  instances  at  least,  found  the  original inhabitants  acquainted  with  agriculture,  the  toils  of which  they  had  no  inclination,  perhaps  not  sufficient skill,  to  share.  They  converted  therefore  the husbandmen  into  a  peculiar  species  of  tenantry,  differing from  the  serf  tenantry  of  modern  Europe  in this,  that  though  attached  to  the  soil,  and  a  sort of  predial  bondsmen,  they  paid,  not  labor,  but  produce rents,  and  belonged,  in  some  remarkable  instances, not  to  individuals,  but  to  the  state.  These tenants  were  called  in  Crete  Perioeci,  Mnotae,  Aphamiotae ;  in  Laconia  Perioeci  and  Helots ;  in  Attica Thetes  and  Pelatae ;  in  Thessaly  Penestae,  and  in other  districts  by  other  names ^
+Irruptions  from  other  countries,  as  to  the  details of  which  the  learned  dispute  in  vain,  had,  previous to  the  aera  of  historical  certainty,  filled  several  provinces of  Greece  with  foreign  masters.  These  people, in  some  instances  at  least,  found  the  original inhabitants  acquainted  with  agriculture,  the  toils  of which  they  had  no  inclination,  perhaps  not  sufficient skill,  to  share.  They  converted  therefore  the husbandmen  into  a  peculiar  species  of  tenantry,  differing from  the  serf  tenantry  of  modern  Europe  in this,  that  though  attached  to  the  soil,  and  a  sort of  predial  bondsmen,  they  paid,  not  labor,  but  produce rents,  and  belonged,  in  some  remarkable  instances, not  to  individuals,  but  to  the  state.  These tenants  were  called  in  Crete  Perioeci,  Mnotae,  Aphamiotae ;  in  Laconia  Perioeci  and  Helots ;  in  Attica
+Thetes  and  Pelatae ;  in  Thessaly  Penestae,  and  in other  districts  by  other  names ^
 
 *  This  sketch  of  the  tenantry  peculiar  to  early  Greece  might
 have  been  made  more  extensive  and  perhaps  more  precise.
@@ -2207,7 +2270,8 @@ the   legislators   of  that   island    to    establish    public
 
 tables  in  the  different  districts,  at  which  the  free-  Renti'S men  and  their  families  were  fed*.  This  institution  <^'^<^- Lycurgus  established  or  renewed  at  Lacedaemon, where  the  tables  were  supplied  by  the  produce  of the  industry  of  the  Helots;  and  wherever  Syssitiae  or  common  tables  can  be  traced,  it  is  at  least probable,  that  they  were  supplied  by  a  similar  race of  tenants.
 
-In  Attica,  the  existence  of  the  Thetes  or  Pelatae (as  this  tenantry  were  there  called)  exercised  no  such influence  on  the  general  habits  of  the  citizens  as it  did  in  Crete,  in  Sparta,  and  in  other  Dorian states ;  and  when  they  were  restored  by  Solon  to personal  freedom,  though  not  to  the  political  rights of  citizens,  the  alteration  led  to  no  striking  results'.
+In  Attica,  the  existence  of  the  Thetes  or  Pelatae
+(as  this  tenantry  were  there  called)  exercised  no  such influence  on  the  general  habits  of  the  citizens  as it  did  in  Crete,  in  Sparta,  and  in  other  Dorian states ;  and  when  they  were  restored  by  Solon  to personal  freedom,  though  not  to  the  political  rights of  citizens,  the  alteration  led  to  no  striking  results'.
 
 testimony,  on  which  all  conclusions  relating  to  it  must  rest, may  consult  Ruhnken's  notes  on  the  words  ■7re\drr]<;  and  Trevea-- TiKow  in  his  edition  of  the  Platonic  Lexicon  of  Timaeus,  two notes  relating  to  the  institutions  of  Laconia  and  Crete,  affixed to  Gottling's  edition  of  Aristotle's  politics;  and  above  all Miiller's  elaborate  history  of  the  Dorian  states,  a  valuable  work, for  a  translation  of  which  the  English  public  are  about  to  be indebted,  and  very  deeply  indebted  certainly,  to  Messrs.  TufFnell  and  Lewis.  While  referring  to  the  two  last  of  these  German writers,  it  may  be  right  to  mention  that  there  are  one  or  two points  on  which  I  must  venture  to  dissent  from  their  conclusions: these  are  shortly  noticed  in  the  Appendix.
 
@@ -2282,7 +2346,9 @@ difficult    and    hazardous.      Xenophon    has   left    an    sect.  2.
 
 accurate  picture  of  the  mode  in  which  the  Grecian
 
-gentlemen  of  his  day  conducted  the  cultivation  of  Rems^i^ their  estates.  In  one  of  the  dialogues  of  the  Me-  ^'^^"'• morabilia,  Socrates  relates  a  conversation  he  had  had, with  Ischomachus,  who  was  by  the  confession  of  all, men  and  women,  foreigners  and  citizens,  KaXos  koi ayaOo^,  an  accomplished  and  good  man.  Ischomachus details  those  particulars  of  his  domestic  economy  which had  principally  earned  for  him  this  general  praise, and  explains  at  large  his  management  of  his  household, his  wife,  and  finally  his  estate.  It  appears in  the  progress  of  the  dialogue,  that  the  estate  of Ischomachus  was  within  a  short  distance  of  Athens, that  he  rode  to  it  very  frequently,  paid  it  much personal  attention,  and  superintended  all  its  arrangements with  great  care.  While  cultivation  was  carried on  under  the  superintendance  of  such  men ; while  proprietors  freed  from  all  necessity  of  personal labor,  liberal,  learned,  and  wealthy,  sedulously applied  the  powers  of  their  minds  to  agriculture, the  art  made  rapid  progress,  and  a  succession  of writers  on  the  subject  appeared  in  various  parts  of Greece,  whose  works  evidenced  both  the  quantity  of intellect  applied  to  the  unfolding  the  resources  of the  soil,  and  the  actual  progress  of  cultivation.
+gentlemen  of  his  day  conducted  the  cultivation  of  Rems^i^ their  estates.  In  one  of  the  dialogues  of  the  Me-  ^'^^"'• morabilia,  Socrates  relates  a  conversation  he  had  had, with  Ischomachus,  who  was  by  the  confession  of  all, men  and  women,  foreigners  and  citizens,  KaXos  koi ayaOo^,  an  accomplished  and  good  man.  Ischomachus details  those  particulars  of  his  domestic  economy  which had  principally  earned  for  him  this  general  praise, and  explains  at  large  his  management  of  his  household, his  wife,  and  finally  his  estate.  It  appears in  the  progress  of  the  dialogue,  that  the  estate  of
+Ischomachus  was  within  a  short  distance  of  Athens, that  he  rode  to  it  very  frequently,  paid  it  much personal  attention,  and  superintended  all  its  arrangements with  great  care.  While  cultivation  was  carried on  under  the  superintendance  of  such  men ; while  proprietors  freed  from  all  necessity  of  personal labor,  liberal,  learned,  and  wealthy,  sedulously applied  the  powers  of  their  minds  to  agriculture, the  art  made  rapid  progress,  and  a  succession  of writers  on  the  subject  appeared  in  various  parts  of
+Greece,  whose  works  evidenced  both  the  quantity  of intellect  applied  to  the  unfolding  the  resources  of the  soil,  and  the  actual  progress  of  cultivation.
 
 But  causes  which  destroyed  this  system  of  ma-
 naging the  land  were  silently  at  work.     Even  Ischo-
@@ -2300,11 +2366,13 @@ Sect.  2.     or  overseers ;  slaves  who  were  very  carefully  trained
 
 as  bailiffs,  like  the  Roman  villici.     All  estates,  how-
 
-ke^Hn  ever,  could  not  be  like  his  within  a  ride  of  the  capital; the  more  distant  were  necessarily  confided almost  wholly  to  these  managing  slaves ;  and  their management,  unless  they  differed  utterly  from  all other  slaves  similarly  trusted,  must  have  been  very generally  careless  and  bad.  As  Greece  too  became consolidated,  first  by  the  JNIacedonian,  then  the Roman  influence,  the  possessions  of  individual  proprietors naturally  extended  themselves  over  a  larger space,  and  profitable  management  by  slave  agents must  have  become  more  and  more  impracticable.
+ke^Hn  ever,  could  not  be  like  his  within  a  ride  of  the  capital; the  more  distant  were  necessarily  confided almost  wholly  to  these  managing  slaves ;  and  their management,  unless  they  differed  utterly  from  all other  slaves  similarly  trusted,  must  have  been  very generally  careless  and  bad.  As  Greece  too  became consolidated,  first  by  the  JNIacedonian,  then  the
+Roman  influence,  the  possessions  of  individual  proprietors naturally  extended  themselves  over  a  larger space,  and  profitable  management  by  slave  agents must  have  become  more  and  more  impracticable.
 At  last  a  tenant  was  introduced  who,  receiving  from the  landowner  his  land  and  stock,  became  responsible to  him  for  a  certain  proportion,  usually  half, of  the  produce :  and  the  proprietors  gave  up  finally  all interference  with  the  task  of  cultivation.  These  new tenants  were  called  mortitaj,  and  they  are  called  so still  in  Greece.
 
 The  precise  date  at  which  they  began  to  supersede the  cultivation  by  proprietors  is  not  known.
-It  is  supposed  by  some  that  this  iiappened  after their  connection  with  Rome,  and  that  /uopTiTT]^^ which  is  not  a  word  of  ancient  or  classical  Greek, was  a  translation  of  the  Latin  phrase  colonus  partia7'ius.  But  we  can  see  so  distinctly  the  same internal  causes  which  led  to  the  creation  of  the Roman  tenantry  acting  in  Greece,  that  it  is  probable the  mortitae  appeared  there  as  soon,  if  not
+It  is  supposed  by  some  that  this  iiappened  after their  connection  with  Rome,  and  that  /uopTiTT]^^ which  is  not  a  word  of  ancient  or  classical  Greek, was  a  translation  of  the  Latin  phrase  colonus  partia7'ius.  But  we  can  see  so  distinctly  the  same internal  causes  which  led  to  the  creation  of  the
+Roman  tenantry  acting  in  Greece,  that  it  is  probable the  mortitae  appeared  there  as  soon,  if  not
 sooner,    than    the    colonl  partiani  among    the  Ro-
 
 Remits.  83
@@ -2351,7 +2419,8 @@ Sustuleris  fragiles  calamos  silvamque  sonantem.
 
 Geor.  Lib.  I.  !.  71.
 
-As  the  empire  became  larger,  the  size  of  estates increased ;  and  v;hen  they  were  scattered  over  provinces which  reached  from  Britain  and  Spain,  to Asia  INIinor  and  Syria,  the  superintendance  of  the husbandry  carried  on  upon  them  became  burthensome
+As  the  empire  became  larger,  the  size  of  estates increased ;  and  v;hen  they  were  scattered  over  provinces which  reached  from  Britain  and  Spain,  to
+Asia  INIinor  and  Syria,  the  superintendance  of  the husbandry  carried  on  upon  them  became  burthensome
 and    inefficient^    and    even    the    task    of    training
 
 1  Columella,  Book  I    Chap.  i.  *  Ibid.  Book  I.  Chap.  i.
@@ -2376,7 +2445,8 @@ vonim,  velut  carnifici,  noxee  dedimus,  quam  majorum  nostrorum optimus  qu
 
 '  Col.  Book  I.  chap.  i.  '°  Col.  Lib.  I.  chap.  vii.
 
-Roman Metayers.
+Roman
+Metayers.
 
 86  Rents
 
@@ -2403,9 +2473,12 @@ of  their  character  to    that   mixed   race    which    has
 arisen  in  western    Europe:    in  different  degrees  in  Metayers.
 different  countries,  but  enough  in  all  the  principal
 kingdoms   to  distinguish   their   inhabitants   broadly
-from  the  ijiore  primitive  race  to  the  eastward  of  the Rhine.
+from  the  ijiore  primitive  race  to  the  eastward  of  the
+Rhine.
 
-The  class  of  metayers  was  probably  never  any where  wholly  destroyed,  and  as  time  softened  the character  of  the  conquerors,  and  introduced  some  degree of  confidence  and  security  into  their  relations with  the  subject  cultivators,  industry  began  to  return to  its  old  employments.  It  was  always  an  object  gained by  the  landlord,  if  he  could  substitute  a  produce rent,  and  a  tenant  whom  he  could  trust  with  the whole  task  of  cultivation,  for  a  rude  serf  like  the German  or  Slavonic  boor,  whose  labor  he  could  rely on,  only  while  he  himself  enforced  and  superintended it.  Metayers  therefore  spread  themselves :  the  domain lands  of  the  proprietors  fell  generally  into  their hands,  and  they  re-acquired  that  general,  though  not complete,  possession  of  the  agriculture  of  western Europe,  which  we  see  them  in  a  great  measure  still retaining.
+The  class  of  metayers  was  probably  never  any where  wholly  destroyed,  and  as  time  softened  the character  of  the  conquerors,  and  introduced  some  degree of  confidence  and  security  into  their  relations with  the  subject  cultivators,  industry  began  to  return to  its  old  employments.  It  was  always  an  object  gained by  the  landlord,  if  he  could  substitute  a  produce rent,  and  a  tenant  whom  he  could  trust  with  the whole  task  of  cultivation,  for  a  rude  serf  like  the
+German  or  Slavonic  boor,  whose  labor  he  could  rely on,  only  while  he  himself  enforced  and  superintended it.  Metayers  therefore  spread  themselves :  the  domain lands  of  the  proprietors  fell  generally  into  their hands,  and  they  re-acquired  that  general,  though  not complete,  possession  of  the  agriculture  of  western
+Europe,  which  we  see  them  in  a  great  measure  still retaining.
 
 SECTION  IV.
 
@@ -2417,13 +2490,15 @@ in  all  its  social  relations,  by  the  various  irruptions
 
 and  final  predominance  of  the  barbarians.     The  gra-  ivf^tayers.
 
-Fi-ench Metayers.
+Fi-ench
+Metayers.
 
 88  Rents.
 
 Book  I.  dual  establishment  of  feudal  tenures,  and  the  intro-*^^'^"'  duction  of  serfs  and  labor  rents,  were  two  of  the most  important  effects  of  the  change  of  masters.  The number  and  species  of  feudal  tenures,  were  multiplied to  a  strange  extent  in  France  by  the  practice  of subinfeudation  ;  which  had  been  checked  in  England, but  prevailed  widely  on  the  continent.  The  seignoral rights,  and  the  rents  and  services  to  which  they gave  rise,  were  ranged  by  the  French  lawyers  under 300  heads,  the  subdivisions  of  which  they  state  to be  infinite  \
 
-Some  of  these  multiplied  rights  no  doubt  were engrafted  on  the  more  simple  relation  of  the  serfs to  their  landlords ;  for  as  the  feudal  system  became familiar  to  the  people,  the  notions  and  phraseology to  which  it  gave  birth,  extended  themselves  to  a multitude  of  relations  and  objects,  quite  foreign  to the  original  aim  of  the  system  itself.  Thus  on  the continent  annuities  in  money  or  corn  were  granted as  feuds,  and  occasionally  even  tfee  use  of  sums  of money",  and  in  England  the  copyholder,  whom  we can  distinctly  trace  to  the  villein  or  slave,  was  admitted to  swear  fealty  and  do  homage  to  his  lord  much in  the  manner  of  the  military  tenants ;  a  practice which  still  continues.  Thus  also,  those  admitted  to degrees  at  our  Universities  do  feudal  homage  to  the Vice-Chancellor.  By  a  similar  abuse  of  feudal  forms,
+Some  of  these  multiplied  rights  no  doubt  were engrafted  on  the  more  simple  relation  of  the  serfs to  their  landlords ;  for  as  the  feudal  system  became familiar  to  the  people,  the  notions  and  phraseology to  which  it  gave  birth,  extended  themselves  to  a multitude  of  relations  and  objects,  quite  foreign  to the  original  aim  of  the  system  itself.  Thus  on  the continent  annuities  in  money  or  corn  were  granted as  feuds,  and  occasionally  even  tfee  use  of  sums  of money",  and  in  England  the  copyholder,  whom  we can  distinctly  trace  to  the  villein  or  slave,  was  admitted to  swear  fealty  and  do  homage  to  his  lord  much in  the  manner  of  the  military  tenants ;  a  practice which  still  continues.  Thus  also,  those  admitted  to degrees  at  our  Universities  do  feudal  homage  to  the
+Vice-Chancellor.  By  a  similar  abuse  of  feudal  forms,
 some   of  the   serfs   in   France  no   doubt  ranked    at
 
 '   Diet,  de  Finance,  Vol.  II.  p.  115.
@@ -2439,7 +2514,8 @@ and  their  relation  was  considered  to  be  a  feudal  one.     secT  4."
 But  besides  the  serfs  thus  gradually  assimilated
 
 to  vassals,  there  were  other  serfs  whose  state  ofMetoyere. slavery  was  as  distinct  and  undisguised  as  that  of the  Russian  cultivators  is  now :  they  existed  for  some time  in  considerable  numbers,  and  continued  to  exist in  several  provinces  up  to  the  era  of  the  revolution.
-We  will  say  something  of  these  before  we  proceed to  the  metayers.  They  were  found  on  the  estates of  the  crown,  of  lay  individuals,  and  of  ecclesiastics, under  the  name  of  mainmortables,  which  was  used indifferently  with  that  of  serf,  and  appears  to  have been  considered  synonymous  with  it.  They  were attached  to  the  soil,  and  if  they  escaped  from  it, were  restored  by  the  interference  of  the  tribunals  to their  owners,  to  whom  their  persons  and  those  of  their posterity  belonged.  They  were  incapable  of  transmitting property  :  if  they  acquired  any,  their  owners might  seize  it  at  their  death  :  the  exercise  of  this  right was  in  full  vigor,  and  some  startling  instances  led Louis  XVI.  to  make  a  feeble  attempt  at  a  partial emancipation.  Proprietors,  exercising  their  droit  de suite,  as  it  was  called,  had  forced  the  reluctant  tribunals of  the  king  to  deliver  into  their  hands  the property  of  deceased  citizens  who  had  been  long settled  as  respectable  inhabitants  in  different  towns of  France,  some  even  in  Paris  itself;  but  who  were proved  to  have  been  originally  serfs  on  the  estates of  the  claimants.  The  contrast  between  the  condition of  these  poor  people  and  that  of  the  rest  of the  population,  became  then  too  strong  to  be  endured ;
+We  will  say  something  of  these  before  we  proceed to  the  metayers.  They  were  found  on  the  estates of  the  crown,  of  lay  individuals,  and  of  ecclesiastics, under  the  name  of  mainmortables,  which  was  used indifferently  with  that  of  serf,  and  appears  to  have been  considered  synonymous  with  it.  They  were attached  to  the  soil,  and  if  they  escaped  from  it, were  restored  by  the  interference  of  the  tribunals  to their  owners,  to  whom  their  persons  and  those  of  their posterity  belonged.  They  were  incapable  of  transmitting property  :  if  they  acquired  any,  their  owners might  seize  it  at  their  death  :  the  exercise  of  this  right was  in  full  vigor,  and  some  startling  instances  led
+Louis  XVI.  to  make  a  feeble  attempt  at  a  partial emancipation.  Proprietors,  exercising  their  droit  de suite,  as  it  was  called,  had  forced  the  reluctant  tribunals of  the  king  to  deliver  into  their  hands  the property  of  deceased  citizens  who  had  been  long settled  as  respectable  inhabitants  in  different  towns of  France,  some  even  in  Paris  itself;  but  who  were proved  to  have  been  originally  serfs  on  the  estates of  the  claimants.  The  contrast  between  the  condition of  these  poor  people  and  that  of  the  rest  of the  population,  became  then  too  strong  to  be  endured ;
 
 9Q  Rents.
 
@@ -2484,7 +2560,8 @@ a  different  conclusion.  "  The  division  of  farms,"  he  says,  "  and the 
 
 Book  I.  The  TaiUe  was  an  imposition  which  the  French
 
-Chap.  iii.  antiquaries  think  they  can  trace  to  the  age  of  the '  Emperor  Augustus^;  we  know  that  it  was  levied  by French  the  barons  on  their  vassals  during  the  ages  of  feudal ^*^"*  anarchy ;  by  the  sovereign  as  sovereign,  that  is  beyond the  limits  of  his  own  domains,  as  early  as 1325 :  that  it  became  under  Charles  vii.,  in  1444, an  annual  tax,  and  continued  afterwards  to  be  the main  branch  of  the  revenue  of  the  kingdom*.  It was  meant  to  be  levied  according  to  the  means  of the  contributor,  and  was  extremely  defective  both in  its  principle  and  mode  of  imposition ;  but  even these  defects  would  not,  perhaps,  have  made  it  intolerable, had  it  not  been  for  its  gradually  increasing amount,  which  at  last  almost  absorbed  the  daily bread  of  the  peasant.  It  would  have  been  well  for these  poor  people  had  that  proved  true  in  their  case, which  has  lately  been  promulgated  with  great  confidence as  an  universal  truth,  namely,  that  when  once certain  habits  of  life  are  established  among  a  population, a  diminution  of  their  means  of  subsistence  is followed  invariably  by  a  slackened  rate  of  the  increase of  their  numbers,  and  a  consequent  rise  of  wages, which  restores  them  to  their  former  position.  Theirs was  a  different  lot.  As  the  command  of  the  French peasants  over  the  means  of  existence  became  less, their  habits  altered,  but  their  numbers  did  not  decrease ;  some  one  was  always  found  ready  to  occupy a  metairie,  "  parceque,  (says  M.  Destutt  de  Tracy,  in
+Chap.  iii.  antiquaries  think  they  can  trace  to  the  age  of  the '  Emperor  Augustus^;  we  know  that  it  was  levied  by
+French  the  barons  on  their  vassals  during  the  ages  of  feudal ^*^"*  anarchy ;  by  the  sovereign  as  sovereign,  that  is  beyond the  limits  of  his  own  domains,  as  early  as 1325 :  that  it  became  under  Charles  vii.,  in  1444, an  annual  tax,  and  continued  afterwards  to  be  the main  branch  of  the  revenue  of  the  kingdom*.  It was  meant  to  be  levied  according  to  the  means  of the  contributor,  and  was  extremely  defective  both in  its  principle  and  mode  of  imposition ;  but  even these  defects  would  not,  perhaps,  have  made  it  intolerable, had  it  not  been  for  its  gradually  increasing amount,  which  at  last  almost  absorbed  the  daily bread  of  the  peasant.  It  would  have  been  well  for these  poor  people  had  that  proved  true  in  their  case, which  has  lately  been  promulgated  with  great  confidence as  an  universal  truth,  namely,  that  when  once certain  habits  of  life  are  established  among  a  population, a  diminution  of  their  means  of  subsistence  is followed  invariably  by  a  slackened  rate  of  the  increase of  their  numbers,  and  a  consequent  rise  of  wages, which  restores  them  to  their  former  position.  Theirs was  a  different  lot.  As  the  command  of  the  French peasants  over  the  means  of  existence  became  less, their  habits  altered,  but  their  numbers  did  not  decrease ;  some  one  was  always  found  ready  to  occupy a  metairie,  "  parceque,  (says  M.  Destutt  de  Tracy,  in
 
 ^  Diet,  des  finances.  Discours  Preliminaires,  Part  VII.  and Tom.  III.  p.  637.
 
@@ -2494,7 +2571,8 @@ Rents.  98
 
 describing    their  misery)   il   y  a  toujours  des  mal-   Book  i,
 
-Chap,  ii Sect.  4.
+Chap,  ii
+Sect.  4.
 
 heureux  qui  ne  saveut  que  devenir."  *^"^'
 
@@ -2532,7 +2610,8 @@ till  the  first  had  been  gradually  reduced  to  the  mini-
 mum  of  subsistence,   and  then   only  moved   to  such  MeJayws.
 an  extent  as  was  necessary  to  preserve  to  him  that minimum.
 
-The  revolution  converted  many  of  these  metayers into  small  proprietors,  but  they  still  abound  in France ;  and  their  condition  seems  to  have  altered for  the  better,  less  than  might  have  been  expected from  the  changes  which  have  taken  place  in  the system  of  taxation.  Mr.  Destutt  de  Tracy,  a  member of  the  Institute,  and  peer  of  France  under  the  Emperor, who  states  himself  to  have  been  for  40  years proprietor  of  a  domain  farmed  by  metayers,  gives a  wretched  account  of  their  condition,  and  states that  he  is  acquainted  with  metairies,  which  have never,  in  the  memory  of  man,  supplied  the  food  of the  metayers  from  their  own  half  of  the  produce.
+The  revolution  converted  many  of  these  metayers into  small  proprietors,  but  they  still  abound  in
+France ;  and  their  condition  seems  to  have  altered for  the  better,  less  than  might  have  been  expected from  the  changes  which  have  taken  place  in  the system  of  taxation.  Mr.  Destutt  de  Tracy,  a  member of  the  Institute,  and  peer  of  France  under  the  Emperor, who  states  himself  to  have  been  for  40  years proprietor  of  a  domain  farmed  by  metayers,  gives a  wretched  account  of  their  condition,  and  states that  he  is  acquainted  with  metairies,  which  have never,  in  the  memory  of  man,  supplied  the  food  of the  metayers  from  their  own  half  of  the  produce.
 As  his  description  is  the  most  authentic  account  of this  tenancy  as  it  exists  at  present  in  France,  I subjoin  it^.
 
 "  lis  ferment  ce  que  Ton  appelle  communement des  domaines  ou  des  metairies,  et  ils  y  attachent frequemment  autant  et  plus  de  terres  qu'il  n'y  en  a dans  les  grandes  fermes,  surtout  si  Ton  ne  dedaigne pas  de  mettre  en  ligne  de  compte  les  terres  vagues, qui  ordinairement  ne  sont  pas  rares  dans  ces  pays,  et qui  ne  sont  pas  tout-a-fait  sans  utilite,  puisqu'  on
@@ -2566,7 +2645,8 @@ oppresses   the   tenant    to  make   his   bargain    profit-
 
 able.     The  condition  of  the    French  metayers  has  M^jtn.
 been  treated  of  with  some  fulness.     This  will  enable
-us  to  review  more  rapidly  the  same  class  of  tenantry existing  in  other  countries,  and  differing  from  the French  only  in  local  peculiarities.
+us  to  review  more  rapidly  the  same  class  of  tenantry existing  in  other  countries,  and  differing  from  the
+French  only  in  local  peculiarities.
 
 SECTION   V.
 
@@ -2575,7 +2655,8 @@ On  Metayer  Rents  in  Italy.
 The  decline  of  the  power  of  the  Roman  and  Boon  i.
 Byzantine  Emperors  in  Italy  was  gradual  and  slow ;  ^l  5"' the  shade  of  her  great  name  seemed  to  suspend  a
 
-shield  for  a  time  before  the  precincts  of  the  ancient  Jj^^ers. capital.  Both  the  language  and  the  history  of  the Italians  indicate,  that  the  alterations  in  the  habits and  in  the  mechanism  of  society,  produced  in  the original  seats  of  the  empire  by  the  final  change of  masters  and  intermixture  of  races,  were  much less  violent  and.  general  than  those  which  took place  in  the  distant  provinces.  From  many  districts of  Italy  it  is  probable  that  the  coloni  medietarii  never  disappeared,  and  that  the  peasants  who now  cultivate  the  soil  have  succeeded  to  them  in an  unbroken  line.  The  large  grazing  farms  of  Lombardy,  the  tracts  of  the  Campagna,  the  maremnae which  occur  on  the  coast,  are  occupied  by  capitalists;
+shield  for  a  time  before  the  precincts  of  the  ancient  Jj^^ers. capital.  Both  the  language  and  the  history  of  the
+Italians  indicate,  that  the  alterations  in  the  habits and  in  the  mechanism  of  society,  produced  in  the original  seats  of  the  empire  by  the  final  change of  masters  and  intermixture  of  races,  were  much less  violent  and.  general  than  those  which  took place  in  the  distant  provinces.  From  many  districts of  Italy  it  is  probable  that  the  coloni  medietarii  never  disappeared,  and  that  the  peasants  who now  cultivate  the  soil  have  succeeded  to  them  in an  unbroken  line.  The  large  grazing  farms  of  Lombardy,  the  tracts  of  the  Campagna,  the  maremnae which  occur  on  the  coast,  are  occupied  by  capitalists;
 
 G
 
@@ -2586,7 +2667,8 @@ g^^'  ^""   tained,  neither  the  peasant  nor  the  landlords  are  able
 
 to  supply  them.     But  in  spite  of  these,  and  per-
 
-Metayers.  haps  Other  exceptions,  Italy,  from  the  Alps  to Calabria,  is  still  covered  with  metayers  ^  The  metairies  of  Italy  arc  less  than  those  of  PVance.  Their extent  will  every  where  be  governed  by  what  the landlord  supposes  to  be  his  interest :  if  it  is  an object  with  him  that  his  estates  should  not  have fewer  hands  than  are  equal  to  its  complete  cultivation, so  it  is  an  object  with  him,  that  it  should  not have  more.  The  number  of  acres  which  a  metayer and  his  family  can  manage,  must  depend  much  on  the course  of  crops  and  mode  of  tillage.  In  France  the system  of  cropping,  once  universal  in  Northern Europe,  still  prevails  extensively  ;  that  is,  corn  crops while  the  land  can  bear  them,  and  then  fallows,  or  leys of  some  years  standing,  with  some  waste  ground  for pasture.  On  such  a  plan  a  family  require  and  can manage  a  considerable  tract.  In  Italy  the  rotation of  crops  practised  by  the  Romans  is  still  carried on ;  the  legumina  recommended  by  Virgil  are  extensively cultivated,  and  the  cattle  are  often  fed  from the  produce  of  the  arable  ground.  On  such  a  system, a  much  smaller  quantity  of  land  will  employ  and maintain  a  family.  Metayers  are  always  found  ready to  accept  a  subdivision.  For  reasons  we  shall  have to  explain  presently,  those  motives  to  a  voluntary forbearance  from  early  marriages  which  affect  the
+Metayers.  haps  Other  exceptions,  Italy,  from  the  Alps  to Calabria,  is  still  covered  with  metayers  ^  The  metairies  of  Italy  arc  less  than  those  of  PVance.  Their extent  will  every  where  be  governed  by  what  the landlord  supposes  to  be  his  interest :  if  it  is  an object  with  him  that  his  estates  should  not  have fewer  hands  than  are  equal  to  its  complete  cultivation, so  it  is  an  object  with  him,  that  it  should  not have  more.  The  number  of  acres  which  a  metayer and  his  family  can  manage,  must  depend  much  on  the course  of  crops  and  mode  of  tillage.  In  France  the system  of  cropping,  once  universal  in  Northern
+Europe,  still  prevails  extensively  ;  that  is,  corn  crops while  the  land  can  bear  them,  and  then  fallows,  or  leys of  some  years  standing,  with  some  waste  ground  for pasture.  On  such  a  plan  a  family  require  and  can manage  a  considerable  tract.  In  Italy  the  rotation of  crops  practised  by  the  Romans  is  still  carried on ;  the  legumina  recommended  by  Virgil  are  extensively cultivated,  and  the  cattle  are  often  fed  from the  produce  of  the  arable  ground.  On  such  a  system, a  much  smaller  quantity  of  land  will  employ  and maintain  a  family.  Metayers  are  always  found  ready to  accept  a  subdivision.  For  reasons  we  shall  have to  explain  presently,  those  motives  to  a  voluntary forbearance  from  early  marriages  which  affect  the
 higher   classes  in  all   countries,   and   all  classes   in
 
 '   That   is,   where   the   lands  are  let :  small  proprietors  are
@@ -2617,7 +2699,8 @@ which  is  attributed  partly   to    the   manufacture   of
 
 ]^''^  straw  hats,  an  employment  very  general  among them.  But  at  a  distance  from  the  town,  their  circumstances are  wretched ;  their  food  coarse,  bad, and  scanty ;  and  their  penury  such  as  keeps  them in  a  state  of  perpetual  debt  to  the  landlords  for food  or  assistance  of  different  kinds \
 
-Mr.  Coxe,  who  some  years  since  visited  the  Valteline,  and  Mr.  Gilly,  who  more  lately  was  among  the Vaudois,  give  a  miserable  account  of  the  poverty  of the  metayers.  In  the  provinces  of  Spain  in  which they  most  abound,  they  are  said  to  be  extremely poor.  The  cultivation  of  the  Canary  Islands  is  in their  hands.
+Mr.  Coxe,  who  some  years  since  visited  the  Valteline,  and  Mr.  Gilly,  who  more  lately  was  among  the
+Vaudois,  give  a  miserable  account  of  the  poverty  of the  metayers.  In  the  provinces  of  Spain  in  which they  most  abound,  they  are  said  to  be  extremely poor.  The  cultivation  of  the  Canary  Islands  is  in their  hands.
 
 In  Afghaunisthaun,  a  race  of  tenants  is  found called  Buzgurs^  who  seem  to  differ  in  no  respect from  the  metayers  of  Western  Europe.  This  is  a  singular instance  in  Asia,  where  this  tenancy,  although sometimes  partially  engrafted  on  Ryot  rents,  is  perhaps in  no  other  spot  to  be  found  existing  in  its pure  form.  But  Afghaunisthaun  is  a  strange  land, in  which,  from  the  peculiarities  of  its  geographical and  political  condition,  fragments  of  almost  all  the civil  institutions  known  in  the  rest  of  the  world continue  to  co-exist  in  a  state  of  confusion  approaching to  anarchy.
 
@@ -2646,7 +2729,8 @@ Metayers.
 
 102  Rents.
 
-Book  I.  niust  share.  But  what  Turgot  calls  "  the  illusions Secu  e"  ^^  self-interest  ill  understood,"  or  in  plain  terms, perhaps,  the  covetousness  and  ignorance  of  the  proprietors, have  prevented  the  tenant  from  reaping all  the  benefit  this  consideration  might  have  been expected  to  secure  to  him.  While  the  taille  in France,  for  instance,  could  be  extracted  from  the tenant,  we  have  seen  that  he  was  made  to  bear  it, though  it  kept  him  on  the  verge  of  starvation ;  and in  other  countries,  either  the  too  great  subdivision of  the  soil,  the  increase  of  the  landlord's  proportion of  the  produce,  or  the  saddling  the  tenant  with burthensome  conditions  as  to  the  taxes,  have  left him  in  a  state  of  great  and  helpless  depression.
+Book  I.  niust  share.  But  what  Turgot  calls  "  the  illusions Secu  e"  ^^  self-interest  ill  understood,"  or  in  plain  terms, perhaps,  the  covetousness  and  ignorance  of  the  proprietors, have  prevented  the  tenant  from  reaping all  the  benefit  this  consideration  might  have  been expected  to  secure  to  him.  While  the  taille  in
+France,  for  instance,  could  be  extracted  from  the tenant,  we  have  seen  that  he  was  made  to  bear  it, though  it  kept  him  on  the  verge  of  starvation ;  and in  other  countries,  either  the  too  great  subdivision of  the  soil,  the  increase  of  the  landlord's  proportion of  the  produce,  or  the  saddling  the  tenant  with burthensome  conditions  as  to  the  taxes,  have  left him  in  a  state  of  great  and  helpless  depression.
 Still  the  common  interest  he  has  with  the  landlord in  the  success  of  his  industry  is  never  wholly  without its  effects.  When  reduced  to  extremities,  the tenant  has  a  patron  to  apply  to,  who  cannot  for  his own  sake  let  him  perish,  or  even  suffer  beyond a  certain  point^ ;  and  in  calamitous  seasons,  advances of  food  and  other  necessaries  by  the  landlords are  almost  universal.
 
 But  if  the  relation  between  the  metayer  and the  proprietor  has  some  advantages  when  compared with  that  between  the  serf  tenant  paying  labor rents  and  his  lord :  it  has  also  some  very  serious  inconveniences peculiar  to  itself.  The  divided  interest which  exists  in  the  produce  of  cultivation,  mars almost  every  attempt  at  improvement.  The  tenant
@@ -2774,7 +2858,8 @@ Sxci \     foreigners;    and  on  their  rights  as  conquerors   the
 
 claim  of  the  present  sovereigns  to  the  soil  rests.  China,
 
-^°J^  India,  Persia,  and  Asiatic  Turkey,  all  placed  at  the outward  edge  of  the  great  basin  of  central  Asia, have  been  subdued  in  their  turn  by  irruptions  of its  tribes,  some  of  them  more  than  once.  China seems  even  at  this  moment  hardly  escaping  from the  danger  of  another  subjugation.  Wherever  these Scythian  invaders  have  settled,  they  have  established a  despotic  form  of  government,  to  which  they  have readily  submitted  themselves,  while  they  were  obliging the  inhabitants  of  the  conquered  countries  to submit  to  it.
+^°J^  India,  Persia,  and  Asiatic  Turkey,  all  placed  at  the outward  edge  of  the  great  basin  of  central  Asia, have  been  subdued  in  their  turn  by  irruptions  of its  tribes,  some  of  them  more  than  once.  China seems  even  at  this  moment  hardly  escaping  from the  danger  of  another  subjugation.  Wherever  these
+Scythian  invaders  have  settled,  they  have  established a  despotic  form  of  government,  to  which  they  have readily  submitted  themselves,  while  they  were  obliging the  inhabitants  of  the  conquered  countries  to submit  to  it.
 
 The  uniformity  of  the  political  system  adopted by  them,  is  a  striking  peculiarity ;  and  becomes more  striking,  when  seen  in  contrast  with  the  free constitutions  established  by  the  Germanic  hordes, which,  in  the  western  division  of  the  old  world,  took possession  of  countries  more  wealthy  and  civilized than  their  own.  It  has  been  supposed,  that  the difference  may  be  traced  to  the  previous  habits  of the  Tartars  as  pastoral  tribes.  But  the  Germans too  consisted  of  pastoral  tribes,  and  the  difference of  their  institutions  must  be  sought  in  some  other cause  than  this.  It  may  be  found  perhaps,  in  a  great measure,  in  the  different  character  of  their  original seats.  Amidst  the  fastnesses  and  morasses  of  his native  woods,  the  German,  when  not  actually  at war,  was  in  tolerable  security ;  his  habits  of  military obedience,  we  know,  relaxed,  and  he  enjoyed  that rude  and  indolent  freedom,  which  the  warlike  bar-
 barian never  relinquished  but  from  necessity-     Some
@@ -2798,7 +2883,10 @@ Book  I.
 
 Chap.  iv.
 
-Tartars  of  central  Asia  inhabit  vast  plains,  traversed Sect.  1.  in  every  direction  by  mounted  enemies.  The  task of  guarding  their  property  and  lives,  is  a  constant Rents.  campaign;  and  their  habits  of  military  submission have  no  intervals  of  relaxation :  they  are  born,  and they  die  in  them.  It  is  possible  that  when  they became  masters  of  the  fair  empires  of  exterior  Asia, they  found  already  established,  in  some  instances, the  right  of  the  sovereign  to  the  soil ;  not  as  a remote  or  nominal  superior,  but  as  the  actual  and direct  proprietor.  Such  a  right  may  have  been  a  relic of  former  conquests,  or  in  some  remoter  instances, the  growth  of  circumstances,  similar  to  those  which induced  the  natives  of  Africa,  Peru,  or  New  Zealand to  acknowledge,  on  applying  themselves  to agriculture,  the  right  of  their  sovereigns  to  dispose of  the  territory  which  the  nation  occupied.  However this  may  be,  it  is  certain  that  the  Tartars have  every  where  either  adopted  or  established a  political  system,  which  unites  so  readily  with their  national  habits  of  submission  in  the  people, and  absolute  power  in  the  chiefs :  and  their  conquests have  either  introduced  or  re-established  it,  from  the Black  Sea  to  the  Pacific,  from  Pekin  to  the  Ner-
+Tartars  of  central  Asia  inhabit  vast  plains,  traversed
+Sect.  1.  in  every  direction  by  mounted  enemies.  The  task of  guarding  their  property  and  lives,  is  a  constant
+Rents.  campaign;  and  their  habits  of  military  submission have  no  intervals  of  relaxation :  they  are  born,  and they  die  in  them.  It  is  possible  that  when  they became  masters  of  the  fair  empires  of  exterior  Asia, they  found  already  established,  in  some  instances, the  right  of  the  sovereign  to  the  soil ;  not  as  a remote  or  nominal  superior,  but  as  the  actual  and direct  proprietor.  Such  a  right  may  have  been  a  relic of  former  conquests,  or  in  some  remoter  instances, the  growth  of  circumstances,  similar  to  those  which induced  the  natives  of  Africa,  Peru,  or  New  Zealand to  acknowledge,  on  applying  themselves  to agriculture,  the  right  of  their  sovereigns  to  dispose of  the  territory  which  the  nation  occupied.  However this  may  be,  it  is  certain  that  the  Tartars have  every  where  either  adopted  or  established a  political  system,  which  unites  so  readily  with their  national  habits  of  submission  in  the  people, and  absolute  power  in  the  chiefs :  and  their  conquests have  either  introduced  or  re-established  it,  from  the
+Black  Sea  to  the  Pacific,  from  Pekin  to  the  Ner-
 budda.      Throughout   agricultural   Asia,    (with   the
 
 to  accompany  them  in  one  of  their  migrations.  He  was  anxious to  remain  in  Damaun  with  200  or  300  of  his  relations,  to  assist Surwur  Khaun  against  the  Vizeerees ;  but  his  resolution  occasioned great  distress  in  the  tribe,  who  declared  it  was  impossible to  march  without  their  Khaun.  So  earnest  were  their  representations, that  Junus  was  at  last  compelled  to  abandon  his former  design,  and  to  accompany  them  on  their  march  to Khorassaun.
@@ -2835,7 +2923,8 @@ originated,  can  only  be  dimly  conjectured.     In  India,
 
 Ry^  ^y®^  ^^^^^  ^^^^  subsisted  since  the  invasion  of  the people  whom  the  Brahmins  led,  or  accompanied; perhaps  longer.  The  sacred  books  of  the  Hindoos found  the  claims  of  the  sovereigns  to  the  land  on the  rights  of  conquest.
 
-"  By  conquest,  the  earth  became  the  property  of the  holy  Parasa  Rama ;  by  gift  the  property  of  the Sage  Casyapa ;  and  was  committed  by  him  to  Cshatriyas  (the  military  cast)  for  the  sake  of  protection, because  of  their  protective  property ;  successively  held by  powerful  conquerors,  and  not  by  subjects  cultivating the  soil.  But  annual  property  is  acquired  by subjects,  on  payment  of  annual  revenue,  and  the  king cannot  lawfully  give,  sell,  or  dispose  of  the  land  to another  for  that  year.  But  if  the  agreement  be  in this  form,  "  you  shall  enjoy  it  for  years,"  for  so  many years  as  the  property  is  granted,  during  so  many years  the  king  should  never  give,  sell,  or  dispose  of it  to  another,  yet  if  the  subject  pay  not  the  revenue, the  grant  being  conditional,  is  annulled  by  the  breach of  the  condition.  But  if  no  special  agreement  be made,  and  another  person  desirous  of  obtaining  the land,  stipulate  a  greater  revenue,  it  may  be  granted to  him  on  his  application  \"
+"  By  conquest,  the  earth  became  the  property  of the  holy  Parasa  Rama ;  by  gift  the  property  of  the
+Sage  Casyapa ;  and  was  committed  by  him  to  Cshatriyas  (the  military  cast)  for  the  sake  of  protection, because  of  their  protective  property ;  successively  held by  powerful  conquerors,  and  not  by  subjects  cultivating the  soil.  But  annual  property  is  acquired  by subjects,  on  payment  of  annual  revenue,  and  the  king cannot  lawfully  give,  sell,  or  dispose  of  the  land  to another  for  that  year.  But  if  the  agreement  be  in this  form,  "  you  shall  enjoy  it  for  years,"  for  so  many years  as  the  property  is  granted,  during  so  many years  the  king  should  never  give,  sell,  or  dispose  of it  to  another,  yet  if  the  subject  pay  not  the  revenue, the  grant  being  conditional,  is  annulled  by  the  breach of  the  condition.  But  if  no  special  agreement  be made,  and  another  person  desirous  of  obtaining  the land,  stipulate  a  greater  revenue,  it  may  be  granted to  him  on  his  application  \"
 
 With  the  spirit  and  letter  of  this  often  quoted law,  the  practice  of  the  various  sovereigns  of  India, native  and  foreign,  has  very  accurately  corresponded.
 
@@ -2862,7 +2951,8 @@ Sect.  2.     ^^^^  ^®^y  considerable  authority.     They  were  much
 
 • in  the  habit  of  making  advances  of  seed  and  stock
 
-R^t^  to  assist  the  cultivator,  and  of  stipulating  for  repayment in  the  shape  of  produce.  When  the  son had  been  allowed  to  succeed  the  father  for  some generations  in  such  an  office,  the  ties  and  interests which  connected  him  with  the  people  under  him were  so  many  and  strong,  that  the  displacing  a Zemindar,  unless  for  gross  misconduct  or  for  failure in  payment  of  the  sovereign's  rent,  was  thought by  himself  and  the  ryots,  to  be  an  act  of  tyrannical oppression.  The  ryots  very  generally  occupied  their lands  in  common,  and  were  collected  into  villages under  officers  of  their  own,  who  distributed  to  the cultivators  and  tradesmen  their  respective  shares  of the  produce.  The  village  offices  and  various  trades became  hereditary.  The  ryot  too  himself,  the  actual cultivator,  was  yet  less  likely  than  the  superior officers  to  be  disturbed  in  the  possession  of  his lands.  Provided  the  sovereign's  share  of  the  produce was  paid,  he  had  no  interest  in  disturbing  the humble  agents  of  production,  and  a  very  great interest  in  retaining  them.  From  similar  reasons, a  claim  to  mortgage  or  sell  his  possessory  interest, was  suffered  to  establish  itself.
+R^t^  to  assist  the  cultivator,  and  of  stipulating  for  repayment in  the  shape  of  produce.  When  the  son had  been  allowed  to  succeed  the  father  for  some generations  in  such  an  office,  the  ties  and  interests which  connected  him  with  the  people  under  him were  so  many  and  strong,  that  the  displacing  a
+Zemindar,  unless  for  gross  misconduct  or  for  failure in  payment  of  the  sovereign's  rent,  was  thought by  himself  and  the  ryots,  to  be  an  act  of  tyrannical oppression.  The  ryots  very  generally  occupied  their lands  in  common,  and  were  collected  into  villages under  officers  of  their  own,  who  distributed  to  the cultivators  and  tradesmen  their  respective  shares  of the  produce.  The  village  offices  and  various  trades became  hereditary.  The  ryot  too  himself,  the  actual cultivator,  was  yet  less  likely  than  the  superior officers  to  be  disturbed  in  the  possession  of  his lands.  Provided  the  sovereign's  share  of  the  produce was  paid,  he  had  no  interest  in  disturbing  the humble  agents  of  production,  and  a  very  great interest  in  retaining  them.  From  similar  reasons, a  claim  to  mortgage  or  sell  his  possessory  interest, was  suffered  to  establish  itself.
 
 But  then  all  these  subordinate  interests  were only  respected  in  peaceful  times,  and  under  moderate governors;  and  these  were  rare  in  India.  It  has been  hitherto  the  misfortune  of  that  country,  to see  a  rapid  succession  of  short  lived  empires:  the convulsions  amidst  which  they  were  established,  have
 
@@ -2903,7 +2993,11 @@ the  most  wantonly  unprincipled;    yet  the  peculiar
 
 soil  of  that  country  has  introduced  some  valuable  Ry"!^ modifications  of  the  general  Asiatic  system  of  ryot rents,  and  forced  the  government,  unscrupulous  as it  is,  to  treat  the  various  interests  in  the  land subordinate  to  those  of  the  crown,  with  considerable forbearance.
 
-One  of  the  most  remarkable  geological  features of  the  old  world,  is  that  great  tract  of  sandy  desert, which  extends  across  its  whole  breadth,  and  imposes a  peculiar  character  on  the  tribes  which  roam  over its  surface,  or  inhabit  its  borders.  It  forms  the shores  of  the  Atlantic  on  the  western  coast  of Africa,  and  constitutes  the  Zahara  or  great  sandy desert,  which  has  contributed  to  conceal  so  long the  central  regions  of  that  quarter  of  the  globe from  European  curiosity.  It  forms  next  the  surface of  Egypt  with  the  exception  of  the  valley  of the  Nile ;  stretches  across  the  Arabian  wastes,  to Syria,  Persia,  and  upper  India;  and  turning  from Persia  northwards,  threads  between  Mushed  and Herat^  the  Elburz  and  Parapomisan  mountains, parts  of  the  Caucasian  or  Himalayan  chain ;  runs north-eastward  through  Tartary,  and  rounding  the
+One  of  the  most  remarkable  geological  features of  the  old  world,  is  that  great  tract  of  sandy  desert, which  extends  across  its  whole  breadth,  and  imposes a  peculiar  character  on  the  tribes  which  roam  over its  surface,  or  inhabit  its  borders.  It  forms  the shores  of  the  Atlantic  on  the  western  coast  of
+Africa,  and  constitutes  the  Zahara  or  great  sandy desert,  which  has  contributed  to  conceal  so  long the  central  regions  of  that  quarter  of  the  globe from  European  curiosity.  It  forms  next  the  surface of  Egypt  with  the  exception  of  the  valley  of the  Nile ;  stretches  across  the  Arabian  wastes,  to
+Syria,  Persia,  and  upper  India;  and  turning  from
+Persia  northwards,  threads  between  Mushed  and
+Herat^  the  Elburz  and  Parapomisan  mountains, parts  of  the  Caucasian  or  Himalayan  chain ;  runs north-eastward  through  Tartary,  and  rounding  the
 northern  extremity   of   China,    sinks  finally,   it    is
 
 ^  For  the  course  of  these  sands  on  the  confines  of  Persia and  Tartary,  see  Frazer's  Khorassan,  p.  253.
@@ -2912,7 +3006,8 @@ northern  extremity   of   China,    sinks  finally,   it    is
 
 Book  I.  supposed,  beneath  the  waves  of  the  Pacific.  The 2*^3"*  greater  part  of  the  territories  of  Persia  either  consist of  this  desert,  or  border  on  it ;  and  partake  so  much
 
-Persian  ^f  j^-g  parched  and  sterile  character,  that  the  eye at  a  short  distance  can  hardly  trace  the  boundary\ This  soil  can  be  made  fruitful  only  by  irrigation.
+Persian  ^f  j^-g  parched  and  sterile  character,  that  the  eye at  a  short  distance  can  hardly  trace  the  boundary\
+This  soil  can  be  made  fruitful  only  by  irrigation.
 But  water,  s^ays  Frazer,  is  the  most  scanty  boon  of nature  in  Persia ;  its  rivers  are  small  and  few,  and rivulets,  by  no  means  common,  can  only  be  applied to  a  very  limited  quantity  of  cultivation.  In  the best  districts,  the  small  proportion  of  cultivated  land resembles  an  Oasis  in  the  desert,  serving  by  contrast to  make  all  around  it  more  dreary'.
 
 As  the  natural  springs  and  streams  are  insufficient to  support  the  cultivation  by  which  the  people  must exist,  the  Persians  establish  with  great  labor  and expense  artificial  sources,  called  cannauts.  They  sink on  the  sides  of  hills  long  chains  of  wells,  of  different depths,  and  communicating  by  a  channel,  which  conducts to  the  lowest  the  water  collected  in  them : thence  the  stream  is  distributed  over  the  fields  which it  is  to  fertilize.  These  works,  always  costly  and important,  are  of  various  sizes ;  the  chain  of  wells is  said  to  be  occasionally  thirty-six  miles  in  length, and  a  cannaut  is  spoken  of  in  Chorassan,  into  which a  horseman  may  ride  with  his  lance  upon  his  shoulder';
@@ -2930,7 +3025,8 @@ chain  of  wells  does  not  exceed  two  miles  in  length.   g^^udJ'
 
 Whenever,  by  these  or  other  means,  water  is  brought
 
-to  the  surface,  scenes  of  oriental  vegetation  spring  Ry"[JI* up  rapidly  and  luxuriantly.  If  from  war,  or  oppression, or  accident,  or  time,  the  works  of  man  are destroyed  or  neglected,  the  scene  of  fertility  vanishes, and  the  desert  resumes  its  domain.  The  plain  of Yezid-Khaust  in  the  route  from  Shiraz  to  Teheran, was  once  celebrated  for  its  beauty  and  fertility:
+to  the  surface,  scenes  of  oriental  vegetation  spring  Ry"[JI* up  rapidly  and  luxuriantly.  If  from  war,  or  oppression, or  accident,  or  time,  the  works  of  man  are destroyed  or  neglected,  the  scene  of  fertility  vanishes, and  the  desert  resumes  its  domain.  The  plain  of
+Yezid-Khaust  in  the  route  from  Shiraz  to  Teheran, was  once  celebrated  for  its  beauty  and  fertility:
 Mr.  Frazer  passed  over  it  in  1821,  and  thus  describes it.  "  The  plain  of  Yezid-Khaust,  which  extends  in the  line  of  our  route  all  the  way  to  Komaishah,  presented, towards  the  latter  place,  a  truly  lamentable picture  of  the  general  decline  of  prosperity  in  Persia.
 Ruins  of  large  villages  thickly  scattered  about,  vdth the  skeleton-like  walls  of  caravanserais  and  gardens, all  telling  of  better  times,  stood  like  memento  moris to  kingdoms  and  governments;  and  the  whole  plain
 
@@ -2945,9 +3041,11 @@ Sect.  3.  .  ,  '
 
 and  fertility,  now  all  choked  up  and  dry,  for  there
 
-Persian  jjg  neither  man  nbr  cultivation  to  require  their  aid\" The  district  of  Nishapore  was  another  celebrated seat  of  Persian  cultivation.  "It  was  added,"  says Mr.  Frazer,  (speaking  of  the  information  he  received concerning  this  place ;)  "  that  in  the  different  departments of  Nishapore  they  reckon  14000  distinct  villages, all  inhabited,  and  irrigated  by  12000  cannauts  and 18  small  rivers  from  the  mountains.  This  magnificent detail  is  no  doubt  greatly  exaggerated,  being but  a  reiteration  of  the  traditional  account  of  this place  in  its  days  of  high  prosperity :  no  such  vast population  or  cultivation  now  exists;  most  of  the villages  are  ruinous;  the  cannauts,  the  remains  of which,  covering  the  plain,  may  serve  almost  to  attest the  truth  of  the  above  statement,  are  now  choked up  and  dry"."
+Persian  jjg  neither  man  nbr  cultivation  to  require  their  aid\" The  district  of  Nishapore  was  another  celebrated seat  of  Persian  cultivation.  "It  was  added,"  says
+Mr.  Frazer,  (speaking  of  the  information  he  received concerning  this  place ;)  "  that  in  the  different  departments of  Nishapore  they  reckon  14000  distinct  villages, all  inhabited,  and  irrigated  by  12000  cannauts  and 18  small  rivers  from  the  mountains.  This  magnificent detail  is  no  doubt  greatly  exaggerated,  being but  a  reiteration  of  the  traditional  account  of  this place  in  its  days  of  high  prosperity :  no  such  vast population  or  cultivation  now  exists;  most  of  the villages  are  ruinous;  the  cannauts,  the  remains  of which,  covering  the  plain,  may  serve  almost  to  attest the  truth  of  the  above  statement,  are  now  choked up  and  dry"."
 
-Now  the  principal  revenue  of  the  monarchs  of Persia  is  derived  from  the  produce  of  the  earth,  of which  they  are  the  supreme  owners.  It  could  not  escape even  their  eyes,  blinded  as  they  are  by  greediness and  habits  of  rapine,  that  the  cost  of  thus  wresting cultivated  spots  from  the  desert,  and  maintaining them  in  fruitfulness,  would  never  be  incurred,  unless the  undertakers  felt  really  secure  that  their property  in  them  would  be  subsequently  respected.
+Now  the  principal  revenue  of  the  monarchs  of
+Persia  is  derived  from  the  produce  of  the  earth,  of which  they  are  the  supreme  owners.  It  could  not  escape even  their  eyes,  blinded  as  they  are  by  greediness and  habits  of  rapine,  that  the  cost  of  thus  wresting cultivated  spots  from  the  desert,  and  maintaining them  in  fruitfulness,  would  never  be  incurred,  unless the  undertakers  felt  really  secure  that  their property  in  them  would  be  subsequently  respected.
 By  the  laws  of  Persia,  therefore,  he  who  brings water  to  the  surface,  where  it  never  was  before,  is
 
 >  Frazer,  p.  118.  *  Frazer,  p.  405.
@@ -2979,7 +3077,8 @@ pays  his  portion  of  the  rent\"
 
 Persian  'p^g  jQ^it  at  prcscnt  cxactcd  from   the    ryot   is
 
-one-fifth  part  of  the  produce;  it  has  varied  and been  differently  assessed  at  the  discretion  of  different Princes,  more  particularly  Nushirvan  and Timour.  The  Persians  now  state  that  by  ancient custom  only  one-tenth  was  due :  that  the  other tenth  was  agreed  to  be  paid  on  a  promise  that  the saaduraut  or  irregular  taxes  should  cease;  but  that though  the  additional  tenth  has  been  exacted,  the taxes  remain  at  least  as  oppressive  as  before*.
+one-fifth  part  of  the  produce;  it  has  varied  and been  differently  assessed  at  the  discretion  of  different Princes,  more  particularly  Nushirvan  and
+Timour.  The  Persians  now  state  that  by  ancient custom  only  one-tenth  was  due :  that  the  other tenth  was  agreed  to  be  paid  on  a  promise  that  the saaduraut  or  irregular  taxes  should  cease;  but  that though  the  additional  tenth  has  been  exacted,  the taxes  remain  at  least  as  oppressive  as  before*.
 
 Above  these  hereditary  cultivators  is  a  subordinate proprietor,  often  called  by  Frazer  the  lord  of  the  village, who  is  entitled  to  one-tenth  of  the  crop.  In this  man  the  Indian  Zemindar  is  immediately  recognized: but  though  the  word  Zemindar  was  originally Persian,  it  does  not  appear  to  be  in  familiar use  in  Persia  at  present.  The  right  of  hereditary succession  to  this  intermediate  interest  cannot  have been  fully  recognized  for  any  very  long  period.
 Chardiu  states  that  in  his  time  the  practice  of taking  leases  for  99  years  from  the  crown  was  only beginning  to  establish  itself  Bernier  distinctly denies  that  such  a  thing  as  private  property  in  land was  known  in  Persia.  The  interests  of  this  class of  men  have  naturally  gathered  strength  and  permanence in  Persia,  even  more  rapidly  than  in  India, from  the  necessity  of  advances  for  the  purposes  of
@@ -3011,8 +3110,29 @@ chap.  u.    a  ^^j.^  q£  oppressioH   and  tyranny  than  the  farmers
 
 "  and  cultivators   of  the   ground  in  Persia.     They
 
-Persian  «  Jivc  coutiuually  uudcr  a  system  of  extortion  and "  injustice,  from  which  they  have  no  means  of  es-"  cape,  and  which  is  the  more  distressing,  because "it  is  indefinite  both  in  form  and  extent,  for  no "  man  can  tell  when,  how,  or  to  what  amount  de-•'  inands  upon  him  may  without  warning  be  made.
-"  It  is  upon  the  farmers  and  peasantry  that  the "whole  extortion  practised  in  the  country  finally "  alights.  The  king  wrings  from  his  ministers  and "  governors ;  they  must  procure  the  sums  required "  from  the  heads  of  districts,  who  in  their  turn "  demand  it  from  the  zabuts  or  ketkhodahs  of  vil-"  lages,  and  these  must  at  last  squeeze  it  from  the "  ryots ;  each  of  these  intermediate  agents  must  also "  have  their  profits,  so  that  the  sum  received  by "  the  king  bears  small  proportion  to  that  which  is "paid  by  the  ryots.  Every  tax,  every  present, "  every  fine,  from  whomsoever  received  or  demanded "  in  the  first  instance,  ultimately  falls  on  them, "  and  such  is  the  character  of  their  rulers,  that  the "  only  measure  of  these  demands  is  the  power  to "  extort  on  the  one  hand,  and  the  ability  to  give "or  retain  on  the  other'."
+Persian  «  Jivc  coutiuually  uudcr  a  system  of  extortion  and
+"  injustice,  from  which  they  have  no  means  of  es-
+"  cape,  and  which  is  the  more  distressing,  because
+"it  is  indefinite  both  in  form  and  extent,  for  no
+"  man  can  tell  when,  how,  or  to  what  amount  de-
+•'  inands  upon  him  may  without  warning  be  made.
+"  It  is  upon  the  farmers  and  peasantry  that  the
+"whole  extortion  practised  in  the  country  finally
+"  alights.  The  king  wrings  from  his  ministers  and
+"  governors ;  they  must  procure  the  sums  required
+"  from  the  heads  of  districts,  who  in  their  turn
+"  demand  it  from  the  zabuts  or  ketkhodahs  of  vil-
+"  lages,  and  these  must  at  last  squeeze  it  from  the
+"  ryots ;  each  of  these  intermediate  agents  must  also
+"  have  their  profits,  so  that  the  sum  received  by
+"  the  king  bears  small  proportion  to  that  which  is
+"paid  by  the  ryots.  Every  tax,  every  present,
+"  every  fine,  from  whomsoever  received  or  demanded
+"  in  the  first  instance,  ultimately  falls  on  them,
+"  and  such  is  the  character  of  their  rulers,  that  the
+"  only  measure  of  these  demands  is  the  power  to
+"  extort  on  the  one  hand,  and  the  ability  to  give
+"or  retain  on  the  other'."
 
 '  Frazer,  n.  173.
 
@@ -3053,7 +3173,8 @@ Ryots.
 The  ziamet  differed  from  the  timars  only  in  being larger.  For  these  grants  they  were  bound  to  perform military  services,  with  a  specified  number  of  men.
 Th6ir  forces  constituted,  till  the  rise  of  the  Janissaries, the  main  force  of  the  Empire,  and  amounted it  is  said  to  150,000  men.  Similar  grants  are  known in  India  by  the  name  of  laghires,  in  Persia  by that  of  Teecools,  but  they  were  established  less systematically  in  those  countries  than  in  Turkey.
 There  these  lands  have  never  become  hereditary.
-They  are  still  strictly  lifehold.  In  the  early  days of  their  institution,  use  was  made  of  them  to  excite military  emulation.  On  the  death  of  the  possessor, one  of  the  bravest  of  his  comrades  was  immediately appointed  to  his  estate,  and  one  timar  has  been  known to  be  thus  granted  eight  times  in  a  single  campaign \ The  disposal  of  them,  however,  has  long  become wholly  venal.  An  Aga  not  unfrequently  purchases during  his  life  the  grant  of  the  reversion  to  his  family; but  if  he  neglects  to  do  this,  his  relatives  are  dispossessed at  his  death,  unless  they  outbid  all  other  applicants". With  the  exception  of  these  interests  for  life, and  of  the  estates  vested  in  the  Ulcma  or  expounders of  Mohammedan  law,  there  are  no  distinctly  recognized proprietary  rights  in  Turkey.  Although  there, as  among  the*  ryots  of  India  and  Persia,  and  else-
+They  are  still  strictly  lifehold.  In  the  early  days of  their  institution,  use  was  made  of  them  to  excite military  emulation.  On  the  death  of  the  possessor, one  of  the  bravest  of  his  comrades  was  immediately appointed  to  his  estate,  and  one  timar  has  been  known to  be  thus  granted  eight  times  in  a  single  campaign \
+The  disposal  of  them,  however,  has  long  become wholly  venal.  An  Aga  not  unfrequently  purchases during  his  life  the  grant  of  the  reversion  to  his  family; but  if  he  neglects  to  do  this,  his  relatives  are  dispossessed at  his  death,  unless  they  outbid  all  other  applicants". With  the  exception  of  these  interests  for  life, and  of  the  estates  vested  in  the  Ulcma  or  expounders of  Mohammedan  law,  there  are  no  distinctly  recognized proprietary  rights  in  Turkey.  Although  there, as  among  the*  ryots  of  India  and  Persia,  and  else-
 
 '  Thornton,  p.  l66.  '  Oliv.  p.  19'2.
 
@@ -3068,16 +3189,22 @@ the  hereditary  possession  of  land.     While  the  pea-    sect.  4.
 sant  pays  to  the  Sultan,   or  to  the  Aea  to  whose
 
 Zaim  or  Timar  he  belongs,  the  legal  portion  of  Ryots! his  produce,  his  right  to  occupy  and  transmit  his lands  is  not  contested,  and  is  secure,  as  far  as  any thing  is  secure  there.  In  Greece  the  lands  were, before  the  present  convulsion,  very  generally  cultivated by  the  ancient  mortitae  or  metayer  tenants, who  paid  to  the  Agas  half  of  their  produce.
-Whether  the  lands  thus  cultivated  consist  exclusively of  the  domain  lands  attached  to  the  Aga's Timar,  or  whether  this  rent  is  paid  in  consideration of  stock  advanced  to  the  ray  ah,  to  enable him  to  cultivate  better  the  lands  of  which  he  is himself  the  hereditary  tenant,  T  have  no  materials for  judging.  It  is  probable  that  mortitae  are  found of  both  descriptions.
+Whether  the  lands  thus  cultivated  consist  exclusively of  the  domain  lands  attached  to  the  Aga's
+Timar,  or  whether  this  rent  is  paid  in  consideration of  stock  advanced  to  the  ray  ah,  to  enable him  to  cultivate  better  the  lands  of  which  he  is himself  the  hereditary  tenant,  T  have  no  materials for  judging.  It  is  probable  that  mortitae  are  found of  both  descriptions.
 
-There  are  evidently  some  advantages  in  the Turkish  system  compared  with  those  of  India  or Persia.  The  permanence  and  moderation  of  the miri  or  land  rent,  is  a  very  great  one.  If  collected on  an  equitable  system,  that  rent  would  be  no more  than  a  reasonable  land  tax,  and  the  universal proprietorship  of  the  Sultan  would  be  reduced  to a  mere  nominal  or  honorary  superiority,  like  that claimed  by  many  of  the  Christian  monarchs  of  Europe. We  may  add,  that  the  Turkish  government has  never  been  so  wholly  unequal  to  the  task  of controlling  its  officers,  as  the  feeble  dynasties  of Delhi  in  their  decline:  nor  so  rapacious  and  capricious in  its  own  exactions  as  the  Shahs  of  Persia:
+There  are  evidently  some  advantages  in  the
+Turkish  system  compared  with  those  of  India  or
+Persia.  The  permanence  and  moderation  of  the miri  or  land  rent,  is  a  very  great  one.  If  collected on  an  equitable  system,  that  rent  would  be  no more  than  a  reasonable  land  tax,  and  the  universal proprietorship  of  the  Sultan  would  be  reduced  to a  mere  nominal  or  honorary  superiority,  like  that claimed  by  many  of  the  Christian  monarchs  of  Europe. We  may  add,  that  the  Turkish  government has  never  been  so  wholly  unequal  to  the  task  of controlling  its  officers,  as  the  feeble  dynasties  of
+Delhi  in  their  decline:  nor  so  rapacious  and  capricious in  its  own  exactions  as  the  Shahs  of  Persia:
 
 I
 
 130  Rents.
 
-Book  I.  -^^^  j^g  comparative  moderation  and  strength  have Sect.  4.  remained  useless  to  its  unhappy  subjects,  from  a Tii^dliT  degree  of  supineness  and  indifference  as  to  the Ryots.  malversations  of  its  distant  officers,  which  may  be traced,  partly  perhaps  to  the  bigotry  which  has made  the  commander  of  the  faithful  careless  about the  treatment  his  Christian  subjects  received  from Mahometan  officers:  and  partly  to  an  obstinate ignorance  of  the  ordinary  arts  of  civilized  governments, which  the  vanity  of  the  Ottomans  has  cherished as  if  it  were  a  merit,  and  which  their  bigotry has  also  helped  to  recommend  to  their  good  opinion.
-Near  the  capital,  and  in  the  countries  where  the Turks  themselves  are  numerous,  there  are  some bounds  to  the  oppression  of  the  Pachas  and  Agas.
+Book  I.  -^^^  j^g  comparative  moderation  and  strength  have Sect.  4.  remained  useless  to  its  unhappy  subjects,  from  a Tii^dliT  degree  of  supineness  and  indifference  as  to  the Ryots.  malversations  of  its  distant  officers,  which  may  be traced,  partly  perhaps  to  the  bigotry  which  has made  the  commander  of  the  faithful  careless  about the  treatment  his  Christian  subjects  received  from
+Mahometan  officers:  and  partly  to  an  obstinate ignorance  of  the  ordinary  arts  of  civilized  governments, which  the  vanity  of  the  Ottomans  has  cherished as  if  it  were  a  merit,  and  which  their  bigotry has  also  helped  to  recommend  to  their  good  opinion.
+Near  the  capital,  and  in  the  countries  where  the
+Turks  themselves  are  numerous,  there  are  some bounds  to  the  oppression  of  the  Pachas  and  Agas.
 The  Turks,  secure  of  justice  if  they  can  contrive to  be  heard  by  the  superior  authorities,  have  found the  means  of  protecting  their  persons  and  properties, by  belonging  to  societies,  which  are  bound  as bodies,  to  seek  justice  for  the  wrongs  of  individual members.  But  in  the  distant  provinces  no  sect  is safe.  The  cry  of  the  oppressed  is  easily  stifled, and  if  faintly  heard,  seems  habitually  disregarded.
 The  Sultan  indeed  abstains,  with  singular  forbearance, from  any  attempts  to  raise  the  revenue  paid to  himself;  but  provided  it  is  regularly  transmitted by  the  Pachas  of  the  provinces,  he  cares  little  by what  means,  or  with  what  additional  extortions,  it is  wrung  from  the  people.  The  consequences  are such  as  might  be  expected.  The  jealousy  of  the government  allows  the  Pachas  to  remain  in  office
 but   a  short  time,  the   knowledge  of  this  inflames
@@ -3091,7 +3218,16 @@ they  submit  to  exactions  which  have  no  other  limit
 
 than  the  physical  impossibility  of  getting  more  from  Jy^^^^ them.
 
-Volney  has  accurately  described  the  effect  of  this state  of  things  in  Syria  and  Egypt.  "  The  absolute "  title  of  the  Sultan  to  the  soil  appears  to  aggra-"  vate  the  oppression  of  his  officers.  The  son  is "  never  certain  of  succeeding  to  the  father,  and  the "  peasantry  often  fly  in  desperation  from  a  soil  which "  has  ceased  to  yield  them  the  certainty  of  even "  a  bare  subsistence.  Exactions,  undiminished  in "  amount,  are  demanded,  and  as  far  as  possible "  extorted,  from  those  who  remain ;  depopulation "goes  on,  the  waste  extends  itself,  and  desolation "  becomes  permanent."  It  is  thus  that  a  scanty and  most  miserable  remnant  of  the  people  are  found occupying  tracts,  which  were  the  glory  of  ancient civilization;  and  of  which  the  climate  and  the  soil are  such,  that  men  would  multiply  and  would  enrich, almost  without  effort,  themselves  and  their masters;  did  the  general  government  think  lit  to protect  its  subjects  with  half  the  energy  it  sometimes exerts,  to  force  the  spoilers  to  disgorge  a miserable  pittance  of  plunder  into  the  imperial treasury.
+Volney  has  accurately  described  the  effect  of  this state  of  things  in  Syria  and  Egypt.  "  The  absolute
+"  title  of  the  Sultan  to  the  soil  appears  to  aggra-
+"  vate  the  oppression  of  his  officers.  The  son  is
+"  never  certain  of  succeeding  to  the  father,  and  the
+"  peasantry  often  fly  in  desperation  from  a  soil  which "  has  ceased  to  yield  them  the  certainty  of  even
+"  a  bare  subsistence.  Exactions,  undiminished  in
+"  amount,  are  demanded,  and  as  far  as  possible
+"  extorted,  from  those  who  remain ;  depopulation
+"goes  on,  the  waste  extends  itself,  and  desolation
+"  becomes  permanent."  It  is  thus  that  a  scanty and  most  miserable  remnant  of  the  people  are  found occupying  tracts,  which  were  the  glory  of  ancient civilization;  and  of  which  the  climate  and  the  soil are  such,  that  men  would  multiply  and  would  enrich, almost  without  effort,  themselves  and  their masters;  did  the  general  government  think  lit  to protect  its  subjects  with  half  the  energy  it  sometimes exerts,  to  force  the  spoilers  to  disgorge  a miserable  pittance  of  plunder  into  the  imperial treasury.
 
 i2
 
@@ -3115,7 +3251,8 @@ tration  more   mild  and   forbearing,  and   capable   of
 
 Rents.  133
 
-giving  security  to  the  persons  and  property  of  the  p°°*.'' cultivators.  In  China  this  experiment  seems  to  have  Scct.5. been  fairly  tried.  The  arts  of  government  are,  to  Chinese a  certain  extent,  understood  by  the  laboriously  edu-  ^^°*^' cated  civilians,  by  whose  hands  the  affairs  of  the Empire  are  carried  on ;  the  country  has,  till  very lately,  been  remarkably  free  from  intestine  convulsion or  serious  foreign  w^ars,  and  the  administration has  been  vs^ell  organized,  pacific  and  efficient.  The whole  conduct  indeed  of  the  Empire,  presents  a striking  contrast  to  that  of  the  neighbouring  Asiatic monarchies,  the  people  of  which,  accustomed  to  see violence  and  bloodshed  the  common  instruments  of government,  express  great  wonder  at  the  spectacle  of the  Chinese  statesmen  upholding  the  authority  of the  state  rather  by  the  pen  than  the  sword\  One effect  we  know  to  have  followed  from  the  public tranquillity;  the  spread  of  agriculture,  and  an  increase of  people  much  beyond  that  of  the  neighbouring countries.  While  not  one  half  of  India  has ever  been  reclaimed,  and  less  still  of  Persia,  China is  as  fully  cultivated,  and  more  fully  peopled  than most  European  monarchies.
+giving  security  to  the  persons  and  property  of  the  p°°*.'' cultivators.  In  China  this  experiment  seems  to  have  Scct.5. been  fairly  tried.  The  arts  of  government  are,  to  Chinese a  certain  extent,  understood  by  the  laboriously  edu-  ^^°*^' cated  civilians,  by  whose  hands  the  affairs  of  the
+Empire  are  carried  on ;  the  country  has,  till  very lately,  been  remarkably  free  from  intestine  convulsion or  serious  foreign  w^ars,  and  the  administration has  been  vs^ell  organized,  pacific  and  efficient.  The whole  conduct  indeed  of  the  Empire,  presents  a striking  contrast  to  that  of  the  neighbouring  Asiatic monarchies,  the  people  of  which,  accustomed  to  see violence  and  bloodshed  the  common  instruments  of government,  express  great  wonder  at  the  spectacle  of the  Chinese  statesmen  upholding  the  authority  of the  state  rather  by  the  pen  than  the  sword\  One effect  we  know  to  have  followed  from  the  public tranquillity;  the  spread  of  agriculture,  and  an  increase of  people  much  beyond  that  of  the  neighbouring countries.  While  not  one  half  of  India  has ever  been  reclaimed,  and  less  still  of  Persia,  China is  as  fully  cultivated,  and  more  fully  peopled  than most  European  monarchies.
 
 Whether  any  class  of  subordinate  proprietors exists  between  the  crown  and  the  persons  paying
 produce   rents   like   to    the   Zemindars,    of    India;
@@ -3146,9 +3283,12 @@ about  fifty-one  millions    in   grains,   rice,    &c.,    con-  ^hinese
 
 J     /•  1  O  ^  '  '  Ryots.
 
-sumed  for  the  most  part  by  the  local  administration of  the  provinces.  A  portion  only,  of  the  value  of about  six  millions  of  ounces,  is  annually  remitted to  Pekin.  The  receipt  of  this  huge  revenue,  in the  primitive  shape  of  agricultural  produce,  is  a striking  proof  that  the  power  and  means  of  the Emperor  of  China,  like  those  of  other  eastern sovereigns,  are  intimately  connected  with,  or  rather founded  on,  his  rights  as  universal  proprietor  of the  soiP.
+sumed  for  the  most  part  by  the  local  administration of  the  provinces.  A  portion  only,  of  the  value  of about  six  millions  of  ounces,  is  annually  remitted to  Pekin.  The  receipt  of  this  huge  revenue,  in the  primitive  shape  of  agricultural  produce,  is  a striking  proof  that  the  power  and  means  of  the
+Emperor  of  China,  like  those  of  other  eastern sovereigns,  are  intimately  connected  with,  or  rather founded  on,  his  rights  as  universal  proprietor  of the  soiP.
 
-There  are  other  considerable  countries  in  Asia in  which  we  have  good  reason  to  conclude,  that ryot  rents  prevail ;  consisting,  first,  of  the  countries between  Hindostan  and  China,  the  Birman  Empire, and  its  dependencies.  Cochin  China,  &c. ;  and, secondly,  of  the  states  inhabited  by  agricultural Tartars,  north  of  the  Himalaya  mountains  and  east of  Persia,  Samarcan,  Bokhara,  and  the  states  of Little  Bucharia:  but  the  peculiar  modifications  the system  may  receive  in  these  countries,  and  the  details of  the  relations  there  between  landlord  and tenant,  are  at  present  even  more  out  of  our  reach than  in  the  case  of  China.
+There  are  other  considerable  countries  in  Asia in  which  we  have  good  reason  to  conclude,  that ryot  rents  prevail ;  consisting,  first,  of  the  countries between  Hindostan  and  China,  the  Birman  Empire, and  its  dependencies.  Cochin  China,  &c. ;  and, secondly,  of  the  states  inhabited  by  agricultural
+Tartars,  north  of  the  Himalaya  mountains  and  east of  Persia,  Samarcan,  Bokhara,  and  the  states  of
+Little  Bucharia:  but  the  peculiar  modifications  the system  may  receive  in  these  countries,  and  the  details of  the  relations  there  between  landlord  and tenant,  are  at  present  even  more  out  of  our  reach than  in  the  case  of  China.
 
 ^  Bulletin  des  Sciences,  No.  5,  Mai  1829-  p.  314.
 
@@ -3179,7 +3319,8 @@ of  days'  work  on  their  own  private  farms.     This  is
 unquestionably  altogether  an   illegal  exaction  ;    but  ^°Jj
 is  so  customary  that  it  must  be  counted  in  practice as  an  additional  rent.
 
-Metayer  rents  too  have  a  constant  tendency  to spring  up  and  engraft  themselves  on  ryot  rents throughout  Asia,  wherever  the  moderation  and  efficiency of  the  government  is  such  as  to  ensure  protection to  the  property  advanced  to  the  cultivator, or  wherever  the  relation  of  the  party  advancing  stock to  the  cultivator,  is  such  as  to  give  a  peculiar  power of  enforcing  payment,  and  a  peculiar  interest  in  assisting cultivation.  Both  the  government  and  the Zemindars  in  India  occasionally  advance  seed  and stock  to  the  ryot.  The  government  reluctantly^  and only  when  it  cannot  avoid  it :  the  lands  thus  cultivated on  the  part  of  government,  are  called  coss  and eomar;  and  to  get  them  into  the  hands  of  ryots,  who can  cultivate  themselves,  seems  to  have  been  always an  object  of  policy.  The  Zemindars  more  readily and  habitually  make  such  advances,  and  as  their share  of  the  produce  is  then  regulated  wholly  by their  private  bargain  with  the  ryot,  he  no  doubt  is occasionally  much  oppressed:  but  this  is  not  always the  case.  In  Persia  particularly,  this  arrangement is  considered  the  best  for  the  tenant;  because  in  that country,  it  is  only  in  this  case,  that  the  Zemindar or  subordinate  proprietor  undertakes  to  ward  off the  extortion  of  the  officers  of  the  crown,  and  to settle  with  them  himself.
+Metayer  rents  too  have  a  constant  tendency  to spring  up  and  engraft  themselves  on  ryot  rents throughout  Asia,  wherever  the  moderation  and  efficiency of  the  government  is  such  as  to  ensure  protection to  the  property  advanced  to  the  cultivator, or  wherever  the  relation  of  the  party  advancing  stock to  the  cultivator,  is  such  as  to  give  a  peculiar  power of  enforcing  payment,  and  a  peculiar  interest  in  assisting cultivation.  Both  the  government  and  the
+Zemindars  in  India  occasionally  advance  seed  and stock  to  the  ryot.  The  government  reluctantly^  and only  when  it  cannot  avoid  it :  the  lands  thus  cultivated on  the  part  of  government,  are  called  coss  and eomar;  and  to  get  them  into  the  hands  of  ryots,  who can  cultivate  themselves,  seems  to  have  been  always an  object  of  policy.  The  Zemindars  more  readily and  habitually  make  such  advances,  and  as  their share  of  the  produce  is  then  regulated  wholly  by their  private  bargain  with  the  ryot,  he  no  doubt  is occasionally  much  oppressed:  but  this  is  not  always the  case.  In  Persia  particularly,  this  arrangement is  considered  the  best  for  the  tenant;  because  in  that country,  it  is  only  in  this  case,  that  the  Zemindar or  subordinate  proprietor  undertakes  to  ward  off the  extortion  of  the  officers  of  the  crown,  and  to settle  with  them  himself.
 
 138
 SECTION    VII.
@@ -3212,7 +3353,8 @@ form  of  the  relation  of  landlord  and  tenant  known
 
 to  us.
 
-The  proprietary  rights  of  the  sovereign,  and his  large  and  practically  indefinite  interest  in  the produce,  prevent  the  formation  of  any  really  independent body  on  the  land.  By  the  distribution  of the  rents  which  his  territory  produces,  the  monarch maintains  the  most  influential  portion  of  the  remaining population  in  the  character  of  civil  or  military officers.  There  remain  only  the  inhabitants  of the  towns  to  interpose  a  check  to  his  power :  but the  majority  of  these  are  fed  by  the  expenditure  of the  sovereign  or  his  servants.  We  shall  have  a fitter  opportunity  to  point  out,  how  completely  the prosperity,  or  rather  the  existence,  of  the  towns  of Asia,  proceeds  from  the  local  expenditure  of  the
+The  proprietary  rights  of  the  sovereign,  and his  large  and  practically  indefinite  interest  in  the produce,  prevent  the  formation  of  any  really  independent body  on  the  land.  By  the  distribution  of the  rents  which  his  territory  produces,  the  monarch maintains  the  most  influential  portion  of  the  remaining population  in  the  character  of  civil  or  military officers.  There  remain  only  the  inhabitants  of the  towns  to  interpose  a  check  to  his  power :  but the  majority  of  these  are  fed  by  the  expenditure  of the  sovereign  or  his  servants.  We  shall  have  a fitter  opportunity  to  point  out,  how  completely  the prosperity,  or  rather  the  existence,  of  the  towns  of
+Asia,  proceeds  from  the  local  expenditure  of  the
 government.      As   the    citizens    arc    thus    destitute
 
 Rents.  139
@@ -3293,7 +3435,8 @@ Renta.
 
 144  Rents.
 
-Book  I.  body..  consuming  and  distributing  a  large  proportion '^'^'  of  the  annual  produce  of  a  country,  while  it  is  ex-Cottier  tremely  difficult  for  them  to  lay  their  hands  on  very insignificant  sums  in  cash.  Money  rents,  indeed, are  so  very  rarely  paid  by  peasant  cultivators,  that where  they  do  exist  among  them,  we  may  expect  to find  the  power  of  discharging  them  founded  on  peculiar circumstances.  In  the  case  of  Ireland,  it  is  the neighbourhood  of  England,  and  the  connection  between the  two  countries,  which  supports  the  system of  money  rents  paid  by  the  peasantry.  From  all parts  of  Ireland,  the  access,  direct  or  indirect,  to the  English  market,  gives  the  Irish  cultivators means  of  obtaining  cash  for  a  portion  of  their  produce. In  some  districts,  it  even  appears  that  the rents  are  paid  in  money  earnt  by  harvest-work  in England ;  and  it  is  repeatedly  stated  in  the  evidence before  the  Emigration  Committee,  that,  were this  resource  to  fail,  the  power  of  paying  rents  would cease  in  these  districts  at  once.  Were  Ireland  placed in  a  remoter  part  of  the  world,  surrounded  by  nations not  more  advanced  than  herself,  and  were  her  cultivators dependent  for  their  means  of  getting  cash on  her  own  internal  opportunities  of  exchange ;  it seems  highly  probable,  that  the  landlords  would soon  be  driven  by  necessity  to  adopt  a  system  of either  labor  or  produce  rents,  similar  to  those  which prevail  over  the  large  portion  of  the  globe,  cultivated by  the  other  classes  of  peasant  tenantry.
+Book  I.  body..  consuming  and  distributing  a  large  proportion '^'^'  of  the  annual  produce  of  a  country,  while  it  is  ex-Cottier  tremely  difficult  for  them  to  lay  their  hands  on  very insignificant  sums  in  cash.  Money  rents,  indeed, are  so  very  rarely  paid  by  peasant  cultivators,  that where  they  do  exist  among  them,  we  may  expect  to find  the  power  of  discharging  them  founded  on  peculiar circumstances.  In  the  case  of  Ireland,  it  is  the neighbourhood  of  England,  and  the  connection  between the  two  countries,  which  supports  the  system of  money  rents  paid  by  the  peasantry.  From  all parts  of  Ireland,  the  access,  direct  or  indirect,  to the  English  market,  gives  the  Irish  cultivators means  of  obtaining  cash  for  a  portion  of  their  produce. In  some  districts,  it  even  appears  that  the rents  are  paid  in  money  earnt  by  harvest-work  in
+England ;  and  it  is  repeatedly  stated  in  the  evidence before  the  Emigration  Committee,  that,  were this  resource  to  fail,  the  power  of  paying  rents  would cease  in  these  districts  at  once.  Were  Ireland  placed in  a  remoter  part  of  the  world,  surrounded  by  nations not  more  advanced  than  herself,  and  were  her  cultivators dependent  for  their  means  of  getting  cash on  her  own  internal  opportunities  of  exchange ;  it seems  highly  probable,  that  the  landlords  would soon  be  driven  by  necessity  to  adopt  a  system  of either  labor  or  produce  rents,  similar  to  those  which prevail  over  the  large  portion  of  the  globe,  cultivated by  the  other  classes  of  peasant  tenantry.
 
 Once  established,  however,  the  effects  of  the  prevalence of  cottier  rents  among  a  peasant  population are  important:  some  advantageous,  some  prejudicial.
 
@@ -3350,7 +3493,8 @@ rents   prevail,   no   such   external   causes    exist,   and    ®*^*  '•
 
 the    unchecked     disposition    of    the    people     leads
 
-to  a  multiplication  which  ends  in  wretchedness.  Cottier Cottier  rents,  then,  evidently  differ  for  the  worse in  this  respect  from  serf  and  metayer  rents.  It  is not  meant  of  course  that  serfs  and  metayers  do  not increase  till  their  numhers  and  wants  would  alone place  them  very  much  at  the  mercy  of  the  proprietors, but  the  obvious  interests  of  those  proprietors leads  them  to  refuse  their  assent  to  the  further division  of  the  soil;  and  so  to  withhold  the  means of  settling  more  families,  long  before  the  earth  becomes thronged  with  a  multitudinous  tenantry,  to which  it  can  barely  yield  subsistence.  The  Russian or  Hungarian  noble  wants  no  more  serf  tenants  than are  sufficient  for  the  cultivation  of  his  domain ;  and he  refuses  allotments  of  land  to  any  greater  number, or  perhaps  forbids  them  to  marry.  The  power of  doing  this  has  at  one  time  or  other  existed  as a  legal  right  wherever  labor  rents  have  prevailed.
+to  a  multiplication  which  ends  in  wretchedness.  Cottier
+Cottier  rents,  then,  evidently  differ  for  the  worse in  this  respect  from  serf  and  metayer  rents.  It  is not  meant  of  course  that  serfs  and  metayers  do  not increase  till  their  numhers  and  wants  would  alone place  them  very  much  at  the  mercy  of  the  proprietors, but  the  obvious  interests  of  those  proprietors leads  them  to  refuse  their  assent  to  the  further division  of  the  soil;  and  so  to  withhold  the  means of  settling  more  families,  long  before  the  earth  becomes thronged  with  a  multitudinous  tenantry,  to which  it  can  barely  yield  subsistence.  The  Russian or  Hungarian  noble  wants  no  more  serf  tenants  than are  sufficient  for  the  cultivation  of  his  domain ;  and he  refuses  allotments  of  land  to  any  greater  number, or  perhaps  forbids  them  to  marry.  The  power of  doing  this  has  at  one  time  or  other  existed  as a  legal  right  wherever  labor  rents  have  prevailed.
 The  owner  of  a  domain  cultivated  by  metayers,  has an  interest  in  not  multiplying  his  tenants,  and  the mouths  to  be  fed,  beyond  the  number  necessary  to its  complete  cultivation.  When  he  refuses  to  subdivide the  ground  further,  fresh  families  can  find no  home,  and  the  increase  of  the  aggregate  numbers of  the  people  is  checked.  The  thinness  of  the population  in  ryot  countries  is  ordinarily  caused  by the  vices  and  violence  of  the  government,  and  there is  no  question  that  this  is  what  keeps  so  large  a portion  of  Asia  ill  peopled  or  desolate.  But  when
 cottier   rents   have   established   themselves,   the   in-
 
@@ -3389,7 +3533,8 @@ Even  the  Ryot,  miserable  as  he  ordinarily  is,  and great  as  is  the  di
 Rents.  151
 
 cultivators  when  distressed,  by  forbearance,  and  Book  i. sometimes  by  advances  \  The  interests  of  the  cot-  ""P'  ^' tier  tenant  are  less  obviously  identified  with  those  Cotner of  the  proprietor :  changes  of  tenants,  and  varia-  *^°'*' tions  of  rent,  are  common  occurrences,  and  the  removal of  an  unlucky  adventurer,  and  the  acceptance of  a  more  sanguine  bidder,  are  expedients more  easy  and  palateable  to  the  proprietors,  than  that of  mixing  themselves  up  with  the  risks  and  burthens of  cultivation,  by  advances  to  their  tenants.
-In  the  highlands  of  Scotland,  indeed,  the  chief assisted  his  clan  largely.  They  were  his  kinsmen and  defenders :  bound  to  him  by  ties  of  blood,  and the  guardians  of  his  personal  safety.  The  habits engendered  while  these  feelings  were  fresh,  are  not yet  worn  out.  Lord  Stafford  has  sent  to  Sutherland very  large  supplies  of  food.  The  chief  of the  isle  of  Rumsey  supported  his  people  to  such an  extent,  that  he  has  lately  found  it  worth  while  to expend  very  considerable  sums  in  enabling  them  to emigrate*.  But  the  cottier  merely  as  such,  the Irish  cottier,  for  instance,  has  no  such  hold  on the  sympathies  of  his  landlord,  and  there  can  be no  question  that  of  the  various  classes  of  peasant tenantry,  they  stand  the  most  thoroughly  desolate and  alone  in  the  time  of  calamity :  that  they have  the  least  protection  from  the  ordinary  effects of  disastrous  reverses,  or  of  the  failure  of  their scanty  resources  from  any  other  causes.
+In  the  highlands  of  Scotland,  indeed,  the  chief assisted  his  clan  largely.  They  were  his  kinsmen and  defenders :  bound  to  him  by  ties  of  blood,  and the  guardians  of  his  personal  safety.  The  habits engendered  while  these  feelings  were  fresh,  are  not yet  worn  out.  Lord  Stafford  has  sent  to  Sutherland very  large  supplies  of  food.  The  chief  of the  isle  of  Rumsey  supported  his  people  to  such an  extent,  that  he  has  lately  found  it  worth  while  to expend  very  considerable  sums  in  enabling  them  to emigrate*.  But  the  cottier  merely  as  such,  the
+Irish  cottier,  for  instance,  has  no  such  hold  on the  sympathies  of  his  landlord,  and  there  can  be no  question  that  of  the  various  classes  of  peasant tenantry,  they  stand  the  most  thoroughly  desolate and  alone  in  the  time  of  calamity :  that  they have  the  least  protection  from  the  ordinary  effects of  disastrous  reverses,  or  of  the  failure  of  their scanty  resources  from  any  other  causes.
 
 ^  Aurenzebe's  Instructions  to  his  Collectors. ^  See  Emigration  Report.
 
@@ -3398,7 +3543,8 @@ In  the  highlands  of  Scotland,  indeed,  the  chief assisted  his  clan  larg
 Book  I.
 Chap.  V.
 
-Such  are  tlie  disadvantages  of  this  the  least  extensive system  of  peasant  rents.  The  principal  ad-Cottier  vantage  the  cottier  derives  from  his  form  of  tenure, IS  the  great  facility  with  which,  when  circumstances are  favourable  to  him,  he  changes  altogether  his condition  in  society.  In  serf,  metayer,  or  ryot countries,  extensive  changes  must  take  place  in  the whole  framework  of  society,  before  the  peasants become  capitalists,  and  independent  farmers.  The serf  has  many  stages  to  go  through  before  he  arrives at  this  point,  and  we  have  seen  how  hard  it is  for  him  to  advance  one  step.  The  metayer  too must  become  the  owner  of  the  stock  on  his  farm, and  be  able  to  undertake  to  pay  a  money  rent.
+Such  are  tlie  disadvantages  of  this  the  least  extensive system  of  peasant  rents.  The  principal  ad-
+Cottier  vantage  the  cottier  derives  from  his  form  of  tenure, IS  the  great  facility  with  which,  when  circumstances are  favourable  to  him,  he  changes  altogether  his condition  in  society.  In  serf,  metayer,  or  ryot countries,  extensive  changes  must  take  place  in  the whole  framework  of  society,  before  the  peasants become  capitalists,  and  independent  farmers.  The serf  has  many  stages  to  go  through  before  he  arrives at  this  point,  and  we  have  seen  how  hard  it is  for  him  to  advance  one  step.  The  metayer  too must  become  the  owner  of  the  stock  on  his  farm, and  be  able  to  undertake  to  pay  a  money  rent.
 Both  changes  take  place  slowly  and  with  difficulty, especially  the  last,  the  substitution  of  money  rents, which  supposes  a  considerable  previous  improvement in  the  internal  commerce  of  the  nation,  and  is ordinarily  the  result,  not  the  commencement,  of improvement  in  the  condition  of  the  cultivators.
 But  the  cottier  is  already  the  owner  of  his  own stock,  he  exists  in  a  society  in  which  the  power  of paying  money  rents  is  already  established.  If  he thrives  in  his  occupation,  there  is  nothing  io  prevent his  enlarging  his  holding,  increasing  his  stock, and  becoming  a  capitalist,  and  a  farmer  in  the  proper sense  of  the  word.  It  is  pleasing  to  hear  the  resident Irish  landlords,  who  have  taken  some  pains,  and made  some  sacrifices,  to  improve  the  character  and condition  of  their  tenantry,  bearing  their  testimony to  this  fact,  and  stating  the  rapidity  with  which  some
 of  the  cottiers  have,   under  their  auspices,  acquired
@@ -3447,7 +3593,8 @@ it :  instead  of  the  land  being  entrusted  to  the  hands  cotuer of  mere 
 
 As  it  is  proposed  to  consider  the  present  condition of  both  the  Irish  and  English  poor  at  the end  of  the  work,  when  we  shall  have  the  assistance of  all  the  more  general  principles  we  shall venture  to  unfold,  the  subject  of  cottier  rents  need not  be  farther  pursued  here.  They  have  already been  sufficiently  examined,  to  shew  the  points  in which  they  will  agree  vsdth  or  differ  from  other peasant  rents.
 
-of  Peasant Rents
+of  Peasant
+Rents
 
 156
 
@@ -3596,7 +3743,8 @@ was   first  placed.     Such    are  the  serfs  of  the  east,  Summary
 the  metayers   who  cover  the  west  of   Europe,   and  Rentar*"^
 the  ryots  who  occupy  the  whole  of  Asia.
 
-When  we  look  at  those  countries  in  which  peasant rents  have  at  any  time  prevailed,  and  observe their  actual  condition  with  reference  to  past,  or probable  changes,  those  rents  shew  themselves  in four  unequal  masses.  PVom  the^r*^  division,  they have  already  passed ;  spontaneous  changes,  gradually brought  about,  in  slow  succession,  have  obliterated all  marks  of  the  earlier  and  ruder  forms  of  holding. A  race  of  capitalists  providing  the  stock, advancing  the  wages  of  labor,  and  paying  fixed money  rents,  have  taken  entire  possession  of  the task  of  cultivation,  from  which  the  proprietors  are completely  extricated.  The  portion  of  the  earth's  surface on  which  this  has  taken  place  is  small.  It  comprises England,  the  greater  part  of  Scotland,  a  part of  the  kingdom  of  the  Netherlands,  and  spots  in France,  Italy,  Spain,  and  Germany.  In  another part  of  the  globe,  we  see  the  causes  which  have elsewhere  produced  the  changes  just  referred  to,  still actually  at  work,  but  their  results  yet  incomplete.
+When  we  look  at  those  countries  in  which  peasant rents  have  at  any  time  prevailed,  and  observe their  actual  condition  with  reference  to  past,  or probable  changes,  those  rents  shew  themselves  in four  unequal  masses.  PVom  the^r*^  division,  they have  already  passed ;  spontaneous  changes,  gradually brought  about,  in  slow  succession,  have  obliterated all  marks  of  the  earlier  and  ruder  forms  of  holding. A  race  of  capitalists  providing  the  stock, advancing  the  wages  of  labor,  and  paying  fixed money  rents,  have  taken  entire  possession  of  the task  of  cultivation,  from  which  the  proprietors  are completely  extricated.  The  portion  of  the  earth's  surface on  which  this  has  taken  place  is  small.  It  comprises England,  the  greater  part  of  Scotland,  a  part of  the  kingdom  of  the  Netherlands,  and  spots  in
+France,  Italy,  Spain,  and  Germany.  In  another part  of  the  globe,  we  see  the  causes  which  have elsewhere  produced  the  changes  just  referred  to,  still actually  at  work,  but  their  results  yet  incomplete.
 Without  any  deliberate  purpose  on  the  part  of  any class,  changes  are  quietly  and  silently  taking  place, through  which  the  agricultural  population  are  advancing to  a  position  similar  to  that  of  the  English farmers  and  laborers.  This  process  may  be  observed in  the  west  of  Germany :  there  the  serfs  have  for
 some  ages  been  going  through  a   sluggish   process
 
@@ -3656,7 +3804,8 @@ Yet  in  a  small  division  of  that  larger  portion  very rapid  alterations 
 
 In  the  Eastern  part  of  Europe,  the  people have  never  reached  the  means,  or  even  the  wish,  of elevating  their  condition:  the  mode  of  cultivation and  the  relations  between  the  proprietors  and  their
 
-of  Peasant Rents.
+of  Peasant
+Rents.
 
 168  Rents.
 
@@ -3691,7 +3840,8 @@ To  suppose  a  general  diffusion  of  political  knowledge and  philosophy,  d
 ^^\\    but  can  hardly  afford  any  ground   for  rational  an-
 ticipation.     The  proprietors  of  the  serfs  of  Eastern
 
-o?p^^t  ^"^^P®  ^^^^  made,  it  is  true,  vigorous  efforts,  but tt«nt8.  they  were  stimulated  by  the  intolerable  burthens and  embarrassments  which  the  old  system  brought upon  themselves,  and  nothing  short  of  such  a  stimulus would  make  such  efforts  general.  The Italian  or  Spanish  nobles  shew  no  symptoms  of being  roused  to  take  the  lead  in  altering  the  terms on  which  their  estates  are  used:  even  the  French noblesse,  before  the  revolution,  were  quite  passive under  the  evils  and  losses  which  the  condition  of their  metayer  tenantry  made  common.  The  native princes  of  Asia  are  little  likely  to  be  reformers in  the  agricultural  economy  of  their  country.  We see  how  little  the  Anglo-Indian  government  has effected  in  this  respect.
+o?p^^t  ^"^^P®  ^^^^  made,  it  is  true,  vigorous  efforts,  but tt«nt8.  they  were  stimulated  by  the  intolerable  burthens and  embarrassments  which  the  old  system  brought upon  themselves,  and  nothing  short  of  such  a  stimulus would  make  such  efforts  general.  The
+Italian  or  Spanish  nobles  shew  no  symptoms  of being  roused  to  take  the  lead  in  altering  the  terms on  which  their  estates  are  used:  even  the  French noblesse,  before  the  revolution,  were  quite  passive under  the  evils  and  losses  which  the  condition  of their  metayer  tenantry  made  common.  The  native princes  of  Asia  are  little  likely  to  be  reformers in  the  agricultural  economy  of  their  country.  We see  how  little  the  Anglo-Indian  government  has effected  in  this  respect.
 
 But  if  the  higher  classes  are  little  likely  to display  general  activity  as  reformers,  then,  as  the foundation  of  future  improvements  in  the  circumstances of  the  cultivators  of  a  large  part  of  the world,  there  remain  only  such  alterations  for  the better,  as  may  insensibly  take  place  in  the  condition of  the  lower  classes :  such  benefits  as  they  may win  for  themselves  amidst  the  silent  lapse  of  time and  every  day  events.
 
@@ -3753,7 +3903,8 @@ Book  I.    ^f  ^|^g   mctayers   into  small  proprietors,   are  not  to
 
 '__'  be   counted  on   in   the   ordinary    course   of   human
 
-Summary  affairs ;  and  when  once  either  the  exactions  of Rents.  landlords,  or  of  the  state,  or  indeed  any  other circumstances,  have  reduced  a  peasant  tenantry  to penury,  the  same  difficulty  constantly  opposes  itself to  the  commencement  of  improvement.  No  one  is willing  to  make,  no  one  ordinarily  thinks  of  making, a  direct  sacrifice  of  revenue,  for  the  purpose  of  augmenting their  actual  means ;  and  nothing  short  of that  will  enable  them  to  start.  In  India,  the  Anglo-Indian government  have  been  creditably  ready to  give  more  security  and  more  civil  rights  to  their Indian  subjects  than  they  before  enjoyed;  but when  it  became  a  question  of  direct  sacrifice  of  revenue, notwithstanding  the  clearest  conviction  in their  own  minds,  that  the  population  would  be  increased, cultivation  improved,  and  the  wealth  and resources  of  their  territories  rapidly  multiplied,  still the  exigencies  of  the  government  would  not  permit them  to  remit  the  actual  rents  to  the  amount  of 25  per  cent.,  or  15  per  cent.,  even  to  ensure  all  these confessed  ulterior  advantages;  and  therefore  they  concluded that  the  state  of  cultivation,  and  the  poverty of  the  tenantry  must  continue  as  they  were\
+Summary  affairs ;  and  when  once  either  the  exactions  of Rents.  landlords,  or  of  the  state,  or  indeed  any  other circumstances,  have  reduced  a  peasant  tenantry  to penury,  the  same  difficulty  constantly  opposes  itself to  the  commencement  of  improvement.  No  one  is willing  to  make,  no  one  ordinarily  thinks  of  making, a  direct  sacrifice  of  revenue,  for  the  purpose  of  augmenting their  actual  means ;  and  nothing  short  of that  will  enable  them  to  start.  In  India,  the  Anglo-Indian government  have  been  creditably  ready to  give  more  security  and  more  civil  rights  to  their
+Indian  subjects  than  they  before  enjoyed;  but when  it  became  a  question  of  direct  sacrifice  of  revenue, notwithstanding  the  clearest  conviction  in their  own  minds,  that  the  population  would  be  increased, cultivation  improved,  and  the  wealth  and resources  of  their  territories  rapidly  multiplied,  still the  exigencies  of  the  government  would  not  permit them  to  remit  the  actual  rents  to  the  amount  of 25  per  cent.,  or  15  per  cent.,  even  to  ensure  all  these confessed  ulterior  advantages;  and  therefore  they  concluded that  the  state  of  cultivation,  and  the  poverty of  the  tenantry  must  continue  as  they  were\
 
 From  the  same  causes,  the  posterity  of  the emancipated  serfs  of  eastern  Europe  are  shut  out  from the  possibility  of  forming  a  body  of  capitalist  tenants, fitted  to  take  charge  of  the  cultivation  of  the  domains
 of  the  proprietors.    Personal  freedom,  hereditary  pos-
@@ -3795,7 +3946,8 @@ Rents.  177
 of  future  dominion,  over   too   many   wide   districts    ^°°^ ';
 of  the  earth.  [_*
 
-We  may  observe  on  some  small  spots,  of  which  Summary England  is  one,  the  effects  of  a  different  system.  Rents.
+We  may  observe  on  some  small  spots,  of  which  Summary
+England  is  one,  the  effects  of  a  different  system.  Rents.
 Agriculture  is  further  advanced  towards  perfection, and  hence  arises  a  capacity  of  supporting  much  more numerous  non-agricultural  classes,  which  afford abundant  and  excellent  materials  for  a  balanced form  of  government;  hence  too,  intellect,  knowledge, leisure,  and  all  the  indications  and  elements of  high  civilization  multiplied  and  concentrated.
 Were  the  whole  of  the  earth's  surface  cultivated with  like  efficiency,  how  different  would  be  the aggregate  of  the  commercial  means,  political  institutions, the  intellect  and  civilization  of  the  inhabitants of  our  planet!
 
@@ -3848,8 +4000,10 @@ paid.     The  landlords,   as   such,  do   not  begin  to
 share  in  the  produce  of  the  soil  until  it  becomes necessary  to  cultivate  lands  of  an  inferior  degree
 of  fertility,   or   to   apply   capital   to   the  superior
 lands  with  a  diminishing  return.     Whenever  this
-is  the  case,  rent  begins  to  be  paid;  and  it  continues to  increase  according  as  cultivation  is  ex-"  tended  over  poorer  soils ;  and  diminishes  according as  those  poorer  soils  are  thrown  out  of  cultivation"."
-An  increase  of  rent  is  not,  therefore,  as  is  very generally  supposed,  occasioned  by  improvements  in "  agriculture,  or  by  an  increase  in  the  fertility  of
+is  the  case,  rent  begins  to  be  paid;  and  it  continues to  increase  according  as  cultivation  is  ex-
+"  tended  over  poorer  soils ;  and  diminishes  according as  those  poorer  soils  are  thrown  out  of  cultivation"."
+An  increase  of  rent  is  not,  therefore,  as  is  very generally  supposed,  occasioned  by  improvements  in
+"  agriculture,  or  by  an  increase  in  the  fertility  of
 "the   soil.     It   results   entirely  from  the   necessity
 "  of  resorting,   as  population   increases,   to   soils   of
 "  a  decreasing  degree  of  fertility.     Rent  varies  in
@@ -3858,7 +4012,8 @@ An  increase  of  rent  is  not,  therefore,  as  is  very generally  supposed, 
 "  ployed   in   cultivation,  that  is,   it  increases  when
 "  the    profits   of  agricultural  labor  diminish^    and
 *^ diminishes  when    they  increase^''    "The  rise   of
-"  rent  is  always  the  effect  of  the  increasing  wealth "  of  the  country,  and  of  the  difficulty  of  providing
+"  rent  is  always  the  effect  of  the  increasing  wealth
+"  of  the  country,  and  of  the  difficulty  of  providing
 
 '  MaccuUoch's  Principles  of  Political  Economy,  p.  3^7. «  Ibid.  p.  282.  3  Ibid.  p.  269.
 
@@ -3866,8 +4021,34 @@ M2
 
 180  Rmts.
 
-Book  I.  "  for  its  augmented  population.  It  is  a  symptom, °"P'^'  "but  it  is  never  a  cause  of  wealth\"  ''Nothing Summary  "  cau  raise  rent,  but  a  demand  for  new  land  of  an RentT"*"'  "  inferior  quality,  or  some  cause,  which  shall  occa-"  sion  an  alteration  in  the  relative  fertility  of  the "land  already  under  cultivation*."  "The  interest "  of  the  landlord  is  always  opposed  to  that  of  the "consumer  and  manufacturer^."  "The  dealings  be-"  tween  the  landlord  and  the  public  are  not  like "  dealings  in  trade,  whereby  both  the  seller  and  the "buyer  may  equally  be  said  to  gain,  but  the  loss "  is  wholly  on  one  side,  and  the  gain  wholly  on  the "other*."  "Rent  then  is  a  creation  of  value,  but "  not  a  creation  of  wealth ;  it  adds  nothing  to  the "resources  of  a  country,  it  does  not  enable  it  to "maintain  fleets  and  armies;  for  the  country  would "have  a  greater  disposeable  fund  if  its  lands  were "  of  a  better  quality,  and  it  could  employ  the  same "  capital  without  generating  a  rent.  It  must  then "be  admitted,  that  Mr.  Sismondi  and  Mr.  Bu-"  chanan,  for  both  their  opinions  were  substantially "  the  same,  were  correct,  when  they  considered  rent "  as  a  value  purely  nominal,  and  as  forming  no  ad-"  dition  to  the  national  wealth,  but  merely  as  a  trans-"  fer  of  value,  advantageous  only  to  the  landlords, "and  proportionably  injurious  to  the  consumer*."
-The  utter  fallacy  of  these  opinions,  when  applied to  any  class  of  peasant  rents,  has  been  shewn  sepa-
+Book  I.  "  for  its  augmented  population.  It  is  a  symptom,
+°"P'^'  "but  it  is  never  a  cause  of  wealth\"  ''Nothing
+Summary  "  cau  raise  rent,  but  a  demand  for  new  land  of  an
+RentT"*"'  "  inferior  quality,  or  some  cause,  which  shall  occa-
+"  sion  an  alteration  in  the  relative  fertility  of  the
+"land  already  under  cultivation*."  "The  interest
+"  of  the  landlord  is  always  opposed  to  that  of  the
+"consumer  and  manufacturer^."  "The  dealings  be-
+"  tween  the  landlord  and  the  public  are  not  like
+"  dealings  in  trade,  whereby  both  the  seller  and  the
+"buyer  may  equally  be  said  to  gain,  but  the  loss
+"  is  wholly  on  one  side,  and  the  gain  wholly  on  the
+"other*."  "Rent  then  is  a  creation  of  value,  but
+"  not  a  creation  of  wealth ;  it  adds  nothing  to  the
+"resources  of  a  country,  it  does  not  enable  it  to
+"maintain  fleets  and  armies;  for  the  country  would
+"have  a  greater  disposeable  fund  if  its  lands  were
+"  of  a  better  quality,  and  it  could  employ  the  same
+"  capital  without  generating  a  rent.  It  must  then
+"be  admitted,  that  Mr.  Sismondi  and  Mr.  Bu-
+"  chanan,  for  both  their  opinions  were  substantially
+"  the  same,  were  correct,  when  they  considered  rent
+"  as  a  value  purely  nominal,  and  as  forming  no  ad-
+"  dition  to  the  national  wealth,  but  merely  as  a  trans-
+"  fer  of  value,  advantageous  only  to  the  landlords,
+"and  proportionably  injurious  to  the  consumer*."
+The  utter  fallacy  of  these  opinions,  when  applied
+to  any  class  of  peasant  rents,  has  been  shewn  sepa-
 
 *  Ricardo's  Political  Economy,  2nd  Edit.  p.  62.
 
@@ -3937,7 +4118,8 @@ field  of  investigation  than  those  which  we  have  left.
 
 We  have  no  longer  to  consider  rents  as  mainly  Fiji's!" determining  by  their  forms  and  their  results  the destinies  of  nations.  Those  now  before  us  can  only exist  when  the  most  important  relations  of  the  different classes  of  society  have  ceased  to  originate  in the  ownership  and  occupation  of  the  soil.  When a  race  of  capitalists  have  made  their  appearance, to  take  charge  of  the  varied  industry  of  a  population, and  advance  from  their  own  funds  the  wages of  its  labor,  property  in  land,  and  the  forms  of tenancy  it  may  give  birth  to,  no  longer  influence in  the  first  degree,  either  the  springs  of  government, or  the  constituent  elements  of  society.  The composition  of  the  community  becomes  more  complicated, other  interests  and  other  sources  of  power mingle  their  forces  to  determine  the  character  and condition  of  a  people,  and  affect  the  detail  of  all their  multiplied  connexions.  Even  in  this  state  of things,  however,  that  cannot  be  other  than  an  important attempt,  which  seeks  to  discover  the  manner in  which  the  revenues  of  the  landed  class  swell and  enlarge  themselves  with  the  progress  of  the community,  so  as  to  preserve  some  proportion  with the  growing  wealth  of  the  body  of  the  people.
 
-Fanners' Rents.
+Fanners'
+Rents.
 
 186  Rents.
 
@@ -3955,7 +4137,8 @@ ferent  mode  of  managing  agriculture,  and  the  effect  ^^"*^  .. of  this  
 
 After  a  certain  progress  in  civilization  and  wealth,
 
-the  wages  of  the  laboring  class  consist  no  longer  of  r^Z!"" a  revenue  which  they  themselves  extract  from  the earth ;  food  accumulates  in  the  hands  of  capitalists (or  persons  using  their  accumulated  stock  to  make a  profit  from  it)  in  sufficient  quantities  to  enable them  to  advance  the  laborer  his  maintenance  during the  progress  of  his  various  tasks ;  they  receive  the produce  of  those  tasks  when  completed,  and  the great  essential  step  has  then  been  taken,  which  confers on  a  dass  of  men  distinct  from  both  landlords and  laborers,  the  management  of  the  national  industry.
+the  wages  of  the  laboring  class  consist  no  longer  of  r^Z!"" a  revenue  which  they  themselves  extract  from  the earth ;  food  accumulates  in  the  hands  of  capitalists
+(or  persons  using  their  accumulated  stock  to  make a  profit  from  it)  in  sufficient  quantities  to  enable them  to  advance  the  laborer  his  maintenance  during the  progress  of  his  various  tasks ;  they  receive  the produce  of  those  tasks  when  completed,  and  the great  essential  step  has  then  been  taken,  which  confers on  a  dass  of  men  distinct  from  both  landlords and  laborers,  the  management  of  the  national  industry.
 
 This  change  usually  begins  with  the  non-agricultural classes ;  it  is  the  artizans  and  the  handicraftsmen who  first  range  themselves  under  the management  of  capitalists ;  and  to  this  point  most nations,  which  have  any  pretensions  to  civilization, have  advanced.  The  case  is  different  with  the  cultivators. Among  some  of  the  most  polished  people of  the  globe,  and  over  the  greater  part  of  its  surface, the  agricultural  laborers  are  themselves  the managers  of  agriculture :  their  wages,  as  we  have seen,  never  subsist  in  any  other  character  than  that of  a  revenue  of  their  own,  and  they  exert  and  direct their  labor  at  their  own  discretion.
 
@@ -3991,7 +4174,8 @@ on  the  contract  made  with  the  proprietor.  *^\^^^  J"'
 
 When  the   engagement  of  the   laborer  is   with
 
-a  capitalist,  this  dependance  on  the  landlord  is  dis-  J^^^s*^" solved,  and  the  amount  of  his  wages  is  determined by  other  causes.  These  we  shall  hereafter  trace ;  but the  termination  of  the  influence  of  rents  on  wages, is  an  era  in  the  progress  of  both,  too  marked  to be  passed  in  silence.  It  is  this  circumstance  which mainly  distinguishes  the  agricultural  laborers  of England  from  those  of  the  rest  of  the  world.  For if  we  except  Holland  and  the  Netherlands,  England is  the  only  country  in  which  the  system  of rents  we  are  about  to  examine,  prevails  exclusively, or  even  principally.
+a  capitalist,  this  dependance  on  the  landlord  is  dis-  J^^^s*^" solved,  and  the  amount  of  his  wages  is  determined by  other  causes.  These  we  shall  hereafter  trace ;  but the  termination  of  the  influence  of  rents  on  wages, is  an  era  in  the  progress  of  both,  too  marked  to be  passed  in  silence.  It  is  this  circumstance  which mainly  distinguishes  the  agricultural  laborers  of
+England  from  those  of  the  rest  of  the  world.  For if  we  except  Holland  and  the  Netherlands,  England is  the  only  country  in  which  the  system  of rents  we  are  about  to  examine,  prevails  exclusively, or  even  principally.
 
 SECTION    II.
 
@@ -4067,7 +4251,8 @@ will  represent  the  real  position  of  the  soils  cultivated
 in  such  extensive  countries.  In  the  progress  of  num-  J"amers'°^ bers,  of  wealth  and  knowledge,  let  us  suppose  a  rude  ^^^^^' and  unskilful  mode  of  cultivation  gradually  giving place  to  a  better;  and  additional  capital  and  labor accumulating  for  the  more  complete  culture  of  every class  of  soil :  and  then  let  us  observe  what  would  be the  necessary  effects  upon  rents  (or  surplus  profits)  of this  general  accumulation  of  capital,  in  the  cultivation of  soils  of  unequal  goodness.
 
 Let  A  have  been  formerly  cultivated  with  £lOO. yielding  annually  £llO.,  £lO.  being  the  ordinary profits  on  stock  :  and  B  with  £100.  yielding  £115. : and  Cwith  £100.  yielding  £120-:  and  so  on  to  Z.
-As  all  above  £110.  on  each  would  be  surplus  profits., or  rent,  the  rent  of  B  would  be  £5.,  and  that  of  C £lO.,  &c.  &c.  In  some  indefinite  time  let  each  of these  qualities  of  soil  be  cultivated  with  a  capital  of £200.,  and  their  relative  fertility  remaining  as  before, let  their  produce  be  proportionably  increased,  A  will produce  £220.,  ^£230.,  C£240.  All  above  £220. on  each  will  now  be  surplus  profits,  or  rent.  The rent  of -B,  therefore,  will  have  become  £lO.,  that  of C  £20.  That  is>  the  rent  of  each  will  have  doubled.  It is  in  this  manner  that  the  increasing  amount  of  capital employed  on  the  land  of  an  improving  country  necessarily elevates  rents  (or  the  surplus  profits)  on all  the  better  soils;  and  this  quite  independently of  alterations,  either  in  the  relative  fertility  of  the soils  cultivated,  or  in  the  amount  of  produce  obtained
+As  all  above  £110.  on  each  would  be  surplus  profits., or  rent,  the  rent  of  B  would  be  £5.,  and  that  of  C £lO.,  &c.  &c.  In  some  indefinite  time  let  each  of these  qualities  of  soil  be  cultivated  with  a  capital  of £200.,  and  their  relative  fertility  remaining  as  before, let  their  produce  be  proportionably  increased,  A  will produce  £220.,  ^£230.,  C£240.  All  above  £220. on  each  will  now  be  surplus  profits,  or  rent.  The rent  of -B,  therefore,  will  have  become  £lO.,  that  of
+C  £20.  That  is>  the  rent  of  each  will  have  doubled.  It is  in  this  manner  that  the  increasing  amount  of  capital employed  on  the  land  of  an  improving  country  necessarily elevates  rents  (or  the  surplus  profits)  on all  the  better  soils;  and  this  quite  independently of  alterations,  either  in  the  relative  fertility  of  the soils  cultivated,  or  in  the  amount  of  produce  obtained
 
 N
 
@@ -4182,7 +4367,18 @@ gress of  the  art  of  cultivation.
 Mr.  Ricardo's  views  of  the  necessary  decrease  in the  return  to  every  successive  portion  of  the  capital and  labor  bestowed  on  the  same  land,  are  put  very distinctly  and  forcibly  by  Mr.  Mill,  whose  work,  in many  of  its  parts,  is  a  condensed  exposition  of  Mr.
 Ricardo's  opinions.
 
-"  A  piece  of  land,'^  Mr.  Mill  says,  in  the  commencement of  his  Section  on  rent\  "  may  be  capable "  of  yielding  annually  10  quarters  of  corn,  or  twice "  10,  or  3  times  10.  It  yields,  however,  the  first  10, "with  a  certain  quantity  of  labor,  the  second  10  not "  without  a  greater,  the  third  10  with  a  greater  still, and  so  on ;  every  additional  10  requiring  to  its production  a  greater  cost  than  the  10  which  pre-"  ceded  it.  This  is  well  known  to  be  the  law,  ac-"  cording  to  which,  hy  a  greater  expenditure  of "  capital,  a  greater  produce  is  obtained,  from  the *'  same  portion  of  land'^
+"  A  piece  of  land,'^  Mr.  Mill  says,  in  the  com-
+mencement of  his  Section  on  rent\  "  may  be  capable
+"  of  yielding  annually  10  quarters  of  corn,  or  twice
+"  10,  or  3  times  10.  It  yields,  however,  the  first  10,
+"with  a  certain  quantity  of  labor,  the  second  10  not
+"  without  a  greater,  the  third  10  with  a  greater  still,
+and  so  on ;  every  additional  10  requiring  to  its
+production  a  greater  cost  than  the  10  which  pre-
+"  ceded  it.  This  is  well  known  to  be  the  law,  ac-
+"  cording  to  which,  hy  a  greater  expenditure  of
+"  capital,  a  greater  produce  is  obtained,  from  the
+*'  same  portion  of  land'^
 
 The  law  thus  unhesitatingly  described  by  Mr.
 Mill,  and  as  unhesitatingly  reasoned  upon  by  Mr.  Ricardo  and  all  his  followers,  as  the  sole  basis  of  their theory  of  rent,  is  one,  the  existence  of  which  it  re-
@@ -4205,7 +4401,9 @@ the  declension  of  the  powers  of  agriculture.  Farmers'"^
 
 The  average  corn  produce  of  England  at  one  time  ^™'®' did  not  exceed  12  bushels  per  acre;  it  is  now  about double.  Are  we  to  believe  that  there  is  a  law  of nature,  which  makes  it  inevitable  that  the  cost  of getting  24  bushels  from  one  acre  is  really  more  than the  cost  of  getting  the  same  quantity  from  two  ?
 
-Very  obvious  considerations  point,  surely,  to  an opposite  conclusion.  The  more  contracted  space  in which  the  operations  of  the  husbandry,  which  produces the  24  bushels,  are  now  carried  on,  must  give some  advantages^  and  save  some  expense ;  the  fencing, draining,  seed,  harvest  work,  and  even  tillage  to some  extent,  must  surely  be  less  when  confined  to  an acre,  than  when  spread  over  two.  The  ancient  agriculturists were  certainly  of  this  opinion,  as  I  believe the  moderns  are.  "  Nee  dubium,"  says  Columella, "  quin  minus  rcddat  laxus  ager  non  recte  cultus "  quam  angustus  eximie^r
+Very  obvious  considerations  point,  surely,  to  an opposite  conclusion.  The  more  contracted  space  in which  the  operations  of  the  husbandry,  which  produces the  24  bushels,  are  now  carried  on,  must  give some  advantages^  and  save  some  expense ;  the  fencing, draining,  seed,  harvest  work,  and  even  tillage  to some  extent,  must  surely  be  less  when  confined  to  an acre,  than  when  spread  over  two.  The  ancient  agriculturists were  certainly  of  this  opinion,  as  I  believe the  moderns  are.  "  Nee  dubium,"  says  Columella,
+"  quin  minus  rcddat  laxus  ager  non  recte  cultus
+"  quam  angustus  eximie^r
 
 That  there  is  a  certain  point,  beyond  which  human labor  cannot  be  employed  upon  a  limited  spot of  ground,  without  a  diminished  return  to  its  exertions, must  be  admitted  at  once.  But  in  the  progress of  those  improvements  in  the  art  of  cultivation, by  which  its  most  profitable  amovmt  of  produce  is approached,  it  may  be  very  possible,  that  every  successive portion  of  the  capital  and  labor  concentrated
 
@@ -4240,19 +4438,24 @@ tivation,  to  force  the  powers  of  the  soil.  ivmera  "'^
 
 The  measures  this  has  ordinarily  led  to,  have  been  ^"^^• the  breaking  up  the  whole,  or  a  portion  of  the  pasture land,  covering  the  fallows  and  leys  with  roots, artificial  grasses,  and  various  green  crops ;  feeding an  increased  number  of  cattle,  with  the  produce  of ploughed  ground,  producing  thus  more  animal  manure, keeping  the  powers  of  the  earth  in  more  constant and  vigorous  action,  and  obtaining  thus  from every  part  of  the  farm  a  more  abundant  produce.
 
-While  these  changes  are  in  progress,  much  more capital  and  labor  must  be  bestowed  upon  the  cultivation of  1000  acres.  Now  how  does  the  fundamental proposition  in  the  theory  of  rent,  promulgated  by Messrs.  Ricardo,  Mill  and  Macculloch,  apply  to  the state  of  things  here  described  ?
+While  these  changes  are  in  progress,  much  more capital  and  labor  must  be  bestowed  upon  the  cultivation of  1000  acres.  Now  how  does  the  fundamental proposition  in  the  theory  of  rent,  promulgated  by
+Messrs.  Ricardo,  Mill  and  Macculloch,  apply  to  the state  of  things  here  described  ?
 
 As  the  national  agriculture  thus  becomes  in  the progress  of  ages  more  complete  and  scientific,  may not  the  increased  labor  and  capital  used  be  requited at  least  as  amply  as  the  smaller  quantity  before  employed, under  a  more  ignorant  or  indolent  system.
 Must  every  additional  10  bushels  of  corn  necessarily be  obtained  by  a  larger  comparative  outlay  ?  Is  there really  a  law  of  nature  which  makes  this  result  inevitable? Surely  it  is  neither  impossible  nor  improbable, that  the  earth,  under  an  improving  system of  husbandry,  may  disclose  powers  of  rewarding  as bountifully  the  skilful  and  efficient  industry  bestowed upon  her,  as  she  did  the  languid  and  ignorant  ope-
 
-Increase  of Fanners'
+Increase  of
+Fanners'
 
 202  Rents.
 
-Book  I.  rations  of  a  less  laborious  cultivation.  There  is  an Sea.  2"  indefinite  point,  no  doubt,  beyond  which  agricultural production  cannot  be  forced  without  a  loss ;  but  we must  not,  therefore,  conclude,  that  man  with  increas-Rents.  jjjg  knowledge  and  means,  cannot  advance  from  his rudest  essays  towards  this  indefinite  point,  without sustaining  at  each  step  a  loss  of  productive  power, and  that  he  who  extracts  40  bushels  of  wheat  from an  acre  of  ground,  is  necessarily  worse  paid  than  he who  extracts  30 ;  and  he  who  extracts  30,  worse  than he  who  extracts  10.  The  stature  of  man  is  limited : there  is  a  point  beyond  which  we  know  that  it  would be  idle  to  expect  that  a  human  being  should  increase in  height,  without  decreasing  in  strength  and  energy.
+Book  I.  rations  of  a  less  laborious  cultivation.  There  is  an Sea.  2"  indefinite  point,  no  doubt,  beyond  which  agricultural production  cannot  be  forced  without  a  loss ;  but  we must  not,  therefore,  conclude,  that  man  with  increas-
+Rents.  jjjg  knowledge  and  means,  cannot  advance  from  his rudest  essays  towards  this  indefinite  point,  without sustaining  at  each  step  a  loss  of  productive  power, and  that  he  who  extracts  40  bushels  of  wheat  from an  acre  of  ground,  is  necessarily  worse  paid  than  he who  extracts  30 ;  and  he  who  extracts  30,  worse  than he  who  extracts  10.  The  stature  of  man  is  limited : there  is  a  point  beyond  which  we  know  that  it  would be  idle  to  expect  that  a  human  being  should  increase in  height,  without  decreasing  in  strength  and  energy.
 If  we  were  to  argue,  thence,  that  every  inch  added  to a  young  person's  stature  in  his  progress  to  maturity must  be  followed  by  increasing  debility,  we should  argue  very  ill:  but  not  worse  surely  than those,  who  having  observed  that  in  the  culture  of the  earth  there  is  a  point  beyond  which  fresh  labor bestowed  must  produce  feebler  results ;  lay  it  down as  a  law  of  nature,  that  no  additional  labor  can  at any  time  be  bestowed  upon  the  earth,  without  a return,  less  in  proportion,  than  that  yielded  to  the labor  before  applied.
 
-We  may  reject,  therefore,  as  fanciful,  the  doctrine of  Mr.  Ricardo  and  his  school,  when  they would  teach  us,  that  "  with  every  increased  por-"  tion  of  capital  employed  upon  the  land  there "  will  be  a  decreased  rate  of  production."  And we  may  proceed  to  consider  those  positions  in  which
+We  may  reject,  therefore,  as  fanciful,  the  doctrine of  Mr.  Ricardo  and  his  school,  when  they would  teach  us,  that  "  with  every  increased  por-
+"  tion  of  capital  employed  upon  the  land  there
+"  will  be  a  decreased  rate  of  production."  And we  may  proceed  to  consider  those  positions  in  which
 they   maintain,   that    even    supposing    them   wrong
 
 Rents.  203
@@ -4266,9 +4469,15 @@ sibly  proceed  from  such  a  cause.  Farmers"^
 
 These  opinions  are  embodied  in  the  following  ^^"'^• passages  : — "  If  capital  could  be  indefinitely  employed "  without  a  diminished  return  on  the  old  land,  there
 *  could  be  no  rise  of  rent,  for  rent  invariahly  pro-
-"  ceeds  from  the  employment  of  an  additional  quan-"  tity  of  labor,  with  a  proportionally  less  return  \"
+"  ceeds  from  the  employment  of  an  additional  quan-
+"  tity  of  labor,  with  a  proportionally  less  return  \"
 
-The  truth  of  the  last  of  these  tv^o  propositions depends  evidently  upon  that  of  the  first,  of  which  we shall  presently  see  the  value.  Mr.  Ricardo  afterwards states  that  *'  Improvements  in  agriculture,  and "  in  the  division  of  labor  are  common  to  all  land, "  they  increase  the  absolute  quantity  of  raw  produce *'  obtained  from  each,  but  do  not  much  disturb  the *'  relative  proportions  which  before  existed  between "  them."  And  thence  he  argues  that  such  improvements will  not  raise  rents,  because  "  Nothing  can "  raise  rent,  but  a  demand  for  new  land  of  an  inferior "  quality,  or  some  cause  which  shall  occasion  an "  alteration  in  the  relative  fertility  of  the  land  al-"  ready  under  cultivation"."  To  try  the  soundness  of these  positions,  let  us  take  a  case  where  all  the  circumstances of  which  they  affect  to  state  the  effects concur,  that  is, — Where  more  capital  is  employed upon  the  land  without  a  diminished  return,  and where  this  additional  capital,  increasing  the  absolute quantity  of  raw  produce  obtained  from  each  gradation
+The  truth  of  the  last  of  these  tv^o  propositions depends  evidently  upon  that  of  the  first,  of  which  we shall  presently  see  the  value.  Mr.  Ricardo  afterwards states  that  *'  Improvements  in  agriculture,  and
+"  in  the  division  of  labor  are  common  to  all  land,
+"  they  increase  the  absolute  quantity  of  raw  produce *'  obtained  from  each,  but  do  not  much  disturb  the *'  relative  proportions  which  before  existed  between
+"  them."  And  thence  he  argues  that  such  improvements will  not  raise  rents,  because  "  Nothing  can
+"  raise  rent,  but  a  demand  for  new  land  of  an  inferior "  quality,  or  some  cause  which  shall  occasion  an
+"  alteration  in  the  relative  fertility  of  the  land  al-"  ready  under  cultivation"."  To  try  the  soundness  of these  positions,  let  us  take  a  case  where  all  the  circumstances of  which  they  affect  to  state  the  effects concur,  that  is, — Where  more  capital  is  employed upon  the  land  without  a  diminished  return,  and where  this  additional  capital,  increasing  the  absolute quantity  of  raw  produce  obtained  from  each  gradation
 
 *  Ricardo,  2nd  edit.  p.  55.  ^  Ibid.  2nd  edit.  pp.  518,  51.9.
 
@@ -4287,7 +4496,8 @@ A  B  a  D
 
 £110.     £115.     £120.     £130.
 
-All  above  £110  in  each,  will  be  surplus  profits,  or rent,  of  which  rent  B  will  pay  £5,,  C£lO.,  and D  £20.  Next  let  the  capital  employed  on  each  be doubled,  without  a  diminished  return,  and  without disturbing  the  proportion  between  the  produce  of each,  or  altering  their  relative  fertility,  their  produce will  be  as  follows :
+All  above  £110  in  each,  will  be  surplus  profits,  or rent,  of  which  rent  B  will  pay  £5,,  C£lO.,  and
+D  £20.  Next  let  the  capital  employed  on  each  be doubled,  without  a  diminished  return,  and  without disturbing  the  proportion  between  the  produce  of each,  or  altering  their  relative  fertility,  their  produce will  be  as  follows :
 
 A  B  c  D
 
@@ -4325,7 +4535,10 @@ Se«!  2'    ^"V  cause,  why   rents   ever  existed  at  all.     It  was
 
 not  unnatural,   therefore,   that  he    should   conclude,
 
-ISm'"^  that  an  alteration  in  their  relative  fertility  was ^"'*-  the  sole  cause  of  every  variation  of  rents :  but  even admitting  for  a  moment  the  correctness  of  these premises,  this  conclusion  would  be  fallacious.  If we  suppose  the  existence  of  a  gradation  of  soils  to be  (what  it  most  certainly  is  not)  the  sole  cause  of the  payment  of  rents,  it  would  still  be  untrue,  that "  nothing  can  raise  rents  but  some  cause  which  shall "  occasion  an  alteration  in  the  relative  fertility  of  the "  lands  cultivated."  If  we  take  it  for  granted  with Mr.  Ricardo,  that  a  difference  in  the  natural  fertility of  soils  is  the  sole  origin  of  rent ;  still  it  is  the  absolute difference  of  their  products  which  must  always determine  the  amount  of  the  rents  paid  at  any  given time,  and  this  difference,  and  consequently  the amount  of  rents  may  be  increased  indefinitely,  while the  proportion  between  the  several  products  of  all the  soils  cultivated  to  equal  quantities  of  capital, that  is,  while  their  relative  fertility,  remains  unaltered.
+ISm'"^  that  an  alteration  in  their  relative  fertility  was ^"'*-  the  sole  cause  of  every  variation  of  rents :  but  even admitting  for  a  moment  the  correctness  of  these premises,  this  conclusion  would  be  fallacious.  If we  suppose  the  existence  of  a  gradation  of  soils  to be  (what  it  most  certainly  is  not)  the  sole  cause  of the  payment  of  rents,  it  would  still  be  untrue,  that
+"  nothing  can  raise  rents  but  some  cause  which  shall
+"  occasion  an  alteration  in  the  relative  fertility  of  the "  lands  cultivated."  If  we  take  it  for  granted  with
+Mr.  Ricardo,  that  a  difference  in  the  natural  fertility of  soils  is  the  sole  origin  of  rent ;  still  it  is  the  absolute difference  of  their  products  which  must  always determine  the  amount  of  the  rents  paid  at  any  given time,  and  this  difference,  and  consequently  the amount  of  rents  may  be  increased  indefinitely,  while the  proportion  between  the  several  products  of  all the  soils  cultivated  to  equal  quantities  of  capital, that  is,  while  their  relative  fertility,  remains  unaltered.
 
 If  abstract  numbers,  bearing  a  certain  proportion to  each  other,  are  multiplied  by  the  same  number, we  know  that  though  the  proportion  borne  by  the products  to  each  other,  will  be  the  same  as  those  of the  original  numbers ;  yet  the  difference  between the  amounts  of  the  several  products,  will  increase at  each  step  of  the  process.  If  10,  15,  20,  be  multiplied by  2  or  4,  and  become  20,  30,  40,  or  40,  60, 80,  their  relative  proportions  will  not  be  disturbed  :
 
@@ -4400,9 +4613,27 @@ Farmers'
 
 Rents.
 
-lead  to  a  decrease  of  rents'.  "If"  he  says,  "a '  million  of  quarters  of  corn,  be  necessary  for  the '  support  of  a  given  population,  and  it  be  raised '  on  land  of  the  qualities  of  1,2,  3,  and  if  an  im-'  provement  be  afterwards  discovered,  by  which  it '  can  be  raised  on  No.  1  and  2,  without  employing '  No.  3,  it  is  evident  that  the  immediate  effect  must '  be  a  fall  of  rent:  for  No.  2,  instead  of  No.  3,  will '  then  be  cultivated  without  paying  any  rent :  and '  the  rent  of  No.  1,  instead  of  being  the  difference 'between  the  produce  of  No.  3  and  No.  1,  will  be '  the  difference  only  betw^een  No.  2  and  No.  1. '  With  the  same  populatio?i  and  no  more  there  can '  be  no  demand  for  any  additional  quantity  of  corn  ; '  the  capital  and  labor  employed  on  No.  3  will  be
+lead  to  a  decrease  of  rents'.  "If"  he  says,  "a
+'  million  of  quarters  of  corn,  be  necessary  for  the
+'  support  of  a  given  population,  and  it  be  raised
+'  on  land  of  the  qualities  of  1,2,  3,  and  if  an  im-
+'  provement  be  afterwards  discovered,  by  which  it
+'  can  be  raised  on  No.  1  and  2,  without  employing
+'  No.  3,  it  is  evident  that  the  immediate  effect  must
+'  be  a  fall  of  rent:  for  No.  2,  instead  of  No.  3,  will
+'  then  be  cultivated  without  paying  any  rent :  and
+'  the  rent  of  No.  1,  instead  of  being  the  difference
+'between  the  produce  of  No.  3  and  No.  1,  will  be
+'  the  difference  only  betw^een  No.  2  and  No.  1.
+'  With  the  same  populatio?i  and  no  more  there  can
+'  be  no  demand  for  any  additional  quantity  of  corn  ;
+'  the  capital  and  labor  employed  on  No.  3  will  be
 *  devoted  to  the  production  of  other  commodities
-'  desirable  to  the  community,  and  can  have  no  effect '  in  raising  rent,  imless  the  raw  material  from  which '  they  are  made  cannot  be  obtained  without  employ-'  ing  capital  less  advantageously  on  the  land,  in '  which  case  No.  3  must  again  be  cultivated."  This passage  contains  the  substance  of  the  reasoning  on which  Mr.  Ricardo  founds  his  frequently  repeated assertion,  that  agricultural  improvements  are  always detrimental  to  the  landlords.
+'  desirable  to  the  community,  and  can  have  no  effect
+'  in  raising  rent,  imless  the  raw  material  from  which
+'  they  are  made  cannot  be  obtained  without  employ-
+'  ing  capital  less  advantageously  on  the  land,  in
+'  which  case  No.  3  must  again  be  cultivated."  This passage  contains  the  substance  of  the  reasoning  on which  Mr.  Ricardo  founds  his  frequently  repeated assertion,  that  agricultural  improvements  are  always detrimental  to  the  landlords.
 
 Now  what  would  happen  wliilc  produce  was  for some  time  slowly  and  steadily  increasing,  while population  and  demand  continued  the  same,  and no  more,  we  need  not  trouble  ourselves  to  enquire.
 
@@ -4420,7 +4651,8 @@ put  by  Mr.  Ricardo;  he   supposes  a  sudden   spread
 
 of  improvement,  by  which,  as  by  the  stroke  of  a  Farmers' magic  wand,  two-thirds  of  the  land  of  a  country  are  '^""'" made  to  produce  as  much  as  the  whole  did  immediately before,  while  the  population  continues  the same,  and  no  more,  in  which  case  he  supposes  the cultivation  of  one-third  of  the  land  would  be  unnecessary, and  cease,  and  that  rents  would  fall  over the  whole  country.
 
-It  is  only  necessary  to  remember  the  slowly  progressive manner  in  which  agricultural  improvements are  practically  discovered,  completed,  and  spread^ to  perceive  how  very  visionary  this  supposition  of Mr.  Ricardo's  really  is.  If  two-thirds  of  the  lands  of England  should  ever  produce  as  much  as  the  whole does  now,  (an  event  extremely  probable)  we  may  be quite  sure  that  it  will  be  by  no  sudden  and  magical stride  that  the  improvement  will  establish  itself: that  the  means  of  effecting  it  will  be  discovered  in small  portions  at  a  time,  perhaps  at  considerable  intervals, and  will  be  adopted  into  general  practice tardily,  and  we  may  almost  predict,  reluctantly  and suspiciously".  In  the  mean  time,  population  and
+It  is  only  necessary  to  remember  the  slowly  progressive manner  in  which  agricultural  improvements are  practically  discovered,  completed,  and  spread^ to  perceive  how  very  visionary  this  supposition  of
+Mr.  Ricardo's  really  is.  If  two-thirds  of  the  lands  of England  should  ever  produce  as  much  as  the  whole does  now,  (an  event  extremely  probable)  we  may  be quite  sure  that  it  will  be  by  no  sudden  and  magical stride  that  the  improvement  will  establish  itself: that  the  means  of  effecting  it  will  be  discovered  in small  portions  at  a  time,  perhaps  at  considerable  intervals, and  will  be  adopted  into  general  practice tardily,  and  we  may  almost  predict,  reluctantly  and suspiciously".  In  the  mean  time,  population  and
 the   demand   for   raw   produce  will   not   have   been
 
 ^  The  practice  of  ploughing  light  lands  with  two  horses  and one  man,  and  the  alternate  and  convertible  husbandry,  the  great improvements  of  modern  times,  have  been  fully  known  for  more than  half  a  century.  If  they  spread  themselves  no  faster  than they  have  done  yet,  another  half  century  will  elap'-.e  before  they are  adopted  on  all  the  lands  fitted  for  them.
@@ -4449,7 +4681,8 @@ of  this  doctrine,  that  a  rise  of  rent  is  in  all  cases  increase  of
 
 Farmers
 
-a  mere  transfer  of  wealth  already  existing,  never  Rents, a  creation  of  it ;  that  it  adds  nothing  to  the  resources of  a  country;  that  it  does  not  enable  it  to  maintain fleets  and  armies ;  that  it  is  a  mere  transfer  of  value advantageous  only  to  the  landlord,  and  proportionably  injurious  to  the  consumer.  Supposing  Mr.  Ricardo's  opinion,  as  to  the  one  exclusive  cause  of every  increase  of  rents,  to  be  correct,  then  this  doctrine must  also  be  correct \  If  the  soils  A^  B^  C and  Z),  produce,  A  £\\0.,  B  ^115.,  C  d^lSO, D  £  130. ;  then  the  share  of  the  producing  classes in  each,  being  c£*110,  A  will  pay  no  rent;  and  the rents  o^  B,  C  and  D  will  be  £  5.,  £  10.,  and  £  20. respectively.  If  only  one  mode  of  raising  the  amount of  rents  paid  by  these  soils  existed,  namely,  the  reduction of  the  share  of  the  producing  classes  from
+a  mere  transfer  of  wealth  already  existing,  never  Rents, a  creation  of  it ;  that  it  adds  nothing  to  the  resources of  a  country;  that  it  does  not  enable  it  to  maintain fleets  and  armies ;  that  it  is  a  mere  transfer  of  value advantageous  only  to  the  landlord,  and  proportionably  injurious  to  the  consumer.  Supposing  Mr.  Ricardo's  opinion,  as  to  the  one  exclusive  cause  of every  increase  of  rents,  to  be  correct,  then  this  doctrine must  also  be  correct \  If  the  soils  A^  B^  C and  Z),  produce,  A  £\\0.,  B  ^115.,  C  d^lSO,
+D  £  130. ;  then  the  share  of  the  producing  classes in  each,  being  c£*110,  A  will  pay  no  rent;  and  the rents  o^  B,  C  and  D  will  be  £  5.,  £  10.,  and  £  20. respectively.  If  only  one  mode  of  raising  the  amount of  rents  paid  by  these  soils  existed,  namely,  the  reduction of  the  share  of  the  producing  classes  from
 
 1  Ricardo,  2nd  Edit.  pp.  499,  500,  501.  "One  of  these "  errors  (he  is  speaking  of  some  supposed  errors  of  Mr.  Mai-"  thus,)  lies  in  supposing  rent  to  be  a  clear  gain  and  a  new "  creation  of  riches."  "  Rent  then  is  a  creation  of  value,  but "  not  a  creation  of  wealth ;  it  adds  nothing  to  the  resources "  of  a  country :  it  does  not  enable  it  to  maintain  fleets  and "  armies,"  &c.  &c.  The  reader  will  have  observed  already,  how utterly  fallacious  and  inapplicable  these  reasonings  and  opinions are,  if  we  turn  to  peasant  rents,  that  is,  to  the  large  body of  the  rents  actually  paid.  I  trust  they  will,  in  the  text,  be made  to  appear  equally  fallacious,  when  taken  as  exclusively applicable  to  the  surplus  profits  realized  on  the  land,  that  is, to  farmers'  rents.
 
@@ -4460,7 +4693,8 @@ i^ect!  2.    ^^^  of  the  difference  to  the  landlords ;  then  the  pro-
 
 duce  being  still  for  A  £\10.,  B  £U5.,  C  i;^120.,
 
-Farmere'"  ^  ^£'130.,  but  the  share  of  the  producing  classes Rents.  being  reduced  to  X^  108.  in  each;  rents  would  rise to  the  extent  of  £  8.  on  tlie  whole.  A,  which  before paid  no  rent,  would  pay  £  2.,  B  £1.,  C  £  12., D  £  22.  But  though  rents  had  risen,  the  resources of  the  country  would  remain  precisely  what  they were.  There  would  have  been  a  })artial  transfer  of wealth,  and  no  alteration  in  its  amount ;  that  transfer would  have  been  advantageous  certainly  to  the  landlords, and  proportionably  injurious  to  the  producing classes ;  and  from  the  rise  in  the  relative  value  of  raw produce,  which,  for  reasons  we  need  not  state  now, would  accompany  the  change,  the  transfer  would, to  some  extent,  be  injurious  to  consumers  of  every class.  In  this  case,  we  have  supposed  the  produce in  consonance  with  ]Mr.  Ricardo's  views,  to  be  stationary^; this  is  one  mode  unquestionably  in  which rents  may  rise  to  an  unlimited  extent;  but  it  is only  one,  certainly  the  least  common,  and  by  much the  least  efficient  jcause  of  the  increase  of  farmers' rents :  and  in  laying  down  general  principles  on the  subject  of  rent,  we  can  hardly  avoid  being  involved in  error  by  confining  ourselves  to  sucli  an imperfect  view  of  the  various  sources  of  its  increase, and  aiguing  on  an  assumption  so  contrary  to  obvious
+Farmere'"  ^  ^£'130.,  but  the  share  of  the  producing  classes Rents.  being  reduced  to  X^  108.  in  each;  rents  would  rise to  the  extent  of  £  8.  on  tlie  whole.  A,  which  before paid  no  rent,  would  pay  £  2.,  B  £1.,  C  £  12.,
+D  £  22.  But  though  rents  had  risen,  the  resources of  the  country  would  remain  precisely  what  they were.  There  would  have  been  a  })artial  transfer  of wealth,  and  no  alteration  in  its  amount ;  that  transfer would  have  been  advantageous  certainly  to  the  landlords, and  proportionably  injurious  to  the  producing classes ;  and  from  the  rise  in  the  relative  value  of  raw produce,  which,  for  reasons  we  need  not  state  now, would  accompany  the  change,  the  transfer  would, to  some  extent,  be  injurious  to  consumers  of  every class.  In  this  case,  we  have  supposed  the  produce in  consonance  with  ]Mr.  Ricardo's  views,  to  be  stationary^; this  is  one  mode  unquestionably  in  which rents  may  rise  to  an  unlimited  extent;  but  it  is only  one,  certainly  the  least  common,  and  by  much the  least  efficient  jcause  of  the  increase  of  farmers' rents :  and  in  laying  down  general  principles  on the  subject  of  rent,  we  can  hardly  avoid  being  involved in  error  by  confining  ourselves  to  sucli  an imperfect  view  of  the  various  sources  of  its  increase, and  aiguing  on  an  assumption  so  contrary  to  obvious
 
 '  Ricardo,  3rd  Edit.  p.  485.  VVe  should  have,  he  says,  precisely the  sanic  (jiiantity,  and  no  more,  of  commodities,  and the  same  millions  of  quarters  of  corn  as  bclbrc  (that  is,  before the  ri>c  dC  lents.)
 
@@ -4471,7 +4705,8 @@ rents   are  rising,  tlie   amount   of  the   national  pro-    g^^^^*  ^*
 
 duce  is  always  stationary.
 
-The  effects  on  national  wealth  of  a  rise  of  rents  FarSJs'*'^ from  increased  production,  obtained  by  the  employ-  i^ents. ment  of  additional  capital,  are  of  a  widely  different complexion  from  those  exclusively  contemplated  by Mr.  Ricardo.  Let  us  again  suppose  A,  B,  C,  Z), to  produce  respectively  <i?110.,  .£'115.,  =£"120.,  and ^130.,  in  a  country  in  which  the  art  of  agriculture is  backward  and  imperfect.  As  skill  and  wealth increase,  let  its  cultivation  become  more  and  more complete,  and  the  capital  employed  on  these  soils be  daubled;  and  let  them  yield  (prices  remaining the  same),  A  £  220.,  B  £  230.,  C  £  240.,  D  £  260.
+The  effects  on  national  wealth  of  a  rise  of  rents  FarSJs'*'^ from  increased  production,  obtained  by  the  employ-  i^ents. ment  of  additional  capital,  are  of  a  widely  different complexion  from  those  exclusively  contemplated  by
+Mr.  Ricardo.  Let  us  again  suppose  A,  B,  C,  Z), to  produce  respectively  <i?110.,  .£'115.,  =£"120.,  and ^130.,  in  a  country  in  which  the  art  of  agriculture is  backward  and  imperfect.  As  skill  and  wealth increase,  let  its  cultivation  become  more  and  more complete,  and  the  capital  employed  on  these  soils be  daubled;  and  let  them  yield  (prices  remaining the  same),  A  £  220.,  B  £  230.,  C  £  240.,  D  £  260.
 A  will  still  pay  no  rent,  but  there  will  have  been a  rise  of  rents  on  the  other  soils,  amounting  in  the whole  to  £  35.,  B  will  pay  £  10.,  C  £  20.,  B  £  40., and  these  new  rents  will  be  a  clear  addition  to  the national  resources,  founded  on  the  creation  of  fresh wealth  :  no  class  will  be  the  poorer,  nothing  will  have happened  which  is  injurious  to  any  one ;  there  will have  been  no  transfer  of  wealth ;  the  relative  value of  raw  produce  will  (for  any  thing  involved  in  this change)  have  remained  perfectly  stationary :  and  in proportion  to  this  addition  to  its  former  resources, will  the  country  abound  more  in  the  "necessaries, conveniences,  and  enjoyments  of  society,"  and  be better  able  "  to  maintain  fleets  and  armies,"  or  make any  other  financial  effort,  than  it  was.  The  increased rent,  however,  will  form  but  a  part,  and
 not   the    most    important    part,   of  the   augmented
 
@@ -4524,7 +4759,8 @@ which  flows  naturally  enough  from  their  theory  of  ^^*P"  ^""
 
 the  origin  and  measure  of  value.     This  theory  it  is
 
-not  necessary  for  our  present  purpose  to  examine.  Auxiliary I  beg,  however,  in  passing,  to  be  numbered  among those  who  believe  it  defective,  and  who  think  that in  comparing  the  exchangeable  value  of  different commodities,  other  circumstances  must  be  taken into  consideration,  besides  the  quantity  of  labor bestowed  directly  or  indirectly  upon  each.  But whether  such  a  theory  of  value  be  sound  or  unsound, for  the  purposes  of  our  present  investigation, it  will  be  necessary  to  think  and  speak  of labor,  and  of  the  results  of  labor  as  two  different things.  It  will  hardly  be  denied,  that  the  using an  implement  or  manure  to  produce  an  effect  in agriculture,  or  using  directly  on  the  land  the  labor which  the  implement  or  manure  may  have  cost, arc  substantially  distinct  and  different  operations ; that  they  may  lead  to  different  results,  and  each be  practicable  or  profitable  only  under  different  circumstances. Now  it  is  some  of  the  effects  of  such differences  that  I  am  about  to  point  out,  because I  think  the  knowledge  of  them  will  lay  open  important views  of  the  present  condition  and  possible progress  of  nations,  and  of  the  causes  of  those  changes which  take  place  gradually  in  the  relative  numbers and  influence  of  the  different  bodies  of  men  of  which they  are  composed.
+not  necessary  for  our  present  purpose  to  examine.  Auxiliary I  beg,  however,  in  passing,  to  be  numbered  among those  who  believe  it  defective,  and  who  think  that in  comparing  the  exchangeable  value  of  different commodities,  other  circumstances  must  be  taken into  consideration,  besides  the  quantity  of  labor bestowed  directly  or  indirectly  upon  each.  But whether  such  a  theory  of  value  be  sound  or  unsound, for  the  purposes  of  our  present  investigation, it  will  be  necessary  to  think  and  speak  of labor,  and  of  the  results  of  labor  as  two  different things.  It  will  hardly  be  denied,  that  the  using an  implement  or  manure  to  produce  an  effect  in agriculture,  or  using  directly  on  the  land  the  labor which  the  implement  or  manure  may  have  cost, arc  substantially  distinct  and  different  operations ; that  they  may  lead  to  different  results,  and  each be  practicable  or  profitable  only  under  different  circumstances. Now  it  is  some  of  the  effects  of  such differences  that  I  am  about  to  point  out,  because
+I  think  the  knowledge  of  them  will  lay  open  important views  of  the  present  condition  and  possible progress  of  nations,  and  of  the  causes  of  those  changes which  take  place  gradually  in  the  relative  numbers and  influence  of  the  different  bodies  of  men  of  which they  are  composed.
 
 The  first  difference  vv^hich  we  will  remark,  between the  application  of  capital  to  agriculture  in  the  support of  additional  laborers,  and  in  the  shape  of  im-
 
@@ -4565,7 +4801,9 @@ of  different   communities,   perhaps   equally   enlight-    ^^^  g"
 
 ened,  we  shall  find   the  different   degrees   of  such
 
-power  attained  by  each  to  be  determined,  and  al-  capi'tLT^ most  measured,  by  the  different  extent  to  which they  have  carried  this  original  prerogative  of  the human  race.  The  necessaries  and  luxuries  of  life are  supplied,  in  all  countries  remarkable  for  their civilization,  by  the  assistance  of  a  certain  quantity of  auxiliary  capital.  But  in  the  amount  of  that capital  possessed  and  used  by  each,  there  is  a  wide difference.  In  this  respect,  England  stands  far ahead  of  the  whole  civilized  world,  and  not  less remarkably  in  her  agriculture  than  in  other  departments of  her  industry.  It  appears  from  various returns  made  at  different  times  to  the  Board  of Agriculture,  that  the  whole  capital  agriculturally employed  in  England,  is  to  that  appliett  to  the support  of  laborers,  as  5  to  1 ;  that  is,  there  are four  times  as  much  auxiliary  capital  used,  as  there is  of  capital  applied  to  the  maintenance  of  the labor  used  directly  in  tillage.  In  France,  the  auxiliary capital  used  does  not  amount  (as  appears  from Count  Chaptal's  book,)  to  more  than  twice  that applied  to  maintain  rustic  labor.  In  other  European countries,  the  quantity  is,  I  suspect,  very much  less.
+power  attained  by  each  to  be  determined,  and  al-  capi'tLT^ most  measured,  by  the  different  extent  to  which they  have  carried  this  original  prerogative  of  the human  race.  The  necessaries  and  luxuries  of  life are  supplied,  in  all  countries  remarkable  for  their civilization,  by  the  assistance  of  a  certain  quantity of  auxiliary  capital.  But  in  the  amount  of  that capital  possessed  and  used  by  each,  there  is  a  wide difference.  In  this  respect,  England  stands  far ahead  of  the  whole  civilized  world,  and  not  less remarkably  in  her  agriculture  than  in  other  departments of  her  industry.  It  appears  from  various returns  made  at  different  times  to  the  Board  of
+Agriculture,  that  the  whole  capital  agriculturally employed  in  England,  is  to  that  appliett  to  the support  of  laborers,  as  5  to  1 ;  that  is,  there  are four  times  as  much  auxiliary  capital  used,  as  there is  of  capital  applied  to  the  maintenance  of  the labor  used  directly  in  tillage.  In  France,  the  auxiliary capital  used  does  not  amount  (as  appears  from
+Count  Chaptal's  book,)  to  more  than  twice  that applied  to  maintain  rustic  labor.  In  other  European countries,  the  quantity  is,  I  suspect,  very much  less.
 
 Bearing  in  mind  then,  that  at  every  step  in the  accumulation  of  auxiliary  capital  in  cultivation, a  difference  is  created  in  the  power  of  human  labor, which  does  not  occur  when  capital  increases  only
 in   the    shape    of  additional    maintenance    for  fresh
@@ -4692,7 +4930,8 @@ Capital.  '  '  -IP  -IT  1         •
 
 wear  and  tear  of  a  capital  oi  one  million  lasting five  years  will  be  £200,000.  Here  will  be  a  gross additional  sum  of  £350,000.  produced  originally  in the  shape  of  agricultural  produce  and  wholly  applicable to  the  maintenance  of  non-agricultural  labor; the  numbers  of  the  non-agricultural  laborers  will increase,  while  those  of  the  agriculturists  remain stationary,  and  this  increase  may  go  on  swelling and  repeating  itself,  till  the  non -agriculturists  equal or  exceed  the  agriculturists.
 
-This  has  taken  place  in  England,  where  the auxiliary  capital  employed  in  cultivation  is  greater than  in  any  other  part  of  the  world,  and  where the  non-agricultural  population  is  actually  to  the agricultural  as  2  to  1.  In  all  other  extensive countries,  the  agriculturists  form  the  majority.  In France  they  comprise  two-thirds  of  the  population  : in  most  other  countries  much  more.
+This  has  taken  place  in  England,  where  the auxiliary  capital  employed  in  cultivation  is  greater than  in  any  other  part  of  the  world,  and  where the  non-agricultural  population  is  actually  to  the agricultural  as  2  to  1.  In  all  other  extensive countries,  the  agriculturists  form  the  majority.  In
+France  they  comprise  two-thirds  of  the  population  : in  most  other  countries  much  more.
 
 The  increase  of  auxiliary  capital  is  certainly  not the  only  circumstance  which  affects  the  proportionate numbers  of  the  two  great  classes  of  cultivators and  non-cultivators.  Any  cause  which  increases the  efficiency  of  the  actual  cultivators  may  do  so, but  the  increase  of  auxiliary  capital  is  the  only cause  which,  in  the  ordinary  progress  of  civilized nations,  we  are  sure  must  exercise  a  progressive  infiuence  in  this  respect.
 
@@ -4874,7 +5113,9 @@ Effidency  incrcasc  of  the  efficiency  of  human  industry ;  and of  Capital
 
 Although  then  the  immediate  addition  to  the national  wealth,  which  is  indicated  by  a  rise  of rents  from  the  increased  efficiency  of  the  capital employed,  is  limited  to  the  amount  of  the  increased rent  itself:  yet  the  spread  of  tillage  to  inferior soils,  and  the  increase  of  capital  on  the  old  soils, which  usually  follow  such  a  rise,  produce  an  additional extension  of  the  resources  of  a  people, which  is  of  very  great  importance  to  the  welfare and  strength  of  every  increasing  community.
 
-We  have  seen,  that  a  spread  of  tillage  to  inferior soils  is  by  no  means  essential  to  the  rise  of rents,  which  takes  place  when  agricultural  capital becomes  more  efficient.  But  the  establishment  of this  fact,  does  not  disclose  all  the  errors  of  those who  have  thought  and  taught  that  "  Rent  depends "  exclusively  on  the  extension  of  tillage :  that  it "  is  high  where  tillage  is  widely  extended  over  in-
+We  have  seen,  that  a  spread  of  tillage  to  inferior soils  is  by  no  means  essential  to  the  rise  of rents,  which  takes  place  when  agricultural  capital becomes  more  efficient.  But  the  establishment  of this  fact,  does  not  disclose  all  the  errors  of  those who  have  thought  and  taught  that  "  Rent  depends
+"  exclusively  on  the  extension  of  tillage :  that  it
+"  is  high  where  tillage  is  widely  extended  over  in-
 
 Rents.  243
 
@@ -4967,7 +5208,8 @@ of  capitaL  and  labor  from  the  new  soils,   and   the
 return  to  the  same  quantity   of  capital  and  labor
 from  the  worst  of  the  old  soils.
 
-If  on  Af  a  quality  of  soil,  paying  no  rent, a  certain  quantity  of  labor  and  capital  produces 55  quarters  of  corn,  and  on  -B  a  soil  worse  than A,  the  same  quantity  of  labor  and  capital  can produce  only  53  quarters,  then  when  the  demand for  corn,  and  the  rise  in  its  relative  value  becomes such  that  B  can  be  cultivated,  and  pay  the  ordinary profits  of  stock,  A  will  pay  a  rent  of  two quarters  of  corn:  for  B,  which  produces  53  quarters, returning  the  ordinary  profits  of  stock,  A^ which  produces  55  quarters,  must  return  the  ordinary profits  of  stock,  and  also  two  quarters  of  corn ; which  two  quarters,  or  the  price  of  them,  will  become surplus  profits  or  rent.
+If  on  Af  a  quality  of  soil,  paying  no  rent, a  certain  quantity  of  labor  and  capital  produces 55  quarters  of  corn,  and  on  -B  a  soil  worse  than
+A,  the  same  quantity  of  labor  and  capital  can produce  only  53  quarters,  then  when  the  demand for  corn,  and  the  rise  in  its  relative  value  becomes such  that  B  can  be  cultivated,  and  pay  the  ordinary profits  of  stock,  A  will  pay  a  rent  of  two quarters  of  corn:  for  B,  which  produces  53  quarters, returning  the  ordinary  profits  of  stock,  A^ which  produces  55  quarters,  must  return  the  ordinary profits  of  stock,  and  also  two  quarters  of  corn ; which  two  quarters,  or  the  price  of  them,  will  become surplus  profits  or  rent.
 
 It  will  be  obvious  that  the  rise  of  rents  in this  case,  forms  no  addition  to  the  resources  of  a country.  The  increased  rents  of  the  old  soils  are a  mere  transfer  of  a  portion  of  the  wealth  already existing  from  the  producing  classes  to  the  landlords : the  nation,  collectively,  is  neither  richer  nor  poorer than  it  was;  there  has  only  been  a  change,  and by  no  means  a  desirable  change,  in  the  distribu-
 tion of  wealth  wliich  it  already  possessed.     In  this
@@ -4987,7 +5229,8 @@ tained, as  to  a  necessary  falling  off  in  the  returns to  capital  and  l
 Such  a  diminution  in  the  power  of  agricultural industry,  though  a  possible  event,  takes  place  in the  progress  of  a  wealthy  people  very  rarely.
 I  doubt  if  it  ever  takes  place  at  all;  and  when it  does  takes  place,  we  must  not  hastily  conclude that  because  the  quantity  of  corn  remaining  in the  hands  of  the  producing  agricultural  classes  is diminished,  there  must  therefore  be  a  fall  either in  profits  or  wages,  or  that  such  producing  classes would  have  the  means  of  consuming  either  less  corn, or  less  of  any  other  commodity,  than  they  did  before the  reduction  of  their  share  in  the  produce of  the  soil.  For  these  conclusions,  which  look  at first  very  like  truths,  are  in  fact  fallacious,  as  a short  examination  will  shew  us.
 
-The  decreasing  Fertility  of  Soils  may  he  balanced hy  the  increased  Efficiency  of  manufacturing Labor.
+The  decreasing  Fertility  of  Soils  may  he  balanced hy  the  increased  Efficiency  of  manufacturing
+Labor.
 
 Human  industry  is  not  wholly  employed  in  pro-
 ducing  raw   produce:  and   its   increasing   efficiency
@@ -4999,7 +5242,8 @@ enable  the  society  to  spare  the   additional  propor-
 
 Increased
 
-tion  of  men  and  capital  required  to  produce  an  Efficiency imdiminished  quantity  of  food  for  increasing  num-  J^JJ^g" bers,  and  that  without  lessening  the  mass  of  wealth  Lab««^- enjoyed  by  any  class  of  men.  This  will  appear more  clearly  from  an  example  or  two  to  which I  solicit  the  reader's  attention,  as  containing  the proof  of  a  fact  very  important  to  be  understood,  in examining  the  possible  progress  of  human  society, after  population  has  become  dense,  and  capital  and the  arts  have  made  great  progress.  Let  us  first take  the  simplest  case  which  involves  the  principle we  wish  to  explain,  and  let  us  suppose  ten  shipwrecked mariners  cast  on  some  uninhabited  shore, and  dividing  between  them  the  task  of  providing their  common  food,  clothing,  and  shelter.  During the  first  year,  let  the  exertions  of  five  men  be  sufficient to  supply  their  table,  and  the  exertions  of the  other  five  their  food,  raiment,  &c.  In  the  next year,  food  may  have  become  more  scarce,  and  the time  of  eight  of  the  men  may  be  occupied  in  procuring it.  But  in  the  mean  time,  the  skill  of  the artisan  division  may  have  so  improved,  that  two men  may  be  able  to  secure  to  the  whole  party  the same  quantity  of  clothing,  shelter,  &c.  that  before engrossed  the  industry  of  five.  In  this  case,  fourfifths  of  the  laboring  hands  will  be  occupied  in procuring  food,  instead  of  one-half  as  before.  Still the  consumption  of  articles  of  every  description  will remain  the  same  throughout  the  little  community.
+tion  of  men  and  capital  required  to  produce  an  Efficiency imdiminished  quantity  of  food  for  increasing  num-  J^JJ^g" bers,  and  that  without  lessening  the  mass  of  wealth  Lab««^- enjoyed  by  any  class  of  men.  This  will  appear more  clearly  from  an  example  or  two  to  which
+I  solicit  the  reader's  attention,  as  containing  the proof  of  a  fact  very  important  to  be  understood,  in examining  the  possible  progress  of  human  society, after  population  has  become  dense,  and  capital  and the  arts  have  made  great  progress.  Let  us  first take  the  simplest  case  which  involves  the  principle we  wish  to  explain,  and  let  us  suppose  ten  shipwrecked mariners  cast  on  some  uninhabited  shore, and  dividing  between  them  the  task  of  providing their  common  food,  clothing,  and  shelter.  During the  first  year,  let  the  exertions  of  five  men  be  sufficient to  supply  their  table,  and  the  exertions  of the  other  five  their  food,  raiment,  &c.  In  the  next year,  food  may  have  become  more  scarce,  and  the time  of  eight  of  the  men  may  be  occupied  in  procuring it.  But  in  the  mean  time,  the  skill  of  the artisan  division  may  have  so  improved,  that  two men  may  be  able  to  secure  to  the  whole  party  the same  quantity  of  clothing,  shelter,  &c.  that  before engrossed  the  industry  of  five.  In  this  case,  fourfifths  of  the  laboring  hands  will  be  occupied  in procuring  food,  instead  of  one-half  as  before.  Still the  consumption  of  articles  of  every  description  will remain  the  same  throughout  the  little  community.
 
 250  Rents.
 
@@ -5030,7 +5274,8 @@ Rents.  251
 
 employed,  but  more  than  double ;  say   three  times   Book  i
 
-Chap,  vi Sect.  4.
+Chap,  vi
+Sect.  4.
 
 the  number,  or  36  men.     Then,  by  the  supposition,      *^* "''
 
@@ -5136,7 +5381,8 @@ vided,  in  the  last  case,  the  rise  be  greater  than  can
 
 be  accounted  for  by  any  fall  which  may  have  taken  itecrea^of place  in  the  value  of  the  precious  metals.  Emlkncy^^
 
-A  fall  of  Profits  is  no  Proof  of  the  decreasing Efficiency  of  agricultural  Industry.
+A  fall  of  Profits  is  no  Proof  of  the  decreasing
+Efficiency  of  agricultural  Industry.
 
 A  decrease  in  the  share  of  one  of  the  producing classes,  that  is,  a  fall  in  the  rate  either  of  wages or  of  profits,  is  never  necessarily  the  result  of  the diminished  productive  power  of  human  industry  in any  of  its  branches-
 
@@ -5233,7 +5479,8 @@ But  if  it  could  be  proved  that  the  laborers  share was,  in  truth,  inv
 We  have  already  remarked,  that  a  diminution  of profits  rarely  proceeds  from  a  diminution  in  the productiveness  of  non-agricultural  industry,  which may  raise  the  rate  of  profits,  or  sustain  them  when they  are  falling  from  other  causes,  but  can  seldom occasion  their  retrogression.  Were  it  once  admitted then,  that  profits  never  fall  from  variations  in  wages, it  would  follow  that  they  must  usually  fall  from a  decrease  of  the  productiveness  of  agricultural  industry. The  theory  of  the  permanent  immutability of  real  wages,  or  of  the  constant  sameness  of the  quantity  of  necessaries  consumed  by  the  laborers on  which  rests  this  belief  of  the  exclusive  agency of  the  decreasing  powers  of  agricultural  labor  in
 diminishing  profits  \   hardly  requires   a   set   discus-
 
-'  "  We  have  seen,  in  treating  on  wages,  that  they  invariably "  rise  with  the  rise  in  the  price  of  raw  produce.  It  may  be
+'  "  We  have  seen,  in  treating  on  wages,  that  they  invariably
+"  rise  with  the  rise  in  the  price  of  raw  produce.  It  may  be
 "  taken    for   granted,   that    inider    ordinary    circumstances,    no
 
 permanent
@@ -5252,8 +5499,12 @@ His  defence  of  this  assertion,  when  it  is  attempted to  be  defended,  r
 Fluctuations  in  the  rate  of  real  wages,  do,  under certain  circumstances,  and  to  a  certain  extent,  impel or  retard  the  increase  of  the  numbers  of  the  laboring
 population,    and   by   altering   their   relation   to   the
 
-"  permanent  rise  takes  place  in  the  price  of  necessaries  without "  occasioning  or  having  been  preceded  by  a  rise  in  wages.
-"  Thus  we  again  arrive  at  the  same  conclusion,  which  we "  have  before  attempted  to  establish,  that  in  all  countries  and "  all  times,  profits  depend  on  the  quantity  of  labor  requisite "  to  provide  necessaries  for  the  laborers  on  that  land,  or  with
+"  permanent  rise  takes  place  in  the  price  of  necessaries  without
+"  occasioning  or  having  been  preceded  by  a  rise  in  wages.
+"  Thus  we  again  arrive  at  the  same  conclusion,  which  we
+"  have  before  attempted  to  establish,  that  in  all  countries  and
+"  all  times,  profits  depend  on  the  quantity  of  labor  requisite
+"  to  provide  necessaries  for  the  laborers  on  that  land,  or  with
 "that  capital  which  yields  no  rent."     Ricardo,  pp.  118,  128.
 
 Rents.  263
@@ -5329,7 +5580,13 @@ that  in   the  other,  though   the   dearer   country   be
 stationary,  or   even   (to   a  limited   extent,)  improv-
 ing in  the  'efficiency  of  its  agricultural  industry.
 
-There  is  a  third  cause  also,  quite  distinct  from the  decreasing  fertility  of  the  soil,  which  may  increase the  prices  of  raw  produce  in  one  country, while  prices  in  other  nations  are  stationary,  and that  is  a  decreasing  value  of  the  precious  metals peculiar  to  the  dearer  country.  That  this  is  a cause  which  has  some  effect  upon  the  prices  of  the different  countries  of  the  world,  there  can  be  little doubt.  I  wish,  however,  to  be  distinctly  understood, as  giving  no  opinion  on  the  possible  extent or  the  limits  of  that  effect.  The  eminent  WTiter I  am  about  to  quote  first  on  the  point,  thinks  it will  appear  "that  far  the  greater  part  of  the  high "  price  of  corn  in  this  country,  compared  with  most *'  of  the  states  in  Europe,"  is  occasioned  in  this way.  "  The  causes,"  Mr.  Mai  thus  says\  "  which "  affect  the  price  of  corn,  and  occasion  the  difference "  in  this  price  so  observable  in  different  countries, "  seem  to  be  two.  First,  a  difference  in  the  value "  of  the  precious  metals  in  different  countries  under "  different  circumstances ;  secondly,  a  difference  in *'  the  quantity  of  labor  and  capital  necessary  to  pro-
+There  is  a  third  cause  also,  quite  distinct  from the  decreasing  fertility  of  the  soil,  which  may  increase the  prices  of  raw  produce  in  one  country, while  prices  in  other  nations  are  stationary,  and that  is  a  decreasing  value  of  the  precious  metals peculiar  to  the  dearer  country.  That  this  is  a cause  which  has  some  effect  upon  the  prices  of  the different  countries  of  the  world,  there  can  be  little doubt.  I  wish,  however,  to  be  distinctly  understood, as  giving  no  opinion  on  the  possible  extent or  the  limits  of  that  effect.  The  eminent  WTiter
+I  am  about  to  quote  first  on  the  point,  thinks  it will  appear  "that  far  the  greater  part  of  the  high
+"  price  of  corn  in  this  country,  compared  with  most *'  of  the  states  in  Europe,"  is  occasioned  in  this way.  "  The  causes,"  Mr.  Mai  thus  says\  "  which
+"  affect  the  price  of  corn,  and  occasion  the  difference "  in  this  price  so  observable  in  different  countries,
+"  seem  to  be  two.  First,  a  difference  in  the  value
+"  of  the  precious  metals  in  different  countries  under
+"  different  circumstances ;  secondly,  a  difference  in *'  the  quantity  of  labor  and  capital  necessary  to  pro-
 
 *  Principles  of  Political  Economy,  p.  I93.
 
@@ -5345,7 +5602,32 @@ Supposed  "particularly  in  countries  at  a  considerable  distance
 
 Decrease  of        2-  ii  -.«■
 
-agricultural  "  irom  cach  othcr.  More  than  three-fourths  of  the "cncy.  ^(  prodigious  difference  between  the  price  of  corn  in "  Bengal  and  England,  is  probably  occasioned  by "  the  difference  in  the  value  of  money  in  the  tv/o "  countries,  and  far  the  greater  part  of  the  high "  price  of  corn  in  this  country,  compared  with  most "  of  the  states  in  Europe  is  occasioned  in  the  same "  way."  In  a  note  to  some  fiu-ther  observations  on the  same  subject,  Mr.  Malthus  afterwards  says^, "  This  conclusion  may  appear  to  contradict  the  doc-"  trine  of  the  level  of  the  precious  metals.  And  so "  it  does  if  by  level  be  meant  level  of  value  esti-"  timated  in  the  usual  way.  I  consider  that  doc-"  trine,  indeed,  as  quite  unsupported  by  facts.  The "  precious  metals  are  always  tending  to  a  state  of "  rest,  or  such  a  state  of  things  as  to  make  their "  movement  unnecessary.  But  when  this  state  of "  rest  has  been  nearly  attained,  and  the  exchanges "  of  all  countries  are  nearly  at  par,  the  value  of "  the  precious  metals  in  different  countries,  esti-"  mated  in  corn  and  labor,  or  the  mass  of  commo-"  dities,  is  very  far  indeed  from  being  the  same.'* Mr.  Ricardo  has  stated  similar  opinions.  "  AVhcn "  any  particular  country  excels  in  manufactures,  so "  as  to  occasion  an  influx  of  money  towards  it,  the "  value  of  money  will  be  lower,  and  the  prices  of
+agricultural  "  irom  cach  othcr.  More  than  three-fourths  of  the
+"cncy.  ^(  prodigious  difference  between  the  price  of  corn  in
+"  Bengal  and  England,  is  probably  occasioned  by
+"  the  difference  in  the  value  of  money  in  the  tv/o
+"  countries,  and  far  the  greater  part  of  the  high
+"  price  of  corn  in  this  country,  compared  with  most
+"  of  the  states  in  Europe  is  occasioned  in  the  same
+"  way."  In  a  note  to  some  fiu-ther  observations  on
+the  same  subject,  Mr.  Malthus  afterwards  says^,
+"  This  conclusion  may  appear  to  contradict  the  doc-
+"  trine  of  the  level  of  the  precious  metals.  And  so
+"  it  does  if  by  level  be  meant  level  of  value  esti-
+"  timated  in  the  usual  way.  I  consider  that  doc-
+"  trine,  indeed,  as  quite  unsupported  by  facts.  The
+"  precious  metals  are  always  tending  to  a  state  of
+"  rest,  or  such  a  state  of  things  as  to  make  their
+"  movement  unnecessary.  But  when  this  state  of
+"  rest  has  been  nearly  attained,  and  the  exchanges
+"  of  all  countries  are  nearly  at  par,  the  value  of
+"  the  precious  metals  in  different  countries,  esti-
+"  mated  in  corn  and  labor,  or  the  mass  of  commo-
+"  dities,  is  very  far  indeed  from  being  the  same.'*
+Mr.  Ricardo  has  stated  similar  opinions.  "  AVhcn
+"  any  particular  country  excels  in  manufactures,  so
+"  as  to  occasion  an  influx  of  money  towards  it,  the
+"  value  of  money  will  be  lower,  and  the  prices  of
 
 '   Page  jys.
 
@@ -5376,7 +5658,8 @@ ticular manufactures,  although   distance  will  still
 riority of  those  manufactures \"     "Of  two  coun-
 tries  having  precisely  the   same  population,  and
 the   same   quantity   of  land  of  equal  fertility   in
-"  cultivation,  with  the  same  knowledge  too  of  agri-"  culture,  the  prices  of  raw  produce  will  be  highest
+"  cultivation,  with  the  same  knowledge  too  of  agri-
+"  culture,  the  prices  of  raw  produce  will  be  highest
 "in  that  where  the  greater   skill   and   the  better
 
 2  Ricardo,  2nd  edit.  p.  l63.
@@ -5439,7 +5722,8 @@ country,  and  that  whatever  may  be  the  possible effects  of  those  causes
 
 Leaving  the  individual  case  of  England,  however, we  return  to  the  general  proposition,  that abstracting  altogether  from  any  difference  in  the productive  powers  of  agriculture,  the  money  prices of  raw  produce  in  different  countries  may  vary  from a  different  value  of  the  precious  metals  alone.
 
-It  has  been  shewn  then,  that  prices  of  raw  produce, high  when  compared  with  those  of  neighboring countries  of  similar  soil  and  climate,  may proceed  from  three  causes  acting  separately  or  jointly, and  all  of  them  quite  distinct  from  the  decreasing fertility  of  the  soil,  namely,  from  higher  wages, higher  taxes,  or  a  low  relative  value  of  bullion ; the  last  of  which  alone  a  writer  of  great  eminence has  declared  to  be  so  influential,  that  it  occasions *'  far  the  greater  part  of  the  high  price  of  corn  in "  this  country  compared  with  most  of  the  states "in  Europe \"  High  money  prices,  therefore,  comr pared  with  those  of  the  neighboring  countries,  of similar  soil  and  climate,  cannot  be  received  as  any
+It  has  been  shewn  then,  that  prices  of  raw  produce, high  when  compared  with  those  of  neighboring countries  of  similar  soil  and  climate,  may proceed  from  three  causes  acting  separately  or  jointly, and  all  of  them  quite  distinct  from  the  decreasing fertility  of  the  soil,  namely,  from  higher  wages, higher  taxes,  or  a  low  relative  value  of  bullion ; the  last  of  which  alone  a  writer  of  great  eminence has  declared  to  be  so  influential,  that  it  occasions *'  far  the  greater  part  of  the  high  price  of  corn  in "  this  country  compared  with  most  of  the  states
+"in  Europe \"  High  money  prices,  therefore,  comr pared  with  those  of  the  neighboring  countries,  of similar  soil  and  climate,  cannot  be  received  as  any
 
 '   Malthus,  Principlex  of  Poliliral  Ecnnomy,  p.  IQ3.
 
@@ -5511,7 +5795,8 @@ money)  be  traced,  not  certainly  to  a  decrease  which  De?rea^^of has  not
 
 SECTION    VI.
 
-On  some  Indications  of  the  real  Sources  of  increasing Rents,  which  are  to  he  obtained  in  particular  Instances, hy  observifig.  First,  the  Variations  which take  place  in  the  comparative  Numbers  of  the  agricultural and  non-agricultural  Classes  ;  and.  Secondly, the  Alterations  which  shew  themselves  iii  the  Landlord's proportion  of  the  Produce.
+On  some  Indications  of  the  real  Sources  of  increasing
+Rents,  which  are  to  he  obtained  in  particular  Instances, hy  observifig.  First,  the  Variations  which take  place  in  the  comparative  Numbers  of  the  agricultural and  non-agricultural  Classes  ;  and.  Secondly, the  Alterations  which  shew  themselves  iii  the  Landlord's proportion  of  the  Produce.
 
 It  has  been  stated,  that  nothing  short  of  a  pre-   '^°°^  i-
 cise  enumeration  of  the  wages  and  capital  expended    ^^  y"'
@@ -5536,13 +5821,16 @@ a  comparison  may  be  often  impossible.     Yet  in  ob-
 
 Two  Indi-  .     ^       .  ^  c      ^  .        .    ,  ^
 
-cations  of  scrviug  the  growth  01  the  territorial  revenues  ot ^^Surai  a  country,  we  shall  naturally  be  desirous  to  know, Efficiency,  -^j  gycry  instance,  whether  that  growth  has  proceeded "from  the  employment  of  an  additional "  quantity  of  labor  with  a  proportionally  less  re-"  turn,"  (Mr.  Ricardo's  sole  cause  of  rents\)  or  from the  more  genial  sources,  of  increased  produce  obtained by  increased  .  capital,  and  improvements  in the  efficiency  of  the  capital  previously  employed.
+cations  of  scrviug  the  growth  01  the  territorial  revenues  ot ^^Surai  a  country,  we  shall  naturally  be  desirous  to  know, Efficiency,  -^j  gycry  instance,  whether  that  growth  has  proceeded "from  the  employment  of  an  additional
+"  quantity  of  labor  with  a  proportionally  less  re-
+"  turn,"  (Mr.  Ricardo's  sole  cause  of  rents\)  or  from the  more  genial  sources,  of  increased  produce  obtained by  increased  .  capital,  and  improvements  in the  efficiency  of  the  capital  previously  employed.
 
 There  are  two  circumstances  which  may  guide us  in  our  enquiries  on  this  point,  if  not  to  perfect and  conclusive  certainty,  yet  to  a  high  and  satisfactory degree  of  probability :  and  these  are.  First, the  variations  which  take  place  in  the  relative  numbers of  the  agricultural  and  non-agricultural  classes.
 Secondly,  the  alterations  which  may  be  traced  in  the proportion  of  the  produce  taken  by  the  landlords.
 Indeed,  the  evidence  furnished  by  these  circumstances ought  to  be  accepted,  as  we  shall  see,  by the  school  of  Mr.  Ricardo,  as  perfect  and  demonstrative, although  their  writings  forbid  us  to  suppose that  this  ever  occurred  to  them.
 
-When,  during  the  spread  of  tillage,  "an  ad-"  ditional  quantity  of  labor  is  employed  with  a
+When,  during  the  spread  of  tillage,  "an  ad-
+"  ditional  quantity  of  labor  is  employed  with  a
 "  proportionally   less    return,"    the   numbers   of  the
 
 ^  "  Rent   invariably   proceeds   from   the   employment   of  an
@@ -5561,7 +5849,9 @@ vators  produce  4,000,000  of  quarters  of  corn,  suffi-  ^Jong"^' cient  to 
 
 /.  .  .  .  agricultural
 
-of  agriculturists  and  non-agriculturists  in  such  a  Efficiency. community  (abstracting  from  foreign  trade  in  corn,) will  be  just  equal.  Let  the  population  increase  to 8,000,000 :  if  the  fertility  of  the  fresh  soils  now cultivated  equal  the  fertility  of  the  old  soils,  then 4,000,000  of  cultivators  will  be  able  to  produce food  for  the  8,000,000  of  people,  and  the  relative numbers  of  agriculturists  and  non-agriculturists  will remain  as  they  were.  But  if  to  yield  the  food  of the  additional  4,000,000  of  people  the  fresh  ground cultivated  requires  "an  additional  quantity  of  labor "  with  a  proportionally  less  return,"  then  a  larger number  than  2,000,000  of  the  increased  population must  be  employed  in  producing  food  for  themselves and  the  other  2,000,000.  Let  that  larger  number be  3,000,000,  and  then  5,000,000  of  agriculturists will  be  employed  in  producing  the  food  of  8,000,000 of  people.  The  agriculturists  constituted  one-half of  the  population  before  its  increase,  they  will  now constitute  live-eighths  of  it.  And  if  the  numbers of  the  community  continue  to  increase,  and  the ground  from  which  their  additional  supplies  of  food are  raised,  continues  to  absorb  "an  additional  quan-"  tity  of  labor  with  a  proportionally  less  return," then  the  numbers  of  the  cultivators  must  also  continue to  increase  relatively  to  the  numbers  of  the non-cultivators.
+of  agriculturists  and  non-agriculturists  in  such  a  Efficiency. community  (abstracting  from  foreign  trade  in  corn,) will  be  just  equal.  Let  the  population  increase  to 8,000,000 :  if  the  fertility  of  the  fresh  soils  now cultivated  equal  the  fertility  of  the  old  soils,  then 4,000,000  of  cultivators  will  be  able  to  produce food  for  the  8,000,000  of  people,  and  the  relative numbers  of  agriculturists  and  non-agriculturists  will remain  as  they  were.  But  if  to  yield  the  food  of the  additional  4,000,000  of  people  the  fresh  ground cultivated  requires  "an  additional  quantity  of  labor
+"  with  a  proportionally  less  return,"  then  a  larger number  than  2,000,000  of  the  increased  population must  be  employed  in  producing  food  for  themselves and  the  other  2,000,000.  Let  that  larger  number be  3,000,000,  and  then  5,000,000  of  agriculturists will  be  employed  in  producing  the  food  of  8,000,000 of  people.  The  agriculturists  constituted  one-half of  the  population  before  its  increase,  they  will  now constitute  live-eighths  of  it.  And  if  the  numbers of  the  community  continue  to  increase,  and  the ground  from  which  their  additional  supplies  of  food are  raised,  continues  to  absorb  "an  additional  quan-
+"  tity  of  labor  with  a  proportionally  less  return," then  the  numbers  of  the  cultivators  must  also  continue to  increase  relatively  to  the  numbers  of  the non-cultivators.
 
 280  Rents.
 
@@ -5609,7 +5899,11 @@ additional  portions  of  the  produce  of  the  old  soils    sect.  a.
 
 will  continue  to  be  transferred  to  the  landlords  as
 
-surplus  profits,  in  order  to  equalize  the  profits  made  cations  of' by  all  the  cultivators;  and  a  larger  proportion  of '^"^^^i^jj^j^i the  whole  produce  Avill  thus,  step  by  step,  assume  Efficiency. the  shape  of  rent\  In  any  country,  therefore,  in which  there  has  been  a  general  rise  of  rents,  proceeding "from  the  employment  of  an  additional "  quantity  of  labor  with  a  proportionally  less  re-"  turn,"  and  the  consequent  transmutation  of  a  part of  the  produce  of  the  old  soils  into  rent,  these two  results  must  be  observable :  First,  the  industry of  a  larger  proportion  of  the  population  must  be devoted  to  agriculture ;  Secondly,  the  proportion  of the  gross  produce  paid  to  the  landlords,  as  rent, must  have  increased.  If  these  two  results  are  not observable,  these  rents  must  have  increased  from some  other  cause  or  causes,  and  not  from  "  the "  employment  of  additional  labor  in  agriculture "  with  a  proportionally  less  return ;"  and  in  that case,  ]Mr.  Ricardo  and  his  school  must  have  been wrong,  when  they  supposed  this  last  to  be  the  only possible  cause  of  increasing  rents.
+surplus  profits,  in  order  to  equalize  the  profits  made  cations  of' by  all  the  cultivators;  and  a  larger  proportion  of '^"^^^i^jj^j^i the  whole  produce  Avill  thus,  step  by  step,  assume  Efficiency. the  shape  of  rent\  In  any  country,  therefore,  in which  there  has  been  a  general  rise  of  rents,  proceeding "from  the  employment  of  an  additional
+"  quantity  of  labor  with  a  proportionally  less  re-
+"  turn,"  and  the  consequent  transmutation  of  a  part of  the  produce  of  the  old  soils  into  rent,  these two  results  must  be  observable :  First,  the  industry of  a  larger  proportion  of  the  population  must  be devoted  to  agriculture ;  Secondly,  the  proportion  of the  gross  produce  paid  to  the  landlords,  as  rent, must  have  increased.  If  these  two  results  are  not observable,  these  rents  must  have  increased  from some  other  cause  or  causes,  and  not  from  "  the
+"  employment  of  additional  labor  in  agriculture
+"  with  a  proportionally  less  return ;"  and  in  that case,  ]Mr.  Ricardo  and  his  school  must  have  been wrong,  when  they  supposed  this  last  to  be  the  only possible  cause  of  increasing  rents.
 
 This  reasoning  is  so  obvious,  that  when  brought
 
@@ -5642,7 +5936,9 @@ that   increase.     That   there   has   been  a  great  aug-  ^^^'  g"*
 
 mentation  of  the  relative  numbers  of  the  non-agri-
 
-cultural  classes,  is  a  fact  almost  equally  notorious,  ^"if^*^  °^ The  returns  to  the  two  last  population  acts,  prove  that  f^^^^  '^ this  process  is  still  going  on.  The  non-agriculturists  creased in  England,  amount  at  present  to  double  the  agriculturists, a  proportion  so  widely  different  from  that which  prevails  in  other  parts  of  the  world,  as  to constitute  perhaps  the  most  striking  among  many peculiarities  in  the  economical  position  of  the  English population.  In  France,  before  the  Revolution, the  cultivators  were  as  4  to  1,  when  compared  with the  rest  of  the  people.  The  progress  of  the  other classes  has,  since  the  Revolution,  been  extremely rapid ;  instead  of  one-fifth,  they  now  constitute  onethird  of  the  whole  population.  France  has,  with the  exception  of  England,  the  largest  non-agricultural population  of  any  considerable  nation  on  the face  of  the  globe.  There  is  no  reason  whatever to  suppose,  that  the  cultivators  of  England  300 years  ago,  were  less  numerous,  when  compared  with the  rest  of  the  English  population,  than  those  of France  are  now,  compared  with  the  rest  of  the French  people.  The  change  which  has  so  completely reversed  their  relative  numbers,  and  given  so  great a  superiority  to  the  other  classes,  has  probably  been long  in  progress,  and  although  we  know  it  lately to  have  proceeded  with  considerable  rapidity,  those movements  of  the  different  branches  of  the  population, by  which  it  has  been  effected,  were  probably, at  the  commencement,  slow;  but  nothing  very
+cultural  classes,  is  a  fact  almost  equally  notorious,  ^"if^*^  °^ The  returns  to  the  two  last  population  acts,  prove  that  f^^^^  '^ this  process  is  still  going  on.  The  non-agriculturists  creased in  England,  amount  at  present  to  double  the  agriculturists, a  proportion  so  widely  different  from  that which  prevails  in  other  parts  of  the  world,  as  to constitute  perhaps  the  most  striking  among  many peculiarities  in  the  economical  position  of  the  English population.  In  France,  before  the  Revolution, the  cultivators  were  as  4  to  1,  when  compared  with the  rest  of  the  people.  The  progress  of  the  other classes  has,  since  the  Revolution,  been  extremely rapid ;  instead  of  one-fifth,  they  now  constitute  onethird  of  the  whole  population.  France  has,  with the  exception  of  England,  the  largest  non-agricultural population  of  any  considerable  nation  on  the face  of  the  globe.  There  is  no  reason  whatever to  suppose,  that  the  cultivators  of  England  300 years  ago,  were  less  numerous,  when  compared  with the  rest  of  the  English  population,  than  those  of
+France  are  now,  compared  with  the  rest  of  the
+French  people.  The  change  which  has  so  completely reversed  their  relative  numbers,  and  given  so  great a  superiority  to  the  other  classes,  has  probably  been long  in  progress,  and  although  we  know  it  lately to  have  proceeded  with  considerable  rapidity,  those movements  of  the  different  branches  of  the  population, by  which  it  has  been  effected,  were  probably, at  the  commencement,  slow;  but  nothing  very
 
 284  Rents.
 
@@ -5656,7 +5952,12 @@ Rents  is      following  Statement   is   from   Adam   Smith.     After
 
 trom  in.  "
 
-creased  asscrting,  that  in  more  ancient  times,  nearly  the  whole of  the  produce  belonged  to  the  landlord,  he  goes  on to  say,  "  In  the  present  state  of  Europe,  the  share **  of  the  landlord  seldom  exceeds  a  third,  sometimes *'  not  a  fourth  part  of  the  whole  produce  of  the  land. *'  The  rent  of  land,  however,  in  all  the  improved "  parts  of  the  country,  has  been  tripled  and  qua-*'  drupled  since  those  ancient  times ;  and  this  third "  or  fourth  part  of  the  annual  produce  is,  it  seems, "  three  or  four  times  greater  than  the  whole  had *'  been  before.  In  the  progress  of  itnprovement, "  rentf  though  it  increases  in  proportion  to  the  ex-*'  tent,  diminishes  in  proportion  to  the  produce  of "  the  land.''  Various  returns  made  to  the  Board of  Agriculture  shew,  that  the  third  or  fourth  part mentioned  by  Adam  Smith,  as  having  become  in his  time  the  ordinary  share  of  the  landlords  in  the produce,  is  a  larger  proportion  than  they  now  obtain ^  a  fact  to  be  expected,  if  his  doctrine,  contained in  the  sentence  just  printed  in  Italics,  be correct.
+creased  asscrting,  that  in  more  ancient  times,  nearly  the  whole of  the  produce  belonged  to  the  landlord,  he  goes  on to  say,  "  In  the  present  state  of  Europe,  the  share **  of  the  landlord  seldom  exceeds  a  third,  sometimes *'  not  a  fourth  part  of  the  whole  produce  of  the  land. *'  The  rent  of  land,  however,  in  all  the  improved
+"  parts  of  the  country,  has  been  tripled  and  qua-*'  drupled  since  those  ancient  times ;  and  this  third
+"  or  fourth  part  of  the  annual  produce  is,  it  seems,
+"  three  or  four  times  greater  than  the  whole  had *'  been  before.  In  the  progress  of  itnprovement,
+"  rentf  though  it  increases  in  proportion  to  the  ex-*'  tent,  diminishes  in  proportion  to  the  produce  of
+"  the  land.''  Various  returns  made  to  the  Board of  Agriculture  shew,  that  the  third  or  fourth  part mentioned  by  Adam  Smith,  as  having  become  in his  time  the  ordinary  share  of  the  landlords  in  the produce,  is  a  larger  proportion  than  they  now  obtain ^  a  fact  to  be  expected,  if  his  doctrine,  contained in  the  sentence  just  printed  in  Italics,  be correct.
 
 '  Some  of  these  returns  may  be  seen  in  Mr.  Lowe's  book, 2nd  edit.  p.  155.  It  will  be  observed,  that  the  expenses  only are  there  compared  with  the  rent ;  adding  profits  on  the  lowest possible  scale,  it  will  be  seen  that  the  rent  must  have  ordinarily been  about  one-fifth  of  the  gross  produce.  Even  this  exceeds the  usual  calculations  of  some  experienced  land-valuers.
 
@@ -5674,7 +5975,9 @@ as  rent,  has  diminished.     It  follows  from  the  pre-  i^^nts  is
 
 ceding  principles  and  calculations,  that  the  general  creased
 
-rise  of  rents  which  has  taken  place,  has  not  "pro-*'  ceeded  from  the  employment  of  an  additional "  quantity  of  labor  with  a  proportionally  less  re-"  turn,"  but  from  some  cause  or  causes  essentially distinct  from  that,  and  attended  by  opposite  results.
+rise  of  rents  which  has  taken  place,  has  not  "pro-*'  ceeded  from  the  employment  of  an  additional
+"  quantity  of  labor  with  a  proportionally  less  re-
+"  turn,"  but  from  some  cause  or  causes  essentially distinct  from  that,  and  attended  by  opposite  results.
 
 It  appears  then,  as  the  last  result  of  our  analysis, that  the  increased  rents  of  this  country  have proceeded  from  better  farming  and  greater  produce^
 
@@ -5686,7 +5989,8 @@ There  are  persons,  no  doubt,  and  more  perhaps among  the  ranks  of  the 
 
 Bents.
 
-Rents  is from  increased Produce.
+Rents  is from  increased
+Produce.
 
 Book  I.    to   the    liuiTian   race,    and    forcing   themselves   into
 Chap.  vu.  ^       general  observation.     On  these  subjects,  there-
@@ -5743,7 +6047,9 @@ lative   position   in    the   community,    must   emanate
 from  more  wholesome   and  more  abundant  sources.
 
 '  Ricardo,  Essay  on  the  Infiuence  of  a  low  price,  &c.  p.  20.
-"  It  follows  then,  that  the  interest  of  the  landlord  is  always "  opposed  to  the  interests  of  every  otlier  class  in  the  conimu-'«  nity."
+"  It  follows  then,  that  the  interest  of  the  landlord  is  always
+"  opposed  to  the  interests  of  every  otlier  class  in  the  conimu-
+'«  nity."
 
 288  Rents.
 
@@ -5800,7 +6106,8 @@ Landlords  panicd  by  a  corresponding  or  a  greater  increase to  thEf*  of 
 of  the  rate  of  profits,  and  of  the  revenues  of  the capitalists ;  and  need  only  cease  when  the  productive powers  of  mankind  have  reached  their  ultimate limit.  It  is  then,  unquestionably,  a  momentary advantage  to  the  laborer,  that  his  wages  should  increase at  the  expence  of  the  profits  of  the  capitalist.
 But  his  interests,  and  those  of  the  capitalists,  are not,  therefore,  in  perpetual  opposition ;  because  his prosperity,  if  it  is  to  be  permanent  and  progressive, can  only  exist  under  circumstances  in  which  it  is perfectly  compatible  with  the  undiminished  means and  revenues  of  his  employers.
 
-In  like  manner,  the  productive  power  of  labor being  stationary,  the  rate  of  profits  may  rise  from a  diminution  of  wages ;  and  the  capitalists  have, therefore,  a  momentary  advantage  in  the  depression of  the  laboring  classes.  But  the  arrangements  of Providence  are  such,  that  their  great  and  permanent interests  can  safely  rest  on  no  such  gloomy  foundation. As  the  poverty  and  degradation  of  the  population proceeds,  the  productive  powers  of  the  laboring classes,  and  after  a  certain  point,  the  security of  property,  diminish.  We  have  an  example  of  the first  of  these  effects  in  the  serfs  of  Eastern  Europe, and  of  the  last  in  Ireland.  The  serf  does  but  ouethird  of  the  labor  of  the  well  paid  freeman ;  and
+In  like  manner,  the  productive  power  of  labor being  stationary,  the  rate  of  profits  may  rise  from a  diminution  of  wages ;  and  the  capitalists  have, therefore,  a  momentary  advantage  in  the  depression of  the  laboring  classes.  But  the  arrangements  of
+Providence  are  such,  that  their  great  and  permanent interests  can  safely  rest  on  no  such  gloomy  foundation. As  the  poverty  and  degradation  of  the  population proceeds,  the  productive  powers  of  the  laboring classes,  and  after  a  certain  point,  the  security of  property,  diminish.  We  have  an  example  of  the first  of  these  effects  in  the  serfs  of  Eastern  Europe, and  of  the  last  in  Ireland.  The  serf  does  but  ouethird  of  the  labor  of  the  well  paid  freeman ;  and
 
 Rents.  291
 
@@ -5934,7 +6241,9 @@ cause  has  contributed  nothing  to  any  increase  which
 
 £Sdiorfs°^  has  taken  place  in  the  rental  of  a  country :  — finally, not  opposed  ^2iX  althougli  the  generation  of  rents  from  this  partiother  cular  source  is  prejudicial  to  the  nation,  the  general interests  of  the  landlords  are  not  on  this  account hostile  to  the  progress  of  the  industry  and  wealth of  the  people,  since  their  continuous  prosperity  rests always  on  other  foundations.
 
-We  adduced  facts  and  reasons  to  shew,  that "  the  employment  of  additional  labor  without  a  pro-"portional  return,"  has  in  truth  had  no  share  in elevating  the  rental  of  our  own  country;  and  have pointed  out  that  although  it  is,  strictly  speaking, a  possible  source  of  inceased  revenue  of  the  landed proprietors,  yet  it  is  not,  as  the  establishment  of more  efficient  and  complete  cultivation  is,  a  constant and  necessary  source  of  such  an  increase, wherever  the  wealth,  and  skill,  and  industry  of  a body  of  farmers  are  progressive.
+We  adduced  facts  and  reasons  to  shew,  that
+"  the  employment  of  additional  labor  without  a  pro-
+"portional  return,"  has  in  truth  had  no  share  in elevating  the  rental  of  our  own  country;  and  have pointed  out  that  although  it  is,  strictly  speaking, a  possible  source  of  inceased  revenue  of  the  landed proprietors,  yet  it  is  not,  as  the  establishment  of more  efficient  and  complete  cultivation  is,  a  constant and  necessary  source  of  such  an  increase, wherever  the  wealth,  and  skill,  and  industry  of  a body  of  farmers  are  progressive.
 
 We  are  conscious  that  this  peculiar  source  of a  possible  rise  of  rents  has  been  dwelt  on  at somewhat  greater  length  than  its  relative  importance may  seem  to  warrant.  The  reasons  for  this havx;  been  already  intimated.  The  influence  of  a decreasing  fertility  of  the  soils  last  cultivated  on the  progress  of  rents,  and  the  manner  in  which the  interests  of  the  whole  population  are  affected by  the  process,  have  lately  attracted  much  peculiar and  anxious  attention,  and  become  the  basis  of
 much    fallacious    reasoning    and    wild    spccidation.
@@ -5961,7 +6270,9 @@ i^Sorfs"  produces  very  unequal  returns,  shew  an  occasional toffi°^  disp
 When  adopted  by  Mr.  Ricardo,  they  became  unluckily the  sole  foundation  of  an  extensive  system  of political  philosophy,  embracing  the  whole  subject  of rents,  wages,  profits  and  taxes;  and  attempting  to explain,  in  a  series  of  logical  deductions,  drawn  from this  narrow  foundation,  all  the  causes  which  in  progress of  nations  regulate  the  revenues  of  the  different
 classes  of  society ' .     It  was  of  course  essential  to  the
 
-'  "  In  treating  on  the  subject  of  the  profits  of  capital,  it "  is  necessary  to  consider  the  principles  which  regulate  the  rise "  and  fall  of  rent;  as  rent  and  profits,  it  will  be  seen,  have  a  very
+'  "  In  treating  on  the  subject  of  the  profits  of  capital,  it
+"  is  necessary  to  consider  the  principles  which  regulate  the  rise
+"  and  fall  of  rent;  as  rent  and  profits,  it  will  be  seen,  have  a  very
 "  intimate  connection  with  each  other."     Ricardo,  Essay  on  the
 
 Influence
@@ -5984,7 +6295,8 @@ price  has   been  increased^.     From  a  system  which
 
 Influence  of  low  Price  of  Corn  on  the  Profits  of  Stock,  Introduction, p.  1.  '•'  The  general  profits  of  stock  depend  wholly "  on  the  profits  of  the  last  portion  of  capital  employed  on  the "  land."  Ricardo,  Ibid.  p.  20.  "  But  I  think  it  may  be  most "  satisfactorily  proved,  that  in  every  society  advancing  in  wealth "  and  population,  independently  of  the  effect  produced  by  libe-"  ral  or  scanty  wages,  general  profits  must  fall  unless  there  be "  improvements  in  agriculture,  or  corn  can  be  imported  at  a **  cheaper  price.  It  seems  the  necessary  result  of  the  principles "  which  have  been  stated  to  regulate  the  progress  of  rent."  Ricardo, Ibid.  p.  22.  But  those  who  are  at  all  acquainted  with Mr.  Ricardo's  writings,  will  want  no  extracts  to  prove  to  them the  manner  in  which  his  notions,  as  to  the  one  peculiar  source of  rents,  served  as  a  basis  for  all  his  speculations  on  the  distribution of  wealth.
 
-^  "  If,  by  the  introduction  of  the  turnip  husbandry,  or  by '*  the  use  of  a  more  invigorating  manure,  I  can  obtain  the
+^  "  If,  by  the  introduction  of  the  turnip  husbandry,  or  by
+'*  the  use  of  a  more  invigorating  manure,  I  can  obtain  the
 "  same  produce  witli  less  capital,  I  shall  lo7ver  rent."     Ricardo
 
 on
@@ -6014,7 +6326,8 @@ of  the  owners  of  profits  to  accumulate,  to  be  depend-    g^^t  ^
 
 ant  on  the  rate  of  profit,  it  followed  that  at  every     ■
 
-fall  in  the  rate  of  profit,  the  national  power  of  ac-  ilndSords** cumulation  was  diminished,  and  a  disastrous  check  "°t2°of given  to  the  sole  means  of  providing  for  an  in-  jijier creasing  population.  There  is  no  one  of  these  various positions  which  is  not  partially  or  altogether false;  but  to  persons  possessed  with  an  opinion  of their  truth,  the  great  original  error  of  supposing every  increase  of  rent  to  indicate  a  corresponding diminution  in  the  returns  yielded  by  agriculture to  the  producing  classes,  seemed  to  lead  at  once to  the  conclusion,  that  at  every  step  in  the  elevation of  rents,  the  elements  of  national  prosperity were  weakened,  and  the  other  classes  of  the  community exposed  to  corresponding  privations.  These views  are  embodied  in  many  striking  passages  of Mr.  Ricardo's  writings,  which  form  the  framework of  a  system  erected  by  him  and  finished  by  others who  have  adopted  his  views.  Those  who  will  take the  trouble  of  turning  to  his  publications,  will  find him  declaring  in  different  passages,  some  of  which have  been  already  quoted,  that  the  increasing  rents proceed  always,  not  from  additional  wealth  created on  the  soil,  but  from  a  transfer  of  wealth  which before  existed  into  the  hands  of  the  landlords :  that rent  invariably  proceeds  from  the  application  of  additional capital  to  agriculture  with  a  diminished  return :  that  nothing  which  does  not  alter  the  relative fertility  of  the  lands  cultivated  can  increase  rents:
+fall  in  the  rate  of  profit,  the  national  power  of  ac-  ilndSords** cumulation  was  diminished,  and  a  disastrous  check  "°t2°of given  to  the  sole  means  of  providing  for  an  in-  jijier creasing  population.  There  is  no  one  of  these  various positions  which  is  not  partially  or  altogether false;  but  to  persons  possessed  with  an  opinion  of their  truth,  the  great  original  error  of  supposing every  increase  of  rent  to  indicate  a  corresponding diminution  in  the  returns  yielded  by  agriculture to  the  producing  classes,  seemed  to  lead  at  once to  the  conclusion,  that  at  every  step  in  the  elevation of  rents,  the  elements  of  national  prosperity were  weakened,  and  the  other  classes  of  the  community exposed  to  corresponding  privations.  These views  are  embodied  in  many  striking  passages  of
+Mr.  Ricardo's  writings,  which  form  the  framework of  a  system  erected  by  him  and  finished  by  others who  have  adopted  his  views.  Those  who  will  take the  trouble  of  turning  to  his  publications,  will  find him  declaring  in  different  passages,  some  of  which have  been  already  quoted,  that  the  increasing  rents proceed  always,  not  from  additional  wealth  created on  the  soil,  but  from  a  transfer  of  wealth  which before  existed  into  the  hands  of  the  landlords :  that rent  invariably  proceeds  from  the  application  of  additional capital  to  agriculture  with  a  diminished  return :  that  nothing  which  does  not  alter  the  relative fertility  of  the  lands  cultivated  can  increase  rents:
 that   improvements  in   agriculture   do  not   increase
 
 304  Rents.
@@ -6030,7 +6343,8 @@ not  opposed  ^^X  cverv  risc  in  rents  is  a  mere  transfer  of  value,
 to  those  of  ^  n       1  J  •
 
 other  advantageous  only  to  the  landlords,  and  proportionably  injurious  to  the  consumers :  and,  finally,  that the  interests  of  the  landlords  are  always  opposed to  those  of  every  other  class  in  the  community".
-The  erroneous  views  in  which  these  positions  originated, proceeded  no  doubt  from  imperfect  observation and  hasty  reasoning;  there  is  no  reason whatever  to  believe,  that  they  were  prompted  by malignity,  or  put  in  circulation  to  create  mischief. But,  however  calm  and  free  from  thought of  evil  may  be  the  philosophy  from  which  false political  theories  are  engendered,  they  are  no  sooner afloat  and  current  in  the  world,  than  they  necessarily come  into  contact  with  prejudices  and  passions which  convert  them  into  sources  of  very  serious delusions.  Mistaken  views  and  excited  feelings  as to  the  sources  of  the  prosperity  of  the  landed  proprietors, like  those  which  have  lately  prevailed  in England,  have  a  double  bad  effect.  They  lead the  people  to  look  with  jaundiced  and  angry  eyes upon  augmentations  in  the  revenue  of  the  propri-
+The  erroneous  views  in  which  these  positions  originated, proceeded  no  doubt  from  imperfect  observation and  hasty  reasoning;  there  is  no  reason whatever  to  believe,  that  they  were  prompted  by malignity,  or  put  in  circulation  to  create  mischief. But,  however  calm  and  free  from  thought of  evil  may  be  the  philosophy  from  which  false political  theories  are  engendered,  they  are  no  sooner afloat  and  current  in  the  world,  than  they  necessarily come  into  contact  with  prejudices  and  passions which  convert  them  into  sources  of  very  serious delusions.  Mistaken  views  and  excited  feelings  as to  the  sources  of  the  prosperity  of  the  landed  proprietors, like  those  which  have  lately  prevailed  in
+England,  have  a  double  bad  effect.  They  lead the  people  to  look  with  jaundiced  and  angry  eyes upon  augmentations  in  the  revenue  of  the  propri-
 
 '  See  too  on  this  point  MaccuUoch.
 
@@ -6079,7 +6393,8 @@ of  Fanner  s  '  "     ^
 
 Rents.  more  prevalent  systems,  the  results  of  which  decide the  fortunes  and  condition  of  the  largest  portion of  the  human  race :  at  other  times,  to  confound  and confuse  things  and  circumstances  essentially  different, under  the  cover  of  imperfect  analogies,  made more  illusory  by  the  careless  use  of  general  terms, and  idle  attempts  to  reason  deductively  from  them.
 
-We  are  all,  as  Englishmen,  occasionally  more liable  than  could  be  wished,  to  some  of  these  mistakes; we  are  much  too  prone  to  consider  the state  of  society  in  which  we  exist  as  a  type  of  all others,  and  this  narrow  and  mistaken  assumption is  necessarily  the  parent  of  much  ignorance  and many  errors.  England  is,  in  fact,  at  the  extreme end  and  verge  of  the  economical  career  of  nations, as  far  as  that  career  is  yet  known ;  at  a  point  not yet  reached  by  any  other  considerable  community ; and  one  which  has  placed  her  in  a  position,  if not  more  desirable,  yet  very  different  from  theirs  \ We  see  men  here,  in  agriculture  as  well  as  in  all the  other  branches  of  human  industry,  aiding  their native  powers  of  production  by  the  use  of  an  unusually large  mass  of  accumulated  stock,  which  the
+We  are  all,  as  Englishmen,  occasionally  more liable  than  could  be  wished,  to  some  of  these  mistakes; we  are  much  too  prone  to  consider  the state  of  society  in  which  we  exist  as  a  type  of  all others,  and  this  narrow  and  mistaken  assumption is  necessarily  the  parent  of  much  ignorance  and many  errors.  England  is,  in  fact,  at  the  extreme end  and  verge  of  the  economical  career  of  nations, as  far  as  that  career  is  yet  known ;  at  a  point  not yet  reached  by  any  other  considerable  community ; and  one  which  has  placed  her  in  a  position,  if not  more  desirable,  yet  very  different  from  theirs  \
+We  see  men  here,  in  agriculture  as  well  as  in  all the  other  branches  of  human  industry,  aiding  their native  powers  of  production  by  the  use  of  an  unusually large  mass  of  accumulated  stock,  which  the
 
 ^  I  ought,  perhaps,  to  except  the  Low  Countries;  but  I shall  have  occasion  -to  shew  hereafter,  that  although  fanners rents  prevail  extensively  in  those  countries,  their  economical position  is  still  very  different  from  that  of  England.
 
@@ -6138,7 +6453,8 @@ Observations  on  some  circumstances  in  the  actual  Chap.  ▼«. position  
 
 X  •  ii-  !•-/•/•  A'.    Position  of
 
-In  surveying  this  subject  of  farmers  rents,  it  England. is  not  easy,  perhaps  it  is  not  desirable,  to  avoid quitting  the  contemplation  of  them  in  a  general and  abstract  point  of  view,  for  the  purpose  of  applying the  principles  which  arise  out  of  that  survey to  the  case  of  England,  and  to  the  peculiarities  of its  actual  condition :  and  meaning  to  steer  as  clear as  possible  of  every  thing  commonly  called  politics, there  are  a  few  observations  of  this  description  which I  cannot  turn  aside  from  making.
+In  surveying  this  subject  of  farmers  rents,  it  England. is  not  easy,  perhaps  it  is  not  desirable,  to  avoid quitting  the  contemplation  of  them  in  a  general and  abstract  point  of  view,  for  the  purpose  of  applying the  principles  which  arise  out  of  that  survey to  the  case  of  England,  and  to  the  peculiarities  of its  actual  condition :  and  meaning  to  steer  as  clear as  possible  of  every  thing  commonly  called  politics, there  are  a  few  observations  of  this  description  which
+I  cannot  turn  aside  from  making.
 
 It  is,  we  have  seen,  on  the  increasing  wealth and  progressive  skill  of  the  agricultural  capitalist, tbe  farmer,  that  the  steady  progress  of  the  landed body  is  independent.  Not  a  step  can  be  made  in agriculture,  not  one  improvement,  not  a  single  portion of  new  power  introduced  into  the  art  of  cultivation, which  does  not,  if  generally  adopted,  by  its unequal  effects  over  the  surface  of  the  country,  raise the  mass  of  rents.  The  property  and  the  energy  and mental  activity  of  the  farmers,  are  thus  the  mainstay, the  sole  permanent  reliance  of  the  landlords.
 Every  circumstance  which  diminishes  the  means, the  security,  or  the  hopefulness  and  energy  of  these agents  of  cultivation,  must  be  proportionably  detrimental to  the  best  interests  of  the  proprietors.  I think  there  is  little  doubt,  that  if  the  changes  and fluctuations  which  have  occurred  since  the  peace,  had not  crippled  the  means  and  damped  the  enterprise  of
@@ -6178,7 +6494,8 @@ g^^*  J"'  sible  reduction   of  home,   may  be   compensated   by
 
 the  extension  of  foreign,  demand.  This,  in  practice, ]to*Und  ^^  ^^  **"^y  ^^^^  ^^  ^  certain  extent ;  but  this  question would  provoke  discussion,  and  we  will  suppose  it true  to  any  extent.  Still  it  is  clear  that  foreign demand  is  not  likely  to  be  suddenly  created,  to counteract  the  effects  of  sudden  contractions  of  the domestic  traffic ;  and  that  therefore  a  period  of  considerable distress  and  languor,  perhaps  ruin  and calamity,  must  follow  all  such  contractions.
 
-It  is  the  evident  interest  of  the  non-agriculturists then,  that  whatever  changes  take  place  in foreign  demand,  the  home  market  should  be  prosperous, because  it  is  their  largest  market;  and that  it  should  not  vary,  because  such  variations must  affect  their  own  prosperity.  If  the  unchecked career  of  the  farmers  is  essentially  connected with  the  prosperous  fortunes  both  of  the landed  proprietors,  and  of  the  non-agricultural classes,  it  must  obviously  be  closely  connected  with the  prosperous  fortune  of  the  nation;  and  no  plan of  legislation  can  be  sound  and  wise,  which  does not  cautiously  avoid  any  measures  likely  to  destroy either  the  means  or  the  spirit  of  the  agricultural capitalists.  Now  considering  how  many  interests are  bound  up  in  the  results  of  wise  and  cautious legislation,  whenever  the  interests  of  the  agricultural capitalists  are  concerned,  it  is  singularly  unlucky that  such  a  question  as  that  of  the  "  Corn Laws"  should  exist,  which  seems  fated  never  to  be
+It  is  the  evident  interest  of  the  non-agriculturists then,  that  whatever  changes  take  place  in foreign  demand,  the  home  market  should  be  prosperous, because  it  is  their  largest  market;  and that  it  should  not  vary,  because  such  variations must  affect  their  own  prosperity.  If  the  unchecked career  of  the  farmers  is  essentially  connected with  the  prosperous  fortunes  both  of  the landed  proprietors,  and  of  the  non-agricultural classes,  it  must  obviously  be  closely  connected  with the  prosperous  fortune  of  the  nation;  and  no  plan of  legislation  can  be  sound  and  wise,  which  does not  cautiously  avoid  any  measures  likely  to  destroy either  the  means  or  the  spirit  of  the  agricultural capitalists.  Now  considering  how  many  interests are  bound  up  in  the  results  of  wise  and  cautious legislation,  whenever  the  interests  of  the  agricultural capitalists  are  concerned,  it  is  singularly  unlucky that  such  a  question  as  that  of  the  "  Corn
+Laws"  should  exist,  which  seems  fated  never  to  be
 approached  without  provoking   an  angry  and  head-
 
 Rents.  313
@@ -6212,7 +6529,9 @@ the    direct   and   indirect    pressure   of  which,    it    is    gect «"
 
 difficult  for  the   farmer   himself  to   calculate;    and
 
-which  it  is  probable  therefore,  that  in  all  cases  he  England"^ exaggerates;  and  in  the  next  place  they  form a  much  more,  a  very  much  more,  serious  addition to  the  necessary  price  of  agricultural  produce  in England,  than  a  mere  arithmetical  calculation would  lead  us  to  conclude  they  did:  and  they  do this,  because  their  pressure  is  unequally  distributed, and  falls  by  far  the  most  heavily  on  those  poorer soils,  the  expence  of  cultivating  which  must  in  the long  run,  (abstracting  from  the  effects  of  foreign importation)  determine  the  average  prices  of  raw produce.  This  circumstance  alone  forms  a  sufficiently urgent  reason  for  attempting  such  alterations as  might  get  rid  of  this  unnatural,  and  certainly not  desirable,  interference  with  the  level  of English  prices.
+which  it  is  probable  therefore,  that  in  all  cases  he  England"^ exaggerates;  and  in  the  next  place  they  form a  much  more,  a  very  much  more,  serious  addition to  the  necessary  price  of  agricultural  produce  in
+England,  than  a  mere  arithmetical  calculation would  lead  us  to  conclude  they  did:  and  they  do this,  because  their  pressure  is  unequally  distributed, and  falls  by  far  the  most  heavily  on  those  poorer soils,  the  expence  of  cultivating  which  must  in  the long  run,  (abstracting  from  the  effects  of  foreign importation)  determine  the  average  prices  of  raw produce.  This  circumstance  alone  forms  a  sufficiently urgent  reason  for  attempting  such  alterations as  might  get  rid  of  this  unnatural,  and  certainly not  desirable,  interference  with  the  level  of
+English  prices.
 
 But  all  merely  economical  considerations  really sink  into  utter  insignificance,  when  we  turn  to  the fearfid  mass  of  moral  and  political  mischief  which they  have  brought  into  action  \  It  is  not  too  much to  say,  that  they  have  thoroughly  destroyed  the  happiness of  the  agricultural  peasantry,  and  corrupted
 their  habits  as  laborers  and  as  men.     These  effects
@@ -6367,7 +6686,8 @@ SMt  8 '   *^®  introduction  of  a  body  of  agricultural  capitalists,
 
 Conciusion.  gjice,)  have  limited  rents  to  those  surplus  profits, which  can  be  realized  on  particular  spots  of  ground.
 Perhaps  this  is  the  place  to  notice  an  attempt,  which it  has  been  suggested  to  me  may  still  be  made,  to reduce  all  rents  to  rents  of  this  last  description.
-Those,  it  has  been  said,  who  maintain  that  rents always  consist  in  unequal  returns  to  equal  portions of  capital,  and  in  such  unequal  returns  alone,  may still  refuse  to  admit,  that  the  history  which  has been  given  of  the  nature  and  origin  of  peasants' rents,  is  any  refutation  of  their  narrow  system.  I should  not  have  anticipated  such  an  attempt:  but I  can  conceive  it  possible.
+Those,  it  has  been  said,  who  maintain  that  rents always  consist  in  unequal  returns  to  equal  portions of  capital,  and  in  such  unequal  returns  alone,  may still  refuse  to  admit,  that  the  history  which  has been  given  of  the  nature  and  origin  of  peasants' rents,  is  any  refutation  of  their  narrow  system.  I should  not  have  anticipated  such  an  attempt:  but
+I  can  conceive  it  possible.
 
 There  often  exists  unquestionably  among  the labor  or  produce  rents  paid  by  every  class  of  peasant tenantry,  a  portion  of  the  payment,  which  may be  traced  to  the  superior  quality  of  some  parts  of  the soil.  The  landlord  of  a  serf  peasantry  gets  more labor  from  the  same  space  when  the  land  is  good, than  he  does  when  it  is  bad.  The  landlord  of  ryots, metayers,  or  cottiers,  finds  his  produce  or  money rents  greater  on  the  good  soils,  than  on  the  inferior. We  have  already  seen,  however,  that  such a  difference  has  nothing  to  do  with  the  origin,  or with  the  form  of  such  rents,  and  exists  as  a  quantity unknown  or  unobserved  by  those  who  pay,  or those  who  receive  them,  amidst  the  action  of  the causes  which  have  been  pointed  out  as  practically
 determining   their    variations.      There   is    one   very
@@ -6412,7 +6732,8 @@ their  ornaments   and    their    strength.      It   supplies
 
 Conclusion,  g^^tes  with  leaders  in  war,  and  rulers  in  peace; gives  birth  to  the  useful  and  the  elegant  arts ; and  yields,  directly  or  indirectly,  those  means  and opportunities  of  leisure,  which  are  the  parents  of literature,  and  of  all  accumulated  and  transmitted knowledge.
 
-If  the  existence  and  general  progress  of  rents is  identical  with  the  extent  and  growth  of  the sources  of  civilization,  their  peculiar  forms  exercise a  no  less  dominant  influence  on  all  the  most important  distinguishing  characteristics  of  nations, and  of  classes  of  nations.  Nor  is  this  the  case only  in  the  infancy  of  communities ;  we  have  already seen,  that  with  the  exception  of  our  country, and  of  one  or  two  others,  all,  even  the  leading people  of  the  earth,  are  still  agricultural; that  is,  by  far  the  largest  portion  of  their  industrious population  is  employed  in  agriculture ;  and we  have  too,  good  reason  to  believe,  that  their condition  in  this  respect  will  change  slowly,  where it  changes  at  all.  But  among  nations  so  situated, (forming  the  majority  of  the  inhabitants  of  the world)  so  it  is,  and  ever  must  be,  that  the  productive powers  of  their  population,  their  joint  wealth and  strength,  the  elements  of  most  of  their  political institutions,  and  of  many  of  their  moral  characteristics, can  only  be  understood  and  weighed, after  a  thorough  investigation  into  the  habits,  the
+If  the  existence  and  general  progress  of  rents is  identical  with  the  extent  and  growth  of  the sources  of  civilization,  their  peculiar  forms  exercise a  no  less  dominant  influence  on  all  the  most important  distinguishing  characteristics  of  nations, and  of  classes  of  nations.  Nor  is  this  the  case only  in  the  infancy  of  communities ;  we  have  already seen,  that  with  the  exception  of  our  country, and  of  one  or  two  others,  all,  even  the  leading people  of  the  earth,  are  still  agricultural; that  is,  by  far  the  largest  portion  of  their  industrious population  is  employed  in  agriculture ;  and we  have  too,  good  reason  to  believe,  that  their condition  in  this  respect  will  change  slowly,  where it  changes  at  all.  But  among  nations  so  situated,
+(forming  the  majority  of  the  inhabitants  of  the world)  so  it  is,  and  ever  must  be,  that  the  productive powers  of  their  population,  their  joint  wealth and  strength,  the  elements  of  most  of  their  political institutions,  and  of  many  of  their  moral  characteristics, can  only  be  understood  and  weighed, after  a  thorough  investigation  into  the  habits,  the
 ties,   the  relations,  the  revenues,  to  which   the  oc-
 
 Rents.  327
@@ -6504,7 +6825,9 @@ Pasre  6.
 
 o
 
-Narrative  of  a  visit  to  Brazil,  Chili,  Peru  and  the Sandwich  Islands,  during  the  Years  1821  and  1822,  by Charles  Farquhar  Mathison,  Esq.  p.  449-  —  The  King then  is  a  complete  autocrat — all  power,  all  property,  all persons  are  at  his  disposal :  the  chiefs  receive  grants  of land  from  him,  which  they  divide  and  let  out  again  in lots  to  their  dependants,  who  cultivate  it  for  the  use  of the  chief,  reserving  a  portion  for  their  own  subsistente.
+Narrative  of  a  visit  to  Brazil,  Chili,  Peru  and  the
+Sandwich  Islands,  during  the  Years  1821  and  1822,  by
+Charles  Farquhar  Mathison,  Esq.  p.  449-  —  The  King then  is  a  complete  autocrat — all  power,  all  property,  all persons  are  at  his  disposal :  the  chiefs  receive  grants  of land  from  him,  which  they  divide  and  let  out  again  in lots  to  their  dependants,  who  cultivate  it  for  the  use  of the  chief,  reserving  a  portion  for  their  own  subsistente.
 The  cultivators  are  not  paid  for  their  labour,  nor,  on the  other  hand,  do  they  pay  a  regular  rent  for  the land.  They  are  expected  to  send  presents  of  pigs, poultry,  tarrow,  and  other  provisions,  to  the  chief, from  time  to  time,  together  with  any  little  sums  of money  which  they  may  have  acquired  in  trade,  or  any
 other     property    which    it    may    suit    the    fancy    or    the
 
@@ -6580,7 +6903,8 @@ grants  larger  than    10,000  acres.
 
 III.  Page  21.
 
-Travels  from  Vienna  through  Lower  Hungary,  by Richard  Bright,  M.D.  p.  114. — But,  if  the  landlord  have reason  to  be  little  satisfied,  still  less  can  the  peasant  be  supposed to  rejoice  in  his  situation.  It  can  never  be  well,  to make  the  great  and  actually  necessary  part  of  society, — the labouring  class, — dependant  on  the  chances  of  a  good  or  bad harvest  for  its  existence.  A  man  of  capital  can  bear,  for a  year  or  two  years,  the  failure  of  his  crops ;  but,  let  a  cold east  wind  blow  for  one  night, — let  a  hail  storm  descend, — or  let  a  river  overflow  its  banks, — and  the  peasant,  who  has nothing  but  his  field,  starves  or  becomes  a  burthen  to
+Travels  from  Vienna  through  Lower  Hungary,  by
+Richard  Bright,  M.D.  p.  114. — But,  if  the  landlord  have reason  to  be  little  satisfied,  still  less  can  the  peasant  be  supposed to  rejoice  in  his  situation.  It  can  never  be  well,  to make  the  great  and  actually  necessary  part  of  society, — the labouring  class, — dependant  on  the  chances  of  a  good  or  bad harvest  for  its  existence.  A  man  of  capital  can  bear,  for a  year  or  two  years,  the  failure  of  his  crops ;  but,  let  a  cold east  wind  blow  for  one  night, — let  a  hail  storm  descend, — or  let  a  river  overflow  its  banks, — and  the  peasant,  who  has nothing  but  his  field,  starves  or  becomes  a  burthen  to
 his  Lord.     Of  this  I  have  seen  actual   proof,   not   only
 
 APPENDIX.  (9)
@@ -6593,7 +6917,8 @@ return   for   his    labour.
 
 IV.      Page  85.
 
-Burners  View  of  thePresent  State  of  Polafid^  p.  85. — When  a  young  peasant  marries,  his  lord  assigns  him a  certain  quantity  of  land,  sufficient  for  the  maintenance  of himself  and  family  in  the  poor  manner  in  which  they  are accustomed  to  live.  Should  the  family  be  numerous,  some little  addition  is  made  to  the  grant.  At  the  sanie  time,  the young  couple  obtain  also  a  few  cattle,  as  a  cow  or  two, with  steers  to  plow  their  land.  These  are  fed  in  the stubble,  or  in  the  open  places  of  the  woods,  as  the  season admits.  The  master  also  provides  them  with  a  cottage, with  implements  of  husbandry,  in  short,  with  all  their  little moveable  property.  In  consideration  of  these  grants,  the peasant  is  obliged  to  make  a  return  to  the  landholder  of  one half  of  his  labour ;  that  is,  he  works  three  days  in  the week  for  his  lord,  and  three  for  himself.  If  any  of  his cattle  die,  they  are  replaced  by  the  master ;  a  circumstance which  renders  him  ncffliffent  of  his  little  herd,  as  the  death or  loss  of  some  of  them  is  a  frequent  occurrence.  Wlien a  farmer  rents  a  farm,  the  villages  situated  on  it,  with  their inhabitants,  are  considered  as  included  in  the  contract ; and  the  farmer  derives  a  right  to  the  same  proportion  of the  labour  of  the  peasants  for  the  cultivation  of  that  farm, as  by  the  condition  of  their  tenure  they  are  bound  to  yield the  lord.  If  an  estate  be  sold,  the  peasants  are  likewise transferred,  of  course,  with  the  soil,  to  a  new  master,  subject to  the  same  conditions  as  before.  The  Polish  boors, therefore,  are  still  slaves ;  and  relatively  to  their  political existence,  absolutely  subject  to  the  will  of  their  lords,  as  in all  the  barbarism  of  the  feudal  times.  They  are  not  privileged to  quit  the  soil,  except  in  a  few  instances  of  complete enfranchisement;  and  if  they  were,  the  privilege,  for the  most  part,  would  be  merely  nominal :  for  whither should  they  go  .''  They  may  retire,  indeed,  into  the  recesses of  the  forest,  where  it  is  possible  they  may  not  be traced ;  and  it  is  probable,  that  in  times  past  many  re-
+Burners  View  of  thePresent  State  of  Polafid^  p.  85. —
+When  a  young  peasant  marries,  his  lord  assigns  him a  certain  quantity  of  land,  sufficient  for  the  maintenance  of himself  and  family  in  the  poor  manner  in  which  they  are accustomed  to  live.  Should  the  family  be  numerous,  some little  addition  is  made  to  the  grant.  At  the  sanie  time,  the young  couple  obtain  also  a  few  cattle,  as  a  cow  or  two, with  steers  to  plow  their  land.  These  are  fed  in  the stubble,  or  in  the  open  places  of  the  woods,  as  the  season admits.  The  master  also  provides  them  with  a  cottage, with  implements  of  husbandry,  in  short,  with  all  their  little moveable  property.  In  consideration  of  these  grants,  the peasant  is  obliged  to  make  a  return  to  the  landholder  of  one half  of  his  labour ;  that  is,  he  works  three  days  in  the week  for  his  lord,  and  three  for  himself.  If  any  of  his cattle  die,  they  are  replaced  by  the  master ;  a  circumstance which  renders  him  ncffliffent  of  his  little  herd,  as  the  death or  loss  of  some  of  them  is  a  frequent  occurrence.  Wlien a  farmer  rents  a  farm,  the  villages  situated  on  it,  with  their inhabitants,  are  considered  as  included  in  the  contract ; and  the  farmer  derives  a  right  to  the  same  proportion  of the  labour  of  the  peasants  for  the  cultivation  of  that  farm, as  by  the  condition  of  their  tenure  they  are  bound  to  yield the  lord.  If  an  estate  be  sold,  the  peasants  are  likewise transferred,  of  course,  with  the  soil,  to  a  new  master,  subject to  the  same  conditions  as  before.  The  Polish  boors, therefore,  are  still  slaves ;  and  relatively  to  their  political existence,  absolutely  subject  to  the  will  of  their  lords,  as  in all  the  barbarism  of  the  feudal  times.  They  are  not  privileged to  quit  the  soil,  except  in  a  few  instances  of  complete enfranchisement;  and  if  they  were,  the  privilege,  for the  most  part,  would  be  merely  nominal :  for  whither should  they  go  .''  They  may  retire,  indeed,  into  the  recesses of  the  forest,  where  it  is  possible  they  may  not  be traced ;  and  it  is  probable,  that  in  times  past  many  re-
 sorted to  this  expedient   to  escape  from  the  cruelties  of  a
 
 A  P  P  K  N  D  I  X  .
@@ -6602,7 +6927,8 @@ A  P  P  K  N  D  I  X  .
 
 tyrannical  master.  To  fly  from  a  mild  master  would  be obviously  against  their  interest.  To  quit  the  territory  of one  grandee  for  that  of  another,  must  commonly,  if  not always,  have  been  impracticable :  for  what  landholder would  choose  to  admit  a  fugitive  peasant,  and  thus  encourage a  spirit  of  revolt  ?  Again,  it  is  not  in  their  power, from  the  circumstances  of  their  condition,  to  sell  their labour  indifferently  to  this  or  that  master ;  and  if  such  obstacles did  not  oppose,  the  very  extent  of  the  Polish  farms, and  the  consequent  want  of  a  second  contiguous  employer, would  suffice  in  most  cases  to  preclude  a  change  of  masters.
 It  is  said  that  a  few  of  the  peasants  improve  the  little stock  which  is  committed  to  their  management,  accumulating some  small  property  ;  but  their  conduct  is  far  more frequently  marked  by  carelessness  and  a  want  of  forecast.
-Instances,  however,  of  this  accumulation,  begin  to  multiply  : for  one  effect  of  the  partition  has  been,  that  the  peasants are  less  liable  to  be  plundered.  Generally  speaking,  it does  not  appear  that  this  allowance  of  land  and  cattle  either is,  or  designed  to  be,  more  than  enough  for  their  scanty maintenance.  I  was  once  on  a  short  journey  with  a  nobleman, when  we  stopped  to  bait  at  the  farm-house  of  a  village, which  I  have  before  mentioned  as  a  common  custom  in Poland.  The  peasants  got  intelligence  of  the  presence  of their  lord,  and  assembled  in  a  body  of  twenty  or  thirty,  to prefer  a  petition  to  him.  I  was  never  more  struck  with the  appearance  of  these  poor  wretches,  and  the  contrast  of their  condition  with  that  of  their  master.  I  stood  at  a  distance, and  perceived  that  he  did  not  yield  to  their  supplication. When  he  had  dismissed  them,  I  had  the  curiosity  to enquire  the  object  of  their  petition;  and  he  replied,  that they  had  begged  for  an  increased  allowance  of  land,  on  the plea  that  what  they  had  was  insufficient  for  their  support.
+Instances,  however,  of  this  accumulation,  begin  to  multiply  : for  one  effect  of  the  partition  has  been,  that  the  peasants are  less  liable  to  be  plundered.  Generally  speaking,  it does  not  appear  that  this  allowance  of  land  and  cattle  either is,  or  designed  to  be,  more  than  enough  for  their  scanty maintenance.  I  was  once  on  a  short  journey  with  a  nobleman, when  we  stopped  to  bait  at  the  farm-house  of  a  village, which  I  have  before  mentioned  as  a  common  custom  in
+Poland.  The  peasants  got  intelligence  of  the  presence  of their  lord,  and  assembled  in  a  body  of  twenty  or  thirty,  to prefer  a  petition  to  him.  I  was  never  more  struck  with the  appearance  of  these  poor  wretches,  and  the  contrast  of their  condition  with  that  of  their  master.  I  stood  at  a  distance, and  perceived  that  he  did  not  yield  to  their  supplication. When  he  had  dismissed  them,  I  had  the  curiosity  to enquire  the  object  of  their  petition;  and  he  replied,  that they  had  begged  for  an  increased  allowance  of  land,  on  the plea  that  what  they  had  was  insufficient  for  their  support.
 He  added,  "  I  did  not  grant  it  them,  because  their  present allotment  is  the  usual  quantity ;  and  as  it  has  sufficed hitherto,  so  it  will  for  the  time  to  come.  Besides,  (said he,)  if  I  give  them  more,  I  well  know  that  it  will  not,  in reality,  better  their  circumstances."
 
 (12)  AVPKNDIX.
@@ -6613,7 +6939,8 @@ The  first  time  I  saw  any  of  these  withered  creatures, was  at  Dantzic.
 
 APPENDIX.  (13)
 
-of  beings  on  whom  they  may  vent  with  impunity  the  exuberance of  their  spite,  and  gratify  every  fitful  burst  of capricious  passion.  Far  be  it  from  me,  to  ascribe  the  feeling's of  this  man  to  the  more  cultivated  and  humanized Poles;  but  such  incidental  and  thoughtless  expressions betray  but  too  sensibly  the  general  state  of  feeling  which exists  in  regard  to  these  oppressed  men.
+of  beings  on  whom  they  may  vent  with  impunity  the  exuberance of  their  spite,  and  gratify  every  fitful  burst  of capricious  passion.  Far  be  it  from  me,  to  ascribe  the  feeling's of  this  man  to  the  more  cultivated  and  humanized
+Poles;  but  such  incidental  and  thoughtless  expressions betray  but  too  sensibly  the  general  state  of  feeling  which exists  in  regard  to  these  oppressed  men.
 
 Some  few  of  the  boors  are  found  about  every  large mansion.  They  are  employed  by  the  domestics  in  the  most dirty  menial  offices.  These  have  never  any  beds  (however mean)  provided  them ;  so  that  in  the  summer-nights,  they sleep  like  dogs,  in  any  hole  or  corner  they  can  find,  always without  undressing.  But  the  winter's  cold  drives  them into  the  hall,  where  they  commonly  crouch  close  to  the stoves  which  are  stationed  there.  H^re,  too,  several  of  the domestics  spread  their  pallets,  and  take  up  their  night's abode.  Frequently,  as  I  have  retired  to  my  room  after supper,  I  have  stumbled  over  a  boor  sleeping  at  the  foot  of the  stairs — a  curious  and  a  melancholy  spectacle !  to  see these  poor  creatures,  in  all  their  unmitigated  wretchedness, lodging  in  the  halls  of  palaces  !
 
@@ -6699,7 +7026,13 @@ State  of  the  Poor  from  the  Conquest  to  the  Reformatioriy by  Sir  F.  M
 
 The  condition,  however,  of  the  people,  who  were  thus debarred  from  tasting  the  first  of  social  blessings,  was not,  in  other  respects,  equally  abject  and  miserable :  those, denominated  villeins  in  gross,  were  at  the  absolute  disposal of  their  lord ;  and  were  transferable  by  deed,  sale, or  conveyance,  from  one  owner  to  another.  Thev  were principally  employed  in  menial  services  about  the  house, and  were  so  numerous  as  to  form  a  considerable  branch of  English  commerce.  An  author,  who  lived  in  the  reign of  Henry  the  Second,  informs  iis,  that  such  a  number of  them  was  exported  to  Ireland,  that  the  market  there was  absolutely  glutted;  and  another  declares,  that  from the  reign  of  King  William  the  First  to  that  of  King  John,
 
-1  Litt.  ^.  177.  This  was  also  the  case  in  Scotland:  "Na  bondman "  may  buy  or  purches  his  libertie  with  his  awin  proper  gudes  or  geir — "  because  all  the  cattell  and  gudes  of  all  bond-men  are  understand  to  be "  in  the  power  and  dominion  of  the  maister :  swa  that  without  consent "  of  his  maister,  he  may  not  redeme  himself  out  of  bondage  with  his  awin "proper  denires  or  money." — See  the  Regiam  Majestatem ;  or  the  Auld Lawen  of  Scotland,  Buke  II.  Chap.  12.
+1  Litt.  ^.  177.  This  was  also  the  case  in  Scotland:  "Na  bondman
+"  may  buy  or  purches  his  libertie  with  his  awin  proper  gudes  or  geir —
+"  because  all  the  cattell  and  gudes  of  all  bond-men  are  understand  to  be
+"  in  the  power  and  dominion  of  the  maister :  swa  that  without  consent
+"  of  his  maister,  he  may  not  redeme  himself  out  of  bondage  with  his  awin
+"proper  denires  or  money." — See  the  Regiam  Majestatem ;  or  the  Auld
+Lawen  of  Scotland,  Buke  II.  Chap.  12.
 
 APPENDIX.  (19)
 
@@ -6713,11 +7046,13 @@ b2
 
 masters,  and  for  whose  benefit  they  pursued  their  several occupations.
 
-After  the  Conquest,  various  causes  co-operated  not only  to  prevent  the  introduction  of  a  new  stock,  but  also to  extinguish  the  ancient  race  of  villeins.  As  it  was  the custom  of  enslaving  captives  taken  in  war,  that  was  probably the  foundation,  and  certainly  the  support,  for  many ages,  of  this  not  more  iniquitous  than  impolitic  system ; so  it  seems  that  the  disuse  of  the  ancient  practice  of  converting captivity  into  slavery,  led  the  way  to  its  ultimate abolition :  and,  although  history  is  silent  on  the  subject, I  should  imagine,  that,  after  the  introduction  of  the Norman  line,  no  Englishman  could  be  a  slave,  unless by  birth  or  confession.  These  were  the  only  sources  of supply ;  but  they  continued,  for  a  long  time,  sufficiently copious  to  involve  the  labouring  classes  of  the  community in  a  bondage,  that  was  marked  by  every  essential ingredient  of  slavery.
+After  the  Conquest,  various  causes  co-operated  not only  to  prevent  the  introduction  of  a  new  stock,  but  also to  extinguish  the  ancient  race  of  villeins.  As  it  was  the custom  of  enslaving  captives  taken  in  war,  that  was  probably the  foundation,  and  certainly  the  support,  for  many ages,  of  this  not  more  iniquitous  than  impolitic  system ; so  it  seems  that  the  disuse  of  the  ancient  practice  of  converting captivity  into  slavery,  led  the  way  to  its  ultimate abolition :  and,  although  history  is  silent  on  the  subject, I  should  imagine,  that,  after  the  introduction  of  the
+Norman  line,  no  Englishman  could  be  a  slave,  unless by  birth  or  confession.  These  were  the  only  sources  of supply ;  but  they  continued,  for  a  long  time,  sufficiently copious  to  involve  the  labouring  classes  of  the  community in  a  bondage,  that  was  marked  by  every  essential ingredient  of  slavery.
 
 Ibid.  p.  13 Between  the  Conquest  and  the  reign  of
 
-Edward  the  Third,  there  arose  a  middle  class  of  men,  who, although  they  did  not  immediately  acquire  the  full  power of  bartering  their  labour  to  the  best  bidder,  were,  yet  not subjected  to  the  imperious  caprices  of  a  master,  and  the unconditional  services  of  personal  bondage.  Of  this  description were  the  servile  tenants  of  manors,  who,  although they  were  permitted  to  occupy  small  portions  of  land for  their  own  use,  were  required,  at  stated  periods  of  the year,  to  attend  to  the  cultivation  of  the  demesnes  of  their lords.  Previous  to  the  reigns  of  Henry  the  Third,  and Edward  the  First,  they  are  not  much  noticed  in  ancient records ;  but  in  the  period  immediately  subsequent,  on every  occasion,  when  it  became  important  for  the  lord  to inquire  into  the  state  of  his  manors  and  their  appendages, the  value  of  his  arable  and  pasture  land,  the  number  6f his  parks,  his  fish-ponds,  his  mills,  and  his  mansion-
+Edward  the  Third,  there  arose  a  middle  class  of  men,  who, although  they  did  not  immediately  acquire  the  full  power of  bartering  their  labour  to  the  best  bidder,  were,  yet  not subjected  to  the  imperious  caprices  of  a  master,  and  the unconditional  services  of  personal  bondage.  Of  this  description were  the  servile  tenants  of  manors,  who,  although they  were  permitted  to  occupy  small  portions  of  land for  their  own  use,  were  required,  at  stated  periods  of  the year,  to  attend  to  the  cultivation  of  the  demesnes  of  their lords.  Previous  to  the  reigns  of  Henry  the  Third,  and
+Edward  the  First,  they  are  not  much  noticed  in  ancient records ;  but  in  the  period  immediately  subsequent,  on every  occasion,  when  it  became  important  for  the  lord  to inquire  into  the  state  of  his  manors  and  their  appendages, the  value  of  his  arable  and  pasture  land,  the  number  6f his  parks,  his  fish-ponds,  his  mills,  and  his  mansion-
 houses,    were   not   more   minutely   investigated,    than   the
 
 APPENDIX.
@@ -6745,7 +7080,8 @@ It  is  to  be  inquered  of  customary  tenantes,  that  is  to wytte,  howe  m
 
 APPENDIX.  (23)
 
-what  the  werkes  and  customs  be  worth  of  every  tenaunt  by itself,  and  how  moche  rent  by  the  yeare,  above  his  werkes and  customes  he  doth  pay,  and  which  of  them  may  taxe their  landes  at  the  wyll  of  the  lorde  and  whiche  nat.  Customarye  tenauntes  are  those  that  hold  theyr  landes  of  their lord  by  copye  of  courte  role,  after  the  custome  of  the manour.  And  there  may  be  many  tenauntes  within  the same  manor,  that  have  7io  copies^  and  yet  holde  by  lyke custome  and  seruyce  at  the  wyll  of  the  lorde.  And  in myne  opinion  it  began  soone  after  the  conquest,  when William  conquerour  had  conquered  the  realme,  he  rewarded all  those  that  came  with  hym,  in  his  viage  royall,  according to  their  degree.  And  to  honourable  men  he  gave  lordshyppes,  maners,  landes,  and  tenementes,  with  all  the  inhabytantes,  men  and  women  dwellyng  in  the  same,  to  do with  them  at  their  pleasure.
+what  the  werkes  and  customs  be  worth  of  every  tenaunt  by itself,  and  how  moche  rent  by  the  yeare,  above  his  werkes and  customes  he  doth  pay,  and  which  of  them  may  taxe their  landes  at  the  wyll  of  the  lorde  and  whiche  nat.  Customarye  tenauntes  are  those  that  hold  theyr  landes  of  their lord  by  copye  of  courte  role,  after  the  custome  of  the manour.  And  there  may  be  many  tenauntes  within  the same  manor,  that  have  7io  copies^  and  yet  holde  by  lyke custome  and  seruyce  at  the  wyll  of  the  lorde.  And  in myne  opinion  it  began  soone  after  the  conquest,  when
+William  conquerour  had  conquered  the  realme,  he  rewarded all  those  that  came  with  hym,  in  his  viage  royall,  according to  their  degree.  And  to  honourable  men  he  gave  lordshyppes,  maners,  landes,  and  tenementes,  with  all  the  inhabytantes,  men  and  women  dwellyng  in  the  same,  to  do with  them  at  their  pleasure.
 
 And  those  honourable  men  thought,  that  they  must needes  have  servantes  and  tenantes,  and  theyr  landes  occupyed  with  tyllage.  Wherefore  they  pardoned  the  inhabytantes  of  their  lyues,  and  caused  them  to  do  al  maner  of servyce,  that  was  to  be  done,  were  it  never  so  wyle,  and caused  them  to  occupie  their  landes  and  tenementes  in tyllage,  and  toke  of  them  suche  rentes  customes  and  services, as  it  pleased  them  to  have.  And  also  took  all  their goodes  and  cattell  at  all  tymis  at  their  plesure,  and  called them  their  bondmen,  and  sythe  that  tyme  many  noblemen both  spirituall  and  temporall,  of  their  godly  disposition have  made  to  divers  of  the  said  bondmen  manumissions, and  granted  them  freedom  and  libertie,  and  set  to  them their  landes  and  tenementes  to  occupy  after  dyvers  maner of  rentes,  customes  and  servyces,  the  whiche  is  used  in dyuers  places  unto  this  day.  Howe  be  it  in  some  places, the  boundmen  contynue  as  yet,  the  which  me  semeth  is  the greatest  inconuenience  that  now  is  suffered  by  the  lawe, that  is  to  haue  any  christen  man  bounden  to  an  other,  and to  haue  the  rule  of  his  body,  landes  and  goodes  that  his wife,  children,  and  seruantes  haue  laboured  for  all  theyr
 
@@ -6769,14 +7105,17 @@ fers as  cultivators.     See  note  to  page  80.  of  text.     See  too
 
 Gcettling's  Aristotle,  p.  473 "  Urbs  quaevis  autem  Cre-
 
-*'  tensium  suos  habebat  Perioecos  indigenas  quidem  sed "  bello  victos,  qui  agrum  ceteris  colebant :  nee  tamen  armis **  iis  uti  licuit  nee  gymnasiis.  Id  ex  institutione  Minois supererat,  ut  auctor  est  Aristoteles.*"
+*'  tensium  suos  habebat  Perioecos  indigenas  quidem  sed
+"  bello  victos,  qui  agrum  ceteris  colebant :  nee  tamen  armis **  iis  uti  licuit  nee  gymnasiis.  Id  ex  institutione  Minois supererat,  ut  auctor  est  Aristoteles.*"
 
-Goettling  on  the  other  hand  is  of  opinion,  that  this class  of  people,  neither  slaves  or  freemen,  but  invested with  something  of  an  intermediate  character,  existed  in  the Dorian  states  alone ;  and  he  says  distinctly  that  they  were not  to  be  found  among  the  lonians,  see  Arist.  Pol.  by "  Goettling,  p.  464.  "  Fundata  erat  autem  hsec  dorica  con-"  stitutio  duabus  maxime  rebus :  diverse  moderatae  mul-"  titudinis  jure  et  magistratuum  descripta  dignitate.  Nam *'  quum  civitates  lonicce  originis  nonnisi  liberos  novissent "  et  servos  qtii  civitatem  constituerent,  apud  Dorienses  me-"  dium  quoddam  genus  inter  liberos  (Spartanos)  et  servos *'  (Helotes)  reperiebatur,  Peiioecorum  nomine  insignitum.'^ Surely  this  is  a  mistake,  and  one  which  would  lead  to  considerable misapprehension  as  to  the  mode  in  which  the  early communities  of  Greece,  Ionian  as  well  as  Dorian,  were  originally constituted.  Wherever  a  conquest  took  place,  there a  class  was  established  under  some  name  or  other,  consisting of  the  conquered  natives,  and  ranking  neither  as  citizens  or slaves.  Such  a  class  existed  as  we  have  seen  among  the Ionian  inhabitants  of  Attica.  The  fact  seems  to  be,  that although  this  order  in  the  state  may  be  traced  almost  every where  in  Greece,  still  it  was  in  the  Dorian  states  alone  that its  presence  and  functions  were  necessary  to  support  the
+Goettling  on  the  other  hand  is  of  opinion,  that  this class  of  people,  neither  slaves  or  freemen,  but  invested with  something  of  an  intermediate  character,  existed  in  the Dorian  states  alone ;  and  he  says  distinctly  that  they  were not  to  be  found  among  the  lonians,  see  Arist.  Pol.  by "  Goettling,  p.  464.  "  Fundata  erat  autem  hsec  dorica  con-"  stitutio  duabus  maxime  rebus :  diverse  moderatae  mul-
+"  titudinis  jure  et  magistratuum  descripta  dignitate.  Nam *'  quum  civitates  lonicce  originis  nonnisi  liberos  novissent "  et  servos  qtii  civitatem  constituerent,  apud  Dorienses  me-"  dium  quoddam  genus  inter  liberos  (Spartanos)  et  servos *'  (Helotes)  reperiebatur,  Peiioecorum  nomine  insignitum.'^ Surely  this  is  a  mistake,  and  one  which  would  lead  to  considerable misapprehension  as  to  the  mode  in  which  the  early communities  of  Greece,  Ionian  as  well  as  Dorian,  were  originally constituted.  Wherever  a  conquest  took  place,  there a  class  was  established  under  some  name  or  other,  consisting of  the  conquered  natives,  and  ranking  neither  as  citizens  or slaves.  Such  a  class  existed  as  we  have  seen  among  the Ionian  inhabitants  of  Attica.  The  fact  seems  to  be,  that although  this  order  in  the  state  may  be  traced  almost  every where  in  Greece,  still  it  was  in  the  Dorian  states  alone  that its  presence  and  functions  were  necessary  to  support  the
 
 (26)  APPEND  IX.
 
 very  peculiar  institutions  established  by  the  conquerors.
-Elsewhere  it  might  disappear  or  be  transformed,  as  in Attica,  without  the  event''s  affecting  the  constitution  of the  state.
+Elsewhere  it  might  disappear  or  be  transformed,  as  in
+Attica,  without  the  event''s  affecting  the  constitution  of the  state.
 
 VII.
 
@@ -6784,14 +7123,16 @@ Travels  in  France,  by  Arthur  Young,  Esq.  Vol.  ii.
 
 p.  151 The  predominant  feature  in  the  farms  of  Piedmont
 
-is  metayers,  nearly  upon  the  same  system  which  I  have described  and  condemned,  in  treating  of  the  husbandry of  France.  The  landlord  commonly  pays  the  taxes  and repairs  the  buildings,  and  the  tenant  provides  cattle,  implements, and  seed ;  they  divide  the  produce.  Wherever this  system  prevails,  it  may  be  taken  for  granted  that a  useless  and  miserable  population  is  found.  The  poverty of  the  farmers  is  the  origin  of  it ;  they  cannot  stock  the farms,  pay  taxes,  and  rent  in  money,  and,  therefore,  must divide  the  produce  in  order  to  divide  the  burthen.  There is  reason  to  believe  that  this  was  entirely  the  system  in every  part  of  Europe ;  it  is  gradually  going  out  every where ;  and  in  Piedmont  is  giving  way  to  great  farms, whose  occupiers  pay  a  money  rent.  I  was  for  sometime deceived  in  going  from  Nice  to  Turin,  and  believed  that more  of  the  farms  were  larger  than  is  really  the  case, which  resulted  from  many  small  ones  being  collected  into one  home-stead.  That  belonging  to  the  Prince  of  Carignan,  at  Bilia  Bruna,  has  the  appearance  of  being  very considerable;  but,  on  inquiry,  I  found  it  in  the  hands of  seven  families  of  metayers.  In  the  mountains,  from Nice  to  Racconis,  however,  they  are  small;  but  many
+is  metayers,  nearly  upon  the  same  system  which  I  have described  and  condemned,  in  treating  of  the  husbandry of  France.  The  landlord  commonly  pays  the  taxes  and repairs  the  buildings,  and  the  tenant  provides  cattle,  implements, and  seed ;  they  divide  the  produce.  Wherever this  system  prevails,  it  may  be  taken  for  granted  that a  useless  and  miserable  population  is  found.  The  poverty of  the  farmers  is  the  origin  of  it ;  they  cannot  stock  the farms,  pay  taxes,  and  rent  in  money,  and,  therefore,  must divide  the  produce  in  order  to  divide  the  burthen.  There is  reason  to  believe  that  this  was  entirely  the  system  in every  part  of  Europe ;  it  is  gradually  going  out  every where ;  and  in  Piedmont  is  giving  way  to  great  farms, whose  occupiers  pay  a  money  rent.  I  was  for  sometime deceived  in  going  from  Nice  to  Turin,  and  believed  that more  of  the  farms  were  larger  than  is  really  the  case, which  resulted  from  many  small  ones  being  collected  into one  home-stead.  That  belonging  to  the  Prince  of  Carignan,  at  Bilia  Bruna,  has  the  appearance  of  being  very considerable;  but,  on  inquiry,  I  found  it  in  the  hands of  seven  families  of  metayers.  In  the  mountains,  from
+Nice  to  Racconis,  however,  they  are  small;  but  many
 properties,  as  in  the  mountains  of  France  and   Spain.
 
 The  Caval.  de  Capra,  member  of  the  Agrarian  Society, assured  me,  that  the  union  of  farms  was  the  ruin  of  Piedmont, and  the  effect  of  luxury ;  that  the  metayers  were dismissed  and  driven  away,  and  the  fields  every  where depopulated.  I  demanded  how  the  country  came  to  have the  appearance  of  immense  cultivation,  and  looked  rather
 
 APPENDIX.  (27)
 
-like  a  garden  than  a  farm,  all  the  way  from  Coni  ?  He replied,  that  I  should  see  things  otherwise  in  passing  to Milan :  that  the  rice  culture  was  supported  by  great farms,  and  that  large  tracts  of  country  were  reduced  to a  desert.  Are  they  then  uncultivated  ?  No ;  they  are very  well  cultivated ;  but  the  people  all  gone,  or  become miserable.  We  hear  the  same  story  in  every  country  that is  improving:  while  the  produce  is  eaten  up  by  a  superfluity of  idle  hands,  there  is  population  on  the  spot ;  but it  is  useless  population :  the  improvement  banishes  these drones  to  towns,  where  they  become  useful  in  trade  and manufactures,  and  yield  a  market  to  that  land,  to  which they  were  before  only  a  burthen.  No  country  can  be really  flourishing  unless  this  take  place;  nor  can  there be  any  where  a  flourishing  and  wealthy  race  of  farmers, able  to  give  money  rents,  but  by  the  destruction  of metaying.  Does  any  one  imagine  that  England  would be  more  rich  and  more  populous  if  her  farmers  were turned  into  metayers  ?  Ridiculous.  The  intendant  of Bissatti  added  another  argument  against  great  farms; namely,  that  of  their  being  laid  to  grass  more  than  small ones ;  surely  this  is  a  leading  circumstance  in  their  favour  ; for  grass  is  the  last  and  greatest  improvement  of  Piedmont; and  that  arrangement  of  the  soil  which  occasions most  to  be  in  grass,  is  the  most  beneficial.  Their  meadows are  amongst  the  finest  and  most  productive  in  the world.  What  is  their  arable.''  It  yields  crops  of  five or  six  times  the  seed  only.  To  change  such  arable  to such  grass,  is,  doubtless,  the  highest  degree  of  improvement. View  France  and  her  metayers — View  England and  her  farmers;  and  then  draw  your  conclusions.
+like  a  garden  than  a  farm,  all  the  way  from  Coni  ?  He replied,  that  I  should  see  things  otherwise  in  passing  to Milan :  that  the  rice  culture  was  supported  by  great farms,  and  that  large  tracts  of  country  were  reduced  to a  desert.  Are  they  then  uncultivated  ?  No ;  they  are very  well  cultivated ;  but  the  people  all  gone,  or  become miserable.  We  hear  the  same  story  in  every  country  that is  improving:  while  the  produce  is  eaten  up  by  a  superfluity of  idle  hands,  there  is  population  on  the  spot ;  but it  is  useless  population :  the  improvement  banishes  these drones  to  towns,  where  they  become  useful  in  trade  and manufactures,  and  yield  a  market  to  that  land,  to  which they  were  before  only  a  burthen.  No  country  can  be really  flourishing  unless  this  take  place;  nor  can  there be  any  where  a  flourishing  and  wealthy  race  of  farmers, able  to  give  money  rents,  but  by  the  destruction  of metaying.  Does  any  one  imagine  that  England  would be  more  rich  and  more  populous  if  her  farmers  were turned  into  metayers  ?  Ridiculous.  The  intendant  of
+Bissatti  added  another  argument  against  great  farms; namely,  that  of  their  being  laid  to  grass  more  than  small ones ;  surely  this  is  a  leading  circumstance  in  their  favour  ; for  grass  is  the  last  and  greatest  improvement  of  Piedmont; and  that  arrangement  of  the  soil  which  occasions most  to  be  in  grass,  is  the  most  beneficial.  Their  meadows are  amongst  the  finest  and  most  productive  in  the world.  What  is  their  arable.''  It  yields  crops  of  five or  six  times  the  seed  only.  To  change  such  arable  to such  grass,  is,  doubtless,  the  highest  degree  of  improvement. View  France  and  her  metayers — View  England and  her  farmers;  and  then  draw  your  conclusions.
 
 Wherever  the  country  (that  I  saw)  is  poor  and  unwatered,  in  the  Milanese,  it  is  in  the  hands  of  metayers.
 At  Mozzata  the  Count  de  Castiglioni  shewed  me  the  rent book  his  intendcmt  (steward)  keeps,  and  it  is  a  curious explanation  of  the  system  which  prevails.  In  some  hundred pages  I  saw  very  few  names  without  a  large  balance
@@ -6838,7 +7179,8 @@ is  not  unprofitable ;  for  although  the  rearing  of  the  silkworms is  att
 
 With  all  the  advantages,  however,  derived  from  the fertility  of  the  soil,  and  the  variety  of  its  productions,  the peasants  cannot,  without  the  utmost  difficulty,  and  a  constant exertion,  maintain  their  families ;  and  they  are  always reduced  to  the  greatest  distress,  whenever  the  season  is  unfavourable to  agriculture.
 
-To  the  causes  of  penury  among  the  lower  classes  above enumerated,  may  be  added  the  natural  indolence  of  the people,  and  their  tendency  to  superstition,  which  takes them  from  their  labour.  Upon  the  whole,  I  have  not,  in the  course  of  my  travels,  seen  any  peasantry,  except  in Poland,  so  comfortless  as  the  inferior  inhabitants  of  this valley.  They  enjoy  indeed  one  great  advantage  over  the Poles,  in  not  being  the  absolute  property  of  the  landholder, and  transferable,  like  cattle.  They  are  therefore  at  liberty to  live  where  they  chuse,  to  quit  their  country,  and  seek a  better  condition  in  other  regions ;  a  relief  to  which  distress often  compels  them  to  have  recourse.
+To  the  causes  of  penury  among  the  lower  classes  above enumerated,  may  be  added  the  natural  indolence  of  the people,  and  their  tendency  to  superstition,  which  takes them  from  their  labour.  Upon  the  whole,  I  have  not,  in the  course  of  my  travels,  seen  any  peasantry,  except  in Poland,  so  comfortless  as  the  inferior  inhabitants  of  this valley.  They  enjoy  indeed  one  great  advantage  over  the
+Poles,  in  not  being  the  absolute  property  of  the  landholder, and  transferable,  like  cattle.  They  are  therefore  at  liberty to  live  where  they  chuse,  to  quit  their  country,  and  seek a  better  condition  in  other  regions ;  a  relief  to  which  distress often  compels  them  to  have  recourse.
 
 Ibid.  p.  143. — The  cottages  of  the  peasants,  which  are built  of  stone,  are  large,  but  gloomy,  generally  without  glass windows :  I  entered  several,  and  was  every  where  disgusted with  an  uniform  appearance  of  dirt  and  poverty.  The peasants  are  mostly  covered  with  rags,  and  the  children  have usually  an  unhealthy  look,  which  arises  from  their  wretched manner  of  living.  Such  a  scarcity  of  provisions  has  been occasioned  by  last  year's  drought,  that  the  poor  inhabitants have  been  reduced  to  the  most  extreme  necessity.  The price  of  bread  was  unavoidably  raised  so  high,  that  in  many parts  the  peasants  could  not  purchase  it;  and  their  only food  was  for  some  time  a  kind  of  paste,  made  by  pounding the  hulls  and  stones  of  the  grapes  which  had  been  pressed for  wine,  and  mixing  it  with  a  little  meal.  Famine,  added to  their  oppressed  situation,  reduced  the  inhabitants  to  the
 
@@ -6871,7 +7213,11 @@ lands  every   three  years.     "  So  late  as  the  reign  of  Mana
 
 (34)  APPKNDtX.
 
-Singrani  (10  generations  ago,)  the  fiefs  of  Mewar  were actually  moveable,  and  little  more  than  a  century  and a  half  has  passed  since  this  practice  ceased.  Thus,  a Rahtore  would  shift  with  family,  chattels  and  retainers, from  the  north  into  the  wilds  of  Chuppun,  while  the Suktawut,  relieved,  would  occupy  the  plains  at  the  foot of  the  Aravulli,  or  a  Chondawut  would  exchange  his abode  on  the  banks  of  the  Chumbul  with  a  Pramara  or Chohan  from  the  Table  Mountain,  the  eastern  boundary of  Mewar.  "  Such  changes"  (Mr.  Tod  says  in  a  note,) "  were  triennial,  and  as  I  have  heard  the  Prince  himself say,  so  interwoven  with  their  customs  was  this  rule,  that it  caused  no  dissatisfaction :  but  of  this  we  may  be  allowed at  least  to  doubt.  It  was  a  perfect  check  to  the  imbibing of  local  attachment ;  and  the  prohibition  against  erecting forts  for  refuge  or  defiance,  prevented  its  growth  if  acquired. It  produced  the  object  intended,  obedience  to the  Prince,  and  unity  against  the  restless  Mogul". ^ — Tod's Rajasfhan,  p.  l64.
+Singrani  (10  generations  ago,)  the  fiefs  of  Mewar  were actually  moveable,  and  little  more  than  a  century  and a  half  has  passed  since  this  practice  ceased.  Thus,  a
+Rahtore  would  shift  with  family,  chattels  and  retainers, from  the  north  into  the  wilds  of  Chuppun,  while  the
+Suktawut,  relieved,  would  occupy  the  plains  at  the  foot of  the  Aravulli,  or  a  Chondawut  would  exchange  his abode  on  the  banks  of  the  Chumbul  with  a  Pramara  or
+Chohan  from  the  Table  Mountain,  the  eastern  boundary of  Mewar.  "  Such  changes"  (Mr.  Tod  says  in  a  note,)
+"  were  triennial,  and  as  I  have  heard  the  Prince  himself say,  so  interwoven  with  their  customs  was  this  rule,  that it  caused  no  dissatisfaction :  but  of  this  we  may  be  allowed at  least  to  doubt.  It  was  a  perfect  check  to  the  imbibing of  local  attachment ;  and  the  prohibition  against  erecting forts  for  refuge  or  defiance,  prevented  its  growth  if  acquired. It  produced  the  object  intended,  obedience  to the  Prince,  and  unity  against  the  restless  Mogul". ^ — Tod's Rajasfhan,  p.  l64.
 
 Even  now  their  rights  remain  much  on  the  same footing.  In  Europe,  the  necessity  of  admission  by  the sovereign,  the  fine  paid  by  the  heir,  and  the  renewal  of homage  and  fealty,  kept  alive  the  recollection  at  least, of  the  past  rights  of  the  .sovereign.  In  Rajast'han,  an ctual  resumption  takes  place  by  the  Rajah  on  the  death )f  every  chief:  and  is  conducted  in  such  a  manner,  as very  impressively  to  exhibit  the  existing  claims  of  the monarch,  and  the  entire  [legal)  dependence  of  all  derivative interests  on  his  will.  "  On  the  demise  of  a  chief, the  prince  immediately  sends  a  party,  termed  the  ztibti (sequestrator),  consisting  of  a  civil  officer  and  a  few  soldiers, who  take  possession  of  the  state  (quere,  estate)  in  the prince's  name.  The  heir  sends  his  prayer  to  court  to  be installed  in  the  property,  offering  the  proper  relief.  This paid,  the  chief  is  invited  to  repair  to  the  presence,  when  he performs  homage,  and  makes  protestations  of  service  and
 fealty ;   he  receives   a  fresh   grant,   and   the   inauguration
@@ -6889,7 +7235,8 @@ c2
 (36)  APPENDIX
 
 moral,  and  we  may  almost  say  poetical  characteristics  of the  population — in  the  deep  and  enthusiastic  feeling  which accompany  their  notions  of  fealty — in  the  emulous  courage, the  desperate  fidelity  of  the  nobles — and  in  many  lofty and  romantic  traits  of  manners  worthy  to  have  sprung out  of  the  very  bosom  of  chivalry,  and  extending  their influence  to  the  dark  beauties  of  the  Zenana,  as  well  as to  their  warrior  kindred.  High  born  dames  in  distress, still  there,  as  they  once  did  in  Europe,  send  their  tokens to  selected  champions,  who  whether  invested  with  sovereign power,  or  occupying  a  less  distinguished  station,  are  equally bound  to  speed  to  their  aid,  under  the  penalty  of  being stigmatized  for  ever  as  cravens  and  dishonored.  Col.
-Tod,  himself,  can  boast  an  honor  (well  deserved  by zealous  devotion  and  disinterested  services,)  which  many a  preux  chevalier  would  have  joyfully  dared  a  thousand deaths  to  obtain,  that  of  being  the  chosen  friend  and  champion of  more  than  one  princess,  whose  regal,  and  indeed celestial,  descents  make  the  longest  genealogies  of Europe  look  mean.
+Tod,  himself,  can  boast  an  honor  (well  deserved  by zealous  devotion  and  disinterested  services,)  which  many a  preux  chevalier  would  have  joyfully  dared  a  thousand deaths  to  obtain,  that  of  being  the  chosen  friend  and  champion of  more  than  one  princess,  whose  regal,  and  indeed celestial,  descents  make  the  longest  genealogies  of
+Europe  look  mean.
 
 The  next  question  arising  out  of  Col.  Tod\s  book  is this.  Are  the  ryots  in  Rajast'han  practically^  as  he  conceives them  to  be,  freeholders  in  any  sense  in  which  an English  proprietor  is  called  the  freeholder  of  the  land  he owns  "^  I  began  in  the  text  by  remarking,  that  the  ryot has  very  generally  a  recognized  right  to  the  hereditary occupation  of  his  plot  of  ground,  while  he  pays  the  rent demanded  of  him :  and  the  question  is,  whether  that  right in  Rajast'han  practically  amounts  to  a  proprietary  right  or not.  Now  a  distinction  before  suggested  in  the  text,  seems to  afford  the  only  real  criterion  which  can  enable  us  to determine  this  question  fairly.  Is  the  ryot  at  rack-rent .'' has  he,  or  has  he  not,  a  henejiciai  interest  in  the  soil .''  can he  obtain  money  for  that  interest  by  sale  ?  can  he  make  a landlord's  rent  of  it.''  To  give  a  cultivator  an  hereditary interest  at  a  variable  rack-rent,  and  then  to  call  his  right To  till,  a  freehold  right,  would  clearly  be  little  better  than
 
@@ -6897,7 +7244,9 @@ APl'KNDIX.  (37)
 
 mockery.  To  subject  such  a  person  to  the  payment  of more  than  a  rack-rent,  to  leave  him  no  adequate  remuneration for  his  personal  toil,  and  still  to  call  him  a  freehold proprietor,  would  be  something  more  bitter  than  mere mockery.  To  establish  by  laM',  and  enforce  cruelly  in practice,  fines  and  punishments  to  avenge  his  running away  from  his  freehold,  and  refusing  to  cultivate  it for  the  benefit  of  his  hard  task  master,  would  be  to  convert him  into  a  predial  slave:  and  this,  although  a  very natural  consequence  of  the  mode  of  establishing  such  freehold rights  would  make  the  names  of  proprietor  and  owner almost  ridiculous.
 
-The  use  of  the  criterion  here  pointed  out,  is  made very  palpable  by  Sir  T.  Munro  in  a  "  Minute  on  the State  of  the  Country  and  on  the  Condition  of  the People,"  dated  the  31st  of  December,  1824.  "Had  the public  assessment,  as  pretended,  ever  been,  as  in  the books  of  their  sages,  only  a  sixth  or  a  fifth,  or  even  only a  fourth  of  the  gross  produce,  the  payment  of  a  fixed share  in  kind,  and  all  the  expensive  machinery  requisite for  its  supervision,  never  could  have  been  wanted.  The simple  plan  of  a  money  assessment  might  have  been  at  once resorted  to,  in  the  full  confidence  that  the  revenue  would every  year,  in  good  or  bad  seasons,  be  easily  and  punctually paid.  No  person  who  knows  any  thing  of  Inaia  revenue can  believe  that  the  Rayet,  if  his  fixed  assessment  were  only a  fifth  or  a  fourth  of  the  gross  produce,  would  not  every year,  whether  the  season  were  good  or  bad,  pay  it  without difficulty  ;  and  not  only  do  this,  but  prosper  under  it  beyond what  he  has  ever  done  at  any  former  period.  Had  such a  moderate  assessment  ever  been  established,  it  would  undoubtedly have  been  paid  in  money,  because  there  would have  been  no  reason  for  continuing  the  expensive  process  of making  collections  in  kind.  It  was  because  the  assessment was  not  moderate,  that  assessments  in  kind  were  introduced or  continued  :  for  a  money  rent  equivalent  to  the  amount
+The  use  of  the  criterion  here  pointed  out,  is  made very  palpable  by  Sir  T.  Munro  in  a  "  Minute  on  the
+State  of  the  Country  and  on  the  Condition  of  the
+People,"  dated  the  31st  of  December,  1824.  "Had  the public  assessment,  as  pretended,  ever  been,  as  in  the books  of  their  sages,  only  a  sixth  or  a  fifth,  or  even  only a  fourth  of  the  gross  produce,  the  payment  of  a  fixed share  in  kind,  and  all  the  expensive  machinery  requisite for  its  supervision,  never  could  have  been  wanted.  The simple  plan  of  a  money  assessment  might  have  been  at  once resorted  to,  in  the  full  confidence  that  the  revenue  would every  year,  in  good  or  bad  seasons,  be  easily  and  punctually paid.  No  person  who  knows  any  thing  of  Inaia  revenue can  believe  that  the  Rayet,  if  his  fixed  assessment  were  only a  fifth  or  a  fourth  of  the  gross  produce,  would  not  every year,  whether  the  season  were  good  or  bad,  pay  it  without difficulty  ;  and  not  only  do  this,  but  prosper  under  it  beyond what  he  has  ever  done  at  any  former  period.  Had  such a  moderate  assessment  ever  been  established,  it  would  undoubtedly have  been  paid  in  money,  because  there  would have  been  no  reason  for  continuing  the  expensive  process  of making  collections  in  kind.  It  was  because  the  assessment was  not  moderate,  that  assessments  in  kind  were  introduced or  continued  :  for  a  money  rent  equivalent  to  the  amount
 could  not  have  been  realized  one  year  with  another.      The
 
 (38)  APPENDIX.
@@ -6907,7 +7256,8 @@ Hindoo  Governments  seem  to  have  often  wished  that  land should  be  both 
 Ibid.  p.  3S6. — "  Rayets  sometimes  have  a  landlord*'s rent ;  for  it  is  evident  that  whenever  they  so  far  improve their  land  as  to  derive  from  it  more  than  the  ordinary  profit of  stock,  the  excess  is  landlord's  rent ;  but  they  are  never sure  of  long  enjoying  this  advantage,  as  they  are  constantly liable  to  be  deprived  of  it  by  injudicious  over  assessment.
 While  this  state  of  insecurity  exists,  no  body  of  substantial landholders  can  ever  arise ;  nor  can  the  country  improve,  or the  revenue  rest  on  any  solid  foundation.  In  order  to make  the  land  generally  saleable,  to  encourage  the  Rayets to  improve  it,  and  to  regard  it  as  a  permanent  hereditary property,  the  assessment  must  be  fixed,  and  more  moderate in  general  than  it  now  is;  and  above  all,  so  clearly defined  as  not  to  be  liable  to  increase  from  ignorance or  caprice."
 
-Ibid.  p.  339 "  The  land  of  the  Baramahl  will  probably in  time  all  become  saleable,  even  under  its  present assessment ;  but  private  landed  property  is  of  slow  growth in  countries  where  it  has  not  previously  existed,  and  where the  Government  revenue  is  nearly  half  the  produce ;  and we  must  not  expect  that  it  can  be  hastened  by  regulations or  forms  of  settlement,  or  by  any  other  way  than  by  adhering steadily  to  a  limited  assessment,  and  lowering  it wherever,  after  full  experience,  it  may  still  in  particular places  be  found  too  high.  By  pursuing  this  course,  or, in  other  words,  by  following  what  is  now  called  the Rayetwar  system,  we  shall  see  no  sudden  change  or  improvement. The  progress  of  landed  property  will  be  slow, but  we  may  look  with  confidence  to  its  ultimate  and  general fstablishment.
+Ibid.  p.  339 "  The  land  of  the  Baramahl  will  probably in  time  all  become  saleable,  even  under  its  present assessment ;  but  private  landed  property  is  of  slow  growth in  countries  where  it  has  not  previously  existed,  and  where the  Government  revenue  is  nearly  half  the  produce ;  and we  must  not  expect  that  it  can  be  hastened  by  regulations or  forms  of  settlement,  or  by  any  other  way  than  by  adhering steadily  to  a  limited  assessment,  and  lowering  it wherever,  after  full  experience,  it  may  still  in  particular places  be  found  too  high.  By  pursuing  this  course,  or, in  other  words,  by  following  what  is  now  called  the
+Rayetwar  system,  we  shall  see  no  sudden  change  or  improvement. The  progress  of  landed  property  will  be  slow, but  we  may  look  with  confidence  to  its  ultimate  and  general fstablishment.
 
 A  P  P  K  N  1)  J  X  .  (39)
 
@@ -6915,7 +7265,8 @@ Ibid.  p.  344 "  If  we  wish  to  make  the  lands  of  the
 
 Rayets  yield  them  a  landlord's  rent,  we  have  only  to  lower and  fix  the  assessment,  all  then  in  time  have  the  great body  of  the  Rayets  possessing  landed  properties,  yielding a  landlord's  rent,  but  small  in  extent."
 
-Ibid.  p.  352. — "  It  may  be  said  that  Government  having set  a  limit  upon  its  demand  upon  the  Zemindar,  he  will also  set  a  limit  to  his  demand  upon  the  Rayet,  and  leave him  the  full  produce  of  every  improvement,  and  thus enable  him  to  render  his  land  a  valuable  property.  But we  have  no  reason  to  suppose  that  this  will  be  the  case, either  from  the  practice  of  the  new  Zemindars  during the  twenty  years  they  have  existed,  or  from,  that  of  the old  Zemindars  during  a  succession  of  generations.  In old  Zemindarries,  whether  held  by  the  Rajahs  of  the Circars,  or  the  Poligars  of  the  more  southern  provinces, which  have  from  a  distant  period  been  held  at  a  low and  fixed  peshcush,  no  indulgence  has  been  shown  to the  Rayets,  no  bound  has  been  set  to  the  demand  upon them.  The  demand  has  risen  with  improvement,  according to  the  custom  of  the  country,  and  the  land  of the  Rayet  has  no  saleable  value ;  we  ought  not,  therefore, to  be  surprised  that  in  the  new  Zemindarries,  whose  assessment is  so  much  higher,  the  result  has  been  equally  unfavourable to  the  Rayets.  The  new  Zemindarries  will,  by division  among  heirs  and  failures  in  their  payments,  break up  into  portions  of  one  or  two  villages ;  but  this  will  not better  the  condition  of  the  Rayet.  It  will  not  fix  the  rent of  the  land,  nor  render  it  a  valuable  property  ;  it  will  merely convert  one  large  Zemindarry  into  several  small  Zemindarries or  Mootahs,  and  Mootahs  of  a  kind  of  much  more  injurious than  those  of  the  Baramahl  to  the  Rayets  ;  because, in  the  Baramahl,  the  assessment  of  the  Rayets'  land  had previously  been  fixed  by  survey,  while  in  the  new  Zemindarries of  the  Circars  it  had  been  left  undefined.  The little  will  in  time  share  the  fate  of  the  great  Zemindarries ; fhey  will  be  divided,  and  fail,  and  finally  revert  to  Govern-
+Ibid.  p.  352. — "  It  may  be  said  that  Government  having set  a  limit  upon  its  demand  upon  the  Zemindar,  he  will also  set  a  limit  to  his  demand  upon  the  Rayet,  and  leave him  the  full  produce  of  every  improvement,  and  thus enable  him  to  render  his  land  a  valuable  property.  But we  have  no  reason  to  suppose  that  this  will  be  the  case, either  from  the  practice  of  the  new  Zemindars  during the  twenty  years  they  have  existed,  or  from,  that  of  the old  Zemindars  during  a  succession  of  generations.  In old  Zemindarries,  whether  held  by  the  Rajahs  of  the
+Circars,  or  the  Poligars  of  the  more  southern  provinces, which  have  from  a  distant  period  been  held  at  a  low and  fixed  peshcush,  no  indulgence  has  been  shown  to the  Rayets,  no  bound  has  been  set  to  the  demand  upon them.  The  demand  has  risen  with  improvement,  according to  the  custom  of  the  country,  and  the  land  of the  Rayet  has  no  saleable  value ;  we  ought  not,  therefore, to  be  surprised  that  in  the  new  Zemindarries,  whose  assessment is  so  much  higher,  the  result  has  been  equally  unfavourable to  the  Rayets.  The  new  Zemindarries  will,  by division  among  heirs  and  failures  in  their  payments,  break up  into  portions  of  one  or  two  villages ;  but  this  will  not better  the  condition  of  the  Rayet.  It  will  not  fix  the  rent of  the  land,  nor  render  it  a  valuable  property  ;  it  will  merely convert  one  large  Zemindarry  into  several  small  Zemindarries or  Mootahs,  and  Mootahs  of  a  kind  of  much  more  injurious than  those  of  the  Baramahl  to  the  Rayets  ;  because, in  the  Baramahl,  the  assessment  of  the  Rayets'  land  had previously  been  fixed  by  survey,  while  in  the  new  Zemindarries of  the  Circars  it  had  been  left  undefined.  The little  will  in  time  share  the  fate  of  the  great  Zemindarries ; fhey  will  be  divided,  and  fail,  and  finally  revert  to  Govern-
 
 (40)  APPENDIX.
 
@@ -6929,11 +7280,17 @@ diate vassals.     The  chiefs,  it  will  be   remembered,    repre-
 
 APPENDIX.  (41)
 
-sent  the  sovereign  on  their  estates.  The  vassals  of  Deogurh  sent  to  the  British  resident  a  long  complaint  of their  chief,  to  which  Col.  Tod  often  refers.  The  following are  some  articles.  "  To  each  Rajpoot's  house  a "  churras,  or  hide  of  land  was  attached,  this  he  has "  resumed.''''  "  Ten  or  twelve  villages  established  by  his "  Puttaets  he  has  resumed,  and  left  their  families  to "  starve."*'  While  complaining  of  being  driven  from  their land,  it  will  be  observed  that  the  proceeding  is  called  by themselves  a  resumption.  "  When  Deogurh  was  esta-"  Wished,  at  the  same  time  were  our  allotments  :  as  his "  patrimony,  so  our  patrimony  :  our  rights  and  privileges "  in  his  family  are  the  same  as  his  in  the  family  of  the "  presence  (the  sovereign)." — Tod,  p.  199.
+sent  the  sovereign  on  their  estates.  The  vassals  of  Deogurh  sent  to  the  British  resident  a  long  complaint  of their  chief,  to  which  Col.  Tod  often  refers.  The  following are  some  articles.  "  To  each  Rajpoot's  house  a
+"  churras,  or  hide  of  land  was  attached,  this  he  has
+"  resumed.''''  "  Ten  or  twelve  villages  established  by  his "  Puttaets  he  has  resumed,  and  left  their  families  to
+"  starve."*'  While  complaining  of  being  driven  from  their land,  it  will  be  observed  that  the  proceeding  is  called  by themselves  a  resumption.  "  When  Deogurh  was  esta-
+"  Wished,  at  the  same  time  were  our  allotments  :  as  his "  patrimony,  so  our  patrimony  :  our  rights  and  privileges "  in  his  family  are  the  same  as  his  in  the  family  of  the "  presence  (the  sovereign)." — Tod,  p.  199.
 
 Now  if  these  last  passages  express,  as  I  suspect  they  do, the  extent  and  ground  of  their  claims ;  we  know  how  to interpret  them.  If  their  interest  in  the  soil  was  similar  to that  of  the  chief  in  his  estate,  it  was  a  grant  from  the  sovereign on  certain  conditions ;  resumable  at  pleasure,  although practically  rarely  resumed.
 
-Let  us  next  examine  the  more  direct  relation  between the  sovereign  and  the  cultivators  on  his  domain.  The following  decree  is  headed  Privileges  and  Immunities granted  to  the  Printers  of  Calico  and  Inhabitants  of  the Town  of  great  Akola  in  Mewar.  "  Maharana  Bheem  Sing *'  commanding.  Whereas  the  village  has  been  abandoned, "  from  the  assignments  levied  by  the  garrison  of  Mandel-"  gurh,  and  it  being  demanded  of  its  population,  how  it "  could  again  be  rendered  prosperous ;  they  unanimously "  replied,  '  not  to  exact  beyond  the  dues  and  contributions *'  '  established  of  yore  ;  to  erect  the  pillar  promising  never "  '  to  exact  above  half  the  produce  of  the  crops,  or  to "  '  molest  the  persons  of  those  who  thus  paid  their  dues.'"
+Let  us  next  examine  the  more  direct  relation  between the  sovereign  and  the  cultivators  on  his  domain.  The following  decree  is  headed  Privileges  and  Immunities granted  to  the  Printers  of  Calico  and  Inhabitants  of  the Town  of  great  Akola  in  Mewar.  "  Maharana  Bheem  Sing *'  commanding.  Whereas  the  village  has  been  abandoned,
+"  from  the  assignments  levied  by  the  garrison  of  Mandel-"  gurh,  and  it  being  demanded  of  its  population,  how  it "  could  again  be  rendered  prosperous ;  they  unanimously
+"  replied,  '  not  to  exact  beyond  the  dues  and  contributions *'  '  established  of  yore  ;  to  erect  the  pillar  promising  never "  '  to  exact  above  half  the  produce  of  the  crops,  or  to "  '  molest  the  persons  of  those  who  thus  paid  their  dues.'"
 Tod,  p.  206.
 
 I  leave  the  reader  to  determine  if  this  is  the  language of  a  ruler  dealing  with  a  body  of  acknowledged  freeholders^
@@ -6943,7 +7300,8 @@ I  leave  the  reader  to  determine  if  this  is  the  language of  a  ruler  
 or  of  an  Indian  owner  of  ryot  land,  promising  to  moderate his  demands  for  the  future.
 
 But  the  most  curious  specimen  of  the  actual  condition of  the  ryots  of  Rajast'han,  is  to  be  found  in  the  account  of the  management  of  Zalim  Singh,  the  Regent  of  Kotah.
-This  chief  was  the  real  sovereign  of  Kotah ;  though  administering its  affairs  in  the  name  of  a  rajah  fainean.  His administration  was  considered  singularly  prudent  and  vigorous ;  he  is  called  by  Col.  Tod,  the  Nestor  of  India,  and is  spoken  of  by  Sir  John  Malcolm  much  in  the  same spirit.  The  following  is  an  extract  from  Sir  John's "  Central  India."  "  One  of  the  principal  of  the  Rajpoot "  rulers  of  central  India,  Zalim  Singh,  has  a  revenue *'  system,  which,  like  that  of  his  government,  is  entirely "  suited  to  his  personal  character.  He  manages  a  kingdom "  like  a  farm,  he  is  the  banker  who  makes  the  advances "  to  the  cultivators,  as  well  as  the  ruler  to  whom  they  pay "  revenue  :  and  his  terms  of  interest  are  as  high,  as  those  of *'  the  most  sordid  money  brokers.  This  places  the  culti-"  vators  much  in  his  power,  and  to  increase  this  dependence "  he  has  belonging  to  himself  several  thousand  ploughs, "  with  hired  laborers,  who  are  not  only  employed  in  re-"  coverinor  waste  lands,  but  sent  on  the  instant  to  till  those ^^ yields  which  the  peasantry  object  to  cultivate,  from  deem-"  ing  the  rent  too  high."" — Malcolm's  Cent.  India,  Vol.  ii. p.  62.
+This  chief  was  the  real  sovereign  of  Kotah ;  though  administering its  affairs  in  the  name  of  a  rajah  fainean.  His administration  was  considered  singularly  prudent  and  vigorous ;  he  is  called  by  Col.  Tod,  the  Nestor  of  India,  and is  spoken  of  by  Sir  John  Malcolm  much  in  the  same spirit.  The  following  is  an  extract  from  Sir  John's
+"  Central  India."  "  One  of  the  principal  of  the  Rajpoot "  rulers  of  central  India,  Zalim  Singh,  has  a  revenue *'  system,  which,  like  that  of  his  government,  is  entirely "  suited  to  his  personal  character.  He  manages  a  kingdom "  like  a  farm,  he  is  the  banker  who  makes  the  advances "  to  the  cultivators,  as  well  as  the  ruler  to  whom  they  pay "  revenue  :  and  his  terms  of  interest  are  as  high,  as  those  of *'  the  most  sordid  money  brokers.  This  places  the  culti-"  vators  much  in  his  power,  and  to  increase  this  dependence "  he  has  belonging  to  himself  several  thousand  ploughs, "  with  hired  laborers,  who  are  not  only  employed  in  re-"  coverinor  waste  lands,  but  sent  on  the  instant  to  till  those ^^ yields  which  the  peasantry  object  to  cultivate,  from  deem-"  ing  the  rent  too  high."" — Malcolm's  Cent.  India,  Vol.  ii. p.  62.
 
 Truly  after  reading  these  extracts,  it  is  difficult  to  believe, that  the  cultivators  of  Rajast'han  are  in  a  much  more elevated  condition,  than  those  of  southern  India ;  among whom  Sir  Thomas  Munro  perceived,  that  it  would  be  a very  slow  and  difficult  process  to  establish  landed  property and  beneficial  interests;  although  he  recognized  in  them the  proprietors  of  all  not  claimed  by  the  sovereign  as  revenue.
 
@@ -6968,7 +7326,11 @@ he   allowed    to    smile.
 
 (44)  APPENDIX.
 
-Menu  is  in  fact  deciding  to  whom  the  children  shall belong,  born  of  an  adulterous  intercourse  between  a  married woman  and  her  paramour.  "  Learn  now  that  ex-"  cellent  law  universally  salutary,  which  was  declared, "  concerning  issue,  by  great  and  good  sages  formerly "  born,"  and  illustrating  this  in  his  own  allegorical fashion,  he  compares  the  earth  to  the  lady ;  and  declares, that  he  who  received  her  virgin  charms  should  be  the owner  of  all  the  progeny  she  might  produce,  under  any circumstances,  however  strong,  of  detected  or  permitted faithlessness;  and  that  as  cultivated  ground  belonged  to him  who  first  tilled  it,  and  the  antelope  to  the  first hunter  who  mortally  wounded  it,  so  "  men  who  have "  no  marital  property  in  women,  but  sow  in  the  fields "  owned  by  others,  may  raise  up  fruit  to  the  husband,
+Menu  is  in  fact  deciding  to  whom  the  children  shall belong,  born  of  an  adulterous  intercourse  between  a  married woman  and  her  paramour.  "  Learn  now  that  ex-
+"  cellent  law  universally  salutary,  which  was  declared,
+"  concerning  issue,  by  great  and  good  sages  formerly
+"  born,"  and  illustrating  this  in  his  own  allegorical fashion,  he  compares  the  earth  to  the  lady ;  and  declares, that  he  who  received  her  virgin  charms  should  be  the owner  of  all  the  progeny  she  might  produce,  under  any circumstances,  however  strong,  of  detected  or  permitted faithlessness;  and  that  as  cultivated  ground  belonged  to him  who  first  tilled  it,  and  the  antelope  to  the  first hunter  who  mortally  wounded  it,  so  "  men  who  have
+"  no  marital  property  in  women,  but  sow  in  the  fields "  owned  by  others,  may  raise  up  fruit  to  the  husband,
 "  but  the  procreator   can  have  no  advantage  from  it.""
 
 This  subject  Menu  pursues  from  31  p.  291  to  55  p.  295. of  Haughton,  and  follows  up  his  illustration  by  putting a  variety  of  cases  which  I  certainly  shall  not  quote,  but which  once  read,  will  effectually  (I  should  think)  prevent any  person''s  again  referring  to  this  passage,  as  a grave  authority  for  the  laws  relating  to  landed  property in  India.
@@ -6979,7 +7341,8 @@ The  same  imperfect  right,  however,  to  hereditary occupation,  while  the  
 
 APPENDIX.  (45)
 
-Extracts  from  a  firmaun  of  the  Emperor  Aurenzebe, A.  D.  1668,  published  by  Mr.  Patton  in  his  Principles  of Jsiatic  Monarchies.  The  firmaun  consists  of  instructions to  the  government  collectors.
+Extracts  from  a  firmaun  of  the  Emperor  Aurenzebe,
+A.  D.  1668,  published  by  Mr.  Patton  in  his  Principles  of Jsiatic  Monarchies.  The  firmaun  consists  of  instructions to  the  government  collectors.
 
 p.  343 "  In  a  place   where  neither  asher   nor  kheraj
 
@@ -7028,9 +7391,19 @@ The  same  sentiments  were  expressed  by  Colonel  Munro,  who  had  the  char
 
 (4-8)  APPENDIX.
 
-"  there  are  vast  tracts  of  good  land  unoccupied,  which  may "  be  ploughed  at  once,  without  the  labour  or  expence  of **  clearing  away  forests,  as  there  is  above  three  millions  of "  acres  of  this  kind  in  the  ceded  districts.  He  is  of  opinion "  that  a  great  increase  of  population,  and  consequently  of "  land  revenue,  might  be  expected  in  the  course  of  twenty-"  five  years,  from  the  operation  of  the  remission.  But  a "  remission  to  a  few  zemindars,  he  apprehends,  would  not "  remedy  the  evil,  nor  remove  the  weight  which  at  present "  depresses  population.
+"  there  are  vast  tracts  of  good  land  unoccupied,  which  may
+"  be  ploughed  at  once,  without  the  labour  or  expence  of
+**  clearing  away  forests,  as  there  is  above  three  millions  of
+"  acres  of  this  kind  in  the  ceded  districts.  He  is  of  opinion
+"  that  a  great  increase  of  population,  and  consequently  of
+"  land  revenue,  might  be  expected  in  the  course  of  twenty-
+"  five  years,  from  the  operation  of  the  remission.  But  a
+"  remission  to  a  few  zemindars,  he  apprehends,  would  not
+"  remedy  the  evil,  nor  remove  the  weight  which  at  present
+"  depresses  population.
 
-"  Under  the  system  proposed,  Colonel  Munro  con-"  ceives,  that  cultivation  and  population  would  increase  so "  much,  that,  in  the  course  of  twenty-five  years,  lands  for-*'  merly  cultivated,  amounting  to  star  pagodas  5,55,962, "  would  be  relieved  and  occupied,  together  with  a  consider-*'  able  portion  of  waste,  never  before  cultivated.  The  ex-"  tension  of  cultivation,  however,  would  not  make  the  farms *'  larger,  and  thereby  facilitate  collection.  The  enlarge-*'  ment  of  farms  or  estates  is  at  present  prevented  by  the "  want  of  property ;  hereafter  it  would  be  prevented  by "  its  division.
+"  Under  the  system  proposed,  Colonel  Munro  con-
+"  ceives,  that  cultivation  and  population  would  increase  so "  much,  that,  in  the  course  of  twenty-five  years,  lands  for-*'  merly  cultivated,  amounting  to  star  pagodas  5,55,962, "  would  be  relieved  and  occupied,  together  with  a  consider-*'  able  portion  of  waste,  never  before  cultivated.  The  ex-"  tension  of  cultivation,  however,  would  not  make  the  farms *'  larger,  and  thereby  facilitate  collection.  The  enlarge-*'  ment  of  farms  or  estates  is  at  present  prevented  by  the "  want  of  property ;  hereafter  it  would  be  prevented  by "  its  division.
 
 "  This  is  the  outline  of  Colonel  Munro's  plan,  which "  is  not  less  applicable  to  all  tfee  districts  as  yet  unsettled, *'  than  to  the  ceded  districts ;  and,  if  the  exigencies  of *'  government  allowed  of  such  a  sacrijice  as  a  remission  of "  the  present  standard  rents,  to  the  extent  of  25  per  cent.., *'  or  even  of  15  per  cent..,  we  should  consider  the  measure "  highly  advisable,  and  calculated  to  produce  great  ulterior "  advantages.  Indeed,  it  would  be  absurd  to  dispute,  that "  the  less  we  take  from  the  cultivator  of  the  produce  of  his "  labour,  the  more  flourishing  will  be  his  condition."'
 

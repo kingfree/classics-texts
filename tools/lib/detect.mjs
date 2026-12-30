@@ -31,8 +31,19 @@ const STOP = {
   it: /\b(il|lo|che|non|per|con|sono|una|nel|della|questo|come|più)\b/gi,
   es: /\b(el|los|las|que|por|con|para|una|como|pero|más|sobre|entre)\b/gi,
   pt: /\b(os|as|que|por|com|para|uma|não|mais|como|sobre|entre|pelo)\b/gi,
-  nl: /\b(de|het|een|van|en|in|is|dat|op|te|voor|met|niet|zijn|door)\b/gi,
+  // 荷兰语只保留强特征词：de/in/en/is/dat/op/te 与拉丁文、德语高度重合，会把拉丁文误判成 nl
+  nl: /\b(het|een|van|zijn|niet|voor|met|door|wordt|worden|deze|maar|ook|dan|nog|wel|zij|hun|haar|ons|meer|veel)\b/gi,
+  la: /\b(et|non|est|quod|cum|ad|per|sed|ut|ex|nec|enim|autem|esse|sunt|quam|quae|qui|atque|vel|si|ab|hoc|haec|cuius|eius|aut|tamen|igitur|nam|neque|quidem|propter|inter|apud|sive|nisi|etiam|contra|ante|post|sine|sub|super|ob|pro|quibus|quorum|quarum|deque)\b/gi,
 };
+
+// 梵文/巴利文拉丁转写（IAST）特征
+const IAST_RE = /[āīūṛṝḷḹṣśṅñṭḍṇṃḥĀĪŪṚṢŚṄÑṬḌṆṂḤ]/g;
+const PALI = new Set(
+  "bhikkhu bhikkhū bhikkhave dhamma dhammā dhammaṃ sutta suttaṃ sutte sutvā nibbāna saṅgha pabbajjā arahant arahato jhāna satipaṭṭhāna āyasmā āvuso bhante kusalā akusalā khandha sīla".split(" ")
+);
+const SANS = new Set(
+  "dharma karma ātman brahman upaniṣad śruti smṛti puruṣa prakṛti veda sūtra bhāṣya vijñāna kārikā saṃjñā saṃskāra śāstra prajñāpāramitā bhikṣu bhikṣavaḥ bhagavān bhagavataḥ bodhisattva bodhisattvaḥ tathāgataḥ".split(" ")
+);
 
 // 返回 { lang, family }；family: cjk | latin | other
 export function detectLang(text) {
@@ -47,7 +58,23 @@ export function detectLang(text) {
   if (p.greekR > 0.2) return { lang: "el", family: "latin" };
   if (p.cyrR > 0.2) return { lang: "ru", family: "latin" };
   if (p.latinR > 0.2) {
-    const words = (text.match(/[A-Za-zÀ-ÿ']+/g) || []).length || 1;
+    // 梵文/巴利文转写：IAST 变音符号占比足够高时按特征词判 sa / pi（否则会被停用词打分误判成 nl/und）
+    const iast = (text.match(IAST_RE) || []).length;
+    if (p.latin > 100 && iast >= 15 && iast / p.latin >= 0.03) {
+      const tokens = text.toLowerCase().match(/\p{Script=Latin}+/gu) || [];
+      let pali = 0;
+      let sans = 0;
+      for (const t of tokens) {
+        if (PALI.has(t)) pali++;
+        if (SANS.has(t)) sans++;
+      }
+      if (pali >= 5 && pali > sans) return { lang: "pi", family: "latin" };
+      if (sans >= 5) return { lang: "sa", family: "latin" };
+      // 特征词不足时，只有转写足够密集才判 sa；否则落回停用词打分
+      // （如《巴布尔回忆录》英文译本含大量 IAST 人名，密度仅 4%，不能判梵文）
+      if (iast / p.latin >= 0.08) return { lang: "sa", family: "latin" };
+    }
+    const words = (text.match(/\p{Script=Latin}+/gu) || []).length || 1;
     let best = "und";
     let bestScore = 0;
     for (const [k, re] of Object.entries(STOP)) {

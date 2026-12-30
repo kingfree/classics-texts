@@ -110,7 +110,8 @@ BELZANOR (_derisively_). Were you frightened, cousin?
 
 _The guardsmen roar with laughter, their eyes sparkling at the wit of their captain._
 
-BEL AFFRIS. No, cousin; but I was beaten. They were frightened (perhaps); but they scattered us like chaff.
+BEL AFFRIS. No, cousin; but I was beaten. They were frightened
+(perhaps); but they scattered us like chaff.
 
 _The guardsmen, much damped, utter a growl of contemptuous disgust._
 
@@ -343,7 +344,8 @@ And I always want to be let do as I like, no matter whether it is the will of th
 
 CAESAR. What are you doing here at this time of night? Do you live here?
 
-CLEOPATRA. Of course not: I am the Queen; and I shall live in the palace at Alexandria when I have killed my brother, who drove me out of it. When I am old enough I shall do just what I like. I shall be able to poison the slaves and see them wriggle, and pretend to Ftatateeta that she is going to be put into the fiery furnace.
+CLEOPATRA. Of course not: I am the Queen; and I shall live in the palace at Alexandria when I have killed my brother, who drove me out of it. When I am old enough I shall do just what I like. I shall be able to poison the slaves and see them wriggle, and pretend to
+Ftatateeta that she is going to be put into the fiery furnace.
 
 CAESAR. Hm! Meanwhile why are you not at home and in bed?
 
@@ -431,7 +433,8 @@ CLEOPATRA (_despairingly_). No: he will find me out: he will find me out.
 
 CAESAR (_rather mournfully_). He is easily deceived by women. Their eyes dazzle him; and he sees them not as they are, but as he wishes them to appear to him.
 
-CLEOPATRA (_hopefully_). Then we will cheat him. I will put on Ftatateeta's head-dress; and he will think me quite an old woman.
+CLEOPATRA (_hopefully_). Then we will cheat him. I will put on
+Ftatateeta's head-dress; and he will think me quite an old woman.
 
 CAESAR. If you do that he will eat you at one mouthful.
 
@@ -492,7 +495,8 @@ CAESAR. A Roman does not stay with queens who are afraid of their slaves.
 
 CLEOPATRA. I am not afraid. Indeed I am not afraid.
 
-FTATATEETA. We shall see who is afraid here. (_Menacingly_) Cleopatra----
+FTATATEETA. We shall see who is afraid here. (_Menacingly_)
+Cleopatra----
 
 CAESAR. On your knees, woman: am I also a child that you dare trifle with me? (_He points to the floor at Cleopatra's feet. Ftatateeta, half cowed, half savage, hesitates. Caesar calls to the Nubian_) Slave. (_The Nubian comes to him._) Can you cut off a head? (_The Nubian nods and grins ecstatically, showing all his teeth. Caesar takes his sword by the scabbard, ready to offer the hilt to the Nubian, and turns again to Ftatateeta, repeating his gesture._) Have you remembered yourself, mistress?
 
@@ -630,7 +634,8 @@ CAESAR (_looking at Pothinus and Ptolemy_). Which is the King? the man or the bo
 
 POTHINUS. I am Pothinus, the guardian of my lord the King.
 
-CAESAR (_patting Ptolemy kindly on the shoulder_). So you are the King. Dull work at your age, eh? (_To Pothinus_) your servant, Pothinus. (_He turns away unconcernedly and comes slowly along the middle of the hall, looking from side to side at the courtiers until he reaches Achillas._) And this gentleman?
+CAESAR (_patting Ptolemy kindly on the shoulder_). So you are the King. Dull work at your age, eh? (_To Pothinus_) your servant,
+Pothinus. (_He turns away unconcernedly and comes slowly along the middle of the hall, looking from side to side at the courtiers until he reaches Achillas._) And this gentleman?
 
 THEODOTUS. Achillas, the King's general.
 
@@ -795,7 +800,8 @@ RUFIO (_contemptuously_). Egypt for the Egyptians! Do you forget that there is a
 
 ACHILLAS (_suddenly asserting himself_). And now under _my_ command. _I_ am the Roman general here, Caesar.
 
-CAESAR (_tickled by the humor of the situation_). And also the Egyptian general, eh?
+CAESAR (_tickled by the humor of the situation_). And also the
+Egyptian general, eh?
 
 POTHINUS (_triumphantly_). That is so, Caesar.
 
@@ -901,7 +907,8 @@ CAESAR. Vengeance! Vengeance!! Oh, if I could stoop to vengeance, what would I n
 
 LUCIUS (_cold and undaunted_). Pshaw! You have seen severed heads before, Caesar, and severed right hands too, I think; some thousands of them, in Gaul, after you vanquished Vercingetorix. Did you spare him, with all your clemency? Was that vengeance?
 
-CAESAR. No, by the gods! would that it had been! Vengeance at least is human. No, I say: those severed right hands, and the brave Vercingetorix basely strangled in a vault beneath the Capitol, were (_with shuddering satire_) a wise severity, a necessary protection to the commonwealth, a duty of statesmanship--follies and fictions ten times bloodier than honest vengeance! What a fool was I then! To think that men's lives should be at the mercy of such fools! (_Humbly_) Lucius Septimius, pardon me: why should the slayer of Vercingetorix rebuke the slayer of Pompey? You are free to go with the rest. Or stay if you will: I will find a place for you in my service.
+CAESAR. No, by the gods! would that it had been! Vengeance at least is human. No, I say: those severed right hands, and the brave
+Vercingetorix basely strangled in a vault beneath the Capitol, were (_with shuddering satire_) a wise severity, a necessary protection to the commonwealth, a duty of statesmanship--follies and fictions ten times bloodier than honest vengeance! What a fool was I then! To think that men's lives should be at the mercy of such fools! (_Humbly_) Lucius Septimius, pardon me: why should the slayer of Vercingetorix rebuke the slayer of Pompey? You are free to go with the rest. Or stay if you will: I will find a place for you in my service.
 
 LUCIUS. The odds are against you, Caesar. I go. (_He turns to go out through the loggia._)
 
@@ -917,7 +924,8 @@ But you have made your choice. Farewell.
 
 LUCIUS. Farewell. Come, Achillas, whilst there is yet time.
 
-_Caesar, seeing that Rufio's temper threatens to get the worse of him, puts his hand on his shoulder and brings him down the hall out of harm's way, Britannus accompanying them and posting himself on Caesar's right hand. This movement brings the three in a little group to the place occupied by Achillas, who moves haughtily away and joins Theodotus on the other side. Lucius Septimius goes out through the soldiers in the loggia. Pothinus, Theodotus and Achillas follow him with the courtiers, very mistrustful of the soldiers, who close up in their rear and go out after them, keeping them moving without much ceremony. The King is left in his chair, piteous, obstinate, with twitching face and fingers. During these movements Rufio maintains an energetic grumbling, as follows:--_
+_Caesar, seeing that Rufio's temper threatens to get the worse of him, puts his hand on his shoulder and brings him down the hall out of harm's way, Britannus accompanying them and posting himself on
+Caesar's right hand. This movement brings the three in a little group to the place occupied by Achillas, who moves haughtily away and joins Theodotus on the other side. Lucius Septimius goes out through the soldiers in the loggia. Pothinus, Theodotus and Achillas follow him with the courtiers, very mistrustful of the soldiers, who close up in their rear and go out after them, keeping them moving without much ceremony. The King is left in his chair, piteous, obstinate, with twitching face and fingers. During these movements Rufio maintains an energetic grumbling, as follows:--_
 
 RUFIO (_as Lucius departs_). Do you suppose he would let us go if he had our heads in his hands?
 
@@ -949,7 +957,8 @@ CAESAR (_laughing approvingly_). Brave boy!
 CLEOPATRA (_jealous of Caesar's approbation, calling after Ptolemy_).
 Little silly. You think that very clever.
 
-CAESAR. Britannus: Attend the King. Give him in charge to that Pothinus fellow. (_Britannus goes out after Ptolemy._)
+CAESAR. Britannus: Attend the King. Give him in charge to that
+Pothinus fellow. (_Britannus goes out after Ptolemy._)
 
 RUFIO (_pointing to Cleopatra_). And this piece of goods? What is to be done with _her_? However, I suppose I may leave that to you. (_He goes out through the loggia._)
 
@@ -974,7 +983,8 @@ _Ftatateeta, still seated, turns her eyes on him with a sinister expression, but
 
 CLEOPATRA (_with a splutter of laughter_). Her name is not Totateeta: it is Ftatateeta. (_Calling_) Ftatateeta. (_Ftatateeta instantly rises and comes to Cleopatra._)
 
-CAESAR (_stumbling over the name_). Tfatafeeta will forgive the erring tongue of a Roman. Tota: the Queen will hold her state here in Alexandria. Engage women to attend upon her; and do all that is needful.
+CAESAR (_stumbling over the name_). Tfatafeeta will forgive the erring tongue of a Roman. Tota: the Queen will hold her state here in
+Alexandria. Engage women to attend upon her; and do all that is needful.
 
 FTATATEETA. Am I then the mistress of the Queen's household?
 
@@ -1226,7 +1236,8 @@ RUFIO (_shouting from the loggia to the beach_). All ready, there?
 
 A CENTURION (_from below_). All ready. We wait for Caesar.
 
-CAESAR. Tell them Caesar is coming--the rogues! (_Calling_) Britannicus. (_This magniloquent version of his secretary's name is one of Caesar's jokes. In later years it would have meant, quite seriously and officially, Conqueror of Britain._)
+CAESAR. Tell them Caesar is coming--the rogues! (_Calling_)
+Britannicus. (_This magniloquent version of his secretary's name is one of Caesar's jokes. In later years it would have meant, quite seriously and officially, Conqueror of Britain._)
 
 RUFIO (_calling down_). Push off, all except the longboat. Stand by it to embark, Caesar's guard there. (_He leaves the balcony and comes down into the hall._) Where are those Egyptians? Is this more clemency? Have you let them go?
 
@@ -1388,7 +1399,8 @@ APOLLODORUS. Centurion: I am not a merchant. I am a patrician and a votary of ar
 
 CENTURION. Is the woman your wife?
 
-APOLLODORUS (_horrified_). No, no! (_Correcting himself politely_) Not that the lady is not a striking figure in her own way. But (_emphatically_) she is _not_ my wife.
+APOLLODORUS (_horrified_). No, no! (_Correcting himself politely_) Not that the lady is not a striking figure in her own way. But
+(_emphatically_) she is _not_ my wife.
 
 FTATATEETA (_to the Centurion_). Roman: I am Ftatateeta, the mistress of the Queen's household.
 
@@ -1396,7 +1408,8 @@ CENTURION. Keep your hands off our men, mistress; or I will have you pitched int
 
 FTATATEETA (_looking malignantly after him_). We shall see whom Isis loves best: her servant Ftatateeta or a dog of a Roman.
 
-SENTINEL (_to Apollodorus, with a wave of his pilum towards the palace_). Pass in there; and keep your distance. (_Turning to Ftatateeta_) Come within a yard of me, you old crocodile; and I will give you this (_the pilum_) in your jaws.
+SENTINEL (_to Apollodorus, with a wave of his pilum towards the palace_). Pass in there; and keep your distance. (_Turning to
+Ftatateeta_) Come within a yard of me, you old crocodile; and I will give you this (_the pilum_) in your jaws.
 
 CLEOPATRA (_calling from the palace_). Ftatateeta, Ftatateeta.
 
@@ -1534,7 +1547,8 @@ APOLLODORUS. Place the most delicate glass goblet in the palace in the heart of 
 CLEOPATRA. Good. Come, Ftatateeta. (_Ftatateeta comes to her.
 Apollodorus offers to squire them into the palace._) No, Apollodorus, you must not come. I will choose a carpet for myself. You must wait here. (_She runs into the palace._)
 
-APOLLODORUS (_to the porters_). Follow this lady (_indicating Ftatateeta_); and obey her.
+APOLLODORUS (_to the porters_). Follow this lady (_indicating
+Ftatateeta_); and obey her.
 
 _The porters rise and take up their bales._
 
@@ -1685,7 +1699,8 @@ Rufio: this has been a mad expedition. We shall be beaten. I wish I knew how our
 RUFIO (_angrily_). Must I leave my food and go starving to bring you a report?
 
 CAESAR (_soothing him nervously_). No, Rufio, no. Eat, my son. Eat.
-(_He takes another turn, Rufio chewing dates meanwhile._) The Egyptians cannot be such fools as not to storm the barricade and swoop down on us here before it is finished. It is the first time I have ever run an avoidable risk. I should not have come to Egypt.
+(_He takes another turn, Rufio chewing dates meanwhile._) The
+Egyptians cannot be such fools as not to storm the barricade and swoop down on us here before it is finished. It is the first time I have ever run an avoidable risk. I should not have come to Egypt.
 
 RUFIO. An hour ago you were all for victory.
 
@@ -2030,7 +2045,8 @@ CLEOPATRA (_frowning_). You laugh; but take care, take care. I will find out som
 
 CHARMIAN. Old hooknose! (_They laugh again._)
 
-CLEOPATRA (_revolted_). Silence. Charmian: do not you be a silly little Egyptian fool. Do you know why I allow you all to chatter impertinently just as you please, instead of treating you as Ftatateeta would treat you if she were Queen?
+CLEOPATRA (_revolted_). Silence. Charmian: do not you be a silly little Egyptian fool. Do you know why I allow you all to chatter impertinently just as you please, instead of treating you as
+Ftatateeta would treat you if she were Queen?
 
 CHARMIAN. Because you try to imitate Caesar in everything; and he lets everybody say what they please to him.
 
@@ -2103,7 +2119,8 @@ Oh no: I wish I were.
 
 POTHINUS. You wish you were made foolish! How so?
 
-CLEOPATRA. When I was foolish, I did what I liked, except when Ftatateeta beat me; and even then I cheated her and did it by stealth.
+CLEOPATRA. When I was foolish, I did what I liked, except when
+Ftatateeta beat me; and even then I cheated her and did it by stealth.
 Now that Caesar has made me wise, it is no use my liking or disliking;
 I do what must be done, and have no time to attend to myself. That is not happiness; but it is greatness. If Caesar were gone, I think I could govern the Egyptians; for what Caesar is to me, I am to the fools around me.
 
@@ -2352,7 +2369,8 @@ RUFIO (_interrupting him_). Caesar: the dinner will spoil if you begin preaching
 CLEOPATRA (_priggishly_). Peace, Rufio. I desire to hear Caesar.
 
 RUFIO (_bluntly_). Your Majesty has heard it before. You repeated it to Apollodorus last week; and he thought it was all your own.
-(_Caesar's dignity collapses. Much tickled, he sits down again and looks roguishly at Cleopatra, who is furious. Rufio calls as before_) Ho there, guard! Pass the prisoner out. He is released. (_To Pothinus_) Now off with you. You have lost your chance.
+(_Caesar's dignity collapses. Much tickled, he sits down again and looks roguishly at Cleopatra, who is furious. Rufio calls as before_) Ho there, guard! Pass the prisoner out. He is released. (_To
+Pothinus_) Now off with you. You have lost your chance.
 
 POTHINUS (_his temper overcoming his prudence_). I _will_ speak.
 
@@ -2454,9 +2472,11 @@ CAESAR. _British_ oysters?
 
 THE MAJOR-DOMO (_assenting_). British oysters, Caesar.
 
-CAESAR. Oysters, then. (_The Major-Domo signs to a slave at each order; and the slave goes out to execute it._) I have been in Britain--that western land of romance--the last piece of earth on the edge of the ocean that surrounds the world. I went there in search of its famous pearls. The British pearl was a fable; but in searching for it I found the British oyster.
+CAESAR. Oysters, then. (_The Major-Domo signs to a slave at each order; and the slave goes out to execute it._) I have been in
+Britain--that western land of romance--the last piece of earth on the edge of the ocean that surrounds the world. I went there in search of its famous pearls. The British pearl was a fable; but in searching for it I found the British oyster.
 
-APOLLODORUS. All posterity will bless you for it. (_To the Major-Domo_) Sea hedgehogs for me.
+APOLLODORUS. All posterity will bless you for it. (_To the
+Major-Domo_) Sea hedgehogs for me.
 
 RUFIO. Is there nothing solid to begin with?
 
@@ -2481,7 +2501,8 @@ RUFIO (_with intense disgust_). Ugh! Bring _me_ my Falernian. (_The Falernian is
 CLEOPATRA (_pouting_). It is waste of time giving you dinners, Caesar.
 My scullions would not condescend to your diet.
 
-CAESAR (_relenting_). Well, well: let us try the Lesbian. (_The Major-Domo fills Caesar's goblet; then Cleopatra's and Apollodorus's._) But when I return to Rome, I will make laws against these extravagances. I will even get the laws carried out.
+CAESAR (_relenting_). Well, well: let us try the Lesbian. (_The Major-Domo fills Caesar's goblet; then Cleopatra's and
+Apollodorus's._) But when I return to Rome, I will make laws against these extravagances. I will even get the laws carried out.
 
 CLEOPATRA (_coaxingly_). Never mind. To-day you are to be like other people: idle, luxurious, and kind. (_She stretches her hand to him along the table._)
 
@@ -2967,7 +2988,8 @@ CAESAR (_interjects_). Pothinus!
 
 RUFIO (_continuing_). I might have judged it. But I put all these follies behind me; and, without malice, only cut its throat. And that is why Cleopatra comes to you in mourning.
 
-CLEOPATRA (_vehemently_). He has shed the blood of my servant Ftatateeta. On your head be it as upon his, Caesar, if you hold him free of it.
+CLEOPATRA (_vehemently_). He has shed the blood of my servant
+Ftatateeta. On your head be it as upon his, Caesar, if you hold him free of it.
 
 CAESAR (_energetically_). On my head be it, then; for it was well done. Rufio: had you set yourself in the seat of the judge, and with hateful ceremonies and appeals to the gods handed that woman over to some hired executioner to be slain before the people in the name of justice, never again would I have touched your hand without a shudder.
 But this was natural slaying: I feel no horror at it.
@@ -3027,7 +3049,8 @@ NOTES TO CAESAR AND CLEOPATRA
 
 CLEOPATRA'S CURE FOR BALDNESS
 
-For the sake of conciseness in a hurried situation I have made Cleopatra recommend rum. This, I am afraid, is an anachronism: the only real one in the play. To balance it, I give a couple of the remedies she actually believed in. They are quoted by Galen from Cleopatra's book on Cosmetic.
+For the sake of conciseness in a hurried situation I have made
+Cleopatra recommend rum. This, I am afraid, is an anachronism: the only real one in the play. To balance it, I give a couple of the remedies she actually believed in. They are quoted by Galen from Cleopatra's book on Cosmetic.
 
 "For bald patches, powder red sulphuret of arsenic and take it up with oak gum, as much as it will bear. Put on a rag and apply, having soaped the place well first. I have mixed the above with a foam of nitre, and it worked well."
 
@@ -3063,7 +3086,8 @@ BRITANNUS
 
 I find among those who have read this play in manuscript a strong conviction that an ancient Briton could not possibly have been like a modern one. I see no reason to adopt this curious view. It is true that the Roman and Norman conquests must have for a time disturbed the normal British type produced by the climate. But Britannus, born before these events, represents the unadulterated Briton who fought Caesar and impressed Roman observers much as we should expect the ancestors of Mr. Podsnap to impress the cultivated Italians of their time.
 
-I am told that it is not scientific to treat national character as a product of climate. This only shews the wide difference between common knowledge and the intellectual game called science. We have men of exactly the same stock, and speaking the same language, growing in Great Britain, in Ireland, and in America. The result is three of the most distinctly marked nationalities under the sun. Racial characteristics are quite another matter. The difference between a Jew and a Gentile has nothing to do with the difference between an Englishman and a German. The characteristics of Britannus are local characteristics, not race characteristics. In an ancient Briton they would, I take it, be exaggerated, since modern Britain, disforested, drained, urbanified and consequently cosmopolized, is presumably less characteristically British than Caesar's Britain.
+I am told that it is not scientific to treat national character as a product of climate. This only shews the wide difference between common knowledge and the intellectual game called science. We have men of exactly the same stock, and speaking the same language, growing in Great Britain, in Ireland, and in America. The result is three of the most distinctly marked nationalities under the sun. Racial characteristics are quite another matter. The difference between a Jew and a Gentile has nothing to do with the difference between an
+Englishman and a German. The characteristics of Britannus are local characteristics, not race characteristics. In an ancient Briton they would, I take it, be exaggerated, since modern Britain, disforested, drained, urbanified and consequently cosmopolized, is presumably less characteristically British than Caesar's Britain.
 
 And again I ask does anyone who, in the light of a competent knowledge of his own age, has studied history from contemporary documents, believe that 67 generations of promiscuous marriage have made any appreciable difference in the human fauna of these isles? Certainly I do not.
 

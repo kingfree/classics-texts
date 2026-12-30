@@ -15,7 +15,8 @@ src_sha256: "e6fcea96a854926e4df606bef457cd9d923129e15fdc20dc6cbf2115702a7ada"
 
 # 亚当·斯密：关于法律、警察、岁入及军备的演讲（Lectures on Justice, Police, Revenue and Arms，坎南编，英译）
 
-DELHI  UNIVERSITY LIBRARY
+DELHI  UNIVERSITY
+LIBRARY
 
 DELHI  UNIVERSITY  LIBRARY
 
@@ -47,7 +48,8 @@ LECTURES
 
 ON
 
-JUSTICE,  POLICE.  REVENUE AND  ARMS
+JUSTICE,  POLICE.  REVENUE
+AND  ARMS
 
 DELIVERED  IN  THE  UNIVERSITY  OF  GLASGOW
 
@@ -74,7 +76,10 @@ PRINTER  TO  THE ^IV’ERSITI
 
 PREFACE
 
-The  history  of  the  manuscript  now  made  public  and the  principles  which  I have  followed  in  editing  it  are full}'  dealt  with  in  the  Introduction I have  here  only  to  express  my  gratitude  to  Mr Thomas  Raleigh,  who,  w'hen  I first  took  the  work  in hand,  was  Reader  in  English  Law  at  Oxford  and a Delegate  of  the  University  Press,  and  is  now  Registrar to  the  Judicial  Committee  of  the  Privy  Council Besides  reading  through  the  text,  and  making  observations on  passages  which  he  thought  corrupt  or  in need  of  explanation,  he  has  since  answered  from  time to  time,  with  unwearied  patience,  the  mquines  I have addressed  to  him  on  legal  points,  many  of  which must  have  appeared  trivial  to  any  one  except  an  editor desirous  of  believing  himself  to  be  conscientious.  It must  be  understood,  however,  that,  as  he  has  had no  opportunity  of  seeing  what  use  I have  made  of the  information  derived  from  him,  he  is  no  more responsible  for  an3'thing  w'hich  actually  occurs  in the  notes  than  Mr.  Serjeant  Hawkins  or  an}'  other legal  authority  whom  -I  have  consulted.
+The  history  of  the  manuscript  now  made  public  and the  principles  which  I have  followed  in  editing  it  are full}'  dealt  with  in  the  Introduction
+I have  here  only  to  express  my  gratitude  to  Mr
+Thomas  Raleigh,  who,  w'hen  I first  took  the  work  in hand,  was  Reader  in  English  Law  at  Oxford  and a Delegate  of  the  University  Press,  and  is  now  Registrar to  the  Judicial  Committee  of  the  Privy  Council
+Besides  reading  through  the  text,  and  making  observations on  passages  which  he  thought  corrupt  or  in need  of  explanation,  he  has  since  answered  from  time to  time,  with  unwearied  patience,  the  mquines  I have addressed  to  him  on  legal  points,  many  of  which must  have  appeared  trivial  to  any  one  except  an  editor desirous  of  believing  himself  to  be  conscientious.  It must  be  understood,  however,  that,  as  he  has  had no  opportunity  of  seeing  what  use  I have  made  of the  information  derived  from  him,  he  is  no  more responsible  for  an3'thing  w'hich  actually  occurs  in the  notes  than  Mr.  Serjeant  Hawkins  or  an}'  other legal  authority  whom  -I  have  consulted.
 
 EDWIN  CANNAN.
 
@@ -224,7 +229,8 @@ CONTENTS
 
 IX
 
-PART  III;  'OF  REVENUE Introduction  ...
+PART  III;  'OF  REVENUE
+Introduction  ...
 
 § I.  Of  Taxes  on  Possessions § 2,  Of  Taxes  on  Consumptions ^ 3 Of  Stocks  .
 
@@ -277,9 +283,18 @@ He  allowed  it  to  be  printed  m the  Transactions  of  the  society  in 1794
 When  setting  out  for  London  in  April,  1773,  Adam  Smith wrote  a letter  to  Hume,  whom  he  had  made  his  literary executor,  giving  instructions  as  to  the  disposal  of  his  papers  m case  of  his  death  Except  those  which  he  carried  along  with him,  that  is  to  say,  the  manuscript  of  the  Wealth  of  Nations, there  were  none,  he  said,  worth  publication,  unless  perhaps  the fragment  on  the  histoi^  of  astronomical  systems,  to  be  found  m a certain  desk,  might  be  printed  as  a portion  ‘of  an  intended juvenile  work,’  'All  the  other  loose  papers  which  you  will  find in  that  desk,’  the  letter  continues,  ‘ or  within  the  glass  folding doors  of  a bureau  which  stands  in  my  bedroom,  together  with
 
 * Vol  111  pt  1 p 61
-‘ Essays  on  Philosophical  Siihjecis  by the  late  Adam  Smith ^ LL  D f to  which IS  prefixed  an  Account  of  the  Life  and Writings  of  the  Author  by  Dugald Siewartj  F R S*E  p xv
+‘ Essays  on  Philosophical  Siihjecis  by
+the  late  Adam  Smith ^ LL  D f to  which
+IS  prefixed  an  Account  of  the  Life  and
+Writings  of  the  Author  by  Dugald
+Siewartj  F R S*E  p xv
 
-^ Biogiaphical  Memoirs  of  Adam Smith,  LL  D , of  William  Robertson, D D , and  of  Thomas  Reid,  D D , lead bifote  the  Royal  Society  of  Edinburgh Now  collected  into  One  Volume,  with some  Additional  Notes^  p la
+^ Biogiaphical  Memoirs  of  Adam
+Smith,  LL  D , of  William  Robertson,
+D D , and  of  Thomas  Reid,  D D , lead
+bifote  the  Royal  Society  of  Edinburgh
+Now  collected  into  One  Volume,  with
+some  Additional  Notes^  p la
 
 XU
 
@@ -349,7 +364,8 @@ There  is  nothing  to  show  conclusively  whether  the  writing was  first  ex
 
 No  characteristic  of  the  orthography,  handwriting  or  paper affords  any  reason  for  suspecting  that  the  manuscript  is  of a later  date  than  that  vvhuh  it  bears  on  its  title-page,  namely,
 1766.  Mr.  Falconer  Madan  of  the  Bodleian  Library,  before
-seeing  that  date,  conjectured  the  handwriting  to  be  as  early as  the  second  quarter  of  the  eighteenth  century  Paper  watermarked ‘ L V,  Gerrevink  ’ was  in  use  fifteen  years  before,  as is  shown  by  the  fact  that  there  is  in  the  Glasgow  University Library  a letter  from  Dr.  Pearce,  Bishop  of  Bangor,  to Professor  Rosse,  written  on  such  paper  under  the  date  June
+seeing  that  date,  conjectured  the  handwriting  to  be  as  early as  the  second  quarter  of  the  eighteenth  century  Paper  watermarked ‘ L V,  Gerrevink  ’ was  in  use  fifteen  years  before,  as is  shown  by  the  fact  that  there  is  in  the  Glasgow  University Library  a letter  from  Dr.  Pearce,  Bishop  of  Bangor,  to
+Professor  Rosse,  written  on  such  paper  under  the  date  June
 20,  1751.
 
 Inside  the  front  cover,  written  large  with  a very  thick  pen, IS  the  inscription  ‘J.  A Maconochie  1811,’  near  the  top,  and in  the  middle  the  same  signature,  without  the  date,  is  written small  with  a very  fine  pen  over  the  remains  of  a book  plate which  has  been  unfortunately  so  ruthlessly  cut  away  with a knife  that  nothing  except  the  discovery  of  another  copy would  make  identification  possible  There  is  also  Mr.  C.  C.
@@ -386,13 +402,19 @@ That  the  manuscript  is  a fair  copy  and  not  the  original  notes taken  a
 That  the  fair  copy  was  not  made  by  the  person  who  took the  original  notes  is  shown  by  the  fact  that  though  the  original note-taker  must  have  been  able  and  intelligent,  the  transcrip-
 
 * Allan  Maconochie,  born  1748,
-called  to  the  bar  1770,  Professor  of Public  Law  in  the  University  of Edinburgh  1779,  appointed  to  the bench  with  the  title  of  Lord  Meadowbank 1796,  died  1816
+called  to  the  bar  1770,  Professor  of
+Public  Law  in  the  University  of
+Edinburgh  1779,  appointed  to  the bench  with  the  title  of  Lord  Meadowbank 1796,  died  1816
 
-® Alexander  Maconochie,  eldest  son of  the  above,  born  1777,  called  to the  bar  1799,  Solicitor-General  1813, Lord  Advocate  1816,  appointed  to
+® Alexander  Maconochie,  eldest  son of  the  above,  born  1777,  called  to the  bar  1799,  Solicitor-General  1813,
+Lord  Advocate  1816,  appointed  to
 
-the  bench  with  the  title  of  Lord Meadowbank  1819,  assumed  the  additional surname  of  Welwood  1854, died  1861.
+the  bench  with  the  title  of  Lord
+Meadowbank  1819,  assumed  the  additional surname  of  Welwood  1854, died  1861.
 
-® Allan  Alexander  Maeonochie-Welwood,  eldest  son  of  the  above, born  1806,  called  to  the  bar  1829, Professor  of  Civil  Law  in  the  Univcisity  of  Glasgow  1842,  died  1883
+® Allan  Alexander  Maeonochie-
+Welwood,  eldest  son  of  the  above, born  1806,  called  to  the  bar  1829,
+Professor  of  Civil  Law  in  the  Univcisity  of  Glasgow  1842,  died  1883
 *■
 h
 
@@ -438,7 +460,8 @@ nearly  empty  than  any  in  the  manuscript.  Such  great inequality  makes  i
 The  original  notes  were  probably  destroyed  after  the  fair copy  was  made,  and  if  the  manuscript  was  copied  from  them direct,  it  may  have  been  alwaj'S  unique,  but  in  any  case  it  is quite  possible,  and  even  probable,  that  there  were  at  one  time several  copies  in  existence.  ‘ In  those  days  manuscript  copies of  a popular  professor’s  lectures,  transcribed  from  his  students’ note-books,  were  often  kept  for  sale  in  the  booksellers’  shops.
 Blair’s  lectures  on  rhetoric,  for  example,  were  for  years in  general  circulation  in  this  intennediate  state  ’ '.  There  can, however,  scarcely  have  been  many  copies,  or  Adam  Smith himself  and  his  literary  executors  would  have  become  aware of  the  fact  The  description  of  the  burning  of  the  manuscripts before  Adam  Smith’s  death  makes  it  certain  that  none  of  the three  parties  concerned  suspected  such  a thing.
 
-Adam  Smith  lectured  at  Glasgow  as  Professor  of  Moral Philosophy  from  1753  to  the  end  of  December,  1763,  and perhaps  for  a few  days  at  the  beginning  of  January,  1764“.
+Adam  Smith  lectured  at  Glasgow  as  Professor  of  Moral
+Philosophy  from  1753  to  the  end  of  December,  1763,  and perhaps  for  a few  days  at  the  beginning  of  January,  1764“.
 Internal  evidence  enables  us  to  attribute  the  report  of  the lectures  to  the  end  of  this  period.  Fiequent  references  to the  Seven  Years’  War  as  ‘the  late’  or  'the  last’  war“  indicate a date  certainly  not  earlier  than  the  beginning  of  the  academical session  of  1762-3,  when  negotiations  were  proceeding,  and almost  certainly  not  earlier  than  the  signature  of  the  treaty  of Fontainebleau  on  November  3,  1762.  If  this  indication  of  date be  rejected  on  the  ground  that  it  would  be  natural  after  the
 
 * Rae,  Life  of  Adam  Smith,  p 64.  “ Rae,  Life  of  Adam  Smith,  pp.
@@ -464,7 +487,8 @@ In  the  present  edition  the  punctuation  of  the  manuscript has  been  enti
 * The  MS  usually  spells  * naturally,*
 ‘geneially,*  and  similar  words,  with only  one  1,  but  occasionally  they appeal  with  two  ‘ Woemen/  • cannon law/  ‘seperate/  ‘arsine'  (arson)  all occur.  In  a very  few  cases  the  incor-
 
-rect or  archaic  spelling  of  the  manuscript has  been  retained  for  special reasons.  To  alter  ‘ Puffendorf*  or ‘Wittenagemot/  for  example,  seemed obviously  undesirable  The  Index  too has  been  left  unaltered  except  for  the necessary  adaptation  of  the  numbers of  the  pages
+rect or  archaic  spelling  of  the  manuscript has  been  retained  for  special reasons.  To  alter  ‘ Puffendorf*  or
+‘Wittenagemot/  for  example,  seemed obviously  undesirable  The  Index  too has  been  left  unaltered  except  for  the necessary  adaptation  of  the  numbers of  the  pages
 
 EVIIOR’S  INTRODUCIION
 
@@ -512,7 +536,9 @@ to  say  incorrect/  * At  a later  period  he  repented  of  this  outbreak, an
 For  the  particular  accusation,  indeed,  that  Adam  Smith  does not  acknowledge  his  obligations  to  Turgot,  there  never  was much  foundation.  He  certainly  does  not  acknowledge  obligations ; but  had  he  any  to  acknowledge  "i*  Turgot’s  book,  though written  in  1766,  was  only  published  six  years  before  the Wealth  of  Nations,  and  then  only  in  the  periodical  Ephemertdes dll  Citoyen^.  As  this  was  not  in  the  Advocates’  Library  at Edinburgh  in  1776^,  and  is  not  among  the  collections  of Adam  Smith’s  books  which  Dr  James  Bonar  has  catalogued’, we  are  not  justified  in  assuming  tliat  Adam  Smith  had  so  much as  seen  the  work.  The  internal  evidence  is  of  the  weakest possible  character  To  rely  on  general  similarities  of  doctrine in  such  a case  is  childish.  Such  similarities  are  constantly found  in  the  writings  of  contemporary  authors  who  cannot possibly  have  been  acquainted  with  each  other’s  works  The coincidence  is  to  be  explained  simply  by  the  fact  that  in  literature, as  in  everything  else,  the  same  effects  produce  the  same  causes.
 There  is  surely  nothing  surprising  in  the  fact  that  twm  men  w'ho have  read  the  same  books  and  observed  the  same  events,  should occasionally  use  the  same  arguments  and  arrive  at  the  same conclusions  Something  much  more  definite  is  needed,  and
 
-' ‘Tout  ce  qu’il  y a de  vrai  dans  ce livre  estimable,  mats  pdnible  a lire,  en deux  gros  volumes  10-4°,  se  trouve  dans les  Reflexions  de  Turgot  sur  la  formation et  la  distnbution  des  richesscs , tout  ce  qu'Adam  Smith  y a ajoute manque  d’exactitude  et  m^me  de  fondement  ’ Quoted  in  Schelle,  Du  Pont  de Nemours  et  VEcole  physiocratique,  1888, P-  IS9-
+' ‘Tout  ce  qu’il  y a de  vrai  dans  ce livre  estimable,  mats  pdnible  a lire,  en deux  gros  volumes  10-4°,  se  trouve  dans les  Reflexions  de  Turgot  sur  la  formation et  la  distnbution  des  richesscs , tout  ce  qu'Adam  Smith  y a ajoute manque  d’exactitude  et  m^me  de  fondement  ’ Quoted  in  Schelle,  Du  Pont  de
+Nemours  et  VEcole  physiocratique,  1888,
+P-  IS9-
 
 ’ Ibid , loc.  cit.
 
@@ -539,7 +565,8 @@ But  the  report  of  the  lectures  does  much  more  in  regard to  the  Wealt
 In  the  work  of  professors,  as  in  many  other  things,  a kind of  atavism  is  often  obseivable.  A professor  has  rarely  been a student  under  his  immediate  predecessor  in  the  chair.
 While  he  has  been  obtaining  experience  in  a less  dignified post,  or  has  been  absent  acquinng  the  honour  which  it  is proverbially  difficult  for  a prophet  to  obtain  in  his  own country^,  his  master  has  died  or  retired  and  been  succeeded by  a man  of  an  intermediate  generation,  and  probably  of intermediate  views,  whom  he  very  likely  regards  with  that slight  dash  of  contempt  which  men  are  apt  to  feel  for  those who  are  older  than  themselves,  but  yet  not  old  enough  to
 
-^ Professor  Thorold  Rogers,  indeed, after  stating  in  the  preface  to  hts edition  of  the  WcalihofPiations^ihsX  ‘in the  First  Book,  particularly,  passages will  be  found  which  arc  almost  transcripts from  Turgot’s  divisions  and arguments’  (p  xxiii),  quotes  Turgot seven  times  m the  notes  to  Book  I In  one  case  (p  14)  the  text  be'irs  a
+^ Professor  Thorold  Rogers,  indeed, after  stating  in  the  preface  to  hts edition  of  the  WcalihofPiations^ihsX  ‘in the  First  Book,  particularly,  passages will  be  found  which  arc  almost  transcripts from  Turgot’s  divisions  and arguments’  (p  xxiii),  quotes  Turgot seven  times  m the  notes  to  Book  I
+In  one  case  (p  14)  the  text  be'irs  a
 
 remote  resemblance  to  the  passage quoted  from  Turgot,  but  an  infinitely closer  resemblance  to  passages  in earlier  English  writers  quoted  below, p 162,  note  I In  the  other  six  cases there  is  not  the  smallest  resemblance between  the  text  and  the  passage quoted.
 
@@ -620,10 +647,12 @@ It  has  always  been  obvious  that  in  spite  of  the  mention of  the  probl
 - In  the  Introduction  to  Book  II,  an
 attempt  to  combine  the  old  and  the new  view  is  observable ^ * Of  the  Causes  of  Improvement in  the  productive  Powers  of  Labour and  of  the  Order  according  to  which its  Produce  is  naturally  distributed
 
-among  the  different  Ranks  of  the People '
+among  the  different  Ranks  of  the
+People '
 
 * Cannan,  History  of  the  Theories
-of  Pioditction  and  Distnbution  tit Lnghsh  Political  Economy  from  1776/0 1848, 1893,  p.  186
+of  Pioditction  and  Distnbution  tit
+Lnghsh  Political  Economy  from  1776/0 1848, 1893,  p.  186
 
 * Ibtd  p.  188.
 
@@ -659,7 +688,8 @@ EDITOR'S  INTRODUCTION
 
 XXXlll
 
-part  in  Millar’s  description  of  the  whole  course,  and  is  also the  ‘ account  of  the  general  principles  of  law  and  government in  what  concerns  justice ’ mentioned  in  1759  ‘and  the  theory of  jurisprudence  ’ mentioned  in  1790.  Parts  II,  III  and  IV ‘Of  Police,  Revenue  and  Arms,’  are  the  fourth  part  in Millar’s  description  of  the  course,  serving  as  the  first  diaft of  the  Wealth  of  Nations,  they  induced  Adam  Smith  to  say that  he  had  fulfilled  his  promise  as  regards  police,  revenue and  arms,  though  no  one  unacquainted  with  the  lectures would  have  described  the  Wealth  of  Nations  as  a treatise  on those  three  subjects  in  that  order.
+part  in  Millar’s  description  of  the  whole  course,  and  is  also the  ‘ account  of  the  general  principles  of  law  and  government in  what  concerns  justice ’ mentioned  in  1759  ‘and  the  theory of  jurisprudence  ’ mentioned  in  1790.  Parts  II,  III  and  IV ‘Of  Police,  Revenue  and  Arms,’  are  the  fourth  part  in
+Millar’s  description  of  the  course,  serving  as  the  first  diaft of  the  Wealth  of  Nations,  they  induced  Adam  Smith  to  say that  he  had  fulfilled  his  promise  as  regards  police,  revenue and  arms,  though  no  one  unacquainted  with  the  lectures would  have  described  the  Wealth  of  Nations  as  a treatise  on those  three  subjects  in  that  order.
 
 It  does  not  seem  probable  that  Adam  Smith  ever  made  much progress  with  the  projected  work  on  Justice.  Mackenzie,  if Rogers  reports  him  correctly,  seems  to  have  believed  that  the manuscripts  which  were  burnt  by  Black  and  Hutton  consisted of  this  book  in  a nearly  completed  condition  Before  he  came that  evening,  he  says,  Adam  Smith,  with  the  assistance  of Dr  Black,  'had  burnt  sixteen  volumes  in  manuscript  on  Jurisprudence—the  sum  of  one  course  of  his  lectures  at  Glasgow, as  was  the  Wealth  of  Nations  of  another;  but  these  had  not received  his  last  corrections,  and  from  what  he  had  seen  he  had formed  a mean  opinion  of  postliumous  publications  in  general.’
 Little  importance,  however,  need  be  attached  to  this,  since, according  to  Rogers,  Mackenzie  also  described  Adam  Smith,  an only  child,  as  ' an  affectionate  brother,’  and  stated  that  he  died ‘a  few  hours  after’  the  supper,  though  he  lived  as  a matter of  fact  for  SIX  days '.  After  the  publication  of  the  Wealth  of Nations  he  must  have  had  far  greater  disti  actions  than  before, and  his  oificial  duties  at  the  Board  of  Customs  - must  have occupied  a portion  of  his  time.  In  November,  1785,  after mentioning  a new  edition  of  the  Moral  Sentiments,  he  wrote:
@@ -777,7 +807,8 @@ PAGE  IS
 
 Chap.  IV  (vol  i pp  23-30)
 
-PACE  IN LECTURES
+PACE  IN
+LECTURES
 
 Oj  iV
 
@@ -1224,7 +1255,8 @@ BOOK  V
 ly  of
 274
 
-^AC•C  IN LECTURES
+^AC•C  IN
+LECTURES
 
 Chap.  I (pt.  1.  vol.  11.  pp.  274-92 ; pt.  u.  pp.  292-305  ; pt  HI  art  2,  pp.  344-72).
 
@@ -1256,7 +1288,9 @@ Shepherds  more  formidable  than  hunters  20-1
 
 Chap.  II  (pt.  i.  vol.  11.  pp  404-13;  pt.  li.  art.  i,  pp.  413-40; art.  2,  pp  440-53 ; art.  4,  pp.  463-506).
 
-408-13  Rent  as  the  sole  source  of  public  revenue 411  Rents  of  land  in  Great  Britain 418  Land  tax  paid  as  part  of  rent  .
+408-13  Rent  as  the  sole  source  of  public  revenue
+411  Rents  of  land  in  Great  Britain
+418  Land  tax  paid  as  part  of  rent  .
 
 Land  tax  inexpensive  to  lety 418-19  Land  tax  does  not  check  improvement  .
 
@@ -1376,7 +1410,8 @@ He  had  conceived  an  utter  abhorrence  of  the  ecclesiastics, and  the  big
 
 The  divines  thought  themselves  obliged  to  oppose  this pernicious  doctrine  concerning  virtue,  and  attacked  it  by endeavouring  to  show  that  a state  of  nature  was  not  a state of  war,  but  that  societj'^  might  subsist,  though  not  in  so harmonious  a manner,  without  civil  institutions  They endeavoured  to  show  that  man  in  this  state  has  certain rights  belonging  to  him,  such  as  a right  to  his  body,  to  the fruits  of  his  labour,  and  the  fulfilling  of  contracts  With this  design  Puffendorf  wrote  his  large  treatise.  The  sole intention  of  the  first  part  of  it  is  to  confute  Hobbes,  though it  in  reality  senses  no  purpose  to  treat  of  the  laws  which would  take  place  in  a state  of  nature,  or  by  what  means succession  to  property  was  earned  on,  as  there  is  no  such state  existing.
 
-The  next  who  wrote  on  this  subject  was  the  Baron  de Cocceii,  a Prussian.  There  are  five  volumes  in  folio  of  his
+The  next  who  wrote  on  this  subject  was  the  Baron  de
+Cocceii,  a Prussian.  There  are  five  volumes  in  folio  of  his
 
 INlRODUCl'ION
 
@@ -1398,9 +1433,14 @@ The  objects  of  police  are  the  cheapness  of  commodities, public  security
 
 It  is  likewise  necessary  that  the  magistrate  who  bestows his  time  and  labour  in  the  business  of  the  state  should  be compensated  for  it  F or  this  purpose,  and  for  defraying  the expenses  of  government,  some  fund  must  be  raised.  Hence the  origin  of  revenue.  The  subject  of  consideration  under this  head  will  be  the  proper  means  of  levying  revenue.
 
-' Neither  the  works  of  Hemrich,  Freiherr  von  Cocceii,  nor those  of  his  son  Samuel  are wholly  comprised  in  five  folio volumes  The  volumes  referied to  are  probably  Heurici  de  Coccen tacrae  regiae  maiestati  borusstcae quondam  a consihis  secretwnbus Grotms  tllusiratus,  Wratislaviae, 1744  1746,  1747  and  1752,  4 vols folio,  published  with  observations by  Samuel  Freiherr  von  Cocceu long  after  his  father’s  death,  and Sa7nuehs  L B de  Cocceu  summt regm  borussict  cancellani  tntmslrt
+' Neither  the  works  of  Hemrich,  Freiherr  von  Cocceii,  nor those  of  his  son  Samuel  are wholly  comprised  in  five  folio volumes  The  volumes  referied to  are  probably  Heurici  de  Coccen tacrae  regiae  maiestati  borusstcae quondam  a consihis  secretwnbus
+Grotms  tllusiratus,  Wratislaviae, 1744  1746,  1747  and  1752,  4 vols folio,  published  with  observations by  Samuel  Freiherr  von  Cocceu long  after  his  father’s  death,  and
+Sa7nuehs  L B de  Cocceu  summt regm  borussict  cancellani  tntmslrt
 
-status  iiitiuii  . . . Intmducho  ad Hennci  L B.  de  Coccen  Groiimn dlustratum,  Halae,  1748,  i vol. folio  These  and  no  other  folio works  of  either  author  appear in  the  1776  catalogue  of  the Edinburgh  Advocates’  Library, and  all  except  vol.  iv  of  Groitus dlustmtus  are  in  Bonar,  Catalogue of  Adam  Smith's  Library.  Dissertations X and  XI  in  the Inhoductio  deal  with  ‘some  German systems,’  and  the  very lengthy  Dissertation  XII  ‘treats of  laws.’
+status  iiitiuii  . . . Intmducho  ad
+Hennci  L B.  de  Coccen  Groiimn dlustratum,  Halae,  1748,  i vol. folio  These  and  no  other  folio works  of  either  author  appear in  the  1776  catalogue  of  the
+Edinburgh  Advocates’  Library, and  all  except  vol.  iv  of  Groitus dlustmtus  are  in  Bonar,  Catalogue of  Adam  Smith's  Library.  Dissertations X and  XI  in  the
+Inhoductio  deal  with  ‘some  German systems,’  and  the  very lengthy  Dissertation  XII  ‘treats of  laws.’
 
 B •>
 
@@ -1408,7 +1448,8 @@ B •>
 
 JURISPRUDtNCt.
 
-which  must  come  from  the  people  by  taxes,  duties,  &c In  general,  whatever  revenue  can  be  raised  most  insensibly from  the  people  ought  to  be  preferred ; and  in  the sequel  it  is  proposed  to  be  shown,  how  far  the  laws  of Britain  and  of  other  European  nations  are  calculated  for this  purpose
+which  must  come  from  the  people  by  taxes,  duties,  &c
+In  general,  whatever  revenue  can  be  raised  most  insensibly from  the  people  ought  to  be  preferred ; and  in  the sequel  it  is  proposed  to  be  shown,  how  far  the  laws  of Britain  and  of  other  European  nations  are  calculated  for this  purpose
 
 As  the  best  police  cannot  give  securit3'^  unless  the  government can  defend  themselves  from  foreign  injunes  and attacks,  the  fourth  thing  appointed  by  law  is  for  this purpose ; and  under  this  head  will  be  shown  the  different species  of  arms  with  their  advantages  and  disadvantages, the  constitution  of  standing  armies,  militias,  &c.
 
@@ -1448,7 +1489,8 @@ Thirdly,  a man  may  be  injured  in  his  estate.  His  rights to  his  estate
 
 A real  right  is  that  whose  object  is  a real  thing  and which  can  be  claimed  a quocumque  possessore.  Such  are all  possessions,  houses,  furniture.
 
-Personal  rights  are  such  as  can  be  claimed  by  a law-suit from  a particular  person,  but  not  a quocumque  possessore Such  are  all  debts  and  contracts,  the  payment  or  performance of  which  can  be  demanded  only  from  one  person.
+Personal  rights  are  such  as  can  be  claimed  by  a law-suit from  a particular  person,  but  not  a quocumque  possessore
+Such  are  all  debts  and  contracts,  the  payment  or  performance of  which  can  be  demanded  only  from  one  person.
 If  I buy  a horse  and  have  him  delivered  to  me,  though  the former  owner  sell  him  to  another,  I can  claim  him  a quocnmque  possessore , but  if  he  was  not  delivered  to  me  I can only  pursue  the  seller.
 
 Real  rights  are  of  four  kinds,  property,  servitudes, pledges,  and  exclusive  privileges
@@ -1488,7 +1530,8 @@ A person  has  a right  to  claim  these  only  from  a certain person.
 
 The  objects  of  these  seven  rights  make  up  the  whole  of a man’s  estate.
 
-The  origin  of  natural  rights  is  quite  evident  That a person  has  a right  to  ha\'e  his  body  free  from  injury  and his  liberty  free  from  infringement  unless  there  be  a proper cause,  nobody  doubts  But  acquired  rights  such  as  property require  more  explanation.  Property  and  civil  government very  much  depend  on  one  another.  The  preservation  of property  and  the  inequality  of  possession  first  formed  it, and  the  state  of  property  must  always  vary  with  the  form of  government.  The  civilians  begin  with  considering government  and  then  treat  of  property  and  other  rights Others  “ who  have  ivritten  on  this  subject  begin  wuth  the latter  and  then  consider  family  and  civil  government.
+The  origin  of  natural  rights  is  quite  evident  That a person  has  a right  to  ha\'e  his  body  free  from  injury  and his  liberty  free  from  infringement  unless  there  be  a proper cause,  nobody  doubts  But  acquired  rights  such  as  property require  more  explanation.  Property  and  civil  government very  much  depend  on  one  another.  The  preservation  of property  and  the  inequality  of  possession  first  formed  it, and  the  state  of  property  must  always  vary  with  the  form of  government.  The  civilians  begin  with  considering government  and  then  treat  of  property  and  other  rights
+Others  “ who  have  ivritten  on  this  subject  begin  wuth  the latter  and  then  consider  family  and  civil  government.
 There  are  several  advantages  peculiar  to  each  of  these methods,  though  that  of  the  civil  law  seems  upon  the whole  preferable.
 
 ^ Sell.  ‘ involuntarily,’  i e.  if  diidion  to  Moral  Philosophy,  1747,
@@ -1504,7 +1547,8 @@ owner.  See  Hutcheson,  Intro-  to  Moral  Philosophy.
 [§  I.  Of  the  Original  Principles  of  Government '\
 
 There  are  two  principles  which  induce  men  to  enter into  a civil  society,  which  we  shall  call  the  principles  of authority  and  utility.  At  the  head  of  every  small  society  or association  of  men,  we  find  a person  of  superior  abilities.
-In  a warlike  society  he  is  a man  of  superior  strength,  and in  a polished  one  of  superior  mental  capacity.  Age  and a long  possession  of  power  have  also  a tendency  to strengthen  authority.  Age  is  naturally  in  our  imagination connected  with  wisdom  and  experience,  and  a continuance in  power  bestows  a kind  of  right  to  the  exercise of  It  But  superior  wealth  still  more  than  any  of  these qualities  contributes  to  confer  authority  This  proceeds not  from  any  dependence  that  the  poor  have  upon  the rich,  for  in  general  the  poor  are  independent,  and  support themselves  by  their  labour,  yet,  though  they  expect  no benefit  from  them,  they  have  a strong  propensity  to  pay them  respect  This  principle  is  fully  explained  in  the Theory  of  Moral  Sentiments^,  where  it  is  shown  that  it arises  from  our  sympathy  with  our  superiors  being  greater than  that  with  our  equals  or  inferiors : we  admire  their
+In  a warlike  society  he  is  a man  of  superior  strength,  and in  a polished  one  of  superior  mental  capacity.  Age  and a long  possession  of  power  have  also  a tendency  to strengthen  authority.  Age  is  naturally  in  our  imagination connected  with  wisdom  and  experience,  and  a continuance in  power  bestows  a kind  of  right  to  the  exercise of  It  But  superior  wealth  still  more  than  any  of  these qualities  contributes  to  confer  authority  This  proceeds not  from  any  dependence  that  the  poor  have  upon  the rich,  for  in  general  the  poor  are  independent,  and  support themselves  by  their  labour,  yet,  though  they  expect  no benefit  from  them,  they  have  a strong  propensity  to  pay them  respect  This  principle  is  fully  explained  in  the
+Theory  of  Moral  Sentiments^,  where  it  is  shown  that  it arises  from  our  sympathy  with  our  superiors  being  greater than  that  with  our  equals  or  inferiors : we  admire  their
 
 ^ The  Theory  of  Moral  Senli-  146)  in  one  octavo  volume  of  551 ments  by  Adam  Smith,  Professor  pages  This  edition  contains of  Moral  Philosophy  m the  Umver-  much  less  matter  than  the  sixth sity  of  Glasgow,  was  published  (1790),  which  would  occupy  conearly  m 1759  (see  John  Rae,  Life  siderably  more  than  800  similar of  Adam  Smith,  1895,  pp.  141-  pages.
 
@@ -1555,7 +1599,8 @@ porter  or  day-labourer  why  he  obeys  the  civil  magistrate, he  will  tell
 
 Secondly,  when  certain  powers  of  government  were  at first  entrusted  to  certain  persons  upon  certain  conditions, It  is  true  that  the  obedience  of  those  who  entrusted  it  might be  founded  on  a contract,  but  their  posterity  have  nothing  to do  with  It,  they  are  not  conscious  of  it,  and  therefore  cannot be  bound  by  it  It  may  indeed  be  said  that  by  remaining in  the  country  you  tacitly  consent  to  the  contract  and  are bound  by  it.  But  how  can  you  avoid  staying  in  it?  You were  not  consulted  whether  3rou  should  be  born  in  it  or not.  And  how  can  you  get  out  of  it?  Most  people know  no  other  language  nor  country,  are  poor,  and  obliged to  stay  not  far  from  the  place  where  they  were  born,  to labour  for  a subsistence  They  cannot,  therefore,  be  said to  give  any  consent  to  a contract,  though  they  may  have the  strongest  sense  of  obedience.  To  say  that  by  staying in  a country  a man  agrees  to  a contract  of  obedience  to government  is  just  the  same  wth  carrying  a man  into a ship  and  after  he  is  at  a distance  from  land  to  tell  him that  by  being  in  the  ship  ^ he  has  contracted  to  obey  the master  *.  The  foundation  of  a duty  cannot  be  a principle with  which  mankind  is  entirely  unacquainted.  They  must have  some  idea,  however  confused,  of  the  principle  upon which  they  act.
 
-fully  inculcated,’  Hume,  ‘Of  the Original  Contract,’  Essays,  1748, p.  293.
+fully  inculcated,’  Hume,  ‘Of  the
+Original  Contract,’  Essays,  1748, p.  293.
 
 * MS  reads ‘shop.’
 
@@ -1568,7 +1613,9 @@ PUBLIC  JURISPRUDENCE
 
 13
 
-But  again,  upon  the  supposition  of  an  original  contract, by  leaving  the  state  you  expresslj-  declare  that  you  will no  longer  continue  a subject  of  it  and  are  freed  from  the obligation  which  you  owed  it.  Yet  every  state  claims  its own  subjects  and  punishes  them  for  such  practices  \ which would  be  the  highest  injustice  if  their  living  in  the  countrjimplies  a consent  to  a former  agreement.  Again,  if  there be  such  a thing  as  an  original  contract,  aliens  who  come into  a country,  preferring  it  to  others,  give  the  most  express consent  to  it.  Yet  a state  ahvaj's  suspects  aliens  as  retaining a prejudice  in  favour  of  their  mother  country,  and  they are  never  so  much  depended  upon  as  free-born  subjects So  much  IS  the  English  law  influenced  by  this  principle that  no  alien  can  hold  a place  under  the  government,  even though  he  should  be  naturalized  by  act  of  parliament Besides,  if  such  a contract  were  supposed,  why  should the  state  require  an  oath  of  allegiance,  whenever  a man enters  on  any  office?  For  if  they  supposed  a previous contract,  what  occasion  is  there  for  renewing  it  Breach of  allegiance  or  high  treason  is  a much  greater  crime,  and more  severely  punished,  in  all  nations,  than  breach  of  contract, m which  no  more  but  fulfilment  is  required  They must,  therefore,  be  on  a different  fooling,  the  less  can  by no  means  involve  in  it  the  greater  contract.  Contract  is not  therefore  the  principle  of  obedience  to  civil  government, but  the  principles  of  authority  and  utilitj’  formerljexplained.
+But  again,  upon  the  supposition  of  an  original  contract, by  leaving  the  state  you  expresslj-  declare  that  you  will no  longer  continue  a subject  of  it  and  are  freed  from  the obligation  which  you  owed  it.  Yet  every  state  claims  its own  subjects  and  punishes  them  for  such  practices  \ which would  be  the  highest  injustice  if  their  living  in  the  countrjimplies  a consent  to  a former  agreement.  Again,  if  there be  such  a thing  as  an  original  contract,  aliens  who  come into  a country,  preferring  it  to  others,  give  the  most  express consent  to  it.  Yet  a state  ahvaj's  suspects  aliens  as  retaining a prejudice  in  favour  of  their  mother  country,  and  they are  never  so  much  depended  upon  as  free-born  subjects
+So  much  IS  the  English  law  influenced  by  this  principle that  no  alien  can  hold  a place  under  the  government,  even though  he  should  be  naturalized  by  act  of  parliament
+Besides,  if  such  a contract  were  supposed,  why  should the  state  require  an  oath  of  allegiance,  whenever  a man enters  on  any  office?  For  if  they  supposed  a previous contract,  what  occasion  is  there  for  renewing  it  Breach of  allegiance  or  high  treason  is  a much  greater  crime,  and more  severely  punished,  in  all  nations,  than  breach  of  contract, m which  no  more  but  fulfilment  is  required  They must,  therefore,  be  on  a different  fooling,  the  less  can  by no  means  involve  in  it  the  greater  contract.  Contract  is not  therefore  the  principle  of  obedience  to  civil  government, but  the  principles  of  authority  and  utilitj’  formerljexplained.
 
 ' Viz.  emigration  coupled  with  “ ‘ Yet  is  his  allegiance,  thoiigli renunciation  of  allegiance.  Hume  more  voluntary,  much  less  exnotices  that  colonists  peopling  pected  or  depended  on  than an  uninhabited  region  are  still  that  of  a natural  born  subject.’ claimedbytheirsovereign.£'ss<p's,  Hume,  ^ssqj/s,  1748,  p 300 1748,  p.  300.  ’ See  below,  p.  65,  note  i.
 
@@ -1576,7 +1623,8 @@ But  again,  upon  the  supposition  of  an  original  contract, by  leaving  th
 
 PART  I : JUSTICE
 
-[5  2.  OJ  the  Nature  of  Government  and  its Progress  vi  the  first  Ages  of  Society !\
+[5  2.  OJ  the  Nature  of  Government  and  its
+Progress  vi  the  first  Ages  of  Society !\
 
 We  shall  now  endeavour  to  explain  the  nature  of government,  its  different  forms,  what  circumstances  gave occasion  for  it,  and  bj'  what  it  is  maintained.
 
@@ -1598,7 +1646,8 @@ In  a nation  of  hunters  there  is  properly  no  government at  all  ^ The  s
 
 PUBLIC  JUKISPRUDLNCE  15
 
-who  live  m the  same  village  and  speak  the  same  language, and  have  agreed  among  themselves  to  keep  together  for their  mutual  safety,  but  they  have  no  authority  one  over another.  The  whole  societ}?  interests  itself  in  any  offence  , if  possible  they  make  it  up  between  the  parties,  if  not  they banish  from  their  societ}',  kill  or  deliver  up  to  the  resentment of  the  injured  him  who  has  committed  the  crime But  this  IS  no  regular  government,  for  though  there  may be  some  among  them  who  are  much  respected,  and  have great  influence  in  their  determinations,  yet  he  never  can do  an3'thing  without  the  consent  of  the  whole.
+who  live  m the  same  village  and  speak  the  same  language, and  have  agreed  among  themselves  to  keep  together  for their  mutual  safety,  but  they  have  no  authority  one  over another.  The  whole  societ}?  interests  itself  in  any  offence  , if  possible  they  make  it  up  between  the  parties,  if  not  they banish  from  their  societ}',  kill  or  deliver  up  to  the  resentment of  the  injured  him  who  has  committed  the  crime
+But  this  IS  no  regular  government,  for  though  there  may be  some  among  them  who  are  much  respected,  and  have great  influence  in  their  determinations,  yet  he  never  can do  an3'thing  without  the  consent  of  the  whole.
 
 Thus  among  hunters  there  is  no  regular  government, they  live  according  to  the  laws  of  nature.
 
@@ -1612,7 +1661,8 @@ The  appropriation  of  herds  and  flocks  which  introduced an  inequality  of
 
 l6  PART  I : JUSTICE
 
-came  to  have  great  influence  over  the  rest;  and  accordingly we  find  in  the  Old  Testament  that  Abraham, Lot,  and  the  other  patriarchs  were  like  little  petty  princes.
+came  to  have  great  influence  over  the  rest;  and  accordingly we  find  in  the  Old  Testament  that  Abraham,
+Lot,  and  the  other  patriarchs  were  like  little  petty  princes.
 It  IS  to  [be]  observ'ed  that  this  inequality  of  fortune  in a nation  of  shepherds  occasioned  greater  influence  than in  any  period  after  that.  Even  at  present,  a man  may spend  a great  estate,  and  yet  acquire  no  dependents.
 Arts  and  manufactures  are  increased  by  it,  but  it  may make  very  few  persons  dependent  In  a nation  of  shepherds it  IS  quite  otherways.  They  have  no  possible  means of  spending  their  property,  having  no  domestic  luxury, but  by  giving  it  m presents  to  the  poor,  and  by  this  means they  attain  such  influence  over  them  as  to  make  them,  m a manner,  their  slaves
 
@@ -1641,7 +1691,8 @@ Though  the  judicial  power  which  concerns  individuals
 
 l8  PART  I : JUSTICE
 
-was  long  precarious,  the  - society  first  interposing  as friends  and  then  as  arbitrators,  the  executive  power  came very  soon  to  be  exerted  absolutely.  When  any  private quarrel  happens  concerning  the  property  of  this  cow,  or  of that  ox,  society  is  not  immediately  concerned,  but  it  is deepty  interested  in  making  peace  and  w^ar.  In  the  age  of shepherds  this  power  is  absolutely  exerted.  In  Great Britain  we  can  obseiwe  vestiges  of  the  precariousness  of the  judicial  power,  but  none  of  the  executive.  When a criminal  was  brought  to  trial,  he  was  asked  how  he  would choose  that  his  cause  should  be  decided,  whether  by combat,  the  ordeal  trial,  or  the  laws  of  his  country.  The society  only  obliged  him  not  to  disturb  them  in  the decision.  In  England  the  question  still  remains,  though the  answer  is  not  now  arbitrary^.  It  was  very  common  in the  ruder  ages  to  demand  a trial  by  dipping  their  hands  in boiling  water,  by  means  of  which  almost  every  one  was found  innocent,  though  now  scarce  any  one  would  escape by  this  means.  When  people  were  constantly  exposed  to the  weather,  boiling  water  could  have  little  effect  upon them,  though  now,  when  we  are  quite  covered,  it  must have  a contrary  effect^  This  choice  of  trial  shows  the weakness  of  the  judicial  laws  We  find  that  the  judicial combat  continued  in  England  as  late  as  the  days  of  Queen Elizabeth^  It  has  now  worn  out  gradually  and  insensibly without  so  much  as  a law  or  a rule  of  court  made  against  it.
+was  long  precarious,  the  - society  first  interposing  as friends  and  then  as  arbitrators,  the  executive  power  came very  soon  to  be  exerted  absolutely.  When  any  private quarrel  happens  concerning  the  property  of  this  cow,  or  of that  ox,  society  is  not  immediately  concerned,  but  it  is deepty  interested  in  making  peace  and  w^ar.  In  the  age  of shepherds  this  power  is  absolutely  exerted.  In  Great
+Britain  we  can  obseiwe  vestiges  of  the  precariousness  of the  judicial  power,  but  none  of  the  executive.  When a criminal  was  brought  to  trial,  he  was  asked  how  he  would choose  that  his  cause  should  be  decided,  whether  by combat,  the  ordeal  trial,  or  the  laws  of  his  country.  The society  only  obliged  him  not  to  disturb  them  in  the decision.  In  England  the  question  still  remains,  though the  answer  is  not  now  arbitrary^.  It  was  very  common  in the  ruder  ages  to  demand  a trial  by  dipping  their  hands  in boiling  water,  by  means  of  which  almost  every  one  was found  innocent,  though  now  scarce  any  one  would  escape by  this  means.  When  people  were  constantly  exposed  to the  weather,  boiling  water  could  have  little  effect  upon them,  though  now,  when  we  are  quite  covered,  it  must have  a contrary  effect^  This  choice  of  trial  shows  the weakness  of  the  judicial  laws  We  find  that  the  judicial combat  continued  in  England  as  late  as  the  days  of  Queen Elizabeth^  It  has  now  worn  out  gradually  and  insensibly without  so  much  as  a law  or  a rule  of  court  made  against  it.
 
 In  the  periods  of  hunters  and  fishers,  and  m that  of shepherds,  as  was  before  observed,  crimes  are  few ; small crimes  passed  without  any  notice.  In  those  ages  no  controversies arose  from  interpretations  of  testaments,  settlements, contracts,  which  render  our  law-suits  so  numerous,
 
@@ -1701,8 +1752,11 @@ PART  I : JUSTICE
 
 it  m general  to  be  democratical,  we  come  now  to  consider how  republic[an]  governments  were  introduced.
 
-It  is  to  be  observed  in  general  that  the  situation  of a country,  and  the  degree  of  improvement  of  which  it  is susceptible,  not  only  in  the  cultivation  of  the  land,  but  in other  branches  of  trade,  is  favourable  to  the  introduction of  a republican  government.  There  is  little  probability that  any  such  government  will  ever  be  introduced  into Tartary  or  Arabia,  because  the  situation  of  their  country is  such  that  it  cannot  be  improved.  The  most  part  of these  is  hills  and  deserts  which  cannot  be  cultivated, and  IS  only  fit  for  pasturage.  Besides,  they  are  generally dry,  and  have  not  any  considerable  rivers  \ The  contrary of  this  is  the  case  in  those  countries  where  republican governments  have  been  established,  and  particularly  in Greece  Two-thirds  of  Attica  arc  surrounded  by  sea, and  the  other  side  by  a ridge  of  high  mountains.  By this  means  they  have  a communication  with  their  neighbouring countries  by  sea,  and  at  the  same  [time]  are secured  from  the  inroads  of  their  neighbours.  Most  of the  European  countries  have  most  part  of  the  same advantages.  They  are  divided  by  rivers  and  branches of  the  sea,  and  are  naturally  fit  for  the  cultivation  of the  soil  and  other  arts  We  shall  now  see  how  favourable this  IS  to  the  reception  of  a republican  government.
-We  may  suppose  the  progress  of  government  in Attica  in  the  infancy  of  the  society  to  have  been  much the  same  with  that  in  Tartary  and  the  other  countries we  have  mentioned,  and  we  find  in  reality  that  at  the time  of  the  Trojan  war  it  was  much  in  the  same  situation, for  then  there  was  little  or  no  cultivation  of  the  ground, and  cattle  was  the  principal  part  of  their  property  All the  contests  about  property  in  Homer  regard  cattle*.
+It  is  to  be  observed  in  general  that  the  situation  of a country,  and  the  degree  of  improvement  of  which  it  is susceptible,  not  only  in  the  cultivation  of  the  land,  but  in other  branches  of  trade,  is  favourable  to  the  introduction of  a republican  government.  There  is  little  probability that  any  such  government  will  ever  be  introduced  into
+Tartary  or  Arabia,  because  the  situation  of  their  country is  such  that  it  cannot  be  improved.  The  most  part  of these  is  hills  and  deserts  which  cannot  be  cultivated, and  IS  only  fit  for  pasturage.  Besides,  they  are  generally dry,  and  have  not  any  considerable  rivers  \ The  contrary of  this  is  the  case  in  those  countries  where  republican governments  have  been  established,  and  particularly  in
+Greece  Two-thirds  of  Attica  arc  surrounded  by  sea, and  the  other  side  by  a ridge  of  high  mountains.  By this  means  they  have  a communication  with  their  neighbouring countries  by  sea,  and  at  the  same  [time]  are secured  from  the  inroads  of  their  neighbours.  Most  of the  European  countries  have  most  part  of  the  same advantages.  They  are  divided  by  rivers  and  branches of  the  sea,  and  are  naturally  fit  for  the  cultivation  of the  soil  and  other  arts  We  shall  now  see  how  favourable this  IS  to  the  reception  of  a republican  government.
+We  may  suppose  the  progress  of  government  in
+Attica  in  the  infancy  of  the  society  to  have  been  much the  same  with  that  in  Tartary  and  the  other  countries we  have  mentioned,  and  we  find  in  reality  that  at  the time  of  the  Trojan  war  it  was  much  in  the  same  situation, for  then  there  was  little  or  no  cultivation  of  the  ground, and  cattle  was  the  principal  part  of  their  property  All the  contests  about  property  in  Homer  regard  cattle*.
 Here,  as  in  every  other  country  in  the  same  period,  the
 
 ^ Different  reasons  for  the  same  quieii,  irs/>;//flfes/o/4,hv  xvii  ch.vi. proposition  are  given  by  Montes-  “ E p Iliad,  I.  154,  XI  670
@@ -1711,8 +1765,10 @@ PUBLIC  JURISPRUDENCE
 
 23
 
-influence  of  the  chieftain  over  his  own  vassals  was  very considerable.  A people  inhabiting  such  a country,  when the  division  of  land  came  to  take  place  and  the  cultivation of  It  to  be  generally  practised,  would  naturally  dispose  of  the surplus  of  their  product  among  their  neighbours,  and  this would  be  a spur  to  their  industry.  But  at  the  same  time it  would  be  a temptation  to  their  neighbours  to  make inroads  upon  them  They  must  therefore  fall  upon  some method  to  secure  themselves  from  danger,  and  to  preserve what  it  formerly  cost  them  so  much  trouble  to  procure It  would  be  more  easy  to  fortify  a town  in  a convenient place  than  to  fortify  the  frontiers  of  the  whole  country, and  accordingly  this  was  the  method  they  fell  upon.
-They  built  fortified  towns  m the  most  convenient  places, and  whenever  they  were  invaded  took  shelter  in  them with  their  flocks  and  moveable  goods,  and  here  they cultivated  the  arts  and  sciences  Agreeable  to  this,  we find  that  Theseus  fortified  Athens  and  made  the  people  of Attica  carry  into  it  all  their  goods*,  which  not  only increased  his  power  over  them,  but  also  the  authority  of that  state  above  others.  When  people  agreed  in  this manner  to  live  in  towns,  the  chieftains  of  the  several  clans would  soon  lose  their  authority,  and  the  government would  turn  republican,  because  their  revenue  was  small, and  could  not  make  them  so  conspicuous  and  distinguished above  others  as  to  retain  them  in  dependence The  citizens  gradual!}'  increase  in  riches,  and  coming nearer  the  level  of  the  chieftain,  become  ® jealous  of  his authority.  Accordingly  we  find  that  Theseus  himself  was turned  out.  After  this  nine  regents  were  set  up  who were  at  first  to  have  authority  for  life,  but  were  afterwards continued  only  for  ten  years  Thus  Athens,  and  in
+influence  of  the  chieftain  over  his  own  vassals  was  very considerable.  A people  inhabiting  such  a country,  when the  division  of  land  came  to  take  place  and  the  cultivation of  It  to  be  generally  practised,  would  naturally  dispose  of  the surplus  of  their  product  among  their  neighbours,  and  this would  be  a spur  to  their  industry.  But  at  the  same  time it  would  be  a temptation  to  their  neighbours  to  make inroads  upon  them  They  must  therefore  fall  upon  some method  to  secure  themselves  from  danger,  and  to  preserve what  it  formerly  cost  them  so  much  trouble  to  procure
+It  would  be  more  easy  to  fortify  a town  in  a convenient place  than  to  fortify  the  frontiers  of  the  whole  country, and  accordingly  this  was  the  method  they  fell  upon.
+They  built  fortified  towns  m the  most  convenient  places, and  whenever  they  were  invaded  took  shelter  in  them with  their  flocks  and  moveable  goods,  and  here  they cultivated  the  arts  and  sciences  Agreeable  to  this,  we find  that  Theseus  fortified  Athens  and  made  the  people  of Attica  carry  into  it  all  their  goods*,  which  not  only increased  his  power  over  them,  but  also  the  authority  of that  state  above  others.  When  people  agreed  in  this manner  to  live  in  towns,  the  chieftains  of  the  several  clans would  soon  lose  their  authority,  and  the  government would  turn  republican,  because  their  revenue  was  small, and  could  not  make  them  so  conspicuous  and  distinguished above  others  as  to  retain  them  in  dependence
+The  citizens  gradual!}'  increase  in  riches,  and  coming nearer  the  level  of  the  chieftain,  become  ® jealous  of  his authority.  Accordingly  we  find  that  Theseus  himself  was turned  out.  After  this  nine  regents  were  set  up  who were  at  first  to  have  authority  for  life,  but  were  afterwards continued  only  for  ten  years  Thus  Athens,  and  in
 
 ’ The  reporter  may  have  omit-  “ MS  reads ‘his’ after ‘become.’ ted  some  qualifying  phrase  such  ’ It  was  the  single  ’regent’  or as  ‘to  market’  or  ‘m  time  of  archon  who  held  office  at  first  for war.’  life  and  afterwards  foi  ten  years  j
 
@@ -1722,7 +1778,8 @@ PART  I : JUSTICE
 
 like  manner  all  the  Greek  states,  came  from  a chieftainship to  something  like  monarchy,  and  from  thence  to aristocracy.  In  general,  as  was  before  observed,  the revenue  becomes  insufficient  to  support  the  authority  of a number  of  chieftains,  but  a few,  getting  into  their  hands superior  wealth,  form  an  aristocracy.
 
-It  is  to  be  observed  that  there  is  a considerable  difference between  the  ancient  and  modern  aristocracies In  the  modern  republics  of  Venice,  Milan,  &c.,  the  government of  the  state  is  entirely  m the  hands  of  the  hereditary nobility,  who  are  possessed  of  all  the  three  powers  of government.  Both  in  modern  and  ancient  aristocracies the  people  had  the  choice  of  those  in  authority,  but  the difference  is  this,  that  only  the  nobility  could  be  elected in  modern  times.  The  institution  of  slavery  is  the  cause of  this  difference.  When  the  free  men  had  all  their  work done  by  slaves,  they  had  it  in  their  power  to  attend  on public  deliberations,  but  when  the  ground  came  to  be cultivated  by  free  men,  the  lower  sort  could  not  have  it in  their  power  to  attend,  but,  consulting  their  interest, they  would  endeavour  to  avoid  it  Agreeable  to  this  we find  that  at  Venice  the  populace  desired  to  be  free  of  it.
+It  is  to  be  observed  that  there  is  a considerable  difference between  the  ancient  and  modern  aristocracies
+In  the  modern  republics  of  Venice,  Milan,  &c.,  the  government of  the  state  is  entirely  m the  hands  of  the  hereditary nobility,  who  are  possessed  of  all  the  three  powers  of government.  Both  in  modern  and  ancient  aristocracies the  people  had  the  choice  of  those  in  authority,  but  the difference  is  this,  that  only  the  nobility  could  be  elected in  modern  times.  The  institution  of  slavery  is  the  cause of  this  difference.  When  the  free  men  had  all  their  work done  by  slaves,  they  had  it  in  their  power  to  attend  on public  deliberations,  but  when  the  ground  came  to  be cultivated  by  free  men,  the  lower  sort  could  not  have  it in  their  power  to  attend,  but,  consulting  their  interest, they  would  endeavour  to  avoid  it  Agreeable  to  this  we find  that  at  Venice  the  populace  desired  to  be  free  of  it.
 In  the  same  manner  the  towns  in  Holland  voluntarily gave  it  up  to  the  town  council,  which  was,  in  consequence of  this,  vested  with  the  whole  power.
 
 Nothing  like  this  happened  in  the  republics  of  Greece and  Rome.  In  the  early  ages  of  these  states,  though  the populace  had  the  whole  power,  they  were  called  aristocracies, because  they  always  chose  their  magistrate  from among  the  nobility.  They  were  not  indeed  hindered  by any  express  law  to  do  otherwise,  but  it  was  customary
@@ -1783,7 +1840,9 @@ to  the  field.  Manus  was  the  first  that  recruited  [slaves].
 He  gathered  the  freed  slaves  into  his  army,  and  established a rigid  military  discipline.  That  arm^'^  which  before  had consisted  of  gentlemen  was  now  made  up  of  runaway'  slaves and  the  lowest  of  the  people.  With  such  an  army  Marius conquered  and  kept  in  awe  the  provinces.  He  had  the disposal  of  all  offices  and  posts  in  this  arm3^  Eveiy  one among  them  owed  his  rise  to  him,  and  was  consequently dependent  upon  him.
 
 Whenever  such  a general  was  affronted  he  would naturall}'  appty  to  his  army  for  relief,  who  would  easily  be induced  to  side  with  their  general  against  their  own nation  This  was  the  verj^  expedient  that  Marius  fell  upon.
-By  the  influence  of  S3’lla  he  was,  in  his  absence,  banished from  Rome,  and  a price  set  upon  him  Manus  applied  to his  army,  who  were  determined  at  all  events  to  follow  him, marched  to  Rome  when  Sylla  was  abroad  on  an  expedition against  Mithndates,  took  possession  of  the  government and  vanquished  S^’lla’s  party.  Manus  died  soon  after,  and Sylla,  having  conquered  Mithndates,  returned  to  Rome, and  in  his  turn  beat  the  Marian  party,  changed  the government  into  a monarchy,  and  made  himself  perpetual Dictator,  though  he  afterwards  had  the  generosity  and magnanimity  to  resign  it  About  thirty  or  forty  years afterwards  the  same  thing  happened  between  Caesar  and Pompey.  Caesar  as  well  as  Sjdla  got  himself  made perpetual  Dictator,  but  had  not  enough  of  public  spirit  to resign  it.  His  veteran  troops  w'hich  were  settled  in  Italy, mindful  of  the  favours  which  he  conferred  upon  them, after  his  death  gathered  about  Octavius,  his  adopted  son, and  invested  him  with  the  supreme  authority  Much  the same  thing  happened  in  our  own  country  with  respect  to Oliver  Cromwell.  When  the  Parliament  became  jealous of  this  man,  and  disbanded  the  armjf,  he  applied  to  them  in a manner  indeed  more  canting  than  that  of  the  Roman generals,  and  got  the  Paihament  turned  out  and  a new
+By  the  influence  of  S3’lla  he  was,  in  his  absence,  banished from  Rome,  and  a price  set  upon  him  Manus  applied  to his  army,  who  were  determined  at  all  events  to  follow  him, marched  to  Rome  when  Sylla  was  abroad  on  an  expedition against  Mithndates,  took  possession  of  the  government and  vanquished  S^’lla’s  party.  Manus  died  soon  after,  and Sylla,  having  conquered  Mithndates,  returned  to  Rome, and  in  his  turn  beat  the  Marian  party,  changed  the government  into  a monarchy,  and  made  himself  perpetual
+Dictator,  though  he  afterwards  had  the  generosity  and magnanimity  to  resign  it  About  thirty  or  forty  years afterwards  the  same  thing  happened  between  Caesar  and
+Pompey.  Caesar  as  well  as  Sjdla  got  himself  made perpetual  Dictator,  but  had  not  enough  of  public  spirit  to resign  it.  His  veteran  troops  w'hich  were  settled  in  Italy, mindful  of  the  favours  which  he  conferred  upon  them, after  his  death  gathered  about  Octavius,  his  adopted  son, and  invested  him  with  the  supreme  authority  Much  the same  thing  happened  in  our  own  country  with  respect  to Oliver  Cromwell.  When  the  Parliament  became  jealous of  this  man,  and  disbanded  the  armjf,  he  applied  to  them  in a manner  indeed  more  canting  than  that  of  the  Roman generals,  and  got  the  Paihament  turned  out  and  a new
 
 3°
 
@@ -1798,7 +1857,9 @@ Thus  we  have  seen  how  small  republics,  whether  conquering or  defensive,
 We  are  next  to  consider  what  form  of  government succeeded  the  republican.
 
 When  small  republics  were  conquered  b}'  another  state, monarch}’,  or  whatever  other  government  pleased  the  conquerors, was  established,  though  they  generally  followed the  model  of  their  own  country.  The  Athenians  always established  democracy,  and  the  Spartans  aristocracy.
-The  Romans  indeed  more  prudently  divided  their  conquests into  provinces  which  were  governed  pretty  absolutely by  persons  appointed  by  [the]  Senate  for  that purpose  The  case  is  somewhat  different  when  a state IS  conquered  by  its  own  subjects.  Both  the  nature  of  the action  and  the  instruments  by  which  it  is  performed  require a military  monarchy,  or  a monarchy  supported  by  military force,  because  it  is  as  necessary  to  keep  them  m awe  as  to conquer  them.  This  was  the  form  of  government  that  was established  in  Rome  during  the  time  of  the  emperors These  emperors  took  the  whole  executiv’e  power  into their  own  hands,  they  made  peace  and  war  as  they  thought proper,  and  even  named  the  magistrates  either  immediately themselves,  or  by  means  of  a Senate  of  their  own  appointment. They  did  not,  however,  alter  any  institutions  of  the civil  law;  right  and  wrong  were  decided  as  formerly.
+The  Romans  indeed  more  prudently  divided  their  conquests into  provinces  which  were  governed  pretty  absolutely by  persons  appointed  by  [the]  Senate  for  that purpose  The  case  is  somewhat  different  when  a state
+IS  conquered  by  its  own  subjects.  Both  the  nature  of  the action  and  the  instruments  by  which  it  is  performed  require a military  monarchy,  or  a monarchy  supported  by  military force,  because  it  is  as  necessary  to  keep  them  m awe  as  to conquer  them.  This  was  the  form  of  government  that  was established  in  Rome  during  the  time  of  the  emperors
+These  emperors  took  the  whole  executiv’e  power  into their  own  hands,  they  made  peace  and  war  as  they  thought proper,  and  even  named  the  magistrates  either  immediately themselves,  or  by  means  of  a Senate  of  their  own  appointment. They  did  not,  however,  alter  any  institutions  of  the civil  law;  right  and  wrong  were  decided  as  formerly.
 Cromwell  did  the  same  in  our  own  country,  he  kept  the State  in  awe  by  an  insignificant  army,  but  he  allowed  the
 
 ' The  facts  are  more  shortly  dealt  with  in  W.  of  N.  bk.  v.  ch.  1 pt  I,  vol  11.  p.  290
@@ -1809,7 +1870,8 @@ PUBLIC  JURISPRUDENCE
 
 judge  to  determine  right  and  wrong  as  formerly.  Nay,  he made  such  improvement  in  the  civil  law  by  taking  away wardships,  &c , that  the  first  thing  the  Parliament  of  Charles II  did  was  to  confirm  many  of  Cromwell’s  laws.
 
-The  Roman  authors  tell  us  that  justice  was  never better  administered  than  under  the  worst  of  the  emperors, Domitian  and  Nero^.  It  is  the  interest  of  all  new  administrators to  make  few  alterations  in  what  the  generality  of people  are  much  concerned  and  have  been  long  accustomed to.  They  will  more  easily  go  into  anything  else,  when they  are  indulged  in  this.  It  was  particularly  the  interest of  the  emperors  to  keep  up  the  ancient  system  of  laws, and  accordmgty  we  find  that  all  consuls  who  misbehaved in  their  respective  provinces  were  severelj'^  punished  It was  not  so  under  the  republic ; the  most  scandalous  crimes were  committed  by  governors,  as  we  learn  from  Cicero’s Orations  A military  government  allows  the  strictest administration  of  justice  Nobody  indeed  can  have  a fair trial  where  the  Emperor  is  immediately  concerned : then he  will  do  as  he  pleases;  but  where  he  is  in  no  way interested  it  is  his  interest  to  adhere  to  the  ancient laws.
+The  Roman  authors  tell  us  that  justice  was  never better  administered  than  under  the  worst  of  the  emperors, Domitian  and  Nero^.  It  is  the  interest  of  all  new  administrators to  make  few  alterations  in  what  the  generality  of people  are  much  concerned  and  have  been  long  accustomed to.  They  will  more  easily  go  into  anything  else,  when they  are  indulged  in  this.  It  was  particularly  the  interest of  the  emperors  to  keep  up  the  ancient  system  of  laws, and  accordmgty  we  find  that  all  consuls  who  misbehaved in  their  respective  provinces  were  severelj'^  punished  It was  not  so  under  the  republic ; the  most  scandalous  crimes were  committed  by  governors,  as  we  learn  from  Cicero’s
+Orations  A military  government  allows  the  strictest administration  of  justice  Nobody  indeed  can  have  a fair trial  where  the  Emperor  is  immediately  concerned : then he  will  do  as  he  pleases;  but  where  he  is  in  no  way interested  it  is  his  interest  to  adhere  to  the  ancient laws.
 
 It  IS  to  be  observed  that  there  was  a very  great  difference between  the  military  government  established  at  Rome  and those  that  were  established  in  Asia.  At  Rome  the  conquerors and  conquered  were  the  same  people.  The conquerors  themselves  were  sensible  of  the  good  effects of  these  laws,  and  were  so  far  from  being  willing  to  abrogate them,  that  they  made  improvements  upon  them.  It  is  not so  with  the  Asiatic  governments,  though  they  are  purely military  Turkey,  Persia,  and  the  other  countries  were  conquered by  Tartars,  Arabians,  and  other  barbarous  nations who  had  no  regular  system  of  laws,  and  were  entirely ignorant  of  their  good  effects  They  established  m all public  offices  their  own  people,  who  were  entirely  ignorant ' Suetonius,  Nero,  is,  sqq  ; Domihaims,  8.
 
@@ -1824,7 +1886,8 @@ of  all  the  duties  of  them.  A Turkish  bashaw  or  other inferior  officer 
 We  have  considered  how  the  dissolution  of  small  states was  brought  about,  and  what  form  of  government  succeeded them,  by  what  means  an  imperial  government  was  introduced into  conquering  republics,  and  what  kind  of  administration this  was  We  come  now  to  show  how  this military  monarchy  came  to  share  that  fated  dissolution that  awaits  every  state  and  constitution  whatever.
 
 In  the  time  of  the  imperial  governments  at  Rome  they had  arrived  at  a considerable  degi  ee  of  improvement  both in  arts  and  commerce  In  proportion  as  people  become acquainted  with  these  and  their  consequence,  domestic luxury,  they  become  less  fond  of  going  out  to  war;  and besides,  the  government  finds  that  it  would  hurt  its re\enue  [to  call  out]  those  employed  in  manufactures.
-If  barbarous  nations  be  in  the  neighbourhood,  they  can employ  them  as  soldiers  at  an  easier  rate,  and  at  the  same time  not  hurt  their  own  industry  Sensible  of  these  things, the  Romans  recruited  their  armies  in  Germany,  Britain,  and the  northern  barbarous  countries  which  bordered  on  the Roman  Empire  They  had  the  liberty  of  recruiting  in  these countries  in  the  same  manner  that  the  Dutch  did  in  Scotland before  the  beginning  of  thelastw'arh  Aftertheyhad  gone
+If  barbarous  nations  be  in  the  neighbourhood,  they  can employ  them  as  soldiers  at  an  easier  rate,  and  at  the  same time  not  hurt  their  own  industry  Sensible  of  these  things, the  Romans  recruited  their  armies  in  Germany,  Britain,  and the  northern  barbarous  countries  which  bordered  on  the
+Roman  Empire  They  had  the  liberty  of  recruiting  in  these countries  in  the  same  manner  that  the  Dutch  did  in  Scotland before  the  beginning  of  thelastw'arh  Aftertheyhad  gone
 
 * Enlistment  or  recruiting  with-  to  prevent  his  Majesty’s  subjects
 out  leave  or  licence  from  the  fioin  serving  as  officers  under crown  was  felony  under  9 Geo.  the  French  king:  for  the  bettei II.  cap  30  In  1756,  at  the  begin-  enforcing  of  the  act  9 Geo  1 1,  cap ning  of  the  Seven  Years’  War,  an  30 , ‘and  for  obliging  such  of  his act  (29  Geo  n,cap.  171  was  passed  Majesty’s  subiects  as  shall  accept
@@ -1847,28 +1910,36 @@ commissions  m the  Scotch  Bn-  be  con'ectly  applied  to  the  Rogade,  in  t
 
 PART  I : JUSTICE
 
-finding  themselves  masters  of  the  whole  country,  took possession  of  it  and  founded  the  Saxon  Heptarchy.  In this  manner  fell  the  Western  Empire  of  Europe,  and military  monarchy  came  to  rum.  We  find  in  the  last hundred  and  fifty  years  of  the  Roman  Empire  this  custom of  recruiting  in  barbarous  nations  carried  on,  and  many  of their  chieftains  had  greatly  raised  themselves.  Patricius iElias  ^ under  Hononus,  and  many  others,  acquired  great power.  In  the  same  manner  all  the  Asiatic  governments were  dissolved.  Their  soldiers  were  hired  from  Tartary, arts  and  manufactures  were  carried  on,  the  people  made more  by  their  trades  than  by  going  to  war.  The  East India  trade  which  Italy  and  some  other  nations  carried  on by  the  Red  Sea  had  rendered  them  very  opulent.  Every nation  as  well  as  Rome  was  willing  to  make  a bargain with  the  neighbouring  barbarous  princes  to  defend  them, and  this  proved  the  rum  of  the  government.
+finding  themselves  masters  of  the  whole  country,  took possession  of  it  and  founded  the  Saxon  Heptarchy.  In this  manner  fell  the  Western  Empire  of  Europe,  and military  monarchy  came  to  rum.  We  find  in  the  last hundred  and  fifty  years  of  the  Roman  Empire  this  custom of  recruiting  in  barbarous  nations  carried  on,  and  many  of their  chieftains  had  greatly  raised  themselves.  Patricius iElias  ^ under  Hononus,  and  many  others,  acquired  great power.  In  the  same  manner  all  the  Asiatic  governments were  dissolved.  Their  soldiers  were  hired  from  Tartary, arts  and  manufactures  were  carried  on,  the  people  made more  by  their  trades  than  by  going  to  war.  The  East
+India  trade  which  Italy  and  some  other  nations  carried  on by  the  Red  Sea  had  rendered  them  very  opulent.  Every nation  as  well  as  Rome  was  willing  to  make  a bargain with  the  neighbouring  barbarous  princes  to  defend  them, and  this  proved  the  rum  of  the  government.
 
 y 7.  Of  the  Allodial  Government^]
 
 Having  now  considered  all  the  ancient  forms  of  government of  which  we  have  any  distinct  accounts,  we  show next  what  form  succeeded  the  fall  of  the  Roman  Empire, and  give  an  account  of  the  origin  of  the  modern  govern-
 
-ments of  Europe The  government  which
+ments of  Europe
+The  government  which
 
-in  the  case  of  Gaul  m order  to avoid  the  ambiguity  of  ‘ Romans  ’ ^ A mistake  for  ‘the  patrician Aetius.’  An  easily-made  error in  transcription  will  account  for ‘ iEhas.’  ‘ Patncius  ’ may  possibly be  due  to  phrases  in  Jornaiides De  Gefarumongtue, SMch  as  ‘ACtius ergo  Patncius  tunc  praeerat militibus  fortissimorum  Moesiorum  stupe  progenitus  ’ (cap  34), ‘tanta  Patricii  iEtii  providentia fuit’  (cap  36).  Patncius,  thus
+in  the  case  of  Gaul  m order  to avoid  the  ambiguity  of  ‘ Romans  ’ ^ A mistake  for  ‘the  patrician
+Aetius.’  An  easily-made  error in  transcription  will  account  for
+‘ iEhas.’  ‘ Patncius  ’ may  possibly be  due  to  phrases  in  Jornaiides
+De  Gefarumongtue, SMch  as  ‘ACtius ergo  Patncius  tunc  praeerat militibus  fortissimorum  Moesiorum  stupe  progenitus  ’ (cap  34),
+‘tanta  Patricii  iEtii  providentia fuit’  (cap  36).  Patncius,  thus
 
 succeeded  this  period  was
 
 printed  with  a capital  initial  letter, as  It  IS  m Muratori,  Rernm  Italicamm  scnptores,  tom  1 pars  1, might  easily  mislead  any  one  who did  not  happen  to  be  very  familiar with  the  technical  use  of  the  term in  the  later  Roman  Empire.
 Aetius  was  later  than  Hononus.
-The  influential  barbarian  under Hononus  w-as  Stilicho,  whose name  was  very  probably  mentioned in  the  lecture  and  omitted by  the  reporter.
+The  influential  barbarian  under
+Hononus  w-as  Stilicho,  whose name  was  very  probably  mentioned in  the  lecture  and  omitted by  the  reporter.
 
 PUBLIC  JURISPRUJDiiNCJr-
 
 35
 
 not  altogether  unlike  the  Tartar  constitution  formerly mentioned,  though  the  Germans  and  others  who,  upon the  fall  of  the  Roman  Empire,  took  possession  of  the western  countries,  had  better  notions  of  property,  and were  a little  more  accustomed  to  the  division  of  lands.
-The  king  and  the  other  chieftains,  after  they  had  become conquerors  of  the  country,  would  naturally  for  their  own purposes  take  possession  of  a great  part  of  it.  They  would distribute  it  among  their  vassals  and  dependents,  as  they thought  proper,  and  would  leave  but  a very  inconsiderable share  to  the  ancient  inhabitants.  They  did  not,  however, extirpate  them  entirely,  but  still  paid  them  some  little regard.  Among  the  Franks  who  took  possession  of  Gaul, the  person  who  killed  a Frank  paid  only  five  times  the  fine which  was  payable  for  killing  one  of  the  old  inhabitants As  these  nations  were  almost  lawless,  and  under  no  authority, depredations  were  continually  committed  up  and down  the  country,  and  all  kinds  of  commerce  stopped In  consequence  of  this  arose  the  allodial  government, which  introduced  an  inequality  of  fortune  All  these chieftains  held  their  lands  allodially  without  any  burden of  cess,  wardship,  &c.  One  of  these  great  lords  was possessed  of  almost  a county,  but  as  he  was  unable  himself to  reap  any  advantage  from  so  much  of  it,  he  found  it necessary  to  parcel  it  out  among  vassals,  who  either  paid a certain  annuity,  attended  him  in  war,  or  performed  some service  of  this  nature.  By  this  means  his  incomes  became so  great  that,  as  there  was  then  no  domestic  luxury,  he could  not  consume  them  in  any  way  but  by  maintaining a great  number  of  retainers  about  his  house.  These  were another  species  of  dependents,  who  increased  his  authority and  secured  domestic  peace,  for  they  kept  the  tenants  in awe  and  were  kept  in  awe  by  the  tenants.  So  great  was  the authority  of  these  lords,  that  if  any  one  claimed  a debt  from
+The  king  and  the  other  chieftains,  after  they  had  become conquerors  of  the  country,  would  naturally  for  their  own purposes  take  possession  of  a great  part  of  it.  They  would distribute  it  among  their  vassals  and  dependents,  as  they thought  proper,  and  would  leave  but  a very  inconsiderable share  to  the  ancient  inhabitants.  They  did  not,  however, extirpate  them  entirely,  but  still  paid  them  some  little regard.  Among  the  Franks  who  took  possession  of  Gaul, the  person  who  killed  a Frank  paid  only  five  times  the  fine which  was  payable  for  killing  one  of  the  old  inhabitants As  these  nations  were  almost  lawless,  and  under  no  authority, depredations  were  continually  committed  up  and down  the  country,  and  all  kinds  of  commerce  stopped
+In  consequence  of  this  arose  the  allodial  government, which  introduced  an  inequality  of  fortune  All  these chieftains  held  their  lands  allodially  without  any  burden of  cess,  wardship,  &c.  One  of  these  great  lords  was possessed  of  almost  a county,  but  as  he  was  unable  himself to  reap  any  advantage  from  so  much  of  it,  he  found  it necessary  to  parcel  it  out  among  vassals,  who  either  paid a certain  annuity,  attended  him  in  war,  or  performed  some service  of  this  nature.  By  this  means  his  incomes  became so  great  that,  as  there  was  then  no  domestic  luxury,  he could  not  consume  them  in  any  way  but  by  maintaining a great  number  of  retainers  about  his  house.  These  were another  species  of  dependents,  who  increased  his  authority and  secured  domestic  peace,  for  they  kept  the  tenants  in awe  and  were  kept  in  awe  by  the  tenants.  So  great  was  the authority  of  these  lords,  that  if  any  one  claimed  a debt  from
 
 ^ For  a Frank  200  sous,  for  a Roman  serf  45;  Montesquieu, Espnt  des  lots,  liv.  xxvm.  ch  lu  , liv  xxx.  ch  xxv.
 
@@ -1903,9 +1974,12 @@ PUBLIC  JUKISPKUDtNCE
 
 37
 
-one  another,  in  order  to  secure  the  attendance  of  their tenants,  they  gave  them  leases  of  the  lands  which  they possessed  from  year  to  year,  which  afterwards,  for  the same  reasons,  came  to  be  held  for  life When  they  were  about  to  engage  m any  very  hazardous enterprise,  that,  in  case  of  the  worst  consequences,  the families  of  their  rassals  who  went  along  with  them  might not  be  left  destitute,  and  that  thej'^  might  still  be  more encouraged  to  follow  them,  they  extended  this  right  to the  life  of  the  son  and  grandson  : as  it  was  thought  cruel to  turn  out  an  old  possessor,  the  right  became  at  last hereditar}^,  and  was  called  fenda  The  feudal  tenant  was bound  to  certain  offices,  but  service  in  war  was  the  chief thing  required,  and  if  the  heir  was  not  able  to  perform  it, he  was  obliged  to  appoint  one  in  his  place.  It  was  in  this manner  that  wardships  were  introduced  ^ When  the  heir female  succeeded,  the  feudal  baron  had  a right  to  marry  her to  whomever  he  pleased,  because  it  was  thought  reasonable that  he  should  have  a vassal  of  his  own  choosing*.  The prima  seizin  was  another  emolument  of  the  master.  When the  father  died  the  son  had  no  right  to  the  estate  till  he publicly  declared  his  willingness  to  accept  of  it ; and  on this  account  the  lord  sometimes  had  the  estate  in  his  own
+one  another,  in  order  to  secure  the  attendance  of  their tenants,  they  gave  them  leases  of  the  lands  which  they possessed  from  year  to  year,  which  afterwards,  for  the same  reasons,  came  to  be  held  for  life
+When  they  were  about  to  engage  m any  very  hazardous enterprise,  that,  in  case  of  the  worst  consequences,  the families  of  their  rassals  who  went  along  with  them  might not  be  left  destitute,  and  that  thej'^  might  still  be  more encouraged  to  follow  them,  they  extended  this  right  to the  life  of  the  son  and  grandson  : as  it  was  thought  cruel to  turn  out  an  old  possessor,  the  right  became  at  last hereditar}^,  and  was  called  fenda  The  feudal  tenant  was bound  to  certain  offices,  but  service  in  war  was  the  chief thing  required,  and  if  the  heir  was  not  able  to  perform  it, he  was  obliged  to  appoint  one  in  his  place.  It  was  in  this manner  that  wardships  were  introduced  ^ When  the  heir female  succeeded,  the  feudal  baron  had  a right  to  marry  her to  whomever  he  pleased,  because  it  was  thought  reasonable that  he  should  have  a vassal  of  his  own  choosing*.  The prima  seizin  was  another  emolument  of  the  master.  When the  father  died  the  son  had  no  right  to  the  estate  till  he publicly  declared  his  willingness  to  accept  of  it ; and  on this  account  the  lord  sometimes  had  the  estate  in  his  own
 
-^ Hume,  History  of  England from  Julius  Caesar  to  Henry  VII, 1762,  vol  1.  p.  399 ® Reference  to  Smith’s  authonty  shows  that  the  plural ‘feuda’  is  correct  m spite  of  the context  properly  requiring  the singular.  Dalrymple,  m his Feudal  Property,  pp.  198,  199, says  that  when  the  grants  of  land were  held  at  will  they  'were properly  called  Mitnera  . . Soon afterwards  they  were  granted for  life,  and  they  were  then called  Bemficta. . . But . . it  was accounted  hard,  after  the  father’s
+^ Hume,  History  of  England from  Julius  Caesar  to  Henry  VII, 1762,  vol  1.  p.  399 ® Reference  to  Smith’s  authonty  shows  that  the  plural
+‘feuda’  is  correct  m spite  of  the context  properly  requiring  the singular.  Dalrymple,  m his
+Feudal  Property,  pp.  198,  199, says  that  when  the  grants  of  land were  held  at  will  they  'were properly  called  Mitnera  . . Soon afterwards  they  were  granted for  life,  and  they  were  then called  Bemficta. . . But . . it  was accounted  hard,  after  the  father’s
 
 death,  that  the  sons  should  not have  the  possession  of  what  they had  formerly  had  a share  in  the enjoyment  of,  it  occurred  likewise readily  to  superiors  that a man  would  venture  himself less  in  battle,  when  the  loss  of his  life  was  to  be  attended  with the  ruin  of  his  family ; from  these considerations  the  grants  were extended  to  the  vassal  and  his sons  I and  they  were  then,  and  not till  then,  properly  styled  Feuda  •
 
@@ -1939,7 +2013,8 @@ PUBLIC  JURISPRUDENCE
 
 39
 
-on  account  of  the  diminution  of  the  king’s  power.  But  it was  actually  the  contrary ; it  was  on  account  of  the  increasd of  his  power,  and  it  required  great  influence  in  the  king  to make  the  lords  hold  their  lands  feudally.  The  best  proof of  this  is  that  William  the  Conqueror  changed  all  the allodial  lordships  in  England  into  feudal  tenures  and Malcolm  Kenmure'  did  the  same  in  Scotland^.
+on  account  of  the  diminution  of  the  king’s  power.  But  it was  actually  the  contrary ; it  was  on  account  of  the  increasd of  his  power,  and  it  required  great  influence  in  the  king  to make  the  lords  hold  their  lands  feudally.  The  best  proof of  this  is  that  William  the  Conqueror  changed  all  the allodial  lordships  in  England  into  feudal  tenures  and
+Malcolm  Kenmure'  did  the  same  in  Scotland^.
 
 The  introduction  of  the  feudal  system  into  all  Europe took  away  everything  like  popular  government.  The popular  courts  were  all  removed  Neither  decennary, hundred,  nor  county  courts  were  allowed.  All  public  affairs were  managed  by  the  king  and  the  great  feudal  lords.  No commoners,  none  but  hereditary  lords  had  a right  to  sit  in parliament.  Those  great  lords  who  held  immediately  of the  king  were  considered  as  his  companions,  pares  convtvti comttes.  They  advised  concerning  public  affairs,  and nothing  of  importance  could  be  done  without  them.  The consent  of  the  majority  was  to  be  obtained  before  any  law could  be  passed,  and  it  was  necessary  to  have  them  called together  The  barons  or  inferior  lords  observed  the  same method  in  their  jurisdictions,  and  they  who  held®  of them  were  called  pares  curiae  baronis.  It  was  likewise necessary  that  they  should  be  consulted,  as  they  too  were  in arms.  The  baron  could  neither  go  to  war,  nor  make  a law, without  the  consent  of  the  majority.  Nothing  could  be done  in  the  kingdom  without  almost  universal  consent, and  thus  they  fell  into  a kind  of  aristocracy  with  the  king at  the  head  of  it.
 
@@ -1964,7 +2039,10 @@ He  gave  them  many  other  privileges,  but  what  secured them  most  was  th
 
 Thus  we  have  considered  the  several  orders  of  men  of which  the  whole  kingdom  then  consisted.  We  shall  next show  how  each  of  them  got  a share  in  the  government, and  what  share  of  it  was  allotted  to  each  of  them.  Every person  who  had  an  estate  great  or  small,  had  a right  to  sit
 
-^ This  IS  ascribed  to  Henry  II, probably  only  because  it  is  mentioned in  Glanvill,  De  legtbus Anghae,  lib  v.  cap  5 Brady, Complete  History  of  England,  pref. p.  xxvii,  quotes  from  Glanvill.
+^ This  IS  ascribed  to  Henry  II, probably  only  because  it  is  mentioned in  Glanvill,  De  legtbus
+Anghae,  lib  v.  cap  5 Brady,
+Complete  History  of  England,  pref.
+p.  xxvii,  quotes  from  Glanvill.
 In.  IV  0/ N hk  111  ch  111  vol  1 ^ 405,  the  phrase  is  ‘at  that tune.’
 
 “ Madox,  Ftrma  burgt,  ch.  1 § 8, pp  21-23.
@@ -1972,7 +2050,8 @@ In.  IV  0/ N hk  111  ch  111  vol  1 ^ 405,  the  phrase  is  ‘at  that tune
 ^ W of  N.  bk.  111.  ch  111.  vol  1.
 p 400
 
-‘ ‘ King  John  ’ appears  to  be  a mistake  for  ‘Hemy  III,’  the  reference apparently  being  to  the Statute  of  Merton,  20  Hen.  Ill, cap  6,  ‘ As  touching  lords  which marry  those  that  they  have  m ward to  villains  or  other,  as  burgesses, where  they  be  disparaged  . the lord  shall  lose  the  wardship,’
+‘ ‘ King  John  ’ appears  to  be  a mistake  for  ‘Hemy  III,’  the  reference apparently  being  to  the
+Statute  of  Merton,  20  Hen.  Ill, cap  6,  ‘ As  touching  lords  which marry  those  that  they  have  m ward to  villains  or  other,  as  burgesses, where  they  be  disparaged  . the lord  shall  lose  the  wardship,’
 
 PUBLIC  JURISPRUDENCE
 
@@ -1992,7 +2071,8 @@ PAKl  I : JUSTICE
 
 them  or  not  as  he  pleased  When  he  did  call  them  he issued  a writ  summoning  them,  and  from  this  was  the origin  of  creating  peers  by  writ  or  patent,  which  is  the  only way  of  doing  it  at  present.
 
-lo.  How  the  Government  of  England  became A bsolutel]
+lo.  How  the  Government  of  England  became
+A bsolutel]
 
 Having  shown  how  the  House  of  Commons  became considerable,  we  shall  next  show  how  the  nobility’s  power decreased  and  the  government  turned  arbitrary.
 
@@ -2012,7 +2092,8 @@ PUBLIC  JURISPRUDENCE
 43
 
 can  spend  above  a hundred,  cannot  be  affected  by  the increase  of  luxury.  This  is  precisely  the  case  of  the  king.
-He  IS  possessed  of  a million,  while  none  of  his  subjects can  spend  above  thirty  or  forty  thousand  pounds,  and therefore  he  can  spend  it  in  no  other  way,  but  by  maintaining a great  number  of  people^.  Luxury  must  therefore sink  the  authority  of  the  nobility,  whose  estates  are  small in  proportion  to  that  of  the  king,  and  as  his  continues unaffected,  his  power  must  become  absolute.  Though this  was  the  case  in  most  nations  of  Europe,  yet  in Germany  it  was  quite  otherway s.  The  monarchy  there was  elective,  and  consequently  never  could  have  so  much authority.  The  country  is  much  larger  than  any  other  in Europe,  and  at  the  dissolution  of  the  feudal  government the  nobility,  who  were  possessed  of  considerable  fortunes already,  got  more  in  proportion  than  the  rest , thus  their estates  rose  so  high  above  those  that  were  immediately below  them,  that  it  was  impossible  for  them  to  .spend them  in  luxury,  and  therefore  they  were  able  to  keep a considerable  number  of  retainers.  Thus  in  Germany the  power  of  the  nobility  was  preserved,  while  in  England it  was  utterly  destroyed,  and  the  king  rendered  absolute.
+He  IS  possessed  of  a million,  while  none  of  his  subjects can  spend  above  thirty  or  forty  thousand  pounds,  and therefore  he  can  spend  it  in  no  other  way,  but  by  maintaining a great  number  of  people^.  Luxury  must  therefore sink  the  authority  of  the  nobility,  whose  estates  are  small in  proportion  to  that  of  the  king,  and  as  his  continues unaffected,  his  power  must  become  absolute.  Though this  was  the  case  in  most  nations  of  Europe,  yet  in
+Germany  it  was  quite  otherway s.  The  monarchy  there was  elective,  and  consequently  never  could  have  so  much authority.  The  country  is  much  larger  than  any  other  in Europe,  and  at  the  dissolution  of  the  feudal  government the  nobility,  who  were  possessed  of  considerable  fortunes already,  got  more  in  proportion  than  the  rest , thus  their estates  rose  so  high  above  those  that  were  immediately below  them,  that  it  was  impossible  for  them  to  .spend them  in  luxury,  and  therefore  they  were  able  to  keep a considerable  number  of  retainers.  Thus  in  Germany the  power  of  the  nobility  was  preserved,  while  in  England it  was  utterly  destroyed,  and  the  king  rendered  absolute.
 
 [}  II.  Hcrw  Ltbeiiy  zvas  restot'ed.'\
 
@@ -2026,7 +2107,8 @@ The  act  of  Henry  VII  allowing  the  nobility  to  dispose of  their  estate
 
 PART  I : JUSTICE
 
-popularity,  was  continually  unwilling  to  impose  taxes on  her  subjects  In  order  to  supply  her  exigencies she  sold  the  roj’al  demesnes,  as  she  knew  that  none of  her  offspring  was  to  succeed  her'  Her  successors therefore,  standing  in  need  of  frequent  supplies,  were obliged  to  make  application  to  parliaments.  The  Commons were  now  become  verj’^  considerable,  as  they represented  the  whole  body  of  the  people ; and  as  they knew  the  king  could  not  want,  thejf  never  granted  him anj'thing  without  in  some  degree  infringing  his  privileges At  one  time  they  obtained  freedom  of  speech,  at  another thej'^  got  it  enacted  that  their  concurrence  should  be necessary  to  every  law  The  king,  on  account  of  his urgent  necessities,  was  forced  to  grant  whatever  they asked,  and  thus  the  authority  of  the  parliament  established Itself  A peculiar  advantage  which  Britain  enjoyed  after the  accession  of  James  I was  that  as  the  dominions  of Britain  were  every  way  bounded  by  the  sea,  there  was  no need  for  a standing  army,  and  consequently  the  king  had no  power  by  which  he  could  overawe  either  people  or parliament.  The  iiaoo.ooo**  pounds  a year  which  was settled  upon  the  king  at  that  time-'  might  have  secured his  independency,  had  not  the  bad  economy  of  Charles  II rendered  him  as  indigent  as  any  of  his  predecessors.  His successor  was  still  more  dependent,  and  was  forced  to  quit the  throne  and  the  kingdom  altogether.  This  brought in  a new  family,  which,  as  the  royal  demesnes  were entirely  alienated,  depended  wholly  upon  taxes,  and  were obliged  to  court  the  people  for  them.  Ever  since,  the king’s  revenue,  though  much  greater  than  it  was  then, depends  so  much  on  the  concurrence  of  the  parliament that  it  never  can  endanger  the  liberty  of  the  nation
+popularity,  was  continually  unwilling  to  impose  taxes on  her  subjects  In  order  to  supply  her  exigencies she  sold  the  roj’al  demesnes,  as  she  knew  that  none of  her  offspring  was  to  succeed  her'  Her  successors therefore,  standing  in  need  of  frequent  supplies,  were obliged  to  make  application  to  parliaments.  The  Commons were  now  become  verj’^  considerable,  as  they represented  the  whole  body  of  the  people ; and  as  they knew  the  king  could  not  want,  thejf  never  granted  him anj'thing  without  in  some  degree  infringing  his  privileges At  one  time  they  obtained  freedom  of  speech,  at  another thej'^  got  it  enacted  that  their  concurrence  should  be necessary  to  every  law  The  king,  on  account  of  his urgent  necessities,  was  forced  to  grant  whatever  they asked,  and  thus  the  authority  of  the  parliament  established Itself  A peculiar  advantage  which  Britain  enjoyed  after the  accession  of  James  I was  that  as  the  dominions  of
+Britain  were  every  way  bounded  by  the  sea,  there  was  no need  for  a standing  army,  and  consequently  the  king  had no  power  by  which  he  could  overawe  either  people  or parliament.  The  iiaoo.ooo**  pounds  a year  which  was settled  upon  the  king  at  that  time-'  might  have  secured his  independency,  had  not  the  bad  economy  of  Charles  II rendered  him  as  indigent  as  any  of  his  predecessors.  His successor  was  still  more  dependent,  and  was  forced  to  quit the  throne  and  the  kingdom  altogether.  This  brought in  a new  family,  which,  as  the  royal  demesnes  were entirely  alienated,  depended  wholly  upon  taxes,  and  were obliged  to  court  the  people  for  them.  Ever  since,  the king’s  revenue,  though  much  greater  than  it  was  then, depends  so  much  on  the  concurrence  of  the  parliament that  it  never  can  endanger  the  liberty  of  the  nation
 
 ’ Dalrymple,  Feudal  Property,  ® MS  reads  ‘ 120,000  ’ p 168 , Hume,  History  of  Eng-  ® At  the  Restoration,  Rapin, land  tinder  the  House  of  Tudor,  History  of  England,  translated vol.  n.  p 729.  by  Tindal,  1743,  vol  11  p.  621.
 
@@ -2034,7 +2116,8 @@ PUBLIC  JURISPRUDENCE
 
 45
 
-The  revenues  at  present  consist  chiefly  of  three  branches, to  wit,  first,  the  civil  list,  which  is  entirely  consumed  in  the maintenance  of  the  royal  familj^,  and  can  give  the  king no  influence,  nor  hurt  the  liberty  of  the  subject , secondly, the  annual  land  and  malt  taxes,  which  depend  entirely  on the  parliament , thirdty,  the  funds  mortgaged  for  paying off  the  public  debts,  such  as  the  taxes  on  salt,  beer,  malt’, &c.,  levied  by  the  officeis  of  custom  and  excise  These the  king  can  by  no  means  touch . thej^  are  paid  to  the court  of  exchequer,  which  is  generally  managed  bj'’  people of  interest  and  integrity,  who  possess  their  offices  for  life and  are  quite  independent  of  the  king.  Even  they  can pay  nothing  but  to  those  appointed  by  parliament,  and must  have  the  discharge  of  the  public  creditor  The surplus  of  the  mortgages  - goes  into  what  is  called  the sinking  fund  for  paying  the  public  debt,  [which]  secures the  government  in  the  present  family,  because  if  a revolution were  to  happen,  the  public  creditors,  who  are  men  of interest,  would  lose  both  principal  and  interest.  Thus the  nation  is  quite  secure  in  the  management  of  the public  revenue,  and  in  this  manner  a rational  system  of liberty  has  been  introduced  into  Britain  The  parliament consists  of  about  200  peers  and  500  commoners.  The Commons  in  a great  measure  manage  all  public  affairs, as  no  money  bill  can  take  its  rise  except  in  that  House.
+The  revenues  at  present  consist  chiefly  of  three  branches, to  wit,  first,  the  civil  list,  which  is  entirely  consumed  in  the maintenance  of  the  royal  familj^,  and  can  give  the  king no  influence,  nor  hurt  the  liberty  of  the  subject , secondly, the  annual  land  and  malt  taxes,  which  depend  entirely  on the  parliament , thirdty,  the  funds  mortgaged  for  paying off  the  public  debts,  such  as  the  taxes  on  salt,  beer,  malt’, &c.,  levied  by  the  officeis  of  custom  and  excise  These the  king  can  by  no  means  touch . thej^  are  paid  to  the court  of  exchequer,  which  is  generally  managed  bj'’  people of  interest  and  integrity,  who  possess  their  offices  for  life and  are  quite  independent  of  the  king.  Even  they  can pay  nothing  but  to  those  appointed  by  parliament,  and must  have  the  discharge  of  the  public  creditor  The surplus  of  the  mortgages  - goes  into  what  is  called  the sinking  fund  for  paying  the  public  debt,  [which]  secures the  government  in  the  present  family,  because  if  a revolution were  to  happen,  the  public  creditors,  who  are  men  of interest,  would  lose  both  principal  and  interest.  Thus the  nation  is  quite  secure  in  the  management  of  the public  revenue,  and  in  this  manner  a rational  system  of liberty  has  been  introduced  into  Britain  The  parliament consists  of  about  200  peers  and  500  commoners.  The
+Commons  in  a great  measure  manage  all  public  affairs, as  no  money  bill  can  take  its  rise  except  in  that  House.
 Here  is  a happy  mixture  of  all  the  different  forms  of government  properly  restrained,  and  a perfect  security  to liberty  and  property.
 
 There  are  still  some  other  securities  to  liberty.  The judges  appointed  for  the  administration  of  justice  are fixed  for  life,  and  quite  independent  of  the  king.  Again,
@@ -2048,14 +2131,16 @@ PART  I : JUSTICE
 
 46
 
-the  king’s  ministers  are  liable  to  impeachment  by  the House  of  Commons  for  maladministration,  and  the  king cannot  pardon  them’.  The  Habeas  Corpus  Act,  bywhich the  arbitrary  measures  of  the  king  to  detain  a person  ia prison  as  long  as  he  pleased  is  restrained,  and  by  which the  judge  who  refuses  to  bring  a prisoner  to  his  trial  if desired  within  forty  ^ days  is  rendered  incapable  of  any office,  is  another  security  to  the  liberty  of  the  subject.
+the  king’s  ministers  are  liable  to  impeachment  by  the
+House  of  Commons  for  maladministration,  and  the  king cannot  pardon  them’.  The  Habeas  Corpus  Act,  bywhich the  arbitrary  measures  of  the  king  to  detain  a person  ia prison  as  long  as  he  pleased  is  restrained,  and  by  which the  judge  who  refuses  to  bring  a prisoner  to  his  trial  if desired  within  forty  ^ days  is  rendered  incapable  of  any office,  is  another  security  to  the  liberty  of  the  subject.
 The  method  of  election,  and  placing  the  power  of  judging concerning  all  elections  into  the  hands  of  the  Commons, are  also  securities  to  liberty.  All  these  established  cus* toms  render  it  impossible  for  the  king  to  attempt  anything absolute.
 
 Besides  all  these,  the  establishment  of  the  courts  of justice  IS  another  security  to  liberty.  We  shall  therefore consider  the  origin  of  these  courts,  the  history  of  them, and  their  present  state.
 
 [J  12.  Of  the  English  Courts  of  Justice!]
 
-In  England,  and  indeed  in  all  Europe,  after  the  feudal law  was  introduced,  the  kingdom  was  governed  and  justice administered  in  the  same  manner  as  by  a baron  in  his jurisdiction , as  a steward  managed  all  affairs  in  the  county belonging  to  the  lord,  so  the  grand  justiciary  had  the management  of  all  in  the  kingdom  He  appointed  sheriffs and  other  infenor  officers  He  was  himself  a great  lord, and,  by  the  authority  of  his  office,  in  every  country  but England  he  became  as  powerful  as  the  king.  But Edward  I saw  the  danger  and  got  it  prevented.  All  kinds of  law,  criminal  or  civil,  were  determined  by  the  justiciary or  king’s  court  which  always  attended  the  king;  those delays  and  adjournments  m civil  suits  to  which  this  court
+In  England,  and  indeed  in  all  Europe,  after  the  feudal law  was  introduced,  the  kingdom  was  governed  and  justice administered  in  the  same  manner  as  by  a baron  in  his jurisdiction , as  a steward  managed  all  affairs  in  the  county belonging  to  the  lord,  so  the  grand  justiciary  had  the management  of  all  in  the  kingdom  He  appointed  sheriffs and  other  infenor  officers  He  was  himself  a great  lord, and,  by  the  authority  of  his  office,  in  every  country  but England  he  became  as  powerful  as  the  king.  But
+Edward  I saw  the  danger  and  got  it  prevented.  All  kinds of  law,  criminal  or  civil,  were  determined  by  the  justiciary or  king’s  court  which  always  attended  the  king;  those delays  and  adjournments  m civil  suits  to  which  this  court
 
 ’ This  should  read,  ‘cannot  “ Twenty  days  is  the  outside stay  the  proceedings  by  pardon-  limit  The  same  mistake  occurs ing  them  ’ again  below,  Div.  111.  § 11.
 
@@ -2082,7 +2167,8 @@ PART  I : JUSTICE
 
 48
 
-men.  As  the  decision  depended  on  such  persons,  their jurisdictions  would  be  exercised  very  precariously,  and accordingly  we  find  that  both  in  cnminal  and  civil cases  they  interposed  with  hesitation,  in  the  former  as mediators,  and  in  the  latter  as  arbitrators,  and  accordingly they  would  be  unwilling  to  give  justice  in  those  cases where  they  had  no  precedent  from  the  court  of  justiciar3\ On  this  account  all  the  briefs  by  which  the  court  of justiciarjf  determined  were  kept  To  keep  these  seems  to have  been  originally  the  office  of  chancellor.  If  a person had  a law-suit  he  went  to  the  clerk  of  the  court  of  chancery, who  examined  the  briefs,  and  if  he  found  one  that  comprehended your  case,  justice  was  done  accordingly;  but  if  one could  not  be  found,  you  could  not  have  justice.  Thus  we find  that  the  chancellor  was  not  a judge  originally.  In Scotland  the  office  of  the  English  chancellor  is  lodged  in the  court  of  session.  In  England  a brief  was  sent  from the  chancellor  to  the  sheriff  by  which  he  was  obliged  to appear  before  the  king’s  judges  Judges  then,  from  the irregularity  and  inaccuracy  of  their  proceedings,  gave  great jealousy  to  the  king,  and  on  this  account  many  severe sentences  went  out  against  them , £10,000  has  at  one  time been  levied  from  the  judges  on  account  of  corruption ^ They  were  therefore  tied  down  strictly  to  the  chancery briefs,  and  alwaj'S  bound  bjrtheir  records  in  such  a manner that  they  could  not  be  in  the  least  amended,  not  so  much as  a word  wrong  spelled  rectified.  This  precision  still remains  in  some  cases  where  not  taken  away  by  the statutes  of  amendment,  a mere  orthographical  blunder, though  evidently  so,  has  in  many  cases  made  the  whole of  no  effect  The  judges  were  therefore  tied  down  to the  precise  words  of  the  brief,  or  if  there  was  a statute, to  the  words  of  it  This  ivas  the  origin  and  jurisdiction of  the  court  of  chancerj'^
+men.  As  the  decision  depended  on  such  persons,  their jurisdictions  would  be  exercised  very  precariously,  and accordingly  we  find  that  both  in  cnminal  and  civil cases  they  interposed  with  hesitation,  in  the  former  as mediators,  and  in  the  latter  as  arbitrators,  and  accordingly they  would  be  unwilling  to  give  justice  in  those  cases where  they  had  no  precedent  from  the  court  of  justiciar3\ On  this  account  all  the  briefs  by  which  the  court  of justiciarjf  determined  were  kept  To  keep  these  seems  to have  been  originally  the  office  of  chancellor.  If  a person had  a law-suit  he  went  to  the  clerk  of  the  court  of  chancery, who  examined  the  briefs,  and  if  he  found  one  that  comprehended your  case,  justice  was  done  accordingly;  but  if  one could  not  be  found,  you  could  not  have  justice.  Thus  we find  that  the  chancellor  was  not  a judge  originally.  In Scotland  the  office  of  the  English  chancellor  is  lodged  in the  court  of  session.  In  England  a brief  was  sent  from the  chancellor  to  the  sheriff  by  which  he  was  obliged  to appear  before  the  king’s  judges  Judges  then,  from  the irregularity  and  inaccuracy  of  their  proceedings,  gave  great jealousy  to  the  king,  and  on  this  account  many  severe sentences  went  out  against  them , £10,000  has  at  one  time been  levied  from  the  judges  on  account  of  corruption ^
+They  were  therefore  tied  down  strictly  to  the  chancery briefs,  and  alwaj'S  bound  bjrtheir  records  in  such  a manner that  they  could  not  be  in  the  least  amended,  not  so  much as  a word  wrong  spelled  rectified.  This  precision  still remains  in  some  cases  where  not  taken  away  by  the statutes  of  amendment,  a mere  orthographical  blunder, though  evidently  so,  has  in  many  cases  made  the  whole of  no  effect  The  judges  were  therefore  tied  down  to the  precise  words  of  the  brief,  or  if  there  was  a statute, to  the  words  of  it  This  ivas  the  origin  and  jurisdiction of  the  court  of  chancerj'^
 
 ^ Hume,  History  of  England  (Caesar  to  Heniy  VII),  vol.  n. p 68 , but  the  amaunt  should  be  loo.ooo  marks.
 
@@ -2133,7 +2219,8 @@ people  of  the  highest  rank  are  willing  to  be  jurors.  In the  actions  
 
 Besides  the  courts  that  have  been  mentioned  there  were several  others  erected  by  the  king’s  patent.  Henry  VIII erected  three.  The  court  of  high  commission  which  sat upon  ecclesiastics,  the  court  of  star  chamber  which  takes in  anything  less  than  death,  and  the  court  of  wardship which  took  care  of  the  king’s  interest  in  these  emoluments This  last  was  taken  away  by  Charles  II,  who  accepted  a sum  for  the  whole  It  is  now  understood  that  the  king cannot  erect  a court  without  consent  of  parliament.  In  no other  country  of  Europe  is  the  law  so  accurate  as  in  England, because  it  has  not  been  of  so  long  standing.  The parliament  of  Paris  was  only  erected  about  the  time  of Henry  VIII  of  England.  The  British  parliament  consists of  a great  number  of  men,  and  these  of  great  dignity  ’ All new  courts  disdain  to  follow  the  rules  that  were  formerly established  All  new  courts  are  a great  evil,  because  their power  at  first  is  not  precisely  determined,  and  therefore their  decisions  must  be  loose  and  inaccurate.
 
-Thus  we  have  considered  the  origin  of  government I Among  a nation  of  savages ;
+Thus  we  have  considered  the  origin  of  government
+I Among  a nation  of  savages ;
 
 2.  Among  a nation  of  shepherds  ,
 
@@ -2149,7 +2236,8 @@ W e shall  next  consider  the  origin  of  the  little  republics in  Europe,  
 
 PART  I ; JUSTICE
 
-First,  of  the  origin  of  these  republics.  In  some  countries the  provinces  which  were  far  from  the  seat  of  government sometimes  became  independent,  as  was  the  case  in  a good part  of  Germany  and  France  during  the  time  of  Charlemagne Hugh  Capet,  who  was  chief  justiciary^,  got  the government  into  his  hands,  but  took  only  the  title  of  the King  of  France.  The  Pope,  by  raising  disturbances  in Germany,  for  a long  time  hindered  the  Emperor  Otho from  taking  possession  of  Italy.  But  when  he  got  possession of  it,  on  account  of  its  distance,  he  could  not  retain  it.
+First,  of  the  origin  of  these  republics.  In  some  countries the  provinces  which  were  far  from  the  seat  of  government sometimes  became  independent,  as  was  the  case  in  a good part  of  Germany  and  France  during  the  time  of  Charlemagne Hugh  Capet,  who  was  chief  justiciary^,  got  the government  into  his  hands,  but  took  only  the  title  of  the King  of  France.  The  Pope,  by  raising  disturbances  in
+Germany,  for  a long  time  hindered  the  Emperor  Otho from  taking  possession  of  Italy.  But  when  he  got  possession of  it,  on  account  of  its  distance,  he  could  not  retain  it.
 Every  little  town  formed  itself  into  a republic,  with  a council  of  Its  own  choosing  at  its  head  Some  towns  in Germany  being  well  fortified,  such  as  Hamburgh,  assumed the  same  privileges,  and  still  in  some  measure  retain®  them.
 The  Italian  towns  are  governed  by  a hereditary  nobility, though  the  ancient  republics  were  perfectly  democratical.
 In  Venice  the  people  freely  gave  up  the  government,  as they  also  did  in  Holland,  because  they  could  not  support the  trouble  which  it  gave  them  The  Dutch  and  Swiss republics  are  formed  into  a respnbhca  foederata,  and  on  this depends  their  strength.
@@ -2176,7 +2264,8 @@ PART  1 : JUSTICE
 
 56
 
-appeared  otherwise  when  the  republics  of  Greece  and Rome  set  the  fashion.
+appeared  otherwise  when  the  republics  of  Greece  and
+Rome  set  the  fashion.
 
 Having  thus  taken  notice  of  this  difference  between monarchical  and  republican  governments,  we  shall  next  consider the  cnmes  reckoned  treason.  There  are  three  kinds of  treason  or  attacks  upon  the  essence  of  government.
 First,  perduellio,  or  an  attempt  to  subvert  the  established government  by  force  or  rebellion  Second^,  proditto,  or the  joining  of  the  enemy,  delivering  up  to  him  forts,  hostages, &c , or  the  refusing  to  deliver  up  garrisons,  &c.,  to the  government  when  thejf  demand  them.  This  is  called high  treason.  Thirdly,  laesa  maiestas,  or  an  insult  on  the authority  of  the  magistrate,  which  is  not  so  heinous  a crime  as  the  two  former.  These  were  the  kinds  of  treason among  the  Romans.  Under  the  emperors  these  were blended,  and  a breach  of  the  smallest,  even  in  so  trifling a manner  as  throwing  a stone  at  the  emperor’s  statue,  was punished  with  death'  Under  Hononus,  a conspiracy against  any  of  the  emperor’s  ministers  was  high  treason  K
@@ -2184,13 +2273,16 @@ First,  perduellio,  or  an  attempt  to  subvert  the  established government  
 The  crimes  accounted  treason  by  the  English  law  ® are the  following  First,  killing  the  king,  wishing  his  deaths or  providing  arms  against  him,  with  every  attempt  of  this kind  are  punished  capitally  The  gunpowder  plot  was never  executed,  yet  the  conspirators  were  put  to  death.
 Had  they  intended  only  the  death  of  some  other  person, they  would  not  have  been  executed.  Secondly,  corrupting the  king’s  wife  or  oldest  daughter",  because  these  are
 
-' According  to  Marcianus  (in Digest  lib  xlviii.  tit  IV.  5),  ‘non contrahit  crimen  maiestatis  qui statuas  Caesans  vetustate  corruptas  leficit,  nec  qui,  lapide  lactato incerto,  fortuito  statuam  attigent, crimen  maiestatis  commisit , et ita  Severus  et  Antoninus  lulio Cassiano  rescripserunt.'  It  is natural  to  infer  that  it  wae  treason
+' According  to  Marcianus  (in
+Digest  lib  xlviii.  tit  IV.  5),  ‘non contrahit  crimen  maiestatis  qui statuas  Caesans  vetustate  corruptas  leficit,  nec  qui,  lapide  lactato incerto,  fortuito  statuam  attigent, crimen  maiestatis  commisit , et ita  Severus  et  Antoninus  lulio
+Cassiano  rescripserunt.'  It  is natural  to  infer  that  it  wae  treason
 
 to  throw  a stone  at  the  emperor’s statue  on  purpose.
 
 " Cod  lib  IX  tit.  viii  5.
 
-" I.e  by  25  Ed  III.  st  5.  cap.  2 Compassing  or  imagining  th^ death  of  the  king  or  queen,  or  of their  eldest  son.
+" I.e  by  25  Ed  III.  st  5.  cap.  2
+Compassing  or  imagining  th^ death  of  the  king  or  queen,  or  of their  eldest  son.
 
 “ Eldest  daughter  unmarried, or  the  wife  of  the  king’s  eldest «on.
 
@@ -2206,7 +2298,8 @@ Men  convicted  were  drawn and  hanged,  but  not  disem-
 
 bowelled and  quartered.  Hawkins, Plea’i  of  the  Crow/i,  3rd  ed. 1762,  bk  11.  ch  xlviii.  § 4.
 
-’ Under  13  Eliz  cap  2,  it  was high  treason  to  introduce  a bull, but  to  bring  in  or  receive  an agnus  del  onlysubjected  offenders to  the  pains  of  praemunire.  Hawkins, P C.  bk  I.  ch  xvii  § 75 ; ch XIX  $ 24
+’ Under  13  Eliz  cap  2,  it  was high  treason  to  introduce  a bull, but  to  bring  in  or  receive  an agnus  del  onlysubjected  offenders to  the  pains  of  praemunire.  Hawkins, P C.  bk  I.  ch  xvii  § 75 ; ch
+XIX  $ 24
 
 * It  was  treason  under  27  Ehz
 cap  2,  for  a lay  person  to  remain at  a foreign  popish  seminary  in
@@ -2222,15 +2315,18 @@ During  the  civil  war  and  usurpation  of  Cromwell  it became  a question  h
 In  Scotland  the  laws  were  very  confused  with  regard  to treason.  Prejudicing  the  people  against  the  king,  or  the  king against  the  people,  were  made  high  treason.  But  by  the Union  they  are  made  the  same  with  those  of  England'*.
 These  are  the  laws  of  Britain  with  respect  to  treason,  and they  subject  the  person  who  breaks  them  to  the  highest penalties.  He  is  half  hanged,  and  then  his  entrails  are taken  out,  he  forfeits  his  estate,  his  wife’s  dowry*,  &c.
 
-defiance  of  a proclamation  ; but only  praemunire  to  send  money to  such  seminaries  Hawkins, P C bk  1 ch  xvii  § 80 ; ch  xix § 26
+defiance  of  a proclamation  ; but only  praemunire  to  send  money to  such  seminaries  Hawkins,
+P C bk  1 ch  xvii  § 80 ; ch  xix § 26
 
 * Concealment  of  popish  priests
-was  only  punishable  by  fine  and imprisonment  under  27  Ehz  cap 2 ; but  the  offence  is  dealt  with  m Hawkins’  chapter  on  hi^h  trea-
+was  only  punishable  by  fine  and imprisonment  under  27  Ehz  cap 2 ; but  the  offence  is  dealt  with  m
+Hawkins’  chapter  on  hi^h  trea-
 
 son, P.  C.  bk.  1 ch  xvii  § 81.
 
 - ‘ Speak  ’ should  be  ‘ write  or
-print’  Mere  speaking  was  only praemunire  (4  Ann  cap.  8 ; and  6 Ann.  cap  7).  Both  offences  are dealt  with  m Hawkins’  chapter on  high  treason,  § 85.
+print’  Mere  speaking  was  only praemunire  (4  Ann  cap.  8 ; and  6
+Ann.  cap  7).  Both  offences  are dealt  with  m Hawkins’  chapter on  high  treason,  § 85.
 
 ® 7 Ann  cap  21,  § 3.
 
@@ -2244,7 +2340,9 @@ and  corrupts  his  blood,  so  that  his  children  cannot succeed.
 Besides  these  there  are  other  offences  against  the  crown which  do  not  subject  to  the  pains  of  high  treason,  but  to those  of  felony'.  First,  the  making  of  coin  below  the standard^  and  the  exportation  of  com'’.  From  the  notion that  opulence  consists  in  money,  the  parliament  resolved  that everjr  one  might  have  bulhon  coined  without  any  expense of  mintage  ‘.  Thus  coined  money  was  never  below  the value  of  bullion,  and  therefore  there  was  a temptation to  melt  it  down.  This  occasioned  the  act  declaring  this practice  felony®.  Secondly,  any  attempt  to  increase  the  coin, as  by  the  philosopher’s  stone,  was  made  felony  ®.  Thirdlj'^, destroying  the  king’s  armour  is  also  felony'.  Fourthlj^, any  attempt  against  the  king’s  officers  is  also  felony  ®,  and m general  whatever  is  felony  against  another  person  is felony  against  the  king.  If  his  pocket  were  picked  it would  be  felony  against  him,  as  it  is  against  any  private gentleman,  but  the  former  offences  are  committed  against him  as  king.  There  are  some  other  small  offences  which may  be  done  to  the  king  which  do  not  amount  to  felony, but  incur  what  is  called  a praemunire.  This  is  necessary to  explain.  In  the  reigns  of  King  John  and  Henry  III,
 
 * Hawkins,  P,  C bk.  1 ch.  xviu
-^ 7 Ann  cap  25 “ An  erroneous  inference  from an  incorrect  statement  111  Hawkins, P C.  bk.  1 ch  xviii  § 2 Though  still  prohibited,  exportation had  not  been  felony  since
+^ 7 Ann  cap  25
+“ An  erroneous  inference  from an  incorrect  statement  111  Hawkins, P C.  bk.  1 ch  xviii  § 2
+Though  still  prohibited,  exportation had  not  been  felony  since
 1573.  See  Hale,  Histoty  of  ihe
 Pleas  of  the  Crown,  1736,  vol.  1 pp.
 654-656
@@ -2253,19 +2351,22 @@ Pleas  of  the  Crown,  1736,  vol.  1 pp.
 
 ‘ By  15  Car  II  cap  7,  exportation of  foreign  bullion  was  permitted English  coin  was  then melted  down  into  ino'ots  re-
 
-sembling Spanish  ingots.  This practice  was  forbidden  undei  a penalty  of  ;£50o,  by  6 & 7 Will III  cap.  17,  which  IS  probably the  act  referred  to.  It  does  not declare  the  practice  felony, but  It  is  included  m Hawkins’ chapter  on  ‘ Felonies  against the  King,'  P.  C.  bk.  1.  ch.  xvm. §§  1-3
+sembling Spanish  ingots.  This practice  was  forbidden  undei  a penalty  of  ;£50o,  by  6 & 7 Will
+III  cap.  17,  which  IS  probably the  act  referred  to.  It  does  not declare  the  practice  felony, but  It  is  included  m Hawkins’ chapter  on  ‘ Felonies  against the  King,'  P.  C.  bk.  1.  ch.  xvm. §§  1-3
 
 ® 5 Hen.  IV  c 4 ; repealed however  by  i W.  & M cap  30.
 
 ’ 31  Ehz  cap  4
 
-" 3 Hen  VII  cap.  14,  and  9 Ann.  cap.  16,
+" 3 Hen  VII  cap.  14,  and  9
+Ann.  cap.  16,
 
 6o
 
 PART  I : JUSTICE
 
-England  was  entirely  under  the  dominion  of  the  Pope,  His legate  brought  over  bulls,  and  raised  contributions  as  he pleased,  and  long  before  the  Reformation  it  was  necessar3r to  defend  the  king’s  liberty  against  the  Pope  The  king sometimes  appointed  one  to  a benefice,  and  the  Pope another,  and  the  Pope’s  candidate  was  often  preferred, A law  was  therefore  made  forbidding  any  bull  to  be  brought from  Rome,  or  any  appeal  to  be  carried  thither,  and  subjecting every  person  who  refused  to  ordain  the  king’s presentee,  to  the  penalties  of  pmemiinire  regent,  i,  e,  to fortify  the  king  against  the  Pope^,  the  penalty  was forfeiture  of  goods  and  outlawry.  After  Henry  VIII  was declared  head  of  the  Church  bj^  the  Pope,  it  was  made a praemunire  to  attack  the  king’s  prerogative  with  regard to  ecclesiastical  matters  -
+England  was  entirely  under  the  dominion  of  the  Pope,  His legate  brought  over  bulls,  and  raised  contributions  as  he pleased,  and  long  before  the  Reformation  it  was  necessar3r to  defend  the  king’s  liberty  against  the  Pope  The  king sometimes  appointed  one  to  a benefice,  and  the  Pope another,  and  the  Pope’s  candidate  was  often  preferred,
+A law  was  therefore  made  forbidding  any  bull  to  be  brought from  Rome,  or  any  appeal  to  be  carried  thither,  and  subjecting every  person  who  refused  to  ordain  the  king’s presentee,  to  the  penalties  of  pmemiinire  regent,  i,  e,  to fortify  the  king  against  the  Pope^,  the  penalty  was forfeiture  of  goods  and  outlawry.  After  Henry  VIII  was declared  head  of  the  Church  bj^  the  Pope,  it  was  made a praemunire  to  attack  the  king’s  prerogative  with  regard to  ecclesiastical  matters  -
 
 Beside  these  there  are  other  offences  called  misprisions of  treason,  and  are  either  positive  or  negative  Positive  ’ misprision  of  treason  is  the  not  revealing  an  attempt against  the  king’s  person,  his  oldest  daughter,  or  the
 
@@ -2277,9 +2378,11 @@ PUBLIC  JURISPRUDENCE
 
 heir  of  the  kingdom.  In  like  manner  it  is  felony  if  you do  not  reveal  any  notice  you  receive  of  conspiracies  and rebellions.  Negative  ’ misprision  is  the  counterfeiting  of foreign  com  current  in  the  kingdom,  such  as  Portuguese gold,  but  it  IS  not  felony  to  counterfeit  French  or  Dutch money,  because  they  are  not  current  here  “.
 
-In  the  last  place  there  are  offences  against  the  king called  contempts,  which  are  fourfold  ®.  First,  contempt  of the  king’s  court  or  palaces  A riot  committed  in  any  of these  IS  a great  indignity  offered  to  the  sovereign.  Riots in  courts  of  justice  are  also  severely  punished,  because there  persons  are  often  provoked,  and  if  the  law  were not  strict  they  would  disturb  the  court  Secondl}’^,  contempt of  the  king’s  prerogative,  such  as  disobeying  the king  when  lawfully  called,  going  out  of  the  kingdom,  when in  office,  without  his  leave,  refusing  to  come  after  a summons  under  the  privy  seal,  accepting  a pension  from a foreign  prince  without  the  king’s  permission®,  even  in a man  of  letters  Thirdly,  contempt  of  the  king’s  person and  government  (of  which  many  are  guilt)'),  as  by  saying he  IS  indolent  or  cowardly,  that  he  has  broken  the  coronation oath,  or  to  speak  disrespectfully  of  his  ministers These  are  never  regarded  at  present,  because  the  government is  so  well  established  that  writing  and  speaking cannot  affect  it  Fourthly,  contempt  of  the  king’s  title, by  denying  it,  or  preferring  the  Pretender’s  to  it,  by drinking  the  Pretender’s  health,  or  refusing  the  oath  of allegiance  and  abjuration’,  all  these  subject  to  imprison-
+In  the  last  place  there  are  offences  against  the  king called  contempts,  which  are  fourfold  ®.  First,  contempt  of the  king’s  court  or  palaces  A riot  committed  in  any  of these  IS  a great  indignity  offered  to  the  sovereign.  Riots in  courts  of  justice  are  also  severely  punished,  because there  persons  are  often  provoked,  and  if  the  law  were not  strict  they  would  disturb  the  court  Secondl}’^,  contempt of  the  king’s  prerogative,  such  as  disobeying  the king  when  lawfully  called,  going  out  of  the  kingdom,  when in  office,  without  his  leave,  refusing  to  come  after  a summons  under  the  privy  seal,  accepting  a pension  from a foreign  prince  without  the  king’s  permission®,  even  in a man  of  letters  Thirdly,  contempt  of  the  king’s  person and  government  (of  which  many  are  guilt)'),  as  by  saying he  IS  indolent  or  cowardly,  that  he  has  broken  the  coronation oath,  or  to  speak  disrespectfully  of  his  ministers
+These  are  never  regarded  at  present,  because  the  government is  so  well  established  that  writing  and  speaking cannot  affect  it  Fourthly,  contempt  of  the  king’s  title, by  denying  it,  or  preferring  the  Pretender’s  to  it,  by drinking  the  Pretender’s  health,  or  refusing  the  oath  of allegiance  and  abjuration’,  all  these  subject  to  imprison-
 
-^ A mistake  for  ‘positive’ Hawkins,  P C.  bk  i ch  xx § 7-
+^ A mistake  for  ‘positive’
+Hawkins,  P C.  bk  i ch  xx § 7-
 
 * This  IS  altogether  erroneous.
 Under  i Mar  sess  2 cap  6,  it was  high  treason  to  forge  any foreign  coin  current  by  consent of  the  Clown  , and  under  14  Ehz cap.  It  was  misprision  of  treason
@@ -2301,7 +2404,9 @@ Having  considered  the  offences  of  the  subject  against the  sovereign,  we
 
 [§  15  Of  Citizenships
 
-The  laws  of  different  countries  vary  much  with  regard to  those  to  whom  the  right  of  citizenship  belongs.  In  most of  the  Swiss  republics  nothing  gives  the  right  of  citizenship, but  to  be  born  of  a citizen.  In  Rome  a family  might be  peregrina  for  four  or  five  generations.  At  Athens  no man  was  a citizen  unless  both  father  and  mother  were Athenians.  It  is  to  be  observed  that  the  Athenians  were particularly  sparing  in  giving  the  right  of  citizenship, because  it  entitled  them  to  very  great  privileges.  Even kings  were  denied  that  honour;  all  they  did  when  they wanted  to  bestow  a favour  on  a neighbouring  king  was to  free  him  from  taxes  on  imports  This  they  did  to Amyntas,  father  of  Philip,  king  of  Macedon.  As  aliens paid  higher  duties  than  natives,  it  was  no  small  privilege to  have  these  removed.  After  the  defeat  of  the  Persians their  forces  amounted  to  25,000  men : their  country  was well  cultivated  : many  cities  in  Asia  paid  them  tribute.  In consequence  of  this  the  people  were  entitled  to  attendance on  the  court  of  justice,  to  have  their  children  educated  at the  public  expense,  to  have  certain  distributions  of  money among  them,  with  many  other  emoluments.  If  the  number of  citizens  increased,  these  privileges  would  not  be  so valuable,  and  therefore  they  were  very  jealous  of  it  As whoever  comes  into  a parish  in  England  must  give a bond  not  to  be  burdensome  to  it*,  so  [m]  all  little
+The  laws  of  different  countries  vary  much  with  regard to  those  to  whom  the  right  of  citizenship  belongs.  In  most of  the  Swiss  republics  nothing  gives  the  right  of  citizenship, but  to  be  born  of  a citizen.  In  Rome  a family  might be  peregrina  for  four  or  five  generations.  At  Athens  no man  was  a citizen  unless  both  father  and  mother  were
+Athenians.  It  is  to  be  observed  that  the  Athenians  were particularly  sparing  in  giving  the  right  of  citizenship, because  it  entitled  them  to  very  great  privileges.  Even kings  were  denied  that  honour;  all  they  did  when  they wanted  to  bestow  a favour  on  a neighbouring  king  was to  free  him  from  taxes  on  imports  This  they  did  to
+Amyntas,  father  of  Philip,  king  of  Macedon.  As  aliens paid  higher  duties  than  natives,  it  was  no  small  privilege to  have  these  removed.  After  the  defeat  of  the  Persians their  forces  amounted  to  25,000  men : their  country  was well  cultivated  : many  cities  in  Asia  paid  them  tribute.  In consequence  of  this  the  people  were  entitled  to  attendance on  the  court  of  justice,  to  have  their  children  educated  at the  public  expense,  to  have  certain  distributions  of  money among  them,  with  many  other  emoluments.  If  the  number of  citizens  increased,  these  privileges  would  not  be  so valuable,  and  therefore  they  were  very  jealous  of  it  As whoever  comes  into  a parish  in  England  must  give a bond  not  to  be  burdensome  to  it*,  so  [m]  all  little
 
 ’ Either  ‘ sufficient  security  ’ (13  was  last  legally  settled  (8  & g W. & 14  Car  II  cap  12)  or  a cer-  III  cap  30),  W of  N.hk.i.ch. tiiicate  from  the  parish  where  he  vol  1.  pp  146, 147
 
@@ -2309,7 +2414,8 @@ PUBLIC  JURISPRUDENCE
 
 63
 
-republics  where  the  number  of  freemen  afe  small  and election  m the  hands  of  a few,  citizenship  is  of  great  importance, but  in  a large  city  such  as  Rome  it  was  a very small  compliment,  and  accordingly  they  made  whole provinces  citizens  at  once.  In  Britain  one  born  within the  kingdom  is  under  the  protection  of  the  laws,  can purchase  lands,  and  if  of  the  established  religion,  can  be elected  to  any  office.  In  great  states^  the  place  of  birth makes  a citizen,  and  in  small  ones  the  being  born  of parents  who  are  citizens.  In  like  manner  the  incapacity of  being  a citizen  is  different  in  different  countries  By the  old  laws  of  Rome,  and  of  every  barbarous  nation,  the goods  of  every  person  who  came  within  their  territories were  confiscated,  and  he  himself  became  a slave  to  the first  person  who  happened  upon  him.  By  a law  of Pomponius,  if  he  came  from  a nation  at  peace  with  Rome, he  was  treated  as  the  law  prescribed In  barbarous countries  they  have  but  one  word  to  signify  a stranger and  an  enemy.  At  Rome  evei^'  stranger  was  hostis^,  as  they considered  all  nations  as  their  enemies,  and  the  person  who came  from  them  as  a spy  The  Litchfield  man  of  war  was shipwrecked  on  the  Emperor  of  Morocco’s  dominions, and  because  we  had  no  league  with  him,  the  whole  crew were  made  slaves.  Our  sovereign  so  far  complied  with
+republics  where  the  number  of  freemen  afe  small  and election  m the  hands  of  a few,  citizenship  is  of  great  importance, but  in  a large  city  such  as  Rome  it  was  a very small  compliment,  and  accordingly  they  made  whole provinces  citizens  at  once.  In  Britain  one  born  within the  kingdom  is  under  the  protection  of  the  laws,  can purchase  lands,  and  if  of  the  established  religion,  can  be elected  to  any  office.  In  great  states^  the  place  of  birth makes  a citizen,  and  in  small  ones  the  being  born  of parents  who  are  citizens.  In  like  manner  the  incapacity of  being  a citizen  is  different  in  different  countries  By the  old  laws  of  Rome,  and  of  every  barbarous  nation,  the goods  of  every  person  who  came  within  their  territories were  confiscated,  and  he  himself  became  a slave  to  the first  person  who  happened  upon  him.  By  a law  of
+Pomponius,  if  he  came  from  a nation  at  peace  with  Rome, he  was  treated  as  the  law  prescribed In  barbarous countries  they  have  but  one  word  to  signify  a stranger and  an  enemy.  At  Rome  evei^'  stranger  was  hostis^,  as  they considered  all  nations  as  their  enemies,  and  the  person  who came  from  them  as  a spy  The  Litchfield  man  of  war  was shipwrecked  on  the  Emperor  of  Morocco’s  dominions, and  because  we  had  no  league  with  him,  the  whole  crew were  made  slaves.  Our  sovereign  so  far  complied  with
 
 * MS  reads  ‘ estates  ’
 
@@ -2318,9 +2424,12 @@ amicitiam,  neque  hospitium,  neque foedus  amicitiae  causa  factum liabemus, 
 Pomponius  in  Digest  hb  xlix.
 tit  XV  5.  The  words  are  quoted m Grotius,  De  ture  belli  et  pacts,  Iib. ii.  cap  XV  § but  neither  Gro-
 
-tius nor  Cocceius  mention  Pomponius or  give  the  reference  to the  Digest  Montesquieu  (Esprit desloiSyhw  xxi  chap.  14)  however, m quoting  the  passage,  attributes It  to  Pomponius,  and  gives  the reference  as  ‘Leg  5,  § 2,  ff.  de capitivis’  which  may  account  for the  phrase  ‘ a law  of  Pomponius.’
+tius nor  Cocceius  mention  Pomponius or  give  the  reference  to the  Digest  Montesquieu  (Esprit desloiSyhw  xxi  chap.  14)  however, m quoting  the  passage,  attributes
+It  to  Pomponius,  and  gives  the reference  as  ‘Leg  5,  § 2,  ff.  de capitivis’  which  may  account  for the  phrase  ‘ a law  of  Pomponius.’
 
-’ ‘ Ipsa  vox  hostis  veten  Latio nihil  nisi  externum  sigmficabat  ’ Grotius,  De  ture  belli  et  pacts,  lib.  11. cap.  XV.  § 15.
+’ ‘ Ipsa  vox  hostis  veten  Latio nihil  nisi  externum  sigmficabat  ’
+Grotius,  De  ture  belli  et  pacts,  lib.  11.
+cap.  XV.  § 15.
 
 PART  I : JUSTICE
 
@@ -2331,11 +2440,15 @@ In  Britain  an  alien  cannot  purchase  nor  inherit  land property,  nor  mai
 
 In  Britain  the  manner  of  obtaining  citizenship  is  twofold First,  by  letters  of  denization,  which  is  a part  of  the  king’s prerogative.  Secondly,  by  a bill  of  naturalization,  which IS  an  act  of  parliament  By  the  former  an  alien  is  capacitated to  purchase  lands  and  to  transmit  them  to  posterity if  subjects  of  Great  Britain,  but  he  cannot  inherit,  because
 
-' The  Litchfield  was  wrecked on  39  Nov  1758,  and  the  crew were  ransomed  for  225,000  hard dollars  in  April  1760  See  Gentleman's  Magasme,  1760,  pp  200, 391 , and  1761,  pp  359  63 “ I e the  nations  mentioned  a few  lines  higher  up
+' The  Litchfield  was  wrecked on  39  Nov  1758,  and  the  crew were  ransomed  for  225,000  hard dollars  in  April  1760  See  Gentleman's  Magasme,  1760,  pp  200, 391 , and  1761,  pp  359  63
+“ I e the  nations  mentioned  a few  lines  higher  up
 * The  judges  decided  that  a
-merchant  might  hold  a lease  of a house  Coke,  Li/Z/c/ok,  2 b The ‘particuIarstatute’issaHen  VIII c 16,  which  prohibits  a ‘ tradesman ’ (i  e , as  usual  in  Adam Smith  an  artificer  or  handirraft<5-
+merchant  might  hold  a lease  of a house  Coke,  Li/Z/c/ok,  2 b The
+‘particuIarstatute’issaHen  VIII c 16,  which  prohibits  a ‘ tradesman ’ (i  e , as  usual  in  Adam
+Smith  an  artificer  or  handirraft<5-
 
-manj  from  holding  a lease  of  a house  The ‘whimsical  principle’ IS  enunciated  m the  preamble, which  denounces  the  ‘infinite number  ol  strangers  and  aliens  of foreign  countries  and  nations which  daily  do  increase  and multiply  within  his  grace’s  realm and  dominions  in  excessive  numbeis,  to  the  great  detriment, hindrance,  loss  and  impoverishment of  his  grace’s  natural  true lieges  and  subjects  of  this  his realm,  and  to  the  great  decay  of the  <!"mc  ’
+manj  from  holding  a lease  of  a house  The ‘whimsical  principle’
+IS  enunciated  m the  preamble, which  denounces  the  ‘infinite number  ol  strangers  and  aliens  of foreign  countries  and  nations which  daily  do  increase  and multiply  within  his  grace’s  realm and  dominions  in  excessive  numbeis,  to  the  great  detriment, hindrance,  loss  and  impoverishment of  his  grace’s  natural  true lieges  and  subjects  of  this  his realm,  and  to  the  great  decay  of the  <!"mc  ’
 
 PUBLIC  JURISPRUDENCE
 
@@ -2344,11 +2457,17 @@ PUBLIC  JURISPRUDENCE
 as  the  king  is  heir  of  aliens  he  may  transfer  his  own right,  but  cannot  take  away  the  right  of  the  person  who ought  to  succeed.  A denizen  alien  may  inherit  an  estate bequeathed  to  him,  but  to  be  capable  of  inheriting  in  all respects,  an  act  of  naturalization  is  necessary,  by  which he  has  a right  to  all  the  privileges  of  a freeborn  subject.
 When  king  William  came  to  the  throne,  naturalized  aliens were  made  peers.  As  many  Dutch  families  came  over with  him,  it  was  natural  to  suppose  that  he  would  favour them  with  every  privilege.  The  English,  offended  at  this partiality,  made  an  act  declaring  that  there  should  be  no act  of  parliament  for  the  future  by  which  they  should be  allowed  such  emoluments  As  in  most  countries they  are  [not]  allowed  the  right  of  transmitting  lands,  it was  [un]  necessary  that  they  should  have  an  action  for It.  Neither  in  England  nor  m Germany  are  aliens allowed  to  make  a will*.  In  Saxony  there  was  made a very  equitable  law  that  aliens  from  countries  where they  were  allowed  no  privileges,  should  be  allowed
 
-‘ The  act,  which  has  been already  somewhat  obscurely  referred to  on  p.  13  above,  is I Geo  I cap  4.  which  provides that  ‘ no  person  shall  hereafter  be naturalised  unless  in  the  bill exhibited  for  that  purpose  there be  a clause  or  particular  words inserted  to  declare  that  such  person shall  not  thereby  be  enabled to  be  of  the  privy  council,  or  a member  of  either  house  of  parhament,  or  to  take  any  office  or place  of  trust  either  civil  or  military, or  to  have  any  grant  of lands,  tenements,  or  hereditaments from  the  crown  to  himself or  to  any  other  person  in  trust tor  him , and  that  no  billofnaturalic”tion  sh'’!!  hercftpr  he  received
+‘ The  act,  which  has  been already  somewhat  obscurely  referred to  on  p.  13  above,  is
+I Geo  I cap  4.  which  provides that  ‘ no  person  shall  hereafter  be naturalised  unless  in  the  bill exhibited  for  that  purpose  there be  a clause  or  particular  words inserted  to  declare  that  such  person shall  not  thereby  be  enabled to  be  of  the  privy  council,  or  a member  of  either  house  of  parhament,  or  to  take  any  office  or place  of  trust  either  civil  or  military, or  to  have  any  grant  of lands,  tenements,  or  hereditaments from  the  crown  to  himself or  to  any  other  person  in  trust tor  him , and  that  no  billofnaturalic”tion  sh'’!!  hercftpr  he  received
 
-in  either  house  of  parliament, unless  such  clause  or  words be  first  inserted  or  contained therein  ’ The  provision  was often  repealed  by  special  act (see  Hargrave’s  Coke  upon  Littleton, 1788,  p 129  a,  note)
+in  either  house  of  parliament, unless  such  clause  or  words be  first  inserted  or  contained therein  ’ The  provision  was often  repealed  by  special  act
+(see  Hargrave’s  Coke  upon  Littleton, 1788,  p 129  a,  note)
 
-“ A mistake  as  regards  alien friends  in  England  (see  Blackstone,  Ctw«H«ite«es,vol.i  p 372) Matthew  Bacon  m his  New Abridgement  of  the  Law,  1736, which  Adam  Smith  possibly followed  in  this  account  of  aliens, says  nothing  about  the  matter, s v ‘aliens.’  As  to  Germany, Vattel,  Droit  des  gens,  1758,  liv.  ii. ch  VIII  ^ 1 12,  does  not  clearly decide  the  point.
+“ A mistake  as  regards  alien friends  in  England  (see  Blackstone,  Ctw«H«ite«es,vol.i  p 372)
+Matthew  Bacon  m his  New
+Abridgement  of  the  Law,  1736, which  Adam  Smith  possibly followed  in  this  account  of  aliens, says  nothing  about  the  matter, s v ‘aliens.’  As  to  Germany,
+Vattel,  Droit  des  gens,  1758,  liv.  ii.
+ch  VIII  ^ 1 12,  does  not  clearly decide  the  point.
 
 66
 
@@ -2412,13 +2531,15 @@ rae  et  «entmm,  hb  viii.  cap.  v.  § 9 ;
 
 PART  i:  JUSTICE
 
-the  dominions  have  been  given  to  the  kingf* s children  as a portion  without  any  complaint ; when  Florida  was  put into  our  hands,  they  never  made  any  opposition.  The King  of  Spain  and  Czar  of  Moscovy  can  even  alter  the succession  as  they  please  This  was  in  general  the  case in  all  feudal  jurisdictions,  they  were  divisible^  at  the pleasure  of  the  lord.  It  was  but  lately  that  the  right  of pnmogemture  took  place  in  the  principalities  of  Germany.
+the  dominions  have  been  given  to  the  kingf* s children  as a portion  without  any  complaint ; when  Florida  was  put into  our  hands,  they  never  made  any  opposition.  The
+King  of  Spain  and  Czar  of  Moscovy  can  even  alter  the succession  as  they  please  This  was  in  general  the  case in  all  feudal  jurisdictions,  they  were  divisible^  at  the pleasure  of  the  lord.  It  was  but  lately  that  the  right  of pnmogemture  took  place  in  the  principalities  of  Germany.
 It  is  alleged  that  the  King  of  France  cannot  alter  the  Salic law,  by  which  daughters  cannot  succeed  to  the  crown.
 This  law  was  owing  to  the  power  of  the  princes  of the  blood,  who  would  not  allow  the  succession  to  go past  themselves.  But  if  France  had  been  as  destitute  of nobility  as  Britain  was  at  the  accession  of  the  present family,  the  Salic  law  might  have  been  altered  as  easily  as any  other  law.
 
 It  is  hard  to  determine  what  a monarch  may  or  may not  do.  But  when  the  summa  potestas  is  divided  as  it is  in  Britain,  if  the  king  do  anything  which  ought  to  be consented  to  b}'^  the  parliament,  without  their  permission, they  have  a right  to  oppose  him.  The  nature  of  a parliamentary right  supposes  that  it  may  be  defended  by  force, else  It  is  no  right  at  all.  If  the  king  impose  taxes  or continue  them  after  the  time  is  expired,  he  is  guilty  of breach  of  privilege.  James  II  attempted  some  impositions of  this  sort  upon  importation.  In  the  petition  of  right  ® it IS  expressly  appointed  that  the  taxes  shall  not  continue a moment  after  the  time  determined  by  act  of  parliament.
 
-When  the  parliament  saw  the  crown  going  to  James  II, who  was  a Roman  Catholic,  they  appointed  two  tests,  to wit,  an  abjuration  of  the  Pope  and  the  oath  of  supremacy, and  that  every  person  within  three  months  after  his acceptance  of  any  office  should  take  the  sacrament  after the  form  prescribed  by  the  Church  of  England.  King James  employed  Roman  Catholics  both  in  the  army  and ^ See  below,  p ii8.  * A slip  for  ‘ Bill  of  Rip-hts.’
+When  the  parliament  saw  the  crown  going  to  James  II, who  was  a Roman  Catholic,  they  appointed  two  tests,  to wit,  an  abjuration  of  the  Pope  and  the  oath  of  supremacy, and  that  every  person  within  three  months  after  his acceptance  of  any  office  should  take  the  sacrament  after the  form  prescribed  by  the  Church  of  England.  King
+James  employed  Roman  Catholics  both  in  the  army  and ^ See  below,  p ii8.  * A slip  for  ‘ Bill  of  Rip-hts.’
 
 l^UBLIC  JURISPRUDENCE
 
@@ -2443,7 +2564,8 @@ As  ecclesiastics  and  laymen  are  two  grand  divisions  of men  in  a state,
 
 {§  I . Husband  and  Wife^
 
-We  come  now  to  consider  man  as  a member  of  a family, and  in  doing  this  we  must  consider  the  threefold  relation which  subsists  in  a family  These,  to  wit,  between husband  and  wife,  parent  and  child,  master  and  servant  ^ First  of  these  we  shall  consider  husband  and  wife.  In every  species  of  animals  the  connexion  between  the  sexes is  just  as  much  as  is  necessary  for  the  propagation  and support  of  the  species.  Quadrupeds,  whenever  the  female impregnates,  have  no  farther  desire  for  each  other;  the support  of  the  young  is  no  burden  to  the  female,  and  there is  no  occasion  for  the  assistance  of  the  male  Among birds  some  such  thing  as  marriage  seems  to  take  place, they  continue  the  objects  of  desire  to  each  other,  their connexion  remains  for  a considerable  time,  and  they  jointly support  the  young ; but  whenever  the  young  can  shift  for themselves  all  further  inclination  ceases  In  the  human species  women  by  their  milk  are  not  capable  of  providing long  for  their  children.  The  assistance  of  the  husband  is therefore  necessary  for  their  sustenance,  and  this  ought  to make  marriage  perpetual  In  countries,  however,  where Christianity  is  not  established,  the  husband  possesses  an
+We  come  now  to  consider  man  as  a member  of  a family, and  in  doing  this  we  must  consider  the  threefold  relation which  subsists  in  a family  These,  to  wit,  between husband  and  wife,  parent  and  child,  master  and  servant  ^ First  of  these  we  shall  consider  husband  and  wife.  In every  species  of  animals  the  connexion  between  the  sexes is  just  as  much  as  is  necessary  for  the  propagation  and support  of  the  species.  Quadrupeds,  whenever  the  female impregnates,  have  no  farther  desire  for  each  other;  the support  of  the  young  is  no  burden  to  the  female,  and  there is  no  occasion  for  the  assistance  of  the  male  Among birds  some  such  thing  as  marriage  seems  to  take  place, they  continue  the  objects  of  desire  to  each  other,  their connexion  remains  for  a considerable  time,  and  they  jointly support  the  young ; but  whenever  the  young  can  shift  for themselves  all  further  inclination  ceases  In  the  human species  women  by  their  milk  are  not  capable  of  providing long  for  their  children.  The  assistance  of  the  husband  is therefore  necessary  for  their  sustenance,  and  this  ought  to make  marriage  perpetual  In  countries,  however,  where
+Christianity  is  not  established,  the  husband  possesses  an
 
 ' Hutcheson,  System  of  Moral  ’ Hutcheson,  Introductton  to Philosophy,  vol  ii  p.  149.  Moral  Philosophy,  p.  257  ; System
 
@@ -2472,7 +2594,9 @@ DOMESTIC  LAW
 guardian,  pattern  and  protector.  These  are  the  proper filial  sentiments.  The  father’s  idea  of  a son  is  of  one  that depends  upon  him,  and  was  bred  up  in  his  house  or  at  his expense,  by  which  connexion  there  should  grow  up  an aflFection  towards  him ; but  a spurious  offspring  is  disagreeable from  the  resentment  that  arises  against  the mother’s  infidelity.
 
 In  those  countries  where  the  manners  of  the  people  are rude  and  uncultivated,  there  is  no  such  thing  as  jealousy, every  child  that  is  born  is  considered  as  their  own.  The foundation  of  jealousy  is  that  delicacy  which  attends  the sentiment  of  love,  and  it  is  more  or  less  in  different countries,  in  proportion  to  the  rudeness  of  their  manners.
-In  general,  wherever  there  is  little  regard  paid  to  the  sex, infidelity  is  little  regarded,  and  there  will  be  the  greatest looseness  of  manners.  Agreeable  to  this  we  find  that Menelaus  expressed  his  resentment  against  Paris,  not against  Helen,  and  this  not  for  debauching  her,  but  for carrying  her  away.  In  the  Odyssey  she  talks  before  her husband  of  that  action  without  reserve.  In  Sparta  it  was common  for  them  to  borrow  and  lend  their  wives.  When manners  became  more  refined,  jealousy  began,  and  rose  at length  to  such  a height  that  wives  were  shut  up,  as  they are  among  the  Turks  at  this  day.  As  mankind  became more  refined,  the  same  fondness  which  made  them  shut  up women  made  them  allow  them  liberties.  In  the  latter  ages of  Greece  women  were  allowed  to  go  anywhere.  This same  fondness,  carried  to  a high  degree,  gives  as  great a licence  as  when  infidelity  was  disregarded.  In  no barbarous  country  is  there  more  licentiousness  than  in France.  Thus  we  may  observe  the  prejudice  of  manners, with  respect  to  women,  in  the  different  periods  of  society.
+In  general,  wherever  there  is  little  regard  paid  to  the  sex, infidelity  is  little  regarded,  and  there  will  be  the  greatest looseness  of  manners.  Agreeable  to  this  we  find  that
+Menelaus  expressed  his  resentment  against  Paris,  not against  Helen,  and  this  not  for  debauching  her,  but  for carrying  her  away.  In  the  Odyssey  she  talks  before  her husband  of  that  action  without  reserve.  In  Sparta  it  was common  for  them  to  borrow  and  lend  their  wives.  When manners  became  more  refined,  jealousy  began,  and  rose  at length  to  such  a height  that  wives  were  shut  up,  as  they are  among  the  Turks  at  this  day.  As  mankind  became more  refined,  the  same  fondness  which  made  them  shut  up women  made  them  allow  them  liberties.  In  the  latter  ages of  Greece  women  were  allowed  to  go  anywhere.  This same  fondness,  carried  to  a high  degree,  gives  as  great a licence  as  when  infidelity  was  disregarded.  In  no barbarous  country  is  there  more  licentiousness  than  in
+France.  Thus  we  may  observe  the  prejudice  of  manners, with  respect  to  women,  in  the  different  periods  of  society.
 
 Though  there  was  little  or  no  regard  paid  to  women  in the  first  state  of  society  as  objects  of  pleasure,  yet  there never  was  more  regard  paid  them  as  .^rafioq^l  creatures.
 In  North  America  the  women  are  consulted  ccx^rning  the
@@ -2481,7 +2605,8 @@ PART  I : JUSTICE
 
 76
 
-carrying  on  of  war,  and  in  every  important  undertaking The  respect  paid  to  women  m modern  times  is  very  small ; they  are  only  put  to  no  trouble  for  spoiling  of  their  beauty, A man  will  not  exempt  his  friend  from  a laborious  piece  of business,  but  he  will  spare  his  mistress  When  the  infidelity of  the  wife  is  considered  as  an  injury  to  the  husband, it  IS  necessary  that  unmarried  women  should  be  laid  under restraints,  that  when  married  they  may  be  accustomed  to them.  Hence  the  origin  of  punishment  for  fornication.
+carrying  on  of  war,  and  in  every  important  undertaking
+The  respect  paid  to  women  m modern  times  is  very  small ; they  are  only  put  to  no  trouble  for  spoiling  of  their  beauty, A man  will  not  exempt  his  friend  from  a laborious  piece  of business,  but  he  will  spare  his  mistress  When  the  infidelity of  the  wife  is  considered  as  an  injury  to  the  husband, it  IS  necessary  that  unmarried  women  should  be  laid  under restraints,  that  when  married  they  may  be  accustomed  to them.  Hence  the  origin  of  punishment  for  fornication.
 
 We  come  now  to  consider  how  this  union  is  begun.  As the  duty  after  marriage  is  quite  different  from  what  it  was before,  it  is  necessary  that  there  should  be  some  ceremony at  the  commencement  of  it.  This  differs  in  different countries,  but  in  general  is  connected  with  religion,  as  it is  supposed  to  make  the  greatest  impression.  In  the infancy  of  society,  though  marriage  seemed  intended  to  be perpetual,  yet  the  husband  had  an  unlimited  power  of divorce,  though  it  was  reckoned  indecent  to  exercise  it unless  for  an  enormous  crime.  The  reason  was  that  the government  durst  intermeddle  little  with  private  affairs, and  far  less  with  matters  in  private  families.  For  the security  of  government  they  endeavoured  by  all  means  to strengthen  the  power  of  the  husband  and  make  him  as absolute  as  possible.  In  ancient  Rome  the  husband  was sovereign  lord  of  life  and  death  in  all  matters  belonging to  his  own  family
 
@@ -2507,15 +2632,21 @@ This  form  of  marriage  is  pretty  similar  to  the  present, with  this  mat
 
 * ‘ Deductio  domi ' should  be
 
-‘ deductio  m domum  ’ This  was an  incident  of  all  kinds  of  marriage. The  ‘ new  kind  of  marriage ’ IS  thus  described  by Heineccms : ‘ Si  itaque  uxor
+‘ deductio  m domum  ’ This  was an  incident  of  all  kinds  of  marriage. The  ‘ new  kind  of  marriage ’ IS  thus  described  by
+Heineccms : ‘ Si  itaque  uxor
 
-nollet  in  manuni  convenire . instrumentaquidemdotalia  conficiebantur,  et  domum  deducebatur, sed  dabat  ilia  operam  ut  saltim ires  noctes  a maiito  abesset’ Anhq  Rom  bb.  i tit  x § 14.
+nollet  in  manuni  convenire . instrumentaquidemdotalia  conficiebantur,  et  domum  deducebatur, sed  dabat  ilia  operam  ut  saltim ires  noctes  a maiito  abesset’
+Anhq  Rom  bb.  i tit  x § 14.
 
 * Perhaps  a rash  inference
 
-from  Heineccms'  statement, ‘ Contracto  sine  uno  horum rituuin  matnmonio,  uxor  non conveniebat  in  manum  mariti, neque  adeo  hebat  materfamilias, sed  matrona  ’ Antiq.  Rom  lib  1 tit.  X § 14
+from  Heineccms'  statement,
+‘ Contracto  sine  uno  horum rituuin  matnmonio,  uxor  non conveniebat  in  manum  mariti, neque  adeo  hebat  materfamilias, sed  matrona  ’ Antiq.  Rom  lib  1 tit.  X § 14
 
-’ ‘ Nobiles  feminae  non  consulum  numero  sed  maritorum annos  sues  computant’  Seneca, De  bmef  lib  111  cap  xvi,  quoted  m Heineccms,  Aniiq  Rom.  hb.  1. adp  §46
+’ ‘ Nobiles  feminae  non  consulum  numero  sed  maritorum annos  sues  computant’  Seneca,
+De  bmef  lib  111  cap  xvi,  quoted  m
+Heineccms,  Aniiq  Rom.  hb.  1.
+adp  §46
 
 PART  l:  JUSTICE
 
@@ -2526,8 +2657,10 @@ that,  after  the  establishment  of  Christianity,  the  power  of divorce  was
 As  in  general  only  flagrant  crimes  were  taken  notice  of by  the  civil  court,  small  ones  went  into  the  hands  of  the ecclesiastics,  and  that  first  gave  occasion  to  their  great power.  When  the  civil  court  gave  no  redress  for  breach of  contract,  the  ecclesiastics  punished  the  offender  for perjury,  and  when  any  difference  happened  betwixt  man and  wife,  they  made  them  suffer  penance  for  it.  Afterwards the  power  of  divorce  was  taken  away  unless  for  adultery, and  when  the  one  was  afraid  of  bodily  harm  from  the  other.
 E\’en  this  last  was  not  a perfect  divorce,  for  neither  of  the parties  was  allowed  to  marry  again,  but  only  a separation a inensa  et  toro.
 
-The  causes  of  a perfect  divorce,  after  which  they  were allowed  to  marry  again,  were  these  three.  First,  if  they were  within  the  degrees  of  consanguinity,  the  marriage was  made  null  unless  they  had  a dispensation  from  the Pope.  Secondly,  precontract  with  any  other  woman.
-Thirdly,  frigidity  in  a man,  and  incapacity  in  a woman The  ecclesiastics  brought  in  other  alterations  besides these  with  regard  to  marriage.  It  is  to  be  observed  that the  laws  made  by  men  are  not  altogether  favourable  to women.  They  considered  the  infidelity  of  the  husband and  wife  were  equally  punished,  he  had  no  more  power  to divorce  than  she  Adultery,  saevtha,  and  metus  were  considered as  causes  of  separation,  but  not  of  divorce.
+The  causes  of  a perfect  divorce,  after  which  they  were allowed  to  marry  again,  were  these  three.  First,  if  they were  within  the  degrees  of  consanguinity,  the  marriage was  made  null  unless  they  had  a dispensation  from  the
+Pope.  Secondly,  precontract  with  any  other  woman.
+Thirdly,  frigidity  in  a man,  and  incapacity  in  a woman
+The  ecclesiastics  brought  in  other  alterations  besides these  with  regard  to  marriage.  It  is  to  be  observed  that the  laws  made  by  men  are  not  altogether  favourable  to women.  They  considered  the  infidelity  of  the  husband and  wife  were  equally  punished,  he  had  no  more  power  to divorce  than  she  Adultery,  saevtha,  and  metus  were  considered as  causes  of  separation,  but  not  of  divorce.
 
 * The  text  appears  to  be  altogetherunfavourabletowomen
 corrupt.  It  should  perhaps  read,  They  considered  the  infidelity  of ‘ U IS  to  be  observed  that  the  the  husband  and  wife  were  to laws  made  by  clerfwmen  are  not  be  equally  punished ; he  had  no
@@ -2572,7 +2705,9 @@ DOMESTIC  LAW
 only  among  four  or  five  Where  polygamy  takes  place there  must  both  be  a jealousy  of  love  and  a jealousy  of interest,  and  consequently  a want  of  tranquillity  It  may be  said  that  in  the  seraglios  of  the  Eastern  monarchs  there IS  the  greatest  peace,  but  this  is  owing  to  the  most imperious  discipline : when  rebels  are  subdued  their humility  is  remarkable  In  Africa  we  find  the  most horrid  disorders,  their  discipline  not  being  severe  enough It  is  the  greatest  misery  to  the  women  that  they  are  entirely shut  up  and  can  enjoy  no  company  but  that  of  the eunuchs,  which  thej'^  detest
 
 The  man  too  who  has  the  seraglio  is  by  no  means  happy, though  apparently'  so  He  too  must  be  jealous,  and  on account  of  the  inequality  betwixt  him  and  them  he  can have  no  entertainment  at  his  own  house,  no  opportunity of  social  improvements ; you  must  never  mention  his  wife to  a Turk,  she  can  never  be  seen  bj'  men,  not  even  by  her physician,  as  Tournefort  tells  us This  gravity  and reserve  of  the  husband  must  have  a bad  effect  upon  the manners  of  the  country.  As  the  men  have  no  trust  nor dependence  upon  each  other,  they  cannot  form  into parties,  and  therefore  the  government  must  always  be arbitrary,  of  which  they  have  a model  in  their  own  houses, where  there  is  little  parental  and  less  conjugal  affection. Besides  all  this  it  tends  to  depopulate  the  species, the  greater  part  of  men  can  get  no  wives,  and  many of  them  are  castrated  to  take  care  of  the  seraglio.
-It  is  indeed  alleged  that  there  are  more  women  born than  men.  Montesquieu  says  that  at  Bantam  in  the East  Indies  there  are  ten  women  bom  for  one  man Dutch  authors  say  that  on  the  coast  of  Guinea  there are  fifty  to  one.  The  account  from  Japan  is  better attested,  where  it  is  said  there  are  eleven  women  to  nine
+It  is  indeed  alleged  that  there  are  more  women  born than  men.  Montesquieu  says  that  at  Bantam  in  the
+East  Indies  there  are  ten  women  bom  for  one  man
+Dutch  authors  say  that  on  the  coast  of  Guinea  there are  fifty  to  one.  The  account  from  Japan  is  better attested,  where  it  is  said  there  are  eleven  women  to  nine
 
 * Relation  d’un  voyage  du  Le-  and  Divorces,’ fssaj/s,  1748,  p.a53
 vant,  1718,  tom.  11  pp  27,  28,  Esprit  des  lots,  liv  xvi.  ch.  iv , quoted  in  Hume,  ‘ Of  Polygamy  hv.  xxm.  ch.  xh.
@@ -2586,13 +2721,24 @@ men’.  Where  this  is  the  case,  if  the  fact  be  true,  it would  be  an
 By  strict  examination  we  find  that  in  Europe  there  is little  difference.  The  general  computation  is  that  there are  thirteen  men  to  twelve  women,  or  seventeen  to sixteen,  which,  as  men  are  more  exposed  to  dangers  than women,  makes  the  number  about  equaP  Now  if  there  be no  difference  in  Europe,  we  have  reason  to  conclude  that
 
 * Montesquieu,  Esprit  des  lots,
-liv  XVI.  ch  IV  note  (b),  quotes from  Kaempfer,  History  of  Japan (transl  by  J.  G Scheuchzer, 1727,  p 199),  an  enumeration of  182,072  males  and  223,573 females,  and  gives  ‘ le  voyage  de GuinSe  de  M Smith,  partie seconde,  sur  le  pays  d’Antd’  as his  authority  for  the  statement that  more  girls  than  boys  are born  m Africa  He  does  not refer  to  ‘ Dutch  authors  ’ nor give  the  figures  50  to  i But,  as is  remarked  by  J Green,  the editor  of  A iiexa  general  collection of  Voyages  and  Tiavels,  1745-7 vol  11  p 464,  much  of  William Smith  s New  Voyage  to  Guinea, 1744,  IS  taken  from  Bosman,  New and  accurate  dcsciiphon  of  the  Coast of  Guinea,  1705,  a work  originally written  m Dutch  Bosman  (pp 21 1,  344)  and  Smith  (pp  200,
+liv  XVI.  ch  IV  note  (b),  quotes from  Kaempfer,  History  of  Japan
+(transl  by  J.  G Scheuchzer, 1727,  p 199),  an  enumeration of  182,072  males  and  223,573 females,  and  gives  ‘ le  voyage  de
+GuinSe  de  M Smith,  partie seconde,  sur  le  pays  d’Antd’  as his  authority  for  the  statement that  more  girls  than  boys  are born  m Africa  He  does  not refer  to  ‘ Dutch  authors  ’ nor give  the  figures  50  to  i But,  as is  remarked  by  J Green,  the editor  of  A iiexa  general  collection of  Voyages  and  Tiavels,  1745-7 vol  11  p 464,  much  of  William
+Smith  s New  Voyage  to  Guinea, 1744,  IS  taken  from  Bosman,  New and  accurate  dcsciiphon  of  the  Coast of  Guinea,  1705,  a work  originally written  m Dutch  Bosman  (pp 21 1,  344)  and  Smith  (pp  200,
 224)  following  him,  say  that
 the  women  continue  longest  unmarried because  their  number greatly  exceeds  that  of  the  men, and  also  that  men  commonly have  forty  or  fifty  wives.  These two  statements  taken  together would  justify  any  one  in  concluding that  there  must  be  about
 
-fifty  women  to  one  man.  It  is true  that  they  do  not  apply  to exactly  the  same  part  of  the Gold  Coast , but  minute  accuracy in  ridiculing  travellers’  tales would  not  appear  necessary  to Adam  Smith.
+fifty  women  to  one  man.  It  is true  that  they  do  not  apply  to exactly  the  same  part  of  the
+Gold  Coast , but  minute  accuracy in  ridiculing  travellers’  tales would  not  appear  necessary  to
+Adam  Smith.
 
-“ Montesquieu  fails  to  distinguish between  the  proportion  of males  to  females  born,  and  the proportion  of  males  to  females living  In  the  text  above  the two  things  are  kept  separate The  remarks  about  Guinea  and Japan  refer  to  persons  living, the  ‘ thirteen  men  to  twelve women,  or  seventeen  to  sixteen  ’ refer  to  persons  born,  and  ‘ the number’  to  the  number  living Dr  John  Arbuthnot,  whom Montesquieu  quotes  as  an  authority for  the  statement  that the  number  of  boys  born  in England  exceeds  that  of  girls, gave  some  London  statistics on  the  subject  in  Philosophical Transactions,  1710,  pp  186-90, and  remarked  that  the  greater number  of  boys  was  necessary  m order  to  make  up  for  their  greater liability  to  ‘ external  accidents  ’ in  consequence  of  their  having to  ‘ seek  their  food  with  dano^er  ’
+“ Montesquieu  fails  to  distinguish between  the  proportion  of males  to  females  born,  and  the proportion  of  males  to  females living  In  the  text  above  the two  things  are  kept  separate
+The  remarks  about  Guinea  and
+Japan  refer  to  persons  living, the  ‘ thirteen  men  to  twelve women,  or  seventeen  to  sixteen  ’ refer  to  persons  born,  and  ‘ the number’  to  the  number  living
+Dr  John  Arbuthnot,  whom
+Montesquieu  quotes  as  an  authority for  the  statement  that the  number  of  boys  born  in
+England  exceeds  that  of  girls, gave  some  London  statistics on  the  subject  in  Philosophical
+Transactions,  1710,  pp  186-90, and  remarked  that  the  greater number  of  boys  was  necessary  m order  to  make  up  for  their  greater liability  to  ‘ external  accidents  ’ in  consequence  of  their  having to  ‘ seek  their  food  with  dano^er  ’
 
 DOMESTIC  LAW
 
@@ -2601,9 +2747,11 @@ DOMESTIC  LAW
 there  is  not  any  difference  in  any  other  place.  The  laws of  nature  are  the  same  everywhere,  the  laws  of  gravity and  attraction  the  same,  and  why  not  the  laws  of generation  ? In  some  of  the  fore-mentioned  places  there may  indeed  be  more  women  than  men.  In  places  where the  seat  of  religion  is,  and  where  the  court  sits,  and consequently  the  opulent  live,  there  must  be  more  women, because  the  rich  only  have  seraglios,  and  they  purchase the  women  from  other  places,  so  that  there  is  a constant import  of  women  from  those  countries  in  which  polygamy does  not  take  place
 
 Polygamy  takes  place  under  despotic  governments.
-When  a country  is  conquered  by  savages,  they  indulge themselves  in  all  manner  of  brutality,  and  this  among the  rest,  as  there  is  no  established  law  to  the  contrary It  never  took  place  in  ancient  Carthage  or  Rome,  though it  takes  place  in  Turkey.  In  eveiy  country  freedom  puts out  polygamy;  there  is  nothing  that  free  men  will  less submit  to  than  a monopoly  of  this  kind,  but  despotism IS  always  favourable  to  polygamy.
+When  a country  is  conquered  by  savages,  they  indulge themselves  in  all  manner  of  brutality,  and  this  among the  rest,  as  there  is  no  established  law  to  the  contrary It  never  took  place  in  ancient  Carthage  or  Rome,  though it  takes  place  in  Turkey.  In  eveiy  country  freedom  puts out  polygamy;  there  is  nothing  that  free  men  will  less submit  to  than  a monopoly  of  this  kind,  but  despotism
+IS  always  favourable  to  polygamy.
 
-Montesquieu  observes  still  further  in  favour  of  polygamy, that  in  some  countries  women  are  marriageable at  eight  or  nine,  and  are  old  and  withered  at twenty  When  they  have  their  beauty  they  cannot  have much  understanding,  and  when  it  increases  their  beauty IS  gone,  and  consequently  they  cannot  long  be  agreeable companions,  and  therefore  a husband  had  need  of  more than  one^  It  may  be  their  custom®  indeed  to  deflower infants,  but  the  fact  is  not  well  attested.  Cleopatra  was
+Montesquieu  observes  still  further  in  favour  of  polygamy, that  in  some  countries  women  are  marriageable at  eight  or  nine,  and  are  old  and  withered  at twenty  When  they  have  their  beauty  they  cannot  have much  understanding,  and  when  it  increases  their  beauty
+IS  gone,  and  consequently  they  cannot  long  be  agreeable companions,  and  therefore  a husband  had  need  of  more than  one^  It  may  be  their  custom®  indeed  to  deflower infants,  but  the  fact  is  not  well  attested.  Cleopatra  was
 
 * MS  reads  ‘ 30,’  which  is  in-  vingt  la  raison  ne  se  trouve
 consistent  with  the  context  and  jamais  chez  elles  avec  la  beautd.’
@@ -2615,7 +2763,8 @@ PART  I : JUSTICE
 
 84
 
-thirty-six  when  taken  by  Augustus,  yet  she  was  with child.  Constantia  bore  a child  at  fifty-four*.  But though  the  fact  were  true-,  it  is  not  reasonable  that polygamy  should  take  place,  but  only  voluntary  divorce If  women  were  only  useful  ten  or  twelve  years,  it  might be  reasonable  to  take  another,  but  not  a number  at  the same  time.
+thirty-six  when  taken  by  Augustus,  yet  she  was  with child.  Constantia  bore  a child  at  fifty-four*.  But though  the  fact  were  true-,  it  is  not  reasonable  that polygamy  should  take  place,  but  only  voluntary  divorce
+If  women  were  only  useful  ten  or  twelve  years,  it  might be  reasonable  to  take  another,  but  not  a number  at  the same  time.
 
 Wherever  polygamy  takes  place  there  can  be  no hereditary  nobility.  It  is  difficult  to  make  the  right  of primogeniture  take  place  where  there  are  so  many  wives, several  of  whom  bring  forth  nearly  at  the  same  time.
 Where  there  are  so  many  children,  they  cannot  all  hav'e the  affection  of  the  parent,  and  it  is  only  bj’  this  means that  anv’  of  them  can  establish  themselves.  Where  the children  are  numerous  affection  diminishes.  I may  regard four  or  five  children  who  are  connected  with  my  friend, but  if  there  are  a hundred  in  the  same  relation  they  are little  regarded.  Now  hereditary  nobility  is  the  great security  of  the  people’s  liberty  Being  in  ev'ery  corner of  the  country,  whenever  the  subjects  are  oppressed  they fly  to  him  as  their  head  In  Eastern  countries  there  is  no such  thing.  Every  man  is  almost  an  upstart,  and  the  royal familj"  alone  is  regarded.  The  families  of  the  Bashaws after  their  death  mix  with  the  vulgar  Wherever  there  is a hereditary  nobility,  the  country  cannot  easily  be  conquered, or  rather  not  at  all  They  may  be  beat  once or  twice,  but  they  still  recover  under  their  natural heads  Eastern  countries,  for  this  very  reason  that they  want  these,  make  feeble  resistance  against  foreign invaders
@@ -2628,7 +2777,8 @@ DOMESTIC  LAW
 
 85
 
-of  a nation.  An  hundred  women  married  to  an  hundred men  will  have  more  children  than  the  same number  married  to  two  or  three  It  may  indeed  be  said that  m China,  about  the  mouth  of  the  Ganges,  and  in Eg3?pt,  they  are  populous  notwithstanding  polygam3^  In those  countries  there  are  regulations  regarding  populousness, and  some  other  circumstances  contribute  to  it,  such as  the  remarkable  fertility  of  the  soil.
+of  a nation.  An  hundred  women  married  to  an  hundred men  will  have  more  children  than  the  same number  married  to  two  or  three  It  may  indeed  be  said that  m China,  about  the  mouth  of  the  Ganges,  and  in
+Eg3?pt,  they  are  populous  notwithstanding  polygam3^  In those  countries  there  are  regulations  regarding  populousness, and  some  other  circumstances  contribute  to  it,  such as  the  remarkable  fertility  of  the  soil.
 
 Thus  we  see  marriage  is  of  two  kinds,  viz  polygamy or  monogamy,  of  w^hich  the  latter  is  of  three  kinds: first,  when  the  husband  can  divorce  the  wife  at  pleasure  ; secondly,  when  the  power  of  divorce  is  equally  m their power  ’ ; and  third!}',  when  it  is  in  the  power  of  the  civil magistrate  entirely.  Where  polygamy  is  allowed,  the  wife is  entirely  in  the  power  of  the  husband,  he  may  divorce her  or  dispose  of  her  as  he  pleases.
 
@@ -2677,19 +2827,22 @@ PART  I : JUSTICE
 
 niece,  or  the  aunt  and  nephew,  never  marry.  At  Rome and  Carthage  indeed,  they  used  sometimes  to  give  a dispensation to  the  uncle  and  niece,  but  never  to  the  aunt and  nephew
 
-The  marriage  of  collaterals,  such  as  brother  and  sister, seems  to  have  been  prohibited  chiefly  from  political  views, because  they  are  bred  up  together,  and  would  be  in  danger of  mutual  corruption,  unless  properly  restrained  The same  reason  lay  against  a marriage  between  cousins  in those  ages  when  they  were  brought  up  in  the  same  house At  Athens  a man  might  marry  his  sister  consangumea  but not  his  sister  literal'^  Manjf  eminent  men  married  in this  manner,  thus  Cimon  married  his  father's  daughter Elpinice  By  the  law  of  England  the  wife  of  the  deceased grand-uncle  can  marry  her  husband’s  grand-nephew,  it being  above  four  degrees
+The  marriage  of  collaterals,  such  as  brother  and  sister, seems  to  have  been  prohibited  chiefly  from  political  views, because  they  are  bred  up  together,  and  would  be  in  danger of  mutual  corruption,  unless  properly  restrained  The same  reason  lay  against  a marriage  between  cousins  in those  ages  when  they  were  brought  up  in  the  same  house At  Athens  a man  might  marry  his  sister  consangumea  but not  his  sister  literal'^  Manjf  eminent  men  married  in this  manner,  thus  Cimon  married  his  father's  daughter
+Elpinice  By  the  law  of  England  the  wife  of  the  deceased grand-uncle  can  marry  her  husband’s  grand-nephew,  it being  above  four  degrees
 
 Affinity  by  the  Christian  law  is  considered  as  the  same with  consanguinity'  The  wife’s  sister  is  considered  as the  husband’s  sister,  and  the  wife’s  aunt  as  the  husband’s aunt.  It  is  to  be  obseiwed  that  the  rules  of  affinity  are rather  rules  of  police  than  of  nature,  for  it  is  not  contrary to  nature  that  a man  should  marry  his  wife’s  sister  In many  countries  of  the  East  Indies  this  kind  of  marriage takes  place,  because  they  think  that  the  wife’s  sister will  probably  make  the  best  mother-in-law  to  her  sister’s children  But  it  may  be  answered  to  this  that  it  entirely hinders  all  intercourse  between  the  sister  and  her  brotherin-law’s  family,  and  that  it  might  be  expected  that  she would  answer  this  purpose  by  living  in  his  house  un married  with  no  children  of  her  own.  The  canon  and
 
 * Uterine.  natas  uxores  ducere’  Cornelius
 
-' ‘ Habebat  in  matrimonio  so-  Nepos,  Cimon rorem  suam  gerinanam  nomine  ’ This  was  decided  in  1669 Elpinicem,  non  magis  amore  in  the  case  of  Thomas  Harrison quam  patria  more  ductus,  nam  and  Jane  Abbot.  Vaughan,  Re-Atheniensibus  licet  eodem  patre  porls^  pp.  206-2150.
+' ‘ Habebat  in  matrimonio  so-  Nepos,  Cimon rorem  suam  gerinanam  nomine  ’ This  was  decided  in  1669
+Elpinicem,  non  magis  amore  in  the  case  of  Thomas  Harrison quam  patria  more  ductus,  nam  and  Jane  Abbot.  Vaughan,  Re-Atheniensibus  licet  eodem  patre  porls^  pp.  206-2150.
 
 DOMESTIC  LAW
 
 89
 
-Civil  law  reckoned  affinity^  dlfferentl3^  The  civil  law counted  brothers  and  sisters  as  one  degree  removed  from the  common  stock,  and  cousins  german  two.  The  canon law  counted  how  far  the  persons  were  asunder  Brothers were  two  degrees,  the  father  being  one,  and  either  of  the brothers  another  In  the  same  manner  cousins  german were  four  degrees.  The  canon  counted  both  sides  from the  stock,  and  the  civil  law  only  one  “ When  the  one  saj's the  second  degree  was  prohibited  from  marriage,  and  the other  the  fourth,  they  both  mean  cousins  german.  The Pope  often  dispensed  with  these  laws,  and  by  that  means extended  his  authority  and  promoted  his  interest
+Civil  law  reckoned  affinity^  dlfferentl3^  The  civil  law counted  brothers  and  sisters  as  one  degree  removed  from the  common  stock,  and  cousins  german  two.  The  canon law  counted  how  far  the  persons  were  asunder  Brothers were  two  degrees,  the  father  being  one,  and  either  of  the brothers  another  In  the  same  manner  cousins  german were  four  degrees.  The  canon  counted  both  sides  from the  stock,  and  the  civil  law  only  one  “ When  the  one  saj's the  second  degree  was  prohibited  from  marriage,  and  the other  the  fourth,  they  both  mean  cousins  german.  The
+Pope  often  dispensed  with  these  laws,  and  by  that  means extended  his  authority  and  promoted  his  interest
 
 Having  now  considered  all  the  different  species  of marriage,  we  come  to  consider  the  effects  of  the  want  of  it.
 The  effect  of  marriage  is  to  legitimate  the  children.  We must  therefore  consider  the  difference  of  legitimate  and illegitimate.  Legitimation  gives  the  children  inhentable blood,  so  that  they  can  succeed  to  their  father  and  his relations.  An  illegitimate  child  has  no  inheritable  blood, and  therefore  cannot  succeed  to  his  father  intestato,  because it  is  unknown  who  is  his  father,  nor  to  his  mother,  because no  child  succeeds  that  is  not  lawfully  begotten.  As a bastard  can  succeed  to  nobody,  so  nobody  can  succeed to  him  as  he  is  not  related  to  any  human  creature.  If  he die  intestate  without  children,  his  wife  has  one  half  of  his moveables  and  one  third  of  his  land  estate,  and  the  rest goes  to  the  king;  but  if  he  has  children,  the  wife  has a third  of  all*.  The  king  is  still  considered  as  ultimus heres.  In  Scotland  there  is  a further  inconvenience attending  it.  As  the  king  is  the  heir  of  bastards,  a bastard
@@ -2801,7 +2954,8 @@ PART  I : JUSTICE
 
 96
 
-well  fitted  for  defending  itself,  is,  of  all  others,  the  worst adapted  to  the  making  of  converts,  because  they  could never  be  of  the  stock  of  Abraham,  from  whom  the  Messiah was  to  come,  could  not  be  on  a level  with  the  Jews,  but only  proselytes  of  the  gate,  and  were  obliged  to  abstain from  many  kinds  of  food,  with  all  these  disadvantages made  great  progress  among  the  Roman  slaves.  When Christianity  was  introduced,  which  was  attended  with  none of  these  disadvantages,  it  made  the  most  rapid  progress among  the  slaves
+well  fitted  for  defending  itself,  is,  of  all  others,  the  worst adapted  to  the  making  of  converts,  because  they  could never  be  of  the  stock  of  Abraham,  from  whom  the  Messiah was  to  come,  could  not  be  on  a level  with  the  Jews,  but only  proselytes  of  the  gate,  and  were  obliged  to  abstain from  many  kinds  of  food,  with  all  these  disadvantages made  great  progress  among  the  Roman  slaves.  When
+Christianity  was  introduced,  which  was  attended  with  none of  these  disadvantages,  it  made  the  most  rapid  progress among  the  slaves
 
 We  are  apt  to  imagine  that  slavery  is  quite  extirpated, because  we  know  nothing  of  it  in  this  part  of  the  world , but  even  at  present  it  is  almost  universal.  A small  part  of the  West  of  Europe  is  the  only  portion  of  the  globe  that  is free  from  it,  and  is  nothing  in  comparison  with  the  vast continents  where  it  still  prevails.  We  shall  endeavour  to show  how  It  was  abolished  m this  quarter,  and  for  what reasons  it  has  continued  in  other  parts,  and  probably will  continue.
 
@@ -2814,14 +2968,20 @@ DOMESTIC  LAW
 
 97
 
-selves.  A monarch  is  more  ready  to  be  influenced  to  do something  humanely  for  them  When  Augustus  was  visiting Vedius  Pollio,  one  of  the  slaves,  who  had  accidentally broken  a platter,  threw  himself  down  before  Augustus imploring  his  protection,  that  he  might  not  be  cut  in pieces  and  thrown  into  the  fish  pond.  Augustus  was  so shocked  with  this,  that  he  immediately  manumitted  all Polho’s  slaves,  though  Pollio,  no  doubt,  relished  not  the behaviour  of  his  guest In  the  reigns  of  Adrian  and Antoninus,  when  monarchy  had  taken  place,  there  were several  laws  made  in  favour  of  slaves,  but  never  one  in the  times  of  the  Republic.  Slavery,  then,  may  be  gradually softened  under  a monarch,  but  not  entirely  abolished,  because no  one  person  whatever  can  have  so  much  authority as  to  take  away  at  once  the  most  considerable  part  of  the nation’s  property,  because  this  would  occasion  a general insurrection.
+selves.  A monarch  is  more  ready  to  be  influenced  to  do something  humanely  for  them  When  Augustus  was  visiting Vedius  Pollio,  one  of  the  slaves,  who  had  accidentally broken  a platter,  threw  himself  down  before  Augustus imploring  his  protection,  that  he  might  not  be  cut  in pieces  and  thrown  into  the  fish  pond.  Augustus  was  so shocked  with  this,  that  he  immediately  manumitted  all
+Polho’s  slaves,  though  Pollio,  no  doubt,  relished  not  the behaviour  of  his  guest In  the  reigns  of  Adrian  and
+Antoninus,  when  monarchy  had  taken  place,  there  were several  laws  made  in  favour  of  slaves,  but  never  one  in the  times  of  the  Republic.  Slavery,  then,  may  be  gradually softened  under  a monarch,  but  not  entirely  abolished,  because no  one  person  whatever  can  have  so  much  authority as  to  take  away  at  once  the  most  considerable  part  of  the nation’s  property,  because  this  would  occasion  a general insurrection.
 
 In  an  opulent  country  the  slaves  are  always  ill-treated, because  the  number  of  slaves  exceeds  the  number  of  free men,  and  it  requires  the  most  rigid  discipline  to  keep  them in  order.  If  a free  man  was  killed  in  a house  all  the  slaves
 
 * This  story  is  to  be  found  in
-Seneca,  De  tra,  lib  in  cap  40, and  in  Dio  Cassius,  Hist  lib  liv cap  23,  but  neither  of  these authorities  says  that  all  Pollio  s slaves  were  manumitted  Seneca says,  ‘ Motus  est  novitate  crudelitatis  Caesar  et  ilium  quidem mitti,  crystalhna  autem  omnia coram  se  fringi  lussit,  coraplerique  piscmam.’  Dio  Cassius says  nothing  of  manumission After  describing  the  destruction of  Pollio's  valuable  goblets,  his account  of  the  matter,  m the words  of  the  Latin  translation probably  used  by  Adam  Smith (ed.  H S.  Reimarus,  2 vols.
+Seneca,  De  tra,  lib  in  cap  40, and  in  Dio  Cassius,  Hist  lib  liv cap  23,  but  neither  of  these authorities  says  that  all  Pollio  s slaves  were  manumitted  Seneca says,  ‘ Motus  est  novitate  crudelitatis  Caesar  et  ilium  quidem mitti,  crystalhna  autem  omnia coram  se  fringi  lussit,  coraplerique  piscmam.’  Dio  Cassius says  nothing  of  manumission
+After  describing  the  destruction of  Pollio's  valuable  goblets,  his account  of  the  matter,  m the words  of  the  Latin  translation probably  used  by  Adam  Smith
+(ed.  H S.  Reimarus,  2 vols.
 
-fol  Hamburg,  1750-2),  proceeds, ‘ Quod  visum  etsi  indigne  ferebat  Vedius,  quia  tamen  neque propter  unicum  poculum,  respectu  tantae  eorum,  quae  perielant,  multitudinis,  amplius  irasci, neque  poenas  cius  rei  quam et  Augustus  fecisset,  a servo exigere  poterat,  vel  invitus  conquievit.’  In  W.  of  N bk  iv. chap  vii  pt.  2,  vol.  11  p 168, Vedius  IS  said  to  have  been commanded  ‘ to  emancipate  immediately not  only  that  slave, but  all  the  others  that  belonged to  him,’  so  that  the  mistake cannot  be  ascribed  to  the  reporter.
+fol  Hamburg,  1750-2),  proceeds,
+‘ Quod  visum  etsi  indigne  ferebat  Vedius,  quia  tamen  neque propter  unicum  poculum,  respectu  tantae  eorum,  quae  perielant,  multitudinis,  amplius  irasci, neque  poenas  cius  rei  quam et  Augustus  fecisset,  a servo exigere  poterat,  vel  invitus  conquievit.’  In  W.  of  N bk  iv. chap  vii  pt.  2,  vol.  11  p 168,
+Vedius  IS  said  to  have  been commanded  ‘ to  emancipate  immediately not  only  that  slave, but  all  the  others  that  belonged to  him,’  so  that  the  mistake cannot  be  ascribed  to  the  reporter.
 
 PART  I:  JUSTICE
 
@@ -2831,16 +2991,27 @@ were  put  to  death  Seveial  authors  tell  us  that  m the night-time  at  Ro
 Slavery  is  more  tolerable  in  a barbarous  than  in  a civilized society.  In  an  uncultivated  country  the  poverty  of  the people  makes  the  number  of  the  slaves  anyone  can  keep quite  inconsiderable,  and  therefore  their  discipline  will  not be  so  rigid  as  when  they  are  numerous®.  Besides,  in a barbarous  country,  the  master  labours  himself  as  well  as the  slave,  and  therefore  they  are  more  nearly  on  a level.
 In  the  early  periods  of  Rome  the  slave  worked  with  his master  and  ate  with  him,  and  the  only  punishment  in  case of  misbehaviour  was  the  carrying  a cross  stick  through  the
 
-^ Sell  ‘ at  Rome  ’ ; ‘a  house  ’ should  be  ‘ his  house  ’ Hume, ‘ Of  the  Populousness  of  Ancient Nations,’  Political  Discourses,  1752, p 174,  quotes  a case  from Tacitus,  Ann  lib  xiv.  cap  43-45, where  four  hundred  slaves  were put  to  death
+^ Sell  ‘ at  Rome  ’ ; ‘a  house  ’ should  be  ‘ his  house  ’ Hume,
+‘ Of  the  Populousness  of  Ancient
+Nations,’  Political  Discourses,  1752, p 174,  quotes  a case  from
+Tacitus,  Ann  lib  xiv.  cap  43-45, where  four  hundred  slaves  were put  to  death
 
-® Seneca,  as  quoted  by  Hume, ‘ Of  the  Fopulousncss  of  Ancient Nations,’  Pohlical  Discouises.  1752, pp  164,  165,  mentions  the  case of  a man  who  turns  night  into day,  so  that  regularly  about  the third  hour  of  the  night,  his  neighbours hear  the  noise  of  whips and  lashes  ‘This  is  not  remarked,’ says  Hume,  ‘ as  an  instance of  cruelty,  but  only  of disorder,  which,  even  in  actions the  most  usual  and  methodical, changes  the  fixed  hours  that  an
+® Seneca,  as  quoted  by  Hume,
+‘ Of  the  Fopulousncss  of  Ancient
+Nations,’  Pohlical  Discouises.  1752, pp  164,  165,  mentions  the  case of  a man  who  turns  night  into day,  so  that  regularly  about  the third  hour  of  the  night,  his  neighbours hear  the  noise  of  whips and  lashes  ‘This  is  not  remarked,’ says  Hume,  ‘ as  an  instance of  cruelty,  but  only  of disorder,  which,  even  in  actions the  most  usual  and  methodical, changes  the  fixed  hours  that  an
 
 established  custom  had  assigned for  them.’
 
-® ‘A  chained  slave  for  a porter was  usual  m Rome,  as  appears from  Ovid  and  other  authors  ’ Hume,  ‘Of  the  Populousness  of Ancient  Nations,’  Political  ZliscwfrsM,  1752,  p 164  The  reference IS  to  Amor,  lib  1 eleg  6,  ‘ lanitor  (indignum !)  dura  rehgate catena.’
+® ‘A  chained  slave  for  a porter was  usual  m Rome,  as  appears from  Ovid  and  other  authors  ’
+Hume,  ‘Of  the  Populousness  of
+Ancient  Nations,’  Political  ZliscwfrsM,  1752,  p 164  The  reference
+IS  to  Amor,  lib  1 eleg  6,  ‘ lanitor  (indignum !)  dura  rehgate catena.’
 
 * Hemeccius,/4n//<7  Rom  lib.  i.
-tit.  111.  § 8 n ‘ Sic  et  run  quidam vmcti  faciebant  opus  , Columella, De  re  rust  I ult  , Phn.  Htst  nat. xviii  3 ; Seneca,  De  benef.  vii.  10  ’. ‘ Manured  ’ is  of  course  used  m its  old  sense  of  ‘ cultivated  ’
+tit.  111.  § 8 n ‘ Sic  et  run  quidam vmcti  faciebant  opus  , Columella,
+De  re  rust  I ult  , Phn.  Htst  nat.
+xviii  3 ; Seneca,  De  benef.  vii.  10  ’.
+‘ Manured  ’ is  of  course  used  m its  old  sense  of  ‘ cultivated  ’
 
 ‘ In  the  Tiber  Hume,  ‘ Of  the
 Populousness  of  Ancient  Nations,’
@@ -2868,7 +3039,8 @@ PART  I : JUS  1 ICE
 
 to  the  mabter  that  they  were  free.  The  common  wages  of a day  labourer  is  between  six  and  eight  pence,  that  of a collier  is  half-a-crown.  If  they  were  free  their  prices would  fall.  At  Newcastle  the  wages  exceed  not  tenpence or  a shilling,  yet  colliers  often  leave  our  coal-works  where they  have  half-a-crown  a day,  and  run  there,  though  they have  less  wages,  where  they  have  llbertJ^
 
-There  is  still  one  inconvenience  more  that  attends  slaverj?, that  it  diminishes  the  number  of  free  men  even  to  a degree beyond  imagination,  for  every  slave  takes  up  the  room  of a free  man  The  inequality  of  fortune  seemed  at  first  a misfortune, and  laws  were  made  against  it.  ;^io  per  annum is  reckoned  the  necessary  expense  of  one  man  A landed gentleman  who  has  10,000  per  annum  spends  what  would maintain  a thousand  men.  At  first  sight  we  are  apt  to  conceive him  a monster  who  eats  up  the  food  of  so  many,  but if  we  attend  to  it  he  is  really  useful,  and  he  eats  or wears  no  more  than  the  rest.  ;^io  serves  him  too,  and his  10,000  maintains  a thousand  people  who  are  emplo3red  in  refining  his  £10  by  an  infinity  of  ways  so  as to  make  it  worth  the  whole  This  gives  room  for  all kinds  of  manufactures.  When  slaves  are  employed  to sift,  as  it  were,  this  ;£'io  out  of  the  .£'10,000,  one  must  be a tailor,  another  a weaver,  a third  a smith,  and  thus each  takes  up  a free  man’s  place We  come  now  to  account  for  the  abolition  of  slavery  in this  part  of  the  world.  The  slaves  m this  and  the  neighbouring countries  were  those  who  cultivated  the  ground, and  were  what  was  called  adscrtpti  glebae  and  could  only be  sold  along  with  the  land.  As  they  had  nothing  but their  maintenance  for  their  labour,  the  ground  was  but badly  cultivated.  To  remedy  this  disadvantage,  tenants  by steelbow  were  introduced  h They  had  no  stock  themselves, and  therefore  the  landlord  gave  them  cattle  and the  implements  for  ploughing,  which  they  resigned  at  the ' IV.  of  N bk.  m ch.  11  vol.  1.  p 393-
+There  is  still  one  inconvenience  more  that  attends  slaverj?, that  it  diminishes  the  number  of  free  men  even  to  a degree beyond  imagination,  for  every  slave  takes  up  the  room  of a free  man  The  inequality  of  fortune  seemed  at  first  a misfortune, and  laws  were  made  against  it.  ;^io  per  annum is  reckoned  the  necessary  expense  of  one  man  A landed gentleman  who  has  10,000  per  annum  spends  what  would maintain  a thousand  men.  At  first  sight  we  are  apt  to  conceive him  a monster  who  eats  up  the  food  of  so  many,  but if  we  attend  to  it  he  is  really  useful,  and  he  eats  or wears  no  more  than  the  rest.  ;^io  serves  him  too,  and his  10,000  maintains  a thousand  people  who  are  emplo3red  in  refining  his  £10  by  an  infinity  of  ways  so  as to  make  it  worth  the  whole  This  gives  room  for  all kinds  of  manufactures.  When  slaves  are  employed  to sift,  as  it  were,  this  ;£'io  out  of  the  .£'10,000,  one  must  be a tailor,  another  a weaver,  a third  a smith,  and  thus each  takes  up  a free  man’s  place
+We  come  now  to  account  for  the  abolition  of  slavery  in this  part  of  the  world.  The  slaves  m this  and  the  neighbouring countries  were  those  who  cultivated  the  ground, and  were  what  was  called  adscrtpti  glebae  and  could  only be  sold  along  with  the  land.  As  they  had  nothing  but their  maintenance  for  their  labour,  the  ground  was  but badly  cultivated.  To  remedy  this  disadvantage,  tenants  by steelbow  were  introduced  h They  had  no  stock  themselves, and  therefore  the  landlord  gave  them  cattle  and the  implements  for  ploughing,  which  they  resigned  at  the ' IV.  of  N bk.  m ch.  11  vol.  1.  p 393-
 
 DOMtbllC  LAW
 
@@ -2899,7 +3071,8 @@ him.  But  when  a person  was  in  debt  and  obliged  to become  a slave  for 
 
 In  the  middle  age  of  the  Republic  these  two  last  methods of  acquiring  slaves  were  prohibited  by  express  laws,  the first  by  what  was  called  cessto  bonorum,  and  the  latter  by a law  prohibiting  any  free  man  to  sell  himself.
 
-The  slavery  in  the  West  Indies  took  place  contrary  to law.  When  that  country  was  conquered  by  Spain, Isabella  and  Ferdinand  were  at  the  greatest  pains  to prevent  the  Indians  from  falling  into  a state  of  servitude, their  intention  being  to  make  settlements,  to  trade  with them,  and  to  instruct  them.  But  Columbus  and  Cortez were  far  from  the  law,  and  obeyed  not  their  orders,  but reduced  them  to  slavery,  which  in  a manner  instituted itself  among  them.
+The  slavery  in  the  West  Indies  took  place  contrary  to law.  When  that  country  was  conquered  by  Spain,
+Isabella  and  Ferdinand  were  at  the  greatest  pains  to prevent  the  Indians  from  falling  into  a state  of  servitude, their  intention  being  to  make  settlements,  to  trade  with them,  and  to  instruct  them.  But  Columbus  and  Cortez were  far  from  the  law,  and  obeyed  not  their  orders,  but reduced  them  to  slavery,  which  in  a manner  instituted itself  among  them.
 
 We  come  now  to  consider  the  state  of  servants.  A negro in  this  country  is  a [free]  man.  If  you  have  a negro servant  stolen  from  you,  you  can  have  no  action  for  the price,  but  only  for  damages  sustained  by  the  loss  of  your servant.  In  like  manner  if  a negro  is  killed,  the  person who  does  it  is  guilty  of  murder;  but  though  a negro servant  is  entitled  to  the  pnvileges  of  a free  man  while
 
@@ -2956,7 +3129,8 @@ We  shall  first  treat  of  occupation,  the  laws  of  which vary  according  
 
 Io8  PART  I : JUSTICE
 
-not  be  sufficient;  and  as  they  saw  the  earth  naturally produce  considerable  quantities  of  vegetables  of  its  own accord,  they  would  think  of  cultivating  it  so  that  it might  produce  more  of  them.  Hence  agriculture,  which requires  a good  deal  of  refinement  before  it  could become  the  prevailing  employment  of  a country.  There IS  only  one  exception  to  this  order,  to  wit,  some  North American  nations  cultivate  a little  piece  of  ground, though  they  have  no  notion  of  keeping  flocks.  The age  of  commerce  naturally  succeeds  that  of  agriculture.
+not  be  sufficient;  and  as  they  saw  the  earth  naturally produce  considerable  quantities  of  vegetables  of  its  own accord,  they  would  think  of  cultivating  it  so  that  it might  produce  more  of  them.  Hence  agriculture,  which requires  a good  deal  of  refinement  before  it  could become  the  prevailing  employment  of  a country.  There
+IS  only  one  exception  to  this  order,  to  wit,  some  North American  nations  cultivate  a little  piece  of  ground, though  they  have  no  notion  of  keeping  flocks.  The age  of  commerce  naturally  succeeds  that  of  agriculture.
 As  men  could  now  confine  themselves  to  one  species of  labour,  they  would  naturally  exchange  the  surplus of  their  own  commodity  for  that  of  another  of  which they  stood  in  need.  According  to  these  stages  occupation must  vary.  Occupation  seems  to  be  well  founded when  the  spectator  can  go  along  with  my  possession  of the  object,  and  approve  me  when  I defend  my  possession by  force  If  I have  gathered  some  wild  fruit,  it will  appear  reasonable  to  the  spectator  that  I should dispose  of  it  as  I please.
 
 The  first  thing  that  requires  notice  in  occupation  among hunters  is  what  constitutes  it,  and  when  it  begins,  whether it  be  on  the  discovery  of  the  wild  beast  or  after  it  is actually  in  possession  Lawyers  have  varied  on  this  head, some  give  a part  to  the  person  who  has  formerly  wounded a wild  beast,  though  [he]  have  given  up  the  chase,  and others  do  not.  All  agree  that  it  is  a breach  of  property to  break  in  on  the  chase  of  a wild  beast  which  another has  started,  though  some  are  of  opinion  that  if  another should  wound  the  beast  in  its  flight  he  is  entitled  to a share,  as  he  rendered  the  taking  of  it  more  easy  upon the  whole  h Among  savages  property  begins  and  ends with  possession,  and  they  seem  scarce  to  have  any  idea
@@ -3039,7 +3213,8 @@ PART  I:  JUSllCh
 
 II4
 
-together,  and  were  joint  acquirers  of  any  property  they had,  when  the  father  died  the  children  had  a joint  right  to the  goods,  not  so  much  on  account  of  their  relation  to  the father  as  on  account  of  the  labour  they  had  bestowed  on acquiring  them.  The  mother  and  the  children  would  therefore continue  in  possession  Among  the  Romans  the  wife was  considered  as  a daughter,  and  had  her  share  accordingly If  any  of  the  children  were  settled  out  of  the family  or  were  emancipated,  they  had  no  share  m the  succession \ because  they  ceased  to  co-operate  with  the  rest in  acquiring  the  goods  It  may  be  observed  that  when families  in  this  manner  lived  together  it  was  neceshdry  to  prohibit  marriages  of  cousins.  When  men’s  * sons and  grandsons  lived  in  the  same  house,  if  all  succeeded equally  it  was  called  siucessto  secundum  capita,  but  if  the grandson  succeeded  only  to  his  father’s  part  it  was  secundum stupes  If  a man  had  three  sons  who  were  all dead,  but  the  oldest  had  left  behind  him  one  son,  the second  two,  and  [the]  third  three,  by  the  former  rule,  on the  death  of  their  grandfather,  each  would  have  a sixth , but  by  the  latter,  the  son  of  the  oldest  would  have  a third alone,  the  two  sons  of  the  second  a third  between  them, and  the  three  sons  of  the  third  a third  among  them The  grandsons  were  as  it  were  the  representatives  of their  father  The  right  of  representation  is  the  same with  the  sticcessto  secundum  stirpes  Among  the  Romans the  right  of  representation  was  introduced  in  favour  of the  strong,  and  in  prejudice  of  the  weak,  but  in  Britain [it]  is  the  contrary’
+together,  and  were  joint  acquirers  of  any  property  they had,  when  the  father  died  the  children  had  a joint  right  to the  goods,  not  so  much  on  account  of  their  relation  to  the father  as  on  account  of  the  labour  they  had  bestowed  on acquiring  them.  The  mother  and  the  children  would  therefore continue  in  possession  Among  the  Romans  the  wife was  considered  as  a daughter,  and  had  her  share  accordingly If  any  of  the  children  were  settled  out  of  the family  or  were  emancipated,  they  had  no  share  m the  succession \ because  they  ceased  to  co-operate  with  the  rest in  acquiring  the  goods  It  may  be  observed  that  when families  in  this  manner  lived  together  it  was  neceshdry  to  prohibit  marriages  of  cousins.  When  men’s  * sons and  grandsons  lived  in  the  same  house,  if  all  succeeded equally  it  was  called  siucessto  secundum  capita,  but  if  the grandson  succeeded  only  to  his  father’s  part  it  was  secundum stupes  If  a man  had  three  sons  who  were  all dead,  but  the  oldest  had  left  behind  him  one  son,  the second  two,  and  [the]  third  three,  by  the  former  rule,  on the  death  of  their  grandfather,  each  would  have  a sixth , but  by  the  latter,  the  son  of  the  oldest  would  have  a third alone,  the  two  sons  of  the  second  a third  between  them, and  the  three  sons  of  the  third  a third  among  them
+The  grandsons  were  as  it  were  the  representatives  of their  father  The  right  of  representation  is  the  same with  the  sticcessto  secundum  stirpes  Among  the  Romans the  right  of  representation  was  introduced  in  favour  of the  strong,  and  in  prejudice  of  the  weak,  but  in  Britain [it]  is  the  contrary’
 
 Among  the  Romans  a son  could  not  succeed  to  the mother  when  she  died,  because,  as  she  was  considered
 
@@ -3067,9 +3242,12 @@ I
 
 Il6  PART  I : JUSTICE
 
-When  the  husband  dies,  the  goods  are  supposed  to  be divided  into  three  equal  parts,  one  of  which  is  supposed  to belong  to  the  deceased  husband,  one  to  the  wife  and  one to  the  children  • there  is  however  this  difference,  that  the husband  can  dispose  of  his  part  by  testament,  which  the wife  cannot  A forisfamiliated  son  is  not  in  the  same condition  with  an  emancipated  son  among  the  Romans He  can  succeed  with  his  brothers,  only  if  he  has  got a portion  he  must  bring  it  into  the  common  stock  at  his father’s  death  Grandchildren  do  not  succeed  in  place of  their  deceased  father,  as  among  the  Romans  The English  law,  however,  admits  of  representation,  and  it prefers  ascendants,  if  males,  to  collaterals.
+When  the  husband  dies,  the  goods  are  supposed  to  be divided  into  three  equal  parts,  one  of  which  is  supposed  to belong  to  the  deceased  husband,  one  to  the  wife  and  one to  the  children  • there  is  however  this  difference,  that  the husband  can  dispose  of  his  part  by  testament,  which  the wife  cannot  A forisfamiliated  son  is  not  in  the  same condition  with  an  emancipated  son  among  the  Romans
+He  can  succeed  with  his  brothers,  only  if  he  has  got a portion  he  must  bring  it  into  the  common  stock  at  his father’s  death  Grandchildren  do  not  succeed  in  place of  their  deceased  father,  as  among  the  Romans  The
+English  law,  however,  admits  of  representation,  and  it prefers  ascendants,  if  males,  to  collaterals.
 
-We  come  now  to  treat  of  indivisible  inheritance,  which was  introduced  by  the  feudal  law.  When  the  nations  that conquered  the  Roman  Empire  settled  in  the  West  of Europe,  an  inequality  of  fortune  neces.sarily  ensued  As the  great  had  no  way  of  spending  their  fortunes  but  by hospitality,  they  necessarily  acquired  prodigious  influence over  their  vassals  ^ They  gave  out  their  lands  merely  as a maintenance  to  their  dependents , and  it  is  observable that  the  Saxon  word  farm  signifies  victuals
+We  come  now  to  treat  of  indivisible  inheritance,  which was  introduced  by  the  feudal  law.  When  the  nations  that conquered  the  Roman  Empire  settled  in  the  West  of
+Europe,  an  inequality  of  fortune  neces.sarily  ensued  As the  great  had  no  way  of  spending  their  fortunes  but  by hospitality,  they  necessarily  acquired  prodigious  influence over  their  vassals  ^ They  gave  out  their  lands  merely  as a maintenance  to  their  dependents , and  it  is  observable that  the  Saxon  word  farm  signifies  victuals
 
 The  chieftains,  from  their  influence,  were  the  sole administrators  of  justice  in  their  own  territories  It  w'as the  interest  of  government  to  authorize  this  jurisdiction,  as it  was  the  only  method  of  preserving  peace,  and  as  the superior  was  the  leader  both  in  peace  and  war.  So  lately as  in  the  year  1745  this  power  remained  in  the  Highlands of  Scotland,  and  some  gentlem.en  could  bring  several hundreds  of  men  into  the  field®  As  tliese  lords  had  no other  way  to  dispose  of  their  lands,  they  gave  some  of  them as  mttnera,  which  were  revocable  at  their  pleasure,  and
 
@@ -3096,9 +3274,11 @@ PART  I : JUSTICE
 
 Il8
 
-small,  in  those  early  times,  and  therefore  nothing  could Iiave  a worse  consequence  than  the  division  of  estates The  consequences  of  dividing  the  kingdom  of  France  were sufficiently  experienced,  and  the  case  would  have  been still  worse  in  private  estates  However,  on  account  of the  opposition  from  the  rest  of  the  sons,  it  was  long  before the  right  of  primogeniture  or  the  indivisibility  of  estates could  be  introduced,  and  in  Germany  it  did  not  fully  take place  before  the  last  century ; but  as  the  circumstances necessarily  required  it,  estates  were  at  last  made  indivisible, and  since  a single  person  was  to  be  preferred,  the  oldest son  would  naturally  be  the  person.  This  legal  preference must  be  given  for  some  qualitj?  that  is  altogether  indis putable.  If  it  were  to  be  given  to  wisdom  or  valour,  there might  be  great  disputes,  but  among  brothers  there  can  be [no]  contest  who  is  the  oldest  In  the  beginnings  of society  age  itself  is  very  much  respected ; and  to  this day,  among  the  Tartars,  the  king  is  not  succeeded  by  his son,  but  by  that  one  of  the  roj'al  family  who  is  oldest
+small,  in  those  early  times,  and  therefore  nothing  could Iiave  a worse  consequence  than  the  division  of  estates
+The  consequences  of  dividing  the  kingdom  of  France  were sufficiently  experienced,  and  the  case  would  have  been still  worse  in  private  estates  However,  on  account  of the  opposition  from  the  rest  of  the  sons,  it  was  long  before the  right  of  primogeniture  or  the  indivisibility  of  estates could  be  introduced,  and  in  Germany  it  did  not  fully  take place  before  the  last  century ; but  as  the  circumstances necessarily  required  it,  estates  were  at  last  made  indivisible, and  since  a single  person  was  to  be  preferred,  the  oldest son  would  naturally  be  the  person.  This  legal  preference must  be  given  for  some  qualitj?  that  is  altogether  indis putable.  If  it  were  to  be  given  to  wisdom  or  valour,  there might  be  great  disputes,  but  among  brothers  there  can  be [no]  contest  who  is  the  oldest  In  the  beginnings  of society  age  itself  is  very  much  respected ; and  to  this day,  among  the  Tartars,  the  king  is  not  succeeded  by  his son,  but  by  that  one  of  the  roj'al  family  who  is  oldest
 
-Primogeniture,  when  introduced,  would  naturally  occasion succession  by  representation  for  the  following reason  the  younger  brothers  at  first  would  think  it hard  that  their  older  brother  should  be  preferred  to  them, and  if  he  died  they  would  still  think  it  harder  that  his son,  an  infant,  should  come  in  before  them , accordingly m many  places  this  has  been  disputed  in  single  combat Bruce  and  Balliol  disputed  on  this  account.  According to  our  notions,  Balliol  had  the  best  right,  for  he  was descended  from  the  oldest  daughter,  though  Bruce  was a step  nearer  the  common  stock.  The  difficulty  of introducing  this  at  first  gave  rise  to  a new  species  of succession,  by  which,  when  a father  died,  his  estate went  to  his  eldest  son,  but  if  he  died  while  his  children
+Primogeniture,  when  introduced,  would  naturally  occasion succession  by  representation  for  the  following reason  the  younger  brothers  at  first  would  think  it hard  that  their  older  brother  should  be  preferred  to  them, and  if  he  died  they  would  still  think  it  harder  that  his son,  an  infant,  should  come  in  before  them , accordingly m many  places  this  has  been  disputed  in  single  combat
+Bruce  and  Balliol  disputed  on  this  account.  According to  our  notions,  Balliol  had  the  best  right,  for  he  was descended  from  the  oldest  daughter,  though  Bruce  was a step  nearer  the  common  stock.  The  difficulty  of introducing  this  at  first  gave  rise  to  a new  species  of succession,  by  which,  when  a father  died,  his  estate went  to  his  eldest  son,  but  if  he  died  while  his  children
 
 * ‘Non  minus  agitatum  ctiam  tenon  sit  praeferendus  ’ Grotius,
 belhs  et  pugnis  singularibus,  an  De  ture  belli  el  pacts,  hb.  u.  cap  vii. nepos  ex  filio  pnore  filio  pos-  § 30.
@@ -3142,7 +3322,8 @@ I2I
 
 sent  of  the  fellow  citizens  was  asked  and  obtained,  to childless  people  This  was  much  the  same  with  adopting children  * When  a person  died  and  wanted  to  leave  his estate  to  a son  in  exile,  he  would  naturally  request  his neighbours  not  to  take  it  from  him  after  his  own  death.
 This  request  would  be  regarded,  not  so  much  on  account of  its  being  his  will,  as  from  a kind  ol  piety  for  the  dead.
-We  naturally  find  a pleasure  in  remembering  the  last words  of  a friend  and  m executing  his  last  injunctions, the  solemnity  of  the  occasion  deeply  impresses  the mind , besides,  we  enter  as  it  were  into  his  dead  body, and  conceive  what  our  living  souls  would  feel  if  they were  joined  with  his  body,  and  how  much  we  would  be distressed  to  see  our  last  injunctions  not  performed-Such  sentiments  naturally  inclined  men  to  extend property  a little  farther  than  a man’s  lifetime.
+We  naturally  find  a pleasure  in  remembering  the  last words  of  a friend  and  m executing  his  last  injunctions, the  solemnity  of  the  occasion  deeply  impresses  the mind , besides,  we  enter  as  it  were  into  his  dead  body, and  conceive  what  our  living  souls  would  feel  if  they were  joined  with  his  body,  and  how  much  we  would  be distressed  to  see  our  last  injunctions  not  performed-
+Such  sentiments  naturally  inclined  men  to  extend property  a little  farther  than  a man’s  lifetime.
 
 This  seems  to  have  been  the  foundation  of  testamentary succession  It  was  a sort  of  impiety  not  to  comply  with the  father’s  desire,  though  it  was  no  injury  to  deprive  the heir  of  the  estate,  as  there  was  no  law  established  in  his favour,  and  as  his  being  m exile  cut  off  all  reasonable expectation  of  succeeding.  The  injury  is  conceived  to  be done  to  the  dead  person,  as  we  enter  into  what  would  be his  sentiments  were  he  to  live  again  It  is  to  be  observed that  this  practice  is  a considerable  refinement  in  humanitj^, and  never  was  practised  in  a rude  nation.  Before  the twelve  tables  no  Roman  had  a right  to  make  a will  ^ Our Saxon  ancestors  had  no  right  to  dispose  of  their  lands  by testament*,  and  in  the  history  of  the  Old  Testament  we hear  of  no  such  practice  Piety  for  the  dead  could  take
 
@@ -3179,14 +3360,18 @@ tit  xxiii  §§  3-4
 
 “ MS  reads  ‘ for  ’
 
-’ The  Roman  origin  of  entails IS  denied  in  W.of  N bk.  111  ch  11 vol  1 p 388.
+’ The  Roman  origin  of  entails
+IS  denied  in  W.of  N bk.  111  ch  11 vol  1 p 388.
 
 * MS  reads ‘Theodosius  Valen-
-tinus.’ It  IS  difficult  to  account lor  the  statement  in  the  text, which  exaggerates  enornioiisly the  powers  of  the  ecclesiastics Justinian  consideied  it  manifestly absurd  that  they  should  attempt
+tinus.’ It  IS  difficult  to  account lor  the  statement  in  the  text, which  exaggerates  enornioiisly the  powers  of  the  ecclesiastics
+Justinian  consideied  it  manifestly absurd  that  they  should  attempt
 
 to  meddle  with  wills , Cod  hb  1 tit  111  § 40  (41).
 
-“ Perhaps  a rash  inference  from statements  to  the  effect  that anciently  the  probate  of  wills was  111  the  county  court,  where the  bishop  and  sheriff  sat  together, and  that  William  the  Conqueror divided  the  ecclesiastical  from  the civil  jurisdiction  see  Bacon, Nnv  A bt  idgement  of  the  Law,  s ^ Courts  ecclesiastical,  vol  1 p.  618.
+“ Perhaps  a rash  inference  from statements  to  the  effect  that anciently  the  probate  of  wills was  111  the  county  court,  where the  bishop  and  sheriff  sat  together, and  that  William  the  Conqueror divided  the  ecclesiastical  from  the civil  jurisdiction  see  Bacon,
+Nnv  A bt  idgement  of  the  Law,  s ^
+Courts  ecclesiastical,  vol  1 p.  618.
 
 ^ I e Scotland.
 
@@ -3207,10 +3392,12 @@ PRIVATE  LAW
 
 125
 
-5,  Fifth  imy  of  acquiring  Property  • Voluntary  Transference?^
+5,  Fifth  imy  of  acquiring  Property  •
+Voluntary  Transference?^
 
 In  voluntary  transference  two  things  are  required, first,  a declaration  of  the  intention  both  of  the  person who  transfers,  and  of  him  to  whom  it  is  transferred: second,  the  actual  delivery  of  the  thing.  In  most  cases the  first  of  these  is  not  binding  without  the  latter,  because there  is  no  right  without  possession.  If  a man  indeed have  borrowed  a thing  and  afterwards  purchase  it,  there is  no  need  of  delivery,  for  it  is  already  in  his  possession.
-Before  possession  j’ou  can  have  no  right  to  the  thing, though  you  maj-  have  a right  to  make  the  man  keep  his promise  or  contract.  If  I buy  a horse  from  a man, and  before  delivery  he  sell  him  to  a third  person, I cannot  demand  the  horse  from  the  possessor,  but  only from  the  person  who  sold  him  But  if  he  has  been delivered  I can  claim  him  from  any  person  Propert}' therefore  cannot  be  transferred  without  tradition  or delivery  Grotius  indeed  justly  observes  that  in  the transference  of  a -pledge  there  is  no  need  of  delivery, because  in  this  case  the  thing  is  already  in  the  man’s possession*  In  France,  if  a man  declare  his  purpose to  make  a donation,  and  die  before  the  delivery,  the donation  goes  to  the  heir.  This  was  also  a custom among  the  Wisigoths.  In  transferring  the  property  of lands  and  other  large  objects,  what  gives  possession  is  not so  easy  to  determine  As  there  cannot  be  an  actual delivery,  in  our  country  a symbolical  delivery  is  used; an  ear  or  sheaf  of  corn  signifies  the  whole  field,  a stone and  turf,  the  estate  to  the  centre  of  the  earth,  and  the  kej's of  the  door,  the  house.  By  the  Scotch  law,  if  there  be a transference  of  several  estates,  the  purchaser  must be  infeft  in  each.  By  the  English  law  infeftment  in  one
+Before  possession  j’ou  can  have  no  right  to  the  thing, though  you  maj-  have  a right  to  make  the  man  keep  his promise  or  contract.  If  I buy  a horse  from  a man, and  before  delivery  he  sell  him  to  a third  person,
+I cannot  demand  the  horse  from  the  possessor,  but  only from  the  person  who  sold  him  But  if  he  has  been delivered  I can  claim  him  from  any  person  Propert}' therefore  cannot  be  transferred  without  tradition  or delivery  Grotius  indeed  justly  observes  that  in  the transference  of  a -pledge  there  is  no  need  of  delivery, because  in  this  case  the  thing  is  already  in  the  man’s possession*  In  France,  if  a man  declare  his  purpose to  make  a donation,  and  die  before  the  delivery,  the donation  goes  to  the  heir.  This  was  also  a custom among  the  Wisigoths.  In  transferring  the  property  of lands  and  other  large  objects,  what  gives  possession  is  not so  easy  to  determine  As  there  cannot  be  an  actual delivery,  in  our  country  a symbolical  delivery  is  used; an  ear  or  sheaf  of  corn  signifies  the  whole  field,  a stone and  turf,  the  estate  to  the  centre  of  the  earth,  and  the  kej's of  the  door,  the  house.  By  the  Scotch  law,  if  there  be a transference  of  several  estates,  the  purchaser  must be  infeft  in  each.  By  the  English  law  infeftment  in  one
 
 ' De  ture  belli  et  pacts,  lib  11  cap  viii  § 25
 
@@ -3227,7 +3414,8 @@ In  the  time  of  the  civil  wars*  a new  sort  of  delivery  took place  Whe
 
 ’ Sell  ‘ in  the  same  county ' Feoffment,  vol  ii.  p.  492 ; Coke,
 
-® This  should  probably  read  Littleton,  p 253  a ‘as  the  feoffment  and  giving  ’ In  Scotland.  The ‘late  statute’ livery  was  anciently  done  m is  20  Geo.  II  cap.  50. presence  of  the  county  court’  * Of  the  Lancastrians  and  York-See  Bacon,  Abndeement,  s v.  ists.
+® This  should  probably  read  Littleton,  p 253  a
+‘as  the  feoffment  and  giving  ’ In  Scotland.  The ‘late  statute’ livery  was  anciently  done  m is  20  Geo.  II  cap.  50. presence  of  the  county  court’  * Of  the  Lancastrians  and  York-See  Bacon,  Abndeement,  s v.  ists.
 
 I'RIVATt  LAW
 
@@ -3237,7 +3425,9 @@ for  his  own  use  it  was  not  affected  by  forfeiture  , the  person to  wh
 
 [f  6.  Of  Servitudes  ]
 
-The  second  species  of  real  rights  is  servitudes  or  burdens which  one  man  has  on  the  property  of  another  These rights  were  at  first  personal,  as  they  were  entered  into  by a contract  between  the  persons.  It  is  necessary  that  I should  have  a road  to  the  market  town , if  a man’s  estate he  between  me  and  it,  I must  bargain  with  him  for  the privilege  of  a road  through  it.  This  contract  produces only  a personal  right,  though  I should  bind  him  not  to sell  this  estate  without  the  burden , but  here  was  an  mconveniency,  for,  if  the  land  were  sold  and  the  new  proprietor refused  the  road,  I could  not  sue  him  on  a personal  right upon  the  former  proprietor.  Before  I can  come  at  the new  purchaser,  I must  pursue  the  person  from  whom I had  the  right,  who  must  pursue  him  to  whom  he  sold It  If  the  land  has  gone  through  several  hands  this  is very  tedious  and  inconvenient  The  law,  to  remedy  this, made  servitudes  real  rights,  demandable  a quommqiie possessore
+The  second  species  of  real  rights  is  servitudes  or  burdens which  one  man  has  on  the  property  of  another  These rights  were  at  first  personal,  as  they  were  entered  into  by a contract  between  the  persons.  It  is  necessary  that  I should  have  a road  to  the  market  town , if  a man’s  estate he  between  me  and  it,  I must  bargain  with  him  for  the privilege  of  a road  through  it.  This  contract  produces only  a personal  right,  though  I should  bind  him  not  to sell  this  estate  without  the  burden , but  here  was  an  mconveniency,  for,  if  the  land  were  sold  and  the  new  proprietor refused  the  road,  I could  not  sue  him  on  a personal  right upon  the  former  proprietor.  Before  I can  come  at  the new  purchaser,  I must  pursue  the  person  from  whom
+I had  the  right,  who  must  pursue  him  to  whom  he  sold
+It  If  the  land  has  gone  through  several  hands  this  is very  tedious  and  inconvenient  The  law,  to  remedy  this, made  servitudes  real  rights,  demandable  a quommqiie possessore
 
 Servitudes  were  rusftcae,  such  as  the  right  of  a road to  the  town,  or  to  the  river,  and  of  feeding  so  many  cows on  another  man’s  pasture  grounds,  or  tirbanae,  such  as the  right  of  leaning  the  beams  of  my  house  on  your gable,  the  right  of  obliging  him  who  is  proprietor  of  the under-story  to  make  his  wall  strong  enough  to  support mine,  and  the  like.  These  are  all  naturally  personal  rights and  are  only  made  real  by  lawyers.  Life  rents  on  estates and  many  other  things  are  also  servitudes,  and  are  properly personal.  Feudal  burdens  were  only  persons’  rights,  and therefore  every  new  vassal  must  renew  his  homage  and the  promise  of  fealty.
 
@@ -3272,7 +3462,8 @@ All  pledges  are  naturally  personal  rights,  and  are  only made  real  by  
 
 Exclusive  privileges  are  the  last  division  of  real  rights.
 Among  these  is  the  right  of  inheritance,  which  is  not  a creature  of  the  civil  law,  but  arises  from  nature.  The  heir, previous  to  any  other  person,  has  a privilege  of  demanding what  belonged  to  the  deceased,  and  after  he  is  admitted heir  It  IS  his  real  property.  Again,  if  a person  start  a wild beast,  he  has  an  exclusive  pnvilege  of  pursuing,  and  whatever person  comes  in  upon  the  chase  is  liable  to  punishment® because  he  breaks  in  upon  his  exclusive  pnvilege.
-In  the  year  1701  an  English  man-of-war  engaged  with  a French  merchant  fleet  under  convoy,  which  was  just  about to  fall  into  their  hands,  when  a Scotch  pnvateer  came  and carried  off  the  prize.  A lawsuit  commenced  and  the  Scotch pnvateer  was  declared  guilty  of  breach  of  property,  but upon  strict  inquiry  we  shall  find  that  it  was  only  breach of  privilege®.  Though  these  and  some  other  exclusive
+In  the  year  1701  an  English  man-of-war  engaged  with  a
+French  merchant  fleet  under  convoy,  which  was  just  about to  fall  into  their  hands,  when  a Scotch  pnvateer  came  and carried  off  the  prize.  A lawsuit  commenced  and  the  Scotch pnvateer  was  declared  guilty  of  breach  of  property,  but upon  strict  inquiry  we  shall  find  that  it  was  only  breach of  privilege®.  Though  these  and  some  other  exclusive
 
 ' I e the  practice  of  the  courts  No  such  case  appears  to  have
 
@@ -3362,7 +3553,8 @@ There  are  some  questions  concerning  contracts  much agitated  by  lawyers, 
 
 [^10.  0/ Ouasi-Coiiirad]
 
-Quasi-contract  is  founded  on  the  duty  of  restitution If  you  find  a watch  on  the  way,  you  are  obliged  to  restore it  by  the  right  of  property,  because  a man  loses  not property  with  possession.  But  if  you  and  I balance accounts,  and  jmu  pay  me  a sum  which  both  think  due, but  you  afterwards  find  you  did  not  owe  that  sum,  how
+Quasi-contract  is  founded  on  the  duty  of  restitution
+If  you  find  a watch  on  the  way,  you  are  obliged  to  restore it  by  the  right  of  property,  because  a man  loses  not property  with  possession.  But  if  you  and  I balance accounts,  and  jmu  pay  me  a sum  which  both  think  due, but  you  afterwards  find  you  did  not  owe  that  sum,  how
 
 ’ Pufendorf,  De  litre  naturae  et  iur  le  commerce,  1734  (in  Daire’s gentium,  lib.  v cap  vu  § 6.  Econonuktes  Jinancters,  p 721),  and
 
@@ -3409,7 +3601,8 @@ is  not  a crime,  unless  it  be  through  some  fraudulent intention.
 
 The  greatest  crime  that  can  be  done  against  any  person is  murder,  of  which  the  natural  punishment  is  death,  not  as a compensation,  but  as  a reasonable  retaliation.  In  every civilized  nation  death  has  been  the  punishment  of  the murderer,  but  in  barbarous  nations  a pecuniary  compensation was  accepted  of,  because  then  government  was  weak, and  durst  not  meddle  in  the  quarrels  of  individuals  unless in  the  way  of  mediation.  In  the  age  of  hunters  particularly there  was  little  more  than  the  name  of  authority,  and  a man of  superior  influence  can  do  no  more  than  persuade  the parties  to  an  agreement  When  one  man  killed  another, the  whole  society  met  and  advised  the  one  party  to  give, and  the  other  to  take,  a compensation.  In  America  when one  member  of  a family  kills  another,  the  society  does  not intermeddle  with  them,  as  this  cannot  hurt  the  peace  of the  society,  they  only  take  notice  of  it  when  one  family attacks  another^.  It  was  long  before  the  government could  call  a man  before  them  and  tell  him  what  he  must do,  because  it  was  long  before  people  would  submit  to such  absolute  authority
 
-In  the  laws  of  all  nations  we  have  the  remains  of  this ancient  state  of  weakness.  When  government  became more  powerful,  the  murderer  was  not  only  obliged  to  make a compensation  to  the  relations  of  the  slam,  but  likewise  to the  public,  w'ho  were  put  to  the  trouble  of  lending  him their  protection,  on  that  occasion,  against  the  revenge  of those  who  were  concerned.  This  was  the  state  of  criminal law  among  the  Germans  at  the  declension  of  the  Roman Empire.  The  Germans  were  much  farther  advanced  than the  Americans  at  this  day  Though  they  seldom  punished with  death,  yet  they  seemed  to  make  the  punishment  in some  measure  proportioned  to  the  crime.  A price  was  set
+In  the  laws  of  all  nations  we  have  the  remains  of  this ancient  state  of  weakness.  When  government  became more  powerful,  the  murderer  was  not  only  obliged  to  make a compensation  to  the  relations  of  the  slam,  but  likewise  to the  public,  w'ho  were  put  to  the  trouble  of  lending  him their  protection,  on  that  occasion,  against  the  revenge  of those  who  were  concerned.  This  was  the  state  of  criminal law  among  the  Germans  at  the  declension  of  the  Roman
+Empire.  The  Germans  were  much  farther  advanced  than the  Americans  at  this  day  Though  they  seldom  punished with  death,  yet  they  seemed  to  make  the  punishment  in some  measure  proportioned  to  the  crime.  A price  was  set
 
 * Lafitau,  Mceurs  des  sauvages  Amei  tqiiains,  tom.  1.  pp.  486,  487, 490.
 See  above,  p is-
@@ -3472,19 +3665,24 @@ Our  resentment  naturally  falls  upon  inanimate  as  well as  animate  object
 
 cap.  6 (6  Ann  cap  9 in  Slaliites
 
-of  the  Realm)  The  indulgence had  already  been  extended  to women  (who  were  of  course  incapable of  obtaining  benefit  of clergy)  by  3 W and  M cap  9 The  account  of  the  origin  of benefit  of  clergy  m the  text  is far  from  accurate
+of  the  Realm)  The  indulgence had  already  been  extended  to women  (who  were  of  course  incapable of  obtaining  benefit  of clergy)  by  3 W and  M cap  9
+The  account  of  the  origin  of benefit  of  clergy  m the  text  is far  from  accurate
 
-® Not  quite  accurately  put  See Hawkins,  Pleas  of  the  Crown,  bk.  1.
+® Not  quite  accurately  put  See
+Hawkins,  Pleas  of  the  Crown,  bk.  1.
 
 ch.  XXIX  § 25
 
-® This  IS  erroneous,  as  nothing annexed  to  the  freehold  could be  deodand  Probably  ‘house’ IS  a copyist’s  error  for  ‘ horse.’
+® This  IS  erroneous,  as  nothing annexed  to  the  freehold  could be  deodand  Probably  ‘house’
+IS  a copyist’s  error  for  ‘ horse.’
 
 142
 
 PART,  I : JUSlICt,
 
-If  he  was  killed  [by  falling]  from  the  w'hcel  of  a wagon standing,  only  that  wheel  was  deodand,  but  if  the  wagon was  in  motion,  the  whole  team  was  forfeited.  It  was long  questioned  if  a ship  was  forfeited  by  a man  being killed  in  it,  but  as  mariners  are  so  much  exposed,  it  was thought  hard  that  it  should  h A person  may  also  be  injured  in  his  body  by  demembration, mutilation,  assault  and  batterj"-,  or  restraint  on  his liberty.  Maiming  and  mutilation  originally  by  the  Roman law  were  compensated  for  in  the  same  way  with  murder, and  if  the  person  was  incapable,  with  the  assistance  of  his friends,  to  paj-  the  compensation,  he  was  given  over  to  the person  maimed,  to  be  maimed  in  the  same  manner,  as  we are  acquainted  by  the  Salic  law',  w'hich  gives  us  the  form  of their  procedure.  In  the  same  manner  all  hurts  among many  nations,  particularly  among  the  Lombards,  w'ere compounded  for , they  paid  so  much  for  a tooth,  so  much more  if  it  was  a foretooth,  so  much  for  two  teeth,  but,  what is  very  remarkable,  though  twenty  were  knocked  out,  the injured  person  could  claim  no  more  than  the  price  of  three They  had  a precise  sum  for  every  member  of  the  body Among  the  Romans,  if  a man  could  not  pay  his  composition, he  w'as  obliged  to  make  satisfaction  b}'  the  law^  of  retaliation ; he  received  as  manj'  blow's  as  he  gave.  An  eye  w^ent  for an  eye,  and  a tooth  for  a tooth.  This  custom  continued long,  and  is  in  general  reasonable,  but  in  some  cases  it  is not  proper  If  a man  got  his  arm  broken  in  wrestling, it  was  hard  that  another’s  should  be  broken  for  it  m cold blood  In  some  cases  it  was  impracticable,  as  when  a man causes  an  abortion  in  a w'oman,  he  could  not  be  punished in  the  same  manner  This  custom  by  degrees  went  out, and  pecuniary  fines,  according  to  the  circumstances  of him  w'ho  was  to  pay  them,  were  introduced,  and  the praetor  at  Rome  caused  them  to  be  received,  but  in  some countries  it  continued  longer,  and  there  are  remains  of  it
+If  he  was  killed  [by  falling]  from  the  w'hcel  of  a wagon standing,  only  that  wheel  was  deodand,  but  if  the  wagon was  in  motion,  the  whole  team  was  forfeited.  It  was long  questioned  if  a ship  was  forfeited  by  a man  being killed  in  it,  but  as  mariners  are  so  much  exposed,  it  was thought  hard  that  it  should  h
+A person  may  also  be  injured  in  his  body  by  demembration, mutilation,  assault  and  batterj"-,  or  restraint  on  his liberty.  Maiming  and  mutilation  originally  by  the  Roman law  were  compensated  for  in  the  same  way  with  murder, and  if  the  person  was  incapable,  with  the  assistance  of  his friends,  to  paj-  the  compensation,  he  was  given  over  to  the person  maimed,  to  be  maimed  in  the  same  manner,  as  we are  acquainted  by  the  Salic  law',  w'hich  gives  us  the  form  of their  procedure.  In  the  same  manner  all  hurts  among many  nations,  particularly  among  the  Lombards,  w'ere compounded  for , they  paid  so  much  for  a tooth,  so  much more  if  it  was  a foretooth,  so  much  for  two  teeth,  but,  what is  very  remarkable,  though  twenty  were  knocked  out,  the injured  person  could  claim  no  more  than  the  price  of  three They  had  a precise  sum  for  every  member  of  the  body
+Among  the  Romans,  if  a man  could  not  pay  his  composition, he  w'as  obliged  to  make  satisfaction  b}'  the  law^  of  retaliation ; he  received  as  manj'  blow's  as  he  gave.  An  eye  w^ent  for an  eye,  and  a tooth  for  a tooth.  This  custom  continued long,  and  is  in  general  reasonable,  but  in  some  cases  it  is not  proper  If  a man  got  his  arm  broken  in  wrestling, it  was  hard  that  another’s  should  be  broken  for  it  m cold blood  In  some  cases  it  was  impracticable,  as  when  a man causes  an  abortion  in  a w'oman,  he  could  not  be  punished in  the  same  manner  This  custom  by  degrees  went  out, and  pecuniary  fines,  according  to  the  circumstances  of him  w'ho  was  to  pay  them,  were  introduced,  and  the praetor  at  Rome  caused  them  to  be  received,  but  in  some countries  it  continued  longer,  and  there  are  remains  of  it
 * Hawkins,  Pleas  of  the  Cromi,  bk.  1 ch  xxvi.
 
 PRIVATE  LAW
@@ -3498,10 +3696,16 @@ He  was  therefore  b}'^  the  Coventry  Act  found  guilty  of deliberate  mali
 
 A man  may  also  be  injured  by  assault  and  battery.  When a person  is  put  to  bodily  fear  it  is  assault,  and  when  he IS  actually  beat  it  is  battery.  Originally  no  assault  by words  subjected  to  punishment,  unless  there  was  likewise
 
-^ Theterm'mayhem’ or'maim’ was  properly  applied  only  to  such injuries.  Hawkins,  Pleas  of  the Crown,  bk  i ch  xliv  § i ® 22  and  23  Car  II  cap  i ® ‘ The  Prince  of  Wales  ’ is  an extraordinary  mistake  for  ‘ the king’s  son,’  1 e Monmouth.  Rapm’s  account  is  that  the  attack  on Sir  John  ‘was,  by  the  king’s  order, committed  to  the  Duke  of  Monmouth, his  natural  son,  and  the Duke  had  employed  some  other persons,  who  after  the  deed  retired to  his  house  ’ History  of  England, translated  by  Tindal,  vol  11. p.  658  Sir  John’s  nose  was  slit
+^ Theterm'mayhem’ or'maim’ was  properly  applied  only  to  such injuries.  Hawkins,  Pleas  of  the
+Crown,  bk  i ch  xliv  § i ® 22  and  23  Car  II  cap  i ® ‘ The  Prince  of  Wales  ’ is  an extraordinary  mistake  for  ‘ the king’s  son,’  1 e Monmouth.  Rapm’s  account  is  that  the  attack  on
+Sir  John  ‘was,  by  the  king’s  order, committed  to  the  Duke  of  Monmouth, his  natural  son,  and  the
+Duke  had  employed  some  other persons,  who  after  the  deed  retired to  his  house  ’ History  of  England, translated  by  Tindal,  vol  11. p.  658  Sir  John’s  nose  was  slit
 
 * In  1721  Arundel  Cooke  or
-Coke,  an  attorney,  was  tried  at the  Suffolk  assizes  with  John Woodburne,  his  hired  accomplice, for  lying  in  wait  for  and  disfiguring his  brother-in-law,  who  had just  been  supping  with  him Attempt  to  murder  was  not  at that  time  a capital  offence,  and there  is  no  doubt  that  Cooke  did intend  to  murder  his  brother-inlaw,  and  not  merely  to  maim  him Yet  both  criminals  were  condemned, as  stated  in  the  text, and  executed.  State  Trials,  '730, vol  VI  pp.  212-228
+Coke,  an  attorney,  was  tried  at the  Suffolk  assizes  with  John
+Woodburne,  his  hired  accomplice, for  lying  in  wait  for  and  disfiguring his  brother-in-law,  who  had just  been  supping  with  him
+Attempt  to  murder  was  not  at that  time  a capital  offence,  and there  is  no  doubt  that  Cooke  did intend  to  murder  his  brother-inlaw,  and  not  merely  to  maim  him
+Yet  both  criminals  were  condemned, as  stated  in  the  text, and  executed.  State  Trials,  '730, vol  VI  pp.  212-228
 
 P.-%KT  1 : JCSTJCE
 
@@ -3576,7 +3780,8 @@ PART  I : JUSTICE
 
 148
 
-the  thirteenth  centurj^  this  crime  has  been  punished capitally.  The  vassals  of  great  lords  were  continually making  incursions  into  the  neighbouring  territories  and carrying  off  booty.  When  government  came  to  be established,  it  naturally  punished  most  severely  those crimes  to  which  men  had  the  greatest  propensity,  and consequently  endeav'oured  to  restrain  this  practice.  The Emperor  Barbarossa  first  made  this  crime  capital,  and  he uas  followed  bj'  all  civilized  nations,  though  undoubtedlj'  the  punishment  is  too  great,  for  a thief  is  but  a petty mean  creature  and  does  not  excite  a very  high  degree of  resentment;  he  seems  to  be  in  some  degree  below this  passion.  By  the  old  Scotch  law  theft  in  a landed gentleman  was  considered  as  treason',  because  the  gentry were  considered  as  theabettors  and  assistants  of  thieves and  vagrants,  and,  as  they  made  war  on  one  another,  which looked  like  an  usurpation  of  sovereignt}',  they  were considered  as  guilty  of  treason.  By  the  English  law  any theft  below  a shilling  was  punished  with  the  pillorj'-,  and above  that  with  death.  In  Scotland  it  requires  a much greater  sum'^.  Nothing  is  theft  with  us  but  what  belongs to  particular  persons  The  man  who  stole  deer  in a forest  or  pigeons  at  a distance  from  a pigeon-house could  not  be  punished  till  by  a late  statute®.  Housebreaking indeed,  though  there  was  not  the  value  of a shilling  carried  off,  was  punished  capitally  Such punishments,  however  necessary  once,  are  certainly  now too  severe.  Government  [was]  at  first  weak,  and  could not  punish  crimes,  but  w'as  obliged  to  interpose  in  those cases  in  which  the  interest  of  society  was  concerned ; but
+the  thirteenth  centurj^  this  crime  has  been  punished capitally.  The  vassals  of  great  lords  were  continually making  incursions  into  the  neighbouring  territories  and carrying  off  booty.  When  government  came  to  be established,  it  naturally  punished  most  severely  those crimes  to  which  men  had  the  greatest  propensity,  and consequently  endeav'oured  to  restrain  this  practice.  The
+Emperor  Barbarossa  first  made  this  crime  capital,  and  he uas  followed  bj'  all  civilized  nations,  though  undoubtedlj'  the  punishment  is  too  great,  for  a thief  is  but  a petty mean  creature  and  does  not  excite  a very  high  degree of  resentment;  he  seems  to  be  in  some  degree  below this  passion.  By  the  old  Scotch  law  theft  in  a landed gentleman  was  considered  as  treason',  because  the  gentry were  considered  as  theabettors  and  assistants  of  thieves and  vagrants,  and,  as  they  made  war  on  one  another,  which looked  like  an  usurpation  of  sovereignt}',  they  were considered  as  guilty  of  treason.  By  the  English  law  any theft  below  a shilling  was  punished  with  the  pillorj'-,  and above  that  with  death.  In  Scotland  it  requires  a much greater  sum'^.  Nothing  is  theft  with  us  but  what  belongs to  particular  persons  The  man  who  stole  deer  in a forest  or  pigeons  at  a distance  from  a pigeon-house could  not  be  punished  till  by  a late  statute®.  Housebreaking indeed,  though  there  was  not  the  value  of a shilling  carried  off,  was  punished  capitally  Such punishments,  however  necessary  once,  are  certainly  now too  severe.  Government  [was]  at  first  weak,  and  could not  punish  crimes,  but  w'as  obliged  to  interpose  in  those cases  in  which  the  interest  of  society  was  concerned ; but
 
 ’ ‘One  circumstance  in  the  “ No  sum  was  specified,  many offender,  namel}',  his  being  a circumstances  besides  value lauded  man,  formerly  made  the  being  taken  into  account, punishment  of  this  crime  [theft]  ’aGeo  III,cap.29,o^moreprob• to  be  that  of  high  treason  ’ Bayne,  ably  an  error  for  ‘ late  statutes ' iHslttuhons  of  the  Crinunal  Law  MacDouall,  InsUhite,  vol  1 p 594 ; of  Stotland,  •p  46.  'Ba.con,  Abridgement,  s v ‘Game.’
 
@@ -3590,7 +3795,8 @@ Robbery,  as  it  puts  a man  to  the  greatest  bodil}^  fear  is subjected  t
 
 Piracy  is  punished  still  more  severely  ®.
 
-A man  may  be  injured  m his  personal  estate  by  fraud or  forgery.  The  natural  punishment  of  the  dolus  malus IS  not  death,  but  some  sort  of  ignominy  such  as  the  pillory.
+A man  may  be  injured  m his  personal  estate  by  fraud or  forgery.  The  natural  punishment  of  the  dolus  malus
+IS  not  death,  but  some  sort  of  ignominy  such  as  the  pillory.
 Some  frauds,  however,  on  account  of  the  facility  and security  with  which  they  may  be  committed,  and  the  loss which  they  occasion,  are  justly  subjected  to  capital  punishment. When  an  insured  ship,  for  instance,  is  cast  away, It  is  difficult  to  prove  that  it  was  done  by  fraud ; but  if  she be  insured  to  the  full  value  there  is  a great  temptation  to cast  her  away,  and  therefore  the  law,  in  order  to  intimidate the  merchant,  made  death  the  punishment  ^ It  was  a question whether  a ship  ought  to  be  insured  for  her  value  at  the port  whence  she  sets  out,  or  at  the  port  to  which  she  is
 
 ‘ ‘ A husband  his  wife  ’ should  compel  him  to  sell  them  to  him be  ‘ a wife  her  husband  ’ against  his  will,  he  is  guilty  of
@@ -3608,7 +3814,8 @@ PART  r : JUSTICt
 bound,  and  it  was  determined  that  it  should  be  at  the  port where  she  sets  out.  If  a Glasgow  merchant  sends  out a ship  with  £'3000  worth  of  goods  for  Virginia,  the}"^  are worth  more  than  £^000  when  they  arrive  there;  and  if the  merchant  were  allowed  to  insure  for  this  last  sum  he would  have  a great  temptation  to  make  shipwreck  of  her.
 He  can  expect  no  more  when  he  is  at  the  expense  of  taking his  goods  to  Virginia ; he  may  meet  with  bad  debtors,  and he  can  lose  nothing  by  the  insurers.  In  the  same  manner it  was  anciently  capital  to  steal  anything  from  the  plough, as  it  was  so  much  exposed^.
 
-In  England  a bankrupt  may  have  a discharge  on  surrendering himself  and  all  his  effects,  but  as  he  has  it  in  his power  to  defraud  his  creditors,  if  he  does  not  give  up  all he  has,  he  is  punishable  by  deaths  Forgery  is  also punished  capitally,  and  nobody  complains  that  this  punishment is  too  severe,  because  when  contracts  sustain  action property  can  never  be  secure  unless  the  forging  of  false ones  be  restrained.  However,  the  forgery  of  every  deed IS  not  capital  but  only  the  forgery  of  deeds  payable  to  the bearer  on  demand,  because  any  forgery  of  a deed  regarding the  conveyance  of  land  may  easily  be  discovered  before any  damage  be  done.
+In  England  a bankrupt  may  have  a discharge  on  surrendering himself  and  all  his  effects,  but  as  he  has  it  in  his power  to  defraud  his  creditors,  if  he  does  not  give  up  all he  has,  he  is  punishable  by  deaths  Forgery  is  also punished  capitally,  and  nobody  complains  that  this  punishment is  too  severe,  because  when  contracts  sustain  action property  can  never  be  secure  unless  the  forging  of  false ones  be  restrained.  However,  the  forgery  of  every  deed
+IS  not  capital  but  only  the  forgery  of  deeds  payable  to  the bearer  on  demand,  because  any  forgery  of  a deed  regarding the  conveyance  of  land  may  easily  be  discovered  before any  damage  be  done.
 
 Perjury  is  not  punished  capitally
 
@@ -3622,7 +3829,8 @@ PRIVATE  LAW
 
 151
 
-to  crimes,  for  when  the  king  or  the  injured  person  choose to  drop  prosecution  or  to  give  a pardon,  the  person  is free.  Thirdly,  by  prescription.  If  a debt  be  not  claimed within  a certain  time  the  debtor  is  free.  This  is  very reasonable,  for  if  a debt  be  not  claimed  for  a long  time the  negligence  of  the  debtor  is  encouraged.  By  the Scotch  law,  if  he  call  for  neither  principal  nor  interest of  a bond  for  forty  years,  it  very  justly  prescribes.  Nobody of  common  prudence  would  neglect  any  part  of  his affairs  for  fort}'  years,  if  ever  he  intended  to  meddle with  them  again  According  to  strict  law,  if  the  interest be  demanded  in  the  thirty-ninth  year  the  capital  does not  prescribe.  Crimes  likewise  prescribe,  and  it  is  reasonable that  they  should,  whether  they  be  punished from  a sympathy  with  the  resentment  of  the  sufferer,  or from  public  utility,  or  to  satisfy  the  public.  Resentment wears  out  in  a few  years,  and  a person  who  has  behaved well  for  twenty  years,  the  time  fixed  on  by  our  law,  cannot be  very  dangerous  to  the  public.  Appeals  by  the  English law  prescribe  in  one  year^ ; but  an  indictment  does  not prescribe  so  soon®,  because  the  king  prosecutes  for public  security  and  not  to  gratify  private  resentment,  and therefore  the  law  favours  his  claim.  At  any  rate  it  would be  unreasonable  to  prosecute  a man  fora  crime  committed forty  3'ears  ago,  because  he  may  now  be  a quite  different man  from  what  he  was  then  Besides,  the  thing  is  quite forgotten,  and  the  end  of  punishing  and  public  example  is entirely  lost.  Treason  itself  prescribes  in  a few  years®.
+to  crimes,  for  when  the  king  or  the  injured  person  choose to  drop  prosecution  or  to  give  a pardon,  the  person  is free.  Thirdly,  by  prescription.  If  a debt  be  not  claimed within  a certain  time  the  debtor  is  free.  This  is  very reasonable,  for  if  a debt  be  not  claimed  for  a long  time the  negligence  of  the  debtor  is  encouraged.  By  the
+Scotch  law,  if  he  call  for  neither  principal  nor  interest of  a bond  for  forty  years,  it  very  justly  prescribes.  Nobody of  common  prudence  would  neglect  any  part  of  his affairs  for  fort}'  years,  if  ever  he  intended  to  meddle with  them  again  According  to  strict  law,  if  the  interest be  demanded  in  the  thirty-ninth  year  the  capital  does not  prescribe.  Crimes  likewise  prescribe,  and  it  is  reasonable that  they  should,  whether  they  be  punished from  a sympathy  with  the  resentment  of  the  sufferer,  or from  public  utility,  or  to  satisfy  the  public.  Resentment wears  out  in  a few  years,  and  a person  who  has  behaved well  for  twenty  years,  the  time  fixed  on  by  our  law,  cannot be  very  dangerous  to  the  public.  Appeals  by  the  English law  prescribe  in  one  year^ ; but  an  indictment  does  not prescribe  so  soon®,  because  the  king  prosecutes  for public  security  and  not  to  gratify  private  resentment,  and therefore  the  law  favours  his  claim.  At  any  rate  it  would be  unreasonable  to  prosecute  a man  fora  crime  committed forty  3'ears  ago,  because  he  may  now  be  a quite  different man  from  what  he  was  then  Besides,  the  thing  is  quite forgotten,  and  the  end  of  punishing  and  public  example  is entirely  lost.  Treason  itself  prescribes  in  a few  years®.
 From  a resentment  in  law,  however,  if  sentence  have actually  passed  upon  a person,  and  he  have  made  his  escape, he  may  be  executed  on  his  former  sentence : the  escape  is considered  as  a new  crime.  However,  this  is  not  very
 
 * This  applies  only  to  appeals  ® Jbtd.  ch.  xxvi.  § 41.
@@ -3671,7 +3879,8 @@ CLEANLINESS  AND  SECURITY
 
 155
 
-only  two  or  three  simple  regulations.  Yet  in  Paris  scarce a night  passes  without  somebody  being  killed,  while  in London,  which  is  a larger  city,  there  are  scarce  three  or four  in  a year.  On  this  account  one  would  be  apt  to  think, that  the  more  police  there  is  the  less  security , but  this  is not  the  cause.  In  England  as  well  as  in  France,  during the  time  of  the  feudal  government,  and  as  late  as  Queen Elizabeth’s  reign,  great  numbers  of  retainers  were  kept idle  about  the  noblemen’s  houses  to  keep  the  tenants  m awe.  These  retainers,  when  turned  out,  had  no  other  way of  getting  their  subsistence  but  by  committing  robberies, and  living  on  plunder,  which  occasioned  the  greatest disorder.  A remain  of  the  feudal  manners,  still  preserved in  France,  gives  occasion  to  the  difference.  The  nobility at  Pans  keep  far  more  menial  servants  than  ours,  who are  often  turned  out  on  their  own  account  or  through  the caprice  of  their  masters,  and,  being  in  the  most  indigent circumstances,  are  forced  to  commit  the  most  dreadful crimes.  In  Glasgow,  where  almost  nobody  has  more than  one  servant,  there  are  fewer  capital  crimes  than  m Edinburgh.  In  Glasgow  there  is  not  one  in  several  years ; but  not  a year  passes  in  Edinburgh  without  some  such disorders  Upon  this  pnnciple,  therefore,  it  is  not  so much  the  police  that  prevents  the  commission  of  crimes as  the  having  as  few  persons  as  possible  to  live  upon others.  Nothing  tends  so  much  to  corrupt  mankind  as dependency,  while  independency  still  increases  the  honesty of  the  people.
+only  two  or  three  simple  regulations.  Yet  in  Paris  scarce a night  passes  without  somebody  being  killed,  while  in
+London,  which  is  a larger  city,  there  are  scarce  three  or four  in  a year.  On  this  account  one  would  be  apt  to  think, that  the  more  police  there  is  the  less  security , but  this  is not  the  cause.  In  England  as  well  as  in  France,  during the  time  of  the  feudal  government,  and  as  late  as  Queen Elizabeth’s  reign,  great  numbers  of  retainers  were  kept idle  about  the  noblemen’s  houses  to  keep  the  tenants  m awe.  These  retainers,  when  turned  out,  had  no  other  way of  getting  their  subsistence  but  by  committing  robberies, and  living  on  plunder,  which  occasioned  the  greatest disorder.  A remain  of  the  feudal  manners,  still  preserved in  France,  gives  occasion  to  the  difference.  The  nobility at  Pans  keep  far  more  menial  servants  than  ours,  who are  often  turned  out  on  their  own  account  or  through  the caprice  of  their  masters,  and,  being  in  the  most  indigent circumstances,  are  forced  to  commit  the  most  dreadful crimes.  In  Glasgow,  where  almost  nobody  has  more than  one  servant,  there  are  fewer  capital  crimes  than  m Edinburgh.  In  Glasgow  there  is  not  one  in  several  years ; but  not  a year  passes  in  Edinburgh  without  some  such disorders  Upon  this  pnnciple,  therefore,  it  is  not  so much  the  police  that  prevents  the  commission  of  crimes as  the  having  as  few  persons  as  possible  to  live  upon others.  Nothing  tends  so  much  to  corrupt  mankind  as dependency,  while  independency  still  increases  the  honesty of  the  people.
 
 The  establishment  of  commerce  and  manufactures,  which brings  about  this  independency,  is  the  best  police  for  preventing crimes*.  The  common  people  have  better  wages  in
 
@@ -3753,12 +3962,14 @@ In  an  uncivilized  nation,  and  where  labour  is  undivided*, everything  is
 The  woollen  coat  he  wears  requires  very  considerable preparations — the  wool-gatherer,  the  dresser,  the  spinster, the  dj^er,  the  weaver,  the  tailor,  and  many  more,  must  all be  employed  before  the  labourer  is  clothed.  The  tools by  which  all  this  is  effectuated  employ  a still  greater number  of  artists — the  loom-maker,  miln-wright,  ropemaker,  not  to  mention  the  bricklayer,  the  tree-feller,  the miner,  the  smelter,  the  forger,  the  smith,  &c.  Besides  his dress,  consider  all  his  household  furniture,  his  coarse linens,  his  shoes,  his  coals  dug  out  of  the  earth  or  brought by  sea,  his  kitchen  utensils  and  different  plates,  those  that are  employed  in  providing  his  bread  and  beer,  the  sower, the  brewer,  the  reaper,  the  baker,  his  glass  windows  and the  art  required  in  preparing  [them],  without  which  our northern  climate  could  hardly  be  inhabited.  When  we examine  the  conveniences  of  the  day  labourer,  we  find
 
 ^ The  term  ‘ division  of  labour’ does  not  appear  to  be  an  old  one.
-Mandeville,  in  part  11.  (published in  1729)  of  the  Fable  of  the  Bees, Dialogue  vi.  p 335,  makes  Cleomenes  say  that  people  enjoying quiet  will  soon  learn  ‘ to  divide  and subdivide  their  labour,’  but  Horatms  does  not  understand  the
+Mandeville,  in  part  11.  (published in  1729)  of  the  Fable  of  the  Bees,
+Dialogue  vi.  p 335,  makes  Cleomenes  say  that  people  enjoying quiet  will  soon  learn  ‘ to  divide  and subdivide  their  labour,’  but  Horatms  does  not  understand  the
 
 phrase  without  explanation  See too  the  index  to  part  11.  s.v.
 Labour.
 
-® I.  e of  course,  American Indian  ‘A  king  of  a large  and fruitful  territory  there  [America], feeds,  lodges,  and  is  clad  worse than  a day  labourer  in  England.’
+® I.  e of  course,  American
+Indian  ‘A  king  of  a large  and fruitful  territory  there  [America], feeds,  lodges,  and  is  clad  worse than  a day  labourer  in  England.’
 Locke,  Civil  Government,  § 41.
 
 i62
@@ -3775,7 +3986,8 @@ In  a civilized  society,  though  there  is  a division  of  labour,
 
 CHEAPNESS  OR  PLENTY  163
 
-there  is  no  equal  division,  for  there  are  a good  many  who work  none  at  all  The  division  of  opulence  is  not  according to  the  work.  The  opulence  of  the  merchant  is  greater than  that  of  all  his  clerks,  though  he  works  less*;  and they  again  have  six  times  more  than  an  equal  number of  artisans,  who  are  more  emplo3'ed  The  artisan  who works  at  his  ease  within  doors  has  far  more  than  the  poor labourer  who  trudges  up  and  down  without  intermission Thus,  he  who  as  it  were  bears  the  burden  of  societ}'^,  has the  fewest  advantages.
+there  is  no  equal  division,  for  there  are  a good  many  who work  none  at  all  The  division  of  opulence  is  not  according to  the  work.  The  opulence  of  the  merchant  is  greater than  that  of  all  his  clerks,  though  he  works  less*;  and they  again  have  six  times  more  than  an  equal  number of  artisans,  who  are  more  emplo3'ed  The  artisan  who works  at  his  ease  within  doors  has  far  more  than  the  poor labourer  who  trudges  up  and  down  without  intermission
+Thus,  he  who  as  it  were  bears  the  burden  of  societ}'^,  has the  fewest  advantages.
 
 [J  4.  H(m  the  Division  of  Labour  multiplies the  Product  1
 
@@ -3800,11 +4012,14 @@ them  in  the  paper,  being  in  all  eighteen  ’ By  this  division every  o
 
 When  labour  is  thus  divided,  and  so  much  done  by  one man  m proportion,  the  surplus  above  their  maintenance is  considerable,  which  each  man  can  exchange  for  a fourth  ^ of  what  he  could  have  done  if  he  had  finished  it  alone.
 
-’ W of  N \>\i  1 ch.  1 vol  1 pp 6,  7.  The  fifth  volume^  of  the Eucyclopeche,  1755,  s v ‘ Epingle,’ contains  an  elaborate  description of  the  eighteen  operations,  contributed by  ‘ M.  Delaire,  qui  decrivait  la  fabrication  de  I’epingle dans  les  ateliers  meme  des ouvriers,  . . tandis  qu’il
+’ W of  N \>\i  1 ch.  1 vol  1 pp 6,  7.  The  fifth  volume^  of  the
+Eucyclopeche,  1755,  s v ‘ Epingle,’ contains  an  elaborate  description of  the  eighteen  operations,  contributed by  ‘ M.  Delaire,  qui  decrivait  la  fabrication  de  I’epingle dans  les  ateliers  meme  des ouvriers,  . . tandis  qu’il
 
-faisait  imprimer  a Pans  son analyse  du  chancelier  Bacon,’ (p  807)  If  Adam  Smith  had relied  on  an  English  authority, he  might  have  mentioned  a larger number  ‘ Notwithstanding  that there  is  scarce  any  commodity cheaper  than  pins,  there  is  none that  passes  through  more  hands ere  they  come  to  be  sold.  They reckon  twenty-five  workmen successively  employed  in  each  pin between  the  drawing  of  the  brass wire  and  the  sticking  of  the
+faisait  imprimer  a Pans  son analyse  du  chancelier  Bacon,’
+(p  807)  If  Adam  Smith  had relied  on  an  English  authority, he  might  have  mentioned  a larger number  ‘ Notwithstanding  that there  is  scarce  any  commodity cheaper  than  pins,  there  is  none that  passes  through  more  hands ere  they  come  to  be  sold.  They reckon  twenty-five  workmen successively  employed  in  each  pin between  the  drawing  of  the  brass wire  and  the  sticking  of  the
 
-pin  in  the  paper.’  Ephraim Chambers,  Cyclopaedm,  s v ‘ Pm,’ vol.  11  2nd  ed.  1738,  4th  ed  1741
+pin  in  the  paper.’  Ephraim
+Chambers,  Cyclopaedm,  s v ‘ Pm,’ vol.  11  2nd  ed.  1738,  4th  ed  1741
 
 * This  figure  is  not  from  the
 Encyclop^dte,  and  the  number  produced per  man  in  the  small factory  spoken  of  in  W.  of  N. was  4800
@@ -3817,7 +4032,8 @@ Encyclop^dte,  and  the  number  produced per  man  in  the  small factory  spok
 p 9,  It  IS  not  the  toys,  but  ‘the hardware  and  the  coarse  woollens of  England  ’ which  ‘ are  beyond  all comparison  superior  ’
 
 ® ‘A  fourth  of’  is  probably  a mistake  of  the  copyist  for'  4times.’
-The  calculation  is  perhaps  from Cantillon,  who  says  that  the labour  of  25  adults  is  sufficient to  procure  for  100  others  all the  necessaries  of  life.  Essai,
+The  calculation  is  perhaps  from
+Cantillon,  who  says  that  the labour  of  25  adults  is  sufficient to  procure  for  100  others  all the  necessaries  of  life.  Essai,
 
 pp  113,  114
 
@@ -3858,11 +4074,13 @@ CHEAPNESS  OR  PLENTY
 
 and  preventing  the  shifting  from  one  piece  of  labour  to another,  the  quantity  of  work  must  be  greatly  increased  ’ Thirdly,  the  quantity  of  work  is  greatly  increased  by the  invention  of  machines.  Two  men  and  three  horses will  do  more  in  a day  with  the  plough  than  twenty  men without  it  The  miller  and  his  servant  will  do  more  with the  water  miln  than  a dozen  with  the  hand  miln,  though  it, too,  be  a machine  ^ The  division  of  labour  no  doubt  first gave  occasion  to  the  invention  of  machines.  If  a man’s business  in  life  is  the  performance  of  two  or  three  things, the  bent  of  his  mind  will  be  to  find  out  the  cleverest  way of  doing  it , but  when  the  force  of  his  mind  is  divided  it cannot  be  expected  that  he  should  be  so  successful®.  We have  not,  nor  cannot  have,  any  complete  history  of  the invention  of  machines,  because  most  of  them  are  at  first imperfect,  and  receive  gradual  improvements  and  increase of  powers  from  those  who  use  them  It  was  probably a farmer  who  made  the  original  plough,  though  the improvements  might  be  owing  to  some  other.  Some miserable  slave  who  had  perhaps  been  emplo3'ed  for a long  time  in  grinding  corn  between  two  stones,  probably first  found  out  the  method  of  supporting  the  upper  stone by  a spindle.  A miln-wright  perhaps  found  out  the  way of  turning  the  spindle  with  the  hand,  but  he  who  contrived that  the  outer  wheel  should  go  by  water  was  a philosopher, whose  business  it  is  to  do  nothing,  but  observe  every-
 
-’ W.  of  N bk.  1.  ch  1 vol  i p 10,  where,  however,  the  example of  the  little  rest  between  reading and  writing  is  omitted ® Ibtd.  loc  cit , It  IS  considered ‘unnecessary  to  give  any  example ’
+’ W.  of  N bk.  1.  ch  1 vol  i p 10,  where,  however,  the  example of  the  little  rest  between  reading and  writing  is  omitted ® Ibtd.  loc  cit , It  IS  considered
+‘unnecessary  to  give  any  example ’
 
 ’ ‘If  one  will  wholly  apply himself  to  the  making  of  bows and  arrows,  whilst  another  provides food,  a third  builds  huts,
 
-a fourth  makes  garments,  and a fifth  utensils,  they  not  only become  useful  to  one  another but  the  callings  themselves  will, in  the  same  number  of  years, receive  much  greater  improvements than  if  all  had  been  promiscuously followed  by  every one  of  the  five.’  Mandeville, Fable  of  the  Bees,  pt.  11  Dialogue  vi
+a fourth  makes  garments,  and a fifth  utensils,  they  not  only become  useful  to  one  another but  the  callings  themselves  will, in  the  same  number  of  years, receive  much  greater  improvements than  if  all  had  been  promiscuously followed  by  every one  of  the  five.’  Mandeville,
+Fable  of  the  Bees,  pt.  11  Dialogue  vi
 
 pp.
 
@@ -3887,14 +4105,17 @@ II,  12.  Mandeville,  Fable  of  the  p 266,  where,  however,  Sesostris Bee&,
 
 CHEAPNESS  OR  PLENTY  169
 
-there  must  be  as  many  up  as  down,  and  no  division  can be  overstretched  1/  But  it  is  not  this  which  gives  occasion to  the  division  of  labour ; it  flows  from  a direct  propensity in  human  nature  for  one  man  to  barter  with  another, which  is  common  to  all  men,  and  known  to  no  other animal.  Nobody  ever  saw  a dog,  the  most  sagacious animal,  exchange  a bone  with  his  companion  for  another Two  greyhounds,  indeed,  in  running  down  a hare,  seem  to have  something  like  compact  or  agreement  betwixt  them,but this  IS  nothing  else  but  a concurrence  of  the  same  passions.
+there  must  be  as  many  up  as  down,  and  no  division  can be  overstretched  1/  But  it  is  not  this  which  gives  occasion to  the  division  of  labour ; it  flows  from  a direct  propensity in  human  nature  for  one  man  to  barter  with  another, which  is  common  to  all  men,  and  known  to  no  other animal.  Nobody  ever  saw  a dog,  the  most  sagacious animal,  exchange  a bone  with  his  companion  for  another
+Two  greyhounds,  indeed,  in  running  down  a hare,  seem  to have  something  like  compact  or  agreement  betwixt  them,but this  IS  nothing  else  but  a concurrence  of  the  same  passions.
 If  an  animal  intends  to  truck,  as  it  were,  or  gam  anything from  man,  it  is  by  its  fondness  and  kindness  Man,  in  the same  manner,  works  on  the  self  love  of  his  fellows,  by setting  before  them  a sufficient  temptation  to  get  what he  wants  The  language  of  this  disposition  is,  ‘ Give  me what  I want,  and  )'ou  shall  have  what  you  want.’  It  is  not from  benevolence,  as  the  dogs,  but  from  self  love  that man  expects  anything.  The  brewer  and  the  baker  serve us  not  from  benevolence,  but  from  self  love  No  man  but a beggar  depends  on  benevolence,  and  even  they  would die  in  a week  were  their  entire  dependence  upon  it  -.
 
 By  this  disposition  to  barter  and  exchange  the  surplus of  one’s  labour  for  that  of  other  people,  in  a nation  of hunters,  if  any  one  has  a talent  for  making  bows  and arrows  better  than  his  neighbours,  he  will  at  first  make presents  of  them,  and  in  return  get  presents  of  their  game By  continuing  this  practice  he  will  live  better  than  before.
 
-’ This  passage  is  absent  from W.  of  N 1.  ch.  11  vol  1 p.  14.
+’ This  passage  is  absent  from
+W.  of  N 1.  ch.  11  vol  1 p.  14.
 
-® Ibtd  pp  14-16.  Mandeville says . ‘ The  whole  superstructure IS  made  up  of  the  reciprocal services  which  men  do  to  each other  How  to  get  these  services performed  by  others  when vi'e  have  occasion  for  them  is the  P'rand  and  almost  constant
+® Ibtd  pp  14-16.  Mandeville says . ‘ The  whole  superstructure
+IS  made  up  of  the  reciprocal services  which  men  do  to  each other  How  to  get  these  services performed  by  others  when vi'e  have  occasion  for  them  is the  P'rand  and  almost  constant
 
 solicitude  111  life  of  every individual  person  To  expect that  others  should  serve  us for  nothing  is  unreasonable ; therefore  all  commerce  that  men can  have  together  must  be  a continual bartering  of  one  thing  for another.’  Fable  of  Ike  Bees,  pt.  11.
 Dialogue  vi  p 421.
@@ -3907,11 +4128,17 @@ and  will  have  no  occasion  to  pro\ide  for  himself,  as  the surplus  of  
 
 This  disposition  to  barter  is  by  no  means  founded  upon different  genius  and  talents  It  is  doubtful  if  there  be  any such  difference  at  all,  at  least  it  is  far  less  than  we  are  aware of  Genius  is  more  the  effect  of  the  division  of  labour  than the  latter  is  of  it  The  difference  between  a porter  and a philosopher  in  the  first  four  or  five  years  of  their  life  is, proper!}'’  speaking,  none  at  all.  When  they  come  to  be emplo^'cd  in  different  occupations,  their  views  widen  and differ  b}’  degrees.  As  every  one  has  this  natural  disposition to  truck  and  barter,  by  which  he  provides  for  himself, there  is  no  need  for  such  different  endow’ments ; and accordingly,  among  savages  there  is  always  the  greatest uniformity  of  character.  In  other  animals  of  the  same species  we  find  a much  greater  difference  than  betwixt the  philosopher  and  porter,  antecedent  to  custom.  The mastiff  and  spaniel  have  quite  different  powers,  but though  these  animals  are  possessed  of  talents  they  cannot, as  It  were,  bring  them  into  the  common  stock  and  exchange their  productions,  and  therefore  their  different  talents  are
 
-^ The  example  of  the  bow  and arrow  maker  is  in  the  passage  in Mandeville,  quoted  above,  p.  167 note  111  the  parallel  passage  in H'  0/  N hk  1 ch  11  vol  1.  p.  16, Mande\  ille's  hut  maker  also rcappcai  s
+^ The  example  of  the  bow  and arrow  maker  is  in  the  passage  in
+Mandeville,  quoted  above,  p.  167 note  111  the  parallel  passage  in
+H'  0/  N hk  1 ch  11  vol  1.  p.  16,
+Mande\  ille's  hut  maker  also rcappcai  s
 
-“ This  contradicts  a passage  m Harris'  Eaqy  on  Money  and  Comb, pt  1 ^ II.  ‘ Men  are  endued  with various  talents  and  propensities which  naturally  dispose  and  fit them  for  different  occupations; and  are  . under  a necessity  of betaking  themselves  to  particular arts  and  employments  from  their inability  of  otherwise  acquiring all  the  necessanes  they  want
+“ This  contradicts  a passage  m
+Harris'  Eaqy  on  Money  and  Comb, pt  1 ^ II.  ‘ Men  are  endued  with various  talents  and  propensities which  naturally  dispose  and  fit them  for  different  occupations; and  are  . under  a necessity  of betaking  themselves  to  particular arts  and  employments  from  their inability  of  otherwise  acquiring all  the  necessanes  they  want
 
-with  case  and  comfort  This creates  a dependence  of  one  man upon  another,  and  naturally  unites men  into  societies.  In  like manner,  as  all  countries  differ more  or  less,  either  in  the  kinds or  goodness  of  their  products, natuial  or  artificial,  particular men  find  their  advantages,  which extend  to  communities  m general, by  trading  with  the  remotest nations  ’ Hume,  ‘ Of  the  Oi  iginal Contract,’  requires  his  readers  to ‘consider  how  nearly  equal  all men  are  in  their  bodily  force,  and even  in  their  mental  pow'ers  and faculties,  ’ere  cultivated  by  educacation.’  Essays,  1748,  p 291.
+with  case  and  comfort  This creates  a dependence  of  one  man upon  another,  and  naturally  unites men  into  societies.  In  like manner,  as  all  countries  differ more  or  less,  either  in  the  kinds or  goodness  of  their  products, natuial  or  artificial,  particular men  find  their  advantages,  which extend  to  communities  m general, by  trading  with  the  remotest nations  ’ Hume,  ‘ Of  the  Oi  iginal
+Contract,’  requires  his  readers  to
+‘consider  how  nearly  equal  all men  are  in  their  bodily  force,  and even  in  their  mental  pow'ers  and faculties,  ’ere  cultivated  by  educacation.’  Essays,  1748,  p 291.
 
 CHLAPNtbS  OK  PLENTY  171
 
@@ -3958,7 +4185,10 @@ Lastly,  the  effects  of  a commercial  spirit,  on  the  government, temper,  
 
 Of  every  commodity  there  are  two  different  prices,  which though  apparently  independent,  will  be  found  to  have a necessary  connexion,  viz.  the  natural  price  and  the market  price  h Both  of  these  are  regulated  by  certain circumstances.  When  men  are  induced  to  a certain  species of  industry,  rather  than  any  other  they  must  make  as
 
-W of  N bk.  1.  ch  vii heading.  Pufendorf distinguishes ‘ common  or  natural  price  ’ from ‘ legal  price’  (‘pretiura  legitimum’) fixed  by  the  magistrate  (De  %ure naturae  et  gen/tiim,  hb  v cap  1. § 8),  thus  including  both  Adam Smith’s  kinds  of  price  in  ‘ natural price.’  But  he  also  saj's  ‘ In  regulating this  natural  price,  regard is  to  be  had  to  the  labour  and expense  of  the  merchant  in  importing and  taking  care  of  his goods , . . .his  time,  his  study, his  care  in  getting,  preserving, and  sorting  his  commodities,  as also  his  servant’s  wages,  may fairly  be  rated  by  him  . . But what  sudden  and  frequent  altera-
+W of  N bk.  1.  ch  vii heading.  Pufendorf distinguishes
+‘ common  or  natural  price  ’ from
+‘ legal  price’  (‘pretiura  legitimum’) fixed  by  the  magistrate  (De  %ure naturae  et  gen/tiim,  hb  v cap  1. § 8),  thus  including  both  Adam
+Smith’s  kinds  of  price  in  ‘ natural price.’  But  he  also  saj's  ‘ In  regulating this  natural  price,  regard is  to  be  had  to  the  labour  and expense  of  the  merchant  in  importing and  taking  care  of  his goods , . . .his  time,  his  study, his  care  in  getting,  preserving, and  sorting  his  commodities,  as also  his  servant’s  wages,  may fairly  be  rated  by  him  . . But what  sudden  and  frequent  altera-
 
 tions the  markets  admit  of,  by reason  of  the  plenty  or  scarcity  of buyers,  money,  or  commodities,  is well  known.’  Ibid  § 10,  Kennet's transl , 3rd  ed  1717.
 
@@ -3982,12 +4212,14 @@ CHEAPNESS  OR  PLENTY
 
 arts  which  require  more  extensive  knowledge  than  is  to be  got  during  the  time  of  an  apprenticeship.  A blacksmith and  weaver  may  learn  their  business  well  enough  without any  previous  knowledge  of  mathematics,  but  a watchmaker must  be  acquainted  with  several  sciences  in  order  to undertake  his  business  well,  such  as  arithmetic,  geometry, and  astronomy  with  regard  to  the  equation  of  time,  and their  wages  must  be  high  in  order  to  compensate  the additional  expense  ^ In  general,  this  is  the  case  in  all  the liberal  arts,  because  after  they  have  spent  a long  time  in their  education,  it  is  ten  to  one  if  ever  they  make  anything by  It.  Their  wages  therefore  must  be  higher  in  proportion to  the  expense  they  have  been  at,  the  risk  of  not  living long  enough,  and  the  risk  of  not  having  dexterity  enough to  manage  their  business.  Among  the  law^'^ers  there  is not  one  among  twenty  that  attains  such  knowledge  and dexterity  in  his  business  as  enables  him  to  get  back  the  ^ expenses  of  his  education,  and  many  of  them  never  make the  price  of  their  gown,  as  we  say  The  fees  of  lawyers are  so  far  from  being  extravagant,  as  they  are  generall}' thought,  that  they  are  rather  low  in  proportion  It  is the  eminence  of  the  profession,  and  not  the  money  made by  it,  that  is  the  temptation  for  applying  to  it,  and  the dignity  of  that  rank  is  to  be  considered  as  a part  of what  IS  made  by  it^.
 
-dcpense  et  du  risque  qu'il  faut pour  s'y  perfectionner.’  Cantillon, Essai,  pp  23,  24.
+dcpense  et  du  risque  qu'il  faut pour  s'y  perfectionner.’  Cantillon,
+Essai,  pp  23,  24.
 
 * PP'  bk  1 ch  X pt  1 vol  1.
 pp.  106,  107  Cf.  ‘Scarcity  enhances the  price  of  things  much oftener  than  the  usefulness  of them  Hence  it  is  evident  why those  arts  andscicnceswill  always be  the  most  lucrative  that  cannot be  attained  to  but  in  great  length of  time,  by  tedious  stud}^  and  close application  ’ Mandeville,  Fatbie
 
-of  the  Bees,  pt.  11  Dialogue  m P-4^3
+of  the  Bees,  pt.  11  Dialogue  m
+P-4^3
 
 ® W of  N bk  I ch.  X pt.  i.vol  1.
 pp.  no.  III  Cf  ‘ It  is  the  hopes either  of  gam  or  reputation,  of large  revenues  and  great  dignities, that  promote  learning , and  when we  say  that  any  calling,  art,  or science  is  not  encouraged,  we mean  no  more  by  it  than  that  the masters  or  professors  of  it  are  not sulhciently  rewarded  for  their pains  either  with  honour  or
@@ -4000,9 +4232,11 @@ PART  II  : POLICE
 
 In  the  same  manner  we  shall  find  that  the  price  of gold  and  silver  is  not  extravagant,  if  we  consider  it  in this  view,  for  in  a gold  or  silver  mine  there  is  a great chance  of  missing  it  altogether.  If  we  suppose  an  equal number  of  men  employed  in  raising  corn  and  digging silver,  the  former  will  make  more  than  the  latter, because  perhaps  of  forty  or  fifty  employed  in  a mine,  only twenty  make  anything  at  all.  Some  of  the  rest  may  indeed make  fortunes,  but  every  corn  man  succeeds  in  his  undertakings, so  that  upon  the  whole  there  is  more  made  this way  than  the  other.  It  is  the  ideal  acquisition  which  is the  principal  temptation  in  a mine.
 
-A man  then  has  the  natural  price  of  his  labour,  when it  is  sufficient  to  maintain  him  during  the  time  of  labour, to  defray  the  expense  of  education,  and  to  compensate the  risk  of  not  living  long  enough,  and  of  not  succeeding in  the  business.  When  a man  has  this,  there  is  sufficient encouragement  to  the  labourer,  and  the  commodity  will be  cultivated  in  proportion  to  the  demand The  market  price  of  goods  is  regulated  by  quite  other circumstances.  When  a bu3'er  comes  to  the  market,  he never  asks  of  the  seller  -what  expenses  he  has  been  at in  producing  them  The  regulation  of  the  market  price, of  goods  depends  on  the  three  following  articles : —
+A man  then  has  the  natural  price  of  his  labour,  when it  is  sufficient  to  maintain  him  during  the  time  of  labour, to  defray  the  expense  of  education,  and  to  compensate the  risk  of  not  living  long  enough,  and  of  not  succeeding in  the  business.  When  a man  has  this,  there  is  sufficient encouragement  to  the  labourer,  and  the  commodity  will be  cultivated  in  proportion  to  the  demand
+The  market  price  of  goods  is  regulated  by  quite  other circumstances.  When  a bu3'er  comes  to  the  market,  he never  asks  of  the  seller  -what  expenses  he  has  been  at in  producing  them  The  regulation  of  the  market  price, of  goods  depends  on  the  three  following  articles : —
 
-First,  the  demand,  or  need  for  the  commodity.  There IS  no  demand  for  a thing  of  little  use ; it  is  not  a rational object  of  desire.
+First,  the  demand,  or  need  for  the  commodity.  There
+IS  no  demand  for  a thing  of  little  use ; it  is  not  a rational object  of  desire.
 
 Secondl}’-,  the  abundance  or  scarcity  of  the  commodity in  proportion  to  the  need  of  it.  If  the  commodity  be scarce,  the  price  is  raised,  but  if  the  quantity  be  more than  IS  sufficient  to  supply  the  demand,  the  price  falls.
 Thus  it  IS  that  diamonds  and  other  precious  stones
@@ -4031,7 +4265,8 @@ PART  II  : POLICE
 
 a sea-voyage,  it  always  occasions  a famine,  and  then  the price  becomes  enormous.  Corn  then  becomes  the  .purchase of  a higher  set  of  people,  and  the  lower  must  live on  turnips  and  potatoes.
 
-Thus  we  have  considered  the  two  prices,  the  natural and  the  market  price,  which  every  commodity  is  supposed to  have  We  observed  before  that  however  seemingly independent  they  appear  to  be,  they  are  necessarily  connected. This  will  appear  from  the  following  considerations. If  the  market  price  of  any  commodity  is  very great,  and  the  labour  very  highly  rewarded,  the  market IS  prodigiously  crowded  with  it,  greater  quantities  of  it are  produced,  and  it  can  be  sold  to  the  inferior  ranks  of people.  If  for  every  ten  diamonds  there  were  ten thousand,  they  would  become  the  purchase  of  everybody, because  they  would  become  very  cheap,  and  would  sink to  their  natural  price.  Again,  when  the  market  is  overstocked, and  there  is  not  enough  got  for  the  labour  of  the manufacture,  nobody  will  bind  to  it,  they  cannot  have a subsistence  b}^  it,  because  the  market  price  falls  then below  the  natural  price.  It  is  alleged  that  as  the  price  of corn  sink[s],  the  wages  of  the  labourer  should  sink,  as  he IS  then  better  rewarded.  It  is  true  that  if  provisions  were long  cheap,  as  more  people  would  flock  to  this  labour where  the  wages  are  high,  through  this  concurrence  of labour,  the  wages  would  come  down,  but  we  find  that  when the  price  of  corn  is  doubled,  the  wages  continue  the  same  as before,  because  the  labourers  have  no  other  way  to  turn themselves  The  same  is  the  case  with  menial  servants  ’.
+Thus  we  have  considered  the  two  prices,  the  natural and  the  market  price,  which  every  commodity  is  supposed to  have  We  observed  before  that  however  seemingly independent  they  appear  to  be,  they  are  necessarily  connected. This  will  appear  from  the  following  considerations. If  the  market  price  of  any  commodity  is  very great,  and  the  labour  very  highly  rewarded,  the  market
+IS  prodigiously  crowded  with  it,  greater  quantities  of  it are  produced,  and  it  can  be  sold  to  the  inferior  ranks  of people.  If  for  every  ten  diamonds  there  were  ten thousand,  they  would  become  the  purchase  of  everybody, because  they  would  become  very  cheap,  and  would  sink to  their  natural  price.  Again,  when  the  market  is  overstocked, and  there  is  not  enough  got  for  the  labour  of  the manufacture,  nobody  will  bind  to  it,  they  cannot  have a subsistence  b}^  it,  because  the  market  price  falls  then below  the  natural  price.  It  is  alleged  that  as  the  price  of corn  sink[s],  the  wages  of  the  labourer  should  sink,  as  he IS  then  better  rewarded.  It  is  true  that  if  provisions  were long  cheap,  as  more  people  would  flock  to  this  labour where  the  wages  are  high,  through  this  concurrence  of labour,  the  wages  would  come  down,  but  we  find  that  when the  price  of  corn  is  doubled,  the  wages  continue  the  same  as before,  because  the  labourers  have  no  other  way  to  turn themselves  The  same  is  the  case  with  menial  servants  ’.
 
 From  the  above  wc  may  observe  that  whatever  police^ tends  to  raise  the  market  price  above  the  natural,  tends  to  S diminish  public  opulence  Dearness  and  scarcity  are  in  " effect  the  same  thing  When  commodities  are  in  abundance, they  can  be  sold  to  the  inferior  ranks  of  people,  who
 
@@ -4044,7 +4279,8 @@ So  far,  therefore,  as  goods  are  a conveniency  to  the  society, the  soci
 
 First,  all  taxes  upon  industry,  upon  leather,  and  upon shoes,  which  people  grudge  most,  upon  salt,  beer,  or whatever  is  the  strong  dnnk  of  the  country,  for  no country  wants  ^ some  kind  of  it.  Man  is  an  anxious animal,  and  must  have  his  care  swept  off  by  something that  can  exhilarate  the  spirits.  It  is  alleged  that  this  tax upon  beer  is  an  artificial  security  against  drunkenness, but  if  we  attend  to  it,  [we  will  find]  that  it  by  no  means prevents  it.  In  countries  where  strong  liquors  are cheap,  as  in  France  and  Spain,  the  people  are  generally sober,  but  in  northern  countries,  where  they  are  dear, they  do  not  get  drunk  with  beer,  but  with  spirituous liquors;  nobody  presses  his  friend  to  a glass  of  beer, unless  he  choose  it®.
 
-Secondly,  monopolies  also  destroy  public  opulence The  price  of  the  monopolized  goods  is  raised  above  what IS  sufficient  for  encouraging  the  labour.  When  only a certain  person  or  persons  have  the  liberty  of  importing a commodity,  there  is  less  of  it  imported  than  would otherwise  be ; the  price  of  it  is  therefore  higher,  and  fewer people  supported  by  it.  It  is  the  concurrence  of  different labourers  which  always  brings  down  the  price.  In  monopolies, such  as  the  Hudson’s  Bay  and  East  India  companies, the  people  engaged  in  them  make  the  price  what  they please
+Secondly,  monopolies  also  destroy  public  opulence
+The  price  of  the  monopolized  goods  is  raised  above  what IS  sufficient  for  encouraging  the  labour.  When  only a certain  person  or  persons  have  the  liberty  of  importing a commodity,  there  is  less  of  it  imported  than  would otherwise  be ; the  price  of  it  is  therefore  higher,  and  fewer people  supported  by  it.  It  is  the  concurrence  of  different labourers  which  always  brings  down  the  price.  In  monopolies, such  as  the  Hudson’s  Bay  and  East  India  companies, the  people  engaged  in  them  make  the  price  what  they please
 
 Thirdly,  exclusive  privileges  of  corporations  have  the same  effect.  The  butchers  and  bakers  raise  the  price of  their  goods  as  they  please,  because  none  but  their
 
@@ -4101,12 +4337,14 @@ The  price  of  grass  being  raised,  butchers’  meat,  in  consequence of  i
 
 Thus  we  have  shown  what  circumstances  regulate  the pnee  of  commodities,  which  was  the  first  thing  proposed.
 
-[§  8.  Of  Money  as  the  Measure  of  Value  and Medium  of  Exchangel\
+[§  8.  Of  Money  as  the  Measure  of  Value  and
+Medium  of  Exchangel\
 
 We  come  now  to  the  second  particular,  to  consider mone}',  first  as  the  measure  of  value  and  then  as  the medium  of  permutation  or  exchange.  When  people  deal
 
 ’ Red  wheat  is  quoted  at  33s.
-—35s  in  the  London  Chronicle on  Jan  28,  1763,  and  at  33s  — 36s  on  Oct  20  and  27,  Nov  3 and 10, 1763.  The  other  weekly  prices during  the  academical  session of  1762-1763,  and  October  to December,  1763,  are  somewhat lower
+—35s  in  the  London  Chronicle on  Jan  28,  1763,  and  at  33s  — 36s  on  Oct  20  and  27,  Nov  3 and 10, 1763.  The  other  weekly  prices during  the  academical  session of  1762-1763,  and  October  to
+December,  1763,  are  somewhat lower
 
 ^ In  JV  of  N h]ii  \ ch  xi  vol.
 1 pp  208-210,  and  bk  iv.  ch  v vol.  11  pp  81-84,  Adam  Smith rejects  the  theory  that  the  bounty had  lowered  the  home  price,  and
@@ -4115,8 +4353,10 @@ shows  that  by  stimulating  the foreign  demand  it  must  have rath  er  tend
 
 CHEAPNESS  OR  PLENTY  183
 
-in  many  species  of  goods,  one  of  them  must  be  considered as  the  measure  of  value.  Suppose  there  were  only  three commodities,  sheep,  corn,  and  oxen,  we  can  easily  remenjber  them  comparatively,  but  if  we  have  a hundred different  commodities,  there  are  ninety-nine  values  of  each arising  from  a comparison  with  each  of  the  rest.  As  these cannot  easily  be  remembered,  men  naturally  fall  upon  one of  them  to  be  a common  standard  with  which  the}'’  compare all  the  rest.  This  will  naturally  at  first  be  the  commodity with  which  they  are  best  acquainted  Accordingly  we find  that  black  cattle  and  sheep  were  the  standard  in Homer’s  time.  The  armour  of  one  of  his  heroes  was worth  nine  oxen,  and  that  of  another  worth  an  hundred’.
-Black  cattle  was  the  common  standard  in  ancient  Greece In  Italy,  and  particularly  in  Tuscany,  everything  was compared  with  sheep,  as  this  was  their  principal  commodity. This  is  what  may  be  called  the  natural  measure of  value.  In  like  manner  there  were  natural  measures of  quantity,  such  as  fathoms,  cubits,  inches,  taken  from the  proportion  of  the  human  body,  once  in  use  with  every nation.  But  by  a little  observation  they  found  that  one man’s  arm  was  longer  or  shorter  than  another’s,  and  that one  was  not  to  be  compared  with  the  other,  and  therefore wise  men  who  attended  to  these  things  would  endeavour to  fix  upon  some  more  accurate  measure,  that  equal quantities  might  be  of  equal  values.  This  method  became absolutely  necessaiy  when  people  came  to  deal  in  many commodities,  and  in  great  quantities  of  them.  Though  an inch  was  altogether  inconsiderable  when  their  dealings were  confined  to  a few  yards,  more  accuracy  was  required
+in  many  species  of  goods,  one  of  them  must  be  considered as  the  measure  of  value.  Suppose  there  were  only  three commodities,  sheep,  corn,  and  oxen,  we  can  easily  remenjber  them  comparatively,  but  if  we  have  a hundred different  commodities,  there  are  ninety-nine  values  of  each arising  from  a comparison  with  each  of  the  rest.  As  these cannot  easily  be  remembered,  men  naturally  fall  upon  one of  them  to  be  a common  standard  with  which  the}'’  compare all  the  rest.  This  will  naturally  at  first  be  the  commodity with  which  they  are  best  acquainted  Accordingly  we find  that  black  cattle  and  sheep  were  the  standard  in
+Homer’s  time.  The  armour  of  one  of  his  heroes  was worth  nine  oxen,  and  that  of  another  worth  an  hundred’.
+Black  cattle  was  the  common  standard  in  ancient  Greece
+In  Italy,  and  particularly  in  Tuscany,  everything  was compared  with  sheep,  as  this  was  their  principal  commodity. This  is  what  may  be  called  the  natural  measure of  value.  In  like  manner  there  were  natural  measures of  quantity,  such  as  fathoms,  cubits,  inches,  taken  from the  proportion  of  the  human  body,  once  in  use  with  every nation.  But  by  a little  observation  they  found  that  one man’s  arm  was  longer  or  shorter  than  another’s,  and  that one  was  not  to  be  compared  with  the  other,  and  therefore wise  men  who  attended  to  these  things  would  endeavour to  fix  upon  some  more  accurate  measure,  that  equal quantities  might  be  of  equal  values.  This  method  became absolutely  necessaiy  when  people  came  to  deal  in  many commodities,  and  in  great  quantities  of  them.  Though  an inch  was  altogether  inconsiderable  when  their  dealings were  confined  to  a few  yards,  more  accuracy  was  required
 
 ’ Glaucus  and  Diomedes, /Aarf,  lib  v cap.  v.  § i;  Martin- Leake, vi.  236 ; W.  of  N.  bk.  i ch.  iv.  Htsiortcal  Account  of  English vol  1 p.  24  The  quotation  is  Money,  2nd  ed.  1745,  p.  4;  and a stock  one,  occurring  in  Pliny,  (with  a mistake  as  to  the  num-H N lib  xxxiii.  cap.  111 ; Pufen-  bers)  E.  Chambers,  Cyclopaedia, dorf,  De  ture  naturae  et  Pentium,  2nd  ed.  1738,  s.  v.  ‘ Money.’
 
@@ -4131,7 +4371,8 @@ Since,  then,  there  must  of  necessity  be  a common standard  of  which  equ
 In  consequence  of  gold  and  silver  becoming  the measure  of  value,  it  came  also  to  be  the  instrument  of commerce.  It  soon  became  necessary  that  goods  should be  carried  to  market,  and  they  could  never  be  cleverly^ exchanged  unless  the  measure  of  value  was  also  the instrument  of  commerce.  In  the  age  of  shepherds  it might  be  no  great  inconvenience  that  cattle  should  be the  medium  of  exchange,  as  the  expense  of  maintaining them  w'as  nothing,  the  tvhole  country  being  considered as  one  great  common,  but  when  lands  came  to  be divided,  and  the  division  of  labour  introduced,  this custom  w’ould  be  productive  of  very  considerable  inconveniences. The  butcher  and  shoemaker  might  at times  have  no  use  for  one  another’s  commodities.  The farmer  very  often  cannot  maintain  upon  his  ground a cow  more  than  he  has.  It  would  be  a very  great  hard-
 
 * The  second  meaning  for  conversation;  and  applied  to
-‘ clever  ’ given  by  Johnson  anything  a man  likes,  without {Dictionary,  1755)  is  ‘just,  fit,  a settled  meaning’  See  the proper,  commodious.’  He  says : quotations  m Murray,  New ‘This  IS  a low  word,  scarcely  English  DicUotiaiy e\er  used  but  in  burlesque  or
+‘ clever  ’ given  by  Johnson  anything  a man  likes,  without {Dictionary,  1755)  is  ‘just,  fit,  a settled  meaning’  See  the proper,  commodious.’  He  says : quotations  m Murray,  New
+‘This  IS  a low  word,  scarcely  English  DicUotiaiy e\er  used  but  in  burlesque  or
 
 CHEAPNESS  OR  PLENTY  185
 
@@ -4148,7 +4389,8 @@ Accordingl}'^,  the  coins  of  eveiy  country  appear  to  have borne  ^ the  n
 The  British  pound  sterling  seems  originally  to  have  been a pound  weight  of  pure  silver  \
 
 As  gold  could  be  easily  exchanged  into  silver,  the  latter came  always  to  be  the  standard  or  measure  of  value.
-As  there  cannot  be  two  standards,  and  in  the  greater part  of  purchases  silver  is  necessary,  we  never  say  a man is  worth  so  many  guineas,  but  always  pounds It  IS  to  be  observed  that  the  measure  of  quantity  has alwaj's  increased,  while  that  of  value  has  decreased.  The British  pound  has  now  decreased  to  less  than  a third  of its  original  value,  which  was  sixty-three  shillings,  while the  measure  of  quantity  has  considerably  increased.  The reason  is  that  the  interest  of  the  government  requires  this It  IS  the  interest  of  the  baker  and  the  brewer  to  make  the measure  of  quantity  as  little  as  possible ; and  therefore there  are  inspectors  appointed  who,  when  it  is  brought down,  always  settle  it  a little  farther  up.  All  our  measures, which  were  taken  from  the  Roman  foot,  fathom,  and  inch,
+As  there  cannot  be  two  standards,  and  in  the  greater part  of  purchases  silver  is  necessary,  we  never  say  a man is  worth  so  many  guineas,  but  always  pounds
+It  IS  to  be  observed  that  the  measure  of  quantity  has alwaj's  increased,  while  that  of  value  has  decreased.  The British  pound  has  now  decreased  to  less  than  a third  of its  original  value,  which  was  sixty-three  shillings,  while the  measure  of  quantity  has  considerably  increased.  The reason  is  that  the  interest  of  the  government  requires  this It  IS  the  interest  of  the  baker  and  the  brewer  to  make  the measure  of  quantity  as  little  as  possible ; and  therefore there  are  inspectors  appointed  who,  when  it  is  brought down,  always  settle  it  a little  farther  up.  All  our  measures, which  were  taken  from  the  Roman  foot,  fathom,  and  inch,
 
 lib  11  cap.  XII.  § 17;  Pufendorf,  utility,  portability,  indestructi-De  litre  naturae  et  gentium,  lib  v.  bility,  homogeneity,  divisibility, cap  1 § 13,  Locke,  5o;««  Considera-  stability  ofvalue,cognisability,  and tions  of  the  Consequences  of  the  one  in  addition,  the  quality  of  not Lowering  of  Interest  and  Raising  requiring  to  be  fed  like  cattle the  Value  of  Money,  and  ed  i6g6.  The  five  given  in  the  text  hbove p.  31 , Law,  Money  and  Trade  are  to  be  found  in  Hams. considered,  1705,  ch  1 , Hutche-  Divisibility,  which  he  also  menson.  Introduction  to  Moral  Philo-  tions,  reappears  in  W.  of  N. sophy,  p.  211 , Montesquieu,  bk.  1 ch  iv  vol.  1 pp.  24,  25.
 Lspnt  des  lots,  liv.  xxii  ch  11;  * MS  reads ‘been.’
@@ -4185,13 +4427,15 @@ PART  II  : POLICE
 barbarous  periods  the  government  was  laid  under  many temptations  to  debase  the  coin,  or,  according  to  the  mint language,  to  raise  it ; when,  for  instance,  on  an}'^  important occasion,  such  as  paying  of  debts,  or  of  soldiers,  it  has occasion  for  two  millions,  but  has  no  more  than  one,  it calls  in  the  com  of  the  country,  and,  mixing  with  it a greater  quantit}'  of  allo}^,  makes  it  come  out  two  millions, as  like  as  possible  to  what  it  was  before  Many  operations of  this  kind  have  been  performed  in  every  country , but England,  from  the  freedom  which  it  has  almost  uninterruptedly enjoyed,  has  been  less  troubled  with  this  than any  other  nation  There  it  has  only  fallen  to  one-third, but  in  many  other  countries  it  is  not  a fiftieth  of  its original  value
 
 The  inconveniences  of  such  practices  are  very  great.
-The  debasement  of  the  com  hinders  commerce,  or,  at least,  greatly  embarrasses  it.  A new  calculation  must  be made  how  much  of  the  new  com  must  be  given  for  so much  of  the  old.  People  are  disposed  to  keep  their  goods from  the  market,  as  they  know  not  what  they  will  get  for them.  Thus,  a stagnation  of  commerce  is  occasioned; besides,  the  debasing  of  the  coin  takes  away  the  public faith.  Nobody  will  lend  any  sum  to  the  government,  or bargain  with  it,  as  he  perhaps  may  be  paid  with  one  half of  It.  As  there  is  a fraud  committed  by  the  government, every  subject  must  be  allowed  to  do  the  same,  and  pay his  debts  with  the  new  money,  which  is  less  than  he  owed This  scheme,  however,  serv'es  the  purpose  for  some  small time,  on  the  following  account.  The  use  of  money  is  twofold : for  the  payment  of  debts,  and  the  purchasing  of commodities.  When  the  com  is  debased,  a debt  of  twenty shillings  is  then  paid  with  ten,  but  if  the  new  coin  be carried  to  a foreign  market,  it  will  give  nothing  but  the old  value.  All  day-labourers  are  paid  in  the  new  coin The  necessities  of  life  must  be  sold  at  what  the  greater part  of  people  can  give,  and  consequently  their  price  will
+The  debasement  of  the  com  hinders  commerce,  or,  at least,  greatly  embarrasses  it.  A new  calculation  must  be made  how  much  of  the  new  com  must  be  given  for  so much  of  the  old.  People  are  disposed  to  keep  their  goods from  the  market,  as  they  know  not  what  they  will  get  for them.  Thus,  a stagnation  of  commerce  is  occasioned; besides,  the  debasing  of  the  coin  takes  away  the  public faith.  Nobody  will  lend  any  sum  to  the  government,  or bargain  with  it,  as  he  perhaps  may  be  paid  with  one  half of  It.  As  there  is  a fraud  committed  by  the  government, every  subject  must  be  allowed  to  do  the  same,  and  pay his  debts  with  the  new  money,  which  is  less  than  he  owed This  scheme,  however,  serv'es  the  purpose  for  some  small time,  on  the  following  account.  The  use  of  money  is  twofold : for  the  payment  of  debts,  and  the  purchasing  of commodities.  When  the  com  is  debased,  a debt  of  twenty shillings  is  then  paid  with  ten,  but  if  the  new  coin  be carried  to  a foreign  market,  it  will  give  nothing  but  the old  value.  All  day-labourers  are  paid  in  the  new  coin
+The  necessities  of  life  must  be  sold  at  what  the  greater part  of  people  can  give,  and  consequently  their  price  will
 
 CHEAPNESS  OR  PLENTY
 
 189
 
-for  some  time  be  diminished.  However,  the  king  himselt loses  much,  though  he  gams  in  the  meantime  His doubling  It  is  no  doubt  a present  advantage,  but  it  necessarily diminishes  his  revenue,  because  all  his  taxes  are paid  in  the  new  com.  To  prevent  this  loss  the  French, and  indeed  all  other  nations  on  a like  occasion,  when  they double  the  money  by  edict  without  re-coinage,  make  the augmentation  after  the  money  is  called  in,  and  before  it goes  out,  and  a diminution  is  made  before  next  term  of payment  A diminution  has  always  a worse  effect  than an  augmentation.  An  augmentation  injures  the  creditor, a diminution  the  debtor,  who  should  always  be  favoured If  I bind  for  ten  pounds  and  be  obliged  to  pay  fifteen, common  industry  must  be  excessively  embarrassed  ®
+for  some  time  be  diminished.  However,  the  king  himselt loses  much,  though  he  gams  in  the  meantime  His doubling  It  is  no  doubt  a present  advantage,  but  it  necessarily diminishes  his  revenue,  because  all  his  taxes  are paid  in  the  new  com.  To  prevent  this  loss  the  French, and  indeed  all  other  nations  on  a like  occasion,  when  they double  the  money  by  edict  without  re-coinage,  make  the augmentation  after  the  money  is  called  in,  and  before  it goes  out,  and  a diminution  is  made  before  next  term  of payment  A diminution  has  always  a worse  effect  than an  augmentation.  An  augmentation  injures  the  creditor, a diminution  the  debtor,  who  should  always  be  favoured
+If  I bind  for  ten  pounds  and  be  obliged  to  pay  fifteen, common  industry  must  be  excessively  embarrassed  ®
 
 The  coins  of  most  countries  are  either  of  copper,  silver, or  gold.  We  are  obliged  even  to  receive  payment  in sixpences,  which  sometimes  is  the  occasion  of  confusion and  loss  of  time.  The  different  coins  are  regulated,  not by  the  caprice  of  the  government,  but  by  the  market  price of  gold  and  silver,  and  according  to  this  the  proportion  of gold  and  silver  [is]  settled.  This  proportion  sometimes varies  a little.  The  guineas  some  time  ago  were  valued  at
 
@@ -4213,7 +4457,10 @@ We  have  shown  what  rendered  money  the  measure  of value,  but  it  is  to
 
 ’ Guineas  were  twenty-shiiling pieces  when  first  coined  in  1663, but  were  soon  taken  at  21s , and later  at  21s.  6d  Immediately before  the  great  silver  recoinage they  passed  at  30s  The  act  7 and  8 Will  III,  cap.  10,  provided that  thej  should  not  be  taken at  more  than  26s , but  prescribed no  lower  limit.  Cap  19  of  the same  year  reduced  this  maximum to  22s  andthe  current  value, which  was  recognized  by  the revenue  officers,  fell  to  21s  6/  m 1699  after  the  House  of  Commons had  passed  a resolution  declaring that  the  act  7 and  8 Will  HI,  cap 19, did  not  oblige  any  one  to  accept
 
-guineas  at  22s  The  maximum was  reduced  to  21s.  by  proclamation, Dec  22, 1717,  mpursuance of  Newtons  Representation  (in Select  Tracts  on  Money.  1856,  pp 274-279)  See  Ruding.  Annals of  the  Coinage,  1817,  vol  ii  pp 405-410  427,  446 : Snelling.  View of  the  Cold  Com  and  Coinage  of England,  1763,  pp  30-32 ; London Gazette,  Dec  21-4, 1717.
+guineas  at  22s  The  maximum was  reduced  to  21s.  by  proclamation, Dec  22, 1717,  mpursuance of  Newtons  Representation  (in
+Select  Tracts  on  Money.  1856,  pp 274-279)  See  Ruding.  Annals of  the  Coinage,  1817,  vol  ii  pp 405-410  427,  446 : Snelling.  View of  the  Cold  Com  and  Coinage  of
+England,  1763,  pp  30-32 ; London
+Gazette,  Dec  21-4, 1717.
 
 * MS  reads  ‘ value.’
 
@@ -4225,8 +4472,10 @@ pp  30-38.
 
 CHEAPNESS  OR  PLENTY  I9I
 
-The  more  money  that  is  necessary  to  circulate  the goods  of  any  country,  the  more  is  the  quantity  of goods  diminished.  Suppose  that  the  whole  stock  of Scotland  in  corn,  cattle,  money,  &c.  amounts  to  twenty millions,  and  if  one  million  in  cash  is  necessary  to  carry on  the  circulation,  there  will  be  in  the  country  only nineteen  millions  of  food,  clothes,  and  lodging,*  and  the people  have  less  by  one  million  than  the}'  would  have  if there  were  no  occasion  for  this  expedient  of  money.  It is  therefore  evident  that  the  poverty  of  any  country increases  as  the  money  increases,  money  being  a dead stock  ^ in  itself,  supplying  no  convenience  of  life.  Money in  this  respect  may  be  compared  to  the  high  roads  of a country,  which  bear  neither  corn  nor  grass  themselves, but  circulate  all  the  corn  and  grass  in  the  country.
-If  we  could  find  any  way  to  save  the  ground  taken  up by  highways,  we  would  increase  considerably  the  quantity of  commodities,  and  have  more  to  carry  to  the  market In  the  same  manner  as  [the  worth  of]  a piece  of ground  does  not  he  in  the  number  of  highways  that  run through  it,  so  the  riches  of  a country  does  not  consist in  the  quantity  of  money  employed  to  circulate  commerce, but  in  the  great  abundance  of  the  necessaries  of  life.
+The  more  money  that  is  necessary  to  circulate  the goods  of  any  country,  the  more  is  the  quantity  of goods  diminished.  Suppose  that  the  whole  stock  of
+Scotland  in  corn,  cattle,  money,  &c.  amounts  to  twenty millions,  and  if  one  million  in  cash  is  necessary  to  carry on  the  circulation,  there  will  be  in  the  country  only nineteen  millions  of  food,  clothes,  and  lodging,*  and  the people  have  less  by  one  million  than  the}'  would  have  if there  were  no  occasion  for  this  expedient  of  money.  It is  therefore  evident  that  the  poverty  of  any  country increases  as  the  money  increases,  money  being  a dead stock  ^ in  itself,  supplying  no  convenience  of  life.  Money in  this  respect  may  be  compared  to  the  high  roads  of a country,  which  bear  neither  corn  nor  grass  themselves, but  circulate  all  the  corn  and  grass  in  the  country.
+If  we  could  find  any  way  to  save  the  ground  taken  up by  highways,  we  would  increase  considerably  the  quantity of  commodities,  and  have  more  to  carry  to  the  market
+In  the  same  manner  as  [the  worth  of]  a piece  of ground  does  not  he  in  the  number  of  highways  that  run through  it,  so  the  riches  of  a country  does  not  consist in  the  quantity  of  money  employed  to  circulate  commerce, but  in  the  great  abundance  of  the  necessaries  of  life.
 If  we  could  therefore  fall  on  a method  to  send  the  half  of our  money  abroad  to  be  converted  into  goods,  and  at  the same  time  supply  the  channel  of  circulation  at  home, we  would  greatly  increase  the  wealth  of  the  country.
 
 Hence  the  beneficial  effects  of  the  erection  of  banks  and paper  credit.  It  is  easy  to  show  that  the  erection  of  banks is  of  advantage  to  the  commerce  of  a country.  Suppose as  above  that  the  whole  stock  of  Scotland  amounted  to twenty  millions,  and  that  two  millions  are  employed  in  the
@@ -4252,7 +4501,8 @@ CHEAPNESS  OR  PLENTY
 
 193
 
-and  our  American  colonies,  where  most  of  the  commerce IS  carried  on  by  paper  circulation,  are  in  a most  flourishing condition
+and  our  American  colonies,  where  most  of  the  commerce
+IS  carried  on  by  paper  circulation,  are  in  a most  flourishing condition
 
 What  first  gave  occasion  to  the  establishment  of  banks was  to  facilitate  the  transference  of  money  This  at  this day  is  the  only  design  of  the  bank  at  Amsterdam.  When commerce  is  carried  to  a high  pitch,  the  delivery  of gold  and  silver  consumes  a great  deal  of  time.  When a great  merchant  had  ten  or  twenty  thousand  pounds  to give  away,  he  would  take  almost  a week  to  count  it out  in  guineas  and  shillings  A bank  bill  prevents  all  this trouble.  Before  the  erection  of  the  bank  ^ at  Amsterdam, the  method  the  merchants  fell  upon  to  lessen  the trouble  of  counting  out  great  quantities  of  cash,  was to  keep  certain  sums  put  up  in  bags  to  answer  immediate demands.  In  this  case  you  must  either  trust  the  honesty of  the  merchant,  or  you  must  take  the  trouble  of  counting It  over.  If  you  trusted  his  fidelity,  frequent  frauds  would be  committed,  if  not,  your  trouble  was  not  lessened.  The inconveniences  arising  from  this  gave  occasion  to  the erection  of  that  bank,  of  which  the  whole  transaction is  this  • you  deposit  a certain  sum  of  money  there, and  the  bank  gives  3'ou  a bill  to  that  extent.  This money  is  secure,  and  you  never  call  for  it,  because  the  bill will  generally  sell  above  par,  and  it  is  therefore  an advantage  to  yourself  to  let  it  he ; the  bank  has  no  office for  payment,  because  there  is  seldom  any  payment demanded.  In  this  manner  the  bank  of  Amsterdam  has a good  effect  in  facilitating  commerce,  and  its  notes circulate  only  there ; the  credit  of  that  city  is  not  in  the least  endangered  by  the  bank.  In  1701  when  the  French army  was  at  Utrecht,  a sudden  demand  was  made  upon  it, and  all  Holland  was  alarmed  with  the  expected  fatal
 
@@ -4266,7 +4516,8 @@ o
 
 PARI  ]I  : POLICt
 
-consequences,  but  no  danger  ensued.  Before  this  a suspicion  prevailed  that  the  bankers  had  fallen  into a custom  of  trading  with  the  money,  but  at  that  time  it was  found  that  a great  quantity  of  the  money  had  been scorched  by  a fire  that  happened  in  the  neighbourhood about  fifty  years  before  that  ^ This  plainly  showed  that there  was  no  ground  for  the  suspicion,  and  the  credit  ol the  bank  remained  unhurt.  It  has  been  affirmed  by  some that  the  bank  of  Amsterdam  has  always  money  in  its stores  to  the  amount  of  eighty  or  ninety  millions , but  this has  lately  been  shown  by  an  ingenious  gentleman  to  be false,  from  a comparison  of  the  trade  of  London  and Amsterdam
+consequences,  but  no  danger  ensued.  Before  this  a suspicion  prevailed  that  the  bankers  had  fallen  into a custom  of  trading  with  the  money,  but  at  that  time  it was  found  that  a great  quantity  of  the  money  had  been scorched  by  a fire  that  happened  in  the  neighbourhood about  fifty  years  before  that  ^ This  plainly  showed  that there  was  no  ground  for  the  suspicion,  and  the  credit  ol the  bank  remained  unhurt.  It  has  been  affirmed  by  some that  the  bank  of  Amsterdam  has  always  money  in  its stores  to  the  amount  of  eighty  or  ninety  millions , but  this has  lately  been  shown  by  an  ingenious  gentleman  to  be false,  from  a comparison  of  the  trade  of  London  and
+Amsterdam
 
 The  constitution  of  the  banks  in  Britain  differs  widely from  that  in  Amsterdam.  Here  there  is  only  about  a sixth part  of  the  stock  kept  in  readiness  for  answering  demands, and  the  rest  is  emplo3^ed  in  trade.  Originally  they  were
 
@@ -4296,9 +4547,15 @@ last  for  ever,  and  by  keeping  up  great  quantities  of  it  in the  count
 
 Some  time  after  that,  Mr.  Gee,  likewise  a merchant, wrote  with  the  same  intention  He  endeavours  to  show that  England  would  soon  be  ruined  bj^  trade  with  foreign countries ; by  the  exchange  he  calculates  that  the  balance IS  always  against  us,  and  consequently  that  in  almost  all our  commercial  dealings  with  other  nations  we  are  losers  ® ; as  thej"  drain  us  of  our  money,  we  must  soon  come  to  ruin The  absurdity  of  this  is  likewise  evident  from  former considerations,  and  we  find  that  though  no  stop  was  put to  the  manner  of  carrying  on  foreign  commerce  by  any regulations,  the  nation  has  prodigiously'  increased  in riches,  and  is  still  increasing  ^ He  proposed  indeed  some regulations  to  prevent  our  ruin  from  this  quarter,  which  if the  government  had  been  [so]  foolish  [as]  to  have  coni-
 
-^ No  work  attributed  to  Mun was  published  with  the  intention of  showing  the  pernicious  nature of  banks  and  paper  money  and as  his  principal  work,  England i Treasure  by  Foreign  Trade,  1664, was  reprinted  at  Glasgow  in  1755, It  is  not  likely  that  Adam  Smith w'as  criticizing  it  before  he  had seen  it  The  most  plausible explanation  is  that  he  was  using theproved  utility  of  banks  and  paper money  as  an  argument  against the  theory  that  the  wealth  of  a country  is  represented  by  its  stock of  the  precious  metals  He  would say  that  if  the  contention  of writers  like  Mun  and  Gee  W'ere correct,  papei  money  must  be  most
+^ No  work  attributed  to  Mun was  published  with  the  intention of  showing  the  pernicious  nature of  banks  and  paper  money  and as  his  principal  work,  England i
+Treasure  by  Foreign  Trade,  1664, was  reprinted  at  Glasgow  in  1755,
+It  is  not  likely  that  Adam  Smith w'as  criticizing  it  before  he  had seen  it  The  most  plausible explanation  is  that  he  was  using theproved  utility  of  banks  and  paper money  as  an  argument  against the  theory  that  the  wealth  of  a country  is  represented  by  its  stock of  the  precious  metals  He  would say  that  if  the  contention  of writers  like  Mun  and  Gee  W'ere correct,  papei  money  must  be  most
 
-pernicious,  and  the  reporter  would misunderstand  him  to  mean  that Mun  and  Gee  held  that  paper money  was  pernicious  W of  N bk  IV  ch  1 vol  11  pp  4-7  contains acorrect  summary  of  Mun’s  argument and  a nearly  verbatim quotation  from  the  fourth  chapter oX  England’s  Ti  ensure “ I e according  to  the  explanation suggested  in  the  preceding note, ' with  the  intention  of  insisting on  the  accumulation  of  treasure’ Joshua  Gee’s  Trade  and Navigation  of  Great  Britain  Considered, 1730,  was  reprinted  at Glasgow'  in  1750  and  1755 ’ Chapters  i-xii,  x\xiv
+pernicious,  and  the  reporter  would misunderstand  him  to  mean  that
+Mun  and  Gee  held  that  paper money  was  pernicious  W of  N bk  IV  ch  1 vol  11  pp  4-7  contains acorrect  summary  of  Mun’s  argument and  a nearly  verbatim quotation  from  the  fourth  chapter oX  England’s  Ti  ensure
+“ I e according  to  the  explanation suggested  in  the  preceding note, ' with  the  intention  of  insisting on  the  accumulation  of  treasure’ Joshua  Gee’s  Trade  and
+Navigation  of  Great  Britain  Considered, 1730,  was  reprinted  at
+Glasgow'  in  1750  and  1755 ’ Chapters  i-xii,  x\xiv
 * Hume,  ‘ Of  the  Balance  of
 
 CHJZAPNLSS  OR ‘PLENTY  197
@@ -4331,11 +4588,14 @@ PART  II  ; POLICE
 198
 
 because  they  arc  more  within  the  reach  of  human  industry.
-Almost  any  part  of  the  surface  of  the  earth  ma}*  by  proper culture,  be  made  capable  of  producing  com,  but  gold  is not  to  be  found  everywhere,  and  even  where  it  is  to  be found.  It  lies  concealed  in  the  bowels  of  the  earth,  and  to produce  a small  quantit3’^  of  it,  long  time  and  much  labour are  requisite  h For  these  reasons  monej'  never  increases in  proportion  to  the  increase  of  goods,  and  consequentlymoney'  will  be  sold  at  a cheaper  rate  m proportion  as a country  becomes  opulent.  In  savage  nations  moneygues  a vast  price,  because  savages  have  no  money-  but [what]  they  acquire  by  plunder,  for  they  have  not  that knowledge  which  is  necessary-  for  producing  money  in their  ow-n  country-.  But  when  a nation  arrives  at  a certain degree  of  improvement  in  the  arts,  its  value  diminishes ; then  they  begin  to  search  the  mines  and  manufacture  it themselves.  From  the  fall  of  the  Roman  Empire  to  the discovery  of  the  West  Indies,  the  value  of  money  was  veryhigh,  and  continually-  increasing  Since  that  latter  period its  value  has  decreased  considerably-Mr.  Locke,  too,  published  a treatise  to  show  the pernicious  consequences  of  allowing  the  nation  to  be drained  of  money.  His  notions  were  likewise  founded upon  the  idea  that  public  opulence  consists  in  money-, though  he  treats  the  matter  in  a more  philosophical light  than  the  rest  He  affirms,  with  Mr.  Mun,  that  if there  is  no  money-  in  a nation  it  must  soon  come  to ruin,  that  all  commodities  are  soon  spent,  but  moneylasts  for  ever
+Almost  any  part  of  the  surface  of  the  earth  ma}*  by  proper culture,  be  made  capable  of  producing  com,  but  gold  is not  to  be  found  everywhere,  and  even  where  it  is  to  be found.  It  lies  concealed  in  the  bowels  of  the  earth,  and  to produce  a small  quantit3’^  of  it,  long  time  and  much  labour are  requisite  h For  these  reasons  monej'  never  increases in  proportion  to  the  increase  of  goods,  and  consequentlymoney'  will  be  sold  at  a cheaper  rate  m proportion  as a country  becomes  opulent.  In  savage  nations  moneygues  a vast  price,  because  savages  have  no  money-  but
+[what]  they  acquire  by  plunder,  for  they  have  not  that knowledge  which  is  necessary-  for  producing  money  in their  ow-n  country-.  But  when  a nation  arrives  at  a certain degree  of  improvement  in  the  arts,  its  value  diminishes ; then  they  begin  to  search  the  mines  and  manufacture  it themselves.  From  the  fall  of  the  Roman  Empire  to  the discovery  of  the  West  Indies,  the  value  of  money  was  veryhigh,  and  continually-  increasing  Since  that  latter  period its  value  has  decreased  considerably-
+Mr.  Locke,  too,  published  a treatise  to  show  the pernicious  consequences  of  allowing  the  nation  to  be drained  of  money.  His  notions  were  likewise  founded upon  the  idea  that  public  opulence  consists  in  money-, though  he  treats  the  matter  in  a more  philosophical light  than  the  rest  He  affirms,  with  Mr.  Mun,  that  if there  is  no  money-  in  a nation  it  must  soon  come  to ruin,  that  all  commodities  are  soon  spent,  but  moneylasts  for  ever
 
 ’ Cp  § 7 aboi  e
 
-^ The  ‘Digression  concerning the  variations  in  the  value  of silver  during  the  course  of  the four  last  centuries’  in  JV.  of  N bk.  1 ch  XI  vol  1.  pp.  187-227 deals  with  three  periods— 1350  to I570>  when  silver  rose;  1570  to
+^ The  ‘Digression  concerning the  variations  in  the  value  of silver  during  the  course  of  the four  last  centuries’  in  JV.  of  N bk.  1 ch  XI  vol  1.  pp.  187-227 deals  with  three  periods— 1350  to
+I570>  when  silver  rose;  1570  to
 
 about  1640,  when  it  fell ; and  1570 to  1766,  when  it  remained  nearly stationary
 
@@ -4384,15 +4644,19 @@ complained  of  this  hardship,  and  were  then  allowed  to export  money  to 
 
 Any  regulation  of  the  above  kind  is  very  absurd,  for  there is  no  fear  if  things  be  left  to  their  free  course  that  any nation  will  Avant  monej'  sufficient  for  the  circulation of  their  commodities,  and  every  prohibition  of  exportation IS  always  ineffectual,  and  very  often  occasions  the exportation  of  more  than  otherwise  would  be.  Suppose, for  instance,  the  Portuguese  prohibited  from  exporting  their money  by  a capital  punishment.  As  they  have  few  goods to  give  m exchange  for  ours,  their  foreign  trade  must cease , or  if  they  attempt  to  smuggle,  the  British  merchant
 
-or  silver  ’ See  g Ed  III,  st  a, cap  I,  2 Hen  VI,  cap  6,  and  the summary  m Hale,  Hisioty  of  the Pleas  of  the  Crown,  1736,  vol  i PP  655.  656.
+or  silver  ’ See  g Ed  III,  st  a, cap  I,  2 Hen  VI,  cap  6,  and  the summary  m Hale,  Hisioty  of  the
+Pleas  of  the  Crown,  1736,  vol  i
+PP  655.  656.
 
-^ This  probably  refers  to  15 Car  H,  cap  7,  which  allowed  the exportation  of  foreign  coin  and bullion
+^ This  probably  refers  to  15
+Car  H,  cap  7,  which  allowed  the exportation  of  foreign  coin  and bullion
 
 “ Free  and  gratuitous  coinage was  established  by  18  & iq  Car.  II,
 
 cap  5.  Above,  p 59,  fV  of  N bk.  IV.  ch  VI  vol  ii  p 131.
 
-■*  To  melt  coin,  though  punishable, does  not  appear  to  have  ever been  felony  The  act  referred  to IS  probably  6 & 7 WilL  III,  cap.  17, of  which  § 2 IS  directed  against the  practice  of  making  ingots  in imitation  of  the  Spamsh.  For  the explanation  of  the  mistake  see above,  p.  S9,  note  s.
+■*  To  melt  coin,  though  punishable, does  not  appear  to  have  ever been  felony  The  act  referred  to
+IS  probably  6 & 7 WilL  III,  cap.  17, of  which  § 2 IS  directed  against the  practice  of  making  ingots  in imitation  of  the  Spamsh.  For  the explanation  of  the  mistake  see above,  p.  S9,  note  s.
 
 202
 
@@ -4400,8 +4664,10 @@ PART  11  : POLiLt
 
 must  lay  such  a price  upon  his  goods  as  will  be  sufficient to  reward  him  for  the  risk  he  runs  of  being  detected,  and the  Portuguese  merchant,  being  obliged  to  buy  his  goods too  dear,  must  be  a loser.  In  general,  every  prohibition of  this  kind  hurts  the  commerce  of  a country.  Every unnecessary  accumulation  of  money  is  a dead  stock which  might  be  emplo3fed  m enriching  the  nation  by foreign  commerce  It  likewise  raises  the  price  of  goods and  makes  the  country  undersold  at  foreign  markets.
 
-It  IS  to  be  observed  that  prohibiting  the  exportation  of money  is  really  one  great  cause  of  the  poverty  of  Spain and  Portugal  When  they  got  possession  of  the  mines of  Mexico  and  Peru,  they  thought  they  could  command  all Europe  by  the  continual  supplies  which  they  received from  thence,  if  they  could  keep  the  money  among  them, and  therefore  they  prohibited  the  exportation  of  it.  But this  had  a quite  contrary  elfect,  for  when  money  is,  as It  were,  dammed  up  to  an  unnatural  height,  and  there IS  more  than  the  circulation  requires,  the  consequences are  very  unfavourable  to  the  country  For  it  is  impossible that  the  exportation  of  gold  and  silver  can  be  wholly stopped,  as  the  balance  of  trade  must  be  against  them, that  IS,  they  must  buy  more  than  they  sell,  and  it  is  indispensably necessary  that  this  balance  be  paid  in  money.
-Every  commodity  rises  to  an  extravagant  height.  The Portuguese  pay  for  English  cloth,  additional  to  the natural  price  of  it,  the  expense  and  risk  of  carrying  it there,  for  nobody  ever  saw  a Spanish  or  Portuguese  ship in  a British  harbour.  All  the  goods  sent  to  those countries  are  carried  by  ourselves  and  consigned  to  the British  factors,  to  be  disposed  of  by  them.  But  besides the  carriage  and  insurance,  the  British  merchant  must  be paid  for  the  risk  of  having  his  money  seized  in  Portugal, in  consequence  of  the  prohibition.  All  risk  of  forfeiture or  penalty  must  lie  upon  the  goods  ^ This  has  a miserable
+It  IS  to  be  observed  that  prohibiting  the  exportation  of money  is  really  one  great  cause  of  the  poverty  of  Spain and  Portugal  When  they  got  possession  of  the  mines of  Mexico  and  Peru,  they  thought  they  could  command  all Europe  by  the  continual  supplies  which  they  received from  thence,  if  they  could  keep  the  money  among  them, and  therefore  they  prohibited  the  exportation  of  it.  But this  had  a quite  contrary  elfect,  for  when  money  is,  as It  were,  dammed  up  to  an  unnatural  height,  and  there
+IS  more  than  the  circulation  requires,  the  consequences are  very  unfavourable  to  the  country  For  it  is  impossible that  the  exportation  of  gold  and  silver  can  be  wholly stopped,  as  the  balance  of  trade  must  be  against  them, that  IS,  they  must  buy  more  than  they  sell,  and  it  is  indispensably necessary  that  this  balance  be  paid  in  money.
+Every  commodity  rises  to  an  extravagant  height.  The
+Portuguese  pay  for  English  cloth,  additional  to  the natural  price  of  it,  the  expense  and  risk  of  carrying  it there,  for  nobody  ever  saw  a Spanish  or  Portuguese  ship in  a British  harbour.  All  the  goods  sent  to  those countries  are  carried  by  ourselves  and  consigned  to  the British  factors,  to  be  disposed  of  by  them.  But  besides the  carriage  and  insurance,  the  British  merchant  must  be paid  for  the  risk  of  having  his  money  seized  in  Portugal, in  consequence  of  the  prohibition.  All  risk  of  forfeiture or  penalty  must  lie  upon  the  goods  ^ This  has  a miserable
 * Law,  Money  and  Trade  Considered,  ch  ii  2nd  ed  pp.  21,  22
 
 CHEAPNESS  OR  PLENTY
@@ -4409,7 +4675,8 @@ CHEAPNESS  OR  PLENTY
 203
 
 effect  upon  the  domestic  industry  of  those  countries,  and has  put  a stop  to  their  manufactures.  Nobody  ever  saw a piece  of  Spanish  cloth  in  any  other  country,  yet  they have  the  best  materials  in  the  world,  and  with  the  same art  that  we  have,  might  monopolise  the  trade  of  Europe.
-It  drew  the  attention  of  the  nations  who  trade  with  them in  these  commodities,  when  a general,  on  a certain occasion,  presented  to  his  majesty  the  regiment  of  which he  had  the  command  clothed  in  the  manufactures  of Spam.  In  general  they  export  no  manufactured  commodities, swords  and  armour  excepted,  as  they  have confessedly  the  best  steel  in  the  world,  but  only  the spontaneous  productions  of  the  country,  such  as  fruits and  wines.
+It  drew  the  attention  of  the  nations  who  trade  with  them in  these  commodities,  when  a general,  on  a certain occasion,  presented  to  his  majesty  the  regiment  of  which he  had  the  command  clothed  in  the  manufactures  of
+Spam.  In  general  they  export  no  manufactured  commodities, swords  and  armour  excepted,  as  they  have confessedly  the  best  steel  in  the  world,  but  only  the spontaneous  productions  of  the  country,  such  as  fruits and  wines.
 
 Regulations  of  a similar  nature  were  made  in  Britain  in King  William’s  time’.  Money  was  thought  to  constitute opulence,  and  therefore  the  accumulation  of  it  commanded the  whole  of  the  public  attention.  They  coined  all  money brought  in  for  nothing,  and  the  expenses  of  coinage, which  amounted  to  about  140,000*,  were  entirely  thrown away , and,  besides,  great  encouragement  was  given to  exportation,  because,  as  gold  and  silver  were  coined for  nothing,  coined  money  could  never  be  dearer  than bullion.  As  the  exportation  of  bullion  was  free,  they melted  down  the  coin  and  sent  it  abroad.  At  present there  is  a great  temptation  to  such  practices,  for  an  oz  of pure  silver  at  mint  price  is  exactly  valued  at  55.  2.d.,  but bullion  IS  often  bought  at  5s  6</.  As  nothing  is  lost  in melting,  here  is  a profit  of  4(/.  per  oz.  It  is  on  this  account that  we  seldom  or  never  see  a new  shilling,  and  it  is  one of  the  causes  that  silver  is  so  scarce  in  proportion  to  gold
 
@@ -4423,7 +4690,8 @@ PART  11  : POLICE
 
 [f  II.  Of  the  Balance  of  Trade.]
 
-The  idea  of  public  opulence  consisting  in  money  has been  productive  of  other  bad  effects.  Upon  this  principle most  pernicious  regulations  have  been  established.  Those species  of  commerce  which  drain  us  of  our  money  are thought  disadvantageous,  and  those  which  increase  it beneficial,  therefore  the  former  are  prohibited  and  the latter  encouraged.  As  France  is  thought  to  produce  more of  the  elegancies  of  life  than  this  country,  and  as  we  take much  from  them,  and  they  need  little  from  us,  the  balance of  trade  is  against  us,  and  therefore  almost  all  our  trade with  France  is  prohibited  by  great  taxes  and  duties  on importation.  On  the  other  hand,  as  Spam  and  Portugal take  more  of  our  commodities  than  we  of  theirs,  the balance  is  m our  favours,  and  this  trade  is  not  only  allowed, but  encouraged.  The  absurdity  of  these  regulations  will appear  on  the  least  reflection  All  commerce  that  is carried  on  betwixt  any  two  countries  must  necessarily  be advantageous  to  both.  The  very  intention  of  commerce IS  to  exchange  your  own  commodities  for  others  which you  think  will  be  more  convenient  for  you.  When  two men  trade  between  themselves  it  is  undoubtedly  for  the advantage  of  both.  The  one  has  perhaps  more  of  one species  of  commodities  than  he  has  occasion  for,  he  therefore  exchanges  a certain  quantity  of  it  with  the  other,  for another  commodity  that  will  be  more  useful  to  him.  The other  agrees  to  the  bargain  on  the  same  account,  and  in this  manner  the  mutual  commerce  is  advantageous  to both  The  case  is  exactly  the  same  betwnxt  any  two nations  ’ The  goods  which  the  English  merchants  want  to import  from  France  are  certainly  more  valuable  to  them than  what  they  give  for  them.  Our  very  desire  to  purchase them  shows  that  we  have  more  use  for  them  than  either
+The  idea  of  public  opulence  consisting  in  money  has been  productive  of  other  bad  effects.  Upon  this  principle most  pernicious  regulations  have  been  established.  Those species  of  commerce  which  drain  us  of  our  money  are thought  disadvantageous,  and  those  which  increase  it beneficial,  therefore  the  former  are  prohibited  and  the latter  encouraged.  As  France  is  thought  to  produce  more of  the  elegancies  of  life  than  this  country,  and  as  we  take much  from  them,  and  they  need  little  from  us,  the  balance of  trade  is  against  us,  and  therefore  almost  all  our  trade with  France  is  prohibited  by  great  taxes  and  duties  on importation.  On  the  other  hand,  as  Spam  and  Portugal take  more  of  our  commodities  than  we  of  theirs,  the balance  is  m our  favours,  and  this  trade  is  not  only  allowed, but  encouraged.  The  absurdity  of  these  regulations  will appear  on  the  least  reflection  All  commerce  that  is carried  on  betwixt  any  two  countries  must  necessarily  be advantageous  to  both.  The  very  intention  of  commerce
+IS  to  exchange  your  own  commodities  for  others  which you  think  will  be  more  convenient  for  you.  When  two men  trade  between  themselves  it  is  undoubtedly  for  the advantage  of  both.  The  one  has  perhaps  more  of  one species  of  commodities  than  he  has  occasion  for,  he  therefore  exchanges  a certain  quantity  of  it  with  the  other,  for another  commodity  that  will  be  more  useful  to  him.  The other  agrees  to  the  bargain  on  the  same  account,  and  in this  manner  the  mutual  commerce  is  advantageous  to both  The  case  is  exactly  the  same  betwnxt  any  two nations  ’ The  goods  which  the  English  merchants  want  to import  from  France  are  certainly  more  valuable  to  them than  what  they  give  for  them.  Our  very  desire  to  purchase them  shows  that  we  have  more  use  for  them  than  either
 
 * W.  of  N.  bk.  IV  ch.  11  vol  i.  p.  aq.
 
@@ -4458,7 +4726,8 @@ CHEAPNESS  OR  PLENTY
 
 207
 
-thought  that  in  a few  years  we  would  be  reduced  to an  absolute  state  of  poverty.  This  indeed  has  been  the cry  of  all  political  writers  since  the  time  of  Charles  II , notwithstanding  all  this,  we  find  ourselves  far  richer than  before,  and,  when  there  is  occasion  for  it,  we can  raise  much  more  money  than  ever  has  been  done A late  minister  of  state  levied  in  one  year  twenty-three millions ' with  greater  ease  than  Lord  Godolphin  could levy  SIX  in  Queen  Anne’s  time.  The  French  and  Dutch writers,  embracing  the  same  principle,  frequently  alarmed their  country  with  the  same  groundless  terror,  but  they still  continue  to  flourish.  It  is  to  be  observed  that  the poverty  of  a nation  can  never  proceed  from  foreign  trade if  carried  on  with  wisdom  and  prudence.  The  poverty  of a nation  proceeds  from  much  the  same  causes  with  those which  render  an  individual  poor  When  a man  consumes more  than  he  gains  by  his  industry,  he  must  impoverish himself  unless  he  has  some  other  way  of  subsistence.  In the  same  manner,  if  a nation  consume  more  than  it produces,  poverty  is  inevitable ; if  its  annual  produce  be ninety  millions  and  its  annual  consumption  an  hundred, then  It  spends,  eats,  and  dnnks,  tears,  weais,  ten  millions more  than  it  produces,  and  its  stock  of  opulence  must gradually  [go]  to  nothing.
+thought  that  in  a few  years  we  would  be  reduced  to an  absolute  state  of  poverty.  This  indeed  has  been  the cry  of  all  political  writers  since  the  time  of  Charles  II , notwithstanding  all  this,  we  find  ourselves  far  richer than  before,  and,  when  there  is  occasion  for  it,  we can  raise  much  more  money  than  ever  has  been  done
+A late  minister  of  state  levied  in  one  year  twenty-three millions ' with  greater  ease  than  Lord  Godolphin  could levy  SIX  in  Queen  Anne’s  time.  The  French  and  Dutch writers,  embracing  the  same  principle,  frequently  alarmed their  country  with  the  same  groundless  terror,  but  they still  continue  to  flourish.  It  is  to  be  observed  that  the poverty  of  a nation  can  never  proceed  from  foreign  trade if  carried  on  with  wisdom  and  prudence.  The  poverty  of a nation  proceeds  from  much  the  same  causes  with  those which  render  an  individual  poor  When  a man  consumes more  than  he  gains  by  his  industry,  he  must  impoverish himself  unless  he  has  some  other  way  of  subsistence.  In the  same  manner,  if  a nation  consume  more  than  it produces,  poverty  is  inevitable ; if  its  annual  produce  be ninety  millions  and  its  annual  consumption  an  hundred, then  It  spends,  eats,  and  dnnks,  tears,  weais,  ten  millions more  than  it  produces,  and  its  stock  of  opulence  must gradually  [go]  to  nothing.
 
 [J  12.  Of  the  Opinion  that  no  Expense  at  Home can  be  hurtfuli\
 
@@ -4484,7 +4753,8 @@ CHEAPNESS  OR  PLENTY  209
 
 lowest  pitch  of  misery,  and  brought  back  to  its  ancient state.  The  thirty  millions  of  money  would  probably  remain for  some  time,  but  all  the  necessaries  of  life  would  be consumed.  This  shows  the  absurdity  of  that  opinion  that no  home  consumption  can  hurt  the  opulence  of  a country.
 
-Upon  this  principle  that  no  public  expense  employed at  home  can  be  hurtful,  a war  m Germany  is  thought a dreadful  calamity,  as  it  drams  the  country  of  mone}'-,  and a land  war  is  always  thought  more  prejudicial  than  a sea  one for  the  same  reason ; but  upon  reflection,  we  will  find  that it  IS  the  same  thing  to  the  nation,  how  or  where  its  stock  be spent.  If  I purchase  a thousand  pounds’  worth  of  French wines,  and  drink  them  all  when  they  come  home,  the country  is  two  thousand  pounds  poorer,  because  both the  goods  and  money  are  gone;  if  I spend  a thousand pounds  worth  of  goods  at  home  upon  myself  the  country IS  only  deprived  of  one  thousand  pounds,  as  the  money still  remains;  but  in  maintaining  an  army  in  a distant war  It  is  the  same  thing  whether  we  pay  them  in  goods or  money,  because  the  consumption  is  the  same  at  any rate.  Perhaps  it  is  the  better  police  to  pay  them  in money,  as  goods  are  better  fitted  for  the  purposes  of life  at  home^.  For  the  same  reason  there  is  no  difference between  land  and  sea  wars,  as  is  commonly imagined.
+Upon  this  principle  that  no  public  expense  employed at  home  can  be  hurtful,  a war  m Germany  is  thought a dreadful  calamity,  as  it  drams  the  country  of  mone}'-,  and a land  war  is  always  thought  more  prejudicial  than  a sea  one for  the  same  reason ; but  upon  reflection,  we  will  find  that it  IS  the  same  thing  to  the  nation,  how  or  where  its  stock  be spent.  If  I purchase  a thousand  pounds’  worth  of  French wines,  and  drink  them  all  when  they  come  home,  the country  is  two  thousand  pounds  poorer,  because  both the  goods  and  money  are  gone;  if  I spend  a thousand pounds  worth  of  goods  at  home  upon  myself  the  country
+IS  only  deprived  of  one  thousand  pounds,  as  the  money still  remains;  but  in  maintaining  an  army  in  a distant war  It  is  the  same  thing  whether  we  pay  them  in  goods or  money,  because  the  consumption  is  the  same  at  any rate.  Perhaps  it  is  the  better  police  to  pay  them  in money,  as  goods  are  better  fitted  for  the  purposes  of life  at  home^.  For  the  same  reason  there  is  no  difference between  land  and  sea  wars,  as  is  commonly imagined.
 
 From  the  above  considerations  it  appears  that  Britain should  by  all  means  be  made  a free  port,  that  there  should be  no  interruptions  of  any  kind  made  to  foreign  trade, that  if  it  were  possible  to  defray  the  expenses  of  government by  any  other  method,  all  duties,  customs,  and  excise should  be  abolished,  and  that  free  commerce  and  liberty of  exchange  should  be  allowed  with  all  nations,  and  for all  things.
 
@@ -4498,7 +4768,10 @@ FAM'E  II  : yOL-lUL.
 
 Biat  stiiM  fujsthar,,  and  on  the  same  prindplles  as.  albwc, am  ffipttflfflgj'  ii's  made  for  the  poiMSc  debt,  Sav  tbeT, ttkoffligiii  we  fowe]  at  present  above  a tandred  ranuMiiicms we  owe  Bt  to  ourselves.,  or  at  least  veir  little  ©f  it  to' fomeigners.  It  is  jw^  the  right  hand  owing  the  Idi,  and
 on  the  whole  can  be  little  or  no  disadvantage.  But  |it]
-is  to  be  considered  that  the  interest  of  this  hmnidred millions  is  paid  by  indiLstriotas  people,  and  given  to support  idle  people  who  are  employed  in  gathering  iL Thus  industiy  is  taxed  to  support  idleness.  If  the  debt had  not  been  contracted,  by  pnidencc  and  economy  the nation  would  have  been  much  richer  than  at  present Their  industiy'  would  not  be  hurt  by  the  oppression  of those  idle  people  who  live  upon  it.  Instead  of  the brewer  paying  taxes  which  are  often  improper,  the stock  might  have  been  lent  out  to  •'Uch  indnstrious people  as  would  have  made  six  or  seven  per  cent  by It  and  have  given  better  interest  than  the  goveimment does : this  stock  would  then  have  been  employed  for the  countty[s]  welfare.  When  there  are  such  heavy taxes  to  pay,  every  merchant  must  carry  on  less  trade than  he  would  otherwise  do ; he  has  his  taxes  to  pay before  he  sell  an\'  of  his  commodities  This  narrows, as  it  were,  his  stock,  and  hinders  his  trade  from  being so  extensive  it  otherwise  would  be-.  To  stop  this clamour.  Sir  Rubert  Walpole  endeavoured  to  show  lliat the  public  debt  was  no  inconvenience  , though  it  is  to
+is  to  be  considered  that  the  interest  of  this  hmnidred millions  is  paid  by  indiLstriotas  people,  and  given  to support  idle  people  who  are  employed  in  gathering  iL
+Thus  industiy  is  taxed  to  support  idleness.  If  the  debt had  not  been  contracted,  by  pnidencc  and  economy  the nation  would  have  been  much  richer  than  at  present
+Their  industiy'  would  not  be  hurt  by  the  oppression  of those  idle  people  who  live  upon  it.  Instead  of  the brewer  paying  taxes  which  are  often  improper,  the stock  might  have  been  lent  out  to  •'Uch  indnstrious people  as  would  have  made  six  or  seven  per  cent  by
+It  and  have  given  better  interest  than  the  goveimment does : this  stock  would  then  have  been  employed  for the  countty[s]  welfare.  When  there  are  such  heavy taxes  to  pay,  every  merchant  must  carry  on  less  trade than  he  would  otherwise  do ; he  has  his  taxes  to  pay before  he  sell  an\'  of  his  commodities  This  narrows, as  it  were,  his  stock,  and  hinders  his  trade  from  being so  extensive  it  otherwise  would  be-.  To  stop  this clamour.  Sir  Rubert  Walpole  endeavoured  to  show  lliat the  public  debt  was  no  inconvenience  , though  it  is  to
 
 ” According  to  Tl~  </-V.  bk.  v.
 cIi.  iii.  voL  u.  p.  523,  the  debt  in lyfei  Sti33 (warned  to  16,807.
@@ -4510,7 +4783,9 @@ Walpe^e  took  half  a million fipnnim  the  Sinking  Fund  an  1733. tot  Hue  
 
 occasion  isoc  /foss.'ni'iaf
 1733.  pp.  aiB  219^,  23a.  223«  or  in
-his  pamphlet.  Smec  Ct^tsM/mtims «w»rm«r«^  l^r  PsiMir  Fmi«^  Sie Piift/ic  RfXYHUfs,  ami  ife  Jttmial Supftiis.  1735.  Hume,  however,  in the  earlier  editions  of  his /bffi&w/ said  lltat  argumenis  in <a\  our  of  die  new  paradox,  that public  encumbrances  arc  of  themselves advantageous,  independent
+his  pamphlet.  Smec  Ct^tsM/mtims «w»rm«r«^  l^r  PsiMir  Fmi«^  Sie
+Piift/ic  RfXYHUfs,  ami  ife  Jttmial
+Supftiis.  1735.  Hume,  however,  in the  earlier  editions  of  his /bffi&w/ said  lltat  argumenis  in <a\  our  of  die  new  paradox,  that public  encumbrances  arc  of  themselves advantageous,  independent
 
 CHtAHNLSS  OR  PLENl'Y
 
@@ -4521,15 +4796,22 @@ be  supposed  that  a man  ot  his  abilities  saw  the  contrary himself.
 13-  Of  the  Scheme  of  Mr.
 
 The  last  bad  effect  that  shall  be  taken  notice  of  is  the notion  of  Mr.  Law,  a Scotch  merchant.  He  thought  that national  opulence  consists  in  money,  and  that  the  value of  gold  and  silver  is  arbitrarj',  and  depends  on  constitution and  agreement  He  imagined  that  the  idea  of  value might  be  brought  to  paper,  and  it  preferred  to  money.
-If  this  could  be  done,  he  thought  it  would  be  a great convenience,  as  the  government  then  might  do  what  it pleased,  raise  armies,  pay  soldiers,  and  be  at  any expense  whatever.  Mr  Law  proposed  his  scheme  to  the Scotch  parliament  m 1701  ^ It  was  rejected,  and  he  went over  to  France,  where  his  project  was  relished  by  the Duke  of  Orleans  In  this  book^  he  agrees  with  the fore-mentioned  writers  that,  the  balance  of  trade  being against  a nation,  it  must  soon  be  drained  of  its  money.
+If  this  could  be  done,  he  thought  it  would  be  a great convenience,  as  the  government  then  might  do  what  it pleased,  raise  armies,  pay  soldiers,  and  be  at  any expense  whatever.  Mr  Law  proposed  his  scheme  to  the
+Scotch  parliament  m 1701  ^ It  was  rejected,  and  he  went over  to  France,  where  his  project  was  relished  by  the
+Duke  of  Orleans  In  this  book^  he  agrees  with  the fore-mentioned  writers  that,  the  balance  of  trade  being against  a nation,  it  must  soon  be  drained  of  its  money.
 In  order  to  turn  the  balance  of  trade  in  our  favours,  he proposed  to  the  Scotch  Parliament  the  following  scheme ;
 
-of  the  necessity  of  contracting them,’  might  naturally  have  passed for  trials  of  wit  among  rhetoncians,  ‘had  we  not  seen  such  absurd maxims  patronized  by  great ministers  . . And  these  puzzling arguments  (for  they  deserve  not the  name  of  specious),  though they  could  not  be  the  foundation of  Lord  Orford's  conduct— fqr  he had  more  sense — served  at  least to  keep  his  partisans  in  countenance and  perplex  the  understanding of  the  nation.’  ‘ Of  Pubhc Credit,’  Political  Discourses,  1752, p 126  After  1768  this  reference to  Lord  Orford  was  omitted  (see Hume’s  Essays,  edited  by  T H.
+of  the  necessity  of  contracting them,’  might  naturally  have  passed for  trials  of  wit  among  rhetoncians,  ‘had  we  not  seen  such  absurd maxims  patronized  by  great ministers  . . And  these  puzzling arguments  (for  they  deserve  not the  name  of  specious),  though they  could  not  be  the  foundation of  Lord  Orford's  conduct— fqr  he had  more  sense — served  at  least to  keep  his  partisans  in  countenance and  perplex  the  understanding of  the  nation.’  ‘ Of  Pubhc
+Credit,’  Political  Discourses,  1752, p 126  After  1768  this  reference to  Lord  Orford  was  omitted  (see
+Hume’s  Essays,  edited  by  T H.
 
-Green  and  T H Grose,  1875,  vol I pp  362,  363)
+Green  and  T H Grose,  1875,  vol
+I pp  362,  363)
 
-’ A mistake  for  ‘ 1705  ’ In  the 2nd  edition  of  Money  and  Trade, ilTO,  the  bookseller  requests  the leader  to  receive  favourably  ‘ the following  pages,  which  consist  of some  heads  of  a scheme  which Mr  Law  proposed  to  the  Parliament of  Scotland  in  the  year  1703.’
-The  year  given  m the  text  above was  the  date  of  Law’s  Proposals and  Reasons  for  Consiituiutg  a Council  of  Trade  in  Scotland
+’ A mistake  for  ‘ 1705  ’ In  the 2nd  edition  of  Money  and  Trade, ilTO,  the  bookseller  requests  the leader  to  receive  favourably  ‘ the following  pages,  which  consist  of some  heads  of  a scheme  which
+Mr  Law  proposed  to  the  Parliament of  Scotland  in  the  year  1703.’
+The  year  given  m the  text  above was  the  date  of  Law’s  Proposals and  Reasons  for  Consiituiutg  a
+Council  of  Trade  in  Scotland
 
 ® I.  c Money  and  Trade  Considered with  a Proposal  for  supplying  the  Nation  with  Monty,
 
@@ -4545,7 +4827,8 @@ As  there  was  little  gold  or  silver  in  this  country  he thought  the}'^ 
 
 As  this  project  never  was  executed,  it  is  hard  to  say what  the  consequence  might  have  been ; it  is,  however, obviously  liable  to  the  following  inconveniences.  Taking the  land  rent  of  Scotland  at  five  millions  per  annum, though  it  be  much  more,  at  twenty  years’  purchase  it amounts  to  an  hundred  millions;  there  would  then  be just  so  much  currenc}^  in  the  country  and  if  one  million was  then  necessary  for  circulation  there  would  just  be ninety-nme  millions  for  no  purpose,  as  none  of  it  could go  abroad,  thej^  would  not  have  been  able  to  maintain one  man  more  than  formerl}^,  as  their  food,  clothes,  and lodging  would  not  have  been  increased,  and  eveiy  commodiy  would  have  risen  to  ninety-nine  times  its  present value
 
-Mr  Law,  not  meeting  with  the  encouragement  he expected,  went  over  to  France  in  the  year  ^ ^714.  and,  as was  before  mentioned,  found  favour  with  the  Duke  of Orleans,  then®  Regent,  and  got  liberty  to  erect  a bank
+Mr  Law,  not  meeting  with  the  encouragement  he expected,  went  over  to  France  in  the  year  ^ ^714.  and,  as was  before  mentioned,  found  favour  with  the  Duke  of
+Orleans,  then®  Regent,  and  got  liberty  to  erect  a bank
 
 * This  paragraph  appears  to  be  ® MS.  reads  ‘ years  ’
 intended  as  a summary  of  ch  vii.  “ ‘Then’  refers  not  to  1714,  but of  Money  and  Trade.  to  the  time  when  Law  found  suf-
@@ -4554,7 +4837,9 @@ CHEAPNESS  OR  PLENTY
 
 213
 
-there,  which  at  first  was  only  to  the  extent  of  six  millions of  hvres^  or  ;£'32o,o[oo]  sterling.  From  this  beginning  he carried  it  on  to  a very  great  height,  issued  out  many  notes, and  in  a short  tune  engrossed  the  whole  circulation  of France  As  Mr  Law’s  notes  were  received  in  payment of  the  revenue  this  contnbuted  to  the  success  of  the scheme.  This,  too,  had  a greater  effect  m France  than It  could  have  had  here,  considering  the  number  of  taxes, and  the  manner  in  which  they  are  levied.  By  this  and other  circumstances,  his  notes  were  always  at  par  with gold  and  silver,  especially  as  they  were  making  continual changes  in  their  com.  About  that  time  twent3^-eight  hvres, which  were  equal  to  eight  ounces  of  pure  silver,  were raised  to  sixty  and  as  a diminution  of  com  is  always  the consequent  of  a sudden  rise^  this  was  daily  expected.
+there,  which  at  first  was  only  to  the  extent  of  six  millions of  hvres^  or  ;£'32o,o[oo]  sterling.  From  this  beginning  he carried  it  on  to  a very  great  height,  issued  out  many  notes, and  in  a short  tune  engrossed  the  whole  circulation  of
+France  As  Mr  Law’s  notes  were  received  in  payment of  the  revenue  this  contnbuted  to  the  success  of  the scheme.  This,  too,  had  a greater  effect  m France  than
+It  could  have  had  here,  considering  the  number  of  taxes, and  the  manner  in  which  they  are  levied.  By  this  and other  circumstances,  his  notes  were  always  at  par  with gold  and  silver,  especially  as  they  were  making  continual changes  in  their  com.  About  that  time  twent3^-eight  hvres, which  were  equal  to  eight  ounces  of  pure  silver,  were raised  to  sixty  and  as  a diminution  of  com  is  always  the consequent  of  a sudden  rise^  this  was  daily  expected.
 Mr  Law  made  his  notes  payable  in  what  was  called  the money  of  the  day  Instead  of  promising  to  pay  his  notes, as  we  would  say,  in  pounds  sterling,  he  did  it  in  crowns and  half-crowns,  which  was  a very  proper  method  to make  them  par  with  gold  and  silver.  Suppose  that  our coin  were  raised  to  double,  a half-crown  would  become a crown,  and  so  in  this  manner  the  bank  notes  and  monej^ would  rise  and  fall  together®.
 
 ficient  favour  to  get  liberty  to  May,  1718’  Dutot,  Riflextons erect  a bank  Louis  XIV  died  poUUqms  sur  les  finances  ^ et  le on  Sept  I,  1715  Orleans  had  commerce,  1738,  m Daire’s  Ecoitoseen  Law,  and  spoken  of  him  as  mis/es  financiers,  pp  810,  847  , ‘ un  homme  de  qui  il  pourrait  and  Duverney,  Examen,  tom.  1. tirer  des  lumieres’  befoie  that  pp.  216,  217. date  (Saint-Simon,  Memoires,  ed  ' Above,  p.  189.
@@ -4575,7 +4860,8 @@ PART  11  : POLICt,
 As  Law  wanted  to  make  his  notes  above  par,  he  fell upon  the  following  scheme.  He  issued  out  his  bank notes  payable  in  livres  toumois,  by  which,  when  the  com came  to  be  diminished,  he  would  not  be  obliged  to  pay above  one-half^.  The  com  was  not  received  in  the  market or  elsewhere,  as  the  diminution  was  still  expected,  and  did not  come  for  some  time.  This  favoured  his  design,  and kept  the  notes  above  par,  by  which  the  credit  of  his  bank was  established.
 
 The  next  step  Mr  Law  fell  upon  was  the  relieving  of the  public  debts,  which  amounted  to  2oo[o]  millions^.
-As  he  saw  the  diminution  must  needs  come,  he  took another  method  to  keep  up  his  notes.  He  got  a grant of  the  exclusive  privilege  of  trading  to  Canada,  and established  the  Mississippi  Company.  To  this  he  joined the  African,  the  Turkey,  and  the  East  India  companies He  also  farmed  the  tobacco  and  all  the  public  revenues of  France  at  52  millions®,  for  in  France  the  whole
+As  he  saw  the  diminution  must  needs  come,  he  took another  method  to  keep  up  his  notes.  He  got  a grant of  the  exclusive  privilege  of  trading  to  Canada,  and established  the  Mississippi  Company.  To  this  he  joined the  African,  the  Turkey,  and  the  East  India  companies
+He  also  farmed  the  tobacco  and  all  the  public  revenues of  France  at  52  millions®,  for  in  France  the  whole
 
 later  date,  and  even  now  that  double,  not  half  It  may,  howcoin  IS  not  called  a pound,  but  ever,  have  been  supposed  that  the a sovereign  Raising  our  com  notes  would  be  arbitrarily  reto  double  would  mean  halving  duced  when  the  com  was  dithe  quantity  of  silver  coined  minished,  as  an  edict  was  soon into  twenty  shillings  or  issued  declaring  that  this  would
 
@@ -4629,7 +4915,8 @@ PART  II  : POLICE
 the  breaking  of  a bank,  because  few  people  keep  notes b}"  them  to  any  valued  A man  worth  ;^^4o,ooo  will scarce  ever  have  ;^r5oo  of  notes  by  him.  But  the  breaking of  this  bank  in  France  occasioned  the  most  dreadful confusion  The  greatest  part  of  people  had  their  whole fortunes  in  notes,  and  were  reduced  to  a state  of  beggary.
 The  only  people  who  were  safe  were  the  stock-jobbers who  had  sold  out  in  time,  or  with  their  bank  notes  had purchased  all  the  valuable  goods  and  a great  deal  of  land, though  at  the  highest  prices  These  made  immense fortunes  by  it.
 
-The  South  Sea  scheme  in  our  own  country  was  nothing to  this  Nobody  was  under  any  obligations  of  going  into It,  the  government  had  no  share  in  it,  and  the  loss  was but  a trifle  in  comparison.  The  clamour  which  Law's  last edict  made  caused  it  soon  to  be  rescinded  ■*,  and  the  notes were  again  declared  to  be  paid  at  value,  but  the  bank  never recovered  its  credit,  and  this  had  no  effect.  However,  by raising  the  com  and  other  expedients,  he  kept  it  from  May to  October,  and  then  ' was  obliged  to  leave  France,  which with  difficulty  he  accomplished , his  goods  were  confiscated and  he  died  soon  after  * This  amazing  scheme  was  founded on  these  two  principles,  that  public  opulence  consists  in money,  and  that  the  value  of  mone}'^  is  arbitrary,  founded upon  the  common  consent  of  mankind.  Consistent  with these  principles  he  thought  he  might  easily  increase  the public  opulence  if  he  could  annex  the  idea  of  mone}'^  to paper,  and  the  government  could  never  be  at  an3'  loss  to produce  any  effect  that  money  could  do  This  scheme  of Mr.  Law’s  w'as  by  no  means  contemptible;  he  really believed  in  it,  and  was  the  dupe  of  it  himself  It  was thought  he  had  provided  well  for  himself,  but  it  was  found to  be  otherwise.  If  the  Duke  of  Orleans  had  lived  only
+The  South  Sea  scheme  in  our  own  country  was  nothing to  this  Nobody  was  under  any  obligations  of  going  into It,  the  government  had  no  share  in  it,  and  the  loss  was but  a trifle  in  comparison.  The  clamour  which  Law's  last edict  made  caused  it  soon  to  be  rescinded  ■*,  and  the  notes were  again  declared  to  be  paid  at  value,  but  the  bank  never recovered  its  credit,  and  this  had  no  effect.  However,  by raising  the  com  and  other  expedients,  he  kept  it  from  May to  October,  and  then  ' was  obliged  to  leave  France,  which with  difficulty  he  accomplished , his  goods  were  confiscated and  he  died  soon  after  * This  amazing  scheme  was  founded on  these  two  principles,  that  public  opulence  consists  in money,  and  that  the  value  of  mone}'^  is  arbitrary,  founded upon  the  common  consent  of  mankind.  Consistent  with these  principles  he  thought  he  might  easily  increase  the public  opulence  if  he  could  annex  the  idea  of  mone}'^  to paper,  and  the  government  could  never  be  at  an3'  loss  to produce  any  effect  that  money  could  do  This  scheme  of
+Mr.  Law’s  w'as  by  no  means  contemptible;  he  really believed  in  it,  and  was  the  dupe  of  it  himself  It  was thought  he  had  provided  well  for  himself,  but  it  was  found to  be  otherwise.  If  the  Duke  of  Orleans  had  lived  only
 
 ’ Above,  p 195  ’ 111  December,  1720  Ibie/  p.
 
@@ -4641,7 +4928,10 @@ CHJiAPNESS  OK  PLENTY
 
 219
 
-a few  days  longer  it  was  agreed  upon  that  he  was  to  have been  re-established.  After  his  death  it  was  not  thought expedient  to  have  it  put  in  execution  h This  scheme  of  Law’s  was  imitated  all  over  Europe It  gave  occasion  to  the  South  Sea  Compan}'  in  England, which  turned  out  at  last  a mere  fraud,  and,  could  it have  been  carried  to  as  great  an  extent  as  Law’s,  would have  been  productive  of  the  same  consequences.  It  was erected  m the  latter  end  of  Queen  Anne’s  reign,  and  the intention  of  it  was  to  carry  on  a trade  to  the  South Seas.  For  this  purpose  they  bought  up  the  greater part  of  the  debts  of  the  nation.  Their  stock,  however, was  not  great,  and  the  profits  which  could  be  expected from  it  were  very  inconsiderable , the  expectations  of the  people  were  never  greatly  raised,  and  its  fall  was not  very  prejudicial  to  the  nation
+a few  days  longer  it  was  agreed  upon  that  he  was  to  have been  re-established.  After  his  death  it  was  not  thought expedient  to  have  it  put  in  execution  h
+This  scheme  of  Law’s  was  imitated  all  over  Europe
+It  gave  occasion  to  the  South  Sea  Compan}'  in  England, which  turned  out  at  last  a mere  fraud,  and,  could  it have  been  carried  to  as  great  an  extent  as  Law’s,  would have  been  productive  of  the  same  consequences.  It  was erected  m the  latter  end  of  Queen  Anne’s  reign,  and  the intention  of  it  was  to  carry  on  a trade  to  the  South
+Seas.  For  this  purpose  they  bought  up  the  greater part  of  the  debts  of  the  nation.  Their  stock,  however, was  not  great,  and  the  profits  which  could  be  expected from  it  were  very  inconsiderable , the  expectations  of the  people  were  never  greatly  raised,  and  its  fall  was not  very  prejudicial  to  the  nation
 
 14.  Of  Interest?}^
 
@@ -4673,8 +4963,11 @@ CHtAPNtSS  OK  PLJiNlY
 
 W 15-  Of  Exchange^
 
-Exchange  is  a method  invented  by  merchants  to  facilitate the  payment  of  money  at  a distance.  Suppose I owe  £\qo  to  a merchant  at  London,  I apply  to a banker  in  Glasgow  for  a bill  upon  another  merchant in  London,  payable  to  my  creditor  For  this  I must not  only  give  the  banker  ;^ioo,  but  I must  also  reward him  for  his  trouble.  This  reward  is  called  the  price,  or premium,  of  exchange  Between  Glasgow  and  London it  is  sometimes  at  2 per  cent.,  sometimes  more,  sometimes less.  Between  London  and  Glasgow  again  it  is sometimes  4 or  5 per  cent,  below  par;  and  between Glasgow  and  the  West  India  colonies  it  is  often  at  50 per  cent,  below  par.  The  value  of  exchange  is  always regulated  by  the  risk  of  sending  money  between  two places.  It  is  often,  however,  greater  than  the  risk  can  be supposed  to  be,  and  this  is  owing  to  paper  circulation.
-Between  Glasgow  and  London  one  can  easily  get  ;Cioo carried  for  fifteen  or  sixteen  shillings ; but  as  paper  in Scotland  makes  a great  part  of  the  currency,  and  as  there IS  an  inconveniency  in  getting  bank  notes  exchanged  for gold  and  silver,  a merchant  chooses  rather  to  pay  2 per cent,  than  take  the  trouble  of  changing  the  notes  for  cash, and  sending  the  money '.  This  too  is  the  cause  of  the  high price  of  exchange  between  Virginia  and  Glasgow  In  the American  colonies  the  currency  is  paper,  and  their  notes are  40  or  50  per  cent,  below  par  because  the  funds  are  not sufficient.  In  every  exchange  you  must  pay  the  price,  the risk,  some  profit  to  the  banker,  and  so  much  for  the  degradation of  money  in  notes  This  is  the  cause  of  the  rise  of exchange.  Whenever  it  rises  beyond  the  price  of  insurance It  IS  owing  to  the  money  of  one  country  being  lower  than that  of  another.  This  was  the  cause  of  the  high  price  of
+Exchange  is  a method  invented  by  merchants  to  facilitate the  payment  of  money  at  a distance.  Suppose
+I owe  £\qo  to  a merchant  at  London,  I apply  to a banker  in  Glasgow  for  a bill  upon  another  merchant in  London,  payable  to  my  creditor  For  this  I must not  only  give  the  banker  ;^ioo,  but  I must  also  reward him  for  his  trouble.  This  reward  is  called  the  price,  or premium,  of  exchange  Between  Glasgow  and  London it  is  sometimes  at  2 per  cent.,  sometimes  more,  sometimes less.  Between  London  and  Glasgow  again  it  is sometimes  4 or  5 per  cent,  below  par;  and  between
+Glasgow  and  the  West  India  colonies  it  is  often  at  50 per  cent,  below  par.  The  value  of  exchange  is  always regulated  by  the  risk  of  sending  money  between  two places.  It  is  often,  however,  greater  than  the  risk  can  be supposed  to  be,  and  this  is  owing  to  paper  circulation.
+Between  Glasgow  and  London  one  can  easily  get  ;Cioo carried  for  fifteen  or  sixteen  shillings ; but  as  paper  in Scotland  makes  a great  part  of  the  currency,  and  as  there IS  an  inconveniency  in  getting  bank  notes  exchanged  for gold  and  silver,  a merchant  chooses  rather  to  pay  2 per cent,  than  take  the  trouble  of  changing  the  notes  for  cash, and  sending  the  money '.  This  too  is  the  cause  of  the  high price  of  exchange  between  Virginia  and  Glasgow  In  the
+American  colonies  the  currency  is  paper,  and  their  notes are  40  or  50  per  cent,  below  par  because  the  funds  are  not sufficient.  In  every  exchange  you  must  pay  the  price,  the risk,  some  profit  to  the  banker,  and  so  much  for  the  degradation of  money  in  notes  This  is  the  cause  of  the  rise  of exchange.  Whenever  it  rises  beyond  the  price  of  insurance It  IS  owing  to  the  money  of  one  country  being  lower  than that  of  another.  This  was  the  cause  of  the  high  price  of
 
 ^ fV.  of  N.  bk  11.  cb.  11.  vol  1.  pp.  ^27.  ^aS.
 
@@ -4701,11 +4994,15 @@ The  other  cause  that  was  assigned  was  the  nature  of civil  government  
 
 PART  II  . POLICE
 
-manner  it  is  next  to  impossible  that  any  accumulation  of stock  can  be  made.  It  is  observable  that  among  savage nations  there  are  always  more  violent  convulsions  than among  those  farther  advanced  in  refinement.  Among  the Tartars  and  Arabs  great  bands  of  barbarians  are  always roaming  from  one  place  to  another  in  quest  of  plunder, and  they  pillage  every  countrj^  as  they  go  along  Thus large  tracts  of  country  are  often  laid  waste,  and  all  the effects  carried  awaj'.  Germany  too  was  m the  same  condition about  the  fall  of  the  Roman  Empire  ; nothing  can be  more  an  obstacle  to  the  progress  of  opulence.
+manner  it  is  next  to  impossible  that  any  accumulation  of stock  can  be  made.  It  is  observable  that  among  savage nations  there  are  always  more  violent  convulsions  than among  those  farther  advanced  in  refinement.  Among  the
+Tartars  and  Arabs  great  bands  of  barbarians  are  always roaming  from  one  place  to  another  in  quest  of  plunder, and  they  pillage  every  countrj^  as  they  go  along  Thus large  tracts  of  country  are  often  laid  waste,  and  all  the effects  carried  awaj'.  Germany  too  was  m the  same  condition about  the  fall  of  the  Roman  Empire  ; nothing  can be  more  an  obstacle  to  the  progress  of  opulence.
 
 We  shall  next  consider  the  effect  of  oppressive  measures, first,  with  regard  to  agriculture,  and  then  with  regard  to commerce.
 
-Agriculture  is  of  all  other  arts  the  most  beneficent to  society,  and  whatever  tends  to  retard  its  improvement IS  extremely  prejudicial  to  the  public  interest.  The produce  of  agriculture  is  much  greater  than  that  of  any other  manufacture  The  rents  of  the  whole  lands  in England  amount  to  about  24  millions  \ and  as  the  rent  is generally  about  a third  of  the  produce,  the  whole  annual produce  of  the  lands  must  be  about  72  millions  This IS  much  more  than  the  produce  of  either  the  linen  or woollen  manufactures,  for,  as  the  annual  consumption IS  computed  to  be  about  100  millions,  if  you  deduce  from this  the  72  millions,  the  produce  of  agriculture,  there  will remain  only  28  millions  for  all  the  other  manufactures of  the  nation.  Whatever  measures  therefore  discourage the  improvement  of  this  art  are  extremely  prejudicial  to the  progress  of  opulence.
+Agriculture  is  of  all  other  arts  the  most  beneficent to  society,  and  whatever  tends  to  retard  its  improvement IS  extremely  prejudicial  to  the  public  interest.  The produce  of  agriculture  is  much  greater  than  that  of  any other  manufacture  The  rents  of  the  whole  lands  in
+England  amount  to  about  24  millions  \ and  as  the  rent  is generally  about  a third  of  the  produce,  the  whole  annual produce  of  the  lands  must  be  about  72  millions  This
+IS  much  more  than  the  produce  of  either  the  linen  or woollen  manufactures,  for,  as  the  annual  consumption
+IS  computed  to  be  about  100  millions,  if  you  deduce  from this  the  72  millions,  the  produce  of  agriculture,  there  will remain  only  28  millions  for  all  the  other  manufactures of  the  nation.  Whatever  measures  therefore  discourage the  improvement  of  this  art  are  extremely  prejudicial  to the  progress  of  opulence.
 
 One  great  hindrance  to  the  progress  of  agriculture  is  the throwing  great  tracts  of  land  into  the  hands  of  single persons  If  any  man’s  estate  be  more  than  he  is  able  to cultivate,  a part  of  it  is  in  a manner  lost.  When  a nation
 
@@ -4754,15 +5051,18 @@ Besides  these  there  were  several  other  impediments  to the  progress  of  
 
 Another  embarrassment  was  that  the  feudal  lords sometimes  allowed  the  king  to  levy  subsidies  from  their tenants,  which  greatly  discouraged  their  industry  Besides all,  under  the  tyranny  of  the  feudal  aristocracy,  the  landlords had  nothing  to  stop  them  from  squeezing  their tenants  and  raising  the  rents  of  their  lands  as  high  as  they pleased.  England  is  better  secured  in  this  respect  than
 
-’ Apparently  a mistake  for ‘ James  II,'  who,  with  the  act  of 1449,  is  mentioned  in  W.  of  N. bk.  111.  ch.  11.  vol.  1 p.  395.
+’ Apparently  a mistake  for
+‘ James  II,'  who,  with  the  act  of 1449,  is  mentioned  in  W.  of  N. bk.  111.  ch.  11.  vol.  1 p.  395.
 
 * Ibid  p.  394  gives  the  more
-exact  date  ‘ about  the  14th of  Henry  VII,’  for  which  see Bacon,  Abridgement,  s.v  Ejectment, vol.  11.  p.  160,  and  cp
+exact  date  ‘ about  the  14th of  Henry  VII,’  for  which  see
+Bacon,  Abridgement,  s.v  Ejectment, vol.  11.  p.  160,  and  cp
 
 Blackstone,  Commentaries,  vol.
 m p 201
 
-® This  objection  is  not  made  in W of  N.  bk.  V.  ch  li  pt  ii  art.  i, vol.  11  p.  422,  where  rents  in  kind are  condemned  along  with  rents in  service
+® This  objection  is  not  made  in
+W of  N.  bk.  V.  ch  li  pt  ii  art.  i, vol.  11  p.  422,  where  rents  in  kind are  condemned  along  with  rents in  service
 
 * Ibid  bk.  111.  ch.  li.  vol.  i.
 PP  396.  397-
@@ -4790,7 +5090,8 @@ CHEAPNESS  OR  PLENTY
 
 dearths,  to  escape  that  calamity  prohibited  the  exportation of  corn.  This  is  still  the  police  of  the  greater  part  of Europe,  and  it  is  the  cause  of  all  that  dearth  it  is  intended to  prevent  In  a plentiful  year  the  corn  of  Spain,  though the  most  fertile  country  in  the  world,  is  not  worth  the cutting  down  ; they  suffer  it  to  he  rotting  on  the  ground, because  they  would  get  nothing  for  it.  The  cause  of  this is  not  the  indolence  of  the  people,  as  is  commonly  imagined.
 The  fact  is,  the  farmer,  finding  he  cannot  dispose  of  his corn  this  year,  will  not  risk  a crop  next  year,  but  turns his  grounds  to  grass.  Next  year  a famine  ensues,  and  he sows  more  than  can  be  disposed  of  for  the  following  season It  IS  to  be  observed  that  this  was  one  great  cause  of  the depopulation  of  ancient  Italy.  Exportation  of  corn  was prohibited  by  severe  penalties,  and  the  importation  of  it encouraged  by  high  premiums,  so  that  the  Italian  farmers had  no  encouragement  to  industry,  not  being  sure  of a market.  In  the  latter  times  of  the  Republic  the  Emperors tried  several  methods  of  promoting  the  cultivation  of  the country,  but  being  ignorant  that  the  real  cause  of  their want  was  the  immense  quantity  of  corn  daily  imported from  Egypt,  and  other  parts  of  Africa,  all  their  endeavours were  ineffectual.  Caligula  and  Claudius  gave  their soldiers  land  for  nothing,  upon  condition  that  they  would cultivate  it,  but  as  the  soldiers  had  no  other  motive,  very inconsiderable  improvements  were  made.  Virgil,  too, published  his  Georgies  to  bring  the  cultivation  of  land into  fashion,  but  all  was  in  vain.  Foreign  corn  was always  sold  cheaper  than  their  own  could  be  raised^.
-Agieeably  to  this  we  find  Cato  m the  Third  Book  of Cicero’s  Offices,  preferring  pasturage  of  any  kind  to farming  The  Kings  of  Spam  have  also  done  all  in  their
+Agieeably  to  this  we  find  Cato  m the  Third  Book  of
+Cicero’s  Offices,  preferring  pasturage  of  any  kind  to farming  The  Kings  of  Spam  have  also  done  all  in  their
 
 ^ W.  of  N h'k  i ch.  xi.  pt.  i.  The  passage  referred  to,  which vol.  1.  p 159,  and  bk.  111  ch.  11  voL  is  given  in  full  in  W.of  N bk.  1.
 1.  p 398  ch.  XI  pt.  1.  vol  i.  p 159,  occurs
@@ -4805,14 +5106,17 @@ power  to  promote  the  improvement  of  land.  Philip  IV went  to  the  ploug
 He  did  ever3rthlng  for  the  farmers  except  bringing them  a good  market;  he  conferred  the  titles  of  nobility upon  several  farmers;  he  very  absurdly  endeavoured to  oppress  manufacturers  with  heavy  taxes  m order to  force  them  to  the  country;  he  thought  that  in  proportion as  the  inhabitants  of  towns  became  more  numerous, those  in  the  country  decreased.  This  notion  was highly  ridiculous;  for  the  populousness  of  a town  is the  very  cause  of  the  populousness  of  the  country, because  it  gives  greater  encouragement  to  industry.
 Every  man  in  a town  must  be  fed  by  another  in  the country,  and  it  is  always  a sign  that  the  country  is improving  when  men  go  to  town.  There  are  no  parts of  the  country  so  well  inhabited  nor  so  well  cultivated as  those  which  he  in  the  neighbourhood  of  populous cities.
 
-All  these  causes  have  hindered,  and  still  hinder, the  improvement  of  agnculture,  the  most  important branch  of  industry.  We  may  observe  that  the  greater number  of  manufacturers  there  are  in  any  country, agriculture  is  the  more  improved,  and  the  causes  which prevent  the  progress  of  these  react,  as  it  were,  upon agriculture  It  is  easy  to  show  that  the  free  export  and import  of  corn  is  favourable  to  agriculture.  In  England, the  country  has  been  better  stored  with  corn,  and  the price  of  it  has  gradually  sunk,  since  the  exportation  of  it was  permitted.  The  bounty  on  exportation  does  harm m other  respects,  but  it  increases  the  quantity  of  corn In  Holland  corn  is  cheaper  and  plentj^er  than  anywhere else,  and  a dearth  is  there  unknown.  That country  is  as  it  were  the  magazine  of  corn  for  a great part  of  Europe : this  is  entirely  owing  to  the  free  export and  import  they  enjoy  If  no  improper  regulations  took ' Above,  pp.  i8i,  182
+All  these  causes  have  hindered,  and  still  hinder, the  improvement  of  agnculture,  the  most  important branch  of  industry.  We  may  observe  that  the  greater number  of  manufacturers  there  are  in  any  country, agriculture  is  the  more  improved,  and  the  causes  which prevent  the  progress  of  these  react,  as  it  were,  upon agriculture  It  is  easy  to  show  that  the  free  export  and import  of  corn  is  favourable  to  agriculture.  In  England, the  country  has  been  better  stored  with  corn,  and  the price  of  it  has  gradually  sunk,  since  the  exportation  of  it was  permitted.  The  bounty  on  exportation  does  harm m other  respects,  but  it  increases  the  quantity  of  corn In  Holland  corn  is  cheaper  and  plentj^er  than  anywhere else,  and  a dearth  is  there  unknown.  That country  is  as  it  were  the  magazine  of  corn  for  a great part  of  Europe : this  is  entirely  owing  to  the  free  export and  import  they  enjoy  If  no  improper  regulations  took
+' Above,  pp.  i8i,  182
 
 CHEAPNESS  OR  PLENTY  231
 
 place,  any  country  of  Europe  might  do  more  than maintain  itself  with  all  sorts  of  grain.
 
 The  slow  progress  of  arts  and  commerce  is  owing  to causes  of  a like  kind.  In  all  places  where  slavery  took place,  the  manufactures  were  carried  on  by  slaves.  It  is impossible  that  they  can  be  so  well  carried  on  by  slaves as  by  freemen,  because  they  can  have  no  motive  to  labour but  the  dread  of  punishment,  and  can  never  invent  any machine  for  facilitating  their  business.  Freemen  who have  a stock  of  their  own,  can  get  anything  accomplished which  they  think  may  be  expedient  for  carrying  on  labour.
-If  a carpenter  think  that  a plane  will  serve  his  purpose better  than  a knite,  he  may  go  to  a smith  and  get  it  made ; but  if  a slave  make  any  such  proposal  he  is  called  a lazy rascal,  and  no  experiments  are  made  to  give  him  ease At  present  the  Turks  and  Hungarians  work  mines  of  the same  kind,  situated  upon  opposite  sides  of  the  same  range of  mountains,  but  the  Hunganans  make  a great  deal  more of  them  than  the  Turks,  because  they  employ  free  men, while  the  Turks  employ  slaves.  When  the  Hungarians meet  with  any  obstacle  every  invention  is  on  work  to find  out  some  easy  way  of  surmounting  it;  but  the Turks  think  of  no  other  expedient  but  to  set  a greater number  of  slaves  to  work  In  the  ancient  world,  as  the arts  were  all  carried  on  by  slaves,  no  machinery  could  be invented,  because  they  had  no  stock ; after  the  fall  of  the Roman  Empire,  too,  this  was  the  case  all  over  Europe.
+If  a carpenter  think  that  a plane  will  serve  his  purpose better  than  a knite,  he  may  go  to  a smith  and  get  it  made ; but  if  a slave  make  any  such  proposal  he  is  called  a lazy rascal,  and  no  experiments  are  made  to  give  him  ease
+At  present  the  Turks  and  Hungarians  work  mines  of  the same  kind,  situated  upon  opposite  sides  of  the  same  range of  mountains,  but  the  Hunganans  make  a great  deal  more of  them  than  the  Turks,  because  they  employ  free  men, while  the  Turks  employ  slaves.  When  the  Hungarians meet  with  any  obstacle  every  invention  is  on  work  to find  out  some  easy  way  of  surmounting  it;  but  the
+Turks  think  of  no  other  expedient  but  to  set  a greater number  of  slaves  to  work  In  the  ancient  world,  as  the arts  were  all  carried  on  by  slaves,  no  machinery  could  be invented,  because  they  had  no  stock ; after  the  fall  of  the Roman  Empire,  too,  this  was  the  case  all  over  Europe.
 
 In  a rude  society  nothing  is  honourable  but  war  In
 
@@ -4821,7 +5125,8 @@ des  machines  que  I'art  invente  £spni  des /ots,  hv.  xv.  ch.  vui.  In o
 
 232  PART  II  : POLICji.
 
-the  Odyssey,  Ulysses  is  sometimes  asked,  by  way  of affront,  whether  he  be  a pirate  or  a merchant  \ At  that time  a merchant  was  reckoned  odious  and  despicable ; but a pirate  or  robber,  as  he  was  a man  of  military  bravery, was  treated  with  honour.  We  may  observe  that  those principles  of  the  human  mind  which  are  most  beneficial to  society,  are  by  no  means  marked  by  nature  as the  most  honourable.  Hunger,  thirst,  and  the  passion for  sex  are  the  great  supports  of  the  human  species, yet  almost  every  expression  of  these  excites  contempt In  the  same  manner,  that  principle  in  the  mind  which prompts  to  truck,  barter,  and  exchange,  though  it  is the  great  foundation  of  arts,  commerce,  and  the  division of  labour,  yet  it  is  not  marked  with  anything  amiable.
+the  Odyssey,  Ulysses  is  sometimes  asked,  by  way  of affront,  whether  he  be  a pirate  or  a merchant  \ At  that time  a merchant  was  reckoned  odious  and  despicable ; but a pirate  or  robber,  as  he  was  a man  of  military  bravery, was  treated  with  honour.  We  may  observe  that  those principles  of  the  human  mind  which  are  most  beneficial to  society,  are  by  no  means  marked  by  nature  as the  most  honourable.  Hunger,  thirst,  and  the  passion for  sex  are  the  great  supports  of  the  human  species, yet  almost  every  expression  of  these  excites  contempt
+In  the  same  manner,  that  principle  in  the  mind  which prompts  to  truck,  barter,  and  exchange,  though  it  is the  great  foundation  of  arts,  commerce,  and  the  division of  labour,  yet  it  is  not  marked  with  anything  amiable.
 To  perform  anything,  or  to  give  anything  without a reward,  is  alwaj^s  generous  and  noble,  but  to  barter one  thing  for  another  is  mean.  The  plain  reason for  this  is  that  these  principles  are  so  strongly  implanted by  nature  that  they  have  no  occasion  for  that additional  force  which  the  weaker  principles  need.  In rude  ages  this  contempt  rises  to  the  highest  pitch,  and even  in  a refined  society  it  is  not  utterly  extinguished.
 In  this  country  a small  retailer  is  even  in  some  degree odious  at  this  day.  When  the  trade  of  a merchant  or mechanic  was  thus  depreciated  in  the  beginnings  of society,  no  wonder  that  it  was  confined  to  the  lowest ranks  of  people.  Even  when  emancipated  slaves  began to  practice  these  trades,  it  was  impossible  that  much stock  could  accumulate  in  their  hands,  for  the  government oppressed  them  severely,  and  they  were  obliged  to  pay licences  for  their  liberty  of  trading.  In  Doomsday-book we  have  an  account  of  all  the  different  traders  m every
 
@@ -4850,7 +5155,8 @@ PART  II  ; POLICE
 siderable,  and  probity  is  none  of  the  most  prevalent virtues  among  a rude  people.  It  is  commerce  that  introduces probity  and  punctuality.
 
 Another  obstacle  to  the  improvement  of  commerce  was the  difficulty  of  conveyance  from  one  place  to  another.
-The  country  was  then  filled  with  retainers,  a species of  idle  people  who  depended  on  the  lords,  whose violence  and  disorders  rendered  the  going  from  one place  to  another  very  difficult  Besides,  there  were then  no  good  highway's  The  want  of  navigable  rivers in  many  places  was^  also  an  inconvenience.  This  is still  the  case  in  Asia  and  other  Eastern  countries  ■ all  inland  commerce  is  carried  on  by  great  caravans, consisting  of  several  thousands,  for  mutual  defence, with  waggons,  &c.  In  our  own  country  a man  made his  testament  before  he  set  out  from  Edinburgh  to Aberdeen,  and  it  was  still  more  dangerous  to  go  to  foreign countries  The  laws  of  every  country  to  aliens  and strangers  are  far  from  being  favourable.  It  is  difficult,  or rather  impossible,  for  them  to  obtain  satisfaction  After this  was  a little  remedied  still  conve^mnce  by  sea  remained difficult.  Piracy  was  an  honourable  occupation.
+The  country  was  then  filled  with  retainers,  a species of  idle  people  who  depended  on  the  lords,  whose violence  and  disorders  rendered  the  going  from  one place  to  another  very  difficult  Besides,  there  were then  no  good  highway's  The  want  of  navigable  rivers in  many  places  was^  also  an  inconvenience.  This  is still  the  case  in  Asia  and  other  Eastern  countries  ■ all  inland  commerce  is  carried  on  by  great  caravans, consisting  of  several  thousands,  for  mutual  defence, with  waggons,  &c.  In  our  own  country  a man  made his  testament  before  he  set  out  from  Edinburgh  to
+Aberdeen,  and  it  was  still  more  dangerous  to  go  to  foreign countries  The  laws  of  every  country  to  aliens  and strangers  are  far  from  being  favourable.  It  is  difficult,  or rather  impossible,  for  them  to  obtain  satisfaction  After this  was  a little  remedied  still  conve^mnce  by  sea  remained difficult.  Piracy  was  an  honourable  occupation.
 Men  were  ignorant  of  navigation,  and  exposed  to  dangers on  this  account.  The  price  of  all  these  risks  was  laid upon  the  goods,  and  by  this  means  they  were  so  much raised  above  the  natural  price  that  the  improvement  of commerce  was  greatly  retarded.
 
 Another  piece  of  police  which  was  thought  a wise institution  by  our  forefathers  had  the  same  effect.  This  was the  fairs  and  markets  all  over  Europe.  Till  the  sixteenth century  all  commerce  was  carried  on  by  fairs  The  fairs of  Bartholomew^,  of  Leipzig,  of  Troy  in  Charapaigne,  and even  of  Glasgow,  are  much  talked  of  in  antiquity.  These
@@ -4865,7 +5171,8 @@ CHEAPNESS  OR  PLENTY
 
 were  the  most  centrical  places,  and  best  fitted  for  carrying on  business.  All  linen  and  black  cattle  were  brought  m from  the  country  to  these  assignations  or  trysts,  and,  lest the  purchaser  should  be  disappointed,  they  were  all brought  on  a certain  day,  and  were  not  allowed  to  be sold  on  any  other  day.  Forestallers,  who  went  up  and down  the  country  buying  up  commodities,  were  severely punished,  as  this  was  a temptation  not  to  bring  them to  the  market.  This  might  be  necessary  when  it  was not  safe  to  go  anywhere  alone,  but  though  you  make no  fairs,  buyers  and  sellers  will  find  a way  to  each other.  Easy  conveyance  and  other  conveniences  of trafficking  will  be  of  more  advantage  than  the  bringing them  to  a fixed  market  and  thereby  confining  bu3nng  and selling  to  a certain  season  All  fairs,  however  necessary they  then  were,  are  now  real  nuisances  It  is  absurd  to presei*ve  m people  a regard  for  their  old  customs,  when the  causes  of  them  are  removed.
 
-Another  obstacle  to  commerce  was  staple  towns,  which had  the  exclusive  privilege  of  selling  a certain  commodity within  that  district  Calais,  when  it  belonged  to  the English,  was  long  the  staple  for  wooP.  As  men  were obliged  to  carry  their  -wool  to  such  a distance,  its  price was  very  high.  It  was  however  a very  great  advantage to  any  town  to  have  the  staple,  and  therefore  the  king gave  It  to  that  town  with  which  he  was  best  pleased,  and took  it  away  whenever  it  disobliged  him  Staple  towns had  all  the  disadvantages  of  fairs  and  markets  with  this additional  one,  that  the  staple  commodity  could  be  sold  at no  fair  nor  market  except  one.  By  this  the  liberty  of
+Another  obstacle  to  commerce  was  staple  towns,  which had  the  exclusive  privilege  of  selling  a certain  commodity within  that  district  Calais,  when  it  belonged  to  the
+English,  was  long  the  staple  for  wooP.  As  men  were obliged  to  carry  their  -wool  to  such  a distance,  its  price was  very  high.  It  was  however  a very  great  advantage to  any  town  to  have  the  staple,  and  therefore  the  king gave  It  to  that  town  with  which  he  was  best  pleased,  and took  it  away  whenever  it  disobliged  him  Staple  towns had  all  the  disadvantages  of  fairs  and  markets  with  this additional  one,  that  the  staple  commodity  could  be  sold  at no  fair  nor  market  except  one.  By  this  the  liberty  of
 
 ' Sell  ‘ exported  ’ The  next  that  all  wool,  whether  for sentence  possibly  refers  not  to  foreign  or  domestic  consumption, Calais  m particular,  but  to  staple  had  to  be  carried  there, towns  in  general,  since  if  ‘ such  ® See  John  Smith,  Memoirs a distance  ’ applies  to  Calais  it  0/  Wool,  1747,  ch.  vii.  esp.  §§  15, V'oiiW  "ippm  to  indir-’tp  ” bphef  t6.
 
@@ -4889,7 +5196,8 @@ Before  we  treat  of  the  effects  of  police  upon  the manners  of  a people
 \IniroducUon?\
 
 In  the  beginnings  of  society  all  public  offices  were performed  by  the  magistrate  without  any  reward,  and he  was  fully  satisfied  with  the  eminence  of  his  station.
-This  is  the  case  among  the  Tartars,  Arabs,  and Hottentots  even  to  this  day.  Voluntary  presents  only are  accepted,  which  have  always  a bad  effect,  but cannot  be  prevented  while  one  is  willing  to  give,  and another  to  receive.  It  was  in  this  manner,  too,  that the  governors  of  the  Roman  provinces  got  their  revenues.
+This  is  the  case  among  the  Tartars,  Arabs,  and
+Hottentots  even  to  this  day.  Voluntary  presents  only are  accepted,  which  have  always  a bad  effect,  but cannot  be  prevented  while  one  is  willing  to  give,  and another  to  receive.  It  was  in  this  manner,  too,  that the  governors  of  the  Roman  provinces  got  their  revenues.
 When  government  becomes  so  complex  as  to  take up  the  whole  attention  of  the  public  magistrate,  he  must undoubtedly  have  some  reward,  and  if  this  be  not  given him  by  the  public,  he  will  fall  upon  some  more  dangerous method  of  obtaining  it;  few  will  be  so  generous  as  to exact  nothing  \ When  applications  are  made,  every  one must  bnng  his  present,  and  the  man  who  pays  best  will be  best  heard.
 
 When  government  is  a httle  farther  advanced,  magazines must  be  provided,  ships  built,  palaces  and  other  public buildings  erected  and  kept  up,  and  consequently  a public revenue  levied.  At  first  indeed  among  the  Romans  there
@@ -4941,8 +5249,11 @@ taxes  on  possessions
 
 produce  proper  security  for  their  carrying  safely  to  the exchequer  the  money  which  they  collect  The  taxes  of customs  and  excise,  which  produce  such  immense  sums, are  almost  eaten  up  by  the  legions  of  officers  that  are emploj’^ed  in  collecting  them.  These  officers  must  have supervisors  over  them  to  examine  their  proceedings.  The supervisors  have  over  them  collectors,  who  ai  e under  the commissioners,  who  hav'e  to  account  to  the  exchequer ; to support  these  officers  there  must  be  levied  a great  deal more  than  the  government  requires,  which  is  a manifest disadvantage.
 
-Another  advantage  of  a land  tax  is,  that  it  does  not  tend to  raise  the  price  of  commodities,  as  it  is  not  paid  in proportion  to  the  corn  and  cattle,  but  in  proportion  to the  rent.  If  the  tenant  pay  the  tax,  he  pays  just  so much  less  rent.  Excise  raises  the  price  of  commodities, and  makes  fewer  people  able  to  carry  on  business.  If a man  purchase  /looo  worth  of  tobacco,  he  has  an hundred  pounds  of  tax  to  pay,  and  therefore  cannot  deal  to such  an  extent  as  he  would  otherwise  do ; thus,  as  it requires  greater  stock  to  carrj'^  on  trade,  the  dealers  must be  fewer,  and  the  rich  have,  as  it  were,  a monopoly against  the  poor.  It  was  observed  before  that  in England,  from  a kind  of  delicacy  with  regard  to  examining into  the  circumstances  of  particular  persons,  which IS  apparently  an  infringement  upon  liberty,  no  tax  is laid  upon  stock  or  money,  but  all  upon  consumptions.
-Whatever  advantages  this  method  may  have,  there IS  evidently  in  it  an  inequality.  The  landlord  who pays  his  annual  land  tax  pays  also  a great  part  of the  taxes  on  consumptions.  On  this  account  the  landed interest  complains  first  of  a war,  thinking  the  burden  of It  falls  upon  them,  while  on  the  other  hand  the  monied men  are  gainers,  and  therefore  oppose  them.  This  perhaps occasions  the  continuance  of  what  is  called  the  Tory interest.
+Another  advantage  of  a land  tax  is,  that  it  does  not  tend to  raise  the  price  of  commodities,  as  it  is  not  paid  in proportion  to  the  corn  and  cattle,  but  in  proportion  to the  rent.  If  the  tenant  pay  the  tax,  he  pays  just  so much  less  rent.  Excise  raises  the  price  of  commodities, and  makes  fewer  people  able  to  carry  on  business.  If a man  purchase  /looo  worth  of  tobacco,  he  has  an hundred  pounds  of  tax  to  pay,  and  therefore  cannot  deal  to such  an  extent  as  he  would  otherwise  do ; thus,  as  it requires  greater  stock  to  carrj'^  on  trade,  the  dealers  must be  fewer,  and  the  rich  have,  as  it  were,  a monopoly against  the  poor.  It  was  observed  before  that  in
+England,  from  a kind  of  delicacy  with  regard  to  examining into  the  circumstances  of  particular  persons,  which
+IS  apparently  an  infringement  upon  liberty,  no  tax  is laid  upon  stock  or  money,  but  all  upon  consumptions.
+Whatever  advantages  this  method  may  have,  there
+IS  evidently  in  it  an  inequality.  The  landlord  who pays  his  annual  land  tax  pays  also  a great  part  of the  taxes  on  consumptions.  On  this  account  the  landed interest  complains  first  of  a war,  thinking  the  burden  of It  falls  upon  them,  while  on  the  other  hand  the  monied men  are  gainers,  and  therefore  oppose  them.  This  perhaps occasions  the  continuance  of  what  is  called  the  Tory interest.
 
 K
 
@@ -4989,7 +5300,8 @@ TAXES  ON  CONSUMPTIONS  245
 
 industry  is  embarrassed  by  theirs,  and  only  foreign  trade by  ours.
 
-We  have  another  advantage  in  levying  our  taxes  by  commission, while  theirs  are  levied  by  farm,  by  which  means not  one  half  of  what  the3r  raise  goes  into  the  hands  of  the government  In  England  the  whole  expense  of  lev3nng above  seven  millions  does  not  come  to  ;^3oo,ooo.  In France  twenty-four  millions  are  levied  every  year,  and  not above  twelve  goes  to  the  expense  of  the  government,  the rest  goes  for  dcfra3nng  the  expense  of  levying  it,  and  for the  profit  of  the  farmer  In  England  no  excise  officers  are requisite  but  at  the  seaports,  except  a few  up  and  down the  country.  The  profits  of  the  farmers  in  France  would pay  the  expense  of  them  all.  In  the  collecting  of  our excise  there  is  a regular  subordination  of  officers  who have  their  fixed  salaries  and  nothing  more,  but  in  France the  highest  bidder  has  the  place,  and,  as  the  man  who undertakes  it  must  advance  the  sum  at  a certain  time,  and runs  a risk  of  not  getting  it  up,  he  deseiwes  a very  high profit : besides,  in  an  auction  of  this  kind  there  are  few bidders,  as  none  are  capable  of  undertaking  the  office  but those  who  are  brought  up  to  business,  and  are  possessed both  of  a great  stock  and  credit,  and  can  produce  good securlt3^  When  there  are  few  bidders  they  can  easily enter  into  an  association  among  themselves,  and  have  the whole  at  a very  eas3'^  rate  Upon  the  whole  we  ma3'- observe  that  the  English  are  the  best  financiers  in  Europe, and  their  taxes  are  levied  with  more  propriety  than  those of  any  country  whatever  '.
+We  have  another  advantage  in  levying  our  taxes  by  commission, while  theirs  are  levied  by  farm,  by  which  means not  one  half  of  what  the3r  raise  goes  into  the  hands  of  the government  In  England  the  whole  expense  of  lev3nng above  seven  millions  does  not  come  to  ;^3oo,ooo.  In
+France  twenty-four  millions  are  levied  every  year,  and  not above  twelve  goes  to  the  expense  of  the  government,  the rest  goes  for  dcfra3nng  the  expense  of  levying  it,  and  for the  profit  of  the  farmer  In  England  no  excise  officers  are requisite  but  at  the  seaports,  except  a few  up  and  down the  country.  The  profits  of  the  farmers  in  France  would pay  the  expense  of  them  all.  In  the  collecting  of  our excise  there  is  a regular  subordination  of  officers  who have  their  fixed  salaries  and  nothing  more,  but  in  France the  highest  bidder  has  the  place,  and,  as  the  man  who undertakes  it  must  advance  the  sum  at  a certain  time,  and runs  a risk  of  not  getting  it  up,  he  deseiwes  a very  high profit : besides,  in  an  auction  of  this  kind  there  are  few bidders,  as  none  are  capable  of  undertaking  the  office  but those  who  are  brought  up  to  business,  and  are  possessed both  of  a great  stock  and  credit,  and  can  produce  good securlt3^  When  there  are  few  bidders  they  can  easily enter  into  an  association  among  themselves,  and  have  the whole  at  a very  eas3'^  rate  Upon  the  whole  we  ma3'- observe  that  the  English  are  the  best  financiers  in  Europe, and  their  taxes  are  levied  with  more  propriety  than  those of  any  country  whatever  '.
 
 Upon  this  subject  it  is  in  general  to  be  obser\md  that taxes  upon  exportation  are  much  more  hurtful  than
 
@@ -5001,13 +5313,15 @@ PART  III  : REVENUE
 
 246
 
-those  upon  importation.  When  the  inhabitants  of  a country  are  in  a manner  prohibited  by  high  taxes from  exporting  the  produce  of  their  industry,  they  are confined  to  home  consumption,  and  their  motives  to industry  are  diminished.  Taxes  upon  importation,  on  the contrary,  encourage  the  manufacturing  of  these  particular commodities.  The  tax  upon  Hamburgh  linen,  for  example, hinders  the  importation  of  great  quantities  of  it,  and causes  more  linen  to  be  manufactured  at  home  In  general, however,  all  taxes  upon  importation  are  hurtful  in  this respect,  that  they  divert  the  industry  of  the  country  to  an unnatural  channel.  The  more  stock  there  is  employed in  one  way,  there  is  the  less  to  be  employed  in  another  ; but  the  effects  of  taxes  upon  exportation  are  still  more pernicious  This  is  one  great  cause  of  the  poverty  of Spam ; they  have  imposed  a high  tax  on  the  exportation  of every  commodity,  and  think  that  by  this  means  the  taxes are  paid  by  foreigners,  whereas,  if  they  were  to  impose a tax  on  importation,  it  would  be  paid  by  their  own subjects not  reflecting  that  by  bringing  a burden  on  the exportation  of  commodities,  they  so  far  confine  the  consumption of  them,  and  diminish  industry®.
+those  upon  importation.  When  the  inhabitants  of  a country  are  in  a manner  prohibited  by  high  taxes from  exporting  the  produce  of  their  industry,  they  are confined  to  home  consumption,  and  their  motives  to industry  are  diminished.  Taxes  upon  importation,  on  the contrary,  encourage  the  manufacturing  of  these  particular commodities.  The  tax  upon  Hamburgh  linen,  for  example, hinders  the  importation  of  great  quantities  of  it,  and causes  more  linen  to  be  manufactured  at  home  In  general, however,  all  taxes  upon  importation  are  hurtful  in  this respect,  that  they  divert  the  industry  of  the  country  to  an unnatural  channel.  The  more  stock  there  is  employed in  one  way,  there  is  the  less  to  be  employed  in  another  ; but  the  effects  of  taxes  upon  exportation  are  still  more pernicious  This  is  one  great  cause  of  the  poverty  of
+Spam ; they  have  imposed  a high  tax  on  the  exportation  of every  commodity,  and  think  that  by  this  means  the  taxes are  paid  by  foreigners,  whereas,  if  they  were  to  impose a tax  on  importation,  it  would  be  paid  by  their  own subjects not  reflecting  that  by  bringing  a burden  on  the exportation  of  commodities,  they  so  far  confine  the  consumption of  them,  and  diminish  industry®.
 
 To  conclude  all  that  is  to  be  said  of  taxes,  we  may observe  that  the  common  prejudice  that  wealth  consists  m money  has  not  been  m this  respect  so  hurtful  as  might have  been  imagined,  and  has  even  given  occasion®  to regulations  not  very  inconvenient.  Those  nations  to  whom we  give  more  goods  than  we  receive,  generally  send  us
 
 ’ ‘ I have  found  ministers  and others,  both  in  their  conversation and  writings,  maintain  the  erroneous maxim  that  high  duties  are to  be  laid  upon  commodities  exported, because  foreigners  pay them  ; and,  on  the  contrary,  very moderate  ones  on  such  as  are impoited,  because  his  majesty  s
 
-subjects  are  at  the  charge  of them.’  \}7XaLxyi.,Theory  and  Practice of  Commerce  and  Manttme Affairs,  transl.  by  John  Kippax, 175I1  vol  11  p 52 ; cp  vol  1.  p
+subjects  are  at  the  charge  of them.’  \}7XaLxyi.,Theory  and  Practice of  Commerce  and  Manttme
+Affairs,  transl.  by  John  Kippax, 175I1  vol  11  p 52 ; cp  vol  1.  p
 
 Xlll
 
@@ -5075,7 +5389,8 @@ are  in  the  subscriptions,  and  as  tliey  are  soon  obliged  to sell  out, 
 
 The  practice  of  stock-jobbing,  or  the  buying  stocks  by time  has,  too,  on  all  occasions,  a very  considerable  influence on  the  rise  and  fall  of  stocks  The  method  in  which  this practice  is  carried  on  is  as  follows.  A man  who  has  not perhaps  iTiooo  in  the  world,  subscribes  for  ;£^ioo,ooo,  which is  to  be  delivered  at  several  fixed  times,  and  m certain portions.  He  therefore  hopes  to  get  these  several  portions sold  out  to  great  advantage  by  the  rising  of  the  stocks before  they  fall  due,  but  as  anything  he  is  worth  would  go if  the  stocks  should  fall,  he  uses  all  means  to  make  them rise,  he  spreads  reports  at  Change  Alley  that  victories  are gained,  that  peace  is  to  be  concluded,  &c  ^ On  the  other hand,  they  who  want  to  purchase  a stock,  and  want  that  it should  fall,  propagate  such  reports  as  will  sink  the  stocks as  low  as  possible,  such  as  that  war  will  continue,  that new  subscriptions  are  thought  on,  &c.  It  is  owing  to  this that,  in  time  of  war,  our  newspapers  are  so  filled  with invasions  and  schemes  that  never  were  thought  of.  In  the language  of  Change  Alley  the  buyer  is  called  the  bull  and the  seller  the  bear  ’,  and  as  the  bulls  or  bears  predominate.
 
-' Mortimer,  Every  Man  his  own Broker,  5th  ed.,  pp  31,  37-40.
+' Mortimer,  Every  Man  his  own
+Broker,  5th  ed.,  pp  31,  37-40.
 
 “ Ibtd  p 45,  note.  ‘ A Bull  is  the name  by  which  the  gentlemen  of ’Change  Alley  choose  to  call  all persons  who  contract  to  buy  any quantity  of  government  securities without  an  intention  or  ability  to pay  for  it,  and  who  consequently are  obliged  to  sell  it  again  either at  a profit  or  a loss  before  the time  comes  when  they  have  contracted to  take  it.  . . . If  he  is
 
@@ -5101,7 +5416,9 @@ property  he  can  devour,’  But  see  “ ‘ A name  given  in  ’Change Mu
 
 [J  17.  Of  the  Influence  of  Commerce  on  Manners.]
 
-It*  remains  now  that  we  consider  the  last  division  of police,  and  show  the  influence  of  commerce  on  the manners  of  a people.  Whenever  commerce  is  introduced into  any  country  probity  and  punctuality  always  accompany It,  These  virtues  in  a rude  and  barbarous  country are  almost  unknown.  Of  all  the  nations  m Europe,  the Dutch,  the  most  commercial,  are  the  most  faithful  to their  word  The  English  are  more  so  than  the  Scotch, but  much  inferior  to  the  Dutch,  and  in  the  remote  parts of  this  country  the3^[are]  far  less  so  than  in  the  commercial parts  of  It  This  is  not  at  all  to  be  imputed  to  national character,  as  some  pretend,  there  is  no  natural  reason why  an  Englishman  or  a Scotchman  should  not  be  as punctual  m performing  agreements  as  a Dutchman.  It IS  far  more  reducible  to  self-interest,  that  general  principle which  regulates  the  actions  of  every  man,  and  which leads  men  to  act  in  a certain  manner  from  views  of  advantage, and  IS  as  deeply  implanted  in  an  Englishman  as a Dutchman  ^ A dealer  is  afraid  of  losing  his  character,
+It*  remains  now  that  we  consider  the  last  division  of police,  and  show  the  influence  of  commerce  on  the manners  of  a people.  Whenever  commerce  is  introduced into  any  country  probity  and  punctuality  always  accompany It,  These  virtues  in  a rude  and  barbarous  country are  almost  unknown.  Of  all  the  nations  m Europe,  the
+Dutch,  the  most  commercial,  are  the  most  faithful  to their  word  The  English  are  more  so  than  the  Scotch, but  much  inferior  to  the  Dutch,  and  in  the  remote  parts of  this  country  the3^[are]  far  less  so  than  in  the  commercial parts  of  It  This  is  not  at  all  to  be  imputed  to  national character,  as  some  pretend,  there  is  no  natural  reason why  an  Englishman  or  a Scotchman  should  not  be  as punctual  m performing  agreements  as  a Dutchman.  It
+IS  far  more  reducible  to  self-interest,  that  general  principle which  regulates  the  actions  of  every  man,  and  which leads  men  to  act  in  a certain  manner  from  views  of  advantage, and  IS  as  deeply  implanted  in  an  Englishman  as a Dutchman  ^ A dealer  is  afraid  of  losing  his  character,
 
 * MS  reads  ‘ In.’  of  other  men’s  ignorance  and
 
@@ -5113,7 +5430,8 @@ PART  II  : POLICE  {RESUMED)
 
 and  is  scrupulous  in  observ’ing  every  engagement.  When a person  makes  perhaps  twenty  contracts  in  a day,  he  cannot gam  so  much  by  endeavouring  to  impose  on  his  neighbours, as  the  very  appearance  of  a cheat  would  make  him lose  When  people  seldom  deal  with  one  another,  we  find that  they  are  somewhat  disposed  to  cheat,  because  they can  gain  more  by  a smart  tnck  than  they  can  lose  by  the injury  which  it  does  their  character.
 
-They  whom  we  call  politicians  arc  not  the  most  remarkable men  in  the  world  for  probity  and  punctuality Ambassadors  from  different  nations  are  still  less  so ; they are  praised  for  anj’  little  advantage  they  can  take,  and pique  themselves  a good  deal  on  this  degree  of  refinement.
+They  whom  we  call  politicians  arc  not  the  most  remarkable men  in  the  world  for  probity  and  punctuality
+Ambassadors  from  different  nations  are  still  less  so ; they are  praised  for  anj’  little  advantage  they  can  take,  and pique  themselves  a good  deal  on  this  degree  of  refinement.
 The  reason  of  this  is  that  nations  treat  with  one  another not  above  twice  or  thrice  m a century,  and  they  may gain  more  by  one  piece  of  fraud,  than  [lose]  by  having  a bad  character.  France  has  had  this  character  with  us  ever since  the  reign  of  Lewis  XIV,  yet  it  has  never  in  the  least hurt  either  its  interest  or  splendour  But  if  states  were obliged  to  treat  once  or  twice  a day,  as  merchants  do, it  would  be  necessary  to  be  more  precise,  in  order  to preserve  their  character.  Wherever  dealings  are  frequent, a man  does  not  expect  to  gam  so  much  by  any  one  contract, as  by  probity  and  punctuality  m the  whole,  and
 
 own  hands  m other  points,  break  up,  merchants  would  turn where  they  deal  with  men  that  pedlars,  and  soldiers  thieves’ understand  like  themselves,  and  Temple,  Observations  upon  the are  under  the  reach  of  justice  United  Provinces,  in  bVaiks,  1757, and  laws,  they  are  the  plainest  vol  1 p 154. and  best  dealers  in  the  world ; W.  of  N bk.  iv.  ch  11  vol  11 which  seems  not  to  grow  so  much  p 41  contrasts  a legislator  govfrom  a principle  of  conscience  or  erned  by  general  principles  with morality,  as  from  a custom  or  ‘ that  insidious  and  crafty  animal, habit  introduced  by  the  necessity  vulgarly  called  a statesman  or of  trade  among  them,  which  politician,  whose  councils  are depends  as  much  upon  common  directed  by  the  momentary  fluehonesty  as  war  does  upon  disci-  tuation  of  affairs  ’ pline,  ^nd  without  which  all  would
@@ -5124,7 +5442,9 @@ CHEAPNESS  OR  PLENTY
 
 a prudent  dealer,  who  is  sensible  of  his  real  interest,  would rather  choose  to  lose  what  he  has  a right  to,  than  give  an}’’ ground  for  suspicion  Ever3’thing  of  this  kind  is  odious as  it  IS  rare.  When  the  greater  part  of  people  are merchants,  they  always  bring  probity  and  punctuality into  fashion,  and  these,  therefore,  are  the  principal  virtues of  a commercial  nation
 
-There  are  some  inconveniences,  however,  arising  from a commercial  spirit.  The  first  we  shall  mention  is  that it  confines  the  views  of  men  Where  the  division  of labour  is  brought  to  perfection,  every  man  has  only a simple  operation  to  perform,  to  this  his  whole  attention is  confined,  and  few  ideas  pass  in  his  mind  but what  have  an  immediate  connexion  with  it.  When  the mind  IS  employed  about  a variety  of  objects,  it  is  somehow expanded  and  enlarged,  and  on  this  account  a country  artist  is  generally  acknowledged  to  have a range  of  thoughts  much  above  a city  one  The  former IS  perhaps  a joiner,  a house  carpenter,  and  a cabinetmaker, all  in  one,  and  his  attention  must  of  course  be employed  about  a number  of  objects  of  very  different kinds  The  latter  is  perhaps  only  a cabinet-maker; that  particular  kind  of  work  employs  all  his  thoughts, and  as  he  had  not  an  opportunity  of  comparing  a number of  objects,  his  views  of  things  beyond  his  own  trade are  by  no  means  so  extensive  as  those  of  the  former This  must  be  much  more  the  case  when  a person’s  whole attention  is  bestowed  on  the  seventeenth  part  of  a pm* or  the  eightieth  part  of  a button,  so  far  divided  are
+There  are  some  inconveniences,  however,  arising  from a commercial  spirit.  The  first  we  shall  mention  is  that it  confines  the  views  of  men  Where  the  division  of labour  is  brought  to  perfection,  every  man  has  only a simple  operation  to  perform,  to  this  his  whole  attention is  confined,  and  few  ideas  pass  in  his  mind  but what  have  an  immediate  connexion  with  it.  When  the mind  IS  employed  about  a variety  of  objects,  it  is  somehow expanded  and  enlarged,  and  on  this  account  a country  artist  is  generally  acknowledged  to  have a range  of  thoughts  much  above  a city  one  The  former
+IS  perhaps  a joiner,  a house  carpenter,  and  a cabinetmaker, all  in  one,  and  his  attention  must  of  course  be employed  about  a number  of  objects  of  very  different kinds  The  latter  is  perhaps  only  a cabinet-maker; that  particular  kind  of  work  employs  all  his  thoughts, and  as  he  had  not  an  opportunity  of  comparing  a number of  objects,  his  views  of  things  beyond  his  own  trade are  by  no  means  so  extensive  as  those  of  the  former
+This  must  be  much  more  the  case  when  a person’s  whole attention  is  bestowed  on  the  seventeenth  part  of  a pm* or  the  eightieth  part  of  a button,  so  far  divided  are
 
 ^ \nW  of  N bk.  i ch  x.  pt  11  * The  eighteen  operations  men-
 
@@ -5136,7 +5456,9 @@ these  manufactures.  It  is  remarkable  that  in  every  commercial nation  th
 The  Dutch  vulgar  are  eminently  so,  and  the  English are  more  so  than  the  Scotch.  The  rule  is  general ; m towns  they  are  not  so  intelligent  as  in  the  country,  nor in  a rich  country  as  in  a poor  one
 
 Another  inconvenience  attending  commerce  is  that education  is  greatly  neglected  In  rich  and  commercial nations  the  division  of  labour,  having  reduced  all  trades to  very  simple  operations,  affords  an  opportunity  of emplojung  children  very  young.  In  this  country*,  indeed, where  the  division  of  labour  is  not  far  advanced,  even the  meanest  porter  can  read  and  write,  because  the  price of  education  is  cheap  and  a parent  can  employ  his  child no  other  way  at  six  or  seven  years  of  age.  This,  however, IS  not  the  case  in  the  commercial  parts  of  England.
-A bo}'  of  SIX  or  seven  years  of  age  at  Birmingham  can gam  his  threepence  or  sixpence  a day,  and  parents  find It  to  be  their  interest  to  set  them  soon  to  work ; thus their  education  is  neglected.  The  education  which  low people’s  children  receive  is  not,  indeed,  at  any  rate  considerable, however,  it  does  them  an  immense  deal  of service,  and  the  want  of  it  is  certainly  one  of  their greatest  misfortunes  it  they  learn  to  read,  and  this gives  them  the  benefit  of  religion,  which  is  a great advantage,  not  only  considered  in  a pious  sense,  but  as it  affords  them  subject  for  thought  and  speculation From  this  we  may  observe  the  benefit  of  country  schools, and,  however  much  neglected,  must  acknowledge  them  to be  an  excellent  institution  But,  besides  this  want  of education,  there  is  another  great  loss  which  attends  the putting  boys  too  soon  to  work  The  boy  begins  to  find that  his  father  is  obliged  to  him,  and  therefore  throws
+A bo}'  of  SIX  or  seven  years  of  age  at  Birmingham  can gam  his  threepence  or  sixpence  a day,  and  parents  find
+It  to  be  their  interest  to  set  them  soon  to  work ; thus their  education  is  neglected.  The  education  which  low people’s  children  receive  is  not,  indeed,  at  any  rate  considerable, however,  it  does  them  an  immense  deal  of service,  and  the  want  of  it  is  certainly  one  of  their greatest  misfortunes  it  they  learn  to  read,  and  this gives  them  the  benefit  of  religion,  which  is  a great advantage,  not  only  considered  in  a pious  sense,  but  as it  affords  them  subject  for  thought  and  speculation
+From  this  we  may  observe  the  benefit  of  country  schools, and,  however  much  neglected,  must  acknowledge  them  to be  an  excellent  institution  But,  besides  this  want  of education,  there  is  another  great  loss  which  attends  the putting  boys  too  soon  to  work  The  boy  begins  to  find that  his  father  is  obliged  to  him,  and  therefore  throws
 
 ’ W.  of  N.  bk.  V.  ch  1.  pt  111  ’ W'!  A'’  bk  V ch  1.  pt.  111.
 
@@ -5164,7 +5486,8 @@ people  military  courage  diminishes.  By  having  their minds  constantly  emp
 
 This  is  confirmed  by  universal  experience.
 
-In  the  j'ear  1745  four  or  five  thousand  naked  unarmed Highlanders  took  possession  of  the  improved  parts  of  this countr^'^  without  anj’  opposition  from  the  unwarlike inhabitants.  Thej'  penetrated  into  England,  and  alarmed the  whole  nation,  and  had  they  not  been  opposed  by a standing  armj-,  the}’  would  have  seized  the  throne with  little  difficult}'  Two  hundred  years  ago  such an  attempt  would  have  roused  the  spirit  of  the  nation.
+In  the  j'ear  1745  four  or  five  thousand  naked  unarmed
+Highlanders  took  possession  of  the  improved  parts  of  this countr^'^  without  anj’  opposition  from  the  unwarlike inhabitants.  Thej'  penetrated  into  England,  and  alarmed the  whole  nation,  and  had  they  not  been  opposed  by a standing  armj-,  the}’  would  have  seized  the  throne with  little  difficult}'  Two  hundred  years  ago  such an  attempt  would  have  roused  the  spirit  of  the  nation.
 Our  ancestors  w'ere  brave  and  warlike,  their  minds ivere  not  enervated  by  cultivating  arts  and  commerce, and  they  were  all  ready  with  spirit  and  vigour  to  resist the  most  formidable  foe  It  is  for  the  same  reason, too,  that  an  army  of  four  or  five  hundred  Europeans  have often  penetrated  into  the  Mogul’s  country,  and  that  the most  numerous  armies  of  the  Chinese  have  always been  overthrown  by  the  Tartars  In  those  countries  the division  of  labour  and  luxury  have  arrived  at  a very  high pitch,  they  have  no  standing  army,  and  the  people  are  all intent  on  the  arts  of  peace.  Holland,  were  its  barriers  ^ removed,  would  be  an  easy  prey.  In  the  beginning  of this  century  the  standing  army  of  the  Dutch  was  beat  in the  field,  and  the  rest  of  the  inhabitants,  instead  of  rising in  arms  to  defend  themselves,  formed  a design  of  deserting their  country,  and  settling  in  the  East  Indies  A commercial country  may  be  formidable  abroad,  and  may defend  itself  by  fleets  and  standing  armies,  but  when  they
 
 ’ Probably  the  Barrier  fort-  1757,  p 226.  It  is  perhaps  not  a resses.  The  removal  of  the  mere  coincidence  that  six  pages dykes  would  not  make  Holland  earlier  Hume  uses  the  words an  easy  prey.  ‘ would  prove  an  easy  prey  ’ in
@@ -5259,7 +5582,9 @@ I.  When  ts  War  Lawful  ?]
 
 First,  quando  liccat  bellare^  In  general  whatever  is the  foundation  of  a proper  law  suit  before  a court  of  justice may  be  a just  occasion  of  war-®.  The  foundation  of  a law suit  IS  the  violation  of  some  perfect  right  whose  performance may  be  extorted  by  force,  and  is  so  extorted  in  a rude society,  but  in  modern  times  is  decided  by  the  magistrate, lest  the  society  should  be  disturbed  by  every  one  taking justice  at  his  own  hands.  When  one  nation  encroaches  on the  property  of  another,  or  puts  to  death  the  subjects  of another,  imprisons  them,  or  refuses  them  justice  when injured,  the  sovereign  is  bound  to  demand  satisfaction  for the  offence,  as  it  is  the  intention  of  the  government  to protect  Its  several  members  from  foreign  enemies,  and  if redress  be  refused,  there  is  a foundation  for  war.  In  the same  manner  breach  of  contract,  as  when  a debt  is  due  by one  nation  to  another,  and  payment  refused,  is  a very  just occasion  of  war.  If,  for  example,  the  king  of  Prussia  should
 
-^ Above,  p 65,  where  see  note  2.  belli ; nam  ubi  iudicia  deficiunt ‘Ac plane quotactionumforen-  incipit  bellum.’  GroXms,  De  ture Slum  sar.t  fontes,  totidem  sunt  belli  et  paas,  hb.  11.  cap  1.  § 2.
+^ Above,  p 65,  where  see  note  2.  belli ; nam  ubi  iudicia  deficiunt
+‘Ac plane quotactionumforen-  incipit  bellum.’  GroXms,  De  ture
+Slum  sar.t  fontes,  totidem  sunt  belli  et  paas,  hb.  11.  cap  1.  § 2.
 
 WHAT  IS  LAWFUL  IN  WAR?  267
 
@@ -5300,7 +5625,8 @@ Moral  Philosophy,  pp.  z'jt-z'i'j,  »
 
 kind,  become  the  objects  of  an  unreasonable  resentment.
 In  a war  between  France  and  us,  a Dane  would  naturally enter  into  the  same  sentiments  that  we  do,  and  would involve  together  without  distinction  both  the  guilty  and the  innocent  ^ This  is  however  quite  contrary  to  the  rules of  justice,  observed  with  regard  to  our  own  subjects.  We would  rather  choose  that  ten  guilty  persons  should  escape than  that  one  innocent  person  should  suffer.  Another cause  IS  that  it  is  often  very  difficult  to  get  satisfaction from  a subject  or  from  a sovereign  that  may  have  offended.
-They  are  general^  in  the  heart  of  the  country,  and  perfectly well  secured.  If  we  could  get  at  them  no  doubt  thej' would  be  the  first  objects  of  our  resentment,  but  as  this is  impossible,  we  must  make  reprisals  some  other  way We  have  suffered  unjustly  on  account  of  our  connexions, let  them  also  suffer  unjustly  on  account  of  theirs.  In war  there  must  always  be  the  greatest  injustice,  but  it  is inevitable.
+They  are  general^  in  the  heart  of  the  country,  and  perfectly well  secured.  If  we  could  get  at  them  no  doubt  thej' would  be  the  first  objects  of  our  resentment,  but  as  this is  impossible,  we  must  make  reprisals  some  other  way
+We  have  suffered  unjustly  on  account  of  our  connexions, let  them  also  suffer  unjustly  on  account  of  theirs.  In war  there  must  always  be  the  greatest  injustice,  but  it  is inevitable.
 
 The  practice  of  ancient  and  modern  nations  differs  widely with  regard  to  the  length  to  which  the  outrages  of  war  may be  carried.  Barbarians,  if  they  do  not  kill  those  taken  m war,  majf  dispose  of  them  as  they  please  As  all  who  made war  were  considered  as  robbers  and  violators  of  the  peace of  society,  such  punishments  were  by  no  means  thought  inadequate. Even  among  the  Romans,  if  the  battering  ram had  once  struck  the  walls,  no  agreement  nor  capitulation was  allowed,  but  everything  fell  into  the  hands  of  the conquerors,  and  they  were  at  liberty  to  use  it  as  they pleased.  So  much  was  this  the  case  in  Cicero’s  time that  he  represents  it  as  the  greatest  stretch  of  humanity that  a capitulation  was  allowed  after  the  ram  had  once struck  the  walls  ■.  But  though  force  and  fraud  were  m
 
@@ -5315,26 +5641,38 @@ former  periods  the  great  virtues  of  war,  modern  manners have  come  to  
 
 In  the  same  manner  cartel  treaties,  by  which  soldiers and  sailors  are  valued  at  so  much,  and  exchanged  at  the end  of  every  campaign,  the  nation  which  has  lost  most prisoners  paying  the  balance,  is  an  evidence  of  our  refinement in  humanity  ’ In  the  late  war  indeed,  we  refused  to enter  into  any  such  treaty  with  France  for  sailors,  and  by this  wise  regulation  soon  unmanned  their  navy,  as  we  took a great  many  more  than  the}'  \ It  was  the  want  of  humanity
 
-re  pronuntiat  et  cum  us,  quos VI  devicens  consulendumest,tum II  qui  arm  is  positis  ad  imperatorum fidein  confugiunt  quamvis  murum arics  pcrcussent,  recipiendi.’
+re  pronuntiat  et  cum  us,  quos
+VI  devicens  consulendumest,tum
+II  qui  arm  is  positis  ad  imperatorum fidein  confugiunt  quamvis  murum arics  pcrcussent,  recipiendi.’
 Grotius,  De  lure  belli  el  pans,  lib  111 cap  XI  § 14
 
 * See  e g.  Gentleman’s  Magazine,
 Jan  , 1759,  P 42
 
 * ‘ The  only  cartel  I remember
-in  ancient  history  is  that  betwixt Demetrius  Poliorcetes  and  the Rhodians,  when  it  was  agreed that  a free  citizen  should  be restored  for  looo  drachmas,  a slave  bearino'  arras  for  soo’
+in  ancient  history  is  that  betwixt
+Demetrius  Poliorcetes  and  the
+Rhodians,  when  it  was  agreed that  a free  citizen  should  be restored  for  looo  drachmas,  a slave  bearino'  arras  for  soo’
 
-Hume,  ‘ Of  the  Populousncss  of Ancient  Nations,’  Pohlital  Discourses, 1752,  p.  191.  The  London Chronicle  for  March  5,  1763,
+Hume,  ‘ Of  the  Populousncss  of
+Ancient  Nations,’  Pohlital  Dis-
+courses, 1752,  p.  191.  The  London
+Chronicle  for  March  5,  1763,
 
-mentions;^i,2oo,oooas  the  balance due  foi  the  maintenance,  &c,  of French  prisoners  W q/'A  bk  v ch  ill  vol  II  p 524  gives  ;^670, 000 as  the  ‘ composition  for  French prisoners.’  The  practice  of  ransoming prisoners  did  not  die  out before  1780.  See  W.  E.  Hall, International  Law,  4th  ed.,  1895, p 428,  note  I.
+mentions;^i,2oo,oooas  the  balance due  foi  the  maintenance,  &c,  of
+French  prisoners  W q/'A  bk  v ch  ill  vol  II  p 524  gives  ;^670, 000 as  the  ‘ composition  for  French prisoners.’  The  practice  of  ransoming prisoners  did  not  die  out before  1780.  See  W.  E.  Hall,
+International  Law,  4th  ed.,  1895, p 428,  note  I.
 
-“ See  Considerations  on  the Exchange  of  Seamen  Prisoners  of
+“ See  Considerations  on  the
+Exchange  of  Seamen  Prisoners  of
 
 272  PAKI  v:  LAWS  OK  ^AlIO^b
 
 no  doubt  which  rendered  ancient  towns  so  obstinate,  for  it was  better  to  sustain  the  most  terrible  hardships  than  to surrender,  but  now  the  besieged  know  very  well  how  they will  be  treated  before  they  capitulate,  and  will  run  no  great risk  before  the^'  do  so  ^
 
-This  superior  degree  of  humanity  was  introduced  during the  time  of  Poper3'.  We  never  find  it  among  the  Greeks and  Romans,  notwithstanding  all  their  attainments  The Pope  was  considered  as  the  common  father  of  Christendom, the  clergv  were  under  Ins  subjection,  and  he  had  intercourse bj’  his  legates  with  all  the  courts  of  Europe. this  thej'  were  more  nearly  connected,  and  he  obliged them  to  treat  one  another  with  more  humanity'  The Holv  War  too,  which  at  that  time  was  undertaken  b}’ most  of  the  princes  in  Europe,  made  them  turn  their  arms against  all  those  of  a different  religion,  who  they  thought dcseiTed  to  be  treated  in  the  most  cruel  manner,  but  when the}'  came  to  be  engaged  in  a war  among  themselves,  as they  had  all  been  on  one  side  in  that  common  cause,  and as  the}'  thought  that  Christians  should  not  be  treated  in the  same  manner  with  infidels,  a greater  degree  of humanity  was  introduced  From  these  causes,  moderns behave  differently  from  the  ancients  with  regard  to  the persons  of  prisoners.
+This  superior  degree  of  humanity  was  introduced  during the  time  of  Poper3'.  We  never  find  it  among  the  Greeks and  Romans,  notwithstanding  all  their  attainments  The
+Pope  was  considered  as  the  common  father  of  Christendom, the  clergv  were  under  Ins  subjection,  and  he  had  intercourse bj’  his  legates  with  all  the  courts  of  Europe. this  thej'  were  more  nearly  connected,  and  he  obliged them  to  treat  one  another  with  more  humanity'  The
+Holv  War  too,  which  at  that  time  was  undertaken  b}’ most  of  the  princes  in  Europe,  made  them  turn  their  arms against  all  those  of  a different  religion,  who  they  thought dcseiTed  to  be  treated  in  the  most  cruel  manner,  but  when the}'  came  to  be  engaged  in  a war  among  themselves,  as they  had  all  been  on  one  side  in  that  common  cause,  and as  the}'  thought  that  Christians  should  not  be  treated  in the  same  manner  with  infidels,  a greater  degree  of humanity  was  introduced  From  these  causes,  moderns behave  differently  from  the  ancients  with  regard  to  the persons  of  prisoners.
 
 It  is  more  from  motives  of  policy  than  humanity  that the  effects  of  enemies  arc  secured  When  a French  army invades  Germany,  the  general  makes  a law  that  all  the people  who  will  live  quietly,  and  do  not  rise  against  him, shall  be  secure  in  their  persons  and  possessions,  and  he vill  punish  a soldier  as  seveiely  lor  injuring  the  peasants of  his  enemy’s  country  as  those  of  his  own.  But  this  is not  the  case  in  a sea  war.  An  admiral  seizes  and  plunders
 
@@ -5391,7 +5729,8 @@ It  is  to  be  observed  that  there  is  a very  great  difference in  the  co
 
 276  PART  V : LAWS  OF  NATIONS
 
-The  reason  commonly  assigned,  that  it  injures  their commerce  more  to  take  their  ships  than  anything  else, IS  unsatisfactory,  for  a land  war  hurts  commerce  more than  it  does  The  real  reason  is  that  a small  country has  It  not  in  its  power  to  assert  its  neutralitj^  in  a land war,  but  the  smallest  is  able  to  do  it  in  a sea  war  A -small  fort  can  oblige  of  the  greatest  nation  to  respect  the neutrality  of  its  harbour.
+The  reason  commonly  assigned,  that  it  injures  their commerce  more  to  take  their  ships  than  anything  else,
+IS  unsatisfactory,  for  a land  war  hurts  commerce  more than  it  does  The  real  reason  is  that  a small  country has  It  not  in  its  power  to  assert  its  neutralitj^  in  a land war,  but  the  smallest  is  able  to  do  it  in  a sea  war  A -small  fort  can  oblige  of  the  greatest  nation  to  respect  the neutrality  of  its  harbour.
 
 y 4.  O/"  the  Rights  of  A mbassadors?^
 
@@ -5407,7 +5746,8 @@ KIGHIS  Of  AMBASSADORS  277
 ing  to  infringe  the  right  he  tlaitned,  he  found  it  necessary to  have  a person  constantly  residing  at  their  courts,  to  see that  his  privileges  were  preserved.  The  Pope  from  this custom  derived  several  advantages.
 
 When  commerce  was  introduced  into  Europe,  and  the privileges  of  every  country,  with  the  duties  payable  on goods  m another,  were  settled,  the  merchants  of  one country  had  constant  claims  on  those  of  another.  The}^ themselves  were  strangers  in  those  countries,  and  would very  readily  be  injured,  and  oftener  think  themselves  so.
-It  became  necessarj',  therefore,  to  have  one  of  their  countrymen constantly  residing  at  the  courts  of  different  nations to  protect  the  rights  of  his  fellow-subjects  Anciently,  as was  observed,  there  was  little  intercourse  with  different nations,  and  therefore  no  occasion  for  resident  ambassadors, but  now,  as  there  is  something  almost  every  day  to  adjust betwixt  dealers,  it  is  necessary  that  there  should  be  some person  of  weight  and  authority  who  has  access  to  the court,  to  prevent  any  occasion  of  quarrel  betwixt  them We  have  already  observed  that  it  was  Ferdinand  of  Spam who  established  this  practice  At  first  it  gave  great jealousy  to  the  neighbouring  nations  to  keep  ambassadors residing  at  their  courts  He,  indeed,  pretended  to  have  no right  to  do  this,  but  by  sending  an  ambassador  upon  a certain  occasion,  and  starting  different  questions,  he  found means  of  keeping  him  there.  This  practice  was  soon imitated,  and  it  immediately  became  the  universal  custom of  the  European  princes,  and  was  so  far  from  being  taken amiss  that  it  was  reckoned  a great  affront  not  to  send  one Grotius,  whose  opinions  are  founded  on  the  practice  of ancient  nations,  declares  against  resident  ambassadors,  and calls  them  resident  spies  but  if  he  had  lived  in  the  present
+It  became  necessarj',  therefore,  to  have  one  of  their  countrymen constantly  residing  at  the  courts  of  different  nations to  protect  the  rights  of  his  fellow-subjects  Anciently,  as was  observed,  there  was  little  intercourse  with  different nations,  and  therefore  no  occasion  for  resident  ambassadors, but  now,  as  there  is  something  almost  every  day  to  adjust betwixt  dealers,  it  is  necessary  that  there  should  be  some person  of  weight  and  authority  who  has  access  to  the court,  to  prevent  any  occasion  of  quarrel  betwixt  them
+We  have  already  observed  that  it  was  Ferdinand  of  Spam who  established  this  practice  At  first  it  gave  great jealousy  to  the  neighbouring  nations  to  keep  ambassadors residing  at  their  courts  He,  indeed,  pretended  to  have  no right  to  do  this,  but  by  sending  an  ambassador  upon  a certain  occasion,  and  starting  different  questions,  he  found means  of  keeping  him  there.  This  practice  was  soon imitated,  and  it  immediately  became  the  universal  custom of  the  European  princes,  and  was  so  far  from  being  taken amiss  that  it  was  reckoned  a great  affront  not  to  send  one Grotius,  whose  opinions  are  founded  on  the  practice  of ancient  nations,  declares  against  resident  ambassadors,  and calls  them  resident  spies  but  if  he  had  lived  in  the  present
 
 ' Grotius,  De  ture  belli  el  pacts,  quibus  quam  non  sit  opus lib.  11  cap  xviii  § 3,  says  ‘ optimo  docet  mos  antiquus  cui  illae lure  reiici  possunt  quae  nunc  in  ignoratae,’  but  does  not  call usu  sunt  lepationes  assiduae,  permanent  ambassador'*  resident
 
@@ -5721,7 +6061,8 @@ English  Land  Rent 224.
 Expedition  of  the  High-
 landers   258.
 
-Escape  better  for  Guilty than  Innocent  to  suffer  270 Effects  of  Enemies  policey to  secure  • ....  272
+Escape  better  for  Guilty than  Innocent  to  suffer  270
+Effects  of  Enemies  policey to  secure  • ....  272
 
 European  Balance  of
 
@@ -5768,7 +6109,8 @@ Farmers 39>  40-
 
 Felony  59.
 
-Filial  independencey  ■ 93 Forcible  Marriages  106,  145
+Filial  independencey  ■ 93
+Forcible  Marriages  106,  145
 
 Entry  or  Willfire  146.
 
@@ -5810,14 +6152,16 @@ Expence  Levying Land  Tax 240.
 
 G
 
-Government  Annuities  - 248 Guardians  • • . - - - 105
+Government  Annuities  - 248
+Guardians  • • . - - - 105
 
 Goods  & Treasure  Dere-
 lict   109
 
 of  Ambassadors  279
 
-Guilty  better  to  Escape than  Innocent  to  Suffer  270 Gallantry  in  Killing  Generals of  Armies  • • ■ 273.
+Guilty  better  to  Escape than  Innocent  to  Suffer  270
+Gallantry  in  Killing  Generals of  Armies  • • ■ 273.
 
 H
 
@@ -5907,7 +6251,8 @@ K
 
 Killing  Generals  of  Armies a Gallantry  • • ■ 273.
 
-King  cannot  pardon  Mal-Administration 45,  46.
+King  cannot  pardon  Mal-
+Administration 45,  46.
 
 L.
 
@@ -6146,9 +6491,11 @@ and  War 20
 
 Senatorial  Power d®.
 
-Speech  freedom  allowed House  of  Commons  • 44.
+Speech  freedom  allowed
+House  of  Commons  • 44.
 
-Subjects  distinction  from Aliens 65,  66.
+Subjects  distinction  from
+Aliens 65,  66.
 
 Succession  Royal  • • • 69.
 
@@ -6312,8 +6659,16 @@ Allodial  government,  35  , piopcrty
 
 Allmions,  no
 
-Ambassadors,  254,  273,  276-80 American  Colonies,  gg,  221,  223-6 — Indians,  75,  137,  161,  223.
-Amphictycns,  279 Amsterdam,  Bank  of,  193-4 Amyntas,  62 Annuities,  248 Appeals,  138-g,  151 Apprenticeship,  104,  174  5,  236 Arabia,  Arabs,  21,  22,31,  log,  177,224,
+Ambassadors,  254,  273,  276-80
+American  Colonies,  gg,  221,  223-6
+— Indians,  75,  137,  161,  223.
+Amphictycns,  279
+Amsterdam,  Bank  of,  193-4
+Amyntas,  62
+Annuities,  248
+Appeals,  138-g,  151
+Apprenticeship,  104,  174  5,  236
+Arabia,  Arabs,  21,  22,31,  log,  177,224,
 237
 
 Areopagus,  so.
@@ -6322,19 +6677,22 @@ Aristocracy,  14,  24,  39,  53
 Anstotle,  238
 Arms,  4,  26-9,  260-4.
 
-Arson,  146 Artisan,  163
+Arson,  146
+Artisan,  163
 
 Artists,  country  and  city,  253.
 Ascendants,  115.
 
 Assassination,  ee-d,  273-4.
 
-Assault  and  battery,  143  4 Astrogoths,  21
+Assault  and  battery,  143  4
+Astrogoths,  21
 
 Athenians,  Athens,  ig,  20,  23,  25,  27,
 28,  30,  62,  88,  113,  141,  238.
 
-Attica,  22,  23 Augustus,  29,  84,  93,  97.
+Attica,  22,  23
+Augustus,  29,  84,  93,  97.
 
 Authority,  9-11,  68.
 
@@ -6350,7 +6708,8 @@ Barbadoes,  99
 Barter,  169,  232
 Bartholomew  fair,  234.
 
-Bashaws,  32,  84 Bastards,  89-91.
+Bashaws,  32,  84
+Bastards,  89-91.
 
 Bear  (Stock  Exchange),  251
 
@@ -6381,7 +6740,8 @@ Calais,  235.
 
 EDITOR'S  INDEX
 
-Calvin  7r Cameron,  Dr  , T52.
+Calvin  7r
+Cameron,  Dr  , T52.
 
 Canon  law,  79,  88-90,  133
 Capet,  Hugh,  54
@@ -6391,11 +6751,13 @@ Carnage,  cost  of,  i8a,  234  , land  and water,  172.
 
 Cartels,  271
 
-Carthage,  26,  83,  88,  259,  273 Cato,  229
+Carthage,  26,  83,  88,  259,  273
+Cato,  229
 
 Cattle  in  Homer,  22,  183.
 
-Celtae,  235 Cess,  35
+Celtae,  235
+Cess,  35
 
 Cessio  boiioiiiHi,  103
 
@@ -6425,7 +6787,8 @@ Cimbrians,  21
 
 Cimon,  II
 
-Citizenship,  28,  62-6 City  artisan,  255
+Citizenship,  28,  62-6
+City  artisan,  255
 
 — guard,  154-6
 Civilians,  8
@@ -6438,14 +6801,20 @@ Coemption  76,  79
 
 Coin,  amount  of,  199 , debasement, i34i  187-9  > expoi  t,  59,  200-1 , offences,  57  59,  6i.
 
-Coinage,  origin  of,  185 , without seigniorage,  59,  201,  203 Collaterals,  115 Colliers  99-100 Colonies  99,  226,  274 Columbus  103.
+Coinage,  origin  of,  185 , without
+seigniorage,  59,  201,  203
+Collaterals,  115
+Colliers  99-100
+Colonies  99,  226,  274
+Columbus  103.
 
 Combat  i8,  51,  67
 Commission,  133,  233  245
 Coniniodaliim^  132—3
 Common  lands  109
 
-— pleas,  47,  49-50 ComraunityoOf  goods,  1 13,  1 15
+— pleas,  47,  49-50
+ComraunityoOf  goods,  1 13,  1 15
 
 Compositions  for  crimes,  35  41,  137-
 
@@ -6461,7 +6830,12 @@ Consumptibility,  199
 Contempts,  61-2
 Contract,  7,  130-5,  233
 
-— original,  II  13,68-9 Conversion  of  loans,  248  9 Conveyance,  cost  of,  234 Cook  (Arundel^,  143 Copyholders,  loi (Copyright  7,  130  )
+— original,  II  13,68-9
+Conversion  of  loans,  248  9
+Conveyance,  cost  of,  234
+Cook  (Arundel^,  143
+Copyholders,  loi
+(Copyright  7,  130  )
 
 Corn,  164,  176,  197-8,  229-30
 
@@ -6501,15 +6875,19 @@ Delivery,  125  6
 Demand,  176
 Demesnes,  41,  44.
 
-Democracy,  14,  25,  68 Denization,  64.
+Democracy,  14,  25,  68
+Denization,  64.
 
 Denmark,  270,  278
 Deodand,  141-a
 Deposdum  132.
 
-Derelict  goods,  log (Dei-wentwatei , Earl  of,  15a  ) Descartes,  6,
+Derelict  goods,  log
+(Dei-wentwatei , Earl  of,  15a  )
+Descartes,  6,
 
-Descendants,  113 Deuteronomy,  140
+Descendants,  113
+Deuteronomy,  140
 
 jbDUOK’S  INDIlX  389
 
@@ -6521,7 +6899,8 @@ Division  of  labour,  26, 162, 165-8,  222,
 
 Divorce,  73,  76-8,  80.
 
-Domimum  dncctum  and  nhle,  128, Domitian,  31
+Domimum  dncctum  and  nhle,  128,
+Domitian,  31
 
 Doomsday  Book,  232-3
 Drunkenness,  179
@@ -6537,11 +6916,15 @@ East  Indies,  88
 Edinburgh,  155,  271
 Education,  74,  176,  256.
 
-Egypt,  85,  229 Ejectment,  226-7.
+Egypt,  85,  229
+Ejectment,  226-7.
 
-Elizabeth,  44 Elpinice,  88 (Emigration,  13  )
+Elizabeth,  44
+Elpinice,  88
+(Emigration,  13  )
 
-Entails,  122-4,  228 Egut/es,  260-1
+Entails,  122-4,  228
+Egut/es,  260-1
 
 Error,  writ  of,  49
 Escheat,  38
@@ -6552,7 +6935,10 @@ Exchequer,  45;  court,  47,  49
 Exclusive  privileges,  7,  129-30
 Expoits,  taxes  on,  236,  245-6
 
-Fairs  and  markets,  234-5 Faim  means  victuals,  116 Farmers  of  French  taxes,  214-15,  245 Federal  or  federative  power,  17,  19,
+Fairs  and  markets,  234-5
+Faim  means  victuals,  116
+Farmers  of  French  taxes,  214-15,  245
+Federal  or  federative  power,  17,  19,
 20,  67
 
 Felony  against  the  Crown,  59
@@ -6567,13 +6953,16 @@ Fire-arms,  274.
 
 Fire-machine,  171.
 
-Fishers,  20,  181 Florida,  70.
+Fishers,  20,  181
+Florida,  70.
 
-Forcible  entry,  148-7- — marriage,  106 Forcstallers,  233.
+Forcible  entry,  148-7- — marriage,  106
+Forcstallers,  233.
 
 Forfeiture,  128.
 
-Foigery,  149-50 Fortification,  23
+Foigery,  149-50
+Fortification,  23
 
 France  or  French,  54,  69-70,  75,
 118-9,  125,  134.  184,  179,  189,  204-
@@ -6581,9 +6970,14 @@ France  or  French,  54,  69-70,  75,
 writers,  207
 Franks,  35
 
-Fraud,  149 , in  trust,  50 (Frederick  the  Great,  268,  273  )
+Fraud,  149 , in  trust,  50
+(Frederick  the  Great,  268,  273  )
 
-Free  commerce,  209 — port,  Britain  should  be,  209 Freeholders,  40-1,  228 Funds.  247-51 Ftir  nmmfestus,  147
+Free  commerce,  209
+— port,  Britain  should  be,  209
+Freeholders,  40-1,  228
+Funds.  247-51
+Ftir  nmmfestus,  147
 
 Gaming  laws,  252
 Ganges,  mouth  of,  85
@@ -6594,11 +6988,18 @@ German  systems,  3
 
 Germany,  32,  35,  43,  54,  65,  67,  70,
 1 18,  137,  209,  224
-Glasgow,  150,  155,  185,  221,  234 Godolphin,  207
+Glasgow,  150,  155,  185,  221,  234
+Godolphin,  207
 
-Gold  and  silver,  178,  184-5,  203 Government,  foundation  of,  3;  forms of,  14 , powers  of  17  , object  of,  160 Greece,  22,  24,  26,  28,  56,  75,  183,
+Gold  and  silver,  178,  184-5,  203
+Government,  foundation  of,  3;  forms
+of,  14 , powers  of  17  , object  of,  160
+Greece,  22,  24,  26,  28,  56,  75,  183,
 238,  278-9
-Grotius,  1, 125,  277 Guardians,  104-5 Guinea,  186,  189-90 — coast,  81
+Grotius,  1, 125,  277
+Guardians,  104-5
+Guinea,  186,  189-90
+— coast,  81
 
 Habeas  Corpus,  46,  144.
 
@@ -6630,7 +7031,8 @@ Homicide,  139-4°
 
 Horsa,  33.
 
-Hostts,  63 Hottentots,  237.
+Hostts,  63
+Hottentots,  237.
 
 II
 
@@ -6696,7 +7098,8 @@ Judicial  power,  17,  18,  67
 Jurisprudence^  i,  3
 Jury,  51-3
 
-Justice,  3,  3 Justiciary,  46-7
+Justice,  3,  3
+Justiciary,  46-7
 
 King’s  Bench,  47,  49-50
 Knighting  lord’s  eldest  son,  38
@@ -6718,11 +7121,13 @@ Lacedaemonians  and  Spartans,  27,  30,
 
 Laesa  niaiestas,  56,
 
-Lame  duck  (Stock  Exchange),  352 Land,  division  of,  23,  109 , transference of,  228
+Lame  duck  (Stock  Exchange),  352
+Land,  division  of,  23,  109 , transference of,  228
 
 — public,  238
 
-— tax,  45,  227,  239-41,  244 ' Law  (John',  211-19,  222
+— tax,  45,  227,  239-41,  244
+' Law  (John',  211-19,  222
 
 Leases,  37,  loi
 Legal  tender,  187
@@ -6742,13 +7147,16 @@ Litchfield  man  of  war,  63-4
 Locke,  69,  198
 Lombards,  142
 
-Ixindon,  154-6,  221 Lot,  16
+Ixindon,  154-6,  221
+Lot,  16
 
-Lunatics,  105,  153 Luther,  71
+Lunatics,  105,  153
+Luther,  71
 
 Luxury,  25,  38,  35,  42-3
 
-Machines,  167 (Magens,  194  )
+Machines,  167
+(Magens,  194  )
 
 Mahomet,  et
 Malcolm  Canmore,  39
@@ -6764,7 +7172,8 @@ Marriage,  73-91  ; feudal,  38,  117
 Measure  of  value,  182,  184
 Measures,  183,  186-7.
 
-Medium  of  exchange,  182-4 Menelaus,  75
+Medium  of  exchange,  182-4
+Menelaus,  75
 
 Messiah,  96
 
@@ -6772,7 +7181,8 @@ Messiah,  96
 
 Metus  imuslus,  144.
 
-Mexico,  202 Milan,  24
+Mexico,  202
+Milan,  24
 
 Military  tribunes,  25
 Militias,  260-1,  263
@@ -6806,7 +7216,8 @@ Muscovy,  70,  278.
 
 MuitiUHtj  132-3.
 
-Nations,  laws  of,  4, 265-80  , rich,  165  , resentment  against,  268-70 Natural  rights,  2,  6,  8.
+Nations,  laws  of,  4, 265-80  , rich,  165  , resentment  against,  268-70
+Natural  rights,  2,  6,  8.
 
 Naturalization,  64.
 
@@ -6823,7 +7234,8 @@ Newton,  6
 
 Occupation,  107-10.
 
-Octavi[an]us  See  Augustus (Octrois,  244-5  )
+Octavi[an]us  See  Augustus
+(Octrois,  244-5  )
 
 Old  Testament,  16,  121
 Opulence,  162,  193,  222-36
@@ -6841,8 +7253,10 @@ Pares,  39
 
 Pans  (of  Troy),  75.
 
-Pans,  police,  154-6 , parliament,  52-3 Parliament,  41-2,  44-5,  70.
-Partnership,  123 (Patent,  130  )
+Pans,  police,  154-6 , parliament,  52-3
+Parliament,  41-2,  44-5,  70.
+Partnership,  123
+(Patent,  130  )
 
 Pawns,  128
 
@@ -6860,9 +7274,14 @@ Personal  rights,  6,  7,
 
 Peru,  202
 
-Petty  treason,  106,  149 Philip  of  Macedon,  28,  62.
+Petty  treason,  106,  149
+Philip  of  Macedon,  28,  62.
 
-Phihp  IV  of  Spain,  230 Philosophers,  168 — stone,  59 Pigeon-steahng,  148 Pigmis,  132.
+Phihp  IV  of  Spain,  230
+Philosophers,  168
+— stone,  59
+Pigeon-steahng,  148
+Pigmis,  132.
 
 Pillory,  148.
 
@@ -6905,7 +7324,8 @@ Quasi-contract,  8,  134-5,  267.
 
 Quo  minus,  49.
 
-Ranks,  168-9 Rape,  106,  145.
+Ranks,  168-9
+Rape,  106,  145.
 
 Reading,  knowledge  of,  in  Scotland,
 256
@@ -6925,13 +7345,16 @@ Recognisance,  132
 Recoinagc  of  1696,  200,  203
 I Regent  diamond,  177  )
 
-Relief,  37-8,  117 Religion,  76,  256
+Relief,  37-8,  117
+Religion,  76,  256
 
 Rent,  aggregate,  of  England,  224,  238
 
-— in  kind,  227 Republic,  14,  22
+— in  kind,  227
+Republic,  14,  22
 
-Republics,  little,  m Europe,  53-4 Res  ittilliiis,  41.
+Republics,  little,  m Europe,  53-4
+Res  ittilliiis,  41.
 
 Resistance,  right  of,  58,  68  9
 Resfiiiblica  foedetata,  54
@@ -6949,9 +7372,11 @@ Roads,  17a,  234
 
 Roman  law,  &c  See  under  Subjects
 
-— provinces,  30,  31,  33,  237-8 Russia,  247,  267
+— provinces,  30,  31,  33,  237-8
+Russia,  247,  267
 
-Salic  law,  70.  142 Salters,  99
+Salic  law,  70.  142
+Salters,  99
 
 Saxons  (in  England),  33,  121,  225
 Saxony,  65-6,  268,  273
@@ -6968,17 +7393,22 @@ Sesostns,  168
 Session,  Court  of,  48
 (Settlement,  law  of,  62  )
 
-Sexes,  proportion  between  the,  81-3 Sharp,  71
+Sexes,  proportion  between  the,  81-3
+Sharp,  71
 
 Shepherds,  15,  18,  ao,  26,  33,  109,
 208,  261
 Shenifb,  46
 
-Ships  in  war,  273,  275-6 — insurance  of,  149-50 Sieges,  28,  272 Sinking  fund,  45,  252 (Slander,  14,;;  )
+Ships  in  war,  273,  275-6 — insurance  of,  149-50
+Sieges,  28,  272
+Sinking  fund,  45,  252
+(Slander,  14,;;  )
 
 Slaves,  24,  23,  27,  29,  94-104,  269
 
-— bad  economy  of,  99,  225-6,  231-2 Socrates,  145
+— bad  economy  of,  99,  225-6,  231-2
+Socrates,  145
 
 Solon,  25,  113
 
@@ -7025,7 +7455,8 @@ Theseus,  23
 
 Time  reqiiiied  for  production,  i8i
 
-— bargain,  252 Tory,  II,  241.
+— bargain,  252
+Tory,  II,  241.
 lournefort,  81.
 
 Towns  deserted  owing  to  corporations,
@@ -7048,7 +7479,8 @@ EDIlOR'S  INDLa
 
 293
 
-Twelve  Tables,  113,  lar,  1^9,  183 Tyrants,  55
+Twelve  Tables,  113,  lar,  1^9,  183
+Tyrants,  55
 
 Ulysses,  232
 Upstart,  10,  84
@@ -7067,10 +7499,17 @@ Voting,  54-5
 
 Waff  goods,  41
 
-Wages,  100  165,  175,  177-8 Wales,  Prince  ol  ( ')j  I43 Walpole,  210-11,  242 War,  28,  209,  231,  266-76 — the  late,  27,  32, 268,  271 Waidships,  30,  35,  37,  40-1,  117 Warehouses  (bonded)  in  Holland,
+Wages,  100  165,  175,  177-8
+Wales,  Prince  ol  ( ')j  I43
+Walpole,  210-11,  242
+War,  28,  209,  231,  266-76
+— the  late,  27,  32, 268,  271
+Waidships,  30,  35,  37,  40-1,  117
+Warehouses  (bonded)  in  Holland,
 242-3
 
-Warwick  the  King-maker,  42 Wealth,  9.
+Warwick  the  King-maker,  42
+Wealth,  9.
 
 West  Indies,  95,  T03,  163,  220,  225
 
@@ -7088,7 +7527,8 @@ Wool,  136,  224,  235
 
 THE  END
 
-OXFORD  PRINTED  AT  TIlS  CLARENDON  PRESS BY  HORACE  HART)  PRINTER  TO  THE  UNIVPRSITY
+OXFORD  PRINTED  AT  TIlS  CLARENDON  PRESS
+BY  HORACE  HART)  PRINTER  TO  THE  UNIVPRSITY
 
 ALREADY  PUBLISHED
 
@@ -7100,11 +7540,13 @@ By  EmviN  Cannan,  M A.
 
 8vo,  price  Ten  Shillings  and  Sixpence
 
-LETTERS  OF  DAVID  RICARDO  TO T.  R.  MALTHUS  (1810-1823)
+LETTERS  OF  DAVID  RICARDO  TO
+T.  R.  MALTHUS  (1810-1823)
 
 EJited  by  James  Bo.sar,  M A
 
-HISTORY  OF  AGRICULTURE  AND  PRICES IN  ENGLAND,  a.d.  1259-1793
+HISTORY  OF  AGRICULTURE  AND  PRICES
+IN  ENGLAND,  a.d.  1259-1793
 
 By  James  E Thorold  Rogers,  M A
 
@@ -7114,7 +7556,8 @@ By  the  same  Author
 
 8vo,  price  Eight  Shillings  and  Sixpence
 
-FIRST  NINE  YEARS  OF  THE  BANK  OF ENGLAND
+FIRST  NINE  YEARS  OF  THE  BANK  OF
+ENGLAND
 
 Two  vols.  8vO|  pnoe  Twenty  one  Shillings
 
@@ -7124,7 +7567,8 @@ A New  Edition,  with  Notes,  by  J E Thorold  Rogers,  M A.
 
 O;rforb
 
-AT  THE  CLARENDON  PRESS LONDON  HENRY  FROWDE
+AT  THE  CLARENDON  PRESS
+LONDON  HENRY  FROWDE
 
 OXFORD  UNIVERSITY  PRESS  WAREHOUSE,  AMEK  CORNER,  BC
 
@@ -7157,7 +7601,8 @@ Present  State  of  the  Work.
 
 C Edited  by  Di  Murray
 
-Vol.  I Vol.  II.
+Vol.  I
+Vol.  II.
 
 Half-moiocco
 
@@ -7167,7 +7612,8 @@ D Edited  by  Dr.  Murray  i
 
 [ In  Pr^aratim,
 
-. . . Half-morocco  a la  6 D-Beoeit  . ..036
+. . . Half-morocco  a la  6
+D-Beoeit  . ..036
 
 Beceit-Dejeot 036
 
@@ -7176,7 +7622,8 @@ DepraTatiTe-Derelopmeiit  o a 6
 Development-BifBuency  o a 6
 Vol  III  \ I Di£B.aent-!DisbaTden  o a 6
 
-1 Disburdened-Duobservant  o a 6 (1A«  remainder  ef  (he  tetter  D is  far  advanced  )
+1 Disburdened-Duobservant  o a 6
+(1A«  remainder  ef  (he  tetter  D is  far  advanced  )
 
 E EditedbyMr  HenryBradley  i . o la  6
 
@@ -7188,13 +7635,15 @@ P-Pang
 
 P Ediledby Mi. Henry Biadley
 
-Pee-Pield I Pield-Pish  .
+Pee-Pield
+I Pield-Pish  .
 
 Vol  IV  "1  ' Pish-Plexuose
 
 (r/i«  remainder  of  the  letter  P is  fax  advanced.)
 
-G To  be  edited  by  Mr  Heniy  Biadley '■  H To  be  edited  by  Dr.  Murray  ,
+G To  be  edited  by  Mr  Heniy  Biadley
+'■  H To  be  edited  by  Dr.  Murray  ,
 
 The  Dtctionury  is  also,  as  heretofore,  issued  in  the  ongmal  Parts,  of  mhtch  the foUoimng  an  atrsady  puUished  • —
 
@@ -7251,18 +7700,22 @@ the  above  Edited  by  J Piiyiie  Smith  F.iitl  Small  4to,  8s  6ri  net
 
 Anson.  Pvind'ples  of  the
 
-Efu  Law  of  Contiactj  and  of  Agonaj tn  Its  Eelahon  io  Conbaii.  By  Sir  W, R Anson,  I)  C.L.  Eighth  Ediitm* 8yo.  10^  6(2.
+Efu  Law  of  Contiactj  and  of  Agonaj tn  Its  Eelahon  io  Conbaii.  By  Sir  W,
+R Anson,  I)  C.L.  Eighth  Ediitm* 8yo.  10^  6(2.
 
 Laio  and  Custom  of  the
 
-Constitution.  2 rols.  8ro  Second Edition
+Constitution.  2 rols.  8ro  Second
+Edition
 
 Part  I.  Parliament.  12s  6(i.
 Part  II.  The  Crown.  14s
 
 Baden-Poirell.  Land-Systems
 
-o/BuUsh  Imlia,  being  a Manual  of the  Lnnd'Tenuies,  and  of  the  Systems of  Land-Bevenne  Administration picvalent  in  the  several Provinces  By  B.  H.  Baden-Fowell, C I E 3 TOls  8vo  32  3s.
+o/BuUsh  Imlia,  being  a Manual  of the  Lnnd'Tenuies,  and  of  the  Systems of  Land-Bevenne  Administration picvalent  in  the  several
+Provinces  By  B.  H.  Baden-Fowell,
+C I E 3 TOls  8vo  32  3s.
 
 Digtoy.  An  Introduction  to
 
@@ -7276,7 +7729,9 @@ LAI^K
 
 Grueber  Lex  Aquiha.  The
 
-lioman  Law  of  Damage  to  Property being  a Commentary  on  the Tjjjjy^^of  the  Digest  'Ad  Legem Aquiliam  ’ (ix.  2).  By  Erwin  Grueber,  Dr.  Jur , M.A,  8vo  10s.  6d.
+lioman  Law  of  Damage  to  Property being  a Commentary  on  the
+Tjjjjy^^of  the  Digest  'Ad  Legem
+Aquiliam  ’ (ix.  2).  By  Erwin  Grueber,  Dr.  Jur , M.A,  8vo  10s.  6d.
 
 Hall.  International  Law.
 
@@ -7286,21 +7741,28 @@ ByW  £.  Hall,  M.  A.  Fowth  Edition,
 
 A Treatise ontheForeign
 
-rowers  and  Jurisdiction  of  the  Snlisk Crown  By  W E Hall,  M A.  8to 10s  6d
+rowers  and  Jurisdiction  of  the  Snlisk
+Crown  By  W E Hall,  M A.  8to 10s  6d
 
-Holland.  Elements  of  Jurisprudence By  T E.  Holland,  D C L Seienth  Edition.  8to.  loa  6d.
+Holland.  Elements  of  Jurisprudence By  T E.  Holland,  D C L
+Seienth  Edition.  8to.  loa  6d.
 
 The  European  Concert
 
-in  the  Eastern  Question,  a Collection of  Tieaties  and  other  Public  Acts Edited,  with  Introductions  and Notes,  by  T.  E.  Holland,  D.C  L
+in  the  Eastern  Question,  a Collection
+of  Tieaties  and  other  Public  Acts
+Edited,  with  Introductions  and
+Notes,  by  T.  E.  Holland,  D.C  L
 
 8 VO.  us  6d
 
 Gentilis,  Alberici,  De
 
-lure  Belli  Liin  Tree.  Edidit  T.  E Holland,  I C.D.  Small  4to,  halfmorocco,  2 IS.
+lure  Belli  Liin  Tree.  Edidit  T.  E
+Holland,  I C.D.  Small  4to,  halfmorocco,  2 IS.
 
-The  Institutes  of  Justinian, edited  as  a recension  of the  Institutes  of  Gams,  by  T.  E Holland,  D C L Second  Edition.
+The  Institutes  of  Justinian, edited  as  a recension  of the  Institutes  of  Gams,  by  T.  E
+Holland,  D C L Second  Edition.
 Extra  fcap  Svo  5s
 
 Holland  and  Shadwell.  Select
@@ -7309,9 +7771,12 @@ Tides  fi  om  the  Digest  of  Justinian.  By
 T E Holland,  D C L.,  and  0,  L.
 Shadwell,  B C L.  8yo.  14s.
 
-Also  sold  in  Parts,  in  paper  covers : — Part  I.  Introductory  Titles  2S.  6d.
-Part  II  Family  Law.  la Part  III.  Property  Law.  2s.  6d.
-Part  IV.  Lawof  Obligations  (No.  I ), 3s.  6d  (No  2),  4s  6tf.
+Also  sold  in  Parts,  in  paper  covers : —
+Part  I.  Introductory  Titles  2S.  6d.
+Part  II  Family  Law.  la
+Part  III.  Property  Law.  2s.  6d.
+Part  IV.  Lawof  Obligations  (No.  I ),
+3s.  6d  (No  2),  4s  6tf.
 
 Markby.  Elements  of  Law
 
@@ -7322,12 +7787,16 @@ Markby,  I)  C L Foutih  Ediiim,  Svo.
 
 Moyle.  Imperatoris  lus-
 
-tiniani  Institutionum  Libri  Quattuor, with  Introductions,  Commeiitai'y, Excuisus  andTranslation  ByJ  B Moyle,  D C L.  Second  Edition  avols.
+tiniani  Institutionum  Libri  Quattuor,
+with  Introductions,  Commeiitai'y,
+Excuisus  andTranslation  ByJ  B
+Moyle,  D C L.  Second  Edition  avols.
 Svo.  Vol  I i6s  Vol  II  6s
 
 Contract  of  Sale  in  the
 
-Civil  Law  By  J B Moyle,  D C L Svo  I os  6d
+Civil  Law  By  J B Moyle,  D C L
+Svo  I os  6d
 
 Pollock  and  Wright.  An
 
@@ -7337,19 +7806,28 @@ Sii  K S Wiight,B  0 L Svo  8s  6d.
 
 PoBte.  Gan  Institutionum
 
-Juris  CevUis  Commmtani  Quattuor,  or, Elements  of  Eomaii  Law  by  Gams.
-With  a Tianslation  and  Commentary by  Edwaid  Poste,  M A.  ZViirii Edition  Svo.  1 8s
+Juris  CevUis  Commmtani  Quattuor,  or,
+Elements  of  Eomaii  Law  by  Gams.
+With  a Tianslation  and  Commen-
+tary by  Edwaid  Poste,  M A.  ZViirii
+Edition  Svo.  1 8s
 
 Baleigh.  An  Outline  of  the
 
-Law  of  Pioperly.  By  Thos,  Baleigli, M A.  Svo  7s  6d
+Law  of  Pioperly.  By  Thos,  Baleigli,
+M A.  Svo  7s  6d
 
-Sohm.  Institutes  of  lioman Law  By  Budolph  Sohm,  Professoi in  the  University  of  Leiprig  Translated by  J C Ledlie,  B C L With an  Iiitioductoiy  Essay  bj  Erwin Grueber,  Di  Jui  , M A Svo.  i8s.
+Sohm.  Institutes  of  lioman
+Law  By  Budolph  Sohm,  Professoi in  the  University  of  Leiprig  Translated by  J C Ledlie,  B C L With an  Iiitioductoiy  Essay  bj  Erwin
+Grueber,  Di  Jui  , M A Svo.  i8s.
 
-Stokes.  The  Anglo-Indian Codes.  By  Whitley  Stokes,  LL,D.
+Stokes.  The  Anglo-Indian
+Codes.  By  Whitley  Stokes,  LL,D.
 Vol.  I,  Substantive  Law.  Svo.  30s.
 Vol.  II.  Adjective  Law.  Svo.  358.
-First  and  Second  Supplements  to the  above,  1887-1891  Svo.  6s  6ii Separately, No  i,  2s  6d  , No.  2,4s  6d.
+First  and  Second  Supplements  to
+the  above,  1887-1891  Svo.  6s  6ii
+Separately, No  i,  2s  6d  , No.  2,4s  6d.
 
 T.,mtlua  llsMii  FnowDi,  Ainwi  CoEaei  r.  l’
 
@@ -7359,23 +7837,36 @@ HISTORY,  BIOGRAPHY,  ETC.
 
 3.  HISTORY,  BIOGRAPHY,  ETC.
 
-Adamnam.  Vita  S.  Golumhae Ed  J T Fowlei,  D.C  Ii  Ciown 8vo,  half-bound,  8s  6d  net  (with translation,  gs  6d  net)
+Adamnam.  Vita  S.  Golumhae
+Ed  J T Fowlei,  D.C  Ii  Ciown 8vo,  half-bound,  8s  6d  net  (with translation,  gs  6d  net)
 
-BaedaeJETistoria  Ecclesiastica, etc  Edited  by  G Plummei,  M A 2 vols  Crown  8vo,  half-bound, 2 IS  net.
+BaedaeJETistoria  Ecclesiastica, etc  Edited  by  G Plummei,  M A 2 vols  Crown  8vo,  half-bound,
+2 IS  net.
 
-Boswell’s  Life  of  Samuel Johnson,  LL  It.  Edited  by  G Birkbeck  Hill,  D C L.  In  sue  volumes, medium  8vo.  With  Portraits  and Facsimiles.  Half-bound,  32.  3s.
+Boswell’s  Life  of  Samuel
+Johnson,  LL  It.  Edited  by  G Birkbeck  Hill,  D C L.  In  sue  volumes, medium  8vo.  With  Portraits  and
+Facsimiles.  Half-bound,  32.  3s.
 
 Casanbon  (Isaac).  1559-1614.
 
 By  Maik  Pattison.  Sto  i6s.
 
-Clarendon’s  History  of  the RMlion  and  Cml  Wars  tn  England, Be-edited  from  a flesh  collation  of the  original  MS  in  the  Bodleian Library,  with  marginal  dates  and occasional  notes,  by  W.  Dunn Maoray,  M A , F S A 6 vols.  Crown 8vo.  il.  5s.
+Clarendon’s  History  of  the
+RMlion  and  Cml  Wars  tn  England,
+Be-edited  from  a flesh  collation  of the  original  MS  in  the  Bodleian
+Library,  with  marginal  dates  and occasional  notes,  by  W.  Dunn
+Maoray,  M A , F S A 6 vols.  Crown 8vo.  il.  5s.
 
-Crawford.  The  Craivford  Colleetian  0/ Early  Charier  s and  Doeuments Now  in  the  Bodleian  Library Edited  by  A S Napier  and  W H Stevenson  Small  4to,  cloth,  12s
+Crawford.  The  Craivford  Col-
+leetian  0/ Early  Charier  s and  Doeuments
+Now  in  the  Bodleian  Library
+Edited  by  A S Napier  and  W H
+Stevenson  Small  4to,  cloth,  12s
 
 Earle.  Handbook  to  the  Land-
 
-Ckarters,  and  other  Saxontc  Documents By  John  Earle,  M A.  Croivn  8vo 16s.
+Ckarters,  and  other  Saxontc  Documents
+By  John  Earle,  M A.  Croivn  8vo 16s.
 
 Ereeman.  The  History  of
 
@@ -7388,11 +7879,13 @@ Dionysios  to  the  Death  of
 Agathoklfis.  Edited  by  Arthur
 J Evans,  MA  2if.
 
-Freeman  Histw'y  oftheJf[prman  Conquesi  of  England ; tie  Causes and  Results  By  E A Freeman, D C L In.  Silt  Volumes.  8vo 52  gs  6d
+Freeman  Histw'y  oftheJf[prman  Conquesi  of  England ; tie  Causes and  Results  By  E A Freeman,
+D C L In.  Silt  Volumes.  8vo 52  gs  6d
 
 The  Reign  of  William
 
-Rufus  and  the  Accession  of  Benry  the First.  2 vols  8vo.  i2  i6s
+Rufus  and  the  Accession  of  Benry  the
+First.  2 vols  8vo.  i2  i6s
 
 Gardiner.  The  GonsMutional
 
@@ -7406,21 +7899,27 @@ Eleven  Maps.  is.  6d.
 
 Geography  of  the  Do-
 
-mtnion  of  Canada  and  Neiofmndland Crown  Svo  With  Ten  Maps  6s.
+mtnion  of  Canada  and  Neiofmndland
+Crown  Svo  With  Ten  Maps  6s.
 
 ■ Geography  of  Africa
 
-SouVi  of  the  Zambesi  With  Maps Crown  Svo  6d.
+SouVi  of  the  Zambesi  With  Maps
+Crown  Svo  6d.
 
 Gross.  The  Gild  Merchant ;
 
-a Contiibutionto  British  Municipal History  By  Charles  Gross,  Ph  D. 2 vols  8vo  24s.
+a Contiibutionto  British  Municipal
+History  By  Charles  Gross,  Ph  D.
+2 vols  8vo  24s.
 
 Hastings.  Hastings  and  the
 
-Rohilla  War  By  Sir  John  Strachey, O.C  S I 8vo,  cloth,  10s  6(2.
+Rohilla  War  By  Sir  John  Strachey,
+O.C  S I 8vo,  cloth,  10s  6(2.
 
-Hodgkin  Italy  and  her  Invaders With  Plates  and  Maps.  By T Hodgkin,  D C.L.
+Hodgkin  Italy  and  her  Invaders With  Plates  and  Maps.  By
+T Hodgkin,  D C.L.
 
 Vols  I and  II.  Second  Edition
 2I  23
@@ -7437,20 +7936,31 @@ HISTORY,  BIOGRArny,  LTC.
 
 Hodgkin.  TheDynastyofTheo-
 
-doitua,  or.  Seventy  Years’  Straggle with  the  Barbarians  By  the  same Author.  Crown  8vo.  6s.
+doitua,  or.  Seventy  Years’  Straggle with  the  Barbarians  By  the  same
+Author.  Crown  8vo.  6s.
 
 Johnson.  Letters  of  Samud
 
-JohnsoYty  LL  D,  Collected  «aiid  edited by  Gr  Birkbeck  Hill,  ‘D  C L , Editor of  Boswell’s  * Life  of  Johuson ' (see Boswell),  2 vols  half-roan,  28s.
+JohnsoYty  LL  D,  Collected  «aiid  edited
+by  Gr  Birkbeck  Hill,  ‘D  C L , Editor
+of  Boswell’s  * Life  of  Johuson ' (see
+Boswell),  2 vols  half-roan,  28s.
 Zitohin.  A History  of  France.
-With  Numerous  Maps,  Plana,  and T.ables  By  G.  W ICitchin,  D D.
-In  three  Volumes  Third  Ediivm Crown  Svo,  each  los  6d Vol  I.  to  1453  Vol.  H 1453- 1634  Vol.  Ill  1634-1793.
+With  Numerous  Maps,  Plana,  and
+T.ables  By  G.  W ICitchin,  D D.
+In  three  Volumes  Third  Ediivm
+Crown  Svo,  each  los  6d
+Vol  I.  to  1453  Vol.  H 1453-
+1634  Vol.  Ill  1634-1793.
 
-Ludlow.  The  Memoirs  of Edmund  Ludlow,  Lieutenant-General  of the  Horse  in  the  Army  of  the  Commonwealth if  England,  1635-1673.  Edited, with  Appendices  and  Illastiative Documents,  by  C.  H Fiitli,  M A 3 vols  Svo  il  16s
+Ludlow.  The  Memoirs  of
+Edmund  Ludlow,  Lieutenant-General  of the  Horse  in  the  Army  of  the  Commonwealth if  England,  1635-1673.  Edited, with  Appendices  and  Illastiative
+Documents,  by  C.  H Fiitli,  M A 3 vols  Svo  il  16s
 
 Luttrell’s  (Harcisms)  Diary.
 
-A Brief  Historical  Belation  of  State Affairs,  1678-1714.  6 vols.  il.  4s.
+A Brief  Historical  Belation  of  State
+Affairs,  1678-1714.  6 vols.  il.  4s.
 
 Lucas  Introduction  to  a
 
@@ -7467,9 +7977,11 @@ Eastern  Colonies  (exclusive  of
 India)  With  Eleven  Maps
 Crown  Svo  5s
 
-Vol.  II  The  West  Indian  Colonies With  Twelve  Maps Crown  Svo.  78  6d.
+Vol.  II  The  West  Indian  Colonies With  Twelve  Maps
+Crown  Svo.  78  6d.
 
-Vol.  III.  West  Africa.  With Five  Maps.  Crown  Svo  7s  6d.
+Vol.  III.  West  Africa.  With
+Five  Maps.  Crown  Svo  7s  6d.
 
 IXaobiavelli.  H Frinxlpe.
 Edited  by  L Arthur  Burd,  M.A.
@@ -7478,7 +7990,10 @@ Acton  Svo.  14s
 
 Prothero  Sdect  Statutes  and
 
-other  Constitutional  Documents,  iUustratire  gf  the  Betgns  of  Elizabeth  and Janml  Edited  by  G.  W Prothero, MA.  Clown  Svo  los.  6d
+other  Constitutional  Documents,  iUustra-
+tire  gf  the  Betgns  of  Elizabeth  and
+Janml  Edited  by  G.  W Prothero,
+MA.  Clown  Svo  los.  6d
 
 Balegh.  Sir  Walter  Ralegh.
 A Biogiaphy  By  W Stebbing,
@@ -7486,20 +8001,34 @@ M A Svo  10s  6d
 
 H,amsay(Sir  J H.).  Lancaster
 
-and  York  A Century  of  English Histoiy  (a  d 1399-14S5)  3 vols.
+and  York  A Century  of  English
+Histoiy  (a  d 1399-14S5)  3 vols.
 
 Si  0 With  Index,  37s  6d
 
-Ramsay  (W  M ) The  Cities and  Bishoprics  of  Phrygia  ByW  M Hamsay,  D C.L , LL  D Vol  I The Lycos  Valley  and  South-Western Pluygia.  Koyal  Svo  18s  net
+Ramsay  (W  M ) The  Cities
+and  Bishoprics  of  Phrygia  ByW  M
+Hamsay,  D C.L , LL  D Vol  I The
+Lycos  Valley  and  South-Western
+Pluygia.  Koyal  Svo  18s  net
 
-Ranke  A Histoi'y  of  England, principally  in  the  Seventeenth Century  By  L von  Banke  Translated under  the  superintendence  of G W.  Kitohm,  D D , and  C.  W.
+Ranke  A Histoi'y  of  Eng-
+land, principally  in  the  Seventeenth
+Century  By  L von  Banke  Trans-
+lated under  the  superintendence  of
+G W.  Kitohm,  D D , and  C.  W.
 Boase,  M A.  6 vols.  Svo.  31.  38
 
-Rashdall.  The  Universities  of Europe  in  ike  Middle  Ages  By  Hastings Bashclall,  M A 2 vols  Svo With  Maps  3t  58 , net
+Rashdall.  The  Universities  of
+Europe  in  ike  Middle  Ages  By  Hast-
+ings Bashclall,  M A 2 vols  Svo
+With  Maps  3t  58 , net
 
-Rawliusou.  A Manual  of Ancient  History  By  George  Eawlinson,  M A.  Second  Edition  Svo  14s
+Rawliusou.  A Manual  of
+Ancient  History  By  George  Eawlinson,  M A.  Second  Edition  Svo  14s
 
-Ricardo  Letters  of  David Ricardo  to  T.  R.  Malthus  (1810- 1823).
+Ricardo  Letters  of  David
+Ricardo  to  T.  R.  Malthus  (1810- 1823).
 Edited  by  James  Bonar,  M A.  Svo.
 los  6d
 
@@ -7521,14 +8050,26 @@ PHILOSOPHY,  LOGIC,  EIC.
 
 Stephens.  The  Principal
 
-Speeches  of  the  Statesmen  and  Orators  of the  Flench  Reioluticn,  1789-1795 With  Histoncal  Inti  oductions, Notes,  and  Index  By  H Morse Stephens  2 toU  Crown  8to  21s
+Speeches  of  the  Statesmen  and  Orators  of
+the  Flench  Reioluticn,  1789-1795
+With  Histoncal  Inti  oductions,
+Notes,  and  Index  By  H Morse
+Stephens  2 toU  Crown  8to  21s
 
-Stubbs.  Select  Charters  and other  Illustrations  of  Enghsh  Consttiu-Uotud  History,  from  the  Earliest  Times to  the  Feign  of  Edward  1.  Arranged and  edited  by  W Stubbs,  D D , Lord  Bishop  of  Oxford  Eighth Edition  Crown  8vo  8s.  6<i.
+Stubbs.  Select  Charters  and other  Illustrations  of  Enghsh  Consttiu-
+Uotud  History,  from  the  Earliest  Times to  the  Feign  of  Edward  1.  Arranged and  edited  by  W Stubbs,  D D ,
+Lord  Bishop  of  Oxford  Eighth
+Edition  Crown  8vo  8s.  6<i.
 
-The  Constitutional  History of  England,  in  its  Origin  and Development  Library  Editum,  3 Tols.
-Demy  8vo  it  8s Also  in  3 vols.  crown  8vo,  puce 12s  each
+The  Constitutional  His-
+tory of  England,  in  its  Origin  and
+Development  Library  Editum,  3 Tols.
+Demy  8vo  it  8s
+Also  in  3 vols.  crown  8vo,  puce
+12s  each
 
-Stubbs.  Seventeen  Lectures  on the  study  of  Mediaeval  and  Modem Histm-y  Clown  8vo.  8s.  6d
+Stubbs.  Seventeen  Lectures  on the  study  of  Mediaeval  and  Modem
+Histm-y  Clown  8vo.  8s.  6d
 
 Regtstinm  Sacrum
 
@@ -7540,7 +8081,11 @@ Swift  (P  D.)  The  Life  and
 Times  of  James  the  First  of  Aiagon.
 ByP  D Swift,  B A 8vo.  12s  6d.
 
-Vinogradoflr.  Villa^nage  in England  Essays  m Englisli  MediaeralHistory  ByPaulVinogradofF, Piofessor  in  the  University  of Moscow.  8 VO,  half-bound  i6f.
+Vinogradoflr.  Villa^nage  in
+England  Essays  m Englisli  Medi-
+aeralHistory  ByPaulVinogradofF,
+Piofessor  in  the  University  of
+Moscow.  8 VO,  half-bound  i6f.
 
 4.  PHILOSOPHY.  LOGIC.  ETC.
 
@@ -7549,24 +8094,32 @@ By  S H Reynolds,  M A Svo,  halfbound 1 2s  6d.
 
 Novum  Organum.
 
-Edited,  with  Introduction,  Notes, &c , by  T Fowler,  D D.  Second Edition.  8yo  15s«
+Edited,  with  Introduction,  Notes, &c , by  T Fowler,  D D.  Second
+Edition.  8yo  15s«
 
 Berkeley.  The  Works  of
 
-George  Bei  Keley,  D D , formerly  Bishop of  Cbryne,  including  many  of  his  writings hitherto  unpublished  With  Prefaces, Annotations,  and  an  Account of  his  Life  and  Philosophy  By A Campbell  Fraser,  Hon  D C L , LL  D 4 vols  Svo.  22  18s The  Life,  Letters,  do , separately,  16s
+George  Bei  Keley,  D D , formerly  Bishop of  Cbryne,  including  many  of  his  writings hitherto  unpublished  With  Prefaces, Annotations,  and  an  Account of  his  Life  and  Philosophy  By
+A Campbell  Fraser,  Hon  D C L ,
+LL  D 4 vols  Svo.  22  18s
+The  Life,  Letters,  do , separately,  16s
 
 Bosanquet.  Logic,  or,  the
 
-Morphology  of  Knowledge.  By  B, Bosanquet,  M.A.  Svo.  2 is.
+Morphology  of  Knowledge.  By  B,
+Bosanquet,  M.A.  Svo.  2 is.
 
-Butler.  The  Worlcs  of  Joseph Butler,  DCL  . sometime  Lord  Bishop of  Durham  Divided  into  sections, with  sectional  headings,  an  index
+Butler.  The  Worlcs  of  Joseph
+Butler,  DCL  . sometime  Lord  Bishop of  Durham  Divided  into  sections, with  sectional  headings,  an  index
 
 to  each  volume,  and  some  occasional notes, alsopiefatoiymattei  Edited by  the  Eight  Hon  W E Oadstoiie 2 vols  Medium  Svo  28s
 
-Fowler.  'The  Elements  of  Deductive Logic,  designed  mainly  far  the use  of  Junior  Studentsmthe  Universities By  T.  Fowler,  D D Tenth  Edition, with  a Collection  of  Examples.
+Fowler.  'The  Elements  of  Deductive Logic,  designed  mainly  far  the use  of  Junior  Studentsmthe  Universities
+By  T.  Fowler,  D D Tenth  Edition, with  a Collection  of  Examples.
 Extiafcap  Svo.  3s  6d
 
-The  Elements  of  Inductive Logic,  designed  mainly  Jo)  the  use  of Students  in  the  Unnersities,  By  the same  Author,  Sixth  Edition.  Extra fcap.  Svo.  6s
+The  Elements  of  Inductive Logic,  designed  mainly  Jo)  the  use  of
+Students  in  the  Unnersities,  By  the same  Author,  Sixth  Edition.  Extra fcap.  Svo.  6s
 
 Logic;  Deductive  and
 
@@ -7574,11 +8127,13 @@ Inductive,  oombined  in  a single volume  Extra  fcap  Svo  7s  6d
 
 Fowler  and  Wilson.  The
 
-Principles  of  Morals  By  T Fowler, D D.,  and  J.  M.  Wilson,  B.D  Svo, cloth,  14s.
+Principles  of  Morals  By  T Fowler,
+D D.,  and  J.  M.  Wilson,  B.D  Svo, cloth,  14s.
 
 Green.  Prolegomena  toEtkics.
 
-By  T.  H Green,  M.A.  Edited  by A.  0.  Bradleyi  M A.  8to  125  6d.
+By  T.  H Green,  M.A.  Edited  by
+A.  0.  Bradleyi  M A.  8to  125  6d.
 
 TPr
 
@@ -7590,11 +8145,16 @@ PHYSICAL  SCIhNLt..
 
 Hegel.  The  Logic  of  Hegel.
 
-Translated  from  the  Encyclopaedia of  the  Philosophical  Sciences  With ProJigimena  to  the  Study  of  Hegel’s L'^^lnd  Philosophy  By  W.  Wallace,  M.A.  .Second  Edition,  Bemsed and  Augmented,  a yols.  Grown  Svo I os  6d.  each
+Translated  from  the  Encyclopaedia of  the  Philosophical  Sciences  With
+ProJigimena  to  the  Study  of  Hegel’s
+L'^^lnd  Philosophy  By  W.  Wallace,  M.A.  .Second  Edition,  Bemsed and  Augmented,  a yols.  Grown  Svo
+I os  6d.  each
 
 Hegel’S  Philosophy  of  M%-nd.
 
-Translated  from  the  Encyclopaedia of  the  Philosophical  Sciences  With Five  Introductory  Essays.  By  William Wallace,  M.A.,  LL  D Ciown Svo.  los.  6d
+Translated  from  the  Encyclopaedia of  the  Philosophical  Sciences  With
+Five  Introductory  Essays.  By  William Wallace,  M.A.,  LL  D Ciown
+Svo.  los.  6d
 
 Hume’s  Treatise  of  Human
 
@@ -7619,11 +8179,14 @@ Edition,  in  3 vols.  Demy  Svo
 Yol.  1.  The  Sun,  Planets,  and
 Comets  21S
 
-Yol  11  Instruments  and  Practical Astronomy  3 IS Yol  III  The  Starry  Heavens  14s
+Yol  11  Instruments  and  Practical Astronomy  3 IS
+Yol  III  The  Starry  Heavens  14s
 
 De  Bary.  Comparative  Ana^
 
-tomg  of  the  Vegetatne  Oigans  of  the Phanerogams  and  Ferns.  By  Dr.  A de  Bary.  Translated  by  F.  0.
+tomg  of  the  Vegetatne  Oigans  of  the
+Phanerogams  and  Ferns.  By  Dr.  A
+de  Bary.  Translated  by  F.  0.
 Bower,  M A.,  and  D.  H.  Scott,  M.A.
 Royal  Svo  il.  21  6d.
 
@@ -7631,11 +8194,14 @@ De  Bary.  Comparative  Mor-
 
 phology and  Siology  of  Fungi,  Hycetozoa
 
-Locke.  An  Essay  Concerning Human  Understanding.  By  John Locke  Collated  and  Annotated, with  Prolegomena,  Biographical, Ciitical,  and  Histone,  by  A Campbell Fraser,  Hon  D C L , LL  D. 2 vols  Svo  it  I2S
+Locke.  An  Essay  Concerning Human  Understanding.  By  John
+Locke  Collated  and  Annotated, with  Prolegomena,  Biographical,
+Ciitical,  and  Histone,  by  A Campbell Fraser,  Hon  D C L , LL  D. 2 vols  Svo  it  I2S
 
 Lotze'^Zogic,  in  Three  Books ;
 
-of  Thought,  of  Investigation,  and of  Knowledge  English  Translation;
+of  Thought,  of  Investigation,  and
+of  Knowledge  English  Translation;
 Edited  by  B Bosanquet,  M A.
 Second  Edition.  2 vols.  Or.  Svo.  las.
 
@@ -7670,8 +8236,12 @@ E F Garnsey,  MA  Revised  by
 Isaac  Bayley  Balfour,  M A , M D,,
 F B S Crown  Svo,  6s
 
-Goebel.  Outlines  of  ClassificcUion  and  Special  UatphUogy  qf  Plants.
-By  Dr,  E Goebel  Translated  by H.  E.  F Garnsey,  M.  A.  Revised  by Isaac  Bayley  Balfour,  M A.,  M.D , F.R.S.  Royal  Svo,  half-morocco,
+Goebel.  Outlines  of  Classifi-
+ccUion  and  Special  UatphUogy  qf  Plants.
+By  Dr,  E Goebel  Translated  by
+H.  E.  F Garnsey,  M.  A.  Revised  by
+Isaac  Bayley  Balfour,  M A.,  M.D ,
+F.R.S.  Royal  Svo,  half-morocco,
 
 li.  IS.
 
@@ -7690,22 +8260,36 @@ U A ,H  I)  ,E.E.S,  Oro-wnSvo.  loa
 
 Fossil  Botany.  Being  an  In-
 
-boductim  io  Palaeofliytctogn  fnm  (be Standpoint  of  the  Botanist  By  H Oraf  zu  Solms-Laubach  Translated byH  E P Gainsey, MA  Beviaed by  I Bayley  Balfour,  H A , H D., F.BS  BoyalSvoghalf-morocco,  i8s
+boductim  io  Palaeofliytctogn  fnm  (be
+Standpoint  of  the  Botanist  By  H
+Oraf  zu  Solms-Laubach  Translated
+byH  E P Gainsey, MA  Beviaed
+by  I Bayley  Balfour,  H A , H D.,
+F.BS  BoyalSvoghalf-morocco,  i8s
 
-Annals  of  Botany.  Edited  by Isaac  Bayley  Balfour,  M.A.,M.I>., F.R  S , Sydney  H Vines,  D.Sc., F.H  S , D H.  Scott,  M A,  Ph  D , F L S , and  W G Fallow,  M D.; assisted  by  other  Botanists  Boyal 8vo,  half-morocco,  gilt  top
+Annals  of  Botany.  Edited  by
+Isaac  Bayley  Balfour,  M.A.,M.I>.,
+F.R  S , Sydney  H Vines,  D.Sc.,
+F.H  S , D H.  Scott,  M A,  Ph  D ,
+F L S , and  W G Fallow,  M D.;
+assisted  by  other  Botanists  Boyal
+8vo,  half-morocco,  gilt  top
 
 Vol.  I Parts  I-IV  l7.  i6s.
 
 Vol.  II.  PaitsV-Vni  3l  os.
-Vol  III  PartsIX-XII  it  las  6d Vol  IV  Parts  XIII-XVI  al  5s.
-Vol  V Parts  XVII-XX  3I  los Vol  VI  PartsXXI-XXIV  21.4*.
+Vol  III  PartsIX-XII  it  las  6d
+Vol  IV  Parts  XIII-XVI  al  5s.
+Vol  V Parts  XVII-XX  3I  los
+Vol  VI  PartsXXI-XXIV  21.4*.
 Vol.  VII.  Parts  XXV-XXVIII.
 it  los
 
 Vol  VIII  PditsXXIX-XXXII.
 it.  los
 
-Vol  IX  PaitsXXXIII-XXXVI It  15s
+Vol  IX  PaitsXXXIII-XXXVI
+It  15s
 
 Biological  Series.
 
@@ -7735,7 +8319,8 @@ V>d  A.  E.  Shipley  5s
 
 Blliott  An  Eitioduction  to
 
-the  Algebia  of  Quantics  By E B Elliott,  MA..  810  153
+the  Algebia  of  Quantics  By
+E B Elliott,  MA..  810  153
 
 Prestwich.  Geology,  Chenn-
 
@@ -7747,13 +8332,17 @@ Vol  I Chemical  and  Physical.
 
 Royal  8vo.  il  5s.
 
-Vol  II.  Stratigiaphical  and Physical.  With  a new  Geological Map  of  Europe  Royal 8yo.  il,  163.
+Vol  II.  Stratigiaphical  and
+Physical.  With  a new  Geological Map  of  Europe  Royal 8yo.  il,  163.
 
 Price.  A Treatise  on  the
 
-Measuiemenl  of  Electrical  Bestslanu By  W A Price,  M A , A M.I  C E 8 VO.  14s
+Measuiemenl  of  Electrical  Bestslanu
+By  W A Price,  M A , A M.I  C E
+8 VO.  14s
 
-Smith.  Collected  Mathemutical  Papas  of  the  late  Jlennj  J 3 Smith, MA,  PBS  Edited  by  J W.  L.
+Smith.  Collected  Mathemutical  Papas  of  the  late  Jlennj  J 3 Smith,
+MA,  PBS  Edited  by  J W.  L.
 Glaisher,  Sc  D , F B 8.  2 vols  4tu 3'  3®
 
 Ojcforft .

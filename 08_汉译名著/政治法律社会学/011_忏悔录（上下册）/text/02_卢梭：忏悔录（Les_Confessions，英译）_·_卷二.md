@@ -17,7 +17,8 @@ src_sha256: "bc7015ecbd20317affd54c7c2bbee644a7d381f8bc431e9e436e0cb049480ada"
 
 Produced by David Widger
 
-THE CONFESSIONS OF JEAN JACQUES ROUSSEAU (In 12 books)
+THE CONFESSIONS OF JEAN JACQUES ROUSSEAU
+(In 12 books)
 
 Privately Printed for the Members of the Aldus Society
 
@@ -168,7 +169,8 @@ Thus, in a moment, all my flattering expectations were at an end; and nothing re
 
 The first thing I did was to satisfy my curiosity by rambling all over the city, and I seemed to consider it as a confirmation of my liberty; I went to see the soldiers mount guard, and was delighted with their military accouterment; I followed processions, and was pleased with the solemn music of the priests; I next went to see the king's palace, which I approached with awe, but seeing others enter, I followed their example, and no one prevented me; perhaps I owed this favor to the small parcel I carried under my arm; be that as it may, I conceived a high opinion of my consequence from this circumstance, and already thought myself an inhabitant there.  The weather was hot; I had walked about till I was both fatigued and hungry; wishing for some refreshment, I went into a milk-house; they brought me some cream-cheese curds and whey, and two slices of that excellent Piedmont bread, which I prefer to any other; and for five or six sous I had one of the most delicious meals I ever recollect to have made.
 
-It was time to seek a lodging: as I already knew enough of the Piedmontese language to make myself understood, this was a work of no great difficulty; and I had so much prudence, that I wished to adapt it rather to the state of my purse than the bent of my inclinations.  In the course of my inquiries, I was informed that a soldier's wife, in Po-street, furnished lodgings to servants out of place at only one sou a night, and finding one of her poor beds disengaged, I took possession of it.  She was young and newly married, though she already had five or six children.  Mother, children and lodgers, all slept in the same chamber, and it continued thus while I remained there.  She was good-natured, swore like a carman, and wore neither cap nor handkerchief; but she had a gentle heart, was officious; and to me both kind and serviceable.
+It was time to seek a lodging: as I already knew enough of the
+Piedmontese language to make myself understood, this was a work of no great difficulty; and I had so much prudence, that I wished to adapt it rather to the state of my purse than the bent of my inclinations.  In the course of my inquiries, I was informed that a soldier's wife, in Po-street, furnished lodgings to servants out of place at only one sou a night, and finding one of her poor beds disengaged, I took possession of it.  She was young and newly married, though she already had five or six children.  Mother, children and lodgers, all slept in the same chamber, and it continued thus while I remained there.  She was good-natured, swore like a carman, and wore neither cap nor handkerchief; but she had a gentle heart, was officious; and to me both kind and serviceable.
 
 For several days I gave myself up to the pleasures of independence and curiosity; I continued wandering about the city and its environs, examining every object that seemed curious or new; and, indeed, most things had that appearance to a young novice.  I never omitted visiting the court, and assisted regularly every morning at the king's mass.
 I thought it a great honor to be in the same chapel with this prince and his retinue; but my passion for music, which now began to make its appearance, was a greater incentive than the splendor of the court, which, soon seen and always the same, presently lost its attraction.

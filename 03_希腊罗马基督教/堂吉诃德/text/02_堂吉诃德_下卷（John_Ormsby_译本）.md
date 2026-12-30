@@ -64,7 +64,8 @@ CHAPTER VIII
 WHEREIN IS RELATED WHAT BEFELL DON QUIXOTE ON HIS WAY TO SEE HIS
 LADY DULCINEA DEL TOBOSO
 
-CHAPTER IX WHEREIN IS RELATED WHAT WILL BE SEEN THERE
+CHAPTER IX
+WHEREIN IS RELATED WHAT WILL BE SEEN THERE
 
 CHAPTER X
 WHEREIN IS RELATED THE CRAFTY DEVICE SANCHO ADOPTED TO ENCHANT THE
@@ -83,13 +84,15 @@ IN WHICH IS CONTINUED THE ADVENTURE OF THE KNIGHT OF THE GROVE,
 TOGETHER WITH THE SENSIBLE, ORIGINAL, AND TRANQUIL COLLOQUY THAT
 PASSED BETWEEN THE TWO SQUIRES
 
-CHAPTER XIV WHEREIN IS CONTINUED THE ADVENTURE OF THE KNIGHT OF THE GROVE
+CHAPTER XIV
+WHEREIN IS CONTINUED THE ADVENTURE OF THE KNIGHT OF THE GROVE
 
 CHAPTER XV
 WHEREIN IT IS TOLD AND KNOWN WHO THE KNIGHT OF THE MIRRORS AND HIS
 SQUIRE WERE
 
-CHAPTER XVI OF WHAT BEFELL DON QUIXOTE WITH A DISCREET GENTLEMAN OF LA MANCHA
+CHAPTER XVI
+OF WHAT BEFELL DON QUIXOTE WITH A DISCREET GENTLEMAN OF LA MANCHA
 
 CHAPTER XVII
 WHEREIN IS SHOWN THE FURTHEST AND HIGHEST POINT WHICH THE UNEXAMPLED
@@ -108,7 +111,8 @@ CHAPTER XX
 WHEREIN AN ACCOUNT IS GIVEN OF THE WEDDING OF CAMACHO THE RICH,
 TOGETHER WITH THE INCIDENT OF BASILIO THE POOR
 
-CHAPTER XXI IN WHICH CAMACHO’S WEDDING IS CONTINUED, WITH OTHER DELIGHTFUL INCIDENTS
+CHAPTER XXI
+IN WHICH CAMACHO’S WEDDING IS CONTINUED, WITH OTHER DELIGHTFUL INCIDENTS
 
 CHAPTER XXII
 WHEREIN IS RELATED THE GRAND ADVENTURE OF THE CAVE OF MONTESINOS IN
@@ -142,11 +146,14 @@ CHAPTER XXVIII
 OF MATTERS THAT BENENGELI SAYS HE WHO READS THEM WILL KNOW, IF HE
 READS THEM WITH ATTENTION
 
-CHAPTER XXIX OF THE FAMOUS ADVENTURE OF THE ENCHANTED BARK
+CHAPTER XXIX
+OF THE FAMOUS ADVENTURE OF THE ENCHANTED BARK
 
-CHAPTER XXX OF DON QUIXOTE’S ADVENTURE WITH A FAIR HUNTRESS
+CHAPTER XXX
+OF DON QUIXOTE’S ADVENTURE WITH A FAIR HUNTRESS
 
-CHAPTER XXXI WHICH TREATS OF MANY AND GREAT MATTERS
+CHAPTER XXXI
+WHICH TREATS OF MANY AND GREAT MATTERS
 
 CHAPTER XXXII
 OF THE REPLY DON QUIXOTE GAVE HIS CENSURER, WITH OTHER INCIDENTS,
@@ -170,23 +177,28 @@ WHEREIN IS RELATED THE STRANGE AND UNDREAMT-OF ADVENTURE OF THE
 DISTRESSED DUENNA, ALIAS THE COUNTESS TRIFALDI, TOGETHER WITH A LETTER
 WHICH SANCHO PANZA WROTE TO HIS WIFE, TERESA PANZA
 
-CHAPTER XXXVII WHEREIN IS CONTINUED THE NOTABLE ADVENTURE OF THE DISTRESSED DUENNA
+CHAPTER XXXVII
+WHEREIN IS CONTINUED THE NOTABLE ADVENTURE OF THE DISTRESSED DUENNA
 
-CHAPTER XXXVIII WHEREIN IS TOLD THE DISTRESSED DUENNA’S TALE OF HER MISFORTUNES
+CHAPTER XXXVIII
+WHEREIN IS TOLD THE DISTRESSED DUENNA’S TALE OF HER MISFORTUNES
 
-CHAPTER XXXIX IN WHICH THE TRIFALDI CONTINUES HER MARVELLOUS AND MEMORABLE STORY
+CHAPTER XXXIX
+IN WHICH THE TRIFALDI CONTINUES HER MARVELLOUS AND MEMORABLE STORY
 
 CHAPTER XL
 OF MATTERS RELATING AND BELONGING TO THIS ADVENTURE AND TO THIS
 MEMORABLE HISTORY
 
-CHAPTER XLI OF THE ARRIVAL OF CLAVILEÑO AND THE END OF THIS PROTRACTED ADVENTURE
+CHAPTER XLI
+OF THE ARRIVAL OF CLAVILEÑO AND THE END OF THIS PROTRACTED ADVENTURE
 
 CHAPTER XLII
 OF THE COUNSELS WHICH DON QUIXOTE GAVE SANCHO PANZA BEFORE HE SET
 OUT TO GOVERN THE ISLAND, TOGETHER WITH OTHER WELL-CONSIDERED MATTERS
 
-CHAPTER XLIII OF THE SECOND SET OF COUNSELS DON QUIXOTE GAVE SANCHO PANZA
+CHAPTER XLIII
+OF THE SECOND SET OF COUNSELS DON QUIXOTE GAVE SANCHO PANZA
 
 CHAPTER XLIV
 HOW SANCHO PANZA WAS CONDUCTED TO HIS GOVERNMENT, AND OF THE STRANGE
@@ -209,7 +221,8 @@ OF WHAT BEFELL DON QUIXOTE WITH DONA RODRIGUEZ, THE DUCHESS’S
 DUENNA, TOGETHER WITH OTHER OCCURRENCES WORTHY OF RECORD AND ETERNAL
 REMEMBRANCE
 
-CHAPTER XLIX OF WHAT HAPPENED SANCHO IN MAKING THE ROUND OF HIS ISLAND
+CHAPTER XLIX
+OF WHAT HAPPENED SANCHO IN MAKING THE ROUND OF HIS ISLAND
 
 CHAPTER L
 WHEREIN IS SET FORTH WHO THE ENCHANTERS AND EXECUTIONERS WERE WHO
@@ -224,9 +237,11 @@ CHAPTER LII
 WHEREIN IS RELATED THE ADVENTURE OF THE SECOND DISTRESSED OR
 AFFLICTED DUENNA, OTHERWISE CALLED DONA RODRIGUEZ
 
-CHAPTER LIII OF THE TROUBLOUS END AND TERMINATION SANCHO PANZA’S GOVERNMENT CAME TO
+CHAPTER LIII
+OF THE TROUBLOUS END AND TERMINATION SANCHO PANZA’S GOVERNMENT CAME TO
 
-CHAPTER LIV WHICH DEALS WITH MATTERS RELATING TO THIS HISTORY AND NO OTHER
+CHAPTER LIV
+WHICH DEALS WITH MATTERS RELATING TO THIS HISTORY AND NO OTHER
 
 CHAPTER LV
 OF WHAT BEFELL SANCHO ON THE ROAD, AND OTHER THINGS THAT CANNOT BE
@@ -250,7 +265,8 @@ CHAPTER LIX
 WHEREIN IS RELATED THE STRANGE THING, WHICH MAY BE REGARDED AS AN
 ADVENTURE, THAT HAPPENED DON QUIXOTE
 
-CHAPTER LX OF WHAT HAPPENED DON QUIXOTE ON HIS WAY TO BARCELONA
+CHAPTER LX
+OF WHAT HAPPENED DON QUIXOTE ON HIS WAY TO BARCELONA
 
 CHAPTER LXI
 OF WHAT HAPPENED DON QUIXOTE ON ENTERING BARCELONA, TOGETHER WITH
@@ -281,7 +297,8 @@ OF THE RESOLUTION DON QUIXOTE FORMED TO TURN SHEPHERD AND TAKE TO
 A LIFE IN THE FIELDS WHILE THE YEAR FOR WHICH HE HAD GIVEN HIS WORD
 WAS RUNNING ITS COURSE; WITH OTHER EVENTS TRULY DELECTABLE AND HAPPY
 
-CHAPTER LXVIII OF THE BRISTLY ADVENTURE THAT BEFELL DON QUIXOTE
+CHAPTER LXVIII
+OF THE BRISTLY ADVENTURE THAT BEFELL DON QUIXOTE
 
 CHAPTER LXIX
 OF THE STRANGEST AND MOST EXTRAORDINARY ADVENTURE THAT BEFELL DON
@@ -295,13 +312,15 @@ CHAPTER LXXI
 OF WHAT PASSED BETWEEN DON QUIXOTE AND HIS SQUIRE SANCHO ON THE
 WAY TO THEIR VILLAGE
 
-CHAPTER LXXII OF HOW DON QUIXOTE AND SANCHO REACHED THEIR VILLAGE
+CHAPTER LXXII
+OF HOW DON QUIXOTE AND SANCHO REACHED THEIR VILLAGE
 
 CHAPTER LXXIII
 OF THE OMENS DON QUIXOTE HAD AS HE ENTERED HIS OWN VILLAGE, AND
 OTHER INCIDENTS THAT EMBELLISH AND GIVE A COLOUR TO THIS GREAT HISTORY
 
-CHAPTER LXXIV OF HOW DON QUIXOTE FELL SICK, AND OF THE WILL HE MADE, AND HOW HE DIED
+CHAPTER LXXIV
+OF HOW DON QUIXOTE FELL SICK, AND OF THE WILL HE MADE, AND HOW HE DIED
 
 DON QUIXOTE
 
@@ -393,7 +412,8 @@ But the barber, who had the same suspicion as the curate, asked Don Quixote what
 “The governor and the bystanders laughed, and at their laughter the chaplain was half ashamed, and he replied, ‘For all that, Señor Neptune, it will not do to vex Señor Jupiter; remain where you are, and some other day, when there is a better opportunity and more time, we will come back for you.’ So they stripped the licentiate, and he was left where he was; and that’s the end of the story.”
 
 “So that’s the story, master barber,” said Don Quixote, “which came in so pat to the purpose that you could not help telling it? Master shaver, master shaver! how blind is he who cannot see through a sieve. Is it possible that you do not know that comparisons of wit with wit, valour with valour, beauty with beauty, birth with birth, are always odious and unwelcome? I, master barber, am not Neptune, the god of the waters, nor do I try to make anyone take me for an astute man, for I am not one. My only endeavour is to convince the world of the mistake it makes in not reviving in itself the happy time when the order of knight-errantry was in the field. But our depraved age does not deserve to enjoy such a blessing as those ages enjoyed when knights-errant took upon their shoulders the defence of kingdoms, the protection of damsels, the succour of orphans and minors, the chastisement of the proud, and the recompense of the humble. With the knights of these days, for the most part, it is the damask, brocade, and rich stuffs they wear, that rustle as they go, not the chain mail of their armour; no knight now-a-days sleeps in the open field exposed to the inclemency of heaven, and in full panoply from head to foot; no one now takes a nap, as they call it, without drawing his feet out of the stirrups, and leaning upon his lance, as the knights-errant used to do; no one now, issuing from the wood, penetrates yonder mountains, and then treads the barren, lonely shore of the sea--mostly a tempestuous and stormy one--and finding on the beach a little bark without oars, sail, mast, or tackling of any kind, in the intrepidity of his heart flings himself into it and commits himself to the wrathful billows of the deep sea, that one moment lift him up to heaven and the next plunge him into the depths; and opposing his breast to the irresistible gale, finds himself, when he least expects it, three thousand leagues and more away from the place where he embarked; and leaping ashore in a remote and unknown land has adventures that deserve to be written, not on parchment, but on brass. But now sloth triumphs over energy, indolence over exertion, vice over virtue, arrogance over courage, and theory over practice in arms, which flourished and shone only in the golden ages and in knights-errant. For tell me, who was more virtuous and more valiant than the famous Amadis of Gaul? Who more discreet than Palmerin of England? Who more gracious and easy than Tirante el Blanco? Who more courtly than Lisuarte of Greece? Who more slashed or slashing than Don Belianis? Who more intrepid than Perion of Gaul? Who more ready to face danger than Felixmarte of Hircania? Who more sincere than Esplandian? Who more impetuous than Don Cirongilio of Thrace? Who more bold than Rodamonte? Who more prudent than King Sobrino?
-Who more daring than Reinaldos? Who more invincible than Roland? and who more gallant and courteous than Ruggiero, from whom the dukes of Ferrara of the present day are descended, according to Turpin in his ‘Cosmography.’ All these knights, and many more that I could name, señor curate, were knights-errant, the light and glory of chivalry. These, or such as these, I would have to carry out my plan, and in that case his Majesty would find himself well served and would save great expense, and the Turk would be left tearing his beard. And so I will stay where I am, as the chaplain does not take me away; and if Jupiter, as the barber has told us, will not send rain, here am I, and I will rain when I please. I say this that Master Basin may know that I understand him.”
+Who more daring than Reinaldos? Who more invincible than Roland? and who more gallant and courteous than Ruggiero, from whom the dukes of Ferrara of the present day are descended, according to Turpin in his
+‘Cosmography.’ All these knights, and many more that I could name, señor curate, were knights-errant, the light and glory of chivalry. These, or such as these, I would have to carry out my plan, and in that case his Majesty would find himself well served and would save great expense, and the Turk would be left tearing his beard. And so I will stay where I am, as the chaplain does not take me away; and if Jupiter, as the barber has told us, will not send rain, here am I, and I will rain when I please. I say this that Master Basin may know that I understand him.”
 
 “Indeed, Señor Don Quixote,” said the barber, “I did not mean it in that way, and, so help me God, my intention was good, and your worship ought not to be vexed.”
 
@@ -419,7 +439,8 @@ Hereupon the curate observed, “I have hardly said a word as yet; and I would g
 
 “That Angelica, señor curate,” returned Don Quixote, “was a giddy damsel, flighty and somewhat wanton, and she left the world as full of her vagaries as of the fame of her beauty. She treated with scorn a thousand gentlemen, men of valour and wisdom, and took up with a smooth-faced sprig of a page, without fortune or fame, except such reputation for gratitude as the affection he bore his friend got for him. The great poet who sang her beauty, the famous Ariosto, not caring to sing her adventures after her contemptible surrender (which probably were not over and above creditable), dropped her where he says:
 
-How she received the sceptre of Cathay, Some bard of defter quill may sing some day;
+How she received the sceptre of Cathay,
+Some bard of defter quill may sing some day;
 
 and this was no doubt a kind of prophecy, for poets are also called vates, that is to say diviners; and its truth was made plain; for since then a famous Andalusian poet has lamented and sung her tears, and another famous and rare poet, a Castilian, has sung her beauty.”
 
@@ -580,7 +601,8 @@ Only ask Portugal, Barcelona, and Valencia, where they have been printed, and mo
 
 “Miracles or no miracles,” said Sancho, “let everyone mind how he speaks or writes about people, and not set down at random the first thing that comes into his head.”
 
-“One of the faults they find with this history,” said the bachelor, “is that its author inserted in it a novel called ‘The Ill-advised Curiosity;’ not that it is bad or ill-told, but that it is out of place and has nothing to do with the history of his worship Señor Don Quixote.”
+“One of the faults they find with this history,” said the bachelor, “is that its author inserted in it a novel called ‘The Ill-advised
+Curiosity;’ not that it is bad or ill-told, but that it is out of place and has nothing to do with the history of his worship Señor Don Quixote.”
 
 “I will bet the son of a dog has mixed the cabbages and the baskets,” said Sancho.
 
@@ -950,7 +972,8 @@ Don Quixote took the lead, and having gone a matter of two hundred paces he came
 
 While the two were engaged in this conversation, they perceived some one with a pair of mules approaching the spot where they stood, and from the noise the plough made, as it dragged along the ground, they guessed him to be some labourer who had got up before daybreak to go to his work, and so it proved to be. He came along singing the ballad that says--
 
-Ill did ye fare, ye men of France, In Roncesvalles chase—
+Ill did ye fare, ye men of France,
+In Roncesvalles chase—
 
 “May I die, Sancho,” said Don Quixote, when he heard him, “if any good will come to us to-night! Dost thou not hear what that clown is singing?”
 
@@ -999,7 +1022,8 @@ To be brief, the instant Sancho saw the peasant girls, he returned full speed to
 
 “Holy God! what art thou saying, Sancho, my friend?” exclaimed Don Quixote. “Take care thou art not deceiving me, or seeking by false joy to cheer my real sadness.”
 
-“What could I get by deceiving your worship,” returned Sancho, “especially when it will so soon be shown whether I tell the truth or not? Come, señor, push on, and you will see the princess our mistress coming, robed and adorned--in fact, like what she is. Her damsels and she are all one glow of gold, all bunches of pearls, all diamonds, all rubies, all cloth of brocade of more than ten borders; with their hair loose on their shoulders like so many sunbeams playing with the wind; and moreover, they come mounted on three piebald cackneys, the finest sight ever you saw.”
+“What could I get by deceiving your worship,” returned Sancho,
+“especially when it will so soon be shown whether I tell the truth or not? Come, señor, push on, and you will see the princess our mistress coming, robed and adorned--in fact, like what she is. Her damsels and she are all one glow of gold, all bunches of pearls, all diamonds, all rubies, all cloth of brocade of more than ten borders; with their hair loose on their shoulders like so many sunbeams playing with the wind; and moreover, they come mounted on three piebald cackneys, the finest sight ever you saw.”
 
 “Hackneys, you mean, Sancho,” said Don Quixote.
 
@@ -1661,10 +1685,12 @@ Become for us the time that is.
 
 Perplexed, uncertain, to remain
   ‘Twixt hope and fear, is death, not life;
-  ‘Twere better, sure, to end the strife, And dying, seek release from pain.
+  ‘Twere better, sure, to end the strife,
+And dying, seek release from pain.
 And yet, thought were the best for me.
   Anon the thought aside I fling,
-  And to the present fondly cling, And dread the time that is to be.”
+  And to the present fondly cling,
+And dread the time that is to be.”
 
 When Don Lorenzo had finished reciting his gloss, Don Quixote stood up, and in a loud voice, almost a shout, exclaimed as he grasped Don Lorenzo’s right hand in his, “By the highest heavens, noble youth, but you are the best poet on earth, and deserve to be crowned with laurel, not by Cyprus or by Gaeta--as a certain poet, God forgive him, said--but by the Academies of Athens, if they still flourished, and by those that flourish now, Paris, Bologna, Salamanca. Heaven grant that the judges who rob you of the first prize--that Phoebus may pierce them with his arrows, and the Muses never cross the thresholds of their doors. Repeat me some of your long-measure verses, señor, if you will be so good, for I want thoroughly to feel the pulse of your rare genius.”
 
@@ -1729,7 +1755,8 @@ To this the student, bachelor, or, as Don Quixote called him, licentiate, replie
 
 “Don’t find fault with me, your worship,” returned Sancho, “for you know I have not been bred up at court or trained at Salamanca, to know whether I am adding or dropping a letter or so in my words. Why! God bless me, it’s not fair to force a Sayago-man to speak like a Toledan; maybe there are Toledans who do not hit it off when it comes to polished talk.”
 
-“That is true,” said the licentiate, “for those who have been bred up in the Tanneries and the Zocodover cannot talk like those who are almost all day pacing the cathedral cloisters, and yet they are all Toledans. Pure, correct, elegant and lucid language will be met with in men of courtly breeding and discrimination, though they may have been born in Majalahonda; I say of discrimination, because there are many who are not so, and discrimination is the grammar of good language, if it be accompanied by practice. I, sirs, for my sins have studied canon law at Salamanca, and I rather pique myself on expressing my meaning in clear, plain, and intelligible language.”
+“That is true,” said the licentiate, “for those who have been bred up in the Tanneries and the Zocodover cannot talk like those who are almost all day pacing the cathedral cloisters, and yet they are all Toledans. Pure, correct, elegant and lucid language will be met with in men of courtly breeding and discrimination, though they may have been born in
+Majalahonda; I say of discrimination, because there are many who are not so, and discrimination is the grammar of good language, if it be accompanied by practice. I, sirs, for my sins have studied canon law at Salamanca, and I rather pique myself on expressing my meaning in clear, plain, and intelligible language.”
 
 “If you did not pique yourself more on your dexterity with those foils you carry than on dexterity of tongue,” said the other student, “you would have been head of the degrees, where you are now tail.”
 
@@ -1926,7 +1953,8 @@ Sancho muttered this somewhat aloud, and his master overheard him, and asked, �
 
 In fine, they remained three days with the newly married couple, by whom they were entertained and treated like kings. Don Quixote begged the fencing licentiate to find him a guide to show him the way to the cave of Montesinos, as he had a great desire to enter it and see with his own eyes if the wonderful tales that were told of it all over the country were true. The licentiate said he would get him a cousin of his own, a famous scholar, and one very much given to reading books of chivalry, who would have great pleasure in conducting him to the mouth of the very cave, and would show him the lakes of Ruidera, which were likewise famous all over La Mancha, and even all over Spain; and he assured him he would find him entertaining, for he was a youth who could write books good enough to be printed and dedicated to princes. The cousin arrived at last, leading an ass in foal, with a pack-saddle covered with a parti-coloured carpet or sackcloth; Sancho saddled Rocinante, got Dapple ready, and stocked his alforjas, along with which went those of the cousin, likewise well filled; and so, commending themselves to God and bidding farewell to all, they set out, taking the road for the famous cave of Montesinos.
 
-On the way Don Quixote asked the cousin of what sort and character his pursuits, avocations, and studies were, to which he replied that he was by profession a humanist, and that his pursuits and studies were making books for the press, all of great utility and no less entertainment to the nation. One was called “The Book of Liveries,” in which he described seven hundred and three liveries, with their colours, mottoes, and ciphers, from which gentlemen of the court might pick and choose any they fancied for festivals and revels, without having to go a-begging for them from anyone, or puzzling their brains, as the saying is, to have them appropriate to their objects and purposes; “for,” said he, “I give the jealous, the rejected, the forgotten, the absent, what will suit them, and fit them without fail. I have another book, too, which I shall call ‘Metamorphoses, or the Spanish Ovid,’ one of rare and original invention, for imitating Ovid in burlesque style, I show in it who the Giralda of Seville and the Angel of the Magdalena were, what the sewer of Vecinguerra at Cordova was, what the bulls of Guisando, the Sierra Morena, the Leganitos and Lavapies fountains at Madrid, not forgetting those of the Piojo, of the Cano Dorado, and of the Priora; and all with their allegories, metaphors, and changes, so that they are amusing, interesting, and instructive, all at once. Another book I have which I call ‘The Supplement to Polydore Vergil,’ which treats of the invention of things, and is a work of great erudition and research, for I establish and elucidate elegantly some things of great importance which Polydore omitted to mention. He forgot to tell us who was the first man in the world that had a cold in his head, and who was the first to try salivation for the French disease, but I give it accurately set forth, and quote more than five-and-twenty authors in proof of it, so you may perceive I have laboured to good purpose and that the book will be of service to the whole world.”
+On the way Don Quixote asked the cousin of what sort and character his pursuits, avocations, and studies were, to which he replied that he was by profession a humanist, and that his pursuits and studies were making books for the press, all of great utility and no less entertainment to the nation. One was called “The Book of Liveries,” in which he described seven hundred and three liveries, with their colours, mottoes, and ciphers, from which gentlemen of the court might pick and choose any they fancied for festivals and revels, without having to go a-begging for them from anyone, or puzzling their brains, as the saying is, to have them appropriate to their objects and purposes; “for,” said he, “I give the jealous, the rejected, the forgotten, the absent, what will suit them, and fit them without fail. I have another book, too, which I shall call ‘Metamorphoses, or the Spanish Ovid,’ one of rare and original invention, for imitating Ovid in burlesque style, I show in it who the Giralda of Seville and the Angel of the Magdalena were, what the sewer of
+Vecinguerra at Cordova was, what the bulls of Guisando, the Sierra Morena, the Leganitos and Lavapies fountains at Madrid, not forgetting those of the Piojo, of the Cano Dorado, and of the Priora; and all with their allegories, metaphors, and changes, so that they are amusing, interesting, and instructive, all at once. Another book I have which I call ‘The Supplement to Polydore Vergil,’ which treats of the invention of things, and is a work of great erudition and research, for I establish and elucidate elegantly some things of great importance which Polydore omitted to mention. He forgot to tell us who was the first man in the world that had a cold in his head, and who was the first to try salivation for the French disease, but I give it accurately set forth, and quote more than five-and-twenty authors in proof of it, so you may perceive I have laboured to good purpose and that the book will be of service to the whole world.”
 
 Sancho, who had been very attentive to the cousin’s words, said to him, “Tell me, señor--and God give you luck in printing your books-can you tell me (for of course you know, as you know everything) who was the first man that scratched his head? For to my thinking it must have been our father Adam.”
 
@@ -2188,7 +2216,8 @@ WHEREIN IS CONTINUED THE DROLL ADVENTURE OF THE PUPPET-SHOWMAN, TOGETHER WITH OT
 All were silent, Tyrians and Trojans; I mean all who were watching the show were hanging on the lips of the interpreter of its wonders, when drums and trumpets were heard to sound inside it and cannon to go off.
 The noise was soon over, and then the boy lifted up his voice and said, “This true story which is here represented to your worships is taken word for word from the French chronicles and from the Spanish ballads that are in everybody’s mouth, and in the mouth of the boys about the streets. Its subject is the release by Señor Don Gaiferos of his wife Melisendra, when a captive in Spain at the hands of the Moors in the city of Sansuena, for so they called then what is now called Saragossa; and there you may see how Don Gaiferos is playing at the tables, just as they sing it—
 
-At tables playing Don Gaiferos sits, For Melisendra is forgotten now.
+At tables playing Don Gaiferos sits,
+For Melisendra is forgotten now.
 
 And that personage who appears there with a crown on his head and a sceptre in his hand is the Emperor Charlemagne, the supposed father of Melisendra, who, angered to see his son-in-law’s inaction and unconcern, comes in to chide him; and observe with what vehemence and energy he chides him, so that you would fancy he was going to give him half a dozen raps with his sceptre; and indeed there are authors who say he did give them, and sound ones too; and after having said a great deal to him about imperilling his honour by not effecting the release of his wife, he said, so the tale runs,
 
@@ -2200,7 +2229,8 @@ Here Don Quixote called out, “Child, child, go straight on with your story, an
 
 “I will,” said the boy, and he went on to say, “This figure that you see here on horseback, covered with a Gascon cloak, is Don Gaiferos himself, whom his wife, now avenged of the insult of the amorous Moor, and taking her stand on the balcony of the tower with a calmer and more tranquil countenance, has perceived without recognising him; and she addresses her husband, supposing him to be some traveller, and holds with him all that conversation and colloquy in the ballad that runs--
 
-If you, sir knight, to France are bound, Oh! for Gaiferos ask--
+If you, sir knight, to France are bound,
+Oh! for Gaiferos ask--
 
 which I do not repeat here because prolixity begets disgust; suffice it to observe how Don Gaiferos discovers himself, and that by her joyful gestures Melisendra shows us she has recognised him; and what is more, we now see she lowers herself from the balcony to place herself on the haunches of her good husband’s horse. But ah! unhappy lady, the edge of her petticoat has caught on one of the bars of the balcony and she is left hanging in the air, unable to reach the ground. But you see how compassionate heaven sends aid in our sorest need; Don Gaiferos advances, and without minding whether the rich petticoat is torn or not, he seizes her and by force brings her to the ground, and then with one jerk places her on the haunches of his horse, astraddle like a man, and bids her hold on tight and clasp her arms round his neck, crossing them on his breast so as not to fall, for the lady Melisendra was not used to that style of riding. You see, too, how the neighing of the horse shows his satisfaction with the gallant and beautiful burden he bears in his lord and lady. You see how they wheel round and quit the city, and in joy and gladness take the road to Paris. Go in peace, O peerless pair of true lovers! May you reach your longed-for fatherland in safety, and may fortune interpose no impediment to your prosperous journey; may the eyes of your friends and kinsmen behold you enjoying in peace and tranquillity the remaining days of your life--and that they may be as many as those of Nestor!”
 
@@ -2218,7 +2248,9 @@ Don Quixote, however, seeing such a swarm of Moors and hearing such a din, thoug
 
 The complete destruction of the show being thus accomplished, Don Quixote became a little calmer, said, “I wish I had here before me now all those who do not or will not believe how useful knights-errant are in the world; just think, if I had not been here present, what would have become of the brave Don Gaiferos and the fair Melisendra! Depend upon it, by this time those dogs would have overtaken them and inflicted some outrage upon them. So, then, long live knight-errantry beyond everything living on earth this day!”
 
-“Let it live, and welcome,” said Master Pedro at this in a feeble voice, “and let me die, for I am so unfortunate that I can say with King Don Rodrigo--
+“Let it live, and welcome,” said Master Pedro at this in a feeble voice,
+“and let me die, for I am so unfortunate that I can say with King Don
+Rodrigo--
 
 Yesterday was I lord of Spain
 To-day I’ve not a turret left
@@ -2277,7 +2309,8 @@ Cide Hamete, the chronicler of this great history, begins this chapter with thes
 
 So much for Master Pedro and his ape; and now to return to Don Quixote of La Mancha. After he had left the inn he determined to visit, first of all, the banks of the Ebro and that neighbourhood, before entering the city of Saragossa, for the ample time there was still to spare before the jousts left him enough for all. With this object in view he followed the road and travelled along it for two days, without meeting any adventure worth committing to writing until on the third day, as he was ascending a hill, he heard a great noise of drums, trumpets, and musket-shots. At first he imagined some regiment of soldiers was passing that way, and to see them he spurred Rocinante and mounted the hill. On reaching the top he saw at the foot of it over two hundred men, as it seemed to him, armed with weapons of various sorts, lances, crossbows, partisans, halberds, and pikes, and a few muskets and a great many bucklers. He descended the slope and approached the band near enough to see distinctly the flags, make out the colours and distinguish the devices they bore, especially one on a standard or ensign of white satin, on which there was painted in a very life-like style an ass like a little sard, with its head up, its mouth open and its tongue out, as if it were in the act and attitude of braying; and round it were inscribed in large characters these two lines--
 
-They did not bray in vain, Our alcaldes twain.
+They did not bray in vain,
+Our alcaldes twain.
 
 From this device Don Quixote concluded that these people must be from the braying town, and he said so to Sancho, explaining to him what was written on the standard. At the same time he observed that the man who had told them about the matter was wrong in saying that the two who brayed were regidors, for according to the lines of the standard they were alcaldes. To which Sancho replied, “Señor, there’s nothing to stick at in that, for maybe the regidors who brayed then came to be alcaldes of their town afterwards, and so they may go by both titles; moreover, it has nothing to do with the truth of the story whether the brayers were alcaldes or regidors, provided at any rate they did bray; for an alcalde is just as likely to bray as a regidor.” They perceived, in short, clearly that the town which had been twitted had turned out to do battle with some other that had jeered it more than was fair or neighbourly.
 
@@ -2285,7 +2318,8 @@ Don Quixote proceeded to join them, not a little to Sancho’s uneasiness, for h
 
 They all bade him say what he liked, for they would listen to him willingly.
 
-With this permission Don Quixote went on to say, “I, sirs, am a knight-errant whose calling is that of arms, and whose profession is to protect those who require protection, and give help to such as stand in need of it. Some days ago I became acquainted with your misfortune and the cause which impels you to take up arms again and again to revenge yourselves upon your enemies; and having many times thought over your business in my mind, I find that, according to the laws of combat, you are mistaken in holding yourselves insulted; for a private individual cannot insult an entire community; unless it be by defying it collectively as a traitor, because he cannot tell who in particular is guilty of the treason for which he defies it. Of this we have an example in Don Diego Ordonez de Lara, who defied the whole town of Zamora, because he did not know that Vellido Dolfos alone had committed the treachery of slaying his king; and therefore he defied them all, and the vengeance and the reply concerned all; though, to be sure, Señor Don Diego went rather too far, indeed very much beyond the limits of a defiance; for he had no occasion to defy the dead, or the waters, or the fishes, or those yet unborn, and all the rest of it as set forth; but let that pass, for when anger breaks out there’s no father, governor, or bridle to check the tongue. The case being, then, that no one person can insult a kingdom, province, city, state, or entire community, it is clear there is no reason for going out to avenge the defiance of such an insult, inasmuch as it is not one. A fine thing it would be if the people of the clock town were to be at loggerheads every moment with everyone who called them by that name,--or the Cazoleros, Berengeneros, Ballenatos, Jaboneros, or the bearers of all the other names and titles that are always in the mouth of the boys and common people! It would be a nice business indeed if all these illustrious cities were to take huff and revenge themselves and go about perpetually making trombones of their swords in every petty quarrel! No, no; God forbid! There are four things for which sensible men and well-ordered States ought to take up arms, draw their swords, and risk their persons, lives, and properties. The first is to defend the Catholic faith; the second, to defend one’s life, which is in accordance with natural and divine law; the third, in defence of one’s honour, family, and property; the fourth, in the service of one’s king in a just war; and if to these we choose to add a fifth (which may be included in the second), in defence of one’s country. To these five, as it were capital causes, there may be added some others that may be just and reasonable, and make it a duty to take up arms; but to take them up for trifles and things to laugh at and be amused by rather than offended, looks as though he who did so was altogether wanting in common sense. Moreover, to take an unjust revenge (and there cannot be any just one) is directly opposed to the sacred law that we acknowledge, wherein we are commanded to do good to our enemies and to love them that hate us; a command which, though it seems somewhat difficult to obey, is only so to those who have in them less of God than of the world, and more of the flesh than of the spirit; for Jesus Christ, God and true man, who never lied, and could not and cannot lie, said, as our law-giver, that his yoke was easy and his burden light; he would not, therefore, have laid any command upon us that it was impossible to obey. Thus, sirs, you are bound to keep quiet by human and divine law.”
+With this permission Don Quixote went on to say, “I, sirs, am a knight-errant whose calling is that of arms, and whose profession is to protect those who require protection, and give help to such as stand in need of it. Some days ago I became acquainted with your misfortune and the cause which impels you to take up arms again and again to revenge yourselves upon your enemies; and having many times thought over your business in my mind, I find that, according to the laws of combat, you are mistaken in holding yourselves insulted; for a private individual cannot insult an entire community; unless it be by defying it collectively as a traitor, because he cannot tell who in particular is guilty of the treason for which he defies it. Of this we have an example in Don Diego Ordonez de Lara, who defied the whole town of Zamora, because he did not know that Vellido Dolfos alone had committed the treachery of slaying his king; and therefore he defied them all, and the vengeance and the reply concerned all; though, to be sure, Señor Don Diego went rather too far, indeed very much beyond the limits of a defiance; for he had no occasion to defy the dead, or the waters, or the fishes, or those yet unborn, and all the rest of it as set forth; but let that pass, for when anger breaks out there’s no father, governor, or bridle to check the tongue. The case being, then, that no one person can insult a kingdom, province, city, state, or entire community, it is clear there is no reason for going out to avenge the defiance of such an insult, inasmuch as it is not one. A fine thing it would be if the people of the clock town were to be at loggerheads every moment with everyone who called them by that name,--or the Cazoleros, Berengeneros,
+Ballenatos, Jaboneros, or the bearers of all the other names and titles that are always in the mouth of the boys and common people! It would be a nice business indeed if all these illustrious cities were to take huff and revenge themselves and go about perpetually making trombones of their swords in every petty quarrel! No, no; God forbid! There are four things for which sensible men and well-ordered States ought to take up arms, draw their swords, and risk their persons, lives, and properties. The first is to defend the Catholic faith; the second, to defend one’s life, which is in accordance with natural and divine law; the third, in defence of one’s honour, family, and property; the fourth, in the service of one’s king in a just war; and if to these we choose to add a fifth (which may be included in the second), in defence of one’s country. To these five, as it were capital causes, there may be added some others that may be just and reasonable, and make it a duty to take up arms; but to take them up for trifles and things to laugh at and be amused by rather than offended, looks as though he who did so was altogether wanting in common sense. Moreover, to take an unjust revenge (and there cannot be any just one) is directly opposed to the sacred law that we acknowledge, wherein we are commanded to do good to our enemies and to love them that hate us; a command which, though it seems somewhat difficult to obey, is only so to those who have in them less of God than of the world, and more of the flesh than of the spirit; for Jesus Christ, God and true man, who never lied, and could not and cannot lie, said, as our law-giver, that his yoke was easy and his burden light; he would not, therefore, have laid any command upon us that it was impossible to obey. Thus, sirs, you are bound to keep quiet by human and divine law.”
 
 “The devil take me,” said Sancho to himself at this, “but this master of mine is a theologian; or, if not, faith, he’s as like one as one egg is like another.”
 
@@ -2605,7 +2639,8 @@ Don Quixote sighed on hearing the duchess’s request, and said, “If I could p
 
 “There is a good deal to be said on that point,” said Don Quixote; “God knows whether there be any Dulcinea or not in the world, or whether she is imaginary or not imaginary; these are things the proof of which must not be pushed to extreme lengths. I have not begotten nor given birth to my lady, though I behold her as she needs must be, a lady who contains in herself all the qualities to make her famous throughout the world, beautiful without blemish, dignified without haughtiness, tender and yet modest, gracious from courtesy and courteous from good breeding, and lastly, of exalted lineage, because beauty shines forth and excels with a higher degree of perfection upon good blood than in the fair of lowly birth.”
 
-“That is true,” said the duke; “but Señor Don Quixote will give me leave to say what I am constrained to say by the story of his exploits that I have read, from which it is to be inferred that, granting there is a Dulcinea in El Toboso, or out of it, and that she is in the highest degree beautiful as you have described her to us, as regards the loftiness of her lineage she is not on a par with the Orianas, Alastrajareas, Madasimas, or others of that sort, with whom, as you well know, the histories abound.”
+“That is true,” said the duke; “but Señor Don Quixote will give me leave to say what I am constrained to say by the story of his exploits that I have read, from which it is to be inferred that, granting there is a Dulcinea in El Toboso, or out of it, and that she is in the highest degree beautiful as you have described her to us, as regards the loftiness of her lineage she is not on a par with the Orianas,
+Alastrajareas, Madasimas, or others of that sort, with whom, as you well know, the histories abound.”
 
 “To that I may reply,” said Don Quixote, “that Dulcinea is the daughter of her own works, and that virtues rectify blood, and that lowly virtue is more to be regarded and esteemed than exalted vice. Dulcinea, besides, has that within her that may raise her to be a crowned and sceptred queen; for the merit of a fair and virtuous woman is capable of performing greater miracles; and virtually, though not formally, she has in herself higher fortunes.”
 
@@ -2650,7 +2685,8 @@ The duchess begged him to tell her about the enchantment or deception, so Sancho
 
 “To be sure they don’t lie!” exclaimed Dona Rodriguez, the duenna, who was one of the listeners. “Why, there’s a ballad that says they put King Rodrigo alive into a tomb full of toads, and adders, and lizards, and that two days afterwards the king, in a plaintive, feeble voice, cried out from within the tomb--
 
-They gnaw me now, they gnaw me now, There where I most did sin.
+They gnaw me now, they gnaw me now,
+There where I most did sin.
 
 And according to that the gentleman has good reason to say he would rather be a labouring man than a king, if vermin are to eat him.”
 
@@ -4593,7 +4629,8 @@ Seeing this Sancho got up, and grappling with his master he gripped him with all
 
 “I neither put down king, nor set up king,” said Sancho; “I only stand up for myself who am my own lord; if your worship promises me to be quiet, and not to offer to whip me now, I’ll let you go free and unhindered; if not--
 
-Traitor and Dona Sancha’s foe, Thou diest on the spot.”
+Traitor and Dona Sancha’s foe,
+Thou diest on the spot.”
  Don Quixote gave his promise, and swore by the life of his thoughts not to touch so much as a hair of his garments, and to leave him entirely free and to his own discretion to whip himself whenever he pleased.
 
 Sancho rose and removed some distance from the spot, but as he was about to place himself leaning against another tree he felt something touch his head, and putting up his hands encountered somebody’s two feet with shoes and stockings on them. He trembled with fear and made for another tree, where the very same thing happened to him, and he fell a-shouting, calling upon Don Quixote to come and protect him. Don Quixote did so, and asked him what had happened to him, and what he was afraid of. Sancho replied that all the trees were full of men’s feet and legs. Don Quixote felt them, and guessed at once what it was, and said to Sancho, “Thou hast nothing to be afraid of, for these feet and legs that thou feelest but canst not see belong no doubt to some outlaws and freebooters that have been hanged on these trees; for the authorities in these parts are wont to hang them up by twenties and thirties when they catch them; whereby I conjecture that I must be near Barcelona;” and it was, in fact, as he supposed; with the first light they looked up and saw that the fruit hanging on those trees were freebooters’ bodies.
@@ -4964,7 +5001,8 @@ Forward then, Sancho my friend, let us go to keep the year of the novitiate in o
 
 “Thou sayest well, Sancho,” said Don Quixote; “let my armour be hung up for a trophy, and under it or round it we will carve on the trees what was inscribed on the trophy of Roland’s armour--
 
-These let none move Who dareth not his might with Roland prove.”
+These let none move
+Who dareth not his might with Roland prove.”
 
 “That’s the very thing,” said Sancho; “and if it was not that we should feel the want of Rocinante on the road, it would be as well to leave him hung up too.”
 
@@ -5122,7 +5160,8 @@ Returns to life, and in this magic court
     The dames in sables come to grace the scene,
 And while her matrons all in seemly sort
     My lady robes in baize and bombazine,
-Her beauty and her sorrows will I sing With defter quill than touched the Thracian string.
+Her beauty and her sorrows will I sing
+With defter quill than touched the Thracian string.
 
 But not in life alone, methinks, to me
     Belongs the office; Lady, when my tongue
@@ -5130,7 +5169,8 @@ Is cold in death, believe me, unto thee
     My voice shall raise its tributary song.
 My soul, from this strait prison-house set free,
     As o’er the Stygian lake it floats along,
-Thy praises singing still shall hold its way, And make the waters of oblivion stay.
+Thy praises singing still shall hold its way,
+And make the waters of oblivion stay.
 
 At this point one of the two that looked like kings exclaimed, “Enough, enough, divine singer! It would be an endless task to put before us now the death and the charms of the peerless Altisidora, not dead as the ignorant world imagines, but living in the voice of fame and in the penance which Sancho Panza, here present, has to undergo to restore her to the long-lost light. Do thou, therefore, O Rhadamanthus, who sittest in judgment with me in the murky caverns of Dis, as thou knowest all that the inscrutable fates have decreed touching the resuscitation of this damsel, announce and declare it at once, that the happiness we look forward to from her restoration be no longer deferred.”
 

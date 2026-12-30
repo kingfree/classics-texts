@@ -23,9 +23,12 @@ MAULANA MUHAMMAD AU. M.A., LLB.
 
 AUTHOR OF
 
-Translation of tiu Holy Qnran wtth Cofnnten* tarv and Text Urdu Translation and Commentary, Muhammad ttis Prophet, Islam^the Rthgion of Humanity, The Rehgton of tslam^ Harly Caliphate, The Ahmadtyya Mofoemsnt,
+Translation of tiu Holy Qnran wtth Cofnnten* tarv and Text Urdu Translation and Commentary,
+Muhammad ttis Prophet, Islam^the Rthgion of Humanity, The Rehgton of tslam^ Harly
+Caliphate, The Ahmadtyya Mofoemsnt,
 
-The Bahi Religion, The New World Order, Etc Etc
+The Bahi Religion, The New
+World Order, Etc Etc
 
 THE AHMADIYYA ANJUMAN ISHAAT-WSLAM
 
@@ -36,11 +39,14 @@ Printed by Mina Muhanunad Sadiq at the Rtpon Printing Press, Bull Road, Lahore a
 PREFACE
 
 I T is now about forty>five years since, havin| finiiibtif
-my studies in Arts and Law, I was eaiisted, at sIAniIi the age of 25, as a soldier for the literary satviee <il IslSm, by the great Muslim reformer of this age, ^aj^ rat MirzS GhulSm Ahmad of QfdiBn, the Founder of the Ahmadiyya Movement Thank God that duciiig diis period He has granted me to contribute to TsUIttie
+my studies in Arts and Law, I was eaiisted, at sIAniIi the age of 25, as a soldier for the literary satviee <il
+IslSm, by the great Muslim reformer of this age, ^aj^ rat MirzS GhulSm Ahmad of QfdiBn, the Founder of the Ahmadiyya Movement Thank God that duciiig diis period He has granted me to contribute to TsUIttie
 religious literature more than six thousand pageki|i
-English and ten thousand pages in Urdn, in spite of other multifarious dudes, first as Secretary of the $ddr Anjuman Ahmadiyya at Qidiin, and then as Presi^nt of the Ahmadi 3 r 3 ra Anjuman Isb3‘et Islim, Lahore. I am thankful to God again that He has vouchsafed me at this advanced age to do yet another service to the literary cause of Islam.
+English and ten thousand pages in Urdn, in spite of other multifarious dudes, first as Secretary of the $ddr
+Anjuman Ahmadiyya at Qidiin, and then as Presi^nt of the Ahmadi 3 r 3 ra Anjuman Isb3‘et Islim, Lahore. I am thankful to God again that He has vouchsafed me at this advanced age to do yet another service to the literary cause of Islam.
 
-The present work was undertaken to fulfil, primarily, the need of English converts to Islam, but it is really a work the need of which is felt throughout the English-speaking Muslim world. It is a faithful picture of the culture of Islam at its source, free from foreign influence and independent of later growth. It shows udiat
+The present work was undertaken to fulfil, primarily, the need of English converts to Islam, but it is really a work the need of which is felt throughout the
+English-speaking Muslim world. It is a faithful picture of the culture of Islam at its source, free from foreign influence and independent of later growth. It shows udiat
 the Holy Prophet Mubammad, peace and blessm|s of
 Allah be on him, said and did, and what lives hiS csota* {Anions led. This is technically known as the Sumta (lit, a manner of acting or a moda of life) of the Huly "Ptd* phet, and is papularly known as (lit, a MldHl),
 
@@ -48,10 +54,15 @@ beinga laaM of what he said, did or app r ove d «
 
 iv A Manual of Hadt^h
 
-^adith literature is vast, there being several collections, the most important of which are known as the Sihah Sitta or the Six Reliable Works. Among these the Bufe&ari, (more fully, the JdmV of Muhammad Isma‘ll al-Bukhari ). undoubtedly holds the first place.
-It is not only the first comprehensive collection of Hadith but also the most authentic one. As a recent European writer rightly observes,. Bu^arl undertook a research into the then prevalent Hadith “with all the painstaking accuracy of a modern writer.” In addition to this, in his fiqaha, or acumen, Bukhari surpasses all other collectors of Hadith.
+^adith literature is vast, there being several collections, the most important of which are known as the
+Sihah Sitta or the Six Reliable Works. Among these the Bufe&ari, (more fully, the JdmV of Muhammad
+Isma‘ll al-Bukhari ). undoubtedly holds the first place.
+It is not only the first comprehensive collection of
+Hadith but also the most authentic one. As a recent
+European writer rightly observes,. Bu^arl undertook a research into the then prevalent Hadith “with all the painstaking accuracy of a modern writer.” In addition to this, in his fiqaha, or acumen, Bukhari surpasses all other collectors of Hadith.
 
-A translation of the Sahih Bukhari was undertaken about eight years ago by Mr. Muhammad Asad, an Austrian convert to Islam ; hut at first, owing perhaps to the lack of means*as compared with the difficulties of the undertaking and, later, to his internment owing to the war, only a fractional part of the - work has been published. Even if completed, the work, at a price of about Rs. 120, could decorate only the shelves of big libraries and would not be accessible to the man in the street. But really the Bukhari is every Muslim’s need, and it is this need that I have tried to fulfil by publishing the present work.
+A translation of the Sahih Bukhari was undertaken about eight years ago by Mr. Muhammad Asad, an
+Austrian convert to Islam ; hut at first, owing perhaps to the lack of means*as compared with the difficulties of the undertaking and, later, to his internment owing to the war, only a fractional part of the - work has been published. Even if completed, the work, at a price of about Rs. 120, could decorate only the shelves of big libraries and would not be accessible to the man in the street. But really the Bukhari is every Muslim’s need, and it is this need that I have tried to fulfil by publishing the present work.
 
 In A Manual of Hadith I have tried to give a compendium of the Sahih Bukhari, so far as subjects relating to the practical side of a Muslim’s life are concerned. I have not touched the historical or prophetical portions of this great work, as I considered this beyond the scope of a handy treatise. In the arrangement of chapters too, I have mainly followed Bukhgrl. But as my object was to make this short treatise complete so
 
@@ -59,21 +70,27 @@ Preface
 
 V
 
-far as the requirements of an ordinary Muslim are concerned, I have freely drawn upon other collections of ^adl^, particularly that well-known work called the Misf^at, rendered into English by Matthews about the year 1870.
+far as the requirements of an ordinary Muslim are concerned, I have freely drawn upon other collections of ^adl^, particularly that well-known work called the
+Misf^at, rendered into English by Matthews about the year 1870.
 
 I have been compelled, owing to th,'? shortage of paper du«s to war conditions, to omit many of the de - tails which 1 originally intended to include in this work. As a matter of fact, I had to cut about a third of the manuscript when 1 found that sufficient paper could not be had in the market, and the work has suffered on that account. In its present form it contains 690 hadith, out of which 513 or about three fourths have been taken from the Bukhari.
 
-I may further draw the reader’s attention to two special features of this work. In the first place, every chapter of this work commences with verses of the Holy Qur’an dealing with the particular subject of that chapter. In this again I have followed Bukhari, who heads the more important of his chapters with a text from the Holy Qur’an, and thus shows that Hadith is only an explanation of the Holy Qur an and a secondary source of the teachings of Islam. In fact, a manual of the Holy Qur’an is an even greater need than this book, and I have long cherished the idea of supplying this desideratum, though I do not know if I shall be spared for its fulfilment.
+I may further draw the reader’s attention to two special features of this work. In the first place, every chapter of this work commences with verses of the
+Holy Qur’an dealing with the particular subject of that chapter. In this again I have followed Bukhari, who heads the more important of his chapters with a text from the Holy Qur’an, and thus shows that Hadith is only an explanation of the Holy Qur an and a secondary source of the teachings of Islam. In fact, a manual of the Holy Qur’an is an even greater need than this book, and I have long cherished the idea of supplying this desideratum, though I do not know if I shall be spared for its fulfilment.
 
-The second feature of this book, which is quite a iK)velty so far as Hadith literature is concerned, is a brief head-note, following the quotations from the Holy Qur’Sn, in which is given a brief summary of the teachings of the Holy Qur an and ^adith on that sub-
+The second feature of this book, which is quite a iK)velty so far as Hadith literature is concerned, is a brief head-note, following the quotations from the Holy
+Qur’Sn, in which is given a brief summary of the teachings of the Holy Qur an and ^adith on that sub-
 
 vi A Manual of Hadith
 
-ject. This head-note will be found useful as it contains a summary of every hadl^ given in the chapter, and thus enables the reader to lay his finger on the exact point which is of particular interest to him. By referring to this head-note, he will be able to find the Holy Prophet's guidance on a particular point without going through the whole chapter. I have thus tried my best to facilitate the task of the reader, who in these days of pre-occupation with subjects of material interest cannot devote much time to what pertains to his higher moral interests.
+ject. This head-note will be found useful as it contains a summary of every hadl^ given in the chapter, and thus enables the reader to lay his finger on the exact point which is of particular interest to him. By referring to this head-note, he will be able to find the Holy
+Prophet's guidance on a particular point without going through the whole chapter. I have thus tried my best to facilitate the task of the reader, who in these days of pre-occupation with subjects of material interest cannot devote much time to what pertains to his higher moral interests.
 
-As an introduction to this work, 1 would recommend to the reader to go through the chapter on “Sunna or Hadith”, in my book The Religion of Islam.
+As an introduction to this work, 1 would recommend to the reader to go through the chapter on “Sunna or
+Hadith”, in my book The Religion of Islam.
 
-In conclusion, I must give expression to my thanks to Mr. F. W. Bustin, Editor oi The Civil and Military Gazette, Lahore, for having gone through the manuscript, and to Malak Sher Muhammad Khan, B.A. for having gone through a part of the proofs.
+In conclusion, I must give expression to my thanks to Mr. F. W. Bustin, Editor oi The Civil and Military
+Gazette, Lahore, for having gone through the manuscript, and to Malak Sher Muhammad Khan, B.A. for having gone through a part of the proofs.
 
 MUHAMMAD ‘ALL
 
@@ -83,7 +100,9 @@ All references given without an indication of the name are to the Holy Quran, th
 
 Words uttered by the Holy Prophet are throughout given within inverted commas.
 
-In the references to I^aditb collections, the first number represents the number of the book and the second the number of the chapter, except in the case of the Musnad of A^mad ibn Ijbnbal where the first figure stands for the volume and the Second for the page. In all references to the Mtshkdt, the name of the collection from which the MishkSt has taken the particular ^adltb is also indicated.
+In the references to I^aditb collections, the first number represents the number of the book and the second the number of the chapter, except in the case of the Musnad of A^mad ibn
+Ijbnbal where the first figure stands for the volume and the
+Second for the page. In all references to the Mtshkdt, the name of the collection from which the MishkSt has taken the particular ^adltb is also indicated.
 
 AD stands for Abu DSwQd
 
@@ -143,7 +162,8 @@ Nihaya
 
 Nasi'I
 
-Mufradit of Righib Tirmidh!
+Mufradit of Righib
+Tirmidh!
 
 verse Cof the Holy Qur’fin)
 
@@ -442,7 +462,8 @@ How Revelation came to the Prophet
 
 3
 
-he intends ; so whoever flies from his home” for the sake of AllSh and His Messenger, his flight is acceptable to AllSh and His Messenger, and whoever flies from his home for the sake of worldly gain which he aims to attain or a woman whom he wants to marry, his flight shall be accounted for that for which he thes.”
+he intends ; so whoever flies from his home” for the sake of AllSh and His Messenger, his flight is acceptable to
+AllSh and His Messenger, and whoever flies from his home for the sake of worldly gain which he aims to attain or a woman whom he wants to marry, his flight shall be accounted for that for which he thes.”
 (B. 83 :23,1 : 1).
 
 Ui ,JU' y
@@ -516,8 +537,10 @@ Haw Revelation came to the Prophet
 
 5
 
-(Gabtjel) came to him and said. Read. He (the Prophet) said, “I said I am not one who can read."
-And he continuedf: "Then he (the ange]) took hold of me and he pressed me so hard that I could not bear it any more, and then he let me go and said. Read. I said, I am not one who cah read.
+(Gabtjel) came to him and said. Read. He (the
+Prophet) said, “I said I am not one who can read."
+And he continuedf: "Then he (the ange]) took hold of me and he pressed me so hard that I could not bear it any more, and then he let me go and said. Read. I said,
+I am not one who cah read.
 Then he took hold me and pressed me a second time so hard that I could not bear it any more, then he let me go again and said. Read. I said, I am not one who can read."
 (The Prophet) continued:
 “Then he took hold of me and pressed me hard for a third time, then he let me go and said, 'Read in the name of thy Lord Who
@@ -553,7 +576,8 @@ According to a report of Ibn *Abbls. the Holy Prophet had then attained the age 
 
 A Manual of Hadith
 
-created — He created man from a clot — Read and thy Lord is most Honourable.'
+created — He created man from a clot — Read and thy
+Lord is most Honourable.'
 
 The Messenger of Alllh, peace and blessings of Allih be on him, returned with this (message) while his heart trembled and he entered upon Khadiia. daughter of Khuwailid. and said, Wrap me up, wrap me up," and they wrapped him up until the awe left him."
 Then he said to Khadija. while he related to her what had happened, “I fear for myself." “ Khadiia said.
@@ -603,7 +627,9 @@ How Revelation came to the Prophet
 
 and honourest the guest and helpest in real distress.
 
-Then Khadlia went with him until she brought him to Waraqa ibn Naufal ibn Asad ibn ‘Abd al-UzzS, Khadlja’s uncle’s son, and he was a man who had become a Christian in the time of Ignorance,” and he used to write the Hebrew script, and he wrote from the Gospel in Hebrew what it pleased All3h that he should write and he was a very old man who had turned blind. Khadlia said to him, O uncle’s son !
+Then Khadlia went with him until she brought him to Waraqa ibn Naufal ibn
+Asad ibn ‘Abd al-UzzS,
+Khadlja’s uncle’s son, and he was a man who had become a Christian in the time of Ignorance,” and he used to write the Hebrew script, and he wrote from the Gospel in Hebrew what it pleased All3h that he should write and he was a very old man who had turned blind. Khadlia said to him, O uncle’s son !
 
 ^ ^ t
 
@@ -632,11 +658,16 @@ a
 A Manual of Hadi^
 
 Listen to thy brother’s son. Waraqa said to him.
-My brother’s son! What hast thou seen ? So the Messenger of AllSh, peace and blessings of AllSh be on him, related to him whaf he had seen. Waraqa said to him, This is the angel Gabriel whom Allah sent down upon Moses ; would that I were a young man at this time — would that I were alive when thy people would expel thee. The Messenger of Allah, peace and blessings of Allah be on him, said, Would they expel me ? " He said. Yes ; never has a man appeared with the like of what thou hast brought but he has been held in enmity, and if thy time finds me (alive) I shall help thee with the fullest help. After that
+My brother’s son! What hast thou seen ? So the
+Messenger of AllSh, peace and blessings of AllSh be on him, related to him whaf he had seen. Waraqa said to him, This is the angel
+Gabriel whom Allah sent down upon Moses ; would that I were a young man at this time — would that I were alive when thy people would expel thee. The
+Messenger of Allah, peace and blessings of Allah be on him, said, Would they expel me ? " He said. Yes ; never has a man appeared with the like of what thou hast brought but he has been held in enmity, and if thy time finds me (alive)
+I shall help thee with the fullest help. After that
 
 j 4J JUi
 
-il u ^1 '1 1 JuU (J\j\a f»- 4^1 J i
+il u ^1 '1 1
+JuU (J\j\a f»- 4^1 J i
 
 A 0 ^ ^00 » S? ^000>00^ ^
 
@@ -674,11 +705,13 @@ How Revelation came to the Prophet
 
 9
 
-Waraqa did not delay (long) that he died, and the revelation broke off temporarily.** (B. 1:1.)
+Waraqa did not delay
+(long) that he died, and the revelation broke off temporarily.** (B. 1:1.)
 
 3 JSbir said, speaking of the teifiporary break in the revelation, (The Holy Prophet) said in his narrative :
 
-“Whilst I was walking along, I heard a voice from heaven and I raised up my eyes, and lo! the Angel that had appeared to me in Hiri’ was sitting on a throne between heaven and earth and I was struck with awe on account of him and returned (home) and said.
+“Whilst I was walking along, I heard a voice from heaven and I raised up my eyes, and lo! the Angel that had appeared to me in
+Hiri’ was sitting on a throne between heaven and earth and I was struck with awe on account of him and returned (home) and said.
 Wrap me up, wrap me up ;
 
 lit 4^jk>> j Jl^ ^
@@ -710,7 +743,8 @@ however, added that it was the very angel that had come to Moses, and this was p
 A Manual of Hadi^
 
 theh Allsh sent down : ‘ O thou who art clothed !
-Arise and warn, And thy Lord do magnify. And thy garments do purify. And uncleanness do shun “
+Arise and warn, And thy
+Lord do magnify. And thy garments do purify. And uncleanness do shun “
 
 Then revelation became copious and came in succession « (B. 1 : 1.)
 
@@ -728,7 +762,8 @@ peace aud b^OBHintSB ncp/^ PYPrt*
 
 of Allali be on him, USeU UO CXCrt
 
-himself hard in receiving Divine revelation and would ' on this account move his
+himself hard in receiving
+Divine revelation and would ' on this account move his
 
 J® J'V (>.' u^-i
 
@@ -756,8 +791,10 @@ lips, so AllSh sent down :
 
 So after this when
 
-Gabriel came to him the Messenger of Allah, KKn”.'’
-IlnMim,'* would listen, and when Gabriel departed, the
+Gabriel came to him the
+Messenger of Allah, KKn”.'’
+IlnMim,'* would listen, and
+when Gabriel departed, the
 
 Prnnhpf |ieac<* aivl hIoHsiii«8
 rropnec, of Allah Im* on
@@ -802,7 +839,8 @@ poaoo and bleosingi •
 
 of Allah be on hlm« •
 
-' Sometimes it comes to me like the ringing of a bell and that is the hardest on me, then he departs from me and I retain in memory from him what he says; and sometimes the Angel comes to me in the likeness of a man and I fetain in memory what he says " “
+' Sometimes it comes to me like the ringing of a bell and that is the hardest on me, then he departs from me and I retain in memory from him what he says; and sometimes the
+Angel comes to me in the likeness of a man and I fetain in memory what he says " “
 
 ,^1 ^ » j \
 
@@ -846,7 +884,8 @@ AllSh sent down revelation on His Messenger, peftoe and bloMlotfi onrl hie I’h
 
 of Allah IM* on him. “IS Cnign
 
-was upon my thigh and it began to make its weight (felt to me so much so that I feared that my thigh might be crushed.
+was upon my thigh and it began to make its weight
+(felt to me so much so that I feared that my thigh might be crushed.
 
 (B. 8 : 12.)
 
@@ -865,7 +904,8 @@ A Manual of Hadith
 
 7 $afwSn ibn Ya'lS reported that
 
-Ya'l3 said to ‘Umar, Show me the Prophet,
+Ya'l3 said to ‘Umar,
+Show me the Prophet,
 
 peace and bleHHlnffs
 
@@ -874,7 +914,8 @@ of Allah be on him, Wneil ICVeia-
 tion is sent down to him.
 So when the Prophet, SJS®* was in Ji‘r5na” and with him a number of his companions revela-
 
-tion came to him. Thereupon ‘Umar made a sign to Ya‘lS; so Ya‘l§ came and over the Messenger of
+tion came to him. Thereupon ‘Umar made a sign to
+Ya‘lS; so Ya‘l§ came and over the Messenger of
 
 AllsVi peace and blesHinRB o
 
@@ -888,7 +929,8 @@ of Allah be on him, WdS rCU auU HC
 
 was snoring then that condition departed from him. (B. 25 : 17.)
 
-8 ‘Ubada ibn al-§3n)it said, Thp PrnnViPt- Poftoe and bles-
+8 ‘Ubada ibn al-§3n)it said,
+Thp PrnnViPt- Poftoe and bles-
 
 1 ne rropnet, Bings of Aiiah felt, when the revelation was sent down upon
 
@@ -1069,13 +1111,16 @@ IrriSn and IstSm
 
 (‘A'isha) said. She is such and such a one : and began to speak (highly) of her prayers. He said:
 
-“Enough; only that is binding on you which you are able to do; by Allah, Allah does not get tired but you get tired, and the condition dearest to Him is that in which the person perseveres.* ( B. 2:31.)
+“Enough; only that is binding on you which you are able to do; by Allah,
+Allah does not get tired but you get tired, and the condition dearest to Him is that in which the person perseveres.* ( B. 2:31.)
 
 3 ‘Abd AllSh ibn 'Amr reported,
 
 The Messenger of Allah,
 
-/.fTu.trhe'olTuto: said to me, '• O ‘Abd Allah ! Am I not told that thou fastest in the day time and standest up in devotion during the night?” 1 said. Yes, O Messenger of Allah. He said:
+/.fTu.trhe'olTuto: said to me,
+'• O ‘Abd Allah ! Am I not told that thou fastest in the day time and standest up in devotion during the night?” 1 said. Yes, O
+Messenger of Allah. He said:
 
 “ Do not do so ; keep fast and break it and stand up in devotion (in the night)
 
@@ -1109,7 +1154,8 @@ Jj— y' 3 ^ '
 
 A Manual of Hadiih
 
-and have sleep, for thy body has a right over thee, and thine eye has a right over thee, and thy wife has a right over thee, and the person who pays thee a visit has a right over thee.” ® (B. 30:55.)
+and have sleep, for thy body has a right over thee, and thine eye has a right over thee, and thy wife has a right over thee, and the person who pays thee a visit has a right over thee.” ®
+(B. 30:55.)
 
 ^ ^ ^
 
@@ -1155,7 +1201,8 @@ ImSn and IslSm
 
 21
 
-herdsman who grazes his cattle on the borders of a reserve — he is likely to enter it. Know that every king has a reserve ' (and) know that the reserve of Allah in His land is what He has forbidden. Know that in the body there is a bit of flesh ; when it is sound the whole body is sound and when it is corrupt the whole body is corrupt.
+herdsman who grazes his cattle on the borders of a reserve — he is likely to enter it. Know that every king has a reserve ' (and) know that the reserve of
+Allah in His land is what He has forbidden. Know that in the body there is a bit of flesh ; when it is sound the whole body is sound and when it is corrupt the whole body is corrupt.
 Know, it is the heart.”*
 
 (B. 2 : 38.)
@@ -1176,7 +1223,8 @@ yO
 
 Thp PrnnViof Po*^ce and blegs-
 
-ine rropner, ingsof AUah be was one day sitting outside among the people when a man came to him and asked, What is faith (Iraan) ? He said :
+ine rropner, ingsof AUah be was one day sitting outside among the people when a man came to him and asked, What is faith
+(Iraan) ? He said :
 
 ' 3 ^ ju (j)
 
@@ -1192,16 +1240,22 @@ ine rropner, ingsof AUah be was one day sitting outside among the people when a 
 
 A Manual of Hadi^
 
-“Faith is that thou believe in AllSh and His angels and in meeting with Him and (in) His messengers and that thou believe in being raised to life (after death)
+“Faith is that thou believe in AllSh and His angels and in meeting with
+Him and (in) His messengers and that thou believe in being raised to life (after death)
 
 He asked, What is Islam ?
 (The Prophet) said :
 
-“ Islim is that thou shalt worship Allih and not associate aught with Him and (that) thou keep up prayer and pay the zak3t as ordained and fast in Ramadz3n.“
+“ Islim is that thou shalt worship Allih and not associate aught with Him and (that) thou keep up prayer and pay the zak3t as ordained and fast in
+Ramadz3n.“
 
-He asked. What is ihsan (goodness)? (The Prophet) said :
+He asked. What is ihsan
+(goodness)? (The Prophet) said :
 
-" That thou worship All3h as if thou seest Him ; for if thou dost not see Him, surely He sees thee.”*
+" That thou worship
+All3h as if thou seest Him ;
+for if thou dost not see
+Him, surely He sees thee.”*
 
 (B. 2 : 36.)
 
@@ -1235,7 +1289,10 @@ The Messenger of Allsh,
 
 pMoe uid bleraingi J . of Allah be on him, SalQ •
 
-"Islim is built on five (things), the bearing of witness that there is no god but Allsh and that Muhammad is the Messenger of Allsh and the keeping up of prayer and the payment of zakst and the pilgrimage and fasting in RamadzSn.”®
+"Islim is built on five
+(things), the bearing of witness that there is no god but Allsh and that
+Muhammad is the Messenger of Allsh and the keeping up of prayer and the payment of zakst and the pilgrimage and fasting in
+RamadzSn.”®
 
 (B. 2 : 1.)
 
@@ -1271,7 +1328,9 @@ The Messenger of Allah,
 peace and bleailngi eoi/^ • of Allah be on him, 5alU .
 
 “Iman (faith) has over seventy, or over sixty, branches; the most excellent of these is the saying.
-There is no god but Allah, and the lowest of them is the removal from the way of that which is harmful ; and modesty (haycC) is a branch of faith.’” (M. 1:58.)
+There is no god but
+Allah, and the lowest of them is the removal from the way of that which is harmful ; and modesty
+(haycC) is a branch of faith.’” (M. 1:58.)
 
 Ji; J15 Jl JP-V
 
@@ -1336,7 +1395,8 @@ peace and bleBHlDKH 14^ •
 
 of Allah be on lihii; SalQ .
 
-“There are three qualities, in whomsoever they are met with he has tasted the sweetness of faith— that Allah and His Messen/jer are dearer to him than anything besides them, that he loves a man and does not love him but for the sake of Allah, and that it is loathsome to him that he may go back into unbelief as it is loathsome to him that he may be thrown into the fire.”
+“There are three qualities, in whomsoever they are met with he has tasted the sweetness of faith— that
+Allah and His Messen/jer are dearer to him than anything besides them, that he loves a man and does not love him but for the sake of Allah, and that it is loathsome to him that he may go back into unbelief as it is loathsome to him that he may be thrown into the fire.”
 
 (B. 2 : 8.)
 
@@ -1389,13 +1449,15 @@ forsakes what Allah has forbidden.”'* (B 2 : 3.)
 
 4 *
 
-‘Abd Allah reported that The Prophet.
+‘Abd Allah reported that
+The Prophet.
 
 of AIIaIi bo" •
 
 on him, aaiu .
 
-“To abuse a Muslim is 'transgression and to fight him is unbelief.”
+“To abuse a Muslim is
+'transgression and to fight him is unbelief.”
 
 (B. 2 ; 35.)
 
@@ -1486,7 +1548,8 @@ The Messenger of
 
 AllsVi peikce and bletetngs coi^ • of Allah be on him. •
 
-*’ Whoever offers prayers as we do and turns his face to our Qibla and eats the animat slaughtered by us, he is a Muslim for whom is the covenant of AllSh and the covenant of the Messenger of AllSh ; so do not violate AllSh's covehant.”“ (B.8:28.)
+*’ Whoever offers prayers as we do and turns his face to our Qibla and eats the animat slaughtered by us, he is a Muslim for whom is the covenant of AllSh and the covenant of the
+Messenger of AllSh ; so do not violate AllSh's covehant.”“ (B.8:28.)
 
 JL> jLa 1 ^ a
 
@@ -1532,7 +1595,8 @@ peaoe and blesBioga coir^ •
 
 A Manual of Hadi^
 
-bears witness with sincerity of heart that there is no god but Allsh and that Muhammad is the Messenger of Allah but AllSh has
+bears witness with sincerity of heart that there is no god but Allsh and that
+Muhammad is the Messenger of Allah but AllSh has
 
 forbidden his going to fire."
 
@@ -1540,7 +1604,8 @@ forbidden his going to fire."
 
 ^ s
 
-^ ^ ^ ^ ^ 10 ^ \ 0 01 J 4J1 ^
+^ ^ ^ ^ ^ 10 ^ \ 0
+01 J 4J1 ^
 
 ^ » 10 ^ ^ ^ ^
 
@@ -1555,12 +1620,14 @@ AllaVi |)«ac 6 and hleRBin^fl coi/4 •
 
 niJdn, of Allah be on him, SaiQ .
 
-" Whoever dies while he knows that there is no god but Allah enters paradise”,’® (M-Msh. 1.)
+" Whoever dies while he knows that there is no god but Allah enters paradise”,’®
+(M-Msh. 1.)
 
 * 10 “ Religion is faithful-
 J-O ness to AllSh and
 
-His Messenger and to the leaders of Muslims and Muslims in general." ”
+His Messenger and to the leaders of Muslims and
+Muslims in general." ”
 
 (B. 2 : 42.)
 
@@ -1609,9 +1676,12 @@ Sirst quotation given above. These versos not onlv my stress on both reading and
 
 A Manual of Hadiih
 
-1 ‘Abd All&h ibn Mas'fld said, The Prophet. JSSTWiiS said :
+1 ‘Abd All&h ibn Mas'fld said,
+The Prophet. JSSTWiiS said :
 
-“ There shall be no envy but (emulate) two ' : the person whom All3h has given wealth and the power to spend it in the service of truth &nd the person whom AllSh has granted knowledge’* of things and he judges by it and teaches it (to others)."* (B. 3:15.)
+“ There shall be no envy but (emulate) two ' : the person whom All3h has given wealth and the power to spend it in the service of truth &nd the person whom
+AllSh has granted knowledge’* of things and he judges by it and teaches it
+(to others)."* (B. 3:15.)
 
 ^JsJLj Vt* al'l
 
@@ -1695,7 +1765,8 @@ and gives )ier the best education, then sets her free and marries her, he has a 
 
 4ji
 
-5 Aba Sa‘ld Khudri said, The women said to the
+5 Aba Sa‘ld Khudri said,
+The women said to the
 
 PrnnViPf- peace and blenginiiM TJiP rropnec, of Aiiah be on him. ^ ne
 
@@ -1709,7 +1780,8 @@ iJ •
 
 P ^00 ^4^^ 00 > • K*
 
-6 Aba Huraira reported that The Khuza'a murdered
+6 Aba Huraira reported that
+The Khuza'a murdered
 
 ' 0 \ Ji
 
@@ -1746,7 +1818,8 @@ and delivered an address
 
 And there came
 
-a man from among the , people of Yaman and said. Jli/’j jj^ -^Jl uT Write It down for me, () , * ir ^
+a man from among the , people of Yaman and said. Jli/’j jj^ -^Jl uT
+Write It down for me, () , * ir ^
 
 Messenger of Allah ! So ^ ^ ^ ^ ^ ^ ,
 
@@ -1780,7 +1853,8 @@ Ob U 4:^ bjb-
 
 36 A Manual of Hadi^
 
-.‘Abd AllSh ibn *Amr used Tl> ft." V “to write while I did not ^ ^
+.‘Abd AllSh ibn *Amr used Tl> ft." V
+“to write while I did not ^ ^
 
 (B.3:39.)
 
@@ -1970,7 +2044,8 @@ rMidn. .f \iiAi, u, ,<ri him.
 
 of
 
-^"Of the signs of the iiour IS that knowledge >nall be taken away and Ignorance shall reign supreme." ** (B, 3 : 21.)
+^"Of the signs of the iiour IS that knowledge >nall be taken away and
+Ignorance shall reign supreme." ** (B, 3 : 21.)
 
 dJb^i ^ iJm}) ^ y
 
@@ -2091,7 +2166,8 @@ The Messenger of Allah,
 
 peace and blesHingB eoi/4 • of Allah bo on him, Said .
 
-“ Prayer is not accepted without purification, nor (is) charity (accepted) out of what is acquired by unlawful means.” *
+“ Prayer is not accepted without purification, nor
+(is) charity (accepted) out of what is acquired by unlawful means.” *
 
 (M-Msh. 3 : 1.)
 
@@ -2262,7 +2338,8 @@ Allan, of Allah be on him. SaiQ .
 
 ’*1 <y Hudhaifa said,
 
-X^ I saw myself and the Prophet, going
+X^ I saw myself and the
+Prophet, going
 
 together and he came to a heap of sweepings of a people behind a wall and he was standing as one of
 
@@ -2368,7 +2445,8 @@ Purificdtian
 
 came out of the privy, he used to say :
 
-“All praise is due to Allah Who has removed from me noxiousness and given me health.*’
+“All praise is due to
+Allah Who has removed from me noxiousness and given me health.*’
 
 (IM-M^. 3 : 2.)
 
@@ -2384,9 +2462,11 @@ jUU j (pVl
 
 16 Anas said,
 
-htaf **" spat in a cloth of (B. 4 : 70.)
+htaf **" spat in a cloth of
+(B. 4 : 70.)
 
-£ ^ ^ ^ ^ The Prophet. asSS^M cT*'
+£ ^ ^ ^ ^
+The Prophet. asSS^M cT*'
 
 of AlUb be
 on
@@ -2399,7 +2479,8 @@ I -»•
 
 peace and bleBslngs
 
-"i PJ Anas reported that A/ The Prophet,
+"i PJ Anas reported that
+A/ The Prophet,
 
 saw phlegm on the front (wall of the mosque) and it was painful to him to such a degree that (signs of) it could be seen in his face
 
@@ -2477,7 +2558,8 @@ jLs JLj ^ *
 
 Purification
 
-Allsti peace and bleningB eafrl Allan, of Allah be on him. SaiQ .
+Allsti peace and bleningB eafrl
+Allan, of Allah be on him. SaiQ .
 
 “I have spoken fo you about the tooth-brush too often.” (B. 11 : 8.)
 
@@ -2561,13 +2643,15 @@ AllsU peace and blesBines fv>r.
 
 AiJail, of Allab be on him, pcx
 
-formed ablution ? *Abd Allah ibn Zaid said. Yes.
+formed ablution ? *Abd
+Allah ibn Zaid said. Yes.
 
 Jb J 4UlJ^ JlJ
 
 0 ^ ^ ^
 
-J (1)6 JLii
+J (1)6
+JLii
 
 Ablution, which means washing of certain parts of the body that are generally exposed and where dust or dirt is likely to settle, is a preparation for going into the Divine presence. The object is undoubtedly two-fold, that a man should be clean and that he should feel that he is cleaning himself to go into the Divine presence. The words of the hadi^ are generally taken to mean that ablution is not perfect unless it is accompanied with the remembrance of AllBh.
 The beginning should be made with Bismillah as in the case of all important affairs.
@@ -2607,7 +2691,9 @@ A4m\j ^ f J1
 
 Ibn ‘Abbis said,
 
-^ The Prophet, SSSSbY.-* Snfctef*^ performed ablution (washing each part) once only. (B. 4 : 22.)
+^ The Prophet, SSSSbY.-*
+Snfctef*^ performed ablution
+(washing each part) once only. (B. 4 : 22.)
 
 0^ 00 0 0 ^0 m 0
 
@@ -2635,17 +2721,21 @@ performed ablution (washing each part) twice.
 
 It is reported about irtO ‘Uihnifin that
 
-■ He performed ablution at Maq3‘id, and said, May I not show you the ablution of the Messenger of
+■ He performed ablution at Maq3‘id, and said, May
+I not show you the ablution of the Messenger of
 
-AIIaIi peace and bleBBlntfB 7 TVir»n Allan, of Aiioh bo on him • ^
+AIIaIi peace and bleBBlntfB 7 TVir»n
+Allan, of Aiioh bo on him • ^
 
-he performed ablution (washing each part)thrice.“
+he performed ablution
+(washing each part)thrice.“
 
 (M-Msh. 3 : 4.)
 
 29 ‘A'i^a said,
 
-The Prophet, on was fond of beginning on the right side, in putting on his shoes and in combing his hair and in performing his ablution, (in fact) in al^his actions.
+The Prophet, on was fond of beginning on the right side, in putting on his shoes and in combing his hair and in performing his ablution,
+(in fact) in al^his actions.
 
 (B. 4 : 31.)
 
@@ -2740,7 +2830,8 @@ peace and blesBlngs ^ iniirnpv
 
 of Allah be on him, “ jOumey,
 
-and I bent down to take off his boots but he said, •r , ''' »*-* " r, “Leave them alone, for I JU. -u^ Jy V
+and I bent down to take off his boots but he said, •r , ''' »*-* " r,
+“Leave them alone, for I JU. -u^ Jy V
 
 put them on in a state of cleanness then he passed his hands over them both.
 
@@ -2762,7 +2853,8 @@ The Prophet, ontViS *“ performed ablution and passed his hands over the socks 
 
 OO the authority of the
 
-T>«*oe and blcBsingB FrOpnCt, of Allah be on him, tliat
+T>«*oe and blcBsingB
+FrOpnCt, of Allah be on him, tliat
 
 He allowed one who is 2^11* journeying three days and -
 
@@ -2774,7 +2866,8 @@ The word ^hiratain (both being clean) in the hadl^ refers to the two feet, but t
 
 Purification 55
 
-nights and one who is not on a journey one day and night to wipe his boots (instead of washing his feet) when he had put them on in a state of cleanness.
+nights and one who is not on a journey one day and night to wipe his boots
+(instead of washing his feet) when he had put them on in a state of cleanness.
 
 (DQ-Msb. 3 : 9.)
 
@@ -2841,7 +2934,8 @@ The companions of
 
 the Prophet, SfY^AWilf" r r. T • ''|.'"'aiu “ m.
 
-used to wait for the night sLi*)l (‘I5&3’) prayer until their
+used to wait for the night sLi*)l
+(‘I5&3’) prayer until their
 
 heads nodded (in drowsiness), then they said their prayers and did not perform ablution.
 
@@ -2878,13 +2972,15 @@ that
 
 reported
 
-The Messenger of Allah, SnSJfg.'UStS; vomited, .then performed ablution.
+The Messenger of Allah,
+SnSJfg.'UStS; vomited, .then performed ablution.
 
 (Tr. 1 : 64)
 
 41
 
-It is related about Ibn ‘Umar that
+It is related about Ibn
+‘Umar that
 
 UJ^J (1)1
 
@@ -2910,9 +3006,13 @@ AllsKi Pe&oeandbleBBingB .
 
 niiail, of Allah be on hlnif 5alU •
 
-“Anyone who performs ablution and does it thoroughly, then says: ‘I bear witness that there is no god but Allah, He is One, there is no associate with Him, and that Mulhammad is His servant and His Messenger ; O Allah! make me of those who turn to Thee again and again and make me of
+“Anyone who performs ablution and does it thoroughly, then says: ‘I bear witness that there is no god but Allah, He is
+One, there is no associate with Him, and that
+Mulhammad is His servant and His Messenger ; O
+Allah! make me of those who turn to Thee again and again and make me of
 
-^ ^ ^ ^ ^ ^ ^ ^ ^ Jj-j J15 Jtf ^
+^ ^ ^ ^ ^ ^ ^ ^ ^
+Jj-j J15 Jtf ^
 
 -li ^
 
@@ -3081,7 +3181,8 @@ CoJl J--P j
 
 49
 
-‘A’isha reported that A woman asked the
+‘A’isha reported that
+A woman asked the
 
 cJU l\ o\ i ^
 
@@ -3103,7 +3204,11 @@ that
 
 Tho PrnnVi^f- poace and blesBimiB 1 ne rropnec, of Allab be on him,
 
-met him on a certain road of Madina when he (AbG Huraira) was junub. Considering myself unclean I left him, then I went and t(^ok a bath. Then he (Abn Huraira) came, and (the Prophet) said, “ Where wert thou, O AbG Huraira ? " He said, 1 was junub, so I did not like that I should sit with thee while I was in a state of
+met him on a certain road of Madina when he (AbG
+Huraira) was junub. Considering myself unclean I left him, then I went and t(^ok a bath. Then he
+(Abn Huraira) came, and
+(the Prophet) said, “ Where wert thou, O AbG
+Huraira ? " He said, 1 was junub, so I did not like that I should sit with thee while I was in a state of
 
 Jl .
 
@@ -3172,7 +3277,8 @@ The junu2» can do everything ; he is simply required to take a bath before sayi
 her menses on, is not impure. There is a large number of |iadl^ showing that
 her social relations with her husband or other members of society remain unchanged.
 
-Ibn 'Abbas said, MaimQna said,
+Ibn 'Abbas said,
+MaimQna said,
 
 PurificKtHon
 
@@ -3184,7 +3290,8 @@ cJS jif cpi ^-0 1
 
 Pmnhpf peace and bleBeingi rropneu, of Xllah be on him, W
 
-bathe with, and he washed his hand twice or thrice, then he poured water on his left hand, then he washed his private parts, then he rubbed his hand on earth, then he rinsed his mouth and sniffed water into his nose and w^ashed his face and his two hands (up to the elbow), then he poured water on his body, then he changed his place and Tiirashed his two feet.
+bathe with, and he washed his hand twice or thrice, then he poured water on his left hand, then he washed his private parts, then he rubbed his hand on earth, then he rinsed his mouth and sniffed water into his nose and w^ashed his face and his two hands (up to the elbow), then he poured water on his body, then he changed his place and
+Tiirashed his two feet.
 
 (B. 5 : 5.)
 
@@ -3242,11 +3349,13 @@ J cK ^
 
 64 A Manual of Haditii
 
-AIIS^Vi peace end blesBlngt cow o Allan, of Allah be on him, W a
+AIIS^Vi peace end blesBlngt cow o
+Allan, of Allah be on him, W a
 
 man bathing (naked) in an open place ; so he ascended the pulpit and praised and glorified All3h, then said :
 
-“Surely AllSh is the Possessor of modesty. Concealer of faults — He loves modesty and concealing of that in which there is shame ; so when one of you takes a bath, let him screen himself from being seen.”*®
+“Surely AllSh is the
+Possessor of modesty. Concealer of faults — He loves modesty and concealing of that in which there is shame ; so when one of you takes a bath, let him screen himself from being seen.”*®
 
 (AD-Msh. 3 : 5.)
 
@@ -3307,13 +3416,16 @@ it his body, for that is better.” "
 
 CZ ‘Ammir said,
 
-The Messenger of Allah, sent me
+The Messenger of
+Allah, sent me
 
-on some business, and (while journeying) I became a junub and did not find water, so I rolled about on earth as an animal rolls, and 1 mentioned this to
+on some business, and
+(while journeying) I became a junub and did not find water, so I rolled about on earth as an animal rolls, and 1 mentioned this to
 
 Prnnfipf peace and blofleinga tne rropnet, of Allab be on him.
 
-F^e said, “ It was sufficient for thee that thou should st have done thus and he struck his hand on earth once, then he shook off ks dust and wiped with it the back of the (right) hand with the left or the back of the left with the (right) hand, then wiped
+F^e said, “ It was sufficient for thee that thou should st have done thus and he struck his hand on earth once, then he shook off ks dust and wiped with it the back of the (right) hand with the left or the back of the left with the
+(right) hand, then wiped
 
 jLi ji/” n
 
@@ -3365,7 +3477,8 @@ resorted to tayammum and (►♦5^ • J ^ (3 '
 
 recited the verse, “ Do not ^ ^ ^ •
 
-kill yourselves, for AllSh is iljl .iLi 1 1 jLat Vj j M erciful to you ” (4 : 29).
+kill yourselves, for AllSh is iljl .iLi 1 1 jLat Vj j
+M erciful to you ” (4 : 29).
 
 This was mentioned to the
 
@@ -3480,7 +3593,8 @@ In all those matters which related to the sanctity of the mosque, Muslims were, 
 
 An important question relates to a junub and a menstruating woman entering the mosque. According to hadijth narrated in the previous chapter, neither the junub, nor the menstruating woman, is najs, i.e., defiled or impure (IV : 51, 52) ; and when an idolater (man or woman) can enter the mosque as ^ already shown, there could be no prohibition against Muslims. In 23, it is clearly stated that a woman was allowed to have a tent pitched in the mosque and she resided in it, and there is nothing to show that she was turned out when she had her monthly courses. And ^A'isha was told by the Holy Prophet that menstruation did not affect her hands in any way (h. 30) and consequently it affected no other part of the body. Therefore ^adi^ speaking of the prohibition for the junub and the menstruating woman to enter the mosque must be taken as having a limited application, in the sense that they cannot enter the mosque in order to say prayers.
 
-I Jabir reported that The Prophet,
+I Jabir reported that
+The Prophet,
 
 Allah bo cqi/ 4 • on him, 5310 .
 
@@ -3502,12 +3616,15 @@ AlloVi peace and bleBBinftB *
 
 or Allan, of Allahbeon him, SdV .
 
-"Whoever builds a mosque, desiring thereby Allah’s pleasure, AllSh builds for him the like of it i,n paradise."
+"Whoever builds a mosque, desiring thereby
+Allah’s pleasure, AllSh builds for him the like of it i,n paradise."
 
 (B. 8 : 65.)
 
 3 'Abd Allah ibn ‘Umar said.
-When the people were saying their morning prayers (in the mosque) at QubS’, a man came to them and said, A portion of the Qur’an has been revealed to the Messenger of AllSh,
+When the people were saying their morning prayers (in the mosque) at
+QubS’, a man came to them and said, A portion of the
+Qur’an has been revealed to the Messenger of AllSh,
 
 peace and blessings /^nrincf ffiP of Allah be on him, OUrin g me
 
@@ -3599,7 +3716,8 @@ I -** 000 * 00 ^
 
 » 0 00 ^ 0^ ^ ^ ^ S-^
 
-€ 0 00 \0 0 ^ 0 » 0 000 3 5>1^ j 0 - *0 0 0 H 0m 0 0 m^m0m 00 m
+€ 0 00 \0 0 ^ 0 » 0 000 3 5>1^ j 0 - *0 0
+0 H 0m 0 0 m^m0m 00 m
 
 its pillars of chiselled stone and its roof of teakwood.*
 
@@ -3711,7 +3829,8 @@ P 5 ^
 
 ...
 
-^1 JIas oU 1 jlUs 4«P Jp JjJj 4j ^
+^1 JIas oU 1 jlUs 4«P
+Jp JjJj 4j ^
 
 76
 
@@ -3792,7 +3911,8 @@ at the place) where hia forehead touched the ground) in prostration, on account 
 
 U Bars' ibn *Azib said prayers in congregation in the mosque of his house.’ (B. 8:46.)
 
-Ibn Umar reported (that) the Prophet.
+Ibn Umar reported
+(that) the Prophet.
 
 Allah iK! on him. •
 
@@ -3847,7 +3967,8 @@ not one of them had an over*garment. (B. 8 : 58.)
 
 Abo Huraira said.
 
-The dwellers of the ^uffa were guests of Muslims. They had neither families to lodge with, nor any property.
+The dwellers of the ^uffa were guests of
+Muslims. They had neither families to lodge with, nor any property.
 
 (Tr. 35 : 36.)
 
@@ -3909,13 +4030,15 @@ this, he is like a man who casts looks at the property of another." ”
 
 a. A ^ J' M
 
-•i ‘A'i^a said, X X One dav
+•i ‘A'i^a said,
+X X One dav
 
 One day I saw the o. I j -U5 cjls ^
 
 rfi A « *
 
-Messenger of Allah, o!.*“*b'inT at the door of my apartment, and the Abyssinians were sporting in the mosque, and the Messenger of Alllh,
+Messenger of Allah, o!.*“*b'inT at the door of my apartment, and the Abyssinians were sporting in the mosque, and the
+Messenger of Alllh,
 
 screened me with his over-garment whilst I sa^w their sport."
 
@@ -3935,7 +4058,8 @@ Abo Saiama reported that
 
 ^ - r s-
 
-He heard HassSn ibn Thabit calling AbQ Huraira
+He heard HassSn ibn
+Thabit calling AbQ Huraira
 
 ^ 4iJl ijL» jl •
 
@@ -3960,7 +4084,8 @@ say:
 
 ‘O l^assSn! Reply on
 
-behalf of the Messenger of -I Aai'i Allah ; O Allah ! help him ^ -
+behalf of the Messenger of -I Aai'i
+Allah ; O Allah ! help him ^ -
 
 help
 
@@ -3985,7 +4110,8 @@ and gave me more than *r'*i
 
 was due. (B. 8 : 59.) J (jUais jj'b ;J
 
-‘A’isha said Sa‘:
+‘A’isha said
+Sa‘:
 
 — .»
 
@@ -4027,7 +4153,8 @@ j Ju Ci liiii
 
 (B. 8 ; 57.)
 
-Anas reported that A party of the *Ukl
+Anas reported that
+A party of the *Ukl
 
 came to the Prophet.
 
@@ -4051,7 +4178,8 @@ A Manual of Hadi^
 
 Abfl Huraira said.
 
-^ The Prophet, sr.a'S*’ Si*“*hi£l sent some horsemen towards Najd, and they brought a man of Ban!
+^ The Prophet, sr.a'S*’
+Si*“*hi£l sent some horsemen towards Najd, and they brought a man of Ban!
 Ijianlfa, called ThumSma ibn Uthal, and they tied him to one of the columns of the mosque.'*
 
 (B. 8:76.)
@@ -4059,7 +4187,8 @@ Ijianlfa, called ThumSma ibn Uthal, and they tied him to one of the columns of t
 Anas said,
 
 The Prophet.
-on*“*hii*n. had some money brought to him from Bahrain. He said, Put it in the mosque." And it was the greatest amount of money that was ever
+on*“*hii*n. had some money brought to him from
+Bahrain. He said, Put it in the mosque." And it was the greatest amount of money that was ever
 
 brought to the Messenger of Allsh POAOO And bleMMlngii nrhs>n
 
@@ -4127,7 +4256,8 @@ S§'ib said.
 
 I was standing in the
 
-mosque when some one threw a pebble at me. I looked at him and it was ‘Umar ibn al-Khattab. and he said, Go and bring to me these two (men). So I brought them to him and he said. Who are you or where do you come from ?
+mosque when some one threw a pebble at me. I looked at him and it was
+‘Umar ibn al-Khattab. and he said, Go and bring to me these two (men). So I brought them to him and he said. Who are you or where do you come from ?
 They said. We are of the people of TS’if. He said.
 If you had been of the residents of the city, I
 
@@ -4170,7 +4300,8 @@ This hadicJi shows chat in the Holy Prophet’s time the mosque served many purp
 A Manual of Hadiih
 
 would have punished you.
-Do you raise your voices in the mosque of the Messenger of Allah, o»Aii4hi,.7 (B.8:83.)
+Do you raise your voices in the mosque of the
+Messenger of Allah, o»Aii4hi,.7 (B.8:83.)
 
 UXlri j
 
@@ -4279,9 +4410,11 @@ J 9 cTj— 4^
 
 '5^ The Messenger of
 
-AltSk paaoe mnd Allan, of AlUhb# onhitn.
+AltSk paaoe mnd
+Allan, of AlUhb# onhitn.
 
-prohibited the reciting of poems in the mosque and selling and buying in it and that people should sit in circles in the mosque on Friday before prayers.'*
+prohibited the reciting of poems in the mosque and selling and buying in it and that people should sit in circles in the mosque on
+Friday before prayers.'*
 
 (AD-Msh. 4: 7.)
 
@@ -4291,7 +4424,8 @@ OO The Prophet. syrmT."
 
 delivered a sermon and said :
 
-** Let no door be left that should open into the mosque but it should be closed, except the door of AbnBakr.”'* (8.8:80.)
+** Let no door be left that should open into the mosque but it should be closed, except the door of
+AbnBakr.”'* (8.8:80.)
 
 of Hadt^
 
@@ -4355,10 +4489,12 @@ i
 
 Abo Maslama said.
 
-I asked Anas ibn Mslik, Did the Prophet.
+I asked Anas ibn
+Mslik, Did the Prophet.
 Of AiiA^b ti« on hiic, say nis prayers with his shoes no? He said. Yes." (B. 8 : 24.)
 
-0 0 *000 0 0 1 Ua 1
+0 0 *000 0 0 1
+Ua 1
 
 0 0 00
 
@@ -4428,7 +4564,8 @@ Abo Usaid said,
 
 AllaKi POAC<' nndhlfsiiiiiiin cai /4 . nildll, of Allah In) on him. •
 
-“ When one of you enters the mosque, he should say, ‘ O AllSh ! open for me the doors of Thy mercy ’ ; and when he goes out, he should say, ‘ O Allah ! I beg of Thy grace of Thee V’
+“ When one of you enters the mosque, he should say, ‘ O AllSh ! open for me the doors of Thy mercy ’ ; and when he goes out, he should say, ‘ O
+Allah ! I beg of Thy grace of Thee V’
 
 (M-Msfe. 4 : 7.)
 
@@ -4471,7 +4608,8 @@ Muslims must give up all business on hearing the call for prayer {v. 1). How adb
 The deliverer of the ailhBn must be a man who is respected for his virtues and he should take no remunerdtion for this service (bh. 11. 12). The call must be obeyed fb* I3)> The words of the adhan should be repeated when it is being delivered, and a prayer must be offered after it has been delivered (bb* 14 — 16).
 The adhan may be called out earlier than the time of prayer if there is some other Ibject in view <b- 1^7). Hh 18. 19 relate to the delivery of the iqgma.
 
-I lt is reported about Ibn ‘Umar that he used to say.
+I lt is reported about Ibn
+‘Umar that he used to say.
 
 The Muslims when they came to Madina used to gather together and they
 
@@ -4481,7 +4619,8 @@ made an appointment for prayers ; no call was given
 
 LA I J^\
 
-for it. So they talked about it one day. Some of them said, Have a bell like the bell of the Christians ; others said. Rather a bugle like the horn of the Jews; ‘Umar said. Would
+for it. So they talked about it one day. Some of them said, Have a bell like the bell of the Christians ; others said. Rather a bugle like the horn of the
+Jews; ‘Umar said. Would
 
 (j Ljj
 
@@ -4495,7 +4634,8 @@ for it. So they talked about it one day. Some of them said, Have a bell like the
 
 oni Iqfthna
 
-jou not appoint a man who should sound a call for the praytr.' The Messenger of Allah, CSSlili'* sa»d, “O Bilaf! get up and give a call for prayer.*' (B. 10 : 1.)
+jou not appoint a man who should sound a call for the praytr.' The
+Messenger of Allah, CSSlili'* sa»d, “O Bilaf! get up and give a call for prayer.*' (B. 10 : 1.)
 
 JUi S
 
@@ -4537,7 +4677,8 @@ ring a bell, ^hen Bilal was cdibmanded to call out the aji^n, repeating the wprd
 
 Abo MahdhQra said.
 
-I said, O Messenger of Allah ! Teach me the practice of the adhln. He said. So he touched his forehead (and) said :
+I said, O Messenger of
+Allah ! Teach me the practice of the adhln. He said. So he touched his forehead (and) said :
 
 ** Thou shouldst say :
 
@@ -4547,7 +4688,10 @@ Allah is the Greatest, Allah is the Greatest, Allah is the Greatest.'
 Thou shouldst raise thy voice with it; then thou shouldst say,
 
 * I bear witness that there
-is no god but Allah, 1 bear witness that there is no God but Allah, I bear witness that Muhammad is the Messenger of Allah, I bear witness that Mul^ammad is the Messenger of Allah.*
+is no god but Allah, 1 bear witness that there is no
+God but Allah, I bear witness that Muhammad is the Messenger of Allah,
+I bear witness that
+Mul^ammad is the Messenger of Allah.*
 
 Thou shouldst lower
 
@@ -4585,8 +4729,11 @@ Iju^ 01 * 4 ^) ^1 J iJU^
 
 AdhSn and IqSma
 
-thy voice with it : then thou shouldst raise thy voice with the bearing of witness, ' I bear witness that there is no god ■ but Allgh, I bear witness that there is no god hut AllSh.
-I bear witness that Muhammad is the Messenger ut All9h, I bear witness
+thy voice with it : then thou shouldst raise thy voice with the bearing of witness,
+' I bear witness that there is no god ■ but
+Allgh, I bear witness that there is no god hut AllSh.
+I bear witness that
+Muhammad is the Messenger ut All9h, I bear witness
 
 that Muhammad is the
 ♦
@@ -4594,9 +4741,12 @@ that Muhammad is the
 Messenger of Allah. Como to prayer. Come to prayer;
 Come to >uccess. Come to success \
 
-jThen it it is the morning prayer, thou shouldst say. ‘ Prayer is better than sleep’ Prayer is better than sleep (Then thou shouldst say),
+jThen it it is the morning prayer, thou shouldst say. ‘ Prayer is better than sleep’
+Prayer is better than sleep
+(Then thou shouldst say),
 
-‘Allah is the Greatest, Alllh is the Greatest, there is no god but Allah.’”*
+‘Allah is the Greatest,
+Alllh is the Greatest, there is no god but Allah.’”*
 
 (AD-Msh. 4:4.)
 
@@ -4704,7 +4854,8 @@ that he put his two fore
 
 fingers into his cars (when » ..
 
-delivering the adhSn), while O’.' ^ _• j'S > <-*i> j Ibn 'Umar did not put his ^ ^ ^ ^
+delivering the adhSn), while O’.' ^ _• j'S > <-*i> j
+Ibn 'Umar did not put his ^ ^ ^ ^
 
 fore-fingers into his ears r * j
 
@@ -4933,7 +5084,8 @@ Vj V JB 5jWIJ» luif- IXa Jtf j .iL "VI Sjs
 
 0^
 
-Jabir reported that The Messenger of
+Jabir reported that
+The Messenger of
 
 Allsh blcMings cairi •
 
@@ -4951,9 +5103,11 @@ A Manual of Hadith
 
 ^ **4 Jl*
 
-*0 Allah! the Lrord of this perfect call and everliving prayer, grant to Muhammad nearness and excellence and raise him to the position of glory which Thou hast promised him,'
+*0 Allah! the Lrord of this perfect call and everliving prayer, grant to
+Muhammad nearness and excellence and raise him to the position of glory which Thou hast promised him,'
 
-my intercession will be due to him on the day of Resurrection.”
+my intercession will be due to him on the day of
+Resurrection.”
 
 (B. 10 : 8.)
 
@@ -4973,7 +5127,8 @@ Pronhef Poac« anrt lih^BRlnUB /’who ) riupiici, „f AlUhboon liiui,
 
 said:
 
-” Let not the adhan of Bilal prevent one of you from taking his breakfast,’® for he delivers the adhan while it is night, so that he may send back the one of you who is saying his
+” Let not the adhan of
+Bilal prevent one of you from taking his breakfast,’® for he delivers the adhan while it is night, so that he may send back the one of you who is saying his
 
 ^ 0^-^V
 
@@ -5068,7 +5223,8 @@ l>oaceAnd hlessinas ,
 
 of Allali be on him. 5«lCl .
 
-“ 1 swear by Him in Whose hand is my soul, I had almost determined that I should order that wood should be collected, then I should order that a call should be sounded for prayer then I should order a man that he should lead the prayer, then I should
+“ 1 swear by Him in
+Whose hand is my soul, I had almost determined that I should order that wood should be collected, then I should order that a call should be sounded for prayer then I should order a man that he should lead the prayer, then I should
 
 O'
 
@@ -5135,7 +5291,8 @@ try their best to join the congregational prayer.
 
 Congregation 105
 
-going out on a journey came to the Prophet, SSSiSI* and the Prophet, S?^.W»Ssaid:
+going out on a journey came to the Prophet, SSSiSI* and the Prophet,
+S?^.W»Ssaid:
 
 “ When you go out, give out a call for prayer, then recite the iqSma, then let the greater of you lead the prayer.” (B. 10 : 18.)
 
@@ -5151,13 +5308,15 @@ cif Allah be on hlmt 5alu .
 
 (M-Msh. 4 : 23.)
 
-^ Ibn .'Umar reported that The Messeng^ of Allah,
+^ Ibn .'Umar reported that
+The Messeng^ of Allah,
 
 i)c«ce and blesaingfi cotrt •
 
 <»f Allah be on him, .
 
-“ Prayer said in congre-‘ Cation excels the prayer said alone by twenty-seven degrees.” (B. 10 : 30.)
+“ Prayer said in congre-‘
+Cation excels the prayer said alone by twenty-seven degrees.” (B. 10 : 30.)
 
 Jl» ^
 
@@ -5246,7 +5405,8 @@ the mosque at night, give them permission." *
 
 8
 
-'A'isha reported that The Messenger of Allsh,
+'A'isha reported that
+The Messenger of Allsh,
 
 i>vitce &od blesftiDirt cqv
 
@@ -5301,7 +5461,8 @@ n Aba Mas'Od said,
 
 The Messenger of
 
-AllxU DMCiiMd biMilniti ,,ea^ «.» Allan, „t Aiuh IM on him, USeO CO
+AllxU DMCiiMd biMilniti ,,ea^ «.»
+Allan, „t Aiuh IM on him, USeO CO
 
 touch our shoulders at the time of prayer, and used to say:
 
@@ -5465,7 +5626,8 @@ J-UI; \jy
 
 ^bl J^j\ ifu
 
-00 ^ ^ JS Jls d Jiuw> (jl 0 ^
+00 ^ ^
+JS Jls d Jiuw> (jl 0 ^
 
 9 0 A 00mi0^0^ m00mA ^ \ 0
 
@@ -5494,7 +5656,9 @@ poAco and •
 
 of Allali bo oQ iiini, 5alU .
 
-“ The most virtuous among you shall deliver the adhan, and those having most knowledge of the Qur’an shall act as imams.” ® (AD-Msh. 4 : 26.)
+“ The most virtuous among you shall deliver the adhan, and those having most knowledge of the
+Qur’an shall act as imams.” ®
+(AD-Msh. 4 : 26.)
 
 ^ Ibn ‘Umar said.
 
@@ -5545,7 +5709,10 @@ of Aluh he OD him. oaiim, me slave of Abu Hudhaifa. used to act as their imim, a
 
 0 \ 9 ^ 9^ 00^9^ ^ -O ^
 
-5 ‘Ubaid Allah reported that He entered upon ‘Uthman ibn ‘Affan and he was then besieged (by the rebels). He said, Thou art the imam of the people^' and to thee has happened what thou seest, and the rebel imam leads our prayers and we consider this to be a sin. He said.
+5 ‘Ubaid Allah reported that
+He entered upon
+‘Uthman ibn ‘Affan and he was then besieged (by the rebels). He said,
+Thou art the imam of the people^' and to thee has happened what thou seest, and the rebel imam leads our prayers and we consider this to be a sin. He said.
 Prayer is the best of things which people do ; so when people do a good work, do thou also do the good with them, and when they do evil, do thou shun their evil. (B. 10 : 56.)
 
 I ^ 0^ ^ iTS-' ^ 9^^ 9 ^
@@ -5637,7 +5804,8 @@ or ly. ^ jr jp vrb
 ^ Anas reported that
 * The Prophet,
 
-left Ibn Umm MaktHm after him to act as imSm of the people, and he
+left Ibn Umm
+MaktHm after him to act as imSm of the people, and he
 
 a ^ # <a^a a<»a
 
@@ -5654,7 +5822,8 @@ was a blind man.
 
 I ^ ^ h
 
-8 It is reported about Umm Waraqa who had learned the Qur’an by heart that
+8 It is reported about Umm
+Waraqa who had learned the Qur’an by heart that
 
 ThcProphct,S?^.'S'g.“r.'.S£':
 
@@ -5705,7 +5874,8 @@ of you prays alone, he may lengthen (it) as he likes ” (B. 10 : 62.)
 
 It was the practice that when the Messenger
 
-rk-P AllsVk l>eac« and blesfllnffs Qai/) OI /\lian, of Allah be on him, SaiQ
+rk-P AllsVk l>eac« and blesfllnffs Qai/)
+OI /\lian, of Allah be on him, SaiQ
 
 sam^allahu li-man hamidahu, none of us bent down his back (for falling down in prostration) until the Pro-
 
@@ -5715,7 +5885,8 @@ in prostration, and then we fell down in prostration after him.” (B. 10 : 52.)
 
 11
 
-AbG Huraira said, The Messenger
+AbG Huraira said,
+The Messenger
 
 of
 
@@ -5758,7 +5929,8 @@ The ImSm
 
 m
 
-AllsVi PMoe ud bleMlngt rr^m Allan, of Allah be on him, COm-
+AllsVi PMoe ud bleMlngt rr^m
+Allan, of Allah be on him, COm-
 
 manded us that when we were three, one of us should stand in the front
 
@@ -5814,7 +5986,8 @@ Cf" 4>*
 
 A Manual of Hadiih
 
-hand, then he said prayers (B. 10 : 77.)
+hand, then he said prayers
+(B. 10 : 77.)
 
 ill
 
@@ -5824,7 +5997,8 @@ ill
 
 The Messenger of
 
-Allsl. peace and bleesingi ,,QaJ Allan, of Allah be on him, USCa CO
+Allsl. peace and bleesingi ,,QaJ
+Allan, of Allah be on him, USCa CO
 
 say his prayers at night in his enclosure, and the wall of the enclosure was low, so the people saw the person of the Prophet,
 
@@ -5880,13 +6054,15 @@ Prayer may be said even when riding (h. 16), in a boat or a railway carriage.
 As regards dress, a man may wear any dress that he can afford or that is convenient ior him, and prayer may be said even in knickers and shirt (b- 17).
 It is not proper for any one to pass in front of the man who is praying (b- 18). and a sutra may be set up when prayer is said in an open place.
 
-^ Abo Huraira reported that He heard the Messenger
+^ Abo Huraira reported that
+He heard the Messenger
 
 AllsVi peace and blessinaB r\lian, Allah be 00 him,
 
 say :
 
-“Tell me if there is a stream at the door of one of you, in which he bathes five times every day, what dost thou say, will it leave anything of his dirt ? “ They said, It would not leave anything of his dirt.
+“Tell me if there is a stream at the door of one of you, in which he bathes five times every day, what dost thou say, will it leave anything of his dirt ? “
+They said, It would not leave anything of his dirt.
 He said :
 
 “ This is the likeness of the five prayers, with which
@@ -5907,11 +6083,14 @@ Institution of Prayer
 
 Allih blots faults." *
 
-out (all) (B. 9 : 6.)
+out (all)
+(B. 9 : 6.)
 
-2 Anas reported The Prophet, o'nnV^said:
+2 Anas reported
+The Prophet, o'nnV^said:
 
-“When one of you says prayers, he holds confidential intercourse with his Lord.”^ (B.9:8.)
+“When one of you says prayers, he holds confidential intercourse with his
+Lord.”^ (B.9:8.)
 
 3 Ibn ‘Abbas said.
 
@@ -5919,7 +6098,9 @@ The Messenger of Allah,
 
 and bltiBHingd coirl • of Allah be on him, •
 
-“ Gabriel acted as imam for me twice in the (Sacred) House ; so he said the Zu{ir prayer with me when the sun had declined from the meridian and (the shadow) was the measure of a thong, and he said the Asr prayer with me when the shadow of everything was the like of it, and he said the Maghrib prayer
+“ Gabriel acted as imam for me twice in the
+(Sacred) House ; so he said the Zu{ir prayer with me when the sun had declined from the meridian and (the shadow) was the measure of a thong, and he said the
+Asr prayer with me when the shadow of everything was the like of it, and he said the Maghrib prayer
 
 ^ C
 
@@ -5956,7 +6137,11 @@ alone before his Maker, and he should open his mind to Him in its fulness.
 
 A Manual of Hadi^
 
-with me when one who fasts breaks the fast, and he said the Ishs’ prayer with me when redness in the horizon had disappeared, and he said the Fajr prayer with me when food and drink are prohibited to one who fasts. When it was the next day, he said with me the Zuhr prayer when the shadow (of a thing) was the like of it, and he said with me the ‘Asr prayer when the shadow (of a thing) was its double, and he said with me the Maghrib prayer when one who fasts breaks the fast, and he said with me the ‘Isha’ prayer when onethird of the night had passed, and he said with me the Fajr prayer when the dawn was bright. Then he turned to me and said, O Muhammad! This is the
+with me when one who fasts breaks the fast, and he said the Ishs’ prayer with me when redness in the horizon had disappeared, and he said the Fajr prayer with me when food and drink are prohibited to one who fasts. When it was the next day, he said with me the Zuhr prayer when the shadow (of a thing) was the like of it, and he said with me the ‘Asr prayer when the shadow
+(of a thing) was its double, and he said with me the
+Maghrib prayer when one who fasts breaks the fast, and he said with me the
+‘Isha’ prayer when onethird of the night had passed, and he said with me the Fajr prayer when the dawn was bright. Then he turned to me and said, O
+Muhammad! This is the
 
 ^ Uk)l ^
 
@@ -6000,7 +6185,8 @@ Ja jjo U C*SjJl J
 
 Institution of Prayer
 
-time of the prophets before thee, and the time is between these two times.” * (AD., Tr-Msh. 4 ; 1.)
+time of the prophets before thee, and the time is between these two times.” *
+(AD., Tr-Msh. 4 ; 1.)
 
 A Ibn ‘Abbis reported that
 
@@ -6059,7 +6245,11 @@ It.
 
 The Prophet, K"” SH# Ul'
 
-on'*“‘hi.n“ said prayers in Madina seven (rak‘as) and eight (rak‘as) Zuhr and ‘Asr and Maghrib and ‘Ish5.’“ (B. 9 : 12.)
+on'*“‘hi.n“ said prayers in
+Madina seven (rak‘as) and
+eight (rak‘as) Zuhr and
+‘Asr and Maghrib and
+‘Ish5.’“ (B. 9 : 12.)
 
 ^ ^ 40 40
 
@@ -6094,15 +6284,21 @@ Institution of Prayer
 
 12S
 
-business to attend to therein, so command me something comprehensive sc that when I have done it, it should suffice me. He said : ‘ “Be mindful of the two ‘Asr prayers.” This was not known in our idiom.
-So I said, what are the two ‘Asr prayers ? He said : “ A prayer before the rising of the sun and a prayer before the setting of it .” '
+business to attend to therein, so command me something comprehensive sc that when I have done it, it should suffice me. He said : ‘
+“Be mindful of the two
+‘Asr prayers.” This was not known in our idiom.
+So I said, what are the two
+‘Asr prayers ? He said : “ A prayer before the rising of the sun and a prayer before the setting of it .” '
 
 (AD. 2 : 2.)
 
-JabW 'reported that ‘Umar ibn al-Khattab
+JabW 'reported that
+‘Umar ibn al-Khattab
 
-came on the day of the Ditch® after the sun had set, and he began to abuse the unbelieving Quraish.
-He said, O Messenger of Allah ! I could not manage to say the ‘Asr prayer
+came on the day of the
+Ditch® after the sun had set, and he began to abuse the unbelieving Quraish.
+He said, O Messenger of
+Allah ! I could not manage to say the ‘Asr prayer
 
 Ij \ il
 
@@ -6168,7 +6364,9 @@ peaco and bleminKfl / i \ • j
 
 of Allah be on biuii VWilO^ Said I
 
-“ Whoever forgets (the saying of) a prayer, let him say the prayer when he remembers it ; there is no atonement for it but this, ‘ Establish the prayer for My remembrance’.”
+“ Whoever forgets (the saying of) a prayer, let him say the prayer when he remembers it ; there is no atonement for it but this,
+‘ Establish the prayer for
+My remembrance’.”
 
 (B. 9 : 37.)
 
@@ -6251,7 +6449,8 @@ A Manual of Hadiih
 
 (B. 10 : 93.)
 
-Zainab, wife of ‘Abd Allih ibn Mas‘ud, said.
+Zainab, wife of ‘Abd
+Allih ibn Mas‘ud, said.
 
 The Messenger of Allsh,
 
@@ -6552,7 +6751,9 @@ J
 
 he said the Maghrib prayer three rak'as and after it
 
-two rak'as, and he said the 'Isha’ prayer four rak'as; and he said the Zuhr prayer, when journeying, two rak'as and after it two rak'as, and the 'Asr tw'o rak'as and there was nothing after it, and the Maghrib three rak'as and after it two rak'as.
+two rak'as, and he said the
+'Isha’ prayer four rak'as; and he said the Zuhr prayer, when journeying, two rak'as and after it two rak'as, and the 'Asr tw'o rak'as and there was nothing after it, and the
+Maghrib three rak'as and after it two rak'as.
 
 ^ ^ ^ ^ ^ > 0 ^ ,atS\ J ^ ^jCjS j libJUu
 
@@ -6620,7 +6821,8 @@ mosque ; he said, Teach
 me, O Messenger of Allah !
 He said :
 
-“When th9U risest for the prayer, then perform the ablution in a right manner, then turn thy face towards the Qibla, then say Allahu Akbar, then recite what thou canst afford of the Qur’Sn, then bow down until thou art at rest in bowing down (ruku‘), then raise thyself up until thou art firm in the standing posture, then fall down in prostration until thou art at rest in prostration, then raise thyself up until thou art at rest in sitting, then fall down in prostration until thou art at rest in prostration, then raise thyself up until thou art at
+“When th9U risest for the prayer, then perform the ablution in a right manner, then turn thy face towards the Qibla, then say
+Allahu Akbar, then recite what thou canst afford of the Qur’Sn, then bow down until thou art at rest in bowing down (ruku‘), then raise thyself up until thou art firm in the standing posture, then fall down in prostration until thou art at rest in prostration, then raise thyself up until thou art at rest in sitting, then fall down in prostration until thou art at rest in prostration, then raise thyself up until thou art at
 
 lil JLii ^1 J b
 
@@ -6827,7 +7029,12 @@ Prayer-Service
 
 141
 
-then he said Allahu Akbar when he bowed down for ruka* ; then he said, “Allsh listens to him who praises Him when he raised his back from ruku‘; then he said while he was standing, “Our Lord, Thine is the praise ” ; then he said Allahu Akbar when he fell down (in sajda) ; then he said Allahu Akbar when he raised his head ; then he said Allahu Akbar when he performed the (second) sajda ; tAen he said Allahu Akbar when he raised his head; then he did this in the whole of his prayer until .he finished it, and he said Allahu Akbar when he rose from the sitting posture after two (rak‘as").
+then he said Allahu Akbar when he bowed down for ruka* ; then he said, “Allsh listens to him who praises
+Him when he raised his back from ruku‘; then he said while he was standing,
+“Our Lord, Thine is the praise ” ; then he said
+Allahu Akbar when he fell down (in sajda) ; then he said Allahu Akbar when he raised his head ; then he said Allahu Akbar when he performed the (second) sajda ; tAen he said Allahu
+Akbar when he raised his head; then he did this in the whole of his prayer until .he finished it, and he said Allahu Akbar when he rose from the sitting posture after two
+(rak‘as").
 
 (B. 10 : 117.)
 
@@ -6864,7 +7071,8 @@ The Messenger of
 AllSf) IXBCe and bleMlnilH nca/l fn
 
 Allan, „( Allah bo on iiiui, useo to remain silent between the (opening) takbir and the recital (of the Qur’an) — I think, he said — a little.
-I said. May my father and my mother be thy sacrifice, O Messenger of AllSh ! thy silence between the takbir and the recital, what sayest thou (in that interval) ? He said, “ I say :
+I said. May my father and my mother be thy sacrifice,
+O Messenger of AllSh ! thy silence between the takbir and the recital, what sayest thou (in that interval) ? He said, “ I say :
 
 ‘ O Allah ! Keep faults as distant from me as the east is distant from the west ;
 O Allah ! cleanse me of all faults as a white cloth is cleansed of dirt; O
@@ -6875,7 +7083,8 @@ Allah! wash away my faults
 
 jo Jls ^ \ *
 
-^ ^ ^ ^ ^ ^ US'. ^
+^ ^ ^ ^ ^ ^
+US'. ^
 
 ^ ^
 
@@ -6925,7 +7134,9 @@ Aiish, ra.i.teW.r.s': used to say, when he opened the prayer :
 
 (AD-Msh.4:ll.)
 
-*1 ^ Anas reported that The Prophet, be on him*! aud Abu Bakr and ‘Umar used to open the prayer with al-hamdu lillahi Rabbi-l-’alamtn.'^
+*1 ^ Anas reported that
+The Prophet, be on him*! aud Abu Bakr and
+‘Umar used to open the prayer with al-hamdu lillahi Rabbi-l-’alamtn.'^
 
 (B. 10 : 89.)
 
@@ -6967,7 +7178,8 @@ AllaVi P«ace and blesHinitfl •
 
 Allall, Qf Allah be on him, 5dlU .
 
-“ When you pray, set right your ranks ; then one of you should act as your im3m, so when he says the takbir, say the takbir, and when he says gh^airi-Umaghdzub-i ‘alai-him wa la-dzal-Ixn, say amtna,'® Allah will accept your prayer.
+“ When you pray, set right your ranks ; then one of you should act as your im3m, so when he says the takbir, say the takbir, and when he says gh^airi-Umaghdzub-i ‘alai-him wa la-dzal-
+Ixn, say amtna,'® Allah will accept your prayer.
 
 (M-Msh. 4:12.)
 
@@ -6991,7 +7203,8 @@ i \,Jj, ^ULi /a^l
 
 -•a* ^
 
-Jls lil UiaJl'b/ J
+Jls lil
+UiaJl'b/ J
 
 J' i
 
@@ -7008,9 +7221,11 @@ Prayer-Service
 
 145
 
-C Abd Qatida reported XO that
+C Abd Qatida reported
+XO that
 
-TViP PronVlPf peace and bleMlngb I ne r tupnet, of Allah be on him.
+TViP PronVlPf peace and bleMlngb
+I ne r tupnet, of Allah be on him.
 
 used to recite Umm al-- l ^
 
@@ -7020,7 +7235,8 @@ o\ SiliS (j\ . j fr- > 0
 
 fl-J
 
-Kitah (the FcUiha) and along with it another sura in the first two rak'as of Zuhr and 'Asr prayers, and now and then he made us
+Kitah (the FcUiha) and along with it another sura in the first two rak'as of
+Zuhr and 'Asr prayers, and now and then he made us
 
 ^ ^ ^ » £
 
@@ -7032,7 +7248,8 @@ to lengthen (recital) in the first rak‘a.*® (B. 10 : 109.)
 
 Abu RSfi* said,
 
-I said with AbU Huraira the ‘Ishi’ prayer, and he recited Idha-s-sama u-n^aqqat (ch. 84), and performed sajda”. I enquired from him, and
+I said with AbU
+Huraira the ‘Ishi’ prayer, and he recited Idha-s-sama u-n^aqqat (ch. 84), and performed sajda”. I enquired from him, and
 
 jLi jl
 
@@ -7081,7 +7298,8 @@ our Lord ! Grant me protection, O Allah ! "
 
 ^ ^ lb ^ ^
 
-■4 Hudhaifa reported that He prayed with the
+■4 Hudhaifa reported that
+He prayed with the
 
 Prnnhor peace and blesRinse and
 
@@ -7126,7 +7344,8 @@ peace and bleseings p of Allah he on him.
 
 when he raised
 
-day Pro-
+day
+Pro-
 So
 his
 
@@ -7154,7 +7373,8 @@ thrice at least, as other hadith show.
 
 A Manual of Hadith
 
-finished (the prayer), he said, “ Who uttered (the words) ? ” The man said, I. He said, “ I saw over thirty angels hastening who should write them first.”** (B. 10:126.)
+finished (the prayer), he said, “ Who uttered (the words) ? ” The man said,
+I. He said, “ I saw over thirty angels hastening who should write them first.”** (B. 10:126.)
 
 Abo Huraira said,
 
@@ -7164,7 +7384,8 @@ AllsVi Poac« and bloRHin«B
 
 senger oi /Mian, on him.
 
-raised his head saying, ” Allah listens to him who praises Him, our Lord ! and Thine is the praise,” he used to pray for some people mentioning them by name and said :
+raised his head saying, ” Allah listens to him who praises Him, our Lord ! and
+Thine is the praise,” he used to pray for some people mentioning them by name and said :
 
 (JU ^ <Jls Uli
 
@@ -7190,7 +7411,11 @@ aJL^ ^yji J
 
 ^ » ^0000 » ^ • mt ^^00
 
-” O Allah ! Deliver Walid ibn al-Walid and Salama ibn Hisham and Ayyash ibn Abi Rabi'a and the weak from among the believers ; O Allah ! make severe Thy hold on Mudrar and make these to
+” O Allah ! Deliver
+Walid ibn al-Walid and
+Salama ibn Hisham and
+Ayyash ibn Abi Rabi'a and the weak from among the believers ; O Allah ! make severe Thy hold on
+Mudrar and make these to
 
 >00
 
@@ -7215,7 +7440,8 @@ Prayer-Service
 
 149
 
-them years (of draught) like the years of Joseph ” " (B. 10 : 128.)
+them years (of draught) like the years of Joseph ” "
+(B. 10 : 128.)
 Aba Huraira said,
 
 The Messenger of
@@ -7236,7 +7462,8 @@ I-*
 
 22 Ibn ‘Abbas said,
 
-The Messenger of AWsSVl W«««>nBi Iicorl tn
+The Messenger of
+AWsSVl W«««>nBi Iicorl tn
 
 nuan, ot Allmb b« on him, USCO tO
 
@@ -7270,9 +7497,12 @@ peftoo and hleBBitiftH iic •
 
 of Allab be on him, SaiQ tO US .
 
-“ Do not say. Peace be on Allih, for Allah is the Author of peace ; but say, ‘ All services rendered by words and bodily actions and sacrifice of wealth are due to Allah.
-Peace be on Thee, O Prophet ! and the mercy of AllSh and His blessings.
-Peace be on us and the righteous servants of Allah,' — for when you say this, it reaches every servant (of Allah) in heaven and in earth—* I bear witness that none deserves to be wor-
+“ Do not say. Peace be on Allih, for Allah is the
+Author of peace ; but say, ‘ All services rendered by words and bodily actions and sacrifice of wealth are due to Allah.
+Peace be on Thee, O Prophet ! and the mercy of
+AllSh and His blessings.
+Peace be on us and the righteous servants of Allah,' — for when you say this, it reaches every servant (of
+Allah) in heaven and in earth—* I bear witness that none deserves to be wor-
 
 lii O J15 JL^
 
@@ -7317,7 +7547,8 @@ Prayer-Service
 
 251
 
-shipped but Allah, and I bear witness that Muhammad is His servant and His Messenger.’ Then one should- choose any petition which he likes most and pray (to Allah).®*
+shipped but Allah, and I bear witness that Muhammad is His servant and
+His Messenger.’ Then one should- choose any petition which he likes most and pray (to Allah).®*
 
 (B. 10 ; 150.)
 
@@ -7331,7 +7562,8 @@ j 3 iJUi^ (1)1
 
 ‘Abd Allih ibn Mas'Qd said,
 
-I was saying prayers, and the Prophet, Sfeseings'ol on "him! was present and Abu Bakr aA‘d ‘Umar were with him. When I assumed the sitting posture, I began with extolling Allah, then I repeated sola on the Prophet,
+I was saying prayers, and the Prophet, Sfeseings'ol on "him! was present and Abu
+Bakr aA‘d ‘Umar were with him. When I assumed the sitting posture, I began with extolling Allah, then I repeated sola on the Prophet,
 
 peaco ami blessinffB ^Upn T nravprl of Allah be on him. tncn i prayeu
 
@@ -7378,7 +7610,14 @@ He said, “ Say :
 
 i jJ j5 Jii s
 
-‘O Allih! Exalt Muhammad and the true followers of Muhammad as Thou didst exalt Abraham and the true followers of Abraham, for Thou are Praised, Magnified. O Allah ! Bless Muhammad and the true followers of Muhammad as Thou didst bless Abraham and the true followers of Abraham, for Thou are Praised, Magnified.” ** (B. & M.-Msh. 4 : 16.)
+‘O Allih! Exalt Muhammad and the true followers of Muhammad as Thou didst exalt
+Abraham and the true followers of Abraham, for
+Thou are Praised, Magnified. O Allah ! Bless
+Muhammad and the true followers of Muhammad as
+Thou didst bless Abraham and the true followers of
+Abraham, for Thou are
+Praised, Magnified.” **
+(B. & M.-Msh. 4 : 16.)
 
 Jp j Jp ^ya ^ \
 
@@ -7416,13 +7655,16 @@ Prayer-Service
 
 15J
 
-*A'i^a reported that The Messenger of
+*A'i^a reported that
+The Messenger of
 
 Allah, used to
 
 say in his prayers :
 
-** O Allah ! I seek refuge in Thee from the punishment of the grave,*" and I seek refuge in Thee from the tribulation of al-Masllh al-Dajjal” (the Anti-Christ), and I seek
+** O Allah ! I seek refuge in Thee from the punishment of the grave,*" and
+I seek refuge in Thee from the tribulation of al-Masllh al-Dajjal” (the
+Anti-Christ), and I seek
 
 d\
 
@@ -7452,9 +7694,11 @@ refuge in Thee from the trials of life and the trials of death ; O AllSh ! I see
 
 The Messenger of
 
-AllsVi peace and blesBlDtfs Allan, of be on him, USeU
+AllsVi peace and blesBlDtfs
+Allan, of be on him, USeU
 
-to utter taslim on his right hand side, " Peace be on you and the mercy of Allah ", until the white of his right cheek could be seen, and on his left, Peace be on you and the mercy of Allah ”, until the white of his left cheek could be seen.*'^
+to utter taslim on his right hand side,
+" Peace be on you and the mercy of Allah ", until the white of his right cheek could be seen, and on his left, Peace be on you and the mercy of Allah ”, until the white of his left cheek could be seen.*'^
 
 (AD-Msh. 4 : 17.)
 
@@ -7522,7 +7766,11 @@ prayer, he used to resort to ^ , ,
 
 isti^far thrice, and said : Jl* J LiLT
 
-“ O Allah ! Thou art the Author of peace and from Thee is peace. Blessed art Thou, O Lord of Glory and Honour.”
+“ O Allah ! Thou art the
+Author of peace and from
+Thee is peace. Blessed art
+Thou, O Lord of Glory
+and Honour.”
 
 (M-Msh. 4 : 18.)
 
@@ -7542,7 +7790,8 @@ D: ^ 0^-r*
 
 TVio PrnrhViAi- Peace and blessings
 
-i ne rropnet, of Allah be on him. led them in the Zuhr (prayer), and he stood up after the first two rak'as and did not sit, and the people
+i ne rropnet, of Allah be on him. led them in the Zuhr
+(prayer), and he stood up after the first two rak'as and did not sit, and the people
 
 is
 
@@ -7576,7 +7825,8 @@ The Messenger
 
 of
 
-Alisfi peace and blesBingB coirl • Allan, of Allah be on him. SalQ .
+Alisfi peace and blesBingB coirl •
+Allan, of Allah be on him. SalQ .
 
 “ When one of you has a doubt about his prayer and he does not know how many rak'as he has said, whether three or four, let him dismiss the doubt and
 
@@ -7614,11 +7864,13 @@ Prnn Vi blessingB
 
 rropnet, of Allah be on him.
 
-I never saw him saying the sunna while journeying.®^ (B. 18:11.)
+I never saw him saying the sunna while journeying.®^
+(B. 18:11.)
 
 O ‘Abbas said,
 
-OO The Prophet, taonwm*! Stayed for nineteen days shortening the prayer, so when we were in journey for nineteen days we shortened, and when it was above that we completed (the prayer).®* (B. 18 : 1.)
+OO The Prophet, taonwm*! Stayed for nineteen days shortening the prayer, so when we were in journey for nineteen days we shortened, and when it was above that we completed (the prayer).®*
+(B. 18 : 1.)
 
 ☆ 1^*4
 
@@ -7690,7 +7942,8 @@ J j \ d\ CrJ ^ >
 
 Friday Service
 
-oi'*htaI! was that held in the mosque of ‘Abd al-Qais at JuwS^3 in Bahrain.^
+oi'*htaI! was that held in the mosque of ‘Abd al-Qais at
+JuwS^3 in Bahrain.^
 
 (B. 11 : 11.) .
 
@@ -7704,7 +7957,11 @@ oi'*htaI! was that held in the mosque of ‘Abd al-Qais at JuwS^3 in Bahrain.^
 I^ukaim wrote to Ibn
 ShihSb.
 
-What is thy opinion — should I hold the Friday service? And Ruzaiq was manager of a certain land on which he worked and there was a party of Negroes and others besides them th^re, and Ruzaiq was then the governor of Aila* So Ibn Shihab wrote, while I heard, commanding him to hold the Friday service.® (B. 11 : 11.)
+What is thy opinion — should I hold the Friday service? And Ruzaiq was manager of a certain land on which he worked and there was a party of
+Negroes and others besides them th^re, and Ruzaiq was then the governor of Aila*
+So Ibn Shihab wrote, while
+I heard, commanding him to hold the Friday service.®
+(B. 11 : 11.)
 
 kj) ^y. Jl5-t
 
@@ -7769,11 +8026,14 @@ Friday services making light of it, AllSh sets a seal on his heart."
 
 Ibn ‘Umar said.
 
-A wife of ‘Umar used to attend the morning and ‘Ish3’ prayers in congregation in the mosque. It was said to her. Why dost thou go forth and thou knowest that ‘Umar does not like this and is averse (to it).
+A wife of ‘Umar used to attend the morning and
+‘Ish3’ prayers in congregation in the mosque. It was said to her. Why dost thou go forth and thou knowest that ‘Umar does not like this and is averse (to it).
 She said. What prevents him from prohibiting me ?
-He said. What prevents him is the saying of the Messenger of Allah :
+He said. What prevents him is the saying of the
+Messenger of Allah :
 
-“ Do not prohibit the handmaids of Allah from attending the mosques of Allah.”* (B. 11:12.)
+“ Do not prohibit the handmaids of Allah from attending the mosques of
+Allah.”* (B. 11:12.)
 
 cJ w C/} -- • t
 
@@ -7837,7 +8097,8 @@ peace and blessings AKtT Ralrr
 
 of Allah bo on him. A DU D3.KT
 
-and 'Umar, was sounded when the imam ascended the pulpit ; but when (the time of) 'U^man came and the number of people became very great, he added a third call at the ZaurS’.* (B. 11 : 21.)
+and 'Umar, was sounded when the imam ascended the pulpit ; but when (the time of) 'U^man came and the number of people became very great, he added a third call at the ZaurS’.*
+(B. 11 : 21.)
 
 Oil lil
 
@@ -7881,7 +8142,8 @@ A Manual of Hadi^
 
 'S
 
-Messenger of Allih, S'** Snhtal^'” saying.
+Messenger of Allih, S'**
+Snhtal^'” saying.
 
 . “It is incumbent on
 
@@ -8072,7 +8334,8 @@ Friday) al-Sajda (ch. 32) " ^
 
 *-*• 9 » C» ^9 9 ^
 
-and Hal ata ‘ala-l-insani (ch. 76) in the morning
+and Hal ata ‘ala-l-insani
+(ch. 76) in the morning
 
 prayer, and al-Jumu'a ^Q)[\ ^
 
@@ -8116,11 +8379,13 @@ I Ibn ‘Umar reported that.
 
 The Messenger of
 
-A 11? Vi peace and bloBsines Aiiail, of Allah be on him, IHCn-
+A 11? Vi peace and bloBsines
+Aiiail, of Allah be on him, IHCn-
 
 tioned Ramadan and said :
 
-“ Do not keep the fast until you see the new moon, and do not discontinue the keeping of fast until you see it (again), and if it be veiled to you (by cloud, etc.), have it measured.” (B. 30 : 11.)
+“ Do not keep the fast until you see the new moon, and do not discontinue the keeping of fast until you see it (again), and if it be veiled to you
+(by cloud, etc.), have it measured.” (B. 30 : 11.)
 
 2 Ibn ‘Umar reported that.
 The Messenger of
@@ -8195,7 +8460,8 @@ Wireless, however, has made uniformity possible even if the actual appearance of
 A Manual of Hadi^
 
 4 Ibn ‘Abbis reported that.
-The Prophet, gjS!SS„'S^ said two rak‘as of prayer on the day of the Fitr, and he did not say any prayer before it, nor after it; then he came to the women and with him was Bilil, ^and he commanded them to give charity ; so they began to throw away (their ornaments), — a woman gave away her ear-ring and her necklace.’ (B. 13 : 8.)
+The Prophet, gjS!SS„'S^ said two rak‘as of prayer on the day of the
+Fitr, and he did not say any prayer before it, nor after it; then he came to the women and with him was Bilil, ^and he commanded them to give charity ; so they began to throw away (their ornaments), — a woman gave away her ear-ring and her necklace.’ (B. 13 : 8.)
 
 IT Jibir ibn Samura said,
 
@@ -8213,7 +8479,8 @@ UcV C/-^'
 
 ^ ^ 00 .■*''* H**
 
-^ ^ 0 C 0>> -»-r» *r** ^ ^
+^ ^ 0
+C 0>> -»-r» *r** ^ ^
 
 \00 ^ 0^
 
@@ -8227,7 +8494,9 @@ Charity in the Holy Prophet's day was directed as much towards the defence of th
 
 169
 
-The Prophet, S?!fiU“g,«?2SS; uttered takbirs in both Td services seven times in the first (rak‘a) before the recitation (of the FStiha), . and five times in the second (rak‘a) before recitation.* (Tr-Msh. 4 : 47.)
+The Prophet, S?!fiU“g,«?2SS; uttered takbirs in both Td services seven times in the first (rak‘a) before the recitation (of the FStiha), . and five times in the second
+(rak‘a) before recitation.*
+(Tr-Msh. 4 : 47.)
 
 J cr-ifll j
 
@@ -8239,7 +8508,8 @@ J J U-. JjVI
 
 rn Umm ‘Afiyya said,
 
-' We (women) were commanded to go forth on the day of ‘Id, in so far as to make a virgin leave her curtain and to require (even) menstruating wo-
+' We (women) were commanded to go forth on the day of ‘Id, in so far as to make a virgin leave her curtain and to require
+(even) menstruating wo-
 men tO{|:urn out ; and they
 (the women) were behind the men, and they uttered the takbir along with their takbir, and they made their supplications along with their supplications, hoping for the blessings of that day and its purification.*
 
@@ -8278,7 +8548,8 @@ A Manual of Hackih
 
 (j} 0*^ (j** ^ t/*^”A
 
-8 Anas ordered his slave Ibn Abi *Utba at ZSwiya,
+8 Anas ordered his slave
+Ibn Abi *Utba at ZSwiya,
 
 so he gathered together the people of his household and his sons, and held prayer service just as the residents of the towns hold prayer service and utter takbirs.
 
@@ -8288,7 +8559,8 @@ Anas said.
 
 The Messenger of
 
-AII^Ti peace and blesflingB J:J Allan, of Allah be on him, nOt
+AII^Ti peace and blesflingB J:J
+Allan, of Allah be on him, nOt
 
 go out on the morning of the day of the Fitr till he had eaten some dates."
 
@@ -8322,9 +8594,11 @@ Ibn ‘Abbas said.
 
 The Messenger of
 
-Allah peace and bloBHlntfs Allan, Qi Allah be on him, USea tO
+Allah peace and bloBHlntfs
+Allan, Qi Allah be on him, USea tO
 
-take a bath on the day of the Fitr and the day of the A^zha. (IM. 5 : 166.)
+take a bath on the day of the Fitr and the day of the
+A^zha. (IM. 5 : 166.)
 
 OB Jls,j^L^ cf\ *
 
@@ -8335,7 +8609,8 @@ be eaten before prayer. According to another hadith, food should be taken on the
 
 n it is reported on the authority of 'Abd Alllh ibn Bust that.
 
-He went forth with the people on the day of the Fitr or the Adzha, and disapproved of the delay of the imam and said. We used to have finished by this time ; and it was the time of the prayer after sunrise.’ (IM. 5:170. ) ■1 ^ Jabir said,
+He went forth with the people on the day of the
+Fitr or the Adzha, and disapproved of the delay of the imam and said. We used to have finished by this time ; and it was the time of the prayer after sunrise.’ (IM. 5:170. ) ■1 ^ Jabir said,
 
 The Prophet,
 
@@ -8388,7 +8663,8 @@ that greater numbers of the public might see with their own eyes that Muslims so
 
 A Manual of Hadith
 
-that we say prayers, then we go back and sacrifice (an animal) ; so whoever does (this) abides by our sunna.”* (B. 13 : 3. )
+that we say prayers, then we go back and sacrifice
+(an animal) ; so whoever does (this) abides by our sunna.”* (B. 13 : 3. )
 
 ☆
 
@@ -8398,9 +8674,11 @@ A Abo Huraira said,
 
 The Messenger of
 
-Allsk peace and bletflingB csiirl • Allan, of AUahbeon him, SaiQ .
+Allsk peace and bletflingB csiirl •
+Allan, of AUahbeon him, SaiQ .
 
-“ Whoever has the means but does not sacrifice (an animal), let him not come to our place of prayer.” (Ah. II, 321.)
+“ Whoever has the means but does not sacrifice
+(an animal), let him not come to our place of prayer.” (Ah. II, 321.)
 
 jl* i
 
@@ -8416,7 +8694,8 @@ Jabir said.
 
 The Messenger of
 
-AllaVi peace and bleBRings coirl Allan, of Allah be on him, SaiU,
+AllaVi peace and bleBRings coirl
+Allan, of Allah be on him, SaiU,
 
 *‘ Do not slaughter but a musinna, unless it is difficult for you (to get it) ; in that case, slaughter a jadh<t‘<i from among the sheep.^® (M-Msh. 4 : 48.)
 
@@ -8473,7 +8752,8 @@ JUi aO- jbli LU..;aJl ^
 
 Si^^fiir/said,
 
-“ (Sacrifice of)“ a cow (suffices) for seven, and that of a camel for seven. ’
+“ (Sacrifice of)“ a cow
+(suffices) for seven, and that of a camel for seven. ’
 
 (M-Msh.4:48.)
 
@@ -8510,13 +8790,15 @@ A Manual of Hadi^
 
 iO Al-Adzha lasts two ^ it)
 
-days after the day of Adzha.** (M-Msh. 4: 48.)
+days after the day of
+Adzha.** (M-Msh. 4: 48.)
 
 ^ Q Ibn ‘Umar said,
 
 A / The Messenger of
 
-Allah peace and blesaingfl Allan, of AUab be on him, Hiaae
+Allah peace and blesaingfl
+Allan, of AUab be on him, Hiaae
 
 the charity of the Fitr — one
 
@@ -8579,7 +8861,8 @@ Under present conditions money -value of the sa' would be about four bnnas in In
 
 The Messenger of
 
-A 1 1 5 Vi P®*oe and blesvinga ^ ^ Aiially Qf Allah be on him, ®P
+A 1 1 5 Vi P®*oe and blesvinga ^ ^
+Aiially Qf Allah be on him, ®P
 
 pointed me to guard the . charity of Rama^Sn.^^
 
@@ -8587,7 +8870,8 @@ pointed me to guard the . charity of Rama^Sn.^^
 
 Ibn ‘Umar said,
 
-^ A Two ‘Ids occurred together” in the time of the Messenger of Allah,
+^ A Two ‘Ids occurred together” in the time of the
+Messenger of Allah,
 
 so he performed the (‘Id) prayer with the people, then said ; “ Whoever desires to come to the
 Friday | service, he may
@@ -8595,7 +8879,8 @@ come ; and whoever desires to remain absent, he may remain absent.”
 
 (IM. 5 : 166.)
 
-‘A’isha reported that, AbnBakr paid her a visit in the days of Mina, and with her were two girls playing on a tambourine
+‘A’isha reported that,
+AbnBakr paid her a visit in the days of Mina, and with her were two girls playing on a tambourine
 
 0 * ^ 00 00 00
 W0
@@ -8611,7 +8896,8 @@ til ?Li L^'UiJ Aa!* 1X| jjb
 
 i-* -•
 
->^ 0 ' 0000>00 00 ^ 00 ^^ V f ^ ^ * V ^
+>^ 0 ' 0000>00 00 ^ 00 ^^
+V f ^ ^ * V ^
 
 » 40 004^ 0t 400 00 40 00 >00
 
@@ -8631,7 +8917,8 @@ A Manual of HaM^
 
 and beating (it), and the
 
-PrnnTiof peace ud bleMings UaJ “fOpnet, of Allah be on him,
+PrnnTiof peace ud bleMings UaJ
+“fOpnet, of Allah be on him,
 
 covered himself up with his cloth. Abe Bakr upbraided them, but the
 
@@ -8640,7 +8927,9 @@ P6fli06 ftnd bl6BBin^8 fin.
 rropnei:, of Allah be on him,
 
 covered his face and said:
-“ Leave them alone, 0 Abn Bakr! for these are the days of Id.” (B. 13 : 25.)
+“ Leave them alone, 0 Abn
+Bakr! for these are the
+days of Id.” (B. 13 : 25.)
 
 I 9 ^ X
 
@@ -8656,7 +8945,8 @@ P (
 
 CHAPTER XIII
 
-SUPEREROGATORY PRAYERS (TAHAJJUD, WITR AND TARAWlH)
+SUPEREROGATORY PRAYERS
+(TAHAJJUD, WITR AND TARAWlH)
 
 1. ** And during a part of the night forsake sleep by prayer,
 beyond what is incumbent on thee ; maybe thy Lord will raise thee to a position of great glory ” (17 ; 79).
@@ -8689,7 +8979,8 @@ The Messenger of AllSh,
 
 peace and blesilDgf coi/l of Allah be on him. 5alU,
 
-“ Our Lord, blessed and exalted is He, descends every night to the nearest heaven when the latter one- third of the night remains, (and) says, Is there any one who calls upon Me so that I may accept of him, who asks of Me so that I may grant him, who seeks forgiveness of Me so that I may forgive him
+“ Our Lord, blessed and exalted is He, descends every night to the nearest heaven when the latter one- third of the night remains, (and) says, Is there any one who calls upon
+Me so that I may accept of him, who asks of Me so that I may grant him, who seeks forgiveness of Me so that I may forgive him
 
 (B. 19 : 14.)
 
@@ -8740,7 +9031,8 @@ peace and blessings qa. nitfVif-
 
 of Allah be on him, nigaU. OUC
 
-said, (Sometimes) seven (rak,‘as), (sometimes) nine and (sometimes) eleven.
+said, (Sometimes) seven
+(rak,‘as), (sometimes) nine and (sometimes) eleven.
 
 cJU Jtf (3 J
 
@@ -8768,7 +9060,8 @@ pncLf of Allah be on him, Wnilc ne
 
 was on ♦•he pulpit, What dost thou say about the night prayer ? He said :
 
-“Two (rak‘as) at a time; and when one of you knows (that) the dawn (is near), he should add one (rak‘a) — this will make his prayer witr.”
+“Two (rak‘as) at a time; and when one of you knows (that) the dawn
+(is near), he should add one (rak‘a) — this will make his prayer witr.”
 
 (B. 8 : 84.)
 
@@ -8828,9 +9121,13 @@ bfAiiiJi be on him. commanaea me to say the witr before going to sleep.*
 
 (B. 14 : 2.)
 
-7 Al-I^3an ibn ‘All said, Thfe Messenger of Allah, SnaJiffSi’M: taught me sentences to be repeated in the qijnllt* in witr :
+7 Al-I^3an ibn ‘All said,
+Thfe Messenger of Allah,
+SnaJiffSi’M: taught me sentences to be repeated in the qijnllt* in witr :
 
-“ O Allih ! Guide me among those whom Thou hast guided, and preserve me among those whom Thou hast preserved, and befriend me among those whom/fThou hast befriended, and bless me in what Thou hast granted, and save me from the evil of what Thou hast ordered, for Tjiou dost order, and no order over-rides Thy order; surely he is not disgraced whom Thou befriendest ; blessed art Thou, our Lord ! and highly exalted.” (AD-Msh. 4 : 35.)
+“ O Allih ! Guide me among those whom Thou hast guided, and preserve me among those whom
+Thou hast preserved, and befriend me among those whom/fThou hast befriended, and bless me in what
+Thou hast granted, and save me from the evil of what Thou hast ordered, for Tjiou dost order, and no order over-rides Thy order; surely he is not disgraced whom Thou befriendest ; blessed art Thou, our Lord ! and highly exalted.” (AD-Msh. 4 : 35.)
 
 our
 
@@ -8906,7 +9203,8 @@ before or after the performance of the rukG' ; in the congregational service it 
 
 Supererogatory Prayers 183
 
-‘Umar said, This innovation is very good ; and the part (of the night) in which they sleep is better than that in which they stand saying prayers — he meant the latter part of the night ; and the people stood praying in the first part.®
+‘Umar said, This innovation is very good ; and the part
+(of the night) in which they sleep is better than that in which they stand saying prayers — he meant the latter part of the night ; and the people stood praying in the first part.®
 
 (B. 31:1.)
 
@@ -8940,7 +9238,8 @@ of Allah be on him, USeO tO Ueacn
 
 US isti^hara in all matters, as he used to teach us a chapter of the Qur'3n. He said :
 
-“ When one of you intends the doing of a thing, he should say two rak'as ^ besides the obligatory prayers, then he should pray— 0 AllSh! I desire Thy blessing by Thy knowledge, and I beg of Thee to give
+“ When one of you intends the doing of a thing, he should say two rak'as ^ besides the obligatory prayers, then he should pray—
+0 AllSh! I desire Thy blessing by Thy knowledge, and I beg of Thee to give
 
 J J Oo j}^ ^
 
@@ -9002,7 +9301,8 @@ my living and the result of 3 3 (3 <3
 
 my affair — or he said, in ^ ^
 
-the present state of my affair dnd in its future — then ordain it for me and make it easy for me and bless (me) therein ; and if Thou knowest that this affair is evil for me in the matter of my religion and my living and the result of my affair — or he said, in the present state of my affair and in its future — then turn it away from me and turn me away from it and ordain what is good
+the present state of my affair dnd in its future — then ordain it for me and make it easy for me and bless (me) therein ; and if
+Thou knowest that this affair is evil for me in the matter of my religion and my living and the result of my affair — or he said, in the present state of my affair and in its future — then turn it away from me and turn me away from it and ordain what is good
 
 ) I#.-
 
@@ -9078,7 +9378,8 @@ A D t <0)1
 
 >-^l ® c?;'
 
-qira'a in the eclipse prayer ; and when he finished his recital he pronounced the takbir and performed the rukn’ ; and when he raised (his head) from the ruku’, he said, ”All3h listens to him who praises Him. Our
+qira'a in the eclipse prayer ; and when he finished his recital he pronounced the takbir and performed the rukn’ ; and when he raised
+(his head) from the ruku’, he said, ”All3h listens to him who praises Him. Our
 
 ■go
 
@@ -9208,7 +9509,8 @@ you.” ^ (Ah-Msh. 5:3.)
 
 The Messenger of
 
-A lloVi peace and blessintfs coi/l • Aiidil, of Allah be on him. odlU .
+A lloVi peace and blessintfs coi/l •
+Aiidil, of Allah be on him. odlU .
 
 “ When you visit a sick
 
@@ -9234,7 +9536,8 @@ you say." (M-Msfe. 5 : 3.)
 
 The Messenger of
 
-AllsVi peace and blesfllnss Iri'ccArl Alldllf of Allah be on him* KlbSca
+AllsVi peace and blesfllnss Iri'ccArl
+Alldllf of Allah be on him* KlbSca
 
 ‘Uthmin ibn Maz'On while
 
@@ -9256,7 +9559,8 @@ it At- Alio Vi peace and blessings
 
 ger OI /Allan, of Allah be on him.
 
-we visited Abu Saif, the blacksmith, and ^e was IbrShim's foster-father.
+we visited Abu Saif, the blacksmith, and ^e was
+IbrShim's foster-father.
 
 » 0 ^ 0 0 ^ 0 m 0
 
@@ -9296,12 +9600,17 @@ Burial Service
 
 191
 
-The Messenger of Allah, raA'S.'sriiss: took ibrahim (in his arms) and kissed him and smelt him. Then we visited him after this while Ibrahim was yielding up his spirit: so tears began to flow from the eyes of the Messenger of Allah,
+The Messenger of Allah, raA'S.'sriiss: took ibrahim
+(in his arms) and kissed him and smelt him. Then we visited him after this while Ibrahim was yielding up his spirit: so tears began to flow from the eyes of the Messenger of Allah,
 
 peaea and bleuinga « A L, J ^1 p ^Vk of Allah be on him. ai-ixan-
 
-man ibn ‘Auf said to him, And thou too, O Messenger of Allah ? He said, “ O Ibn ‘ Auf ! That is compassion."
-Then He wept again and said:
+man ibn ‘Auf said to him,
+And thou too, O Messenger
+of Allah ? He said, “ O Ibn
+‘ Auf ! That is compassion."
+Then He wept again and
+said:
 
 “Surely the eye sheds tears and the heart grieves and we do not say but what the Lord is pleased with ; and we, O Ibrahim ! are full of grief on account of thy separation.” * *
 
@@ -9355,13 +9664,15 @@ of Allfth bo •
 
 on him, SdlU .
 
-“ He is not of us who slaps the cheeks and tears the garments and mourns like the mourning of the (days of) Ignorance.”
+“ He is not of us who slaps the cheeks and tears the garments and mourns like the mourning of the
+(days of) Ignorance.”
 
 (B. 23 : 35.)
 
 'Umar said.
 
-Leave them (the women) alone, weeping over Abu SulaimSn, so long as there is not throwing of dust on heads or wailing.* (B. 23 : 33.)
+Leave them (the women) alone, weeping over Abu SulaimSn, so long as there is not throwing of dust on heads or wailing.*
+(B. 23 : 33.)
 
 Jp ujC- ^ JU-n
 
@@ -9381,7 +9692,8 @@ peace and blesHinfin of Allah bo on him.
 
 said :
 
-“There is, from among the people, no Muslim who has three of his (children) dead before they have reached majority
+“There is, from among the people, no Muslim who has three of his
+(children) dead before they have reached majority
 
 JB JB Ji\ 3^_v
 
@@ -9442,7 +9754,8 @@ LJ' dliil Up^ UJi
 
 9 'A’i^a reported.
 
-The Messenger of Allah, S?ju?i!hbe“irhS£I was shrouded
+The Messenger of Allah,
+S?ju?i!hbe“irhS£I was shrouded
 
 a? ^ ^ 9 ^
 
@@ -9508,7 +9821,8 @@ sick person, to accept (the * " .* ‘'^•'' 1 " "
 
 invitation of) one who u-*'
 
-invites (to a dinner), to help the oppressed one, to execute the oath, to return the salutation, and to utter a prayer for the sneezer.* (B. 23:2.)
+invites (to a dinner), to help the oppressed one, to execute the oath, to return the salutation, and to utter a prayer for the sneezer.*
+(B. 23:2.)
 
 i ^ ‘Amir reported.
 
@@ -9561,7 +9875,8 @@ and visiting a sick person.
 
 A Manual of Hadith
 
-AllSh ! It is the bier of a Jew. He said :
+AllSh ! It is the bier of a
+Jew. He said :
 
 “When you see a bier, stand up.” ’ (B. 23 : 49.)
 
@@ -9570,7 +9885,8 @@ The Messenger of
 
 A llaVi POftce and bleMlngH cjo vp l-fip /\Uan, of Allah be on him, gaVC me
 
-news of the death of the Negus on the day on which he died. He went forth to the place of prayer and made the people stand in ranks and uttered four takblrs.^ (B. 23 : 4.)
+news of the death of the
+Negus on the day on which he died. He went forth to the place of prayer and made the people stand in ranks and uttered four takblrs.^ (B. 23 : 4.)
 
 lili Jtf
 
@@ -9619,7 +9935,8 @@ said :
 
 (AD-Msh. 5 : 5.)
 
-Ibn ‘Abbas reported, The Prophet,
+Ibn ‘Abbas reported,
+The Prophet,
 
 Sn"“him* K came to a grave apart from other graves, so he arranged the people into ranks and pronounced four takbirs.“ (B. 23:54.)
 
@@ -9681,7 +9998,8 @@ ZAj I prayed on a bier
 
 behind Ibn ‘AbbSs, and he
 
-recited the Fatiha and said, (I have done this) so that
+recited the Fatiha and said,
+(I have done this) so that
 
 Jlii
 
@@ -9742,13 +10060,15 @@ The burial service is thus an intercessory prayer for the deceased one. and any 
 A Manual of Ha^th
 
 ones and our old ones, and our males and our females.
-O Allah! Whom Thou keepest living among us cause him to live in submission to Thee, and whom Thou causest to die from among us make him die in faith. O Allah ! Do not deprive us of his reward, and do not make us fall into a trial after him."
+O Allah! Whom Thou keepest living among us cause him to live in submission to Thee, and whom
+Thou causest to die from among us make him die in faith. O Allah ! Do not deprive us of his reward, and do not make us fall into a trial after him."
 
 (AD-Msh. 5 : 5.)
 
 Hasan said.
 
-The FatifM should be recited over the child and then one should say, O Allah ! Make him for us a cause of recompense in the world to come and as one going before and a reward.^*
+The FatifM should be recited over the child and then one should say, O
+Allah ! Make him for us a cause of recompense in the world to come and as one going before and a reward.^*
 
 (B. 23 : 65.)
 
@@ -9807,7 +10127,8 @@ O C Jsbir said.
 The Prophet, gfe’Stn'S^
 
 gn^‘“hiSg gathered together in one cloth two men out of those who were killed in (the battle of) Uhud.
-Then he asked, “ Which of them knew more of the Qur’an ** ? When one of them was pointed out to him, he gave him precedence in the and said, ” I shall be a witness of these on the day of resurrection”.
+Then he asked, “ Which of them knew more of the
+Qur’an ** ? When one of them was pointed out to him, he gave him precedence in the and said, ” I shall be a witness of these on the day of resurrection”.
 And he commanded that they should be buried with their blood (on them) and they were not washed, nor
 
 ^ ^ ^ ^ ^
@@ -9870,7 +10191,8 @@ Muhammad reported without tracing it up to the Holy Prophet,
 
 TViP PrnriViPt- peace and bloBsinKb 1 ne rropnet, of Allah be on liim.
 
-threw on the dead body (at its burial) three handfuls of dust with both his hands, and he caused water
+threw on the dead body
+(at its burial) three handfuls of dust with both his hands, and he caused water
 
 (^iji 0^-tv
 
@@ -10056,7 +10378,8 @@ A Manual of Hadiik
 
 death, and I am sure that if ' \r'. 'T r '" tM ' r she had been able to speak ^
 
-she would have given in charity ; will she have a reward if I give in charity on her behalf ? He said, “Yes ’7* (B. 23 : 94.)
+she would have given in charity ; will she have a reward if I give in charity on her behalf ? He said,
+“Yes ’7* (B. 23 : 94.)
 
 It is reported on the authority of Sa‘d ibn
 
@@ -10074,7 +10397,9 @@ It is reported on the authority of Sa‘d ibn
 
 His mother died while jA j o\
 
-he was absent. So he said, O Messenger of Allah ! My mother died while I was absent ; will it benefit her if I give in charity on her behalf. He said, “Yes”. He said. Then I make thee a witness that my orchard Mi^raf is a
+he was absent. So he said,
+O Messenger of Allah ! My mother died while I was absent ; will it benefit her if I give in charity on her behalf. He said,
+“Yes”. He said. Then I make thee a witness that my orchard Mi^raf is a
 
 charity on her behalf.
 
@@ -10430,13 +10755,16 @@ West (2 : 177.) ” »
 
 (Tr-Msh. 6 : 6.)
 
-Ibn ‘Abbas reported, The Prophet,
+Ibn ‘Abbas reported,
+The Prophet,
 
-on'^”*hi^ sent Mu‘adh to Yaman and said :
+on'^”*hi^ sent Mu‘adh to
+Yaman and said :
 
 JIa* ^ I^Iaa
 
-“ Invite them to bear witness that there is no god but Allah and that I am the Messenger of Allah ; if they accept this, tell them that Allah has made obligatory on them five prayers in every day and night; if they accept this, tell them that Allah has made obligatory in their wealth
+“ Invite them to bear witness that there is no god but Allah and that I am the
+Messenger of Allah ; if they accept this, tell them that Allah has made obligatory on them five prayers in every day and night; if they accept this, tell them that Allah has made obligatory in their wealth
 
 ^ I ^ ^ ^ I
 
@@ -10509,7 +10837,8 @@ AllSiVi pe»ce and blessliiRB •
 
 Aixan oi bo on him, SaiQ .
 
-“I remit (zakat on) horses for riding and slaves for service; but pay the zakat on silver, one dirham out of every forty dirhams ; dnd there is no zakat if there are 190 dirhams, but when it reaches two hundred, there are (to be paid) out of it five dirhams (of zakat). (Tr-Msh. 6 : 1.)
+“I remit (zakat on) horses for riding and slaves for service; but pay the zakat on silver, one dirham out of every forty dirhams ; dnd there is no zakat if there are 190 dirhams, but when it reaches two hundred, there are (to be paid) out of it five dirhams
+(of zakat). (Tr-Msh. 6 : 1.)
 
 ^ ^ m ^ ^ ^ ^ ^ ^ ^
 
@@ -10532,7 +10861,8 @@ The Messenger
 
 of
 
-A11?Vk peace and bloRsiags cQirl • Allan of Allah be on him, ^“1'-* •
+A11?Vk peace and bloRsiags cQirl •
+Allan of Allah be on him, ^“1'-* •
 
 “ Whoever acquires wealth, there is no zakat on it until a year has passed over it.” *
 
@@ -10556,7 +10886,9 @@ Charity and Zakdt
 
 U Umm Salama said,
 
-I used to wear ornaments of gold. So I said, O Mes^nger of Allah !
+I used to wear orna-
+ments of gold. So I said,
+O Mes^nger of Allah !
 Is this hoard ? He said :
 
 “Whatever reaches the limit that thou shouldst pay zakat. out of it, and the zakat is paid thereon, it is not hoarding.” ®
@@ -10633,9 +10965,11 @@ t» 7
 
 A e When the Messenger
 
-nf Alla Vi Peaoe and blessingi Ai^A Ol Allan, of Allah be on him. aicvl
+nf Alla Vi Peaoe and blessingi Ai^A
+Ol Allan, of Allah be on him. aicvl
 
-and Aba Bakr became (his successor), and those of the Arabs who would disbelieve disbelieved, *Umar said. How dost thou fight people (who profess Isl3m), and the Messenger of Allih,
+and Aba Bakr became (his successor), and those of the
+Arabs who would disbelieve disbelieved, *Umar said. How dost thou fight people (who profess Isl3m), and the Messenger of Allih,
 
 peace and bleitings T
 
@@ -10660,8 +10994,10 @@ of property even though he happens to be an orphan. The guardian of the orphan i
 
 Charity and Zakat
 
-been commanded to continue fighting against people until they say, There is no god but Allah •; who-, ever says this will have his property and his life safe unless there is a due against him and his reckoning is with Allah.” (Aba Bakr) said, By Allah ! I shall fight those who make a difference between prayer and zakat, for zakat is a tax on property ; By Allah ! if they withhold from me even a she-kid which they used to make over to the Messenger of Allah, Sfea'sing? ”1 oi’ wm* I shall fight against them for their withholding it. ‘Umar said, By Allah!
-Allah opened the heart of Aba Bakr (to receive the truth), so I knew that it was true.* (B. 24 : 1.)
+been commanded to continue fighting against people until they say, There is no god but Allah •; who-, ever says this will have his property and his life safe unless there is a due against him and his reckoning is with Allah.” (Aba Bakr) said, By Allah ! I shall fight those who make a difference between prayer and zakat, for zakat is a tax on property ; By Allah ! if they withhold from me even a she-kid which they used to make over to the
+Messenger of Allah, Sfea'sing? ”1 oi’ wm* I shall fight against them for their withholding it. ‘Umar said, By Allah!
+Allah opened the heart of
+Aba Bakr (to receive the truth), so I knew that it was true.* (B. 24 : 1.)
 
 -lii Lin j I 4JI
 
@@ -10702,7 +11038,12 @@ aO The Messenger of
 
 Allah, appoint-
 
-ed a man from among the Asad to collect the zakat of Bann Sulaim — he was called Ibn al-Lutbiyya — so when he came to him, he called him to account for it.“
+ed a man from among the
+Asad to collect the zakat of
+Bann Sulaim — he was called
+Ibn al-Lutbiyya — so when
+he came to him, he called
+him to account for it.“
 
 (B. 24:67.)
 
@@ -10770,7 +11111,8 @@ Ibn ‘AbbSs said,
 
 Amber is not treasure trove ; it is a thing which the sea casts forth.
 
-And Hasan said, In amber and pearls one-fifth (shall be taken by the state ).^*
+And Hasan said, In amber and pearls one-fifth
+(shall be taken by the state ).^*
 
 (B. 24:65.)
 
@@ -10850,7 +11192,10 @@ peace and blessings •
 
 of Allah be on him, Said .
 
-“Fasting is an armour with which one protects oneself; so let not him (who fasts) utter immodest (or foui) speech, nor let him act in an ignorant manner ; and if a man quarrels with him or abuses him, he should say twice, I am fasting. And by Him in Whose hand is my soul, the odour of the mouth of one fasting is sweeter in the estimation of Allah than the odour of musk— he gives up his food and his drink and his (sexual) desire for My sake ; fasting is for Me and I will grant
+“Fasting is an armour with which one protects oneself; so let not him
+(who fasts) utter immodest
+(or foui) speech, nor let him act in an ignorant manner ; and if a man quarrels with him or abuses him, he should say twice,
+I am fasting. And by Him in Whose hand is my soul, the odour of the mouth of one fasting is sweeter in the estimation of Allah than the odour of musk— he gives up his food and his drink and his (sexual) desire for My sake ; fasting is for Me and I will grant
 
 Jli iJ
 
@@ -10920,7 +11265,8 @@ and read with him the
 
 Qur'an; so the Messenger
 
-nf AIIqVi poftoe and bleBBings <*1721 Q OI /\iian« of Allah be on him, WdS
+nf AIIqVi poftoe and bleBBings <*1721 Q
+OI /\iian« of Allah be on him, WdS
 
 O^OAJ (j I* <1)0
 
@@ -11080,7 +11426,8 @@ JB
 
 n ^
 
-1 fk J^bir said, Ivf The Me
+1 fk J^bir said,
+Ivf The Me
 
 JB ,u
 
@@ -11108,7 +11455,8 @@ n ‘At§’ said.
 
 One should break the
 
-fast on account of illness, whatever it may be, as Allsh has said. And Hasan and Ibrahim said, concerning the woman who gives suck and the one with child, when they fear about themselves or their child, they should break the fast, then fast on other days. And as to the very old man when he cannot bear fasting — Anas, after he became old, fed one who was needy, for a year or two, daily with bread and meat, and broke the fast.
+fast on account of illness, whatever it may be, as
+Allsh has said. And Hasan and Ibrahim said, concerning the woman who gives suck and the one with child, when they fear about themselves or their child, they should break the fast, then fast on other days. And as to the very old man when he cannot bear fasting — Anas, after he became old, fed one who was needy, for a year or two, daily with bread and meat, and broke the fast.
 
 >
 
@@ -11167,7 +11515,8 @@ The Messenger of Allah,
 
 peace and blesBings frirViorl^ -factof Allah be on him. 1010300 last-
 
-ing on these two days, the (‘Id) day of your breaking the fast and the other (‘Id) day on which you eat of your sacrifices.
+ing on these two days, the
+(‘Id) day of your breaking the fast and the other (‘Id) day on which you eat of your sacrifices.
 
 (B. 30 : 66.)
 
@@ -11187,7 +11536,8 @@ Cf" (jy
 
 0^000 000 '
 
-0 ^ »000 » » 0^^00 ' ^ ^ 0^ 0^ ^
+0 ^ »000 » » 0^^00
+' ^ ^ 0^ 0^ ^
 
 ly 4.J
 
@@ -11248,7 +11598,8 @@ Fasting
 
 ‘A'isha said.
 
-The Messenger of Allah, used to
+The Messenger of
+Allah, used to
 
 confine himself (to the mosque) in the last ten days of Ramadzan. and he would say : “ Seek the
 
@@ -11309,7 +11660,8 @@ night on which the revelation of the Holy Qur'an began (97 ; 1). As stated in ot
 
 CHAPTER XVIII
 
-PILGRIMAGE (HAJJ AND ‘UMRA)
+PILGRIMAGE
+(HAJJ AND ‘UMRA)
 
 1. '‘Surely the first House appointed for men is the one at
 
@@ -11368,7 +11720,10 @@ of AiiAhbeon him, wnen 3 , womaii of (the tribe of) Khath‘am
 
 came and she said, O
 
-Messenger of Allah! The ordinance regarding pilgrimage made obligatory by Allah for His servants found my father a very old man unable to sit firmly on a riding camel, shall I perform a pilgrimage on his behalf ? He said, “ Yes ”, And this happened in the Farewell pilgrimage.
+Messenger of Allah! The ordinance regarding pilgrimage made obligatory by
+Allah for His servants found my father a very old man unable to sit firmly on a riding camel, shall I perform a pilgrimage on his behalf ? He said, “ Yes ”,
+And this happened in the
+Farewell pilgrimage.
 
 (B. 25 : 1.)
 
@@ -11384,7 +11739,8 @@ Messenger of Allah! The ordinance regarding pilgrimage made obligatory by Allah 
 
 . . . . C/
 
-, ^ 0 ^ 00 ^ 000 •0-0 J L
+, ^ 0 ^ 00 ^ 000 •0-0
+J L
 
 I
 
@@ -11428,7 +11784,8 @@ Pilgrimage
 
 235
 
-when they came to Makka they begged of people, so Allah revealed : “ And
+when they came to Makka they begged of people, so
+Allah revealed : “ And
 
 make provision, for the benefit of provision is the guarding oneself."
 
@@ -11548,11 +11905,13 @@ Ibn ‘Umar reported.
 
 He heard the Messenger
 
-nf AllsVi peace and bleBBingfl OI Allan, of Allah be on him,
+nf AllsVi peace and bleBBingfl
+OI Allan, of Allah be on him,
 
 bidding women in a state
 of il|r3m wearing gloves,
-and veil, and garments dyed with wars and saffron, and (saying) that they might wear besides this what they liked of garments coloured with safflower, or made of silk (or silk and wool), or
+and veil, and garments dyed with wars and saffron, and
+(saying) that they might wear besides this what they liked of garments coloured with safflower, or made of silk (or silk and wool), or
 
 J 3 Je
 
@@ -11600,7 +11959,8 @@ Ibn 'Abbas said,
 
 The Prophet,
 
-appointed for the people of Madina Dhu-1- Hulaifa as the place where they should enter into the state of ihram; for the people of Syria, Juhfa; for the people of Najd, Qarn al'Manazil ; and for the people of Yaman, Yalam-1am, These are for them
+appointed for the people of Madina Dhu-1-
+Hulaifa as the place where they should enter into the state of ihram; for the people of Syria, Juhfa; for the people of Najd, Qarn al'Manazil ; and for the people of Yaman, Yalam-1am, These are for them
 
 ^ j\
 
@@ -11625,7 +11985,8 @@ Pilgrimage
 
 239
 
-and for those who come upon them from other places, of those who have determined the performance of the hajj and *umra ; and for him who is on the nearer side (of Makka), the appointed place is from where he starts, so that for the people of Makka it is Makka*
+and for those who come upon them from other places, of those who have determined the performance of the hajj and *umra ; and for him who is on the nearer side (of
+Makka), the appointed place is from where he starts, so that for the people of Makka it is Makka*
 
 (B. 25 : 7.)
 
@@ -11641,11 +12002,13 @@ Ja\ ^ Llil d-j»-
 
 ■L V The uttering of labbaiia'’ by the Messsenger
 
-AlloVi peace and blesRiiiKs •«roc OI rilian, of Allah be on him, Wd&
+AlloVi peace and blesRiiiKs •«roc
+OI rilian, of Allah be on him, Wd&
 
 thus :
 
-“I am at Thy service, O Allah ! I am at Thy service.
+“I am at Thy service, O
+Allah ! I am at Thy service.
 
 “ I am at Thy service ;
 Thou hast no associate, I am at Thy service.
@@ -11700,7 +12063,8 @@ there was no ‘umra. >> -*-» • •- -r s-J
 
 12 Ibn Juraij reported,
 
-xJL* lil ^ /Vi When Ibn HishSm CT ^ ^•
+xJL* lil ^ /Vi
+When Ibn HishSm CT ^ ^•
 
 forbade women making
 
@@ -11732,8 +12096,10 @@ Pilgrimage
 
 241
 
-made circuits along .^ith men. I said, Wa# it after the (verses relating to) curtain (were: revealed) or before (it)?
-He said. By my life ! I found this after the curtain ( orders). I said. How did men mix with them ? He said, They did not mix with them ; ‘A’isha used to majte circuits remaining aside from the men, not mixingi with them ;....but when they intended to go into the (Sacred) House,
+made circuits along .^ith men. I said,
+Wa# it after the (verses relating to) curtain (were: revealed) or before (it)?
+He said. By my life ! I found this after the curtain
+( orders). I said. How did men mix with them ? He said, They did not mix with them ; ‘A’isha used to majte circuits remaining aside from the men, not mixingi with them ;....but when they intended to go into the (Sacred) House,
 
 /■
 
@@ -11762,13 +12128,16 @@ A Manual of Hadith
 
 lO The Prophet, gfi£5“0
 
-made circuits of the Houseriding ona camel;and every time that he came to the Corner, he made a sign with something which he had with liim and said, Allahu Akbar.“ (B. 25 : 61.)
+made circuits of the
+Houseriding ona camel;and every time that he came to the Corner, he made a sign with something which he had with liim and said,
+Allahu Akbar.“ (B. 25 : 61.)
 
 M Ibn ‘Umar reported,
 
 ‘Umar said, speaking
 
-of the Corner (the Black Stone), I call Allah to witness that I know that thou art a stone — thou canst not harm or profit ; and if I had not seen the Messenger of
+of the Corner (the Black
+Stone), I call Allah to witness that I know that thou art a stone — thou canst not harm or profit ; and if I had not seen the Messenger of
 
 AIIqVi peace and bleBBin<8 Ificciritf /Viian, of Allab be on him, KlSSlng
 
@@ -11899,7 +12268,8 @@ daughters of Adam, so do . ^ ^ 4
 
 what the pilgrims do, ^
 
-except that thou shalt not make circuits round the House.” (B. 6 : 1.)
+except that thou shalt not make circuits round the
+House.” (B. 6 : 1.)
 
 0^0 0 0 ^ -K»
 
@@ -11991,7 +12361,8 @@ the year in which he ^ _
 
 attacked Ibn al-Zubair, <-)>
 
-asked ‘Abd All3h, How dost thou do in the halting-place on the day of ‘Arafa ? ’® Salim said, If thou wilt follow the Sunna, say the prayer at an early hour on the day of ‘Arafa.
+asked ‘Abd All3h, How dost thou do in the halting-place on the day of
+‘Arafa ? ’® Salim said, If thou wilt follow the Sunna, say the prayer at an early hour on the day of ‘Arafa.
 Then ‘Abd Allah ibn ‘Umar said. He is right ; they used to combine the Zuhr and ‘Asr prayers according to Sunna.** (B. 25 : 88.)
 
 ^ i- mr
@@ -12030,7 +12401,8 @@ Ibn ‘Umar said,
 
 The Prophet,
 
-combined the Maghrib and 'I^a' prayers at Muzdalifa — the iqSmar was called out for each one of them ; and he did not say any supererogatory prayer between them, nor after any one of them.”
+combined the
+Maghrib and 'I^a' prayers at Muzdalifa — the iqSmar was called out for each one of them ; and he did not say any supererogatory prayer between them, nor after any one of them.”
 
 (B. 25 : 96.)
 
@@ -12046,7 +12418,8 @@ j\ V j J 3
 
 5-ulj JT
 
-‘Amr ibn Maimun said, I was present with
+‘Amr ibn Maimun said,
+I was present with
 
 ‘Umar ( he said the morning
 
@@ -12058,7 +12431,8 @@ Ibn ‘Umar said.
 
 In the Farewell pilgrimage the Messenger of
 
-A 1 1q Vi peace and blessings rirnf i Allan, of Allah been blin, prOIlC-
+A 1 1q Vi peace and blessings rirnf i
+Allan, of Allah been blin, prOIlC-
 
 ed by combining the ‘umra
 
@@ -12086,7 +12460,9 @@ with the hajj
 
 So he performed
 
-the tawSf when he came to Makka ; and the first thing that he did was that he kissed the Corner, then he ran in the first three circumambulations and walked in four ; then when he had finished the tawaf of the House, he said two rak'as of prayer near the Standing-place (of Abraham), then he uttered tasllm ; and when he had done this, he came to the Safa, and made tawaf of the Safa and the Marwa seven times ; then nothing that was forbidden to him (in ihram) became lawful to him until he completed his hajj, and sacrificed the animal on the day of Sacrifice,^® and he returned and performed the tawaf of the House ;
+the tawSf when he came to
+Makka ; and the first thing that he did was that he kissed the Corner, then he ran in the first three circumambulations and walked in four ; then when he had finished the tawaf of the House, he said two rak'as of prayer near the Standing-place (of
+Abraham), then he uttered tasllm ; and when he had done this, he came to the Safa, and made tawaf of the Safa and the Marwa seven times ; then nothing that was forbidden to him (in ihram) became lawful to him until he completed his hajj, and sacrificed the animal on the day of Sacrifice,^® and he returned and performed the tawaf of the House ;
 
 . then everything that was forbidden to him (in
 
@@ -12138,7 +12514,8 @@ ihrim) became lawful for him. (B. 25 : 104.)
 
 OC ‘All said.
 
-The Prophet, gfISSiS*. appointed me, so I superintended the sacrifice of camels; and he ordered me so I distributed their flesh ; then he ordered me and I distributed their coverings and their skins.*®
+The Prophet, gfISSiS*. appointed me, so
+I superintended the sacrifice of camels; and he ordered me so I distributed their flesh ; then he ordered me and I distributed their coverings and their skins.*®
 
 (B. 25 : 120.)
 Jibir said,
@@ -12147,7 +12524,8 @@ We used not to eat of the iflesh of our sacrifices beyond the three days of Mina
 
 peace and bloRsings ita\r£> nc pnec, of Allah be on him. gave US
 
-permission and said : “ Eat and take it as a provision (for the journey).” So we ate and took it as a provission.** (B. 25: 124.)
+permission and said : “ Eat and take it as a provision
+(for the journey).” So we ate and took it as a provission.** (B. 25: 124.)
 
 ☆ ^ fwT >(5^
 
@@ -12200,7 +12578,8 @@ ed” (B. 25 : 127.) ☆(H^.
 
 used to visit the " '
 
-House in the days of ^ J. lU iUl Mina“ (B. 25:129.)
+House in the days of ^ J. lU iUl
+Mina“ (B. 25:129.)
 
 JlOi crV’ 'u)cf'-\hs 1 ^ C4-J1 J-JJl
 
@@ -12208,7 +12587,8 @@ JlOi crV’ 'u)cf'-\hs 1 ^ C4-J1 J-JJl
 
 Jabir reported,
 
-The Prophet, gfe^Bln'S.^ Sn^“wm? threw stones in
+The Prophet, gfe^Bln'S.^
+Sn^“wm? threw stones in
 
 the forenoon on the day •Aaj j 3 ^ Jj.
 
@@ -12234,12 +12614,15 @@ the ‘Asr, and the Maghrib
 
 Pilgrimage 251
 
-and the ‘ I^a ' prayers, then slept a little at Muhassab; then he rode to the House and performed tawSf.** (B. 25 : 144.)
+and the ‘ I^a ' prayers, then slept a little at
+Muhassab; then he rode to the House and performed tawSf.** (B. 25 : 144.)
 
-Ibn ‘Abbas reported, Dhu-l-MajSz and
+Ibn ‘Abbas reported,
+Dhu-l-MajSz and
 
 ‘Ukaz were markets for trade (during the pilgrimage) in the days of Ignorance. When Islam came, they (the Muslims) disliked this until it was revealed :
-“ Ther^ is no blame on you if you seek bounty from your Lord”, (that is to say), at the time of pilgrimage.** (B. 25 : 150.)
+“ Ther^ is no blame on you if you seek bounty from your Lord”, (that is to say), at the time of pilgrimage.**
+(B. 25 : 150.)
 
 iJi (IIaI) j
 
@@ -12312,7 +12695,8 @@ Hadl^ also speaks of both kinds of jihad. It is a Muslim's foremost duty, and th
 
 Guiding a man to truth is spoken of as a Muslim's greatest treasure (^. 7), and the Holy Prophet himself wrote letters to kings in the 6th year of Hijra, inviting them to accept Islam (h. 8). He never threatened any of them with invasion if his message was not accepted (h. 9). Muslims had to fight their battles,%ut this they had to do simply to defend Islam which unbelievers wanted to annihilate (vv. 5, 6). The cause of Truth was, however, to be defended unto death (h. 10), and Muslims were told to be always ready, if the need arose, to defend the Faith with the sword, that being the way to Paradise (h. 11). The Holy Prophet's own soul yearned after martyrdom in defence of the Truth and, if possible, to come back to life and die again defending the Truth (h. 12), and such should, therefore, be the desire of every Muslim. Martyrdom could, however, be attained in other ways too (h. 13). Even women took part in the battles which were being fought in defence of IslSm (hlji. 14, 15). Non-combatants were not to be killed in battle, there being a prohibition against the killing of women and children (h. 16). Fighting was to cease if the enemy offered peace, even though his intention might be to deceive (v. 8), or if the enemy entered the brotherhood of Islam (h. 17).
 
-Abu Huraira said, A man came
+Abu Huraira said,
+A man came
 
 Messenger
 
@@ -12326,9 +12710,11 @@ Jli 5/,^^
 
 A Manual of Hadi^
 
-Guide me to a deed which is equal to jihSd. He said, “Ido not find it.” (Then) he said : “ Is it in thy
+Guide me to a deed which is equal to jihSd. He said,
+“Ido not find it.” (Then) he said : “ Is it in thy
 
-power that when the one engaged in jihad goes forth, thou shouldst enter thy mosque and stand in prayer and have no rest, and that thou shouldst fast and break it not?” He said Who can do it ?
+power that when the one engaged in jihad goes forth, thou shouldst enter thy mosque and stand in prayer and have no rest, and that thou shouldst fast and break it not?” He said
+Who can do it ?
 
 (B. 56:1.)
 
@@ -12374,7 +12760,8 @@ The Prophet. ggSSn'Si''
 of Allah be 05%:^ .
 on him» Saia .
 
-“ Some people from among my community shall remain in the ascendant, until the command of Allah comes to them and they shall be triumphant.”^
+“ Some people from among my community shall remain in the ascendant, until the command of
+Allah comes to them and they shall be triumphant.”^
 
 (B 61:28.)
 
@@ -12502,7 +12889,8 @@ The Messenger of
 
 Allah, wrote to
 
-the Cmsar inviting him to IslSm, and sent his letter to him with Dihya al-Kalbl, and the Messenger of
+the Cmsar inviting him to
+IslSm, and sent his letter to him with Dihya al-Kalbl, and the Messenger of
 
 AllaVi peace »nd bleBsings rtrfii>r£>fi
 
@@ -12542,8 +12930,13 @@ Jihad
 
 . . . And this (letter) ran as follows :
 
-“ In the name of Allah, the Bei^eficent, the Merciful. From Muhammad, the servant of Allah and His Messenger, to Heracleus, the Chief of the Roman Empire. Peace be with him who follows the guidance. After this, I invite thee with invitation to Islam. Become a Muslim and thou wilt be in peace —Allah will give thee a double reward ; but if thou turnest away, on thee will be the sin of thy subjects.
-And, O followers of the Book ! Come to an equitable proposition between us and you that we shall not serve any but Allah, and that we shall not associate aught with Him, and that some of us shall not take others for lords besides Allah; but if they turn
+“ In the name of Allah, the Bei^eficent, the Merciful. From Muhammad, the servant of Allah and His
+Messenger, to Heracleus, the Chief of the Roman
+Empire. Peace be with him who follows the guidance. After this, I invite thee with invitation to
+Islam. Become a Muslim and thou wilt be in peace —Allah will give thee a double reward ; but if thou turnest away, on thee will be the sin of thy subjects.
+And, O followers of the
+Book ! Come to an equitable proposition between us and you that we shall not serve any but Allah, and that we shall not associate aught with Him, and that some of us shall not take others for lords besides
+Allah; but if they turn
 
 ^ i»
 
@@ -12587,7 +12980,9 @@ I swore allegiance to
 
 fVip PrnnTii>f‘ peace and blessingB tne rropnet, o( Allah be on him,
 
-then I turned to the shade of a tree. When the crowd diminished, he (the Prophet ) said, “ O Ibn al-Akwa‘ ! Wilt thou not swear allegiance ? ” He said, I said, I have already sworn allegiance, O Messenger of Allah ! He said. ” And do it again.” So I swore allegiance to him a second time. I (the reporter ) said to him, O Abu Muslim ! For what did you swear allegiance (to him) then ? He said. For death.®
+then I turned to the shade of a tree. When the crowd diminished, he (the Prophet ) said, “ O Ibn al-
+Akwa‘ ! Wilt thou not swear allegiance ? ” He said, I said, I have already sworn allegiance, O Messenger of Allah ! He said. ” And do it again.” So I swore allegiance to him a second time. I (the reporter ) said to him, O Abu
+Muslim ! For what did you swear allegiance (to him) then ? He said. For death.®
 
 (B.56: no.)
 
@@ -12614,7 +13009,8 @@ Jihad
 
 261
 
-n ‘Abd Allih ibn Abu Aufs reported.
+n ‘Abd Allih ibn Abu
+Aufs reported.
 
 The Messenger of Allih
 
@@ -12680,10 +13076,12 @@ Abu Huraira said,
 
 The Messenger of
 
-AlloVi peace and blesBinftB coi'/l • Allan, of Allah be on him. SaiQ .
+AlloVi peace and blesBinftB coi'/l •
+Allan, of Allah be on him. SaiQ .
 
 “ Whom do you count to be a martyr among you ?"
-They said, O Messenger of Allah ! Whoever is killed in the way of Allah is a martyr. He said :
+They said, O Messenger of
+Allah ! Whoever is killed in the way of Allah is a martyr. He said :
 
 " In that case the martyrs of my. community shall be very few — he who is killed in the way of Allah is a martyr; he who dies a natural death in the way of Allah is a martyr; he who dies of the plague (in the way of Allah) is a martyr; he who dies of cholera (in the way of
 
@@ -12743,9 +13141,11 @@ was fought at Uhud,
 
 (some) people fled away from the Prophet,
 
-He said, And I saw *A’isha, daughter of Abu Bakr, and Umm
+He said, And I saw *A’isha, daughter of
+Abu Bakr, and Umm
 
-Sulaim, and they had both tucked up their garments, so that I could see the anklets <tin their shanks, and they were carrying skins (full of water) on their backs, and they poured
+Sulaim, and they had both tucked up their garments, so that I could see the anklets <tin their shanks, and they were carrying skins
+(full of water) on their backs, and they poured
 
 water into the mouths
 
@@ -12780,7 +13180,8 @@ poured them into the mouths of the people.^ ^
 
 A Manual of Hadith
 
-•1 C Ruba3^i‘ daughter of Mu*awwi dh said.
+•1 C Ruba3^i‘ daughter of
+Mu*awwi dh said.
 
 U0» t
 
@@ -12831,7 +13232,8 @@ Allsk peace ftad blesBlnga qoi/I of Allah be on him,
 of
 
 “ I have been commandr ed that I should fight these people till they bear witness that there is no god but Allah and keep up prayer and pay zakat.
-When they do this, their blood and their property shall be safe with me except a's Islam requires, and their reckoning is with AllSh”« (B.2:16.)
+When they do this, their blood and their property shall be safe with me except a's Islam requires, and their reckoning is with
+AllSh”« (B.2:16.)
 
 ol ^ V
 
@@ -12985,7 +13387,8 @@ Marriage
 
 269
 
-rate, O Messenger of Allah? And he forbade us doing so.* (B. 67 : 6.)
+rate, O Messenger of
+Allah? And he forbade us doing so.* (B. 67 : 6.)
 
 *illi
 
@@ -13060,7 +13463,8 @@ marries her.* (B. 67: 37.)
 
 6 jsbir said, i > ^ ^ ^ ^ ^ ^
 
-The Messenger of Jj-^j Jl* Jl* c^-\ Allah, said:
+The Messenger of Jj-^j Jl* Jl* c^-\
+Allah, said:
 
 . When one of you asks a 5 f JjJ. \l\ ^
 
@@ -13158,7 +13562,9 @@ AllsVi peace and blesBlnga .
 
 *•**““» of Allah be on him, •
 
-“Select (fit) women (in respect of character) for your seed, and marry (your) equals and give (your daughters) in marriage to them.”’
+“Select (fit) women (in respect of character) for your seed, and marry
+(your) equals and give
+(your daughters) in marriage to them.”’
 
 •
 
@@ -13205,7 +13611,8 @@ jji Ol jj
 
 The Messenger of
 
-AlloVk peace and blessings e^i/^ • Allan, of Allah be on him, Said .
+AlloVk peace and blessings e^i/^ •
+Allan, of Allah be on him, Said .
 
 “ The conditions which are most worthy that you should fulfil are those with which you legalize sexual relations.”*
 
@@ -13258,7 +13665,8 @@ The Messenger
 
 of
 
-AllflVi Pea>ee and bleBBlnffH , Allan, of Allah be on him, SaiQ :
+AllflVi Pea>ee and bleBBlnffH ,
+Allan, of Allah be on him, SaiQ :
 
 “ Make the marriage publicly known, and perform it in mosques, and beat at it with duf}^
 
@@ -13272,9 +13680,11 @@ Allah peace and blesBingB
 
 Allan of Allah be on him. taUgnt
 
-us the marriage sermon (which is thus) : “
+us the marriage sermon
+(which is thus) : “
 
-“All praise is due to Allah ; we beseech Him for help, and we ask for His protection, and we seek refuge in Him from the mischiefs of our souls ; whomsoever Allah guides, there is none who can lead him astray, and whomsoever Allah finds in error, there is none to guide him ;
+“All praise is due to
+Allah ; we beseech Him for help, and we ask for His protection, and we seek refuge in Him from the mischiefs of our souls ; whomsoever Allah guides, there is none who can lead him astray, and whomsoever Allah finds in error, there is none to guide him ;
 
 Jls cJtf
 
@@ -13302,11 +13712,16 @@ Marriage
 
 275
 
-and I bear witness that there is no god, but Allah and that Muhammad is His servant and His Messenger. ‘O you who believe ! Be careful of your duty to Allah, by Whom you demand one of another your rights, and to the ties of relationship ; surely Allah watches over you.’ ‘O you who believe! Be careful of your duty to Allah Vith the care which is due to Him, and do not die unless you are Muslims.’ ‘O you who believe ! Be careful of your duty to Allah and speak the right word ; He would put for
+and I bear witness that there is no god, but Allah and that Muhammad is
+His servant and His Messenger. ‘O you who believe ! Be careful of your duty to Allah, by Whom you demand one of another your rights, and to the ties of relationship ; surely
+Allah watches over you.’ ‘O you who believe! Be careful of your duty to
+Allah Vith the care which is due to Him, and do not die unless you are Muslims.’ ‘O you who believe ! Be careful of your duty to
+Allah and speak the right word ; He would put for
 
 k 3 Iju^ ^ ♦ j t
 
-*111^1 fU. ,'i\, * 0 jliLi c;j 1I i«l I U j jU;. OlT Vj 4rur 1 >)
+*111^1 fU. ,'i\, * 0 jliLi c;j 1I i«l I U j jU;. OlT
+Vj 4rur 1 >)
 
 I
 
@@ -13331,11 +13746,15 @@ A Manual of Hadith
 
 J iCj j)'i j
 
-you your deeds into a right state and forgive you your faults ; and whoever obeys Allah and His Messenger, he indeed achieves a mighty success.’ (AD. 12 : 31.)
+you your deeds into a right state and forgive you your faults ; and whoever obeys
+Allah and His Messenger, he indeed achieves a mighty success.’ (AD. 12 : 31.)
 
 Anas said,
 
-The Prophet, gfriSgt O 0 ^‘wm! saw women and children coming from an ‘uru5, so the Prophet^
+The Prophet, gfriSgt
+O 0 ^‘wm! saw women and
+children coming from an
+‘uru5, so the Prophet^
 
 peace and blessimss iin
 
@@ -13386,11 +13805,16 @@ Anas said,
 
 The Messenger of
 
-AII3V1 peace and blessings Via/I AUan, of Allah be on him,
+AII3V1 peace and blessings Via/I
+AUan, of Allah be on him,
 
-Zainab conducted to him on the occasion of his marriage with her; so Umm Sulaim said to me, What ! if we send a present to the Mcssehger of Allah, gJTtaw OT*“*him. I said to her, Do it.
+Zainab conducted to him on the occasion of his marriage with her; so Umm
+Sulaim said to me, What ! if we send a present to the
+Mcssehger of Allah, gJTtaw
+OT*“*him. I said to her, Do it.
 So she took dates and butter and cheese, and made a preparation mingling them in a cooking-pot, and sent me with it to him.
-And I went with it to him, and he said, “ Place it (here“).
+And I went with it to him, and he said, “ Place it
+(here“).
 
 ☆jij'
 
@@ -13430,7 +13854,8 @@ Anas said,
 
 Zainab bint Jahsh was conducted as a bride
 
-trs PrnnVi^f- Peace and bleBsinsB ZO tne rropner, Allah be on him,
+trs PrnnVi^f- Peace and bleBsinsB
+ZO tne rropner, Allah be on him,
 
 and bread and meat were served, and 1 was sent to invite people to the feast.
 A party came and had the meal, then went out; then another party came and had the meal and went out ;
@@ -13442,7 +13867,8 @@ Ibn 'Umar reported.
 
 The Messenger of
 
-A 11 ?Ti peace and blesBings cairl • Allan, of Allah be on hinii SaiQ .
+A 11 ?Ti peace and blesBings cairl •
+Allan, of Allah be on hinii SaiQ .
 
 “When one of you is invited to a marriage feast, he should go to it.”
 
@@ -13459,7 +13885,8 @@ y ^ ^ ^ ^ 0 ^ 0 ^ » #•*
 
 ^IJ^j d\ Cr) •
 
-00 ^ 00 - .1 J1 >A*-1 \i\ Jl>
+00 ^ 00 - .1
+J1 >A*-1 \i\ Jl>
 
 ^ ^ 00 ^^ •*'»
 
@@ -13471,15 +13898,18 @@ Marriage
 
 /y Ibn 'Abbas said, carrying
 
-^■^it back to the Prophet, (^ho) said:
+^■^it back to the Prophet,
+(^ho) said:
 
-“If one of you, when he goes in to his wife, should say, ' In the name of Allah; O Allah ! Ward off from us the Devil and ward off the Devil from that which Thou grantest us, then offspring is decreed for them, it (the Devil) will not harm it”
+“If one of you, when he goes in to his wife, should say, ' In the name of Allah; O Allah ! Ward off from us the Devil and ward off the Devil from that which Thou grantest us, then offspring is decreed for them, it (the
+Devil) will not harm it”
 
 (B. 4:8.)
 
 Jabir said,
 
-ZfZi We used to resort to ‘azP’ in the time of the
+ZfZi We used to resort to
+‘azP’ in the time of the
 
 ^ peace knd blessingB rrOpHCt, Sf Allah be on him,
 
@@ -13501,7 +13931,8 @@ ji5 0^ ji ^jp-tr
 
 then’ we asked the Messenger of Allah,rAu^t,'’WS and he said :
 
-“ What 1 Do you do it ? ” He said this thrice.
+“ What 1 Do you do it ? ”
+He said this thrice.
 
 “There is no soul that is
 
@@ -13533,7 +13964,8 @@ OI Allan, of Allah be on him. Call- ^ ^ ^
 
 ingout adhSn for prayer ^ ♦ j ii (j 4JAi J^>x« j
 
-in the ear of ^asan ibn ‘All, when Fatima gave ^
+in the ear of ^asan ibn
+‘All, when Fatima gave ^
 
 birth to him.*®
 
@@ -13751,7 +14183,8 @@ Divorce
 
 285
 
-morals or faith, but I hate disbelief in Islim. The Messenger of Allah,
+morals or faith, but I hate disbelief in Islim. The
+Messenger of Allah,
 
 peace and bleMingi \X 7 il 4 -
 
@@ -13764,7 +14197,8 @@ A llsVi P^ftce and bleBsinge ( 4.^1
 
 /\iian« of Allah be on him. SaiQ VtO
 
-Thabit) : “Accept the orchard and divorce her.’’* (B. 68 : 12 .)
+Thabit) : “Accept the orchard and divorce her.’’*
+(B. 68 : 12 .)
 
 <J Jla* (3
 
@@ -13805,7 +14239,8 @@ she is clean, then menstru- ... . , . - j * v-
 
 ates and (again) becomes j^'
 
-clean ; if it then appears to " him that he should divorce her, he should divorce her while she is in a 'flean condition, before he approaches her. This oJl«)ldU:i 01 >• i^u.
+clean ; if it then appears to " him that he should divorce her, he should divorce her while she is in a
+'flean condition, before he approaches her. This oJl«)ldU:i 01 >• i^u.
 
 is the Hdda, as Allah has ^ ^
 
@@ -13821,7 +14256,8 @@ The (procedure of) ‘J'* <>,'
 
 divorce in the time of the ^ ^ ^
 
-Messenger of Allah SfeMlnM** ^ J ^ j Jl^ , Ip on^’^htai® in that of Abu Bakr and for two years in the caliphate of ‘Umar ibn al-Kha^tab, was that divorce uttered thrice (on one occasion) was considered as one divorce. Then ‘Umar said, People have made ^ Jia» ij^\j
+Messenger of Allah SfeMlnM** ^ J ^ j Jl^ , Ip on^’^htai® in that of Abu Bakr and for two years in the caliphate of ‘Umar ibn al-
+Kha^tab, was that divorce uttered thrice (on one occasion) was considered as one divorce. Then ‘Umar said, People have made ^ Jia» ij^\j
 
 haste in a matter in which
 
@@ -13856,19 +14292,25 @@ A lloln peace and bleasinAs
 
 of Allah be on him. WaS 111-
 
-formed about a man who divorced his wife, divorcing (her) three times together, so he stood up in displeasure and said :
+formed about a man who divorced his wife, divorcing
+(her) three times together, so he stood up in displeasure and said :
 
-“ Is the book of Allah being ^ sported with while I am in your midst.”
+“ Is the book of Allah being ^ sported with while
+I am in your midst.”
 
 (Ns. 27 : 6.)
 
 7 Rukana ibn ‘Abd Yazid reported.
 
-He divorced his wife Suhaima thrice and informed the Prophet,
+He divorced his wife
+Suhaima thrice and informed the Prophet,
 
-about it Bod said, I call Allah to witness that I intended only a single (divorce). The Messenger
+about it Bod said, I call Allah to witness that
+I intended only a single
+(divorce). The Messenger
 
-of AllaVi peace and bleaaingB coiH • OI Aiian, of Allah be on him, SttlU .
+of AllaVi peace and bleaaingB coiH •
+OI Aiian, of Allah be on him, SttlU .
 
 0 Li 0 SUl
 
@@ -13901,9 +14343,14 @@ JIa» oa»>\j Sfi C>dj\ U 4U\j
 
 A Manual of Hadi^
 
-“ Dost thou call Allah to witness that thou didst not intend but a single (divorce) ?” He said. Yes, I call Allah to witness that I did not intend but a single (divorce). So the Messenger of Allah,
+“ Dost thou call Allah to witness that thou didst not intend but a single
+(divorce) ?” He said. Yes,
+I call Allah to witness that
+I did not intend but a single
+(divorce). So the Messenger of Allah,
 
-“hto! returned her back to him, and he divorced her a second time in the time of ‘Umar, and a third time in the time of ‘Uthman.* (AD. 13 : 13.)
+“hto! returned her back to him, and he divorced her a second time in the time of ‘Umar, and a third time in the time of
+‘Uthman.* (AD. 13 : 13.)
 
 OdjI U J
 
@@ -13923,13 +14370,15 @@ Alt said.
 
 The Messenger of
 
-AllsVi peace and bleulags Allan, of Allah be on him. CUrsea
+AllsVi peace and bleulags
+Allan, of Allah be on him. CUrsea
 
 the man who committed luiWla and . the one for. whom halala was committed.» ■ (Tr.9;25.)
 
 Mufarrif reported,
 
-TmrSn was asked about a man who divorced his wife then he had intercourse with her, and he did not call in witnesses on the occasion of the divorce, nor on taking her back. 'ImrSi^ said. Thou divorcest against the Sunna and takest back against the Sunna ; have witnesses on the occasion of her divorce and on taking her back.*
+TmrSn was asked about a man who divorced his wife then he had intercourse with her, and he did not call in witnesses on the occasion of the divorce, nor on taking her back. 'ImrSi^ said. Thou divorcest against the Sunna and takest back against the
+Sunna ; have witnesses on the occasion of her divorce and on taking her back.*
 
 (IM. 10 : 5.)
 
@@ -13970,7 +14419,8 @@ of
 
 -■•V' The Messenger
 
-AllsVi Peftoe i^nd blesilngs rtoxrA nc Allan, of Allah be on him, gave US
+AllsVi Peftoe i^nd blesilngs rtoxrA nc
+Allan, of Allah be on him, gave US
 
 option ; so we chose Allah and His Messenger; this was not reckoned for us as anything.* (B. 68 : 5.) 11 Ibi) al-Musayyab said.
 When a person is found missing while fighting, his wife shall wait for one year.^® (B. 68 : 22.)
@@ -13995,7 +14445,8 @@ peace and bleisingi ocIta/^
 
 of Allah be on him, aSKeU tnem
 
-both to take an oath, then he ordered them to be separated from each other.^^ (B. 68 : 27.)
+both to take an oath, then he ordered them to be separated from each other.^^
+(B. 68 : 27.)
 
 ^ ^ ^ ^ » ^9 10 IS
 
@@ -14046,7 +14497,8 @@ who swear that they will not go in to their wives should wait four months"
 
 CHAPTER XXII
 
-BUYING AND SELLING (BuylV)
+BUYING AND SELLING
+(BuylV)
 
 1. ** Men shall have the benefit of what they earn, and women
 
@@ -14117,7 +14569,10 @@ number of professions in the headings of his chapters, such as that of meatselle
 
 A Manual of Hadiih
 
-the duties imposed by Allah, neither merchandise nor selling diverted them from the remembrance of Allah, so that they performed their duty to Allah (first).® (B. 34:8.)
+the duties imposed by
+Allah, neither merchandise nor selling diverted them from the remembrance of
+Allah, so that they performed their duty to Allah
+(first).® (B. 34:8.)
 
 ☆ ■w'i'
 
@@ -14135,7 +14590,8 @@ Jabir reported.
 
 The Messenger of
 
-Alio Vi peace and bleRflings eoii^ • Allah be on him, Said ,
+Alio Vi peace and bleRflings eoii^ •
+Allah be on him, Said ,
 
 “ May Allah have mercy on the man who is generous when he buys and when he sells and when he demands (his due).''
 
@@ -14165,7 +14621,9 @@ Buying and Selling
 
 *
 
-“ The angels met the soul of a man from among those who were before you, (and) they said, Hast thou done ahy good ? He said, I used to give respite to the one in easy circumstances and forgive one who was in straitened circumstances. So they forgave him.” (B. 34 : 17.)
+“ The angels met the soul of a man from among those who were before you,
+(and) they said, Hast thou done ahy good ? He said,
+I used to give respite to the one in easy circumstances and forgive one who was in straitened circumstances. So they forgave him.” (B. 34 : 17.)
 
 j j ^.XjLUH
 
@@ -14340,7 +14798,8 @@ the dweller of the town selling for one coming from the desert, and (he .said) ;
 
 The Messenger of
 
-AllsVi peace and blesalngB riiit-Aiian, of Allah be on him, pUr-
+AllsVi peace and blesalngB riiit-
+Aiian, of Allah be on him, pUr-
 
 chased a piece of hair-cloth and a bowl, and he said :
 
@@ -14398,7 +14857,8 @@ U AbG Huraira reported on the authority of
 
 the Frophet, of Allab be on bim, •
 
-“ Do not leave the camels and the goats unmilked,' and whoever buys them after (they have been so left), he has the option of doing one of the two things when he milks them ; if he pleases he may keep them and if he pleases he may give them back (to the owner) with a 5d‘ of dates.'* (B. 34 : 64.)
+“ Do not leave the camels and the goats unmilked,' and whoever buys them after (they have been so left), he has the option of doing one of the two things when he milks them ; if he pleases he may keep them and if he pleases he may give them back (to the owner) with a 5d‘ of dates.'*
+(B. 34 : 64.)
 
 oli aw
 
@@ -14461,7 +14921,8 @@ Allan, of Allah be on him, Saia .
 
 nf Allah peace and bleMings ger OI Allan, of Allah be on him.
 
-say, while he was at Makka in the year of the conquest (of Makka) :
+say, while he was at Makka in the year of the conquest
+(of Makka) :
 
 ” Allah and His Messenger have forbidden trade in wine and the dead « (animals) and swine and idols.”” (B. 34: 112.)
 
@@ -14548,7 +15009,8 @@ Anas said,
 
 The Messenger of
 
-A1l3h pesee and bleniasi eai/f • Allan, of Allah be on him, SaiQ :
+A1l3h pesee and bleniasi eai/f •
+Allan, of Allah be on him, SaiQ :
 
 “ There is no Muslim
 
@@ -14616,7 +15078,8 @@ A Manual of Hadith
 
 Aba Ja'far said,
 
-There was not in Madina any house of the emigrants but they^ cultivated (land) on one-third and one-fourth (of the produce) .... And ‘Umar employed people (for cultivation) on condition that if ‘Umar supplied the seed from his pocket, he should have one-half (of the produce), and if they supplied the seed, they should have such and such a portion.* (B. 41 : 8.)
+There was not in
+Madina any house of the emigrants but they^ cultivated (land) on one-third and one-fourth (of the produce) .... And ‘Umar employed people (for cultivation) on condition that if ‘Umar supplied the seed from his pocket, he should have one-half (of the produce), and if they supplied the seed, they should have such and such a portion.* (B. 41 : 8.)
 
 ij-oJi u ji;
 
@@ -14638,7 +15101,8 @@ The Messenger of
 
 AII5V1 peace and blesBlngB ararttoA
 
-/\iian, of Allah be on him, grancea (the lands of) Khaibar to the Jews on condition that they worked thereon and cultivated them anc) they should have half of the produce. (B. 41 : 11.)
+/\iian, of Allah be on him, grancea
+(the lands of) Khaibar to the Jews on condition that they worked thereon and cultivated them anc) they should have half of the produce. (B. 41 : 11.)
 
 ^ m ^ ^ H ^ -K»^ ^
 
@@ -14664,7 +15128,9 @@ Cultivation of Land
 taking what grew on the water-courses or anything which the owner of the land reserved for himself.
 So the Prophet,
 
-forbade this. I (the reporter) said to Rafi‘, How is it if it is done on payment of dinars and dirhams ? Rafi* said, There is no*harm in taking dinars
+forbade this. I
+(the reporter) said to Rafi‘,
+How is it if it is done on payment of dinars and dirhams ? Rafi* said, There is no*harm in taking dinars
 
 and dirhams. (B. 41 : 19.)
 Fj ‘Amr said,
@@ -14781,7 +15247,8 @@ JS JB ^ O'!
 
 CHAPTER XXIV
 
-MATTERS RELATING TO SERVICE (Ijdrat)
+MATTERS RELATING TO SERVICE
+(Ijdrat)
 
 1. My father invites thee that he may give thee remuneration
 for thy having watered for us'* (28 : 25).
@@ -14824,7 +15291,8 @@ And thou ?
 
 He said :
 
-“Yes! I used to pasture them I for the people of Makka for some carats." '
+“Yes! I used to pasture them I for the people of
+Makka for some carats." '
 
 (B. 37:2.)
 
@@ -14836,7 +15304,8 @@ mu • ^ ^ ^ ^ m 0^
 
 ^ When the Messenger
 
-nf AllsVi peace and blessings rom-OI Allan, of Allah be on him, COIH-
+nf AllsVi peace and blessings rom-
+OI Allan, of Allah be on him, COIH-
 
 manded us to give in charity, one of us went to the market and carried a load for which he got a
 
@@ -14919,7 +15388,10 @@ three nights, on the morning following the third night.* (B. 37 : 4.)
 
 I was a blacksmith in
 
-the days of ignorance, and I had ^ debt due from ‘As ibn Wa’il. So I came to him demanding it. He said, I will not give it to thee until thou deniest Muhammad. 1 said, 1 will not deny even if Allah cause thee to die and thou art then raised to life.
+the days of ignorance, and
+I had ^ debt due from ‘As ibn Wa’il. So I came to him demanding it. He said,
+I will not give it to thee until thou deniest
+Muhammad. 1 said, 1 will not deny even if Allah cause thee to die and thou art then raised to life.
 
 (B. 34 : 29.)
 
@@ -15076,7 +15548,8 @@ J aJ l3 _/ j j
 
 A Manual of Hadith
 
-became abundant wealth."* (B. 37 : 12.)
+became abundant wealth."*
+(B. 37 : 12.)
 
 n AbO Musa said,
 
@@ -15094,7 +15567,8 @@ I said, I did not know that they wanted to be taken into service. He said :
 The Prophet,
 
 appointed from among the Azd, a man, called Ibn al-Utbiyya, for the collection of zakat.
-When he came, he said, This is for you and this was given to me as a gift.
+When he came, he said,
+This is for you and this was given to me as a gift.
 He (the Prophet) said :
 
 ☆
@@ -15205,7 +15679,9 @@ pray, while saying prayers, and to say ;
 “ O Allah ! I seek refuge in Thee from sin and from being in debt.’’
 
 Sonjeone asked him.
-How often dost thou, O Messenger of Allsh 1 seek refuge from being in debt.
+How often dost thou, O
+Messenger of Allsh 1 seek
+refuge from being in debt.
 He said :
 
 “ When a man is in debt he speaks and tells lies, and he promises and breaks the promise.” (B. 43 : 10.)
@@ -15320,11 +15796,13 @@ of Allah be on him. VV neil nC Sa W
 
 (the mount) Uhud, he said :
 
-“ I do not like that this (mountain) should be turned into gold for me, then there should remain with me one dinar out of it beyond three days, except a dinar which I should keep for payment of a debt."
+“ I do not like that this
+(mountain) should be turned into gold for me, then there should remain with me one dinar out of it beyond three days, except a dinar which I should keep for payment of a debt."
 
 Then he said :
 
-“ The wealthier are the poorer except he who gives away wealth thus and thus, and they are very few.” * (B. 43 : 3.)
+“ The wealthier are the poorer except he who gives away wealth thus and thus, and they are very few.” *
+(B. 43 : 3.)
 
 5 Jabir said,
 
@@ -15336,7 +15814,8 @@ of Allah be on him, Wniie ne WaS
 
 in the mosque ; so he said :
 
-^ ^ ^ ^ ^ Jbti
+^ ^ ^ ^ ^
+Jbti
 
 Jli jSjl
 
@@ -15388,7 +15867,8 @@ Jtf JjA %J^ Ji
 
 m •
 
-7 The Prophet, tSS.S'' " oo*“'hi“‘! reported to have said :
+7 The Prophet, tSS.S''
+" oo*“'hi“‘! reported to have said :
 
 “ Deferring payment by one who has the means to pay legalizes his punishment and his honour.” ®
 
@@ -15450,7 +15930,8 @@ of
 
 '‘The mortgaged animal may be used for riding, when it is mortgaged, on account of what is spent on it, and the milk of a milch animal may be drunk when it is mortgaged, and the expenditure shall be borne by him who rides
 
-(the animal) and drinks (the milk).” ’
+(the animal) and drinks
+(the milk).” ’
 
 (B. 48 : 4,)
 
@@ -15565,7 +16046,8 @@ ji;
 
 U Jabir reported.
 
-The Messenger of AUSh, StiWS.'ttfff cursed the usurer and the man ' 1 ' jrV'l
+The Messenger of
+AUSh, StiWS.'ttfff cursed the usurer and the man ' 1 ' jrV'l
 
 who pays usury and the ’ ^ ^ ^
 
@@ -15735,7 +16217,8 @@ S Nu'mSn said,
 
 My father gave me a gift. ‘Amra bint RawSha said, I do not agree until • thou make the Messenger
 
-AllsVi peace and KB ^ Ut miail, of Allah boon hliu, «
+AllsVi peace and KB ^
+Ut miail, of Allah boon hliu, «
 
 witness. So he came to the Messenger of Allsh.
 
@@ -15743,13 +16226,15 @@ peace and blessings coi'/^ • T
 
 of Allah be on him. SaiU . 1
 
-gave a gift to my son from ‘Amra bint Rawaha, and she has bidden me to make thee a witness, O Messenger
+gave a gift to my son from
+‘Amra bint Rawaha, and she has bidden me to make thee a witness, O Messenger
 
 of Allsh !
 
 ,»■
 
-He said, “ Hast thou given all thy sons the like of it ” ? He said. No He said : “ Be careful of your duty to Allah and keep to justice between your children.” So he returned and took back his gift* (B. 51 : 13.)
+He said, “ Hast thou given all thy sons the like of it ” ? He said. No
+He said : “ Be careful of your duty to Allah and keep to justice between your children.” So he returned and took back his gift* (B. 51 : 13.)
 
 iJjii ^ ♦j U^i
 
@@ -15797,7 +16282,8 @@ The giving of a gift by
 
 a man to his wife and by the wife to her husband is lawful.
 
-And ‘Umar ibn ‘Abd al-‘Aziz said. They cannot take back (the gifts).
+And ‘Umar ibn ‘Abd al-
+‘Aziz said. They cannot take back (the gifts).
 
 (B. 51 : 14.)
 
@@ -15809,11 +16295,13 @@ And ‘Umar ibn ‘Abd al-‘Aziz said. They cannot take back (the gifts).
 
 Asma' said,
 
-I said, O Messenger of Allah ! I have no property except what Zubair* gave to me ; can I give (it) as charity ?
+I said, O Messenger of
+Allah ! I have no property except what Zubair* gave to me ; can I give (it) as charity ?
 
 He said :
 
-“ Do thou give charity (out of it) and do not withhold it, lest it be withheld from thee.”
+“ Do thou give charity
+(out of it) and do not withhold it, lest it be withheld from thee.”
 
 (B. 51 : 15.)
 
@@ -15831,7 +16319,9 @@ J15
 
 00 0 ^ ^
 
-8 Asma' said to Qasim ibn Muhammad and Ibn Abi ‘Atiq,
+8 Asma' said to Qasim ibn
+Muhammad and Ibn Abi
+‘Atiq,
 
 I inherited (some property) in Ghaba from
 
@@ -15851,19 +16341,24 @@ Gifts
 
 329
 
-my sister ‘A'isha, and Mu'awiya offered me a hundred thousand for it ; this is now for you both.® • (B. 51 : 22.)
+my sister ‘A'isha, and
+Mu'awiya offered me a hundred thousand for it ; this is now for you both.® •
+(B. 51 : 22.)
 
 Q The Prophet,
 
-and his companions gave as a gift to Hawazin what they had gained from them in war and it was undivided.®
+and his companions gave as a gift to
+Hawazin what they had gained from them in war and it was undivided.®
 
 (B. 51 : 23.)
 
 AbQ Humaid said,
 
-.... The king of Aila »sent a gift to the
+.... The king of
+Aila »sent a gift to the
 
-PrrkrkVi/»«- peace and blesBings » A rupilcL, of Allah be on him, "
+PrrkrkVi/»«- peace and blesBings »
+A rupilcL, of Allah be on him, "
 
 white mare, and he gave him to wear an over- garment.^ (B. 24:54.)
 
@@ -15893,9 +16388,11 @@ Asma’ said,
 
 My mother came to me in the time of the Messenger
 
-rt-f AIIqVi peace and bloBBingB OI /\iian, of Allah beon him,
+rt-f AIIqVi peace and bloBBingB
+OI /\iian, of Allah beon him,
 
-she was an idolatress. So I asked the Messenger of
+she was an idolatress. So
+I asked the Messenger of
 
 Jpc^a; cJl» jc^-s ^
 
@@ -15977,8 +16474,11 @@ Ibn 'Umar repotted, *Umar ibn al-KhattSb
 
 got land in Khaibar ; so he came to the Prophet,
 
-to consult him about it. He said, O Messenger of All3h! I have got land in Khaibar than which I have never obtained more valuable property ; what dost thou advise about it ? He said : “ If thou likest, make the property itsself to remain inalienable, and give (the profit from) it in charity.”
-So ‘Umar made it a charity on the condition that it shall not be sold, nor given away as a gift, nor inherited, and made it a charity among the needy and the relatives and to set free slaves and in the way of Allah and for the travellers and to entertain guests, there being no blame on him who managed it if he
+to consult him about it. He said, O Messenger of
+All3h! I have got land in Khaibar than which
+I have never obtained more valuable property ; what dost thou advise about it ? He said : “ If thou likest, make the property itsself to remain inalienable, and give (the profit from) it in charity.”
+So ‘Umar made it a charity on the condition that it shall not be sold, nor given away as a gift, nor inherited, and made it a charity among the needy and the relatives and to set free slaves and in the way of
+Allah and for the travellers and to entertain guests, there being no blame on him who managed it if he
 
 ,*<•
 
@@ -16006,7 +16506,8 @@ V 4J 1 (3-t,^ jl*
 
 I ^ 44^ ^ ^4^
 
-J 3 J U; t3-^' 3 Jc4- J 3 j J
+J 3 J U; t3-^'
+3 Jc4- J 3 j J
 
 ^ 4 ^ ^ ^ ^ ^ ^
 
@@ -16016,7 +16517,8 @@ J 3 J U; t3-^' 3 Jc4- J 3 j J
 
 A Manual of Hadith
 
-ate out of it and made (others) eat, not accumulating wealth thereby.*®
+ate out of it and made
+(others) eat, not accumulating wealth thereby.*®
 
 (R 54 : 19.)
 
@@ -16098,7 +16600,8 @@ peaoo and bleRsini^R •
 
 of Allah be on him, SalQ ,
 
-“It is not right for a Muslim who has property
+“It is not right for a
+Muslim who has property
 regarding which he |must
 make a will that he should sleep for two nights (consecutively) but that his will should be written down with him.
 
@@ -16137,7 +16640,8 @@ Wills and Inheritance
 severe. So I said. My illness has become very severe and I have much property and there is none to inherit from me but a daughter, shall I then bequeath two-thirds of my property as a charity ? He said, “No”. I said, Half?
 He said, “No” Then he said :
 
-“ Bequeath one-third and one- third is much, for if thou leavest thy heirs free from want, it is better than that thou leavest them in want, begging of (other) people ; and thou dost not spend anything seeking thereby the pleasure of Allah but thou art rewarded for it, even for that which thou puttest into the mouth of thy wife.” ^
+“ Bequeath one-third and one- third is much, for if thou leavest thy heirs free from want, it is better than that thou leavest them in want, begging of (other) people ; and thou dost not spend anything seeking thereby the pleasure of
+Allah but thou art rewarded for it, even for that which thou puttest into the mouth of thy wife.” ^
 
 (B. 23 : 36.)
 
@@ -16178,9 +16682,11 @@ A Manual of Hadith
 
 I heard the Messenger
 
-nf Allsb peace and blewings OI /\lian, of Allah be on him. ““X
+nf Allsb peace and blewings
+OI /\lian, of Allah be on him. ““X
 
-in his sermon in the Fare-.well pilgrimage; “Surely AllSh has given to every one entitled to anything his due, therefore there shall be no bequest for one who inherits.” *
+in his sermon in the Fare-.well pilgrimage; “Surely
+AllSh has given to every one entitled to anything his due, therefore there shall be no bequest for one who inherits.” *
 
 (AD-Msh. 12 : 20.)
 
@@ -16204,11 +16710,13 @@ Ji* edli t)l ^5 j)l
 
 The Messenger of Allah,
 
-Sf?51at!‘^‘’ri!?.S^ said to Abu Talha :
+Sf?51at!‘^‘’ri!?.S^ said to Abu
+Talha :
 
 f
 
-“ Give it to the needy from among thy near relatives.” So he gave it to HassSn and Ubayy ibn Ka‘b, .... and they were nearer to him than myself.* (B. 55 : 10.)
+“ Give it to the needy from among thy near relatives.” So he gave it to HassSn and Ubayy ibn
+Ka‘b, .... and they were nearer to him than myself.* (B. 55 : 10.)
 
 D:' 3 dA> jiii
 
@@ -16242,7 +16750,8 @@ on nimf •
 
 When the Messenger
 
-AlllVi peace and blessingB Ol /Ilian, of Allah be on him, 0160 ,
+AlllVi peace and blessingB
+Ol /Ilian, of Allah be on him, 0160 ,
 
 the wives of the Prophet,
 
@@ -16253,7 +16762,8 @@ of Allah be on him, 10^60060 SenO-
 ing 'U^min to Abn Bakr, demanding their share of inheritance. ‘A’isha said.
 Did not the Messenger of
 
-Alio Vi peace and blesBingH cqxt • Allan, of Allah be on him. •
+Alio Vi peace and blesBingH cqxt •
+Allan, of Allah be on him. •
 
 “We are not inherited ; whatever we leave is a charity.”
 
@@ -16397,7 +16907,9 @@ should be made with the person who inherits with them. If this rule is applied i
 A Manual of Haditji
 
 from me precluding my brothers, why should I not inherit from my son’s son ?
-And different opinions are related from ‘Umar and ‘All and Ibn Mas‘ad and Zaid.
+And different opinions are related from ‘Umar and
+‘All and Ibn Mas‘ad and
+Zaid.
 
 (B.85:8.)
 
@@ -16415,7 +16927,9 @@ A man from among the Khuza‘a died, and his inheritance was brought to
 
 tfiP PmnViPt peaoo and bl«)BBin8ii
 
-cne rropner, of Allah be on him, He said, “ Search for his heir or one related to him on the female side." But they could not find a he r for him, nor one related on the female side. So the Messenger of Allih, gfeYsio"/ wS! said : ‘‘ Give it to the nearest connected with him through a great-grandancestor from among the J3iuza‘a.” •
+cne rropner, of Allah be on him,
+He said, “ Search for his heir or one related to him on the female side." But they could not find a he r for him, nor one related on the female side. So the Messenger of Allih, gfeYsio"/ wS! said : ‘‘ Give it to the nearest connected with him through a great-grandancestor from among the
+J3iuza‘a.” •
 
 (AD-Msh. 12 : 19.)
 
@@ -16519,7 +17033,8 @@ Alio Vi peace and bleBflingi coirl • of Allah be on him, SaiQ .
 
 (Tr.-Msh. 12 : 19.)
 
-“1 ‘Amr ibn Shu‘aib " reported,
+“1 ‘Amr ibn Shu‘aib
+" reported,
 
 TViP PrnnViol- P«ece and bloseingR
 
@@ -16606,7 +17121,8 @@ I Anas said,
 
 The Prophet,
 
-sacrificed two rams of a white colour mixed with black ; I saw him with his foot placed on one side of their face, uttering Allah-u-Akbar, arid he slaughtered them with his own hand.^
+sacrificed two rams of a white colour mixed with black ; I saw him with his foot placed on one side of their face, uttering
+Allah-u-Akbar, arid he slaughtered them with his own hand.^
 
 (B. 73 : 9.)
 
@@ -16729,7 +17245,8 @@ b There is no harm in Jl*-*!
 
 (eating) an animal slaught-
 
-ered by a Christian of Arabia ; if thou hearest
+ered by a Christian of
+Arabia ; if thou hearest
 
 r^» -•
 
@@ -16762,7 +17279,9 @@ Some people said to
 
 fVio Prnnh^f- iwMe Md bleuioKs ine rropnec, of AUab be on blm.
 
-People® bring to us meat about which we do not know whether the name of Allish was mentioned over it or not. He said, “ Mention the name of Allah over it and eat it.”
+People® bring to us meat about which we do not know whether the name of Allish was mentioned over it or not. He said,
+“ Mention the name of
+Allah over it and eat it.”
 She said, and they had just emerged from unbelief.
 
 (B.72: 21.)
@@ -16787,7 +17306,8 @@ AbG Th'laba said,
 
 I said, O Prophet of
 
-Allah ! We live in the land of the followers of the Book ; may we eat in their vessels? And (we live) in a land where there is game, — I hunt with my bow and with my dog which is untaught and with my dog that has been taught, so what is right for me ? He said : “ As to what thou askest about the followers of the Book, if you can find (vessels) other than these, do not eat in them ; and if you do not find (other vessels), wash them and eat in them,® And what thou huntest with thy bow, and thou hast mentioned the name of Allah, eat (it)^ ;
+Allah ! We live in the land of the followers of the
+Book ; may we eat in their vessels? And (we live) in a land where there is game, — I hunt with my bow and with my dog which is untaught and with my dog that has been taught, so what is right for me ? He said : “ As to what thou askest about the followers of the Book, if you can find (vessels) other than these, do not eat in them ; and if you do not find (other vessels), wash them and eat in them,® And what thou huntest with thy bow, and thou hast mentioned the name of Allah, eat (it)^ ;
 
 u cJi ju
 
@@ -16832,7 +17352,9 @@ Foods and Drinks
 
 349
 
-and what thou huntest with the dog that thou hast taught, and thou hast mentioned the name of Allah, eat (it) ; and what thou huntest with thy untaught dog and thou art able to slaughter it, eat (it).” (B. 72 : 4.)
+and what thou huntest with the dog that thou hast taught, and thou hast mentioned the name of
+Allah, eat (it) ; and what thou huntest with thy untaught dog and thou art able to slaughter it, eat
+(it).” (B. 72 : 4.)
 
 9 ‘Umar said,
 
@@ -16840,7 +17362,9 @@ The game of the sea is that which has been hunted, and its food (^a'am) is that 
 
 And
 
-Ibn ‘Abbas said, Eat of the game of the sea whether ill is (killed) by a Christian or a Jew or a Magian^ (B.72:12.)
+Ibn ‘Abbas said, Eat of the game of the sea whether ill is (killed) by a
+Christian or a Jew or a
+Magian^ (B.72:12.)
 
 ■1 ^ Abu Tha‘laba said,
 
@@ -17032,7 +17556,8 @@ A Manual of Haditk
 
 Suwaid ibn al-Nu'man said :
 
-Wc went forth with the Messenger of Allah, gfeMlnOT** on*''*hin“ to Khaibar. When we reached Sahba’, he ordered the food to be served ; and there was brought to him nothing but meal of parched barley, and we ate (of it) ; then he got up for the prayer and he rinsed his mouth and we rinsed our mouths.**
+Wc went forth with the
+Messenger of Allah, gfeMlnOT** on*''*hin“ to Khaibar. When we reached Sahba’, he ordered the food to be served ; and there was brought to him nothing but meal of parched barley, and we ate (of it) ; then he got up for the prayer and he rinsed his mouth and we rinsed our mouths.**
 
 (B. 50 : 51.)
 
@@ -17042,7 +17567,8 @@ I was a boy being brought up in the care of the Messenger of Allah,S?^^ri!e‘'r
 
 of AIIqVi peace and blesBinns ger OI of Allah be on him.
 
-said to me, “ Boy ! Say Bismillah and eat with thy
+said to me, “ Boy ! Say
+Bismillah and eat with thy
 
 lAa ULi ^ Jl
 
@@ -17098,7 +17624,8 @@ m0
 
 -* » a
 
-*1 Q Abu Qatada said, ■••O The Messenger Allah,
+*1 Q Abu Qatada said, ■••O The Messenger
+Allah,
 
 peace and bleeRings of Allah be on him,
 
@@ -17143,7 +17670,8 @@ up Cf r-^.
 
 ^ 0 ^ 0^0 00 0 ^ ^
 
-"^00 , ^ ^ ^ 0 > ^ ^ ^^00 V \ J ^ cJUi
+"^00 , ^ ^ ^ 0 > ^ ^ ^^00
+V \ J ^ cJUi
 
 » 0000 00 ^ ^00 • - i ^ ^00 ^ ^ ^
 
@@ -17247,7 +17775,8 @@ These are luxuries which can be enjoyed by the rich at the expense of the poor \
 
 A Manual of Hadith
 
-meal) and he does not accept (or reply), he disobeys Allih and His Messenger; and he who goes (to a feast) without being invited enters as a thief and goes forth as a raider.”
+meal) and he does not accept (or reply), he disobeys Allih and His Messenger; and he who goes
+(to a feast) without being invited enters as a thief and goes forth as a raider.”
 
 (AD. 26 : 1.)
 
@@ -17283,7 +17812,8 @@ aJTI j\ (jCJ^ 4-*i}
 
 ^SZ Umar said.
 
-The Messenger Allah,
+The Messenger
+Allah,
 
 peace and blosBinafi of Allab be on hiin«
 
@@ -17322,7 +17852,8 @@ Ja'far ibn Muhammad reported on the authority of his father,
 
 When the Messenger of
 
-AIIoVi pmioo and bloBHinna Allarif* of AlJah bo on him, “te III
+AIIoVi pmioo and bloBHinna
+Allarif* of AlJah bo on him, “te III
 
 the company of (other) people, he was the last of them (to finish) eating,**
 
@@ -17340,7 +17871,9 @@ AlloVi peace and blOHHinKH .
 
 r\ilan, of Allah be on him, SalU ,
 
-“ When food is placed (before a company), no one should get up until the food is removed ; nor should any one raise up his hand (from the food), though he may have satisfied his hunger, until the people have finished — and he should offer an excuse — for this causes his companion to become ashamed, so he withholds his hand though he may still need food”
+“ When food is placed
+(before a company), no one should get up until the food is removed ; nor should any one raise up his hand
+(from the food), though he may have satisfied his hunger, until the people have finished — and he should offer an excuse — for this causes his companion to become ashamed, so he withholds his hand though he may still need food”
 
 (IM-Msh. 20 : 1.)
 
@@ -17442,7 +17975,8 @@ self-conceited.”' (B. 77 : 1.)
 
 I took up a heavy stone,
 
-and whilst I was going along (with it), my garment fell down. So the Messenger of Allah, on'" him! said to me ; “Don thy garment, and you should not walk naked.” *
+and whilst I was going along (with it), my garment fell down. So the
+Messenger of Allah, on'" him! said to me ; “Don thy garment, and you should not walk naked.” *
 
 (AD. 30 : 2.)
 
@@ -17458,7 +17992,8 @@ Jli
 
 , ^ ^ »
 
-J j Jlii Vj diy dJi> ^
+J j Jlii
+Vj diy dJi> ^
 
 - > •- *
 
@@ -17598,7 +18133,8 @@ I bear witness regarding
 
 the Prophet 5f:s;A"t,e“rlSS that the Prophet,
 
-went out and Bilal was with him, and he thought that he had not made the women hear ; so he exhorted them and ordered them to give in charity, and the women began to throw (their) ear-rings and rings, and Bilal gathered them in a side of his garment.
+went out and Bilal was with him, and he thought that he had not made the women hear ; so he exhorted them and ordered them to give in charity, and the women began to throw
+(their) ear-rings and rings, and Bilal gathered them in a side of his garment.
 
 (B. 3 : 32.)
 
@@ -17628,12 +18164,14 @@ C-AJ cJli iJL«
 
 Umm Salama said,
 
-I used to wear ornaments of gold, so I said, “ Is it hoarding up, O Messenger of Allah ? He said :
+I used to wear ornaments of gold, so I said,
+“ Is it hoarding up, O Messenger of Allah ? He said :
 “ What reaches the limit of zakat, and zakat is paid therefrom, it is not hoarding up.” ’
 
 (AD. 9 : 4.)
 
-11 Abu Huraira reported, Five things are according to nature : Circumcision, and the removal of superfluous hair,® and the removal of hair in the armpit, and the paring of nails, and the clipping of the moustache.
+11 Abu Huraira reported,
+Five things are according to nature : Circumcision, and the removal of superfluous hair,® and the removal of hair in the armpit, and the paring of nails, and the clipping of the moustache.
 
 (B. 77 : 63.)
 
@@ -17676,7 +18214,8 @@ Toilet
 
 365
 
-said : “ Oppose the polytheists — leave the beard to grow abundant and clip the moustaches." * And when Ibn ‘Umar performed the pilgrimage or the ‘urnra, he used to grasp his beard with his hand; what exceeded, he had it cut off.
+said : “ Oppose the polytheists — leave the beard to grow abundant and clip the moustaches." *
+And when Ibn ‘Umar performed the pilgrimage or the ‘urnra, he used to grasp his beard with his hand; what exceeded, he had it cut off.
 
 (B. 77 : 64.)
 
@@ -17696,7 +18235,8 @@ The Prophet, KSSJff gS^ Cf’ (/^ C/'
 
 ■< Ibn ‘AbbSs reported, .
 
-The Messenger of Allah# SrffiffttUSS! used to let down his hair (on his forehead), the polytheists combing their hair into two parts throwing them on the two sides, while the followers of the Book used
+The Messenger of
+Allah# SrffiffttUSS! used to let down his hair (on his forehead), the polytheists combing their hair into two parts throwing them on the two sides, while the followers of the Book used
 
 to let down their hair (on
 
@@ -17734,7 +18274,8 @@ t >
 
 A Manual of Hadith
 
-particular course. Then (afterwards) the Messenger
+particular course. Then
+(afterwards) the Messenger
 
 A lloVi poace and blossings
 
@@ -17799,7 +18340,8 @@ Jk^ u
 
 4-\j
 
-Bust ibn Sa‘id related, Zaid ibn Khalid spoke
+Bust ibn Sa‘id related,
+Zaid ibn Khalid spoke
 
 to him. while with Busr ibn
 
@@ -17815,11 +18357,13 @@ poace and blessiogB qqJi-I . “ An<5plQ
 
 of Allah be on him, Sdia .
 
-do not enter a house in which is an image.” “ Busr said. After this Zaid ibn Khalid fell ill and we paid
+do not enter a house in which is an image.” “ Busr said. After this Zaid ibn
+Khalid fell ill and we paid
 
 ji V
 
-*_/» J 4j J>- jJl>- If Ji, J AmLIo 1) 1 j 1 Alill 4^^ U
+*_/» J 4j J>- jJl>- If Ji, J
+AmLIo 1) 1 j 1 Alill 4^^ U
 
 oj 1
 
@@ -17853,7 +18397,8 @@ The Messenger of Allah,
 
 peace and blessings qoi/ 1 . “ TVinQP of Allah be on him, SalQ . 1 nOSe
 
-who make these images (suwar) will be punished on the day of resurrection ; it will be said to them,
+who make these images
+(suwar) will be punished on the day of resurrection ; it will be said to them,
 
 O' ^ <>
 
@@ -17919,7 +18464,8 @@ A Manual of Hadi^
 
 Ul'U L* J J J U J15#
 
-have nothing to do with (decorations of) this world.” So ‘Ali came to her and mentioned this to her. She said, Let him command me about it as he likes. He (the Prophet) said; '"Send it to such and such people ; they are in need.” (B. 51 : 27.)
+have nothing to do with
+(decorations of) this world.” So ‘Ali came to her and mentioned this to her. She said, Let him command me about it as he likes. He (the Prophet) said; '"Send it to such and such people ; they are in need.” (B. 51 : 27.)
 
 J/U cJli* l<! illi /JIJ
 
@@ -18049,7 +18595,8 @@ say :
 
 2 Abo Huraira said,
 
-A man came to the Messenger of Allah,
+A man came to the
+Messenger of Allah,
 
 and said, O Messenger of Allah ! Who has the greatest right that I should keep company with him with goodness ? He
 
@@ -18153,7 +18700,8 @@ of Allah be on him, SalU .
 
 The Prophet,
 
-took a baby in his arms, rubbing its palate (with chewed date), and it urinated on him, so he sent for water and made it fdllow the urine.
+took a baby in his arms, rubbing its palate
+(with chewed date), and it urinated on him, so he sent for water and made it fdllow the urine.
 
 (B.78:21.)
 
@@ -18165,7 +18713,8 @@ JUi Li oU-1'
 
 ^ 00 ^ 00 ^ ^ ^ 01 ^^-0
 
-6 ‘A’isha said, A woman
+6 ‘A’isha said,
+A woman
 
 v A woman came, with her being her two daughters, asking for charity, but she did not find with me anything except a date. I gave it to her and she divided it between her two daughters, and did not herself eat of it. Then she got up and went out, and
 
@@ -18195,7 +18744,8 @@ US*. V’--*'"
 
 A Manual of Hadith
 
-Prnnh^f* PMoe aod btoMlngs Cue i^ropneCf of Allah be on him,
+Prnnh^f* PMoe aod btoMlngs
+Cue i^ropneCf of Allah be on him,
 
 entered on us, and I informed him about it. So
 
@@ -18247,8 +18797,12 @@ of Allah be *
 
 on him, Saia .
 
-V Rahim is an offshoot of Rahman ; so Allah said.
-Whoever makes his ties close with thee 1 will make My ties close with him, and whoever severs his ties
+V Rahim is an offshoot of
+Rahman ; so Allah said.
+Whoever makes his ties
+close with thee 1 will make
+My ties close with him,
+and whoever severs his ties
 
 m S ^ ^ m ^
 
@@ -18423,7 +18977,8 @@ of Allah be •
 
 on him, odlU .
 
-“ Believers are in relation to one another as (parts of) a structure, one part of v/hich strengthens the other.” And he inserted the fingers of one hand amid those of the other (so as to conjoin his two hands). (B. 8 : 88.)
+“ Believers are in relation to one another as (parts of) a structure, one part of v/hich strengthens the other.” And he inserted the fingers of one hand amid those of the other
+(so as to conjoin his two hands). (B. 8 : 88.)
 
 Cf’ i
 
@@ -18467,7 +19022,9 @@ sacred day. Do you know f Jtii ^ I
 
 ^ ^ ^ <^1
 
-what city is this ? ” They said, Allih and His Messenger know best. He said, “ Sacred city. Do you know what month is this? ” They said, Allih and His Messenger know best. He said : “ Sacred month.”
+what city is this ? ” They said, Allih and His Messenger know best. He said, “ Sacred city. Do you know what month is this? ”
+They said, Allih and His
+Messenger know best. He said : “ Sacred month.”
 
 ill ijli IJi* J«iiil^jjxil
 
@@ -18485,7 +19042,8 @@ A ii-L u j j > i L»i S'-^ ol» Jls
 
 Allah has made sacred to f ^ ^
 
-you your blood and your property and your honour as this day of yours is sacred in this month of yours in this city of yours.”* (B. 25 : 132.)
+you your blood and your property and your honour as this day of yours is sacred in this month of yours in this city of yours.”*
+(B. 25 : 132.)
 
 iK* ^ m ^ ^
 
@@ -18534,7 +19092,8 @@ He heard the Prophet,
 
 peace and ileuinge egxr of Allah be on him,
 
-“ A man does not accuse another of being a transgressor, nor does he accuse him of being a kafir, but it (the epithet) comes back to him, if his companion is not such.” * .
+“ A man does not accuse another of being a transgressor, nor does he accuse him of being a kafir, but it
+(the epithet) comes back to him, if his companion is not such.” * .
 
 (B. 78 : 44.)
 
@@ -18571,7 +19130,8 @@ of Allob bo • on him. say •
 
 “ When two Muslims meet each other with their swords, both of them are in the fire.”
 
-I said, O Messenger of Allah! This is for the murderer, but what about the one who is murdered ?
+I said, O Messenger of
+Allah! This is for the murderer, but what about the one who is murdered ?
 He said :
 
 “ He was desirous of murdering his companion.”
@@ -18584,7 +19144,8 @@ He said :
 
 AllsU peace and blesHiogB cairl • /Ilian, of Allah be on hliu oalU .
 
-“ Whoever believes in AllSh and the latter day should not harm his neighbour, and whoever believes in Allah and the latter day should honour his guest.” ®
+“ Whoever believes in
+AllSh and the latter day should not harm his neighbour, and whoever believes in Allah and the latter day should honour his guest.” ®
 
 (B. 78 : 31).
 
@@ -18738,7 +19299,8 @@ And. he pointed with his two fingers, the fore-finger and the middle finger.^
 
 (B. 78 : 24.)
 
-AbG Huraira reported, Tufail ibn ‘Amr al-
+AbG Huraira reported,
+Tufail ibn ‘Amr al-
 
 DausI and his companions
 
@@ -18957,7 +19519,8 @@ AllaVi Peaoe and bletfinfiB eoj/f •
 
 /\ iiallt of Allah be on himt SalU •
 
-“ A Muslim owes to a Muslim six (duties) to be bestowed liberally — he should offer him salutation when he meets
+“ A Muslim owes to a
+Muslim six (duties) to be bestowed liberally — he should offer him salutation when he meets
 
 ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ m ^
 
@@ -19067,7 +19630,8 @@ m <^<0^ 0^
 
 Zaid ibn I^arirha’* j, j ^ji dLiflp
 
-came to Madina, and the Messenger of Allah, on*”^iio! stood up to receive him, and he embraced him’* and kissed him.
+came to Madina, and the
+Messenger of Allah, on*”^iio! stood up to receive him, and he embraced him’* and kissed him.
 
 (Tr-Msh. 24 : 3.)
 
@@ -19095,13 +19659,15 @@ Ethics
 
 ‘Ubaid ibn ‘Umair reported,
 
-Abn MUsS al'Ash‘ari sought permission to see ‘Umar and he was not permitted, as if he was engaged, and Abu Musa came back.
+Abn MUsS al'Ash‘ari sought permission to see
+‘Umar and he was not permitted, as if he was engaged, and Abu Musa came back.
 
 (B. 34:9.)
 
 '50 Sa‘id ibn Abu-l-f^asan said to i;^asan,
 
-Women, other than Arab^ keep their bosoms and their heads uncovered.
+Women, other than
+Arab^ keep their bosoms and their heads uncovered.
 He said. Turn thou away thy eyes from them.**
 
 (B. 79 : 2.)
@@ -19144,7 +19710,8 @@ this to him while he was dining in my apartment
 
 and he said :
 
-“ It is permitted to you (women) that you go out for your needs.” ”
+“ It is permitted to you
+(women) that you go out for your needs.” ”
 
 (B. 67: 116.)
 
@@ -19164,7 +19731,8 @@ jO 4ll oil Ji
 
 Asma', daughter of
 
-Abn Bakr, came to the Messenger of Allah, Cfe^iDg"^ on win® and she was wearing thin clothes. The
+Abn Bakr, came to the
+Messenger of Allah, Cfe^iDg"^ on win® and she was wearing thin clothes. The
 
 Ai) ip' ^ • >» ^
 
@@ -19336,9 +19904,11 @@ jA lili ^
 
 He heard the Messenger
 
-of AllSb P«Me uid blassings cov • OI Allan, of AUah be on him, Say .
+of AllSb P«Me uid blassings cov •
+OI Allan, of AUah be on him, Say .
 
-” He who obeys me obeys Allah, and he who disobeys me disobeys Alllh ; and he who obeys the amir obeys me, and he who disobey^ the amir disobeys me ; and the imam is an armour for protection* — the battle is fought for his defence and through him protection is sought. So
+” He who obeys me obeys
+Allah, and he who disobeys me disobeys Alllh ; and he who obeys the amir obeys me, and he who disobey^ the amir disobeys me ; and the imam is an armour for protection* — the battle is fought for his defence and through him protection is sought. So
 
 Ij^ (j\
 
@@ -19449,7 +20019,8 @@ jllaJLii (JU ^
 
 «** -o- m » m ^
 
-Jl* c-^L^flJl (JLiLi 0
+Jl* c-^L^flJl
+(JLiLi 0
 
 *«*
 
@@ -19471,7 +20042,8 @@ J ILJp ij\
 
 A Manual of Hadi^
 
-authority of those entrust* ed with it, (adding), “ Unless you see (an act of) open disbelief in which you have a clear argument from Allah.”’ (B.93:2.)
+authority of those entrust* ed with it, (adding),
+“ Unless you see (an act of) open disbelief in which you have a clear argument from Allah.”’ (B.93:2.)
 
 Ul jj Ijy ji Vl
 
@@ -19485,7 +20057,8 @@ r\lidn« of Allah bo on him. • •
 
 and the Ansar
 
-gathered together around Sa'd ibn *Ubada in the porch of Banl Sa'ida and said. There shall be an amir from among us and
+gathered together around
+Sa'd ibn *Ubada in the porch of Banl Sa'ida and said. There shall be an amir from among us and
 
 (3 Oi^l^ ^ jLyfliVl
 
@@ -19524,8 +20097,10 @@ The State
 
 401
 
-he spoke as the most eloquent of all people, and he said in his speech. We (the Quraish) are the amirs and you (the An^r) are the wazirs. Thereupon hiubab ibn al-Mundhir said. No !
-By AllSh! We will not accept this ; there shall be an amir from among us and an amir from among you. But Aba Bakr repeated. No! We are amirs and you are the wazirs; they (fhe Quraish) are the most exalted of all Arabs in position and the noblest of them as regards family : so swear allegiance to ‘Umar or Aba ‘Ubaida. ‘Umar said. Rather we swear allegiance to thee, for thou art our chief and the best of us and the most beloved of us to the Messenger of Allah,
+he spoke as the most eloquent of all people, and he said in his speech. We (the
+Quraish) are the amirs and you (the An^r) are the wazirs. Thereupon hiubab ibn al-Mundhir said. No !
+By AllSh! We will not accept this ; there shall be an amir from among us and an amir from among you. But Aba Bakr repeated. No! We are amirs and you are the wazirs; they (fhe Quraish) are the most exalted of all Arabs in position and the noblest of them as regards family : so swear allegiance to
+‘Umar or Aba ‘Ubaida. ‘Umar said. Rather we swear allegiance to thee, for thou art our chief and the best of us and the most beloved of us to the Messenger of Allah,
 
 So ‘Umar took his hand and swore allegiance
 
@@ -19620,7 +20195,8 @@ Sn*‘“hi5:: ; and Aba Bakr is the companion of the Messenger of Allah,
 
 the second of the two ; he is the fittest of the Muslims to control your affairs ; so get up and swear ^legiance to him.
 
-Some of them had sworn allegiance to him before this in the porch of BanI Sa'ida ' and the masses swore allegiance to him while he was on the pulpit.
+Some of them had sworn allegiance to him before this in the porch of BanI
+Sa'ida ' and the masses swore allegiance to him while he was on the pulpit.
 
 (B. 94:51.)
 
@@ -19678,7 +20254,8 @@ Prophet), he said. My
 
 people know that the profession! followed was by no means lacking in supporting my family ; and now I am occupied with the affairs of the Muslims, and so the family of AbU Bakr will eat out of this (public) treasury, and he (Abo
 
-Bakr) will do work for the Muslims.*®
+Bakr) will do work for the
+Muslims.*®
 
 (B. 34 : 15.)
 Ma‘qil said,
@@ -19689,7 +20266,8 @@ peace and bloHsinfts •
 
 of Allah bo on him, •
 
-“There is not a man whom Allah grants to rule people, then he does not manage their affairs for (their) good but he will not smell the sweet odour of paradise.” ** (B. 94 : 8.)
+“There is not a man whom Allah grants to rule people, then he does not manage their affairs for
+(their) good but he will not smell the sweet odour of paradise.” ** (B. 94 : 8.)
 
 ^ ^ ^
 
@@ -19741,13 +20319,17 @@ The State
 
 The Messenger of
 
-AllsVi peace and blesBinfis cani-Aiiail, of Allah be on him, SCIlC
+AllsVi peace and blesBinfis cani-
+Aiiail, of Allah be on him, SCIlC
 
-Abo Mosa and Mu*adh ibn Jabal to Yaman, and he appointed each one of them to govern a part of Yaman, and he said, Yaman was divided into two parts ; then he said : Be gentle (to the people) and be not hard (on them), and ’make (them) rejoice and do not incite (them) to aversio:^.”
+Abo Mosa and Mu*adh ibn
+Jabal to Yaman, and he appointed each one of them to govern a part of
+Yaman, and he said, Yaman was divided into two parts ; then he said : Be gentle (to the people) and be not hard (on them), and ’make (them) rejoice and do not incite (them) to aversio:^.”
 
 (B. 64 : 62.)
 
-■1 ^ It is reported about ‘Umar that when he appointed his governors, he laid down upon them certain conditions :
+■1 ^ It is reported about
+‘Umar that when he appointed his governors, he laid down upon them certain conditions :
 
 You shall not ride a horse that is not of Arabian breed; you shall not eat bread made of fine flour ; you shall not wear fine clothes ; and you shall not shut your doors against the needs of the people. If
 
@@ -19801,7 +20383,8 @@ Then he went forth with them to bid them fare->»'ell.’* (Msh. 17 : 1.)
 
 Ilasan said,
 
-Allah has given orders to the rulers that they shall not follow their low desires, and shall not fear people, and shall not take a small price for Allah's injunctions.^
+Allah has given orders to the rulers that they shall not follow their low desires, and shall not fear people, and shall not take a small price for
+Allah's injunctions.^
 
 (B. 94 : 16.)
 
@@ -19854,7 +20437,8 @@ The State
 407
 
 and ‘UthmSn ibn al-lj[unaif.
-He said, How have you acted (in Iraq) ? Do you think that you have placed a burden on the land which it cannot bear ? They said. We have placed on it a burden which it can easily bear.“ Then ‘Umar said. If Allah keep me alive, I shall have the widows of the people of ‘Iraq so (well-provided for) that they shall not need Ihe help of any one
+He said, How have you acted (in Iraq) ? Do you think that you have placed a burden on the land which it cannot bear ? They said. We have placed on it a burden which it can easily bear.“
+Then ‘Umar said. If Allah keep me alive, I shall have the widows of the people of ‘Iraq so (well-provided for) that they shall not need Ihe help of any one
 
 after me.“
 
@@ -19905,7 +20489,8 @@ The total amounted to a very large sum, and therefore 'Umar*6 apprehension that 
 
 A Manual of Hadl\h
 
-I enjoin him to be kind to the Ansar .... receiving with approbation (the deeds of) those from among them who do good and par. doning those from among them who do evil ; and 1 enjoin him to do good to the dwellers of the towns, for they are the support of Islam and the accumulators of wealth and the terror of the enemy, and that nothing shall be taken from them save what they can spare, (and that too) with their assent ; and I enjoin him to be good to the dwellers -ftf- the desert, for they are the foundation of the Arabs and the substance of Islam, so that only the less valuable of their cattle shall be taken (as zak3t), and these shall be returned to the poor among them
+I enjoin him to be kind to the Ansar .... receiving with approbation (the deeds of) those from among them who do good and par. doning those from among them who do evil ; and 1 enjoin him to do good to the dwellers of the towns, for they are the support of Islam and the accumulators of wealth and the terror of the enemy, and that nothing shall be taken from them save what they can spare, (and that too) with their assent ; and
+I enjoin him to be good to the dwellers -ftf- the desert, for they are the foundation of the Arabs and the substance of Islam, so that only the less valuable of their cattle shall be taken (as zak3t), and these shall be returned to the poor among them
 
 (>• J-Al
 
@@ -19959,7 +20544,8 @@ The State
 
 409
 
-I enjoin him as regards those under the protection of Allih and the protection of His Messenger,” Sn*‘“him, that the covenant made with them shall be fulfilled, and that battles shall be fought for their defence, and that they shall be burdened only with what they can bear,
+I enjoin him as regards those under the protection of Allih and the protection of His Messenger,”
+Sn*‘“him, that the covenant made with them shall be fulfilled, and that battles shall be fought for their defence, and that they shall be burdened only with what they can bear,
 
 (B. 62:8.)
 
@@ -19975,19 +20561,25 @@ Vl V i t>*
 
 BY THE SAME AUTHOR
 
-TRANSLATION OF THE HOLY QURAN OPINIONS
+TRANSLATION OF THE HOLY QURAN
+OPINIONS
 
-" There is no other translation or commentary of the Holy Quran to compete with Mauivi Muhammad Ali’s masterpiece." (H. G. Sarvar, Translator of the Holy Quran).
+" There is no other translation or commentary of the
+Holy Quran to compete with Mauivi Muhammad Ali’s
+masterpiece." (H. G. Sarvar, Translator of the Holy
+Quran).
 
 " This Translation was one of the few books which
 
 brought me towards Islam when I was groping
 
-in the darkness of atheism and scepticism." {Abdul Majid Daryabadt, Translator of the Holy Quran).
+in the darkness of atheism and scepticism." {Abdul
+Majid Daryabadt, Translator of the Holy Quran).
 
 ” The Translation is as accurate as it could be — few translations into English have reached such a high standard." (Madras Mail).
 
-"The arrangement of the book is highly praiseworthy and the method j^iippted is scholarly." (The East and West, England).
+"The arrangement of the book is highly praiseworthy and the method j^iippted is scholarly." (The East and
+West, England).
 
 /
 
@@ -19995,7 +20587,8 @@ in the darkness of atheism and scepticism." {Abdul Majid Daryabadt, Translator o
 
 " The wealth of material put into the introduction and explanatory notes is impressive." (The Hindu. Madras).
 
-Price : Full Cloth. Rs. 6-4 Cheap Edition, Rs. 3-2
+Price : Full Cloth. Rs. 6-4
+Cheap Edition, Rs. 3-2
 
 Can be had from :
 
@@ -20005,17 +20598,21 @@ Ahmadiyya Buildings. Lahore
 
 BY THE SAME AUTHOR
 
-THE RELIGION OF ISLAM OPINIONS
+THE RELIGION OF ISLAM
+OPINIONS
 
-“ Probably no man living has done longer or more valuable service for the cause of Islamic revival than Maulana Muhammad Ali of Lahore. The present volume
+“ Probably no man living has done longer or more valuable service for the cause of Islamic revival than
+Maulana Muhammad Ali of Lahore. The present volume
 
 is his finest work free from sectarian comments
 
 and in perfect English It is a des*
 
-cription of Islam by one well versed in the Quran and the Sunna.” (Marmaduke Pickthal in Islamic Culture).
+cription of Islam by one well versed in the Quran and the
+Sunna.” (Marmaduke Pickthal in Islamic Culture).
 
-“ It must rank as a standard work on Islam." (Sir Muhammad Zafrullah Khan).
+“ It must rank as a standard work on Islam." (Sir
+Muhammad Zafrullah Khan).
 
 “ An extremely useful work almost indispensable to *the students of Islam." (Dr. Sir Muhammad Iqbal).
 
@@ -20025,7 +20622,8 @@ cription of Islam by one well versed in the Quran and the Sunna.” (Marmaduke P
 
 " Like almost all other works of the Maulana this is also a classical work - exhaustive, bold and authentic. I wish it were translated into other languages, particularly in Persian, Arabic and Turkish. (M. H. Kidwai).
 
-Price : Rezine Binding, Rs. 12>8 Superior Edition, Rs. 18*12
+Price : Rezine Binding, Rs. 12>8
+Superior Edition, Rs. 18*12
 
 Can be had from :
 

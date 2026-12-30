@@ -102,7 +102,8 @@ SINDHU CHARANBASU,
 
 PuiJLisiiEa OF Panini,
 
-Benares Cantonment, NrW. P,, Indi
+Benares Cantonment,
+NrW. P,, Indi
 
 The Tarn Printing Workd, Benaron.
 
@@ -242,7 +243,8 @@ M n II f^WJT,
 fffr: II ?mmwrsr>^ !i??rar ii
 
 4. Tlie affix conies optionally after the words
-denoting ‘offering; and after apilpa &e, in the sense of Prak-kritiya.
+denoting ‘offering; and after apilpa &e, in the sense of
+Prak-kritiya.
 
 i. e. curd :-or anPt#t with B II So also mm- or ym^lT WTH-., ■ suitable for making I'uro^ttsa ’ i. e.
 
@@ -297,7 +299,8 @@ I) ipipn% nA I II
 7. The aflix q-?T comes in the sense of ‘
 that,’ after the word ‘ khala,’ ‘ yava,' masha,’ ‘ tila,’ ftud ‘ brahmaii,’
 
-good for ‘ \ fisliu ’
+good for
+‘ \ fisliu ’
 
 ^ Th is debars er. Thus " suitable for threshing floor.’ So also
 
@@ -487,7 +490,8 @@ iji I <7^ fltqqfr I 5 i ^ jpu*
 
 >T?rm i qTrtirwq»«r i ii
 
-1(5. The above mentioned affixes come after a word in the first case in construction, with the force of a genitive or a locative, when the word in the first case is agent of the verb ‘syat’; — in other words — the above-mentioned affixes have also the senses of ‘very well sufficient there to’ and ‘very Avell sufficient to be made therein’.
+1(5. The above mentioned affixes come after a word in the first case in construction, with the force of a genitive or a locative, when the word in the first case is agent of the verb ‘syat’; — in other words — the above-mentioned affixes have also the senses of ‘very well sufficient there to’ and
+‘very Avell sufficient to be made therein’.
 
 The word rT^ shows that the word in construction must be in the tst case, the words 3 t^ ‘of it’ and ‘in it’ show the senses of the
 
@@ -531,7 +535,8 @@ This debars Tims ' land snfTicicnt to make a mote
 
 thereon ’.
 
-Up to this Sutra was the governing force of the affixes and II Hereafter another affix will be taught.
+Up to this Sutra was the governing force of the affixes and II
+Hereafter another affix will be taught.
 
 stn^^grsr ii X<. ii ii sm^:, ii
 
@@ -797,7 +802,8 @@ fii.xing of the taddhita occasions a Dvigu compounding (II. i. 51) such as in eJ
 
 lence the following rule; 11 See IV. i. 88, V. i. 20 . 11
 
-Why do we say ar^^trat^ ‘ when not a Name’ ? Ob.scrve ' and being names of certain measures. 1 he femi-
+Why do we say ar^^trat^ ‘ when not a Name’ ? Ob.scrve
+' and being names of certain measures. 1 he femi-
 
 Ine word is changed into the masculine by the Vartika 3 R 8 %
 
@@ -1028,7 +1034,8 @@ rqnTTfqrqtfqjqqf^qrnj i n
 
 II S 5 r«rqr|TO» 5 qTqq ii
 
-31). Aftor tlic word iff and after a word liavinq' two • Ijdlaldos, with the exception of a Xuiaera], or a MeaMiro of
+31). Aftor tlic word iff and after a word liavinq' two •
+Ijdlaldos, with the exception of a Xuiaera], or a MeaMiro of
 
 a
 
@@ -1103,7 +1110,8 @@ known in the whole world. So also ••
 
 II tnr^w*nfr«iT i
 
-44 The affix thafl (+ '—?«:) comes in the sense of 'known therein', after the words loka and sarvaloka, in the 7th <3a8e in construction.
+44 The affix thafl (+ '—?«:) comes in the sense of
+'known therein', after the words loka and sarvaloka, in the 7th <3a8e in construction.
 
 : Thus rsrt n The irregular Vpddhi of both
 
@@ -1124,7 +1132,8 @@ TTf?^5^/sown with a Prastha’, i- e. a field sown uitli a quantity
 
 qi t^ n f8< II y^ « ii ii
 
-4(). The affix shthan (-1 — come.s in the sense ' of ‘sown with so much’, after the word piltrii.
+4(). The affix shthan (-1 — come.s in the sense
+' of ‘sown with so much’, after the word piltrii.
 
 This debars rn. The^ of is for accent ( VT. i. 197 ). the w is for f»(IV. 1.41). The word qpT denotes a measure of capacity. IhusurTWn’’
 
@@ -1203,7 +1212,8 @@ According to another explanation, the phrase Hnrf is explained
 
 Then the sCitra will mean “the above nam.cd affixes come iter &c. when they denote a load”. Thus =
 
-II Why do we say “when denoting a load hr ’? Observe II Why do we say after &c. ? Observe Hr^tIRT li Both
+II Why do we say “when denoting a load hr ’? Observe
+II Why do we say after &c. ? Observe Hr^tIRT li Both
 
 hese explanations are valid and traditional.
 
@@ -1345,7 +1355,8 @@ The plirase is understood here. The word in construction
 
 to which the affi.x is to be added should be in the nominative case. When it is a Name, the affix does not chan^i^c the sense of the radical. Thus = ‘the Vive’ as ?[T2r;rJr:, ‘the Three The sense of the primitive is chanijed when it means a ^ ‘ a multitude or flock’; as II So also when it means a ^ ‘a Book as, qftHPn
 
-‘The Ashtaka of PAnini viz, a Book comprising Eight Adhyayas’. So also ^fFOTJl Is not a collection of
+‘The Ashtaka of PAnini viz, a Book comprising Eight
+Adhyayas’. So also ^fFOTJl Is not a collection of
 
 Adhyfiyas the same as ? No, the word is confined to a collection of living beings only.
 
@@ -1370,7 +1381,8 @@ rTcn% II
 
 I
 
-oO. TIk* following wonl.s aiv auoiiniloiis : jiankt ‘a verse vinSati ‘twenty’, triiiJtat ‘thirty’, ehatvariiiSu ‘ forty ’, paheliusat ‘ fifty ’, sliaslitlii ‘ sixty ’, saptati ‘ seventy’ aSiti ‘ eigiity ’, navati ‘ ninty ’, and fiata ‘a liundrod ’.
+oO. TIk* following wonl.s aiv auoiiniloiis : jiankt
+‘a verse vinSati ‘twenty’, triiiJtat ‘thirty’, ehatvariiiSu ‘ forty ’, paheliusat ‘ fifty ’, sliaslitlii ‘ sixty ’, saptati ‘ seventy’ aSiti ‘ eigiity ’, navati ‘ ninty ’, and fiata ‘a liundrod ’.
 
 1 he words iftepit? .ire understoofi here also : ijpif is formed b) add ill" PT tot^, the (iti.d lieiii" elided, meaiiiii}' ‘averse the mc.isiiiv e « whicli is five i. c. a half-quarter omsistins,' of 5 syllables. The word IS formed by addin" ?tR? to the word which reiilaces tlic two word
 
@@ -1395,7 +1407,8 @@ Icre the sense has no relation to its etymology.
 II tntrii 1
 
 60. The words paQchat and da§at in comhination.
-ivlth varga, may be anomali^isly .so formed, in the sense of ‘ this js its measure ’.
+ivlth varga, may be anomali^isly .so formed, in the sense of
+‘ this js its measure ’.
 
 This ordains sfrT instead of V. i. 22, which also comes in the iltcrnative. As or il
 
@@ -1403,7 +1416,8 @@ II II 3T3^, II
 
 II I qRHr«if*}ir| ^ i «H<^i«^'a 3 'iti^t i
 
-Gl. Tlic affix an (t' — comes after the word saptan, in the Chhaiidas, when the meaning is that of a Varga.
+Gl. Tlic affix an (t' — comes after the word saptan, in the Chhaiidas, when the meaning is that of a
+Varga.
 
 As ^ ^mF^njiTiil The phrase is understood here.
 
@@ -1441,7 +1455,8 @@ IfrT’ II it’^TT’rfiifspt^ i%^% rf4'rarasit»^ «(«iTftnni
 
 JTBm II
 
-(It. .Viter the words dr &e in the second case in construction, tlie above-mentioned affixes have the sense of “who deserves that under all cireiimstanees’’.
+(It. .Viter the words dr &e in the second case in construction, tlie above-mentioned affixes have the sense of
+“who deserves that under all cireiimstanees’’.
 
 Thus 6^ so alsoVrf^: ii
 
@@ -1507,7 +1522,8 @@ This debars nr and rq il The word qpT denotes measur? also. Thus
 
 or frPra: 11
 
-q>tf<<f^ qTr ^ g qr il il q^ 11 «F5fT-^T%oTra:, ^ 11 I ff: tTTWh*n^’#wj 1 1
+q>tf<<f^ qTr ^ g qr il il q^ 11 «F5fT-^T%oTra:, ^ 11
+I ff: tTTWh*n^’#wj 1 1
 
 . G9. The affix chha (i^) as AA'ell as yat (’t) comes in
 
@@ -2248,7 +2264,8 @@ Why do \vc say ‘‘action”? The affix will not be joined when the similarity
 
 [ Hk. V. Of. /. 1 120
 
-IIG. The atlix vati conies also in tlic sense of “ like what is therein or thereot
+IIG. The atlix vati conies also in tlic sense of
+“ like what is therein or thereot
 
 As *r|rrBfn^^ ~ i‘^ Mathura, as »p|(nrr^ 5 ^f m«hR', TRi^*
 'TTO; &c.
@@ -2307,7 +2324,8 @@ JT II ?^? II »ITrf^ II
 
 II ITT 5 mirnjw sT^jTfriTp'Trfr »nit ^gtrfPr^fiWT 11
 
-121 . Tlic affixes denoting ‘ nature taught here-^fter, do not come after a Tatpuruslia eompound formed by the DCgative particle *rw, with the exception of the following: — diatura, sangata, lavaya, vato, budha, kata, rasa, and lasa.
+121 . Tlic affixes denoting ‘ nature taught here-^fter, do not come after a Tatpuruslia eompound formed by the
+DCgative particle *rw, with the exception of the following: — diatura, sangata, lavaya, vato, budha, kata, rasa, and lasa.
 
 Thus the words ST'lft, snj src'r'fl^ will have two forms only i. e.
 
@@ -2355,7 +2373,8 @@ WPTII
 
 123 Ti.e affix shva.l ivlso "’ell
 
-»s imanicl., aft« « wonl .knalins n.I.mr, »ml after tl.e w„nb (Iriijlia Ae, in tile reriw i‘l' ‘ iiHtnre thereof .
+»s imanicl., aft« « wonl .knalins n.I.mr, »ml after tl.e w„nb
+(Iriijlia Ae, in tile reriw i‘l' ‘ iiHtnre thereof .
 
 Thus =**^,1 5?^' 5^' 51^'
 
@@ -2431,7 +2450,9 @@ TOW, 37 gfifW, 38 #f, 09 70 tTOT, 71 ^pm, 72 ^f^lr, 7.0 toT, 74 fTO, 70 ^RT
 
 TO, 73 n’t, 77 5 h: S’?:, 78 79 TOR, ^0 tor, 81 TOOT, 82 R^fR,
 
-8.0 TORT, 84 toot, S.O ^wh, 80 ^pjnj . 87 srf^jT, 8« srrRR, 89 3 Rto, 00 WTO-TO 01 aiTOTt, 02 TOR, 00 5R^, 94 qfPTOT, O.". f?>TOW, 00 ^El^, 07 TOOT, 98 TOT, 99 100 TTTf«T(^), 101 JirT7, 102 srrfR^, 100 5nfR^, 104 sn<TT,
+8.0 TORT, 84 toot, S.O ^wh, 80 ^pjnj . 87 srf^jT, 8« srrRR, 89 3 Rto, 00 WTO-
+TO 01 aiTOTt, 02 TOR, 00 5R^, 94 qfPTOT, O.". f?>TOW, 00 ^El^, 07 TOOT,
+98 TOT, 99 100 TTTf«T(^), 101 JirT7, 102 srrfR^, 100 5nfR^, 104 sn<TT,
 
 105 5OTT, 100 TOTPTT II 8 TT f p;i|' J l II
 
@@ -2442,7 +2463,8 @@ II RTOT^RBmWOTTRR'jroiTRR »TOT; WTrSTf?! OTW WOT II
 125. Tlie affix yat (^) coino.s in the .sense of “ na-
 ture thereof or action thereof after the word stena, in the genitive, and q is elided before this affix.
 
-As RTOI WR: ^R WT=RW*f II .Some clivkic the sOtra into two WfT (2) as and )i
+As RTOI WR: ^R WT=RW*f II .Some clivkic the sOtra into two
+WfT (2) as and )i
 
 II \\% II II i|
 
@@ -2594,7 +2616,8 @@ ne second means penultimate Uitir.
 
 (J,) II
 
-ilffix villi comes iii the sense of ‘nature ac lou there of, after a dvaiidva cum])ouiul and after the 'o»’ds manojnu &e.
+ilffix villi comes iii the sense of ‘nature ac lou there of, after a dvaiidva cum])ouiul and after the
+'o»’ds manojnu &e.
 
 [M. V. Cll. I § 6,
 
@@ -2655,7 +2678,8 @@ ifff: II »m?r >rmi4'^r?; crramr?: «
 136. The affix tva ( 77 ) comes in the sense of ‘ na-
 ture or action thereof’, after the word llrahman, denoting a kind of Hotr^ priest.
 
-This debars ff. Thus snjr% ^ <77=581!^ II This debars ijiit ii When means a Br^lhman, by caste, we have or ii
+This debars ff. Thus snjr% ^ <77=581!^ II This debars ijiit ii
+When means a Br^lhman, by caste, we have or ii
 
 So much for the province of the affixes ^ and OTr (IV. i. 87).
 
@@ -3051,7 +3075,8 @@ q;r^, qr??qriT, il
 M rT^qfrT umidi II
 
 24. The affixes knnap (ftff) and jainieh (^)
-come after the words pilu (tc and kariia respeetivelv, Avlien tlie senses are respectively ^ the fruiting-season of this’ and ^ the root of tliis \
+come after the words pilu (tc and kariia respeetivelv,
+Avlien tlie senses are respectively ^ the fruiting-season of this’ and ^ the root of tliis \
 
 1 he word rffiT shows that the construction must be genitive. The affix comes after words, signif)’ing ‘ ripening and the affix ifTf^
 
@@ -3073,7 +3098,8 @@ ffTf II I r'^: JTfJjqt Il
 
 25. 'llio iifiix ti (ftr) comes after the word pakslia
 
-j^oiiitiv'o ea.so in eonstriietioii, in the sense ot * the I'oot of it
+j^oiiitiv'o ea.so in eonstriietioii, in the sense ot * the
+I'oot of it
 
 H’c wor/*'*^ ^ drawn into this aphorism ; and not
 
@@ -3203,7 +3229,8 @@ II
 
 32. The affixes and come after the
 
-H, in the above sense of a hooked nose, the whole word II Name.
+H, in the above sense of a hooked nose, the whole word
+II Name.
 
 8
 
@@ -3254,7 +3281,8 @@ Thus lowland, a land at the foot of the mountain'
 
 55^., II W II 11 II
 
-35 . The affix athaeh (sra) eonies after the veni karma in the seventh ease in eonstruetion, in the sense ol ‘employing one.selfz(‘aloiisly in it’.
+35 . The affix athaeh (sra) eonies after the veni karma in the seventh ease in eonstruetion, in the sense ol
+‘employing one.selfz(‘aloiisly in it’.
 
 The word ^7; means zealous work. I'hus ^
 
@@ -3344,7 +3372,8 @@ r,;;-/.-— The elision is invariable after a Dvij^u. As ^ ^
 
 II Why do we say “invariable”? The elision will tab place even where there is doubt. \ ff^ »=5fr<Tf ^ ^ II
 
-The affix ?? comes after a word, ^vhe^ it denotes a .stonirr II d'he T causes fpi (IV. 1. 1 5).
+The affix ?? comes after a word, ^vhe^ it denotes a .stonirr
+II d'he T causes fpi (IV. 1. 1 5).
 
 The affix fiH comes after words endinj; in ^or
 
@@ -3557,7 +3586,8 @@ qifJm II u
 
 4(). The affix da oouiok in tlic sense of “ this is siiqdus in it”, after a Numeral ending in ?[nT and after : witli the elision of 3Tfi and II
 
-The indicatory causes elision of ^ portion VI. 4. 142 &c. Thus BTr?*T>55% = nnT ^ n This rule applies to
+The indicatory causes elision of ^ portion VI. 4. 142 &c. Thus
+BTr?*T>55% = nnT ^ n This rule applies to
 
 abstract Numerals. Hcncc not here, H
 
@@ -3582,7 +3612,8 @@ BK. V. CH. II. § 48 . ]
 
 gi4
 
-“two parts of Vava is the price of one part Uda^vit . Similarly lit. “ Udasvit is or ‘two-times’
+“two parts of Vava is the price of one part
+Uda^vit . Similarly lit. “ Udasvit is or ‘two-times’
 
 the value of yava
 
@@ -3601,7 +3632,8 @@ The affi.x also comes in the sense of purchasing or the comparative
 
 lung reeeive^f in exchange. Itoth woixls are reciprocal and are terms of waiter or exchange, but they do not a,iply to sales or purchases for coins.
 
-Why do we say -of a portion',^ Observe ft II Here being no coinj)ari.son of ratios, there is no affixing
+Why do we say -of a portion',^ Observe ft
+II Here being no coinj)ari.son of ratios, there is no affixing
 
 v\% do we say i„ denoting the thing given in exchange ” ?
 
@@ -3621,7 +3653,8 @@ two-times Yava are equal to one Udasvit
 
 "»'ml in tlie sixth case in construction, when the sense is iia,ciug full this number ".
 
-is called ^ n Thus ij^?rT?IRt Sii ‘i’c one which, added to ten, completes the
+is called ^ n Thus ij^?rT?IRt
+Sii ‘i’c one which, added to ten, completes the
 
 before doe^'f i'o'incd. The rule
 
@@ -3755,7 +3788,8 @@ qft &c, the present rule applies to other words, as, &c.
 
 Bdhtlingk takes and ^nz as .separate affixes and not as aug-
 
-ment. Hesa}’s “The commentators take here and in the following Stltras as an Augment of ^ (V. 2. 48], bccau.se &c with the affix ^ would yield by III. 1.3, whibt otherwise it would be accented as
+ment. Hesa}’s “The commentators take here and in the following
+Stltras as an Augment of ^ (V. 2. 48], bccau.se &c with the affix ^ would yield by III. 1.3, whibt otherwise it would be accented as
 
 II According to this interpretation HZ V. 2. 49 and if? V. 2. 50 are
 Augments, though they would yiehl the right form as afiixcs also. That
@@ -3859,7 +3893,8 @@ II ;iiTrft?n, 3i'!tr«tr5Wiirf<r^ v 1 «Tm7rFt»*i: irffroww 55if?rat sm-
 
 w-i^i+ir: II
 
-r)2. After the nominal steins "osliada &e, thcro is the affix vun (- — ST^). in the sense of nuitnp, wlien an Adhyava or an Aiinviika is to lie expressed.
+r)2. After the nominal steins "osliada &e, thcro is the affix vun (- — ST^). in the sense of nuitnp, wlien an
+Adhyava or an Aiinviika is to lie expressed.
 
 1 'luis JTrimsinffHiif^--’TrT^''StT5r7pr^T ^ni in3n««?i;: &
 
@@ -3875,7 +3910,8 @@ jst9 , 7 ) e 4 ?t hintr ( km ), 'S rdr^'n, a m stjuit, 1 1 ufn, 12 ir?^, 1
 
 ffiTi II 501 ;^ I ftxfiT nsitt u'niTfim ^isii'f h^i'-t 11
 
-(id. The affix vnn eomes, after the word jiatliiii, heino ill the .seventh ea.se in eonstrnetion, when the senseis “ versed therein or skilled therein ’’.
+(id. The affix vnn eomes, after the word jiatliiii, heino ill the .seventh ea.se in eonstrnetion, when the senseis
+“ versed therein or skilled therein ’’.
 
 Thus qnr f!iR; -<n4^; (qmt Vha.i.i.t^’Tu fsr^A'ii.i.i'.
 
@@ -3883,7 +3919,8 @@ p 11 Vi II II sTTftTtf^^pqr:, p 11
 
 fR; II jtR tTh V I srrwRJi saffetw^i 5!i?njrHp II
 
-G4. The affix kan (1 — %) comes in the sense <’ ‘versed therein, skilled therein’, after the nominal stcnii akarsha &e, heintr in the seventh ease in eonstrnction.
+G4. The affix kan (1 — %) comes in the sense <’
+‘versed therein, skilled therein’, after the nominal stcnii akarsha &e, heintr in the seventh ease in eonstrnction.
 
 Thus arrant PR: = 3tm5K:,p^;. Another reading ha.ssn^rTfJ^^’’'*'"’'’^
 
@@ -4107,9 +4144,11 @@ fT^i II 5fji !Tv>inT>tiinfwiffT 'raa»f Jrrr^srwRHi}- iinrJir«wT>nf^ "
 78. The affix kan oonios aftor a word in the iii'^
 case in construction, with the force of a genitive case, vlien the sense is ‘ he is tlieir leader
 
-The uonl .iTrTJft inc.'ins ‘hcacl-man, leader, spokes-man Thus JtrtTfntrr: n
+The uonl .iTrTJft inc.'ins ‘hcacl-man, leader, spokes-man Thus
+JtrtTfntrr: n
 
-W'hy do we say ‘when meaninc; a leader’? Witness Here there is no affixing.
+W'hy do we say ‘when meaninc; a leader’? Witness
+Here there is no affixing.
 
 ll \s<k ll 11 srn, ar^, '
 
@@ -4148,7 +4187,8 @@ a time, or a cause or efteet (of the disease), when an illness is denoted.
 
 The word means ‘da)\s’ &c, and means Hhc cause (of
 
-h'seasc) or its effect Thus ff ‘ the fever which comes Jii the second day ’. ‘ a fever which comes on the fourth day Simi'
+h'seasc) or its effect Thus ff ‘ the fever which comes
+Jii the second day ’. ‘ a fever which comes on the fourth day Simi'
 
 larly after a word denoting as, ‘ a fever
 
@@ -4368,7 +4408,9 @@ Or the senses (indriyas) are so-called because they are ‘seen or known by Indr
 
 word in the third case in construction. The knowing or perceiving of the senses by the Self is an allusion to the following ^ruti of the Aitareya Upanishad Chapter III. verse. 13, where the Self having created the physical body took a survey of it. Jriji ‘‘ I It: beheld this
 
-Brahma who dwells in the body who pervades everywhere, and exclaimed . ‘ I have seen this ’.Or they are so called because they are created by Indra or Atma i- e-the senses are formed according to the good and bad deeds
+Brahma who dwells in the body who pervades everywhere, and exclaimed .
+‘ I have seen this ’.Or they are so called because they are created by Indra or
+Atma i- e-the senses are formed according to the good and bad deeds
 
 of the Self. Or they arc so called because they are wished for by Indra or Self ^ tl^cy are the gate-wa>'s of knowledge. Or they arc so
 
@@ -4393,7 +4435,8 @@ or ^ in w hom it is \
 
 Thus 5ETf?rr = iTm^ nom. irrm^ ‘having cow's’, as
 
-v’^ being .sub.stituted for it by VIII. 2. 9), as Similarly H Tlie w(jrd ^ shows that the use of and cog-
+v’^ being .sub.stituted for it by VIII. 2. 9), as
+Similarly H Tlie w(jrd ^ shows that the use of and cog-
 
 nate affixes are restricted in their application. For example, a person idio has three barley grains only will not be called ^T^r^l^ll This affix cohh^ when the significations are (i) A large quantity or number, as many cowes’. (2) When censure (^T^) is implied, as when praise (ST^r) is meant, as eff^, (4) when an inherent or pcimj
 
@@ -4498,7 +4541,8 @@ Vd/i ' — This affix comes afterwords denoting lower organisms, and word denoti
 
 42 44 45 46 47 48 40
 
-qr^fHT?qi ii II q^rw ii si^r^qra:, qqqq^, ( 55 ^) n II ir^frr 11
+qr^fHT?qi ii II q^rw ii si^r^qra:, qqqq^, ( 55 ^) n
+II ir^frr 11
 
 98. The afiix laeli comes after the words vutM'
 and ansa, in the sense of love and strength respectively.
@@ -4588,7 +4632,8 @@ niatiip after the words prajaa, t^raddha and arelid : as ^vell as the affix inat
 
 As m-- or ir^rr^, or btt^: or iT^^rr^ii The K^lika has
 
-introduced the word ff% into the shtni from the vArtika il V(hi :—So also after ffiT, as or ff^r^ II
+introduced the word ff% into the shtni from the vArtika il
+V(hi :—So also after ffiT, as or ff^r^ II
 
 <ni: ?T?wwTf II ?9^ II II ||
 
@@ -4617,7 +4662,8 @@ sahiisra.
 
 Thus HHti-i II 1 In; '-tparation of this sfltra from the l.ist is fir two purposes, 1 st the anuvfitti of arij runs in the subsequent siltras, wliicll could not have been done had it been included in the last sutra, end tin; rule of yathisankhya (I. 3 . 10 ) would not luue ajiplied in the last siitra, had «» been read along with and ft?T ii
 
-^ ^The words &c, arc governed by this rule and ti’kc 3 T!f-As r^rTS^tm = lF^?5r: w ll Similarly ?n%: (a kind of hell)
+^ ^The words &c, arc governed by this rule and ti’kc 3 T!f-
+As r^rTS^tm = lF^?5r: w ll Similarly ?n%: (a kind of hell)
 
 TOCTh and fi
 
@@ -4695,7 +4741,8 @@ here ‘there is salt in this pot’, we cannot say IJTO ^ 7 :, nor
 
 for )l
 
-Vdrt:— 1 \\^ affix ^ comes after ^ and as ‘an ass, lit having a wide throat’.
+Vdrt:— 1 \\^ affix ^ comes after ^ and as
+‘an ass, lit having a wide throat’.
 
 ‘talkative’, = ‘an elephant having tusks’. The word 5,31^
 
@@ -5111,7 +5158,8 @@ TIuis l)vaiidea:--7l3sf;3:^R4t ‘a worn. in li,uin:;abr:ieelitand.i '"iii' ‘a
 
 cfir-h'il'^ II
 
-W'hy flo wc say ‘ wlien faunf] in a living being?’ Ob 8 cr\e II The affix, accorrling to a V.’irlika, ^ioes not cfnne aftci noting memi)crs of a living body : a^, qif^^T'Tr^t II ^ ^
+W'hy flo wc say ‘ wlien faunf] in a living being?’ Ob 8 cr\e
+II The affix, accorrling to a V.’irlika, ^ioes not cfnne aftci noting memi)crs of a living body : a^, qif^^T'Tr^t II ^ ^
 
 is understood in this sulra, so that the alhx docs not come aftct
 
@@ -5164,7 +5212,8 @@ II SRRTf^^ II
 
 Thus nom. tpjr; Wlien cen.sure is implied, then
 
-t comes after *Tp^, to the exclusion of as iTHt II The folio win^^ is the list of word
+t comes after *Tp^, to the exclusion of as iTHt II
+The folio win^^ is the list of word
 
 ^ 2 4 r> (btr). fi br*, 7 (^iFJTrX
 
@@ -5194,12 +5243,14 @@ im i-.n,..'s ii. III.' «'ii« <if ii'i'liili, „ftcr the w„nl' h»»la, »he
 
 ” Why Jo.vo»y.vl,enmcn„i,.:,..
 
-atrm ' a RC.UIS ’ ? Obao. ve ?mr=t / ^. \ ,, Wrfam^rfn% ii H ) H
+atrm ' a RC.UIS ’ ? Obao. ve ?mr=t / ^. \ ,,
+Wrfam^rfn% ii H ) H
 
 II ^ i'
 
 i;!4. 'I’lie aflix ini comes in the sense of niiilii|),
-after the word varna, wlien the word so lormed nK'aii:'i a Brahmacharin.
+after the word varna, wlien the word so lormed nK'aii:'i a
+Brahmacharin.
 
 Thus^fipt'a I’.rabm.ac-h.'ui'. Tbo fii-t three Tn er castes who arc entitled to tlie investiture uitli s.icre.l tlire.id, and lead the life o( a Ihahindstudent arc so called. When the meaning is not oi'Hrahinacli.iri we have toriI
 
@@ -5434,7 +5485,8 @@ As 4 -h^(VIL 2. 104)=»frT:, ?T?T, II
 
 II T>^n^r^rTl%’, l to TO??
 
-8 . The affix tasil ( — 1^) is substituted for cTH [Y. 4 . 44 , 45) wlien kirn, a sarvanama, and bahu follow.
+8 . The affix tasil ( — 1^) is substituted for cTH
+[Y. 4 . 44 , 45) wlien kirn, a sarvanama, and bahu follow.
 
 Thus ^?r-i TOb TOa or STTTO* H This substitution is for the sake >f accent ; and for giving it the designation of vibhakti.
 
@@ -5621,7 +5673,8 @@ sm^IrR II II II 3I5rarT^, 3t??niT^?Tni II
 ffw! I I 1
 
 21. The affix rhil (-iff) comes optionally,
-in denoting time not of the current day, after the words ‘kim, the sarvanSma, and balm &c/ in the 7th ease.
+in denoting time not of the current day, after the words
+‘kim, the sarvanSma, and balm &c/ in the 7th ease.
 
 The anuvritti of is not read into this siitra. This is a general rule. Thus ^ or ^ (VII. 2. 103), or 2f?T, frfi? or fffr il
 
@@ -5762,7 +5815,8 @@ srwnlHii
 
 954
 
-u<>«K r yTm ii ’i’. il ii fevrrrT-q^-wnPfTO (arcri^) •• I s?rg«iiwr v^ffr sriE^ifiii^ i
+u<>«K r yTm ii ’i’. il ii fevrrrT-q^-wnPfTO (arcri^) ••
+I s?rg«iiwr v^ffr sriE^ifiii^ i
 
 29. Optionally after para and avara, comes the
 affix atasucli, in the sense of ast3.ti.
@@ -6013,7 +6067,8 @@ I ft55f- trfPvr^r vrrirtuflw ir^r^trwr i
 46. The snlistitute edhdch (^> 01 ) comes optionally
 11 the place of dhd, after dvi and tri.
 
-Thus Vlf (VI. 4- * 48 ) or't>rnor ftpir, Vrr, V^rq or II qr^rq: 11 y^s 11 q^frf^ ll qr^-qnirq^ it [1%: I UT^: I 'ra*iTstr«TrPr'Tf4^;wTrit <inni ijanir vr^ 1
+Thus Vlf (VI. 4- * 48 ) or't>rnor ftpir, Vrr, V^rq or II qr^rq: 11 y^s 11 q^frf^ ll qr^-qnirq^ it
+[1%: I UT^: I 'ra*iTstr«TrPr'Tf4^;wTrit <inni ijanir vr^ 1
 
 47. Ihe affix jiaSap (Sfft) denote.s somethinrrag
 
@@ -6244,7 +6299,8 @@ tl^gniid then fttH is .uklcd, when 3 is cliilcd by \T. 4. 154.
 
 ft’g: II ^ vr^r% arjrnfir: srf!ra%: iRg 11
 
-bO. For is substituted ?T, when these tiHixcs 'difain ill id iyasnu follow.
+bO. For is substituted ?T, when these tiHixcs
+'difain ill id iyasnu follow.
 
 tioii ^’""'Sl' iro??r i.s not an altiibiitc, it takes these affixes by the ap|)lica-
 c'l™' °*^**''^ The anuvn'tti of snrrtt runs Itere. but the word must be
@@ -6276,9 +6332,11 @@ these two aftixes.
 
 /\s j2Tg . ' 3TT i'^ .substituted for the ( of ffffT. by VI, 4. 160),
 
-^ mR II II ^ (^) II II 'H’fr 1
+^ mR II II ^ (^) II
+II 'H’fr 1
 
-G2. is also suhstitiited for when ishtaii and Ivas follow,
+G2. is also suhstitiited for when ishtaii and
+Ivas follow,
 
 T]ius^%.* ‘ the oldest Sffnrnt ‘the older’. Hy VI. 4 . 157 , fffff [c ab, substituted for ^ ; and ue have rdfg: and also. The word not a i^Minavachana, t.ikes thc'^e aflixc^ b\’ the inij)!ication of this sfitr.i
 
@@ -6701,7 +6759,8 @@ from HrfffT:, » So also after a word endiji^r ^
 
 e ision of the second .nenilHT ; as frf^t from ( ,l,c n tl.ant-«| bsT '*
 
-becausc^the ste.n /s nmv . an.I not and rule \-nf. . 30 does So also; „ 3.,,^. ^ 3d ^ j
+becausc^the ste.n /s nmv . an.I not and rule \-nf. . 30 does
+So also; „ 3.,,^. ^ 3d ^ j
 
 t'oo. It IS dimnnitive of " "'> ^••Vccp.
 
@@ -7132,7 +7191,8 @@ Wi: IT^ I
 
 cliainr’ V^' d~^) added without
 
-not d"'^' connotation, to a word deimtino: a horde, but [ ^ word is derived from the name of their leader
+not d"'^' connotation, to a word deimtino: a horde, but
+[ ^ word is derived from the name of their leader
 
 various The word ^ moans a crowd of men of
 
@@ -7228,7 +7288,8 @@ Thus fRjfra; fpnfiqr. pi. ?m?j: ; vrRq'rar. i'I.tvt’i. ^rlTtjTv’ra, pi.
 
 j 1. srstJjRri, lirpRfhJ: |)1. 11
 
-1 ?RR, ^ sth^frr. dViRTR*. 1 t sTRRt st’PTfTt ). Stnfj*. ll 7 STR^TT^* (»T^55Rf.?r). > ^Trir^%’, c s^rr^^fifr. 103^',*, H
+1 ?RR, ^ sth^frr. dViRTR*. 1 t sTRRt st’PTfTt ). Stnfj*. ll
+7 STR^TT^* (»T^55Rf.?r). > ^Trir^%’, c s^rr^^fifr. 103^',*, H
 
 (’TtRtifR- ). i-J i-tnw7. 1 1 r^. l•■■'i(;5N^ l7 4r3riTr!R, J-s
 
@@ -7357,9 +7418,11 @@ II HlfaT I JJfffrWT^rT II
 
 iurTO II ^;«r5KTV 'TTr^npfntirrwrrfi ii *
 
-n. Tlio a(Tix kail ( __9l) conics in tlu‘ of “ like that or s])(>cialty ”, after tlic words stlihla dc.
+n. Tlio a(Tix kail ( __9l) conics in tlu‘ of
+“ like that or s])(>cialty ”, after tlic words stlihla dc.
 
-This rlfbars the afTi.x URTUT (V. 3. Oj). '1 luis So also >tmi; 11
+This rlfbars the afTi.x URTUT (V. 3. Oj). '1 luis
+So also >tmi; 11
 
 3K. V. Ch, IV. § 5 ]
 
@@ -7459,7 +7522,8 @@ II W'sr^ iiTTf?R5 irTj57 m- Jr?r% Hitft 11
 
 (■ the allix klia comes after the worth
 
-asliadakslia, asitaneii, alahkarma, alamjmnisha, and after a Ktem ciidiiip; V, itli adlii.
+asliadakslia, asitaneii, alahkarma, alamjmnisha, and after a
+Ktem ciidiiip; V, itli adlii.
 
 1 he force of »Ji is i c, it dm.-s not rhaiifje the sense of the wonl
 The word i|'^ iif means " that ".hirh has not six eyes (fTH o ennipound'
@@ -7499,7 +7563,8 @@ Why do we s.^y "when not doiuitin;.; a direction in the feminine?"
 Observe uHf "eastern region", "webtern region." Why do we
 
 say “a point of the compa.s.s''? Otlier word.s in the feminine will take this affix.
-As ur^ BTSrjft, snHhn fwi n Why do «e .bay “in the feminine'? direction 01 R*' used in any other gender will take thi.s affix. As nHtn
+As ur^ BTSrjft, snHhn fwi n Why do «e .bay “in the feminine'? direction
+01 R*' used in any other gender will take thi.s affix. As nHtn
 
 II ^ II 11 II
 
@@ -7812,7 +7877,8 @@ II fTT'l IPW >Tlt!T II
 
 23. The affix nya conics, witlioiit cliang-
 
-the Kciiso, after the words ananta, dvasatha, itilia and Iiheshaja.
+the Kciiso, after the words ananta, dvasatha, itilia and
+Iiheshaja.
 
 Thus ^TmTt 2 nr= 3 Tr^«T: ‘a dwelling place, a .sanctuary
 
@@ -7834,7 +7900,8 @@ also II
 
 MKiyH'qf ^ II R'l II II qy;^, Wrvqro, (qq[) ||
 
-II <Tr 7 t^?njt I 'TRTqViTRtjr =q^fmqT*qi ftrTiWirVq qnrfq% I TrfTT^ II ii n n
+II <Tr 7 t^?njt I 'TRTqViTRtjr =q^fmqT*qi ftrTiWirVq qnrfq% I
+TrfTT^ II ii n n
 
 ^0 II g 3 Tf??rm'Tqq>Itqrw srrqqr II ^fo M ^ jjt;^ II
 
@@ -8230,7 +8297,8 @@ liieh
 
 T). The tillix ^nis the force of an
 
-comes tifter tlitif Ahhuive etise Apadana Ktirtikti. except when this
+comes tifter tlitif Ahhuive etise
+Apadana Ktirtikti. except when this
 
 999
 
@@ -8238,7 +8306,8 @@ II
 
 [ Bk. V. Cii. IV. § 47
 
-apadtlna ivlatioii arini^s owin^* to the union with the verbs (passive of fr) and li
+apadtlna ivlatioii arini^s owin^* to the union with the verbs
+(passive of fr) and li
 
 Tluis qrJTfT or so also ov o
 
@@ -8333,7 +8402,8 @@ ff^i II fTTtrr^Srjr ri?r?jpTr ntfr swmm: i q7irt%: rrqrrTtTn- 1 trro-
 
 Wr f^'TRr;pj-rfff<irf?fr7wfi ?r?r> fT'rTijTW>T i
 
-oO. Ihe afli.v elivi comes after a word, wlieii the 'fsUit lias attained to tlie new state expix'ssc'd li\’ the word, y.it tlu' thiiio jirevioiisly was mit. and when the verbs hri b) make > 3 ; ‘ to he ’. ami mi ‘ to he ’ are eonjoined with it. and ^ are not words of I'anini, hut of die Wn tika-K.ira, bod •‘^utra by the aiitiior of K'l^ik.i. W hen something or somo-
+oO. Ihe afli.v elivi comes after a word, wlieii the
+'fsUit lias attained to tlie new state expix'ssc'd li\’ the word, y.it tlu' thiiio jirevioiisly was mit. and when the verbs hri b) make > 3 ; ‘ to he ’. ami mi ‘ to he ’ are eonjoined with it. and ^ are not words of I'anini, hut of die Wn tika-K.ira, bod •‘^utra by the aiitiior of K'l^ik.i. W hen something or somo-
 
 y become that whicli is ex[)rcsscd by the stem, then tin's affix f^g
 
@@ -8519,7 +8589,8 @@ then for two g one is substituted by VI. 1. 100). Thus gsuUT =>
 
 before the affix having an indicatory f , the real affix being irr ll
 
-Why do we say “ when it is name of an imitative sound ? ” Observe “it makes or turns to stone”. Why do we say “after that half '^bich consists of at least two vowels”? Observe ‘he utters the exclamation srat Why do wc say “ at least ” ? Observe giuRr where
+Why do we say “ when it is name of an imitative sound ? ” Observe “it makes or turns to stone”. Why do we say “after that half
+'^bich consists of at least two vowels”? Observe ‘he utters the exclamation srat Why do wc say “ at least ” ? Observe giuRr where
 
 half consists of more than two syllables and the ruie still applies. So
 
@@ -8889,7 +8960,8 @@ imif^ ‘'whose four are gone’’. ‘whose
 
 four are good
 
-The next eleven words are Dvandva compounds. They are clear Thus ift ^ ‘the man and woman’ but not here (Ra^ar
+The next eleven words are Dvandva compounds. They are clear
+Thus ift ^ ‘the man and woman’ but not here (Ra^ar
 
 ) =» “ a brave towards women only =»
 
@@ -8935,7 +9007,8 @@ II II 'TftM II (*f^) II
 ^rfrraw II <nwtrspnt «
 
 78. The iilTix iich conies after the word varchas,
-when preceded in a compound by thei words Brahma or Iiasti.
+when preceded in a compound by thei words Brahma or
+Iiasti.
 
 Thu BSH r ^tT” . a Varchas means ‘ light ’, ‘ strength ’.
 
@@ -8975,7 +9048,8 @@ II »ti sr? giT to ^ n>TOMW^^ i <nsm r^ ^ iniT^ wnt ii
 81. Tho iiffix ach comes after tlic word raluis,
 when it follows ami, ava, and tapta in a compound.
 
-Thus srgtTO? , wptTTOH, II JRITOT: •' n
+Thus srgtTO? , wptTTOH, II
+JRITOT: •' n
 
 fr%: II ittf' TO ^ wTOTWTOTOnr; tow w* w
 
@@ -9040,7 +9114,8 @@ place by II. i. 51. This is a TadhitArtha com[K)und, the taddhita affix being el
 
 affix imPf denoting measure when a Dvigu compound is formed See V. 2 37 VArt). So also when an Indeclinable precedes it : as
 
-Why do we say when a Tatpurusha compound ? Observe It The word “ Tatpurusha ” is understood in all the subse. quent sAtras up to V. 4. 106.
+Why do we say when a Tatpurusha compound ? Observe
+It The word “ Tatpurusha ” is understood in all the subse. quent sAtras up to V. 4. 106.
 
 jnrw, II
 
@@ -9177,7 +9252,8 @@ member of an animal, so by metonomy it has come to mean ' the prinoiw^' Thus.sTO
 
 elephants”.
 
-Why do vve s ly “ when moaning the most excellent Observe “ the breast of Devadatta
+Why do vve s ly “ when moaning the most excellent Observe
+“ the breast of Devadatta
 
 ■: II Vi II II 3r;, sni:,
 
@@ -9424,7 +9500,8 @@ imtf
 
 1022
 
-Why do we say when forming an AvyaylbhAva comf)ouiui ? Observe II Those words of class which end in a ^ consonant add in-
+Why do we say when forming an AvyaylbhAva comf)ouiui ? Observe
+II Those words of class which end in a ^ consonant add in-
 
 variably ( ) the affix tach in spite of V. 4. in. The anuvritti of avayayibh&va extends upto V. 4. 113.
 
@@ -9490,7 +9567,8 @@ II \ II II (z^) ii
 II p [ Rw t TF 3r i(« i8 (k mrq' >Tni5t >T^m >#1 n
 
 112. Tlic affix tiich comes after au AvyaylbhUva
-compound ending in ‘ giri ’, according to the opinion of the Grammarian Senaka.
+compound ending in ‘ giri ’, according to the opinion of the
+Grammarian Senaka.
 
 Thus STnrfkw or ^Tproi or ii The name of Senaka
 
@@ -9535,7 +9613,8 @@ BK. V. Ch. IV. § II6]
 
 1024
 
-Why do we say “ in a Bahuvrlhi " ? Observe II It is a Tatpurusha compound formed by V. 4. 86, by adding as saiiiAsAnta affix, the anguli meaning here size and not figure. Why do we say “ when meaning a wood ” ? Observe H
+Why do we say “ in a Bahuvrlhi " ? Observe
+II It is a Tatpurusha compound formed by V. 4. 86, by adding as saiiiAsAnta affix, the anguli meaning here size and not figure. Why do we say “ when meaning a wood ” ? Observe H
 
 T 11 \\\ 11 'TTT.'^ II rt, II
 
@@ -9722,7 +9801,8 @@ do we say “ when it alone is the last member” ? Observe ^
 
 = Tlie word to KAsikil tjualifies the word
 
-understood. That is, the first member must be toe woid th<)u_b;h a avn/'ouud word, according to Kaumudi, and it explains siah ((urns as TOmW (e. g. ) n According to rrasAdabai.i
+understood. That is, the first member must be toe woid th<)u_b;h a avn/'ouud word, according to Kaumudi, and it explains siah ((urns as
+TOmW (e. g. ) n According to rrasAdabai.i
 
 qualifies both the woids and ii
 
@@ -10049,7 +10129,8 @@ rT^>T^?T5 or fij??n^rr- or mmvi
 
 ^'. I • ^Brnfvf^r
 
-14(). Tlie hiial letter of kabnda is dropped in a Baliuvrihi, when it denotes age or condition of animals.
+14(). Tlie hiial letter of kabnda is dropped in a
+Baliuvrihi, when it denotes age or condition of animals.
 
 The word «T^^r means the changes which things inulcrgo by lapse •)f time, such as ago &c. Thus »T#5fR == == WT^' “the young
 
@@ -10111,7 +10192,8 @@ ed thief”.
 
 ^:5njf^>7r: ^ n 9/^^ h n snjf^>7T , ^ ji
 
-lo]. The affix ^ comes after liras &c final in a Bahuvrlhi compound.
+lo]. The affix ^ comes after liras &c final in a
+Bahuvrlhi compound.
 
 Thus (I So also ii
 
@@ -10146,7 +10228,8 @@ under V. 4. I54'
 
 II =wp?nT^f#f’C5inTnTre ^7 vr^ 11
 
-lo3. I he affix ^ is added to a Balnivrihi the last member of which is a fciniiiinc word endin^Mn lono' ^ or 3 ; detiuod as uadi words, or which ends in a short ^ II The word rrfr is deflncrl in I. 4. 3, Thus .fipfir), II 11 The n in is for the sake of euphony.
+lo3. I he affix ^ is added to a Balnivrihi the last member of which is a fciniiiinc word endin^Mn lono' ^ or 3 ; detiuod as uadi words, or which ends in a short ^ II
+The word rrfr is deflncrl in I. 4. 3, Thus .fipfir), II 11 The n in is for the sake of euphony.
 
 I II ?'i« II 'T^rm il 5mrj[, feirTr, ( ^ ) ii
 
@@ -10171,7 +10254,8 @@ y do we .say after the rest ? Observe ftra'jr; 11
 
 'TIIRIT ftqq wsffft q»n% ^ 5 i??rar *1 >rTrf( 1 5^ im rffuftr^R n
 
-155 The affix qtn docs not come after a Bahu-‘ “ "hen a Name is meant.
+155 The affix qtn docs not come after a Bahu-
+‘ “ "hen a Name is meant.
 
 •«iqn l/‘'" ^ bythel,a,st. Thus =
 
@@ -10205,7 +10289,9 @@ II qr fTfJtTTT^?^: 'T'T ^ II
 
 vrilii on(linfj[iiL tlK‘ word liliralri, wlieii it nu‘ans ^ jiralseiP.
 
-The word qffT<Ti means ‘ pralo'd,’, ‘ jcspecled ’ tvc. Thus ^[4;^ ‘one havir." a oood brotlva W h\' do we sa\’ w hen it !^edl]^ " praised " ? Observe H
+The word qffT<Ti means ‘ pralo'd,’, ‘ jcspecled ’ tvc. Thus ^[4;^
+‘one havir." a oood brotlva W h\' do we sa\’ w hen it !^edl]^
+" praised " ? Observe H
 
 II II 'TTrr^ II ^h (sr II
 
@@ -10680,7 +10766,8 @@ II II II II
 
 fftf: II '^r5TIT^^rW> I V I ■^^frJirtTRr
 
-9 . Ufa iH)ii-re(lii])licHt(‘ root (‘inline- in ^ (Desi-01 (rnttnisi V(‘) allixc.s, tlioro is I’l'diiiiliciitioii.
+9 . Ufa iH)ii-re(lii])licHt(‘ root (‘inline- in ^ (Desi-
+01 (rnttnisi V(‘) allixc.s, tlioro is I’l'diiiiliciitioii.
 
 The word tt»T shonld be eon^l^lU(l as kimitive dual and not as Locative dual. In the latter case, the ineaninyt would be “wlien the afli.vcs and zr? follow', a non-rcdupli(;ate root i> redu[)Iieate(r' The difliaiity would be that while the root ahme would be reduplicated, the augment would not, as in STRfeqrffT, ii
 
@@ -11187,7 +11274,8 @@ The compound should be explained as a Jhihuvrihi-=if:
 ii ii 11
 
 24. There i.< veealisation of the semivowel of
-the root {^h) ‘to ”'o’ when tlie iiishthd allixes follow, Avhen the sense is “ eoaaalatioii ’’ or ‘‘eohl to toiieh
+the root {^h) ‘to ”'o’ when tlie iiishthd allixes follow,
+Avhen the sense is “ eoaaalatioii ’’ or ‘‘eohl to toiieh
 
 The word means haideiiing of a tim'd, by coaiyilation S:c.
 
@@ -11303,7 +11391,8 @@ DTt ^ II ?? II II ( 5 RSrHI^»JIH, ) II
 
 fm: II ‘ -^fr r^: ^8j?f?T?rr^ft*TrTr ii
 
-81 . ^Jlieiv is optionally tlio vocalisation of tlio Bcniivowl , in the caiisatixa* ot when tollowcal hy the Dc^idcrative and the Aorist allix.
+81 . ^Jlieiv is optionally tlio vocalisation of tlio
+Bcniivowl , in the caiisatixa* ot when tollowcal hy the Dc^idcrative and the Aorist allix.
 
 The phrase is uiKleislfXMl here. In forming the Desiderative
 
@@ -11560,7 +11649,8 @@ srrt’q ^qf^f ll y'A II qrt^ 11 11
 ll ftfff I <nt54r atr >iqpT ffiRr 5 11
 
 45. la a root, which ia the system of grammatical
-instruction (i. e. ia the Dhiltupatha), cads with a diphthong (q, cj, STT and 3^), there is the sahstitutioa of srr for the diphthong, provided that no affix witli an indicatory ?r follow.s it.
+instruction (i. e. ia the Dhiltupatha), cads with a diphthong
+(q, cj, STT and 3^), there is the sahstitutioa of srr for the diphthong, provided that no affix witli an indicatory ?r follow.s it.
 
 The word vyr^- to be reatl into this siitra from VI. i. 8. Thus
 
@@ -11768,11 +11858,14 @@ Thins qi' sr^rTqfq or qqr'Ujfq-nq mjqfq II The word qiiq means the
 
 receiving of tiie embryo wliicli in course oftiinc will load to the biith of a child.
 
-II II q^rfq ii rqqq:. ^5 qq il II qnqq RqrqR q i >ff?? Trftairfq: qqrqqiqq arjrqq, q qrq
+II II q^rfq ii rqqq:. ^5 qq il
+II qnqq RqrqR q i >ff?? Trftairfq: qqrqqiqq arjrqq, q qrq
 
 q^fq ^ fqift qqr?qf5 -qq'rqr qrqt fqqrqi
 
-SC- There is optioivilly the .suhstitiition of sq for ' IS diphthong of the root vff ‘to fear’, in tlie Causative, when I' e fear is produced directly throngli the agent of the causa-
+SC- There is optioivilly the .suhstitiition of sq for
+' IS diphthong of the root vff ‘to fear’, in tlie Causative, when
+I' e fear is produced directly throngli the agent of the causa-
 
 tiv
 
@@ -12610,7 +12703,8 @@ II II nr>iTOPWT ife^niswr II
 
 The whole of the last sCitra and sttw are understood here. The i^w of
 the last sfttra qualifies the root | in iifil, i. e. when the root i assumes the form ^
-by internal changes, then apples this Vriddhi rule. The i^; does not qualify the root tj^ as that root alw.iys has an initial diphthong, nor does ipw; qualify 8^ for 8; is not a diphthong. Thus 8'T + ijfiT = «Hfi. ^ + irtT=^tW, sn-l-irtfr “Wn, Viw: TO-i-ni?T = TOIfl II In the last example, guna was the substitute required by VI. I. 87, the present sfltra ordains Vriddhi instead. In the case of and tjTOI. the Vriddhi was debarred b\' V'l. I. 94. this sfltra makes an exception to that rule. The iircscnt sutra is an exception to VI. I, 94 and not to VI. I.' 95, because the maxim is ^TOTITTW TOUTOH TOTOW ‘.Apavadas that precede the rules which teach operations that have to be super,seded by the apavada operations, supersede onl}- those rules that stand nearest to them, not the subsequent rules”. Therefore the present rule does not apj)!)' here,: — 8W + *TT-l-TO~3T + inT“3^' (Here though f is changed to IJ, the rule docs not apply\ Therefore the form
+by internal changes, then apples this Vriddhi rule. The i^; does not qualify the root tj^ as that root alw.iys has an initial diphthong, nor does ipw; qualify 8^ for 8; is not a diphthong. Thus 8'T + ijfiT = «Hfi. ^ + irtT=^tW, sn-l-irtfr “Wn, Viw: TO-i-ni?T = TOIfl II In the last example, guna was the substitute required by VI. I. 87, the present sfltra ordains Vriddhi instead. In the case of and tjTOI. the Vriddhi was debarred b\' V'l. I. 94. this sfltra makes an exception to that rule. The iircscnt sutra is an exception to VI. I, 94 and not to VI. I.' 95, because the maxim is ^TOTITTW TOUTOH
+TOTOW ‘.Apavadas that precede the rules which teach operations that have to be super,seded by the apavada operations, supersede onl}- those rules that stand nearest to them, not the subsequent rules”. Therefore the present rule does not apj)!)' here,: — 8W + *TT-l-TO~3T + inT“3^' (Here though f is changed to IJ, the rule docs not apply\ Therefore the form
 is wrong. So also for here the root | has not assumed the form
 
 'll therefore the rule does not apply, the word nf^ qualifies the root f II
@@ -12794,7 +12888,8 @@ II II 11 3T<T^frTra( II
 
 II 3 Trf?^ 1 3 mTfTfr?rrr^% ii
 
-yO. For the sr or 5qnr(iiot stuiidiiig at the end of a Ihida or full wor(l)-f of TO the Tense-ufiix, the second vowel is the single substitute.
+yO. For the sr or 5qnr(iiot stuiidiiig at the end of a
+Ihida or full wor(l)-f of TO the Tense-ufiix, the second vowel is the single substitute.
 
 The is uiulcrslood here. This debars the guna substitution tiuu^dit in VI. I. 87. Thus = II
 
@@ -12927,7 +13022,8 @@ ruuvAUurA-EKAnESA.
 [ Bk. VI. Cn. I. S lo;
 
 102. For tlio simple vowel of a nominal-stem and
-for tlic vowel of tlio ease-affixes of the Nominative and tlio Accusative in all mmihers, there is tlie .single substitution of a long vowel corresponding to the first vowel.
+for tlic vowel of tlio ease-affixes of the Nominative and tlio
+Accusative in all mmihers, there is tlie .single substitution of a long vowel corresponding to the first vowel.
 
 The words nnd are both understood here. The word here means tlic >■ tiie 1st case or the Nominative, and includes
 
@@ -12990,7 +13086,8 @@ Thus iff^: or iff^:, or fssxsi:, or «iiunr ; or
 
 m!rnr 11
 
-II II TTTR II 3 Tm, II II si^ I 3 Ti^ TTur ruH 11
+II II TTTR II 3 Tm, II
+II si^ I 3 Ti^ TTur ruH 11
 
 107. There is tlie single substitution of the first
 ■vowel, when a simpk/vowel is followed by the 3 t of the case ending 3in: II
@@ -13068,7 +13165,8 @@ II ^ I IfT to:
 II
 
 110. In tl 1 C room of •r or sit ('" the body of a
-word), -K^ of the ease-affix of the Alilative and Genitive Singular, the single suhstitntc is the form of the precedent.
+word), -K^ of the ease-affix of the Alilative and Genitive
+Singular, the single suhstitntc is the form of the precedent.
 
 Thus 3 T’%-I-TO; = ^’^:. " 1 1 '*' ? ^ ^ gnna-
 
@@ -13136,7 +13234,8 @@ II
 113. The ^ is tliu su1)stitut(‘ of ^ (tbc t siibsti’
 tute of a final ^ Vlll. 2. (Jb) wlieu an sr, whieli isiiotti 2 )hita, l)()th precedes and follows it.
 
-The phrase is understood here, as well as the word STHT VI. n III. Thus f^*l-g ( 1st singular) = f'^?T=:f 5 Tt^ ( VIII. 2. 66).
+The phrase is understood here, as well as the word STHT VI. n
+III. Thus f^*l-g ( 1st singular) = f'^?T=:f 5 Tt^ ( VIII. 2. 66).
 
 = (VI. I. 87) = f^I 5 ^ (VI. I. 109) ; so also II
 
@@ -13158,7 +13257,9 @@ The word is understood here also from VI. i. 109. The it must be folloived by a 
 
 0iu3t be short, the rule does not apply here
 
-Why do we say ‘ preceded by an apluta bt’? The rule will not apply if a-Plata vowel precedes it. As, \ ^ (VIII. 2. 84). Why do we say “when followed by an apluta bt”? Observe frra^ tra (VIII. 2. 86).
+Why do we say ‘ preceded by an apluta bt’? The rule will not apply if a-
+Plata vowel precedes it. As, \ ^ (VIII. 2. 84). Why do we say
+“when followed by an apluta bt”? Observe frra^ tra (VIII. 2. 86).
 
 Here beinj held asiddha, there would have been 1 substitution, had notthe phrase BTc^ been used in the aphorism.
 
@@ -13410,7 +13511,8 @@ H TO sf^ sjiri hii% ii
 >1 ii
 
 127. According to the opinion of ^rlkalya, the
-simple vowels with tlic cxcc])tion of ar, when followed by a "onhomogenous vowel, retain their original forms; and if the vowel is long, it is shortened.
+simple vowels with tlic cxcc])tion of ar, when followed by a
+"onhomogenous vowel, retain their original forms; and if the vowel is long, it is shortened.
 
 Thus »nr, snr. »nr, stW ii In the alternative we
 
@@ -13497,7 +13599,8 @@ This option applies to fft rule (VI. i. 129) as well as to words other than il I
 
 /^////^-—.This apluta-vad-bh^va applies to pluta vowels other than as I f or frtpw: H
 
-^ ^ II II II ^ II II w- I mfir ^ w
+^ ^ II II II ^ II
+II w- I mfir ^ w
 
 131. For the final of the nominal-stern there
 is the substitution of when it is a Pada (I. 4. 14 &c).
@@ -13521,7 +13624,8 @@ H ^ 1 :^: w ?r^n girifr ^r^fTT^^r
 
 w ^ ^r4r u
 
-1B2. Alter and there is elision of the ease-affix b; (of the noiuiuative singular), when a consonant follows it, when these words are not coiiibined with ^ (V. 3. 71) and have not the Negative Particle in coinposition.
+1B2. Alter and there is elision of the ease-affix b; (of the noiuiuative singular), when a consonant follows it, when these words are not coiiibined with ^
+(V. 3. 71) and have not the Negative Particle in coinposition.
 
 Tims qnr: + ^ ^ H II Why do wc say
 
@@ -14577,7 +14681,8 @@ Thus i^f, 5^^, II ngflVr.
 
 Htfa'"! 11 All these are ending words and h:ive consequently acute accent on the final (VI. l, 163;. Why ' tutuely accented final vowel is replaced &c'?
 Observe 4 hfi. 1^, H. formed by having acute on the first syllable.
-Why do we say ‘ preceded by a consonant ? Observe (VIII. 2.4) ffif n This compound with gets
+Why do we say ‘ preceded by a consonant ? Observe
+(VIII. 2.4) ffif n This compound with gets
 
 ud^tta on the final by \T. 2. 175. In making the Instrumental singular of the ^ is replaced by but as this 9 i.s preceded by a vowel, the affix gets the svarita accent.
 
@@ -14632,7 +14737,8 @@ I, 76, the word takes an? and becomes then is added 5? by V III. 2. 16, and we h
 
 very fact that H is only taken as an exception, shows this.
 
--—The affix becomes acute after the heavy vowel of t 11 There is vocalisation of r, of as < f f then substitution
+-—The affix becomes acute after the heavy vowel of t
+11 There is vocalisation of r, of as < f f then substitution
 
 of one, as t f, then guna, ? 11
 
@@ -14696,7 +14802,8 @@ h 1^0 II tr^n% 11 11
 *!5'?rwRgrrw 1 f%>rgifhir»R?Tgw’t trttr-
 
 180. The above numerals, when taking a case-
-ftlfix beginning with a w or get the acute accent on the Penultimate syllable, when the said numerals assume a form consisting of three or more syllables.
+ftlfix beginning with a w or get the acute accent on the
+Penultimate syllable, when the said numerals assume a form consisting of three or more syllables.
 
 1122
 
@@ -14800,7 +14907,8 @@ II II n
 
 m*Jit <it Yiirii?Yr ii
 
-18G. The rcrsonal-cndings juid tlieir substitutes (in. 2 . 124-126) are, wlicu they are sarvadhatuka (III. 4. 113 &c), unaccented, after .the characteristic of the Periphrastic future (<Trr%), after a root whieli in the Dluttupfitha has an unaccented vowel or a ^ (with tlie exception of aud ) as indicatory letter, as well as after what has a final «T in tim Grammatical system of Instruction (upadega).
+18G. The rcrsonal-cndings juid tlieir substitutes
+(in. 2 . 124-126) are, wlicu they are sarvadhatuka (III. 4. 113 &c), unaccented, after .the characteristic of the Periphrastic future (<Trr%), after a root whieli in the Dluttupfitha has an unaccented vowel or a ^ (with tlie exception of aud ) as indicatory letter, as well as after what has a final «T in tim Grammatical system of Instruction (upadega).
 
 Thus this debars the affi.x accent (III. I. 3).
 
@@ -14858,7 +14966,8 @@ reason why m are used in these illustrations, has already been explained in VI. 
 been unaccented, and the accent would have been on the final,]|ut for the indi-
 catory ^of which otherwise would find no scope. Thus gets acute.
 
-— An affix having an indicatory ) when coming after an Aorist formed by without the augment is in one alternative
+— An affix having an indicatory ) when coming after an
+Aorist formed by without the augment is in one alternative
 
 uditta ( in the other, it is non-acute ). This vArtika restricts the scope of the sfltra with regard to affixes. Thus we get the following two forms, which otherwise would have one form only by dh^tu-accent, namely, acute on the first, for is anuditta. Thus or itt R II But when it takes the
 
@@ -15001,7 +15110,8 @@ Vkrb-accent.
 [ BK. VI. Ch. I. § 199
 
 196. Before the ending of the Perfect, second
-person singular, when this ending takes the augment ^ ; the Lute accent falls either on the first syllable, or on this i, or on the personal ending.
+person singular, when this ending takes the augment ^ ; the
+Lute accent falls either on the first syllable, or on this i, or on the personal ending.
 
 Thusl^^, hasan .nd.catory^,
 
@@ -15014,7 +15124,9 @@ indicatory sr or f , has the acute accent invariably on the
 
 first ^ j with ^ (IV. y 98 ).
 
-in T 1 When the affixes arc. however, elided, the "^^’LLTs thraccent, i. e. the affix docs not le.ave its mark belli, kI.us it L°nerallydoes by I. 1.62. Therefore having lost
+in T 1 When the affixes arc. however, elided, the
+"^^’LLTs thraccent, i. e. the affix docs not le.ave its mark belli, kI.us it
+L°nerallydoes by I. 1.62. Therefore having lost
 
 and have lost their accent atso^ ^ ^ „
 
@@ -15168,7 +15280,8 @@ nji
 
 Thus fTrfrot * Devadatta, having eaten Here it is used as an
 
-active participle. The qR is added to preceded by to form both Active and Passive Participles: which by VI. 2. 144 would have taken acute on the final. This debars that. In the Passive Participle we have ‘ eaten by Devadatta ‘ the eaten food ’. The former is srR, the
+active participle. The qR is added to preceded by to form both Active and Passive Participles: which by VI. 2. 144 would have taken acute on the final. This debars that. In the Passive Participle we have
+‘ eaten by Devadatta ‘ the eaten food ’. The former is srR, the
 
 second is ‘rfi II
 
@@ -15272,7 +15385,8 @@ II I' 5 ^^ " "
 
 II l-'SJlH aTtf^frAr I
 
-215 . The acute accent is optionally 011 the first Rvlhtblc of cl SI I and II • 1 . 0
+215 . The acute accent is optionally 011 the first
+Rvlhtblc of cl SI I and II • 1 . 0
 
 ^ Thus-^>or‘^-.;|rv2H=orT4R:orrvnR'.ll The word is der.vxd
 
@@ -15462,7 +15576,9 @@ ttmitiltwi II
 II 5twff5rmrRTPt^ 11
 
 2. In a Tatpurusha, the first member preserves
-its original accent, when it is a word (1) meaning *' a resemblance ”, or (2) an Instrumental or (3) a Locative or (4) a word with which the second member is compared, (5) or an Indeclinable, or (6) an Accusative, or (7) a Future Passive Participle.
+its original accent, when it is a word (1) meaning *' a resemblance ”, or (2) an Instrumental or (3) a Locative or (4) a word with which the second member is compared, (5) or an
+Indeclinable, or (6) an Accusative, or (7) a Future Passive
+Participle.
 
 Thus (i)|pn%sh |<-!ieift«, ttfipifW!, tfriw^tii
 
@@ -15616,7 +15732,8 @@ ffq: II arsTOT *^1 tutrii <R^isRwrjf SfifsRt vt^ 11
 
 preserves its original accent, when tlie second member is the word ’T? denoting ‘ a pretext ’.
 
-The word srt^ means ‘a pretext’, ' a contrivance ’. Thus II Gone on pretext of voiding urine or excreta.
+The word srt^ means ‘a pretext’, ' a contrivance ’. Thus
+II Gone on pretext of voiding urine or excreta.
 
 1 he word ^ is derived by adding tlie affix to the root the gj being substituted for rw of (Un. I\’. 165), and has acute on tlielirst (VI. *197) or it may be a word formed by to the root g^'cT II The 'vord ^ IS also formed by and by \T. 2. 144 h.as .acute on the final. The compounding takes place 'oy il. t. 72 or it is an attributive compound.
 
@@ -15627,7 +15744,8 @@ wjlfw II
 ii <r n q^^r^ ii qm-qr^I ii
 
 8. In a Tatpurusha conipomid, the first member
-Pieserves its original accent, when the second member is the in the sense of ‘ a protection from wind So 1 ‘a hut as the only shelter from the wind
+Pieserves its original accent, when the second member is the in the sense of ‘ a protection from wind
+So 1 ‘a hut as the only shelter from the wind
 
 I * IwPwwqor ll The word ftgiq is an Avyayi-
 
@@ -15651,18 +15769,22 @@ Why do we say when meaning ‘ a shelter from wind ’ ? Observe tn»- *™* »T
 
 tumnal’.
 
-The word wmt means appertaining to season i^) 1. eMvhen the word vm does not refer to the season of or autumn. Thus Tflhrwn water’. So also ’ the saktu flour fresh from the
+The word wmt means appertaining to season i^) 1. eMvhen the word vm does not refer to the season of or autumn. Thus
+Tflhrwn water’. So also ’ the saktu flour fresh from the
 
-11 - The word means here ’fresh’ ’new’: and it forms an invan-Til colound ThTword an i=> formed by ^ affix added to rjw (Un. 1 . tt n being elided. The affix , is treated as Th, (Un. I, 9) mid the accent ! n 1 first svllable (VI. i. I 97 ). the word w, is formed by the augment
+11 - The word means here ’fresh’ ’new’: and it forms an invan-
+Til colound ThTword an i=> formed by ^ affix added to rjw (Un. 1 . tt n being elided. The affix , is treated as Th, (Un. I, 9) mid the accent ! n 1 first svllable (VI. i. I 97 ). the word w, is formed by the augment
 
 “r
 
 fUn I 131) and has accent on the final (III. I. 3 >
 
-■■ Why do we say -when not meaning autumnal'? Observe 4 ^, OT»ram‘tlic best autumnal grass &c’.
+■■ Why do we say -when not meaning autumnal'? Observe 4 ^,
+OT»ram‘tlic best autumnal grass &c’.
 
 10. In a Tivtpurusha compound denoting a genus,
-the first memher preserves its original accent, wlicii ta second member is the word or II Thusi^^h
+the first memher preserves its original accent, wlicii ta second member is the word or II
+Thusi^^h
 
 pounds denoting ‘ genus or kind’ with ^ ^ affix (lHair and has accent on the first (VI, i. 213). ^ n • thp sense
 
@@ -15764,9 +15886,11 @@ is here synonymous with the phrase being = and is a Geni-
 
 tive compound. The word rw is derived from by the feminine affix «T (III. 3. 103), and has acute on the final (III. i. 3). The word has also acute on the final as it is a word denoting ‘a sea’, ( Phit sdtra I. 2 ), So also with as 5 ^rjqq?t s^lfqxr?^ (5^^
 
-II. 4. 21). All these are Genitive compounds. The word qrPrq is derived by appq affix from qf^ (qf^sq^==qTpq^), and has acute on the final, (HI. r 3). The word being formed by fsi affix has acute on the first (VI i-197), so also BTTpr^ II So also with wmH, as siTWrq^R qT^rrqh SfqftTqipqq, q^q^jqrl^ qp^ All these are Genitive compounds. The wordaqT*^ is derived fromarr + ^ + q? affix added with the
+II. 4. 21). All these are Genitive compounds. The word qrPrq is derived by appq affix from qf^ (qf^sq^==qTpq^), and has acute on the final, (HI. r 3). The word being formed by fsi affix has acute on the first (VI i-197), so also BTTpr^ II So also with wmH, as siTWrq^R qT^rrqh
+SfqftTqipqq, q^q^jqrl^ qp^ All these are Genitive compounds. The wordaqT*^ is derived fromarr + ^ + q? affix added with the
 
-force of the ^ being changed to ?r thei^vord belonging to (VI. 3. 109), and it has acute on the final by VI. 2. 144, The word formed by »T 5 ftin,and has acute on the penultimate sft owing to the indicatory 1.
+force of the ^ being changed to ?r thei^vord belonging to
+(VI. 3. 109), and it has acute on the final by VI. 2. 144, The word formed by »T 5 ftin,and has acute on the penultimate sft owing to the indicatory 1.
 (VI. I. 217). The word gfrqrq has acute oa the final by VI. 2. 172* word q^q is formed by tr? (III. i. 134). The Tatpurusha compounds^ ending inqqqiT andqqqsq are neuter by II. 4.21. So also with
 
 0K.VI. Gh. If. §. t7]
@@ -15795,7 +15919,8 @@ II These are appositional compounds. All the above words are formed by 5^^ affix
 II iftnr gtsr »
 
 16. The first member of a Tatpurusha preserves
-its accent, the second term being ^ or in the sense of “agreeable to one, or desired”.
+its accent, the second term being ^ or in the sense of
+“agreeable to one, or desired”.
 
 Thus qr^^ “the swectmilk desired by or agreeable to the
 
@@ -16074,7 +16199,8 @@ fss), 'L al» tnX’
 
 Those are also Taddhitartha Uvigu formed by IV. 2. l6, the affix W!
 
-C d'o" say ..before an an. stem .e" I Observe ^ Wbydo .0 say ..in a D.igu Compound! Obser, an
+C d'o" say ..before an an. stem .e" I Observe ^
+Wbydo .0 say ..in a D.igu Compound! Obser, an
 
 When these Dvigu compounds, by sli
 
@@ -16824,7 +16950,8 @@ elephant
 IH« B B 3n^:, ^3^;, B
 
 64. In the following np to VI. 2. 91 inclusive the
-phrase “ the fir.st syllable in — (the word standing in the Nominative) has the acute ”, is to be always supplied.
+phrase “ the fir.st syllable in — (the word standing in the
+Nominative) has the acute ”, is to be always supplied.
 
 This is an adhikftra aphorism. The first syllable of the wiTf get the acute in the following' aplionsrns. In short, the phrase ‘&dir ud&tta' should be supplied to complete the sense of the subsequent sfttras. The very next sOtra illustrates it. That sutra litcraHy means a word in the Locative case or a word denoting the name of the receiver of a tax or tribute, standing before a word denoting that which is lawful, but not before
 
@@ -16836,7 +16963,11 @@ sf?: 5 r 11 11 il 315?:^,
 
 (®»T^fRrn) II
 
-6 . 5 . The first member of a compound, if in the Locative case or denoting the name of the Ecceiver of Iftx, has acute on the first syllable, when the second Hiember is a word denoting ‘ what is lawful \ but not when is II
+6 . 5 . The first member of a compound, if in the
+Locative case or denoting the name of the Ecceiver of
+Iftx, has acute on the first syllable, when the second
+Hiember is a word denoting ‘ what is lawful \ but not when
+is II
 
 ii64
 
@@ -17113,7 +17244,8 @@ ofthissOtraas distinguished from the last. So that, wto the first term . » ^ wo
 
 ( VI. 2. 139 ) Why do vve say ‘a radical word without any preposi Observe *hc second (he
 
-charin and hSrin ) do not denote .sounds, but it is 'f ‘ , is Prepositions jq and sfik. ft and w that they mean sound. The fo ^ that the words are restricted. Such words get acute on ‘he h only then, when the second member is a radical sound name.
+charin and hSrin ) do not denote .sounds, but it is 'f ‘ , is
+Prepositions jq and sfik. ft and w that they mean sound. The fo ^ that the words are restricted. Such words get acute on ‘he h only then, when the second member is a radical sound name.
 
 Patanjali, the first syllable gets acute, whether ‘‘
 
@@ -17593,7 +17725,8 @@ stoR ’R'TIHRTfrrT H5|R II
 
 ^3 ii'S its second member, the first member ending in the
 
-^whiine affix ^ word) has the acute on its final Tlablo,
+^whiine affix ^ word) has the acute on its final
+Tlablo,
 
 1173
 
@@ -17650,7 +17783,8 @@ II n ii ^ ii ^
 II g g i i ii ^R*q ^ %aWPI. n
 
 113. In a Balmvrthi the second member ^ has
-acute on the first syllable, when the compound denotes a Name or a Resemblance.
+acute on the first syllable, when the compound denotes a
+Name or a Resemblance.
 
 Thus are Names; itr^, denote resem-
 
@@ -17890,7 +18024,8 @@ the acute falls on the first syllable of these, when the compound denotes a food
 
 Thus Ppi
 
-The compounding takes place by 11. i. 35. Why do we say ‘when Meaning mixed or seasoned ? ’ Observe WMHWS H
+The compounding takes place by 11. i. 35. Why do we say ‘when
+Meaning mixed or seasoned ? ’ Observe WMHWS H
 
 ^fPiTO II II »iri^ II
 
@@ -18031,7 +18166,8 @@ afsgjT iTTTeni II n
 
 preserves its original accent.
 
-The synonyms of >i«Tn? are also included. As fMhtilm. f U The words WIi? &c, have acute on the middle. Thit 1 . 9 - word governs the subsequent sCItras upto Vl. 2. I 43 -
+The synonyms of >i«Tn? are also included. As fMhtilm. f
+U The words WIi? &c, have acute on the middle. Thit 1 . 9 - word governs the subsequent sCItras upto Vl. 2. I 43 -
 
 11 H 11
 
@@ -18192,7 +18328,8 @@ and ^K, 3vben preceded by a Gati, a Karaka or an Upapada (VI. 2. 139).
 
 End-acute second term. [ Bk. VI. Ch. \l §
 
-Thus 3T^w: formed by affix (Un IL 2 and 5), and but foi this stitra, by VI. 2. 139 these words would have rciained their original accejii which was acute on the first arq*:— formed by affix (Un ' II I. 1 16). 11 Here tR has the force ol
+Thus 3T^w: formed by affix (Un IL 2 and 5), and but foi this stitra, by VI. 2. 139 these words would have rciained their original accejii which was acute on the first arq*:— formed by affix (Un
+' II I. 1 16). 11 Here tR has the force ol
 
 and the gati ^ would retain its accent ( VI. 2. 49 ) therefore, ^rm is first acute: this accent would have been retained when compounded with the k^raka word dura, but for this si. tra. li 5(T’^( III, 3. 56):— sw^:,
 
@@ -18337,7 +18474,8 @@ the words 5m?l, and w as avcII as tiRR
 
 preceded by a kdraka word.
 
-Thus iR— «RR^% II RfR— MrRtfMfftr MlftAll^ffit'' I' SWR" Ri mnmiwm , 11 mmm— tirr^m, »it««hhimmii »mR:— trwMMM,
+Thus iR— «RR^% II RfR— MrRtfMfftr MlftAll^ffit'' I' SWR"
+Ri mnmiwm , 11 mmm— tirr^m, »it««hhimmii »mR:— trwMMM,
 
 VR^II PITM-*fRn^, II MRRilR words are those which form Gem iv^
 
@@ -18423,7 +18561,8 @@ gtitive Particle jtst , when it makes a negation with regaul to the above mentio
 
 Thus tem 'suited for that' (V. i.
 
-) II The affix is T^.ll 'deserving that' (V. i. 3 )- (aWR). The affix is (V. 1.64 and V. 1 . ' 9 '-'?^ that' (V. I. 5 ) - a ^ 1 ' The affix is W V. I. i. ‘
+) II The affix is T^.ll 'deserving that' (V. i. 3 )-
+(aWR). The affix is (V. 1.64 and V. 1 . ' 9 '-'?^ that' (V. I. 5 ) - a ^ 1 ' The affix is W V. I. i. ‘
 
 to effect that' (V. I. loi) = a « The affix is
 
@@ -18432,7 +18571,8 @@ Why do we say ‘after in*’? Observe irrWTHf'm = ^
 the negative ft is used and therefore the avyaya ft retains its
 2. Why do we say 'negation of that attribute’? Observe
 
-The word here means the attribute deno^hy Taddhita affix, and not any attribute in general. Thus «T1if
+The word here means the attribute deno^hy
+Taddhita affix, and not any attribute in general. Thus «T1if
 
 BK. VI. ch. n.§ 158]
 
@@ -18539,9 +18679,11 @@ qi^ i if i rsi'Hha qT y q'- sromjTTff: il il q^TH ii qpw'
 
 II
 
-ff?t. II ff?ft^ q«mT w. ipn: tifvtk'q ntprostw TTf'nf Htrfn II
+ff?t. II ff?ft^ q«mT w. ipn: tifvtk'q ntprostw
+TTf'nf Htrfn II
 
-1G*2. In a I’ahnvrihi, after the words and tr?, the last syllable of mm and of a proper Onhn'i Numeral, has the acute, when the iiuiubev ot times ot act '‘"I is meant.
+1G*2. In a I’ahnvrihi, after the words and tr?, the last syllable of mm and of a proper Onhn'i
+Numeral, has the acute, when the iiuiubev ot times ot act '‘"I is meant.
 
 BK VI. Ch. II. §. 165 ] End-acute Second member.
 
@@ -18775,7 +18917,9 @@ II ii li ^i ^uh , stto,
 
 H gir wfjftft fntrlr 11
 
-177 . A word denoting a part of the body, which IS constant (and indispensable), with the exception of qg, has, after a Preposition in a Bahuvrihi compound, the acute on the Jast syllable.
+177 . A word denoting a part of the body, which
+IS constant (and indispensable), with the exception of qg, has, after a Preposition in a Bahuvrihi compound, the acute on the
+Jast syllable.
 
 !i 3 oa
 
@@ -19098,7 +19242,9 @@ Irnff and >iq|ir by grrrf (Un III. 19) arc both end-acute. Why ‘ not after
 
 II n n II
 
-?Pti II 5sqfg qnftw# *rqi% ii Aortta—qtrfiu qTRPJ fqftrwrft i ?^«!I?rftTfq!TIT:il II snffrqTfrwitBr P r v^ t ^qw^ ^ fgq^twRn ii g tq^ q grw wq. ii
+?Pti II 5sqfg qnftw# *rqi% ii
+Aortta—qtrfiu qTRPJ fqftrwrft i ?^«!I?rftTfq!TIT:il
+II snffrqTfrwitBr P r v^ t ^qw^ ^ fgq^twRn ii g tq^ q grw wq. ii
 
 1203
 
@@ -19183,7 +19329,8 @@ have one acute (VI. i. 158, VI. 2. 144), ‘be word being treated
 
 tzuo words, will have separate acute accents. The above compounding takes place by II. I. 39.
 
-Veirt .-—The word «TIJI'>ir 3 fir't should be enumerated in this conneetion. Here also the Ablative is not elided. Thus “ a kind of Ritvik priest
+Veirt .-—The word «TIJI'>ir 3 fir't should be enumerated in this conneetion. Here also the Ablative is not elided. Thus
+“ a kind of Ritvik priest
 
 3 Tta; ll \ il •' rni*
 
@@ -19278,7 +19425,8 @@ qni, ( 3T5* ) II
 II W: II
 
 9. The Locative ending is not elided after a stem
-ending in a consonant or a short when the compound is a Name.
+ending in a consonant or a short when the compound is a
+Name.
 
 Thus gfvntth 11 Though irt does not end in a consonant, yet it retains its Locative ending b)' virtue of VI II. 3. 95 fiut:)
 
@@ -19571,7 +19719,8 @@ II 11
 qifSRtSl II ffit X’ffSH: H
 
 28. The short f is the substitute of the final of
-0 ^ in such a Dvandva in which both members take the Vriddhi.
+0 ^ in such a Dvandva in which both members take the
+Vriddhi.
 
 Thus mPun r cafi , which would have required long f by the last rule:
 (flfhpiTOjili which would have required sinnf by VI. 3. 26. Thus
@@ -19610,7 +19759,8 @@ I218
 
 Non-elision of the case-affix. [ Bk. VI. Ch. HI. 34,
 
-anomalous use there being no Dvandva compounding here, vm M *
+anomalous use there being no Dvandva compounding here, vm
+M *
 
 -jNi i eitw . II II II '5'mrr, ( ^«rar8c*it ) «
 
@@ -19653,7 +19803,8 @@ fW*ra II
 
 34. In the room of a feminine word there is subs-
 
-tituted an equivalent and uniform masculine form, when it is a word which has an actual corresponding masculine, and does not end in the feminine affix 3 ;^, and is followed by another feminine word in the relation of apposition with it; but not when such subsequent word is an ordinal numeral, nor Ssc.
+tituted an equivalent and uniform masculine form, when it is a word which has an actual corresponding masculine, and does not end in the feminine affix 3 ;^, and is followed by another feminine word in the relation of apposition with it; but not when such subsequent word is an ordinal numeral, nor
+Ssc.
 
 The words of this sfltra require a detailed analysis ; RWt: Tor a few' nine word’, Jn “like the mascul ine”, i. e. a substitute like the masculine take* the room of a feminine word. by which a mascu!i»
 
@@ -19800,7 +19951,8 @@ II
 ffw: II ^ h *1 ii
 
 39. Tlie feminine is not clianged into Masculirte,
-vhen it is formed by such a Taddhita affix, which causes the Vriddhi of the first syllabic, with the exception however of
+vhen it is formed by such a Taddhita affix, which causes the
+Vriddhi of the first syllabic, with the exception however of
 
 the Taddhitas meaning ‘ colored therewith and ‘ made there of’.
 
@@ -19867,11 +20019,13 @@ qif%qR II ^4^*<iflqiM'’5riR'l jrstRr n
 
 42. The feminine (unless it ends in 3;), having an
 
-eipiivalent and iiBiform masculine, becomes masculine in a Ktirmadh^raya, and before itRftq iuid ^5ffq II
+eipiivalent and iiBiform masculine, becomes masculine in a
+Ktirmadh^raya, and before itRftq iuid ^5ffq II
 
 Thi.s shtra is enunciated as a prohibition to the preceding stltnu Thus it applies even to words having a penultimate 5R (VI. 3. 37). Thus
 
-n It applies even to Names and the feminines which are ordinals in oppo.sition to \T. 3 3<S. Thus 5 Trrfr«Tr, H It applies even in opposition to VI. 3. 39 : n So also in opposition
+n It applies even to Names and the feminines which are ordinals in oppo.sition to \T. 3 3<S. Thus
+5 Trrfr«Tr, H It applies even in opposition to VI. 3. 39 : n So also in opposition
 
 to VI. 3. 40, as and *^'JT5?5fWr?ir ll So also iii
 
@@ -19895,7 +20049,8 @@ T223
 
 II This rule need not be made, as the first member in these compounds inay be considered as class denoting words of common gender.
 
-Vdrt : — When a word formed by an affix having an indicatory or the affixes and &c ( VI. 3. 43 ) follow, the final long vowel of the first term becomes short instead of its becoming masculine. As (compare VI. 3. 66 ) 'Tr'ItiTr.
+Vdrt : — When a word formed by an affix having an indicatory or the affixes and &c ( VI. 3. 43 ) follow, the final long vowel of the first term becomes short instead of its becoming masculine. As
+(compare VI. 3. 66 ) 'Tr'ItiTr.
 
 said that the rule does not apply to the feminines in gj II The words fTHTT , and are names of countries denoting
 
@@ -19933,7 +20088,8 @@ qtq 7 rq;ii
 
 '• WTOfi q^q: II
 
-44 . In all the remaining feminine words called ( I. 4 . 3 and 4 ), the substitution of short vowel under
+44 . In all the remaining feminine words called
+( I. 4 . 3 and 4 ), the substitution of short vowel under
 
 preceding cireiimstanoes is o]itional.
 
@@ -20266,7 +20422,8 @@ word having the affix arr H When is an adjective ( jprq^) then the above forms c
 then those rules will not apply. The word q^ is exhibited in the sCitra without any case-affix as a Chhandas irregularity. The examples given are of qqiT in the feminine which alone can be shortened, and not of qsfi whose final is already short. Nor can the rule of shortening be applied to q of qq?, for the rule applies to the Jiria/ letter, aud not to a vowel situeated in the body )f a word.
 
 63. The short is diversely substituted for the
-feminine affixes 1; and ^ and ^rni ) in a Name and in the Vedas.
+feminine affixes 1; and ^ and ^rni ) in a Name and in the
+Vedas.
 
 As^qffryq:, HifoTfsr; II Sometimes not, as
 
@@ -20419,7 +20576,8 @@ Vdrt : — So also in Vedas, of W before o- K- secular
 
 language U
 
-^drt : — Of ti5 before *r«HT, e. g. ^yrsatl H Vdrt :— Of before yjj, e. g. M
+^drt : — Of ti5 before *r«HT, e. g. ^yrsatl H
+Vdrt :— Of before yjj, e. g. M
 
 Mum augment.
 
@@ -20427,7 +20585,8 @@ Mum augment.
 
 J232
 
-Vdr / Of before fwj as WHT^rPTW^; 11 F^r/:~Of and acTp5r, before as wgT^:, II
+Vdr / Of before fwj as WHT^rPTW^; 11
+F^r/:~Of and acTp5r, before as wgT^:, II
 
 Vdrt A word before fim takes 51^ augment, unless it is also 1% c but II
 
@@ -20839,7 +20998,8 @@ Some substitutes.
 97. After fit, and Prepositions, long i is the
 substitute of w ||
 
-By I. I. 54, f replaces the firsUletteY ^ vir only. Thus^<g, II The sam^santa ar is added by V. 4. 74.
+By I. I. 54, f replaces the firsUletteY ^ vir only. Thus^<g,
+II The sam^santa ar is added by V. 4. 74.
 
 V Art : — Prohibition should be stated with regard to ottt H ifUTlif ^
 
@@ -20995,7 +21155,8 @@ II 'ijT <th?r«m<5tftqtru: *1 ^ ip^.
 
 ?if%OT iiR^W‘*t ^ TTOn tftwt art am at aata 11 at« II aim ar> ^ aarawniniawfq ina^ n ?!« II mrata afaatmfmaara 5 «a ^ n «« II paiqaraaa'iaaia 11
 
-ar» II wti tifm a^Rstw 11 ar* n 'ttarmaiflai "a ahir aqiai: 11 A'tt/iAa— a’ahm a'afaaaaa ji marf a’aftairtar^r 1
+ar» II wti tifm a^Rstw 11 ar* n 'ttarmaiflai "a ahir aqiai: 11
+A'tt/iAa— a’ahm a'afaaaaa ji marf a’aftairtar^r 1
 
 w^fTaafitaiaa ainwima a^raa 11
 
@@ -21118,12 +21279,14 @@ The word should be read into that shtra to complete the sense. So
 
 that when the above words stand separately, we have nni,ff, ?r?in%, frt.itRniJl
 
-3T 3^, 3rf^, f^, {^:)ii II (wnraifMI
+3T 3^, 3rf^, f^, {^:)ii
+II (wnraifMI
 
 3i fSatmiifttui II
 
 115. Before ijm, there is the . substitution of a
-long vowel for the final of the preceding word, when it denotes a proprietorship mark or. tlie cars of cattle, but not when the words are 81^, 'ISR, nw, fejf, ^ and WfewT II
+long vowel for the final of the preceding word, when it denotes a proprietorship mark or. tlie cars of cattle, but not when the words are 81^, 'ISR, nw, fejf, ^ and
+WfewT II
 
 Thus ?wraj4i, ftg qii Hi tti, wf jiWfi 11 1 he word
 
@@ -21185,7 +21348,8 @@ Thus wtstft^h
 
 *■ ‘ rLi-Not so, of tr? and R? : as ,
 
-iwft wfMi^« i m ll m II tiTTWll*ml,ff«:,»nifiiti^ ( iiMlU TH ) n
+iwft wfMi^« i m ll m II tiTTWll*ml,ff«:,»nifiiti^
+( iiMlU TH ) n
 
 V»r-. sftiumfSmw ^ wvw firtH ii
 
@@ -21215,7 +21379,8 @@ II 'T »r^t #Tf »nrf?r tninw »
 120. The final vowel of 5R: &c. is lengthened be-
 fore when it is a Name.
 
-As w»:rTtfl, 11 The ^ of is changed to ^ because it is a Name (VIII. 2. II). But not so after &e as these belong to class (VIII.
+As w»:rTtfl, 11 The ^ of is changed to ^ because it is a Name
+(VIII. 2. II). But not so after &e as these belong to class (VIII.
 2. 9).
 
 I w:, 2 jRT, 3 gii, 4 3 Tf|, 5^6 jrf 9 r, 7 gf^, 8 9 55.
@@ -21477,7 +21642,8 @@ Chapter Fourth
 • ff^! II «rf^*H'i<l*ll i!>HH»ll tfltJIlftHtra : I II
 
 1. Whatever will be taiiglit liere after upto the
-end of the Seventh AdhyS.ya, is eousecpient upon the stem (anga).
+end of the Seventh AdhyS.ya, is eousecpient upon the stem
+(anga).
 
 This is an adhik^ra sfitra. Thus in VI. 4. 2 is taught the lengthening of the vowel of a samprasArana : as II That means that
 
@@ -21647,7 +21813,8 @@ uirufn jfr tot strf^ n
 
 five .* the exception of Voca-
 
-^ Ningulur, the penultimate vowel is lengtliened, in the case ' ft m t'liding in with ;i Nastil eon.soiiant precedin''' ii
+^ Ningulur, the penultimate vowel is lengtliened, in the case
+' ft m t'liding in with ;i Nastil eon.soiiant precedin''' ii
 
 'iiid II *
 
@@ -21668,7 +21835,8 @@ Singular. The Nasal is inserted by VII. i. 70.
 II 3 T?, si'? !»«? w? ?tq 'nwRtgtvrat
 
 11 . In the strong cases, witli the cxcc|)tion of tlie
-Vocative Singular, the penultimate vowel is lengthened in 3 T«T, ill stems formed by and ^ affixes, and in
+Vocative Singular, the penultimate vowel is lengthened in
+3 T«T, ill stems formed by and ^ affixes, and in
 
 *^* 5 ^ •*
 
@@ -21793,7 +21961,8 @@ where ^ belong.s to the root nw (ftoT .so also n The
 
 Jjqrswf^) II The word btjjt in the sfitra indicates whatever ends in r5 whether when first enunciated ( j-TfR ), such as &c, or which
 
-ssumes the form arg in grammatical inflection, such as which in upadesa nds in but becomes stj in or application. In Vocative singular 'e have ? iiT>Wt, ? this rule not a[)plying there.
+ssumes the form arg in grammatical inflection, such as which in upadesa nds in but becomes stj in or application. In Vocative singular
+'e have ? iiT>Wt, ? this rule not a[)plying there.
 
 ^f?r II ii II
 
@@ -21830,7 +21999,8 @@ Lengtiienino,
 
 2fs8
 
-The rule applies to that nn which is the substitute of (II, 4. 48) ‘to study’. Therefore, not here, Jim (cf, VII. 2. 58)
+The rule applies to that nn which is the substitute of
+(II, 4. 48) ‘to study’. Therefore, not here, Jim (cf, VII. 2. 58)
 
 In the Veda we read where though itr means ‘to aiK
 
@@ -21931,7 +22101,8 @@ S 5 nftq% iHrtl ^ 55!^ 11
 
 20. In .and before tlic abovo-
 
-'iciitlonccl affixes (f^, a Nasal or a jhaladi ‘1%?^’ or there the single substitution of 3^ for the ^and iho vowel jircccd-"'o the final consonant.
+'iciitlonccl affixes (f^, a Nasal or a jhaladi ‘1%?^’ or there the single substitution of 3^ for the ^and iho vowel jircccd-
+"'o the final consonant.
 
 1260
 
@@ -21951,7 +22122,8 @@ tr#i: II II II ^ra;, viti:, ( ) II
 
 ?f^: II n^rfr 33r3 33l 3W *1333 ^ 333! II
 
-2 1. After 3 ; there is tlio elision of S and aheforo ‘fe’ and jhalddi and affixes.
+2 1. After 3 ; there is tlio elision of S and aheforo
+‘fe’ and jhalddi and affixes.
 
 Thus fromssT— 31,^, 533 x 3 , 3 ^:, the 3 of Nlshthi is nol
 
@@ -21996,7 +22168,8 @@ t>eing thus elided, we have in il Similarly f^ +
 
 Here also ? is not considered asiddha, and we apply rule 4 - 82, and substitute for ^ as Similarly w + +
 
-II Here also ^ is not considered asiddha, and. we 'hange the gij of g into by VI. 4. 77. In all the above three cases, the elision of aqr, or change of f to or of ^ to takes place in efetence to while the samprasSrana of ^ takes place with reference to the Accusative plural case-ending which makes the stem Bha. So they have not the same STpsnq ll Nor does the maxim of srRrar ^Pply here, because the special maxim of Abhlya governs the sOtras of this faction, so there cannot be the relation of Antaranga and Bahiranga among hese sAtras, simultaneously with their being asiddha to each other.
+II Here also ^ is not considered asiddha, and. we
+'hange the gij of g into by VI. 4. 77. In all the above three cases, the elision of aqr, or change of f to or of ^ to takes place in efetence to while the samprasSrana of ^ takes place with reference to the Accusative plural case-ending which makes the stem Bha. So they have not the same STpsnq ll Nor does the maxim of srRrar ^Pply here, because the special maxim of Abhlya governs the sOtras of this faction, so there cannot be the relation of Antaranga and Bahiranga among hese sAtras, simultaneously with their being asiddha to each other.
 
 f on
 
@@ -22218,7 +22391,8 @@ by I. 2. 4). The ^ is changed to q by VI 11. 3. 60. Why do we say ‘before the 
 Vafl : — There is the substitution of f for the vowel of before the affix II As 3 Trqrfr:=' 3 Tn 5 H[ II So also Rq^: II The form is thus evolved, qni4-^==ftnT + o = ftR+o===*iefr‘ (the short f being lengthened by VIII.
 2. 76.
 
-The root is that root which takes aorist; namely the second Adadifrrw(^BT5I%lr),andnottheBhv^diand the first Ad^di %!im rqjTqrq) II Therefore not here STmRqqR; ll
+The root is that root which takes aorist; namely the second
+Adadifrrw(^BT5I%lr),andnottheBhv^diand the first Ad^di %!im rqjTqrq) II Therefore not here STmRqqR; ll
 
 But before this ^also is changed, as iTr^ftb ^^iftiqV, BTTfirqai Or this is an irregular form indicated by the author in the word used in
 
@@ -22614,7 +22788,8 @@ affix IT? = added to the roots ht and »n ) I ' »TPai, ’
 
 II I. Thus satra could have been well
 
-di.spensedwith;forthc«ofr^ would take guna «r which will be Jby the rules of Sandhi, be fore these affixc.s. This substitution o is for the sake of the subsequent sfttra however, because there f cou changed to ^ by any sandhi-rules.
+di.spensedwith;forthc«ofr^ would take guna «r which will be
+Jby the rules of Sandhi, be fore these affixc.s. This substitution o is for the sake of the subsequent sfttra however, because there f cou changed to ^ by any sandhi-rules.
 
 5?lfq II II
 
@@ -22629,7 +22804,8 @@ Thus JTOH55 «mh JnrJtm
 
 preceding the | being long. Hcie VI, 4 S'
 
-II But to: the vo« The shortcniiH^
+II But to: the vo«
+The shortcniiH^
 
 Bk. VI. Ch. IV § 6o. ] Arditadiiatuka changes.
 
@@ -22671,7 +22847,9 @@ Irt: II oqqs qr fqsr q?qr i%* ^ i
 
 The force of on^ is to denote condition (Impersonal action) and ob--ct (passive). When the Past Participle has not the force of the vowel t fir is lengthened. Thus nil used in the active sense,
 
-ndded to the Intransitive Rr to denote the agent (III. 4. 72). Thus ‘this is the spot where Devadatta perished ’. Here qf; is used '*th a Locative force (III. 4. 76). Wh}- do ve .s.ay ‘ not having the force of
+ndded to the Intransitive Rr to denote the agent (III. 4. 72). Thus
+‘this is the spot where Devadatta perished ’. Here qf; is used
+'*th a Locative force (III. 4. 76). Wh}- do ve .s.ay ‘ not having the force of
 
 ARnilADHATUKA fflANfiES. [ HK. VI. Cll. iV. Sj O2
 
@@ -22680,7 +22858,8 @@ Observe „ Here ,T is adde.1 with the force of condi.
 ti.M,. a.id akshitam means - imperishable'. The vowel not bem- le.iKthened the tr is not changed to H (VII 1. 2. 46).
 
 61. The long is optionally substituted, for the ^
-of f^, before the Past Participle not having the sense of the Future Passive Participle wri, when the word means ‘ imprecation * or * a miserable plight .
+of f^, before the Past Participle not having the sense of the Future Passive Participle wri, when the word means
+‘ imprecation * or * a miserable plight .
 
 Thus or of fiww traf4t, tnt^l ii
 
@@ -22691,7 +22870,8 @@ far, II
 rtf^: 'TOT sq»tfRmfnTt rr nf ni
 
 62. Before the affi-tes CT (First Future and Condi-
-tional). fti^(S-Aorist), (Benedictive) and mra (the Priphrastic Future), when there are used in the Impersonal {^) and Passive («Iot) Voices, (1) the verbal stems ending in a vowel in the Grammatical system of instruction (^), as well as the verbs(2)fa((3)ws and (4)fn are treated optionally in^e same way as in the third person of the Passive Aorist in f^, and when so treated, they have tlie augment f? II
+tional). fti^(S-Aorist), (Benedictive) and mra (the Priphrastic Future), when there are used in the Impersonal {^) and
+Passive («Iot) Voices, (1) the verbal stems ending in a vowel in the Grammatical system of instruction (^), as well as the verbs(2)fa((3)ws and (4)fn are treated optionally in^e same way as in the third person of the Passive Aorist in f^, and when so treated, they have tlie augment f? II
 
 The augment f?: is, of course, added to the affixes w, RT?. inftr and not to the stem. What are the special objects served by this atidc»: aphorism ? They are given in the following verse
 
@@ -23725,7 +23905,8 @@ II
 
 II II
 
-122 . n is substituted for the 31 of a, <^ 55 , ¥ri and and the reduiilicate is elided, when the affixes of the Perfect having an indicatory ^ (or follow, as well as when ?I55 with the augment follows.
+122 . n is substituted for the 31 of a, <^ 55 , ¥ri and and the reduiilicate is elided, when the affixes of the
+Perfect having an indicatory ^ (or follow, as well as when ?I55 with the augment follows.
 
 Thus srr^:, qsr!^:, %g:, > 71 %, >m II
 
@@ -23763,7 +23944,8 @@ t Bk. VI. Cn. IV. § i 2 g
 
 stems STT and aro;, and the reduplicate is thereby elid-
 
-ed, before the affixes of the Perfect having an indicatory ^ (or ^), as well as before the with the augment
+ed, before the affixes of the Perfect having an indicatory ^
+(or ^), as well as before the with the augment
 
 Thus or 3^15:, 5131?:, sraftir, «5:, tiPW, or ^
 
@@ -23811,7 +23993,8 @@ The SI of Guna may result cither from the guna of as fi change
 
 to ^ or of 3 changed to sii again changedgo sii as 5— tw li
 
-stihimmmHsi: II ?R\s II II ij, 3i^, 3msr:, il II siVisikmwinmii i?tiwi>nf >wf^, giism: to »i tr ^ 3 "
+stihimmmHsi: II ?R\s II II ij, 3i^, 3msr:, il
+II siVisikmwinmii i?tiwi>nf >wf^, giism: to »i tr ^ 3 "
 
 BK. VI Ch. VI. § 130
 
@@ -23927,7 +24110,8 @@ Thus 5?r, ?TO-, ^TOI, TO% II But
 
 (IV. 3. 154) and a?t being added by VII. 3. 4 as ^ belongs dvArAdi class.
 
-This vocalisation takes place of the nouns ending in ?[, but not when they become feminine or do not end in «it, as The word of the next sOtra, in a way, qualifies this sQtra also.
+This vocalisation takes place of the nouns ending in ?[, but not when they become feminine or do not end in «it, as
+The word of the next sOtra, in a way, qualifies this sQtra also.
 
 BK. VI. Ch. IV. § 138 ]
 
@@ -23937,7 +24121,8 @@ ST ELfsroN.
 
 II II ir am, 3 ^; ,|
 
-II sTPr^rsHfiTfJi »rw sr^tirm >TsfTT 11 II sT’ii *ran’<iT^TJira[ n
+II sTPr^rsHfiTfJi »rw sr^tirm >TsfTT 11
+II sT’ii *ran’<iT^TJira[ n
 
 184. Of a Bha stem ending in 3 Tq[, the sr is
 
@@ -24183,7 +24368,8 @@ samStsanta affiK is not added here as required by V. 4. 91, that rule applying t
 
 /Ablative and Genitive singular. Hence the necessity of eliding f before the feminine t so that the ekadesa rule VI. i. 85, should not apply.
 
-The short f is elided before Taddhita affixes Wft - II 8T is elided before { as f - «fld, - ^TrjfRT li
+The short f is elided before Taddhita affixes
+Wft - II 8T is elided before { as f - «fld, - ^TrjfRT li
 
 8T and W are elided before the Taddhita
 
@@ -24323,7 +24509,8 @@ The repetition of the word 'Paddiiita indicates that the elision take*': place s
 
 Why do we say ‘not be^dnning with a lon^^f’? Observe
 
-H The ^ should be preceded by a consonant, otherwise we have II Why do we say ‘when followed by a Taddhii^ affix’? Observe (before the Genitive and Locative dual
+H The ^ should be preceded by a consonant, otherwise we have
+II Why do we say ‘when followed by a Taddhii^ affix’? Observe (before the Genitive and Locative dual
 
 affixes).
 
@@ -24332,7 +24519,8 @@ II II II <PT, 'ss’TT:, ^:) II
 II w ■mr sTTWRfrtni ^ n
 
 152. The belonging to a Patronymic affix, pve-
-ceded by a consonant, is elided before the Denominative affix VJ, and the adverbial affix II
+ceded by a consonant, is elided before the Denominative affix
+VJ, and the adverbial affix II
 
 Thus or ^rw'rw nrnra^, or ii So also
 
@@ -24714,7 +24902,9 @@ lopa of^, but VII. 3. 2, required the substitution of m for 5 11 The irregularit
 
 pkiral of ) ; as it belongs of Yaskadi class and loses the affix in the P^^i'al (II. 4. 63). Another form of this word is formed under VII. 3. 2.
 
-h might be objected that had been read in BidAdi class (IV. i. 104), it ''"ould have taken the affix and the form would have been evolved ‘‘egularly; as + (VII. 3. 2) + 3 t=^?(: 11 This would have
+h might be objected that had been read in BidAdi class (IV. i. 104), it
+''"ould have taken the affix and the form would have been evolved
+‘‘egularly; as + (VII. 3. 2) + 3 t=^?(: 11 This would have
 
 ipicventcd also the necessity of including this word in the Yaskadi class (II. 4.
 
@@ -24855,7 +25045,10 @@ Published by Sindhu Charan Bose, at tie Panini Office,
 
 IS,
 
-WITH HIS LORDSHIP’S PERMISSION, and in respectful appreciation of his LORDSHIP'S SERVICES TO THE CAUSE OF ADMINISTRATION OF JUSTICE AND OF EDUCATION
+WITH HIS LORDSHIP’S PERMISSION,
+and in respectful appreciation of his LORDSHIP'S
+SERVICES TO THE CAUSE OF ADMINISTRATION OF
+JUSTICE AND OF EDUCATION
 
 IN
 
@@ -25188,7 +25381,8 @@ SO^t^: SUItSTITUTES,
 
 [Bk. VII.Ch. I. ,((
 
-is substitiitetl for the Ablative ending aiw and for the Locative ending i II
+is substitiitetl for the Ablative ending aiw and for the
+Locative ending i II
 
 Thus ^rirwfr, ft’wmi, and SKWil II ftsjfwi
 
@@ -25365,7 +25559,8 @@ anfr VI II II II ^rn, II
 24. After a Neutral stem in sr, is substituted
 for 5 aud tlie endings of the noin. and acc. sing.
 
-As fnt tJfsRr, T5«l II So also iftj,! II Why do we not say “I is substituted’? + thus there would be lengthening if only
+As fnt tJfsRr, T5«l II So also iftj,! II Why do we not say
+“I is substituted’? + thus there would be lengthening if only
 
 was taught (VII. 3. loi), while + (the single substitution of
 
@@ -25694,7 +25889,8 @@ It gqt ffr »t7i% f ni ii qTf%^ ii ffr?f f%#t u
 
 ^rfrt^i II ii ^rf%^ n sTr^arsrairrs'jqjwr!!^ ii
 
-;39. The* followino; iiTco-iilar ciidinos are .siihstitutoil for the* various caw emlings in the Veda : (l)fl[ofthe Num. Sg. fur of the Plural, (2) the /t/Z-elisiou of the easeetidiugs, (3) the single substitution of the homogeneous ]oii«-
+;39. The* followino; iiTco-iilar ciidinos are .siihstitutoil for the* various caw emlings in the Veda : (l)fl[ofthe
+Num. Sg. fur of the Plural, (2) the /t/Z-elisiou of the easeetidiugs, (3) the single substitution of the homogeneous ]oii«-
 
 1 * ' b
 
@@ -25718,7 +25914,8 @@ I (p / . It should be stated that casc-cndini^s replace casc-ciidirii^s promiscu
 
 (6) fSH ( for Rig VIII. 68. r 9 . ( for ^
 
-; Rig IV. 49. 4, the and substitution has not taken place as Vedic usage.
+; Rig IV. 49. 4, the and substitution has not taken place as
+Vedic usage.
 
 (7) ?FT— for and vjwjurf it
 
@@ -25795,7 +25992,8 @@ changed iiilon”: tlic form would then be II This is, however
 
 mistake as pointed out by Bhattoji Dikshit.
 
-tTRl II yy II < 1 ^ II mrl II II mfTtyytfWr h
+tTRl II yy II < 1 ^ II mrl II
+II mfTtyytfWr h
 
 44. For the ending ?r of the 2 ih 1 Pers. PI. 1^.
 perativeis siikstitutcd ?rn^in the Veda.
@@ -25932,7 +26130,8 @@ As II 5fr'5Tr? ho.vover ap[)vars in the Veda: as U'}JT’ir?ll
 
 3^ 11 •• II ^ 31 ) 3 ^ 11
 
-54 . The augment 3 is added hefore the Genitive PI. ending 3Tr3. tift'U' stems ending in <i short vowel, attn .stems called Nadi (1. 4. 3 Ae), and titter the stems endiipg i"
+54 . The augment 3 is added hefore the Genitive
+PI. ending 3Tr3. tift'U' stems ending in <i short vowel, attn .stems called Nadi (1. 4. 3 Ae), and titter the stems endiipg i"
 
 the Feminine affix ||
 
@@ -26004,7 +26203,9 @@ Put q=Rli, -T^fq « here ? is not ii The is added to the root rom its very incep
 
 ■ttiipAthaare and fft, in .applying affi.xcs we must consider them as tddi'^" ' ’’"■'‘■’elf ■■'•'IS indicated in III. i. 80. In short, in
 
-affixes, these roots should be considered as having a ^ 11 Moreover P """ Wtii) should have y, and not the stoni (ariga). The affixes rr “' lire) and (.'\orist) when added to roots, will not make those roots
+affixes, these roots should be considered as having a ^ 11 Moreover
+P """ Wtii) should have y, and not the stoni (ariga). The affixes rr
+“' lire) and (.'\orist) when added to roots, will not make those roots
 
 1338
 
@@ -26172,7 +26373,8 @@ H If II II ii ;t, II
 
 II 5 gHinirr si ii
 
-G 8 . The fiugiiicnt ^ is not added to 5sw before iHjatid >^5?; when ^ or f: alone (without another Preposition Jong with them) precede the root.
+G 8 . The fiugiiicnt ^ is not added to 5sw before iHjatid >^5?; when ^ or f: alone (without another Preposition
+Jong with them) precede the root.
 
 Thus gwsiff, , g^rsit, ll But „ 7^0 word
 
@@ -26184,7 +26386,8 @@ ll ^8. ii \\ 5^^^. „
 
 {f%: II fnif >ii5!5 ii
 
-09 . Tho ^ is o[)tion;illy uddod to 55W not preeded by a Preposition, before the raur Aorist and tho Vbsoliitive orgw II
+09 . Tho ^ is o[)tion;illy uddod to 55W not preeded by a Preposition, before the raur Aorist and tho
+Vbsoliitive orgw II
 
 Thus sTiirrH or 3it#>T, irrvRTVT^ or ,1 This is a Vyavasthita-
 
@@ -26527,7 +26730,8 @@ II II 11 "
 
 II ftPlHJHTH It 1 r . «
 
-84, is substituted for the final of betoic (Nom. Sg. and Voc. Sg).
+84, is substituted for the final of betoic
+(Nom. Sg. and Voc. Sg).
 
 As qp II There i.s a nominal-stem nni which is taken here. indicatory letters annexed io it. Tlie root ftn is not to be taken herd.
 
@@ -26680,7 +26884,8 @@ Ado^ent.
 
 95, The word ‘a jackal ’ is treated in (i„, strong cases (with the exception of Vocative Singular) as if it ended in ^ II
 
-The word is declined like ms in the strong cases. As i^r^, WteTr:, II But in weak cases, and ? iwir in the Vocative
+The word is declined like ms in the strong cases. As i^r^,
+WteTr:, II But in weak cases, and ? iwir in the Vocative
 
 Singular. The accent in the strong cases is also that of the affix, i.e,
 acute on the final. The word is formed by the affix
@@ -27042,11 +27247,13 @@ TtrMbi, 11
 
 But why docs not vfiddhi take place in from the root
 
-Ad. 65)? The Vfiddhi docs not take place on the maxim Rl?%sf^ ; for the rule applies to short 3 ? only when a con.souant in-
+Ad. 65)? The Vfiddhi docs not take place on the maxim
+Rl?%sf^ ; for the rule applies to short 3 ? only when a con.souant in-
 
 ervenes between it and the affix, and not when both consonants and vowels ntervene. In not only the consonants ® and r intervene but also the owel stf II Hence the e is no vfiddhi. Moreover, the can be by one
 
-tter and not by more than one letter. Therefore, applying this maxim, the ord i?%, might have been omitted from the sfltra without any detriment. In from the root ( Bhu 685 ) will be explained by 'ene b ^ ^ ^Pply f® it, because irco consonants inter-
+tter and not by more than one letter. Therefore, applying this maxim, the ord i?%, might have been omitted from the sfltra without any detriment. In from the root ( Bhu 685 ) will be explained by
+'ene b ^ ^ ^Pply f® it, because irco consonants inter-
 
 wo d ^ affix. In this view of the case, the employment of the
 
@@ -27072,7 +27279,8 @@ beginning with a sonant consonant (^^praty^h^ra).
 
 The pratayahilra is rather vague. The rule really applies to Kritaffixes beginning with c (?^ ) »r and and no affix begins with any other letter of class. Thus ffror, non-va^ letters get thfe augment, but not (III. 2. 175) so also iftrTO.fff'T?»lbutnot!nsni( HI. 2. 16; Hfinrr, but not (III. 2.75. TOJit) ^rrlfTr, ?rf?T 5 *l but not w (HI. 3. 90
 
-The Vartika ^ TO^rrfr finr gives the rule in a more definite form. Of course, in the UnAdi Krit-affixcs, there is diversity. There we get the affix ^ for example, which of course does not take the augment, as ( Un I. 113). Why do we saj' affixes ? Observe II
+The Vartika ^ TO^rrfr finr gives the rule in a more definite form. Of course, in the UnAdi Krit-affixcs, there is diversity. There we get the affix ^ for example, which of course does not take the augment, as
+( Un I. 113). Why do we saj' affixes ? Observe II
 
 Here by VI I. 2. 76 the SArvadhAtuka affixes beginning with a consonant take augment after the roots ^ &c ; but this f? will also be prohibited by the present siitra, if the word be not read in the sCitra. So that rule VH. 2.76 would find scope before those affixes only which do not begin with a letter; as ll In some texts of KAsika the counter-example is in the Perfect. This is wrong, according to Padamnjari
 
@@ -27126,7 +27334,8 @@ q^RT^ s^^l^eidi. II ? a II ll gq^, sTg ^ rani;, II
 ilfq: II q qfiTT WIft’Tq NUlrf^Hl q I
 
 10. Tile augment ?ar is not added to that affix
-which is joined to a root, whieh in the Grammatical system of Instruction (i. c. in the Dhiitupatha) is of one syllable, and is without accent (anuddtta).
+which is joined to a root, whieh in the Grammatical system of
+Instruction (i. c. in the Dhiitupatha) is of one syllable, and is without accent (anuddtta).
 
 A list of such roots has been collected by the Anit—Kdrikd. They ire given below.
 
@@ -27157,7 +27366,8 @@ eferences are to the class and number in the DhfttupathaJ and fia (V. 8, X.
 
 (7) All monosyllabic roots in short 5 are .Anit, except, ‘to sound’ 11.^24, 1 . 1008), ?5 ‘to flow’ ( 11 . 29), g ‘to sound’ (II. 27), g ‘ to mix’ (II. 23)
 
-26), YU ‘to sharpen', (H. 28); and 3 ?^ ‘to cover' (II. 30, Z consisting of more than one syllable, is treated like 5 for the purses of^ ) II Jhug qiTiq^r, qfw, hPrtT, and II
+26), YU ‘to sharpen', (H. 28); and 3 ?^ ‘to cover' (II. 30,
+Z consisting of more than one syllable, is treated like 5 for the purses of^ ) II Jhug qiTiq^r, qfw, hPrtT, and II
 
 Of the roots ending in consonants, all are e.xcept the following
 
@@ -27255,7 +27465,9 @@ roots:— nw 'to colour’ (I, 86$. 1048 ) tfW; f*tH 'to iteanse’(lll. II )ft5
 
 im ‘to sacriBce’ ( L 1051 ) m, 5» ‘to join’ ( IV. 68, VII, 7 ) break’
 
-(VI. 123 )%^i ^ ‘to adhere’ (I. 1036) Hsm to be immersed’ (VI, 122) ‘'ifWiM'tobend’CVI. 124) ‘to enjoy’ (VII. 17 ).^, ‘to embrace’ (1, I02S ) ^ ‘to emit’ ‘to create’ ( IV. 69, VI. 121 ) 1? ‘to cleanse’
+(VI. 123 )%^i ^ ‘to adhere’ (I. 1036) Hsm to be immersed’ (VI, 122)
+‘'ifWiM'tobend’CVI. 124) ‘to enjoy’ (VII. 17 ).^, ‘to embrace’ (1,
+I02S ) ^ ‘to emit’ ‘to create’ ( IV. 69, VI. 121 ) 1? ‘to cleanse’
 
 (I 269, II. <^ 7 ), »iref. II The root is exhibited in the Dhfttupatha with along indicatory e-s, ^ {U. 57)- It, therefore, optionally would take I?, n Nor does this root take spr augment. The inclusion of this root in the above list is, therefoi^, questionable. Others read instead of gst il The flhm root is Anit ( 111. 12) i. e. ftii ’to separate’ the of Rudhidi
 
@@ -27342,7 +27554,8 @@ taken (VII. 2. 44) .(ij
 
 The forms and are thus evolved : — int+ gg ( the affix is
 
-'^by 1. 2. 8 )-5f+gg(Vi. I. i6)=gi+^rn ( VIII. 2. 31 't' ( VIII. 2. 37 ). So also with the qg is here hy ■
+'^by 1. 2. 8 )-5f+gg(Vi. I. i6)=gi+^rn ( VIII. 2. 31
+'t' ( VIII. 2. 37 ). So also with the qg is here hy ■
 
 1 - 2. 10. - 'I
 
@@ -27370,7 +27583,8 @@ II All anudfitta roots of the Dhfttnpfitha are to be understood, by this rule, t
 
 M jJ i tr STiyi ^ II
 
-Vdrt : — is added when ^ takc.s the augment : as II The rule VII. 2. 63, applies here also, as II
+Vdrt : — is added when ^ takc.s the augment : as
+II The rule VII. 2. 63, applies here also, as II
 
 II It ’TTTfH II f^?r, rnsRiH, ii
 
@@ -27436,7 +27650,8 @@ indicatory arr, may optionally take the augment fl, when the affixes have an Imp
 
 Thus or qf^nr;, qJjflfT: ii The Saunagas optionally
 
-''^‘ke the Nish^ha set after the root when the affi.K has a Passive significance ^^5^ qif! qf^or qrot! STf: 5fi^ll Not so, when the affix has Impersonal II The root ‘to throw’ (srorf^), is followed by 's tha, when the sense is Impersonal : as i but not when the begin-
+''^‘ke the Nish^ha set after the root when the affi.K has a Passive significance ^^5^ qif! qf^or qrot! STf: 5fi^ll Not so, when the affix has Impersonal II The root ‘to throw’ (srorf^), is followed by
+'s tha, when the sense is Impersonal : as i but not when the begin-
 
 of action is meant, as ir^i ^(o^; a
 
@@ -27530,7 +27745,8 @@ This is formed, like pr, from f?.or f^ll When not having the sense f ‘Lord’,
 
 , ^ The f is elided first as an anomaly. By so doing we can get the forms keimwqfit, The form ifftjRsq is formed by ww
 
-istead of ktvA a Though the full noun is qKf* and is added to such a oun, yet for the purposes of ktvS it is considered as a compound verb, having R as upasarga. In fact, is added to ff, and the root becomes ejft, and Jen ktvA is added to this root, and then there is compounding of with this in ktvJ, and then by the regular process the ktv^ is replaced by g^efAlTufc is that Derivative roots formed from nouns, like Wlq, aqiM, ^ virh^ haws in upa.sarga as one of their formative elements.
+istead of ktvA a Though the full noun is qKf* and is added to such a oun, yet for the purposes of ktvS it is considered as a compound verb, having R as upasarga. In fact, is added to ff, and the root becomes ejft, and Jen ktvA is added to this root, and then there is compounding of with this in ktvJ, and then by the regular process the ktv^ is replaced by g^efAlTufc is that Derivative roots formed from nouns, like
+Wlq, aqiM, ^ virh^ haws in upa.sarga as one of their formative elements.
 
 ' * 3 !^ n Augment. [ Bk. VI r. Cm. Ii. §, jj j
 
@@ -27556,7 +27772,8 @@ M II II ii
 ff^: II h ii
 
 23. Tlie Partieipial iiffix does not take tlie aug-
-ment after tlie root 3^ in any .Hnnse otlier than that of ‘proclaimed’.
+ment after tlie root 3^ in any .Hnnse otlier than that of
+‘proclaimed’.
 
 As ^ gw Trft but ^»lTf II Runew •=■ sfitSUHn; 'assertion,
 
@@ -27695,7 +27912,8 @@ we say “in connection with %H?” Observe gfr (bhuarli) ‘the deceived
 
 Deva Datta’ and ( Divadi) ‘the delighted Devadatta.
 
-The option is allowed also in the senses of ‘astonished’ and ‘beaten back’, as or ‘ the astonished D ’, gee or ‘the
+The option is allowed also in the senses of ‘astonished’ and
+‘beaten back’, as or ‘ the astonished D ’, gee or ‘the
 
 bent or destroyed teeth’.
 
@@ -27759,7 +27977,8 @@ fTrTi u irmfT ^
 34. In the Vocla, tiie folloM’ing irregular forms arc
 found, some witli, and some witliout the augment ^^-1 grasita, 2 .skabhita, 3 stabliita, 4 uttabhita, oeliatta, 0 vibista, 7 vifiastri, 8 ganstri, 9 ^aslri, 10 tarntri, 11 tarutri, 12 varutri, 13 varutri. 14 varutrili, 15 ujjvaliti, K) ksbariti, 17 ksliaiiiiti, 18 vamiti and 19 amili.
 
-Of tlic above nineteen words, t. c, 3, and 4 are from roots uggto swallow’ ( I. OjI ) ?4;nj ‘to ‘-top’ ( 1 . 41 t ) and ( 1 . 413 ) all h.nin:; an indic.atory 7, and therefore by VII. r>. S'-’ n'-al 'dth VII.2. 1 their Nidipw would not have taken R II Thu-, vfm (\er. rjr^ ; 4r BT^ ( =^5^4: 1 ; qir Rrr^btfUJ ( ‘ 3^54: ) n The
+Of tlic above nineteen words, t. c, 3, and 4 are from roots uggto swallow’ ( I. OjI ) ?4;nj ‘to ‘-top’ ( 1 . 41 t ) and ( 1 . 413 ) all h.nin:; an indic.atory 7, and therefore by VII. r>. S'-’ n'-al 'dth VII.2. 1 their Nidipw would not have taken R II Thu-, vfm (\er. rjr^ ; 4r
+BT^ ( =^5^4: 1 ; qir Rrr^btfUJ ( ‘ 3^54: ) n The
 
 irrecjularity is onlv with the pn-iioMti-m 7^. with other plel)o,■.itu)n^, the foim i-, not cinployerl. Sinnl.irh' ( ; ; ( -qRHr) horn <4 4Wii
 
@@ -27852,7 +28071,8 @@ occasioned the atmanepada affix, but the affix awf. hence the prohibition c
 
 this satra does not apply.
 
-;^^;./;_Prohibition off? augment should be stated with regard to 5: when an Kpit-affix, with active force, follows not in the atmanepada, though i the Active voice such jkh. 'vas subject of Atmanepada. When tak( no upasargas, we have according to one view two forms tfstTT and ( 1 . 3. 4 : because the atmanepada here is optional. According to the other view the will be only one form, as aimm li Fnt with it and we have ar II Why do we say ‘ the Krit-affix should have an active force'? Ob
+;^^;./;_Prohibition off? augment should be stated with regard to 5: when an Kpit-affix, with active force, follows not in the atmanepada, though i the Active voice such jkh. 'vas subject of Atmanepada. When tak( no upasargas, we have according to one view two forms tfstTT and ( 1 . 3. 4 : because the atmanepada here is optional. According to the other view the will be only one form, as aimm li Fnt with it and we have ar
+II Why do we say ‘ the Krit-affix should have an active force'? Ob
 
 erve
 
@@ -28034,7 +28254,8 @@ As R^Tfr^rr or ^ or or II
 
 But only ^fR5, without Rr II The exhibition of r^ instead
 
-indicates the existence of a scparatcand distinct preposition Rr, besides II It is the r of this Rr which is clian^cd to pj by VIII. 2. 19, in R^2R*i.; the r of r^ bein^ asiddha could not he changed to II II y\s II q^iT^ II 11
+indicates the existence of a scparatcand distinct preposition Rr, besides II It is the r of this Rr which is clian^cd to pj by VIII. 2. 19, in R^2R*i.; the r of r^ bein^ asiddha could not he changed to II
+II y\s II q^iT^ II 11
 
 f4t PrewPfTR'iT Hqfg I
 
@@ -28295,7 +28516,10 @@ in the Atmanepada.
 
 In the case of also, the tT, is added to the hrdhadh.'ituka .afUxes 111 the Atmanepada, when the root stands in the same pada with there is prohibition everywhere else. So also there is prohibition befoic . affixes, and the luk-elision of Pamsmaipada. .As 'J„ftcii«
 
-(3) .-S an. ■«.- e„„U wc« ha,, cen --J The Rtf comes only aftet ^^‘1 and not after other roots o Vr a Parasmaipada [I. 3 - 9 ^ and 931 Therefore, there ,s no ^‘h^ tion mm will apply to the other roots of vritfldi, but only t > 1 .
+(3) .-S an. ■«.- e„„U wc« ha,, cen --J
+The Rtf comes only aftet ^^‘1 and not after other roots o Vr a
+Parasmaipada [I. 3 - 9 ^ and 931 Therefore, there ,s no ^‘h^
+tion mm will apply to the other roots of vritfldi, but only t > 1 .
 
 I5K. Vlf^ClI- II §. 62]
 
@@ -28314,7 +28538,8 @@ n
 lf^; II ?TrHf ^ M^^brnrirr i
 
 61. After a root, which ends in a vowel, and after
-which the Per. Fnt. affix tdsi is always devoid of the augment XZ; (after such a root) the personal ending of the Perfect, like does not also get the angnient xz \\
+which the Per. Fnt. affix tdsi is always devoid of the augment
+XZ; (after such a root) the personal ending of the Perfect, like does not also get the angnient xz \\
 
 Those vowcl-cndin^^ roots in Dh^tupiltha which are invariably anit before the affix rfT^ ( t cri. h utiire ), are also anit before the Perfect ending ii As «trrfr ( Peri-Fut. ), (PerJ, %rrr, qr?Tr, trrrr il Why ‘ending
 
@@ -28503,7 +28728,8 @@ though it does so optionally before other affixes (see VII. 2 44) : as 11
 
 Similarly swSR«ni , &c ll
 
-3 T^: ftrw II 'S? II 3 (T^:, II 11 STSif: flrf^ »T^ I
+3 T^: ftrw II 'S? II 3 (T^:, II
+11 STSif: flrf^ »T^ I
 
 71. The of the s-Aorist always takes the R after
 srssr (Rudh. 21).
@@ -28715,7 +28941,8 @@ II Why do we say ‘a ^lahix’? Observe q^r^V (I- 2. 4). Why do we say ‘endin
 
 rW, Pi^^ii
 
-All sArvadhAtuka affixes which have not an indicatory q are by I. 2. 4. Now (I. 2. 4) is a sDtra in which the word rVi=[ is under-
+All sArvadhAtuka affixes which have not an indicatory q are by
+I. 2. 4. Now (I. 2. 4) is a sDtra in which the word rVi=[ is under-
 
 stood from I. 2. I. But the grammatical construction of the word r?f[ in the tvvosLitras I. 2. I and I. 2. 4 is not the same. In the first sOtra, it means ^ =a i- the roots nr J??; &c are treated in the same way as they would have been treated, had d affix folloived. But in the
 
@@ -28806,7 +29033,8 @@ Pronouns.
 
 before a case-ending, beginning with a consonant, when it is not a substitute.
 
-The substitute case-endings are given in VII. i. 2; &c. Thus STWrf*!', *1^ » Why do we say ‘when it is not a substitute’ ? Observe g*mand STWI (VII. I 31). The anuvritti of need not be read into this sOtra from the preceding, for if that were so, the mention of STilfTO would become redundant, because as a matter of fact no substitute case-ending begins with a consonant. However, reading this sfltra with VII. 2. 89. we find th^t the scope of the present sCitra is before consonant beginning affixes.
+The substitute case-endings are given in VII. i. 2; &c. Thus
+STWrf*!', *1^ » Why do we say ‘when it is not a substitute’ ? Observe g*mand STWI (VII. I 31). The anuvritti of need not be read into this sOtra from the preceding, for if that were so, the mention of STilfTO would become redundant, because as a matter of fact no substitute case-ending begins with a consonant. However, reading this sfltra with VII. 2. 89. we find th^t the scope of the present sCitra is before consonant beginning affixes.
 
 ^ II II II ^ II
 
@@ -29103,7 +29331,8 @@ substituted for g'*! and ;i for 3T^q[ ||
 
 As *rr^ , ?W> II The compounds also take this
 
-substitution according to the sense : as btt^ grr ^ l*^ JiJT=®rRrJTr^* inft 3 Tf?T^c*fTr^?^ =»
+substitution according to the sense : as btt^ grr ^ l*^
+JiJT=®rRrJTr^* inft 3 Tf?T^c*fTr^?^ =»
 
 8TRmp?ir?, «TfcnmH: i)
 
@@ -29372,7 +29601,8 @@ it: II lo^ II II it: II
 
 I fW ^ ^ ^T^TOSTTf^iifr I
 
-108 . H 18 substituted for the final K of Nominative Sin^oilar.
+108 . H 18 substituted for the final K of
+Nominative Sin^oilar.
 
 BK. VII. CH. II. §.113]
 
@@ -29489,7 +29719,8 @@ II U'S II II II
 II mRr qTfftirqr«ipntrw:?tn% 11
 
 117. The Vyiddhi is substituted for the first vowd
-of the stem, when a Taddhita-affix having an indicatory si; or Iff follows.
+of the stem, when a Taddhita-affix having an indicatory si; or
+Iff follows.
 
 As from fTfr + ?TO, so also qroff: 11 fftfir: (vfi+vO< SiRT’
 
@@ -29636,7 +29867,8 @@ ffq: II Rrii|>,vMW q«Kt 5 qtwii^iHi?<q; on% Ifipf Jimiit
 
 »wrtr II
 
-5, ^ is placed before the of smlvi, instead of Vfiddhi, when the word stands alone, and is not a niemlicr of a compound, and is followed by a Taddhita affix with the
+5, ^ is placed before the of smlvi, instead of
+Vfiddhi, when the word stands alone, and is not a niemlicr of a compound, and is followed by a Taddhita affix with the
 indicatory g, nj; or q? ||
 
 As ( = Miiii»i|«| PiqrC:)- Why do we say ‘when it is alniic'f
@@ -30051,7 +30283,8 @@ II <13^ gsr ii
 
 . the Vriddhi of tlie first vowel of riidra,
 
-^en It stands as the second member of a Dvanda eompound, not take place before ti Taddbita tiffix having- an indica-W or ^ II
+^en It stands as the second member of a Dvanda eompound, not take place before ti Taddbita tiffix having- an indica-
+W or ^ II
 
 As ^1 ^ -
 
@@ -30099,7 +30332,8 @@ nw- 11
 24. Before a Taddhita affix having an indicatory
 w, m or % the Vriddhi is snlistituted for the first vowels ()!' iioth incnihcrs of the compound, wliich is tlic name of a city
 
-of the Eastern IVople, and whiidi ends in the word «nT II As Hr9Bt«p: ( = SW’ntt ^l-’fRint: II Why do we say ‘of H'c tern people’ ? Observe »trrf«te, from »upt»T<. the city of the Northe rn
+of the Eastern IVople, and whiidi ends in the word «nT II
+As Hr9Bt«p: ( = SW’ntt ^l-’fRint: II Why do we say ‘of H'c tern people’ ? Observe »trrf«te, from »upt»T<. the city of the Northe rn
 
 ii il ’if fH ii
 
@@ -30327,7 +30561,8 @@ wrqt, armnt, ipr, ’’ft 11
 
 fra: II q't RfTTHJfWiRf f I »Tf% ^ Sfft fr Sf^ |«lJ|'UijfHiti'»>KMHt n
 
-36 . The augment 5 ^ (^) is added to the roots vf, Rt) *#, ff, qg?, wnx, and to a root ending in long ary, when the affix fay (the Causative) follows.
+36 . The augment 5 ^ (^) is added to the roots vf,
+Rt) *#, ff, qg?, wnx, and to a root ending in long ary, when the affix fay (the Causative) follows.
 
 As n The anuvritti of
 
@@ -30347,7 +30582,8 @@ have Aorist II
 
 3^11
 
-II qi OT ?rr ft «jr> TT f^>qr«jfRf g»Ti*i$T »?^i% "It qw ii II II qr* II ^ II
+II qi OT ?rr ft «jr> TT f^>qr«jfRf g»Ti*i$T »?^i% "It qw ii
+II II qr* II ^ II
 
 37. Theaiigfneiit^«(^)is addod totlic verbal stems
 qrr, ar, Ifr, «r and qr before tlie affix 1 % (Causative).
@@ -30416,7 +30652,8 @@ nployed in the sOti a, indicates that 53; is added then only.whentheroot has the
 
 uises fear and not the agent of the verb. The f is vriddhied and »Tin subsluted.
 
-qr: II ii q^rfiT ii spKrq;, q: n II wrq inRiwjrni Sir ttit ii
+qr: II ii q^rfiT ii spKrq;, q: n
+II wrq inRiwjrni Sir ttit ii
 
 41. For the final of the stem is substituted
 
@@ -30671,7 +30908,8 @@ substituted f )V Wfr H
 II II II II
 
 48. According to the opinion of Northern Gram-
-marians, ^ is not sulistituted for an «r obtained from the shortening of the Feminine air (VII. 4. 13), when to the feminine in long there is no equivalent masculine, even when the Negative particle precedes.
+marians, ^ is not sulistituted for an «r obtained from the shortening of the Feminine air (VII. 4. 13), when to the feminine in long there is no equivalent masculine, even when the
+Negative particle precedes.
 
 As tsTW or or smjSKT, or >'
 
@@ -30753,7 +30991,8 @@ fftr; II nyfit ftfir THT: II
 52. For the final ^or IT of a root, there is subs-
 tituted a corresponding guttural, before an affix having an indicatory a , and before II
 
-As <inir, nttn:, ?r«T: with and ^rrymi , and WWLwithoanii Compare VII. 3. 59.
+As <inir, nttn:, ?r«T: with and ^rrymi , and WWLwithoanii
+Compare VII. 3. 59.
 
 ^ 11 II II fwf , an^fsrni, n
 
@@ -30844,7 +31083,8 @@ II X'S II II fnr, Ir:, H
 II OT>t wft '■r siqfw ii
 
 67. A guttural is substituted for thea^in
-a reduplication before the Desiderative affix m, and in th Perfect.
+a reduplication before the Desiderative affix m, and in th
+Perfect.
 
 As ftufhrfit, ftnw il Why in the Desiderative and Perfect on!
 Observe JtTftim n Tliough the root 5^ also assumes the form by voc , lisation (VI. I. i6. t^) yet that is not to be taken here. That will fo”
@@ -30977,7 +31217,8 @@ oH?[, the remains unaltered, as H
 ffTf- II H H^fll II
 
 67. Thu guttural is not substituti'd for the filial
-of before when it does not mean 'a wuid oi speech Ab m'Kium, ^r«*wnf, but ’iR?rni? "
+of before when it does not mean 'a wuid oi speech
+Ab m'Kium, ^r«*wnf, but ’iR?rni? "
 
 «< fij mC< iiTr y fr 11 11 ii «^i^>
 
@@ -31005,7 +31246,8 @@ UK. VII. Ch. Ill §• 7?. 1
 
 ' eatable h
 
-The word is derived from with in the sense of ‘ able As ' eatable rice Hmr ‘ eatable barley-gruel here means
+The word is derived from with in the sense of ‘ able As
+' eatable rice Hmr ‘ eatable barley-gruel here means
 
 anything which is fit for being eaten. When not having this sense, we have ififnr:
 
@@ -31022,7 +31264,8 @@ ilso n The form however, may also be deduced even
 
 ,vhen the final of fT is elided, for then by the 8TT? augment (III. 4. g^) we get :his form. The word m is therefore employed in the sutra only for the sake •)f distinctness, for the sQtra without ^ would have also given the above 'orms, as we have shown. Or the is used to remove the doubt which one Tiay entertain to this elifect “ is the form uhich may be deduced by the general rule, since ^ is taught, this form will be excluded altogether and A'ill never appear
 
-The form is thus evolved We add to the root v^; then the f Dffiris elided (III. 4. 97). 11 Others say, the ^ is
+The form is thus evolved We add to the root v^; then the f
+Dffiris elided (III. 4. 97). 11 Others say, the ^ is
 
 the form of the root with the ^ affix. is from the root ^ 11
 
@@ -31115,7 +31358,8 @@ II tsc II ^ II II
 76. The long Is substituted in int, before a
 Iflx, in the Parasraaipada.
 
-As wtHfir, *pmi. II VVhy in the Parasmaipada ? Observe II How do you explain the lengthening in and (Imperative id Per. Sg.) ? For when r is elided by ( VI. 4. 105) then by I. i. 63, the affix ;ing dropped by a ^-elision, it would produce no effect and so there ought to ave been no lengthening ? This is no valid objection. The prohibition of 1. i, 3, applies to the sTf stem after w hich the affix is elided. Here tc^is not a stem r anga with regard to but it is a s/cm with regard to as 3 r + ft ^ herefore, though ft is elided, the lengthening will take place by I. 1. 62. iiara a<r>f«i) n
+As wtHfir, *pmi. II VVhy in the Parasmaipada ? Observe
+II How do you explain the lengthening in and (Imperative id Per. Sg.) ? For when r is elided by ( VI. 4. 105) then by I. i. 63, the affix ;ing dropped by a ^-elision, it would produce no effect and so there ought to ave been no lengthening ? This is no valid objection. The prohibition of 1. i, 3, applies to the sTf stem after w hich the affix is elided. Here tc^is not a stem r anga with regard to but it is a s/cm with regard to as 3 r + ft ^ herefore, though ft is elided, the lengthening will take place by I. 1. 62. iiara a<r>f«i) n
 
 m 11 'S'J II II 1%, nm, , w, ii
 
@@ -31196,7 +31440,8 @@ As upRfstT ?rTn% Rig. X. to 5. The ;t becomes or (tiftot^ according
 
 0 Kft^ika) by VI 1 1 . 4. 1 5. Why in the Veda ? Observe !J iftnn^ tl
 
-II sjR II tnrn^ II m^b iFb ii (ft: II f%f«m ?rir wtr f^mr tnnt ’m 11
+II sjR II tnrn^ II m^b iFb ii
+(ft: II f%f«m ?rir wtr f^mr tnnt ’m 11
 
 82. For f in fk^. there i.s substituted a guna before
 
@@ -31526,7 +31771,8 @@ sonant, optionally gets ^ augment, tifter the roots 3,
 5 ni: and II
 
 The root g (AdAdi 25) means ‘to increase’, 5 (.AdAdi 24) ‘to .make t sound ’, ^ ( AdAdi 34) ‘ to praise ’, ^r^ ‘ to be satisfied ’, and srg ‘ to go .
-According to KAiikA g is a Sautra dhAtu. Thus or 3wlr, TT^ or I^, or ^rr^-^ or injtm. »T‘wfir of
+According to KAiikA g is a Sautra dhAtu. Thus or 3wlr, TT^ or
+I^, or ^rr^-^ or injtm. »T‘wfir of
 
 :an then be followed by a consonant beginning sArvadhatuka affix, when they ose their Present character ( vikarana ) as a Vedic anomaly ( bahulam -hhandasi).
 
@@ -31646,7 +31892,8 @@ Shortening. [Bk. VII. Cm. III. § loj
 102. Before a case-ending beginning with v orv{
 (lit a consonant oftr^Pratyahara), the final of a Nominal-. stem is also lengthened.
 
-The whole of the phrase wit ^ *1^ understood here. Thus 'swr^nnill But where tlie stem ends in f, and
+The whole of the phrase wit ^ *1^ understood here. Thus
+'swr^nnill But where tlie stem ends in f, and
 
 where the affix does not begin wit h a c onsonant.
 
@@ -31818,7 +32065,8 @@ BK, VII. Ch. hi. §. ri6]
 sinii»nn5 h Wr n q?rr^ ii arr?, srar*., ii
 
 112. The augment an^ie added to the case-end-
-ings of the Dat. Abl. and Gen. Sg. after the stem called Nadt [ I. 4. 3. &c. ).
+ings of the Dat. Abl. and Gen. Sg. after the stem called Nadt
+[ I. 4. 3. &c. ).
 
 As 2<n^, flwtSti ■na^s^T:, n
 
@@ -31857,7 +32105,8 @@ iqni, N
 F'q' II ftjNr yfRT f qqqw ft'w w ii uiHt ii
 
 115. After and the Dat. Abl. and
-^en. Sg. may optionally get the augment before which ‘^6 vj is shortened.
+^en. Sg. may optionally get the augment before which
+‘^6 vj is shortened.
 
 • As or or or fiDiftniw:, {rlf^WT:
 
@@ -31935,7 +32184,8 @@ air sfe wro N \Ro « II W-, JfT, 3l %?Tra[ II
 II iimrtr »T^(?r «Tftww: ii
 
 120. iiT is substituted for the ending srr of the Ins-
-triiniental singular, after the Ghi stems, when tliey are not Feminine.
+triiniental singular, after the Ghi stems, when tliey are not
+Feminine.
 
 As arpsRT, ^T 5 *n, Tpw U Why’ do we not say arrSFt 5 tr 51% ‘sn is substituted for btT in the Masculine’ ? Ans. In order to form the neuter Instrumentals also, as wjoiT, ugHf II Obj. These can be formed by the augment 5^ under rule VII. l. 73 . and. not by the sjr of this sQtra. Ans, But srj^rr will not be so formed as II Because f substituted for of
 
@@ -32067,7 +32317,8 @@ SHOrt i|[ Substitute.
 
 As 7 r + P»f + »T!l='Tr^ + f + »Tq[(VFI. 3. 37 ) = 'na + 3 T)l( VI. 4. 5, ) = ™ + ^,( VII. 4 - 8 I. I. 59 ) = ( VII. 4. 4 ). Thus srfhnii,
 
-When the penultimates is elided, there remain.s t which annot be reduplicated as having no vowel, but the elided s is considered as thinivat and thus -rr is reduplicated. Siltra VII. 4. 80 establishes by impliation the principle that the substitutes caused by fSt are sthinivat. Thus = in reduplicating, this s will not be reduplicated, but g, as Tr**? t)y sth^invad-bhava.
+When the penultimates is elided, there remain.s t which annot be reduplicated as having no vowel, but the elided s is considered as thinivat and thus -rr is reduplicated. Siltra VII. 4. 80 establishes by impliation the principle that the substitutes caused by fSt are sthinivat. Thus = in reduplicating, this s will not be reduplicated, but g, as
+Tr**? t)y sth^invad-bhava.
 
 II II
 
@@ -32096,7 +32347,8 @@ II « II q?[Ti^ II 7;, II
 fftf. 11 iJr ^ wa n
 
 7. Short ^ is optionally substituted for the penul-
-timate ^ and ac of a Causative stem, in the reduplicated Aorist.
+timate ^ and ac of a Causative stem, in the reduplicated
+Aorist.
 
 This debars the fT (VII. 3. loi), »IT,(V 1 I. 3. 86), and str,(VH. 2. 114)
 substitutes. Thus (VI I. i. lot) or wrPrftcaH from |rn (Chur 1 1 1)
@@ -32177,7 +32429,8 @@ roots ending in long
 
 As stRwb^:, 9 TR^: from smt, STTrg:, *n^: from m, and f»t
 
-1^ 'N’qR;, PI IPTT5:, R from W and ^ ii not having a light vowel in the penultimate, would not have received guna by VII. 3. 86, this shtra ordains it; roots in long nf never received guna, but ft substitution; this ordains guna. The Vfiddhi of VII. 2. 1 1 5 supersedes this rule, within its own jurisdiction, a prior superseding the posterior; as Tsmit, pr ■jpm 11 5T!^ wr II II ’ITIH II 5T, T, SIR, 1^;, R, II 5 PI V'5 I 7 fOTWRJfrm PSR TRt ^ II
+1^ 'N’qR;, PI IPTT5:, R from W and ^ ii not having a light vowel in the penultimate, would not have received guna by VII. 3. 86, this shtra ordains it; roots in long nf never received guna, but ft substitution; this ordains guna. The Vfiddhi of VII. 2. 1 1 5 supersedes this rule, within its own jurisdiction, a prior superseding the posterior; as Tsmit, pr ■jpm 11 5T!^ wr II II ’ITIH II 5T, T, SIR, 1^;, R, II
+5 PI V'5 I 7 fOTWRJfrm PSR TRt ^ II
 
 12 . In tq, ‘to injure’ (IX. 18j t ‘totear’(IX.23)and u to protect’ (IX. 19) the vowel may o])tionally he shortened in the Perfect.
 
@@ -32448,7 +32701,8 @@ Guna
 
 [Bk. VII.Ch. IV. §30.
 
-the vowel is preceded by a conjunct consonant, when the Passive character or the Benedictive augment follows.
+the vowel is preceded by a conjunct consonant, when the
+Passive character or the Benedictive augment follows.
 
 The words and are understood here. Not so the word
 
@@ -32471,7 +32725,8 @@ II H »»T: ii
 
 «no II afl' iltHrn 'htw: ii
 
-30 . Guna is substituted for the final 95 of the root (3^) and in those roots, ending in short 95, in which the vowel is preceded by a conjunct consonant, when the Intensive character follows.
+30 . Guna is substituted for the final 95 of the root (3^) and in those roots, ending in short 95, in which the vowel is preceded by a conjunct consonant, when the
+Intensive character follows.
 
 As »TO^, ^rtf^iiw, vrwww, 11 The root m takes nif according to
 
@@ -32491,7 +32746,8 @@ Long f ii
 
 1467
 
-Why do we say when meaning ‘to kill’? ObsetvesR^^ where it [leans to clo,
+Why do we say when meaning ‘to kill’? ObsetvesR^^ where it
+[leans to clo,
 
 i sTTsirr: lU? II II i, m, v^t:, li
 
@@ -32522,7 +32778,8 @@ As SptfJlft, »irr?raRr il This is an exception to VII.
 
 . 23. The .separating of this aphorism from the preceding, is for the sake f the subsequent aphorism.
 
-q^qrqRTfq’iRrqr ig^jrmr^nrts ll 11 q?Tfq 11 I’inir:, fqqmr, 11
+q^qrqRTfq’iRrqr ig^jrmr^nrts ll 11 q?Tfq 11
+I’inir:, fqqmr, 11
 
 iTtI! II sT^pira wq 5Rwr Rrirar »t^ f?rfrsv% 11
 
@@ -32640,7 +32897,8 @@ Kdrika-.—'^m nft qR fft^Tn ^ I
 
 hurra ftrarara •rw: trftRjra: 11
 
-41 . Sliort is optionally substituted for the final of [FT (^) and ^ (^), before an affix beginning with rj; and
+41 . Sliort is optionally substituted for the final of
+[FT (^) and ^ (^), before an affix beginning with rj; and
 laving an indicatory ^ ||
 
 As ftftft or R?rrrr«t, ftr%JT^ or ft^tPRR ; srPibr, mR^TR or stt-OTrt, tn^ssrnnT^ ll The ^ ahvays takes the % when it means a vow : as T?I’n:«^RRWr: II The rule of this sOtra thus becomes a vyavasthita vibh^lhl Other examples of such vyavasthita vibhAsh^ are to be found in VIII. . 56, where ^ttcT ?ind ^rrur past participles are formed with rT or or, but frr?T is uly employed in names as^^r^r: &c, and never while in denoting action 'oth forms are valid: similarly by VIII. 2. 21, and n?: are both formed, lit in? is used when ‘neck’ is meant, and in: < 7 /ofie when ‘poison’ is ndicated ; optionally both when an action is meant. Similarly by III. i. 143, Tf and iTf are formed, but iTTf: is Ofi/y used wdien ‘ a crocodile’ is meant, and is employed when a ‘planet’ is indicated. Similarly the addition f the Present Participle affix ^ and under III. 2. 126, is debarred I’cn ift is added, as fft <Rnft, >FRR il In all the above examples,
@@ -32790,7 +33048,9 @@ before an Ardluulliatuka affix beoinnino with ||
 
 As 'Tfwnt, , nrofil, fsrawm II Wh)' do we say ‘ when ending
 
-in 0 ’ ? Observe 11 VVhy do we say ‘ beginning with ’ ? Observe rjig, II Why an ardhadhfttuka? Observe WW, ’JW. from snn ‘to sit' and^R ‘to cover’; both AclAdi roots.
+in 0 ’ ? Observe 11 VVhy do we say ‘ beginning with ’ ? Observe rjig,
+II Why an ardhadhfttuka? Observe WW, ’JW. from snn ‘to sit' and^R
+‘to cover’; both AclAdi roots.
 
 II h® II 11 c5tq: II
 
@@ -32959,7 +33219,8 @@ As jItfwsrW, glw, a^%, "
 Vdri: — The shortenin^j takes place before affixes other than (HI.
 1. 134). Before sr^, the roots and are reduplicated, and the
 
-augment added to the reduplicate. See VI. i. 12 VArt. This augment when added to the reduplicate, is not to be shortened by this rule: and because this is not to be shortened, also indicates that the consonants of the reduplicate otheV than the first are also not dropped : as W, H
+augment added to the reduplicate. See VI. i. 12 VArt. This augment when added to the reduplicate, is not to be shortened by this rule: and because this is not to be shortened, also indicates that the consonants of the reduplicate otheV than the first are also not dropped : as
+W, H
 
 g 5 iTf^: $Tq; ll So II II $iq: II
 
@@ -33203,7 +33464,8 @@ Thi.s debars the single substitute of the form of the subsequent c dained by V' 
 
 31%! II fr«T^r ^T^fir 11
 
-71 . After siifli a leiij^tlieiied stt of the rediipHoate there is added tlie augment 3? (3) to the short 3T of tlie roo M’liieh ends in a double con.sonant.
+71 . After siifli a leiij^tlieiied stt of the rediipHoate there is added tlie augment 3? (3) to the short 3T of tlie roo
+M’liieh ends in a double con.sonant.
 
 .As from »T»^-»n »rs^."’»Tr3»TS^, nhich with the affixes of the Pe, feet gives us, *tnnF»T, STPfjrab snnfg: H From »Tsit— urntriT, wpn^i^:, simsg Why do we say ‘ containing two consonants ’ ? Observe WR, ii
 
@@ -33351,7 +33613,8 @@ to « otherwise there would be no * in the reduplicate to be operated upoi by th
 
 Observe qrmtr, the Desiderative of which will be Tnfanffit II ^ ^
 
-followed by a labial, semi-vowel or 4, ’ ? Observe m Padamanjari it is an gW Rom the sautra root 3 11 . i,
+followed by a labial, semi-vowel or 4, ’ ? Observe m
+Padamanjari it is an gW Rom the sautra root 3 11 . i,
 
 we’say 'when these consonants arc followed by an «?’?
 
@@ -33740,7 +34003,8 @@ The Indian Union, (Allahabad), 26th November, 1891.— • * * l lic ori-• .1 
 
 Dublic who have a taste for Sanskrit cannot be too thankful to Babu reading P ofifering them so easy an access to the intricate regions
 
-d over by that Master Grammarian. * * * We recommend this book English-knowing lovers of theSanskrit Language.
+d over by that Master Grammarian. * * * We recommend this book
+English-knowing lovers of theSanskrit Language.
 
 The Tribune,(Lahore), 9th December, * * The translator
 
@@ -33776,7 +34040,8 @@ The Mandalay Herald, list December, . leaned Pandit
 
 I'eaders of classic language of India are much in e t philology of the
 
-for his translation of tliis scientific woi% on the grami « P Sanskrit language.
+for his translation of tliis scientific woi% on the grami « P
+Sanskrit language.
 
 The Arya Datfan, ( Shahjahanpur, ) ^^^aiseworthy. " We
 
@@ -33981,7 +34246,8 @@ fw: II ^ fli "
 
 What words express 'always'? The finite verbs, and the Indeclinable Ofds, formed by kpt affixes. What ‘always’ is meant here ? w wor ni ya sre means ‘again and again’, and this idea of ‘repetition is t le qua ' ^ °
 
-■“«. Th,t„,io„ »hich the .gent doe. principally, wi.ho.t So that nitya refers to an action (See 1 1 1 . 4 - 22 ). continually’. ‘he talks incessantly’. ijPH gwt SUfn or
+■“«. Th,t„,io„ »hich the .gent doe. principally, wi.ho.t
+So that nitya refers to an action (See 1 1 1 . 4 - 22 ). continually’. ‘he talks incessantly’. ijPH gwt SUfn or
 
 1494
 
@@ -34619,7 +34885,8 @@ i.e. verbs denotinjj ‘to know’, means perception obtained through sigi
 
 i.e. physi cal ‘seeing’ opposed to metaphorical “seeing” = “knowing”. T1 substitutions of ^ and ^ &c. for and STWf do not take place when the; pronouns are employed in connection with verb) denoting ‘seeing’ (metaphor cally) but not ‘looking’ ( physically ).
 
-Thus «rt»ren w ?T<i»trr»TtT:, wr >rT Fir ITTHT »nil 5 '!’^ FT«fl^^tnT!T:. STTWTT mHt »rf II
+Thus «rt»ren w ?T<i»trr»TtT:, wr >rT Fir
+ITTHT »nil 5 '!’^ FT«fl^^tnT!T:. STTWTT mHt »rf II
 
 Why do we .say when not meaning ‘ to look ’ ? Observe BIW^T TFilfi
 
@@ -34656,7 +34923,8 @@ Why do wc say “after a Nominative ? Observe
 
 Fsrg II j wiifi
 
-y^i (; — The option herein taught is restricted to g®fT an M in anv4dcsa. But when there is anvidc^a, then llw ‘•a '
+y^i (; — The option herein taught is restricted to g®fT an
+M in anv4dcsa. But when there is anvidc^a, then llw ‘•a '
 
 Pronouns.
 
@@ -34708,7 +34976,8 @@ Accent.
 
 [Bk. VIII. Ca I. §3^
 
-Why do we say ‘ after a finite verb ^ ? Observe *trir*l II Why do we say “ Gotra and the rest"? Observe II Here
+Why do we say ‘ after a finite verb ^ ? Observe *trir*l II
+Why do we say “ Gotra and the rest"? Observe II Here
 
 is an ^adverb.
 
@@ -34942,7 +35211,8 @@ Why do we say ‘immediately'? Observe still ^1^- ^ II Here the verbs retain the
 
 ff^r: II ^ *rii^
 
-38 . A finite verb loses its iieeeiit wlieii it deiioto ‘praise’ and is joined iininediately with nnd ?niT tlirouj' the intervention of an npasarga or verbal-preposition.
+38 . A finite verb loses its iieeeiit wlieii it deiioto
+‘praise’ and is joined iininediately with nnd ?niT tlirouj' the intervention of an npasarga or verbal-preposition.
 
 The last sfitra taught that the verb loses its accent when imnirdute preceded by Jtnn and tfiff 11 This qualifies the word immediately and teach that the intervention of a Trepc.sition does not deb.ir immodiatcncss, Th
 
@@ -35039,7 +35309,8 @@ Accent.
 
 [Bk. VIII. Ch. 1. 1
 
-Why do we say when 'asking for’ permission ’ ? Observe ^ HI arirf? HT; ‘ Devadatta hast thou made the mat? Well, I am maki„j it’. Here ^3 has the force of an answering particle, and not used in askinc permi.ssiou and hence the verb lo.ses its accent.
+Why do we say when 'asking for’ permission ’ ? Observe ^
+HI arirf? HT; ‘ Devadatta hast thou made the mat? Well, I am maki„j it’. Here ^3 has the force of an answering particle, and not used in askinc permi.ssiou and hence the verb lo.ses its accent.
 
 II
 
@@ -35133,7 +35404,8 @@ ere also rth'* employment of the First Person ceases
 
 y this restrictive rule. Thus M hstu artf^ ii
 
-according to Kasika, according 1 M •far ffjT ?TrifrTrfR»rfTS»iI ll But according to Mahibhashya, the
+according to Kasika, according
+1 M •far ffjT ?TrifrTrfR»rfTS»iI ll But according to Mahibhashya, the
 
 lanir^'f accent. The
 
@@ -35176,7 +35448,8 @@ word means any form of with its case-affixes, as well as the forms
 
 when it takes the affixes and T?t»l II Thus wfw?; 13 ^- nri? sT^i%, infill "
 
-Why do.wc say ‘followed by f^H'? Observe wr II The word st15 ''
+Why do.wc say ‘followed by f^H'? Observe wr II
+The word st15 ''
 
 loses its accent here : —
 
@@ -35234,7 +35507,8 @@ sf sjr 35 r^ II •
 wc?m?«ni ^ ^rRr 11
 
 51. The First Futuro rctfiins its ficcGnt in coiincc-
-tion with the Imperative of a verb denoting ‘motion’ (‘to go, ‘to come’ to start’ &c), but only in that case, when the subject and object of both the verbs are not wholly different one from another.
+tion with the Imperative of a verb denoting ‘motion’ (‘to go,
+‘to come’ to start’ &c), but only in that case, when the subject and object of both the verbs are not wholly different one from another.
 
 Those verbs which have similar meaning with the word npT 'motion’ are called ll The Imperative of the «t?iv verbal roots, is called •t?t«t-5!r:ii [ n connection with such an Imperative of verbs of ‘motion’, the First Futuie joes not become anuditta, if the k^raka is not all different. The sense is, vith whatever case-relation (k^raka), whether the Subject or Object, the [mperative is employed, with the same k^raka, the First Future must be employed. In connection with the fiinte verb here, the word 3FR^ denotes the subject and Object only, and not any other kAraka, such as Instrument, &c.
 
@@ -35254,7 +35528,8 @@ Why do we say ‘After the Imperative’? Observe urt,
 
 II Here the Potential mood is used.
 
-Why do we say the ‘First Future’ ? Obseve II Here the Present Tense is used.
+Why do we say the ‘First Future’ ? Obseve
+II Here the Present Tense is used.
 
 Why do we say ‘if the kAraka is not w/ioll)^ different’ ? Observe
 
@@ -35698,7 +35973,8 @@ used in the siltra and thus is valid. There is no adhikAra of samclsa here, that
 II II H II
 
 68. (After such words denotinj,^ praise) the finite
-verb (which is praised) becomes auiblatta, even along with the Gati, if any, that may precede it.
+verb (which is praised) becomes auiblatta, even along with the
+Gati, if any, that may precede it.
 
 Whether a finite verb is compounded with a gati or stands single, both the compound and the simple verb lose their accent, when it is qualified by the adverbs &c. Thus ^ ^ il By VI 1 1 , i. 28, the finite
 
@@ -35762,7 +36038,8 @@ The elisi(Jn of q is intended only in the case of non-verbs, because it is so sa
 
 II
 
-II vs* II II n%:, Heft ll II sgqmf 11
+II vs* II II n%:, Heft ll
+II sgqmf 11
 
 70. A Gati becomes unaccented, when followed
 ^ another Gati.
@@ -35791,7 +36068,8 @@ f r*T: II II *rRR 3 ?nfl 11
 71. A Gati becomes aniuldtta, \yheu followed Ijy
 an accented finite verb.
 
-The word irfir'* is understood here. Thus sr q'Wf, m n^ufrT II Why have we used the w'ord finy in the sfllra? In order to restrici the scope of the word ; so that a Gati would not become accciitlesi
+The word irfir'* is understood here. Thus sr q'Wf, m n^ufrT II
+Why have we used the w'ord finy in the sfllra? In order to restrici the scope of the word ; so that a Gati would not become accciitlesi
 
 before every udAtta 'ivoui, but only before udAtta veils. Thus srr does noi become anudAtta before in «n it be said that the
 
@@ -36167,7 +36445,8 @@ Some hold that need not be read in the sfitra. They argue in th ^vay:— There i
 
 taught in a rule, the application of which is occasioned by the combinatio of two things, does not become the cause of the destruction of that combi nation Now the elision of of fq*^ took place because of the case ^ this elision cannot be* the cause of adding 5^11 Or the 5?* being a ation would be asiddha with regard to the antaranga elision of qll opinion is, however, not sound. The employment of pr in this sfitra indicate that the two maxims above referred to, are not of universal application they are anitya.
 
-Why do we .say before a Kft- affix? Observe Here is added by VI. i. 73.
+Why do we .say before a Kft- affix? Observe
+Here is added by VI. i. 73.
 
 The elision of^taught by VIII. 2. 7 &c wouM be asiddk^
 
@@ -36232,7 +36511,8 @@ P'^ce. Or the ' ’ f T'"" " added, are to
 
 ^ ‘ ^ added : and there is no lenghening.
 
-ddha, Whair ^ antaranga, should be considered I. sra 2 wi»^ n<^cessity of this vartika? In order to regulate the
+ddha, Whair ^ antaranga, should be considered
+I. sra 2 wi»^ n<^cessity of this vartika? In order to regulate the
 > 3.-*nT^ substitutions of ir, ^ and sh; 4 . the accent of
 
 Asiddiia rule.
@@ -36345,7 +36625,8 @@ Similarly formed by gr;^ (IV. 4. 7) which affix [
 
 added, because it is considered a word of t2i'0 syllables, the elision of ffj beiiK considered as valid for the purposes of IV. 4. 7.
 
-Similarly may he considered to have been formed by eliding th Ji; as 11 In this view of its formation, the augment f? is nol
+Similarly may he considered to have been formed by eliding th
+Ji; as 11 In this view of its formation, the augment f? is nol
 
 added, because the lopa of ^ is consiilered as valid and siddha for the pur poses of augment. In the opinion of Patanjali, the words may wcl'
 
@@ -36371,7 +36652,8 @@ we find it written? Because had it been a root beginning with ^ originally^ coul
 
 is thus evolved. Thus adding H
 
-we form a Derivative root in in the .sense of Add again to this Derivative root the will be elided,
+we form a Derivative root in in the .sense of
+Add again to this Derivative root the will be elided,
 
 have tfien ^ ( which represents is elided because it is at the
 
@@ -36463,7 +36745,8 @@ dltta vowel, when the latter follows after such a semi- vowel, which has replace
 
 An unaccented vowel becomes svarita, when it comes after a inr (senib vowel), which itself has come in the room of a vowel which was acute or svarita once.
 
-Let us first take the vowel following an iidAtta yan. Thus II The word fs acutely accented on the final, because the longf (#K) replaces ^ of (VI. l. i6i). The semi-vowel q is substituted in the room of this acute Vl anud^tta and 3 ?^ become svarita after such a ^ii Now to take an example of a svarita-yan. The words and are finally acute by kfit-accent (VI. 2. 139). The Locative singular of these words are and by VI. 4. 83. This \ is a semi-
+Let us first take the vowel following an iidAtta yan. Thus
+II The word fs acutely accented on the final, because the longf (#K) replaces ^ of (VI. l. i6i). The semi-vowel q is substituted in the room of this acute Vl anud^tta and 3 ?^ become svarita after such a ^ii Now to take an example of a svarita-yan. The words and are finally acute by kfit-accent (VI. 2. 139). The Locative singular of these words are and by VI. 4. 83. This \ is a semi-
 
 vowel which comes in the room of the acute therefore, it is udAtta-yan.
 Aftor this ud&tta-yan, the anudAtta f of the Locative becomes svarita by the first part of this sCttra. Now when 4 - ainfiT and + are com-
@@ -36520,7 +36803,8 @@ Why do we say “of ud^tta and svarita”? Observe + 3 Tn^= Win, •0 also 11 He
 
 II These words are first acute owing to accent (IV. i. 73).
 
-Why do we say “ an unaccented vowel becomes svarita” ? Observe II The word is acutely accented on the first by accent.
+Why do we say “ an unaccented vowel becomes svarita” ? Observe
+II The word is acutely accented on the first by accent.
 
 1. 193).
 
@@ -36595,7 +36879,8 @@ II So also where there is i. e. the substitution of a
 
 semi-vowel in the room of an udAtta or svarita vowel, as 11 The above rules about svarita are thus summarised in the PrAtisAkhyas :
 
-But where a long { is substituted as a single substitute for f-ff (one of the f’s being long), there it must always be acute. As (Rig. I. 190. 4). The words are compounded into ft^RftiiThe
+But where a long { is substituted as a single substitute for f-ff (one of the f’s being long), there it must always be acute. As
+(Rig. I. 190. 4). The words are compounded into ft^RftiiThe
 
 word flft" Locative singular is finally acute by VI. i. 171. is from the DivAdi root and has lost its accent by VIII. i. 28.
 
@@ -36610,7 +36895,8 @@ The word ‘of a Pada’ is understood in this sQtra. Thus cnur, mm, H The Nomin
 
 tion of Pada, before these affixes, by I. 4 17.
 
-Why do we say ‘of a PrAtipadika or Nominal stem’? Observe Here Mmi is a verb, the 3rd Per. Sg. Imperfect ( w) of the root fq[ll
+Why do we say ‘of a PrAtipadika or Nominal stem’? Observe
+Here Mmi is a verb, the 3rd Per. Sg. Imperfect ( w) of the root fq[ll
 
 i Why do we say ‘ at the end’? If the word had not been used iJithe sfttra, then the sQtra would have stood thus ; and as
 
@@ -36735,7 +37021,8 @@ As ma:, «iisrh fag^ar^ a!=traa> , rat a^fara,?TO
 
 II
 
-4ifnTTO II \\ II II n II i?ra»n^ »iafit 11
+4ifnTTO II \\ II II n
+II i?ra»n^ »iafit 11
 
 11. The ^is substituted for *l ofJTti:, when the
 
@@ -36793,7 +37080,8 @@ sense of “ a sea
 
 It is derived from 44^ ‘ water’ with the affix 4n il 4^^ is the name of t'l Rishi, because he controlled the rains, it rained at his command. It also means ocean or that in which water is held, like &c. The affix is added by III. 3 93, and ;Tf^ changed to ^ by VI. 3. 58, and thus we have II Why do we say “ when meaning a sea"? Observe having water’. Here the main idea is not that of “holding or containing", but simply the general fact of possessing water: a human being may also possess water in the same way.
 
-II II q?rTl^ II ?T3T^, II II Ppn9i%, ii
+II II q?rTl^ II ?T3T^, II
+II Ppn9i%, ii
 
 14. Also
 government.
@@ -36889,7 +37177,8 @@ The word fiTI is derived from the root by vocalisation, as it has been enumerate
 
 Vdri .-—The words imor, ^ &c, are also from ^ 11 Or by the Unadi diversity, the 15, change does not take place.
 
-Optionally so of fp? &c. As, or nr-, or fpi, or C3i ®C9Ci or srgn:, »B>I. or stbi, or 11
+Optionally so of fp? &c. As, or nr-, or fpi, or
+C3i ®C9Ci or srgn:, »B>I. or stbi, or 11
 
 F’i/'f.-— Optionally so in the Vedas, or when names, of &c, as
 
@@ -36955,7 +37244,8 @@ II amir «rniii <TPn ^i »nfif n
 21. The of gi'l >*» optioufilly changed to ^ be-
 fore an affix beginning with a vowel.
 
-As frffntfif or fsffn^, fiwrnu or RHapfR. R»IR^: or mUH'*: II This is a vyavasthita-vibh.'lsh.'t, the optional forms have [rarticulai meanings. Thus m- meaning ‘neck’ is always with fj; wliile Hf: ‘poibi is always with f.
+As frffntfif or fsffn^, fiwrnu or RHapfR. R»IR^: or mUH'*: II
+This is a vyavasthita-vibh.'lsh.'t, the optional forms have [rarticulai meanings. Thus m- meaning ‘neck’ is always with fj; wliile Hf: ‘poibi is always with f.
 
 In pfin^fT or ftnmint, the elision of fS| is considered sthftiuvaci, anc
 hence this option, though the actual affix begins with n 11 Obj .— 1 lie stM"‘ vad-bh 4 va rule is invalid here by VIII. 2. i. Ans. Ihc rule not hold good with regard to the rules of OTfiflf^j^TTj '
@@ -37142,7 +37432,8 @@ consonant (any consonant except semi-vowels and nasals), and is followed by an a
 
 Thus stnm for »Tf^rw. *Tr>T«lT: for si^iipriT: li So also •T^HTT^ , 9 T^nT II The last example may also be explained by VII. 4, 49; the elision of the fT of being considered as asiddha, the ^ of the ro(}t i.s changed to ^ II
 
-Why do we say ‘of a jhal consonant’? Observe and 3 TWr: 11 Why do we say followed by a //ujl consonant ? Observe 11
+Why do we say ‘of a jhal consonant’? Observe and 3 TWr: 11
+Why do we say followed by a //ujl consonant ? Observe 11
 
 The ^ of this siitra refers also to the ^ of no other is elided.
 As 11 1 Icrc the ^ of and though preceded by
@@ -37440,13 +37731,15 @@ lengthening by VI. 3- « ' i. and we have •nraii n
 
 The monosyllable should be such that it should begin with a fu and 1 with a m letter, and should be a full root or the portion ( sm?) of a !L In flct, this word which we found necessaj in VIlI. 2. 32. is absolutely necessary here, in order to explain forms like from the Denominative root
 
-monosyllable licginning with and ending with Observe from the Denominative root ^WPlW » For h.ad
+monosyllable licginning with and ending with
+Observe from the Denominative root ^WPlW » For h.ad
 
 « 1 )^ Jl Ihc .am .V0»W lave me.vi.t " i« ™t wh.cl, e„.H ,» a ,ta* lieh elLlaea , n, leUe, as i. .nensbe,; Ihe.e is il- subs.il.,- fa
 
 rhan” and the ? of ?Ptf^ would be ch.angcd then.
 
-Why do we say “ f« a letle. ■ 1 Observe r--"™** k” • ' chaneerl to » . Why do rve s.ry cn.lioc in jh.sbl Observe wti Why bchfre s .and « 1 Observe *»1. IlWl.
+Why do we say “ f« a letle. ■ 1 Observe r--"™** k” • ' chaneerl to » . Why do rve s.ry cn.lioc in jh.sbl Observe wti
+Why bchfre s .and « 1 Observe *»1. IlWl.
 
 Why have w= taken m an.l no, merely vt Observe W f™n
 
@@ -37597,7 +37890,8 @@ cgaaRii
 
 Why do we say "after a root"? Observe Rjjht:, Mh: H For the roots here at and at do not begin with a conjunct consonont, and that which is a conjunct i.e. jrf and af is not a root, hence the rule does not apply.
 
-Why do we say “having a aw or semi-vowel”? Observe Hia:, HmaPtii
+Why do we say “having a aw or semi-vowel”? Observe Hia:,
+HmaPtii
 
 II II II II
 
@@ -37741,7 +38035,8 @@ IS«8
 
 60. The word is irregularly formed by
 
-changing the Nish^hft ?r to n, when the sense is not that of ‘wind’.
+changing the Nish^hft ?r to n, when the sense is not that of
+‘wind’.
 
 The word firtPl is formed from the root ^i, with the preposition and the Participial affix n li Thus HfKWIi
 
@@ -38234,7 +38529,8 @@ BK. VlII. Ch. II. §. 77 1 Pknultimate Lengthening.
 
 »577
 
-Why do we say ‘ with the exception of ar^’? See afPT II Here Wf: is the Imperfect 3rci Person singular of ar^ ii The K is not added as a Vedic irregularity. See VI I. 3. 93, 97.
+Why do we say ‘ with the exception of ar^’? See afPT
+II Here Wf: is the Imperfect 3rci Person singular of ar^ ii The K is not added as a Vedic irregularity. See VI I. 3. 93, 97.
 
 vipfr ^ II II II 5:, II
 
@@ -38297,7 +38593,8 @@ The phrase “of the toot'\ is understood here also. Therefore not h^re, and whi
 
 and ^ »
 
-The phrase “of the vowels f or ?*' is understood here also Therefore not here, ^^ifn ii
+The phrase “of the vowels f or ?*' is understood here also
+Therefore not here, ^^ifn ii
 
 This rule applies to cases which are not final in a pada : but to cases where ^or <r are in the middle of a pada or word.
 
@@ -38391,7 +38688,8 @@ present sfttra read with I. i. 50, »Tf is substituted for and «Tf; for ^ which
 
 1. I. 50.
 
-Why do we say, "not ending inw"? Obsetve Qbj. How can this lie a valid example, as the word is understood and before the affix W is not a pada (I. 4. 15)? Ans. Tins iiidiciit« that the 5 change takes place, even when ww? 's not a pada. As STff!j 11
+Why do we say, "not ending inw"? Obsetve
+Qbj. How can this lie a valid example, as the word is understood and before the affix W is not a pada (I. 4. 15)? Ans. Tins iiidiciit« that the 5 change takes place, even when ww? 's not a pada. As STff!j 11
 
 I’’, should rather be stated that the rule applies to that srw which has no B?r. or tt or r it So that the prohibition may ajjply to 3,^ II The vis.irjani)’a being considered as asitidha, this word is considered as ending in 11
 
@@ -38490,7 +38788,8 @@ Pluta.
 The word is employed in the sAtra, so that a word which is not the las|
 word of a sentence, will not get the pluta and acute. Had the sQtra beer &c. then ri// the words of a sentence would become pluta and acute i, the final.
 
-The word f? is cmpl(»ycd to Indicate that the final vo^vri bccomci pluta and acute, though the word may end in a consonant. As Had ft not been used, the rule would have applied to words in vowxj.
+The word f? is cmpl(»ycd to Indicate that the final vo^vri bccomci pluta and acute, though the word may end in a consonant. As
+Had ft not been used, the rule would have applied to words in vowxj.
 
 only, and not to words ending in consonants.
 
@@ -38577,7 +38876,8 @@ The word ‘distance’ is a relative term, and is not fixed at what distance th
 
 IS pluta sentence becomes cka^ruti by 1. 2. ^3.
 
-Why do we say “from a distance” ? Observe it h t ^ >iT HPTRR I VAA.vi!. prolation takes place only then, when the noun in the
+Why do we say “from a distance” ? Observe it h t ^ >iT HPTRR I
+VAA.vi!. prolation takes place only then, when the noun in the
 
 the end of the sentence. Therefore, tlicre is no prola*
 II
@@ -38686,12 +38986,14 @@ t is simple recitation.
 
 /^////;--Thc word iqf is })iuta before niTT^ only. Therefore not so lere: I- '.O H;-
 
-JHirat: II <rt II «T#T II im^:, k: II II JRRwf'H !■■ rm ww «
+JHirat: II <rt II «T#T II im^:, k: II
+II JRRwf'H !■■ rm ww «
 
 89. In a saeritieial work, is substituted for
 tlie final vowel, with the eouNouaut, if auy, that may follow it, of a scMiteuce.
 
-The word inwfr^ is understood here aNn. The worti jprf means It is the name ^iven to this syllabic. This is substituted for the final letter of that word whicli stsUids cither at the end of a I’Ada ofa sacred hymibs or at the end of a hemistich of such Kik. Thus for WlPf
+The word inwfr^ is understood here aNn. The worti jprf means
+It is the name ^iven to this syllabic. This is substituted for the final letter of that word whicli stsUids cither at the end of a I’Ada ofa sacred hymibs or at the end of a hemistich of such Kik. Thus for WlPf
 
 VI II. 44. 1^3 we may have srri Nftr So also for fmi fk-
 
@@ -38715,7 +39017,8 @@ ni'W r w : II II II ^rwr, »w. ii
 
 n uni ^ qnw ^ S’W W» 4 f*r ii
 
-90 . Tho bust vowel ut tlie eiul of Jliuitran calle, Ydjya, when employed ia sueritieial works, is pliita and lut the Acute.
+90 . Tho bust vowel ut tlie eiul of Jliuitran calle,
+Ydjya, when employed ia sueritieial works, is pliita and lut the Acute.
 
 Thus (R'U- Vlll. .^3• ••)' 0*S*'*ll
 
@@ -38729,7 +39032,8 @@ itraiRTR. 1
 
 It |ff lt«l •iw? «
 
-91 . In a saeritieial work, tlie first syllabic ol 'tKaml atrai phita.
+91 . In a saeritieial work, tlie first syllabic ol
+'tKaml atrai phita.
 
 Thus inAsfilft (M'-'ltr I- 4- »ni*i '*1^ ^ ) 'f’l”''’"
 
@@ -38997,7 +39301,8 @@ HtHiiding at the begiuuiuK of a seutcuce, the the first ItccomeK phittt and svur
 
 or hlatne is expressed. there
 
-The vocative Is doubled by VIII. 1 . 8. This sfttra on am Thus Envy «««««, eiftimrfl ’rfWW. IN K
+The vocative Is doubled by VIII. 1 . 8. This sfttra on am
+Thus Envy «««««, eiftimrfl ’rfWW. IN K
 
 BK. VIII-CH. II. §. lOS]
 
@@ -39065,7 +39370,8 @@ would, in one alternative, become anudatta also, byVIII. 2. loo, as sho« under 
 
 In AkhyAna or narration, there is_no other rule, which is debarred 1 this. Therefore there, all words become svarita and pluta tiaessarily^ 1 the force of this sQtra. Thus II
 
-Another view of this sOtra is that the word applies only AkhyAna, so that in AkhyAna all words become svarita. But in prajJna, tl final word will not become svarita. but at.ud.ltta wremnn/y byVIll. 2. ic According to this view, this sOtra does not ordain This view is ni
+Another view of this sOtra is that the word applies only
+AkhyAna, so that in AkhyAna all words become svarita. But in prajJna, tl final word will not become svarita. but at.ud.ltta wremnn/y byVIll. 2. ic According to this view, this sOtra does not ordain This view is ni
 
 adopted by KftsikA, or I'adamanjari or Si<kihanta Kaumudi.
 
@@ -39076,7 +39382,8 @@ II ft i ^ t Hf^i ‘gwtrajf 5^1 ^5^ 11
 106. In forming the pluta of tlie diplitlioiigs 1
 nntl their la.st element f and ^ get the plutii.
 
-The pluta ordained by VIII. 2. 84 See. when api)lied to ^ or ^ can the prolation of the last clement of these diphthongs namely of x or? 11 Tl word in the siUra is Nominative dual of 0151?, and the aphorism literal mckns “f and « arc pluta of the diphthongs ir and »h" 11 Thus tunWTW. II
+The pluta ordained by VIII. 2. 84 See. when api)lied to ^ or ^ can the prolation of the last clement of these diphthongs namely of x or? 11 Tl word in the siUra is Nominative dual of 0151?, and the aphorism literal mckns “f and « arc pluta of the diphthongs ir and »h" 11
+Thus tunWTW. II
 
 The letters and wY arc fom|>onnd letters or diphthongs consistir
 of W + f aud W + »li lu making the pluta of these, the question arises, shoiil both IT and l (or ») be prolated, or only the last element, or the first onl The present sfitra answers that doubt. If in the analysis of these letters, be taken as having one niAtra (or Mor.ts), and f and ? one m.AtrA, then tf pluta I and t will have two mAtrAs, so that the whole pluta ^ and "ill a' three mAtrA.s. In fact, the word cfpi is used here as a Past I’articiplc 0
@@ -39177,7 +39484,8 @@ The word Off-nint i-* an adhikAra and exerts its inHuence uptol end of the B.>,k
 
 Thus wmj^TOT. iJTTI^roT.'wWTlfipTW . "
 
-Why do we say " when a v.nvel follows " ? Observe nsrrjt, -TU} Why do we say 'in an uuinterrupte-i (low of speoc 1 .
+Why do we say " when a v.nvel follows " ? Observe nsrrjt, -TU}
+Why do we say 'in an uuinterrupte-i (low of speoc 1 .
 
 serve I V^> ‘
 
@@ -39301,7 +39609,8 @@ ffw n STpJ^IlitnW. I W TW HW WTH 5
 II
 
 2. In the followinfr siltras upto VIII. 3. 12. this
-s always to be siipplieil But here a nasal vowel may [iptioiKilly be suhstitiitod for the iirvcediii^^ vowel after which 5 lias been urdaiiied
+s always to be siipplieil But here a nasal vowel may
+[iptioiKilly be suhstitiitod for the iirvcediii^^ vowel after which 5 lias been urdaiiied
 
 This is an adhikSra sutra. For the letter which stands before that ietter for which 15 lias l)een substitute'd, there is siib.^tituted a nasal vowel, in this division of Grammar, where ? is the subject of discussion.
 
@@ -39313,7 +39622,8 @@ therefore, the rule w’ould not apply to any other context. For had ftW not Use
 
 thi Vlll. 3. 13. The employment of irw prevenU onbt and shows that ^ and nasality arc co'exlcnsivc.
 
-II WRi:, rffFnt R 1 ' ^ ^ t gign y i farnf m »wi» h
+II WRi:, rffFnt R
+1 ' ^ ^ t gign y i farnf m »wi» h
 
 1598
 
@@ -39322,7 +39632,8 @@ Nasah.
 [Bk. VIIl Ci.ii,,^
 
 3. A nasal vowel is always substituted fm.
-before 5 , when it is followed bv a letter of priityiilia.), (i. e. when it is followed by a vowel or f, sr, w, or ?:).
+before 5 , when it is followed bv a letter of priityiilia.),
+(i. e. when it is followed by a vowel or f, sr, w, or ?:).
 
 Thus VIII, 3. 9 teaches a substitution of tj. tin: lon^ nr prccci|:n,,i|
 would have been optionally nasal by the last siltra. The present siitr,, it necessarily so. Thus nfij (R'a- HI 4 ^--) I’il *t Vin
@@ -39404,7 +39715,8 @@ lay “before ? Observe ll
 
 — For the finals of^ni, 5*r. and there i> alw a\ s substituted r u
 
-rhcrc would arise anomalies, if ^ be substituted Thu- i?jf-In fact, according to this vartika, ^ is never Mib-tilutcd for ^ti ;VHI.
+rhcrc would arise anomalies, if ^ be substituted Thu- i?jf-
+In fact, according to this vartika, ^ is never Mib-tilutcd for ^ti ;VHI.
 
 3 5). J*J:(V 1 II. 3 > and (VIII. 3. 12;.
 
@@ -39826,7 +40138,8 @@ A»s The word Yk is us<‘f 1 h<TC for the sake of the subsciucnt like Vn I. 3. 
 
 ami not before a vowel w hich is .m aflix. Thus there is no dotilile n ^ j
 
-This is also a ns/ya rule, and not optional Had it licen option, il, ^ ^ ^ , h.ivc been n«> ncccwity of this aphorism, because VIII - 3 ’d-Ucii enough
+This is also a ns/ya rule, and not optional Had it licen option, il, ^ ^ ^ , h.ivc been n«> ncccwity of this aphorism, because VIII - 3 ’d-
+Ucii enough
 
 J5K, vill- Cn. III. §. 25 ]
 
@@ -39859,14 +40172,16 @@ Alts.— There is no such example to be found in any standard author, lorcover T
 
 The word sarvesham indicates that VllI, 3. 18, c\en docs not apply, ikI there is no light articulation, but lopa there too.
 
-jfr sg^: II ^^11 tTfr^ II ;T:.3Tgwc:, II II «Rimg srifinr ggtg irn 11
+jfr sg^: II ^^11 tTfr^ II ;T:.3Tgwc:, II
+II «Rimg srifinr ggtg irn 11
 
 23. The Aiiusvara k siil.stinitcd f.r at the end
 fa word, before a eonsonant.
 
 Thus for TOfir, gg fTTt gift, gg nrm 11 The word is underood m this sOtra. Therefore not here, f%gg 11 The g must be at the id of pada ; therefore not here ; «to^, u
 
-JiwmRrFT ^ 11 II qgr^ II !T;,i^.3niTPrTW, life ii II gigirttg ggtmg ’grggisgfgrs^gitrrtr ggig ijfg <mT u
+JiwmRrFT ^ 11 II qgr^ II !T;,i^.3niTPrTW, life ii
+II gigirttg ggtmg ’grggisgfgrs^gitrrtr ggig ijfg <mT u
 
 ^4. Ihe Anusvara is Mihstitiited for tlie g and
 
@@ -39916,7 +40231,8 @@ M r»Tnirf»t ' gladdens'.
 
 followed by f which hits ti iifter it.
 
-^ becomes ^ before a word beginning withf; as ‘ what withholds ’. WHjTt or qrt n ^
+^ becomes ^ before a word beginning withf; as
+‘ what withholds ’. WHjTt or qrt n ^
 
 iwh: fift « M ” fs
 
@@ -39998,7 +40314,8 @@ Namut.
 
 n^K. VIII. ClI. Ill i;
 
-by w which is woi an letter. The word is understood In f.ict, 5? would have hern a Ix’tter au^inent.
+by w which is woi an letter. The word is understood
+In f.ict, 5? would have hern a Ix’tter au^inent.
 
 ftr II II II ftr, g^ 11
 
@@ -40256,7 +40573,8 @@ It s*f?l!T!ifR»^w 11
 41. ^ is substituted, before a hard guttural or a
 labial, for the visarga which is preceded by i or and is not part of an affix.
 
-This applies to the visarga of fiiT, 5?;, sif^, and II Thus fsrs^tWi . SVfrws , jWlhS , fffw, anra?,
+This applies to the visarga of fiiT, 5?;, sif^, and II
+Thus fsrs^tWi . SVfrws , jWlhS , fffw, anra?,
 
 nifts^tW. - siT^hTS II
 
@@ -40301,7 +40619,8 @@ VisARGA Sandhi.
 [BK. vm. Cm. III.
 
 43. ^ is optionally the substitute of the vis!UH^■lS 0 f
-fs^, and when they are used as Numeral adverbs (before a hard ‘guttural and labial ).
+fs^, and when they are used as Numeral adverbs
+(before a hard ‘guttural and labial ).
 
 Tlie affix ^ is adticd to the three words dvi, tri and chatur ’ the scn.sc of kftv asuch by V, 4. i8. *
 
@@ -40354,7 +40673,8 @@ i^.VIIl Cn. IM. §43]
 
 1617
 
-TOT ‘nro f^trSnfWr 11 TrfCT?5 ftTOHiSt g?K »r?i% 11
+TOT ‘nro f^trSnfWr 11
+TrfCT?5 ftTOHiSt g?K »r?i% 11
 
 ifliiT TT >iT»*T w ii mif n
 
@@ -40430,7 +40750,8 @@ Or the present sutra ina)' considered as an a[;a\'ida to VIII. 3. 41 : and an ap
 ffH:
 
 44. For the visur^'u of words L’litlinj' in
-before a hard guttural or labial, tliore is optioimll)' Hub.stituted when the two wtirds , stand iu eorrelatiuu "ith
+before a hard guttural or labial, tliore is optioimll)'
+Hub.stituted when the two wtirds , stand iu eorrelatiuu "ith
 
 one another.
 
@@ -40691,7 +41012,8 @@ lo we say ‘when qft means ‘over’? See f^: iTOir .Rj,, y,
 
 27). Here Tft has the .sense of “ ott all sirRs*.
 
-qnft ^ vpm II II qrrt^rii qmr , ^ h II uni ^ ^
+qnft ^ vpm II II qrrt^rii qmr , ^ h
+II uni ^ ^
 
 52. ifT oiiiy (liverscly be .siil»stitut<'(l for tiie visar^'a
 )f the Ablative before the verb in the Chhanrlas.
@@ -40731,7 +41053,8 @@ Sanoiii,
 
 [Hk. Vin.Cri. Iij.
 
-Here ceases the PadAclhikAra which commenced with VlII r The two words ‘not final in a pada \ and ‘ cerebral ' ox
+Here ceases the PadAclhikAra which commenced with VlII r
+The two words ‘not final in a pada \ and ‘ cerebral ' ox
 
 i^overnini;^ influence <»n all sAtras upto the end of this chapter l lms \
 3. 59. teac hes “cd' an afllx and a sid)slitiite 'I hc whole of the po sent
@@ -41316,7 +41639,8 @@ after till' jireposition every where.
 
 Thus nfrfliisuT or nfrp«w»(,
 
-The word Hft could well h.ue l>een included in Hie l.ot The very fact that it h.as not
+The word Hft could well h.ue l>een included in Hie l.ot
+The very fact that it h.as not
 
 that the prohibition of wfW t W^ doc3 not apply to it 1
 
@@ -41369,9 +41693,11 @@ for: i^ hd^ffed II II <nri^ » r>r:, g;,
 fPt: II jPf fPt ^ I rmrrffP^ 4'i«T^fi <t wmrm h^it h
 
 78. Tlie iTivbral sound is substituted in the
-room of the of 'frmn, and of tlie Personal-endinj^'s of the AorLst and the Perfeet, tifter a stem ending in iwr (a vowel ether tlian sf).
+room of the of 'frmn, and of tlie Personal-endinj^'s of the
+AorLst and the Perfeet, tifter a stem ending in iwr (a vowel ether tlian sf).
 
-The word ‘cercbfal’ is understood here from VIII. 3.55. Thus 11 Aorist ; V 1 1 1. 2. 2 S\ Perfect : 11
+The word ‘cercbfal’ is understood here from VIII. 3.55. Thus
+11 Aorist ; V 1 1 1. 2. 2 S\ Perfect : 11
 
 Though the anuvptti of was current here from VIII, 3, 57, yet
 the rciietition of the word |S| here indicates that the anuvp'tti of c or the
@@ -41402,7 +41728,8 @@ obtained, without using the word iTJfTH in the sQtra, by the maxim
 “a combination of letters capable of ex|)res^ing a nioaniiig,
 that combination of letters in so far as it possc.M^cs that meaning, but it tlucs not denote a combination void of meaning”,
 
-ti vw. II qfifsi II ftronr, 11 II f«i «JT fT»ir»iT n
+ti vw. II qfifsi II ftronr, 11
+II f«i «JT fT»ir»iT n
 
 79. The eerehral souiid is optionallv suhstiliitcd'
 for the VT of iuul df the Aorist and the I’erfeet after the
@@ -41943,7 +42270,8 @@ The word 3»IT here means the substitutes As
 
 fwr^^irwiTOf »m>ft 11
 
-Why do we say in the ijmer half of a stanza ? Observe jpipnw% (jpjT^ WtJTOf II Here the word srft! is at the end of the
+Why do we say in the ijmer half of a stanza ? Observe jpipnw%
+(jpjT^ WtJTOf II Here the word srft! is at the end of the
 
 first stanza while ipi 's at the beginning of the second stanza, therefore the p of gifiiq. is not in the middle of a stanza. ,
 
@@ -41972,7 +42300,8 @@ qplR^iiMH II «
 #1: II st^ s4Hi i Bift<ni^nw< i q ii c w g jRi TO »rtra q^qmptrai'fl »m’» 1
 
 106. Incite Chhanda.s, according to some, qiis
-charged to when it stands in the beginning of a second Word, preceded by a word ending in f tSre.
+charged to when it stands in the beginning of a second
+Word, preceded by a word ending in f tSre.
 
 The words 914% and arc both understood here. Thus fjmbq' or or ItWW Mrt or
 
@@ -42004,7 +42333,8 @@ is eluingcd to 3 r, under tlie same eireiiinstances.
 
 Thus ffnrr- ^Ri^. IX. 2 . 10), formed by the aflTix ft? (III. 2. 6;), the;^ is elided b\' \'l. 4. 41. So also ^ r.
 
-Why do wc say ‘when it loses its ? Observe irnTr^T (Atharv. Ill JO. lO;. Here the affix is III. j. 2;). See however ir^^in
+Why do wc say ‘when it loses its ? Observe irnTr^T
+(Atharv. Ill JO. lO;. Here the affix is III. j. 2;). See however ir^^in
 
 Rig. VI. 53. »o.
 
@@ -42091,7 +42421,9 @@ tile w of of the Itt tensive.
 
 Thus and «
 
-G.— The g of the reduplicate should Ite changed into q by \ 111. 1-6 '' 'iffigRtunt, and the g of the root should be changed into H bj' \ 111. 3. f Iscause f%s» is ^ng roots taught in V 1 II.. 3 - ^5- ‘''"'■I therefore, as tli
+G.— The g of the reduplicate should Ite changed into q by \ 111. 1-6
+'' 'iffigRtunt, and the g of the root should be changed into H bj' \ 111. 3. f
+Iscause f%s» is ^ng roots taught in V 1 II.. 3 - ^5- ‘''"'■I therefore, as tli
 
 1648
 
@@ -42117,7 +42449,8 @@ Thus nt:, ifW'Wfi* nr: n This is an exception to VIH,
 
 3 - 65-
 
-Why do we say 'when me-aniiiR to drive’? Observe II Here the sense is that of preventiiii: or pioliibitino.
+Why do we say 'when me-aniiiR to drive’? Observe
+II Here the sense is that of preventiiii: or pioliibitino.
 
 9 II II II ^ i
 
@@ -42131,7 +42464,8 @@ In these words the ^ h not changed to q, thonjjh .so reiiuirul by
 
 VTIi. 3 6;.
 
-ITt?: 11 lit II <ITT^ II «tT: I II 9rrf»n ^ ftNfm i 'nfit i
+ITt?: 11 lit II <ITT^ II «tT: I
+II 9rrf»n ^ ftNfm i 'nfit i
 
 115 . The W of ^ form of the root Is not
 
@@ -42555,7 +42889,8 @@ Prfitipadika w'hich ends in and so the rule is applied to it, when the feminine 
 
 Similarly 51^ is not considered as the end portion of the scavui member of the comjxiund, but as the end-portion of the /v// comjKnind word.
 
-Vdr ^: — Prohibition must Ik' stated of the wurd>f^v^c As (VI. 4. 133 vocalisation), 11 srwifT^ a gati-sama>, n
+Vdr ^: — Prohibition must Ik' stated of the wurd>f^v^c As
+(VI. 4. 133 vocalisation), 11 srwifT^ a gati-sama>, n
 
 or: n n u or: 11
 
@@ -42563,7 +42898,8 @@ or: n n u or: 11
 
 ootTOo 'oow »nit^ oortr i
 
-12 . In a compound, the second mcmlor of which IS a monosyllable, there is of in tlie room of sr of the second member, provided that tlie ir ii s at the end of a priitipadika, m 18 the augment or occurs in a vilihakti ; and when the rst member contains a cause of change.
+12 . In a compound, the second mcmlor of which
+IS a monosyllable, there is of in tlie room of sr of the second member, provided that tlie ir ii s at the end of a priitipadika, m 18 the augment or occurs in a vilihakti ; and when the rst member contains a cause of change.
 
 milk-. and fmfuf; 'the Vptra-killer ifftnft “Drinkers of
 
@@ -42736,7 +43072,8 @@ tfW! n ’iftPi siHir fS HsfftP i w 1 wswitmsnnftwsimsfws'fW * W «sniiw‘> t s
 replaced by m, when it is preceded by an competent to cause the change; provided that in the oHr ^ ^ enunciation, the verb lia« not an initial « or nor cn 8 ^
 
 The words l|s and SSUitHr a« understood in the nrX^i 'P'-
-means verbs other than those mentioned last Thus sfwvSW Pisfw or tiPiPfSfU * ■*
+means verbs other than those mentioned last Thus sfwvSW
+Pisfw or tiPiPfSfU * ■*
 
 Bfcvni.CH. IV. 1 20]
 
@@ -43103,13 +43440,17 @@ tOf R •
 
 Thus ftem. iwni« ; the visarga is changed to a here by VI II. 3. 41, The nile VIII. 4. 2 *s debarred. (is a genitive compound contra II.
 
-a. 14X Soahonamtcn. «• 34 Theaisinthesctwoby Vill. 3.43.and VIII. 4. 10 is debarred.
+a. 14X Soahonamtcn. «• 34 Theaisinthesctwoby Vill. 3.43.and
+VIII. 4. 10 is debarred.
 
-Why do we say “eH after a Observe ft*t» n Why do we say ‘final in a Pada7 Observe fwsiiR, jwift «
+Why do we say “eH after a Observe ft*t» n
+Why do we say ‘final in a Pada7 Observe fwsiiR, jwift «
 
-The word is equivalent to til WWr or l^Kative Tatpurusha ; and does not mean final of a Paifa. Therefore the rule does not apply here. gsfNw (ins. sg.) gay i t W U Here the « is added by V’. 4 « 54 (a BahuvHhiX The q is by VIII. 3- 39- Before the affix «, the word is a Pada ( L 4 17), and thus « (f) is final of a Pada: but it is not final of a preceding aienbcr fMowti by another Pada. The rule, in fact, applies to cofspoundsp the H hd^ term.
+The word is equivalent to til WWr or l^Kative Tatpurusha ; and does not mean final of a Paifa. Therefore the rule does not apply here. gsfNw (ins. sg.) gay i t W U Here the « is added by V’. 4 « 54
+(a BahuvHhiX The q is by VIII. 3- 39- Before the affix «, the word is a Pada ( L 4 17), and thus « (f) is final of a Pada: but it is not final of a preceding aienbcr fMowti by another Pada. The rule, in fact, applies to cofspoundsp the H hd^ term.
 
-^ i nmvm n iw ftO ^ <to S 6 . R[li not the iubstitate of the verb 111
+^ i nmvm n iw ftO ^ <to
+S 6 . R[li not the iubstitate of the verb 111
 
 a«stgoy *, when ending In t R . Thus
 
@@ -43262,7 +43603,9 @@ Why do we say ‘final in a Pada'? Observe
 
 “f^ll .
 
-Why do we say It: < after ; ‘ ? Observe 9 ffw+iin,=artrf^ 11 Why do we say ^ • except in the case of the affix nSm *? Observe II This exception is very inadequate. Hence the following • Vdrt :~lt should be stated rather that Neft and mtft as well as qpi are not prevented from undergoing the cerebral change. As. minr -of six’
+Why do we say It: < after ; ‘ ? Observe 9 ffw+iin,=artrf^ 11
+Why do we say ^ • except in the case of the affix nSm *? Observe II This exception is very inadequate. Hence the following •
+Vdrt :~lt should be stated rather that Neft and mtft as well as qpi are not prevented from undergoing the cerebral change. As. minr -of six’
 ^=ninety.,|x.wd,en.rtt‘slx cities*. . .
 
 dt-.^mn I fft:, I
@@ -43521,7 +43864,8 @@ Thus I iftWII. &c. 1 he.';<
 
 is added because they are eftH, and tlm H bccome.s anusvEra by VIII. 3. 2., and this anusvira is changed to f when followed by a guttural f &c, to 1 when followed by a palatal w &c. and so on to 1, H and s ■«
 
-Why do we say when W® follows ? Obser\c snwSBHi ainwwBn 11 In m ftill. H<ll. the <1 is not changed into W. though required by VII Becau» the «w’is asiddha. and therefore by the prior rule Vlll. 3 2.
+Why do we say when W® follows ? Obser\c snwSBHi ainwwBn 11
+In m ftill. H<ll. the <1 is not changed into W. though required by VII Becau» the «w’is asiddha. and therefore by the prior rule Vlll. 3 2.
 Ae« is first changed into anusvAra ^Vlil. 2. i). That anusvAra is agai ^ed into 1 by the pre,scnt rule, H being homogeneous with a 1. Th, again being bi«w as if it had never taken place tVIll. 2. 1;, the s, ,
 
 n^ver substituted (or H M
@@ -43741,9 +44085,11 @@ The open •! Is ^ changed to contracted W 1. “ I.. actual use the organ k
 
 the eiidatlofi # the rimrt W is but ft is cons.dered to be cA
 
-ante a* in the case of the other vowels, when the vowel wis in t e st.a t ^l^il^operation of Grammar. The reason for ihi.is, that if .!> Aonw!^ held to^r from the long m in this respect, the
+ante a* in the case of the other vowels, when the vowel wis in t e st.a t ^l^il^operation of Grammar. The reason for ihi.is, that if .!>
+Aonw!^ held to^r from the long m in this respect, the
 
-homogencousness would b MilOlfMI ^ now that we have reach
+homogencousness would b
+MilOlfMI ^ now that we have reach
 
 .VIll.Cll. IV. 5. 68]
 

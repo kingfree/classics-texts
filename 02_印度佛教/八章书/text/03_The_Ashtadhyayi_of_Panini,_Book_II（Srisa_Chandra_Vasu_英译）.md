@@ -15,7 +15,8 @@ src_sha256: "43097339bcff91f0c5403b0820f20aceb6d90cb1d4fa80b7febf35406ec964fa"
 
 # The Ashtadhyayi of Panini, Book II（Srisa Chandra Vasu 英译）
 
-GOVERNMENT OF INDIA ARCH/EOLOGICAL SURVEY OF INDIA
+GOVERNMENT OF INDIA
+ARCH/EOLOGICAL SURVEY OF INDIA
 
 CENTRAL
 
@@ -100,7 +101,8 @@ too. No. X'llZb ..
 
 P a — / \A2-o
 
-Publisher of Panini, Allahabad,
+Publisher of Panini,
+Allahabad,
 
 A’.- W. Provinces, India.
 
@@ -203,7 +205,8 @@ VX-WgVcl, , »
 2. A word ending in sup or a case affix, when
 followed by a word in the vocative case, is regarded as if it was the aiiga or component part of such subsequent vocative word, when a rule relating to accent is to be applied.
 
-In other words, the word ending in a case-affix enters, as if, into the body of the vocative (Amantrita) word; as it will be taught in sfltra VI. i. 198 which declares ' a word ending in a vocative case-affix, gets the uddtta accent on the beginning t.e., first syllable.’ Now, this rule will apply even when a word ending with a case-affix precedes such word in the vocative case. Thus the word rnft ' O two lords!’ has ud 4 tta on the first syllable. Now, when this word is preceded by another inflected noun as TT-T** ‘ of prosperity,’ the accent will fall on ^T, the two words being considered as a single word ; astrpff ypTCPfrll 'pPpTT WWW, II Rig- I. 3 - *• ‘ 0 Asvins, riding on quick horses, lords of prosperity, and bestowers of plenty of food, eat the sacrificial offerings to your satisfaction.’ So also in the following :—sjT?*r ‘ O thou wandering with a bowl. 7CTPIT ‘ O thou cutting with an axe.’ Fs'nuf KTX* ‘ O thou king of Madras.’
+In other words, the word ending in a case-affix enters, as if, into the body of the vocative (Amantrita) word; as it will be taught in sfltra VI. i. 198 which declares ' a word ending in a vocative case-affix, gets the uddtta accent on the beginning t.e., first syllable.’ Now, this rule will apply even when a word ending with a case-affix precedes such word in the vocative case. Thus the word rnft ' O two lords!’ has ud 4 tta on the first syllable. Now, when this word is preceded by another inflected noun as TT-T** ‘ of prosperity,’ the accent will fall on ^T, the two words being considered as a single word ; astrpff ypTCPfrll 'pPpTT WWW, II Rig- I. 3 - *•
+‘ 0 Asvins, riding on quick horses, lords of prosperity, and bestowers of plenty of food, eat the sacrificial offerings to your satisfaction.’ So also in the following :—sjT?*r ‘ O thou wandering with a bowl. 7CTPIT ‘ O thou cutting with an axe.’ Fs'nuf KTX* ‘ O thou king of Madras.’
 
 ‘ O thou king of Kashmir.’
 
@@ -245,7 +248,8 @@ well.' * 3 * TO*. Here had wr and been the artgas of the subsequent words for al
 
 Vart :—When a word ending in a case-affix becomes, as if, the com¬ ponent part of the subsequent word, it becomes so even when there are several words in apposition with it which intervene between it and the vocative word ; because that, of itself, does not constitute want of immediate¬ ness. Thus j ftyiq r ‘ O thou sewing with a sharp needle’
 
-Vart :—Prohibition must be stated of indeclinable words. As ‘ 0 thou reading loudly.’ sfHtafhn* .
+Vart :—Prohibition must be stated of indeclinable words. As
+‘ 0 thou reading loudly.’ sfHtafhn* .
 
 u 3 u h TOrd,
 
@@ -401,7 +405,8 @@ Avvavibhava Designation.
 
 [ Bk. H. Ch. I. § 8,9.
 
-word ending in a case-affix which, is in construction with it and the compound is called an Avyaylbh&va Sam&sa.
+word ending in a case-affix which, is in construction with it and the compound is called an Avyaylbh&va
+Sam&sa.
 
 Thus invite every old Brahmana. So also
 
@@ -505,7 +510,8 @@ Trigarta. So also, qft^PT^ or TfcnTrr#-^: ‘ round about Trigarta,»qfa*r or
 
 ' outside the village’ J7fr[ iTPPT or sjrt 1TPTTW ' east of the village.'
 
-Words formed from the verb 5*3 ‘to go/ are 3$^ ‘north’ 1jf»r ‘east/ &c.
+Words formed from the verb 5*3 ‘to go/ are 3$^ ‘north’ 1jf»r
+‘east/ &c.
 
 From this sfitra we learn by inference (jn&pak) that the word also governs the ablative case (see II. 3. 29).
 
@@ -560,7 +566,8 @@ Why do we say ‘when meaning direction towards’? Observe *rre: or sTfSrjrmnr:
 ^THRfr 11
 
 15. The word an 11 1 near to ’ is optionally
-compounded with that word, nearness to which is indi¬ cated by the particle, and the resulting compound is Avyayibhava.
+compounded with that word, nearness to which is indi¬ cated by the particle, and the resulting compound is
+Avyayibhava.
 
 As, ^T^'TTTfWr: ‘the thunderbolt fell near the forest.’
 
@@ -624,7 +631,8 @@ qi faowfaoio) II
 11 qrnwruft fr*iRT sjszrahrRv «*rrar is
 
 18. The words ptlra c across,’ and madhya
-‘ middle’ may optionally be compounded with a word ending in the sixth case-affix, when they take the forms pare and madhye, and the compound so formed is AvyayibMva.
+‘ middle’ may optionally be compounded with a word ending in the sixth case-affix, when they take the forms pare and madhye, and the compound so formed is
+AvyayibMva.
 
 Ordinarily these words would have formed Possessive Tatpurusha compounds. The present sGtra ordains AvyaytbhGva instead. The force of
 
@@ -662,7 +670,8 @@ Twenty-one Bhdradwdjas. These a subsequent compounds are like Dvigu.
 11 37^: 11
 
 20. A numeral (saiikhya) ma 3 r be compound¬
-ed with names of £ rivers ’ and the resulting compound is Avyayibh&va denoting an aggregate.
+ed with names of £ rivers ’ and the resulting compound is
+Avyayibh&va denoting an aggregate.
 
 According to Patanjali this refers to their Aggregate ( *w?rr ) ; as *^*T^r*N ' at the meeting of the seven Ganges,’ f£q*TT‘at the meeting of the two Yamunds, ' where the five rivers meet,’ *TJP 7 teOT*T ‘where
 
@@ -691,7 +700,8 @@ As, ‘the country called Unmatta Ganges.’ So also ,
 
 Why do we say ' when it denotes a thing other than that expressed by the component parts of the compound'? Observe ^T«rD^°r the ' river Krishnavena.’
 
-Why do we say ‘ when it expresses an Appellative’? Observe ‘the country where the Ganges moves rapidly.’
+Why do we say ‘ when it expresses an Appellative’? Observe
+‘the country where the Ganges moves rapidly.’
 
 n ^ 11 11 n
 
@@ -812,7 +822,8 @@ II XTyMflT. *TS?r SKRfa W* fairer tTFrrqv tT*trtfr
 'I
 
 28. The words denoting time, being in the
-accusative case, are optionally compounded with a word ending in the affix kta, and the resulting compound is Tat-puruslia.
+accusative case, are optionally compounded with a word ending in the affix kta, and the resulting compound is
+Tat-puruslia.
 
 This rule applies when duration of time is not connoted by the compound, which is provided for, in the next aphorism. The word does not mean here, as it would otherwise iftean by Sfl’.ra I. 1. 68, the wordform 3>r5T but special words denoting SKrw .
 
@@ -1040,7 +1051,10 @@ TfJr: II **7 5 T 7 TT 5tTT 7^7 ■ 3 JWPT *T 7 <q& fRT$ 7 V
 *PTfa 11 * Hjt'Hai 11
 
 38. A word ending with the 5th case-affix is
-compounded with the words ap3ta c gone away,’ apodha ‘ carried away,’mukta ‘freed,’patita ‘fallen,’ apatrasta,' ‘afraid of,’ when the event takes place in a gradual manner, and the compound is called Tatpuruska.
+compounded with the words ap3ta c gone away,’ apodha
+‘ carried away,’mukta ‘freed,’patita ‘fallen,’ apatrasta,'
+‘afraid of,’ when the event takes place in a gradual
+manner, and the compound is called Tatpuruska.
 
 As, 4 gone away from pleasure * ur^TJTrftT: ‘carried away by
 
@@ -1063,7 +1077,8 @@ here the fall &c. is violent and sudden, and not gradual and slight.
 11 VIRTflA ***** II
 
 39. Words with the sense of etoka ‘a little,’
-antika ‘ near,’ dCtra * far,’ and also the word krichchhra ‘penance,’ ending in the 5th case-affix are compounded with what ends in kta, and the compound is Tat-purusha.
+antika ‘ near,’ dCtra * far,’ and also the word krichchhra
+‘penance,’ ending in the 5th case-affix are compounded with what ends in kta, and the compound is Tat-purusha.
 
 As 3 *V 7 : ‘ loosed from a little distance.’
 
@@ -1100,9 +1115,12 @@ io qfajw , 11 , 12 ■?TT 5 T , 13 «4 Wt* ’ 15 , and 16 *r 4 rr .
 II fTT J-TT^- 7 * 1 *$ INjnT V THTTOl Hffa II
 
 41. A word ending with the 7th case-affix is
-compounded with the words siddha 4 perfected,’ Sushka ‘dried,’ pakva ‘ cooked ’ and bandha ‘bound,’ and the resulting compound is Tat-puruska.
+compounded with the words siddha 4 perfected,’ Sushka
+‘dried,’ pakva ‘ cooked ’ and bandha ‘bound,’ and the resulting compound is Tat-puruska.
 
-As, Gtaimfcrcr: 'perfect in sAnkAsya.’ qtrfSwifinr: 'perfect in KAmpi-Iya.’ «Ti»TTqwir: ‘ dried in the sun.* GrunT**: ‘dried in the shade.’ Tqffftri;: 'cooked in pot.’ q*: ‘cooked in an earthen jar.’ * bound on the
+As, Gtaimfcrcr: 'perfect in sAnkAsya.’ qtrfSwifinr: 'perfect in KAmpi-
+Iya.’ «Ti»TTqwir: ‘ dried in the sun.* GrunT**: ‘dried in the shade.’ Tqffftri;:
+'cooked in pot.’ q*: ‘cooked in an earthen jar.’ * bound on the
 
 wheel. For their accent see VI. 2. 32.
 
@@ -1322,7 +1340,8 @@ DVIGU.
 
 pressed, then a word signifying a point of the compass or a number, enters into composition with a case-in-
 # Jiected word which is in agreement with it by being in
-the same case, and the compound so formed is called Tat-purusha.
+the same case, and the compound so formed is called
+Tat-purusha.
 
 First let us take the case where the sense is that of a Taddhita-aflix.
 Thus when a compound is formed out of the words qq«d ^Tr»rnif >TT: 'that which is in the eastern hall’ (in which analytical exposition of the compound in question, the word (IV. 2. 107) serves to represent the force of a Taddhita-affix) the compound having reached the form ofq^r-f TTfSTT, the feminine termination of the is rejected, because Pataftjali declares that the masculine state belongs to a pronominal when exercising any of the five functions belonging to a word; we have:—+ 3JT5TT + (IV. 2. 107) - (VII. 2. 117 and VI. 4. 148) ‘who is in the eastern hall.’
@@ -1431,7 +1450,8 @@ UnU’Wf^fH. , SPTT?*l-3Tinfft, ( *0efcf*0§0H0^*TT5ttf*S° ) II
 a?r^v ««rrar h^tRt , 'r ^TOPTi? 5 «ar^i tts*: ngs*t# n
 
 50. A case-inflected word denoting subject of
-comparison is compounded with the words vy&ghra ‘tiger,’ &c., the latter being the standard of comparison, and in construction with the former; and the compound is Tat-purusha; provided that any word expressing the common characteristic farmer) as explained above, is not employed.
+comparison is compounded with the words vy&ghra
+‘tiger,’ &c., the latter being the standard of comparison, and in construction with the former; and the compound is Tat-purusha; provided that any word expressing the common characteristic farmer) as explained above, is not employed.
 
 This is a modification of s&tra 5 T, by which the objective would have stood first; by the present, the attribute stands second. As jsqfM «HTtrrr - JVTOIW: ‘ a person-tiger’ (in strength)
 
@@ -1478,7 +1498,8 @@ ww , *5*1* 11
 , trcjw* wrat will 11
 
 57. A case-inflected word denoting the quali¬
-fier (the Adjective), is compounded diversely with a caseinflected word denoting the thing thereby qualified, (the Substantive) the latter being in agreement (same case) with the former; and the compound is Tat-purusha.
+fier (the Adjective), is compounded diversely with a caseinflected word denoting the thing thereby qualified, (the
+Substantive) the latter being in agreement (same case) with the former; and the compound is Tat-purusha.
 
 The ‘discriminator’ is called f»rfr«pr and the ' discriminated ’ is called as 'a blue lotus/ ' a red lotus.’
 
@@ -1500,7 +1521,9 @@ ir STTC WtpT IPT^T «*TR *T».*T *TWPT «fk *J*WTT: *T*TRffa-
 «TT *\W «*TT«T II
 
 58. The case-inflected words phrva 4 prior,’
-apara ‘ other,’ pratliama ‘ first,’ charama ‘ last,’ jaglinnya ‘hindmost,’ samaiia ‘equal,’ madhya ‘middle,’ madhyama ‘middle,’ and vira ‘hero,’ arc compounded with words ending with a case-affix and which are in agreement (same case) with them; and the compound is Tat-purusha.
+apara ‘ other,’ pratliama ‘ first,’ charama ‘ last,’ jaglinnya
+‘hindmost,’ samaiia ‘equal,’ madhya ‘middle,’ madhyama
+‘middle,’ and vira ‘hero,’ arc compounded with words ending with a case-affix and which are in agreement (same case) with them; and the compound is Tat-purusha.
 
 As t P?5^T: ‘ancestor/ (any one of the three, father, grandfather and great-grandfather), smiPl: 'successor/ 'last person/ 'hinder-
 
@@ -1611,7 +1634,8 @@ Hqffl II
 
 Irregular Tat-purusha [ Bk. II. Ch. I. § 62, 63.
 
-Gl. The words sat ‘good,’ mahat ‘great,’ parama ‘highest,’ uttama ‘best,’ and utkrishta ‘excellent,’ are compounded with the words denoting the person deserving of respect; and the compound is Tat-purusha.
+Gl. The words sat ‘good,’ mahat ‘great,’ parama
+‘highest,’ uttama ‘best,’ and utkrishta ‘excellent,’ are compounded with the words denoting the person deserving of respect; and the compound is Tat-purusha.
 
 As ‘a good person,’ *T*rr7s«r: 'a great man;’ •TCW'T: 'the highest
 
@@ -1625,7 +1649,8 @@ Why do we say ‘with words denoting the person deserving of respect?’ Observe
 
 win 11
 
-G2. A case-inflected word denoting object deserving of respect is compounded with the words vyind&raka ‘eminent,’ n&ga ‘serpent or elephant,’ kuhjara ‘elephant’; and the compound is Tat-purnsha.
+G2. A case-inflected word denoting object deserving of respect is compounded with the words vyind&raka ‘eminent,’ n&ga ‘serpent or elephant,’ kuhjara
+‘elephant’; and the compound is Tat-purnsha.
 
 As rfrr^TT?»r: ' an excellent bull or cow.’ srt'T^rc^: * an excellent horse*. So also ifrwr, &c. Why do wc say 'when meaning the
 
@@ -1661,7 +1686,8 @@ fai II n 11 fiw ,
 
 »TfVT: II *pTT >T*fa II
 
-G4. The word kim ‘what,’ when implying ‘ contempt,’ is compounded with a word ending in a caseaffix, and the compound is Tat-purusha.
+G4. The word kim ‘what,’ when implying
+‘ contempt,’ is compounded with a word ending in a caseaffix, and the compound is Tat-purusha.
 
 As fa? enrr T *niTf?r ‘ he is a bad king who docs not protect his sub¬ jects.' far qfjfarafa ‘he is a bad friend who hates.’ fai ift: *r *T ' it is a bad ox that docs not carry.’
 
@@ -1675,7 +1701,9 @@ Wl 10 ) II
 
 ^1%: II «fl?rf$fa: *Tffa<rrfa , H?«*TWY H*fa II
 
-G5. A case-inflected word denoting a genus (jdti) is compounded with the words pofa 4 a hermaphro¬ dite,’ yuvati, ‘a young female,’ stoka ‘a little,’ katipaya ‘a few,’ gvisliti ‘a cow which lias had only one call*,’ dhenu ‘milch-cow,’ va4a ‘ a barren female,’ veliad, ‘ a cow that miscarries,’ baslikayaiii ‘a cow that has a full-grown calf,’ pravaktri ‘ an expounder,’ grptriya ‘a learned Braliniana,’ adhyapaka ‘ a teacher,’ and dhflrta ‘ a cunning fellow; and’ the resulting compound is called Tat-purusha.
+G5. A case-inflected word denoting a genus
+(jdti) is compounded with the words pofa 4 a hermaphro¬ dite,’ yuvati, ‘a young female,’ stoka ‘a little,’ katipaya ‘a few,’ gvisliti ‘a cow which lias had only one call*,’ dhenu
+‘milch-cow,’ va4a ‘ a barren female,’ veliad, ‘ a cow that miscarries,’ baslikayaiii ‘a cow that has a full-grown calf,’ pravaktri ‘ an expounder,’ grptriya ‘a learned Braliniana,’ adhyapaka ‘ a teacher,’ and dhflrta ‘ a cunning fellow; and’ the resulting compound is called Tat-purusha.
 
 Irregular Tat-purusha. [ Bk. Ch. I. § 66, 67.
 
@@ -1982,7 +2010,8 @@ WPR*r**T: Mtjswu tT«miY htRt ii
 5. Words denoting time are compounded
 when in construction, with words denoting the object whose duration is measured by the time, and the com¬ pound is Tat-purusha.
 
-5 This is also a kind of genitive compound. As WTTOt - ‘a month old’ (born a month ago.) So also tff Wt T M : ‘a year old.’
+5 This is also a kind of genitive compound. As WTTOt -
+‘a month old’ (born a month ago.) So also tff Wt T M : ‘a year old.’
 WFwm. ‘ two-days' old/ &c.
 
 II ^ II II TO , ( ) II
@@ -2121,7 +2150,8 @@ of the crow/ TFsrerrerr. (3) «jr«T*rf gfftr: ‘ satisfied of fruits;' 3 TT:.
 
 BrGhm^na. (5) irrsro*! fPTT ‘being done of BrShmana/ «rgn^ (6)
 
-. When however the affix is having the indicatory (III. 1. 96.) there is compounding as 'the Brihmana’s duty.’ (7) rrif.:
+. When however the affix is having the indicatory
+(III. 1. 96.) there is compounding as 'the Brihmana’s duty.’ (7) rrif.:
 
 ‘of the king Pataliputraka’ Trfctf: 'of the sutra composer
 
@@ -2270,7 +2300,8 @@ Generally these are attributive words but they are found elsewhere also, as or o
 
 Vart: —The words y &c., when the sense is that of ‘ gone ’ or the like, combine with what ends with the first case-affix. Thus irr^ra: ‘a hercdetory teacher ’; so also .
 
-Vart :—The words &c., when the thing denoted has the sense of 'gone beyond’ or the like, combine with what ends with the second case affix.
+Vart :—The words &c., when the thing denoted has the sense of
+'gone beyond’ or the like, combine with what ends with the second case affix.
 As (I. 2. 44 and 48) 'without a bed-stead/ stffPrr?!:
 
 1 exceeding the necklace in beauty.’
@@ -2343,7 +2374,8 @@ This makes a restriction to the general compounding of upapadas with avyayas as 
 
 made his food sweet.' So also f7f°rarrr ' having seasoned.’ The avyayas ending in H* are formed by the affix (III. 4. 26) &c.
 
-Why do we say ‘with avyayas ending in H*’? Observe 'the time of eating.' Here the avyaya ends in of the affix added by rule III. 3. 167 (the affix tumun may be applied, when the word in con¬ struction is not a verb, but zktst , or ' time.’)
+Why do we say ‘with avyayas ending in H*’? Observe
+'the time of eating.' Here the avyaya ends in of the affix added by rule III. 3. 167 (the affix tumun may be applied, when the word in con¬ struction is not a verb, but zktst , or ' time.’)
 
 The force of the word only is to indicate that this composition takes place in those cases where a rule ordains only, after any root with regard to any upapada; so that no composition will take place where the affix swas well as another affix is ordained after a root with certain upapadas.
 Thus sdtra III. 4. 24, declares: " the affixes and come after a verb when the words wr , Wf and *5 are upapadas.'' Here the (affix i s
@@ -2442,7 +2474,8 @@ Vart: —Bahuvrihi compounds are formed of words having the same
 case, so that words not being in apposition are not so compounded; as «r^Pr^K-
 .
 
-Vart:— The compounds of indeclinables are Bahuvrihi'; as ' possessed of raised mouth.' So also &c.
+Vart:— The compounds of indeclinables are Bahuvrihi'; as
+' possessed of raised mouth.' So also &c.
 
 Vart: —The second member is elided in a Bahuvrihi compound of which the first member is a word in the locative case, or a word with which comparison is made Oj<PTPt). As, ^T 5 iYj^ — 3 TT 5 T: ' in whose
 
@@ -2500,7 +2533,8 @@ manas.'
 
 Why do we say ‘ with an Indeclinable &c'? Witness 9TTcT’rr: .
 
-Why do we say ‘ when denoting a numeral ’? Observe ‘ of cows more than twenty.'
+Why do we say ‘ when denoting a numeral ’? Observe
+‘ of cows more than twenty.'
 
 11 ^ 11 11 , srtctS
 
@@ -2511,7 +2545,8 @@ ii f^TPrrfa «*rr«t 11
 11 «^r«% «fwr 33cm: 11
 
 26. Words which are the names of the points
-ot thy compass are confounded, when the compound Signifies the intermediate point, and the compound so formed is Bahuvrihi.
+ot thy compass are confounded, when the compound
+Signifies the intermediate point, and the compound so formed is Bahuvrihi.
 
 Thus sfirrrrT."^ dakshina-pfirvl, * south-east,’ (the direction midway between south and east.) 'rjfnru ‘north-east.’
 
@@ -2523,7 +2558,8 @@ Bahuvrihi.
 
 [Bk. II. Ch. II. § 27, 28.
 
-Vart :—Whenever a Bahuvrihi gets the designation of Sarvandman (I. x, 28, 29), the first term becomes masculine, by VI. 3. 34; as +
+Vart :—Whenever a Bahuvrihi gets the designation of Sarvandman
+(I. x, 28, 29), the first term becomes masculine, by VI. 3. 34; as +
 
 « tfSrcrEtf 11
 
@@ -2721,7 +2757,8 @@ Vart :—The castes are placed according to their order: as,
 
 ‘ BrAhmana Kshatriya Vaisya and Sudra.’ There is no limitation of equality of syllables here.
 
-Vart: —The name of the elder brother is placed first; as 'Yudhishthira and Arjuna.’
+Vart: —The name of the elder brother is placed first; as
+'Yudhishthira and Arjuna.’
 
 Vart: —Among numerals, the less in value is placed first; as fysTf ‘two; and three'; ‘ three and four.'
 
@@ -2940,7 +2977,8 @@ is able to retaliate.’
 
 Why do v, e say * when joined with ?’ Observe wwfwwfw WTcftijsf
 
-n ^ n TT^rf^r n tFT^r-^vq^>:, W^^rT-^Tt^t , ( jjfacfhrT ) II
+n ^ n TT^rf^r n tFT^r-^vq^>:,
+W^^rT-^Tt^t , ( jjfacfhrT ) II
 
 Wpfri II «ti npfttTT fbwF* w*fi» w«i*?r »rtnt w»wwt* a
 
@@ -3044,7 +3082,8 @@ wRrfwftnif^rJT w n ^ n ii
 ^fwi ii ^vwrrffFVrTfwi}** trn**rtf v« fwwfwnJwfir u
 
 11. The 5 th case-affix (ablative) is employed after what
-soever is governed by a karmapravacliantya in the sense of 'substitute’ or 'exchange’ (I. 4 . 02 ).
+soever is governed by a karmapravacliantya in the sense of
+'substitute’ or 'exchange’ (I. 4 . 02 ).
 
 Ex. wftnwjx-j »mi xrfh * Abhimanyu is the representative of Arjuna.’ wT'*Tsv^fn%»vi * he exchanges mMite for this sesainum.’ See I.
 
@@ -3142,7 +3181,8 @@ Way do wo ' when suppressed'? Obsorvo V4T«rTf3* wiefn .
 
 wFwi ii 3>r^in«ir>fJTJ?«r»TvwT5 finrFwr d«fx a
 
-15 Tho fourth case-affix is employed after a orudeforin w!iich euds in an affix denoting ‘ condition ’ (abstract noun III. 3. 11 ) and having tho force of the affix turn (or Infinitive of purpose).
+15 Tho fourth case-affix is employed after a orudeforin w!iich euds in an affix denoting ‘ condition ’ (abstract noun III. 3. 11 ) and having tho force of the affix turn (or
+Infinitive of purpose).
 
 Ex. vtwtv lixfw * he goes to offer a sacrifice’ — wr" wwnr. So also rvTTTTJj ftwfs, nwfw .
 
@@ -3159,7 +3199,8 @@ DlTITl CiSt.
 284
 
 16. The fourth case-affix is employed in conjunction with
-the words Damah‘salutation,’ sav.asti • peace,’ sv&h&, svadhA (terms used in offering oblations to Gods and Pitris respectively), alam ‘a match for’ ‘sufficient for’ and vasbat a term of oblation.
+the words Damah‘salutation,’ sav.asti • peace,’ sv&h&, svadhA
+(terms used in offering oblations to Gods and Pitris respectively), alam ‘a match for’ ‘sufficient for’ and vasbat a term of oblation.
 
 Ex. «r«T , wfisr ttwtvjji , vwrfTJvw* , twt fwgvyi, wtf vv%r «nfwnr
 
@@ -3369,7 +3410,8 @@ wfw« II wnut* ffrwfm wqfn n
 
 wtP$W3 ii mW >*«n 131^0*71^ u
 
-wtFww< 11 wfvwvul ^i«nhraTf 3 11 wtWw«i; 11 nwn»«t»i*r* «wr«rT 11 n 1 rtfwtj 11 nHiTvwwtinFnwto au ww«trr n UtW II K57 WTTWlft WWt«nt n
+wtFww< 11 wfvwvul ^i«nhraTf 3 11 wtWw«i; 11 nwn»«t»i*r* «wr«rT 11 n 1 rtfwtj 11 nHiTvwwtinFnwto au ww«trr n
+UtW II K57 WTTWlft WWt«nt n
 
 II wv**r, nu«n *nx*ft w mrar 11
 
@@ -3480,7 +3522,8 @@ nPwi ii wnnm gahn
 nwfk h
 
 33. When expressing an instrument-kfiraka, optionally
-after the words stoka ‘little,’ alpa ‘little,’ krichchhra ‘difficulty,’ and katipaya ‘some,* the fifth case-affix is used, when they do not denote material objects.
+after the words stoka ‘little,’ alpa ‘little,’ krichchhra
+‘difficulty,’ and katipaya ‘some,* the fifth case-affix is used, when they do not denote material objects.
 
 Ex. ww? ^t$*t *»i gw: and w?«iT*gw* or g*;: &c,' he got off easily &c. But *%Tsl»t f*^*r *»:, &c. ‘killed by a little poison.’ No
 
@@ -3609,7 +3652,8 @@ wrwi u wfw* Ffkwfw wtFw^ w fir* m
 fvwwftwwwi w
 
 39. The sixth and the seventh case-affixes are used after
-words when they arc joined with sv&min * master/ isvara ‘lord/ adhipati ‘ruler,’ d&y&da ‘an heir’, sAkshin ‘witness/ pratibhu ‘a surety/ and prasuta ‘begotten’.
+words when they arc joined with sv&min * master/ isvara
+‘lord/ adhipati ‘ruler,’ d&y&da ‘an heir’, sAkshin ‘witness/ pratibhu ‘a surety/ and prasuta ‘begotten’.
 
 wwr »*rw WT WTift or twc ‘ master of cows ’ So also wwrwfwwfw* or *F^wfVwfiri,nwf ^r«TTT« or 5 tiv WF, wwr or *lrv wrcl &c.
 
@@ -3708,7 +3752,8 @@ ii g"*7n*Tw^»n^Tq fa*m> w*m u
 45. When an affix declarin" the time of an Asterism is
 elided by lup (IV. 2. 4); the seventh and the third case-affixes are used after the word, whose affix is so elided.
 
-Ex. 3** m 'n»r*PTT«ft«jTn ‘when tho moon is in tho Astorism of Pushya, lot him drink milk.’ Soo Rules IV. 2 . 4 and IV 2 . 5 . So also wmg . Bub nob bo here ' ho lives in
+Ex. 3** m 'n»r*PTT«ft«jTn ‘when tho moon is in tho Astorism of
+Pushya, lot him drink milk.’ Soo Rules IV. 2 . 4 and IV 2 . 5 . So also wmg . Bub nob bo here ' ho lives in
 
 PauchAla’. Ucre tho country is meant, and cob a star, though hero also there is elision of tho Taddhila uftix.
 
@@ -3871,7 +3916,8 @@ rt* favfa% vgl fa*rfw H*fa ii
 55. Of the verb n&tk when meaning * to bless’; the object
 takes the sixth case-affix.
 
-Ex. »nn?l 'ho blesses the honey.' But HT«ms*gTr*T*ifa, g*V-AT'ffaw'he solicits ra&navaka saying (child) son, study.’ Here *t»x does not mean to bless, and so it takes the accusative case.
+Ex. »nn?l 'ho blesses the honey.' But HT«ms*gTr*T*ifa, g*V-
+AT'ffaw'he solicits ra&navaka saying (child) son, study.’ Here *t»x does not mean to bless, and so it takes the accusative case.
 
 narfror h a u
 
@@ -3931,7 +3977,8 @@ Ex. ^Y«qfn ' ho stokes or deals in a hundred/ But nob in
 
 The yoga vibhAga whon this root might woll havo boon included in tho last aphorism, is for tho soko of the succeeding stttras, in which tho auuvf ibti of fir* runs, and not of othors.
 
-fTOTTftTO^? u ^ n n from, , ( f^ror-TO"* ) H
+fTOTTftTO^? u ^ n n from, , ( f^ror-
+TO"* ) H
 
 nfini n tswvr *fir fir«rw*3vq wvfvr wu* v^Y fi»*FwHqfw u
 
@@ -4103,7 +4150,8 @@ Thus vc wrewt wwfh' he goes to make a mat.’ oVgr’ vrrsreir wjrfh • Qe goes
 
 Why do we say * when denoting futurity or indebtedness ’? Observe ■<«tht wt«iwj ' the cutter of barley.’ wwyr ^rww:, wvt *rw'ii
 
-Why is the Genitive employed in the following qvuaw . g^wVsTTT V«fw: ? The words gvw and , though formed by aw <111. 1. 133 >, are not formed by that aw which denotes futurity, viz., Ill 3. 10. The present sfttra relates to this latter aw , and not every aw in general.
+Why is the Genitive employed in the following qvuaw . g^wVsTTT
+V«fw: ? The words gvw and , though formed by aw <111. 1. 133 >, are not formed by that aw which denotes futurity, viz., Ill 3. 10. The present sfttra relates to this latter aw , and not every aw in general.
 
 3>c*IT"TT «*iTi f< U 3^ U , T^TT»T U ^c4MT, y
 
@@ -4132,7 +4180,8 @@ wftri n g^wrSfi IVhtWh« f a> r, vxzi v, g%rr*n
 wwfom n
 
 72. The third or the sixth case-affix may optionally be
-employed, when the word is joined with another word meaning 'like to or resemblance’; excepting gst and
+employed, when the word is joined with another word meaning
+'like to or resemblance’; excepting gst and
 
 S06
 
@@ -4150,7 +4199,8 @@ subsequent sfitra. The word *r in II. 3. 73 attracts the word into that sGtra; b
 
 then the word ^ would have attracted the word g^qr instead, which is not desired.
 
-On this sGtra.Professor Apte says:—' Panini says that the words gaT and 3q*tT can not be used with the Instrumental. But this is against good usage : as. gar, qgTr»*f<* g<urnnn (Kum. Sam. V. 24), **hjt (R aghuvamsa VIII. 15). $rgfg%w vjg*T (M&gh I. 4).’
+On this sGtra.Professor Apte says:—' Panini says that the words gaT and 3q*tT can not be used with the Instrumental. But this is against good usage : as. gar, qgTr»*f<* g<urnnn (Kum. Sam. V. 24), **hjt
+(R aghuvamsa VIII. 15). $rgfg%w vjg*T (M&gh I. 4).’
 
 ^ft ^nisF •- u n n
 
@@ -4215,7 +4265,8 @@ As, ‘ the band and foot’ fsjCi'THf * t:i5 head and neck ’
 
 u
 
-This rub applies to cases of S'.ma’aiWa Dvandva or aggregate Dvr.ndva Compounds only; and nob to I'urUr.ra Dvandva II. -. 20.)
+This rub applies to cases of S'.ma’aiWa Dvandva or aggregate
+Dvr.ndva Compounds only; and nob to I'urUr.ra Dvandva II. -. 20.)
 
 308
 
@@ -4272,7 +4323,8 @@ Why do wrn say 1 Yajtir-veda'socrificcs ? Observe ' Che Ishiy
 
 and Vajra ceremonies,’ 11
 
-Why do we say 'when not in the neuter Jgender’? Observe rrwwq-‘the R&jasQya and V&jap:>ya sacrifices.’
+Why do we say 'when not in the neuter Jgender’? Observe rrwwq-
+‘the R&jasQya and V&jap:>ya sacrifices.’
 
 Why have we ? Because the word wj: is a technical
 
@@ -4345,7 +4397,8 @@ Thus nxnrtag ‘ tho Ganges and the Sona.’ =
 
 ‘the country of the Kurus and the Kurukshefcra.' $x$x ii
 
-Why do we say * of different genders’? Observe »r Tag* * th£ Ganges and the Yamuna.' Both being femiuine gender, So also w£i*wu u
+Why do we say * of different genders’? Observe »r Tag* * th£
+Ganges and the Yamuna.' Both being femiuine gender, So also w£i*wu u
 
 Bk. II. Ch. IV. § 7*9.] Dvandva Compound.
 
@@ -4393,7 +4446,8 @@ jackal’; wfkwyw. 1 the snake and the mongoose.’
 
 Why do we say ' natural and eternal’? Observe nV»rrw«rT*fsmxwTi uwnnp* ‘ Gaupali and Salankayaua are quarrelling.’
 
-The force of the word w in the aphorism is that of ’only/ Dvandva compounds of such animals only arc invariably singular ; no other rale, even if otherwise applicable, would apply to such compounds,
+The force of the word w in the aphorism is that of ’only/
+Dvandva compounds of such animals only arc invariably singular ; no other rale, even if otherwise applicable, would apply to such compounds,
 
 o!2 • Dvandva Compound. [Bk. II Gia. IV. § 9-1 ].
 
@@ -4495,7 +4549,8 @@ Dvandva Compound.
 Why do we say ‘ of contrary significations '? Observe, aTonibft
 * lust and anger,’ which are not of contrary significations.
 
-Why do we say ‘ not being the names of substauces'? Observe ‘ cold and warm waters,’ which denote substances.
+Why do we say ‘ not being the names of substauces'? Observe
+‘ cold and warm waters,’ which denote substances.
 
 ^T^Rl n \\i II II H, WiftRl
 
@@ -4632,7 +4687,8 @@ wfvri it wwvmf w inrfiicnusnsrcg^ W «rofisjfT
 Sfonnnj it
 
 19. A Tat-puruska compound, with the excep¬
-tion of that which is formed by the particle nan, and of the Ehirmadharava compound, becomes neuter gender, in the cases explained in the following sutras.
+tion of that which is formed by the particle nan, and of the
+Ehirmadharava compound, becomes neuter gender, in the cases explained in the following sutras.
 
 This is a governing sQtra and regulates the sense of the succeeding aphorisms which show when a Tat-purusha may be neuter. Thus, , WT*r’*% ; »g or. wt (II. 4. 25); but vr«rr (the compound not being Tat-purusha);
 
@@ -4718,7 +4774,8 @@ wr^ri h wottt, rrwjfnf *'3^') 3^ <n
 Mafa ii
 
 23. A Tatpurusha compound ending with the
-word sahhS ? court’ is neuter, provided that it is preceded by (a word synonymous with) the word R&jh, or by a word denot¬ ing a non-human being.
+word sahhS ? court’ is neuter, provided that it is preceded by
+(a word synonymous with) the word R&jh, or by a word denot¬ ing a non-human being.
 
 As * the King's Court.' irwvs*'? * Lord's Court.’
 
@@ -4809,7 +4866,8 @@ Samasas.
 f Bk. II. Ch. IV. § 28-30.
 
 28. Of tbe compounds * hemantasisirau’ and
-' ahoratre’ the gender is like that of the first word; in the Chhandas, (vedas).
+' ahoratre’ the gender is like that of the first word; in the
+Chhandas, (vedas).
 
 tfHnrfuftiTTTgiTt nfanf*r, **Yxt?I inn n
 
@@ -5043,7 +5101,8 @@ vjrti II wrffr TOM u a> xrfq
 33. In the room of *** in oase of its re-employ-
 ment there is the substitution of the gravely accented when the affixes * (V. 3. 10) and (V. 3. 7) follow, and tho affixes w and are anudatta also (gravely accented.)
 
-Thus w* 1 here/ and w?re ‘ honce ’ in the following: —vr^ S?!# ; wsft w* jwt i ‘ Wo live in this (etasmin) village, hap¬
+Thus w* 1 here/ and w?re ‘ honce ’ in the following: —vr^
+S?!# ; wsft w* jwt i ‘ Wo live in this (etasmin) village, hap¬
 
 pily, therefore lot us read with full devotion in this (atra)/ *a*wi«*nrt***VV JvY*o, w cfl i ' Learn from this student Prosody and
 
@@ -5117,7 +5176,8 @@ But + * = w»w« * food ’ is an irregularity.
 
 The employment of *«r» in this shtra indicates tho existenoe of this Paribh&shd. ‘ A bahiraftga substitution of supersedes oven antaraftga rules.’ Because in case this maxim did not exist, the substitution of vww for before v«n» which is taught in this sfttra, would follow already from tho -word ftrfir (before that which is distinguished by an indicatory «’) in this rule, i. vrw would (by maxim * that which is bahiraftga is regarded as not having taken effect, or os not existing, when that which is antaraflga has taken effect ’) first be substituted for boforo * and ttw afterwords for v*.
 
-Why do we say ’ boforo affixes beginning with n ’? Observe ««t ' is eaten.’
+Why do we say ’ boforo affixes beginning with n ’? Observe ««t
+' is eaten.’
 
 Why do wo say ' before affixes having indicatory w ’? Observe
 
@@ -5132,7 +5192,8 @@ follows is the substitute of w* ‘to eat.’
 
 tmwq, trwwwT^, ' he ate.' The w in is servile and indi¬ cates the substitution of tr^ for of tho Aorist (III. 1. 55.) So also in desiderativo, as, ftrvrefw, Fwvrea: FwwreFva ‘ wishes to eat.’
 
-Vart :— The verb is replaced by ww when the affix tv follows Thus w+tt*-f-trw=-ww-f ‘voracious.’
+Vart :— The verb is replaced by ww when the affix tv follows
+Thus w+tt*-f-trw=-ww-f ‘voracious.’
 
 826 Ardhadhatuka-substitutes.
 
@@ -5276,7 +5337,8 @@ av
 optionally the substitute of in the g* (Aorist).
 
 Thus vamfvH or wn*; wiafvvm*? or *rTTT<TT^; wia fv u a or wrxT".
-The verb %% becomes Atmanepadi when preceded by wt (I. 3. 28 ) By s&tra 1.1.14, the Aorist-affixes in the Atmanepada are after tt; and by VI. 4. 37 the a is elided before faq affixes then by VIII. 2. 27 the
+The verb %% becomes Atmanepadi when preceded by wt (I. 3. 28 )
+By s&tra 1.1.14, the Aorist-affixes in the Atmanepada are after tt; and by VI. 4. 37 the a is elided before faq affixes then by VIII. 2. 27 the
 * is elided. Thus an? + f«w + a = ww,
 
 7 tt gfe n y<* u TT^Tft n nr:, *n, ,(wo)n
@@ -5371,7 +5433,8 @@ wfai u wV ww w wtw fawTWT wnFfawt nwfw n
 61. mw is optionally the substitute of in the
 causative fa, when that causative takes the affix san (desiderative) and chan (Aorist.)
 
-wfafa*nwfawfa or wvinf»rmrwfa * he desires bo teach.’- The form is thus evolved : wt + ?«w a wth? (VII. S. 36); then by the rules already stated, we get the above form with the affix w«*. otvqwhrws or ‘ he taught.’ The i ia changed into wr by VI, 1. 48. Thus x + fa*. =• wr + faw_ aw + v + fa WTfa . • This rule applies to the desiderativei of oausatives and aorist of causatives.
+wfafa*nwfawfa or wvinf»rmrwfa * he desires bo teach.’- The form is thus evolved : wt + ?«w a wth? (VII. S. 36); then by the rules already stated, we get the above form with the affix w«*. otvqwhrws or
+‘ he taught.’ The i ia changed into wr by VI, 1. 48. Thus x + fa*. =• wr + faw_ aw + v + fa WTfa . • This rule applies to the desiderativei of oausatives and aorist of causatives.
 
 By. II. Ca. IV. § 52-54.] Ardhadhatuka substitutions.
 
@@ -5532,7 +5595,8 @@ Thus fro+fvrw = (VII. 1. 2.) Then to form the Yuvan descend¬
 
 ent wo add sra by IV. 1. 83. Thus Wvf* + ^ By the present sfttra, this ■are is elided, and we have forsiws both applicable to the father and the son. Other examples can be multiplied.
 
-Why do we say * there is elision only after these words’ ? The Yuvan affix will not be elided after other words. Thus rule IV. 1. 112 says:—' Tne affix ^sr^comes after fu* &c., in forming Gotra.’ wVra +
+Why do we say * there is elision only after these words’ ? The
+Yuvan affix will not be elided after other words. Thus rule IV. 1. 112 says:—' Tne affix ^sr^comes after fu* &c., in forming Gotra.’ wVra +
 
 = wVnr. Now this is neither a word formed by w nor is it the name of a Kshatriya or a Rishij nor any affix having w goes to form it- Therefore the Yuvan affix vw will not be elided after this. Thus (IV.
 
@@ -5544,7 +5608,8 @@ Why do we say * affix denoting Yuvan descendent is elided ? An affix not denotin
 
 V&raarathya.’
 
-Why do we say * Yuvan affix ^nr^and are elided’ ? The other Yuvan affixes under similar oircumstances are not elided. Thus the Yuvan
+Why do we say * Yuvan affix ^nr^and are elided’ ? The other
+Yuvan affixes under similar oircumstances are not elided. Thus the Yuvan
 
 Bk. II. Ch. IV. § 57, 60.J Elision of Yuvan affix.
 
@@ -5552,7 +5617,8 @@ descendent of 5rfw (grandson of 59) will be 5T9T5W« Here the affix 'K’w (IV. 
 
 Vart :—All Yuvan affixes are elided after Gotra words not denot¬ ing Brahmin Gotras; as wVfW* applies equally to father and son ; wrwrfw* father, wtwtFw: son ; niYs«wfxi father, son ; wivrHnrtt father, wml-
 
-wesson. Here, first tw is added by IV. 1. 173, then to denote Yuvan descendent. Then this is elided by the present Vartlka.
+wesson. Here, first tw is added by IV. 1. 173, then to denote
+Yuvan descendent. Then this is elided by the present Vartlka.
 
 n^n II ^ (^T, ^pT -
 
@@ -5623,7 +5689,8 @@ n § II II vrt%:
 
 (*gg: ^rrf^RT^: §pt) n
 
-X»frr* n f^fxwihrvTj! tftsxmnm *yr « , w«u*r*xnyftfsr?f7Ji gn Wji 5dN $<x *573 hw fa a
+X»frr* n f^fxwihrvTj! tftsxmnm *yr « , w«u*r*xnyftfsr?f7Ji gn
+Wji 5dN $<x *573 hw fa a
 
 63. After the word xrc* <£c., there is the luk-
 elision of the Gotra affix, when the word of itself and
@@ -5726,7 +5793,8 @@ qfui u wTfinfjr«T^ q to fiffro* n qat hto *55
 yT II
 
 66. There is luk-elision of the Gotra-affix
-(IV., I. 95) after a word containing many vowels (a poly¬ syllabic word) which denotes the Gotra of the people called "to and *** when the word takes the plural.
+(IV., I. 95) after a word containing many vowels (a poly¬ syllabic word) which denotes the Gotra of the people called
+"to and *** when the word takes the plural.
 
 Bk. II. Cm. IV. § 67, 68.] Elisiow or Gotra affixes.
 
@@ -5756,7 +5824,8 @@ This provents the application of II. 4. 64. Thus nW*»r + ww *» nWairi; plural 
 
 wtw: a fir*rfirvjrj fqnrwrFgvqg 555 hjv gn H*f» u
 
-68 . After the words firs; tout* etc. when used as Dvandva compound, there is the luk-elision of the Gotra affixes, when the compound word takes the plural.
+68 . After the words firs; tout* etc. when used as
+Dvandva compound, there is the luk-elision of the Gotra affixes, when the compound word takes the plural.
 
 Thus fir« + nrw => $Na«fir« (IV. 1. 154). Its plural is tftnroi ftanmnu H- fenronp = firwf«a«is 1 There is elision of fisw. So also wfixfx: plural q‘«iw (IV. 1 . 95) + ; there is
 
@@ -5790,7 +5859,8 @@ rS *»
 69. After the words sa* dc., there is optionally
 luk-elision of the Gotra affix when the words take the plural whether they enter into a Dvandva compound, or are used separately.
 
-Of the -words belonging to this list, three have already been enu¬ merated.in the group of Tika-kitav&di of the last sfttra. The elision is invariable in the Dvandva compound of those three, but when used separately the elision is optional. As, f 3 a«wu*TJ, ttS'K’K^rgwT:, ^wnTfapr-But the plurals of ^aVawiaaa:, the Gotra-derivative of 3 a* (IV. I. 99) is 3 a«r*. or ^sVaarTaait; of wiaarroa: is or wiaqaaan ; of is or wrg*at. The plural of rfa^hsu is or *TTag»?ia:
+Of the -words belonging to this list, three have already been enu¬ merated.in the group of Tika-kitav&di of the last sfttra. The elision is invariable in the Dvandva compound of those three, but when used separately the elision is optional. As, f 3 a«wu*TJ, ttS'K’K^rgwT:, ^wnTfapr-But the plurals of ^aVawiaaa:, the Gotra-derivative of 3 a*
+(IV. I. 99) is 3 a«r*. or ^sVaarTaait; of wiaarroa: is or wiaqaaan ; of is or wrg*at. The plural of rfa^hsu is or *TTag»?ia:
 
 The plural of *T*nK*rf«t is ^»infirn« or wTarrtfsroa:. The plural of ^gset is ywaj 4 *^Ms or gs*.*n.
 
@@ -5814,7 +5884,8 @@ yffa*. 12. wtu$?»h . 13. f*r*Ta. 14. . 15. ,
 
 snaang ) u
 
-11 SO II tT^tRi 11 ^PTfe-egf^^pT, (ggg ^T, ^snSt 1 W:) n 11 WTa^nraVhnvtnfkrift awg wja wn aafn aftfu^ug xjara^aanRw jRraa «nrai 11
+11 SO II tT^tRi 11 ^PTfe-egf^^pT, (ggg ^T, ^snSt 1 W:) n
+11 WTa^nraVhnvtnfkrift awg wja wn aafn aftfu^ug xjara^aanRw jRraa «nrai 11
 
 Bk. II. Ch. IV. 5 70-72.] Elision of Case affixes.
 
@@ -5895,7 +5966,8 @@ wtwi n w£V *jn «rai?r vtRt ’tVcT«, ug
 
 u
 
-7-1. And there is diversely the luk-elision of vr (III. 1. 22) when the affix *s^(III. 1. 131) follows.
+7-1. And there is diversely the luk-elision of vr
+(III. 1. 22) when the affix *s^(III. 1. 131) follows.
 
 By using ' diversely ’ there is elision of when other affixes than ww follow, both in the sacred and pro lane literature; as ‘much cutter’ ( wVg'i-f-'S't ); q*Vg9» ‘ much purifier ' *rvbre: from ‘to drop.’ from ‘to fail,* the *rV being added by (VII. 4. 81).
 
@@ -5947,7 +6019,8 @@ vrFwwrq n vTvt *?«■«» v<nfv*?qt ar^ 11
 
 stood/ srrrg * he gave/ wvrq * he held/ vtwt^ ' he drank,’ • he was.'
 
-Vart :—The verbs m and wr in the aphorism mean the m ‘ to go ' (which is the substitute of and not ‘ to sing/) which also assumes the form «rr. and vr * to drink ’ and not wr * to protect.’ The verbs vt 1 to sing ' and vt ‘ to protect ’ will form their Aorist with f»nr without its elision ; thus tirinftq ‘ he sang,' 1 he protected.’
+Vart :—The verbs m and wr in the aphorism mean the m ‘ to go '
+(which is the substitute of and not ‘ to sing/) which also assumes the form «rr. and vr * to drink ’ and not wr * to protect.’ The verbs vt 1 to sing ' and vt ‘ to protect ’ will form their Aorist with f»nr without its elision ; thus tirinftq ‘ he sang,' 1 he protected.’
 
 In the Atmanepada the Fvw is not elided ; thus vnnvTai vrV
 
@@ -6057,7 +6130,8 @@ voured. * Here, after the. verb all tense-affixes are elided, and the Perfect of
 nfw: n '-gcqqTS’wrvsTV! gvq tjw *rafk u
 
 82. There is luk-elision of (the feminine
-termination) and s’* (the case-affixes) after an Avyaya or Indeclinable.
+termination) and s’* (the case-affixes) after an Avyaya or
+Indeclinable.
 
 Thus, riawg * in that hall \ Here the Indeclinable aw* there, does not take the feminine termination, although it is equivalent to u * qTq ' in that.’ So also $?**t * having done ’ ttjwt &c. Here the caseaffix is elided.
 
@@ -6074,7 +6148,8 @@ This debars luk-elision which was to have taken place by the las stttra; instead
 
 Substitution of case affixes. [Bk. II. Ca. IV. § 84, 85.
 
-Why do we say 'after words ending in short w'? .Because after Avyayibh&va compound ending in any other vowels there is not substitu¬ tion, but there is total-elision of the case-affixes; as wfveft, raf'r$*TT«ih
+Why do we say 'after words ending in short w'? .Because after
+Avyayibh&va compound ending in any other vowels there is not substitu¬ tion, but there is total-elision of the case-affixes; as wfveft, raf'r$*TT«ih
 
 But the ablative case-affix is not elided after Avyayibhava com¬ pound ending in short w , Dor is there the ^substitution ; as
 
@@ -6131,7 +6206,8 @@ Dsu of Rotura
 
 “A book that is shut is but a block ”
 
-aT GOVT. OF INDIA 'Cv AT Department of Archaeology ^ NEW DELHL V
+aT GOVT. OF INDIA 'Cv
+AT Department of Archaeology ^ NEW DELHL V
 
 •* V ' . ' .r- •. y •
 

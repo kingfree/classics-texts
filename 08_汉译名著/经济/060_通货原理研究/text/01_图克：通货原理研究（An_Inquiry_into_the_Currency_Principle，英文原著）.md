@@ -33,7 +33,8 @@ CURRENCY    PRINCIPLE.
 
 LONDON :
 
-Printed  by  A.  SPOTTISWOODF., New.  Street- Square.
+Printed  by  A.  SPOTTISWOODF.,
+New.  Street- Square.
 
 AN
 
@@ -67,7 +68,8 @@ T-r
 
 PREFACE.
 
-SOME  part  of  the  following  pages  was  written  immediately after  the  appearance  of  the  reports  of  the committee  of  the  House  of  Commons  on  Banks  of Issue,  and  the  greater  part  has  since  been  put  together without  any  definite  view  to  publication.  The  reason which  has  determined  me  in  now  publishing  them  is, that  whether  the  views  here  presented  be  assented to  or  not,  they  are  such,  I  think,  as  ought  not  to be  wholly  overlooked  in  the  consideration  of  the measures  which  the  government  has  announced  its intention  of  proposing  to  Parliament  in  the  course of  the  present  session,  with  a  view  to  placing  the banking  system  of  the  United  Kingdom  on  an  improved and  permanent  footing.
+SOME  part  of  the  following  pages  was  written  immediately after  the  appearance  of  the  reports  of  the committee  of  the  House  of  Commons  on  Banks  of
+Issue,  and  the  greater  part  has  since  been  put  together without  any  definite  view  to  publication.  The  reason which  has  determined  me  in  now  publishing  them  is, that  whether  the  views  here  presented  be  assented to  or  not,  they  are  such,  I  think,  as  ought  not  to be  wholly  overlooked  in  the  consideration  of  the measures  which  the  government  has  announced  its intention  of  proposing  to  Parliament  in  the  course of  the  present  session,  with  a  view  to  placing  the banking  system  of  the  United  Kingdom  on  an  improved and  permanent  footing.
 
 Some  of  the  points  which  I  have  endeavoured  to establish  may  probably  be  thought  not  to  be  made out  with  sufficient  fulness  of  explanation,  and  doubtless on  several  of  the  topics  a  more  exhaustive process  of  proof  and  illustration  might  be  required for  the  purpose  of  anticipating  and  answering  objections. But  such  a  process  could  not  be  comprised within  a  readable  compass.  It  would  require  a  book instead  of  a  pamphlet.
 
@@ -81,8 +83,10 @@ One  of  the  great  difficulties  of  dealing  with  the subject  about  to  be
 
 This  consists  in  a  shifting  of  the  meaning  of  the term,  when  applied  indiscriminately  in  the  same argument  to  designate  things  and  processes  totally distinct.
 
-It  will  be  seen  in  the  course  of  this  discussion  how much  of  the  obscurity  and  perplexity  and  error,  in which  the  objects  of  inquiry  are  involved,  may  be traced  to  the  vague  and  ambiguous  language  commonly employed  in  treating  of  them  :  such  for  instance as  "  gold  and  silver,"  "  the  precious  metals,"  and "  bullion,"  used  indiscriminately  and  synonymously with  "money"  and  "currency;"  the  terms  " money and  currency"  employed  when  "capital"  is  meant.
-"Issues  of  paper,"  meaning  bank  notes,  for  mere advances  of  capital  where  no  bank  notes  pass ;  —  the "  value  of  money  or  currency,"  for  the  rate  of  interest or  discount.  "  Abundance  and  cheapness,  or  scarcity and  dearriess  of  money,"  to  signify  a  lower  or  a higher  rate  of  interest,  or  a  tendency  to  either.  And
+It  will  be  seen  in  the  course  of  this  discussion  how much  of  the  obscurity  and  perplexity  and  error,  in which  the  objects  of  inquiry  are  involved,  may  be traced  to  the  vague  and  ambiguous  language  commonly employed  in  treating  of  them  :  such  for  instance as  "  gold  and  silver,"  "  the  precious  metals,"  and
+"  bullion,"  used  indiscriminately  and  synonymously with  "money"  and  "currency;"  the  terms  " money and  currency"  employed  when  "capital"  is  meant.
+"Issues  of  paper,"  meaning  bank  notes,  for  mere advances  of  capital  where  no  bank  notes  pass ;  —  the
+"  value  of  money  or  currency,"  for  the  rate  of  interest or  discount.  "  Abundance  and  cheapness,  or  scarcity and  dearriess  of  money,"  to  signify  a  lower  or  a higher  rate  of  interest,  or  a  tendency  to  either.  And
 
 PREFACE.  Vll
 
@@ -193,7 +197,8 @@ B    4
 
 8  METALLIC    CIRCULATION.
 
-lating  currency  to  the  same  amount ;  and  that  a  favourable exchange,  causing  an  importation  of  the  metals  to  a  given amount,  would  cause  an  expansion  of  the  circulating  currency to  the  same  amount.  If  the  currency  of  the  metropolis consisted  of  gold,  an  adverse  exchange,  causing  an exportation  of  gold  to  the  amount  of  1,000,000/.,  would withdraw  from  circulation  one  million  of  sovereigns."  — TORRENS.  Letter  to  Lord  Melbourne,  pp.  29,  30.
+lating  currency  to  the  same  amount ;  and  that  a  favourable exchange,  causing  an  importation  of  the  metals  to  a  given amount,  would  cause  an  expansion  of  the  circulating  currency to  the  same  amount.  If  the  currency  of  the  metropolis consisted  of  gold,  an  adverse  exchange,  causing  an exportation  of  gold  to  the  amount  of  1,000,000/.,  would withdraw  from  circulation  one  million  of  sovereigns."  —
+TORRENS.  Letter  to  Lord  Melbourne,  pp.  29,  30.
 
 "  The  amount  of  the  import  or  export  of  the  precious metals,  is  a  pretty  sure  measure  of  what  would  have  been  the increase  or  decrease  of  the  amount  of  a  metallic  currency."—— S.  J.  LOYD.  Further  Reflections  on  the  Currency,  page  34.
 
@@ -370,7 +375,8 @@ A  moment's  consideration  must  be  sufficient  to satisfy  any  one  that  it
 
 All  the  larger  amounts  might  be,  and  most  probably would  be,  supplied  by  cheques  and  bills  of  exchange and  settlements.
 
-The  employment  of  the  higher  denominations  of Bank  of  England  notes  is  chiefly  for  the  following purposes :  —
+The  employment  of  the  higher  denominations  of
+Bank  of  England  notes  is  chiefly  for  the  following purposes :  —
 
 1.  Collection  of  the  public  revenue,  and  the  pay-
 ment of  it  into  the  Exchequer.
@@ -427,7 +433,8 @@ CHAP.  V.
 
 DEPOSITS   AND   CHEQUES.
 
-AMONG  the  contrivances  which  the  currency  theory allows  to  be  the  means  of  dispensing  with  the  use  of money,  although  it  will  not  admit  that  they  perfectly perform  the  functions  of  money,  are  deposits  or lodgements  in  banks,  subject  to  certain  stipulations  of repayment.  In  the  examination  by  the  Committees  on Banks  of  Issue  in  1840,  there  seems  to  have  been  a great  waste  of  time  and  temper  in  the  discussion  of  the question,  whether  deposits  should  be  considered  as currency,  and  as  performing  the  functions  of  money.
+AMONG  the  contrivances  which  the  currency  theory allows  to  be  the  means  of  dispensing  with  the  use  of money,  although  it  will  not  admit  that  they  perfectly perform  the  functions  of  money,  are  deposits  or lodgements  in  banks,  subject  to  certain  stipulations  of repayment.  In  the  examination  by  the  Committees  on
+Banks  of  Issue  in  1840,  there  seems  to  have  been  a great  waste  of  time  and  temper  in  the  discussion  of  the question,  whether  deposits  should  be  considered  as currency,  and  as  performing  the  functions  of  money.
 
 There  is  an  obvious  objection  to  speaking  of  deposits in  general  terms  as  performing  the  functions of  money,  inasmuch  as  deposits  are  of  different  descriptions as  to  the  conditions  of  repayment  attaching to  them.  But  supposing  the  deposits  to  be  strictly payable  on  demand,  there  is  still  an  apparent  impropriety in  ascribing  to  them  qua  deposits  a  direct agency  or  activity.
 
@@ -440,7 +447,8 @@ c  4
 
 24  DEPOSITS    AND    CHEQUES.
 
-the  use  of  stamped  receipts,  inasmuch  as  the  books  of the  bankers  serve  as  evidence  of  the  payment.  They obviate  the  risk  of  robbery  or  fire,  which  attends  the possession  of  bank  notes  by  persons  not  having  the accommodation  of  strong  and  fire-proof  safes.  The cheque  books  of  the  drawers  serve  also  to  preserve  a counterpart  of  all  the  particulars  of  the  payment,  and so  assist  in  tracing  error  or  irregularity,  if  there  be any,  in  the  payment  or  in  the  entry  of  it.  And  the use  of  crossed  cheques,  as  far  as  regards  the  London bankers  who  resort  to  the  clearing-house,  admits  of the  drawers  of  such  cheques  adjusting  their  receipts and  payments  between  the  opening  of  business  and half-past  three  or  four  o'clock,  so  as  that  their  banker shall  have  only  the  balance  to  pay,  or  receive,  or  set off.  Some  or  all  of  these  advantages,  with  possibly others,  which  may  exist  and  may  have  escaped  my observation,  are  sufficient  to  account  for  the  great and  increasing  tendency  to  the  employment  of  cheques in  preference  to  bank  notes  in  the  pecuniary  transactions of.  the  metropolis  and  of  the  metropolitan district.*  Independently  of  the  greater  convenience which  is  found  to  attach  to  the  use  of  cheques  instead of  bank  notes,  by  persons  who  are  in  the  habit  of employing  bankers,  the  employment  of  bankers  by persons,  whether  traders  or  not,  of  the  middle  classes (the  upper  classes  of  course,  all,  or  nearly  all,  employ bankers),  is  daily  gaining  ground,  and  this  is  an  additional cause  of  the  displacement  of  bank  notes  by cheques.
+the  use  of  stamped  receipts,  inasmuch  as  the  books  of the  bankers  serve  as  evidence  of  the  payment.  They obviate  the  risk  of  robbery  or  fire,  which  attends  the possession  of  bank  notes  by  persons  not  having  the accommodation  of  strong  and  fire-proof  safes.  The cheque  books  of  the  drawers  serve  also  to  preserve  a counterpart  of  all  the  particulars  of  the  payment,  and so  assist  in  tracing  error  or  irregularity,  if  there  be any,  in  the  payment  or  in  the  entry  of  it.  And  the use  of  crossed  cheques,  as  far  as  regards  the  London bankers  who  resort  to  the  clearing-house,  admits  of the  drawers  of  such  cheques  adjusting  their  receipts and  payments  between  the  opening  of  business  and half-past  three  or  four  o'clock,  so  as  that  their  banker shall  have  only  the  balance  to  pay,  or  receive,  or  set off.  Some  or  all  of  these  advantages,  with  possibly others,  which  may  exist  and  may  have  escaped  my observation,  are  sufficient  to  account  for  the  great and  increasing  tendency  to  the  employment  of  cheques in  preference  to  bank  notes  in  the  pecuniary  transactions of.  the  metropolis  and  of  the  metropolitan district.*  Independently  of  the  greater  convenience which  is  found  to  attach  to  the  use  of  cheques  instead of  bank  notes,  by  persons  who  are  in  the  habit  of employing  bankers,  the  employment  of  bankers  by persons,  whether  traders  or  not,  of  the  middle  classes
+(the  upper  classes  of  course,  all,  or  nearly  all,  employ bankers),  is  daily  gaining  ground,  and  this  is  an  additional cause  of  the  displacement  of  bank  notes  by cheques.
 
 There  is  every  reason  to  believe  that  a  much  larger
 
@@ -557,7 +565,8 @@ As  illustrative  of  the  position  for  which  Mr.  Leatham  contends,  and  c
 
 "  For  a  great  number  of  years,  it  had  been  the  custom  of merchants  to  pay  the  clothiers  in  small  bills  of  10/.,  151.,  201. , and  so  up  to  100/.,  drawn  at  two  months  after  date  on  London bankers.  I  have  always  considered  this  the  best  part  of our  paper  currency,  ranking  next  to  gold  ;  the  bills  existing only  for  limited  periods,  and  acquiring  increased  security  as they  pass  from  hand  to  hand  by  endorsement.  From  the unreasonably  high  stamp  laid  on  small  bills  in  1815,  the merchants  have  ceased  to  pay  in  bills,  but  pay  notes  instead, requiring  2d.  in  the  pound  for  cash  from  the  receiver  ;  and  I find  the  revenue  has  much  decreased  in  consequence  in  this class  of  stamps." — pp.  44,  45.
 
-Mr.  Lewis  Loyd,  when  examined  by  the  House  of Lords'  Committee  on  the  Resumption  of  Cash  Payments in  1819,  gave  the  following  evidence: —
+Mr.  Lewis  Loyd,  when  examined  by  the  House  of
+Lords'  Committee  on  the  Resumption  of  Cash  Payments in  1819,  gave  the  following  evidence: —
 
 Qu.  9.  At  the  time  when  you  began  business  in  Manchester, in  1792,  were  there  any  country  banks  which  issued notes  in  that  town,  or  in  any  other  part  of  Lancashire  ?
 
@@ -631,7 +640,9 @@ Circulation  of  the  Country,"  p.  17.
 
 BILLS    OF    EXCHANGE.  31
 
-If,  according  to  the  currency  theory,  the  circumstance that  written  promises  to  pay  being  after  date or  sight,  and  to  order,  and  therefore  requiring  an endorsement,  are  disqualified  from  being  considered as  performing  the  functions  of  money,  on  what  ground is  it  that  bank  post  bills,  which  are  after  sight  and  to order,  have  been  always  included  in  the  returns  of the  circulation  of  the  Bank  of  England  ?  They  are by  their  form  strictly  bills  of  exchange,  being  not only  after  sight  and  to  order,  but  commonly  used  for transmission  by  post ;  and  if  these  are  considered  to be  part  of  the  circulation,  on  what  ground  are  the bills  of  the  Bank  of  Ireland,  and  of  the  chartered Banks  of  Scotland,  and  of  such  banks  throughout  the United  Kingdom  as  are  of  undoubted  credit,  not  included in  the  return  of  the  country  circulation?  This applies  indeed  only  to  short-dated  bills  of  the  most unquestioned  credit;  longer-dated  bills,  of  more doubtful  security,  seem  to  have  been  alone  in  the view  of  those  persons  who  assert  the  exclusive  title  of bank  notes  to  be  considered  as  money.  Bills  of  this description,  that  is  long-dated  bills,  are  sometimes not  used  for  purposes  of  circulation, — they  are  simply written  evidence  of  a  debt  which  is  discharged  at maturity,  without  passing  into  third  hands.  I  will not  stop  now  to  enter  into  the  distinction  between long  and  short-dated  bills  in  the  comparison  with bank  notes,  and  between  bills  drawn  by  bankers,  and bills  by  merchants  or  dealers  on  dealers.  It  is  a sufficient  negative  of  the  main  proposition  on  which the  currency  theory  rests,  to  have  shown  that  shortdated  bills  of  exchange  are  substitutes  not  only  for coin,  but  for  bank  notes.
+If,  according  to  the  currency  theory,  the  circumstance that  written  promises  to  pay  being  after  date or  sight,  and  to  order,  and  therefore  requiring  an endorsement,  are  disqualified  from  being  considered as  performing  the  functions  of  money,  on  what  ground is  it  that  bank  post  bills,  which  are  after  sight  and  to order,  have  been  always  included  in  the  returns  of the  circulation  of  the  Bank  of  England  ?  They  are by  their  form  strictly  bills  of  exchange,  being  not only  after  sight  and  to  order,  but  commonly  used  for transmission  by  post ;  and  if  these  are  considered  to be  part  of  the  circulation,  on  what  ground  are  the bills  of  the  Bank  of  Ireland,  and  of  the  chartered
+Banks  of  Scotland,  and  of  such  banks  throughout  the
+United  Kingdom  as  are  of  undoubted  credit,  not  included in  the  return  of  the  country  circulation?  This applies  indeed  only  to  short-dated  bills  of  the  most unquestioned  credit;  longer-dated  bills,  of  more doubtful  security,  seem  to  have  been  alone  in  the view  of  those  persons  who  assert  the  exclusive  title  of bank  notes  to  be  considered  as  money.  Bills  of  this description,  that  is  long-dated  bills,  are  sometimes not  used  for  purposes  of  circulation, — they  are  simply written  evidence  of  a  debt  which  is  discharged  at maturity,  without  passing  into  third  hands.  I  will not  stop  now  to  enter  into  the  distinction  between long  and  short-dated  bills  in  the  comparison  with bank  notes,  and  between  bills  drawn  by  bankers,  and bills  by  merchants  or  dealers  on  dealers.  It  is  a sufficient  negative  of  the  main  proposition  on  which the  currency  theory  rests,  to  have  shown  that  shortdated  bills  of  exchange  are  substitutes  not  only  for coin,  but  for  bank  notes.
 
 If,  as  a  last  resort  in  the  argument,  it  be  said  that bills  of  exchange  require  the  intervention  of  bank notes  for  the  ultimate  payment,  the  answer  is,  that this  is  a  mere  fiction,  for  that  in  fact  the  adjustment takes  place  by  settlement,  and  that  a  small  amount  of
 
@@ -657,15 +668,43 @@ SUMER.
 
 IT  is  of  the  greatest  importance  to  a  clear  view  of the  working  of  the  present  system  that  the  distinctive characters  of  the  instruments  of  interchange  should be  observed  and  defined.  Dr.  Adam  Smith  has  noticed the  distinction,  and  has  accordingly,  in  his  views of  the  operation  of  paper  money,  steered  clear  of  the confusion  between  currency  and  capital  which  pervades and  disfigures  nearly  all  modern  reasonings  on the  subject.
 
-"  The  circulation  of  every  country,"  Dr.  Smith observes,  "  may  be  considered  as  divided  into  two "  different  branches . —  the  circulation  of  the  dealers "  with  one  another,  and  the  circulation  between  the "  dealers  and  the  consumers.  Though  the  same  pieces
+"  The  circulation  of  every  country,"  Dr.  Smith
+observes,  "  may  be  considered  as  divided  into  two
+"  different  branches . —  the  circulation  of  the  dealers
+"  with  one  another,  and  the  circulation  between  the
+"  dealers  and  the  consumers.  Though  the  same  pieces
 
 D
 
 34  DISTINCTION   OF   CIRCULATION.
 
-"  of  money,  whether  paper  or  metal,  may  be  em-"  ployed,  sometimes  in  the  one  circulation  and  some-"  times  in  the  other,  yet  as  both  are  constantly "  going  on  at  the  same  time,  each  requires  a  certain "  stock  of  money  of  one  kind  or  another  to  carry  it "  on.  The  value  of  the  goods  circulated  between  the "  different  dealers  with  one  another  never  can  exceed "  the  value  of  those  circulated  between  the  dealers "  and  the  consumers,  whatever  is  bought  by  the "  dealers  being  ultimately  destined  to  be  sold  to  the "  consumers.  Paper  money  may  be  so  regulated  as "  either  to  confine  itself  very  much  to  the  circulation "  between  the  different  dealers,  or  to  extend  itself "  likewise  to  a  great  part  of  that  between  the  dealers "  and  the  consumers.  When  no  bank  notes  are  cir-"  culated  under  ten  pounds  value,  as  in  London, "  paper  money  confines  itself  very  much  to  the  circu-"  lation  between  the  dealers.  When  a  ten  pound "  bank  note  comes  into  the  hands  of  a  consumer  he "  is  generally  obliged  to  change  it  at  the  first  shop "  where  he  has  occasion  to  purchase  five  shillings' "  worth  of  goods,  so  that  it  often  returns  into  the "  hands  of  a  dealer  before  the  consumer  has  spent  a "  fortieth  part  of  the  money."  *
+"  of  money,  whether  paper  or  metal,  may  be  em-
+"  ployed,  sometimes  in  the  one  circulation  and  some-
+"  times  in  the  other,  yet  as  both  are  constantly
+"  going  on  at  the  same  time,  each  requires  a  certain
+"  stock  of  money  of  one  kind  or  another  to  carry  it
+"  on.  The  value  of  the  goods  circulated  between  the
+"  different  dealers  with  one  another  never  can  exceed
+"  the  value  of  those  circulated  between  the  dealers
+"  and  the  consumers,  whatever  is  bought  by  the
+"  dealers  being  ultimately  destined  to  be  sold  to  the
+"  consumers.  Paper  money  may  be  so  regulated  as
+"  either  to  confine  itself  very  much  to  the  circulation
+"  between  the  different  dealers,  or  to  extend  itself
+"  likewise  to  a  great  part  of  that  between  the  dealers
+"  and  the  consumers.  When  no  bank  notes  are  cir-
+"  culated  under  ten  pounds  value,  as  in  London,
+"  paper  money  confines  itself  very  much  to  the  circu-
+"  lation  between  the  dealers.  When  a  ten  pound
+"  bank  note  comes  into  the  hands  of  a  consumer  he
+"  is  generally  obliged  to  change  it  at  the  first  shop
+"  where  he  has  occasion  to  purchase  five  shillings'
+"  worth  of  goods,  so  that  it  often  returns  into  the
+"  hands  of  a  dealer  before  the  consumer  has  spent  a
+"  fortieth  part  of  the  money."  *
 
-There  can  be  no  doubt  that  the  distinction  here made  is  substantially  correct.  Bearing  in  mind  this distinction,  the  reason  is  obvious  why,  as  far  as  relates to  the  interchange  between  dealers  and  consumers (including  the  payment  of  wages,  which  constitute the  principal  means  of  the  consumers),  coin,  and  the smaller  denomination  of  notes  serving  as  coin,  are essential  to  such  interchange,  and  why,  consequently, if  those  smaller  notes  are  withdrawn,  their  place  must be  supplied  by  coin ;  but  not  so  as  regards  the  interchange between  dealers  and  dealers.  Bank  notes  are
+There  can  be  no  doubt  that  the  distinction  here made  is  substantially  correct.  Bearing  in  mind  this distinction,  the  reason  is  obvious  why,  as  far  as  relates to  the  interchange  between  dealers  and  consumers
+(including  the  payment  of  wages,  which  constitute the  principal  means  of  the  consumers),  coin,  and  the smaller  denomination  of  notes  serving  as  coin,  are essential  to  such  interchange,  and  why,  consequently, if  those  smaller  notes  are  withdrawn,  their  place  must be  supplied  by  coin ;  but  not  so  as  regards  the  interchange between  dealers  and  dealers.  Bank  notes  are
 
 *   "Wealth  of  Nations/'  M'Culloch's  Edition,  pp.  141, 142.
 
@@ -709,7 +748,8 @@ Among  the  country  bankers  of  England  I  have selected  the  evidence  of  
 
 BY    THE    FOREIGN   EXCHANGES.  39
 
-both  theoretically  and  practically,  than  he  is  with the  subject  of  banking.  By  his  position  formerly  he was  in  intimate  communication  with  Lord  Liverpool and  Mr.  Huskisson.  He  was  examined  by  the  Bullion Committee  in  1819.  He  was  an  adherent  to  the principles  of  the  late  Mr.  Ricardo ;  and  he  expressed opinions  of  the  desirableness  of  having  the  circulation of  bank  notes  regulated  by  a  view  to  the  foreign exchanges.*  But  what  is  the  result  of  his  very  large experience  as  a  banker  ?
+both  theoretically  and  practically,  than  he  is  with the  subject  of  banking.  By  his  position  formerly  he was  in  intimate  communication  with  Lord  Liverpool and  Mr.  Huskisson.  He  was  examined  by  the  Bullion
+Committee  in  1819.  He  was  an  adherent  to  the principles  of  the  late  Mr.  Ricardo ;  and  he  expressed opinions  of  the  desirableness  of  having  the  circulation of  bank  notes  regulated  by  a  view  to  the  foreign exchanges.*  But  what  is  the  result  of  his  very  large experience  as  a  banker  ?
 
 477.  {Chairman.}  Do  you  conceive  that,  generally  speaking,
 there  is  an  insuperable  difficulty  in  country  banks  exercising such  a  controul  over  their  own  issues,  as  to  reduce  them  to some  extent  during  a  period  of  adverse  foreign  exchange?
@@ -846,20 +886,25 @@ the  circulation  of  the  Bank  of  England  ought  to  be  made  to vary  in  
 
 No,  I  do  not  go  so  far  as  that ;  my  opinion  is  that  the country  circulation  does  not  affect  the  foreign  exchanges,  because it  is  a  different  kind  of  circulation ;  the  foreign  exchanges are,  we  all  know,  affected  in  various  ways,  but  I  do not  think  they  are  affected  by  the  country  circulation,  and  I have  looked  attentively  at  that  question.
 
-The  evidence  of  Mr.  Gilbart,  of  the  London  and Westminster  Bank,  of  Mr.  Hobhouse,  of  a  bank  at Bath;  and  of  Mr.  Rodwell,  of  a  bank  at  Ipswich,  is full  of  information  as  to  the  circumstances  which  in-
+The  evidence  of  Mr.  Gilbart,  of  the  London  and
+Westminster  Bank,  of  Mr.  Hobhouse,  of  a  bank  at
+Bath;  and  of  Mr.  Rodwell,  of  a  bank  at  Ipswich,  is
+full  of  information  as  to  the  circumstances  which  in-
 
 BY   THE   FOREIGN   EXCHANGES.  43
 
 fluence  and  limit  the  country  circulation  without  the possibility  of  reference  to  the  exchanges.  But  as  these gentlemen  do  not  profess  ever  to  have  entertained  an opinion  of  its  being  desirable,  if  it  were  practicable, to  regulate  the  country  circulation  by  the  foreign  exchanges, I  have  preferred  a  reference  to  Mr.  Stuckey's evidence,  he  having  entertained  and  professed  an opinion  that  it  was  desirable,  but  had  made  the  discovery, confirmed  by  long  experience  on  a  very  extensive scale,  of  its  utter  impracticability.
 
-Mr.  Gurney  was  examined  on  this  point  by  the Committee  on  the  Bank  Charter  in  1832.  I  have before  had  occasion  to  notice  his  evidence  at  some length*,  and  will  now  only  refer  to  the  concluding part  of  it :  —
+Mr.  Gurney  was  examined  on  this  point  by  the
+Committee  on  the  Bank  Charter  in  1832.  I  have before  had  occasion  to  notice  his  evidence  at  some length*,  and  will  now  only  refer  to  the  concluding part  of  it :  —
 
 Does  it  not  follow  from  what  you  have  said,  that  an over-issue  of  notes  of  country  bankers  cannot  easily  be effected  ?
 
 My  belief  is  that  it  cannot  be  effected  by  any  act  of  the country  bankers.
 
 As  far  as  this  point  is  concerned,  it  might  perhaps be  deemed  to  be  sufficiently  proved  by  the  evidence already  adduced.  But  not  the  evidence  only  on  this point  is  confirmed,  but  also  much  additional  light  is thrown  on  the  distinction  between  capital  and  currency, by  a  view  of  the  Scotch  system  of  banking.
-The  examinations  of  some  of  the  managers  of  the Scotch  banks  by  the  Committee  in  1841,  are  accordingly well  worthy  of  attention  as  illustrative  of  that distinction.
+The  examinations  of  some  of  the  managers  of  the
+Scotch  banks  by  the  Committee  in  1841,  are  accordingly well  worthy  of  attention  as  illustrative  of  that distinction.
 
 *  "  History  of  Prices,"  vol.  iii.  p.  193.
 
@@ -872,7 +917,8 @@ AND  DISTINCTION  BETWEEN  CAPITAL  AND  CURRENCY.
 
 THE  evidence  of  Mr.  Alexander  Blair,  treasurer  and manager  of  the  Bank  of  Scotland,  which  is  the  oldest of  the  chartered  banks,  having  been  established  in 1695,  and  which  appears  to  be  conducted  with  great ability  and  prudence,  is  full  of  valuable  information as  to  the  machinery  and  working  of  the  Scotch  system of  banking.
 
-He  mentions  a  curious  fact  relating  to  the  mode  in which  the  balances  resulting  from  the  exchanges twice  a  week  among  the  banks  are  adjusted  by  the means  of  exchequer  bills  which,  to  the  amount  of 450,000^.,  they  hold  for  that  express  purpose.  Here we  have  exchequer  bills  answering  all  the  purposes that  Bank  of  England  notes  at  the  clearing  house  in London  do.
+He  mentions  a  curious  fact  relating  to  the  mode  in which  the  balances  resulting  from  the  exchanges twice  a  week  among  the  banks  are  adjusted  by  the means  of  exchequer  bills  which,  to  the  amount  of 450,000^.,  they  hold  for  that  express  purpose.  Here we  have  exchequer  bills  answering  all  the  purposes that  Bank  of  England  notes  at  the  clearing  house  in
+London  do.
 
 Mr.  Blair  also  states  that  seven  millions  in  amount of  notes  is  found  to  be  requisite  in  order  to  keep  up  an average  circulation  of  three  millions,  —  a  very  curious fact,  as  it  appears  that  the  stamp  duty  is  paid  upon the  whole  stock,  whether  in  the  hands  of  the  public or  within  the  walls  of  the  banks,  and  that  the  whole amount  is  out  in  circulation  for  a  few  days  at  two seasons  of  the  year.
 
@@ -954,7 +1000,8 @@ I  cannot  see  that  I  bring  any  currency  down ;  it  is  merely a  payment
 2096.  Will  you  describe  in  what  way  your  reserves  are
 usually  kept  ?
 
-In  easy  negociable  securities,  such  as  exchequer  bills  and short-dated  bills  of  exchange,  money  lying  in  our  banker's hands  in  London,  and  in  other  parties'  hands  in  London, and  money  lying  in  our  agents'  hands  in  Edinburgh  and Glasgow,  and  other  places.
+In  easy  negociable  securities,  such  as  exchequer  bills  and short-dated  bills  of  exchange,  money  lying  in  our  banker's hands  in  London,  and  in  other  parties'  hands  in  London, and  money  lying  in  our  agents'  hands  in  Edinburgh  and
+Glasgow,  and  other  places.
 
 2097.  Suppose  you  sell  so  many  thousand  exchequer  bills
 either  in  London  or  in  Edinburgh,  of  course  the  proceeds  of those  exchequer  bills  are  placed  to  the  credit  of  your  agent, whether  your  Edinburgh  agent  or  your  London  agent  ?
@@ -1007,7 +1054,9 @@ country  ?
 
 It  is  rather  more  the  payment  of  a  debt  due  by  some  parties in  Ayrshire  to  some  parties  in  London.
 
-Mr.  Kennedy  is  right  :  the  operation  is  the  mere  3o  *=• transfer  of  a  debt.  The  Ayrshire  bank  is  creditor  of a  bank  in  London  to  the  amount  of  1000/.,  and  passes  &s*- 'its  draft  on  London  for  that  sum  ;  the  person  or  firm that  takes  and  pays  for  the  draft  of  the  Ayrshire bank  has  a  payment  to  make  to  his  correspondent  in London.  The  transactions  balance  each  other.  The ultimate  balances,  as  between  Scotland  and  England, must  be  adjusted  by  an  increase  or  diminution  of  the funds  possessed  in  England  by  the  Scotch  banks  ; and  in  some  cases,  although  not  frequent,  nor  to  any considerable  amount,  there  may  be  a  transmission  of Bank  of  England  notes  or  coin.
+Mr.  Kennedy  is  right  :  the  operation  is  the  mere  3o  *=• transfer  of  a  debt.  The  Ayrshire  bank  is  creditor  of a  bank  in  London  to  the  amount  of  1000/.,  and  passes  &s*- 'its  draft  on  London  for  that  sum  ;  the  person  or  firm that  takes  and  pays  for  the  draft  of  the  Ayrshire bank  has  a  payment  to  make  to  his  correspondent  in
+London.  The  transactions  balance  each  other.  The ultimate  balances,  as  between  Scotland  and  England, must  be  adjusted  by  an  increase  or  diminution  of  the funds  possessed  in  England  by  the  Scotch  banks  ; and  in  some  cases,  although  not  frequent,  nor  to  any considerable  amount,  there  may  be  a  transmission  of
+Bank  of  England  notes  or  coin.
 
 Notwithstanding  the  clearness  of  this  evidence,  the following  questions  put  by  the  Committee,  as  to  the distinction  between  capital  and  currency,  in  the  subsequent examination  of  Mr.  Anderson,  manager  of the  Glasgow  Union  Banking  Company,  will  show  the little  impression  produced  by  it  on  the  examiners  :  —
 
@@ -1174,11 +1223,14 @@ E  3
 
 verbal  criticism.  The  confounding  of  one  with  the other  is  a  prolific  source  of  fallacy  in  reasoning,  and of  error  in  practical  application,  in  questions  relating to  the  management  or  regulation  of  banks.
 
-Of  this  a  striking  instance  was  exhibited  in  the  reasons adduced  by  the  advocates  of  the  currency  theory, in  justification  of  the  advances  made  by  the  Bank  of England  in  1835,  against  the  deposits  on  the  West India  loan.  The  justification  proceeded  on  the  ground that,  but  for  those  advances,  the  currency  would  have been  unduly  contracted.  What  the  notion  could  be  of undue  contraction  of  the  currency,  that  is,  of  an  inconvenient want  of  bank  notes  in  the  hands  of  the public  or  of  the  bankers,  as  long  as  any  amount  might be  obtained  by  discount  at  4  per  cent.,  passes  all reasonable  comprehension.  The  truth  is,  that  it  was wholly  a  question  of  disposable  capital;  and  was  it possible  to  imagine  that  there  could  be  any  danger  of an  insufficiency  of  it,  at  a  time  when  the  disposal  of it  was  so  recklessly  going  forward  in  credits  to  America ?  While  as  regards  the  circulation  or  currency, there  is  every  reason  to  believe,  on  a  view  of  the  state of  things  at  that  time,  that  the  amount  would  have been  neither  more  nor  less  than  it  was,  whether  the advances  had  been  made  or  withheld.
+Of  this  a  striking  instance  was  exhibited  in  the  reasons adduced  by  the  advocates  of  the  currency  theory, in  justification  of  the  advances  made  by  the  Bank  of
+England  in  1835,  against  the  deposits  on  the  West
+India  loan.  The  justification  proceeded  on  the  ground that,  but  for  those  advances,  the  currency  would  have been  unduly  contracted.  What  the  notion  could  be  of undue  contraction  of  the  currency,  that  is,  of  an  inconvenient want  of  bank  notes  in  the  hands  of  the public  or  of  the  bankers,  as  long  as  any  amount  might be  obtained  by  discount  at  4  per  cent.,  passes  all reasonable  comprehension.  The  truth  is,  that  it  was wholly  a  question  of  disposable  capital;  and  was  it possible  to  imagine  that  there  could  be  any  danger  of an  insufficiency  of  it,  at  a  time  when  the  disposal  of it  was  so  recklessly  going  forward  in  credits  to  America ?  While  as  regards  the  circulation  or  currency, there  is  every  reason  to  believe,  on  a  view  of  the  state of  things  at  that  time,  that  the  amount  would  have been  neither  more  nor  less  than  it  was,  whether  the advances  had  been  made  or  withheld.
 
 CHAP.  X.
 
-CHARGES  AGAINST  THE  MANAGEMENT  OF  THE  BANK OF  ENGLAND.
+CHARGES  AGAINST  THE  MANAGEMENT  OF  THE  BANK
+OF  ENGLAND.
 
 THE  foregoing  extracts  from  the  examinations  of  the country  bankers  give  the  evidence  of  witnesses  who, while  explaining  the  working  of  the  country  bank system,  offer  no  opinion,  adverse  or  otherwise,  as  to
 
@@ -1186,7 +1238,8 @@ OF   THE   BANK   OF    ENGLAND.  55
 
 the  management  of  the  Bank  of  England.  But  there are  witnesses  before  that  Committee  who,  while  giving very  elaborate  evidence,  comprising  highly  interesting details,  serving  to  exhibit  what,  from  their  regularity, may  be  deemed  to  be  laws  determining  the  variations of  the  country  circulation,  change  the  whole  course of  their  reasoning  when  they  give  their  opinion  upon the  conduct  of  the  Bank  of  England.
 
-They  charge  that  institution  with  being  the  main cause,  by  undue  expansion  and  subsequent  contraction of  its  issues,  of  causing  the  alternations  of  excitement and  depression  which  have  characterised  the  commercial state  of  this  country  of  late  years.  And  a  whole host  of  writers,  some  as  partisans  of  the  joint  stock banks,  others  unconnected  with  any  banks,  are  loud  in their  declamations  against  what  appears  in  their  eyes the  monster  monopoly  of  the  Bank  of  England ;  contending, as  they  do,  that  whereas  the  country  banks of  issue  are  limited  as  to  any  power  of  adding  to  the circulation,  no  limitation  exists  to  the  power  of  the Bank  of  England  to  make  any  addition  to  its  issues, which  a  view  to  the  interests  of  its  proprietors  may dictate ;  that  it  can  purchase  exchequer  bills  and  other government  securities  and  bullion,  and  discount  bills, and  make  advances  to  any  amount  that  may  suit  its convenience,  against  issues  of  its  notes ;  and  that  if then  the  exchanges  become  adverse,  and  its  bullion goes  out,  it  puts  on  the  screw,  to  the  great  derangement of  all  commercial  operations.
+They  charge  that  institution  with  being  the  main cause,  by  undue  expansion  and  subsequent  contraction of  its  issues,  of  causing  the  alternations  of  excitement and  depression  which  have  characterised  the  commercial state  of  this  country  of  late  years.  And  a  whole host  of  writers,  some  as  partisans  of  the  joint  stock banks,  others  unconnected  with  any  banks,  are  loud  in their  declamations  against  what  appears  in  their  eyes the  monster  monopoly  of  the  Bank  of  England ;  contending, as  they  do,  that  whereas  the  country  banks of  issue  are  limited  as  to  any  power  of  adding  to  the circulation,  no  limitation  exists  to  the  power  of  the
+Bank  of  England  to  make  any  addition  to  its  issues, which  a  view  to  the  interests  of  its  proprietors  may dictate ;  that  it  can  purchase  exchequer  bills  and  other government  securities  and  bullion,  and  discount  bills, and  make  advances  to  any  amount  that  may  suit  its convenience,  against  issues  of  its  notes ;  and  that  if then  the  exchanges  become  adverse,  and  its  bullion goes  out,  it  puts  on  the  screw,  to  the  great  derangement of  all  commercial  operations.
 
 The  evidence  of  Mr.  Hobhouse  and  Mr.  Gilbart  furnishes striking  instances  of  the  mode  of  reasoning by  which  it  is  attempted  to  be  shown  that,  while  the country  banks  are  perfectly  powerless  in  any  attempt to  regulate  their  issues,  the  Bank  of  England  is  all powerful,  and  can  enlarge  and  contract  its  circulation at  pleasure,  subject  only  to  an  ultimate  limitation  by the  exhaustion  of  its  treasure.
 
@@ -1240,15 +1293,18 @@ The  most  extraordinary  part  of  the  charge  against the  Bank  of  England 
 
 OF   THE    BANK    OF    ENGLAND.  59
 
-The  gold  comes  into  the  Bank  sometimes  from  the internal  circulation,  and  in  that  case  it  is  paid  in  as  a matter  of  course  ;  sometimes  it  comes  in  as  bullion from  abroad  in  the  shape  of  sovereigns  which  had been  previously  exported,  there  being  no  seignorage; and  in  such  case  also  it  is  quite  obvious  that  the  Bank must  be  passive  in  receiving  them  and  in  paying  for them  either  in  notes  or  in  a  boo\  credit.  But  take the  case  of  uncoined  gold.  If  the  Bank  objected  to buy  it,  it  might  be  taken  to  the  Mint  by  the  importer, and  when  coined  paid  into  the  Bank.  Mr.  Hobhouse says  that  it  would  not  be  taken  of  necessity  to  the Mint,  because  there  might  be  no  want  of  it  in  the circulation.  This  would  be  true  if  it  could  only  find vent  in  the  circulation  as  currency,  meaning  for  retail purposes,  those  being  the  only  purposes  for  which coins  circulate.  But  the  importer  requires  the  use of  it  as  capital,  and  if  the  Bank  will  not  buy  it  as bullion  he  must  submit  to  the  delay  of  having  it coined,  so  that  he  might  pay  it  into  the  Bank,  and thus  by  a  small  sacrifice  of  interest  get  the  command of  his  capital.  The  Bank,  therefore,  in  buying  the bullion  at  '61.  17 s.  9d.  per  ounce  spares  the  importers this  round-about  process,  it  is,  moreover,  to  be  observed, that  the  Bank  is  by  its  constitution  a  dealer  in bullion,  and  if  it  were  not,  some  other  establishment would  be.
+The  gold  comes  into  the  Bank  sometimes  from  the internal  circulation,  and  in  that  case  it  is  paid  in  as  a matter  of  course  ;  sometimes  it  comes  in  as  bullion from  abroad  in  the  shape  of  sovereigns  which  had been  previously  exported,  there  being  no  seignorage; and  in  such  case  also  it  is  quite  obvious  that  the  Bank must  be  passive  in  receiving  them  and  in  paying  for them  either  in  notes  or  in  a  boo\  credit.  But  take the  case  of  uncoined  gold.  If  the  Bank  objected  to buy  it,  it  might  be  taken  to  the  Mint  by  the  importer, and  when  coined  paid  into  the  Bank.  Mr.  Hobhouse says  that  it  would  not  be  taken  of  necessity  to  the
+Mint,  because  there  might  be  no  want  of  it  in  the circulation.  This  would  be  true  if  it  could  only  find vent  in  the  circulation  as  currency,  meaning  for  retail purposes,  those  being  the  only  purposes  for  which coins  circulate.  But  the  importer  requires  the  use of  it  as  capital,  and  if  the  Bank  will  not  buy  it  as bullion  he  must  submit  to  the  delay  of  having  it coined,  so  that  he  might  pay  it  into  the  Bank,  and thus  by  a  small  sacrifice  of  interest  get  the  command of  his  capital.  The  Bank,  therefore,  in  buying  the bullion  at  '61.  17 s.  9d.  per  ounce  spares  the  importers this  round-about  process,  it  is,  moreover,  to  be  observed, that  the  Bank  is  by  its  constitution  a  dealer  in bullion,  and  if  it  were  not,  some  other  establishment would  be.
 
-So  inconsistent,  indeed,  are  the  charges  against  the Bank  of  England  with  reference  to  its  supposed management  of  the  circulation,  that  while  the  country bankers  are  charging  it  with  issuing  its  notes  in excess  by  purchases  of  bullion,  the  partisans  of  the currency  principle,  that  is,  of  a  metallic  variation, consider  it  to  be  an  imputation  upon  the  present system  or  upon  the  management,  that  an  import  of bullion  is  not  attended  with  a  corresponding  increase in  the  circulation.
+So  inconsistent,  indeed,  are  the  charges  against  the
+Bank  of  England  with  reference  to  its  supposed management  of  the  circulation,  that  while  the  country bankers  are  charging  it  with  issuing  its  notes  in excess  by  purchases  of  bullion,  the  partisans  of  the currency  principle,  that  is,  of  a  metallic  variation, consider  it  to  be  an  imputation  upon  the  present system  or  upon  the  management,  that  an  import  of bullion  is  not  attended  with  a  corresponding  increase in  the  circulation.
 
 60  THE    BANK   OF   ENGLAND
 
 CHAP.  XL
 
-THE  BANK  OF  ENGLAND  HAS  NOT  THE  POWEK  TO  ADD TO  THE  CIRCULATION.
+THE  BANK  OF  ENGLAND  HAS  NOT  THE  POWEK  TO  ADD
+TO  THE  CIRCULATION.
 
 FROM  the  description  which  has  been  given  (at  p.  21.) of  the  employment  of  bank  notes  when  issued  and circulating  out  of  the  walls  of  the  Bank,  it  must  be evident  that  the  uses  of  them  are  such,  the  purposes for  which  they  are  wanted  so  defined  and  limited, that  in  no  case  could  the  Bank,  by  its  own  volition, add  one  hundred  thousand  pounds,  perhaps not  one  hundred  pounds  to  the  amount  already  in circulation  among  the  public.  I  do  not  mean  that the  Bank  might  not  enter  into  some  spontaneous operation  which  should  be  of  such  a  nature  as  to  require notes  to  pass  out  of  its  hands  without  being  returned on  the  same  or  the  following  day  in  the  shape of  deposits  or  of  a  demand  for  bullion.  The  nature of  the  transaction  might  be  such  as  to  require  a lodgement  of  the  bank  notes  in  the  exchequer  or  in the  hands  of  agents  or  of  bankers  for  a  few  days.
 What  I  do  mean  to  say  is,  that  the  notes  would,  in such  case,  inevitably  return  to  the  Bank  as  deposits, or,  what  comes  to  the  same  thing,  be  idle  in  the  tills of  the  bankers,  without  having  performed  any  of  the functions  of  money  in  the  transactions  of  purchase  or of  payment,  distinct  from  that  to  which  they  had  been specifically  applied.  I  quoted  on  a  former  occasion* an  opinion  of  Mr.  Gurney's  delivered  in  1833,  that while  the  transactions  of  London  are  abundantly  supplied with  notes,  the  effect  of  an  additional  5,000,000/. would  be,  that  it  would  remain  inoperative  or  rather idle  in  the  tills  of  the  bankers.
@@ -1257,7 +1313,8 @@ What  I  do  mean  to  say  is,  that  the  notes  would,  in such  case,  inevi
 
 CANNOT   ADD   TO   THE    CIRCULATION.  61
 
-In  the  evidence  before  the  Committee  of  1840  on Banks  of  Issue,  the  question  of  the  power  of  the  Bank to  increase  the  circulation  is  raised  in  a  form  which admits  of  a  further  illustration  of  the  negative  of  the existence  of  such  power.  It  is  to  be  borne  in  mind that  the  following  questions  and  answers  involve  a reference  to  the  effect  of  the  supposed  operation  of the  Bank  of  England  on  prices,  as  well  as  on  the amount  of  the  circulation  and  on  the  rate  of  interest.
+In  the  evidence  before  the  Committee  of  1840  on
+Banks  of  Issue,  the  question  of  the  power  of  the  Bank to  increase  the  circulation  is  raised  in  a  form  which admits  of  a  further  illustration  of  the  negative  of  the existence  of  such  power.  It  is  to  be  borne  in  mind that  the  following  questions  and  answers  involve  a reference  to  the  effect  of  the  supposed  operation  of the  Bank  of  England  on  prices,  as  well  as  on  the amount  of  the  circulation  and  on  the  rate  of  interest.
 My  immediate  object  in  the  quotation  is  to  show  that the  Bank  could  not  add  by  the  operation  to  the amount  of  its  outstanding  notes  in  circulation.
 
 The  following  questions  by  Sir  Robert  Peel,  and answers  by  Mr.  Page,  had  been  preceded  by  a  question which  assumed  the  Bank  to  have  20,000,000/.  of  notes in  circulation,  and  10,000,000/.  of  coin  in  its  coffers.
@@ -1275,10 +1332,12 @@ prices  while  they  remained  out  ?
 
 They  would  not  remain  out  for  any  length  of  time.
 
-If  Mr.  Page  had  confined  himself  to  that  part  of  his answer  which  I  have  marked  with  italics  he  would have  been  correct.  The  sovereigns,  not  being  wanted in  the  circulation,  would  return  to  the  Bank  to  increase the  deposits  ;  and  then,  if  the  following  question, instead  of  "  833.  They  would  return  to  the  Bank "  because  they  would  have  depreciated  the  currency  ;
+If  Mr.  Page  had  confined  himself  to  that  part  of  his answer  which  I  have  marked  with  italics  he  would have  been  correct.  The  sovereigns,  not  being  wanted in  the  circulation,  would  return  to  the  Bank  to  increase the  deposits  ;  and  then,  if  the  following  question, instead  of  "  833.  They  would  return  to  the  Bank
+"  because  they  would  have  depreciated  the  currency  ;
 "  but  would  they  not  affect  prices  while  they  remained "  out  ?"  which  assumes  that  they  would  have  entered into  the  circulation  as  currency  —  if  instead  of  this erroneous  assumption,  the  question  had  been  why  or  in what  sense  the  sovereigns  would  not  be  wanted  and would  return  to  the  Bank,  the  proper  answer  would have  been,  that  the  circulation  of  sovereigns  is  wanted chiefly,  if  not  exclusively,  for  purposes  of  income,  including wages,  and  of  expenditure,  and  not  as  instruments for  transfers  of  capital.  It  is  in  the  retail trade  between  dealer  and  consumer  that  coins  are principally  used.  Now,  as  it  does  not  appear  why any  additional  demand  in  the  retail  trade  should  be caused  by  this  forced  issue  of  sovereigns  by  the  way of  loan  on  mortgage,  they  would,  in  all  probability, as  being  most  inconvenient  instruments  for  a  mere advance  of  capital,  return  to  the  Bank  as  deposits.
 
-By  the  supposition  it  is  a  forced  operation  of  the Bank.  In  effecting  its  purpose  of  making  advances to  that  extent  on  mortgage,  it  would  have  to  displace the  existing  capital  (because  the  hypothesis assumes  that  things  were  in  a  sound  and  quiescent state,  in  other  words,  in  equilibria,  there  being  no new  circumstances  to  induce  fresh  borrowers  on  that description  of  securities  at  the  existing  rate  of  interest) which  had  been  previously  advanced  and  was  absorbed
+By  the  supposition  it  is  a  forced  operation  of  the
+Bank.  In  effecting  its  purpose  of  making  advances to  that  extent  on  mortgage,  it  would  have  to  displace the  existing  capital  (because  the  hypothesis assumes  that  things  were  in  a  sound  and  quiescent state,  in  other  words,  in  equilibria,  there  being  no new  circumstances  to  induce  fresh  borrowers  on  that description  of  securities  at  the  existing  rate  of  interest) which  had  been  previously  advanced  and  was  absorbed
 
 CANNOT   ADD    TO   THE    CIRCULATION.  63
 
@@ -1287,7 +1346,8 @@ in  mortgages.  This  could  not  be  effected  without  a great  reduction  in 
 The  mortgagees  being  unexpectedly,  and  to  them . inconveniently,  paid  off,  would  of  course  seek  other investments ;  but  these  they  would  not  readily  find, unless  by  offers  of  capital  at  a  still  lower  rate  o£ interest.  This  would  only  remove  the  difficulty  of finding  employment  for  the  capital  by  a  single  step, or  rather  merely  shift  it ;  for  whatever  securities were  purchased  by  the  capitalists  whose  mortgages had  been  paid  off  and  transferred  to  the  Bank,  would set  afloat  just  so  much  capital  as  would  be  produced by  the  transfer  of  those  securities.
 
 The  result  would  not  be  materially  varied  if  the  supposed advances  made  by  the  Bank  on  mortgage  were to  parties  who  were  buying  land  speculatively  or  otherwise. There  would,  of  course,  while  the  operation  was in  progress,  be  a  temporary  rise  in  the  number  of  years' purchase  of  landed  property.  In  this  case  the  sellers  of the  land  would  probably,  after  paying  off  in  cum - brances,  seek  investment  for  the  remainder  of  the amount  in  securities  at  home  or  abroad,  and  would,  in the  first  instance,  with  the  mortgagees  who  were  paid off,  deposit  the  sovereigns  so  received  at  their  banker's.
-In  either  or  both  cases,  the  deposits  in  the  Bank  of England  or  other  banks  would  be  increased.  The deposits  so  accumulated  would,  by  the  operation  of  a greatly  reduced  rate  of  interest,  gradually  find  employment as  capital  at  home  or  abroad,  without necessarily  having  in  the  mean  time  produced  the slightest  effect  in  increasing  the  amount  of  the  circulation or  depreciating  the  currency,  as  by  the  question
+In  either  or  both  cases,  the  deposits  in  the  Bank  of
+England  or  other  banks  would  be  increased.  The deposits  so  accumulated  would,  by  the  operation  of  a greatly  reduced  rate  of  interest,  gradually  find  employment as  capital  at  home  or  abroad,  without necessarily  having  in  the  mean  time  produced  the slightest  effect  in  increasing  the  amount  of  the  circulation or  depreciating  the  currency,  as  by  the  question
 
 64  THE    BANK    OF   ENGLAND
 
@@ -1296,7 +1356,13 @@ reducing  the  rate  of  interest.
 
 I  have  been  the  rather  induced  to  remark  upon  the opinion  of  Sir  Robert  Peel,  as  conveyed  by  his  question No.  832.,  because  it  should  seem  that  the  examinations of  the  Committee  on  Banks  of  Issue,  of which  he  was  a  member  and  in  which  he  took  part, had  not  shaken  his  belief  that  it  was  in  the  power of  the  Bank,  by  an  attempt  at  a  forced  issue,  to  increase the  amount  of  the  circulation  either  in  gold or  bank  notes,  and  so  to  depreciate  the  currency.  On the  last  day  of  the  session  of  1842,  Sir  Robert  Peel, after  remarking  on  the  tendency  of  the  improvements effected  by  his  tariff  to  mitigate  the  existing  distress, concluded  with  saying,  —
 
-"  I  admit  that  there  are  modes  by  which  a  tem-"  porary  prosperity  might  be  created.  I  might  create "  a  temporary  prosperity  by  the  issue  of  11.  notes, "  and  by  encouraging  the  Bank  to  make  large  issues "  of  paper ;  but  such  a  prosperity  would  be  wholly "  delusive.  It  is  much  wiser,  in  my  opinion,  to "  abstain  from  the  application  of  the  stimulus."  *
+"  I  admit  that  there  are  modes  by  which  a  tem-
+"  porary  prosperity  might  be  created.  I  might  create
+"  a  temporary  prosperity  by  the  issue  of  11.  notes,
+"  and  by  encouraging  the  Bank  to  make  large  issues
+"  of  paper ;  but  such  a  prosperity  would  be  wholly
+"  delusive.  It  is  much  wiser,  in  my  opinion,  to
+"  abstain  from  the  application  of  the  stimulus."  *
 
 The  effect  of  the  issue  of  five  millions  being  in  11. notes  instead  of  sovereigns  would  be  so  far,  and  only  so far  different,  that  although  they  would  not,  provided they  were  issued  on  securities,  form  an  addition  to the  amount  of  the  circulation,  there  might  be  such  a preference  on  the  part  of  the  public  for  11.  notes  over sovereigns,  that  gold  coin  would  go  back  to  the  Bank instead  of  the  small  notes.
 
@@ -1310,7 +1376,8 @@ under  encouragement  from  government,  would  in  the next  degree  be  effect
 
 Now,  whatever  may  be  the  ultimate  permanent effects  of  a  fall  in  the  rate  of  interest  on  the  prosperity of  the  country,  it  is  quite  clear  that  temporary prosperity  is  not  the  necessary  or  immediate  consequence of  a  greatly  reduced  rate.  At  the  time when  Sir  Robert  Peel  made  the  remark  which  I  have quoted,  namely,  in  August,  1842,  the  rate  of  interest had  fallen  below  what  it  had  been  for  several  years before,  and  most  assuredly  nothing  like  a  return  of prosperity,  however  short-lived,  had  yet  manifested itself.  He  cannot,  therefore,  any  longer  have  supposed, whatever  may  have  been  his  impression  when examining  Mr.  Page  two  years  before,  the  rate  of interest  being  then  still  comparatively  high,  that mere  advances  on  securities,  that  is,  loans  or  discounts by  the  Bank  (always  assuming  that  the  securities  are unexceptionable)  could  have  the  desired  effect.  How he  would  have  proposed  the  extra  issue  to  be  made, with  the  view  of  creating  temporary  prosperity,  does not  appear.
 
-The  object  of  tracing  thus  far  the  operation,  hypothetically  suggested  by  Sir  Robert  Peel,  is  to  show that  the  Bank  of  England  cannot,  any  more  than the  country  banks,  at  its  pleasure,  or  for  the  purpose of  employing  productively,  that  is,  in  securities, a  larger  than  usual  proportion  of  its  deposits  or  of  its bullion,  cause  an  enlargement  of  the  circulation ;  and that  the  usual  phraseology,  by  which  the  Bank  of England  and  the  country  banks  are  said  to  enlarge their  circulation  as  a  voluntary  act,  is  incorrect,  so  far as  implying  a  power  which  they  do  not  possess  of directly  adding  to  the  amount  of  bank  notes  remaining out  in  circulation,  passing  from  hand  to  hand
+The  object  of  tracing  thus  far  the  operation,  hypothetically  suggested  by  Sir  Robert  Peel,  is  to  show that  the  Bank  of  England  cannot,  any  more  than the  country  banks,  at  its  pleasure,  or  for  the  purpose of  employing  productively,  that  is,  in  securities, a  larger  than  usual  proportion  of  its  deposits  or  of  its bullion,  cause  an  enlargement  of  the  circulation ;  and that  the  usual  phraseology,  by  which  the  Bank  of
+England  and  the  country  banks  are  said  to  enlarge their  circulation  as  a  voluntary  act,  is  incorrect,  so  far as  implying  a  power  which  they  do  not  possess  of directly  adding  to  the  amount  of  bank  notes  remaining out  in  circulation,  passing  from  hand  to  hand
 
 F
 
@@ -1321,7 +1388,8 @@ among  the  public,  and  performing  the  functions  of money  in  daily  trans
 It  is  possible  that,  coincidently  with  this  operation of  the  Bank  in  a  sudden  forced  advance  of 5,000,000£.  on  mortgage,  there  might  be  circumstances in  progress,  such  as  an  extension  of  trade and  a  rise  of  prices,  or  a  state  of  discredit  of  country bank  paper,  which  might  absorb  a  part  of  the  extra sum  issued  by  the  Bank  ;  in  which  case  a  part  only of  that  extra  sum  would  return  to  the  Bank,  some  of it  as  deposits,  and  some  of  it  to  be  exchanged  for notes,  the  gold  not  being  wanted  for  internal  purposes.
 But,  under  the  circumstances  here  supposed,  an  increased amount  of  bank  notes  would,  but  for  this operation  of  the  Bank,  have  been  called  forth,  either  by depositors  or  by  discounts,  or  by  an  influx  of  bullion.
 
-The  conclusion  from  the  view  here  presented  is,  that neither  the  country  banks  nor  the  Bank  of  England have  a  direct  power  (their  advances  being  on  securities, and  the  paper  convertible)  of  enlarging  their circulation  ;  and  that  the  inference,  from  the  mere  fact of  an  increase  or  diminution  of  the  amount  of  bank notes  in  circulation,  as  being  an  indication  of  a  designed enlargement  or  contraction  of  issue  by  the Bank  of  England  to  the  extent  of  the  difference,  proceeds on  a  false  analogy  by  neglecting  a  consideration of  the  distinction  between  issues  used  synonymously with  advances  "  on  securities,"  and  issues  of  government bank  notes  or  assignats.  It  is  only  the  latter description  of  circulation  of  bank  notes  which  admits of  being  increased  in  amount  at  the  will  of  the  issuers.
+The  conclusion  from  the  view  here  presented  is,  that neither  the  country  banks  nor  the  Bank  of  England have  a  direct  power  (their  advances  being  on  securities, and  the  paper  convertible)  of  enlarging  their circulation  ;  and  that  the  inference,  from  the  mere  fact of  an  increase  or  diminution  of  the  amount  of  bank notes  in  circulation,  as  being  an  indication  of  a  designed enlargement  or  contraction  of  issue  by  the
+Bank  of  England  to  the  extent  of  the  difference,  proceeds on  a  false  analogy  by  neglecting  a  consideration of  the  distinction  between  issues  used  synonymously with  advances  "  on  securities,"  and  issues  of  government bank  notes  or  assignats.  It  is  only  the  latter description  of  circulation  of  bank  notes  which  admits of  being  increased  in  amount  at  the  will  of  the  issuers.
 
 67
 
@@ -1330,7 +1398,9 @@ CHAP.  XII.
 ON   TUB    CONNECTION   BETWEEN   THE    AMOUNT    OF   THE
 CURRENCY   AND    THE   PRICES   OF   COMMODITIES.
 
-A  GREAT  part  of  the  examination  of  witnesses  by  the Committee  of  the  House  of  Commons  on  Banks  of Issue  in  1840  was  directed  to  the  eliciting  of  opinions as  to  the  terms  by  which  the  various  kinds  of  instruments of  exchange  should  be  designated  and  classified.
+A  GREAT  part  of  the  examination  of  witnesses  by  the
+Committee  of  the  House  of  Commons  on  Banks  of
+Issue  in  1840  was  directed  to  the  eliciting  of  opinions as  to  the  terms  by  which  the  various  kinds  of  instruments of  exchange  should  be  designated  and  classified.
 The  witnesses  were  severally  called  upon  to  define  the sense  in  which  they  used  the  terms  "  money,  currency, and  circulation,"  and  to  say  whether  they  included deposits  in  the  Bank  and  bills  of  exchange  under  any or  all  these  terms.
 
 The  importance  which  was  attached  to  the  attempt at  settling  those  definitions  seems  to  have  arisen  from an  opinion  which  prevailed  evidently  among  the  members of  the  Committee  *,  that,  by  arriving  at  a  conclusion as  to  what  part  of  the  various  forms  of  paper credit  should  be  considered  exclusively  as  money  or
@@ -1352,7 +1422,8 @@ This  erroneous  impression  arises  from  a  neglect of  the  consideration  of
 
 AND   PRICES    OF    COMMODITIES.  69
 
-Mr.  Porter  who,  in  the  chapter  on  Currency,  in  his highly  valuable  work  "  On  the  Progress  of  the Nation,"  attributes  to  the  amount  of  the  circulation great  influence  on  prices,  contents  himself  with  observing, "  It  is  not  necessary  to  explain,  at  any  length, in  what  manner  excessive  issues  of  currency  tend  to raise  the  general  prices  of  goods."*  Now  an  explanation, however  brief,  of  this  point  was  exactly  the thing  wanted.  And  I  cannot  help  thinking,  that  if he  had  suffered  himself  to  pause  and  reflect  upon  it, he  could  hardly  have  failed  to  modify  the  opinion  he has  there  expressed  of  the  influence  of  the  amount of  the  currency  on  prices,  and  he  would  possibly  have been  led  to  distrust  the  correctness  of  the  view  presented by  the  table  which  he  has  inserted  in  illustration of  his  opinion  of  that  connection..
+Mr.  Porter  who,  in  the  chapter  on  Currency,  in  his highly  valuable  work  "  On  the  Progress  of  the
+Nation,"  attributes  to  the  amount  of  the  circulation great  influence  on  prices,  contents  himself  with  observing, "  It  is  not  necessary  to  explain,  at  any  length, in  what  manner  excessive  issues  of  currency  tend  to raise  the  general  prices  of  goods."*  Now  an  explanation, however  brief,  of  this  point  was  exactly  the thing  wanted.  And  I  cannot  help  thinking,  that  if he  had  suffered  himself  to  pause  and  reflect  upon  it, he  could  hardly  have  failed  to  modify  the  opinion  he has  there  expressed  of  the  influence  of  the  amount of  the  currency  on  prices,  and  he  would  possibly  have been  led  to  distrust  the  correctness  of  the  view  presented by  the  table  which  he  has  inserted  in  illustration of  his  opinion  of  that  connection..
 
 A  moment's  consideration  will  serve  to  show  the importance  of  the  distinction  to  which  I  have  here alluded.
 
@@ -1390,7 +1461,10 @@ acts  directly  as  an  originating  cause  on  prices  and incomes,  constituti
 
 In  a  convertible  state  of  the  currency,  given the  actual  and  contingent  supply  of  commodities,  the greater  or  less  demand  will  depend,  not  upon  the total  quantity  of  money  in  circulation,  but  upon  the quantity  of  money  constituting  the  revenues,  valued in  gold,  of  the  different  orders  of  the  state  under  the head  of  rents,  profits,  salaries,  and  wages,  destined  for current  expenditure.
 
-Dr.  Adam  Smith,  in  the  passage  which  I  have  before quoted  from  him  (at  p.  34.)  observes :  "  The  value  of "  the  goods  circulated  between  the  different  dealers "  never  can  exceed  the  value  of  those  circulated  be-"  tween  the  dealers  and  the  consumers  ;  whatever  is "  bought  by  the  dealers  being  ultimately  destined  to  be "  sold  to  the  consumers."  Assuredly,  then,  the  prices at  which  the  commodities  have  gone  into  consumption, the  result  of  them  constituting  the  return  for the  capital  expended  in  the  production,  may  be  considered with  greater  propriety  than  any  other  description as  general  prices.
+Dr.  Adam  Smith,  in  the  passage  which  I  have  before quoted  from  him  (at  p.  34.)  observes :  "  The  value  of "  the  goods  circulated  between  the  different  dealers
+"  never  can  exceed  the  value  of  those  circulated  be-
+"  tween  the  dealers  and  the  consumers  ;  whatever  is
+"  bought  by  the  dealers  being  ultimately  destined  to  be "  sold  to  the  consumers."  Assuredly,  then,  the  prices at  which  the  commodities  have  gone  into  consumption, the  result  of  them  constituting  the  return  for the  capital  expended  in  the  production,  may  be  considered with  greater  propriety  than  any  other  description as  general  prices.
 
 The  cost  of  production  will  determine  whether  and to  what  extent  the  supply  will  be  continued,  but  the extent  of  the  effectual  demand,  in  a  given  state  of the  supply,  will  be  measured  by  the  prices  which  the consumers  may  be  able  and  willing  to  pay.  Now,  the power  of  purchase  by  the  consumers  depends  upon their  incomes ;  and  the  measure  of  the  extent  and  of the  exercise  of  such  power  is,  as  has  just  been  observed, in  that  portion  of  their  revenues  which  is destined  for  expenditure  in  objects  of  immediate consumption.
 
@@ -1408,7 +1482,22 @@ As  an  instance  of  the  false  practical  conclusions  to which  the  currenc
 
 AND   PRICES    OF    COMMODITIES.  73
 
-"  A  buys  cotton  of  B  at  10  per  cent,  in  advance "  on  the  previous  price,  payable  at  three  months,  and 11  gives  his  acceptance  for  the  amount.  At  the  close "  of  this  period,  or  after  one  or  more  renewals,  the  bill "  must  be  paid  out  of  the  currency  in  existence  ;  and  if "  there  is  not  enough  money  to  sustain  such  a  price,  a "  fall  in  prices  must  ensue,  and  B  will  suffer  from  his "  bargain.  But  further,  if  the  advanced  price  has "  become  general,  a  stimulus  will  be  given  to  the "  importation  of  cotton,  a  check  to  its  exportation,  or "  to  that  of  articles  manufactured  from  it,  and  the  final "  result  will  probably  be  a  fall  below  the  original  price, "  commensurate  with  or  perhaps  greater  than  the "  original  rise.  This  imaginary  case  may  be  taken  as "  a  fair  representation  of  the  usual  effect  of  bills  of "  exchange  on  price."
+"  A  buys  cotton  of  B  at  10  per  cent,  in  advance
+"  on  the  previous  price,  payable  at  three  months,  and
+11  gives  his  acceptance  for  the  amount.  At  the  close
+"  of  this  period,  or  after  one  or  more  renewals,  the  bill
+"  must  be  paid  out  of  the  currency  in  existence  ;  and  if
+"  there  is  not  enough  money  to  sustain  such  a  price,  a
+"  fall  in  prices  must  ensue,  and  B  will  suffer  from  his
+"  bargain.  But  further,  if  the  advanced  price  has
+"  become  general,  a  stimulus  will  be  given  to  the
+"  importation  of  cotton,  a  check  to  its  exportation,  or
+"  to  that  of  articles  manufactured  from  it,  and  the  final
+"  result  will  probably  be  a  fall  below  the  original  price,
+"  commensurate  with  or  perhaps  greater  than  the
+"  original  rise.  This  imaginary  case  may  be  taken  as
+"  a  fair  representation  of  the  usual  effect  of  bills  of
+"  exchange  on  price."
 
 The  bills  of  exchange  are  here  supposed  to  have an  effect  on  price,  that  is,  to  be  a  cause  of  price ; whereas  the  very  reverse  is  the  fact.  The  bills  of exchange,  so  far  from  being  a  cause,  are  the  effect of  price.  The  prospect  of  advantage  supplies  the motive,  and  the  credit  of  the  buyer  constitutes  the power  of  purchase,  while  the  bill  of  exchange  is  a mere  written  evidence  or  acknowledgment  of  the debt,  accompanied  with  a  promise  to  pay  the  amount at  some  definite  period.  If  A,  the  buyer  at  the advanced  price,  has  not  under-estimated  the  supply, or  over-estimated  the  consumption,  the  manufacturer must  give  the  advanced  price,  and,  by  his  acceptance or  cheque,  enable  A  to  discharge  his  acceptance  at the  time  of  its  becoming  due,  with  a  profit,  or,  by the  supposition,  without  loss.  But  if  A  has  been mistaken  in  his  view  of  the  supply,  actual  and  contingent, compared  with  the  rate  of  consumption,  the price  will  fall,  and  he  will  suffer  from  his  bargain  ; and  if  he  trades  upon  a  large  proportion  of  borrowed capital  and  the  loss  be  heavy,  he  will  fail.
 
@@ -1429,8 +1518,12 @@ AND   PRICES   OF    COMMODITIES.  75
 
 pockets  of  the  consumers  destined  for  expenditure  in that  article.  And  the  eventual  fall  of  price  will  not  be from  deficiency  of  the  quantity  of  currency  in  the country  to  sustain  the  advance,  as  supposed  in  the foregoing  passage,  but  from  the  inability  or  unwillingness of  the  consumer  to  pay  the  advanced  price,  and from  a  restoration,  actual  or  expected,  of  the  usual  or a  greater  supply.
 
-But  then  follows  a  passage  which  shows  that  in that  which  I  have  just  quoted,  the  effect  ascribed  to bills  of  exchange  on  prices  is  supposed  to  arise  from the  circumstance,  not  of  their  creation,  but  of  their changing  hands  by  indorsements  :  "A  large  propor-"  tion  of  bills  are  drawn  and  paid  which  have  no  effect "  on  the  currency  whatever.  Thus  let  A  sell  coffee  to  B "  at  three  months,  and  at  a  fair  current  price,  draw  for "  the  amount,  and  keep  the  bill  in  his  portfolio  until "vjduej  it  is  clear  that  the  result  will  be  the  same  as  if "  he  had  given  a  simple  credit  for  the  same  period.
-"  The  economy  in  the  use  of  money  will  commence "  when  he  makes  a  payment  to  C  by  means  of  an "  indorsement,  and  will  be  repeated  as  often  as  the  bill, "  by  a  repetition  of  this  process,  changes  hands.  Thus "  even  purchases  on  credit,  at  advanced  prices,  against "  which  bills  are  drawn,  may  be  made  without  any  new "  creation  of  money ,  and  without  the  necessity  of  em-"  ploying  an  economising  expedient."
+But  then  follows  a  passage  which  shows  that  in that  which  I  have  just  quoted,  the  effect  ascribed  to bills  of  exchange  on  prices  is  supposed  to  arise  from the  circumstance,  not  of  their  creation,  but  of  their changing  hands  by  indorsements  :  "A  large  propor-
+"  tion  of  bills  are  drawn  and  paid  which  have  no  effect "  on  the  currency  whatever.  Thus  let  A  sell  coffee  to  B "  at  three  months,  and  at  a  fair  current  price,  draw  for "  the  amount,  and  keep  the  bill  in  his  portfolio  until "vjduej  it  is  clear  that  the  result  will  be  the  same  as  if "  he  had  given  a  simple  credit  for  the  same  period.
+"  The  economy  in  the  use  of  money  will  commence
+"  when  he  makes  a  payment  to  C  by  means  of  an
+"  indorsement,  and  will  be  repeated  as  often  as  the  bill, "  by  a  repetition  of  this  process,  changes  hands.  Thus "  even  purchases  on  credit,  at  advanced  prices,  against "  which  bills  are  drawn,  may  be  made  without  any  new
+"  creation  of  money ,  and  without  the  necessity  of  em-"  ploying  an  economising  expedient."
 
 The  advance  in  the  price  paid  for  cotton  in  the  first of  the  hypothetical  cases  stated,  and  the  fair  price  at which  the  coffee  is  in  the  second  case  supposed  to have  been  sold,  should  seem  upon  the  face  of  the statements  to  be  essential  conditions  of  the  cases ;  but the  two  concluding  sentences  are  calculated  to  remove that  impression,  and  to  lead  to  the  inference  that  the prices  paid  have  nothing  to  do  with  the  question, how  far  bills  of  exchange  do  or  do  not  answer  the purposes  of  money  in  a  supposed  effect  on  prices.
 
@@ -1450,23 +1543,50 @@ Abundance  and  cheapness  of  money  mean  abundance of  capital  seeking  empl
 
 RATE    OF   INTEREST   AND   PRICES.  77
 
-scarcity  of  money,  and  tightness  of  the  money  market, mean  comparative  scarcity  of  disposable  capital,  and a  consequent  advance  in  the  rate  of  interest.  And when  confined  to  operations  on  the  stock  exchange or  in  the  money  market,  the  terms  so  applied  being technical  and  perfectly  understood  among  the  parties using  them,  lead  to  no  inconvenience  either  in practice  or  in  reasoning.  But,  in  all  general  reasonings on  the  subject  of  the  currency,  and  in  the  application of  them  to  proposed  regulations  of  banking,  the ambiguity  of  the  term  value  of  money  or  of  the currency,  when  employed  indiscriminately  as  it  is,  to signify  both  value  in  exchange  for  commodities,  and value  in  use  of  capital,  is  a  constant  source  of  confusion :  accordingly,  in  many  of  the  writings  on  the subject,  and  in  much  of  the  evidence  given  before  the Banking  Committee,  abundant  instances  may  be  found in  which  parties  using  the  terms  appear  to  have their  minds  floating  between  the  two  meanings,  and to  come  in  consequence  to  any  thing  but  clear  conclusions.
+scarcity  of  money,  and  tightness  of  the  money  market, mean  comparative  scarcity  of  disposable  capital,  and a  consequent  advance  in  the  rate  of  interest.  And when  confined  to  operations  on  the  stock  exchange or  in  the  money  market,  the  terms  so  applied  being technical  and  perfectly  understood  among  the  parties using  them,  lead  to  no  inconvenience  either  in practice  or  in  reasoning.  But,  in  all  general  reasonings on  the  subject  of  the  currency,  and  in  the  application of  them  to  proposed  regulations  of  banking,  the ambiguity  of  the  term  value  of  money  or  of  the currency,  when  employed  indiscriminately  as  it  is,  to signify  both  value  in  exchange  for  commodities,  and value  in  use  of  capital,  is  a  constant  source  of  confusion :  accordingly,  in  many  of  the  writings  on  the subject,  and  in  much  of  the  evidence  given  before  the
+Banking  Committee,  abundant  instances  may  be  found in  which  parties  using  the  terms  appear  to  have their  minds  floating  between  the  two  meanings,  and to  come  in  consequence  to  any  thing  but  clear  conclusions.
 
-I  will  not  here  stop  to  point  out  the  fallacious  inferences to  which,  on  the  general  subject,  this  ambiguous use  of  the  terms  necessarily  leads.  My immediate  purpose  is  to  remark  upon  it  only  as  relates to  the  inquiry  how  far  the  abundance  or  scarcity  of money,  in  the  language  of  the  money  market,  or  in more  correct  and  less  mistakeable  terms,  a  low  or high  rate  of  interest,  is  calculated  to  exercise  a  direct influence  on  the  prices  of  commodities.  The  commonly received  opinion  is,  that  a  low  rate  of  interest is  calculated  to  raise  prices,  and  a  high  rate  to  depress them.  Mr.  Gilbart  in  an  article  in  the  Westminster Review  for  January,  1841,  thus  explains  the  effects which  he  ascribes  to  the  abundance  or  scarcity  of money  in  the  stock  exchange  and  money  market  use of  the  term,  meaning  capital :  —  "  Speculators  and
+I  will  not  here  stop  to  point  out  the  fallacious  inferences to  which,  on  the  general  subject,  this  ambiguous use  of  the  terms  necessarily  leads.  My immediate  purpose  is  to  remark  upon  it  only  as  relates to  the  inquiry  how  far  the  abundance  or  scarcity  of money,  in  the  language  of  the  money  market,  or  in more  correct  and  less  mistakeable  terms,  a  low  or high  rate  of  interest,  is  calculated  to  exercise  a  direct influence  on  the  prices  of  commodities.  The  commonly received  opinion  is,  that  a  low  rate  of  interest is  calculated  to  raise  prices,  and  a  high  rate  to  depress them.  Mr.  Gilbart  in  an  article  in  the  Westminster
+Review  for  January,  1841,  thus  explains  the  effects which  he  ascribes  to  the  abundance  or  scarcity  of money  in  the  stock  exchange  and  money  market  use of  the  term,  meaning  capital :  —  "  Speculators  and
 
 78  CONNECTION   BETWEEN   THE
 
-"  merchants  have  always  some  peculiar  reason  for "  dealing  in  one  commodity  rather  than  another ;  but "  the  facility  of  obtaining  the  money  (i.  e.  the  use  of "  capital)  is  the  moving  cause  of  the  speculation,  and "  the  price  of  each  commodity  will  advance  according "  to  the  quantity  of  money  brought  to  bear  on  that "  particular  market."  So  far  from  its  being  true  that the  facility  of  obtaining  money  (always  understood on  sufficient  securities)  is  the  moving  cause  of  speculation in  commodities,  Mr.  Gilbart  would  find  it difficult  to  point  out  a  single  instance  where  the  mere ££,  v  facility  of  borrowing  on  sufficient  security  has  been the  moving  cause  of  any  considerable  speculation  in commodities.
+"  merchants  have  always  some  peculiar  reason  for
+"  dealing  in  one  commodity  rather  than  another ;  but
+"  the  facility  of  obtaining  the  money  (i.  e.  the  use  of "  capital)  is  the  moving  cause  of  the  speculation,  and "  the  price  of  each  commodity  will  advance  according
+"  to  the  quantity  of  money  brought  to  bear  on  that
+"  particular  market."  So  far  from  its  being  true  that the  facility  of  obtaining  money  (always  understood on  sufficient  securities)  is  the  moving  cause  of  speculation in  commodities,  Mr.  Gilbart  would  find  it difficult  to  point  out  a  single  instance  where  the  mere ££,  v  facility  of  borrowing  on  sufficient  security  has  been the  moving  cause  of  any  considerable  speculation  in commodities.
 
-It  may  be  worth  while,  by  way  of  exhibiting  the mode  in  which  advances  by  the  Bank  of  England, unattended  with  an  increase  of  the  circulation,  may be  supposed,  according  to  the  doctrine  which  is  here under  examination,  to  act  upon  the  prices  of  commodities, to  refer  to  the  following  further  extract  from Mr.  Gilbart's  review :  —
+It  may  be  worth  while,  by  way  of  exhibiting  the mode  in  which  advances  by  the  Bank  of  England, unattended  with  an  increase  of  the  circulation,  may be  supposed,  according  to  the  doctrine  which  is  here under  examination,  to  act  upon  the  prices  of  commodities, to  refer  to  the  following  further  extract  from
+Mr.  Gilbart's  review :  —
 
-"  Again,  suppose  the  circulation  is  at  its  proper "  amount,  and  the  Bank  should  purchase  a  million  of "  exchequer  bills,  the  notes  thus  put  in  circulation  not "  finding  immediate  employment  might  be  returned  to "  the  Bank,  and  be  lodged  on  deposit.  Here  there "  would  be  no  increase  in  the  circulation,  but  an  increase "  of  a  million  in  the  .deposits.  A  power  of  purchase  to "  the  extent  of  a  million  sterling  would  have  been "  created  by  the  Bank,  and  the  efforts  of  the  depositors, "  to  make  the  most  advantageous  investments,  would "  have  the  effect  of  advancing  the  prices  of  commo-"  dities,  and  of  stimulating  a  spirit  of  speculation ;  and "  should  the  Bank  consider  this  increase  in  the  deposits "  a  sufficient  reason  for  adding  another  million  to  the "  circulation,  this  additional  million  might  also  come "  back,  and  be  added  to  the  deposits ;  thus  a  power  of
+"  Again,  suppose  the  circulation  is  at  its  proper
+"  amount,  and  the  Bank  should  purchase  a  million  of
+"  exchequer  bills,  the  notes  thus  put  in  circulation  not
+"  finding  immediate  employment  might  be  returned  to
+"  the  Bank,  and  be  lodged  on  deposit.  Here  there
+"  would  be  no  increase  in  the  circulation,  but  an  increase
+"  of  a  million  in  the  .deposits.  A  power  of  purchase  to
+"  the  extent  of  a  million  sterling  would  have  been
+"  created  by  the  Bank,  and  the  efforts  of  the  depositors,
+"  to  make  the  most  advantageous  investments,  would
+"  have  the  effect  of  advancing  the  prices  of  commo-
+"  dities,  and  of  stimulating  a  spirit  of  speculation ;  and
+"  should  the  Bank  consider  this  increase  in  the  deposits
+"  a  sufficient  reason  for  adding  another  million  to  the
+"  circulation,  this  additional  million  might  also  come
+"  back,  and  be  added  to  the  deposits ;  thus  a  power  of
 
 KATE    OF    INTEREST   AND   PEICES.  79
 
-"  purchase  to  the  extent  of  two  millions  would  be  created, "  and  a  spirit  of  speculation  would  be  still  further  pro-"  moted,  without  any  addition  in  the  monthly  returns "  to  the  amount  of  the  circulation."
+"  purchase  to  the  extent  of  two  millions  would  be  created,
+"  and  a  spirit  of  speculation  would  be  still  further  pro-
+"  moted,  without  any  addition  in  the  monthly  returns
+"  to  the  amount  of  the  circulation."
 
-This  might  be  taken  for  a  caricature  of  the  notion of  the  power  of  purchase,  which  seemed  to  be  so  prevalent in  the  minds  of  some  of  the  members  of  the Committee.  A  power  of  purchase  might  thus  doubtless be  created ;  but  why  should  it  be  directed  to  the purchase  of  commodities  if  there  was  nothing  in  the state  of  supply,  relatively  to  the  rate  of  consumption, to  afford  the  prospect  of  gain  on  the  necessary eventual  resale  ?  The  truth  is,  that  the  power  of purchase  by  persons  having  capital  and  credit  is  much beyond  any  thing  that  those  who  are  unacquainted practically  with  speculative  markets  have  any  idea  of.* The  error  is  in  supposing  the  disposition  or  will  to  be co-extensive  with  the  power.  The  limit  to  the  motive for  the  exercise  of  the  power  is  in  the  prospect  of resale  with  a  profit.
+This  might  be  taken  for  a  caricature  of  the  notion of  the  power  of  purchase,  which  seemed  to  be  so  prevalent in  the  minds  of  some  of  the  members  of  the
+Committee.  A  power  of  purchase  might  thus  doubtless be  created ;  but  why  should  it  be  directed  to  the purchase  of  commodities  if  there  was  nothing  in  the state  of  supply,  relatively  to  the  rate  of  consumption, to  afford  the  prospect  of  gain  on  the  necessary eventual  resale  ?  The  truth  is,  that  the  power  of purchase  by  persons  having  capital  and  credit  is  much beyond  any  thing  that  those  who  are  unacquainted practically  with  speculative  markets  have  any  idea  of.*
+The  error  is  in  supposing  the  disposition  or  will  to  be co-extensive  with  the  power.  The  limit  to  the  motive for  the  exercise  of  the  power  is  in  the  prospect  of resale  with  a  profit.
 
 Mr.  Bosanquet,  in  a  tract  entitled,  "  Metallic,  Paper, and  Credit  Currency,"  containing  much  valuable  information and  ingenious  reasoning  on  those  topics, whilst  agreeing  with  me  f  as  to  the  absence  of  any direct  influence  of  the  amount  of  the  currency  on
 
@@ -1482,11 +1602,16 @@ It  is  not,  however,  as  judging  by  the  event  that  I have  to  remark  u
 
 Mr.  Bosanquet  observes  (p.  73.)  :  —
 
-"  Were  the  rate  of  interest  reduced  as  low  as  1  per "  cent.,  capital  borrowed  would  be  placed  nearly  on  a "  par  with  capital  possessed."
+"  Were  the  rate  of  interest  reduced  as  low  as  1  per
+"  cent.,  capital  borrowed  would  be  placed  nearly  on  a
+"  par  with  capital  possessed."
 
 That  a  capital  borrowed  at  that,  or  even  a  lower rate,  should  be  considered  nearly  on  a  par  with  capital possessed,  is  a  proposition  so  strange  as  hardly  to warrant  serious  notice,  were  it  not  advanced  by  a writer  so  intelligent,  and,  on  some  points  of  the  subject, so  well  informed.  Has  he  overlooked  the  circumstance, or  does  he  consider  it  of  little  consequence, that  there  must,  by  the  supposition,  be  a  condition  of repayment  ?  He  goes  on,  however,  to  say :  —
 
-"  The  demand  for  issues  of  money "  (loans  of capital?),  "  or  the  means  of  procuring  capital,  would, "  in  such  cases,  be  limited  merely  by  the  amount  of "  available  security  to  be  produced,  and  the  effect "  would  be,  the  rise  in  price  of  all  those  commodities "  which  can  in  any  way  be  turned  to  account  so  as  to "  produce  profit."
+"  The  demand  for  issues  of  money "  (loans  of capital?),  "  or  the  means  of  procuring  capital,  would,
+"  in  such  cases,  be  limited  merely  by  the  amount  of
+"  available  security  to  be  produced,  and  the  effect
+"  would  be,  the  rise  in  price  of  all  those  commodities "  which  can  in  any  way  be  turned  to  account  so  as  to "  produce  profit."
 
 There  seems  to  be  a  strange  misapprehension  in-
 
@@ -1512,13 +1637,15 @@ its  obnoxious  sense,  implies  an  exaggerated  view  of  a deficiency  of  su
 
 Not  only  in  the  view  which  Mr.  Bosanquet  takes of  the  effect  of  variations  in  the  rate  of  interest  on prices,  but  in  the  influence  which  he  ascribes  to  those variations  on  the  state  of  trade  and  of  credit,  I  differ from  him  most  widely.  Agreeing  with  him  as  I  do in  his  argument  against  some  of  the  prominent  assumptions involved  in  the  currency  theory,  nothing, in  my  opinion,  can  exceed  the  inconsistency  of reasoning,  and  the  unfounded  supposition  of  facts, upon  which  he  grounds  his  belief  (p.  108.),  that  in the  attempts  on  the  part  of  the  Bank  to  rectify  the exchanges,  a  variation  is  sometimes  effected  in  prices of  from  25  to  50  per  cent.  He,  in  this  instance,  takes for  gospel  the  assertion  in  the  report  of  the  Manchester Chamber  of  Commerce,  published  at  the  close of  1839,  that  the  revulsion  of  credit  and  of  prices  in 1837  had  entailed  a  diminution  in  the  value  of  commodities to  that  extent.  And  with  the  framers  of the  report  he  ascribes  that  revulsion  of  credit  and  fall of  prices  to  the  measures  of  the  Bank  of  England,  in discountenancing  the  paper  of  the  American  houses, and  in  raising  the  rate  of  discount.
 
-As  to  the  revulsion  of  credit,  it  was  a  necessary effect  of  the  previous  undue  and  extravagant  extension of  it.  But  what  I  have  to  remark  upon  is the  assumption  that  the  raising  of  the  Bank  rate  of discount,  in  1836,  to  4^  per  cent.,  and  ultimately  to 5  percent.,  had  a  considerable  influence  in  depressing prices.  Now  if  this  advance  in  the  Bank  rate  of  discount were  to  be  considered  as  the  main  cause,  or  even a  materially  contributing  cause,  of  the  fall  in  the  prices of  commodities  at  that  time,  how  was  it  that  an advance  in  the  rate  of  discount  by  the  Bank  of England  in  1839  to  6  per  cent,  had  not  any  such
+As  to  the  revulsion  of  credit,  it  was  a  necessary effect  of  the  previous  undue  and  extravagant  extension of  it.  But  what  I  have  to  remark  upon  is the  assumption  that  the  raising  of  the  Bank  rate  of discount,  in  1836,  to  4^  per  cent.,  and  ultimately  to 5  percent.,  had  a  considerable  influence  in  depressing prices.  Now  if  this  advance  in  the  Bank  rate  of  discount were  to  be  considered  as  the  main  cause,  or  even a  materially  contributing  cause,  of  the  fall  in  the  prices of  commodities  at  that  time,  how  was  it  that  an advance  in  the  rate  of  discount  by  the  Bank  of
+England  in  1839  to  6  per  cent,  had  not  any  such
 
 G  2
 
 84  CONNECTION   BETWEEN   THE
 
-depressing  effect  ?  There  was  a  great  feeling  of uneasiness,  and  even  of  alarm,  through  the  summer and  autumn  of  1839,  and  yet  not  the  slightest  depressing effect  from  these  combined  circumstances was  felt  in  the  prices  of  produce.  Circulars  of brokers  and  merchants  are  usually  published  at  the close  of  the  past  and  the  commencement  of  the coming  year;  and  in  some  of  those  of  the  1st  of January,  1840,  it  was  stated  as  a  matter  of  wonder, that  though  the  value  of  money  (meaning  the  rate  of interest)  had  advanced  50  per  cent.,  that  is,  from  4  to 6  per  cent.,  the  markets  for  produce  had  been  so  well maintained.*
+depressing  effect  ?  There  was  a  great  feeling  of uneasiness,  and  even  of  alarm,  through  the  summer and  autumn  of  1839,  and  yet  not  the  slightest  depressing effect  from  these  combined  circumstances was  felt  in  the  prices  of  produce.  Circulars  of brokers  and  merchants  are  usually  published  at  the close  of  the  past  and  the  commencement  of  the coming  year;  and  in  some  of  those  of  the  1st  of
+January,  1840,  it  was  stated  as  a  matter  of  wonder, that  though  the  value  of  money  (meaning  the  rate  of interest)  had  advanced  50  per  cent.,  that  is,  from  4  to 6  per  cent.,  the  markets  for  produce  had  been  so  well maintained.*
 
 There  was,  moreover,  during  the  whole  period  of pressure  on  the  money  market  (by  which  is  meant  an advanced  and  unusually  high  rate  of  interest),  a  remarkable absence  of  commercial  failures  of  any  magnitude; whereas  the  progressive  fall  in  the  rate  of interest  from  the  commencement  of  1840  to  the  close of  1842,  when  it  reached  its  lowest  point,  was  accompanied by  a  marked  fall  in  most  of  the  leading  articles of  consumption  (the  greatest  depression  of  prices  coin^ ciding  with  the  lowest  rate  of  interest,  viz.  1^  per cent.),  and  by  numerous  failures,  among  which  were mercantile  and  banking  firms  of  considerable  importance. A  fall  in  the  rate  of  interest  between  1818  and the  close  of  1822,  was  accompanied  by  a  still  greater fall  in  the  prices  of  commodities ;  and  instances  without end  could  be  multiplied  to  the  same  effect.  It  is not  easy,  indeed,  to  imagine  evidence  of  facts  more decisive,  than  those  which  can  be  adduced  of  the negative  of  the  direct  influence  ascribed  to  a  low  rate of  interest  in  raising  the  prices  of  commodities,  and vice  versd.  The  theory  is  not  only  not  true,  but  the reverse  of  the  truth.
 
@@ -1568,7 +1695,8 @@ lative  interference.  But  it  is  charged  against  our banking  system,  on  
 And  to  some  extent  the  charge  must  be  admitted.
 There  is  no  doubt  that  banks,  whether  private  or joint  stock,  may,  if  imprudently  conducted,  minister to  an  undue  extension  of  credit  for  the  purpose  of speculations,  whether  in  commodities,  or  in  overtrading in  exports  or  imports,  or  in  building  or  in mining  operations,  and  that  they  have  so  ministered not  unfrequently,  and  in  some  cases  to  an  extent ruinous  to  themselves,  and  without  ultimate  benefit to  the  parties  to  whose  views  their  resources  were made  subservient,  is  unfortunately  but  too  true.
 
-According  to  the  general  opinion  founded  on  the prevalence  of  the  theory  of  the  currency  principle, it  is  to  banks  of  issue  mainly,  if  not  exclusively,  that the  charge  here  stated  is  made  to  apply.  And  the House  of  Commons  appears  to  have  been  under  a  full persuasion  to  this  effect,  when  it  appointed  a  Committee of  Inquiry  into  the  subject  of  banking,  having named  for  its  object  Banks  of  Issue.  The  question which  I  now  therefore  propose  to  examine,  is  to  what extent  this  opinion  may  be  considered  to  be  well founded.
+According  to  the  general  opinion  founded  on  the prevalence  of  the  theory  of  the  currency  principle, it  is  to  banks  of  issue  mainly,  if  not  exclusively,  that the  charge  here  stated  is  made  to  apply.  And  the
+House  of  Commons  appears  to  have  been  under  a  full persuasion  to  this  effect,  when  it  appointed  a  Committee of  Inquiry  into  the  subject  of  banking,  having named  for  its  object  Banks  of  Issue.  The  question which  I  now  therefore  propose  to  examine,  is  to  what extent  this  opinion  may  be  considered  to  be  well founded.
 
 It  is,  I  conceive,  impossible,  upon  a  view  of  the evidence  before  the  committee  in  1841,  on  the  part  of the  country  banks,  of  which  I  have  given  extracts,  to resist  the  force  of  the  conclusion  that  the  amount  of notes  which  can  circulate  in  a  given  district  is  strictly determined  and  limited  by  the  wants  of  the  neighbourhood, so  that  it  is  not  in  the  power  of  any  one  or more  of  the  banks,  or  of  all  of  them  together,  to  add to  the  total  amount  of  notes  in  the  hands  of  the  public within  that  district ;  nor,  unless  by  substituting
 
@@ -1576,7 +1704,8 @@ AND   NON-ISSUING    BANKS.  89
 
 Bank  of  England  notes  or  coin,  directly*  to  diminish the  amount  of  local  notes.  If  this  be  true,  and  that it  is  so  rests,  as  it  seems  to  me,  upon  facts  and  reasoning so  clear  as  not  to  leave  room  for  the  shadow  of a  doubt,  what  becomes  of  the  distinction  set  up  by the  currency  theory,  between  issuing  and  non-issuing banks  in  the  power  of  the  former  as  compared  with the  latter,  to  influence  and  disturb  the  amount  of  the circulation  ?
 
-The  following  passages  in  Mr.  Norman's  letter  to Mr.  C.  Wood  present  an  elaborate  view  of  the  supposed difference  of  the  inducement  and  power  of banks  in  a  purely  metallic  circulation  (being  the same  as  non-issuing  banks)  to  make  advances,  and thereby  influence  prices,  as  compared  with  banks  that have  the  power  of  creating,  as  it  is  termed,  paper money  in  aid  of  their  other  business.
+The  following  passages  in  Mr.  Norman's  letter  to
+Mr.  C.  Wood  present  an  elaborate  view  of  the  supposed difference  of  the  inducement  and  power  of banks  in  a  purely  metallic  circulation  (being  the same  as  non-issuing  banks)  to  make  advances,  and thereby  influence  prices,  as  compared  with  banks  that have  the  power  of  creating,  as  it  is  termed,  paper money  in  aid  of  their  other  business.
 
 "  It  is  plain  that  it  would  never  be  the  interest  of  any  body to  issue  metallic  money  in  excess,  because  the  coin  can  never exchange  for  a  greater  amount  of  commodities  than  the  metal of  which  it  is  formed  has  cost,  plus  the  seignorage,  if  a  seignorage be  taken,  it  yields  therefore,  in  ordinary  circumstances, no  profit.  With  bank  notes  the  case  is  widely  different;  they yield  a  very  considerable  profit,  and  it  is  the  interest  of  their issuers  to  keep  in  circulation  as  large  an  amount  as  possible.
 Hence  one  source  of  the  danger  of  an  over-issue.  Another  is
@@ -1597,7 +1726,8 @@ AND   NON-ISSUING   BANKS.  91
 
 real  or  fancied,  of  bankers  dealing  only  in  metallic money,  to  issue  it  in  excess.  Supposing  all the  deposits  received  by  a  banker  to  be  in  coin, might  it  not  be  his  business  then,  as  now,  in  consideration of  his  care  and  trouble  in  keeping  the  cash and  answering  the  depositors'  drafts,  to  employ  so much  of  the  deposits  as  by  experience  he  computes may  not  be  immediately  wanted  by  the  depositors,  in loans  and  discounts.  How  then  can  it  be  said  that the  issue  of  metallic  money  in  ordinary  circumstances yields  no  profit  ?  And  can  it  with  truth  be  maintained that  he  cannot  issue  it  in  excess  ?  Is  he  not, just  as  much  as  the  issuing  banker,  exposed  to  the importunity  of  customers,  whom  it  may  be  impolitic to  refuse,  for  loans  or  discounts,  or  to  be  tempted  by a  high  interest  ?  and  may  he  not  be  induced  to encroach  so  much  upon  his  deposits,  as  to  leave  him,  / under  not  improbable  circumstances,  unable  to  meet-  - the  demands  of  his  depositors  ?  Would  not  this  be  4  i issuing  metallic  money  in  excess  ?  In  what  respect,  in-  '- deed,  would  the  case  of  a  banker  in  a  perfectly metallic  circulation  differ  from  that  of  a  London banker  at  the  present  day?  He  is  not  a  creator  of money,  he  cannot  avail  himself  of  his  privilege  as  an issuer  in  aid  of  his  other  business,  and  yet  there  have been  lamentable  instances  of  London  bankers  issuing money  in  excess.
 
-But,  says  the  theory,  it  is  the  interest  of  issuers of  notes  to  keep  in  circulation  as  large  an  amount as  possible ;  granted :  but  have  they  the  power  as well  as  the  inclination  to  add  to  the  amount  of their  notes  in  the  hands  of  the  public  at  any  given time,  and  thus  "  to  aid  their  banking  resources by  an  augmentation  of  their  circulation?"  The supposition  of  their  having  the  power,  implies,  as I  have  before  observed,  a  lurking  impression  of  similarity in  the  issue  between  a  convertible  and  an
+But,  says  the  theory,  it  is  the  interest  of  issuers of  notes  to  keep  in  circulation  as  large  an  amount as  possible ;  granted :  but  have  they  the  power  as well  as  the  inclination  to  add  to  the  amount  of their  notes  in  the  hands  of  the  public  at  any  given time,  and  thus  "  to  aid  their  banking  resources by  an  augmentation  of  their  circulation?"  The supposition  of  their  having  the  power,  implies,  as
+I  have  before  observed,  a  lurking  impression  of  similarity in  the  issue  between  a  convertible  and  an
 
 92  DISTINCTION   BETWEEN   ISSUING
 
@@ -1611,7 +1741,8 @@ from  the  reserves  of  the  bankers  ;  who,  if  they  could  not  answer  al
 
 AND   NON-ISSUING   BANKS.  93
 
-who  unites  with  the  practical  experience  of  a  banker a  rare  power  of  philosophical  and  scientific  exposition :  I  mean  the  author  of  an  Essay  on  Value,  On  the Formation  of  Opinions,  &c.  In  a  tract  entitled  "  A Defence  of  Joint  Stock  Banks  and  Country  Issues," he  observes,  p.  85.  :  —
+who  unites  with  the  practical  experience  of  a  banker a  rare  power  of  philosophical  and  scientific  exposition :  I  mean  the  author  of  an  Essay  on  Value,  On  the Formation  of  Opinions,  &c.  In  a  tract  entitled  "  A
+Defence  of  Joint  Stock  Banks  and  Country  Issues," he  observes,  p.  85.  :  —
 
 "  If  the  country  banks  have  erred  at  all,  it  has  not  been  in their  conduct  as  banks  of  issue,  but  in  their  conduct  as  banks for  discounts  and  loans ;  a  matter  altogether  different  and distinct,  with  which  the  legislature  has  no  more  to  do  than with  rash  speculations  in  corn  or  cotton,  or  improvident  shipments to  China  or  Australia.
 
@@ -1647,9 +1778,11 @@ And  yet  seeing  so  clearly  as  he  does  this  distinction between  the  bus
 AND  NON-ISSUING   BANKS.  95
 
 of  issue  in  the  case  of  the  country  bankers,  he  seems to  lose  sight  of  the  distinction  when  he  refers  to  the effects  of  the  management  of  the  Bank  of  England.
-He  says,  p.  62.,  when  comparing  the  character  and position  of  the  Bank  of  England  with  country  banks, "  The  former,  in  order  to  put  out  an  additional  amount of  paper,  has  merely  to  purchase  securities  to  that amount,  while  the  latter  have  no  direct  means  whatever of  effecting  an  expansion."  Now  I  have  shown, as  I  trust  satisfactorily,  that  the  Bank  of  England  has no  more  direct  power  in  this  respect  than  the  country banks.
+He  says,  p.  62.,  when  comparing  the  character  and position  of  the  Bank  of  England  with  country  banks,
+"  The  former,  in  order  to  put  out  an  additional  amount of  paper,  has  merely  to  purchase  securities  to  that amount,  while  the  latter  have  no  direct  means  whatever of  effecting  an  expansion."  Now  I  have  shown, as  I  trust  satisfactorily,  that  the  Bank  of  England  has no  more  direct  power  in  this  respect  than  the  country banks.
 
-The  only  plausible  argument  that  I  have  met  with for  a  distinction  between  issuing  and  non-issuing banks,  in  their  tendency  to  issue  money  in  excess (meaning,  if  translated  into  correct  language,  "  to make  advances  of  capital  in  excess"),  is,  that  in  the competition,  either  of  new  Banks  of  Issue,  to  get  a portion  of  the  existing  circulation,  or  of  established banks  to  get  an  increased  share  at  the  expense  of neighbouring  banks,  they  are  induced,  with  a  view  of getting  out  their  notes,  to  make  advances  to  an  undue extent  and  upon  insufficient  securities.  This,  I think,  may  be  admitted  as  true  to  some  extent ;  and to  this  extent  there  may  be  sufficient  ground  for making  whatever  regulations  should  be  thought  advisable to  guard  against  malversation  of  banks  generally, more  stringent  as  against  Banks  of  Issue.
+The  only  plausible  argument  that  I  have  met  with for  a  distinction  between  issuing  and  non-issuing banks,  in  their  tendency  to  issue  money  in  excess
+(meaning,  if  translated  into  correct  language,  "  to make  advances  of  capital  in  excess"),  is,  that  in  the competition,  either  of  new  Banks  of  Issue,  to  get  a portion  of  the  existing  circulation,  or  of  established banks  to  get  an  increased  share  at  the  expense  of neighbouring  banks,  they  are  induced,  with  a  view  of getting  out  their  notes,  to  make  advances  to  an  undue extent  and  upon  insufficient  securities.  This,  I think,  may  be  admitted  as  true  to  some  extent ;  and to  this  extent  there  may  be  sufficient  ground  for making  whatever  regulations  should  be  thought  advisable to  guard  against  malversation  of  banks  generally, more  stringent  as  against  Banks  of  Issue.
 But  the  distinction,  to  the  extent  which  I  have  here admitted,  does  not  affect  the  question  of  the  currency principle.
 
 According  to  that  principle,  Banks  of  Issue  have the  power  of  issuing  paper  money  ad  libitum  up  to the  check  of  convertibility,  in  giving  accommodation to  their  customers,  beyond  the  ordinary  resources  of their  banking  business.  Now,  so  far  from  this  being the  case,  namely,  that  the  power  of  issue  has  come  in aid  of  their  resources,  the  truth  is,  that  in  all  the
@@ -1658,7 +1791,9 @@ According  to  that  principle,  Banks  of  Issue  have the  power  of  issuing 
 
 flagrant  cases  of  mismanagement  of  banks,  the  resources of  the  business,  that  is,  the  deposits  and  the capital  of  the  shareholders  or  partners,  have  been brought  in  aid  of  the  efforts  to  get  a  share  of  the existing  circulation,  not  to  add  to  it,  for  that  was impossible.  But  it  is  doubtful,  to  say  the  least  of  it, whether,  in  point  of  fact,  the  more  striking  instances of  excessive  advances  were  in  any  degree  owing  to their  being  the  means  of  getting  into  circulation  an additional  amount  of  notes.
 
-In  the  case  of  the  Northern  and  Central  Bank, which  was  a  striking  instance  of  a  recklessly  managed establishment,  their  liabilities  were  said  to  exceed 1,600,000^.,  while  their  circulation  was  somewhat under  300,000^.  Now  the  presumption  is,  that  although their  advances  were  beyond  all  doubt  in  great excess,  their  issues,  meaning  their  notes  which  remained out,  were  not  excessive ;  that  is,  did  not exceed  the  necessities  of  the  circulation ;  or,  in  other words,  the  amount  that  would  have  been  in  circulation, if,  for  instance,  Bank  of  England  notes  only had  circulated  there.  A  strong  ground  for  presumption to  this  effect  is,  that  the  whole  amount  of  the notes  of  the  Northern  and  Central  Bank,  when  withdrawn by  their  discredit,  appear  to  have  been  replaced by  an  equal  amount  of  Bank  of  England  notes.  It was  on  the  1st  of  December,  1836,  that  the  Bank  of England  came  to  a  determination  to  assist  the Northern  and  Central  Bank,  and  a  part  of  the arrangement  was  to  take  up  the  circulation  of  the latter.  Now  the  circulation  of  the  Bank  of  England stood  thus  :  —
+In  the  case  of  the  Northern  and  Central  Bank, which  was  a  striking  instance  of  a  recklessly  managed establishment,  their  liabilities  were  said  to  exceed 1,600,000^.,  while  their  circulation  was  somewhat under  300,000^.  Now  the  presumption  is,  that  although their  advances  were  beyond  all  doubt  in  great excess,  their  issues,  meaning  their  notes  which  remained out,  were  not  excessive ;  that  is,  did  not exceed  the  necessities  of  the  circulation ;  or,  in  other words,  the  amount  that  would  have  been  in  circulation, if,  for  instance,  Bank  of  England  notes  only had  circulated  there.  A  strong  ground  for  presumption to  this  effect  is,  that  the  whole  amount  of  the notes  of  the  Northern  and  Central  Bank,  when  withdrawn by  their  discredit,  appear  to  have  been  replaced by  an  equal  amount  of  Bank  of  England  notes.  It was  on  the  1st  of  December,  1836,  that  the  Bank  of
+England  came  to  a  determination  to  assist  the
+Northern  and  Central  Bank,  and  a  part  of  the arrangement  was  to  take  up  the  circulation  of  the latter.  Now  the  circulation  of  the  Bank  of  England stood  thus  :  —
 
 29th  Nov.  1836.  3d  Jan.  1837.
 
@@ -1671,7 +1806,8 @@ AND   NON-ISSUING   BANKS.  97
 
 And  I  would  ask  whether  presumptive  proof  can be  stronger  than  that  this  excess  of  the  country  issues of  the  Bank  of  England,  at  the  precise  time  of  its intervention  for  the  Northern  and  Central  Bank,  was a  necessary  substitute  for  the  withdrawn  notes  of  the latter  ?
 
-There  is,  moreover,  this  important  consideration arising  out  of  the  view  here  presented,  and  that  is, that  whereas  the  propounders  of  the  currency  theory have  stated  it  as  an  anomaly  of  the  existing  system, that  the  country  circulation  has  occasionally  been extended  (and  this  has  been  particularly  remarked by  them  in  regard  to  the  very  time  here  mentioned) when  the  Bank  of  England  has  contracted  its  circulation, and  so  far  counteracted  the  efforts  of  the Bank  of  England  to  redress  the  exchanges  ;  here was  an  increase  of  the  country  issues  of  the  Bank of  England  (not  distinguished  as  such  in  the  Gazette returns)  of  340,000/.,  while  the  London  circulation was  reduced  by  upwards  of  500,000/.  !
+There  is,  moreover,  this  important  consideration arising  out  of  the  view  here  presented,  and  that  is, that  whereas  the  propounders  of  the  currency  theory have  stated  it  as  an  anomaly  of  the  existing  system, that  the  country  circulation  has  occasionally  been extended  (and  this  has  been  particularly  remarked by  them  in  regard  to  the  very  time  here  mentioned) when  the  Bank  of  England  has  contracted  its  circulation, and  so  far  counteracted  the  efforts  of  the
+Bank  of  England  to  redress  the  exchanges  ;  here was  an  increase  of  the  country  issues  of  the  Bank of  England  (not  distinguished  as  such  in  the  Gazette returns)  of  340,000/.,  while  the  London  circulation was  reduced  by  upwards  of  500,000/.  !
 
 It   is   not,    therefore,   the    issues    (notes)    of   the  A*/-
 Northern  and  Central  Bank  that  were  in  excess,  but
@@ -1686,17 +1822,23 @@ H
 
 venience  for  which  alone  there  is  a  call  for  any circulation  or  currency  whatever.
 
-In  treating  of  Banks  of  Issue,  as  contradistinguished from  non-issuing  Banks,  it  is  material  to  bear  in  mind a  distinction  between  Joint-Stock  and  Private  Banks of  Issue,  which  is,  that  in  the  case  of  Joint- Stock Banks  there  has  not,  to  the  best  of  my  recollection, been  a  single  instance  of  a  failure  of  any  importance which  has  extended  to  the  non-payment  of  the  notes in  circulation.
+In  treating  of  Banks  of  Issue,  as  contradistinguished from  non-issuing  Banks,  it  is  material  to  bear  in  mind a  distinction  between  Joint-Stock  and  Private  Banks of  Issue,  which  is,  that  in  the  case  of  Joint- Stock
+Banks  there  has  not,  to  the  best  of  my  recollection, been  a  single  instance  of  a  failure  of  any  importance which  has  extended  to  the  non-payment  of  the  notes in  circulation.
 
 My  impression  is,  that'  in  most,  if  not  in  all instances,  the  notes  of  Joint- Stock  Banks  in  the  hands of  the  public  have  been  paid  without  delay,  and  at all  events  that  they  have  been  ultimately  discharged.
 Delay  or  hesitation  applying  only  in  the  first  instance to  the  depositors,  while  the  loss  has  ultimately  fallen, as  it  ought  to  do,  upon  the  shareholders.  In  the instances  of  private  issuing  Banks  that  have  failed, the  case  has  so  far  been  different  that  the  holders  of notes  and  the  depositors  have  equally  been  sufferers.
 But  although  the  failures  of  private  Banks  of  Issue have  (as  well  as  those  of  Joint- Stock  Banks)  been within  the  last  two  or  three  years  lamentably  frequent, the  collective  amount  of  their  notes  in  the hands  of  the  public  has  been  very  inconsiderable,  not to  say  insignificant.  So  inconsiderable,  as  assuredly not  of  itself  to  be  allowed  to  weigh  in  any  degree worth  mentioning  among  the  reasons  for  the  great change  which  has  been  proposed  in  the  footing  of  our paper  circulation  by  the  propounders  of  the  currency principle,  that  is,  of  superseding  all  other  sources  by  a single  Bank  of  Issue.
 
-I  am  ready  to  admit  that  the  failure  of  a  private issuing  Bank  on  the  grounds  here  stated,  namely,  that the  holders  of  notes  come  in  only  pari  passu  with depositors,  is  a  greater  evil  than  the  failure  of  nonissuing  Banks,  or  than  the  failure  of  issuing  Joint-Stock  Banks.
+I  am  ready  to  admit  that  the  failure  of  a  private issuing  Bank  on  the  grounds  here  stated,  namely,  that the  holders  of  notes  come  in  only  pari  passu  with depositors,  is  a  greater  evil  than  the  failure  of  nonissuing  Banks,  or  than  the  failure  of  issuing  Joint-
+Stock  Banks.
 
 AND   NON-ISSUING   BANKS.  99
 
-But  admitting,  as  I  do,  that  this  is  an  evil  attending private  Banks  of  Issue  as  compared  with  non-issuing Banks,  or  with  issuing  Joint- Stock  Banks,  it  is  an  evil of  infinitely  less  importance  now  than  when  country bank  notes  under  51.  were  in  circulation  throughout the  United  Kingdom.  They  are  now  confined  to Scotland  and  Ireland.  The  difference  is  immeasurably great  as  relates  to  the  suffering  or  hardship  attending the  suspension  of  payments  of  the  notes  of  a  local bank,  between  notes  of  \l.  and  notes  of  51.  and upwards.  Where  the  smaller  notes,  that  is,  of  I/.,  are issued,  they  circulate  among  the  working  classes  of  the population.  Consequently,  whenever  banks  issuing I/,  notes  failed,  the  loss  fell  heavily  on  those  classes among  whom  the  artisans  and  better  class  of  operatives received  their  wages  in  that  form.  That  I  have  not been  unmindful  of  the  evil  attending  the  issue  of  this description  of  notes,  as  connected  with  the  risk  of failure  of  the  issuing  banks,  may  be  seen  by  the following  extract  from  a  Tract  of  mine,  entitled, "  Considerations  on  the  State  of  the  Currency,"  published in  January,  1826.
+But  admitting,  as  I  do,  that  this  is  an  evil  attending private  Banks  of  Issue  as  compared  with  non-issuing
+Banks,  or  with  issuing  Joint- Stock  Banks,  it  is  an  evil of  infinitely  less  importance  now  than  when  country bank  notes  under  51.  were  in  circulation  throughout the  United  Kingdom.  They  are  now  confined  to
+Scotland  and  Ireland.  The  difference  is  immeasurably great  as  relates  to  the  suffering  or  hardship  attending the  suspension  of  payments  of  the  notes  of  a  local bank,  between  notes  of  \l.  and  notes  of  51.  and upwards.  Where  the  smaller  notes,  that  is,  of  I/.,  are issued,  they  circulate  among  the  working  classes  of  the population.  Consequently,  whenever  banks  issuing
+I/,  notes  failed,  the  loss  fell  heavily  on  those  classes among  whom  the  artisans  and  better  class  of  operatives received  their  wages  in  that  form.  That  I  have  not been  unmindful  of  the  evil  attending  the  issue  of  this description  of  notes,  as  connected  with  the  risk  of failure  of  the  issuing  banks,  may  be  seen  by  the following  extract  from  a  Tract  of  mine,  entitled,
+"  Considerations  on  the  State  of  the  Currency,"  published in  January,  1826.
 
 "  Whatever  may  be  determined  upon  as  to  the  expediency of  providing  additional  security  for  the  general  circulation  of the  country  banks,  there  is  one  part  of  that  circulation  which ought  not  upon  any  footing,  or  with  any  modification,  to  be any  longer  tolerated.  I  mean  the  notes  under  51,  These  are in  every  point  of  view  a  most  objectionable  medium  of  exchange. Leaving  out  of  the  question  the  consideration  of fluctuations  in  the  value  of  the  currency,  some  protection  of the  lower  classes  against  the  severe  losses  to  which  they  have so  often  been  exposed,  as  the  holders  of  small  notes,  when the  banks  issuing  them  have  failed,  is  imperatively  called  for.
 It  is  quite  idle  to  say  that  the  lower  classes  have  the  option of  refusing  to  take  the  country  notes,  practically  in  the  great majority  of  instances,  they  have  not  and  cannot  have  any  such option.  But  if  there  is  any  object  more  important  than  another, for  which  the  government  of  every  state  has  been  in-
@@ -1707,13 +1849,19 @@ H   2
 
 vested  with  the  privilege  of  coining  money,  it  is  that  of  protecting the  lower  classes  of  society,  who  are  little  competent in  this  particular  to  protect  themselves,  from  the  risk  of  loss in  receiving  their  stipulated  wages  or  other  payments.  And this  function  of  the  sovereignty  of  issuing  coin,  which,  under the  strongest  sanctions,  certifies  to  every  member  of  the  community the  weight  and  fineness  of  the  money,  when  he  may be  entitled  to  receive  it,  justly  guarded  against  the  interference of  private  individuals  by  the  severest  penalties.  But  by  a strange  inconsistency,  while  such  care  is  manifested  to  secure the  community  from  being  imposed  upon  by  metallic  money of  less  than  standard  value,  every  adventurer  who  chooses  to follow  the  trade  of  a  banker  is  allowed  to  issue  a  spurious paper  money,  which  having  neither  intrinsic  value  nor  any adequate  security  for  eventual  convertibility,  is  in  too  many instances  neither  more  nor  less  than  a  fraud,  a  fraud  of  which the  most  numerous  and  helpless  classes  and  those  who  can least  bear  the  loss  are  most  commonly  the  victims." —  Consideration on  the  State  of  the  Currency,  1826,  p.  127,  128.
 
-At  the  time  when  these  remarks  were  written,  the amount  of  the  circulation  of  one  pound  notes  in England  and  Wales  had  been  computed  at  upwards of  five  millions.  The  evil,  therefore,  of  the  suspension of  so  many  issuing  banks  as  had  then  recently  failed was  one  of  great  magnitude,  which  fully  justified,  or rather  demanded,  the  interference  of  the  government and  the  legislature  to  provide  a  remedy,  and  this  was most  effectually  done  by  the  suppression  of  that objectionable  class  of  notes.  At  present  the  entire circulation  of  notes  of  51.  and  upwards,  issued  by private  banks  in  England  and  Wales,  hardly  exceeds in  amount  what  was  the  circulation  of  17.  notes  alone prior  to  1826.  And  however  to  be  regretted  that the  holders  of  private  country  banker's  notes,  being now  of  the  denomination  of  5/.  and  upwards,  should occasionally  be  exposed  to  loss  by  failure  of  the issuers,  it  will  hardly  be  contended  that  their  case  is so  important  and  so  clearly  distinct  from  the  case  of
+At  the  time  when  these  remarks  were  written,  the amount  of  the  circulation  of  one  pound  notes  in
+England  and  Wales  had  been  computed  at  upwards of  five  millions.  The  evil,  therefore,  of  the  suspension of  so  many  issuing  banks  as  had  then  recently  failed was  one  of  great  magnitude,  which  fully  justified,  or rather  demanded,  the  interference  of  the  government and  the  legislature  to  provide  a  remedy,  and  this  was most  effectually  done  by  the  suppression  of  that objectionable  class  of  notes.  At  present  the  entire circulation  of  notes  of  51.  and  upwards,  issued  by private  banks  in  England  and  Wales,  hardly  exceeds in  amount  what  was  the  circulation  of  17.  notes  alone prior  to  1826.  And  however  to  be  regretted  that the  holders  of  private  country  banker's  notes,  being now  of  the  denomination  of  5/.  and  upwards,  should occasionally  be  exposed  to  loss  by  failure  of  the issuers,  it  will  hardly  be  contended  that  their  case  is so  important  and  so  clearly  distinct  from  the  case  of
 
 AND   NON-ISSUING   BANKS.  101
 
-depositors,  and  other  sufferers  by  the  failure  of  Banks, as  to  justify,  with  the  view  of  protecting  them,  an alteration  of  the  whole  system  of  issue  in  the Kingdom.
+depositors,  and  other  sufferers  by  the  failure  of  Banks, as  to  justify,  with  the  view  of  protecting  them,  an alteration  of  the  whole  system  of  issue  in  the
+Kingdom.
 
-But  as  it  appears  that  whatever  the  relative  merits may  in  other  respects  be,  as  between  private  and Joint- Stock  Banks  of  Issue,  the  circulation  of  the latter  is  much  more  secure,  a  mode  of  gradually substituting  the  issues  of  them  for  those  of  private Banks  with  the  least  inconvenience  to  the  public, and  without  injury  to  existing  interests,  would  be simply  that  of  not  granting  licenses  for  the  issue  of notes  to  any  private  Banks  which  are  not  already  in possession  of  the  privilege.  The  notes  of  Joint- Stock Banks  and  of  the  Branches  of  the  Bank  of  England would  thus  by  degrees  supersede  those  of  the  private Banks,  and  so  remove  one  source  of  inconvenience from  the  present  system.
+But  as  it  appears  that  whatever  the  relative  merits may  in  other  respects  be,  as  between  private  and
+Joint- Stock  Banks  of  Issue,  the  circulation  of  the latter  is  much  more  secure,  a  mode  of  gradually substituting  the  issues  of  them  for  those  of  private
+Banks  with  the  least  inconvenience  to  the  public, and  without  injury  to  existing  interests,  would  be simply  that  of  not  granting  licenses  for  the  issue  of notes  to  any  private  Banks  which  are  not  already  in possession  of  the  privilege.  The  notes  of  Joint- Stock
+Banks  and  of  the  Branches  of  the  Bank  of  England would  thus  by  degrees  supersede  those  of  the  private
+Banks,  and  so  remove  one  source  of  inconvenience from  the  present  system.
 
 I  have  noticed  at  some  length  this  point,  namely, the  insecurity  of  the  notes  of  private  Banks,  because it  has  been  brought  in  as  a  make  weight  among  the arguments  in  favour  of  a  single  Bank  of  Issue.  On the  grounds  which  have  here  been  stated,  I  hold  it  to be  utterly  insignificant  in  that  view.
 
@@ -1747,21 +1895,26 @@ moral,  or  commercial,  or  political  considerations,  which may  interfere  w
 A  forcible  operation  by  the  Bank  on  its  securities, in  either  direction,  will  not,  of  necessity,  as  I  have shown,  be  attended  with  an  immediate  or  direct  effect on  the  prices  of  commodities.  The  effect,  if  any,  can be  only  indirect,  through  the  medium  of  credit,  and dependent  on  the  previous  state  of  the  market.
 
 I  have  before  had  occasion  to  notice,  in  referring  to the  examinations  of  the  country  bankers,  the  confounding of  currency  with  capital,  which  was  observable in  the  questions  put  by  some  of  the  members  of the  Committee.  That  confusion,  being  traceable  to the  deep-seated  impression  which  they  seem  to  have been  under,  that  the  amount  of  bank  notes  in  the hands  of  the  public  was  the  main  point  for  consideration, as  having  a  direct  and  an  important  influence 011  prices,  and  on  credit,  and  on  trade,  instead  of  being as  it  is,  —  a  mere  effect  or  indication  of  the  circumstances which  call  out  and  maintain  that  amount.
-The  same  wedded  attachment  to  the  doctrine  of  the Currency  principle  which  looks  to  bank  notes,  and  to bank  notes  only,  as  the  primum  mobile  in  our  monetary system,  may  account  for  the  little  research  which  the Committee  made  into  the  causes  and  effects  of  variations in  the  rate  of  interest,  and  for  the  strange  misconception which  pervaded  the  questions  relating  to that  point,  of  those  of  its  members  who  took  a  leading part  in  the  examinations.  They  seem  from  first to  last  to  have  looked  upon  variations  in  the  rate  of interest  as  of  importance  only,  inasmuch  as  those variations  might  be  supposed  to  affect  the  amount  of the  circulation.
+The  same  wedded  attachment  to  the  doctrine  of  the
+Currency  principle  which  looks  to  bank  notes,  and  to bank  notes  only,  as  the  primum  mobile  in  our  monetary system,  may  account  for  the  little  research  which  the
+Committee  made  into  the  causes  and  effects  of  variations in  the  rate  of  interest,  and  for  the  strange  misconception which  pervaded  the  questions  relating  to that  point,  of  those  of  its  members  who  took  a  leading part  in  the  examinations.  They  seem  from  first to  last  to  have  looked  upon  variations  in  the  rate  of interest  as  of  importance  only,  inasmuch  as  those variations  might  be  supposed  to  affect  the  amount  of the  circulation.
 
 In  point  of  fact,  the  liability  to  variation,  greater or  less,  in  the  rate  of  interest,  constitutes  in  the  next degree  only  to  the  preservation  of  the  convertibility of  the  paper,  the  most  important  consideration  in  the
 
 IN   ITS   APPLICATION   TO    BANKING.  105
 
-question  whether  the  present  system,  with  some amendment,  should  be  continued,  or  some  one  or other  of  the  numerous  schemes  for  a  government  or national  bank  should  be  substituted  for  it.  Mr.  Bosanquet,  in  his  publication,  to  which  I  have  alluded, entertains  such  exaggerated  views  of  the  disastrous effects  on  the  commerce  of  the  country,  of  a  considerable advance  in  the  rate  of  interest,  which  he  seems  to consider  as  an  alteration  of  the  value  of  the  currency, that  in  his  scheme  for  a  bank  or  banks  of  issue,  he would  prescribe  a  compulsory  maximum  and  minimum of  the  rate,  variable  between  six  and  four  per  cent., according  to  certain  rules  which  he  lays  down  with reference  to  the  exchanges :  and  rather  than  allow  a forcible  operation  on  the  rate  of  interest,  in  order  to stop  a  drain  on  the  treasure  of  the  Bank,  he  would resort  first  to  a  temporary  issue  of  11.  notes,  and if  that  should  prove  insufficient,  suspend  the  convertibility of  the  paper !  How  any  well-informed person,  not  of  the  Birmingham  school,  could  seriously propose  to  have  cash  payments  suspended,  rather than  that  the  mercantile  community  should  be  subjected to  some  inconvenience  from  an  advance  in  the rate  of  interest,  and  what  he  chooses  to  consider  as  a necessary  consequence,  a  fall  of  prices,  is  to  me  matter of  unutterable  surprise.  It  may  serve  as  a  proof  of the  exaggerated  views  entertained  in  some  quarters of  the  effects  of  a  forcible  operation  on  the  rate  of interest,  and  it  forms  a  contrast  to  the  little  attention paid  to  that  point,  not  only  by  the  committee  on Banks  of  Issue,  but  by  the  propounders  of  the  various schemes  for  a  government  or  national  bank.
+question  whether  the  present  system,  with  some amendment,  should  be  continued,  or  some  one  or other  of  the  numerous  schemes  for  a  government  or national  bank  should  be  substituted  for  it.  Mr.  Bosanquet,  in  his  publication,  to  which  I  have  alluded, entertains  such  exaggerated  views  of  the  disastrous effects  on  the  commerce  of  the  country,  of  a  considerable advance  in  the  rate  of  interest,  which  he  seems  to consider  as  an  alteration  of  the  value  of  the  currency, that  in  his  scheme  for  a  bank  or  banks  of  issue,  he would  prescribe  a  compulsory  maximum  and  minimum of  the  rate,  variable  between  six  and  four  per  cent., according  to  certain  rules  which  he  lays  down  with reference  to  the  exchanges :  and  rather  than  allow  a forcible  operation  on  the  rate  of  interest,  in  order  to stop  a  drain  on  the  treasure  of  the  Bank,  he  would resort  first  to  a  temporary  issue  of  11.  notes,  and if  that  should  prove  insufficient,  suspend  the  convertibility of  the  paper !  How  any  well-informed person,  not  of  the  Birmingham  school,  could  seriously propose  to  have  cash  payments  suspended,  rather than  that  the  mercantile  community  should  be  subjected to  some  inconvenience  from  an  advance  in  the rate  of  interest,  and  what  he  chooses  to  consider  as  a necessary  consequence,  a  fall  of  prices,  is  to  me  matter of  unutterable  surprise.  It  may  serve  as  a  proof  of the  exaggerated  views  entertained  in  some  quarters of  the  effects  of  a  forcible  operation  on  the  rate  of interest,  and  it  forms  a  contrast  to  the  little  attention paid  to  that  point,  not  only  by  the  committee  on
+Banks  of  Issue,  but  by  the  propounders  of  the  various schemes  for  a  government  or  national  bank.
 
 Now,  without  attaching  such  exaggerated  importance as  Mr.  Bosanquet  and  Mr.  Gilbart,  and  some others  who  oppose  the  currency  principle  do,  to  the effects  of  great  variations  in  the  rate  of  interest,  I  am inclined  to  think,  that  excepting  the  convertibility  of
 
 106  EEVIEW   OF   THE    CURRENCY   PRINCIPLE
 
-the  paper  and  the  solvency  of  banks,  which  are  and ought  to  be  within  the  province  of  the  legislature most  carefully  to  preserve,  the  main  difference  between one  system  of  banking  and  another,  is  the  greater  or less  liability  to  abrupt  changes  in  the  rate  of  interest, and  in  the  state  of  commercial  credit  incidental  to  one as  compared  with  the  other ;  and  a  careful  consideration of  the  various  plans  which  have  been  submitted to  the  public  for  carrying  out  the  currency  principle, has  led  to  a  confirmation  of  the  opinion  which  I  have before  expressed,  that  under  a  complete  separation  of the  functions  of  issue  and  banking,  the  transitions would  be  more  abrupt  and  violent  than  under  the existing  system  ;  unless,  and  upon  this,  in  my  opinion, the  question  hinges,  the  deposit  or  banking  department were  bound  to  hold  a  much  larger  reserve  than seems  to  be  contemplated  by  any  of  the  plans  which I  have  seen.
+the  paper  and  the  solvency  of  banks,  which  are  and ought  to  be  within  the  province  of  the  legislature most  carefully  to  preserve,  the  main  difference  between one  system  of  banking  and  another,  is  the  greater  or less  liability  to  abrupt  changes  in  the  rate  of  interest, and  in  the  state  of  commercial  credit  incidental  to  one as  compared  with  the  other ;  and  a  careful  consideration of  the  various  plans  which  have  been  submitted to  the  public  for  carrying  out  the  currency  principle, has  led  to  a  confirmation  of  the  opinion  which  I  have before  expressed,  that  under  a  complete  separation  of the  functions  of  issue  and  banking,  the  transitions would  be  more  abrupt  and  violent  than  under  the existing  system  ;  unless,  and  upon  this,  in  my  opinion, the  question  hinges,  the  deposit  or  banking  department were  bound  to  hold  a  much  larger  reserve  than seems  to  be  contemplated  by  any  of  the  plans  which
+I  have  seen.
 
-The  difference  between  the  two  systems  cannot be  placed  in  a  more  striking  point  of  view  than  in the  following  passages  of  a  printed  letter  which Colonel  Torrens  addressed  to  me  on  occasion  of  the opinions  which  I  had  expressed  on  the  subject  in  a former  work.
+The  difference  between  the  two  systems  cannot be  placed  in  a  more  striking  point  of  view  than  in the  following  passages  of  a  printed  letter  which
+Colonel  Torrens  addressed  to  me  on  occasion  of  the opinions  which  I  had  expressed  on  the  subject  in  a former  work.
 
 «'  The  difference,"  Colonel  Torrens  says,  "  between  us  is this,  you  contend  that  the  proposed  separation  of  the  business of  the  bank  into  two  distinct  departments  would  check  overtrading in  the  department  of  issue,  but  would  not  check  overtrading in  the  department  of  deposit ;  while  I  maintain,  on the  contrary,  that  the  proposed  separation  would  check  overtrading in  both  departments.  The  manner  in  which  the  separation would  have  this  two-fold  effect  will  be  seen  by  the following  example.
 
@@ -1795,7 +1948,8 @@ Reserve  in  bank  notes  3,000,000
 
 of  these  changes  would  be  not  only  a  contraction  of  the  circulation but  a  limitation  to  thp  power  to  over- trade  in  discount and  loans."
 
-I  am  willing  to  admit  this  statement  as  exhibiting in  substance  the  difference  between  us.  According to  my  view,  as  there  may  be  variations  of  international payments,  in  other  words,  of  a  balance  of trade,  without  any  grounds  for  inference  of  alterations in  the  value  of  the  currencies  of  the  countries  from which  or  to  which  such  balance  may  be  due,  the  presumption is,  that  an  occasional  efflux  of  four  or  five or  six  millions  would  be  followed  at  no  distant  period by  a  fully  equal  reflux.  Such  was  the  case  in 1828-29  arid  1831-32,  when  the  treasure  of  the  Bank having  been  reduced  by  five  or  six  millions  was replenished  without  the  slightest  operation  of  the Bank  on  the  amount  of  its  securities,  or  its  rate  of interest.  And  such  efflux  and  reflux  might  again take  place  under  a  continuance  of  the  present  system, provided  that  the  Bank  habitually  held  a  large  reserve, without  any  disturbance  of  the  money-market, and  without  any  influence  on  the  amount  of  bank notes  in  the  hands  of  the  public.  Now,  under  a system  of  separation,  and  in  the  position  of  the  two departments  in  the  case  supposed  by  Colonel  Torrens, what  would  be  the  operation  of  a  demand  for  export to  the  extent  of  three  millions  of  gold?  In  all  probability, this  demand  would  almost  exclusively  fall upon  the  deposit  department.
+I  am  willing  to  admit  this  statement  as  exhibiting in  substance  the  difference  between  us.  According to  my  view,  as  there  may  be  variations  of  international payments,  in  other  words,  of  a  balance  of trade,  without  any  grounds  for  inference  of  alterations in  the  value  of  the  currencies  of  the  countries  from which  or  to  which  such  balance  may  be  due,  the  presumption is,  that  an  occasional  efflux  of  four  or  five or  six  millions  would  be  followed  at  no  distant  period by  a  fully  equal  reflux.  Such  was  the  case  in 1828-29  arid  1831-32,  when  the  treasure  of  the  Bank having  been  reduced  by  five  or  six  millions  was replenished  without  the  slightest  operation  of  the
+Bank  on  the  amount  of  its  securities,  or  its  rate  of interest.  And  such  efflux  and  reflux  might  again take  place  under  a  continuance  of  the  present  system, provided  that  the  Bank  habitually  held  a  large  reserve, without  any  disturbance  of  the  money-market, and  without  any  influence  on  the  amount  of  bank notes  in  the  hands  of  the  public.  Now,  under  a system  of  separation,  and  in  the  position  of  the  two departments  in  the  case  supposed  by  Colonel  Torrens, what  would  be  the  operation  of  a  demand  for  export to  the  extent  of  three  millions  of  gold?  In  all  probability, this  demand  would  almost  exclusively  fall upon  the  deposit  department.
 
 This  being  the  case,  the  Directors  would  not  have  a moment  to  lose  upon  the  first  manifestation  of  such demand,  without  taking  measures  for  retaining  or  restoring the  proportion  of  their  reserve.  They  must sell  securities,  or  allow  the  existing  ones,  if  short-dated, to  run  off,  and  they  must  inexorably  shut  their  doors to  all  applications  for  advances  or  discounts.  This
 
@@ -1804,7 +1958,8 @@ IN   ITS   APPLICATION   TO   BANKING.  109
 would,  as  Colonel  Torrens  justly  observes,  operate as  a  limitation  of  the  power  to  over-trade  in  discount and  loans.  Most  effectual,  indeed,  would  it  be,  and under  certain  circumstances  of  the  trade,  it  would operate  with  a  degree  of  violence  on  the  state  of credit  of  which,  as  it  appears  to  me,  Colonel  Torrens has  no  adequate  idea.  This  is  not  to  be  wondered  at in  a  writer  not  practically  conversant  with  trade  or banking;  but  that  other  advocates  for  the  measure of  separation,  who  number  among  them  merchants and  bankers,  should  be  so  unaware  of  it  as  they  seem to  be,  does  indeed  surprise  me.  Before  two  or  three millions  of  bank  notes  could  be  forcibly  abstracted from  the  amount  in  circulation  among  the  public,  the pressure  upon  the  reserves  of  the  London  bankers must  be  extreme.  They  would,  of  course,  to  the utmost  extent  practicable,  call  in  their  loans,  and resolutely  refuse  further  accommodation.*
 
 Although  there  is  no  modern  experience  of  such  a state  of  things,  if  any  merchant,  banker,  or  moneydealer  were  to  have  the  case  laid  distinctly  before them,  could  any  of  them  for  a  moment  have  a  doubt as  to  the  extremity  of  pressure  which  it  would  cause  ?
-I  am  most  intimately  persuaded  that  it  would  be within  the  mark  to  suppose  that  a  rate  of  discount (assuming  that  the  doors  of  the  Bank  and  the  ears  of the  Directors  were  inexorably  closed  against  all  applications) of  20  per  cent,  and  upwards  would,  in  many cases,  be  submitted  to,  and  sacrifices  of  goods,  if  any
+I  am  most  intimately  persuaded  that  it  would  be within  the  mark  to  suppose  that  a  rate  of  discount
+(assuming  that  the  doors  of  the  Bank  and  the  ears  of the  Directors  were  inexorably  closed  against  all  applications) of  20  per  cent,  and  upwards  would,  in  many cases,  be  submitted  to,  and  sacrifices  of  goods,  if  any
 
 *  It  is  to  be  regretted  that  the  Committee  on  Banks  of  Issue  in
 1840,  instead  of  expending  so  much  time  upon  mere  controversial  points of  definition,  and  confusing  themselves  and  the  witnesses  by  the  ambiguous terms  in  which  the  questions  were  conveyed,  did  not  see  fit  to examine  some  both  of  the  West  End  and  City  Bankers  and  the  moneydealers,  as  to  such  of  the  details  of  their  business  as,  without  any disclosure  of  their  particular  transactions,  might  have  served  to  explain for  what  purposes  bank  notes  are  used,  and  how  far  it  would  be  in  the power  of  the  Bank  of  England  to  operate  directly  upon  the  amount  of the  circulation.
@@ -1819,18 +1974,21 @@ IN   ITS   APPLICATION   TO   BANKING.  Ill
 
 the  violence  of  the  effort  would  have  been  attended with  inconvenience  to  the  public.  And  all  this  inconvenience may  have  been  purely  gratuitous,  as  a  sacrifice to  the  currency  principle  ;  because  the  utmost  demand for  gold  might  have  been  satisfied  by  an  export of  3,000,000^.  or  4,000,000/.  which,  under  a  system  of union  of  issuing  and  banking,  would  have  been  attended, as  in  the  instances  of  1828-29,  and  1831-32, with  no  inconvenience  whatever.
 
-But  it  may  be  asked  ;  and  here  is  the  point ;  supposing that  the  demand  for  export  of  bullion  be  such that  not  three  or  four  millions,  but  nine  or  ten  millions will  be  required  to  satisfy  it.  What  then  becomes of  a  plan  of  quiescence  ?  My  answer  is,  that I  would  not  be  accountable  for  a  plan  of  quiescence upon  an  amount  of  treasure  in  the  Bank  not  exceeding nine  millions  at  the  outset  of  a  drain.  It  was  an error  of  the  Bank  in  1839,  to  have  been  perfectly quiescent  until  a  loss  of  treasure  from  9,336,000/.  to 5,119,000^.  had  taken  place.  And  the  only  effort then  made  was  an  advance  of  the  rate  of  interest, step  by  step,  to  6  per  cent.,  and  a  reduction  of  the date  of  the  bills  admissible  for  discount  from  ninety days  to  sixty  days ;  the  limitation  of  days  being  of much  more  importance  than  the  increase  of  the  rate.
+But  it  may  be  asked  ;  and  here  is  the  point ;  supposing that  the  demand  for  export  of  bullion  be  such that  not  three  or  four  millions,  but  nine  or  ten  millions will  be  required  to  satisfy  it.  What  then  becomes of  a  plan  of  quiescence  ?  My  answer  is,  that
+I  would  not  be  accountable  for  a  plan  of  quiescence upon  an  amount  of  treasure  in  the  Bank  not  exceeding nine  millions  at  the  outset  of  a  drain.  It  was  an error  of  the  Bank  in  1839,  to  have  been  perfectly quiescent  until  a  loss  of  treasure  from  9,336,000/.  to 5,119,000^.  had  taken  place.  And  the  only  effort then  made  was  an  advance  of  the  rate  of  interest, step  by  step,  to  6  per  cent.,  and  a  reduction  of  the date  of  the  bills  admissible  for  discount  from  ninety days  to  sixty  days ;  the  limitation  of  days  being  of much  more  importance  than  the  increase  of  the  rate.
 
 This  effort  was  altogether  inadequate ;  a  difference in  the  rate  of  discount  of  2  per  cent,  per  annum,  is  a trifling  consideration  on  bills  having  at  the  utmost sixty  days  to  run  ;  and  accordingly,  the  Bank  did  not only  not  succeed  by  these  measures  in  reducing  its securities,  but,  as  was  inevitable  as  long  as  the  door for  discounts  was  left  open,  actually  increased  them.
 So  that  with  advances  on  deficiency  bills,  the  securities instead  of  being  diminished,  were  actually  increased by  three  or  four  millions  during  the  greatest pressure  of  the  drain.  Still,  with  the  aid  of  the credits  on  Paris,  the  drain  was  surmounted;  and
 
 112  REVIEW    OF    THE    CURRENCY   PRINCIPLE
 
-although  this  last  resource  was  any  thing  but  creditable, yet,  inasmuch  as  the  crisis  was  thus  got  over, merit  may  be  claimed  in  behalf  of  the  system  for having  come  through  with  little,  if  any,  suffering  or inconvenience,  commercial  or  financial.  The  markets for  produce  were  perfectly  undisturbed,  there  were no  mercantile,  or  manufacturing,  or  banking  failures of  any  note,  and  there  was  no  great  fall  in  the  prices of  public  securities;  so  that  the  actual  inconvenience proved  to  be  in  effect  very  unimportant.  This  exemption from  suffering  or  material  inconvenience,  in surmounting  the  drain  was,  as  some  may  think,  and I  among  them,  dearly  purchased :  but  so  it  was.
+although  this  last  resource  was  any  thing  but  creditable, yet,  inasmuch  as  the  crisis  was  thus  got  over, merit  may  be  claimed  in  behalf  of  the  system  for having  come  through  with  little,  if  any,  suffering  or inconvenience,  commercial  or  financial.  The  markets for  produce  were  perfectly  undisturbed,  there  were no  mercantile,  or  manufacturing,  or  banking  failures of  any  note,  and  there  was  no  great  fall  in  the  prices of  public  securities;  so  that  the  actual  inconvenience proved  to  be  in  effect  very  unimportant.  This  exemption from  suffering  or  material  inconvenience,  in surmounting  the  drain  was,  as  some  may  think,  and
+I  among  them,  dearly  purchased :  but  so  it  was.
 
 Now,  how  would  the  case  have  stood,  if  the  separation had  existed  in  1839  ?
 
-Taking  the  actual  situation  of  the  Bank  in  January, 1839,  and  on  the  supposition  of  a  separation  of the  functions,  allotting  twelve  millions  of  securities (instead  of  nine  millions,  an  amount  obviously  too low)  to  the  circulating  department,  the  two  branches would  have  stood  as  follows :  —  *
+Taking  the  actual  situation  of  the  Bank  in  January, 1839,  and  on  the  supposition  of  a  separation  of the  functions,  allotting  twelve  millions  of  securities
+(instead  of  nine  millions,  an  amount  obviously  too low)  to  the  circulating  department,  the  two  branches would  have  stood  as  follows :  —  *
 
 Circulating  Department.
 
@@ -1852,7 +2010,8 @@ Deposits  -  -     af  10,315,000
 
 Rest         -  -  2,500,000       9,680,000     3,135,000
 
-Upon  the  occurrence  of  the  demand  for  gold (which  would  naturally  be,  and  was  in  point  of  fact made,  by  depositors  in  the  banking  department),  and which  was  to  the  extent  of  a  little  more  than  a million  between  January  and  March,  it  may  be  taken for  granted  that  the  directors  would  see  reason  to  sell or  to  allow  the  running  off  of  securities  to  the  same extent,  and  if  they  at  the  same  time  shut  their  doors against  discounts  and  advances  on  deficiency  bills, their  liabilities  would  be  reduced  to  the  same  extent.
+Upon  the  occurrence  of  the  demand  for  gold
+(which  would  naturally  be,  and  was  in  point  of  fact made,  by  depositors  in  the  banking  department),  and which  was  to  the  extent  of  a  little  more  than  a million  between  January  and  March,  it  may  be  taken for  granted  that  the  directors  would  see  reason  to  sell or  to  allow  the  running  off  of  securities  to  the  same extent,  and  if  they  at  the  same  time  shut  their  doors against  discounts  and  advances  on  deficiency  bills, their  liabilities  would  be  reduced  to  the  same  extent.
 The  notes  would  be  taken  from  the  banking  to  the circulating  department  in  exchange  for  gold,  and leave  the  amount  of  the  circulation  in  the  hands  of the  public  without  any  alteration.  And  this  process might  by  supposition  have  continued  till  the  remaining bank  notes  were  transferred  from  the  banking to  the  issuing  department,  without  producing  the slightest  effect  on  the  amount  of  the  circulation  in the  hands  of  the  public.
 
 A  forcible  reduction,  however,  of  the  securities  to  the extent  supposed,  would  doubtless  have  abated  the  force of  the  drain,  and  might  possibly  have  overcome  it ;  but seeing  the  combination  of  circumstances  which  led  to that  drain,  it  may  fairly  be  doubted  whether  the  effort here  assumed  would  have  been  sufficient  to  arrest  it.
@@ -1874,12 +2033,27 @@ IN   ITS   APPLICATION   TO   BANKING.  115
 
 security  that  the  pressure  would  be  eventually  got over,  and  the  convertibility  of  the  paper  preserved  ?
 
-I  have  on  this  point  only  to  refer  to  the  opinions which  I  have  on  former  occasions  expressed,  and which  all  the  additional  light  since  thrown  upon  the subject  by  the  mass  of  information  contained  in  the Reports  of  the  Committees  on  Banks  of  Issue,  and  by the  currency  pamphlets,  and,  above  all,  by  recent experience,  has  tended  to  confirm  and  strengthen.
+I  have  on  this  point  only  to  refer  to  the  opinions which  I  have  on  former  occasions  expressed,  and which  all  the  additional  light  since  thrown  upon  the subject  by  the  mass  of  information  contained  in  the
+Reports  of  the  Committees  on  Banks  of  Issue,  and  by the  currency  pamphlets,  and,  above  all,  by  recent experience,  has  tended  to  confirm  and  strengthen.
 
-In  a  work  published  in  the  spring  of  1838  *,  I  took occasion  to  observe,  "  that  as  far  as  the  eventful "  experience  of  the  last  fourteen  years,  viz.  since  1824, "  can  serve  as  a  guide  for  judgment,  there  appear  to a  be  good  grounds  for  believing  that  not  less  than "  10,000, OOO/.  can  ever  be  considered  as  a  safe  position "  of  the  treasure  of  the  Bank  of  England,  seeing  the "  sudden  calls  to  which  it  is  liable."  And  two  years later,  in  February  1840,  I  ventured  to  suggest  the following  plan  as  that  according  to  which,  as  it appeared  to  me,  the  circulation  might  be  conducted with  the  greatest  convenience  to  the  public,  and  with the  least  danger  to  the  convertibility  of  the  paper  :  —
+In  a  work  published  in  the  spring  of  1838  *,  I  took occasion  to  observe,  "  that  as  far  as  the  eventful
+"  experience  of  the  last  fourteen  years,  viz.  since  1824, "  can  serve  as  a  guide  for  judgment,  there  appear  to a  be  good  grounds  for  believing  that  not  less  than
+"  10,000, OOO/.  can  ever  be  considered  as  a  safe  position "  of  the  treasure  of  the  Bank  of  England,  seeing  the
+"  sudden  calls  to  which  it  is  liable."  And  two  years later,  in  February  1840,  I  ventured  to  suggest  the following  plan  as  that  according  to  which,  as  it appeared  to  me,  the  circulation  might  be  conducted with  the  greatest  convenience  to  the  public,  and  with the  least  danger  to  the  convertibility  of  the  paper  :  —
 
-"  The  plan  which  I  would  propose  is,  that  when "  the  tide  of  the  metals  sets  fully  in  again,  the  Bank "  rate  of  discount  should  be  kept  so  steadily  above "  the  market  rate,  as  progressively  to  reduce  the "  securities  through  that  channel,  without  increasing "  them  by  other  investments.  The  eifect  of  this "  would  be  to  ensure  a  replenishment  of  their  coffers "  to  ten  millions;  and  with  the  purpose  of  endeavour-"  ing  to  preserve  that  amount  on  an  average,  it  would "  not  be  expedient  on  the  part  of  the  Bank  to  take "  any  active  measures  for  the  increase  of  its  securities.
-"  It  is  not  improbable,  judging  by  the  strength  and "  fulness  of  the  tide  with  which  the  metals  have
+"  The  plan  which  I  would  propose  is,  that  when
+"  the  tide  of  the  metals  sets  fully  in  again,  the  Bank
+"  rate  of  discount  should  be  kept  so  steadily  above
+"  the  market  rate,  as  progressively  to  reduce  the
+"  securities  through  that  channel,  without  increasing
+"  them  by  other  investments.  The  eifect  of  this
+"  would  be  to  ensure  a  replenishment  of  their  coffers
+"  to  ten  millions;  and  with  the  purpose  of  endeavour-
+"  ing  to  preserve  that  amount  on  an  average,  it  would
+"  not  be  expedient  on  the  part  of  the  Bank  to  take
+"  any  active  measures  for  the  increase  of  its  securities.
+"  It  is  not  improbable,  judging  by  the  strength  and
+"  fulness  of  the  tide  with  which  the  metals  have
 
 *   "  History  of  Prices,"  vol.  ii.  p.  330.
 
@@ -1887,18 +2061,77 @@ i  2
 
 116  REVIEW   OF   THE   CURRENCY   PRINCIPLE
 
-"  flowed  in  on  some  former  occasions,  that  the "  amount  might  thus  reach  fifteen  millions,  beyond "  which,  according  to  analogy  from  former  expe-"  rience,  it  is  not  likely  that  it  would  go.  The "  probability  is,  that  in  the  fluctuations  to  which  our "  trade,  particularly  that  in  corn,  is  liable,  the  ex-"  changes  would  take  an  adverse  turn ;  bullion  would "  flow  out,  the  market  rate  of  interest  would  rise  to "  the  Bank  rate,  and  then  it  would  be  that  the  ad-"  vantage  of  the  large  stock  of  bullion  would  be  felt ;
-"  because  to  the  extent  of  five  millions  the  foreign "  exchanges  or  internal  demand  might  be  allowed  to "  operate  upon  the  stock  of  bullion,  without  the "  necessity  on  the  part  of  the  Bank  to  counteract  that "  demand  by  any  active  measures  in  raising  its  rate "  of  discount  or  selling  its  public  securities.  The "  quantity  of  money  in  such  case  in  actual  circulation "  would  not  be  reduced,  excepting  in  a  small  propor-"  tion  only,  to  the  reduction  of  the  amount  of  bullion, "  because  the  withdrawal  of  deposits  would,  under "  the  slight  pressure  on  the  money  market  which "  would  attend  a  rise  in  the  market  rate  of  discount "  to  the  Bank  rate,  restore  to  the  circulation  an "  amount  of  Bank  notes  nearly  equivalent  to  that "  which  had  been  in  circulation  against  the  bullion "  taken  out.  In  the  majority,  of  cases  of  the  vari-"  ations  in  the  value  of  our  currency  relative  to  the "  currencies  of  other  countries,  whether  originating "  on  this  side  or  the  other,  the  balance  of  payments "  would  in  all  probability  be  satisfied  by  the  export "  of  that  amount  of  bullion.  If  the  drain,  however, "  on  the  coffers  of  the  Bank  should,  after  a  reduction "  to  ten  millions,  continue  so  as  to  give  reason  to "  apprehend  the  existence  of  more  extensive  and "  deeper  seated  causes  of  demand  for  the  metals, "  measures  might  be  taken  for  its  counteraction, "  without  producing  alarm  and  disturbance  of  the
+"  flowed  in  on  some  former  occasions,  that  the
+"  amount  might  thus  reach  fifteen  millions,  beyond
+"  which,  according  to  analogy  from  former  expe-
+"  rience,  it  is  not  likely  that  it  would  go.  The
+"  probability  is,  that  in  the  fluctuations  to  which  our
+"  trade,  particularly  that  in  corn,  is  liable,  the  ex-
+"  changes  would  take  an  adverse  turn ;  bullion  would
+"  flow  out,  the  market  rate  of  interest  would  rise  to
+"  the  Bank  rate,  and  then  it  would  be  that  the  ad-
+"  vantage  of  the  large  stock  of  bullion  would  be  felt ;
+"  because  to  the  extent  of  five  millions  the  foreign
+"  exchanges  or  internal  demand  might  be  allowed  to
+"  operate  upon  the  stock  of  bullion,  without  the
+"  necessity  on  the  part  of  the  Bank  to  counteract  that
+"  demand  by  any  active  measures  in  raising  its  rate
+"  of  discount  or  selling  its  public  securities.  The
+"  quantity  of  money  in  such  case  in  actual  circulation
+"  would  not  be  reduced,  excepting  in  a  small  propor-
+"  tion  only,  to  the  reduction  of  the  amount  of  bullion,
+"  because  the  withdrawal  of  deposits  would,  under
+"  the  slight  pressure  on  the  money  market  which
+"  would  attend  a  rise  in  the  market  rate  of  discount
+"  to  the  Bank  rate,  restore  to  the  circulation  an
+"  amount  of  Bank  notes  nearly  equivalent  to  that
+"  which  had  been  in  circulation  against  the  bullion
+"  taken  out.  In  the  majority,  of  cases  of  the  vari-
+"  ations  in  the  value  of  our  currency  relative  to  the
+"  currencies  of  other  countries,  whether  originating
+"  on  this  side  or  the  other,  the  balance  of  payments
+"  would  in  all  probability  be  satisfied  by  the  export
+"  of  that  amount  of  bullion.  If  the  drain,  however,
+"  on  the  coffers  of  the  Bank  should,  after  a  reduction
+"  to  ten  millions,  continue  so  as  to  give  reason  to
+"  apprehend  the  existence  of  more  extensive  and
+"  deeper  seated  causes  of  demand  for  the  metals,
+"  measures  might  be  taken  for  its  counteraction,
+"  without  producing  alarm  and  disturbance  of  the
 
 IN   ITS   APPLICATION   TO   BANKING.  117
 
-"  money  market  on  the  one  hand,  or  endangering  an "  extreme  and  unsafe  degree  of  reduction  of  the  Bank "  treasure  on  the  other.
+"  money  market  on  the  one  hand,  or  endangering  an
+"  extreme  and  unsafe  degree  of  reduction  of  the  Bank
+"  treasure  on  the  other.
 
-"  A  latitude  for  variation  between  fifteen  millions "  and  five  millions  would  afford  a  much  greater  ex-"  emption  from  shocks  on  the  money  market  than  a "  variation,  as  it  has  recently  been,  between  ten "  millions  and  nothing.
+"  A  latitude  for  variation  between  fifteen  millions
+"  and  five  millions  would  afford  a  much  greater  ex-
+"  emption  from  shocks  on  the  money  market  than  a
+"  variation,  as  it  has  recently  been,  between  ten
+"  millions  and  nothing.
 
-"  That  the  Bank  might,  by  a  regulation  of  its "  securities,  maintain  a  high  average  amount  of "  bullion,  such  as  has  here  been  suggested  of  fully "  ten  millions,  cannot  admit  of  any  reasonable  doubt.
-"  And  I  believe  that  such  a  regulation  would  be "  more  easily  practicable  than  either  that  of  main-"  taining  the  securities  even,  or  of  preserving  the "  bullion  in  any  given  proportion  to  the  liabilities.
-"  The  money  market  would  be  less  liable  to  be  dis-"  turbed  than  under  either  of  the  two  latter  alter-"  natives.  The  utmost  alteration  of  the  rate  of  dis-"  count  to  which  the  Bank  might  have  occasion  to "  resort  would  probably  not  exceed  1  per  cent. ;  and "  the  occasions  for  an  alteration  even  to  that  extent "  would  probably  be  rare.  A  system  like  this  would "  be  less  restrictive,  that  is,  the  principle  of  limita-"  tion  would  operate  less  rigidly  under  such  a  regu-"  lation  of  the  bullion,  consistently  with  a  blending, "  as  at  present,  of  the  issue  and  deposit  departments "  in  the  Bank  of  England,  than  by  their  total  separa-"  tion."*
+"  That  the  Bank  might,  by  a  regulation  of  its
+"  securities,  maintain  a  high  average  amount  of
+"  bullion,  such  as  has  here  been  suggested  of  fully
+"  ten  millions,  cannot  admit  of  any  reasonable  doubt.
+"  And  I  believe  that  such  a  regulation  would  be
+"  more  easily  practicable  than  either  that  of  main-
+"  taining  the  securities  even,  or  of  preserving  the
+"  bullion  in  any  given  proportion  to  the  liabilities.
+"  The  money  market  would  be  less  liable  to  be  dis-
+"  turbed  than  under  either  of  the  two  latter  alter-
+"  natives.  The  utmost  alteration  of  the  rate  of  dis-
+"  count  to  which  the  Bank  might  have  occasion  to
+"  resort  would  probably  not  exceed  1  per  cent. ;  and
+"  the  occasions  for  an  alteration  even  to  that  extent
+"  would  probably  be  rare.  A  system  like  this  would
+"  be  less  restrictive,  that  is,  the  principle  of  limita-
+"  tion  would  operate  less  rigidly  under  such  a  regu-
+"  lation  of  the  bullion,  consistently  with  a  blending,
+"  as  at  present,  of  the  issue  and  deposit  departments
+"  in  the  Bank  of  England,  than  by  their  total  separa-
+"  tion."*
 
 After  the  lapse  of  four  years  since  the  passage  here quoted  was  written,  I  see  nothing  to  alter  in  this recommendation.  The  treasure  has  reached  the maximum  which  I  had  contemplated ;  and  this  circumstance will  render  more  practicable  any  scheme of  regulation  which  should  have  for  its  object  the
 
@@ -1913,9 +2146,24 @@ The  main  objection  or  difficulty  in  the  way  of  maintaining so  large  a
 
 In  addition  to  this  objection,  which  naturally  has great  weight,  I  took  occasion  in  the  same  work, p.  198.,  from  which  the  foregoing  passage  has  been extracted,  to  state  another,  which,  although  in  my opinion  of  no  real  weight,  is  so  specious  and  popular that  the  remarks  which  I  then  made  upon  it  may be  worth  here  repeating.
 
-"  One  among  other  reasons  that  might  and  pro-"  bably  would  be  urged  against  any  scheme  involving "  so  large  a  reserve  of  bullion  as  has  here  been  sug-"  gested,  rests  on  the  supposition  that  the  attracting  of u  the  extra  amount  must  be  preceded  by,  and  attended "  with,  an  undue  and  unnatural  contraction  of  the "  currency,  the  effect  of  which  would  be,  a  depression "  of  prices  to  an  unnecessary  extent.
+"  One  among  other  reasons  that  might  and  pro-
+"  bably  would  be  urged  against  any  scheme  involving
+"  so  large  a  reserve  of  bullion  as  has  here  been  sug-
+"  gested,  rests  on  the  supposition  that  the  attracting  of
+u  the  extra  amount  must  be  preceded  by,  and  attended
+"  with,  an  undue  and  unnatural  contraction  of  the
+"  currency,  the  effect  of  which  would  be,  a  depression
+"  of  prices  to  an  unnecessary  extent.
 
-"  This  is  a  consideration  with  a  view  to  the  public, "  which,  coinciding  as  the  reasoning  does  with  the "  objection  on  the  score  of  profit,  to  a  large  reserve,  it "  is  probable  weighed  with  the  Bank  directors  in  their "  efforts  to  stop  the  influx,  and  to  get  rid  of  what "  they  seem  to  have  considered  the  excess,  of  bullion, "  in  the  spring  of  1838.  With  reference  to  the  influx "  at  that  time,  Mr.  Norman,  in  the  tract  before "  quoted,  observed,  —
+"  This  is  a  consideration  with  a  view  to  the  public,
+"  which,  coinciding  as  the  reasoning  does  with  the
+"  objection  on  the  score  of  profit,  to  a  large  reserve,  it
+"  is  probable  weighed  with  the  Bank  directors  in  their
+"  efforts  to  stop  the  influx,  and  to  get  rid  of  what
+"  they  seem  to  have  considered  the  excess,  of  bullion,
+"  in  the  spring  of  1838.  With  reference  to  the  influx
+"  at  that  time,  Mr.  Norman,  in  the  tract  before
+"  quoted,  observed,  —
 
 "  It  is  probable  that  an  increase  will  be  found  in  the  treasure of  the  Bank,  between  its  lowest  amount  last  spring  and the  highest  just  previous  to  the  next  turn  of  the  exchanges,
 
@@ -1923,8 +2171,33 @@ IN   ITS   APPLICATION    TO   BANKING.  119
 
 of  from  seven  to  eight  millions.  Now  such  an  influx  of treasure  is  unnatural,  and  could  never  occur  with  a  metallic circulation.  Its  effects,  greater  or  less  in  proportion  to  the error,  will  be  accompanied  in  the  first  instance  by  a  depression of  prices,  unnecessary  in  extent  and  continued  too  long,  and finally  by  a  reaction,  which  will  occasion  an  equally  unnecessary and  faulty  excess  on  the  other."  p.  91.
 
-"  Why  such  an  influx  of  treasure  could  never  occur "  with  a  metallic  circulation,  or  why  it  should  be  con-"  sidered  as  unnatural,  does  not  very  clearly  appear.
-"  With  our  very  extended  foreign  trade,  which  is "  habitually  conducted  on  the  footing  of  a  large  pro-"  portion  of  our  exports  being  on  long  credits,  while "  our  imports  are  mostly  paid  for  at  short  dates,  and "  with  our  present  restrictions  on  the  corn  trade, "  there  might  be,  as  there  have  been,  on  the  one "  hand,  large  sudden  payments  abroad  requiring  a "  considerable  export  of  bullion  before  any  excess  of "  merchandise  exported  could  bring  returns ;  and, "  on  the  other  hand,  when  the  demand  for  corn  and "  for  other  imports,  including  foreign  securities, "  ceased  or  abated,  the  returns  for  an  excess  of "  former  exports  would  be  coming  forward,  and "  bullion  must  in  that  case  form,  for  want  of  other "  means,  a  large  part  of  such  returns.  Such  was  the "  case  in  1815-16,  in  1820-22,  and,  excepting  as "  regards  corn,  such  was  the  case  with  the  influx  of "  bullion  in  1826,  and  in  the  early  part  of  1838.  If "  the  ports  should  be  shut  against  the  importation  of "  corn  for  the  next  two  or  three  years,  and,  at  the "  same  time,  from  salutary  distrust  or  other  causes, "  there  should  be  a  diminished  demand  for  foreign "  securities,  there  is  likely  to  be  a  strong  tendency  to "  an  influx  of  the  metals  *,  and  it  is  not  easy  to
+"  Why  such  an  influx  of  treasure  could  never  occur
+"  with  a  metallic  circulation,  or  why  it  should  be  con-
+"  sidered  as  unnatural,  does  not  very  clearly  appear.
+"  With  our  very  extended  foreign  trade,  which  is
+"  habitually  conducted  on  the  footing  of  a  large  pro-
+"  portion  of  our  exports  being  on  long  credits,  while
+"  our  imports  are  mostly  paid  for  at  short  dates,  and
+"  with  our  present  restrictions  on  the  corn  trade,
+"  there  might  be,  as  there  have  been,  on  the  one
+"  hand,  large  sudden  payments  abroad  requiring  a
+"  considerable  export  of  bullion  before  any  excess  of
+"  merchandise  exported  could  bring  returns ;  and,
+"  on  the  other  hand,  when  the  demand  for  corn  and
+"  for  other  imports,  including  foreign  securities,
+"  ceased  or  abated,  the  returns  for  an  excess  of
+"  former  exports  would  be  coming  forward,  and
+"  bullion  must  in  that  case  form,  for  want  of  other
+"  means,  a  large  part  of  such  returns.  Such  was  the
+"  case  in  1815-16,  in  1820-22,  and,  excepting  as
+"  regards  corn,  such  was  the  case  with  the  influx  of
+"  bullion  in  1826,  and  in  the  early  part  of  1838.  If
+"  the  ports  should  be  shut  against  the  importation  of
+"  corn  for  the  next  two  or  three  years,  and,  at  the
+"  same  time,  from  salutary  distrust  or  other  causes,
+"  there  should  be  a  diminished  demand  for  foreign
+"  securities,  there  is  likely  to  be  a  strong  tendency  to
+"  an  influx  of  the  metals  *,  and  it  is  not  easy  to
 
 *  The  tendency  to  an  influx  of  the  metals  from  these  causes  has  been
 so  strong,  that  the  bullion  in  the  Bank  has  exceeded  the  utmost  amount that  I  had  in  contemplation  as  within  reasonable  probability,  being  now
@@ -1933,10 +2206,37 @@ I    4
 
 120  HEVIEW    OF    THE    CURRENCY    PRINCIPLE
 
-"  understand  why  it  should  not  be  equally  strong "  with  a  purely  metallic  variation.  The  Bank  of "  England  may  doubtless,  as  in  1836  and  1838,  by  a "  competition  for  the  investment  of  its  deposits, "  create  a  renewed  demand  for  foreign  securities,  and "  so  stop  the  influx  of  bullion ;  but  so  the  deposit "  department  likewise  might  do  if  its  functions  were "  separated  from  the  issuing  department.
+"  understand  why  it  should  not  be  equally  strong
+"  with  a  purely  metallic  variation.  The  Bank  of
+"  England  may  doubtless,  as  in  1836  and  1838,  by  a
+"  competition  for  the  investment  of  its  deposits,
+"  create  a  renewed  demand  for  foreign  securities,  and
+"  so  stop  the  influx  of  bullion ;  but  so  the  deposit
+"  department  likewise  might  do  if  its  functions  were
+"  separated  from  the  issuing  department.
 
-"  But  it  is  to  the  supposed  unnatural  depression  of "  prices,  ascribed  as  an  effect  of  the  contraction  of  the "  circulation  which  is  assumed  to  lead  to  the  influx "  of  the  metals,  that  my  remark  is  directed.  This "  hypothesis  rests  upon  the  currency  theory  of  prices, *4  which  supposes  that  the  contraction  of  the  cir-"  culation,  in  such  a  case  as  that  alluded  to,  reduces "  prices,  and  that  the  reduced  prices  force  an  influx "  of  the  metals  ;  whereas  the  contraction,  or  rather "  the  diminution  of  the  circulation,  is  in  such  cases "  the  consequence  of  a  fall  of  prices  from  causes "  arising  from  the  state  of  trade,  and  peculiar  circum-"  stances  affecting  the  supply  and  cost  of  production "  on  the  one  hand,  and  consumption  on  the  other.
-"As  to  an  increased  value  of  the  precious  metals, "  which  might  be  supposed  to  be  the  consequence  of "  retaining  permanently  an  addition  of  fully  five  mil-"  lions  as  a  reserve  in  the  coffers  of  the  Bank,  it  would, "  according  to  any  received  grounds  of  computation, "  amount  to  so  very  minute  a  per  centage,  as  to  have "  no  perceptible  influence,  and  may,  therefore,  safely "  be  neglected."
+"  But  it  is  to  the  supposed  unnatural  depression  of
+"  prices,  ascribed  as  an  effect  of  the  contraction  of  the
+"  circulation  which  is  assumed  to  lead  to  the  influx
+"  of  the  metals,  that  my  remark  is  directed.  This
+"  hypothesis  rests  upon  the  currency  theory  of  prices,
+*4  which  supposes  that  the  contraction  of  the  cir-
+"  culation,  in  such  a  case  as  that  alluded  to,  reduces
+"  prices,  and  that  the  reduced  prices  force  an  influx
+"  of  the  metals  ;  whereas  the  contraction,  or  rather
+"  the  diminution  of  the  circulation,  is  in  such  cases
+"  the  consequence  of  a  fall  of  prices  from  causes
+"  arising  from  the  state  of  trade,  and  peculiar  circum-
+"  stances  affecting  the  supply  and  cost  of  production
+"  on  the  one  hand,  and  consumption  on  the  other.
+"As  to  an  increased  value  of  the  precious  metals,
+"  which  might  be  supposed  to  be  the  consequence  of
+"  retaining  permanently  an  addition  of  fully  five  mil-
+"  lions  as  a  reserve  in  the  coffers  of  the  Bank,  it  would,
+"  according  to  any  received  grounds  of  computation,
+"  amount  to  so  very  minute  a  per  centage,  as  to  have
+"  no  perceptible  influence,  and  may,  therefore,  safely
+"  be  neglected."
 
 The  views  which  have  here  been  presented  for  consideration, lead  to  the  conclusion  that  a  union  of  the business  of  banking  with  that  of  issue,  when  conducted by  well  regulated  banks,  is  calculated  to  be
 
@@ -2069,7 +2369,8 @@ upon  the  proofs  to  that  effect,  I  would  merely  call  attention to  the 
 
 The  articles  alluded  to  in  the  circular  as  having  experienced the  most  decided  improvement  are,  sugar, coffee,  and  rice,  and  the  following  are  the  statements respecting  these  descriptions  of  produce :  —
 
-"  Sugar.  —  There  has  been  a  very  steady  demand  for British  Plantation  sugar  throughout  the  month,  and  the  West India  market  continuing  very  barely  supplied,  especially  with good  and  fine  qualities,  and  the  arrivals  of  East  India  and Mauritius  being  very  moderate,  prices  have  advanced  1*.  @ 2s.,  the  greatest  rise  being  on  the  lower  descriptions.  An additional  reason  for  this  improvement  is  the  large  increase  of the  deliveries  for  the  first  two  months  of  this  year,  which  not only  exceed  the  same  period  both  of  1842  and  1843,  but  are in  excess  of  the  imports  to  this  date,  by  nearly  13,000  tons, thus  producing  a  large  decrease  of  stock  ;  to  this  circumstance may  also  be  added  a  general  belief  that  the  crop  in  Jamaica will  be  deficient.  The  supplies  near  at  hand  are  not  large, prices  consequently,  are  likely  to  be  well  maintained,  particularly as  consumption  is  evidently  so  largely  on  the  increase.
+"  Sugar.  —  There  has  been  a  very  steady  demand  for
+British  Plantation  sugar  throughout  the  month,  and  the  West India  market  continuing  very  barely  supplied,  especially  with good  and  fine  qualities,  and  the  arrivals  of  East  India  and Mauritius  being  very  moderate,  prices  have  advanced  1*.  @ 2s.,  the  greatest  rise  being  on  the  lower  descriptions.  An additional  reason  for  this  improvement  is  the  large  increase  of the  deliveries  for  the  first  two  months  of  this  year,  which  not only  exceed  the  same  period  both  of  1842  and  1843,  but  are in  excess  of  the  imports  to  this  date,  by  nearly  13,000  tons, thus  producing  a  large  decrease  of  stock  ;  to  this  circumstance may  also  be  added  a  general  belief  that  the  crop  in  Jamaica will  be  deficient.  The  supplies  near  at  hand  are  not  large, prices  consequently,  are  likely  to  be  well  maintained,  particularly as  consumption  is  evidently  so  largely  on  the  increase.
 
 "  The  Imports  of  East  and  West  India  and  Mauritius  into Great  Britain  amounted  to  19,000  tons,  against  26,500  in 1843,  and  19,900  in  1842;  the  deliveries  to  30,800  tons, against  26,800  in  1843,  and  21,000  in  1842;  and  the  stock to  29,800  tons,  against  39,500  in  1843,  and  28,800  in  1842."
 
@@ -2116,7 +2417,8 @@ things  which  are  deteriorated  by  keeping ;  this,  on  the  contrary, impro
 Here,  again,  we  have  the  money  market  gratuitously brought  in.  It  was  not  the  abundance  of  money  that directed  the  attention  of  the  capitalists  (as  it  is  becoming the  fashion  to  call  wealthy  merchants),  but  the low  price  and  long  previous  neglect  of  the  article.
 But  what  I  have  principally  to  remark  upon  is,  the  observation in  the  above  extract,  —  that  the  small  merchants and  shopkeepers  abroad  had  become  bare  of stock.  This  process  of  getting  out  of  stock  by  the dealers  commonly  accompanies,  and  is  both  cause  and effect  of  declining  prices  when  supplies  have  increased or  consumption  fallen  off  for  some  length  of  time,  beyond the  expectation  of  the  dealers ;  till  stocks  have diminished,  and  consumption  has  increased,  when attention  is  drawn  to  them,  and  a  re-action  is  the  consequence.
 
-The  best  informed  merchants  and  dealers  are  commonly the  first  to  have  their  attention  so  drawn ; and,  as  in  the  case  of  the  large  coffee  speculation, which  has  had  its  origin  in  Holland,  the  parties to  it  having  the  most  extensive  correspondence  on  the Continent,  were  the  best  calculated  and  most  likely  to obtain  information,  and  to  act  successfully  upon  it, respecting  an  article,  the  supplies  of  which  are  derived from  many  sources,  and  the  stocks  and  consumers  of which  are  spread  over  the  whole  civilised  world.
+The  best  informed  merchants  and  dealers  are  commonly the  first  to  have  their  attention  so  drawn ; and,  as  in  the  case  of  the  large  coffee  speculation, which  has  had  its  origin  in  Holland,  the  parties to  it  having  the  most  extensive  correspondence  on  the
+Continent,  were  the  best  calculated  and  most  likely  to obtain  information,  and  to  act  successfully  upon  it, respecting  an  article,  the  supplies  of  which  are  derived from  many  sources,  and  the  stocks  and  consumers  of which  are  spread  over  the  whole  civilised  world.
 
 POSTSCRIPT.  133
 
@@ -2124,13 +2426,15 @@ They  have  thus  anticipated  the  smaller  merchants  and dealers,  as  is  me
 
 I  have  been  induced  to  notice  this  point  at  some length,  because  I  am  convinced  that  opinions  like those  contained  in  the  extracts  which  I  have  quoted are  calculated  to  mislead,  by  inducing,  in  those  to whom  they  are  an  authority,  a  reliance  upon  a  supposed general  cause,  which  has  no  existence,  to  the neglect  of  the  more  correct  rule  of  reasoning  and acting,  according  to  the  best  information  as  to  the actual  and  contingent  supply  and  the  rate  of  consumption. It  cannot  be  too  often  repeated,  that  abundance of  money  in  the  hands  of  capitalists  is  in  itself  a  cause of  cheapness,  while  abundance  of  money  in  the  hands of  consumers  is  a  cause  of  dearness.
 
-There  is  one  other  remark  suggested  by  the  accounts in  the  Circulars,  of  the  animation  which  prevails  in Mincing  Lane,  and  that  is,  that  the  speculation  which has  attracted  most  attention,  namely,  that  in  coffee has  had  its  rise  in  Holland,  and  has  extended  in  its effects  to  other  towns  on  the  Continent,  as  well  as  to this  country  ;  the  prices  abroad,  however,  being  full
+There  is  one  other  remark  suggested  by  the  accounts in  the  Circulars,  of  the  animation  which  prevails  in
+Mincing  Lane,  and  that  is,  that  the  speculation  which has  attracted  most  attention,  namely,  that  in  coffee has  had  its  rise  in  Holland,  and  has  extended  in  its effects  to  other  towns  on  the  Continent,  as  well  as  to this  country  ;  the  prices  abroad,  however,  being  full
 
 K  3
 
 134  POSTSCRIPT.
 
-as  high  as  here,  or,  if  anything,  higher.  And  I  understand that,  in  the  case  of  nearly  all  the  articles which  have  recently  experienced  a  considerable  advance in  this  country,  the  advance  on  the  Continent of  Europe  is  in  fully  the  same,  if  not  in  a  greater proportion.  And,  generally  speaking,  prices  on  the Continent,  I  mean  of  articles  of  consumption  of  its population,  are  fully  as  high  in  proportion  as  they  are here,  bating  corn  and  such  other  articles  as  are  subject to  high  or  prohibitory  duties  in  this  country.
+as  high  as  here,  or,  if  anything,  higher.  And  I  understand that,  in  the  case  of  nearly  all  the  articles which  have  recently  experienced  a  considerable  advance in  this  country,  the  advance  on  the  Continent of  Europe  is  in  fully  the  same,  if  not  in  a  greater proportion.  And,  generally  speaking,  prices  on  the
+Continent,  I  mean  of  articles  of  consumption  of  its population,  are  fully  as  high  in  proportion  as  they  are here,  bating  corn  and  such  other  articles  as  are  subject to  high  or  prohibitory  duties  in  this  country.
 Now,  according  to  the  currency  theory,  prices  abroad ought  to  be  depressed,  and  at  a  much  lower  range than  they  are  here,  seeing  the  large  quantity  of  the precious  metals  which  has  been  abstracted  from  them to  form  the  accumulation  of  bullion  now  existing  in the  coffers  of  the  Bank  of  England.
 
 The  present  state  of  facts,  therefore,  may  be  considered as  adding,  if  any  addition  were  wanting,  to  the arguments  which  have  in  the  foregoing  pages  been adduced  to  show  the  unsoundness  of  that  theory.
@@ -2146,9 +2450,22 @@ But  money  is  the  instrument  of  demand ;  therefore,  any  increase of  mon
 
 The  following  passage  of  the  late  Mr.  James  Mill's  Essay on  Political  Economy  (3d  ed.  p.  131.)  is  calculated  to  countenance this,  which,  as  expressed  in  these  general  terms,  I  cannot but  consider  as  an  erroneous  view :  —
 
-"  It  is  not  difficult  to  perceive  that  it  is  the  total  amount  of "  the  money  in  any  country,  which  determines  what  portion "  of  that  quantity  shall  exchange  for  a  certain  portion  of  the "  goods  or  commodities  of  that  country.
+"  It  is  not  difficult  to  perceive  that  it  is  the  total  amount  of
+"  the  money  in  any  country,  which  determines  what  portion
+"  of  that  quantity  shall  exchange  for  a  certain  portion  of  the
+"  goods  or  commodities  of  that  country.
 
-"  If  we  suppose  that  all  the  goods  of  this  country  are  on  one "  side,  all  the  money  on  the  other,  and  that  they  are  exchanged "  at  once  against  one  another,  it  is  obvious  that  one  tenth,  or "  one  hundredth,  or  any  other  part  of  the  goods,  will  exchange "  against  one  tenth  or  any  other  part  of  the  whole  of  the  money "  and  that  this  tenth  &c.,  will  be  a  great  quantity  or  small "  exactly  in  proportion  as  the  whole  quantity  of  the  money  of "  the  country  is  great  or  small.  If  this  were  the  state  of  the "  facts,  therefore,  it  is  evident  that  the  value  would  depend "  wholly  upon  the  quantity  of  it.  It  will  appear  that  the "  case  is  precisely  the  same  in  the  actual  state  of  the  facts."
+"  If  we  suppose  that  all  the  goods  of  this  country  are  on  one
+"  side,  all  the  money  on  the  other,  and  that  they  are  exchanged
+"  at  once  against  one  another,  it  is  obvious  that  one  tenth,  or
+"  one  hundredth,  or  any  other  part  of  the  goods,  will  exchange
+"  against  one  tenth  or  any  other  part  of  the  whole  of  the  money
+"  and  that  this  tenth  &c.,  will  be  a  great  quantity  or  small
+"  exactly  in  proportion  as  the  whole  quantity  of  the  money  of
+"  the  country  is  great  or  small.  If  this  were  the  state  of  the
+"  facts,  therefore,  it  is  evident  that  the  value  would  depend
+"  wholly  upon  the  quantity  of  it.  It  will  appear  that  the
+"  case  is  precisely  the  same  in  the  actual  state  of  the  facts."
 
 K    4
 
@@ -2223,36 +2540,88 @@ And  be  it  observed,  that  these  speculations  involving enormous  purchases
 
 It  is  not  easy  to  imagine  a  view  less  reconcilable  with  a correct  appreciation  of  the  state  of  things  as  regards  prices, in  connection  with  the  state  of  the  circulation  in  1839,  than is  contained  in  the  following  question  and  answer  in  the examination  of  Mr.  Norman  by  the  Committee  on  Banks  of Issue,  the  material  fact  being  admitted,  that  prices  werejinnh/ maintained  at  that  time,  notwithstanding  an  advance  in  the  rate of  interest  to  6  per  cent. :  —
 
-11  1926.  Chairman. — Were  not,  generally,  the  prices  of "  commodities  in  1839  maintained  during  that  period  by
+11  1926.  Chairman. — Were  not,  generally,  the  prices  of
+"  commodities  in  1839  maintained  during  that  period  by
 
 APPENDIX.  139
 
-"  those  issues  of  the  Bank,  in  defiance  of  their  rule  ?  Am.  I "  believe  that  prices  were  very  firmly  maintained  during "  1839 ;  but  I  believe  also  that  the  restrictive  measures  of "  the  Bank  had  an  effect  upon  prices ;  because  I  am  confident "  that  the  exportation  of  the  precious  metals  was  by  no "  means  equal  to  the  demand  for  extra-foreign  payment ;  and "  in  explanation  I  would  say  that  I  apprehend  the  foreign "  payment  for  corn  from  the  autumn  of  1838  to  have  been "  fully  ten  millions  sterling,  and  I  cannot  trace  an  export-"  ation  exceeding  about  six  or  seven  millions."
+"  those  issues  of  the  Bank,  in  defiance  of  their  rule  ?  Am.  I
+"  believe  that  prices  were  very  firmly  maintained  during
+"  1839 ;  but  I  believe  also  that  the  restrictive  measures  of
+"  the  Bank  had  an  effect  upon  prices ;  because  I  am  confident
+"  that  the  exportation  of  the  precious  metals  was  by  no
+"  means  equal  to  the  demand  for  extra-foreign  payment ;  and
+"  in  explanation  I  would  say  that  I  apprehend  the  foreign
+"  payment  for  corn  from  the  autumn  of  1838  to  have  been
+"  fully  ten  millions  sterling,  and  I  cannot  trace  an  export-
+"  ation  exceeding  about  six  or  seven  millions."
 
 The  version  in  the  answer  of  Mr.  Palmer  to  the  question, subjoined,  conveys,  as  it  strikes  me,  the  correct  view :  —
 
-"  1473.  Chairman.  —  If  more  stringent  measures  for  the "  purpose  of  reducing  the  accommodation  to  the  commerce "  of  this  country  had  been  taken  (in  1839),  would  not  prices "  necessarily  have  come  down,  and  exports  thus  have  been "  increased  for  the  purpose  of  meeting  the  foreign  payment  ?
-"  Ans.  I  think  it  is  very  doubtful,  from  the  extent  and  power "  of  capital  in  this  country,  and  the  diminished  stocks  of "  goods  then  in  the  possession  of  the  merchants,  whether "  that  result  could  have  been  attained."
+"  1473.  Chairman.  —  If  more  stringent  measures  for  the
+"  purpose  of  reducing  the  accommodation  to  the  commerce
+"  of  this  country  had  been  taken  (in  1839),  would  not  prices
+"  necessarily  have  come  down,  and  exports  thus  have  been
+"  increased  for  the  purpose  of  meeting  the  foreign  payment  ?
+"  Ans.  I  think  it  is  very  doubtful,  from  the  extent  and  power
+"  of  capital  in  this  country,  and  the  diminished  stocks  of
+"  goods  then  in  the  possession  of  the  merchants,  whether
+"  that  result  could  have  been  attained."
 
 (D.)     Page  112.
 
 Paper  communicated  by  Mr.  Pennington.
 
-"  It  has  been  proposed  that  the  business  of  the  Bank  shall "  be  separated  into  two  distinct  departments,  one  to  be "  called  the  circulation  department,  the  other  the  deposit  de-"  partment ;  that  the  circulating  department  shall  hold  a "  fixed  and  unvarying  amount  of  securities,  and  that  its  func-"  tions  shall  be  confined  solely  to  the  exchange  of  gold  for "  notes,  and  of  notes  for  gold  ;  and  that  the  deposit  depart-"  ment  shall  manage  the  funds  intrusted  to  it  on  the  ordinary "  principles  which  are  observed  by  the  London  bankers,  and "  independently  of  the  promissory  note  department.
+"  It  has  been  proposed  that  the  business  of  the  Bank  shall
+"  be  separated  into  two  distinct  departments,  one  to  be
+"  called  the  circulation  department,  the  other  the  deposit  de-
+"  partment ;  that  the  circulating  department  shall  hold  a
+"  fixed  and  unvarying  amount  of  securities,  and  that  its  func-
+"  tions  shall  be  confined  solely  to  the  exchange  of  gold  for
+"  notes,  and  of  notes  for  gold  ;  and  that  the  deposit  depart-
+"  ment  shall  manage  the  funds  intrusted  to  it  on  the  ordinary
+"  principles  which  are  observed  by  the  London  bankers,  and
+"  independently  of  the  promissory  note  department.
 
 "  It  may  be  worth  while  to  inquire,  what  would  be  the "  probable  operation  of  such  a  plan.
 
-"  In  carrying  it  into  execution,  I  apprehend,  it  would  be "  proper,  in  the  first  instance,  to  assign  to  the  deposit  depart-"  ment  such  a  proportion  of  the  securities,  and  of  the  bullion, "  in  possession  of  the  Bank,  as  would,  together,  be  equal  to "  the  amount  of  the  deposits.  Thus,  if  the  Bank  held  eighteen "  millions  of  securities,  and  nine  millions  of  bullion,  against "  eighteen  millions  of  outstanding  notes,  and  nine  millions  of "  deposits,  it  would  probably  be  deemed  expedient  to  assign
+"  In  carrying  it  into  execution,  I  apprehend,  it  would  be
+"  proper,  in  the  first  instance,  to  assign  to  the  deposit  depart-
+"  ment  such  a  proportion  of  the  securities,  and  of  the  bullion,
+"  in  possession  of  the  Bank,  as  would,  together,  be  equal  to
+"  the  amount  of  the  deposits.  Thus,  if  the  Bank  held  eighteen
+"  millions  of  securities,  and  nine  millions  of  bullion,  against
+"  eighteen  millions  of  outstanding  notes,  and  nine  millions  of
+"  deposits,  it  would  probably  be  deemed  expedient  to  assign
 
 140  APPENDIX.
 
-"  to  the  deposit  department  six  millions  of  securities,  and "  three  millions  of  bullion,  and  to  retain  in  the  circulating "  department  six  millions  of  bullion,  and  twelve  millions  of "  securities.
+"  to  the  deposit  department  six  millions  of  securities,  and
+"  three  millions  of  bullion,  and  to  retain  in  the  circulating
+"  department  six  millions  of  bullion,  and  twelve  millions  of
+"  securities.
 
-"  If  such  a  separation  were  made,  it  is  obvious,  that  as  the "  exchange  of  gold  for  notes,  or  of  notes  for  gold,  between "  the  two  branches,  would  not  affect  the  amount  of  bank  paper "  in  the  hands  of  the  public,  and  as  such  interchange  might "  take  place  frequently,  and  to  a  great  extent,  the  increase  or "  diminution  of  outstanding  notes  would  form  no  certain  criterion l(  of  the  amount  of  paper  circulating  out  of  doors,  unless  it "  were,  at  the  same  time,  known  what  amount  of  notes  was "  held  by  the  department  of  deposit.
+"  If  such  a  separation  were  made,  it  is  obvious,  that  as  the
+"  exchange  of  gold  for  notes,  or  of  notes  for  gold,  between
+"  the  two  branches,  would  not  affect  the  amount  of  bank  paper
+"  in  the  hands  of  the  public,  and  as  such  interchange  might
+"  take  place  frequently,  and  to  a  great  extent,  the  increase  or
+"  diminution  of  outstanding  notes  would  form  no  certain  criterion
+l(  of  the  amount  of  paper  circulating  out  of  doors,  unless  it
+"  were,  at  the  same  time,  known  what  amount  of  notes  was
+"  held  by  the  department  of  deposit.
 
-"  Disregarding,  for  the  present,  any  objection  which  it "  may  be  supposed  would  arise  from  this  consideration,  let "  us  at  once  proceed  to  inquire  what  effect  would  be  produced "  by  a  demand  upon  the  Bank  for  bullion.
+"  Disregarding,  for  the  present,  any  objection  which  it
+"  may  be  supposed  would  arise  from  this  consideration,  let
+"  us  at  once  proceed  to  inquire  what  effect  would  be  produced
+"  by  a  demand  upon  the  Bank  for  bullion.
 
-"  The  action  and  condition  of  the  deposit  department  will "  be  more  distinctly  perceived,  if  we  suppose  that,  under  cir-"  cumstances  above  stated,  the  whole  of  the  three  millions  of "  bullion  are  exchanged,  on  its  first  establishment,  for  three "  millions  of  notes.  The  position  of  the  two  departments "  would  then  be  as  follows :  —
+"  The  action  and  condition  of  the  deposit  department  will
+"  be  more  distinctly  perceived,  if  we  suppose  that,  under  cir-
+"  cumstances  above  stated,  the  whole  of  the  three  millions  of
+"  bullion  are  exchanged,  on  its  first  establishment,  for  three
+"  millions  of  notes.  The  position  of  the  two  departments
+"  would  then  be  as  follows :  —
 
 "  Circulating  Department.  Deposit  Department.
 
@@ -2260,20 +2629,56 @@ Paper  communicated  by  Mr.  Pennington.
 
 "  Securities  ...  £  12,000,000  Securities  -  -  £6,000,000 "  Bullion  ...  9,000,000  Bank  notes  -  -  3,OOO,OOO
 
-"  This*  being  the  position  of  the  two  departments,  let  us "  suppose  that  an  adverse  foreign  exchange  has  created  a "  demand  upon  the  Bank  for  bullion  for  exportation.  Now, "  such  a  demand  for  bullion  may  be  satisfied,  either  by  a "  reduction  of  the  notes  in  the  hands  of  the  public,  or  by  a "  reduction  of  the  deposits  at  the  Bank.  If  the  former,  then "  the  separation  of  the  business  of  the  Bank  into  two  depart-"  ments  will  have  answered  the  purpose  expected  from  it ;  if "  the  latter,  then,  in  so  far  as  relates  to  the  increase  or  dimi-"  nution  of  Bank  notes  in  the  hands  of  the  public,  by  the "  action  of  the  foreign  exchange,  no  satisfactory  result  will "  have  been  produced.  In  the  latter  case,  no  advantage  in "  the  regulation  of  the  circulation  will  have  resulted  from  the "  separation.
+"  This*  being  the  position  of  the  two  departments,  let  us
+"  suppose  that  an  adverse  foreign  exchange  has  created  a
+"  demand  upon  the  Bank  for  bullion  for  exportation.  Now,
+"  such  a  demand  for  bullion  may  be  satisfied,  either  by  a
+"  reduction  of  the  notes  in  the  hands  of  the  public,  or  by  a
+"  reduction  of  the  deposits  at  the  Bank.  If  the  former,  then
+"  the  separation  of  the  business  of  the  Bank  into  two  depart-
+"  ments  will  have  answered  the  purpose  expected  from  it ;  if
+"  the  latter,  then,  in  so  far  as  relates  to  the  increase  or  dimi-
+"  nution  of  Bank  notes  in  the  hands  of  the  public,  by  the
+"  action  of  the  foreign  exchange,  no  satisfactory  result  will
+"  have  been  produced.  In  the  latter  case,  no  advantage  in
+"  the  regulation  of  the  circulation  will  have  resulted  from  the
+"  separation.
 
-"  It  may,  perhaps,  be  said,  that  if  the  business  of  banking "  were  separated  from  that  of  circulation,  and  conducted  in "  the  manner  and  upon  the  principles  which  are  adopted  by
+"  It  may,  perhaps,  be  said,  that  if  the  business  of  banking
+"  were  separated  from  that  of  circulation,  and  conducted  in
+"  the  manner  and  upon  the  principles  which  are  adopted  by
 
 APPENDIX.  141
 
-"  the  private  bankers  of  the  metropolis,  a  diminution  of  de-"  posits  would  be  immediately  followed  by  the  sale  or  realiza-"  tion  of  a  corresponding  amount  of  securities,  and  thus  the "  amount  of  bank  notes,  in  the  external  circulation,  would "  be  reduced  to  an  extent  commensurate  with  the  delivery  of "  bullion.
+"  the  private  bankers  of  the  metropolis,  a  diminution  of  de-
+"  posits  would  be  immediately  followed  by  the  sale  or  realiza-
+"  tion  of  a  corresponding  amount  of  securities,  and  thus  the
+"  amount  of  bank  notes,  in  the  external  circulation,  would
+"  be  reduced  to  an  extent  commensurate  with  the  delivery  of
+"  bullion.
 
-"But  such  a  sale  or  realization  of  securities,  in  similar "  circumstances,  may  be  effected  under  the  present  system  of "  management.  Whether  the  existing  system  be  continued, f<  or  the  business  of  the  Bank  be  separated  into  two  depart-"  ments,  the  sale  or  realization  of  securities  must  depend  on "  the  views  and  the  discretion  of  the  directors  of  the  Bank.
-"  The  only  difference  between  the  two  cases  is  this ;  that  the "  counteracting  effect  occasioned  by  paying  out  bank  notes  to "  the  depositors  would  be  limited  to  three  millions :  upon  the "  present  system  it  may  be  carried  to  a  much  greater  extent.
+"But  such  a  sale  or  realization  of  securities,  in  similar
+"  circumstances,  may  be  effected  under  the  present  system  of
+"  management.  Whether  the  existing  system  be  continued,
+f<  or  the  business  of  the  Bank  be  separated  into  two  depart-
+"  ments,  the  sale  or  realization  of  securities  must  depend  on
+"  the  views  and  the  discretion  of  the  directors  of  the  Bank.
+"  The  only  difference  between  the  two  cases  is  this ;  that  the
+"  counteracting  effect  occasioned  by  paying  out  bank  notes  to
+"  the  depositors  would  be  limited  to  three  millions :  upon  the
+"  present  system  it  may  be  carried  to  a  much  greater  extent.
 
-"  It  may  be  observed,  moreover,  that  if  the  demand  for "  bullion  for  exportation  should  exceed  three  millions,  and  if "  that  demand  should  fall  on  the  deposit  department,  that "  department  would  be  reduced  to  the  necessity,  either  of "forcibly  realizing  a  portion  of  its  securities,  or  of  stopping "  payment  at  a  time  when  the  circulating  department  was "  abundantly  provided  with  specie.
+"  It  may  be  observed,  moreover,  that  if  the  demand  for
+"  bullion  for  exportation  should  exceed  three  millions,  and  if
+"  that  demand  should  fall  on  the  deposit  department,  that
+"  department  would  be  reduced  to  the  necessity,  either  of
+"forcibly  realizing  a  portion  of  its  securities,  or  of  stopping
+"  payment  at  a  time  when  the  circulating  department  was
+"  abundantly  provided  with  specie.
 
-(f  It  may  be  desirable  to  apply  the  foregoing  principles  and "  observations  to  the  actual  position  of  the  Bank,  at  certain "  periods,  within  the  last  four  years.
+(f  It  may  be  desirable  to  apply  the  foregoing  principles  and
+"  observations  to  the  actual  position  of  the  Bank,  at  certain
+"  periods,  within  the  last  four  years.
 
 "  In  January  1834  the  liabilities  and  assets  were  as  fol-"  lows:
 
@@ -2287,9 +2692,18 @@ APPENDIX.  141
 
 £33,544,000
 
-"  If,  at  that  time,  it  had  been  determined  to  divide  the "  business  of  the  Bank  into  two  departments,  it  would "  probably  have  been  deemed  expedient  to  assign  12,000,0007.
-"  of  the  securities  to  the  circulating  department,  as  a  fixed "  amount  which  was  at  no  future  time  to  be  exceeded.  The "  remaining  securities  would,  of  course,  go  to  the  bank-"  ing  department.  The  outstanding  notes,  amounting  to «  18,236,0007.,  would  then  have  for  their  basis  12,000,0007.
-"  of  securities,  and  6,236,0007.  of  bullion.  But,  as  the  de-"  posit  department  would  probably  prefer  notes  to  gold,  on "  account  of  the  greater  convenience  of  the  former,  the  posi-"  tion  of  the  two  departments  would  have  been  as  follows :  —
+"  If,  at  that  time,  it  had  been  determined  to  divide  the
+"  business  of  the  Bank  into  two  departments,  it  would
+"  probably  have  been  deemed  expedient  to  assign  12,000,0007.
+"  of  the  securities  to  the  circulating  department,  as  a  fixed
+"  amount  which  was  at  no  future  time  to  be  exceeded.  The
+"  remaining  securities  would,  of  course,  go  to  the  bank-
+"  ing  department.  The  outstanding  notes,  amounting  to
+«  18,236,0007.,  would  then  have  for  their  basis  12,000,0007.
+"  of  securities,  and  6,236,0007.  of  bullion.  But,  as  the  de-
+"  posit  department  would  probably  prefer  notes  to  gold,  on
+"  account  of  the  greater  convenience  of  the  former,  the  posi-
+"  tion  of  the  two  departments  would  have  been  as  follows :  —
 
 142
 
@@ -2680,7 +3094,8 @@ CM   ^O          *O
 
 CO               -H     WJ
 
-CO  CO Ol  -*
+CO  CO
+Ol  -*
 t-   00
 
 s-i  ci
@@ -3133,31 +3548,129 @@ Hl-S
 
 APPENDIX.  143
 
-"  It  will  be  seen,  by  the  foregoing  statement,  that  if  the "  business  of  the  Bank  had  been  separated  into  two  depart-"  ments  in  January  1834,  and  if  the  rule,  which  we  have "  supposed  to  have  been  at  that  time  established,  had,  since, "  been  inflexibly  adhered  to,  the  paper  issues  of  the  circu-"  lating  department  in  July  last  (1839)  would  have  been "  less  by  2,364,000/.  than  their  actual  amount  at  that  period, "  and  the  cash  of  the  deposit  department  would  have  been "  wholly  exhausted.  In  July  1835  and  July  1839  the  secu-"  rities  held  by  the  deposit  department  would  have  exceeded "  the  aggregate  amount  of  the  rest  and  the  deposits.  This 11  excess  of  securities  over  deposits  this  department  could  not "  have  held,  unless  the  circulating  department  had  transgressed "  the  prescribed  rule  to  an  extent  equal  to  the  amount  of  that "  excess.
+"  It  will  be  seen,  by  the  foregoing  statement,  that  if  the
+"  business  of  the  Bank  had  been  separated  into  two  depart-
+"  ments  in  January  1834,  and  if  the  rule,  which  we  have
+"  supposed  to  have  been  at  that  time  established,  had,  since,
+"  been  inflexibly  adhered  to,  the  paper  issues  of  the  circu-
+"  lating  department  in  July  last  (1839)  would  have  been
+"  less  by  2,364,000/.  than  their  actual  amount  at  that  period,
+"  and  the  cash  of  the  deposit  department  would  have  been
+"  wholly  exhausted.  In  July  1835  and  July  1839  the  secu-
+"  rities  held  by  the  deposit  department  would  have  exceeded
+"  the  aggregate  amount  of  the  rest  and  the  deposits.  This
+11  excess  of  securities  over  deposits  this  department  could  not
+"  have  held,  unless  the  circulating  department  had  transgressed
+"  the  prescribed  rule  to  an  extent  equal  to  the  amount  of  that
+"  excess.
 
-"  In  order  to  prevent  the  exhaustion  of  its  cash,  the  bank-"  ing  department  would,  no  doubt,  have  endeavoured  to "  withdraw  bank  notes  from  the  hands  of  the  public,  by  dis-"  posing  of  a  large  amount  of  its  securities.  A  rigid  adherence "  to  the  rule  by  the  directors  of  the  circulating  department, "  and  a  due  regard  to  its  safety  by  the  managers  of  the  bank-"  ing  branch,  would  have  rendered  the  amount  of  the  securities "  in  possession  of  the  latter,  in  July  last,  less  by  three  or  four "  millions  than  it  appears  actually  to  have  been ;  or,  which "  comes  to  the  same  thing,  the  amount  of  bank  notes  in  the "  hands  of  the  public  at  that  time  would  have  been  three  or "  four  millions  less  than  it  appears  to  have  actually  been.
-"  The  consequence  would  have  been,  a  very  severe  pressure  on "  the  money  market.
+"  In  order  to  prevent  the  exhaustion  of  its  cash,  the  bank-
+"  ing  department  would,  no  doubt,  have  endeavoured  to
+"  withdraw  bank  notes  from  the  hands  of  the  public,  by  dis-
+"  posing  of  a  large  amount  of  its  securities.  A  rigid  adherence
+"  to  the  rule  by  the  directors  of  the  circulating  department,
+"  and  a  due  regard  to  its  safety  by  the  managers  of  the  bank-
+"  ing  branch,  would  have  rendered  the  amount  of  the  securities
+"  in  possession  of  the  latter,  in  July  last,  less  by  three  or  four
+"  millions  than  it  appears  actually  to  have  been ;  or,  which
+"  comes  to  the  same  thing,  the  amount  of  bank  notes  in  the
+"  hands  of  the  public  at  that  time  would  have  been  three  or
+"  four  millions  less  than  it  appears  to  have  actually  been.
+"  The  consequence  would  have  been,  a  very  severe  pressure  on
+"  the  money  market.
 
-"  Hitherto,  we  have  supposed  the  business  of  the  Bank  to "  be  separated  into  two  distinct  departments,  and  a  formal "  apportionment  of  debts  and  assets  to  have  been  made.  Now "  without  such  a  formal  separation  and  apportionment,  pre-"  cisely  the  same  action  upon  the  currency  would  result  from "  the  strict  observance  of  the  following  rule ;  namely,  that "  the  Bank  shall  not,  upon  any  occasion,  issue  bank  notes  be-"  yond  a  certain  amount  (that  amount  we  have  supposed,  to "  be  12,000,0007. ),  except  upon  the  deposit  of  bullion.  If "  this  rule  had  been  adopted  in  January  1839,  and  afterwards "  rigidly  adhered  to,  a  great  reduction  of  the  securities  held "  by  the  Bank  would  have  been  necessary,  in  order  to  avoid "  a  suspension  of  the  payment  of  its  deposits.  It  is  probable, "  indeed,  that  such  a  reduction  of  the  securities  would  have "  arrested  the  drain  of  treasure  at  an  early'  period  of  the  year.
+"  Hitherto,  we  have  supposed  the  business  of  the  Bank  to
+"  be  separated  into  two  distinct  departments,  and  a  formal
+"  apportionment  of  debts  and  assets  to  have  been  made.  Now
+"  without  such  a  formal  separation  and  apportionment,  pre-
+"  cisely  the  same  action  upon  the  currency  would  result  from
+"  the  strict  observance  of  the  following  rule ;  namely,  that
+"  the  Bank  shall  not,  upon  any  occasion,  issue  bank  notes  be-
+"  yond  a  certain  amount  (that  amount  we  have  supposed,  to
+"  be  12,000,0007. ),  except  upon  the  deposit  of  bullion.  If
+"  this  rule  had  been  adopted  in  January  1839,  and  afterwards
+"  rigidly  adhered  to,  a  great  reduction  of  the  securities  held
+"  by  the  Bank  would  have  been  necessary,  in  order  to  avoid
+"  a  suspension  of  the  payment  of  its  deposits.  It  is  probable,
+"  indeed,  that  such  a  reduction  of  the  securities  would  have
+"  arrested  the  drain  of  treasure  at  an  early'  period  of  the  year.
 "  If,  however,  the  drain  had  continued,  notwithstanding  the
 
 144
 
 APPENDIX.
 
-"  reduction,  it  would  have  been  necessary,  in  July  last  (1839), "  to  have  carried  the  reduction  to  the  extent  of  three  or  four "  millions  below  the  amount  which  the  Bank  actually  held  at "  that  period.
+"  reduction,  it  would  have  been  necessary,  in  July  last  (1839),
+"  to  have  carried  the  reduction  to  the  extent  of  three  or  four
+"  millions  below  the  amount  which  the  Bank  actually  held  at
+"  that  period.
 
-"  Whether  a  formal  separation  of  the  Bank  into  two  depart-"  ments  take  place,  or  the  rule  last  mentioned  be  adopted,  it "  may  be  expected  that  the  public  will  be  exposed  to  very "  great  alternations  of  comparative  ease  and  difficulty  in  the "  operations  of  the  money  market.
+"  Whether  a  formal  separation  of  the  Bank  into  two  depart-
+"  ments  take  place,  or  the  rule  last  mentioned  be  adopted,  it
+"  may  be  expected  that  the  public  will  be  exposed  to  very
+"  great  alternations  of  comparative  ease  and  difficulty  in  the
+"  operations  of  the  money  market.
 
-"  It  may  here  be  proper  to  observe,  that  the  difference  be-"  tween  the  rule  above  mentioned  and  that  explained  by "  Mr.  Horsley  Palmer  and  Mr.  Norman  in  their  evidence  is "  this ;  —  that,  while  the  former  rule  would  preclude  the "  Bank  from  issuing  notes  in  the  payment  of  deposits  to  a "  greater  extent  than  is  equal,  in  amount,  to  the  difference "  between  the  amount  of  notes  at  any  time  outstanding  and "  12,000,0007.,  plus  the  amount  of  bullion  in  possession  of  the "  Bank,  the  latter  would  allow  the  Bank  to  substitute  notes "  for  deposits  to  an  unlimited  extent.  The  former  rule  would "  be  the  same  in  its  operation  as  a  division  of  the  Bank  into "  two  departments.  The  sole  effect  of  the  latter  would  be, "  the  increase  or  diminution  of  the  aggregate  amount  of  the "  notes  and  deposits  of  the  Bank  with  the  increase  or  dimi-"  nution  of  its  bullion.
+"  It  may  here  be  proper  to  observe,  that  the  difference  be-
+"  tween  the  rule  above  mentioned  and  that  explained  by
+"  Mr.  Horsley  Palmer  and  Mr.  Norman  in  their  evidence  is
+"  this ;  —  that,  while  the  former  rule  would  preclude  the
+"  Bank  from  issuing  notes  in  the  payment  of  deposits  to  a
+"  greater  extent  than  is  equal,  in  amount,  to  the  difference
+"  between  the  amount  of  notes  at  any  time  outstanding  and
+"  12,000,0007.,  plus  the  amount  of  bullion  in  possession  of  the
+"  Bank,  the  latter  would  allow  the  Bank  to  substitute  notes
+"  for  deposits  to  an  unlimited  extent.  The  former  rule  would
+"  be  the  same  in  its  operation  as  a  division  of  the  Bank  into
+"  two  departments.  The  sole  effect  of  the  latter  would  be,
+"  the  increase  or  diminution  of  the  aggregate  amount  of  the
+"  notes  and  deposits  of  the  Bank  with  the  increase  or  dimi-
+"  nution  of  its  bullion.
 
-"  There  is  one  point  connected  with  the  proposed  division "  of  the  Bank  into  two  departments  to  which  I  have  not "  adverted,  but  which  it  may  be  material  to  notice.  It  has "  been  suggested,  that,  in  order  to  increase  the  disposable "  funds  of  the  banking  department,  it  would  be  desirable "  that  a  certain  portion  of  the  capital  of  the  Bank,  now  lent "  to  the  state,  should  be  made  available  for  banking  pur-"  poses.  By  this  I  apprehend  it  is  meant,  that  a  portion  of "  the  3  per  cent,  stock  in  which  the  original  capital  of  the "  Bank  is  invested  shall  be  sold,  and  the  proceeds  of  the "  sale  invested  in  other  securities,  and  in  commercial  loans "  and  discounts,  at  the  pleasure  and  discretion  of  the  Bank.
+"  There  is  one  point  connected  with  the  proposed  division
+"  of  the  Bank  into  two  departments  to  which  I  have  not
+"  adverted,  but  which  it  may  be  material  to  notice.  It  has
+"  been  suggested,  that,  in  order  to  increase  the  disposable
+"  funds  of  the  banking  department,  it  would  be  desirable
+"  that  a  certain  portion  of  the  capital  of  the  Bank,  now  lent
+"  to  the  state,  should  be  made  available  for  banking  pur-
+"  poses.  By  this  I  apprehend  it  is  meant,  that  a  portion  of
+"  the  3  per  cent,  stock  in  which  the  original  capital  of  the
+"  Bank  is  invested  shall  be  sold,  and  the  proceeds  of  the
+"  sale  invested  in  other  securities,  and  in  commercial  loans
+"  and  discounts,  at  the  pleasure  and  discretion  of  the  Bank.
 
-"  Of  this  suggestion  it  may  be  observed,  that  it  is  a  pro-"  posal  to  withdraw  a  certain  amount  of  funds  from  the  use "  and  employment  of  one  class  of  persons,  in  order  that  it "  may  be  transferred  by  the  Bank  to  the  use  and  employment "  of  another  class  of  persons.  By  this  process  no  new  funds "  would  be  created  in  the  money  market.  The  change "  would  be  merely  the  transfer  of  funds  already  existing "  from  one  kind  of  investment  to  another.  The  operation "  would  be  the  same  as  that  of  an  individual  stockholder
+"  Of  this  suggestion  it  may  be  observed,  that  it  is  a  pro-
+"  posal  to  withdraw  a  certain  amount  of  funds  from  the  use
+"  and  employment  of  one  class  of  persons,  in  order  that  it
+"  may  be  transferred  by  the  Bank  to  the  use  and  employment
+"  of  another  class  of  persons.  By  this  process  no  new  funds
+"  would  be  created  in  the  money  market.  The  change
+"  would  be  merely  the  transfer  of  funds  already  existing
+"  from  one  kind  of  investment  to  another.  The  operation
+"  would  be  the  same  as  that  of  an  individual  stockholder
 
 APPENDIX.  145
 
-"  who  sells  his  stock  in  order  to  employ  the  money  arising "  from  the  sale  in  commercial  discounts.  The  operation "  of  the  individual  stockholder  Avould,  in  its  consequences, "  be  comparatively  of  little  importance  ;  but  if  five  millions "  of  the  original  capital  of  the  Bank  were  sold,  as  has  been "  proposed,  and  the  proceeds  of  the  sale  mixed  up  with  and "  employed  in  the  same  manner  as  the  deposits  at  the  Bank, "  although  no  greater  reserve  of  bank  notes  in  the  banking "  department,  in  consequence  of  this  accession  of  funds, "  would  be  necessary,  yet  the  varying  employment  of  funds "  of  such  magnitude,  during  alternate  periods  of  commercial "  excitement  and  depression,  might  produce  a  prodigious "  effect  upon  the  general  circulation.  At  one  time  the "  additional  fund  might  be  employed  in  commercial  loans "  and  discounts ;  at  another  time  a  great  part  of  it  might  be "  withdrawn  from  the  public,  and  held  by  the  Bank,  in  bank "  notes  and  specie ;  thus  creating  an  alternate  abundance "  and  scarcity  of  money  in  the  hands  of  the  public,  at  the "  pleasure  of  the  Bank."
+"  who  sells  his  stock  in  order  to  employ  the  money  arising
+"  from  the  sale  in  commercial  discounts.  The  operation
+"  of  the  individual  stockholder  Avould,  in  its  consequences,
+"  be  comparatively  of  little  importance  ;  but  if  five  millions
+"  of  the  original  capital  of  the  Bank  were  sold,  as  has  been
+"  proposed,  and  the  proceeds  of  the  sale  mixed  up  with  and
+"  employed  in  the  same  manner  as  the  deposits  at  the  Bank,
+"  although  no  greater  reserve  of  bank  notes  in  the  banking
+"  department,  in  consequence  of  this  accession  of  funds,
+"  would  be  necessary,  yet  the  varying  employment  of  funds
+"  of  such  magnitude,  during  alternate  periods  of  commercial
+"  excitement  and  depression,  might  produce  a  prodigious
+"  effect  upon  the  general  circulation.  At  one  time  the
+"  additional  fund  might  be  employed  in  commercial  loans
+"  and  discounts ;  at  another  time  a  great  part  of  it  might  be
+"  withdrawn  from  the  public,  and  held  by  the  Bank,  in  bank
+"  notes  and  specie ;  thus  creating  an  alternate  abundance
+"  and  scarcity  of  money  in  the  hands  of  the  public,  at  the
+"  pleasure  of  the  Bank."
 
 Thus  far  was  communicated  to  me  in  the  paper  by  Mr.
 Pennington,  and  I  have  now  to  add  the  following  extract from  his  letter  to  Mr.  K.  Finlay :  —
@@ -3166,39 +3679,111 @@ Pennington,  and  I  have  now  to  add  the  following  extract from  his  lett
 *  principal  object  of  the  plan  might  be  attained,  without  a
 (  formal  division  into  two  departments  of  the  business  of  the (  Bank.  Such  a  separation  would  be  desirable  only  as  it '  might  afford  a  better  security  than  could  be  otherwise '  obtained,  that  the  fixed  amount  of  securities  would,  at  no "  future  time,  nor  upon  any  occasion,  however  urgent,  be "  exceeded.
 
-"  In  the  supposed  case  above  stated,  namely,  that  previous "  to  the  separation,  the  Bank  is  in  possession  of  18,000,0007.
+"  In  the  supposed  case  above  stated,  namely,  that  previous
+"  to  the  separation,  the  Bank  is  in  possession  of  18,000,0007.
 "  of  securities,  and  9,000, 0007.  of  treasure,  against  18,000,0007.
-"  of  outstanding  notes,  and  9,000,0007.  of  deposits,  I  have "  assumed  the  fixed  amount  of  securities,  to  be  held  by  the "  department  of  issue,  to  be  12,000,0007.  If  that  were  the "  amount  fixed,  the  outstanding  notes  must,  according  to  the "  prescribed  rule,  be  21,000,0007.,  of  which,  as  18,000,0007.
+"  of  outstanding  notes,  and  9,000,0007.  of  deposits,  I  have
+"  assumed  the  fixed  amount  of  securities,  to  be  held  by  the
+"  department  of  issue,  to  be  12,000,0007.  If  that  were  the
+"  amount  fixed,  the  outstanding  notes  must,  according  to  the
+"  prescribed  rule,  be  21,000,0007.,  of  which,  as  18,000,0007.
 "  are  supposed  to  be  in  the  hands  of  the  public,  3,000,0007.
-"  must  necessarily  be  placed  at  the  disposal  of  the  banking "  department.
+"  must  necessarily  be  placed  at  the  disposal  of  the  banking
+"  department.
 
 146  APPENDIX.
 
-"  In  a  letter  to  Mr.  Tooke,  lately  published,  Colonel "  Torrens  has  assumed,  for  the  purpose  of  illustration,  the "  same  supposed  case,  and  has  fixed  the  amount  of  securities "  to  be  held  by  the  circulating  department,  at  9,000,0007.
-"  In  so  fixing  the  amount,  he  places  (under  the  circumstances "  supposed)  the  banking  department  precisely  in  the  situ-"  ation,  the  possibility  of  which  is  contemplated  by  Mr.
-"  Tooke,  that  is,  that  of  being  without  either  notes  or  gold "  wherewith  to  pay  any  immediate  demands  of  the  de-"  positors,  and  of  being  obliged,  in  order  to  obtain  the "  requisite  means,  to  force  on  the  money  market  the  sale  of "  a  portion  of  its  securities.  He  supposes  that,  for  this "  purpose,  a  sale  of  3,000,0007.  of  securities  would  be  neces-"  sary,  and  that,  consequently,  the  18,000,0007.  previously "  in  the  hands  of  the  public,  would  be  reduced  to  15,000,0007.
+"  In  a  letter  to  Mr.  Tooke,  lately  published,  Colonel
+"  Torrens  has  assumed,  for  the  purpose  of  illustration,  the
+"  same  supposed  case,  and  has  fixed  the  amount  of  securities
+"  to  be  held  by  the  circulating  department,  at  9,000,0007.
+"  In  so  fixing  the  amount,  he  places  (under  the  circumstances
+"  supposed)  the  banking  department  precisely  in  the  situ-
+"  ation,  the  possibility  of  which  is  contemplated  by  Mr.
+"  Tooke,  that  is,  that  of  being  without  either  notes  or  gold
+"  wherewith  to  pay  any  immediate  demands  of  the  de-
+"  positors,  and  of  being  obliged,  in  order  to  obtain  the
+"  requisite  means,  to  force  on  the  money  market  the  sale  of
+"  a  portion  of  its  securities.  He  supposes  that,  for  this
+"  purpose,  a  sale  of  3,000,0007.  of  securities  would  be  neces-
+"  sary,  and  that,  consequently,  the  18,000,0007.  previously
+"  in  the  hands  of  the  public,  would  be  reduced  to  15,000,0007.
 
-"  Notwithstanding  this  pressure  on  the  money  market,  we "  are  to  suppose  that  an  adverse  exchange  has  produced  a "  demand  upon  the  Bank  for  gold  to  the  extent  of  3,000,0007.
-"  Colonel  Torrens  then  says,  *  The  3,000,0007.  bank  notes, "  held  by  the  deposit  department  as  reserve,  would  be  drawn "  out  by  the  depositors,  and  paid  into  the  circulating  depart-"  ment  in  exchange  for  gold ;  while  the  directors  of  the "  deposit  department,  in  order  to  recover  a  reserve  equal "  to  one-third  of  their  deposits,  would  be  obliged  to  sell "  2,000,0007.  of  the  6,000,0007.  held  in  securities.  The "  results  would  be,  that  in  the  circulating  department,  the "  bullion  would  be  reduced  from  9,000,0007.  to  6,000,0007., "  and  the  circulation  from  18,000,0007.  to  15,000,0007.;  and "  that  in  the  deposit  department,  the  deposits  would  be  re-"  duced  from  9,000,0007.  to  6,000,0007.;  the  securities  from "  6,000,0007.  to  4,000,0007. ;  and  the  reserve  from  3,000,0007.
-"  to  2,000,0007.  It  is  self-evident  that  the  effect  would  be, "  not  only  a  contraction  of  the  circulation,  but  a  limitation "  of  the  power  to  overtrade  in  discounts  and  loans.'
+"  Notwithstanding  this  pressure  on  the  money  market,  we
+"  are  to  suppose  that  an  adverse  exchange  has  produced  a
+"  demand  upon  the  Bank  for  gold  to  the  extent  of  3,000,0007.
+"  Colonel  Torrens  then  says,  *  The  3,000,0007.  bank  notes,
+"  held  by  the  deposit  department  as  reserve,  would  be  drawn
+"  out  by  the  depositors,  and  paid  into  the  circulating  depart-
+"  ment  in  exchange  for  gold ;  while  the  directors  of  the
+"  deposit  department,  in  order  to  recover  a  reserve  equal
+"  to  one-third  of  their  deposits,  would  be  obliged  to  sell
+"  2,000,0007.  of  the  6,000,0007.  held  in  securities.  The
+"  results  would  be,  that  in  the  circulating  department,  the
+"  bullion  would  be  reduced  from  9,000,0007.  to  6,000,0007.,
+"  and  the  circulation  from  18,000,0007.  to  15,000,0007.;  and
+"  that  in  the  deposit  department,  the  deposits  would  be  re-
+"  duced  from  9,000,0007.  to  6,000,0007.;  the  securities  from
+"  6,000,0007.  to  4,000,0007. ;  and  the  reserve  from  3,000,0007.
+"  to  2,000,0007.  It  is  self-evident  that  the  effect  would  be,
+"  not  only  a  contraction  of  the  circulation,  but  a  limitation
+"  of  the  power  to  overtrade  in  discounts  and  loans.'
 
-"  To  reduce  the  amount  of  bank  notes  in  the  hands  of  the "  public  from  18,000,0007.  to  13,000,0007.,  would,  indeed, "  effectually  prevent  overtrading  in  discounts  and  loans.
+"  To  reduce  the  amount  of  bank  notes  in  the  hands  of  the
+"  public  from  18,000,0007.  to  13,000,0007.,  would,  indeed,
+"  effectually  prevent  overtrading  in  discounts  and  loans.
 
-"  Although  so  extreme  a  case  as  that  put  by  Colonel "  Torrens  is  not  likely  to  occur,  yet  if  it  were  to  occur,  all "  the  consequences  which  he  has  described  would  ensue, "  without  a  separation  of  debts  and  assets,  from  a  strict "  observance  of  the  rule  described  in  the  paper  communicated "  to  Mr.  Tooke,  namely,  that  the  Bank  shall  not,  upon  any "  occasion,  issue  notes  beyond  a  certain  fixed  amount,  except "  upon  receiving  into  its  possession  a  corresponding  amount
+"  Although  so  extreme  a  case  as  that  put  by  Colonel
+"  Torrens  is  not  likely  to  occur,  yet  if  it  were  to  occur,  all
+"  the  consequences  which  he  has  described  would  ensue,
+"  without  a  separation  of  debts  and  assets,  from  a  strict
+"  observance  of  the  rule  described  in  the  paper  communicated
+"  to  Mr.  Tooke,  namely,  that  the  Bank  shall  not,  upon  any
+"  occasion,  issue  notes  beyond  a  certain  fixed  amount,  except
+"  upon  receiving  into  its  possession  a  corresponding  amount
 
 APPENDIX.  147
 
-"  of  gold.  A  division  of  the  business  of  the  Bank  into  two "  departments,  or  a  strict  observance  of  the  rule,  without  the "  division,  would  produce  the  same  results.
+"  of  gold.  A  division  of  the  business  of  the  Bank  into  two
+"  departments,  or  a  strict  observance  of  the  rule,  without  the
+"  division,  would  produce  the  same  results.
 
-"  There  is  one  material  circumstance,  however,  which "  renders  it  doubtful  whether  a  separation  of  functions  in  the "  way  proposed,  would  be  the  most  effectual  means  of  ob-"  taining  the  requisite  security  for  the  due  observance  of  the "  rule.
+"  There  is  one  material  circumstance,  however,  which
+"  renders  it  doubtful  whether  a  separation  of  functions  in  the
+"  way  proposed,  would  be  the  most  effectual  means  of  ob-
+"  taining  the  requisite  security  for  the  due  observance  of  the
+"  rule.
 
-"  Hitherto  it  has  been  the  practice  of  the  Bank  of  England "  to  cancel  all  notes  brought  in  for  payment,  —  never  to "  re-issue  them.  Now,  although  an  adherence  to  this  practice "  would  not  occasion  any  insuperable  difficulty  in  carrying "  out  the  proposed  arrangement,  yet  it  would  render  it "  necessary  that  the  banking  department  should  generally "  keep  on  hand  a  very  large  amount  of  gold,  or  of  notes "  signed,  and  ready  for  delivery.  To  hold  a  very  large "  amount  of  notes  signed  and  completely  executed,  might  be "  deemed  hazardous  or  inconvenient.  If,  in  order  to  avoid "  that  risk  and  inconvenience,  the  banking  department  were "  to  keep  on  hand  the  cancelled  notes,  and  require  from  the "  department  'of  issue  new  notes  for  the  old  ones,  at  such "  times,  and  to  such  an  extent,  as  suited  its  occasional  wants "  and  convenience,  the  department  of  issue  would  be  virtually "  a  depository  for  the  banking  department,  and,  through  the "  banking  department,  a  depository,  to  a  greater  or  less "  extent,  for  others.  Arrangements  might,  no  doubt,  be "  made,  and  a  system  of  checks  contrived,  that  would  prevent "  any  violation  of  the  principle  of  the  plan ;  but  the  requisite "  machinery  would  be  a  matter  of  considerable  nicety,  of  which "  the  operation  and  the  object  would  not  easily  be  perceived  and "  understood  by  the  public."
+"  Hitherto  it  has  been  the  practice  of  the  Bank  of  England
+"  to  cancel  all  notes  brought  in  for  payment,  —  never  to
+"  re-issue  them.  Now,  although  an  adherence  to  this  practice
+"  would  not  occasion  any  insuperable  difficulty  in  carrying
+"  out  the  proposed  arrangement,  yet  it  would  render  it
+"  necessary  that  the  banking  department  should  generally
+"  keep  on  hand  a  very  large  amount  of  gold,  or  of  notes
+"  signed,  and  ready  for  delivery.  To  hold  a  very  large
+"  amount  of  notes  signed  and  completely  executed,  might  be
+"  deemed  hazardous  or  inconvenient.  If,  in  order  to  avoid
+"  that  risk  and  inconvenience,  the  banking  department  were
+"  to  keep  on  hand  the  cancelled  notes,  and  require  from  the
+"  department  'of  issue  new  notes  for  the  old  ones,  at  such
+"  times,  and  to  such  an  extent,  as  suited  its  occasional  wants
+"  and  convenience,  the  department  of  issue  would  be  virtually
+"  a  depository  for  the  banking  department,  and,  through  the
+"  banking  department,  a  depository,  to  a  greater  or  less
+"  extent,  for  others.  Arrangements  might,  no  doubt,  be
+"  made,  and  a  system  of  checks  contrived,  that  would  prevent
+"  any  violation  of  the  principle  of  the  plan ;  but  the  requisite
+"  machinery  would  be  a  matter  of  considerable  nicety,  of  which
+"  the  operation  and  the  object  would  not  easily  be  perceived  and
+"  understood  by  the  public."
 
 THE    END.
 
 LONDON  :
 
-Printed  by  A.  SPOTTISWOODE, New- Street- Square.
+Printed  by  A.  SPOTTISWOODE,
+New- Street- Square.
 
 Tooke,  Thomas
 

@@ -34,7 +34,8 @@ EDITED BY
 ΤῈ, CAPPS, PH.D., LL.D. ἦν. H. D. ROUSE, trrt.p.
 L. A. POST, u.z.p. E. H. WARMINGTON, .a., F.R.HIST.SOC.
 
-HIPPOCRATES VOL. I
+HIPPOCRATES
+VOL. I
 
 Γ a in x ΓΝ ΤΙ.
 if mh ' eile } i “Ἢ fin ta ¥ Ἢ ᾽ τς" ψ' ~~ _ \
@@ -57,7 +58,8 @@ i
 
 “he Beata mo dolegi{y
 
-at ἱλιωήζο. εἰ τεσρο αι oy Σ οὶ epi ldre ps uy he αὐτιὰ Jet pecs het te NE οὐττὶ
+at ἱλιωήζο. εἰ τεσρο αι oy Σ οὶ epi ldre ps uy he αὐτιὰ
+Jet pecs het te NE οὐττὶ
 
 τιν othe πρᾶσιν οἵ τοι of Ker * ry Gt ταί OG e! o1-<mrp &
 
@@ -70,7 +72,8 @@ S&E P.262
 
 HIPPOCRATES
 
-WITH AN ENGLISH TRANSLATION BY W. H. S. JONES
+WITH AN ENGLISH TRANSLATION BY
+W. H. S. JONES
 
 BURSAR AND STEWARD OF S, CATHARINE’S COLLEGE, CAMBRIDGE,
 CORRESPONDING MEMBER OF THE HISTORICAL SECTION
@@ -78,13 +81,15 @@ OF THE ROYAL SOCIETY OF MEDICINE
 
 VOL. II
 
-LONDON WILLIAM HEINEMANN LTD
+LONDON
+WILLIAM HEINEMANN LTD
 
 CAMBRIDGE, MASSACHUSETTS
 HARVARD UNIVERSITY PRESS
 MOMLIX
 
-First printed 1923 Reprinted 1943, 1952, 1959
+First printed 1923
+Reprinted 1943, 1952, 1959
 
 Printed in Great Britain
 
@@ -100,19 +105,26 @@ REGIMEN IN “ACUDE DISEASHS!=.5 J 6.0 4 a ee |) Od
 THE CSACRED DISEASE! εν τος, ce Wer <0) <ci4 sli ges ‘et το πὸ) ΠΝ
 EU ACR miter cia oyesigetsi Stele oils mfr oem το τὺ
 
-BREATHS sale heise ΠΟ Sema wLE nae ea ihr. fay δ. ΤΑ Lets ΣῊΝ Ὁ Deke. PS PM en Wedd bee se, lhcs (Pak lial ie? 950 DECORU Maer set ofa oer κε, cc eae NSE cele simi ee 907 PHY SICTANG (CHAPTER 1). Ὁ sts «Sars se 0 ς 308 DENTITION@ Gait attr πος aR sy ce ri 915
+BREATHS sale heise ΠΟ Sema wLE nae ea ihr. fay δ. ΤΑ Lets ΣῊΝ Ὁ Deke. PS PM en Wedd bee se, lhcs (Pak lial ie? 950 DECORU Maer set ofa oer κε, cc eae NSE cele simi ee 907
+PHY SICTANG (CHAPTER 1). Ὁ sts «Sars se 0 ς 308
+DENTITION@ Gait attr πος aR sy ce ri 915
 
 POSTSCRIED TRE ΠΣ. τὸν; ποι OMe ok tle ss 6 990
 
 PREFACE
 
-In this, the second volume of Hippocrates in the Loeb series, it has been found useful to go more fully into textual questions than was necessary when preparing Vol. 1. Critical scholars have cleared away most of the blemishes that disfigured the text
+In this, the second volume of Hippocrates in the
+Loeb series, it has been found useful to go more fully into textual questions than was necessary when preparing Vol. 1. Critical scholars have cleared away most of the blemishes that disfigured the text
 of Airs Waters Places and of Epidemics 1. and 1Π|.,
 but the text of many of the treatises in the present volume is still in places uncertain.
 
-Many kind helpers have made the task of preparing the text easier that it would otherwise have been. The Earl of Leicester and Mr. C. W. James have given me the opportunity of consulting Holkhamensis 282 at my leisure. Dr. Karl Mras, Professor in Vienna, has sent me a photograph of a part of 6, and the Librarians of 5. Mark’s Library, Venice, and of the Vatican Library, have in a similar way helped me to collate M and V. The Curators of the Bodleian were kind enough to allow me to inspect Baroccian 204. The Librarians of the Cambridge University Library have helped me in various ways, and Dr. Minns has given me the benefit of his expert advice in deciphering places that presented special difficulty.
+Many kind helpers have made the task of preparing the text easier that it would otherwise have been. The Earl of Leicester and Mr. C. W. James have given me the opportunity of consulting Holkhamensis 282 at my leisure. Dr. Karl Mras, Professor in Vienna, has sent me a photograph of a part of 6, and the Librarians of 5. Mark’s Library, Venice, and of the Vatican Library, have in a similar way helped me to collate M and V. The Curators of the
+Bodleian were kind enough to allow me to inspect
+Baroccian 204. The Librarians of the Cambridge
+University Library have helped me in various ways, and Dr. Minns has given me the benefit of his expert advice in deciphering places that presented special difficulty.
 
-My colleague the Rev. H. J. Chaytor continues to lend me his invaluable services, and 1 must thank Sir Clifford Allbutt for a most searching criticism of the first volume.
+My colleague the Rev. H. J. Chaytor continues to lend me his invaluable services, and 1 must thank
+Sir Clifford Allbutt for a most searching criticism of the first volume.
 
 Vii
 
@@ -131,8 +143,10 @@ PROGNOSIS
 
 A MopDERN doctor, when called to a case of illness, is always careful to diagnose it, that is, to put it in its proper place in the catalogue of diseases. It may be infectious and so need isolation; it may be dangerous and require special nursing. Precautions which are essential in a case of influenza are not so necessary in a common cold. ‘Treatment, too, varies considerably according to diagnosis; diseases may be similar in symptoms and yet call for different medicines.
 
-It is remarkable, and at first rather puzzling, that Hippocrates 1 attached no great value to diagnosis.
-Although in the works I have called Hippocratic many diseases are referred to by their names, their classification and diagnosis are always in the background. The chief division is into “acute”? and “chronic’”’ illnesses, and Hippocrates is mainly concerned with the former. For practical purposes he appears to have divided acute diseases into two main classes: (a) chest complaints and (6) those
+It is remarkable, and at first rather puzzling, that
+Hippocrates 1 attached no great value to diagnosis.
+Although in the works I have called Hippocratic many diseases are referred to by their names, their classification and diagnosis are always in the background. The chief division is into “acute”? and
+“chronic’”’ illnesses, and Hippocrates is mainly concerned with the former. For practical purposes he appears to have divided acute diseases into two main classes: (a) chest complaints and (6) those
 
 1 I mean by ‘‘ Hippocrates ” the writer of Zpidemics 1, and 111., Prognostic and Regimen in Acute Diseases.
 
@@ -142,7 +156,8 @@ INTRODUCTORY ESSAYS
 
 fevers which we now call malarial. Further than this, at least as far as treatment is concerned, he did not think it necessary to go.
 
-Hippocrates held that it was impossible to decide with certainty when a variation in the symptoms constituted a different disease, and he blamed the Cnidian physicians for multiplying types by assigning essential importance to accidental details. He attached far less value to diagnosis than he did to what may perhaps be called general pathology of morbid conditions, in particular of acute diseases.
+Hippocrates held that it was impossible to decide with certainty when a variation in the symptoms constituted a different disease, and he blamed the
+Cnidian physicians for multiplying types by assigning essential importance to accidental details. He attached far less value to diagnosis than he did to what may perhaps be called general pathology of morbid conditions, in particular of acute diseases.
 In all these diseases, according to Hippocrates, there are symptoms, or combinations of symptoms, which point to certain consequences in either the near or the remote future. In other words there is a common element, of which can be written a common medical history. Such a medical history for acute diseases is the work Prognostic.
 
 Prognosis, as the knowledge of this general pathology was called, Hippocrates valued for three reasons :
@@ -165,7 +180,8 @@ that prognosis was considered of value for its own sake. We must never forget th
 
 A Greek was always argumentative—even when ill—and a Greek doctor was bound to persuade his patient to undergo the proper treatment. His persuasive powers were particularly necessary when operative surgery was called for, as anaesthetics and anodynes were not available, and the art of nursing was in its infancy. We are therefore not surprised that a doctor wished to impress his patients by stating without being told what had occurred before he was called in. In days when quackery abounded, and when practitioners often wandered from place to place instead of establishing a reputation in one district, such a way of inspiring confidence was doubly needed.
 
-In ancient times the very human desire to know the future was stronger than it is now. Science has to a great extent cleared away the uncertainty that must always, at least partially, obscure the consequences of our acts and experiences, and has above all diminished the risks that attend them. But a Greek must have been tormented by doubts to an extent that can scarcely be appreciated by a modern.
+In ancient times the very human desire to know the future was stronger than it is now. Science has to a great extent cleared away the uncertainty that must always, at least partially, obscure the consequences of our acts and experiences, and has above all diminished the risks that attend them. But a
+Greek must have been tormented by doubts to an extent that can scarcely be appreciated by a modern.
 To lessen them he had recourse to oracles, divination and augury, and physicians too were expected to relieve fears, or at least to turn them into unpleasant certainties or probabilities.!
 
 1 See 6. g. Aeschylus, Prometheus Bound, 698, 699:
@@ -178,7 +194,9 @@ INTRODUCTORY ESSAYS
 
 The usefulness of prognosis in treatment is easier to understand, and our only surprise is that Hippocrates seems not to make full use of the opportunities it afforded. Meeting dangers by anticipation is not a prominent feature of his regimen.
 
-The most remarkable characteristic of the Hippocratic doctrine of prognosis is the stress laid upon the symptoms common to all acute morbid conditions. This effort to distinguish “disease”’ from “ diseases’? may be due in part to the Greek instinct to put the general before the particular, an instinct seen ip its extreme form in the Platonic theory of Ideas. But it is not entirely to be accounted for in this way. Hippocrates was comparatively free from the prejudices of his race, and if he thought any view valuable in medical practice it was probably valuable in reality and not a mere fad. It is therefore our duty to inquire whether there was any reason why the study of morbid phenomena in general was of interest in the age in which he lived I believe the reason lies in the predominance in ancient Greece of two classes of illness,
+The most remarkable characteristic of the Hippocratic doctrine of prognosis is the stress laid upon the symptoms common to all acute morbid conditions. This effort to distinguish “disease”’ from
+“ diseases’? may be due in part to the Greek instinct to put the general before the particular, an instinct seen ip its extreme form in the Platonic theory of
+Ideas. But it is not entirely to be accounted for in this way. Hippocrates was comparatively free from the prejudices of his race, and if he thought any view valuable in medical practice it was probably valuable in reality and not a mere fad. It is therefore our duty to inquire whether there was any reason why the study of morbid phenomena in general was of interest in the age in which he lived I believe the reason lies in the predominance in ancient Greece of two classes of illness,
 
 The most important diseases of the Hippocratic age were the chest complaints, pneumonia and pleurisy (pulmonary tuberculosis was also very general), and the various forms, sub-continuous and remittent, of malaria. Other acute diseases were comparatively rare, as we can see from the enumeration of such given in the fifth chapter of Prognostic, and, moreover, in a malarious country most diseases are modified or ‘coloured”’ by malarial symptoms.
 It was therefore natural that Hippocrates should subconsciously regard acute diseases as falling into
@@ -189,7 +207,9 @@ INTRODUCTORY ESSAYS
 
 two main categories, and this point having been reached it was but a step to think that the two might ultimately be resolved into one.
 
-It must also be remembered that the means of treatment available to Hippocrates were few in number. The most he could do was to hinder Nature as little as possible in her efforts to expel a disease, and to assuage pain as far as the limited knowledge of the time permitted. The negative side of medicine was far more prominent than the positive. ‘To do good, or at least to do no harm,” was the true physician’s ideal. To make the patient warm and comfortable, to keep up the strength by means of simple food without disturbing the digestion, to prevent auto-intoxication from undigested food—this was about all ancient medicine could accomplish, at least on the material side.! The psychological aspect of healing was well recognized in ancient times, as we see inter alia from the work Precepts,2 and we must take this into account when we estimate the real value of Hippocratic medicine.
+It must also be remembered that the means of treatment available to Hippocrates were few in number. The most he could do was to hinder
+Nature as little as possible in her efforts to expel a disease, and to assuage pain as far as the limited knowledge of the time permitted. The negative side of medicine was far more prominent than the positive. ‘To do good, or at least to do no harm,” was the true physician’s ideal. To make the patient warm and comfortable, to keep up the strength by means of simple food without disturbing the digestion, to prevent auto-intoxication from undigested food—this was about all ancient medicine could accomplish, at least on the material side.! The psychological aspect of healing was well recognized in ancient times, as we see inter alia from the work
+Precepts,2 and we must take this into account when we estimate the real value of Hippocratic medicine.
 But here, too, prognosis came in. By telling the past, and by foretelling the future, an effort was made to arouse and to keep alive the patient’s faith in his doctor.
 
 1 The vis medicatrix naturae was the true healer. Whatever the disease, this (so thought Hippocrates) had its chance
@@ -201,12 +221,14 @@ xili
 II
 THE CNIDIAN SCHOOL OF MEDICINE
 
-Wuen reference is made to the Cnidian physicians there is a great possibility of error, an error which, as a matter of fact, is always liable to oceur with designations of this type. Do we mean by a Cnidian a doctor trained at Cnidos or a physician with views of a peculiar kind? The two are by no means the same; a Cnidos-trained man might hold some Coan views, a Cos-trained man might adopt some Cnidian opinions. So we must not suppose either (a) that all Cnidians necessarily held the same theories, or (ὁ) that treatises containing doctrines which we know to have been popular at Cnidos were written by authors trained in that school. All we ean say is that such and such an opinion is in harmony with the teaching known to have been in favour with the Cnidian School of a certain period.
+Wuen reference is made to the Cnidian physicians there is a great possibility of error, an error which, as a matter of fact, is always liable to oceur with designations of this type. Do we mean by a Cnidian a doctor trained at Cnidos or a physician with views of a peculiar kind? The two are by no means the same; a Cnidos-trained man might hold some Coan views, a Cos-trained man might adopt some Cnidian opinions. So we must not suppose either (a) that all Cnidians necessarily held the same theories, or
+(ὁ) that treatises containing doctrines which we know to have been popular at Cnidos were written by authors trained in that school. All we ean say is that such and such an opinion is in harmony with the teaching known to have been in favour with the Cnidian School of a certain period.
 
 Practically all we know about the Cnidians is the criticism of Cnidian Sentences put forward by the author of Regimen in Acute Diseases, supplemented by a few remarks in Galen.?. We are told that the book had been re-edited, and that the second edition
 
 1 Chapters [-III.
-2 See 6.0. (Kiithn) XV. 363, 419, 427, 428, and V. 760, 761, Littré 11. 198-200 gives the chief passages in a translation,
+2 See 6.0. (Kiithn) XV. 363, 419, 427, 428, and V. 760, 761,
+Littré 11. 198-200 gives the chief passages in a translation,
 
 xiv
 
@@ -214,9 +236,11 @@ INTRODUCTORY ESSAYS
 
 was, in the opinion of the Hippocratic writer, an improvement on the first. The critic alleges that the Cnidians attached too little importance to prognosis, and too much to the discussion of unessential details; that their treatment was faulty,! and the number of remedies employed by them in chronic complaints was far too small;? that they carried the classification of diseases to extremes,® holding that a difference in symptoms constituted a different variety of disease.
 
-The chief Cnidian physician was Euryphon, almost contemporary with Hippocrates, and according to Galen 4 the author of Cnzdzan Sentences. Possibly he wrote one if not two of the works in the Corpus, as passages from two of them appear to be attributed to Euryphon by Galen and Soranus respectively.®
+The chief Cnidian physician was Euryphon, almost contemporary with Hippocrates, and according to
+Galen 4 the author of Cnzdzan Sentences. Possibly he wrote one if not two of the works in the Corpus, as passages from two of them appear to be attributed to Euryphon by Galen and Soranus respectively.®
 
-The question of Cnidian tenets assumes a greater importance from the number of works in the Corpus which have been assigned to Cnidian authors by various critics. When a passage found in the Hippocratic collection is assigned to a Cnidian author by ancient authorities it is natural to assume that the whole book in which the passage occurs, and any other books closely related to it, are also
+The question of Cnidian tenets assumes a greater importance from the number of works in the Corpus which have been assigned to Cnidian authors by various critics. When a passage found in the
+Hippocratic collection is assigned to a Cnidian author by ancient authorities it is natural to assume that the whole book in which the passage occurs, and any other books closely related to it, are also
 
 } We have a specimen of it in their treatment of pus in the lung; Kiihn I. 128: ἐξέλκοντες τὴν γλῶτταν ἐνίεσάν τι εἰς τὴν ἀυτηρίαν ὑγρὸν τὸ σφοδρὰν βῆχα κινῆσαι δυνάμενον.
 
@@ -226,14 +250,16 @@ The question of Cnidian tenets assumes a greater importance from the number of w
 
 4 XVIL., Pt. I. 886.
 
-δ See W. A. Greenhill’s article ‘‘ Euryphon” in Smith’s Dictionary of Greek and Roman Biography and Mythology, and also that in Pauly-Wissowa by Μ. Wellmann. The passage quoted by Galen (XVII., Pt. I. 888) is found in Diseases {1.
+δ See W. A. Greenhill’s article ‘‘ Euryphon” in Smith’s
+Dictionary of Greek and Roman Biography and Mythology, and also that in Pauly-Wissowa by Μ. Wellmann. The passage quoted by Galen (XVII., Pt. I. 888) is found in Diseases {1.
 Chapter XLVIII (Littré VII. 104).
 
 XV
 
 INTRODUCTORY ESSAYS
 
-Cnidian. Ermerins! makes a formidable list, amounting in all to about one-third of the Corpus, which he assigns to this school. It is easy, however, to pursue this line of argument to extremes. We cannot be sure, if we remember how commonly ancient medical writers copied one another, that the whole book is Cnidian when a passage from it is given a Cnidian origin. Nobody would argue that the second book of Diseases is the same as Cnidian Sentences just because Galen? assigns to the latter a passage to which a parallel is to be found in the former, especially when we remember that Cnidian Sentences, at any rate the first edition of it, was probably written in the aphoristic style.
+Cnidian. Ermerins! makes a formidable list, amounting in all to about one-third of the Corpus, which he assigns to this school. It is easy, however, to pursue this line of argument to extremes. We cannot be sure, if we remember how commonly ancient medical writers copied one another, that the whole book is
+Cnidian when a passage from it is given a Cnidian origin. Nobody would argue that the second book of Diseases is the same as Cnidian Sentences just because Galen? assigns to the latter a passage to which a parallel is to be found in the former, especially when we remember that Cnidian Sentences, at any rate the first edition of it, was probably written in the aphoristic style.
 
 As in other problems connected with the Hippocratic collection, it is important to lay stress upon what we know with tolerable certainty, so as neither to argue in a circle nor to be led astray by
 will-o’-the-wisps. | Now it is clear from the Hippo-
@@ -241,7 +267,8 @@ cratic criticisms that the Cnidians had no sympathy with “general pathology”
 
 1 Hippocraies, Vol. ILI. p. viii.
 
-2 XVIL., Pt. 1. p. 888. We should also note that Galen (XV. 427, 428) says that the Cnidians recognized (among other varieties of disease) four diseases of the kidneys, three kinds of tetanus and three kinds of consumption. ‘This agrees with /nternal A ffections (Littré VII. 189-207).
+2 XVIL., Pt. 1. p. 888. We should also note that Galen
+(XV. 427, 428) says that the Cnidians recognized (among other varieties of disease) four diseases of the kidneys, three kinds of tetanus and three kinds of consumption. ‘This agrees with /nternal A ffections (Littré VII. 189-207).
 
 3 Vol. IL, pp. 200-205,
 
@@ -249,7 +276,10 @@ cratic criticisms that the Cnidians had no sympathy with “general pathology”
 
 INTRODUCTORY ESSAYS
 
-bear fruit; with the limited knowledge of the Hippocratic age to cultivate general pathology and prognosis was the correct course. To a certain extent this view is correct; in the Hippocratic age little could be done for patients suffering from acute diseases except to keep them warm and comfortable, and to restrict their diet. Yet we must always remember that “general” pathology really does not exist, and that any prognosis based upon it must be very uncertain indeed. Hippocrates was great because he had the true scientific insight, not because of prognosis but in spite of it. The Cuidians, on the other hand, were truly scientific when they insisted on accurate and even meticulous classification. It is no discredit to them that they classified wrongly, and based on their faulty classification faulty methods of treatment. If diseases are to be classified according to symptoms, variations of symptoms must be held to imply variations of diseases. Modern pathology has proved this classification wrong, and the treatment of symptoms has accordingly fallen into discredit. But it is at least as wise to treat symptoms as it is to build up a fictitious general pathology, and to cultivate the barren prognosis that depends upon it. The Cnidians were comparatively unsuccessful because they had not learned to distinguish the essential from the unessential. Hippocrates was a genius who followed a will-o’-the-wisp; the Cnidians were plodders along the dreary stretch of road that lies before every advance in knowledge. Hippocrates did the wrong thing well; the Cnidians did the right thing badly.
+bear fruit; with the limited knowledge of the
+Hippocratic age to cultivate general pathology and prognosis was the correct course. To a certain extent this view is correct; in the Hippocratic age little could be done for patients suffering from acute diseases except to keep them warm and comfortable, and to restrict their diet. Yet we must always remember that “general” pathology really does not exist, and that any prognosis based upon it must be very uncertain indeed. Hippocrates was great because he had the true scientific insight, not because of prognosis but in spite of it. The
+Cuidians, on the other hand, were truly scientific when they insisted on accurate and even meticulous classification. It is no discredit to them that they classified wrongly, and based on their faulty classification faulty methods of treatment. If diseases are to be classified according to symptoms, variations of symptoms must be held to imply variations of diseases. Modern pathology has proved this classification wrong, and the treatment of symptoms has accordingly fallen into discredit. But it is at least as wise to treat symptoms as it is to build up a fictitious general pathology, and to cultivate the barren prognosis that depends upon it. The
+Cnidians were comparatively unsuccessful because they had not learned to distinguish the essential from the unessential. Hippocrates was a genius who followed a will-o’-the-wisp; the Cnidians were plodders along the dreary stretch of road that lies before every advance in knowledge. Hippocrates did the wrong thing well; the Cnidians did the right thing badly.
 
 There can be no doubt, although we have no
 
@@ -258,13 +288,18 @@ xvil
 INTRODUCTORY ESSAYS
 
 ancient testimony to this effect, that Cnidian doctrine influenced physicians who did not belong to the school, and in fact medicine generally. A dislike of theory, a careful cataloguing of symptoms and equally careful prescriptions for every sort of illness, are characteristics that appear in several of the works in the Corpus generally considered Cnidian.
-Diseases 11. and Internal Affections are a sort of physician’s vade mecum, and must have been far more useful to the general practitioner than either Epidemics or Regimen in Acute Diseases.
+Diseases 11. and Internal Affections are a sort of physician’s vade mecum, and must have been far more useful to the general practitioner than either
+Epidemics or Regimen in Acute Diseases.
 
-If therefore we find in any parts of the Hippocratic collection the characteristics ] have mentioned to an unusually marked degree, we may be fairly certain that the writer was influenced by the Cnidian School, though we may not assume that he was Cnidian in training. It is interesting that, if we omit the semi-philosophical treatises, and confine our attention to the severely practical works, the greater part of the Corpus shows Cnidian rather than Hippocratic tendencies. In some _ cases (Diseases II. and Internal A ffections) the influence is very strong, in others it is but slight.
+If therefore we find in any parts of the Hippocratic collection the characteristics ] have mentioned to an unusually marked degree, we may be fairly certain that the writer was influenced by the Cnidian
+School, though we may not assume that he was
+Cnidian in training. It is interesting that, if we omit the semi-philosophical treatises, and confine our attention to the severely practical works, the greater part of the Corpus shows Cnidian rather than Hippocratic tendencies. In some _ cases
+(Diseases II. and Internal A ffections) the influence is very strong, in others it is but slight.
 
 The truth seems to be that the peculiarly Hippocratic doctrines are of greater interest and value to scientists than they are to practising doctors. They are suggestive, they inspire, they win our admiration for their humility in claiming so little for medicine and so much for the recuperative powers of Nature, but they give little help to the doctor on his
 
-1 In particular the gynaecological treatises seem to have Cnidian characteristics. If gynaecology was a special feature of the Cnidian School it is another instance of the practical nature of its instruction.
+1 In particular the gynaecological treatises seem to have
+Cnidian characteristics. If gynaecology was a special feature of the Cnidian School it is another instance of the practical nature of its instruction.
 
 xVill
 
@@ -274,15 +309,19 @@ rounds. So the practical side of medicine, which demands text-books, produced du
 
 ΠῚ
 
-PROGNOSTIC AND THE APHORISTIC BOOKS
+PROGNOSTIC AND THE APHORISTIC
+BOOKS
 
-Tue mutual relations of three of the works in the Hippocratic collection, Piorrhetic I., Coan Prenotions and Prognostic, have been of interest to students ever since Ermerins published his dissertation on the subject in 1832.1 The question is in many respects unique, and is inseparable from the much wider question of the history of the aphoristic style.
+Tue mutual relations of three of the works in the
+Hippocratic collection, Piorrhetic I., Coan Prenotions and Prognostic, have been of interest to students ever since Ermerins published his dissertation on the subject in 1832.1 The question is in many respects unique, and is inseparable from the much wider question of the history of the aphoristic style.
 
 The facts are these: Prorrhetic I. consists of 170 propositions written in the style characteristic of the work Aphorisms. Of these 155 occur almost verbatim in Coan Prenotions along with 487 others, also expressed aphoristically. Prognostic is a finished work, but embodied in it are some 58 propositions from Coan Prenotions, but only two or at the most three from Prorrhetic I.
 
-The style and language of Prorrhetic 7. and of Coan Prenotions are very similar,2 but it should be noticed that the former work often inserts particular
+The style and language of Prorrhetic 7. and of
+Coan Prenotions are very similar,2 but it should be noticed that the former work often inserts particular
 
-1 Specimen Historico-medicum tnaugurale de Hippocratis Doctrina a Prognostice oriunda.
+1 Specimen Historico-medicum tnaugurale de Hippocratis
+Doctrina a Prognostice oriunda.
 
 2 A careful examination of the books has not given me any evidence tending to show that the works belong to different periods of medical thought. Both, like Prognostic, deal with the question, “‘ What do symptoms portend?” and deal with it in much the same way.
 
@@ -294,7 +333,8 @@ instances of the general propositions, e.g. ‘‘as happened to Didymarchus of 
 
 The work Aphorisms contains 68 propositions found in Coan Prenotions.
 
-Ermerins, followed by Littré and Adams, concluded that Prorrhetic I. was the earliest work, followed later by Coan Prenotions, which was _ in turn used by Hippocrates when he wrote his treatise Prognostic.
+Ermerins, followed by Littré and Adams, concluded that Prorrhetic I. was the earliest work, followed later by Coan Prenotions, which was _ in turn used by Hippocrates when he wrote his treatise
+Prognostic.
 
 Obviously the question is not easy to decide, and certainly cannot be settled in the dogmatic manner adopted by the three scholars I have mentioned.
 
@@ -303,9 +343,11 @@ A, Coan Prenotions B, and Prognostic C.
 
 Now let us suppose that there was some common source for all three works, This hypothesis scarcely accounts for the striking likeness of A to B and its equally striking unlikeness to C.
 
-Let us suppose that A and B copied some common source, in itself a most likely hypothesis; but if C copied B (he certainly did not copy A), why did he choose 58 propositions of which only two or at the most three, are to be found in A?
+Let us suppose that A and B copied some common source, in itself a most likely hypothesis; but if
+C copied B (he certainly did not copy A), why did he choose 58 propositions of which only two or at the most three, are to be found in A?
 
-It is most unlikely that B and C copied some common source independent of A, because nearly all A is in B.
+It is most unlikely that B and C copied some common source independent of A, because nearly all
+A is in B.
 
 Now let us suppose that one or other of the extant works is the primary source of the two others.
 
@@ -377,7 +419,8 @@ See Chapter IY.
 
 Chapter XIII.
 
-1 The problem seems to turn on the dissimilarity of A and C. Whatever hypothesis is taken, other than that B is the latest of the three works, it inv olves intrinsic improbabilities,
+1 The problem seems to turn on the dissimilarity of A and
+C. Whatever hypothesis is taken, other than that B is the latest of the three works, it inv olves intrinsic improbabilities,
 
 XXil
 
@@ -432,17 +475,23 @@ We have seen that mathematically the most likely
 
 supposition is that B is the latest work.
 
-If this Xxili
+If this
+Xxili
 
 INTRODUCTORY ESSAYS
 
-be true, the writer incorporated A almost in its entirety, and when A was imperfect or deficient had recourse to C or to other documents. One of these was obviously Aphortsms—unless, indeed, Aphorisms is the borrower. But there remain over 300 propositions in B which are either original or copied from sources either unknown or not yet considered.
+be true, the writer incorporated A almost in its entirety, and when A was imperfect or deficient had recourse to C or to other documents. One of these was obviously Aphortsms—unless, indeed,
+Aphorisms is the borrower. But there remain over 300 propositions in B which are either original or copied from sources either unknown or not yet considered.
 
-The third set of parallel passages seems to indicate how the writer of B went to work. Both A and C point out that the vomiting of matters of different colours is a bad symptom, but C has expressed this much better than A, and in language evidently not borrowed from A. Accordingly B copies C, omitting the unessential words for the sake of brevity.
+The third set of parallel passages seems to indicate how the writer of B went to work. Both
+A and C point out that the vomiting of matters of different colours is a bad symptom, but C has expressed this much better than A, and in language evidently not borrowed from A. Accordingly B copies C, omitting the unessential words for the sake of brevity.
 
-It is unsafe to draw conclusions from the fuller treatment of the subject matter in B than in A, or in C than in B, as we cannot say whether B is expanding A or A is abbreviating and compressing B. This line of argument leaves us just where we were, Similarly it is uncertain whether A added the names of patients whose cases illustrated a general proposition, or whether B omitted them as unnecessary. Accordingly, although the arguments used by Littré and Ermerins support my hypothesis that B is later than A, I shall make no use of them.
+It is unsafe to draw conclusions from the fuller treatment of the subject matter in B than in A, or in C than in B, as we cannot say whether B is expanding A or A is abbreviating and compressing
+B. This line of argument leaves us just where we were, Similarly it is uncertain whether A added the names of patients whose cases illustrated a general proposition, or whether B omitted them as unnecessary. Accordingly, although the arguments used by Littré and Ermerins support my hypothesis that B is later than A, I shall make no use of them.
 
-1 Littré refers to many places in the Corpus which are similar to passages in Coan Prenotions. Omitting those already considered, I find parallel passages in Epidemics /1., Epidemics IV., Epidemics VI., Epidemics VII., Diseases 1., Diseases 11., Discases 111., and to Wounds in the Head. On the whole, it is more probable that all copied some common source,
+1 Littré refers to many places in the Corpus which are similar to passages in Coan Prenotions. Omitting those already considered, I find parallel passages in Epidemics /1.,
+Epidemics IV., Epidemics VI., Epidemics VII., Diseases 1.,
+Diseases 11., Discases 111., and to Wounds in the Head. On the whole, it is more probable that all copied some common source,
 
 XXiV
 
@@ -452,7 +501,8 @@ No very positive opinions on this question are really admissible ; we can only i
 
 It is often said that aphorisms belong to prescientific days, that proverbs and similar pithy remarks embody experience, collected and generalized indeed, but not yet reduced to a science. Such a remark is true of moral aphorisms, and of Eastern thought generally ; but it needs much modification when we discuss their use in Greek scientific literature.
 
-The aphoristic style was adopted by some early Greek philosophers because it arrests the attention and assists the memory.! Partly through the influence of poetry, particularly the style of verse adopted by oracles, and partly because the stirring period of the Persian wars fostered a lofty, inspired type of diction, philosophy tinged the aphorism with sublimity and mysticism.
+The aphoristic style was adopted by some early
+Greek philosophers because it arrests the attention and assists the memory.! Partly through the influence of poetry, particularly the style of verse adopted by oracles, and partly because the stirring period of the Persian wars fostered a lofty, inspired type of diction, philosophy tinged the aphorism with sublimity and mysticism.
 
 These features are especially striking in the writings of Heraclitus, but even before him aphoristic sentences occur in the philosophic fragments which still remain. When scientific medicine adopted the style is uncertain, but it became very popular, not only in the Coan School of medicine, but also in that at Cnidos. In Regimen in Acute Diseases the writer criticizes a Cnidian work, which had already reached a second edition, called Cnidian Sentences (Κνίδιαι γνῶμαι) ; the mere name shows plainly that it was
 
@@ -461,12 +511,15 @@ XXV
 
 INTRODUCTORY ESSAYS
 
-written in aphorisms.! The Hippocratic collection gives us Prorrhelic I., Coan Prenotions, Aphorisms, Dentition and Nutriment.
+written in aphorisms.! The Hippocratic collection gives us Prorrhelic I., Coan Prenotions, Aphorisms,
+Dentition and Nutriment.
 
 This popularity can hardly have been fortuitous ; the aphoristic style must have been suited to express the work of medical science at this particular epoch.
-Reasons for its adoption are not far to seek. In the first place prose had not developed by the time of Heraclitus the many various forms which were afterwards available. The aphorism, however, was ready to hand. In the second place it is, as has already been said, a valuable mnemonic aid. But perhaps the chief reason for the adoption of the aphoristic manner is its singular fitness to express scientific thought at certain stages of its development.
+Reasons for its adoption are not far to seek. In the first place prose had not developed by the time of
+Heraclitus the many various forms which were afterwards available. The aphorism, however, was ready to hand. In the second place it is, as has already been said, a valuable mnemonic aid. But perhaps the chief reason for the adoption of the aphoristic manner is its singular fitness to express scientific thought at certain stages of its development.
 
-There are times when the coliection and classification of phenomena are the first interest of scientific minds. Embracing theories and constructive ideas are for the moment in the background. Thought does not soar, but crawls. Such a time came to Greek medical science in the fifth century B.c., when, curiously enough, Greek philosophy, for at least three-quarters of the time, tended towards the opposite extreme. Medicine had received a strong positive bias. Superstition had been vanquished and philosophy was being checked. Medical men clamoured for facts, and yet more facts. Everywhere physicians were busy collecting evidence and classifying it; the absorbing question of the day was for
+There are times when the coliection and classification of phenomena are the first interest of scientific minds. Embracing theories and constructive ideas are for the moment in the background. Thought does not soar, but crawls. Such a time came to
+Greek medical science in the fifth century B.c., when, curiously enough, Greek philosophy, for at least three-quarters of the time, tended towards the opposite extreme. Medicine had received a strong positive bias. Superstition had been vanquished and philosophy was being checked. Medical men clamoured for facts, and yet more facts. Everywhere physicians were busy collecting evidence and classifying it; the absorbing question of the day was for
 
 ' | am aware that Galen’s quotation (XVII., Pt. I. p. 888)
 does not read like a series of aphorisms; but Galen may be quoting from the later editions. It is hard to believe that a book with the title Κνίδιαι γνῶμαι was not written in aphorisms.
@@ -480,13 +533,16 @@ many of them the tracing of sequences in morbid phenomena.
 Such men found in the aphorism, purged of its mysticism and obscurity, a most convenient means of expressing their thoughts. It seemed an_ ideal vehicle of generalized fact.4
 
 But towards the end of the fifth century other forms of prose were available, and the scientific treatise became a possibility. Moreover, sophistry and rhetoric threatened to leaven all Greek literature and all Greek thought. From the close of this century for nearly one hundred years philosophic speculation was rapidly destroying the influence that medicine exerted in the direction of positive science.
-The aphorism became unpopular, even among the Coan physicians, and gave place to the rhetorical prose style characteristic of the early fourth century.2. An attempt to revive it in its Heraclitean form, with all the obscurity and occult allusiveness of Heraclitus, was made by the author of Nutriment about the year 400 B.c., but it was an experiment never repeated, and the aphorism, as a Greek literary form, died out, at least as far as medicine and science generally were concerned.?
+The aphorism became unpopular, even among the
+Coan physicians, and gave place to the rhetorical prose style characteristic of the early fourth century.2. An attempt to revive it in its Heraclitean form, with all the obscurity and occult allusiveness of Heraclitus, was made by the author of Nutriment about the year
+400 B.c., but it was an experiment never repeated, and the aphorism, as a Greek literary form, died out, at least as far as medicine and science generally were concerned.?
 
 One is accordingly tempted to believe, as at least a probable working hypothesis, that the aphorism
 
 1 Aphorisms served as ‘‘heads of discourse” for lecturers and as ‘‘cram” books for students. A love of fact apart from speculation seems naturally to express itself in aphoristic language.
 
-2 See, e.g., The Art and Regimen J. The lecturer’s ‘*heads of discourse” also took another form, as we see from Humours, which is a work containing matter of this nature.
+2 See, e.g., The Art and Regimen J. The lecturer’s
+‘*heads of discourse” also took another form, as we see from Humours, which is a work containing matter of this nature.
 
 3 Dentition is a possible exception.
 
@@ -496,11 +552,14 @@ INTRODUCTORY ESSAYS
 
 was a common medium of medical thought in the fifth century, but was rarely employed later.
 
-For these reasons I am inclined to place the dates of nearly all the aphoristic writings in the Hippocratic collection between 450 and 400 B.c. The beginning of the period should perhaps be placed a little earlier, but were one of the works written much before 450 we should expect to find it marked by some of the characteristics of the Pindaric period, such as we, in fact, do find in the curious treatise on the Number Seven, which Roscher would date about 480 B.c.
+For these reasons I am inclined to place the dates of nearly all the aphoristic writings in the Hippocratic collection between 450 and 400 B.c. The beginning of the period should perhaps be placed a little earlier, but were one of the works written much before 450 we should expect to find it marked by some of the characteristics of the Pindaric period, such as we, in fact, do find in the curious treatise on the Number Seven, which Roscher would date about
+480 B.c.
 
-If, therefore, one may ἊΣ allowed to exercise the constructive imagination in this case, we may suppose that Prorrhetic I. was the first to be written. It may possibly not be original; it is perhaps a compilation from older material. Then came independently Prognostic (not, of course, an aphoristic work) and Aphorisms,} or at least a great part of that composite book. Finally, the writer of Coan Prenotions embodied practically all Prorrhetic I. in a work intended to embrace the whole of prognosis in its general outlines. He borrowed extensively from Prognostic and Aphorisms—possibly from other books in our Hippocratic collection—and perhaps he knew, and made use of, works now no longer extant. The dates—they are purely conjectural - might be :—*
+If, therefore, one may ἊΣ allowed to exercise the constructive imagination in this case, we may suppose that Prorrhetic I. was the first to be written. It may possibly not be original; it is perhaps a compilation from older material. Then came independently Prognostic (not, of course, an aphoristic work) and Aphorisms,} or at least a great part of that composite book. Finally, the writer of Coan
+Prenotions embodied practically all Prorrhetic I. in a work intended to embrace the whole of prognosis in its general outlines. He borrowed extensively from Prognostic and Aphorisms—possibly from other books in our Hippocratic collection—and perhaps he knew, and made use of, works now no longer extant. The dates—they are purely conjectural - might be :—*
 
-1 Perhaps Aphorisms is somewhat older than Coan Prenotions ; possibly its author used a lost work used also by the writer of Coan Prenotions. One cannot be dogmatic or positive.
+1 Perhaps Aphorisms is somewhat older than Coan
+Prenotions ; possibly its author used a lost work used also by the writer of Coan Prenotions. One cannot be dogmatic or positive.
 
 2 All that I have said must be taken in conjunction with
 
@@ -513,7 +572,8 @@ INTRODUCTORY ESSAYS
 Prorrhetic J, 440 B.c.
 hii Absa
 
-Aphorisms Coan Prenotions 410 B.c.
+Aphorisms
+Coan Prenotions 410 B.c.
 
 Nutriment, the latest aphoristic work of importance, was written about 400 B.c.
 
@@ -533,7 +593,8 @@ XXX
 INTRODUCTORY ESSAYS
 
 conjecture. Every now and then, by a chance allusion, we can tell that there were attendants waiting on the patient and reporting to the doctor.
-We may therefore assume that a great deal of the information given in the clinical histories is the result of their observations. It is information which in many instances required a trained eye, one quick to catch the essential and to anticipate the doctor’s desire for the necessary information.1_ But there were no trained nurses; therefore there must have been present, or at least in the house, people with some medical qualifications, So far I have been reasoning deductively from the evidence given by Epidemics and Regimen in Acute Diseases. In another work of the Hippocratic collection, Decorum, a hint is dropped which enables us to turn our probable conclusion into something approaching a certainty.
+We may therefore assume that a great deal of the information given in the clinical histories is the result of their observations. It is information which in many instances required a trained eye, one quick to catch the essential and to anticipate the doctor’s desire for the necessary information.1_ But there were no trained nurses; therefore there must have been present, or at least in the house, people with some medical qualifications, So far I have been reasoning deductively from the evidence given by
+Epidemics and Regimen in Acute Diseases. In another work of the Hippocratic collection, Decorum, a hint is dropped which enables us to turn our probable conclusion into something approaching a certainty.
 In that book the doctor is advised to leave a pupil with a patient.? [Ὁ is plain that such a course would be to the advantage of all concerned. The patient would have a skilled, or partially skilled, attendant who would perform, or at least superintend, the necessary nursing. The doctor had someone upon whom he could rely to carry out his orders and to report to him when necessary, thus saving him many troublesome visits. The pupil had a chance of gaining experience which was very important in a land where it was impossible to “ walk the hospitals.” The plan, therefore, had many advantages. It had also many
 
 1 The minute directions given in Regimen in Acute Discases could not have been carried out by unskilled attendants.
@@ -541,7 +602,8 @@ Only a doctor or partially trained student would have had the necessary skill an
 
 3 Chapter XVII
 
-ΧΧΧῚ VOL. Il. B
+ΧΧΧῚ
+VOL. Il. B
 
 INTRODUCTORY ESSAYS
 
@@ -555,7 +617,8 @@ ANCIENT MEDICAL ETIQUETTE
 
 Apart from a few chance passages in our ancient authorities, the only sources of information for ancient etiquette are Oath, Law, Physician, Decorum and Precepts.+
 
-Of course in a sense there was no medical etiquette in ancient times. Etiquette implies pains and penalties for the offender, and there was no General Medical Council to act as judge and executioner. It has been thought that Oath implies the existence of a medical guild. This is most doubtful, and even if it be true, the guild had no power to prevent a sinning doctor from practising; it could merely exercise care in the selection of its members to be educated.
+Of course in a sense there was no medical etiquette in ancient times. Etiquette implies pains and penalties for the offender, and there was no General
+Medical Council to act as judge and executioner. It has been thought that Oath implies the existence of a medical guild. This is most doubtful, and even if it be true, the guild had no power to prevent a sinning doctor from practising; it could merely exercise care in the selection of its members to be educated.
 
 The Greek physician obeyed the laws of etiquette, not through fear of punishment, but for love of his craft. The better sort of Greek was always an artist first and a man afterwards. The very name for etiquette, εὐσχημοσύνη, shows that it was “ good form,” rather than a matter of duty, to obey the code of conduct laid down by custom. Etiquette had
 
@@ -571,10 +634,12 @@ Because its sanction was comparatively weak its scope was comparatively wide. If
 
 Taking the five works mentioned above as our basis, we find that the εὐσχήμων was (a) bound to abstain from certain things, and (6) bound to perform certain others.
 
-(a) The εὐσχήμων ought not— (1) to give poison, or to be privy to the giving of it ;
+(a) The εὐσχήμων ought not—
+(1) to give poison, or to be privy to the giving of it ;
 (2) to cause abortion ;
 ‘33 to abuse his position by indulging his sexual appetites ;
-(4) to tell secrets, whether heard in the course of his practice or in ordinary conversation; ἢ (5) to advertise, at least not in an obtrusive and vulgar manner ; 5
+(4) to tell secrets, whether heard in the course of his practice or in ordinary conversation; ἢ
+(5) to advertise, at least not in an obtrusive and vulgar manner ; 5
 
 1 Nowadays only what is learnt professionally must be kept secret.
 
@@ -597,7 +662,8 @@ INTRODUCTORY ESSAYS
 
 (4) to be clean in person, in particular to abstain from wine when visiting patients ;
 
-(5) to cultivate a philosophic frame of mind (dignity, reserve and politeness).?
+(5) to cultivate a philosophic frame of mind
+(dignity, reserve and politeness).?
 
 Galen? tells us that a surgeon often concealed the person of his patient, not for reasons of modesty, but to prevent other professional doctors present from learning any methods he wished to keep secret.
 So it was apparently no part of etiquette, though it is nowadays, to make public all new discoveries.
@@ -627,7 +693,9 @@ Xxxvi
 VI
 ‘THE ART”
 
-Ir is not uncommon to hear people say that they “do not believe in medicine,’ and that “ doctors are of no use.” But unless they are Christian Scientists or similar faddists they call in a physician when they are really ill, thus proving that their remarks are not the expression of their truest opinions.
+Ir is not uncommon to hear people say that they
+“do not believe in medicine,’ and that “ doctors are of no use.” But unless they are Christian
+Scientists or similar faddists they call in a physician when they are really ill, thus proving that their remarks are not the expression of their truest opinions.
 
 But in the time of Hippocrates medicine, in spite of its recent progress, had not yet made good its position, even among educated men. The evidence to show this is overwhelming; I need merely mention the remarks in Regimen in Acute Diseases, the treatise called The Art, and the well-known hostility of Plato.
 
@@ -639,9 +707,11 @@ What were the reasons for this διαβολή The writer of Regimen in Acute Dis
 
 INTRODUCTORY ESSAYS
 
-chief criticism is that medicine prolongs useless lives; but we can see, wherever he refers to medical men, that he held them and their craft in no great respect. Plato disparaged arts (τέχναι), and the Greek physician was proud of what he called, with pleasing arrogance, “the Art.”
+chief criticism is that medicine prolongs useless lives; but we can see, wherever he refers to medical men, that he held them and their craft in no great respect. Plato disparaged arts (τέχναι), and the
+Greek physician was proud of what he called, with pleasing arrogance, “the Art.”
 
-We who can view the whole question in better perspective after the lapse of so many centuries see other reasons for the discredit from which medicine suffered. A few of these it will be useful to examine, however briefly, in the hope that we may thus appreciate better the greatness of the Coan and Cnidian schools.
+We who can view the whole question in better perspective after the lapse of so many centuries see other reasons for the discredit from which medicine suffered. A few of these it will be useful to examine, however briefly, in the hope that we may thus appreciate better the greatness of the Coan and
+Cnidian schools.
 
 Quackery was common enough in the Hippocratic period, and probably infected all grades of the profession except the highest. As no tests were required before a man could set up in private practice, unqualified doctors caused the whole protession to fall into a certain amount of disrepute.
 This disrepute would be increased, rather than diminished, by the charlatanism from which the temples of Asclepius were by no means free.
@@ -654,7 +724,8 @@ XXXVili
 INTRODUCTORY ESSAYS
 
 But the worst enemy of rational medicine lay in its connections with philosophy and rhetoric. Greek philosophy in its earlier periods was highly speculative. This is as it should be, but it made philosophy a bad ally.1 Medical practice must not be based upon speculation, which, though it has its place in the progress of medicine, must be put to the test, not in ordinary practice, but on and by “ martyrs to science.” Rhetoric, too, allied itself harmfully to rational medicine. Plato in the Gorgias? tells us under what disadvantage purely medical skill laboured as compared with very inferior qualifications combined with the power of persuasion.
-Rhetoric enabled a quack to palm himself off as a trained physician. It is only when we remember the disastrous association of rhetoric with the arts and sciences, and its failure to keep strictly to its own province, that we can rightly understand Plato’s antipathy to what is, after all, an attractive and useful accomplishment. It is more than doubtful whether the elaborate defence of medicine in The Art, with its graceful antithesis and oratorical force, did any good. Even a Greek, with all his love of argument, felt that actions speak louder than words, that cures, and not eloquent writing, really count.
+Rhetoric enabled a quack to palm himself off as a trained physician. It is only when we remember the disastrous association of rhetoric with the arts and sciences, and its failure to keep strictly to its own province, that we can rightly understand Plato’s antipathy to what is, after all, an attractive and useful accomplishment. It is more than doubtful whether the elaborate defence of medicine in The
+Art, with its graceful antithesis and oratorical force, did any good. Even a Greek, with all his love of argument, felt that actions speak louder than words, that cures, and not eloquent writing, really count.
 
 If we may judge from their writings in the Corpus, ἃ true Coan and a true Cnidian were wonderfully free from all the faults 1 have mentioned. There is neither quackery in their works, nor superstition, nor “philosophy,” nor yet rhetoric. They were devotees of positive science. They had separated
 
@@ -692,7 +763,8 @@ INTRODUCTORY ESSAYS
 
 the best of them—are to be found in the Hippocratic collection.
 
-The popularity of medicine as a literary subject was of doubtful value to it as a science. Rational medicine was struggling to assert itself, and found that the alliance of enthusiastic amateurs did more harm than good. I have already discussed the disastrous attempt of philosophy to embrace medical theory—disastrous because, instead of adapting philosophy to medicine, it tried to adapt medicine to philosophy. Another enemy in the guise of a friend was rhetoric. It happened that rational medicine was at its best just at the time when sophistry was moulding that beautiful but artificial style which exercised such a potent influence upon Greek prose. As far as we can see, the great physicians were unaffected by sophistry, but sophistry could not refrain from tampering with medicine.
+The popularity of medicine as a literary subject was of doubtful value to it as a science. Rational medicine was struggling to assert itself, and found that the alliance of enthusiastic amateurs did more harm than good. I have already discussed the disastrous attempt of philosophy to embrace medical theory—disastrous because, instead of adapting philosophy to medicine, it tried to adapt medicine to philosophy. Another enemy in the guise of a friend was rhetoric. It happened that rational medicine was at its best just at the time when sophistry was moulding that beautiful but artificial style which exercised such a potent influence upon
+Greek prose. As far as we can see, the great physicians were unaffected by sophistry, but sophistry could not refrain from tampering with medicine.
 The student must not be led by the extravagance of Ermerins, who postulates “sophists’”’ as the authors of a great part of the collection, into the opposite error of minimizing the sophistic ? character of certain treatises.
 
 Of the treatises that show this characteristic the chief are The Art, Breaths,? and Nature of Man (down to the end of Chapter VIII). The first defends the thesis that there zs an art of medicine; the second tries to prove that πνεῦμα is the cause of diseases ;
@@ -707,7 +779,8 @@ INTRODUCTORY ESSAYS
 
 while the third maintains the doctrine of four humours, against those who said that man was composed of a single substance.
 
-It is hard to believe that any one of these was written by a professional physician. It is not that the works contain doctrines which no practitioner could have held, although some of the doctrines put forward are rather strange. The main reason for supposing that they were written by laymen is that the centre of interest is not science but rhetorical argument. The Ari especially is so full of the tricks of style that we associate with Gorgias and his school that Gomperz is convinced that it was written by Protagoras himself.t Professor Taylor? points out that there are many Hippocratic works in which the main interest is philosophy.
+It is hard to believe that any one of these was written by a professional physician. It is not that the works contain doctrines which no practitioner could have held, although some of the doctrines put forward are rather strange. The main reason for supposing that they were written by laymen is that the centre of interest is not science but rhetorical argument. The Ari especially is so full of the tricks of style that we associate with Gorgias and his school that Gomperz is convinced that it was written by Protagoras himself.t Professor
+Taylor? points out that there are many Hippocratic works in which the main interest is philosophy.
 “The persons who play with them (7. 6. the words idéa and εἶδος) are the speculative philosophers, the Hegels and Schellings of their day, to whom medicine is not interesting for its own sake, or as a profession. by which they have to live, hut as a field in which they can give free scope for their love of Naturphilosophie and propound undemonstrable theories about the number and nature of the ultimate kinds of body, and support them by biological analogy.”
 
 The distinction between lay and professional being ill-defined, it is impossible in all cases to decide confidently whether the writer was a physician or a sophist; a man in fact might very well be both.
@@ -729,9 +802,11 @@ That works of no value to medicine should find their way into the Hippocratic co
 
 xliv
 
-ΨΙΠ LATER PHILOSOPHY AND MEDICINE
+ΨΙΠ
+LATER PHILOSOPHY AND MEDICINE
 
-Durine the fifth century B.c. philosophy made a determined effort to bring medicine within the sphere of its influence, and to impose upon it the method of ὑποθέσει. Typical of this effort are Nutriment (Vol. I.), and Breaths, which is included in the present volume.
+Durine the fifth century B.c. philosophy made a determined effort to bring medicine within the sphere of its influence, and to impose upon it the method of ὑποθέσει. Typical of this effort are
+Nutriment (Vol. I.), and Breaths, which is included in the present volume.
 
 This effort of philosophy was violently opposed by the chief adherents of the rational school of medicine, and we still have in Ancient Medicine a convincing statement of the position held by the empirics.
 
@@ -747,13 +822,15 @@ INTRODUCTORY ESSAYS
 
 outlook.t Ethics, conduct and morality were now its main interest, and in this sphere of thought philosophy had a better chance of success. Aristotle had laid the foundations of moral science, and had pointed out that the facts of this science are the experiences of our emotional life. Our speculations about these experiences are for the most part verifiable, and so the science stands on a sound foundation, Both the Stoics and Epicureans, while differing considerably both from Aristotle and from each other in their views about the swnmum bonum, were at one in that they considered conduct to be the main thing in human life.
 
-So we find that both schools tried to discover what the conduct of the ideal physician should be in the practice of his profession. Precepts is distinctly Epicurean, both in its epistemology? and general outlook; Decorum and Lan are Stoic, at least they must have been written by authors both well acquainted with Stoic modes of thought and favourably inclined towards them.
+So we find that both schools tried to discover what the conduct of the ideal physician should be in the practice of his profession. Precepts is distinctly
+Epicurean, both in its epistemology? and general outlook; Decorum and Lan are Stoic, at least they must have been written by authors both well acquainted with Stoic modes of thought and favourably inclined towards them.
 
 In thus insisting upon the moral side of a physician’s work these later philosophers—or perhaps it would be more accurate to call them adherents of the later philosophy—made no small contribution to medical etiquette. In Greece at any rate this etiquette did not aim mainly at promoting the
 
 1 T do not mean to say that the old mistake of the fifth century had disappeared —we have but to read the history of pneamatism to disproye that—but a new aspect of philosophy now became prominent
 
-2 The writer of Precepts seems eager to point out that the Epicurean theory of knowledge was very similar to the standpoint of empiric medicine.
+2 The writer of Precepts seems eager to point out that the
+Epicurean theory of knowledge was very similar to the standpoint of empiric medicine.
 
 xlvi
 
@@ -763,15 +840,21 @@ material interests of the profession, but at raising the morality of its practit
 
 Though we may smile at some of the trivialities in Precepts and Decorum, there is nevertheless much that is admirable. There are two sentences, one from each of these tracts, which have often seemed to me to sum up admirably the efforts of later philosophy to influence medicine. They are :—
 
-ἣν γὰρ παρῇ φιλανθρωπίη, πάρεστι καὶ φιλοτεχνίη.---- Precepts Ν]. ἰητρὸς γὰρ φιλόσοφος ἰσόθεος. --- Decorum V,
+ἣν γὰρ παρῇ φιλανθρωπίη, πάρεστι καὶ φιλοτεχνίη.----
+Precepts Ν].
+ἰητρὸς γὰρ φιλόσοφος ἰσόθεος. --- Decorum V,
 
 xl vii
 
 ΙΧ
 
-THE MANUSCRIPT TRADITION OF THE HIPPOCRATIC COLLECTION
+THE MANUSCRIPT TRADITION OF THE
+HIPPOCRATIC COLLECTION
 
-Wuen 1 first began seriously to study the Greek medical writings, some sixteen years ago, I had no idea that the history of the text could be of much importance or interest except to professional palaeographers. Even when I was writing the first volume of my translation for the Loeb Series I was somewhat sceptical of the real value to a translator of Hippocratic textual criticism, and it was only when I saw that the important, but strangely neglected, treatise Precepts could not be placed in its proper historical relationship, without a thorough examination of the transmission of the text, that I realized how necessary it is for even a translator to master the problem as far as our imperfect knowledge allows us. A little has been achieved by Gomperz, Wilamowitz and the Teubner editors, but outside their labours there is still an “uncharted region” on to which some light at least must be thrown.
+Wuen 1 first began seriously to study the Greek medical writings, some sixteen years ago, I had no idea that the history of the text could be of much importance or interest except to professional palaeographers. Even when I was writing the first volume of my translation for the Loeb Series I was somewhat sceptical of the real value to a translator of
+Hippocratic textual criticism, and it was only when
+I saw that the important, but strangely neglected, treatise Precepts could not be placed in its proper historical relationship, without a thorough examination of the transmission of the text, that I realized how necessary it is for even a translator to master the problem as far as our imperfect knowledge allows us. A little has been achieved by Gomperz,
+Wilamowitz and the Teubner editors, but outside their labours there is still an “uncharted region” on to which some light at least must be thrown.
 
 Possibly the most important factor to remember about the transmission of the Hippocratic text is that the treatises composing it are practical textbooks or scientific essays and not literary masterpieces. There were not the same reasons for keeping the text pure that were operative in the case of the
 
@@ -780,7 +863,8 @@ xlviii
 INTRODUCTORY ESSAYS
 
 great poets, orators, historians and_ philosophers.
-The medical school of Cos would not regard its miscellaneous library with the veneration with which the Academy and the Peripatetics regarded the writings of Plato and Aristotle; and the later custodians of the Hippocratic books, the librarians of Alexandria and of other centres of learning, were not as solicitous about them as they were about the text of, say, Homer. On the other hand, there was a succession of medical students and practitioners who needed copies of these books for practical purposes, and were quite content if they could be supplied with handbooks containing the information they required, even though these were textually inaccurate. To what lengths this textual corruption might go is well shown by some of the late Latin translations, for instance that in the library of Corpus Christi College, Cambridge. I have examined this manuscript personally, and the text is almost unrecognizable.
+The medical school of Cos would not regard its miscellaneous library with the veneration with which the Academy and the Peripatetics regarded the writings of Plato and Aristotle; and the later custodians of the Hippocratic books, the librarians of Alexandria and of other centres of learning, were not as solicitous about them as they were about the text of, say, Homer. On the other hand, there was a succession of medical students and practitioners who needed copies of these books for practical purposes, and were quite content if they could be supplied with handbooks containing the information they required, even though these were textually inaccurate. To what lengths this textual corruption might go is well shown by some of the late Latin translations, for instance that in the library of Corpus
+Christi College, Cambridge. I have examined this manuscript personally, and the text is almost unrecognizable.
 
 Of course many manuscripts continued to give a comparatively pure text. But at some time or other, probably before Galen,! the manuscripts resolved themselves into at least two classes, one of which differs from the other in the order of words, and in slight alterations (6. g. κάμνων or ἀσθενέων for νοσέων) Which make no essential difference to the general sense.
 
@@ -800,9 +884,11 @@ So at the present day there are roughly two classes. One class, in spite of many
 
 To the first class belong, in particular, A, 6, C’ and B.
 
-To the second class belong M, V, and the later Paris manuscripts.
+To the second class belong M, V, and the later
+Paris manuscripts.
 
-The classes, as one might have expected, are not rigidly divided. A sometimes agrees with M against V or with V against M. Moreover, sometimes the second class presents readings which are obviously more likely to be correct than those of the first. In not a few cases all the manuscripts agree in giving a reading which is most unlikely to be right.
+The classes, as one might have expected, are not rigidly divided. A sometimes agrees with M against
+V or with V against M. Moreover, sometimes the second class presents readings which are obviously more likely to be correct than those of the first. In not a few cases all the manuscripts agree in giving a reading which is most unlikely to be right.
 Nevertheless, the broad distinction between the two classes remains.
 
 In the older editions (Zwinger, Foes, Mack, etc.) there are recorded many variants from manuscripts now lost. As far as we can see these manuscripts belonged mostly to the second, or inferior, class,
@@ -815,9 +901,12 @@ This inferior class is divided into two main subclasses, represented respectivel
 ἰητρεῖον, περὶ ἀγμῶν κιτιλ. See Kiihlewein |. xv. and
 Littré I. 529. The other class tends to reproduce the order given by M, namely, ὅρκος, νόμος, περὶ τέχνης; περὶ ἀρχαίης ἰητρικῆς, παραγγελίαι, περὶ εὐσχημοσύνης, κιτιλ. See Kihlewein I. xix.
 
-How good a test of the tradition the order of the works may be is well shown by my experience of the manuscript Holkhamensis 282. The librarian of the Earl of Leicester, to whom the manuscript belongs, sent me a list of ‘thie works which it contains, and it was obvious that the order was for the first half of the manuscript that of V. When the manuscript was afterwards sent to Cambridge for my inspection, it occurred to me that, the order of the treatises being the same, the manuscript was probably allied AR V. So I chose some thirty test passages from V where that manuscript differs from A or M.. In every instance Holk. 282 had the same reading, even misspellings and the lacuna in Airs Waters Places III, (after ψυχρά). We are not perhaps justified in saying that Holk. 282 was copied from V, but the two must be very nearly allied.t
+How good a test of the tradition the order of the works may be is well shown by my experience of the manuscript Holkhamensis 282. The librarian of the Earl of Leicester, to whom the manuscript belongs, sent me a list of ‘thie works which it contains, and it was obvious that the order was for the first half of the manuscript that of V. When the manuscript was afterwards sent to Cambridge for my inspection, it occurred to me that, the order of the treatises being the same, the manuscript was probably allied AR V. So I chose some thirty test passages from V where that manuscript differs from
+A or M.. In every instance Holk. 282 had the same reading, even misspellings and the lacuna in
+Airs Waters Places III, (after ψυχρά). We are not perhaps justified in saying that Holk. 282 was copied from V, but the two must be very nearly allied.t
 
-1 T did not know of the existence of this manuscript when I wrote Vol. I., so perhaps some description of it may not be out of place, as "Baroccian 204 and Holkhanensis 282 are the only important manuscripts of Hippocrates in Great Britain.
+1 T did not know of the existence of this manuscript when
+I wrote Vol. I., so perhaps some description of it may not be out of place, as "Baroccian 204 and Holkhanensis 282 are the only important manuscripts of Hippocrates in Great Britain.
 It is written on European paper in a careful but rather difficult hand. Octavo and unfoliated. The date is approximately 1500 a.p., and it was probably written in Italy. Dr.
 F. C. Unger (Mnemosyne LL., Part I., 1923) does not think it
 
@@ -827,7 +916,8 @@ INTRODUCTORY ESSAYS
 
 Besides these authorities, which may be considered primary, we have also the surviving works of Erotian and Galen, which may be considered of secondary
 
-actually copied from V, and this is probably true of περὶ kapdins, the only part Dr. Unger has yet seen. In many places however the likeness between the two is almost startling. The manuscript contains (after a glossary) ἀφορι- Tuoi. προγνωστικόν. πρὸς Κνιδίας γνώμας. κατ᾽ ἰητρεῖον. περὶ ἀγμῶν. περὶ ἄρθρων. περὶ τῶν ἐν κεφαλῇ τρωμάτων. περὶ ἀέμων ὑδάτων τόπων. περὶ ἐπιδημιῶν. περὶ φύσιος ἀνθρώπου. περὶ φύσιος παιδίου: περὶ γονῆς. περὶ ἑπταμήνου. περὶ ὀκτα- μήνου. περὶ τόπων τῶν κατὰ ἄνθρωπον. περὶ ἰητροῦ. περὶ κρισίων. περὶ καρδίης. περὶ σαρκῶν. περὶ ἀδένων οὐλομελίης. περὶ ava-τομῆς. περὶ παρθενίων. περὶ ὀδοντοφυΐας. γυναικείων a and β. περὶ ἀφόρων. περὶ ἐγκατατομῆς παιδίου.
+actually copied from V, and this is probably true of περὶ kapdins, the only part Dr. Unger has yet seen. In many places however the likeness between the two is almost startling. The manuscript contains (after a glossary) ἀφορι-
+Tuoi. προγνωστικόν. πρὸς Κνιδίας γνώμας. κατ᾽ ἰητρεῖον. περὶ ἀγμῶν. περὶ ἄρθρων. περὶ τῶν ἐν κεφαλῇ τρωμάτων. περὶ ἀέμων ὑδάτων τόπων. περὶ ἐπιδημιῶν. περὶ φύσιος ἀνθρώπου. περὶ φύσιος παιδίου: περὶ γονῆς. περὶ ἑπταμήνου. περὶ ὀκτα- μήνου. περὶ τόπων τῶν κατὰ ἄνθρωπον. περὶ ἰητροῦ. περὶ κρισίων. περὶ καρδίης. περὶ σαρκῶν. περὶ ἀδένων οὐλομελίης. περὶ ava-τομῆς. περὶ παρθενίων. περὶ ὀδοντοφυΐας. γυναικείων a and β. περὶ ἀφόρων. περὶ ἐγκατατομῆς παιδίου.
 
 Baroccian 204 15 ἃ very legible fifteenth century manuscript.
 The order of the treatises it contains is that of the M class.
@@ -838,16 +928,19 @@ Baroccian 204 is 30°5 cm. by 22°5 em. ; the scribe wrote forty lines to the pa
 
 The value of Baroccian 204 to the textual critic may perhaps be estimated from the following statistics.
 
-I have compared the readings of A, V and M with those of Baroccian 204 from the end of Prognostic (beginning at τὴν χολήν) to the beginning of Regimen in Acute Diseases (ending at καὶ τοῖσιν ὑγιαίνουσιν in Chapter IX).
+I have compared the readings of A, V and M with those of
+Baroccian 204 from the end of Prognostic (beginning at τὴν χολήν) to the beginning of Regimen in Acute Diseases (ending at καὶ τοῖσιν ὑγιαίνουσιν in Chapter IX).
 
-The title of Regimen in Acute Diseases agrees with that of M, except for the position of the author’s name, which is not first, as in M, but after ὀξέων. It runs: περὶ διαίτης ὀξέων Ἱπποκράτους" οἱ δὲ περὶ πτισάνης" of δὲ πρὸς Tas κνιδίας γνώμας.
+The title of Regimen in Acute Diseases agrees with that of
+M, except for the position of the author’s name, which is not first, as in M, but after ὀξέων. It runs: περὶ διαίτης ὀξέων Ἱπποκράτους" οἱ δὲ περὶ πτισάνης" of δὲ πρὸς Tas κνιδίας γνώμας.
 A’s title is Ἱπποκράτους περὶ πτισάνης : V’s Ἱπποκράτους πρὸς τὰς κνιδίας γνώμας ἢ περὶ πτισάνης.
 
 lii
 
 INTRODUCTORY ESSAYS
 
-value. With regard to these 1 have little to add to what has been put so well by I. Ilberg in the second chapter of the introduction to the Teubner edition (de memoria secundaria). I would remark however that :—
+value. With regard to these 1 have little to add to what has been put so well by I. Ilberg in the second chapter of the introduction to the Teubner edition
+(de memoria secundaria). I would remark however that :—
 
 (1) Galen’s comments sometimes seem to imply that the differences between the A group and the MV group existed in his day ;
 
@@ -873,13 +966,15 @@ In one place only is it peculiar. At the end of Prognostic it has τῶ μὴ ο
 
 There seems to be a great similarity between Baroccian 204 and Paris 2254 in the passage indicated above.
 
-My heartiest thanks are due to the Earl of Leicester and to Mr. C. W. James, his librarian; to the officials of the Cambridge University Library; and to Dr. Minns for his kind help in dating Holkhamensis 282 for me.
+My heartiest thanks are due to the Earl of Leicester and to Mr. C. W. James, his librarian; to the officials of the
+Cambridge University Library; and to Dr. Minns for his kind help in dating Holkhamensis 282 for me.
 
 11]
 
 INTRODUCTORY ESSAYS
 
-The results to which I have come are :— (1) The readings of the A, 6, C’ class are ceterts
+The results to which I have come are :—
+(1) The readings of the A, 6, C’ class are ceterts
 
 paribus to be preferred to those of the MV class.
 
@@ -893,7 +988,8 @@ dialect actually written by the authors. They probably did notall write exactly 
 
 When I translated Precepts in Vol. I. I was forced
 
-to rely upon the collations which Cobet and (I believe) Daremberg made for Ermerins and Littré. I have now an excellent photograph of M, the only firstclass manuscript containing Precepts. The strange words and constructions I have noticed on pages 308 and 309 of Vol. I. are in general confirmed. I must, however, note one or two points.
+to rely upon the collations which Cobet and (I believe)
+Daremberg made for Ermerins and Littré. I have now an excellent photograph of M, the only firstclass manuscript containing Precepts. The strange words and constructions I have noticed on pages 308 and 309 of Vol. I. are in general confirmed. I must, however, note one or two points.
 
 liv
 
@@ -903,7 +999,9 @@ for the monstrosity ἱστοριευμένην of the vulgate.
 
 2) In Chapter IX M reads μέγα ἂν τεκμήριον
 
-φανείη μέγα ξὺν τῇ οὐσίῃ τῆς τέχνης. This seems to suggest that the clause was copied from Chapter V of the treatise περὶ τέχνης in the form μέγα τεκμήριον τῇ οὐσίῃ, Which in some MS. or MSS. appeared as τεκμήριον μέγα.
+φανείη μέγα ξὺν τῇ οὐσίῃ τῆς τέχνης. This seems to suggest that the clause was copied from
+Chapter V of the treatise περὶ τέχνης in the form μέγα τεκμήριον τῇ οὐσίῃ, Which in some
+MS. or MSS. appeared as τεκμήριον μέγα.
 
 INTRODUCTORY ESSAYS
 
@@ -916,7 +1014,8 @@ Apparently, then, the scribe of M had ἣν before him, and changed it to εἰ 
 
 (4) In the other places, so far as I can see, M
 
-agrees with the vulgate, having ἢν δὲ καιρὸς εἴη in Chapter VI, and μὴ εἴη ἐπαύρασθαι in Chapter II. It is suspicious however that in both cases the optative is that of the verb εἰμ, I suggest that the author wrote in both cases 7, that a later scribe “ionized” to ἔῃ; and a later one still read this as εἴη. But in two other places (see section 7) M has ἢν with optative.
+agrees with the vulgate, having ἢν δὲ καιρὸς εἴη in Chapter VI, and μὴ εἴη ἐπαύρασθαι in
+Chapter II. It is suspicious however that in both cases the optative is that of the verb εἰμ, I suggest that the author wrote in both cases 7, that a later scribe “ionized” to ἔῃ; and a later one still read this as εἴη. But in two other places (see section 7) M has ἢν with optative.
 
 (5) On the whole, however, my view is confirmed
 
@@ -950,7 +1049,8 @@ p. 316, 1. 0. ὑποθήσηι, not ὑποθήσεις.
 
 1. 9. ἣν ὀξὺ for ἐν ὀξεῖ.
 
-At the beginning of Chapter V the manuscript shows many smudges and signs of disturbance. προκρίνοντες occurs again after κολάσιοςς The reading a little later (p. 318 top) i is ἠδελφισμέν ως (corrected to ἠδελῴφισμένος) intpevor πίστει ἢ ἀτεραμνίηι.
+At the beginning of Chapter V the manuscript shows many smudges and signs of disturbance. προκρίνοντες occurs again after κολάσιοςς The reading a little later (p. 318 top) i is ἠδελφισμέν ως
+(corrected to ἠδελῴφισμένος) intpevor πίστει ἢ ἀτεραμνίηι.
 
 Ρ. 322, Chapter VIII. παρὰ (not περὶ) ση- pasins. A little later on, οὐδ᾽ ἥν τις. .. κελεύοι.
 
@@ -1346,7 +1446,8 @@ in Health. 25. Anatomy.
 16. Affections. 34. Wounds in the Head.
 17. Internal Affections. 35. Prognosis of Years.}
 
-1 Littré remarks (I. p. 520): ‘‘Ceci est un fragment, mis hors de sa place, du traité des Airs, des Eaux et des Liewx, et un indice de la maniére dont il arrivait aux copistes de déranger Vordre d’un livre et de faire de nouveaux traités.”
+1 Littré remarks (I. p. 520): ‘‘Ceci est un fragment, mis hors de sa place, du traité des Airs, des Eaux et des Liewx, et un indice de la maniére dont il arrivait aux copistes de déranger
+Vordre d’un livre et de faire de nouveaux traités.”
 
 Ix
 
@@ -1494,7 +1595,8 @@ INTRODUCTORY ESSAYS
 
 57. Mind (περὶ γνώμης t.e. ἀνατομῆ5).
 
-This list is practically the same as that of the index in Vaticanus 276.
+This list is practically the same as that of the index in
+Vaticanus 276.
 
 Paris 2142 (H)
 
@@ -1599,7 +1701,8 @@ Holkhamensis 282
 
 13. Seven Months’ Child. 26. Lacision of the Foetus.
 
-This list down to Hight Months’ Child agrees with V. After this point it does not. lxiii VOL, II
+This list down to Hight Months’ Child agrees with V. After this point it does not. lxiii
+VOL, II
 
 τῷ οὐ τ δ. συν ὧν τ κα
 
@@ -1655,7 +1758,8 @@ Polybi.
 
 . De insomniis. .
 
-. De alimento quem esse Hippocratis negat Galenus.
+. De alimento quem esse
+Hippocratis negat Galenus.
 
 . De usu humidorum.
 
@@ -1862,7 +1966,10 @@ corporum — resectione, hibr. 1.
 hoc est, De morbis populari-
 
 ter grassantibus, libr. VII.
-Quorum Primus, Tertius ad Sextus, post Galeni Commentarios, Annotationibus sunt illustrati.
+Quorum Primus, Tertius
+ad Sextus, post Galeni
+Commentarios, Annota-
+tionibus sunt illustrati.
 Secundus verd ante annos
 
 triginta cum Commentariis editus, denuo ab authore est recognitus.
@@ -1905,10 +2012,13 @@ Tus work has never been attributed to any author except Hippocrates, but we must
 
 Its subject is the prognosis of acute diseases in general, which Hippocrates made his special province. I have dealt with prognosis already, and it only remains to say a few words about the manuscripts and editions.
 
-The chief authorities for the construction of the text are M, V, and a tenth-century manuscript 4 called “446 supplément’’ by Littré and C’ by Kiihlewein. Hollkhamensis 282, which I have examined, is here practically identical with V, and has not helped towards the construction of the text.
+The chief authorities for the construction of the text are M, V, and a tenth-century manuscript 4 called “446 supplément’’ by Littré and C’ by
+Kiihlewein. Hollkhamensis 282, which I have examined, is here practically identical with V, and has not helped towards the construction of the text.
 There is an invaluable commentary by Galen.
 
-C’ is carelessly written, being full of misspellings which often appear due to writing from dictation.2 On the other hand, there are omissions which prove conclusively that a scribe’s eye passed from one word to another, omitting all the intervening syllables.3 The obvious conclusion to draw is that both tran-
+C’ is carelessly written, being full of misspellings which often appear due to writing from dictation.2
+On the other hand, there are omissions which prove conclusively that a scribe’s eye passed from one word to another, omitting all the intervening syllables.3
+The obvious conclusion to draw is that both tran-
 
 1 It contains Prognostic, part of Aphorisms, Epistle to Ptolemy, and several works of Galen. See Littré 11. 103.
 
@@ -1920,8 +2030,12 @@ INTRODUCTION
 
 scription and dictation played their part in the carly transmission of the text.
 
-The text of C’ differs considerably from that of M and V. These very often agree when C’ presents either a completely different version or else a different order of words. The remarkable point about the variations is that they rarely affect the sense to any appreciable degree. For instance, in Chapter I C’ has τῶν τοιουτέων νοσιμάτων (sic), while M V have τῶν παθέων τῶν τοιουτέων. Similar variations are very common, and point to a time when the text was copied with close attention to the sense and with little care for verbal fidelity. One would be tempted to postulate two editions of the work were the variations of greater intrinsic importance.
-They are, however, in no sense corrections, and it is hard to imagine that the author would have taken the trouble to make such trivial alterations intentionally. It is more probable that between the writer's date and that of Galen there was a period when copies of Hippocrates were made without attention to verbal accuracy. From one of these are descended M and V, from another is descended C’. This lack of respect for the actual words of Hippocrates provided that the general sense is unaffected may perhaps be connected with assimilation of the dialect of all the Hippocratic collection to an Ionic model.
+The text of C’ differs considerably from that of
+M and V. These very often agree when C’ presents either a completely different version or else a different order of words. The remarkable point about the variations is that they rarely affect the sense to any appreciable degree. For instance, in
+Chapter I C’ has τῶν τοιουτέων νοσιμάτων (sic), while
+M V have τῶν παθέων τῶν τοιουτέων. Similar variations are very common, and point to a time when the text was copied with close attention to the sense and with little care for verbal fidelity. One would be tempted to postulate two editions of the work were the variations of greater intrinsic importance.
+They are, however, in no sense corrections, and it is hard to imagine that the author would have taken the trouble to make such trivial alterations intentionally. It is more probable that between the writer's date and that of Galen there was a period when copies of Hippocrates were made without attention to verbal accuracy. From one of these are descended
+M and V, from another is descended C’. This lack of respect for the actual words of Hippocrates provided that the general sense is unaffected may perhaps be connected with assimilation of the dialect of all the Hippocratic collection to an Ionic model.
 An age which did not scruple to alter words would probably not scruple to alter their form.
 
 It is not easy to decide whether C’ or M V represents the more ancient tradition. A few variations, however, are distinctly in favour of C’, and I have adopted this manuscript as my primary authority in constructing the text.
@@ -1932,7 +2046,9 @@ INTRODUCTION
 
 There are, besides C’, twenty-one Paris manuscripts containing Prognostic.
 
-The early editions and translations, the first two translations being into Latin from the Arabic, are very numerous. The dates show that from 1500 to about 1650 this work was used by doctors throughout Europe as a practical text-book. The first English translation was written by Peter Low (London, 1597), and was followed by that of Francis Clifton (London, 1734), of John Moffat (London, 1788), and of Francis Adams (London, 1849). Littré’s edition and translation in the second volume are among his best work, and the text of Kiihlewein is a great improvement on all his predecessors’. I have adopted his principles of spelling while constructing an independent text.
+The early editions and translations, the first two translations being into Latin from the Arabic, are very numerous. The dates show that from 1500 to about 1650 this work was used by doctors throughout
+Europe as a practical text-book. The first English translation was written by Peter Low (London, 1597), and was followed by that of Francis Clifton
+(London, 1734), of John Moffat (London, 1788), and of Francis Adams (London, 1849). Littré’s edition and translation in the second volume are among his best work, and the text of Kiihlewein is a great improvement on all his predecessors’. I have adopted his principles of spelling while constructing an independent text.
 
 1 Galen’s commentary is often added, as are also notes by more modern editors.
 
@@ -1983,7 +2099,8 @@ And if anything of the kind be confessed, you must consider the danger to be les
 
 1 The clause omitted by Kiihlewein, ‘‘and at the same time whether there is anything divine in the diseases,” is found inall MSS. It is contrary to Hippocratic doctrine, and to suppose that τὸ θεῖον means λοιμός has no Hippocratic authority, nor would a reference to plague be in place here.
 
-2.7.6. very dark. Similarly μέλανα οὖρα is dark urine, of the colour of port wine, as I ought to have remarked in Vol. I. when translating Zpidemics. So frequently.
+2.7.6. very dark. Similarly μέλανα οὖρα is dark urine, of the colour of port wine, as I ought to have remarked in
+Vol. I. when translating Zpidemics. So frequently.
 
 9
 
@@ -2130,7 +2247,8 @@ VII. Ὑ ποχόνδριον δὲ ἄριστον μὲν ἀνώδυνόν τ
 
 2 ἐόν Wilamowitz from ἐόντι of C’. Omitted by MV.
 
-8 After ὀλιγοχρόνιον the MSS. read ἔσεσθαι, which W lamowitz deletes.
+8 After ὀλιγοχρόνιον the MSS. read ἔσεσθαι, which
+W lamowitz deletes.
 
 16
 
@@ -2142,7 +2260,8 @@ A swelling in the hypochondrium that is hard and painful is the worst, if it ext
 
 Swellings that are soft and painless, yielding to the finger, cause the crises to be later,? and are less dangerous than those just described. But if the
 
-1 The sentence implies that the swelling is more dangerous on the right ; probably the first reference to appendicitis in Greek literature.
+1 The sentence implies that the swelling is more dangerous on the right ; probably the first reference to appendicitis in
+Greek literature.
 
 2 Or, ‘‘to be more protracted.”
 
@@ -2171,7 +2290,8 @@ PROGNOSTIC, νιι.--νπι.
 
 fever continue longer than sixty days, and the swell ing does not subside, it is a sign that there will be suppuration, and a swelling in any other part of the cavity will have the same history. Now swellings that are painful, hard, and big, indicate a danger of death in the near future; such as are soft and painless, yielding to the pressure of the finger, are of a more chronic character.
 
-Abscessions are less frequently the result of swellings in the belly than of swellings in the hypochondria; least likely to turn to suppuration are swellings below the navel, but expect hemorrhage, most probably from the upper parts. But whenever the swellings in these regions are protracted one must suspect suppurations. Collections of pus there ought to be judged of thus. Such of them as turn outwards are most favourable when they are small, and bend as far as possible outwards, and come to a point; the worst are those which are large and broad, sloping least to a point. Such as break inwards are most favourable when they are not communicated at all to the outside, but do not project and are painless, while all the outside appears ot one uniform colour. The pus is most favourable that is white and smooth, uniform and least evil-smelling, Pus of the opposite character is the worst.
+Abscessions are less frequently the result of swellings in the belly than of swellings in the hypochondria; least likely to turn to suppuration are swellings below the navel, but expect hemorrhage, most probably from the upper parts. But whenever the swellings in these regions are protracted one must suspect suppurations. Collections of pus there ought to be judged of thus. Such of them as turn outwards are most favourable when they are small, and bend as far as possible outwards, and come to a point; the worst are those which are large and broad, sloping least to a point. Such as break inwards are most favourable when they are not communicated at all to the outside, but do not project and are painless, while all the outside appears ot one uniform colour. The pus is most favourable that is white and smooth, uniform and least evil-smelling,
+Pus of the opposite character is the worst.
 
 VIII. Dropsies that result from acute diseases are all unfavourable, for they do not get rid of the fever and they are very painful and fatal. Most of them begin at the flanks and loins, though some begin also at the liver. Now whenever they begin in the flanks and loins the feet swell, and chronic diar-
 
@@ -2248,7 +2368,8 @@ XI. Stools are best when soft and consistent, passed at the time usual in health
 
 παντὶ νοσήματι λαπαρήν τε εἶναι τὴν κοιλίην 20 καὶ showin. ὑδαρὲς δὲ κάρτα ἢ λευκὸν ἢ χλωρὸν } ἰσχυρῶς ἢ ἀφρῶδες διαχωρεῖν, πονηρὰ ταῦτα πάντα. πονηρὸν δὲ καὶ σμικρόν τε ἐὸν καὶ γλίσχρον καὶ λευκὸν καὶ ὑπόχλωρον καὶ λεῖον. τούτων δὲ θανατωδέστερα ἂν εἴη τὰ μέλανα ἢ πελιδνὰ ἢ λιπαρὰ ἢ ἰώδεα καὶ κάκο- dua. τὰ δὲ ποικίλα χρονιώτερα μὲν τούτων, ὀλέθρια δὲ οὐδὲν ἧσσον" ἔστιν δὲ ταῦτα Evopa-τώδεα 5 καὶ χολώδεα καὶ πρασοειδέα καὶ μέλανα, ποτὲ ev ὁμοῦ διεξερχόμενα, ποτὲ δὲ καὶ κατὰ 80 μέρος.
 
-Φῦσαν δὲ ἄνευ ψόφου καὶ πραδήσιος διεξιέναι ἄριστον: κρέσσον δὲ καὶ σὺν ψόφῳ διεξελθεῖν ἢ αὐτοῦ ἐναπειλῆφθαι καὶ συνειλεῖσθαι: καίτοι καὶ οὕτω διεξελθοῦσα σημαίνει πονεῖν τι τὸν ἄνθρω- πον ἢ παραφρονεῖν, ἢν μὴ ἑκὼν οὕτω ποιῆται ὁ ἄνθρωπος τὴν ἄφεσιν τῆς φύσης. τοὺς δὲ ἐκ TOV ὑποχονδρίων. πόνους τε καὶ τὰ κυρτώματα, ἢν ἡ νεαρά τε καὶ μὴ σὺν φλεγμονῇ, λύει βορβο- ρυγμὸς ἐγγενόμενος ἐν τῷ ὑποχονδρίῳ καὶ μά-
+Φῦσαν δὲ ἄνευ ψόφου καὶ πραδήσιος διεξιέναι ἄριστον: κρέσσον δὲ καὶ σὺν ψόφῳ διεξελθεῖν ἢ αὐτοῦ ἐναπειλῆφθαι καὶ συνειλεῖσθαι: καίτοι καὶ οὕτω διεξελθοῦσα σημαίνει πονεῖν τι τὸν ἄνθρω- πον ἢ παραφρονεῖν, ἢν μὴ ἑκὼν οὕτω ποιῆται ὁ ἄνθρωπος τὴν ἄφεσιν τῆς φύσης. τοὺς δὲ ἐκ
+TOV ὑποχονδρίων. πόνους τε καὶ τὰ κυρτώματα, ἢν ἡ νεαρά τε καὶ μὴ σὺν φλεγμονῇ, λύει βορβο- ρυγμὸς ἐγγενόμενος ἐν τῷ ὑποχονδρίῳ καὶ μά-
 
 40 λιστα μὲν διεξιὼν ὃ σὺν κόπρῳ τε καὶ οὔρῳ" εἰ δὲ μή, καὶ αὐτὸς διαπεραιωθείς: ὠφελεῖ δὲ καὶ 42 ὑποκαταβὰς ἐς τὰ κάτω χωρία.
 
@@ -2380,7 +2501,8 @@ XVI. Consider that the beginning of the empyema dates from the day on which the 
 
 2 After ἐμπυήματος the MSS. have ἔσεσθαι. It is deleted oy Wilamowitz. Perhaps γενέσθαι should be read.
 
-3 Possibly ἂν has here fallen out before ἀντί. In the Hippocratic collection, however, the optative is not seldom found with the sense of optative with ἄν. ἡ is an emendation of Wilamowitz; C’ has ἐὰν and MV have ei.
+3 Possibly ἂν has here fallen out before ἀντί. In the
+Hippocratic collection, however, the optative is not seldom found with the sense of optative with ἄν. ἡ is an emendation of Wilamowitz; C’ has ἐὰν and MV have ei.
 
 33
 
@@ -2411,7 +2533,8 @@ XV II. Τοὺς δὲ σύμπαντας ἐμπύους γινώσκειν χ�
 PROGNOSTIC, xvi.—xvu.
 
 part in which he had been aching. These symptoms occur at the beginning of empyema. Expect then that the gathering will break after the intervals mentioned above from the date of the beginning.
-Should the empyema be one-sided only, turn the patient in this case, and inquire whether he has a pain in the side. And if one side be somewhat hotter than the other, ask the patient, while he is lying on the sound side, if he feels a weight hanging from the upper part. Should this be so, the empyema is one-sided, on whichever side the weight occurs.1 XVII. All sufferers from empyema may be distinguished by the following symptoms. In the first place the fever never stops, being slight during the day but more severe at night; copious sweats occur; the patient has a desire to cough, without bringing up any sputum worth speaking of; the eyes become sunken; the cheeks are flushed; the finger-nails are bent and the fingers grow hot, especially at the tips; the feet swell up; blisters rise about the body, and the appetite fails.
+Should the empyema be one-sided only, turn the patient in this case, and inquire whether he has a pain in the side. And if one side be somewhat hotter than the other, ask the patient, while he is lying on the sound side, if he feels a weight hanging from the upper part. Should this be so, the empyema is one-sided, on whichever side the weight occurs.1
+XVII. All sufferers from empyema may be distinguished by the following symptoms. In the first place the fever never stops, being slight during the day but more severe at night; copious sweats occur; the patient has a desire to cough, without bringing up any sputum worth speaking of; the eyes become sunken; the cheeks are flushed; the finger-nails are bent and the fingers grow hot, especially at the tips; the feet swell up; blisters rise about the body, and the appetite fails.
 Prolonged empyema has these symptoms, which may be implicitly relied on; when recent it is indicated by the same signs, should there appear those
 
 1 I have done my best to make sense out of this very obscure passage. Why should the physician make these experiments, if he know sthat the empyema is on one side, and knows also which is ‘‘the sound side”? Was it to confirm his suspicions? Was it to persuade the patient that he had empyema, and so get his consent to an operation, should one prove necessary? I have long suspected that the text is very mutilated, and that several sentences have dropped out. If the text could be restored, we should probably see that the writer considered not one case only, but two or three.
@@ -2420,14 +2543,16 @@ Prolonged empyema has these symptoms, which may be implicitly relied on; when re
 
 ΠΡΟΓΝΩΣΤΙΚΟΝ
 
-ἐπισημαίνεται, τοιούτων ἤν τι ἐπιφαίνηται, οἷα καὶ τοῖσιν ἐξ ἀρχῆς γινομένοισιν, ἅμα δὲ καὶ ἤν τι δυσπνούστερος ἢ ὁ ἄνθρωπος. τὰ δὲ ταχύ- τερόν τε καὶ βραδύτερον ῥηγνύμενα, γινώσκειν 20 χρὴ τοῖσδε τοῖς σημείοισι" ἢν μὲν ὁ πόνος ἐν ἀρχῆσι γίνηται καὶ ἡ δύσπνοια καὶ ἡ βὴξ καὶ ὁ πτυελισμὸς διατελῇ - ἔχων, € ες τὰς εἴκοσι ἡμέρας προσδέχεσθαι τὴν ῥῆξιν ἢ καὶ ἔτι πρόσθεν" ἢν δὲ ἡσυχέστερος ὁ πόνος ἢ καὶ τὰ ἄλλα πάντα κατὰ λόγον, τούτοισι προσδέχεσθαι τὴν ῥῆξιν ὕστερον" προγενέσθαι δὲ ἀνάγκη καὶ πόνον καὶ δύσπνοιαν καὶ πτυελισμὸν πρὸ τῆς τοῦ πύου ῥήξιος. ΠΕεριγίνοι ται δὲ τούτων μάλιστα οὺς ἂν ἀφῇ ὁ 30 TUPETOS αὐθημερὸν μετὰ τὴν ῥῆξιν καὶ σιτίων ταχέως ἐπιθυμέωσιν καὶ δίψης ἀπηλλαγμένοι ἔωσιν καὶ ἡ γαστὴρ σμικρά τε καὶ συνεστηκότα διαχωρῇ καὶ τὸ πῦον λευκόν τε καὶ λεῖον καὶ ὁμόχροον ἐκχωρῇ καὶ φλέγματος ἀπηλλαγμένον καὶ ἄνευ πόνου τε καὶ Bnxes ἀνακαθαίρηται." ey μὲν οὕτω. καὶ τάχιστα ἀπαλλάσσουσιν" δὲ μή, οἷσιν ἂν , ἐγγυτάτω τούτων γίνηται.
+ἐπισημαίνεται, τοιούτων ἤν τι ἐπιφαίνηται, οἷα καὶ τοῖσιν ἐξ ἀρχῆς γινομένοισιν, ἅμα δὲ καὶ ἤν τι δυσπνούστερος ἢ ὁ ἄνθρωπος. τὰ δὲ ταχύ- τερόν τε καὶ βραδύτερον ῥηγνύμενα, γινώσκειν 20 χρὴ τοῖσδε τοῖς σημείοισι" ἢν μὲν ὁ πόνος ἐν ἀρχῆσι γίνηται καὶ ἡ δύσπνοια καὶ ἡ βὴξ καὶ ὁ πτυελισμὸς διατελῇ - ἔχων, € ες τὰς εἴκοσι ἡμέρας προσδέχεσθαι τὴν ῥῆξιν ἢ καὶ ἔτι πρόσθεν" ἢν δὲ ἡσυχέστερος ὁ πόνος ἢ καὶ τὰ ἄλλα πάντα κατὰ λόγον, τούτοισι προσδέχεσθαι τὴν ῥῆξιν ὕστερον" προγενέσθαι δὲ ἀνάγκη καὶ πόνον καὶ δύσπνοιαν καὶ πτυελισμὸν πρὸ τῆς τοῦ πύου ῥήξιος. ΠΕεριγίνοι ται δὲ τούτων μάλιστα οὺς ἂν ἀφῇ ὁ
+30 TUPETOS αὐθημερὸν μετὰ τὴν ῥῆξιν καὶ σιτίων ταχέως ἐπιθυμέωσιν καὶ δίψης ἀπηλλαγμένοι ἔωσιν καὶ ἡ γαστὴρ σμικρά τε καὶ συνεστηκότα διαχωρῇ καὶ τὸ πῦον λευκόν τε καὶ λεῖον καὶ ὁμόχροον ἐκχωρῇ καὶ φλέγματος ἀπηλλαγμένον καὶ ἄνευ πόνου τε καὶ Bnxes ἀνακαθαίρηται." ey μὲν οὕτω. καὶ τάχιστα ἀπαλλάσσουσιν" δὲ μή, οἷσιν ἂν , ἐγγυτάτω τούτων γίνηται.
 Be ΣΙΝ δὲ οὺς ἂν ὁ πυρετὸς αὐθημερὸν μὴ ἀφῇ, ἀλλὰ δοκέων ἀφιέναι αὖθις φαίνηται ἀνα- 40 θερμαινόμενος, καὶ δίψαν μὲν ἔχωσι, σιτίων δὲ μὴ ἐπιθυμέωσιν καὶ ἡ κοιλίη ὑγρὴ ἢ καὶ τὸ πῦον χλωρὸν. καὶ πελιδνὸν ἢ "ἢ φλεγματῶδες καὶ ἀφρῶδες" οἷσι ταῦτα πάντα γίνεται, ἀπόλλυνται" ὁκόσοισι δὲ τούτων τὰ μὲν γίνεται, τὰ δὲ "μή, οἱ μὲν αὐτῶν ἀπόλλυνται, οἱ δὲ ἐν πολλῷ χρόνῳ περιγίνονται. ἀλλ᾽ ἐκ πάντων τῶν τεκμηρίων τῶν ἐόντων ἐν τού- 47 τοισι τεκμαίρεσθαι 3 καὶ τοῖσιν ἄλλοισιν ἅπασιν.
 
 46
 
 PROGNOSTIC, xvu.
 
-symptoms which occur at the beginning, if at the same time there be some difficulty of a eee Whether the gathering will break earlier τ later may be determined by the following signs. wf the pain take place at the ‘beginning δ; and if the difficulty of breathing, the coughing and the expectoration be continued, Ἰ expect the breaking by the twentieth day or even Ἐς If, however, che pain be milder, and all the signs be ‘proportionately mild, expect the breaking later: Before the gathering breaks there must occur pain, difficulty oF breathing and expectoration.
+symptoms which occur at the beginning, if at the same time there be some difficulty of a eee
+Whether the gathering will break earlier τ later may be determined by the following signs. wf the pain take place at the ‘beginning δ; and if the difficulty of breathing, the coughing and the expectoration be continued, Ἰ expect the breaking by the twentieth day or even Ἐς If, however, che pain be milder, and all the signs be ‘proportionately mild, expect the breaking later: Before the gathering breaks there must occur pain, difficulty oF breathing and expectoration.
 
 Those chiefly recover who lose the fever on the same day after the gathering breaks, quickly recover their appetite, and are rid of thirst; when the bowels pass small, solid motions, and the pus evacuated is white, smooth, uniform in colour, rid of phlegm and brought up without pain and coughing.
 These make the best and quickest recovery; the nearer the approximation to their symptoms the better. Those die who are not left on the same day by the fever, which seems to leave them and then appears again with renewal of heat; who are thirsty but have no appetite; whose bowels are loose, and who evacuate pus that is yellow and livid or full of phlegm and froth. Those who show all these symptoms die; those who show some only either die or recover after a long illness. In these cases, as in all others, it is from the sum-total of the symptoms that an appreciation of the illness should be made.
@@ -2494,7 +2619,8 @@ Hardness and pain in the bladder are always serious, and whenever attended with 
 
 2 Kither through constipation, or by the use of purgatives.
 
-and they are omitted in the Paris MS. 2269. They are deleted by Ermerins, Reinhold and Kiihlewein. See also Littré’s long note on the passage.
+and they are omitted in the Paris MS. 2269. They are deleted by Ermerins, Reinhold and Kiihlewein. See also
+Littré’s long note on the passage.
 
 2 After νοσήματος the MSS. have ὡς, which I delete as a repetition of the last syllable of νοσήματος.
 
@@ -2536,13 +2662,15 @@ The whole question, however, is involved in uncertainty, as
 critical days are not discussed elsewhere, except incidentally
 in /pidemics. See Vol, I., General Introduction, p. liv.
 
-3 Κατάστασις is here practically equivalent to φύσις. See Vol. I. p. 141 (note).
+3 Κατάστασις is here practically equivalent to φύσις. See
+Vol. I. p. 141 (note).
 
 43
 
 IIPOTNQETIKON
 
-εὐπετέστερα γινώσκεσθαι" μέγιστα γὰρ τὰ διαφέ-. ροντα αὐτῶν ἐστιν ἀπ᾽ ἀρχῆς" οἱ μὲν γὰρ περιεσό- μενοι εὔπνοοί τε καὶ ἀνώδυνοί εἰσιν καὶ κοιμῶνται τὰς νύκτας τά τε ἄλλα σημεῖα ἔχουσιν ἀσφαλέσ- Tata’ οἱ δὲ ἀπολλύμενοι 1 δύσπνοοι γίνονται, ἀγρυπνέοντες, ἀλλοφάσσοντες τά τε ἄλλα σημεῖα ἔχοντες κάκιστα. ὡς οὖν τούτων προγινωσκο- μένων συμβάλλεσθαι χρὴ κατά τε τὸν χρόνον καὶ κατὰ τὴν πρόσθεσιν ἑ ἑκάστην ἐπὶ τὴν. κρίσιν 10 ἰόντων τῶν νοσημάτων. κατὰ δὲ τὸν αὐτὸν τρό- πον καὶ thot γυναιξὶν αἱ κρίσιες ἐκ τῶν τόκων 42 γίνονται.
+εὐπετέστερα γινώσκεσθαι" μέγιστα γὰρ τὰ διαφέ-. ροντα αὐτῶν ἐστιν ἀπ᾽ ἀρχῆς" οἱ μὲν γὰρ περιεσό- μενοι εὔπνοοί τε καὶ ἀνώδυνοί εἰσιν καὶ κοιμῶνται τὰς νύκτας τά τε ἄλλα σημεῖα ἔχουσιν ἀσφαλέσ-
+Tata’ οἱ δὲ ἀπολλύμενοι 1 δύσπνοοι γίνονται, ἀγρυπνέοντες, ἀλλοφάσσοντες τά τε ἄλλα σημεῖα ἔχοντες κάκιστα. ὡς οὖν τούτων προγινωσκο- μένων συμβάλλεσθαι χρὴ κατά τε τὸν χρόνον καὶ κατὰ τὴν πρόσθεσιν ἑ ἑκάστην ἐπὶ τὴν. κρίσιν 10 ἰόντων τῶν νοσημάτων. κατὰ δὲ τὸν αὐτὸν τρό- πον καὶ thot γυναιξὶν αἱ κρίσιες ἐκ τῶν τόκων 42 γίνονται.
 
 ΧΧΙ. Κεφαλῆς δὲ ὀδύναι ἰσχυραί τε καὶ συνεχέες σὺν πυρετῷ, εἰ μέν τι τῶν θανατωδέων σημείων προσγίνοιτο, ὀλέθριον κάρτα: εἰ δὲ ἄτερ σημείων τοιούτων ἡ ὀδύνη ὑπερβάλλοι εἴκοσιν ἡμέρας ὅ τε πυρετὸς ἔχοι, ὑποσκέπτεσθαι χρὴ αἵματος ῥῆξιν διὰ ῥινῶν ἢ ἄλλην ἀπόστασιν ἐς τὰ κάτω χωρία. ἔστ᾽ ἂν δὲ ἡ ὀδύνη ἢ Hedin, προσδέχεσθαι χρὴ αἵματος ῥῆξιν διὰ ῥινῶν 5 ἢ ἐκπύησιν, ἄλλως TE Kal ἣν ἡ ὀδύνη περὶ τοὺς
 
@@ -2605,7 +2733,8 @@ XXIII. An ulcerated throat with fever is serious ; but if some other sympton als
 
 ΠΡΟΓΝΩΣΤΙΚΟΝ
 
-Ν > / ’ “4 ΄ vA TO ἐρυσίπελας ἀφανίξηται μήτε φύματος συστρα-
+Ν > / ’ “4 ΄ vA
+TO ἐρυσίπελας ἀφανίξηται μήτε φύματος συστρα-
 
 50 φέντος ἐν τῷ ἔξω χωρίῳ; μήτε πῦον ἀποβήσσῃ
 
@@ -2661,7 +2790,8 @@ If the fever be continuous you must expect the abscession to be of this type, bu
 
 If a patient in a fever that is not mortal says that his head aches, and that a darkness appears before his eyes, should he also feel heart-burn, a bilious vomiting will soon occur. If a rigor also supervene, and the parts below the hypochondrium be cold, the vomiting will occur sooner still; while if the patient eat or drink something at this time he will vomit very soon indeed. When in such cases the pain begins on the first day, the patients are most distressed on the fourth and fifth, recovering on the seventh. Most of them, however, begin to feel pain on the third day, are at their worst on the fifth, recovering on the ninth or eleventh. When they begin to feel pain on the fifth day, and the
 
-2 ἣν is my emendation. The MSS. have #, but the scholiast, I find, has ἢν δὲ καί.
+2 ἣν is my emendation. The MSS. have #, but the scholiast,
+I find, has ἢν δὲ καί.
 
 ΟΣ
 
@@ -2710,7 +2840,8 @@ XXV. Χρὴ δὲ τὸν μέλλοντα ὀρθῶς προ- γινώσκε�
 
 1 After πτυέλων the MSS. have ὅταν ὁμοῦ πῦόν τε ἀναβήσσῃ καὶ χολήν. The clause is deleted by Gomperz and Wilamowitz.
 
-2 After σημείων ΟΜ add καὶ μὴ λανθάνειν. So apparently Galen.
+2 After σημείων ΟΜ add καὶ μὴ λανθάνειν. So apparently
+Galen.
 
 54
 
@@ -2731,7 +2862,9 @@ rbliieeBYTZORDORA
 
 woul!
 eit Οὐ ΒΒ ὅθ. 6} }Ὁ 9 ΔῊ .
-artes "poetry es Nicks # pal OTHE, ype yy ‘Tour “$06 Golo retd nis sano Sask. Wh Saisie an Χϑοίοι σας"
+artes "poetry es Nicks # pal OTHE, ype yy ‘Tour
+“$06 Golo retd nis sano Sask. Wh
+Saisie an Χϑοίοι σας"
 
 he εἰκοξς ἐδ dohebed
 
@@ -2744,9 +2877,11 @@ a : i ae edesdeia ATUIA ΜῈ ΥἹΒΙΜΙΣ
 
 INTRODUCTION
 
-Tue authorship of this work has never been doubted. It is indisputably one of the great Hippocratic group of treatises, being a kind of supplement to Prognostic. It has also close affinities with Ancient Medicine, the author of which held medicine to be merely a branch of regimen.
+Tue authorship of this work has never been doubted. It is indisputably one of the great Hippocratic group of treatises, being a kind of supplement to Prognostic. It has also close affinities with Ancient
+Medicine, the author of which held medicine to be merely a branch of regimen.
 
-In ancient times, besides its usual title, the book was sometimes called On the Ptisan, or Against the Cnidian Sentences, the former from the chief article of sick food, the latter from the polemic with which the work opens.
+In ancient times, besides its usual title, the book was sometimes called On the Ptisan, or Against the
+Cnidian Sentences, the former from the chief article of sick food, the latter from the polemic with which the work opens.
 
 The “acute” diseases are those characterized by high fever; they are enumerated in Chapter V.!_ The treatment recommended is supposed in general to apply to any acute disease; the writer is true to the Hippocratic doctrine of “general” pathology.
 Chest complaints, however, seem to be more in the writer's mind than the other main class of acute diseases.
@@ -2777,7 +2912,8 @@ INTRODUCTION
 
 excellence is perhaps not so marked as it is in the case of Ancient Medicine. R’ and S’ also are occasionally useful. Holkhamensis 282 contains the treatise, but is practically the same as V.
 
-There were many editions during the sixteenth century, the first separate one being apparently that of Haller.t. In the seventeenth century the chief editions were those of Mercuriali (1602) and Heurnius (1609).
+There were many editions during the sixteenth century, the first separate one being apparently that of Haller.t. In the seventeenth century the chief editions were those of Mercuriali (1602) and
+Heurnius (1609).
 
 There is a commentary by Galen.
 
@@ -2808,7 +2944,8 @@ reads καὶ ἢν μὴ ἰητρός, δύναιτό τις ἂν ὀρθῶ�
 
 REGIMEN IN ACUTE DISEASES
 
-I. Tue authors of the work entitled Cnidian Sentences have correctly described the experiences of patients in individual diseases and the issues of some of them. So much even a layman could correctly describe by carefully inquiring from each patient the nature of his experiences. But much of what the physician should know besides, without the patient’s telling him, they have omitted; this knowledge varies in varying circumstances, and in some cases is important for the interpretation of symptoms.
+I. Tue authors of the work entitled Cnidian
+Sentences have correctly described the experiences of patients in individual diseases and the issues of some of them. So much even a layman could correctly describe by carefully inquiring from each patient the nature of his experiences. But much of what the physician should know besides, without the patient’s telling him, they have omitted; this knowledge varies in varying circumstances, and in some cases is important for the interpretation of symptoms.
 
 Il. And whenever they interpret symptoms with a view to determining the right method of treatment in each case, my judgment in these matters is in many things different from their exposition. And not only on this account do I censure them, but because too the remedies they used were few in number; for most of their prescriptions, except in the case of acute diseases, were to administer purges, and to give to drink, at the proper season, whey and milk.
 
@@ -2845,7 +2982,8 @@ their use, they would be much more worthy of recommendation, in that though few 
 
 IV. The course I recommend is to pay attention
 
-to the whole of the medical art. Indeed all acts that are good or correct should be in all cases well or correctly performed; if they ought to be done quickly, they should be done quickly, if neatly, neatly, if painlessly, they should be managed with the minimum of pain; and all such acts ought to be performed excellently, in a manner better than that of one’s own fellows, This view is perhaps unlikely, but, if it be true, of ἀρχαῖοι in Chapter V must also refer to the Cnidians, and to them must be attributed the names πλευρῖτις, περιπνευμονία, φρενῖτις and καῦσος. We do know that the Cnidians paid special attention to names of diseases.
+to the whole of the medical art. Indeed all acts that are good or correct should be in all cases well or correctly performed; if they ought to be done quickly, they should be done quickly, if neatly, neatly, if painlessly, they should be managed with the minimum of pain; and all such acts ought to be performed excellently, in a manner better than that of one’s own fellows,
+This view is perhaps unlikely, but, if it be true, of ἀρχαῖοι in Chapter V must also refer to the Cnidians, and to them must be attributed the names πλευρῖτις, περιπνευμονία, φρενῖτις and καῦσος. We do know that the Cnidians paid special attention to names of diseases.
 
 2 Littré’s emendation would mean that the Cnidians refused to give a disease its usual name whenever a variation occurred in the symptoms. This only repeats the sense of
 
@@ -2877,13 +3015,17 @@ REGIMEN IN ACUTE DISEASES, v.—vu.
 
 V. I should most commend a physician who in acute diseases, which kill the great majority of patients, shows some superiority. Now the acute diseases are those to which the ancients have given the names of pleurisy, pneumonia, phrenitis, and ardent fever,! and such as are akin to these, the fever of which is on the whole continuous. For whenever there is no general type of pestilence prevalent, but diseases are sporadic, acute diseases cause many times more deaths than all others put together.
 
-VI. Now laymen do not accurately distinguish those who are excellent in this respect from their fellows, but rather praise or blame strange remedies, For in very truth there is strong evidence that it is in the proper treatment of these illnesses that ordinary folk show their most stupid side, in the fact that through these diseases chiefly quacks get the reputation of being physicians. For it is an easy matter to learn the names of the remedies usually given to patients in such diseases. If barley-water be mentioned, or such and such a wine, or hydromel,? laymen think that physicians, good and bad alike, prescribe all the same things. But it is not so, and there are great differences between physicians in these respects.
+VI. Now laymen do not accurately distinguish those who are excellent in this respect from their fellows, but rather praise or blame strange remedies,
+For in very truth there is strong evidence that it is in the proper treatment of these illnesses that ordinary folk show their most stupid side, in the fact that through these diseases chiefly quacks get the reputation of being physicians. For it is an easy matter to learn the names of the remedies usually given to patients in such diseases. If barley-water be mentioned, or such and such a wine, or hydromel,? laymen think that physicians, good and bad alike, prescribe all the same things. But it is not so, and there are great differences between physicians in these respects.
 
 VII. And it seems to me worth while to write
 
-1 For φρενῖτις and καῦσος see General Introduction to Vol. I, pp. Ivii, lviii. 2 A mixture of honey and water.
+1 For φρενῖτις and καῦσος see General Introduction to
+Vol. I, pp. Ivii, lviii.
+2 A mixture of honey and water.
 
-2 πολλαπλάσιοι Gomperz. V has παραπλήσιοι and M μὴ παραπλήσιοι; A omits (with καὶ). 3 After ἀποθνήσκουσι the MSS. have πλείους (AV) or μᾶλλον (M). Deleted by Wilamowitz.
+2 πολλαπλάσιοι Gomperz. V has παραπλήσιοι and M μὴ παραπλήσιοι; A omits (with καὶ). 3 After ἀποθνήσκουσι the MSS. have πλείους (AV) or μᾶλλον
+(M). Deleted by Wilamowitz.
 67
 
 10
@@ -2896,8 +3038,11 @@ VII. And it seems to me worth while to write
 
 ΠΕΡῚ ΔΙΑΙΤῊΣ OZEQN
 
-/ “-“ - ὁπόσα τε ἀκαταμάθητά ἐστιν τοῖς ἰητροῖς ἐπί- 7 ἰδέ 1 Ν / ᾽ ἣ ΄ , ᾽ καιρα ἐόντα εἰδέναι ' καὶ μεγάλας ὠφελείας φέρει a 2 , 5) ΄ = \ "Ὁ ἢ μεγάλας βλάβας. ἀκαταμάθητα οὖν καὶ τάδ / fol / ΄ ἐστίν, διὰ τί ἄρα ἐν τῇσιν ὀξείῃσι νούσοισιν οἱ μὲν “ lal la} / τῶν ἰητρῶν πάντα τὸν αἰῶνα διατελέουσιν πτισάνας 4 / lal διδόντες ἀδιηθήτους Kal νομίζουσιν ὀρθῶς in-΄ / \ δ τρεύειν, οἱ δέ τινες περὶ παντὸς ποιέονται, ὅπως \ , e κριθὴν μηδεμίαν καταπίῃ ὁ κάμνων---μεγάλην a \ yap βλάβην ἡγεῦνται εἶναι---ἀλλὰ δι’ ὀθονίου Ν \ / , e , Ss τὸν χυλὸν διηθέοντες διδόασιν" οἱ δ᾽ αὖ τινες A ᾽ ΄ a a x αὐτῶν οὔτ᾽ ἂν πτισάνην παχεῖαν δοῖεν οὔτε \ if x ° / χυλόν: οἱ μὲν μέχρι ἂν ἑβδομαῖος γένηται, οἱ δὲ καὶ διὰ τέλεος ἄχρι ἂν κριθῇ ἡ νοῦσος.
-VIII. Μάλα μὲν οὖν οὐδὲ προβάλλεσθαι τὰ τοιαῦτα ξητήματα εἰθισμένοι εἰσὶν 5 οἱ ἰητροί. » \ ON , ͵΄ ᾿, ἴσως δὲ οὐδὲ προβαλλόμενα γινώσκεται" καίτοι fs δ / wn διαβολήν γε ἔχει OA ἡ τέχνη πρὸς TOV δημοτέων Ἂν lal ec \ δ μεγάλην, ὡς μὴ δοκεῖν ὅλως ἰητρικὴν εἶναι" ὥστ᾽ εἰ ἔν γε τοῖσιν ὀξυτάτοισι τῶν νοσημάτων τοσόνδε , Ω e διοίσουσιν ἀλλήλων οἱ χειρώνακτες, ὥστε ἃ ὁ er / c , , 3 rn ἕτερος προσφέρει. ἡγεύμενος ἄριστα εἶναι, ταῦτα “ 5 νομίζειν τὸν ἕτερον κακὰ εἶναι, σχεδὸν ἂν κατά lal / \ / “ e “ γε τῶν τοιούτων τὴν τέχνην φαῖεν ὡμοιῶσθαι cn δ e » μαντικῇ, ὅτι καὶ of μάντιες τὸν αὐτὸν ὄρνιθα, εἰ \ , 3 μὲν ἀριστερὸς εἴη, ἀγαθὸν νομίζουσιν εἶναι, εἰ δὲ , a \ > e: / \ / Ν' δεξιός, κακόν--- καὶ ἐν ἱεροσκοπίῃ δὲ τοιάδε, ἄλλα ” a , , ἐπ᾽ ἄλλοις---ἔνιοι δὲ τῶν μαντίων τὰ ἐναντία τούτων. 1 After εἰδέναι the MSS. have ὁκόσα τε or καὶ ὁπόσα. I have deleted ὁπόσα, on the ground that there are not two classes of points ἄξια γραφῆς, but only one, which
+/ “-“ - ὁπόσα τε ἀκαταμάθητά ἐστιν τοῖς ἰητροῖς ἐπί- 7 ἰδέ 1 Ν / ᾽ ἣ ΄ , ᾽ καιρα ἐόντα εἰδέναι ' καὶ μεγάλας ὠφελείας φέρει a 2 , 5) ΄ = \ "Ὁ ἢ μεγάλας βλάβας. ἀκαταμάθητα οὖν καὶ τάδ / fol / ΄ ἐστίν, διὰ τί ἄρα ἐν τῇσιν ὀξείῃσι νούσοισιν οἱ μὲν
+“ lal la} / τῶν ἰητρῶν πάντα τὸν αἰῶνα διατελέουσιν πτισάνας 4 / lal διδόντες ἀδιηθήτους Kal νομίζουσιν ὀρθῶς in-΄ / \ δ τρεύειν, οἱ δέ τινες περὶ παντὸς ποιέονται, ὅπως \ , e κριθὴν μηδεμίαν καταπίῃ ὁ κάμνων---μεγάλην a \ yap βλάβην ἡγεῦνται εἶναι---ἀλλὰ δι’ ὀθονίου Ν \ / , e , Ss τὸν χυλὸν διηθέοντες διδόασιν" οἱ δ᾽ αὖ τινες
+A ᾽ ΄ a a x αὐτῶν οὔτ᾽ ἂν πτισάνην παχεῖαν δοῖεν οὔτε \ if x ° / χυλόν: οἱ μὲν μέχρι ἂν ἑβδομαῖος γένηται, οἱ δὲ καὶ διὰ τέλεος ἄχρι ἂν κριθῇ ἡ νοῦσος.
+VIII. Μάλα μὲν οὖν οὐδὲ προβάλλεσθαι τὰ τοιαῦτα ξητήματα εἰθισμένοι εἰσὶν 5 οἱ ἰητροί. » \ ON , ͵΄ ᾿, ἴσως δὲ οὐδὲ προβαλλόμενα γινώσκεται" καίτοι fs δ / wn διαβολήν γε ἔχει OA ἡ τέχνη πρὸς TOV δημοτέων Ἂν lal ec \ δ μεγάλην, ὡς μὴ δοκεῖν ὅλως ἰητρικὴν εἶναι" ὥστ᾽ εἰ ἔν γε τοῖσιν ὀξυτάτοισι τῶν νοσημάτων τοσόνδε , Ω e διοίσουσιν ἀλλήλων οἱ χειρώνακτες, ὥστε ἃ ὁ er / c , , 3 rn ἕτερος προσφέρει. ἡγεύμενος ἄριστα εἶναι, ταῦτα
+“ 5 νομίζειν τὸν ἕτερον κακὰ εἶναι, σχεδὸν ἂν κατά lal / \ / “ e “ γε τῶν τοιούτων τὴν τέχνην φαῖεν ὡμοιῶσθαι cn δ e » μαντικῇ, ὅτι καὶ of μάντιες τὸν αὐτὸν ὄρνιθα, εἰ \ , 3 μὲν ἀριστερὸς εἴη, ἀγαθὸν νομίζουσιν εἶναι, εἰ δὲ , a \ > e: / \ / Ν' δεξιός, κακόν--- καὶ ἐν ἱεροσκοπίῃ δὲ τοιάδε, ἄλλα ” a , , ἐπ᾽ ἄλλοις---ἔνιοι δὲ τῶν μαντίων τὰ ἐναντία τούτων. 1 After εἰδέναι the MSS. have ὁκόσα τε or καὶ ὁπόσα. I have deleted ὁπόσα, on the ground that there are not two classes of points ἄξια γραφῆς, but only one, which
 
 contains things that are both ἐπίκαιρα εἰδέναι and μεγάλας βλάβας φέροντα ἢ μεγάλας ὠφελείας.
 
@@ -2910,9 +3055,11 @@ For instance, it has not been ascertained why in acute diseases some physicians 
 VIII. Now certainly * physicians are not at all in the habit of even raising such questions ; even when they are raised perhaps nothing islearned. Yet the art as a whole has a very bad name among laymen, so that there is thought to be no art of medicine at all.
 Accordingly, since among practitioners there will prove to be so much difference of opinion about acute diseases that the remedies which one physician gives in the belief that they are the best are considered by a second to be bad, laymen are likely to object to such that their art resembles divination ; for diviners too think that the same bird, which they hold to be a happy omen on the left, is an unlucky one when on the right, while other diviners maintain the opposite. The inspection of entrails shows similar anomalies in its various departments.
 
-1 μάλα μὲν οὖν is a strange phrase with which to begin a sentence. It occurs again at the beginning of Chapter XVIIT.
+1 μάλα μὲν οὖν is a strange phrase with which to begin a sentence. It occurs again at the beginning of Chapter
+XVIIT.
 
-2 εἰθισμένοι εἰσίν MV: εἴθισίται) τοῖς intpots A: εἰθίδαται Ilberg, followed by Kiihlewein,
+2 εἰθισμένοι εἰσίν MV: εἴθισίται) τοῖς intpots A: εἰθίδαται
+Ilberg, followed by Kiihlewein,
 
 69
 
@@ -3051,7 +3198,8 @@ The drink to be employed, should there be any pain, is oxymel,! warm in winter a
 
 (7 L.) XXI. Ὀδύνην δὲ πλευροῦ, ἤν τε κατ᾽ ἀρχὰς γίνηται ἤν θ᾽ ὕστερον, θερμάσμασι μὲν πρῶτον οὐκ ἀπὸ τρόπου χρησάμενον πειρηθῆναι διαλῦσαι. θερμασμάτων δὲ κράτιστον μὲν ὕδωρ θερμὸν ἐν ἀσκῷ ἢ ἐν κύστει ἢ ἐν χαλκῷ ἀγγείῳ ἢ ἐν ὀστρακίνῳ. προὑποτιθέναι δὲ "χρὴ μαλθακόν τι πρὸς τὴν πλευρὴν προσηνείης εἵνεκεν. ἀγαθὸν δὲ καὶ σπόγγος μαλθακὸς μέγας ἐξ ὕδατος θερμοῦ ἐκπεπιεσμένος προστίθεσθαι: περιστέγειν δὲ ἄνω
 
-1 MV have ἐπικινδυνοτάτῃσι. A omitskal ἐπικιν. altogether, Possibly the words are a gloss,
+1 MV have ἐπικινδυνοτάτῃσι. A omitskal ἐπικιν. altogether,
+Possibly the words are a gloss,
 
 78
 
@@ -3128,7 +3276,8 @@ XXIV. Immediately after he has taken the purge, give the patient a quantity of g
 
 XXV. I recommend the same rule if it be necessary to use the pure juice of barley. For I hold it to be better on the whole to begin giving it at once rather than to starve the patient and then to begin giving the gruel on the third, fourth, fifth, sixth or seventh day, should the disease not reach a crisis in the interval. In this case too the preparations to be made are similar to those I have described.
 
-XXVI. Such are my recommendations for the administration of gruel; and as to drink, whatever be the nature of that to be given, the directions that I shall set forth are in general the same. I am convinced that the practice of physicians is the exact opposite of what it should be ; for they all wish at the beginning of a disease to reduce the patient by
+XXVI. Such are my recommendations for the administration of gruel; and as to drink, whatever be the nature of that to be given, the directions that
+I shall set forth are in general the same. I am convinced that the practice of physicians is the exact opposite of what it should be ; for they all wish at the beginning of a disease to reduce the patient by
 
 83
 
@@ -3164,7 +3313,8 @@ But it is easily discovered that a simple? diet of food and drink, if it be pers
 
 1 Or, reading γενομένης, ‘‘ has taken place.”
 
-2 So apparently is the meaning of φαῦλος here; Galen comments on its meaning. See 6. 9. xv. 341. But it may be “bad,” ‘‘ poor.”
+2 So apparently is the meaning of φαῦλος here; Galen comments on its meaning. See 6. 9. xv. 341. But it may be
+“bad,” ‘‘ poor.”
 
 85
 
@@ -3218,9 +3368,11 @@ XXXII. Εἰ τοίνυν οὗτος ὁ παρὰ τὸ ἔθος μο- νοσ
 
 ΧΧΧΠΙ. Τὸν οὖν παρὰ τὸ ἔθος κενεαγγήσαντα συμφέρει ταύτην τὴν ἡμέρην ἀντισηκῶσαι ὧδε' ἀρριγέως καὶ ἀθαλπέως καὶ ἀταλαιπώρως---ταῦτα γὰρ πάντα βαρέως ἂν ἐνέγκαι---τὸ δὲ δεῖπνον
 
-1 In this chapter there are two noticeable variants. MV omit τὴν after ὕλην, and A for εἰ τότε ἀνάριστος reads εἰ ὅτε ἀνάριστος. Littré, however, building on Galen’s comment (ὃ λέγει τοιοῦτον ἐστίν: εἰ ὁ παρὰ τὸ ἔθος ἀναρίστητος μείνας, εἶτα δειπνήσας τῶν εἰθισμένων ἐλάττω, τῆς νυκτὸς ἐβαρύνθη, πολὺ μειζόνως βαρυνθήσεται ὁ πλείω ἢ ὅσα εἴθιστο δειπνήσαΞ) reads as follows: εἰ τοίνυν οὗτος . . . ὕλην ἡμέρην κενεαγγήσας, δει- πνήσειεν ὁκόσον εἴθιστο, δειπνήσας δέ, τότε βαρὺς ἦν, εἰκὸς αὐτόν, εἰ, ὅτι ἀνάριστος ἐὼν ἐπόνεε καὶ ἠῤῥώστει, δειπνήσειε πλείω ἢ ὁκόσον εἴθιστο, πουλὺ μᾶλλον βαρύνεσθαι.
+1 In this chapter there are two noticeable variants. MV omit τὴν after ὕλην, and A for εἰ τότε ἀνάριστος reads εἰ ὅτε ἀνάριστος. Littré, however, building on Galen’s comment
+(ὃ λέγει τοιοῦτον ἐστίν: εἰ ὁ παρὰ τὸ ἔθος ἀναρίστητος μείνας, εἶτα δειπνήσας τῶν εἰθισμένων ἐλάττω, τῆς νυκτὸς ἐβαρύνθη, πολὺ μειζόνως βαρυνθήσεται ὁ πλείω ἢ ὅσα εἴθιστο δειπνήσαΞ) reads as follows: εἰ τοίνυν οὗτος . . . ὕλην ἡμέρην κενεαγγήσας, δει- πνήσειεν ὁκόσον εἴθιστο, δειπνήσας δέ, τότε βαρὺς ἦν, εἰκὸς αὐτόν, εἰ, ὅτι ἀνάριστος ἐὼν ἐπόνεε καὶ ἠῤῥώστει, δειπνήσειε πλείω ἢ ὁκόσον εἴθιστο, πουλὺ μᾶλλον βαρύνεσθαι.
 
-1 There is a remarkable likeness between Chapters XXVITI-XXX and Ancient Medicine, Chapters X-XII. The similarity is verbal, and can hardly be due to chance. Littré thinks the likeness proves that the author of Ancient Medicine was Hippocrates. I confess that I feel the force of his argument more now than I did when I was translating
+1 There is a remarkable likeness between Chapters
+XXVITI-XXX and Ancient Medicine, Chapters X-XII. The similarity is verbal, and can hardly be due to chance. Littré thinks the likeness proves that the author of Ancient Medicine was Hippocrates. I confess that I feel the force of his argument more now than I did when I was translating
 
 838
 
@@ -3233,9 +3385,11 @@ XXXI. Since then men in health suffer in this way through a change in regimen fo
 XXXII. If then this man, who contrary to custom took only one meal, should fast strictly the whole day and then eat his usual quantity of dinner, it is likely that—since on the other occasion he suffered from pain and weakness after taking no lunch, and was heavy after dinner—he will feel much heavier.
 And if he keep a strict fast for a still Jonger period, and then suddenly eat a dinner, he will feel heavier still.2
 
-XXXIII. He therefore who has fasted strictly contrary to his custom is benefited if he compensate for the day of starvation in the following manner, He should avoid cold, heat and fatigue—all of which will distress him—and his dinner should be consider-
+XXXIII. He therefore who has fasted strictly contrary to his custom is benefited if he compensate for the day of starvation in the following manner,
+He should avoid cold, heat and fatigue—all of which will distress him—and his dinner should be consider-
 
-Ancient Medicine, but one treatise may contain a passage appearing in another without the author of the two being the same. One may be copying the other, or both may be copying a third. The truth probably is that the writer of Regimen in Acute Diseases imitated Ancient Medicine.
+Ancient Medicine, but one treatise may contain a passage appearing in another without the author of the two being the same. One may be copying the other, or both may be copying a third. The truth probably is that the writer of
+Regimen in Acute Diseases imitated Ancient Medicine.
 
 2 In this chapter I follow Kiihlewein, but with no confidence. Our MS. tradition seems to make the severity of the change depend upon the length of the fast (ἡμίσεος ἡμέρης, ὕλην τὴν ἡμέρην, ἔτι πλείω χρόνον). Furthermore, the grammatical confusion of Ch. XXXII, with its strange τότε before βαρύς, suggests corruption. Galen's comment points to a text now lost, although ὁπόσον εἴθιστο is a part of it, in which the severity of the change was made to depend upon the quantity of food taken. It is easy to suggest possible restorations, but none are likely.
 
@@ -3281,7 +3435,8 @@ gI
 v \ Μ Ν fal \ f / ὄχλον καὶ ὄγκον καὶ φῦσαν καὶ στρόφον κοιλίῃ παρέχει παρὰ τὸ ἔθος βρωθεῖσα τῷ ἀρτοφαγεῖν εἰθισ μένῳ ἢ οἷον ἄρτος βάρος καὶ στάσιν κοιλίης τῷ μαζοφαγεῖν εἰθισμένῳ ἢ αὐτός γε ὁ ἄρτος Ν Ν “ ΄ / \ > θερμὸς βρωθεὶς οἵην δίψαν παρέχει καὶ ἐξαπι- ναίην πληθώρην διὰ τὸ ξηραντικόν τε καὶ βραδύ- πορον, καὶ οἱ ἄγαν καθαροί τε καὶ συγκομιστοὶ \ » , παρὰ τὸ ἔθος βρωθέντες οἷα διαφέροντα ἀλλήλων ποιεῦσι καὶ μᾶζά γε ξηρὴ παρὰ τὸ ἔθος ἢ ὑγρὴ ἢ / ,ὕ a γλίσχρη, καὶ Ta ἄλφιτα οἷόν τι ποιεῖ τὰ ποταίνια τοῖσι μὴ εἰωθόσι καὶ τὰ ἑτεροῖα τοῖσι τὰ ποταίνια εἰωθόσι: καὶ οἰνοποσίη καὶ ὑδροποσίη παρὰ τὸ yy τ / / οἱ / A 3 / ἔθος és θάτερα μεταβληθέντα ἐξαπίνης Kal ὑδαρής τε οἶνος καὶ ἄκρητος παρὰ τὸ ἔθος ἐξαπίνης ’ὔ . a , ποθείς-. ὁ μὲν γὰρ πλάδον τε ἐν τῇ ἄνω κοιλίῃ an A « ΄ ἐμποιήσει καὶ φῦσαν ἐν τῇ κάτω, ὁ δὲ παλμὸν τε φλεβῶν καὶ καρηβαρίην καὶ δίψαν---καὶ λευκός \ I \ Ν ” / 1 > τε καὶ μέλας Tapa TO ἔθος μεταβάλλουσιν," εἰ καὶ ἄμφω οἰνώδεες εἶεν, ὅμως πολλὰ ἂν ἑτεροι- ώσειαν κατὰ τὸ σῶμα' ὡς δὴ γλυκύν τε καὶ οἰνώδεα ἧσσον ἄν τις φαίη θαυμαστὸν εἶναι μὴ Ν ΄, τωὐτὸ δύνασθαι ἐξαπίνης μεταβληθέντα.
 (11 1.) Τιμωρητέον μὲν δὴ τοιόνδε Te μέρος τῷ
 - / λό “ ς B Xr; n ὃ / Ζ
-ἐναντίῳ λόγῳ: ὅτ εταβολὴ τῆς διαίτης τού- eh i ἐς ΞΘ τῇ ΠΣ ΟΥΟΟΙΝ τοισιν ἐγένετο οὐ μεταβάλλοντος τοῦ σωματος φ lal 4 οὔτ᾽ ἐπὶ τὴν ῥώμην, ὥστε προσθέσθαι δεῖν σιτία, ΜῈ 8, ο - οὔτ᾽ ἐπὶ τὴν ἀρρωστίην, ὥστ᾽ ἀφαιρεθῆναι. ΄ ΄ \ \ XXXVIII. Προστεκμαρτέα δὴ καὶ ἡ ἰσχὺς καὶ ὁ τρόπος τοῦ νοσήματος ἑκάστου καὶ τῆς φύσιος 1 μεταβάλλουσι A (A? adding -v): μεταβάλλοντι MV:
+ἐναντίῳ λόγῳ: ὅτ εταβολὴ τῆς διαίτης τού- eh i ἐς ΞΘ τῇ ΠΣ ΟΥΟΟΙΝ τοισιν ἐγένετο οὐ μεταβάλλοντος τοῦ σωματος φ lal 4 οὔτ᾽ ἐπὶ τὴν ῥώμην, ὥστε προσθέσθαι δεῖν σιτία, ΜῈ 8, ο - οὔτ᾽ ἐπὶ τὴν ἀρρωστίην, ὥστ᾽ ἀφαιρεθῆναι. ΄ ΄ \ \
+XXXVIII. Προστεκμαρτέα δὴ καὶ ἡ ἰσχὺς καὶ ὁ τρόπος τοῦ νοσήματος ἑκάστου καὶ τῆς φύσιος 1 μεταβάλλουσι A (A? adding -v): μεταβάλλοντι MV:
 
 μεταβληθείς Kiihlewein. I retain the reading of A, taking it to be a dative of disadvantage.
 
@@ -3347,12 +3502,14 @@ REGIMEN IN ACUTE DISEASES, xxxix.—xu1,
 
 but are much more easy to counteract. This fact, then, I consider to be very strong testimony that during the first days there should not be abstinence from gruel of one kind or another, if the patient is going ‘to be given gruel or solid food a little later on.
 
-XL. So there is radical ignorance among both those who use unstrained eruel and those who use only the juice; the former “do not. know that injury is done if a fast of two, three, or more days precede the commencement of taking gruel, the latter do not know that harm.comes from taking their gruel when the commencement is not correctly made.} They do know, however, and regulate the treatment accordingly, that great injury is done if a patient, used to taking barley- water, take unstrained gruel before the disease is eoneocted:
+XL. So there is radical ignorance among both those who use unstrained eruel and those who use only the juice; the former “do not. know that injury is done if a fast of two, three, or more days precede the commencement of taking gruel, the latter do not know that harm.comes from taking their gruel when the commencement is not correctly made.}
+They do know, however, and regulate the treatment accordingly, that great injury is done if a patient, used to taking barley- water, take unstrained gruel before the disease is eoneocted:
 
 XLI. All these things are strong testimony that physicians do not correctly guide their patients in the matter of regimen. They make them fast when the disease is one where fasting before taking gruel is wrong, and» they change from fasting to. gruel when the disease is one Sher such a “change is wrong. And generally they make the change from fasting to gruel exactly at those times at which often it is profitable to exchange gruel for what is virtually fasting, should for instance an exacerbation of the disease occur during a gruel diet.
 
 + There is some confusion in this sentence owing to the
-grammatical subject being uncertain. What is the subject of ἴσασιν, the physicians or the patients? The sense requires the former, but χρεώμενοι, βλάπτονται and other words point to the latter. Perhaps the explanation is that the true subject is an indefinite ‘‘they,” a blank cheque to be filled up by “‘physicians” in some cases and by ‘‘ patients” in others.
+grammatical subject being uncertain. What is the subject of ἴσασιν, the physicians or the patients? The sense requires the former, but χρεώμενοι, βλάπτονται and other words point to the latter. Perhaps the explanation is that the true subject is an indefinite ‘‘they,” a blank cheque to be filled up by
+“‘physicians” in some cases and by ‘‘ patients” in others.
 
 97
 
@@ -3407,7 +3564,8 @@ we)
 
 ΄ a \ > χρόνου ἐξαπίνης ἐς τὸ πονεῖν ἔλθῃ: ταὐτὰ δ᾽ ἂν καὶ οἱ ὀδόντες καὶ οἱ ὀφθαλμοὶ πάθοιεν, καὶ οὐδὲν 8 τι ob? ἐπεὶ! καὶ κοίτη παρὰ τὸ ἔθος μαλθακὴ
 
-1 Gomperz here adds ἄν, which might easily fall out after πρήξειαν. The scribe of A has πρήξει. Gomperz is probably right, but the optative without ἂν is often found in the Hippocratic writings where we should expect the & to be added.
+1 Gomperz here adds ἄν, which might easily fall out after πρήξειαν. The scribe of A has πρήξει. Gomperz is probably right, but the optative without ἂν is often found in the
+Hippocratic writings where we should expect the & to be added.
 
 2 οὐδὲν ὅ τι οὔ Cobet: οὐδὲν ὅτιαν Al (A? changes -αν to
 -ovv): οὐθὲν ὁτιοῦν MV. Littré reads πᾶν ὁτιοῦν (R’ has πάν).
@@ -3433,7 +3591,8 @@ XLV. I will now give some facts that are analogous to those already given about 
 
 πόνον ἐμποιεῖ καὶ σκληρὴ παρὰ τὸ ἔθος, καὶ ὑπαίθριος κοίτη! παρὰ τὸ ἔθος σκληρύνει τὸ σῶμα.
 
-XLVI. ᾿Ατὰρ τῶν τοιῶνδε πάντων ἀρκέσει παράδειγμά τι γράψαι" εἰ γάρ τις ἕλκος λαβὼν ἐν κνήμῃ μήτε λίην ἐπίκαιρον μήτε λίην εὔηθες, μήτε ἄγαν εὐελκὴς ἐὼν μήτε ἄγαν δυσελκής, αὐτίκα ἀρξάμενος ἐ ἐκ πρώτης κατακείμενος ἰητρεύ- οιτο καὶ “μηδαμῇ μετεωρίξζοι τὸ σκέλος, ἀφλέγ- μαντος μὲν ἂν εἴη οὗτος μᾶλλον καὶ ὑγιὴς πολλῷ θᾶσσον ἂν “γένοιτο, ἢ εἰ. περιπλανώμενος ἰητρεύ- Ouro" εἰ μέντοι πεμπταῖος ἢ ἑκταῖος ἐών, ἢ καὶ ἔτι ἀνωτέρω, ἀναστὰς ἐθέλοι προβαίνειν, μᾶλλον ἂν πονέοι τότε, ἢ εἰ αὐτίκα ἐξ ἀρχῆς πλανώμενος ἰητρεύοιτο' εἰ δὲ καὶ πολλὰ ταλαιπωρήσειεν ἐξαπίνης, πολλῷ ἂν μᾶλλον πονήσειεν, ἢ εἰ κείνως ἰητρευόμενος τὰ αὐτὰ ταῦτα ταλαιπωρήσειεν ἐν ταύτῃσιν τῇσιν ἡμέρῃσιν. διὰ τέλεος οὖν μαρτυρεῖ ταῦτα πάντα ἀλλήλοισιν, ὅτι πάντα ἐξαπίνης μέξον πολλῷ τοῦ μετρίου μεταβαλλόμενα καὶ ἐπὶ τὰ καὶ ἐπὶ τὰ βλάπτει.
+XLVI. ᾿Ατὰρ τῶν τοιῶνδε πάντων ἀρκέσει παράδειγμά τι γράψαι" εἰ γάρ τις ἕλκος λαβὼν ἐν κνήμῃ μήτε λίην ἐπίκαιρον μήτε λίην εὔηθες, μήτε ἄγαν εὐελκὴς ἐὼν μήτε ἄγαν δυσελκής, αὐτίκα ἀρξάμενος ἐ ἐκ πρώτης κατακείμενος ἰητρεύ- οιτο καὶ “μηδαμῇ μετεωρίξζοι τὸ σκέλος, ἀφλέγ- μαντος μὲν ἂν εἴη οὗτος μᾶλλον καὶ ὑγιὴς πολλῷ θᾶσσον ἂν “γένοιτο, ἢ εἰ. περιπλανώμενος ἰητρεύ-
+Ouro" εἰ μέντοι πεμπταῖος ἢ ἑκταῖος ἐών, ἢ καὶ ἔτι ἀνωτέρω, ἀναστὰς ἐθέλοι προβαίνειν, μᾶλλον ἂν πονέοι τότε, ἢ εἰ αὐτίκα ἐξ ἀρχῆς πλανώμενος ἰητρεύοιτο' εἰ δὲ καὶ πολλὰ ταλαιπωρήσειεν ἐξαπίνης, πολλῷ ἂν μᾶλλον πονήσειεν, ἢ εἰ κείνως ἰητρευόμενος τὰ αὐτὰ ταῦτα ταλαιπωρήσειεν ἐν ταύτῃσιν τῇσιν ἡμέρῃσιν. διὰ τέλεος οὖν μαρτυρεῖ ταῦτα πάντα ἀλλήλοισιν, ὅτι πάντα ἐξαπίνης μέξον πολλῷ τοῦ μετρίου μεταβαλλόμενα καὶ ἐπὶ τὰ καὶ ἐπὶ τὰ βλάπτει.
 
 XLVII. Πολλαπλασίη μὲν οὖν κατὰ κοιλίην ἡ βλάβη ἐ ἐστίν, ἢν ἐκ πολλῆς κενεαγγίης ἐξαπίνης πλέον τοῦ μετρίου προσαίρηται---καὶ κατὰ τὸ ἄλλο σῶμα, ἣν ἐκ πολλῆς ἡσυχίης ἐξαίφνης ἐς πλείω πόνον ἔλθῃ, πολλῷ πλείω βλάψει---ἢ εἰ ἐκ πολλῆς ἐδωδῆς, ἐς κενεαγγίην μεταβάλλοι" δεῖ μέντοι καὶ τὸ σῶμα τούτοισιν ἐλινύειν: κἢν ἐκ πολλῆς ταλαιπωρίης ἐξαπίνης ἐς σχολήν τε καὶ ῥᾳθυμίην ἐμπέσῃ, δεῖ δὲ καὶ τούτοισι τὴν κοιλίην
 
@@ -3457,7 +3616,8 @@ the preceding chapter.
 ΠΕΡῚ ΔΙΑΙΤῊΣ ΟΞΕΩΝ
 
 10 ἐλινύειν ἐκ πλήθεος βρώμης: εἰ δὲ μή, πόνον ἐν τῷ σώματι ἐμποιήσει. καὶ βάρος ὅλου τοῦ 12 σώματος. ;
-(18 L.) XLVI. ὋὉ οὖν πλεῖστός μοι λόγος γέγονεν περὶ τῆς «μεταβολῆς τῆς ἐπὶ τὰ καὶ ἐπὶ TAS (ἱὲς πάντα μὲν οὖν εὔχρηστον ταῦτ᾽ εἰδέναι" ἀτὰρ καί, περὶ οὗ ὁ λόγος ἦν, ὅτι ἐν τῇσιν ὀξείῃσι νούσοισιν ἐς τὰ ῥυφήματα μεταβάλλουσιν ἐκ τῆς κενεαγγίης: μεταβλητέον γὰρ ὡς ἐγὼ κελεύω" ἔπειτα οὐ χρηστέον ῥυφήμασιν, πρὶν ἡ νοῦσος πεπανθῇ ἢ ἢ ἄλλο τι σημεῖον φανῇ ἢ ἢ κατὰ ἔντερον, κενεαγγικὸν ἢ ἐρεθιστικόν, ἢ κατὰ τὰ ὑποχόνδρια,
+(18 L.) XLVI. ὋὉ οὖν πλεῖστός μοι λόγος γέγονεν περὶ τῆς «μεταβολῆς τῆς ἐπὶ τὰ καὶ ἐπὶ
+TAS (ἱὲς πάντα μὲν οὖν εὔχρηστον ταῦτ᾽ εἰδέναι" ἀτὰρ καί, περὶ οὗ ὁ λόγος ἦν, ὅτι ἐν τῇσιν ὀξείῃσι νούσοισιν ἐς τὰ ῥυφήματα μεταβάλλουσιν ἐκ τῆς κενεαγγίης: μεταβλητέον γὰρ ὡς ἐγὼ κελεύω" ἔπειτα οὐ χρηστέον ῥυφήμασιν, πρὶν ἡ νοῦσος πεπανθῇ ἢ ἢ ἄλλο τι σημεῖον φανῇ ἢ ἢ κατὰ ἔντερον, κενεαγγικὸν ἢ ἐρεθιστικόν, ἢ κατὰ τὰ ὑποχόνδρια,
 
 10 οἷα γεγράψεται.
 
@@ -3503,7 +3663,9 @@ LI. Ὃ δὲ λευκὸς οἰνώδης οἶνος ἐπήνηται μὲ�
 
 ΠῚ]. Κιρρῷ δ᾽ αὖ οἴνῳ καὶ μέλανι αὐστηρῷ ἐν ταύτησι τῇσι νούσοισιν ἐς τάδε ἂν χρήσαιο: εἰ καρηβϑαρίη μὲν μὴ ἐνείη “μηδὲ φρενῶν ἅψις μηδὲ τὸ πτύαλον κωλύοιτο τῆς ἀνόδου μηδὲ τὸ οὗρον ἴσχοιτο, διαχωρήματα δὲ πλαδαρώτερα καὶ ξυσ- ματωδέστερα εἴη, ἐν δὴ τοῖσι τοιούτοισι πρέποι ἂν μάλιστα μεταβάλλειν ἐκ τοῦ λευκοῦ καὶ ὅσα
 
-1 has here τῆς, the other MSS. τά. Omitted by Kiihlewein. 2 αὖ Reinhold and Kiihlewein: & A. Omitted by MY.
+1 has here τῆς, the other MSS. τά. Omitted by
+Kiihlewein.
+2 αὖ Reinhold and Kiihlewein: & A. Omitted by MY.
 
 106
 
@@ -3581,7 +3743,8 @@ LVI. Κατέγνωσται δὲ μελίκρητον ὑπὸ τῶν ἀνθ�
 
 recognises two readings, 7 and évin.
 
-1 T cannot make sense out of this passage if διαφέρει Means “*ig different,” as Littré and Adams take it, The word ὅμως
+1 T cannot make sense out of this passage if διαφέρει Means
+“*ig different,” as Littré and Adams take it, The word ὅμως
 
 10
 
@@ -3655,7 +3818,8 @@ LX. ᾿Ολίγον δὲ τὸ τοιόνδε ποτὸν νυκτὸς μὲν
 
 REGIMEN IN ACUTE DISEASES, μχ.πτηχ,
 
-LIX. But slightly acid oxymel moistens the mouth and throat, brings up sputum and quenches thirst, It is soothing to the hypochondrium and to the bowels in that region. It counteracts the ill effects of honey, by checking its bilious character. It also breaks flatulence and encourages the passing of urine. In the lower part of the intestines, however, it tends to produce moisture in excess and discharges like shavings. Occasionally in acute diseases this character does mischief, especially because it prevents flatulence from passing along, forcing it to go back. It has other weakening effects as well, and chills the extremities. This is the only ill effect worth writing about that I know can be produced by this oxymel.
+LIX. But slightly acid oxymel moistens the mouth and throat, brings up sputum and quenches thirst,
+It is soothing to the hypochondrium and to the bowels in that region. It counteracts the ill effects of honey, by checking its bilious character. It also breaks flatulence and encourages the passing of urine. In the lower part of the intestines, however, it tends to produce moisture in excess and discharges like shavings. Occasionally in acute diseases this character does mischief, especially because it prevents flatulence from passing along, forcing it to go back. It has other weakening effects as well, and chills the extremities. This is the only ill effect worth writing about that I know can be produced by this oxymel.
 
 LX. It is beneficial to give a little drink of this kind? at night and when the patient is fasting before taking gruel. Moreover, there is nothing to prevent its being drunk a long time after the gruel.
 But those who are restricted to drink alone without gruels are harmed by a constant use of it throughout the illness for the following reasons. The chief is that it scrapes and roughens? the intestine, which effects are intensified by the absence of excreta due to the fasting. Then it will also take away from the hydromel its nutritive power. If, however, it appear helpful to the disease as a whole to use this drink in large quantity, reduce the amount of the vinegar so that it can just be tasted. In this way the usual bad effects of oxymel will be reduced to a minimum, and the help required will also be rendered.
@@ -3689,7 +3853,8 @@ LXII. Water as a drink in acute diseases has no particular quality I can attribu
 
 for ἀναγωγὸν must mean ‘bring up into the mouth,” as this is the sense of ἀναγωγὸς throughout this treatise. The same objection applies to the otherwise attractive reading of A, μερίζεται for μετεωρίζεται.
 
-T once thought that μετεωρίζεται had displaced some verb of the opposite meaning to μετεωριζόμενα, but once more ἀναγωγὸν yap μελάνων ὄξος is against this. I therefore suggest the reading in the text, though with. no great confidence. It allows ἀναγωγὸν yap «.7.A. to have its full and proper meaning, but it gives a rare meaning to μετεωρίζω as used in the medical writers. Still in Regimen in Health 5 (Littré VI. 78), τὰ μετεωριζόμενα κάτω ὑπάγειν, it almost certainly has the sense of movement towards the mouth from the stomach.
+T once thought that μετεωρίζεται had displaced some verb of the opposite meaning to μετεωριζόμενα, but once more ἀναγωγὸν yap μελάνων ὄξος is against this. I therefore suggest the reading in the text, though with. no great confidence. It allows ἀναγωγὸν yap «.7.A. to have its full and proper meaning, but it gives a rare meaning to μετεωρίζω as used in the medical writers. Still in Regimen in Health 5
+(Littré VI. 78), τὰ μετεωριζόμενα κάτω ὑπάγειν, it almost certainly has the sense of movement towards the mouth from the stomach.
 
 2 ὀλίγον is perhaps an adjective agreeing with ὕδωρ, ‘A little water favours, etc.”
 
@@ -3856,8 +4021,10 @@ INTRODUCTION
 
 Tuts book was apparently known to Bacchius,} and is referred to by Galen? without his mentioning the author’s name. It is in Erotian’s list of the genuine works of Hippocrates.
 
-Modern critics are by no means agreed about either its authorship or its merits. Littré® has very little to say about it. Ermerins regards it as the patchwork composition of a second-rate sophist much later than Hippocrates. Gomperz* speaks of the “wonderfully suggestive formula” invented by its author, and calls him pugnacious and energetic.
-Wilamowitz® rates it very highly indeed, and considers that it was written by the author of Airs Waters Places. Wellmann ® believes it was written in opposition to the Sicilian school, including Diocles, who believed in incantations. An English writer? speaks of it as “a masterpiece of scientific sanity ; broad in outlook, keen and ironical in argument and humane in spirit.”
+Modern critics are by no means agreed about either its authorship or its merits. Littré® has very little to say about it. Ermerins regards it as the patchwork composition of a second-rate sophist much later than Hippocrates. Gomperz* speaks of the
+“wonderfully suggestive formula” invented by its author, and calls him pugnacious and energetic.
+Wilamowitz® rates it very highly indeed, and considers that it was written by the author of Airs
+Waters Places. Wellmann ® believes it was written in opposition to the Sicilian school, including Diocles, who believed in incantations. An English writer? speaks of it as “a masterpiece of scientific sanity ; broad in outlook, keen and ironical in argument and humane in spirit.”
 
 One point at least is certain—The Sacred Disease cannot be independent of dirs Waters Places. [11 will be convenient to quote the parallel passages side by side.
 
@@ -3871,7 +4038,8 @@ One point at least is certain—The Sacred Disease cannot be independent of dirs
 
 6 Fragmentensammlung, I. 30, 31.
 
-7 John Naylor in Hibbert Journal (Oct., 1909) Physician and Ancient Medicine,
+7 John Naylor in Hibbert Journal (Oct., 1909)
+Physician and Ancient Medicine,
 
 , Luke the
 
@@ -3935,7 +4103,10 @@ INTRODUCTION
 
 lal Ν / n τς ταῦτα τὰ πάθεα θεῖα εἶναι Ν Ν , \ > ‘ καὶ τἄλλα πάντα Kal οὐδὲν
 ’ὔ
-ἑτέρου θειότερον ΨΊΌΝ 9 , 5 ‘\ οὐδὲ ἀνθρωπινώτερον, ἀλλὰ Lal Ν A πάντα ὁμοῖα καὶ πάντα θεῖα. ε A Ν ἕκαστον δὲ αὐτῶν ἔχει φύσιν cal Ν 2, τὴν ἑωυτοῦ καὶ οὐδὲν ἄνευ , vf 7 φύσιος γίνετα. XXII. Ν »“» ¥ ,ὔ΄ καὶ ἐχρῆν, ἐπεὶ θειότερον ΄“ f. ΄“ τοῦτο τὸ νόσευμα τῶν λοι- TOV ἐστιν, οὐ. .. προσ- 7 Γ 9 X “ πίπτειν μούνοις, ἀλλὰ τοῖς ἅπασιν ὁμοίως. XXII.
+ἑτέρου θειότερον ΨΊΌΝ 9 , 5 ‘\ οὐδὲ ἀνθρωπινώτερον, ἀλλὰ
+Lal Ν A πάντα ὁμοῖα καὶ πάντα θεῖα.
+ε A Ν ἕκαστον δὲ αὐτῶν ἔχει φύσιν cal Ν 2, τὴν ἑωυτοῦ καὶ οὐδὲν ἄνευ , vf 7 φύσιος γίνετα. XXII. Ν »“» ¥ ,ὔ΄ καὶ ἐχρῆν, ἐπεὶ θειότερον ΄“ f. ΄“ τοῦτο τὸ νόσευμα τῶν λοι-
+TOV ἐστιν, οὐ. .. προσ- 7 Γ 9 X “ πίπτειν μούνοις, ἀλλὰ τοῖς ἅπασιν ὁμοίως. XXII.
 > Q ΄ “ .
 ἀλλὰ γάρ, ὥσπερ Kal / ” ἑ A“ ‘\ πρότερον ἔλεξα, θεῖα μὲν Ν a ΄ a καὶ ταῦτά ἐστιν ὁμοίως τοῖς my 4 ἣν Ἂν; ἄλλοις: γίνεται δὲ κατὰ
 
@@ -3974,7 +4145,8 @@ So much for the similarities. There are also dissimilarities. Azrs Waters Places
 INTRODUCTION
 
 τὴν εὐπορίην τοῦ τρόπου τῆς ἰήσιος ᾧ ἰῶνται, ἀπόλλυται.
-A, W. P. seems to be dominated by no postulates of philosophy ; S. D. is eclectic, laying stress now upon air, as the element which makes the brain intelligent,! now upon the four traditional “ opposites,’ the wet, the dry, the hot and the cold. Above all, A. W. P. is more dignified, more reserved, and more compact in style.
+A, W. P. seems to be dominated by no postulates of philosophy ; S. D. is eclectic, laying stress now upon air, as the element which makes the brain intelligent,! now upon the four traditional “ opposites,’ the wet, the dry, the hot and the cold. Above all,
+A. W. P. is more dignified, more reserved, and more compact in style.
 
 Wilamowitz may possibly be right in his contention that both works are by the same writer. If this be so, the writer was almost certainly not the author of Epidemics. The latter would never have said that cures can be effected by creating at the proper seasons the dry or the moist, the hot or the cold.
 
@@ -3986,7 +4158,9 @@ Although the work is generally supposed to refer to epilepsy,® other seizures, 
 
 2. See Chapter ΧΧΙ.
 
-3 It should be noticed that the usual term employed is ‘this disease.” The word ἐπίληψις occurs once only (Chapter XIII.), where it means ‘‘ seizure.”
+3 It should be noticed that the usual term employed is
+‘this disease.” The word ἐπίληψις occurs once only (Chapter
+XIII.), where it means ‘‘ seizure.”
 
 132
 
@@ -3999,7 +4173,8 @@ The “cause”’ of epilepsy is said to be the stoppage of life-giving air in 
 
 Far more interesting is the function attributed to the brain, which, in opposition to the popular view, is regarded as the seat of consciousness, and not the heart or the midriff. The view was not novel, and can be traced back to Alemaeon.? It was accepted by Plato and rejected by Aristotle.*
 
-1T have translated φλέβες by ‘‘ veins” and φλέβια by ‘‘minor veins,” though I do not think that the writer always maintained a distinction between the two words. Of course φλέβες includes what are now called ‘‘ arteries,”” but as the difference between veins and arteries was not known in the author’s time ‘‘ veins” must be the normal translation.
+1T have translated φλέβες by ‘‘ veins” and φλέβια by
+‘‘minor veins,” though I do not think that the writer always maintained a distinction between the two words. Of course φλέβες includes what are now called ‘‘ arteries,”” but as the difference between veins and arteries was not known in the author’s time ‘‘ veins” must be the normal translation.
 
 2 The confident assurance with which the writer enunciates his views on phlegm and air is in sharp contrast with the extreme caution of the writer of Kpidemics I. and JIT.
 
@@ -4012,8 +4187,11 @@ Far more interesting is the function attributed to the brain, which, in oppositi
 
 INTRODUCTION
 
-The date of the work can be fixed with tolerable certainty. Nobody would put it before Airs Waters Places, unless indeed with Wilamowitz one holds that the two were written by the same author, in which case The Sacred Disease might be a youthful composition. But even on this supposition the difference between the dates of the two would not be great.
-On the other hand the work was known to Bacchius, early in the third century, and apparently regarded as genuine. There are in the vulgate two places where μὴ has displaced οὐ (a sure sign of late date) but an examination of the best manuscript shows that in both οὐ is the true reading. Here and there occur touches of sophistic rhetoric which make a fourth-century date unlikely, and an impartial reader feels that the writer, whoever he was, was a contemporary, probably a younger contemporary, of Socrates.1_ There is no internal sign of the part of Greece in which the author lived, except that the list of gods given in Chapter IV. seems to be lonian.?
+The date of the work can be fixed with tolerable certainty. Nobody would put it before Airs Waters
+Places, unless indeed with Wilamowitz one holds that the two were written by the same author, in which case The Sacred Disease might be a youthful composition. But even on this supposition the difference between the dates of the two would not be great.
+On the other hand the work was known to Bacchius, early in the third century, and apparently regarded as genuine. There are in the vulgate two places where μὴ has displaced οὐ (a sure sign of late date) but an examination of the best manuscript shows that in both οὐ is the true reading. Here and there occur touches of sophistic rhetoric which make a fourth-century date unlikely, and an impartial reader feels that the writer, whoever he was, was a contemporary, probably a younger contemporary, of
+Socrates.1_ There is no internal sign of the part of
+Greece in which the author lived, except that the list of gods given in Chapter IV. seems to be lonian.?
 
 The more often Lhe Sacred Disease is read, the more it attracts the reader, particularly ifit be realized that the sequence of thought is sometimes impaired by glosses, which must be removed if a fair judgment on the writer is to be given. At first one notices the crudities, the slight logical lapses, the unwarranted assumptions, all of which are natural enough if the writer was a pupil writing a set thesis for his teacher.
 
@@ -4030,17 +4208,22 @@ Then little by little the grandeur of the main theme, the uniformity of Nature, 
 
 Manuscripts AND EpiTIons
 
-The chief MSS, are θ and M, supplemented by (a) some Paris MSS. of an inferior class and by (0) those MSS. which Littré called 1, x, A and μ.ἷ
+The chief MSS, are θ and M, supplemented by (a) some Paris MSS. of an inferior class and by (0) those
+MSS. which Littré called 1, x, A and μ.ἷ
 
-Of these the best is 6, a tenth-century MS. at Vienna, for which see Ilberg in the Prolegomena to the Teubner edition of Hippocrates. If 6 be closely followed it produces on the text of The Sacred Disease much the same effect as following A produces on Ancient Medicine; there is greater simplicity, while the dialect is muchimproved. By its help the editor is often able to remove the faults which so disfigure the text of Littré and even that of Reinhold.
+Of these the best is 6, a tenth-century MS. at
+Vienna, for which see Ilberg in the Prolegomena to the Teubner edition of Hippocrates. If 6 be closely followed it produces on the text of The Sacred Disease much the same effect as following A produces on
+Ancient Medicine; there is greater simplicity, while the dialect is muchimproved. By its help the editor is often able to remove the faults which so disfigure the text of Littré and even that of Reinhold.
 
-The Sacred Disease is included in Reinhold’s edition, while a great part appears in the Lesebuch of Wilamowitz-Moellendorff.2 It is translated into English in the second volume of Adams.
+The Sacred Disease is included in Reinhold’s edition, while a great part appears in the Lesebuch of Wilamowitz-Moellendorff.2 It is translated into
+English in the second volume of Adams.
 
 I have myself collated both 6 and M for the present edition. The collation of 6 used by Littré was very accurate, but he appears to have known but little about M. Many of the Paris manuscripts,
 
 1 See Littré, VI., 351.
 
-3 See also Die hippokratische Schrift περὶ ἱρῆς νούσου in Sitzungsherichte der Berliner Akademie, 1901. In 1827 there was published in Leipzig an edition by Fr. Dietz.
+3 See also Die hippokratische Schrift περὶ ἱρῆς νούσου in
+Sitzungsherichte der Berliner Akademie, 1901. In 1827 there was published in Leipzig an edition by Fr. Dietz.
 
 135
 
@@ -4067,7 +4250,8 @@ He writes ἄνωι, κάτωι, διεφθάρηι, πλείωι, ἐπάγηι
 
 INTRODUCTION
 
-e.g. θαλάττης, and μεταβολαῖς with μεταβολῇσι immediately following. Vagaries such as these, combined with the fact that he cannot make up his mind whether to write ἱρὸς or ἱερός, show how little we can hope to regain exactly the spelling of the Hippocratic writers. We must be content with very approximate knowledge.
+e.g. θαλάττης, and μεταβολαῖς with μεταβολῇσι immediately following. Vagaries such as these, combined with the fact that he cannot make up his mind whether to write ἱρὸς or ἱερός, show how little we can hope to regain exactly the spelling of the
+Hippocratic writers. We must be content with very approximate knowledge.
 
 The most interesting point brought out by a comparison between M and @ is the great number of trivial differences, chiefly in the order of the words. There are also many little words and phrases in M which are not found in 6. In many cases it almost seems that a rough text has been purposely made smoother. For instance, M_ has μὲν yap on at least two occasions when 6 has μὲν only. But there are many differences which are in no way corrections or improvements, and it is therefore difficult, if not impossible, to say always which manuscript is to be preferred. Fortunately these differences do not affect the general sense; they do, however, tend to show that at some period (or periods) in the history of the text the Hippocratic writings were copied with much more attention to the meaning than to verbal faithfulness.
 
@@ -4081,9 +4265,12 @@ Ji II \ fol e an 4 , ἢ δ᾽ ”
 
 . Περὶ τῆς ἱερῆς νούσου καλεομένης WO EXEL. ᾽ , , a rn » / 3 οὐδέν τί μοι δοκεὶ τῶν ἄλλων θειοτέρη εἰναι
 
-΄ὔ > Aw Ae / ᾽ \ / \ ΝΜ \ νούσων οὐδὲ ἱερωτέρη, ἀλλὰ φύσιν μὲν EXEL καὶ , « > , al πρόφασιν, οἱ δ᾽ ἄνθρωποι" ἐνόμισαν θεῖόν τι A * \ 5) / πρῆγμα 3 εἶναι ὑπὸ ἀπειρίης Kal θαυμασιότητος,
+΄ὔ > Aw Ae / ᾽ \ / \ ΝΜ \ νούσων οὐδὲ ἱερωτέρη, ἀλλὰ φύσιν μὲν EXEL καὶ , « > , al πρόφασιν, οἱ δ᾽ ἄνθρωποι" ἐνόμισαν θεῖόν τι
+A * \ 5) / πρῆγμα 3 εἶναι ὑπὸ ἀπειρίης Kal θαυμασιότητος,
 /
-ὅτι οὐδὲν ἔοικεν ἑτέροισι" καὶ κατὰ μὲν τὴν ἀπορίην αὐτοῖσι τοῦ μὴ γινώσκειν τὸ θεῖον \ \ "2 “ ΄ διασῴζεται, κατὰ δὲ τὴν εὐπορίην τοῦ τρό- Leal r > που τῆς ἰήσιος ᾧ ἰῶνται) ἀπόλλυται, OTL -“ / a nr N καθαρμοῖσί τε ἰῶνται Kal ἐπαοιδῇσιν. εἰ δὲ διὰ nr a « τὸ θαυμάσιον θεῖον νομιεῖται, πολλὰ τὰ ἱερὰ νοσήματα ἔσται καὶ οὐχὶ ἕν, ὡς ἐγὼ ἀποδείξω “ ~ ἕτερα οὐδὲν ἧσσον ἐόντα θαυμάσια οὐδὲ τερα- 1 φύσιν μὲν ἔχει καὶ πρόφασιν, οἱ δ᾽ ἄνθρωποι κιτ.Ἀ. MY emendation: φύσιν μὲν ἔχει καὶ τὰ λοιπὰ νοσήματα ὅθεν γίνεται φύσιν τε αὐτὴ (αὐτὴν ι) καὶ πρόφασιν οἱ δ᾽ ἄνθρωποι θι: M has δὲ ἔοῦ τε and omits 8. The punctuation of @ is very erratic here. φύσιν μὲν ἔχει ἣν καὶ τὰ λοιπὰ νοσήματα, ὅθεν γίνεται. φύσιν δὲ αὐτῇ καὶ πρόφασιν οἱ ἄνθρωποι κ.τ.λ.
+ὅτι οὐδὲν ἔοικεν ἑτέροισι" καὶ κατὰ μὲν τὴν ἀπορίην αὐτοῖσι τοῦ μὴ γινώσκειν τὸ θεῖον \ \ "2 “ ΄ διασῴζεται, κατὰ δὲ τὴν εὐπορίην τοῦ τρό-
+Leal r > που τῆς ἰήσιος ᾧ ἰῶνται) ἀπόλλυται, OTL -“ / a nr N καθαρμοῖσί τε ἰῶνται Kal ἐπαοιδῇσιν. εἰ δὲ διὰ nr a « τὸ θαυμάσιον θεῖον νομιεῖται, πολλὰ τὰ ἱερὰ νοσήματα ἔσται καὶ οὐχὶ ἕν, ὡς ἐγὼ ἀποδείξω
+“ ~ ἕτερα οὐδὲν ἧσσον ἐόντα θαυμάσια οὐδὲ τερα- 1 φύσιν μὲν ἔχει καὶ πρόφασιν, οἱ δ᾽ ἄνθρωποι κιτ.Ἀ. MY emendation: φύσιν μὲν ἔχει καὶ τὰ λοιπὰ νοσήματα ὅθεν γίνεται φύσιν τε αὐτὴ (αὐτὴν ι) καὶ πρόφασιν οἱ δ᾽ ἄνθρωποι θι: M has δὲ ἔοῦ τε and omits 8. The punctuation of @ is very erratic here. φύσιν μὲν ἔχει ἣν καὶ τὰ λοιπὰ νοσήματα, ὅθεν γίνεται. φύσιν δὲ αὐτῇ καὶ πρόφασιν οἱ ἄνθρωποι κ.τ.λ.
 Littré : φύσιν μὲν ἔχειν, ἣν καὶ τὰ λοιπὰ νοσήματα, ὅθεν γίγνεται. φύσιν δὲ αὐτῇ καὶ πρόφασιν οἱ ἄνθρωποι κ.τ.λ. Ermerins : φύσιν μὲν ἔχει καὶ τἄλλα νοσήματα Kal πρόφασιν ἕκαστα ὅθεν γίγνεται, φύσιν δὲ καὶ τοῦτο καὶ πρόφασιν' οἱ δ᾽ ἄνθρωποι κ.τ.λ.
 Reinhold: φύσιν μὲν ἔχει καὶ τᾶλλα νοσήματα, ὅθεν γίνεται, φύσιν δὲ καὶ αὕτη καὶ πρόφασιν" οἱ δ᾽ Wilamowitz.
 3. Μ omits τι πρῆγμα.
@@ -4093,7 +4280,8 @@ Reinhold: φύσιν μὲν ἔχει καὶ τᾶλλα νοσήματα, ὅ
 
 THE “SACRED: DISEASE
 
-I. I am about to discuss the disease called “sacred.” It is not, in my opinion, any more divine or more sacred than other diseases, but has a natural cause, and its supposed divine origin is due to men’s inexperience, and to their wonder at its peculiar character. Now while men continue to believe in its divine origin because they are at a loss to understand it, they really disprove its divinity by the facile method of healing which they adopt, consisting as it does of purifications and incantations, But if it is to be considered divine just because it is wonderful, there will be not one sacred disease but many, for I will show that other diseases are no less
+I. I am about to discuss the disease called
+“sacred.” It is not, in my opinion, any more divine or more sacred than other diseases, but has a natural cause, and its supposed divine origin is due to men’s inexperience, and to their wonder at its peculiar character. Now while men continue to believe in its divine origin because they are at a loss to understand it, they really disprove its divinity by the facile method of healing which they adopt, consisting as it does of purifications and incantations, But if it is to be considered divine just because it is wonderful, there will be not one sacred disease but many, for I will show that other diseases are no less
 
 1 T am by no means satisfied that the text I have given is correct, but I am sure that the received text is wrong.
 However, as our best manuscript has δ᾽ before ἄνθρωποι, probably φύσιν μὲν ἔχει is answered by of δ᾽ ἄνθρωποι ἐνόμισαν, in which case the intervening words are a gloss, or parts of a gloss. The fact is that φύσιν μὲν ἔχει, even without πρόφασιν, is enough to make clear the writer’s meaning, as we can see from the passage in Airs Waters Places, XXI1I.(Vol. I. p. 126), which was certainly in his mind: ἕκαστον δὲ αὐτῶν ἔχει φύσιν τὴν ἑωυτοῦ καὶ οὐδὲν ἄνευ φύσιος γίνεται. But ascholiast would be very tempted to round off the sentence, and in particular to explain πρόφασιν. Hence arose, I think, καὶ τὰ λοιπὰ νοσήματα and ὅθεν γίνεται. Whatever the correct reading may be, and this is uncertain, the sense of the passage is perfectly clear.
@@ -4123,7 +4311,8 @@ II. Ἐμοὶ δὲ δοκέουσιν οἱ πρῶτοι τοῦτο τὸ ν
 
 THE SACRED DISEASE, 1-11.
 
-wonderful and portentous, and yet nobody considers them sacred. For instance, quotidian fevers, tertians and quartans seem to me to be no less sacred and god-sent than this disease, but nobody wonders at them. Then again one can see men who are mad and delirious from no obvious cause, and committing many strange acts; while in their sleep, to my knowledge, many groan and shriek, others choke, others dart up and rush out of doors, being delirious until they wake, when they become as healthy and rational as they were before, though pale and weak; and this happens not once but many times, Many other instances, of various kinds, could be given, but time does not permit us to speak of each separately.
+wonderful and portentous, and yet nobody considers them sacred. For instance, quotidian fevers, tertians and quartans seem to me to be no less sacred and god-sent than this disease, but nobody wonders at them. Then again one can see men who are mad and delirious from no obvious cause, and committing many strange acts; while in their sleep, to my knowledge, many groan and shriek, others choke, others dart up and rush out of doors, being delirious until they wake, when they become as healthy and rational as they were before, though pale and weak; and this happens not once but many times,
+Many other instances, of various kinds, could be given, but time does not permit us to speak of each separately.
 
 II. My own view is that those who first attributed a sacred character to this malady were like the magicians, purifiers, charlatans and quacks of our own day, men who claim great piety and superior knowledge. Being ata loss, and having no treatment which would help, they concealed and sheltered themselves behind superstition, and called this illness sacred, in order that their utter ignorance might not be manifest. They added a plausible story, and established a method of treatment that secured their own position. They used purifications and incantations; they forbade the use of baths, and of many foods that are unsuitable for sick folk—of sea
 
@@ -4140,7 +4329,8 @@ II. My own view is that those who first attributed a sacred character to this ma
 
 νοσέουσιν ἐσθίειν: θαλασσίων μὲν τρίγλης, με- λανούρου, κεστρέος; ἐγχέλυος (οὗτοι γὰρ ἐπικη- ρότατοί εἰσιν),} κρεῶν δὲ αἰγείων ® καὶ ἐλάφων καὶ χοιρίων καὶ κυνὸς (ταῦτα γὰρ κρεῶν ταρᾶκτιΣ κώτατά ἐστι τῆς κοιλίης), ὀρνίθων δὲ ἀλεκτρυόνος καὶ τρυγόνος καὶ ὀτίδος, ἔτι δὲ ὅσα νομίζεται ἰσχυρότατα εἶναι, λαχάνων δὲ μίνθης, σκορόδου καὶ κρομμύων (δριμὺ γὰρ ἀσθενέοντι οὐδὲν συμ- φέρει), ἱμάτιον δὲ μέλαν μὴ ἔχειν (θανατῶδες γὰρ τὸ μέλαν), μηδὲ ἐν αἰρείῳ κατακεῖσθαι δέρ- ματι μηδὲ φορεῖν, μηδὲ πόδα ἐπὶ ποδὶ ἔχειν, μηδὲ χεῖρας ἐπὶ χειρὶ (πάντα γὰρ ταῦτα κωλύματα εἶναι). ταῦτα δὲ τοῦ θείου εἵνεκα προστιθέασιν, ὡς πλέον τι εἰδότες, καὶ ἄλλας προφάσιας λέ- γοντες, ὅπως, εἰ μὲν ὑγιὴς γένοιτο, αὐτῶν ἡ δόξα εἴη καὶ ἡ δεξιότης, εἰ δὲ ἀποθάνοι, ἐν ἀσφαλεῖ καθισταῖντο αὐτῶν αἱ ἀπολογίαι καὶ ἔχοιεν πρό- φασιν ὡς οὐδὲν αἴτιοί εἰσιν, ἀλλ᾽ οἱ θεοί: οὔτε γὰρ φαγεῖν οὔτε πιεῖν ἔδοσαν φάρμακον οὐδέν, οὔτε λουτροῖσι καθήψησαν, ὥστε δοκεῖν αἴτιοι εἶναι. ἐγὼ δὲ δοκέω Λιβύων ἂν τῶν τὴν μεσόγειον οἰκεόντων οὐδέν᾽ av’ ὑγιαίνειν, ὅτι ἐπ᾽ αἰγείοισι δέρμασι κατακέονται καὶ κρέασιν αἰγείοισι χρέονται," ἐπεὶ οὐκ ἔχουσιν οὔτε στρῶμα οὔτε ἱμάτιον οὔτε ὑπόδημα ὅ ὅ τι μὴ αἴγειόν ἐστιν" οὐ yap ἐστιν αὐτοῖς ἄλλο προβάτιον οὐδὲν ἢ αἶγες
 
-1 ἐπικηρότατοι θι: ἐπικαιρότατοι M, Littré, Ermerins, Reinhold. Some MSS. have of ἰχθύες after yap.
+1 ἐπικηρότατοι θι: ἐπικαιρότατοι M, Littré, Ermerins,
+Reinhold. Some MSS. have of ἰχθύες after yap.
 
 2 After aiyelwy @ adds καὶ τύρου αἰγείουι The MSS. vary at this point between adjectives and nouns, but the sense is quite plain.
 
@@ -4150,9 +4340,11 @@ II. My own view is that those who first attributed a sacred character to this ma
 
 THE SACRED DISEASE, 1.
 
-fishes: red mullet, black-tail, hammer and the eel (these are the most harmful sorts); the flesh of goats, deer, pigs and dogs (meats that disturb most the digestive organs) ; the cock, pigeon and bustard, with all birds that are considered substantial foods ; mint, leek and onion among the vegetables, as their pungent character is not at all suited to sick folk ; the wearing of black (black is the sign of death); not to lie on or wear goat-skin, not to put foot on foot or hand on hand (all which conduct is inhibitive).1_ These observances they impose because of the divine origin of the disease, claiming superior knowledge and alleging other causes, so that, should the patient recover, the reputation for cleverness may be theirs; but should he die, they may have a sure fund of excuses, with the defence that they are not at all to blame, but the gods. Having given nothing to eat or drink, and not having steeped their patients in baths, no blame can be laid, they say, upon them. Se I suppose that no Libyan dwelling in the interior can enjoy good health, since they lie on goat-skins and eat goats’ flesh, possessing neither coverlet nor cloak nor footgear that is not from the goat; in fact they possess no cattle save
+fishes: red mullet, black-tail, hammer and the eel
+(these are the most harmful sorts); the flesh of goats, deer, pigs and dogs (meats that disturb most the digestive organs) ; the cock, pigeon and bustard, with all birds that are considered substantial foods ; mint, leek and onion among the vegetables, as their pungent character is not at all suited to sick folk ; the wearing of black (black is the sign of death); not to lie on or wear goat-skin, not to put foot on foot or hand on hand (all which conduct is inhibitive).1_ These observances they impose because of the divine origin of the disease, claiming superior knowledge and alleging other causes, so that, should the patient recover, the reputation for cleverness may be theirs; but should he die, they may have a sure fund of excuses, with the defence that they are not at all to blame, but the gods. Having given nothing to eat or drink, and not having steeped their patients in baths, no blame can be laid, they say, upon them. Se I suppose that no Libyan dwelling in the interior can enjoy good health, since they lie on goat-skins and eat goats’ flesh, possessing neither coverlet nor cloak nor footgear that is not from the goat; in fact they possess no cattle save
 
-1 Here is probably a reference to ‘‘ binding” by sorcery, So Wilamowitz. But may not κωλύματα mean that if the patient follows the advice of the quacks an attack (so it is said) will be ‘‘ prevented ” ?
+1 Here is probably a reference to ‘‘ binding” by sorcery,
+So Wilamowitz. But may not κωλύματα mean that if the patient follows the advice of the quacks an attack (so it is said) will be ‘‘ prevented ” ?
 
 5 @ omits μηδέ.
 
@@ -4221,7 +4413,8 @@ THE SACRED DISEASE, ιν.
 it be by rites or by some cunning or practice that they can, according to the adepts, be effected, in any
 
 case I am sure that they are impious, and cannot believe that the gods exist or have any strength, and that they would not refrain from the most extreme actions. Wherein surely they are terrible in the eyes of the gods. For if a man by magic and sacrifice will bring the moon down, eclipse the sun, and cause storm and sunshine, I shall not believe that any of these things is divine, but human, seeing that the power of godhead is overcome and enslaved by the cunning of man. But perhaps what they profess is not true, the fact being that men, in need of a livelihood, contrive and devise many fictions of all sorts, about this disease among other things, putting the blame, for each form of the affection, upon a particular god.!
-If the patient imitate a goat, if he roar, or suffer convulsions in the right side, they say that the Mother of the Gods is to blame. If he utter a piercing and loud cry, they liken him to a horse and blame Poseidon. Should he pass some excrement, as often happens under the stress of the disease, the surname Enodia is applied. If it be more frequent and thinner, like that of birds, it is Apollo Nomius.
+If the patient imitate a goat, if he roar, or suffer convulsions in the right side, they say that the
+Mother of the Gods is to blame. If he utter a piercing and loud cry, they liken him to a horse and blame Poseidon. Should he pass some excrement, as often happens under the stress of the disease, the surname Enodia is applied. If it be more frequent and thinner, like that of birds, it is Apollo Nomius.
 If he foam at the mouth and kick, Ares has the
 
 1 Tf the sentence be retained which I have deleted as a gloss the general meaning will be: ‘‘ Again and again do they bethink themselves of this trick.”
@@ -4240,7 +4433,8 @@ MSS. M and @ have μεμίμηνται. Ermerins reads οὐ yap ἕν ἀλλ�
 
 , Ν \ a 2 v ? \ Ν ’ κτίξῃ, "Άρης τὴν αἰτίην ἔχει. οἷσι δὲ νυκτὸς δεί- ματα παρίσταται καὶ φόβοι καὶ παράνοιαι καὶ
 > ͵ > al / 1 \ / »"
-ἀναπηδήσιες ἐκ τῆς κλίνης καὶ φεύξιες ἔξω, « ΄ \ le ’ \ \ e ΄ > , Exdatns φασὶν εἶναι ἐπιβολὰς καὶ ἡρώων ἐφόδους. καθαρμοῖσί τε χρέονται καὶ ἐπαοιδῇσι, καὶ ἀνο- σιώτατόν τε καὶ ἀθεώτατον πρῆγμα ποιέουσιν, ὡς ἔμοιγε δοκεῖ: καθαίρουσι γὰρ τοὺς ἐχομένους τῇ νούσῳ αἵματί τε καὶ ἄλλοισι τοιούτοις ὥσπερ μίασμά TL ἔχοντας, ἢ ἀλάστορας, ἢ πε-
+ἀναπηδήσιες ἐκ τῆς κλίνης καὶ φεύξιες ἔξω, « ΄ \ le ’ \ \ e ΄ > ,
+Exdatns φασὶν εἶναι ἐπιβολὰς καὶ ἡρώων ἐφόδους. καθαρμοῖσί τε χρέονται καὶ ἐπαοιδῇσι, καὶ ἀνο- σιώτατόν τε καὶ ἀθεώτατον πρῆγμα ποιέουσιν, ὡς ἔμοιγε δοκεῖ: καθαίρουσι γὰρ τοὺς ἐχομένους τῇ νούσῳ αἵματί τε καὶ ἄλλοισι τοιούτοις ὥσπερ μίασμά TL ἔχοντας, ἢ ἀλάστορας, ἢ πε-
 
 \ ΄ » φαρμακευμένους ὃ ὑπὸ ἀνθρώπων, ἤ τι ἔργον ἀνόσιον εἰρημένου; ods ἐχρῆν τἀναντία. τού- των ποιεῖν, θύειν ὃ τε καὶ εὔχεσθαι καὶ ἐς τὰ ἱερὰ φέροντας ἱκετεύειν τοὺς θεούς: νῦν δὲ τούτων μὲν ποιέουσιν οὐδέν, καθαίρουσι. δέ. καὶ τὰ μὲν τῶν καθαρμῶν 3 yh κρύπτουσι, τὰ δὲ ἐς θάλασσαν 5 / \ δὲ > \ v » / 5 isd ἐμβάλλουσι, Ta δὲ ἐς τὰ ὄρεα ἀποφέρουσιν," ὅπη
 
@@ -4286,7 +4480,8 @@ Nay, even should it have been defiled or in any way injured through some differe
 
 1 The person is ‘‘ possessed,” as we say.
 
-alt καθαρμάτων be right, the translation will be ‘‘ refuse,” “‘off-scourings.” I am ‘not sure that my emendation is right, because what are καθαρμοὶ before the process of purification become καθάρματα afte erwards,
+alt καθαρμάτων be right, the translation will be ‘‘ refuse,”
+“‘off-scourings.” I am ‘not sure that my emendation is right, because what are καθαρμοὶ before the process of purification become καθάρματα afte erwards,
 
 S ῥύμμα θι: ἔρυμα M: ῥῦμα Reinhold.
 
@@ -4303,7 +4498,8 @@ S ῥύμμα θι: ἔρυμα M: ῥῦμα Reinhold.
 
 V. Τὸ δὲ νόσημα τοῦτο οὐδέν τί μοι δοκεῖ θειότερον εἶναι τῶν λοιπῶν, ἀλλὰ φύσιν ἔχει ἣν καὶ τὰ ἄλλα νοσήματα, καὶ πρόφασιν ὅθεν ἕκαστα γίνεται" 3 καὶ ἰητὸν εἶναι, καὶ οὐδὲν ἧσσον ἑτέρων, ὅ τι ἂν μὴ ἤδη ὑ ὑπὸ χρόνου πολλοῦ καταβεβιασμένον ἡ 7, ὥστε ἤδη 3 ἰσχυρότερον εἶναι τῶν φαρμάκων τῶν προσφερομένων. ἄρχεται δὲ ὥσπερ καὶ τἄλλα νοσήματα κατὰ γένος: εἰ γὰρ ἐκ φλεγματώδεος φλεγματώδης, καὶ ἐκ χολώδεος χολώδης γίνεται, καὶ ἐκ φθινώδεος φθινώδης, καὶ ἐκ σπληνώδεος σπληνώδης," τί κωλύει ὅτῳ πατὴρ ἢ μήτηρ εἴχετο νοσήματι, τούτῳ ὃ καὶ τῶν ἐκγόνων ἔχεσθαί τινα; ὡς ὁ γόνος ἔρχεται πάντοθεν τοῦ σώματος, ἀπο τε τῶν “ὑγιηρῶν ὑγιηρός, καὶ ἀπὸ τῶν νοσερῶν νοσερός. ἕτερον δὲ
 
-1 ἀποδείκνυμεν Ermerins and Reinhold: ἀποδεικνύμενοι (δείκνυνται θι) MSS. Reinhold also reads οἵους for ὡς, an ingenious correction. In θ we have reuey and then a gap followed by δείκνυνται.
+1 ἀποδείκνυμεν Ermerins and Reinhold: ἀποδεικνύμενοι
+(δείκνυνται θι) MSS. Reinhold also reads οἵους for ὡς, an ingenious correction. In θ we have reuey and then a gap followed by δείκνυνται.
 
 2 From aad’ to ἀφαγνιούμενοι is omitted by @ but is found in M. Probably the eye of the scribe of @ passed from the first -wevor to the second.
 
@@ -4500,7 +4696,10 @@ The patient kicks when the air is shut off in the limbs, and cannot pass through
 
 ΠΕΡῚ IEPH= NOYZOY
 
-e ὦ fol \ fol rn ὁπόταν σκεδασθῇ κατὰ τὰς φλέβας Kal μιγῇ TO αἵματι πολλῷ ἐόντε καὶ θερμῷ, ἢν κρατηθῇ ef > / XN 7 e / \ οὕτως, ἐδέξαντο τὸν ἠέρα αἱ φλέβες, καὶ ἐφρόνησαν. \ , XI. Kal ὅσα μὲν σμικρὰ παιδία κατάληπτα r Ἂς γίνεται τῇ νούσῳ ταύτῃ, τὰ πολλὰ ἀποθνήσκει, ὴν πολὺ τὸ ῥεῦμα ἐπιγένηται καὶ νότιον: τὰ γὰρ / \ 7 > / ΄ / ἣν φλέβια λεπτὰ ἐόντα οὐ δύναται ὑποδέχεσθαι τὸ ig \ / \ / 5 oT > 7 φλέγμα ὑπὸ πάχεος καὶ πλήθεος, ἀλλ᾽ ἀποψύχε- ται καὶ πήγνυται τὸ αἷμα, καὶ οὕτως ἀποθνήσκει. x \ 2 / 3 \ b] ’ / \ / \ ἢν δὲ ὀλίγον ἢ καὶ ἐς ἀμφοτέρας τᾶς φλέβας τὸν ΄ ἡ \ KaTappoov ποιήσηται, ἢ ἐς Tas ἐπὶ θάτερα, , \ περιγίνεται ἐπίσημα éovtas ἢ yap στόμα I rx? \ x \ Ἃ > / e , παρέσπασται ἢ ὀφθαλμὸς ἢ χεὶρ ἢ αὐχὴν, ὁπόθεν ΩΝ Ν \ “ / rn ἂν τὸ φλέβιον πληρωθὲν τοῦ φλέγματος κρατηθῇ καὶ ἀπισχνανθῇ. τούτῳ οὖν τῷ φλεβίῳ ἀνάγκη ἀσθενέστερον εἶναι καὶ ἐνδεέστερον τοῦτο τοῦ /, \ / ’ \ \ ’ la σώματος τὸ βλαβέν: és δὲ τὸν πλείω χρόνον
+e ὦ fol \ fol rn ὁπόταν σκεδασθῇ κατὰ τὰς φλέβας Kal μιγῇ TO αἵματι πολλῷ ἐόντε καὶ θερμῷ, ἢν κρατηθῇ ef > / XN 7 e / \ οὕτως, ἐδέξαντο τὸν ἠέρα αἱ φλέβες, καὶ ἐφρόνησαν. \ ,
+XI. Kal ὅσα μὲν σμικρὰ παιδία κατάληπτα r Ἂς γίνεται τῇ νούσῳ ταύτῃ, τὰ πολλὰ ἀποθνήσκει, ὴν πολὺ τὸ ῥεῦμα ἐπιγένηται καὶ νότιον: τὰ γὰρ / \ 7 > / ΄ / ἣν φλέβια λεπτὰ ἐόντα οὐ δύναται ὑποδέχεσθαι τὸ ig \ / \ / 5 oT > 7 φλέγμα ὑπὸ πάχεος καὶ πλήθεος, ἀλλ᾽ ἀποψύχε- ται καὶ πήγνυται τὸ αἷμα, καὶ οὕτως ἀποθνήσκει. x \ 2 / 3 \ b] ’ / \ / \ ἢν δὲ ὀλίγον ἢ καὶ ἐς ἀμφοτέρας τᾶς φλέβας τὸν ΄ ἡ \
+KaTappoov ποιήσηται, ἢ ἐς Tas ἐπὶ θάτερα, , \ περιγίνεται ἐπίσημα éovtas ἢ yap στόμα
+I rx? \ x \ Ἃ > / e , παρέσπασται ἢ ὀφθαλμὸς ἢ χεὶρ ἢ αὐχὴν, ὁπόθεν ΩΝ Ν \ “ / rn ἂν τὸ φλέβιον πληρωθὲν τοῦ φλέγματος κρατηθῇ καὶ ἀπισχνανθῇ. τούτῳ οὖν τῷ φλεβίῳ ἀνάγκη ἀσθενέστερον εἶναι καὶ ἐνδεέστερον τοῦτο τοῦ /, \ / ’ \ \ ’ la σώματος τὸ βλαβέν: és δὲ τὸν πλείω χρόνον
 > an . ᾽ Ν Ν 4 > \ »Μ 5 /
 ὠφελεῖ ws ἐπὶ TO πολύ: οὐ γὰρ ETL ἐπίληπτον / Xx Ὁ » θῇ ὃ Ν "ὃ ᾿ ig \ fol γίνεται, ἢν ἅπαξ ἐπισημανθῇ, διὰ τόδε: ὑπὸ τῆς id nr ἀνάγκης ταύτης αἱ φλέβες αἱ λοιπαὶ κακοῦνται καὶ μέρος τι συνισχναίνονται, ws) τὸν μὲν ἠέρα δέχεσθαι, τοῦ δὲ φλέγματος τὸν κατάρροον μηκέτι , fal / ὁμοίως ἐπικαταρρεῖν: ἀσθενέστερα μέντοι" τὰ , be AN 3 n lal la e μέλεα εἰκὸς εἰναι, των φλεβῶν κακωθεισῶν. οἷσι yf / a δ᾽ ἂν βόρειόν τε καὶ πάνυ ὀλίγον παραρρυῆ καὶ ἐς τὰ δεξιά, ἀσήμως περιγίνονται" κίνδυνος δὲ συντραφῆναι καὶ συναυξηθῆναι, ἢν μὴ θεραπευ- θῶσι τοῖσιν ἐπιτηδείοισιν.: τοῖσι μὲν οὖν παιδίοισιν οὕτω γίνεται, ἢ ὅτι τούτων ἐγγυτάτω. 1 ὡς Μ: ὥστεθ. 2 After μέντοι both M and @ have ὁμοίως. It is omitted in
 162
@@ -4527,13 +4726,16 @@ XII. Τοὺς δὲ πρεσβυτέρους οὐκ ἀποκτείνει, ὅ
 
 ΧΗΙ. "Es δὲ τὰ δεξιὰ μᾶλλον καταρρεῖ ἢ ἐς τὰ ἀριστερά, ὅτι αἱ φλέβες ἐπικοιλότεραί 3 εἰσι καὶ πλέονες ἢ ἐν τοῖς ἀριστεροῖς. ἐπικαταρρεῖ δὲ καὶ ἀποτήκεται τοῖσι μὲν παιδίοισι μάλιστα, οἷς ἂν διαθερμανθῇ ἡ κεφαλὴ ἦν τε ὑπὸ ἡλίου, ἤν τε ὑπὸ πυρός, καὶ ἐξαπίνης φρίξῃ ὁ ἐγκέ-
 
-1 διὸ οὐ Ermerins, Reinhold: ἅ οὐ @: ὅτι οὐ M: ἃ οὐδὲ Littre. 2 ἀπέφραξε θ: ἀπέπνιξε M.
+1 διὸ οὐ Ermerins, Reinhold: ἅ οὐ @: ὅτι οὐ M: ἃ οὐδὲ
+Littre.
+2 ἀπέφραξε θ: ἀπέπνιξε M.
 8. Before ἐπικοιλότεραι Ermerins adds ἐνταῦθα.
 4 After ἀριστέροις @ has ὅτι ἀπὸ τοῦ ἥπατος (αἵματος pu)
 
 164
 
-THE SACRED DISEASE, xu.—x1n, XII. Older people are not killed by an attack of
+THE SACRED DISEASE, xu.—x1n,
+XII. Older people are not killed by an attack of
 
 the disease, nor are they distorted ; for their veins are capacious and full of hot blood, so that the phlegm cannot gain the mastery, nor chill the blood so as to congeal it; but is itself quickly mastered by the blood and mixed with it. So the veins admit the air, intelligence is present, and the symptoms already mentioned attack less violently because the patient is strong. When this disease attacks very old people it kills or paralyses them, the reason being that their veins are emptied, and their blood is scanty, thin and watery. Now if the flux be copious and in winter, death results; for it chokes respiration and congeals the blood should the flux take place to both sides. If on the other hand the flux be to one side only it causes paralysis; for the thin, cold, scanty blood cannot master the phlegm, but is itself mastered and congealed, so that those parts are powerless where the blood has been corrupted.
 
@@ -4608,7 +4810,8 @@ XIV. But when the disease dates from infancy and has grown and been nourished wi
 
 XV. “Ὅσοι δὲ ἤδη ἐθάδες εἰσὶ τῇ νούσῳ, πτρογινώ- σκουσιν ὅταν μέλλωσι λήψεσθαι, καὶ φεύγουσιν ἐκ τῶν ἀνθρώπων, ἣν μὲν ἐγγὺς ἡ αὐτῷ τὰ οἰκία," οἴκαδε, ἣν δὲ μή, ἐς τὸ ἐρημότατον, ὅπη μέλ- λουσιν αὐτὸν ἐλάχιστοι ὄψεσθαι πεσόντα, εὐθὺς τε ἐγκαλύπτεται" τοῦτο δὲ ποιεῖ ὑπ᾽ αἰσχύνης τοῦ πάθεος καὶ οὐχ ὑπὸ φόβου, ὡς οἱ πολλοὶ νομίζουσι, τοῦ δαιμονίου. τὰ δὲ παιδάρια τὸ μὲν πρῶτον πίπτουσιν ὅπη ἂν τύχωσιν ὑπὸ ἀηθίης: ὅταν δὲ πολλάκις 3 κατάληπτοι, γένωνται, ἐπειδὰν προαίσθωνται, φεύγουσι παρὰ τὰς μη- τέρας ἢ παρὰ ἄλλον ὅντινα μάλιστα γινώσκουσιν, ὑπὸ δέους καὶ φόβου τῆς πάθης: τὸ yap αἰσχύ- νεσθαι 4 οὔπω γινώσκουσιν.
 
-XVI. ᾿ἂν δὲ τῇσι μεταβολῇσι τῶν πνευμάτων διὰ τάδε φημὶ ἐπιλήπτους γίνεσθαι, καὶ μάλιστα τοῖσι νοτίοισιν, ἔπειτα τοῖσι βορείοισιν, ἔπειτα τοῖσι λοιποῖσι πνεύμασι" ταῦτα γὰρ τῶν λοιπῶν πνευμάτων ἰσχυρότατά ἐστι καὶ ἀλλήλοις ἐ ἐναντιώ- Tata κατὰ τὴν στάσιν καὶ κατὰ τὴν δύναμιν. ὁ μὲν γὰρ βορέης συνίστησι τὸν ἠέρα καὶ τὸ θολερόν τε καὶ τὸ νοτῶδες ἐκκρίνει καὶ λαμπρόν τε καὶ διαφανέα ποιεῖ: κατὰ δὲ τὸν αὐτὸν τρόπον καὶ τἄλλα πάντα ἐκ τῆς θαλάσσης ἀρξάμενα ὃ καὶ τῶν ἄλλων ὑδάτων" ἐκκρίνει γὰρ ἐξ ἁ ἁπάντων τὴν νοτίδα καὶ τὸ δνοφερόν, καὶ ἐξ αὐτῶν τῶν ἀνθρώπων, διὸ καὶ ὑγιηρότατός ἐστι τῶν ἀνέμων.
+XVI. ᾿ἂν δὲ τῇσι μεταβολῇσι τῶν πνευμάτων διὰ τάδε φημὶ ἐπιλήπτους γίνεσθαι, καὶ μάλιστα τοῖσι νοτίοισιν, ἔπειτα τοῖσι βορείοισιν, ἔπειτα τοῖσι λοιποῖσι πνεύμασι" ταῦτα γὰρ τῶν λοιπῶν πνευμάτων ἰσχυρότατά ἐστι καὶ ἀλλήλοις ἐ ἐναντιώ-
+Tata κατὰ τὴν στάσιν καὶ κατὰ τὴν δύναμιν. ὁ μὲν γὰρ βορέης συνίστησι τὸν ἠέρα καὶ τὸ θολερόν τε καὶ τὸ νοτῶδες ἐκκρίνει καὶ λαμπρόν τε καὶ διαφανέα ποιεῖ: κατὰ δὲ τὸν αὐτὸν τρόπον καὶ τἄλλα πάντα ἐκ τῆς θαλάσσης ἀρξάμενα ὃ καὶ τῶν ἄλλων ὑδάτων" ἐκκρίνει γὰρ ἐξ ἁ ἁπάντων τὴν νοτίδα καὶ τὸ δνοφερόν, καὶ ἐξ αὐτῶν τῶν ἀνθρώπων, διὸ καὶ ὑγιηρότατός ἐστι τῶν ἀνέμων.
 
 1 ἢ αὐτῷ τὰ οἰκία θ: αὐτῶν ὁ οἶκος ἔῃ M. 2 Tiere θ adds καὶ,
 
@@ -4796,7 +4999,8 @@ The author can distinguish between αἴσθησις and φρόνησις.
 XX. Αὕτη δὲ ἡ νοῦσος ἡ ἱερὴ καλεομένη ἀπο τῶν αὐτῶν προφασίων γίνεται ἀφ᾽ ὧν" καὶ αἱ λοιπαὶ ἀπὸ τῶν προσιόντων καὶ ἀπιόντων, καὶ ψύχεος καὶ ἡλίου καὶ πνευμάτων μεταβαλλο- μένων τε καὶ οὐδέποτε ἀτρεμιζόντων. ταῦτα ἐστὶ θεῖα, ὥστε μηδὲν Set” ἀποκρίνοντα τὸ νόσημα θειότερον τῶν λοιπῶν νομίσαι, ἀλλὰ πάντα θεῖα καὶ πάντα ἀνθρώπινα: φύσιν δὲ ἕκαστον ἔχει καὶ δύναμιν ἐφ᾽ ἑωυτοῦ, καὶ οὐδὲν ἄπορόν ἐστιν οὐδὲ ἀμήχανον: ἀκεστά τε τὰ πλεῖστά ἐστι τοῖς αὐτοῖσι τούτοισιν ad’ ὧν καὶ γίνεται. ἕτερον γὰρ ἑτέρῳ τροφή ἐστι, τοτὲ δὲ καὶ κάκωσις. τοῦτο οὖν δεῖ τὸν ἰητρὸν ἐπίστασθαι, ὅπως τὸν καιρὸν διαγινώσκων ἑκάστου τῷ μὲν ἀποδώσει τὴν τροφὴν καὶ αὐξήσει,
 
 - \ > 4 \ ’ \ \ ‘ >
-τῷ δὲ ἀφαιρήσει καὶ κακώσει. χρὴ γὰρ καὶ ἐν TUT TH νουδῷ" καὶ εν τῇσιν ἄλλῃσιν ἀἁπάσῃσι μὴ αὔξειν τὰ νοσήματα, ἀλλὰ τρύχειν προσφέ- ροντα τῇ νούσῳ τὸ πολεμιώτατον ἑ ἑκάστῃ καὶ μὴ τὸ σύνηθες" ὑπὸ μὲν γὰρ τῆς συνηθείης θάλλει καὶ αὔξεται, ὑπὸ δὲ τοῦ πολεμίου φθίνει. τε καὶ ἀμαυροῦται. ὅστις δὲ ἐπίσταται ἐν ἀνθρώποισι ξηρὸν καὶ ὑγρὸν ποιεῖν, καὶ ψυχρόν καὶ θερμόν, ὑπὸ διαίτης, οὗτος καὶ ταύτην τὴν νοῦσον ἰῷτο ἄν, εἰ τοὺς καιροὺς διαγινώσκοι τῶν συμφερόντων, ἄνευ καθαρμῶν καὶ μαγείης.3
+τῷ δὲ ἀφαιρήσει καὶ κακώσει. χρὴ γὰρ καὶ ἐν
+TUT TH νουδῷ" καὶ εν τῇσιν ἄλλῃσιν ἀἁπάσῃσι μὴ αὔξειν τὰ νοσήματα, ἀλλὰ τρύχειν προσφέ- ροντα τῇ νούσῳ τὸ πολεμιώτατον ἑ ἑκάστῃ καὶ μὴ τὸ σύνηθες" ὑπὸ μὲν γὰρ τῆς συνηθείης θάλλει καὶ αὔξεται, ὑπὸ δὲ τοῦ πολεμίου φθίνει. τε καὶ ἀμαυροῦται. ὅστις δὲ ἐπίσταται ἐν ἀνθρώποισι ξηρὸν καὶ ὑγρὸν ποιεῖν, καὶ ψυχρόν καὶ θερμόν, ὑπὸ διαίτης, οὗτος καὶ ταύτην τὴν νοῦσον ἰῷτο ἄν, εἰ τοὺς καιροὺς διαγινώσκοι τῶν συμφερόντων, ἄνευ καθαρμῶν καὶ μαγείης.3
 
 1 @ omits ἀφ᾽ ὧν, perhaps rightly.
 
@@ -4815,7 +5019,8 @@ Tor in this disease as in all others it is necessary, not to increase the illnes
 
 i T
 
-glosses ; Thy τοιαύτην μεταβολὴν καὶ δύναμιν after ἀνθρώποισι, after διαίτης the words τὸν ἄνθρωπον, and for μαγείης the phrase μαγευμάτων καὶ πάσης ἄλλης βαναυσίης τοιαύτης. I have kept the readings of @, merely changing the ποιέει of this MS. to ποιεῖν. The reading of M is ὑγρὸν καὶ ξηρὸν ποιέειν, καὶ θερμὸν καὶ ψυχρὸν ὑπὸ διαίτης, οὗτος καὶ ταύτην τὴν νοῦσον ἰῶτο ἄν, εἰ τοὺς καιροὺς διαγινώσκοι τῶν ξυμφερόντων, ἄνευ καθαρμῶν καὶ μαγευμάτων καὶ πάσης τῆς τοιαύτης βαναυσίης.
+glosses ; Thy τοιαύτην μεταβολὴν καὶ δύναμιν after ἀνθρώποισι, after διαίτης the words τὸν ἄνθρωπον, and for μαγείης the phrase μαγευμάτων καὶ πάσης ἄλλης βαναυσίης τοιαύτης. I have kept the readings of @, merely changing the ποιέει of this
+MS. to ποιεῖν. The reading of M is ὑγρὸν καὶ ξηρὸν ποιέειν, καὶ θερμὸν καὶ ψυχρὸν ὑπὸ διαίτης, οὗτος καὶ ταύτην τὴν νοῦσον ἰῶτο ἄν, εἰ τοὺς καιροὺς διαγινώσκοι τῶν ξυμφερόντων, ἄνευ καθαρμῶν καὶ μαγευμάτων καὶ πάσης τῆς τοιαύτης βαναυσίης.
 
 183
 
@@ -4830,7 +5035,8 @@ os δα ἢ} beat? » Shaiwa ἢ nangetb. adi tue, ps + boost ons aie soa Star f
 
 Δ6{} τα ἔγχε 100 Hh, “αὶ ᾿ "Διο διβδὴ ἡ 10s
 
-ν ; Ὗ Tor DOOL, ἀρ Ὁ ΠΙΠῚ sar
+ν ; Ὗ
+Tor DOOL, ἀρ Ὁ ΠΙΠῚ sar
 
 ἔν 1 ἐπι
 
@@ -4858,9 +5064,16 @@ A
 
 » 7 ΒΕ & 4 ΠῚ Ἔ 4
 - Ἀ τ
-Ω͂ 17 4a “ 73 "εἰ Α sp . I ' ᾿ s) ᾿ ᾿ } "Ἱ ͵ . + WAS, “Te ¥ ry) A
+Ω͂ 17 4a “ 73
+"εἰ Α sp . I '
+᾿ s) ᾿ ᾿ } "Ἱ ͵
+. +
+WAS, “Te ¥ ry) A
 A
-‘ { “ Ψ Uy i ] . tov" ae 25 ΕἾ Ty : “ Z ν J mA
+‘ { “ Ψ
+Uy i ] . tov" ae
+25 ΕἾ Ty : “
+Z ν J mA
 
 Pre AAR E
 
@@ -4892,7 +5105,8 @@ The two most striking characteristics of 716 Art are an attenuated logic and a f
 When, however, we attempt to advance further than this we are met by serious difficulties.
 Gomperz, relying among other things upon the second chapter, declares that the author must have been Protagoras. Professor Taylor,! relying on the same chapter, calls him an adherent of the Eleatic doctrine of being. The key-sentence to this chapter, “Things that exist are seen and are known; things that do not exist are neither seen nor known,” does not seem strikingly either Protagorean or Eleatic; indeed in its context it does not seem to have any metaphysical reference at all, but merely points out the absurdity of denying the obvious.
 
-The writer of Epidemics IT, was known in Abdera, the native town of Protagoras, and the two men may well have met. There is, on the whole, some evidence that Gomperz is right. On the other hand, almost as good a case could be made out for considering the author to be Hippias. In the Protagoras Plato represents him as making a speech 2
+The writer of Epidemics IT, was known in Abdera, the native town of Protagoras, and the two men may well have met. There is, on the whole, some evidence that Gomperz is right. On the other hand, almost as good a case could be made out for considering the author to be Hippias. In the
+Protagoras Plato represents him as making a speech 2
 
 1 Varia Socratica, p. 225. 2337 C-338 B.
 
@@ -4900,8 +5114,13 @@ The writer of Epidemics IT, was known in Abdera, the native town of Protagoras, 
 
 INTRODUCTION
 
-full of sophistic rhetoric, and insisting on the contrast between φύσις and νόμος, besides containing the word εἶδος, which occurs so frequently in The Art as to be almost a peculiarity. In the same dialogue Protagoras slyly criticizes? Hippias for making “the arts” instruments of education, the implication being that they were considered of great importance by Hippias but were slighted by Protagoras. The first sentence of Zhe Art refers to those who “make an art of vilifying the arts in order to show off their learning.” We should not be surprised to find that it was the famous polymath who took up the cudgels in defence of medicine, but the evidence is much too slight to warrant any conclusion being drawn. It is nevertheless curious, to say the least, to find that Gomperz notices a magisterial complacency and pedagogic self-confidence in T’he Art, which are the very traits we observe® in the Platonic Hippias.
-The irony of Gomperz’s position is all the greater in that he attributes to the author of Zhe Art “ encyclopaedic learning,’ to which Protagoras could lay no claim, though it is a commonplace to attribute it to Hippias. Here the matter must be left, in that tantalizing uncertainty which darkens so many of the questions springing out of the study of the Hippocratic collection. We may, however, with some confidence put the date of The Art in the great sophistic period, namely the end of the fifth century B.c. It is in Erotian’s list.
+full of sophistic rhetoric, and insisting on the contrast between φύσις and νόμος, besides containing the word εἶδος, which occurs so frequently in The
+Art as to be almost a peculiarity. In the same dialogue Protagoras slyly criticizes? Hippias for making “the arts” instruments of education, the implication being that they were considered of great importance by Hippias but were slighted by
+Protagoras. The first sentence of Zhe Art refers to those who “make an art of vilifying the arts in order to show off their learning.” We should not be surprised to find that it was the famous polymath who took up the cudgels in defence of medicine, but the evidence is much too slight to warrant any conclusion being drawn. It is nevertheless curious, to say the least, to find that
+Gomperz notices a magisterial complacency and pedagogic self-confidence in T’he Art, which are the very traits we observe® in the Platonic Hippias.
+The irony of Gomperz’s position is all the greater in that he attributes to the author of Zhe Art
+“ encyclopaedic learning,’ to which Protagoras could lay no claim, though it is a commonplace to attribute it to Hippias. Here the matter must be left, in that tantalizing uncertainty which darkens so many of the questions springing out of the study of the
+Hippocratic collection. We may, however, with some confidence put the date of The Art in the great sophistic period, namely the end of the fifth century B.c. It is in Erotian’s list.
 
 1 See The Art, Chapter II (end). 2 318 E.
 
@@ -4913,7 +5132,8 @@ INTRODUCTION
 
 Manuscripts AND EpITIONS
 
-The chief manuscripts are A and M, and the book is also included in many of the inferior manuscripts. It has been edited with great learning and enthusiasm by Gomperz.t Many interesting remarks will also be found in the first volume of the same author’s Greek Thinkers. 1 have not thought it necessary, after the labours of Gomperz, to record all the readings of A and M, and a similar remark applies to Breaths, which has been ably edited by Nelson.
+The chief manuscripts are A and M, and the book is also included in many of the inferior manuscripts. It has been edited with great learning and enthusiasm by Gomperz.t Many interesting remarks will also be found in the first volume of the same author’s Greek Thinkers. 1 have not thought it necessary, after the labours of Gomperz, to record all the readings of A and M, and a similar remark applies to Breaths, which has been ably edited by
+Nelson.
 
 1 Die Apologie der Heilkunst von Theodor Gomperz. Zweite durchgesehene Auflage, Leipzig, 1910.
 
@@ -4927,7 +5147,8 @@ VOI. 11 I
 
 ΠΕΡῚ ΤΕΧΝΗΣ
 
-I. Εἰσί τινες οἱ τέχνην πεποίηνται τὸ τὰς τέχνας αἰσχροεπεῖν, ὡς μὲν οἴονται οὐ τοῦτο διαπρησσόμενοι ὃ ἐγὼ λέγω, ἀλλ᾽ ἱστορίης οἰκείης ἐπίδειξιν ποιεύμενοι. ἐμοὶ δὲ τὸ μέν τι τῶν μὴ εὑρημένων ἐξευρίσκειν, ὅ τι καὶ εὑρεθὲν κρέσσον ἢ ἢ ἀνεξεύρετον, συνέσιος δοκεῖ ἐπιθύ- μημά τε καὶ ἔργον εἶναι, καὶ τὸ τὰ ἡμίεργα ἐς τέλος ἐξεργάζεσθαι ὡσαύτως: τὸ δὲ λόγων οὐ καλῶν τέχνῃ τὰ τοῖς ἄλλοις εὑρημένα αἰσχύνειν προθυμεῖσθαι, ἐπανορθοῦντα μὲν μηδέν, διαβἀλ- λοντα δὲ τὰ τῶν εἰδότων πρὸς τοὺς μὴ εἰδότας ἐξευρήματα, οὐκέτι συνέσιος δοκεῖ ἐπιθύμημά τε καὶ ἔργον εἶναι, ἀλλὰ κακαγγελίη μᾶλλον φύσιος ἢ ἀτεχνίη: μούνοισι γὰρ δὴ τοῖσιν ἀτέχνοισιν ἡ ἐργασίη αὕτη ἁρμόζει, φιλοτιμεομένων μέν, οὐδαμὰ δὲ δυναμένων κακίῃ ὑπουργεῖν ἐς τὸ τὰ τῶν πέλας ἔργα ἢ ὀρθὰ ἐόντα διαβάλλειν, ἢ οὐκ ὀρθὰ μωμεῖσθαι. τοὺς μὲν οὖν ἐς τὰς ἄλλας τέχνας τούτῳ τῷ τρόπῳ ἐμπίπτοντας, οἷσι μέλει τε, καὶ ὧν μέλει, οἱ δυνάμενοι κωλυόντων" ὁ δὲ παρεὼν λόγος τοῖσιν ἐς ἰητρικὴν οὕτως ἐμπο- ρευομένοις ἐναντιώσεται, θρασυνόμενος μὲν διὰ τούτους οὺς ψέγει, εὐπορέων δὲ διὰ τὴν τέχνην A 5 Mirek , : ,
+I. Εἰσί τινες οἱ τέχνην πεποίηνται τὸ τὰς τέχνας αἰσχροεπεῖν, ὡς μὲν οἴονται οὐ τοῦτο διαπρησσόμενοι ὃ ἐγὼ λέγω, ἀλλ᾽ ἱστορίης οἰκείης ἐπίδειξιν ποιεύμενοι. ἐμοὶ δὲ τὸ μέν τι τῶν μὴ εὑρημένων ἐξευρίσκειν, ὅ τι καὶ εὑρεθὲν κρέσσον ἢ ἢ ἀνεξεύρετον, συνέσιος δοκεῖ ἐπιθύ- μημά τε καὶ ἔργον εἶναι, καὶ τὸ τὰ ἡμίεργα ἐς τέλος ἐξεργάζεσθαι ὡσαύτως: τὸ δὲ λόγων οὐ καλῶν τέχνῃ τὰ τοῖς ἄλλοις εὑρημένα αἰσχύνειν προθυμεῖσθαι, ἐπανορθοῦντα μὲν μηδέν, διαβἀλ- λοντα δὲ τὰ τῶν εἰδότων πρὸς τοὺς μὴ εἰδότας ἐξευρήματα, οὐκέτι συνέσιος δοκεῖ ἐπιθύμημά τε καὶ ἔργον εἶναι, ἀλλὰ κακαγγελίη μᾶλλον φύσιος ἢ ἀτεχνίη: μούνοισι γὰρ δὴ τοῖσιν ἀτέχνοισιν ἡ ἐργασίη αὕτη ἁρμόζει, φιλοτιμεομένων μέν, οὐδαμὰ δὲ δυναμένων κακίῃ ὑπουργεῖν ἐς τὸ τὰ τῶν πέλας ἔργα ἢ ὀρθὰ ἐόντα διαβάλλειν, ἢ οὐκ ὀρθὰ μωμεῖσθαι. τοὺς μὲν οὖν ἐς τὰς ἄλλας τέχνας τούτῳ τῷ τρόπῳ ἐμπίπτοντας, οἷσι μέλει τε, καὶ ὧν μέλει, οἱ δυνάμενοι κωλυόντων" ὁ δὲ παρεὼν λόγος τοῖσιν ἐς ἰητρικὴν οὕτως ἐμπο- ρευομένοις ἐναντιώσεται, θρασυνόμενος μὲν διὰ τούτους οὺς ψέγει, εὐπορέων δὲ διὰ τὴν τέχνην
+A 5 Mirek , : ,
 
 ἡ βοηθεῖ, δυνάμενος δὲ διὰ σοφίην 7) πεπαίδευται.
 
@@ -4967,7 +5188,8 @@ IIL. Περὶ μὲν οὖν τούτων εἴ γέ τις μὴ ἱκανῶ
 
 THE ART, 1-11.
 
-there is no art which does not exist; in fact it is absurd to regard as non-existent one of the things that exist. Since what substance could there be of non-existents, and who could behold them and declare that 1 they exist? For if really it be possible to see the non-existent, as it is to see the existent, I do not know how a man could regard as nonexistent what he can both see with his eyes and with his mind think that! it exists. Nay, it cannot be so; but the existent is always seen and known, and the non-existent is neither seen nor known.
+there is no art which does not exist; in fact it is absurd to regard as non-existent one of the things that exist. Since what substance could there be of non-existents, and who could behold them and declare that 1 they exist? For if really it be possible to see the non-existent, as it is to see the existent,
+I do not know how a man could regard as nonexistent what he can both see with his eyes and with his mind think that! it exists. Nay, it cannot be so; but the existent is always seen and known, and the non-existent is neither seen nor known.
 Now reality is known when the arts have been already revealed, and there is no art which is not seen as the result of? some real essence.’ I for my part think that the names also of the arts have been given them because of their real essences; for it is absurd—nay impossible—to hold that real essences spring from names. For names are conventions, but real essences are not conventions but the offspring of nature.
 
 III. As to this subject in general, if it is not sufficiently understood from what I have said, other treatises will give clearer instruction. I will now turn to medicine, the subject of the present treatise, and set forth the exposition of it. First I will define what I conceive medicine to be. In general terms, it is to do away with the sufferings of the sick, to lessen the violence of their diseases, and to retuse to treat those who are overmastered by their diseases, realizing that in such cases medicine is powerless, That medicine fulfils these conditions,
@@ -5002,7 +5224,8 @@ THE ART, im.-1v.
 
 and is able constantly to fulfil them, will be the subject of my treatise from this point. In the exposition of the art I shail at the same time refute the arguments of those who think to shame it, and 1 shall do so just in those points where severally they believe they achieve some success.
 
-IV. The beginning of my discourse is a point which will be conceded by all. It is conceded that of those treated by medicine some are healed. But because not all are healed the art is blamed, and those who malign it, because there are some who succumb to diseases, assert that those who escape do so through luck and not through the art. Now I, too, do not rob luck of any of ‘its prerogatives,! but I am nevertheless of opinion that when diseases are badly treated ill-luck generally follows, and good luck when they are treated well. Again, how is it possible for patients to attribute their recoveries to anything else except the art, seeing that it was by using it and serving it that they recovered? For in that they committed themselves to the art they showed their unwillingness to behold nothing but the reality of luck, so that while freed from dependence upon luck they are not freed from dependence upon the art. For in that they committed themselves with confidence to the art, they thereby acknowledged also its reality, and when its work was accomplished they recognized its power.
+IV. The beginning of my discourse is a point which will be conceded by all. It is conceded that of those treated by medicine some are healed. But because not all are healed the art is blamed, and those who malign it, because there are some who succumb to diseases, assert that those who escape do so through luck and not through the art. Now
+I, too, do not rob luck of any of ‘its prerogatives,! but I am nevertheless of opinion that when diseases are badly treated ill-luck generally follows, and good luck when they are treated well. Again, how is it possible for patients to attribute their recoveries to anything else except the art, seeing that it was by using it and serving it that they recovered? For in that they committed themselves to the art they showed their unwillingness to behold nothing but the reality of luck, so that while freed from dependence upon luck they are not freed from dependence upon the art. For in that they committed themselves with confidence to the art, they thereby acknowledged also its reality, and when its work was accomplished they recognized its power.
 
 gested by θεήσασθαι So Gomperz, who translates ‘‘das nackte Antlitz des Zufalls wollten sie nicht erschauen.” Or is it ‘‘essence,” as A. E. Taylor thinks (Varia Socratica, p. 226, where τὸ τῆς τύχης εἶδος is equated with 4 τύχη).
 Though I translate εἶδος by ‘‘reality” I think that the meaning ‘‘ form,” ‘‘face” is not excluded.
@@ -5052,7 +5275,8 @@ The cure has its cause, e.g. a bath or a sleep, and the fact that the cure follo
 
 ὠφελῆσθαι καὶ τὰ τῷ βεβλάφθαι ὡρισμένα οὐ πᾶς ἱκανὸς γνῶναι" εἰ τοίνυν ἐπιστήσεται ἢ ἐπαινεῖν ἢ ψέγειν ὁ νοσήσας τῶν διαιτημάτων τι οἷσιν ὑγιάσθη, πάντα ταῦτα τῆς ἰητρικῆς." καὶ ἔστιν οὐδὲν ἧσσον τὰ ἁμαρτηθέντα τῶν ὠφελησάντων μαρτύρια τῇ τέχνῃ ἐς τὸ εἶναι" τὰ μὲν γὰρ ὠφελήσαντα τῷ ὀρθῶς προσενεχθῆναι ὠφέλησαν, τὰ δὲ βλάψαντα τῷ μηκέτι ὀρθῶς προσενεχθῆναι ἔβλαψαν. καίτοι. ὅπου τό τε ὀρθὸν καὶ τὸ μὴ ὀρθὸν ὅρον. ἔχει ἑκάτερον, πῶς τοῦτο οὐκ ἂν τέχνη εἴη.; τοῦτο γὰρ ἔγωγέ φημι ἀτεχνίην εἶναι, ὅπου μήτε ὀρθὸν ἔν: μηδὲν μήτε οὐκ ὀρθόν: ὅπου δὲ τούτων ἔνεστιν ἑκάτερον, οὐκέτι ἂν τοῦτο ἔργον ἀτεχνίης εἴη.
 
-VI. "Ere τοίνυν εἰ μὲν ὑπὸ φαρμάκων τῶν τε καθαιρόντων καὶ τῶν ἱστάντων ἡ ἴησις τῇ τε ἰητρικἢ καὶ τοῖσιν ἰητροῖσι μοῦνον ἐγίνετο, ἀσθενὴς ἣν ἂν ὁ ἐμὸς λόγος" νῦν δὲ φαίνονται τῶν ἰητρῶν οἱ μάλιστα ἐπαινεόμενοι καὶ διαιτή- μασιν ἰώμενον καὶ ἄλλοισί γε εἴδεσιν, ἃ οὐκ av TLS pain, μὴ ὅτι ἰητρός, ἀλλ᾽ οὐδὲ ἰδιώτης a ἄνεπι- στήμων ἀκούσας, μὴ οὐ τῆς τέχνης εἶναι. ὅπου οὖν οὐδὲν οὔτ᾽ ἐν τοῖς ἀγαθοῖσι τῶν ἰητρῶν οὔτ᾽ ἐν τῇ ἰητρικῇ αὐτῇ ἀχρεῖόν ἐστιν, ἀλλ᾽ ἐν τοῖσι πλείστοισι τῶν τε φυομένων καὶ τῶν ποιευμένων ἔνεστι τὰ εἴδεα τῶν θεραπειῶν καὶ τῶν φαρμάκων, οὐκ ἔστιν ἔτι οὐδενὶ τῶν ἄνευ ἰητροῦ ὑγιαζομένων τὸ αὐτόματον αἰτιήσασθαι ὀρθῷ λόγῳ: τὸ μὲν γὰρ αὐτόματον οὐδὲν φαίνεται ἐὸν ἐλεγχόμενον' πᾶν γὰρ τὸ γινόμενον διά τι εὑρίσκοιτ᾽ ἂν γινό-
+VI. "Ere τοίνυν εἰ μὲν ὑπὸ φαρμάκων τῶν τε καθαιρόντων καὶ τῶν ἱστάντων ἡ ἴησις τῇ τε ἰητρικἢ καὶ τοῖσιν ἰητροῖσι μοῦνον ἐγίνετο, ἀσθενὴς ἣν ἂν ὁ ἐμὸς λόγος" νῦν δὲ φαίνονται τῶν ἰητρῶν οἱ μάλιστα ἐπαινεόμενοι καὶ διαιτή- μασιν ἰώμενον καὶ ἄλλοισί γε εἴδεσιν, ἃ οὐκ av
+TLS pain, μὴ ὅτι ἰητρός, ἀλλ᾽ οὐδὲ ἰδιώτης a ἄνεπι- στήμων ἀκούσας, μὴ οὐ τῆς τέχνης εἶναι. ὅπου οὖν οὐδὲν οὔτ᾽ ἐν τοῖς ἀγαθοῖσι τῶν ἰητρῶν οὔτ᾽ ἐν τῇ ἰητρικῇ αὐτῇ ἀχρεῖόν ἐστιν, ἀλλ᾽ ἐν τοῖσι πλείστοισι τῶν τε φυομένων καὶ τῶν ποιευμένων ἔνεστι τὰ εἴδεα τῶν θεραπειῶν καὶ τῶν φαρμάκων, οὐκ ἔστιν ἔτι οὐδενὶ τῶν ἄνευ ἰητροῦ ὑγιαζομένων τὸ αὐτόματον αἰτιήσασθαι ὀρθῷ λόγῳ: τὸ μὲν γὰρ αὐτόματον οὐδὲν φαίνεται ἐὸν ἐλεγχόμενον' πᾶν γὰρ τὸ γινόμενον διά τι εὑρίσκοιτ᾽ ἂν γινό-
 
 1 After ἰητρικῆς in many MSS. occur the words ὄντα εὑρήσει. M has ἰητρικῆς ἔστι καὶ ἔστιν οὐδέν. A has ἰητρικῆς
 
@@ -5066,14 +5290,16 @@ VI. Moreover, if the medical art and medical men brought about a cure only by me
 
 ER Es ee ἔστιν οὐδέν. Gomperz reads ἰητρικῆς εὑρήσει ὡς ἔστιν. καὶ
 
-ἔστιν οὐδὲν κιτιλ. Littré follows the majority of the late MSS. (ὄντα εὑρήσει).
+ἔστιν οὐδὲν κιτιλ. Littré follows the majority of the late
+MSS. (ὄντα εὑρήσει).
 
 199
 
 ΠΕΡῚ ΤΈΧΝΗΣ
 
 μενον, καὶ ἐν τῷ διά τι τὸ αὐτόματον οὐ φαίνεται οὐσίην ἔχον οὐδεμίην ἀλλ᾽ ὴ ὄνομα" ἡ δὲ ¢ ἰητρικὴ καὶ ἐν τοῖσι διά τι καὶ ἐν τοῖσι προνοουμένοισι 20 φαίνεταί τε καὶ φανεῖται αἰεὶ οὐσίην ἔχουσα.
-VIL. Τοῖσι μὲν οὖν τῇ τύχῃ τὴν ὑγιείην προστι- θεῖσι τὴν δὲ τέχνην ἀφαιρέουσι τοιαῦτ᾽ ἄν τις λέγοι" τοὺς δ᾽ ἐν τῆσι τῶν ἀποθνῃσκόντων συμφο- ρῇσι τὴν τέχνην ἀφανίξοντας θαυμάξω, ὅτεῳ ἐπαιρόμενοι ἀξιοχρέῳ λόγῳ Τὴν μὲν τῶν ἀποθνῃ- σκόντων ἀτυχίην ἀναιτίην 1 καθιστᾶσι, τὴν δὲ τῶν τὴν ἰητρικὴν. μελετησάντων σύνεσιν αἰτίην" ὡς τοῖσι μὲν ἰητροῖς ἔνεστι τὰ μὴ δέοντα ἐπιτάξαι, τοῖσι δὲ νοσέουσιν οὐκ ἔνεστι τὰ προσταχθέντα 10 παραβῆναι. καὶ μὴν πολύ γε εὐλογώτερον τοῖσι κάμνουσιν ἀδυνατεῖν τὰ προστασσόμενα ὑπουρ- γεῖν, ἢ τοῖς ἰητροῖσι τὰ μὴ δέοντα ἐπιτάσσειν. οἱ μὲν γὰρ ὑγιαινούσῃ γνώμῃ μεθ᾽ ὑγιαίνοντος σώματος ἐγχειρέουσι, λογισάμενοι, τά τε παρ- εόντα, τῶν τε παροιχομένων τὰ ὁμοίως διατεθέντα τοῖσι παρεοῦσιν, ὥστε ποτὲ θεραπευθέντα 3 εἰπεῖν ὡς ἀπήλλαξαν: οἱ δὲ οὔτε ἃ κάμνουσιν οὔτε Si ἃ κάμνουσιν. εἰδότες, οὐδ᾽ ὅ τι ἐκ τῶν παρεόντων ἔσται, οὐδ᾽ ὅ τι ἐκ τῶν τούτοισιν ὁμοίων γίνεται, 20 ἐπιτάσσονται, ἀλγέοντες μὲν. ἐν τῷ παρεόντι, φοβεύμενοι δὲ τὸ μέλλον, καὶ πλήρεις μὲν τῆς νούσου, κενεοὶ δὲ σιτίων, θέλοντες τὰ πρὸς τὴν νοῦσον ἤδη μᾶλλον ἢ τὰ πρὸς τὴν ὑγιείην προσδέ- χεσθαι, οὐκ ἀποθανεῖν ἐρῶντες ἀλλὰ καρτερεῖν ἀδυνατέοντες. οὕτως δὲ διακειμένους πότερον 1 ἀτυχίην ἀναιτίαν A: ἀκρασίην αἰτίην M: ἀκρουσίην ἀνα:τίην Gomperz: ἀκρησίην οὐκ αἰτίην Littré with several MSS 2 θβεραπευθέντας Gomperz.
+VIL. Τοῖσι μὲν οὖν τῇ τύχῃ τὴν ὑγιείην προστι- θεῖσι τὴν δὲ τέχνην ἀφαιρέουσι τοιαῦτ᾽ ἄν τις λέγοι" τοὺς δ᾽ ἐν τῆσι τῶν ἀποθνῃσκόντων συμφο- ρῇσι τὴν τέχνην ἀφανίξοντας θαυμάξω, ὅτεῳ ἐπαιρόμενοι ἀξιοχρέῳ λόγῳ Τὴν μὲν τῶν ἀποθνῃ- σκόντων ἀτυχίην ἀναιτίην 1 καθιστᾶσι, τὴν δὲ τῶν τὴν ἰητρικὴν. μελετησάντων σύνεσιν αἰτίην" ὡς τοῖσι μὲν ἰητροῖς ἔνεστι τὰ μὴ δέοντα ἐπιτάξαι, τοῖσι δὲ νοσέουσιν οὐκ ἔνεστι τὰ προσταχθέντα 10 παραβῆναι. καὶ μὴν πολύ γε εὐλογώτερον τοῖσι κάμνουσιν ἀδυνατεῖν τὰ προστασσόμενα ὑπουρ- γεῖν, ἢ τοῖς ἰητροῖσι τὰ μὴ δέοντα ἐπιτάσσειν. οἱ μὲν γὰρ ὑγιαινούσῃ γνώμῃ μεθ᾽ ὑγιαίνοντος σώματος ἐγχειρέουσι, λογισάμενοι, τά τε παρ- εόντα, τῶν τε παροιχομένων τὰ ὁμοίως διατεθέντα τοῖσι παρεοῦσιν, ὥστε ποτὲ θεραπευθέντα 3 εἰπεῖν ὡς ἀπήλλαξαν: οἱ δὲ οὔτε ἃ κάμνουσιν οὔτε Si ἃ κάμνουσιν. εἰδότες, οὐδ᾽ ὅ τι ἐκ τῶν παρεόντων ἔσται, οὐδ᾽ ὅ τι ἐκ τῶν τούτοισιν ὁμοίων γίνεται, 20 ἐπιτάσσονται, ἀλγέοντες μὲν. ἐν τῷ παρεόντι, φοβεύμενοι δὲ τὸ μέλλον, καὶ πλήρεις μὲν τῆς νούσου, κενεοὶ δὲ σιτίων, θέλοντες τὰ πρὸς τὴν νοῦσον ἤδη μᾶλλον ἢ τὰ πρὸς τὴν ὑγιείην προσδέ- χεσθαι, οὐκ ἀποθανεῖν ἐρῶντες ἀλλὰ καρτερεῖν ἀδυνατέοντες. οὕτως δὲ διακειμένους πότερον 1 ἀτυχίην ἀναιτίαν A: ἀκρασίην αἰτίην M: ἀκρουσίην ἀνα:τίην
+Gomperz: ἀκρησίην οὐκ αἰτίην Littré with several MSS 2 θβεραπευθέντας Gomperz.
 
 200
 
@@ -5130,7 +5356,8 @@ tion, which may be too weak to resist the attack of a severe disease. Its ὄρ�
 
 ΠΕΡῚ ΤΈΧΝΗΣ
 
-οὐδὲ προσδοκᾶσθαι τοῦτό που δεῖ ὑπὸ ἰητρικῆς κρᾶτηθῆναν ἃ ἄν' αὐτίκα yap τῶν ἐν ἰητρικῇ sat Ah TO πῦρ" ἐσχάτως καίει, τούτου δὲ 7) ἧσσον καὶ "ἄλλα moda? τῶν “μὲν οὖν ἡσσόνων τὰ κρέσσω οὔπω δηλονότι ἀνίητα: τῶν δὲ κρατίστων τὰ κρέσσω πῶς οὐ δηλονότι ἀνίητα; ἃ γὰρ πῦρ δημιουργεῖ,
+οὐδὲ προσδοκᾶσθαι τοῦτό που δεῖ ὑπὸ ἰητρικῆς κρᾶτηθῆναν ἃ ἄν' αὐτίκα yap τῶν ἐν ἰητρικῇ sat Ah
+TO πῦρ" ἐσχάτως καίει, τούτου δὲ 7) ἧσσον καὶ "ἄλλα moda? τῶν “μὲν οὖν ἡσσόνων τὰ κρέσσω οὔπω δηλονότι ἀνίητα: τῶν δὲ κρατίστων τὰ κρέσσω πῶς οὐ δηλονότι ἀνίητα; ἃ γὰρ πῦρ δημιουργεῖ,
 
 nity SIL ΠΕ) BOW ba ἢ Α ΓΟ ἵν πῶς οὐ τὰ τούτῳ ὃ μὴ ἁλισκόμενα δηλοῖ ὅτι ἄλλης τέχνης δεῖται, καὶ οὐ ταύτης, ἐν ἧ τὸ πῦρ ὄργανον; ωὑτὸς δέ μοι λόγος καὶ ὑπὲρ τῶν ἄλλων ὅσα τῇ ἰητρικῇ συνεργεῖ, ὧν ἁπάντων φημὶ δεῖν ἑ ἑκάστου μὴ κατατυχόντα τὸν ἰητρὸν τὴν δύναμιν αἰτιᾶ- σθαι τοῦ πάθεος, μὴ τὴν τέχνην. οἱ μὲν οὖν μεμφόμενοι τοὺς τοῖσι κεκρατημένοισι μὴ ἐγχει- ρέοντας παρακελεύονται. καὶ ὧν μὴ προσήκει ἅπτεσθαι οὐδὲν ἧσσον ἢ ὧν προσήκει: παρακε- λευόμενοι δὲ ταῦτα ὑπὸ μὲν τῶν ὀνόματι ἰητρῶν θαυμάζονται, ὑπὸ δὲ τῶν καὶ τέχνῃ καταγελῶνται. οὐ μὴν οὕτως ἀφρόνων οἱ ταύτης τῆς δημιουργίης ἔμπειροι οὔτε μωμητέων. οὔτ᾽ ἐπαινετέων δέονται, ἀλλὰ λελογισμένων πρὸς ὅ τι αἱ ἐργασίαι τῶν δημιουργῶν τελευτώμενα: πλήρεις εἰσί, καὶ ὅτευ ὑπολειπόμεναι ἐνδεεῖς, ETL τῶν ἐνδειῶν, AS τε τοῖς δημιουργεῦσιν ἀναθετέον ἅς τε τοῖς δημιουργεο- μένοισιν.
 
@@ -5198,7 +5425,8 @@ Everything in fact not a continuous growth, whether it be skin or flesh that cov
 
 ΠΕΡῚ ΤΕΧΝΗΣ
 
-τοίνυν οἱ βραχίονες σάρκα τοιαύτην" ἔχουσι δ᾽ οἱ μηροί: ἔχουσι δ᾽ αἱ κνῆμαι. ἔτι δὲ καὶ ἐν τοῖσιν ἀσάρκοισι τοιαύτη ἔνεστιν οἵη καὶ ἐν τοῖσιν εὐσάρκοισιν εἶναι δέδεικται" 0 TE yap θώρηξ καλεύμενος, ἐν ᾧ τὸ ἧπαρ στεγάζεται, ὅ τε τῆς κεφαλῆς KUEXOG, ἐν ᾧ ὁ ἐγκέφαλος, τό τε νῶτον, πρὸς ᾧ ὁ πλεύμων, τούτων οὐδὲν ὅ τι οὐ καὶ αὐτὸ κενόν ἐστι, πολλῶν διαφυσίων μεστόν, ἧσιν οὐδὲν ἀπέχει πολλῶν ἀγγεῖα εἶναι, τῶν μέν te βλα- πτόντων τὸν κεκτημένον, τῶν δὲ καὶ ὠφελεύντων. ἔτι δὲ καὶ πρὸς τούτοισι φλέβες πολλαὶ καὶ νεῦρα οὐκ ἐν τῇ σαρκὶ μετέωρα, ἀλλὰ πρὸς τοῖς ὀστέοισι προστεταμένα, σύνδεσμος ἔς TL τῶν ἄρθρων, καὶ αὐτὰ τὰ ἄρθρα, ἐν οἷσιν αἱ συμβολαὶ τῶν κινεο- μένων ὀστέων ἐγκυκλέονται: καὶ τούτων οὐδὲν ὅ τι οὐχ ὑπόφορόν ἐστι καὶ ἔχον περὶ αὐτὸ θαλάμας, ἃς καταγγέλλει ἐχώρ, ὃς ἐκ διοιγομένων αὐτέων πολύς τε καὶ πολλὰ λυπήσας ἐξέρχεται. ΧΙ. Οὐ γὰρ δὴ ὀφθαλμοῖσί γε ἰδόντι τούτων τῶν εἰρημένων οὐδενὶ οὐδὲν ἔστιν εἰδέναι" διὸ καὶ ἄδηλα ἐμοί τε ὠνόμασται καὶ τῇ τέχνῃ κέκριται εἶναι. οὐ μὴν ὅτι ἄδηλα κεκράτηκεν, ἀλλ᾽ ἡ δυνατὸν κεκράτηται: δυνατὸν δέ, ὅσον αἵ τεῦ τῶν νοσεόντων φύσιες ἐς ἡ τὸ σκεφθῆναι παρέχουσιν, αἵ τε τῶν ἐρευνησόντων ἐς τὴν ἔρευναν πεφύκασιν. μετὰ πλείονος μὲν γὰρ πόνου καὶ οὐ μετ᾽ ἐλάσσονος χρόνου ἢ εἰ τοῖσιν ὀφθαλμοῖσιν ἑ ἑώρατο γινώσκε- Tat ὅσα γὰρ τὴν τῶν ὀμμάτων ὄψιν ἐκφεύγει, ταῦτα τῇ τῆς γνώμης ὄψει κεκράτηται: καὶ ὅσα:
+τοίνυν οἱ βραχίονες σάρκα τοιαύτην" ἔχουσι δ᾽ οἱ μηροί: ἔχουσι δ᾽ αἱ κνῆμαι. ἔτι δὲ καὶ ἐν τοῖσιν ἀσάρκοισι τοιαύτη ἔνεστιν οἵη καὶ ἐν τοῖσιν εὐσάρκοισιν εἶναι δέδεικται" 0 TE yap θώρηξ καλεύμενος, ἐν ᾧ τὸ ἧπαρ στεγάζεται, ὅ τε τῆς κεφαλῆς KUEXOG, ἐν ᾧ ὁ ἐγκέφαλος, τό τε νῶτον, πρὸς ᾧ ὁ πλεύμων, τούτων οὐδὲν ὅ τι οὐ καὶ αὐτὸ κενόν ἐστι, πολλῶν διαφυσίων μεστόν, ἧσιν οὐδὲν ἀπέχει πολλῶν ἀγγεῖα εἶναι, τῶν μέν te βλα- πτόντων τὸν κεκτημένον, τῶν δὲ καὶ ὠφελεύντων. ἔτι δὲ καὶ πρὸς τούτοισι φλέβες πολλαὶ καὶ νεῦρα οὐκ ἐν τῇ σαρκὶ μετέωρα, ἀλλὰ πρὸς τοῖς ὀστέοισι προστεταμένα, σύνδεσμος ἔς TL τῶν ἄρθρων, καὶ αὐτὰ τὰ ἄρθρα, ἐν οἷσιν αἱ συμβολαὶ τῶν κινεο- μένων ὀστέων ἐγκυκλέονται: καὶ τούτων οὐδὲν ὅ τι οὐχ ὑπόφορόν ἐστι καὶ ἔχον περὶ αὐτὸ θαλάμας, ἃς καταγγέλλει ἐχώρ, ὃς ἐκ διοιγομένων αὐτέων πολύς τε καὶ πολλὰ λυπήσας ἐξέρχεται. ΧΙ. Οὐ γὰρ δὴ ὀφθαλμοῖσί γε ἰδόντι τούτων τῶν εἰρημένων οὐδενὶ οὐδὲν ἔστιν εἰδέναι" διὸ καὶ ἄδηλα ἐμοί τε ὠνόμασται καὶ τῇ τέχνῃ κέκριται εἶναι. οὐ μὴν ὅτι ἄδηλα κεκράτηκεν, ἀλλ᾽ ἡ δυνατὸν κεκράτηται: δυνατὸν δέ, ὅσον αἵ τεῦ τῶν νοσεόντων φύσιες ἐς ἡ τὸ σκεφθῆναι παρέχουσιν, αἵ τε τῶν ἐρευνησόντων ἐς τὴν ἔρευναν πεφύκασιν. μετὰ πλείονος μὲν γὰρ πόνου καὶ οὐ μετ᾽ ἐλάσσονος χρόνου ἢ εἰ τοῖσιν ὀφθαλμοῖσιν ἑ ἑώρατο γινώσκε-
+Tat ὅσα γὰρ τὴν τῶν ὀμμάτων ὄψιν ἐκφεύγει, ταῦτα τῇ τῆς γνώμης ὄψει κεκράτηται: καὶ ὅσα:
 
 1 ὅ τι οὐ καὶ αὐτὸ κενόν ἐστι Littré with M. Gomperz reads ὅ τι τούτων οὐ κενεών ἐστιν.
 
@@ -5209,7 +5437,8 @@ Moreover, in addition to these there are many veins, and sinews that are not nea
 
 XI. Without doubt no man who sees only with his eyes can know anything of what has been here described. It is for this reason that I have called them obscure, even as they have been judged to be by the art. Their obscurity, however, does not mean that they are our masters, but as far as is possible they have been mastered, a possibility limited only by the capacity of the sick to be examined and of researchers to conduct research. More pains, in fact, and quite as much time, are required to know them as if they were seen with the eyes; for what
 
-2 ὑπόφορόν Littré and Gomperz after Zwinger: ὕπαφρον MSS. : ὕποφρον Erotian.
+2 ὑπόφορόν Littré and Gomperz after Zwinger: ὕπαφρον
+MSS. : ὕποφρον Erotian.
 
 3 ὅσον αἵ te Littré: δὲ doar τε Az δὲ ὅσαι τε Μ΄: δ᾽ ἕως αἵ τε Gomperz. 4 Gomperz deletes ἐς after φύσιες.
 
@@ -5221,7 +5450,10 @@ XI. Without doubt no man who sees only with his eyes can know anything of what h
 
 ΠΕΡῚ ΤΕΧΝΗΣ
 
-\ , lal \ δ Va - e / ’ δὲ ἐν τῷ μὴ ταχὺ ὀφθῆναι οἱ νοσέοντες πάσχουσιν, » c / ’ \ ” > 9 -¢ / οὐχ Ol θεραπεύοντες αὐτοὺς αἴτιοι, AAN ἡ φύσις ἥ τε τοῦ νοσέοντος ἥ τε τοῦ νοσήματος: ὁ μὲν / 5 \ > 3 > “ v ἰὃ cal Ν / ἡ δ᾽ γάρ, ἐπεὶ οὐκ ἣν αὐτῷ ὄψει ἰδεῖν τὸ μοχθέον οὐ A , a , \ ἀκοῇ πυθέσθαι, λογισμῷ μετήει. Kal yap δὴ Kal ἃ A tei S ͵ ἃ πειρῶνται οἱ τὰ ἀφανέα νοσέοντες ἀπαγγέλλειν περὶ τῶν νοσημάτων τοῖσι θεραπεύουσιν, δοξά- = λον > , > X ζοντες μᾶλλον ἢ εἰδότες ἀπαγγέλλουσιν" εἰ γὰρ ἠπίσταντο, οὐκ ἂν περιέπιπτον αὐτοῖσιν" τῆς γὰρ lol ’ r αὐτῆς TUVETLOS ἐστιν ἧσπερ TO εἰδέναι τῶν νούσων by δ τὰ αἴτια καὶ τὸ θεραπεύειν αὐτὰς ἐπίστασθαι a / Ὁ "2 ΄ πάσῃσι τῆσι θεραπείῃσιν αἱ κωλύουσι τὰ νοσή- ματα μεγαλύνεσθαι. ὅτε οὖν οὐδὲ ἐκ τῶν ἀπαγ- , \ γελλομένων ἔστι τὴν ἀναμάρτητον σαφήνειαν fal / fal ἀκοῦσαι, προσοπτέον τι καὶ ἄλλο TO θεραπεύοντι" ͵7 5 an ὃ a ’ id / » > τ ταύτης οὖν τῆς βραδυτῆτος οὐχ ἡ τέχνη, ἀλλ᾽ ἡ “ Ν \ φύσις αἰτίη τῶν σωμάτων: ἡ μὲν γὰρ αἰσθανομένη “- / n , ἀξιοῖ θεραπεύειν, σκοπεῦσα ὅπως μὴ τόλμῃ an ΄ , la) δ μᾶλλον ἢ γνώμῃ, καὶ ῥᾳστώνῃ μᾶλλον ἢ Bin
+\ , lal \ δ Va - e / ’ δὲ ἐν τῷ μὴ ταχὺ ὀφθῆναι οἱ νοσέοντες πάσχουσιν, » c / ’ \ ” > 9 -¢ / οὐχ Ol θεραπεύοντες αὐτοὺς αἴτιοι, AAN ἡ φύσις ἥ τε τοῦ νοσέοντος ἥ τε τοῦ νοσήματος: ὁ μὲν / 5 \ > 3 > “ v ἰὃ cal Ν / ἡ δ᾽ γάρ, ἐπεὶ οὐκ ἣν αὐτῷ ὄψει ἰδεῖν τὸ μοχθέον οὐ
+A , a , \ ἀκοῇ πυθέσθαι, λογισμῷ μετήει. Kal yap δὴ Kal ἃ A tei S ͵ ἃ πειρῶνται οἱ τὰ ἀφανέα νοσέοντες ἀπαγγέλλειν περὶ τῶν νοσημάτων τοῖσι θεραπεύουσιν, δοξά- = λον > , > X ζοντες μᾶλλον ἢ εἰδότες ἀπαγγέλλουσιν" εἰ γὰρ ἠπίσταντο, οὐκ ἂν περιέπιπτον αὐτοῖσιν" τῆς γὰρ lol ’ r αὐτῆς TUVETLOS ἐστιν ἧσπερ TO εἰδέναι τῶν νούσων by δ τὰ αἴτια καὶ τὸ θεραπεύειν αὐτὰς ἐπίστασθαι a / Ὁ "2 ΄ πάσῃσι τῆσι θεραπείῃσιν αἱ κωλύουσι τὰ νοσή- ματα μεγαλύνεσθαι. ὅτε οὖν οὐδὲ ἐκ τῶν ἀπαγ- , \ γελλομένων ἔστι τὴν ἀναμάρτητον σαφήνειαν fal / fal ἀκοῦσαι, προσοπτέον τι καὶ ἄλλο TO θεραπεύοντι" ͵7 5 an ὃ a ’ id / » > τ ταύτης οὖν τῆς βραδυτῆτος οὐχ ἡ τέχνη, ἀλλ᾽ ἡ
+“ Ν \ φύσις αἰτίη τῶν σωμάτων: ἡ μὲν γὰρ αἰσθανομένη
+“- / n , ἀξιοῖ θεραπεύειν, σκοπεῦσα ὅπως μὴ τόλμῃ an ΄ , la) δ μᾶλλον ἢ γνώμῃ, καὶ ῥᾳστώνῃ μᾶλλον ἢ Bin
 3. δ an
 θεραπεύῃ: ἡ δ᾽ ἢν μὲν διεξαρκέσῃ ἐς τὸ ὀφθῆναι, Ν an ΩΝ fal ἐξαρκέσει Kal ἐς TO ὑγιανθῆναι" ἢν δ᾽ ἐν ᾧ τοῦτο ΄ a θῇ ὃ \ Ν δέ ΕΣ Ν ΦΕΕΝ Ν ὁρᾶται κρατηθῇ διὰ τὸ βραδέως αὐτὸν ἐπὶ τὸν
 - a fal
@@ -5274,7 +5506,11 @@ XII. Now the power of the art, when it raises a patient suffering from an obscur
 
 XIII. Now medicine, being prevented, in cases of
 
-based on the slowness of its cures. But there are other difficulties. The grammar is broken, while in the rest of the work it is very regular. The diction is curious; why, for instance, μετὰ ξύλων, μετὰ σκυτέων, but γραφῇ, χαλκῷ and σιδήρῳ Why ἐκ τουτέων (sc. τεχνέων) but μετὰ τούτων (sc. σωμάτων) ) Again, should not the active and not the middle (δημιουργεῦνται) be used with τέχναι as subject? Finally, the MSS. are more corrupt than usual, with readings that imply deep-seated corruption. The ὁμοίοις σχημασίαι πλεῖσται( of A (for ὁμοίοισιν αἱ πλεῖσται) seems to show that the text is mutilated. Perhaps the last pages of an early ancestor of our MSS. were lost, to be afterwards added from a corrupt and mutilated MS.
+based on the slowness of its cures. But there are other difficulties. The grammar is broken, while in the rest of the work it is very regular. The diction is curious; why, for instance, μετὰ ξύλων, μετὰ σκυτέων, but γραφῇ, χαλκῷ and σιδήρῳ Why ἐκ τουτέων (sc. τεχνέων) but μετὰ τούτων (sc. σωμάτων) ) Again, should not the active and not the middle
+(δημιουργεῦνται) be used with τέχναι as subject? Finally, the
+MSS. are more corrupt than usual, with readings that imply deep-seated corruption. The ὁμοίοις σχημασίαι πλεῖσται( of
+A (for ὁμοίοισιν αἱ πλεῖσται) seems to show that the text is mutilated. Perhaps the last pages of an early ancestor of our
+MSS. were lost, to be afterwards added from a corrupt and mutilated MS.
 
 213
 
@@ -5288,18 +5524,21 @@ based on the slowness of its cures. But there are other difficulties. The gramma
 
 ® μὴ added by Littré (followed by Gomperz),
 
-3 μεθεῖσα Reinhold and Gomperz: ἀνεθῆσα or ἀνεθεῖσα MSS.
+3 μεθεῖσα Reinhold and Gomperz: ἀνεθῆσα or ἀνεθεῖσα
+MSS.
 
 4 Before φλέγμα A has mvov (another hand ποουσιν) τὸ σύντροφον, the other MSS. πῦρ τὸ σύντρυφον.
 
-1 The natural subject of βιάζεται is ἡ τέχνη, and the natural object φύσις. The various readings seem to imply that either (a) the true reading is lost, or (ὁ) a corrupt gloss has crept
+1 The natural subject of βιάζεται is ἡ τέχνη, and the natural object φύσις. The various readings seem to imply that either
+(a) the true reading is lost, or (ὁ) a corrupt gloss has crept
 
 214
 
 THE ART, xm.
 
 empyema, and of diseased liver, kidneys, and the cavities generally, from seeing with the sight with which all men see everything most perfectly, has nevertheless discovered other means to help it.
-There is clearness or roughness of the voice, rapidity or slowness of respiration, and for the customary discharges the ways through which they severally pass, sometimes smell, sometimes colour, sometimes thinness or thickness furnishing medicine with the means of inferring, what condition these symptoms indicate, what symptoms mean that a part is already affected and what that.a part may hereafter be affected. When this information is not afforded, and nature herself will yield nothing of her own accord, medicine has found means of compulsion, whereby nature is constrained, without being harmed, to give up her secrets; when these are given up she makes clear, to those who know about the art, what course ought to be pursued. The art, for example, forces <nature> + to disperse phlegm by acrid foods and drinks, so that it may form a conclusion by vision concerning those things which before were invisible, Again, when respiration is symptomatic, by uphill roads and by running * it compels nature to reveal symptoms. [Ὁ brings on sweats by the means already stated, and forms the conclusions that are formed through fire when it makes hot water give out steam.
+There is clearness or roughness of the voice, rapidity or slowness of respiration, and for the customary discharges the ways through which they severally pass, sometimes smell, sometimes colour, sometimes thinness or thickness furnishing medicine with the means of inferring, what condition these symptoms indicate, what symptoms mean that a part is already affected and what that.a part may hereafter be affected. When this information is not afforded, and nature herself will yield nothing of her own accord, medicine has found means of compulsion, whereby nature is constrained, without being harmed, to give up her secrets; when these are given up she makes clear, to those who know about the art, what course ought to be pursued. The art, for example, forces <nature> + to disperse phlegm by acrid foods and drinks, so that it may form a conclusion by vision concerning those things which before were invisible,
+Again, when respiration is symptomatic, by uphill roads and by running * it compels nature to reveal symptoms. [Ὁ brings on sweats by the means already stated, and forms the conclusions that are formed through fire when it makes hot water give out steam.
 There are also certain excretions through the bladder which indicate the disease better than those which
 
 into the text. I adopt the second alternative because the
@@ -5327,13 +5566,15 @@ Gomperz we render τὸ σύντροφον φλέγμα ““ thickened phlegm.
 
 1 After ἔργων the MSS, except A add ἥδιον ἢ ἐκ τῶν λόγων.
 
-ἘΠ do not see that there is any real difference between ἕτερα πρὸς ἑτέμων and ἄλλα δι’ ἄλλων. The whole phrase is a piece of “legal tautology,” bringing out the variability of the relation
+ἘΠ do not see that there is any real difference between ἕτερα πρὸς ἑτέμων and ἄλλα δι’ ἄλλων. The whole phrase is a piece of
+“legal tautology,” bringing out the variability of the relation
 
 216
 
 THE ART, xu.—x1v.
 
-come out through the flesh. So medicine has also discovered drinks and foods of such a kind that, becoming warmer thanthe natural heat, melt the matters I spoke of, and make them flow away, which they never would have done without this treatment. Now as the relation between excretions and the information they give is variable, and depends upon a variety of conditions,! it is accordingly not surprising that disbelief in this information is prolonged, but treatment is curtailed, for extraneous factors must be used in interpreting the information before it can be utilized by medical intelligence.
+come out through the flesh. So medicine has also discovered drinks and foods of such a kind that, becoming warmer thanthe natural heat, melt the matters
+I spoke of, and make them flow away, which they never would have done without this treatment. Now as the relation between excretions and the information they give is variable, and depends upon a variety of conditions,! it is accordingly not surprising that disbelief in this information is prolonged, but treatment is curtailed, for extraneous factors must be used in interpreting the information before it can be utilized by medical intelligence.
 
 XIV. Now that medicine has plentiful reasoning in itself to justify its treatment, and that it would rightly refuse to undertake obstinate cases, or undertaking them would do so without making a mistake, is shown both by the present essay and by the expositions of those versed in the art, expositions set forth in acts, not by attention to words, under the conviction that the multitude find it more natural to believe what they have seen than what they have heard.
 
@@ -5341,7 +5582,8 @@ between the phenomena of the excretions and what may be diagnosed from them. A n
 
 217
 
-ton shin οὐ soikagiia, Yk, ee ας τ τορος neck eek eae ail “ay, Η .
+ton shin οὐ soikagiia, Yk, ee ας τ τορος neck eek eae ail
+“ay, Η .
 
 Aba fren tie YES. tine pt Ὁ δὰ ἔξω. ἃ ἐκ τῶν ἜΚ δε τ ine Βαοί τσ τοχϑ ott lo δαϑηζοσθα offi peowded _ ὝΠΟ 75. ig dno 2 aed amet
 
@@ -5349,7 +5591,8 @@ Aba fren tie YES. tine pt Ὁ δὰ ἔξω. ἃ ἐκ τῶν ἜΚ δε τ ine
 
 of ol anh , atonaamoaile,
 
-wetpereda Justia bans ‘a mots οἱ oe ‘loge! tau caulegy,”” beinging oat the veacmiMily
+wetpereda Justia bans ‘a mots οἱ oe
+‘loge! tau caulegy,”” beinging oat the veacmiMily
 
 BREATHS
 
@@ -5360,12 +5603,17 @@ eHTAGAA
 INTRODUCTION
 
 Tuts work, like 716 Art, is a sophistic essay, probably written to be delivered to an audience.!
-The two books are similar in style,? and on this ground alone we might conjecture that they are not widely separated in date. The subject matter too points to the end of the fifth century s.c. as the time when Breaths was written. Diogenes of Apollonia, whose date indeed is very uncertain, though he probably flourished about 430 8.c., had revived the doctrine that air is the primal element from which all things are derived. The writer ot Breaths would prove that air, powerful in nature generally, is also the prime factor in causing diseases.
+The two books are similar in style,? and on this ground alone we might conjecture that they are not widely separated in date. The subject matter too points to the end of the fifth century s.c. as the time when Breaths was written. Diogenes of
+Apollonia, whose date indeed is very uncertain, though he probably flourished about 430 8.c., had revived the doctrine that air is the primal element from which all things are derived. The writer ot
+Breaths would prove that air, powerful in nature generally, is also the prime factor in causing diseases.
 He is a rhetorical sophist who, either in earnest or perhaps merely to show his skill in supporting a
 
-1 See e.g. Chapter XIV (beginning) robs ἀκούοντας πείθειν πειρήσομαι. These ἐπιδείξεις must have been to the average Athenian what our ‘‘reviews” are to the average Englishman.
+1 See e.g. Chapter XIV (beginning) robs ἀκούοντας πείθειν πειρήσομαι. These ἐπιδείξεις must have been to the average
+Athenian what our ‘‘reviews” are to the average Englishman.
 
-2 Breaths shows the tendency to similes and highly metaphorical language which Plato attributes (Protagoras 337 C-338 A) to Hippias. See e.g. Chapter III, air is πάντων δυνάστης : and (sub finem) γῇ τούτου βάθρον, οὗτός τε γῆς ὕχημα: ΠῚ ἐξεμόχλευσε τὸ στόμα: X χαραδρωθέωσιν οἱ πόροι: XIV Tis νούσου καὶ τοῦ παρέοντος χειμῶνος, and (swh finem) γαλήνης ἐν τῷ σώματι γενομένης. Ido not suggest that Hippias was the author, but I do hold that the book must have been written at a time when the sophistry he represented was a living force.
+2 Breaths shows the tendency to similes and highly metaphorical language which Plato attributes (Protagoras 337 C-
+338 A) to Hippias. See e.g. Chapter III, air is πάντων δυνάστης : and (sub finem) γῇ τούτου βάθρον, οὗτός τε γῆς ὕχημα: ΠῚ ἐξεμόχλευσε τὸ στόμα: X χαραδρωθέωσιν οἱ πόροι: XIV
+Tis νούσου καὶ τοῦ παρέοντος χειμῶνος, and (swh finem) γαλήνης ἐν τῷ σώματι γενομένης. Ido not suggest that Hippias was the author, but I do hold that the book must have been written at a time when the sophistry he represented was a living force.
 
 VOL. il team
 
@@ -5380,7 +5628,8 @@ The work is a striking example of the necessity of experiment before accepting a
 
 Nearly all Greek speculation in biology and physiology is open to this criticism. In no department of science is experiment more necessary, and in no department did the Greeks experiment to less purpose. Dissection of human bodies, too, and constant use of the microscope, together with an exact knowledge of chemistry, are all necessary before
 
-1 In Chapter III (sub finem) we have in τούτου βάθρον and γῆς &xnua phrases which cannot be independent of the famous lines in Euripides’ 7voades 884 foll. (ὦ γῆς ὄχημα κἀπὶ γῆς ἔχων ἕδραν κιτ.λ.). If the author was not imitating Euripides they were both probably copying some famous philosophic dictwm, as it is most unlikely that Euripides copied the Hippocratic writer, whose intellect is distinctly of an inferior type.
+1 In Chapter III (sub finem) we have in τούτου βάθρον and γῆς &xnua phrases which cannot be independent of the famous lines in Euripides’ 7voades 884 foll. (ὦ γῆς ὄχημα κἀπὶ γῆς ἔχων ἕδραν κιτ.λ.). If the author was not imitating
+Euripides they were both probably copying some famous philosophic dictwm, as it is most unlikely that Euripides copied the Hippocratic writer, whose intellect is distinctly of an inferior type.
 
 222
 
@@ -5399,11 +5648,20 @@ For centuries the conviction that air, or some essential principle behind the ma
 
 INTRODUCTION
 
-discovery of oxygen;! on its spiritual side it has given us the fine ideas we associate with the word ‘spirit,’ which has come down to us through the Latin from the Greek πνεῦμα. The instinct of the Greeks in this matter was right, however pathetic their efforts may have been to satisfy it.
+discovery of oxygen;! on its spiritual side it has
+given us the fine ideas we associate with the word
+‘spirit,’ which has come down to us through the
+Latin from the Greek πνεῦμα. The instinct of the
+Greeks in this matter was right, however pathetic
+their efforts may have been to satisfy it.
 
-The writer of περὶ φυσῶν uses three words to describe air—dioa, πνεῦμα and ἀήρ. Though he defines φῦσα as πνεῦμα in the body and ἀήρ as πνεῦμα out of it, he is not careful in his use of these words, and to translate them is a matter of great difficulty. The natural ‘renderings would be to translate φῦσα “air” and πνεῦμα “breath”; but what is one to do with dyp? So I have throughout (except in one passage referring to respiration) equated φῦσα and “breath,” πνεῦμα and “ wind,’ ἀήρ and “air.” I fully realize the objections to this course, but they are much less than those attaching to the plan of picking and choosing a translation to suit the context in each case. Such a plan would certainly give a faulty translation, with incongruous or wrong associations; it is surely better to use “breath,” “wind,” and “air,” in technical senses for the purpose of translating this particular treatise.
+The writer of περὶ φυσῶν uses three words to describe air—dioa, πνεῦμα and ἀήρ. Though he defines φῦσα as πνεῦμα in the body and ἀήρ as πνεῦμα out of it, he is not careful in his use of these words, and to translate them is a matter of great difficulty. The natural ‘renderings would be to translate φῦσα “air” and πνεῦμα “breath”; but what is one to do with dyp? So I have throughout
+(except in one passage referring to respiration) equated φῦσα and “breath,” πνεῦμα and “ wind,’ ἀήρ and “air.” I fully realize the objections to this course, but they are much less than those attaching to the plan of picking and choosing a translation to suit the context in each case. Such a plan would certainly give a faulty translation, with incongruous or wrong associations; it is surely better to use
+“breath,” “wind,” and “air,” in technical senses for the purpose of translating this particular treatise.
 
-It is at first sight surprising that a book of the character of περὶ φυσῶν should find its way into the Hippocratic collection. It is probable, however, that this collection represents, not works written by the Coan school, but works preserved in the library of the medical school at Cos. Knowing the vanity of
+It is at first sight surprising that a book of the character of περὶ φυσῶν should find its way into the
+Hippocratic collection. It is probable, however, that this collection represents, not works written by the
+Coan school, but works preserved in the library of the medical school at Cos. Knowing the vanity of
 
 1 See Sir Clifford Allbutt, op. cit. p. 224. Chapter X of this book contains the best account of pneumatism that I have seen. See also M. Wellmann, Die Prewmatioche Schule bis auf Archigenes. Berlin, 1895.
 
@@ -5415,7 +5673,9 @@ the sophists ! we ought not to be surprised that they sent “ presentation copi
 
 MSS. anv Epirions
 
-Περὶ φυσῶν is found in many Paris manuscripts, including A, and in M. On these two MSS. the text is constructed, with occasional help from variants noted in the old editions, and from the Renaissance translations into Latin of Francesco Filelfo and Janus Lascaris. The manuscript A shows its usual superiority to M, but on one occasion at least M appears to preserve the original reading. There are also some extracts from περὶ φυσῶν in a Milan MS, which Nelson calls “a.”
+Περὶ φυσῶν is found in many Paris manuscripts, including A, and in M. On these two MSS. the text is constructed, with occasional help from variants noted in the old editions, and from the Renaissance translations into Latin of Francesco Filelfo and Janus
+Lascaris. The manuscript A shows its usual superiority to M, but on one occasion at least M appears to preserve the original reading. There are also some extracts from περὶ φυσῶν in a Milan MS, which
+Nelson calls “a.”
 
 There is a modern edition of περὶ φυσῶν by Dr.
 Axel Nelson,? in which every scrap of information about the work has been carefully collected. The reader feels, however, that much of his time is taken up with insignificant points, and that the learned autbor might have omitted these to make room for a fuller account of the position of περὶ φυσῶν in the development of philosophic thought.
@@ -5432,12 +5692,14 @@ Axel Nelson,? in which every scrap of information about the work has been carefu
 
 ΠΕΡῚ ®YZON
 
-I. Eloi τινες τῶν τεχνέων, at τοῖσι μὲν κε- κτημένοις εἰσὶν ἐπίπονοι, τοῖσι δὲ χρεωμένοις ὀνήισται,' καὶ τοῖσι μὲν δημότησι κοινὸν ἀγαθόν, τοῖσι δὲ μεταχειριζομένοις σφας λυπηραί. τῶν δὴ τοιούτων ἐ ἐστὶ ᾿τεχνέων ἣν οἱ “Ἕλληνες καλέουσιν ἰητρικήν" ὁ μὲν γὰρ ἰητρὸς ὁρῇ τε δεινά, θιγγάνει τε ἀηδέων, ἐπ᾽ ἀλλοτρίῃσί τε συμφορῇσιν ἰδίας καρποῦται λύπας" οἱ δὲ νοσέοντες ἀποτρέπονται διὰ τὴν τέχνην τῶν μεγίστων κακῶν, νούσων, λύπης, πόνων, θανάτου: πᾶσι γὰρ τούτοις ἄν- TUKPUS ἰητρικὴ εὑρίσκεται ἀκεστορίς." ταύτης δὲ τῆς τέχνης τὰ μὲν φλαῦρα “χαλεπὸν γνῶναι, τὰ δὲ σπουδαῖα “ῥηίδιον' καὶ τὰ μὲν φλαῦρα τοῖσιν ἰητροῖσι μούνοις ἔστιν εἰδέναι, καὶ οὐ τοῖσι δημότῃσιν'" οὐ “γὰρ σώματος, ἀλλὰ γνώμης ἐστὶν ἔργα. ὅσα μὲν γὰρ χειρουργῆσαι χρή, συνεθι- σέῆναι δεῖ: τὸ γὰρ ἔθος τῇσι χερσὶ κάλλιστον διδασκάλιον γίνεται" περὶ δὲ τῶν ἀφανεστάτων καὶ χαλεπωτάτων νοσημάτων δόξῃ μᾶλλον ἢ τέχνῃ κρίνεται" διαφέρει δὲ ἐν αὐτοῖσι πλεῖστον ἡ πείρη τῆς “ἀπειρίης. ev δὲ δή τι τῶν τοιούτων ἐστὶ τόδε, τί ποτε τὸ αἴτιόν ἐστι τῶν νούσων, καὶ τίς ἀρχὴ καὶ πηγὴ γίνεται τῶν ἐν τῷ σώματι
+I. Eloi τινες τῶν τεχνέων, at τοῖσι μὲν κε- κτημένοις εἰσὶν ἐπίπονοι, τοῖσι δὲ χρεωμένοις ὀνήισται,' καὶ τοῖσι μὲν δημότησι κοινὸν ἀγαθόν, τοῖσι δὲ μεταχειριζομένοις σφας λυπηραί. τῶν δὴ τοιούτων ἐ ἐστὶ ᾿τεχνέων ἣν οἱ “Ἕλληνες καλέουσιν ἰητρικήν" ὁ μὲν γὰρ ἰητρὸς ὁρῇ τε δεινά, θιγγάνει τε ἀηδέων, ἐπ᾽ ἀλλοτρίῃσί τε συμφορῇσιν ἰδίας καρποῦται λύπας" οἱ δὲ νοσέοντες ἀποτρέπονται διὰ τὴν τέχνην τῶν μεγίστων κακῶν, νούσων, λύπης, πόνων, θανάτου: πᾶσι γὰρ τούτοις ἄν-
+TUKPUS ἰητρικὴ εὑρίσκεται ἀκεστορίς." ταύτης δὲ τῆς τέχνης τὰ μὲν φλαῦρα “χαλεπὸν γνῶναι, τὰ δὲ σπουδαῖα “ῥηίδιον' καὶ τὰ μὲν φλαῦρα τοῖσιν ἰητροῖσι μούνοις ἔστιν εἰδέναι, καὶ οὐ τοῖσι δημότῃσιν'" οὐ “γὰρ σώματος, ἀλλὰ γνώμης ἐστὶν ἔργα. ὅσα μὲν γὰρ χειρουργῆσαι χρή, συνεθι- σέῆναι δεῖ: τὸ γὰρ ἔθος τῇσι χερσὶ κάλλιστον διδασκάλιον γίνεται" περὶ δὲ τῶν ἀφανεστάτων καὶ χαλεπωτάτων νοσημάτων δόξῃ μᾶλλον ἢ τέχνῃ κρίνεται" διαφέρει δὲ ἐν αὐτοῖσι πλεῖστον ἡ πείρη τῆς “ἀπειρίης. ev δὲ δή τι τῶν τοιούτων ἐστὶ τόδε, τί ποτε τὸ αἴτιόν ἐστι τῶν νούσων, καὶ τίς ἀρχὴ καὶ πηγὴ γίνεται τῶν ἐν τῷ σώματι
 
 1 ὀνήισται Nelson: ὠφέλιμοι A: ὀνήιστοι or ὀνηισταὶ other
 
 MSS.
-2 ἄντικρυς . . - ἀκεστορίς most MSS. : ἀνθέστηκεν 7 ηἡτρική Nelson,
+2 ἄντικρυς . . - ἀκεστορίς most MSS. : ἀνθέστηκεν 7 ηἡτρική
+Nelson,
 
 226
 
@@ -5462,16 +5724,19 @@ n > / » / \ > , nw / παθῶν ; εἰ γάρ τις εἰδείη τὴν α
 
 \ IA / /
 
-μονὴν ἰῆται κένωσις" κένωσιν δὲ πλησμονή: ΄ \ , \ , πόνον δὲ ᾿ἀπονίη." ἑνὶ δὲ συντόμῳ λόγῳ, τὰ ἐναντία τῶν ἐναντίων ἐατὶν ἰήματα: ἰητρικὴ γάρ ἐστιν ἀφαίρεσις καὶ πρόσθεσις, ἀφαίρεσις μὲν τῶν πλεοναζόντων, πρόσθεσις δὲ τῶν ἐλλειπόν- € \ a3 , , Μ΄, των! ὁ δὲ τοῦτ᾽ ἄριστα ποιέων ἄριστος ἰητρός" « / fr al ὁ δὲ τούτου πλεῖστον ἀπολειφθεὶς πλεῖστον ΄, \ “ / a Ἀ > ἀπελείφθη καὶ τῆς τέχνης. ταῦτα μὲν οὖν ἐν rn / r παρέργῳ τοῦ λόγου τοῦ μέλλοντος εἴρηται. -“ 7 « , Il. Τῶν δὲ δὴ νούσων ἁπασέων ὁ μὲν τρόπος
+μονὴν ἰῆται κένωσις" κένωσιν δὲ πλησμονή: ΄ \ , \ , πόνον δὲ ᾿ἀπονίη." ἑνὶ δὲ συντόμῳ λόγῳ, τὰ ἐναντία τῶν ἐναντίων ἐατὶν ἰήματα: ἰητρικὴ γάρ ἐστιν ἀφαίρεσις καὶ πρόσθεσις, ἀφαίρεσις μὲν τῶν πλεοναζόντων, πρόσθεσις δὲ τῶν ἐλλειπόν- € \ a3 , , Μ΄, των! ὁ δὲ τοῦτ᾽ ἄριστα ποιέων ἄριστος ἰητρός" « / fr al ὁ δὲ τούτου πλεῖστον ἀπολειφθεὶς πλεῖστον ΄, \ “ / a Ἀ > ἀπελείφθη καὶ τῆς τέχνης. ταῦτα μὲν οὖν ἐν rn / r παρέργῳ τοῦ λόγου τοῦ μέλλοντος εἴρηται. -“ 7 « ,
+Il. Τῶν δὲ δὴ νούσων ἁπασέων ὁ μὲν τρόπος
 
 , \ \ , ,ὔ Lal ἣν ὡυτός, ὁ δὲ τόπος διαφέρει: δοκεῖ μὲν οὖν οὐδὲν » , \ / > / \ \ » / ἐοικέναι TA νοσήματα ἀλλήλοισι διὰ τὴν ἀλλοιό-
 
--“ , / , tTnTa® τῶν τόπων, ἔστι δὲ μία πασέων νούσων As od / \ > / ΄ ΔΨ > \ \ - καὶ ἰδέη καὶ αἰτίη. ταύτην δὲ ἥτις ἐστὶ διὰ τοῦ
+-“ , / , tTnTa® τῶν τόπων, ἔστι δὲ μία πασέων νούσων
+As od / \ > / ΄ ΔΨ > \ \ - καὶ ἰδέη καὶ αἰτίη. ταύτην δὲ ἥτις ἐστὶ διὰ τοῦ
 
 ,ὔ
 μέλλοντος λόγου φράσαι πειρήσομαι.
 
-my ΄ \ \ a bY \ Ill. Ta σώματα καὶ Ta τῶν ἄλλων ζῴων καὶ τὰ τῶν ἀνθρώπων ὑπὸ τρισσῶν τροφέων τρέ- φεται" τῇσι δὲ τροφῇσι τάδε ὁ ὀνόματά ἐστιν, σιτία ποτά, πνεῦμα. πνεῦμα δὲ τὸ μὲν ἐν τοῖσι σώμασι
+my ΄ \ \ a bY \
+Ill. Ta σώματα καὶ Ta τῶν ἄλλων ζῴων καὶ τὰ τῶν ἀνθρώπων ὑπὸ τρισσῶν τροφέων τρέ- φεται" τῇσι δὲ τροφῇσι τάδε ὁ ὀνόματά ἐστιν, σιτία ποτά, πνεῦμα. πνεῦμα δὲ τὸ μὲν ἐν τοῖσι σώμασι
 
 -“ -“ “ e > φῦσα καλεῖται, τὸ δὲ ἔξω τῶν σωμάτων ὁ ἀήρ. 1 After σώματι most MSS. have ἐκ τῶν ἐναντίων ἐπιστά- μενος τὰ νουσήματα, M however reading τῷ νουσήματι--ἃ reading adopted by Nelson. ἱστάμενος τῷ νοσήματι is the
 
@@ -5510,9 +5775,11 @@ Wind in bodies is called breath, outside bodies it is
 31
 
 οὐδέν ἐστιν τούτου.
-Τ , x Skt es κω ἐν 9 γε οἷ ” IV. Διότι μὲν οὖν ἐν τοῖς ὅλοις 5 ὁ ἀὴρ Eppwrat, -“ ᾽ a r εἴρηται" τοῖς δ᾽ av θνητοῖσιν οὗτος αἴτιος τοῦ TE fal al / βίου, καὶ τῶν νούσων τοῖσι νοσέουσι' τοσαύτη δὲ
+Τ , x Skt es κω ἐν 9 γε οἷ ”
+IV. Διότι μὲν οὖν ἐν τοῖς ὅλοις 5 ὁ ἀὴρ Eppwrat, -“ ᾽ a r εἴρηται" τοῖς δ᾽ av θνητοῖσιν οὗτος αἴτιος τοῦ TE fal al / βίου, καὶ τῶν νούσων τοῖσι νοσέουσι' τοσαύτη δὲ
 
-1 ἄπειροι τῷ M: ἀπείρατοι A: ἀπείραντοι Diels: ἄπλετοι Nelson after Danielsson.
+1 ἄπειροι τῷ M: ἀπείρατοι A: ἀπείραντοι Diels: ἄπλετοι
+Nelson after Danielsson.
 
 230
 
@@ -5544,7 +5811,8 @@ VI. Πρῶτον δὲ ἀπὸ τοῦ κοινοτάτου νοσήματος
 
 1 ἐσόδους Nelson: ἐξόδους A: διεξόδους most MSS.
 
-2 ἐκπνέοντα καὶ ἀναπνέοντα Nelson: ἐνπνέοντα καὶ ἀναπνέοντα A: ἐμπνέοντα καὶ ἐκπνέοντα M.
+2 ἐκπνέοντα καὶ ἀναπνέοντα Nelson: ἐνπνέοντα καὶ ἀναπνέοντα
+A: ἐμπνέοντα καὶ ἐκπνέοντα M.
 
 3 After ἐντεῦθεν the MSS. have (with unimportant variations) ὅταν τοῦτο πλέον ἢ ἔλασσον ἢ ἀθροώτερον γένηται ἢ
 
@@ -5610,7 +5878,8 @@ LO
 
 ΠΕΡῚ ΦΥΣΩ͂Ν
 
-γίνονται μετὰ τὰ σιτία καὶ τὰ ποτὰ τοῖσι πλεί- στοισιν' ἀνατρέχει γὰρ ὁ κατακλεισθεὶς ἀήρ, ὁπόταν ἀναρρήξῃ τὰς πομφόλυγας, ἐν ἧσι apn TETAL. ὅταν οὖν τὸ σῶμα πληρωθὲν τροφῆς" πλησθῇ, καὶ πνεύματος ἐπίπλεον γίνεται, τῶν σιτίων χρονιζομένων' χρονίζεται δὲ τὰ σιτία διὰ τὸ πλῆθος οὐ δυνάμενα διελθεῖν: ἐμφραχθείσης δὲ τῆς κάτω κοιλίης, ἐς ὅλον τὸ σῶμα διέδραμον αἱ φῦσαι: προσπεσοῦσαι δὲ πρὸς τὰ ἐναιμότατα τοῦ σώματος ἔψυξαν' τούτων δὲ τῶν τόπων ψυχθέντων, ὅπου αἱ ῥίξαι καὶ αἱ πηγαὶ τοῦ αἵματός εἰσι, διὰ παντὸς τοῦ σώματος " φρίκη διῆλθεν: ἅπαντος δὲ τοῦ αἵματος ὃ ψυχθέντος, ἅπαν τὸ σῶμα φρίσσει.
+γίνονται μετὰ τὰ σιτία καὶ τὰ ποτὰ τοῖσι πλεί- στοισιν' ἀνατρέχει γὰρ ὁ κατακλεισθεὶς ἀήρ, ὁπόταν ἀναρρήξῃ τὰς πομφόλυγας, ἐν ἧσι apn
+TETAL. ὅταν οὖν τὸ σῶμα πληρωθὲν τροφῆς" πλησθῇ, καὶ πνεύματος ἐπίπλεον γίνεται, τῶν σιτίων χρονιζομένων' χρονίζεται δὲ τὰ σιτία διὰ τὸ πλῆθος οὐ δυνάμενα διελθεῖν: ἐμφραχθείσης δὲ τῆς κάτω κοιλίης, ἐς ὅλον τὸ σῶμα διέδραμον αἱ φῦσαι: προσπεσοῦσαι δὲ πρὸς τὰ ἐναιμότατα τοῦ σώματος ἔψυξαν' τούτων δὲ τῶν τόπων ψυχθέντων, ὅπου αἱ ῥίξαι καὶ αἱ πηγαὶ τοῦ αἵματός εἰσι, διὰ παντὸς τοῦ σώματος " φρίκη διῆλθεν: ἅπαντος δὲ τοῦ αἵματος ὃ ψυχθέντος, ἅπαν τὸ σῶμα φρίσσει.
 
 VIII. Διὰ τοῦτο μέν νυν αἱ φρῖκαι γίνονται πρὸ τῶν πυρετῶν" ὅπως δ᾽ ἂν ὁρμήσωσιν αἱ φῦσαι πλήθει καὶ ψυχρότητι, τοιοῦτον γίνεται τὸ ῥῖγος, ἀπὸ μὲν πλεόνων καὶ ψυχροτέρων ἰσχυρότερον, ἀπὸ δὲ ἐλασσόνων καὶ ἧσσον ψυχρῶν ἧσσον ἰσχυρόν. ἐν δὲ τῆσι φρίκῃσι καὶ οἱ τρόμοι τοῦ σώματος κατὰ τόδε γίνονται. τὸ αἷμα φοβεύμενον τὴν παρεοῦσαν φρίκην συντρέχει καὶ διαΐσσει διὰ παντὸς τοῦ σώματος ἐς τὰ θερμότατα Ε αὐτοῦ. καθαλλομένου δὲ τοῦ αἵματος ἐκ των ἀκρωτηρίων τοῦ σώματος ἐς τὰ σπλάγχνα, τρέμουσιν' τὰ μὲν γὰρ τοῦ “σώματος γίνεται πολύαιμα, τὰ δ᾽ ἄναιμα' τὰ μὲν οὖν ἄναιμα διὰ τὴν ψύξιν οὐκ ἀτρεμέουσιν, ἀλλὰ σφάλλονται, τὸ γὰρ θερμὸν ἐξ αὐτῶν ἐκλέλοιπε τὰ δὲ
 
@@ -5626,7 +5895,8 @@ people suffer from belching, because the enclosed air rushes upwards when it has
 
 VIII. Now this is the reason why shivering occurs before fevers. The character, however, of the rigor depends upon the volume and coldness of the breaths that burst out; from copious and colder breaths come more violent rigor, from less copious and less cold, less violent rigor. The tremors of the body in shivers are caused as follows. The blood, through fear of the shivers that are present, runs together and dashes throughout the body to the warmest parts of it. As the blood leaps from the extremities of the body to the viscera, the sick man shakes. The reason is that some parts of the body become over-full, but others depleted, of blood. Now the depleted parts cannot be still, but shake, because of their being chilled; for the heat has left them. But the over-filled parts tremble
 
-1 If we give δὲ the not uncommon sense of ““ for” we can keep the reading of the MSS. Otherwise we must with Nelson read αἵματος for σώματος.
+1 If we give δὲ the not uncommon sense of ““ for” we can keep the reading of the MSS. Otherwise we must with
+Nelson read αἵματος for σώματος.
 
 4 After θερμότατα most MSS. have αὗται μὲν οὖν ἄλλαι (ai ἄλαι H). Reinhold conjectured αὐτοῦ μὲν οὖν ἑάλη.
 
@@ -5691,7 +5961,8 @@ which the steam strikes. Headache with fever arises in the following manner. The
 X. Perhaps it may be objected: “ How then do breaths cause fluxes, and in what way is wind the
 
 1 The first part of this chapter presents a mass of variant readings in the MSS. See Littré VI. 104, and Nelson, p. 20.
-It seems impossible to fix the text with any certainty, the variants indicating that the true reading has been lost, and that its place has been taken by glosses and guesses. For example, where A has τοιούτων ἰητρικὴ τοῦ πνεύματος ἀπαρύσαι (surely an impossible use of ἰητρική), M has τοιούτων μία ἰητρικὴ Tod πνεύματος ἡ διόδευσις, and other MSS. τοιούτων αἰτίη τοῦ πνεύματος 7 διόδευσις
+It seems impossible to fix the text with any certainty, the variants indicating that the true reading has been lost, and that its place has been taken by glosses and guesses. For example, where A has τοιούτων ἰητρικὴ τοῦ πνεύματος ἀπαρύσαι
+(surely an impossible use of ἰητρική), M has τοιούτων μία ἰητρικὴ Tod πνεύματος ἡ διόδευσις, and other MSS. τοιούτων αἰτίη τοῦ πνεύματος 7 διόδευσις
 
 241
 
@@ -5723,7 +5994,8 @@ it stands, ὁδῶν must be taken with δυναμένων, though this gives a
 
 2 [have kept the reading of M, because Breaths is full of startling metaphors.
 
-υμβάλῃ τῷ πνεύματι τὸ ῥεῦμα κάτωθεν τῷ κατιόντι Other μβαλῇ τῷ ῳ MSS. read κάτωθεν τῷ ἀνιόντι.
+υμβάλῃ τῷ πνεύματι τὸ ῥεῦμα κάτωθεν τῷ κατιόντι Other μβαλῇ τῷ ῳ
+MSS. read κάτωθεν τῷ ἀνιόντι.
 
 243
 
@@ -5816,7 +6088,8 @@ XIV. Δοκεῖ δέ μοι καὶ τὴν ἱερὴν καλεομένην �
 
 1 After παραμένει M and several other MSS. read ὅτι δὲ ταῦτα οὕτως EXEL, χασμῶνται συνεχῶς.
 
-2 ἡγεῦμαι ovdey ... αἷμα: Nelson. Littré has ἡγεῦμαι δὲ ἔμπροσθεν μηδὲν εἶναι κιτιλ. Ermerins transposes ἔμπροσθεν to before ἐμαυτὸν (above). Reinhold has ἔμπρ. μηδενὶ εἶναι μηδὲν ἀλλὸ τῶν. .-. ἀλλ᾽ ἢ τὸ aiua. The MSS. show a variety of readings, A having the same as the printed text, except that for συμβαλλόμενον (Littré’s emendation) it has (with M) ξυμβαλομένων.
+2 ἡγεῦμαι ovdey ... αἷμα: Nelson. Littré has ἡγεῦμαι δὲ ἔμπροσθεν μηδὲν εἶναι κιτιλ. Ermerins transposes ἔμπροσθεν to before ἐμαυτὸν (above). Reinhold has ἔμπρ. μηδενὶ εἶναι μηδὲν ἀλλὸ τῶν. .-. ἀλλ᾽ ἢ τὸ aiua. The MSS. show a variety of readings, A having the same as the printed text, except that for συμβαλλόμενον (Littré’s emendation) it has
+(with M) ξυμβαλομένων.
 
 248
 
@@ -5909,13 +6182,18 @@ i
 
 7 bes Tee | Bw “δεῖ!
 
-‘sy $s 7 Ι Yo ον δ᾽ aay air Ὁ piri
+‘sy $s 7 Ι
+Yo ον δ᾽ aay air Ὁ piri
 
-ὦ ΣΙ it JA - fee ee ὲ τὰ ἀν  » ἢ > weds ΟΠ ΝΙΡΟΙ SN Tht TROLS ὙΠῸ
+ὦ ΣΙ it
+JA - fee ee ὲ τὰ ἀν  » ἢ > weds ΟΠ ΝΙΡΟΙ SN Tht TROLS ὙΠῸ
 * om. ; Ἢ .
-ἘΠ᾽: ΓΙΣΙ 3289 ᾽ a red >} Μὲ Ὁ} 4 » “a “4 > rr ΤΥ  Μ i¢ ἢ per, tye. ti! : ᾿ . a ys = , a λέ-.- ᾿ ᾿ τε ΣΤῚΣ t {εὖτ}. SPP eey od : svi J id Sty OF) F993, 9 } ἢ " Σ ἁ t ἔ be = ῦ ) ἘΝ αὐ, Us ot ERDAS ‘ Ai ": PF ns ΨΥ! P : , 1.29.1: ail " } Ϊ f
+ἘΠ᾽: ΓΙΣΙ 3289 ᾽ a red >} Μὲ Ὁ} 4 » “a “4 > rr ΤΥ  Μ i¢ ἢ per, tye. ti! : ᾿ . a ys = , a λέ-.- ᾿ ᾿ τε ΣΤῚΣ t {εὖτ}. SPP eey od : svi J id Sty OF) F993, 9 } ἢ " Σ ἁ t ἔ be = ῦ ) ἘΝ αὐ, Us ot ERDAS
+‘ Ai ": PF ns ΨΥ! P : , 1.29.1: ail " } Ϊ f
 - , ἧς . %s
-: wow > Wot ΣΙ ΕῚ Sc fs ἧς ω ; Ἂ 7 [ὁ ΤῸ Ε ΕἹ » ΞΔ of ν 7 ᾿ A a . ἢ τε Ὶ ΤΟΥΣ Ot ΠῚ ᾿ Ια ᾿ ᾿ alncuinen Yo esthed sit ai Ti τοι Ὧι ὙΕΙ͂ O73. 1). Sel Ὦ Harton 198] ΠΡ ΠΣ: =o) uu - aS Εν Oo “Sea : ’ .
+: wow > Wot ΣΙ ΕῚ Sc fs ἧς ω ; Ἂ 7
+[ὁ ΤῸ Ε ΕἹ » ΞΔ of ν 7 ᾿ A a . ἢ τε Ὶ ΤΟΥΣ Ot ΠῚ ᾿ Ια ᾿ ᾿ alncuinen Yo esthed sit ai
+Ti τοι Ὧι ὙΕΙ͂ O73. 1). Sel Ὦ Harton 198] ΠΡ ΠΣ: =o) uu - aS Εν Oo “Sea : ’ .
 Jile S55 ΓΟ ΠΟΥ͂Ν IDO tis υῖ UE imo τὺ
 >
 
@@ -5930,9 +6208,12 @@ To date it is difficult. Known to Erotian, it is mentioned by no other ancient a
 The passage in Diogenes Laertius is VII. 40: εἰκάζουσι δὲ Low τὴν φιλοσοφίαν, ὀστοῖς μὲν Kal νεύροις τὸ λογικὸν προσομοιοῦντες" τοῖς δὲ σαρκωδεστέροις τὸ ἠθικόν: τῇ δὲ ψυχῇ τὸ φυσικόν. ἢ πάλιν wo τὰ μὲν γὰρ
 
 1 See 4. 4. Sextus Empiricus II. 7: Ζήνων ὁ Κιτιεὺς ἐρωτηθεὶς ὅτῳ διαφέρει διαλεκτικὴ ῥητορικῆς, συστρέψας" τὴν χεῖρα καὶ πάλιν ἐξαπλώσας ἔφη τούτῳ κιτ.λ. and Cicero Academica II. 145:
-(Zeno) cum extensis digitis adversam manum ostenderat, “visum,”’ inquiebat ‘‘huiusmodi est’ etc. Compare the ‘*parabolic” teaching of the New Testament. Possibly the
+(Zeno) cum extensis digitis adversam manum ostenderat,
+“visum,”’ inquiebat ‘‘huiusmodi est’ etc. Compare the
+‘*parabolic” teaching of the New Testament. Possibly the
 
-characteristic was more prominent in Zeno than in other Stoics.
+characteristic was more prominent in Zeno than in other
+Stoics.
 
 257
 
@@ -5946,11 +6227,13 @@ The resemblance may not appear striking, but the similarity of expression makes 
 
 It is called “ Law” because it gives the essential factors in the education of a good physician.
 
-The last two sentences seem to imply that some physicians were initiated into a craft or guild, but the metaphorical style of the rest of the piece forbids any confident conclusion to be drawn. If, however, we take into account the evidence from Precepts and Decorum, which I discuss in the introduction to the latter, it seems very probable that some physicians at least joined together in secret, societies, with a ritual and a liturgy.
+The last two sentences seem to imply that some physicians were initiated into a craft or guild, but the metaphorical style of the rest of the piece forbids any confident conclusion to be drawn. If, however, we take into account the evidence from
+Precepts and Decorum, which I discuss in the introduction to the latter, it seems very probable that some physicians at least joined together in secret, societies, with a ritual and a liturgy.
 
 From Chapter IV (ἀνὰ ras πόλιας φοιτεῦντας) we see that physicians still wandered like Sophists from city to city.
 
-The most important piece of information in the piece is the assertion, made at the beginning of Chapter I, that there were no penalties to keep erring physicians in order, and that in consequence
+The most important piece of information in the piece is the assertion, made at the beginning of
+Chapter I, that there were no penalties to keep erring physicians in order, and that in consequence
 
 258
 
@@ -5967,7 +6250,9 @@ Paris MSS. I have on the whole preferred M to V.
 The readings I have given show how closely allied
 V is to the C of Littré.
 
-Littré mentions some twelve editions, the chief of which are those of Coray in his second edition of Airs Waters Places (Paris, 1816) and Daremberg (Hippocrate, Paris, 1843).
+Littré mentions some twelve editions, the chief of which are those of Coray in his second edition of
+Airs Waters Places (Paris, 1816) and Daremberg
+(Hippocrate, Paris, 1843).
 
 Since Littré’s edition there have appeared the editions of Ermerins and Reinhold.
 
@@ -5975,7 +6260,8 @@ I have myself collated both V and M, as well as Vaticanus Graecus 277.2. Neither
 
 When preparing the text of Oath for Volume I was obliged to rely on the critical notes of Ermerins and Littré. It seems convenient to give here such notes on the text of the Oath as I should have written if I had seen the manuscripts earlier.
 
-1T have treated this question fully in my lecture Greek Medical Ktiquette. 2 XJVth century.
+1T have treated this question fully in my lecture Greek
+Medical Ktiquette. 2 XJVth century.
 
 259
 
@@ -5993,8 +6279,11 @@ iatopas; Wat. Gr. 277 has μάρτυς over ἵστορας and συμφωνία
 V has χρέους where M and Vat. Gr. 277 have χρεῶν.
 
 Then occur some most important variants. Though the writing in Vat. Gr. 277 is rather smudged, it seems to have for ἡγήσεσθαι, κοινώσεσθαι and ποιήσε- σθαι the aorists ἡγήσασθαι, κοινώσασθαι and ποιήσασθαι.
-Both M and V clearly have the aorists. When preparing the text I yielded to the authority of certain scholars, and changed the text of Littré to the future, thus securing a uniformity of tense throughout Oath. I did not realize at the time how strong the evidence is for the aorist, which I now feel should be adopted. Lower down (I. 13) M and Vat. Gr. 277 have ποιήσασθαι, but V omits all the intervening words from one μετάδοσιν ποιήσασθαι to the other; the eye of the scribe evidently passed from the first occurrence of the phrase to the second.
-In 11. 20, 21 Vat. Gr. 277 places πεσσὸν after δώσω, but M and V place it before φθόριον. In 1. 22 M and V omit both τὸν and τήν, but they appear in Vat. Gr. 277. From this point there seem to be no important variants, but M and V (not Vat. Gr. 277) read ἀνδρείων for ἀνδρῴων, and V (but not M or Vat. Gr. 277) places εἶναι after τοιαῦτα. Vat. Gr. 277 has many notes, both marginal and interlinear, some of which are almost, or quite, illegible. 1 have noted the glosses μάρτυς and συμφωνίαν. The word
+Both M and V clearly have the aorists. When preparing the text I yielded to the authority of certain scholars, and changed the text of Littré to the future, thus securing a uniformity of tense throughout Oath. I did not realize at the time how strong the evidence is for the aorist, which I now feel should be adopted. Lower down (I. 13) M and
+Vat. Gr. 277 have ποιήσασθαι, but V omits all the intervening words from one μετάδοσιν ποιήσασθαι to the other; the eye of the scribe evidently passed from the first occurrence of the phrase to the second.
+In 11. 20, 21 Vat. Gr. 277 places πεσσὸν after δώσω, but M and V place it before φθόριον. In 1. 22 M and V omit both τὸν and τήν, but they appear in
+Vat. Gr. 277. From this point there seem to be no important variants, but M and V (not Vat. Gr. 277) read ἀνδρείων for ἀνδρῴων, and V (but not M or
+Vat. Gr. 277) places εἶναι after τοιαῦτα. Vat. Gr. 277 has many notes, both marginal and interlinear, some of which are almost, or quite, illegible. 1 have noted the glosses μάρτυς and συμφωνίαν. The word
 
 260
 
@@ -6002,7 +6291,8 @@ INTRODUCTION
 
 παραγγελίης also presented difficulty, as it is glossed by a word which seems to be παράκλησις. There is along marginal note on yevéryow which Littré also quotes from the margin of E (Paris. 2255).
 
-The conclusions I have reached are that the vulgate text of Oath is approximately correct; that Littré’s C (2146) is akin to V, and that E is closely related to Vat. Gr. 277.
+The conclusions I have reached are that the vulgate text of Oath is approximately correct; that
+Littré’s C (2146) is akin to V, and that E is closely related to Vat. Gr. 277.
 
 261
 
@@ -6018,7 +6308,9 @@ Il. Χρὴ γάρ, ὅστις μέλλει ἐἑητρικῆς σύνεσι�
 
 10 ἔτε δὲ φιλοπονίην προσενέγκασθαι ἐς χρόνον
 
-' πασῶν ἐστὶν omitted by V. 2 V omits τε and αὐτῇ. 3 V places εἰσιν after τραγῳδίῃσιν. 4 V has καὶ γάρ. > V omits μέν.
+' πασῶν ἐστὶν omitted by V. 2 V omits τε and αὐτῇ.
+3 V places εἰσιν after τραγῳδίῃσιν.
+4 V has καὶ γάρ. > V omits μέν.
 
 262
 
@@ -6069,7 +6361,8 @@ LAW, 11.-v.
 
 for a long period, in order that learning, becoming second nature, may reap a fine and abundant harvest.
 
-III. The learning of medicine may be likened to the growth of plants. Our natural ability is the soil. The views of our teachers are as it were the seeds. Learning from childhood is analogous to the seeds’ falling betimes upon the prepared ground, The place of instruction is as it were the nutriment that comes from the surrounding air to the things sown, Diligence is the working of the soil. Time strengthens all these things, so that their nurture is perfected.
+III. The learning of medicine may be likened to the growth of plants. Our natural ability is the soil. The views of our teachers are as it were the seeds. Learning from childhood is analogous to the seeds’ falling betimes upon the prepared ground,
+The place of instruction is as it were the nutriment that comes from the surrounding air to the things sown, Diligence is the working of the soil. Time strengthens all these things, so that their nurture is perfected.
 
 IV. These are the conditions that we must allow the art of medicine, and we must acquire of it a real knowledge before we travel from city to city and win the reputation of being physicians not only in word but also in deed. Inexperience on the other hand is a cursed treasure and store for those that have it, whether asleep or awake ;1 it is a stranger to confidence and joy, and a nurse of cowardice and of rashness. Cowardice indicates powerlessness ; rashness indicates want of art. There are in fact two things, science and opinion; the former begets knowledge, the latter ignorance.
 
@@ -6085,13 +6378,17 @@ V. Things however that are holy are revealed only to men who are holy. The profa
 
 105 sak ΓΕ 3 ti τς κυ ν has put By Δ ΟΝ
 
-ot aces 5a πὶ ΕΙΣ ey? τ PRN SIE gS 2.3} a Mifide Tatu sd ἼΟΥ efit” Yo. oe ΜῈ base YF $a BYE ξτδι St and Ἴο᾽ A ha ἷ bf os δ ce at Booitblids tet αι αν ΕἾ ΒΕ halon δ δυπεαϑτὰ πόδι 5 0350 sere ba Srsitin sw Silt ‘S137 Ji ea et ἩΟ δ ΘΟ Ὁ lo holly ὁ apiiity orld cod wig guibadeanie: glk tee δ! “aera digas gent» lige Srlt! 30 entdiow ΞΠ οὐ ἔφυσας ΕΗ Π᾿ Xarwoe eh vars ti sina jadd. πού ϑυϑεδ: “Ans gee ct ) γριὰ wail hic newt adhd pao OD - odd, one saoth.. χε. ls 5.5}, odt lorasiopab, Serge, ave brs 42! tisibasndo- fa “Ὁ Ὁ ΠΡ" μὴ of, ghia, ποτὶ ΕΣ ave. i, ta fs τα, ton eiemizyile Ἢ aiodt0 ROU BINGI. Sd} aby Sitio 2) πὸ paaghsqaonl bab ct ols “Fad brow. 250] Saodt ἸΟΥ s70te bila sian 50 hae a ei ‘Bani - iSctinia #2 SP PS aaa τὸ qoslan’ τὸ σὲ St ovat δ ὁ θά πο» To οί 8 δὴ, yo) has Bolts basen ὃ ᾿εαθί δι TSWOg ἡ ἌΡ ΤῈ 29 ΕἸ ΟἿ, solfitlent ἐς 3
+ot aces 5a πὶ ΕΙΣ ey? τ PRN SIE gS 2.3} a Mifide Tatu sd ἼΟΥ efit” Yo. oe ΜῈ base YF $a BYE ξτδι St and Ἴο᾽ A ha ἷ bf os δ ce at Booitblids tet αι αν ΕἾ ΒΕ halon δ δυπεαϑτὰ πόδι 5 0350 sere ba
+Srsitin sw Silt ‘S137 Ji ea et ἩΟ δ ΘΟ Ὁ lo holly ὁ apiiity orld cod wig guibadeanie: glk tee δ! “aera digas gent» lige Srlt! 30 entdiow ΞΠ οὐ ἔφυσας ΕΗ Π᾿ Xarwoe eh vars ti sina jadd. πού ϑυϑεδ: “Ans gee ct ) γριὰ wail hic newt adhd pao OD - odd, one saoth.. χε. ls 5.5}, odt lorasiopab, Serge, ave brs 42! tisibasndo- fa “Ὁ Ὁ ΠΡ" μὴ of, ghia, ποτὶ ΕΣ ave. i, ta fs τα, ton eiemizyile Ἢ aiodt0 ROU BINGI. Sd} aby
+Sitio 2) πὸ paaghsqaonl bab ct ols “Fad brow. 250] Saodt ἸΟΥ s70te bila sian 50 hae a ei ‘Bani - iSctinia #2 SP PS aaa τὸ qoslan’ τὸ σὲ St ovat δ ὁ θά πο» To οί 8 δὴ, yo) has Bolts basen ὃ ᾿εαθί δι TSWOg ἡ ἌΡ ΤῈ 29 ΕἸ ΟἿ, solfitlent ἐς 3
 | RE APs ΘΙ Mis loinew aibibar eesidead ~
-Nano ἐσ aa: PHotniqo Bure soreise ΘᾺ ΠΗ owt Lannea retinal (9 {8 A resins yak boinovet susylohk aia tadt 134s worl aged CY ἢ» Ὁ «τ ῤλλουό gare oaajeiq: ol Tr fork are otlw asin ot eojresevar oils οἱ bojsitini nood 37% sch Youd, lidwe ecrodt \
+Nano ἐσ aa: PHotniqo Bure soreise ΘᾺ ΠΗ owt
+Lannea retinal (9 {8 A resins yak boinovet susylohk aia tadt 134s worl aged CY ἢ» Ὁ «τ ῤλλουό gare oaajeiq: ol Tr fork are otlw asin ot eojresevar oils οἱ bojsitini nood 37% sch Youd, lidwe ecrodt \
 
 ‘ 7 = ἢ
 ΓΝ
-a & } 7 uf ‘ tL. Vy 5 “hE: Wl giricaoet πο 2 igre {ει πογολῆ A teen ἣν ΡῈ Σ ὧν ἔστιν oF τῇ
+a & } 7 uf ‘ tL. Vy 5
+“hE: Wl giricaoet πο 2 igre {ει πογολῆ A teen ἣν ΡῈ Σ ὧν ἔστιν oF τῇ
 
 renal
 
@@ -6161,7 +6458,8 @@ This list by no means exhausts the peculiar words.
 I would also lay stress upon the late words εἴδησις, εἰδῆσαι, and the constant use of the preposition πρός im a variety of relations.!
 
 The general tortuousness of the style is a further indication of late date. The subject matter, again, of the first four chapters is similar to the commonplace moralizing which was the result of Stoicism when it became a rule of life. There is indeed nothing in the tract peculiar to Stoic philosophy, except perhaps the word ἡγημονικός in Chapter IV.
-But the picture of the true philosopher in Chapter III will, I think, be considered by most readers to
+But the picture of the true philosopher in Chapter
+III will, I think, be considered by most readers to
 
 1 The queerness of the diction of Decorum (there is scarcely a sentence which can fairly be called normal) convinces me that we are dealing with an address purposely written in a quaint and obscure manner. It is the language of a secret society, and some parts are completely unintelligible. See pp. 272-276.
 
@@ -6169,15 +6467,21 @@ But the picture of the true philosopher in Chapter III will, I think, be conside
 
 INTRODUCTION
 
-be an effort to bring the Stoic “ wise man” down to earth as a grave, self-controlled, orderly man of the world. The insistence upon the importance of “nature” (φύσις) is not only not inconsistent with Stoicism, but suggestive of it.
+be an effort to bring the Stoic “ wise man” down to earth as a grave, self-controlled, orderly man of the world. The insistence upon the importance of
+“nature” (φύσις) is not only not inconsistent with
+Stoicism, but suggestive of it.
 
-It would be rash to dogmatize about either the date or the authorship of Decorum. But perhaps the facts would be accounted for if we suppose that a teacher of medical students, of a later date than 300 B.c., happened to be attracted by Stoic morality, which exerted a wider influence upon the general public than any of the other schools of philosophy, and so displayed forms attenuated to various degrees, “watered down,’ so to speak, to suit the needs of different types of character. He prepared in writing a lecture on how a physician should conduct himself, in particular how he should be a devotee of true “philosophy.” 1 In other words, he gave instruction in etiquette and bed-side manners. Never intended for publication, but for an aid to memory in delivering the lecture, Decorum shows all the roughness and irregularities that might be expected in the circumstances.? In particular, the first two chapters read as though some unintelligent scribe had tried to make a continuous narrative of rough jottings and alternative expressions.
+It would be rash to dogmatize about either the date or the authorship of Decorum. But perhaps the facts would be accounted for if we suppose that a teacher of medical students, of a later date than
+300 B.c., happened to be attracted by Stoic morality, which exerted a wider influence upon the general public than any of the other schools of philosophy, and so displayed forms attenuated to various degrees,
+“watered down,’ so to speak, to suit the needs of different types of character. He prepared in writing a lecture on how a physician should conduct himself, in particular how he should be a devotee of true
+“philosophy.” 1 In other words, he gave instruction in etiquette and bed-side manners. Never intended for publication, but for an aid to memory in delivering the lecture, Decorum shows all the roughness and irregularities that might be expected in the circumstances.? In particular, the first two chapters read as though some unintelligent scribe had tried to make a continuous narrative of rough jottings and alternative expressions.
 
 Whatever its origin, Decorum is invaluable to the
 
 1 The use of σοφία in the sense of ethics, or rather moral conduct, and the description of the φιλόσοφος as the artist in living, are typical of later Greek thought.
 
-21 would insist that we must not treat the text of Decorum as though it were literature. It is corrupt, but if we could restore the exact words of the writer they would still be in great part a series of ungrammatical notes to remind the lecturer of the heads of his discourse.
+21 would insist that we must not treat the text of
+Decorum as though it were literature. It is corrupt, but if we could restore the exact words of the writer they would still be in great part a series of ungrammatical notes to remind the lecturer of the heads of his discourse.
 
 271
 
@@ -6185,7 +6489,8 @@ INTRODUCTION
 
 historian of medicine. We are told many things which enable us to picture the Greek physician on his rounds, and one chapter gives us the clue to what otherwise would be a mystery, the way in which the Greeks got over the difficulty of nursing serious cases of illness.
 
-How the work came to be included in the Hippocratic collection is not known. Though not in V it is in the V index, and so it must have been in the library of books of which the common ancestor of M and V was composed.
+How the work came to be included in the
+Hippocratic collection is not known. Though not in V it is in the V index, and so it must have been in the library of books of which the common ancestor of M and V was composed.
 
 1 had written this introduction, and had spent nearly a week in attempting to translate Chapter IV, when the conclusion forced itself upon me that none of my explanations—not even the sum total of them —accounted for the phenomena before me. Let it be granted that M, our most reliable manuscript, shows deep-seated corruption ; that the writer wrote a debased Greek ; that he was a lecturer who jotted down heads of discourse, and fragments of sentences that he wished particularly to remember, without paying attention to grammar, and without marking the connection between one phrase and another— even though all this is taken for granted the peculiarity of Decorum is not fully explained. There is something unnatural and fantastic about certain parts of it; one might say that the obscurity was apparently intentional.
 
@@ -6201,14 +6506,16 @@ We must never forget that secret societies were perfectly familiar to the Greeks
 
 Physicians too would have a fraternity of their own, probably several fraternities. We must not say that no doctor could practise unless he belonged to such a society, but we may be certain that outsiders would not be looked upon with favour by their fellow-physicians.
 
-Now it is clear that the “secrets” of this society (or societies, if there were several) could not possibly be the ordinary medical knowledge of the age. A moment’s thought will show that any attempt to conceal this knowledge would have been futile.
+Now it is clear that the “secrets” of this society
+(or societies, if there were several) could not possibly be the ordinary medical knowledge of the age. A moment’s thought will show that any attempt to conceal this knowledge would have been futile.
 The secrets would rather be mystic formulae and maxims of little or no practical value. It is at least curious that Chapter IV of Decorum does not become unintelligible until, after a statement of the predominant influence of nature (φύσις), the task of wisdom (σοφία) is mentioned. At once the language
 
 273
 
 INTRODUCTION
 
-becomes dark. Apparently there is also a gap, for the next sentence refers to two λόγοι which have never been mentioned before, at least upon any natural interpretation of the text, and also to two “acts taken together” (πρήγμασι συναμφοτέροισι), these also being mentioned here for the first time.
+becomes dark. Apparently there is also a gap, for the next sentence refers to two λόγοι which have never been mentioned before, at least upon any natural interpretation of the text, and also to two
+“acts taken together” (πρήγμασι συναμφοτέροισι), these also being mentioned here for the first time.
 The chapter goes on to speak of a “road traversed by those others,” and of rogues “stript bare and then clothing themselves in all manner of badness and disgrace.” Shortly after this the chapter becomes comparatively intelligible.
 
 I put it forward as a mere suggestion that the two λόγοι and the two πρήγματα refer to the “ secrets,” and that at this point in the lecture the λόγοι were spoken and the πρήγματα done. Those clothed in badness and disgrace may be the uninitiated.
@@ -6244,7 +6551,8 @@ My third passage is taken from Oath. The taker of this oath says that only to hi
 
 Note that allusion is made to a νόμος ἰητρικός, and that it is at the end of our Nopos that the reference to initiation occurs. Moreover, Precepts is the title of
 
-u The best manuscript of Precepts, M, reads i in this passage : τίς yap ὦ πρὸς dds ἠδελφισμένως ἰητρεύοι πίστει ἢ ἀτεραμνίηι (sic). But the correcting hand has written o over the w of ἠδελφισμένως ; SO itis clear that ἰητρὸς has fallen out before ἰητρεύοι.
+u The best manuscript of Precepts, M, reads i in this passage : τίς yap ὦ πρὸς dds ἠδελφισμένως ἰητρεύοι πίστει ἢ ἀτεραμνίηι
+(sic). But the correcting hand has written o over the w of ἠδελφισμένως ; SO itis clear that ἰητρὸς has fallen out before ἰητρεύοι.
 
 275
 
@@ -6261,7 +6569,11 @@ Decorum is found in seven Paris manuscripts and in M.!_ Foes and Mack note a few
 
 If parts of Decorum were originally rough jottings, it is not surprising that our manuscript tradition is full of errors. It is hopeless to attempt to restore the original text; indeed for a long time I thought the only course to follow was to print M exactly as it is written. Finally I decided to take Littré as a
 
-1 Ὶ have collated this manuscript from excellent photographs sent to me through the kindness of the Librarian of St. Mark’s Library, Venice. The collation used by Littré (who calls the manuscript ‘‘a”) was very accurate. In Chapter VII, however, M reads, not λεχθημονευόμενον as Littré says, but λεσχημονευόμενον. In Chapter XI Littré says that M has ἐσθίης. The photograph, however, shows plainly ἐσίῃς.
+1 Ὶ have collated this manuscript from excellent photographs sent to me through the kindness of the Librarian of
+St. Mark’s Library, Venice. The collation used by Littré
+(who calls the manuscript ‘‘a”) was very accurate. In
+Chapter VII, however, M reads, not λεχθημονευόμενον as
+Littré says, but λεσχημονευόμενον. In Chapter XI Littré says that M has ἐσθίης. The photograph, however, shows plainly ἐσίῃς.
 
 276
 
@@ -6270,7 +6582,8 @@ INTRODUCTION
 basis, and to correct his text wherever I thought the general sense could be made plainer by a simple alteration.1 I do not pretend, however, that the text I have printed represents the autograph, nor that the English is in many places anything but a rough paraphrase.
 
 I must add that in 1740 Decorwn was published at Gottingen by G. Matthiae, but I have not seen this work, nor yet T'railés hippocratiques. Préceptes.
-De la Brenséance. Traduction par MM. Boyer et Girbal. Montpellier, 1853.
+De la Brenséance. Traduction par MM. Boyer et
+Girbal. Montpellier, 1853.
 
 1 T believe that I have given the reading of M wherever it differs seriously from the printed text.
 
@@ -6374,7 +6687,9 @@ The construction apparently is: ‘‘ you may judge of the opposite kind from d
 
 1 ὑπομενητικοὶ M.
 
-2 πρὸς καιρὸν πρὸς ὑπομονήν M: πρὸς καιροῦ τὴν ὑπυμονήν Littré. 3 ἀποτελματισθῆιαι M: ἀποτερματιζόμενοι Coray and Littré. 4 ὁ προσῆν M: προσῇ Littré.
+2 πρὸς καιρὸν πρὸς ὑπομονήν M: πρὸς καιροῦ τὴν ὑπυμονήν
+Littré.
+3 ἀποτελματισθῆιαι M: ἀποτερματιζόμενοι Coray and Littré. 4 ὁ προσῆν M: προσῇ Littré.
 * προσθεμενη διδαχθῇ M: πρόσθε μὲν ἢ διδαχθῇ Littré:
 πρόσθε μὲν ἢ διδαχθῆναι Ermerins.
 5 λαβεῖν" ἡ δὲ φύσις κατερρύη καὶ κέχυται τῇ δὲ σοφίῃ Μ: ed ἢ φύσις κατερρύη καὶ κέχυται, ἣ δὲ σοφίη Littré, τε M: τι Littré with Van der Linden.
@@ -6391,7 +6706,9 @@ IV. The dominant factor in all the qualities [ have mentioned is nature. In fact
 For in the art, as in wisdom, use is not a thing that can be taught. Before any teaching has taken place nature has rushed down in a flood to make the beginning; it is afterwards that wisdom comes to know the things that are done by nature herself.?
 In fact many, worsted in both words, have in no way used for demonstration both the actual things together. Accordingly, whenever one of them examines in regard to truth something that is being
 
-because the writer works to death his favourite preposition (πρός), using it sometimes in cases which, if a modern may be allowed to judge, make dubious Greek, I find it hard to give avvords its usual meaning, and may not ὑποδειχθὲν mean ‘*seen as in a glass, darkly”?
+because the writer works to death his favourite preposition
+(πρός), using it sometimes in cases which, if a modern may be allowed to judge, make dubious Greek, I find it hard to give avvords its usual meaning, and may not ὑποδειχθὲν mean
+‘*seen as in a glass, darkly”?
 
 3 The translation of this sentence is largely guess-work.
 It seems plain, however, that φύσις is contrasted with σοφία ; nature comes first and conditions all that wisdom and instruction can accomplish afterwards.
@@ -6410,7 +6727,8 @@ Apparently the meaning is that without natural gifts and training combined no vi
 
 1 κεκτημένοισιν Coray: κεχρημένοισιν MSS.
 
-2 ἀπαρηγόρητον ἐς ξύνεσιν ὁμογένεσιν ὡς ἐστιν εὐθὺ 7d πέρας ἐμήνυσε γνῶσις M: ἀπαρηγόρητος: ἣ σύνεσις ὁμογενήῆς ἐστιν Littré. I have followed Littré, keeping however ἄπαρη- yépntov. Perhaps ἐμήνυσε is a better reading than ἐδήλωσε.
+2 ἀπαρηγόρητον ἐς ξύνεσιν ὁμογένεσιν ὡς ἐστιν εὐθὺ 7d πέρας ἐμήνυσε γνῶσις M: ἀπαρηγόρητος: ἣ σύνεσις ὁμογενήῆς ἐστιν
+Littré. I have followed Littré, keeping however ἄπαρη- yépntov. Perhaps ἐμήνυσε is a better reading than ἐδήλωσε.
 
 3 εὐαδέα M: εὐοδέα Littré. Neither can be right. Perhaps
 
@@ -6425,7 +6743,8 @@ DECORUM, ιν.
 set out in speech, nature will in no way come to their aid. These are found at any rate to have walked in a path similar to that followed by the others.t Wherefore being stripped they clothe themselves with the whole of badness and disgrace.
 For reasoning? that comes as the result of work that has been taught is a good thing; for everything that has been done artistically has been performed as the result of reasoning. But when a thing is not done, but only expressed artistically, it indicates method divorced from art. For to hold opinions, without putting them into action, is a sign of want of education and of want of art.4 For mere opining brings, in medicine most particularly, blame upon those who hold opinions and ruin upon those who make use of them.® In fact, if they persuade themselves by word,® and opine that they know the work that is the result of education, they show themselves up like gold proved by fire to be dross. And yet such a forecast is something inexorable. Where understanding is on a par with action, knowledge at once makes plain the end. In some cases time has put the art on the right track, or has made clear
 
-2 Apparently λόγος here means “theory,” ‘ hypothesis” (so Littré), although the usual contrast, ‘‘ word” as opposed to ‘‘deed,” is not lost sight of.
+2 Apparently λόγος here means “theory,” ‘ hypothesis”
+(so Littré), although the usual contrast, ‘‘ word” as opposed to ‘‘deed,” is not lost sight of.
 
 8 Here the lecturer, having mentioned the necessity of theory, passes on to the mistake of words being allowed to take the place of deeds.
 
@@ -6482,7 +6801,8 @@ even the debased Greek of Decorvm, and the omission of οὐ in M and many other
 
 4 The word in the text (ἀπάντησι5) must mean ‘‘ power to stand up against opponents.”
 
-δ. Littré’s ‘‘rejet de limpureté” merely repeats καθαριότης above, and gives an impossible sense to ἀπεμπόλησις. My emendation is simple, and suggests that as the physician cleanses the sick body, so wisdom cleanses the sick mind. **Dispensation” would perhaps be a better word than “selling.”
+δ. Littré’s ‘‘rejet de limpureté” merely repeats καθαριότης above, and gives an impossible sense to ἀπεμπόλησις. My emendation is simple, and suggests that as the physician cleanses the sick body, so wisdom cleanses the sick mind. **Dispensation” would perhaps be a better word than
+“selling.”
 
 ὁ The author’s favourite word is πρός, and here he uses it in a sense exactly opposite to that in which he employs it scores of times—in fact in the very next sentence (πρὸς φιλίην). Surely there is a gap in the text, the filling of which would give a suitable subject to ἔχουσι.
 
@@ -6499,7 +6819,8 @@ M 2 287
 
 IEPI ΕΥ̓ΣΧΗΜΟΣΥΝΗΣ
 
-“ Ν lal Nak TLS, OTL Και TAUTA KAL
+“ Ν lal Nak
+TLS, OTL Και TAUTA KAL
 
 ἔχει.
 
@@ -6515,11 +6836,13 @@ an - \
 
 2 αὐτῇ M: αὐτὴ Littré with one MS.: αὐτῷ Ermerins (conjectured also by Foes).
 
-3 τίς yap ὁδὸς τῆς ἐν σοφίῃ ὧδε: καὶ yap αὐτέοισιν ἐκείνοισιν" οὕτω δ᾽ οὐκ οἴονται ὁμολογέουσιν ὧδε τὰ περὶ σώματα παραγινό- μεναι M. A hopelessly corrupt passage. ‘The restoration of Littré is almost as obscure as the MS. ἔστι yap ὅδός τις ἐν
+3 τίς yap ὁδὸς τῆς ἐν σοφίῃ ὧδε: καὶ yap αὐτέοισιν ἐκείνοισιν" οὕτω δ᾽ οὐκ οἴονται ὁμολογέουσιν ὧδε τὰ περὶ σώματα παραγινό- μεναι M. A hopelessly corrupt passage. ‘The restoration of
+Littré is almost as obscure as the MS. ἔστι yap ὅδός τις ἐν
 
 σοφίῃ ὧδε καὶ αὐτέοισιν ἐκείνοισιν: οὕτω δ᾽ οὐκ οἴονται, ὁμολο- γέουσι δὲ τὰ περὶ σώματα παραγενόμενα.
 
-\ -“ « > \ Ta πλεῖστα O ἰητρὸς
+\ -“ « > \
+Ta πλεῖστα O ἰητρὸς
 
 1 The words ὅτι to ἔχει read like a gloss.
 
@@ -6539,7 +6862,8 @@ DECORUM, ν.--νι.
 
 VI. In fact it is especially knowledge of the gods that by medicine is woven into the stuff of the mind. For in affections generally, and especially in accidents,? medicine is found mostly to be held in honour by the gods. Physicians have given place to the gods. For in medicine that which is powerful is not in excess. In fact, though physicians take many things in hand, many diseases are also overcome for them spontaneously. + All that medicine has now mastered it will supply thence. The gods are the real physicians, though people do not think so. But the truth of this statement is shown by the phenomena of disease,f which are co-extensive with the whole of medicine, changing in form or in quality, sometimes being cured by surgery, sometimes being relieved, either through treatment or through regimen. The information I have given on these matters must serve as a summary.
 
-the most corrupt passage in the Corpus, and I have been compelled to print the reading of M, faulty as it is, between daggers. Littré makes οὗτοι μεταχειρέονται to refer to quack doctors, as though only charlatans would take the credit of their cures. I would note that μεταχειρέονται and κατα- πλεονεκτεῖ appear to be ἅπαξ λεγόμενα, while παρέξει in M is written with the -é altered, as though the scribe were uncertain what to write. It is at least curious that we again have a passage where, if the writer in his address referred to the mystical formulae of a secret fraternity, he would be likely to write words conveying no meaning to the uninitiated. We should expect these formulae to contain references to the action of the gods in healing diseases. Be this as it may, the exact meaning of the chapter seems lost to us. It is most unfortunate, as it would have been an: interesting development of the thesis worked out in Airs Waters Places and The Sacred Disease, that all diseases are equally divine and equally natural.
+the most corrupt passage in the Corpus, and I have been compelled to print the reading of M, faulty as it is, between daggers. Littré makes οὗτοι μεταχειρέονται to refer to quack doctors, as though only charlatans would take the credit of their cures. I would note that μεταχειρέονται and κατα- πλεονεκτεῖ appear to be ἅπαξ λεγόμενα, while παρέξει in M is written with the -é altered, as though the scribe were uncertain what to write. It is at least curious that we again have a passage where, if the writer in his address referred to the mystical formulae of a secret fraternity, he would be likely to write words conveying no meaning to the uninitiated. We should expect these formulae to contain references to the action of the gods in healing diseases. Be this as it may, the exact meaning of the chapter seems lost to us. It is most unfortunate, as it would have been an: interesting development of the thesis worked out in Airs
+Waters Places and The Sacred Disease, that all diseases are equally divine and equally natural.
 
 289
 
@@ -6617,7 +6941,8 @@ The general sense is, ‘‘carry your knowledge in your head, not on paper, see
 
 4 Littré takes τέμνειν δυνάμενα = ‘breuvages incisifs,” whatever this may mean, adding that some critics suggest ἀνύειν for τέμνειν. It is more likely that τέμνειν is an imperatival intinitive, and that it has its usual meaning of
 
-‘‘eutting simples.” But δυνάμενα is strange, unless it means “having the appropriate δυνάμεις. Cf. Chapter IX (beginning).
+‘‘eutting simples.” But δυνάμενα is strange, unless it means
+“having the appropriate δυνάμεις. Cf. Chapter IX (beginning).
 
 5. Lituré brackets és τὰς καθάρσιας as a gloss, and he may be
 right. But Decorwm is alternately over-concise and verbose, and és τὰς καθάρσιας may have been added for the sake of clearness.
@@ -6667,7 +6992,8 @@ from one phase to another.
 οὐ γὰρ ἣν τὸ ἐπικουρῆσον. πολλὰ γὰρ ἅμα τὰ ποιέοντά τι χαλεπόν: τὸ" γὰρ καθ᾽ ἕν κατ᾽ ἐπακολούθησιν εὐθετώτερον καὶ ἐμπειρότερον.
 
 XIV. ᾿Επιτηρεῖν δὲ χρὴ καὶ τὰς ἁμαρτίας τῶν / , a / 3 ὃ ΄ > καμνόντων, δι’ ὧν πολλάκις ὃ διεψεύσαντο ἐν τοῖσι προσάρμασι τῶν προσφερομένων" ἐπεὶ ὁ τὰ ΄ , μισητὰ ποτήματα ov λαμβάνοντες, ἢ φαρμακευό- ΄ lal μενοι ἢ θεραπευόμενοι, ἀνῃρέθησαν: Kat αὐτῶν μὲν οὐ πρὸς ὁμολογίην τρέπεται τὸ ποιηθέν, τῷ δὲ ἰητρῷ τὴν αἰτίην προσῆψαν.
-XV. ᾿Εσκέφθαι δὲ χρὴ καὶ τὰ περὶ ἀνακλίσεων, ἃ “μὲν αὐτῶν πρὸς τὴν ὥρην, ἃ δὲ πρὸς τὰ γένεα" οἱ μὲν γὰρ αὐτῶν ἐς εὐπνόους, οἱ δὲ ἐ ἐς καταγείους καὶ σκεπινοὺς τόπους ὃ τά τε ἀπὸ ψόφων καὶ ὀσμῶν, μάλιστα δ᾽ ἀπὸ οἴνου, χειροτέρη Ἷ γὰρ αὕτη, φυγεῖν δὲ καὶ μετατιθέναι. oa / > ef a 2 / AVI. Ipjccev δ᾽ ἅπαντα ταῦτα ἡσύχως, εὐσταλέως, μεθ᾽ ὑπουργίης τὰ πολλὰ τὸν νοσέοντα ὑποκρυπτόμενον. ἃ δὲϑ χρή, παρακελεύοντα φ lal lal A ἱλαρῶς καὶ εὐδιεινῶς, σφέτερα δὲ ἀποτρεπόμενον, \ ΄ ἅμα μὲν ἐπιπλήσσειν μετὰ πικρίης καὶ ἐντάσεων, ral > a ἅμα δὲϑ παραμυθεῖσθαι pet ἐπιστροφῆς Kai
+XV. ᾿Εσκέφθαι δὲ χρὴ καὶ τὰ περὶ ἀνακλίσεων, ἃ “μὲν αὐτῶν πρὸς τὴν ὥρην, ἃ δὲ πρὸς τὰ γένεα" οἱ μὲν γὰρ αὐτῶν ἐς εὐπνόους, οἱ δὲ ἐ ἐς καταγείους καὶ σκεπινοὺς τόπους ὃ τά τε ἀπὸ ψόφων καὶ ὀσμῶν, μάλιστα δ᾽ ἀπὸ οἴνου, χειροτέρη Ἷ γὰρ αὕτη, φυγεῖν δὲ καὶ μετατιθέναι. oa / > ef a 2 /
+AVI. Ipjccev δ᾽ ἅπαντα ταῦτα ἡσύχως, εὐσταλέως, μεθ᾽ ὑπουργίης τὰ πολλὰ τὸν νοσέοντα ὑποκρυπτόμενον. ἃ δὲϑ χρή, παρακελεύοντα φ lal lal A ἱλαρῶς καὶ εὐδιεινῶς, σφέτερα δὲ ἀποτρεπόμενον, \ ΄ ἅμα μὲν ἐπιπλήσσειν μετὰ πικρίης καὶ ἐντάσεων, ral > a ἅμα δὲϑ παραμυθεῖσθαι pet ἐπιστροφῆς Kai
 
 1 ποιέοντα M: προσιόντα Littré. I see no reason for the change.
 
@@ -6681,7 +7007,8 @@ XV. ᾿Εσκέφθαι δὲ χρὴ καὶ τὰ περὶ ἀνακλίσε�
 
 8 οἱ μὲν yap αὐτέων és πόνου", of δ᾽ ἐς καταγείους καὶ σκεπινοὺς τόπους M: οἱ μὲν γὰρ αὐτέων ἐς ὑψηλούς, οἱ δὲ ἐς μὴ ὑψηλούς, οἱ δὲ ἐς καταγείους καὶ σκοτεινοὺς τόπους Littré. Ermerins has εὐπνόους for πόνους. I have kept as closely to the reading of
 
-M as is possible, merely changing πόνους to εὐπνόους with Ermerins, who adopted this reading from a note of Foes.
+M as is possible, merely changing πόνους to εὐπνόους with
+Ermerins, who adopted this reading from a note of Foes.
 
 296
 
@@ -6696,7 +7023,8 @@ This is distinctly bad, and you must shun it or change it.
 
 XVI. Perform all this calmly and adroitly, concealing most things from the patient while you are attending to him. Give necessary orders? with cheerfulness and serenity, turning his attention away from what is being done to him; sometimes reprove sharply and emphatically, and sometimes comfort
 
-1 Such must be the meaning, but the Greek is strange, 2 Littré takes yévea to refer to different kinds of bed. 3.1 suppose by eating something with a strong and pleasant odour. 4 Perhaps, ‘‘ give encouragement to the patient to allow himself to be treated.”
+1 Such must be the meaning, but the Greek is strange,
+2 Littré takes yévea to refer to different kinds of bed. 3.1 suppose by eating something with a strong and pleasant odour. 4 Perhaps, ‘‘ give encouragement to the patient to allow himself to be treated.”
 
 7M has χειριστοτέρη, apparently a ‘‘portmanteau” of focal and χειροτέρη. ὧδε M: ἃ δὲ Matthiae.
 9. For ἅμα δὲ M has ἃ δέ.
@@ -6709,8 +7037,11 @@ XVI. Perform all this calmly and adroitly, concealing most things from the patie
 
 ΠΕΡῚ ΕΥ̓ΣΧΗΜΟΣΥΝΗΣ
 
-« / \ ’ / fal > la a ὑποδέξιος, μηδὲν ἐπιδείκνυντα τῶν ἐσομένων ἢ “ > , ἐνεστώτων αὐτοῖσι" πολλοὶ yap δι᾽ αἰτίην ταύτην ἐφ᾽ ἕτερα" ἀπεώσθησαν, διὰ τὴν πρόρρησιν τὴν προειρημένην τῶν ἐνεστώτων ἢ ἐπεσομένων.
-XVII. Τῶν δὲ μανθανόντων ἔστω τις ὁ ἐφεστὼς ὅκως τοῖσι παραγγέλμασιν οὐ πικρῶς 5 χρήσεται, ποιήσει δὲ ὑπουργίην τὸ προσταχθέν" ἐκλέγεσθαι fal \ » ~ ΄- δὲ αὐτῶν τοὺς ἤδη ὃ ἐς τὰ τῆς τέχνης εἰλημμένους, προσδοῦναί τι τῶν ἐς τὸ χρέος, ἢ ἀσφαλέως προσενεγκεῖν: ὅκως τε ἐν διαστήμασι μηδὲν λανθάνῃ σε ἐπιτροπὴν δὲ τοῖσιν ἰδιώτησι / < \ Ἂν la 5 > Ν ΄ \ : fal μηδέποτε διδοὺς περὶ μηδενός" εἰ δὲ μή, TO κακῶς a , - πρηχθὲν ἐς σὲ χωρῆσαι τὸν ψόγον ἐᾷ"5 μήποτ᾽ ἀμφιβόλως ἔχῃ, ἐξ ὧν τὸ μεθοδευθὲν χωρήσει, Wee 15 NN , 7 θὲν δὲ ace Kal οὐ σοὶ τὸν ψύγον Trepiawet,’ τευχθὲν δὲ πρὸς , ly lal ‘ τὸ γάνος ὃ ἔσται" πρόλεγε οὖν ταῦτα πάντα ἐπὶ τῶν ποιευμένων, οἷς καὶ τὸ ἐπεγνῶσθαι πρόκειται.
+« / \ ’ / fal > la a ὑποδέξιος, μηδὲν ἐπιδείκνυντα τῶν ἐσομένων ἢ
+“ > , ἐνεστώτων αὐτοῖσι" πολλοὶ yap δι᾽ αἰτίην ταύτην ἐφ᾽ ἕτερα" ἀπεώσθησαν, διὰ τὴν πρόρρησιν τὴν προειρημένην τῶν ἐνεστώτων ἢ ἐπεσομένων.
+XVII. Τῶν δὲ μανθανόντων ἔστω τις ὁ ἐφεστὼς ὅκως τοῖσι παραγγέλμασιν οὐ πικρῶς 5 χρήσεται, ποιήσει δὲ ὑπουργίην τὸ προσταχθέν" ἐκλέγεσθαι fal \ » ~ ΄- δὲ αὐτῶν τοὺς ἤδη ὃ ἐς τὰ τῆς τέχνης εἰλημμένους, προσδοῦναί τι τῶν ἐς τὸ χρέος, ἢ ἀσφαλέως προσενεγκεῖν: ὅκως τε ἐν διαστήμασι μηδὲν λανθάνῃ σε ἐπιτροπὴν δὲ τοῖσιν ἰδιώτησι / < \ Ἂν la 5 > Ν ΄ \ : fal μηδέποτε διδοὺς περὶ μηδενός" εἰ δὲ μή, TO κακῶς a , - πρηχθὲν ἐς σὲ χωρῆσαι τὸν ψόγον ἐᾷ"5 μήποτ᾽ ἀμφιβόλως ἔχῃ, ἐξ ὧν τὸ μεθοδευθὲν χωρήσει,
+Wee 15 NN , 7 θὲν δὲ ace
+Kal οὐ σοὶ τὸν ψύγον Trepiawet,’ τευχθὲν δὲ πρὸς , ly lal ‘ τὸ γάνος ὃ ἔσται" πρόλεγε οὖν ταῦτα πάντα ἐπὶ τῶν ποιευμένων, οἷς καὶ τὸ ἐπεγνῶσθαι πρόκειται.
 XVIIL. Τούτων οὖν ἐόντων τῶν πρὸς εὐδοξίην καὶ εὐσχημοσύνην τῶν ἐν τῇ σοφίῃ καὶ ἰητρικῇ καὶ ἐν τῆσιν ἄλλῃσι τέχνῃσι, χρὴ τὸν ἰητρὸν
 
 1 ἕτερα M: ἑκάτερα Littré (with other MSS.).
@@ -6769,7 +7100,8 @@ I make no attempt to correct the broken grammar, holding that the remarks are a 
 
 τέκνων" κἤν τινες αὐτῶν μὴ πολλὰ γινώσκωσιν, 10 ὑπ᾽ αὐτῶν τῶν πρηγμάτων ἐς σύνεσιν καθ- ll ἔστανται.
 
-1 Probably a reference to Chapter I, ληφθείη δ᾽ ἂν τούτων μέρεα. - 3 What is τὴν ἑτέρην ἢ I must once more revert to my suggestion that Decorum, with its stilted and often unnatural language, is full of the secret formulae of a medical fraternity, the most ‘‘holy” phrases being omitted or disguised. I think τὴν ἑτέρην is one of these phrases. Surely at the
+1 Probably a reference to Chapter I, ληφθείη δ᾽ ἂν τούτων μέρεα. -
+3 What is τὴν ἑτέρην ἢ I must once more revert to my suggestion that Decorum, with its stilted and often unnatural language, is full of the secret formulae of a medical fraternity, the most ‘‘holy” phrases being omitted or disguised. I think τὴν ἑτέρην is one of these phrases. Surely at the
 
 300
 
@@ -6778,7 +7110,8 @@ DECORUM, χνπι.
 off the parts! about which I have spoken, wrap himself round always with the other,? watch it and keep it, perform it and pass it on. For things that are glorious are closely guarded among all men.
 And those who have made their way through them are held in honour by parents and children; and if any of them do not know many things, they are brought to understanding by the facts of actual experience,
 
-end of an address to ‘‘the brethren” (ἠδελφισμένος ἰητρός, Precepts V.) we should expect references to the mysteries of the craft. And this last chapter seems full of them. How else can we explain διατηρέοντα φυλάσσειν, παραδιδόντα (handing on the pass-words), εὐκλεᾶ διαφυλάσσεται, δι’ αὐτῶν ddevcavtTes? The word σύνεσις, too, seems to be a word of this class,
+end of an address to ‘‘the brethren” (ἠδελφισμένος ἰητρός,
+Precepts V.) we should expect references to the mysteries of the craft. And this last chapter seems full of them. How else can we explain διατηρέοντα φυλάσσειν, παραδιδόντα (handing on the pass-words), εὐκλεᾶ διαφυλάσσεται, δι’ αὐτῶν ddevcavtTes? The word σύνεσις, too, seems to be a word of this class,
 
 301
 
@@ -6797,11 +7130,15 @@ VAIDICYHS |
 
 ime =
 
-INTRODUCTION CHAPTER I
+INTRODUCTION
+CHAPTER I
 
-In order to give a fairly complete account of what was anciently considered good manners and good behaviour for doctors I must add to Law, Oath, Precepts and Decorum the first chapter of the work Physician.
+In order to give a fairly complete account of what was anciently considered good manners and good behaviour for doctors I must add to Law, Oath,
+Precepts and Decorum the first chapter of the work
+Physician.
 
-Very little is known about the position of Physician in the history of medicine. “Cet opuscule,” says Littré,’! “n’est mentionné par aucun des anciens critiques.” And later on; “Dans le silence des anciens commentateurs il n’est pas possible de se faire une idée sur l’origine del’opuscule du Médecin.’’?
+Very little is known about the position of Physician in the history of medicine. “Cet opuscule,” says
+Littré,’! “n’est mentionné par aucun des anciens critiques.” And later on; “Dans le silence des anciens commentateurs il n’est pas possible de se faire une idée sur l’origine del’opuscule du Médecin.’’?
 
 After the first chapter the piece goes on to discuss the arrangement of the surgery, the preparation of bandages, instruments, and so forth. Then follows a short discussion of tumours and sores, and the book finishes with a recommendation to a student to attach himself to mercenary troops in order to have practice in surgery *—a fairly sure indication of a date later than 400 B.c.
 
@@ -6818,10 +7155,13 @@ In Chapter IV an interesting passage occurs in which the surgeon is advised to a
 Dr. J. F. Bensel? holds that Physician is closely connected with the treatises Precepts and Decorum.
 It is most important to come to some conclusion as to whether there is a real connection, or whether there are merely resemblances.
 
-Bensel’s monograph (it is really an edition of Physician) is very instructive, and compares well with the somewhat arid discussions to be found in most similar works. The author sees that all three books are intended for young beginners; he points out that the artifices we associate with the style of Isocrates are to be seen in Physician, and in particular that in some cases there are verbal parallels. These tend to indicate that the date of Physician is 350-300 B.c.
+Bensel’s monograph (it is really an edition of
+Physician) is very instructive, and compares well with the somewhat arid discussions to be found in most similar works. The author sees that all three books are intended for young beginners; he points out that the artifices we associate with the style of Isocrates are to be seen in Physician, and in particular that in some cases there are verbal parallels. These tend to indicate that the date of
+Physician is 350-300 B.c.
 
 Up to this point it is easy to agree with Bensel.
-But when he goes on to assert that Physician is contemporary with Precepts and Decorum, and that the last shows Epicurean tendencies, it is difficult to follow his argument. Physician is comparatively simple, and the Greek is rarely strange or obscure, ‘There are none of the signs of late date. Precepts and Decorum, on the other hand, are not only strange but even fantastic. No extant Greek prose
+But when he goes on to assert that Physician is contemporary with Precepts and Decorum, and that the last shows Epicurean tendencies, it is difficult to follow his argument. Physician is comparatively simple, and the Greek is rarely strange or obscure,
+‘There are none of the signs of late date. Precepts and Decorum, on the other hand, are not only strange but even fantastic. No extant Greek prose
 
 1 εὐρύθμους δὲ ἐπιδέσιας (surely this is the right accentuation and not ἐπιδεσίας with Littré) καὶ θεητρικὰς μηδὲν ὠφελεούσας ἀπογινώσκειν: φορτικὸν yap τὸ τοιοῦτον Kal παντελῶς ἀλαζονικόν, πολλάκις τε βλαβὴν οἷσον τῷ θεραπευομένῳ- ζητεῖ δὲ ὁ νοσέων οὐ καλλωπισμόν, ἀλλὰ τὸ συμφέρον.
 
@@ -6834,7 +7174,8 @@ shows such peculiar vagaries in diction. The signs of late date are many and ins
 
 The likeness, then, between Physician and the other two works is a similarity of subject. All are addresses to young men at the beginning of their medical course, and lay down the rules of conduct and practice that such students must follow. In the face of the evidence it is illegitimate to go further, and to assert that all were written at the same time. On the contrary, there is every reason to think that Physician is considerably earlier than the other two.
 
-Littré, having pointed out parallel passages to parts of Physician in Surgery, Ancient Medicine and several other Hippocratic works, concludes his Argument with a paragraph so admirable that I quote it in full.
+Littré, having pointed out parallel passages to parts of Physician in Surgery, Ancient Medicine and several other Hippocratic works, concludes his
+Argument with a paragraph so admirable that I quote it in full.
 
 “A Vaide de ces renseignements on entrevoit comment un étudiant faisait son éducation. I] était, ainsi que l’indique le Serment, d’ordinaire de famille médicale; sinon, il s'agrégeait ἃ une de ces familles; il commencait de bonne heure; on le placait dans (zatrion ou officine, et la il s’exercait au maniement des instruments, ἃ l’application des bandages, et ἃ tous les debuts de l'art; puis il voyait
 
@@ -6842,7 +7183,8 @@ Littré, having pointed out parallel passages to parts of Physician in Surgery, 
 
 INTRODUCTION
 
-les malades avec son maitre, se familiarisait avec les maladies, apprenait ἃ reconnaitre les temps opportuns et ἃ user des remedes. De la sorte il devenait un praticien, et, si son zéle et ses dispositions le favorisaient, un praticien habile. Dans tout cela il n’est question ni d’anatomie ni de physiologie ; c'est qu’en effet ces choses-la n’existaient qu’a état de rudiment, et dés lors ne servaient pas de fondement ἃ une éducation. Un médecin pouvait, comme eelui dont parle Hippocrate, croire que l’apophyse styloide du cubitus et l’apophyse de l’humérus, qui est dans le pli du coude, appartenaient ἃ un méme os (des Fractures, § 3), ou, comme un autre dont il se raille aussi, prendre les apophyses épineuses du rachis pour le corps méme des vertébres (des Articulations, § 46); ceux-la, on le voit, n’avaient pas la moindre notion, je ne dirai pas d’anatomie, mais de l’ostéologie la plus élémentaire. Les hippocratiques, sans avoir une vue distincte des rapports de Vanatomie avee la médecine, nous montrent les premiers essais pour sortir de l’empirisme primitif, obligé nécessairement de se passer d’anatomie et de physiologie. Hippocrate avait une connaissance trés-précise des os, Passé cela, son é€cole n’avait plus rien de précis; des notions, en gros, sur les principaux viscéres, des efforts infructueux pour débrouiller la marche des vaisseaux sanguins, une méconnaissance complete des nerfs proprement dits, confondus sous le nom de νεῦρα avec toutes les parties blanches, et, pour me servir du langage hippocratique, la mention de deux cavilés qui regowwent et expulsent les matiéres alimentaires, et de beaucoup d’autres cavilés que connaissent ceux qui soccupent de ces objets (de l Art, § 10). Les choses étant ainsi
+les malades avec son maitre, se familiarisait avec les maladies, apprenait ἃ reconnaitre les temps opportuns et ἃ user des remedes. De la sorte il devenait un praticien, et, si son zéle et ses dispositions le favorisaient, un praticien habile. Dans tout cela il n’est question ni d’anatomie ni de physiologie ; c'est qu’en effet ces choses-la n’existaient qu’a état de rudiment, et dés lors ne servaient pas de fondement ἃ une éducation. Un médecin pouvait, comme eelui dont parle Hippocrate, croire que l’apophyse styloide du cubitus et l’apophyse de l’humérus, qui est dans le pli du coude, appartenaient ἃ un méme os (des Fractures, § 3), ou, comme un autre dont il se raille aussi, prendre les apophyses épineuses du rachis pour le corps méme des vertébres (des Articulations, § 46); ceux-la, on le voit, n’avaient pas la moindre notion, je ne dirai pas d’anatomie, mais de l’ostéologie la plus élémentaire. Les hippocratiques, sans avoir une vue distincte des rapports de
+Vanatomie avee la médecine, nous montrent les premiers essais pour sortir de l’empirisme primitif, obligé nécessairement de se passer d’anatomie et de physiologie. Hippocrate avait une connaissance trés-précise des os, Passé cela, son é€cole n’avait plus rien de précis; des notions, en gros, sur les principaux viscéres, des efforts infructueux pour débrouiller la marche des vaisseaux sanguins, une méconnaissance complete des nerfs proprement dits, confondus sous le nom de νεῦρα avec toutes les parties blanches, et, pour me servir du langage hippocratique, la mention de deux cavilés qui regowwent et expulsent les matiéres alimentaires, et de beaucoup d’autres cavilés que connaissent ceux qui soccupent de ces objets (de l Art, § 10). Les choses étant ainsi
 
 308
 
@@ -6856,7 +7198,8 @@ Physician is found in V, C, E and Holkhamensis
 282. It has been edited by J. F. Bensel in Philo-
 logus LX XVIII. (1922), pp. 88-130.
 
-I have collated V and Holkhamensis 282. The hand of V does not appear to be the same as that of this manuscript in Dentition, though possibly the same scribe adopted another style of writing. It is finer and somewhat neater, while \ and a are written with long strokes that slope downwards from left to right. Iota subscript is not written, so that as δικαιοσύνη is the reading towards the end of Chapter I, the dative is almost certainly correct. V agrees very nearly with the vulgate,
+I have collated V and Holkhamensis 282. The hand of V does not appear to be the same as that of this manuscript in Dentition, though possibly the same scribe adopted another style of writing. It is finer and somewhat neater, while \ and a are written with long strokes that slope downwards from left to right. Iota subscript is not written, so that as δικαιοσύνη is the reading towards the end of Chapter
+I, the dative is almost certainly correct. V agrees very nearly with the vulgate,
 
 399
 
@@ -6870,7 +7213,8 @@ IEPI IHTPOY
 
 2 οὕτως ὡς MSS.: οὕτως Littré: αὐτοὶ Ermerins.
 
-3 V has ἔπειτα περὶ αὐτῶν καθαίρειν ὧς. πρέπει (for τὰ περὶ) Ermerins. Bensel reads καθαρείως.
+3 V has ἔπειτα περὶ αὐτῶν καθαίρειν ὧς. πρέπει (for τὰ περὶ)
+Ermerins. Bensel reads καθαρείως.
 
 4 After ἐσθῆτι Ermerins adds τε.
 
@@ -6922,7 +7266,8 @@ THE PHYSICIAN, 1.
 
 obtrusiveness is despised, even though it may be very useful. Let him look to the liberty of action that is his; for when the same things are rarely presented to the same persons there is content.!_ In appearance, let him be of a serious but not harsh countenance; for harshness is taken to mean arrogance and unkindness, while a man of uncontrolled laughter and excessive gaiety is considered vulgar, and vulgarity especially must be avoided. In every social relation he will be fair, for fairness must be of great service. The intimacy also between physician and patient is close. Patients in fact put themselves into the hands of their physician, and at every moment he meets women, maidens and possessions very precious indeed. So towards all these self-control must be used. Such then should the physician be, both in body and in soul.
 
-1 So Littré. But it is more than doubtful if the Greek will bear this meaning. The reading of V (σκοπὸν) points to corruption of the text, as does the σπανίως ἔχουσιν of the MSS.
+1 So Littré. But it is more than doubtful if the Greek will bear this meaning. The reading of V (σκοπὸν) points to corruption of the text, as does the σπανίως ἔχουσιν of the
+MSS.
 
 2 Bensel’s emendation to the dative is very attractive, and is probably right: ‘‘for on many occasions one must come to the help of fairness.”
 
@@ -6944,9 +7289,11 @@ Or this short piece Littré! says: “Ce trés court fragment n’est cité par 
 
 Adams’? remarks are very similar: “This little tract is destitute of any competent evidence of its authenticity. Some of the observations contained in it bespeak a familiar acquaintance with the diseases of infancy.”
 
-The account in Pauly-Wissowa is even scantier in its information: “ein Blittchen iiber das Zahnen der Kinder, wie das vorige weder von Galen noch Erotian erwahnt.”
+The account in Pauly-Wissowa is even scantier in its information: “ein Blittchen iiber das Zahnen der Kinder, wie das vorige weder von Galen noch
+Erotian erwahnt.”
 
-In spite of these rather discouraging remarks Dentition is a work of no little interest. In the first place it is written in aphorisms, and like most medical aphorisms deals with prognosis rather than treatment. Then again it is curiously short and abrupt, and the reader wonders why it was written in the present form, The answer to this puzzle may
+In spite of these rather discouraging remarks
+Dentition is a work of no little interest. In the first place it is written in aphorisms, and like most medical aphorisms deals with prognosis rather than treatment. Then again it is curiously short and abrupt, and the reader wonders why it was written in the present form, The answer to this puzzle may
 
 1]. p. 415. 2 VIII. p. 542.
 SO Violy eps 124,
@@ -6960,7 +7307,8 @@ perhaps become plainer after a discussion of the subject matter of Dentition.
 It is obvious to any medical man that the tract is divided into two parts, both of which contain propositions apparently irrelevant to the main subject.
 Roughly speaking, however, one may put the matter thus:
 
-(1) Propositions I.—XVII. deal with dentition (ὀδοντοφυΐα), and incidentally with the suckling and weaning of infants.
+(1) Propositions I.—XVII. deal with dentition
+(ὀδοντοφυΐα), and incidentally with the suckling and weaning of infants.
 
 (2) Propositions XVIIL—XXXII. deal with ulceration of the tonsils (παρίσθμια), uvula and throat.
 
@@ -6980,7 +7328,8 @@ It is remarkable that the key-word to most or the first part is ὀδοντοφ�
 
 INTRODUCTION
 
-Now surely ὀδοντ-, οὐρ-, παρα-, παρε-, παρη-, παρι-, must be intentionally set in alphabetical order, and I suggest that a scribe, copying a larger collection of aphorisms, omitted accidentally ὀδοντοφυΐα to παρίσθμια. This larger collection was arranged alphabetically, and probably dealt with diseases of childhood. When the scribe found out his mistake, he wrote out the omitted portion at the end, and added to it a few other propositions that he had missed. <A later scribe, misinterpreting the facts, regarded the appendix as a fresh work, and gave it the not unnatural name Denitition. These remarks may be condemned as speculative guesses, but they are guesses to which an interesting parallel is to be found in the Paris manuscript 2255(E). At the end of this manuscript is a piece called περὶ προγνώσεως ἐτῶν. On examining it we find that it is a fragment of Airs Waters Places, which some scribe omitted, placed at the end of his volume, and so added a fresh treatise to the Hippocratic collection! —
+Now surely ὀδοντ-, οὐρ-, παρα-, παρε-, παρη-, παρι-, must be intentionally set in alphabetical order, and
+I suggest that a scribe, copying a larger collection of aphorisms, omitted accidentally ὀδοντοφυΐα to παρίσθμια. This larger collection was arranged alphabetically, and probably dealt with diseases of childhood. When the scribe found out his mistake, he wrote out the omitted portion at the end, and added to it a few other propositions that he had missed. <A later scribe, misinterpreting the facts, regarded the appendix as a fresh work, and gave it the not unnatural name Denitition. These remarks may be condemned as speculative guesses, but they are guesses to which an interesting parallel is to be found in the Paris manuscript 2255(E). At the end of this manuscript is a piece called περὶ προγνώσεως ἐτῶν. On examining it we find that it is a fragment of Airs Waters Places, which some scribe omitted, placed at the end of his volume, and so added a fresh treatise to the Hippocratic collection! —
 
 It is not at all unlikely that there are other similar fragments in the Hippocratic collection.
 Possibly, too, longer works contain fragments in-
@@ -6992,7 +7341,9 @@ instance, in Epidemics I. strongly suggest by their irrelevance an origin such a
 
 The language of Dentition is in some respects unusual,
 
-Proposition II. Bopds. A poetic word(?). See Aristophanes Peace 38. éAxw, “I drink,” seems poetic. See Euripides Phoen. 987 (ἕλκειν μαστόν).
+Proposition II. Bopds. A poetic word(?). See
+Aristophanes Peace 38. éAxw, “I drink,” seems poetic. See Euripides Phoen. 987
+(ἕλκειν μαστόν).
 
 319
 
@@ -7022,7 +7373,8 @@ MSS. anv EniTIoNs
 
 The manuscripts containing Dentition are V, C, E, and Holkhamensis 282.
 
-I have collated V and Holkhamensis 282. In this treatise the two are not strikingly alike; in fact, the close correspondence between the two manuscripts seems to end where they no longer correspond in the order of the treatises, namely after Eight Months’ Child.
+I have collated V and Holkhamensis 282. In this treatise the two are not strikingly alike; in fact, the close correspondence between the two manuscripts seems to end where they no longer correspond in the order of the treatises, namely after
+Eight Months’ Child.
 
 On the other hand, if I may judge from Littré’s apparatus criticus, V and C (Paris 2146) are almost
 
@@ -7053,12 +7405,15 @@ I know of no separate editions of the piece, although it is included in the edit
 
 I. Τὰ φύσει εὔτροφα τῶν παιδίων οὐκ ἀνάλογον τῆς σαρκώσεως ἷ καὶ τὸ γάλα θηλάζει.
 II. Τὰ βορὰ καὶ πολὺ ἕλκοντα γάλα οὐ πρὸς λόγον σαρκοῦται.
-III. Ta πολὺ διουρέοντα τῶν θηλαζόντων ἥκιστα ἐπιναύσια.3 IV. Οἷσιϑ πολλὴ φέρεται ἡ κοιλίη καὶ εὐ- πεπτοῦσιν, ὑγιεινότερα: ὁπόσοισιν ὀλίγη, βοροῖ- σιν ἐοῦσι καὶ μὴ ἀνάλογον τρεφομένοισιν," ἐπίνοσα.
+III. Ta πολὺ διουρέοντα τῶν θηλαζόντων ἥκιστα ἐπιναύσια.3
+IV. Οἷσιϑ πολλὴ φέρεται ἡ κοιλίη καὶ εὐ- πεπτοῦσιν, ὑγιεινότερα: ὁπόσοισιν ὀλίγη, βοροῖ- σιν ἐοῦσι καὶ μὴ ἀνάλογον τρεφομένοισιν," ἐπίνοσα.
 V. Ὁπόσοισιδ δὲ πολὺ γαλακτῶδες ἀπε- μεῖται, κοιλίη συνίσταται.
 VI. Ὁπόσοισιν ἐν ὀδοντοφυΐῃ ἡ κοιλίη πλείω ὑπάγει ἧσσον σπᾶται ἢ ὅτῳ ὀλιγάκις.
 VII. Ὁπόσοισιν ἐπὶ ὀδοντοφυΐῃ πυρετὸς ὀξὺς ἐπιγίγνεται ὀλιγάκις σπῶνται.
 VIIL. Ὁπόσα ὀδοντοφυεῦντα εὔτροφα μένει καταφορικὰ ἐόντα κίνδυνος σπασμὸν ἴ ἐπιλαβεῖν.
-IX. Τὰ ἐν χειμῶνι ὀδοντοφυεῦντα, τῶν ἄλλων ὁμοίων ἐόντων, βέλτιον ἀπαλλάσσει. 1 σαρκώσεως MSS. : σαρκώσιος Mack. 2 ἐπιναύσια V, Holk. 282, C: ἐνιαύσια vulgate: ναυσίᾳ Ermerins. 3 οἷσι V: Holk. 282 has ὁκόσοισι in the margin, but οἷσι in
+IX. Τὰ ἐν χειμῶνι ὀδοντοφυεῦντα, τῶν ἄλλων ὁμοίων ἐόντων, βέλτιον ἀπαλλάσσει. 1 σαρκώσεως MSS. : σαρκώσιος Mack. 2 ἐπιναύσια V, Holk. 282, C: ἐνιαύσια vulgate: ναυσίᾳ
+Ermerins.
+3 οἷσι V: Holk. 282 has ὁκόσοισι in the margin, but οἷσι in
 
 the text.
 4 The form of εὐπεπτοῦσιν arouses suspicion,
@@ -7148,7 +7503,9 @@ XVII. Those that often pass stools of undigested food mixed with blood, the grea
 
 3 Or, ‘‘ subject to illness.”
 
-4 It is fairly certain that the general sense of this proposition is to the effect that children who have healthy constitutions may without harm put a strain upon their digestive organs, But the exact reading is more than uncertain. παράκειται is strange, and cannot mean πάρεστι, as Littré thinks, But παράκειται seems to be the key-word (παρα-, with παρε- in the next proposition), and so is probably right. Perhaps εἰ has fallen out after καὶ (the scribe may have thought that οὐχ was wrong after ei), but I can find no parallel to this sense of διῳκημένον.
+4 It is fairly certain that the general sense of this proposition is to the effect that children who have healthy constitutions may without harm put a strain upon their digestive organs, But the exact reading is more than uncertain. παράκειται is strange, and cannot mean πάρεστι, as
+Littré thinks, But παράκειται seems to be the key-word
+(παρα-, with παρε- in the next proposition), and so is probably right. Perhaps εἰ has fallen out after καὶ (the scribe may have thought that οὐχ was wrong after ei), but I can find no parallel to this sense of διῳκημένον.
 
 5. Here too the Greek is strange, and I am not satisfied
 with the text, though I can offer no better reading. Possibly τῶν should be τούτων or ἐόντα ; possibly it should be omitted.
@@ -7181,11 +7538,13 @@ XXIV. Ἔν τοῖσιν ἐν παρισθμίοισιν ἕλκεσιν ἀρ
 
 2 Ermerins omits ἕλκεα.
 
-8 ὁμοίοισι (or ὁμοίωσι) MSS.: ὠμοῖσι Calvus: νηπίοισι Cornarius and Ermerins.
+8 ὁμοίοισι (or ὁμοίωσι) MSS.: ὠμοῖσι Calvus: νηπίοισι
+Cornarius and Ermerins.
 
 4 ἀξιόλογοις ἕλκεσιν MSS. : ἀξιόλογα ἕλκεα Ermerins.
 
-5 καταπινομένων MSS. : καταπίνειν δυναμένων Ermerins after Linden.
+5 καταπινομένων MSS. : καταπίνειν δυναμένων Ermerins after
+Linden.
 
 6 σωτηρίας ἐστίν MSS. : σωτήριά ἐστι Ermerins.
 
@@ -7302,11 +7661,14 @@ At some time these two versions were combined into one.
 
 POSTSCRIPT
 
-(1) Ossections may be raised to the use of “abscession”’ to translate ἀπόστασις. It is certainly not used in modern English, but neither are the ideas associated with ἀπόστασις accepted by modern science. The only alternative to the use of the term “abscession’’ would be to transliterate the Greek word with a footnote giving its meaning.
+(1) Ossections may be raised to the use of
+“abscession”’ to translate ἀπόστασις. It is certainly not used in modern English, but neither are the ideas associated with ἀπόστασις accepted by modern science. The only alternative to the use of the term
+“abscession’’ would be to transliterate the Greek word with a footnote giving its meaning.
 
 (2) Regimen in Acute Diseases, XIX. p. 78, Il. 11
 011. I am in doubt whether the sentence ἢν δὲ μὴ
-ὑπεληλύθῃ ὃ παλαιότερος σῖτος νεοβρῶτι ἐόντι, K.T.A. refers or not to the former part of the chapter (ἐπισχεῖν τὴν δόσιν τοῦ ῥυφήματος, ἔστ᾽ ἂν οἴηται κεχωρηκέναι ἐς τὸ κάτω μέρος τοῦ ἐντέρου τὸ σιτίον). My translation so takes it, identifying ὑπεληλύθῃ and κεχωρηκέναι ἐς TO κάτω μέρος TOD ἐντέρου. It is possible, however, that a new case is introduced. The patient has recently eaten food, but his bowels were even before this (παλαιότερος) full of unevacuated food. In such cases the doctor is recommended to use an enema or a suppository.
+ὑπεληλύθῃ ὃ παλαιότερος σῖτος νεοβρῶτι ἐόντι, K.T.A. refers or not to the former part of the chapter
+(ἐπισχεῖν τὴν δόσιν τοῦ ῥυφήματος, ἔστ᾽ ἂν οἴηται κεχωρηκέναι ἐς τὸ κάτω μέρος τοῦ ἐντέρου τὸ σιτίον). My translation so takes it, identifying ὑπεληλύθῃ and κεχωρηκέναι ἐς TO κάτω μέρος TOD ἐντέρου. It is possible, however, that a new case is introduced. The patient has recently eaten food, but his bowels were even before this (παλαιότερος) full of unevacuated food. In such cases the doctor is recommended to use an enema or a suppository.
 
 (3) Regimen in Acute Diseases, XXXVII. p. 92, 1.27. Though all the MSS. read μὴ I feel inclined to delete it. Possibly it may be retained as a pleonastic or redundant μή, but it would be difficult if not impossible to find a parallel. This pleonastic μή; so far as I know, is not found with an infinitive depending upon θαυμαστὸν εἶναι or its equivalent. It
 
@@ -7316,7 +7678,8 @@ POSTSCRIPT
 
 might easily be a repetition (in uncials) of the last syllable οἵ εἶναι.
 
-(4) Regimen in Acute Diseases, XLVIIL. p. 104. I feel that the whole of this chapter, and perhaps the next, is an interpolation. The sentence ὅτι... és τὰ ῥυφήματα μεταβάλλουσιν ἐκ τῆς κενεαγγίης is either corrupt or a rather inane truism. The next sentence, ἔπειτα οὐ χρηστέον ῥυφήμασιν, πρὶν ἡ νοῦσος πεπανθῇ ἢ ἄλλο τι σημεῖον φανῇ ἢ κατὰ ἔντερον, κενεαγγικὸν ἢ ἐριστικόν, ἢ κατὰ τὰ ὑποχόνδρια, is directly contrary to the whole teaching of Regimen in Acute Diseases, and in particular cannot possibly be reconciled with Chapters XII-XIV. Chapter XLIX is perhaps not an interpolation, but a parenthesis which in a modern book would take the form of a footnote.
+(4) Regimen in Acute Diseases, XLVIIL. p. 104. I feel that the whole of this chapter, and perhaps the next, is an interpolation. The sentence ὅτι... és τὰ ῥυφήματα μεταβάλλουσιν ἐκ τῆς κενεαγγίης is either corrupt or a rather inane truism. The next sentence, ἔπειτα οὐ χρηστέον ῥυφήμασιν, πρὶν ἡ νοῦσος πεπανθῇ ἢ ἄλλο τι σημεῖον φανῇ ἢ κατὰ ἔντερον, κενεαγγικὸν ἢ ἐριστικόν, ἢ κατὰ τὰ ὑποχόνδρια, is directly contrary to the whole teaching of Regimen in Acute Diseases, and in particular cannot possibly be reconciled with
+Chapters XII-XIV. Chapter XLIX is perhaps not an interpolation, but a parenthesis which in a modern book would take the form of a footnote.
 
 (5) Regimen in Acute Diseases, LXV. Ρ- L202:
 All the MSS. read προσκαταχεῖσθαι. But it is immediately followed by μετακαταχεῖσθαι. As προσ- and mpo- are constantly confused by scribes, it is just possible that we should read προκαταχεῖσθαι. “ Water should be poured over the body both before and after it is rabbed with soap.”
@@ -7349,7 +7712,8 @@ In M we have:
 
 The reading ὑπηρετοῦσι (“the limbs are the servants of the decisions of the brain’’) is attractive, and may be right. But the form is suspicious, and in spite of its attractiveness the word probably arose out of πρήσσουσι spelt πρήττουσι.
 
-But the second sentence is ungrammatical, and Littré’s text, which I have printed between daggers, is little, if any, better than the manuscripts. It is
+But the second sentence is ungrammatical, and
+Littré’s text, which I have printed between daggers, is little, if any, better than the manuscripts. It is
 
 332
 
@@ -7371,15 +7735,18 @@ Even when the grammar is corrected other difficulties remain. ‘The writer inde
 τῆς μέντοι φρονήσιος οὐδετέρῳ μέτεστιν, z.e. neither heart nor midriff participate in φρόνησις.
 They have αἴσθησις only.
 
-When we consider the ease with which glosses, and stupid glosses, would find their way into the Hippocratic texts,! it is difficult not to believe that we have here an unintelligent note. If the sentence be deleted the text runs:
+When we consider the ease with which glosses, and stupid glosses, would find their way into the
+Hippocratic texts,! it is difficult not to believe that we have here an unintelligent note. If the sentence be deleted the text runs:
 
 ola ἂν ὃ ἐγκέφαλος γινώσκῃ, τοιαῦτα πρήσσουσι: és δὲ τὴν σύνεσιν ὃ ἐγκέφαλός ἐστιν ὃ διαγγέλλων.
 
 The brain tells the limbs how to act, and is the messenger to consciousness, telling it what is happening.
 
-(7) Secret Societies aND THE Hippocratic Writincs
+(7) Secret Societies aND THE Hippocratic
+Writincs
 
-I suggest in my introduction to Decorum that this work represents an address delivered before a secret 1 See pp. xlvii., xiviii.
+I suggest in my introduction to Decorum that this work represents an address delivered before a secret
+1 See pp. xlvii., xiviii.
 
 333
 
@@ -7396,7 +7763,8 @@ These are just the places where ‘‘secrets”’ would be mentioned.
 
 (3) The taker of the Hippocratic Oath promises to impart παραγγελίη, ἀκρόησις, and 7 λοίπη ἅπασα μάθησις only to (a) his sons, (6) his teacher's sons, and (ὁ) indentured (cvyyeypappevor) pupils who have adopted the νόμος ἰητρικός.
 
-(4) Law is a short address delivered to medical students before the beginning of their medical course. After stating the conditions without which a medical course cannot be a SUCCESS, the writer concludes thus :—
+(4) Law is a short address delivered to medical students before the beginning of their medical course. After stating the conditions without which a medical course cannot be a
+SUCCESS, the writer concludes thus :—
 
 τὰ δὲ ἱερὰ ἐόντα πρήγματα ἱεροῖσιν ἀνθρώποισι δείκνυται: βεβήλοισι δὲ οὐ θέμις, πρὶν ἢ τελεσθῶ- σιν ὀργίοισιν ἐπιστήμης.
 
@@ -7425,7 +7793,8 @@ Further research may in the future throw light upon a dark problem, but for the 
 
 POSTSCRIPT
 
-if anywhere, in treatises of the type of Decorum.
+if anywhere, in treatises of the type of
+Decorum.
 
 (4) Our documents use language which, on a literal interpretation, do imply the existence
 
@@ -7433,9 +7802,11 @@ of “mysteries,” “initiation” and “brotherhood.”
 
 -τ-τ τ τττρρρτ͵ὖὃὋὃἮΒὃϑ
 
-PRINTED IN GREAT BRITAIN BY RICHARD CLAY ΑΥΡ Company, Lrp., BunGay, SuFFOLE.
+PRINTED IN GREAT BRITAIN BY RICHARD CLAY ΑΥΡ Company, Lrp.,
+BunGay, SuFFOLE.
 
-THE LOEB CLASSICAL LIBRARY
+THE LOEB CLASSICAL
+LIBRARY
 
 VOLUMES ALREADY PUBLISHED
 
@@ -7470,7 +7841,8 @@ CaEsAaR: Gattic War. H. J. Edwards. (11th Imp.)
 
 Cato: DE RE Rustica; Varro: DE RE Rustica. H. B. Ash and W. D. Hooper. (3rd Imp.)
 
-Catuttus. F. W. Cornish; Tisuttus. J. B. Postgate; Prr-ViGILIUM VENERIS. J. W. Mackail. (13th Imp.)
+Catuttus. F. W. Cornish; Tisuttus. J. B. Postgate; Prr-
+ViGILIUM VENERIS. J. W. Mackail. (13th Imp.)
 
 Crtsus: Dr Mepicina. W. G. Spencer. 3 Vols. (Vol. 1. 3rd Imp. revised, Vols. 11. and 111. 2nd Imp.)
 
@@ -7479,7 +7851,8 @@ Hubbell. (3rd Imp.)
 
 [CiczRO]: AD HErENNIUM. H. Caplan.
 
-CIcERO: DE Fato; Parapoxa SroicoruM; DE PARTITIONE Oratornta. H. Rackham (With De Oratore. Vol. 11.)
+CIcERO: DE Fato; Parapoxa SroicoruM; DE PARTITIONE
+Oratornta. H. Rackham (With De Oratore. Vol. 11.)
 (2nd Imp.)
 
 Cicero: Dr Fininus. H. Rackham. (4th Imp. revised.)
@@ -7505,21 +7878,25 @@ Louis E. Lord. (3rd Imp. revised.)
 Cicrro: Letrrers to Articus. E. O. Winstedt. 3 Vols.
 (Vol. I. 7th Imp., Vols. 11. and III. 4th Imp.)
 
-Cicrro: Lrtrrrers ΤῸ His Frrenps. W. Glynn Williams. 3 Vols. (Vols. I. and II. 4th Imp., Vol. 111. 2nd Imp. revised.)
+Cicrro: Lrtrrrers ΤῸ His Frrenps. W. Glynn Williams. 3
+Vols. (Vols. I. and II. 4th Imp., Vol. 111. 2nd Imp. revised.)
 
 Cicrro: Puirippics. W.C. A. Ker. (4th Imp. revised.)
 
 CicEROo: Pro ArcuiaA, Post Repirum, DE Domo, Dr HarvusricuM ΒΈΒΡΟΝΒΙΒ, Pro PLrancio. N.H. Watts. (3rd Imp.)
 
-CicERO: Pro Carctina, Pro LEGE Maniria, Pro CLueEntio, Pro Rasirio. H. Grose Hodge. (3rd Imp.)
+CicERO: Pro Carctina, Pro LEGE Maniria, Pro CLueEntio,
+Pro Rasirio. H. Grose Hodge. (3rd Imp.)
 
-Cicero: Pro Cartio, Dre Provinciis CoNsuLARIBUS. PRO Baxrso. R. Gardner.
+Cicero: Pro Cartio, Dre Provinciis CoNsuLARIBUS. PRO
+Baxrso. R. Gardner.
 
 Cicero: Pro Mitone, In Pisonem, Pro Scauro, Pro Fonrero.
 Pro Rapirio Postumo, Pro Marcetto, Pro Licario, Pro
 RecE Deroraro. N. H. Watts. (3rd Imp.)
 
-CicERo: Pro QurnctTio, Pro Roscio AMERINO, Pro Roscio Comorpo, ContRA Rutitum. J.H. Freese. (3rd lmp.)
+CicERo: Pro QurnctTio, Pro Roscio AMERINO, Pro Roscio
+Comorpo, ContRA Rutitum. J.H. Freese. (3rd lmp.)
 
 CicEro: Pro Ssstio, ly Vatintum. R. Gardner.
 
@@ -7530,7 +7907,8 @@ CicERO: VERRINE Orations. L. H. G. Greenwood. 2 Vols.
 
 CuaupiaANn. M. Platnauer. 2 Vols. (2nd Imp.)
 
-CoLuMELLA: DE RE Rustica. Dr Arporrsus. H. B. Ash, E. 5. Forster and E. Heffner. 3 Vols. (Vol. I. 2nd Imp.)
+CoLuMELLA: DE RE Rustica. Dr Arporrsus. H. B. Ash,
+E. 5. Forster and E. Heffner. 3 Vols. (Vol. I. 2nd Imp.)
 
 Curtivs, Q.: History oF ALEXANDER. J.C. Rolfe. 2 Vols.
 
@@ -7539,9 +7917,11 @@ Curtivs, Q.: History oF ALEXANDER. J.C. Rolfe. 2 Vols.
 Frorus. Εἰ. S. Forster and Cornetius Nepos. J. C. Rolfe.
 (2nd Imp.)
 
-FRONTINUS: STRATAGEMS and AquEepucts. C. E. Bennett and M. B. McElwain. (2nd Imp.)
+FRONTINUS: STRATAGEMS and AquEepucts. C. E. Bennett and
+M. B. McElwain. (2nd Imp.)
 
-FRONTO: CORRESPONDENCE. C. R. Haines. 2 Vols. (3rd Imp.)
+FRONTO: CORRESPONDENCE. C. R. Haines. 2 Vols. (3rd
+Imp.)
 
 Gaunea, J.C. Rolfe. 3 Vols. (Vol. I. 3rd Imp., Vols. 11. and
 111. 2nd Imp.)
@@ -7566,7 +7946,11 @@ Lucretius. W.H.D. Rouse. (7th Imp. revised.)
 
 Martiat. W.C. A. Ker. 2 Vols. (Vol. I. 5th Imp., Vol. II. 4th Imp. revised.)
 
-Minor Latin Poets: from Pusiinrus Syrus τὸ Rurixivus NaMATIANUS, including Gratrius, CALPURNIUS SICULUs, NEMESIANUS, AVIANUS, and others with ‘‘ Aetna” and the “ Phoenix.” J. Wight Duff and Arnold M. Duff. (8rd Imp.)
+Minor Latin Poets: from Pusiinrus Syrus τὸ Rurixivus
+NaMATIANUS, including Gratrius, CALPURNIUS SICULUs,
+NEMESIANUS, AVIANUS, and others with ‘‘ Aetna” and the
+“ Phoenix.” J. Wight Duff and Arnold M. Duff. (8rd
+Imp.)
 
 2
 
@@ -7577,7 +7961,8 @@ Ovip: Fastr. Sir James G. Frazer. (2nd Imp.)
 
 Ovip: HrrormpEs and Amores. Grant Showerman. (7th Imp.)
 
-Ovip: MrramorpHoses. F. J. Miller. 2 Vols. (Vol. 1. llth Imp., Vol. 11. 10th Imp.)
+Ovip: MrramorpHoses. F. J. Miller. 2 Vols. (Vol. 1. llth
+Imp., Vol. 11. 10th Imp.)
 
 Ovip: Tristra and Ex Ponto. <A. L. Wheeler. (4th Imp.)
 
@@ -7592,16 +7977,22 @@ Prautus. Paul Nixon. 5 Vols. (Vol. I. 6th Imp., 11. 5th Imp.,
 Puiny: Lerrers. Melmoth’s Translation revised by W. M. L.
 Hutchinson. 2 Vols. (7th Imp.)
 
-Pruiny: Natura History. H. Rackham and W. Η. 5. Jones. 10 Vols. Vols. 1.--ν. and IX. H. Rackham. Vols. VI. and VII. W.H.S. Jones. (Vol. I. 4th Imp., Vols. 11. and III. 3rd Imp., Vol. LV. 2nd Imp.)
+Pruiny: Natura History. H. Rackham and W. Η. 5. Jones.
+10 Vols. Vols. 1.--ν. and IX. H. Rackham. Vols. VI. and
+VII. W.H.S. Jones. (Vol. I. 4th Imp., Vols. 11. and III.
+3rd Imp., Vol. LV. 2nd Imp.)
 
 Prorertius. H. E. Butler. (7th Imp.)
 
 PRUDENTIUS. H.J. Thomson. 2 Vols.
 
-QuinTILIAN. H. E. Butler. 4 Vols. (Vols. I. and IV. 4th Imp., Vols. 11. and 111. 3rd Imp.)
+QuinTILIAN. H. E. Butler. 4 Vols. (Vols. I. and IV. 4th
+Imp., Vols. 11. and 111. 3rd Imp.)
 
 Remains or ΟἿ Latin. Εἰ. H. Warmington. 4 vols. Vol. 1.
-(Ennrius ΑΝ Cagciuius.) Vol. II. (Livius, Narvius, Pacuvius, Accitus.) Vol. III. (Lucrirus and Laws or XII TABLES.) (2nd Imp.) (ARcHAIC INscripPTIoNs.)
+(Ennrius ΑΝ Cagciuius.) Vol. II. (Livius, Narvius,
+Pacuvius, Accitus.) Vol. III. (Lucrirus and Laws or XII
+TABLES.) (2nd Imp.) (ARcHAIC INscripPTIoNs.)
 
 Sattust. J.C. Rolfe. (4th Imp. revised.)
 
@@ -7627,7 +8018,8 @@ Sratius. J.H. Mozley. 2 Vols. (2nd Imp.)
 
 Surronius. J.C. Rolfe. 2 Vols. (Vol. 1. 7th Imp., Vol. II. 6th Imp. revised.)
 
-Tacitus: DraLtogures. Sir Wm. Peterson. AGrRicoLa and GERMANIA. Maurice Hutton. (7th Imp.)
+Tacitus: DraLtogures. Sir Wm. Peterson. AGrRicoLa and
+GERMANIA. Maurice Hutton. (7th Imp.)
 
 Tacirus: Histortes AND ANNALS. C.H. Moore and J. Jackson. 4Vols.. (Vols. 1. and 11. 4th Imp. Vols. III. and IV. 3rd Imp.)
 
@@ -7657,7 +8049,8 @@ Acuittes Tatius. S. Gaselee. (2nd Imp.)
 AELIAN: ON THE NaTtuREOF ANIMALS. 3Vols. Vols. I. and IL.
 A. F. Scholfield.
 
-AENEAS TactTicus, ASCLEPIODOTUS and ONASANDER. ‘Tho Illinois Greek Club. (2nd Imp.)
+AENEAS TactTicus, ASCLEPIODOTUS and ONASANDER. ‘Tho
+Illinois Greek Club. (2nd Imp.)
 
 ArscHINes. C.D. Adams. (3rd Imp.)
 
@@ -7682,15 +8075,21 @@ ARISTOPHANES. Benjamin Bickley Rogers. 3 Vols. Verse trans. (5th Imp.)
 
 ARISTOTLE: ART OF RHETORIC. J. H. Freese. (3rd Imp.)
 
-ARISTOTLE: ATHENIAN ConstiTuTION, Evuprmian Eruics, Vices AND VirtuEs. H. Rackham. (3rd Imp.)
+ARISTOTLE: ATHENIAN ConstiTuTION, Evuprmian Eruics,
+Vices AND VirtuEs. H. Rackham. (3rd Imp.)
 
-ARISTOTLE: GENERATION OF ANiMALsS. A. L. Peck. (2nd Imp.)
+ARISTOTLE: GENERATION OF ANiMALsS. A. L. Peck. (2nd
+Imp.)
 
 yea, Merapuysics. Η. Tredennick. 2 Vols. (4th Imp.)
 
 ARISTOTLE: Mrtrroronoaica. H. D. P. Lee.
 
-ARISTOTLE: Minor Works. W. 5. Hett. On Colours, On Things Heard, On Physiognomies, On Plants, On Marvellous Things Heard, Mechanical Problems, On Indivisible Lines, On Situations and Names of Winds, On Melissus, Xenophanes, and Gorgias. (2nd Imp.)
+ARISTOTLE: Minor Works. W. 5. Hett. On Colours, On
+Things Heard, On Physiognomies, On Plants, On Marvellous
+Things Heard, Mechanical Problems, On Indivisible Lines,
+On Situations and Names of Winds, On Melissus, Xenophanes,
+and Gorgias. (2nd Imp.)
 
 ARISTOTLE: NICOMACHEAN Eruics. H. Rackham. (6th Imp. revised.)
 
@@ -7703,7 +8102,8 @@ W.S. Hett. (2nd Imp. revised.)
 
 4
 
-ARISTOTLE: OrcANON—Categories, On Interpretation, Prior Analytics. H.P. Cooke and H. Tredennick. (3rd Imp.)
+ARISTOTLE: OrcANON—Categories, On Interpretation, Prior
+Analytics. H.P. Cooke and H. Tredennick. (3rd Imp.)
 
 ARISTOTLE: OrcANoN—Posterior Analytics, Topics. H. Tredennick and E. 5. Forster.
 
@@ -7712,7 +8112,8 @@ ARISTOTLE: ORGANON—On Sophistical Refutations.
 On Coming to be and Passing Away, On the Cosmos. E.S.
 Forster and D. J. Furley.
 
-ARISTOTLE: Parts oF AntmAts. A. L. Peck; Morion anp PROGRESSION OF ANIMALS. E.S. Forster. (4th Imp. revised.)
+ARISTOTLE: Parts oF AntmAts. A. L. Peck; Morion anp
+PROGRESSION OF ANIMALS. E.S. Forster. (4th Imp. revised.)
 
 ARISTOTLE: Puysics. Rev. P. Wicksteed and F. M. Cornford. 2 Vols. (Vol. 1. 2nd Imp., Vol. 11. 3rd Imp.)
 
@@ -7726,7 +8127,8 @@ ARISTOTLE: PrositemMs. W.S. Hett. 2 Vols. (2nd Imp. revised.)
 ARISTOTLE: RuHETORICA AD ALEXANDRUM (with PRrobiLems.
 Vol. 11.).. H. Rackham.
 
-ArriAN: History oF ALEXANDER and INnpiIcA. Rev. Εἰ. Iliffe Robson. 2 Vols. (γα Imp.)
+ArriAN: History oF ALEXANDER and INnpiIcA. Rev. Εἰ. Iliffe
+Robson. 2 Vols. (γα Imp.)
 
 ATHENAEUS: DEIPNOSOPHISTAE. C. B. Gulick. 7 Vols.
 (Vols. I.-IV., VI. and VII. 2nd Imp., Vol. V. 3rd Imp.)
@@ -7742,14 +8144,17 @@ CLEMENT of ALEXANDRIA. Rey. G. W. Butterworth. (3rd Imp.)
 
 CotrutTHus. Cf. Oppran.
 
-DarHnis AND CHLOE. Thornley’s Translation revised by J. M. Edmonds; and ParrHentius. 8. Gaselee. (4th Imp.)
+DarHnis AND CHLOE. Thornley’s Translation revised by
+J. M. Edmonds; and ParrHentius. 8. Gaselee. (4th Imp.)
 
 DeEMOsTHENES J.: Otynruiacs, PuHinippics and Minor OrRations. J.-XVII. anp XX. J.H. Vince. (2nd Imp.)
 
 DemosruEnes 11.: Dr Corona and Dr Fatrsa LEGATIONE.
 C. A. Vince and J. H. Vince. (37d Imp. revised.)
 
-DremostHENES III.: Merrpias, ANDROTION, ARISTOCRATES, TimocratTes and AristoaEiron, I. anp II. J. H. Vince (2nd Imp.)
+DremostHENES III.: Merrpias, ANDROTION, ARISTOCRATES,
+TimocratTes and AristoaEiron, I. anp II. J. H. Vince
+(2nd Imp.)
 
 DEMOsTHENES 1V.-VI.: PrivATE OraTions and IN NEAERAM. Ἐπ T. Murray. (Vol. IV. 3rd Imp., Vols. V. and VI. 2nd mp.)
 
@@ -7775,7 +8180,8 @@ Epictetus. W. A. Oldfather. 2 Vols. (3rd Imp.)
 Evuripipes. A.S.Way. 4Vols. (Vols. I.and 1V. 7th Imp., Vol.
 11. 8th Imp., Vol. 111. 6th Imp.) Verse trans.
 
-Evsepius: Ecctrsiastican History. Kirsopp Lake and J.E.L. Oulton. 2 Vols. (Vol. 1. 37d Imp., Vol. 11. 5th Imp.)
+Evsepius: Ecctrsiastican History. Kirsopp Lake and
+J.E.L. Oulton. 2 Vols. (Vol. 1. 37d Imp., Vol. 11. 5th Imp.)
 
 GALEN: ON THE Natrurat Facurtizs. A.J.Brock. (4th Imp.)
 
@@ -7787,7 +8193,8 @@ Edmonds. 2 Vols. (Vol. 1. 3rd Imp., Vol. 11. 2nd Imp.)
 THE GREEK Bucoric Ports (THEOcRITUs, Bion, Moscuus).
 J.M. Edmonds. (7th Imp. revised.)
 
-GREEK MATHEMATICAL WoRKs. Ivor Thomas. 2 Vols. (3rd Imp.)
+GREEK MATHEMATICAL WoRKs. Ivor Thomas. 2 Vols. (3rd
+Imp.)
 
 Heropes. Cf. THEOpHRASTUS: CHARACTERS.
 
@@ -7828,7 +8235,8 @@ Vol. 11 revised and enlarged, and 111. 4th Imp.)
 
 Lystas. W.R.M. Lamb. (3rd Imp.)
 
-Manetruo. W. G. Waddell: Protemy: Trrrasrstos. F. ἘΠ Robbins. (3rd Imp.)
+Manetruo. W. G. Waddell: Protemy: Trrrasrstos. F. ἘΠ
+Robbins. (3rd Imp.)
 
 Marcus AurE.tius. C.R. Haines. (4th Imp. revised.)
 
@@ -7850,13 +8258,17 @@ Edgar. 2 Vols. (2nd Imp.) LirERARY SELECTIONS.
 
 ParTHENIUsS. Cf. DAPHNIS AND CHLOE.
 
-PAUSANIAS: DESCRIPTION OF GREECE. W. H. 5. Jones. 5 Vols. and Companion Vol. arranged by R. E. Wycherley.
+PAUSANIAS: DESCRIPTION OF GREECE. W. H. 5. Jones. 5
+Vols. and Companion Vol. arranged by R. E. Wycherley.
 (Vols. 1. and III. 3rd Imp., Vols. IL., 1V. and V. 2nd Imp.)
 
 Puito. 10 Vols. Vols. 1—-V.; F. H. Colson and Rev. G. H.
-Whitaker Vols. VI.-IX.; F. H. Colson. (Vols. I-II., V.- VII., 3rd Imp., Vol. IV. 4th Imp., Vols. III., Ν111., and LX. 2nd Imp.)
+Whitaker Vols. VI.-IX.; F. H. Colson. (Vols. I-II., V.-
+VII., 3rd Imp., Vol. IV. 4th Imp., Vols. III., Ν111., and LX.
+2nd Imp.)
 
-Puito: two supplementary Vols. (Translation only.) Ralph Marcus.
+Puito: two supplementary Vols. (Translation only.) Ralph
+Marcus.
 
 PuiLtostratus: THE Lire or AppoLuontus or Tyana. F. C.
 Conybeare. 2 Vols. (Vol. 1. 4th Imp., Vol. 11. 37d Imp.)
@@ -7869,9 +8281,11 @@ Wilmer Cave Wright. (2nd Imp.)
 
 Pinpar. Sir J. E. Sandys. (8th imp. revised.)
 
-PLavo: CHARMIDEs, ALCIBIADES, HipparcHus, THE LOvERs, THEAGEs, Minos and Eprnomis. W. R. M. Lamb. (2nd imp.)
+PLavo: CHARMIDEs, ALCIBIADES, HipparcHus, THE LOvERs,
+THEAGEs, Minos and Eprnomis. W. R. M. Lamb. (2nd imp.)
 
-Puaro: CrRAtTyLus, PARMENIDES, GREATER ΗἸΡΡΙΑΒ, LESSER Hippras. H.N. Fowler. (4th Imp.)
+Puaro: CrRAtTyLus, PARMENIDES, GREATER ΗἸΡΡΙΑΒ, LESSER
+Hippras. H.N. Fowler. (4th Imp.)
 
 Prato: EuraypHro, Apotoay, Criro, PHArDO, PHAEDRUs.
 H.N. Fowler. (11th Imp.)
@@ -7881,9 +8295,11 @@ Lamb. (3rd Imp. revised.)
 
 Prato: Laws. Rev. R. G. Bury. 2 Vols. (3rd Imp.)
 
-Praro: Lysis, Sympostum Goreras. W. R. M. Lamb. (5th Imp. revised.)
+Praro: Lysis, Sympostum Goreras. W. R. M. Lamb. (5th
+Imp. revised.)
 
-Prato: Repusric. Paul Shorey. 2 Vols. (Vol. I. 5th Imp., Vol. 11. 4th Imp.)
+Prato: Repusric. Paul Shorey. 2 Vols. (Vol. I. 5th Imp.,
+Vol. 11. 4th Imp.)
 
 Prato: STATESMAN, PHILEBUs. H.N. Fowler; Ion. W.R. M.
 Lamb. (4th Imp.)
@@ -7899,7 +8315,8 @@ B. Kinarson. Vol. X. H. N. Fowler. Vol. XII. H.
 Cherniss and W.C Helmbold. (Vols. I.-VI. and X. 2nd Imp.)
 
 PiurarcH: THE ParanueL Lives. B. Perrin. 11 Vols.
-(Vols. I., I1., VI., VII., and XI. 3rd Imp., Vols. III.-V. and VIII.-X. 2nd Imp.)
+(Vols. I., I1., VI., VII., and XI. 3rd Imp., Vols. III.-V. and
+VIII.-X. 2nd Imp.)
 
 Potysius. W.R. Paton. 6 Vols. (2nd Imp.)
 
@@ -7910,15 +8327,18 @@ Protemy: TETRABIBLOS. Cf. MANETHO.
 
 Quintus SMyrnaEus. Α. 5. Way. Verse trans. (3rd Imp.)
 
-Sextus Empiricus. Rev. R. G. Bury. 4 Vols. (Vol. I. 4th Imp., Vols. 11. and 111. 2nd Imp.)
+Sextus Empiricus. Rev. R. G. Bury. 4 Vols. (Vol. I. 4th
+Imp., Vols. 11. and 111. 2nd Imp.)
 
-SopHocites. F. Storr. 2 Vols. (Vol. 1. 10¢h Imp. Vol. IL. 6th Imp.) Verse trans.
+SopHocites. F. Storr. 2 Vols. (Vol. 1. 10¢h Imp. Vol. IL. 6th
+Imp.) Verse trans.
 
 Srraso: ΟΕΟΟΘΒΑΡΗΥ. Horace L. Jones. 8Vols. (Vols. 1. V., and VIII. 3rd Imp., Vols. 11., I11., IV., VI., and VIL. 2nd Imp.)
 
 THrorpHrAstTus: CHaAraAcrrers. J. M. Edmonds. Herropsgs, ete. A. D. Knox. (3rd Imp.)
 
-THEOPHEASTUS: ENQuiryY INTO PuLANts. Sir Arthur Hort, Bart. 2 Vols. (2nd Imp.)
+THEOPHEASTUS: ENQuiryY INTO PuLANts. Sir Arthur Hort,
+Bart. 2 Vols. (2nd Imp.)
 
 THucypipEs. C. F. Smith. 4 Vols. (Vol. I. 5th Imp., Vols.
 11. and IV. 4th Imp., Vol. 11|., 3rd Imp. revised.)
@@ -7930,7 +8350,8 @@ XENOPHON: CyropaEpIA. Walter Miller. 2 Vols. (Vol. I. 4th Imp., Vol. 11. 3rd Imp
 XENOPHON: HELLENICA, ANABASIS, APOLOGY, and Symposium.
 C. L. Brownson and O. J. Todd. 38 Vols. (Vols. I. and Ili 3rd Imp., Vol. 11. 4th Imp.)
 
-XENOPHON: MreMORABILIA and Oxconomicus. Εἰ. C. Marchant (3rd Imp.)
+XENOPHON: MreMORABILIA and Oxconomicus. Εἰ. C. Marchant
+(3rd Imp.)
 
 XENOPHON: Scripta Minora. E. C. Marchant. (γι Imp.)
 
@@ -7947,9 +8368,12 @@ Basrius AND PHAEDRUS. Ben HE. Perry.
 
 DESCRIPTIVE PROSPECTUS ON APPLICATION
 
-London WILLIAM HEINEMANN LTD Cambridge, Mass. HARVARD UNIVERSITY PRESS
+London WILLIAM HEINEMANN LTD
+Cambridge, Mass. HARVARD UNIVERSITY PRESS
 
-WY al Woe ey ue 2 Nel iy Milan ]
+WY al
+Woe ey ue
+2 Nel iy Milan ]
 
 Hippo crates.
 

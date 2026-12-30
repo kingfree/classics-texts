@@ -92,7 +92,8 @@ CONTENTS
 
 Book First
 
-Chapter I The Workshop
+Chapter I
+The Workshop
 
 With a single drop of ink for a mirror, the Egyptian sorcerer undertakes to reveal to any chance comer far-reaching visions of the past. This is what I undertake to do for you, reader. With this drop of ink at the end of my pen, I will show you the roomy workshop of Mr.
 Jonathan Burge, carpenter and builder, in the village of Hayslope, as it appeared on the eighteenth of June, in the year of our Lord 1799.
@@ -106,7 +107,8 @@ Shake off dull sloth...
 
 Here some measurement was to be taken which required more concentrated attention, and the sonorous voice subsided into a low whistle; but it presently broke out again with renewed vigour—
 
-Let all thy converse be sincere, Thy conscience as the noonday clear.
+Let all thy converse be sincere,
+Thy conscience as the noonday clear.
 
 Such a voice could only come from a broad chest, and the broad chest belonged to a large-boned, muscular man nearly six feet high, with a back so flat and a head so well poised that when he drew himself up to take a more distant survey of his work, he had the air of a soldier standing at ease. The sleeve rolled up above the elbow showed an arm that was likely to win the prize for feats of strength; yet the long supple hand, with its broad finger-tips, looked ready for works of skill. In his tall stalwartness Adam Bede was a Saxon, and justified his name; but the jet-black hair, made the more noticeable by its contrast with the light paper cap, and the keen glance of the dark eyes that shone from under strongly marked, prominent and mobile eyebrows, indicated a mixture of Celtic blood. The face was large and roughly hewn, and when in repose had no other beauty than such as belongs to an expression of good-humoured honest intelligence.
 
@@ -244,7 +246,8 @@ Thy conscience as the noonday clear;
 For God’s all-seeing eye surveys
 Thy secret thoughts, thy works and ways.
 
-Chapter II The Preaching
+Chapter II
+The Preaching
 
 About a quarter to seven there was an unusual appearance of excitement in the village of Hayslope, and through the whole length of its little street, from the Donnithorne Arms to the churchyard gate, the inhabitants had evidently been drawn out of their houses by something more than the pleasure of lounging in the evening sunshine. The Donnithorne Arms stood at the entrance of the village, and a small farmyard and stackyard which flanked it, indicating that there was a pretty take of land attached to the inn, gave the traveller a promise of good feed for himself and his horse, which might well console him for the ignorance in which the weather-beaten sign left him as to the heraldic bearings of that ancient family, the Donnithornes. Mr. Casson, the landlord, had been for some time standing at the door with his hands in his pockets, balancing himself on his heels and toes and looking towards a piece of unenclosed ground, with a maple in the middle of it, which he knew to be the destination of certain grave-looking men and women whom he had observed passing at intervals.
 
@@ -264,7 +267,8 @@ Casson had been revolving in his mind for the last five minutes; but when he had
 “Aye, aye,” said the stranger, smiling. “I know it very well. But you’ve not got many Methodists about here, surely—in this agricultural spot? I should have thought there would hardly be such a thing as a Methodist to be found about here. You’re all farmers, aren’t you? The Methodists can seldom lay much hold on _them_.”
 
 “Why, sir, there’s a pretty lot o’ workmen round about, sir. There’s Mester Burge as owns the timber-yard over there, he underteks a good bit o’ building an’ repairs. An’ there’s the stone-pits not far off.
-There’s plenty of emply i’ this countryside, sir. An’ there’s a fine batch o’ Methodisses at Treddles’on—that’s the market town about three mile off—you’ll maybe ha’ come through it, sir. There’s pretty nigh a score of ’em on the Green now, as come from there. That’s where our people gets it from, though there’s only two men of ’em in all Hayslope: that’s Will Maskery, the wheelwright, and Seth Bede, a young man as works at the carpenterin’.”
+There’s plenty of emply i’ this countryside, sir. An’ there’s a fine batch o’ Methodisses at Treddles’on—that’s the market town about three mile off—you’ll maybe ha’ come through it, sir. There’s pretty nigh a score of ’em on the Green now, as come from there. That’s where our people gets it from, though there’s only two men of ’em in all
+Hayslope: that’s Will Maskery, the wheelwright, and Seth Bede, a young man as works at the carpenterin’.”
 
 “The preacher comes from Treddleston, then, does she?”
 
@@ -277,7 +281,8 @@ But she’s a-visitin’ hereabout at Mester Poyser’s at the Hall Farm—it’
 
 “Well, it’s a pretty spot, whoever may own it,” said the traveller, mounting his horse; “and one meets some fine strapping fellows about too. I met as fine a young fellow as ever I saw in my life, about half an hour ago, before I came up the hill—a carpenter, a tall, broad-shouldered fellow with black hair and black eyes, marching along like a soldier. We want such fellows as he to lick the French.”
 
-“Aye, sir, that’s Adam Bede, that is, I’ll be bound—Thias Bede’s son everybody knows him hereabout. He’s an uncommon clever stiddy fellow, an’ wonderful strong. Lord bless you, sir—if you’ll hexcuse me for saying so—he can walk forty mile a-day, an’ lift a matter o’ sixty ston’. He’s an uncommon favourite wi’ the gentry, sir: Captain Donnithorne and Parson Irwine meks a fine fuss wi’ him. But he’s a little lifted up an’ peppery-like.”
+“Aye, sir, that’s Adam Bede, that is, I’ll be bound—Thias Bede’s son everybody knows him hereabout. He’s an uncommon clever stiddy fellow, an’ wonderful strong. Lord bless you, sir—if you’ll hexcuse me for saying so—he can walk forty mile a-day, an’ lift a matter o’ sixty ston’. He’s an uncommon favourite wi’ the gentry, sir: Captain
+Donnithorne and Parson Irwine meks a fine fuss wi’ him. But he’s a little lifted up an’ peppery-like.”
 
 “Well, good evening to you, landlord; I must get on.”
 
@@ -393,7 +398,8 @@ Enough for all, enough for each,
 Dinah had been speaking at least an hour, and the reddening light of the parting day seemed to give a solemn emphasis to her closing words.
 The stranger, who had been interested in the course of her sermon as if it had been the development of a drama—for there is this sort of fascination in all sincere unpremeditated eloquence, which opens to one the inward drama of the speaker’s emotions—now turned his horse aside and pursued his way, while Dinah said, “Let us sing a little, dear friends”; and as he was still winding down the slope, the voices of the Methodists reached him, rising and falling in that strange blending of exultation and sadness which belongs to the cadence of a hymn.
 
-Chapter III After the Preaching
+Chapter III
+After the Preaching
 
 In less than an hour from that time, Seth Bede was walking by Dinah’s side along the hedgerow-path that skirted the pastures and green corn-fields which lay between the village and the Hall Farm. Dinah had taken off her little Quaker bonnet again, and was holding it in her hands that she might have a freer enjoyment of the cool evening twilight, and Seth could see the expression of her face quite clearly as he walked by her side, timidly revolving something he wanted to say to her. It was an expression of unconscious placid gravity—of absorption in thoughts that had no connection with the present moment or with her own personality—an expression that is most of all discouraging to a lover. Her very walk was discouraging: it had that quiet elasticity that asks for no support. Seth felt this dimly; he said to himself, “She’s too good and holy for any man, let alone me,” and the words he had been summoning rushed back again before they had reached his lips. But another thought gave him courage: “There’s no man could love her better and leave her freer to follow the Lord’s work.”
 They had been silent for many minutes now, since they had done talking about Bessy Cranage; Dinah seemed almost to have forgotten Seth’s presence, and her pace was becoming so much quicker that the sense of their being only a few minutes’ walk from the yard-gates of the Hall Farm at last gave Seth courage to speak.
@@ -438,7 +444,8 @@ Considering these things, we can hardly think Dinah and Seth beneath our sympath
 
 Poor Seth! He was never on horseback in his life except once, when he was a little lad, and Mr. Jonathan Burge took him up behind, telling him to “hold on tight”; and instead of bursting out into wild accusing apostrophes to God and destiny, he is resolving, as he now walks homewards under the solemn starlight, to repress his sadness, to be less bent on having his own will, and to live more for others, as Dinah does.
 
-Chapter IV Home and Its Sorrows
+Chapter IV
+Home and Its Sorrows
 
 A green valley with a brook running through it, full almost to overflowing with the late rains, overhung by low stooping willows.
 Across this brook a plank is thrown, and over this plank Adam Bede is passing with his undoubting step, followed close by Gyp with the basket; evidently making his way to the thatched house, with a stack of timber by the side of it, about twenty yards up the opposite slope.
@@ -618,7 +625,8 @@ In reality Adam was convinced that his father was dead but he knew there was no 
 He ran back to Seth, and the two sons lifted the sad burden in heart-stricken silence. The wide-open glazed eyes were grey, like Seth’s, and had once looked with mild pride on the boys before whom Thias had lived to hang his head in shame. Seth’s chief feeling was awe and distress at this sudden snatching away of his father’s soul; but Adam’s mind rushed back over the past in a flood of relenting and pity.
 When death, the great Reconciler, has come, it is never our tenderness that we repent of, but our severity.
 
-Chapter V The Rector
+Chapter V
+The Rector
 
 Before twelve o’clock there had been some heavy storms of rain, and the water lay in deep gutters on the sides of the gravel walks in the garden of Broxton Parsonage; the great Provence roses had been cruelly tossed by the wind and beaten by the rain, and all the delicate-stemmed border flowers had been dashed down and stained with the wet soil. A melancholy morning—because it was nearly time hay-harvest should begin, and instead of that the meadows were likely to be flooded.
 
@@ -750,7 +758,8 @@ One of them was the very image of its mother, but it had two or three of its fat
 
 “Nonsense, child! Nature never makes a ferret in the shape of a mastiff. You’ll never persuade me that I can’t tell what men are by their outsides. If I don’t like a man’s looks, depend upon it I shall never like _him_. I don’t want to know people that look ugly and disagreeable, any more than I want to taste dishes that look disagreeable. If they make me shudder at the first glance, I say, take them away. An ugly, piggish, or fishy eye, now, makes me feel quite ill; it’s like a bad smell.”
 
-“Talking of eyes,” said Captain Donnithorne, “that reminds me that I’ve got a book I meant to bring you, Godmamma. It came down in a parcel from London the other day. I know you are fond of queer, wizardlike stories. It’s a volume of poems, ‘Lyrical Ballads.’ Most of them seem to be twaddling stuff, but the first is in a different style—‘The Ancient Mariner’ is the title. I can hardly make head or tail of it as a story, but it’s a strange, striking thing. I’ll send it over to you; and there are some other books that _you_ may like to see, Irwine—pamphlets about Antinomianism and Evangelicalism, whatever they may be. I can’t think what the fellow means by sending such things to me. I’ve written to him to desire that from henceforth he will send me no book or pamphlet on anything that ends in _ism_.”
+“Talking of eyes,” said Captain Donnithorne, “that reminds me that I’ve got a book I meant to bring you, Godmamma. It came down in a parcel from London the other day. I know you are fond of queer, wizardlike stories. It’s a volume of poems, ‘Lyrical Ballads.’ Most of them seem to be twaddling stuff, but the first is in a different style—‘The Ancient Mariner’ is the title. I can hardly make head or tail of it as a story, but it’s a strange, striking thing. I’ll send it over to you; and there are some other books that _you_ may like to see,
+Irwine—pamphlets about Antinomianism and Evangelicalism, whatever they may be. I can’t think what the fellow means by sending such things to me. I’ve written to him to desire that from henceforth he will send me no book or pamphlet on anything that ends in _ism_.”
 
 “Well, I don’t know that I’m very fond of _isms_ myself; but I may as well look at the pamphlets; they let one see what is going on. I’ve a little matter to attend to, Arthur,” continued Mr. Irwine, rising to leave the room, “and then I shall be ready to set out with you.”
 
@@ -773,7 +782,8 @@ But whatever you may think of Mr. Irwine now, if you had met him that June after
 
 See them in the bright sunlight, interrupted every now and then by rolling masses of cloud, ascending the slope from the Broxton side, where the tall gables and elms of the rectory predominate over the tiny whitewashed church. They will soon be in the parish of Hayslope; the grey church-tower and village roofs lie before them to the left, and farther on, to the right, they can just see the chimneys of the Hall Farm.
 
-Chapter VI The Hall Farm
+Chapter VI
+The Hall Farm
 
 Evidently that gate is never opened, for the long grass and the great hemlocks grow close against it, and if it were opened, it is so rusty that the force necessary to turn it on its hinges would be likely to pull down the square stone-built pillars, to the detriment of the two stone lionesses which grin with a doubtful carnivorous affability above a coat of arms surmounting each of the pillars. It would be easy enough, by the aid of the nicks in the stone pillars, to climb over the brick wall with its smooth stone coping; but by putting our eyes close to the rusty bars of the gate, we can see the house well enough, and all but the very corners of the grassy enclosure.
 
@@ -866,7 +876,9 @@ Poyser, relieved a little by this compliment and the captain’s evident good-hu
 “No, thank you; I’ll just look at the whelps and leave a message about them with your shepherd. I must come another day and see your husband;
 I want to have a consultation with him about horses. Do you know when he’s likely to be at liberty?”
 
-“Why, sir, you can hardly miss him, except it’s o’ Treddles’on market-day—that’s of a Friday, you know. For if he’s anywhere on the farm we can send for him in a minute. If we’d got rid o’ the Scantlands, we should have no outlying fields; and I should be glad of it, for if ever anything happens, he’s sure to be gone to the Scantlands. Things allays happen so contrairy, if they’ve a chance; and it’s an unnat’ral thing to have one bit o’ your farm in one county and all the rest in another.”
+“Why, sir, you can hardly miss him, except it’s o’ Treddles’on market-day—that’s of a Friday, you know. For if he’s anywhere on the farm we can send for him in a minute. If we’d got rid o’ the
+Scantlands, we should have no outlying fields; and I should be glad of it, for if ever anything happens, he’s sure to be gone to the
+Scantlands. Things allays happen so contrairy, if they’ve a chance; and it’s an unnat’ral thing to have one bit o’ your farm in one county and all the rest in another.”
 
 “Ah, the Scantlands would go much better with Choyce’s farm, especially as he wants dairyland and you’ve got plenty. I think yours is the prettiest farm on the estate, though; and do you know, Mrs. Poyser, if I were going to marry and settle, I should be tempted to turn you out, and do up this fine old house, and turn farmer myself.”
 
@@ -884,7 +896,8 @@ Mrs. Poyser, once launched into conversation, always sailed along without any ch
 
 “Oh, I’ve no doubt it’s in capital order. Take me in,” said the captain, himself leading the way, while Mrs. Poyser followed.
 
-Chapter VII The Dairy
+Chapter VII
+The Dairy
 
 The dairy was certainly worth looking at: it was a scene to sicken for with a sort of calenture in hot and dusty streets—such coolness, such purity, such fresh fragrance of new-pressed cheese, of firm butter, of wooden vessels perpetually bathed in pure water; such soft colouring of red earthenware and creamy surfaces, brown wood and polished tin, grey limestone and rich orange-red rust on the iron weights and hooks and hinges. But one gets only a confused notion of these details when they surround a distractingly pretty girl of seventeen, standing on little pattens and rounding her dimpled arm to lift a pound of butter out of the scale.
 
@@ -953,7 +966,8 @@ Totty immediately with great gravity lifted up her frock, and showed a tiny pink
 
 With a “good-bye,” a bright glance, and a bow to Hetty Arthur left the dairy. But he was mistaken in imagining himself waited for. The rector had been so much interested in his conversation with Dinah that he would not have chosen to close it earlier; and you shall hear now what they had been saying to each other.
 
-Chapter VIII A Vocation
+Chapter VIII
+A Vocation
 
 Dinah, who had risen when the gentlemen came in, but still kept hold of the sheet she was mending, curtsied respectfully when she saw Mr.
 Irwine looking at her and advancing towards her. He had never yet spoken to her, or stood face to face with her, and her first thought, as her eyes met his, was, “What a well-favoured countenance! Oh that the good seed might fall on that soil, for it would surely flourish.”
@@ -1062,7 +1076,8 @@ During the latter part of this speech, Mrs. Poyser had been reaching down the te
 
 “Oh, how dreadful!” said Hetty, looking serious, but not deeply affected; and as Molly now entered with the dock-leaves, she took them silently and returned to the dairy without asking further questions.
 
-Chapter IX Hetty’s World
+Chapter IX
+Hetty’s World
 
 While she adjusted the broad leaves that set off the pale fragrant butter as the primrose is set off by its nest of green I am afraid Hetty was thinking a great deal more of the looks Captain Donnithorne had cast at her than of Adam and his troubles. Bright, admiring glances from a handsome young gentleman with white hands, a gold chain, occasional regimentals, and wealth and grandeur immeasurable—those were the warm rays that set poor Hetty’s heart vibrating and playing its little foolish tunes over and over again. We do not hear that Memnon’s statue gave forth its melody at all under the rushing of the mightiest wind, or in response to any other influence divine or human than certain short-lived sunbeams of morning; and we must learn to accommodate ourselves to the discovery that some of those cunningly fashioned instruments called human souls have only a very limited range of music, and will not vibrate in the least under a touch that fills others with tremulous rapture or quivering agony.
 
@@ -1078,7 +1093,8 @@ But the baker’s daughter goes home and dreams of the handsome young emperor, a
 
 In this state of mind, how could Hetty give any feeling to Adam’s troubles, or think much about poor old Thias being drowned? Young souls, in such pleasant delirium as hers are as unsympathetic as butterflies sipping nectar; they are isolated from all appeals by a barrier of dreams—by invisible looks and impalpable arms.
 
-While Hetty’s hands were busy packing up the butter, and her head filled with these pictures of the morrow, Arthur Donnithorne, riding by Mr. Irwine’s side towards the valley of the Willow Brook, had also certain indistinct anticipations, running as an undercurrent in his mind while he was listening to Mr. Irwine’s account of Dinah—indistinct, yet strong enough to make him feel rather conscious when Mr. Irwine suddenly said, “What fascinated you so in Mrs. Poyser’s dairy, Arthur? Have you become an amateur of damp quarries and skimming dishes?”
+While Hetty’s hands were busy packing up the butter, and her head filled with these pictures of the morrow, Arthur Donnithorne, riding by Mr. Irwine’s side towards the valley of the Willow Brook, had also certain indistinct anticipations, running as an undercurrent in his mind while he was listening to Mr. Irwine’s account of
+Dinah—indistinct, yet strong enough to make him feel rather conscious when Mr. Irwine suddenly said, “What fascinated you so in Mrs. Poyser’s dairy, Arthur? Have you become an amateur of damp quarries and skimming dishes?”
 
 Arthur knew the rector too well to suppose that a clever invention would be of any use, so he said, with his accustomed frankness, “No, I went to look at the pretty butter-maker Hetty Sorrel. She’s a perfect Hebe; and if I were an artist, I would paint her. It’s amazing what pretty girls one sees among the farmers’ daughters, when the men are such clowns. That common, round, red face one sees sometimes in the men—all cheek and no features, like Martin Poyser’s—comes out in the women of the family as the most charming phiz imaginable.”
 
@@ -1093,7 +1109,8 @@ The little puss seems already to have airs enough to make a husband as miserable
 
 That is the great advantage of dialogue on horseback; it can be merged any minute into a trot or a canter, and one might have escaped from Socrates himself in the saddle. The two friends were free from the necessity of further conversation till they pulled up in the lane behind Adam’s cottage.
 
-Chapter X Dinah Visits Lisbeth
+Chapter X
+Dinah Visits Lisbeth
 
 At five o’clock Lisbeth came downstairs with a large key in her hand: it was the key of the chamber where her husband lay dead. Throughout the day, except in her occasional outbursts of wailing grief, she had been in incessant movement, performing the initial duties to her dead with the awe and exactitude that belong to religious rites. She had brought out her little store of bleached linen, which she had for long years kept in reserve for this supreme use. It seemed but yesterday—that time so many midsummers ago, when she had told Thias where this linen lay, that he might be sure and reach it out for her when _she_ died, for she was the elder of the two. Then there had been the work of cleansing to the strictest purity every object in the sacred chamber, and of removing from it every trace of common daily occupation. The small window, which had hitherto freely let in the frosty moonlight or the warm summer sunrise on the working man’s slumber, must now be darkened with a fair white sheet, for this was the sleep which is as sacred under the bare rafters as in ceiled houses.
 Lisbeth had even mended a long-neglected and unnoticeable rent in the checkered bit of bed-curtain; for the moments were few and precious now in which she would be able to do the smallest office of respect or love for the still corpse, to which in all her thoughts she attributed some consciousness. Our dead are never dead to us until we have forgotten them: they can be injured by us, they can be wounded; they know all our penitence, all our aching sense that their place is empty, all the kisses we bestow on the smallest relic of their presence. And the aged peasant woman most of all believes that her dead are conscious. Decent burial was what Lisbeth had been thinking of for herself through years of thrift, with an indistinct expectation that she should know when she was being carried to the churchyard, followed by her husband and her sons; and now she felt as if the greatest work of her life were to be done in seeing that Thias was buried decently before her—under the white thorn, where once, in a dream, she had thought she lay in the coffin, yet all the while saw the sunshine above and smelt the white blossoms that were so thick upon the thorn the Sunday she went to be churched after Adam was born.
@@ -1141,7 +1158,8 @@ Lisbeth had been rocking herself in this way for more than five minutes, giving 
 
 Lisbeth paused, in a listening attitude, without removing her apron from her face. The voice was strange to her. Could it be her sister’s spirit come back to her from the dead after all those years? She trembled and dared not look.
 
-Dinah, believing that this pause of wonder was in itself a relief for the sorrowing woman, said no more just yet, but quietly took off her bonnet, and then, motioning silence to Seth, who, on hearing her voice, had come in with a beating heart, laid one hand on the back of Lisbeth’s chair and leaned over her, that she might be aware of a friendly presence.
+Dinah, believing that this pause of wonder was in itself a relief for the sorrowing woman, said no more just yet, but quietly took off her bonnet, and then, motioning silence to Seth, who, on hearing her voice, had come in with a beating heart, laid one hand on the back of
+Lisbeth’s chair and leaned over her, that she might be aware of a friendly presence.
 
 Slowly Lisbeth drew down her apron, and timidly she opened her dim dark eyes. She saw nothing at first but a face—a pure, pale face, with loving grey eyes, and it was quite unknown to her. Her wonder increased; perhaps it _was_ an angel. But in the same instant Dinah had laid her hand on Lisbeth’s again, and the old woman looked down at it.
 It was a much smaller hand than her own, but it was not white and delicate, for Dinah had never worn a glove in her life, and her hand bore the traces of labour from her childhood upwards. Lisbeth looked earnestly at the hand for a moment, and then, fixing her eyes again on Dinah’s face, said, with something of restored courage, but in a tone of surprise, “Why, ye’re a workin’ woman!”
@@ -1180,7 +1198,8 @@ Lisbeth sat watching her as she moved about in her still quick way, and said at 
 
 “They have a different sort of life, many of ’em,” said Dinah; “they work at different things—some in the mill, and many in the mines, in the villages round about. But the heart of man is the same everywhere, and there are the children of this world and the children of light there as well as elsewhere. But we’ve many more Methodists there than in this country.”
 
-“Well, I didna know as the Methody women war like ye, for there’s Will Maskery’s wife, as they say’s a big Methody, isna pleasant to look at, at all. I’d as lief look at a tooad. An’ I’m thinkin’ I wouldna mind if ye’d stay an’ sleep here, for I should like to see ye i’ th’ house i’ th’ mornin’. But mayhappen they’ll be lookin for ye at Mester Poyser’s.”
+“Well, I didna know as the Methody women war like ye, for there’s Will Maskery’s wife, as they say’s a big Methody, isna pleasant to look at, at all. I’d as lief look at a tooad. An’ I’m thinkin’ I wouldna mind if ye’d stay an’ sleep here, for I should like to see ye i’ th’ house i’ th’ mornin’. But mayhappen they’ll be lookin for ye at Mester
+Poyser’s.”
 
 “No,” said Dinah, “they don’t expect me, and I should like to stay, if you’ll let me.”
 
@@ -1197,7 +1216,8 @@ Dinah and Seth were both inwardly offering thanks for the greater quietness of s
 
 And so there was earnest prayer—there was faith, love, and hope pouring forth that evening in the little kitchen. And poor, aged, fretful Lisbeth, without grasping any distinct idea, without going through any course of religious emotions, felt a vague sense of goodness and love, and of something right lying underneath and beyond all this sorrowing life. She couldn’t understand the sorrow; but, for these moments, under the subduing influence of Dinah’s spirit, she felt that she must be patient and still.
 
-Chapter XI In the Cottage
+Chapter XI
+In the Cottage
 
 It was but half-past four the next morning when Dinah, tired of lying awake listening to the birds and watching the growing light through the little window in the garret roof, rose and began to dress herself very quietly, lest she should disturb Lisbeth. But already some one else was astir in the house, and had gone downstairs, preceded by Gyp. The dog’s pattering step was a sure sign that it was Adam who went down; but Dinah was not aware of this, and she thought it was more likely to be Seth, for he had told her how Adam had stayed up working the night before. Seth, however, had only just awakened at the sound of the opening door. The exciting influence of the previous day, heightened at last by Dinah’s unexpected presence, had not been counteracted by any bodily weariness, for he had not done his ordinary amount of hard work; and so when he went to bed; it was not till he had tired himself with hours of tossing wakefulness that drowsiness came, and led on a heavier morning sleep than was usual with him.
 
@@ -1306,14 +1326,16 @@ No more was said. Seth set out to the village, and Adam began his work on the co
 “We’re like enough to find life a tough job—hard work inside and out.
 It’s a strange thing to think of a man as can lift a chair with his teeth and walk fifty mile on end, trembling and turning hot and cold at only a look from one woman out of all the rest i’ the world. It’s a mystery we can give no account of; but no more we can of the sprouting o’ the seed, for that matter.”
 
-Chapter XII In the Wood
+Chapter XII
+In the Wood
 
 That same Thursday morning, as Arthur Donnithorne was moving about in his dressing-room seeing his well-looking British person reflected in the old-fashioned mirrors, and stared at, from a dingy olive-green piece of tapestry, by Pharaoh’s daughter and her maidens, who ought to have been minding the infant Moses, he was holding a discussion with himself, which, by the time his valet was tying the black silk sling over his shoulder, had issued in a distinct practical resolution.
 
 “I mean to go to Eagledale and fish for a week or so,” he said aloud.
 “I shall take you with me, Pym, and set off this morning; so be ready by half-past eleven.”
 
-The low whistle, which had assisted him in arriving at this resolution, here broke out into his loudest ringing tenor, and the corridor, as he hurried along it, echoed to his favourite song from the Beggar’s Opera, “When the heart of a man is oppressed with care.” Not an heroic strain; nevertheless Arthur felt himself very heroic as he strode towards the stables to give his orders about the horses. His own approbation was necessary to him, and it was not an approbation to be enjoyed quite gratuitously; it must be won by a fair amount of merit. He had never yet forfeited that approbation, and he had considerable reliance on his own virtues. No young man could confess his faults more candidly; candour was one of his favourite virtues; and how can a man’s candour be seen in all its lustre unless he has a few failings to talk of? But he had an agreeable confidence that his faults were all of a generous kind—impetuous, warm-blooded, leonine; never crawling, crafty, reptilian. It was not possible for Arthur Donnithorne to do anything mean, dastardly, or cruel. “No! I’m a devil of a fellow for getting myself into a hobble, but I always take care the load shall fall on my own shoulders.” Unhappily, there is no inherent poetical justice in hobbles, and they will sometimes obstinately refuse to inflict their worst consequences on the prime offender, in spite of his loudly expressed wish. It was entirely owing to this deficiency in the scheme of things that Arthur had ever brought any one into trouble besides himself. He was nothing if not good-natured; and all his pictures of the future, when he should come into the estate, were made up of a prosperous, contented tenantry, adoring their landlord, who would be the model of an English gentleman—mansion in first-rate order, all elegance and high taste—jolly housekeeping, finest stud in Loamshire—purse open to all public objects—in short, everything as different as possible from what was now associated with the name of Donnithorne. And one of the first good actions he would perform in that future should be to increase Irwine’s income for the vicarage of Hayslope, so that he might keep a carriage for his mother and sisters.
+The low whistle, which had assisted him in arriving at this resolution, here broke out into his loudest ringing tenor, and the corridor, as he hurried along it, echoed to his favourite song from the Beggar’s Opera, “When the heart of a man is oppressed with care.” Not an heroic strain; nevertheless Arthur felt himself very heroic as he strode towards the stables to give his orders about the horses. His own approbation was necessary to him, and it was not an approbation to be enjoyed quite gratuitously; it must be won by a fair amount of merit. He had never yet forfeited that approbation, and he had considerable reliance on his own virtues. No young man could confess his faults more candidly; candour was one of his favourite virtues; and how can a man’s candour be seen in all its lustre unless he has a few failings to talk of? But he had an agreeable confidence that his faults were all of a generous kind—impetuous, warm-blooded, leonine; never crawling, crafty, reptilian. It was not possible for Arthur Donnithorne to do anything mean, dastardly, or cruel. “No! I’m a devil of a fellow for getting myself into a hobble, but I always take care the load shall fall on my own shoulders.” Unhappily, there is no inherent poetical justice in hobbles, and they will sometimes obstinately refuse to inflict their worst consequences on the prime offender, in spite of his loudly expressed wish. It was entirely owing to this deficiency in the scheme of things that Arthur had ever brought any one into trouble besides himself. He was nothing if not good-natured; and all his pictures of the future, when he should come into the estate, were made up of a prosperous, contented tenantry, adoring their landlord, who would be the model of an English gentleman—mansion in first-rate order, all elegance and high taste—jolly housekeeping, finest stud in
+Loamshire—purse open to all public objects—in short, everything as different as possible from what was now associated with the name of Donnithorne. And one of the first good actions he would perform in that future should be to increase Irwine’s income for the vicarage of Hayslope, so that he might keep a carriage for his mother and sisters.
 His hearty affection for the rector dated from the age of frocks and trousers. It was an affection partly filial, partly fraternal—fraternal enough to make him like Irwine’s company better than that of most younger men, and filial enough to make him shrink strongly from incurring Irwine’s disapprobation.
 
 You perceive that Arthur Donnithorne was “a good fellow”—all his college friends thought him such. He couldn’t bear to see any one uncomfortable; he would have been sorry even in his angriest moods for any harm to happen to his grandfather; and his Aunt Lydia herself had the benefit of that soft-heartedness which he bore towards the whole sex. Whether he would have self-mastery enough to be always as harmless and purely beneficent as his good-nature led him to desire, was a question that no one had yet decided against him; he was but twenty-one, you remember, and we don’t inquire too closely into character in the case of a handsome generous young fellow, who will have property enough to support numerous peccadilloes—who, if he should unfortunately break a man’s legs in his rash driving, will be able to pension him handsomely; or if he should happen to spoil a woman’s existence for her, will make it up to her with expensive _bon-bons_, packed up and directed by his own hand. It would be ridiculous to be prying and analytic in such cases, as if one were inquiring into the character of a confidential clerk. We use round, general, gentlemanly epithets about a young man of birth and fortune; and ladies, with that fine intuition which is the distinguishing attribute of their sex, see at once that he is “nice.” The chances are that he will go through life without scandalizing any one; a seaworthy vessel that no one would refuse to insure. Ships, certainly, are liable to casualties, which sometimes make terribly evident some flaw in their construction that would never have been discoverable in smooth water; and many a “good fellow,” through a disastrous combination of circumstances, has undergone a like betrayal.
@@ -1425,7 +1447,8 @@ He got up and threw open the windows, to let in the soft breath of the afternoon
 
 It was a long while—more than an hour before Arthur had brought his meditations to this point; but once arrived there, he could stay no longer at the Hermitage. The time must be filled up with movement until he should see Hetty again. And it was already late enough to go and dress for dinner, for his grandfather’s dinner-hour was six.
 
-Chapter XIII Evening in the Wood
+Chapter XIII
+Evening in the Wood
 
 It happened that Mrs. Pomfret had had a slight quarrel with Mrs. Best, the housekeeper, on this Thursday morning—a fact which had two consequences highly convenient to Hetty. It caused Mrs. Pomfret to have tea sent up to her own room, and it inspired that exemplary lady’s maid with so lively a recollection of former passages in Mrs. Best’s conduct, and of dialogues in which Mrs. Best had decidedly the inferiority as an interlocutor with Mrs. Pomfret, that Hetty required no more presence of mind than was demanded for using her needle, and throwing in an occasional “yes” or “no.” She would have wanted to put on her hat earlier than usual; only she had told Captain Donnithorne that she usually set out about eight o’clock, and if he _should_ go to the Grove again expecting to see her, and she should be gone! Would he come? Her little butterfly soul fluttered incessantly between memory and dubious expectation. At last the minute-hand of the old-fashioned brazen-faced timepiece was on the last quarter to eight, and there was every reason for its being time to get ready for departure. Even Mrs.
 Pomfret’s preoccupied mind did not prevent her from noticing what looked like a new flush of beauty in the little thing as she tied on her hat before the looking-glass.
@@ -1464,7 +1487,8 @@ But already something bitter had begun to mingle itself with the fountain of swe
 
 He took her hand, and looked at her half-sadly, half with a constrained smile. Hetty’s eyes seemed to beseech him not to go away yet; but he patted her cheek and said “Good-bye” again. She was obliged to turn away from him and go on.
 
-As for Arthur, he rushed back through the wood, as if he wanted to put a wide space between himself and Hetty. He would not go to the Hermitage again; he remembered how he had debated with himself there before dinner, and it had all come to nothing—worse than nothing. He walked right on into the Chase, glad to get out of the Grove, which surely was haunted by his evil genius. Those beeches and smooth limes—there was something enervating in the very sight of them; but the strong knotted old oaks had no bending languor in them—the sight of them would give a man some energy. Arthur lost himself among the narrow openings in the fern, winding about without seeking any issue, till the twilight deepened almost to night under the great boughs, and the hare looked black as it darted across his path.
+As for Arthur, he rushed back through the wood, as if he wanted to put a wide space between himself and Hetty. He would not go to the
+Hermitage again; he remembered how he had debated with himself there before dinner, and it had all come to nothing—worse than nothing. He walked right on into the Chase, glad to get out of the Grove, which surely was haunted by his evil genius. Those beeches and smooth limes—there was something enervating in the very sight of them; but the strong knotted old oaks had no bending languor in them—the sight of them would give a man some energy. Arthur lost himself among the narrow openings in the fern, winding about without seeking any issue, till the twilight deepened almost to night under the great boughs, and the hare looked black as it darted across his path.
 
 He was feeling much more strongly than he had done in the morning: it was as if his horse had wheeled round from a leap and dared to dispute his mastery. He was dissatisfied with himself, irritated, mortified. He no sooner fixed his mind on the probable consequences of giving way to the emotions which had stolen over him to-day—of continuing to notice Hetty, of allowing himself any opportunity for such slight caresses as he had been betrayed into already—than he refused to believe such a future possible for himself. To flirt with Hetty was a very different affair from flirting with a pretty girl of his own station: that was understood to be an amusement on both sides, or, if it became serious, there was no obstacle to marriage. But this little thing would be spoken ill of directly, if she happened to be seen walking with him; and then those excellent people, the Poysers, to whom a good name was as precious as if they had the best blood in the land in their veins—he should hate himself if he made a scandal of that sort, on the estate that was to be his own some day, and among tenants by whom he liked, above all, to be respected. He could no more believe that he should so fall in his own esteem than that he should break both his legs and go on crutches all the rest of his life. He couldn’t imagine himself in that position; it was too odious, too unlike him.
 
@@ -1477,7 +1501,8 @@ There was but one resource. He would go and tell Irwine—tell him everything. T
 
 Arthur had no sooner come to this determination than he began to think which of the paths would lead him home, and made as short a walk thither as he could. He felt sure he should sleep now: he had had enough to tire him, and there was no more need for him to think.
 
-Chapter XIV The Return Home
+Chapter XIV
+The Return Home
 
 While that parting in the wood was happening, there was a parting in the cottage too, and Lisbeth had stood with Adam at the door, straining her aged eyes to get the last glimpse of Seth and Dinah, as they mounted the opposite slope.
 
@@ -1594,7 +1619,8 @@ Mrs. Poyser, on her way, peeped into the room where her two boys lay; just to se
 
 “Come, Hetty, get to bed,” said Mr. Poyser, in a soothing tone, as he himself turned to go upstairs. “You didna mean to be late, I’ll be bound, but your aunt’s been worrited to-day. Good-night, my wench, good-night.”
 
-Chapter XV The Two Bed-Chambers
+Chapter XV
+The Two Bed-Chambers
 
 Hetty and Dinah both slept in the second story, in rooms adjoining each other, meagrely furnished rooms, with no blinds to shut out the light, which was now beginning to gather new strength from the rising of the moon—more than enough strength to enable Hetty to move about and undress with perfect comfort. She could see quite well the pegs in the old painted linen-press on which she hung her hat and gown; she could see the head of every pin on her red cloth pin-cushion; she could see a reflection of herself in the old-fashioned looking-glass, quite as distinct as was needful, considering that she had only to brush her hair and put on her night-cap. A queer old looking-glass! Hetty got into an ill temper with it almost every time she dressed. It had been considered a handsome glass in its day, and had probably been bought into the Poyser family a quarter of a century before, at a sale of genteel household furniture. Even now an auctioneer could say something for it: it had a great deal of tarnished gilding about it; it had a firm mahogany base, well supplied with drawers, which opened with a decided jerk and sent the contents leaping out from the farthest corners, without giving you the trouble of reaching them; above all, it had a brass candle-socket on each side, which would give it an aristocratic air to the very last. But Hetty objected to it because it had numerous dim blotches sprinkled over the mirror, which no rubbing would remove, and because, instead of swinging backwards and forwards, it was fixed in an upright position, so that she could only get one good view of her head and neck, and that was to be had only by sitting down on a low chair before her dressing-table. And the dressing-table was no dressing-table at all, but a small old chest of drawers, the most awkward thing in the world to sit down before, for the big brass handles quite hurt her knees, and she couldn’t get near the glass at all comfortably. But devout worshippers never allow inconveniences to prevent them from performing their religious rites, and Hetty this evening was more bent on her peculiar form of worship than usual.
 
@@ -1635,7 +1661,8 @@ Hetty stood sufficiently in awe of her aunt to be anxious to conceal from her so
 She dared not stay to take out her ear-rings, but she threw off her scarf, and let it fall on the floor, before the light tap came again.
 We shall know how it was that the light tap came, if we leave Hetty for a short time and return to Dinah, at the moment when she had delivered Totty to her mother’s arms, and was come upstairs to her bedroom, adjoining Hetty’s.
 
-Dinah delighted in her bedroom window. Being on the second story of that tall house, it gave her a wide view over the fields. The thickness of the wall formed a broad step about a yard below the window, where she could place her chair. And now the first thing she did on entering her room was to seat herself in this chair and look out on the peaceful fields beyond which the large moon was rising, just above the hedgerow elms. She liked the pasture best where the milch cows were lying, and next to that the meadow where the grass was half-mown, and lay in silvered sweeping lines. Her heart was very full, for there was to be only one more night on which she would look out on those fields for a long time to come; but she thought little of leaving the mere scene, for, to her, bleak Snowfield had just as many charms. She thought of all the dear people whom she had learned to care for among these peaceful fields, and who would now have a place in her loving remembrance for ever. She thought of the struggles and the weariness that might lie before them in the rest of their life’s journey, when she would be away from them, and know nothing of what was befalling them; and the pressure of this thought soon became too strong for her to enjoy the unresponding stillness of the moonlit fields. She closed her eyes, that she might feel more intensely the presence of a Love and Sympathy deeper and more tender than was breathed from the earth and sky. That was often Dinah’s mode of praying in solitude. Simply to close her eyes and to feel herself enclosed by the Divine Presence; then gradually her fears, her yearning anxieties for others, melted away like ice-crystals in a warm ocean. She had sat in this way perfectly still, with her hands crossed on her lap and the pale light resting on her calm face, for at least ten minutes when she was startled by a loud sound, apparently of something falling in Hetty’s room. But like all sounds that fall on our ears in a state of abstraction, it had no distinct character, but was simply loud and startling, so that she felt uncertain whether she had interpreted it rightly. She rose and listened, but all was quiet afterwards, and she reflected that Hetty might merely have knocked something down in getting into bed. She began slowly to undress; but now, owing to the suggestions of this sound, her thoughts became concentrated on Hetty—that sweet young thing, with life and all its trials before her—the solemn daily duties of the wife and mother—and her mind so unprepared for them all, bent merely on little foolish, selfish pleasures, like a child hugging its toys in the beginning of a long toilsome journey in which it will have to bear hunger and cold and unsheltered darkness. Dinah felt a double care for Hetty, because she shared Seth’s anxious interest in his brother’s lot, and she had not come to the conclusion that Hetty did not love Adam well enough to marry him. She saw too clearly the absence of any warm, self-devoting love in Hetty’s nature to regard the coldness of her behaviour towards Adam as any indication that he was not the man she would like to have for a husband. And this blank in Hetty’s nature, instead of exciting Dinah’s dislike, only touched her with a deeper pity: the lovely face and form affected her as beauty always affects a pure and tender mind, free from selfish jealousies. It was an excellent divine gift, that gave a deeper pathos to the need, the sin, the sorrow with which it was mingled, as the canker in a lily-white bud is more grievous to behold than in a common pot-herb.
+Dinah delighted in her bedroom window. Being on the second story of that tall house, it gave her a wide view over the fields. The thickness of the wall formed a broad step about a yard below the window, where she could place her chair. And now the first thing she did on entering her room was to seat herself in this chair and look out on the peaceful fields beyond which the large moon was rising, just above the hedgerow elms. She liked the pasture best where the milch cows were lying, and next to that the meadow where the grass was half-mown, and lay in silvered sweeping lines. Her heart was very full, for there was to be only one more night on which she would look out on those fields for a long time to come; but she thought little of leaving the mere scene, for, to her, bleak Snowfield had just as many charms. She thought of all the dear people whom she had learned to care for among these peaceful fields, and who would now have a place in her loving remembrance for ever. She thought of the struggles and the weariness that might lie before them in the rest of their life’s journey, when she would be away from them, and know nothing of what was befalling them; and the pressure of this thought soon became too strong for her to enjoy the unresponding stillness of the moonlit fields. She closed her eyes, that she might feel more intensely the presence of a Love and Sympathy deeper and more tender than was breathed from the earth and sky. That was often Dinah’s mode of praying in solitude. Simply to close her eyes and to feel herself enclosed by the Divine Presence; then gradually her fears, her yearning anxieties for others, melted away like ice-crystals in a warm ocean. She had sat in this way perfectly still, with her hands crossed on her lap and the pale light resting on her calm face, for at least ten minutes when she was startled by a loud sound, apparently of something falling in Hetty’s room. But like all sounds that fall on our ears in a state of abstraction, it had no distinct character, but was simply loud and startling, so that she felt uncertain whether she had interpreted it rightly. She rose and listened, but all was quiet afterwards, and she reflected that Hetty might merely have knocked something down in getting into bed. She began slowly to undress; but now, owing to the suggestions of this sound, her thoughts became concentrated on
+Hetty—that sweet young thing, with life and all its trials before her—the solemn daily duties of the wife and mother—and her mind so unprepared for them all, bent merely on little foolish, selfish pleasures, like a child hugging its toys in the beginning of a long toilsome journey in which it will have to bear hunger and cold and unsheltered darkness. Dinah felt a double care for Hetty, because she shared Seth’s anxious interest in his brother’s lot, and she had not come to the conclusion that Hetty did not love Adam well enough to marry him. She saw too clearly the absence of any warm, self-devoting love in Hetty’s nature to regard the coldness of her behaviour towards Adam as any indication that he was not the man she would like to have for a husband. And this blank in Hetty’s nature, instead of exciting Dinah’s dislike, only touched her with a deeper pity: the lovely face and form affected her as beauty always affects a pure and tender mind, free from selfish jealousies. It was an excellent divine gift, that gave a deeper pathos to the need, the sin, the sorrow with which it was mingled, as the canker in a lily-white bud is more grievous to behold than in a common pot-herb.
 
 By the time Dinah had undressed and put on her night-gown, this feeling about Hetty had gathered a painful intensity; her imagination had created a thorny thicket of sin and sorrow, in which she saw the poor thing struggling torn and bleeding, looking with tears for rescue and finding none. It was in this way that Dinah’s imagination and sympathy acted and reacted habitually, each heightening the other. She felt a deep longing to go now and pour into Hetty’s ear all the words of tender warning and appeal that rushed into her mind. But perhaps Hetty was already asleep. Dinah put her ear to the partition and heard still some slight noises, which convinced her that Hetty was not yet in bed.
 Still she hesitated; she was not quite certain of a divine direction; the voice that told her to go to Hetty seemed no stronger than the other voice which said that Hetty was weary, and that going to her now in an unseasonable moment would only tend to close her heart more obstinately. Dinah was not satisfied without a more unmistakable guidance than those inward voices. There was light enough for her, if she opened her Bible, to discern the text sufficiently to know what it would say to her. She knew the physiognomy of every page, and could tell on what book she opened, sometimes on what chapter, without seeing title or number. It was a small thick Bible, worn quite round at the edges. Dinah laid it sideways on the window ledge, where the light was strongest, and then opened it with her forefinger. The first words she looked at were those at the top of the left-hand page: “And they all wept sore, and fell on Paul’s neck and kissed him.” That was enough for Dinah; she had opened on that memorable parting at Ephesus, when Paul had felt bound to open his heart in a last exhortation and warning. She hesitated no longer, but, opening her own door gently, went and tapped on Hetty’s. We know she had to tap twice, because Hetty had to put out her candles and throw off her black lace scarf; but after the second tap the door was opened immediately. Dinah said, “Will you let me come in, Hetty?” and Hetty, without speaking, for she was confused and vexed, opened the door wider and let her in.
@@ -1667,7 +1694,8 @@ She went out of the room almost as quietly and quickly as if she had been a ghos
 
 As for Hetty, she was soon in the wood again—her waking dreams being merged in a sleeping life scarcely more fragmentary and confused.
 
-Chapter XVI Links
+Chapter XVI
+Links
 
 Arthur Donnithorne, you remember, is under an engagement with himself to go and see Mr. Irwine this Friday morning, and he is awake and dressing so early that he determines to go before breakfast, instead of after. The rector, he knows, breakfasts alone at half-past nine, the ladies of the family having a different breakfast-hour; Arthur will have an early ride over the hill and breakfast with him. One can say everything best over a meal.
 
@@ -1679,7 +1707,8 @@ However, Arthur Donnithorne, as he winds among the pleasant lanes on horseback i
 
 Arthur had passed the village of Hayslope and was approaching the Broxton side of the hill, when, at a turning in the road, he saw a figure about a hundred yards before him which it was impossible to mistake for any one else than Adam Bede, even if there had been no grey, tailless shepherd-dog at his heels. He was striding along at his usual rapid pace, and Arthur pushed on his horse to overtake him, for he retained too much of his boyish feeling for Adam to miss an opportunity of chatting with him. I will not say that his love for that good fellow did not owe some of its force to the love of patronage: our friend Arthur liked to do everything that was handsome, and to have his handsome deeds recognized.
 
-Adam looked round as he heard the quickening clatter of the horse’s heels, and waited for the horseman, lifting his paper cap from his head with a bright smile of recognition. Next to his own brother Seth, Adam would have done more for Arthur Donnithorne than for any other young man in the world. There was hardly anything he would not rather have lost than the two-feet ruler which he always carried in his pocket; it was Arthur’s present, bought with his pocket-money when he was a fair-haired lad of eleven, and when he had profited so well by Adam’s lessons in carpentering and turning as to embarrass every female in the house with gifts of superfluous thread-reels and round boxes. Adam had quite a pride in the little squire in those early days, and the feeling had only become slightly modified as the fair-haired lad had grown into the whiskered young man. Adam, I confess, was very susceptible to the influence of rank, and quite ready to give an extra amount of respect to every one who had more advantages than himself, not being a philosopher or a proletaire with democratic ideas, but simply a stout-limbed clever carpenter with a large fund of reverence in his nature, which inclined him to admit all established claims unless he saw very clear grounds for questioning them. He had no theories about setting the world to rights, but he saw there was a great deal of damage done by building with ill-seasoned timber—by ignorant men in fine clothes making plans for outhouses and workshops and the like without knowing the bearings of things—by slovenly joiners’ work, and by hasty contracts that could never be fulfilled without ruining somebody; and he resolved, for his part, to set his face against such doings. On these points he would have maintained his opinion against the largest landed proprietor in Loamshire or Stonyshire either; but he felt that beyond these it would be better for him to defer to people who were more knowing than himself. He saw as plainly as possible how ill the woods on the estate were managed, and the shameful state of the farm-buildings; and if old Squire Donnithorne had asked him the effect of this mismanagement, he would have spoken his opinion without flinching, but the impulse to a respectful demeanour towards a “gentleman” would have been strong within him all the while. The word “gentleman” had a spell for Adam, and, as he often said, he “couldn’t abide a fellow who thought he made himself fine by being coxy to’s betters.” I must remind you again that Adam had the blood of the peasant in his veins, and that since he was in his prime half a century ago, you must expect some of his characteristics to be obsolete.
+Adam looked round as he heard the quickening clatter of the horse’s heels, and waited for the horseman, lifting his paper cap from his head with a bright smile of recognition. Next to his own brother Seth, Adam would have done more for Arthur Donnithorne than for any other young man in the world. There was hardly anything he would not rather have lost than the two-feet ruler which he always carried in his pocket; it was Arthur’s present, bought with his pocket-money when he was a fair-haired lad of eleven, and when he had profited so well by Adam’s lessons in carpentering and turning as to embarrass every female in the house with gifts of superfluous thread-reels and round boxes. Adam had quite a pride in the little squire in those early days, and the feeling had only become slightly modified as the fair-haired lad had grown into the whiskered young man. Adam, I confess, was very susceptible to the influence of rank, and quite ready to give an extra amount of respect to every one who had more advantages than himself, not being a philosopher or a proletaire with democratic ideas, but simply a stout-limbed clever carpenter with a large fund of reverence in his nature, which inclined him to admit all established claims unless he saw very clear grounds for questioning them. He had no theories about setting the world to rights, but he saw there was a great deal of damage done by building with ill-seasoned timber—by ignorant men in fine clothes making plans for outhouses and workshops and the like without knowing the bearings of things—by slovenly joiners’ work, and by hasty contracts that could never be fulfilled without ruining somebody; and he resolved, for his part, to set his face against such doings. On these points he would have maintained his opinion against the largest landed proprietor in Loamshire or Stonyshire either; but he felt that beyond these it would be better for him to defer to people who were more knowing than himself. He saw as plainly as possible how ill the woods on the estate were managed, and the shameful state of the farm-buildings; and if old Squire Donnithorne had asked him the effect of this mismanagement, he would have spoken his opinion without flinching, but the impulse to a respectful demeanour towards a
+“gentleman” would have been strong within him all the while. The word “gentleman” had a spell for Adam, and, as he often said, he “couldn’t abide a fellow who thought he made himself fine by being coxy to’s betters.” I must remind you again that Adam had the blood of the peasant in his veins, and that since he was in his prime half a century ago, you must expect some of his characteristics to be obsolete.
 
 Towards the young squire this instinctive reverence of Adam’s was assisted by boyish memories and personal regard so you may imagine that he thought far more of Arthur’s good qualities, and attached far more value to very slight actions of his, than if they had been the qualities and actions of a common workman like himself. He felt sure it would be a fine day for everybody about Hayslope when the young squire came into the estate—such a generous open-hearted disposition as he had, and an “uncommon” notion about improvements and repairs, considering he was only just coming of age. Thus there was both respect and affection in the smile with which he raised his paper cap as Arthur Donnithorne rode up.
 
@@ -1777,7 +1806,8 @@ Brought suddenly and involuntarily to the brink of confession, Arthur shrank bac
 Was there a motive at work under this strange reluctance of Arthur’s which had a sort of backstairs influence, not admitted to himself? Our mental business is carried on much in the same way as the business of the State: a great deal of hard work is done by agents who are not acknowledged. In a piece of machinery, too, I believe there is often a small unnoticeable wheel which has a great deal to do with the motion of the large obvious ones. Possibly there was some such unrecognized agent secretly busy in Arthur’s mind at this moment—possibly it was the fear lest he might hereafter find the fact of having made a confession to the rector a serious annoyance, in case he should _not_ be able quite to carry out his good resolutions? I dare not assert that it was not so. The human soul is a very complex thing.
 
 The idea of Hetty had just crossed Mr. Irwine’s mind as he looked inquiringly at Arthur, but his disclaiming indifferent answer confirmed the thought which had quickly followed—that there could be nothing serious in that direction. There was no probability that Arthur ever saw her except at church, and at her own home under the eye of Mrs.
-Poyser; and the hint he had given Arthur about her the other day had no more serious meaning than to prevent him from noticing her so as to rouse the little chit’s vanity, and in this way perturb the rustic drama of her life. Arthur would soon join his regiment, and be far away: no, there could be no danger in that quarter, even if Arthur’s character had not been a strong security against it. His honest, patronizing pride in the good-will and respect of everybody about him was a safeguard even against foolish romance, still more against a lower kind of folly. If there had been anything special on Arthur’s mind in the previous conversation, it was clear he was not inclined to enter into details, and Mr. Irwine was too delicate to imply even a friendly curiosity. He perceived a change of subject would be welcome, and said, “By the way, Arthur, at your colonel’s birthday fête there were some transparencies that made a great effect in honour of Britannia, and Pitt, and the Loamshire Militia, and, above all, the ‘generous youth,’ the hero of the day. Don’t you think you should get up something of the same sort to astonish our weak minds?”
+Poyser; and the hint he had given Arthur about her the other day had no more serious meaning than to prevent him from noticing her so as to rouse the little chit’s vanity, and in this way perturb the rustic drama of her life. Arthur would soon join his regiment, and be far away: no, there could be no danger in that quarter, even if Arthur’s character had not been a strong security against it. His honest, patronizing pride in the good-will and respect of everybody about him was a safeguard even against foolish romance, still more against a lower kind of folly. If there had been anything special on Arthur’s mind in the previous conversation, it was clear he was not inclined to enter into details, and Mr. Irwine was too delicate to imply even a friendly curiosity. He perceived a change of subject would be welcome, and said, “By the way, Arthur, at your colonel’s birthday fête there were some transparencies that made a great effect in honour of
+Britannia, and Pitt, and the Loamshire Militia, and, above all, the ‘generous youth,’ the hero of the day. Don’t you think you should get up something of the same sort to astonish our weak minds?”
 
 The opportunity was gone. While Arthur was hesitating, the rope to which he might have clung had drifted away—he must trust now to his own swimming.
 
@@ -1785,7 +1815,8 @@ In ten minutes from that time, Mr. Irwine was called for on business, and Arthur
 
 Book Second
 
-Chapter XVII In Which the Story Pauses a Little
+Chapter XVII
+In Which the Story Pauses a Little
 
 “This Rector of Broxton is little better than a pagan!” I hear one of my readers exclaim. “How much more edifying it would have been if you had made him give Arthur some truly spiritual advice! You might have put into his mouth the most beautiful things—quite as good as reading a sermon.”
 
@@ -1805,7 +1836,8 @@ But bless us, things may be lovable that are not altogether handsome, I hope? I 
 
 All honour and reverence to the divine beauty of form! Let us cultivate it to the utmost in men, women, and children—in our gardens and in our houses. But let us love that other beauty too, which lies in no secret of proportion, but in the secret of deep human sympathy. Paint us an angel, if you can, with a floating violet robe, and a face paled by the celestial light; paint us yet oftener a Madonna, turning her mild face upward and opening her arms to welcome the divine glory; but do not impose on us any aesthetic rules which shall banish from the region of Art those old women scraping carrots with their work-worn hands, those heavy clowns taking holiday in a dingy pot-house, those rounded backs and stupid weather-beaten faces that have bent over the spade and done the rough work of the world—those homes with their tin pans, their brown pitchers, their rough curs, and their clusters of onions. In this world there are so many of these common coarse people, who have no picturesque sentimental wretchedness! It is so needful we should remember their existence, else we may happen to leave them quite out of our religion and philosophy and frame lofty theories which only fit a world of extremes. Therefore, let Art always remind us of them; therefore let us always have men ready to give the loving pains of a life to the faithful representing of commonplace things—men who see beauty in these commonplace things, and delight in showing how kindly the light of heaven falls on them. There are few prophets in the world; few sublimely beautiful women; few heroes. I can’t afford to give all my love and reverence to such rarities: I want a great deal of those feelings for my every-day fellow-men, especially for the few in the foreground of the great multitude, whose faces I know, whose hands I touch, for whom I have to make way with kindly courtesy. Neither are picturesque lazzaroni or romantic criminals half so frequent as your common labourer, who gets his own bread and eats it vulgarly but creditably with his own pocket-knife. It is more needful that I should have a fibre of sympathy connecting me with that vulgar citizen who weighs out my sugar in a vilely assorted cravat and waistcoat, than with the handsomest rascal in red scarf and green feathers—more needful that my heart should swell with loving admiration at some trait of gentle goodness in the faulty people who sit at the same hearth with me, or in the clergyman of my own parish, who is perhaps rather too corpulent and in other respects is not an Oberlin or a Tillotson, than at the deeds of heroes whom I shall never know except by hearsay, or at the sublimest abstract of all clerical graces that was ever conceived by an able novelist.
 
-And so I come back to Mr. Irwine, with whom I desire you to be in perfect charity, far as he may be from satisfying your demands on the clerical character. Perhaps you think he was not—as he ought to have been—a living demonstration of the benefits attached to a national church? But I am not sure of that; at least I know that the people in Broxton and Hayslope would have been very sorry to part with their clergyman, and that most faces brightened at his approach; and until it can be proved that hatred is a better thing for the soul than love, I must believe that Mr. Irwine’s influence in his parish was a more wholesome one than that of the zealous Mr. Ryde, who came there twenty years afterwards, when Mr. Irwine had been gathered to his fathers. It is true, Mr. Ryde insisted strongly on the doctrines of the Reformation, visited his flock a great deal in their own homes, and was severe in rebuking the aberrations of the flesh—put a stop, indeed, to the Christmas rounds of the church singers, as promoting drunkenness and too light a handling of sacred things. But I gathered from Adam Bede, to whom I talked of these matters in his old age, that few clergymen could be less successful in winning the hearts of their parishioners than Mr. Ryde. They learned a great many notions about doctrine from him, so that almost every church-goer under fifty began to distinguish as well between the genuine gospel and what did not come precisely up to that standard, as if he had been born and bred a Dissenter; and for some time after his arrival there seemed to be quite a religious movement in that quiet rural district. “But,” said Adam, “I’ve seen pretty clear, ever since I was a young un, as religion’s something else besides notions. It isn’t notions sets people doing the right thing—it’s feelings. It’s the same with the notions in religion as it is with math’matics—a man may be able to work problems straight off in’s head as he sits by the fire and smokes his pipe, but if he has to make a machine or a building, he must have a will and a resolution and love something else better than his own ease. Somehow, the congregation began to fall off, and people began to speak light o’ Mr.
+And so I come back to Mr. Irwine, with whom I desire you to be in perfect charity, far as he may be from satisfying your demands on the clerical character. Perhaps you think he was not—as he ought to have been—a living demonstration of the benefits attached to a national church? But I am not sure of that; at least I know that the people in Broxton and Hayslope would have been very sorry to part with their clergyman, and that most faces brightened at his approach; and until it can be proved that hatred is a better thing for the soul than love, I must believe that Mr. Irwine’s influence in his parish was a more wholesome one than that of the zealous Mr. Ryde, who came there twenty years afterwards, when Mr. Irwine had been gathered to his fathers. It is true, Mr. Ryde insisted strongly on the doctrines of the
+Reformation, visited his flock a great deal in their own homes, and was severe in rebuking the aberrations of the flesh—put a stop, indeed, to the Christmas rounds of the church singers, as promoting drunkenness and too light a handling of sacred things. But I gathered from Adam Bede, to whom I talked of these matters in his old age, that few clergymen could be less successful in winning the hearts of their parishioners than Mr. Ryde. They learned a great many notions about doctrine from him, so that almost every church-goer under fifty began to distinguish as well between the genuine gospel and what did not come precisely up to that standard, as if he had been born and bred a Dissenter; and for some time after his arrival there seemed to be quite a religious movement in that quiet rural district. “But,” said Adam, “I’ve seen pretty clear, ever since I was a young un, as religion’s something else besides notions. It isn’t notions sets people doing the right thing—it’s feelings. It’s the same with the notions in religion as it is with math’matics—a man may be able to work problems straight off in’s head as he sits by the fire and smokes his pipe, but if he has to make a machine or a building, he must have a will and a resolution and love something else better than his own ease. Somehow, the congregation began to fall off, and people began to speak light o’ Mr.
 Ryde. I believe he meant right at bottom; but, you see, he was sourish-tempered, and was for beating down prices with the people as worked for him; and his preaching wouldn’t go down well with that sauce. And he wanted to be like my lord judge i’ the parish, punishing folks for doing wrong; and he scolded ’em from the pulpit as if he’d been a Ranter, and yet he couldn’t abide the Dissenters, and was a deal more set against ’em than Mr. Irwine was. And then he didn’t keep within his income, for he seemed to think at first go-off that six hundred a-year was to make him as big a man as Mr. Donnithorne. That’s a sore mischief I’ve often seen with the poor curates jumping into a bit of a living all of a sudden. Mr. Ryde was a deal thought on at a distance, I believe, and he wrote books, but as for math’matics and the natur o’ things, he was as ignorant as a woman. He was very knowing about doctrines, and used to call ’em the bulwarks of the Reformation; but I’ve always mistrusted that sort o’ learning as leaves folks foolish and unreasonable about business. Now Mester Irwine was as different as could be: as quick!—he understood what you meant in a minute, and he knew all about building, and could see when you’d made a good job. And he behaved as much like a gentleman to the farmers, and th’ old women, and the labourers, as he did to the gentry. You never saw _him_ interfering and scolding, and trying to play th’ emperor. Ah, he was a fine man as ever you set eyes on; and so kind to’s mother and sisters. That poor sickly Miss Anne—he seemed to think more of her than of anybody else in the world. There wasn’t a soul in the parish had a word to say against him; and his servants stayed with him till they were so old and pottering, he had to hire other folks to do their work.”
 
 “Well,” I said, “that was an excellent way of preaching in the weekdays; but I daresay, if your old friend Mr. Irwine were to come to life again, and get into the pulpit next Sunday, you would be rather ashamed that he didn’t preach better after all your praise of him.”
@@ -1822,7 +1854,8 @@ Adam, you perceive, was a warm admirer, perhaps a partial judge, of Mr.
 Irwine, as, happily, some of us still are of the people we have known familiarly. Doubtless it will be despised as a weakness by that lofty order of minds who pant after the ideal, and are oppressed by a general sense that their emotions are of too exquisite a character to find fit objects among their everyday fellowmen. I have often been favoured with the confidence of these select natures, and find them to concur in the experience that great men are overestimated and small men are insupportable; that if you would love a woman without ever looking back on your love as a folly, she must die while you are courting her; and if you would maintain the slightest belief in human heroism, you must never make a pilgrimage to see the hero. I confess I have often meanly shrunk from confessing to these accomplished and acute gentlemen what my own experience has been. I am afraid I have often smiled with hypocritical assent, and gratified them with an epigram on the fleeting nature of our illusions, which any one moderately acquainted with French literature can command at a moment’s notice. Human converse, I think some wise man has remarked, is not rigidly sincere. But I herewith discharge my conscience, and declare that I have had quite enthusiastic movements of admiration towards old gentlemen who spoke the worst English, who were occasionally fretful in their temper, and who had never moved in a higher sphere of influence than that of parish overseer; and that the way in which I have come to the conclusion that human nature is lovable—the way I have learnt something of its deep pathos, its sublime mysteries—has been by living a great deal among people more or less commonplace and vulgar, of whom you would perhaps hear nothing very surprising if you were to inquire about them in the neighbourhoods where they dwelt. Ten to one most of the small shopkeepers in their vicinity saw nothing at all in them. For I have observed this remarkable coincidence, that the select natures who pant after the ideal, and find nothing in pantaloons or petticoats great enough to command their reverence and love, are curiously in unison with the narrowest and pettiest. For example, I have often heard Mr.
 Gedge, the landlord of the Royal Oak, who used to turn a bloodshot eye on his neighbours in the village of Shepperton, sum up his opinion of the people in his own parish—and they were all the people he knew—in these emphatic words: “Aye, sir, I’ve said it often, and I’ll say it again, they’re a poor lot i’ this parish—a poor lot, sir, big and little.” I think he had a dim idea that if he could migrate to a distant parish, he might find neighbours worthy of him; and indeed he did subsequently transfer himself to the Saracen’s Head, which was doing a thriving business in the back street of a neighbouring market-town. But, oddly enough, he has found the people up that back street of precisely the same stamp as the inhabitants of Shepperton—“a poor lot, sir, big and little, and them as comes for a go o’ gin are no better than them as comes for a pint o’ twopenny—a poor lot.”
 
-Chapter XVIII Church
+Chapter XVIII
+Church
 
 “Hetty, Hetty, don’t you know church begins at two, and it’s gone half after one a’ready? Have you got nothing better to think on this good Sunday as poor old Thias Bede’s to be put into the ground, and him drownded i’ th’ dead o’ the night, as it’s enough to make one’s back run cold, but you must be ’dizening yourself as if there was a wedding i’stid of a funeral?”
 
@@ -2018,7 +2051,8 @@ So Adam and Seth, with their mother between them, wound their way down to the va
 
 And the other family party, with Mr. Craig for company, went back to the pleasant bright house-place at the Hall Farm—all with quiet minds, except Hetty, who knew now where Arthur was gone, but was only the more puzzled and uneasy. For it appeared that his absence was quite voluntary; he need not have gone—he would not have gone if he had wanted to see her. She had a sickening sense that no lot could ever be pleasant to her again if her Thursday night’s vision was not to be fulfilled; and in this moment of chill, bare, wintry disappointment and doubt, she looked towards the possibility of being with Arthur again, of meeting his loving glance, and hearing his soft words with that eager yearning which one may call the “growing pain” of passion.
 
-Chapter XIX Adam on a Working Day
+Chapter XIX
+Adam on a Working Day
 
 Notwithstanding Mr. Craig’s prophecy, the dark-blue cloud dispersed itself without having produced the threatened consequences. “The weather”—as he observed the next morning—“the weather, you see, ’s a ticklish thing, an’ a fool ’ull hit on’t sometimes when a wise man misses; that’s why the almanecks get so much credit. It’s one o’ them chancy things as fools thrive on.”
 
@@ -2039,7 +2073,8 @@ As he made up his mind to this, he was coming very near to the end of his walk, 
 
 Adam, you perceive, was by no means a marvellous man, nor, properly speaking, a genius, yet I will not pretend that his was an ordinary character among workmen; and it would not be at all a safe conclusion that the next best man you may happen to see with a basket of tools over his shoulder and a paper cap on his head has the strong conscience and the strong sense, the blended susceptibility and self-command, of our friend Adam. He was not an average man. Yet such men as he are reared here and there in every generation of our peasant artisans—with an inheritance of affections nurtured by a simple family life of common need and common industry, and an inheritance of faculties trained in skilful courageous labour: they make their way upwards, rarely as geniuses, most commonly as painstaking honest men, with the skill and conscience to do well the tasks that lie before them. Their lives have no discernible echo beyond the neighbourhood where they dwelt, but you are almost sure to find there some good piece of road, some building, some application of mineral produce, some improvement in farming practice, some reform of parish abuses, with which their names are associated by one or two generations after them. Their employers were the richer for them, the work of their hands has worn well, and the work of their brains has guided well the hands of other men. They went about in their youth in flannel or paper caps, in coats black with coal-dust or streaked with lime and red paint; in old age their white hairs are seen in a place of honour at church and at market, and they tell their well-dressed sons and daughters, seated round the bright hearth on winter evenings, how pleased they were when they first earned their twopence a-day. Others there are who die poor and never put off the workman’s coat on weekdays. They have not had the art of getting rich, but they are men of trust, and when they die before the work is all out of them, it is as if some main screw had got loose in a machine; the master who employed them says, “Where shall I find their like?”
 
-Chapter XX Adam Visits the Hall Farm
+Chapter XX
+Adam Visits the Hall Farm
 
 Adam came back from his work in the empty waggon—that was why he had changed his clothes—and was ready to set out to the Hall Farm when it still wanted a quarter to seven.
 
@@ -2241,7 +2276,8 @@ Mr. Poyser entered with interest into a project which seemed a step towards Adam
 
 “Oh, Mester Massey sits up late,” said Adam. “An’ the night-school’s not over yet. Some o’ the men don’t come till late—they’ve got so far to walk. And Bartle himself’s never in bed till it’s gone eleven.”
 
-“I wouldna have him to live wi’ me, then,” said Mrs. Poyser, “a-dropping candle-grease about, as you’re like to tumble down o’ the floor the first thing i’ the morning.”
+“I wouldna have him to live wi’ me, then,” said Mrs. Poyser,
+“a-dropping candle-grease about, as you’re like to tumble down o’ the floor the first thing i’ the morning.”
 
 “Aye, eleven o’clock’s late—it’s late,” said old Martin. “I ne’er sot up so i’ _my_ life, not to say as it warna a marr’in’, or a christenin’, or a wake, or th’ harvest supper. Eleven o’clock’s late.”
 
@@ -2254,7 +2290,8 @@ Hetty could only smile and not shake hands, for hers were dyed and damp with cur
 
 Hetty was moving across the kitchen with the currants, so her uncle did not see the little toss of the head with which she answered him. To ride in a spring-cart seemed a very miserable lot indeed to her now.
 
-Chapter XXI The Night-School and the Schoolmaster
+Chapter XXI
+The Night-School and the Schoolmaster
 
 Bartle Massey’s was one of a few scattered houses on the edge of a common, which was divided by the road to Treddleston. Adam reached it in a quarter of an hour after leaving the Hall Farm; and when he had his hand on the door-latch, he could see, through the curtainless window, that there were eight or nine heads bending over the desks, lighted by thin dips.
 
@@ -2280,7 +2317,8 @@ But the long and the short of it is—I’ll have nobody in my night-school that
 
 With this final sentence, Bartle Massey gave a sharper rap than ever with his knobbed stick, and the discomfited lads got up to go with a sulky look. The other pupils had happily only their writing-books to show, in various stages of progress from pot-hooks to round text; and mere pen-strokes, however perverse, were less exasperating to Bartle than false arithmetic. He was a little more severe than usual on Jacob Storey’s Z’s, of which poor Jacob had written a pageful, all with their tops turned the wrong way, with a puzzled sense that they were not right “somehow.” But he observed in apology, that it was a letter you never wanted hardly, and he thought it had only been there “to finish off th’ alphabet, like, though ampusand (&) would ha’ done as well, for what he could see.”
 
-At last the pupils had all taken their hats and said their “Good-nights,” and Adam, knowing his old master’s habits, rose and said, “Shall I put the candles out, Mr. Massey?”
+At last the pupils had all taken their hats and said their
+“Good-nights,” and Adam, knowing his old master’s habits, rose and said, “Shall I put the candles out, Mr. Massey?”
 
 “Yes, my boy, yes, all but this, which I’ll carry into the house; and just lock the outer door, now you’re near it,” said Bartle, getting his stick in the fitting angle to help him in descending from his stool. He was no sooner on the ground than it became obvious why the stick was necessary—the left leg was much shorter than the right. But the school-master was so active with his lameness that it was hardly thought of as a misfortune; and if you had seen him make his way along the schoolroom floor, and up the step into his kitchen, you would perhaps have understood why the naughty boys sometimes felt that his pace might be indefinitely quickened and that he and his stick might overtake them even in their swiftest run.
 
@@ -2367,7 +2405,8 @@ He was the only object moving on the wide common. The two grey donkeys, just vis
 
 Book Third
 
-Chapter XXII Going to the Birthday Feast
+Chapter XXII
+Going to the Birthday Feast
 
 The thirtieth of July was come, and it was one of those half-dozen warm days which sometimes occur in the middle of a rainy English summer. No rain had fallen for the last three or four days, and the weather was perfect for that time of the year: there was less dust than usual on the dark-green hedge-rows and on the wild camomile that starred the roadside, yet the grass was dry enough for the little children to roll on it, and there was no cloud but a long dash of light, downy ripple, high, high up in the far-off blue sky. Perfect weather for an outdoor July merry-making, yet surely not the best time of year to be born in.
 Nature seems to make a hot pause just then: all the loveliest flowers are gone; the sweet time of early growth and vague hopes is past; and yet the time of harvest and ingathering is not come, and we tremble at the possible storms that may ruin the precious fruit in the moment of its ripeness. The woods are all one dark monotonous green; the waggon-loads of hay no longer creep along the lanes, scattering their sweet-smelling fragments on the blackberry branches; the pastures are often a little tanned, yet the corn has not got its last splendour of red and gold; the lambs and calves have lost all traces of their innocent frisky prettiness, and have become stupid young sheep and cows. But it is a time of leisure on the farm—that pause between hay-and corn-harvest, and so the farmers and labourers in Hayslope and Broxton thought the captain did well to come of age just then, when they could give their undivided minds to the flavour of the great cask of ale which had been brewed the autumn after “the heir” was born, and was to be tapped on his twenty-first birthday. The air had been merry with the ringing of church-bells very early this morning, and every one had made haste to get through the needful work before twelve, when it would be time to think of getting ready to go to the Chase.
@@ -2447,7 +2486,8 @@ He’s a fine fellow, and I like the opportunity of letting people know that I t
 
 “Yes, and we must be going to luncheon too,” said Arthur. “It must be two o’clock, for there is the gong beginning to sound for the tenants’ dinners.”
 
-Chapter XXIII Dinner-Time
+Chapter XXIII
+Dinner-Time
 
 When Adam heard that he was to dine upstairs with the large tenants, he felt rather uncomfortable at the idea of being exalted in this way above his mother and Seth, who were to dine in the cloisters below. But Mr. Mills, the butler, assured him that Captain Donnithorne had given particular orders about it, and would be very angry if Adam was not there.
 
@@ -2517,7 +2557,8 @@ Hetty, however, had not even noticed his presence yet, for she was giving angry 
 
 Adam was looking at Hetty, and saw the frown, and pout, and the dark eyes seeming to grow larger with pettish half-gathered tears. Quiet Mary Burge, who sat near enough to see that Hetty was cross and that Adam’s eyes were fixed on her, thought that so sensible a man as Adam must be reflecting on the small value of beauty in a woman whose temper was bad. Mary was a good girl, not given to indulge in evil feelings, but she said to herself, that, since Hetty had a bad temper, it was better Adam should know it. And it was quite true that if Hetty had been plain, she would have looked very ugly and unamiable at that moment, and no one’s moral judgment upon her would have been in the least beguiled. But really there was something quite charming in her pettishness: it looked so much more like innocent distress than ill humour; and the severe Adam felt no movement of disapprobation; he only felt a sort of amused pity, as if he had seen a kitten setting up its back, or a little bird with its feathers ruffled. He could not gather what was vexing her, but it was impossible to him to feel otherwise than that she was the prettiest thing in the world, and that if he could have his way, nothing should ever vex her any more. And presently, when Totty was gone, she caught his eye, and her face broke into one of its brightest smiles, as she nodded to him. It was a bit of flirtation—she knew Mary Burge was looking at them. But the smile was like wine to Adam.
 
-Chapter XXIV The Health-Drinking
+Chapter XXIV
+The Health-Drinking
 
 When the dinner was over, and the first draughts from the great cask of birthday ale were brought up, room was made for the broad Mr. Poyser at the side of the table, and two chairs were placed at the head. It had been settled very definitely what Mr. Poyser was to do when the young squire should appear, and for the last five minutes he had been in a state of abstraction, with his eyes fixed on the dark picture opposite, and his hands busy with the loose cash and other articles in his breeches pockets.
 
@@ -2564,7 +2605,8 @@ Irwine, laughing.
 
 He walked on, speaking to the mothers and patting the children, while Mr. Irwine satisfied himself with standing still and nodding at a distance, that no one’s attention might be disturbed from the young squire, the hero of the day. Arthur did not venture to stop near Hetty, but merely bowed to her as he passed along the opposite side. The foolish child felt her heart swelling with discontent; for what woman was ever satisfied with apparent neglect, even when she knows it to be the mask of love? Hetty thought this was going to be the most miserable day she had had for a long while, a moment of chill daylight and reality came across her dream: Arthur, who had seemed so near to her only a few hours before, was separated from her, as the hero of a great procession is separated from a small outsider in the crowd.
 
-Chapter XXV The Games
+Chapter XXV
+The Games
 
 The great dance was not to begin until eight o’clock, but for any lads and lasses who liked to dance on the shady grass before then, there was music always at hand—for was not the band of the Benefit Club capable of playing excellent jigs, reels, and hornpipes? And, besides this, there was a grand band hired from Rosseter, who, with their wonderful wind-instruments and puffed-out cheeks, were themselves a delightful show to the small boys and girls. To say nothing of Joshua Rann’s fiddle, which, by an act of generous forethought, he had provided himself with, in case any one should be of sufficiently pure taste to prefer dancing to a solo on that instrument.
 
@@ -2671,7 +2713,8 @@ Poyser. “He’s empty enough i’ the upper story, or he’d niver come jiggin
 
 “Well, well, so much the better, it amuses ’em,” said Mr. Poyser, who did not easily take an irritable view of things. “But they’re going away now, t’ have their dinner, I reckon. We’ll move about a bit, shall we, and see what Adam Bede’s doing. He’s got to look after the drinking and things: I doubt he hasna had much fun.”
 
-Chapter XXVI The Dance
+Chapter XXVI
+The Dance
 
 Arthur had chosen the entrance-hall for the ballroom: very wisely, for no other room could have been so airy, or would have had the advantage of the wide doors opening into the garden, as well as a ready entrance into the other rooms. To be sure, a stone floor was not the pleasantest to dance on, but then, most of the dancers had known what it was to enjoy a Christmas dance on kitchen quarries. It was one of those entrance-halls which make the surrounding rooms look like closets—with stucco angels, trumpets, and flower-wreaths on the lofty ceiling, and great medallions of miscellaneous heroes on the walls, alternating with statues in niches. Just the sort of place to be ornamented well with green boughs, and Mr. Craig had been proud to show his taste and his hothouse plants on the occasion. The broad steps of the stone staircase were covered with cushions to serve as seats for the children, who were to stay till half-past nine with the servant-maids to see the dancing, and as this dance was confined to the chief tenants, there was abundant room for every one. The lights were charmingly disposed in coloured-paper lamps, high up among green boughs, and the farmers’ wives and daughters, as they peeped in, believed no scene could be more splendid; they knew now quite well in what sort of rooms the king and queen lived, and their thoughts glanced with some pity towards cousins and acquaintances who had not this fine opportunity of knowing how things went on in the great world. The lamps were already lit, though the sun had not long set, and there was that calm light out of doors in which we seem to see all objects more distinctly than in the broad day.
 
@@ -2786,7 +2829,8 @@ Poyser was resolute on the point, “manners or no manners.”
 
 Book Fourth
 
-Chapter XXVII A crisis
+Chapter XXVII
+A crisis
 
 It was beyond the middle of August—nearly three weeks after the birthday feast. The reaping of the wheat had begun in our north midland county of Loamshire, but the harvest was likely still to be retarded by the heavy rains, which were causing inundations and much damage throughout the country. From this last trouble the Broxton and Hayslope farmers, on their pleasant uplands and in their brook-watered valleys, had not suffered, and as I cannot pretend that they were such exceptional farmers as to love the general good better than their own, you will infer that they were not in very low spirits about the rapid rise in the price of bread, so long as there was hope of gathering in their own corn undamaged; and occasional days of sunshine and drying winds flattered this hope.
 
@@ -2873,7 +2917,8 @@ The blow had been given now, towards which he had been straining all the force o
 But why did not Arthur rise? He was perfectly motionless, and the time seemed long to Adam. Good God! had the blow been too much for him? Adam shuddered at the thought of his own strength, as with the oncoming of this dread he knelt down by Arthur’s side and lifted his head from among the fern. There was no sign of life: the eyes and teeth were set.
 The horror that rushed over Adam completely mastered him, and forced upon him its own belief. He could feel nothing but that death was in Arthur’s face, and that he was helpless before it. He made not a single movement, but knelt like an image of despair gazing at an image of death.
 
-Chapter XXVIII A Dilemma
+Chapter XXVIII
+A Dilemma
 
 It was only a few minutes measured by the clock—though Adam always thought it had been a long while—before he perceived a gleam of consciousness in Arthur’s face and a slight shiver through his frame.
 The intense joy that flooded his soul brought back some of the old affection with it.
@@ -3010,7 +3055,8 @@ Arthur stood still without speaking, and no other word passed between them till 
 
 “Good-night, sir,” said Adam. But he heard no reply; Arthur had turned into the house.
 
-Chapter XXIX The Next Morning
+Chapter XXIX
+The Next Morning
 
 Arthur did not pass a sleepless night; he slept long and well. For sleep comes to the perplexed—if the perplexed are only weary enough.
 But at seven he rang his bell and astonished Pym by declaring he was going to get up, and must have breakfast brought to him at eight.
@@ -3072,7 +3118,8 @@ On the inside of the cover Adam read:
 
 But the question about delivering the letter to Hetty soon absorbed Adam’s thoughts. Arthur had procured some relief to himself by throwing the decision on Adam with a warning; and Adam, who was not given to hesitation, hesitated here. He determined to feel his way—to ascertain as well as he could what was Hetty’s state of mind before he decided on delivering the letter.
 
-Chapter XXX The Delivery of the Letter
+Chapter XXX
+The Delivery of the Letter
 
 The next Sunday Adam joined the Poysers on their way out of church, hoping for an invitation to go home with them. He had the letter in his pocket, and was anxious to have an opportunity of talking to Hetty alone. He could not see her face at church, for she had changed her seat, and when he came up to her to shake hands, her manner was doubtful and constrained. He expected this, for it was the first time she had met him since she had been aware that he had seen her with Arthur in the Grove.
 
@@ -3212,7 +3259,8 @@ She’d make thee rare and happy, Seth; she’s just the woman for thee.”
 
 Adam made no reply to that, and no other word but “good-night” passed between them.
 
-Chapter XXXI In Hetty’s Bed-Chamber
+Chapter XXXI
+In Hetty’s Bed-Chamber
 
 It was no longer light enough to go to bed without a candle, even in Mrs. Poyser’s early household, and Hetty carried one with her as she went up at last to her bedroom soon after Adam was gone, and bolted the door behind her.
 
@@ -3315,7 +3363,8 @@ Yes, the actions of a little trivial soul like Hetty’s, struggling amidst the 
 
 But that will not save the vessel—the pretty thing that might have been a lasting joy.
 
-Chapter XXXII Mrs. Poyser “Has Her Say Out”
+Chapter XXXII
+Mrs. Poyser “Has Her Say Out”
 
 The next Saturday evening there was much excited discussion at the Donnithorne Arms concerning an incident which had occurred that very day—no less than a second appearance of the smart man in top-boots said by some to be a mere farmer in treaty for the Chase Farm, by others to be the future steward, but by Mr. Casson himself, the personal witness to the stranger’s visit, pronounced contemptuously to be nothing better than a bailiff, such as Satchell had been before him. No one had thought of denying Mr. Casson’s testimony to the fact that he had seen the stranger; nevertheless, he proffered various corroborating circumstances.
 
@@ -3421,7 +3470,8 @@ Mrs. Poyser, however, had no sooner seen the pony move off than she turned round
 
 “_I’m_ none for worreting,” said Mr. Poyser, rising from his three-cornered chair and walking slowly towards the door; “but I should be loath to leave th’ old place, and the parish where I was bred and born, and Father afore me. We should leave our roots behind us, I doubt, and niver thrive again.”
 
-Chapter XXXIII More Links
+Chapter XXXIII
+More Links
 
 The barley was all carried at last, and the harvest suppers went by without waiting for the dismal black crop of beans. The apples and nuts were gathered and stored; the scent of whey departed from the farm-houses, and the scent of brewing came in its stead. The woods behind the Chase, and all the hedgerow trees, took on a solemn splendour under the dark low-hanging skies. Michaelmas was come, with its fragrant basketfuls of purple damsons, and its paler purple daisies, and its lads and lasses leaving or seeking service and winding along between the yellow hedges, with their bundles under their arms.
 But though Michaelmas was come, Mr. Thurle, that desirable tenant, did not come to the Chase Farm, and the old squire, after all, had been obliged to put in a new bailiff. It was known throughout the two parishes that the squire’s plan had been frustrated because the Poysers had refused to be “put upon,” and Mrs. Poyser’s outbreak was discussed in all the farm-houses with a zest which was only heightened by frequent repetition. The news that “Bony” was come back from Egypt was comparatively insipid, and the repulse of the French in Italy was nothing to Mrs. Poyser’s repulse of the old squire. Mr. Irwine had heard a version of it in every parishioner’s house, with the one exception of the Chase. But since he had always, with marvellous skill, avoided any quarrel with Mr. Donnithorne, he could not allow himself the pleasure of laughing at the old gentleman’s discomfiture with any one besides his mother, who declared that if she were rich she should like to allow Mrs. Poyser a pension for life, and wanted to invite her to the parsonage that she might hear an account of the scene from Mrs.
@@ -3437,7 +3487,8 @@ And she says such sharp things too.”
 
 “But it will be a bad business if the old gentleman turns them out of the farm next Michaelmas, eh?” said Mrs. Irwine.
 
-“Oh, that must not be; and Poyser is such a good tenant that Donnithorne is likely to think twice, and digest his spleen rather than turn them out. But if he should give them notice at Lady Day, Arthur and I must move heaven and earth to mollify him. Such old parishioners as they are must not go.”
+“Oh, that must not be; and Poyser is such a good tenant that
+Donnithorne is likely to think twice, and digest his spleen rather than turn them out. But if he should give them notice at Lady Day, Arthur and I must move heaven and earth to mollify him. Such old parishioners as they are must not go.”
 
 “Ah, there’s no knowing what may happen before Lady day,” said Mrs.
 Irwine. “It struck me on Arthur’s birthday that the old man was a little shaken: he’s eighty-three, you know. It’s really an unconscionable age. It’s only women who have a right to live as long as that.”
@@ -3466,7 +3517,8 @@ So he gave his hand to Burge on that bargain, and went home with his mind full o
 
 Adam would be able to take a separate house now, and provide for his mother in the old one; his prospects would justify his marrying very soon, and if Dinah consented to have Seth, their mother would perhaps be more contented to live apart from Adam. But he told himself that he would not be hasty—he would not try Hetty’s feeling for him until it had had time to grow strong and firm. However, tomorrow, after church, he would go to the Hall Farm and tell them the news. Mr. Poyser, he knew, would like it better than a five-pound note, and he should see if Hetty’s eyes brightened at it. The months would be short with all he had to fill his mind, and this foolish eagerness which had come over him of late must not hurry him into any premature words. Yet when he got home and told his mother the good news, and ate his supper, while she sat by almost crying for joy and wanting him to eat twice as much as usual because of this good-luck, he could not help preparing her gently for the coming change by talking of the old house being too small for them all to go on living in it always.
 
-Chapter XXXIV The Betrothal
+Chapter XXXIV
+The Betrothal
 
 It was a dry Sunday, and really a pleasant day for the 2d of November.
 There was no sunshine, but the clouds were high, and the wind was so still that the yellow leaves which fluttered down from the hedgerow elms must have fallen from pure decay. Nevertheless, Mrs. Poyser did not go to church, for she had taken a cold too serious to be neglected; only two winters ago she had been laid up for weeks with a cold; and since his wife did not go to church, Mr. Poyser considered that on the whole it would be as well for him to stay away too and “keep her company.” He could perhaps have given no precise form to the reasons that determined this conclusion, but it is well known to all experienced minds that our firmest convictions are often dependent on subtle impressions for which words are quite too coarse a medium.
@@ -3532,7 +3584,8 @@ No house was empty except the one next to Will Maskery’s in the village, and t
 “Well, thee mustna fret beforehand, father,” said Martin the younger.
 “Happen the captain ’ull come home and make our peace wi’ th’ old squire. I build upo’ that, for I know the captain ’ll see folks righted if he can.”
 
-Chapter XXXV The Hidden Dread
+Chapter XXXV
+The Hidden Dread
 
 It was a busy time for Adam—the time between the beginning of November and the beginning of February, and he could see little of Hetty, except on Sundays. But a happy time, nevertheless, for it was taking him nearer and nearer to March, when they were to be married, and all the little preparations for their new housekeeping marked the progress towards the longed-for day. Two new rooms had been “run up” to the old house, for his mother and Seth were to live with them after all.
 Lisbeth had cried so piteously at the thought of leaving Adam that he had gone to Hetty and asked her if, for the love of him, she would put up with his mother’s ways and consent to live with her. To his great delight, Hetty said, “Yes; I’d as soon she lived with us as not.”
@@ -3577,7 +3630,8 @@ Yet Arthur was at Windsor; he would surely not be angry with her. If he did not 
 
 Book Fifth
 
-Chapter XXXVI The Journey of Hope
+Chapter XXXVI
+The Journey of Hope
 
 A long, lonely journey, with sadness in the heart; away from the familiar to the strange: that is a hard and dreary thing even to the rich, the strong, the instructed; a hard thing, even when we are called by duty, not urged by dread.
 
@@ -3668,7 +3722,8 @@ While she was speaking, the landlord had come in and had begun to look at her as
 
 “It ’ud have been a good deal better for her if she’d been uglier and had more conduct,” said the landlady, who on any charitable construction must have been supposed to have more “conduct” than beauty. “But she’s coming to again. Fetch a drop more water.”
 
-Chapter XXXVII The Journey in Despair
+Chapter XXXVII
+The Journey in Despair
 
 Hetty was too ill through the rest of that day for any questions to be addressed to her—too ill even to think with any distinctness of the evils that were to come. She only felt that all her hope was crushed, and that instead of having found a refuge she had only reached the borders of a new wilderness where no goal lay before her. The sensations of bodily sickness, in a comfortable bed, and with the tendance of the good-natured landlady, made a sort of respite for her; such a respite as there is in the faint weariness which obliges a man to throw himself on the sand instead of toiling onward under the scorching sun.
 
@@ -3680,7 +3735,8 @@ Yet she put her hands up to her ears: it was because there were some thin gold r
 
 But this money would not keep her long. What should she do when it was gone? Where should she go? The horrible thought of want and beggary drove her once to think she would go back to her uncle and aunt and ask them to forgive her and have pity on her. But she shrank from that idea again, as she might have shrunk from scorching metal. She could never endure that shame before her uncle and aunt, before Mary Burge, and the servants at the Chase, and the people at Broxton, and everybody who knew her. They should never know what had happened to her. What _could_ she do? She would go away from Windsor—travel again as she had done the last week, and get among the flat green fields with the high hedges round them, where nobody could see her or know her; and there, perhaps, when there was nothing else she could do, she should get courage to drown herself in some pond like that in the Scantlands. Yes, she would get away from Windsor as soon as possible: she didn’t like these people at the inn to know about her, to know that she had come to look for Captain Donnithorne. She must think of some reason to tell them why she had asked for him.
 
-With this thought she began to put the things back into her pocket, meaning to get up and dress before the landlady came to her. She had her hand on the red-leather case, when it occurred to her that there might be something in this case which she had forgotten—something worth selling; for without knowing what she should do with her life, she craved the means of living as long as possible; and when we desire eagerly to find something, we are apt to search for it in hopeless places. No, there was nothing but common needles and pins, and dried tulip-petals between the paper leaves where she had written down her little money-accounts. But on one of these leaves there was a name, which, often as she had seen it before, now flashed on Hetty’s mind like a newly discovered message. The name was—_Dinah Morris, Snowfield_. There was a text above it, written, as well as the name, by Dinah’s own hand with a little pencil, one evening that they were sitting together and Hetty happened to have the red case lying open before her. Hetty did not read the text now: she was only arrested by the name. Now, for the first time, she remembered without indifference the affectionate kindness Dinah had shown her, and those words of Dinah in the bed-chamber—that Hetty must think of her as a friend in trouble.
+With this thought she began to put the things back into her pocket, meaning to get up and dress before the landlady came to her. She had her hand on the red-leather case, when it occurred to her that there might be something in this case which she had forgotten—something worth selling; for without knowing what she should do with her life, she craved the means of living as long as possible; and when we desire eagerly to find something, we are apt to search for it in hopeless places. No, there was nothing but common needles and pins, and dried tulip-petals between the paper leaves where she had written down her little money-accounts. But on one of these leaves there was a name, which, often as she had seen it before, now flashed on Hetty’s mind like a newly discovered message. The name was—_Dinah Morris,
+Snowfield_. There was a text above it, written, as well as the name, by Dinah’s own hand with a little pencil, one evening that they were sitting together and Hetty happened to have the red case lying open before her. Hetty did not read the text now: she was only arrested by the name. Now, for the first time, she remembered without indifference the affectionate kindness Dinah had shown her, and those words of Dinah in the bed-chamber—that Hetty must think of her as a friend in trouble.
 Suppose she were to go to Dinah, and ask her to help her? Dinah did not think about things as other people did. She was a mystery to Hetty, but Hetty knew she was always kind. She couldn’t imagine Dinah’s face turning away from her in dark reproof or scorn, Dinah’s voice willingly speaking ill of her, or rejoicing in her misery as a punishment. Dinah did not seem to belong to that world of Hetty’s, whose glance she dreaded like scorching fire. But even to her Hetty shrank from beseeching and confession. She could not prevail on herself to say, “I will go to Dinah”: she only thought of that as a possible alternative, if she had not courage for death.
 
 The good landlady was amazed when she saw Hetty come downstairs soon after herself, neatly dressed, and looking resolutely self-possessed.
@@ -3726,7 +3782,8 @@ Hetty felt that no one could deliver her from the evils that would make life hat
 She would wander out of sight, and drown herself where her body would never be found, and no one should know what had become of her.
 
 When she got off this coach, she began to walk again, and take cheap rides in carts, and get cheap meals, going on and on without distinct purpose, yet strangely, by some fascination, taking the way she had come, though she was determined not to go back to her own country.
-Perhaps it was because she had fixed her mind on the grassy Warwickshire fields, with the bushy tree-studded hedgerows that made a hiding-place even in this leafless season. She went more slowly than she came, often getting over the stiles and sitting for hours under the hedgerows, looking before her with blank, beautiful eyes; fancying herself at the edge of a hidden pool, low down, like that in the Scantlands; wondering if it were very painful to be drowned, and if there would be anything worse after death than what she dreaded in life. Religious doctrines had taken no hold on Hetty’s mind. She was one of those numerous people who have had godfathers and godmothers, learned their catechism, been confirmed, and gone to church every Sunday, and yet, for any practical result of strength in life, or trust in death, have never appropriated a single Christian idea or Christian feeling. You would misunderstand her thoughts during these wretched days, if you imagined that they were influenced either by religious fears or religious hopes.
+Perhaps it was because she had fixed her mind on the grassy
+Warwickshire fields, with the bushy tree-studded hedgerows that made a hiding-place even in this leafless season. She went more slowly than she came, often getting over the stiles and sitting for hours under the hedgerows, looking before her with blank, beautiful eyes; fancying herself at the edge of a hidden pool, low down, like that in the Scantlands; wondering if it were very painful to be drowned, and if there would be anything worse after death than what she dreaded in life. Religious doctrines had taken no hold on Hetty’s mind. She was one of those numerous people who have had godfathers and godmothers, learned their catechism, been confirmed, and gone to church every Sunday, and yet, for any practical result of strength in life, or trust in death, have never appropriated a single Christian idea or Christian feeling. You would misunderstand her thoughts during these wretched days, if you imagined that they were influenced either by religious fears or religious hopes.
 
 She chose to go to Stratford-on-Avon again, where she had gone before by mistake, for she remembered some grassy fields on her former way towards it—fields among which she thought she might find just the sort of pool she had in her mind. Yet she took care of her money still; she carried her basket; death seemed still a long way off, and life was so strong in her. She craved food and rest—she hastened towards them at the very moment she was picturing to herself the bank from which she would leap towards death. It was already five days since she had left Windsor, for she had wandered about, always avoiding speech or questioning looks, and recovering her air of proud self-dependence whenever she was under observation, choosing her decent lodging at night, and dressing herself neatly in the morning, and setting off on her way steadily, or remaining under shelter if it rained, as if she had a happy life to cherish.
 
@@ -3780,7 +3837,8 @@ What will be the end, the end of her objectless wandering, apart from all love, 
 
 God preserve you and me from being the beginners of such misery!
 
-Chapter XXXVIII The Quest
+Chapter XXXVIII
+The Quest
 
 The first ten days after Hetty’s departure passed as quietly as any other days with the family at the Hall Farm, and with Adam at his daily work. They had expected Hetty to stay away a week or ten days at least, perhaps a little longer if Dinah came back with her, because there might then be something to detain them at Snowfield. But when a fortnight had passed they began to feel a little surprise that Hetty did not return; she must surely have found it pleasanter to be with Dinah than any one could have supposed. Adam, for his part, was getting very impatient to see her, and he resolved that, if she did not appear the next day (Saturday), he would set out on Sunday morning to fetch her. There was no coach on a Sunday, but by setting out before it was light, and perhaps getting a lift in a cart by the way, he would arrive pretty early at Snowfield, and bring back Hetty the next day—Dinah too, if she were coming. It was quite time Hetty came home, and he would afford to lose his Monday for the sake of bringing her.
 
@@ -3801,13 +3859,15 @@ They turned away from each other, and Seth walked leisurely homeward, mentally r
     Unaccompanied by thee:
 Joyless is the day’s return
     Till thy mercy’s beams I see:
-Till thou inward light impart, Glad my eyes and warm my heart.
+Till thou inward light impart,
+Glad my eyes and warm my heart.
 
 Visit, then, this soul of mine,
     Pierce the gloom of sin and grief—
 Fill me, Radiancy Divine,
     Scatter all my unbelief.
-More and more thyself display, Shining to the perfect day.”
+More and more thyself display,
+Shining to the perfect day.”
 
 Adam walked much faster, and any one coming along the Oakbourne road at sunrise that morning must have had a pleasant sight in this tall broad-chested man, striding along with a carriage as upright and firm as any soldier’s, glancing with keen glad eyes at the dark-blue hills as they began to show themselves on his way. Seldom in Adam’s life had his face been so free from any cloud of anxiety as it was this morning; and this freedom from care, as is usual with constructive practical minds like his, made him all the more observant of the objects round him and all the more ready to gather suggestions from them towards his own favourite plans and ingenious contrivances. His happy love—the knowledge that his steps were carrying him nearer and nearer to Hetty, who was so soon to be his—was to his thoughts what the sweet morning air was to his sensations: it gave him a consciousness of well-being that made activity delightful. Every now and then there was a rush of more intense feeling towards her, which chased away other images than Hetty; and along with that would come a wondering thankfulness that all this happiness was given to him—that this life of ours had such sweetness in it. For Adam had a devout mind, though he was perhaps rather impatient of devout words, and his tenderness lay very close to his reverence, so that the one could hardly be stirred without the other. But after feeling had welled up and poured itself out in this way, busy thought would come back with the greater vigour; and this morning it was intent on schemes by which the roads might be improved that were so imperfect all through the country, and on picturing all the benefits that might come from the exertions of a single country gentleman, if he would set himself to getting the roads made good in his own district.
 
@@ -3860,7 +3920,8 @@ He hastened out of the cottage, and the old woman followed him to the gate, watc
 No! No young woman like Hetty had been seen there. Had any accident happened to the coach a fortnight ago? No. And there was no coach to take him back to Oakbourne that day. Well, he would walk: he couldn’t stay here, in wretched inaction. But the innkeeper, seeing that Adam was in great anxiety, and entering into this new incident with the eagerness of a man who passes a great deal of time with his hands in his pockets looking into an obstinately monotonous street, offered to take him back to Oakbourne in his own “taxed cart” this very evening.
 It was not five o’clock; there was plenty of time for Adam to take a meal and yet to get to Oakbourne before ten o’clock. The innkeeper declared that he really wanted to go to Oakbourne, and might as well go to-night; he should have all Monday before him then. Adam, after making an ineffectual attempt to eat, put the food in his pocket, and, drinking a draught of ale, declared himself ready to set off. As they approached the cottage, it occurred to him that he would do well to learn from the old woman where Dinah was to be found in Leeds: if there was trouble at the Hall Farm—he only half-admitted the foreboding that there would be—the Poysers might like to send for Dinah. But Dinah had not left any address, and the old woman, whose memory for names was infirm, could not recall the name of the “blessed woman” who was Dinah’s chief friend in the Society at Leeds.
 
-During that long, long journey in the taxed cart, there was time for all the conjectures of importunate fear and struggling hope. In the very first shock of discovering that Hetty had not been to Snowfield, the thought of Arthur had darted through Adam like a sharp pang, but he tried for some time to ward off its return by busying himself with modes of accounting for the alarming fact, quite apart from that intolerable thought. Some accident had happened. Hetty had, by some strange chance, got into a wrong vehicle from Oakbourne: she had been taken ill, and did not want to frighten them by letting them know. But this frail fence of vague improbabilities was soon hurled down by a rush of distinct agonizing fears. Hetty had been deceiving herself in thinking that she could love and marry him: she had been loving Arthur all the while; and now, in her desperation at the nearness of their marriage, she had run away. And she was gone to _him_. The old indignation and jealousy rose again, and prompted the suspicion that Arthur had been dealing falsely—had written to Hetty—had tempted her to come to him—being unwilling, after all, that she should belong to another man besides himself. Perhaps the whole thing had been contrived by him, and he had given her directions how to follow him to Ireland—for Adam knew that Arthur had been gone thither three weeks ago, having recently learnt it at the Chase. Every sad look of Hetty’s, since she had been engaged to Adam, returned upon him now with all the exaggeration of painful retrospect. He had been foolishly sanguine and confident. The poor thing hadn’t perhaps known her own mind for a long while; had thought that she could forget Arthur; had been momentarily drawn towards the man who offered her a protecting, faithful love. He couldn’t bear to blame her: she never meant to cause him this dreadful pain. The blame lay with that man who had selfishly played with her heart—had perhaps even deliberately lured her away.
+During that long, long journey in the taxed cart, there was time for all the conjectures of importunate fear and struggling hope. In the very first shock of discovering that Hetty had not been to Snowfield, the thought of Arthur had darted through Adam like a sharp pang, but he tried for some time to ward off its return by busying himself with modes of accounting for the alarming fact, quite apart from that intolerable thought. Some accident had happened. Hetty had, by some strange chance, got into a wrong vehicle from Oakbourne: she had been taken ill, and did not want to frighten them by letting them know. But this frail fence of vague improbabilities was soon hurled down by a rush of distinct agonizing fears. Hetty had been deceiving herself in thinking that she could love and marry him: she had been loving Arthur all the while; and now, in her desperation at the nearness of their marriage, she had run away. And she was gone to _him_. The old indignation and jealousy rose again, and prompted the suspicion that Arthur had been dealing falsely—had written to Hetty—had tempted her to come to him—being unwilling, after all, that she should belong to another man besides himself. Perhaps the whole thing had been contrived by him, and he had given her directions how to follow him to
+Ireland—for Adam knew that Arthur had been gone thither three weeks ago, having recently learnt it at the Chase. Every sad look of Hetty’s, since she had been engaged to Adam, returned upon him now with all the exaggeration of painful retrospect. He had been foolishly sanguine and confident. The poor thing hadn’t perhaps known her own mind for a long while; had thought that she could forget Arthur; had been momentarily drawn towards the man who offered her a protecting, faithful love. He couldn’t bear to blame her: she never meant to cause him this dreadful pain. The blame lay with that man who had selfishly played with her heart—had perhaps even deliberately lured her away.
 
 At Oakbourne, the ostler at the Royal Oak remembered such a young woman as Adam described getting out of the Treddleston coach more than a fortnight ago—wasn’t likely to forget such a pretty lass as that in a hurry—was sure she had not gone on by the Buxton coach that went through Snowfield, but had lost sight of her while he went away with the horses and had never set eyes on her again. Adam then went straight to the house from which the Stoniton coach started: Stoniton was the most obvious place for Hetty to go to first, whatever might be her destination, for she would hardly venture on any but the chief coach-roads. She had been noticed here too, and was remembered to have sat on the box by the coachman; but the coachman could not be seen, for another man had been driving on that road in his stead the last three or four days. He could probably be seen at Stoniton, through inquiry at the inn where the coach put up. So the anxious heart-stricken Adam must of necessity wait and try to rest till morning—nay, till eleven o’clock, when the coach started.
 
@@ -3869,7 +3930,8 @@ There were but two alternatives in his mind: either Arthur had written to her ag
 
 With this last determination on his mind, of going straight to Arthur, the thought that he had spent two days in inquiries which had proved to be almost useless, was torturing to Adam; and yet, since he would not tell the Poysers his conviction as to where Hetty was gone, or his intention to follow her thither, he must be able to say to them that he had traced her as far as possible.
 
-It was after twelve o’clock on Tuesday night when Adam reached Treddleston; and, unwilling to disturb his mother and Seth, and also to encounter their questions at that hour, he threw himself without undressing on a bed at the “Waggon Overthrown,” and slept hard from pure weariness. Not more than four hours, however, for before five o’clock he set out on his way home in the faint morning twilight. He always kept a key of the workshop door in his pocket, so that he could let himself in; and he wished to enter without awaking his mother, for he was anxious to avoid telling her the new trouble himself by seeing Seth first, and asking him to tell her when it should be necessary. He walked gently along the yard, and turned the key gently in the door; but, as he expected, Gyp, who lay in the workshop, gave a sharp bark.
+It was after twelve o’clock on Tuesday night when Adam reached
+Treddleston; and, unwilling to disturb his mother and Seth, and also to encounter their questions at that hour, he threw himself without undressing on a bed at the “Waggon Overthrown,” and slept hard from pure weariness. Not more than four hours, however, for before five o’clock he set out on his way home in the faint morning twilight. He always kept a key of the workshop door in his pocket, so that he could let himself in; and he wished to enter without awaking his mother, for he was anxious to avoid telling her the new trouble himself by seeing Seth first, and asking him to tell her when it should be necessary. He walked gently along the yard, and turned the key gently in the door; but, as he expected, Gyp, who lay in the workshop, gave a sharp bark.
 It subsided when he saw Adam, holding up his finger at him to impose silence, and in his dumb, tailless joy he must content himself with rubbing his body against his master’s legs.
 
 Adam was too heart-sick to take notice of Gyp’s fondling. He threw himself on the bench and stared dully at the wood and the signs of work around him, wondering if he should ever come to feel pleasure in them again, while Gyp, dimly aware that there was something wrong with his master, laid his rough grey head on Adam’s knee and wrinkled his brows to look up at him. Hitherto, since Sunday afternoon, Adam had been constantly among strange people and in strange places, having no associations with the details of his daily life, and now that by the light of this new morning he was come back to his home and surrounded by the familiar objects that seemed for ever robbed of their charm, the reality—the hard, inevitable reality of his troubles pressed upon him with a new weight. Right before him was an unfinished chest of drawers, which he had been making in spare moments for Hetty’s use, when his home should be hers.
@@ -3960,7 +4022,8 @@ He had intended to go right on his way from the Hall Farm, but now the impulse w
 
 “I must do it,” said Adam, when these thoughts, which had spread themselves through hours of his sad journeying, now rushed upon him in an instant, like a wave that had been slowly gathering; “it’s the right thing. I can’t stand alone in this way any longer.”
 
-Chapter XXXIX The Tidings
+Chapter XXXIX
+The Tidings
 
 Adam turned his face towards Broxton and walked with his swiftest stride, looking at his watch with the fear that Mr. Irwine might be gone out—hunting, perhaps. The fear and haste together produced a state of strong excitement before he reached the rectory gate, and outside it he saw the deep marks of a recent hoof on the gravel.
 
@@ -4069,7 +4132,8 @@ In reality, Mr. Irwine proposed this journey to Stoniton for Adam’s own sake. 
 
 “I wish them not to know till I return to tell them myself. I shall have ascertained things then which I am uncertain about now, and I shall return as soon as possible. Come now, the horses are ready.”
 
-Chapter XL The Bitter Waters Spread
+Chapter XL
+The Bitter Waters Spread
 
 Mr. Irwine returned from Stoniton in a post-chaise that night, and the first words Carroll said to him, as he entered the house, were, that Squire Donnithorne was dead—found dead in his bed at ten o’clock that morning—and that Mrs. Irwine desired him to say she should be awake when Mr. Irwine came home, and she begged him not to go to bed without seeing her.
 
@@ -4140,7 +4204,8 @@ Before Alick arrived with the message, Lisbeth’s thoughts too had already flow
 
 “Nay, nay, I canna spare thee. Thee must go an’ see thy brother, an’ bring me word what he’s a-doin’. Mester Irwine said he’d come an’ tell me, but I canna make out so well what it means when he tells me. Thee must go thysen, sin’ Adam wonna let me go to him. Write a letter to Dinah canstna? Thee’t fond enough o’ writin’ when nobody wants thee.”
 
-“I’m not sure where she’d be i’ that big town,” said Seth. “If I’d gone myself, I could ha’ found out by asking the members o’ the Society. But perhaps if I put Sarah Williamson, Methodist preacher, Leeds, o’ th’ outside, it might get to her; for most like she’d be wi’ Sarah Williamson.”
+“I’m not sure where she’d be i’ that big town,” said Seth. “If I’d gone myself, I could ha’ found out by asking the members o’ the Society. But perhaps if I put Sarah Williamson, Methodist preacher, Leeds, o’ th’ outside, it might get to her; for most like she’d be wi’ Sarah
+Williamson.”
 
 Alick came now with the message, and Seth, finding that Mrs. Poyser was writing to Dinah, gave up the intention of writing himself; but he went to the Hall Farm to tell them all he could suggest about the address of the letter, and warn them that there might be some delay in the delivery, from his not knowing an exact direction.
 
@@ -4188,7 +4253,8 @@ Mr. Irwine, who was involuntarily uttering his own thoughts rather than addressi
 
 Bartle hurried away from the rectory, evading Carroll’s conversational advances, and saying in an exasperated tone to Vixen, whose short legs pattered beside him on the gravel, “Now, I shall be obliged to take you with me, you good-for-nothing woman. You’d go fretting yourself to death if I left you—you know you would, and perhaps get snapped up by some tramp. And you’ll be running into bad company, I expect, putting your nose in every hole and corner where you’ve no business! But if you do anything disgraceful, I’ll disown you—mind that, madam, mind that!”
 
-Chapter XLI The Eve of the Trial
+Chapter XLI
+The Eve of the Trial
 
 An upper room in a dull Stoniton street, with two beds in it—one laid on the floor. It is ten o’clock on Thursday night, and the dark wall opposite the window shuts out the moonlight that might have struggled with the light of the one dip candle by which Bartle Massey is pretending to read, while he is really looking over his spectacles at Adam Bede, seated near the dark window.
 
@@ -4262,7 +4328,8 @@ And now you mention it, I wish she would come, for it is possible that a gentle 
 “If I’d thought of it earlier, I would have taken some measures for finding her out,” said Mr. Irwine, “but it’s too late now, I fear...
 Well, Adam, I must go now. Try to get some rest to-night. God bless you. I’ll see you early to-morrow morning.”
 
-Chapter XLII The Morning of the Trial
+Chapter XLII
+The Morning of the Trial
 
 At one o’clock the next day, Adam was alone in his dull upper room; his watch lay before him on the table, as if he were counting the long minutes. He had no knowledge of what was likely to be said by the witnesses on the trial, for he had shrunk from all the particulars connected with Hetty’s arrest and accusation. This brave active man, who would have hastened towards any danger or toil to rescue Hetty from an apprehended wrong or misfortune, felt himself powerless to contemplate irremediable evil and suffering. The susceptibility which would have been an impelling force where there was any possibility of action became helpless anguish when he was obliged to be passive, or else sought an active outlet in the thought of inflicting justice on Arthur. Energetic natures, strong for all strenuous deeds, will often rush away from a hopeless sufferer, as if they were hard-hearted. It is the overmastering sense of pain that drives them. They shrink by an ungovernable instinct, as they would shrink from laceration. Adam had brought himself to think of seeing Hetty, if she would consent to see him, because he thought the meeting might possibly be a good to her—might help to melt away this terrible hardness they told him of. If she saw he bore her no ill will for what she had done to him, she might open her heart to him. But this resolution had been an immense effort—he trembled at the thought of seeing her changed face, as a timid woman trembles at the thought of the surgeon’s knife, and he chose now to bear the long hours of suspense rather than encounter what seemed to him the more intolerable agony of witnessing her trial.
 
@@ -4321,7 +4388,8 @@ There was a decision in Adam’s manner which would have prevented Bartle from o
 
 Nerved by an active resolution, Adam took a morsel of bread and drank some wine. He was haggard and unshaven, as he had been yesterday, but he stood upright again, and looked more like the Adam Bede of former days.
 
-Chapter XLIII The Verdict
+Chapter XLIII
+The Verdict
 
 The place fitted up that day as a court of justice was a grand old hall, now destroyed by fire. The midday light that fell on the close pavement of human heads was shed through a line of high pointed windows, variegated with the mellow tints of old painted glass. Grim dusty armour hung in high relief in front of the dark oaken gallery at the farther end, and under the broad arch of the great mullioned window opposite was spread a curtain of old tapestry, covered with dim melancholy figures, like a dozing indistinct dream of the past. It was a place that through the rest of the year was haunted with the shadowy memories of old kings and queens, unhappy, discrowned, imprisoned; but to-day all those shadows had fled, and not a soul in the vast hall felt the presence of any but a living sorrow, which was quivering in warm hearts.
 
@@ -4367,7 +4435,8 @@ The judge spoke, “Hester Sorrel....”
 
 The blood rushed to Hetty’s face, and then fled back again as she looked up at the judge and kept her wide-open eyes fixed on him, as if fascinated by fear. Adam had not yet turned towards her, there was a deep horror, like a great gulf, between them. But at the words “and then to be hanged by the neck till you be dead,” a piercing shriek rang through the hall. It was Hetty’s shriek. Adam started to his feet and stretched out his arms towards her. But the arms could not reach her: she had fallen down in a fainting-fit, and was carried out of court.
 
-Chapter XLIV Arthur’s Return
+Chapter XLIV
+Arthur’s Return
 
 When Arthur Donnithorne landed at Liverpool and read the letter from his Aunt Lydia, briefly announcing his grand-father’s death, his first feeling was, “Poor Grandfather! I wish I could have got to him to be with him when he died. He might have felt or wished something at the last that I shall never know now. It was a lonely death.”
 
@@ -4428,7 +4497,8 @@ When Mills got to the stables, a horse was being saddled, and Arthur was forcing
 
 “Tell them I’m gone—gone to Stoniton,” he said in a muffled tone of agitation—sprang into the saddle, and set off at a gallop.
 
-Chapter XLV In the Prison
+Chapter XLV
+In the Prison
 
 Near sunset that evening an elderly gentleman was standing with his back against the smaller entrance-door of Stoniton jail, saying a few last words to the departing chaplain. The chaplain walked away, but the elderly gentleman stood still, looking down on the pavement and stroking his chin with a ruminating air, when he was roused by a sweet clear woman’s voice, saying, “Can I get into the prison, if you please?”
 
@@ -4573,7 +4643,8 @@ Hetty was silent, but she shuddered again, as if there was still something behin
 
 “Let us pray, poor sinner. Let us fall on our knees again, and pray to the God of all mercy.”
 
-Chapter XLVI The Hours of Suspense
+Chapter XLVI
+The Hours of Suspense
 
 On Sunday morning, when the church bells in Stoniton were ringing for morning service, Bartle Massey re-entered Adam’s room, after a short absence, and said, “Adam, here’s a visitor wants to see you.”
 
@@ -4681,7 +4752,8 @@ Adam took the blanched wasted hand she put out to him, and they gave each other 
 
 There was a noise at the door of the cell now—the key was being turned in the lock, and when the door opened, Adam saw indistinctly that there were several faces there. He was too agitated to see more—even to see that Mr. Irwine’s face was one of them. He felt that the last preparations were beginning, and he could stay no longer. Room was silently made for him to depart, and he went to his chamber in loneliness, leaving Bartle Massey to watch and see the end.
 
-Chapter XLVII The Last Moment
+Chapter XLVII
+The Last Moment
 
 It was a sight that some people remembered better even than their own sorrows—the sight in that grey clear morning, when the fatal cart with the two young women in it was descried by the waiting watching multitude, cleaving its way towards the hideous symbol of a deliberately inflicted sudden death.
 
@@ -4702,7 +4774,8 @@ See, he has something in his hand—he is holding it up as if it were a signal.
 
 The Sheriff knows him: it is Arthur Donnithorne, carrying in his hand a hard-won release from death.
 
-Chapter XLVIII Another Meeting in the Wood
+Chapter XLVIII
+Another Meeting in the Wood
 
 The next day, at evening, two men were walking from opposite points towards the same scene, drawn thither by a common memory. The scene was the Grove by Donnithorne Chase: you know who the men were.
 
@@ -4830,7 +4903,8 @@ As soon as the door was closed behind him, Arthur went to the waste-paper basket
 
 Book Sixth
 
-Chapter XLIX At the Hall Farm
+Chapter XLIX
+At the Hall Farm
 
 The first autumnal afternoon sunshine of 1801—more than eighteen months after that parting of Adam and Arthur in the Hermitage—was on the yard at the Hall Farm; and the bull-dog was in one of his most excited moments, for it was that hour of the day when the cows were being driven into the yard for their afternoon milking. No wonder the patient beasts ran confusedly into the wrong places, for the alarming din of the bull-dog was mingled with more distant sounds which the timid feminine creatures, with pardonable superstition, imagined also to have some relation to their own movements—with the tremendous crack of the waggoner’s whip, the roar of his voice, and the booming thunder of the waggon, as it left the rick-yard empty of its golden load.
 
@@ -4969,7 +5043,8 @@ Poyser: “but you can stay, you know, if she’s ill.”
 
 So, when the good-byes had been said, Dinah and Adam left the Hall Farm together.
 
-Chapter L In the Cottage
+Chapter L
+In the Cottage
 
 Adam did not ask Dinah to take his arm when they got out into the lane.
 He had never yet done so, often as they had walked together, for he had observed that she never walked arm-in-arm with Seth, and he thought, perhaps, that kind of support was not agreeable to her. So they walked apart, though side by side, and the close poke of her little black bonnet hid her face from him.
@@ -4992,7 +5067,8 @@ Dinah always called Arthur so; she had never lost the image of him as she had se
 
 “He’s of a rash, warm-hearted nature, like Esau, for whom I have always felt great pity,” said Dinah. “That meeting between the brothers, where Esau is so loving and generous, and Jacob so timid and distrustful, notwithstanding his sense of the Divine favour, has always touched me greatly. Truly, I have been tempted sometimes to say that Jacob was of a mean spirit. But that is our trial: we must learn to see the good in the midst of much that is unlovely.”
 
-“Ah,” said Adam, “I like to read about Moses best, in th’ Old Testament. He carried a hard business well through, and died when other folks were going to reap the fruits. A man must have courage to look at his life so, and think what’ll come of it after he’s dead and gone. A good solid bit o’ work lasts: if it’s only laying a floor down, somebody’s the better for it being done well, besides the man as does it.”
+“Ah,” said Adam, “I like to read about Moses best, in th’ Old
+Testament. He carried a hard business well through, and died when other folks were going to reap the fruits. A man must have courage to look at his life so, and think what’ll come of it after he’s dead and gone. A good solid bit o’ work lasts: if it’s only laying a floor down, somebody’s the better for it being done well, besides the man as does it.”
 
 They were both glad to talk of subjects that were not personal, and in this way they went on till they passed the bridge across the Willow Brook, when Adam turned round and said, “Ah, here’s Seth. I thought he’d be home soon. Does he know of you’re going, Dinah?”
 
@@ -5079,7 +5155,8 @@ Let’s see if Seth’s ready with breakfast now.”
 
 That is a simple scene, reader. But it is almost certain that you, too, have been in love—perhaps, even, more than once, though you may not choose to say so to all your feminine friends. If so, you will no more think the slight words, the timid looks, the tremulous touches, by which two human souls approach each other gradually, like two little quivering rain-streams, before they mingle into one—you will no more think these things trivial than you will think the first-detected signs of coming spring trivial, though they be but a faint indescribable something in the air and in the song of the birds, and the tiniest perceptible budding on the hedge-row branches. Those slight words and looks and touches are part of the soul’s language; and the finest language, I believe, is chiefly made up of unimposing words, such as “light,” “sound,” “stars,” “music”—words really not worth looking at, or hearing, in themselves, any more than “chips” or “sawdust.” It is only that they happen to be the signs of something unspeakably great and beautiful. I am of opinion that love is a great and beautiful thing too, and if you agree with me, the smallest signs of it will not be chips and sawdust to you: they will rather be like those little words, “light” and “music,” stirring the long-winding fibres of your memory and enriching your present with your most precious past.
 
-Chapter LI Sunday Morning
+Chapter LI
+Sunday Morning
 
 Lisbeth’s touch of rheumatism could not be made to appear serious enough to detain Dinah another night from the Hall Farm, now she had made up her mind to leave her aunt so soon, and at evening the friends must part. “For a long while,” Dinah had said, for she had told Lisbeth of her resolve.
 
@@ -5094,7 +5171,8 @@ Dinah tried to escape from Lisbeth’s closest looks and questions by finding li
 Lisbeth turned into the house at last and sat down in the workshop near Seth, who was busying himself there with fitting some bits of turned wood he had brought from the village into a small work-box, which he meant to give to Dinah before she went away.
 
 “Thee’t see her again o’ Sunday afore she goes,” were her first words.
-“If thee wast good for anything, thee’dst make her come in again o’ Sunday night wi’ thee, and see me once more.”
+“If thee wast good for anything, thee’dst make her come in again o’
+Sunday night wi’ thee, and see me once more.”
 
 “Nay, Mother,” said Seth. “Dinah ’ud be sure to come again if she saw right to come. I should have no need to persuade her. She only thinks it ’ud be troubling thee for nought, just to come in to say good-bye over again.”
 
@@ -5258,7 +5336,8 @@ Seth paused.
 
 Adam thought—but did not say—“Then I’ll go this afternoon; for if I go to church, my thoughts ’ull be with her all the while. They must sing th’ anthem without me to-day.”
 
-Chapter LII Adam and Dinah
+Chapter LII
+Adam and Dinah
 
 It was about three o’clock when Adam entered the farmyard and roused Alick and the dogs from their Sunday dozing. Alick said everybody was gone to church “but th’ young missis”—so he called Dinah—but this did not disappoint Adam, although the “everybody” was so liberal as to include Nancy the dairymaid, whose works of necessity were not unfrequently incompatible with church-going.
 
@@ -5378,7 +5457,8 @@ Surely all other leisure is hurry compared with a sunny walk through the fields 
 
 Fine old Leisure! Do not be severe upon him, and judge him by our modern standard. He never went to Exeter Hall, or heard a popular preacher, or read _Tracts for the Times_ or _Sartor Resartus_.
 
-Chapter LIII The Harvest Supper
+Chapter LIII
+The Harvest Supper
 
 As Adam was going homeward, on Wednesday evening, in the six o’clock sunlight, he saw in the distance the last load of barley winding its way towards the yard-gate of the Hall Farm, and heard the chant of “Harvest Home!” rising and sinking like a wave. Fainter and fainter, and more musical through the growing distance, the falling dying sound still reached him, as he neared the Willow Brook. The low westering sun shone right on the shoulders of the old Binton Hills, turning the unconscious sheep into bright spots of light; shone on the windows of the cottage too, and made them a-flame with a glory beyond that of amber or amethyst. It was enough to make Adam feel that he was in a great temple, and that the distant chant was a sacred song.
 
@@ -5528,7 +5608,8 @@ I’ve seen that in times o’ trouble. She’s one o’ those women as are bett
 
 “Well, well,” said Bartle, “I don’t say th’ apple isn’t sound at the core; but it sets my teeth on edge—it sets my teeth on edge.”
 
-Chapter LIV The Meeting on the Hill
+Chapter LIV
+The Meeting on the Hill
 
 Adam understood Dinah’s haste to go away, and drew hope rather than discouragement from it. She was fearful lest the strength of her feeling towards him should hinder her from waiting and listening faithfully for the ultimate guiding voice from within.
 
@@ -5577,7 +5658,8 @@ And they kissed each other with a deep joy.
 
 What greater thing is there for two human souls than to feel that they are joined for life—to strengthen each other in all labour, to rest on each other in all sorrow, to minister to each other in all pain, to be one with each other in silent unspeakable memories at the moment of the last parting?
 
-Chapter LV Marriage Bells
+Chapter LV
+Marriage Bells
 
 In little more than a month after that meeting on the hill—on a rimy morning in departing November—Adam and Dinah were married.
 

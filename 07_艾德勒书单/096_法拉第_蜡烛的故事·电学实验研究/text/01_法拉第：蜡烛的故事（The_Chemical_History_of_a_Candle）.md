@@ -163,7 +163,8 @@ It is too bad that we have not got further than my game of snapdragon; but we mu
 
 LECTURE II.
 
-A CANDLE: BRIGHTNESS OF THE FLAME—AIR NECESSARY FOR COMBUSTION—PRODUCTION OF WATER.
+A CANDLE: BRIGHTNESS OF THE FLAME—AIR NECESSARY FOR
+COMBUSTION—PRODUCTION OF WATER.
 
 We were occupied the last time we met in considering the general character and arrangement as regards the fluid portion of a candle, and the way in which that fluid got into the place of combustion. You see, when we have a candle burning fairly in a regular, steady atmosphere, it will have a shape something like the one shewn in the diagram, and will look pretty uniform, although very curious in its character. And now, I have to ask your attention to the means by which we are enabled to ascertain what happens in any particular part of the flame—why it happens, what it does in happening, and where, after all, the whole candle goes to: because, as you know very well, a candle being brought before us and burned, disappears, if burned properly, without the least trace of dirt in the candlestick—and this is a very curious circumstance. In order, then, to examine this candle carefully, I have arranged certain apparatus, the use of which you will see as I go on. Here is a candle: I am about to put the end of this glass tube into the middle of the flame—into that part which old Hooke has represented in the diagram as being rather dark, and which you can see at any time, if you will look at a candle carefully, without blowing it about. We will examine this dark part first.
 
@@ -212,7 +213,8 @@ Mr. Anderson will now light the fuel, and here at the top we shall get the resul
 
 LECTURE III.
 
-PRODUCTS: WATER FROM THE COMBUSTION—NATURE OF WATER—A COMPOUND—HYDROGEN.
+PRODUCTS: WATER FROM THE COMBUSTION—NATURE OF WATER—A
+COMPOUND—HYDROGEN.
 
 I dare say you will remember that when we parted we had just mentioned the word “products” from the candle. For when a candle burns we found we were able, by nice adjustment, to get various products from it. There was one substance which was not obtained when the candle was burning properly, which was charcoal or smoke; and there was some other substance that went upwards from the flame which did not appear as smoke, but took some other form, and made part of that general current which, ascending from the candle upwards, becomes invisible, and escapes. There were also other products to mention. You remember that in that rising current having its origin at the candle, we found that one part was condensable against a cold spoon, or against a clean plate, or any other cold thing, and another part was incondensable.
 

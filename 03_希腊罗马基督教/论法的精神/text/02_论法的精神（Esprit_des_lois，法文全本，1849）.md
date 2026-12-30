@@ -21,9 +21,11 @@ Wyt  |Itbrarg
 
 The  Harris  Family
 
-HANDBOUND AT  THE
+HANDBOUND
+AT  THE
 
-UNIVERSITY  OF TORONTO  PRESS
+UNIVERSITY  OF
+TORONTO  PRESS
 
 ESPRIT  DES  LOIS.
 
@@ -41,7 +43,8 @@ AVEC  LES  NOTES  DE  L'AUTEUR
 
 El  UN    CHOIX   DES   OBSERVATIONS
 
-DE  DUPIN  ,  CREVIER ,  VOLTAIRE,  MABLY, LA  HARPE,  SERVAIS  ,  etc.
+DE  DUPIN  ,  CREVIER ,  VOLTAIRE,  MABLY,
+LA  HARPE,  SERVAIS  ,  etc.
 
 •+Mm+-
 
@@ -1100,7 +1103,8 @@ Voyez  le  tom  V  des  P'oyages  imaginaires. (P.)
 Mais  peut-on  raisonnablement  présumer que  le  plus  sage  des  législateurs  ait  autorisé formellement  un  désordre  aussi  grossier? Plutarque,  qui  rapporte  cette  coutume dans  la  vie  de  Lycurgue  ,  dans  les mœurs  des  Lacédémoniens,  et  en  plusieurs autres  endroits  de  ses  ouvrages,  n'y  donne jamais  le  moindre  signe  d'improbation  , et  je  ne  nie  souviens  pas  qu'aucun  des anciens  en  ait  fait  un  crime  aux  Lacédémoniens ni  à  Lycurgue.  D'où  peut  donc être  venu  le  jugeaient  peu  favorable  qu'en portent  souvent  les  modernes,  si  ce  n'est de  ce  qu'ils  ne  prennent  pas  la  peine  d'en peser  les  circonstances  et  d'en  pénétrer les  motifs  '  i°  Les  jeunes  gens  ne  fusaient ces  larcins  que  dans  un  temps  Barque, par  ordre  de  leur  commandant  et  en  vertu
 de  la  loi  ,  ils   ne  volaient  jamais  que  des
 
-légumes  et  des  vivres,  comme  supplément au  peu  de  nourriture  qu'on  leur  donnait exprès  en  très-petite  quantité.  2°  Le  législateur avait  pour  but  de  rendre  les possesseurs  plus  vigilants  à  sérier  et  à garder  leur  bien  ;  d'inspirer  aux  jeunes gens,  tous  destinés  à  la  guerre,  plus  de hardiesse  et  plus  d'adresse;  et  surtout  de leur  apprendre  à  vivre  de  peu,  à  pourvoir eux-mêmes  à  leur  subsistance,  à  supporter la  fatigue ,  et  à  se  maintenir  longtemps , sans  approvisionnements ,  dnns  des  terres où  l'ennemi ,  accoutumé  à  l'abondance, mourait  de  faim  dès  les  premiers  jours , et,  faute  de  vivres,  abandonnait  un  pays où  les  Lacédémoniens  trouvaient  sans peine  de  quoi  subsister.  (Rollin  ,  Traité des  Eludes,  t.  111,  troisième  partie.  ) —  J'oserai  dire  qu'il  n.'y  a  point  de  larcin dans  une  ville  où  l'on  n'avait  nulle  propriété, pas  même  celle  de  sa  femme.  Le larcin  était  le  châtiment  de  ce  qu'on  appelle le  personnel ,  l'égoïsme.  On  voulait qu'un  enfant  put  dérober  ce  qu'un  Spartiate s'appropriait  ;  mais  il  fallait  que  cet enfant  fût  adroit;  s'il  prenait  grossière meiit,  il  était  puni  :  c'est  une  éducation  de Bohème.  Au  reste ,  nous  n'avons  point  les réglementa  de  police  de  Lacédémone  ;  nous n'en  avons  d'idée  que  par  quelques  lambeaux de  Plutarque,  qui  vivait  longtemps
+légumes  et  des  vivres,  comme  supplément au  peu  de  nourriture  qu'on  leur  donnait exprès  en  très-petite  quantité.  2°  Le  législateur avait  pour  but  de  rendre  les possesseurs  plus  vigilants  à  sérier  et  à garder  leur  bien  ;  d'inspirer  aux  jeunes gens,  tous  destinés  à  la  guerre,  plus  de hardiesse  et  plus  d'adresse;  et  surtout  de leur  apprendre  à  vivre  de  peu,  à  pourvoir eux-mêmes  à  leur  subsistance,  à  supporter la  fatigue ,  et  à  se  maintenir  longtemps , sans  approvisionnements ,  dnns  des  terres où  l'ennemi ,  accoutumé  à  l'abondance, mourait  de  faim  dès  les  premiers  jours , et,  faute  de  vivres,  abandonnait  un  pays où  les  Lacédémoniens  trouvaient  sans peine  de  quoi  subsister.  (Rollin  ,  Traité des  Eludes,  t.  111,  troisième  partie.  ) —  J'oserai  dire  qu'il  n.'y  a  point  de  larcin dans  une  ville  où  l'on  n'avait  nulle  propriété, pas  même  celle  de  sa  femme.  Le larcin  était  le  châtiment  de  ce  qu'on  appelle le  personnel ,  l'égoïsme.  On  voulait qu'un  enfant  put  dérober  ce  qu'un  Spartiate s'appropriait  ;  mais  il  fallait  que  cet enfant  fût  adroit;  s'il  prenait  grossière meiit,  il  était  puni  :  c'est  une  éducation  de
+Bohème.  Au  reste ,  nous  n'avons  point  les réglementa  de  police  de  Lacédémone  ;  nous n'en  avons  d'idée  que  par  quelques  lambeaux de  Plutarque,  qui  vivait  longtemps
 après  Lycurgue.   (  Volt.  )
 
 LIVRE    IV,    CHAPITRE    VI.  33
@@ -3312,7 +3316,8 @@ La  monarchie  se  perd  lorsque  le  prince ,  rapportant  tout  uniquement à 
 
 Enfin  elle  se  perd  lorsqu'un  prince  méconnaît  son  autorité,  sa  situation, l'amour  de  ses  peuples,  et  lorsqu'il  ne  sent  pas  bien  qu'un monarque  doit  se  juger  en  sûreté ,  comme  un  despote  doit  se  croire  en péril.
 
-CHAPITRE  VIL Continuation  du  même  sujet.
+CHAPITRE  VIL
+Continuation  du  même  sujet.
 
 Le  principe  delà  monarchie  se  corrompt  lorsque  les  premières  ui-
 
@@ -5422,10 +5427,13 @@ de  la  vérité,    autant    que   l'auteur  l'était
 
 de  l'amour  de  la  gloire.  Je  suis  en  général si  pénétré  des  maximes  qu'il  annonce plutôt  qu'il  ne  les  développe  ;  je  suis  si plein  de  tout  ce  qu'il  a  dit  sur  la  liberté politique,  sur  les  tributs,  sur  le  despotisme, surlVsdavage,  que  je  n'ai  pas  le courage  de  me  joindre  aux  savants  qui  ont employé  trois  volumes  à  reprendre  des fautes  de  détail.
 
-Je  n'entrerai  point  non  plus  dans  la discussion  de  l'ancien  gouvernement  des Francs,  vainqueurs  de*  Gaulois;  dans  ce chaos  de  coutumes,  toutes  bizarres ,  toutes contradictoires ,  dans  l'examen  de  cette barbarie,  de  cette  anarchie  qui  a  duré  si longtemps,  et  sur  lesquelles  il  y  a  autant de  sentiments  différents  que  nous  en  avons en  théologie.  On  n'a  perdu  que  trop  de temps  à  descendre  dans  ces  ahîmes  de  ruines ,  et  l'auteur  de  V  Esprit  des  Lois  a  dû s'y  égarer  comme  les  autres.
+Je  n'entrerai  point  non  plus  dans  la discussion  de  l'ancien  gouvernement  des
+Francs,  vainqueurs  de*  Gaulois;  dans  ce chaos  de  coutumes,  toutes  bizarres ,  toutes contradictoires ,  dans  l'examen  de  cette barbarie,  de  cette  anarchie  qui  a  duré  si longtemps,  et  sur  lesquelles  il  y  a  autant de  sentiments  différents  que  nous  en  avons en  théologie.  On  n'a  perdu  que  trop  de temps  à  descendre  dans  ces  ahîmes  de  ruines ,  et  l'auteur  de  V  Esprit  des  Lois  a  dû s'y  égarer  comme  les  autres.
 
-Toutes  les  origines  des  nations  sont  l'obscurité même,  comme  tous  les  systèmes  sur les  principes  premiers  sont  un  chaos  de failles.  Lorsqu'un  aussi  beau  génie  que Montesquieu  se  trompe,  je  m'enfonce  dans d'autres  erreurs  en  découvrant  les  siennes.
-C'est  le  sort  de  tous  ceux  qui  courent  après la  vérité  :  ils  se  heurtent  dans  leur  course, et  tous  sont  jetés  par  terre.  Je  respecte Montesquieu  jusque  dans  ses  chutes,  parce qu'il  se  relève  pour  monter  au  ciel.  Je vais  continuer  ce  pe»it  commentaire  pour m'instruire  en  l'étudiant  sur  quelques points,  non  pour  le  critiquer  :  je  le  prends pour  mon  guide,  non  pour  mon  adversaire.
+Toutes  les  origines  des  nations  sont  l'obscurité même,  comme  tous  les  systèmes  sur les  principes  premiers  sont  un  chaos  de failles.  Lorsqu'un  aussi  beau  génie  que
+Montesquieu  se  trompe,  je  m'enfonce  dans d'autres  erreurs  en  découvrant  les  siennes.
+C'est  le  sort  de  tous  ceux  qui  courent  après la  vérité  :  ils  se  heurtent  dans  leur  course, et  tous  sont  jetés  par  terre.  Je  respecte
+Montesquieu  jusque  dans  ses  chutes,  parce qu'il  se  relève  pour  monter  au  ciel.  Je vais  continuer  ce  pe»it  commentaire  pour m'instruire  en  l'étudiant  sur  quelques points,  non  pour  le  critiquer  :  je  le  prends pour  mon  guide,  non  pour  mon  adversaire.
 (Volt.)
 
 2  Jbid.,  pag.  49C.
@@ -6497,7 +6505,8 @@ CHAPITRE  PREMIER.
 
 De  l'esclavage  civil.
 
-L'esclavage  proprement  dit  est  l'établissement  d'un  droit  qui  rend  un homme  tellement  propre  à  un  autre  homme,  qu'il  est  le  maître-  absolu de  sa  vie  et  de  ses  biens.  Il  n'est  pas  bon  par  sa .nature  ;  il  n'est  utile  ni au  mailre  ni  à  l'esclave-:  à  celui-ci,  parce  qu'il  ne  peut  rien  taire  pàT vêrTn  ,  a  e<!luiLl.>T7l)arcyqu'il  conJja^SSgç  ses  lmLi'U'S  tuultis  buitrs ju  il  s'accoutume  insensiblement  a  IHauutrer 'qu'il  devient  lier,  prompt," dui,  uulùiu,
+L'esclavage  proprement  dit  est  l'établissement  d'un  droit  qui  rend  un homme  tellement  propre  à  un  autre  homme,  qu'il  est  le  maître-  absolu de  sa  vie  et  de  ses  biens.  Il  n'est  pas  bon  par  sa .nature  ;  il  n'est  utile  ni au  mailre  ni  à  l'esclave-:  à  celui-ci,  parce  qu'il  ne  peut  rien  taire  pàT vêrTn  ,  a  e<!luiLl.>T7l)arcyqu'il  conJja^SSgç  ses  lmLi'U'S  tuultis  buitrs ju  il  s'accoutume  insensiblement  a  IHauutrer
+'qu'il  devient  lier,  prompt," dui,  uulùiu,
 
 de  mauvaises  habituel
 
@@ -6923,9 +6932,11 @@ A  Lacédémone  ,  les  esclaves  ne  pouvaient  avoir  aucune  justicecontre l
 1  Suivant  la  loi  turque,  le  maître  a  droit fie  vie  et  de  mort  sur  son  esclave;  mais  la loi  civile  ne  le  lui  permet  pas.  On  a  vu cependant,  en  Turquie,  un  Anglais  faire pendre  chez  lui  son  esclave  :  il  se  tira avec  peine  et  avec  beaucoup  d'argent  de cette  affaire,  parce  qu'en  Turquie  on
 rachète  le  meurtre,  et  on  paye  avec   de
 
-l'argent  le  sang  qu'on  a  répandu  (Guys  , Lettres  sur  la  Grèce,  n°  XXV- )
+l'argent  le  sang  qu'on  a  répandu  (Guys  ,
+Lettres  sur  la  Grèce,  n°  XXV- )
 
-3  Voyez  la  loi  III ,  au  Code  ,  de  pal  ri  a Potesiale,  qui  est  de  l'empereur  A  lexandre.
+3  Voyez  la  loi  III ,  au  Code  ,  de  pal  ri  a
+Potesiale,  qui  est  de  l'empereur  A  lexandre.
 
 *  Plutarquk,  de  la  Superstition.
 
@@ -8291,7 +8302,9 @@ vois  la  raison  de  ceci le  vois  beaucoup
 
 de  choses  à  ki  fois  :  il  faut  me  laisser  le temps  de  les  dire.  »  Le  génie  de  Montesquieu n'était  pas  de  la  trempe  de  ceux  qui »c  laissent  gouverner,  qu'on  prend,  pour ainsi  dire,  et  qu'on  laisse  à  volonté;  il  en «tait  souvent  abandonné  dans  les  forêts  de
 
-la  Brède ,  et  obsédé  dans  les  sociétés  de Paris.  Montesquieu  était  surtout  extrêmement distrait  ;  il  n'était  jamais  sûr  ni  d'écrire ni  d'avoir  écrit  ce  qu'il  avait  trouvé de  plus  beau  dans  la  méditation  :  de  là  ce* formules  si  fréquentes  :  «  J'allais  oublier de  dire. ..j'ai  oublié  de  dire...  ai-je  dit?...  » Et  ces  choses  qu'il  va  oublier,  qu'il  a  oubliées,qu'il  n'est  pas  sur  d'avoir  dites,  sont très-souvent  des  pensées ,  des  vues  sublimes.
+la  Brède ,  et  obsédé  dans  les  sociétés  de
+Paris.  Montesquieu  était  surtout  extrêmement distrait  ;  il  n'était  jamais  sûr  ni  d'écrire ni  d'avoir  écrit  ce  qu'il  avait  trouvé de  plus  beau  dans  la  méditation  :  de  là  ce* formules  si  fréquentes  :  «  J'allais  oublier de  dire. ..j'ai  oublié  de  dire...  ai-je  dit?...  »
+Et  ces  choses  qu'il  va  oublier,  qu'il  a  oubliées,qu'il  n'est  pas  sur  d'avoir  dites,  sont très-souvent  des  pensées ,  des  vues  sublimes.
 Avec  la  douceur  et  la  facilité  d'un  enfant dans  le  caractère,  il  en  avait  souvent  l'impatience, et  le  législateur  des  nations  laisse percer  quelquefois  cette  humeur  impatiente: «  Je  suis  embarrassé  de  tout  ce  que  mon  sujet me  présente  dans  ce  livre;...  j'écarte  à droite  et  à  gauche;  je  perce  et  je  me  fais jour,  etc.  »  Ces  formes,  ces  manières qu'On  a  été  étonné  de  trouver  dans  un  livre Ul  que  l'Esprit  des  Lois,  peuvent  plaire beaucoup,  parce  qu'elles  sont  l'expression fidèle  et  ingénue  de  ce  que  l'auteur  éprouvait en  écrivant,  parce  qu'elles  nous  font connaître  son  caractère  en  même  temps que  son  génie,  fous  vous  attendiez  à  ne voir  qu'un  auteur,  et  vous  ne  trouvez  qu'un homme.  (Mercure  de  France,  du  6  avril 178*.)
 
 LIVRE    XIX,    CHAPITKE    III.  251
@@ -8878,7 +8891,8 @@ u  Quand  les  eaux  de  votre  fontaine  sortent du  rocher  que  vous  aimez ,
 rides  ;  prosit  milii  vos  ili. tisse  paellas.
 Jov„  sat.  iv
 
-pirez,  non  pas  ce  qu'on  chante  à  Tempe sur  les  chalumeaux,  ou  ce  qu'on  répète  à Délos  sur  la  lyre  :  vous  voulez  que  je  parle à  la  raison  ;  elle  est  le  plus  parfait,  le  plus noble  et  le  plus  exquis  des  sens.  »
+pirez,  non  pas  ce  qu'on  chante  à  Tempe sur  les  chalumeaux,  ou  ce  qu'on  répète  à
+Délos  sur  la  lyre  :  vous  voulez  que  je  parle à  la  raison  ;  elle  est  le  plus  parfait,  le  plus noble  et  le  plus  exquis  des  sens.  »
 
 Jacob  Vernet,  qui  s'était  chargé  de  revoir les  épreuves  de  l'Esprit  des  Lois  , pensant  que  ce  morceau  y  serait  déplacé  , engagea  Montesquieu  à  le  supprimer.  Il  en reçut  la  réponse  suivante  :  «  A  l'égard  de l'Invocation  aux  Muses,  elle  a  contre  elle que  c'est  une  chose  singulière  dans  cet ouvrage  ,  et  qu'on  n'a  point  eneore  faite  ; mais  quand  une  chose  singulière  est  bonne en  elle-même ,  il  ne  faut  pas  la  rejeter pour  la  singularité,  qui  devient  elle-même une  raison  de  succès;  et  il  n'y  a  point d'ouvrage  où  il  faille  plus  songer  à  délasser le  lecteur  que  dans  celui-ci ,  à  cause de  la  longueur  et  de  la  pesanteur  des  matières. »
 
@@ -13457,7 +13471,8 @@ renls  par  femmes ,  au  défaut  des  parents  par  mules;  au  lieu  que  ,  
 
 LIVRE  VINGT-HUITIÈME  K
 
-DE  L'ORIGLNE  ET  DES  RÉVOLUTIONS  DES  LOIS  CIVILES CHEZ  LES  FRANÇAIS.
+DE  L'ORIGLNE  ET  DES  RÉVOLUTIONS  DES  LOIS  CIVILES
+CHEZ  LES  FRANÇAIS.
 
 Tn  nova  fer t  animus  mutatas  dicere  formas
 
@@ -13577,7 +13592,8 @@ Différence  capitale  entre  les  lois  saliques  et  les  lois  des  Wisigoths
 J'ai  dit  ,r  que  la  loi  des  Bourguignons  et  celle  des  Wisigoths  étaient impartiales  ;  mais  la  loi  salique  ne  le  fut  pas  :  elle  établit  entre  les  Francs elles  Romains  les  distinctions  les  plus  affligeantes.  Quand  ,a  on  avait tué  un  Franc,  un  barbare  ou  un  homme  qui  vivait  sous  la  loi  salique  ,  on payait  a  ses  parents  une  composition  de  200  sous  ;  on  n'en  payait  qu'une
 
 examiner    un    corps  de    lois.    (  Cwamhit  ,    I! ,  tit.  4! ,  chap.  vu  ;  et   Ut.. 56,   cha|>
-«le  la  Mon.  franc,  liv.  VIII ,  chap.  xxi.  ) (  P;  )
+«le  la  Mon.  franc,  liv.  VIII ,  chap.  xxi.  )
+(  P;  )
 
 '  De  bello  Gailico,  lib.  VI.
 
@@ -14839,7 +14855,8 @@ Charles  VIII  ,  de  1453.  naire    à   celui    qui   avait  le    privilèg
 
 3  Chap.  xxi  ,  art.  21  et  22.  combattre.
 
-4  Liv.  I,chap.  cxxxvi.  '  Los  chevaliers  peuvent  toujours  être 1  Chap.  ir,  art.  8.  du  nombre  des  juges.  DiîronTAiwBS ,  chap.
+4  Liv.  I,chap.  cxxxvi.  '  Los  chevaliers  peuvent  toujours  être
+1  Chap.  ir,  art.  8.  du  nombre  des  juges.  DiîronTAiwBS ,  chap.
 '■   DfrOKTAisxSi    chap.   nu,    art.    7.    sxr,  art.  48.
 
 ''et  article    et  le  21e  du  chapitre  nu  du        s  Chap.   xxir  ,  art.   li.
@@ -16444,7 +16461,9 @@ On  voit  dans  Grégoire  de  Tours  "  que  l'on  ôte  à  Sunégisile  et  �
 
 1  Ci-devant,  chap.  m.  ( P.  )  s  Fiscalia.   (Voyez  la  formule  xiv    de
 
-2  Comités.  Marculfe  ,  liv.  I.  )  11  est  dit  dans  la  Vie  de 1  Quisuntin  tntstc  reyis,  tit.  xliv,  art.  4.  saint  Màur,  dédit  fiscum  unum  ;  et  dans 4  Liv.  1,  formule  xviii.  —  Je  regrette  qna  les  annales  de  Metz  sur  l'an  7i7  ,  dédit
+2  Comités.  Marculfe  ,  liv.  I.  )  11  est  dit  dans  la  Vie  de
+1  Quisuntin  tntstc  reyis,  tit.  xliv,  art.  4.  saint  Màur,  dédit  fiscum  unum  ;  et  dans
+4  Liv.  1,  formule  xviii.  —  Je  regrette  qna  les  annales  de  Metz  sur  l'an  7i7  ,  dédit
 
 Marculfe  ne  nous  ait  conservé  dans  aucune  illi  comitalus  et  fis co s  plm-imos.  Les  Mens
 
@@ -17173,7 +17192,8 @@ Il  paraît  d'abord  extraordinaire  que  cette  reine,  fille,  sœur,  mère 
 
 1  Grégoire  de  Tours,  liv    IV,  chap.  ssu.  *  Motnire  II,   fil-  de  Chilpéric ,  cl   père
 
-2  Chap.  vu  do  Dagaberb 1  Chr<niï<juc  Jr  t'rêdêgaire ,  chap.  un.
+2  Chap.  vu  do  Dagaberb
+1  Chr<niï<juc  Jr  t'rêdêgaire ,  chap.  un.
 
 538  DE   L'ESPRIT    DES    LOIS.
 
@@ -18695,7 +18715,8 @@ vernement  monarchique 15      ,
 
 —  V.  Des  lois  relatives  à  la  nature  de  l'État  despotique.      17    J
 
-LIVRE  TROISIÈME-Des  principes  des  trois  gouvernements.
+LIVRE  TROISIÈME-
+Des  principes  des  trois  gouvernements.
 
 —  1.  Différence  de  la  nature  du  gouvernement  et  de
 
@@ -20470,9 +20491,11 @@ jC  Montesquieu,  Charles  Louis
 
 179  de  Secondât,  baron  de  la  B
 
-M72  Brede  et  ée 1849  Esprit  des  lois
+M72  Brede  et  ée
+1849  Esprit  des  lois
 
-PLEASE  DO  NOT  REMOVE CARDS  OR  SLIPS  FROM  THIS  POCKET
+PLEASE  DO  NOT  REMOVE
+CARDS  OR  SLIPS  FROM  THIS  POCKET
 
 UNIVERSITY  OF  TORONTO  LIBRARY
 

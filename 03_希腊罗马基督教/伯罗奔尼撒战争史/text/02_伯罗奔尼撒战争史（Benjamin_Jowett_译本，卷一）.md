@@ -19,7 +19,8 @@ src_sha256: "8e1331c03e2e020f35c0843c30dd1ccd964560e302bb9fbee649ffc01cf6189c"
 
 u
 
-Digitized  by  the  Internet  Archive in  2011  with  funding  from Brigham  Young  University
+Digitized  by  the  Internet  Archive in  2011  with  funding  from
+Brigham  Young  University
 
 http://www.archive.org/details/thucydidestransl01thuc
 
@@ -50,7 +51,8 @@ TRANSLATED  INTO   ENGLISH
 
 TO    WHICH    IS    PREFIXED
 
-AN  ESSA  Y  ON  INSCRIPTIONS  AND  A  NOTE ON  THE  GEOGRAPHY  OF  THUCYDIDES
+AN  ESSA  Y  ON  INSCRIPTIONS  AND  A  NOTE
+ON  THE  GEOGRAPHY  OF  THUCYDIDES
 
 BY
 
@@ -100,11 +102,13 @@ NOTE
 
 The  Revisers  have  tried,  while  comparing  the  translation carefully  with  the  original  and  correcting  (in  accordance with  the  expressed  wish  of  the  late  Master  of  Balliol) the  Essay  on  Inscriptions  by  the  help  of  recent  additions to  our  knowledge,  to  make  no  change  or  insertion  of which  they  think  he  would  have  disapproved,  and  to retain  the  general  character  of  the  work.
 
-They  desire  to  express  their  obligations,  in  the  translation, to  Mr.  E.  C.  Marchant's  edition  of  Books  II,  VI, and  VII,  and  the  late  Prof  H.  C.  Goodhart's  edition  of Book  VIII,  and,  in  the  Essay  on  Inscriptions,  to  Meisterhans'  Grammatik  der  Attischen  Inschriften,  the  Corpus Inscriptionnm  Attkaj'uin,  Suppl.  iii.,  and  Rohl's  Inscrip-Hones  Graecae  Antiqiiisshnae.
+They  desire  to  express  their  obligations,  in  the  translation, to  Mr.  E.  C.  Marchant's  edition  of  Books  II,  VI, and  VII,  and  the  late  Prof  H.  C.  Goodhart's  edition  of Book  VIII,  and,  in  the  Essay  on  Inscriptions,  to  Meisterhans'  Grammatik  der  Attischen  Inschriften,  the  Corpus
+Inscriptionnm  Attkaj'uin,  Suppl.  iii.,  and  Rohl's  Inscrip-Hones  Graecae  Antiqiiisshnae.
 
 The  text  followed  is  that  of  Bekker,  the  new  Oxford text  by  Mr.  H.  Stuart  Jones  not  being  available  until  the translation  was  in  type.
 
-It  has  been  decided  not  to  reprint  the  Notes,  as  a satisfactory  revision  of  them  would  have  greatly  delayed the  appearance  of  the  present  edition.  It  was,  however, impossible  to  cancel  the  occasional  references  to  the '  Notes '  at  the  foot  of  the  pages  of  the  translation.
+It  has  been  decided  not  to  reprint  the  Notes,  as  a satisfactory  revision  of  them  would  have  greatly  delayed the  appearance  of  the  present  edition.  It  was,  however, impossible  to  cancel  the  occasional  references  to  the
+'  Notes '  at  the  foot  of  the  pages  of  the  translation.
 
 October,  1899.
 
@@ -134,14 +138,17 @@ THE   GREATNESS   OF   THUCYDIDES
 '  man,  whatever  his  genius  may  be,  is  no  judge  of  such  a  writer  as
 
 *  Thucydides.  I  had  no  high  opinion  of  him  ten  years  ago.  I  have  now
-'  been  reading  him  with  a  mind  accustomed  to  historical  researches,  and '  to  political  affairs ;  and  I  am  astonished  at  my  own  former  blindness, '  and  at  his  greatness.' — Vol.  i.  p.  440.
+'  been  reading  him  with  a  mind  accustomed  to  historical  researches,  and
+'  to  political  affairs ;  and  I  am  astonished  at  my  own  former  blindness,
+'  and  at  his  greatness.' — Vol.  i.  p.  440.
 
 Appendix,  p.  475. — 'This  day  I  finished  Thucydides,  after  reading ^  him  with  inexpressible  interest  and  admiration.  He  is  the  greatest
 'historian  that  ever  lived.     Feb.  27,  1835.'
 
 '  I  am  still  of  the  same  mind.     May  30,  1836.'
 
-'  While  I  was  reading  the  Annals  I  was  reading  Thucydides  .  .  . '  What  made  the  Annals  appear  cold  and  poor  to  me  was  the  intense
+'  While  I  was  reading  the  Annals  I  was  reading  Thucydides  .  .  .
+'  What  made  the  Annals  appear  cold  and  poor  to  me  was  the  intense
 'interest  which  Thucydides  inspired.     Indeed,  what  colouring  is  there
 
 *  which  would  not  look  tame  when  placed  side  by  side  with  the  mag-
@@ -153,7 +160,8 @@ CONTENTS
 
 VOLUME  I
 
-On  Inscriptions  of  the  Age  of  Thucydides On  the  Geography  of  Thucydides  .
+On  Inscriptions  of  the  Age  of  Thucydides
+On  the  Geography  of  Thucydides  .
 
 Translation  ;
 Book       I
@@ -220,7 +228,8 @@ OF  THE
 
 AGE   OF  THUCYDIDES
 
-The  study  of  ancient  Greek  inscriptions,  to  which  so  great an  impulse  has  been  given  during  the  last  sixty  years  by scholars,  such  as  Boeckh,  Kirchhofif,  Kohler  and  Lolling  in Germany,  Lebas  and  Waddington  in  France,  Mr.  Charles Newton  in  England,  as  well  as  by  Greek  archaeologists
+The  study  of  ancient  Greek  inscriptions,  to  which  so  great an  impulse  has  been  given  during  the  last  sixty  years  by scholars,  such  as  Boeckh,  Kirchhofif,  Kohler  and  Lolling  in Germany,  Lebas  and  Waddington  in  France,  Mr.  Charles
+Newton  in  England,  as  well  as  by  Greek  archaeologists
 such  as   Rangabe,  throws  a  real  but  not  a  considerable
 light  upon    the    history  of  Greece.     Many  thousands  of
 them  have  been  already  collected ;  and  the  number  may be  indefinitely  increased  by  the  zeal  and  industry  of  the
@@ -268,14 +277,16 @@ ME^^  ....  PP  (?)
 
 we  are  able  from  the  double  form  of  the  letter  ^  (5  ^) and  from  the  syllable  ME^^  to  infer  with  tolerable  certainty that  the  text  falls  in  the  period  of  transition  from one  form  of  the  letter  to  the  other,  about  460-447  ^,  and relates  to  the  establishment  of  the  Messenians  at  Naupactus  soon  after  455  B.C.  (Thuc.  i.  103  init.)  ^  But  the period  of  transition  may  likewise  introduce  a  new  element of  uncertainty  in  determining  the  date  from  the  forms  of the  letters ;  and  the  matter  of  inscriptions  ma}'  in  a  few instances  be  older  than  the  time  at  which  they  were engraven,  e.g.  C.  I.  A.  8,  93,  283  and  Suppl.  ii.  The country  in  which  an  inscription  is  found  or  the  city  to which  it  refers  is  also  a  criterion  not  to  be  neglected.
 The  text  itself  may  help  to  supply  its  own  lacunae.  A word,  a  line,  several  lines  may  be  wanting,  but  different syllables  of  the  imperfect  word,  or  parts  of  the  line,  may be  collected  from  another  place  in  the  same  inscription.
-For  example,  the  letters  AX  I  in  C.  I.  A.  10  are  the vestiges  ofZYMMAXIA,  as  may  be  easily  inferred  from the  rest  of  the  inscription;  from  the  syllables  KOU0450 and  ONION  in  different  parts  of  C.  I.  A.  13  the  whole word  1<0A045ANIAN  may  legitimartely  be  extracted;  in C.  LA.  Suppl.  i.  61  a  (a  treaty  between  the  Selymbrians and  Athenians),  from  KId  .  .  .  ^,  aided  by  a  comparison of  Xenophon,  Hellenica,  i.  3.  10,  we  can  elicit  without  diffi-
+For  example,  the  letters  AX  I  in  C.  I.  A.  10  are  the vestiges  ofZYMMAXIA,  as  may  be  easily  inferred  from the  rest  of  the  inscription;  from  the  syllables  KOU0450 and  ONION  in  different  parts  of  C.  I.  A.  13  the  whole word  1<0A045ANIAN  may  legitimartely  be  extracted;  in
+C.  LA.  Suppl.  i.  61  a  (a  treaty  between  the  Selymbrians and  Athenians),  from  KId  .  .  .  ^,  aided  by  a  comparison of  Xenophon,  Hellenica,  i.  3.  10,  we  can  elicit  without  diffi-
 culty the  name  AAKIBIAAH^.      In  C.  L  A.  Suppl.  i.  96
 
 ^  Roberts,  Introduction  to  Greek  Epigraphy,  pp.  io6,  107. ^  Or  soon  after  461  if  we  accept  the  conjecture  TerapTw  for  Se/faro;  in Thuc.  i.  103.
 
 INSCRIPTIONS  XI 11
 
-the  word  MYTIUENAION  and  the  partially  effaced  l<U^- [POYjXOl^  clearly  show  that  the  inscription  relates  to
+the  word  MYTIUENAION  and  the  partially  effaced  l<U^-
+[POYjXOl^  clearly  show  that  the  inscription  relates  to
 the  events  recorded  in  Thucydides,  iii.  50.     Although  the
 first  impression  excited  in  the  mind  by  the  appearance  of the  half-effaced  lines  is  one  of  bewilderment  and  unfami-
 liarity,  out  of  the  chaos  order  soon  begins  to  arise.     The
@@ -308,7 +319,8 @@ XIV  THUCYDIDES
 
 ship  of  Euclides^;  it  is  probable  that  the  Ionic  alphabet was  in  literary  use  when  it  was  not  yet  employed  in public  documents.  There  was  a  gradual  change  from slanting  to  upright  forms  ;  and  it  is  interesting  to  trace the  manner  in  which  some  refractory  straggling  letters, such  as  M  and  N,  were  coerced  into  regularity.  In  the interval  between  the  Persian  and  Peloponnesian  wars  the archaic  style  disappears,  and  the  hand  of  the  engraver works  with  more  clearness  and  precision.
 
-Having  determined  the  letters  and  from  them  formed a  conjecture  of  the  date  of  the  inscription,  and  assisted  by a  knowledge  of  the  place  in  which  it  is  found,  the  decipherer will  now  proceed  to  gather  a  meaning  from  the  words  or syllables  which  are  legible.  (The  reader  must  be  reminded that  in  this  short  outline  we  are  speaking  of  early  imperfect inscriptions,  and  chiefly  of  those  contemporary  with  Thucydides.)  A  very  few  scattered  words  are  sufficient  to  tell the  general  subject :  it  may  be  a  treaty  of  peace  or  alliance, the  dedication  of  an  offering,  a  grant  of  privileges  to  a  state or  an  individual,  an  epitaph,  an  inventory  of  treasure, a  boundary  mark,  the  cost  of  a  public  edifice,  a  catalogue of  confiscated  goods,  a  direction  for  a  festival  or  a  sacrifice or  the  building  of  a  temple,  a  prohibition,  a  punishment ; any  historical  event,  any  incident  of  private  life,  may  turn up  in  an  inscription.  We  are  sometimes  able  to  trace a  coincidence  of  names  occurring  in  Thucydides  or Xenophon  which  may  serve  as  a  clue.  But  we  can seldom  proceed  much  further.  The  details  which  we seek  to  extract  from  a  fragment  are  necessarily  incoherent, a  food  for  guesses.  A  few  inscriptions  only  preserve a  clear  and  entire  meaning,  or  may  receive  it  from a  comparison  of  contemporary  history.  We  had  better begin  by  moderating  our  expectations,  if  we  would  avoid
+Having  determined  the  letters  and  from  them  formed a  conjecture  of  the  date  of  the  inscription,  and  assisted  by a  knowledge  of  the  place  in  which  it  is  found,  the  decipherer will  now  proceed  to  gather  a  meaning  from  the  words  or syllables  which  are  legible.  (The  reader  must  be  reminded that  in  this  short  outline  we  are  speaking  of  early  imperfect inscriptions,  and  chiefly  of  those  contemporary  with  Thucydides.)  A  very  few  scattered  words  are  sufficient  to  tell the  general  subject :  it  may  be  a  treaty  of  peace  or  alliance, the  dedication  of  an  offering,  a  grant  of  privileges  to  a  state or  an  individual,  an  epitaph,  an  inventory  of  treasure, a  boundary  mark,  the  cost  of  a  public  edifice,  a  catalogue of  confiscated  goods,  a  direction  for  a  festival  or  a  sacrifice or  the  building  of  a  temple,  a  prohibition,  a  punishment ; any  historical  event,  any  incident  of  private  life,  may  turn up  in  an  inscription.  We  are  sometimes  able  to  trace a  coincidence  of  names  occurring  in  Thucydides  or
+Xenophon  which  may  serve  as  a  clue.  But  we  can seldom  proceed  much  further.  The  details  which  we seek  to  extract  from  a  fragment  are  necessarily  incoherent, a  food  for  guesses.  A  few  inscriptions  only  preserve a  clear  and  entire  meaning,  or  may  receive  it  from a  comparison  of  contemporary  history.  We  had  better begin  by  moderating  our  expectations,  if  we  would  avoid
 
 ^  The  Ionic  forms  appear,  often  side  by  side  with  the  others,  with increasing  frequency  from  446  onwards  :  or  in  isolated  cases  even  earher. .See  Meisterhans,  Grammatik  dcr  Attischen  Inschriften,  §  3 ;  Roberts,
 Introduction  to  Greek  Epigraphy,  pp.  103   107.
@@ -326,14 +338,16 @@ It  may  be  truly  said  that  the  inscriptions  of  the  fifth  century befor
 
 XVI  THUCYDIDES
 
-the  expulsion  of  the  Pisistratidae  (Herod,  v.  77;  C.  I.  A. 334  and  Suppl.  ii)  ^  There  is  still  to  be  seen  the  basis  of some  of  the  'many  statues'  which  Micythus  dedicated  at Olympia  (Herod,  vii.  171;  I.  G.  A.  532):  and  'pillars' from  the  ruins  of  the  original  temple  of  Artemis  at  Ephesus bear  traces  of  the  dedication  Bao-iXev?  'Kpola-os  dv€^r;K€(  Herod, i.  92 ;  Hicks,  Manual  of  Greek  Historical  Inscriptions, p.  5  :  I.  G.  A.  493).  Such  testimony  is  still  more  needed for  the  verification  of  later  historians.  An  inscription (C.  I.  A.  273,  cp.  22  a  Suppl.  i)  corrects  a  name  found  in Diodorus,  xii.  58,  and  also  in  Athenaeus,  v.  p.  218.  By these  writers  the  archon  of  the  year  01.  88.  3  (b.  c.  426) is  called  Euthydemus,  and,  by  the  author  of  the  argument to  Aristophanes'  Acharnians,  Euthymenes.  But,  as  is shown  by  the  inscription  referred  to  (the  long  inscription which  records  the  expenditure  of  the  sacred  treasure  of Athens,  01.  86.  4 — 89.  2),  the  real  name  was  Euthynus, a  name  which  has  been  correctly  preserved  in  the  anonymous Life  of  Thucydides  (p.  14,  1.  35,  Bekker),  and  by  the Scholiast  on  Lucian  Tim.  30.  In  Plutarch  (Pericles  xiii), we  find  what  at  first  sight  appears  to  be  an  unfounded  and
+the  expulsion  of  the  Pisistratidae  (Herod,  v.  77;  C.  I.  A. 334  and  Suppl.  ii)  ^  There  is  still  to  be  seen  the  basis  of some  of  the  'many  statues'  which  Micythus  dedicated  at
+Olympia  (Herod,  vii.  171;  I.  G.  A.  532):  and  'pillars' from  the  ruins  of  the  original  temple  of  Artemis  at  Ephesus bear  traces  of  the  dedication  Bao-iXev?  'Kpola-os  dv€^r;K€(  Herod, i.  92 ;  Hicks,  Manual  of  Greek  Historical  Inscriptions, p.  5  :  I.  G.  A.  493).  Such  testimony  is  still  more  needed for  the  verification  of  later  historians.  An  inscription (C.  I.  A.  273,  cp.  22  a  Suppl.  i)  corrects  a  name  found  in Diodorus,  xii.  58,  and  also  in  Athenaeus,  v.  p.  218.  By these  writers  the  archon  of  the  year  01.  88.  3  (b.  c.  426) is  called  Euthydemus,  and,  by  the  author  of  the  argument to  Aristophanes'  Acharnians,  Euthymenes.  But,  as  is shown  by  the  inscription  referred  to  (the  long  inscription which  records  the  expenditure  of  the  sacred  treasure  of Athens,  01.  86.  4 — 89.  2),  the  real  name  was  Euthynus, a  name  which  has  been  correctly  preserved  in  the  anonymous Life  of  Thucydides  (p.  14,  1.  35,  Bekker),  and  by  the Scholiast  on  Lucian  Tim.  30.  In  Plutarch  (Pericles  xiii), we  find  what  at  first  sight  appears  to  be  an  unfounded  and
 
 ^     ''KOv^a  BoiojTwv  Kal  Xa\Ki5ea)v  Sa^dcravTfS
 iraiSey  'A^tjvaicov  tpy^iacriv  (v  noXefiov beff/xo)  kv  a-)(Kv6tvrL  cidrjpeo)  'ia^icrav  {;/3piv 7WV  tirirovs  h^KQmrjv  HaXKabi  raob''  eOcaav.
 [Two  distinct  forms  of  the  inscription  existed,  and  fragments  of  both
 have  been  discovered.     First  were  found,  and  edited  in  1869,  the  letters
 
-E  NAIONEPAM/ PPO^AEIA
+E  NAIONEPAM/
+PPO^AEIA
 
 Their  appearance  showed  that  they  dated  from  the  time  of  Pericles : they  must  therefore  have  been  copied,  or  restored  by  memory,  from  the original.  Of  an  earlier  inscription,  being  very  likely  a  piece  of  this original  itself,  broken  up  during  the  Persian  occupation,  were  found, and  edited  in  1887,  the  letters
 
@@ -344,7 +358,8 @@ showing  that  Herodotus  quotes  the  restored  inscription,  in  which  the tw
 
 INSCRIPTIONS  XVI I
 
-gossiping  anecdote,  about  a  workman  emplo3^ed  on  the Propylaea,  and  distinguished  for  his  skill  and  zeal,  who had  fallen  from  a  height  so  that  his  life  was  despaired  of.
+gossiping  anecdote,  about  a  workman  emplo3^ed  on  the
+Propylaea,  and  distinguished  for  his  skill  and  zeal,  who had  fallen  from  a  height  so  that  his  life  was  despaired  of.
 
 Plutarch  continues  :  aOvfjiOvvTo^  h\  rov  ITept/cXeW?  r]  Oca's  ovap <fiav€Lcra  crvvera^e  OcpaTreiav  fj  ^(poifxevo^  6  Tl€pLK\rj<s  ra^^v  kol  pa8i'ws IdaaTo  rov  avOpiMirov'  cTrt  roiVo)  Se  Kat  ro  ^aX.Kovv  ayaX/xa  rrjs
 Yyict'as    AOr)va<;   av€(TTY}(T€v  Iv  aKpoTToXei  Trapa  rov  ^oj/xor,   09  Kat
@@ -355,7 +370,8 @@ to    this   very    statue    (C.    I.   A.   335,    'AOrjvaiot  ry  WOrjvala
 
 'YyuLo),  or  at  least  to  the  statue  which  gave  rise  to  Plutarch's story.  Pausanias,  i.  29.  7,  says  that  in  the  battle of  Tanagra  the  Athenians  had  the  assistance  of  troops  not only  from  Argos  (Thuc.  i.  107  fin.)  but  from  Cleonae,  and that  the  Cleonaeans  who  fell  were  buried  in  the  Ceramicus.  Four  pieces  of  a  monumental  inscription,  suiting the  date,  and  containing  several  Doric  names,  besides a  trace  of  the  word  [Tav]dypa,  confirm  Pausanias'  statement (C.  I.  A.  441  and  Suppl.  ii).
 
-Votive  inscriptions  have  been  discovered  at  Olympia which  were  put  up  by  the  Lacedaemonians  after  the revolt  of  the  Helots  in  464;  by  the  Lacedaemonians  and their  allies  to  commemorate  the  victory  of  Tanagra  ;  and, on  the  other  side,  by  the  ^  Messenians  and  Naupactians,' together  with  the  statue  of  Victory  by  the  sculptor  Paeonius, to  commemorate,  according  to  Pausanias,  a  victory  over the  Acarnanians,  but,  according  to  the  account  of  the Messenians  themselves,  their  great  success  at  Sphacteria.
+Votive  inscriptions  have  been  discovered  at  Olympia which  were  put  up  by  the  Lacedaemonians  after  the revolt  of  the  Helots  in  464;  by  the  Lacedaemonians  and their  allies  to  commemorate  the  victory  of  Tanagra  ;  and, on  the  other  side,  by  the  ^  Messenians  and  Naupactians,' together  with  the  statue  of  Victory  by  the  sculptor  Paeonius, to  commemorate,  according  to  Pausanias,  a  victory  over the  Acarnanians,  but,  according  to  the  account  of  the
+Messenians  themselves,  their  great  success  at  Sphacteria.
 (See  L  G.  A.  75,  Paus.  v.  24.  3:  L  G.  A.  26  a,  Paus.
 V.  10.  4:  L  G.  A.  348,  Paus.  v.  26.  i;  and  cp.  Hicks, Manual,  pp.  81,  341.)  These  as  well  as  several  other inscriptions  bear  witness  to  the  general  trustworthiness of  Pausanias,  but  point  to  several  inaccuracies  in  detail on  his  part  or  on  that  of  his  informant.  Two  passages of  Aristophanes  may  here  be  illustrated  from  inscriptions.
 In  the  Scholia  on  Knights,  969,  S/xtKi'^?;?  is  asserted  to
@@ -374,7 +390,8 @@ which,  he  says,  is  a  reference  to  a  bronze  figure  of  the Trojan  hors
 Xat/3e8ry/>tos  EvayyeAov   ck   KoiAt^?  dveOqKe.
 
 And  these  very  words  inscribed  on  a  pedestal  (C.  LA.  406) have  been  discovered  on  the  Acropolis.  More  important contributions  to  history  are  made  by  the  ra^i?  cf>6pov (C.  I.  A.  37),  or  estimate  of  the  Athenian  tribute,  framed  in 425  B.C.,  which  has  been  thought  by  some  to  confirm  the statements  of  the  Orators  respecting  the  doubling  of  the tribute  during  the  Peloponnesian  war  (see  infra,  p.  xlv).
-Still  more  important  is  the  inscription  (C.  I.  A.  433)  over the  Athenians  of  the  tribe  Erechtheis,  who  fell  all  in  the same  year  (about  459  b.  c.)  in  Cyprus,  in  Egypt,  in Phoenicia,  at  Halieis,  in  Aegina,  and  at  Megara  :  or  that containing  part  of  the  treaty  made  by  Athens  with  Argos (C.  I.  A.  46  b,  Suppl.  i)  in  the  year  420  b.  c.  Both  of  these verify  the  details  of  Thucydides,  and  are  worth  many pages  of  Diodorus  or  Plutarch.  In  the  tribute  lists  of the  year  443  b.  c,  C.  I.  A.  237,  we  find  traces  of  a  name beloved  in  Greek  literature —
+Still  more  important  is  the  inscription  (C.  I.  A.  433)  over the  Athenians  of  the  tribe  Erechtheis,  who  fell  all  in  the same  year  (about  459  b.  c.)  in  Cyprus,  in  Egypt,  in
+Phoenicia,  at  Halieis,  in  Aegina,  and  at  Megara  :  or  that containing  part  of  the  treaty  made  by  Athens  with  Argos (C.  I.  A.  46  b,  Suppl.  i)  in  the  year  420  b.  c.  Both  of  these verify  the  details  of  Thucydides,  and  are  worth  many pages  of  Diodorus  or  Plutarch.  In  the  tribute  lists  of the  year  443  b.  c,  C.  I.  A.  237,  we  find  traces  of  a  name beloved  in  Greek  literature —
 
 [^]0[ct5]01<U[E5:]   l<OUO[NEOEN   HEUUENOTAM  lA]^    EN
 
@@ -408,7 +425,11 @@ grounds,  is  in  reality  certain  (C.  I.  A.  37 ;  a.  b.  c.  1.  4  ff.) :
 
 XEPO[TON EPI  TA]C  POUEC   AYO  [MEN
 
-EPI  TA^  EPI  OPAIKE^]  AYO  AE  E[PI  IONIAN AYO  A]E  EPI  N[E^OY^  AYO  AE  EPI  HEUUE£- P]ONTO[N.  Here,  out  of  the  hint  of  HEUUE^PON-TON  contained  in  ONTO,  the  occurrence  of  the  word POAEI^,  the  repetition  of  AYO,  combined  with  our knowledge  of  the  division  of  the  tributary  cities  into  four  or five  groups,  an  important  part  of  an  inscription  is  recovered.
+EPI  TA^  EPI  OPAIKE^]  AYO  AE  E[PI  IONIAN
+AYO  A]E  EPI  N[E^OY^  AYO  AE  EPI  HEUUE£-
+P]ONTO[N.  Here,  out  of  the  hint  of  HEUUE^PON-
+TON  contained  in  ONTO,  the  occurrence  of  the  word
+POAEI^,  the  repetition  of  AYO,  combined  with  our knowledge  of  the  division  of  the  tributary  cities  into  four  or five  groups,  an  important  part  of  an  inscription  is  recovered.
 So  much  may  be  made  out  of  so  little.  In  this,  as  in  other cases,  the  power  of  divination  is  relative  to  the  nature  of the  materials,  which  create  a  method  for  themselves.  If the  matter  of  early  Greek  inscriptions  were  varied  like literary  compositions,  much  less  progress  could  be  made  in the  interpretation  of  them.  They  would  be  curious  fragments from  which  nothing  of  importance  could  be  elicited.
 
 It  is  this  fragmentary  character  of  Greek  inscriptions which  distinguishes  the  study  of  them  from  that  of  Assyrian or  Egyptian.  Before  we  can  interpret  them  we have  to  restore  them  ;  or  rather  the  interpretation  and  the restoration  of  them  go  hand  in  hand.  It  is  another peculiarity  in  the  study  of  them  that  a  large  literature can  be  brought  to  bear  upon  them  ;  and  that  we  do  not, as  in  the  case  of  most  other  inscriptions,  derive  our  knowledge of  them  from  themselves  only.
@@ -447,7 +468,8 @@ INSCRIPTIONS  XXV
 
 321^  Suppl.  ii.  and  iii,  322 ;  Newton  and  Hicks,  p.  84  ff.) ; in  a  somewhat  later  inscription  (C.  I.  A.  324)  an  estimate  is given  of  the  cost  of  the  building,  including  the  prices  of the  statues,  the  daily  wages  (in  one  case  a  drachma)  of  the men  employed,  and  the  quantities  of  the  columns.  And  all these  things,  though  the  records  of  them  are  but  fragmentary, come  to  us,  not  strained  through  books,  but  fresh  from the  chisel  of  the  workman.  We  dig  among  the  crumbling remains  of  antiquity,  and  out  of  these  is  gradually  built up  a  real  although  very  imperfect  image  of  the  past.
 
-It  must  not  be  forgotten,  however,  that  inscriptions begin  to  grow  numerous  and  legible  as  Hellas  declines, and  that  the  greater  part  of  the  notices  preserved  in  them relate  to  the  time,  not  of  her  glory,  but  of  her  decay.  The historian  of  Athens  becomes  aware  that  a  long  study  such as  Boeckh  devoted  to  these  ancient  documents  adds  little to  our  knowledge  of  Greek  history  in  the  fifth  century before  Christ,  but  a  great  deal  to  that  of  Alexandrian  and Roman  times.  He  may  add  the  warning  that  we  must not  antedate  our  knowledge,  or  transfer  to  the  age  of Pericles  or  Demosthenes  institutions  and  forms  of  life which  belong  to  succeeding  centuries.
+It  must  not  be  forgotten,  however,  that  inscriptions begin  to  grow  numerous  and  legible  as  Hellas  declines, and  that  the  greater  part  of  the  notices  preserved  in  them relate  to  the  time,  not  of  her  glory,  but  of  her  decay.  The historian  of  Athens  becomes  aware  that  a  long  study  such as  Boeckh  devoted  to  these  ancient  documents  adds  little to  our  knowledge  of  Greek  history  in  the  fifth  century before  Christ,  but  a  great  deal  to  that  of  Alexandrian  and Roman  times.  He  may  add  the  warning  that  we  must not  antedate  our  knowledge,  or  transfer  to  the  age  of
+Pericles  or  Demosthenes  institutions  and  forms  of  life which  belong  to  succeeding  centuries.
 
 The  use  of  inscriptions  was  not  unknown  to  Herodotus (i.  51,  187;  ii.  106,  136,  141  ;  iii.  88;  iv.  87,  88,  91;  v. 59-61,  77 ;  vi.  14 ;  vii.  228 ;  viii.  82),  and  Thucydides (vi.  54  fin.,  59;  cp.  V.  18  fin.,  23  fin.,  47  fin.,  56  med.),  and became  more  frequent  among  later  Greek  writers.  Collections were  formed  of  them  in  the  third  and  second  centuries before  Christ  (see  Boeckh,  C.  I.  G.  praef  p.  viii).  Thus  Philochorus  the  historian  (fl.  B.C.  307-261)  is  recorded  by  Suidas to  have  published  eTriyptt/x/xara  'ArriKa,  Attic  inscriptions.
 Polemo,  a  contemporary  of  Aristophanes  of  Byzantium (about  200  B.C.),  and  a  famous  man  in  his  day,  is  said  to  have composed,  among  many  other  works,  a  book  upon  'inscriptions in  various  cities '  (Athenaeus,  x.  p.  436  D,  p.  442  E), and  two  other  books,  one  *  on  the  votive  offerings  at  Lacedaemon'  (Athenaeus,  xiii.  p.  574  C),  and  another  'on  the
@@ -465,7 +487,8 @@ One  great  interest  of  ancient  inscriptions  remains  to  be mentioned.  It 
 INSCRIPTIONS  XXVU
 
 has  been  found  the  inscription  by  which  Pisistratus  the  son of  Hippias  commemorated  his  archonship.  On  the  bronze serpent  which  supported  the  tripod  dedicated  at  Delphi,  and is  now  preserved  in  the  hippodrome  of  Constantinople, may  be  read  to  this  day  the  names  of  the  allied  states  which fought  at  Plataea.  In  the  Louvre  at  Paris  is  still  to  be seen  the  tablet  (already  referred  to)  on  which  a  record  is preserved  of  Athenians  belonging  to  a  single  tribe  who fell  in  one  year  in  many  distant  lands,  a  living  monument of  the  superhuman  energy  which  at  that  time  inspired  the Athenian  people.  And,  although  such  a  reflection  adds nothing  to  our  knowledge,  it  increases  the  feeling  with which  we  regard  these  monuments,  and  quickens  and enlivens  the  study  of  them.  It  is  not  that  the  ancients themselves  thought  or  could  have  thought  of  them  with the  interest  which  Greek  history  has  imparted  to  them, or  that  Themistocles  and  Pericles  derived  their  greatness from  the  works  which  were  the  expression  of  it.  But we,  looking  back,  like  to  see  with  our  own  eyes  what  we have  been  reading  and  hearing  about  all  our  lives,  and  to be  connected  by  a  new,  though  a  fanciful  tie,  with  the  past.
-One  of  the  most  important  facts  to  be  gathered  from Greek  inscriptions  is  the  very  general  one,  that  none  of them  are  older  than  the  seventh  century  before  Christ.
+One  of  the  most  important  facts  to  be  gathered  from
+Greek  inscriptions  is  the  very  general  one,  that  none  of them  are  older  than  the  seventh  century  before  Christ.
 Not  only  is  little  or  nothing  known  of  the  ages  which preceded,  but  the  non-existence  of  records  and  documents seems  to  show  that  there  was  not  much  to  be  known  of them.  Hellenic  civiHzation  and  Hellenic  art  burst  suddenly into  life  :  there  was  no  knowledge  '  hoary  with  age  ' (Plato,  Tim.  22  B) ;  nor  any  architecture  or  sculpture which  had  existed  in  the  same  form  during  thousands of  years ;  nor  slow  growth  or  change  of  style  such  as  was developed  in  mediaeval  times;  at  any  rate  there  is  no
 evidence  of  it  \     Nor  is  there  any  reason  to  beheve  that
 
@@ -510,7 +533,8 @@ TTOLS      Npt(T(TT(Jiv6s    T€     KOL      VoStXXr)?
 
 (TU)(f)po)V  y    w   Ovyarep. — Cp.  also  p.  xciv.
 
-Two  other  inscriptions  have  found  their  way  into  the Anthology.  The  first  is  attributed  by  the  collector  without much  foundation  to  Anacreon.
+Two  other  inscriptions  have  found  their  way  into  the
+Anthology.  The  first  is  attributed  by  the  collector  without much  foundation  to  Anacreon.
 
 XXX  THUCYDIDES
 
@@ -539,7 +563,8 @@ INSCRIPTIONS  XXXI
 
 to  a  monumental  character  than  a  MS.  or  printed  book.
 Others  erected  by  states  or  individuals  may  have  been  the expressions  of  some  ancient  tradition.  Their  character can  only  be  determined  by  a  familiar  knowledge  of  the letters,  words,  and  forms  which  occur  in  them  and  by  their agreement  with  some  other  record  of  the  events  to  which they  refer.  But  owing  to  the  deficiency  of  information,  or the  mutilation  of  the  inscription  itself,  the  diagnosis  of  the critic  may  often  be  at  fault.  The  definition  of  forgery itself  is  not  quite  simple,  for  it  admits  of  degrees  ;  fiction may  easily  mingle  with  truth  ;  and  the  deception  may  be more  or  less  conscious  to  the  inventor.  In  modern  as  well as  in  ancient  times  there  have  been  a  few  instances  of  fraud.
-Cyriac  of  Ancona  (1391— about  1450^  who  traversed Greece,  Asia  Minor,  and  Syria  in  search  of  MSS.,  inscriptions, and  other  antiquities,  was  accused  by  some  among  his contemporaries  of  dishonesty,  though  his  credit  has  been maintained  by  later  writers  \  An  archaeologist  of  the last  century  (Fourmont)  destroyed  some  of  his  materials and  invented  others  (Boeckh,  C.  I.  G.  p.  61  fif.).  At  the time  the  inventor  escapes  with  impunity :  there  is  no  one to  follow  him  in  his  travels  through  a  country  which  can hardly  be  traversed  with  safety :  the  knowledge  and  experience do  not  as  yet  exist  which  can  detect  his  forgeries.
+Cyriac  of  Ancona  (1391— about  1450^  who  traversed
+Greece,  Asia  Minor,  and  Syria  in  search  of  MSS.,  inscriptions, and  other  antiquities,  was  accused  by  some  among  his contemporaries  of  dishonesty,  though  his  credit  has  been maintained  by  later  writers  \  An  archaeologist  of  the last  century  (Fourmont)  destroyed  some  of  his  materials and  invented  others  (Boeckh,  C.  I.  G.  p.  61  fif.).  At  the time  the  inventor  escapes  with  impunity :  there  is  no  one to  follow  him  in  his  travels  through  a  country  which  can hardly  be  traversed  with  safety :  the  knowledge  and  experience do  not  as  yet  exist  which  can  detect  his  forgeries.
 But  the  time  comes  when  some  internal  or  external evidence  rises  up  against  him ;  when  the  use  of  a  letter or  a  mark,  the  anachronism  of  thought  or  of  fact,  unexpectedly betrays  him.  Forgery  has  been  much  more difficult  in  the  nineteenth  century  than  in  the  eighteenth, and  in  the  later  half  than  in  the  first  half  of  the  century.
 It  should  be  remembered  also  that  literary  forgery  easily arises  out  of  error  ;  like  many  other  kinds  of  dishonesty,  it contains  an  admixture  of  inaccuracy.  The  careless  enthusiastic scholar  makes  an  imperfect  copy  of  a  short  fragment;
 
@@ -590,7 +615,8 @@ The  Hellenic  cities  of  Macedonia  were  similarly  situated, and  for  a  si
 XXXIV  THUCYDIDES
 
 40,  and,  for  a  discussion  of  all  these  points,  Kohler,  Delisch-Attischer  Bund,  part  ii.  cap.  3.)  There  was  another  class of  tributaries,  those  on  the  Persian  border,  of  whom  we know  but  little  ;  they  probably  hesitated  in  their  allegiance between  the  Athenians  and  the  Persian  king,  and  paid tribute  accordingly  (cp.  Hdt.  vi.  42;  Thuc.  viii.  5).  There  is nothing  to  indicate  that  any  of  the  Greek  cities  in  Cyprus and  Crete  ever  paid  tribute  to  Athens,  or  that  the  attempts of  Athens  to  establish  her  influence  in  these  great  islands mentioned  by  Thucydides  (i.  94,  104,  112,  ii.  85)  met  with any  success :  though  about  and  after  the  end  of  the  Peloponnesian  War  we  find  Athens  in  friendly  relations  with King  Evagoras  of  Salamis  (Grote,  ch.  Ixxvi,  C.  LA.  i.  64).
-Several  states,  e.  g.  Amphipolis,  Samos,  are  not  to  be found  in  the  quota  lists,  although  Thucydides  mentions the  income  derived  by  Athens  from  Amphipolis  (iv.  108), and  numbers  Samos  among  the  tributaries  of  Athens (vii.  57  init.).  (See  Boeckh,  Staatshaush.  vol.  ii.  p.  657  ff.)^ By  424,  when  Cythera  was  reduced  (iv.  57  fin.),  the  lists have  become  fragmentary.  There  is  no  indication  that  the Athenian  Cleruchi  paid  tribute,  with  the  exception  of  those in  Lemnos  and  Imbros,  colonized  before  the  establishment of  the  Delian  league.  [Where  names  occur,  in  the quota  lists,  of  places  in  which  Athenian  KXrjpovxot  are  said to  have  been  settled,  e.  g.  Chalcis  in  Euboea,  the  Thracian Chersonese,  Naxos,  Andros,  the  tribute  was  probably  paid by  the  original  inhabitants,  who  remained  by  the  side  of  the Athenian  settlers.  In  Lesbos,  Thucydides  specially  mentions the  fact  that  after  the  establishment  of  a  cleruchy the  Lesbians  paid  no  tribute  (iii.  50).  See  on  the  whole question  Kirchhoff,  Tributpflichtigkeit  der  Att.  Kler.,  Abhandl.  der  Berl.  Acad.,  1878  :  and  Beloch,  Rheinisches Museum,  xxxix.  pp.  45,  46.]
+Several  states,  e.  g.  Amphipolis,  Samos,  are  not  to  be found  in  the  quota  lists,  although  Thucydides  mentions the  income  derived  by  Athens  from  Amphipolis  (iv.  108), and  numbers  Samos  among  the  tributaries  of  Athens (vii.  57  init.).  (See  Boeckh,  Staatshaush.  vol.  ii.  p.  657  ff.)^ By  424,  when  Cythera  was  reduced  (iv.  57  fin.),  the  lists have  become  fragmentary.  There  is  no  indication  that  the Athenian  Cleruchi  paid  tribute,  with  the  exception  of  those in  Lemnos  and  Imbros,  colonized  before  the  establishment of  the  Delian  league.  [Where  names  occur,  in  the quota  lists,  of  places  in  which  Athenian  KXrjpovxot  are  said to  have  been  settled,  e.  g.  Chalcis  in  Euboea,  the  Thracian Chersonese,  Naxos,  Andros,  the  tribute  was  probably  paid by  the  original  inhabitants,  who  remained  by  the  side  of  the Athenian  settlers.  In  Lesbos,  Thucydides  specially  mentions the  fact  that  after  the  establishment  of  a  cleruchy the  Lesbians  paid  no  tribute  (iii.  50).  See  on  the  whole question  Kirchhoff,  Tributpflichtigkeit  der  Att.  Kler.,  Abhandl.  der  Berl.  Acad.,  1878  :  and  Beloch,  Rheinisches
+Museum,  xxxix.  pp.  45,  46.]
 
 ^  P.  411  ff.  of  the  3rd  ed.  (Frankel)  and  notes.  Some  of  the  smaller cities  mentioned  by  Boeckh  probably  paid  with  others  as  avvreXus: others  never  actually  pay  tribute  in  our  extant  lists  of  quotas,  though they  may  have  occurred  in  rd^ds.
 
@@ -623,7 +649,8 @@ is  observable  in  the  successive  years.     While  the  more
 
 INSCRIPTIONS  xxxvii
 
-archaic  nowhere  appear  in  them,  the  forms  AABA/PS® still  for  a  time  remain,  sometimes  varying  in  the  same  inscription, sometimes  recurring  later  than  the  more  modern forms  (Kohler,  Delisch-Attischer  Bund,  p.  4 ;  Roberts, Epigraphy,  p.  102).  An  inscription  which  has  been  discovered since  the  time  of  Boeckh  enables  us  to  correct  two erroneous  conclusions  which  he  drew:  (i)  he  placed  the commencement  of  the  series  in  447  B.C.  instead  of  454  ;  {2) he  estimated  the  quota  paid  to  the  Goddess  as  jljy  instead of  -^jj.  The  inscription  which  gave  us  the  facts  (C.  I.  A.
+archaic  nowhere  appear  in  them,  the  forms  AABA/PS® still  for  a  time  remain,  sometimes  varying  in  the  same  inscription, sometimes  recurring  later  than  the  more  modern forms  (Kohler,  Delisch-Attischer  Bund,  p.  4 ;  Roberts,
+Epigraphy,  p.  102).  An  inscription  which  has  been  discovered since  the  time  of  Boeckh  enables  us  to  correct  two erroneous  conclusions  which  he  drew:  (i)  he  placed  the commencement  of  the  series  in  447  B.C.  instead  of  454  ;  {2) he  estimated  the  quota  paid  to  the  Goddess  as  jljy  instead of  -^jj.  The  inscription  which  gave  us  the  facts  (C.  I.  A.
 260)  contains  the  words  rjpx^  Se  'AOrjvaioi^  'Apio-rtwv :    and
 
 €7rt  T7J<;  T€TdpTr}<;  kol  T/j[taKoo"T^S  ^RXV*^  ^^  rpcaKovra  a7re<fir]va\v
@@ -639,7 +666,8 @@ XXXVlll  THUCYDIDES
 (i)  i.  96.  ^Thus  the  Athenians  by  the  good-will  of  the allies,  who  detested  Pausanias,  obtained  the  leadership.
 They  immediately  fixed  which  of  the  cities  should  supply money  and  which  of  them  ships  for  the  war  against  the Barbarians,  the  avowed  object  being  to  compensate  themselves and  the  allies  for  their  losses  by  devastating  the King's  country.  Then  was  first  instituted  at  Athens  the office  of  Hellenic  treasurers  (Hellenotamiae),  who  received the  tribute,  for  so  the  contributions  were  termed.  The amount  was  originally  fixed  at  460  talents.  The  island  of Delos  was  the  treasury,  and  the  meetings  of  the  allies  were held  in  the  temple.'  This  was  the  <^o/aos  imposed  in  the time  of  Aristides  to  which  allusion  is  made  in  the  treaty  of 421  between  the  Lacedaemonians  and  Athenians  (v.  18,  see infra).  The  time  at  which  the  transfer  of  the  treasury  from Delos  to  Athens  was  effected  is  not  mentioned  in  Thucydides  or  in  any  trustworthy  writer  :  the  sole  authority  on which  the  date  rests  is  that  of  Justin  (iii.  6.  4),  who  places, the  event  after  the  return  of  the  Athenians  from  Ithome, about  461.  The  year  assumed  by  Kohler,  454,  is  a  conjecture not  improbable  in  itself,  but  based  solely  on  the fact  that  the  series  of  the  quota  lists  begins  in  that  year (p.  99  ff.,  107,  108).
 
-(2)  V.  18  med.  '  The  inhabitants  of  any  cities  which  the Lacedaemonians  deliver  over  to  the  Athenians  may depart  whithersoever  they  please  and  take  their  property with  them.  The  said  cities  shall  be  independent,  but shall  pay  the  tribute  which  was  fixed  in  the  time  of Aristides.'
+(2)  V.  18  med.  '  The  inhabitants  of  any  cities  which  the Lacedaemonians  deliver  over  to  the  Athenians  may depart  whithersoever  they  please  and  take  their  property with  them.  The  said  cities  shall  be  independent,  but shall  pay  the  tribute  which  was  fixed  in  the  time  of
+Aristides.'
 
 (3)  i.  99  init.  '  The  causes  which  led  to  the  defection  of the  allies  were  of  different  kinds,  the  principal  being  their neglect  to  pay  the  tribute  or  to  furnish  ships,  and,  in  some cases,  failure  of  military  service.  For  the  Athenians  were exacting  and  oppressive,  using  coercive  measures  towards men  who  were  neither  willing  nor  accustomed  to  work hard.  And  for  various  reasons  they  soon  began  to  prove
 less  agreeable   leaders   than   at   first.      They   no   longer
@@ -688,7 +716,8 @@ xlii  THUCYDIDES
 
 for  which  our  information  is  certainly  imperfect.  As however  there  is  reason  to  think  that  not  all  the  money paid  into  the  Athenian  treasury  (see  p.  xxxiv  above)  was included  in  the  tribute  lists,  we  may,  if  the  evidence  of a  rise  in  the  tribute  before  the  beginning  of  the  war  be thought  too  slight  to  explain  the  difference  between  460 and  600  talents,  resort  to  other  hypotheses.  [We  may suggest  with  Busolt  (Philol.  41,  p.  703)  that  the  annual instalments  of  the  indemnity  paid  by  Samos  after  the suppression  of  the  Samian  revolt  were  included  by  Pericles in  his  estimate  of  the  c/)opo5  derived  from  the  allies  :  or  more doubtfully  with  Beloch  (Rhein.  Mus.  xxxix,  p.  34  ff.)  that some  of  the  allies  paid  in  whole  or  part  by  means  of  harbour duties  or  tolls  not  recorded  at  all  on  our  quota  lists :  in fact  by  indirect  taxation  such  as  that  which  was  substituted for  the  whole  <^dpos  in  413  (Thuc.  vii.  28).]
 
-We  are  much  more  certain,  however,  of  the  general  fact that  the  tribute  was  not  a  fixed  sum,  but  liable  to  be increased  or  diminished  on  grounds  at  which  we  can  only guess.  It  appears  from  the  De  Republica  Atheniensium (wrongly  ascribed  to  Xenophon,  but  dating  from  the  period of  the  War  preceding  the  Sicilian  expedition),  3.  5,  that
+We  are  much  more  certain,  however,  of  the  general  fact that  the  tribute  was  not  a  fixed  sum,  but  liable  to  be increased  or  diminished  on  grounds  at  which  we  can  only guess.  It  appears  from  the  De  Republica  Atheniensium
+(wrongly  ascribed  to  Xenophon,  but  dating  from  the  period of  the  War  preceding  the  Sicilian  expedition),  3.  5,  that
 new  estimates  were   made  out  every  fourth  year :   to  Se
 
 fjiiyio'Tov  €Lp7)TaL  TrXyjv  at  ra^eis  rov   <j)6pov'  tovto  Se  ytyi^erat  w?
@@ -701,7 +730,8 @@ INSCRIPTIONS  xliii
 
 fixed  by  Aristides  was  remembered  at  the  peace  of  Nicias as  setting  a  limit  to  the  exactions  of  the  Athenians.
 
-Thucydides  further  tells  us  (i.  99)  that  some  of  the  allies soon  began  to  contribute  money  instead  of  ships  (Ird^avTo avTi  rCiv  viCiv  to  ikvov^€vov  avaXoifxa  ^ep^iv),  and  we  might  have expected  the  total  to  be  swelled  by  these  additional  contributions. But  the  extant  quotas  only  begin  in  the  year 454  B.C.,  and  the  change  from  ships  to  money  may  have been  completed  before  that  time.  Still  a  difficulty  remains.
+Thucydides  further  tells  us  (i.  99)  that  some  of  the  allies soon  began  to  contribute  money  instead  of  ships  (Ird^avTo avTi  rCiv  viCiv  to  ikvov^€vov  avaXoifxa  ^ep^iv),  and  we  might  have expected  the  total  to  be  swelled  by  these  additional  contributions. But  the  extant  quotas  only  begin  in  the  year
+454  B.C.,  and  the  change  from  ships  to  money  may  have been  completed  before  that  time.  Still  a  difficulty  remains.
 For  the  tribute  imposed  by  Aristides,  instead  of  falling from  460  to  423  talents,  would  have  been  proportionably increased ;  in  other  words,  the  defaulters  in  ships  would have  paid  more  money.  All  the  allies,  with  the  exception of  the  Lesbians  and  Chians,  had  been  reduced  to  ^  servitude' in  the  interval  between  the  Persian  and  Peloponnesian wars,  and  they  had  given  up  supplying  ships  to  the common  cause.  We  should  expect  therefore,  unless  their lands  were  transferred  to  Athenian  citizens,  as  later  in  the case  of  Lesbos  (iii.  50),  that  the  allies  who  had  once  contributed ships  would  have  increased  the  tribute  recorded in  the  quota  lists.  The  amount  would  have  been  swelled by  large  sums  paid  by  the  allies,  made  up  both  of  penalties reimbursing  the  Athenians  for  the  expenses  of  the  war when  they  rebelled  (cp.  i.  loi  fin.,  xpW"-'''^  ^Va  eSet  aTroSovvat avTLKa  Ta^dfxevoi  /cat  to  Xolttov  cf>€p€Lv),  and  of  tribute  exacted in  lieu  of  the  ships  over  and  above  the  460  talents.  But there  is  no  trace  of  any  such  increase.  As  from  the  first it  was  arranged  that  some  were  to  supply  money  and others  ships,  it  can  hardly  be  supposed  that  the  latter  are
 included  in  the  contributors  to  the  460  talents  \     Nor  is  it
 
@@ -716,9 +746,12 @@ xliv  THUCYDIDES
 likely  that  the  payments  of  the  other  allies  were  pro  rata diminished,  for  the  resources  of  the  confederacy  would have  been  proportionably  impaired ;  i.  e.  the  Athenians would  only  have  had  the  same  amount  of  money  and  no ships  or  compensation  for  losses  in  war.
 
 Other  questions  arise  to  which  we  can  give  no  answers.
-How  and  when  were  new  states  admitted?  Why  are subject  states  such  as  Samos  after  439  B.C.,  and  certain places  cited  as  tributaries  by  Stephanus  Byzantinus  and the  lexicographers  from  Craterus^  (Nymphaeum,— cp.  NY in  the  ra^t?  cf)6pov,  C.  I.  A.  i.  p.  23 — Dorus,  Carene,  Deira, Marcaei),  not  included  in  the  quota  lists?  Why  do  others, such  as  Melos,  which  we  know  to  have  been  attacked  in 426  by  Athens  without  success,  and  Thera,  which  we naturally  suppose  to  have  been  neutral  as  at  the  beginning of  the  war,  occur  in  the  ra^i?  cfiopov  ?  Is  it  possible  that tribute  was  paid  of  which  no  quota  was  dedicated  to  the Goddess,  as  we  remark  on  the  other  hand  that  in  some states  (Methone,  Aeson,  Dicaeopolis)  the  quota  to  the Goddess  continued  to  be  paid  when  the  tax  had  been remitted  ?  Nothing  either  in  the  history  or  in  the  inscriptions throws  light  upon  these  difficulties,  which,  though  not insuperable,  can  only  be  matters  of  speculation.
+How  and  when  were  new  states  admitted?  Why  are subject  states  such  as  Samos  after  439  B.C.,  and  certain places  cited  as  tributaries  by  Stephanus  Byzantinus  and the  lexicographers  from  Craterus^  (Nymphaeum,— cp.  NY in  the  ra^t?  cf)6pov,  C.  I.  A.  i.  p.  23 — Dorus,  Carene,  Deira, Marcaei),  not  included  in  the  quota  lists?  Why  do  others, such  as  Melos,  which  we  know  to  have  been  attacked  in 426  by  Athens  without  success,  and  Thera,  which  we naturally  suppose  to  have  been  neutral  as  at  the  beginning of  the  war,  occur  in  the  ra^i?  cfiopov  ?  Is  it  possible  that tribute  was  paid  of  which  no  quota  was  dedicated  to  the Goddess,  as  we  remark  on  the  other  hand  that  in  some states  (Methone,  Aeson,  Dicaeopolis)  the  quota  to  the
+Goddess  continued  to  be  paid  when  the  tax  had  been remitted  ?  Nothing  either  in  the  history  or  in  the  inscriptions throws  light  upon  these  difficulties,  which,  though  not insuperable,  can  only  be  matters  of  speculation.
 
-(c)  No  mention  occurs  in  Thucydides  of  the  doubling  of the  tribute,  a  measure  implied  in  the  Orators,  Andocides, De  Pac.  (iii.)  9,  Aeschines,  De  F.  L.  (ii.)  186,  who  speak of  above  1,200  talents  coming  in  during  the  peace  of Nicias;  and  attributed  to  Alcibiades  by  the  Pseudo-Andocides  (in  Alcib.  11).
+(c)  No  mention  occurs  in  Thucydides  of  the  doubling  of the  tribute,  a  measure  implied  in  the  Orators,  Andocides, De  Pac.  (iii.)  9,  Aeschines,  De  F.  L.  (ii.)  186,  who  speak of  above  1,200  talents  coming  in  during  the  peace  of
+Nicias;  and  attributed  to  Alcibiades  by  the  Pseudo-
+Andocides  (in  Alcib.  11).
 
 There  is  nothing  improbable  in  the  fact  itself.  The measure  could  have  been  accomplished  without  risk  either after  the  Athenian  triumph  at  Sphacteria,  when  the  Lacedemonian power  was  for  a  time  paralyzed,  or  during  the
 
@@ -755,15 +788,21 @@ the  other.     They  are  as  follows : —
 
 INSCRIPTIONS  xlvii
 
-(i)  C.  I.  A.  37.  z^  (the  lower  portion): — EUUE.'^ONTIOct^OD
+(i)  C.  I.  A.  37.  z^  (the  lower  portion): —
+EUUE.'^ONTIOct^OD
 
 Ect^AUZ-.ON
 
-"AIAIPOUE^ "TANTAN PO  IT^ NE^G (2)  C.  LA.  543,  and  Suppl.  l  : —
+"AIAIPOUE^
+"TANTAN
+PO  IT^
+NE^G
+(2)  C.  LA.  543,  and  Suppl.  l  : —
 
 KE*
 
-HHF AKTA
+HHF
+AKTA
 
 K€<^aAa[t]ov
 
@@ -858,7 +897,9 @@ INSCRIPTIONS  liii
 But  of  this  there  is  no  evidence.  (3)  In  the  three  principal instances  the  arrears  supposed  to  be  paid  up  belong  not  to the  previous  year,  but  to  the  year  before  that.  Are  we  to suppose  that  there  was  first  of  all  a  part  payment  and  an arrear,  then  a  full  payment  in  the  following  year,  and  in the  year  after  that  a  full  payment  with  the  arrear  paid  up  ?
 May  we  not  suggest  that  if  the  quota  lists  had  been  perfect this  and  some  other  inferences  which  have  been  drawn from  them  would  disappear  ?  (4)  There  is  some  presumption that  the  arrears  of  the  quota,  if  they  entered  into  the accounts  at  all,  would  be  more  numerous ;  and  (5)  that they  would  be  described  under  a  separate  heading.  In the  quota  list  of  427  or  426  a  few  cities  appear  under a  heading  which,  as  restored,  runs
 
-[AtSc  TToJAci?  7repL'o-[(.i/oi)j [(f>6pov  tJo,  o[<^ciXo/xei'a  aTr] [eSoo-avJ.
+[AtSc  TToJAci?  7repL'o-[(.i/oi)j
+[(f>6pov  tJo,  o[<^ciXo/xei'a  aTr]
+[eSoo-avJ.
 
 Another  almost  equally  probable  explanation  of  the repetition  may  be  gathered  from  the  quota  lists  themselves. The  names  of  several  cities  occur  twice  over  in the  years  440,  439,  437,  436,  428,  the  first  time  for  a  larger sum,  the  second  time  for  a  smaller.  Against  the  second sum  is  added  the  word  i-mcfiopa^;,  or  additional  tribute.  For example,  in  the  Ionian  quota  (440)  there  is  an  entry  of a  payment  from  the  Notians,  33  drachmae  2  obols,  which  is immediately  followed  by  a  second  entry, — '  Notit}?  i-mcjiopa^ 5  drachmae  3J  obols.'  There  are  in  all  about  fourteen cities  entered  in  this  way,  some  of  them  more  than  once.
 
@@ -873,7 +914,8 @@ What  was  the  nature  of  these  payments  we  cannot  precisely tell.  They  
 
 Some  lesser  points  of  connexion  between  the  inscriptions relating  to  the  tribute  and  the  narrative  of  Thucydides  are the  following : —
 
-(i)  The  name  of  Melos  occurs  among  the  tributaries  in the  Ta^t9  cfiopov  (b.  c.  425).  But  Melos  was  not  taken  by the  Athenians  until  the  year  416  b.  c.  There  is  however no  necessary  discrepancy  between  the  inscription  and  the narrative.  The  ra^is  (f)6pov,  as  has  been  already  remarked, is  only  an  estimate  of  money  to  be  received,  not  a  record of  actual  payments,  and  therefore  the  sum  set  down  may not  have  been  received.  In  the  preceding  year  the Athenians  had  made  an  attack  on  Melos  (iii.  91),  but without  success.  It  may  be  conjectured  that  they  thereupon inserted  the  name  of  the  island  in  the  ra^t?  (f>6pov  as a  pledge  to  themselves  of  their  own  intention  to  enforce their  demand  :  the  events  of  424-417  fully  account  for  the delay.  If  the  tribute  was  really  paid  by  Melos,  we  must suppose  Thucydides,  who  in  his  first  enumeration  of  the
+(i)  The  name  of  Melos  occurs  among  the  tributaries  in the  Ta^t9  cfiopov  (b.  c.  425).  But  Melos  was  not  taken  by the  Athenians  until  the  year  416  b.  c.  There  is  however no  necessary  discrepancy  between  the  inscription  and  the narrative.  The  ra^is  (f)6pov,  as  has  been  already  remarked, is  only  an  estimate  of  money  to  be  received,  not  a  record of  actual  payments,  and  therefore  the  sum  set  down  may not  have  been  received.  In  the  preceding  year  the
+Athenians  had  made  an  attack  on  Melos  (iii.  91),  but without  success.  It  may  be  conjectured  that  they  thereupon inserted  the  name  of  the  island  in  the  ra^t?  (f>6pov  as a  pledge  to  themselves  of  their  own  intention  to  enforce their  demand  :  the  events  of  424-417  fully  account  for  the delay.  If  the  tribute  was  really  paid  by  Melos,  we  must suppose  Thucydides,  who  in  his  first  enumeration  of  the
 allies  (ii.  9  fin.)  had  described  the   Melians  as  not  vtto-
 
 INSCRIPTIONS  Iv
@@ -885,9 +927,11 @@ of  uncertain    date   or  meaning,    there   occur    the    words
 
 [e^eo-Jro)   8e    kol    ^a/xtoi?    kuI    077paio[t9],    showing    that    both
 
-were  under  some  special  regulation.  Yet  at  the  beginning of  the  war  the  Theraeans  as  well  as  the  Melians  are  excepted from  the  list  of  the  Athenian  allies  (-Trao-at  at  aAAat KvK\d8€<;  TrXrjv  MrjXov  kol  &^pa<s,  ii.  9  fin.),  and  were  probably, like  the  Melians  (v.  84),  neutral.  Now  it  seems  impossible that  a  new  tribute  could  have  been  imposed  before  the  Peloponnesian  War  on  an  island  which  is  expressly  excluded by  Thucydides  from  the  number  of  Athenian  allies  and tributaries.  But  it  is  not  unlikely  that  at  some  time  in the  course  of  the  war  the  island  may  have  been  conquered by  the  Athenians,  or  may  have  submitted  to  them,  and  that Thucydides  may  either  have  forgotten  the  fact  or  have  not thought  it  worth  mentioning.  It  is  possible  also  that  both Melos  and  Thera  may  have  been  original  members  of  the Delian  confederacy,  and,  though  not  included  in  her  regular tributaries,  may  have  made  some  payment  to  Athens.
+were  under  some  special  regulation.  Yet  at  the  beginning of  the  war  the  Theraeans  as  well  as  the  Melians  are  excepted from  the  list  of  the  Athenian  allies  (-Trao-at  at  aAAat KvK\d8€<;  TrXrjv  MrjXov  kol  &^pa<s,  ii.  9  fin.),  and  were  probably, like  the  Melians  (v.  84),  neutral.  Now  it  seems  impossible that  a  new  tribute  could  have  been  imposed  before  the  Peloponnesian  War  on  an  island  which  is  expressly  excluded by  Thucydides  from  the  number  of  Athenian  allies  and tributaries.  But  it  is  not  unlikely  that  at  some  time  in the  course  of  the  war  the  island  may  have  been  conquered by  the  Athenians,  or  may  have  submitted  to  them,  and  that Thucydides  may  either  have  forgotten  the  fact  or  have  not thought  it  worth  mentioning.  It  is  possible  also  that  both Melos  and  Thera  may  have  been  original  members  of  the
+Delian  confederacy,  and,  though  not  included  in  her  regular tributaries,  may  have  made  some  payment  to  Athens.
 
-(3)  In  the  account  of  the  expedition  against  Cyprus (Thuc.  i.  112)  the  Athenians  are  said  to  have  left  Citium in  consequence  of  the  death  of  Cimon,  and  also  of  a  famine which  occurred.  It  is  observed  by  Kohler  (p.  130)  that the  year  of  this  famine  (449)  coincides  with  the  year  of a  defalcation  in  the  tribute  money,  viz.  the  arrears  of  the sixth  year  just  discussed.  But  the  defalcation  is  itself uncertain,  and  it  is  very  doubtful  whether  there  is  any trace  here  of  a  real  coincidence.  For  the  famine  is  in Cyprus,  but  the  supposed  defalcation  is  about  the  shores
+(3)  In  the  account  of  the  expedition  against  Cyprus
+(Thuc.  i.  112)  the  Athenians  are  said  to  have  left  Citium in  consequence  of  the  death  of  Cimon,  and  also  of  a  famine which  occurred.  It  is  observed  by  Kohler  (p.  130)  that the  year  of  this  famine  (449)  coincides  with  the  year  of a  defalcation  in  the  tribute  money,  viz.  the  arrears  of  the sixth  year  just  discussed.  But  the  defalcation  is  itself uncertain,  and  it  is  very  doubtful  whether  there  is  any trace  here  of  a  real  coincidence.  For  the  famine  is  in Cyprus,  but  the  supposed  defalcation  is  about  the  shores
 
 Ivi  THUCYDIDES
 
@@ -920,7 +964,9 @@ IIoAct?   a?   €TJa^av  ol  raKrai
 IToXet?   a?  17]  jSovXrj   Koi  ol  7revTaAco(rio[t]
 (?)  OL  r/Aiacrat   erja^av.
 
-Kohler,  pp.  66,  136,  comparing  these  headings  with  the fragment  of  the  rd^L^  <j>6pov  of  425,  and  with  a  report  of  the {j/rfcjiiaixa  of  Tisamenus  providing  for  the  revision  of  the ancient  laws  after  the  fall  of  the  Thirty  (Andocides, De  Myst.  83),  and  of  a  law  preserved  by  Demosthenes (c.  Timocr.  20  fif.),  concludes  that  after  the  vote  of  the assembly  ordering  a  ra^^s  to  take  place  the  amounts  to  be imposed  upon  the  cities  were  fixed  in  the  first  instance  by a  board  of  raKrai  (numbering  10,  Kohler ;  8,  Kirchhoft, C.I.  A.  37).  The  tribute  as  proposed  by  them  was  then discussed  and  passed  in  the  senate,  before  which  any
+Kohler,  pp.  66,  136,  comparing  these  headings  with  the fragment  of  the  rd^L^  <j>6pov  of  425,  and  with  a  report  of  the {j/rfcjiiaixa  of  Tisamenus  providing  for  the  revision  of  the ancient  laws  after  the  fall  of  the  Thirty  (Andocides,
+De  Myst.  83),  and  of  a  law  preserved  by  Demosthenes
+(c.  Timocr.  20  fif.),  concludes  that  after  the  vote  of  the assembly  ordering  a  ra^^s  to  take  place  the  amounts  to  be imposed  upon  the  cities  were  fixed  in  the  first  instance  by a  board  of  raKrai  (numbering  10,  Kohler ;  8,  Kirchhoft, C.I.  A.  37).  The  tribute  as  proposed  by  them  was  then discussed  and  passed  in  the  senate,  before  which  any
 private   person  (tStwTT;?)  might  propose  amendments  (cp.
 
 the  {f/rj(fiicr}Jia  of  TisamenuS,  i^eivai  Se  Kol  l8L(i)Trj  Tw  /3ovXofJi€VU} elo-iovTL  €19  T7JV  (SovXrjv  avfA^ovXeveiv  o  tl  av  ayaOov  k)(Yj  Trepi  tu)v
@@ -944,7 +990,8 @@ See  Frankel  on  Boeckh,  Staatshaushaltung,  vol.  ii.  p.  374
 
 (616).]
 
-A  considerable  fragment  of  a  decree  respecting  the tribute  is  contained  in  C.  LA.  38,  but  no  connected  meaning can  be  ehcited  from  it.  Certain  cities  seem  to  be spoken  of  as  defaulters,  to  whom  commissioners  are  sent to  exact  the  tribute.  The  names  of  those  who  pay  the tribute  are  to  be  written  up  on  a  tablet  by  the  Hellenotamiae,  and  something  is  granted  or  done  to  'both  the Samians  and  the  Theraeans '  (cp.  above,  p.  Iv).  There follows  a  mention  of  iTn/jLeX-qTal,  and  of  a  general  or  generals.
+A  considerable  fragment  of  a  decree  respecting  the tribute  is  contained  in  C.  LA.  38,  but  no  connected  meaning can  be  ehcited  from  it.  Certain  cities  seem  to  be spoken  of  as  defaulters,  to  whom  commissioners  are  sent to  exact  the  tribute.  The  names  of  those  who  pay  the tribute  are  to  be  written  up  on  a  tablet  by  the  Hellenotamiae,  and  something  is  granted  or  done  to  'both  the
+Samians  and  the  Theraeans '  (cp.  above,  p.  Iv).  There follows  a  mention  of  iTn/jLeX-qTal,  and  of  a  general  or  generals.
 Any  attempts  made  by  citizens  of  the  tributary  states  to evade  the  '  decree  respecting  the  tribute '  may  be  prosecuted before  the  eTri^eXr/rai ;  the  eTrt/xcXr/rat  are  to  bring them  before  the  dicastery,  the  cases  being  of  a  class  which had  to  be  tried  within  a  month  (e/x/xr/vot).  If  the  accused are  condemned,  the  dicastery  is  to  impose  a  penalty.
 Something  not  very  intelligible  is  said  about  the  election of  collectors  of  the  tribute  (eKXoycis).  According  to  another fragment  of  the  same  inscription  (see  C.  I.  A.  38  <?  Suppl.  i.) defaulters  are  to  be  written  up.  If  an  unjust  accusation  is brought,  the  accuser  is  to  be  fined.  If  no  proper  summons has  been  given,  the  senate  is  to  settle  the  matter (KAr;cr€is,  [kJXtjttjpcs,  cp.  Aristoph.  Av.  1422) :  these  '  summoners  *  are  also  mentioned  in  the  decree  preceding  the Tails  (t>6pov,  C.  I.  A.  37/  g.  I  28).
 
@@ -967,7 +1014,8 @@ Pericles,  in  estimating  the  resources  of  the  Athenians, includes  among  
 '  least  five  hundred  talents  more.  There  were  also  at  their '  disposal,  besides  what  they  had  in  the  Acropolis,  consider-
 
 *  able  treasures  in  various  temples.  If  they  were  reduced
-'  to  the  last  extremity,  they  could  even  take  off  the  plates '  of  gold  with  which  the  image  of  the  Goddess  was  over-'  laid  :  these,  as  he  pointed  out,  weighed  forty  talents,  and '  were  of  refined  gold,  which  was  all  removable.  They '  might  use  the  gold  taken  from  the  Goddess  in  self-^  defence,  but  they  were  bound  to  replace  all  that  they  had '  taken.'
+'  to  the  last  extremity,  they  could  even  take  off  the  plates '  of  gold  with  which  the  image  of  the  Goddess  was  over-'  laid  :  these,  as  he  pointed  out,  weighed  forty  talents,  and '  were  of  refined  gold,  which  was  all  removable.  They
+'  might  use  the  gold  taken  from  the  Goddess  in  self-^  defence,  but  they  were  bound  to  replace  all  that  they  had '  taken.'
 
 These  inventories  are  for  the  most  part  repetitions  of each  other.  Each  of  them,  except  the  last  inventory  of the  treasures  of  the  Pronaos  (see  below),  is  headed  by a  regular  form  of  words,  e.g.  ^ These  things  the  stewards
 
@@ -976,7 +1024,12 @@ e  2
 Ix  THUCYDIDES
 
 *  of  the  sacred  treasure  of  Athene,  Eiirectes  of  Atene  and
-'  his  colleagues,  to  whom  Apollodorus  the  son  of  Critias 'of  Aphidnae  was  registrar,  handed  over  to  the  stewards '  to  whom  Diognis  the  son  of  Isander  of  the  Piraeus '  was  registrar ;  having  received  them  from  the  previous 'stewards  to  whom  Euthias  son  of  Aeschron  of  Anaphlys-'tus  was  registrar.'
+'  his  colleagues,  to  whom  Apollodorus  the  son  of  Critias
+'of  Aphidnae  was  registrar,  handed  over  to  the  stewards
+'  to  whom  Diognis  the  son  of  Isander  of  the  Piraeus
+'  was  registrar ;  having  received  them  from  the  previous
+'stewards  to  whom  Euthias  son  of  Aeschron  of  Anaphlys-
+'tus  was  registrar.'
 
 'In  the  Pronaos.'-  (C.  I.  A.  119.) — Then  follow  the actual  inventories.
 
@@ -1009,11 +1062,13 @@ I  silver  lamp 7  silver  bowls
 
 4  silver  bowls
 
-I  silver  Chalcid 7  silver  bowls I  silver  cup
+I  silver  Chalcid 7  silver  bowls
+I  silver  cup
 
 4  silver  bowls 7  silver  bowls
 
-3  silver  bowels I  silver  cup
+3  silver  bowels
+I  silver  cup
 
 I  silver  lamp 3  silver  vessels
 
@@ -1116,13 +1171,15 @@ Add  for  the  difference  between  the  value  of gold  and  silver,  estimated
 
 3  ,,   2,465         ,,     5     „
 
-C.  I.  A.  194-225  are  a  very  fragmentary  series  of  the accounts  of  the  ^  other  deities/  in  which  the  names  occur of  Hephaestus,  Poseidon  "iTTTrtos;  and  Poseidon  of  Sunium, Here,  Dionysus,  the  Mother  of  the  Gods,  Zeus,  Artemis 'EKctrr;  and  Artemis  *  Ay porepa,  Apollo,  and  some  Attic heroes  (cp.  C.  I.  A.  273).  As  to  the  amount  or  character of  the  treasure  little  can  be  made  out :  a  *  tenth  from  the sale  of  captives,'  [SJc/carr;  avSpa7r6So)Vf  is  dedicated  to  Artemis ^AypoTcpa.  That  the  series  begins  before  429  is  proved  by words  which  occur  in  one  of  the  inscriptions  (194) : —
+C.  I.  A.  194-225  are  a  very  fragmentary  series  of  the accounts  of  the  ^  other  deities/  in  which  the  names  occur of  Hephaestus,  Poseidon  "iTTTrtos;  and  Poseidon  of  Sunium, Here,  Dionysus,  the  Mother  of  the  Gods,  Zeus,  Artemis
+'EKctrr;  and  Artemis  *  Ay porepa,  Apollo,  and  some  Attic heroes  (cp.  C.  I.  A.  273).  As  to  the  amount  or  character of  the  treasure  little  can  be  made  out :  a  *  tenth  from  the sale  of  captives,'  [SJc/carr;  avSpa7r6So)Vf  is  dedicated  to  Artemis ^AypoTcpa.  That  the  series  begins  before  429  is  proved  by words  which  occur  in  one  of  the  inscriptions  (194) : —
 
 [eTTt  'ETrayuetj vovo<;  ap^ovTos,  (B.C.  429)
 
 and —
 
-rdSe  irapeSl^oarav  TrapaSc^a/xevotJ Trapa  tCjv  7r[^poT€po)v  ra/xtwrj.
+rdSe  irapeSl^oarav  TrapaSc^a/xevotJ
+Trapa  tCjv  7r[^poT€po)v  ra/xtwrj.
 
 It  may  be  worth  observing  (cp.  Newton  and  Hicks, p.  47)  that  the  words  in  the  financial  statement  of  Pericles
 
@@ -1207,14 +1264,17 @@ More  weight  is  due  to  the  argument  in  favour  of  the earlier  date  der
 {irapa  Se  TUiV  vvv  rafxiiov  kol  riov  iTna-TaTwv  kol  tojv  tepoTrotwv  To>i'
 
 iv  rots  tfpots  ot  vvv  hiayiipLt^ovcTif  k.t.X.),  and  indeed  the  very fact  of  nearly  200  talents  having  been  borrowed,  indicate that  such  ra/xittt  were  already  in  existence.  And  these  may be  referred  to  in  C.  I.  A.  194  as  ra/xtat  twv  aAAwv  ^ew.
-However  this  may  be,  the  argument  is  hardly  sufficient  to counterbalance  the  indications  given  by  the  writing.  The utmost  that  can  be  conceded  is  that  the  earlier  date (Kirchhoff)  is  as  likely  as  the  later  (Boeckh).  [Beloch, Rheinisches  Museum,  xliii.  p.  113  flf.,  argues  strongly  in favour  of  the  later  date :  chiefly  on  the  ground  that  a  loan of  3,000  talents  from  the  treasury  of  the  Goddess  is  far more  likely  to  have  been  required  during  the  first  ten  years of  the  war  than  during  the  time  between  the  Thirty  Years'
+However  this  may  be,  the  argument  is  hardly  sufficient  to counterbalance  the  indications  given  by  the  writing.  The utmost  that  can  be  conceded  is  that  the  earlier  date
+(Kirchhoff)  is  as  likely  as  the  later  (Boeckh).  [Beloch, Rheinisches  Museum,  xliii.  p.  113  flf.,  argues  strongly  in favour  of  the  later  date :  chiefly  on  the  ground  that  a  loan of  3,000  talents  from  the  treasury  of  the  Goddess  is  far more  likely  to  have  been  required  during  the  first  ten  years of  the  war  than  during  the  time  between  the  Thirty  Years'
 Peace  and  434  b.  c.     With   regard  to    the  argument  just
 
 Ixviii  THUCYDIDES
 
-referred  to,  from  the  existence  of  rajxiai  to)v  aXXtxiv  Oewv  at the  date  of  C.  I.  A.  194,  he  observes  that  the  enumeration of  their  names  there,  though  incomplete,  cannot  have  contained less  than  seven  or  more  than  five  names :  whereas C.  I.  A.  32  provides  for  the  appointment  of  ra/^tat  twv  aWiov Oeuiv  by  lot  in  the  same  manner  as  the  ra/^tat  t^?  'A^>;mta9, probably  implying  that  their  number  was  to  be  ten,  one from  each  tribe.  If  the  later  date  be  right,  the  minute statement  of  the  sums  borrowed  from  each  of  some  eighteen '  other  deities  '—80  drachmae  at  an  interest  of  half  an  obol from  Heracles  cV  Kwoa-dpyny  2  drachmae  i\  obols  from Athene  eVt  ITaAAaSiw,  at  an  interest  which  is  lost, — represents the  carrying  out  of  the  instructions  given  to  the Xoyicrrat  in  C.  I.  A.  32,  and  illustrates  the  difficulty  of '  searching  for  and  destroying  '  the  records  of  the  debt (Beloch,  I.e.  p.  116)  \]
+referred  to,  from  the  existence  of  rajxiai  to)v  aXXtxiv  Oewv  at the  date  of  C.  I.  A.  194,  he  observes  that  the  enumeration of  their  names  there,  though  incomplete,  cannot  have  contained less  than  seven  or  more  than  five  names :  whereas C.  I.  A.  32  provides  for  the  appointment  of  ra/^tat  twv  aWiov Oeuiv  by  lot  in  the  same  manner  as  the  ra/^tat  t^?  'A^>;mta9, probably  implying  that  their  number  was  to  be  ten,  one from  each  tribe.  If  the  later  date  be  right,  the  minute statement  of  the  sums  borrowed  from  each  of  some  eighteen '  other  deities  '—80  drachmae  at  an  interest  of  half  an  obol from  Heracles  cV  Kwoa-dpyny  2  drachmae  i\  obols  from
+Athene  eVt  ITaAAaSiw,  at  an  interest  which  is  lost, — represents the  carrying  out  of  the  instructions  given  to  the Xoyicrrat  in  C.  I.  A.  32,  and  illustrates  the  difficulty  of '  searching  for  and  destroying  '  the  records  of  the  debt (Beloch,  I.e.  p.  116)  \]
 
-The  sum  of  3,000  talents  repaid  to  the  Goddess  is supposed  by  Kirchhofif  to  be  part  of  the  great  Athenian treasure  which  at  some  time  before  the  Peloponnesian War  had  amounted  to  9,700  talents  (Thuc.  ii.  13  med.). 'From  this  had  to  be  deducted  a  sum  of  3,700  expended on  various  buildings,  such  as  the  Propylaea  of  the  Acropolis, and  also  on  the  siege  of  Potidaea.'  Of  the  6,000 talents  w^hich  remained  at  the  commencement  of  the  war 1,000  were  set  apart  as  a  reserve,  and  not  touched  until after  the  failure  of  the  Syracusan  expedition  in  413.  The remaining  5,000  might  be  used  in  the  service  of  the  state.
+The  sum  of  3,000  talents  repaid  to  the  Goddess  is supposed  by  Kirchhofif  to  be  part  of  the  great  Athenian treasure  which  at  some  time  before  the  Peloponnesian
+War  had  amounted  to  9,700  talents  (Thuc.  ii.  13  med.). 'From  this  had  to  be  deducted  a  sum  of  3,700  expended on  various  buildings,  such  as  the  Propylaea  of  the  Acropolis, and  also  on  the  siege  of  Potidaea.'  Of  the  6,000 talents  w^hich  remained  at  the  commencement  of  the  war 1,000  were  set  apart  as  a  reserve,  and  not  touched  until after  the  failure  of  the  Syracusan  expedition  in  413.  The remaining  5,000  might  be  used  in  the  service  of  the  state.
 
 Now  in  Thucydides,  iii.  19,  three  and  a  half  years  after the  commencement  of  the  war,  towards  the  end  of  428  e.g., the  Athenians  are  said  to  have  sent  out  twelve  ships  to collect  tribute  among  their  allies  in  Lycia  and  Caria  ;  at  the same  time,  or  rather  sooner,  they  imposed  upon  themselves
 a  property  tax  of  200  talents.     The  two  measures,  accord-
@@ -1261,12 +1321,14 @@ only  know  with   certainty  that  it  had   been  raised   from
 
 1  to  2  obols,  and  again,  by  its  originator  Agyrrhius,  from
 
-2  to  3  obols  before  the  performance  of  Aristophanes' Ecclesiazusae  in  392  (Eccl.  300,  [Aristotle]  Athen.  Polit.  41).
+2  to  3  obols  before  the  performance  of  Aristophanes'
+Ecclesiazusae  in  392  (Eccl.  300,  [Aristotle]  Athen.  Polit.  41).
 Even  if  we  calculate  on  the  basis  of  5,000  as  a  possible maximum  attendance  upon  ordinary  occasions  (cp.  Thuc. viii.  72),  and  suppose  50  sittings  in  each  year,  viz.  the  four regular  meetings  in  each  of  the  ten  prytanies,  and  (say)  ten extraordinary  meetings,  the  yearly  cost  at  i  obol  a  day would  not  have  amounted  to  7  talents.
 
 (6)  The  total  pay  of  500  senators  at  a  drachma  a  day, sitting  300  days  in  the  year,  would  amount  to  25  talents.
 
-Such  estimates  give  a  general  idea  of  the  scale  of Athenian  expenditure.  They  may  also  remind  us  that both  on  the  creditor  and  debtor  side  of  the  account  should be  entered  many  elements  of  revenue  and  expenditure which  can  no  longer  be  estimated.
+Such  estimates  give  a  general  idea  of  the  scale  of
+Athenian  expenditure.  They  may  also  remind  us  that both  on  the  creditor  and  debtor  side  of  the  account  should be  entered  many  elements  of  revenue  and  expenditure which  can  no  longer  be  estimated.
 
 We  may  now  return  to  the  calculation  of  Kirchhofif.     It
 
@@ -1274,7 +1336,9 @@ We  may  now  return  to  the  calculation  of  Kirchhofif.     It
 
 INSCRIPTIONS  Ixxi
 
-turns,  as  we  have  alread}'  seen,  upon  Thucydides  iii.  19, a  passage  in  which  the  Athenians  are  described  as  sending ships  to  Caria  and  other  places  for  the  collection  of  tribute, having  already  raised  a  self-imposed  tax  of  200  talents among  themselves.  Now  he  infers  that  they  would  not have  taken  extraordinary  means  of  raising  money  until their  ordinary  resources  were  exhausted.  Yet  surely (i)  a  people,  like  an  individual,  may  become  alarmed  at its  financial  condition  long  before  its  capital  entirely  comes to  an  end,  and,  having  great  dangers  to  face,  may  take extraordinary  measures  to  meet  financial  difficulties  before the  exchequer  has  been  emptied.  (2)  Such  expeditions were  sent,  not  once  onl}^,  but  many  times  in  the  course of  the  war,  and  even  before  this  time  (Thuc.  ii.  69,  cp.  also iv.  50,  75),  to  collect  money  from  cities  which  were  in arrears  or  which  did  not  regularly  pay  tribute,  or  to  exact an  extraordinary  tribute  from  those  which  did  \  But (3)  if  so,  the  argument  for  the  great  expenditure  of  the first  three  years  of  the  war  falls  to  the  ground.  If  there is  no  reason  to  assume  that  the  Athenians  were  in  extreme necessity  when  they  sent  out  the  squadron,  neither  is there  any  need  to  infer  that  they  had  spent  at  the  rate of  2,4661  talents  a  year  during  the  first  three  years  of the  Peloponnesian  War.  (4)  The  mere  imposition  of  a property  tax  is  far  from  proving  any  extreme  necessity.
+turns,  as  we  have  alread}'  seen,  upon  Thucydides  iii.  19, a  passage  in  which  the  Athenians  are  described  as  sending ships  to  Caria  and  other  places  for  the  collection  of  tribute, having  already  raised  a  self-imposed  tax  of  200  talents among  themselves.  Now  he  infers  that  they  would  not have  taken  extraordinary  means  of  raising  money  until their  ordinary  resources  were  exhausted.  Yet  surely
+(i)  a  people,  like  an  individual,  may  become  alarmed  at its  financial  condition  long  before  its  capital  entirely  comes to  an  end,  and,  having  great  dangers  to  face,  may  take extraordinary  measures  to  meet  financial  difficulties  before the  exchequer  has  been  emptied.  (2)  Such  expeditions were  sent,  not  once  onl}^,  but  many  times  in  the  course of  the  war,  and  even  before  this  time  (Thuc.  ii.  69,  cp.  also iv.  50,  75),  to  collect  money  from  cities  which  were  in arrears  or  which  did  not  regularly  pay  tribute,  or  to  exact an  extraordinary  tribute  from  those  which  did  \  But
+(3)  if  so,  the  argument  for  the  great  expenditure  of  the first  three  years  of  the  war  falls  to  the  ground.  If  there is  no  reason  to  assume  that  the  Athenians  were  in  extreme necessity  when  they  sent  out  the  squadron,  neither  is there  any  need  to  infer  that  they  had  spent  at  the  rate of  2,4661  talents  a  year  during  the  first  three  years  of the  Peloponnesian  War.  (4)  The  mere  imposition  of  a property  tax  is  far  from  proving  any  extreme  necessity.
 It  is  a  tax  very  likely  to  be  imposed  at  all  times  by  the
 growing   power   of  a   democracy  on    the    rich,    otVe/a   koI
 
@@ -1356,7 +1420,8 @@ for  the  still  larger  sums  taken  from  the  temple  treasuries the  state  
 to  pay  a  small  interest.     But  we  have  no  record  of  interest
 claimed  on  any  but  sacred  treasure.
 
-The  following  extracts  from  inscriptions  taken  from Kirchhoff,  p.  36  ff.,  indicate  a  difference  between  the  functions of  the  Hellenotamiae  and  of  the  ra/^tat  rrj?  "AOrjvata^, and  therefore  between  secular  and  sacred  funds.
+The  following  extracts  from  inscriptions  taken  from
+Kirchhoff,  p.  36  ff.,  indicate  a  difference  between  the  functions of  the  Hellenotamiae  and  of  the  ra/^tat  rrj?  "AOrjvata^, and  therefore  between  secular  and  sacred  funds.
 
 C.  I.  A.  314,  315  (430  B.C.).  The  payments  received  by the  eTTto-rarat  or  curators  of  the  building  of  the  Propylaea are  divided  at  the  end  into  three  separate  accounts :  of  the
 
@@ -1374,7 +1439,8 @@ Cp.  a  similar  division  in  C.  I.  A.  309,  310,  312.
 
 C.  LA.  140.  If  the  conjectural  restoration  of  the  last lines  is  correct,  the  treasures  of  the  TrpoVao?  are  handed over  to  the  Hellenotamiae  for  the  service  of  the  state.
 
-C.  I.  A.  180-183.  The  Hellenotamiae  are  repeatedly mentioned  in  this  inscription  as  having  money  handed over  or  lent  to  them  by  the  ra/xiat  ttJs  'A^r^mta?,  which  they applied  to  various  military  purposes  (see  below) ;  and C.  I.  A.  188,  189  (an  inscription  of  the  end  of  the  Peloponnesian  War)  contains  a  record  of  money  paid  to  the Hellenotamiae  by  the  Tafxtai  UpCjv  ^piqixaToyv  rrjs  'AOr}vaLa<s  for public  purposes,  iWois  0-1x09,  e?  ttjv  Siw/JeAtW.  See  also C.  I.  A.  273.
+C.  I.  A.  180-183.  The  Hellenotamiae  are  repeatedly mentioned  in  this  inscription  as  having  money  handed over  or  lent  to  them  by  the  ra/xiat  ttJs  'A^r^mta?,  which  they applied  to  various  military  purposes  (see  below) ;  and
+C.  I.  A.  188,  189  (an  inscription  of  the  end  of  the  Peloponnesian  War)  contains  a  record  of  money  paid  to  the Hellenotamiae  by  the  Tafxtai  UpCjv  ^piqixaToyv  rrjs  'AOr}vaLa<s  for public  purposes,  iWois  0-1x09,  e?  ttjv  Siw/JeAtW.  See  also C.  I.  A.  273.
 
 From  the  evidence  of  these  inscriptions,  from  the  greatness of  the  sums  taken  from  or  paid  back  to  the  Goddess and  the  other  deities,  from  the  practice  of  reckoning interest  in  certain  cases,  it  seems  to  be  clearly  proved  that there  was  a  sacred  fund  which  was  likewise  capable  of being  used  in  the  public  service.  It  is  probable  from  the different  classes  of  officers  who  had  the  care  of  the  public treasure  that  there  was  also  a  secular  fund  in  which  the c^opo9,  i.e.  the  f§th  (at  least  that  which  came  in  during the  year,  see  below),  would  be  included,  but  this  is  not established  with  equal  clearness.  Pericles,  when  he  speaks of  the  6,000  talents  (ii.  13  med.),  makes  no  distinction.
 And  the  amount  of  the  sums  paid  into  and  out  of  the sacred  fund  makes  it  improbable  that  there  was  any  other fund  as  large  or  larger  which  was  independent  of  it.
@@ -1394,9 +1460,11 @@ The  surplus,  if  any,  remaining  over  at  the  end  of  the  year must,  aft
 
 Ixxviii  THUCYDIDES
 
-The  inscription  C.  LA.  273,  which  records  the  loan  of the  sacred  treasure,  has  also  an  historical  interest  derived from  the  mention  of  names  and  events  which  occur  in Thucydides.
+The  inscription  C.  LA.  273,  which  records  the  loan  of the  sacred  treasure,  has  also  an  historical  interest  derived from  the  mention  of  names  and  events  which  occur  in
+Thucydides.
 
-Under  01.  88.  4,  425-424  b.  c,  appears  the  name  of Demosthenes,  and  probably  that  of  Nicias  : —
+Under  01.  88.  4,  425-424  b.  c,  appears  the  name  of
+Demosthenes,  and  probably  that  of  Nicias  : —
 
 (TTpaTyyoLs     7r€[/3t     ll.€JXo7r6vvr)(Tov     ArjfJLoaOeveL     'AA.KKT^eVoi's
 
@@ -1404,7 +1472,8 @@ A<f>LS[vaLio]  4^  4^  4^  (=  30  talents).
 
 (=  100  talents).
 
-The  first  payment  is  made  on  the  third  day  of  the fourth,  the  second  on  the  fifteenth  day  of  the  ninth  prytany.  Probably  the  reference  is  to  an  employment  of Demosthenes  in  establishing  and  paying  a  garrison,  including the  Messenian,  in  Pylos,  in  the  autumn  of  425,  for the  date  is  too  late  for  the  blockade,  and  to  the  expedition of  Nicias  against  Cythera  early  in  the  summer  of  424.
+The  first  payment  is  made  on  the  third  day  of  the fourth,  the  second  on  the  fifteenth  day  of  the  ninth  prytany.  Probably  the  reference  is  to  an  employment  of
+Demosthenes  in  establishing  and  paying  a  garrison,  including the  Messenian,  in  Pylos,  in  the  autumn  of  425,  for the  date  is  too  late  for  the  blockade,  and  to  the  expedition of  Nicias  against  Cythera  early  in  the  summer  of  424.
 (Thuc.  iv.  27,  53.)
 
 Regarded  from  the  historical  point  of  view,  C.  I.  A.  273 may  be  placed  with  another  class  of  inscriptions  from which  the  results  obtained  are  rather  historical  than  finan-
@@ -1422,7 +1491,8 @@ no  interest  appears  ;  and  mention  of  the  Ta/xtai,  not  of  both Ta/j.La
 
 The  inscriptions  of  the  second  class  which  relate  to  the narrative  of  Thucydides,  arranged  in  order  of  time,  are  as follows : —
 
-(i)  The  words  -n-pb^  %afjLLov[s]  and  the  number  of  talents expended,  128;  368,  and  908,  in  all  1,404,  are  legible  on a  small  fragment  (C.  I.  A.  177),  which  may  therefore  be referred  with  probability  to  the  revolt  of  Samos  (Thuc. i.  116,  117).  The  words  'A^r/mtas  and  Ta/xtw[i/]  show  that the  sums  mentioned  were  expended  from  the  treasury  of Athene.
+(i)  The  words  -n-pb^  %afjLLov[s]  and  the  number  of  talents expended,  128;  368,  and  908,  in  all  1,404,  are  legible  on a  small  fragment  (C.  I.  A.  177),  which  may  therefore  be referred  with  probability  to  the  revolt  of  Samos  (Thuc. i.  116,  117).  The  words  'A^r/mtas  and  Ta/xtw[i/]  show  that the  sums  mentioned  were  expended  from  the  treasury  of
+Athene.
 
 (2)  Another  inscription  (C.  I.  A.  179  and  Suppl.  i.), clearly  referring  to  events  mentioned  by  Thucydides,  partly agrees  and  partly  disagrees  with  his  narrative  of  them.
 On  a  fragment  of  marble  containing  22  lines  more  or  less complete  occur  the  following  words  : —
@@ -1439,7 +1509,9 @@ On  a  fragment  of  marble  containing  22  lines  more  or  less complete  occ
 [cK   Kepa/xewr,   MerayJeVet   KoiAct,   ^paKovTi-
 [877   Bar^^er,   €7rt  tyjsj   AlavrlSos  TrpvraveLas.
 
-Cp.  Thuc.  i.  45,  51,  where  the  Athenians  send  two  squadrons to  the  aid  of  Corcyra,  the  first  commanded  by  Lacedaemonius  the  son  of  Cimon,  Diotimus  the  son  of  Strombichus,  and  Proteas  the  son  of  Epicles,  the  second  by Glaucon  the  son  of  Leagrus  and  Andocides  the  son  of Leogoras.  The  name  of  the  Archon  is  lost,  but  the  words cTTt  'Ai/zevSovs  (he  was  Archon  in  433-432)  exactly  fill  up a  vacant  space.  In  the  inscription  we  observe  that  Dracon or  Dracontides  takes  the  place  of  Andocides  the  son  of Leogoras  as  the  second  commander  of  the  second  expe-
+Cp.  Thuc.  i.  45,  51,  where  the  Athenians  send  two  squadrons to  the  aid  of  Corcyra,  the  first  commanded  by  Lacedaemonius  the  son  of  Cimon,  Diotimus  the  son  of  Strombichus,  and  Proteas  the  son  of  Epicles,  the  second  by
+Glaucon  the  son  of  Leagrus  and  Andocides  the  son  of
+Leogoras.  The  name  of  the  Archon  is  lost,  but  the  words cTTt  'Ai/zevSovs  (he  was  Archon  in  433-432)  exactly  fill  up a  vacant  space.  In  the  inscription  we  observe  that  Dracon or  Dracontides  takes  the  place  of  Andocides  the  son  of Leogoras  as  the  second  commander  of  the  second  expe-
 dition.    There  can  be  no  doubt  that  Thucydides  and  the
 
 Ixxx  THUCYDIDES
@@ -1471,7 +1543,9 @@ In  the  accounts  of  the  second  year,  417-416,  occur  the words —
 [Teta-tjo.  Tet(7i/>ta;)(oi;    KecjiaXrjOev,   KXeofiySet  AvKo^fiySovs,']
 
 to  whom  it  is  recorded  that  ten  talents  were  paid.  Cp.
-Thuc.  v.  84,  where  Cleomedes  the  son  of  Lycomedes  and Tisias  the  son  of  Tisimachus  command  the  expedition against  Melos.
+Thuc.  v.  84,  where  Cleomedes  the  son  of  Lycomedes  and
+Tisias  the  son  of  Tisimachus  command  the  expedition
+against  Melos.
 
 In  the  accounts  of  the  third  year,  416-415,  more  famous names  occur —
 
@@ -1539,7 +1613,8 @@ il/rj(f>Laaix€vov  tov  Srj/Jiov  we  have  if/rjcfiLJcrajJievqs  Tr]<s  ^ovXr
 
 only  ordinary  archon  during  the  war  whose  name  ended in  "xos  was  Isarchos  (424-423).  But  the  character  of  the writing  is  later  than  this  date,  and  the  names  of  the financial  officers  enable  us  to  date  the  words  in  411-10.
 Now  the  regular  archon  of  this  year  was  Theopompus.
-But  in  Hecatombaeon  the  400  were  still  in  power :  and [Aristotle]  Athen.  Polit.  33  tells  us  that  Mmo-i/xaxos  (so the  MS.,  probably  Mi/ryo-tAoxo?),  one  of  the  400,  was  archon for  the  first  two  months  of  the  year  and  Theopompus  for the  rest.  There  is  thus  no  doubt  about  the  date  of  the words,  which  must  have  been  inscribed  on  a  monument already  partly  filled  up.  The  /SovXi]  means  of  course  the 400  themselves.]
+But  in  Hecatombaeon  the  400  were  still  in  power :  and
+[Aristotle]  Athen.  Polit.  33  tells  us  that  Mmo-i/xaxos  (so the  MS.,  probably  Mi/ryo-tAoxo?),  one  of  the  400,  was  archon for  the  first  two  months  of  the  year  and  Theopompus  for the  rest.  There  is  thus  no  doubt  about  the  date  of  the words,  which  must  have  been  inscribed  on  a  monument already  partly  filled  up.  The  /SovXi]  means  of  course  the 400  themselves.]
 
 (6)  C.  I.  A.  188,  189  is  an  inscription  of  which  the  first part  is  very  complete,  and  contains  the  accounts  of  01.  92.  3,
 
@@ -1573,7 +1648,8 @@ C.  I.  A.  9  is  an  inscription  no  longer  existing  and  incorrectly copie
 The  two  fragments  which  follow  (C.  I.  A.  10,  11)  also relate  to  Erythrae,  the  former  making  mention  of  lawsuits, the  latter  of  an  oath  to  be  taken  by  the  Er3'thraeans.  All these  three  relate  to  the  times  between  the  Persian  and the  Peloponnesian  wars.  The  form  of  the  letters  is  said  to show  that  10  belongs  to  a  time  before  450.  Both  9  and  10 mention  e7rto-/co7rot :  cp.  Aristoph.  Birds,  1021  fif.
 
 C.  LA.  13.  Cp.  36.  Both  these  relate  to  Colophon.
-The  first  is  part  of  a  decree  regulating  the  affairs  of  the Colophonians,  to  which  is  attached  a  form  of  oath  to  be taken  by  them.  The  second  is  a  decree  conferring  protection and  other  favours  and  honours  on  Aretus  the Colophonian,  for  services  rendered  to  the  Athenian  people and  their  army  ([kJol  tovs  o-rpartwra?),  probably  at  the  time
+The  first  is  part  of  a  decree  regulating  the  affairs  of  the Colophonians,  to  which  is  attached  a  form  of  oath  to  be taken  by  them.  The  second  is  a  decree  conferring  protection and  other  favours  and  honours  on  Aretus  the
+Colophonian,  for  services  rendered  to  the  Athenian  people and  their  army  ([kJol  tovs  o-rpartwra?),  probably  at  the  time
 
 Pollux,  Onomasticon,  10,  36,  says,  (v  5e  rois  ^-qynoirpaTOis  ■ncirpaTai  'AA-Ki^iabov  xct^ieuj'T;  -napaKoWos  kol  KXivrj  dp.(pifce(pa\o9  (for  which  afxtpiKu icpaX-\os  had  been  suggested  e  conj.  before  the  discovery  of  the  inscription), we  probably  have  here  a  list  of  the  confiscated  furniture  of  Alcibiades.]
 
@@ -1635,11 +1711,13 @@ INSCRIPTIONS  Ixxxix
 
 By  the  second  decree  the  Methonaeans  receive  permission to  export  corn  up  to  a  certain  amount  from  Byzantium, and  are  not  to  be  hindered  in  doing  so  by  some officers  called  Wardens  of  the  Hellespont.  As  in  the former  decree,  they  are  only  subject  to  special  regulations about  aid  to  be  given  to  the  Athenian  state  or  any other  service  required  of  the  allies.  The  differences  with Perdiccas  still  continue.  The  third  decree  is  a  mere  fragment.
 
-42  is  an  alliance  made  with  Perdiccas,  but  the  fragments of  the  inscription  have  no  connected  meaning.  The  treaty refers  to  Arrhibaeus  (Thuc.  iv.  79,  83,  124),  and  among the  names  appended  to  it  are  those  of  Alcetas  (Plato, Gorg.  471)  and  Philip  (Thuc.  i.  57),  the  brothers  of  Perdiccas, and  of  Archelaus  the  son  of  Perdiccas.
+42  is  an  alliance  made  with  Perdiccas,  but  the  fragments of  the  inscription  have  no  connected  meaning.  The  treaty refers  to  Arrhibaeus  (Thuc.  iv.  79,  83,  124),  and  among the  names  appended  to  it  are  those  of  Alcetas  (Plato,
+Gorg.  471)  and  Philip  (Thuc.  i.  57),  the  brothers  of  Perdiccas, and  of  Archelaus  the  son  of  Perdiccas.
 
 Suppl.  iii.  42  (p.  141),  apparently  belonging  to  the  lastmentioned,  gives  the  terms  of  an  oath  to  be  taken  by  Perdiccas, and  a  promise  not  to  permit  the  exportation  of  wood for  oars  (KWTret?)  from  Macedonia  except  for  Athenian  use.
 
-Thucydides  only  mentions  an  agreement  (6/xoAoyta)  made between  Perdiccas  and  the  Athenian  generals  in  Thrace (iv.  132,  423  B.  c.) :  but  V.  6,  83,  take  for  granted  the existence  of  an  alliance  (^r/x/^axia).
+Thucydides  only  mentions  an  agreement  (6/xoAoyta)  made between  Perdiccas  and  the  Athenian  generals  in  Thrace
+(iv.  132,  423  B.  c.) :  but  V.  6,  83,  take  for  granted  the existence  of  an  alliance  (^r/x/^axia).
 
 In  43,  to  which  no  meaning  can  be  given,  the  names  of Perdiccas  and  perhaps  Arrhibaeus  also  occur.
 
@@ -1703,13 +1781,15 @@ g2
 
 XCll  THUCYDIDES
 
-done,  though  Thucydides  does  not  mention  the  fact.  The Bottiaeans  with  the  Chalcidian  cities  had  joined  in  the revolt  of  Potidaea,  which  was  one  of  the  original  causes  of the  war,  and  Spartolus  had  been  the  scene  of  a  grievous disaster  to  an  Athenian  army  in  430  (Thuc.  i.  58,  ii.  79).
+done,  though  Thucydides  does  not  mention  the  fact.  The
+Bottiaeans  with  the  Chalcidian  cities  had  joined  in  the revolt  of  Potidaea,  which  was  one  of  the  original  causes  of the  war,  and  Spartolus  had  been  the  scene  of  a  grievous disaster  to  an  Athenian  army  in  430  (Thuc.  i.  58,  ii.  79).
 These  facts  strikingly  illustrate  the  words  of  the  oath  taken by  the  two  parties  according  to  the  inscription,  ov  fivrjo-LKa-
 
 Krjdui  ro}V  TrapoL^Ofieviov  eVe/ca.]
 
 54  is  a  decree  about  an  expedition  of  30  ships  of  war.
-For  the  question  whether  this  is  the  Melian  expedition (Thuc.  V.  84),  see  supra,  p.  xxii.
+For  the  question  whether  this  is  the  Melian  expedition
+(Thuc.  V.  84),  see  supra,  p.  xxii.
 
 55  also  relates  to  an  expedition,  consisting  of  60  ships ; it  is  indicated  by  the  datives  in  ais  to  be  not  older  than
 01.  90.  It  has  been  thought  to  refer  to  the  first  decree
@@ -1724,13 +1804,17 @@ and   cannot   be   said   to  weigh   against   the   evidence   of
 
 INSCRIPTIONS  XCiil
 
-Thucydides,  who  may  have  disbelieved  the  assertions  of Thrasybulus  and  Apollodorus.
+Thucydides,  who  may  have  disbelieved  the  assertions  of
+Thrasybulus  and  Apollodorus.
 
 [An  inscription  recently  discovered  records  a  resolution of  the  senate  and  people,  passed  on  the  motion  of  Alcibiades,  confirming  the  agreement  made  by  the  generals  with 'those  who  settled  in  Daphnus,'  cVeiS^  aVSpcs  iyevovro  ay[aOoL].
 
-Thuc.  viii.  23,  31,  refers  to  the  settlement  at  Daphnus  of the  anti-Athenian  party  in  Clazomenae  (which  city  had  revolted from  Athens,  ch.  14,  and  returned  to  its  allegiance) and  the  refusal  of  the  Clazomenians  to  retire  to  Daphnus at  the  bidding  of  Astyochus.  The  interference  of  the Athenian  generals  appears  to  have  altered  the  position  in Daphnus  at  some  time  between  412  and  the  return  of Alcibiades  in  407.  (See,  for  the  inscription  itself,  the AtJicnmiiu,  March  5,  1898.)]
+Thuc.  viii.  23,  31,  refers  to  the  settlement  at  Daphnus  of the  anti-Athenian  party  in  Clazomenae  (which  city  had  revolted from  Athens,  ch.  14,  and  returned  to  its  allegiance) and  the  refusal  of  the  Clazomenians  to  retire  to  Daphnus at  the  bidding  of  Astyochus.  The  interference  of  the
+Athenian  generals  appears  to  have  altered  the  position  in Daphnus  at  some  time  between  412  and  the  return  of
+Alcibiades  in  407.  (See,  for  the  inscription  itself,  the AtJicnmiiu,  March  5,  1898.)]
 
-71  (Suppl.  i).  A  defensive  alliance  made  between  the Athenians  and  the  Halieans,  indicated  by  the  form  of  the letters  to  be  not  earlier  than  b.c.  420,  and  by  the  subject  to be  not  later  than  the  renewal  of  the  war.  This  treaty  with Halieis  is  not  mentioned  by  Thucydides.  But  in  iv.  45 we  are  told  that  the  Athenians  occupied  a  position  near Methone  (Methana),  and  ravaged  the  territory  of  Troezen, Halieis,  and  Epidaurus.  According  to  iv.  118  med.  an agreement  was  subsequently  made  with  Troezen.  And  this treaty  with  Halieis,  as  well  as  the  treaty  with  Epidaurus mentioned  in  v.  80  (unless  it  be  the  general  peace  of  421), may  be  connected  with  the  same  occurrence.
+71  (Suppl.  i).  A  defensive  alliance  made  between  the
+Athenians  and  the  Halieans,  indicated  by  the  form  of  the letters  to  be  not  earlier  than  b.c.  420,  and  by  the  subject  to be  not  later  than  the  renewal  of  the  war.  This  treaty  with Halieis  is  not  mentioned  by  Thucydides.  But  in  iv.  45 we  are  told  that  the  Athenians  occupied  a  position  near Methone  (Methana),  and  ravaged  the  territory  of  Troezen, Halieis,  and  Epidaurus.  According  to  iv.  118  med.  an agreement  was  subsequently  made  with  Troezen.  And  this treaty  with  Halieis,  as  well  as  the  treaty  with  Epidaurus mentioned  in  v.  80  (unless  it  be  the  general  peace  of  421), may  be  connected  with  the  same  occurrence.
 
 A  long  and  almost  complete  inscription,  C.  I.  A.  iv.
 Suppl.  ii,  27,  by  lately  discovered  at  Eleusis  illustrates the  sacred  character  of  the  '  Pelasgian  ground  *  mentioned by  Thucydides,  ii.  17.  The  senate  and  people give  directions  for  offering  an  a-n-apxr)  of  wheat  and  barley
@@ -1836,7 +1920,8 @@ i)(Op(i}v  8'  ot  jxev  t^^ovai  rdcfiov  jxipo^,  6[t  8e  (/)vyoi/TC9]
 
 ret^o?  TTLcrroTdTrjv  iXiriS'  (sic)  WevTo  [ySt'ovJ dv8pa<;  jjLev  ttoAi?  tjSc  TroOec  /cat  Srj[/JLO<^  'Epc^^^ew?]
 
-irpoaOe  IToTeiSaia?  ot  Odvov  iv  x/o[o/xa;(0i5] TTttiSe?  ^AdrjvatMV,  \j/v)(a?  8'  dvTLppo[7ra  Oevresj
+irpoaOe  IToTeiSaia?  ot  Odvov  iv  x/o[o/xa;(0i5]
+TTttiSe?  ^AdrjvatMV,  \j/v)(a?  8'  dvTLppo[7ra  Oevresj
 
 r)[^XXjd^avT   dpcTYjv  /cat  7raT[pt'8'J  evKX^eco-avj.
 
@@ -1889,7 +1974,8 @@ C  THUCYDIDES
 
 Compare  Thucydides*  description  of  the  structure  of  the wall  (i.  93  init.) :  ^  To  this  day  the  structure  shows  evidence of  haste.  The  foundations  are  made  up  of  all  sorts  of stones,  in  some  places  unwrought,  and  laid  just  as  each worker  brought  them ;  tliere  iverc  many  columns  toOy  taken from  sepulchres^  and  many  old  stones  already  cut,  inserted in  the  work.'
 
-Such  appears  to  be  the  amount  of  light  thrown  upon Thucydides  by  Greek  inscriptions.  The  comparison  of them  would  have  been  more  interesting  had  we  been  able freely  to  accept  the  conjectures  of  archaeologists.  There is  always  a  temptation  to  convert  the  uncertain  and  indefinite into  the  definite  and  certain.  The  greater  the ingenuity  the  greater  the  fascination,  though  often  the greater  the  improbability.  But  we  must  remember  that there  are  myths  or  romances  of  modern  criticism  as  well as  of  early  history,  and  in  the  latter  half  of  the  nineteenth century  we  have  not  so  much  to  fear  from  the  last  as  from
+Such  appears  to  be  the  amount  of  light  thrown  upon
+Thucydides  by  Greek  inscriptions.  The  comparison  of them  would  have  been  more  interesting  had  we  been  able freely  to  accept  the  conjectures  of  archaeologists.  There is  always  a  temptation  to  convert  the  uncertain  and  indefinite into  the  definite  and  certain.  The  greater  the ingenuity  the  greater  the  fascination,  though  often  the greater  the  improbability.  But  we  must  remember  that there  are  myths  or  romances  of  modern  criticism  as  well as  of  early  history,  and  in  the  latter  half  of  the  nineteenth century  we  have  not  so  much  to  fear  from  the  last  as  from
 
 the  first.  "Icrw?  TO  /x^  /xv^wSe?  avT(jJv  arepTrecTTepov  (fiaveLTai,  but
 (jjcfieXifia    KplveLV    avra   apKovvT(xi<s    €^€i.       A  few  grains   of   fact
@@ -1920,7 +2006,8 @@ ADDENDA
 
 On  a  fragment  of  the  rim  of  a  bowl,  found,  in  Jan.  1897, N,W.  of  the  Areopagus,  are  the  words
 
-OEMI^eOKUE^ CDPEAPPIO[^]
+OEMI^eOKUE^
+CDPEAPPIO[^]
 
 The  character  of  the  writing  does  not  enable  us  to  decide whether  the  occasion  was  483  b.c,  when  Aristides  and  not his  opponent  Themistocles  was  ostracized,  or  the  actual ostracism  of  Themistocles  about  471.  The  spelling  0  for  r occurs  elsewhere  in  Attic  inscriptions.  (Mittheilungen  des Deutsch.  Arch.  Inst.,  Athenische  Abth.  22,  1897.)
 
@@ -1929,12 +2016,15 @@ them  from  Pagae  through  Boeotia  to  Athens.'     A  note  at
 
 the  end  adds  <l>vXat  atS'  etViV*    nai/Siovt?  K€K/907ri9  'Ai/rtoxi9.
 
-Kohler,  '  Hermes  '  xxiv.  (1889),  sees  in  this  an  incident  of the  Megarian  revolt  of  446  (Thuc.  i.  113),  and  is  followed by  Busolt,  vol.  iii.  p.  426  ff.  Seven  tribes  under  Pericles— so  they  infer  from  the  words— took  part  in  the  invasion  of Euboea  when  it  revolted,  three  remained  behind  and  on the  revolt  of  Megara  threw  themselves  into  the  Megarid (Diodorus  xii.  5  speaks  of  the  Athenians  sending  an  army
+Kohler,  '  Hermes  '  xxiv.  (1889),  sees  in  this  an  incident  of the  Megarian  revolt  of  446  (Thuc.  i.  113),  and  is  followed by  Busolt,  vol.  iii.  p.  426  ff.  Seven  tribes  under  Pericles— so  they  infer  from  the  words— took  part  in  the  invasion  of Euboea  when  it  revolted,  three  remained  behind  and  on the  revolt  of  Megara  threw  themselves  into  the  Megarid
+(Diodorus  xii.  5  speaks  of  the  Athenians  sending  an  army
 
 CIV  THUCYDIDES
 
 against  the  revolted  Megarians,  which  took  much  booty and  won  a  victory),  under  Andocides,  the  grandfather  of the  orator,  general  in  the  Samian  wars  a  few  years  later.
-When  the  Lacedaemonian  army  advanced  into  Megara  on its. way  to  Attica,  the  Athenian  army  was  forced  to  retreat to  Pagae.  Pericles'  willingness  to  negotiate  with  Pleistoanax  is  partly  accounted  for  by  the  absence  of  nearly one-third  of  the  Athenian  army.  Meanwhile  Pythion,  a Megarian  friendly  to  Athens,  led  the  Athenians  over  the dangerous  pass  by  Aegosthena  and  Crusis  on  the  shore  of the  Corinthian  gulf,  capturing  numerous  Boeotian  countrypeople  or  slaves  on  the  way  ;  and  crossing  Cithaeron  from the  N.  brought  them  safely  back  to  Athens.  The  Athenian army  was  now  in  full  force.  Pleistoanax  had  an  additional motive  for  retreating.  Pythion  was  presented  with  the Athenian  citizenship  for  his  great  services ;  he  lived  to a  good  old  age  (the  inscription  is  mostly  written  in  Ionic characters  and  bears  the  stamp  of  the  end  of  the  fifth century  rather  than  the  beginning  of  the  fourth),  and  his epitaph  combined  with  the  tradition  preserved  in  Diodorus enables  us  to  reconstruct  the  history  of  the  famous  events of  446-445  B.C.
+When  the  Lacedaemonian  army  advanced  into  Megara  on its. way  to  Attica,  the  Athenian  army  was  forced  to  retreat to  Pagae.  Pericles'  willingness  to  negotiate  with  Pleistoanax  is  partly  accounted  for  by  the  absence  of  nearly one-third  of  the  Athenian  army.  Meanwhile  Pythion,  a
+Megarian  friendly  to  Athens,  led  the  Athenians  over  the dangerous  pass  by  Aegosthena  and  Crusis  on  the  shore  of the  Corinthian  gulf,  capturing  numerous  Boeotian  countrypeople  or  slaves  on  the  way  ;  and  crossing  Cithaeron  from the  N.  brought  them  safely  back  to  Athens.  The  Athenian army  was  now  in  full  force.  Pleistoanax  had  an  additional motive  for  retreating.  Pythion  was  presented  with  the
+Athenian  citizenship  for  his  great  services ;  he  lived  to a  good  old  age  (the  inscription  is  mostly  written  in  Ionic characters  and  bears  the  stamp  of  the  end  of  the  fifth century  rather  than  the  beginning  of  the  fourth),  and  his epitaph  combined  with  the  tradition  preserved  in  Diodorus enables  us  to  reconstruct  the  history  of  the  famous  events of  446-445  B.C.
 
 Surely  this  interesting  story,  which  bids  fair  to  become a  recognized  piece  of  Athenian  history,  rests  on  too  slender a  basis  to  be  accepted.  The  part  played  in  it  by  Andocides is  taken  from  a  line  following  those  quoted  in  which  Pythion is  said  to  have  'glorified  Andocides  with  2000  slaves' — the  number  is  admitted  to  be  an  exaggeration,  and  we cannot  be  sure  that  the  line  refers  to  the  same  occasion.
 It  is  fair  to  state  that  Andocides  the  grandfather  of  the orator  belonged  to  one  of  the  three  tribes  mentioned  in the  inscription,  the  Pandionis.  But  apart  from  the  possibility of  the  inscription  referring  to  some  event  of  the fourth  century  (the  counter-arguments  of  Kohler  are  not conclusive),  and  from  the  patriotic  colouring  of  the  story in  Diodorus,  is  it  likely  that  so  romantic  an  exploit  as  this would  have  left  no  trace  in  literary  history  ?
@@ -1951,14 +2041,17 @@ M-vrj/xa   [to8'   iar    ejTrt  o-[aj]/xaTt   /<ct)u,cvo[i/J   dv8pos  apicrro'
 €K€LVO}V
 
 EiAcTO  Tav  aperav  iraTepa   evKXiL^ojv  ivl  Se/xoot.
-Oi)tos  dvYjp  09  €[(rjwt(rcv  ^AOyjvatijiv  r/3€s  <fiv\a<; 'Ek  Uaydv  dyayihv  8ta  Boicorcov  es  'A^i^i^a?, EvKXctore  ^AvSoKiSav  8tcr;^tA[t  jots  dvSpaTroSoiCTLV.
+Oi)tos  dvYjp  09  €[(rjwt(rcv  ^AOyjvatijiv  r/3€s  <fiv\a<;
+'Ek  Uaydv  dyayihv  8ta  Boicorcov  es  'A^i^i^a?,
+EvKXctore  ^AvSoKiSav  8tcr;^tA[t  jots  dvSpaTroSoiCTLV.
 OvSeVa  7rr)fJLdva<;  lin^OovLijiV  dvOpwiroiv  (!)
 'E?  'AiSa  /care/Ja  7ra(rii/  /xaKapicrros  ISccrOai.
 ^vXal  aiS    eiViV'      ITavSiovt?  Kc/C|0O7rt9  *AvTio;^t9.]
 
 VOL.  I.
 
-NOTE  ON  THE GEOGRAPHY  OF  THUCYDIDES
+NOTE  ON  THE
+GEOGRAPHY  OF  THUCYDIDES
 
 Various  difficulties  have  been  found  in  the  geography of  Thucydides  :  his  accounts  of  places  are  at  variance sometimes  (i)  with  facts,  sometimes  (2)  with  the  statements of  later  writers.  It  may  be  said  of  his  descriptions generally,  as  of  most  early  descriptions,  that  they  are graphic  rather  than  accurate.  When  we  try  to  reproduce them  in  the  mind  something  is  wanting.  For  example, we  do  not  gather  from  his  narrative  where  the  Euryelus was  situated  by  which  the  Athenians,  and  also  Gylippus, ascended  the  heights  of  Epipolae  (vi.  97  ;  vii.  2,  43),  or how  the  Syracusan  defences  lay  after  the  completion  of  the third  counter-wall  (vii.  7),  or,  without  some  consideration, how  the  dolphins  were  placed  for  the  protection  of  the Athenian  ships  in  the  great  Syracusan  harbour  (vii.  38).
 The  topography  of  battles  is  often  imperfect,  and  sometimes leads  to  a  difficulty  in  the  explanation  of  them.  The narrative  of  the  battle  of  Amphipolis  leads  to  the  inference (see  Arnold's  Appendix)  that  the  city  was  not  at  the  top but  on  the  slope  of  the  hill  which  Cleon  ascended  with  his army,  but  this  can  only  be  inferred  with  some  uncertainty and  is  not  definitely  expressed.  Perhaps  without  maps and  plans  a  better  delineation  was  impossible.  The  narrative of  the  second  sea-fight  in  the  Crisaean  gulf  (ii.  90  ff.) is  incoherent :  for  we  are  not  told  what  happened  to  that portion  of  the  Peloponnesian  fleet  which  was  originally
@@ -1986,11 +2079,13 @@ In  this  short  note  it  is  not  intended  to  enter  into  the discussion  o
 
 To  attempt  to  reconcile  the  geography  of  Thucydides with  facts  may  be  the  same  error  in  kind,  though  not  in degree,  as  to  try  and  adapt  the  drive  of  Telemachus between  Pylos  and  Sparta  to  the  present  condition  of  the country,  or  to  seek  on  the  sea-shore  of  Ithaca  for  the  cave by  which  Odysseus  was  deposited.  As  the  more  familiar features  of  a  scene  are  likely  .to  be  reproduced  in  the creations  of  the  poet,  so  the  ancient  historian  will  roughly guess  distances.  But  he  may  often  make  mistakes  about a  region  with  which  he  was  unacquainted,  and  he  will  not always  be  able  to  judge  what  amount  of  description  is required  in  order  to  place  before  his  readers  a  just  conception of  a  place  or  of  a  battle.  There  were  no  surveys of  countries  or  measurements  of  distances  in  the  age  of Herodotus  and  Thucydides  (except  along  the  course  of great  roads  such  as  the  Persian  highways),  but  only  the proverbiall}^  uncertain  measure  of  a  day's  journey  or  of a  day's  sail  (see  Thuc.  ii.  97,  and  Arnold's  note).  There were  no  correct  maps,  but  only  rude  delineations  such  as made  Herodotus  laugh  (iv.  36).  The  eye  was  the  judge of  the  distance  across  a  strait  or  across  the  entrance  of a  harbour.  Daily  experience  tells  us  how  seldom  the power  of  judging  distances  is  found  in  any  one  who  has not  been  trained  by  long  habit.
 
-Some  of  the  errors  or  misleading  expressions  in Thucydides  which  have  suggested  the  above  remarks  are the  following : —
+Some  of  the  errors  or  misleading  expressions  in
+Thucydides  which  have  suggested  the  above  remarks  are the  following : —
 
 GEOGRAPHY  CIX
 
-ii.  86  med.  The  distance  of  Rhium  in  Achaia  from Rhium  on  the  opposite  co-ast  is  said  by  Thucydides  to be  less  than  a  mile  (7  stadia).  According  to  Col.  Leake (Morea,  ii.  148)  'the  distance  is  little^  if  at  all,  short  of a  mile  and  a  half/  and  would  have  been  considerably greater  in  ancient  times  if  we  assume,  as  in  this  particular instance  there  is  reason  for  thinking,  that  the  sea,  owing to  the  deposits  of  rivers,  has  retreated  about  250  yards  on the  south,  and  somewhat  less  on  the  north  coast.
+ii.  86  med.  The  distance  of  Rhium  in  Achaia  from
+Rhium  on  the  opposite  co-ast  is  said  by  Thucydides  to be  less  than  a  mile  (7  stadia).  According  to  Col.  Leake (Morea,  ii.  148)  'the  distance  is  little^  if  at  all,  short  of a  mile  and  a  half/  and  would  have  been  considerably greater  in  ancient  times  if  we  assume,  as  in  this  particular instance  there  is  reason  for  thinking,  that  the  sea,  owing to  the  deposits  of  rivers,  has  retreated  about  250  yards  on the  south,  and  somewhat  less  on  the  north  coast.
 
 iv.  8  med.  The  southern  entrance  of  the  harbour  formed by  the  bay  of  Navarino  is  more  than  three-quarters  of  a mile  in  width,  and  the  northern  is  132  yards.  But  according to  Thucydides  the  northern  entrance  admitted  the passage  of  only  two  ships,  the  southern  of  not  more  than eight  or  nine,  and  the  Lacedaemonians  had  intended  to block  up  both  passages  by  ships  placed  lengthways  ^
 
@@ -2004,9 +2099,12 @@ ex  THUCYDIDES
 iv.  57  init.  According  to  Thucydides,  Thyrea  was  situated about  ID  stadia  from  the  sea,  or  about  ij  of  a  mile.
 According  to  Col.  Leake  (Morea,  ii.  492)  'it  is  at  least three  times  that  distance.'  Other  writers  suggest  other sites.  But  there  are  no  remains  which  agree  with  the distance  mentioned  in  Thucydides  (Bursian,  Geographie von  Griechenland,  ii.  p.  70).
 
-vi.  104  med.  Gylippus  sailing  from  Tarentum  to  Sicily was  caught  by  a  storm  in  the  Terinaean  gulf.  But  the Terinaean  gulf,  called  also  the  Sinus  Hipponiates,  is  on the  west  coast  of  Italy  (Phny,  iii.  72.  5,  10).  Kara  rhv TepivoLov  koXttov  cannot  mean  '  opposite  the  Terinaean  gulf.*
+vi.  104  med.  Gylippus  sailing  from  Tarentum  to  Sicily was  caught  by  a  storm  in  the  Terinaean  gulf.  But  the
+Terinaean  gulf,  called  also  the  Sinus  Hipponiates,  is  on the  west  coast  of  Italy  (Phny,  iii.  72.  5,  10).  Kara  rhv TepivoLov  koXttov  cannot  mean  '  opposite  the  Terinaean  gulf.*
 
-viii.  88  init.  Alcibiades  is  described  as  sailing  straight from  Samos  to  Phaselis  and  Caunus  on  his  way  to  Aspendus,  and  as  returning  to  Samos  from  Caunus  and Phaselis  (108  init.).  The  inverse  order  in  both  cases  is the  true  one.  Dr.  Arnold  supposes  the  words  to  mean 'straight  to  Phaselis,  having  first  touched  at  Caunus'; 'from  Caunus,  and  before  that  from  Phaselis.'  But  this explanation  is  forced  in  itself,  and  is  rendered  impossible by  the  repetition  of  the  wrong  order  in  the  description  of the  return  voyage.
+viii.  88  init.  Alcibiades  is  described  as  sailing  straight from  Samos  to  Phaselis  and  Caunus  on  his  way  to  Aspendus,  and  as  returning  to  Samos  from  Caunus  and
+Phaselis  (108  init.).  The  inverse  order  in  both  cases  is the  true  one.  Dr.  Arnold  supposes  the  words  to  mean
+'straight  to  Phaselis,  having  first  touched  at  Caunus'; 'from  Caunus,  and  before  that  from  Phaselis.'  But  this explanation  is  forced  in  itself,  and  is  rendered  impossible by  the  repetition  of  the  wrong  order  in  the  description  of the  return  voyage.
 
 viii.  loi  fin.  Similarly,  Larissa  and  Hamaxitus  are  mentioned in  a  wrong  order  (see  Strabo,  xiii.  i.  47,  48,  pp.  604,
 
@@ -2022,14 +2120,16 @@ viii.  26  med.    Aepov  r-qv  irpb  M.lXt]tov  vrj(rov.     But  Leros
 
 GEOGRAPHY  CXI
 
-is  forty  miles  from  Miletus.  All  the  MSS.  except the  Vatican  read  "EXcor,  a  place  which  is  otherwise unknown.  Kipov  is  probably  correct,  and  is  confirmed by  the  close  connexion  which  we  find  existing  between Leros  and  Miletus  in  the  tribute  lists  (C.  I.  A.  37,  226, 251,  262,  264).  The  expression  is  natural  enough  for a  writer  who  had  in  his  mind  not  maps  of  the  Aegean,  but the  actual  voyage  past  Leros  to  Miletus.
+is  forty  miles  from  Miletus.  All  the  MSS.  except the  Vatican  read  "EXcor,  a  place  which  is  otherwise unknown.  Kipov  is  probably  correct,  and  is  confirmed by  the  close  connexion  which  we  find  existing  between
+Leros  and  Miletus  in  the  tribute  lists  (C.  I.  A.  37,  226, 251,  262,  264).  The  expression  is  natural  enough  for a  writer  who  had  in  his  mind  not  maps  of  the  Aegean,  but the  actual  voyage  past  Leros  to  Miletus.
 
 iii.  4  fin.  lop/xovv  iv  rrj  MaAea,  7rp6?  (^opiav  rrj<i  ttoAcco?  (compare c.  6,  TrepLopfxio-diJievoL  to  7rp6?  votov).  But,  according  to Strabo,  Malea  was  at  the  southern  extremity  of  the  island.
 It  is  possible  however  to  take  -n-pos  jSopeav  rrj?  ttoAcws  not with  u)pfjiovv  but  with  dTroo-reAXouo-t  irpiaf^w^  TpirjpeL,  referring to  the  Mytilenaeans,  above.
 
 i.  61  med.   d,</)tKo/xevoi  €?  Bepotav  KaK^Wcv  eTricrrpei/^avTe?.     But
 
-Beroea  was  several  days*  march  out  of  the  road  from Pydna  to  Potidaea ;  nor  could  the  Athenians  possibl}^ have  reached  Gigonus  by  slow  marches  three  days  after their  departure  from  Beroea  (Kar  oXtyov  h\  Trpoiovres  rpiraioL uLffiiKovTo  es  TLyojvov).  The  generally  received  correction  iwl ^rpexj/av  for  i7ncrTp€\f/avT€<g  cannot  be  considered  certain,  and does  not  remove  the  difficulty  about  Beroea.
+Beroea  was  several  days*  march  out  of  the  road  from
+Pydna  to  Potidaea ;  nor  could  the  Athenians  possibl}^ have  reached  Gigonus  by  slow  marches  three  days  after their  departure  from  Beroea  (Kar  oXtyov  h\  Trpoiovres  rpiraioL uLffiiKovTo  es  TLyojvov).  The  generally  received  correction  iwl ^rpexj/av  for  i7ncrTp€\f/avT€<g  cannot  be  considered  certain,  and does  not  remove  the  difficulty  about  Beroea.
 
 We  may  also  notice  that  where  Thucydides  evidently wants  to  express  geographical  ideas  with  precision,  as  in
 
@@ -2062,7 +2162,8 @@ that  both  states  were  then  at  the  full    ^  ^  ,
 
 ,     .    ,  r    1     •  -I'  Greatness  of  the  war.
 
-height  oi  their  military  power,  and  he saw  the  rest  of  the  Hellenes  either  siding  or  intending to  side  with  one  or  other  of  them.  No  movement  ever stirred  Hellas  more  deeply  than  this;  it  was  shared  by many  of  the  Barbarians,  and  might  be  said  even  to  affect the  world  at  large.  The  character  of  the  events  which preceded,  whether  immediately  or  in  more  remote  antiquity, owing  to  the  lapse  of  time  cannot  be  made  out with  certainty.  ^  But,  judging  from  the  evidence  which I  am  able  to  trust  after  most  careful  enquiry »,  I  should imagine  that  former  ages  were  not  great  either  in  their wars  or  in  anything  else.
+height  oi  their  military  power,  and  he saw  the  rest  of  the  Hellenes  either  siding  or  intending to  side  with  one  or  other  of  them.  No  movement  ever stirred  Hellas  more  deeply  than  this;  it  was  shared  by many  of  the  Barbarians,  and  might  be  said  even  to  affect the  world  at  large.  The  character  of  the  events  which preceded,  whether  immediately  or  in  more  remote  antiquity, owing  to  the  lapse  of  time  cannot  be  made  out with  certainty.  ^  But,  judging  from  the  evidence  which
+I  am  able  to  trust  after  most  careful  enquiry »,  I  should imagine  that  former  ages  were  not  great  either  in  their wars  or  in  anything  else.
 
 The    country  which    is    now   called    Hellas   was    not  2
 regularly  settled   ^  in   ancient  times  ^\     The  people  were
@@ -2122,8 +2223,11 @@ was    not    as    yet    given     to     the    whole     Hellas  before  the
 country,  and  in  fact  did  not  exist  at  all  '
 
 before  the  time  of  Hellen,  the  son  of  Deucalion  ;  the different  tribes,  of  which  the  Pelasgian  was  the  most widely  spread,  gave  their  own  names  to  different  districts.
-But  when  Hellen  and  his  sons  became  powerful  in Phthiotis,  their  aid  was  invoked  by  other  cities,  and  those who  associated  with  them  gradually  began  to  be  called Hellenes,  though  a  long  time  elapsed  before  the  name prevailed  over  the  whole  country.  Of  this  Homer  affords the  best  evidence ;  for  he,  although  he  lived  long  after  the Trojan  War,  nowhere  uses  this  name  collectively,  but confines  it  to  the  followers  of  Achilles  from  Phthiotis,  who were  the  original  Hellenes;  when  speaking  of  the  entire host  he  calls  them  Danaans,  or  Argives,  or  Achaeans.
-Neither  is  there  any  mention  of  Barbarians  in  his  poems, clearly  because  there  were  as  yet  no  Hellenes  opposed  to them  by  a  common  distinctive  name.  Thus  ^  the  several Hellenic  tribes  (and  I  mean  by  the  term  Hellenes  those who,  while  forming  separate  communities,  had  a  common language,  and  were  afterwards  called  by  a  common  name)% owing  to  their  weakness  and  isolation,  were  never  united
+But  when  Hellen  and  his  sons  became  powerful  in
+Phthiotis,  their  aid  was  invoked  by  other  cities,  and  those who  associated  with  them  gradually  began  to  be  called
+Hellenes,  though  a  long  time  elapsed  before  the  name prevailed  over  the  whole  country.  Of  this  Homer  affords the  best  evidence ;  for  he,  although  he  lived  long  after  the Trojan  War,  nowhere  uses  this  name  collectively,  but confines  it  to  the  followers  of  Achilles  from  Phthiotis,  who were  the  original  Hellenes;  when  speaking  of  the  entire host  he  calls  them  Danaans,  or  Argives,  or  Achaeans.
+Neither  is  there  any  mention  of  Barbarians  in  his  poems, clearly  because  there  were  as  yet  no  Hellenes  opposed  to them  by  a  common  distinctive  name.  Thus  ^  the  several
+Hellenic  tribes  (and  I  mean  by  the  term  Hellenes  those who,  while  forming  separate  communities,  had  a  common language,  and  were  afterwards  called  by  a  common  name)% owing  to  their  weakness  and  isolation,  were  never  united
 
 "^  Or,  supplying  KXrjOivns  with  both  clauses  :  *  those  who  successiv'el3' acquired  the  Hellenic  name,  which  first  spread  among  the  several  tribes speaking  the  same  language,  and  afterwards  became  universal.'
 
@@ -2141,7 +2245,8 @@ xe  sea  oj pira  es.  quered  the  Cyclades,  and  was  the  first
 
 coloniser  of  most  of  them,  expelling  the  Carians  and  appointing his  own  sons  to  govern  in  them.  Lastly,  it  was  he who,  from  a  natural  desire  to  protect  his  growing  revenues, sought,  as  far  as  he  was  able,  to  clear  the  sea  of  pirates.
 
-5  For  in  ancient  times  both  the  Hellenes,  and  those Barbarians,  whose  homes  were  on  the  coast  of  the  mainland or  in  islands,  when  they  began  to  find  their  way to  one  another  by  sea  had  recourse  to  piracy.  They  were commanded  by  powerful  chiefs,  who  took  this  means  of increasing  their  wealth  and  providing  for  their  poorer followers.  They  would  fall  upon  the  unwalled  and straggling  towns,  or  rather  villages,  which  they  plundered, and  maintained  themselves  chiefly  by  the  plunder  of  them; for,  as  yet,  such  an  occupation  was  held  to  be  honourable and  not  disgraceful.  This  is  proved  by  the  practice  of certain  tribes  on  the  mainland  who,  to  the  present  day, glory  in  piratical  exploits,  and  by  the  witness  of  the ancient  poets,  in  whose  verses  the  question  is  invariably asked  of  newly-arrived  voyagers,  whether  they  are  pirates*"^; which  implies  that  neither  those  who  are  questioned  disclaim, nor  those  who  are  interested  in  knowing  censure the  occupation.  On  land  also  neighbouring  communities plundered  each  other;  and  there  are  many  parts  of  Hellas in  which  the  old  practices  still  continue,  as  for  example among  the  Ozolian  Locrians,  Aetolians,  Acarnanians, and  the  adjacent  regions  of  the  continent.  The  fashion
+5  For  in  ancient  times  both  the  Hellenes,  and  those
+Barbarians,  whose  homes  were  on  the  coast  of  the  mainland or  in  islands,  when  they  began  to  find  their  way to  one  another  by  sea  had  recourse  to  piracy.  They  were commanded  by  powerful  chiefs,  who  took  this  means  of increasing  their  wealth  and  providing  for  their  poorer followers.  They  would  fall  upon  the  unwalled  and straggling  towns,  or  rather  villages,  which  they  plundered, and  maintained  themselves  chiefly  by  the  plunder  of  them; for,  as  yet,  such  an  occupation  was  held  to  be  honourable and  not  disgraceful.  This  is  proved  by  the  practice  of certain  tribes  on  the  mainland  who,  to  the  present  day, glory  in  piratical  exploits,  and  by  the  witness  of  the ancient  poets,  in  whose  verses  the  question  is  invariably asked  of  newly-arrived  voyagers,  whether  they  are  pirates*"^; which  implies  that  neither  those  who  are  questioned  disclaim, nor  those  who  are  interested  in  knowing  censure the  occupation.  On  land  also  neighbouring  communities plundered  each  other;  and  there  are  many  parts  of  Hellas in  which  the  old  practices  still  continue,  as  for  example among  the  Ozolian  Locrians,  Aetolians,  Acarnanians, and  the  adjacent  regions  of  the  continent.  The  fashion
 of  wearing    arms   among   these    continental   tribes    is   a
 
 •■*  Od.  iii.  73  flf.  ;  ix.  252;   Hymn  to  Apoll.  452  ff.
@@ -2160,7 +2265,8 @@ they  went  armed  in  their  every-day  life,    and  Spartans.
 And  the  continuance  of  the  custom  in  certain  parts  of  the country  indicates  that  it  once  prevailed  everywhere.
 
 The  Athenians  were  the  first  who  laid  aside  arms  and  6 adopted  an  easier  and  more  luxurious  way  of  life.  Quite recently  the  old-fashioned  refinement  of  dress  still  lingered among  the  elder  men  of  their  richer  class,  who  wore under-garments  of  linen,  and  bound  back  their  hair  in a  knot  with  golden  clasps  in  the  form  of  grasshoppers ; and  the  same  customs  long  survived  among  the  elders  of Ionia,  having  been  derived  from  their  Athenian  ancestors.
-On  the  other  hand,  the  simple  dress  which  is  now  common was  first  worn  at  Sparta;  and  there,  more  than  anywhere else,  the  life  of  the  rich  was  assimilated  to  that  of  the people.  The  Lacedaemonians  too  were  the  first  who  in their  athletic  exercises  stripped  naked  and  rubbed  themselves over  with  oil.  But  this  was  not  the  ancient  custom; athletes  formerly,  even  when  they  were  contending  at Olympia,  wore  girdles  about  their  loins,  a  practice  which lasted  until  quite  lately,  and  still  prevails  among  Barbarians, especially  those  of  Asia,  where  the  combatants in  boxing  and  wrestling  matches  wear  girdles.  And  many other  customs  which  are  now  confined  to  the  Barbarians might  be  shown  to  have  existed  formerly  in  Hellas.
+On  the  other  hand,  the  simple  dress  which  is  now  common was  first  worn  at  Sparta;  and  there,  more  than  anywhere else,  the  life  of  the  rich  was  assimilated  to  that  of  the people.  The  Lacedaemonians  too  were  the  first  who  in their  athletic  exercises  stripped  naked  and  rubbed  themselves over  with  oil.  But  this  was  not  the  ancient  custom; athletes  formerly,  even  when  they  were  contending  at
+Olympia,  wore  girdles  about  their  loins,  a  practice  which lasted  until  quite  lately,  and  still  prevails  among  Barbarians, especially  those  of  Asia,  where  the  combatants in  boxing  and  wrestling  matches  wear  girdles.  And  many other  customs  which  are  now  confined  to  the  Barbarians might  be  shown  to  have  existed  formerly  in  Hellas.
 
 In  later  times,  when  navigation  had  become  general  and  7
 wealth  was  beginning  to   accumulate,       Fortified  totvns  begin
@@ -2184,7 +2290,8 @@ The  pirates   in  the    ^he  inhabitants  of  the  mainland.    They
 islands  of  Caiian  or  were  mostly  CaHan  or  Phoenician
 Phoenician  origin.  settlers.     This  is  proved  by  the   fact
 
-that  when  the  Athenians  purified  Delos''^  during  the Peloponnesian  War  and  the  tombs  of  the  dead  were opened,  more  than  half  of  them  were  found  to  be  Carians.
+that  when  the  Athenians  purified  Delos''^  during  the
+Peloponnesian  War  and  the  tombs  of  the  dead  were opened,  more  than  half  of  them  were  found  to  be  Carians.
 They  were  known  by  the  fashion  of  their  arms  which  were buried  with  them,  and  by  their  mode  of  burial,  the  same which  is  still  practised  among  them.
 
 After  Minos  had  established  his  navy,  communication by  sea  became  more  general.  For,  he  having  expelled the  marauders^  when  he  colonised  the  greater  part  of  the islands,  the  dwellers  on  the  sea-coast  began  to  grow  richer and  to  live  in  a  more  settled  manner;  and  some  of  them, finding  their  wealth  increase  beyond  their  expectations, surrounded  their  towns  with  walls.  The  love  of  gain made  the  weaker  willing  to  serve  the  stronger,  ^and  the command  of  wealth  enabled  the  more  powerful  to  subjugate the  lesser  cities  <^.  This  was  the  state  of  society  which was  beginning  to  prevail  at  the  time  of  the  Trojan  War.
@@ -2215,9 +2322,12 @@ respecting  the  history  of  Peloponnesus  say  that '  etc.
 
 8-10]  AGAMEMNON  7
 
-from  Asia  into  a  poor  country,  whereby  he  was  enabled, although  a  stranger,  to  give  his  name  to  the  Peloponnesus; and  that  still  greater  fortune  attended  his  descendants after  the  death  of  Eurystheus,  king  of  Mycenae,  who  was slain  in  Attica  by  the  Herachdae.  For  Atreus  the  son  of Pelops  was  the  maternal  uncle  of  Eurystheus,  who,  when he  went  on  the  expedition,  naturally  committed  to  his charge  the  kingdom  of  Mycenae.  Now  Atreus  had  been banished  by  his  father  on  account  of  the  murder  of Chrysippus.  But  Eurystheus  never  returned ;  and  the Mycenaeans,  dreading  the  Heraclidae,  were  ready  to welcome  Atreus,  who  was  considered  a  powerful  man  and had  ingratiated  himself  with  the  multitude.  So  he  succeeded to  the  throne  of  Mycenae  and  the  other  dominions of  Eurystheus.  Thus  the  house  of  Pelops  prevailed  over that  of  Perseus.
+from  Asia  into  a  poor  country,  whereby  he  was  enabled, although  a  stranger,  to  give  his  name  to  the  Peloponnesus; and  that  still  greater  fortune  attended  his  descendants after  the  death  of  Eurystheus,  king  of  Mycenae,  who  was slain  in  Attica  by  the  Herachdae.  For  Atreus  the  son  of Pelops  was  the  maternal  uncle  of  Eurystheus,  who,  when he  went  on  the  expedition,  naturally  committed  to  his charge  the  kingdom  of  Mycenae.  Now  Atreus  had  been banished  by  his  father  on  account  of  the  murder  of
+Chrysippus.  But  Eurystheus  never  returned ;  and  the
+Mycenaeans,  dreading  the  Heraclidae,  were  ready  to welcome  Atreus,  who  was  considered  a  powerful  man  and had  ingratiated  himself  with  the  multitude.  So  he  succeeded to  the  throne  of  Mycenae  and  the  other  dominions of  Eurystheus.  Thus  the  house  of  Pelops  prevailed  over that  of  Perseus.
 
-And  it  was,  as  I  believe,  because  Agamemnon  inherited this  power  and  also  because  he  was  the  greatest  naval potentate  of  his  time  that  he  was  able  to  assemble  the expedition ;  and  the  other  princes  followed  him,  not  from good-will,  but  from  fear.  Of  the  chiefs  who  came  to Troy,  he,  if  the  witness  of  Homer  be  accepted,  brought the  greatest  number  of  ships  himself,  besides  supplying the  Arcadians  with  them.  In  the  '  Handing  down  of  the Sceptre  *  he  is  described  as  '  The  king  of  many  islands, and  of  all  Argos  '^.*  But,  living  on  the  mainland,  he  could not  have  ruled  over  any  except  the  adjacent  islands  (which would  not  be  ^many')  unless  he  had  possessed  a  considerable navy.  From  this  expedition  we  must  form  our conjectures  about  the  character  of  still  earlier  times.
+And  it  was,  as  I  believe,  because  Agamemnon  inherited this  power  and  also  because  he  was  the  greatest  naval potentate  of  his  time  that  he  was  able  to  assemble  the expedition ;  and  the  other  princes  followed  him,  not  from good-will,  but  from  fear.  Of  the  chiefs  who  came  to
+Troy,  he,  if  the  witness  of  Homer  be  accepted,  brought the  greatest  number  of  ships  himself,  besides  supplying the  Arcadians  with  them.  In  the  '  Handing  down  of  the Sceptre  *  he  is  described  as  '  The  king  of  many  islands, and  of  all  Argos  '^.*  But,  living  on  the  mainland,  he  could not  have  ruled  over  any  except  the  adjacent  islands  (which would  not  be  ^many')  unless  he  had  possessed  a  considerable navy.  From  this  expedition  we  must  form  our conjectures  about  the  character  of  still  earlier  times.
 
 When  it  is  said  that  Mycenae  was  but  a  small  place,  10
 or   that   any  other   city  which  existed   in  those   days  is
@@ -2307,7 +2417,8 @@ tribe  already  dwelt  there,  and  some  of  these  had  joined in  the  Trojan
 Ionia,  Sa^nos,Phocaea.   ^^^  jj^  ^^^^  ^^  ^j^^^^  tyrannies  were
 
 established  ;  they  had  hitherto  been  ruled  by  hereditary kings,  having  fixed  prerogatives.  The  Hellenes  likewise began  to  build  navies  and  to  make  the  sea  their  element.
-The  Corinthians  are  said  to  have  first  adopted  something like  the  modern  style  of  marine,  and  the  oldest Hellenic  triremes  to  have  been  constructed  at  Corinth.
+The  Corinthians  are  said  to  have  first  adopted  something like  the  modern  style  of  marine,  and  the  oldest
+Hellenic  triremes  to  have  been  constructed  at  Corinth.
 A  Corinthian  ship-builder,  Ameinocles,  appears  to  have
 built   four  ships   for   the    Samians ;   he  went   to    Samos
 
@@ -2519,7 +2630,8 @@ obtain  entire  credit,  even  when  the  proofs  of  them  are  all  set  down 
 
 19-21]  EMENDATIONS    OF  HISTORY  1 5
 
-Athenians  thnik  that  Hipparchus  was  actually  tyrant  when  B.C.  514. he  was  slain  by  Harmodius  and  Aristogeiton  ;  they  are  "  '  ^' not  aware  that  Hippias  was  the  eldest  of  the  sons  of  Peisistratus,  and  succeeded  him,  and  that  Hipparchus  and Thessalus  were  only  his  brothers  ■'.  At  the  last  moment, Harmodius  and  Aristogeiton  suddenly  suspected  that  Hippias had  been  forewarned  by  some  of  their  accomplices.
+Athenians  thnik  that  Hipparchus  was  actually  tyrant  when  B.C.  514. he  was  slain  by  Harmodius  and  Aristogeiton  ;  they  are  "  '  ^' not  aware  that  Hippias  was  the  eldest  of  the  sons  of  Peisistratus,  and  succeeded  him,  and  that  Hipparchus  and
+Thessalus  were  only  his  brothers  ■'.  At  the  last  moment, Harmodius  and  Aristogeiton  suddenly  suspected  that  Hippias had  been  forewarned  by  some  of  their  accomplices.
 They  therefore  abstained  from  attacking  him,  but,  wishing to  do  something  before  they  were  seized,  and  not  to  risk their  lives  in  vain,  they  slew  Hipparchus,  with  whom  they fell  in  near  the  temple  called  Leocorium  as  he  was marshalling  the  Panathenaic  procession.  There  are  many other  matters,  not  obscured  by  time,  but  contemporary, about  which  the  other  Hellenes  are  equally  mistaken.  For example,  they  imagine  that  the  kings  of  Lacedaemon  in their  council  have  not  one  but  two  votes  each  ^,  and  that in  the  army  of  the  Lacedaemonians  there  is  a  division called  the  Pitanate  division  ^ ;  whereas  they  never  had anything  of  the  sort.  So  little  trouble  do  men  take  in  the search  after  truth  ;  so  readily  do  they  accept  whatever comes  first  to  hand.
 
 Yet  any  one  who  upon  the  grounds  which  I  have  given  21
@@ -2537,7 +2649,8 @@ At  such  a  distance  of  time  he  must  make  up  his  mind  to  be satisfied
 
 l6  TRUTHFULNESS    OF  HIS    OWN   NARRATIVE  [l
 
-admiration  of  some  other  which  has  preceded^  still  the Peloponnesian,  if  estimated  by  the  actual  facts,  will certainly  prove  to  have  been  the  greatest  ever  known.
+admiration  of  some  other  which  has  preceded^  still  the
+Peloponnesian,  if  estimated  by  the  actual  facts,  will certainly  prove  to  have  been  the  greatest  ever  known.
 
 22  As  to  the  speeches  which  were  made  either  before  or
 The  speeches   could    during  the  War,  it  was  hard  for  me,  and
@@ -2571,17 +2684,22 @@ cities   captured   and   depopulated— some    by   Barbarians,
 
 22-24]  CAUSES    OF   THE    WAR  1 7
 
-others  by  Hellenes  themselves  fighting  against  one  another; and  several  of  them  after  their  capture  were  repeopled  by strangers.  Never  were  exile  and  slaughter  more  frequent, whether  in  the  war  or  brought  about  by  civil  strife.  And traditions  which  had  often  been  current  before,  but  rarely verified  by  fact,  were  now  no  longer  doubted.  For  there were  earthquakes  unparalleled  in  their  extent  and  fury, and  eclipses  of  the  sun  more  numerous  than  are  recorded to  have  happened  in  any  former  ag-e ;  there  were  also  in some  places  great  droughts  causing  famines,  and  lastly the  plague  which  did  immense  harm  and  destroyed numbers  of  the  people.  All  these  calamities  fell  upon Hellas  simultaneously  with  the  war,  which  began  when the  Athenians  and  Peloponnesians  violated  the  thirty years'  truce  concluded  by  them  after  the  recapture  of Euboea*'^.  Why  they  broke  it  and  what  were  the  grounds of  quarrel  I  will  first  set  forth,  that  in  time  to  come  no man  may  be  at  a  loss  to  know  what  was  the  origin  of  this great  war.  The  real  though  unavowed  cause  I  believe to  have  been  the  growth  of  the  Athenian  power,  which terrified  the  Lacedaemonians  and  forced  them  into  war;  but the  reasons  publicly  alleged  on  either  side  were  as  follows.
+others  by  Hellenes  themselves  fighting  against  one  another; and  several  of  them  after  their  capture  were  repeopled  by strangers.  Never  were  exile  and  slaughter  more  frequent, whether  in  the  war  or  brought  about  by  civil  strife.  And traditions  which  had  often  been  current  before,  but  rarely verified  by  fact,  were  now  no  longer  doubted.  For  there were  earthquakes  unparalleled  in  their  extent  and  fury, and  eclipses  of  the  sun  more  numerous  than  are  recorded to  have  happened  in  any  former  ag-e ;  there  were  also  in some  places  great  droughts  causing  famines,  and  lastly the  plague  which  did  immense  harm  and  destroyed numbers  of  the  people.  All  these  calamities  fell  upon
+Hellas  simultaneously  with  the  war,  which  began  when the  Athenians  and  Peloponnesians  violated  the  thirty years'  truce  concluded  by  them  after  the  recapture  of
+Euboea*'^.  Why  they  broke  it  and  what  were  the  grounds of  quarrel  I  will  first  set  forth,  that  in  time  to  come  no man  may  be  at  a  loss  to  know  what  was  the  origin  of  this great  war.  The  real  though  unavowed  cause  I  believe to  have  been  the  growth  of  the  Athenian  power,  which terrified  the  Lacedaemonians  and  forced  them  into  war;  but the  reasons  publicly  alleged  on  either  side  were  as  follows.
 
 The  city  of  Epidamnus  is  situated  on  the  right  hand  as  24
 you    sail    up    the    Ionian    Gulf.     The        ^,       .         /•  ca-
 
 '^  .    '^  I- lie    story    of   Lpi'
 
-neighbouring  inhabitants  are  the  Tau-  damnns.  Civil  strife lantians,  a  barbarian  tribe  of  the  Illyrian  and  war  with  the  barrace.  The  place  was  colonised  by  the  ^'^^'^"^• Corcyraeans,  but  under  the  leadership  of  a  Corinthian, Phalius,  son  of  Eratocleides,  who  was  of  the  lineage  of Heracles ;  he  was  invited,  according  to  ancient  custom, from  the  mother  city,  and  Corinthians  and  other  Dorians joined  in  the  colony.  In  process  of  time  Epidamnus became  great  and  populous,  but  there  followed  a  long period  of  civil  commotion,  and  the  city  is  said  to  have
+neighbouring  inhabitants  are  the  Tau-  damnns.  Civil  strife lantians,  a  barbarian  tribe  of  the  Illyrian  and  war  with  the  barrace.  The  place  was  colonised  by  the  ^'^^'^"^•
+Corcyraeans,  but  under  the  leadership  of  a  Corinthian,
+Phalius,  son  of  Eratocleides,  who  was  of  the  lineage  of Heracles ;  he  was  invited,  according  to  ancient  custom, from  the  mother  city,  and  Corinthians  and  other  Dorians joined  in  the  colony.  In  process  of  time  Epidamnus became  great  and  populous,  but  there  followed  a  long period  of  civil  commotion,  and  the  city  is  said  to  have
 been    brought    low   in    a   war    against   the   neighbouring
 
-"  Cp.  i.  ITS,  T46» VOL.  I.  c
+"  Cp.  i.  ITS,  T46»
+VOL.  I.  c
 
 .l8  THE   EPIDAMNIANS   AT   CORINTH  [l
 
@@ -2641,7 +2759,9 @@ dannms.    Megara  and     Sent   thither  ;    all  who  Wished   might  gO
 other  friendly  cities  fur-  and  enjoy  equal  rights  of  citizenship; nish  ships.  but  any  one  who  was  unwilling  to  sail
 
 at  once  might  remain  at  Corinth,  and,  if  he  made  a  deposit of  fifty  Corinthian  drachmae,  might  still  have  a  share  in the  colony  •'^.  Many  sailed,  and  many  deposited  the  money.
-The  Corinthians  also  sent  and  requested  the  Megarians  to assist  them  with  a  convoy  in  case  the  Corcyraeans  should intercept  the  colonists  on  their  voyage.  The  Megarians accordingly  provided  eight  ships,  and  the  Cephallenians of  Pale  four  ;  the  Epidaurians,  of  whom  they  made  a  similar request,  five  ;  the  Hermionians  one  ;  the  Troezenians  two  ; the  Leucadians  ten ;  and  the  Ambraciots  eight.  Of  the Thebans  and  Phliasians  they  begged  money,  and  of  the Eleans  money,  and  ships  without  crews.  On  their  own account  they  equipped  thirty  ships  and  three  thousand hoplites.
+The  Corinthians  also  sent  and  requested  the  Megarians  to assist  them  with  a  convoy  in  case  the  Corcyraeans  should intercept  the  colonists  on  their  voyage.  The  Megarians accordingly  provided  eight  ships,  and  the  Cephallenians of  Pale  four  ;  the  Epidaurians,  of  whom  they  made  a  similar request,  five  ;  the  Hermionians  one  ;  the  Troezenians  two  ; the  Leucadians  ten ;  and  the  Ambraciots  eight.  Of  the
+Thebans  and  Phliasians  they  begged  money,  and  of  the
+Eleans  money,  and  ships  without  crews.  On  their  own account  they  equipped  thirty  ships  and  three  thousand hoplites.
 
 28  When  the  Corcyraeans  heard  of  their  preparations  they
 TheCorcyraeanspro-    ^^^^  ^^  Corinth,  taking  with  them  Lace-
@@ -2700,13 +2820,15 @@ ihe   sea,  plunder  ihe    the  exception  of  the  Connthians,  whom
 
 les  oj    o}in  I.  they   kept   in    chains.      The    defeated
 
-Corinthians  and  their  allies  then  returned  home,  and  the Corcyraeans  (who  were  now  masters  of  the  Ionian  sea), sailing  to  Leucas,  a  Corinthian  colony,  devastated  the country.  The}^  also  burnt  Cyllene,  where  the  Eleans  had their  docks,  because  they  had  supplied  the  Corinthians with  money  and  ships.  And,  during  the  greater  part  of the  summer  after  the  battle,  they  retained  the  command  of the  sea  and  sailed  about  plundering  the  allies  of  the Corinthians.  But,  before  the  season  was  over,  the  Corin-
+Corinthians  and  their  allies  then  returned  home,  and  the Corcyraeans  (who  were  now  masters  of  the  Ionian  sea), sailing  to  Leucas,  a  Corinthian  colony,  devastated  the country.  The}^  also  burnt  Cyllene,  where  the  Eleans  had their  docks,  because  they  had  supplied  the  Corinthians with  money  and  ships.  And,  during  the  greater  part  of the  summer  after  the  battle,  they  retained  the  command  of the  sea  and  sailed  about  plundering  the  allies  of  the
+Corinthians.  But,  before  the  season  was  over,  the  Corin-
 thians, perceiving   that   their   allies  were   suffering,  sent
 
 Ai  length  ihe  Covin-  o^^  a  fleet  and  took  up  a  position  at ihians  form  a  camp  io  Actium  and  near  the  promontory  of
 protect  them.  Cheimerium  in  Thesprotia,   that  they
 
-might  protect  Leucas  and  other  friendly  places.  The Corcyraeans  with  their  fleet  and  army  stationed  themselves on  the  opposite  coast  at  Leucimne.  Neither  party attacked  the  other,  but  during  the  remainder  of  the  summer they  maintained  their  respective  stations,  and  at  the  approach of  winter  returned  home.
+might  protect  Leucas  and  other  friendly  places.  The
+Corcyraeans  with  their  fleet  and  army  stationed  themselves on  the  opposite  coast  at  Leucimne.  Neither  party attacked  the  other,  but  during  the  remainder  of  the  summer they  maintained  their  respective  stations,  and  at  the  approach of  winter  returned  home.
 
 31  For  the  whole  year  after  the  battle  and  for  a  year  after B.C.  435,  that,  the  Corinthians,  exasperated  by  the  war  with  Corcyra,
 o1^86  2  Q  were  busy  in  building  ships.     They  took  the  utmost  pains
@@ -2855,7 +2977,8 @@ them  because  they  have    they  are  our  colony  they  have  always
 wronged  and  insulted    stood  aloof  from  US,  and  now  they  are
 
 fighting  against  us  on  the  plea  that they  were  not  sent  out  to  be  ill  used.  To  which  we  rejoin that  we  did  not  send  them  out  to  be  insulted  by  them,  but that  we  might  be  recognised  as  their  leaders  and  receive proper  respect.  Our  other  colonies  at  any  rate  honour us;  no  city  is  more  beloved  by  her  colonies  than  Corinth.
-That  we  are  popular  with  the  majority  proves  that  the Corcyraeans  have  no  reason  to  dislike  us ;  ^  and,  if  it seems  extraordinary  that  we  should  go  to  war  with  them, our  defence  is  that  the  injury  which  they  are  doing  us  is unexampled  ^.  Even  if  we  had  been  misled  by  passion, it  would  have  been  honourable  in  them  to  make  allowance for  us,  and  dishonourable  in  us  to  use  violence  when they  showed  moderation.  But  they  have  wronged  us  over and  over  again  in  their  insolence  and  pride  of  wealth ; and  now  there  is  our  colony  of  Epidamnus  which  they would  not  acknowledge  in  her  distress,  but,  when  we  came to  her  rescue,  they  seized  and  are  now  holding  by  force. 39  ^  They  pretend  that  they  first  offered  to  have  the  matter decided  by  arbitration.  The  appeal  to  justice  might  have some  meaning  in  the  mouth  of  one  ^who  before  he  had
+That  we  are  popular  with  the  majority  proves  that  the
+Corcyraeans  have  no  reason  to  dislike  us ;  ^  and,  if  it seems  extraordinary  that  we  should  go  to  war  with  them, our  defence  is  that  the  injury  which  they  are  doing  us  is unexampled  ^.  Even  if  we  had  been  misled  by  passion, it  would  have  been  honourable  in  them  to  make  allowance for  us,  and  dishonourable  in  us  to  use  violence  when they  showed  moderation.  But  they  have  wronged  us  over and  over  again  in  their  insolence  and  pride  of  wealth ; and  now  there  is  our  colony  of  Epidamnus  which  they would  not  acknowledge  in  her  distress,  but,  when  we  came to  her  rescue,  they  seized  and  are  now  holding  by  force. 39  ^  They  pretend  that  they  first  offered  to  have  the  matter decided  by  arbitration.  The  appeal  to  justice  might  have some  meaning  in  the  mouth  of  one  ^who  before  he  had
 
 "^  Or,  'and  there  is  nothing  extraordinary  in  our  going  to  war  with them,  for  they  are  doing  us  an  unexampled  injury.'
 
@@ -2942,7 +3065,8 @@ Ikc  A  (net nans  after  ^  ^
 some  hesitation  enter  Were  more  influenced  by  the  words  of into  a  defensive  alliance  the  Corinthians,  but  in  the  second  they with  Corcyra.  changed  their  minds  and  incHned  to-
 
 wards the  Corcyraeans.  They  would  not  go  so  far  as  to make  an  alliance  both  offensive  and  defensive  with  them ;
-B.C.  433.  for  then,  if  the  Corcyraeans  had  required  them  to  join in  an  expedition  against  Corinth,  the  treaty  with  the Peloponnesians  would  have  been  broken.  But  they  concluded a  defensive  league,  by  which  the  two  states  promised to  aid  each  other  if  an  attack  were  made  on  the  territory or  on  the  allies  of  either.  For  they  knew  that  in  any case  the  war  with  Peloponnesus  was  inevitable,  and  they had  no  mind  to  let  Corcyra  and  her  navy  fall  into  the
+B.C.  433.  for  then,  if  the  Corcyraeans  had  required  them  to  join in  an  expedition  against  Corinth,  the  treaty  with  the
+Peloponnesians  would  have  been  broken.  But  they  concluded a  defensive  league,  by  which  the  two  states  promised to  aid  each  other  if  an  attack  were  made  on  the  territory or  on  the  allies  of  either.  For  they  knew  that  in  any case  the  war  with  Peloponnesus  was  inevitable,  and  they had  no  mind  to  let  Corcyra  and  her  navy  fall  into  the
 ,,   .       ^   ,     ,  ,      hands  of  the  Corinthians.     Their  plan
 
 Motives  of  the  A  the-  ,        .,      ,  1
@@ -3032,7 +3156,8 @@ The  Corinthians,  having  put  to  flight  their  enemies,  50 never  stopped  
 There  were  so  many  ships  on  one  side  and  on  the  other, and  they  covered  so  great  an  extent  of  water,  that,  when the  engagement  had  once  begun,  it  was  hard  among conquerors  and  conquered  to  distinguish  friend  from  foe.
 For  never  before  had  two  Hellenic  navies  so  numerous met  in  battle.
 
-When  the  Corinthians  had  chased  the  Corcyraeans  to the  shore,  they  turned  their  attention  to  their  own  wrecks and  the  bodies  of  their  dead.  Most  of  these  were  recovered by  them  and  conveyed  to  Sybota,  a  desert  harbour of  Thesprotia,  whither  their  barbarian  allies  had  come  to support  them.  They  then  formed  afresh  and  once  more made  a  movement  towards  the  Corcyraeans,  who,  taking such  vessels  as  had  not  been  disabled,  and  any  others which  they  had  in  their  docks,  together  with  the  Athenian ships,  put  out  to  meet  them,  dreading  a  descent  upon Corcyra.  It  was  now  late  in  the  day  and  the  Paean  had been  already  sounded  for  the  onset,  when  the  Corinthians
+When  the  Corinthians  had  chased  the  Corcyraeans  to the  shore,  they  turned  their  attention  to  their  own  wrecks and  the  bodies  of  their  dead.  Most  of  these  were  recovered by  them  and  conveyed  to  Sybota,  a  desert  harbour of  Thesprotia,  whither  their  barbarian  allies  had  come  to support  them.  They  then  formed  afresh  and  once  more made  a  movement  towards  the  Corcyraeans,  who,  taking such  vessels  as  had  not  been  disabled,  and  any  others which  they  had  in  their  docks,  together  with  the  Athenian ships,  put  out  to  meet  them,  dreading  a  descent  upon
+Corcyra.  It  was  now  late  in  the  day  and  the  Paean  had been  already  sounded  for  the  onset,  when  the  Corinthians
 suddenly  began  to  row  astern.     They  had  descried  sailing
 
 D  2
@@ -3058,7 +3183,8 @@ The  Corinthians  want    Corcyraean   ships  which  were   fit   for
 
 to  return  home.  service,  Wanting   to  ascertain  whether
 
-the  Corinthians  would  fight,  sailed  to  the  harbour  at Sybota  where  their  lleet  lay.  The  Corinthians,  putting out  into  deep  water,  drew  up  their  ships  in  line  and  so remained,  but  they  did  not  intend  to  begin  the  battle.
+the  Corinthians  would  fight,  sailed  to  the  harbour  at
+Sybota  where  their  lleet  lay.  The  Corinthians,  putting out  into  deep  water,  drew  up  their  ships  in  line  and  so remained,  but  they  did  not  intend  to  begin  the  battle.
 For  they  saw  that  fresh  ships,  which  had  received  no damage  in  the  action,  had  arrived  from  Athens,  and  their own  position  was  one  of  great  difficulty.  They  had  to guard  the  prisoners  in  their  vessels,  and  there  were  no
 means  of  refitting  in   such  a   desert   place.     They   were
 
@@ -3119,7 +3245,8 @@ fight  off  Corcyra.     The  hostility  of  the    ^"^^''^^^^^'^     ^^^^^    ^
 _r    .      ,  .  1  t       1     r  t  1     Athenians  tries  to  sttr
 
 Corinthians  was  no  longer  doubtful,  and  ^^p  ^^^  between  Pelo-Perdiccas,  king  of  Macedon,  the  son  of  ponnestis  and  Athens.
-Alexander,  hitherto  the  friend  and  ally  of  Athens,  had  now become  an  enemy.  He  had  quarrelled  with  the  Athenians because  they  had  made  an  alliance  with  his  brother  Philip and  with  Derdas,  who  were  leagued  against  him.  Alarmed by  their  attitude,  he  sent  envoys  to  Sparta  and  did  all  he could  to  stir  up  a  war  between  Athens  and  the  Peloponnese.  He  also  sought  the  alliance  of  Corinth,  for  he  had an  eye  to  the  revolt  of  Potidaea ;  and  he  proposed  to  the Chalcidians  and  to  the  Bottiaeans  that  they  should  join  in the  revolt,  thinking,  that  if  he  had  the  assistance  of  the neighbouring  peoples,  the  difficulties  of  the  war  would  be diminished.  The  Athenians  became  aware  of  his  designs and  resolved  to  forestall  the  revolt  of  the  cities.  They were  already  intending  to  send  against  Perdiccas  thirty ships  and  a  thousand  hoplites  under  the  command  of Archestratus  the  son  of  Lycomedes,  and  *ten  others, and  they  told  their  admirals  to  take  hostages  from  the Potidaeans  and  to  demolish  their  wall.  They  were  also  to keep  a  watch  over  the  towns  in  the  neighbourhood  and prevent  any  attempt  at  rebellion.
+Alexander,  hitherto  the  friend  and  ally  of  Athens,  had  now become  an  enemy.  He  had  quarrelled  with  the  Athenians because  they  had  made  an  alliance  with  his  brother  Philip and  with  Derdas,  who  were  leagued  against  him.  Alarmed by  their  attitude,  he  sent  envoys  to  Sparta  and  did  all  he could  to  stir  up  a  war  between  Athens  and  the  Peloponnese.  He  also  sought  the  alliance  of  Corinth,  for  he  had an  eye  to  the  revolt  of  Potidaea ;  and  he  proposed  to  the Chalcidians  and  to  the  Bottiaeans  that  they  should  join  in the  revolt,  thinking,  that  if  he  had  the  assistance  of  the neighbouring  peoples,  the  difficulties  of  the  war  would  be diminished.  The  Athenians  became  aware  of  his  designs and  resolved  to  forestall  the  revolt  of  the  cities.  They were  already  intending  to  send  against  Perdiccas  thirty ships  and  a  thousand  hoplites  under  the  command  of
+Archestratus  the  son  of  Lycomedes,  and  *ten  others, and  they  told  their  admirals  to  take  hostages  from  the Potidaeans  and  to  demolish  their  wall.  They  were  also  to keep  a  watch  over  the  towns  in  the  neighbourhood  and prevent  any  attempt  at  rebellion.
 
 Meanwhile  the  Potidaeans  sent  envoys  to  the  Athenians  58 in  the  hope  of  persuading  them  to  take  7^/,^  Potidaeans  send no  strong  measures ;  but  at  the  same  envoys  to  Athens  and time  other  envoys  of  theirs  accompanied  ^P^^^'^- a  Corinthian  embassy  to  Lacedaemon  and  exerted  themselves to  procure  assistance  in  case  of  need.  A  long negotiation  was  carried  on  at  Athens  which  came  to  no satisfactory  result ;  the  ships  destined  for  Macedonia  were
 
@@ -3129,7 +3256,8 @@ Meanwhile  the  Potidaeans  sent  envoys  to  the  Athenians  58 in  the  hope  
 
 40  REVOLT   OF  POTIDAEA  [l
 
-also  sent  against  Potidaea.  But  at  Lacedaemon  they  were They  receive  promises  promised  by  the  magistrates  that  if of  asstsiancc  from  the  Athenians  attacked  Potidaea  they Sparta,  and  revolt.  ^o^\^  invade  Attica.  So  they  seized B.C^432.  the  opportunity  and  revolted  :  the  Chalcidians  and  Bottiaeans  swore  alliance  with  them  and  joined  in  the  revolt.
+also  sent  against  Potidaea.  But  at  Lacedaemon  they  were They  receive  promises  promised  by  the  magistrates  that  if of  asstsiancc  from  the  Athenians  attacked  Potidaea  they
+Sparta,  and  revolt.  ^o^\^  invade  Attica.  So  they  seized B.C^432.  the  opportunity  and  revolted  :  the  Chalcidians  and  Bottiaeans  swore  alliance  with  them  and  joined  in  the  revolt.
 Perdiccas  persuaded  the  Chalcidians  to  abandon  and  pull down  their  towns  on  the  sea-coast,  and  settling  at  Olynthus inland,  there  to  form  one  strong  city.  On  their  removal he  gave  them  part  of  his  own  territory  of  Mygdonia  about the  lake  Bolbe  to  cultivate  while  the  contest  lasted.  So, dismantling  their  cities,  they  settled  up  the  country  and made  preparation  for  war.
 
 59  The  Athenians,  when  the  thirty  ships  arrived  in  Chal-
@@ -3152,7 +3280,9 @@ Potidaea    imder     the    town ;  they  felt  that  the  danger  came
 
 command  of  Aristeus.       y^^^^   ^^   ^j^^^^  ^^^  despatched  thither
 
-volunteers  of  their  own  and  other  troops  whom  they attracted  by  pay  from  various  parts  of  the  Peloponnese, numbering  in  all  sixteen  hundred  hoplites  and  four  hundred light-armed.  Their  commander  was  Aristeus  the  son  of Adeimantus,  who  had  always  been  a  great  friend  of  the Potidaeans;  it  was  mainly  out  of  regard  for  him  that  most of  the  Corinthian  soldiers  volunteered  on  the  expedition.
+volunteers  of  their  own  and  other  troops  whom  they attracted  by  pay  from  various  parts  of  the  Peloponnese, numbering  in  all  sixteen  hundred  hoplites  and  four  hundred light-armed.  Their  commander  was  Aristeus  the  son  of
+Adeimantus,  who  had  always  been  a  great  friend  of  the
+Potidaeans;  it  was  mainly  out  of  regard  for  him  that  most of  the  Corinthian  soldiers  volunteered  on  the  expedition.
 They  arrived  in  Chalcidice  forty  days  after  the  revolt  of Potidaea.
 
 59-62]  ARRIVAL    OF   THE   ATHENIANS  41
@@ -3166,10 +3296,13 @@ inforcements,  sent  against  the  revolted    «;''^'^'^  ]''  Macedonia;
 
 towns  forty  ships   and   two  thousand  of    temporary    peace    with
 
-their  own  hoplites  under  the  command  Pcrdiccas  and  move  on of  Callias  the  son  of  Calliades,  and  four  ^^  Potidaea. others.  The  expedition,  sailing  first  of  all  to  Macedonia, found  that  the  former  thousand  had  just  taken  Therme  and were  blockading  Pydna;  they  joined  in  the  siege  themselves ;  but  before  long  the  Athenian  army  were  constrained to  come  to  an  understanding  and  make  an  alliance  with Perdiccas.  For  Potidaea,  now  that  Aristeus  had  arrived, urgently  demanded  their  presence  ;  so  they  prepared  to quit  Macedonia.  They  first  marched  out  of  their  way  to Beroea,  which  they  attempted  to  take  without  success.
+their  own  hoplites  under  the  command  Pcrdiccas  and  move  on of  Callias  the  son  of  Calliades,  and  four  ^^  Potidaea. others.  The  expedition,  sailing  first  of  all  to  Macedonia, found  that  the  former  thousand  had  just  taken  Therme  and were  blockading  Pydna;  they  joined  in  the  siege  themselves ;  but  before  long  the  Athenian  army  were  constrained to  come  to  an  understanding  and  make  an  alliance  with
+Perdiccas.  For  Potidaea,  now  that  Aristeus  had  arrived, urgently  demanded  their  presence  ;  so  they  prepared  to quit  Macedonia.  They  first  marched  out  of  their  way  to Beroea,  which  they  attempted  to  take  without  success.
 Returning  to  their  route,  they  moved  on  by  land  towards Potidaea  with  three  thousand  hoplites  of  their  own  and a  large  force  of  allies ;  they  had  also  six  hundred  Macedonian horse,  who  fought  under  Philip  and  Pausanias ; meanwhile  their  ships,  in  number  seventy,  sailed  along  the coast.  Proceeding  by  slow  marches,  they  arrived  on  the third  day  at  Gigonus  and  there  encamped.
 
-The  Potidaeans  and  the  Peloponnesian  force  under  62 Aristeus  had  now  taken  up  a  position  Ettgagement  at  the at  the  isthmus  on  the  side  towards  isthmus  of  PallenL Olynthus  ^,  where  they  awaited  the  coming  of  the  Athenians ; they  held  their  market  outside  the  walls  of  Potidaea.  The allies  had  chosen  Aristeus  general  of  all  the  infantry,  and of  the  cavalry  Perdiccas,  for  he  had  no  sooner  joined  than he  again  deserted  the  Athenians  and  was  now  fighting  on the  side  of  the  Potidaeans,  having  appointed  lolaus  ^to  be his  lieutenant  at  home^.  The  plan  of  Aristeus  was  as follows : — His  own  army  was  to  remain  on  the  isthmus
+The  Potidaeans  and  the  Peloponnesian  force  under  62
+Aristeus  had  now  taken  up  a  position  Ettgagement  at  the at  the  isthmus  on  the  side  towards  isthmus  of  PallenL
+Olynthus  ^,  where  they  awaited  the  coming  of  the  Athenians ; they  held  their  market  outside  the  walls  of  Potidaea.  The allies  had  chosen  Aristeus  general  of  all  the  infantry,  and of  the  cavalry  Perdiccas,  for  he  had  no  sooner  joined  than he  again  deserted  the  Athenians  and  was  now  fighting  on the  side  of  the  Potidaeans,  having  appointed  lolaus  ^to  be his  lieutenant  at  home^.  The  plan  of  Aristeus  was  as follows : — His  own  army  was  to  remain  on  the  isthmus
 
 ^  Reading  ■npo's  'O\vv6ov.
 
@@ -3178,7 +3311,8 @@ TlfpS'iKfcov  SiaKoaiav  'inirov.
 
 42  ATHENIAN    VICTORY  [i
 
-and  watch  for  the  approach  of  the  Athenians,  while  the Chalcidians,  their  alhes  from  beyond  the  isthmus,  and  the two  hundred  horse  furnished  by  Perdiccas  were  stationed at  Olynthus ;  and  as  soon  as  the  Athenians  attacked Aristeus  himself  and  his  army,  they  were  to  fall  upon  them in  the  rear;  thus  the  enemy  would  be  assailed  on  both sides.  But  Callias  the  Athenian  general  and  his  colleagues sent  the  Macedonian  horse  and  a  few  of  the  allied  troops towards  Olynthus  that  they  might  check  any  movement  in that  quarter,  while  they  themselves,  quitting  their  position, marched  against  Potidaea.  When  they  had  reached  the isthmus  and  saw  the  enemy  preparing  for  battle,  they  did the  same.  The  two  armies  soon  closed.  The  wing  led  by Aristeus,  which  was  composed  of  his  Corinthian  followers and  other  picked  troops,  routed  their  opponents  and  chased them  far  away ;  but  the  rest  of  the  army,  both  Potidaeans and  Peloponnesians,  were  defeated  by  the  Athenians  and fled  into  the  city. 63  Aristeus,  when  he  returned  from  the  pursuit  and  per-The  army  of  Aristeus  ceived  that  the  Other  wing  of  his  army
+and  watch  for  the  approach  of  the  Athenians,  while  the Chalcidians,  their  alhes  from  beyond  the  isthmus,  and  the two  hundred  horse  furnished  by  Perdiccas  were  stationed at  Olynthus ;  and  as  soon  as  the  Athenians  attacked
+Aristeus  himself  and  his  army,  they  were  to  fall  upon  them in  the  rear;  thus  the  enemy  would  be  assailed  on  both sides.  But  Callias  the  Athenian  general  and  his  colleagues sent  the  Macedonian  horse  and  a  few  of  the  allied  troops towards  Olynthus  that  they  might  check  any  movement  in that  quarter,  while  they  themselves,  quitting  their  position, marched  against  Potidaea.  When  they  had  reached  the isthmus  and  saw  the  enemy  preparing  for  battle,  they  did the  same.  The  two  armies  soon  closed.  The  wing  led  by Aristeus,  which  was  composed  of  his  Corinthian  followers and  other  picked  troops,  routed  their  opponents  and  chased them  far  away ;  but  the  rest  of  the  army,  both  Potidaeans and  Peloponnesians,  were  defeated  by  the  Athenians  and fled  into  the  city. 63  Aristeus,  when  he  returned  from  the  pursuit  and  per-The  army  of  Aristeus  ceived  that  the  Other  wing  of  his  army
 /.-  partially  defeated;   ^^3    defeated,    hesitated   whether    he
 
 he  succeeds  tn  making  1       r       /-m
@@ -3195,7 +3329,9 @@ of  battle  to  oppose  them.     But  victory  quickly  declared  for
 
 63-65]  BLOCKADE    OF  POTIDAEA  43
 
-the  Athenians ;  and  when  the  signals  were  torn  down  the Olynthian  auxiharies  retired  within  the  walls,  and  the Macedonians  rejoined  the  Athenians  :  thus  on  neither  side did  the  cavalry  take  any  part  in  the  action.  The  Athenians raised  a  trophy  and  granted  the  Potidaeans  a  truce  for  the burial  of  their  dead.  Of  the  Potidaeans  and  their  allies, there  fell  somewhat  less  than  three  hundred ;  of  the Athenians,  a  hundred  and  fifty,  and  their  general  Callias.
+the  Athenians ;  and  when  the  signals  were  torn  down  the Olynthian  auxiharies  retired  within  the  walls,  and  the
+Macedonians  rejoined  the  Athenians  :  thus  on  neither  side did  the  cavalry  take  any  part  in  the  action.  The  Athenians raised  a  trophy  and  granted  the  Potidaeans  a  truce  for  the burial  of  their  dead.  Of  the  Potidaeans  and  their  allies, there  fell  somewhat  less  than  three  hundred ;  of  the
+Athenians,  a  hundred  and  fifty,  and  their  general  Callias.
 
 The  Athenians  instantly  blockaded  the  town  on  the  side  64
 towards   the   isthmus,   raising   a  wall.        The  Athenians  block-
@@ -3213,7 +3349,8 @@ over  to  Pallene,  there  to  build  another    P^ormio,  on  the  side
 11      ,1         r  1  .1     ,  ,1     •     r  -r  T      towards  Pallene.
 
 wall;  they  feared  that  their  forces  if  divided would  be  attacked  by  the  Potidaeans  and  their  allies.
-Afterwards,  when  the  Athenians  at  home  heard  that  on  the side  towards  Pallene  Potidaea  was  not  invested,  they  sent out  sixteen  hundred  hoplites  of  their  own  under  the  command of  Phormio  the  son  of  Asopius.  On  his  arrival  in Pallene  he  made  Aphytis  his  head-quarters,  and  brought his  army  by  slow  marches  up  to  Potidaea,  wasting  the country  as  he  went  along.  No  one  came  out  to  meet  him, and  so  he  built  a  wall  towards  Pallene.  Potidaea  was  now closely  invested  on  both  sides,  while  the  Athenian  ships, lying  off  the  city,  cut  off  all  communication  from  the  sea.
+Afterwards,  when  the  Athenians  at  home  heard  that  on  the side  towards  Pallene  Potidaea  was  not  invested,  they  sent out  sixteen  hundred  hoplites  of  their  own  under  the  command of  Phormio  the  son  of  Asopius.  On  his  arrival  in
+Pallene  he  made  Aphytis  his  head-quarters,  and  brought his  army  by  slow  marches  up  to  Potidaea,  wasting  the country  as  he  went  along.  No  one  came  out  to  meet  him, and  so  he  built  a  wall  towards  Pallene.  Potidaea  was  now closely  invested  on  both  sides,  while  the  Athenian  ships, lying  off  the  city,  cut  off  all  communication  from  the  sea.
 
 Aristeus  despaired  of  saving  the  place  unless  aid  came  65
 from  Peloponnesus  or  he  was  relieved         .  . ,       ,  „
@@ -3226,7 +3363,9 @@ in  some  unforeseen  manner.  Being  udaea  and  carries  on anxious  to  husba
 
 the  Athenian  guard-ships.  He  did  not  leave  the  country, but  assisted  the  Chalcidians  in  carrying  on  the  war.  He succeeded  in  cutting  off  a  large  force  of  Sermylians  by  an ambuscade  which  he  laid  near  their  city ;  he  also  exerted himself  to  obtain  aid  from  Peloponnesus.  Phormio  with his  sixteen  hundred  hoplites,  now  that  Potidaea  was invested,  ravaged  Chalcidice  and  Bottice,  and  captured several  places.
 
-66  Such  were  the  causes  of  ill-feeling  which  at  this  time existed  between  the  Athenians  and  Peloponnesians :  the Corinthians  complaining  that  the  Athenians  were  blockading their  colony  of  Potidaea,  and  a  Corinthian  and Peloponnesian  garrison  in  it ;  the  Athenians  rejoining  that a  member  of  the  Peloponnesian  confederacy  had  excited to  revolt  a  state  which  was  an  ally  and  tributary  of  theirs, and  that  they  had  now  openly  joined  the  Potidaeans,  and were  fighting  on  their  side.  The  Peloponnesian  war, however,  had  not  yet  broken  out ;  the  peace  still  continued ;  for  thus  far  the  Corinthians  had  acted  alone.
+66  Such  were  the  causes  of  ill-feeling  which  at  this  time existed  between  the  Athenians  and  Peloponnesians :  the
+Corinthians  complaining  that  the  Athenians  were  blockading their  colony  of  Potidaea,  and  a  Corinthian  and
+Peloponnesian  garrison  in  it ;  the  Athenians  rejoining  that a  member  of  the  Peloponnesian  confederacy  had  excited to  revolt  a  state  which  was  an  ally  and  tributary  of  theirs, and  that  they  had  now  openly  joined  the  Potidaeans,  and were  fighting  on  their  side.  The  Peloponnesian  war, however,  had  not  yet  broken  out ;  the  peace  still  continued ;  for  thus  far  the  Corinthians  had  acted  alone.
 
 67  But  now,  seeing  Potidaea  besieged,  they  bestirred  them-
 Excttement    of    the    selves  in   earnest.     Corinthian   troops
@@ -3238,7 +3377,8 @@ Cormfhtans.  Assembly     ^^^^    ^^^^  ^j^l^j^^    ^j^^    ^^jj        ^^^
 of  the  Aeginetans  and  the^  Were  afraid  of  losing  the  town ;
 Mcganans.  SO  without  delay  they  invited  the  allies
 
-to  meet  at  Sparta.  There  they  inveighed  against  the Athenians,  whom  they  affirmed  to  have  broken  the  treaty and  to  be  wronging  the  Peloponnese.  The  Aeginetans did  not  venture  to  send  envoys  openly,  but  secretly  they acted  with  the  Corinthians,  and  were  among  the  chief instigators  of  the  war,  declaring  that  they  had  been  robbed of  the  independence  which  the  treaty  guaranteed  them.
+to  meet  at  Sparta.  There  they  inveighed  against  the
+Athenians,  whom  they  affirmed  to  have  broken  the  treaty and  to  be  wronging  the  Peloponnese.  The  Aeginetans did  not  venture  to  send  envoys  openly,  but  secretly  they acted  with  the  Corinthians,  and  were  among  the  chief instigators  of  the  war,  declaring  that  they  had  been  robbed of  the  independence  which  the  treaty  guaranteed  them.
 The  Lacedaemonians  themselves  then  '^proceeded  to
 summon    any   of  the    allies  who    had    similar   charges  ^^
 
@@ -3254,7 +3394,8 @@ had  similar  charges,'  etc.
 to  bring  against  the  Athenians,  and  calling  their  own ordinary  assembly  told  them  to  speak.  Several  of  them came  forward  and  stated  their  wrongs.  The  Megarians alleged;  among  other  grounds  of  complaint,  that  they  were excluded  from  all  harbours  within  the  Athenian  dominion and  from  the  Athenian  market,  contrary  to  the  treaty.
 The  Corinthians  waited  until  the  other  allies  had  stirred up  the  Lacedaemonians  ;  at  length  they  came  forward, and,  last  of  all,  spoke  as  follows  : —
 
-'The  spirit  of  trust,  Lacedaemonians,  which  animates 68 your  own  political  and  social  life.  The Corinthtans com^ ^  makes  you  distrust  others  who,  like  plant  of  the  delays  of ourselves,  have  something  unpleasant  ^^^  Lacedaemonians, to  say^,  and  this  temper  of  mind,  though  favourable  to moderation,  too  often  leaves  you  in  ignorance  of  what is  going  on  outside  your  own  country.  Time  after  time we  have  warned  you  of  the  mischief  which  the  Athenians would  do  to  us,  but  instead  of  taking  our  words  to  heart, you  chose  to  suspect  that  we  only  spoke  from  interested motives.  And  this  is  the  reason  why  you  have  brought the  allies  to  Sparta  too  late,  not  before  but  after  the  injury has  been  inflicted,  and  when  they  are  smarting  under  the sense  of  it.  Which  of  them  all  has  a  better  right  to  speak than  ourselves,  who  have  the  heaviest  accusations  to  make, outraged  as  we  are  by  the  Athenians,  and  neglected  by you  ?  If  the  crimes  which  they  are  committing  against Hellas  were  being  done  in  a  corner,  then  you  might  be ignorant,  and  we  should  have  to  inform  you  of  them :  but now,  what  need  of  many  words  ?  Some  of  us,  as  you  see, have  been  already  enslaved ;  they  are  at  this  moment intriguing  against  others,  notably  against  allies  of  ours ; and  long  ago  they  had  made  all  their  preparations  in  the prospect  of  war.  Else  why  did  they  seduce  from  her
+'The  spirit  of  trust,  Lacedaemonians,  which  animates 68 your  own  political  and  social  life.  The Corinthtans com^ ^  makes  you  distrust  others  who,  like  plant  of  the  delays  of ourselves,  have  something  unpleasant  ^^^  Lacedaemonians, to  say^,  and  this  temper  of  mind,  though  favourable  to moderation,  too  often  leaves  you  in  ignorance  of  what is  going  on  outside  your  own  country.  Time  after  time we  have  warned  you  of  the  mischief  which  the  Athenians would  do  to  us,  but  instead  of  taking  our  words  to  heart, you  chose  to  suspect  that  we  only  spoke  from  interested motives.  And  this  is  the  reason  why  you  have  brought the  allies  to  Sparta  too  late,  not  before  but  after  the  injury has  been  inflicted,  and  when  they  are  smarting  under  the sense  of  it.  Which  of  them  all  has  a  better  right  to  speak than  ourselves,  who  have  the  heaviest  accusations  to  make, outraged  as  we  are  by  the  Athenians,  and  neglected  by you  ?  If  the  crimes  which  they  are  committing  against
+Hellas  were  being  done  in  a  corner,  then  you  might  be ignorant,  and  we  should  have  to  inform  you  of  them :  but now,  what  need  of  many  words  ?  Some  of  us,  as  you  see, have  been  already  enslaved ;  they  are  at  this  moment intriguing  against  others,  notably  against  allies  of  ours ; and  long  ago  they  had  made  all  their  preparations  in  the prospect  of  war.  Else  why  did  they  seduce  from  her
 allegiance  Corcyra,  which  they  still  hold   in  defiance  of
 
 ^  Or,  '  makes  you  distrustful  of  us  when  we  bring  a    charge  against
@@ -3313,7 +3454,8 @@ over  the  old.     In  settled  times  the  traditions  of  gove-rn-
 
 71,  72]  SPEECH   OF    THE    CORINTHIANS  49
 
-ment  should  be  observed  :  but  when  circumstances  are changing  and  men  are  compelled  to  meet  them,  much originality  is  required.  The  Athenians  have  had  a  wider experience,  and  therefore  the  administration  of  their  state unlike  yours  has  been  greatly  reformed.  But  here  let your  procrastination  end ;  send  an  army  at  once  into Attica  and  assist  your  allies,  especially  the  Potidaeans, to  whom  your  word  is  pledged  ^.  Do  not  betray  friends and  kindred  into  the  hands  of  their  worst  enemies ;  or drive  us  in  despair  to  seek  the  alliance  of  others ;  in taking  such  a  course  we  should  be  doing  nothing  wrong either  before  the  Gods  who  are  the  witnesses  of  our  oaths, or  before  men  whose  eyes  are  upon  us.  For  the  true breakers  of  treaties^*  are  not  those  who,  when  forsaken, turn  to  others,  but  those  who  forsake  allies  whom  they have  sworn  to  defend.  We  will  remain  your  friends  if you  choose  to  bestir  yourselves ;  for  we  should  be  guilty of  an  impiety  if  we  deserted  you  without  cause ;  and  we shall  not  easily  find  allies  equally  congenial  to  us.  Take heed  then  :  you  have  inherited  from  your  fathers  the leadership  of  Peloponnesus;  see  that  her  greatness  suffers no  diminution  at  your  hands.'
+ment  should  be  observed  :  but  when  circumstances  are changing  and  men  are  compelled  to  meet  them,  much originality  is  required.  The  Athenians  have  had  a  wider experience,  and  therefore  the  administration  of  their  state unlike  yours  has  been  greatly  reformed.  But  here  let your  procrastination  end ;  send  an  army  at  once  into
+Attica  and  assist  your  allies,  especially  the  Potidaeans, to  whom  your  word  is  pledged  ^.  Do  not  betray  friends and  kindred  into  the  hands  of  their  worst  enemies ;  or drive  us  in  despair  to  seek  the  alliance  of  others ;  in taking  such  a  course  we  should  be  doing  nothing  wrong either  before  the  Gods  who  are  the  witnesses  of  our  oaths, or  before  men  whose  eyes  are  upon  us.  For  the  true breakers  of  treaties^*  are  not  those  who,  when  forsaken, turn  to  others,  but  those  who  forsake  allies  whom  they have  sworn  to  defend.  We  will  remain  your  friends  if you  choose  to  bestir  yourselves ;  for  we  should  be  guilty of  an  impiety  if  we  deserted  you  without  cause ;  and  we shall  not  easily  find  allies  equally  congenial  to  us.  Take heed  then  :  you  have  inherited  from  your  fathers  the leadership  of  Peloponnesus;  see  that  her  greatness  suffers no  diminution  at  your  hands.'
 
 Thus  spoke  the  Corinthians.     Now  there  happened  to  72
 be  staying  at  Lacedaemon  an  Athenian        „  .,,     .
@@ -3348,13 +3490,15 @@ always  bringing  forward.'
 
 73.74]  SPEECH    OF    THE   ATHENIANS  51
 
-Salamis.  Thereby  he  was  prevented  from  saihng  to  the Peloponnesus  and  ravaging  city  after  city ;  for  against  so mighty  a  fleet  how  could  you  have  helped  one  another  ?
+Salamis.  Thereby  he  was  prevented  from  saihng  to  the
+Peloponnesus  and  ravaging  city  after  city ;  for  against  so mighty  a  fleet  how  could  you  have  helped  one  another  ?
 He  himself  is  the  best  witness  of  our  words;  for  when  he was  once  defeated  at  sea,  he  felt  that  his  power  was  gone and  quickly  retreated  with  the  greater  part  of  his  army.
 
 'The  event  proved  undeniably  that  the  fate  of  Hellas  74 depended  on  her  navy.  And  the  three  chief  elements  of success  were  contributed  by  us ;  namely,  the  greatest number  of  ships,  the  ablest  general,  the  most  devoted patriotism.  The  ships  in  all  numbered  four  hundred  '^ and  of  these,  our  own  contingent  amounted  to  nearly two-thirds.  To  the  influence  of  Themistocles  our  general it  was  chiefly  due  that  we  fought  in  the  strait,  which  was confessedly  our  salvation  ;  and  for  this  service  you  yourselves honoured  him  above  any  stranger  who  ever  visited you.  Thirdly,  we  displayed  the  most  extraordinary  courage and  devotion ;  there  was  no  one  to  help  us  by  land ;  for up  to  our  frontier  those  who  lay  in  the  enemy's  path  were already  slaves ;  so  we  determined  to  leave  our  city  and sacrifice  our  homes.  Even  in  that  extremity  we  did  not choose  to  desert  the  cause  of  the  allies  who  still  resisted, or  by  dispersing  ourselves  to  become  useless  to  them ; but  we  embarked  and  fought,  taking  no  offence  at  your failure  to  assist  us  sooner.  We  maintain  then  that  we rendered  you  a  service  at  least  as  great  as  you  rendered us.  The  cities  from  which  you  came  to  help  us  were  still inhabited  and  you  might  hope  to  return  to  them ;  your concern  was  for  yourselves  and  not  for  us  ;  at  any  rate you  remained  at  a  distance  while  we  had  anything  to  lose.
 But  we  went  forth  from  a  city  which  was  no  more,  and fought  for  one  of  which  there  was  small  hope ;  and  yet  we saved  ourselves,  and  bore  our  part  in  saving  you.  If,  in order  to  preserve  our  land,  like  other  states,  we  had  gone over  to  the  Persians  at  first,  or  afterwards  had  not  ventured
 
-Reading  with  the  great  majority  of  MSS.  TtTpaKoalas, E  2
+Reading  with  the  great  majority  of  MSS.  TtTpaKoalas,
+E  2
 
 52  SPEECH    OF   THE   ATHENIANS  [l
 
@@ -3565,7 +3709,8 @@ B.C.  445.    done,    returned    likewise.     Thirteen    years    of  the   
 
 01.  83,  4-  ,  ,  .    ,
 
-years  peace  which  was  concluded  after  the  recovery  of Euboea  had  elapsed  and  the  fourteenth  year  had  begun when  the  Lacedaemonian  assembly  decided  that  the  treaty had  been  broken.
+years  peace  which  was  concluded  after  the  recovery  of
+Euboea  had  elapsed  and  the  fourteenth  year  had  begun when  the  Lacedaemonian  assembly  decided  that  the  treaty had  been  broken.
 
 88  In  arriving  at  this  decision  and  resolving  to  go  to  war, the  Lacedaemonians  were  influenced,  not  so  much  by  the speeches  of  their  allies,  as  by  the  fear  of  the  Athenians and  of  their  increasing  power '\  For  they  saw  the  greater part  of  Hellas  already  subject  to  them.
 
@@ -3575,7 +3720,8 @@ B  C.  479.        j^j^^  Athenians  after    ^'ose  to  greatness  I  will  now
 '  '  '    ■    the  retreat  of  the  Per-    to  describe.     When  the  Persians,  de-
 sians  continue  the  zvar.     ^^^^^^  ^^  ^^^  Hellenes  on  sea  and  land,
 
-had  retreated  from  Europe,  and  the  remnant  of  the  fleet, which  had  taken  refuge  at  Mycale,  had  there  perished, Leotychides,  the  Lacedaemonian  king,  who  had  commanded the  Hellenes  in  the  battle,  returned  home  with  the allies  from  Peloponnesus.  But  the  Athenians  and  their allies  from  Ionia  and  the  Hellespont,  who  had  now  revolted from  the  king,  persevered  and  besieged  Sestos,  at  that  time still  in  the  hands  of  the  Persians.  Remaining  there  through the  winter  they  took  the  place,  which  the  Barbarians deserted.  The  allies  then  sailed  back  from  the  Hellespont to  their  respective  homes.  Meanwhile  the  Athenian  people, now  quit  of  the  Barbarians,  fetched  their  wives,  their children,  and  the  remains  of  their  property  from  the  places in  which  they  had  been  deposited,  and  set  to  work,  re-
+had  retreated  from  Europe,  and  the  remnant  of  the  fleet, which  had  taken  refuge  at  Mycale,  had  there  perished,
+Leotychides,  the  Lacedaemonian  king,  who  had  commanded the  Hellenes  in  the  battle,  returned  home  with  the allies  from  Peloponnesus.  But  the  Athenians  and  their allies  from  Ionia  and  the  Hellespont,  who  had  now  revolted from  the  king,  persevered  and  besieged  Sestos,  at  that  time still  in  the  hands  of  the  Persians.  Remaining  there  through the  winter  they  took  the  place,  which  the  Barbarians deserted.  The  allies  then  sailed  back  from  the  Hellespont to  their  respective  homes.  Meanwhile  the  Athenian  people, now  quit  of  the  Barbarians,  fetched  their  wives,  their children,  and  the  remains  of  their  property  from  the  places in  which  they  had  been  deposited,  and  set  to  work,  re-
 building the  city  and  the  walls.     Of  the  old  line  of  wall  but
 
 »  Cp.  i.  23  fin.
@@ -3601,10 +3747,13 @@ self officially  to  the  magistrates,  but   delayed  and   made
 
 62  THEMISTOCLES   AT  SPARTA  [l
 
-excuses;  and  when  any  of  them  asked  him  'why  he  did not  appear  before  the  assembly,'  he  said  ^  that  he  was waiting  for  his  colleagues,  who  had  been  detained  by some  engagement ;  he  was  daily  expecting  them,  and wondered  that  they  had  not  appeared.* 91  The  friendship  of  the  Lacedaemonian  magistrates  for The  Lacedaemonians  Themistocles  induced  them  to  believe a  re  outwitted  by  Thetnis-  him;  but  when  everybody  who  came
+excuses;  and  when  any  of  them  asked  him  'why  he  did not  appear  before  the  assembly,'  he  said  ^  that  he  was waiting  for  his  colleagues,  who  had  been  detained  by some  engagement ;  he  was  daily  expecting  them,  and wondered  that  they  had  not  appeared.*
+91  The  friendship  of  the  Lacedaemonian  magistrates  for
+The  Lacedaemonians  Themistocles  induced  them  to  believe a  re  outwitted  by  Thetnis-  him;  but  when  everybody  who  came
 *°^^^^'  from  Athens    declared    positively  that
 
-the  wall  was  building  and  had  already  reached  a  considerable height,  they  knew  not  what  to  think.  He,  aware  of their  suspicions,  desired  them  not  to  be  misled  by  reports, but  to  send  to  Athens  men  whom  they  could  trust  out  of their  own  number  who  would  see  for  themselves  and  bring back  word.  They  agreed ;  and  he  at  the  same  time  privately instructed  the  Athenians  to  detain  the  envoys  as quietly  as  they  could,  and  not  let  them  go  until  he  and his  colleagues  had  got  safely  home.  For  by  this  time Habronichus  the  son  of  Lysicles,  and  Aristides  the  son  of Lysimachus,  who  were  joined  with  him  in  the  embassy, had  arrived,  bringing  the  news  that  the  wall  was  of  sufficient height ;  and  he  was  afraid  that  the  Lacedaemonians, when  they  heard  the  truth,  might  not  allow  them  to  return.
+the  wall  was  building  and  had  already  reached  a  considerable height,  they  knew  not  what  to  think.  He,  aware  of their  suspicions,  desired  them  not  to  be  misled  by  reports, but  to  send  to  Athens  men  whom  they  could  trust  out  of their  own  number  who  would  see  for  themselves  and  bring back  word.  They  agreed ;  and  he  at  the  same  time  privately instructed  the  Athenians  to  detain  the  envoys  as quietly  as  they  could,  and  not  let  them  go  until  he  and his  colleagues  had  got  safely  home.  For  by  this  time
+Habronichus  the  son  of  Lysicles,  and  Aristides  the  son  of Lysimachus,  who  were  joined  with  him  in  the  embassy, had  arrived,  bringing  the  news  that  the  wall  was  of  sufficient height ;  and  he  was  afraid  that  the  Lacedaemonians, when  they  heard  the  truth,  might  not  allow  them  to  return.
 So  the  Athenians  detained  the  envoys,  and  Themistocles, coming  before  the  Lacedaemonians,  at  length  declared  in so  many  words  that  Athens  was  now  provided  with  walls and  could  protect  her  citizens ;  henceforward,  if  the  Lacedaemonians or  their  allies  wished  at  any  time  to  negotiate, they  must  deal  with  the  Athenians  as  with  men  who  knew quite  well  what  was  for  their  own  and  the  common  good.
 When  they  boldly  resolved  to  leave  their  city  and  go  on board  ship,  they  did  not  first  ask  the  advice  of  the  Lacedaemonians, and,  when  the  two  states  met  in  council,  their  own judgment  had  been  as  good  as  that  of  any  one.  And  now they  had  arrived  at  an  independent  opinion  that  it  was better  far,  and  would  be  more  advantageous  both  for  themselves and  for  the  whole  body  of  the  allies,  that  their  city
 
@@ -3739,7 +3888,10 @@ river  hurymedon  in  ramphvlia.      Ihe   •''^  ,       „     ,,  r^r
 
 -J  ^    -J  niedon.    Revolt  oj  I  ha-
 
-Athenians,  under  the  command  of  sos.  Attempted  cohnis-Cimon  the  son  of  Miltiades,  on  the  cdion  of  Amphipolis. same  day  conquered  in  both,  and  took  and  destroyed  all the  Phoenician  triremes  numbering  two  hundred.  After a  while  the  Thasians  revolted ;  a  quarrel  had  arisen  B.C.  465. between  them  and  the  Athenians  about  the  Thracian  ^'* '^^' "^^ markets  and  the  mine  on  the  Thracian  coast  opposite,  of which  the  Thasians  received  the  profits.  The  Athenians sailed  to  Thasos  and,  gaining  a  victory  at  sea,  landed  upon the  island.  About  the  same  time  they  sent  ten  thousand of  their  own  people  and  of  their  allies  to  the  Strymon, intending  to  colonise  the  place  then  called  the  Nine  Ways and  now  Amphipolis.  They  gained  possession  of  the  Nine Ways,  which  were  inhabited  by  the  Edoni,  but,  advancing into  the  interior  of  Thrace,  they  ^'^were  destroyed  at Drabescus  in  Edonia  by  the  united  Thracians'%  whose country  was  threatened  by  the  new  settlement.
+Athenians,  under  the  command  of  sos.  Attempted  cohnis-
+Cimon  the  son  of  Miltiades,  on  the  cdion  of  Amphipolis. same  day  conquered  in  both,  and  took  and  destroyed  all the  Phoenician  triremes  numbering  two  hundred.  After a  while  the  Thasians  revolted ;  a  quarrel  had  arisen  B.C.  465. between  them  and  the  Athenians  about  the  Thracian  ^'* '^^' "^^ markets  and  the  mine  on  the  Thracian  coast  opposite,  of which  the  Thasians  received  the  profits.  The  Athenians sailed  to  Thasos  and,  gaining  a  victory  at  sea,  landed  upon the  island.  About  the  same  time  they  sent  ten  thousand of  their  own  people  and  of  their  allies  to  the  Strymon, intending  to  colonise  the  place  then  called  the  Nine  Ways and  now  Amphipolis.  They  gained  possession  of  the  Nine
+Ways,  which  were  inhabited  by  the  Edoni,  but,  advancing into  the  interior  of  Thrace,  they  ^'^were  destroyed  at
+Drabescus  in  Edonia  by  the  united  Thracians'%  whose country  was  threatened  by  the  new  settlement.
 
 The  Thasians,  now  blockaded  after  several  defeats,  had  loi
 recourse  to  the  Lacedaemonians  and   entreated   them  to
@@ -3789,7 +3941,8 @@ they  are  disjnissed  and   The  Athenians  were  specially  invited
 go  away  in  a  rage.  because  they  were  reputed  to  be  skilful
 
 in  siege  operations,  and  the  length  of  the  blockade  proved to  the  Lacedaemonians  their  own  deficiency  in  that  sort  of warfare  ;  else  why  had  they  not  taken  the  place  by  assault  ?
-This  expedition  of  the  Athenians  led  to  the  first  open quarrel  between  them  and  the  Lacedaemonians.  For  the Lacedaemonians,  not  succeeding  in  storming  the  place, took  alarm  at  the  bold  and  original  spirit  of  the  Athenians.
+This  expedition  of  the  Athenians  led  to  the  first  open quarrel  between  them  and  the  Lacedaemonians.  For  the
+Lacedaemonians,  not  succeeding  in  storming  the  place, took  alarm  at  the  bold  and  original  spirit  of  the  Athenians.
 They  reflected  that  they  were  aliens  in  race,  and  fearing that,  if  they  were  allowed  to  remain,  they  might  be  tempted by  the  Helots  in  Ithome  to  change  sides,  they  dismissed them,  while  they  retained  the  other  allies.  But  they  concealed their  mistrust,  and  merely  said  that  they  no  longer needed  their  services.  Now  the  Athenians  saw  that  their dismissal  was  due  to  some  suspicion  which  had  arisen  and not  to  the  less  offensive  reason  which  was  openly  avowed ;
 
 102-104]        ATHENIAN  EXPEDITION    TO   EGYPT  69
@@ -3821,7 +3974,8 @@ who  revolted  from  the  Lacedaemonians         ,,,  .     ,,      ,560.
 
 .  Athens  gams  the  al-  Ol.  79,  4-
 
-because  the  Corinthians  were  pressing  Uance  of  Megam,  as  80. them  hard  in  a  war  arising  out  of  ^^^^  ^^  ^f  Argos  and a.  question  of  frontiers.  Thus  they  ^^^^ygained  both  Megara  and  Pegae ;  and  they  built  for  the Megarians  the  long  walls,  extending  from  the  city  to  the port  of  Nisaea,  which  they  garrisoned  themselves.  This was  the  original  and  the  main  cause  of  the  intense  hatred which  the  Corinthians  entertained  towards  the  Athenians.
+because  the  Corinthians  were  pressing  Uance  of  Megam,  as  80. them  hard  in  a  war  arising  out  of  ^^^^  ^^  ^f  Argos  and a.  question  of  frontiers.  Thus  they  ^^^^ygained  both  Megara  and  Pegae ;  and  they  built  for  the
+Megarians  the  long  walls,  extending  from  the  city  to  the port  of  Nisaea,  which  they  garrisoned  themselves.  This was  the  original  and  the  main  cause  of  the  intense  hatred which  the  Corinthians  entertained  towards  the  Athenians.
 
 Meanwhile  Inaros  the  son  of  Psammetichus,  king  of  the  104 Libyans  who  border  on  Egypt,  had  in-  ^•^-  460.
 
@@ -3901,7 +4055,8 @@ io8-iio]       END    OF   THE   EGYPTIAN  EXPEDITION  73
 
 the  son   of   Tolmaeus,   sailed   round    Peloponnesus    and  B.C.  455.
 burnt  the  Lacedaemonian  dockyards     They  also  took  the     '    ^'  ^'
-Corinthian  town  of  Chalcis,  and;  making  a  descent  upon Sicyon,  defeated  a  Sicyonian  force.
+Corinthian  town  of  Chalcis,  and;  making  a  descent  upon
+Sicyon,  defeated  a  Sicyonian  force.
 
 The   Athenians   and   their   allies  were   still    in   Egypt,  109
 where  they  carried   on   the  war  with       ^y^,^  ^^  meffedual
@@ -3914,7 +4069,8 @@ sent  ^  to    Lacedaemon    Megabazus  ^  a    ;,^^^;^  ^^,,,,^^.  -^  ^,.-^.
 
 Persian,    who   was   well    supplied   with     ing  the  Athenians  out
 
-money,  in  the  hope  that  he  might  per-  of  Memphis. suade  the  Peloponnesians  to  invade  Attica,  and  so  draw off  the  Athenians  from  Egypt.  He  had  no  success;  the money  was  being  spent  and  nothing  done  ;  so,  with  what remained  of  it,  he  found  his  way  back  to  Asia.  The  King then  sent  into  Egypt  Megabyzus  the  son  of  Zopyrus, a  Persian,  who  marched  overland  with  a  large  army  and defeated  the  Egyptians  and  their  allies.  He  drove  the Hellenes  out  of  Memphis,  and  finally  shut  them  up  in the  island  of  Prosopitis,  where  he  blockaded  them  for eighteen  months.  At  length  he  drained  the  canal  and diverted  the  water,  thus  leaving  their  ships  high  and  dry and  joining  nearly  the  whole  island  to  the  mainland.  He then  crossed  over  with  a  land  force,  and  took  the  island.
+money,  in  the  hope  that  he  might  per-  of  Memphis. suade  the  Peloponnesians  to  invade  Attica,  and  so  draw off  the  Athenians  from  Egypt.  He  had  no  success;  the money  was  being  spent  and  nothing  done  ;  so,  with  what remained  of  it,  he  found  his  way  back  to  Asia.  The  King then  sent  into  Egypt  Megabyzus  the  son  of  Zopyrus, a  Persian,  who  marched  overland  with  a  large  army  and defeated  the  Egyptians  and  their  allies.  He  drove  the
+Hellenes  out  of  Memphis,  and  finally  shut  them  up  in the  island  of  Prosopitis,  where  he  blockaded  them  for eighteen  months.  At  length  he  drained  the  canal  and diverted  the  water,  thus  leaving  their  ships  high  and  dry and  joining  nearly  the  whole  island  to  the  mainland.  He then  crossed  over  with  a  land  force,  and  took  the  island.
 
 Thus,  after  six  years*  fighting,  the  cause  of  the  Hellenes  no
 in  Ee^ypt  was  lost.      A  few  survivors        .,     ,    ,,       ,  7     ^
@@ -3971,15 +4127,18 @@ remainder  proceeded   to   blockade   Citium.     Here  Cimon
 
 111-114]       INCREASING    DIFFICULTIES   OF  ATHENS        75
 
-died,  and  a  famine  arose  in  the  country ;  so  the  fleet  B.C.  449. quitted  Citium.  Arriving  off  Salamis  in  Cyprus  they  ^^-  ^^'  '^• fought  at  sea  and  also  on  land  with  Phoenician  and Cilician  forces.  Gaining  a  victory  in  both  engagements, they  returned  home,  accompanied  by  the  ships  which  had gone  out  with  them  and  had  now  come  back  from  Egypt.
-After  this  the  Lacedaemonians  engaged  in  the  so-called Sacred  War  and  gained  possession  of  the  temple  of  Delphi, which  they  handed  over  to  the  Delphians.  But  no  sooner had  they  retired  than  the  Athenians  sent  an  expedition and  recovered  the  temple,  which  they  handed  over  to  the Phocians.
+died,  and  a  famine  arose  in  the  country ;  so  the  fleet  B.C.  449. quitted  Citium.  Arriving  off  Salamis  in  Cyprus  they  ^^-  ^^'  '^• fought  at  sea  and  also  on  land  with  Phoenician  and
+Cilician  forces.  Gaining  a  victory  in  both  engagements, they  returned  home,  accompanied  by  the  ships  which  had gone  out  with  them  and  had  now  come  back  from  Egypt.
+After  this  the  Lacedaemonians  engaged  in  the  so-called
+Sacred  War  and  gained  possession  of  the  temple  of  Delphi, which  they  handed  over  to  the  Delphians.  But  no  sooner had  they  retired  than  the  Athenians  sent  an  expedition and  recovered  the  temple,  which  they  handed  over  to  the Phocians.
 
 Some  time  afterwards  the  Athenians,  under  the  com-  113
 mand  of  Tolmides  the  son  of  Tolmaeus,       ^,y,„^  ^y  ^/^^  ^^/^^.  oi^g"^^^'
 
 with   a  thousand   hopliteS  of  their  own     nians  at  Coronea.     Re-       '       '
 
-and  contingents  of  their  allies,  made  ^^^«^^'^"  "^  Boeotia. an  expedition  against  Orchomenus,  Chaeronea,  and  certain other  places  in  Boeotia  which  were  in  the  hands  of oligarchical  exiles  from  different  Boeotian  towns,  and  so were  hostile  to  them.  They  took  Chaeronea,  and  leaving a  garrison  there,  departed.  But  while  they  were  on  their march,  the  exiles  who  had  occupied  Orchomenus,  some Locrians,  some  Euboean  exiles  and  others  of  the  same party,  set  upon  them  at  Coronea  and  defeated  them,  killing many  and  taking  many  prisoners.  The  Athenians  then agreed  to  evacuate  the  whole  of  Boeotia  upon  condition that  the  prisoners  should  be  restored.  And  so  the  Boeotian exiles  returned  to  their  homes,  and  all  the  Boeotians regained  their  independence.
+and  contingents  of  their  allies,  made  ^^^«^^'^"  "^  Boeotia. an  expedition  against  Orchomenus,  Chaeronea,  and  certain other  places  in  Boeotia  which  were  in  the  hands  of oligarchical  exiles  from  different  Boeotian  towns,  and  so were  hostile  to  them.  They  took  Chaeronea,  and  leaving a  garrison  there,  departed.  But  while  they  were  on  their march,  the  exiles  who  had  occupied  Orchomenus,  some
+Locrians,  some  Euboean  exiles  and  others  of  the  same party,  set  upon  them  at  Coronea  and  defeated  them,  killing many  and  taking  many  prisoners.  The  Athenians  then agreed  to  evacuate  the  whole  of  Boeotia  upon  condition that  the  prisoners  should  be  restored.  And  so  the  Boeotian exiles  returned  to  their  homes,  and  all  the  Boeotians regained  their  independence.
 
 Not   long  afterwards    Euboea    revolted    from    Athens.  114
 Pericles  had  just  arrived  in  the  island       ^,^,^,    ^f  Enhoea.  oi^Ss^'f
@@ -3997,7 +4156,9 @@ Athenian  garrison,    of  whom  a  few  only  had   escaped  to
 
 76      THIRTY    YEARS'    TRUCE.       REVOLT    OF   SAMOS        [l
 
-Nisaea.  The  Megarians  had  introduced  a  force  of  Corinthians, Sicyonians,  and  Epidaurians  into  the  city,  and  by their  help  had  effected  the  revolt.  Pericles  in  haste  withdrew his  army  from  Euboea.  The  Peloponnesians  then invaded  Attica  under  the  command  of  Pleistoanax  son of  Pausanias,  the  Lacedaemonian  king.  They  advanced as  far  as  Eleusis  and  Thria  but  no  further,  and  after ravaging  the  country,  returned  home.  Thereupon  the Athenians  under  the  command  of  Pericles  again  crossed over  to  Euboea  and  reduced  the  whole  country ;  the Hestiaeans  they  ejected  from  their  homes  and  appropriated their  territory ;  the  rest  of  the  island  they  settled  by agreement. 115  Soon  after  their  return  from  Euboea  they  made  a  truce The  Athenians  agree  for  thirty  years  with  the  Lacedaemo-
+Nisaea.  The  Megarians  had  introduced  a  force  of  Corinthians, Sicyonians,  and  Epidaurians  into  the  city,  and  by their  help  had  effected  the  revolt.  Pericles  in  haste  withdrew his  army  from  Euboea.  The  Peloponnesians  then invaded  Attica  under  the  command  of  Pleistoanax  son of  Pausanias,  the  Lacedaemonian  king.  They  advanced as  far  as  Eleusis  and  Thria  but  no  further,  and  after ravaging  the  country,  returned  home.  Thereupon  the
+Athenians  under  the  command  of  Pericles  again  crossed over  to  Euboea  and  reduced  the  whole  country ;  the
+Hestiaeans  they  ejected  from  their  homes  and  appropriated their  territory ;  the  rest  of  the  island  they  settled  by agreement. 115  Soon  after  their  return  from  Euboea  they  made  a  truce The  Athenians  agree  for  thirty  years  with  the  Lacedaemo-
 io  restore  the  places  held   ^ians  and  their  allies,  restoring  Nisaea,
 
 by  them  in  Pelopoitne-     -d  t-.  j   a    1     •         u  •   u
@@ -4010,7 +4171,9 @@ mians,  who  are  assisted    the  places  held  by  them  in  Pelopon-
 B.c.  440.    ^'-y  ^^'^  Byzantians.  nesus.     Six  years   later  the    Samians
 
 01.  85.  ^j^^  Milesians  went  to  war  about  the  possession  of  Priene,
-and  the  Milesians,  who  were  getting  worsted,  came  to Athens  and  complained  loudly  of  the  Samians.  Some private  citizens  of  Samos,  who  wanted  to  overthrow  the government,  supported  their  complaint.  Whereupon  the Athenians,  sailing  to  Samos  with  forty  ships,  established a  democracy,  and  taking  as  hostages  fifty  boys  and  fifty men  whom  they  deposited  at  Lemnos,  they  returned  leaving a  garrison.  But  certain  of  the  Samians  who  had  quitted the  island  and  fled  to  the  mainland  entered  into  an  alliance with  the  principal  oligarchs  who  remained  in  the city,  and  with  Pissuthnes  the  son  of  Hystaspes,  then governor  of  Sardis,  and  collecting  troops  to  the  number of  seven  hundred  they  crossed  over  by  night  to  Samos.
+and  the  Milesians,  who  were  getting  worsted,  came  to
+Athens  and  complained  loudly  of  the  Samians.  Some private  citizens  of  Samos,  who  wanted  to  overthrow  the government,  supported  their  complaint.  Whereupon  the
+Athenians,  sailing  to  Samos  with  forty  ships,  established a  democracy,  and  taking  as  hostages  fifty  boys  and  fifty men  whom  they  deposited  at  Lemnos,  they  returned  leaving a  garrison.  But  certain  of  the  Samians  who  had  quitted the  island  and  fled  to  the  mainland  entered  into  an  alliance with  the  principal  oligarchs  who  remained  in  the city,  and  with  Pissuthnes  the  son  of  Hystaspes,  then governor  of  Sardis,  and  collecting  troops  to  the  number of  seven  hundred  they  crossed  over  by  night  to  Samos.
 First  of  all  they  attacked  the  victorious  populace  and  got most  of  them  into  their  power ;  then  they  stole  away  their hostages  from  Lemnos,  and  finally  revolted  from  Athens.
 The  garrison  of  the  Athenians  and  the  officials  who  were
 
@@ -4076,7 +4239,8 @@ The    Lacedaernonians,        ,  i*iij.^it>i
 
 having  decided  to  go  to  ^  ^
 
-ivar,  obtain  the  sanction  War.  Fifty  years  elapsed  between  the of  the  Delphian  oracle,  retreat  of  Xcrxes  and  the  beginning  of the  war ;  during  these  years  took  place  all  those  operations of  the  Hellenes  against  one  another  and  against  the Barbarian  which  I  have  been  describing.  The  Athenians acquired  a  firmer  hold  over  their  empire  and  the  city  itself became  a  great  power.  The  Lacedaemonians  saw  what was  going  on,  but  during  most  of  the  time  they  remained inactive  and  hardly  attempted  to  interfere.  They  had never  been  of  a  temper  prompt  to  take  the  field  unless they  were  compelled  ;  and  they  were  in  some  degree  embarrassed by  wars  near  home.  But  the  Athenians  were growing  too  great  to  be  ignored  and  were  laying  hands  on their  allies.  They  could  now  bear  it  no  longer :  they made  up  their  minds  that  they  must  put  out  all  their strength  and  overthrow  the  Athenian  power  by  force  of arms.  And  therefore  they  commenced  the  Peloponnesian War.  They  had  already  voted  in  their  own  assembly  that the  treaty  had  been  broken  and  that  the  Athenians  were guilty  a;  they  now  sent  to  Delphi  and  asked  the  God  if  it would  be  for  their  advantage  to  make  war.  He  is  reported to  have  answered  that,  if  they  did  their  best,  they  would be  conquerors,  and  that  he  himself,  invited  or  uninvited, would  take  their  part. 119  So  they  again  summoned  the  allies,  intending  to  put  to Activity  of  the  Corin-  ^^em  the  question  of  war  or  peace. thians  in  pressing  on  When  their  representatives  arrived,  an the  war.  assembl}^  was  held  ;  and  the  allies  said
+ivar,  obtain  the  sanction  War.  Fifty  years  elapsed  between  the of  the  Delphian  oracle,  retreat  of  Xcrxes  and  the  beginning  of the  war ;  during  these  years  took  place  all  those  operations of  the  Hellenes  against  one  another  and  against  the Barbarian  which  I  have  been  describing.  The  Athenians acquired  a  firmer  hold  over  their  empire  and  the  city  itself became  a  great  power.  The  Lacedaemonians  saw  what was  going  on,  but  during  most  of  the  time  they  remained inactive  and  hardly  attempted  to  interfere.  They  had never  been  of  a  temper  prompt  to  take  the  field  unless they  were  compelled  ;  and  they  were  in  some  degree  embarrassed by  wars  near  home.  But  the  Athenians  were growing  too  great  to  be  ignored  and  were  laying  hands  on their  allies.  They  could  now  bear  it  no  longer :  they made  up  their  minds  that  they  must  put  out  all  their strength  and  overthrow  the  Athenian  power  by  force  of arms.  And  therefore  they  commenced  the  Peloponnesian
+War.  They  had  already  voted  in  their  own  assembly  that the  treaty  had  been  broken  and  that  the  Athenians  were guilty  a;  they  now  sent  to  Delphi  and  asked  the  God  if  it would  be  for  their  advantage  to  make  war.  He  is  reported to  have  answered  that,  if  they  did  their  best,  they  would be  conquerors,  and  that  he  himself,  invited  or  uninvited, would  take  their  part. 119  So  they  again  summoned  the  allies,  intending  to  put  to Activity  of  the  Corin-  ^^em  the  question  of  war  or  peace. thians  in  pressing  on  When  their  representatives  arrived,  an the  war.  assembl}^  was  held  ;  and  the  allies  said
 
 what  they  liad  to  say,  most  of  them  complaining  of  the
 
@@ -4217,14 +4381,16 @@ G  2
 
 enquiry  which  Cylon  made  at  Delphi,  the  God  told  him to  seize  the  Acropolis  of  Athens  at  the  greatest  festival  of Zeus.  Thereupon  he  obtained  forces  from  Theagenes,  and, persuading  his  friends  to  join  him,  when  the  time  of  the Olympic  festival  in  Peloponnesus  came  round,  he  took  possession of  the  Acropolis,  intending  to  make  himself  tyrant.
 He  thought  that  this  was  the  greatest  festival  of  Zeus, and,  having  been  an  Olympic  victor,  he  seemed  to  have a  special  interest  in  it.  But  whether  the  greatest  festival spoken  of  was  in  Attica  or  in  some  other  part  of  Hellas was  a  question  which  never  entered  into  his  mind,  and the  oracle  said  nothing  about  it.  (For  the  Athenians  also have  a  greatest  festival  of  Zeus — the  festival  of  Zeus  the Gracious,  or  Diasia,  as  it  is  called  ^^— this  is  held  outside  the city  and  the  whole  people  sacrifice  at  it,  some,  ordinary victims,  others,  a  kind  of  offering  peculiar  to  the  country.)
-However,  Cylon  thought  that  his  interpretation  was  right, and  made  the  attempt  at  the  Olympic  festival.  The Athenians,  when  they  saw  what  had  happened,  came  in a  body  from  the  fields  and  invested  the  Acropolis.  After a  time  they  grew  tired  of  the  siege  and  most  of  them  went away,  committing  the  guard  to  the  nine  Archons,  and giving  them  full  powers  to  do  what  they  thought  best  in the  whole  matter ;  for  in  those  days  public  affairs  were chiefly  administered  by  the  nine  Archons^'.  Cylon  and his  companions  were  in  great  distress  from  want  of  food and  water.  So  he  and  his  brother  made  their  escape ; the  rest,  being  hard  pressed,  and  some  of  them  ready  to die  of  hunger,  sat  as  suppliants  at  the  altar  which  is  in  the Acropolis.  When  the  Athenians,  to  whose  charge  the guard  had  been  committed,  saw  them  dying  in  the  temple, they  bade  them  rise,  promising  to  do  them  no  harm,  and then  led  them  away  and  put  them  to  death.  They  even slew  some  of  them  in  the  very  presence  of  the  awful  God-
+However,  Cylon  thought  that  his  interpretation  was  right, and  made  the  attempt  at  the  Olympic  festival.  The
+Athenians,  when  they  saw  what  had  happened,  came  in a  body  from  the  fields  and  invested  the  Acropolis.  After a  time  they  grew  tired  of  the  siege  and  most  of  them  went away,  committing  the  guard  to  the  nine  Archons,  and giving  them  full  powers  to  do  what  they  thought  best  in the  whole  matter ;  for  in  those  days  public  affairs  were chiefly  administered  by  the  nine  Archons^'.  Cylon  and his  companions  were  in  great  distress  from  want  of  food and  water.  So  he  and  his  brother  made  their  escape ; the  rest,  being  hard  pressed,  and  some  of  them  ready  to die  of  hunger,  sat  as  suppliants  at  the  altar  which  is  in  the Acropolis.  When  the  Athenians,  to  whose  charge  the guard  had  been  committed,  saw  them  dying  in  the  temple, they  bade  them  rise,  promising  to  do  them  no  harm,  and then  led  them  away  and  put  them  to  death.  They  even slew  some  of  them  in  the  very  presence  of  the  awful  God-
 desses at  whose  altars,  in   passing  by,  they  had  sought
 
 ^  Placing  the  comma  before  instead  of  after  Ataam. ^  Cp.  Herod,  v.  71.
 
 127,  128]  THE   CURSE    OF    TAENARUS  85
 
-refuge.  The  murderers  and  their  descendants  are  held  to be  accursed,  and  offenders  against  the  Goddess.  These accursed  persons  were  banished  by  the  Athenians;  and Cleomenes,  the  Lacedaemonian  king,  again  banished  them from  Athens  in  a  time  of  civil  strife  by  the  help  of  the opposite  faction,  expelling  the  living  and  disinterring  and casting  forth  the  bones  of  the  dead^''.  Nevertheless  they afterwards  returned,  and  to  this  day  their  race  still  survives in  the  city.
+refuge.  The  murderers  and  their  descendants  are  held  to be  accursed,  and  offenders  against  the  Goddess.  These accursed  persons  were  banished  by  the  Athenians;  and
+Cleomenes,  the  Lacedaemonian  king,  again  banished  them from  Athens  in  a  time  of  civil  strife  by  the  help  of  the opposite  faction,  expelling  the  living  and  disinterring  and casting  forth  the  bones  of  the  dead^''.  Nevertheless  they afterwards  returned,  and  to  this  day  their  race  still  survives in  the  city.
 
 The    Lacedaemonians   desired   the  Athenians  to  drive  127
 away  this  curse,  as  if  the  honour  of  the       This  curse  attached
@@ -4278,7 +4444,8 @@ he  restored  to  the  King  without  the  knowledge  of  the allies,  to  whom 
 To  this  same  Gongylus  he  also  gave  a  letter  addressed  to the  King,  of  which,  as  was  afterwards  discovered,  the terms  were  as  follows  : —
 
 '  Pausanias,  the  Spartan  commander,  desiring  to  do  you a  service,  sends  you  back  these  captives  of  his  spear.
-And  I  propose,  if  you  have  no  objection,  to  marry  your daughter,  and  to  bring  Sparta  and  the  rest  of  Hellas under  your  sway.  I  think  that  I  can  accomplish  this  if you  and  I  take  counsel  together.  Should  you  approve  of my  proposal,  send  a  trusty  person  to  the  sea  and  through him  we  will  negotiate.'  Thus  far  the  letter. 129  Xerxes  was  pleased,  and  sent  Artabazus  the  son  of Intrigue  of  Pausa-  Pharnaces  to  the  sea,  commanding  him nias  with  Xerxes.  to  assume  the  government  of  the  satrapy
+And  I  propose,  if  you  have  no  objection,  to  marry  your daughter,  and  to  bring  Sparta  and  the  rest  of  Hellas under  your  sway.  I  think  that  I  can  accomplish  this  if you  and  I  take  counsel  together.  Should  you  approve  of my  proposal,  send  a  trusty  person  to  the  sea  and  through him  we  will  negotiate.'  Thus  far  the  letter. 129  Xerxes  was  pleased,  and  sent  Artabazus  the  son  of
+Intrigue  of  Pausa-  Pharnaces  to  the  sea,  commanding  him nias  with  Xerxes.  to  assume  the  government  of  the  satrapy
 
 of  Dascylium  in  the  room  of  Megabates.     An  answer  was
 
@@ -4301,7 +4468,8 @@ a  high  reputation  among  the  Hellenes       „         .
 
 ,  .  ^  Fansamas,      canted
 
-when  in  command  at  Plataea,  and  now  away  by  pride,  manihe  was  so  great  that  he  could  no  longer  f^sts  his  ambitious  decontain  himself  or  live  like  other  men.  ^^^^^^' Whenever  he  marched  out  of  Byzantium  he  wore  Persian apparel.  On  his  way  through  Thrace  he  was  always attended  by  a  body-guard  of  Medes  and  Egyptians,  and he  had  his  table  served  after  the  Persian  fashion.  He could  not  conceal  his  ambition,  but  indicated  by  little things  the  greater  designs  which  he  was  meditating.  He made  himself  difficult  of  access,  and  displayed  such a  violent  temper  towards  everybody  that  no  one  could come  near  him  ;  and  this  was  one  of  the  chief  reasons  why the  confederacy  transferred  themselves  to  the  Athenians.
+when  in  command  at  Plataea,  and  now  away  by  pride,  manihe  was  so  great  that  he  could  no  longer  f^sts  his  ambitious  decontain  himself  or  live  like  other  men.  ^^^^^^'
+Whenever  he  marched  out  of  Byzantium  he  wore  Persian apparel.  On  his  way  through  Thrace  he  was  always attended  by  a  body-guard  of  Medes  and  Egyptians,  and he  had  his  table  served  after  the  Persian  fashion.  He could  not  conceal  his  ambition,  but  indicated  by  little things  the  greater  designs  which  he  was  meditating.  He made  himself  difficult  of  access,  and  displayed  such a  violent  temper  towards  everybody  that  no  one  could come  near  him  ;  and  this  was  one  of  the  chief  reasons  why the  confederacy  transferred  themselves  to  the  Athenians.
 
 The  news  of  his  behaviour  soon  reached  the  Lacedae-  131 monians;  who  had  recalled  him  in  the  first  instance  on  this
 ground  ^.     And  now,  when  he  had  sailed  away  in  the  ship
@@ -4348,12 +4516,15 @@ regard  of  propriety  and  affectation  of  Barbarian  fashions made  them  str
 dedicated  as  the  firstfruits  of  their  victory  over  the  Persians, this  elegiac  couplet : —
 
 *  Pausanias,   captain  of  the    HelleneSj   having   destroyed   the   Persian
-host, Made  this  offering  to  Phoebus  for  a  memorial.'
+host,
+Made  this  offering  to  Phoebus  for  a  memorial.'
 
 The  Lacedaemonians  had  at  once  effaced  the  lines  and inscribed  on  the  tripod  the  names  of  the  cities  which  took part  in  the  overthrow  of  the  Barbarian  and  in  the  dedication of  the  offering.  But  still  this  act  of  Pausanias  gave offence  at  the  time,  and,  now  that  he  had  again  fallen  under suspicion^  seemed  to  receive  a  new  light  from  his  present designs.  They  were  also  informed  that  he  was  intriguing with  the  Helots;  and  this  was  true,  for  he  had  promised them  emancipation  and  citizenship  if  they  would  join  him in  an  insurrection  and  help  to  carry  out  his  whole  design.
-Still  the  magistrates  would  not  take  decided  measures ; they  even  refused  to  believe  the  distinct  testimony  which certain  Helots  brought  against  him;  their  habit  having always  been  to  be  slow  in  taking  an  irrevocable  decision against  a  Spartan  without  incontestable  proof.  At  last a  certain  man  of  Argilus,  who  had  been  a  favourite  and was  still  a  confidential  servant  of  Pausanias,  turned  informer. He  had  been  commissioned  by  him  to  carry  to Artabazus  the  last  letters  for  the  King,  but  the  thought struck  him  that  no  previous  messenger  had  ever  returned  ; he  took  alarm,  and  so,  having  counterfeited  the  seal  of Pausanias  in  order  to  avoid  discovery  if  he  were  mistaken, or  if  Pausanias,  wanting  to  make  some  alteration,  should ask  him  for  the  letter,  he  opened  it,  and  among  the  directions given  in  it  found  written,  as  he  had  partly  suspected, an  order  for  his  own  death.
+Still  the  magistrates  would  not  take  decided  measures ; they  even  refused  to  believe  the  distinct  testimony  which certain  Helots  brought  against  him;  their  habit  having always  been  to  be  slow  in  taking  an  irrevocable  decision against  a  Spartan  without  incontestable  proof.  At  last a  certain  man  of  Argilus,  who  had  been  a  favourite  and was  still  a  confidential  servant  of  Pausanias,  turned  informer. He  had  been  commissioned  by  him  to  carry  to
+Artabazus  the  last  letters  for  the  King,  but  the  thought struck  him  that  no  previous  messenger  had  ever  returned  ; he  took  alarm,  and  so,  having  counterfeited  the  seal  of Pausanias  in  order  to  avoid  discovery  if  he  were  mistaken, or  if  Pausanias,  wanting  to  make  some  alteration,  should ask  him  for  the  letter,  he  opened  it,  and  among  the  directions given  in  it  found  written,  as  he  had  partly  suspected, an  order  for  his  own  death.
 
-He  showed  the  letter  to  the  Ephors,  who  were  now  133 more  inclined  to  believe,  but  still  they  wanted  to  hear something  from  Pausanias'  own  mouth ,  and  so,  according to  a  plan  preconcerted  with  them,  the  man  went  to Taenarus  as  a  suppliant  and  there  put  up  a  hut  divided
+He  showed  the  letter  to  the  Ephors,  who  were  now  133 more  inclined  to  believe,  but  still  they  wanted  to  hear something  from  Pausanias'  own  mouth ,  and  so,  according to  a  plan  preconcerted  with  them,  the  man  went  to
+Taenarus  as  a  suppliant  and  there  put  up  a  hut  divided
 by  a  partition.     In  the  inner  part  of  the  hut  he  placed  some
 
 9°  DEATH    OF  PA  USA  NI AS  [i
@@ -4396,7 +4567,8 @@ leas^ue  with  Persia  implicated  Themis-        ^,      . ,   ,     .     .
 
 °  ^  ^  Ihenttstoclcs   is    tni-
 
-tocles  ;  and  the  Lacedaemonians  sent  pikated  inthc  plot,  aud ambassadors  to  the  Athenians  charging  officers  are  sent  to  take him  likewise  with  treason,  and  demand-  "^* ing  that  he  should  receive  the  same  punishment.  The Athenians  agreed,  but  having  been  ostracised  he  was living  at  the  time  in  Argos,  whence  he  used  to  visit  other parts  of  the  Peloponnese.  The  Lacedaemonians  were very  ready  to  join  in  the  pursuit ;  so  they  and  the  Athenians sent  officers,  who  were  told  to  arrest  him  wherever  they should  find  him.
+tocles  ;  and  the  Lacedaemonians  sent  pikated  inthc  plot,  aud ambassadors  to  the  Athenians  charging  officers  are  sent  to  take him  likewise  with  treason,  and  demand-  "^* ing  that  he  should  receive  the  same  punishment.  The
+Athenians  agreed,  but  having  been  ostracised  he  was living  at  the  time  in  Argos,  whence  he  used  to  visit  other parts  of  the  Peloponnese.  The  Lacedaemonians  were very  ready  to  join  in  the  pursuit ;  so  they  and  the  Athenians sent  officers,  who  were  told  to  arrest  him  wherever  they should  find  him.
 
 Themistocles  received  information  of  their  purpose,  and  136
 fled   from    the    Peloponnesus    to    the       He     seeks     refuge
@@ -4415,7 +4587,8 @@ him  to  the  neighbouring  continent,  Mohssians,  he  sits  as whither  he  wa
 92  THEMISTOCLES   AND   ADMETUS  [l
 
 He  chanced  to  be  absent  from  home,  but  Themistocles presented  himself  as  a  suppHant  to  his  wife,  and  was instructed  by  her  to  take  their  child  and  sit  at  the  hearth.
-Admetus  soon  returned,  and  then  Themistocles  told  him who  he  was,  adding  that  if  in  past  times  he  had  opposed any  request  which  Admetus  had  made  to  the  Athenians, he  ought  not  to  retaliate  on  an  exile.  He  was  now  in such  extremity  that  a  far  weaker  adversary  than  he  could do  him  a  mischief;  but  a  noble  nature  should  not  be revenged  by  taking  at  a  disadvantage  one  as  good  as  himself. Themistocles  further  argued  that  he  had  opposed Admetus  in  some  matter  of  business,  and  not  when  life was  at  stake;  but  that,  if  Admetus  delivered  him  up,  he would  be  consigning  him  to  death.  At  the  same  time  he told  him  who  his  pursuers  were  and  what  was  the  charge against  him. 137  Admetus,  hearing  his  words,  raised  him  up,  together Admetus  gives  him  with  his  own  son,  from  the  place  where
+Admetus  soon  returned,  and  then  Themistocles  told  him who  he  was,  adding  that  if  in  past  times  he  had  opposed any  request  which  Admetus  had  made  to  the  Athenians, he  ought  not  to  retaliate  on  an  exile.  He  was  now  in such  extremity  that  a  far  weaker  adversary  than  he  could do  him  a  mischief;  but  a  noble  nature  should  not  be revenged  by  taking  at  a  disadvantage  one  as  good  as  himself. Themistocles  further  argued  that  he  had  opposed
+Admetus  in  some  matter  of  business,  and  not  when  life was  at  stake;  but  that,  if  Admetus  delivered  him  up,  he would  be  consigning  him  to  death.  At  the  same  time  he told  him  who  his  pursuers  were  and  what  was  the  charge against  him. 137  Admetus,  hearing  his  words,  raised  him  up,  together Admetus  gives  him  with  his  own  son,  from  the  place  where
 protection,    and   when    \^q  gat  holding  the  child  in  his  arms,
 
 the    officers    arrive    in         ,  .   ■,  ,,  ,  ■,  c  c
@@ -4482,7 +4655,10 @@ raise  the  siege  of  Potidaea  and  restore  Aegina  to  indepen-
 
 139.  Mo]  SPEECH   OF  PERICLES  95
 
-dence.  Above  all,  and  in  the  plainest  terms,  they  insisted  B.C.  432. that  if  they  wanted  to  avert  war,  they  must  rescind  the  *  ^* decree  which  excluded  the  Megarians  from  the  market  of Athens  and  the  harbours  in  the  Athenian  dominions.  But the  Athenians  would  not  listen  to  them,  nor  rescind  the decree ;  alleging  in  reply  that  the  Megarians  had  tilled the  holy  ground  and  the  neutral  borderland,  and  had received  their  runaway  slaves.  Finally,  there  came  from Sparta  an  embassy,  consisting  of  Rhamphias,  Melesippus, and  Hegesander,  who  said  nothing  of  all  this,  but  only, ^The  Lacedaemonians  desire  to  maintain  peace  ;  and  peace there  may  be,  if  you  will  restore  independence  to  the Hellenes.'  Whereupon  the  Athenians  called  an  assembly and  held  a  discussion ;  it  seemed  best  to  them  to  make  up their  minds  and  to  give  a  complete  and  final  answer.  Many came  forward  to  speak,  and  much  was  said  on  both  sides, some  affirming  that  they  ought  to  go  to  war,  and  others that  this  decree  about  the  Megarians  should  be  rescinded and  not  stand  in  the  way  of  peace.  At  last  Pericles  the son  of  Xanthippus,  who  was  the  first  man  of  his  day  at Athens,  and  the  greatest  orator  and  statesman,  came forward  and  advised  as  follows  : —
+dence.  Above  all,  and  in  the  plainest  terms,  they  insisted  B.C.  432. that  if  they  wanted  to  avert  war,  they  must  rescind  the  *  ^* decree  which  excluded  the  Megarians  from  the  market  of
+Athens  and  the  harbours  in  the  Athenian  dominions.  But the  Athenians  would  not  listen  to  them,  nor  rescind  the decree ;  alleging  in  reply  that  the  Megarians  had  tilled the  holy  ground  and  the  neutral  borderland,  and  had received  their  runaway  slaves.  Finally,  there  came  from
+Sparta  an  embassy,  consisting  of  Rhamphias,  Melesippus, and  Hegesander,  who  said  nothing  of  all  this,  but  only, ^The  Lacedaemonians  desire  to  maintain  peace  ;  and  peace there  may  be,  if  you  will  restore  independence  to  the
+Hellenes.'  Whereupon  the  Athenians  called  an  assembly and  held  a  discussion ;  it  seemed  best  to  them  to  make  up their  minds  and  to  give  a  complete  and  final  answer.  Many came  forward  to  speak,  and  much  was  said  on  both  sides, some  affirming  that  they  ought  to  go  to  war,  and  others that  this  decree  about  the  Megarians  should  be  rescinded and  not  stand  in  the  way  of  peace.  At  last  Pericles  the son  of  Xanthippus,  who  was  the  first  man  of  his  day  at Athens,  and  the  greatest  orator  and  statesman,  came forward  and  advised  as  follows  : —
 
 'Athenians,  I  say,  as  I  always  have  said,  that  we  must  140
 never    yield    to    the    Peloponnesians,       j  ^^^^^  ^.^^  ^,^^^  ^^^^,
@@ -4617,7 +4793,8 @@ pendente  io  our  allies,    y^^^  Jj^^-q  unnecessary  dangers.     I  am
 
 if  the  Lacedaemonians  r     •  ^      r  •        1  1  r
 
-mil  allozv  their  subjects  ^ore  afraid  of  our  own  mistakes  than  of to  choose  their  own  our  enemies'  designs.  But  of  all  this  I form  of  government.  ^j^  speak  again  when  the  time  of  action comes  ;  for  the  present,  let  us  send  the  ambassadors  away, giving  them  this  answer :  '*  That  we  will  not  exclude  the Megarians  from  our  markets  and  harbours,  if  the  Lacedaemonians will  cease  to  expel  foreigners,  whether  ourselves or  our  allies,  from  Sparta ;  for  the  treaty  no  more  forbids the  one  than  the  other.  That  we  will  concede  independence to  the  cities,  if  they  were  independent  when  we made  the  treaty,  and  as  soon  as  the  Lacedaemonians  allow their  allied  states  a  true  independence,  not  for  the  interest of  Lacedaemon,  but  everywhere  for  their  own.  Also  that We  do  not  want  war,  we  are  willing  to  offer  arbitration  ac-
+mil  allozv  their  subjects  ^ore  afraid  of  our  own  mistakes  than  of to  choose  their  own  our  enemies'  designs.  But  of  all  this  I form  of  government.  ^j^  speak  again  when  the  time  of  action comes  ;  for  the  present,  let  us  send  the  ambassadors  away, giving  them  this  answer :  '*  That  we  will  not  exclude  the Megarians  from  our  markets  and  harbours,  if  the  Lacedaemonians will  cease  to  expel  foreigners,  whether  ourselves or  our  allies,  from  Sparta ;  for  the  treaty  no  more  forbids the  one  than  the  other.  That  we  will  concede  independence to  the  cities,  if  they  were  independent  when  we made  the  treaty,  and  as  soon  as  the  Lacedaemonians  allow their  allied  states  a  true  independence,  not  for  the  interest of  Lacedaemon,  but  everywhere  for  their  own.  Also  that
+We  do  not  want  war,  we  are  willing  to  offer  arbitration  ac-
 but    offer   arbitration,    cording  to  the  treaty.    And  that  we  do
 
 Still  peace  is  hopeless;  ,  .   .      ^        •  1      ^  •    ^        1  ^
@@ -4648,7 +4825,8 @@ The   Thehans  enter    concluded  after  the  recovery  of  Euboea
 
 Plataea  by  night,  remained     unbroken.        But    in     the
 
-fifteenth  year,  when  Chrysis  the  high-priestess  of  Argos was  in  the  forty-eighth  year  of  her  priesthood,  Aenesias being  Ephor  at  Sparta,  and  at  Athens  Pythodorus  having two  months  of  his  archonship  to  run  %  in  the  sixth  month after  the  engagement  at  Potidaea  and  at  the  beginning  of spring,  about  the  first  watch  of  the  night  an  armed  force of  somewhat  more  than  three  hundred  Thebans  entered Plataea,  a  city  of  Boeotia,  which  was  an  ally  of  Athens, under  the  command  of  two  Boeotarchs,  Pythangelus  the son  of  Phyleides,  and  Diemporus  the  son  of  Onetorides.
+fifteenth  year,  when  Chrysis  the  high-priestess  of  Argos was  in  the  forty-eighth  year  of  her  priesthood,  Aenesias being  Ephor  at  Sparta,  and  at  Athens  Pythodorus  having two  months  of  his  archonship  to  run  %  in  the  sixth  month after  the  engagement  at  Potidaea  and  at  the  beginning  of spring,  about  the  first  watch  of  the  night  an  armed  force of  somewhat  more  than  three  hundred  Thebans  entered
+Plataea,  a  city  of  Boeotia,  which  was  an  ally  of  Athens, under  the  command  of  two  Boeotarchs,  Pythangelus  the son  of  Phyleides,  and  Diemporus  the  son  of  Onetorides.
 They  were  invited  by  Naucleides,  a  Plataean,  and  his partisans,  who  opened  the  gates  to  them.  These  men wanted  to  kill  certain  citizens  of  the  opposite  faction  and to  make  over  the  city  to  the  Thebans,  in  the  hope  of getting  the  power  into  their  own  hands.  The  intrigue  had
 been   conducted  by  Eurymachus  the  son  of  Leontiades,
 
@@ -4743,7 +4921,8 @@ night  delayed  their  arrival ;  for  the  river    to  restore  the  prisoners
 Asopus    had      swollen,     and     was     not     if  the   Thebans  retired.
 
 easily  fordable.  Marching  in  the  rain,  ^l^'J^^'"'''"'  ""'''  ^""^ and  with  difficulty  crossing  the  river, they  came  up  too  late,  some  of  their  friends  being  already slain  and  others  captives.  When  the  Thebans  became aware  of  the  state  of  affairs,  they  resolved  to  lay  hands on  what  was  outside  the  walls ;  for  there  were  men  and property  left  in  the  fields,  as  would  naturally  happen  when a  sudden  blow  was  struck  in  time  of  peace.  They meant  to  keep  any  one  whom  they  caught  as  a  hostage and  exchange  him  for  one  of  their  own  men,  if  any  of  them were  still  alive.  But  before  they  had  executed  their  plan, the  Plataeans,  suspecting  their  intentions,  and  fearing  for their  friends  outside,  sent  a  herald  to  the  Thebans  protesting against  the  crime  of  which  they  had  been  guilty  in trying  to  seize  their  city  during  peace,  and  warning  them not  to  touch  anything  which  was  outside  the  walls.  If they  persisted  they  threatened  in  return  to  kill  the prisoners ;  but  if  they  retired,  they  would  give  them  up.
-This  is  the  Theban  account,  and  they  add  that  the Plataeans  took  an  oath.  The  Plataeans  do  not  admit  that they  ever  promised  to  restore  the  captives  at  once,  but  only if  they  could  agree  after  negotiations ;  and  they  deny  that
+This  is  the  Theban  account,  and  they  add  that  the
+Plataeans  took  an  oath.  The  Plataeans  do  not  admit  that they  ever  promised  to  restore  the  captives  at  once,  but  only if  they  could  agree  after  negotiations ;  and  they  deny  that
 they  took  an  oath.     However  this   may   have   been,  the
 
 lo6  PREPARATIONS   FOR    THE    WAR  [ll
@@ -4800,8 +4979,13 @@ Such  was  the  temper  which  animated  the  Hellenes,  and
 List  of  the  allies  on    such  were  the   preparations  made  by
 either  side.  ^]^q   ^-^q  powers  for  the   war.     Their
 
-respective  allies  were  as  follows : — The  Lacedaemonian confederacy  included  all  the  Peloponnesians  with  the exception  of  the  Argives  and  the  Achaeans — they  were both  neutral ;  only  the  Achaeans  of  Pellene  took  part  with the  Lacedaemonians  at  first ;  afterwards  all  the  Achaeans joined  them*\  Beyond  the  borders  of  the  Peloponnese, the  Megarians,  Phocians,  Locrians,  Boeotians,  Ambraciots, Leucadians,  and  Anactorians  were  their  allies.  Of  these the  Corinthians,  Megarians,  Sicyonians,  Pellenians, Eleans,  Ambraciots,  and  Leucadians  provided  a  navy,  the Boeotians,  Phocians,  and  Locrians  furnished  cavalry,  the other  states  only  infantry.  The  allies  of  the  Athenians were  Chios,  Lesbos,  Plataea,  the  Messeniansof  Naupactus, the  greater  part  of  Acarnania,  Corcyra,  Zacynthus,  and cities  in  many  other  countries  which  were  their  tributaries.
-There  was  the  maritime  region  of  Caria,  the  adjacent Dorian  peoples,  Ionia,  the  Hellespont,  the  Thracian  coast, the  islands  that  lie  to  the  east  within  the  line  of  Peloponnesus and  Crete,  including  all  the  Cyclades  with  the exception  of  Melos  and  Thera.  Chios,  Lesbos,  and Corcyra  furnished  a  navy ;  the  rest,  land  forces  and  money.
+respective  allies  were  as  follows : — The  Lacedaemonian confederacy  included  all  the  Peloponnesians  with  the exception  of  the  Argives  and  the  Achaeans — they  were both  neutral ;  only  the  Achaeans  of  Pellene  took  part  with the  Lacedaemonians  at  first ;  afterwards  all  the  Achaeans joined  them*\  Beyond  the  borders  of  the  Peloponnese, the  Megarians,  Phocians,  Locrians,  Boeotians,  Ambraciots,
+Leucadians,  and  Anactorians  were  their  allies.  Of  these the  Corinthians,  Megarians,  Sicyonians,  Pellenians,
+Eleans,  Ambraciots,  and  Leucadians  provided  a  navy,  the
+Boeotians,  Phocians,  and  Locrians  furnished  cavalry,  the other  states  only  infantry.  The  allies  of  the  Athenians were  Chios,  Lesbos,  Plataea,  the  Messeniansof  Naupactus, the  greater  part  of  Acarnania,  Corcyra,  Zacynthus,  and cities  in  many  other  countries  which  were  their  tributaries.
+There  was  the  maritime  region  of  Caria,  the  adjacent
+Dorian  peoples,  Ionia,  the  Hellespont,  the  Thracian  coast, the  islands  that  lie  to  the  east  within  the  line  of  Peloponnesus and  Crete,  including  all  the  Cyclades  with  the exception  of  Melos  and  Thera.  Chios,  Lesbos,  and
+Corcyra  furnished  a  navy ;  the  rest,  land  forces  and  money.
 Thus  much  concerning  the  two  confederacies,  and  the character  of  their  respective  forces. 10  Immediately  after  the  affair  at  Plataea  the  Lacedae-The  Lacedaemonians  monians  Sent  round  word  to  their
 summon  their  allies  to    Peloponnesian  and  other  allies,  bidding
 
@@ -4870,7 +5054,8 @@ on  the  march.  But  they,  would  not  admit  him  to  the assembly,  nor  eve
 
 12,  13]  THE    LAST   ENVOY  FROM  SPARTA  III
 
-eating  with  any  one.  When  he  arrived  at  the  Athenian  B.C.  431. frontier,  and  was  about  to  leave  them,  he  uttered  these  *  ^'  ^' words :  ^  This  day  will  be  to  the  Hellenes  the  beginning of  great  sorrows.'  On  the  return  of  the  herald  to  the camp  Archidamus  learned  that  the  Athenians  were  not  as yet  at  all  in  the  mood  to  yield  ;  so  at  last  he  moved forward  his  army  and  prepared  to  enter  Attica.  The Boeotians  who  had  sent  their  contingent  of  two-thirds,  including their  cavalry,  to  the  Peloponnesian  army,  marched to  Plataea  with  the  remainder  of  their  forces  and  wasted the  country.
+eating  with  any  one.  When  he  arrived  at  the  Athenian  B.C.  431. frontier,  and  was  about  to  leave  them,  he  uttered  these  *  ^'  ^' words :  ^  This  day  will  be  to  the  Hellenes  the  beginning of  great  sorrows.'  On  the  return  of  the  herald  to  the camp  Archidamus  learned  that  the  Athenians  were  not  as yet  at  all  in  the  mood  to  yield  ;  so  at  last  he  moved forward  his  army  and  prepared  to  enter  Attica.  The
+Boeotians  who  had  sent  their  contingent  of  two-thirds,  including their  cavalry,  to  the  Peloponnesian  army,  marched to  Plataea  with  the  remainder  of  their  forces  and  wasted the  country.
 
 While  the  Peloponnesians  were  gathering  at  the  Isthmus,  13
 and  were  still  on  their  way,  but  before       Pericles,    suspecting
@@ -4891,7 +5076,8 @@ service  the  fleet  in  which  lay  their  strength.     Their  allies
 
 112  THE   RESOURCES    OF  ATHENS  [ll
 
-B  C.  431.  should  be  kept  well  in  hand,  for  their  power  depended  on the  revenues  which  they  derived  from  them ;  military successes  were  generally  gained  by  a  wise  policy  and He  reminds  the Athe-  Command  of  money.  The  state  of  their mans  of  their  enormous  finances  was  encouraging  ;  they  had
+B  C.  431.  should  be  kept  well  in  hand,  for  their  power  depended  on the  revenues  which  they  derived  from  them ;  military successes  were  generally  gained  by  a  wise  policy  and
+He  reminds  the Athe-  Command  of  money.  The  state  of  their mans  of  their  enormous  finances  was  encouraging  ;  they  had
 wealth  and  miutary  and    ^^  ^^  average  six  hundred  talents  ^  of
 
 naval  resources,  telling         .  Y
@@ -4906,7 +5092,9 @@ in  the  Acropolis  six  thousand  talents  of  coined  silver.  (The whole  amo
 
 14,15]    THE   ATHENIANS    REMOVE   INTO    THE    CITY     1 13
 
-heavy  arms.  The  Phaleric  wall  extended  four  miles  from Phalerum  to  the  city  walls :  the  portion  of  the  city  wall which  was  guarded  was  somewhat  less  than  five  miles  ; that  between  the  Long  Wall  and  the  Phaleric  requiring  no guard.  The  Long  Walls  running  down  to  the  Piraeus were  rather  more  than  four  and  a  half  miles  in  length  ;  the outer  only  was  guarded.  The  whole  circuit  of  the  Piraeus and  of  Munychia  was  not  quite  seven  miles,  of  which  half required  a  guard.  The  Athenian  cavalry,  so  Pericles pointed  out,  numbered  twelve  hundred,  including  mounted archers ;  the  foot-archers,  sixteen  hundred  ;  of  triremes fit  for  service  the  city  had  three  hundred. — The  forces  of various  kinds  which  Athens  possessed  at  the  commencement of  the  war,  when  the  first  Peloponnesian  invasion was  impending,  cannot  be  estimated  at  less. — To  these Pericles  added  other  arguments,  such  as  he  was  fond  of using,  which  were  intended  to  prove  to  the  Athenians  that victory  was  certain.
+heavy  arms.  The  Phaleric  wall  extended  four  miles  from
+Phalerum  to  the  city  walls :  the  portion  of  the  city  wall which  was  guarded  was  somewhat  less  than  five  miles  ; that  between  the  Long  Wall  and  the  Phaleric  requiring  no guard.  The  Long  Walls  running  down  to  the  Piraeus were  rather  more  than  four  and  a  half  miles  in  length  ;  the outer  only  was  guarded.  The  whole  circuit  of  the  Piraeus and  of  Munychia  was  not  quite  seven  miles,  of  which  half required  a  guard.  The  Athenian  cavalry,  so  Pericles pointed  out,  numbered  twelve  hundred,  including  mounted archers ;  the  foot-archers,  sixteen  hundred  ;  of  triremes fit  for  service  the  city  had  three  hundred. — The  forces  of various  kinds  which  Athens  possessed  at  the  commencement of  the  war,  when  the  first  Peloponnesian  invasion was  impending,  cannot  be  estimated  at  less. — To  these
+Pericles  added  other  arguments,  such  as  he  was  fond  of using,  which  were  intended  to  prove  to  the  Athenians  that victory  was  certain.
 
 The  citizens  were  persuaded,  and  brought  into  the  city  14
 their  children  and  wives,  their  house-      The  citizens  Jollowing
@@ -4947,14 +5135,17 @@ VOL.   I.  I
 114  THE   EARLY  DAYS    OF  ATHENS  [ll
 
 went  to  war  with  him,  as  the  Eleusinians  under  Eumolpus with  Erectheus.  But  when  Theseus  came  to  the  throne, he,  being  a  powerful  as  well  as  a  wise  ruler,  among other  improvements  in  the  administration  of  the  country, dissolved  the  councils  and  separate  governments,  and united  all  the  inhabitants  of  Attica  in  the  present  city, establishing  one  council  and  town  hall.  They  continued to  live  on  their  own  lands,  but  he  compelled  them  to resort  to  Athens  as  their  metropolis,  and  henceforward they'^  were  all  inscribed  in  the  roll  of  her  citizens'^.
-A  great  city  thus  arose  which  was  handed  down  by Theseus  to  his  descendants,  and  from  his  day  to  this the  Athenians  have  regularly  celebrated  the  national festival  of  the  Synoecia,  or  ^  union  of  the  communes  '  in honour  of  the  Goddess  Athene.
+A  great  city  thus  arose  which  was  handed  down  by
+Theseus  to  his  descendants,  and  from  his  day  to  this the  Athenians  have  regularly  celebrated  the  national festival  of  the  Synoecia,  or  ^  union  of  the  communes  '  in honour  of  the  Goddess  Athene.
 
 Before  his  time,  what  is  now  the  Acropolis   and  the
 Small  extent  of  the   ground  lying  under  it  to  the  south  was
 ancient  city.  the  city.     Many  reasons  may  be  urged
 
-in  proof  of  this  statement : — The  temples  of  Athene  and of  other  divinities  are  situated  in  the  Acropolis  itself,  and those  which  are  not  lie  chiefly  thereabouts  ;  the  temples of  Olympian  Zeus,  for  example,  and  of  the  Pythian  Apollo, and  the  temple  of  Earth  and  of  Dionysus  in  the  Marshes, in  honour  of  whom  the  more  ancient  Dionysia  are  celebrated on  the  twelfth  day  of  the  month  Anthesterion  ^y a  festival  which  also  continues  to  be  observed  by  the Ionian  descendants  of  the  Athenians.  In  the  same  quarter are  other  ancient  temples,  and  not  far  off  is  the  fountain now  called  Enneacrounos,  or  the  Nine  Conduits,  from  the form  given  to  it  by  the  tyrants,  but  originally,  before  the springs  were  covered  in,  Callirrhoe,  or  the  Fair  Stream.
-The  water  of  this  fountain  was  used  by  the  ancient Athenians  on  great  occasions,  it  being  near  the  original city;  and  at  marriage  rites  and  other  ceremonies  the
+in  proof  of  this  statement : — The  temples  of  Athene  and of  other  divinities  are  situated  in  the  Acropolis  itself,  and those  which  are  not  lie  chiefly  thereabouts  ;  the  temples of  Olympian  Zeus,  for  example,  and  of  the  Pythian  Apollo, and  the  temple  of  Earth  and  of  Dionysus  in  the  Marshes, in  honour  of  whom  the  more  ancient  Dionysia  are  celebrated on  the  twelfth  day  of  the  month  Anthesterion  ^y a  festival  which  also  continues  to  be  observed  by  the
+Ionian  descendants  of  the  Athenians.  In  the  same  quarter are  other  ancient  temples,  and  not  far  off  is  the  fountain now  called  Enneacrounos,  or  the  Nine  Conduits,  from  the form  given  to  it  by  the  tyrants,  but  originally,  before  the springs  were  covered  in,  Callirrhoe,  or  the  Fair  Stream.
+The  water  of  this  fountain  was  used  by  the  ancient
+Athenians  on  great  occasions,  it  being  near  the  original city;  and  at  marriage  rites  and  other  ceremonies  the
 custom  is  still  retained.     To  this  day  the  Acropolis  or
 
 '^  Or,  'all  paid  taxes  to  Athens.'  ^  February-March,
@@ -5023,13 +5214,16 @@ willing  to  hazard  their  lives  on  behalf  of  their  neighoours,
 Il8         PERICLES   RESTRAINS    THE  ATHENIANS  [ll
 
 and  so  there  would  be  a  division  in  the  Athenian  counsels.
-Such  was  the  motive  of  Archidamus  in  remaining  at Acharnae. 21  The  Athenians,  so  long  as  the  Lacedaemonians  were  in Rage  and  excitement  the  neighbourhood  of  Eleusis  and  the
+Such  was  the  motive  of  Archidamus  in  remaining  at
+Acharnae.
+21  The  Athenians,  so  long  as  the  Lacedaemonians  were  in Rage  and  excitement  the  neighbourhood  of  Eleusis  and  the
 of  the  Athenians.    Un-    plain  of  Thria,  entertained  a  hope  that
 
 popularity  of  Pericles.         .^^^    ^^^j^     ^^^^    ^^     further.       They
 
 remembered  how,   fourteen  years  before  ^,  the   Lacedae-
-monian king,  Pleistoanax  the  son  of  Pausanias,  invaded Attica  with  a  Peloponnesian  army,  and  how  after  advancing as  far  as  Eleusis  and  Thria  he  came  no  further,  but  re-
+monian king,  Pleistoanax  the  son  of  Pausanias,  invaded
+Attica  with  a  Peloponnesian  army,  and  how  after  advancing as  far  as  Eleusis  and  Thria  he  came  no  further,  but  re-
 treated.    And   indeed  this  retreat  was  the  cause  of  his
 exile  ;  for  he  was  thought  to  have  been  bribed.     But  when
 they  saw  the  army  in  the  neighbourhood  of  Acharnae,  and barely  seven  miles  from  the  city,  they  felt  the  presence  of
@@ -5055,7 +5249,8 @@ fident that  he  was  right  in  refusing  to  go  out,  would  not
 -23]  ATHENIAN   FLEET  SENT    OUT  II9
 
 summon  an  assembly  or  meeting  of  any  kind,  lest,  coming together  more  in  anger  than  in  pru-  He  refuses  to  comply dence,  they  might  take  some  false  step,  ^^^f^  ^^^^^  ivishes.
-He  maintained  a  strict  watch  over  the  city,  and  sought  to calm  the  irritation  as  far  as  he  could.  Meanwhile  he  sent out  horsemen  from  time  to  time  to  prevent  flying  parties finding  their  way  into  the  fields  near  the  city  and  doing mischief.  A  skirmish  took  place  at  Phrygia  between  one of  the  divisions  of  the  Athenian  horse  Skirmish  at  Phrycyia, assisted  by  their  Thessalian  allies  on  in  which  the  Athenians the  one  hand,  and  the  Boeotian  cavalry  ^''^  worsted. on  the  other,  in  which  the  Athenians  and  Thessalians  were at  least  a  match  for  their  opponents,  until,  the  Boeotian infantry  coming  up  to  support  the  horse,  they  were  compelled to  fly.  The  Athenians  and  Thessalians  lost  a  few men,  but  recovered  their  bodies  on  the  same  day  without asking  for  a  truce.  On  the  morrow  the  Peloponnesians raised  a  trophy.  The  forces  which  the  Thessalians  brought to  the  aid  of  the  Athenians,  according  to  the  terms  of  their old  alliance  %  consisted  of  Larissaeans,  Pharsalians, Cranonians,  Pyrasians,  Gyrtonians,  and  Pheraeans.  The leaders  of  the  Larissaeans  were  Polymedes  and  Aristonous, one  from  each  of  the  two  leading  factions  of  their  city ;  the Pharsalians  were  commanded  by  Meno.  The  forces  of the  other  cities  had  likewise  generals  of  their  own.
+He  maintained  a  strict  watch  over  the  city,  and  sought  to calm  the  irritation  as  far  as  he  could.  Meanwhile  he  sent out  horsemen  from  time  to  time  to  prevent  flying  parties finding  their  way  into  the  fields  near  the  city  and  doing mischief.  A  skirmish  took  place  at  Phrygia  between  one of  the  divisions  of  the  Athenian  horse  Skirmish  at  Phrycyia, assisted  by  their  Thessalian  allies  on  in  which  the  Athenians the  one  hand,  and  the  Boeotian  cavalry  ^''^  worsted. on  the  other,  in  which  the  Athenians  and  Thessalians  were at  least  a  match  for  their  opponents,  until,  the  Boeotian infantry  coming  up  to  support  the  horse,  they  were  compelled to  fly.  The  Athenians  and  Thessalians  lost  a  few men,  but  recovered  their  bodies  on  the  same  day  without asking  for  a  truce.  On  the  morrow  the  Peloponnesians raised  a  trophy.  The  forces  which  the  Thessalians  brought to  the  aid  of  the  Athenians,  according  to  the  terms  of  their old  alliance  %  consisted  of  Larissaeans,  Pharsalians,
+Cranonians,  Pyrasians,  Gyrtonians,  and  Pheraeans.  The leaders  of  the  Larissaeans  were  Polymedes  and  Aristonous, one  from  each  of  the  two  leading  factions  of  their  city ;  the Pharsalians  were  commanded  by  Meno.  The  forces  of the  other  cities  had  likewise  generals  of  their  own.
 
 When  the  Peloponnesians  found  that  the  Athenians  did  23 not  come  out  to  meet  them,  they  moved
 
@@ -5078,7 +5273,8 @@ hoplites  and  four  hundred  archers  ;  they  were  under  the
 
 I20  BR  A  SWA  S    SAFES    METHONE  [ll
 
-command  of  Carcinus  the  son  of  Xenotimus,  Proteas  the son  of  Epicles,  and  Socrates  the  son  of  Antigenes.  After the  departure  of  the  fleet  the  Peloponnesians  remained  in Attica  as  long  as  their  provisions  lasted,  and  then,  taking a  new  route,  retired  through  Boeotia.  In  passing  b}^ Oropus  they  wasted  the  country  called  Peiraike  '\  inhabited by  the  Oropians,  who  are  subjects  of  the  Athenians.  On their  return  to  Peloponnesus  the  troops  dispersed  to  their several  cities.
+command  of  Carcinus  the  son  of  Xenotimus,  Proteas  the son  of  Epicles,  and  Socrates  the  son  of  Antigenes.  After the  departure  of  the  fleet  the  Peloponnesians  remained  in Attica  as  long  as  their  provisions  lasted,  and  then,  taking a  new  route,  retired  through  Boeotia.  In  passing  b}^
+Oropus  they  wasted  the  country  called  Peiraike  '\  inhabited by  the  Oropians,  who  are  subjects  of  the  Athenians.  On their  return  to  Peloponnesus  the  troops  dispersed  to  their several  cities.
 
 24  When  they  had  retreated,  the  Athenians  posted  guards
 
@@ -5106,7 +5302,10 @@ a  Reading  with  the  MSS.  r7]v  yrjv  ttjv  IliipaiK-qr.     Cp.  iii.  91  m
 
 24-27]  EXPULSION    OF    THE   A  EG  IN  E  TANS  121
 
-with  a  hundred  hoplites.  He  dashed  through  the  scattered parties  of  Athenian  troops,  whose  attention  was  occupied with  the  fortress,  and  threw  himself  into  Methone,  suffering a  slight  loss ;  he  thus  saved  the  place.  The  exploit  was publicly  acknowledged  at  Sparta,  Brasidas  being  the  first Spartan  who  obtained  this  distinction  in  the  war.  The Athenians,  proceeding  on  their  voyage,  ravaged  the territory  of  Pheia  in  Elis  for  two  days,  and  defeated  three hundred  chosen  men  from  the  vale  of  Elis,  as  well  as some  Elean  perioeci  from  the  neighbourhood  of  Pheia  who came  to  the  rescue.  But  a  violent  storm  arose,  and  there was  no  harbour  in  which  the  fleet  could  find  shelter;  so the  greater  part  of  the  army  re-embarked  and  sailed  round the  promontory  called  Ichthys  towards  the  harbour  of Pheia.  Meanwhile  the  Messenians  and  others  who  were unable  to  get  on  board  marched  by  land  and  captured Pheia.  The  fleet  soon  sailed  into  the  harbour  and  took them  up ;  they  then  evacuated  Pheia  and  put  to  sea.  By this  time  the  main  army  of  the  Eleans  had  arrived  ;  whereupon the  Athenians  proceeded  on  their  way  to  other  places, which  they  ravaged.
+with  a  hundred  hoplites.  He  dashed  through  the  scattered parties  of  Athenian  troops,  whose  attention  was  occupied with  the  fortress,  and  threw  himself  into  Methone,  suffering a  slight  loss ;  he  thus  saved  the  place.  The  exploit  was publicly  acknowledged  at  Sparta,  Brasidas  being  the  first Spartan  who  obtained  this  distinction  in  the  war.  The
+Athenians,  proceeding  on  their  voyage,  ravaged  the territory  of  Pheia  in  Elis  for  two  days,  and  defeated  three hundred  chosen  men  from  the  vale  of  Elis,  as  well  as some  Elean  perioeci  from  the  neighbourhood  of  Pheia  who came  to  the  rescue.  But  a  violent  storm  arose,  and  there was  no  harbour  in  which  the  fleet  could  find  shelter;  so the  greater  part  of  the  army  re-embarked  and  sailed  round the  promontory  called  Ichthys  towards  the  harbour  of
+Pheia.  Meanwhile  the  Messenians  and  others  who  were unable  to  get  on  board  marched  by  land  and  captured
+Pheia.  The  fleet  soon  sailed  into  the  harbour  and  took them  up ;  they  then  evacuated  Pheia  and  put  to  sea.  By this  time  the  main  army  of  the  Eleans  had  arrived  ;  whereupon the  Athenians  proceeded  on  their  way  to  other  places, which  they  ravaged.
 
 About  the  same  time  the  Athenians  sent  thirty  ships  to  26 cruise  off  Locris,  having  an  eye  also  to  Thir(y  ships  are  sent the  safety  of  Euboea.  Cleopompus  the  ^o  Locris. son  of  Cleinias  was  their  commander.  He  made  descents on  the  Locrian  coast  and  ravaged  various  places.  He  also captured  Thronium,  taking  hostages  of  the  inhabitants,  and at  Alope  defeated  the  Locrians  who  came  to  defend  the place.
 
@@ -5128,7 +5327,8 @@ out.     The  Lacedaemonians  gave  the  Aeginetan  exiles  the
 
 122  EXPULSION   OF   THE  AEGINETANS  [ll
 
-town  of  Thyrea  to  occupy  and  the  adjoining  country  to cultivate,  partly  in  order  to  annoy  the  Athenians,  partly out  of  gratitude  to  the  Aeginetans,  who  had  done  them good  service  at  the  time  of  the  earthquake  and  the  revolt of  the  Helots.  The  Thyrean  territory  is  a  strip  of  land coming  down  to  the  sea  on  the  borders  of  Argolis  and Laconia.  There  some  of  them  found  a  home;  others dispersed  over  Hellas.
+town  of  Thyrea  to  occupy  and  the  adjoining  country  to cultivate,  partly  in  order  to  annoy  the  Athenians,  partly out  of  gratitude  to  the  Aeginetans,  who  had  done  them good  service  at  the  time  of  the  earthquake  and  the  revolt of  the  Helots.  The  Thyrean  territory  is  a  strip  of  land coming  down  to  the  sea  on  the  borders  of  Argolis  and
+Laconia.  There  some  of  them  found  a  home;  others dispersed  over  Hellas.
 
 28  During  the  same  summer,  at  the  beginning  of  the  lunar
 r  ;.^      r,,  month  (apparently  the  only  time  when
@@ -5182,15 +5382,18 @@ Nymphodorus  came  to  Athens,  nego-    nian  citizen :  Pa-diccas
 
 ,     ,  ...  •  1      r-'     1  1     is  also  reconciled.
 
-tiated  the  alliance  with  bitalces,  and got  his  son  Sadocus  enrolled  an  Athenian  citizen.  He also  undertook  to  terminate  the  war  in  Chalcidice, promising  that  he  would  persuade  Sitalces  to  send  the Athenians  an  army  of  Thracian  horsemen  and  targeteers.
-He  further  reconciled  Perdiccas  with  the  Athenians,  and persuaded  them  to  restore  Therme  to  him^.  Whereupon Perdiccas  joined  the  Athenian  army  under  Phormio  ^^  and with  him  fought  against  the  Chalcidians.  Thus  Sitalces the  son  of  Teres  king  of  Thrace,  and  Perdiccas  son  of Alexander  king  of  Macedonia,  entered  into  the  Athenian alliance.
+tiated  the  alliance  with  bitalces,  and got  his  son  Sadocus  enrolled  an  Athenian  citizen.  He also  undertook  to  terminate  the  war  in  Chalcidice, promising  that  he  would  persuade  Sitalces  to  send  the
+Athenians  an  army  of  Thracian  horsemen  and  targeteers.
+He  further  reconciled  Perdiccas  with  the  Athenians,  and persuaded  them  to  restore  Therme  to  him^.  Whereupon
+Perdiccas  joined  the  Athenian  army  under  Phormio  ^^  and with  him  fought  against  the  Chalcidians.  Thus  Sitalces the  son  of  Teres  king  of  Thrace,  and  Perdiccas  son  of Alexander  king  of  Macedonia,  entered  into  the  Athenian alliance.
 
 The  Athenians,  in  the  hundred  ships  which  were  still  30
 cruising    about     Peloponnesus,     took       ^j^^  Athenians  cap.
 
 Sollium,     a      town     belonging      to     the     tnre  Sollinm  and  Asta-
 
-Corinthians,  which  they  handed  over  cus,  and  gain  over  Ceto  the  Palaereans  of  Acarnania,  giving  ^  ^  ^^"^' to  them  alone  of  the  Acarnanians  the  right  of  occupying the  city  and  country.  They  also  stormed  the  town  of Astacus,  and  driving  out  Evarchus  who  was  tyrant  there, added  it  to  the  Athenian  confederacy.  They  next  sailed to  the  island  of  Cephallenia,  which  they  gained  over  without fighting.  The  island  lies  over  against  Acarnania  and Leucas,  and  contains  four  cities  inhabited  by  the  Paleans,
+Corinthians,  which  they  handed  over  cus,  and  gain  over  Ceto  the  Palaereans  of  Acarnania,  giving  ^  ^  ^^"^' to  them  alone  of  the  Acarnanians  the  right  of  occupying the  city  and  country.  They  also  stormed  the  town  of
+Astacus,  and  driving  out  Evarchus  who  was  tyrant  there, added  it  to  the  Athenian  confederacy.  They  next  sailed to  the  island  of  Cephallenia,  which  they  gained  over  without fighting.  The  island  lies  over  against  Acarnania  and Leucas,  and  contains  four  cities  inhabited  by  the  Paleans,
 
 "^  i.e.  is  called  Teres,  not  Tereus.
 ^  Cp.  i.  61  init.  c  Cp.  i.  64  med.
@@ -5207,12 +5410,16 @@ march  into  the  Megarid   ^i^nd  of  Pencles  the  son  of  Xanthippus.
 
 and  ravage  the  country .     ,r^,        .    .        .         -,         ,       ,  1       1   *
 
-1  he  Athenian  ileet  had  reached  Aegina on  its  way  home,  and  when  the  commanders  heard  that the  whole  armed  force  of  the  city  was  in  Megara,  they sailed  thither  and  joined  them.  This  was  the  largest army  which  the  Athenians  ever  had  in  one  place;  for  the city  was  still  in  her  full  strength,  and  had  not  as  yet suffered  from  the  plague.  The  Athenians  themselves numbered  not  less  than  ten  thousand  hoplites,  exclusive of  the  remaining  three  thousand  who  were  engaged  at Potidaea.  A  force  of  metic  hoplites  amounting  to  at  least three  thousand  took  part  in  the  invasion,  and  also  a  large number  of  light-armed  troops.  After  ravaging  the  greater part  of  the  country  they  retired.  They  repeated  the invasion,  sometimes  with  cavalry,  sometimes  with  the whole  Athenian  army,  every  year  during  the  war  until Nisaea  was  taken  «.
+1  he  Athenian  ileet  had  reached  Aegina on  its  way  home,  and  when  the  commanders  heard  that the  whole  armed  force  of  the  city  was  in  Megara,  they sailed  thither  and  joined  them.  This  was  the  largest army  which  the  Athenians  ever  had  in  one  place;  for  the city  was  still  in  her  full  strength,  and  had  not  as  yet suffered  from  the  plague.  The  Athenians  themselves numbered  not  less  than  ten  thousand  hoplites,  exclusive of  the  remaining  three  thousand  who  were  engaged  at
+Potidaea.  A  force  of  metic  hoplites  amounting  to  at  least three  thousand  took  part  in  the  invasion,  and  also  a  large number  of  light-armed  troops.  After  ravaging  the  greater part  of  the  country  they  retired.  They  repeated  the invasion,  sometimes  with  cavalry,  sometimes  with  the whole  Athenian  army,  every  year  during  the  war  until
+Nisaea  was  taken  «.
 
 32  At  the  end  of  this  summer  the  island  of  Atalante,  which
 The  Athenians  fortify    Hes   off  the    coast    of   the    Opuntian
 
-the  island  of  Atalante.  Locnans  and  had  hitherto  been  uninhabited, was  fortified  and  made  a  guard-station  by  the Athenians.  They  wanted  to  prevent  pirates  sailing  from Opus  and  other  places  in  Locris  and  plundering  Euboea.
+the  island  of  Atalante.  Locnans  and  had  hitherto  been  uninhabited, was  fortified  and  made  a  guard-station  by  the
+Athenians.  They  wanted  to  prevent  pirates  sailing  from
+Opus  and  other  places  in  Locris  and  plundering  Euboea.
 Such  were  the  events  which  occurred  during  the  remainder of  the  summer  after  the  Peloponnesians  had  retired  from Attica.
 
 33  The  Corinthians  re-  DuHngthe  following  winter,  Evarchus store  the  tyrant  Evar-  the  Acarnanian,  desiring  to  be  restored
@@ -5227,7 +5434,10 @@ feated.  hundred  hoplites  and  reinstate  him,  he
 
 31-34]  PUBLIC  FUNERAL  AT  ATHENS  125
 
-himself  hiring  some  mercenaries.  Of  this  expedition Euphamidas  the  son  of  Aristonymus,  Timoxenus  the  son of  Timocrates,  and  Eumachus  the  son  of  Chrysis,  were the  commanders.  They  sailed  to  Astacus,  and  restored Evarchus ;  they  then  tried  to  gain  over  certain  other towns  on  the  coast  of  Acarnania ;  but,  failing  in  their attempt,  they  proceeded  homewards.  Touching  at Cephallenia  on  their  voyage,  they  made  a  descent  on  the country  of  the  Cranians,  but  being  entrapped  by  means  of a  pretended  agreement,  and  then  unexpectedly  attacked, they  lost  a  part  of  their  forces ;  at  length,  not  without a  severe  struggle,  they  put  to  sea  again  and  returned home.
+himself  hiring  some  mercenaries.  Of  this  expedition
+Euphamidas  the  son  of  Aristonymus,  Timoxenus  the  son of  Timocrates,  and  Eumachus  the  son  of  Chrysis,  were the  commanders.  They  sailed  to  Astacus,  and  restored
+Evarchus ;  they  then  tried  to  gain  over  certain  other towns  on  the  coast  of  Acarnania ;  but,  failing  in  their attempt,  they  proceeded  homewards.  Touching  at
+Cephallenia  on  their  voyage,  they  made  a  descent  on  the country  of  the  Cranians,  but  being  entrapped  by  means  of a  pretended  agreement,  and  then  unexpectedly  attacked, they  lost  a  part  of  their  forces ;  at  length,  not  without a  severe  struggle,  they  put  to  sea  again  and  returned home.
 
 During   the   same  winter,  in    accordance   with    an    old  34
 national  custom,   the  funeral  of  those        -ri     a^j     ■         ?
@@ -5654,7 +5864,9 @@ looks  tovv^ards  Peloponnesus,  and  afterwards  that  situated towards  Euboea
 
 Before,  however,  the  Peloponnesians  had  left  the  plain  56 and  moved  forward  into  the  coast  lands  he  had  begun  to equip  an  expedition  of  a  hundred  ships  against  Peloponnesus. When  all  was  ready  he  put  to  sea,  having  on board  four  thousand  Athenian  hoplites  and  three  hundred cavalry  conveyed  in  horse  transports  which  the  Athenians then  constructed  for  the  first  time  out  of  their  old  ships.
 The  Chians  and  Lesbians  joined  them  with  fifty  vessels.
-The  expedition  did  not  actually  put  to  sea  until  the Peloponnesians  had  reached  the  coast  lands.  Arriving  at Epidaurus  in  Peloponnesus  the  Athenians  devastated  most of  the  country  and  attacked  the  city,  which  at  one  time they  were  in  hopes  of  taking,  but  did  not  quite  succeed.
+The  expedition  did  not  actually  put  to  sea  until  the
+Peloponnesians  had  reached  the  coast  lands.  Arriving  at
+Epidaurus  in  Peloponnesus  the  Athenians  devastated  most of  the  country  and  attacked  the  city,  which  at  one  time they  were  in  hopes  of  taking,  but  did  not  quite  succeed.
 Setting  sail  again  they  ravaged  the  territory  of  Troezen, Halieis,  and  Hermione,  which  are  all  places  on  the  coast of  Peloponnesus.  Again  putting  off  they  came  to  Prasiae, a  small  town  on  the  coast  of  Laconia,  ravaged  the  country, and  took  and  plundered  the  place.  They  then  returned home  and  found  that  the  Peloponnesians  had  also  returned and  were  no  longer  in  Attica.
 
 All  the  time  during  which  the  Peloponnesians  remained  57 in  the  country  and  the  armament  of  the  The  Peloponnesians Athenians  continued  at  sea  the  plague  leave  Attica  after  a  stay was  raging  both  among  the  troops  and  ^■^^*'^y  ^^y^' in  the  city.  The  fear  which  it  inspired  was  said  to  have induced  the  enemy  to  leave  Attica  sooner  than  they intended;  for  they  heard  from  deserters  that  the  disease
@@ -5721,7 +5933,8 @@ jected.    They  turn  upon    Jay  heavy  upon  the  Athenians,  a  change
 
 Pericles.     His  defence.  ^i     •  ...        rj^^  t  i  j
 
-came  over  their  spirit,  iney  blamed Pericles  because  he  had  persuaded  them  to  go  to  war, declaring  that  he  was  the  author  of  their  troubles ;  and they  were  anxious  to  come  to  terms  with  the  Lacedaemonians. Accordingly  envoys  were  despatched  to  Sparta, but  they  met  with  no  success.  And  now,  being  completely
+came  over  their  spirit,  iney  blamed
+Pericles  because  he  had  persuaded  them  to  go  to  war, declaring  that  he  was  the  author  of  their  troubles ;  and they  were  anxious  to  come  to  terms  with  the  Lacedaemonians. Accordingly  envoys  were  despatched  to  Sparta, but  they  met  with  no  success.  And  now,  being  completely
 at   their  wits*  end,  they  turned  upon  Pericles.     He  saw
 
 **  Cp.  i.  64  med.  '^  Cp.  i.  59,  61  init.
@@ -5744,7 +5957,8 @@ of    fortitude    in    misfortune.     In     my    iJj^t  I/^cts  wise  loyal
 "^      disinterested^  when  you
 
 judgment  it  would  be  better  for  in-  consented  to  the  war, dividuals  themselves  that  the  citizens  why  should  you  attack should  suffer  and  the  state  flourish  '^^'^'^w? than  that  the  citizens  should  flourish  and  the  state  suffer.
-A  private  man,  however  successful  in  his  own  dealings,  if his  country  perish  is  involved  in  her  destruction  ;  but  if  he be  an  unprosperous  citizen  of  a  prosperous  city  he  is  much more  likely  to  recover.  Seeing  then  that  states  can  bear the  misfortunes  of  individuals,  but  individuals  cannot  bear the  misfortunes  of  the  state,  let  us  all  stand  by  our  countr}' and  not  do  what  you  are  doing  now,  who  because  you  are stunned  by  your  private  calamities  are  letting  go  the  hope of  saving  the  state,  and  condemning  not  only  me  who advised,  but  yourselves  who  consented  to,  the  war.  Yet I  with  whom  you  are  so  angry  venture  to  say  of  myself, that  I  am  as  capable  as  anyone  of  devising  and  explaining a  sound  policy ;  and  that  I  am  a  lover  of  my  country,  and incorruptible.  Now  a  man  may  have  a  policy  which  he cannot  clearly  expound,  and  then  he  might  as  well  have none  at  all ;  or  he  may  possess  both  ability  and  eloquence, but  if  he  is  disloyal  to  his  country  he  cannot,  like  a  true man,  speak  in  her  interest ;  or  again  he  may  be  unable  to resist  a  bribe,  and  then  all  his  other  good  qualities  will  be
+A  private  man,  however  successful  in  his  own  dealings,  if his  country  perish  is  involved  in  her  destruction  ;  but  if  he be  an  unprosperous  citizen  of  a  prosperous  city  he  is  much more  likely  to  recover.  Seeing  then  that  states  can  bear the  misfortunes  of  individuals,  but  individuals  cannot  bear the  misfortunes  of  the  state,  let  us  all  stand  by  our  countr}' and  not  do  what  you  are  doing  now,  who  because  you  are stunned  by  your  private  calamities  are  letting  go  the  hope of  saving  the  state,  and  condemning  not  only  me  who advised,  but  yourselves  who  consented  to,  the  war.  Yet
+I  with  whom  you  are  so  angry  venture  to  say  of  myself, that  I  am  as  capable  as  anyone  of  devising  and  explaining a  sound  policy ;  and  that  I  am  a  lover  of  my  country,  and incorruptible.  Now  a  man  may  have  a  policy  which  he cannot  clearly  expound,  and  then  he  might  as  well  have none  at  all ;  or  he  may  possess  both  ability  and  eloquence, but  if  he  is  disloyal  to  his  country  he  cannot,  like  a  true man,  speak  in  her  interest ;  or  again  he  may  be  unable  to resist  a  bribe,  and  then  all  his  other  good  qualities  will  be
 sold  for  money.     If,  when  you  determined  to  go  to  war.
 
 144  SPEECH    OF  PERICLES  [n
@@ -5764,7 +5978,8 @@ sorrozvs,  and  think  only    deserving  of  blame.     For  my  own  part,
 
 of  the  public  good.  ^  ,  i  i        i
 
-1  am  the  same  man  and  stand  where I  did.  But  you  are  changed  ;  for  you  have  been  driven by  misfortune  to  recall  the  consent  which  you  gave  when you  were  yet  unhurt,  and  to  think  that  my  advice  was wrong  because  your  own  characters  are  weak.  The  pain is  present  and  comes  home  to  each  of  you,  but  the  good  is as  yet  unrealised  by  any  one  ;  and  your  minds  have  not the  strength  to  persevere  in  your  resolution,  now  that a  great  reverse  has  overtaken  you  unawares.  Anything which  is  sudden  and  unexpected  and  utterly  beyond calculation,  such  a  disaster  for  instance  as  this  plague coming  upon  other  misfortunes,  enthralls  the  spirit  of a  man.  Nevertheless,  being  the  citizens  of  a  great  city  and educated  in  a  temper  of  greatness,  you  should  not  succumb to  calamities  however  overwhelming,  or  darken  the  lustre of  your  fame.  For  if  men  hate  the  presumption  of  those who  claim  a  reputation  to  which  they  have  no  right,  they equally  condemn  the  faint-heartedness  of  those  who  fall below  the  glory  which  is  their  own.  You  should  lose  the sense  of  your  private  sorrows  and  cling  to  the  deliverance of  the  state.
+1  am  the  same  man  and  stand  where
+I  did.  But  you  are  changed  ;  for  you  have  been  driven by  misfortune  to  recall  the  consent  which  you  gave  when you  were  yet  unhurt,  and  to  think  that  my  advice  was wrong  because  your  own  characters  are  weak.  The  pain is  present  and  comes  home  to  each  of  you,  but  the  good  is as  yet  unrealised  by  any  one  ;  and  your  minds  have  not the  strength  to  persevere  in  your  resolution,  now  that a  great  reverse  has  overtaken  you  unawares.  Anything which  is  sudden  and  unexpected  and  utterly  beyond calculation,  such  a  disaster  for  instance  as  this  plague coming  upon  other  misfortunes,  enthralls  the  spirit  of a  man.  Nevertheless,  being  the  citizens  of  a  great  city  and educated  in  a  temper  of  greatness,  you  should  not  succumb to  calamities  however  overwhelming,  or  darken  the  lustre of  your  fame.  For  if  men  hate  the  presumption  of  those who  claim  a  reputation  to  which  they  have  no  right,  they equally  condemn  the  faint-heartedness  of  those  who  fall below  the  glory  which  is  their  own.  You  should  lose  the sense  of  your  private  sorrows  and  cling  to  the  deliverance of  the  state.
 
 62  'As  to  your  sufferings  in  the  war,  if  you  fear  that  they may  be  very  great  and  after  all  fruitless,  I  have  shown  you already  over  and  over  again  that  such  a  fear  is  groundless.
 If  you  are  still  unsatisfied  I  will  indicate  ^one  element  of
@@ -5947,7 +6162,8 @@ money  and  join  in  the  war.  They  went  first  of  all  to Sitalces  son  o
 
 66-68]  JVAR  BETWEEN  AMBRACIA  AND  AMPHILOCHIA  151
 
-an  Athenian  citizen  ^,  to  deliver  the  envoys  into  their  hands, that  they  might  not  find  their  way  to  the  King  and  so injure  a  city  which  was  in  some  degree  his  own.  He  consented, and,  sending  a  body  of  men  with  Learchus  and Ameiniades,  before  they  embarked,  as  they  were  on  their way  through  Thrace  to  the  vessel  in  which  they  were  going to  cross  the  Hellespont,  seized  them;  they  were  then,  in accordance  with  the  orders  of  Sadocus,  handed  over  to  the Athenian  envoys,  who  conveyed  them  to  Athens.  On  the very  day  of  their  arrival  the  Athenians,  fearing  that  Aristeus, whom  they  considered  to  be  the  cause  of  all  their  troubles at  Potidaea  and  in  Chalcidice,  would  do  them  still  further mischief  if  he  escaped,  put  them  all  to  death  without  trial and  without  hearing  what  they  wanted  to  say ;  they  then threw  their  bodies  down  precipices.  They  considered that  they  had  a  right  to  retaliate  on  the  Lacedaemonians, who  had  begun  by  treating  in  the  same  way  the  traders of  the  Athenians  and  their  allies  when  they  caught  their vessels  off  the  coast  of  Peloponnesus.  For  at  the  commencement of  the  war,  all  whom  the  Lacedaemonians captured  at  sea  were  treated  by  them  as  enemies  and indiscriminately  slaughtered,  whether  they  were  allies  of the  Athenians  or  neutrals.
+an  Athenian  citizen  ^,  to  deliver  the  envoys  into  their  hands, that  they  might  not  find  their  way  to  the  King  and  so injure  a  city  which  was  in  some  degree  his  own.  He  consented, and,  sending  a  body  of  men  with  Learchus  and
+Ameiniades,  before  they  embarked,  as  they  were  on  their way  through  Thrace  to  the  vessel  in  which  they  were  going to  cross  the  Hellespont,  seized  them;  they  were  then,  in accordance  with  the  orders  of  Sadocus,  handed  over  to  the Athenian  envoys,  who  conveyed  them  to  Athens.  On  the very  day  of  their  arrival  the  Athenians,  fearing  that  Aristeus, whom  they  considered  to  be  the  cause  of  all  their  troubles at  Potidaea  and  in  Chalcidice,  would  do  them  still  further mischief  if  he  escaped,  put  them  all  to  death  without  trial and  without  hearing  what  they  wanted  to  say ;  they  then threw  their  bodies  down  precipices.  They  considered that  they  had  a  right  to  retaliate  on  the  Lacedaemonians, who  had  begun  by  treating  in  the  same  way  the  traders of  the  Athenians  and  their  allies  when  they  caught  their vessels  off  the  coast  of  Peloponnesus.  For  at  the  commencement of  the  war,  all  whom  the  Lacedaemonians captured  at  sea  were  treated  by  them  as  enemies  and indiscriminately  slaughtered,  whether  they  were  allies  of the  Athenians  or  neutrals.
 
 About  the  end  of  the  same  summer  the  Ambraciots,  68 with  a  large  Barbarian  force  which  TheAmbradotsmake they  had  called  out,  made  war  upon  war  without  su  cess  upthe  Amphilochian  Argos  and  upon  Am-  ^'^  ^^'^  Amphihchian philochia.  The  original  cause  of  their  '^''^ enmity  against  the  Argives  was  as  follows  : — The  Amphilochian territory  had  been  occupied  and  the  city  founded by  Amphilochus  the  son  of  Amphiaraus,  who  on  returning home  after  the  Trojan  War  was  dissatisfied  at  the  state  of Argos.  He  fixed  the  site  on  the  shore  of  the  Ambracian Gulf,  and  called  the  new  city  by  the  name  of  his  native
 place ;   it  was   the   greatest   city   in   that   region,  and    its
@@ -5956,8 +6172,12 @@ place ;   it  was   the   greatest   city   in   that   region,  and    its
 
 152  PHORMIO   AT  NA  UP  ACT  US  [ll
 
-inhabitants  were  the  most  powerful  community.  Many generations  afterwards,  these  Amphilochians  in  a  time  of distress  invited  their  neighbours  the  Ambraciots  to  join  in the  settlement;  and  from  them  they  first  learned  the  Hellenic language  which  they  now  speak  ;  the  other  Amphilochians are  Barbarians.  After  a  while  the  Ambraciots  drove  out the  Amphilochian  Argives  and  themselves  took  possession of  the  city.  The  expelled  Amphilochians  placed  themselves under  the  protection  of  the  Acarnanians^  and  both together  called  in  the  Athenians^  who  sent  them  a  fleet  of thirty  ships  under  the  command  of  Phormio.  When Phormio  arrived,  they  stormed  Argos,  and  sold  the Ambraciots  into  slavery ;  and  the  Amphilochians  and Acarnanians  dwelt  together  in  the  place.  The  alliance between  the  Acarnanians  and  Athenians  then  first  began.
-The  hatred  of  the  Ambraciots  towards  the  Amphilochian Argives  commenced  with  the  enslavement  of  their  countrymen ;  and  now  when  the  war  offered  an  opportunity  they invaded  their  territory,  accompanied  by  the  Chaonians and  some  others  of  the  neighbouring  Barbarians.  They came  as  far  as  Argos  and  made  themselves  masters  of  the country;  but  not  being  able  to  take  the  city  by  assault they  returned,  and  the  several  tribes  dispersed  to  their own  homes.  Such  were  the  events  of  the  summer.
+inhabitants  were  the  most  powerful  community.  Many generations  afterwards,  these  Amphilochians  in  a  time  of distress  invited  their  neighbours  the  Ambraciots  to  join  in the  settlement;  and  from  them  they  first  learned  the  Hellenic language  which  they  now  speak  ;  the  other  Amphilochians are  Barbarians.  After  a  while  the  Ambraciots  drove  out the  Amphilochian  Argives  and  themselves  took  possession of  the  city.  The  expelled  Amphilochians  placed  themselves under  the  protection  of  the  Acarnanians^  and  both together  called  in  the  Athenians^  who  sent  them  a  fleet  of thirty  ships  under  the  command  of  Phormio.  When
+Phormio  arrived,  they  stormed  Argos,  and  sold  the
+Ambraciots  into  slavery ;  and  the  Amphilochians  and
+Acarnanians  dwelt  together  in  the  place.  The  alliance between  the  Acarnanians  and  Athenians  then  first  began.
+The  hatred  of  the  Ambraciots  towards  the  Amphilochian
+Argives  commenced  with  the  enslavement  of  their  countrymen ;  and  now  when  the  war  offered  an  opportunity  they invaded  their  territory,  accompanied  by  the  Chaonians and  some  others  of  the  neighbouring  Barbarians.  They came  as  far  as  Argos  and  made  themselves  masters  of  the country;  but  not  being  able  to  take  the  city  by  assault they  returned,  and  the  several  tribes  dispersed  to  their own  homes.  Such  were  the  events  of  the  summer.
 69      In  the  following  winter  the  Athenians  sent  twenty  ships
 
 on  an  expedition  round  Peloponnesus.
@@ -5983,7 +6203,8 @@ vasions  of  Attica   did    not   make    the      .       ,,        „  .
 
 mans  blame  iheir gene-
 
-Athenians  withdraw ;  and  they  had  no  rah  for  giving  easy more  food.  When  they  had  been  re-  ierms, duced  to  such  straits  as  actually  in  some  cases  to  feed  on human  flesh,  they  entered  into  communications  with  the Athenian  generals,  Xenophon  the  son  of  Euripides,  Hestiodorus  the  son  of  Aristocleides,  and  Phanomachus  the  son of  Callimachus,  to  whom  the  siege  had  been  entrusted.
+Athenians  withdraw ;  and  they  had  no  rah  for  giving  easy more  food.  When  they  had  been  re-  ierms, duced  to  such  straits  as  actually  in  some  cases  to  feed  on human  flesh,  they  entered  into  communications  with  the
+Athenian  generals,  Xenophon  the  son  of  Euripides,  Hestiodorus  the  son  of  Aristocleides,  and  Phanomachus  the  son of  Callimachus,  to  whom  the  siege  had  been  entrusted.
 They,  seeing  that  the  army  was  suffering  from  the  exposed situation,  and  considering  that  the  city  had  already  spent two  thousand  talents^  on  the  siege,  accepted  the  terms proposed.  The  Potidaeans,  with  their  wives  and  their children,  and  likewise  the  foreiga  troops  ^,  were  to  come out  of  the  city,  the  men  with  one  garment,  the  women  with two,  and  they  were  allowed  a  certain  fixed  sum  of  money for  their  journey.  So  they  came  out  under  a  safe-conduct, and  went  into  Chalcidice,  or  wherever  they  could  find a  home.  But  the  Athenians  blamed  the  generals  for coming  to  terms  without  their  authority,  thinking  that  they could  have  made  the  city  surrender  at  discretion.  Soon afterwards  they  sent  thither  colonists  of  their  own.  Such were  the  events  of  the  winter.  And  so  ended  the  second year  in  the  Peloponnesian  War  of  which  Thucydides  wrote the  history.
 
 In  the  following  summer  the  Peloponnesians  and  their  71
@@ -6097,7 +6318,8 @@ work  this  would  be  the  speediest  way    '>"  «^^->\  '"''^^'  -^''^"'
 
 _,  .  the  mound.
 
-of  taking  the  place.  So  they  cut  timber from  Cithaeron  and  built  on  either  side  of  the  intended mound  a  frame  of  logs  placed  cross-wise  in  order  that  the material  might  not  scatter.  Thither  they  carried  wood, stones,  earth,  and  anything  which  would  fill  up  the  vacant space.  They  continued  raising  the  mound  seventy  days and  seventy  nights  Vv^ithout  intermission  ;  the  army  was divided  into  relays,  and  one  party  worked  while  the  other slept  and  ate.  The  Lacedaemonian  officers  who  commanded the  contingents  of  the  allies  stood  over  them  and kept  them  at  work.  The  Plataeans,  seeing  the  mound rising,  constructed  a  wooden  frame,  which  they  set  upon the  top  of  their  own  wall  opposite  the  mound  ;  in  this  they inserted  bricks,  which  they  took  from  the  neighbouring houses ;  the  wood  served  to  strengthen  and  bind  the structure  together  as  it  increased  in  height ;  they  also hung  curtains  of  skins  and  hides  in  front ;  these  were designed  to  protect  the  wood-work  and  the  workers,  and shield  them  against  blazing  arrows.  The  wooden  wall rose  high,  but  the  mound  rose  quickly  too.  Then  the Plataeans  had  a  new  device ; — they  made  a  hole  in  that part  of  the  wall  against  which  the  mound  pressed  and drew  in  the  earth.
+of  taking  the  place.  So  they  cut  timber from  Cithaeron  and  built  on  either  side  of  the  intended mound  a  frame  of  logs  placed  cross-wise  in  order  that  the material  might  not  scatter.  Thither  they  carried  wood, stones,  earth,  and  anything  which  would  fill  up  the  vacant space.  They  continued  raising  the  mound  seventy  days and  seventy  nights  Vv^ithout  intermission  ;  the  army  was divided  into  relays,  and  one  party  worked  while  the  other slept  and  ate.  The  Lacedaemonian  officers  who  commanded the  contingents  of  the  allies  stood  over  them  and kept  them  at  work.  The  Plataeans,  seeing  the  mound rising,  constructed  a  wooden  frame,  which  they  set  upon the  top  of  their  own  wall  opposite  the  mound  ;  in  this  they inserted  bricks,  which  they  took  from  the  neighbouring houses ;  the  wood  served  to  strengthen  and  bind  the structure  together  as  it  increased  in  height ;  they  also hung  curtains  of  skins  and  hides  in  front ;  these  were designed  to  protect  the  wood-work  and  the  workers,  and shield  them  against  blazing  arrows.  The  wooden  wall rose  high,  but  the  mound  rose  quickly  too.  Then  the
+Plataeans  had  a  new  device ; — they  made  a  hole  in  that part  of  the  wall  against  which  the  mound  pressed  and drew  in  the  earth.
 
 The  Peloponnesians  discovered  what  they  were  doing,  76
 and  threw  into  the  gap  clay  packed  in        This  plan  being  de-
@@ -6147,7 +6369,8 @@ they  took  clay  for  the  bricks,  were  formed  both  on  the inner  and  the
 
 l6o  EXPEDITION   AGAINST   CH A  LCI  DICE         '        [ll
 
-with  the  rest  of  their  unserviceable  population.  Those who  remained  during  the  siege  were  four  hundred  PlataeanS;  eighty  Athenians,  and  a  hundred  and  ten  women  to make  bread.  These  were  their  exact  numbers  when  the siege  began.  There  was  no  one  else,  slave  or  freeman, within  the  walls.  In  such  sort  was  the  blockade  of Plataea  completed.
+with  the  rest  of  their  unserviceable  population.  Those who  remained  during  the  siege  were  four  hundred  PlataeanS;  eighty  Athenians,  and  a  hundred  and  ten  women  to make  bread.  These  were  their  exact  numbers  when  the siege  began.  There  was  no  one  else,  slave  or  freeman, within  the  walls.  In  such  sort  was  the  blockade  of
+Plataea  completed.
 79      During  the   same   summer,  when  the  corn  was  in  full
 
 ear,  and  about  the  time  of  the  attack  on
@@ -6201,15 +6424,20 @@ daemonians  would  loin  with  them  and    ,        7   c.    .
 **  towards  btratiis.
 
 attack  the  enemy  both  by  sea  and  land, the  Acarnanians  on  the  sea-coast  would  be  unable  to  assist the  inland  tribes,  and  they  might  easily  conquer  Acarnania.
-Zacynthus  and  Cephallenia  would  then  fall  into  their hands,  and  the  Athenian  fleet  would  not  so  easily  sail round  Peloponnesus.  They  might  even  hope  to  take Naupactus.  The  Lacedaemonians  agreed,  and  at  once despatched  Cnemus,  who  was  still  admiraL'^,  with  the thousand  hoplites  in  a  few  ships ;  they  ordered  the  rest  of the  allied  navy  to  get  ready  and  at  once  sail  to  Leucas.
-The  interests  of  the  Ambraciots  were  zealously  supported by  Corinth,  their  mother  city.  The  fleet  which  was  to come  from  Corinth,  Sicyon,  and  the  adjacent  places  was long  in  preparation ;  but  the  contingent  from  Leucas, Anactorium,  and  Ambracia  was  soon  equipped,  and  waited at  Leucas.  Undiscovered  by  Phormio,  the  commander  of the  twenty  Athenian  ships  which  were  keeping  guard  at
+Zacynthus  and  Cephallenia  would  then  fall  into  their hands,  and  the  Athenian  fleet  would  not  so  easily  sail round  Peloponnesus.  They  might  even  hope  to  take
+Naupactus.  The  Lacedaemonians  agreed,  and  at  once despatched  Cnemus,  who  was  still  admiraL'^,  with  the thousand  hoplites  in  a  few  ships ;  they  ordered  the  rest  of the  allied  navy  to  get  ready  and  at  once  sail  to  Leucas.
+The  interests  of  the  Ambraciots  were  zealously  supported by  Corinth,  their  mother  city.  The  fleet  which  was  to come  from  Corinth,  Sicyon,  and  the  adjacent  places  was long  in  preparation ;  but  the  contingent  from  Leucas,
+Anactorium,  and  Ambracia  was  soon  equipped,  and  waited at  Leucas.  Undiscovered  by  Phormio,  the  commander  of the  twenty  Athenian  ships  which  were  keeping  guard  at
 
 "  Cp.  ii.  66.
 VOL.  I.  M
 
 1 62      THE  PELOPONNESTANS  INVADE  ACARNANIA         [ll
 
-Naupactus,  Cnemus  and  his  thousand  hoplites  crossed  the sea  and  began  to  make  preparations  for  the  land  expedition. Of  Hellenes  he  had  in  his  army  Ambraciots, Leucadians,  Anactorians,  and  the  thousand  Peloponnesians whom  he  brought  with  him,— of  Barbarians  a  thousand Chaonians,  who,  having  no  king,  were  led  by  Photyus and  Nicanor,  both  of  the  governing  family  and  holding  the presidency  for  a  year.  With  the  Chaonians  came  the Thesprotians,  who,  like  them,  have  no  king.  A  Molossian and  Atintanian  force  was  led  by  Sabylinthus,  the  guardian of  Tharypas  the  king,  who  was  still  a  minor ;  the  Paravaeans  were  led  by  their  king  Oroedus,  and  were  accompanied by  a  thousand  Orestians  placed  at  the  disposal of  Oroedus  by  their  king  Antiochus.  Perdiccas  also, unknown  to  the  Athenians,  sent  a  thousand  Macedonians, who  arrived  too  late.  With  this  army  Cnemus,  not  waiting for  the  ships  from  Corinth,  began  his  march.  They  passed through  the  Argive  territory  and  plundered  Limnaea,  an unwalled  village.  At  length  they  approached  Stratus, which  is  the  largest  city  in  Acarnania,  thinking  that,  if they  could  take  it,  the  other  places  would  soon  come  over to  them.
+Naupactus,  Cnemus  and  his  thousand  hoplites  crossed  the sea  and  began  to  make  preparations  for  the  land  expedition. Of  Hellenes  he  had  in  his  army  Ambraciots,
+Leucadians,  Anactorians,  and  the  thousand  Peloponnesians whom  he  brought  with  him,— of  Barbarians  a  thousand
+Chaonians,  who,  having  no  king,  were  led  by  Photyus and  Nicanor,  both  of  the  governing  family  and  holding  the presidency  for  a  year.  With  the  Chaonians  came  the
+Thesprotians,  who,  like  them,  have  no  king.  A  Molossian and  Atintanian  force  was  led  by  Sabylinthus,  the  guardian of  Tharypas  the  king,  who  was  still  a  minor ;  the  Paravaeans  were  led  by  their  king  Oroedus,  and  were  accompanied by  a  thousand  Orestians  placed  at  the  disposal of  Oroedus  by  their  king  Antiochus.  Perdiccas  also, unknown  to  the  Athenians,  sent  a  thousand  Macedonians, who  arrived  too  late.  With  this  army  Cnemus,  not  waiting for  the  ships  from  Corinth,  began  his  march.  They  passed through  the  Argive  territory  and  plundered  Limnaea,  an unwalled  village.  At  length  they  approached  Stratus, which  is  the  largest  city  in  Acarnania,  thinking  that,  if they  could  take  it,  the  other  places  would  soon  come  over to  them.
 8i      The  Acarnanians,  seeing  that  a  great  army  had  invaded
 
 their  territory,  and  that  the  enemy  was
@@ -6235,7 +6463,8 @@ towards  btratus,  intending  to  encamp near  and  try  negotiations ;  if  the
 
 81,82]  BATTLE    OF  STRATUS  163
 
-right  wing  were  the  Leucadians,  Anactorians,  and  their auxiliaries ;  on  the  left  was  Cnemus  with  the  Peloponnesians  and  Ambraciots.  The  three  divisions  were a  long  way  apart,  and  at  times  not  even  in  sight  of  one another.  The  Hellenic  troops  maintained  order  on  the march  and  kept  a  look  out,  until  at  length  they  found a  suitable  place  in  which  to  encamp ;  the  Chaonians, confident  in  themselves,  and  having  a  great  military reputation  in  that  part  of  the  country,  would  not  stop  to encamp,  but  they  and  the  other  Barbarians  rushed  on  at full  speed,  hoping  to  take  the  place  by  storm  and appropriate  to  themselves  the  glory  of  the  action.  The Stratians  perceiving  their  approach  in  time,  and  thinking that,  if  they  could  overcome  them  before  the  others arrived,  the  Hellenic  forces  would  not  be  so  ready  to attack  them,  set  ambuscades  near  the  city.  When  they were  quite  close,  the  troops  came  out  of  the  city  and  from the  ambuscades  and  fell  upon  them  hand  to  hand.  Whereupon the  Chaonians  were  seized  with  a  panic  and  many  of them  perished ;  the  other  Barbarians,  seeing  them  giwQ way,  no  longer  stood  their  ground,  but  took  to  flight.
+right  wing  were  the  Leucadians,  Anactorians,  and  their auxiliaries ;  on  the  left  was  Cnemus  with  the  Peloponnesians  and  Ambraciots.  The  three  divisions  were a  long  way  apart,  and  at  times  not  even  in  sight  of  one another.  The  Hellenic  troops  maintained  order  on  the march  and  kept  a  look  out,  until  at  length  they  found a  suitable  place  in  which  to  encamp ;  the  Chaonians, confident  in  themselves,  and  having  a  great  military reputation  in  that  part  of  the  country,  would  not  stop  to encamp,  but  they  and  the  other  Barbarians  rushed  on  at full  speed,  hoping  to  take  the  place  by  storm  and appropriate  to  themselves  the  glory  of  the  action.  The
+Stratians  perceiving  their  approach  in  time,  and  thinking that,  if  they  could  overcome  them  before  the  others arrived,  the  Hellenic  forces  would  not  be  so  ready  to attack  them,  set  ambuscades  near  the  city.  When  they were  quite  close,  the  troops  came  out  of  the  city  and  from the  ambuscades  and  fell  upon  them  hand  to  hand.  Whereupon the  Chaonians  were  seized  with  a  panic  and  many  of them  perished ;  the  other  Barbarians,  seeing  them  giwQ way,  no  longer  stood  their  ground,  but  took  to  flight.
 Neither  of  the  Hellenic  divisions  knew  of  the  battle; the  Chaonians  were  far  in  advance  of  them,  and  were thought  to  have  hurried  on  because  they  wanted  to choose  a  place  for  their  camp.  At  length  the  Barbarians in  their  flight  broke  in  upon  their  lines ;  they  received them,  and  the  two  divisions  uniting  during  that  day remained  where  they  were,  the  men  of  Stratus  not  coming to  close  quarters  with  them,  because  the  other  Acarnanians had  not  as  yet  arrived,  but  slinging  at  them  from  a  distance and  distressing  them  greatly.  For  they  could  not  move a  step  without  their  armour.  Now  the  Acarnanians  are famous  for  their  skill  in  slinging.
 
 When  night  came  on,  Cnemus  withdrew  his   army  in  82
@@ -6297,12 +6526,14 @@ the  point  of  charging.  But  they  had  «^^«^^  f^'^^  "'"^  ^  ^^'^- been 
 
 l66  WRATH    OF   THE   LACEDAEMONIANS  [ll
 
-enemy,  began  by  sinking  one  of  the  admirals*  vessels,  and then  wherever  they  went  made  havoc  of  them  ;  at  last  such was  the  disorder  that  no  one  any  longer  thought  of resisting,  but  the  whole  fleet  fled  away  to  Patrae  and Dyme  in  Achaea.  The  Athenians  pursued  them,  captured twelve  ships,  and  taking  on  board  most  of  their  crews, sailed  away  to  Molycrium.  They  set  up  a  trophy  on Rhium,  and  having  there  dedicated  a  ship  to  Poseidon, retired  to  Naupactus.  The  Peloponnesians  likewise,  with the  remainder  of  their  fleet,  proceeded  quickly  along  the coast  from  Dyme  and  Patrae  to  Cyllene,  where  the  Eleans have  their  docks.  Cnemus  with  the  ships  from  Leucas, which  should  have  been  joined  by  these,  arrived  after  the battle  of  Stratus  at  Cyllene. ^5  The  Lacedaemonians  at  home  now  sent  to  the  fleet  three The  Lacedaemonians  Commissioners,  Timocrates,  Brasidas,
+enemy,  began  by  sinking  one  of  the  admirals*  vessels,  and then  wherever  they  went  made  havoc  of  them  ;  at  last  such was  the  disorder  that  no  one  any  longer  thought  of resisting,  but  the  whole  fleet  fled  away  to  Patrae  and Dyme  in  Achaea.  The  Athenians  pursued  them,  captured twelve  ships,  and  taking  on  board  most  of  their  crews, sailed  away  to  Molycrium.  They  set  up  a  trophy  on
+Rhium,  and  having  there  dedicated  a  ship  to  Poseidon, retired  to  Naupactus.  The  Peloponnesians  likewise,  with the  remainder  of  their  fleet,  proceeded  quickly  along  the coast  from  Dyme  and  Patrae  to  Cyllene,  where  the  Eleans have  their  docks.  Cnemus  with  the  ships  from  Leucas, which  should  have  been  joined  by  these,  arrived  after  the battle  of  Stratus  at  Cyllene. ^5  The  Lacedaemonians  at  home  now  sent  to  the  fleet  three The  Lacedaemonians  Commissioners,  Timocrates,  Brasidas,
 send  Brasidas  and  two    and    Lycophron,    to   advise    Cnemus.
 
 othersioadviseCnemus.     y^^   ^^^   ^^j^   ^^^^  ^^  ^^^^^  COntHve  to
 
-fight  again  and  be  more  successful ;  he  should  not  allow a  few  ships  to  keep  him  off  the  sea.  The  recent  sea-fight had  been  the  first  attempt  of  the  Lacedaemonians,  and  they were  quite  amazed  and  could  not  imagine  that  their  own fleet  was  so  inferior  to  that  of  the  enemy.  They  suspected that  there  had  been  cowardice,  not  considering  that  the Athenians  were  old  sailors  and  that  they  were  only beginners  ^'^.  So  they  despatched  the  commissioners  in a  rage.  On  their  arrival  they  and  Cnemus  sent  round  to the  allied  cities  for  ships,  and  equipped  for  action  those which  were  on  the  spot.  Phormio  likewise  sent  home The  Athenians  send  messengers  to  announce  the  victory, reinforcements  to  Phor-  and  at  the  Same  time  to  inform  the mio,  but  order  them  to  Athenians  of  the  preparations  which
+fight  again  and  be  more  successful ;  he  should  not  allow a  few  ships  to  keep  him  off  the  sea.  The  recent  sea-fight had  been  the  first  attempt  of  the  Lacedaemonians,  and  they were  quite  amazed  and  could  not  imagine  that  their  own fleet  was  so  inferior  to  that  of  the  enemy.  They  suspected that  there  had  been  cowardice,  not  considering  that  the Athenians  were  old  sailors  and  that  they  were  only beginners  ^'^.  So  they  despatched  the  commissioners  in a  rage.  On  their  arrival  they  and  Cnemus  sent  round  to the  allied  cities  for  ships,  and  equipped  for  action  those which  were  on  the  spot.  Phormio  likewise  sent  home
+The  Athenians  send  messengers  to  announce  the  victory, reinforcements  to  Phor-  and  at  the  Same  time  to  inform  the mio,  but  order  them  to  Athenians  of  the  preparations  which
 go  o    re  ejus.  ^^^    enemy    were    making.     He    told
 
 them  to  send  him  immediately  as  large  a  reinforcement  as
@@ -6312,7 +6543,8 @@ possible,  for  he  might  have  to  fight  any  day.     They  sent
 
 85,86]  PREPARATIONS  FOR  A  SECOND  ENGAGEMENT   167
 
-him  twenty  ships,  but  ordered  the  commander  of  them  to go  to  Crete  first ;  for  Nicias  of  Gortys  in  Crete,  who  was the  proxenus  of  the  Athenians,  had  induced  them  to  send a  fleet  against  Cydonia,  a  hostile  town  which  he  promised to  reduce.  But  he  really  invited  them  to  please  the Polichnitae,  who  are  neighbours  of  the  Cydoniatae.  So the  Athenian  commander  took  the  ships,  went  to  Crete, and  joined  the  Polichnitae  in  ravaging  the  lands  of  the Cydoniatae ;  there,  owing  to  contrary  winds  and  bad weather,  a  considerable  time  was  wasted.
+him  twenty  ships,  but  ordered  the  commander  of  them  to go  to  Crete  first ;  for  Nicias  of  Gortys  in  Crete,  who  was the  proxenus  of  the  Athenians,  had  induced  them  to  send a  fleet  against  Cydonia,  a  hostile  town  which  he  promised to  reduce.  But  he  really  invited  them  to  please  the
+Polichnitae,  who  are  neighbours  of  the  Cydoniatae.  So the  Athenian  commander  took  the  ships,  went  to  Crete, and  joined  the  Polichnitae  in  ravaging  the  lands  of  the Cydoniatae ;  there,  owing  to  contrary  winds  and  bad weather,  a  considerable  time  was  wasted.
 
 While  the  Athenians  were  detained  in  Crete  the  Pelo-  86
 ponnesians   at    Cyllene,    equipped    for        ^n,     r^  1
@@ -6328,12 +6560,15 @@ ponnesian  army  had  gone  to  co-operate  ^  ,r
 
 ^  .  .  sacan  Gulf.
 
-with  them.  Phormio  also  coasted along  to  the  Molycrian  Rhium  and  anchored  outside the  gulf  with  the  twenty  ships  which  had  fought  in  the previous  engagement.  This  Rhium  was  friendly  to  the Athenians ;  there  is  another  Rhium  on  the  opposite  coast in  Peloponnesus ;  the  space  between  them,  which  is rather  less  than  a  mile,  forms  the  mouth  of  the  Crisaean Gulf.  When  the  Peloponnesians  saw  that  the  Athenians had  come  to  anchor,  they  likewise  anchored  with  seventyseven  ships  at  the  Rhium  which  is  in  Achaia,  not  far from  Panormus  where  their  land  forces  were  stationed.
+with  them.  Phormio  also  coasted along  to  the  Molycrian  Rhium  and  anchored  outside the  gulf  with  the  twenty  ships  which  had  fought  in  the previous  engagement.  This  Rhium  was  friendly  to  the
+Athenians ;  there  is  another  Rhium  on  the  opposite  coast in  Peloponnesus ;  the  space  between  them,  which  is rather  less  than  a  mile,  forms  the  mouth  of  the  Crisaean Gulf.  When  the  Peloponnesians  saw  that  the  Athenians had  come  to  anchor,  they  likewise  anchored  with  seventyseven  ships  at  the  Rhium  which  is  in  Achaia,  not  far from  Panormus  where  their  land  forces  were  stationed.
 For  six  or  seven  days  the  two  fleets  lay  opposite  one another,  and  were  busy  in  practising  and  getting  ready for  the  engagement — the  one  resolved  not  to  sail  into the  open  sea,  fearing  a  recurrence  of  their  disaster, the  other  not  to  sail  into  the  strait,  because  the  confined space  was  favourable  to  their  enemies.  At  length  Cnemus,  Brasidas,  and  the  other  Peloponnesian  generals determined  to  bring  on  an  engagement  at  once,  and not  wait  until  the  Athenians  too  received  their  reinforcements. So  they  assembled  their  soldiers  and,  seeing that  they  were  generally  dispirited  at  their  former  defeat
 
 1 68       SPEECH  OF  PELOPONNESIAN  COMMANDERS  [ll
 
-and  reluctant  to  fight,  encouraged  them  in  the  following words : — 87  '  The  late  sea-fight,  Peloponnesians,  may  have  made You  are  terrified  by  some  of  you  anxious  about  the  one our  late  mishap.  But  which  is  impending,  but  it  really  affords
+and  reluctant  to  fight,  encouraged  them  in  the  following words : —
+87  '  The  late  sea-fight,  Peloponnesians,  may  have  made
+You  are  terrified  by  some  of  you  anxious  about  the  one our  late  mishap.  But  which  is  impending,  but  it  really  affords
 you  were  then  unpre-    ^^  j^gt    ground    for   alarm.      In   that
 
 pared.      Your  superior  .  ,  .,
@@ -6441,7 +6676,8 @@ for  the  enemy's  shore,  and  '  &c.
 172  EXPLOIT   OF  AN  ATHENIAN   SHIP  [ll
 
 shore  to  its  aid.  He,  when  he  saw  them  weighing  anchor, was  alarmed,  as  they  anticipated,  for  the  safety  of  the town,  which  was  undefended.  Against  his  will  and  in great  haste  he  embarked  and  sailed  along  the  shore ;  the land  forces  of  the  Messenians  followed.  The  Peloponnesians,  seeing  that  the  enemy  were  in  single  file  and  were already  within  the  gulf  and  close  to  land,  which  was  exactly what  they  wanted,  at  a  given  signal  suddenly  brought  their ships  round,  and  the  whole  line  faced  the  Athenians  and bore  down  upon  them,  every  ship  rowing  at  the  utmost speed,  for  they  hoped  to  cut  off  all  the  Athenian  fleet.
-Eleven  vessels  which  were  in  advance  evaded  the  sudden turn  of  the  Peloponnesians,  and  rowed  past  their  right wing  into  the  open  water ;  but  they  caught  the  rest,  forced them  aground,  and  disabled  them.  All  the  sailors  who  did not  swim  out  of  them  were  slain.  Some  of  the  empty ships  they  fastened  to  their  own  and  began  to  tow  away ; one  they  had  already  taken  with  the  crew,  but  others  were saved  by  the  Messenians,  who  came  to  the  rescue,  dashed armed  as  they  were  into  the  sea,  boarded  them,  and, fighting  from  their  decks  when  they  were  being  already towed  away,  finally  recovered  them. 91  While  in  this  part  of  the  engagement  the  Lacedae-The  Lacedaemonians  monians  had  the  victory  and  routed  the
+Eleven  vessels  which  were  in  advance  evaded  the  sudden turn  of  the  Peloponnesians,  and  rowed  past  their  right wing  into  the  open  water ;  but  they  caught  the  rest,  forced them  aground,  and  disabled  them.  All  the  sailors  who  did not  swim  out  of  them  were  slain.  Some  of  the  empty ships  they  fastened  to  their  own  and  began  to  tow  away ; one  they  had  already  taken  with  the  crew,  but  others  were saved  by  the  Messenians,  who  came  to  the  rescue,  dashed armed  as  they  were  into  the  sea,  boarded  them,  and, fighting  from  their  decks  when  they  were  being  already towed  away,  finally  recovered  them. 91  While  in  this  part  of  the  engagement  the  Lacedae-
+The  Lacedaemonians  monians  had  the  victory  and  routed  the
 chase  the  eleven^  Athe-    Athenian  ships,  their  twenty  vessels  on
 
 nian  ships,   ivhich  had     ,1         •    1  -       •  •        .1         1
@@ -6467,14 +6703,17 @@ resist,  for  they  had  made  mistakes  and    ^'''  ^^^^^-^.^^^  ^«"^  «
 
 ,,      .  ^     .  ^     ,  complete  victory.
 
-were  all  in  confusion,  but  ned  to Panormus,  whence  they  had  put  to  sea.  The  Athenians pursued  them,  took  six  of  their  ships  which  were  nearest to  them,  and  recovered  their  own  ships  which  the  Peloponnesians had  originally  disabled  and  taken  in  tow  near the  shore.  The  crews  of  the  captured  vessels  were  either slain  or  made  prisoners.  Timocrates  the  Lacedaemonian  ^ was  on  board  the  Leucadian  ship  which  went  down  near the  merchant  vessel ;  when  he  saw  the  ship  sinking  he killed  himself;  the  body  was  carried  into  the  harbour  of Naupactus.  The  Athenians  then  retired  and  raised a  trophy  on  the  place  from  which  they  had  just  sailed  out to  their  victory.  They  took  up  the  bodies  and  wrecks which  were  floating  near  their  own  shore,  and  gave  back to  the  enemy,  under  a  flag  of  truce,  those  which  belonged to  them.  The  Lacedaemonians  also  set  up  a  trophy  of  the victory  which  they  had  gained  over  the  ships  destroyed  by them  near  the  shore  ;  the  single  ship  which  they  took  they dedicated  on  the  Achaean  Rhium,  close  to  the  trophy.
+were  all  in  confusion,  but  ned  to
+Panormus,  whence  they  had  put  to  sea.  The  Athenians pursued  them,  took  six  of  their  ships  which  were  nearest to  them,  and  recovered  their  own  ships  which  the  Peloponnesians had  originally  disabled  and  taken  in  tow  near the  shore.  The  crews  of  the  captured  vessels  were  either slain  or  made  prisoners.  Timocrates  the  Lacedaemonian  ^ was  on  board  the  Leucadian  ship  which  went  down  near the  merchant  vessel ;  when  he  saw  the  ship  sinking  he killed  himself;  the  body  was  carried  into  the  harbour  of Naupactus.  The  Athenians  then  retired  and  raised a  trophy  on  the  place  from  which  they  had  just  sailed  out to  their  victory.  They  took  up  the  bodies  and  wrecks which  were  floating  near  their  own  shore,  and  gave  back to  the  enemy,  under  a  flag  of  truce,  those  which  belonged to  them.  The  Lacedaemonians  also  set  up  a  trophy  of  the victory  which  they  had  gained  over  the  ships  destroyed  by them  near  the  shore  ;  the  single  ship  which  they  took  they dedicated  on  the  Achaean  Rhium,  close  to  the  trophy.
 Then,  fearing  the  arrival  of  the  Athenian  reinforcements, they  sailed  away  at  nightfall  to  the  Crisaean  Gulf  and  to
 
 ^  Cp.  ii.  85  init.
 
 174  THE   PIRAEUS   IN   DANGER  [il
 
-Corinth,  all  with  the  exception  of  the  Leucadians.  And not  long  after  their  retreat  the  twenty  Athenian  ships  from Crete,  which  ought  to  have  come  to  the  assistance  of Phormio  before  the  battle,  arrived  at  Naupactus.  So  the summer  ended. 93  Before  breaking  up  the  fleet  which  had  returned  to The  Peloponnesians  CoHnthand  the  Cdsaean  Gulf,  Cnemus,
+Corinth,  all  with  the  exception  of  the  Leucadians.  And not  long  after  their  retreat  the  twenty  Athenian  ships  from Crete,  which  ought  to  have  come  to  the  assistance  of
+Phormio  before  the  battle,  arrived  at  Naupactus.  So  the summer  ended. 93  Before  breaking  up  the  fleet  which  had  returned  to
+The  Peloponnesians  CoHnthand  the  Cdsaean  Gulf,  Cnemus,
 determine  fo  make  an    Brasidas,  and  the  Other  Peloponnesian
 
 aitenipt  on  ihe  Piraeus,  .„  ^  -i.    i     •  .  i        i        •
@@ -6506,9 +6745,13 @@ had  already  sailed   into   the    Piraeus ;    '''''\  ^^^  ^^'  Pehpon-
 
 ^,        ,     ,.    -    .  ,  T-..  ,  nesians  retire.
 
-the  beliei  m  the  Piraeus  was  that Salamis  had  been  taken  and  that  the  enemy  were  on  the point  of  sailing  into  the  harbour,  which,  if  they  had  been bolder,  they  might  easily  have  done,  and  no  wind  would have  prevented  them.  But  as  soon  as  day  dawned,  the Athenians,  coming  down  with  the  whole  strength  of  the city  to  the  Piraeus,  launched  their  ships  and,  embarking in  tumultuous  haste,  sailed  to  Salamis,  while  their  landforces  remained  and  guarded  the  Piraeus.  When  the Peloponnesians  saw  the  fleet  coming  they  sailed  quickly back  to  Nisaea,  but  not  until  they  had  ravaged  the  greater part  of  Salamis  and  taken  many  prisoners  and  much  spoil, as  well  as  the  three  ships  which  lay  off  the  fort  oi  Budorum.
+the  beliei  m  the  Piraeus  was  that
+Salamis  had  been  taken  and  that  the  enemy  were  on  the point  of  sailing  into  the  harbour,  which,  if  they  had  been bolder,  they  might  easily  have  done,  and  no  wind  would have  prevented  them.  But  as  soon  as  day  dawned,  the
+Athenians,  coming  down  with  the  whole  strength  of  the city  to  the  Piraeus,  launched  their  ships  and,  embarking in  tumultuous  haste,  sailed  to  Salamis,  while  their  landforces  remained  and  guarded  the  Piraeus.  When  the
+Peloponnesians  saw  the  fleet  coming  they  sailed  quickly back  to  Nisaea,  but  not  until  they  had  ravaged  the  greater part  of  Salamis  and  taken  many  prisoners  and  much  spoil, as  well  as  the  three  ships  which  lay  off  the  fort  oi  Budorum.
 There  was  some  apprehension  about  their  own  ships  ;  for they  had  long  been  lain  up  and  were  not  sea-worthy.
-Arriving  at  Megara  they  marched  back  again  to  Corinth, and  the  Athenians,  having  failed  to  overtake  them  in Salamis,  sailed  back  likewise.  Henceforth  they  kept more  careful  watch  over  the  Piraeus,  among  other  precautions closing  the  entrance  to  the  harbour.
+Arriving  at  Megara  they  marched  back  again  to  Corinth, and  the  Athenians,  having  failed  to  overtake  them  in
+Salamis,  sailed  back  likewise.  Henceforth  they  kept more  careful  watch  over  the  Piraeus,  among  other  precautions closing  the  entrance  to  the  harbour.
 
 About  the  same  time,  at  the  beginning  of  winter,  Sitalces  95 the  Odrysian,  the  son  of  Teres,  king  of
 
@@ -6525,12 +6768,14 @@ to   him   by   Perdiccas,   when,   being   hard  pressed  at  the
 
 176  THE  KINGDOM   OF  SITALCES  [ll
 
-beginning  of  the  war,  he  wanted  Sitalces  to  reconcile  him to  the  Athenians  a,  and  not  to  restore  and  place  on  the throne  his  brother  Philip,  who  was  his  enemy;  but  Perdiccas  did  not  keep  his  word.  The  other  was  a  promise which  Sitalces  had  himself  made  to  the  Athenians  when he  entered  into  alliance  with  them,  that  he  would  put  an end  to  their  war  with  the  Chalcidians.  For  these  two reasons  he  invaded  the  country,  taking  with  him  Amyntas the  son  of  Philip,  whom  he  intended  to  make  king  of Macedon,  and  also  certain  Athenian  envoys  who  had  just come  to  remind  him  of  his  engagement,  and  an  Athenian commander  Hagnon.  For  the  Athenians  on  their  part were  bound  to  assist  him  against  the  Chalcidians  with ships  and  with  as  large  an  army  as  they  could  provide. 96  Accordingly  Sitalces,  beginning  with  the  Odrysae,  made
+beginning  of  the  war,  he  wanted  Sitalces  to  reconcile  him to  the  Athenians  a,  and  not  to  restore  and  place  on  the throne  his  brother  Philip,  who  was  his  enemy;  but  Perdiccas  did  not  keep  his  word.  The  other  was  a  promise which  Sitalces  had  himself  made  to  the  Athenians  when he  entered  into  alliance  with  them,  that  he  would  put  an end  to  their  war  with  the  Chalcidians.  For  these  two reasons  he  invaded  the  country,  taking  with  him  Amyntas the  son  of  Philip,  whom  he  intended  to  make  king  of
+Macedon,  and  also  certain  Athenian  envoys  who  had  just come  to  remind  him  of  his  engagement,  and  an  Athenian commander  Hagnon.  For  the  Athenians  on  their  part were  bound  to  assist  him  against  the  Chalcidians  with ships  and  with  as  large  an  army  as  they  could  provide. 96  Accordingly  Sitalces,  beginning  with  the  Odrysae,  made
 ^,    ^         ^^.   ,       a   levy   of  all    his    Thracian   subjects
 
 1  he  forces  of  Sitalces.      ,       ,,.         ,
 
-dwellmg  between  Mount  Haemus  and Mount  Rhodope  as  far  as  the  shores  of  the  Euxine  and  of the  Hellespont.  Beyond  the  Haemus  he  made  a  levy  of the  Getae  and  of  all  the  tribes  lying  more  towards  the Euxine  on  this  side  of  the  Ister.  Now  the  Getae  and their  neighbours  border  on  the  Scythians,  and  are  equipped like  them,  for  they  are  all  horse-archers.  He  also  summoned to  his  standard  many  of  the  highland  Thracians, who  are  independent  and  carry  dirks ;  they  are  called  Dii, and  most  of  them  inhabit  Mount  Rhodope;  of  these  some were  attracted  by  pay,  while  others  came  as  volunteers.
+dwellmg  between  Mount  Haemus  and
+Mount  Rhodope  as  far  as  the  shores  of  the  Euxine  and  of the  Hellespont.  Beyond  the  Haemus  he  made  a  levy  of the  Getae  and  of  all  the  tribes  lying  more  towards  the Euxine  on  this  side  of  the  Ister.  Now  the  Getae  and their  neighbours  border  on  the  Scythians,  and  are  equipped like  them,  for  they  are  all  horse-archers.  He  also  summoned to  his  standard  many  of  the  highland  Thracians, who  are  independent  and  carry  dirks ;  they  are  called  Dii, and  most  of  them  inhabit  Mount  Rhodope;  of  these  some were  attracted  by  pay,  while  others  came  as  volunteers.
 He  further  called  out  the  Agrianians,  the  Laeaeans,  and the  other  Paeonian  nations  who  were  his  subjects.  These tribes  were  the  last  within  his  empire ;  they  extended  as far  as  the  Graaean  Paeonians  and  the  river  Strymon, which  rises  in  Mount  Scombrus  and  flows  through  the country  of  the  Graaeans  and  Laeaeans  ;  there  his  dominion
 ended    and   the    independent    Paeonians   began.      In   the
 
@@ -6556,7 +6801,8 @@ Sitalccs  and  his  army    When  he  had  Collected  his  army  and
 
 enter  Macedonia.  ^jg    preparations    wcre    complete    he
 
-marched  into  Macedonia,  passing  first  of  all  through  his own  territory,  and  then  through  Cercine,  a  desert  mountain which  lies  between  the  Sinti  and  the  Paeonians.  He  went by  the  road  which  he  had  himself  constructed  when  he made  his  expedition  against  the  Paeonians  and  cut  down the  forest.  As  he  left  the  Odrysian  territory  in  going through  the  mountain  he  had  on  the  right  hand  the Paeonians  and  on  the  left  hand  the  Sinti  and  Maedi ; on  quitting  the  mountain  he  arrived  at  Doberus  in  Paeonia.
+marched  into  Macedonia,  passing  first  of  all  through  his own  territory,  and  then  through  Cercine,  a  desert  mountain which  lies  between  the  Sinti  and  the  Paeonians.  He  went by  the  road  which  he  had  himself  constructed  when  he made  his  expedition  against  the  Paeonians  and  cut  down the  forest.  As  he  left  the  Odrysian  territory  in  going through  the  mountain  he  had  on  the  right  hand  the
+Paeonians  and  on  the  left  hand  the  Sinti  and  Maedi ; on  quitting  the  mountain  he  arrived  at  Doberus  in  Paeonia.
 He  lost  no  part  of  his  army  on  the  march,  except  by  sickness, but  rather  increased  it ;  for  many  of  the  independent Thracian  tribes  followed  him  of  their  own  accord  in  hopes of  plunder.  The  whole  number  of  his  forces  was  estimated at  a  hundred  and  fifty  thousand,  of  which  about  two-thirds were  infantry  and  the  rest  cavalry.  The  largest  part  of the  cavalry  was  furnished  by  the  Odrysae  themselves,  and the  next  largest  by  the  Getae.  Of  the  infantry,  those armed  with  dirks  who  came  from  the  independent  tribes of  Mount  Rhodope  were  the  most  warlike.  The  remainder of  the  army  was  a  mixed  multitude,  chiefly  formidable  from its  numbers.
 
 99  Having   mustered    at     Doberus,    they    made    ready   to
@@ -6584,8 +6830,10 @@ oppose  the  invaders,  but  '^  ^
 
 are  compelled  by  their  mvaded  first  of  all  the  country  which inferiority  of  nmnbers  had  formerly  been  the  principality  of ^"^  '^"'"'^-  Philip,  and  took  Eidomene  by  storm.
 
-Gortynia,  Atalante,  and  some  other  towns  came  to  terms out  of  regard  for  Amyntas  the  son  of  Philip,  who  accompanied the  expedition.  They  also  besieged  but  failed  to take  Europus ;  they  next  advanced  into  that  part  of Macedonia  which  lay  on  the  left  of  Pella  and  Cyrrhus.
-Farther  south  into  Bottiaea  and  Pieria  they  did  not penetrate,  but  were  content  to  ravage  the  territory  of Mygdonia,  Grestonia,  and  Anthemus.  The  Macedonians had  no  idea  of  facing  them  with  infantry,  but  sent  for additional  cavalry  from  their  allies  in  the  upper  part of  the  country,  and,  although  a  handful  of  men,  dashed in  amongst  the  great  Thracian  host  wherev^er  they pleased.  No  one  withstood  their  onset;  for  they  were excellent  horsemen  and  well  protected  with  coats  of  mail.
+Gortynia,  Atalante,  and  some  other  towns  came  to  terms out  of  regard  for  Amyntas  the  son  of  Philip,  who  accompanied the  expedition.  They  also  besieged  but  failed  to take  Europus ;  they  next  advanced  into  that  part  of
+Macedonia  which  lay  on  the  left  of  Pella  and  Cyrrhus.
+Farther  south  into  Bottiaea  and  Pieria  they  did  not penetrate,  but  were  content  to  ravage  the  territory  of
+Mygdonia,  Grestonia,  and  Anthemus.  The  Macedonians had  no  idea  of  facing  them  with  infantry,  but  sent  for additional  cavalry  from  their  allies  in  the  upper  part of  the  country,  and,  although  a  handful  of  men,  dashed in  amongst  the  great  Thracian  host  wherev^er  they pleased.  No  one  withstood  their  onset;  for  they  were excellent  horsemen  and  well  protected  with  coats  of  mail.
 But  hemmed  in  as  they  continually  were  by  a  multitude many  times  their  own  number,  they  ran  into  great  danger.
 At  last,  feeling  that  they  were  not  strong  enough  to encounter  such  superiority  of  force,  they  desisted, loi  Sitalces  now  held  a  conference  with  Perdiccas  touch-
 ing   the    matters    which     gave     occa-
@@ -6707,7 +6955,9 @@ they  were  waiting  until  they  had  completed  the  work  of closing  their  
 
 REVOLT    OF   LESBOS  185
 
-were  proxeni  of  Athens,  turned  informers  and  told  the Athenians  that  the  Mytilenaeans  were  forcibly  making Mytilene  the  centre  of  government  for  the  whole  island ; that  the  preparations  which  they  were  pressing  forward had  been  throughout  undertaken  by  them  in  concert  with the  Lacedaemonians  and  with  their  Boeotian  kinsmen,  and meant  revolt;  and  that  if  something  were  not  immediately done,  Lesbos  would  be  lost  to  Athens.
+were  proxeni  of  Athens,  turned  informers  and  told  the
+Athenians  that  the  Mytilenaeans  were  forcibly  making
+Mytilene  the  centre  of  government  for  the  whole  island ; that  the  preparations  which  they  were  pressing  forward had  been  throughout  undertaken  by  them  in  concert  with the  Lacedaemonians  and  with  their  Boeotian  kinsmen,  and meant  revolt;  and  that  if  something  were  not  immediately done,  Lesbos  would  be  lost  to  Athens.
 
 The  Athenians,  who  were  suffering  severely  from  the  3
 plague  and  from  the  war,  of  which  they        The  Athenians  dekr-
@@ -6739,7 +6989,8 @@ lenaeans were  warned  by  a  messenger  from  Athens,  who crossed  to  Euboea 
 1 86  ENVOYS    GO    TO    SPARTA  [ill
 
 he  found  a  merchant  vessel  just  about  to  sail;  he  took ship,  and  arriving  at  Mytilene  on  the  third  day  after  he left  Athens,  announced  the  coming  of  the  Athenian  fleet.
-Whereupon  the  Mytilenaeans  abstained  from  going  out  to the  temple  of  Apollo  Maloeis.  They  also  kept  good  watch about  their  walls  and  harbours,  and  barricaded  the unfinished  works. 4  Soon  afterwards  the  Athenians  arrived.  The  com-Thc  Mytilenaeans,  manders  of  the  fleet,  seeing  that  they
+Whereupon  the  Mytilenaeans  abstained  from  going  out  to the  temple  of  Apollo  Maloeis.  They  also  kept  good  watch about  their  walls  and  harbours,  and  barricaded  the unfinished  works. 4  Soon  afterwards  the  Athenians  arrived.  The  com-
+Thc  Mytilenaeans,  manders  of  the  fleet,  seeing  that  they
 after  a  slight  resistance    were    foiled,    delivered    the    message
 
 at    sea,    ncs^otiate     an  ,         ,    j    -      .u  .i  ••  c        j   i.
@@ -6778,10 +7029,13 @@ c  .^         A  i.u       •  T^i        T\/r    i-M  aid  from  Peloponnesus.
 
 of  the  Athenians.      1  he  Mytilenaeans        -^  ^
 
-with  their  whole  force  sallied  out  against  the  Athenian camp,  and  a  battle  took  place,  in  which  they  got  the  better  ; but  they  had  no  confidence  in  themselves,  and,  instead  of encamping  on  the  field,  retired.  They  then  remained quiet,  being  unwilling  to  risk  an  engagement  without  the additional  help  which  they  were  expecting  from  Peloponnesus and  elsewhere.  For  Meleas  a  Lacedaemonian,  and Hermaeondas  a  Theban,  had  now  arrived  at  Mytilene ;  they had  been  sent  before  the  revolt,  but  the  Athenian  fleet anticipated  them,  and  they  sailed  in  by  stealth  after  the battle  in  a  single  trireme.  The  envoys  recommended  the Mytilenaeans  to  send  an  embassy  of  their  own  in  another trireme  to  accompany  them  on  their  return  to  Sparta  ; which  they  accordingly  did.
+with  their  whole  force  sallied  out  against  the  Athenian camp,  and  a  battle  took  place,  in  which  they  got  the  better  ; but  they  had  no  confidence  in  themselves,  and,  instead  of encamping  on  the  field,  retired.  They  then  remained quiet,  being  unwilling  to  risk  an  engagement  without  the additional  help  which  they  were  expecting  from  Peloponnesus and  elsewhere.  For  Meleas  a  Lacedaemonian,  and
+Hermaeondas  a  Theban,  had  now  arrived  at  Mytilene ;  they had  been  sent  before  the  revolt,  but  the  Athenian  fleet anticipated  them,  and  they  sailed  in  by  stealth  after  the battle  in  a  single  trireme.  The  envoys  recommended  the
+Mytilenaeans  to  send  an  embassy  of  their  own  in  another trireme  to  accompany  them  on  their  return  to  Sparta  ; which  they  accordingly  did.
 
 The  Athenians,  greatly  encouraged  by  the  inactivity  of  6 their  adversaries,  summoned  their  The  Athenians  blockallies,  who  came  all  the  more  readily  ade  Mytilene  by  sea. because  they  saw  that  the  Lesbians  displayed  no  energy.
-They  then  anchored  the  fleet  round  the  south  of  the  city, and  having  fortified  two  camps,  one  on  either  side  of  it, they  established  a  blockade  of  both  the  harbours.  Thus they  excluded  the  Mytilenaeans  from  the  sea.  They  likewise held  the  country  in  the  immediate  neighbourhood  of their  two  camps;  but  the  Mytilenaeans  and  the  other Lesbians,  who  had  now  taken  up  arms,  were  masters  of the  rest  of  the  island.  At  Malea  the  Athenians  had,  not a  camp,  but  a  station  for  their  ships  and  for  their  market.
+They  then  anchored  the  fleet  round  the  south  of  the  city, and  having  fortified  two  camps,  one  on  either  side  of  it, they  established  a  blockade  of  both  the  harbours.  Thus they  excluded  the  Mytilenaeans  from  the  sea.  They  likewise held  the  country  in  the  immediate  neighbourhood  of their  two  camps;  but  the  Mytilenaeans  and  the  other
+Lesbians,  who  had  now  taken  up  arms,  were  masters  of the  rest  of  the  island.  At  Malea  the  Athenians  had,  not a  camp,  but  a  station  for  their  ships  and  for  their  market.
 
 Such  was  the  course  of  the  war  in  Lesbos.     In  the  same  7
 summer,  and  about  the   same   time,  the  Athenians   sent
@@ -6796,7 +7050,8 @@ Athenian  ships  ravages    of    Phormio ;     for    the     Acamanians
 
 theLaconian  coast,  and,     i       i    i      •       i   ,  i  i
 
-dismissing  eighteen,  ^ad  desired  them  to  send  out  a  son  or sails  to  Oeniadae,zvhich  relation  of  Phormio  to  be  their  leader. he  is  unable  to  capture,  'pj-^g  ghips  in  passing  ravaged  the  coast of  Laconia,  and  then  Asopius  sent  most  of  them  home,  but kept  twelve,  with  which  he  sailed  to  Naupactus.  Next  he made  a  general  levy  of  the  Acarnanians  and  led  his  forces against  Oeniadae,  his  ships  sailing  up  the  river  Achelous, while  his  army  ravaged  the  country  by  land.  As  the  inhabitants refused  to  yield,  he  disbanded  his  land-forces, but  himself  sailed  to  Leucas  and  made  a  descent  upon He  is  killed  in  a  de-  NeHcus,  where  he  and  part  of  his  army scent  upon  Leucas.  j^  returning  to  their  ships  were  slain
+dismissing  eighteen,  ^ad  desired  them  to  send  out  a  son  or sails  to  Oeniadae,zvhich  relation  of  Phormio  to  be  their  leader. he  is  unable  to  capture,  'pj-^g  ghips  in  passing  ravaged  the  coast of  Laconia,  and  then  Asopius  sent  most  of  them  home,  but kept  twelve,  with  which  he  sailed  to  Naupactus.  Next  he made  a  general  levy  of  the  Acarnanians  and  led  his  forces against  Oeniadae,  his  ships  sailing  up  the  river  Achelous, while  his  army  ravaged  the  country  by  land.  As  the  inhabitants refused  to  yield,  he  disbanded  his  land-forces, but  himself  sailed  to  Leucas  and  made  a  descent  upon
+He  is  killed  in  a  de-  NeHcus,  where  he  and  part  of  his  army scent  upon  Leucas.  j^  returning  to  their  ships  were  slain
 
 by  the  inhabitants,  assisted  by  a  few  Peloponnesian  guards.
 The  Athenians  then  put  to  sea,  and  received  their  dead from  the  Leucadians  under  a  flag  of  truce.
@@ -6924,7 +7179,8 @@ ever, when  the  Boeotians  have  invited
 us,  we  have  at  once  obe3^ed  the  call.     We  were  intending
 to    make    a    double    severance    of    ourselves,    from    the
 
-motive  :  zve  feared  the Athenians  and  synipath ised zvith  Hellas .  But zve  look  to  you  for  help.
+motive  :  zve  feared  the
+Athenians  and  synipath ised zvith  Hellas .  But zve  look  to  you  for  help.
 Noiv  is  your  opportunity for  attacking  Athens by  sea.  The  battle  tnust be  fo I igh t  in  the  countries on  zvhich  Athens depends.
 
 192  SPEECH   OF    THE  MYTILENAEANS  [ill
@@ -7020,7 +7276,8 @@ having  strengthened  the  walls  of  these    ^'''*^^   ^"^^*  ^^^^'^5,^
 
 1  ,       .    1  1  •   1      1  . 1     •      •    ,  ,    •        i(-'ho  blockades  Mytilene
 
-places  and  established  their  interest  in  ^  ,  j^^^^ them,  they  hastily  returned.  As  soon as  they  had  retired,  the  Methymnaeans  retaliated  by making  an  expedition  against  Antissa ;  but  the  people  of Antissa  and  their  auxiliaries  sallied  out  and  defeated  them with  heavy  loss  ;  the  survivors  made  a  hasty  retreat.  The Athenians  heard  that  the  Mytilenaeans  were  masters  of the  country,  and  that  their  own  troops  in  Lesbos  were  not sufficient  to  confine  them  within  the  walls.  So  about  the beginning  of  autumn  they  sent  to  Mytilene,  under  the command  of  Paches  the  son  of  Epicurus,  a  thousand Athenian  hoplites  who  handled  the  oars  themselves.  On arriving,  they  surrounded  the  town  with  a  single  line  of wall ;  and  in  some  strong  places  forts  were  erected  which formed  part  of  the  wall.  Thus  Mytilene  was  effectually blockaded  both  by  sea  and  by  land.  The  winter  now began  to  set  in.
+places  and  established  their  interest  in  ^  ,  j^^^^ them,  they  hastily  returned.  As  soon as  they  had  retired,  the  Methymnaeans  retaliated  by making  an  expedition  against  Antissa ;  but  the  people  of Antissa  and  their  auxiliaries  sallied  out  and  defeated  them with  heavy  loss  ;  the  survivors  made  a  hasty  retreat.  The Athenians  heard  that  the  Mytilenaeans  were  masters  of the  country,  and  that  their  own  troops  in  Lesbos  were  not sufficient  to  confine  them  within  the  walls.  So  about  the beginning  of  autumn  they  sent  to  Mytilene,  under  the command  of  Paches  the  son  of  Epicurus,  a  thousand
+Athenian  hoplites  who  handled  the  oars  themselves.  On arriving,  they  surrounded  the  town  with  a  single  line  of wall ;  and  in  some  strong  places  forts  were  erected  which formed  part  of  the  wall.  Thus  Mytilene  was  effectually blockaded  both  by  sea  and  by  land.  The  winter  now began  to  set  in.
 
 The  Athenians,  being  in  want  of  money  to  carry  on  the  19
 sieere,  raised  amonej  themselves  for  the        ^,     ^.,     •
@@ -7054,7 +7311,8 @@ and    twenty  persevere.  r         •  r  a    1
 They  estimate  the  height  hope  oi  assistance  from  Athens  and  no of  the  ettemy's  wall  by  other  chance  of  deliverance.  So  they
 the  layers  of  bricks.         ^^^  ^^^  Athenians  who  were  shut  up
 
-with  them  contrived  a  plan  of  forcing  their  way  over  the enemy's  walls.  The  idea  was  suggested  by  Theaenetus the  son  of  Tolmides,  a  diviner,  and  Eupompidas,  the son  of  Daimachus,  one  of  their  generals.  At  first  they were  all  desirous  of  joining,  but  afterwards  half  of  them somehow  lost  heart,  thinking  the  danger  too  great,  and only  two  hundred  and  twenty  agreed  to  persevere.  They first  made  ladders  equal  in  length  to  the  height  of  the enemy's  wall,  which  they  calculated  by  the  help  of  the layers  of  bricks  on  the  side  facing  the  town,  at  a  place where  the  wall  had  accidentally  not  been  plastered.  A great  many  counted  at  once,  and,  although  some  might make  mistakes,  the  calculation  would  be  oftener  right  than wrong ;  for  they  repeated  the  process  again  and  again, and,  the  distance  not  being  great,  they  could  see  the  wall distinctly  enough  for  their  purpose.  In  this  manner  they ascertained  the  proper  length  of  the  ladders,  taking  as a  measure  the  thickness  of  the  bricks. 21  The  Peloponnesian  wall  was  double,  and  consisted  of Plan  of  the  Pelopon-  an  inner  circle  looking  towards  Plataea, jtcsian  wall.  ^^d  an  outer  intended  to  guard  against
+with  them  contrived  a  plan  of  forcing  their  way  over  the enemy's  walls.  The  idea  was  suggested  by  Theaenetus the  son  of  Tolmides,  a  diviner,  and  Eupompidas,  the son  of  Daimachus,  one  of  their  generals.  At  first  they were  all  desirous  of  joining,  but  afterwards  half  of  them somehow  lost  heart,  thinking  the  danger  too  great,  and only  two  hundred  and  twenty  agreed  to  persevere.  They first  made  ladders  equal  in  length  to  the  height  of  the enemy's  wall,  which  they  calculated  by  the  help  of  the layers  of  bricks  on  the  side  facing  the  town,  at  a  place where  the  wall  had  accidentally  not  been  plastered.  A great  many  counted  at  once,  and,  although  some  might make  mistakes,  the  calculation  would  be  oftener  right  than wrong ;  for  they  repeated  the  process  again  and  again, and,  the  distance  not  being  great,  they  could  see  the  wall distinctly  enough  for  their  purpose.  In  this  manner  they ascertained  the  proper  length  of  the  ladders,  taking  as a  measure  the  thickness  of  the  bricks. 21  The  Peloponnesian  wall  was  double,  and  consisted  of
+Plan  of  the  Pelopon-  an  inner  circle  looking  towards  Plataea, jtcsian  wall.  ^^d  an  outer  intended  to  guard  against
 
 an  attack  from  Athens ;  they  were  at  a  distance  of  about  sixteen feet  from  one  another.  This  interval  of  sixteen  feet was  partitioned  off  into  lodgings  for  the  soldiers,  by  which the  two  walls  were  joined  together,  so  that  they  appeared
 
@@ -7123,12 +7381,14 @@ baiaethusissentjrorii  ^
 
 Lacedaemon  to  Myti-  from  Lacedaemon  to  Mytilene.  He hne^  with  the  news  that  sailed  to  Pyrrha,  and  thence,  prohelp  IS  on  the  way.  ceeding  on  foot,  made  his  way,  by  the
 
-channel  of  a  torrent  at  a  place  where  the  line  of  the Athenian  wall  could  be  crossed,  undiscovered  into  Mytilene. He  told  the  government  that  there  was  to  be  an invasion  of  Attica,  and  that  simultaneously  the  forty  ships which  were  coming  to  their  assistance  would  arrive  at Lesbos  ;  he  himself  had  been  sent  in  advance  to  bring  the news  and  take  charge  of  affairs.  Whereupon  the  Mytilenaeans  recovered  their  spirits,  and  were  less  disposed to  make  terms  with  the  Athenians.  So  the  winter  ended, and  with  it  the  fourth  year  in  the  Peloponnesian  War  of which  Thucydides  wrote  the  history.
+channel  of  a  torrent  at  a  place  where  the  line  of  the Athenian  wall  could  be  crossed,  undiscovered  into  Mytilene. He  told  the  government  that  there  was  to  be  an invasion  of  Attica,  and  that  simultaneously  the  forty  ships which  were  coming  to  their  assistance  would  arrive  at
+Lesbos  ;  he  himself  had  been  sent  in  advance  to  bring  the news  and  take  charge  of  affairs.  Whereupon  the  Mytilenaeans  recovered  their  spirits,  and  were  less  disposed to  make  terms  with  the  Athenians.  So  the  winter  ended, and  with  it  the  fourth  year  in  the  Peloponnesian  War  of which  Thucydides  wrote  the  history.
 
 26  With   the  return  of  summer  the  Peloponnesians   des-
 01^88^^  •  patched  the  two  and  forty  ships  which
 
-flefTnl7^lfiZ!  to  they  intended  for  Mytilene  in  charge Lesbos,  the  Pelopon-  of  Alcidas,  the  Lacedaemonian  admiral.
+flefTnl7^lfiZ!  to  they  intended  for  Mytilene  in  charge
+Lesbos,  the  Pelopon-  of  Alcidas,  the  Lacedaemonian  admiral.
 nesiaiis  invade  Attica,    They   and   their   allies   then    invaded
 
 causinii;  s^reat  distress.         ...  .  j  -v-iU        a^u
@@ -7168,7 +7428,8 @@ and  his  forces  into  the  city ;  but  might  send  an  embassy
 
 202  SPEECH    OF    TEUTIAPLUS  [ill
 
-to  Athens  on  their  own  behalf.  Until  the  envoys  returned, Paches  was  not  to  bind,  enslave,  or  put  to  death  any Mytilenaean.  These  were  the  terms  of  the  capitulation.
+to  Athens  on  their  own  behalf.  Until  the  envoys  returned, Paches  was  not  to  bind,  enslave,  or  put  to  death  any
+Mytilenaean.  These  were  the  terms  of  the  capitulation.
 Nevertheless,  when  the  army  entered,  those  Mytilenaeans who  had  been  principally  concerned  with  the  Lacedaemonians were  in  an  agony  of  fear,  and  could  not  be satisfied  until  they  had  taken  refuge  at  the  altars.  Paches raised  them  up,  and  promising  not  to  hurt  them,  deposited them  at  Tenedos  until  the  Athenians  should  come  to a  decision.  He  also  sent  triremes  to  Antissa,  of  which  he gained  possession,  and  took  such  other  military  measures as  he  deemed  best.
 
 29  The  forty  ships  of  the   Peloponnesians,  which  should
@@ -7181,7 +7442,8 @@ ctdas,  hearing  of  its  fall,     _,,  .        ,  _  ,  ,-.    ,  ,     ^
 
 sails  to  Embatum,  and  They  arrived  safely  at  Delos,  before holds  a  council.  Speech  they  Were  heard  of  at  Athens  ;  but  on of  Teutiaplus.  touching  at  Icarus  and  Myconus  they
 
-found,  too  late,  that  Mytilene  was  taken.  Wanting  to obtain  certain  information,  they  sailed  to  Embatum  near Erythrae,  which  they  reached,  but  not  until  seven  days after  the  fall  of  Mytilene.  Having  now  made  sure  of  the fact,  they  consulted  as  to  what  measures  should  next be  taken,  and  Teutiaplus,  an  Elean,  addressed  them  as follows : —
+found,  too  late,  that  Mytilene  was  taken.  Wanting  to obtain  certain  information,  they  sailed  to  Embatum  near
+Erythrae,  which  they  reached,  but  not  until  seven  days after  the  fall  of  Mytilene.  Having  now  made  sure  of  the fact,  they  consulted  as  to  what  measures  should  next be  taken,  and  Teutiaplus,  an  Elean,  addressed  them  as follows : —
 
 30  '  My  opinion,  Alcidas,  and  you,  my  fellow-commanders
 Let  us  hurry  on  to    o^^he  Peloponnesian  forces,  is  that  we
@@ -7199,7 +7461,8 @@ in  the  carelessness  of  victory,   will  be  scattered  up  and
 
 down  among  the  houses  of  the  city.  If  we  were  to  fall upon  them  suddenly  by  night,  with  the  help  of  our  friends inside,  should  there  be  any  left,  I  have  no  doubt  that Mytilene  would  be  ours.  The  danger  should  not  deter us  ;  for  we  should  consider  that  the  execution  of  a  military surprise  is  always  dangerous,  and  that  the  general  who  is never  taken  off  his  guard  himself,  and  never  loses  an opportunity  of  striking  at  an  unguarded  foe,  will  be  most likely  to  succeed  in  war.'
 
-His  words  failed  to  convince  Alcidas;  whereupon  some  31 Ionian  exiles  and  the  Lesbians  who  //  is  aho  proposed  to were  on  board  the  fleet  ^  recommended  occupy  some  town,  and that,  if  this  enterprise  appeared  too  'Zt l^s.-^cJl'Zk hazardous,  he  should  occupy  one  of  proposUions.  He  hurthe  Ionian  towns  or  the  Aeolian  Cyme  :  ^i^^  home. having  thus  established  their  head-quarters  in  a  city,  the Peloponnesians  might  raise  the  standard  of  revolt  in Ionia.  There  was  a  good  chance  of  success,  for  every one  was  glad  of  his  arrival ;  they  might  cut  off  a  main source  of  Athenian  revenue  ;  and  although  they  themselves would  incur  expense,  for  the  Athenians  would  blockade them  ^,  the  attempt  was  worth  making.  Pissuthnes  might very  likely  be  persuaded  to  co-operate.  But  Alcidas objected  to  this  proposal  equally  with  the  last ;  his  only idea  was,  now  that  he  had  failed  in  saving  Mytilene,  to get  back  as  fast  as  he  could  to  Peloponnesus.
+His  words  failed  to  convince  Alcidas;  whereupon  some  31 Ionian  exiles  and  the  Lesbians  who  //  is  aho  proposed  to were  on  board  the  fleet  ^  recommended  occupy  some  town,  and that,  if  this  enterprise  appeared  too  'Zt l^s.-^cJl'Zk hazardous,  he  should  occupy  one  of  proposUions.  He  hurthe  Ionian  towns  or  the  Aeolian  Cyme  :  ^i^^  home. having  thus  established  their  head-quarters  in  a  city,  the Peloponnesians  might  raise  the  standard  of  revolt  in
+Ionia.  There  was  a  good  chance  of  success,  for  every one  was  glad  of  his  arrival ;  they  might  cut  off  a  main source  of  Athenian  revenue  ;  and  although  they  themselves would  incur  expense,  for  the  Athenians  would  blockade them  ^,  the  attempt  was  worth  making.  Pissuthnes  might very  likely  be  persuaded  to  co-operate.  But  Alcidas objected  to  this  proposal  equally  with  the  last ;  his  only idea  was,  now  that  he  had  failed  in  saving  Mytilene,  to get  back  as  fast  as  he  could  to  Peloponnesus.
 
 Accordingly  he  sailed  from  Embatum  along  the  coast,  32
 touching  at    Myonnesus   in  the  terri-        ^,      ^      .
@@ -7224,14 +7487,16 @@ iv.  75  med.
 
 204  RETURN   OF  ALCIDAS  [ill
 
-men  who  were  not  his  enemies  and  were  not  lifting  a  hand against  him,  but  were  allies  of  Athens  from  necessity :  if he  went  on  in  this  way  he  would  convert  few  of  his  enemies into  friends,  and  many  of  his  friends  into  enemies.  He was  convinced  by  them,  and  allowed  such  of  the  Chian prisoners  as  he  had  not  yet  put  to  death  and  some  others to  go  free.  They  had  been  easily  taken,  because,  when people  saw  the  ships,  instead  of  flying,  they  came  close  up to  them  under  the  idea  that  they  were  Athenian  ;  the thought  never  entered  into  their  minds  that  while  the Athenians  were  masters  of  the  sea,  Peloponnesian  ships would  find  their  way  across  the  Aegean  to  the  coast  of Ionia. 33  From  Ephesus  Alcidas  sailed  away  in  haste,  or  rather He  sails  from  Ephe-  ^ed  ;  for  while  he  was  at  anchor  near sus  direct  for  Pelo-  Clarus  he  had  been  sighted  by  the
+men  who  were  not  his  enemies  and  were  not  lifting  a  hand against  him,  but  were  allies  of  Athens  from  necessity :  if he  went  on  in  this  way  he  would  convert  few  of  his  enemies into  friends,  and  many  of  his  friends  into  enemies.  He was  convinced  by  them,  and  allowed  such  of  the  Chian prisoners  as  he  had  not  yet  put  to  death  and  some  others to  go  free.  They  had  been  easily  taken,  because,  when people  saw  the  ships,  instead  of  flying,  they  came  close  up to  them  under  the  idea  that  they  were  Athenian  ;  the thought  never  entered  into  their  minds  that  while  the
+Athenians  were  masters  of  the  sea,  Peloponnesian  ships would  find  their  way  across  the  Aegean  to  the  coast  of Ionia. 33  From  Ephesus  Alcidas  sailed  away  in  haste,  or  rather He  sails  from  Ephe-  ^ed  ;  for  while  he  was  at  anchor  near sus  direct  for  Pelo-  Clarus  he  had  been  sighted  by  the
 ponnesns  having  been    Athenian  sacred  vessels,   Paralus  and
 
 Slanted  by  the  Faraliis
 
 and  Salaminia,  ami  is  Salammia,  which  happened  to  be  on pursued  as  far  as  Pat'  a  voyage  from  Athens.  In  fear  of mosbyPaches.  pursuit  he  hurried  through  the  open
 
-sea,  determined  to  stop  nowhere,  if  he  could  help  it,  until he  reached  Peloponnesus.  News  of  him  and  his  fleet  was brought  to  Paches  from  the  country  of  Erythrae,  and indeed  kept  coming  in  from  all  sides.  For  Ionia  not  being fortified,  there  was  great  apprehension  lest  the  Peloponnesians,  as  they  sailed  along  the  coast,  might  fall  upon  the cities  and  plunder  them,  even  though  they  had  no  intention of  remaining.  And  the  Paralus  and  Salaminia  reported that  they  had  themselves  seen  him  at  Clarus.  Paches eagerly  gave  chase  and  pursued  him  as  far  as  the  island  of Patmos,  but,  seeing  that  he  was  no  longer  within  reach,  he returned.  Not  having  come  up  with  the  fleet  of  the Peloponnesians  upon  the  open  sea,  he  congratulated  himself that  they  had  not  been  overtaken  somewhere  near land,  where  they  would  have  been  forced  to  put  in  and fortify  themselves  on  shore,  and  the  Athenians  would  have had  the  trouble  of  watching  and  blockading  them.
+sea,  determined  to  stop  nowhere,  if  he  could  help  it,  until he  reached  Peloponnesus.  News  of  him  and  his  fleet  was brought  to  Paches  from  the  country  of  Erythrae,  and indeed  kept  coming  in  from  all  sides.  For  Ionia  not  being fortified,  there  was  great  apprehension  lest  the  Peloponnesians,  as  they  sailed  along  the  coast,  might  fall  upon  the cities  and  plunder  them,  even  though  they  had  no  intention of  remaining.  And  the  Paralus  and  Salaminia  reported that  they  had  themselves  seen  him  at  Clarus.  Paches eagerly  gave  chase  and  pursued  him  as  far  as  the  island  of Patmos,  but,  seeing  that  he  was  no  longer  within  reach,  he returned.  Not  having  come  up  with  the  fleet  of  the
+Peloponnesians  upon  the  open  sea,  he  congratulated  himself that  they  had  not  been  overtaken  somewhere  near land,  where  they  would  have  been  forced  to  put  in  and fortify  themselves  on  shore,  and  the  Athenians  would  have had  the  trouble  of  watching  and  blockading  them.
 
 33-35]  P ACHES    AT  NOTIUM  205
 
@@ -7260,7 +7525,11 @@ laction.      Ine  capture  took  place  about  ,  -^    tj-^^-
 
 the     time     of   the    second     invasion    of     The  Athenians  re-estab-
 
-Attica.  The  refugees  who  settled  in  ^i^h  the  Cohphonians Notium  again  quarrelled  among  themselves. The  one  party,  having  introduced  Arcadian  and Barbarian  auxiliaries  whom,  they  had  obtained  from Pissuthnes,  stationed  them  in  a  fortified  quarter  of  the town  ;  the  Persian  faction  from  the  upper  city  of  Colophon joined  them  and  were  living  with  them.  The  other  party had  retired  from  the  city,  and  being  now  in  exile,  called  in Paches.  He  proposed  to  Hippias,  the  commander  of  the Arcadians  in  the  fortress,  that  they  should  hold  a  conference, undertaking,  if  they  could  not  agree,  to  put  him back  in  the  fort,  safe  and  sound.  So  he  came  out,  and Paches  kept  him  in  custody  without  fetters.  In  the  meantime he  made  an  attack  upon  the  unsuspecting  garrison, took  the  fortress,  and  slaughtered  all  the  Arcadians  and Barbarians  whom  he  found  within.  He  then  conducted Hippias  into  the  fort,  according  to  the  agreement,  and when  he  was  inside  seized  him  and  shot  him  to  death with  arrows.  He  next  handed  over  Notium  to  the  Colophonians,  excluding  the  Persian  party.  The  Athenians afterwards  gathered  together  all  the  Colophonians  who could  be  found  in  the  neighbouring  cities  and  colonised the  place,  to  which  they  gave  laws  like  their  own,  under new  founders  whom  they  sent  out  from  Athens.
+Attica.  The  refugees  who  settled  in  ^i^h  the  Cohphonians Notium  again  quarrelled  among  themselves. The  one  party,  having  introduced  Arcadian  and
+Barbarian  auxiliaries  whom,  they  had  obtained  from
+Pissuthnes,  stationed  them  in  a  fortified  quarter  of  the town  ;  the  Persian  faction  from  the  upper  city  of  Colophon joined  them  and  were  living  with  them.  The  other  party had  retired  from  the  city,  and  being  now  in  exile,  called  in Paches.  He  proposed  to  Hippias,  the  commander  of  the
+Arcadians  in  the  fortress,  that  they  should  hold  a  conference, undertaking,  if  they  could  not  agree,  to  put  him back  in  the  fort,  safe  and  sound.  So  he  came  out,  and Paches  kept  him  in  custody  without  fetters.  In  the  meantime he  made  an  attack  upon  the  unsuspecting  garrison, took  the  fortress,  and  slaughtered  all  the  Arcadians  and Barbarians  whom  he  found  within.  He  then  conducted
+Hippias  into  the  fort,  according  to  the  agreement,  and when  he  was  inside  seized  him  and  shot  him  to  death with  arrows.  He  next  handed  over  Notium  to  the  Colophonians,  excluding  the  Persian  party.  The  Athenians afterwards  gathered  together  all  the  Colophonians  who could  be  found  in  the  neighbouring  cities  and  colonised the  place,  to  which  they  gave  laws  like  their  own,  under new  founders  whom  they  sent  out  from  Athens.
 
 On  returning  to  Lesbos,   Paches  reduced   Pyrrha  and  35
 Eresus,    and    finding    Salaethus,    the       Salaethus  is  captured
@@ -7294,7 +7563,8 @@ suadethe  7nas;istratesto     .1      •        •     j«  ,•  .r.         
 
 ca/l  another  assembly.  ^  °
 
-termined  to  put  to  death  not  only  the men  then  at  Athens,  but  all  the  grown-up  citizens  of Mytilene,  and  to  enslave  the  women  and  children  ;  the act  of  the  Mytilenaeans  appeared  inexcusable,  because they  were  not  subjects  like  the  other  states  which  had revolted,  but  free.  That  Peloponnesian  ships  should  have had  the  audacity  to  find  their  way  to  Ionia  and  assist  the rebels  contributed  to  increase  their  fury ;  and  the  action showed  that  the  revolt  ^  was  a  long  premeditated  affair  ^.
+termined  to  put  to  death  not  only  the men  then  at  Athens,  but  all  the  grown-up  citizens  of
+Mytilene,  and  to  enslave  the  women  and  children  ;  the act  of  the  Mytilenaeans  appeared  inexcusable,  because they  were  not  subjects  like  the  other  states  which  had revolted,  but  free.  That  Peloponnesian  ships  should  have had  the  audacity  to  find  their  way  to  Ionia  and  assist  the rebels  contributed  to  increase  their  fury ;  and  the  action showed  that  the  revolt  ^  was  a  long  premeditated  affair  ^.
 So  they  sent  a  trireme  to  Paches  announcing  their  determination, and  bidding  him  put  the  Mytilenaeans  to  death at  once.  But  on  the  following  day  a  kind  of  remorse seized  them  ;  they  began  to  reflect  that  a  decree  which doomed  to  destruction  not  only  the  guilty,  but  a  whole city,  was  cruel  and  monstrous.  The  Mytilenaean  envoys who  were  at  Athens  ^  perceived  the  change  of  feeling,  and they  and  the  Athenians  who  were  in  their  interest  prevailed on  the  magistrates  to  bring  the  question  again  before the  people  ;  this  they  were  the  more  willing  to  do,  because they  saw  themselves  that  the  majority  of  the  citizens  were anxious  to  have  an  opportunity  given  them  of  recQBsidering
 
 '^  Or,  '  was  part  of  an  extensive  scheme.*  ^  Cp.  iii.  28  med.
@@ -7430,7 +7700,8 @@ misled  either  by  pity,  or  by  the  charm    they  know  that  rebellion
 
 r  J  y.  i.        r        '    '        i.  "ivill    be    punished     by
 
-01  words,  or  by  a  too  lorgiving  temper.  1  u There  are  no  three  things  more  prejudicial to  your  power.  Mercy  should  be  reserved  for  the merciful,  and  not  thrown  away  upon  those  who  will  have no  compassion  on  us,  and  who  must  by  the  force  of circumstances  always  be  our  enemies.  And  our  charming orators  will  still  have  an  arena '',  but  one  in  which  the questions  at  stake  will  not  be  so  grave,  and  the  city  will not  pay  so  dearly  for  her  brief  pleasure  in  listening  to them,  while  they  for  a  good  speech  get  a  good  fee.  Lastly, forgiveness  is  naturally  shown  to  those  who,  being  reconciled, will  continue  friends,  and  not  to  those  who  will always  remain  what  they  were,  and  will  abate  nothing  of their  enmity.  In  one  word,  if  you  do  as  I  say,  you  will do  what  is  just  to  the  Mytilenaeans,  and  also  what  is expedient  for  yourselves ;  but,  if  you  take  the  opposite course,  they  will  not  be  grateful  to  you,  and  you  will  be self-condemned.  For,  if  they  were  right  in  revolting,  you must  be  wrong  in  maintaining  your  empire.  But  if,  right or  wrong,  you  are  resolved  to  rule,  then  rightly  or  wrongly
+01  words,  or  by  a  too  lorgiving  temper.  1  u
+There  are  no  three  things  more  prejudicial to  your  power.  Mercy  should  be  reserved  for  the merciful,  and  not  thrown  away  upon  those  who  will  have no  compassion  on  us,  and  who  must  by  the  force  of circumstances  always  be  our  enemies.  And  our  charming orators  will  still  have  an  arena '',  but  one  in  which  the questions  at  stake  will  not  be  so  grave,  and  the  city  will not  pay  so  dearly  for  her  brief  pleasure  in  listening  to them,  while  they  for  a  good  speech  get  a  good  fee.  Lastly, forgiveness  is  naturally  shown  to  those  who,  being  reconciled, will  continue  friends,  and  not  to  those  who  will always  remain  what  they  were,  and  will  abate  nothing  of their  enmity.  In  one  word,  if  you  do  as  I  say,  you  will do  what  is  just  to  the  Mytilenaeans,  and  also  what  is expedient  for  yourselves ;  but,  if  you  take  the  opposite course,  they  will  not  be  grateful  to  you,  and  you  will  be self-condemned.  For,  if  they  were  right  in  revolting,  you must  be  wrong  in  maintaining  your  empire.  But  if,  right or  wrong,  you  are  resolved  to  rule,  then  rightly  or  wrongly
 they  must  be  chastised  for  your  good.    Otherwise  you  must
 
 ^  Cp.  iii.  37  fill.
@@ -7531,7 +7802,8 @@ bid  you  put  them  to  death,  unless  it  is  expedient.    Neither,
 
 43-45]  SPEECH    OF  DIODOTUS  215
 
-if  perchance  there  be  some  degree  of  excuse  for  them, would  I  have  you  spare  them,  unless  it  be  clearly  for  the good  of  the  state.  For  I  conceive  that  we  are  now  concerned, not  with  the  present,  but  with  the  future.  When Cleon  insists  that  the  infliction  of  death  will  be  expedient and  will  secure  you  against  revolt  in  time  to  come,  I,  like him  taking  the  ground  of  future  expediency,  stoutly  maintain the  contrary  position  ;  and  I  would  not  have  you  be misled  by  the  apparent  fairness  of  his  proposal,  and  reject the  solid  advantages  of  mine.  You  are  angry  with  the Mytilenaeans,  and  the  superior  justice  of  his  argument  may for  the  moment  attract  you ;  but  we  are  not  at  law  with them,  and  do  not  want  to  be  told  what  is  just ;  we  are considering  a  question  of  policy,  and  desire  to  know  how  we can  turn  them  to  account.
+if  perchance  there  be  some  degree  of  excuse  for  them, would  I  have  you  spare  them,  unless  it  be  clearly  for  the good  of  the  state.  For  I  conceive  that  we  are  now  concerned, not  with  the  present,  but  with  the  future.  When Cleon  insists  that  the  infliction  of  death  will  be  expedient and  will  secure  you  against  revolt  in  time  to  come,  I,  like him  taking  the  ground  of  future  expediency,  stoutly  maintain the  contrary  position  ;  and  I  would  not  have  you  be misled  by  the  apparent  fairness  of  his  proposal,  and  reject the  solid  advantages  of  mine.  You  are  angry  with  the
+Mytilenaeans,  and  the  superior  justice  of  his  argument  may for  the  moment  attract  you ;  but  we  are  not  at  law  with them,  and  do  not  want  to  be  told  what  is  just ;  we  are considering  a  question  of  policy,  and  desire  to  know  how  we can  turn  them  to  account.
 
 '  To  many  offences  less  than  theirs  states  have  affixed  45
 the  punishment  of  death  ;  nevertheless.       Experience       abun-
@@ -7606,7 +7878,9 @@ and  spare  the  rest.  i  ,.  t.    i.     •        i  •    u*         i.i_
 ^  such  motives,  but  simply  weighing  the
 
 arguments  which  I  have  urged,  accede  to  my  proposal :
-Pass  sentence  at  your  leisure  on  the  Mytilenaeans  whom Paches,  deeming  them  guilty,  has  sent  hither  ;  but  leave the  rest  of  the  inhabitants  where  they  are.  This  will  be good  policy  for  the  future,  and  will  strike  present  terror into  your  enemies.  For  wise  counsel  is  really  more formidable  to  an  enemy  than  the  severity  of  unreasoning violence.* 49  Thus  spoke  Diodotus,  and  such  were  the  proposals  on The  motion  of  Dio-  either  side  which  most  nearly  repre-
+Pass  sentence  at  your  leisure  on  the  Mytilenaeans  whom
+Paches,  deeming  them  guilty,  has  sent  hither  ;  but  leave the  rest  of  the  inhabitants  where  they  are.  This  will  be good  policy  for  the  future,  and  will  strike  present  terror into  your  enemies.  For  wise  counsel  is  really  more formidable  to  an  enemy  than  the  severity  of  unreasoning violence.*
+49  Thus  spoke  Diodotus,  and  such  were  the  proposals  on The  motion  of  Dio-  either  side  which  most  nearly  repre-
 dotus  is  just  earned,    sentcd  the  Opposing  parties.       In  spite
 
 A  trireme  is  despatched,        r   ^i  ^'  ^\  i.  i
@@ -7638,7 +7912,8 @@ put  to  death.     They  razed  the  walls  of   ^f  ^  ^''^"^^  ^'^^^'^^'^^
 
 ,  ,        citizens.
 
-the  Mytilenaeans  and  took  away  their fleet.  Then,  instead  of  imposing  tribute  on  them,  they divided  the  whole  island,  exclusive  of  the  territory  of Methymna,  into  three  thousand  portions,  of  which  they dedicated  three  hundred  to  the  Gods  ;  the  remainder  they let  out  to  cleruchi  ^^  taken  from  their  own  citizens,  whom they  chose  by  lot  and  sent  to  Lesbos.  The  Lesbians undertook  to  pay  them  a  yearly  rent  of  two  minae  ^  for each  portion  and  cultivated  the  land  themselves.  The Athenians  also  took  possession  of  the  towns  on  the  continent which  the  Mytilenaeans  held^^,  and  these  henceforward were  subject  to  Athens.
+the  Mytilenaeans  and  took  away  their fleet.  Then,  instead  of  imposing  tribute  on  them,  they divided  the  whole  island,  exclusive  of  the  territory  of Methymna,  into  three  thousand  portions,  of  which  they dedicated  three  hundred  to  the  Gods  ;  the  remainder  they let  out  to  cleruchi  ^^  taken  from  their  own  citizens,  whom they  chose  by  lot  and  sent  to  Lesbos.  The  Lesbians undertook  to  pay  them  a  yearly  rent  of  two  minae  ^  for each  portion  and  cultivated  the  land  themselves.  The
+Athenians  also  took  possession  of  the  towns  on  the  continent which  the  Mytilenaeans  held^^,  and  these  henceforward were  subject  to  Athens.
 
 Thus  ended  the  revolt  of  Lesbos.
 
@@ -7651,7 +7926,8 @@ literally  '  portioners,'  Athenians  who  received  land  in  a  conquered cou
 
 220  SURRENDER    OF  PLATA EA  [ill
 
-Nicias  wanted  the  Athenians  to  keep  a  watch  over  Megara, not  as  hitherto  from  Budorum  in  Salamis,  but  from  this spot,  which  was  nearer,  the  Peloponnesians  would  then be  no  longer  able  to  send  out  triremes,  as  they  had  already done  on  one  occasion^,  or  privateers  from  the  harbour unobserved,  and  nothing  could  be  brought  in  by  sea  to Megara.  First  of  all  he  took^  two  projecting  towers  on the  side  of  the  island  towards  Nisaea^  by  the  help  of engines  from  the  sea,  and,  having  thus  freed  a  way  into the  channel  dividing  Minoa  from  the  coast  of  Megara,  he fortified  the  point  nearest  the  mainland,  where,  by  a  bridge through  a  lagoon,  aid  could  be  brought  by  the  enemy  to  the island,  lying  as  it  did  at  that  point  close  to  the  shore.  The work  was  completed  in  a  few  days.  Nicias  then  proceeded to  build  a  fort  on  the  island,  and,  leaving  a  garrison,  returned with  the  rest  of  his  army. 52  In  this  summer  and  about  the  same  time  the  Plataeans,
+Nicias  wanted  the  Athenians  to  keep  a  watch  over  Megara, not  as  hitherto  from  Budorum  in  Salamis,  but  from  this spot,  which  was  nearer,  the  Peloponnesians  would  then be  no  longer  able  to  send  out  triremes,  as  they  had  already done  on  one  occasion^,  or  privateers  from  the  harbour unobserved,  and  nothing  could  be  brought  in  by  sea  to
+Megara.  First  of  all  he  took^  two  projecting  towers  on the  side  of  the  island  towards  Nisaea^  by  the  help  of engines  from  the  sea,  and,  having  thus  freed  a  way  into the  channel  dividing  Minoa  from  the  coast  of  Megara,  he fortified  the  point  nearest  the  mainland,  where,  by  a  bridge through  a  lagoon,  aid  could  be  brought  by  the  enemy  to  the island,  lying  as  it  did  at  that  point  close  to  the  shore.  The work  was  completed  in  a  few  days.  Nicias  then  proceeded to  build  a  fort  on  the  island,  and,  leaving  a  garrison,  returned with  the  rest  of  his  army. 52  In  this  summer  and  about  the  same  time  the  Plataeans,
 ^,     „,  ^  who    had    exhausted    their   food    and
 
 Ihe  Flatacans   sur-
@@ -7675,7 +7951,8 @@ c  Cp.  V.  17  med.
 
 52;  53]  SPEECH   OF    THE   PLATAEANS  221
 
-now  in  the  last  stage  of  weakness,  surrendered  the  city  ; and  for  a  few  days,  until  the  five  men  who  were  appointed judges  came  from  Lacedaemon,  the  Peloponnesians supplied  them  with  food.  On  the  arrival  of  the  judges  no accusation  was  brought  against  them ;  they  were  simply asked  one  by  one,  Whether  they  had  done  any  kind  of service  to  the  Lacedaemonians  or  to  their  allies  in  the present  war.  Before  making  their  reply  they  requested leave  to  speak  at  length,  and  appointed  two  of their  number,  Astymachus  the  son  of  Asopolaus,  and Lacon  the  son  of  Aeimnestus,  who  was  the  Lacedaemonian proxenus,  to  be  their  advocates.  They  came forward  and  spoke  as  follows  : —
+now  in  the  last  stage  of  weakness,  surrendered  the  city  ; and  for  a  few  days,  until  the  five  men  who  were  appointed judges  came  from  Lacedaemon,  the  Peloponnesians supplied  them  with  food.  On  the  arrival  of  the  judges  no accusation  was  brought  against  them ;  they  were  simply asked  one  by  one,  Whether  they  had  done  any  kind  of service  to  the  Lacedaemonians  or  to  their  allies  in  the present  war.  Before  making  their  reply  they  requested leave  to  speak  at  length,  and  appointed  two  of their  number,  Astymachus  the  son  of  Asopolaus,  and
+Lacon  the  son  of  Aeimnestus,  who  was  the  Lacedaemonian proxenus,  to  be  their  advocates.  They  came forward  and  spoke  as  follows  : —
 
 'Men  of  Lacedaemon,  we  surrendered  our  city  because  53
 we  had  confidence   in  you  ;    we  were        We  hoped  to  have  a
@@ -7708,7 +7985,8 @@ conduct  (I)  in  the  Per-  Hellenes  ;  the  recollection  of  our  good sian 
 
 54-56]  SPEECH   OF   THE   PLATAEANS  223
 
-near,  whereas  you  were  at  a  distance.  Yet  even  in  this  B.C.  519. war  you  have  neither  suffered  nor  were  ever  likely  to  •  ^^'  "• suffer  anything  very  atrocious  at  our  ^^  ^^^^^  ^^^^  ^^^^  ^^ hands.  If  we  refused  to  revolt  from  the  bidding  of  the  A  thethe  Athenians  at  your  bidding,  we  nians  and  you  oviginwere  quite  right;  for  they  assisted  us  ""Zt/ZiLllL^ They against  the  Thebans  when  you  shrank  helped  us  then,  and from  the  task ;  and  after  this  it  would  hoiv  could  we  abandon have  been  dishonourable  to  betray  them.  ^^^^'' ' They  had  been  our  benefactors  ;  we  had  been  at  our own  request  admitted  to  their  alliance,  and  we  shared  the rights  of  citizenship  with  them.  How  could  we  refuse  to respond  loyally  to  their  call  ?  When  you  or  they  in  the exercise  of  your  supremacy  have  acted,  it  maybe,  wrongly and  led  your  allies  into  evil  courses,  the  leaders  and  not the  followers  are  to  be  blamed.
+near,  whereas  you  were  at  a  distance.  Yet  even  in  this  B.C.  519. war  you  have  neither  suffered  nor  were  ever  likely  to  •  ^^'  "• suffer  anything  very  atrocious  at  our  ^^  ^^^^^  ^^^^  ^^^^  ^^ hands.  If  we  refused  to  revolt  from  the  bidding  of  the  A  thethe  Athenians  at  your  bidding,  we  nians  and  you  oviginwere  quite  right;  for  they  assisted  us  ""Zt/ZiLllL^ They against  the  Thebans  when  you  shrank  helped  us  then,  and from  the  task ;  and  after  this  it  would  hoiv  could  we  abandon have  been  dishonourable  to  betray  them.  ^^^^'' '
+They  had  been  our  benefactors  ;  we  had  been  at  our own  request  admitted  to  their  alliance,  and  we  shared  the rights  of  citizenship  with  them.  How  could  we  refuse  to respond  loyally  to  their  call  ?  When  you  or  they  in  the exercise  of  your  supremacy  have  acted,  it  maybe,  wrongly and  led  your  allies  into  evil  courses,  the  leaders  and  not the  followers  are  to  be  blamed.
 
 ^  The  Thebans  have   inflicted  many  injuries  upon  us,  56
 and  their  latest  crime,  as  you  are  well        The  Thebans  attacked
@@ -7788,7 +8066,8 @@ VOL.  I.  Q
 
 226  SPEECH    OF    THE   PLATAEANS  [ill
 
-offering  of  garments,  and  other  customary  gifts.  We  were their  friends,  and  we  gave  them  the  firstfruits  in  their season  of  that  friendly  land  in  which  they  rest ;  we  were their  allies  too,  who  in  times  past  had  fought  at  their  side ; and  if  you  now  pass  an  unjust  sentence,  will  not  your  conduct strangely  contrast  with  ours  ?  Reflect :  when  Pausanias  buried  them  here,  he  thought  that  he  was  laying them  among  friends  and  in  friendly  earth.  But  if  you  put us  to  death,  and  make  Plataea  one  with  Thebes,  are  you not  robbing  your  fathers  and  kindred  of  the  honour  which they  enjoy,  and  leaving  them  in  a  hostile  land  inhabited by  their  murderers  ?  Nay  more,  you  will  enslave  the land  in  which  the  Hellenes  won  their  liberty;  you  bring desolation  upon  the  temples  in  which  they  prayed  when they  conquered  the  Persians  ;  and  you  will  take  away  the sacrifices  which  our  fathers  instituted  from  the  city  which ordained  and  established  them. 59  ^  These  things,  O  Lacedaemonians,  would  not  be  for We  entreat  you  by  Y^^r  honour.  They  would  be  an  ofthe  common  gods  of  fence  against  the  common  feeling  of
+offering  of  garments,  and  other  customary  gifts.  We  were their  friends,  and  we  gave  them  the  firstfruits  in  their season  of  that  friendly  land  in  which  they  rest ;  we  were their  allies  too,  who  in  times  past  had  fought  at  their  side ; and  if  you  now  pass  an  unjust  sentence,  will  not  your  conduct strangely  contrast  with  ours  ?  Reflect :  when  Pausanias  buried  them  here,  he  thought  that  he  was  laying them  among  friends  and  in  friendly  earth.  But  if  you  put us  to  death,  and  make  Plataea  one  with  Thebes,  are  you not  robbing  your  fathers  and  kindred  of  the  honour  which they  enjoy,  and  leaving  them  in  a  hostile  land  inhabited by  their  murderers  ?  Nay  more,  you  will  enslave  the land  in  which  the  Hellenes  won  their  liberty;  you  bring desolation  upon  the  temples  in  which  they  prayed  when they  conquered  the  Persians  ;  and  you  will  take  away  the sacrifices  which  our  fathers  instituted  from  the  city  which ordained  and  established  them. 59  ^  These  things,  O  Lacedaemonians,  would  not  be  for
+We  entreat  you  by  Y^^r  honour.  They  would  be  an  ofthe  common  gods  of  fence  against  the  common  feeling  of
 Hellas,  by  your  fathers'    Hellas    and    against    your    ancestors.
 
 oaths,  not  to  betray  us.     ^^  i        i  i    i  i  i    ^  l.  ,.
@@ -7802,12 +8081,14 @@ hunger:  if  you  will  not  1,1,  -t     ^u
 
 heafusjtitus  back  in  ^rder  that  you  may  gratify  the  enmity ourcity,andletns  meet  of  another.  Spare  US,  and  let  your our  fate.  heart  be  softened  towards  us  ;  be  wise,
 
-and  have  mercy  upon  us,  considering  not  only  how  terrible will  be  our  fate,  but  who  the  sufferers  are  ;  think  too  of the  uncertainty  of  fortune,  which  may  strike  any  one  however innocent.  We  implore  you,  as  is  becoming  and natural  in  our  hour  of  need,  by  the  Gods  whom  the Hellenes  worship  at  common  altars,  to  listen  to  our prayers.  We  appeal  to  the  oaths  which  your  fathers  swore, and  entreat  you  not  to  forget  them.  We  kneel  at  your fathers'  tombs,  and  we  call  upon  the  dead  not  to  let  us  be
+and  have  mercy  upon  us,  considering  not  only  how  terrible will  be  our  fate,  but  who  the  sufferers  are  ;  think  too  of the  uncertainty  of  fortune,  which  may  strike  any  one  however innocent.  We  implore  you,  as  is  becoming  and natural  in  our  hour  of  need,  by  the  Gods  whom  the
+Hellenes  worship  at  common  altars,  to  listen  to  our prayers.  We  appeal  to  the  oaths  which  your  fathers  swore, and  entreat  you  not  to  forget  them.  We  kneel  at  your fathers'  tombs,  and  we  call  upon  the  dead  not  to  let  us  be
 betrayed  into  the   hands  of  the   Thebans,  their   dearest
 
 59-61  ]  SPEECH    OF    THE   PLATAEANS  227
 
-friends  to  their  bitterest  enemies.  We  remind  you  of  the day  on  which  we  shared  in  their  glorious  deeds — we  who on  this  day  are  in  danger  of  meeting  a  fearful  doom.  And now  we  say  no  more  ;  to  men  in  our  case,  though  we  must, there  is  nothing  harder  than  to  make  an  end  ;  for  with  the end  comes  the  decisive  hour.  Our  last  word  is  that  we did  not  surrender  Plataea  to  the  Thebans, — far  rather would  we  have  perished  from  hunger,  the  most  miserable of  deaths, — but  to  you,  in  whom  we  trusted,  and,  if  you will  not  listen  to  us,  you  ought  at  least  to  replace  us  in  the same  position,  and  allow  us  to  choose  our  destiny,  whatever it  may  be.  We  adjure  you  not  to  deliver  us,  the Plataeans,  who  were  so  loyal  to  the  cause  of  Hellas,  and who  are  now  suppliants  to  you,  O  Lacedaemonians,  out  of your  own  hands  and  your  own  good  faith,  into  the  hands of  the  Thebans,  our  worst  enemies.  Be  our  saviours.
+friends  to  their  bitterest  enemies.  We  remind  you  of  the day  on  which  we  shared  in  their  glorious  deeds — we  who on  this  day  are  in  danger  of  meeting  a  fearful  doom.  And now  we  say  no  more  ;  to  men  in  our  case,  though  we  must, there  is  nothing  harder  than  to  make  an  end  ;  for  with  the end  comes  the  decisive  hour.  Our  last  word  is  that  we did  not  surrender  Plataea  to  the  Thebans, — far  rather would  we  have  perished  from  hunger,  the  most  miserable of  deaths, — but  to  you,  in  whom  we  trusted,  and,  if  you will  not  listen  to  us,  you  ought  at  least  to  replace  us  in  the same  position,  and  allow  us  to  choose  our  destiny,  whatever it  may  be.  We  adjure  you  not  to  deliver  us,  the
+Plataeans,  who  were  so  loyal  to  the  cause  of  Hellas,  and who  are  now  suppliants  to  you,  O  Lacedaemonians,  out  of your  own  hands  and  your  own  good  faith,  into  the  hands of  the  Thebans,  our  worst  enemies.  Be  our  saviours.
 You  are  liberating  the  other  Hellenes;  do  not  destroy us.*
 
 Such  were  the  words  of  the  Plataeans ;  whereupon  the  60 Thebans,  fearing  that  the  Lacedae-  The  Thebans  aha monians  might  give  way,  came  forward  obtain  leave  to  speak. and  said  that  since,  against  their  judgment,  the  Plataeans had  been  allowed,  instead  of  answering  the  question,  to make  a  long  defence,  they  too  wished  to  speak.  Permission was  granted,  and  they  spoke  as  follows  : —
@@ -7835,7 +8116,8 @@ Q2
 
 228  REPLY    OF    THE    THEBANS  [ill
 
-that  neither  our  baseness  nor  their  superior  reputation  may benefit  them,  and  that,  before  you  judge,  you  may  hear  the truth  both  about  us  and  them.  Our  quarrel  with  them arose  thus : — Some  time  after  our  first  occupation  of Boeotia'^  we  settled  Plataea  and  other  places,  out  of  which we  drove  a  mixed  multitude.  But  the  Plataeans  refused  to acknowledge  our  leadership  according  to  the  original  agreement, and,  separating  themselves  from  the  other  Boeotians, deserted  the  traditions  of  their  ancestors.  When  force was  applied  to  them  they  went  over  to  the  Athenians,  and, assisted  by  them,  did  us  a  great  deal  of  mischief;  and  we retaliated. 5  '  They  say  that  when  the  Barbarian  invaded  Hellas  they They  say  that  ivc  sided  Were  the  Only  Boeotians  who  did  not ivith  the  Persian  in  the  join  the  Persian  ;  and  this  is  their  great
+that  neither  our  baseness  nor  their  superior  reputation  may benefit  them,  and  that,  before  you  judge,  you  may  hear  the truth  both  about  us  and  them.  Our  quarrel  with  them arose  thus : — Some  time  after  our  first  occupation  of
+Boeotia'^  we  settled  Plataea  and  other  places,  out  of  which we  drove  a  mixed  multitude.  But  the  Plataeans  refused  to acknowledge  our  leadership  according  to  the  original  agreement, and,  separating  themselves  from  the  other  Boeotians, deserted  the  traditions  of  their  ancestors.  When  force was  applied  to  them  they  went  over  to  the  Athenians,  and, assisted  by  them,  did  us  a  great  deal  of  mischief;  and  we retaliated. 5  '  They  say  that  when  the  Barbarian  invaded  Hellas  they They  say  that  ivc  sided  Were  the  Only  Boeotians  who  did  not ivith  the  Persian  in  the  join  the  Persian  ;  and  this  is  their  great
 ivar  of  liberation.    To    glory,   and  our  great    reproach.     But
 
 ivhtch  zve  reply  that  ive  ,         .  ^    ,  ...  .  ,         .11
@@ -7930,7 +8212,9 @@ the  fate  of  those  whom  you  slew  in  battle — for  they  indeed suffered
 
 232  REPLY   OF    THE    THEBANS  [ill
 
-Stretched  out  their  hands  to  you  ;  and  although  you  gave them  quarter,  and  then  promised  to  us  that  you  would spare  them,  in  utter  defiance  of  law  you  took  their  lives — was  not  that  a  cruel  act?  Here  are  three  crimes  which you  committed  within  a  few  hours  ;  the  breach  of  the agreement,  the  slaughter  of  the  prisoners  which  followed, and  the  lying  promise  which  you  made  to  us  that  you would  not  slay  them  if  we  did  no  injury  to  your  property in  the  fields  ;  and  yet  you  insist  that  we  are  the  criminals, and  that  you  ought  to  be  acquitted.  Not  so ;  if  the Lacedaemonians  give  just  judgment :  but  for  all  these offences  you  shall  suffer. 67  ^  We  have  entered  into  particulars,  Lacedaemonians, You  should  know  ihe  both  for  your  sakes  and  for  our  own, /;-/////  oho-ut  the  Plat-  that  you  may  know  the  sentence  which
+Stretched  out  their  hands  to  you  ;  and  although  you  gave them  quarter,  and  then  promised  to  us  that  you  would spare  them,  in  utter  defiance  of  law  you  took  their  lives — was  not  that  a  cruel  act?  Here  are  three  crimes  which you  committed  within  a  few  hours  ;  the  breach  of  the agreement,  the  slaughter  of  the  prisoners  which  followed, and  the  lying  promise  which  you  made  to  us  that  you would  not  slay  them  if  we  did  no  injury  to  your  property in  the  fields  ;  and  yet  you  insist  that  we  are  the  criminals, and  that  you  ought  to  be  acquitted.  Not  so ;  if  the
+Lacedaemonians  give  just  judgment :  but  for  all  these offences  you  shall  suffer. 67  ^  We  have  entered  into  particulars,  Lacedaemonians,
+You  should  know  ihe  both  for  your  sakes  and  for  our  own, /;-/////  oho-ut  the  Plat-  that  you  may  know  the  sentence  which
 aeans.     If  they    had  ^^^  going  to  pass  on  them  to  be
 
 the  virtues  to  which  they     ^  1       mi  •    1
@@ -7978,7 +8262,9 @@ found    at    Cyllene    thirteen    Leucadian    and   Ambraciot
 
 69,  7o]  THE    CORCYRAEAN   SEDITION  235
 
-triremes,  and  Brasidas  the  son  of  Tellis,  who  had  been sent  out  as  a  commissioner  to  advise  Alcidas.  The  Lacedaemonians at  home,  after  the  failure  of  their  attempt  on Lesbos,  had  determined  to  increase  their  navy  and  sail to  Corcyra,  which  was  in  a  state  of  revolution.  The Athenian  squadron  at  Naupactus  consisted  of  twelve ships  only,  and  the  Lacedaemonians  wanted  to  reach the  island  before  any  more  vessels  could  arrive  from Athens.  Brasidas  and  Alcidas  made  their  preparations accordingly.
+triremes,  and  Brasidas  the  son  of  Tellis,  who  had  been sent  out  as  a  commissioner  to  advise  Alcidas.  The  Lacedaemonians at  home,  after  the  failure  of  their  attempt  on Lesbos,  had  determined  to  increase  their  navy  and  sail to  Corcyra,  which  was  in  a  state  of  revolution.  The
+Athenian  squadron  at  Naupactus  consisted  of  twelve ships  only,  and  the  Lacedaemonians  wanted  to  reach the  island  before  any  more  vessels  could  arrive  from
+Athens.  Brasidas  and  Alcidas  made  their  preparations accordingly.
 
 Now  Corcyra  had  been  in  an  unsettled  state  ever  since  70 the  return  of  the  prisoners  who  were
 
@@ -7994,13 +8280,15 @@ leader,  was  summoned  by  the  partisans    "^,f'^  ",  '      '^f  ^-^  J^
 
 '  ''  ^  oligarehs,   and  murder
 
-of  the  Peloponnesians  to  take  his  trial,  of  Peithias  and  of  sixty they  affirming  that  he  wanted  to  bring  others, Corcyra  under  the  yoke  of  Athens.  He  was  acquitted, and  then  he  in  turn  summoned  their  five  richest  men, declaring  that  they  were  in  the  habit  of  cutting  poles  for vines  in  the  sacred  precinct  of  Zeus  and  Alcinous  ;  now
+of  the  Peloponnesians  to  take  his  trial,  of  Peithias  and  of  sixty they  affirming  that  he  wanted  to  bring  others,
+Corcyra  under  the  yoke  of  Athens.  He  was  acquitted, and  then  he  in  turn  summoned  their  five  richest  men, declaring  that  they  were  in  the  habit  of  cutting  poles  for vines  in  the  sacred  precinct  of  Zeus  and  Alcinous  ;  now
 
 "  Cp.  i.  55  med.  ''  ;!^i6o.ooo.  ^  Cp.  i.  44.
 
 236  THE    CORCYRAEAN  SEDITION  [ill
 
-for  each  pole  the  penalty  was  fixed  at  a  stater ".  They were  condemned ;  but  the  fine  was  so  excessive  that  they went  and  sat  as  suppliants  in  the  temple  of  Zeus  and Alcinous,  begging  that  they  might  pay  the  money  by instalments.  Peithias,  who  happened  to  be  a  member  of the  senate  as  well  as  the  popular  leader,  persuaded  the senators  to  put  the  law  in  execution.  The  culprits, knowing  that  the  law  was  against  them,  and  perceiving that  Peithias  ^  as  long  as  he  remained  in  the  senate  would try  to  induce  the  people  ^^  to  make  an  alliance  offensive and  defensive  with  Athens,  conspired  together,  and,  rushing into  the  council  chamber  with  daggers  in  their  hands, slew  him  and  others  to  the  number  of  sixty,  as  well  private persons  as  senators.  A  few  who  were  of  the  same  party with  him  took  refuge  in  the  Athenian  trireme,  which  had not  yet  left.
+for  each  pole  the  penalty  was  fixed  at  a  stater ".  They were  condemned ;  but  the  fine  was  so  excessive  that  they went  and  sat  as  suppliants  in  the  temple  of  Zeus  and
+Alcinous,  begging  that  they  might  pay  the  money  by instalments.  Peithias,  who  happened  to  be  a  member  of the  senate  as  well  as  the  popular  leader,  persuaded  the senators  to  put  the  law  in  execution.  The  culprits, knowing  that  the  law  was  against  them,  and  perceiving that  Peithias  ^  as  long  as  he  remained  in  the  senate  would try  to  induce  the  people  ^^  to  make  an  alliance  offensive and  defensive  with  Athens,  conspired  together,  and,  rushing into  the  council  chamber  with  daggers  in  their  hands, slew  him  and  others  to  the  number  of  sixty,  as  well  private persons  as  senators.  A  few  who  were  of  the  same  party with  him  took  refuge  in  the  Athenian  trireme,  which  had not  yet  left.
 
 71  The  next  step  taken  by  the  conspirators  was  to  assemble
 Temporary  triumph    the  people  and  tell  them  that  they  had
@@ -8234,7 +8522,9 @@ burymedon  and  the  Athenian  ileet  the    ,  ,  ,       ,    ,/
 
 •^  but  soon  return  to  the
 
-surviving  oligarchs,  who  to  the  number  inland  and  occupy of  five  hundred  had  escaped,  seized  Mount  Istonl certain  forts  on  the  mainland,  and  thus  became  masters  of the  territory  on  the  opposite  coast  which  belonged  to Corcyra.  Thence  issuing  forth,  they  plundered  the Corcyraeans  in  the  island,  and  did  much  harm,  so  that  there was  a  great  famine  in  the  city.  They  also  sent  ambassadors to  Lacedaemon  and  Corinth,  begging  that  they  might be  restored,  but,  failing  of  their  object,  they  procured boats  and  auxiliaries,  and  passed  over  to  Corcyra  about  six
+surviving  oligarchs,  who  to  the  number  inland  and  occupy of  five  hundred  had  escaped,  seized  Mount  Istonl certain  forts  on  the  mainland,  and  thus  became  masters  of the  territory  on  the  opposite  coast  which  belonged  to
+Corcyra.  Thence  issuing  forth,  they  plundered  the
+Corcyraeans  in  the  island,  and  did  much  harm,  so  that  there was  a  great  famine  in  the  city.  They  also  sent  ambassadors to  Lacedaemon  and  Corinth,  begging  that  they  might be  restored,  but,  failing  of  their  object,  they  procured boats  and  auxiliaries,  and  passed  over  to  Corcyra  about  six
 
 246  THE   AFFAIRS    OF  SICILY  [ill
 
@@ -8273,7 +8563,8 @@ Athens  certainly  nothing  was  more  ruinous  ;  not  less  than
 four  thousand  four  hundred  Athenian  hoplites  who  were on  the  roll  died,  and  also  three  hundred  horsemen ;  how many  of  the  common  people  could  never  be  ascertained.
 This  too  was  the  time  when  the  frequent  earthquakes occurred  at  Athens,  in  Euboea,  and  in  Boeotia,  especially at  Orchomenos^
 
-During  the  same  winter  the  Athenians  in  Sicily  and  the  88 Rhegians  made  an  expedition  with  Fruitless  expedition thirty  ships  against  the  islands  of  against  the  Aeolian Aeolus,  as  they  are  called,  which  in  '-^'^^''^^"• summer  time  cannot  be  attacked  owing  to  the  want  of water.  These  islands  belong  to  the  Liparaeans,  who  are colonists  of  the  Cnidians  :  they  inhabit  one  of  them,  which is  not  large,  and  is  called  Lipara ;  from  this  they  go  and cultivate  the  rest,  Didyme,  Strongyle,  and  Hiera.  The inhabitants  believe  that  the  forge  of  Hephaestus  is  in Hiera,  because  the  island  sends  up  a  blaze  of  fire  in  the night-time  and  clouds  of  smoke  by  day.  The  Aeolian islands  lie  off  the  territory  of  the  Sicels  and  Messenians  ; they  were  in  alliance  with  Syracuse.  The  Athenians wasted  the  country,  but  finding  that  the  inhabitants  would not  yield,  sailed  back  to  Rhegium.  And  so  ended  the winter,  and  with  it  the  fifth  year  in  the  Peloponnesian War  of  which  Thucydides  wrote  the  history.
+During  the  same  winter  the  Athenians  in  Sicily  and  the  88 Rhegians  made  an  expedition  with  Fruitless  expedition thirty  ships  against  the  islands  of  against  the  Aeolian Aeolus,  as  they  are  called,  which  in  '-^'^^''^^"• summer  time  cannot  be  attacked  owing  to  the  want  of water.  These  islands  belong  to  the  Liparaeans,  who  are colonists  of  the  Cnidians  :  they  inhabit  one  of  them,  which is  not  large,  and  is  called  Lipara ;  from  this  they  go  and cultivate  the  rest,  Didyme,  Strongyle,  and  Hiera.  The inhabitants  believe  that  the  forge  of  Hephaestus  is  in
+Hiera,  because  the  island  sends  up  a  blaze  of  fire  in  the night-time  and  clouds  of  smoke  by  day.  The  Aeolian islands  lie  off  the  territory  of  the  Sicels  and  Messenians  ; they  were  in  alliance  with  Syracuse.  The  Athenians wasted  the  country,  but  finding  that  the  inhabitants  would not  yield,  sailed  back  to  Rhegium.  And  so  ended  the winter,  and  with  it  the  fifth  year  in  the  Peloponnesian War  of  which  Thucydides  wrote  the  history.
 
 In  the  ensuing  summer  the   Peloponnesians  and  their  89
 allies,  under  the  command  of  Agis  the        The  eaHhquakes  eon-  ^j^gg^^^*
@@ -8344,7 +8635,8 @@ of   NlCeratUS,     wishing    to    subdue    the     concert  zvith  the  Athe
 
 Melians,     who,      although      they     were     ian    land-forces,   defeat
 
-islanders,  resisted  them  and  would  not  the  inhabitants. join  their  alliance  ^  So  they  ravaged  their  country,  but finding  that  the  Melians  would  not  yield,  they  sailed  away to  Oropus,  opposite  Euboea.  There  they  put  in  at  nightfall, and  the  hoplites  disembarking  went  at  once  by  land  to Tanagra  in  Boeotia.  Meanwhile  the  entire  Athenian force,  under  the  command  of  Hipponicus  the  son  of Callias,  and  Eurymedon  the  son  of  Thucles,  upon  a  signal given  marched  to  meet  them  at  the  same  spot.  There they  encamped,  and  all  together  devastated  the  country, remaining  at  Tanagra  during  that  day  and  the  following night.  On  the  morrow  they  defeated  the  Tanagraeans who  sallied  out  upon  them,  and  also  some  Thebans  who had  come  to  their  aid  ;  they  then  took  up  the  arms  of  the slain,  raised  a  trophy,  and  returned,  the  one  part  of the  forces  back  again  to  the  city,  the  other  to  their  ships.
+islanders,  resisted  them  and  would  not  the  inhabitants. join  their  alliance  ^  So  they  ravaged  their  country,  but finding  that  the  Melians  would  not  yield,  they  sailed  away to  Oropus,  opposite  Euboea.  There  they  put  in  at  nightfall, and  the  hoplites  disembarking  went  at  once  by  land  to Tanagra  in  Boeotia.  Meanwhile  the  entire  Athenian force,  under  the  command  of  Hipponicus  the  son  of
+Callias,  and  Eurymedon  the  son  of  Thucles,  upon  a  signal given  marched  to  meet  them  at  the  same  spot.  There they  encamped,  and  all  together  devastated  the  country, remaining  at  Tanagra  during  that  day  and  the  following night.  On  the  morrow  they  defeated  the  Tanagraeans who  sallied  out  upon  them,  and  also  some  Thebans  who had  come  to  their  aid  ;  they  then  took  up  the  arms  of  the slain,  raised  a  trophy,  and  returned,  the  one  part  of the  forces  back  again  to  the  city,  the  other  to  their  ships.
 Nicias  with  his  sixty  ships  then  sailed  to  the  coast  of Locris  ;  after  ravaging  the  country  he  returned  home.
 
 About    the    same   time    the    Lacedaemonians    founded  92
@@ -8395,8 +8687,12 @@ in   the   thirty  Athenian   ships  ^^  about    ^ompjeting  the  blockade
 
 -^  ^  ts    persuaded     by    the
 
-Peloponnesus  set  an  ambuscade  at  Messenians  to  invade Ellomenus  in  Leucadia  and  killed  a  Aetoiia. few  of  the  guards  of  the  country.  They  next  attacked Leucas  itself  with  a  larger  armament,  consisting  of  the Acarnanians,  who  followed  them  with  their  whole  forces, all  but  the  inhabitants  of  Oeniadae  c,  and  some  Zacynthians and  Cephallenians,  together  with  fifteen  ships  from  Corcyra.
-The  Leucadians  saw  their  territory  both  on  the  mainland and  within  the  isthmus,  where  the  town  of  Leucas  and  the temple  of  Apollo  are  situated,  ravaged  by  the  enemy ;  but being  powerless  against  a  superior  force,  they  remained inactive.  The  Acarnanians  begged  Demosthenes,  the Athenian  general,  to  cut  Leucas  off  by  a  wall,  thinking  that they  could  easily  take  the  city  and  so  rid  themselves  of  an old  enemy.  But  just  then  he  was  persuaded  by  the  Messenians that,  having  such  an  army  in  the  field,  it  would  be a  great  thing  to  attack  the  Aetolians :  they  were  the enemies  of  Naupactus,  and  if  he  defeated  them  he  would
+Peloponnesus  set  an  ambuscade  at  Messenians  to  invade
+Ellomenus  in  Leucadia  and  killed  a  Aetoiia.
+few  of  the  guards  of  the  country.  They  next  attacked
+Leucas  itself  with  a  larger  armament,  consisting  of  the Acarnanians,  who  followed  them  with  their  whole  forces, all  but  the  inhabitants  of  Oeniadae  c,  and  some  Zacynthians and  Cephallenians,  together  with  fifteen  ships  from  Corcyra.
+The  Leucadians  saw  their  territory  both  on  the  mainland and  within  the  isthmus,  where  the  town  of  Leucas  and  the temple  of  Apollo  are  situated,  ravaged  by  the  enemy ;  but being  powerless  against  a  superior  force,  they  remained inactive.  The  Acarnanians  begged  Demosthenes,  the
+Athenian  general,  to  cut  Leucas  off  by  a  wall,  thinking  that they  could  easily  take  the  city  and  so  rid  themselves  of  an old  enemy.  But  just  then  he  was  persuaded  by  the  Messenians that,  having  such  an  army  in  the  field,  it  would  be a  great  thing  to  attack  the  Aetolians :  they  were  the enemies  of  Naupactus,  and  if  he  defeated  them  he  would
 
 "^  Cp.  V.  52  init.  ^  Cp.  iii.  91  init.  ^  Cp.  ii.  102  init.
 
@@ -8411,8 +8707,10 @@ Boeotta,  ivhicli  he  hopes  ^
 to  attack  ivith  an  allied   allies  on  the   mainland,   to  whom   he
 force.  hoped  to  add  the  Aetolians,  he  could
 
-make  his  way  by  land  to  attack  Boeotia.  He  might proceed  through  the  Ozolian  Locri  to  the  Dorian  Cytinium, keeping  Mount  Parnassus  on  the  right,  until  he  came down  upon  the  Phocians.  They  would  probably  be  eager to  join  in  the  expedition  because  they  had  always  been friendly  to  Athens,  or,  if  unwilling,  they  might  be  coerced ; and  once  in  Phocis  he  would  be  on  the  borders  of Boeotia.  So  he  left  Leucas  with  all  his  army,  much against  the  will  of  the  Acarnanians,  and  sailed  to  Sollium.
-He  there  communicated  his  design  to  them,  but  they  would not  accompany  him  because  he  had  refused  to  blockade Leucas ;  so  with  the  remainder  of  his  army,  which  consisted of  Cephallenians,  Messenians,  Zacynthians,  and three  hundred  marines  belonging  to  the  Athenian  fleet  ^ the  fifteen  Corcyraean  vessels  having  left,  he  marched against  the  Aetolians,  starting  from  Oeneon  in  Locris.
+make  his  way  by  land  to  attack  Boeotia.  He  might proceed  through  the  Ozolian  Locri  to  the  Dorian  Cytinium, keeping  Mount  Parnassus  on  the  right,  until  he  came down  upon  the  Phocians.  They  would  probably  be  eager to  join  in  the  expedition  because  they  had  always  been friendly  to  Athens,  or,  if  unwilling,  they  might  be  coerced ; and  once  in  Phocis  he  would  be  on  the  borders  of
+Boeotia.  So  he  left  Leucas  with  all  his  army,  much against  the  will  of  the  Acarnanians,  and  sailed  to  Sollium.
+He  there  communicated  his  design  to  them,  but  they  would not  accompany  him  because  he  had  refused  to  blockade
+Leucas ;  so  with  the  remainder  of  his  army,  which  consisted of  Cephallenians,  Messenians,  Zacynthians,  and three  hundred  marines  belonging  to  the  Athenian  fleet  ^ the  fifteen  Corcyraean  vessels  having  left,  he  marched against  the  Aetolians,  starting  from  Oeneon  in  Locris.
 The  Ozolian  Locrians  were  allies  of  the  Athenians,  and
 
 *  Cp.  ch.  94  init.
@@ -8422,7 +8720,8 @@ The  Ozolian  Locrians  were  allies  of  the  Athenians,  and
 they  were  to  meet  him  with  their  whole  force  in  the  interior of  the  country.  They  dwelt  on  the  border  of  the Aetolians,  and  as  they  were  armed  in  a  similar  manner and  knew  their  country  and  ways  of  fighting,  their  help in  the  expedition  seemed  likely  to  be  very  valuable.
 
 He  encamped  the  first  night  at  the  temple  of  Nemean  96 Zeus,  where  the  poet  Hesiod  is  said  to  The  ActoUans  colled have  been  killed  by  the  inhabitants  in  their  forces. fulfilment  of  an  oracle  which  foretold  that  he  should  die at  Nemea.  Early  the  next  morning  he  proceeded  on  his march  into  Aetolia.  On  the  first  day  he  took  Potidania, on  the  second  Crocyleium,  on  the  third  Teichium.  There he  stayed  and  sent  back  the  spoils  to  Eupalium  in  Locris.
-For  he  did  not  intend  to  attack  the Ophioneans  yet;  when he  had  subjugated  the  rest  of  the  country  he  would  return to  Naupactus  and  make  a  second  expedition  against  them if  they  continued  to  resist.  The  Aetolians  were  aware  of his  designs  from  the  very  first ;  and  no  sooner  did  he  enter their  territory  than  they  all  collected  in  great  force  ;  even the  most  distant  of  the  Ophioneans,  the  Bomieans  and Callieans  who  reach  down  towards  the  Malian  Gulf,  came to  the  aid  of  their  countrymen.
+For  he  did  not  intend  to  attack  the Ophioneans  yet;  when he  had  subjugated  the  rest  of  the  country  he  would  return to  Naupactus  and  make  a  second  expedition  against  them if  they  continued  to  resist.  The  Aetolians  were  aware  of his  designs  from  the  very  first ;  and  no  sooner  did  he  enter their  territory  than  they  all  collected  in  great  force  ;  even the  most  distant  of  the  Ophioneans,  the  Bomieans  and
+Callieans  who  reach  down  towards  the  Malian  Gulf,  came to  the  aid  of  their  countrymen.
 
 The  Messenians   repeated  the  advice  which  they  had  97
 originally  given  to  Demosthenes.  They       Demosthems  hurries
@@ -8447,11 +8746,13 @@ return  to  Navipactus,  But  at  length  the  captam  of  the  archers and  the
 Demosthenes    remains    command    no    longer    kept    together.
 
 The  Athenians  themselves  grew  weary of  the  long  and  tedious  struggle.  The  Aetolians  came closer  and  closer,  and  never  ceased  hurling  darts  at  them.
-At  last  they  turned  and  fled,  and  falling  into  ravines, out  of  which  there  was  no  way,  or  losing  themselves  in a  strange  country,  they  perished.  Their  guide,  Chromon the  Messenian,  had  been  killed.  The  Aetolians,  who  were light-armed  and  swift  of  foot,  followed  at  their  heels,  hurling darts,  and  caught  and  slew  many  of  them  in  the  actual rout.  The  greater  number  missed  their  way  and  got  into the  woods,  out  of  which  no  path  led ;  and  their  enemies brought  fire  and  burnt  the  wood  about  them.  So  the Athenian  army  tried  every  means  of  escape  and  perished in  all  manner  of  ways.  The  survivors  with  difficulty  made their  way  to  the  sea  at  Oeneon  in  Locris,  whence  they  had set  out.  Many  of  the  allies  fell,  and  of  the  Athenian  heavyarmed  about  a  hundred  and  twenty,  all  in  the  flower  of their  youth  ;  they  were  the  very  finest  men  whom  the  city of  Athens  lost  during  the  war.  Procles,  one  of  the  two generals,  was  also  killed.  When  they  had  received  the bodies  of  their  dead  under  a  flag  of  truce  from  the  Aetol-
+At  last  they  turned  and  fled,  and  falling  into  ravines, out  of  which  there  was  no  way,  or  losing  themselves  in a  strange  country,  they  perished.  Their  guide,  Chromon the  Messenian,  had  been  killed.  The  Aetolians,  who  were light-armed  and  swift  of  foot,  followed  at  their  heels,  hurling darts,  and  caught  and  slew  many  of  them  in  the  actual rout.  The  greater  number  missed  their  way  and  got  into the  woods,  out  of  which  no  path  led ;  and  their  enemies brought  fire  and  burnt  the  wood  about  them.  So  the
+Athenian  army  tried  every  means  of  escape  and  perished in  all  manner  of  ways.  The  survivors  with  difficulty  made their  way  to  the  sea  at  Oeneon  in  Locris,  whence  they  had set  out.  Many  of  the  allies  fell,  and  of  the  Athenian  heavyarmed  about  a  hundred  and  twenty,  all  in  the  flower  of their  youth  ;  they  were  the  very  finest  men  whom  the  city of  Athens  lost  during  the  war.  Procles,  one  of  the  two generals,  was  also  killed.  When  they  had  received  the bodies  of  their  dead  under  a  flag  of  truce  from  the  Aetol-
 
 98-101]  LACEDAEMONIAN  ATTACK  UPON  NAUPACTUS2^^
 
-ians,  they  retreated  to  Naupactus,  and  returned  in  their ships  to  Athens.  Demosthenes  remained  behind  in Naupactus  and  the  neighbourhood  ;  for,  after  what  had happened,  he  feared  the  anger  of  the  Athenians.
+ians,  they  retreated  to  Naupactus,  and  returned  in  their ships  to  Athens.  Demosthenes  remained  behind  in
+Naupactus  and  the  neighbourhood  ;  for,  after  what  had happened,  he  feared  the  anger  of  the  Athenians.
 
 About  the  same  time  the  Athenian  forces  engaged  in  99
 Sicily,  sailing  to  the  territory  of  Locri        r/ie  Italian  Locnans
@@ -8495,7 +8796,8 @@ A mbraciots  project  an    took    Oeneon  *   and    Eupalium  %   two
 attack  on  the  Amphi-    Locrian  towns  which  refused  to  come
 fgos.  ^^  terms.     When  they  had  arrived  in
 
-the  territory  of  Naupactus  and  the  Aetolians  had  at  length joined  them,  they  devastated  the  country,  and  after  taking the  unwalled  suburbs  of  the  town  marched  against  Molycrium,  a  colony  of  the  Corinthians  subject  to  Athens, which  they  captured.  But  Demosthenes  the  Athenian, who  after  his  misfortune  in  Aetolia  was  still  in  the  neighbourhood of  Naupactus,  having  previous  intelligence,  and fearing  for  the  town,  went  and  persuaded  the  Acarnanians, much  against  their  will — for  they  had  not  forgotten  his  withdrawal from  Leucas — to  assist  Naupactus.  So  they  sent with  him  on  board  the  Athenian  ships  ^  a  thousand  hoplites ;  these  got  in  and  saved  the  place,  which  was  in  danger of  having  to  capitulate,  owing  to  the  extent  of  the  wall  and the  paucity  of  its  defenders.  Eurylochus  and  his  soldiers, when  they  saw  that  the  garrison  had  been  reinforced,  and that  there  was  no  possibility  of  taking  the  city  by  storm, instead  of  going  back  to  Peloponnesus,  retired  into  the country  of  Aeolis,  which  is  now  called  by  the  names  of  the towns  Calydon  and  Pleuron,  and  to  other  places  in  the neighbourhood  ;  also  to  Proschium  in  Aetolia.  For  the Ambraciots  sent  and  persuaded  them  to  take  part  in  an attack  on  the  Amphilochian  Argos  and  the  rest  of  Amphi-
+the  territory  of  Naupactus  and  the  Aetolians  had  at  length joined  them,  they  devastated  the  country,  and  after  taking the  unwalled  suburbs  of  the  town  marched  against  Molycrium,  a  colony  of  the  Corinthians  subject  to  Athens, which  they  captured.  But  Demosthenes  the  Athenian, who  after  his  misfortune  in  Aetolia  was  still  in  the  neighbourhood of  Naupactus,  having  previous  intelligence,  and fearing  for  the  town,  went  and  persuaded  the  Acarnanians, much  against  their  will — for  they  had  not  forgotten  his  withdrawal from  Leucas — to  assist  Naupactus.  So  they  sent with  him  on  board  the  Athenian  ships  ^  a  thousand  hoplites ;  these  got  in  and  saved  the  place,  which  was  in  danger of  having  to  capitulate,  owing  to  the  extent  of  the  wall  and the  paucity  of  its  defenders.  Eurylochus  and  his  soldiers, when  they  saw  that  the  garrison  had  been  reinforced,  and that  there  was  no  possibility  of  taking  the  city  by  storm, instead  of  going  back  to  Peloponnesus,  retired  into  the country  of  Aeolis,  which  is  now  called  by  the  names  of  the towns  Calydon  and  Pleuron,  and  to  other  places  in  the neighbourhood  ;  also  to  Proschium  in  Aetolia.  For  the
+Ambraciots  sent  and  persuaded  them  to  take  part  in  an attack  on  the  Amphilochian  Argos  and  the  rest  of  Amphi-
 
 «  Cp.  iii.  95  fin.  •*  Cp.  iii.  96  med.  *  Cp.  iii,  105  fin
 
@@ -8509,7 +8811,8 @@ Hellenic  allies  made   an  attack   upon        7-/^^  Athenimis   are
 
 the   Sicel   fort   of  IneSSa,   a    Sicel   town     defeated  at  Inessa,  but
 
-of  which  the  citadel  was  held  by  the  ^''e  vietonous  in  LocHs, Syracusans.  They  were  joined  by  many  of  the  Sicels, who  had  formerly  been  allies  to  the  Syracusans,  and, having  been  held  down  by  them,  had  now  revolted  to  the Athenians.  The  attempt  failed,  and  they  retreated.  But during  their  retreat  the  Syracusans  sallied  out  and  fell upon  the  allies  who  were  in  the  rear  of  the  Athenians, routed  them,  and  put  to  flight  a  part  of  their  forces  with great  loss.  Soon  afterwards.  Laches  and  the  Athenians in  the  fleet  made  several  descents  upon  Locris.  At  the river  Caecinus  they  defeated  about  three  hundred  Locrians who  came  out  to  meet  them  under  Proxenus  the  son  of Capaton,  took  arms  from  the  slain,  and  returned.
+of  which  the  citadel  was  held  by  the  ^''e  vietonous  in  LocHs, Syracusans.  They  were  joined  by  many  of  the  Sicels, who  had  formerly  been  allies  to  the  Syracusans,  and, having  been  held  down  by  them,  had  now  revolted  to  the Athenians.  The  attempt  failed,  and  they  retreated.  But during  their  retreat  the  Syracusans  sallied  out  and  fell upon  the  allies  who  were  in  the  rear  of  the  Athenians, routed  them,  and  put  to  flight  a  part  of  their  forces  with great  loss.  Soon  afterwards.  Laches  and  the  Athenians in  the  fleet  made  several  descents  upon  Locris.  At  the river  Caecinus  they  defeated  about  three  hundred  Locrians who  came  out  to  meet  them  under  Proxenus  the  son  of
+Capaton,  took  arms  from  the  slain,  and  returned.
 
 In  the  same  winter  the  Athenians,  by  command  of  an  104
 
@@ -8564,7 +8867,8 @@ the  Amphilochian    Argos   with    three    ^^philochian    Argos,
 
 ,1  J   1        -,'  rj^,  .  1     1    .1         zvhich     the    Amphilo-
 
-thousand  hophtes.  They  mvaded  the  ^.;„.^^^^  Acamanians, Argive  territory  and  seized  Olpae,  a  and  Athenians  unite  to
+thousand  hophtes.  They  mvaded  the  ^.;„.^^^^  Acamanians,
+Argive  territory  and  seized  Olpae,  a  and  Athenians  unite  to
 strong  fort  on  a  hill  by  the  sea-side,    pfoted.  TheAmbmciots
 
 1  •   1     .       r  1  .1        A  •  seise  Olpae,  and  send
@@ -8573,7 +8877,9 @@ which  in  lormer  days  the  Acarnanians     r       •  /  ^
 
 J  Jor  retnjorcernents.
 
-had  fortified  and  used  as  a  common  hall of  justice.  The  place  is  about  three  miles  from  Argos,  which is  also  on  the  sea-shore.  One  division  of  the  Acarnanians came  to  the  aid  of  Argos,  while  another  encamped  at  a  spot called  the  Wells,  where  they  could  lie  in  wait  for  Eurylochus and  the  Peloponnesians,  and  prevent  them  from joining  the  Ambraciots  unobserved.  They  also  despatched a  messenger  to  Demosthenes,  who  had  led  the  Athenian expedition  into  Aetolia,  asking  him  to  be  their  commander, and  sent  for  twenty  Athenian  ships  which  were  just  then cruising  about  the  Peloponnese  under  the  command  of Aristoteles  the  son  of  Timocrates,  and  Hierophon  the  son of  Antimnestus.  The  Ambraciots  sent  a  messenger  from Olpae  to  their  own  citizens,  bidding  them  come  and  help them  with  their  entire  force ;  for  they  were  afraid  that Eurylochus  and  his  followers  might  not  be  able  to  make their  way  through  the  Acarnanians,  and  then  they  would have  either  to  fight  alone,  or  to  attempt  a  hazardous retreat.
+had  fortified  and  used  as  a  common  hall of  justice.  The  place  is  about  three  miles  from  Argos,  which is  also  on  the  sea-shore.  One  division  of  the  Acarnanians came  to  the  aid  of  Argos,  while  another  encamped  at  a  spot called  the  Wells,  where  they  could  lie  in  wait  for  Eurylochus and  the  Peloponnesians,  and  prevent  them  from joining  the  Ambraciots  unobserved.  They  also  despatched a  messenger  to  Demosthenes,  who  had  led  the  Athenian expedition  into  Aetolia,  asking  him  to  be  their  commander, and  sent  for  twenty  Athenian  ships  which  were  just  then cruising  about  the  Peloponnese  under  the  command  of
+Aristoteles  the  son  of  Timocrates,  and  Hierophon  the  son of  Antimnestus.  The  Ambraciots  sent  a  messenger  from
+Olpae  to  their  own  citizens,  bidding  them  come  and  help them  with  their  entire  force ;  for  they  were  afraid  that Eurylochus  and  his  followers  might  not  be  able  to  make their  way  through  the  Acarnanians,  and  then  they  would have  either  to  fight  alone,  or  to  attempt  a  hazardous retreat.
 
 Eur3dochus  and  the  Peloponnesians,  when  they  heard  106
 that   the   Ambraciots   had    arrived    at       ^^^^.^.^  of  the  Pelo-
@@ -8586,7 +8892,9 @@ S  2
 
 26o  BATTLE    OF  OLPAE  [ill
 
-Acarnania,  leaving  the  city  and  garrison  of  Stratus  on  the right  hand,  and  the  rest  of  Acarnania  on  their  left.  The land  was  deserted,  for  the  inhabitants  had  gone  to  the assistance  of  Argos.  Crossing  the  territory  of  Stratus they  proceeded  through  Phytia  and  by  the  extreme  border of  Medeon,  and  so  through  Limnaea ;  at  last  they  left Acarnania,  and  reached  the  friendly  territory  of  the Agraeans.  Then  taking  to  Mount  Thyamus,  which  is open  country,  they  marched  on  and  descended  into  the plain  of  Argos  after  dark.  Making  their  way  unobserved between  the  city  of  Argos  and  the  Acarnanian  force stationed  at  the  Wells,  they  at  length  reached  the  Ambraciots  at  Olpae. 107  The  two  armies  having  effected  this  junction  moved  at
+Acarnania,  leaving  the  city  and  garrison  of  Stratus  on  the right  hand,  and  the  rest  of  Acarnania  on  their  left.  The land  was  deserted,  for  the  inhabitants  had  gone  to  the assistance  of  Argos.  Crossing  the  territory  of  Stratus they  proceeded  through  Phytia  and  by  the  extreme  border of  Medeon,  and  so  through  Limnaea ;  at  last  they  left
+Acarnania,  and  reached  the  friendly  territory  of  the
+Agraeans.  Then  taking  to  Mount  Thyamus,  which  is open  country,  they  marched  on  and  descended  into  the plain  of  Argos  after  dark.  Making  their  way  unobserved between  the  city  of  Argos  and  the  Acarnanian  force stationed  at  the  Wells,  they  at  length  reached  the  Ambraciots  at  Olpae. 107  The  two  armies  having  effected  this  junction  moved  at
 4,,     .         .  r  break  of  day  to  a  place  called  Metro-
 
 mcnts  arrive.    Demo-    polis,  and  there  encamped.    Soon  after-
@@ -8610,7 +8918,10 @@ Demosthenes,  fearing  that  he  would  be  surrounded  by  the Peloponnesians  
 I07,  io8]    DEFEA  T  OF  LACEDAEMONIANS  AND  ALLIES  261
 
 numbering  altogether  four  hundred,  in  a  deep  lane  overgrown with  brushwood,  intending  them  to  lie  in  wait  until the  moment  of  conflict,  when  they  were  to  rush  out  from the  rear  on  the  line  of  the  enemy  where  it  overlapped.
-The  preparations  of  both  armies  were  now  complete  and they  engaged.  Demosthenes  led  his  own  right  wing,  on which  were  the  Messenians  and  a  few  Athenians,  while the  other  was  held  by  the  Acarnanians,  who  were  disposed according  to  their  cities,  and  by  the  Amphilochian  javelinmen  who  were  in  the  battle.  The  Peloponnesians  and Ambraciots  were  intermingled,  with  the  exception  of  the Mantineans,  who  were  all  collected  on  the  left  wing;  but the  extremity  of  the  wing  was  occupied  by  Eurylochus  and his  division,  who  were  opposed  to  the  Messenians  under Demosthenes.
+The  preparations  of  both  armies  were  now  complete  and they  engaged.  Demosthenes  led  his  own  right  wing,  on which  were  the  Messenians  and  a  few  Athenians,  while the  other  was  held  by  the  Acarnanians,  who  were  disposed according  to  their  cities,  and  by  the  Amphilochian  javelinmen  who  were  in  the  battle.  The  Peloponnesians  and
+Ambraciots  were  intermingled,  with  the  exception  of  the
+Mantineans,  who  were  all  collected  on  the  left  wing;  but the  extremity  of  the  wing  was  occupied  by  Eurylochus  and his  division,  who  were  opposed  to  the  Messenians  under
+Demosthenes.
 
 When  the  two  armies  were  at  close  quarters,  the  left  to8
 wing  of  the  Peloponnesians  out-flanked       ^,      ^  ;  ^
@@ -8643,7 +8954,8 @@ ivith     JJemosthenes      a
 
 secret  treaty  for  the  ^  defeat.  He  could  not  hope,  if  he Peloponnesians  only.  remained,  to  Stand  a  siege,  hemmed in  as  he  was  by  land,  and  at  sea  blockaded  by  the  Athenian ships ;  neither  could  Jie  safely  retire ;  so  entering into  a  parley  with  Demosthenes  and  theAcarnanian  generals about  the  burial  of  the  dead,  he  tried  to  negotiate  with them  at  the  same  time  for  a  retreat.  The  Athenians gave  back  to  the  enemy  their  dead,  erected  a  trophy,  and took  up  their  own  dead,  in  number  about  three  hundred.
 They  would  not  openly  agree  to  the  proposal  for  a  general retreat,  but  Demosthenes  and  his  Acarnanian  colleagues made  a  secret  treaty  with  the  Mantineans,  and  Menedaeus, and  the  other  Peloponnesian  generals  and  chief  persons, allowing  their  army  to  depart.  He  wanted  partly  to isolate  the  Ambraciots  and  their  foreign  mercenary  troops, but  much  more  to  take  away  the  character  of  the  Lacedaemonians and  Peloponnesians  among  the  Hellenes  in  those parts  and  convict  them  of  selfishness  and  treachery.
-Accordingly  the  Peloponnesians  took  up  their  dead,  and burying  them  quickly  as  well  as  they  could,  consulted secretly  how  those  who  had  permission  could  best  depart, no  Meanwhile  news  was  brought  to  Demosthenes  and  the Approach  of  the  main  Acarnanians  that  the  whole  remaining army  of  the  Ambraciots.  force  of  the  Ambraciots,  who  some
+Accordingly  the  Peloponnesians  took  up  their  dead,  and burying  them  quickly  as  well  as  they  could,  consulted secretly  how  those  who  had  permission  could  best  depart, no  Meanwhile  news  was  brought  to  Demosthenes  and  the
+Approach  of  the  main  Acarnanians  that  the  whole  remaining army  of  the  Ambraciots.  force  of  the  Ambraciots,  who  some
 Demosthenes  prepares    ^jj^g  previously  had   been  Summoned
 
 to  cut  them  off,  ^^^^    ^j^^   ^.^^  1^    ^^   j^j^    ^^^   ^^^^p^    j^
@@ -8665,7 +8977,8 @@ d,    1  1  .   1  .  and  escape  to  Apvaea.
 
 Stole  away  one  by  one,  pickmg  up    7,^^  ALradott  ^vlw
 
-as  they  went  along  what  they  pretended  try  to  follow  them  are to  be  looking  for.  But,  as  they  got  ^^'^"^• farther  away  from  Olpae,  they  quickened  their  steps,  and then  the  Ambraciots  and  others  who  happened  to  collect on  the  instant,  when  they  saw  that  they  were  leaving,  ran after  them  at  full  speed,  wanting  to  get  up  with  them.  The Acarnanians  at  first  thought  that  none  of  those  who  were going  away  were  protected  by  a  truce,  and  pursued  the Peloponnesians.  Some  of  the  generals  tried  to  keep  them back  and  explained  how  matters  stood ;  whereupon  a soldier,  suspecting  that  there  was  treachery,  hurled  a javelin  at  them.  At  length  the  soldiers  understood,  and let  the  Mantineans  and  other  Peloponnesians  go,  but  began to  kill  the  Ambraciots.  There  was  great  dispute  and uncertainty  as  to  who  was  an  Ambraciot  and  who  a  Peloponnesian.  Of  the  former  they  killed  about  two  hundred  ; the  Peloponnesians  escaped  into  the  neighbouring  country of  Agraea,  and  were  received  by  king  Salynthius  who  was their  friend.
+as  they  went  along  what  they  pretended  try  to  follow  them  are to  be  looking  for.  But,  as  they  got  ^^'^"^• farther  away  from  Olpae,  they  quickened  their  steps,  and then  the  Ambraciots  and  others  who  happened  to  collect on  the  instant,  when  they  saw  that  they  were  leaving,  ran after  them  at  full  speed,  wanting  to  get  up  with  them.  The Acarnanians  at  first  thought  that  none  of  those  who  were going  away  were  protected  by  a  truce,  and  pursued  the
+Peloponnesians.  Some  of  the  generals  tried  to  keep  them back  and  explained  how  matters  stood ;  whereupon  a soldier,  suspecting  that  there  was  treachery,  hurled  a javelin  at  them.  At  length  the  soldiers  understood,  and let  the  Mantineans  and  other  Peloponnesians  go,  but  began to  kill  the  Ambraciots.  There  was  great  dispute  and uncertainty  as  to  who  was  an  Ambraciot  and  who  a  Peloponnesian.  Of  the  former  they  killed  about  two  hundred  ; the  Peloponnesians  escaped  into  the  neighbouring  country of  Agraea,  and  were  received  by  king  Salynthius  who  was their  friend.
 
 Meanwhile  the  reinforcement  from  the  city  of  Ambracia  112
 had   reached    Idomene,   which   is   the       Demosthenesjtavmg
@@ -8697,7 +9010,8 @@ engagement,  when,  unprotected  by  the treaty,  they  tried  to  get  out  of 
 113,  114]  J^OSS    OF    THE   AMBRACIOTS  265
 
 later  disaster,  and  he  imagined  that  they  belonged  to  his own  division  of  the  army.  Some  one  present  thought  that the  herald  had  come  from  the  army  defeated  at  Idomene, and  asked  why  he  looked  so  astonished,  and  how  many  of their  men  had  fallen  ;  he  replied,  '  about  two  hundred  -"^ ' ; whereupon  the  other  rejoined,  *  These  which  you  see  are not  the  arms  of  two  hundred  men,  but  of  more  than a  thousand/  The  herald  replied,  ^  Then  they  cannot  be the  arms  of  our  men.'  The  other  answered,  *  They  must be,  if  you  were  fighting  yesterday  at  Idomene.'  '  But yesterday  we  did  not  fight  at  all ;  it  was  the  day  before,  in the  retreat.'  *  All  I  know  is  that  we  fought  yesterday  with these  men,  who  were  marching  to  your  aid  from  Ambracia.'
-When  the  herald  heard  these  words,  and  knew  that  the army  coming  from  the  city  had  perished,  he  uttered  a  cry of  anguish,  and,  overwhelmed  by  the  greatness  of  the  blow, went  away  at  once  without  doing  his  errand,  no  longer caring  to  demand  the  dead.  And  indeed  in  the  whole  war no  such  calamity  happened  within  so  few  days  to  any Hellenic  state  ^'.  I  have  not  ventured  to  set  down  the number  of  those  who  fell,  for  the  loss  would  appear incredible  when  compared  with  the  size  of  the  city.  Of this  I  am  certain,  that  if  the  Acarnanians  had  been  willing to  destroy  Ambracia  as  Demosthenes  and  the  Athenians desired,  they  might  have  taken  it  at  the  first  onset.  But they  were  afraid  that  the  Athenians,  if  they  once  got  possession of  the  place,  would  be  more  troublesome  neighbours than  the  Ambraciots  ^'.
+When  the  herald  heard  these  words,  and  knew  that  the army  coming  from  the  city  had  perished,  he  uttered  a  cry of  anguish,  and,  overwhelmed  by  the  greatness  of  the  blow, went  away  at  once  without  doing  his  errand,  no  longer caring  to  demand  the  dead.  And  indeed  in  the  whole  war no  such  calamity  happened  within  so  few  days  to  any
+Hellenic  state  ^'.  I  have  not  ventured  to  set  down  the number  of  those  who  fell,  for  the  loss  would  appear incredible  when  compared  with  the  size  of  the  city.  Of this  I  am  certain,  that  if  the  Acarnanians  had  been  willing to  destroy  Ambracia  as  Demosthenes  and  the  Athenians desired,  they  might  have  taken  it  at  the  first  onset.  But they  were  afraid  that  the  Athenians,  if  they  once  got  possession of  the  place,  would  be  more  troublesome  neighbours than  the  Ambraciots  ^'.
 
 After  assigning  a  third  part  of  the  spoils  to  the  Athen-  -^14
 ians,     the    Acarnanians    divided     the      ^.  ,  .
@@ -8725,7 +9039,8 @@ mn  fleet.     Treaty  of  the     .       -^r  ^  t-i        a  •  j
 AcarnamansandAm.  toNaupactus.  The  Acarnanians  and philochians  ivith  the  Amphilochiaus,  after  the  Athenians  and
 Ambraciots.  Demosthenes   had   left  them,  granted
 
-a  truce  to  the  Ambraciots  and  Peloponnesians  who  had fled  to  Salynthius  and  the  Agraeans ;  they  were  thus enabled  to  return  home  from  Oeniadae,  whither  they  had removed  from  the  country  of  Salynthius.  The  Acarnanians and  Amphilochians  now  made  a  treaty  of  alliance  for  one hundred  years  with  the  Ambraciots,  of  which  the  terms were  as  follows: — 'The  Ambraciots  shall  not  be  required to  join  the  Acarnanians  in  making  war  on  the  Peloponnesians, nor  the  Acarnanians  to  join  the  Ambraciots  in making  war  on  the  Athenians.  But  they  shall  aid  in  the defence  of  one  another's  territory.  The  Ambraciots  shall give  up  such  places  or  hostages  of  the  Amphilochians  as they  possess  %  and  they  shall  not  assist  Anactorium  * (which  was  hostile  to  the  Acarnanians)  '*.  Upon  these terms  they  put  an  end  to  the  war.  Soon  afterwards  the Corinthians  sent  a  force  of  their  own,  consisting  of  three hundred  hoplites  under  the  command  of  Xenocleidas  the son  of  Euthycles,  to  guard  Ambracia,  whither  they  made their  way  with  some  difficulty  by  land.  Such  was  the  end of  the  Ambracian  war.
+a  truce  to  the  Ambraciots  and  Peloponnesians  who  had fled  to  Salynthius  and  the  Agraeans ;  they  were  thus enabled  to  return  home  from  Oeniadae,  whither  they  had removed  from  the  country  of  Salynthius.  The  Acarnanians and  Amphilochians  now  made  a  treaty  of  alliance  for  one hundred  years  with  the  Ambraciots,  of  which  the  terms were  as  follows: — 'The  Ambraciots  shall  not  be  required to  join  the  Acarnanians  in  making  war  on  the  Peloponnesians, nor  the  Acarnanians  to  join  the  Ambraciots  in making  war  on  the  Athenians.  But  they  shall  aid  in  the defence  of  one  another's  territory.  The  Ambraciots  shall give  up  such  places  or  hostages  of  the  Amphilochians  as they  possess  %  and  they  shall  not  assist  Anactorium  *
+(which  was  hostile  to  the  Acarnanians)  '*.  Upon  these terms  they  put  an  end  to  the  war.  Soon  afterwards  the Corinthians  sent  a  force  of  their  own,  consisting  of  three hundred  hoplites  under  the  command  of  Xenocleidas  the son  of  Euthycles,  to  guard  Ambracia,  whither  they  made their  way  with  some  difficulty  by  land.  Such  was  the  end of  the  Ambracian  war.
 115      During   the   same  winter  the  Athenian  fleet  in  Sicily,
 
 sailing   to    Himera,    made    a    descent
@@ -8737,7 +9052,8 @@ of  Sicily.     They  send    i^Q^der  of  the  Himeraeans  from  the  in-
 
 out  Pythodorus.  .  ,  ,  ,,11^1        at
 
-tenor ;  they  also  attacked  the  Aeolian Isles.  Returning  to  Rhegium,  they  found  that  Pythodorus son  of  Isolochus,  one  of  the  Athenian  generals,  had  super-
+tenor ;  they  also  attacked  the  Aeolian
+Isles.  Returning  to  Rhegium,  they  found  that  Pythodorus son  of  Isolochus,  one  of  the  Athenian  generals,  had  super-
 seded Laches  in  the  command  of  the  fleet.     The  allies  of
 
 >^  Cp.  iii.  107  init.  ^  Cp.  i.  55  iiiit.
@@ -8745,7 +9061,9 @@ seded Laches  in  the  command  of  the  fleet.     The  allies  of
 115,  1 1 6]  THE   ATHENIANS   IN   SICILY  267
 
 the  Athenians  in  Sicily  had  sailed  to  Athens,  and  persuaded the  Athenians  to  send  a  larger  fleet  to  their  aid  ; for  their  territory  was  in  the  power  of  the  Syracusans,  and they  were  kept  off  the  sea  by  a  few  ships  only ;  so  they were  preparing  to  resist,  and  had  begun  to  collect  a  navy.
-The  Athenians  manned  forty  ships  for  their  relief,  partly hoping  to  finish  the  war  in  Sicily  the  sooner,  partly  because they  wanted  to  exercise  their  fleet.  They  despatched  one of  the  commanders,  Pythodorus,  with  a  few  ships,  intending to  send  Sophocles  the  son  of  Sostratides,  and Eurymedon  the  son  of  Thucles,  with  the  larger  division  of the  fleet  afterwards.  Pythodorus,  having  now  succeeded Laches  in  the  command,  sailed  at  the  end  of  the  winter against  the  Locrian  fort  which  Laches  had  previously taken  %  but  he  was  defeated  by  the  Locrians  and  retired.
+The  Athenians  manned  forty  ships  for  their  relief,  partly hoping  to  finish  the  war  in  Sicily  the  sooner,  partly  because they  wanted  to  exercise  their  fleet.  They  despatched  one of  the  commanders,  Pythodorus,  with  a  few  ships,  intending to  send  Sophocles  the  son  of  Sostratides,  and
+Eurymedon  the  son  of  Thucles,  with  the  larger  division  of the  fleet  afterwards.  Pythodorus,  having  now  succeeded
+Laches  in  the  command,  sailed  at  the  end  of  the  winter against  the  Locrian  fort  which  Laches  had  previously taken  %  but  he  was  defeated  by  the  Locrians  and  retired.
 
 In  the  early  spring  the  burning  lava,  not  for  the  first  time,  116
 issued  from  Mount  Aetna,  which  is  the        ^       .      r  ^

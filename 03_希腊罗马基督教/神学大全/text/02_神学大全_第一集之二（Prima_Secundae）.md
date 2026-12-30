@@ -21,24 +21,31 @@ SUMMA THEOLOGICA
 
 PART I-II ("Prima Secundae")
 
-Translated by Fathers of the English Dominican Province
+Translated by
+Fathers of the English Dominican Province
 
-BENZIGER BROTHERS NEW YORK ________________________
+BENZIGER BROTHERS
+NEW YORK ________________________
 
 DEDICATION
 
-To the Blessed Virgin Mary Immaculate Seat of Wisdom ________________________
+To the Blessed Virgin
+Mary Immaculate
+Seat of Wisdom
+________________________
 
 NOTE TO THIS ELECTRONIC EDITION
 
-The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents, Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
+The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents,
+Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
 Each article is now designated by part, question number, and article number in brackets, like this:
 
 > SECOND ARTICLE [I, Q. 49, Art. 2]
 
 > Whether the Supreme Good, God, Is the Cause of Evil?
 
-In a few places, where obvious errors appeared in the Benziger Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
+In a few places, where obvious errors appeared in the Benziger
+Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
 
 This electronic edition also differs from the Benziger Brothers edition in the following details (as well as the obvious lack of the original page numbers and headers):
 
@@ -199,7 +206,8 @@ TREATISE ON LAW
 114. Of Merit
 ________________________
 
-FIRST PART OF THE SECOND PART ["I-II," "Prima Secundae"] ________________________
+FIRST PART OF THE SECOND PART
+["I-II," "Prima Secundae"] ________________________
 
 TREATISE ON THE LAST END (QQ. 1-5) ________________________
 
@@ -207,7 +215,8 @@ PROLOGUE
 
 Since, as Damascene states (De Fide Orth. ii, 12), man is said to be made in God's image, in so far as the image implies "an intelligent being endowed with free-will and self-movement": now that we have treated of the exemplar, i.e. God, and of those things which came forth from the power of God in accordance with His will; it remains for us to treat of His image, i.e. man, inasmuch as he too is the principle of his actions, as having free-will and control of his actions. ________________________
 
-OF MAN'S LAST END (In Eight Articles)
+OF MAN'S LAST END
+(In Eight Articles)
 
 In this matter we shall consider first the last end of human life; and secondly, those things by means of which man may advance towards this end, or stray from the path: for the end is the rule of whatever is ordained to the end. And since the last end of human life is stated to be happiness, we must consider (1) the last end in general;
 (2) happiness.
@@ -357,7 +366,8 @@ Whether Man Wills All, Whatsoever He Wills, for the Last End?
 
 Objection 1: It would seem that man does not will all, whatsoever he wills, for the last end. For things ordained to the last end are said to be serious matter, as being useful. But jests are foreign to serious matter. Therefore what man does in jest, he ordains not to the last end.
 
-Obj. 2: Further, the Philosopher says at the beginning of his Metaphysics (i. 2) that speculative science is sought for its own sake.
+Obj. 2: Further, the Philosopher says at the beginning of his
+Metaphysics (i. 2) that speculative science is sought for its own sake.
 Now it cannot be said that each speculative science is the last end.
 Therefore man does not desire all, whatsoever he desires, for the last end.
 
@@ -418,7 +428,8 @@ Hence it is evident how the objections are solved: since happiness means the acq
 
 QUESTION 2
 
-OF THOSE THINGS IN WHICH MAN'S HAPPINESS CONSISTS (In Eight Articles)
+OF THOSE THINGS IN WHICH MAN'S HAPPINESS CONSISTS
+(In Eight Articles)
 
 We have now to consider happiness: and (1) in what it consists; (2) what it is; (3) how we can obtain it.
 
@@ -533,7 +544,8 @@ _On the contrary,_ Happiness is the perfect good. But power is most imperfect. F
 
 _I answer that,_ It is impossible for happiness to consist in power; and this for two reasons. First because power has the nature of principle, as is stated in _Metaph._ v, 12, whereas happiness has the nature of last end. Secondly, because power has relation to good and evil: whereas happiness is man's proper and perfect good. Wherefore some happiness might consist in the good use of power, which is by virtue, rather than in power itself.
 
-Now four general reasons may be given to prove that happiness consists in none of the foregoing external goods. First, because, since happiness is man's supreme good, it is incompatible with any evil. Now all the foregoing can be found both in good and in evil men. Secondly, because, since it is the nature of happiness to "satisfy of itself," as stated in _Ethic._ i, 7, having gained happiness, man cannot lack any needful good. But after acquiring any one of the foregoing, man may still lack many goods that are necessary to him; for instance, wisdom, bodily health, and such like.
+Now four general reasons may be given to prove that happiness consists in none of the foregoing external goods. First, because, since happiness is man's supreme good, it is incompatible with any evil. Now all the foregoing can be found both in good and in evil men. Secondly, because, since it is the nature of happiness to
+"satisfy of itself," as stated in _Ethic._ i, 7, having gained happiness, man cannot lack any needful good. But after acquiring any one of the foregoing, man may still lack many goods that are necessary to him; for instance, wisdom, bodily health, and such like.
 Thirdly, because, since happiness is the perfect good, no evil can accrue to anyone therefrom. This cannot be said of the foregoing: for it is written (Eccles. 5:12) that "riches" are sometimes "kept to the hurt of the owner"; and the same may be said of the other three.
 Fourthly, because man is ordained to happiness through principles that are in him; since he is ordained thereto naturally. Now the four goods mentioned above are due rather to external causes, and in most cases to fortune; for which reason they are called goods of fortune.
 Therefore it is evident that happiness nowise consists in the foregoing.
@@ -643,7 +655,8 @@ Reply Obj. 3: Created good is not less than that good of which man is capable, a
 
 QUESTION 3
 
-WHAT IS HAPPINESS (In Eight Articles)
+WHAT IS HAPPINESS
+(In Eight Articles)
 
 We have now to consider (1) what happiness is, and (2) what things are required for it.
 
@@ -705,7 +718,8 @@ Obj. 5: Further, to one man there is one happiness. But operations are many. The
 
 Obj. 6: Further, happiness is in the happy one uninterruptedly. But human operation is often interrupted; for instance, by sleep, or some other occupation, or by cessation. Therefore happiness is not an operation.
 
-_On the contrary,_ The Philosopher says (Ethic. i, 13) that "happiness is an operation according to perfect virtue."
+_On the contrary,_ The Philosopher says (Ethic. i, 13) that
+"happiness is an operation according to perfect virtue."
 
 _I answer that,_ In so far as man's happiness is something created, existing in him, we must needs say that it is an operation. For happiness is man's supreme perfection. Now each thing is perfect in so far as it is actual; since potentiality without act is imperfect.
 Consequently happiness must consist in man's last act. But it is evident that operation is the last act of the operator, wherefore the Philosopher calls it "second act" (De Anima ii, 1): because that which has a form can be potentially operating, just as he who knows is potentially considering. And hence it is that in other things, too, each one is said to be "for its operation" (De Coel ii, 3).
@@ -714,7 +728,8 @@ Therefore man's happiness must of necessity consist in an operation.
 Reply Obj. 1: Life is taken in two senses. First for the very being of the living. And thus happiness is not life: since it has been shown (Q. 2, A. 5) that the being of a man, no matter in what it may consist, is not that man's happiness; for of God alone is it true that His Being is His Happiness. Secondly, life means the operation of the living, by which operation the principle of life is made actual: thus we speak of active and contemplative life, or of a life of pleasure. And in this sense eternal life is said to be the last end, as is clear from John 17:3: "This is eternal life, that they may know Thee, the only true God."
 
 Reply Obj. 2: Boethius, in defining happiness, considered happiness in general: for considered thus it is the perfect common good; and he signified this by saying that happiness is "a state made perfect by the aggregate of all good things," thus implying that the state of a happy man consists in possessing the perfect good. But Aristotle expressed the very essence of happiness, showing by what man is established in this state, and that it is by some kind of operation.
-And so it is that he proves happiness to be "the perfect good" (Ethic. i, 7).
+And so it is that he proves happiness to be "the perfect good"
+(Ethic. i, 7).
 
 Reply Obj. 3: As stated in _Metaph._ ix, 7 action is twofold. One proceeds from the agent into outward matter, such as "to burn" and "to cut." And such an operation cannot be happiness: for such an operation is an action and a perfection, not of the agent, but rather of the patient, as is stated in the same passage. The other is an action that remains in the agent, such as to feel, to understand, and to will: and such an action is a perfection and an act of the agent.
 And such an operation can be happiness.
@@ -877,7 +892,8 @@ Secondly, as to the attainment of this thing; and thus the end of the higher nat
 
 QUESTION 4
 
-OF THOSE THINGS THAT ARE REQUIRED FOR HAPPINESS (In Eight Articles)
+OF THOSE THINGS THAT ARE REQUIRED FOR HAPPINESS
+(In Eight Articles)
 
 We have now to consider those things that are required for happiness: and concerning this there are eight points of inquiry:
 
@@ -1044,11 +1060,13 @@ Obj. 3: Further, the more the intellect is abstracted from the body, the more pe
 
 _On the contrary,_ Happiness is the reward of virtue; wherefore it is written (John 13:17): "You shall be blessed, if you do them." But the reward promised to the saints is not only that they shall see and enjoy God, but also that their bodies shall be well-disposed; for it is written (Isa. 66:14): "You shall see and your heart shall rejoice, and your bones shall flourish like a herb." Therefore good disposition of the body is necessary for Happiness.
 
-_I answer that,_ If we speak of that happiness which man can acquire in this life, it is evident that a well-disposed body is of necessity required for it. For this happiness consists, according to the Philosopher (Ethic. i, 13) in "an operation according to perfect virtue"; and it is clear that man can be hindered, by indisposition of the body, from every operation of virtue.
+_I answer that,_ If we speak of that happiness which man can acquire in this life, it is evident that a well-disposed body is of necessity required for it. For this happiness consists, according to the
+Philosopher (Ethic. i, 13) in "an operation according to perfect virtue"; and it is clear that man can be hindered, by indisposition of the body, from every operation of virtue.
 
 But speaking of perfect Happiness, some have maintained that no disposition of body is necessary for Happiness; indeed, that it is necessary for the soul to be entirely separated from the body. Hence Augustine (De Civ. Dei xxii, 26) quotes the words of Porphyry who said that "for the soul to be happy, it must be severed from everything corporeal." But this is unreasonable. For since it is natural to the soul to be united to the body; it is not possible for the perfection of the soul to exclude its natural perfection.
 
-Consequently, we must say that perfect disposition of the body is necessary, both antecedently and consequently, for that Happiness which is in all ways perfect. Antecedently, because, as Augustine says (Gen. ad lit. xii, 35), "if the body be such, that the governance thereof is difficult and burdensome, like unto flesh which is corruptible and weighs upon the soul, the mind is turned away from that vision of the highest heaven." Whence he concludes that, "when this body will no longer be 'natural,' but 'spiritual,' then will it be equalled to the angels, and that will be its glory, which erstwhile was its burden." Consequently, because from the Happiness of the soul there will be an overflow on to the body, so that this too will obtain its perfection. Hence Augustine says (Ep. ad Dioscor.) that "God gave the soul such a powerful nature that from its exceeding fulness of happiness the vigor of incorruption overflows into the lower nature."
+Consequently, we must say that perfect disposition of the body is necessary, both antecedently and consequently, for that Happiness which is in all ways perfect. Antecedently, because, as Augustine says (Gen. ad lit. xii, 35), "if the body be such, that the governance thereof is difficult and burdensome, like unto flesh which is corruptible and weighs upon the soul, the mind is turned away from that vision of the highest heaven." Whence he concludes that, "when this body will no longer be 'natural,' but 'spiritual,' then will it be equalled to the angels, and that will be its glory, which erstwhile was its burden." Consequently, because from the Happiness of the soul there will be an overflow on to the body, so that this too will obtain its perfection. Hence Augustine says (Ep. ad
+Dioscor.) that "God gave the soul such a powerful nature that from its exceeding fulness of happiness the vigor of incorruption overflows into the lower nature."
 
 Reply Obj. 1: Happiness does not consist in bodily good as its object: but bodily good can add a certain charm and perfection to Happiness.
 
@@ -1074,7 +1092,8 @@ _I answer that,_ For imperfect happiness, such as can be had in this life, exter
 
 On the other hand, such goods as these are nowise necessary for perfect Happiness, which consists in seeing God. The reason of this is that all suchlike external goods are requisite either for the support of the animal body; or for certain operations which belong to human life, which we perform by means of the animal body: whereas that perfect Happiness which consists in seeing God, will be either in the soul separated from the body, or in the soul united to the body then no longer animal but spiritual. Consequently these external goods are nowise necessary for that Happiness, since they are ordained to the animal life. And since, in this life, the felicity of contemplation, as being more Godlike, approaches nearer than that of action to the likeness of that perfect Happiness, therefore it stands in less need of these goods of the body as stated in _Ethic._ x, 8.
 
-Reply Obj. 1: All those material promises contained in Holy Scripture, are to be understood metaphorically, inasmuch as Scripture is wont to express spiritual things under the form of things corporeal, in order "that from things we know, we may rise to the desire of things unknown," as Gregory says (Hom. xi in Evang.). Thus food and drink signify the delight of Happiness; wealth, the sufficiency of God for man; the kingdom, the lifting up of man to union of God.
+Reply Obj. 1: All those material promises contained in Holy
+Scripture, are to be understood metaphorically, inasmuch as Scripture is wont to express spiritual things under the form of things corporeal, in order "that from things we know, we may rise to the desire of things unknown," as Gregory says (Hom. xi in Evang.). Thus food and drink signify the delight of Happiness; wealth, the sufficiency of God for man; the kingdom, the lifting up of man to union of God.
 
 Reply Obj. 2: These goods that serve for the animal life, are incompatible with that spiritual life wherein perfect Happiness consists. Nevertheless in that Happiness there will be the aggregate of all good things, because whatever good there be in these things, we shall possess it all in the Supreme Fount of goodness.
 
@@ -1092,7 +1111,8 @@ Obj. 2: Further, Boethius [*Seneca, Ep. 6] says that "there is no delight in pos
 
 Obj. 3: Further, charity is perfected in Happiness. But charity includes the love of God and of our neighbor. Therefore it seems that fellowship of friends is necessary for Happiness.
 
-_On the contrary,_ It is written (Wis. 7:11): "All good things came to me together with her," i.e. with divine wisdom, which consists in contemplating God. Consequently nothing else is necessary for Happiness.
+_On the contrary,_ It is written (Wis. 7:11): "All good things came to me together with her," i.e. with divine wisdom, which consists in contemplating God. Consequently nothing else is necessary for
+Happiness.
 
 _I answer that,_ If we speak of the happiness of this life, the happy man needs friends, as the Philosopher says (Ethic. ix, 9), not, indeed, to make use of them, since he suffices himself; nor to delight in them, since he possesses perfect delight in the operation of virtue; but for the purpose of a good operation, viz. that he may do good to them; that he may delight in seeing them do good; and again that he may be helped by them in his good work. For in order that man may do well, whether in the works of the active life, or in those of the contemplative life, he needs the fellowship of friends.
 
@@ -1106,7 +1126,8 @@ Reply Obj. 3: Perfection of charity is essential to Happiness, as to the love of
 
 QUESTION 5
 
-OF THE ATTAINMENT OF HAPPINESS (In Eight Articles)
+OF THE ATTAINMENT OF HAPPINESS
+(In Eight Articles)
 
 We must now consider the attainment of Happiness. Under this heading there are eight points of inquiry:
 
@@ -1142,7 +1163,8 @@ Since, therefore, the angelic nature through which man cannot mount is midway be
 _On the contrary,_ It is written (Ps. 93:12): "Blessed is the man whom Thou shalt instruct, O Lord."
 
 _I answer that,_ Happiness is the attainment of the Perfect Good.
-Whoever, therefore, is capable of the Perfect Good can attain Happiness. Now, that man is capable of the Perfect Good, is proved both because his intellect can apprehend the universal and perfect good, and because his will can desire it. And therefore man can attain Happiness. This can be proved again from the fact that man is capable of seeing God, as stated in the First Part (Q. 12, A. 1): in which vision, as we stated above (Q. 3, A. 8) man's perfect Happiness consists.
+Whoever, therefore, is capable of the Perfect Good can attain
+Happiness. Now, that man is capable of the Perfect Good, is proved both because his intellect can apprehend the universal and perfect good, and because his will can desire it. And therefore man can attain Happiness. This can be proved again from the fact that man is capable of seeing God, as stated in the First Part (Q. 12, A. 1): in which vision, as we stated above (Q. 3, A. 8) man's perfect Happiness consists.
 
 Reply Obj. 1: The rational exceeds the sensitive nature, otherwise than the intellectual surpasses the rational. For the rational exceeds the sensitive nature in respect of the object of its knowledge: since the senses have no knowledge whatever of the universal, whereas the reason has knowledge thereof. But the intellectual surpasses the rational nature, as to the mode of knowing the same intelligible truth: for the intellectual nature grasps forthwith the truth which the rational nature reaches by the inquiry of reason, as was made clear in the First Part (Q. 58, A. 3; Q. 79, A. 8). Therefore reason arrives by a kind of movement at that which the intellect grasps. Consequently the rational nature can attain Happiness, which is the perfection of the intellectual nature: but otherwise than the angels. Because the angels attained it forthwith after the beginning of their creation: whereas man attains if after a time. But the sensitive nature can nowise attain this end.
 
@@ -1163,7 +1185,8 @@ Therefore either man is not happy; or, if he be happy, no other Happiness can be
 
 _On the contrary,_ It is written (John 14:2): "In My Father's house there are many mansions"; which, according to Augustine (Tract. lxvii in Joan.) signify "the diverse dignities of merits in the one eternal life." But the dignity of eternal life which is given according to merit, is Happiness itself. Therefore there are diverse degrees of Happiness, and Happiness is not equally in all.
 
-_I answer that,_ As stated above (Q. 1, A. 8; Q. 2, A. 7), Happiness implies two things, to wit, the last end itself, i.e. the Sovereign Good; and the attainment or enjoyment of that same Good. As to that Good itself, Which is the object and cause of Happiness, one Happiness cannot be greater than another, since there is but one Sovereign Good, namely, God, by enjoying Whom, men are made happy.
+_I answer that,_ As stated above (Q. 1, A. 8; Q. 2, A. 7), Happiness implies two things, to wit, the last end itself, i.e. the Sovereign Good; and the attainment or enjoyment of that same Good. As to that Good itself, Which is the object and cause of Happiness, one
+Happiness cannot be greater than another, since there is but one Sovereign Good, namely, God, by enjoying Whom, men are made happy.
 But as to the attainment or enjoyment of this Good, one man can be happier than another; because the more a man enjoys this Good the happier he is. Now, that one man enjoys God more than another, happens through his being better disposed or ordered to the enjoyment of Him. And in this sense one man can be happier than another.
 
 Reply Obj. 1: The one penny signifies that Happiness is one in its object. But the many mansions signify the manifold Happiness in the divers degrees of enjoyment.
@@ -1245,7 +1268,8 @@ Happiness, by his natural powers.
 _On the contrary,_ Man is naturally the principle of his action, by his intellect and will. But final Happiness prepared for the saints, surpasses the intellect and will of man; for the Apostle says (1 Cor. 2:9) "Eye hath not seen, nor ear heard, neither hath it entered into the heart of man, what things God hath prepared for them that love Him." Therefore man cannot attain Happiness by his natural powers.
 
 _I answer that,_ Imperfect happiness that can be had in this life, can be acquired by man by his natural powers, in the same way as virtue, in whose operation it consists: on this point we shall speak further on (Q. 63). But man's perfect Happiness, as stated above (Q. 3, A. 8), consists in the vision of the Divine Essence. Now the vision of God's Essence surpasses the nature not only of man, but also of every creature, as was shown in the First Part (Q. 12, A. 4).
-For the natural knowledge of every creature is in keeping with the mode of his substance: thus it is said of the intelligence (De Causis; Prop. viii) that "it knows things that are above it, and things that are below it, according to the mode of its substance."
+For the natural knowledge of every creature is in keeping with the mode of his substance: thus it is said of the intelligence (De
+Causis; Prop. viii) that "it knows things that are above it, and things that are below it, according to the mode of its substance."
 But every knowledge that is according to the mode of created substance, falls short of the vision of the Divine Essence, which infinitely surpasses all created substance. Consequently neither man, nor any creature, can attain final Happiness by his natural powers.
 
 Reply Obj. 1: Just as nature does not fail man in necessaries, although it has not provided him with weapons and clothing, as it provided other animals, because it gave him reason and hands, with which he is able to get these things for himself; so neither did it fail man in things necessary, although it gave him not the wherewithal to attain Happiness: since this it could not do. But it did give him free-will, with which he can turn to God, that He may make him happy.
@@ -1281,7 +1305,8 @@ Whether Any Good Works Are Necessary That Man May Receive Happiness from God?
 
 Objection 1: It would seem that no works of man are necessary that he may obtain Happiness from God. For since God is an agent of infinite power, He requires before acting, neither matter, nor disposition of matter, but can forthwith produce the whole effect. But man's works, since they are not required for Happiness, as the efficient cause thereof, as stated above (A. 6), can be required only as dispositions thereto. Therefore God who does not require dispositions before acting, bestows Happiness without any previous works.
 
-Obj. 2: Further, just as God is the immediate cause of Happiness, so is He the immediate cause of nature. But when God first established nature, He produced creatures without any previous disposition or action on the part of the creature, but made each one perfect forthwith in its species. Therefore it seems that He bestows Happiness on man without any previous works.
+Obj. 2: Further, just as God is the immediate cause of Happiness, so is He the immediate cause of nature. But when God first established nature, He produced creatures without any previous disposition or action on the part of the creature, but made each one perfect forthwith in its species. Therefore it seems that He bestows
+Happiness on man without any previous works.
 
 Obj. 3: Further, the Apostle says (Rom. 4:6) that Happiness is of the man "to whom God reputeth justice without works." Therefore no works of man are necessary for attaining Happiness.
 
@@ -1319,7 +1344,8 @@ TREATISE ON HUMAN ACTS: ACTS PECULIAR TO MAN (QQ. 6-21) ________________________
 
 QUESTION 6
 
-OF THE VOLUNTARY AND THE INVOLUNTARY (In Eight Articles)
+OF THE VOLUNTARY AND THE INVOLUNTARY
+(In Eight Articles)
 
 Since therefore Happiness is to be gained by means of certain acts, we must in due sequence consider human acts, in order to know by what acts we may obtain Happiness, and by what acts we are prevented from obtaining it. But because operations and acts are concerned with things singular, consequently all practical knowledge is incomplete unless it take account of things in detail. The study of Morals, therefore, since it treats of human acts, should consider first the general principles; and secondly matters of detail.
 
@@ -1524,15 +1550,19 @@ EIGHTH ARTICLE [I-II, Q. 6, Art. 8]
 
 Whether Ignorance Causes Involuntariness?
 
-Objection 1: It would seem that ignorance does not cause involuntariness. For "the involuntary act deserves pardon," as Damascene says (De Fide Orth. ii, 24). But sometimes that which is done through ignorance does not deserve pardon, according to 1 Cor. 14:38: "If any man know not, he shall not be known." Therefore ignorance does not cause involuntariness.
+Objection 1: It would seem that ignorance does not cause involuntariness. For "the involuntary act deserves pardon," as
+Damascene says (De Fide Orth. ii, 24). But sometimes that which is done through ignorance does not deserve pardon, according to 1 Cor. 14:38: "If any man know not, he shall not be known." Therefore ignorance does not cause involuntariness.
 
 Obj. 2: Further, every sin implies ignorance; according to Prov. 14:22: "They err, that work evil." If, therefore, ignorance causes involuntariness, it would follow that every sin is involuntary: which is opposed to the saying of Augustine, that "every sin is voluntary" (De Vera Relig. xiv).
 
-Obj. 3: Further, "involuntariness is not without sadness," as Damascene says (De Fide Orth. ii, 24). But some things are done out of ignorance, but without sadness: for instance, a man may kill a foe, whom he wishes to kill, thinking at the time that he is killing a stag. Therefore ignorance does not cause involuntariness.
+Obj. 3: Further, "involuntariness is not without sadness," as
+Damascene says (De Fide Orth. ii, 24). But some things are done out of ignorance, but without sadness: for instance, a man may kill a foe, whom he wishes to kill, thinking at the time that he is killing a stag. Therefore ignorance does not cause involuntariness.
 
-_On the contrary,_ Damascene (De Fide Orth. ii, 24) and the Philosopher (Ethic. iii, 1) say that "what is done through ignorance is involuntary."
+_On the contrary,_ Damascene (De Fide Orth. ii, 24) and the
+Philosopher (Ethic. iii, 1) say that "what is done through ignorance is involuntary."
 
-_I answer that,_ If ignorance causes involuntariness, it is in so far as it deprives one of knowledge, which is a necessary condition of voluntariness, as was declared above (A. 1). But it is not every ignorance that deprives one of this knowledge. Accordingly, we must take note that ignorance has a threefold relationship to the act of the will: in one way, "concomitantly"; in another, "consequently"; in a third way, "antecedently." "Concomitantly," when there is ignorance of what is done; but, so that even if it were known, it would be done. For then, ignorance does not induce one to wish this to be done, but it just happens that a thing is at the same time done, and not known: thus in the example given (Obj. 3) a man did indeed wish to kill his foe, but killed him in ignorance, thinking to kill a stag. And ignorance of this kind, as the Philosopher states (Ethic. iii, 1), does not cause involuntariness, since it is not the cause of anything that is repugnant to the will: but it causes "non-voluntariness," since that which is unknown cannot be actually willed. Ignorance is "consequent" to the act of the will, in so far as ignorance itself is voluntary: and this happens in two ways, in accordance with the two aforesaid modes of voluntary (A. 3). First, because the act of the will is brought to bear on the ignorance: as when a man wishes not to know, that he may have an excuse for sin, or that he may not be withheld from sin; according to Job 21:14: "We desire not the knowledge of Thy ways." And this is called "affected ignorance." Secondly, ignorance is said to be voluntary, when it regards that which one can and ought to know: for in this sense "not to act" and "not to will" are said to be voluntary, as stated above (A. 3). And ignorance of this kind happens, either when one does not actually consider what one can and ought to consider; this is called "ignorance of evil choice," and arises from some passion or habit: or when one does not take the trouble to acquire the knowledge which one ought to have; in which sense, ignorance of the general principles of law, which one to know, is voluntary, as being due to negligence.
+_I answer that,_ If ignorance causes involuntariness, it is in so far as it deprives one of knowledge, which is a necessary condition of voluntariness, as was declared above (A. 1). But it is not every ignorance that deprives one of this knowledge. Accordingly, we must take note that ignorance has a threefold relationship to the act of the will: in one way, "concomitantly"; in another, "consequently"; in a third way, "antecedently." "Concomitantly," when there is ignorance of what is done; but, so that even if it were known, it would be done. For then, ignorance does not induce one to wish this to be done, but it just happens that a thing is at the same time done, and not known: thus in the example given (Obj. 3) a man did indeed wish to kill his foe, but killed him in ignorance, thinking to kill a stag. And ignorance of this kind, as the Philosopher states (Ethic. iii, 1), does not cause involuntariness, since it is not the cause of anything that is repugnant to the will: but it causes
+"non-voluntariness," since that which is unknown cannot be actually willed. Ignorance is "consequent" to the act of the will, in so far as ignorance itself is voluntary: and this happens in two ways, in accordance with the two aforesaid modes of voluntary (A. 3). First, because the act of the will is brought to bear on the ignorance: as when a man wishes not to know, that he may have an excuse for sin, or that he may not be withheld from sin; according to Job 21:14: "We desire not the knowledge of Thy ways." And this is called "affected ignorance." Secondly, ignorance is said to be voluntary, when it regards that which one can and ought to know: for in this sense "not to act" and "not to will" are said to be voluntary, as stated above (A. 3). And ignorance of this kind happens, either when one does not actually consider what one can and ought to consider; this is called "ignorance of evil choice," and arises from some passion or habit: or when one does not take the trouble to acquire the knowledge which one ought to have; in which sense, ignorance of the general principles of law, which one to know, is voluntary, as being due to negligence.
 Accordingly, if in either of these ways, ignorance is voluntary, it cannot cause involuntariness simply. Nevertheless it causes involuntariness in a certain respect, inasmuch as it precedes the movement of the will towards the act, which movement would not be, if there were knowledge. Ignorance is "antecedent" to the act of the will, when it is not voluntary, and yet is the cause of man's willing what he would not will otherwise. Thus a man may be ignorant of some circumstance of his act, which he was not bound to know, the result being that he does that which he would not do, if he knew of that circumstance; for instance, a man, after taking proper precaution, may not know that someone is coming along the road, so that he shoots an arrow and slays a passer-by. Such ignorance causes involuntariness simply.
 
 From this may be gathered the solution of the objections. For the first objection deals with ignorance of what a man is bound to know.
@@ -1540,7 +1570,8 @@ The second, with ignorance of choice, which is voluntary to a certain extent, as
 
 QUESTION 7
 
-OF THE CIRCUMSTANCES OF HUMAN ACTS (In Four Articles)
+OF THE CIRCUMSTANCES OF HUMAN ACTS
+(In Four Articles)
 
 We must now consider the circumstances of human acts: under which head there are four points of inquiry:
 
@@ -1585,13 +1616,16 @@ Whether Theologians Should Take Note of the Circumstances of Human Acts?
 Objection 1: It would seem that theologians should not take note of the circumstances of human acts. Because theologians do not consider human acts otherwise than according to their quality of good or evil.
 But it seems that circumstances cannot give quality to human acts; for a thing is never qualified, formally speaking, by that which is outside it; but by that which is in it. Therefore theologians should not take note of the circumstances of acts.
 
-Obj. 2: Further, circumstances are the accidents of acts. But one thing may be subject to an infinity of accidents; hence the Philosopher says (Metaph. vi, 2) that "no art or science considers accidental being, except only the art of sophistry." Therefore the theologian has not to consider circumstances.
+Obj. 2: Further, circumstances are the accidents of acts. But one thing may be subject to an infinity of accidents; hence the
+Philosopher says (Metaph. vi, 2) that "no art or science considers accidental being, except only the art of sophistry." Therefore the theologian has not to consider circumstances.
 
 Obj. 3: Further, the consideration of circumstances belongs to the orator. But oratory is not a part of theology. Therefore it is not a theologian's business to consider circumstances.
 
-_On the contrary,_ Ignorance of circumstances causes an act to be involuntary, according to Damascene (De Fide Orth. ii, 24) and Gregory of Nyssa [*Nemesius, De Nat. Hom. xxxi.]. But involuntariness excuses from sin, the consideration of which belongs to the theologian. Therefore circumstances also should be considered by the theologian.
+_On the contrary,_ Ignorance of circumstances causes an act to be involuntary, according to Damascene (De Fide Orth. ii, 24) and
+Gregory of Nyssa [*Nemesius, De Nat. Hom. xxxi.]. But involuntariness excuses from sin, the consideration of which belongs to the theologian. Therefore circumstances also should be considered by the theologian.
 
-_I answer that,_ Circumstances come under the consideration of the theologian, for a threefold reason. First, because the theologian considers human acts, inasmuch as man is thereby directed to Happiness. Now, everything that is directed to an end should be proportionate to that end. But acts are made proportionate to an end by means of a certain commensurateness, which results from the due circumstances. Hence the theologian has to consider the circumstances. Secondly, because the theologian considers human acts according as they are found to be good or evil, better or worse: and this diversity depends on circumstances, as we shall see further on (Q. 18, AA. 10, 11; Q. 73, A. 7). Thirdly, because the theologian considers human acts under the aspect of merit and demerit, which is proper to human acts; and for this it is requisite that they be voluntary. Now a human act is deemed to be voluntary or involuntary, according to knowledge or ignorance of circumstances, as stated above (Q. 6, A. 8). Therefore the theologian has to consider circumstances.
+_I answer that,_ Circumstances come under the consideration of the theologian, for a threefold reason. First, because the theologian considers human acts, inasmuch as man is thereby directed to
+Happiness. Now, everything that is directed to an end should be proportionate to that end. But acts are made proportionate to an end by means of a certain commensurateness, which results from the due circumstances. Hence the theologian has to consider the circumstances. Secondly, because the theologian considers human acts according as they are found to be good or evil, better or worse: and this diversity depends on circumstances, as we shall see further on (Q. 18, AA. 10, 11; Q. 73, A. 7). Thirdly, because the theologian considers human acts under the aspect of merit and demerit, which is proper to human acts; and for this it is requisite that they be voluntary. Now a human act is deemed to be voluntary or involuntary, according to knowledge or ignorance of circumstances, as stated above (Q. 6, A. 8). Therefore the theologian has to consider circumstances.
 
 Reply Obj. 1: Good directed to the end is said to be useful; and this implies some kind of relation: wherefore the Philosopher says (Ethic. i, 6) that "the good in the genus 'relation' is the useful." Now, in the genus "relation" a thing is denominated not only according to that which is inherent in the thing, but also according to that which is extrinsic to it: as may be seen in the expressions "right" and "left," "equal" and "unequal," and such like. Accordingly, since the goodness of acts consists in their utility to the end, nothing hinders their being called good or bad according to their proportion to extrinsic things that are adjacent to them.
 
@@ -1652,7 +1686,8 @@ Reply Obj. 3: The person that does the act is the cause of that act, inasmuch as
 
 QUESTION 8
 
-OF THE WILL, IN REGARD TO WHAT IT WILLS (In Three Articles)
+OF THE WILL, IN REGARD TO WHAT IT WILLS
+(In Three Articles)
 
 We must now consider the different acts of the will; and in the first place, those acts which belong to the will itself immediately, as being elicited by the will; secondly, those acts which are commanded by the will.
 
@@ -1748,7 +1783,8 @@ The solution to the argument in the contrary sense is clear from what has been s
 
 QUESTION 9
 
-OF THAT WHICH MOVES THE WILL (In Six Articles)
+OF THAT WHICH MOVES THE WILL
+(In Six Articles)
 
 We must now consider what moves the will: and under this head there are six points of inquiry:
 
@@ -1920,7 +1956,8 @@ Reply Obj. 3: God moves man's will, as the Universal Mover, to the universal obj
 
 QUESTION 10
 
-OF THE MANNER IN WHICH THE WILL IS MOVED (In Four Articles)
+OF THE MANNER IN WHICH THE WILL IS MOVED
+(In Four Articles)
 
 We must now consider the manner in which the will is moved. Under this head there are four points of inquiry:
 
@@ -1938,7 +1975,8 @@ Whether the Will Is Moved to Anything Naturally?
 
 Objection 1: It would seem that the will is not moved to anything naturally. For the natural agent is condivided with the voluntary agent, as stated at the beginning of _Phys._ ii, 1. Therefore the will is not moved to anything naturally.
 
-Obj. 2: Further, that which is natural is in a thing always: as "being hot" is in fire. But no movement is always in the will.
+Obj. 2: Further, that which is natural is in a thing always: as
+"being hot" is in fire. But no movement is always in the will.
 Therefore no movement is natural to the will.
 
 Obj. 3: Further, nature is determinate to one thing: whereas the will is referred to opposites. Therefore the will wills nothing naturally.
@@ -1946,14 +1984,16 @@ Obj. 3: Further, nature is determinate to one thing: whereas the will is referre
 _On the contrary,_ The movement of the will follows the movement of the intellect. But the intellect understands some things naturally.
 Therefore the will, too, wills some things naturally.
 
-_I answer that,_ As Boethius says (De Duabus Nat.) and the Philosopher also (Metaph. v, 4) the word "nature" is used in a manifold sense. For sometimes it stands for the intrinsic principle in movable things. In this sense nature is either matter or the material form, as stated in _Phys._  ii, 1. In another sense nature stands for any substance, or even for any being. And in this sense, that is said to be natural to a thing which befits it in respect of its substance. And this is that which of itself is in a thing. Now all things that do not of themselves belong to the thing in which they are, are reduced to something which belongs of itself to that thing, as to their principle. Wherefore, taking nature in this sense, it is necessary that the principle of whatever belongs to a thing, be a natural principle. This is evident in regard to the intellect: for the principles of intellectual knowledge are naturally known. In like manner the principle of voluntary movements must be something naturally willed.
+_I answer that,_ As Boethius says (De Duabus Nat.) and the
+Philosopher also (Metaph. v, 4) the word "nature" is used in a manifold sense. For sometimes it stands for the intrinsic principle in movable things. In this sense nature is either matter or the material form, as stated in _Phys._  ii, 1. In another sense nature stands for any substance, or even for any being. And in this sense, that is said to be natural to a thing which befits it in respect of its substance. And this is that which of itself is in a thing. Now all things that do not of themselves belong to the thing in which they are, are reduced to something which belongs of itself to that thing, as to their principle. Wherefore, taking nature in this sense, it is necessary that the principle of whatever belongs to a thing, be a natural principle. This is evident in regard to the intellect: for the principles of intellectual knowledge are naturally known. In like manner the principle of voluntary movements must be something naturally willed.
 
 Now this is good in general, to which the will tends naturally, as does each power to its object; and again it is the last end, which stands in the same relation to things appetible, as the first principles of demonstrations to things intelligible: and, speaking generally, it is all those things which belong to the willer according to his nature. For it is not only things pertaining to the will that the will desires, but also that which pertains to each power, and to the entire man. Wherefore man wills naturally not only the object of the will, but also other things that are appropriate to the other powers; such as the knowledge of truth, which befits the intellect; and to be and to live and other like things which regard the natural well-being; all of which are included in the object of the will, as so many particular goods.
 
 Reply Obj. 1: The will is distinguished from nature as one kind of cause from another; for some things happen naturally and some are done voluntarily. There is, however, another manner of causing that is proper to the will, which is mistress of its act, besides the manner proper to nature, which is determinate to one thing. But since the will is founded on some nature, it is necessary that the movement proper to nature be shared by the will, to some extent: just as what belongs to a previous cause is shared by a subsequent cause. Because in every thing, being itself, which is from nature, precedes volition, which is from the will. And hence it is that the will wills something naturally.
 
 Reply Obj. 2: In the case of natural things, that which is natural, as a result of the form only, is always in them actually, as heat is in fire. But that which is natural as a result of matter, is not always in them actually, but sometimes only in potentiality: because form is act, whereas matter is potentiality. Now movement is "the act of that which is in potentiality" (Aristotle, _Phys._ iii, 1).
-Wherefore that which belongs to, or results from, movement, in regard to natural things, is not always in them. Thus fire does not always move upwards, but only when it is outside its own place. [*The Aristotelian theory was that fire's proper place is the fiery heaven, i.e. the Empyrean.] And in like manner it is not necessary that the will (which is reduced from potentiality to act, when it wills something), should always be in the act of volition; but only when it is in a certain determinate disposition. But God's will, which is pure act, is always in the act of volition.
+Wherefore that which belongs to, or results from, movement, in regard to natural things, is not always in them. Thus fire does not always move upwards, but only when it is outside its own place. [*The
+Aristotelian theory was that fire's proper place is the fiery heaven, i.e. the Empyrean.] And in like manner it is not necessary that the will (which is reduced from potentiality to act, when it wills something), should always be in the act of volition; but only when it is in a certain determinate disposition. But God's will, which is pure act, is always in the act of volition.
 
 Reply Obj. 3: To every nature there is one thing corresponding, proportionate, however, to that nature. For to nature considered as a genus, there corresponds something one generically; and to nature as species there corresponds something one specifically; and to the individualized nature there corresponds some one individual. Since, therefore, the will is an immaterial power like the intellect, some one general thing corresponds to it, naturally which is the good; just as to the intellect there corresponds some one general thing, which is the true, or being, or "what a thing is." And under good in general are included many particular goods, to none of which is the will determined. ________________________
 
@@ -2032,7 +2072,8 @@ Reply Obj. 3: If God moves the will to anything, it is incompatible with this su
 
 QUESTION 11
 
-OF ENJOYMENT [*Or, Fruition], WHICH IS AN ACT OF THE WILL (In Four Articles)
+OF ENJOYMENT [*Or, Fruition], WHICH IS AN ACT OF THE WILL
+(In Four Articles)
 
 We must now consider enjoyment: concerning which there are four points of inquiry:
 
@@ -2145,7 +2186,8 @@ Reply Obj. 3: One is said to lay hold of or to have an end, not only in reality,
 
 QUESTION 12
 
-OF INTENTION (In Five Articles)
+OF INTENTION
+(In Five Articles)
 
 We must now consider Intention: concerning which there are five points of inquiry:
 
@@ -2240,7 +2282,8 @@ FOURTH ARTICLE [I-II, Q. 12, Art. 4]
 
 Whether Intention of the End Is the Same Act As the Volition of the Means?
 
-Objection 1: It would seem that the intention of the end and the volition of the means are not one and the same movement. For Augustine says (De Trin. xi, 6) that "the will to see the window, has for its end the seeing of the window; and is another act from the will to see, through the window, the passersby." But that I should will to see the passersby, through the window, belongs to intention; whereas that I will to see the window, belongs to the volition of the means. Therefore intention of the end and the willing of the means are distinct movements of the will.
+Objection 1: It would seem that the intention of the end and the volition of the means are not one and the same movement. For
+Augustine says (De Trin. xi, 6) that "the will to see the window, has for its end the seeing of the window; and is another act from the will to see, through the window, the passersby." But that I should will to see the passersby, through the window, belongs to intention; whereas that I will to see the window, belongs to the volition of the means. Therefore intention of the end and the willing of the means are distinct movements of the will.
 
 Obj. 2: Further, acts are distinct according to their objects. But the end and the means are distinct objects. Therefore the intention of the end and the willing of the means are distinct movements of the will.
 
@@ -2355,7 +2398,8 @@ Objection 1: It would seem that choice is not only of the means. For the Philoso
 Obj. 2: Further, choice implies preference of one thing to another.
 But just as there can be preference of means, so can there be preference of ends. Therefore choice can be of ends, just as it can be of means.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 2) that "volition is of the end, but choice of the means."
+_On the contrary,_ The Philosopher says (Ethic. iii, 2) that
+"volition is of the end, but choice of the means."
 
 _I answer that,_ As already stated (A. 1, ad 2), choice results from the decision or judgment which is, as it were, the conclusion of a practical syllogism. Hence that which is the conclusion of a practical syllogism, is the matter of choice. Now in practical things the end stands in the position of a principle, not of a conclusion, as the Philosopher says (Phys. ii, 9). Wherefore the end, as such, is not a matter of choice.
 
@@ -2422,7 +2466,8 @@ Objection 1: It would seem that man chooses of necessity. For the end stands in 
 
 Obj. 2: Further, as stated above (A. 1, ad 2), choice follows the reason's judgment of what is to be done. But reason judges of necessity about some things: on account of the necessity of the premises. Therefore it seems that choice also follows of necessity.
 
-Obj. 3: Further, if two things are absolutely equal, man is not moved to one more than to the other; thus if a hungry man, as Plato says (Cf. De Coelo ii, 13), be confronted on either side with two portions of food equally appetizing and at an equal distance, he is not moved towards one more than to the other; and he finds the reason of this in the immobility of the earth in the middle of the world. Now, if that which is equally (eligible) with something else cannot be chosen, much less can that be chosen which appears as less (eligible). Therefore if two or more things are available, of which one appears to be more (eligible), it is impossible to choose any of the others. Therefore that which appears to hold the first place is chosen of necessity. But every act of choosing is in regard to something that seems in some way better. Therefore every choice is made necessarily.
+Obj. 3: Further, if two things are absolutely equal, man is not moved to one more than to the other; thus if a hungry man, as Plato says (Cf. De Coelo ii, 13), be confronted on either side with two portions of food equally appetizing and at an equal distance, he is not moved towards one more than to the other; and he finds the reason of this in the immobility of the earth in the middle of the world. Now, if that which is equally (eligible) with something else cannot be chosen, much less can that be chosen which appears as less
+(eligible). Therefore if two or more things are available, of which one appears to be more (eligible), it is impossible to choose any of the others. Therefore that which appears to hold the first place is chosen of necessity. But every act of choosing is in regard to something that seems in some way better. Therefore every choice is made necessarily.
 
 _On the contrary,_ Choice is an act of a rational power; which according to the Philosopher (Metaph. ix, 2) stands in relation to opposites.
 
@@ -2439,7 +2484,8 @@ Reply Obj. 3: If two things be proposed as equal under one aspect, nothing hinde
 
 QUESTION 14
 
-OF COUNSEL, WHICH PRECEDES CHOICE (In Six Articles)
+OF COUNSEL, WHICH PRECEDES CHOICE
+(In Six Articles)
 
 We must now consider counsel; concerning which there are six points of inquiry:
 
@@ -2460,7 +2506,8 @@ FIRST ARTICLE [I-II, Q. 14, Art. 1]
 
 Whether Counsel Is an Inquiry?
 
-Objection 1: It would seem that counsel is not an inquiry. For Damascene says (De Fide Orth. ii, 22) that counsel is "an act of the appetite." But inquiry is not an act of the appetite. Therefore counsel is not an inquiry.
+Objection 1: It would seem that counsel is not an inquiry. For
+Damascene says (De Fide Orth. ii, 22) that counsel is "an act of the appetite." But inquiry is not an act of the appetite. Therefore counsel is not an inquiry.
 
 Obj. 2: Further, inquiry is a discursive act of the intellect: for which reason it is not found in God, Whose knowledge is not discursive, as we have shown in the First Part (Q. 14, A. 7). But counsel is ascribed to God: for it is written (Eph. 1:11) that "He worketh all things according to the counsel of His will." Therefore counsel is not inquiry.
 
@@ -2533,7 +2580,8 @@ But whatever is done, is done by one means or by several. Therefore counsel take
 
 _On the contrary,_ Gregory of Nyssa [*Nemesius, De Nat. Hom. xxxiv.] says that "counsel has no place in things that are done according to science or art."
 
-_I answer that,_ Counsel is a kind of inquiry, as stated above (A. 1). But we are wont to inquire about things that admit of doubt; hence the process of inquiry, which is called an argument, "is a reason that attests something that admitted of doubt" [*Cicero, _Topic._ ad Trebat.]. Now, that something in relation to human acts admits of no doubt, arises from a twofold source. First, because certain determinate ends are gained by certain determinate means: as happens in the arts which are governed by certain fixed rules of action; thus a writer does not take counsel how to form his letters, for this is determined by art. Secondly, from the fact that it little matters whether it is done this or that way; this occurs in minute matters, which help or hinder but little with regard to the end aimed at; and reason looks upon small things as mere nothings. Consequently there are two things of which we do not take counsel, although they conduce to the end, as the Philosopher says (Ethic. iii, 3): namely, minute things, and those which have a fixed way of being done, as in works produced by art, with the exception of those arts that admit of conjecture such as medicine, commerce, and the like, as Gregory of Nyssa says [*Nemesius, De Nat. Hom. xxiv.].
+_I answer that,_ Counsel is a kind of inquiry, as stated above
+(A. 1). But we are wont to inquire about things that admit of doubt; hence the process of inquiry, which is called an argument, "is a reason that attests something that admitted of doubt" [*Cicero, _Topic._ ad Trebat.]. Now, that something in relation to human acts admits of no doubt, arises from a twofold source. First, because certain determinate ends are gained by certain determinate means: as happens in the arts which are governed by certain fixed rules of action; thus a writer does not take counsel how to form his letters, for this is determined by art. Secondly, from the fact that it little matters whether it is done this or that way; this occurs in minute matters, which help or hinder but little with regard to the end aimed at; and reason looks upon small things as mere nothings. Consequently there are two things of which we do not take counsel, although they conduce to the end, as the Philosopher says (Ethic. iii, 3): namely, minute things, and those which have a fixed way of being done, as in works produced by art, with the exception of those arts that admit of conjecture such as medicine, commerce, and the like, as Gregory of Nyssa says [*Nemesius, De Nat. Hom. xxiv.].
 
 Reply Obj. 1: Choice presupposes counsel by reason of its judgment or decision. Consequently when the judgment or decision is evident without inquiry, there is no need for the inquiry of counsel.
 
@@ -2588,7 +2636,8 @@ Reply Obj. 3: In contingent singulars, something may be taken for certain, not s
 
 QUESTION 15
 
-OF CONSENT, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS (In Four Articles)
+OF CONSENT, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS
+(In Four Articles)
 
 We must now consider consent; concerning which there are four points of inquiry:
 
@@ -2690,7 +2739,8 @@ Reply Obj. 3: The higher reason is said to consent not only because it always mo
 
 QUESTION 16
 
-OF USE, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS (In Four Articles)
+OF USE, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS
+(In Four Articles)
 
 We must now consider use; concerning which there are four points of inquiry:
 
@@ -2848,7 +2898,8 @@ Therefore command is to be found in irrational animals.
 Obj. 2: Further, the condition of a slave is that of one who receives commands. But the body is compared to the soul as a slave to his master, as the Philosopher says (Polit. i, 2). Therefore the body is commanded by the soul, even in irrational animals, since they are composed of soul and body.
 
 Obj. 3: Further, by commanding, man has an impulse towards an action.
-But impulse to action is to be found in irrational animals, as Damascene says (De Fide Orth. ii, 22). Therefore command is to be found in irrational animals.
+But impulse to action is to be found in irrational animals, as
+Damascene says (De Fide Orth. ii, 22). Therefore command is to be found in irrational animals.
 
 _On the contrary,_ Command is an act of reason, as stated above (A. 1). But in irrational animals there is no reason. Neither, therefore, is there command.
 
@@ -2970,7 +3021,8 @@ _I answer that,_ An act is subject to our command, in so far as it is in our pow
 
 Now whatever part the power of the soul takes in the act, follows apprehension. And the apprehension of the imagination, being a particular apprehension, is regulated by the apprehension of reason, which is universal; just as a particular active power is regulated by a universal active power. Consequently in this respect the act of the sensitive appetite is subject to the command of reason. On the other hand, condition or disposition of the body is not subject to the command of reason: and consequently in this respect, the movement of the sensitive appetite is hindered from being wholly subject to the command of reason.
 
-Moreover it happens sometimes that the movement of the sensitive appetite is aroused suddenly in consequence of an apprehension of the imagination of sense. And then such movement occurs without the command of reason: although reason could have prevented it, had it foreseen. Hence the Philosopher says (Polit. i, 2) that the reason governs the irascible and concupiscible not by a "despotic supremacy," which is that of a master over his slave; but by a "politic and royal supremacy," whereby the free are governed, who are not wholly subject to command.
+Moreover it happens sometimes that the movement of the sensitive appetite is aroused suddenly in consequence of an apprehension of the imagination of sense. And then such movement occurs without the command of reason: although reason could have prevented it, had it foreseen. Hence the Philosopher says (Polit. i, 2) that the reason governs the irascible and concupiscible not by a "despotic supremacy," which is that of a master over his slave; but by a
+"politic and royal supremacy," whereby the free are governed, who are not wholly subject to command.
 
 Reply Obj. 1: That man lusts, although he wills not to lust, is due to a disposition of the body, whereby the sensitive appetite is hindered from perfect compliance with the command of reason. Hence the Apostle adds (Rom. 7:15): "I see another law in my members, fighting against the law of my mind." This may also happen through a sudden movement of concupiscence, as stated above.
 
@@ -3065,7 +3117,8 @@ Objection 1: It would seem that every human action is good, and that none is evi
 
 Obj. 2: Further, nothing acts except in so far as it is in act. Now a thing is evil, not according as it is in act, but according as its potentiality is void of act; whereas in so far as its potentiality is perfected by act, it is good, as stated in _Metaph._ ix, 9. Therefore nothing acts in so far as it is evil, but only according as it is good. Therefore every action is good, and none is evil.
 
-Obj. 3: Further, evil cannot be a cause, save accidentally, as Dionysius declares (Div. Nom. iv). But every action has some effect which is proper to it. Therefore no action is evil, but every action is good.
+Obj. 3: Further, evil cannot be a cause, save accidentally, as
+Dionysius declares (Div. Nom. iv). But every action has some effect which is proper to it. Therefore no action is evil, but every action is good.
 
 _On the contrary,_ Our Lord said (John 3:20): "Every one that doth evil, hateth the light." Therefore some actions of man are evil.
 
@@ -3081,7 +3134,8 @@ SECOND ARTICLE [I-II, Q. 18, Art. 2]
 
 Whether the Good or Evil of a Man's Action Is Derived from Its Object?
 
-Objection 1: It would seem that the good or evil of an action is not derived from its object. For the object of any action is a thing. But "evil is not in things, but in the sinner's use of them," as Augustine says (De Doctr. Christ. iii, 12). Therefore the good or evil of a human action is not derived from their object.
+Objection 1: It would seem that the good or evil of an action is not derived from its object. For the object of any action is a thing. But "evil is not in things, but in the sinner's use of them," as
+Augustine says (De Doctr. Christ. iii, 12). Therefore the good or evil of a human action is not derived from their object.
 
 Obj. 2: Further, the object is compared to the action as its matter.
 But the goodness of a thing is not from its matter, but rather from the form, which is an act. Therefore good and evil in actions is not derived from their object.
@@ -3151,7 +3205,8 @@ Whether a Human Action Is Good or Evil in Its Species?
 Objection 1: It would seem that good and evil in moral actions do not make a difference of species. For the existence of good and evil in actions is in conformity with their existence in things, as stated above (A. 1). But good and evil do not make a specific difference in things; for a good man is specifically the same as a bad man.
 Therefore neither do they make a specific difference in actions.
 
-Obj. 2: Further, since evil is a privation, it is a non-being. But non-being cannot be a difference, according to the Philosopher (Metaph. iii, 3). Since therefore the difference constitutes the species, it seems that an action is not constituted in a species through being evil. Consequently good and evil do not diversify the species of human actions.
+Obj. 2: Further, since evil is a privation, it is a non-being. But non-being cannot be a difference, according to the Philosopher
+(Metaph. iii, 3). Since therefore the difference constitutes the species, it seems that an action is not constituted in a species through being evil. Consequently good and evil do not diversify the species of human actions.
 
 Obj. 3: Further, acts that differ in species produce different effects. But the same specific effect results from a good and from an evil action: thus a man is born of adulterous or of lawful wedlock.
 Therefore good and evil actions do not differ in species.
@@ -3312,7 +3367,8 @@ Reply Obj. 3: A circumstance does not always involve a distinct defect of its ow
 
 QUESTION 19
 
-OF THE GOODNESS AND MALICE OF THE INTERIOR ACT OF THE WILL (In Ten Articles)
+OF THE GOODNESS AND MALICE OF THE INTERIOR ACT OF THE WILL
+(In Ten Articles)
 
 We must now consider the goodness of the interior act of the will; under which head there are ten points of inquiry:
 
@@ -3489,7 +3545,8 @@ Therefore neither does the goodness of the will depend on the goodness of the en
 
 _On the contrary,_ Augustine says (Confess. ix, 3) that God rewards the intention. But God rewards a thing because it is good. Therefore the goodness of the will depends on the intention of the end.
 
-_I answer that,_ The intention may stand in a twofold relation to the act of the will; first, as preceding it, secondly as following [*Leonine edn.: 'accompanying'] it. The intention precedes the act of the will causally, when we will something because we intend a certain end. And then the order to the end is considered as the reason of the goodness of the thing willed: for instance, when a man wills to fast for God's sake; because the act of fasting is specifically good from the very fact that it is done for God's sake. Wherefore, since the goodness of the will depends on the goodness of the thing willed, as stated above (AA. 1, 2), it must, of necessity, depend on the intention of the end.
+_I answer that,_ The intention may stand in a twofold relation to the act of the will; first, as preceding it, secondly as following
+[*Leonine edn.: 'accompanying'] it. The intention precedes the act of the will causally, when we will something because we intend a certain end. And then the order to the end is considered as the reason of the goodness of the thing willed: for instance, when a man wills to fast for God's sake; because the act of fasting is specifically good from the very fact that it is done for God's sake. Wherefore, since the goodness of the will depends on the goodness of the thing willed, as stated above (AA. 1, 2), it must, of necessity, depend on the intention of the end.
 
 On the other hand, intention follows the act of the will, when it is added to a preceding act of the will; for instance, a man may will to do something, and may afterwards refer it to God. And then the goodness of the previous act of the will does not depend on the subsequent intention, except in so far as that act is repeated with the subsequent intention.
 
@@ -3594,7 +3651,8 @@ To the third, it must be said that there is no opposition of wills when several 
 
 QUESTION 20
 
-OF GOODNESS AND MALICE IN EXTERNAL HUMAN ACTIONS (In Six Articles)
+OF GOODNESS AND MALICE IN EXTERNAL HUMAN ACTIONS
+(In Six Articles)
 
 We must next consider goodness and malice as to external actions: under which head there are six points of inquiry:
 
@@ -3815,7 +3873,8 @@ Reply Obj. 1: Natural actions are not in the power of the natural agent: since t
 Reply Obj. 2: Reason stands in different relations to the productions of art, and to moral actions. In matters of art, reason is directed to a particular end, which is something devised by reason: whereas in moral matters, it is directed to the general end of all human life.
 Now a particular end is subordinate to the general end. Since therefore sin is a departure from the order to the end, as stated above (A. 1), sin may occur in two ways, in a production of art.
 First, by a departure from the particular end intended by the artist: and this sin will be proper to the art; for instance, if an artist produce a bad thing, while intending to produce something good; or produce something good, while intending to produce something bad.
-Secondly, by a departure from the general end of human life: and then he will be said to sin, if he intend to produce a bad work, and does so in effect, so that another is taken in thereby. But this sin is not proper to the artist as such, but as man. Consequently for the former sin the artist is blamed as an artist; while for the latter he is blamed as a man. On the other hand, in moral matters, where we take into consideration the order of reason to the general end of human life, sin and evil are always due to a departure from the order of reason to the general end of human life. Wherefore man is blamed for such a sin, both as man and as a moral being. Hence the Philosopher says (Ethic. vi, 5) that "in art, he who sins voluntarily is preferable; but in prudence, as in the moral virtues," which prudence directs, "he is the reverse."
+Secondly, by a departure from the general end of human life: and then he will be said to sin, if he intend to produce a bad work, and does so in effect, so that another is taken in thereby. But this sin is not proper to the artist as such, but as man. Consequently for the former sin the artist is blamed as an artist; while for the latter he is blamed as a man. On the other hand, in moral matters, where we take into consideration the order of reason to the general end of human life, sin and evil are always due to a departure from the order of reason to the general end of human life. Wherefore man is blamed for such a sin, both as man and as a moral being. Hence the
+Philosopher says (Ethic. vi, 5) that "in art, he who sins voluntarily is preferable; but in prudence, as in the moral virtues," which prudence directs, "he is the reverse."
 
 Reply Obj. 3: Weakness that occurs in voluntary evils, is subject to man's power: wherefore it neither takes away nor diminishes guilt. ________________________
 
@@ -3868,7 +3927,8 @@ TREATISE ON THE PASSIONS (QQ. 22-48) ________________________
 
 QUESTION 22
 
-OF THE SUBJECT OF THE SOUL'S PASSIONS (In Three Articles)
+OF THE SUBJECT OF THE SOUL'S PASSIONS
+(In Three Articles)
 
 We must now consider the passions of the soul: first, in general; secondly, in particular. Taking them in general, there are four things to be considered: (1) Their subject: (2) The difference between them: (3) Their mutual relationship: (4) Their malice and goodness.
 
@@ -3949,7 +4009,8 @@ Reply Obj. 3: When love and joy and the like are ascribed to God or the angels, 
 
 QUESTION 23
 
-HOW THE PASSIONS DIFFER FROM ONE ANOTHER (In Four Articles)
+HOW THE PASSIONS DIFFER FROM ONE ANOTHER
+(In Four Articles)
 
 We must now consider how the passions differ from one another: and under this head there are four points of inquiry:
 
@@ -4060,7 +4121,8 @@ ________________________
 
 QUESTION 24
 
-OF GOOD AND EVIL IN THE PASSIONS OF THE SOUL (In Four Articles)
+OF GOOD AND EVIL IN THE PASSIONS OF THE SOUL
+(In Four Articles)
 
 We must now consider good and evil in the passions of the soul: and under this head there are four points of inquiry:
 
@@ -4077,7 +4139,8 @@ FIRST ARTICLE [I-II, Q. 24, Art. 1]
 
 Whether Moral Good and Evil Can Be Found in the Passions of the Soul?
 
-Objection 1: It would seem that no passion of the soul is morally good or evil. For moral good and evil are proper to man: since "morals are properly predicated of man," as Ambrose says (Super Luc.
+Objection 1: It would seem that no passion of the soul is morally good or evil. For moral good and evil are proper to man: since
+"morals are properly predicated of man," as Ambrose says (Super Luc.
 Prolog.). But passions are not proper to man, for he has them in common with other animals. Therefore no passion of the soul is morally good or evil.
 
 Obj. 2: Further, the good or evil of man consists in "being in accord, or in disaccord with reason," as Dionysius says (Div. Nom. iv). Now the passions of the soul are not in the reason, but in the sensitive appetite, as stated above (Q. 22, A. 3). Therefore they have no connection with human, i.e. moral, good or evil.
@@ -4167,7 +4230,8 @@ Reply Obj. 3: In irrational animals the sensitive appetite does not obey reason.
 
 QUESTION 25
 
-OF THE ORDER OF THE PASSIONS TO ONE ANOTHER (In Four Articles)
+OF THE ORDER OF THE PASSIONS TO ONE ANOTHER
+(In Four Articles)
 
 We must now consider the order of the passions to one another: and under this head there are four points of inquiry:
 
@@ -4283,7 +4347,8 @@ Reply Obj. 3: Despair implies movement away from good; and this is, as it were, 
 
 QUESTION 26
 
-OF THE PASSIONS OF THE SOUL IN PARTICULAR: AND FIRST, OF LOVE (In Four Articles)
+OF THE PASSIONS OF THE SOUL IN PARTICULAR: AND FIRST, OF LOVE
+(In Four Articles)
 
 We have now to consider the soul's passions in particular, and (1) the passions of the concupiscible faculty; (2) the passions of the irascible faculty.
 
@@ -4380,7 +4445,8 @@ Whether Love Is Properly Divided into Love of Friendship and Love of Concupiscen
 Objection 1: It would seem that love is not properly divided into love of friendship and love of concupiscence. For "love is a passion, while friendship is a habit," according to the Philosopher (Ethic. viii, 5). But habit cannot be the member of a division of passions.
 Therefore love is not properly divided into love of concupiscence and love of friendship.
 
-Obj. 2: Further, a thing cannot be divided by another member of the same division; for man is not a member of the same division as "animal." But concupiscence is a member of the same division as love, as a passion distinct from love. Therefore concupiscence is not a division of love.
+Obj. 2: Further, a thing cannot be divided by another member of the same division; for man is not a member of the same division as
+"animal." But concupiscence is a member of the same division as love, as a passion distinct from love. Therefore concupiscence is not a division of love.
 
 Obj. 3: Further, according to the Philosopher (Ethic. viii, 3) friendship is threefold, that which is founded on _usefulness,_ that which is founded on _pleasure,_ and that which is founded on _goodness._ But useful and pleasant friendship are not without concupiscence. Therefore concupiscence should not be contrasted with friendship.
 
@@ -4399,7 +4465,8 @@ Reply Obj. 3: When friendship is based on usefulness or pleasure, a man does ind
 
 QUESTION 27
 
-OF THE CAUSE OF LOVE (In Four Articles)
+OF THE CAUSE OF LOVE
+(In Four Articles)
 
 We must now consider the cause of love: and under this head there are four points of inquiry:
 
@@ -4508,7 +4575,8 @@ Reply Obj. 3: Hope causes or increases love; both by reason of pleasure, because
 
 QUESTION 28
 
-OF THE EFFECTS OF LOVE (In Six Articles)
+OF THE EFFECTS OF LOVE
+(In Six Articles)
 
 We now have to consider the effects of love: under which head there are six points of inquiry:
 
@@ -4606,7 +4674,8 @@ Whether Zeal Is an Effect of Love?
 
 Objection 1: It would seem that zeal is not an effect of love. For zeal is a beginning of contention; wherefore it is written (1 Cor. 3:3): "Whereas there is among you zeal [Douay: 'envying'] and contention," etc. But contention is incompatible with love. Therefore zeal is not an effect of love.
 
-Obj. 2: Further, the object of love is the good, which communicates itself to others. But zeal is opposed to communication; since it seems an effect of zeal, that a man refuses to share the object of his love with another: thus husbands are said to be jealous of (_zelare_) their wives, because they will not share them with others.
+Obj. 2: Further, the object of love is the good, which communicates itself to others. But zeal is opposed to communication; since it seems an effect of zeal, that a man refuses to share the object of his love with another: thus husbands are said to be jealous of
+(_zelare_) their wives, because they will not share them with others.
 Therefore zeal is not an effect of love.
 
 Obj. 3: Further, there is no zeal without hatred, as neither is there without love: for it is written (Ps. 72:3): "I had a zeal on occasion of the wicked." Therefore it should not be set down as an effect of love any more than of hatred.
@@ -4636,7 +4705,8 @@ Objection 1: It would seem that love wounds the lover. For languor denotes a hur
 
 Obj. 2: Further, melting is a kind of dissolution. But love melts that in which it is: for it is written (Cant 5:6): "My soul melted when my beloved spoke." Therefore love is a dissolvent: therefore it is a corruptive and a wounding passion.
 
-Obj. 3: Further, fervor denotes a certain excess of heat; which excess has a corruptive effect. But love causes fervor: for Dionysius (Coel. Hier. vii) in reckoning the properties belonging to the Seraphim's love, includes "hot" and "piercing" and "most fervent."
+Obj. 3: Further, fervor denotes a certain excess of heat; which excess has a corruptive effect. But love causes fervor: for Dionysius (Coel. Hier. vii) in reckoning the properties belonging to the
+Seraphim's love, includes "hot" and "piercing" and "most fervent."
 Moreover it is said of love (Cant 8:6) that "its lamps are fire and flames." Therefore love is a wounding and corruptive passion.
 
 _On the contrary,_ Dionysius says (Div. Nom. iv) that "everything loves itself with a love that holds it together," i.e. that preserves it. Therefore love is not a wounding passion, but rather one that preserves and perfects.
@@ -4671,7 +4741,8 @@ Reply Obj. 3: Hatred also is a result of love, as we shall state further on (Q. 
 
 QUESTION 29
 
-OF HATRED (In Six Articles)
+OF HATRED
+(In Six Articles)
 
 We must now consider hatred: concerning which there are six points of inquiry:
 
@@ -4836,7 +4907,8 @@ Reply Obj. 3: This argument considers the universal under the aspect of universa
 
 QUESTION 30
 
-OF CONCUPISCENCE (In Four Articles)
+OF CONCUPISCENCE
+(In Four Articles)
 
 We have now to consider concupiscence: under which head there are four points of inquiry:
 
@@ -4862,7 +4934,9 @@ Obj. 3: Further, to each power, its proper good is a matter of concupiscence. Th
 
 _On the contrary,_ Damascene says (De Fide Orth. ii, 12) that "the irrational part which is subject and amenable to reason, is divided into the faculties of concupiscence and anger. This is the irrational part of the soul, passive and appetitive." Therefore concupiscence is in the sensitive appetite.
 
-_I answer that,_ As the Philosopher says (Rhet. i, 11), "concupiscence is a craving for that which is pleasant." Now pleasure is twofold, as we shall state later on (Q. 31, AA. 3, 4): one is in the intelligible good, which is the good of reason; the other is in good perceptible to the senses. The former pleasure seems to belong to soul alone: whereas the latter belongs to both soul and body: because the sense is a power seated in a bodily organ: wherefore sensible good is the good of the whole composite. Now concupiscence seems to be the craving for this latter pleasure, since it belongs to the united soul and body, as is implied by the Latin word "concupiscentia." Therefore, properly speaking, concupiscence is in the sensitive appetite, and in the concupiscible faculty, which takes its name from it.
+_I answer that,_ As the Philosopher says (Rhet. i, 11),
+"concupiscence is a craving for that which is pleasant." Now pleasure is twofold, as we shall state later on (Q. 31, AA. 3, 4): one is in the intelligible good, which is the good of reason; the other is in good perceptible to the senses. The former pleasure seems to belong to soul alone: whereas the latter belongs to both soul and body: because the sense is a power seated in a bodily organ: wherefore sensible good is the good of the whole composite. Now concupiscence seems to be the craving for this latter pleasure, since it belongs to the united soul and body, as is implied by the Latin word
+"concupiscentia." Therefore, properly speaking, concupiscence is in the sensitive appetite, and in the concupiscible faculty, which takes its name from it.
 
 Reply Obj. 1: The craving for wisdom, or other spiritual goods, is sometimes called concupiscence; either by reason of a certain likeness; or on account of the craving in the higher part of the soul being so vehement that it overflows into the lower appetite, so that the latter also, in its own way, tends to the spiritual good, following the lead of the higher appetite, the result being that the body itself renders its service in spiritual matters, according to Ps. 83:3: "My heart and my flesh have rejoiced in the living God."
 
@@ -4951,7 +5025,8 @@ Reply Obj. 3: In order that a man be delighted, there is no need for him to real
 
 QUESTION 31
 
-OF DELIGHT [*Or, Pleasure] CONSIDERED IN ITSELF (In Eight Articles)
+OF DELIGHT [*Or, Pleasure] CONSIDERED IN ITSELF
+(In Eight Articles)
 
 We must now consider delight and sadness. Concerning delight four things must be considered: (1) Delight in itself; (2) The causes of delight; (3) Its effects; (4) Its goodness and malice.
 
@@ -4978,7 +5053,8 @@ FIRST ARTICLE [I-II, Q. 31, Art. 1]
 
 Whether Delight Is a Passion?
 
-Objection 1: It would seem that delight is not a passion. For Damascene (De Fide Orth. ii, 22) distinguishes operation from passion, and says that "operation is a movement in accord with nature, while passion is a movement contrary to nature." But delight is an operation, according to the Philosopher (Ethic. vii, 12; x, 5).
+Objection 1: It would seem that delight is not a passion. For
+Damascene (De Fide Orth. ii, 22) distinguishes operation from passion, and says that "operation is a movement in accord with nature, while passion is a movement contrary to nature." But delight is an operation, according to the Philosopher (Ethic. vii, 12; x, 5).
 Therefore delight is not a passion.
 
 Obj. 2: Further, "To be passive is to be moved," as stated in _Phys._ iii, 3. But delight does not consist in being moved, but in having been moved; for it arises from good already gained. Therefore delight is not a passion.
@@ -5101,7 +5177,8 @@ Reply Obj. 3: Bodily pleasures are realized in the sensitive faculty which is go
 
 SIXTH ARTICLE [I-II, Q. 31, Art. 6]
 
-Whether the Pleasures of Touch Are Greater Than the Pleasures Afforded by the Other Senses?
+Whether the Pleasures of Touch Are Greater Than the Pleasures
+Afforded by the Other Senses?
 
 Objection 1: It would seem that the pleasures of touch are not greater than the pleasures afforded by the other senses. Because the greatest pleasure seems to be that without which all joy is at an end. But such is the pleasure afforded by the sight, according to the words of Tob. 5:12: "What manner of joy shall be to me, who sit in darkness, and see not the light of heaven?" Therefore the pleasure afforded by the sight is the greatest of sensible pleasures.
 
@@ -5135,7 +5212,8 @@ Therefore no pleasure is non-natural.
 
 Obj. 2: Further, what is against nature is violent. But "whatever is violent causes grief" (Metaph. v, 5). Therefore nothing which is unnatural can give pleasure.
 
-Obj. 3: Further, the fact of being established in one's own nature, if perceived, gives rise to pleasure, as is evident from the Philosopher's definition quoted above (A. 1). But it is natural to every thing to be established in its nature; because natural movement tends to a natural end. Therefore every pleasure is natural.
+Obj. 3: Further, the fact of being established in one's own nature, if perceived, gives rise to pleasure, as is evident from the
+Philosopher's definition quoted above (A. 1). But it is natural to every thing to be established in its nature; because natural movement tends to a natural end. Therefore every pleasure is natural.
 
 _On the contrary,_ The Philosopher says (Ethic. vii, 5, 6) that some things are pleasant "not from nature but from disease."
 
@@ -5169,7 +5247,8 @@ Reply Obj. 3: The things in which we take pleasure, since they are the objects o
 
 QUESTION 32
 
-OF THE CAUSE OF PLEASURE (In Eight Articles)
+OF THE CAUSE OF PLEASURE
+(In Eight Articles)
 
 We must now consider the causes of pleasure: and under this head there are eight points of inquiry:
 
@@ -5194,7 +5273,8 @@ FIRST ARTICLE [I-II, Q. 32, Art. 1]
 
 Whether Operation Is the Proper Cause of Pleasure?
 
-Objection 1: It would seem that operation is not the proper and first cause of pleasure. For, as the Philosopher says (Rhet. i, 11), "pleasure consists in a perception of the senses," since knowledge is requisite for pleasure, as stated above (Q. 31, A. 1). But the objects of operations are knowable before the operations themselves.
+Objection 1: It would seem that operation is not the proper and first cause of pleasure. For, as the Philosopher says (Rhet. i, 11),
+"pleasure consists in a perception of the senses," since knowledge is requisite for pleasure, as stated above (Q. 31, A. 1). But the objects of operations are knowable before the operations themselves.
 Therefore operation is not the proper cause of pleasure.
 
 Obj. 2: Further, pleasure consists especially in an end gained: since it is this that is chiefly desired. But the end is not always an operation, but is sometimes the effect of the operation. Therefore operation is not the proper and direct cause of pleasure.
@@ -5307,7 +5387,8 @@ Whether Doing Good to Another Is a Cause of Pleasure?
 
 Objection 1: It would seem that doing good to another is not a cause of pleasure. Because pleasure is caused by one's obtaining one's proper good, as stated above (AA. 1, 5; Q. 31, A. 1). But doing good pertains not to the obtaining but to the spending of one's proper good. Therefore it seems to be the cause of sadness rather than of pleasure.
 
-Obj. 2: Further, the Philosopher says (Ethic. iv, 1) that "illiberality is more connatural to man than prodigality." Now it is a mark of prodigality to do good to others; while it is a mark of illiberality to desist from doing good. Since therefore everyone takes pleasure in a connatural operation, as stated in _Ethic._ vii, 14 and x, 4, it seems that doing good to others is not a cause of pleasure.
+Obj. 2: Further, the Philosopher says (Ethic. iv, 1) that
+"illiberality is more connatural to man than prodigality." Now it is a mark of prodigality to do good to others; while it is a mark of illiberality to desist from doing good. Since therefore everyone takes pleasure in a connatural operation, as stated in _Ethic._ vii, 14 and x, 4, it seems that doing good to others is not a cause of pleasure.
 
 Obj. 3: Further, contrary effects proceed from contrary causes. But man takes a natural pleasure in certain kinds of ill-doing, such as overcoming, contradicting or scolding others, or, if he be angry, in punishing them, as the Philosopher says (Rhet. i, 11). Therefore doing good to others is a cause of sadness rather than pleasure.
 
@@ -5371,7 +5452,8 @@ Reply Obj. 3: It is pleasant to do what we are wont to do, inasmuch as this is c
 
 QUESTION 33
 
-OF THE EFFECTS OF PLEASURE (In Four Articles)
+OF THE EFFECTS OF PLEASURE
+(In Four Articles)
 
 We must now consider the effects of pleasure; and under this head there are four points of inquiry:
 
@@ -5415,7 +5497,8 @@ Obj. 2: Further, a thing does not cause its contrary. But pleasure is, in a way,
 
 Obj. 3: Further, distaste is incompatible with desire. But pleasure often causes distaste. Therefore it does not cause desire.
 
-_On the contrary,_ Our Lord said (John 4:13): "Whosoever drinketh of this water, shall thirst again": where, according to Augustine (Tract. xv in Joan.), water denotes pleasures of the body.
+_On the contrary,_ Our Lord said (John 4:13): "Whosoever drinketh of this water, shall thirst again": where, according to Augustine
+(Tract. xv in Joan.), water denotes pleasures of the body.
 
 _I answer that,_ Pleasure can be considered in two ways; first, as existing in reality; secondly, as existing in the memory. Again thirst, or desire, can be taken in two ways; first, properly, as denoting a craving for something not possessed; secondly, in general, as excluding distaste.
 
@@ -5443,11 +5526,13 @@ Obj. 2: Further, things which are not in the same subject though they be contrar
 
 Obj. 3: Further, that which is hindered by another, seems to be moved, as it were, thereby. But the use of an apprehensive power moves pleasure rather than is moved by it: because it is the cause of pleasure. Therefore pleasure does not hinder the use of reason.
 
-_On the contrary,_ The Philosopher says (Ethic. vi, 5), that "pleasure destroys the estimate of prudence."
+_On the contrary,_ The Philosopher says (Ethic. vi, 5), that
+"pleasure destroys the estimate of prudence."
 
 _I answer that,_ As is stated in _Ethic._ x, 5, "appropriate pleasures increase activity . . . whereas pleasures arising from other sources are impediments to activity." Accordingly there is a certain pleasure that is taken in the very act of reason, as when one takes pleasure in contemplating or in reasoning: and such pleasure does not hinder the act of reason, but helps it; because we are more attentive in doing that which gives us pleasure, and attention fosters activity.
 
-On the other hand bodily pleasures hinder the use of reason in three ways. First, by distracting the reason. Because, as we have just observed, we attend much to that which pleases us. Now when the attention is firmly fixed on one thing, it is either weakened in respect of other things, or it is entirely withdrawn from them; and thus if the bodily pleasure be great, either it entirely hinders the use of reason, by concentrating the mind's attention on itself; or else it hinders it considerably. Secondly, by being contrary to reason. Because some pleasures, especially those that are in excess, are contrary to the order of reason: and in this sense the Philosopher says that "bodily pleasures destroy the estimate of prudence, but not the speculative estimate," to which they are not opposed, "for instance that the three angles of a triangle are together equal to two right angles." In the first sense, however, they hinder both estimates. Thirdly, by fettering the reason: in so far as bodily pleasure is followed by a certain alteration in the body, greater even than in the other passions, in proportion as the appetite is more vehemently affected towards a present than towards an absent thing. Now such bodily disturbances hinder the use of reason; as may be seen in the case of drunkards, in whom the use of reason is fettered or hindered.
+On the other hand bodily pleasures hinder the use of reason in three ways. First, by distracting the reason. Because, as we have just observed, we attend much to that which pleases us. Now when the attention is firmly fixed on one thing, it is either weakened in respect of other things, or it is entirely withdrawn from them; and thus if the bodily pleasure be great, either it entirely hinders the use of reason, by concentrating the mind's attention on itself; or else it hinders it considerably. Secondly, by being contrary to reason. Because some pleasures, especially those that are in excess, are contrary to the order of reason: and in this sense the
+Philosopher says that "bodily pleasures destroy the estimate of prudence, but not the speculative estimate," to which they are not opposed, "for instance that the three angles of a triangle are together equal to two right angles." In the first sense, however, they hinder both estimates. Thirdly, by fettering the reason: in so far as bodily pleasure is followed by a certain alteration in the body, greater even than in the other passions, in proportion as the appetite is more vehemently affected towards a present than towards an absent thing. Now such bodily disturbances hinder the use of reason; as may be seen in the case of drunkards, in whom the use of reason is fettered or hindered.
 
 Reply Obj. 1: Bodily pleasure implies indeed repose of the appetite in the object of pleasure; which repose is sometimes contrary to reason; but on the part of the body it always implies alteration.
 And in respect of both points, it hinders the use of reason.
@@ -5479,7 +5564,8 @@ The Reply to the Third Objection is evident for what has been said. ____________
 
 QUESTION 34
 
-OF THE GOODNESS AND MALICE OF PLEASURES (In Four Articles)
+OF THE GOODNESS AND MALICE OF PLEASURES
+(In Four Articles)
 
 We must now consider the goodness and malice of pleasures: under which head there are four points of inquiry:
 
@@ -5593,7 +5679,8 @@ Reply Obj. 3: Since pleasure perfects operation as its end, as stated above (Q. 
 
 QUESTION 35
 
-OF PAIN OR SORROW, IN ITSELF (In Eight Articles)
+OF PAIN OR SORROW, IN ITSELF
+(In Eight Articles)
 
 We have now to consider pain and sorrow: concerning which we must consider: (1) Sorrow or pain in itself; (2) Its cause; (3) Its effects; (4) Its remedies; (5) Its goodness or malice.
 
@@ -5631,7 +5718,8 @@ Obj. 3: Further, every passion of the soul belongs to the animal appetite. But p
 
 _On the contrary,_ Augustine (De Civ. Dei xiv, 8) reckons pain among the passions of the soul; quoting Virgil (Aeneid, vi, 733):
 
-"hence wild desires and grovelling fears And human laughter, human tears."
+"hence wild desires and grovelling fears
+And human laughter, human tears."
 [Translation: Conington.]
 
 _I answer that,_ Just as two things are requisite for pleasure; namely, conjunction with good and perception of this conjunction; so also two things are requisite for pain: namely, conjunction with some evil (which is in so far evil as it deprives one of some good), and perception of this conjunction. Now whatever is conjoined, if it have not the aspect of good or evil in regard to the being to which it is conjoined, cannot cause pleasure or pain. Whence it is evident that something under the aspect of good or evil is the object of the pleasure or pain. But good and evil, as such, are objects of the appetite. Consequently it is clear that pleasure and pain belong to the appetite.
@@ -5675,7 +5763,8 @@ Whether Sorrow or Pain Is Contrary to Pleasure?
 Objection 1: It would seem that sorrow is not contrary to pleasure.
 For one of two contraries is not the cause of the other. But sorrow can be the cause of pleasure; for it is written (Matt. 5:5): "Blessed are they that mourn, for they shall be comforted." Therefore they are not contrary to one another.
 
-Obj. 2: Further, one contrary does not denominate the other. But to some, pain or sorrow gives pleasure: thus Augustine says (Confess. iii, 2) that in stage-plays sorrow itself gives pleasure: and (Confess. iv, 5) that "weeping is a bitter thing, and yet it sometimes pleases us." Therefore pain is not contrary to pleasure.
+Obj. 2: Further, one contrary does not denominate the other. But to some, pain or sorrow gives pleasure: thus Augustine says (Confess. iii, 2) that in stage-plays sorrow itself gives pleasure: and
+(Confess. iv, 5) that "weeping is a bitter thing, and yet it sometimes pleases us." Therefore pain is not contrary to pleasure.
 
 Obj. 3: Further, one contrary is not the matter of the other; because contraries cannot co-exist together. But sorrow can be the matter of pleasure; for Augustine says (De Poenit. xiii): "The penitent should ever sorrow, and rejoice in his sorrow." The Philosopher too says (Ethic. ix, 4) that, on the other hand, "the evil man feels pain at having been pleased." Therefore pleasure and pain are not contrary to one another.
 
@@ -5725,7 +5814,8 @@ Objection 1: It would seem that there is a sorrow that is contrary to the pleasu
 
 Obj. 2: Further, contrary things have contrary effects. If therefore the contemplation of one contrary gives pleasure, the other contrary will give sorrow: and so there will be a sorrow contrary to the pleasure of contemplation.
 
-Obj. 3: Further, as the object of pleasure is good, so the object of sorrow is evil. But contemplation can be an evil: since the Philosopher says (Metaph. xii, 9) that "it is unfitting to think of certain things." Therefore sorrow can be contrary to the pleasure of contemplation.
+Obj. 3: Further, as the object of pleasure is good, so the object of sorrow is evil. But contemplation can be an evil: since the
+Philosopher says (Metaph. xii, 9) that "it is unfitting to think of certain things." Therefore sorrow can be contrary to the pleasure of contemplation.
 
 Obj. 4: Further, any work, so far as it is unhindered, can be a cause of pleasure, as stated in _Ethic._ vii, 12, 13; x, 4. But the work of contemplation can be hindered in many ways, either so as to destroy it altogether, or as to make it difficult. Therefore in contemplation there can be a sorrow contrary to the pleasure.
 
@@ -5825,7 +5915,8 @@ But sometimes a thing is said to be a species of a certain genus, through having
 
 In accordance with this manner of speaking, the species of sorrow are reckoned by an application of the notion of sorrow to something foreign to it. This foreign matter may be taken on the part of the cause or the object, or of the effect. For the proper object of sorrow is _one's own evil._ Hence sorrow may be concerned for an object foreign to it either through one's being sorry for an evil that is not one's own; and thus we have _pity_ which is sorrow for another's evil, considered, however, as one's own: or through one's being sorry for something that is neither evil nor one's own, but another's good, considered, however, as one's own evil: and thus we have _envy._ The proper effect of sorrow consists in a certain _flight of the appetite._ Wherefore the foreign element in the effect of sorrow, may be taken so as to affect the first part only, by excluding flight: and thus we have _anxiety_ which weighs on the mind, so as to make escape seem impossible: hence it is also called _perplexity._ If, however, the mind be weighed down so much, that even the limbs become motionless, which belongs to _torpor,_ then we have the foreign element affecting both, since there is neither flight, nor is the effect in the appetite. And the reason why torpor especially is said to deprive one of speech is because of all the external movements the voice is the best expression of the inward thought and desire, not only in men, but also in other animals, as is stated in _Polit._ i, 1.
 
-Reply Obj. 1: Pleasure is caused by good, which has only one meaning: and so pleasure is not divided into several species as sorrow is; for the latter is caused by evil, which "happens in many ways," as Dionysius says (Div. Nom. iv).
+Reply Obj. 1: Pleasure is caused by good, which has only one meaning: and so pleasure is not divided into several species as sorrow is; for the latter is caused by evil, which "happens in many ways," as
+Dionysius says (Div. Nom. iv).
 
 Reply Obj. 2: Repentance is for one's own evil, which is the proper object of sorrow: wherefore it does not belong to these species.
 Jealousy and indignation are included in envy, as we shall explain later (II-II, Q. 36, A. 2).
@@ -5834,7 +5925,8 @@ Reply Obj. 3: This division is not according to opposite species; but according 
 
 QUESTION 36
 
-OF THE CAUSES OF SORROW OR PAIN (In Four Articles)
+OF THE CAUSES OF SORROW OR PAIN
+(In Four Articles)
 
 We must now consider the causes of sorrow: under which head there are four points of inquiry:
 
@@ -5900,7 +5992,8 @@ THIRD ARTICLE [I-II, Q. 36, Art. 3]
 
 Whether the Craving for Unity Is a Cause of Sorrow?
 
-Objection 1: It would seem that the craving for unity is not a cause of sorrow. For the Philosopher says (Ethic. x, 3) that "this opinion," which held repletion to be the cause of pleasure, and division [*Aristotle wrote _endeian_, 'want'; St. Thomas, in the Latin version, read 'incisionem'; should he have read 'indigentiam'?], the cause of sorrow, "seems to have originated in pains and pleasures connected with food." But not every pleasure or sorrow is of this kind. Therefore the craving for unity is not the universal cause of sorrow; since repletion pertains to unity, and division is the cause of multitude.
+Objection 1: It would seem that the craving for unity is not a cause of sorrow. For the Philosopher says (Ethic. x, 3) that "this opinion," which held repletion to be the cause of pleasure, and division [*Aristotle wrote _endeian_, 'want'; St. Thomas, in the Latin version, read 'incisionem'; should he have read
+'indigentiam'?], the cause of sorrow, "seems to have originated in pains and pleasures connected with food." But not every pleasure or sorrow is of this kind. Therefore the craving for unity is not the universal cause of sorrow; since repletion pertains to unity, and division is the cause of multitude.
 
 Obj. 2: Further, every separation is opposed to unity. If therefore sorrow were caused by a craving for unity, no separation would be pleasant: and this is clearly untrue as regards the separation of whatever is superfluous.
 
@@ -5943,7 +6036,8 @@ Reply Obj. 3: External agents can be the causes of appetitive movements, in so f
 
 QUESTION 37
 
-OF THE EFFECTS OF PAIN OR SORROW (In Four Articles)
+OF THE EFFECTS OF PAIN OR SORROW
+(In Four Articles)
 
 We must now consider the effects of pain or of sorrow: under which head there are four points of inquiry:
 
@@ -6047,7 +6141,8 @@ Nevertheless fear and anger cause very great harm to the body, by reason of the 
 
 QUESTION 38
 
-OF THE REMEDIES OF SORROW OR PAIN (In Four Articles)
+OF THE REMEDIES OF SORROW OR PAIN
+(In Four Articles)
 
 We must now consider the remedies of pain or sorrow: under which head there are five points of inquiry:
 
@@ -6178,7 +6273,8 @@ Reply Obj. 3: Every good disposition of the body reacts somewhat on the heart, w
 
 QUESTION 39
 
-OF THE GOODNESS AND MALICE OF SORROW OR PAIN (In Four Articles)
+OF THE GOODNESS AND MALICE OF SORROW OR PAIN
+(In Four Articles)
 
 We must now consider the goodness and malice of pain or sorrow: under which head there are four points of inquiry:
 
@@ -6286,7 +6382,8 @@ Therefore this argument does not prove: nor does Augustine give it as his own, b
 
 QUESTION 40
 
-OF THE IRASCIBLE PASSIONS, AND FIRST, OF HOPE AND DESPAIR (In Eight Articles)
+OF THE IRASCIBLE PASSIONS, AND FIRST, OF HOPE AND DESPAIR
+(In Eight Articles)
 
 We must now consider the irascible passions: (1) Hope and despair;
 (2) Fear and daring; (3) Anger. Under first head there are eight points of inquiry:
@@ -6484,7 +6581,8 @@ Reply Obj. 3: Despair threatens danger in war, on account of a certain hope that
 
 QUESTION 41
 
-OF FEAR, IN ITSELF (In Four Articles)
+OF FEAR, IN ITSELF
+(In Four Articles)
 
 We must now consider, in the first place, fear; and, secondly, daring.
 With regard to fear, four things must be considered: (1) Fear, in itself; (2) Its object; (3) Its cause; (4) Its effect. Under the first head there are four points of inquiry:
@@ -6547,7 +6645,8 @@ THIRD ARTICLE [I-II, Q. 41, Art. 3]
 
 Whether There Is a Natural Fear?
 
-Objection 1: It would seem that there is a natural fear. For Damascene says (De Fide Orth. iii, 23) that "there is a natural fear, through the soul refusing to be severed from the body."
+Objection 1: It would seem that there is a natural fear. For
+Damascene says (De Fide Orth. iii, 23) that "there is a natural fear, through the soul refusing to be severed from the body."
 
 Obj. 2: Further, fear arises from love, as stated above (A. 2, ad 1).
 But there is a natural love, as Dionysius says (Div. Nom. iv).
@@ -6603,7 +6702,8 @@ Reply Obj. 5: He who is amazed shrinks at present from forming a judgment of tha
 
 QUESTION 42
 
-OF THE OBJECT OF FEAR (In Six Articles)
+OF THE OBJECT OF FEAR
+(In Six Articles)
 
 We must now consider the object of fear: under which head there are six points of inquiry:
 
@@ -6637,7 +6737,8 @@ _I answer that,_ Fear is a movement of the appetitive power. Now it belongs to t
 Consequently whatever movement of the appetitive power implies pursuit, has some good for its object: and whatever movement implies avoidance, has an evil for its object. Wherefore, since fear implies an avoidance, in the first place and of its very nature it regards evil as its proper object.
 
 It can, however, regard good also, in so far as referable to evil.
-This can be in two ways. In one way, inasmuch as an evil causes privation of good. Now a thing is evil from the very fact that it is a privation of some good. Wherefore, since evil is shunned because it is evil, it follows that it is shunned because it deprives one of the good that one pursues through love thereof. And in this sense Augustine says that there is no cause for fear, save loss of the good we love.
+This can be in two ways. In one way, inasmuch as an evil causes privation of good. Now a thing is evil from the very fact that it is a privation of some good. Wherefore, since evil is shunned because it is evil, it follows that it is shunned because it deprives one of the good that one pursues through love thereof. And in this sense
+Augustine says that there is no cause for fear, save loss of the good we love.
 
 In another way, good stands related to evil as its cause: in so far as some good can by its power bring harm to the good we love: and so, just as hope, as stated above (Q. 40, A. 7), regards two things, namely, the good to which it tends, and the thing through which there is a hope of obtaining the desired good; so also does fear regard two things, namely, the evil from which it shrinks, and that good which, by its power, can inflict that evil. In this way God is feared by man, inasmuch as He can inflict punishment, spiritual or corporal. In this way, too, we fear the power of man; especially when it has been thwarted, or when it is unjust, because then it is more likely to do us a harm.
 
@@ -6753,7 +6854,8 @@ Whether Those Things Are More Feared, for Which There Is No Remedy?
 Objection 1: It would seem that those things are not more to be feared, for which there is no remedy. Because it is a condition of fear, that there be some hope of safety, as stated above (A. 2). But an evil that cannot be remedied leaves no hope of escape. Therefore such things are not feared at all.
 
 Obj. 2: Further, there is no remedy for the evil of death: since, in the natural course of things, there is no return from death to life.
-And yet death is not the most feared of all things, as the Philosopher says (Rhet. ii, 5). Therefore those things are not feared most, for which there is no remedy.
+And yet death is not the most feared of all things, as the
+Philosopher says (Rhet. ii, 5). Therefore those things are not feared most, for which there is no remedy.
 
 Obj. 3: Further, the Philosopher says (Ethic. i, 6) that "a thing which lasts long is no better than that which lasts but one day: nor is that which lasts for ever any better than that which is not everlasting": and the same applies to evil. But things that cannot be remedied seem to differ from other things, merely in the point of their lasting long or for ever. Consequently they are not therefore any worse or more to be feared.
 
@@ -6769,7 +6871,8 @@ Reply Obj. 3: The Philosopher is speaking there of things that are good in thems
 
 QUESTION 43
 
-OF THE CAUSE OF FEAR (In Two Articles)
+OF THE CAUSE OF FEAR
+(In Two Articles)
 
 We must now consider the cause of fear: under which head there are two points of inquiry:
 
@@ -6782,7 +6885,8 @@ FIRST ARTICLE [I-II, Q. 43, Art. 1]
 
 Whether Love Is the Cause of Fear?
 
-Objection 1: It would seem that love is not the cause of fear. For that which leads to a thing is its cause. But "fear leads to the love of charity" as Augustine says on the canonical epistle of John (Tract. ix). Therefore fear is the cause of love, and not conversely.
+Objection 1: It would seem that love is not the cause of fear. For that which leads to a thing is its cause. But "fear leads to the love of charity" as Augustine says on the canonical epistle of John
+(Tract. ix). Therefore fear is the cause of love, and not conversely.
 
 Obj. 2: Further, the Philosopher says (Rhet. ii, 5) that "those are feared most from whom we dread the advent of some evil." But the dread of evil being caused by someone, makes us hate rather than love him. Therefore fear is caused by hate rather than by love.
 
@@ -6812,10 +6916,12 @@ Because those who are in power are very much feared. But defect is contrary to p
 Obj. 2: Further, the defect of those who are already being executed is extreme. But such like do not fear as stated in _Rhet._ ii, 5.
 Therefore defect is not a cause of fear.
 
-Obj. 3: Further, contests arise from strength not from defect. But "those who contend fear those who contend with them" (Rhet. ii, 5).
+Obj. 3: Further, contests arise from strength not from defect. But
+"those who contend fear those who contend with them" (Rhet. ii, 5).
 Therefore defect is not a cause of fear.
 
-_On the contrary,_ Contraries ensue from contrary causes. But "wealth, strength, a multitude of friends, and power drive fear away" (Rhet. ii, 5). Therefore fear is caused by lack of these.
+_On the contrary,_ Contraries ensue from contrary causes. But
+"wealth, strength, a multitude of friends, and power drive fear away" (Rhet. ii, 5). Therefore fear is caused by lack of these.
 
 _I answer that,_ As stated above (A. 1), fear may be set down to a twofold cause: one is by way of a material disposition, on the part of him that fears; the other is by way of efficient cause, on the part of the person feared. As to the first then, some defect is, of itself, the cause of fear: for it is owing to some lack of power that one is unable easily to repulse a threatening evil. And yet, in order to cause fear, this defect must be according to a measure. For the defect which causes fear of a future evil, is less than the defect caused by evil present, which is the object of sorrow. And still greater would be the defect, if perception of the evil, or love of the good whose contrary is feared, were entirely absent.
 
@@ -6829,7 +6935,8 @@ Reply Obj. 3: Those who contend with one another are afraid, not on account of t
 
 QUESTION 44
 
-OF THE EFFECTS OF FEAR (In Four Articles)
+OF THE EFFECTS OF FEAR
+(In Four Articles)
 
 We must now consider the effects of fear: under which head there are four points of inquiry:
 
@@ -6932,7 +7039,8 @@ Reply Obj. 3: Everyone in fear shuns that which he fears: and therefore, since l
 
 QUESTION 45
 
-OF DARING (In Four Articles)
+OF DARING
+(In Four Articles)
 
 We must now consider daring: under which head there are four points of inquiry:
 
@@ -7045,7 +7153,8 @@ Reply Obj. 3: Hurt does not give rise to anger unless there be some kind of hope
 
 QUESTION 46
 
-OF ANGER, IN ITSELF (In Eight Articles)
+OF ANGER, IN ITSELF
+(In Eight Articles)
 
 We must now consider anger: and (1) anger in itself; (2) the cause of anger and its remedy; (3) the effect of anger.
 
@@ -7174,7 +7283,8 @@ _On the contrary,_ The Philosopher says (Ethic. vii, 6) that "anger is more natu
 
 _I answer that,_ By "natural" we mean that which is caused by nature, as stated in _Phys._ ii, 1. Consequently the question as to whether a particular passion is more or less natural cannot be decided without reference to the cause of that passion. Now the cause of a passion, as stated above (Q. 36, A. 2), may be considered in two ways: first, on the part of the object; secondly, on the part of the subject. If then we consider the cause of anger and of desire, on the part of the object, thus desire, especially of pleasures of the table, and of sexual pleasures, is more natural than anger; in so far as these pleasures are more natural to man than vengeance.
 
-If, however, we consider the cause of anger on the part of the subject, thus anger, in a manner, is more natural; and, in a manner, desire is more natural. Because the nature of an individual man may be considered either as to the generic, or as to the specific nature, or again as to the particular temperament of the individual. If then we consider the generic nature, i.e. the nature of this man considered as an animal; thus desire is more natural than anger; because it is from this very generic nature that man is inclined to desire those things which tend to preserve in him the life both of the species and of the individual. If, however, we consider the specific nature, i.e. the nature of this man as a rational being; then anger is more natural to man than desire, in so far as anger follows reason more than desire does. Wherefore the Philosopher says (Ethic. iv, 5) that "revenge" which pertains to anger "is more natural to man than meekness": for it is natural to everything to rise up against things contrary and hurtful. And if we consider the nature of the individual, in respect of his particular temperament, thus anger is more natural than desire; for the reason that anger is prone to ensue from the natural tendency to anger, more than desire, or any other passion, is to ensue from a natural tendency to desire, which tendencies result from a man's individual temperament. Because disposition to anger is due to a bilious temperament; and of all the humors, the bile moves quickest; for it is like fire. Consequently he that is temperamentally disposed to anger is sooner incensed with anger, than he that is temperamentally disposed to desire, is inflamed with desire: and for this reason the Philosopher says (Ethic. vii, 6) that a disposition to anger is more liable to be transmitted from parent to child, than a disposition to desire.
+If, however, we consider the cause of anger on the part of the subject, thus anger, in a manner, is more natural; and, in a manner, desire is more natural. Because the nature of an individual man may be considered either as to the generic, or as to the specific nature, or again as to the particular temperament of the individual. If then we consider the generic nature, i.e. the nature of this man considered as an animal; thus desire is more natural than anger; because it is from this very generic nature that man is inclined to desire those things which tend to preserve in him the life both of the species and of the individual. If, however, we consider the specific nature, i.e. the nature of this man as a rational being; then anger is more natural to man than desire, in so far as anger follows reason more than desire does. Wherefore the Philosopher says (Ethic. iv, 5) that "revenge" which pertains to anger "is more natural to man than meekness": for it is natural to everything to rise up against things contrary and hurtful. And if we consider the nature of the individual, in respect of his particular temperament, thus anger is more natural than desire; for the reason that anger is prone to ensue from the natural tendency to anger, more than desire, or any other passion, is to ensue from a natural tendency to desire, which tendencies result from a man's individual temperament. Because disposition to anger is due to a bilious temperament; and of all the humors, the bile moves quickest; for it is like fire. Consequently he that is temperamentally disposed to anger is sooner incensed with anger, than he that is temperamentally disposed to desire, is inflamed with desire: and for this reason the Philosopher says
+(Ethic. vii, 6) that a disposition to anger is more liable to be transmitted from parent to child, than a disposition to desire.
 
 Reply Obj. 1: We may consider in man both the natural temperament on the part of the body, and the reason. On the part of the bodily temperament, a man, considered specifically, does not naturally excel others either in anger or in any other passion, on account of the moderation of his temperament. But other animals, for as much as their temperament recedes from this moderation and approaches to an extreme disposition, are naturally disposed to some excess of passion, such as the lion in daring, the hound in anger, the hare in fear, and so forth. On the part of reason, however, it is natural to man, both to be angry and to be gentle: in so far as reason somewhat causes anger, by denouncing the injury which causes anger; and somewhat appeases anger, in so far as the angry man "does not listen perfectly to the command of reason," as stated above (A. 4, ad 3).
 
@@ -7238,9 +7348,11 @@ Whether the Species of Anger Are Suitably Assigned?
 Objection 1: It would seem that Damascene (De Fide Orth. ii, 16) unsuitably assigns three species of anger--"wrath," "ill-will" and "rancor." For no genus derives its specific differences from accidents. But these three are diversified in respect of an accident: because "the beginning of the movement of anger is called wrath (_cholos_), if anger continue it is called ill-will (_menis_); while rancor (_kotos_) is anger waiting for an opportunity of vengeance."
 Therefore these are not different species of anger.
 
-Obj. 2: Further, Cicero says (De Quaest. Tusc. iv, 9) that "_excandescentia_ (irascibility) is what the Greeks call _thymosis_, and is a kind of anger that arises and subsides intermittently"; while according to Damascene _thymosis_, is the same as _kotos_ (rancor). Therefore _kotos_ does not bide its time for taking vengeance, but in course of time spends itself.
+Obj. 2: Further, Cicero says (De Quaest. Tusc. iv, 9) that
+"_excandescentia_ (irascibility) is what the Greeks call _thymosis_, and is a kind of anger that arises and subsides intermittently"; while according to Damascene _thymosis_, is the same as _kotos_ (rancor). Therefore _kotos_ does not bide its time for taking vengeance, but in course of time spends itself.
 
-Obj. 3: Further, Gregory (Moral. xxi, 4) gives three degrees of anger, namely, "anger without utterance, anger with utterance, and anger with perfection of speech," corresponding to the three degrees mentioned by Our Lord (Matt. 5:22): "Whosoever is angry with his brother" (thus implying "anger without utterance"), and then, "whosoever shall say to his brother, 'Raca'" (implying anger with utterance yet without full expression), and lastly, "whosoever shall say 'Thou fool'" (where we have "perfection of speech"). Therefore Damascene's division is imperfect, since it takes no account of utterance.
+Obj. 3: Further, Gregory (Moral. xxi, 4) gives three degrees of anger, namely, "anger without utterance, anger with utterance, and anger with perfection of speech," corresponding to the three degrees mentioned by Our Lord (Matt. 5:22): "Whosoever is angry with his brother" (thus implying "anger without utterance"), and then,
+"whosoever shall say to his brother, 'Raca'" (implying anger with utterance yet without full expression), and lastly, "whosoever shall say 'Thou fool'" (where we have "perfection of speech"). Therefore Damascene's division is imperfect, since it takes no account of utterance.
 
 _On the contrary,_ stands the authority of Damascene (De Fide Orth. ii, 16) and Gregory of Nyssa [*Nemesius, De Nat. Hom. xxi.].
 
@@ -7256,7 +7368,9 @@ Reply Obj. 3: These degrees are distinguished according to various effects of an
 
 QUESTION 47
 
-OF THE CAUSE THAT PROVOKES ANGER, AND OF THE REMEDIES OF ANGER (In Four Articles) [*There is no further mention of these remedies in the text, except in A. 4].
+OF THE CAUSE THAT PROVOKES ANGER, AND OF THE REMEDIES OF ANGER
+(In Four Articles)
+[*There is no further mention of these remedies in the text, except in A. 4].
 
 We must now consider the cause that provokes anger, and its remedies.
 Under this head there are four points of inquiry:
@@ -7375,7 +7489,8 @@ Reply Obj. 3: To be despised by one's friends seems also a greater indignity. Co
 
 QUESTION 48
 
-OF THE EFFECTS OF ANGER (In Four Articles)
+OF THE EFFECTS OF ANGER
+(In Four Articles)
 
 We must now consider the effects of anger: under which head there are four points of inquiry:
 
@@ -7479,7 +7594,8 @@ Obj. 3: Further, it is written (Matt. 12:34): "Out of the abundance of the heart
 
 _On the contrary,_ Gregory says (Moral. v, 30) that "when anger does not vent itself outwardly by the lips, inwardly it burns the more fiercely."
 
-_I answer that,_ As stated above (A. 3; Q. 46, A. 4), anger both follows an act of reason, and hinders the reason: and in both respects it may cause taciturnity. On the part of the reason, when the judgment of reason prevails so far, that although it does not curb the appetite in its inordinate desire for vengeance, yet it curbs the tongue from unbridled speech. Wherefore Gregory says (Moral. v, 30): "Sometimes when the mind is disturbed, anger, as if in judgment, commands silence." On the part of the impediment to reason because, as stated above (A. 2), the disturbance of anger reaches to the outward members, and chiefly to those members which reflect more distinctly the emotions of the heart, such as the eyes, face and tongue; wherefore, as observed above (A. 2), "the tongue stammers, the countenance takes fire, the eyes grow fierce."
+_I answer that,_ As stated above (A. 3; Q. 46, A. 4), anger both follows an act of reason, and hinders the reason: and in both respects it may cause taciturnity. On the part of the reason, when the judgment of reason prevails so far, that although it does not curb the appetite in its inordinate desire for vengeance, yet it curbs the tongue from unbridled speech. Wherefore Gregory says
+(Moral. v, 30): "Sometimes when the mind is disturbed, anger, as if in judgment, commands silence." On the part of the impediment to reason because, as stated above (A. 2), the disturbance of anger reaches to the outward members, and chiefly to those members which reflect more distinctly the emotions of the heart, such as the eyes, face and tongue; wherefore, as observed above (A. 2), "the tongue stammers, the countenance takes fire, the eyes grow fierce."
 Consequently anger may cause such a disturbance, that the tongue is altogether deprived of speech; and taciturnity is the result.
 
 Reply Obj. 1: Anger sometimes goes so far as to hinder the reason from curbing the tongue: but sometimes it goes yet farther, so as to paralyze the tongue and other outward members.
@@ -7492,7 +7608,8 @@ TREATISE ON HABITS (QQ. 49-54) ________________________
 
 QUESTION 49
 
-OF HABITS IN GENERAL, AS TO THEIR SUBSTANCE (In Four Articles)
+OF HABITS IN GENERAL, AS TO THEIR SUBSTANCE
+(In Four Articles)
 
 After treating of human acts and passions, we now pass on to the consideration of the principles of human acts, and firstly of intrinsic principles, secondly of extrinsic principles. The intrinsic principle is power and habit; but as we have treated of powers in the First Part (Q. 77, seqq.), it remains for us to consider them in general: in the second place we shall consider virtues and vices and other like habits, which are the principles of human acts.
 
@@ -7524,7 +7641,8 @@ _On the contrary,_ The Philosopher says in the Book of Predicaments (Categor. vi
 
 _I answer that,_ This word _habitus_ (habit) is derived from _habere_ (to have). Now habit is taken from this word in two ways; in one way, inasmuch as man, or any other thing, is said to "have" something; in another way, inasmuch as a particular thing has a relation (_se habet_) either in regard to itself, or in regard to something else.
 
-Concerning the first, we must observe that "to have," as said in regard to anything that is "had," is common to the various predicaments. And so the Philosopher puts "to have" among the "post-predicaments," so called because they result from the various predicaments; as, for instance, opposition, priority, posterity, and such like. Now among things which are had, there seems to be this distinction, that there are some in which there is no medium between the "haver" and that which is had: as, for instance, there is no medium between the subject and quality or quantity. Then there are some in which there is a medium, but only a relation: as, for instance, a man is said to have a companion or a friend. And, further, there are some in which there is a medium, not indeed an action or passion, but something after the manner of action or passion: thus, for instance, something adorns or covers, and something else is adorned or covered: wherefore the Philosopher says (Metaph. v, text. 25) that "a habit is said to be, as it were, an action or a passion of the haver and that which is had"; as is the case in those things which we have about ourselves. And therefore these constitute a special genus of things, which are comprised under the predicament of "habit": of which the Philosopher says (Metaph. v, text. 25) that "there is a habit between clothing and the man who is clothed."
+Concerning the first, we must observe that "to have," as said in regard to anything that is "had," is common to the various predicaments. And so the Philosopher puts "to have" among the
+"post-predicaments," so called because they result from the various predicaments; as, for instance, opposition, priority, posterity, and such like. Now among things which are had, there seems to be this distinction, that there are some in which there is no medium between the "haver" and that which is had: as, for instance, there is no medium between the subject and quality or quantity. Then there are some in which there is a medium, but only a relation: as, for instance, a man is said to have a companion or a friend. And, further, there are some in which there is a medium, not indeed an action or passion, but something after the manner of action or passion: thus, for instance, something adorns or covers, and something else is adorned or covered: wherefore the Philosopher says (Metaph. v, text. 25) that "a habit is said to be, as it were, an action or a passion of the haver and that which is had"; as is the case in those things which we have about ourselves. And therefore these constitute a special genus of things, which are comprised under the predicament of "habit": of which the Philosopher says (Metaph. v, text. 25) that "there is a habit between clothing and the man who is clothed."
 
 But if "to have" be taken according as a thing has a relation in regard to itself or to something else; in that case habit is a quality; since this mode of having is in respect of some quality: and of this the Philosopher says (Metaph. v, text. 25) that "habit is a disposition whereby that which is disposed is disposed well or ill, and this, either in regard to itself or in regard to another: thus health is a habit." And in this sense we speak of habit now.
 Wherefore we must say that habit is a quality.
@@ -7533,7 +7651,8 @@ Reply Obj. 1: This argument takes "to have" in the general sense: for thus it is
 
 Reply Obj. 2: This argument takes habit in the sense in which we understand it to be a medium between the haver, and that which is had: and in this sense it is a predicament, as we have said.
 
-Reply Obj. 3: Disposition does always, indeed, imply an order of that which has parts: but this happens in three ways, as the Philosopher goes on at once to says (Metaph. v, text. 25): namely, "either as to place, or as to power, or as to species." "In saying this," as Simplicius observes in his _Commentary on the Predicaments,_ "he includes all dispositions: bodily dispositions, when he says 'as  to place,'" and this belongs to the predicament "Position," which is the order of parts in a place: "when he says 'as to power,' he includes all those dispositions which are in course of formation and not yet arrived at perfect usefulness," such as inchoate science and virtue:
+Reply Obj. 3: Disposition does always, indeed, imply an order of that which has parts: but this happens in three ways, as the Philosopher goes on at once to says (Metaph. v, text. 25): namely, "either as to place, or as to power, or as to species." "In saying this," as
+Simplicius observes in his _Commentary on the Predicaments,_ "he includes all dispositions: bodily dispositions, when he says 'as  to place,'" and this belongs to the predicament "Position," which is the order of parts in a place: "when he says 'as to power,' he includes all those dispositions which are in course of formation and not yet arrived at perfect usefulness," such as inchoate science and virtue:
 "and when he says, 'as to species,' he includes perfect dispositions, which are called habits," such as perfected science and virtue. ________________________
 
 SECOND ARTICLE [I-II, Q. 49, Art. 2]
@@ -7542,14 +7661,17 @@ Whether Habit Is a Distinct Species of Quality?
 
 Objection 1: It would seem that habit is not a distinct species of quality. Because, as we have said (A. 1), habit, in so far as it is a quality, is "a disposition whereby that which is disposed is disposed well or ill." But this happens in regard to any quality: for a thing happens to be well or ill disposed in regard also to shape, and in like manner, in regard to heat and cold, and in regard to all such things. Therefore habit is not a distinct species of quality.
 
-Obj. 2: Further, the Philosopher says in the _Book of the Predicaments_ (Categor. vi), that heat and cold are dispositions or habits, just as sickness and health. Therefore habit or disposition is not distinct from the other species of quality.
+Obj. 2: Further, the Philosopher says in the _Book of the
+Predicaments_ (Categor. vi), that heat and cold are dispositions or habits, just as sickness and health. Therefore habit or disposition is not distinct from the other species of quality.
 
 Obj. 3: Further, "difficult to change" is not a difference belonging to the predicament of quality, but rather to movement or passion.
 Now, no genus should be contracted to a species by a difference of another genus; but "differences should be proper to a genus," as the Philosopher says in _Metaph._ vii, text. 42. Therefore, since habit is "a quality difficult to change," it seems not to be a distinct species of quality.
 
-_On the contrary,_ The Philosopher says in the _Book of the Predicaments_ (Categor. vi) that "one species of quality is habit and disposition."
+_On the contrary,_ The Philosopher says in the _Book of the
+Predicaments_ (Categor. vi) that "one species of quality is habit and disposition."
 
-_I answer that,_ The Philosopher in the _Book of Predicaments_ (Categor. vi) reckons disposition and habit as the first species of quality. Now Simplicius, in his _Commentary on the Predicaments,_ explains the difference of these species as follows. He says "that some qualities are natural, and are in their subject in virtue of its nature, and are always there: but some are adventitious, being caused from without, and these can be lost. Now the latter," i.e. those which are adventitious, "are habits and dispositions, differing in the point of being easily or difficultly lost. As to natural qualities, some regard a thing in the point of its being in a state of potentiality; and thus we have the second species of quality: while others regard a thing which is in act; and this either deeply rooted therein or only on its surface. If deeply rooted, we have the third species of quality: if on the surface, we have the fourth species of quality, as shape, and form which is the shape of an animated being." But this distinction of the species of quality seems unsuitable. For there are many shapes, and passion-like qualities, which are not natural but adventitious: and there are also many dispositions which are not adventitious but natural, as health, beauty, and the like. Moreover, it does not suit the order of the species, since that which is the more natural is always first.
+_I answer that,_ The Philosopher in the _Book of Predicaments_
+(Categor. vi) reckons disposition and habit as the first species of quality. Now Simplicius, in his _Commentary on the Predicaments,_ explains the difference of these species as follows. He says "that some qualities are natural, and are in their subject in virtue of its nature, and are always there: but some are adventitious, being caused from without, and these can be lost. Now the latter," i.e. those which are adventitious, "are habits and dispositions, differing in the point of being easily or difficultly lost. As to natural qualities, some regard a thing in the point of its being in a state of potentiality; and thus we have the second species of quality: while others regard a thing which is in act; and this either deeply rooted therein or only on its surface. If deeply rooted, we have the third species of quality: if on the surface, we have the fourth species of quality, as shape, and form which is the shape of an animated being." But this distinction of the species of quality seems unsuitable. For there are many shapes, and passion-like qualities, which are not natural but adventitious: and there are also many dispositions which are not adventitious but natural, as health, beauty, and the like. Moreover, it does not suit the order of the species, since that which is the more natural is always first.
 
 Therefore we must explain otherwise the distinction of dispositions and habits from other qualities. For quality, properly speaking, implies a certain mode of substance. Now mode, as Augustine says (Gen. ad lit. iv, 3), "is that which a measure determines": wherefore it implies a certain determination according to a certain measure.
 Therefore, just as that in accordance with which the material potentiality (_potentia materiae_) is determined to its substantial being, is called quality, which is a difference affecting the substance, so that, in accordance with the potentiality of the subject is determined to its accidental being, is called an accidental quality, which is also a kind of difference, as is clear from the Philosopher (Metaph. v, text. 19).
@@ -7564,7 +7686,8 @@ And since the form itself and the nature of a thing is the end and the cause why
 For when the mode is suitable to the thing's nature, it has the aspect of good: and when it is unsuitable, it has the aspect of evil.
 And since nature is the first object of consideration in anything, for this reason habit is reckoned as the first species of quality.
 
-Reply Obj. 1: Disposition implies a certain order, as stated above (A. 1, ad 3). Wherefore a man is not said to be disposed by some quality except in relation to something else. And if we add "well or ill," which belongs to the essential notion of habit, we must consider the quality's relation to the nature, which is the end. So in regard to shape, or heat, or cold, a man is not said to be well or ill disposed, except by reason of a relation to the nature of a thing, with regard to its suitability or unsuitability. Consequently even shapes and passion-like qualities, in so far as they are considered to be suitable or unsuitable to the nature of a thing, belong to habits or dispositions: for shape and color, according to their suitability to the nature of thing, concern beauty; while heat and cold, according to their suitability to the nature of a thing, concern health. And in this way heat and cold are put, by the Philosopher, in the first species of quality.
+Reply Obj. 1: Disposition implies a certain order, as stated above (A. 1, ad 3). Wherefore a man is not said to be disposed by some quality except in relation to something else. And if we add "well or ill," which belongs to the essential notion of habit, we must consider the quality's relation to the nature, which is the end. So in regard to shape, or heat, or cold, a man is not said to be well or ill disposed, except by reason of a relation to the nature of a thing, with regard to its suitability or unsuitability. Consequently even shapes and passion-like qualities, in so far as they are considered to be suitable or unsuitable to the nature of a thing, belong to habits or dispositions: for shape and color, according to their suitability to the nature of thing, concern beauty; while heat and cold, according to their suitability to the nature of a thing, concern health. And in this way heat and cold are put, by the
+Philosopher, in the first species of quality.
 
 Wherefore it is clear how to answer the second objection: though some give another solution, as Simplicius says in his _Commentary on the Predicaments._
 
@@ -7585,7 +7708,8 @@ Now that which is essential is first in every genus. If therefore, habit also is
 
 Obj. 3: Further, health is sometimes a habit, and so are leanness and beauty. But these do not indicate relation to an act. Therefore it is not essential to habit to be a principle of act.
 
-_On the contrary,_ Augustine says (De Bono Conjug. xxi) that "habit is that whereby something is done when necessary." And the Commentator says (De Anima iii) that "habit is that whereby we act when we will."
+_On the contrary,_ Augustine says (De Bono Conjug. xxi) that "habit is that whereby something is done when necessary." And the
+Commentator says (De Anima iii) that "habit is that whereby we act when we will."
 
 _I answer that,_ To have relation to an act may belong to habit, both in regard to the nature of habit, and in regard to the subject in which the habit is. In regard to the nature of habit, it belongs to every habit to have relation to an act. For it is essential to habit to imply some relation to a thing's nature, in so far as it is suitable or unsuitable thereto. But a thing's nature, which is the end of generation, is further ordained to another end, which is either an operation, or the product of an operation, to which one attains by means of operation. Wherefore habit implies relation not only to the very nature of a thing, but also, consequently, to operation, inasmuch as this is the end of nature, or conducive to the end. Whence also it is stated (Metaph. v, text. 25) in the definition of habit, that it is a disposition whereby that which is disposed, is well or ill disposed either in regard to itself, that is to its nature, or in regard to something else, that is to the end.
 
@@ -7627,7 +7751,8 @@ Reply Obj. 3: The same habit has not a relation to good and evil, as will be mad
 
 QUESTION 50
 
-OF THE SUBJECT OF HABITS (In Six Articles)
+OF THE SUBJECT OF HABITS
+(In Six Articles)
 
 We consider next the subject of habits: and under this head there are six points of inquiry:
 
@@ -7662,7 +7787,9 @@ Consequently, as to those operations which proceed from its nature, the body is 
 
 If, however, we speak of the disposition of the subject to form, thus a habitual disposition can be in the body, which is related to the soul as a subject is to its form. And in this way health and beauty and such like are called habitual dispositions. Yet they have not the nature of habit perfectly: because their causes, of their very nature, are easily changeable.
 
-On the other hand, as Simplicius reports in his _Commentary on the Predicaments,_ Alexander denied absolutely that habits or dispositions of the first species are in the body: and held that the first species of quality belonged to the soul alone. And he held that Aristotle mentions health and sickness in the _Book on the Predicaments_ not as though they belonged to the first species of quality, but by way of example: so that he would mean that just as health and sickness may be easy or difficult to change, so also are all the qualities of the first species, which are called habits and dispositions. But this is clearly contrary to the intention of Aristotle: both because he speaks in the same way of health and sickness as examples, as of virtue and science; and because in _Phys._ vii, text. 17, he expressly mentions beauty and health among habits.
+On the other hand, as Simplicius reports in his _Commentary on the Predicaments,_ Alexander denied absolutely that habits or dispositions of the first species are in the body: and held that the first species of quality belonged to the soul alone. And he held that Aristotle mentions health and sickness in the _Book on the
+Predicaments_ not as though they belonged to the first species of quality, but by way of example: so that he would mean that just as health and sickness may be easy or difficult to change, so also are all the qualities of the first species, which are called habits and dispositions. But this is clearly contrary to the intention of
+Aristotle: both because he speaks in the same way of health and sickness as examples, as of virtue and science; and because in _Phys._ vii, text. 17, he expressly mentions beauty and health among habits.
 
 Reply Obj. 1: This objection runs in the sense of habit as a disposition to operation, and of those actions of the body which are from nature: but not in the sense of those actions which proceed from the soul, and the principle of which is the will.
 
@@ -7742,9 +7869,11 @@ Therefore the "possible" intellect itself is the subject of the habit of science
 But to understand and to consider is the proper act of the intellect.
 Therefore also the habit whereby one considers is properly in the intellect itself.
 
-Reply Obj. 1: Some said, as Simplicius reports in his _Commentary on the Predicaments,_ that, since every operation of man is to a certain extent an operation of the _conjunctum,_ as the Philosopher says (De Anima i, text. 64); therefore no habit is in the soul only, but in the _conjunctum._ And from this it follows that no habit is in the intellect, for the intellect is separate, as ran the argument, given above. But the argument is not cogent. For habit is not a disposition of the object to the power, but rather a disposition of the power to the object: wherefore the habit needs to be in that power which is principle of the act, and not in that which is compared to the power as its object.
+Reply Obj. 1: Some said, as Simplicius reports in his _Commentary on the Predicaments,_ that, since every operation of man is to a certain extent an operation of the _conjunctum,_ as the
+Philosopher says (De Anima i, text. 64); therefore no habit is in the soul only, but in the _conjunctum._ And from this it follows that no habit is in the intellect, for the intellect is separate, as ran the argument, given above. But the argument is not cogent. For habit is not a disposition of the object to the power, but rather a disposition of the power to the object: wherefore the habit needs to be in that power which is principle of the act, and not in that which is compared to the power as its object.
 
-Now the act of understanding is not said to be common to soul and body, except in respect of the phantasm, as is stated in _De Anima_, text. 66. But it is clear that the phantasm is compared as object to the passive intellect (De Anima iii, text. 3, 39). Whence it follows that the intellective habit is chiefly on the part of the intellect itself; and not on the part of the phantasm, which is common to soul and body. And therefore we must say that the "possible" intellect is the subject of habit, which is in potentiality to many: and this belongs, above all, to the "possible" intellect. Wherefore the "possible" intellect is the subject of intellectual habits.
+Now the act of understanding is not said to be common to soul and body, except in respect of the phantasm, as is stated in _De Anima_, text. 66. But it is clear that the phantasm is compared as object to the passive intellect (De Anima iii, text. 3, 39). Whence it follows that the intellective habit is chiefly on the part of the intellect itself; and not on the part of the phantasm, which is common to soul and body. And therefore we must say that the "possible" intellect is the subject of habit, which is in potentiality to many: and this belongs, above all, to the "possible" intellect. Wherefore the
+"possible" intellect is the subject of intellectual habits.
 
 Reply Obj. 2: As potentiality to sensible being belongs to corporeal matter, so potentiality to intellectual being belongs to the "possible" intellect. Wherefore nothing forbids habit to be in the "possible" intellect, for it is midway between pure potentiality and perfect act.
 
@@ -7760,7 +7889,8 @@ Obj. 2: Further, no habit is allotted to the active intellect, as there is to th
 
 Obj. 3: Further, in the natural powers there is no habit, because, by reason of their nature, they are determinate to one thing. But the will, by reason of its nature, is ordained to tend to the good which reason directs. Therefore there is no habit in the will.
 
-_On the contrary,_ Justice is a habit. But justice is in the will; for it is "a habit whereby men will and do that which is just" (Ethic. v, 1). Therefore the will is the subject of a habit.
+_On the contrary,_ Justice is a habit. But justice is in the will; for it is "a habit whereby men will and do that which is just"
+(Ethic. v, 1). Therefore the will is the subject of a habit.
 
 _I answer that,_ Every power which may be variously directed to act, needs a habit whereby it is well disposed to its act. Now since the will is a rational power, it may be variously directed to act. And therefore in the will we must admit the presence of a habit whereby it is well disposed to its act. Moreover, from the very nature of habit, it is clear that it is principally related to the will; inasmuch as habit "is that which one uses when one wills," as stated above (A. 1).
 
@@ -7806,7 +7936,8 @@ Reply Obj. 3: In angels there are no essential parts: but there are potential pa
 
 QUESTION 51
 
-OF THE CAUSE OF HABITS, AS TO THEIR FORMATION (In Four Articles)
+OF THE CAUSE OF HABITS, AS TO THEIR FORMATION
+(In Four Articles)
 
 We must next consider the cause of habits: and firstly, as to their formation; secondly, as to their increase; thirdly, as to their diminution and corruption. Under the first head there are four points of inquiry:
 
@@ -7929,7 +8060,8 @@ Reply Obj. 3: Acts produced by an infused habit, do not cause a habit, but stren
 
 QUESTION 52
 
-OF THE INCREASE OF HABITS (In Three Articles)
+OF THE INCREASE OF HABITS
+(In Three Articles)
 
 We have now to consider the increase of habits; under which head there are three points of inquiry:
 
@@ -8034,7 +8166,8 @@ ________________________
 
 QUESTION 53
 
-HOW HABITS ARE CORRUPTED OR DIMINISHED (In Three Articles)
+HOW HABITS ARE CORRUPTED OR DIMINISHED
+(In Three Articles)
 
 We must now consider how habits are lost or weakened; and under this head there are three points of inquiry:
 
@@ -8125,7 +8258,8 @@ Reply Obj. 3: The intellectual part of the soul, considered in itself, is above 
 
 QUESTION 54
 
-OF THE DISTINCTION OF HABITS (In Four Articles)
+OF THE DISTINCTION OF HABITS
+(In Four Articles)
 
 We have now to consider the distinction of habits; and under this head there are four points of inquiry:
 
@@ -8240,9 +8374,11 @@ GOOD HABITS, i.e., VIRTUES (QQ. 55-70) ________________________
 
 QUESTION 55
 
-OF THE VIRTUES, AS TO THEIR ESSENCE (In Four Articles)
+OF THE VIRTUES, AS TO THEIR ESSENCE
+(In Four Articles)
 
-We come now to the consideration of habits specifically. And since habits, as we have said (Q. 54, A. 3), are divided into good and bad, we must speak in the first place of good habits, which are virtues, and of other matters connected with them, namely the Gifts, Beatitudes and Fruits; in the second place, of bad habits, namely of vices and sins. Now five things must be considered about virtues:
+We come now to the consideration of habits specifically. And since habits, as we have said (Q. 54, A. 3), are divided into good and bad, we must speak in the first place of good habits, which are virtues, and of other matters connected with them, namely the Gifts,
+Beatitudes and Fruits; in the second place, of bad habits, namely of vices and sins. Now five things must be considered about virtues:
 (1) the essence of virtue; (2) its subject; (3) the division of virtue; (4) the cause of virtue; (5) certain properties of virtue.
 
 Under the first head, there are four points of inquiry:
@@ -8278,7 +8414,8 @@ _I answer that,_ Virtue denotes a certain perfection of a power. Now a thing's p
 
 Now there are some powers which of themselves are determinate to their acts; for instance, the active natural powers. And therefore these natural powers are in themselves called virtues. But the rational powers, which are proper to man, are not determinate to one particular action, but are inclined indifferently to many: and they are determinate to acts by means of habits, as is clear from what we have said above (Q. 49, A. 4). Therefore human virtues are habits.
 
-Reply Obj. 1: Sometimes we give the name of a virtue to that to which the virtue is directed, namely, either to its object, or to its act: for instance, we give the name Faith, to that which we believe, or to the act of believing, as also to the habit by which we believe. When therefore we say that "virtue is the limit of power," virtue is taken for the object of virtue. For the furthest point to which a power can reach, is said to be its virtue; for instance, if a man can carry a hundredweight and not more, his virtue [*In English we should say 'strength,' which is the original signification of the Latin 'virtus': thus we speak of an engine being so many horse-power, to indicate its 'strength'] is put at a hundredweight, and not at sixty.
+Reply Obj. 1: Sometimes we give the name of a virtue to that to which the virtue is directed, namely, either to its object, or to its act: for instance, we give the name Faith, to that which we believe, or to the act of believing, as also to the habit by which we believe. When therefore we say that "virtue is the limit of power," virtue is taken for the object of virtue. For the furthest point to which a power can reach, is said to be its virtue; for instance, if a man can carry a hundredweight and not more, his virtue [*In English we should say 'strength,' which is the original signification of the Latin
+'virtus': thus we speak of an engine being so many horse-power, to indicate its 'strength'] is put at a hundredweight, and not at sixty.
 But the objection takes virtue as being essentially the limit of power.
 
 Reply Obj. 2: Good use of free-will is said to be a virtue, in the same sense as above (ad 1); that is to say, because it is that to which virtue is directed as to its proper act. For the act of virtue is nothing else than the good use of free-will.
@@ -8303,7 +8440,8 @@ Now the best thing to which man needs to be disposed by virtue is God Himself, a
 
 _On the contrary,_ The Philosopher (Ethic. ii, 6) says that "virtue of a thing is that which makes its work good."
 
-_I answer that,_ Virtue, from the very nature of the word, implies some perfection of power, as we have said above (A. 1). Wherefore, since power [*The one Latin word _potentia_ is rendered 'potentiality' in the first case, and 'power' in the second] is of two kinds, namely, power in reference to being, and power in reference to act; the perfection of each of these is called virtue.
+_I answer that,_ Virtue, from the very nature of the word, implies some perfection of power, as we have said above (A. 1). Wherefore, since power [*The one Latin word _potentia_ is rendered
+'potentiality' in the first case, and 'power' in the second] is of two kinds, namely, power in reference to being, and power in reference to act; the perfection of each of these is called virtue.
 But power in reference to being is on the part of matter, which is potential being, whereas power in reference to act, is on the part of the form, which is the principle of action, since everything acts in so far as it is in act.
 
 Now man is so constituted that the body holds the place of matter, the soul that of form. The body, indeed, man has in common with other animals; and the same is to be said of the forces which are common to the soul and body: and only those forces which are proper to the soul, namely, the rational forces, belong to man alone. And therefore, human virtue, of which we are speaking now, cannot belong to the body, but belongs only to that which is proper to the soul.
@@ -8382,7 +8520,8 @@ Reply Obj. 6: Infused virtue is caused in us by God without any action on our pa
 
 QUESTION 56
 
-OF THE SUBJECT OF VIRTUE (In Six Articles)
+OF THE SUBJECT OF VIRTUE
+(In Six Articles)
 
 We now have to consider the subject of virtue, about which there are six points of inquiry:
 
@@ -8477,7 +8616,8 @@ Obj. 2: Further, the sensitive appetite is a power which makes use of a corporea
 
 Obj. 3: Further, Augustine proves (De Moribus Eccl. v) that virtue is not in the body but in the soul, for the reason that the body is ruled by the soul: wherefore it is entirely due to his soul that a man make good use of his body: "For instance, if my coachman, through obedience to my orders, guides well the horses which he is driving; this is all due to me." But just as the soul rules the body, so also does the reason rule the sensitive appetite. Therefore that the irascible and concupiscible powers are rightly ruled, is entirely due to the rational powers. Now "virtue is that by which we live rightly," as we have said above (Q. 55, A. 4). Therefore virtue is not in the irascible and concupiscible powers, but only in the rational powers.
 
-Obj. 4: Further, "the principal act of moral virtue is choice" (Ethic. viii, 13). Now choice is not an act of the irascible and concupiscible powers, but of the rational power, as we have said above (Q. 13, A. 2). Therefore moral virtue is not in the irascible and concupiscible powers, but in the reason.
+Obj. 4: Further, "the principal act of moral virtue is choice"
+(Ethic. viii, 13). Now choice is not an act of the irascible and concupiscible powers, but of the rational power, as we have said above (Q. 13, A. 2). Therefore moral virtue is not in the irascible and concupiscible powers, but in the reason.
 
 _On the contrary,_ Fortitude is assigned to the irascible power, and temperance to the concupiscible power. Whence the Philosopher (Ethic. iii, 10) says that "these virtues belong to the irrational part of the soul."
 
@@ -8545,7 +8685,8 @@ Reply Obj. 3: Some virtues are directed to the good of moderated passion, which 
 
 QUESTION 57
 
-OF THE INTELLECTUAL VIRTUES (In Six Articles)
+OF THE INTELLECTUAL VIRTUES
+(In Six Articles)
 
 We now have to consider the various kinds of virtue: and (1) the intellectual virtues; (2) the moral virtues; (3) the theological virtues. Concerning the first there are six points of inquiry:
 
@@ -8575,7 +8716,8 @@ _On the contrary,_ The speculative habits alone consider necessary things which 
 
 _I answer that,_ Since every virtue is ordained to some good, as stated above (Q. 55, A. 3), a habit, as we have already observed (Q. 56, A. 3), may be called a virtue for two reasons: first, because it confers aptness in doing good; secondly, because besides aptness, it confers the right use of it. The latter condition, as above stated (Q. 55, A. 3), belongs to those habits alone which affect the appetitive part of the soul: since it is the soul's appetitive power that puts all the powers and habits to their respective uses.
 
-Since, then, the habits of the speculative intellect do not perfect the appetitive part, nor affect it in any way, but only the intellective part; they may indeed be called virtues in so far as they confer aptness for a good work, viz. the consideration of truth (since this is the good work of the intellect): yet they are not called virtues in the second way, as though they conferred the right use of a power or habit. For if a man possess a habit of speculative science, it does not follow that he is inclined to make use of it, but he is made able to consider the truth in those matters of which he has scientific knowledge: that he make use of the knowledge which he has, is due to the motion of his will. Consequently a virtue which perfects the will, as charity or justice, confers the right use of these speculative habits. And in this way too there can be merit in the acts of these habits, if they be done out of charity: thus Gregory says (Moral. vi) that the "contemplative life has greater merit than the active life."
+Since, then, the habits of the speculative intellect do not perfect the appetitive part, nor affect it in any way, but only the intellective part; they may indeed be called virtues in so far as they confer aptness for a good work, viz. the consideration of truth (since this is the good work of the intellect): yet they are not called virtues in the second way, as though they conferred the right use of a power or habit. For if a man possess a habit of speculative science, it does not follow that he is inclined to make use of it, but he is made able to consider the truth in those matters of which he has scientific knowledge: that he make use of the knowledge which he has, is due to the motion of his will. Consequently a virtue which perfects the will, as charity or justice, confers the right use of these speculative habits. And in this way too there can be merit in the acts of these habits, if they be done out of charity: thus
+Gregory says (Moral. vi) that the "contemplative life has greater merit than the active life."
 
 Reply Obj. 1: Work is of two kinds, exterior and interior.
 Accordingly the practical or active faculty which is contrasted with the speculative faculty, is concerned with exterior work, to which the speculative habit is not ordained. Yet it is ordained to the interior act of the intellect which is to consider the truth. And in this way it is an operative habit.
@@ -8689,7 +8831,8 @@ SIXTH ARTICLE [I-II, Q. 57, Art. 6]
 
 Whether "Eubulia," "Synesis," and "Gnome" Are Virtues Annexed to Prudence?
 
-Objection 1: It would seem that "_eubulia, synesis_, and _gnome_" are unfittingly assigned as virtues annexed to prudence. For _eubulia_ is "a habit whereby we take good counsel" (Ethic. vi, 9). Now it "belongs to prudence to take good counsel," as stated (Ethic. vi, 9).
+Objection 1: It would seem that "_eubulia, synesis_, and _gnome_" are unfittingly assigned as virtues annexed to prudence. For _eubulia_ is "a habit whereby we take good counsel" (Ethic. vi, 9). Now it
+"belongs to prudence to take good counsel," as stated (Ethic. vi, 9).
 Therefore _eubulia_ is not a virtue annexed to prudence, but rather is prudence itself.
 
 Obj. 2: Further, it belongs to the higher to judge the lower. The highest virtue would therefore seem to be the one whose act is judgment. Now _synesis_ enables us to judge well. Therefore _synesis_ is not a virtue annexed to prudence, but rather is a principal virtue.
@@ -8714,7 +8857,8 @@ Reply Obj. 4: Memory, understanding and foresight, as also caution and docility 
 
 QUESTION 58
 
-OF THE DIFFERENCE BETWEEN MORAL AND INTELLECTUAL VIRTUES (In Five Articles)
+OF THE DIFFERENCE BETWEEN MORAL AND INTELLECTUAL VIRTUES
+(In Five Articles)
 
 We must now consider moral virtues. We shall speak (1) of the difference between them and intellectual virtues; (2) of their distinction, one from another, in respect of their proper matter;
 (3) of the difference between the chief or cardinal virtues and the others.
@@ -8771,7 +8915,8 @@ Obj. 4: Further, a thing does not differ from that which is included in its defi
 
 _On the contrary,_ It is stated in _Ethic._ i, 13 that "there are two kinds of virtue: some we call intellectual; some moral."
 
-_I answer that,_ Reason is the first principle of all human acts; and whatever other principles of human acts may be found, they obey reason somewhat, but in various ways. For some obey reason blindly and without any contradiction whatever: such are the limbs of the body, provided they be in a healthy condition, for as soon as reason commands, the hand or the foot proceeds to action. Hence the Philosopher says (Polit. i, 3) that "the soul rules the body like a despot," i.e. as a master rules his slave, who has no right to rebel.
+_I answer that,_ Reason is the first principle of all human acts; and whatever other principles of human acts may be found, they obey reason somewhat, but in various ways. For some obey reason blindly and without any contradiction whatever: such are the limbs of the body, provided they be in a healthy condition, for as soon as reason commands, the hand or the foot proceeds to action. Hence the
+Philosopher says (Polit. i, 3) that "the soul rules the body like a despot," i.e. as a master rules his slave, who has no right to rebel.
 Accordingly some held that all the active principles in man are subordinate to reason in this way. If this were true, for man to act well it would suffice that his reason be perfect. Consequently, since virtue is a habit perfecting man in view of his doing good actions, it would follow that it is only in the reason, so that there would be none but intellectual virtues. This was the opinion of Socrates, who said "every virtue is a kind of prudence," as stated in _Ethic._ vi,
 13. Hence he maintained that as long as man is in possession of
 knowledge, he cannot sin; and that every one who sins, does so through ignorance.
@@ -8854,7 +8999,8 @@ Reply Obj. 3: Prudence not only helps us to be of good counsel, but also to judg
 
 QUESTION 59
 
-OF MORAL VIRTUE IN RELATION TO THE PASSIONS (In Five Articles)
+OF MORAL VIRTUE IN RELATION TO THE PASSIONS
+(In Five Articles)
 
 We must now consider the difference of one moral virtue from another.
 And since those moral virtues which are about the passions, differ accordingly to the difference of passions, we must consider (1) the relation of virtue to passion; (2) the different kinds of moral virtue in relation to the passions. Under the first head there are five points of inquiry:
@@ -8911,7 +9057,8 @@ These emotions could not be in a wise or virtuous man if they arose deliberately
 
 Accordingly, if the passions be taken for inordinate emotions, they cannot be in a virtuous man, so that he consent to them deliberately; as the Stoics maintained. But if the passions be taken for any movements of the sensitive appetite, they can be in a virtuous man, in so far as they are subordinate to reason. Hence Aristotle says (Ethic. ii, 3) that "some describe virtue as being a kind of freedom from passion and disturbance; this is incorrect, because the assertion should be qualified": they should have said virtue is freedom from those passions "that are not as they should be as to manner and time."
 
-Reply Obj. 1: The Philosopher quotes this, as well as many other examples in his books on Logic, in order to illustrate, not his own mind, but that of others. It was the opinion of the Stoics that the passions of the soul were incompatible with virtue: and the Philosopher rejects this opinion (Ethic. ii, 3), when he says that virtue is not freedom from passion. It may be said, however, that when he says "a gentle man is not passionate," we are to understand this of inordinate passion.
+Reply Obj. 1: The Philosopher quotes this, as well as many other examples in his books on Logic, in order to illustrate, not his own mind, but that of others. It was the opinion of the Stoics that the passions of the soul were incompatible with virtue: and the
+Philosopher rejects this opinion (Ethic. ii, 3), when he says that virtue is not freedom from passion. It may be said, however, that when he says "a gentle man is not passionate," we are to understand this of inordinate passion.
 
 Reply Obj. 2: This and all similar arguments which Tully brings forward in _De Tusc. Quaest._ iv take the passions in the execution of reason's command.
 
@@ -9073,7 +9220,9 @@ Reply Obj. 1: Justice properly so called is one special virtue, whose object is 
 
 Reply Obj. 2: That justice which seeks the common good is another virtue from that which is directed to the private good of an individual: wherefore common right differs from private right; and Tully (De Inv. ii) reckons as a special virtue, piety which directs man to the good of his country. But that justice which directs man to the common good is a general virtue through its act of command: since it directs all the acts of the virtues to its own end, viz. the common good. And the virtues, in so far as they are commanded by that justice, receive the name of justice: so that virtue does not differ, save logically, from legal justice; just as there is only a logical difference between a virtue that is active of itself, and a virtue that is active through the command of another virtue.
 
-Reply Obj. 3: There is the same kind of due in all the operations belonging to special justice. Consequently, there is the same virtue of justice, especially in regard to commutations. For it may be that distributive justice is of another species from commutative justice; but about this we shall inquire later on (II-II, Q. 61, A. 1). ________________________
+Reply Obj. 3: There is the same kind of due in all the operations belonging to special justice. Consequently, there is the same virtue of justice, especially in regard to commutations. For it may be that distributive justice is of another species from commutative justice; but about this we shall inquire later on
+(II-II, Q. 61, A. 1).
+________________________
 
 FOURTH ARTICLE [I-II, Q. 60, Art. 4]
 
@@ -9121,7 +9270,8 @@ Accordingly, if we take a good, and it be something discerned by the sense of to
 On the other hand, good discerned not by the senses, but by an inner power, and belonging to man in himself, is like money and honor; the former, by its very nature, being employable for the good of the body, while the latter is based on the apprehension of the mind.
 These goods again may be considered either absolutely, in which way they concern the concupiscible faculty, or as being difficult to obtain, in which way they belong to the irascible part: which distinction, however, has no place in pleasurable objects of touch; since such are of base condition, and are becoming to man in so far as he has something in common with irrational animals. Accordingly in reference to money considered as a good absolutely, as an object of desire, pleasure, or love, there is _liberality_: but if we consider this good as difficult to get, and as being the object of our hope, there is _magnificence_ [*_megaloprepeia_]. With regard to that good which we call honor, taken absolutely, as the object of love, we have a virtue called _philotimia,_ i.e. _love of honor_: while if we consider it as hard to attain, and as an object of hope, then we have _magnanimity._ Wherefore liberality and _philotimia_ seem to be in the concupiscible part, while magnificence and magnanimity are in the irascible.
 
-As regards man's good in relation to other men, it does not seem hard to obtain, but is considered absolutely, as the object of the concupiscible passions. This good may be pleasurable to a man in his behavior towards another either in some serious matter, in actions, to wit, that are directed by reason to a due end, or in playful actions, viz. that are done for mere pleasure, and which do not stand in the same relation to reason as the former. Now one man behaves towards another in serious matters, in two ways. First, as being pleasant in his regard, by becoming speech and deeds: and this belongs to a virtue which Aristotle (Ethic. ii, 7) calls "friendship" [*_philia_], and may be rendered "affability." Secondly, one man behaves towards another by being frank with him, in words and deeds: this belongs to another virtue which (Ethic. iv, 7) he calls "truthfulness" [*_aletheia_]. For frankness is more akin to the reason than pleasure, and serious matters than play. Hence there is another virtue about the pleasures of games, which the Philosopher calls _eutrapelia_ (Ethic. iv, 8).
+As regards man's good in relation to other men, it does not seem hard to obtain, but is considered absolutely, as the object of the concupiscible passions. This good may be pleasurable to a man in his behavior towards another either in some serious matter, in actions, to wit, that are directed by reason to a due end, or in playful actions, viz. that are done for mere pleasure, and which do not stand in the same relation to reason as the former. Now one man behaves towards another in serious matters, in two ways. First, as being pleasant in his regard, by becoming speech and deeds: and this belongs to a virtue which Aristotle (Ethic. ii, 7) calls "friendship" [*_philia_], and may be rendered "affability." Secondly, one man behaves towards another by being frank with him, in words and deeds: this belongs to another virtue which (Ethic. iv, 7) he calls
+"truthfulness" [*_aletheia_]. For frankness is more akin to the reason than pleasure, and serious matters than play. Hence there is another virtue about the pleasures of games, which the Philosopher calls _eutrapelia_ (Ethic. iv, 8).
 
 It is therefore evident that, according to Aristotle, there are ten moral virtues about the passions, viz. fortitude, temperance, liberality, magnificence, magnanimity, _philotimia,_ gentleness, friendship, truthfulness, and _eutrapelia,_ all of which differ in respect of their diverse matter, passions, or objects: so that if we add _justice,_ which is about operations, there will be eleven in all.
 
@@ -9136,7 +9286,8 @@ Consequently there are various moral virtues about desires, as stated above. ___
 
 QUESTION 61
 
-OF THE CARDINAL VIRTUES (In Five Articles)
+OF THE CARDINAL VIRTUES
+(In Five Articles)
 
 We must now consider the cardinal virtues: under which head there are five points of inquiry:
 
@@ -9245,7 +9396,8 @@ Reply Obj. 3: These four general conditions of virtue set down by the Philosophe
 
 FIFTH ARTICLE [I-II, Q. 61, Art. 5]
 
-Whether the Cardinal Virtues Are Fittingly Divided into Social Virtues, Perfecting, Perfect, and Exemplar Virtues?
+Whether the Cardinal Virtues Are Fittingly Divided into Social
+Virtues, Perfecting, Perfect, and Exemplar Virtues?
 
 Objection 1: It would seem that these four virtues are unfittingly divided into exemplar virtues, perfecting virtues, perfect virtues, and social virtues. For as Macrobius says (Super Somn. Scip. 1), the "exemplar virtues are such as exist in the mind of God." Now the Philosopher says (Ethic. x, 8) that "it is absurd to ascribe justice, fortitude, temperance, and prudence to God." Therefore these virtues cannot be exemplar.
 
@@ -9263,7 +9415,8 @@ _I answer that,_ As Augustine says (De Moribus Eccl. vi), "the soul needs to fol
 Consequently the exemplar of human virtue must needs pre-exist in God, just as in Him pre-exist the types of all things. Accordingly virtue may be considered as existing originally in God, and thus we speak of "exemplar" virtues: so that in God the Divine Mind itself may be called prudence; while temperance is the turning of God's gaze on Himself, even as in us it is that which conforms the appetite to reason. God's fortitude is His unchangeableness; His justice is the observance of the Eternal Law in His works, as Plotinus states (Cf.
 Macrobius, Super Somn. Scip. 1).
 
-Again, since man by his nature is a social [*See above note on Chrysostom] animal, these virtues, in so far as they are in him according to the condition of his nature, are called "social" virtues; since it is by reason of them that man behaves himself well in the conduct of human affairs. It is in this sense that we have been speaking of these virtues until now.
+Again, since man by his nature is a social [*See above note on
+Chrysostom] animal, these virtues, in so far as they are in him according to the condition of his nature, are called "social" virtues; since it is by reason of them that man behaves himself well in the conduct of human affairs. It is in this sense that we have been speaking of these virtues until now.
 
 But since it behooves a man to do his utmost to strive onward even to Divine things, as even the Philosopher declares in _Ethic._ x, 7, and as Scripture often admonishes us--for instance: "Be ye . . . perfect, as your heavenly Father is perfect" (Matt. 5:48), we must needs place some virtues between the social or human virtues, and the exemplar virtues which are Divine. Now these virtues differ by reason of a difference of movement and term: so that some are virtues of men who are on their way and tending towards the Divine similitude; and these are called "perfecting" virtues. Thus prudence, by contemplating the things of God, counts as nothing all things of the world, and directs all the thoughts of the soul to God alone: temperance, so far as nature allows, neglects the needs of the body; fortitude prevents the soul from being afraid of neglecting the body and rising to heavenly things; and justice consists in the soul giving a whole-hearted consent to follow the way thus proposed. Besides these there are the virtues of those who have already attained to the Divine similitude: these are called the "perfect virtues." Thus prudence sees nought else but the things of God; temperance knows no earthly desires; fortitude has no knowledge of passion; and justice, by imitating the Divine Mind, is united thereto by an everlasting covenant. Such as the virtues attributed to the Blessed, or, in this life, to some who are at the summit of perfection.
 
@@ -9279,7 +9432,8 @@ Reply Obj. 4: Legal justice alone regards the common weal directly: but by comma
 
 QUESTION 62
 
-OF THE THEOLOGICAL VIRTUES (In Four Articles)
+OF THE THEOLOGICAL VIRTUES
+(In Four Articles)
 
 We must now consider the Theological Virtues: under which head there are four points of inquiry:
 
@@ -9305,13 +9459,16 @@ Obj. 3: Further, the theological virtues are so called because they direct us to
 _On the contrary,_ The precepts of the Law are about acts of virtue.
 Now the Divine Law contains precepts about the acts of faith, hope, and charity: for it is written (Ecclus. 2:8, seqq.): "Ye that fear the Lord believe Him," and again, "hope in Him," and again, "love Him." Therefore faith, hope, and charity are virtues directing us to God. Therefore they are theological virtues.
 
-_I answer that,_ Man is perfected by virtue, for those actions whereby he is directed to happiness, as was explained above (Q. 5, A. 7). Now man's happiness is twofold, as was also stated above (Q. 5, A. 5). One is proportionate to human nature, a happiness, to wit, which man can obtain by means of his natural principles. The other is a happiness surpassing man's nature, and which man can obtain by the power of God alone, by a kind of participation of the Godhead, about which it is written (2 Pet. 1:4) that by Christ we are made "partakers of the Divine nature." And because such happiness surpasses the capacity of human nature, man's natural principles which enable him to act well according to his capacity, do not suffice to direct man to this same happiness. Hence it is necessary for man to receive from God some additional principles, whereby he may be directed to supernatural happiness, even as he is directed to his connatural end, by means of his natural principles, albeit not without Divine assistance. Such like principles are called "theological virtues": first, because their object is God, inasmuch as they direct us aright to God: secondly, because they are infused in us by God alone: thirdly, because these virtues are not made known to us, save by Divine revelation, contained in Holy Writ.
+_I answer that,_ Man is perfected by virtue, for those actions whereby he is directed to happiness, as was explained above (Q. 5, A. 7). Now man's happiness is twofold, as was also stated above (Q. 5, A. 5). One is proportionate to human nature, a happiness, to wit, which man can obtain by means of his natural principles. The other is a happiness surpassing man's nature, and which man can obtain by the power of God alone, by a kind of participation of the Godhead, about which it is written (2 Pet. 1:4) that by Christ we are made
+"partakers of the Divine nature." And because such happiness surpasses the capacity of human nature, man's natural principles which enable him to act well according to his capacity, do not suffice to direct man to this same happiness. Hence it is necessary for man to receive from God some additional principles, whereby he may be directed to supernatural happiness, even as he is directed to his connatural end, by means of his natural principles, albeit not without Divine assistance. Such like principles are called
+"theological virtues": first, because their object is God, inasmuch as they direct us aright to God: secondly, because they are infused in us by God alone: thirdly, because these virtues are not made known to us, save by Divine revelation, contained in Holy Writ.
 
 Reply Obj. 1: A certain nature may be ascribed to a certain thing in two ways. First, essentially: and thus these theological virtues surpass the nature of man. Secondly, by participation, as kindled wood partakes of the nature of fire: and thus, after a fashion, man becomes a partaker of the Divine Nature, as stated above: so that these virtues are proportionate to man in respect of the Nature of which he is made a partaker.
 
 Reply Obj. 2: These virtues are called Divine, not as though God were virtuous by reason of them, but because of them God makes us virtuous, and directs us to Himself. Hence they are not exemplar but exemplate virtues.
 
-Reply Obj. 3: The reason and will are naturally directed to God, inasmuch as He is the beginning and end of nature, but in proportion to nature. But the reason and will, according to their nature, are not sufficiently directed to Him in so far as He is the object of supernatural happiness. ________________________
+Reply Obj. 3: The reason and will are naturally directed to
+God, inasmuch as He is the beginning and end of nature, but in proportion to nature. But the reason and will, according to their nature, are not sufficiently directed to Him in so far as He is the object of supernatural happiness. ________________________
 
 SECOND ARTICLE [I-II, Q. 62, Art. 2]
 
@@ -9340,7 +9497,8 @@ ________________________
 
 THIRD ARTICLE [I-II, Q. 62, Art. 3]
 
-Whether Faith, Hope, and Charity Are Fittingly Reckoned As Theological Virtues?
+Whether Faith, Hope, and Charity Are Fittingly Reckoned As
+Theological Virtues?
 
 Objection 1: It would seem that faith, hope, and charity are not fittingly reckoned as three theological virtues. For the theological virtues are in relation to Divine happiness, what the natural inclination is in relation to the connatural end. Now among the virtues directed to the connatural end there is but one natural virtue, viz. the understanding of principles. Therefore there should be but one theological virtue.
 
@@ -9389,7 +9547,8 @@ Reply Obj. 3: As stated above (Q. 40, A. 7), in treating of the passions, hope r
 
 QUESTION 63
 
-OF THE CAUSE OF VIRTUES (In Four Articles)
+OF THE CAUSE OF VIRTUES
+(In Four Articles)
 
 We must now consider the cause of virtues; and under this head there are four points of inquiry:
 
@@ -9405,7 +9564,8 @@ FIRST ARTICLE [I-II, Q. 63, Art. 1]
 
 Whether Virtue Is in Us by Nature?
 
-Objection 1: It would seem that virtue is in us by nature. For Damascene says (De Fide Orth. iii, 14): "Virtues are natural to us and are equally in all of us." And Antony says in his sermon to the monks: "If the will contradicts nature it is perverse, if it follow nature it is virtuous." Moreover, a gloss on Matt. 4:23, "Jesus went about," etc., says: "He taught them natural virtues, i.e. chastity, justice, humility, which man possesses naturally."
+Objection 1: It would seem that virtue is in us by nature. For
+Damascene says (De Fide Orth. iii, 14): "Virtues are natural to us and are equally in all of us." And Antony says in his sermon to the monks: "If the will contradicts nature it is perverse, if it follow nature it is virtuous." Moreover, a gloss on Matt. 4:23, "Jesus went about," etc., says: "He taught them natural virtues, i.e. chastity, justice, humility, which man possesses naturally."
 
 Obj. 2: Further, the virtuous good consists in accord with reason, as was clearly shown above (Q. 55, A. 4, ad 2). But that which accords with reason is natural to man; since reason is part of man's nature.
 Therefore virtue is in man by nature.
@@ -9417,7 +9577,8 @@ _On the contrary,_ Whatever is in man by nature is common to all men, and is not
 _I answer that,_ With regard to corporeal forms, it has been maintained by some that they are wholly from within, by those, for instance, who upheld the theory of "latent forms" [*Anaxagoras; Cf.
 I, Q. 45, A. 8; Q. 65, A. 4]. Others held that forms are entirely from without, those, for instance, who thought that corporeal forms originated from some separate cause. Others, however, esteemed that they are partly from within, in so far as they pre-exist potentially in matter; and partly from without, in so far as they are brought into act by the agent.
 
-In like manner with regard to sciences and virtues, some held that they are wholly from within, so that all virtues and sciences would pre-exist in the soul naturally, but that the hindrances to science and virtue, which are due to the soul being weighed down by the body, are removed by study and practice, even as iron is made bright by being polished. This was the opinion of the Platonists. Others said that they are wholly from without, being due to the inflow of the active intellect, as Avicenna maintained. Others said that sciences and virtues are within us by nature, so far as we are adapted to them, but not in their perfection: this is the teaching of the Philosopher (Ethic. ii, 1), and is nearer the truth.
+In like manner with regard to sciences and virtues, some held that they are wholly from within, so that all virtues and sciences would pre-exist in the soul naturally, but that the hindrances to science and virtue, which are due to the soul being weighed down by the body, are removed by study and practice, even as iron is made bright by being polished. This was the opinion of the Platonists. Others said that they are wholly from without, being due to the inflow of the active intellect, as Avicenna maintained. Others said that sciences and virtues are within us by nature, so far as we are adapted to them, but not in their perfection: this is the teaching of the
+Philosopher (Ethic. ii, 1), and is nearer the truth.
 
 To make this clear, it must be observed that there are two ways in which something is said to be natural to a man; one is according to his specific nature, the other according to his individual nature.
 And, since each thing derives its species from its form, and its individuation from matter, and, again, since man's form is his rational soul, while his matter is his body, whatever belongs to him in respect of his rational soul, is natural to him in respect of his specific nature; while whatever belongs to him in respect of the particular temperament of his body, is natural to him in respect of his individual nature. For whatever is natural to man in respect of his body, considered as part of his species, is to be referred, in a way, to the soul, in so far as this particular body is adapted to this particular soul.
@@ -9500,7 +9661,8 @@ But the case is not so in the question before us, as stated. ___________________
 
 QUESTION 64
 
-OF THE MEAN OF VIRTUE (In Four Articles)
+OF THE MEAN OF VIRTUE
+(In Four Articles)
 
 We must now consider the properties of virtues: and (1) the mean of virtue, (2) the connection between virtues, (3) equality of virtues, (4) the duration of virtues. Under the first head there are four points of inquiry:
 
@@ -9609,7 +9771,8 @@ Reply Obj. 3: Hope observes the mean between presumption and despair, in relatio
 
 QUESTION 65
 
-OF THE CONNECTION OF VIRTUES (In Five Articles)
+OF THE CONNECTION OF VIRTUES
+(In Five Articles)
 
 We must now consider the connection of virtues: under which head there are five points of inquiry:
 
@@ -9668,7 +9831,8 @@ Obj. 2: Further, moral virtues can be acquired by means of human acts, as stated
 
 Obj. 3: Further, the moral virtues are connected together, through depending on prudence. But charity does not depend on prudence; indeed, it surpasses prudence, according to Eph. 3:19: "The charity of Christ, which surpasseth all knowledge." Therefore the moral virtues are not connected with charity, and can be without it.
 
-_On the contrary,_ It is written (1 John 3:14): "He that loveth not, abideth in death." Now the spiritual life is perfected by the virtues, since it is "by them" that "we lead a good life," as Augustine states (De Lib. Arb. ii, 17, 19). Therefore they cannot be without the love of charity.
+_On the contrary,_ It is written (1 John 3:14): "He that loveth not, abideth in death." Now the spiritual life is perfected by the virtues, since it is "by them" that "we lead a good life," as
+Augustine states (De Lib. Arb. ii, 17, 19). Therefore they cannot be without the love of charity.
 
 _I answer that,_ As stated above (Q. 63, A. 2), it is possible by means of human works to acquire moral virtues, in so far as they produce good works that are directed to an end not surpassing the natural power of man: and when they are acquired thus, they can be without charity, even as they were in many of the Gentiles. But in so far as they produce good works in proportion to a supernatural last end, thus they have the character of virtue, truly and perfectly; and cannot be acquired by human acts, but are infused by God. Such like moral virtues cannot be without charity. For it has been stated above (A. 1; Q. 58, AA. 4, 5) that the other moral virtues cannot be without prudence; and that prudence cannot be without the moral virtues, because these latter make man well disposed to certain ends, which are the starting-point of the procedure of prudence. Now for prudence to proceed aright, it is much more necessary that man be well disposed towards his ultimate end, which is the effect of charity, than that he be well disposed in respect of other ends, which is the effect of moral virtue: just as in speculative matters right reason has greatest need of the first indemonstrable principle, that "contradictories cannot both be true at the same time." It is therefore evident that neither can infused prudence be without charity; nor, consequently, the other moral virtues, since they cannot be without prudence.
 
@@ -9750,7 +9914,8 @@ Reply Obj. 3: In Christ there was neither faith nor hope, on account of their im
 
 QUESTION 66
 
-OF EQUALITY AMONG THE VIRTUES (In Six Articles)
+OF EQUALITY AMONG THE VIRTUES
+(In Six Articles)
 
 We must now consider equality among the virtues: under which head there are six points of inquiry:
 
@@ -9783,7 +9948,8 @@ _On the contrary,_ Wherever there can be increase and greater abundance, there c
 _I answer that,_ When it is asked whether one virtue can be greater than another, the question can be taken in two senses. First, as applying to virtues of different species. In this sense it is clear that one virtue is greater than another; since a cause is always more excellent than its effect; and among effects, those nearest to the cause are the most excellent. Now it is clear from what has been said (Q. 18, A. 5; Q. 61, A. 2) that the cause and root of human good is the reason. Hence prudence which perfects the reason, surpasses in goodness the other moral virtues which perfect the appetitive power, in so far as it partakes of reason. And among these, one is better than another, according as it approaches nearer to the reason.
 Consequently justice, which is in the will, excels the remaining moral virtues; and fortitude, which is in the irascible part, stands before temperance, which is in the concupiscible, which has a smaller share of reason, as stated in _Ethic._ vii, 6.
 
-The question can be taken in another way, as referring to virtues of the same species. In this way, according to what was said above (Q. 52, A. 1), when we were treating of the intensity of habits, virtue may be said to be greater or less in two ways: first, in itself; secondly with regard to the subject that partakes of it. If we consider it in itself, we shall call it great or little, according to the things to which it extends. Now whosoever has a virtue, e.g. temperance, has it in respect of whatever temperance extends to. But this does not apply to science and art: for every grammarian does not know everything relating to grammar. And in this sense the Stoics said rightly, as Simplicius states in his _Commentary on the Predicaments,_ that virtue cannot be more or less, as science and art can; because the nature of virtue consists in a maximum.
+The question can be taken in another way, as referring to virtues of the same species. In this way, according to what was said above (Q. 52, A. 1), when we were treating of the intensity of habits, virtue may be said to be greater or less in two ways: first, in itself; secondly with regard to the subject that partakes of it. If we consider it in itself, we shall call it great or little, according to the things to which it extends. Now whosoever has a virtue, e.g. temperance, has it in respect of whatever temperance extends to. But this does not apply to science and art: for every grammarian does not know everything relating to grammar. And in this sense the Stoics said rightly, as Simplicius states in his _Commentary on the
+Predicaments,_ that virtue cannot be more or less, as science and art can; because the nature of virtue consists in a maximum.
 
 If, however, we consider virtue on the part of the subject, it may then be greater or less, either in relation to different times, or in different men. Because one man is better disposed than another to attain to the mean of virtue which is defined by right reason; and this, on account of either greater habituation, or a better natural disposition, or a more discerning judgment of reason, or again a greater gift of grace, which is given to each one "according to the measure of the giving of Christ," as stated in Eph. 4:9. And here the Stoics erred, for they held that no man should be deemed virtuous, unless he were, in the highest degree, disposed to virtue. Because the nature of virtue does not require that man should reach the mean of right reason as though it were an indivisible point, as the Stoics thought; but it is enough that he should approach the mean, as stated in _Ethic._ ii, 6. Moreover, one same indivisible mark is reached more nearly and more readily by one than by another: as may be seen when several archers aim at a fixed target.
 
@@ -9921,7 +10087,8 @@ Reply Obj. 3: An efficient cause is more noble than its effect: but not a dispos
 
 QUESTION 67
 
-OF THE DURATION OF VIRTUES AFTER THIS LIFE (In Six Articles)
+OF THE DURATION OF VIRTUES AFTER THIS LIFE
+(In Six Articles)
 
 We must now consider the duration of virtues after this life, under which head there are six points of inquiry:
 
@@ -9957,7 +10124,8 @@ In order to make this evident, we must note that in these virtues there is a for
 
 Accordingly we must say that these moral virtues do not remain in the future life, as regards their material element. For in the future life there will be no concupiscences and pleasures in matters of food and sex; nor fear and daring about dangers of death; nor distributions and commutations of things employed in this present life. But, as regards the formal element, they will remain most perfect, after this life, in the Blessed, in as much as each one's reason will have most perfect rectitude in regard to things concerning him in respect of that state of life: and his appetitive power will be moved entirely according to the order of reason, in things pertaining to that same state. Hence Augustine says (De Trin. xiv, 9) that "prudence will be there without any danger of error; fortitude, without the anxiety of bearing with evil; temperance, without the rebellion of the desires: so that prudence will neither prefer nor equal any good to God; fortitude will adhere to Him most steadfastly; and temperance will delight in Him Who knows no imperfection." As to justice, it is yet more evident what will be its act in that life, viz. "to be subject to God": because even in this life subjection to a superior is part of justice.
 
-Reply Obj. 1: The Philosopher is speaking there of these moral virtues, as to their material element; thus he speaks of justice, as regards "commutations and distributions"; of fortitude, as to "matters of terror and danger"; of temperance, in respect of "lewd desires."
+Reply Obj. 1: The Philosopher is speaking there of these moral virtues, as to their material element; thus he speaks of justice, as regards "commutations and distributions"; of fortitude, as to
+"matters of terror and danger"; of temperance, in respect of "lewd desires."
 
 The same applies to the Second Objection. For those things that concern the active life, belong to the material element of the virtues.
 
@@ -10093,7 +10261,8 @@ Reply Obj. 3: The reason why charity of the wayfarer cannot attain to the perfec
 
 QUESTION 68
 
-OF THE GIFTS (In Eight Articles)
+OF THE GIFTS
+(In Eight Articles)
 
 We now come to consider the Gifts; under which head there are eight points of inquiry:
 
@@ -10336,11 +10505,13 @@ Reply Obj. 2: There are two ways in which one thing precedes another.
 One is in order of perfection and dignity, as love of God precedes love of our neighbor: and in this way the gifts precede the intellectual and moral virtues, but follow the theological virtues.
 The other is the order of generation or disposition: thus love of one's neighbor precedes love of God, as regards the act: and in this way moral and intellectual virtues precede the gifts, since man, through being well subordinate to his own reason, is disposed to be rightly subordinate to God.
 
-Reply Obj. 3: Wisdom and understanding and the like are gifts of the Holy Ghost, according as they are quickened by charity, which "dealeth not perversely" (1 Cor. 13:4). Consequently wisdom and understanding and the like cannot be used to evil purpose, in so far as they are gifts of the Holy Ghost. But, lest they depart from the perfection of charity, they assist one another. This is what Gregory means to say. ________________________
+Reply Obj. 3: Wisdom and understanding and the like are gifts of the Holy Ghost, according as they are quickened by charity, which
+"dealeth not perversely" (1 Cor. 13:4). Consequently wisdom and understanding and the like cannot be used to evil purpose, in so far as they are gifts of the Holy Ghost. But, lest they depart from the perfection of charity, they assist one another. This is what Gregory means to say. ________________________
 
 QUESTION 69
 
-OF THE BEATITUDES (In Four Articles)
+OF THE BEATITUDES
+(In Four Articles)
 
 We must now consider the beatitudes: under which head there are four points of inquiry:
 
@@ -10395,7 +10566,8 @@ Accordingly, those things which are set down as merits in the beatitudes, are a 
 
 Reply Obj. 1: Hope regards future happiness as the last end: yet it may also regard the assistance of grace as that which leads to that end, according to Ps. 27:7: "In Him hath my heart hoped, and I have been helped."
 
-Reply Obj. 2: Although sometimes the wicked do not undergo temporal punishment in this life, yet they suffer spiritual punishment. Hence Augustine says (Confess. i): "Thou hast decreed, and it is so, Lord--that the disordered mind should be its own punishment." The Philosopher, too, says of the wicked (Ethic. ix, 4) that "their soul is divided against itself . . . one part pulls this way, another that"; and afterwards he concludes, saying: "If wickedness makes a man so miserable, he should strain every nerve to avoid vice." In like manner, although, on the other hand, the good sometimes do not receive material rewards in this life, yet they never lack spiritual rewards, even in this life, according to Matt. 19:29, and Mk. 10:30:
+Reply Obj. 2: Although sometimes the wicked do not undergo temporal punishment in this life, yet they suffer spiritual punishment. Hence Augustine says (Confess. i): "Thou hast decreed, and it is so,
+Lord--that the disordered mind should be its own punishment." The Philosopher, too, says of the wicked (Ethic. ix, 4) that "their soul is divided against itself . . . one part pulls this way, another that"; and afterwards he concludes, saying: "If wickedness makes a man so miserable, he should strain every nerve to avoid vice." In like manner, although, on the other hand, the good sometimes do not receive material rewards in this life, yet they never lack spiritual rewards, even in this life, according to Matt. 19:29, and Mk. 10:30:
 "Ye shall receive a hundred times as much" even "in this time."
 
 Reply Obj. 3: All these rewards will be fully consummated in the life to come: but meanwhile they are, in a manner, begun, even in this life. Because the "kingdom of heaven," as Augustine says (loc. cit.), can denote the beginning of perfect wisdom, in so far as "the spirit" begins to reign in men. The "possession" of the land denotes the well-ordered affections of the soul that rests, by its desire, on the solid foundation of the eternal inheritance, signified by "the land."
@@ -10476,7 +10648,8 @@ Reply Obj. 3: The rewards are also arranged in ascending order. For it is more t
 
 QUESTION 70
 
-OF THE FRUITS OF THE HOLY GHOST (In Four Articles)
+OF THE FRUITS OF THE HOLY GHOST
+(In Four Articles)
 
 We must now consider the Fruits of the Holy Ghost: under which head there are four points of inquiry:
 
@@ -10495,7 +10668,8 @@ Whether the Fruits of the Holy Ghost Which the Apostle Enumerates (Gal. 5) Are A
 
 Objection 1: It would seem that the fruits of the Holy Ghost, enumerated by the Apostle (Gal. 5:22, 23), are not acts. For that which bears fruit, should not itself be called a fruit, else we should go on indefinitely. But our actions bear fruit: for it is written (Wis. 3:15): "The fruit of good labor is glorious," and (John 4:36): "He that reapeth receiveth wages, and gathereth fruit unto life everlasting." Therefore our actions are not to be called fruits.
 
-Obj. 2: Further, as Augustine says (De Trin. x, 10), "we enjoy [*'Fruimur', from which verb we have the Latin 'fructus' and the English 'fruit'] the things we know, when the will rests by rejoicing in them." But our will should not rest in our actions for their own sake. Therefore our actions should not be called fruits.
+Obj. 2: Further, as Augustine says (De Trin. x, 10), "we enjoy
+[*'Fruimur', from which verb we have the Latin 'fructus' and the English 'fruit'] the things we know, when the will rests by rejoicing in them." But our will should not rest in our actions for their own sake. Therefore our actions should not be called fruits.
 
 Obj. 3: Further, among the fruits of the Holy Ghost, the Apostle numbers certain virtues, viz. charity, meekness, faith, and chastity.
 Now virtues are not actions but habits, as stated above (Q. 55, A. 1). Therefore the fruits are not actions.
@@ -10600,7 +10774,8 @@ EVIL HABITS, i.e. VICES AND SINS (QQ. 71-89) ________________________
 
 QUESTION 71
 
-OF VICE AND SIN CONSIDERED IN THEMSELVES (In Six Articles)
+OF VICE AND SIN CONSIDERED IN THEMSELVES
+(In Six Articles)
 
 We have in the next place to consider vice and sin: about which six points have to be considered: (1) Vice and sin considered in themselves; (2) their distinction; (3) their comparison with one another; (4) the subject of sin; (5) the cause of sin; (6) the effect of sin.
 
@@ -10670,7 +10845,8 @@ Reply Obj. 2: The Philosopher is speaking there of a thing being against nature,
 
 Reply Obj. 3: There is a twofold nature in man, rational nature, and the sensitive nature. And since it is through the operation of his senses that man accomplishes acts of reason, hence there are more who follow the inclinations of the sensitive nature, than who follow the order of reason: because more reach the beginning of a business than achieve its completion. Now the presence of vices and sins in man is owing to the fact that he follows the inclination of his sensitive nature against the order of his reason.
 
-Reply Obj. 4: Whatever is irregular in a work of art, is unnatural to the art which produced that work. Now the eternal law is compared to the order of human reason, as art to a work of art. Therefore it amounts to the same that vice and sin are against the order of human reason, and that they are contrary to the eternal law. Hence Augustine says (De Lib. Arb. iii, 6) that "every nature, as such, is from God; and is a vicious nature, in so far as it fails from the Divine art whereby it was made." ________________________
+Reply Obj. 4: Whatever is irregular in a work of art, is unnatural to the art which produced that work. Now the eternal law is compared to the order of human reason, as art to a work of art. Therefore it amounts to the same that vice and sin are against the order of human reason, and that they are contrary to the eternal law. Hence
+Augustine says (De Lib. Arb. iii, 6) that "every nature, as such, is from God; and is a vicious nature, in so far as it fails from the Divine art whereby it was made." ________________________
 
 THIRD ARTICLE [I-II, Q. 71, Art. 3]
 
@@ -10703,7 +10879,8 @@ Obj. 2: Further, sin is worse than vice, i.e. evil act than evil habit. But vice
 
 Obj. 3: Further, sin occurs in natural things, even as in voluntary matters (Phys. ii, text. 82). Now sin never happens in natural things, except through some corruption of the natural power; thus monsters are due to corruption of some elemental force in the seed, as stated in _Phys._ ii. Therefore no sin occurs in voluntary matters, except through the corruption of some virtue in the soul: so that sin and virtue cannot be together in the same subject.
 
-_On the contrary,_ The Philosopher says (Ethic. ii, 2, 3) that "virtue is engendered and corrupted by contrary causes." Now one virtuous act does not cause a virtue, as stated above (Q. 51, A. 3): and, consequently, one sinful act does not corrupt virtue. Therefore they can be together in the same subject.
+_On the contrary,_ The Philosopher says (Ethic. ii, 2, 3) that
+"virtue is engendered and corrupted by contrary causes." Now one virtuous act does not cause a virtue, as stated above (Q. 51, A. 3): and, consequently, one sinful act does not corrupt virtue. Therefore they can be together in the same subject.
 
 _I answer that,_ Sin is compared to virtue, as evil act to good habit.
 Now the position of a habit in the soul is not the same as that of a form in a natural thing. For the form of a natural thing produces, of necessity, an operation befitting itself; wherefore a natural form is incompatible with the act of a contrary form: thus heat is incompatible with the act of cooling, and lightness with downward movement (except perhaps violence be used by some extrinsic mover): whereas the habit that resides in the soul, does not, of necessity, produce its operation, but is used by man when he wills. Consequently man, while possessing a habit, may either fail to use the habit, or produce a contrary act; and so a man having a virtue may produce an act of sin. And this sinful act, so long as there is but one, cannot corrupt virtue, if we compare the act to the virtue itself as a habit: since, just as habit is not engendered by one act, so neither is it destroyed by one act as stated above (Q. 63, A. 2, ad 2). But if we compare the sinful act to the cause of the virtues, then it is possible for some virtues to be destroyed by one sinful act. For every mortal sin is contrary to charity, which is the root of all the infused virtues, as virtues; and consequently, charity being banished by one act of mortal sin, it follows that all the infused virtues are expelled _as virtues._ And I say [this] on account of faith and hope, whose habits remain unquickened after mortal sin, so that they are no longer virtues. On the other hand, since venial sin is neither contrary to charity, nor banishes it, as a consequence, neither does it expel the other virtues. As to the acquired virtues, they are not destroyed by one act of any kind of sin.
@@ -10778,7 +10955,8 @@ Reply Obj. 5: The theologian considers sin chiefly as an offense against God; an
 
 QUESTION 72
 
-OF THE DISTINCTION OF SINS (In Nine Articles)
+OF THE DISTINCTION OF SINS
+(In Nine Articles)
 
 We must now consider the distinction of sins or vices: under which head there are nine points of inquiry:
 
@@ -10875,7 +11053,8 @@ Reply Obj. 3: These distinctions of sins are given, not as distinct species of s
 
 FOURTH ARTICLE [I-II, Q. 72, Art. 4]
 
-Whether Sin Is Fittingly Divided into Sin Against God, Against Oneself, and Against One's Neighbor?
+Whether Sin Is Fittingly Divided into Sin Against God, Against
+Oneself, and Against One's Neighbor?
 
 Objection 1: It would seem that sin is unfittingly divided into sin against God, against one's neighbor, and against oneself. For that which is common to all sins should not be reckoned as a part in the division of sin. But it is common to all sins to be against God: for it is stated in the definition of sin that it is "against God's law," as stated above (Q. 66, A. 6). Therefore sin against God should not be reckoned a part of the division of sin.
 
@@ -11013,7 +11192,8 @@ Reply Obj. 3: In the various species of gluttony there are various motives, as s
 
 QUESTION 73
 
-OF THE COMPARISON OF ONE SIN WITH ANOTHER (In Ten Articles)
+OF THE COMPARISON OF ONE SIN WITH ANOTHER
+(In Ten Articles)
 
 We must now consider the comparison of one sin with another: under which head there are ten points of inquiry:
 
@@ -11184,7 +11364,8 @@ Obj. 3: Further, the malice of a sin is derived from its turning away (from God)
 
 _On the contrary,_ Ignorance of a circumstance diminishes sin: for he who sins through ignorance of a circumstance, deserves to be forgiven (Ethic. iii, 1). Now this would not be the case unless a circumstance aggravated a sin. Therefore a circumstance makes a sin more grievous.
 
-_I answer that,_ As the Philosopher says in speaking of habits of virtue (Ethic. ii, 1, 2), "it is natural for a thing to be increased by that which causes it." Now it is evident that a sin is caused by a defect in some circumstance: because the fact that a man departs from the order of reason is due to his not observing the due circumstances in his action. Wherefore it is evident that it is natural for a sin to be aggravated by reason of its circumstances. This happens in three ways. First, in so far as a circumstance draws a sin from one kind to another: thus fornication is the intercourse of a man with one who is not his wife: but if to this be added the circumstance that the latter is the wife of another, the sin is drawn to another kind of sin, viz. injustice, in so far as he usurps another's property; and in this respect adultery is a more grievous sin than fornication. Secondly, a circumstance aggravates a sin, not by drawing it into another genus, but only by multiplying the ratio of sin: thus if a wasteful man gives both when he ought not, and to whom he ought not to give, he commits the same kind of sin in more ways than if he were to merely to give to whom he ought not, and for that very reason his sin is more grievous; even as that sickness is the graver which affects more parts of the body. Hence Cicero says (Paradox. iii) that "in taking his father's life a man commits many sins; for he outrages one who begot him, who fed him, who educated him, to whom he owes his lands, his house, his position in the republic." Thirdly, a circumstance aggravates a sin by adding to the deformity which the sin derives from another circumstance: thus, taking another's property constitutes the sin of theft; but if to this be added the circumstance that much is taken of another's property, the sin will be more grievous; although in itself, to take more or less has not the character of a good or of an evil act.
+_I answer that,_ As the Philosopher says in speaking of habits of virtue (Ethic. ii, 1, 2), "it is natural for a thing to be increased by that which causes it." Now it is evident that a sin is caused by a defect in some circumstance: because the fact that a man departs from the order of reason is due to his not observing the due circumstances in his action. Wherefore it is evident that it is natural for a sin to be aggravated by reason of its circumstances. This happens in three ways. First, in so far as a circumstance draws a sin from one kind to another: thus fornication is the intercourse of a man with one who is not his wife: but if to this be added the circumstance that the latter is the wife of another, the sin is drawn to another kind of sin, viz. injustice, in so far as he usurps another's property; and in this respect adultery is a more grievous sin than fornication. Secondly, a circumstance aggravates a sin, not by drawing it into another genus, but only by multiplying the ratio of sin: thus if a wasteful man gives both when he ought not, and to whom he ought not to give, he commits the same kind of sin in more ways than if he were to merely to give to whom he ought not, and for that very reason his sin is more grievous; even as that sickness is the graver which affects more parts of the body. Hence Cicero says
+(Paradox. iii) that "in taking his father's life a man commits many sins; for he outrages one who begot him, who fed him, who educated him, to whom he owes his lands, his house, his position in the republic." Thirdly, a circumstance aggravates a sin by adding to the deformity which the sin derives from another circumstance: thus, taking another's property constitutes the sin of theft; but if to this be added the circumstance that much is taken of another's property, the sin will be more grievous; although in itself, to take more or less has not the character of a good or of an evil act.
 
 Reply Obj. 1: Some circumstances do specify a moral act, as stated above (Q. 18, A. 10). Nevertheless a circumstance which does not give the species, may aggravate a sin; because, even as the goodness of a thing is weighed, not only in reference to its species, but also in reference to an accident, so the malice of an act is measured, not only according to the species of that act, but also according to a circumstance.
 
@@ -11267,7 +11448,8 @@ Reply Obj. 3: The man who excels in anything reaps disadvantage, not from the go
 
 QUESTION 74
 
-OF THE SUBJECT OF SIN (In Ten Articles)
+OF THE SUBJECT OF SIN
+(In Ten Articles)
 
 We must now consider the subject of vice or sin: under which head there are ten points of inquiry:
 
@@ -11417,7 +11599,8 @@ Obj. 3: Further, a thing is said to be morose [*From the Latin _mora_--delay] th
 _On the contrary,_ Augustine says (De Trin. xii, 12) that "if the consent to a sensual delectation goes no further than the mere thought of the pleasure, I deem this to be like as though the woman alone had partaken of the forbidden fruit." Now "the woman" denotes the lower reason, as he himself explains (De Trin. xii, 12).
 Therefore the sin of morose delectation is in the reason.
 
-_I answer that,_ As stated (A. 5), sin may be in the reason, not only in respect of reason's proper act, but sometimes in respect of its directing human actions. Now it is evident that reason directs not only external acts, but also internal passions. Consequently when the reason fails in directing the internal passions, sin is said to be in the reason, as also when it fails in directing external actions. Now it fails, in two ways, in directing internal passions: first, when it commands unlawful passions; for instance, when a man deliberately provokes himself to a movement of anger, or of lust: secondly, when it fails to check the unlawful movement of a passion; for instance, when a man, having deliberately considered that a rising movement of passion is inordinate, continues, notwithstanding, to dwell (_immoratur_) upon it, and fails to drive it away. And in this sense the sin of morose delectation is said to be in the reason.
+_I answer that,_ As stated (A. 5), sin may be in the reason, not only in respect of reason's proper act, but sometimes in respect of its directing human actions. Now it is evident that reason directs not only external acts, but also internal passions. Consequently when the reason fails in directing the internal passions, sin is said to be in the reason, as also when it fails in directing external actions. Now it fails, in two ways, in directing internal passions: first, when it commands unlawful passions; for instance, when a man deliberately provokes himself to a movement of anger, or of lust: secondly, when it fails to check the unlawful movement of a passion; for instance, when a man, having deliberately considered that a rising movement of passion is inordinate, continues, notwithstanding, to dwell
+(_immoratur_) upon it, and fails to drive it away. And in this sense the sin of morose delectation is said to be in the reason.
 
 Reply Obj. 1: Delectation is indeed in the appetitive power as its proximate principle; but it is in the reason as its first mover, in accordance with what has been stated above (A. 1), viz. that actions which do not pass into external matter are subjected in their principles.
 
@@ -11537,7 +11720,8 @@ Reply Obj. 3: One and the same thing may be the subject of different considerati
 
 QUESTION 75
 
-OF THE CAUSES OF SIN, IN GENERAL (In Four Articles)
+OF THE CAUSES OF SIN, IN GENERAL
+(In Four Articles)
 
 We must now consider the causes of sin: (1) in general; (2) in particular. Under the first head there are four points of inquiry:
 
@@ -11641,7 +11825,8 @@ Reply Obj. 3: Not every cause of one sin is another sin; so there is no need to 
 
 QUESTION 76
 
-OF THE CAUSES OF SIN, IN PARTICULAR (In Four Articles)
+OF THE CAUSES OF SIN, IN PARTICULAR
+(In Four Articles)
 
 We must now consider the causes of sin, in particular, and (1) The internal causes of sin; (2) its external causes; and (3) sins which are the causes of other sins. In view of what has been said above (A. 2), the first consideration will be threefold: so that in the first place we shall treat of ignorance, which is the cause of sin on the part of reason; secondly, of weakness or passion, which is the cause of sin on the part of the sensitive appetite; thirdly, of malice, which is the cause of sin on the part of the will.
 
@@ -11673,7 +11858,8 @@ _On the contrary,_ Augustine says (De Nat. et Grat. lxvii) "that some sin throug
 _I answer that,_ According to the Philosopher (Phys. viii, 27) a moving cause is twofold, direct and indirect. A direct cause is one that moves by its own power, as the generator is the moving cause of heavy and light things. An indirect cause, is either one that removes an impediment, or the removal itself of an impediment: and it is in this way that ignorance can be the cause of a sinful act; because it is a privation of knowledge perfecting the reason that forbids the act of sin, in so far as it directs human acts.
 
 Now we must observe that the reason directs human acts in accordance with a twofold knowledge, universal and particular: because in conferring about what is to be done, it employs a syllogism, the conclusion of which is an act of judgment, or of choice, or an operation. Now actions are about singulars: wherefore the conclusion of a practical syllogism is a singular proposition. But a singular proposition does not follow from a universal proposition, except through the medium of a particular proposition: thus a man is restrained from an act of parricide, by the knowledge that it is wrong to kill one's father, and that this man is his father. Hence ignorance about either of these two propositions, viz. of the universal principle which is a rule of reason, or of the particular circumstance, could cause an act of parricide. Hence it is clear that not every kind of ignorance is the cause of a sin, but that alone which removes the knowledge which would prevent the sinful act.
-Consequently if a man's will be so disposed that he would not be restrained from the act of parricide, even though he recognized his father, his ignorance about his father is not the cause of his committing the sin, but is concomitant with the sin: wherefore such a man sins, not "through ignorance" but "in ignorance," as the Philosopher states (Ethic. iii, 1).
+Consequently if a man's will be so disposed that he would not be restrained from the act of parricide, even though he recognized his father, his ignorance about his father is not the cause of his committing the sin, but is concomitant with the sin: wherefore such a man sins, not "through ignorance" but "in ignorance," as the
+Philosopher states (Ethic. iii, 1).
 
 Reply Obj. 1: Non-being cannot be the direct cause of anything: but it can be an accidental cause, as being the removal of an impediment.
 
@@ -11699,7 +11885,8 @@ Obj. 5: Further, if ignorance be a sin, then a man will be sinning, as long as h
 _On the contrary,_ Nothing but sin deserves punishment. But ignorance deserves punishment, according to 1 Cor. 14:38: "If any man know not, he shall not be known." Therefore ignorance is a sin.
 
 _I answer that,_ Ignorance differs from nescience, in that nescience denotes mere absence of knowledge; wherefore whoever lacks knowledge about anything, can be said to be nescient about it: in which sense Dionysius puts nescience in the angels (Coel. Hier. vii). On the other hand, ignorance denotes privation of knowledge, i.e. lack of knowledge of those things that one has a natural aptitude to know.
-Some of these we are under an obligation to know, those, to wit, without the knowledge of which we are unable to accomplish a due act rightly. Wherefore all are bound in common to know the articles of faith, and the universal principles of right, and each individual is bound to know matters regarding his duty or state. Meanwhile there are other things which a man may have a natural aptitude to know, yet he is not bound to know them, such as the geometrical theorems, and contingent particulars, except in some individual case. Now it is evident that whoever neglects to have or do what he ought to have or do, commits a sin of omission. Wherefore through negligence, ignorance of what one is bound to know, is a sin; whereas it is not imputed as a sin to man, if he fails to know what he is unable to know. Consequently ignorance of such like things is called "invincible," because it cannot be overcome by study. For this reason such like ignorance, not being voluntary, since it is not in our power to be rid of it, is not a sin: wherefore it is evident that no invincible ignorance is a sin. On the other hand, vincible ignorance is a sin, if it be about matters one is bound to know; but not, if it be about things one is not bound to know.
+Some of these we are under an obligation to know, those, to wit, without the knowledge of which we are unable to accomplish a due act rightly. Wherefore all are bound in common to know the articles of faith, and the universal principles of right, and each individual is bound to know matters regarding his duty or state. Meanwhile there are other things which a man may have a natural aptitude to know, yet he is not bound to know them, such as the geometrical theorems, and contingent particulars, except in some individual case. Now it is evident that whoever neglects to have or do what he ought to have or do, commits a sin of omission. Wherefore through negligence, ignorance of what one is bound to know, is a sin; whereas it is not imputed as a sin to man, if he fails to know what he is unable to know. Consequently ignorance of such like things is called
+"invincible," because it cannot be overcome by study. For this reason such like ignorance, not being voluntary, since it is not in our power to be rid of it, is not a sin: wherefore it is evident that no invincible ignorance is a sin. On the other hand, vincible ignorance is a sin, if it be about matters one is bound to know; but not, if it be about things one is not bound to know.
 
 Reply Obj. 1: As stated above (Q. 71, A. 6, ad 1), when we say that sin is a "word, deed or desire," we include the opposite negations, by reason of which omissions have the character of sin; so that negligence, in as much as ignorance is a sin, is comprised in the above definition of sin; in so far as one omits to say what one ought, or to do what one ought, or to desire what one ought, in order to acquire the knowledge which we ought to have.
 
@@ -11768,7 +11955,8 @@ Reply Obj. 4: The drunken man deserves a "double punishment" for the two sins wh
 
 QUESTION 77
 
-OF THE CAUSE OF SIN, ON THE PART OF THE SENSITIVE APPETITE (In Eight Articles)
+OF THE CAUSE OF SIN, ON THE PART OF THE SENSITIVE APPETITE
+(In Eight Articles)
 
 We must now consider the cause of sin, on the part of the sensitive appetite, as to whether a passion of the soul may be a cause of sin: and under this head there are eight points of inquiry:
 
@@ -11813,7 +12001,8 @@ ________________________
 
 SECOND ARTICLE [I-II, Q. 77, Art. 2]
 
-Whether the Reason Can Be Overcome by a Passion, Against Its Knowledge?
+Whether the Reason Can Be Overcome by a Passion, Against Its
+Knowledge?
 
 Objection 1: It would seem that the reason cannot be overcome by a passion, against its knowledge. For the stronger is not overcome by the weaker. Now knowledge, on account of its certitude, is the strongest thing in us. Therefore it cannot be overcome by a passion, which is weak and soon passes away.
 
@@ -11883,7 +12072,8 @@ Therefore self-love is not the only cause of sin.
 Obj. 4: Further, as man sins at times through inordinate love of self, so does he sometimes through inordinate love of his neighbor.
 Therefore self-love is not the cause of every sin.
 
-_On the contrary,_ Augustine says (De Civ. Dei xiv, 28) that "self-love, amounting to contempt of God, builds up the city of Babylon." Now every sin makes man a citizen of Babylon. Therefore self-love is the cause of every sin.
+_On the contrary,_ Augustine says (De Civ. Dei xiv, 28) that
+"self-love, amounting to contempt of God, builds up the city of Babylon." Now every sin makes man a citizen of Babylon. Therefore self-love is the cause of every sin.
 
 _I answer that,_ As stated above (Q. 75, A. 1), the proper and direct cause of sin is to be considered on the part of the adherence to a mutable good; in which respect every sinful act proceeds from inordinate desire for some temporal good. Now the fact that anyone desires a temporal good inordinately, is due to the fact that he loves himself inordinately; for to wish anyone some good is to love him. Therefore it is evident that inordinate love of self is the cause of every sin.
 
@@ -11910,7 +12100,8 @@ Obj. 4: Further, just as man is induced to sin, through inordinate desire of goo
 
 _On the contrary,_ It is written (1 John 2:16): "All that is in the world is concupiscence of the flesh, or [Vulg.: 'and'] pride of life." Now a thing is said to be "in the world" by reason of sin: wherefore it is written (1 John 5:19): "The whole world is seated in wickedness." Therefore these three are causes of sin.
 
-_I answer that,_ As stated above (A. 4), inordinate self-love is the cause of every sin. Now self-love includes inordinate desire of good: for a man desires good for the one he loves. Hence it is evident that inordinate desire of good is the cause of every sin. Now good is, in two ways, the object of the sensitive appetite, wherein are the passions which are the cause of sin: first, absolutely, according as it is the object of the concupiscible part; secondly, under the aspect of difficulty, according as it is the object of the irascible part, as stated above (Q. 23, A. 1). Again, concupiscence is twofold, as stated above (Q. 30, A. 3). One is natural, and is directed to those things which sustain the nature of the body, whether as regards the preservation of the individual, such as food, drink, and the like, or as regards the preservation of the species, such as sexual matters: and the inordinate appetite of such things is called "concupiscence of the flesh." The other is spiritual concupiscence, and is directed to those things which do not afford sustentation or pleasure in respect of the fleshly senses, but are delectable in respect of the apprehension or imagination, or some similar mode of perception; such are money, apparel, and the like; and this spiritual concupiscence is called "concupiscence of the eyes," whether this be taken as referring to the sight itself, of which the eyes are the organ, so as to denote curiosity according to Augustine's exposition (Confess. x); or to the concupiscence of things which are proposed outwardly to the eyes, so as to denote covetousness, according to the explanation of others.
+_I answer that,_ As stated above (A. 4), inordinate self-love is the cause of every sin. Now self-love includes inordinate desire of good: for a man desires good for the one he loves. Hence it is evident that inordinate desire of good is the cause of every sin. Now good is, in two ways, the object of the sensitive appetite, wherein are the passions which are the cause of sin: first, absolutely, according as it is the object of the concupiscible part; secondly, under the aspect of difficulty, according as it is the object of the irascible part, as stated above (Q. 23, A. 1). Again, concupiscence is twofold, as stated above (Q. 30, A. 3). One is natural, and is directed to those things which sustain the nature of the body, whether as regards the preservation of the individual, such as food, drink, and the like, or as regards the preservation of the species, such as sexual matters: and the inordinate appetite of such things is called
+"concupiscence of the flesh." The other is spiritual concupiscence, and is directed to those things which do not afford sustentation or pleasure in respect of the fleshly senses, but are delectable in respect of the apprehension or imagination, or some similar mode of perception; such are money, apparel, and the like; and this spiritual concupiscence is called "concupiscence of the eyes," whether this be taken as referring to the sight itself, of which the eyes are the organ, so as to denote curiosity according to Augustine's exposition (Confess. x); or to the concupiscence of things which are proposed outwardly to the eyes, so as to denote covetousness, according to the explanation of others.
 
 The inordinate appetite of the arduous good pertains to the "pride of life"; for pride is the inordinate appetite of excellence, as we shall state further on (Q. 84, A. 2; II-II, Q. 162, A. 1).
 
@@ -11998,7 +12189,8 @@ Reply Obj. 3: Passion does not always hinder the act of reason altogether: conse
 
 QUESTION 78
 
-OF THAT CAUSE OF SIN WHICH IS MALICE (In Four Articles)
+OF THAT CAUSE OF SIN WHICH IS MALICE
+(In Four Articles)
 
 We must now consider the cause of sin on the part of the will, viz. malice: and under this head there are four points of inquiry:
 
@@ -12014,7 +12206,8 @@ FIRST ARTICLE [I-II, Q. 78, Art. 1]
 
 Whether Anyone Sins Through Certain Malice?
 
-Objection 1: It would seem that no one sins purposely, or through certain malice. Because ignorance is opposed to purpose or certain malice. Now "every evil man is ignorant," according to the Philosopher (Ethic. iii, 1); and it is written (Prov. 14:22): "They err that work evil." Therefore no one sins through certain malice.
+Objection 1: It would seem that no one sins purposely, or through certain malice. Because ignorance is opposed to purpose or certain malice. Now "every evil man is ignorant," according to the
+Philosopher (Ethic. iii, 1); and it is written (Prov. 14:22): "They err that work evil." Therefore no one sins through certain malice.
 
 Obj. 2: Further, Dionysius says (Div. Nom. iv) that "no one works intending evil." Now to sin through malice seems to denote the intention of doing evil [*Alluding to the derivation of _malitia_ (malice) from _malum_ (evil)] in sinning, because an act is not denominated from that which is unintentional and accidental.
 Therefore no one sins through malice.
@@ -12035,7 +12228,8 @@ Reply Obj. 3: The malice through which anyone sins, may be taken to denote habit
 
 SECOND ARTICLE [I-II, Q. 78, Art. 2]
 
-Whether Everyone That Sins Through Habit, Sins Through Certain Malice?
+Whether Everyone That Sins Through Habit, Sins Through Certain
+Malice?
 
 Objection 1: It would seem that not every one who sins through habit, sins through certain malice. Because sin committed through certain malice, seems to be most grievous. Now it happens sometimes that a man commits a slight sin through habit, as when he utters an idle word. Therefore sin committed from habit is not always committed through certain malice.
 
@@ -12084,7 +12278,8 @@ Reply Obj. 3: That which inclines the will to evil, is not always a habit or a p
 
 FOURTH ARTICLE [I-II, Q. 78, Art. 4]
 
-Whether It Is More Grievous to Sin Through Certain Malice Than Through Passion?
+Whether It Is More Grievous to Sin Through Certain Malice Than
+Through Passion?
 
 Objection 1: It would seem that it is not more grievous to sin through certain malice than through passion. Because ignorance excuses from sin either altogether or in part. Now ignorance is greater in one who sins through certain malice, than in one who sins through passion; since he that sins through certain malice suffers from the worst form of ignorance, which according to the Philosopher (Ethic. vii, 8) is ignorance of principle, for he has a false estimation of the end, which is the principle in matters of action.
 Therefore there is more excuse for one who sins through certain malice, than for one who sins through passion.
@@ -12107,7 +12302,8 @@ Reply Obj. 3: It is one thing to sin while choosing, and another to sin through 
 
 QUESTION 79
 
-OF THE EXTERNAL CAUSES OF SIN (In Four Articles)
+OF THE EXTERNAL CAUSES OF SIN
+(In Four Articles)
 
 We must now consider the external causes of sin, and (1) on the part of God; (2) on the part of the devil; (3) on the part of man.
 
@@ -12125,7 +12321,8 @@ FIRST ARTICLE [I-II, Q. 79, Art. 1]
 
 Whether God Is a Cause of Sin?
 
-Objection 1: It would seem that God is a cause of sin. For the Apostle says of certain ones (Rom. 1:28): "God delivered them up to a reprobate sense, to do those things which are not right [Douay: 'convenient']," and a gloss comments on this by saying that "God works in men's hearts, by inclining their wills to whatever He wills, whether to good or to evil." Now sin consists in doing what is not right, and in having a will inclined to evil. Therefore God is to man a cause of sin.
+Objection 1: It would seem that God is a cause of sin. For the
+Apostle says of certain ones (Rom. 1:28): "God delivered them up to a reprobate sense, to do those things which are not right [Douay: 'convenient']," and a gloss comments on this by saying that "God works in men's hearts, by inclining their wills to whatever He wills, whether to good or to evil." Now sin consists in doing what is not right, and in having a will inclined to evil. Therefore God is to man a cause of sin.
 
 Obj. 2: Further, it is written (Wis. 14:11): "The creatures of God are turned to an abomination; and a temptation to the souls of men."
 But a temptation usually denotes a provocation to sin. Since therefore creatures were made by God alone, as was established in the First Part (Q. 44, A. 1), it seems that God is a cause of sin, by provoking man to sin.
@@ -12189,7 +12386,8 @@ _I answer that,_ Spiritual blindness and hardness of heart imply two things. One
 Now we must consider that God is the universal cause of the enlightening of souls, according to John 1:9: "That was the true light which enlighteneth every man that cometh into this world," even as the sun is the universal cause of the enlightening of bodies, though not in the same way; for the sun enlightens by necessity of nature, whereas God works freely, through the order of His wisdom.
 Now although the sun, so far as it is concerned, enlightens all bodies, yet if it be encountered by an obstacle in a body, it leaves it in darkness, as happens to a house whose window-shutters are closed, although the sun is in no way the cause of the house being darkened, since it does not act of its own accord in failing to light up the interior of the house; and the cause of this is the person who closed the shutters. On the other hand, God, of His own accord, withholds His grace from those in whom He finds an obstacle: so that the cause of grace being withheld is not only the man who raises an obstacle to grace; but God, Who, of His own accord, withholds His grace. In this way, God is the cause of spiritual blindness, deafness of ear, and hardness of heart.
 
-These differ from one another in respect of the effects of grace, which both perfects the intellect by the gift of wisdom, and softens the affections by the fire of charity. And since two of the senses excel in rendering service to the intellect, viz. sight and hearing, of which the former assists "discovery," and the latter, "teaching," hence it is that spiritual "blindness" corresponds to sight, "heaviness of the ears" to hearing, and "hardness of heart" to the affections.
+These differ from one another in respect of the effects of grace, which both perfects the intellect by the gift of wisdom, and softens the affections by the fire of charity. And since two of the senses excel in rendering service to the intellect, viz. sight and hearing, of which the former assists "discovery," and the latter, "teaching," hence it is that spiritual "blindness" corresponds to sight,
+"heaviness of the ears" to hearing, and "hardness of heart" to the affections.
 
 Reply Obj. 1: Blindness and hardheartedness, as regards the withholding of grace, are punishments, and therefore, in this respect, they make man no worse. It is because he is already worsened by sin that he incurs them, even as other punishments.
 
@@ -12223,7 +12421,8 @@ Reply Obj. 4: Evil of fault must not be done, that good may ensue; but evil of p
 
 QUESTION 80
 
-OF THE CAUSE OF SIN, AS REGARDS THE DEVIL (In Four Articles)
+OF THE CAUSE OF SIN, AS REGARDS THE DEVIL
+(In Four Articles)
 
 We must now consider the cause of sin, as regards the devil; and under this head there are four points of inquiry:
 
@@ -12247,7 +12446,8 @@ Obj. 2: Further, Jerome says (Contra Jovin. ii, 2) that "as God is the perfecter
 
 Obj. 3: Further, the Philosopher says in a chapter of the _Eudeme[a]n Ethics_ (vii, 18): "There must needs be some extrinsic principle of human counsel." Now human counsel is not only about good things but also about evil things. Therefore, as God moves man to take good counsel, and so is the cause of good, so the devil moves him to take evil counsel, and consequently is directly the cause of sin.
 
-_On the contrary,_ Augustine proves (De Lib. Arb. i, 11) that "nothing else than his own will makes man's mind the slave of his desire." Now man does not become a slave to his desires, except through sin. Therefore the cause of sin cannot be the devil, but man's own will alone.
+_On the contrary,_ Augustine proves (De Lib. Arb. i, 11) that
+"nothing else than his own will makes man's mind the slave of his desire." Now man does not become a slave to his desires, except through sin. Therefore the cause of sin cannot be the devil, but man's own will alone.
 
 _I answer that,_ Sin is an action: so that a thing can be directly the cause of sin, in the same way as anyone is directly the cause of an action; and this can only happen by moving that action's proper principle to act. Now the proper principle of a sinful action is the will, since every sin is voluntary. Consequently nothing can be directly the cause of sin, except that which can move the will to act.
 
@@ -12333,7 +12533,8 @@ Reply Obj. 3: The devil's sin was irremediable, not only because he sinned witho
 
 QUESTION 81
 
-OF THE CAUSE OF SIN, ON THE PART OF MAN (In Five Articles)
+OF THE CAUSE OF SIN, ON THE PART OF MAN
+(In Five Articles)
 
 We must now consider the cause of sin, on the part of man. Now, while man, like the devil, is the cause of another's sin, by outward suggestion, he has a certain special manner of causing sin, by way of origin. Wherefore we must speak about original sin, the consideration of which will be three-fold: (1) Of its transmission; (2) of its essence; (3) of its subject.
 
@@ -12351,7 +12552,8 @@ Under the first head there are five points of inquiry:
 
 FIRST ARTICLE [I-II, Q. 81, Art. 1]
 
-Whether the First Sin of Our First Parent Is Contracted by His Descendants, by Way of Origin?
+Whether the First Sin of Our First Parent Is Contracted by His
+Descendants, by Way of Origin?
 
 Objection 1: It would seem that the first sin of our first parent is not contracted by others, by way of origin. For it is written (Ezech. 18:20): "The son shall not bear the iniquity of the father." But he would bear the iniquity if he contracted it from him. Therefore no one contracts any sin from one of his parents by way of origin.
 
@@ -12367,7 +12569,8 @@ Obj. 5: Further, the Philosopher says (Ethic. iii, 5): "No one finds fault with 
 _On the contrary,_ The Apostle says (Rom. 5:12): "By one man sin entered into this world, and by sin death." Nor can this be understood as denoting imitation or suggestion, since it is written (Wis. 2:24): "By the envy of the devil, death came into this world."
 It follows therefore that through origin from the first man sin entered into the world.
 
-_I answer that,_ According to the Catholic Faith we are bound to hold that the first sin of the first man is transmitted to his descendants, by way of origin. For this reason children are taken to be baptized soon after their birth, to show that they have to be washed from some uncleanness. The contrary is part of the Pelagian heresy, as is clear from Augustine in many of his books [*For instance, Retract. i, 9; De Pecc. Merit. et Remiss. ix; Contra Julian. iii, 1; De Dono Persev. xi, xii.]
+_I answer that,_ According to the Catholic Faith we are bound to hold that the first sin of the first man is transmitted to his descendants, by way of origin. For this reason children are taken to be baptized soon after their birth, to show that they have to be washed from some uncleanness. The contrary is part of the Pelagian heresy, as is clear from Augustine in many of his books [*For instance, Retract. i, 9; De Pecc. Merit. et Remiss. ix; Contra
+Julian. iii, 1; De Dono Persev. xi, xii.]
 
 In endeavoring to explain how the sin of our first parent could be transmitted by way of origin to his descendants, various writers have gone about it in various ways. For some, considering that the subject of sin is the rational soul, maintained that the rational soul is transmitted with the semen, so that thus an infected soul would seem to produce other infected souls. Others, rejecting this as erroneous, endeavored to show how the guilt of the parent's soul can be transmitted to the children, even though the soul be not transmitted, from the fact that defects of the body are transmitted from parent to child--thus a leper may beget a leper, or a gouty man may be the father of a gouty son, on account of some seminal corruption, although this corruption is not leprosy or gout. Now since the body is proportionate to the soul, and since the soul's defects redound into the body, and vice versa, in like manner, say they, a culpable defect of the soul is passed on to the child, through the transmission of the semen, albeit the semen itself is not the subject of the guilt.
 
@@ -12433,7 +12636,8 @@ Reply Obj. 3: Just as Adam's sin is transmitted to all who are born of Adam corp
 
 FOURTH ARTICLE [I-II, Q. 81, Art. 4]
 
-Whether Original Sin Would Be Contracted by a Person Formed Miraculously from Human Flesh?
+Whether Original Sin Would Be Contracted by a Person Formed
+Miraculously from Human Flesh?
 
 Objection 1: It would seem that original sin would be contracted by a person formed miraculously from human flesh. For a gloss on Gen. 4:1 says that "Adam's entire posterity was corrupted in his loins, because they were not severed from him in the place of life, before he sinned, but in the place of exile after he had sinned." But if a man were to be formed in the aforesaid manner, his flesh would be severed in the place of exile. Therefore it would contract original sin.
 
@@ -12477,7 +12681,8 @@ Anselm, De Concep. Virg. xviii.]. For nothing is worthy to receive God unless it
 
 QUESTION 82
 
-OF ORIGINAL SIN, AS TO ITS ESSENCE (Question 82)
+OF ORIGINAL SIN, AS TO ITS ESSENCE
+(Question 82)
 
 We must now consider original sin as to its essence, and under this head there are four points of inquiry:
 
@@ -12583,7 +12788,8 @@ Reply Obj. 3: It is not the actual lust that transmits original sin: for, suppos
 
 QUESTION 83
 
-OF THE SUBJECT OF ORIGINAL SIN (In Four Articles)
+OF THE SUBJECT OF ORIGINAL SIN
+(In Four Articles)
 
 We must now consider the subject of original sin, under which head there are four points of inquiry:
 
@@ -12804,7 +13010,8 @@ _I answer that,_ As stated above (A. 3), the capital vices are those which give 
 Accordingly therefore, those vices are called capital, whose ends have certain fundamental reasons for moving the appetite; and it is in respect of these fundamental reasons that the capital vices are differentiated. Now a thing moves the appetite in two ways. First, directly and of its very nature: thus good moves the appetite to seek it, while evil, for the same reason, moves the appetite to avoid it.
 Secondly, indirectly and on account of something else, as it were: thus one seeks an evil on account of some attendant good, or avoids a good on account of some attendant evil.
 
-Again, man's good is threefold. For, in the first place, there is a certain good of the soul, which derives its aspect of appetibility, merely through being apprehended, viz. the excellence of honor and praise, and this good is sought inordinately by _vainglory._ Secondly, there is the good of the body, and this regards either the preservation of the individual, e.g. meat and drink, which good is pursued inordinately by _gluttony,_ or the preservation of the species, e.g. sexual intercourse, which good is sought inordinately by _lust._ Thirdly, there is external good, viz. riches, to which _covetousness_ is referred. These same four vices avoid inordinately the contrary evils.
+Again, man's good is threefold. For, in the first place, there is a certain good of the soul, which derives its aspect of appetibility, merely through being apprehended, viz. the excellence of honor and praise, and this good is sought inordinately by _vainglory._
+Secondly, there is the good of the body, and this regards either the preservation of the individual, e.g. meat and drink, which good is pursued inordinately by _gluttony,_ or the preservation of the species, e.g. sexual intercourse, which good is sought inordinately by _lust._ Thirdly, there is external good, viz. riches, to which _covetousness_ is referred. These same four vices avoid inordinately the contrary evils.
 
 Or again, good moves the appetite chiefly through possessing some property of happiness, which all men seek naturally. Now in the first place happiness implies perfection, since happiness is a perfect good, to which belongs excellence or renown, which is desired by _pride_ or _vainglory._ Secondly, it implies satiety, which _covetousness_ seeks in riches that give promise thereof. Thirdly, it implies pleasure, without which happiness is impossible, as stated in _Ethic._ i, 7; x, 6, 7, 8 and this _gluttony_ and _lust_ pursue.
 
@@ -12822,7 +13029,8 @@ Reply Obj. 5: These vices are called capital because others, most frequently, ar
 
 QUESTION 85
 
-OF THE EFFECTS OF SIN, AND, FIRST, OF THE CORRUPTION OF THE GOOD OF NATURE (In Six Articles)
+OF THE EFFECTS OF SIN, AND, FIRST, OF THE CORRUPTION OF THE GOOD OF NATURE
+(In Six Articles)
 
 We must now consider the effects of sin; and (1) the corruption of the good of nature; (2) the stain on the soul; (3) the debt of punishment.
 
@@ -12855,7 +13063,8 @@ Obj. 3: Further, sin is an action, while diminution is a passion. Now no agent i
 
 Obj. 4: Further, no accident acts on its subject: because that which is patient is a potential being, while that which is subjected to an accident, is already an actual being as regards that accident. But sin is in the good of nature as an accident in a subject. Therefore sin does not diminish the good of nature, since to diminish is to act.
 
-_On the contrary,_ "A certain man going down from Jerusalem to Jericho (Luke 10:30), i.e. to the corruption of sin, was stripped of his gifts, and wounded in his nature," as Bede [*The quotation is from the _Glossa Ordinaria_ of Strabo] expounds the passage. Therefore sin diminishes the good of nature.
+_On the contrary,_ "A certain man going down from Jerusalem to
+Jericho (Luke 10:30), i.e. to the corruption of sin, was stripped of his gifts, and wounded in his nature," as Bede [*The quotation is from the _Glossa Ordinaria_ of Strabo] expounds the passage. Therefore sin diminishes the good of nature.
 
 _I answer that,_ The good of human nature is threefold. First, there are the principles of which nature is constituted, and the properties that flow from them, such as the powers of the soul, and so forth.
 Secondly, since man has from nature an inclination to virtue, as stated above (Q. 60, A. 1; Q. 63, A. 1), this inclination to virtue is a good of nature. Thirdly, the gift of original justice, conferred on the whole of human nature in the person of the first man, may be called a good of nature.
@@ -13005,7 +13214,8 @@ ________________________
 
 QUESTION 86
 
-OF THE STAIN OF SIN (In Two Articles)
+OF THE STAIN OF SIN
+(In Two Articles)
 
 We must now consider the stain of sin; under which head there are two points of inquiry:
 
@@ -13059,7 +13269,8 @@ Reply Obj. 3: The act of sin parts man from God, which parting causes the defect
 
 QUESTION 87
 
-OF THE DEBT OF PUNISHMENT (In Eight Articles)
+OF THE DEBT OF PUNISHMENT
+(In Eight Articles)
 
 We must now consider the debt of punishment. We shall consider (1) the debt itself; (2) mortal and venial sin, which differ in respect of the punishment due to them.
 
@@ -13279,7 +13490,8 @@ Reply Obj. 3: Those who are near of kin are said to be punished, rather than out
 
 QUESTION 88
 
-OF VENIAL AND MORTAL SIN (In Six Articles)
+OF VENIAL AND MORTAL SIN
+(In Six Articles)
 
 In the next place, since venial and mortal sins differ in respect of the debt of punishment, we must consider them. First, we shall consider venial sin as compared with mortal sin; secondly, we shall consider venial sin in itself.
 
@@ -13457,7 +13669,8 @@ Reply Obj. 3: As Augustine says (Contra Mendacium vii), "those things which are 
 
 QUESTION 89
 
-OF VENIAL SIN IN ITSELF (In Six Articles)
+OF VENIAL SIN IN ITSELF
+(In Six Articles)
 
 We must now consider venial sin in itself, and under this head there are six points of inquiry:
 
@@ -13498,7 +13711,8 @@ Reply Obj. 3: In mortal sin the soul comes into contact with a temporal thing as
 
 SECOND ARTICLE [I-II, Q. 89, Art. 2]
 
-Whether Venial Sins Are Suitably Designated As "Wood, Hay, and Stubble"?
+Whether Venial Sins Are Suitably Designated As "Wood, Hay, and
+Stubble"?
 
 Objection 1: It would seem that venial sins are unsuitably designated as "wood, hay, and stubble." Because wood, hay, and stubble are said (1 Cor. 3:12) to be built on a spiritual foundation. Now venial sins are something outside a spiritual foundation, even as false opinions are outside the pale of science. Therefore, venial sins are not suitably designated as wood, hay, and stubble.
 
@@ -13621,7 +13835,8 @@ TREATISE ON LAW (QQ. 90-108) ________________________
 
 QUESTION 90
 
-OF THE ESSENCE OF LAW (In Four Articles)
+OF THE ESSENCE OF LAW
+(In Four Articles)
 
 We have now to consider the extrinsic principles of acts. Now the extrinsic principle inclining to evil is the devil, of whose temptations we have spoken in the First Part (Q. 114). But the extrinsic principle moving to good is God, Who both instructs us by means of His Law, and assists us by His Grace: wherefore in the first place we must speak of law; in the second place, of grace.
 
@@ -13703,7 +13918,8 @@ _I answer that,_ A law, properly speaking, regards first and foremost the order 
 Reply Obj. 1: As stated above (A. 1, ad 1), a law is in a person not only as in one that rules, but also by participation as in one that is ruled. In the latter way each one is a law to himself, in so far as he shares the direction that he receives from one who rules him.
 Hence the same text goes on: "Who show the work of the law written in their hearts."
 
-Reply Obj. 2: A private person cannot lead another to virtue efficaciously: for he can only advise, and if his advice be not taken, it has no coercive power, such as the law should have, in order to prove an efficacious inducement to virtue, as the Philosopher says (Ethic. x, 9). But this coercive power is vested in the whole people or in some public personage, to whom it belongs to inflict penalties, as we shall state further on (Q. 92, A. 2, ad 3;
+Reply Obj. 2: A private person cannot lead another to virtue efficaciously: for he can only advise, and if his advice be not taken, it has no coercive power, such as the law should have, in order to prove an efficacious inducement to virtue, as the
+Philosopher says (Ethic. x, 9). But this coercive power is vested in the whole people or in some public personage, to whom it belongs to inflict penalties, as we shall state further on (Q. 92, A. 2, ad 3;
 II-II, Q. 64, A. 3). Wherefore the framing of laws belongs to him alone.
 
 Reply Obj. 3: As one man is a part of the household, so a household is a part of the state: and the state is a perfect community, according to _Polit._ i, 1. And therefore, as the good of one man is not the last end, but is ordained to the common good; so too the good of one household is ordained to the good of a single state, which is a perfect community. Consequently he that governs a family, can indeed make certain commands or ordinances, but not such as to have properly the force of law. ________________________
@@ -13734,7 +13950,8 @@ Reply Obj. 3: The promulgation that takes place now, extends to future time by r
 
 QUESTION 91
 
-OF THE VARIOUS KINDS OF LAW (In Six Articles)
+OF THE VARIOUS KINDS OF LAW
+(In Six Articles)
 
 We must now consider the various kinds of law: under which head there are six points of inquiry:
 
@@ -13776,7 +13993,8 @@ SECOND ARTICLE [I-II, Q. 91, Art. 2]
 Whether There Is in Us a Natural Law?
 
 Objection 1: It would seem that there is no natural law in us.
-Because man is governed sufficiently by the eternal law: for Augustine says (De Lib. Arb. i) that "the eternal law is that by which it is right that all things should be most orderly." But nature does not abound in superfluities as neither does she fail in necessaries. Therefore no law is natural to man.
+Because man is governed sufficiently by the eternal law: for
+Augustine says (De Lib. Arb. i) that "the eternal law is that by which it is right that all things should be most orderly." But nature does not abound in superfluities as neither does she fail in necessaries. Therefore no law is natural to man.
 
 Obj. 2: Further, by the law man is directed, in his acts, to the end, as stated above (Q. 90, A. 2). But the directing of human acts to their end is not a function of nature, as is the case in irrational creatures, which act for an end solely by their natural appetite; whereas man acts for an end by his reason and will. Therefore no law is natural to man.
 
@@ -13863,7 +14081,8 @@ _I answer that,_ As stated in the First Part (Q. 30, A. 3), distinction is the c
 Now the perfection and imperfection of these two laws is to be taken in connection with the three conditions pertaining to law, as stated above. For, in the first place, it belongs to law to be directed to the common good as to its end, as stated above (Q. 90, A. 2). This good may be twofold. It may be a sensible and earthly good; and to this, man was directly ordained by the Old Law: wherefore, at the very outset of the law, the people were invited to the earthly kingdom of the Chananaeans (Ex. 3:8, 17). Again it may be an intelligible and heavenly good: and to this, man is ordained by the New Law. Wherefore, at the very beginning of His preaching, Christ invited men to the kingdom of heaven, saying (Matt. 4:17): "Do penance, for the kingdom of heaven is at hand." Hence Augustine says (Contra Faust. iv) that "promises of temporal goods are contained in the Old Testament, for which reason it is called old; but the promise of eternal life belongs to the New Testament."
 
 Secondly, it belongs to the law to direct human acts according to the order of righteousness (A. 4): wherein also the New Law surpasses the Old Law, since it directs our internal acts, according to Matt. 5:20:
-"Unless your justice abound more than that of the Scribes and Pharisees, you shall not enter into the kingdom of heaven." Hence the saying that "the Old Law restrains the hand, but the New Law controls the mind" ( Sentent. iii, D, xl).
+"Unless your justice abound more than that of the Scribes and
+Pharisees, you shall not enter into the kingdom of heaven." Hence the saying that "the Old Law restrains the hand, but the New Law controls the mind" ( Sentent. iii, D, xl).
 
 Thirdly, it belongs to the law to induce men to observe its commandments. This the Old Law did by the fear of punishment: but the New Law, by love, which is poured into our hearts by the grace of Christ, bestowed in the New Law, but foreshadowed in the Old. Hence Augustine says (Contra Adimant. Manich. discip. xvii) that "there is little difference [*The 'little difference' refers to the Latin words 'timor' and 'amor'--'fear' and 'love.'] between the Law and the Gospel--fear and love."
 
@@ -13903,7 +14122,8 @@ Reply Obj. 3: This argument considers the _fomes_ as to its proper inclination, 
 
 QUESTION 92
 
-OF THE EFFECTS OF LAW (In Two articles)
+OF THE EFFECTS OF LAW
+(In Two articles)
 
 We must now consider the effects of law; under which head there are two points of inquiry:
 
@@ -13966,7 +14186,8 @@ Reply Obj. 4: From becoming accustomed to avoid evil and fulfill what is good, t
 
 QUESTION 93
 
-OF THE ETERNAL LAW (In Six Articles)
+OF THE ETERNAL LAW
+(In Six Articles)
 
 We must now consider each law by itself; and (1) The eternal law; (2) The natural law; (3) The human law; (4) The old law; (5) The new law, which is the law of the Gospel. Of the sixth law which is the law of the _fomes,_ suffice what we have said when treating of original sin.
 
@@ -14003,7 +14224,8 @@ Wherefore as the type of the Divine Wisdom, inasmuch as by It all things are cre
 
 Reply Obj. 1: Augustine is speaking in that passage of the ideal types which regard the proper nature of each single thing; and consequently in them there is a certain distinction and plurality, according to their different relations to things, as stated in the First Part (Q. 15, A. 2). But law is said to direct human acts by ordaining them to the common good, as stated above (Q. 90, A. 2). And things, which are in themselves different, may be considered as one, according as they are ordained to one common thing. Wherefore the eternal law is one since it is the type of this order.
 
-Reply Obj. 2: With regard to any sort of word, two points may be considered: viz. the word itself, and that which is expressed by the word. For the spoken word is something uttered by the mouth of man, and expresses that which is signified by the human word. The same applies to the human mental word, which is nothing else than something conceived by the mind, by which man expresses his thoughts mentally. So then in God the Word conceived by the intellect of the Father is the name of a Person: but all things that are in the Father's knowledge, whether they refer to the Essence or to the Persons, or to the works of God, are expressed by this Word, as Augustine declares (De Trin. xv, 14). And among other things expressed by this Word, the eternal law itself is expressed thereby.
+Reply Obj. 2: With regard to any sort of word, two points may be considered: viz. the word itself, and that which is expressed by the word. For the spoken word is something uttered by the mouth of man, and expresses that which is signified by the human word. The same applies to the human mental word, which is nothing else than something conceived by the mind, by which man expresses his thoughts mentally. So then in God the Word conceived by the intellect of the Father is the name of a Person: but all things that are in the
+Father's knowledge, whether they refer to the Essence or to the Persons, or to the works of God, are expressed by this Word, as Augustine declares (De Trin. xv, 14). And among other things expressed by this Word, the eternal law itself is expressed thereby.
 Nor does it follow that the eternal law is a Personal name in God: yet it is appropriated to the Son, on account of the kinship between type and word.
 
 Reply Obj. 3: The types of the Divine intellect do not stand in the same relation to things, as the types of the human intellect. For the human intellect is measured by things, so that a human concept is not true by reason of itself, but by reason of its being consonant with things, since "an opinion is true or false according as it answers to the reality." But the Divine intellect is the measure of things: since each thing has so far truth in it, as it represents the Divine intellect, as was stated in the First Part (Q. 16, A. 1).
@@ -14137,7 +14359,8 @@ We therefore reply that as it is according to the eternal law that some deserve 
 
 QUESTION 94
 
-OF THE NATURAL LAW (In Six Articles)
+OF THE NATURAL LAW
+(In Six Articles)
 
 We must now consider the natural law; concerning which there are six points of inquiry:
 
@@ -14216,7 +14439,8 @@ Obj. 2: Further, every sin is opposed to some virtuous act. If therefore all act
 
 Obj. 3: Further, those things which are according to nature are common to all. But acts of virtue are not common to all: since a thing is virtuous in one, and vicious in another. Therefore not all acts of virtue are prescribed by the natural law.
 
-_On the contrary,_ Damascene says (De Fide Orth. iii, 4) that "virtues are natural." Therefore virtuous acts also are a subject of the natural law.
+_On the contrary,_ Damascene says (De Fide Orth. iii, 4) that
+"virtues are natural." Therefore virtuous acts also are a subject of the natural law.
 
 _I answer that,_ We may speak of virtuous acts in two ways: first, under the aspect of virtuous; secondly, as such and such acts considered in their proper species. If then we speak of acts of virtue, considered as virtuous, thus all virtuous acts belong to the natural law. For it has been stated (A. 2) that to the natural law belongs everything to which a man is inclined according to his nature. Now each thing is inclined naturally to an operation that is suitable to it according to its form: thus fire is inclined to give heat. Wherefore, since the rational soul is the proper form of man, there is in every man a natural inclination to act according to reason: and this is to act according to virtue. Consequently, considered thus, all acts of virtue are prescribed by the natural law: since each one's reason naturally dictates to him to act virtuously. But if we speak of virtuous acts, considered in themselves, i.e. in their proper species, thus not all virtuous acts are prescribed by the natural law: for many things are done virtuously, to which nature does not incline at first; but which, through the inquiry of reason, have been found by men to be conducive to well-living.
 
@@ -14300,7 +14524,8 @@ Reply Obj. 3: This argument is true of the secondary precepts of the natural law
 
 QUESTION 95
 
-OF HUMAN LAW (In Four Articles)
+OF HUMAN LAW
+(In Four Articles)
 
 We must now consider human law; and (1) this law considered in itself; (2) its power; (3) its mutability. Under the first head there are four points of inquiry:
 
@@ -14398,7 +14623,8 @@ FOURTH ARTICLE [I-II, Q. 95, Art. 4]
 
 Whether Isidore's Division of Human Laws Is Appropriate?
 
-Objection 1: It would seem that Isidore wrongly divided human statutes or human law (Etym. v, 4, seqq.). For under this law he includes the "law of nations," so called, because, as he says, "nearly all nations use it." But as he says, "natural law is that which is common to all nations." Therefore the law of nations is not contained under positive human law, but rather under natural law.
+Objection 1: It would seem that Isidore wrongly divided human statutes or human law (Etym. v, 4, seqq.). For under this law he includes the "law of nations," so called, because, as he says,
+"nearly all nations use it." But as he says, "natural law is that which is common to all nations." Therefore the law of nations is not contained under positive human law, but rather under natural law.
 
 Obj. 2: Further, those laws which have the same force, seem to differ not formally but only materially. But "statutes, decrees of the commonalty, senatorial decrees," and the like which he mentions (Etym. v, 9), all have the same force. Therefore they do not differ, except materially. But art takes no notice of such a distinction: since it may go on to infinity. Therefore this division of human laws is not appropriate.
 
@@ -14412,7 +14638,8 @@ _I answer that,_ A thing can of itself be divided in respect of something contai
 
 Secondly, it belongs to the notion of human law, to be ordained to the common good of the state. In this respect human law may be divided according to the different kinds of men who work in a special way for the common good: e.g. priests, by praying to God for the people; princes, by governing the people; soldiers, by fighting for the safety of the people. Wherefore certain special kinds of law are adapted to these men.
 
-Thirdly, it belongs to the notion of human law, to be framed by that one who governs the community of the state, as shown above (Q. 90, A. 3). In this respect, there are various human laws according to the various forms of government. Of these, according to the Philosopher (Polit. iii, 10) one is _monarchy,_ i.e. when the state is governed by one; and then we have _Royal Ordinances._ Another form is _aristocracy,_ i.e. government by the best men or men of highest rank; and then we have the _Authoritative legal opinions_ (_Responsa Prudentum_) and _Decrees of the Senate_ (_Senatus consulta_). Another form is _oligarchy,_ i.e. government by a few rich and powerful men; and then we have _Praetorian,_ also called _Honorary,_ law. Another form of government is that of the people, which is called _democracy,_ and there we have _Decrees of the commonalty_ (_Plebiscita_). There is also tyrannical government, which is altogether corrupt, which, therefore, has no corresponding law.
+Thirdly, it belongs to the notion of human law, to be framed by that one who governs the community of the state, as shown above (Q. 90, A. 3). In this respect, there are various human laws according to the various forms of government. Of these, according to the Philosopher (Polit. iii, 10) one is _monarchy,_ i.e. when the state is governed by one; and then we have _Royal Ordinances._ Another form is _aristocracy,_ i.e. government by the best men or men of highest rank; and then we have the _Authoritative legal opinions_ (_Responsa Prudentum_) and _Decrees of the Senate_ (_Senatus consulta_). Another form is _oligarchy,_ i.e. government by a few rich and powerful men; and then we have _Praetorian,_ also called _Honorary,_ law. Another form of government is that of the people, which is called _democracy,_ and there we have _Decrees of the commonalty_
+(_Plebiscita_). There is also tyrannical government, which is altogether corrupt, which, therefore, has no corresponding law.
 Finally, there is a form of government made up of all these, and which is the best: and in this respect we have law sanctioned by the _Lords and Commons,_ as stated by Isidore (Etym. v, 4, seqq.).
 
 Fourthly, it belongs to the notion of human law to direct human actions. In this respect, according to the various matters of which the law treats, there are various kinds of laws, which are sometimes named after their authors: thus we have the _Lex Julia_ about adultery, the _Lex Cornelia_ concerning assassins, and so on, differentiated in this way, not on account of the authors, but on account of the matters to which they refer.
@@ -14423,7 +14650,8 @@ The Replies to the other Objections are evident from what has been said. _______
 
 QUESTION 96
 
-OF THE POWER OF HUMAN LAW (In Six Articles)
+OF THE POWER OF HUMAN LAW
+(In Six Articles)
 
 We must now consider the power of human law. Under this head there are six points of inquiry:
 
@@ -14454,7 +14682,8 @@ _On the contrary,_ The Jurist says (Pandect. Justin. lib. i, tit. iii, art. ii; 
 
 _I answer that,_ Whatever is for an end should be proportionate to that end. Now the end of law is the common good; because, as Isidore says (Etym. v, 21) that "law should be framed, not for any private benefit, but for the common good of all the citizens." Hence human laws should be proportionate to the common good. Now the common good comprises many things. Wherefore law should take account of many things, as to persons, as to matters, and as to times. Because the community of the state is composed of many persons; and its good is procured by many actions; nor is it established to endure for only a short time, but to last for all time by the citizens succeeding one another, as Augustine says (De Civ. Dei ii, 21; xxii, 6).
 
-Reply Obj. 1: The Philosopher (Ethic. v, 7) divides the legal just, i.e. positive law, into three parts. For some things are laid down simply in a general way: and these are the general laws. Of these he says that "the legal is that which originally was a matter of indifference, but which, when enacted, is so no longer": as the fixing of the ransom of a captive. Some things affect the community in one respect, and individuals in another. These are called "privileges," i.e. "private laws," as it were, because they regard private persons, although their power extends to many matters; and in regard to these, he adds, "and further, all particular acts of legislation." Other matters are legal, not through being laws, but through being applications of general laws to particular cases: such are decrees which have the force of law; and in regard to these, he adds "all matters subject to decrees."
+Reply Obj. 1: The Philosopher (Ethic. v, 7) divides the legal just, i.e. positive law, into three parts. For some things are laid down simply in a general way: and these are the general laws. Of these he says that "the legal is that which originally was a matter of indifference, but which, when enacted, is so no longer": as the fixing of the ransom of a captive. Some things affect the community in one respect, and individuals in another. These are called
+"privileges," i.e. "private laws," as it were, because they regard private persons, although their power extends to many matters; and in regard to these, he adds, "and further, all particular acts of legislation." Other matters are legal, not through being laws, but through being applications of general laws to particular cases: such are decrees which have the force of law; and in regard to these, he adds "all matters subject to decrees."
 
 Reply Obj. 2: A principle of direction should be applicable to many; wherefore (Metaph. x, text. 4) the Philosopher says that all things belonging to one genus, are measured by one, which is the principle in that genus. For if there were as many rules or measures as there are things measured or ruled, they would cease to be of use, since their use consists in being applicable to many things. Hence law would be of no use, if it did not extend further than to one single act. Because the decrees of prudent men are made for the purpose of directing individual actions; whereas law is a general precept, as stated above (Q. 92, A. 2, Obj. 2).
 
@@ -14589,7 +14818,8 @@ Reply Obj. 3: No man is so wise as to be able to take account of every single ca
 
 QUESTION 97
 
-OF CHANGE IN LAWS (In Four Articles)
+OF CHANGE IN LAWS
+(In Four Articles)
 
 We must now consider change in laws: under which head there are four points of inquiry:
 
@@ -14695,7 +14925,8 @@ But to the Divine law each man stands as a private person to the public law to w
 
 QUESTION 98
 
-OF THE OLD LAW (In Six Articles)
+OF THE OLD LAW
+(In Six Articles)
 
 In due sequence we must now consider the Old Law; and (1) The Law itself; (2) Its precepts. Under the first head there are six points of inquiry:
 
@@ -14769,7 +15000,8 @@ Whether the Old Law Was Given Through the Angels?
 
 Objection 1: It seems that the Old Law was not given through the angels, but immediately by God. For an angel means a "messenger"; so that the word "angel" denotes ministry, not lordship, according to Ps. 102:20, 21: "Bless the Lord, all ye His Angels . . . you ministers of His." But the Old Law is related to have been given by the Lord: for it is written (Ex. 20:1): "And the Lord spoke . . . these words," and further on: "I am the Lord Thy God." Moreover the same expression is often repeated in Exodus, and the later books of the Law. Therefore the Law was given by God immediately.
 
-Obj. 2: Further, according to John 1:17, "the Law was given by Moses." But Moses received it from God immediately: for it is written (Ex. 33:11): "The Lord spoke to Moses face to face, as a man is wont to speak to his friend." Therefore the Old Law was given by God immediately.
+Obj. 2: Further, according to John 1:17, "the Law was given by
+Moses." But Moses received it from God immediately: for it is written (Ex. 33:11): "The Lord spoke to Moses face to face, as a man is wont to speak to his friend." Therefore the Old Law was given by God immediately.
 
 Obj. 3: Further, it belongs to the sovereign alone to make a law, as stated above (Q. 90, A. 3). But God alone is Sovereign as regards the salvation of souls: while the angels are the "ministering spirits," as stated in Heb. 1:14. Therefore it was not meet for the Law to be given through the angels, since it is ordained to the salvation of souls.
 
@@ -14846,7 +15078,8 @@ Obj. 2: Further, the Old Law was given for the sanctification of those from whom
 Obj. 3: Further, as Christ was born of those alone who descended from Noe through Abraham, to whom the promise was made; so was He born of no other of the descendants of Abraham but David, to whom the promise was renewed, according to 2 Kings 23:1: "The man to whom it was appointed concerning the Christ of the God of Jacob . . . said."
 Therefore the Old Law should have been given after David, just as it was given after Abraham.
 
-_On the contrary,_ The Apostle says (Gal. 3:19) that the Law "was set because of transgressions, until the seed should come, to whom He made the promise, being ordained by angels in the hand of a Mediator": ordained, i.e. "given in orderly fashion," as the gloss explains. Therefore it was fitting that the Old Law should be given in this order of time.
+_On the contrary,_ The Apostle says (Gal. 3:19) that the Law "was set because of transgressions, until the seed should come, to whom He made the promise, being ordained by angels in the hand of a
+Mediator": ordained, i.e. "given in orderly fashion," as the gloss explains. Therefore it was fitting that the Old Law should be given in this order of time.
 
 _I answer that,_ It was most fitting for the Law to be given at the time of Moses. The reason for this may be taken from two things in respect of which every law is imposed on two kinds of men. Because it is imposed on some men who are hard-hearted and proud, whom the law restrains and tames: and it is imposed on good men, who, through being instructed by the law, are helped to fulfil what they desire to do. Hence it was fitting that the Law should be given at such a time as would be appropriate for the overcoming of man's pride. For man was proud of two things, viz. of knowledge and of power. He was proud of his knowledge, as though his natural reason could suffice him for salvation: and accordingly, in order that his pride might be overcome in this matter, man was left to the guidance of his reason without the help of a written law: and man was able to learn from experience that his reason was deficient, since about the time of Abraham man had fallen headlong into idolatry and the most shameful vices.
 Wherefore, after those times, it was necessary for a written law to be given as a remedy for human ignorance: because "by the Law is the knowledge of sin" (Rom. 3:20). But, after man had been instructed by the Law, his pride was convinced of his weakness, through his being unable to fulfil what he knew. Hence, as the Apostle concludes (Rom. 8:3, 4), "what the Law could not do in that it was weak through the flesh, God sent [Vulg.: 'sending'] His own Son . . . that the justification of the Law might be fulfilled in us."
@@ -14861,7 +15094,8 @@ Reply Obj. 3: Since the Law had to be given to the people, not only those, of wh
 
 QUESTION 99
 
-OF THE PRECEPTS OF THE OLD LAW (In Six Articles)
+OF THE PRECEPTS OF THE OLD LAW
+(In Six Articles)
 
 We must now consider the precepts of the Old Law; and (1) how they are distinguished from one another; (2) each kind of precept. Under the first head there are six points of inquiry:
 
@@ -14993,7 +15227,8 @@ _I answer that,_ Some things are included in the Law by way of precept; other th
 The things that have to be done do not come under the precept except in so far as they have the character of a duty. Now a duty is twofold: one according to the rule of reason; the other according to the rule of a law which prescribes that duty: thus the Philosopher distinguishes a twofold just--moral and legal (Ethic. v, 7).
 
 Moral duty is twofold: because reason dictates that something must be done, either as being so necessary that without it the order of virtue would be destroyed; or as being useful for the better maintaining of the order of virtue. And in this sense some of the moral precepts are expressed by way of absolute command or prohibition, as "Thou shalt not kill," "Thou shalt not steal": and these are properly called "precepts." Other things are prescribed or forbidden, not as an absolute duty, but as something better to be done. These may be called "commandments"; because they are expressed by way of inducement and persuasion: an example whereof is seen in Ex. 22:26: "If thou take of thy neighbor a garment in pledge, thou shalt give it him again before sunset"; and in other like cases.
-Wherefore Jerome (Praefat. in Comment. super Marc.) says that "justice is in the precepts, charity in the commandments." Duty as fixed by the Law, belongs to the judicial precepts, as regards human affairs; to the ceremonial precepts, as regards Divine matters.
+Wherefore Jerome (Praefat. in Comment. super Marc.) says that
+"justice is in the precepts, charity in the commandments." Duty as fixed by the Law, belongs to the judicial precepts, as regards human affairs; to the ceremonial precepts, as regards Divine matters.
 
 Nevertheless those ordinances also which refer to punishments and rewards may be called "testimonies," in so far as they testify to the Divine justice. Again all the precepts of the Law may be styled "justifications," as being executions of legal justice. Furthermore the commandments may be distinguished from the precepts, so that those things be called "precepts" which God Himself prescribed; and those things "commandments" which He enjoined (_mandavit_) through others, as the very word seems to denote.
 
@@ -15029,7 +15264,8 @@ Reply Obj. 3: As any one can see, who reads carefully the story of the Old Testa
 
 QUESTION 100
 
-OF THE MORAL PRECEPTS OF THE OLD LAW (In Twelve Articles)
+OF THE MORAL PRECEPTS OF THE OLD LAW
+(In Twelve Articles)
 
 We must now consider each kind of precept of the Old Law: and (1) the moral precepts, (2) the ceremonial precepts, (3) the judicial precepts. Under the first head there are twelve points of inquiry:
 
@@ -15142,9 +15378,11 @@ _On the contrary,_ stands the authority of Augustine who, in commenting on Exodu
 _I answer that,_ The precepts of the decalogue are differently divided by different authorities. For Hesychius commenting on Lev. 26:26, "Ten women shall bake your bread in one oven," says that the precept of the Sabbath-day observance is not one of the ten precepts, because its observance, in the letter, is not binding for all time.
 But he distinguishes four precepts pertaining to God, the first being, "I am the Lord thy God"; the second, "Thou shalt not have strange gods before Me," (thus also Jerome distinguishes these two precepts, in his commentary on Osee 10:10, "On thy" [Vulg.: "their"] "two iniquities"); the third precept according to him is, "Thou shalt not make to thyself any graven thing"; and the fourth, "Thou shalt not take the name of the Lord thy God in vain." He states that there are six precepts pertaining to our neighbor; the first, "Honor thy father and thy mother"; the second, "Thou shalt not kill"; the third, "Thou shalt not commit adultery"; the fourth, "Thou shalt not steal"; the fifth, "Thou shalt not bear false witness"; the sixth, "Thou shalt not covet."
 
-But, in the first place, it seems unbecoming for the precept of the Sabbath-day observance to be put among the precepts of the decalogue, if it nowise belonged to the decalogue. Secondly, because, since it is written (Matt. 6:24), "No man can serve two masters," the two statements, "I am the Lord thy God," and, "Thou shalt not have strange gods before Me" seem to be of the same nature and to form one precept. Hence Origen (Hom. viii in Exod.) who also distinguishes four precepts as referring to God, unites these two under one precept; and reckons in the second place, "Thou shalt not make . . . any graven thing"; as third, "Thou shalt not take the name of the Lord thy God in vain"; and as fourth, "Remember that thou keep holy the Sabbath-day." The other six he reckons in the same way as Hesychius.
+But, in the first place, it seems unbecoming for the precept of the Sabbath-day observance to be put among the precepts of the decalogue, if it nowise belonged to the decalogue. Secondly, because, since it is written (Matt. 6:24), "No man can serve two masters," the two statements, "I am the Lord thy God," and, "Thou shalt not have strange gods before Me" seem to be of the same nature and to form one precept. Hence Origen (Hom. viii in Exod.) who also distinguishes four precepts as referring to God, unites these two under one precept; and reckons in the second place, "Thou shalt not make . . . any graven thing"; as third, "Thou shalt not take the name of the Lord thy God in vain"; and as fourth, "Remember that thou keep holy the Sabbath-day." The other six he reckons in the same way as
+Hesychius.
 
-Since, however, the making of graven things or the likeness of anything is not forbidden except as to the point of their being worshipped as gods--for God commanded an image of the Seraphim [Vulg.: Cherubim] to be made and placed in the tabernacle, as related in Ex. 25:18--Augustine more fittingly unites these two, "Thou shalt not have strange gods before Me," and, "Thou shalt not make . . . any graven thing," into one precept. Likewise to covet another's wife, for the purpose of carnal knowledge, belongs to the concupiscence of the flesh; whereas, to covet other things, which are desired for the purpose of possession, belongs to the concupiscence of the eyes; wherefore Augustine reckons as distinct precepts, that which forbids the coveting of another's goods, and that which prohibits the coveting of another's wife. Thus he distinguishes three precepts as referring to God, and seven as referring to our neighbor. And this is better.
+Since, however, the making of graven things or the likeness of anything is not forbidden except as to the point of their being worshipped as gods--for God commanded an image of the Seraphim
+[Vulg.: Cherubim] to be made and placed in the tabernacle, as related in Ex. 25:18--Augustine more fittingly unites these two, "Thou shalt not have strange gods before Me," and, "Thou shalt not make . . . any graven thing," into one precept. Likewise to covet another's wife, for the purpose of carnal knowledge, belongs to the concupiscence of the flesh; whereas, to covet other things, which are desired for the purpose of possession, belongs to the concupiscence of the eyes; wherefore Augustine reckons as distinct precepts, that which forbids the coveting of another's goods, and that which prohibits the coveting of another's wife. Thus he distinguishes three precepts as referring to God, and seven as referring to our neighbor. And this is better.
 
 Reply Obj. 1: Worship is merely a declaration of faith: wherefore the precepts about worship should not be reckoned as distinct from those about faith. Nevertheless precepts should be given about worship rather than about faith, because the precept about faith is presupposed to the precepts of the decalogue, as is also the precept of charity. For just as the first general principles of the natural law are self-evident to a subject having natural reason, and need no promulgation; so also to believe in God is a first and self-evident principle to a subject possessed of faith: "for he that cometh to God, must believe that He is" (Heb. 11:6). Hence it needs no other promulgation that the infusion of faith.
 
@@ -15177,7 +15415,8 @@ Now man owes three things to the head of the community: first, fidelity; secondl
 
 To his neighbors a man behaves himself well both in particular and in general. In particular, as to those to whom he is indebted, by paying his debts: and in this sense is to be taken the commandment about honoring one's parents. In general, as to all men, by doing harm to none, either by deed, or by word, or by thought. By deed, harm is done to one's neighbor--sometimes in his person, i.e. as to his personal existence; and this is forbidden by the words, "Thou shalt not kill": sometimes in a person united to him, as to the propagation of offspring; and this is prohibited by the words, "Thou shalt not commit adultery": sometimes in his possessions, which are directed to both the aforesaid; and with this regard to this it is said, "Thou shalt not steal." Harm done by word is forbidden when it is said, "Thou shalt not bear false witness against thy neighbor": harm done by thought is forbidden in the words, "Thou shalt not covet."
 
-The three precepts that direct man in his behavior towards God may also be differentiated in this same way. For the first refers to deeds; wherefore it is said, "Thou shalt not make . . . a graven thing": the second, to words; wherefore it is said, "Thou shalt not take the name of the Lord thy God in vain": the third, to thoughts; because the sanctification of the Sabbath, as the subject of a moral precept, requires repose of the heart in God. Or, according to Augustine (In Ps. 32: Conc. 1), by the first commandment we reverence the unity of the First Principle; by the second, the Divine truth; by the third, His goodness whereby we are sanctified, and wherein we rest as in our last end.
+The three precepts that direct man in his behavior towards God may also be differentiated in this same way. For the first refers to deeds; wherefore it is said, "Thou shalt not make . . . a graven thing": the second, to words; wherefore it is said, "Thou shalt not take the name of the Lord thy God in vain": the third, to thoughts; because the sanctification of the Sabbath, as the subject of a moral precept, requires repose of the heart in God. Or, according to
+Augustine (In Ps. 32: Conc. 1), by the first commandment we reverence the unity of the First Principle; by the second, the Divine truth; by the third, His goodness whereby we are sanctified, and wherein we rest as in our last end.
 
 Reply Obj. 1: This objection may be answered in two ways. First, because the precepts of the decalogue can be reduced to the precepts of charity. Now there was need for man to receive a precept about loving God and his neighbor, because in this respect the natural law had become obscured on account of sin: but not about the duty of loving oneself, because in this respect the natural law retained its vigor: or again, because love of oneself is contained in the love of God and of one's neighbor: since true self-love consists in directing oneself to God. And for this reason the decalogue includes those precepts only which refer to our neighbor and to God.
 
@@ -15244,7 +15483,8 @@ _I answer that,_ The highest wisdom is contained in the precepts of the Divine l
 Reply Obj. 1: Affirmation of one thing always leads to the denial of its opposite: but the denial of one opposite does not always lead to the affirmation of the other. For it follows that if a thing is white, it is not black: but it does not follow that if it is not black, it is white: because negation extends further than affirmation. And hence too, that one ought not to do harm to another, which pertains to the negative precepts, extends to more persons, as a primary dictate of reason, than that one ought to do someone a service or kindness. Nevertheless it is a primary dictate of reason that man is a debtor in the point of rendering a service or kindness to those from whom he has received kindness, if he has not yet repaid the debt. Now there are two whose favors no man can sufficiently repay, viz. God and man's father, as stated in _Ethic._ viii, 14.
 Therefore it is that there are only two affirmative precepts; one about the honor due to parents, the other about the celebration of the Sabbath in memory of the Divine favor.
 
-Reply Obj. 2: The reasons for the purely moral precepts are manifest; hence there was no need to add the reason. But some of the precepts include ceremonial matter, or a determination of a general moral precept; thus the first precept includes the determination, "Thou shalt not make a graven thing"; and in the third precept the Sabbath-day is fixed. Consequently there was need to state the reason in each case.
+Reply Obj. 2: The reasons for the purely moral precepts are manifest; hence there was no need to add the reason. But some of the precepts include ceremonial matter, or a determination of a general moral precept; thus the first precept includes the determination, "Thou shalt not make a graven thing"; and in the third precept the
+Sabbath-day is fixed. Consequently there was need to state the reason in each case.
 
 Reply Obj. 3: Generally speaking, men direct their actions to some point of utility. Consequently in those precepts in which it seemed that there would be no useful result, or that some utility might be hindered, it was necessary to add a promise of reward. And since parents are already on the way to depart from us, no benefit is expected from them: wherefore a promise of reward is added to the precept about honoring one's parents. The same applies to the precept forbidding idolatry: since thereby it seemed that men were hindered from receiving the apparent benefit which they think they can get by entering into a compact with the demons.
 
@@ -15299,7 +15539,8 @@ _On the contrary,_ No man can act as a virtuous man acts unless he has the habit
 _I answer that,_ As stated above (Q. 90, A. 3, ad 2), a precept of law has compulsory power. Hence that on which the compulsion of the law is brought to bear, falls directly under the precept of the law.
 Now the law compels through fear of punishment, as stated in _Ethic._ x, 9, because that properly falls under the precept of the law, for which the penalty of the law is inflicted. But Divine law and human law are differently situated as to the appointment of penalties; since the penalty of the law is inflicted only for those things which come under the judgment of the lawgiver; for the law punishes in accordance with the verdict given. Now man, the framer of human law, is competent to judge only of outward acts; because "man seeth those things that appear," according to 1 Kings 16:7: while God alone, the framer of the Divine law, is competent to judge of the inward movements of wills, according to Ps. 7:10: "The searcher of hearts and reins is God."
 
-Accordingly, therefore, we must say that the mode of virtue is in some sort regarded both by human and by Divine law; in some respect it is regarded by the Divine, but not by the human law; and in another way, it is regarded neither by the human nor by the Divine law. Now the mode of virtue consists in three things, as the Philosopher states in _Ethic._ ii. The first is that man should act "knowingly": and this is subject to the judgment of both Divine and human law; because what a man does in ignorance, he does accidentally. Hence according to both human and Divine law, certain things are judged in respect of ignorance to be punishable or pardonable.
+Accordingly, therefore, we must say that the mode of virtue is in some sort regarded both by human and by Divine law; in some respect it is regarded by the Divine, but not by the human law; and in another way, it is regarded neither by the human nor by the Divine law. Now the mode of virtue consists in three things, as the
+Philosopher states in _Ethic._ ii. The first is that man should act "knowingly": and this is subject to the judgment of both Divine and human law; because what a man does in ignorance, he does accidentally. Hence according to both human and Divine law, certain things are judged in respect of ignorance to be punishable or pardonable.
 
 The second point is that a man should act "deliberately," i.e. "from choice, choosing that particular action for its own sake"; wherein a twofold internal movement is implied, of volition and of intention, about which we have spoken above (QQ. 8, 12): and concerning these two, Divine law alone, and not human law, is competent to judge. For human law does not punish the man who wishes to slay, and slays not: whereas the Divine law does, according to Matt. 5:22: "Whosoever is angry with his brother, shall be in danger of the judgment."
 
@@ -15340,7 +15581,8 @@ ELEVENTH ARTICLE [I-II, Q. 100, Art. 11]
 
 Whether It Is Right to Distinguish Other Moral Precepts of the Law Besides the Decalogue?
 
-Objection 1: It would seem that it is wrong to distinguish other moral precepts of the law besides the decalogue. Because, as Our Lord declared (Matt. 22:40), "on these two commandments" of charity "dependeth the whole law and the prophets." But these two commandments are explained by the ten commandments of the decalogue.
+Objection 1: It would seem that it is wrong to distinguish other moral precepts of the law besides the decalogue. Because, as Our Lord declared (Matt. 22:40), "on these two commandments" of charity
+"dependeth the whole law and the prophets." But these two commandments are explained by the ten commandments of the decalogue.
 Therefore there is no need for other moral precepts.
 
 Obj. 2: Further, the moral precepts are distinct from the judicial and ceremonial precepts, as stated above (Q. 99, AA. 3, 4). But the determinations of the general moral precepts belong to the judicial and ceremonial precepts: and the general moral precepts are contained in the decalogue, or are even presupposed to the decalogue, as stated above (A. 3). Therefore it was unsuitable to lay down other moral precepts besides the decalogue.
@@ -15387,7 +15629,8 @@ Reply Obj. 3: The precepts of human law justify man by acquired justice: it is n
 
 QUESTION 101
 
-OF THE CEREMONIAL PRECEPTS IN THEMSELVES (In Four Articles)
+OF THE CEREMONIAL PRECEPTS IN THEMSELVES
+(In Four Articles)
 
 We must now consider the ceremonial precepts: and first we must consider them in themselves; secondly, their cause; thirdly, their duration. Under the first head there are four points of inquiry:
 
@@ -15492,11 +15735,15 @@ Whether the Ceremonies of the Old Law Are Suitably Divided into Sacrifices, Sacr
 Objection 1: It would seem that the ceremonies of the Old Law are unsuitably divided into "sacrifices, sacred things, sacraments, and observances." For the ceremonies of the Old Law foreshadowed Christ.
 But this was done only by the sacrifices, which foreshadowed the sacrifice in which Christ "delivered Himself an oblation and a sacrifice to God" (Eph. 5:2). Therefore none but the sacrifices were ceremonies.
 
-Obj. 2: Further, the Old Law was ordained to the New. But in the New Law the sacrifice is the Sacrament of the Altar. Therefore in the Old Law there should be no distinction between "sacrifices" and "sacraments."
+Obj. 2: Further, the Old Law was ordained to the New. But in the New
+Law the sacrifice is the Sacrament of the Altar. Therefore in the Old
+Law there should be no distinction between "sacrifices" and
+"sacraments."
 
 Obj. 3: Further, a "sacred thing" is something dedicated to God: in which sense the tabernacle and its vessels were said to be consecrated. But all the ceremonial precepts were ordained to the worship of God, as stated above (A. 1). Therefore all ceremonies were sacred things. Therefore "sacred things" should not be taken as a part of the ceremonies.
 
-Obj. 4: Further, "observances" are so called from having to be observed. But all the precepts of the Law had to be observed: for it is written (Deut. 8:11): "Observe [Douay: 'Take heed'] and beware lest at any time thou forget the Lord thy God, and neglect His commandments and judgments and ceremonies." Therefore the "observances" should not be considered as a part of the ceremonies.
+Obj. 4: Further, "observances" are so called from having to be observed. But all the precepts of the Law had to be observed: for it is written (Deut. 8:11): "Observe [Douay: 'Take heed'] and beware lest at any time thou forget the Lord thy God, and neglect His commandments and judgments and ceremonies." Therefore the
+"observances" should not be considered as a part of the ceremonies.
 
 Obj. 5: Further, the solemn festivals are reckoned as part of the ceremonial: since they were a shadow of things to come (Col. 2:16, 17): and the same may be said of the oblations and gifts, as appears from the words of the Apostle (Heb. 9:9): and yet these do not seem to be inclined in any of those mentioned above. Therefore the above division of ceremonies is unsuitable.
 
@@ -15520,7 +15767,8 @@ Reply Obj. 5: Just as the sacrifices were offered in a fixed place, so were they
 
 QUESTION 102
 
-OF THE CAUSES OF THE CEREMONIAL PRECEPTS (In Six Articles)
+OF THE CAUSES OF THE CEREMONIAL PRECEPTS
+(In Six Articles)
 
 We must now consider the causes of the ceremonial precepts: under which head there are six points of inquiry:
 
@@ -15572,9 +15820,12 @@ Obj. 3: Further, if it be a matter of indifference whether a certain thing, cons
 
 _On the contrary,_ Just as the ceremonial precepts foreshadowed Christ, so did the stories of the Old Testament: for it is written (1 Cor. 10:11) that "all (these things) happened to them in figure." Now in the stories of the Old Testament, besides the mystical or figurative, there is the literal sense. Therefore the ceremonial precepts had also literal, besides their figurative causes.
 
-_I answer that,_ As stated above (A. 1), the reason for whatever conduces to an end must be taken from that end. Now the end of the ceremonial precepts was twofold: for they were ordained to the Divine worship, for that particular time, and to the foreshadowing of Christ; just as the words of the prophets regarded the time being in such a way as to be utterances figurative of the time to come, as Jerome says on Osee 1:3. Accordingly the reasons for the ceremonial precepts of the Old Law can be taken in two ways. First, in respect of the Divine worship which was to be observed for that particular time: and these reasons are literal: whether they refer to the shunning of idolatry; or recall certain Divine benefits; or remind men of the Divine excellence; or point out the disposition of mind which was then required in those who worshipped God. Secondly, their reasons can be gathered from the point of view of their being ordained to foreshadow Christ: and thus their reasons are figurative and mystical: whether they be taken from Christ Himself and the Church, which pertains to the allegorical sense; or to the morals of the Christian people, which pertains to the moral sense; or to the state of future glory, in as much as we are brought thereto by Christ, which refers to the anagogical sense.
+_I answer that,_ As stated above (A. 1), the reason for whatever conduces to an end must be taken from that end. Now the end of the ceremonial precepts was twofold: for they were ordained to the Divine worship, for that particular time, and to the foreshadowing of
+Christ; just as the words of the prophets regarded the time being in such a way as to be utterances figurative of the time to come, as Jerome says on Osee 1:3. Accordingly the reasons for the ceremonial precepts of the Old Law can be taken in two ways. First, in respect of the Divine worship which was to be observed for that particular time: and these reasons are literal: whether they refer to the shunning of idolatry; or recall certain Divine benefits; or remind men of the Divine excellence; or point out the disposition of mind which was then required in those who worshipped God. Secondly, their reasons can be gathered from the point of view of their being ordained to foreshadow Christ: and thus their reasons are figurative and mystical: whether they be taken from Christ Himself and the Church, which pertains to the allegorical sense; or to the morals of the Christian people, which pertains to the moral sense; or to the state of future glory, in as much as we are brought thereto by
+Christ, which refers to the anagogical sense.
 
-Reply Obj. 1: Just as the use of metaphorical expressions in Scripture belongs to the literal sense, because the words are employed in order to convey that particular meaning; so also the meaning of those legal ceremonies which commemorated certain Divine benefits, on account of which they were instituted, and of others similar which belonged to that time, does not go beyond the order of literal causes. Consequently when we assert that the cause of the celebration of the Passover was its signification of the delivery from Egypt, or that circumcision was a sign of God's covenant with Abraham, we assign the literal cause.
+Reply Obj. 1: Just as the use of metaphorical expressions in
+Scripture belongs to the literal sense, because the words are employed in order to convey that particular meaning; so also the meaning of those legal ceremonies which commemorated certain Divine benefits, on account of which they were instituted, and of others similar which belonged to that time, does not go beyond the order of literal causes. Consequently when we assert that the cause of the celebration of the Passover was its signification of the delivery from Egypt, or that circumcision was a sign of God's covenant with Abraham, we assign the literal cause.
 
 Reply Obj. 2: This argument would avail if the ceremonial precepts had been given merely as figures of things to come, and not for the purpose of worshipping God then and there.
 
@@ -15680,7 +15931,8 @@ Incense was offered to denote devotion of the heart, which is necessary in the o
 
 FOURTH ARTICLE [I-II, Q. 102, Art. 4]
 
-Whether Sufficient Reason Can Be Assigned for the Ceremonies Pertaining to Holy Things?
+Whether Sufficient Reason Can Be Assigned for the Ceremonies
+Pertaining to Holy Things?
 
 Objection 1: It would seem that no sufficient reason can be assigned for the ceremonies of the Old Law that pertain to holy things. For Paul said (Acts 17:24): "God Who made the world and all things therein; He being Lord of heaven and earth, dwelleth not in temples made by hands." It was therefore unfitting that in the Old Law a tabernacle or temple should be set up for the worship of God.
 
@@ -15733,13 +15985,16 @@ But the inner tabernacle, which was called the Holy of Holies, signified either 
 
 Reply Obj. 5: Worship towards the west was introduced in the Law to the exclusion of idolatry: because all the Gentiles, in reverence to the sun, worshipped towards the east; hence it is written (Ezech. 8:16) that certain men "had their backs towards the temple of the Lord, and their faces to the east, and they adored towards the rising of the sun." Accordingly, in order to prevent this, the tabernacle had the Holy of Holies to westward, that they might adore toward the west. A figurative reason may also be found in the fact that the whole state of the first tabernacle was ordained to foreshadow the death of Christ, which is signified by the west, according to Ps. 67:5: "Who ascendeth unto the west; the Lord is His name."
 
-Reply Obj. 6: Both literal and figurative reasons may be assigned for the things contained in the tabernacle. The literal reason is in connection with the divine worship. And because, as already observed (ad 4), the inner tabernacle, called the Holy of Holies, signified the higher world of spiritual substances, hence that tabernacle contained three things, viz. "the ark of the testament in which was a golden pot that had manna, and the rod of Aaron that had blossomed, and the tables" (Heb. 9:4) on which were written the ten commandments of the Law. Now the ark stood between two "cherubim" that looked one towards the other: and over the ark was a table, called the "propitiatory," raised above the wings of the cherubim, as though it were held up by them; and appearing, to the imagination, to be the very seat of God. For this reason it was called the "propitiatory," as though the people received propitiation thence at the prayers of the high-priest. And so it was held up, so to speak, by the cherubim, in obedience, as it were, to God: while the ark of the testament was like the foot-stool to Him that sat on the propitiatory. These three things denote three things in that higher world: namely, God Who is above all, and incomprehensible to any creature. Hence no likeness of Him was set up; to denote His invisibility. But there was something to represent his seat; since, to wit, the creature, which is beneath God, as the seat under the sitter, is comprehensible. Again in that higher world there are spiritual substances called angels. These are signified by the two cherubim, looking one towards the other, to show that they are at peace with one another, according to Job 25:2: "Who maketh peace in . . . high places." For this reason, too, there was more than one cherub, to betoken the multitude of heavenly spirits, and to prevent their receiving worship from those who had been commanded to worship but one God. Moreover there are, enclosed as it were in that spiritual world, the intelligible types of whatsoever takes place in this world, just as in every cause are enclosed the types of its effects, and in the craftsman the types of the works of his craft. This was betokened by the ark, which represented, by means of the three things it contained, the three things of greatest import in human affairs. These are wisdom, signified by the tables of the testament; the power of governing, betokened by the rod of Aaron; and life, betokened by the manna which was the means of sustenance. Or else these three things signified the three Divine attributes, viz. wisdom, in the tables; power, in the rod; goodness, in the manna--both by reason of its sweetness, and because it was through the goodness of God that it was granted to man, wherefore it was preserved as a memorial of the Divine mercy. Again, these three things were represented in Isaias' vision. For he "saw the Lord sitting upon a throne high and elevated"; and the seraphim standing by; and that the house was filled with the glory of the Lord; wherefrom the seraphim cried out: "All the earth is full of His glory" (Isa. 6:1, 3). And so the images of the seraphim were set up, not to be worshipped, for this was forbidden by the first commandment; but as a sign of their function, as stated above.
+Reply Obj. 6: Both literal and figurative reasons may be assigned for the things contained in the tabernacle. The literal reason is in connection with the divine worship. And because, as already observed (ad 4), the inner tabernacle, called the Holy of Holies, signified the higher world of spiritual substances, hence that tabernacle contained three things, viz. "the ark of the testament in which was a golden pot that had manna, and the rod of Aaron that had blossomed, and the tables" (Heb. 9:4) on which were written the ten commandments of the Law. Now the ark stood between two "cherubim" that looked one towards the other: and over the ark was a table, called the
+"propitiatory," raised above the wings of the cherubim, as though it were held up by them; and appearing, to the imagination, to be the very seat of God. For this reason it was called the "propitiatory," as though the people received propitiation thence at the prayers of the high-priest. And so it was held up, so to speak, by the cherubim, in obedience, as it were, to God: while the ark of the testament was like the foot-stool to Him that sat on the propitiatory. These three things denote three things in that higher world: namely, God Who is above all, and incomprehensible to any creature. Hence no likeness of Him was set up; to denote His invisibility. But there was something to represent his seat; since, to wit, the creature, which is beneath God, as the seat under the sitter, is comprehensible. Again in that higher world there are spiritual substances called angels. These are signified by the two cherubim, looking one towards the other, to show that they are at peace with one another, according to Job 25:2: "Who maketh peace in . . . high places." For this reason, too, there was more than one cherub, to betoken the multitude of heavenly spirits, and to prevent their receiving worship from those who had been commanded to worship but one God. Moreover there are, enclosed as it were in that spiritual world, the intelligible types of whatsoever takes place in this world, just as in every cause are enclosed the types of its effects, and in the craftsman the types of the works of his craft. This was betokened by the ark, which represented, by means of the three things it contained, the three things of greatest import in human affairs. These are wisdom, signified by the tables of the testament; the power of governing, betokened by the rod of Aaron; and life, betokened by the manna which was the means of sustenance. Or else these three things signified the three Divine attributes, viz. wisdom, in the tables; power, in the rod; goodness, in the manna--both by reason of its sweetness, and because it was through the goodness of God that it was granted to man, wherefore it was preserved as a memorial of the Divine mercy. Again, these three things were represented in Isaias' vision. For he "saw the Lord sitting upon a throne high and elevated"; and the seraphim standing by; and that the house was filled with the glory of the Lord; wherefrom the seraphim cried out: "All the earth is full of His glory" (Isa. 6:1, 3). And so the images of the seraphim were set up, not to be worshipped, for this was forbidden by the first commandment; but as a sign of their function, as stated above.
 
-The outer tabernacle, which denotes this present world, also contained three things, viz. the "altar of incense," which was directly opposite the ark; the "table of proposition," with the twelve loaves of proposition on it, which stood on the northern side; and the "candlestick," which was placed towards the south. These three things seem to correspond to the three which were enclosed in the ark; and they represented the same things as the latter, but more clearly: because, in order that wise men, denoted by the priests entering the temple, might grasp the meaning of these types, it was necessary to express them more manifestly than they are in the Divine or angelic mind. Accordingly the candlestick betokened, as a sensible sign thereof, the wisdom which was expressed on the tables (of the Law) in intelligible words. The altar of incense signified the office of the priest, whose duty it was to bring the people to God: and this was signified also by the rod: because on that altar the sweet-smelling incense was burnt, signifying the holiness of the people acceptable to God: for it is written (Apoc. 8:3) that the smoke of the sweet-smelling spices signifies the "justifications of the saints" (cf. Apoc. 19:8). Moreover it was fitting that the dignity of the priesthood should be denoted, in the ark, by the rod, and, in the outer tabernacle, by the altar of incense: because the priest is the mediator between God and the people, governing the people by Divine power, denoted by the rod; and offering to God the fruit of His government, i.e. the holiness of the people, on the altar of incense, so to speak. The table signified the sustenance of life, just as the manna did: but the former, a more general and a coarser kind of nourishment; the latter, a sweeter and more delicate. Again, the candlestick was fittingly placed on the southern side, while the table was placed to the north: because the south is the right-hand side of the world, while the north is the left-hand side, as stated in _De Coelo et Mundo_ ii; and wisdom, like other spiritual goods, belongs to the right hand, while temporal nourishment belongs on the left, according to Prov. 3:16: "In her left hand (are) riches and glory."
+The outer tabernacle, which denotes this present world, also contained three things, viz. the "altar of incense," which was directly opposite the ark; the "table of proposition," with the twelve loaves of proposition on it, which stood on the northern side; and the
+"candlestick," which was placed towards the south. These three things seem to correspond to the three which were enclosed in the ark; and they represented the same things as the latter, but more clearly: because, in order that wise men, denoted by the priests entering the temple, might grasp the meaning of these types, it was necessary to express them more manifestly than they are in the Divine or angelic mind. Accordingly the candlestick betokened, as a sensible sign thereof, the wisdom which was expressed on the tables (of the Law) in intelligible words. The altar of incense signified the office of the priest, whose duty it was to bring the people to God: and this was signified also by the rod: because on that altar the sweet-smelling incense was burnt, signifying the holiness of the people acceptable to God: for it is written (Apoc. 8:3) that the smoke of the sweet-smelling spices signifies the "justifications of the saints" (cf. Apoc. 19:8). Moreover it was fitting that the dignity of the priesthood should be denoted, in the ark, by the rod, and, in the outer tabernacle, by the altar of incense: because the priest is the mediator between God and the people, governing the people by Divine power, denoted by the rod; and offering to God the fruit of His government, i.e. the holiness of the people, on the altar of incense, so to speak. The table signified the sustenance of life, just as the manna did: but the former, a more general and a coarser kind of nourishment; the latter, a sweeter and more delicate. Again, the candlestick was fittingly placed on the southern side, while the table was placed to the north: because the south is the right-hand side of the world, while the north is the left-hand side, as stated in _De Coelo et Mundo_ ii; and wisdom, like other spiritual goods, belongs to the right hand, while temporal nourishment belongs on the left, according to Prov. 3:16: "In her left hand (are) riches and glory."
 And the priestly power is midway between temporal goods and spiritual wisdom; because thereby both spiritual wisdom and temporal goods are dispensed.
 
 Another literal signification may be assigned. For the ark contained the tables of the Law, in order to prevent forgetfulness of the Law, wherefore it is written (Ex. 24:12): "I will give thee two tables of stone, and the Law, and the commandments which I have written: that thou mayest teach them" to the children of Israel. The rod of Aaron was placed there to restrain the people from insubordination to the priesthood of Aaron; wherefore it is written (Num. 17:10): "Carry back the rod of Aaron into the tabernacle of the testimony, that it may be kept there for a token of the rebellious children of Israel."
-The manna was kept in the ark to remind them of the benefit conferred by God on the children of Israel in the desert; wherefore it is written (Ex. 16:32): "Fill a gomor of it, and let it be kept unto generations to come hereafter, that they may know the bread wherewith I fed you in the wilderness." The candlestick was set up to enhance the beauty of the temple, for the magnificence of a house depends on its being well lighted. Now the candlestick had seven branches, as Josephus observes (Antiquit. iii, 7, 8), to signify the seven planets, wherewith the whole world is illuminated. Hence the candlestick was placed towards the south; because for us the course of the planets is from that quarter. The altar of incense was instituted that there might always be in the tabernacle a sweet-smelling smoke; both through respect for the tabernacle, and as a remedy for the stenches arising from the shedding of blood and the slaying of animals. For men despise evil-smelling things as being vile, whereas sweet-smelling things are much appreciated. The table was placed there to signify that the priests who served the temple should take their food in the temple: wherefore, as stated in Matt. 12:4, it was lawful for none but the priests to eat the twelve loaves which were put on the table in memory of the twelve tribes. And the table was not placed in the middle directly in front of the propitiatory, in order to exclude an idolatrous rite: for the Gentiles, on the feasts of the moon, set up a table in front of the idol of the moon, wherefore it is written (Jer. 7:18): "The women knead the dough, to make cakes to the queen of heaven."
+The manna was kept in the ark to remind them of the benefit conferred by God on the children of Israel in the desert; wherefore it is written (Ex. 16:32): "Fill a gomor of it, and let it be kept unto generations to come hereafter, that they may know the bread wherewith I fed you in the wilderness." The candlestick was set up to enhance the beauty of the temple, for the magnificence of a house depends on its being well lighted. Now the candlestick had seven branches, as Josephus observes (Antiquit. iii, 7, 8), to signify the seven planets, wherewith the whole world is illuminated. Hence the candlestick was placed towards the south; because for us the course of the planets is from that quarter. The altar of incense was instituted that there might always be in the tabernacle a sweet-smelling smoke; both through respect for the tabernacle, and as a remedy for the stenches arising from the shedding of blood and the slaying of animals. For men despise evil-smelling things as being vile, whereas sweet-smelling things are much appreciated. The table was placed there to signify that the priests who served the temple should take their food in the temple: wherefore, as stated in Matt. 12:4, it was lawful for none but the priests to eat the twelve loaves which were put on the table in memory of the twelve tribes. And the table was not placed in the middle directly in front of the propitiatory, in order to exclude an idolatrous rite: for the
+Gentiles, on the feasts of the moon, set up a table in front of the idol of the moon, wherefore it is written (Jer. 7:18): "The women knead the dough, to make cakes to the queen of heaven."
 
 In the court outside the tabernacle was the altar of holocausts, on which sacrifices of those things which the people possessed were offered to God: and consequently the people who offered these sacrifices to God by the hands of the priest could be present in the court. But the priests alone, whose function it was to offer the people to God, could approach the inner altar, whereon the very devotion and holiness of the people was offered to God. And this altar was put up outside the tabernacle and in the court, to the exclusion of idolatrous worship: for the Gentiles placed altars inside the temples to offer up sacrifices thereon to idols.
 
@@ -15766,7 +16021,8 @@ Reply Obj. 9: The literal reason for the sanctification of the tabernacle and ve
 Reply Obj. 10: Under the Old Law there were seven temporal solemnities, and one continual solemnity, as may be gathered from Num. 28, 29. There was a continual feast, since the lamb was sacrificed every day, morning and evening: and this continual feast of an abiding sacrifice signified the perpetuity of Divine bliss. Of the temporal feasts the first was that which was repeated every week.
 This was the solemnity of the "Sabbath," celebrated in memory of the work of the creation of the universe. Another solemnity, viz. the "New Moon," was repeated every month, and was observed in memory of the work of the Divine government. For the things of this lower world owe their variety chiefly to the movement of the moon; wherefore this feast was kept at the new moon: and not at the full moon, to avoid the worship of idolaters who used to offer sacrifices to the moon at that particular time. And these two blessings are bestowed in common on the whole human race; and hence they were repeated more frequently.
 
-The other five feasts were celebrated once a year: and they commemorated the benefits which had been conferred especially on that people. For there was the feast of the "Passover" in the first month to commemorate the blessing of being delivered out of Egypt. The feast of "Pentecost" was celebrated fifty days later, to recall the blessing of the giving of the Law. The other three feasts were kept in the seventh month, nearly the whole of which was solemnized by them, just as the seventh day. For on the first of the seventh month was the feast of "Trumpets," in memory of the delivery of Isaac, when Abraham found the ram caught by its horns, which they represented by the horns which they blew. The feast of Trumpets was a kind of invitation whereby they prepared themselves to keep the following feast which was kept on the tenth day. This was the feast of "Expiation," in memory of the blessing whereby, at the prayer of Moses, God forgave the people's sin of worshipping the calf. After this was the feast of "Scenopegia" or of "Tents," which was kept for seven days, to commemorate the blessing of being protected and led by God through the desert, where they lived in tents. Hence during this feast they had to take "the fruits of the fairest tree," i.e. the citron, "and the trees of dense foliage" [*Douay and A. V. and R. V. read: 'Boughs of thick trees'], i.e. the myrtle, which is fragrant, "and the branches of palm-trees, and willows of the brook," which retain their greenness a long time; and these are to be found in the Land of promise; to signify that God had brought them through the arid land of the wilderness to a land of delights. On the eighth day another feast was observed, of "Assembly and Congregation," on which the people collected the expenses necessary for the divine worship: and it signified the uniting of the people and the peace granted to them in the Land of promise.
+The other five feasts were celebrated once a year: and they commemorated the benefits which had been conferred especially on that people. For there was the feast of the "Passover" in the first month to commemorate the blessing of being delivered out of Egypt. The feast of "Pentecost" was celebrated fifty days later, to recall the blessing of the giving of the Law. The other three feasts were kept in the seventh month, nearly the whole of which was solemnized by them, just as the seventh day. For on the first of the seventh month was the feast of "Trumpets," in memory of the delivery of Isaac, when Abraham found the ram caught by its horns, which they represented by the horns which they blew. The feast of Trumpets was a kind of invitation whereby they prepared themselves to keep the following feast which was kept on the tenth day. This was the feast of
+"Expiation," in memory of the blessing whereby, at the prayer of Moses, God forgave the people's sin of worshipping the calf. After this was the feast of "Scenopegia" or of "Tents," which was kept for seven days, to commemorate the blessing of being protected and led by God through the desert, where they lived in tents. Hence during this feast they had to take "the fruits of the fairest tree," i.e. the citron, "and the trees of dense foliage" [*Douay and A. V. and R. V. read: 'Boughs of thick trees'], i.e. the myrtle, which is fragrant, "and the branches of palm-trees, and willows of the brook," which retain their greenness a long time; and these are to be found in the Land of promise; to signify that God had brought them through the arid land of the wilderness to a land of delights. On the eighth day another feast was observed, of "Assembly and Congregation," on which the people collected the expenses necessary for the divine worship: and it signified the uniting of the people and the peace granted to them in the Land of promise.
 
 The figurative reason for these feasts was that the continual sacrifice of the lamb foreshadowed the perpetuity of Christ, Who is the "Lamb of God," according to Heb. 13:8: "Jesus Christ yesterday and today, and the same for ever." The Sabbath signified the spiritual rest bestowed by Christ, as stated in Heb. 4. The Neomenia, which is the beginning of the new moon, signified the enlightening of the primitive Church by Christ's preaching and miracles. The feast of Pentecost signified the Descent of the Holy Ghost on the apostles.
 The feast of Trumpets signified the preaching of the apostles. The feast of Expiation signified the cleansing of the Christian people from sins: and the feast of Tabernacles signified their pilgrimage in this world, wherein they walk by advancing in virtue. The feast of Assembly or Congregation foreshadowed the assembly of the faithful in the kingdom of heaven: wherefore this feast is described as "most holy" (Lev. 23:36). These three feasts followed immediately on one another, because those who expiate their vices should advance in virtue, until they come to see God, as stated in Ps. 83:8. ________________________
@@ -15842,7 +16098,8 @@ Reply Obj. 5: As stated above (ad 4), there was a twofold uncleanness in the Law
 "hyssop," to signify the air, on account of its smell; "scarlet twice dyed," to signify water, for the same reason as purple, on account of the dyes which are taken out of the water: thus denoting the fact that this sacrifice was offered to the Creator of the four elements.
 And since this sacrifice was offered for the sin of idolatry, both "he that burned her," and "he that gathered up the ashes," and "he that sprinkled the water" in which the ashes were placed, were deemed unclean in detestation of that sin, in order to show that whatever was in any way connected with idolatry should be cast aside as being unclean. From this uncleanness they were purified by the mere washing of their clothes; nor did they need to be sprinkled with the water on account of this kind of uncleanness, because otherwise the process would have been unending, since he that sprinkled the water became unclean, so that if he were to sprinkle himself he would remain unclean; and if another were to sprinkle him, that one would have become unclean, and in like manner, whoever might sprinkle him, and so on indefinitely.
 
-The figurative reason of this sacrifice was that the red cow signified Christ in respect of his assumed weakness, denoted by the female sex; while the color of the cow designated the blood of His Passion. And the "red cow was of full age," because all Christ's works are perfect, "in which there" was "no blemish"; "and which" had "not carried the yoke," because Christ was innocent, nor did He carry the yoke of sin. It was commanded to be taken to Moses, because they blamed Him for transgressing the law of Moses by breaking the Sabbath. And it was commanded to be delivered "to Eleazar the priest," because Christ was delivered into the hands of the priests to be slain. It was immolated "without the camp," because Christ "suffered outside the gate" (Heb. 13:12). And the priest dipped "his finger in her blood," because the mystery of Christ's Passion should be considered and imitated.
+The figurative reason of this sacrifice was that the red cow signified Christ in respect of his assumed weakness, denoted by the female sex; while the color of the cow designated the blood of His Passion. And the "red cow was of full age," because all Christ's works are perfect, "in which there" was "no blemish"; "and which" had "not carried the yoke," because Christ was innocent, nor did He carry the yoke of sin. It was commanded to be taken to Moses, because they blamed Him for transgressing the law of Moses by breaking the
+Sabbath. And it was commanded to be delivered "to Eleazar the priest," because Christ was delivered into the hands of the priests to be slain. It was immolated "without the camp," because Christ "suffered outside the gate" (Heb. 13:12). And the priest dipped "his finger in her blood," because the mystery of Christ's Passion should be considered and imitated.
 
 It was sprinkled "over against . . . the tabernacle," which denotes the synagogue, to signify either the condemnation of the unbelieving Jews, or the purification of believers; and this "seven times," in token either of the seven gifts of the Holy Ghost, or of the seven days wherein all time is comprised. Again, all things that pertain to the Incarnation of Christ should be burnt with fire, i.e. they should be understood spiritually; for the "skin" and "flesh" signified Christ's outward works; the "blood" denoted the subtle inward force which quickened His external deeds; the "dung" betokened His weariness, His thirst, and all such like things pertaining to His weakness. Three things were added, viz. "cedar-wood," which denotes the height of hope or contemplation; "hyssop," in token of humility or faith; "scarlet twice dyed," which denotes twofold charity; for it is by these three that we should cling to Christ suffering. The ashes of this burning were gathered by "a man that is clean," because the relics of the Passion came into the possession of the Gentiles, who were not guilty of Christ's death. The ashes were put into water for the purpose of expiation, because Baptism receives from Christ's Passion the power of washing away sins. The priest who immolated and burned the cow, and he who burned, and he who gathered together the ashes, were unclean, as also he that sprinkled the water: either because the Jews became unclean through putting Christ to death, whereby our sins are expiated; and this, until the evening, i.e. until the end of the world, when the remnants of Israel will be converted; or else because they who handle sacred things with a view to the cleansing of others contract certain uncleannesses, as Gregory says (Pastor. ii, 5); and this until the evening, i.e. until the end of this life.
 
@@ -15875,7 +16132,9 @@ In order that they might be revered, special ornate vestments were appointed for
 Secondly, he had a purple tunic; round the bottom of which were placed "little bells" and "pomegranates of violet, and purple, and scarlet twice dyed." Thirdly, he had the ephod, which covered his shoulders and his breast down to the girdle; and it was made of gold, and violet and purple, and scarlet twice dyed and twisted linen: and on his shoulders he bore two onyx stones, on which were graven the names of the children of Israel. Fourthly, he had the rational, made of the same material; it was square in shape, and was worn on the breast, and was fastened to the ephod. On this rational there were twelve precious stones set in four rows, on which also were graven the names of the children of Israel, in token that the priest bore the burden of the whole people, since he bore their names on his shoulders; and that it was his duty ever to think of their welfare, since he wore them on his breast, bearing them in his heart, so to speak. And the Lord commanded the "Doctrine and Truth" to be put in the rational: for certain matters regarding moral and dogmatic truth were written on it. The Jews indeed pretend that on the rational was placed a stone which changed color according to the various things which were about to happen to the children of Israel: and this they call the "Truth and Doctrine." Fifthly, he wore a belt or girdle made of the four colors mentioned above. Sixthly, there was the tiara or mitre which was made of linen. Seventhly, there was the golden plate which hung over his forehead; on it was inscribed the Lord's name.
 Eighthly, there were "the linen breeches to cover the flesh of their nakedness," when they went up to the sanctuary or altar. Of these eight vestments the lesser priests had four, viz. the linen tunic and breeches, the belt and the tiara.
 
-According to some, the literal reason for these vestments was that they denoted the disposition of the terrestrial globe; as though the high-priest confessed himself to be the minister of the Creator of the world, wherefore it is written (Wis. 18:24): "In the robe" of Aaron "was the whole world" described. For the linen breeches signified the earth out of which the flax grows. The surrounding belt signified the ocean which surrounds the earth. The violet tunic denoted the air by its color: its little bells betoken the thunder; the pomegranates, the lightning. The ephod, by its many colors, signified the starry heaven; the two onyx stones denoted the two hemispheres, or the sun and moon. The twelve precious stones on the breast are the twelve signs of the zodiac: and they are said to have been placed on the rational because in heaven are the types (_rationes_) of earthly things, according to Job 38:33: "Dost thou know the order of heaven, and canst thou set down the reason (_rationem_) thereof on the earth?" The turban or tiara signified the empyrean: the golden plate was a token of God, the governor of the universe.
+According to some, the literal reason for these vestments was that they denoted the disposition of the terrestrial globe; as though the high-priest confessed himself to be the minister of the Creator of the world, wherefore it is written (Wis. 18:24): "In the robe" of Aaron "was the whole world" described. For the linen breeches signified the earth out of which the flax grows. The surrounding belt signified the ocean which surrounds the earth. The violet tunic denoted the air by its color: its little bells betoken the thunder; the pomegranates, the lightning. The ephod, by its many colors, signified the starry heaven; the two onyx stones denoted the two hemispheres, or the sun and moon. The twelve precious stones on the breast are the twelve signs of the zodiac: and they are said to have been placed on the rational because in heaven are the types
+(_rationes_) of earthly things, according to Job 38:33: "Dost thou know the order of heaven, and canst thou set down the reason
+(_rationem_) thereof on the earth?" The turban or tiara signified the empyrean: the golden plate was a token of God, the governor of the universe.
 
 The figurative reason is evident. Because bodily stains or defects wherefrom the priests had to be immune, signify the various vices and sins from which they should be free. Thus it is forbidden that he should be blind, i.e. he ought not to be ignorant: he must not be lame, i.e. vacillating and uncertain of purpose: that he must have "a little, or a great, or a crooked nose," i.e. that he should not, from lack of discretion, exceed in one direction or in another, or even exercise some base occupation: for the nose signifies discretion, because it discerns odors. It is forbidden that he should have "a broken foot" or "hand," i.e. he should not lose the power of doing good works or of advancing in virtue. He is rejected, too, if he have a swelling either in front or behind [Vulg.: 'if he be crook-backed']: by which is signified too much love of earthly things: if he be blear-eyed, i.e. if his mind is darkened by carnal affections: for running of the eyes is caused by a flow of matter. He is also rejected if he had "a pearl in his eye," i.e. if he presumes in his own estimation that he is clothed in the white robe of righteousness. Again, he is rejected "if he have a continued scab," i.e. lustfulness of the flesh: also, if he have "a dry scurf," which covers the body without giving pain, and is a blemish on the comeliness of the members; which denotes avarice. Lastly, he is rejected "if he have a rupture" or hernia; through baseness rending his heart, though it appear not in his deeds.
 
@@ -15922,7 +16181,8 @@ If, however, we speak of bodily uncleanness, consisting in some kind of corrupti
 With regard to blood and fat, they were forbidden to partake of those of any animals whatever without exception. Blood was forbidden, both in order to avoid cruelty, that they might abhor the shedding of human blood, as stated above (A. 3, ad 8); and in order to shun idolatrous rites whereby it was customary for men to collect the blood and to gather together around it for a banquet in honor of the idols, to whom they held the blood to be most acceptable. Hence the Lord commanded the blood to be poured out and to be covered with earth (Lev. 17:13). For the same reason they were forbidden to eat animals that had been suffocated or strangled: because the blood of these animals would not be separated from the body: or because this form of death is very painful to the victim; and the Lord wished to withdraw them from cruelty even in regard to irrational animals, so as to be less inclined to be cruel to other men, through being used to be kind to beasts. They were forbidden to eat the fat: both because idolaters ate it in honor of their gods; and because it used to be burnt in honor of God; and, again, because blood and fat are not nutritious, which is the cause assigned by Rabbi Moses (Doct.
 Perplex. iii). The reason why they were forbidden to eat the sinews is given in Gen. 32:32, where it is stated that "the children of Israel . . . eat not the sinew . . . because he touched the sinew of" Jacob's "thigh and it shrank."
 
-The figurative reason for these things is that all these animals signified certain sins, in token of which those animals were prohibited. Hence Augustine says (Contra Faustum iv, 7): "If the swine and lamb be called in question, both are clean by nature, because all God's creatures are good: yet the lamb is clean, and the pig is unclean in a certain signification. Thus if you speak of a foolish, and of a wise man, each of these expressions is clean considered in the nature of the sound, letters and syllables of which it is composed: but in signification, the one is clean, the other unclean." The animal that chews the cud and has a divided hoof, is clean in signification. Because division of the hoof is a figure of the two Testaments: or of the Father and Son: or of the two natures in Christ: of the distinction of good and evil. While chewing the cud signifies meditation on the Scriptures and a sound understanding thereof; and whoever lacks either of these is spiritually unclean. In like manner those fish that have scales and fins are clean in signification. Because fins signify the heavenly or contemplative life; while scales signify a life of trials, each of which is required for spiritual cleanness. Of birds certain kinds were forbidden. In the eagle which flies at a great height, pride is forbidden: in the griffon which is hostile to horses and men, cruelty of powerful men is prohibited. The osprey, which feeds on very small birds, signifies those who oppress the poor. The kite, which is full of cunning, denotes those who are fraudulent in their dealings. The vulture, which follows an army, expecting to feed on the carcases of the slain, signifies those who like others to die or to fight among themselves that they may gain thereby. Birds of the raven kind signify those who are blackened by their lusts; or those who lack kindly feelings, for the raven did not return when once it had been let loose from the ark. The ostrich which, though a bird, cannot fly, and is always on the ground, signifies those who fight for God's cause, and at the same time are taken up with worldly business. The owl, which sees clearly at night, but cannot see in the daytime, denotes those who are clever in temporal affairs, but dull in spiritual matters. The gull, which both flies in the air and swims in the water, signifies those who are partial both to Circumcision and to Baptism: or else it denotes those who would fly by contemplation, yet dwell in the waters of sensual delights. The hawk, which helps men to seize the prey, is a figure of those who assist the strong to prey on the poor. The screech-owl, which seeks its food by night but hides by day, signifies the lustful man who seeks to lie hidden in his deeds of darkness. The cormorant, so constituted that it can stay a long time under water, denotes the glutton who plunges into the waters of pleasure. The ibis is an African bird with a long beak, and feeds on snakes; and perhaps it is the same as the stork: it signifies the envious man, who refreshes himself with the ills of others, as with snakes. The swan is bright in color, and by the aid of its long neck extracts its food from deep places on land or water: it may denote those who seek earthly profit though an external brightness of virtue. The bittern is a bird of the East: it has a long beak, and its jaws are furnished with follicules, wherein it stores its food at first, after a time proceeding to digest it: it is a figure of the miser, who is excessively careful in hoarding up the necessaries of life. The coot [*Douay: _porphyrion._ St. Thomas' description tallies with the coot or moorhen: though of course he is mistaken about the feet differing from one another.] has this peculiarity apart from other birds, that it has a webbed foot for swimming, and a cloven foot for walking: for it swims like a duck in the water, and walks like a partridge on land: it drinks only when it bites, since it dips all its food in water: it is a figure of a man who will not take advice, and does nothing but what is soaked in the water of his own will. The heron [*Vulg.: _herodionem_], commonly called a falcon, signifies those whose "feet are swift to shed blood" (Ps. 13:3). The plover [*Here, again, the Douay translators transcribed from the Vulgate: _charadrion;_ _charadrius_ is the generic name for all plovers.], which is a garrulous bird, signifies the gossip. The hoopoe, which builds its nest on dung, feeds on foetid ordure, and whose song is like a groan, denotes worldly grief which works death in those who are unclean. The bat, which flies near the ground, signifies those who being gifted with worldly knowledge, seek none but earthly things. Of fowls and quadrupeds those alone were permitted which have the hind-legs longer than the forelegs, so that they can leap: whereas those were forbidden which cling rather to the earth: because those who abuse the doctrine of the four Evangelists, so that they are not lifted up thereby, are reputed unclean. By the prohibition of blood, fat and nerves, we are to understand the forbidding of cruelty, lust, and bravery in committing sin.
+The figurative reason for these things is that all these animals signified certain sins, in token of which those animals were prohibited. Hence Augustine says (Contra Faustum iv, 7): "If the swine and lamb be called in question, both are clean by nature, because all God's creatures are good: yet the lamb is clean, and the pig is unclean in a certain signification. Thus if you speak of a foolish, and of a wise man, each of these expressions is clean considered in the nature of the sound, letters and syllables of which it is composed: but in signification, the one is clean, the other unclean." The animal that chews the cud and has a divided hoof, is clean in signification. Because division of the hoof is a figure of the two Testaments: or of the Father and Son: or of the two natures in Christ: of the distinction of good and evil. While chewing the cud signifies meditation on the Scriptures and a sound understanding thereof; and whoever lacks either of these is spiritually unclean. In like manner those fish that have scales and fins are clean in signification. Because fins signify the heavenly or contemplative life; while scales signify a life of trials, each of which is required for spiritual cleanness. Of birds certain kinds were forbidden. In the eagle which flies at a great height, pride is forbidden: in the griffon which is hostile to horses and men, cruelty of powerful men is prohibited. The osprey, which feeds on very small birds, signifies those who oppress the poor. The kite, which is full of cunning, denotes those who are fraudulent in their dealings. The vulture, which follows an army, expecting to feed on the carcases of the slain, signifies those who like others to die or to fight among themselves that they may gain thereby. Birds of the raven kind signify those who are blackened by their lusts; or those who lack kindly feelings, for the raven did not return when once it had been let loose from the ark. The ostrich which, though a bird, cannot fly, and is always on the ground, signifies those who fight for God's cause, and at the same time are taken up with worldly business. The owl, which sees clearly at night, but cannot see in the daytime, denotes those who are clever in temporal affairs, but dull in spiritual matters. The gull, which both flies in the air and swims in the water, signifies those who are partial both to Circumcision and to Baptism: or else it denotes those who would fly by contemplation, yet dwell in the waters of sensual delights. The hawk, which helps men to seize the prey, is a figure of those who assist the strong to prey on the poor. The screech-owl, which seeks its food by night but hides by day, signifies the lustful man who seeks to lie hidden in his deeds of darkness. The cormorant, so constituted that it can stay a long time under water, denotes the glutton who plunges into the waters of pleasure. The ibis is an African bird with a long beak, and feeds on snakes; and perhaps it is the same as the stork: it signifies the envious man, who refreshes himself with the ills of others, as with snakes. The swan is bright in color, and by the aid of its long neck extracts its food from deep places on land or water: it may denote those who seek earthly profit though an external brightness of virtue. The bittern is a bird of the East: it has a long beak, and its jaws are furnished with follicules, wherein it stores its food at first, after a time proceeding to digest it: it is a figure of the miser, who is excessively careful in hoarding up the necessaries of life. The coot [*Douay: _porphyrion._ St. Thomas' description tallies with the coot or moorhen: though of course he is mistaken about the feet differing from one another.] has this peculiarity apart from other birds, that it has a webbed foot for swimming, and a cloven foot for walking: for it swims like a duck in the water, and walks like a partridge on land: it drinks only when it bites, since it dips all its food in water: it is a figure of a man who will not take advice, and does nothing but what is soaked in the water of his own will. The heron [*Vulg.: _herodionem_], commonly called a falcon, signifies those whose "feet are swift to shed blood" (Ps. 13:3). The plover [*Here, again, the Douay translators transcribed from the Vulgate: _charadrion;_ _charadrius_ is the generic name for all plovers.], which is a garrulous bird, signifies the gossip. The hoopoe, which builds its nest on dung, feeds on foetid ordure, and whose song is like a groan, denotes worldly grief which works death in those who are unclean. The bat, which flies near the ground, signifies those who being gifted with worldly knowledge, seek none but earthly things. Of fowls and quadrupeds those alone were permitted which have the hind-legs longer than the forelegs, so that they can leap: whereas those were forbidden which cling rather to the earth: because those who abuse the doctrine of the four
+Evangelists, so that they are not lifted up thereby, are reputed unclean. By the prohibition of blood, fat and nerves, we are to understand the forbidding of cruelty, lust, and bravery in committing sin.
 
 Reply Obj. 2: Men were wont to eat plants and other products of the soil even before the deluge: but the eating of flesh seems to have been introduced after the deluge; for it is written (Gen. 9:3): "Even as the green herbs have I delivered . . . all" flesh "to you." The reason for this was that the eating of the products of the soil savors rather of a simple life; whereas the eating of flesh savors of delicate and over-careful living. For the soil gives birth to the herb of its own accord; and such like products of the earth may be had in great quantities with very little effort: whereas no small trouble is necessary either to rear or to catch an animal.
 Consequently God being wishful to bring His people back to a more simple way of living, forbade them to eat many kinds of animals, but not those things that are produced by the soil. Another reason may be that animals were offered to idols, while the products of the soil were not.
@@ -15953,7 +16213,8 @@ The figurative reason for these things is that the necessities of life should no
 
 Reply Obj. 9: All these minglings were forbidden in agriculture; literally, in detestation of idolatry. For the Egyptians in worshipping the stars employed various combinations of seeds, animals and garments, in order to represent the various connections of the stars. Or else all these minglings were forbidden in detestation of the unnatural vice.
 
-They have, however, a figurative reason. For the prohibition: "Thou shalt not sow thy field with different seeds," is to be understood, in the spiritual sense, of the prohibition to sow strange doctrine in the Church, which is a spiritual vineyard. Likewise "the field," i.e. the Church, must not be sown "with different seeds," i.e. with Catholic and heretical doctrines. Neither is it allowed to plough "with an ox and an ass together"; thus a fool should not accompany a wise man in preaching, for one would hinder the other.
+They have, however, a figurative reason. For the prohibition: "Thou shalt not sow thy field with different seeds," is to be understood, in the spiritual sense, of the prohibition to sow strange doctrine in the Church, which is a spiritual vineyard. Likewise "the field," i.e. the Church, must not be sown "with different seeds," i.e. with
+Catholic and heretical doctrines. Neither is it allowed to plough "with an ox and an ass together"; thus a fool should not accompany a wise man in preaching, for one would hinder the other.
 
 Reply Obj. 10: [*The Reply to the Tenth Objection is lacking in the codices. The solution given here is found in some editions, and was supplied by Nicolai.] Silver and gold were reasonably forbidden (Deut. 7) not as though they were not subject to the power of man, but because, like the idols themselves, all materials out of which idols were made, were anathematized as hateful in God's sight. This is clear from the same chapter, where we read further on (Deut. 7:26): "Neither shalt thou bring anything of the idol into thy house, lest thou become an anathema like it." Another reason was lest, by taking silver and gold, they should be led by avarice into idolatry to which the Jews were inclined. The other precept (Deut. 23) about covering up excretions, was just and becoming, both for the sake of bodily cleanliness; and in order to keep the air wholesome; and by reason of the respect due to the tabernacle of the covenant which stood in the midst of the camp, wherein the Lord was said to dwell; as is clearly set forth in the same passage, where after expressing the command, the reason thereof is at once added, to wit: "For the Lord thy God walketh in the midst of thy camp, to deliver thee, and to give up thy enemies to thee, and let thy camp be holy (i.e. clean), and let no uncleanness appear therein." The figurative reason for this precept, according to Gregory (Moral. xxxi), is that sins which are the fetid excretions of the mind should be covered over by repentance, that we may become acceptable to God, according to Ps. 31:1: "Blessed are they whose iniquities are forgiven, and whose sins are covered." Or else according to a gloss, that we should recognize the unhappy condition of human nature, and humbly cover and purify the stains of a puffed-up and proud spirit in the deep furrow of self-examination.
 
@@ -15965,7 +16226,8 @@ The spiritual reason for these things is that priests should be entirely free fr
 
 QUESTION 103
 
-OF THE DURATION OF THE CEREMONIAL PRECEPTS (In Four Articles)
+OF THE DURATION OF THE CEREMONIAL PRECEPTS
+(In Four Articles)
 
 We must now consider the duration of the ceremonial precepts: under which head there are four points of inquiry:
 
@@ -16055,13 +16317,15 @@ In this state of the Blessed, then, nothing in regard to worship of God will be 
 
 Reply Obj. 1: The Old Law is said to be "for ever" simply and absolutely, as regards its moral precepts; but as regards the ceremonial precepts it lasts for even in respect of the reality which those ceremonies foreshadowed.
 
-Reply Obj. 2: The mystery of the redemption of the human race was fulfilled in Christ's Passion: hence Our Lord said then: "It is consummated" (John 19:30). Consequently the prescriptions of the Law must have ceased then altogether through their reality being fulfilled. As a sign of this, we read that at the Passion of Christ "the veil of the temple was rent" (Matt. 27:51). Hence, before Christ's Passion, while Christ was preaching and working miracles, the Law and the Gospel were concurrent, since the mystery of Christ had already begun, but was not as yet consummated. And for this reason Our Lord, before His Passion, commanded the leper to observe the legal ceremonies.
+Reply Obj. 2: The mystery of the redemption of the human race was fulfilled in Christ's Passion: hence Our Lord said then: "It is consummated" (John 19:30). Consequently the prescriptions of the Law must have ceased then altogether through their reality being fulfilled. As a sign of this, we read that at the Passion of Christ "the veil of the temple was rent" (Matt. 27:51). Hence, before
+Christ's Passion, while Christ was preaching and working miracles, the Law and the Gospel were concurrent, since the mystery of Christ had already begun, but was not as yet consummated. And for this reason Our Lord, before His Passion, commanded the leper to observe the legal ceremonies.
 
 Reply Obj. 3: The literal reasons already given (Q. 102) for the ceremonies refer to the divine worship, which was founded on faith in that which was to come. Hence, at the advent of Him Who was to come, both that worship ceased, and all the reasons referring thereto.
 
 Reply Obj. 4: The faith of Abraham was commended in that he believed in God's promise concerning his seed to come, in which all nations were to blessed. Wherefore, as long as this seed was yet to come, it was necessary to make profession of Abraham's faith by means of circumcision. But now that it is consummated, the same thing needs to be declared by means of another sign, viz. Baptism, which, in this respect, took the place of circumcision, according to the saying of the Apostle (Col. 2:11, 12): "You are circumcised with circumcision not made by hand, in despoiling of the body of the flesh, but in the circumcision of Christ, buried with Him in Baptism."
 
-As to the sabbath, which was a sign recalling the first creation, its place is taken by the "Lord's Day," which recalls the beginning of the new creature in the Resurrection of Christ. In like manner other solemnities of the Old Law are supplanted by new solemnities: because the blessings vouchsafed to that people, foreshadowed the favors granted us by Christ. Hence the feast of the Passover gave place to the feast of Christ's Passion and Resurrection: the feast of Pentecost when the Old Law was given, to the feast of Pentecost on which was given the Law of the living spirit: the feast of the New Moon, to Lady Day, when appeared the first rays of the sun, i.e.
+As to the sabbath, which was a sign recalling the first creation, its place is taken by the "Lord's Day," which recalls the beginning of the new creature in the Resurrection of Christ. In like manner other solemnities of the Old Law are supplanted by new solemnities: because the blessings vouchsafed to that people, foreshadowed the favors granted us by Christ. Hence the feast of the Passover gave place to the feast of Christ's Passion and Resurrection: the feast of
+Pentecost when the Old Law was given, to the feast of Pentecost on which was given the Law of the living spirit: the feast of the New Moon, to Lady Day, when appeared the first rays of the sun, i.e.
 Christ, by the fulness of grace: the feast of Trumpets, to the feasts of the Apostles: the feast of Expiation, to the feasts of Martyrs and Confessors: the feast of Tabernacles, to the feast of the Church Dedication: the feast of the Assembly and Collection, to feast of the Angels, or else to the feast of All Hallows. ________________________
 
 FOURTH ARTICLE [I-II, Q. 103, Art. 4]
@@ -16076,12 +16340,14 @@ Obj. 3: Further, the commands of the apostles did not lead men into sin. But it 
 
 _On the contrary,_ The Apostle says (Gal. 5:2): "If you be circumcised, Christ shall profit you nothing." But nothing save mortal sin hinders us from receiving Christ's fruit. Therefore since Christ's Passion it is a mortal sin to be circumcised, or to observe the other legal ceremonies.
 
-_I answer that,_ All ceremonies are professions of faith, in which the interior worship of God consists. Now man can make profession of his inward faith, by deeds as well as by words: and in either profession, if he make a false declaration, he sins mortally. Now, though our faith in Christ is the same as that of the fathers of old; yet, since they came before Christ, whereas we come after Him, the same faith is expressed in different words, by us and by them. For by them was it said: "Behold a virgin shall conceive and bear a son," where the verbs are in the future tense: whereas we express the same by means of verbs in the past tense, and say that she "conceived and bore." In like manner the ceremonies of the Old Law betokened Christ as having yet to be born and to suffer: whereas our sacraments signify Him as already born and having suffered. Consequently, just as it would be a mortal sin now for anyone, in making a profession of faith, to say that Christ is yet to be born, which the fathers of old said devoutly and truthfully; so too it would be a mortal sin now to observe those ceremonies which the fathers of old fulfilled with devotion and fidelity. Such is the teaching of Augustine (Contra Faust. xix, 16), who says: "It is no longer promised that He shall be born, shall suffer and rise again, truths of which their sacraments were a kind of image: but it is declared that He is already born, has suffered and risen again; of which our sacraments, in which Christians share, are the actual representation."
+_I answer that,_ All ceremonies are professions of faith, in which the interior worship of God consists. Now man can make profession of his inward faith, by deeds as well as by words: and in either profession, if he make a false declaration, he sins mortally. Now, though our faith in Christ is the same as that of the fathers of old; yet, since they came before Christ, whereas we come after Him, the same faith is expressed in different words, by us and by them. For by them was it said: "Behold a virgin shall conceive and bear a son," where the verbs are in the future tense: whereas we express the same by means of verbs in the past tense, and say that she "conceived and bore." In like manner the ceremonies of the Old Law betokened Christ as having yet to be born and to suffer: whereas our sacraments signify Him as already born and having suffered. Consequently, just as it would be a mortal sin now for anyone, in making a profession of faith, to say that Christ is yet to be born, which the fathers of old said devoutly and truthfully; so too it would be a mortal sin now to observe those ceremonies which the fathers of old fulfilled with devotion and fidelity. Such is the teaching of Augustine (Contra Faust. xix, 16), who says: "It is no longer promised that He shall be born, shall suffer and rise again, truths of which their sacraments were a kind of image: but it is declared that He is already born, has suffered and risen again; of which our sacraments, in which
+Christians share, are the actual representation."
 
 Reply Obj. 1: On this point there seems to have been a difference of opinion between Jerome and Augustine. For Jerome (Super Galat. ii, 11, seqq.) distinguished two periods of time. One was the time previous to Christ's Passion, during which the legal ceremonies were neither dead, since they were obligatory, and did expiate in their own fashion; nor deadly, because it was not sinful to observe them.
 But immediately after Christ's Passion they began to be not only dead, so as no longer to be either effectual or binding; but also deadly, so that whoever observed them was guilty of mortal sin. Hence he maintained that after the Passion the apostles never observed the legal ceremonies in real earnest; but only by a kind of pious pretense, lest, to wit, they should scandalize the Jews and hinder their conversion. This pretense, however, is to be understood, not as though they did not in reality perform those actions, but in the sense that they performed them without the mind to observe the ceremonies of the Law: thus a man might cut away his foreskin for health's sake, not with the intention of observing legal circumcision.
 
-But since it seems unbecoming that the apostles, in order to avoid scandal, should have hidden things pertaining to the truth of life and doctrine, and that they should have made use of pretense, in things pertaining to the salvation of the faithful; therefore Augustine (Epist. lxxxii) more fittingly distinguished three periods of time. One was the time that preceded the Passion of Christ, during which the legal ceremonies were neither deadly nor dead: another period was after the publication of the Gospel, during which the legal ceremonies are both dead and deadly. The third is a middle period, viz. from the Passion of Christ until the publication of the Gospel, during which the legal ceremonies were dead indeed, because they had neither effect nor binding force; but were not deadly, because it was lawful for the Jewish converts to Christianity to observe them, provided they did not put their trust in them so as to hold them to be necessary unto salvation, as though faith in Christ could not justify without the legal observances. On the other hand, there was no reason why those who were converted from heathendom to Christianity should observe them. Hence Paul circumcised Timothy, who was born of a Jewish mother; but was unwilling to circumcise Titus, who was of heathen nationality.
+But since it seems unbecoming that the apostles, in order to avoid scandal, should have hidden things pertaining to the truth of life and doctrine, and that they should have made use of pretense, in things pertaining to the salvation of the faithful; therefore
+Augustine (Epist. lxxxii) more fittingly distinguished three periods of time. One was the time that preceded the Passion of Christ, during which the legal ceremonies were neither deadly nor dead: another period was after the publication of the Gospel, during which the legal ceremonies are both dead and deadly. The third is a middle period, viz. from the Passion of Christ until the publication of the Gospel, during which the legal ceremonies were dead indeed, because they had neither effect nor binding force; but were not deadly, because it was lawful for the Jewish converts to Christianity to observe them, provided they did not put their trust in them so as to hold them to be necessary unto salvation, as though faith in Christ could not justify without the legal observances. On the other hand, there was no reason why those who were converted from heathendom to Christianity should observe them. Hence Paul circumcised Timothy, who was born of a Jewish mother; but was unwilling to circumcise Titus, who was of heathen nationality.
 
 The reason why the Holy Ghost did not wish the converted Jews to be debarred at once from observing the legal ceremonies, while converted heathens were forbidden to observe the rites of heathendom, was in order to show that there is a difference between these rites. For heathenish ceremonial was rejected as absolutely unlawful, and as prohibited by God for all time; whereas the legal ceremonial ceased as being fulfilled through Christ's Passion, being instituted by God as a figure of Christ.
 
@@ -16096,7 +16362,8 @@ We must therefore follow the third opinion, and hold that these foods were forbi
 
 QUESTION 104
 
-OF THE JUDICIAL PRECEPTS (In Four Articles)
+OF THE JUDICIAL PRECEPTS
+(In Four Articles)
 
 We must now consider the judicial precepts: and first of all we shall consider them in general; in the second place we shall consider their reasons. Under the first head there are four points of inquiry:
 
@@ -16111,7 +16378,8 @@ ________________________
 
 FIRST ARTICLE [I-II, Q. 104, Art. 1]
 
-Whether the Judicial Precepts Were Those Which Directed Man in Relation to His Neighbor?
+Whether the Judicial Precepts Were Those Which Directed Man in
+Relation to His Neighbor?
 
 Objection 1: It would seem that the judicial precepts were not those which directed man in his relations to his neighbor. For judicial precepts take their name from _judgment._ But there are many things that direct man as to his neighbor, which are not subordinate to judgment. Therefore the judicial precepts were not those which directed man in his relations to his neighbor.
 
@@ -16201,7 +16469,8 @@ Reply Obj. 3: The Law alludes to the division of the judicial precepts in the ve
 
 QUESTION 105
 
-OF THE REASON FOR THE JUDICIAL PRECEPTS (In Four Articles)
+OF THE REASON FOR THE JUDICIAL PRECEPTS
+(In Four Articles)
 
 We must now consider the reason for the judicial precepts: under which head there are four points of inquiry:
 
@@ -16251,7 +16520,8 @@ Reply Obj. 5: That right was not given to the king by Divine institution: rather
 
 SECOND ARTICLE [I-II, Q. 105, Art. 2]
 
-Whether the Judicial Precepts Were Suitably Framed As to the Relations of One Man with Another?
+Whether the Judicial Precepts Were Suitably Framed As to the
+Relations of One Man with Another?
 
 Objection 1: It would seem that the judicial precepts were not suitably framed as regards the relations of one man with another.
 Because men cannot live together in peace, if one man takes what belongs to another. But this seems to have been approved by the Law: since it is written (Deut. 23:24): "Going into thy neighbor's vineyard, thou mayest eat as many grapes as thou pleasest." Therefore the Old Law did not make suitable provisions for man's peace.
@@ -16358,7 +16628,8 @@ Obj. 6: Further, no man should profit by his own fault. But it is a man's fault 
 
 _On the contrary,_ Divine Wisdom declares (Prov. 8:8): "All my words are just, there is nothing wicked nor perverse in them."
 
-_I answer that,_ Man's relations with foreigners are twofold: peaceful, and hostile: and in directing both kinds of relation the Law contained suitable precepts. For the Jews were offered three opportunities of peaceful relations with foreigners. First, when foreigners passed through their land as travelers. Secondly, when they came to dwell in their land as newcomers. And in both these respects the Law made kind provision in its precepts: for it is written (Ex. 22:21): "Thou shalt not molest a stranger (_advenam_)"; and again (Ex. 22:9): "Thou shalt not molest a stranger (_peregrino_)." Thirdly, when any foreigners wished to be admitted entirely to their fellowship and mode of worship. With regard to these a certain order was observed. For they were not at once admitted to citizenship: just as it was law with some nations that no one was deemed a citizen except after two or three generations, as the Philosopher says (Polit. iii, 1). The reason for this was that if foreigners were allowed to meddle with the affairs of a nation as soon as they settled down in its midst, many dangers might occur, since the foreigners not yet having the common good firmly at heart might attempt something hurtful to the people. Hence it was that the Law prescribed in respect of certain nations that had close relations with the Jews (viz., the Egyptians among whom they were born and educated, and the Idumeans, the children of Esau, Jacob's brother), that they should be admitted to the fellowship of the people after the third generation; whereas others (with whom their relations had been hostile, such as the Ammonites and Moabites) were never to be admitted to citizenship; while the Amalekites, who were yet more hostile to them, and had no fellowship of kindred with them, were to be held as foes in perpetuity: for it is written (Ex. 17:16): "The war of the Lord shall be against Amalec from generation to generation."
+_I answer that,_ Man's relations with foreigners are twofold: peaceful, and hostile: and in directing both kinds of relation the Law contained suitable precepts. For the Jews were offered three opportunities of peaceful relations with foreigners. First, when foreigners passed through their land as travelers. Secondly, when they came to dwell in their land as newcomers. And in both these respects the Law made kind provision in its precepts: for it is written (Ex. 22:21): "Thou shalt not molest a stranger (_advenam_)"; and again (Ex. 22:9): "Thou shalt not molest a stranger
+(_peregrino_)." Thirdly, when any foreigners wished to be admitted entirely to their fellowship and mode of worship. With regard to these a certain order was observed. For they were not at once admitted to citizenship: just as it was law with some nations that no one was deemed a citizen except after two or three generations, as the Philosopher says (Polit. iii, 1). The reason for this was that if foreigners were allowed to meddle with the affairs of a nation as soon as they settled down in its midst, many dangers might occur, since the foreigners not yet having the common good firmly at heart might attempt something hurtful to the people. Hence it was that the Law prescribed in respect of certain nations that had close relations with the Jews (viz., the Egyptians among whom they were born and educated, and the Idumeans, the children of Esau, Jacob's brother), that they should be admitted to the fellowship of the people after the third generation; whereas others (with whom their relations had been hostile, such as the Ammonites and Moabites) were never to be admitted to citizenship; while the Amalekites, who were yet more hostile to them, and had no fellowship of kindred with them, were to be held as foes in perpetuity: for it is written (Ex. 17:16): "The war of the Lord shall be against Amalec from generation to generation."
 
 In like manner with regard to hostile relations with foreigners, the Law contained suitable precepts. For, in the first place, it commanded that war should be declared for a just cause: thus it is commanded (Deut. 20:10) that when they advanced to besiege a city, they should at first make an offer of peace. Secondly, it enjoined that when once they had entered on a war they should undauntedly persevere in it, putting their trust in God. And in order that they might be the more heedful of this command, it ordered that on the approach of battle the priest should hearten them by promising them God's aid. Thirdly, it prescribed the removal of whatever might prove an obstacle to the fight, and that certain men, who might be in the way, should be sent home. Fourthly, it enjoined that they should use moderation in pursuing the advantage of victory, by sparing women and children, and by not cutting down fruit-trees of that country.
 
@@ -16370,7 +16641,8 @@ Reply Obj. 2: As the Philosopher says (Polit. iii, 3), a man is said to be a cit
 
 Reply Obj. 3: It was not the intention of the Law to sanction the acceptance of usury from strangers, but only to tolerate it on account of the proneness of the Jews to avarice; and in order to promote an amicable feeling towards those out of whom they made a profit.
 
-Reply Obj. 4: A distinction was observed with regard to hostile cities. For some of them were far distant, and were not among those which had been promised to them. When they had taken these cities, they killed all the men who had fought against God's people; whereas the women and children were spared. But in the neighboring cities which had been promised to them, all were ordered to be slain, on account of their former crimes, to punish which God sent the Israelites as executor of Divine justice: for it is written (Deut. 9:5) "because they have done wickedly, they are destroyed at thy coming in." The fruit-trees were commanded to be left untouched, for the use of the people themselves, to whom the city with its territory was destined to be subjected.
+Reply Obj. 4: A distinction was observed with regard to hostile cities. For some of them were far distant, and were not among those which had been promised to them. When they had taken these cities, they killed all the men who had fought against God's people; whereas the women and children were spared. But in the neighboring cities which had been promised to them, all were ordered to be slain, on account of their former crimes, to punish which God sent the
+Israelites as executor of Divine justice: for it is written (Deut. 9:5) "because they have done wickedly, they are destroyed at thy coming in." The fruit-trees were commanded to be left untouched, for the use of the people themselves, to whom the city with its territory was destined to be subjected.
 
 Reply Obj. 5: The builder of a new house, the planter of a vineyard, the newly married husband, were excluded from fighting, for two reasons. First, because man is wont to give all his affection to those things which he has lately acquired, or is on the point of having, and consequently he is apt to dread the loss of these above other things. Wherefore it was likely enough that on account of this affection they would fear death all the more, and be so much the less brave in battle. Secondly, because, as the Philosopher says (Phys. ii, 5), "it is a misfortune for a man if he is prevented from obtaining something good when it is within his grasp." And so lest the surviving relations should be the more grieved at the death of these men who had not entered into the possession of the good things prepared for them; and also lest the people should be horror-stricken at the sight of their misfortune: these men were taken away from the danger of death by being removed from the battle.
 
@@ -16426,7 +16698,8 @@ Reply Obj. 6: The Lord forbade them to marry strange women on account of the dan
 
 Reply Obj. 7: As Chrysostom says (Hom. xlviii super Matth.), "because death was an unmitigated evil for the Jews, who did everything with a view to the present life, it was ordained that children should be born to the dead man through his brother: thus affording a certain mitigation to his death. It was not, however, ordained that any other than his brother or one next of kin should marry the wife of the deceased, because" the offspring of this union "would not be looked upon as that of the deceased: and moreover, a stranger would not be under the obligation to support the household of the deceased, as his brother would be bound to do from motives of justice on account of his relationship." Hence it is evident that in marrying the wife of his dead brother, he took his dead brother's place.
 
-Reply Obj. 8: The Law permitted a wife to be divorced, not as though it were just absolutely speaking, but on account of the Jews' hardness of heart, as Our Lord declared (Matt. 19:8). Of this, however, we must speak more fully in the treatise on Matrimony (Supp., Q. 67).
+Reply Obj. 8: The Law permitted a wife to be divorced, not as though it were just absolutely speaking, but on account of the Jews' hardness of heart, as Our Lord declared (Matt. 19:8). Of this, however, we must speak more fully in the treatise on Matrimony
+(Supp., Q. 67).
 
 Reply Obj. 9: Wives break their conjugal faith by adultery, both easily, for motives of pleasure, and hiddenly, since "the eye of the adulterer observeth darkness" (Job 24:15). But this does not apply to a son in respect of his father, or to a servant in respect of his master: because the latter infidelity is not the result of the lust of pleasure, but rather of malice: nor can it remain hidden like the infidelity of an adulterous woman. ________________________
 
@@ -16552,7 +16825,8 @@ Reply Obj. 4: Since Christ said at the very outset of the preaching of the Gospe
 
 QUESTION 107
 
-OF THE NEW LAW AS COMPARED WITH THE OLD (In Four Articles)
+OF THE NEW LAW AS COMPARED WITH THE OLD
+(In Four Articles)
 
 We must now consider the New Law as compared with the Old: under which head there are four points of inquiry:
 
@@ -16570,7 +16844,8 @@ Whether the New Law Is Distinct from the Old Law?
 
 Objection 1: It would seem that the New Law is not distinct from the Old. Because both these laws were given to those who believe in God: since "without faith it is impossible to please God," according to Heb. 11:6. But the faith of olden times and of nowadays is the same, as the gloss says on Matt. 21:9. Therefore the law is the same also.
 
-Obj. 2: Further, Augustine says (Contra Adamant. Manich. discip. xvii) that "there is little difference between the Law and Gospel" [*The 'little difference' refers to the Latin words 'timor' and 'amor']--"fear and love." But the New and Old Laws cannot be differentiated in respect of these two things: since even the Old Law comprised precepts of charity: "Thou shalt love thy neighbor" (Lev. 19:18), and: "Thou shalt love the Lord thy God" (Deut. 6:5). In like manner neither can they differ according to the other difference which Augustine assigns (Contra Faust. iv, 2), viz. that "the Old Testament contained temporal promises, whereas the New Testament contains spiritual and eternal promises": since even the New Testament contains temporal promises, according to Mk. 10:30: He shall receive "a hundred times as much . . . in this time, houses and brethren," etc.: while in the Old Testament they hoped in promises spiritual and eternal, according to Heb. 11:16: "But now they desire a better, that is to say, a heavenly country," which is said of the patriarchs. Therefore it seems that the New Law is not distinct from the Old.
+Obj. 2: Further, Augustine says (Contra Adamant. Manich. discip. xvii) that "there is little difference between the Law and Gospel" [*The 'little difference' refers to the Latin words 'timor' and 'amor']--"fear and love." But the New and Old Laws cannot be differentiated in respect of these two things: since even the Old Law comprised precepts of charity: "Thou shalt love thy neighbor" (Lev. 19:18), and: "Thou shalt love the Lord thy God" (Deut. 6:5). In like manner neither can they differ according to the other difference which Augustine assigns (Contra Faust. iv, 2), viz. that "the Old Testament contained temporal promises, whereas the New Testament contains spiritual and eternal promises": since even the New
+Testament contains temporal promises, according to Mk. 10:30: He shall receive "a hundred times as much . . . in this time, houses and brethren," etc.: while in the Old Testament they hoped in promises spiritual and eternal, according to Heb. 11:16: "But now they desire a better, that is to say, a heavenly country," which is said of the patriarchs. Therefore it seems that the New Law is not distinct from the Old.
 
 Obj. 3: Further, the Apostle seems to distinguish both laws by calling the Old Law "a law of works," and the New Law "a law of faith" (Rom. 3:27). But the Old Law was also a law of faith, according to Heb. 11:39: "All were [Vulg.: 'All these being'] approved by the testimony of faith," which he says of the fathers of the Old Testament. In like manner the New Law is a law of works: since it is written (Matt. 5:44): "Do good to them that hate you"; and (Luke 22:19): "Do this for a commemoration of Me." Therefore the New Law is not distinct from the Old.
 
@@ -16644,7 +16919,8 @@ Obj. 3: Further, who holds the container holds the contents. If, therefore, the 
 _On the contrary,_ As expressed in Ezech. 1:16, there was "a wheel in the midst of a wheel," i.e. "the New Testament within the Old," according to Gregory's exposition.
 
 _I answer that,_ One thing may be contained in another in two ways.
-First, actually; as a located thing is in a place. Secondly, virtually; as an effect in its cause, or as the complement in that which is incomplete; thus a genus contains its species, and a seed contains the whole tree, virtually. It is in this way that the New Law is contained in the Old: for it has been stated (A. 1) that the New Law is compared to the Old as perfect to imperfect. Hence Chrysostom, expounding Mk. 4:28, "The earth of itself bringeth forth fruit, first the blade, then the ear, afterwards the full corn in the ear," expresses himself as follows: "He brought forth first the blade, i.e. the Law of Nature; then the ear, i.e. the Law of Moses; lastly, the full corn, i.e. the Law of the Gospel." Hence then the New Law is in the Old as the corn in the ear.
+First, actually; as a located thing is in a place. Secondly, virtually; as an effect in its cause, or as the complement in that which is incomplete; thus a genus contains its species, and a seed contains the whole tree, virtually. It is in this way that the New Law is contained in the Old: for it has been stated (A. 1) that the New Law is compared to the Old as perfect to imperfect. Hence
+Chrysostom, expounding Mk. 4:28, "The earth of itself bringeth forth fruit, first the blade, then the ear, afterwards the full corn in the ear," expresses himself as follows: "He brought forth first the blade, i.e. the Law of Nature; then the ear, i.e. the Law of Moses; lastly, the full corn, i.e. the Law of the Gospel." Hence then the New Law is in the Old as the corn in the ear.
 
 Reply Obj. 1: Whatsoever is set down in the New Testament explicitly and openly as a point of faith, is contained in the Old Testament as a matter of belief, but implicitly, under a figure. And accordingly, even as to those things which we are bound to believe, the New Law is contained in the Old.
 
@@ -16666,7 +16942,8 @@ Obj. 3: The more one has to do, the more difficult it is. But the New Law is som
 _On the contrary,_ It is written (Matt. 11:28): "Come to Me, all you that labor and are burdened": which words are expounded by Hilary thus: "He calls to Himself all those that labor under the difficulty of observing the Law, and are burdened with the sins of this world."
 And further on He says of the yoke of the Gospel: "For My yoke is sweet and My burden light." Therefore the New Law is a lighter burden than the Old.
 
-_I answer that,_ A twofold difficulty may attach to works of virtue with which the precepts of the Law are concerned. One is on the part of the outward works, which of themselves are, in a way, difficult and burdensome. And in this respect the Old Law is a much heavier burden than the New: since the Old Law by its numerous ceremonies prescribed many more outward acts than the New Law, which, in the teaching of Christ and the apostles, added very few precepts to those of the natural law; although afterwards some were added, through being instituted by the holy Fathers. Even in these Augustine says that moderation should be observed, lest good conduct should become a burden to the faithful. For he says in reply to the queries of Januarius (Ep. lv) that, "whereas God in His mercy wished religion to be a free service rendered by the public solemnization of a small number of most manifest sacraments, certain persons make it a slave's burden; so much so that the state of the Jews who were subject to the sacraments of the Law, and not to the presumptuous devices of man, was more tolerable."
+_I answer that,_ A twofold difficulty may attach to works of virtue with which the precepts of the Law are concerned. One is on the part of the outward works, which of themselves are, in a way, difficult and burdensome. And in this respect the Old Law is a much heavier burden than the New: since the Old Law by its numerous ceremonies prescribed many more outward acts than the New Law, which, in the teaching of Christ and the apostles, added very few precepts to those of the natural law; although afterwards some were added, through being instituted by the holy Fathers. Even in these Augustine says that moderation should be observed, lest good conduct should become a burden to the faithful. For he says in reply to the queries of
+Januarius (Ep. lv) that, "whereas God in His mercy wished religion to be a free service rendered by the public solemnization of a small number of most manifest sacraments, certain persons make it a slave's burden; so much so that the state of the Jews who were subject to the sacraments of the Law, and not to the presumptuous devices of man, was more tolerable."
 
 The other difficulty attaches to works of virtue as to interior acts: for instance, that a virtuous deed be done with promptitude and pleasure. It is this difficulty that virtue solves: because to act thus is difficult for a man without virtue: but through virtue it becomes easy for him. In this respect the precepts of the New Law are more burdensome than those of the Old; because the New Law prohibits certain interior movements of the soul, which were not expressly forbidden in the Old Law in all cases, although they were forbidden in some, without, however, any punishment being attached to the prohibition. Now this is very difficult to a man without virtue: thus even the Philosopher states (Ethic. v, 9) that it is easy to do what a righteous man does; but that to do it in the same way, viz. with pleasure and promptitude, is difficult to a man who is not righteous.
 Accordingly we read also (1 John 5:3) that "His commandments are not heavy": which words Augustine expounds by saying that "they are not heavy to the man that loveth; whereas they are a burden to him that loveth not."
@@ -16675,12 +16952,14 @@ Reply Obj. 1: The passage quoted speaks expressly of the difficulty of the New L
 
 Reply Obj. 2: The tribulations suffered by those who observe the New Law are not imposed by the Law itself. Moreover they are easily borne, on account of the love in which the same Law consists: since, as Augustine says (De Verb. Dom., Serm. lxx), "love makes light and nothing of things that seem arduous and beyond our power."
 
-Reply Obj. 3: The object of these additions to the precepts of the Old Law was to render it easier to do what it prescribed, as Augustine states [*De Serm. Dom. in Monte i, 17, 21; xix, 23, 26].
+Reply Obj. 3: The object of these additions to the precepts of the Old Law was to render it easier to do what it prescribed, as
+Augustine states [*De Serm. Dom. in Monte i, 17, 21; xix, 23, 26].
 Accordingly this does not prove that the New Law is more burdensome, but rather that it is a lighter burden. ________________________
 
 QUESTION 108
 
-OF THOSE THINGS THAT ARE CONTAINED IN THE NEW LAW (In Four Articles)
+OF THOSE THINGS THAT ARE CONTAINED IN THE NEW LAW
+(In Four Articles)
 
 We must now consider those things that are contained in the New Law: under which head there are four points of inquiry:
 
@@ -16708,12 +16987,14 @@ Obj. 3: Further, all external acts are understood as referable to the hand, just
 _On the contrary,_ Through the New Law, men are made "children of light": wherefore it is written (John 12:36): "Believe in the light that you may be the children of light." Now it is becoming that children of the light should do deeds of light and cast aside deeds of darkness, according to Eph. 5:8: "You were heretofore darkness, but now light in the Lord. Walk . . . as children of the light."
 Therefore the New Law had to forbid certain external acts and prescribe others.
 
-_I answer that,_ As stated above (Q. 106, AA. 1, 2), the New Law consists chiefly in the grace of the Holy Ghost, which is shown forth by faith that worketh through love. Now men become receivers of this grace through God's Son made man, Whose humanity grace filled first, and thence flowed forth to us. Hence it is written (John 1:14): "The Word was made flesh," and afterwards: "full of grace and truth"; and further on: "Of His fulness we all have received, and grace for grace." Hence it is added that "grace and truth came by Jesus Christ." Consequently it was becoming that the grace which flows from the incarnate Word should be given to us by means of certain external sensible objects; and that from this inward grace, whereby the flesh is subjected to the Spirit, certain external works should ensue.
+_I answer that,_ As stated above (Q. 106, AA. 1, 2), the New Law consists chiefly in the grace of the Holy Ghost, which is shown forth by faith that worketh through love. Now men become receivers of this grace through God's Son made man, Whose humanity grace filled first, and thence flowed forth to us. Hence it is written (John 1:14): "The Word was made flesh," and afterwards: "full of grace and truth"; and further on: "Of His fulness we all have received, and grace for grace." Hence it is added that "grace and truth came by Jesus
+Christ." Consequently it was becoming that the grace which flows from the incarnate Word should be given to us by means of certain external sensible objects; and that from this inward grace, whereby the flesh is subjected to the Spirit, certain external works should ensue.
 
 Accordingly external acts may have a twofold connection with grace.
 In the first place, as leading in some way to grace. Such are the sacramental acts which are instituted in the New Law, e.g. Baptism, the Eucharist, and the like.
 
-In the second place there are those external acts which ensue from the promptings of grace: and herein we must observe a difference. For there are some which are necessarily in keeping with, or in opposition to inward grace consisting in faith that worketh through love. Such external works are prescribed or forbidden in the New Law; thus confession of faith is prescribed, and denial of faith is forbidden; for it is written (Matt. 10:32, 33) "(Every one) that shall confess Me before men, I will also confess him before My Father . . . But he that shall deny Me before men, I will also deny him before My Father." On the other hand, there are works which are not necessarily opposed to, or in keeping with faith that worketh through love. Such works are not prescribed or forbidden in the New Law, by virtue of its primitive institution; but have been left by the Lawgiver, i.e. Christ, to the discretion of each individual. And so to each one it is free to decide what he should do or avoid; and to each superior, to direct his subjects in such matters as regards what they must do or avoid. Wherefore also in this respect the Gospel is called the "law of liberty" [*Cf. Reply Obj. 2]: since the Old Law decided many points and left few to man to decide as he chose.
+In the second place there are those external acts which ensue from the promptings of grace: and herein we must observe a difference. For there are some which are necessarily in keeping with, or in opposition to inward grace consisting in faith that worketh through love. Such external works are prescribed or forbidden in the New Law; thus confession of faith is prescribed, and denial of faith is forbidden; for it is written (Matt. 10:32, 33) "(Every one) that shall confess Me before men, I will also confess him before My Father . . . But he that shall deny Me before men, I will also deny him before My Father." On the other hand, there are works which are not necessarily opposed to, or in keeping with faith that worketh through love. Such works are not prescribed or forbidden in the New Law, by virtue of its primitive institution; but have been left by the
+Lawgiver, i.e. Christ, to the discretion of each individual. And so to each one it is free to decide what he should do or avoid; and to each superior, to direct his subjects in such matters as regards what they must do or avoid. Wherefore also in this respect the Gospel is called the "law of liberty" [*Cf. Reply Obj. 2]: since the Old Law decided many points and left few to man to decide as he chose.
 
 Reply Obj. 1: The kingdom of God consists chiefly in internal acts: but as a consequence all things that are essential to internal acts belong also to the kingdom of God. Thus if the kingdom of God is internal righteousness, peace, and spiritual joy, all external acts that are incompatible with righteousness, peace, and spiritual joy, are in opposition to the kingdom of God; and consequently should be forbidden in the Gospel of the kingdom. On the other hand, those things that are indifferent as regards the aforesaid, for instance, to eat of this or that food, are not part of the kingdom of God; wherefore the Apostle says before the words quoted: "The kingdom of God is not meat and drink."
 
@@ -16752,7 +17033,9 @@ Reply Obj. 2: In the sacraments of the New Law grace is bestowed, which cannot b
 
 Reply Obj. 3: Our Lord gave the apostles those precepts not as ceremonial observances, but as moral statutes: and they can be understood in two ways. First, following Augustine (De Consensu Evang. 30), as being not commands but permissions. For He permitted them to set forth to preach without scrip or stick, and so on, since they were empowered to accept their livelihood from those to whom they preached: wherefore He goes on to say: "For the laborer is worthy of his hire." Nor is it a sin, but a work of supererogation for a preacher to take means of livelihood with him, without accepting supplies from those to whom he preaches; as Paul did (1 Cor. 9:4, seqq.).
 
-Secondly, according to the explanation of other holy men, they may be considered as temporal commands laid upon the apostles for the time during which they were sent to preach in Judea before Christ's Passion. For the disciples, being yet as little children under Christ's care, needed to receive some special commands from Christ, such as all subjects receive from their superiors: and especially so, since they were to be accustomed little by little to renounce the care of temporalities, so as to become fitted for the preaching of the Gospel throughout the whole world. Nor must we wonder if He established certain fixed modes of life, as long as the state of the Old Law endured and the people had not as yet achieved the perfect liberty of the Spirit. These statutes He abolished shortly before His Passion, as though the disciples had by their means become sufficiently practiced. Hence He said (Luke 22:35, 36) "When I sent you without purse and scrip and shoes, did you want anything? But they said: Nothing. Then said He unto them: But now, he that hath a purse, let him take it, and likewise a scrip." Because the time of perfect liberty was already at hand, when they would be left entirely to their own judgment in matters not necessarily connected with virtue.
+Secondly, according to the explanation of other holy men, they may be considered as temporal commands laid upon the apostles for the time during which they were sent to preach in Judea before Christ's
+Passion. For the disciples, being yet as little children under
+Christ's care, needed to receive some special commands from Christ, such as all subjects receive from their superiors: and especially so, since they were to be accustomed little by little to renounce the care of temporalities, so as to become fitted for the preaching of the Gospel throughout the whole world. Nor must we wonder if He established certain fixed modes of life, as long as the state of the Old Law endured and the people had not as yet achieved the perfect liberty of the Spirit. These statutes He abolished shortly before His Passion, as though the disciples had by their means become sufficiently practiced. Hence He said (Luke 22:35, 36) "When I sent you without purse and scrip and shoes, did you want anything? But they said: Nothing. Then said He unto them: But now, he that hath a purse, let him take it, and likewise a scrip." Because the time of perfect liberty was already at hand, when they would be left entirely to their own judgment in matters not necessarily connected with virtue.
 
 Reply Obj. 4: Judicial precepts also, are not essential to virtue in respect of any particular determination, but only in regard to the common notion of justice. Consequently Our Lord left the judicial precepts to the discretion of those who were to have spiritual or temporal charge of others. But as regards the judicial precepts of the Old Law, some of them He explained, because they were misunderstood by the Pharisees, as we shall state later on (A. 3, ad
 2).
@@ -16849,7 +17132,8 @@ TREATISE ON GRACE (QQ. 109-114) ________________________
 
 QUESTION 109
 
-OF THE NECESSITY OF GRACE (In Ten Articles)
+OF THE NECESSITY OF GRACE
+(In Ten Articles)
 
 We must now consider the exterior principle of human acts, i.e. God, in so far as, through grace, we are helped by Him to do right: and, first, we must consider the grace of God; secondly, its cause; thirdly, its effects.
 
@@ -16899,7 +17183,8 @@ Now every form bestowed on created things by God has power for a determined act,
 Hence we must say that for the knowledge of any truth whatsoever man needs Divine help, that the intellect may be moved by God to its act.
 But he does not need a new light added to his natural light, in order to know the truth in all things, but only in some that surpass his natural knowledge. And yet at times God miraculously instructs some by His grace in things that can be known by natural reason, even as He sometimes brings about miraculously what nature can do.
 
-Reply Obj. 1: Every truth by whomsoever spoken is from the Holy Ghost as bestowing the natural light, and moving us to understand and speak the truth, but not as dwelling in us by sanctifying grace, or as bestowing any habitual gift superadded to nature. For this only takes place with regard to certain truths that are known and spoken, and especially in regard to such as pertain to faith, of which the Apostle speaks.
+Reply Obj. 1: Every truth by whomsoever spoken is from the Holy Ghost as bestowing the natural light, and moving us to understand and speak the truth, but not as dwelling in us by sanctifying grace, or as bestowing any habitual gift superadded to nature. For this only takes place with regard to certain truths that are known and spoken, and especially in regard to such as pertain to faith, of which the
+Apostle speaks.
 
 Reply Obj. 2: The material sun sheds its light outside us; but the intelligible Sun, Who is God, shines within us. Hence the natural light bestowed upon the soul is God's enlightenment, whereby we are enlightened to see what pertains to natural knowledge; and for this there is required no further knowledge, but only for such things as surpass natural knowledge.
 
@@ -16914,7 +17199,8 @@ Objection 1: It would seem that man can wish and do good without grace. For that
 Obj. 2: Further, man has more power over what is according to his nature than over what is beyond his nature. Now sin is against his nature, as Damascene says (De Fide Orth. ii, 30); whereas deeds of virtue are according to his nature, as stated above (Q. 71, A. 1).
 Therefore since man can sin of himself he can wish and do good.
 
-Obj. 3: Further, the understanding's good is truth, as the Philosopher says (Ethic. vi, 2). Now the intellect can of itself know truth, even as every other thing can work its own operation of itself. Therefore, much more can man, of himself, do and wish good.
+Obj. 3: Further, the understanding's good is truth, as the
+Philosopher says (Ethic. vi, 2). Now the intellect can of itself know truth, even as every other thing can work its own operation of itself. Therefore, much more can man, of himself, do and wish good.
 
 _On the contrary,_ The Apostle says (Rom. 9:16): "It is not of him that willeth," namely, to will, "nor of him that runneth," namely to run, "but of God that showeth mercy." And Augustine says (De Corrept. et Gratia ii) that "without grace men do nothing good when they either think or wish or love or act."
 
@@ -16955,7 +17241,8 @@ Whether Man Without Grace and by His Own Natural Powers Can Fulfil the Commandme
 
 Objection 1: It would seem that man without grace, and by his own natural powers, can fulfil the commandments of the Law. For the Apostle says (Rom. 2:14) that "the Gentiles who have not the law, do by nature those things that are of the Law." Now what a man does naturally he can do of himself without grace. Hence a man can fulfil the commandments of the Law without grace.
 
-Obj. 2: Further, Jerome says (Expos. Cathol. Fide [*Symboli Explanatio ad Damasum, among the supposititious works of St. Jerome: now ascribed to Pelagius]) that "they are anathema who say God has laid impossibilities upon man." Now what a man cannot fulfil by himself is impossible to him. Therefore a man can fulfil all the commandments of himself.
+Obj. 2: Further, Jerome says (Expos. Cathol. Fide [*Symboli
+Explanatio ad Damasum, among the supposititious works of St. Jerome: now ascribed to Pelagius]) that "they are anathema who say God has laid impossibilities upon man." Now what a man cannot fulfil by himself is impossible to him. Therefore a man can fulfil all the commandments of himself.
 
 Obj. 3: Further, of all the commandments of the Law, the greatest is this, "Thou shalt love the Lord thy God with thy whole heart" (Matt. 27:37). Now man with his natural endowments can fulfil this command by loving God above all things, as stated above (A. 3). Therefore man can fulfil all the commandments of the Law without grace.
 
@@ -16965,7 +17252,8 @@ _I answer that,_ There are two ways of fulfilling the commandments of the Law. T
 
 Reply Obj. 1: As Augustine says (De Spir. et Lit. xxvii), "do not be disturbed at his saying that they do by nature those things that are of the Law; for the Spirit of grace works this, in order to restore in us the image of God, after which we were naturally made."
 
-Reply Obj. 2: What we can do with the Divine assistance is not altogether impossible to us; according to the Philosopher (Ethic. iii, 3): "What we can do through our friends, we can do, in some sense, by ourselves." Hence Jerome [*Symboli Explanatio ad Damasum, among the supposititious works of St. Jerome: now ascribed to Pelagius] concedes that "our will is in such a way free that we must confess we still require God's help."
+Reply Obj. 2: What we can do with the Divine assistance is not altogether impossible to us; according to the Philosopher (Ethic. iii, 3): "What we can do through our friends, we can do, in some sense, by ourselves." Hence Jerome [*Symboli Explanatio ad Damasum, among the supposititious works of St. Jerome: now ascribed to
+Pelagius] concedes that "our will is in such a way free that we must confess we still require God's help."
 
 Reply Obj. 3: Man cannot, with his purely natural endowments, fulfil the precept of the love of God, as stated above (A. 3). ________________________
 
@@ -16982,14 +17270,17 @@ Much more, therefore, may man attain to life everlasting by his natural endowmen
 
 _On the contrary,_ The Apostle says (Rom. 6:23): "The grace of God is life everlasting." And as a gloss says, this is said "that we may understand that God, of His own mercy, leads us to everlasting life."
 
-_I answer that,_ Acts conducing to an end must be proportioned to the end. But no act exceeds the proportion of its active principle; and hence we see in natural things, that nothing can by its operation bring about an effect which exceeds its active force, but only such as is proportionate to its power. Now everlasting life is an end exceeding the proportion of human nature, as is clear from what we have said above (Q. 5, A. 5). Hence man, by his natural endowments, cannot produce meritorious works proportionate to everlasting life; and for this a higher force is needed, viz. the force of grace. And thus without grace man cannot merit everlasting life; yet he can perform works conducing to a good which is natural to man, as "to toil in the fields, to drink, to eat, or to have friends," and the like, as Augustine says in his third Reply to the Pelagians [*Hypognosticon iii, among the spurious works of St. Augustine].
+_I answer that,_ Acts conducing to an end must be proportioned to the end. But no act exceeds the proportion of its active principle; and hence we see in natural things, that nothing can by its operation bring about an effect which exceeds its active force, but only such as is proportionate to its power. Now everlasting life is an end exceeding the proportion of human nature, as is clear from what we have said above (Q. 5, A. 5). Hence man, by his natural endowments, cannot produce meritorious works proportionate to everlasting life; and for this a higher force is needed, viz. the force of grace. And thus without grace man cannot merit everlasting life; yet he can perform works conducing to a good which is natural to man, as "to toil in the fields, to drink, to eat, or to have friends," and the like, as Augustine says in his third Reply to the Pelagians
+[*Hypognosticon iii, among the spurious works of St. Augustine].
 
 Reply Obj. 1: Man, by his will, does works meritorious of everlasting life; but as Augustine says, in the same book, for this it is necessary that the will of man should be prepared with grace by God.
 
 Reply Obj. 2: As the gloss upon Rom. 6:23, "The grace of God is life everlasting," says, "It is certain that everlasting life is meted to good works; but the works to which it is meted, belong to God's grace." And it has been said (A. 4), that to fulfil the commandments of the Law, in their due way, whereby their fulfilment may be meritorious, requires grace.
 
 Reply Obj. 3: This objection has to do with the natural end of man.
-Now human nature, since it is nobler, can be raised by the help of grace to a higher end, which lower natures can nowise reach; even as a man who can recover his health by the help of medicines is better disposed to health than one who can nowise recover it, as the Philosopher observes (De Coelo ii, 12). ________________________
+Now human nature, since it is nobler, can be raised by the help of grace to a higher end, which lower natures can nowise reach; even as a man who can recover his health by the help of medicines is better disposed to health than one who can nowise recover it, as the
+Philosopher observes (De Coelo ii, 12).
+________________________
 
 SIXTH ARTICLE [I, Q. 109, Art. 6]
 
@@ -17026,7 +17317,8 @@ Objection 1: It would seem that man can rise from sin without the help of grace.
 
 Obj. 2: Further, sin is opposed to virtue as illness to health, as stated above (Q. 71, A. 1, ad 3). Now, man, by force of his nature, can rise from illness to health, without the external help of medicine, since there still remains in him the principle of life, from which the natural operation proceeds. Hence it seems that, with equal reason, man may be restored by himself, and return from the state of sin to the state of justice without the help of external grace.
 
-Obj. 3: Further, every natural thing can return by itself to the act befitting its nature, as hot water returns by itself to its natural coldness, and a stone cast upwards returns by itself to its natural movement. Now a sin is an act against nature, as is clear from Damascene (De Fide Orth. ii, 30). Hence it seems that man by himself can return from sin to the state of justice.
+Obj. 3: Further, every natural thing can return by itself to the act befitting its nature, as hot water returns by itself to its natural coldness, and a stone cast upwards returns by itself to its natural movement. Now a sin is an act against nature, as is clear from
+Damascene (De Fide Orth. ii, 30). Hence it seems that man by himself can return from sin to the state of justice.
 
 _On the contrary,_ The Apostle says (Gal. 2:21; Cf. Gal. 3:21): "For if there had been a law given which could give life--then Christ died in vain," i.e. to no purpose. Hence with equal reason, if man has a nature, whereby he can he justified, "Christ died in vain," i.e. to no purpose. But this cannot fittingly be said. Therefore by himself he cannot be justified, i.e. he cannot return from a state of sin to a state of justice.
 
@@ -17112,7 +17404,8 @@ Reply Obj. 3: As Augustine says (De Natura et Gratia xliii) [*Cf. De Correp. et 
 
 QUESTION 110
 
-OF THE GRACE OF GOD AS REGARDS ITS ESSENCE (In Four Articles)
+OF THE GRACE OF GOD AS REGARDS ITS ESSENCE
+(In Four Articles)
 
 We must now consider the grace of God as regards its essence; and under this head there are four points of inquiry:
 
@@ -17225,7 +17518,8 @@ Reply Obj. 4: Since the powers of the soul are natural properties following upon
 
 QUESTION 111
 
-OF THE DIVISION OF GRACE (In Five Articles)
+OF THE DIVISION OF GRACE
+(In Five Articles)
 
 We must now consider the division of grace; under which head there are five points of inquiry:
 
@@ -17241,13 +17535,15 @@ We must now consider the division of grace; under which head there are five poin
 
 FIRST ARTICLE [I-II, Q. 111, Art. 1]
 
-Whether Grace Is Fittingly Divided into Sanctifying Grace and Gratuitous Grace?
+Whether Grace Is Fittingly Divided into Sanctifying Grace and
+Gratuitous Grace?
 
 Objection 1: It would seem that grace is not fittingly divided into sanctifying grace and gratuitous grace. For grace is a gift of God, as is clear from what has been already stated (Q. 110, A. 1). But man is not therefore pleasing to God because something is given him by God, but rather on the contrary; since something is freely given by God, because man is pleasing to Him. Hence there is no sanctifying grace.
 
 Obj. 2: Further, whatever is not given on account of preceding merits is given gratis. Now even natural good is given to man without preceding merit, since nature is presupposed to merit. Therefore nature itself is given gratuitously by God. But nature is condivided with grace. Therefore to be gratuitously given is not fittingly set down as a difference of grace, since it is found outside the genus of grace.
 
-Obj. 3: Further, members of a division are mutually opposed. But even sanctifying grace, whereby we are justified, is given to us gratuitously, according to Rom. 3:24: "Being justified freely (_gratis_) by His grace." Hence sanctifying grace ought not to be divided against gratuitous grace.
+Obj. 3: Further, members of a division are mutually opposed. But even sanctifying grace, whereby we are justified, is given to us gratuitously, according to Rom. 3:24: "Being justified freely
+(_gratis_) by His grace." Hence sanctifying grace ought not to be divided against gratuitous grace.
 
 _On the contrary,_ The Apostle attributes both to grace, viz. to sanctify and to be gratuitously given. For with regard to the first he says (Eph. 1:6): "He hath graced us in His beloved son." And with regard to the second (Rom. 2:6): "And if by grace, it is not now by works, otherwise grace is no more grace." Therefore grace can be distinguished by its having one only or both.
 
@@ -17347,7 +17643,8 @@ With regard to hope and charity, they belong to the appetitive power, according 
 Reply Obj. 3: The grace of healing is distinguished from the general working of miracles because it has a special reason for inducing one to the faith, since a man is all the more ready to believe when he has received the gift of bodily health through the virtue of faith.
 So, too, to speak with divers tongues and to interpret speeches have special efficacy in bestowing faith. Hence they are set down as special gratuitous graces.
 
-Reply Obj. 4: Wisdom and knowledge are not numbered among the gratuitous graces in the same way as they are reckoned among the gifts of the Holy Ghost, i.e. inasmuch as man's mind is rendered easily movable by the Holy Ghost to the things of wisdom and knowledge; for thus they are gifts of the Holy Ghost, as stated above (Q. 68, AA. 1, 4). But they are numbered amongst the gratuitous graces, inasmuch as they imply such a fullness of knowledge and wisdom that a man may not merely think aright of Divine things, but may instruct others and overpower adversaries. Hence it is significant that it is the "word" of wisdom and the "word" of knowledge that are placed in the gratuitous graces, since, as Augustine says (De Trin. xiv, 1), "It is one thing merely to know what a man must believe in order to reach everlasting life, and another thing to know how this may benefit the godly and may be defended against the ungodly." ________________________
+Reply Obj. 4: Wisdom and knowledge are not numbered among the gratuitous graces in the same way as they are reckoned among the gifts of the Holy Ghost, i.e. inasmuch as man's mind is rendered easily movable by the Holy Ghost to the things of wisdom and knowledge; for thus they are gifts of the Holy Ghost, as stated above (Q. 68, AA. 1, 4). But they are numbered amongst the gratuitous graces, inasmuch as they imply such a fullness of knowledge and wisdom that a man may not merely think aright of Divine things, but may instruct others and overpower adversaries. Hence it is significant that it is the "word" of wisdom and the "word" of knowledge that are placed in the gratuitous graces, since, as
+Augustine says (De Trin. xiv, 1), "It is one thing merely to know what a man must believe in order to reach everlasting life, and another thing to know how this may benefit the godly and may be defended against the ungodly." ________________________
 
 FIFTH ARTICLE [I-II, Q. 111, Art. 5]
 
@@ -17355,7 +17652,8 @@ Whether Gratuitous Grace Is Nobler Than Sanctifying Grace?
 
 Objection 1: It would seem that gratuitous grace is nobler than sanctifying grace. For "the people's good is better than the individual good," as the Philosopher says (Ethic. i, 2). Now sanctifying grace is ordained to the good of one man alone, whereas gratuitous grace is ordained to the common good of the whole Church, as stated above (AA. 1, 4). Hence gratuitous grace is nobler than sanctifying grace.
 
-Obj. 2: Further, it is a greater power that is able to act upon another, than that which is confined to itself, even as greater is the brightness of the body that can illuminate other bodies, than of that which can only shine but cannot illuminate; and hence the Philosopher says (Ethic. v, 1) "that justice is the most excellent of the virtues," since by it a man bears himself rightly towards others.
+Obj. 2: Further, it is a greater power that is able to act upon another, than that which is confined to itself, even as greater is the brightness of the body that can illuminate other bodies, than of that which can only shine but cannot illuminate; and hence the
+Philosopher says (Ethic. v, 1) "that justice is the most excellent of the virtues," since by it a man bears himself rightly towards others.
 But by sanctifying grace a man is perfected only in himself; whereas by gratuitous grace a man works for the perfection of others. Hence gratuitous grace is nobler than sanctifying grace.
 
 Obj. 3: Further, what is proper to the best is nobler than what is common to all; thus to reason, which is proper to man, is nobler than to feel, which is common to all animals. Now sanctifying grace is common to all members of the Church, but gratuitous grace is the proper gift of the more exalted members of the Church. Hence gratuitous grace is nobler than sanctifying grace.
@@ -17372,7 +17670,8 @@ Reply Obj. 3: Feeling is ordained to reason, as to an end; and thus, to reason i
 
 QUESTION 112
 
-OF THE CAUSE OF GRACE (In Five Articles)
+OF THE CAUSE OF GRACE
+(In Five Articles)
 
 We must now consider the cause of grace; and under this head there are five points of inquiry:
 
@@ -17392,7 +17691,8 @@ FIRST ARTICLE [I-II, Q. 112, Art. 1]
 Whether God Alone Is the Cause of Grace?
 
 Objection 1: It would seem that God alone is not the cause of grace.
-For it is written (John 1:17): "Grace and truth came by Jesus Christ." Now, by the name of Jesus Christ is understood not merely the Divine Nature assuming, but the created nature assumed. Therefore a creature may be the cause of grace.
+For it is written (John 1:17): "Grace and truth came by Jesus
+Christ." Now, by the name of Jesus Christ is understood not merely the Divine Nature assuming, but the created nature assumed. Therefore a creature may be the cause of grace.
 
 Obj. 2: Further, there is this difference between the sacraments of the New Law and those of the Old, that the sacraments of the New Law cause grace, whereas the sacraments of the Old Law merely signify it.
 Now the sacraments of the New Law are certain visible elements.
@@ -17440,7 +17740,8 @@ Objection 1: It would seem that grace is necessarily given to whoever prepares h
 
 Obj. 2: Further, Anselm says (De Casu Diaboli. iii) that the reason why God does not bestow grace on the devil, is that he did not wish, nor was he prepared, to receive it. But if the cause be removed, the effect must needs be removed also. Therefore, if anyone is willing to receive grace it is bestowed on them of necessity.
 
-Obj. 3: Further, good is diffusive of itself, as appears from Dionysius (Div. Nom. iv). Now the good of grace is better than the good of nature. Hence, since natural forms necessarily come to disposed matter, much more does it seem that grace is necessarily bestowed on whoever prepares himself for grace.
+Obj. 3: Further, good is diffusive of itself, as appears from
+Dionysius (Div. Nom. iv). Now the good of grace is better than the good of nature. Hence, since natural forms necessarily come to disposed matter, much more does it seem that grace is necessarily bestowed on whoever prepares himself for grace.
 
 _On the contrary,_ Man is compared to God as clay to the potter, according to Jer. 18:6: "As clay is in the hand of the potter, so are you in My hand." But however much the clay is prepared, it does not necessarily receive its shape from the potter. Hence, however much a man prepares himself, he does not necessarily receive grace from God.
 
@@ -17488,7 +17789,8 @@ Obj. 3: Further, light is more knowable than darkness, since, according to the A
 Obj. 4: Further, the Apostle says (1 Cor. 2:12): "Now we have received not the Spirit of this world, but the Spirit that is of God; that we may know the things that are given us from God." Now grace is God's first gift. Hence, the man who receives grace by the Holy Spirit, by the same Holy Spirit knows the grace given to him.
 
 Obj. 5: Further, it was said by the Lord to Abraham (Gen. 22:12):
-"Now I know that thou fearest God," i.e. "I have made thee know." Now He is speaking there of chaste fear, which is not apart from grace.
+"Now I know that thou fearest God," i.e. "I have made thee know." Now
+He is speaking there of chaste fear, which is not apart from grace.
 Hence a man may know that he has grace.
 
 _On the contrary,_ It is written (Eccles. 9:1): "Man knoweth not whether he be worthy of love or hatred." Now sanctifying grace maketh a man worthy of God's love. Therefore no one can know whether he has sanctifying grace.
@@ -17511,7 +17813,8 @@ Reply Obj. 5: What was said to Abraham may refer to experimental knowledge which
 
 QUESTION 113
 
-OF THE EFFECTS OF GRACE (In Ten Articles)
+OF THE EFFECTS OF GRACE
+(In Ten Articles)
 
 We have now to consider the effect of grace; (1) the justification of the ungodly, which is the effect of operating grace; and (2) merit, which is the effect of cooperating grace. Under the first head there are ten points of inquiry:
 
@@ -17597,7 +17900,8 @@ _I answer that,_ The justification of the ungodly is brought about by God moving
 Hence He moves man to justice according to the condition of his human nature. But it is man's proper nature to have free-will. Hence in him who has the use of reason, God's motion to justice does not take place without a movement of the free-will; but He so infuses the gift of justifying grace that at the same time He moves the free-will to accept the gift of grace, in such as are capable of being moved thus.
 
 Reply Obj. 1: Infants are not capable of the movement of their free-will; hence it is by the mere infusion of their souls that God moves them to justice. Now this cannot be brought about without a sacrament; because as original sin, from which they are justified, does not come to them from their own will, but by carnal generation, so also is grace given them by Christ through spiritual regeneration.
-And the same reason holds good with madmen and idiots that have never had the use of their free-will. But in the case of one who has had the use of his free-will and afterwards has lost it either through sickness or sleep, he does not obtain justifying grace by the exterior rite of Baptism, or of any other sacrament, unless he intended to make use of this sacrament, and this can only be by the use of his free-will. And it was in this way that he of whom Augustine speaks was regenerated, because both previously and afterwards he assented to the Baptism.
+And the same reason holds good with madmen and idiots that have never had the use of their free-will. But in the case of one who has had the use of his free-will and afterwards has lost it either through sickness or sleep, he does not obtain justifying grace by the exterior rite of Baptism, or of any other sacrament, unless he intended to make use of this sacrament, and this can only be by the use of his free-will. And it was in this way that he of whom
+Augustine speaks was regenerated, because both previously and afterwards he assented to the Baptism.
 
 Reply Obj. 2: Solomon neither merited nor received wisdom whilst asleep; but it was declared to him in his sleep that on account of his previous desire wisdom would be infused into him by God. Hence it is said in his person (Wis. 7:7): "I wished, and understanding was given unto me."
 
@@ -17611,7 +17915,8 @@ FOURTH ARTICLE [I-II, Q. 113, Art. 4]
 
 Whether a Movement of Faith Is Required for the Justification of the Ungodly?
 
-Objection 1: It would seem that no movement of faith is required for the justification of the ungodly. For as a man is justified by faith, so also by other things, viz. by fear, of which it is written (Ecclus. 1:27): "The fear of the Lord driveth out sin, for he that is without fear cannot be justified"; and again by charity, according to Luke 7:47: "Many sins are forgiven her because she hath loved much"; and again by humility, according to James 4:6: "God resisteth the proud and giveth grace to the humble"; and again by mercy, according to Prov. 15:27: "By mercy and faith sins are purged away." Hence the movement of faith is no more required for the justification of the ungodly, than the movements of the aforesaid virtues.
+Objection 1: It would seem that no movement of faith is required for the justification of the ungodly. For as a man is justified by faith, so also by other things, viz. by fear, of which it is written
+(Ecclus. 1:27): "The fear of the Lord driveth out sin, for he that is without fear cannot be justified"; and again by charity, according to Luke 7:47: "Many sins are forgiven her because she hath loved much"; and again by humility, according to James 4:6: "God resisteth the proud and giveth grace to the humble"; and again by mercy, according to Prov. 15:27: "By mercy and faith sins are purged away." Hence the movement of faith is no more required for the justification of the ungodly, than the movements of the aforesaid virtues.
 
 Obj. 2: Further, the act of faith is required for justification only inasmuch as a man knows God by faith. But a man may know God in other ways, viz. by natural knowledge, and by the gift of wisdom. Hence no act of faith is required for the justification of the ungodly.
 
@@ -17742,7 +18047,8 @@ Obj. 3: Further, to make something from nothing, where there is nought to cooper
 
 _On the contrary,_ It is written (Ps. 144:9): "His tender mercies are over all His works," and in a collect [*Tenth Sunday after Pentecost] we say: "O God, Who dost show forth Thine all-mightiness most by pardoning and having mercy," and Augustine, expounding the words, "greater than these shall he do" (John 14:12) says that "for a just man to be made from a sinner, is greater than to create heaven and earth."
 
-_I answer that,_ A work may be called great in two ways: first, on the part of the mode of action, and thus the work of creation is the greatest work, wherein something is made from nothing; secondly, a work may be called great on account of what is made, and thus the justification of the ungodly, which terminates at the eternal good of a share in the Godhead, is greater than the creation of heaven and earth, which terminates at the good of mutable nature. Hence, Augustine, after saying that "for a just man to be made from a sinner is greater than to create heaven and earth," adds, "for heaven and earth shall pass away, but the justification of the ungodly shall endure."
+_I answer that,_ A work may be called great in two ways: first, on the part of the mode of action, and thus the work of creation is the greatest work, wherein something is made from nothing; secondly, a work may be called great on account of what is made, and thus the justification of the ungodly, which terminates at the eternal good of a share in the Godhead, is greater than the creation of heaven and earth, which terminates at the good of mutable nature. Hence,
+Augustine, after saying that "for a just man to be made from a sinner is greater than to create heaven and earth," adds, "for heaven and earth shall pass away, but the justification of the ungodly shall endure."
 
 Again, we must bear in mind that a thing is called great in two ways: first, in an absolute quantity, and thus the gift of glory is greater than the gift of grace that sanctifies the ungodly; and in this respect the glorification of the just is greater than the justification of the ungodly. Secondly, a thing may be said to be great in proportionate quantity, and thus the gift of grace that justifies the ungodly is greater than the gift of glory that beatifies the just, for the gift of grace exceeds the worthiness of the ungodly, who are worthy of punishment, more than the gift of glory exceeds the worthiness of the just, who by the fact of their justification are worthy of glory. Hence Augustine says: "Let him that can, judge whether it is greater to create the angels just, than to justify the ungodly. Certainly, if they both betoken equal power, one betokens greater mercy."
 
@@ -17762,7 +18068,8 @@ Obj. 2: Further, the movement of the will in the soul is like the natural inclin
 
 Obj. 3: Further, as wisdom is a gift of God, so also is justice. Now it is miraculous that anyone should suddenly obtain wisdom from God without study. Therefore it is miraculous that the ungodly should be justified by God.
 
-_On the contrary,_ Miraculous works are beyond natural power. Now the justification of the ungodly is not beyond natural power; for Augustine says (De Praed. Sanct. v) that "to be capable of having faith and to be capable of having charity belongs to man's nature; but to have faith and charity belongs to the grace of the faithful."
+_On the contrary,_ Miraculous works are beyond natural power. Now the justification of the ungodly is not beyond natural power; for
+Augustine says (De Praed. Sanct. v) that "to be capable of having faith and to be capable of having charity belongs to man's nature; but to have faith and charity belongs to the grace of the faithful."
 Therefore the justification of the ungodly is not miraculous.
 
 _I answer that,_ In miraculous works it is usual to find three things: the first is on the part of the active power, because they can only be performed by Divine power; and they are simply wondrous, since their cause is hidden, as stated above (I, Q. 105, A. 7). And thus both the justification of the ungodly and the creation of the world, and, generally speaking, every work that can be done by God alone, is miraculous.
@@ -17782,7 +18089,8 @@ ________________________
 
 QUESTION 114
 
-OF MERIT (In Ten Articles)
+OF MERIT
+(In Ten Articles)
 
 We must now consider merit, which is the effect of cooperating grace; and under this head there are ten points of inquiry:
 
@@ -17828,7 +18136,8 @@ Now it is clear that between God and man there is the greatest inequality: for t
 
 Reply Obj. 1: Man merits, inasmuch as he does what he ought, by his free-will; otherwise the act of justice whereby anyone discharges a debt would not be meritorious.
 
-Reply Obj. 2: God seeks from our goods not profit, but glory, i.e. the manifestation of His goodness; even as He seeks it also in His own works. Now nothing accrues to Him, but only to ourselves, by our worship of Him. Hence we merit from God, not that by our works anything accrues to Him, but inasmuch as we work for His glory.
+Reply Obj. 2: God seeks from our goods not profit, but glory, i.e. the manifestation of His goodness; even as He seeks it also in
+His own works. Now nothing accrues to Him, but only to ourselves, by our worship of Him. Hence we merit from God, not that by our works anything accrues to Him, but inasmuch as we work for His glory.
 
 Reply Obj. 3: Since our action has the character of merit, only on the presupposition of the Divine ordination, it does not follow that God is made our debtor simply, but His own, inasmuch as it is right that His will should be carried out. ________________________
 

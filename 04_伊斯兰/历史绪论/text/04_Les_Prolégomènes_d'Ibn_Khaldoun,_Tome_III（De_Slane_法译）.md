@@ -71,10 +71,13 @@ Louanges  à  Dieu,  qui  possède  la  gloire  et  la  puissance,  qui  tient e
 
 Texte  ahau, p.  1.
 
-'  Les  docteurs  de  la  loi  musulmane  définissent ainsi  le  mot  Suheb  (Compagnon)  : •  Le  litre  de  Sahch  se  donne  h  tous  ceux qui ,  croyant  déjà  à  la  mission  du  Propliètc , l'ont  rencontré  et  sont  morts  dans  l'islamisme. »  Dans  cette  définition,  on  a  préféré employer  le  verbe  t[ui  signifie  rencontrer, plutôt  que  celui  qui  signifie  voir,  pour  ne jias  exclure  de  la  catégorie  des  Compagnons quelques  aveugles,  tels  que  Abou Horeîra,  Ibn  0mm  Mektoum  et  autres.
-Tout  musulman  oriliodoxe  est  tenu  de Prolégomënes.
+'  Les  docteurs  de  la  loi  musulmane  définissent ainsi  le  mot  Suheb  (Compagnon)  : •  Le  litre  de  Sahch  se  donne  h  tous  ceux qui ,  croyant  déjà  à  la  mission  du  Propliètc , l'ont  rencontré  et  sont  morts  dans  l'islamisme. »  Dans  cette  définition,  on  a  préféré employer  le  verbe  t[ui  signifie  rencontrer, plutôt  que  celui  qui  signifie  voir,  pour  ne jias  exclure  de  la  catégorie  des  Compagnons quelques  aveugles,  tels  que  Abou
+Horeîra,  Ibn  0mm  Mektoum  et  autres.
+Tout  musulman  oriliodoxe  est  tenu  de
+Prolégomënes.
 
-montrer  une  profonde  vénération  pour  les Compagnons.  Lors  de  la  mort  de  Mohammed ,  leur  nombre  dépassait  cent  quatorze mille.  On  conserve  encore  les  notices  biographiques des  plus  illustres  d'entre  eux.
+montrer  une  profonde  vénération  pour  les
+Compagnons.  Lors  de  la  mort  de  Mohammed ,  leur  nombre  dépassait  cent  quatorze mille.  On  conserve  encore  les  notices  biographiques des  plus  illustres  d'entre  eux.
 Le  Talkth  d'Ibn  el-Djouzi ,  manuscrit  de la  Bibliothèque  impériale,  ancien  fonds, n°  63 1,  renferme  une  liste  alphabétique des  principaux  Compagnons.
 
 '  L'adjectif  ethnique  El-Hadrami  signifie membre  de  la  tribu  de  Hadramaout.
@@ -89,9 +92,15 @@ mout  '  !   Salut  à  celui  dont  la  véracité  a  été  attestée  par  l
 
 '  Voici  les  versets  de  la  Bible  par  lesquels, selon  les  musulmans,  est  prédite  la venue  de  Mohammed  :  t  Etait  (Moyses)  : «  Dominus  de  Sinaï  venit ,  et  de  Seir  ortus
 
-•  est  nobis  :  appaniit  de  monte  Pharan.  » {Deut.  xxxui,  a.)  Seir,  la  chaîne  de  montagnes qui  s'étend  de  la  mer  Morte  à  la  mer Rôuge,  est,  disent-ils,  la  montagne  où Jésus  reçut  du  ciel  le  saint  Évangile;  Pharan, c'est  la  Mecque  avec  les  montagnes des  alentours.  Oo  pourrait  répondre  que Pharnn  est  le  désert  qui  s'étend  depuis  le mont  Sinaï  jusqu'à  la  limite  méridionale de  la  Palestine ,  celle  où  les  Israélites  passèrent trente- huit  ans.  Le  second  versel est  celui-ci  :  i  Ex  Sion  species  decoris  ejus.  > (Pt.  XLix,  a.)  Selon  la  version  syriaque, le  texte  hébreu  signifie:  •  Ex  Sion  coronam
+•  est  nobis  :  appaniit  de  monte  Pharan.  » {Deut.  xxxui,  a.)  Seir,  la  chaîne  de  montagnes qui  s'étend  de  la  mer  Morte  à  la  mer
+Rôuge,  est,  disent-ils,  la  montagne  où
+Jésus  reçut  du  ciel  le  saint  Évangile;  Pharan, c'est  la  Mecque  avec  les  montagnes des  alentours.  Oo  pourrait  répondre  que
+Pharnn  est  le  désert  qui  s'étend  depuis  le mont  Sinaï  jusqu'à  la  limite  méridionale de  la  Palestine ,  celle  où  les  Israélites  passèrent trente- huit  ans.  Le  second  versel est  celui-ci  :  i  Ex  Sion  species  decoris  ejus.  >
+(Pt.  XLix,  a.)  Selon  la  version  syriaque, le  texte  hébreu  signifie:  •  Ex  Sion  coronam
 
-•  gloriosam  Deus  ostendet.  >  Or,  disentils,  la  couronne,  c'est  le  royaume  de  l'islamisme, et  gloriosas  est  l'équivalent  de Mohammed  {laudatus).  Nous  lisons  dans V Evangile  de  saint  Jean  (xvi ,  7)  :  «  Si  enim
+•  gloriosam  Deus  ostendet.  >  Or,  disentils,  la  couronne,  c'est  le  royaume  de  l'islamisme, et  gloriosas  est  l'équivalent  de
+Mohammed  {laudatus).  Nous  lisons  dans
+V Evangile  de  saint  Jean  (xvi ,  7)  :  «  Si  enim
 
 •  non  abieru ,  Paracletus  non  veniet  ad
 >  vos.  >  Les  musulmans  prétendent  que  les
@@ -99,9 +108,11 @@ chrétiens  ont  altéré  le  texte  de  leurs  livres sacrés,  et  que,  voul
 
 tout  ce  qui  annonçait  la  mission  de  Mohammed ,  ils  ont  substitué  le  mot  -nrapâxXtjTOs  a  'mepixXvrôé  [inclytus,  celebris), mot  qui  est  l'équivalent  d'Ahmed  (  laude  dignior);  or  le  Coran,  sourate  lxi,  verset  6, donne  le  nom  d'Ahmed  à  Mohammed.
 
-'  Croyance  fondée  sur  ces  deux  paroles de  Mohammed  :  ^^yt  o^^  (••^J  '^  cj-" ^j<JjJL  *Uf  jj<o  (>.-.i!.,  «Adam  était  encore entre  le  corps  et  l'esprit,  entre  l'eau et  l'argile,  que  j'étais  déjà  prophète;  » (_j5y  *Df  ^«A:^  L»  Jjt.  «la  première  chose que  Dieu  créa,  ce  fut  ma  lumière.»
+'  Croyance  fondée  sur  ces  deux  paroles de  Mohammed  :  ^^yt  o^^  (••^J  '^  cj-" ^j<JjJL  *Uf  jj<o  (>.-.i!.,  «Adam  était  encore entre  le  corps  et  l'esprit,  entre  l'eau et  l'argile,  que  j'étais  déjà  prophète;  »
+(_j5y  *Df  ^«A:^  L»  Jjt.  «la  première  chose que  Dieu  créa,  ce  fut  ma  lumière.»
 
-'  C'est-à-dire,  entre  la  partie  supérieure du  monde,  le  septième  ciel,  celui  de  la planète  Saturne  {Zohel)  et  la  partie  inférieure. Le  ternie  béhémoat  est  emprunté à  la  langue  hébraïque,  où  il  signiiie  anima/, bêle.  En  arabe  il  est  employé  pour désigner  le  poisson  monstrueux  qui  porte sur  son  dos  les  sept  terres.  Dans  la  cosmographie musulmane,  il  y  a  sept  cieux, placés  l'un  au-dessus  de  l'autre  (voyez Coron,  sour.  i,xv,  vers.  12),  et  sept  terres, dont  six  sont  placées  successivement  audessous  de  la  nôtre.  Dieu  chargea  un  ange de  supporter  le  poids  de  ces  terres  ;  l'ange
+'  C'est-à-dire,  entre  la  partie  supérieure du  monde,  le  septième  ciel,  celui  de  la planète  Saturne  {Zohel)  et  la  partie  inférieure. Le  ternie  béhémoat  est  emprunté à  la  langue  hébraïque,  où  il  signiiie  anima/, bêle.  En  arabe  il  est  employé  pour désigner  le  poisson  monstrueux  qui  porte sur  son  dos  les  sept  terres.  Dans  la  cosmographie musulmane,  il  y  a  sept  cieux, placés  l'un  au-dessus  de  l'autre  (voyez
+Coron,  sour.  i,xv,  vers.  12),  et  sept  terres, dont  six  sont  placées  successivement  audessous  de  la  nôtre.  Dieu  chargea  un  ange de  supporter  le  poids  de  ces  terres  ;  l'ange
 
 D'IliN  KHALDOUN.  3
 
@@ -112,7 +123,8 @@ Passons  à  notre  sujet  :  l'bistoire  est  une  de  ces  branches  de  conna
 Envisageons  Phistoire  dans  sa  forme  extérieure  :  elle  sert  à  retracer les  événements  qui  ont  marqué  le  cours  des  siècles  et  des  dynasties ,  et  qui  ont  eu  pour  témoins  les  générations  passées.  C'est pour  elle  que  l'on  a  cultivé  le  style  orné  et  employé  les  expressions
 
 !ie  lient  debout  sur  le  dos  d'un  taureau, ^^'  ;  le  taureau  est  porté  par  un  puisson,  ca»»'  (ou  (jy).  appelé  béhémout;  le poisson  est  soutenu  par  l'eau,  l'eau  par l'air,  l'air  par  les  léncbres.  Aucun  être créé  ne  sait  ce  qui  soutient  les  ténèbres.
-Celte  indication,  prise  dans  In  vingt-troisième section  du  Mesakk  el-A  hsar,  ouvrage composé  par  Chihab  ed-Dîn  Ibn  Fadl-AIlali ,  a  été  reproduit  par  Deniîri  dans  son Dictionnaire  zoologique,  le  ijlyM  isLp., sous  l'article  yyj.  Il  y  revient  encore •ous  l'article  (jy.  Ibn  el-Ouerdi  en  parle aussi  dans  son  Traité  de  géographie;  il  dit: •  Les  sept  terres  et  leurs  mers  sont  portées par  le  nun,  yy,  c'est-à-dire  le  haout, cay^  (poisson) ,  dont  le  nom  est  béhémout.
+Celte  indication,  prise  dans  In  vingt-troisième section  du  Mesakk  el-A  hsar,  ouvrage composé  par  Chihab  ed-Dîn  Ibn  Fadl-AIlali ,  a  été  reproduit  par  Deniîri  dans  son
+Dictionnaire  zoologique,  le  ijlyM  isLp., sous  l'article  yyj.  Il  y  revient  encore •ous  l'article  (jy.  Ibn  el-Ouerdi  en  parle aussi  dans  son  Traité  de  géographie;  il  dit: •  Les  sept  terres  et  leurs  mers  sont  portées par  le  nun,  yy,  c'est-à-dire  le  haout, cay^  (poisson) ,  dont  le  nom  est  béhémout.
 Au-dessous  du  poisson  est  placé  le  vent;
 au-dessous    du    vent   soni    placés  les  té-
 
@@ -136,23 +148,29 @@ Plusieurs  écrivains  ont  rédigé  des  chroniques  très-détaillées,  ayan
 Le  nombre  de  ces  bons  auteurs  dépasse  à  peine  celui  des  doigts  de la  main,  ou  des  (trois)  voyelles  fmales  qui  indiquent  l'influenc*;  des régissants  grammaticaux.  Tels  sont  Ibn  Ishac',  Taberi*,  El-Kelbi '.
 Mohammed  Ibn  Omar  el-Ouakedi  *,  Seïf  Ibn  Omar  el-Acedi  *,  Masoudi®,  et  d'autres  hon)mes  célèbres  qui  se  sont  élevés  au-dessus  de
 
-'  Mohammed  Ibn  Ishac,  auteur  d'iiii recueil  de  traditions  relatives  à  Mohnmmed et  à  ses  expéditions  militaires  [Kitab  el-Meghazi),  mourut  à  Bnghdad  vers  l'an 1 5o  de  l'hégire  (767  de  J.  C).  Ce  fut  d'après ces  documents  qu'Ibn  Hicham  rédigea son  Sirel  er-lUisoul ,  ouvrage  trcs-imiwrlanl,  dont  M.  Wûstenfeld  a  publié dernièrement  le  texte  entier.
+'  Mohammed  Ibn  Ishac,  auteur  d'iiii recueil  de  traditions  relatives  à  Mohnmmed et  à  ses  expéditions  militaires  [Kitab  el-
+Meghazi),  mourut  à  Bnghdad  vers  l'an 1 5o  de  l'hégire  (767  de  J.  C).  Ce  fut  d'après ces  documents  qu'Ibn  Hicham  rédigea son  Sirel  er-lUisoul ,  ouvrage  trcs-imiwrlanl,  dont  M.  Wûstenfeld  a  publié dernièrement  le  texte  entier.
 
 '  Mohammed  Ibn  Djerîr  el-Taberi, commentateur  du  Coran  el  auteur  d'une histoire  très-célèbre,  naquit  à  Amol  dan» le  Taberislaii  et  mourut  à  Baghdad,  en l'an  3io  (ga.H  de  J.  C).
 
-'  .Abou  'i-Moiider  Hicham  Ibn  Mohammed el-Kelbi,  généalogiste  et  historien  des anciens  Arabes  du  désert,  était  natif  de Koul'ii. Il  composa  un  grand  nombre  de  traités dont  nous  ne  connaissons  que  les  titres.
+'  .Abou  'i-Moiider  Hicham  Ibn  Mohammed el-Kelbi,  généalogiste  et  historien  des anciens  Arabes  du  désert,  était  natif  de
+Koul'ii. Il  composa  un  grand  nombre  de  traités dont  nous  ne  connaissons  que  les  titres.
 Son  Djemkera,  ou  collection  complète  de généalogies,  était  un  ouvrage  Irès-eslimc.
 Il  mourut  vers  l'an  ao4  (819  de  J.  C).
 
 *  Mohammed  Ibn  Omar  el-Ouakedi
 composa  un  grand  nombre  d'ouvrages  .
 dont  les  plus  importants  traitaient  des  expéditions et  conquêtes  faites  par  les  musulmans après  l'établissement  du  khalifat.
-Né  en  l'an  i3o  (7^7  de  J.  C),  il  passa  de Médine  à  Baghdnd ,  remplit  les  fonctions de  cadi  dans  cette  ville,  et  mourut  en  l'an 307  (8a2-a3  de  J.  C).
+Né  en  l'an  i3o  (7^7  de  J.  C),  il  passa  de
+Médine  à  Baghdnd ,  remplit  les  fonctions de  cadi  dans  cette  ville,  et  mourut  en  l'an
+307  (8a2-a3  de  J.  C).
 
-'  Seïf  Ibn  Omar  el-Acedi  et-Temîmi composa  un  grand  ouvrage  sur  les  conquêtes des  premiers  musulmans,  une  histoire des  révoltes  et  apostasies  des  tribus arabes,  et  une  histoire  dn  la  bataille  du Chameau.  Taberi  reproduit  très-souvent les  récits  de  cet  historien  dans  sa  grande chronique.
+'  Seïf  Ibn  Omar  el-Acedi  et-Temîmi composa  un  grand  ouvrage  sur  les  conquêtes des  premiers  musulmans,  une  histoire des  révoltes  et  apostasies  des  tribus arabes,  et  une  histoire  dn  la  bataille  du
+Chameau.  Taberi  reproduit  très-souvent les  récits  de  cet  historien  dans  sa  grande chronique.
 
 *  Abou  '1-Hacen  Ali  el-Masoudi ,  auteur
-des  Prairies  d'or  [Moroudj  ed-deheh),  du Tenbîk  et  de  plusieurs  autres  ouvrages, mourut  en  l'an  3^5  (gôG  de  J.  C).  Les travaux  de  M.  de  Sacy,  i!b  M.  Quatre-
+des  Prairies  d'or  [Moroudj  ed-deheh),  du
+Tenbîk  et  de  plusieurs  autres  ouvrages, mourut  en  l'an  3^5  (gôG  de  J.  C).  Les travaux  de  M.  de  Sacy,  i!b  M.  Quatre-
 
 6  PROLEGOMENES
 
@@ -285,7 +303,8 @@ Les  Kharedjites  eurent  aussi  leur  système;  mais  la  grande  majorité du
 '  Littéral.  •  ils  rapportaient  au  texte  l'analogie évidente  et  le  motif  textuel.  *
 
 '  Ce  passage ,  bien  que  très-obscur,  tloil .'ignifier,  il  me  semble ,  que  les  docteurs de  cette  école  avaient  pour  principe  de toujours  rattacher  directement  à  un  texte du  Coran  ou  de  la  Sonna  tous  leurs  jugements ou  décisions,  quand  même  ils  s'étaient laissé  guider  par  un  raisonnement analogique,  raisonnement  dont  ils  supprimaient toute  mention  dans  l'énoncé.
-(Voyez,  du  reste,  l'ouvrage  de  Chehreslani,  p.  li-  du  texte  arabe,  et  vol.  I, p.  ilfi  de  la  traduction  allemande  de Haarbrùcker.  )
+(Voyez,  du  reste,  l'ouvrage  de  Chehreslani,  p.  li-  du  texte  arabe,  et  vol.  I, p.  ilfi  de  la  traduction  allemande  de
+Haarbrùcker.  )
 
 '  Abou  Soleïman  Dawoud  Ibn  Ali ,  natif de  Koufa  et  fondateur  de  l'école  des  Dhaheriles,  professa  ses  doctrines  à  Bagdad, oùplusdequatre  cents  personnes  suivaient assidûment  ses  leçons.  II  mourut  dans celte  ville  l'an  270  (884  de  J.  C).
 
@@ -309,7 +328,8 @@ Ils  se  tenaient  dans  le  pays  des  Beni-Mozab,  au  midi  de  la  province 
 
 '  Ces  royaumes  étaient  celui  des  Fale-
 
-mides  en  Ifrikiya  et  en  Egypte,  celui  des Alides  dans  le  Taberistan ,  et  celui  des  Zcîdites  dans  le  Yémen.
+mides  en  Ifrikiya  et  en  Egypte,  celui  des
+Alides  dans  le  Taberistan ,  et  celui  des  Zcîdites  dans  le  Yémen.
 
 '  Je  lis  iioJUjJf,  avec  le  manuscrit  D, l'édition  de  Boulac  et  la  traduction  turque. —  Les  livres  qu'on  étudiait  dans  les  écoles étaient  toujoursen  cahiers  détachés  ;quand on  ne  s'en  servait  plus,  on  les  faisait  relier.
 
@@ -408,12 +428,17 @@ D'IBN  RHALDOUN.  M
 
 à  CCS  débats.  Quand  i'imam  Mohammed  Ibn  Idris  cs-CI»afèi  alla  s'établir dans  Misr  (le  Vieux-Caire),  chez  les  fils  d'Abd  el-Hakem',  il  y donna  des  leçons  à  plusieurs  élèves.  Parmi  ses  disciples  dans  cette ville  on  remarqua  El-Bouîti^  et  El-Mozeni*;  mais  il  y  avait  aussi  un nombre  considérable  de  Malekiles  dont  les  uns  appartenaient  à  la famille  d'Abd  el-Hakeui.  Les  autres  étaient  Achheb*,  Ibn  el-Caccm*  P. 8. et  Ibn  el-Maouwaz',  auxquels  se  joignirent  ensuite  El-Hareth  Ibn
 
-'  Abou  Mohammed  Abd  Allah  Ibn  AIhI el-Hakcin,  iialifd'EgypIc,  fui  un  des  disciples les  plus  distingués  de  l'imam  Malek.  Il  mourut  au  vieux  Caire ,  l'an  s  1 4  de l'hégire  (819  de  J.  C).  Il  eut  deux  Tds, Abou  Abd  Allah  Mohammed  et  Abd  er-Balminn.  Le  premier  fut  un  disciple  de Chaféi.  Le  second  étudia  les  traditions  et l'histoire,  et  composa  un  ouvrage  sur  les conquêtes  faites  par  les  premiers  musulmans. Ce  traité  n'a  pas  une  grande  valeur.
+'  Abou  Mohammed  Abd  Allah  Ibn  AIhI el-Hakcin,  iialifd'EgypIc,  fui  un  des  disciples les  plus  distingués  de  l'imam  Malek.  Il  mourut  au  vieux  Caire ,  l'an  s  1 4  de l'hégire  (819  de  J.  C).  Il  eut  deux  Tds,
+Abou  Abd  Allah  Mohammed  et  Abd  er-
+Balminn.  Le  premier  fut  un  disciple  de
+Chaféi.  Le  second  étudia  les  traditions  et l'histoire,  et  composa  un  ouvrage  sur  les conquêtes  faites  par  les  premiers  musulmans. Ce  traité  n'a  pas  une  grande  valeur.
 
-'  Abou  Yncoub  Youçof  Ibn  Yahya  el-Bouîti  fut  un  drs  disciplesles  plus  éminents de  limaro  Ls-Ch»fèt  et  lui  succéda  dans la  .direction  de  l'école.  A  l'époque  où  le khalife  abbasside  El-Mamoun  voulait  faire adopter  comme  dogme  la  création  du  Coran (c'est-i-dire  que  le  Coran  n'élail  pas la  parole  incréée  de  Dieu),  EI-Bouîti  fut arraché  de  sa  chaire,  chargé  de  fers  et conduit  à  Baghdad ,  où  l'on  essaya  de  lui faire  accepter  cette  nouvelle  doctrine.  Sur son  refus,  il  fut  maltraité  et  enfermé  dans une  prison ,  où  il  resta  jusqu'à  sa  mort.  On as.sure  que  les  fers  qu'on  lui  avait  nn's  aux pieds,  et  dont  on  ne  le  débarrassa  plus, pesaient  quarante  livres,  et  qu'il  portail dt!s  menottes  attachées  par  des  chaînes  à un  bandeau  de  fer  qui  lui  ceignait  le  cou.
+'  Abou  Yncoub  Youçof  Ibn  Yahya  el-
+Bouîti  fut  un  drs  disciplesles  plus  éminents de  limaro  Ls-Ch»fèt  et  lui  succéda  dans la  .direction  de  l'école.  A  l'époque  où  le khalife  abbasside  El-Mamoun  voulait  faire adopter  comme  dogme  la  création  du  Coran (c'est-i-dire  que  le  Coran  n'élail  pas la  parole  incréée  de  Dieu),  EI-Bouîti  fut arraché  de  sa  chaire,  chargé  de  fers  et conduit  à  Baghdad ,  où  l'on  essaya  de  lui faire  accepter  cette  nouvelle  doctrine.  Sur son  refus,  il  fut  maltraité  et  enfermé  dans une  prison ,  où  il  resta  jusqu'à  sa  mort.  On as.sure  que  les  fers  qu'on  lui  avait  nn's  aux pieds,  et  dont  on  ne  le  débarrassa  plus, pesaient  quarante  livres,  et  qu'il  portail dt!s  menottes  attachées  par  des  chaînes  à un  bandeau  de  fer  qui  lui  ceignait  le  cou.
 Il  mourut  l'an  a3i  de  l'hégire  (845-8/46 deJ.C.j.foui'd' signifie  originaire  de  Bouil , ville  de  la  haute  Egypte.
 
-^  Abou  Ishac  Ibrahim  el-Mozeni,  disciple de  l'imam  es-Chafêi  et  natif  d'Egypte, se  distingua  par  son  érudition  et  parl'anslérilé  de  sa  vie.  Devenu  chef  des  chaféites d'Egypte,  il  travailla  avec  ardeur  à  répandre les  doctrines  de  son  maîlre  et  composa un  grand  nombre  d'ouvrages.  Son abrégé  {mokhiacer)  de  la  doctrine  chaféile n  toujours  joui  d'une  haute  réputation.  I! mourut  au  Vieux-Caire  l'an  364  (878  de J.  C.) ,  à  l'âge  de  quatre-vingt-neuf  ans.
+^  Abou  Ishac  Ibrahim  el-Mozeni,  disciple de  l'imam  es-Chafêi  et  natif  d'Egypte, se  distingua  par  son  érudition  et  parl'anslérilé  de  sa  vie.  Devenu  chef  des  chaféites d'Egypte,  il  travailla  avec  ardeur  à  répandre les  doctrines  de  son  maîlre  et  composa un  grand  nombre  d'ouvrages.  Son abrégé  {mokhiacer)  de  la  doctrine  chaféile n  toujours  joui  d'une  haute  réputation.  I! mourut  au  Vieux-Caire  l'an  364  (878  de
+J.  C.) ,  à  l'âge  de  quatre-vingt-neuf  ans.
 
 *  Abou  Amr  Ach'heb  Ibn  Abd  el-Aiiz
 el-Caïci ,  natif  d'Egypte  et  l'un  des  disciples de  l'imam  Malek,  mourut  au  Vieux-Caire, l'an  3o4  (8ao  de  J.  C.j.
@@ -421,7 +446,9 @@ el-Caïci ,  natif  d'Egypte  et  l'un  des  disciples de  l'imam  Malek,  mouru
 '  Abou  Abd  Allah  Abd  er-Bahman  Ibn el-Cacem  el-Otali,  docteur  de  l'école fondée  par  Malek ,  sous  qui  il  avait  étudié la  jurisprudence,  est  l'auteur  du  célèbre digeste  de  la  doctrine  malekile  intitulé  :
 E^Modaoawena.  Il  mourut  au  Vieux-Caire l'an  191  (806  de  J.  C).  Le  Modaoaxrena fut  ensuite  remanié  par  Sohnoun.  (Voy. ci-après,  p.  16,  note  4-)
 
-•  Abou  Abd  .\llah  Mohammed  Ibn  Ibraiiîm ,  surnommé  Ibn  el-Maouwaz ,  fut  un des  plus  savants  imams  de  l'école  maickite et  en  devint  le  président.  Il  laissa  plusieurs ouvrages  qui  traitaient  de  la  jurisprudence et  dont  un  a  été  nommé  après  lui  El-Maouwazija.  Il  mourut  en  l'année  a8i (894895  de  J.C).
+•  Abou  Abd  .\llah  Mohammed  Ibn  Ibraiiîm ,  surnommé  Ibn  el-Maouwaz ,  fut  un des  plus  savants  imams  de  l'école  maickite et  en  devint  le  président.  Il  laissa  plusieurs ouvrages  qui  traitaient  de  la  jurisprudence et  dont  un  a  été  nommé  après  lui  El-
+Maouwazija.  Il  mourut  en  l'année  a8i
+(894895  de  J.C).
 
 12
 
@@ -431,13 +458,19 @@ Meskîn^  avec  ses  fils[,  puis  le  cadl  Abou  Ishac  Ibn  Chabân-  et  ses
 
 Plus  tard,  le  système  de  jurisprudence  suivi  par  les  gens  de  la Sonna  [et  du  consentement  général]  disparut  de  l'Egypte  devant  l'établissement de  la  dynastie  des  Rafedites  (Fatemides),  et  fut  remplacé par  celui  qui  était  spécial  aux  gens  de  la  maison  (les  Alides).[Les  sectateurs des  autres  systèmes  s'y  trouvèrent  réduits  à  un  si  petit  nombre , qu'à  peine  en  resta-t-il  un  seul.  Vers  la  fin  du  iv"  siècle,  le  cadi  Abd el-Ouehhab',  se  trouvant  obligé,  comme  on  le  sait*,  de  quitter  Baghdad afin  de  gagner  sa  vie,  passa  en  Egypte,  où  il  fut  accueilli  avec  une grande  distinction  par  le  khalife  fatemide.  Le  gouvernement  égyptien, en  lui  témoignant  tous  les  égards  dus  à  son  talent  et  en  l'accueillant avec  tant  d'empressement,  voulut  faire  ressortir  la  conduite méprisable  du  gouvernement  abbasside,  qui  n'avait  pas  su  apprécier le  mérite  d'un  si  grand  docteur.  La  jurisprudence  de  Malek  ne  se maintint  que  Irès-faiblement  dans  le  pays  jusqu'à  ce  que  la  dynastie des  Obeïdites -Rafedites  fût  renversée  par  Salâb  ed-Dîn  [Saladin),  fils  d'Aiyoub,  et  que  la  jurisprudence  des  gens  de  la  maison fût  abolie.  Celle  qui  eut  pour  base  le  consentement  général  y  reparut de  nouveau];  les  doctrines  enseignées  par  Cbafèi  et  ses  disciples,  les gens  de  l'Irac,  refleurirent  encore  mieux  qu'auparavant  [et  l'ouvrage d'Er-Rafêi  '"  se  répandit  dans  ce  pays  et  dans  la  Syrie].  La  pbalange  de
 
-'  Abou  Amr  el-Harelh  Ibn  Meskla ,  cadi du  Vieux-Caire  et  docteur  de  l'école  de Mnlek,  fut  au  nombre  ries  légistes  que  le khalife  El-Mamoun  fil  emprisonner  sur leur  refus  de  reconnaitre  la  création  du Coran.  Sa  mort  eut  lieu  l'an  aSo  de  l'hégire (864  de  J.  C).
+'  Abou  Amr  el-Harelh  Ibn  Meskla ,  cadi du  Vieux-Caire  et  docteur  de  l'école  de
+Mnlek,  fut  au  nombre  ries  légistes  que  le khalife  El-Mamoun  fil  emprisonner  sur leur  refus  de  reconnaitre  la  création  du
+Coran.  Sa  mort  eut  lieu  l'an  aSo  de  l'hégire (864  de  J.  C).
 
-'  Abou  Ishac  Mohammed  Ibn  el-Cacem Ibn  Chabân,  savant  tradilionnislc  et  mufti, devint  chef  de  l'école  malekile  en  Egypte. 11  est  l'auteur  de  plusieurs  ouvrages.  Sa mort  eut  lieu  dans  le  mois  de  djomadn premier  355  (avril-mai  966  de  J.  C).
+'  Abou  Ishac  Mohammed  Ibn  el-Cacem
+Ibn  Chabân,  savant  tradilionnislc  et  mufti, devint  chef  de  l'école  malekile  en  Egypte. 11  est  l'auteur  de  plusieurs  ouvrages.  Sa mort  eut  lieu  dans  le  mois  de  djomadn premier  355  (avril-mai  966  de  J.  C).
 
-'  Le  cadi  Abou  Mohammed  Abd  el-Ouehhab  Ibn  Ali,  nalif^dc  Baghdad,  était très-ver.sé  dons  la  juri.sprudence  malekile, et  composa  plusieurs  ouvrages  sur  le»  doctrines de  celle  école.  Forcé  par  la  misère de  quitter  sa  ville  nalnle,  il  alla  se  fixer en  Efiyple.où  il  fui  accueilli  avec  un  grand empressement  par  le  gouvernement  et  par le  peuple.  Il  mourut  au  Vieux-Caire,  l'an Im  (io3i  de  J.  C).
+'  Le  cadi  Abou  Mohammed  Abd  el-
+Ouehhab  Ibn  Ali,  nalif^dc  Baghdad,  était très-ver.sé  dons  la  juri.sprudence  malekile, et  composa  plusieurs  ouvrages  sur  le»  doctrines de  celle  école.  Forcé  par  la  misère de  quitter  sa  ville  nalnle,  il  alla  se  fixer en  Efiyple.où  il  fui  accueilli  avec  un  grand empressement  par  le  gouvernement  et  par le  peuple.  Il  mourut  au  Vieux-Caire,  l'an
+Im  (io3i  de  J.  C).
 
-'  Voy.  le  Bioyraplucal  Dictionary  d'Ibn Khallikan,  t.  H,  p.  166.
+'  Voy.  le  Bioyraplucal  Dictionary  d'Ibn
+Khallikan,  t.  H,  p.  166.
 
 '  Abou  '1-Cacem  Abd  el-Kerîm  Ibn  el-
 
@@ -454,18 +487,27 @@ Fadl  el-Cazouini  er-Rafêi ,  imam  de  l'école charèite,  fut  le  plus  sa
 '  Voy.  la  i"  partie,  p.  Sga,  noie  a.
 
 *  Eïîz  ed-Dîn  Abou  MobammedAbdel-
-AzÎ7.  Ibn  Abd  es-Selam  es-Selemi,  natif  de Damas,  alla  s'établir  en  Egypte.  On  le  regarda comme  le  jurisconsulte  le  plus  savant de  l'époque.  11  composa  plusieurs  ouvrages et  mourut  au  Vieux-Caire,  l'an  66o (laGa  de  J.  C).  —  Dans  le  texte  arabe,
+AzÎ7.  Ibn  Abd  es-Selam  es-Selemi,  natif  de
+Damas,  alla  s'établir  en  Egypte.  On  le  regarda comme  le  jurisconsulte  le  plus  savant de  l'époque.  11  composa  plusieurs  ouvrages et  mourut  au  Vieux-Caire,  l'an  66o
+(laGa  de  J.  C).  —  Dans  le  texte  arabe,
 
 il  faut  insérer  l  ■&..;[  après  ^viLJl.
 
-'  L'imam  Nedjm  ed-Din  Abou  '1-Abbas Ahmed  Ibn  Mohammed  Ibn  er-Refàa,  le plus  savant  légiste  de  son  temps,  composa plusieurs  ouvrages  sur  la  science  qu'il  cultivait; l'un  formait  vingt  volumes  et  s'intitula ElKlfaîa  «  la  suffisance;  »  l'autre i  en soixante  volumes,  portait  le  titre  d'£/- Matleb  •  le  répertoire.  »  Il  laissa  aussi  un
+'  L'imam  Nedjm  ed-Din  Abou  '1-Abbas
+Ahmed  Ibn  Mohammed  Ibn  er-Refàa,  le plus  savant  légiste  de  son  temps,  composa plusieurs  ouvrages  sur  la  science  qu'il  cultivait; l'un  formait  vingt  volumes  et  s'intitula ElKlfaîa  «  la  suffisance;  »  l'autre i  en soixante  volumes,  portait  le  titre  d'£/-
+Matleb  •  le  répertoire.  »  Il  laissa  aussi  un
 
-traité  sur  les  poids  et  mesures.  Sa  mort eut  lieu  au  Vieux-Caire,  l'an  710  (i3 iode J.  C).
+traité  sur  les  poids  et  mesures.  Sa  mort eut  lieu  au  Vieux-Caire,  l'an  710  (i3 iode
+J.  C).
 
 *  Teki  ed-Dîn  Abou  '1  Feth  Mobamméci
-Ibn  Ali  Ibn  Ouclib  el-Cocheiri,  surnommé Ibn  Uakik  el-Aîd,  étudia  le  droit  sous  Ibn Abd  es-Selam.  Il  remplit  les  fonctions  de grand  cadi  chafèite  en  Egypte,  et  mourut l'an  70a  (i3oa  de  J.  C).  —  Dak(k  cl-Aîd •  la  farine  de  la  fête  •  était  le  sobriquet de  son  grand-père,  mais  les  biographes ne  disent  pas  pourquoi  il  fut  ainsi  nommé.
+Ibn  Ali  Ibn  Ouclib  el-Cocheiri,  surnommé
+Ibn  Uakik  el-Aîd,  étudia  le  droit  sous  Ibn
+Abd  es-Selam.  Il  remplit  les  fonctions  de grand  cadi  chafèite  en  Egypte,  et  mourut l'an  70a  (i3oa  de  J.  C).  —  Dak(k  cl-Aîd •  la  farine  de  la  fête  •  était  le  sobriquet de  son  grand-père,  mais  les  biographes ne  disent  pas  pourquoi  il  fut  ainsi  nommé.
 
-'  Teki  ed-Din  Abou  'I  Hacen  Ali  Ibn  Abd el-Kali  cs-Sol)ki,  natif  de  Sobk,  village dans  la  province  égyptienne  nommée  El-Menoafiya,  étudia  le  droit  sous  Ibn  er-Refâa  et  composa  plusieurs  "ouvrages.  Cet  illustre jurisconsulte  mourut  en  Égvptel'an 766  (i355de  J.  C).
+'  Teki  ed-Din  Abou  'I  Hacen  Ali  Ibn  Abd el-Kali  cs-Sol)ki,  natif  de  Sobk,  village dans  la  province  égyptienne  nommée  El-
+Menoafiya,  étudia  le  droit  sous  Ibn  er-Refâa  et  composa  plusieurs  "ouvrages.  Cet  illustre jurisconsulte  mourut  en  Égvptel'an
+766  (i355de  J.  C).
 
 *  Ciradj  ed-Dîn  Abou-Hafs  Omar  el-
 Bolkîni ,  cheikh  el-islam  et  chef  des  Chaféites de  l'Egypte,  fut  regardé  comme  le plus  savant  jurisconsulte  de  son  temps.  Il était  profondément  versé  dans  toutes  les sciences  philosophiques.  Né  dans  un  village d'Egypte  appelé  Dolkîn,  \\  mourut au  Caire  vers  l'an  8o5  de  l'hégire  (i4o3 deJ.  C).
@@ -493,14 +535,17 @@ Ce  dernier  pays  posséda  le  cadi  malckite  IsmaïP,  ses  conteniporains I
 
 '  Abou  Isliac  Ismaïl  Ibn  Ishac.jurisi-onaullc  de  l'école  de  Malek,  remplit  les fonctions  de  cadi  à  Bnglidad.  Il  mourut dans  cette  ville  l'an  aoa  de  l'hégire  (817- 818  de  J.  C).  Il  composa  plusieurs  ouvrages sur  les  traditions,  la  jurisprudence et  les  sept  leçons  coraniques.  —  Les  dictionnaires biographiques  en  langue  arabe et  les  divers  ouvrages  qui  renferment  les annales  de  l'islamisme,  et  qui  se  trouvent à  la  Bibliothèque  impériale ,  fournissent peu  de  notions  sur  les  docteurs  malekites de  l'Irac.  Aussi  me  vois-je  dans  l'impossibilité de  donner  des  renseignements  sur les  quatre  personnage»  dont  les  noms  vont suivre.
 
-'  Variantes:  yij-^  (klioiinoz),  y-^.j^ (khoueîz).
+'  Variantes:  yij-^  (klioiinoz),  y-^.j^
+(khoueîz).
 
 *  Variante  :  oUiil  {El-Mclhnab).
 
 '  Variante  :  El-Hocein.
 
 '  L'article  sur  la  science  de  la  controverse (^^Lii-  i.c  ,  que-Haddji  Khalifa  a donné  dans  son  Dictionnaire  bibliographique, nous  apprend  qu'Ibn  el-Cassar, le  Malekite,  composa  un  ouvrage  intitulé  :
-Oïoun  el-Addlu  «  les  sources  des  preuves.  • La  date  de  la  mort  de  ce  docteur  n'y  est pas  indiquée,  probablement  parce  que Haddji  Khalifa  l'ignorait.
+Oïoun  el-Addlu  «  les  sources  des  preuves.  •
+La  date  de  la  mort  de  ce  docteur  n'y  est pas  indiquée,  probablement  parce  que
+Haddji  Khalifa  l'ignorait.
 
 '  Voy.  ci-devant,  p.  la.
 
@@ -533,11 +578,16 @@ lions  dans  les  chapitres.  •  Selon  le  traducteur turc,  ces  mots  signi
 
 '  Voyez  la  i"  partie,  p.  337.
 
-'  Abou  Siîd  Kiialaf  Ibn  Abi  '1-Cacem el-Azdi  el-Beradaï,  natif  de  Saragosse  et docteur  de  l'école  malekite,  est  l'auteur d'une  édition  corrigée  du  célèbre  traité  le Modauwena;  son  ouvrage,  qu'il  intitula  le Tehdib  (refonte), jouit  d'une  haute  réputation. Il  vivnitaù  iv'sièrle  de  l'hégire  et  avait probablement  fait  ses  études  à  Cairouan.
+'  Abou  Siîd  Kiialaf  Ibn  Abi  '1-Cacem el-Azdi  el-Beradaï,  natif  de  Saragosse  et docteur  de  l'école  malekite,  est  l'auteur d'une  édition  corrigée  du  célèbre  traité  le
+Modauwena;  son  ouvrage,  qu'il  intitula  le
+Tehdib  (refonte), jouit  d'une  haute  réputation. Il  vivnitaù  iv'sièrle  de  l'hégire  et  avait probablement  fait  ses  études  à  Cairouan.
 
-'  Abou  '1-Ouelîd  Mohammed  Ibn  Ahmed Ibn  Ahmed  Ibn  Hochd,  grand-pt're du  célèbre  philosophe  Averrocs  et  cadi  de Cordoue ,  se  distingua  par  son  zèle  pour  la religion  et  par  les  grandes  connaissances qu'il  déploya  comme  jurisconsulte  et  pro-Prolcgomtnc». —  lu.
+'  Abou  '1-Ouelîd  Mohammed  Ibn  Ahmed Ibn  Ahmed  Ibn  Hochd,  grand-pt're du  célèbre  philosophe  Averrocs  et  cadi  de
+Cordoue ,  se  distingua  par  son  zèle  pour  la religion  et  par  les  grandes  connaissances qu'il  déploya  comme  jurisconsulte  et  pro-
+Prolcgomtnc». —  lu.
 
-(1 1  a6  de  J.  C.) ,  il  passa  en  Mauritanie  afin d'exposer  au  sultan  aimoravide  Ali  Ibn Youçof  le  malheureux  état  de  l'Espagne , et  de  le  pousser  à  prendre  des  mesures alin  de  garantir  les  musulmans  espagnols contre  les  attaques  du  roi  d'Aragon  ,  All'onse  le  Batailleur.  Rentré  it  Cordoue,  il reprit  ses  leçons  et  mourut  dans  cette  ville, le  1 1  du  mois  ileduu  'l-kaada  5ao(38nov. 1  ia6  de  J.  C).  La  Bibliothèque  impériale possède  un  exemplaire  de  l'ouvrage  qui renferme  les  opinions  juridiques  d'Ibn lioclid ,  le  grand-père.  L'ordre  suivi  dans ce  recueil  est  celui  de  tous  les  traités  de droit  musulman.  Ce  manuscrit,  écrit  l'an 72a  de  l'hégire  (i3aa  de  J.  C),  fait  partie du  Supplément  arabe  et  porte  le  n°  SgS.  Il forme  un  gros  volume  grand  in-A°,  et  offre un  type  parfait  du  caractère  maghrebin-
+(1 1  a6  de  J.  C.) ,  il  passa  en  Mauritanie  afin d'exposer  au  sultan  aimoravide  Ali  Ibn
+Youçof  le  malheureux  état  de  l'Espagne , et  de  le  pousser  à  prendre  des  mesures alin  de  garantir  les  musulmans  espagnols contre  les  attaques  du  roi  d'Aragon  ,  All'onse  le  Batailleur.  Rentré  it  Cordoue,  il reprit  ses  leçons  et  mourut  dans  cette  ville, le  1 1  du  mois  ileduu  'l-kaada  5ao(38nov. 1  ia6  de  J.  C).  La  Bibliothèque  impériale possède  un  exemplaire  de  l'ouvrage  qui renferme  les  opinions  juridiques  d'Ibn lioclid ,  le  grand-père.  L'ordre  suivi  dans ce  recueil  est  celui  de  tous  les  traités  de droit  musulman.  Ce  manuscrit,  écrit  l'an 72a  de  l'hégire  (i3aa  de  J.  C),  fait  partie du  Supplément  arabe  et  porte  le  n°  SgS.  Il forme  un  gros  volume  grand  in-A°,  et  offre un  type  parfait  du  caractère  maghrebin-
 
 3
 
@@ -554,15 +604,19 @@ espagnol.  Le  dernier  chapitre  est  du  compilateur Ibn  el-Ouezzan,  et  ren
 '  Ce  long  paragraphe  ni  la  première moitié  du  paragraphe  suivant  ne  se  trouvent ni  dans  l'édition  de  Bouiac,  ni  dans les  manuscrits  C  et  D;  on  les  lit  dans  le manuscrit  A  et  dans  la  traduction  turque.
 Ils  remplacent  un  antre  passage  beaucoup plus  court  dont  M.  Quatremère  a  donné  le lexteennote.etdontj'offreicila  traduction:
 
-«  Ensuite  parut  le  livre  dans  lequel  Abou Amr  Ibn  el-Hadjeb  résuma  les  diverse» voies  suivies  par  les  sectateurs  de  l'école (malekite),  dans  le  but  d'éclaircir  le  sujet de  chaque  chapitre  (du  traité  dont  ils  se servaient};  il  y  fit  aussi  connaître  les  diverses opinions  énoncées  par  les  docteurs malekites  sur  chaque  question  à  résoudre.
+«  Ensuite  parut  le  livre  dans  lequel  Abou
+Amr  Ibn  el-Hadjeb  résuma  les  diverse» voies  suivies  par  les  sectateurs  de  l'école
+(malekite),  dans  le  but  d'éclaircir  le  sujet de  chaque  chapitre  (du  traité  dont  ils  se servaient};  il  y  fit  aussi  connaître  les  diverses opinions  énoncées  par  les  docteurs malekites  sur  chaque  question  à  résoudre.
 Ce  traité  forma  donc  un  répertoire  de toutes  les  matières  qui  avaient  attiré  l'at-
 
-tention de  celte  école.  Le  système  malekite $e  conserva  en  Egypte  depuis  -le  temps d'El-Harcth  Ibn  Meskîn ,  d'Ibn  Moïyesser, d'Ibn  el-Lehîb,  d'Ibn  Rechik  et  d'Ibn  Ata 'llah.  J'ignore  à  qui  Ibn  cl-Hadjeb  devait ses  renseignements,  mais  je  sais  qu'il  parut après  la  chute  de  l'empire  fatemide,  à  la suite  de  la  suppression  du  système  dejurisprudence  particulier  aux  gens  de  la  maison, et  de  l'apparition  des  docteurs  chafêites  cl  malekites  (dans  la  vie  active).
+tention de  celte  école.  Le  système  malekite $e  conserva  en  Egypte  depuis  -le  temps d'El-Harcth  Ibn  Meskîn ,  d'Ibn  Moïyesser, d'Ibn  el-Lehîb,  d'Ibn  Rechik  et  d'Ibn  Ata
+'llah.  J'ignore  à  qui  Ibn  cl-Hadjeb  devait ses  renseignements,  mais  je  sais  qu'il  parut après  la  chute  de  l'empire  fatemide,  à  la suite  de  la  suppression  du  système  dejurisprudence  particulier  aux  gens  de  la  maison, et  de  l'apparition  des  docteurs  chafêites  cl  malekites  (dans  la  vie  active).
 Vers  la  (in  du  vti'  siècle,  son  livre  fut  introduit dans  la  Mourilanie,  où.  .  .  etc.  >
 
 •  Voy.  ci-devant  p.  16.
 
-'  Abou  Merouan  Abd  el-Melek  Ibn  Abd el-.Azîz,  surnommé  Ibn  el-Madjichoan, était  nalif  de  Médine.  Il  étudia  la  jurisprudence sous  Malek.  Sa  mort  eut  lieu  l'an 2i3  de  l'hégire  (828-839  de  J.  C).  — Dans  le  texte  imprimé,  il  faut  lire  (j^.<î:^Ul , à  la  place  d'^jy^Uî.
+'  Abou  Merouan  Abd  el-Melek  Ibn  Abd el-.Azîz,  surnommé  Ibn  el-Madjichoan, était  nalif  de  Médine.  Il  étudia  la  jurisprudence sous  Malek.  Sa  mort  eut  lieu  l'an 2i3  de  l'hégire  (828-839  de  J.  C).  —
+Dans  le  texte  imprimé,  il  faut  lire  (j^.<î:^Ul , à  la  place  d'^jy^Uî.
 
 DIBN  KHALDOUN.  19
 
@@ -648,13 +702,18 @@ Le  partage  des  successions  est  un  noble  art,  parce  qu'il  exige  une r�
 
 Quelques-uns  des  docteurs  qui  ont  abordé  ce  sujet  se  sont  laissé porter  à  un  excès  dans  le  développement  de  leurs  calculs;  s' étant proposé  des  problèmes  dont  la  solution  ne  peut  s'obtenir  que  par l'emploi  de  l'algèbre,  de  l'extraction  des  racines  et  d'autres  branches  P.  i6.
 
-'  Abou  Nasr  Ahmed  Ibn  Abd  Allah  Ibn Thabet ,  docteur  charêite ,  natif  de  Bokhara et  auteur  d'un  traité  des  partages  intitulé El-Mohaddeb  (le  refondu),  mourut  l'an 44?  (io55-io56dcJ.  C).
+'  Abou  Nasr  Ahmed  Ibn  Abd  Allah  Ibn
+Thabet ,  docteur  charêite ,  natif  de  Bokhara et  auteur  d'un  traité  des  partages  intitulé
+El-Mohaddeb  (le  refondu),  mourut  l'an 44?  (io55-io56dcJ.  C).
 
-'  Abou'l  CacemAhmed  Ibn  Mohammed Ibn  Khalef  el-Haoufi,  natif  de  Séville  et auteur  d'un  traité  sur  \csferaid  (portions légales),  mourut  l'an  588  (i  igî  de  J.  C).
+'  Abou'l  CacemAhmed  Ibn  Mohammed
+Ibn  Khalef  el-Haoufi,  natif  de  Séville  et auteur  d'un  traité  sur  \csferaid  (portions légales),  mourut  l'an  588  (i  igî  de  J.  C).
 
-'  Notre  auteur  nous  apprend,  dans  son Hist.  des  Berbers,  t.  III ,  p.  a66 ,  267,  qu'en ran4a9(io37-io38deJ.  C.)  Abou'1-Ha-
+'  Notre  auteur  nous  apprend,  dans  son
+Hist.  des  Berbers,  t.  III ,  p.  a66 ,  267,  qu'en ran4a9(io37-io38deJ.  C.)  Abou'1-Ha-
 
-cen  Ibn  el-Monemmer,  législe  qui  s'était distingué  par  ."a  connaissance  des  règles  à suivre  dans  le  partage  des  successions ,  et qui  était  président  du  conseil  municipal qui  gouvernait  alors  la  ville  de  Tripoli, remit  celle  ville  entre  les  mains  d'un membre  de  la  famille  Khazroun,  qui  y  fit aussitôt  reconnaître  la  souveraineté  des Fatcmides  de  l'EgypIe.
+cen  Ibn  el-Monemmer,  législe  qui  s'était distingué  par  ."a  connaissance  des  règles  à suivre  dans  le  partage  des  successions ,  et qui  était  président  du  conseil  municipal qui  gouvernait  alors  la  ville  de  Tripoli, remit  celle  ville  entre  les  mains  d'un membre  de  la  famille  Khazroun,  qui  y  fit aussitôt  reconnaître  la  souveraineté  des
+Fatcmides  de  l'EgypIe.
 
 *  Il s'agitde l'imam  £/-//aremei'rt.(Vov. la
 1  "partie,  p.  Sg  1 ,  note  4,  et  ci-après ,  p.  1 4o, a* chapitre,  sur  le  partage  des  successions.  )
@@ -836,12 +895,15 @@ D'IBN  KHALDOUN.
 
 rites.  Citons  ensuite  le  Kitab  el-Omod  (livre  d'appuis),  dont  l'auteur se  nommait  Abd  el-Djebbar\  et  le  Kilab  el-Motamed  (le  livre  bien  appuyé), commentaire  qu'Abou  'l-Hoceïn  *  cl-Basri  composa  sur  cet  ouvrage. Ces  deux  auteurs  appartenaient  à  l'école  des  Motazelites.  Les quatre  traités  que  nous  venons  de  nommer  servirent  de  base  et  de fondements  à  cette  branche  de  science.  Plus  tard,  deux  docteurs,  qui tenaient  le  premier  rang  parmi  les  scolastiques  des  derniers  siècles, résumèrent  le  contenu  de  ces  quatre  ouvrages  :  l'un,  Fakhr  ed-Dîn Ibn  el-Khatîb^,  donna  à  son  abrégé  le  titre  (Y El-M absout  (la  récolte), et  l'autre,  Seïf  ed-Dîn  el-Amedi  *,  appela  le  sien  le  Kitab  el-Ahkam (livre  des  décisions).  Il  y  avait  une  différence  marquée  entre  les  méthodes de  vérification  et  de  démonstration  suivies  par  ces  deux  auteurs :  Ibn  el-Khatîb  aimait  à  multiplier  les  exemples  et  les  preuves, tandis  qu'EI-Amedi  s'appliquait  à  bien  assurer  ses  procédés  et  à fixer  avec  précision  la  ramification  des  problèmes.  Le  Mahsoul  de l'imam  Ibn  el-Khatîb  fut  abrégé  par  plusieurs  de  ses  disciples,  tels que  Ciradj  ed-Dîn  el-Ormeoui  ^  qui  donna  à  son  travail  le  titre  <ÏEt-Tahcîl  (l'acquisition),  et  Tadj  ed-Din  el-Ormeoui  ^  qui  intitula  le  sien
 
-litulé  Mélamjes  de philosoiibiejuiveet  arabe , p.  366  ;  V Essai  sar  les  écoles  philosophiques chez  les  Arabes,  de  M.  Sclimoelders ,  et  les Mémoires  de  l'Académie  de  Berlin  ,  pour l'an  i858,  p.  a^o;  article  de  M.  Kosche.)
+litulé  Mélamjes  de philosoiibiejuiveet  arabe , p.  366  ;  V Essai  sar  les  écoles  philosophiques chez  les  Arabes,  de  M.  Sclimoelders ,  et  les
+Mémoires  de  l'Académie  de  Berlin  ,  pour l'an  i858,  p.  a^o;  article  de  M.  Kosche.)
 
-'  Le  cadi  Abd  el-Djebbar  Ibn  Abmed Ibn  Abd  el-Djebbar  el-Hemdani,  natif d'Acedabad  en  Perse,  composa  plusieurs ouvrages  sur  la  jurisprudence.  On  lui  attribue aussi  un  dictionnaire  biographique des  docteurs  mota/.elites.  Il  mourut  l'an àib  (ioa/4-1025  de  J.  C.)
+'  Le  cadi  Abd  el-Djebbar  Ibn  Abmed
+Ibn  Abd  el-Djebbar  el-Hemdani,  natif d'Acedabad  en  Perse,  composa  plusieurs ouvrages  sur  la  jurisprudence.  On  lui  attribue aussi  un  dictionnaire  biographique des  docteurs  mota/.elites.  Il  mourut  l'an àib  (ioa/4-1025  de  J.  C.)
 
 '  Il  faut  lire  (jy»i^  à  la  place  d'^^^-Jl.
-Le  manuscrit  C,  l'édilion  de  Boulac,  la traduction  turque  et  le  dictionnaire  bibliographique de  Haddji  khalifa  offrent  la bonne  leçon.  —  Ce  docteur,  dont  les  noms étaient  Abou '1-Hoceïn  Mohammed  Ibn Prolégomènes.  —  m.
+Le  manuscrit  C,  l'édilion  de  Boulac,  la traduction  turque  et  le  dictionnaire  bibliographique de  Haddji  khalifa  offrent  la bonne  leçon.  —  Ce  docteur,  dont  les  noms étaient  Abou '1-Hoceïn  Mohammed  Ibn
+Prolégomènes.  —  m.
 
 .Vli  el-Basri  {originaire  de  Basra) ,  mourut l'an  463  (1070-1071  de  J.  C).
 
@@ -849,7 +911,8 @@ Le  manuscrit  C,  l'édilion  de  Boulac,  la traduction  turque  et  le  dicti
 
 '  Abou  'l-Hacen  Ali  Ibn  Abi  Ali ,  surnommé Seîf  ed-Dln  el-Amedi,  docteur  de 1  école  chafêite ,  composa  plusieurs  ouvrages dont  on  trouvera  les  titres  dans  le dictionnaire  biographique  de  Haddji  Khalifa. 11  mourut  à  Damas,  l'an  63i  (ia3.3- i23AdeJ.  C).
 
-'  Le  cadi  Ciradj  ed-Dîn  Abou  '1-Theiia Mahmoud  Ibn  .Abi  Bekr  el-Ormeoui  (originaire d'Ormîa,  ville  de  l'Aderbeïdjan) mourut  en  683  (laSS-iaSi  de  J.  C).  Il est  auteur  de  plusieurs  ouvrages.
+'  Le  cadi  Ciradj  ed-Dîn  Abou  '1-Theiia
+Mahmoud  Ibn  .Abi  Bekr  el-Ormeoui  (originaire d'Ormîa,  ville  de  l'Aderbeïdjan) mourut  en  683  (laSS-iaSi  de  J.  C).  Il est  auteur  de  plusieurs  ouvrages.
 
 '  Selon  Haddji  Khalifa,  le  cadi  Tadj ed-Dîn  Mohammed  Ibn  Hoceïn  el-Oniieoui mourut  l'an  656  (1  a 58  de  J.  C).
 
@@ -861,18 +924,26 @@ Kilab  el-Hacel  (livre  du  résultat).  Cliihab  ed-Dîn  el-Carafi  '  y  pui
 
 Le  système  suivi  par  les  Hanefites  a  fait  naître  beaucoup  d'ouvrages, dont  les  meilleurs,  dans  les  temps  anciens,  furent  ceux  d'Abou Zeïd  ed-Debouci*,  et,  dans  les  temps  modernes,  ceux  de  l'imam hanefite  Seïf  el-Islam  el-Pezdevi  '.  Ce  dernier  traite  son  .sujet  avec
 
-'  Le  docteur  malekitc  Cliihab  ed-Dîn Abou  'I-Abbas  Ahmed  Ibn  Idris  cl-Carali moiirnt  l'an  68/i  (laSS-iaSC  de  .1.  C).
+'  Le  docteur  malekitc  Cliihab  ed-Dîn
+Abou  'I-Abbas  Ahmed  Ibn  Idris  cl-Carali moiirnt  l'an  68/i  (laSS-iaSC  de  .1.  C).
 
-'  Naçîr-ed-Dîn  Abd  Allali  Ibn  Omar  el-Beidaoui,  l'auteur  de  l'ouvrage  cité  par Ibn  Kbaldouni  est  le  même  qui  composa le  célèbre  commentaire  coranique  dont nous  devons  une  excellente  édition  aux soin.s  de  M.  Fleischer.  Beïdaoui  mourut l'an  685  (ia86  de  J.  C).
+'  Naçîr-ed-Dîn  Abd  Allali  Ibn  Omar  el-
+Beidaoui,  l'auteur  de  l'ouvrage  cité  par
+Ibn  Kbaldouni  est  le  même  qui  composa le  célèbre  commentaire  coranique  dont nous  devons  une  excellente  édition  aux soin.s  de  M.  Fleischer.  Beïdaoui  mourut l'an  685  (ia86  de  J.  C).
 
-'  Pour  ^^'j,  lisez  ^^t.  —  Abou  Amr Othman  Ibn  Omar  Ibn  el-Hadjeb,  surnommé Djemal  ed-Dîn,  naquit  dans  la haute  Egypte  vers  l'année  670  de  l'hégire (1  175  de  J.  C).  Il  (il  ses  études  au  Caire, enseigna  la  doctrine  du  rite  malekite  à  Damas et  rentra  ensuite  dans  son  pays,natal.
+'  Pour  ^^'j,  lisez  ^^t.  —  Abou  Amr
+Othman  Ibn  Omar  Ibn  el-Hadjeb,  surnommé Djemal  ed-Dîn,  naquit  dans  la haute  Egypte  vers  l'année  670  de  l'hégire
+(1  175  de  J.  C).  Il  (il  ses  études  au  Caire, enseigna  la  doctrine  du  rite  malekite  à  Damas et  rentra  ensuite  dans  son  pays,natal.
 
 Il  mourut  à  Alexandrie  l'an  G46  (  1349).
-—  J'ai  déjà  parlé  de  ce  littérateur  dans  l'introduction de  la  première  partie,  p.  xx, note  6,  mais,  par  une  erreur  bien  regrettable, j'ai  dit  qu'il  était  natif  de  Jaén  m Espagne.  Sa  vie  se  trouve  dans  ma  traduction anglaise  du  dictionnaire  biographique d'Ibn  Khallikan,  vol.  II,  p.  igS.
+—  J'ai  déjà  parlé  de  ce  littérateur  dans  l'introduction de  la  première  partie,  p.  xx, note  6,  mais,  par  une  erreur  bien  regrettable, j'ai  dit  qu'il  était  natif  de  Jaén  m
+Espagne.  Sa  vie  se  trouve  dans  ma  traduction anglaise  du  dictionnaire  biographique d'Ibn  Khallikan,  vol.  II,  p.  igS.
 
 '  Voyez  ci-devanl,  p.  Sa.
 
-'  Abou  '1-Yosr  Ali  Ibn  Mohammed  el-Pezdevi  (en  arabe,  Bezdoui),  auteur  de plusieurs  traités  sur  la  jurisprudence  et docteur  de  l'école  hanefite,  mourut  l'an 48a  (1089-1090  de  J.  C).  Son  ouvrage, VOsoul',  ou  «principes  de  droit,»  eut  un grand  nombre  de  commentateurs.  Ce  savant portait  les  surnoms  de  Fakhr  el-Jt-
+'  Abou  '1-Yosr  Ali  Ibn  Mohammed  el-
+Pezdevi  (en  arabe,  Bezdoui),  auteur  de plusieurs  traités  sur  la  jurisprudence  et docteur  de  l'école  hanefite,  mourut  l'an 48a  (1089-1090  de  J.  C).  Son  ouvrage,
+VOsoul',  ou  «principes  de  droit,»  eut  un grand  nombre  de  commentateurs.  Ce  savant portait  les  surnoms  de  Fakhr  el-Jt-
 
 DIBN  KHALDOUN.
 
@@ -889,7 +960,9 @@ Cette  diversité  d'opinions  provient  de  la  manière  dont  on  avait chois
 
 lam  et  de  Seîf  el-hlam.  Il  est  rare  de  trouver deux  surnoms  du  même  genre  portés par  le  même  individu.
 
-'  IVlodaffer  ed-Dîn  Ahmed  Ibn  Ali  es-Saali,  docteur  de  l'école  hanefitc  et  originaire de  Uaglidad ,  mourutl'an  69/i  (1  ^94* 1396  de  J.  C).  Son  ouvrage,  intitulé Bedià  'n-Nidham,  c'est-à-dire  «  original  par son  arrangement,  »  eut  un  trcs-grand nombre  de  commentateurs  parmi  les  Hnnefites  et  les  Chaféites.
+'  IVlodaffer  ed-Dîn  Ahmed  Ibn  Ali  es-
+Saali,  docteur  de  l'école  hanefitc  et  originaire de  Uaglidad ,  mourutl'an  69/i  (1  ^94* 1396  de  J.  C).  Son  ouvrage,  intitulé
+Bedià  'n-Nidham,  c'est-à-dire  «  original  par son  arrangement,  »  eut  un  trcs-grand nombre  de  commentateurs  parmi  les  Hnnefites  et  les  Chaféites.
 
 '  Ici  et  plus  loin  l'auteur  semble  croire que  les  quatre  grands  jurisconsultes  fondateurs des  quatre  écoles  de  droit  orthodoxes vivaient  à  la  même  époque ,  ce  qui n'est  pas  exact.  Abou  Hanifu  mourut  l'an i5o  de  l'hégire;  Malck,  l'an  17g;  Ciiafèi, l'an  ao4 ,  et  Ibn  Hanbel ,  l'an  a4 1  ■  Ibn  Khaldoun  a  sans  doute  voulu  dire  que  les  controverses dont  il  s'agit  eurent  lieu  jusqu'.«i la  mort  des  quatre  imams.
 
@@ -965,7 +1038,8 @@ Nous  commencerons  ce  chapitre  par  donner,  sous  une  forme  digne d'attent
 
 Toute  chose  qui,  dans  le  monde  sublunaire  a  eu  un  commencement*, tant  les  essences  (ou  individus)  que  les  actions  des  hommes et  celles  des  animaux ,  doit  nécessairement  avoir  eu  des  causes  antécédentes; causes  au  moyen  desquelles  cette  chose  arrive  conformément à  l'usage  établi  *  et  auxquelles  elle  doit  l'achèvement  de  son  être {èvTeXéx,eia)''.  Chacune  de  ces  causes,  ayant  eu  aussi  un  commencement, doit  dériver  d'une  autre  cause,  et  ainsi  de  suite,  en  remon-
 
-'  Les  iiLinuscrils  C  el  D  el  l'édition  de Boiilac  portent  <j!.sLiÙx.ù(l  j ,  la  bonne leçon.
+'  Les  iiLinuscrils  C  el  D  el  l'édition  de
+Boiilac  portent  <j!.sLiÙx.ù(l  j ,  la  bonne leçon.
 
 '  Le  texte  arabe  porte  ^  [tecret),  mot que  notre  auteur  emploie  quelquefois  avec le  sens  de  [J\M>t ,  c'est-à-dire  •  la  nature réelle ,  mais  abstraite ,  d'une  chose.  »
 
@@ -1267,7 +1341,8 @@ Les  connaissances  scientifiques  et  les  arts  s'étant  ensuite  multipliés
 *  Je  lisyiÀj  avec  le  manuscrit  D.  Le
 manuscrit  C  porte  ^iio.
 
-'  (Voy.  la  i"  partie,  p. aay, note3.)  — Les  deux  textes  imprimés  portent  «O»^ *JL» Ji ,  ainsi  que  les  manuscrits;  mais  if est  certain  que  le  mol  iduvax  ne  fait  pas partie  du  titre  de  ce  traité,  et  le  traducteur turc  ne  l'a  pas  rendu.  Si  notre  auteur  a inséré  ce  mot  ici  à  dessein,  il  faut  supposer qu'il  voulait  indiquer  le  chapitre  de l'ouvrage  qui  traite  des  articles  de  foi.
+'  (Voy.  la  i"  partie,  p. aay, note3.)  —
+Les  deux  textes  imprimés  portent  «O»^ *JL» Ji ,  ainsi  que  les  manuscrits;  mais  if est  certain  que  le  mol  iduvax  ne  fait  pas partie  du  titre  de  ce  traité,  et  le  traducteur turc  ne  l'a  pas  rendu.  Si  notre  auteur  a inséré  ce  mot  ici  à  dessein,  il  faut  supposer qu'il  voulait  indiquer  le  chapitre  de l'ouvrage  qui  traite  des  articles  de  foi.
 
 '  (Voyez  la  i"  partie;  Introduction, p.  VIII,  notei. —  Le  livre  dont  Ibn  Klialdoun  parle  ici,  sans  le  désigner  par  son titre,  est  probablement  le  Temhld,  espèce de  commentaire  sur  le  Mowalla.
 
@@ -1296,7 +1371,8 @@ La  promulgation  de  cette  doctrine  pernicieuse  lit  énormément  de mal;  
 
 '  C'est-à-dire  les  attributs  de  Dieu  ne sont  ni  son  essence,  ni  quelque  chose  en dehors  de  son  essence,  car  ils  ne  seraient alors  que  des  accidents  de  l'essence.  (Voy. sur  ce  sujet  le  Guide  des  Egarés  de  Maiinonide ,  traduit  par  M.  Af  iink ,  t.  I ,  p.  1 83, i84,  i85.)
 
-'  Les  scolastiques  définissent  la  prédestination comme  l'attachement  de  la  volonté essentielle  aux  choses ,  dans  les  temps qui  leur  sont  particuliers;  ce  qui  veut dire  que  la  volonté,  attribut  de  l'Etre  su-Prolégomènes.  —  m.
+'  Les  scolastiques  définissent  la  prédestination comme  l'attachement  de  la  volonté essentielle  aux  choses ,  dans  les  temps qui  leur  sont  particuliers;  ce  qui  veut dire  que  la  volonté,  attribut  de  l'Etre  su-
+Prolégomènes.  —  m.
 
 prême,  se  met  en  rapport  avec  les  autres êtres  dans  les  temps  ou  cela  doit  se  làire, et  c'est  en  cela  que  consiste  la  prédestination.
 
@@ -1426,13 +1502,16 @@ Les  savants  d'entre  les  premiers  musulmans,  c'est-à-dire  d'entre les  Co
 
 '  Vuy.  la  a'  partie,  p.  ib3,  iiole  1.  Son père  Ujebr  s'appelait  aussi  Djobeïr.
 
-'  Elkrima  (ou  Akerma  selon  la  prononciation berbère)  était  originaire  de  la Mauritanie  et  de  race  berbère.  Devenu client  ou  affranchi  d'Ibn  Abbas,  il  s'appliqua à  l'élude  de  l'exégèse  coranique  et dn  droit  musulman,  et  finit  par  ôlre  regardé comme  l'homme  le  plus  savant  de Prolégomènes.  —  ni.
+'  Elkrima  (ou  Akerma  selon  la  prononciation berbère)  était  originaire  de  la
+Mauritanie  et  de  race  berbère.  Devenu client  ou  affranchi  d'Ibn  Abbas,  il  s'appliqua à  l'élude  de  l'exégèse  coranique  et dn  droit  musulman,  et  finit  par  ôlre  regardé comme  l'homme  le  plus  savant  de
+Prolégomènes.  —  ni.
 
 son  temps.  11  mourut  vers  l'an  )o6  de l'hégire  (724-725  Je  J.  C).
 
 '  Voy.  la  3*  partie,  p.  i63,  note  2.
 
-'  Amer  Ibn  Cborahil  es-Chabi  l'ut,  de son  temps,  le  docteur  le  plus  savant  de  la ville  de  Konfa.  Il  y  naquit  vers  l'an  20 de  l'hégire.  Sa  mort  eut  lieu  l'an  io4 (722-723  de  J.  C).
+'  Amer  Ibn  Cborahil  es-Chabi  l'ut,  de son  temps,  le  docteur  le  plus  savant  de  la ville  de  Konfa.  Il  y  naquit  vers  l'an  20 de  l'hégire.  Sa  mort  eut  lieu  l'an  io4
+(722-723  de  J.  C).
 
 '  Lilléral.  îles  conditions  de  Fheiire.  >
 
@@ -1508,7 +1587,12 @@ Ce  système  fut  appelé  la  science  de  la  parole  (la  scolastique),  soi
 
 '  Ou  excommunia.  Le  verbe  arabe  !<i-•;Dirie  :  «  déclarer  qu'on  ne  répond  pas pour  un  autre.  •
 
-'  Abou  Flodeïfa  Ouacel  Ibn  Atâ  ei-Gliazzal,  naquit  à  Médine  l'an  80  (699-700  de J.  C).  Il  enseigna  la  doctrine  motazelite à  Basra,  et  mourut  l'an  i3i  (748-749  de J.  C).  Dans  le  texte  arabe  il  faut  lire JiyiJl  à  la  place  de  <jtyuf
+'  Abou  Flodeïfa  Ouacel  Ibn  Atâ  ei-Gliaz-
+zal,  naquit  à  Médine  l'an  80  (699-700  de
+J.  C).  Il  enseigna  la  doctrine  motazelite
+à  Basra,  et  mourut  l'an  i3i  (748-749  de
+J.  C).  Dans  le  texte  arabe  il  faut  lire
+JiyiJl  à  la  place  de  <jtyuf
 
 *  Celle  parenthèse  est  justifiée  par  le
 
@@ -1517,7 +1601,8 @@ l'ail  et  parla  traduction  turque.  On  y  lit
 '  Mort  en  3 5o  (864  deJ.  C).
 
 '  Abou  'i-Cacem  Abd  Allah  el-Kaabi.
-fondateur  de  la  secte  motazelite  appelée  des Kaabiles,  mourut  en  817  (929  de  J.  C).
+fondateur  de  la  secte  motazelite  appelée  des
+Kaabiles,  mourut  en  817  (929  de  J.  C).
 
 '  Abou  Ali  '1-Djobbaï,  théologien  motazelite, mourut  l'an  3o3  (916  de  J.  C.).Son fils  Abou  Hachem  professa  les  mêmes  doctrines et  mourut  en  3ai  (933).  —  Lisez t^*U:i!  dans  le  texte  arabe.
 
@@ -1975,9 +2060,11 @@ El-Ferghani  *  nous  est  un  exemple  des  premiers;  dans  la  préface  qui 
 
 '  Pour  cal.5ja.yt  (J-ii^j  tiLfi,  lisez
 
-'  Quelques  Soufis  regardaient  comme des  apparences yi^^Jà^  (^awôfxeva.)  tout  ce qui  compose  le  monde  sensible.  —  Dans l'édition  de  Paris  la  même  phrase  se  trouve répétée  sous  une  autre  forme  plus  simple  ; mais  cela  provient  du  copiste ,  qui  a  reproduit, sans  y  faire  attention,  le  texte  de  la rédaction  primitive  que  l'auleur  avait  supprimée; aussi  faut -il  biffer  les  dernières lignes  de  la  page ,  à  commencer  par  le  mot Utjj  ,  dans  l'avaiit-dernière  ligne,  et  à  finir par  «Ji^Uùfc,  dans  la  dernière  ligne.  Le traducteur  turc  n'a  reconnu  que  la  nouvelle rédaction.
+'  Quelques  Soufis  regardaient  comme des  apparences yi^^Jà^  (^awôfxeva.)  tout  ce qui  compose  le  monde  sensible.  —  Dans l'édition  de  Paris  la  même  phrase  se  trouve répétée  sous  une  autre  forme  plus  simple  ; mais  cela  provient  du  copiste ,  qui  a  reproduit, sans  y  faire  attention,  le  texte  de  la rédaction  primitive  que  l'auleur  avait  supprimée; aussi  faut -il  biffer  les  dernières lignes  de  la  page ,  à  commencer  par  le  mot
+Utjj  ,  dans  l'avaiit-dernière  ligne,  et  à  finir par  «Ji^Uùfc,  dans  la  dernière  ligne.  Le traducteur  turc  n'a  reconnu  que  la  nouvelle rédaction.
 
-"  Selon  Hadji  Khalifa,  Mohammed Ibn  Ahmed  el-Ferghani  mourut  postérieurement à  l'année  700  (i3oo).  Ce  fut lui  qui,  le  premier,  composa  un  commentaire sur  le  Taïya  d'Ibn  el-Fared.
+"  Selon  Hadji  Khalifa,  Mohammed
+Ibn  Ahmed  el-Ferghani  mourut  postérieurement à  l'année  700  (i3oo).  Ce  fut lui  qui,  le  premier,  composa  un  commentaire sur  le  Taïya  d'Ibn  el-Fared.
 
 '  Le  grand  poète  mystique  Omar  Ibn el-l'^ared  mourut  au  Caire,  l'an  63a  (ia35 de  J.  C).  Sa  célèbre  cacîda  ou  poème  sur le  soufisme,  intilulée  Taïya,  a  été  publiée par  M.  dellamineren  i854.  M.  Grangeret de  Lagrangc  a  publié  d'autres  poèmes  du même  auteur  dans  son  Anthologie  arabe, et  M.  de  Sacy  en  a  donné  d'autres  dans le  troisième  volume  de  sa  Chrestomathie arabe.  La  collection  complète  des  poëmos d'Ibn  Fared ,  avec  un  double  commentaire, a  été  imprimée  à  Marseille  en  i855, par  les  soins  de  Rochaïd  Dalidah;  1  vol. in-S"  de  608  pages.
 
@@ -1992,15 +2079,19 @@ Cela  forme,  selon  eux,  le  monde  des  réalités,  la  présence  amaïenne
 '  J'ai  dû  inventer  les  mois  unitisme  et unéité  pour  représenter  les  termes  /Uiljo..
 (oaahdaniya)  et  jùiV^I  {ahdîya);  le  mot ïji^t  [ouehda)  signifie  unité.
 
-'  Je  lis  yi-^  avec  les  manuscrits  C  et D,  l'édition  de  Boulac  et  la  Iraduclion turque.
+'  Je  lis  yi-^  avec  les  manuscrits  C  et
+D,  l'édition  de  Boulac  et  la  Iraduclion turque.
 
-'  Selon  El-Djordjani ,  la  hadra ,  ou  présence amaïenne ,  est  le  degré  de  l'unili (ouehdiya),  c'est-à-dire,  probablement,  le plus  haut  degré  de  l'échelle  des  manifestations divines.  Selon  un  auteur  cité  dans le  Diclionary  of  technical  terms,  cette  présence est  la  vérité  des  vérités,  qui  n'a  pour
+'  Selon  El-Djordjani ,  la  hadra ,  ou  présence amaïenne ,  est  le  degré  de  l'unili
+(ouehdiya),  c'est-à-dire,  probablement,  le plus  haut  degré  de  l'échelle  des  manifestations divines.  Selon  un  auteur  cité  dans le  Diclionary  of  technical  terms,  cette  présence est  la  vérité  des  vérités,  qui  n'a  pour
 
-attribut  ni  la  nature del'Ètre divin  (hakiciya) ni  celle  des  cires  créé»  (khallsiya).  C'est une  essence  simple,  etc.  .  .  .  et,  sous  un certain  rapport,  elle  est  la  contre-parlie  de Vunilé.  Le  terme  amaïenne  (iJoLf  )  dérive de  amâ  (»Lf  )  «  nuage  élevé.  »
+attribut  ni  la  nature del'Ètre divin  (hakiciya) ni  celle  des  cires  créé»  (khallsiya).  C'est une  essence  simple,  etc.  .  .  .  et,  sous  un certain  rapport,  elle  est  la  contre-parlie  de
+Vunilé.  Le  terme  amaïenne  (iJoLf  )  dérive de  amâ  (»Lf  )  «  nuage  élevé.  »
 
 *  Pour  ui\3»Jf,  lisez  jl)Ol«:«JI.
 
-'  Par  le  mot  présence  (hodour)  doit  s'entendre une  manifestation  deladivinité.Ilya plusieurs  degrés  de  présence,  selon  la  doctrine des  Soufis  exailés.  Le  lerrae  hébaienne (iùoL*)  est  dérivé  de  liebâ ,  mot  servant  à désigner  les  atomes  ou  grains  de  poussière
+'  Par  le  mot  présence  (hodour)  doit  s'entendre une  manifestation  deladivinité.Ilya plusieurs  degrés  de  présence,  selon  la  doctrine des  Soufis  exailés.  Le  lerrae  hébaienne
+(iùoL*)  est  dérivé  de  liebâ ,  mot  servant  à désigner  les  atomes  ou  grains  de  poussière
 qui    flottent    dans    l'atmospbère    d'une
 
 i3.
@@ -2063,7 +2154,8 @@ relations   avec    les   derniers   Ismaéliens   rafedites   (hérétiques),  
 
 "  Littéral.  •  le  connaissant  vériCcaleur.  »
 
-'  Litléra).  «  les  degrés  des  gens  de  cette voie.  »  Dans  Ip  lexle  arabe  il  faut  lire 'ii»  JJl  à  la  place  de  ^^^iJI.
+'  Litléra).  «  les  degrés  des  gens  de  cette voie.  »  Dans  Ip  lexle  arabe  il  faut  lire
+'ii»  JJl  à  la  place  de  ^^^iJI.
 
 *  Abd-Allab  Ibn  Mobanimed  Ibn  Is-
 inaîl  el-.Ansari,  surnommé  £/-Weroui  (na-
@@ -2227,13 +2319,16 @@ Ce  fut  probablement  pour  cette  raison  que  les  légistes  et  les  chefs 
 Les  anciens  SouGs,  ceux  dont  les  noms  figurent  dans  la  lUçata  (d'El-Cocheïri),  ces  fanaux  de  la  foi,  dont  nous  avons  déjà  parlé,  ne  recherchaient jamais  le  dégagement  des  voiles  (des  sens)  ni  aucune  autre perception  de  ce  genre.  Leur  seule  pensée  était  de  suivre  les  bons exemples  et  de  s'y  conformer  autant  que  cela  leur  était  possible.
 Celui  d'entre  eux  à  qui  (une  de  ces  manifestations  "surnaturelles)  arrivait, s'en  détournait  aussitôt  et  n'y  faisait  plus  attention.  A  vrai  dire ,
 
-'  Soufi  célèbre  qui  mourut  en  261 (874-875  de  J.  C).  Ibn  KhuHikan  lui  a consacré  un  article  dans  son  diclioiinaire biographique.  (Voy.  ma  traduction  de  cet ouvrage,  vol.  I,  p.  66a.)
+'  Soufi  célèbre  qui  mourut  en  261
+(874-875  de  J.  C).  Ibn  KhuHikan  lui  a consacré  un  article  dans  son  diclioiinaire biographique.  (Voy.  ma  traduction  de  cet ouvrage,  vol.  I,  p.  66a.)
 
-'  Les  manuscrits  C  el  D  et  l'édition  de Doulac  portent  JLJ^.<i-X_l I ,  à  la  place  de
+'  Les  manuscrits  C  el  D  et  l'édition  de
+Doulac  portent  JLJ^.<i-X_l I ,  à  la  place  de
 
 Proicgomènes.  ^-  m.
 
-'  Ki-Halladj  fut  mis  à  mort  l'an  Sog (gaa  de  J.  C).  Une  de  ses  paroles  était:
+'  Ki-Halladj  fut  mis  à  mort  l'an  Sog
+(gaa  de  J.  C).  Une  de  ses  paroles  était:
 Je  suis  la  vérité,  c'est-à-dire ,  je  suis  Dieu.
 Il  disait  aussi:  Quand  tu  me  vois,  tu  te vois,  et  quand  ta  le  vois,  tu  nous  vois.  On trouvera  l'iiisloire  de  son  procès  dans la  traduction  d'Ibn  Khallikan,  volume  I. p.  4a3.
 
@@ -2427,7 +2522,8 @@ Passons  aux  Roum  (les  Grecs  et  les  Latins).  Chez  ces  peuples l'empire 
 On  dit  qu'ils  donnaient  des  lectures  sur  ces  sciences  à  l'abri  d'un portique  qui  les  garantissait  contre  le  soleil  et  le  froid.  Us  prétendaient faire  remonter  leur  doctrine  à  Locman  le  sage,  qui  l'aurait communiquée  à  ses  disciples ,  qui  l'auraient  transmise  à  Socrate  *.
 Celui-ci  l'enseigna  à  son  disciple  Platon,  qui  la  transmit  à  Aristote, qui  la  passa  à  ses  disciples  Alexandre  d'Aphrodisée ',  Themistius,  et autres.  Aristote  fut  le  précepteur  d'Alexandre,  roi  des  Grecs,  celui qui  vainquit  les  Perses  et  leur  enleva  fempire.  De  tous  les  philo-
 
-'  Selon  le  traducteur  turc,  ces  sages étaient  Pythagore,  Empédocle,  Socrate, Platon  et  Aristote.
+'  Selon  le  traducteur  turc,  ces  sages étaient  Pythagore,  Empédocle,  Socrate,
+Platon  et  Aristote.
 
 '  Lisez,  dans  le  texte  arabe,  ^j.»LHl.
 
@@ -2435,7 +2531,9 @@ Celui-ci  l'enseigna  à  son  disciple  Platon,  qui  la  transmit  à  Aristot
 
 '  Le  texte  porte  :  »  à  Socrate  du  tonneau. •  ibn  Khaldoun ,  à  l'exemple  de  Djemaled-Dîn  el-Kifti,  auteur  du  dictionnaire
 
-biographique  des  philosophes,  attribue  à Socrate  ce  qu'on  raconte  de  Diogène.  Le traducteur  turc  a  passé  par-dessus  le  mot (jiVl  (le  tonneau).  Il  a  connu  trop  bien l'histoire  de  la  philosophie  grecque  pour se  laisser  tromper.
+biographique  des  philosophes,  attribue  à
+Socrate  ce  qu'on  raconte  de  Diogène.  Le traducteur  turc  a  passé  par-dessus  le  mot
+(jiVl  (le  tonneau).  Il  a  connu  trop  bien l'histoire  de  la  philosophie  grecque  pour se  laisser  tromper.
 
 '  Ibn  Khaldoun  ne  paraît  pas  s'être  douté qu'Alexandre  d'Aphrodisée  était  venu  au monde  plus  de  cinq  siècles  après  Aristote.
 
@@ -2490,9 +2588,11 @@ J'ai  appris  qu'une  forte  provision  de  ces  connaissances  s'est  trouvée,
 
 '  Djaber  Ibn  Haïyan,  natif  de  Tarsus, s'élablil  dans  la  ville  de  Koufa  el  compila dans  un  grand  ouvrage  les  doctrines  de l'imam  Djafer  es-Sadec,  dont  il  fut  le  disciple. Cette  indication  montre  qu'il  était encore  vivant  au  milieu  du  viii*  siècle  de notre  ère.  Il  composa  plusieurs  traités  sur l'alchimie.  En  Europe,  les  adeptes  du moyen  âge  faisaient  le  plus  grand  cas  de .ses  écrits  :  Geber,  c'est-à-dire  Djaber,  était pour  eux  le  premier  des  alchimistes.  —  Le passage  mis  entre  des  parenthèses  manque dans  les  manuscrits  C  el  D  et  dans  l'édition de  Bouiac.
 
-'  Voyez  plus  loin ,  p.  17a  ,  une  note  sur Maslema.
+'  Voyez  plus  loin ,  p.  17a  ,  une  note  sur
+Maslema.
 
-^  Je  suis  l'édition  de  Bouiac,  qui  porte L^  à  la  place  de  *j  ,  et  U^iw»  à  la  place  de
+^  Je  suis  l'édition  de  Bouiac,  qui  porte
+L^  à  la  place  de  *j  ,  et  U^iw»  à  la  place  de
 
 *  La  leçon  du  texte  imprimé  n'est  jus-
 tifiée ni  par  l'édition  de  Bouiac  ni  par  les manuscrits  C  et  D.  Bouiac  porte  jsio,  elC et  D  j^.  Je  crois  qu'il  faut  lire  -^  ,  nom d'action  d'im  verbe  qui  signifie  s'accroupir, se  tenir  prêt  pour  sauter  sur  sa  proie ou  pour  éviter  un  danger,  guetter,  se  tenir sur  ses  gardes,  et  qui  se  construit  avec  la piéposilioii  jj./».  Notre  auteur  a  déjà  em-
@@ -2511,10 +2611,12 @@ La  première  de  ces  sciences  est  (la  théorie  de)  l'arithmétique, c'es
 ployé  ce  mol  dans  !a  i  "  parlie  des  Prolégomènes, p.  2/i,  1.  17  du  texte  arabe.  Je  le
 regarde  comme  l'équivalent  de  vi>y;-.|.
 
-'  Saad  ed-Dîn  Messaoud  Ibn  Omar  et-Teftazani,  auteur  de  plusieurs  traiiés  sur les  sciences  religieuses  et  philosophiques, mourut  l'an  792  (iSgo  de  J.  G.).  Les  ouvrages de  Teflazani  sont  Irès-estimés  et  ont fait  le  sujet  de  plusieurs  commentairos.
+'  Saad  ed-Dîn  Messaoud  Ibn  Omar  et-
+Teftazani,  auteur  de  plusieurs  traiiés  sur les  sciences  religieuses  et  philosophiques, mourut  l'an  792  (iSgo  de  J.  G.).  Les  ouvrages de  Teflazani  sont  Irès-estimés  et  ont fait  le  sujet  de  plusieurs  commentairos.
 Prolégomènes.  —  m.
 
-'  Feu  M.Wœpcke  inséra  dans  un  ouvrage publié  à  Rome  en  i856,  et  inlilulé  Recherclies  sur  plusieurs  ouvrages  de  Léonard  de Pise,  la  traduction  de  ce  chapitre  et  des  sept chapitres  suivants.  Il  me  permit  d'adopter son  travail  et  donna  son  approbation  aux modifications  que  j'avais  cru  devoir  y  apporter.
+'  Feu  M.Wœpcke  inséra  dans  un  ouvrage publié  à  Rome  en  i856,  et  inlilulé  Recherclies  sur  plusieurs  ouvrages  de  Léonard  de
+Pise,  la  traduction  de  ce  chapitre  et  des  sept chapitres  suivants.  Il  me  permit  d'adopter son  travail  et  donna  son  approbation  aux modifications  que  j'avais  cru  devoir  y  apporter.
 
 •7
 
@@ -2611,11 +2713,15 @@ PROLEGOMENES
 
 livre  est  très-difficile  pour  les  commençants  à  cause  de  la  rigueur  et  de l'enchaînement  des  démonstrations  qu'il  renferme.  C'est  un  ouvrage très-estimé;  j'ai  vu  nos  professeurs  en  faire  beaucoup  de  cas,  et  en effet  il  en  est  digne.  L'auteur  y  a  exposé  simultanément  le  contenu de  deux  traités  dont  l'un ,  composé  par  Ibn  Monaëm  \  s'appelle  Fikh el-Hisab  (les  lois  du  calcul)  et  dont  l'autre,  intitulé  El-Kamel  (le  complet) a  pour  auteur  El-Ahdeb.  Il  résuma  les  démonstrations  de  ces P.  97.  deux  ouvrages,  et  changea  les  lettres  (ou  signes)  conventionnelles  qui s'employaient  dans  ces  (démonstrations),  en  y  substituant  des  indications significatives  et  claires;  exposant  ainsi  le  secret  et  l'essence  du .  procédé  par  lequel  on  désigne  (les  théorèmes  du  calcul)  au  moyen  des signes^.  Toute  cette  matière  est  fort  obscure,  mais  la  difficulté  ne  provient que  des  démonstrations,  particularité  propre  aux  sciences  mathématiques; car,  bien  que  leurs  problèmes  et  leurs  opérations  soient faciles  à  comprendre,  il  en  est  autrement  quand  il  s'agit  de  les  expliquer, c'est-à-dire  de  donner  les  raisons  de  ces  opérations;  c'est là  que  l'entendement  rencontre  des  difficultés  qu'il  ne  trouve  pas  dans la  résolution  des  problèmes.  Ce  que  nous  venons  de  dire  mérite  l'attention du  lecteur.  Dieu  guide  par  sa  lumière  celai  qu'il  veut.
 
-'  El-Kifli  a  donné  un  court  article  sur Mohammed  Ibn  Eîça  Ibn  el-Monaëm  dans son  dictionnaire  biographique,  mais  itn'y indique  pas  l'époque  où  il  vivait.
+'  El-Kifli  a  donné  un  court  article  sur
+Mohammed  Ibn  Eîça  Ibn  el-Monaëm  dans son  dictionnaire  biographique,  mais  itn'y indique  pas  l'époque  où  il  vivait.
 
-'  M.  Wœpcke  nous  apprend  {Journal asiat.  d'oct.  nov.  i8d4,  p.  365,  note  1) que  le  terme  «_>j^  s'emploie  par  les  algébrisle.t  arabes  pour  signifier  sirjnes  Je notation.  Dans  sa  traduction  du  passage d'Ibn  Klialdoun  (ibid.  p.  Sya),  il  a  suivi le  texte  des  deux  manuscrits  de  Leydc, texte  qui  dilTùre  en  deux  points  de  celui des  manuscrits  de  Paris  et  des  deux  édiions  imprimées.  Ainsi,  les  manuscrits  de L«yde  portent  ,^-0  Uy^c. ,  à  la  place  de ^  ^y^} ,  et  ^  J»^ ,  à  la  place  de  j»
+'  M.  Wœpcke  nous  apprend  {Journal asiat.  d'oct.  nov.  i8d4,  p.  365,  note  1) que  le  terme  «_>j^  s'emploie  par  les  algébrisle.t  arabes  pour  signifier  sirjnes  Je notation.  Dans  sa  traduction  du  passage d'Ibn  Klialdoun  (ibid.  p.  Sya),  il  a  suivi le  texte  des  deux  manuscrits  de  Leydc, texte  qui  dilTùre  en  deux  points  de  celui des  manuscrits  de  Paris  et  des  deux  édiions  imprimées.  Ainsi,  les  manuscrits  de
+L«yde  portent  ,^-0  Uy^c. ,  à  la  place  de ^  ^y^} ,  et  ^  J»^ ,  à  la  place  de  j»
 
-y.  Cette  dernière  variante  est  peu  imporlanle,  mais  la  première  change  complé-Irmenl  le  sens  de  la  phrase,  sans  toutefois, le  rendre  plus  clair.  J'ai  traduit  comme si  Ibn  Klialdoun  avait  écrit  ^  UJ^. ,  el je  crois  avoir  exprimé  la  pensée  de  l'auteur. En  ce  cas ,  il  faut  admettre  qu'Ibn  Monaëm el  el-Ahdeb  avaient  employé  des signes  de  notation  algébrique  dans  leurs ouvrages,  et  qu'Ibn  ei-Benna  remplaça  ces signes  par  les  termes  et  expressions  qu'il» servaient  à  représenter,  el  rendit  ainsi  son ouvrage  plus  intelligible.  M.  Flùgcl  a  lu  et entendu  ce  passage  comme  moi.  (Voy,  son édition  du  Dictionnaire  bililiograpliique  rie Uuddji  Khalifa,  t.  V,  p.  7/4.)
+y.  Cette  dernière  variante  est  peu  imporlanle,  mais  la  première  change  complé-
+Irmenl  le  sens  de  la  phrase,  sans  toutefois, le  rendre  plus  clair.  J'ai  traduit  comme si  Ibn  Klialdoun  avait  écrit  ^  UJ^. ,  el je  crois  avoir  exprimé  la  pensée  de  l'auteur. En  ce  cas ,  il  faut  admettre  qu'Ibn  Monaëm el  el-Ahdeb  avaient  employé  des signes  de  notation  algébrique  dans  leurs ouvrages,  et  qu'Ibn  ei-Benna  remplaça  ces signes  par  les  termes  et  expressions  qu'il» servaient  à  représenter,  el  rendit  ainsi  son ouvrage  plus  intelligible.  M.  Flùgcl  a  lu  et entendu  ce  passage  comme  moi.  (Voy,  son édition  du  Dictionnaire  bililiograpliique  rie
+Uuddji  Khalifa,  t.  V,  p.  7/4.)
 
 D'IBN  KHALDOUN.
 
@@ -2625,9 +2731,11 @@ L'algèbre'.
 
 L'algèbre  est  un  art  au  moyen  duquel  on  tire  le  nombre  inconnu (le  celui  qui  est  connu  et  donné,  lorsqu'il  existe  entre  l'un  et  l'autre un  rapport  qui  permet  d'obtenir  ce  résultat.  Dans  le  langage  technique de  cet  art  on  assigne  aux  quantités  inconnues  différents  degrés (puissances)  suivant  leur  répétition  par  multiplication.  Le  premier  de ces  degrés  est  le  nombre,  parce  que  c'est  au  moyen  du  nombre  donné que  l'on  détermine  l'inconnue  cherchée,  en  la  déduisant  du  rapport qui  existe  entre  elle  et  le  nonibre.  Le  second  de  ces  degrés  est la  chose,  parce  que  toute  inconnue,  en  tant  quelle  est  cachée,  est  une chose;  on  l'appelle  aussi  racine  parce  qu'on  obtient,  en  multipliant ce  degré  par  lui-même,  un  résidtat  qui  forme  le  second  [lisez  le troisième)  degré.  Le  troisième  de  ces  degrés  est  le  capital  [mal),  qui est  le  carré  de  l'inconnue^.  Les  degrés  suivants  sont  déterminés  d'après l'exposant  [âss)  des  deux  degrés  qu'on  multiplie  ensemble.  Ensuite se  fait  l'opération  qui  est  exigée  par  le  problème  et  qui  conduit  à  une équation  entre  deux  termes'  différents  ou  entre  plusieurs  termes  :
 
-'  En  arabe,  El-Djebr  oua'l-mocabela (restauration  et  opposition).  On  trouvera rexplicalion  de  ces  termes  au  commencement de  la  page  suivante.
+'  En  arabe,  El-Djebr  oua'l-mocabela
+(restauration  et  opposition).  On  trouvera rexplicalion  de  ces  termes  au  commencement de  la  page  suivante.
 
-'  Je  suis  ici  le  texte  imprimé  des  éditions de  Paris  et  de  Boulac;  celui  des  manuscrits C  et  Det  d'un  des  manuscrits  de Leyde  y  correspond  exactement.  Le  pas.iagc offre  cependant  un  double  contre-sens  : i°que  le  nombre  donné  est  le  premier degré  ou  puissance  de  l'inconnue;  2°  que la  multiplication  du  terme  du  second  degré par  lui-même  donne  un  terme  du  second degré.  On  voit  que  l'auteur  n'entendait pas  bien  son  sujet.  Ce  passage  en  remplace un  autre  que  je  vais  citer  et  qui  ne laisse  rien  à  désirer,  si  ce  n'est  l'indication
+'  Je  suis  ici  le  texte  imprimé  des  éditions de  Paris  et  de  Boulac;  celui  des  manuscrits C  et  Det  d'un  des  manuscrits  de
+Leyde  y  correspond  exactement.  Le  pas.iagc offre  cependant  un  double  contre-sens  : i°que  le  nombre  donné  est  le  premier degré  ou  puissance  de  l'inconnue;  2°  que la  multiplication  du  terme  du  second  degré par  lui-même  donne  un  terme  du  second degré.  On  voit  que  l'auteur  n'entendait pas  bien  son  sujet.  Ce  passage  en  remplace un  autre  que  je  vais  citer  et  qui  ne laisse  rien  à  désirer,  si  ce  n'est  l'indication
 
 du  nombre  donné.  Le  voici,  d'après  un  manuiicrit  de  Leyde  et  la  traduction  turque  :
 
@@ -2685,11 +2793,14 @@ P.  9<,.
 
 Cette  branche  de  science  consiste  dans  l'application  du  calcul  aux transactions  qui  ont  lieu  dans  la  vie  sédentaire*,  telles  que  ventes  et achats,  mesurages  de  terrains,  impôts  et  toutes  les  autres  opérations dans  lesquelles  il  se  présente  des  nombres.  On  y  emploie  les deux  branches  du  calcul,  celle  qui  traite  des  inconnues  et  des  connues [Valgèbre),  et  celle  qui  a  pour  objet  les  fractions,  les  nombres  entiers, les  racines,  etc.  [['arithmétique).  Si  l'on  a  posé  un  très-grand nombre  de  problèmes  relatifs  à  cette  matière,  cela  a  été  dans  le  but de  créer  chez  l'élève  l'habitude  de  ces  opérations  et  de  le  familiariser
 
-confondre  ce  Mohammed  Ibn  Mouça  avec un  autre  astronome  qui  mourut  en  aBg (873  de  J.  C),  et  qui  s'appelait  Aboa  Ojafer Mohammed  Ibn  Mouça  Ibn  Chaker.  (Voyez le  Dictionnaire  biographique  d'ibn  Khallikan,  vol.  III,  de  ma  traduction.  Voy. aussi  ci-après,  p.  i4^.)
+confondre  ce  Mohammed  Ibn  Mouça  avec un  autre  astronome  qui  mourut  en  aBg
+(873  de  J.  C),  et  qui  s'appelait  Aboa  Ojafer
+Mohammed  Ibn  Mouça  Ibn  Chaker.  (Voyez le  Dictionnaire  biographique  d'ibn  Khallikan,  vol.  III,  de  ma  traduction.  Voy. aussi  ci-après,  p.  i4^.)
 
 '  El-Corechi  signifie  le  Coraîchitc.  Le célèbre  mathématicien  El-Ca!asadi  a  porté ce  titre ,  mais  il  était  à  peine  venu  au  monde quand  Ibn  Kbaldoun  écrivait.
 
-'  «  Nous  connaissons  maintenant  l'ouvrage arabe  qui  contient  cette  extension  de Prolëgomèncs.  —  m.
+'  «  Nous  connaissons  maintenant  l'ouvrage arabe  qui  contient  cette  extension  de
+Prolëgomèncs.  —  m.
 
 l'algèbre  à  laquelle  Ibn  Kbaldoun  fait  ici allusion.  C'est  l'algèbre  d'Omar  Alkhayyàmi  (El-Kheivami/.quiajouteauxsix  problèmes de  Mohammed  Ben  Mouça,  c'està-dire  aux  équations  du  premier  et  du deuxième  degré ,  les  équations  du  troisième degré,  dont  il  construit  les  racines  géométriquement par  les  intersections  de  deux coniques.»  (Wœpcke.)  (Comparez  l'Algèbre d'Omar  Alkkayyùmî ,  traduit  et  accompagné d'extraits  de  manuscrits  inidils , par  F.  Wœpcke,  Paris,  i85i.)
 
@@ -2710,7 +2821,8 @@ Le  partage  des  successions  (feraïd^).
 
 Le  partage  des  successions  fait  partie  de  l'art  du  calcul  et  s'occupe de  la  détermination  exacte  des  parts  qui  reviennent  aux  héritiers  dans une  succession.  Ainsi,  par  exemple,  s'il  y  a  plusieurs  parts  et  qu'un des  héritiers  meure  (avant  le  partage),  de  sorte  que  sa  part  doive  être répartie  entre  ses  propres  héritiers,  ou  s'il  arrive  que  la  somme  des parts  (déterminées par  la  loi)  dépasse  la  masse  de  la  succession,  ou  si un  des  héritiers  affirme  (l'existence  d'un  héritier  jusqu'alors  inconnu) et  que  ses  cohéritiers  (la)  nient,  dans  tous  ces  cas  on  a  besoin  d'un procédé  qui  serve  à  déterminer  d'une  manière  exacte  le  montant des  parts  telles  qu'elles  sont  fixées  par  la  loi  et  celui  des  parts  qui doivent  revenir  aux  héritiers  appartenant  aux  divers  membres  de  la famille;  on  peut  alors  faire  en  sorte  que  les  parts  revenant  aux  héritiers soient  à  la  masse  entière  de  la  succession,  comme  les  parts aliquotes  représentant  leurs  droits  à  la  succession  sont  à  la  somme  de toutes  ces  parts.
 
-'  Le  célèbre  médecin  Allxicasis  ou  Bou (iacis,  c'esl-o-dire  Abou  "1-Caccm,  portail ie  surnom  de  Zehraouï.  Il  exerça  son  art à  Cordoue  et  mourut  l'an  5oo  (1106  de .(.  C).  Peut-être  s'élait-il  occupé  des  sciences mathématiques,  à  l'instar  de  piusicuns de  ses  confrères  et  compatriotes.
+'  Le  célèbre  médecin  Allxicasis  ou  Bou
+(iacis,  c'esl-o-dire  Abou  "1-Caccm,  portail ie  surnom  de  Zehraouï.  Il  exerça  son  art à  Cordoue  et  mourut  l'an  5oo  (1106  de .(.  C).  Peut-être  s'élait-il  occupé  des  sciences mathématiques,  à  l'instar  de  piusicuns de  ses  confrères  et  compatriotes.
 
 '  Abou  'l-Cacem  Asbagli  Ibn  es-Scmli, natif  de  Grenade,  se  distingua  comme  mé-
 
@@ -2732,7 +2844,8 @@ On  a  rangé'  les  notions  dont  se  compose  celte  science  dans  le même 
 
 '  Pour  i^'yiy ,  lisez  ijjy)'.
 
-'  «  Lorsque ,  parexemple ,  un  légitimaire adroit  aux  deux  tiers  cl  un  autre  à  la  moitié de  la  succession,  on  doit  faire  le  partage au  prorata  de  ce  qui  revient  à  chacun,  de la  même  manière  que  pour  les  dettes  et les  legs.  •  (Voyez  le  tome  VI,  p.  87 1,  du Pri-cis  de  jurisprudence  musulmane  traduit du  texte  de  Sidi  Khalil  par  le  docteur  Per-
+'  «  Lorsque ,  parexemple ,  un  légitimaire adroit  aux  deux  tiers  cl  un  autre  à  la  moitié de  la  succession,  on  doit  faire  le  partage au  prorata  de  ce  qui  revient  à  chacun,  de la  même  manière  que  pour  les  dettes  et les  legs.  •  (Voyez  le  tome  VI,  p.  87 1,  du
+Pri-cis  de  jurisprudence  musulmane  traduit du  texte  de  Sidi  Khalil  par  le  docteur  Per-
 
 ron.) Dans  le  cas  indiqué  ici,  le  montant
 des  paris  seVait  égal  à  '  -t-  1  =:  |  -♦-  7  =
@@ -2770,7 +2883,8 @@ Le  traité  grec  sur  cette  science  qui  a  été  traduit  (en  arabe),  à
 Il  existe  plusieurs  éditions  de  ce  traité,  provenant  chacune  d'un  traducteur différent.  On  en  a  une  traduction  par  Honeïn  Ihn  Ishac',  une autre  par  Tbabet  Ibn  Gorra^  et  encore  ime  par  Youcof  Ibn  el-Haddjadj'.  L'ouvrage  d'Euclide  se  compose  de  quinze  livres,  dont  quatre sur  les  figures  planes,  un  sur  les  quantités  proportionnelles,  un  autrt; sur  la  proportionnalité  des  figures  planes,  trois  sur  les  (propriétés  des) nombres,  le  dixième  sur  les  quantités  rationnelles  et  sur  les  quantités  P.  lo». qui  peuvent*  les  quantités  rationnelles,  c'est-à-dire,  leurs  racines,  enfin cinq  livres  sur  les  solides.  On  a  fait  beaucoup  d'abrégés  de  ce traité  :  Ibn  Sîna  (Avicenne)  en  a  inséré  un  dans  la  partie  de  son ouvrage,  le  Chefa,  qui  est  consacré  aux  mathématiques.  Ibn  es-Salt* en  a  donné  un  résumé  dans  son  livre  intitulé  Kitab  el-lclisar  (l'abrégé).
 Beaucoup  d'autres  savants  ont  fait  des  commentaires  sur  le  traité  d'Euclide. Il  forme  la  base  indispensable  des  sciences  géométriques.
 
-ne  l'a  pas  relevée.  L'aulèur  a  voulu  dire (^ue  le  produit  du  premier  lerme  multiplié par  le  quatrième  est  égal  à  celui  du deuxième  tenue  multiplié  par  le  troisième.
+ne  l'a  pas  relevée.  L'aulèur  a  voulu  dire
+(^ue  le  produit  du  premier  lerme  multiplié par  le  quatrième  est  égal  à  celui  du deuxième  tenue  multiplié  par  le  troisième.
 
 '  Honeïn  Ihn  Ishac,  médecin  chrétien à  la  cour  de  Baghdad,  traduisit  en  arabe les  ouvrages  d'Aristote,  d'Euclide,  d'Hippocrate,  de  Dioscoride  et  de  Ptolémée.  Il mourut  l'an  a6o  (873  de  J.  C).
 
@@ -2862,9 +2976,11 @@ Les  Grecs  s'appliquèrent  à  l'observation  avec  beaucoup  de  zèle,  et c
 
 '  Le  terme  y^^^)  JM''  que  je  rends        gradait  ensuite  de  la  même  qùanlité,  à  rai-
 
-ici  par  mouvement  en  avant  et  en  arrière,  a une  autre  signification  plus  précise  :  il  était employé  par  les  astronomes  arabes  pour désigner  ce  que  nous  appelons  le  mouvement de  la  trépidation,  et,  en  ce  cas,  il jjoit  se  rendre  par  les  mots  :  mouvement d'accès  et  de  recès.  Quelques  astronomes, cités  par  ïliéon,  ont  pensé  que  le  zodiaque avait  un  mouvement  par  lequel  il s'avançait  d'abord  de  dix  degrés  et  rétro-Prolégomènes.  —  ni.
+ici  par  mouvement  en  avant  et  en  arrière,  a une  autre  signification  plus  précise  :  il  était employé  par  les  astronomes  arabes  pour désigner  ce  que  nous  appelons  le  mouvement de  la  trépidation,  et,  en  ce  cas,  il jjoit  se  rendre  par  les  mots  :  mouvement d'accès  et  de  recès.  Quelques  astronomes, cités  par  ïliéon,  ont  pensé  que  le  zodiaque avait  un  mouvement  par  lequel  il s'avançait  d'abord  de  dix  degrés  et  rétro-
+Prolégomènes.  —  ni.
 
-son  d'un  degré  en  quatre-vingts  ans.  «Ce système,  introduit  dans  l'astronomie  arabe par  Thabet  Ibn  Corra,  infecta  les  tables astronomiques  jusqu'à  Tycho,  qui  le  premier sut  les  en  débarrasser.»  —  (Delambre,  Hist.  de  l'astronomie  du  moyen  âge, p.  73,  81  et  8a.  Voy.  aussi  une  lettre  de Thabet ,  rapportée  par  Ibn  Younos  et  insérée dans  le  I.  VII,  p  1 16  et  suiv  des  A^otices  et  Extraits.)
+son  d'un  degré  en  quatre-vingts  ans.  «Ce système,  introduit  dans  l'astronomie  arabe par  Thabet  Ibn  Corra,  infecta  les  tables astronomiques  jusqu'à  Tycho,  qui  le  premier sut  les  en  débarrasser.»  —  (Delambre,  Hist.  de  l'astronomie  du  moyen  âge, p.  73,  81  et  8a.  Voy.  aussi  une  lettre  de
+Thabet ,  rapportée  par  Ibn  Younos  et  insérée dans  le  I.  VII,  p  1 16  et  suiv  des  A^otices  et  Extraits.)
 
 '9
 
@@ -2888,9 +3004,11 @@ Dieu  enseigna  aux  hommes  ce  qu'ils  ne  savaient  pas.  [Coran,  sour.  xcv
 
 Jut  :  «  Le  terme  conjonction  nécessaire  et  absolue iïXhU  Lf^ùiX^  se  dil  de  deux  choses quand  l'exislence  de  l'une  implique  nécessairement l'existence  de  l'autre.  Lu  première de  ces  choses  s'appelle  la  néces-
 sitante |»)y~',  et  la  seconde  la  nécessitée
-A^y.  Ainsi  l'existence  du  jour  est  conjointe nécessairement  au  lever  du  soleil;  car  le lever  du  soleil  implique  nécessairement l'existence  du  jour.  Le  lever  du  soleil  est la  nécessitante  (la  cause)  et  l'existence  du jour  la  ne'c«isi/e'e  (l'effet).  »Nous  lisons  dans le  Dictionarj  of  lechnical  ternis  ;  «  1*3  JII  et JUjsiUf  et  (>jJ)lJI  et  jiliXwi'I  signifient qu'un  cerlaiii  jugement  (ou  proposition) entraîne  nécessairement  un  autre  jugement; c'est-à-dire,  qu'au  moment  où  l'exigeant jfUA»  a  lieu ,  l'exigé  iJixaa  doii  avoir lieu  aussi.  Tels  sont,  par  exemple,  le  soleil
+A^y.  Ainsi  l'existence  du  jour  est  conjointe nécessairement  au  lever  du  soleil;  car  le lever  du  soleil  implique  nécessairement l'existence  du  jour.  Le  lever  du  soleil  est la  nécessitante  (la  cause)  et  l'existence  du jour  la  ne'c«isi/e'e  (l'effet).  »Nous  lisons  dans le  Dictionarj  of  lechnical  ternis  ;  «  1*3  JII  et
+JUjsiUf  et  (>jJ)lJI  et  jiliXwi'I  signifient qu'un  cerlaiii  jugement  (ou  proposition) entraîne  nécessairement  un  autre  jugement; c'est-à-dire,  qu'au  moment  où  l'exigeant jfUA»  a  lieu ,  l'exigé  iJixaa  doii  avoir lieu  aussi.  Tels  sont,  par  exemple,  le  soleil
 
-est  levé  et  il  fait  jour.  En  effet ,  l'énoncé du  premier  jugement  implique  nécessairement le  second.  La  première  proposition, qui  est  Vexigeante ,  s'appelle  ^y^< [nécessitante):  et  la  seconde,  ou  exigée, se  nomme  aX^  (nécessitée).  Dans  certains cas,  chacune  des  deux  propositions  peut être  en  même  temps  nécessitante  et  nécessitée. •
+est  levé  et  il  fait  jour.  En  effet ,  l'énoncé du  premier  jugement  implique  nécessairement le  second.  La  première  proposition, qui  est  Vexigeante ,  s'appelle  ^y^<
+[nécessitante):  et  la  seconde,  ou  exigée, se  nomme  aX^  (nécessitée).  Dans  certains cas,  chacune  des  deux  propositions  peut être  en  même  temps  nécessitante  et  nécessitée. •
 
 '  Voy.  ci-devant,  p.  i38.
 
@@ -2939,10 +3057,14 @@ La  logique.
 La  logique  est  un  système  de  règles  au  moyen  desquelles  on  discerne ce  qui  est  bon  d'avec  ce  qui  est  défectueux,  tant  dans  les  défi-
 
 '  «  Il  paraîlqu'Ibn  Klialdoun  veut  parler du  célèbre  astronome  Arzachel.  •  (W.).
-Selon  Haddji  Khalifa,  Arzacliel  se  nommait .4  &ou  hhoc  Ibrahim  Ibn  Yahya  ibn  ez-Zercala  jJUVJl  en-Naccach.  Il  observait  à Tolède,  l'an  453  (1061  de  J.  C.)  — {Traité des  instruments  astronomiques  des  Arabes par  Abou'l-Hacen  Ali  de  Maroc,  traduit par  J.  J.  Sedillol  père;  vol.  I,  p.  127,  et le  manuscrit  arabe  de  la  Bibliothèque  im-
+Selon  Haddji  Khalifa,  Arzacliel  se  nommait .4  &ou  hhoc  Ibrahim  Ibn  Yahya  ibn  ez-
+Zercala  jJUVJl  en-Naccach.  Il  observait  à
+Tolède,  l'an  453  (1061  de  J.  C.)  — {Traité des  instruments  astronomiques  des  Arabes par  Abou'l-Hacen  Ali  de  Maroc,  traduit par  J.  J.  Sedillol  père;  vol.  I,  p.  127,  et le  manuscrit  arabe  de  la  Bibliothèque  im-
 
 périale, ancien  fonds,  n°  1147,  fol.  282.)
-Dans  le  Dictionnaire  biographique  d'El-Kifti,  le  nom  de  cet  astronome  est  écrit JLsjylt  (Ez-Zerkîal).  Telle  est  aussi  la leçon  que  donne  l'exemplaire  de  ce  dictionnaire biographique  dont  Casiri  s'était servi.  (Voy.  Bibliotheca  arabico-hispana, t.  I,p.  SgS.)  Abou'l-Hacen  l'écrit  «iUsJI, ainsi  que  l'a  fait  Haddji  Khalifa. '  Voy.  ci-devant,  p.  iSa.
+Dans  le  Dictionnaire  biographique  d'El-
+Kifti,  le  nom  de  cet  astronome  est  écrit
+JLsjylt  (Ez-Zerkîal).  Telle  est  aussi  la leçon  que  donne  l'exemplaire  de  ce  dictionnaire biographique  dont  Casiri  s'était servi.  (Voy.  Bibliotheca  arabico-hispana, t.  I,p.  SgS.)  Abou'l-Hacen  l'écrit  «iUsJI, ainsi  que  l'a  fait  Haddji  Khalifa. '  Voy.  ci-devant,  p.  iSa.
 
 150  PROLÉGOMÈNES
 
@@ -3055,9 +3177,13 @@ Mais  leurs  successeuis,  à  partir  d'El-Ghazzali  et  de  l'imam  Ibn  el-Kh
 Nous  allons  exposer  les  motifs  qui  portaient  les  uns  à  favoriser  cette étude,  et  les  autres  à  la  désapprouver,  et  nous  ferons  ainsi  connaître les  résultais  auxquels  ont  abouti  les  doctrines  professées  par  les  savants (des  deux  classes).
 P.  ii4.  Les  théologiens  qui  inventèrent  la  scolastique,  ayant  eu  pour  but de  défendre  les  dogmes  de  la  foi  par  l'emploi  de  preuves  intellectuelles, adoptèrent  pour  bases  de  leur  méthode  un  certain  nombre d'arguments  d'un  caractère  tout  particulier,  et  les  consignèrent  dans
 
-'  Je  suis  porté  à  croire  qu'il  faut  lire dans  le  teite  arabe  e^^v^  à  la  place  de yo^  el  traduire  ;  «  Son  abrégé ,  le  Djomel.  » (Voy.  le  Dictionnaire  bibliograpbique  de Haddji  Khalifa ,  tome  II,  p.  6  j3  et  tome  VI , P-  399.)
+'  Je  suis  porté  à  croire  qu'il  faut  lire dans  le  teite  arabe  e^^v^  à  la  place  de yo^  el  traduire  ;  «  Son  abrégé ,  le  Djomel.  »
+(Voy.  le  Dictionnaire  bibliograpbique  de
+Haddji  Khalifa ,  tome  II,  p.  6  j3  et  tome  VI ,
+P-  399.)
 
-'  Ce  paragrapbe  el  les  paragraphes  suivants portent  en  tête  le  mot  Jl-aJ  section, tant  dans  le  manuscrit  A  que  dans  la  traduction turque,  et  sont  précédés  parle  mot is'tjoLs  renseignement  utile,  dans  le  manuscrit C.  Ils  ne  sont  pas  dans  l'édition  de  Boulac.
+'  Ce  paragrapbe  el  les  paragraphes  suivants portent  en  tête  le  mot  Jl-aJ  section, tant  dans  le  manuscrit  A  que  dans  la  traduction turque,  et  sont  précédés  parle  mot is'tjoLs  renseignement  utile,  dans  le  manuscrit
+C.  Ils  ne  sont  pas  dans  l'édition  de  Boulac.
 
 D'IBN  RIIALDOUN.
 
@@ -3085,11 +3211,15 @@ Cette  doctrine  était  déjà  établie  quand  le  cheïkh  Abou  '1-Hacen  (
 
 Si  nous  examinons,  toutefois,  la  logique,  nous  voyons  que  cet art  roule  entièrement  sur  le  principe  de  la  liaison  intelligible  (c'està-dire  que  l'intelligence  aperçoit  d'une  manière  évidente  qu'il  y  a liaison  réelle  entre  la  cause  et  l'effet)  et  sur  celui  de  la  réalité  de l'universel  naturel  du  dehors  (lesuniversaux  objectifs),  auquel  doit  correspondre l'universel  (subjectif)  qui  est  dans  l'entendement  et  qui se  partage  en  cinq  parties  bien  connues,  savoir  :  le  genre,  l'espèce, la  différence,  la  propriété  et  l'accident  général.  Mais  les  théologiens scolastiques  regardaient  cela  comme  faux  et  enseignaient  que  l'vmi-
 
-'  Le  lertne  états  s'employait  par  certains Motazeliles  et  par  quelques  docteurs  de l'école  acliarile  pour  désigner  Irs  univer-.saux.  «Ces  docteurs  admettaient,  sinon comme  êtres  réels,  du  moins  comme  êtres possibles  ou  en  puissance,  certains  types universels  des  choses  créées.  Ces  types offrent  quelque  analogie  avec  les  idées  de Platon;  mai-t  les  docteurs  musulmans, ne  pouvant  admettre  l'existence  d'êtres réels  entre  le  Créateur  et  les  individus créés,  leur  attribuent  une  condilicn  intermédiaire entre  la  réalité  et  la  non-réalité.
+'  Le  lertne  états  s'employait  par  certains
+Motazeliles  et  par  quelques  docteurs  de l'école  acliarile  pour  désigner  Irs  univer-.saux.  «Ces  docteurs  admettaient,  sinon comme  êtres  réels,  du  moins  comme  êtres possibles  ou  en  puissance,  certains  types universels  des  choses  créées.  Ces  types offrent  quelque  analogie  avec  les  idées  de
+Platon;  mai-t  les  docteurs  musulmans, ne  pouvant  admettre  l'existence  d'êtres réels  entre  le  Créateur  et  les  individus créés,  leur  attribuent  une  condilicn  intermédiaire entre  la  réalité  et  la  non-réalité.
 Cet  état  possible,  mais  qu'il  faut  bien  se garder  de  confondre  avec  la  Itylé  d'Aristole,  est  désigné  par  le  mot  hal,  qui  si-
 gnifie condition,  étui  ou  circonstance.   Ils
 
-appliquaient  aussi  leur  théorie  aux  attributs divins  en  général,  en  disant  que  ces attributs  ne  sont  ni  l'essence  de  Dieu,  ni quelque  chose  en  dehors  de  son  essence: ce  sont  des  conditions  ou  des  états  qu'on ne  reconnaît  qu'avec  l'essence  qu'ils  servent n  qualifier,  mais  qui,  considérés  en eux-mêmes,  ne  sont  ni  existants  ni  non existants  et  dont  on  ne  peut  dire  qu'on les  connaît  ni  qu'on  les  ignore.  «  —  {Mélanqcs  de  ptiitosophie  juive  et  arabe  par M.  Munk,  p.  ,^27.  Voy.  aussi  le  Guide  des Etjuvés ,  vol.  I,  p.  375  et  suiv.  )  La  définition qu'ils  donnent  des  universaux  et qu'lbii  Khaldoun  reproduit  ici  est  longuement expliquée  dans  le  Dictionary  of  technicul  terms,  p.  4et".
+appliquaient  aussi  leur  théorie  aux  attributs divins  en  général,  en  disant  que  ces attributs  ne  sont  ni  l'essence  de  Dieu,  ni quelque  chose  en  dehors  de  son  essence: ce  sont  des  conditions  ou  des  états  qu'on ne  reconnaît  qu'avec  l'essence  qu'ils  servent n  qualifier,  mais  qui,  considérés  en eux-mêmes,  ne  sont  ni  existants  ni  non existants  et  dont  on  ne  peut  dire  qu'on les  connaît  ni  qu'on  les  ignore.  «  —  {Mélanqcs  de  ptiitosophie  juive  et  arabe  par
+M.  Munk,  p.  ,^27.  Voy.  aussi  le  Guide  des
+Etjuvés ,  vol.  I,  p.  375  et  suiv.  )  La  définition qu'ils  donnent  des  universaux  et qu'lbii  Khaldoun  reproduit  ici  est  longuement expliquée  dans  le  Dictionary  of  technicul  terms,  p.  4et".
 
 D'IBN  KHALDOUN.  150
 
@@ -3248,7 +3378,8 @@ Quelques  auteurs  plus  modernes  avaient  composé  des  traités  sur les  sc
 Les  scolastiques  des  derniers  siècles  mêlèrent  les  problèmes  de  la théologie  scolastique  avec  ceux  de  la  philosophie,  parce  que  les mêmes  questions  se  présentaient  dans  les  deux  sciences,  que  l'objet de  la  scolasliquc  leur  paraissait  identique  avec  celui  de  la  philosophie et  que  les  problèmes  de  l'une  ressemblaient  à  ceux  de  l'autre*.  De  P.  n». cette  manière,  les  deux  sciences  en  formèrent  pour  ainsi  dire  une seule.  Après  avoir  changé  l'ordre  adopté  par  les  philosophes  pour  la disposition  des  problèmes  de  la  physique  et  de  la  métaphysique,  ils les  mêlèrent  ensemble  de  manière  à  en  former  un  système  unique.
 Ils  y  ajoutèrent  une  introduction  traitant,  en  premier  lieu,  des  choses générales  (des  universaux),  puis  des  êtres  corporeb  et  des  choses qui  en  dérivent;  puis,  des  êtres  spirituels  et  de  ce  qui  s'y  rattache, et  continuèrent  ainsi  jusqu'à  ce  qu'ils  eussent  épuisé  la  matière.  C'est ainsi  que  firent  l'imam  Ibn  el-Khatîb  dans  ses  Mcbaheth  el-Mochrikija (investigations  illuminatives*),  et  tous  les  grands  docteurs  de  la  sco-
 
-'  J'ai  déjà  fait  remarquer  que  notre auteur  regarde  le  Chefa  d'Avicenne  et  le Nedjd  comme  un  seul  ouvrage.  Je  soupçonne qu'il  ne  les  avait  jamais  vus  ni l'un  ni  l'autre.
+'  J'ai  déjà  fait  remarquer  que  notre auteur  regarde  le  Chefa  d'Avicenne  et  le
+Nedjd  comme  un  seul  ouvrage.  Je  soupçonne qu'il  ne  les  avait  jamais  vus  ni l'un  ni  l'autre.
 
 ^  Bien  plus ,  il  a  développé  et  commenté ï'Organon  d'Aristole.
 
@@ -3267,9 +3398,14 @@ Cette  ressemblance  n'est  toutefois  qu'apparente;  mais  elle  suffit pour  t
 
 L'établissement  des  preuves  (fondées  sur  la  raison)  fut  adopté  par les  (premiers)  scolastiques  pour  le  sujet  de  leurs  traités,  mais  il  ne
 
-river  à  la  connaissance  du  monde  spirituel et  de  Dieu  ;  dans  la  première ,  on  se  sert de  la  spéculation  et  du  raisonnement,  et, dans  la  seconde,  on  a  recours  aux  exercices spirituels  et  à  la  contemplation.  <  Il  y a,  dit-il ,  deux  sectes  qui  suivent  la  seconde voie ,  celle  des  personnes  qui  tiennent compte  de  la  loi  révélée,  c'est-à-dire,  les SouGs ,  et  celle  des  personnes  qui  ne  s'attachent à  aucune  loi  révélée,  se  bornant à  suivre  leurs  propres  inspirations  dans  le but  d'obtenir  les  révélations  et  l'illumination ,  qui  sont  les  fruits  des  exercices  spirituels. On  appelle  ceux-ci  philosophes  illuminés et  Platon  en  faisait  partie.  >  Haddji Khalifa  (t.  III,  p.  87  de  son  Dictionnaire bibliographique)  parle  aussi  des  deux  voies qui  mènent  à  la  connaissance  de  la  vérité et  dit  :  «  Ceux  qui  suivent  la  première  voie sont  sectateurs  d'une  loi  révélée  ou  ne
+river  à  la  connaissance  du  monde  spirituel et  de  Dieu  ;  dans  la  première ,  on  se  sert de  la  spéculation  et  du  raisonnement,  et, dans  la  seconde,  on  a  recours  aux  exercices spirituels  et  à  la  contemplation.  <  Il  y a,  dit-il ,  deux  sectes  qui  suivent  la  seconde voie ,  celle  des  personnes  qui  tiennent compte  de  la  loi  révélée,  c'est-à-dire,  les
+SouGs ,  et  celle  des  personnes  qui  ne  s'attachent à  aucune  loi  révélée,  se  bornant à  suivre  leurs  propres  inspirations  dans  le but  d'obtenir  les  révélations  et  l'illumination ,  qui  sont  les  fruits  des  exercices  spirituels. On  appelle  ceux-ci  philosophes  illuminés et  Platon  en  faisait  partie.  >  Haddji
+Khalifa  (t.  III,  p.  87  de  son  Dictionnaire bibliographique)  parle  aussi  des  deux  voies qui  mènent  à  la  connaissance  de  la  vérité et  dit  :  «  Ceux  qui  suivent  la  première  voie sont  sectateurs  d'une  loi  révélée  ou  ne
 
-le  sont  pas  ;  les  premiers  sont  les  scolastiques, et  les  seconds,  les  philosophes  péripatéticiens.  Ceux  qui  suivent  la  seconde voie  se  livrent  à  des  exercice.s  spirituels, fondés ,  soit  sur  les  prescriptions  de  la  loi divine,  soit  sur  aucune  loi.  Les  preiiiiers sont  lesSoufis  et  les  seconds  les  illuminés.  » Nous  lisons  dans  le  Diclionary  ofiechnical ternu,  à  l'article  t-^^ ,  que  les  illuminés { ichrakiyoun)  reçurent  ce  nom  parce  que la  pureté  de  leur  intérieur  fut  illuminée par  l'effet  de  leurs  exercices  spirituels.  Feu le  docteur  Cureton  a  examiné  celte  question dans  les.notes  et  corrections  du  Catalogue des  manuscrits  de  la  Bibliothèque Bodieyenne  (t.  Il,  p.  53a),  et  il  conclut  que l'expression  i^JiyiXl  iUSZsi  signifie  la  philo-  " Sophie  des  illuminés  et  ne  doit  pas  se  rendre par  philosophie  orientale.
+le  sont  pas  ;  les  premiers  sont  les  scolastiques, et  les  seconds,  les  philosophes  péripatéticiens.  Ceux  qui  suivent  la  seconde voie  se  livrent  à  des  exercice.s  spirituels, fondés ,  soit  sur  les  prescriptions  de  la  loi divine,  soit  sur  aucune  loi.  Les  preiiiiers sont  lesSoufis  et  les  seconds  les  illuminés.  »
+Nous  lisons  dans  le  Diclionary  ofiechnical ternu,  à  l'article  t-^^ ,  que  les  illuminés { ichrakiyoun)  reçurent  ce  nom  parce  que la  pureté  de  leur  intérieur  fut  illuminée par  l'effet  de  leurs  exercices  spirituels.  Feu le  docteur  Cureton  a  examiné  celte  question dans  les.notes  et  corrections  du  Catalogue des  manuscrits  de  la  Bibliothèque
+Bodieyenne  (t.  Il,  p.  53a),  et  il  conclut  que l'expression  i^JiyiXl  iUSZsi  signifie  la  philo-  "
+Sophie  des  illuminés  et  ne  doit  pas  se  rendre par  philosophie  orientale.
 
 D'IBN  KHALDOUN.  169
 
@@ -3319,22 +3455,29 @@ Dans  la  préface  de  ce  traité ,  fol.  7  v",  j'avais
 
 lu  ces   paroles  :  Jjl  ^^  aj».?-  JÀj  Ufou,
 
-«  et  je  m'étais  mis  à  rassembler  les  matériaux de  cet  ouvrage  au  commencement de  l'année  quatre  cent  trente-neuf  de  l'ère des  Arabes.  »  Ces  nombres  y  sont  écrits  en toutes  lettres.  Or,  comme  Djemal  ed-Dîn el-Kifti,  l'auteur  du  Tahekal  el-Hokema, appelle  l'auteur  du  Ghaïa  Maslema,  fdsde Mohammed,  et  place  sa  mort  en  l'an  898 , et  comme  Haddji  Khalifa  nous  dit  qu'il mourut  en  Sgô ,  il  m'avait  semblé  impossible de  reconnaître  l'auteur  du  Ghaïa  et celui  du  Retba  pour  le  même  individu.  J'a-
+«  et  je  m'étais  mis  à  rassembler  les  matériaux de  cet  ouvrage  au  commencement de  l'année  quatre  cent  trente-neuf  de  l'ère des  Arabes.  »  Ces  nombres  y  sont  écrits  en toutes  lettres.  Or,  comme  Djemal  ed-Dîn el-Kifti,  l'auteur  du  Tahekal  el-Hokema, appelle  l'auteur  du  Ghaïa  Maslema,  fdsde
+Mohammed,  et  place  sa  mort  en  l'an  898 , et  comme  Haddji  Khalifa  nous  dit  qu'il mourut  en  Sgô ,  il  m'avait  semblé  impossible de  reconnaître  l'auteur  du  Ghaïa  et celui  du  Retba  pour  le  même  individu.  J'a-
 
 D'IBN.  RFIALDOUN.  173
 
 Je  dois  maintenant  soumettre  au  lecteur  quelques  observations préliminaires,  afin  qu'il  comprenne  la  véritable  nature  de  la  magie.
 
 vais  donc  admis  l'existence  de  deux  personnes portant  le  même  nom,  originaires toutes  le»  deux  de  Madrid,  natives  de  Cordoue,  et  s'occupant  des  mêmes  études.  Je me  trouvais  obligé  à  regarder  comme  vraie une  circonstance  aussi  peu  probable ,  parce que,  d'après  les  sources  que  j'avais  consultées, l'un  de  ces  savants  mourut  vers  la fin  du  IV*  siècle  de  l'hégire,  et  que  l'autre florissait  vers  le  milieu  du  siècle  suivant.
-La  déclaration  si  nette  d'ibn  Klialdoun m' ayant  ensuite  amené  à  examiner  cette question  de  nouveau,  je  trouvai,  dans  la Bibliotheca  ar.  hist.  de  Casiri ,  que  l'exemplaire du  Retba  conservé  dans  la  bibliothèque de  l'Escurial  offrait  la  date  SSq.
-Un  second  manuscrit  du  Relba,  appartenant à  la  Bibliothèque  impériale,  ancien fonds  arabe  n°  978  ,  confirme  celle  leçon  : le  passage  déjà  cité  se  trouve  au  fol.  4  v° de  ce  volume  ;  la  date  y  est  écrite  en  toutes lettres,  mais,  à  la  place  du  mot  *jI,^jnI I  quatre  cents,  »on  Ut  ijLèJj  t  trois  cents,  t Ce  chiffre  fait  disparaître  toutes  les  difficultés que  j'ai  signalées  ;  il  est  évidemment la  bonne  leçon ,  et  montre  qu'Ibn  Klialdoun ne  s'est  pas  trompé  en  déclarant  que l'auteur  du  Retba  est  le  même  que  celui du  Ghaia.  Maslema  fut  un  savant  d'un grand  mérite ,  si  nous  devons  en  croire  les renseignements  fournis  par  Ibn  Abi  Osaïbiya,  l'auteur  de  l'Histoire  des  médecins.
+La  déclaration  si  nette  d'ibn  Klialdoun m' ayant  ensuite  amené  à  examiner  cette question  de  nouveau,  je  trouvai,  dans  la
+Bibliotheca  ar.  hist.  de  Casiri ,  que  l'exemplaire du  Retba  conservé  dans  la  bibliothèque de  l'Escurial  offrait  la  date  SSq.
+Un  second  manuscrit  du  Relba,  appartenant à  la  Bibliothèque  impériale,  ancien fonds  arabe  n°  978  ,  confirme  celle  leçon  : le  passage  déjà  cité  se  trouve  au  fol.  4  v° de  ce  volume  ;  la  date  y  est  écrite  en  toutes lettres,  mais,  à  la  place  du  mot  *jI,^jnI
+I  quatre  cents,  »on  Ut  ijLèJj  t  trois  cents,  t
+Ce  chiffre  fait  disparaître  toutes  les  difficultés que  j'ai  signalées  ;  il  est  évidemment la  bonne  leçon ,  et  montre  qu'Ibn  Klialdoun ne  s'est  pas  trompé  en  déclarant  que l'auteur  du  Retba  est  le  même  que  celui du  Ghaia.  Maslema  fut  un  savant  d'un grand  mérite ,  si  nous  devons  en  croire  les renseignements  fournis  par  Ibn  Abi  Osaïbiya,  l'auteur  de  l'Histoire  des  médecins.
 Nous  lisons  dans  cet  ouvrage  :
 
 «  Abou'l-Cacem  Maslema,  fils  d'Ahmed , surnommé  ElMadjrîti  (orignaire  de  Madrid) et  natif  deCordoue.vivailsousle  règne d'EI-Hakem  (el-Mostancer,  neuvième  souverain omeïade  d'Espagne ,  mort  l'an  366-
 
-976  de  J.  C.)  Le  cadi  Saêd  (i>*L»,  mort l'an  417  de  l'hégire,  1026-7  de  J.  C.)  parle de  lui  dans  son  ouvrage  intitulé  :  Cy>ix^-> l*j>^\  cy"i*i'  (j  {_fJy*^\  {Notices  des  divers peuples).  •  A  cette  époque ,  dit-il ,  Masienn fut  le  premier  mathématicien  de  l'Espagne, Il  surpassa  tous  se»  prédécesseurs  en  la connaissance  des  sphères  célestes  et  des mouvements  des  astres.  Il  s'occupa  avec soin  à  observer  les  étoiles  et  mit  beaucoup de  zèle  à  expliquer  le  livre  de  Ptolémée  intitulé El-Medjesli  (l'Almageste).  11  a  laissé un  bon  ouvrage  sur  cette  partie  de  l'arithmétique  que  l'on  désigne  chez  nous  par  le terme  tysiUlji^  (nioamelat ,  c'osl-k  dire  transactions commerciales  et  aatres).  On  lui  doit aussi  un  abrégé  du  traité  intitulé  Jjjju' »,,x^[yOI  [rectification  des  étoiles)  et  faisant partie  du  Ztdj  (collection  de  tables
+976  de  J.  C.)  Le  cadi  Saêd  (i>*L»,  mort l'an  417  de  l'hégire,  1026-7  de  J.  C.)  parle de  lui  dans  son  ouvrage  intitulé  :  Cy>ix^-> l*j>^\  cy"i*i'  (j  {_fJy*^\  {Notices  des  divers peuples).  •  A  cette  époque ,  dit-il ,  Masienn fut  le  premier  mathématicien  de  l'Espagne,
+Il  surpassa  tous  se»  prédécesseurs  en  la connaissance  des  sphères  célestes  et  des mouvements  des  astres.  Il  s'occupa  avec soin  à  observer  les  étoiles  et  mit  beaucoup de  zèle  à  expliquer  le  livre  de  Ptolémée  intitulé El-Medjesli  (l'Almageste).  11  a  laissé un  bon  ouvrage  sur  cette  partie  de  l'arithmétique  que  l'on  désigne  chez  nous  par  le terme  tysiUlji^  (nioamelat ,  c'osl-k  dire  transactions commerciales  et  aatres).  On  lui  doit aussi  un  abrégé  du  traité  intitulé  Jjjju' »,,x^[yOI  [rectification  des  étoiles)  et  faisant partie  du  Ztdj  (collection  de  tables
 astrnomiques)  com|)osé  parEl-Bettani  (Al
-bategnius).  Il  s'occupa  aussi  du  Ztdj  de Mohammed  Ibn  Mouça  el-Kharizmi ,  et  réduisit à  l'ère  de»  Arabes  le»  dates  de  l'ère persane,  employée  dans  cet  ouvrage.  Il (y)  indiqua  les  positions  moyennes  des astres ,  à  partir  du  commencement  de  l'ère de  l'hégire,  et  y  ajouta  de  bonnes  tables; mais  il  adopta  les  erreurs  de  cet  astronome et  ne  songea  pas  à  les  signaler.  C'est  là une  tâche  que  j'ai  remplie  dans  mon  traité intitulé  <_).i=>t^XjI  ^^\iy^  ^siLsI  [Correction des  mouvements  de.':  étoiles)  en  faisant connaître  les  erreurs  qui  ont  été  commises par  les  observateurs.  »  Maslema  mourut l'an  398  (1007-8  de  J.  C),  avont  le  commencement des  troubles  (qui  amenèrent la  chute  des  Omeïades  espagnols).  Il  forma
+bategnius).  Il  s'occupa  aussi  du  Ztdj  de
+Mohammed  Ibn  Mouça  el-Kharizmi ,  et  réduisit à  l'ère  de»  Arabes  le»  dates  de  l'ère persane,  employée  dans  cet  ouvrage.  Il
+(y)  indiqua  les  positions  moyennes  des astres ,  à  partir  du  commencement  de  l'ère de  l'hégire,  et  y  ajouta  de  bonnes  tables; mais  il  adopta  les  erreurs  de  cet  astronome et  ne  songea  pas  à  les  signaler.  C'est  là une  tâche  que  j'ai  remplie  dans  mon  traité intitulé  <_).i=>t^XjI  ^^\iy^  ^siLsI  [Correction des  mouvements  de.':  étoiles)  en  faisant connaître  les  erreurs  qui  ont  été  commises par  les  observateurs.  »  Maslema  mourut l'an  398  (1007-8  de  J.  C),  avont  le  commencement des  troubles  (qui  amenèrent la  chute  des  Omeïades  espagnols).  Il  forma
 un  grand  nombre   d'élèves  ;  jusqu'alors
 
 174
@@ -3346,7 +3489,10 @@ Les  âmes  humaines,  bien  qu'elles  forment  une  unité  quant  à  l'espèc
 Les  âmes  de  ceux  qui  pratiquent  la  magie  peuvent  se  ranger  en
 trois  classes  :  la  première  comprend   celles  qui  exercent  une  in-
 
-l'Espagne  n'avait  pas  produit  de  «avants aussi  dislingaés.  Parmi  les  plus  marquants, nous  pouvons  indiquer  Ibn  es-Semh  (mort à  Grenade  i'an  iao,  loag  de  J.  C),  ibn es-Saffar,  Ez-Zehraouï  (  Abou '1-Hukam) , El-Kirmani  et  Ibn  Khaldoun  Abou  Moslem Omar.»  (Ms.  arabe  de  ta  Biblioth.  impér. «oppl.  n'  673,  fol.  1 83  vV  )  El-Kifti  n'a  fait que  copier  Ibn  Abi  Osaïbiya ,  et ,  chose  remarquable, ni  l'un  ni  l'autre  ne  parle  des
+l'Espagne  n'avait  pas  produit  de  «avants aussi  dislingaés.  Parmi  les  plus  marquants, nous  pouvons  indiquer  Ibn  es-Semh  (mort à  Grenade  i'an  iao,  loag  de  J.  C),  ibn es-Saffar,  Ez-Zehraouï  (  Abou '1-Hukam) ,
+El-Kirmani  et  Ibn  Khaldoun  Abou  Moslem
+Omar.»  (Ms.  arabe  de  ta  Biblioth.  impér.
+«oppl.  n'  673,  fol.  1 83  vV  )  El-Kifti  n'a  fait que  copier  Ibn  Abi  Osaïbiya ,  et ,  chose  remarquable, ni  l'un  ni  l'autre  ne  parle  des
 
 ouvrages  composés  par  Maslema  sur  la  magie et  sur  l'alcbimie.
 
@@ -3402,7 +3548,8 @@ Disons  encore  que  la  pratique  de  l'art  talismanique  nous  a  fait reconn
 
 '  La  description  que  notre  auteur donne  de  ce  procédé  magique  est  faite dune  manière  très -confuse  et  paraît renfermer  plusieurs  termes  techniques, propres  à  l'art.  J'ai  tâché  de  la  rendre  aussi littéralement  que  possible.
 
-'  Littéral.  «  qui  s'entr'aiment.  » '  On  sait  que  les  Arabes  représentent quelquefois  les  nombres  par  des  lettres  de
+'  Littéral.  «  qui  s'entr'aiment.  »
+'  On  sait  que  les  Arabes  représentent quelquefois  les  nombres  par  des  lettres  de
 l'alphabet.   Dans  un  de  leurs  systèmes,
 
 celui  qu'on  a  suivi  ici,  la  lettre  ^   vaut
@@ -3420,7 +3567,9 @@ assurent  que  ces  nombres  ont  une  influence  (particulière,  celle)  d'ét
 Le  sceau  du  lion,  autrement  appelé  le  sceau  du  caillou,  produit  le même  effet.  Pour  le  fabriquer,  on  dessine  sur  un  moule  (ou  coin  fait avec)  du  hind  asbâ  ^  la  figure  d'un  lion  qui  dresse  la  queue  et  qui mord  sur  un  caillou  de  manière  à  le  casser  en  deux  morceaux;  un serpent  glisse  d'entre  ses  jambes  de  devant  et  se  retourne,  la  gueule béante,  vers  la  bouche  du  lion;  sur  le  dos  du  quadrupède  on  met  la
 
 a  consacré  uu  traité  spécial  dans  son  recueil intitulé  Opuscula  variiargumenti ,  t.  II.
-M.  Woepcke  a  abordé  le  même  sujet  dans  le Journal  asiatique  d 'oclobre-uovembre  1 85a. '  Vénus  a  deux  maisons,  l'une  située dans  le  signe  du  Taureau ,  et  l'autre  dans celui  de  la  Balance.
+M.  Woepcke  a  abordé  le  même  sujet  dans  le
+Journal  asiatique  d 'oclobre-uovembre  1 85a.
+'  Vénus  a  deux  maisons,  l'une  située dans  le  signe  du  Taureau ,  et  l'autre  dans celui  de  la  Balance.
 
 Vénus  est  dans  son  exaltation  et  jouit de  toute  son  influence  quand  elle  est  dans le  vingt-septième  degré  du  Ptùsson.
 
@@ -3457,7 +3606,8 @@ Il  en  est  de  même  de  Y  amulette  *  sextuple  qui  se  rapporte  spécia
 
 '  Le  mot  ^J3j  «  ouifk ,  »  que  je  rends  ici par  amulette,  désigne  plus  particulièrement ces  tableaux  numériques  qui  s'ap-
 
-pellent carrés  magiques.  Chacune  des  sept planètes  avait  son  ouijli  particulier.  Le Chems  eZ-A/aare/'d'El-Bouni  fournil  un grand  nombre  d'indications  sur  cette  matière el  sur  les  procédés  de  la  magie.
+pellent carrés  magiques.  Chacune  des  sept planètes  avait  son  ouijli  particulier.  Le
+Chems  eZ-A/aare/'d'El-Bouni  fournil  un grand  nombre  d'indications  sur  cette  matière el  sur  les  procédés  de  la  magie.
 
 '  Le  soleil  est  dans  son  exaltation quand  il  entre  dans  le  dix-neuvième  degré du  Bélier.  Les  équivalents  français  des termes  astrologiques  employés  dans  ce  chapitre m'ont  été  fournis  par  l'ouvrage  intitulé l'Usage  des  Ephémérides  par  Villon, a  vol.  petit  in-8°,  Paris,  i6a4.
 
@@ -3528,9 +3678,11 @@ Les  liistoriens  racontent  que,  sur  le  Direfck  Kavian  ',  ou  oriflamme d
 
 La  loi  divine  ne  fait  aucune  distinction  entre  la  magie,  l'art  talismanique  et  celui  des  prestiges;  elle  les  range  tous  dans  la  catégorie des  choses  défendues.  Le  législateur  autorise  tout  ce  qui  dirige  nos pensées  vers  la  religion,  parce  qu'elle  nous  assure  le  bonheur  dans l'autre  vie;  il  permet  les  actes  qui,  en  nous  procurant  la  nourriture.
 
-'  Ces  mots  sont  persans  et  signilient l'étendard  de  Gavé,  forgeron  qui  délivra  la Perse  de  la  tyrannie  de  Zoliàk.  (Voy.  les mois  Dirfech  et  Gao  dans  la  Bibliothèque orientale  de  d'Herbelol.)
+'  Ces  mots  sont  persans  et  signilient l'étendard  de  Gavé,  forgeron  qui  délivra  la
+Perse  de  la  tyrannie  de  Zoliàk.  (Voy.  les mois  Dirfech  et  Gao  dans  la  Bibliothèque orientale  de  d'Herbelol.)
 
-'  La  leçon  <5\y^  se  trouve  dans  le  manuscrit D,  dans  l'édition  de  Boulac  et  dans la  traduction  turque.  Je  suppose  que  c'est un  adjectif  relatif  formé  de  (jy-»  ou  de ijy^i  P^""el  de  iyL»  (cent).  Cet  amu-Prolégomènes.  —  m.
+'  La  leçon  <5\y^  se  trouve  dans  le  manuscrit D,  dans  l'édition  de  Boulac  et  dans la  traduction  turque.  Je  suppose  que  c'est un  adjectif  relatif  formé  de  (jy-»  ou  de ijy^i  P^""el  de  iyL»  (cent).  Cet  amu-
+Prolégomènes.  —  m.
 
 lette,  ou  carré  magique  (ou^k),  se  composait probablement  des  mille  premiers nombres.  Je  dois  faire  observer,  pour  justifier la  signification  assignée  au  mot  s^jw.»  , que  le  carré  magique  à  base  de  trois  s'appelle, dans  le  Chems  el-Maaref,  /iiJ\ t^JOJtll  «i^Iill  «le  ouifk  ternaire  numé rique,  »  et  celui  qui  est  de  quatre  ^^Jl ij^i>*j'  f?/»l.  «le  ouifk  quaternaire  numérique, etc.
 
@@ -3577,7 +3729,8 @@ Nous  devons  à  El-Bouni  \  à  Ibn  el-Arebl'*  et  à  d'autres  écrivains
 Ils  (les  Soufis)  ne  s'accordent  pas  entre  eux  quand  il  s'agit  d'expliquer comment  il  se  fait  que  les  vertus  secrètes  des  lettres  puissent donner  à  l'âme  le  pouvoir  d'agir  (sur  les  êtres).  Les  uns,  supposant que  cette  qualité  dépend  du  tempérament  même  des  lettres ,  les rangent  en  quatre  classes,  correspondant  aux  (quatre)  éléments.  A chacun  des  tempéraments  naturels,  ils  assignent  une  partie  de  ces  lettres, lesquelles  donnent  (à  l'âme)  la  faculté  de  s'immiscer,  soit  comme agent,  soit  comme  patient,  dans  la  nature  de  l'élément  qui  leur  correspond. D'après  ce  système  artificiel,  qu'ils  nomment  leksir  (fractionnement) et  qui  correspond  aux  (quatre)  espèces  d'éléments,  ils divisent  les  lettres  en  quatre  classes*:  les  ignées,  les  aériennes,  les aqueuses  et  les  terrestres.  Ainsi  ils  attribuent  yélif  (I  )  au  feu,  le  ba  (*->) à  l'air,  le  djim  (^)  à  l'eau,  et  le  dal  (i)  à  la  terre.  Prenant  alors  les autres  lettres,  ils  continuent  l'opération  jusqu'à  la  fin  de  l'alphabet.  P.  iSg.
 De  cette  manière,  l'élément  du  feu  obtient  sept  lettres  :  Yélif  [\),lehé
 
-'  Abou  '1-Abbas  Ahmed  Ibn  el-Bouni composa  un  grand  nombre  d'ouvrages  sur la  magie,  les  talismans  et  les  sciences  occultes. Son  ouvrage,  intitulé  El-Anmal  et cité  plusieurs  fois  par  Ibn  Khaldoun,  ne nous  est  pas  parvenu,  mais  tout  ce  que  ce livre  renfermait  d'important  se  trouve dans  un  autre  livre  du  même  auteur ,  le CAenwe/-Maare^(  soleil  des  connaissances),
+'  Abou  '1-Abbas  Ahmed  Ibn  el-Bouni composa  un  grand  nombre  d'ouvrages  sur la  magie,  les  talismans  et  les  sciences  occultes. Son  ouvrage,  intitulé  El-Anmal  et cité  plusieurs  fois  par  Ibn  Khaldoun,  ne nous  est  pas  parvenu,  mais  tout  ce  que  ce livre  renfermait  d'important  se  trouve dans  un  autre  livre  du  même  auteur ,  le
+CAenwe/-Maare^(  soleil  des  connaissances),
 dont  la  Bibliothèque    impériale  possède
 
 plusieurs  exemplaires.  Cet  auteur  mourut, selon  Haddji  Khalifa,  l'an  6aa  (iaa5- iaa6  de  J.  C).  A  en  juger  par  son  surnom, il  était  natif  de  Bône,  ville  de l'Afrique  septentrionale.
@@ -3647,7 +3800,8 @@ Parlant  de  ce  principe,  ils  enseignent  que  l'objet  de  l'alchimie  est (
 
 11  y  a ,  entre  les  gens  qui  pratiquent  l'art  talismanique  et  ceux  qui mettent  en  œuvre  les  vertus  secrètes  des  noms,  une  différence  réelle en  ce  qui  regarde  la  manière  de  faire  agir  l'âme  (sur  les  êtres).  Pour l'apprécier,  il  faut  d'abord  se  rappeler  que  la  faculté  d'agir  dans  toute l'étendue  du  monde  de  la  nature  appartient  à  l'âme  humaine  et  à  la pensée  de  l'homme.  Cette  âme  lient  de  son  essence  le  pouvoir  d'embrasser la  nature  et  de  la  dominer,  mais  son  action,  chez  ceux  qui opèrent  au  moyen  des  talismans,  se  borne  à  tirer  d'en  haut  la  spiri-
 
-l.ittéral.  «elle  fait,  sur  ce  qui  a  une ('oinbinaison,  l'effet  de  la  domination  et de  la  force.  •
+l.ittéral.  «elle  fait,  sur  ce  qui  a  une
+('oinbinaison,  l'effet  de  la  domination  et de  la  force.  •
 
 En  arabe  el-iktlr,  c'esl-à-dire  Vélixir.
 '  Les  phrases  dont  ie  composent  ce  paragraphe et  ie  suivant  offrent  plu!^ieurs
@@ -3912,7 +4066,8 @@ Je  vais  reproduire  ici  une  épître  traitant  de  l'alchimie,  qu'Abou Bek
 
 '  Pour  qI,  lisez  (jûl,  avec  le  manuscrit C  et  l'édition  de  Bouiàc.
 
-'  Khaled  Ibn  Yezîd,  rOmeïade,  mourut l'an  90  (  708-709  de  J.  C.  ).  Sa  mère  épousa le  khalife  Merouan  Ibn  el  Hakem  l'an  6^ (683-G84deJ.  C).
+'  Khaled  Ibn  Yezîd,  rOmeïade,  mourut l'an  90  (  708-709  de  J.  C.  ).  Sa  mère  épousa le  khalife  Merouan  Ibn  el  Hakem  l'an  6^
+(683-G84deJ.  C).
 
 Prolëgomènes.  —  m.
 
@@ -3966,7 +4121,8 @@ ce  passage  ainsi  :  «.iJLiLijI  ^jSC(  J.;^-aijj
 
 c'est-à-dire  •  et  dans  les  choses  indécom-
 
-posables, cette  quiddité  (l'oeuvre)  n'existe qu'en  puissance.  »  Le  pronom  de  l^^  se rapporte  donc  au  grand  aavre  et  celui  de Lf..^?  aux  choses.
+posables, cette  quiddité  (l'oeuvre)  n'existe qu'en  puissance.  »  Le  pronom  de  l^^  se rapporte  donc  au  grand  aavre  et  celui  de
+Lf..^?  aux  choses.
 
 '  Littéral.  •  leurs  natures  sont  noyées les  unes  dans  les  autres.  »
 
@@ -4146,7 +4302,8 @@ homogène  ^  et  incorruptible,  qui  soit  analogue  au  mélange  (fait  avec
 
 '  Il  faut  corriger  le  texte  et  placer  *^ immédiatement  après  J9<.^Ukl.
 
-'  Je  lis  lj*^Iy>l  à  la  place  de  U*jîy>t Le  terme  partie  générale  ou  universelle ne  «e  trouve  pas  dans  les  dictionnaires arabes  qui  traitent  des  mots  scientifiques et  techniques.  Le  grand  dictionnaire  iniprimé  à  Calcutta  offre  toutefois  une  indication qui,  peut-être,  serait  applicable  ici.
+'  Je  lis  lj*^Iy>l  à  la  place  de  U*jîy>t
+Le  terme  partie  générale  ou  universelle ne  «e  trouve  pas  dans  les  dictionnaires arabes  qui  traitent  des  mots  scientifiques et  techniques.  Le  grand  dictionnaire  iniprimé  à  Calcutta  offre  toutefois  une  indication qui,  peut-être,  serait  applicable  ici.
 On  y  lit  :  •  La  partie  «yk  s'emploie  encore
 
 pour  désigner  la  totalité  (d'une  chose) , par  exemple  l'âme,  la  tête,  le  visage, le  cou,  en  parlant  de  l'homme.  »  On  dit bien  en  français  trois  têtes  de  bétail  pour indiquer  trois  animaux  de  cette  espèce.  En turc  l'emploi  de  la  partie  pour  désigner le  tout  est  très-commun.  Il  est  donc  possible que,  chez  les  alchimistes,  la  partie générale  soit  la  réunion  des  éléments  formant le  sujet  sur  lequel  on  opère.
@@ -4591,7 +4748,8 @@ Parmi  les  hommes  qui  sont  trop  paresseux  pour  se  livrer  au  travail da
 
 '  Dans  la  tliéologiescolaslique,leterine keib  {gain,  acquisition)  s'emploie  pour  désigner l'acte  qui  a  pour  ré.sultat  d'allircr à  l'homme  un  avantage  on  d'éloigner  de lui  un  mal.  Selon  les  scola^tiques,  on  ne peut  pas  dire  d'im  a<lc  de  Dieu  que  c'est un  kesb,  puisque  Dieu  esl  bien  au-dessus de  la  nécessité  de  s'attirer  un  avantage  ou d'éloigner  de  lui-même  un  mal.
 
-'  Je  lis  U-^i^I • ,  avec  l'édition  de  Bou-Prolégomènes.  —  iii.
+'  Je  lis  U-^i^I • ,  avec  l'édition  de  Bou-
+Prolégomènes.  —  iii.
 
 lac  et  la  traduction  turque,  qui  reproduit le  texte  arabe  de  ce  morceau.
 
@@ -4797,7 +4955,8 @@ C'est  au  moyen  de  M  exposition  que  l'homme  découvre'  aux  autres ce  q
 '  Littéral  >  refait  par  l'inlermédiniredu discours  parlé.  •
 
 '  Je  ne  rends  pas  les  mois  ^>-»s  ixa»!}  .
-qui  sont  évidemment  altérés,  et  le  traduc-Proiégomènes.  —  m.
+qui  sont  évidemment  altérés,  et  le  traduc-
+Proiégomènes.  —  m.
 
 teur  turc  n'en  a  pas  tenu  compte.  J'avai.s d'abord  cru  qu'il  fallait  lire  :  ^^^  tV^I.
 J'>T»  o*^'  lo>*,  c'est-à-dire  «et  l'une  de» deux  parties  de  l'exposition  découvre ,  etc.  • mais  cela  aurait  l'ait  dire  à  l'auteur  une contre-vérité.  Au  reste,  le  texte  de  ce  chapitre renferme  beaucoup  de  fautes  de  copiste, et,  comme  il  ne  se  trouve  que  dan» un  seul  rie  nos  manuscrits,  nous  n'avons pas  le  moyen  d'en  faire  disparaître  les  erreur*.
@@ -4873,7 +5032,8 @@ se  trouver  sous  un  autre.  Aussi  les  jurisconsultes  s'acconimodent-ils du
 
 7°  Dans  chaque  branche  de  science  il  y  a  des  livres  fondamentaux, et,  comme  ces  traités  peuvent  offrir  des  longueurs  et  des  redondances, il  est  permis  de  rédiger  un  nouvel  ouvrage  dans  lequel  on abrège  le  texte  original,  le  resserrant  de  manière  à  en  former  un ré.sumé.  Par  celte  opération,  on  fait  disparaître  les  redites,  tout  en
 
-'  Abd  el-Coher  el-Djordjani,  savant grammairien  et  philologue ,  mourulen  47 1 (1078  de  J.  C.)  on  474.
+'  Abd  el-Coher  el-Djordjani,  savant grammairien  et  philologue ,  mourulen  47 1
+(1078  de  J.  C.)  on  474.
 
 '  Il  fanl  lire(_>JiAj  jjI  à  la  place  de  »jI 4_>-»jj.  —  Abou  Yacoub  Youçof  es-Sekkaki, l'auteur  du  célèbre  ouvrage  encyclopédique intitulé  Miflalieloloum  [laclefdes connaissances),  mourut  l'an  636  (1228- laay  de  .1.  C).
 
@@ -5529,7 +5689,8 @@ La  lexicologie.
 
 La  lexicologie  [logha)  sert  à  expliquer  le  sens  des  mois  institués' (pour  représenter  des  idées).  Lorsque  la  faculté  de  s'exprimer  correctement en  arabe  se  fut  affaiblie  en  ce  qui  regarde  l'emploi  des motions,  c'est-à-dire  de  ce  que  les  grammairiens  appellent  eïrab  (la syntaxe  désinentielle),  et  lors(jii'on  eut  établi,  pour  le  maintien  de cet  emploi,  les  règles  dont  nous  avons  parlé,  le  langage  des  Ai'abes
 
-l'homme  inlelligentj.  L'autre,  auquel  il donna  le  litre  iVEl-Eïrab  an  Caouaîd  el-Eïrab  (exposition  des  règles  fondamenlales de  la  syntaxe  des  désinences),  est  beaucoup moins  étendu.  M.  de  Sacy  a  publié  plusieurs chapitres  de  celui-ci  dans  son  Anlliologie  grammaticale  arabe.  Le  Moghni jouit  encore  d'une  grande  réputation ,  bien qu'il  offre  comme  exemples  beaucoup  de vers  qu'il  est  impossible  de  comprendre sans  un  commentaire.  Le  polygraphe  Soyouti  a  remédié  à  ce  défaut  en  composant son  Charch  chawahed  el-Moghni  (explication des  exemples  cités  dans  le  Moghni  j.
+l'homme  inlelligentj.  L'autre,  auquel  il donna  le  litre  iVEl-Eïrab  an  Caouaîd  el-
+Eïrab  (exposition  des  règles  fondamenlales de  la  syntaxe  des  désinences),  est  beaucoup moins  étendu.  M.  de  Sacy  a  publié  plusieurs chapitres  de  celui-ci  dans  son  Anlliologie  grammaticale  arabe.  Le  Moghni jouit  encore  d'une  grande  réputation ,  bien qu'il  offre  comme  exemples  beaucoup  de vers  qu'il  est  impossible  de  comprendre sans  un  commentaire.  Le  polygraphe  Soyouti  a  remédié  à  ce  défaut  en  composant son  Charch  chawahed  el-Moghni  (explication des  exemples  cités  dans  le  Moghni  j.
 Prolégomènes.  —  ut.
 
 '  J'insère  le  mot  ^^oJt  après  J>->jll.
@@ -5537,7 +5698,8 @@ Cette  correction  est  justifiée  par  l'édilion de  Boulac.
 
 '  Voyez  ci-devant,  p.  a'^S.
 
-^  Le  mot  2^j  signifie  poser.  Les  philologues arabes  disent  que  les  mots  ont  été potéf  pour  exprimer  les  idées.  Je  rends  ce verbe  par  instituer.  Bossuet  a  dit,  dans  son Traité  de  logique,  liv.  I,  chap.  ni  :  ■  L'idée représente  naturellement  son  objet,  et  le terme  (le  représente)  seulement  par  institution, c'est-à-dire  parce  que  les  hommes en  sont  convenus.  >
+^  Le  mot  2^j  signifie  poser.  Les  philologues arabes  disent  que  les  mots  ont  été potéf  pour  exprimer  les  idées.  Je  rends  ce verbe  par  instituer.  Bossuet  a  dit,  dans  son
+Traité  de  logique,  liv.  I,  chap.  ni  :  ■  L'idée représente  naturellement  son  objet,  et  le terme  (le  représente)  seulement  par  institution, c'est-à-dire  parce  que  les  hommes en  sont  convenus.  >
 
 ko
 
@@ -5622,7 +5784,8 @@ Parmi  les  ouvrages  qui  traitent  de  la  langue  arabe,  je  dois  signaler 
 
 Il  nous  reste  une  question  à  traiter.  Les  (anciens)  Arabes  avaient
 
-'  Je  crois  que  le  philologue  désigne  ici par  le  litre  de  Koràa  est  le  même  grammairien et  natif  d'Egypte  qui  s'appelait Ali  Ibn  al-Hacen  el-Hennaï  et  à  qui  on avait  donné  le  sobriquel  de  Korâa  el-Nemel,  c'esl-à  dire j'amic  defoarmi.  il  mourut, probablement ,  dans  la  première  moitié  du iv'  siècle  de  l'hégire,  et  laissa  plusieurs ouvrages  sur  la  grammaire  et  la  lexicogra-
+'  Je  crois  que  le  philologue  désigne  ici par  le  litre  de  Koràa  est  le  même  grammairien et  natif  d'Egypte  qui  s'appelait
+Ali  Ibn  al-Hacen  el-Hennaï  et  à  qui  on avait  donné  le  sobriquel  de  Korâa  el-Nemel,  c'esl-à  dire j'amic  defoarmi.  il  mourut, probablement ,  dans  la  première  moitié  du iv'  siècle  de  l'hégire,  et  laissa  plusieurs ouvrages  sur  la  grammaire  et  la  lexicogra-
 
 phie. (Voyez  l'ouvrage  de  M.  Fliigel  intitulé Die  grammafischen  Schulen  derAraber,
 
@@ -5630,7 +5793,8 @@ P-'99)
 
 '  Abou  Bekr  Mohammed  Ibn  Doreïd,
 
-célèbre  philologue ,  poète  et  généalogiste , mourutàBaghdad,  l'an  Sa  1  (gISSde  J.  C). '  Le  grammairien  Abou  Bekr  Mohammed Ibn  el-Anbari  mourut  à  Baghdad  en 028  (960  de  J.  C).
+célèbre  philologue ,  poète  et  généalogiste , mourutàBaghdad,  l'an  Sa  1  (gISSde  J.  C). '  Le  grammairien  Abou  Bekr  Mohammed Ibn  el-Anbari  mourut  à  Baghdad  en
+028  (960  de  J.  C).
 
 D'IRN  KHAF.DOLN.  319
 
@@ -5653,12 +5817,14 @@ Les  abrégés  qui  traitent  de  cette  partie  de  la  science  et  surtout d
 
 [La  tradition^  qu'on  invoque  lorsqu'on  veut  prouver  la  légitimité d'un  terme  de  la  langue  est  celle-ci  :  que  chez  les  Arabes  chaque  mol répondait  exclusivement  à  une  certaine  idée.  Elle  ne  nous  dit  pas qu'ils  fussent  les  inventeurs  de  ces  mots;  un  tel  procédé  leur  aurait été  trop  difijcile,  et  il  est  loin  d'être  probable,  car  on  ne  connaît aucun  exemple  de  son  emploi.  Une  déduction  fondée  sur  des  analogies ne  suffira  pas  pour  nous  démontrer  que  tel  terme  désigne  telle idée,  tant  que  nous  ne  connaîtrons  pas  un  (second)  exemple  d'induction analogue  à  celui  qui  est  si  bien  connu  \  je  veux  dire  le  raisonnement d'après  lequel  on  regarde  (le  terme  kliamr  qui  signifie)  le jus  du  raisin  comme  une  expression  générale  servant  à  désigner  tout ce  qui  peut  enivrer.  Quand  on  emploie  un  procédé  de  celte  nature dans  une  déduction  analogique,  il  y  a  moyen  d'en  constater  la  valeur,
 
-'  Abou  Youçof  Ishac  Ibn  ea-Sikkît  est un  grammairien  célèbre  auquel  le  klialifc Motewekkel  avait  confié  l'éducation  de ses  fils,  et  qu'il  fit  périr  d'une  manière cruelle  en  l'année  244  (858  869  de  J.  C.) , parce  qu'il  ne  déguisait  point  son  ntlachemcnt  à  la  cause  des  descendants  d'Ali.
+'  Abou  Youçof  Ishac  Ibn  ea-Sikkît  est un  grammairien  célèbre  auquel  le  klialifc
+Motewekkel  avait  confié  l'éducation  de ses  fils,  et  qu'il  fit  périr  d'une  manière cruelle  en  l'année  244  (858  869  de  J.  C.) , parce  qu'il  ne  déguisait  point  son  ntlachemcnt  à  la  cause  des  descendants  d'Ali.
 (Anthol.  gram.  de  M.  de  Sacy,  p.  iSy.)
 
 '  Abou  '1-Abbas  Ahmed  Ibn  Yaliya ,  surnommé Thaleb ,  florissait  dans  le  troisième siècle  de  l'hégire,  et  fut  un  des  grands chefs  de  l'école  grammaticale  et  philologique de  Koufa.  Son  Fasih,  dit  Ibn  Khal-
 
-likan,  est  d'un  petit  volume,  mais  trèsinstructif  Il  mourut  à  Baghdad,  l'un  391 (904  de  J.  C).  —  11  faut  corriger  le  texte arabe  des  Prolégomènes  et  remplacer  le mot  (^UxU  par  o.AjuJ  ,  leçon  de  l'édition de  Boulac  et  des  manuscrits  C  et  D.
+likan,  est  d'un  petit  volume,  mais  trèsinstructif  Il  mourut  à  Baghdad,  l'un  391
+(904  de  J.  C).  —  11  faut  corriger  le  texte arabe  des  Prolégomènes  et  remplacer  le mot  (^UxU  par  o.AjuJ  ,  leçon  de  l'édition de  Boulac  et  des  manuscrits  C  et  D.
 
 '  Ce  paragraphe  ne  se  trouve  ni  dans l'édition  de  Boulac,  ni  dans  les  manuscritsCetD.  La  rédaction  en  est  peu  claire, et  le  texte  est  évidemment  incorrect  dans quelques  endroits.
 
@@ -5765,11 +5931,13 @@ Jw.J>*jf  i'yJj  iJf^)  S-'^y'    tJ  "   *'*
 
 '  Le  terme  a^O^,  que  je  rends  par  ornements, signifie  tout  ce  qui  est  nouveau, original.
 
-'  Je  crois  qu'il  s'agit  ici  de  Djafer  le Barmékide.
+'  Je  crois  qu'il  s'agit  ici  de  Djafer  le
+Barmékide.
 
 '  Voyez  ci-devant,  p.  370.
 
-'  Codama  Ibn  Djafer,  célèbre  philologue et  auteur  du  Kitab  el  Kharadj,  remplit  à Baghdad  une  place  élevée  dans  l'administration el  se  distingua  par  la  variété  de ses  connaissances.  Il  mourut  en  337  (9'i^" 949  de  J.  C).
+'  Codama  Ibn  Djafer,  célèbre  philologue et  auteur  du  Kitab  el  Kharadj,  remplit  à
+Baghdad  une  place  élevée  dans  l'administration el  se  distingua  par  la  variété  de ses  connaissances.  Il  mourut  en  337  (9'i^" 949  de  J.  C).
 
 326  PROLÉGOMÈNES
 
@@ -5840,7 +6008,8 @@ Dans  les  premiers  temps  de  l'islanjisme,  le  chant  formait  une  des bran
 
 Le  cadi  Abou'l-Fcredj  el-Ispahani*,  écrivain  dont  personne  n'ignore le  grand  mérite,  est  l'auteur  du  Kiiab  el-Aghani  (livre  des  chansons), ouvrage  dans  lequel  il  a  rassemblé  beaucoup  d'anecdotes  concernant
 
-'  Abd  Allah  Ibn  Moslem  IbnCoteiba, l'auteur  de  l'Adeb  el-Kaleh  et  du  Kilah  al-Mtiaref,  mourut  en  l'an  270  (884  de  J.  C).
+'  Abd  Allah  Ibn  Moslem  IbnCoteiba, l'auteur  de  l'Adeb  el-Kaleh  et  du  Kilah  al-
+Mtiaref,  mourut  en  l'an  270  (884  de  J.  C).
 
 '  Abou  '1-Abbâs  Mohammed  Ibn  Yezîd el-Mobarred .  célèbre  philologui',  mourut à  Baghdad,  vers  l'an  a86  (899  de  J.  C).
 
@@ -5849,7 +6018,8 @@ Le  cadi  Abou'l-Fcredj  el-Ispahani*,  écrivain  dont  personne  n'ignore le  
 *  Abou  Ali  Somaîl  Ibn  al-Cacemel-Cali ,
 natif  de  Diar  Bekr,  jouissait  d'une  haute
 
-réputation  comme  philologue.  Il  passa quelque  temps  à  Baghdad  et  mourut  à  Cordoue,  en  Espagne,  l'an  356  (967  de  J.  C). '  Abou  'l-Feredj  Ali  Ibn  elHoceïn  el-Ispahani,  l'auteur  du  Kilab  el-Aghani, mourut  à  Baghdad,  l'an  356  (967  de  J.  C).
+réputation  comme  philologue.  Il  passa quelque  temps  à  Baghdad  et  mourut  à  Cordoue,  en  Espagne,  l'an  356  (967  de  J.  C). '  Abou  'l-Feredj  Ali  Ibn  elHoceïn  el-
+Ispahani,  l'auteur  du  Kilab  el-Aghani, mourut  à  Baghdad,  l'an  356  (967  de  J.  C).
 Il  portail  le  titre  de  Itateb  [scribe) ,  mais rien  n'indique  qu'il  ait  jamais  rempli  les fonctions  de  cadi.
 
 DIBN  KHALDOUN.  331
@@ -6046,7 +6216,8 @@ Toutefois,  puisque  les  langues  sont  des  facultés  d'acquisition,  on  peu
 qui  aurait  appris  d'eux  la  manière  d'exprimer  ses  pensées.  i\|)rès  cela,
 il  doit  s'exercer  à  énoncer  ses  idées  dans  les  termes  dont  ils  se  seraient servis  eux-mêmes,  et  à  coordonner  de  la  même  façon  qu'eux  les  éléments du  discours,  et,  (pour  cela,  il  fera  usage)  des  idiotismes  et  des formes  de  phrase  offerts  par  les  morceaux  qu'il  a  appris  et  retenus  par cœur.  C'est  par  ce  travail  de  la  mémoire,  joint  à  la  pratique,  qu'il finira  par  se  rendre  maître  de  cette  faculté;  et  elle  sera  d'autant  plus solide  et  plus  forte  chez  lui,  qu'il  multipliera  davantage  ce  travail  et cet  exercice.  Ajoutons  que,  pour  réussir  à  cela,  il  faut  encore  qu'il ait  d'heureuses  dispositions  naturelles,  qu'il  apprécie  bien  la  marche
 
-'  PourL^..^i>j,  lisez  l.^.JUj',  leçon  des manuscrits  A ,  C  et  D  et  de  l'édition  de Boulnc.
+'  PourL^..^i>j,  lisez  l.^.JUj',  leçon  des manuscrits  A ,  C  et  D  et  de  l'édition  de
+Boulnc.
 
 '  Par  le  terme  mowalled  (métis) ,  les  littérateurs veulent  désigner  celte  classe  de poètes  qui  suivit  immédiatement  celle  des poètes  antéislamites  et  précéda  celle  dont
 
@@ -6162,7 +6333,8 @@ langage)  ;  mais  les  dialectes  parlés  par  les  (Arabes)  domiciliés  '  
 
 '  Cette  lettre  est  pleine  de  contre-sens et  de  fautes  de  grammaire.  Celui  qui  l'écrivit, et  notons  qu'il  était  rédacteur  de  la correspondance  dans  un  bureau,  voulait apparemment  dire  :  t  Mon  frère  !  puissé-je
 
-n'être  jamais  privé  de  ta  présence  !  Abou Saîd  m'a  informé  que,  d'après  ce  que  tu avais  dit ,  tu  serais  ici  à  l'époque  où  l'on fait  l'huile.  Nous  n'avons  pas  pu  sortir  aujourd'hui. Quant  aux  gens  du  logement, ce  sont  des  chiens  aussi  méprisables  que de  la  paille.  11  n'y  a  pas  un  mot  de  vrai dans  ce  qu'ils  ont  dit ,  etc.  •  Cest  encore  là, en  Algérie,  le  style  des  gens  qui  n'ont  pas fait  de  bonnes  études.
+n'être  jamais  privé  de  ta  présence  !  Abou
+Saîd  m'a  informé  que,  d'après  ce  que  tu avais  dit ,  tu  serais  ici  à  l'époque  où  l'on fait  l'huile.  Nous  n'avons  pas  pu  sortir  aujourd'hui. Quant  aux  gens  du  logement, ce  sont  des  chiens  aussi  méprisables  que de  la  paille.  11  n'y  a  pas  un  mot  de  vrai dans  ce  qu'ils  ont  dit ,  etc.  •  Cest  encore  là, en  Algérie,  le  style  des  gens  qui  n'ont  pas fait  de  bonnes  études.
 
 45.
 
@@ -6182,11 +6354,16 @@ Les  habitants  de  l'Espagne  acquièrent  cette  faculté  plus  facilement qu
 
 *  Ibid.  p.  3o,  n.  I.
 
-'  Abou  Omar  Ahmed  Ibn  Mohammed Ibn  Dcrradj  el-Castalli  (natif  de  Castalla, ville  maritime  de  l'Algarve,  en  Portugal, et  appelée  maintenant  Castro  Marin)  s'était distingué  en  Espagne  comme  poète  et comme  érudit.  Il  naquit  l'an  347  ^^  ^  ''^" gire  (958  de  J.  C.)  et  mourut  en  /lai (io3ode,I.  C.)
+'  Abou  Omar  Ahmed  Ibn  Mohammed
+Ibn  Dcrradj  el-Castalli  (natif  de  Castalla, ville  maritime  de  l'Algarve,  en  Portugal, et  appelée  maintenant  Castro  Marin)  s'était distingué  en  Espagne  comme  poète  et comme  érudit.  Il  naquit  l'an  347  ^^  ^  ''^" gire  (958  de  J.  C.)  et  mourut  en  /lai
+(io3ode,I.  C.)
 
 "  Voyez  la  2'  partie,  p.  2  3.
 
-'  Abou  '1-Baca  Saleli  Ibn  Chcrîf,  littérateur et  poète  dislingué,  élait  nalif  de Honda.  Il  laissa  un  ouvrage  sur  le  partage des  successions.  Tels  sont  les  renseignements que  Maccari  nous  fournit  dans  son Histoire  d  Espagne.  Je  suis  porté  à  croire que  c'est  le  même  personnage  dont  Casiri fait  mention  dans  sa  Diblioth.arabico-hispan. t.  1,  p.  379,  et  auquel  il  attribue  nou-seu-Icmenl  un  traité  sur  les  successions,  mais aussi  un  autre  sur  la  chronologie.  Il  le
+'  Abou  '1-Baca  Saleli  Ibn  Chcrîf,  littérateur et  poète  dislingué,  élait  nalif  de
+Honda.  Il  laissa  un  ouvrage  sur  le  partage des  successions.  Tels  sont  les  renseignements que  Maccari  nous  fournit  dans  son
+Histoire  d  Espagne.  Je  suis  porté  à  croire que  c'est  le  même  personnage  dont  Casiri fait  mention  dans  sa  Diblioth.arabico-hispan. t.  1,  p.  379,  et  auquel  il  attribue  nou-seu-
+Icmenl  un  traité  sur  les  successions,  mais aussi  un  autre  sur  la  chronologie.  Il  le
 
 D'IBN  KHALDOUN.
 
@@ -6196,14 +6373,18 @@ rahliel  ',  lequel  était  un  élève  de  l'école  fondée  à  Ceuta  par 
 
 désigne  par  les  noms  de  Ben  Scharipli  Allabdi ,  natif  de  Ronda ,  et  place  sa  mort  en l'an  684  (ia85ia86deJ.  C).
 
-'  Malek  Ibn  Abd  er-Raliman  Ibn  Morah.hel,  auteur  de  plusieurs  ouvrages  sur la  pliilologie,  la  poésie,  etc.  naquit  à  Malaga ,  l'an  6o4  (  1 207- 1  ao8  de  J.C),  et  mourut à  Grenade,  l'an  699  (12 99-1800  de .1.  C).  On  le  désignait  par  le  surnom  d'Es-Sibti,  natif  de  Ceuta,  probablement  parce rpie  sa  famille  s'était  établie  dans  cette  ville lors  de  la  grande  émigration  espagnole.
-En  l'an  676-676  de  l'hégire,  il  se  trouvait à  la  cour  du  sultan  mérinide  Abou  Youcof Ibn  Abd  el-Hacc.
+'  Malek  Ibn  Abd  er-Raliman  Ibn  Morah.hel,  auteur  de  plusieurs  ouvrages  sur la  pliilologie,  la  poésie,  etc.  naquit  à  Malaga ,  l'an  6o4  (  1 207- 1  ao8  de  J.C),  et  mourut à  Grenade,  l'an  699  (12 99-1800  de .1.  C).  On  le  désignait  par  le  surnom  d'Es-
+Sibti,  natif  de  Ceuta,  probablement  parce rpie  sa  famille  s'était  établie  dans  cette  ville lors  de  la  grande  émigration  espagnole.
+En  l'an  676-676  de  l'hégire,  il  se  trouvait à  la  cour  du  sultan  mérinide  Abou  Youcof
+Ibn  Abd  el-Hacc.
 
 '  Abou  Bekr  Mohammed  Ibn  Chibrîn, natif  de  Ceuta ,  qui  était  allé  se  fixer  à  Gre-
 
-nade, était  un  des  professeurs  sou/i  lesquels Ibn  Djozaï,  le  rédacteur  des  Voyages d'ibn  Batoata,  avait  fait  ses  études.  (Maccari  ,  1. 1,  p.  i-l.  )  Dans  le  texte  arabe  de  ces Prolégomènes,  lisez  ^J^y*^  ^^'  '^  y-f')-
+nade, était  un  des  professeurs  sou/i  lesquels Ibn  Djozaï,  le  rédacteur  des  Voyages d'ibn  Batoata,  avait  fait  ses  études.  (Maccari  ,  1. 1,  p.  i-l.  )  Dans  le  texte  arabe  de  ces
+Prolégomènes,  lisez  ^J^y*^  ^^'  '^  y-f')-
 
-'  Plusieurs  littérateurs  espagnols  portèrent le  surnom  d'Ibn  Djaber;  aussi  ne saurais-je  désigner  celui  d'entre  eux  qu'Ibn Khaldoun  a  eu  en  vue.
+'  Plusieurs  littérateurs  espagnols  portèrent le  surnom  d'Ibn  Djaber;  aussi  ne saurais-je  désigner  celui  d'entre  eux  qu'Ibn
+Khaldoun  a  eu  en  vue.
 
 '  Abou  '1-Hacen  Ali  Ibn  el-Djîab,  littérateur distingué,  naquit  à  Grenade, l'an  663  (1264-1265  de  J.  C),  el  mourut l'an  7^9  (i  348-1349  de  J.  C).
 
@@ -6218,7 +6399,8 @@ En  somme,  cette  faculté  est  très-commune  en  Espagne;  l'enseignement en
 
 Dans  l'Orient,  du  temps  des  Omeïades  et  des  Abbacides,  on  était
 
-talent  pour  la  poésie.  Après  avoir  voyagé en  Orient,  il  se  rendit  daus  le  pays  des noirs,  où  il  fut  très-bien  accueilli  par  leur sultan,  il  mourut  à  Tenboktou  ,  l'an  747 (i346deJ.  C).
+talent  pour  la  poésie.  Après  avoir  voyagé en  Orient,  il  se  rendit  daus  le  pays  des noirs,  où  il  fut  très-bien  accueilli  par  leur sultan,  il  mourut  à  Tenboktou  ,  l'an  747
+(i346deJ.  C).
 
 '  Voyez  la  1  "partie,  introduction,  p.  lxt et  suiv,  et  l'Histoire  dei  Berbers,  t.  IV, p.  4i  1  et  suiv.
 
@@ -6227,7 +6409,8 @@ au  mot  ô-^  la  signification  du  pluriel.
 
 '  Au  temps  d'ibn  Khaldoun ,  la  langue berbère  se  parlait  dans  presque  toute  l'Algérie et  dans  la  plus  grande  partie  du  Maroc; ce  ne  fut  que  dans  les  grandes  villes
 
-et  dans  la  partie  septentrionale  du  désert qu'on  se  servait  de  la  langue  arabe.  Maintenant l'arabe  a  remplacé  le  berber  dans la  province  d'Oran,  dans  les  plaines  des départements  algériens  et  dans  celles  de l'Empire  marocain.  Le  berber  ne  se  retrouve que  dans  le  centre  et  la  partie  méridionale du  grand  désert ,  chez  les  peuples Touaregs,  dans  les  pays  de  montagnes, tels  que  les  deux  Kabylics,  la  chaîne  de l'Atlas,  l'Aouras.les  montagnes  de  la  Tunisie, la  province  de  Sous  et  quelques  localités isolées.
+et  dans  la  partie  septentrionale  du  désert qu'on  se  servait  de  la  langue  arabe.  Maintenant l'arabe  a  remplacé  le  berber  dans la  province  d'Oran,  dans  les  plaines  des départements  algériens  et  dans  celles  de l'Empire  marocain.  Le  berber  ne  se  retrouve que  dans  le  centre  et  la  partie  méridionale du  grand  désert ,  chez  les  peuples
+Touaregs,  dans  les  pays  de  montagnes, tels  que  les  deux  Kabylics,  la  chaîne  de l'Atlas,  l'Aouras.les  montagnes  de  la  Tunisie, la  province  de  Sous  et  quelques  localités isolées.
 
 D'IBN  KHALDOUN.  359
 
@@ -6527,15 +6710,19 @@ Romma ,  mourut  en  1 1 7  (735-736  de  J.  C).
 *  Le  poêle  Djerîr  mourut  l'an  1 10(728-
 729  de  J.  C).
 
-'  Al-Hacen  Ibn  Hani,  surnommé  y46ou Nouas,  mourut  vers  l'an  196  de  l'hégire (8n-8iadeJ.  C).
+'  Al-Hacen  Ibn  Hani,  surnommé  y46ou
+Nouas,  mourut  vers  l'an  196  de  l'hégire
+(8n-8iadeJ.  C).
 
 '  Abou  Tcmmam  Habib,  poète  mieux connu  par  sa  compilation ,  le  Uamaça ,  que
 
 par  ses  propres  vers ,  mourut  vers  l'an  23 1 de  l'hégire  (845-846  deJ.  C.)
 
-'  Le  poêle  Abou  Eibâda  el-Ouélid  el-Bohtori  mourut  l'an  284  de  l'hégire  (897- 898  de  J.  G.)-
+'  Le  poêle  Abou  Eibâda  el-Ouélid  el-
+Bohtori  mourut  l'an  284  de  l'hégire  (897- 898  de  J.  G.)-
 
-'  Le  cherif  Aboa  '1-Hacen  Mohammed er-Rida,  poëte  très-distingué,  naquit  à Baghdad,  l'an  359  (969-970  de  J.C),  et mourut  l'an  4o6  (ioi5  de  J.  C).  Il  laissa un  divan  ou  collection  de  poèmes  dont j'ai  vu  un  exemplaire  à  Constantinople, écrit,  s'il  faut  en  croire  la  suscriplion,  par le  célèbre  calligraphe  Ibn  el-Baouvvab.
+'  Le  cherif  Aboa  '1-Hacen  Mohammed er-Rida,  poëte  très-distingué,  naquit  à
+Baghdad,  l'an  359  (969-970  de  J.C),  et mourut  l'an  4o6  (ioi5  de  J.  C).  Il  laissa un  divan  ou  collection  de  poèmes  dont j'ai  vu  un  exemplaire  à  Constantinople, écrit,  s'il  faut  en  croire  la  suscriplion,  par le  célèbre  calligraphe  Ibn  el-Baouvvab.
 
 D'IBN  KHALDOUN.  377
 
@@ -6647,7 +6834,9 @@ La  poésie  "  est  la  chose  dont  vous  régularisez  la  mesure  et  dont  
 
 '  La  dernière  syllabe  du  mot  ^Jixll  fait partie  de  l'hémistiche  suivant.
 
-'  Il  y  avait  deux  poètes  qui  portaient le  surnom  d'En-Nachi:  l'un,  nommé  A bd Allah,  mourut  au  Caire  l'an  agi  (go.'i-goB de  J.  C);  l'autre,  nommé  Ali,  mourut  à Baghdad  en  365  (976  de.l.  C.)
+'  Il  y  avait  deux  poètes  qui  portaient le  surnom  d'En-Nachi:  l'un,  nommé  A bd
+Allah,  mourut  au  Caire  l'an  agi  (go.'i-goB de  J.  C);  l'autre,  nommé  Ali,  mourut  à
+Baghdad  en  365  (976  de.l.  C.)
 
 "  .Cette  pièce  de  ver.s  est  du  mètre  appelé kamel.  Elle  est  remplie  de  métaphores qui,  traduites  à  la  lettre,  n'offriraient  aucun sens.
 
@@ -6705,17 +6894,22 @@ Or  le  caractère  plus  ou  moins  bon  de  ces  morceaux,  le  rang  qu'ils t
 
 '  Voyez  ci-devant,  p.  876.
 
-'  Le  poêle  Kollhoum  Ibn  Omar,  surnommé El-Attahi,  et  natif  de  Kinnisrîn, vivait  sous  le  règne  de  Haroun  er-Rechîd et  jouissait  de  la  protection  des  Barmékides.  Il  mourut  l'an  ao8  (833-8a4  de J.  C).
+'  Le  poêle  Kollhoum  Ibn  Omar,  surnommé El-Attahi,  et  natif  de  Kinnisrîn, vivait  sous  le  règne  de  Haroun  er-Rechîd et  jouissait  de  la  protection  des  Barmékides.  Il  mourut  l'an  ao8  (833-8a4  de
+J.  C).
 
-'  Abd  Allah  Ibn  el-Motezz,  arrière  petitûls  de  Haroun  er-Rechîd,  se  distingua comme  poète  et  comme  philologue.  En  296 (908  de  J.C.),  il  fut  proclamé  khalife  à  la place  d'ËI-Moktader,  mais,  le  lendemain IJroiégomènes  —  m.
+'  Abd  Allah  Ibn  el-Motezz,  arrière  petitûls  de  Haroun  er-Rechîd,  se  distingua comme  poète  et  comme  philologue.  En  296
+(908  de  J.C.),  il  fut  proclamé  khalife  à  la place  d'ËI-Moktader,  mais,  le  lendemain
+IJroiégomènes  —  m.
 
 de  sa  nomination,  il  fut  détrôné  et  mis  à mort  par  les  partisans  de  son  prédécesseur.
 
-'  S'agit-il  ici  d'Abou  Nouas  (voy.  ci-devant, p.  376)  ou  de  Mohammed  Ibn  Hani , le  plus  grand  poète  de  l'Espagne  musulmane? Celui-ci  naquit  à  Sévi] le,  passa  en Afrique  où  il  gagna  la  faveur  du  khalife fatémide  El-Moezz  et  perdit  la  vie  à  Barka , l'an  36a  (973  de  J.  C),
+'  S'agit-il  ici  d'Abou  Nouas  (voy.  ci-devant, p.  376)  ou  de  Mohammed  Ibn  Hani , le  plus  grand  poète  de  l'Espagne  musulmane? Celui-ci  naquit  à  Sévi] le,  passa  en
+Afrique  où  il  gagna  la  faveur  du  khalife fatémide  El-Moezz  et  perdit  la  vie  à  Barka , l'an  36a  (973  de  J.  C),
 
 "  Voyez  ci-devant,  p.  376.
 
-'  .\bd  Allah  Ibii  el-Mocafla,  le  traducteur arabe  des  fables  de  Bidpni  et  auteur d'un  recueil  d'épîtres  écrites  dans  un  style très-recherché,  fut  mis  à  mort  l'an  i4a (  769-760  de.J.  C).
+'  .\bd  Allah  Ibii  el-Mocafla,  le  traducteur arabe  des  fables  de  Bidpni  et  auteur d'un  recueil  d'épîtres  écrites  dans  un  style très-recherché,  fut  mis  à  mort  l'an  i4a
+(  769-760  de.J.  C).
 
 49
 
@@ -6725,17 +6919,22 @@ PROLEGOMENES
 
 Ibn  Haroun\  ou  celles  d'Ibn  ez-Zeïyat^,  ou  celles  d'El-Bedîa^,  ou celles  d'Es-Sabi*,  possédera  une  faculté  plus  puissante  et  plus  élevée, quant  à  la  juste  expression  de  la  pensée,  que  celui  qui  aura  appris  les pièces  composées  par  [les  poètes  des  temps  postérieurs,  tels  qu']^ Ibn  SehH  et  Ibn  en-Nebîh ',  ou  les  épitres  d'El-Beïçani  *  et  celles d'Eïmad  ed-Dîn  el-Ispahani**,  car  ces  auteurs  tiennent  un  rang  inférieur à  celui  des  précédents.  Cela  est  évident  pour  tout  esprit  judicieux et  clairvoyant  qui  possède  la  faculté  du  goût.  Le  mérite  des pièces  qu'on  a  entendu  réciter  ou  qu'on  a  apprises  par  cœur  réglera celui  des  pièces  qu'on  produira  plus  tard  par  l'emploi  de  la  faculté ainsi  acquise,  et  influera  sur  le  caractère  de  cette  faculté.  Plus  les pièces  qu'on  aura  apprises  par  cœur  tiendront  un  rang  élevé  dans  le
 
-'  Sehl  Ibn  Haroun,  bibliothécaire  du khalife  El-Mamoun  et  auteur  de  plusieurs ouvrages,  mourut  l'an  aA5  (85ç)-86o  de J.  C).
+'  Sehl  Ibn  Haroun,  bibliothécaire  du khalife  El-Mamoun  et  auteur  de  plusieurs ouvrages,  mourut  l'an  aA5  (85ç)-86o  de
+J.  C).
 
-'  Mohammed  Ibn  Malek,  surnommé Ibn  ez-Zeiyat  et  vizir  du  khalife  El-Motacem,  jouit  d'une  grande  réputation comme  poète  et  épistolographe.  11  fut  rais à  mort  par  le  khalife  El-Motewekkel  en l'année  233  (8i47  de  J.  C).
+'  Mohammed  Ibn  Malek,  surnommé
+Ibn  ez-Zeiyat  et  vizir  du  khalife  El-Motacem,  jouit  d'une  grande  réputation comme  poète  et  épistolographe.  11  fut  rais à  mort  par  le  khalife  El-Motewekkel  en l'année  233  (8i47  de  J.  C).
 
-'  Le  cadi  Abou  '1-Fadl  Ahmed,  surnommé Bediâ  ez-Zeman  (la  merveille  du siècle),  naquit  à  Haniadan.  Il  composa  un recueil  d'épîtres  très-admiré  et  une  collection de  séances  qui  serviront  de  modèles  à Harîri,  l'auteur  des  Macama.  Bedià  el-Haraadaiii  mourut  à  Hérat,  l'an  398  (1008 deJ.C).
+'  Le  cadi  Abou  '1-Fadl  Ahmed,  surnommé Bediâ  ez-Zeman  (la  merveille  du siècle),  naquit  à  Haniadan.  Il  composa  un recueil  d'épîtres  très-admiré  et  une  collection de  séances  qui  serviront  de  modèles  à
+Harîri,  l'auteur  des  Macama.  Bedià  el-Haraadaiii  mourut  à  Hérat,  l'an  398  (1008 deJ.C).
 
 *  Hilal  Ibn  el-Moliassen  es-Sabi,  origi-
 naire de  Harran  et  membre  d'une  famille qui  professait  la  religion  sabéenne,  mourut en  448  (io56  de  J.C),  laissant  un  recueil d'épîtres  et  plusieurs  ouvrages  historiques.
 Le  passage  mis  entre  crochets  ne  se trouve  pas  dans  les  manuscrits  C  et  D,  ni dans  l'édition  de  Boulac.
 
-'  Une  indication  fournie  par  Eïmad  ed-Dîn  el-Ispahani,  dans  son  Kharîda  (manuscrit de  la  Bibl.  imp.  n°  i  SyS  ) ,  me  porte à  croire  que  le  kateb  (secrétaire-rédacteur) Abou  Bekr  Mohammed  Ibn  Sehl  était  d'origine sicilienne.
+'  Une  indication  fournie  par  Eïmad  ed-
+Dîn  el-Ispahani,  dans  son  Kharîda  (manuscrit de  la  Bibl.  imp.  n°  i  SyS  ) ,  me  porte à  croire  que  le  kateb  (secrétaire-rédacteur)
+Abou  Bekr  Mohammed  Ibn  Sehl  était  d'origine sicilienne.
 
 '  Ali  Ibn  Mohammed  Ibn  en-Nebîh, natif  d'Egypte,  était  regardé  comme  le premier  poète  de  son  époque.  Il  mourut l'an  621  (1224  de  J.  C).
 
@@ -6743,7 +6942,8 @@ Le  passage  mis  entre  crochets  ne  se trouve  pas  dans  les  manuscrits  C 
 Il  mourut  au  Caire  l'an  696  (1200  de  J.  C).
 
 *  Mohammed  Ibn  Mohammed,  sur-
-nommé Eïmad  ed-Dîn  el-Ispahani ,  littérateur très-célèbre  et  auteur  de  plusieurs ouvrages  tant  historiques  que  biographiques, servit  les  sultans  Nour  ed-Dîn  et  Salâh ed-Dîn  en  qualité  de  vizir.  Il  naquit  à Ispahan  l'an  519(1  laSdeJ.C),  et  mourut à  Damas  l'an  697  (laoi  de  J.  C). Gomme écrivain,  il  se  distingua  par  la  recherche et  l'enflure  de  son  style.
+nommé Eïmad  ed-Dîn  el-Ispahani ,  littérateur très-célèbre  et  auteur  de  plusieurs ouvrages  tant  historiques  que  biographiques, servit  les  sultans  Nour  ed-Dîn  et  Salâh ed-Dîn  en  qualité  de  vizir.  Il  naquit  à
+Ispahan  l'an  519(1  laSdeJ.C),  et  mourut à  Damas  l'an  697  (laoi  de  J.  C). Gomme écrivain,  il  se  distingua  par  la  recherche et  l'enflure  de  son  style.
 
 DIBN  KHALDOUN.  387
 
@@ -6923,7 +7123,8 @@ Voyez  ci-devant ,  p.  876.
 '  Voyez  ci-devaiit,  p.  876.
 '  Mort  en  308  (823-82/1  de  J.  C).
 '  Voyez  ci-devant,  p.  3go.
-°  Les  vrais  noms  d'Ibn  Hernia  élaienl Ibrabîm  Ibn  Ali  el-Fihri  (membre  de  la
+°  Les  vrais  noms  d'Ibn  Hernia  élaienl
+Ibrabîm  Ibn  Ali  el-Fihri  (membre  de  la
 
 DIBN  KHALDOUN.
 
@@ -7063,7 +7264,8 @@ dans  la  carrière  de  la  poésie.  Bien  au  contraire,  les  peuples  qui  
 Ils  produisent  des  morceaux  très-étendus ,  dans  lesquels  on  reconnaît  la marche  et  les  pensées  de  l'ancienne  poésie  :  on  y  retrouve  la  mention de  la  bien-aimée ,  l'éloge ,  l'élégie  et  la  satire.  On  y  voit  aussi  qu'ils savent  ménager  les  transitions  afin  de  passer  d'un  sujet  à  un  autre ,  et qu'il  leur  arrive  quelquefois  d'entrer  tout  d'abord  dans  la  matière dont  ils  veulent  parler.  Chacun  de  ces  poëmes  commence  ordinairement par  indiquer  le  nom  de  celui  qui  l'avait  composé;  l'auteur  passe ensuite  à  l'éloge  de  sa  maîtresse.  Les  Arabes  du  Maghreb  donnent auxcacidas  (ou  poëmes)  de  ce  genre  le  nom  d'asmaïennes,  en  souvenir d'El-Asmaï,  le  grand  rapporteur  des  anciennes  poésies  arabes.
 Les  Arabes  de  l'Orient  les  désignent  par  le  terme  bédawiya  (bédouins), [  ou  hauraniya  ou  caïsiya  ]  '^.  On  les  chante  quelquefois ,  après  y avoir  adapté  des  airs  très-simples ,  mais  nullement  conformes  à  la  théo-
 
-'  L'auleur,  en  suivanl  une  théorie  préconçue ,  partage  le  peuple  arabe  en  quatre grandes  races.  La  première,  qu'il  désigne par  le  nom  d'Arabes  arabisants  (c'est-n-dire les  Arabes  de  race  pure),  se  composait d'Amalékiles,  d'Adites,  de  Tamoudites  et d'autres  (ribus  descendues  d'Arem  et  de Lud.fils  de  Cham.  Celle  race  s'éteignit à  une  époque  très-reculée.  La  seconde  race, appelée  Arabes  arabisés ,  descendait  de  Himyer,  fils  de  Saba.  La  troisième  se  composait des  Arabes  successeurs  des  Arabes, c'est-à-dire  des  descendants  de  Codaa,  de
+'  L'auleur,  en  suivanl  une  théorie  préconçue ,  partage  le  peuple  arabe  en  quatre grandes  races.  La  première,  qu'il  désigne par  le  nom  d'Arabes  arabisants  (c'est-n-dire les  Arabes  de  race  pure),  se  composait d'Amalékiles,  d'Adites,  de  Tamoudites  et d'autres  (ribus  descendues  d'Arem  et  de
+Lud.fils  de  Cham.  Celle  race  s'éteignit à  une  époque  très-reculée.  La  seconde  race, appelée  Arabes  arabisés ,  descendait  de  Himyer,  fils  de  Saba.  La  troisième  se  composait des  Arabes  successeurs  des  Arabes, c'est-à-dire  des  descendants  de  Codaa,  de
 
 Cahlan  et  d'Ismaïl.  Ce  furent  eux  qui  fondèrent l'empire  musulman.  Les  Arabes  de la  quatrième  race ,  ayant  laissé  leur  langue s'altérer  par  la  suppression  dune  grande partie  des  inilexions  grammaticales  et  par l'introduction  d'éléments  étrangers  ou  barbarismes, sont  désignés  dans  cet  ouvrage par  le  nom  d'Arabes  barbarisanls.  Ce  sont eux  qui,  de  nos  jours,  habitent  l'Arabie, la  Syrie,  l'Egypte  et  l'Afrique  septentrionale.
 
@@ -7078,7 +7280,8 @@ Ce  genre  de  poëme  ressemble  aux  morabbâ  et  aux  mokhammès  ^  dont on
 
 Les  savants  des  derniers  siècles  et  la  plupart  de  ceux  qui,  de  nos jours,  cultivent  les  sciences,  et  surtout  celles  qui  se  rattachent  à  la langue,  méprisent  le  genre  de  poésie  que  ces  Arabes  ont  adopté,  et, quand  on  leur  récite  de  ces  pièces,  ils  les  écoutent  avec  un  dédain profond''.  Ils  s'imaginent  qu'elles  offensent  le  bon  goût,  parce  qu'elles  p.  36î.
 
-duclion  turque.  Le  mol  haaraniyu  signifie haiiranien  (composé  par  les  ArAbes  de la  province  de  Hauran  en  Syrie)  ;  par  lu terme  caisiyu,  on  désignait  les  poèmes composés  par  les  Arabes  de  la  tribu  de Caïs,  et  ceux-ci  se  lenaienl  ordinairement dans  le  tiauraii.
+duclion  turque.  Le  mol  haaraniyu  signifie haiiranien  (composé  par  les  ArAbes  de la  province  de  Hauran  en  Syrie)  ;  par  lu terme  caisiyu,  on  désignait  les  poèmes composés  par  les  Arabes  de  la  tribu  de
+Caïs,  et  ceux-ci  se  lenaienl  ordinairement dans  le  tiauraii.
 
 '  Littéral.  «  formant  quatre  brandies.  »
 
@@ -7098,7 +7301,8 @@ PROLEGOMENES
 
 sont  dans  une  langue  abâtardie  et  que  les  désinences  grammaticales ne  s'y  emploient  pas.  Mais  ce  sentiment  n'est  provenu  chez  eux  que  de l'impuissance  où  ils  se  trouvaient  d'apprécier  le  mérite  de  cette  langue  ; s'ils  avaient  possédé  la  môme  faculté  de  la  comprendre  qui  existe  chez les  (Arabes  bédouins),  ils  auraient  trouvé  dans  leur  propre  goût  et dans  la  disposition  naturelle  de  leur  esprit,  —  si  toutefois  ils  avaient eu  le  goût  sain  et  le  jugement  droit,  —  ils  y  auraient  trouvé  un  fort témoignage  en  faveur  de  la  capacité  que  cette  langue  possède  pour exprimer  des  idées.  Quant  aux  inflexions  désinentielles ,  elles  n'ont rien  à  faire  avec  l'expression  exacte  des  idées,  avec  cet  art  de  réalisation qui'  consiste  dans  la  correspondance  de  la  parole  avec  la  pensée  '^ et  avec  les  nuances  qu'il  faut  exprimer'.  Peu  importe  que  le  refâ'^ indique  l'agent  (ou  le  sujet)  et  que  le  nasb'^  désigne  le  patient  (ou l'objet),  ou  vice  versa;  les  circonstances  accessoires  oflTertcs  par  le discours  suffisent  pour  lever  toute  incertitude  à  cet  égard;  le  langage parlé  maintenant  nous  en  offre  la  preuve.  D'ailleurs,  les  indications de  ce  genre  sont  purement  conventionnelles  et  dépendent  des  usages adoptés  par  chaque  peuple  dans  l'emploi  de  sa  langue.  Or,  lorsqu'on a  pu  distinguer  ce  qui  est  de  convention  dans  l'exercice  d'une  faculté, qu'on  a  vu  clairement  que  les  indications  (offertes  par  cette  faculté) sont  exactes,  et  qu'on  a  reconnu  que  ces  indications  répondent  aux intentions  de  celui  qui  parle  et  aux  exigences  du  cas,  alors  (on  peut le  dire)  la  réalisation  (de  l'idée  par  la  parole)  s'est  effectuée  bien  que les  règles  établies  par  les  grammairiens  ne  soient  pas  observées.  Quant
 
-n'essaye  pas  de  rendre  les  mots  3^yl  fj-» A-^9.  Je  crois,  cependant,  qu'ils  signifient  ;
+n'essaye  pas  de  rendre  les  mots  3^yl  fj-»
+A-^9.  Je  crois,  cependant,  qu'ils  signifient  ;
 
 ont  cependant  une  certaine  importance, puisqu'elles  montrent  qu'au  v'  siècle  de l'hégire  les  formes  de  l'arabe  vulgaire étaient  déjà  usitées  chez  les  Arabes  nomades :  nous  y  trouvons  elli  mis  pour elleJi,  elleli,  elledîn,  etc.  ândou  pour  andahoa,  liya  pour  li,  mecherla  pour  meclireta,  etc.
 
@@ -7123,10 +7327,15 @@ Voici  un  de  leurs  poëmes  :  il  est  censé  avoir  été  prononcé  par 
 
 '  C'est-à-dire  :  la  consonne  finale  du mol  ne  prend  pas  de  ces  voyelles  qui  servent à  indiqiierdes  rapports  grammaticaux.
 
-'"  On  sait  qu'au  milieu  du  v"  siècle  de l'hégire  El-Mostancer,  le  khalife  fatémide qui  régnait  au  Caire,  envoya  plusieurs tribus  arabes  contre  EI-Moezz  Ibn  Badîs, son  lieutenant  en  Ifrikiya,  lequel  s'était mis  en  révolte  contre  lui.  Ces  Arabes comptaient  alors  parmi  leurs  chefs  Hacen Ibn  Serhan,  Bedr  Ibn  Serhan,  Fadl  Ibn Nahed,  Madi  Ibn  Mocreb,  Dîab  Ibn  Ghanem,  Tholeïdjen  Ibn  Abès,  Zeid  el-Addjadj  Ibn  Fadel,  etc.  Les  poëmes  que  notre auteur  va  donner  font  mention  de  quelques-uns de  ces  chefs.  Pour  les  délails  de cette  invasion ,  voyez  VHisioire  des  Berbers, t.  I,  p.  28  et  suiv.  Voici  ce  que  notre  auteur y  dit  (p.  4i)  au  sujet  du  cherîf  Ibn Hachem  et  de  ces  poëmes  :  «  On  conserve chez  les  Arabes  hilaliens  des  récits  fort  curieux relativement  à  leur  entrée  en  Ifrîkiya.
-Ainsi  ils  prétendent  que  le  cherîf  Ibn  Hachem, prince  du  Hidjaz,  et  appelé,  selon eux,  Chokr  Ibn  Abi  '1-Fotouh,  contracta une  alliance  avec  leur  chef,  Hacen  Ibn Serhan ,  dont  il  épousa  la  sœur,  El-Djazia,
+'"  On  sait  qu'au  milieu  du  v"  siècle  de l'hégire  El-Mostancer,  le  khalife  fatémide qui  régnait  au  Caire,  envoya  plusieurs tribus  arabes  contre  EI-Moezz  Ibn  Badîs, son  lieutenant  en  Ifrikiya,  lequel  s'était mis  en  révolte  contre  lui.  Ces  Arabes comptaient  alors  parmi  leurs  chefs  Hacen
+Ibn  Serhan,  Bedr  Ibn  Serhan,  Fadl  Ibn
+Nahed,  Madi  Ibn  Mocreb,  Dîab  Ibn  Ghanem,  Tholeïdjen  Ibn  Abès,  Zeid  el-Addjadj  Ibn  Fadel,  etc.  Les  poëmes  que  notre auteur  va  donner  font  mention  de  quelques-uns de  ces  chefs.  Pour  les  délails  de cette  invasion ,  voyez  VHisioire  des  Berbers, t.  I,  p.  28  et  suiv.  Voici  ce  que  notre  auteur y  dit  (p.  4i)  au  sujet  du  cherîf  Ibn
+Hachem  et  de  ces  poëmes  :  «  On  conserve chez  les  Arabes  hilaliens  des  récits  fort  curieux relativement  à  leur  entrée  en  Ifrîkiya.
+Ainsi  ils  prétendent  que  le  cherîf  Ibn  Hachem, prince  du  Hidjaz,  et  appelé,  selon eux,  Chokr  Ibn  Abi  '1-Fotouh,  contracta une  alliance  avec  leur  chef,  Hacen  Ibn
+Serhan ,  dont  il  épousa  la  sœur,  El-Djazia,
 
-et  que  de  ce  mariage  naquit  un  &ls  appelé Mohammed.  »
+et  que  de  ce  mariage  naquit  un  &ls  appelé
+Mohammed.  »
 
 «  Des  querelles  et  des  dissensions  s' étant ensuite  élevées  entre  le  cherîf  et  les  membres de  la  tribu ,  ceux-ci  prirent  la  résolution de  passer  en  Afrique;  mais,  d'abord, ils  usèrent  derusealinde  pouvoir  emmener la  femme  du  cherîf  D'après  leurs  conseils, elle  demanda  à  son  mari  la  permission d'aller  visiter  ses  parents.  Il  y  donna  son consentement  et  l'accompagna  jusqu'au lieu  où  la  tribu  était  campée.  On  partit alors,  emmenant  le  cherîf  et  son  épouse, avec  l'intention  apparente  de  le  conduire à  un  endroit  où  l'on  se  livrerait,  le  lendemain, au  plaisir  de  la  chasse,  et  de  revenir au  lieu  du  campement  aussitôt  que les  tentes  y  seraient  dressées  de  nouveau.
 Tant  qu'ils  se  trouvaient  sur  le  territoire du  cherîf,  ils  lui  cachaient  leur  véritable projet;  mais,  lorsqu'ils  eurent  atteint  les terres  situées  hors  de  la  juridiction  de  ce chef,  ils  le  renvoyèrent  à  la  Mecque,  le cœur  rempli  de  douleur  en  se  vovant  enlever la  personne  qu'il  aimait  tant.  Sa femme  continua  à  ressentir  pour  lui  un amour  égal  à  celui  qui  le  tourmentait,  et
@@ -7170,12 +7379,15 @@ Oua  gai  lehom  Uacen  ben  Scrban  :  Gharribou
 Ousogou  'n-nedjwâ  en  kan  ana  boua  ghafirha.
 Ou  irkos  oua  îndcti  [  1!  (>^  }  binba  [bî]-l-Tbaïdj
 
-Oua  bi-lebinin  [(JVi-^  W]  '"  iohdjezou  [  !.•  .y] [fi  maghîrba Gfaaderni  Zian  es-semîli  ben  Abès ,
+Oua  bi-lebinin  [(JVi-^  W]  '"  iohdjezou  [  !.•  .y]
+[fi  maghîrba
+Gfaaderni  Zian  es-semîli  ben  Abès ,
 
 Oua  ma  kan  yerda  zîn  Hemir  oua  mirba.
 Gbaderui  oub  zâma  scdiltl  ou  sabbi ,
 
-Ou  ana  liya  ma  m'  dergeti  ma  nedirba.^ Ou  rdjâ  igout  Icbom  Celai  ben  Hachcm  :
+Ou  ana  liya  ma  m'  dergeti  ma  nedirba.^
+Ou  rdjâ  igout  Icbom  Celai  ben  Hachcm  :
 
 Nedjîr  el-bla  oua  [*  v)U.J  I]  '1-âtcba  ma  nedjîrlia  !
 Haram  âliya  bab  Bagbdad  oua  ardba ,
@@ -7186,7 +7398,8 @@ Teseddef  roulii  an  belad  Bea  Hacbem
 Ala  's-chîms  aou  nzcl  cl-gada  min  bedjîrba  !
 Oua  batet  nîran  el-adbari  couadcb ,
 
-6î-Loud  [.^«Ajj  ou  bl-Kbordjan  [/jl^^^]  icb-[dou  acirha.
+6î-Loud  [.^«Ajj  ou  bl-Kbordjan  [/jl^^^]  icb-
+[dou  acirha.
 
 '  Littéral.  «  qui  lord ,  ou  comprime ,  ce qui  en  avait  été  comprimé.  »
 
@@ -7204,7 +7417,8 @@ Gai  Bou'I-Hidja  [UolJI  jjt  JU] 'i<berif  ben
 Elti  tcra  kebdo  cbckat  miu  zefîrba  ;
 Ifezz  bl-eilam  ain  marrât  [cijy*]  khalro  [o  ^L^  J
 
-Irid  gtiolam  cl-bedo  ilwi  asîrba , Ou  m*  da  cliekat  er-rouli  memma  tcra  leha
+Irid  gtiolam  cl-bedo  ilwi  asîrba ,
+Ou  m*  da  cliekat  er-rouli  memma  tcra  leha
 
 Gtiadal  oudaya  [  ^  I  i.  ] ,  tcllef  Allah  khebirha  !
 Tehe:,s  an  gattaân,  madi  dhemîrha,
@@ -7247,7 +7461,8 @@ Le  poëme  qui  suit  fut  composé  par  (un  autre  de)  ces  Arabes  sur
 
 '  Es-Sel'e  est  1r  nom  d'un  endroit  de  la montagne  appelée  Abou  Cobaîs  et  située près  de  la  Mecque.
 
-'  On  sait  que  les  Arabes  avaient  beaucoup de  noms  pour  désigner  la  ville  de  la Mecque.  Ces  vers  montrent,  il  me  semble, que  Baghdad  était  un  de  ces  noms.
+'  On  sait  que  les  Arabes  avaient  beaucoup de  noms  pour  désigner  la  ville  de  la
+Mecque.  Ces  vers  montrent,  il  me  semble, que  Baghdad  était  un  de  ces  noms.
 
 ^  Peut-être  devons-nous  lire  l^vJvc  à la  place  de  Lgj^lc  ,  e(  traduire  ainsi  :  •  Et les  prêteurs  dans  la  tribu  importunaient les  emprunteurs.  »
 
@@ -7280,7 +7495,8 @@ C^)
 
 La-«,  avec  tous  les  manus-
 
-^  La  province  du  Zab  .se  composait  du Hodna,  pays  dont  la  ville  principale  est maintenant  Bon  Saada,  et  du  Zîban  (pi. de  Zab) ,  pays  dont  la  capitale  est  Biskera.
+^  La  province  du  Zab  .se  composait  du
+Hodna,  pays  dont  la  ville  principale  est maintenant  Bon  Saada,  et  du  Zîban  (pi. de  Zab) ,  pays  dont  la  capitale  est  Biskera.
 
 '  Ce  poënie  est  du  mètre  taouil,  mais on  y  remarque  plnsieurs  irrégularités.  Le premier  pied  se  compose  quelquefois  de deux  syllabes  longues.  Les  voyelles  linales ne  s'y  emploient  pas  toujours  ,  et  le  dernier pied  do  chaque  second  hémistiche  est  mokeiyed.
 
@@ -7291,9 +7507,11 @@ La-«,  avec  tous  les  manus-
 tion ,  le  mot  Ibn  est  à  supprimer.  )  Cet  officier .sortait  assez  souvent  pour  combattre les  Athbedj  et  les  Zoghba  (branches  de  la tribu  de  Hilal),et,  en  ces  occasions,  il  rassemblait sous  son  drapeau toutes  les
 
 tribus  zcnatiennes  du  Maghreb  central  qui reconnaissaient  l'autorité  des  Béni  Yala.
-Dans  un  de  ces  conflits,  lequel  eut  lieu postérieurement  à  l'an  /i5o  (iof)8de  J.C.), Abou  Soda  perdit  la  vie.  »
+Dans  un  de  ces  conflits,  lequel  eut  lieu postérieurement  à  l'an  /i5o  (iof)8de  J.C.),
+Abou  Soda  perdit  la  vie.  »
 
-'  Littéral.'»  et  ne  sois  pas  bête.  ■  L'adjectif Ji;vA*  appartient  à  la  langue  vulgaire,  mais on  le  remplace  ordinairement  par  Jy<^, mot  dérivé  de  la  même  racine  et  signifiant »  fou ,  sot.  »
+'  Littéral.'»  et  ne  sois  pas  bête.  ■  L'adjectif
+Ji;vA*  appartient  à  la  langue  vulgaire,  mais on  le  remplace  ordinairement  par  Jy<^, mot  dérivé  de  la  même  racine  et  signifiant »  fou ,  sot.  »
 
 '  Les  manuscrits  portent  (jL  [ran) , mais  on  ne  connaît  en  Algérie  aucune vallée  ou  rivière  de  ce  nom.  Il  y  en  a,  au contraire,  plusieurs  qui  portent  le  nom  de zan ,  mot  qui  désigne  une  espèce  de  chêne.
 
@@ -7336,7 +7554,9 @@ parlant  des  chevaux  dont  les  sabots  sont usés  à  force  de  marcher.  T
 
 '  Je  lis  avec  la  traduction  turque  et l'édition  de  Boulac  :  LjjU  i>aXj  (^^=1.;;
 
-'"  Je  lis  Ly,,  avec  l'édition  de  Boulac et  la  fraducliou  turque.  Pour  L^À^ ,  lisez L<_L..^.  Le  mot  .ifi>i  signifie  «  palefrenier, celuiqui  sangle  un  cheval  ou  un  chameau.  » LiLsk  désigne  les  tapis  ouatés  qui  se  placent entre  la  selle  et  le  dos  de  l'animal.  —  En essayant  de  rétablir  cl  de  traduire  ces textes ,  appartenant  à  un  langage  tout  à  fait barbare,  j'ai  dû  très-souvent  me  guider d'après  de  simples  conjectures.
+'"  Je  lis  Ly,,  avec  l'édition  de  Boulac et  la  fraducliou  turque.  Pour  L^À^ ,  lisez
+L<_L..^.  Le  mot  .ifi>i  signifie  «  palefrenier, celuiqui  sangle  un  cheval  ou  un  chameau.  »
+LiLsk  désigne  les  tapis  ouatés  qui  se  placent entre  la  selle  et  le  dos  de  l'animal.  —  En essayant  de  rétablir  cl  de  traduire  ces textes ,  appartenant  à  un  langage  tout  à  fait barbare,  j'ai  dû  très-souvent  me  guider d'après  de  simples  conjectures.
 
 D'IBN  KHALDOCN.
 
@@ -7354,11 +7574,13 @@ Le  poëmequi  suit  futconnposé  parSoltan  Ibn  ModalTer  Ibn  Yahya*, membre
 
 Uu  Jçj  pa
 
-'  Je  lis  C53U-'  >  niol  dérivé  de  la  racine ijy  .  Je  passe l'hémisliclie  suivant, dontje ne  puis  pas  rétablir  le  texte.  Outre  les  variantes indiquées  dans  l'édition  de  Paris, on  lit  dans  la  traduction  turque  yM-  JJjj L^_La_«ïJ  (_j^LàAJt  (ï  j,et  dans  l'édition de Boulac  Lj_Lc^  ijÀ.a^\  ^ïjS  ydl  jj-àJ-
+'  Je  lis  C53U-'  >  niol  dérivé  de  la  racine ijy  .  Je  passe l'hémisliclie  suivant, dontje ne  puis  pas  rétablir  le  texte.  Outre  les  variantes indiquées  dans  l'édition  de  Paris, on  lit  dans  la  traduction  turque  yM-  JJjj
+L^_La_«ïJ  (_j^LàAJt  (ï  j,et  dans  l'édition de Boulac  Lj_Lc^  ijÀ.a^\  ^ïjS  ydl  jj-àJ-
 
 '  Les  vrais  noms  du  cherîf  Ibn  Hachem furent  Chokr  Ibn  Abi  'l-Folouh.
 
-''  Cet  héniisliche  offre  un  exemple  de l'emploi  de  la  lettre  chvi  pour  corroborer la  négalion,  comme  cela  se  fait  dans  la langue  vulgaire;  exemple  :  ma  nehabboach "je  ne  le  veux  pas.  »
+''  Cet  héniisliche  offre  un  exemple  de l'emploi  de  la  lettre  chvi  pour  corroborer la  négalion,  comme  cela  se  fait  dans  la langue  vulgaire;  exemple  :  ma  nehabboach
+"je  ne  le  veux  pas.  »
 
 '  Il  faut  lire  *_-.X.  jo^'  :!'[  ^vc!  _^t
 
@@ -7380,7 +7602,8 @@ reste  du  vers  m'est  inexplicable.
 
 '  La  notice  de  cette  tribu  se  trouve  dans le  premier  volume  de  l'Histoire  des  Berbers.
 
-'"  Les  manuscrits  C  et  D  et  l'édition  de Boulac  portent  l^yij.
+'"  Les  manuscrits  C  et  D  et  l'édition  de
+Boulac  portent  l^yij.
 
 414
 
@@ -7394,7 +7617,8 @@ Qui  soulagera  une  âme  qui  est  folle  d'amour  et  dont  la  maladie  me  
 '  Ce  poëme  est  du  mètre  taouîl,  et  doit 86  scander  en  tenant  compte  des  voyelles qui  maïquenl  les  inflexions  grammaticales.
 Il  y  a  cependant  quelques  mots  qui  ne prennent  pas  la  voyelle  finale  et  des  pieds dont  les  formes  sont  plus  ou  moins  irrégulières. Les  règles  de  la  syntaxe  n'y  sont pas  toujours  observées.
 
-'  Littéral,  «et  dans  la  manifestation  des ténèbres  (est)  l'éloignement  de  ea  faiblesse (■u*.).  »
+'  Littéral,  «et  dans  la  manifestation  des ténèbres  (est)  l'éloignement  de  ea  faiblesse
+(■u*.).  »
 
 '  Dans  cette  pièce,  le  nom  est  quelquefois mis  à  l'accusatif  avec  Ictenouîn,  quand il  devait  être  au  nominatif.  Ici,  U'va.  est mis  pour  f\y^.
 
@@ -7480,9 +7704,14 @@ Yabya,  fait  qui  s'est  passé  presque  de  nos  jours  :
 
 Khaled  le  Généreux  va  parler  à  bon  escient  et  tenir  un  discours  digne  d'un orateur;  il  a  toujours  parlé  raison.  Sa  harangue  sera  magistrale  et  pleine  de  sens; il  ne  s'y  embrouillera  pas;  il  ne  rétractera  jamais  ce  qu'il  y  aura  dit  :  J'ai  conçu une  noble*  pensée,  (et  je  l'exprime  ici)  sans  que  le  besoin  m'y  force  et  sans  vouloir causer  des  troubles  dont  le  blâme  rejaillirait  (sur  moi).  (Cette  pensée)  j'y tiens  de  tout  mon  coeur;  c'est  une  vraie  trouvaille,  un  trésor  fourni  par  la réflexion,  et  tout  ce  qui  est  trésor  se  retrouve  (plus  tôt  ou  plus  lard)^.  Je  parle en  déclarant  ouvertement  ce  que  j'ai  besoin  (de  dire  au  sujet  de  la  conduite) tenue  par  des  hommes  de  notre  tribu,  proches  parents  de  notre  famille  ;  par  les enfants  de  Kaab",  ceux  qui  nous  tiennent  de  près  par  les  liens  du  sang'';  par nos  cousins,  tant  les  jeunes  gens  que  les  vieillards.  Après  la  conquête  du  pays, nous  avons  accordé  à  plusieurs  d'entre  eux  la  sincérité  de  noire  amitié  et  la  plénitude de  notre  hospitalité;  nous  en  avons  souleuu  d'autres  contre  leurs  adver-
 
-'  Voy.  Histoire  des  Berhers ,  t.  I,  p.  1 38, où  il  faut  -lire  :  De  Terdjem  sortent  les Kaoub.
+'  Voy.  Histoire  des  Berhers ,  t.  I,  p.  1 38, où  il  faut  -lire  :  De  Terdjem  sortent  les
+Kaoub.
 
-'  Il  faut  lire  fj<£=]^\j  ^  o^i!  J,\ , avec  les  manuscrits.  (Voy.  aussi  l'introduction, t.I,  p.  xxviii.)  Le  ministre  hafside Ibn Tafraguîn,  qui  s'était  rallié  au  sultan  mérinide  Abou  'l-Hacen,  lors  de  la  prise  de Tunis ,  l'abandonna  quelque  temps  après (voy.  Hist.  des  Berh.  t.  III,  p.  a/j) ,  et,  s'étant  ménagé  l'appui  des  Arabes  Raoub, il  se  rallia  de  nouveau  au  prince  hafside Abou  Ishac  II  et  le-replaça  sur  le  Irône de  rifrîkiya  [ibid.  p.  42).
+'  Il  faut  lire  fj<£=]^\j  ^  o^i!  J,\ , avec  les  manuscrits.  (Voy.  aussi  l'introduction, t.I,  p.  xxviii.)  Le  ministre  hafside Ibn
+Tafraguîn,  qui  s'était  rallié  au  sultan  mérinide  Abou  'l-Hacen,  lors  de  la  prise  de
+Tunis ,  l'abandonna  quelque  temps  après
+(voy.  Hist.  des  Berh.  t.  III,  p.  a/j) ,  et,  s'étant  ménagé  l'appui  des  Arabes  Raoub, il  se  rallia  de  nouveau  au  prince  hafside
+Abou  Ishac  II  et  le-replaça  sur  le  Irône de  rifrîkiya  [ibid.  p.  42).
 Prolégomènes.  —  ni.
 
 ^  Le  grand  cheikh  des  Almobades  était le  second  dignilaire  de  l'empire  hafside et  prenait  rang  immédiatement  après  le sultan.
@@ -7584,7 +7813,8 @@ téré et  n'offre  pas  de  .sens.
 
 '  Lisez  (j-^.
 '  Lisez  «jLàJ'.
-'  Pour  <Ui=J,  lisez  Ajt!^ '  Lisez  Jo-^.
+'  Pour  <Ui=J,  lisez  Ajt!^
+'  Lisez  Jo-^.
 La  bonne  leçon  est  Julis.
 Le  sens  de  ce  vers  est  incertain.
 
@@ -7666,14 +7896,18 @@ Celui  qui,  le  premier,  en  Espagne,  imagina  ce  genre  de  poëme,  fut Mo
 
 '  On  désigne  par  le  terme  sîmt  «  ligne  » les  stances  dont  se  composent  le  mowascheha.  Le  molghosn  •  branche  »  désigneles vers  dont  se  composent  les  odes  (mowascheha)  et  les  chansons  ou  ballades  (zedjel) espagnoles.
 
-'  L'orthographe  de  ces  noms  est  incertaine :  El-Maccari  (t.  II,  p.  36i)  écrit Moafa  (jijw,  à  la  place  de  il/oo/èr  siU-», et  telle  est  aussi  l'orthographe  d'Ibn  el-Abbar.  Le  groupe  (Jy^.y^  est  ponctué  de diverses  manières  dans  les  manuscrits  et peut  se  prononcer  de  plusieurs  manières.
+'  L'orthographe  de  ces  noms  est  incertaine :  El-Maccari  (t.  II,  p.  36i)  écrit
+Moafa  (jijw,  à  la  place  de  il/oo/èr  siU-», et  telle  est  aussi  l'orthographe  d'Ibn  el-
+Abbar.  Le  groupe  (Jy^.y^  est  ponctué  de diverses  manières  dans  les  manuscrits  et peut  se  prononcer  de  plusieurs  manières.
 
 Je  lis  cSy^ry  "  natif  de  Neizîr.  »  Il  y  avait un  village  près  de  Chiraz  qui  portait  ce nom.  Quoiqu'il  en  soit, le  poêle  qu'on  appelait ainsi  vécut  dans  la  dernière  moitié du  m'  siècle  de  l'hégire.
 
-'  Abd  Allah  el-Merouani,  septième  souverain omeîade  qui  régna  en  Espagne, monta  sur  le  trône  l'an  3^5  de  l'hégire (888deJ.C.].
+'  Abd  Allah  el-Merouani,  septième  souverain omeîade  qui  régna  en  Espagne, monta  sur  le  trône  l'an  3^5  de  l'hégire
+(888deJ.C.].
 
 *  Voyez  la  i"  partie,  page  3o.  Ce  poëte
-se  nommait  Omar;  Ibn  Rhaldoun  s'est trompé  ici  en  lui  donnant  le  nom  d'Ahd Allah.
+se  nommait  Omar;  Ibn  Rhaldoun  s'est trompé  ici  en  lui  donnant  le  nom  d'Ahd
+Allah.
 
 424  PROLÉGOxMÈNES
 
@@ -7689,7 +7923,8 @@ On  admire  aussi  la  fin  de  cette  pièce,  où  il  dit  (à  la  bien-aim�
 
 '  El-Motacen  Ibn  Somadih  monta  sur ,1e  trône  l'an  io5i  de  J.  C.  [kk^-litik  de l'hégire  ).
 
-'  Abd  Allah  Ibn  es-Cîd,  surnommé  el-Aalem  el-Balalyauci  [le  savant  de  Badajoz) , se  distingua  surtout  comme  grammairien et  philologue.  Cet  auteur  mourut  à  Valence, l'an  521  (1127  de  J.  C),  laissant
+'  Abd  Allah  Ibn  es-Cîd,  surnommé  el-
+Aalem  el-Balalyauci  [le  savant  de  Badajoz) , se  distingua  surtout  comme  grammairien et  philologue.  Cet  auteur  mourut  à  Valence, l'an  521  (1127  de  J.  C),  laissant
 
 plusieurs  ouvrages  tant  en  prose  qu'en vers.
 
@@ -7714,7 +7949,9 @@ On  a  entendu  dire  à  plusieurs  cheikhs  qu'en  Espagne  les  amateurs de  
 '  Le  verbe  négatif  (j<^  devint  (jiJdfins le  dialecte  vulgaire  des  Espagnols.
 
 '  Il  faut  lire  <^L,.c  à  la  place  de  s-^L»*.
-La  bonne  leçon  se  trouve  dans  l'édition  de Boulac,  dans  la  traduction  turque,  dans la  Vie  de  Liçan  ed-Dtn  d'Rl-Maccari,  édition de  Boulac,  t.  IlL  p-  "^-v ,  et  dans  le maiiuscril  de  cet  ouvrage  appartenant  à  la Bibliothèque  impériale  et  portant  le  n°  769 , ancien  fonds.  (Voy.  fol.  ga  recto.)  El-Maccaria  reproduit  dans  son  ouvrage  plusieurs extraits  du  chapitre  d'Ibn  Khaldoun  sur les  odes  et  les  chansons.
+La  bonne  leçon  se  trouve  dans  l'édition  de
+Boulac,  dans  la  traduction  turque,  dans la  Vie  de  Liçan  ed-Dtn  d'Rl-Maccari,  édition de  Boulac,  t.  IlL  p-  "^-v ,  et  dans  le maiiuscril  de  cet  ouvrage  appartenant  à  la
+Bibliothèque  impériale  et  portant  le  n°  769 , ancien  fonds.  (Voy.  fol.  ga  recto.)  El-Maccaria  reproduit  dans  son  ouvrage  plusieurs extraits  du  chapitre  d'Ibn  Khaldoun  sur les  odes  et  les  chansons.
 
 '  Je  donne  ici  la  transcription  du  texte arabe  de  ces  deux  morceaux ,  pour  le  motif indiqué  dans  la  note  ci-dessus  :
 
@@ -7726,15 +7963,18 @@ Takhter  wa  llch  teslem  ;  Asak  el-Mamoun
 
 Moraouwâ  el-ketaïb  Yahya  ben  dhi  'n-Noan  }
 
-"  Abou  Bekr  Yahya  Ibn  Baki,  natif  de Prolégomènes.  —  m.
+"  Abou  Bekr  Yahya  Ibn  Baki,  natif  de
+Prolégomènes.  —  m.
 
 Cordoue,  fut  un  des  poêles  les  plus  gracieux que  l'Espagne  musulmane  ait  produits. Il  vécut  dans  la  misère,  comme  la plupart  de  ses  confrères;  les  souverains almoravides  étaient  trop  ignorants,  ils  méprisaient trop  les  belles-lettres  pour  donner des  encouragements  à  des  poètes  dont ils  comprenaient  à  peine  la  langue.  On trouve  dans  l'ouvrage  d'El-Maccari  sur l'Espagne  un  assez  grand  nombre  de  pièces composées  par  Ibn  Baki.
 
-'  Abou  Djafer  Ibn  Horeïra  el-Aamâ  et-Toieili  était,  comme  son  ami,  Ibn  Baki, un  véritable  poète.  El-Maccari  nous  a  conservé plusieurs  de  ses  pièces.
+'  Abou  Djafer  Ibn  Horeïra  el-Aamâ  et-
+Toieili  était,  comme  son  ami,  Ibn  Baki, un  véritable  poète.  El-Maccari  nous  a  conservé plusieurs  de  ses  pièces.
 
 '  Je  transcris  ici  ce  morceau  ;
 
-Kîfa  Vsebîlou  ila Sabrî,  oua  ti  H-maalimî,
+Kîfa  Vsebîlou  ila
+Sabrî,  oua  ti  H-maalimî,
 
 Aclidjanou  !
 Oua-*r-rek})oa  ouset  el-fela ,
@@ -7763,9 +8003,12 @@ Dhac  anho  'z-zeman ,      oua  hawabo  sadri.
 
 "  Ce  personnage  portait  le  surnom d'Abou  '1-Rballab,  et  appartenait  probablement à  la  même  famille  que  le  célèbre médecin  Avenzoar  (/in  ZoAr).
 
-Ce  poëte  se  nommait  Abou  Bekr  Mohammed Ibn  elAnsari  el-Abiad.  Selon  El-Maccari,  il  fut  mis  à  mort  par  un  certain Ez-Zobeïr,  émir  de  Cordoue,  qu'il  avait  attaqué dans  ses  vers.
+Ce  poëte  se  nommait  Abou  Bekr  Mohammed Ibn  elAnsari  el-Abiad.  Selon  El-
+Maccari,  il  fut  mis  à  mort  par  un  certain
+Ez-Zobeïr,  émir  de  Cordoue,  qu'il  avait  attaqué dans  ses  vers.
 
-''  Le  célèbre  philosophe  Ibn  Baddja [Avenpace]  s'était  distingué  aussi  comme poëte.  Il  mourut  à  Fez,  l'an  533  (ii38- 1 139  de  J.  C).
+''  Le  célèbre  philosophe  Ibn  Baddja
+[Avenpace]  s'était  distingué  aussi  comme poëte.  Il  mourut  à  Fez,  l'an  533  (ii38- 1 139  de  J.  C).
 
 '  Ce  sobriquet  signifie  a  fils  de  la  pouliclie.  »  C'est  un  mol  arabe  berbérisé.  Celui à  qui  on  l'avait  donné  était  beau-frère  du roi  almoravide  Ali  Ibn  Youçof  et  se  nommait Abou  Bekr  Ibn  Ibrahim.  (Voy.l'Hijt. des  musulmans  d'Espagne  de  M.  Dozy,  t.  IV, p.  262.)
 
@@ -7881,7 +8124,8 @@ donne  une  nouvelle  vie!   (Voici)  un  fleuve  ombragé  de  beaux  arbres  d
 
 Nous  avons  de  lui  quelques  vers  composés ,  les  uns  à  Ceuta ,  en  l'an  58 1  ( 1 1 85- 1 186  de  J.  C),  et  les  autres  à  Grenade, en  637  (1239-1240  de  J.  C).
 
-'  Estepa  est  située  dans  la  province  de Séville.
+'  Estepa  est  située  dans  la  province  de
+Séville.
 
 '  )1  faut  lire  «JjLo  et  ->.LwiJ! ,  à  la  place de  «.Aiu  et  ^U-aJl.
 
@@ -7977,7 +8221,8 @@ Ibn  Khalef  el-Djezaïri  (natif  d'Alger)  s'est  fait  un  nom  en  Mauritani
 
 '  Abou  '1-Hacen  Ali  Ibn  Djaber  ed-Debbadj ,  natif  de  Séville ,  était  très-versé  dans la  philologie  de  la  langue  arabe  et  dans  la philosophie.  Ses  contemporains  le  regardaient comme  le  plus  grand  philosophe  de l'Occident.  Son  savoir  et  sa  piété  étaient si  remarquables  que  le  souverain  almoravide  Ali,  fiLs  de  Youçof  Ibn  Tachefîn,  l'appela à  la  cour  de  IMaroc  et  l'admit  dans  son intimité.  Il  le  chargea  même  de  soutenir une  controverse  théologique  contre  Mohammed Ibn  Toumert,  le  même  qui,  sous le  titre  du  Mehdi,  fonda  plus  tard  l'em-
 
-pire des  Almohades.  (Voy.  l'Hinioire  des Berbers,  I.  Il,  p.  167.)
+pire des  Almohades.  (Voy.  l'Hinioire  des
+Berbers,  I.  Il,  p.  167.)
 
 ''  Pour  o-»>,  lisez  i>.4-^.
 
@@ -8053,7 +8298,8 @@ Ma  bien-aimée,  ayant  enlevé  le  voile  de  lumière  qui  couvrait  son  v
 *  Coran,  soiir.  xiv,  vers.  7.
 '  Pour  ^^,  lisez  j  .
 '  Pour  LojJl,  lisez  L»jJl.
-'  Ibn  Khaldoun  a  supprimé  ici  dix  doubles héraisiiches  formant  la  fin  du  poème
+'  Ibn  Khaldoun  a  supprimé  ici  dix  dou-
+bles héraisiiches  formant  la  fin  du  poème
 
 et  renfermant  l'éloge  du  prince.  On  les trouvera  dans  la  Vie  de  Lisan  ed-Dîn,  composée par  El-Maccari.
 
@@ -8146,8 +8392,10 @@ Après  eux  parut  à  Séville  le  poêle  Ibn  Djahder.  On  s'accorde  à r
 
 Maudit  soit  celui  qui  tire  l'épée  pour  combattre  (le  dogme  de)  l'unité  (de Dieu)!  Je  ne  veux  avoir  aucun  rapport  avec  un  homme  qui  combat  la  vérité.
 
-'  Medeqhlîs  ou  Medghalts  psl  un  sobriquet qui  n'appartient  pnsàla  langue  arabe.
-Le  poêle  qu'on  désignait  ainsi  se  nommait Abou  Abd  Allah  Ibn  el-Haddj.
+'  Medeqhlîs  ou  Medghalts  psl  un  sobri-
+quet qui  n'appartient  pnsàla  langue  arabe.
+Le  poêle  qu'on  désignait  ainsi  se  nommait
+Abou  Abd  Allah  Ibn  el-Haddj.
 
 '  Voici  le  texte  de  ce  vers,  qui  a  été omis  dans  l'édition  de  Paris,  mais  qui  se trouve  dans  la  traduction  turque  et  dans quatre  manuscrits  :
 
@@ -8161,7 +8409,8 @@ My^j
 
 '  Porter  un  collier  signifie  croire  aux  pa-
 
-roles d'autrui  ;  le  collier  est  aussi  l'emblème de  l'esclavage;  ici  l'expression  «puisse Dieu  te  revêtir  d'un  collier  »  paraît  .«ignilier  «  puisse-t-il  te  récompenser  de  tes  coftseils  dont  je  n'ai  que  faire.  »
+roles d'autrui  ;  le  collier  est  aussi  l'emblème de  l'esclavage;  ici  l'expression  «puisse
+Dieu  te  revêtir  d'un  collier  »  paraît  .«ignilier  «  puisse-t-il  te  récompenser  de  tes  coftseils  dont  je  n'ai  que  faire.  »
 
 '  Pour  J^iij  ,  lisez  JyiJ'.
 
@@ -8273,13 +8522,15 @@ P.  4i3.  veille!  pourquoi  te  vois-je  si  maigre^,  toi  qui  es  toujours  
 *  Lisez  *»L).
 Je  passe  ici  un  hémistiche  qui  paraît  signifier :  i-  et  il  (le  temps  ou  la  fortune)  n'est pins  capable  de  laisser  échapper  le  scorpion de  sa  main,  n  En  arabe,  le  scorpion  est
 
-l'emblème  de  la  délation;  il  signifie  aussi «soucis,  remords.»  Le  manuscrit  suivi par  le  traducteur  turc  portait  :  jXÀ;o  ^L [jjjyc  *_Ji3j  ij-o,  ce  qui  peut  signifier  :
+l'emblème  de  la  délation;  il  signifie  aussi «soucis,  remords.»  Le  manuscrit  suivi par  le  traducteur  turc  portait  :  jXÀ;o  ^L
+[jjjyc  *_Ji3j  ij-o,  ce  qui  peut  signifier  :
 
 0  il  avait  les  mains  attachées  derrière  le dos.  »  L'édition  de  Bouiac  porte  :  «xliUSTjilj
 
 1  j-jy-iî-c  "Mv-J  ^J..•,  mots  dont  je  ne  saisis pas  le  sens.
 
-'  Les  mots  Up.J  Ios^  sont  mis  ici  pour Lej  iyt.  Au  reste,  cette  pièce  offre  beaucoup de  fautes  de  grammaire  et  d'orthographe.
+'  Les  mots  Up.J  Ios^  sont  mis  ici  pour
+Lej  iyt.  Au  reste,  cette  pièce  offre  beaucoup de  fautes  de  grammaire  et  d'orthographe.
 
 '  Boneïn  ou  bonn  est  une  espèce  de  café.
 (Voy.  Chreslomalliie  arabe  de  M.  de  Sacy, t.  L  p.  4i2.)
@@ -8296,7 +8547,10 @@ D'IBN  KHALDOUN.
 
 tourées  de  corail;  quelle  rangée,  mon  ami!  l'ouvrier  les  mit  en  ordre  sans  les percer.  (Voyez  encore)  ces  sourcils  noirs  dont  la  puissance  est  irrésistible*!  Ceux qui  leur  trouvent  de  la  ressemblance  avec  du  musc  méritent  qu'on  leur  donne tort.  Ses  cheveux  pendent  en  boucles  (aussi  noires)  que  l'aile  d'un  corbeau  et font  l'étonnement  des  nuits  (sombres)  que  je  passe  loin  d'elle.  (Ils  descendent) sur  un  corps  blanc,  de  la  couleur  du  lait;  jamais  un  berger  n'a  tiré  de  ses  brebis (un  lait  aussi  blanc).  Puis  deux  petites  collines,  —  je  n'avais  jamais  connu  auparavant' un  marbre'"  semblable; — voyez  combien  elles  sont  dures!  Au-dessous de  ses  seins  est  une  taille  si  mince",  qu'en  voulant  la  saisir  vous  craindriez  (de
 
-'  Lilléral.  «  Faut-il  que  je  le  lise  par Dieu?  »  L'expression  L^.c.*  '— ■  /ji-^  est  une altération  de  e»jij  (j*-S^  'df'  (J'  c^-^' L'édition  de  Boulac  porte  :  "uJIj  L^-àXÎ' (jiOlt  IjaxXj^i,  et  le  traducteur  turc  a lu  :  /  r>^  l»Ji>-io'«  "uJLjj  jiJCj'.
+'  Lilléral.  «  Faut-il  que  je  le  lise  par
+Dieu?  »  L'expression  L^.c.*  '— ■  /ji-^  est  une altération  de  e»jij  (j*-S^  'df'  (J'  c^-^'
+L'édition  de  Boulac  porte  :  "uJIj  L^-àXÎ'
+(jiOlt  IjaxXj^i,  et  le  traducteur  turc  a lu  :  /  r>^  l»Ji>-io'«  "uJLjj  jiJCj'.
 
 *  Je  lis  \,^>i' ,  avec  la  traduction  turque
 et  l'édition  de  Boulac.
@@ -8413,7 +8667,8 @@ sert  à  désigner  la  roue  hydraulique,  ou roue  à  chapelets.  Dans  la  
 
 "  Lisez  tiyJij  i>".jj'.
 '"  Lisez  |ij.j  cl  5-yj-
-"  Tous  les  manuscrits  portent  J,  qui est  certainement  la  leçon  du  texte  original.
+"  Tous  les  manuscrits  portent  J,  qui
+est  certainement  la  leçon  du  texte  original.
 "  Pour  J.£,  lisez  ijy*.
 
 O
@@ -9138,7 +9393,8 @@ PAR  L'AUTEUR  OU  PAR  LE  TRADUCTEUR.
 jji,f.  Ce  mot  s'emploie  en  algèbre  pour  désigner «  l'exposant  »  d'une  puissance;  en astrologie  il  désigne  le  nombre  de  degrés qui  se  trouvent  entre  «  l'ascendant  » et  la  fm  du  dernier  signe  du  i^odiaque.
 Voy.  Irad.  I,  2A8,  note.
 
-Aj[.  Quand  ce  mot  est  employé  avec  le sens  de  «11  est  cependant  vrai  que.n ou  «  Il  se  peut  que ,  »  on  doit  le  faire suivre  de  la  parlirule  ^1.  Voyez  VAbd-AUalifde  M.  de  Sacy,  p.  12.  Notre  auteur n'a  pas  toujours  observé  cette  règle.
+Aj[.  Quand  ce  mot  est  employé  avec  le sens  de  «11  est  cependant  vrai  que.n ou  «  Il  se  peut  que ,  »  on  doit  le  faire suivre  de  la  parlirule  ^1.  Voyez  VAbd-
+AUalifde  M.  de  Sacy,  p.  12.  Notre  auteur n'a  pas  toujours  observé  cette  règle.
 Voy.  trad.  1,17,  note,  et  libtx,  note.
 
 |.l.oî.  Le  terme  joLc^fl  tjy%^  est  expliqué
@@ -9239,9 +9495,11 @@ II,  16,  note.
 
 ô—^^.  Docteur  qui  se  rapporte  à  son propre  jugement  et  travaille  consciencieusement à  résoudre  des  questions  de droit,  III,  8,  noie.
 
-«La»  «considération,  crédit,  influence,» II,  336,  note,  340.343.
+«La»  «considération,  crédit,  influence,»
+II,  336,  note,  340.343.
 
-ijjt  v*»4^  «la  substance  isolée,  ou  simple. »  Ce  terme  s'employait  chez  les  scolastiques  pour  signifier  «atome,»  lexte ar.  III,  4o,  1.  9;  ii4,  1.  9-  Voyez  le Guide  des  Égarés,  édition  de  M.  Munk  , vol.  I,  p.  186.
+ijjt  v*»4^  «la  substance  isolée,  ou  simple. »  Ce  terme  s'employait  chez  les  scolastiques  pour  signifier  «atome,»  lexte ar.  III,  4o,  1.  9;  ii4,  1.  9-  Voyez  le
+Guide  des  Égarés,  édition  de  M.  Munk  , vol.  I,  p.  186.
 
 CMO-^  «nouveau.»  Chez  les  scolasliques ce  mot  signifie  «  ce  qui  a  été  créé ,  qui a  eu  un  commencement ,  »  III ,  78 ,  note.
 
@@ -9281,11 +9539,13 @@ i.y<^.  Nom  d'un  certain  charme  composé de  paroles  barbares,  I,  317.
 
 0-ff^'  «  louer  Dieu ,  •  II ,  67,  note.
 
-j^l^.  Ce  qui  est  nécessaire  pour  le  soutien de  la  vie,  sans  être  indispensable, I,  3  54,  note.
+j^l^.  Ce  qui  est  nécessaire  pour  le  soutien de  la  vie,  sans  être  indispensable,
+I,  3  54,  note.
 
 j\a  c  état.  »  Signification  de  ce  terme  chez les  Soufis,  III ,  87 . — Chez  les  astrologues, il  signifie  matrice  ou  gangue,  III,  a4a.
 
-JL^I  «états.»  Chez  certains  Motazelites réalistes  et  quelques  Acherites,  on  désignait les  «universauxi  par  ce  torme, III,  i58,  note.
+JL^I  «états.»  Chez  certains  Motazelites réalistes  et  quelques  Acherites,  on  désignait les  «universauxi  par  ce  torme,
+III,  i58,  note.
 
 |ïly«,^|  ïj\^.  Gagner  de  l'argent  en  pro-
 filant de  la  fluctuation  du  cours  du marché,  II,  06,  note.
@@ -9298,7 +9558,8 @@ Prolégomënes.  —  m.
 
 /■Li,  *<^"l^,  «U:^.  Diverses  significations de  ces  mots,  II,  6a  et  suiv.  ig3.
 
-i»3L^.  Ce  mot,  dans  le  dialecte  arabe-maghrebin,  signifie  «  négresse.  »  Notreauteur  lui  donne  le  sens  «  d'esclave  noir,  » III,  agi,  note.
+i»3L^.  Ce  mot,  dans  le  dialecte  arabe-maghrebin,  signifie  «  négresse.  »  Notreauteur  lui  donne  le  sens  «  d'esclave  noir,  »
+III,  agi,  note.
 
 9r -f^  «extraire»  une  tradition  d'un  livre, la  «reproduire  et  publier,  «II,  1 58,  note.
 
@@ -9352,7 +9613,8 @@ PROLÉGO
 
 lexle  ar.  II,  187,  1.  i5;  Irad.  II,  219, noie. j^JiV».  Terme  employé  dans  la  science des  traditions,  sa  signification,  II,  169, note  ;  483 ,  note.
 
-ijiU\  J3.  Nom  dont  la  signification  est incertaine  et  qui  désignait  le  pays  de l'Occident  [El-Gharb),  II,  198,  note. fX^_i.  Nom  d'un  cachot  dans  la  ville  de Ouacet,  II,  198,  note.
+ijiU\  J3.  Nom  dont  la  signification  est incertaine  et  qui  désignait  le  pays  de l'Occident  [El-Gharb),  II,  198,  note. fX^_i.  Nom  d'un  cachot  dans  la  ville  de
+Ouacet,  II,  198,  note.
 
 (jli*J.  Voyez  I,  353,  note.
 
@@ -9364,7 +9626,8 @@ oUj.  Espèce  de  guitare,  II,  /ii2.
 
 3Lj  «versé  dans  la  loi  divine,»  III,  46, note;  «  ayant  acquis  les  connaissances les  plus  élevées ,  un  mystique  transcendant.» III,  174,  noie,  387,  note.
 
-jij\  «  assemblage.  »  Nom  donné  à  un  certain monde  ou  catégorie  d'êtres  par  les Soulis  qui  admettaient  la  doctrine  de l'émanation,  III,  100.
+jij\  «  assemblage.  »  Nom  donné  à  un  certain monde  ou  catégorie  d'êtres  par  les
+Soulis  qui  admettaient  la  doctrine  de l'émanation,  III,  100.
 
 »jt2kN  «  retour,  »  Certains  mystiques  enseignaient que  le  monde  reprendrait  son premier  état  et  que  tout  ce  qui  s'y  était déjà  passé  aurait  lieu  de  nouveau ,  II , 196,  noie.
 
@@ -9372,11 +9635,13 @@ JL^,.  En  soufisme  ;  «  les  hommes  avancés dans  la  vie  spirituelle,  �
 
 eji'Wj  "les  homme»  haut  placés,  les grands  de  l'empire,  »  II,  18,  note.
 
-ij\\  «  bénéfice.  »  Explication  de  ce  terme  , II,  319  et  suiv.
+ij\\  «  bénéfice.  »  Explication  de  ce  terme  ,
+II,  319  et  suiv.
 
 ■jil*  «pilon,»  II,  37a,  note;  texte  ar.  II, 3ao,  1.  1 1.
 
-ijyO-JjHi  «les  aspirants.»  Dénomination d'un  parti  politique  qui  s  était  formé  en Espagne  peu  de  temps  avant  la  chute de  l'empire  almoravide,  I,  327,  note.
+ijyO-JjHi  «les  aspirants.»  Dénomination d'un  parti  politique  qui  s  était  formé  en
+Espagne  peu  de  temps  avant  la  chute de  l'empire  almoravide,  I,  327,  note.
 
 MENES
 
@@ -9428,7 +9693,8 @@ ijù.  a  chute,  déjection.»  Terme  d'astrologie, II,  219,  note.
 
 i.jl^  «privation,  dépouillement.»  Terme de  théologie  scolasiique,  III,  53,  note
 
-oJ.M>^.  Recueil  de  traditions  accompagnée.* (le  leurs  appuis,  II,  i85,  note.  Le  pluriel de  ce  mot  est  i>-o*>*^,  47'.  note.
+oJ.M>^.  Recueil  de  traditions  accompagnée.*
+(le  leurs  appuis,  II,  i85,  note.  Le  pluriel de  ce  mot  est  i>-o*>*^,  47'.  note.
 
 D'IBN  KHALDOUN.
 
@@ -9436,7 +9702,8 @@ D'IBN  KHALDOUN.
 
 _Lv«,  iclôlure  en  loile»  qui  entoure  les tentes  d'un  cljef  d'année,  II,  68,  70.
 
-jf:t^  «direction.»  Terme  d'astrologie, II,  219,  note.
+jf:t^  «direction.»  Terme  d'astrologie,
+II,  219,  note.
 
 L^.  Notre  auteur  a  employé  ce  mot  sans le  faire  précéder  de  ûf,  I,  iZ»,  note.
 
@@ -9459,13 +9726,16 @@ iU»i-i  «appariement,  dualisme,  •  III,  109, note. loil.  Prononcer  une 
 i.>-^\  «blanc»  en  parlant  de  chevaux,
 111,319.
 
-i>0_*L.<i_»  I contemplation  spirituelle.» Terme  de  soufisme,  III,  100,  note.
+i>0_*L.<i_»  I contemplation  spirituelle.»
+Terme  de  soufisme,  III,  100,  note.
 
-jj^JoL^Iji  «l'homme  dont  le  témoignage en  vaut  deux.  »  Surnom  donné  à Rhozeïma  Ibn  Thabel,  I,  263  ,  note.
+jj^JoL^Iji  «l'homme  dont  le  témoignage en  vaut  deux.  »  Surnom  donné  à
+Rhozeïma  Ibn  Thabel,  I,  263  ,  note.
 
 ïj^  «  l'appétit  concupiscible,  »  1, 385,  noie.
 
-<_>Usa.«,I.  Ei>  droit  musulman  :  juger  que Félat  actuel  d'une  chose  est  semblable à  son  état  passé,  III,  7,  note.
+<_>Usa.«,I.  Ei>  droit  musulman  :  juger  que
+Félat  actuel  d'une  chose  est  semblable à  son  état  passé,  III,  7,  note.
 
 jjtV"  «émanation.»  Terme  de  soufisme,
 111,99.
@@ -9483,7 +9753,8 @@ foi,  III,  5o.  —  «  AHlrniation,  jugement, proposition ,  »  1 ,  201,  
 jÙA^jLk^f  «conventionnelle,»  II,  399.
 —  Note  sur  les  sciences  appelées  conventiormelles ,  ibid.
 
-(^l^o  «  ce  qui  s'enseigne  comme  un  art,  » II,  460,  note.
+(^l^o  «  ce  qui  s'enseigne  comme  un  art,  »
+II,  460,  note.
 
 wy^i-s  «  client,  »  I,  377.
 
@@ -9491,7 +9762,8 @@ wy^i-s  «  client,  »  I,  377.
 
 taj-o  (1  son ,  note  de  musique ,  »  II ,  4 1 1  -
 
-i\^.  L'expression  Of^  iW  Jùçt  ^  signifie à  la  lettre  :  •  pour  eux  le  gibier  ne  s'enfuit pas.  »  Cela  veut-il  dire  :  «  ils  ne chassent  pas?»  Voy.  texte  ar.  I,  228, I.  pénult.
+i\^.  L'expression  Of^  iW  Jùçt  ^  signifie à  la  lettre  :  •  pour  eux  le  gibier  ne  s'enfuit pas.  »  Cela  veut-il  dire  :  «  ils  ne chassent  pas?»  Voy.  texte  ar.  I,  228,
+I.  pénult.
 
 ^_y-a->  «concept,  simple  idée.»  I,  aoi, note.
 
@@ -9509,11 +9781,13 @@ cj^*^yiJ  I  «  la  physique ,  »  III ,  161.
 
 «jU».  En  alcliimie  :  «les  quatre  éléments , les  quatre  humeurs,»  III,  21 1'^  note.
 
--.^.  Le  «  retranchement  »  du  plus  grand multiple  d'un  nombre,  I,  242,  note. — La  division  en  arithmétique,  III,  i32.
+-.^.  Le  «  retranchement  »  du  plus  grand multiple  d'un  nombre,  I,  242,  note. —
+La  division  en  arithmétique,  III,  i32.
 
 Jyt  «généraliser,  »  III,  159,  note.
 
-jLLklf.  L'institution  appelée  j  ^JljJI ILkll  «l'examen  des  plaintes  d'opprimés »  était  une  haute  cour  de  justice  et d'appel  jouissant  de  pleins  pouvoirs,  I, 45 1,  note.
+jLLklf.  L'institution  appelée  j  ^JljJI
+ILkll  «l'examen  des  plaintes  d'opprimés »  était  une  haute  cour  de  justice  et d'appel  jouissant  de  pleins  pouvoirs,  I, 45 1,  note.
 
 ^Uj.  Chez  les  Ismaïliens  ;  «l'externe,  le
 
@@ -9539,9 +9813,11 @@ i»i  mon  arabe,  persan,  turc,»  III,  10, note,  296,  note.
 
 iU£  <i  accent  étranger,  »  III,  3o6.
 
-JtVt  «  assesseur  de  cadi»  et  «  notaire,  »  I, Lxxvi ,  note ,  456,  457.
+JtVt  «  assesseur  de  cadi»  et  «  notaire,  »  I,
+Lxxvi ,  note ,  456,  457.
 
-Juioju  «justification.  »  Terme  de  droit,  I, Lxxvi,  noie,  72,  noie.  —  En  astronomie :  «équation.  »  III,  i48.
+Juioju  «justification.  »  Terme  de  droit,  I,
+Lxxvi,  noie,  72,  noie.  —  En  astronomie :  «équation.  »  III,  i48.
 
 <_>fjiil.«  Syntaxe  des  désinences,  »  III,  3 10.
 
@@ -9603,7 +9879,8 @@ ij«ÀJu>.  Tradition  dont  la  provenance  est «  déguisée,  »  II,  169,4
 (_>ji*  *Lftxc  «le  phénix,»  II,  192,  note.
 
 j^jju  jr'-t.  Ce  verbe,  construit  avec  J'.
-signifie  «se  tourner  vers,  »  et,  par  une anomalie  singulière,  il  porte  la  même signification  quand  il  est  construit  avec (J.C  ,  I,  2  la  ,  noie.
+signifie  «se  tourner  vers,  »  et,  par  une anomalie  singulière,  il  porte  la  même signification  quand  il  est  construit  avec
+(J.C  ,  I,  2  la  ,  noie.
 
 J  »£  «  réduction  proportionnelle.  »  Terme qui  s'emploie  dans  le  partage  des  successions, III,  iSg.
 
@@ -9622,16 +9899,20 @@ D'IBN  KHALDOUN.
 
 <  l'appétit  irascible,  >  I,  385 ,  note.
 
-»>Mc  «outrés,  extravagants.  I  Secte  des Chiites,  1 ,  4o4,  4o5.
+»>Mc  «outrés,  extravagants.  I  Secte  des
+Chiites,  1 ,  4o4,  4o5.
 
-i^.y^  «  non-identité,  »  littér.  «  autruiété.  • Terme  de  soufisme,  texte  ar.  III,  68,
+i^.y^  «  non-identité,  »  littér.  «  autruiété.  •
+Terme  de  soufisme,  texte  ar.  III,  68,
 1.  5  et  6.
 
 ^A*»j.  Espèce  de  psalmodie.  II,  Aig.
 
-^.  Significations  de  ce  terme  chez  les Soufis,  m,  gi,  note.
+^.  Significations  de  ce  terme  chez  les
+Soufis,  m,  gi,  note.
 
-liAftJI  lu  «le  monde  de  la  séparation.» Terme  de  haut  mysticisme,  III,  loo.
+liAftJI  lu  «le  monde  de  la  séparation.»
+Terme  de  haut  mysticisme,  III,  loo.
 
 *— f  j  «  connaissances  provenant  du  monde spirituel.»  Terme  de  soufisme,  I,  337.
 
@@ -9650,7 +9931,8 @@ j.Liv*.|  «  induction,  »  III,  i.3i,  noie.
 
 ^Sy^  «  lecteur  »  du  Coran.  Origine  et  signification de  ce  mot,  III,  297,  298.
 
-sjyij'.  Le  silence  ou  approbation  tacite  de Mohammed  quand  on  lui  soumettait  un point  de  droit,  III,  7.
+sjyij'.  Le  silence  ou  approbation  tacite  de
+Mohammed  quand  on  lui  soumettait  un point  de  droit,  III,  7.
 
 ^jvjJI  dj  «  fraîcheur  de  l'œil ,  «c'est-à-dire satisfaction,  plaisir,  III,  48,  note.
 
@@ -9676,7 +9958,8 @@ x^UJi  «  invocation  des  astres ,  »  III ,   195,
 
 »97- »jbLf'«  orthographe ,  »  II ,  397,  note  ,457.
 
--.Ij  «cheval  à  jupon.»  Espèce  de  jouet, II,  421,  note.
+-.Ij  «cheval  à  jupon.»  Espèce  de  jouet,
+II,  421,  note.
 
 ^..>jr'«  bataillon,  »  11,  77,  note.
 
@@ -9757,7 +10040,8 @@ sÀ^'  «  empêchement  mutuel  ou  conflit  des volontés.  »  Un  des  argum
 
 lSo^  «étant  au  berceau,  »  II,  189,  note.
 
-Jji^  «  fonds,  choses  ayant  de  la  valeur,  » II,  3ao,  note.
+Jji^  «  fonds,  choses  ayant  de  la  valeur,  »
+II,  3ao,  note.
 
 JL»  «  le  carré  de  l'inconnu,  »  en  nlgèbre,
 
@@ -9766,7 +10050,8 @@ texte  ar.  III,  98,  1.  2.
 
 I.  3;  trad.  I,  a74,  277.
 
-AjLo'  «  exemption.  >  Terme  de  théologie, III,  5i,  note.
+AjLo'  «  exemption.  >  Terme  de  théologie,
+III,  5i,  note.
 
 iittu*.  Certains  problèmes  qui  se  présentent dans  le  partage  des  successions ,  III , 2  1  et  suiv.
 
@@ -9782,7 +10067,8 @@ jjujujf  «  lui-même,  elle-même,  etc.  »c:aw.-='
 jj»JuJ|  «  les  qualités  elles-mêmes;  »  texte
 ar.  I,  170,  1.  1;  trad.  III,  iii,  note.
 
-Jjij  «transport.»  Terme  de  philologie, III,  68, note.
+Jjij  «transport.»  Terme  de  philologie,
+III,  68, note.
 
 iUXaJ  11  traditionnelle,  »  I,  xxv,  note.
 
@@ -9895,13 +10181,17 @@ Nota.  Le  chiffre  I  indique  ie  tome  XIX  de»  notices  et  extraits;  le 
 
 Aal.  Signification  de  ce  mot,  II,  igS.
 
-Aama  (El,-)  ET-ToTEÏLi,  poète  espagnol, III,  4a5,  note.
+Aama  (El,-)  ET-ToTEÏLi,  poète  espagnol,
+III,  4a5,  note.
 
 ÂAMECH  (  El-)  ,  iraditionniste ,  II ,  1 63 ,  note.
 
 Aaron;  son  sacerdoce,  I,  409 ,  note.
 
-Abbacides  ;  leur  généalogie ,  1 ,  26. — Leur nombre  sous  El-Mamoun,  I,  35ô.  — Les  premiers  souverains  de  cette  famille étaient  des  hommes  vertueux,  ijao. — Pourquoi  Dieu  leur  enleva  le  pouvoir, ibid.  —  Etablissement  de  leur  empire, II,i36.
+Abbacides  ;  leur  généalogie ,  1 ,  26. — Leur nombre  sous  El-Mamoun,  I,  35ô.  —
+Les  premiers  souverains  de  cette  famille étaient  des  hommes  vertueux,  ijao. —
+Pourquoi  Dieu  leur  enleva  le  pouvoir, ibid.  —  Etablissement  de  leur  empire,
+II,i36.
 
 Abbadan,  lieu,  I,  i33,  làb.
 
@@ -9919,7 +10209,10 @@ Abbas  (Abou'l-)  Ibn  Abi  Salem,  prince mérinide,  I,  Intnd.  lxiii.
 
 Abbas  (Abou'  l-).  Voyez  Zouaouï  (Ez-).
 
-Abbasa,  sœur  de  Haroun  er-Rechîd.  — Le  récit  de  son  mariage  avec  Djafer  le Barmekide  est  indigne  de  croyance,  I, 26  et  suiv.
+Abbasa,  sœur  de  Haroun  er-Rechîd.  —
+Le  récit  de  son  mariage  avec  Djafer  le
+Barmekide  est  indigne  de  croyance,  I,
+26  et  suiv.
 
 Abbeli  (El-)  ,  l,lntrod.  xxiv,  xxv,  xxvi. —
 Récitfait  par  ce  docteur,  I,  202,  2o3.  —
@@ -9978,13 +10271,15 @@ Abd  Allah  el-Merouani,  émir  omeïade
 de  l'Espagne,  I,  Introd.  x,  xi,  xii.
 Abd  ed-Adhîm  (Mohammed Ibn),  poète  de
 
-Guadix,  III ,  44i  ■ Abd  el-Azîz,  fils  de  Mouga  Ibn  Noceïi',
+Guadix,  III ,  44i  ■
+Abd  el-Azîz,  fils  de  Mouga  Ibn  Noceïi',
 
 rais  à  mort  par  Soleïman  Ibn  Abd  el-
 
 Melek.II,  ia3.
 Abd  al-Aziz.  Voyez  Abd  es-Selam  (Ibn).
-Abd  el-Berr  (Ibn)  ,  Iraditionniste  et  historien, l,  Introd.  VIII,  note.
+Abd  el-Berr  (Ibn)  ,  Iraditionniste  et  his-
+torien, l,  Introd.  VIII,  note.
 Abd   el-Caooï.    Celte  famille  toudjinide
 
 prétendait  descendre  d'El-Abbas,  fils
@@ -10012,20 +10307,24 @@ voyé par  Saladin  à  la  cour  du  sultan  almohade,  II,  àà-
 Abd  el-Melek  Ibn  Habib,  docteur  male-
 kile,  III,   i5,  16,  note.
 
-Abd  el-Melek  Ibn  Merouan,  khalife omeïade;  justification  de  sa  conduite, I,  419.  —  Consigne  qu'il  donna  à  son chambellan,  4/I7,  II,  7-
+Abd  el-Melek  Ibn  Merouan,  khalife omeïade;  justification  de  sa  conduite,
+I,  419.  —  Consigne  qu'il  donna  à  son chambellan,  4/I7,  II,  7-
 
 Abd  el-Mesîh,  devin,  I,  aa4.  II,  ao7.
 
-Abd  EL  -  Moheïmen  ,  traditionnisle  et  grammairien maghrébin,  I,  Introd.  xxiii, XXVI  ,  xxix.
+Abd  EL  -  Moheïmen  ,  traditionnisle  et  grammairien maghrébin,  I,  Introd.  xxiii,
+XXVI  ,  xxix.
 
-Abd  e'l-Ouad  (Béni),  I,  Introd.  xxvii. — Leurs  trésors,  1,368.  —  Organisation
+Abd  e'l-Ouad  (Béni),  I,  Introd.  xxvii. —
+Leurs  trésors,  1,368.  —  Organisation
 
 ,    de  leur  empire,  II,  16,  noie,  17.
 
 Abd  el-Ouehhab,  le  cadi,  II,  370,  note;
 III,  la,  note.
 
-Abd  er-Rahman,  lils  d'El- Mansour  Ibn Abi  Amer,  1 ,  38o.
+Abd  er-Rahman,  lils  d'El- Mansour  Ibn
+Abi  Amer,  1 ,  38o.
 
 Abd  er-Rahman  Ibn  Aouk,  1 ,  4i6,  note.
 
@@ -10066,7 +10365,8 @@ DIBN  KHALDOUN.
 
 483
 
-Abeilles.  Eiles  obéissent  à  un  souverain, I,  89. —  Manière  d'en  produire  un  essaim, 111,  a56.
+Abeilles.  Eiles  obéissent  à  un  souverain,
+I,  89. —  Manière  d'en  produire  un  essaim, 111,  a56.
 
 Abheri  (LccadiABOu  Bekr  el-),II1,  i5.
 
@@ -10076,9 +10376,11 @@ Abla,  ville,  I,  i5o;  III,  457.
 
 Ablac  (El-)  el-Acedi,  I,  21b.
 
-Abondance  et  disette. —  Leur  iniluence sur  la  constitution  de  l'homnae,  I,  177, 178,  el  sur  celle  des  animaux,  ibid.  — Les  peuples  qui  vivent  dans  l'abondance ont  la  réputation  d'avoir  l'esprit  lourd,
+Abondance  et  disette. —  Leur  iniluence sur  la  constitution  de  l'homnae,  I,  177, 178,  el  sur  celle  des  animaux,  ibid.  —
+Les  peuples  qui  vivent  dans  l'abondance ont  la  réputation  d'avoir  l'esprit  lourd,
 
-'79- Abouab  (El-),  ville,  I,  i56.
+'79-
+Abouab  (El-),  ville,  I,  i56.
 
 Abou  AcioA,  le  Hafside,  I,  Introd.  xvii.
 
@@ -10091,7 +10393,8 @@ Abrégés  bistoriques;  leurs  défauts,  I,  7,
 
 Abrogeants  et  abrogés.  Versets  du  Coran ainsi  nommés,  H,  It^lt;  III,  a. —  Certaines  traditions  sont  ainsi  nommées, 28.
 
-.Absent  (L')  ou  invisible.  Selon  les  anciens Acharites,  on  pourrait  juger  de  ïabsent d'après  le  présent,  ou  visible,  III,  là-, note.
+.Absent  (L')  ou  invisible.  Selon  les  anciens
+Acharites,  on  pourrait  juger  de  ïabsent d'après  le  présent,  ou  visible,  III,  là-, note.
 
 Abstinence.  Voyez  .Ieûne.
 
@@ -10112,7 +10415,8 @@ Accidents.  Ils  ne  durent  pas  deux  instants de  temps,  mais  sont  créés
 
 Accouchements  (L'art  des).  II,  38 1  el suiv.
 
-AcED  Ibn  Forat.  Son  démêlé  avec  Ibn  el-Cacem  et  Sobnoun,  III,  16.  —  Note  sur ce  docteur ,  ibid.
+AcED  Ibn  Forat.  Son  démêlé  avec  Ibn  el-
+Cacem  et  Sobnoun,  III,  16.  —  Note  sur ce  docteur ,  ibid.
 
 AcED  Ibn  Mouça,  tradilionniste ,  II,  17/i.
 note.  *
@@ -10127,13 +10431,15 @@ AcEM  Ibn  Abi'n-Nebjoud,  lecteur  coranique, II,  16a ,  note.
 
 AcHA  (El-),  poète,  II,  256;  III,  4oo, note.
 
-AcHARi  (El-),  théologien ,  1 ,  19a,  note. — Sa  doctrine ,  III,  58.  —  Ses  controverses avec  les  Motazeliles,  7a.
+AcHARi  (El-),  théologien ,  1 ,  19a,  note. —
+Sa  doctrine ,  III,  58.  —  Ses  controverses avec  les  Motazeliles,  7a.
 
 Acharites.  Leur  doctrine  relativement  aux miracles,  I,  193.  —  Autres  doctrines qu'on  leur  attribue,  liï,  157,  note.
 
 .\cHATH  (El-)  Ibn  Caîs,  chef  de  la  tribu de  Kinda,  1,  389.
 
-AcHATH  (Ibn  el-),  historien  de  Séville,  I, Introd.  X.
+AcHATH  (Ibn  el-),  historien  de  Séville,  I,
+Introd.  X.
 
 Ach'heb,  docteur  raalekite,  III ,  1 1 ,  note.
 
@@ -10236,7 +10542,8 @@ Aghlebites  (Les).  Leur  conduite  équivoque envers  les  Abbacides  ,  I,  48
 
 Agiimat,  ville  ,  I,  1  26.
 
-Agriculteurs.  Etat  des  peuples  agricoles I,  2.^)6.  —  Ils  subissent  1  autorité  des habitants  des  villes,  3i6,  317.
+Agriculteurs.  Etat  des  peuples  agricoles
+I,  2.^)6.  —  Ils  subissent  1  autorité  des habitants  des  villes,  3i6,  317.
 
 Agriculture.  En  quoi  elle  consiste,  II, 368,  3G9.  —  C'est  le  moyen  le  plus facile  et  le  plus  naturel  de  gagner  sa vie,  II,  32  5.  —  Chapitre  sur  l'agriculture ,  III ,  1 65.  —  Il  n'y  a  que  les  hommes de  peu  de  considération  et  les campagnards  be.soigneux  qui  s'y  adonnent, II ,  347  et  suiv.
 
@@ -10246,7 +10553,8 @@ Ahdeb  (El-),  arithméticien,  III,  i34.
 
 Aiikaf  (Les),  pays,  I,  95,  note,  121.
 
-Ahkam  el-Moallemîn  oual-Motealle-MÎN  {guide  des  précepteurs  et  des  étudianls).
+Ahkam  el-Moallemîn  oual-Motealle-
+MÎN  {guide  des  précepteurs  et  des  étudianls).
 
 D'IBN  KHALDOUN.
 
@@ -10257,24 +10565,29 @@ ouvrage  d'Ibn  Abi  Zeïd  cl-Caïrouani ,  !,
 
 Ahmed  Ibn  Abd  el-Hamîd,  I,  634.
 
-Ahmed  Ibn  Hanbel,  un  des  quatre  imams, I,  36,  note;  II,  i63,  noie.  —  Ses  disciples étudièrent  sous  les  élèves  d'Aboii  Haiiîfa  et  formèrent  ensuite  une école  à  pari,  III,  8.  —  Esprit  turbulent de  ses  sectateurs,  9.
+Ahmed  Ibn  Hanbel,  un  des  quatre  imams,
+I,  36,  note;  II,  i63,  noie.  —  Ses  disciples étudièrent  sous  les  élèves  d'Aboii  Haiiîfa  et  formèrent  ensuite  une école  à  pari,  III,  8.  —  Esprit  turbulent de  ses  sectateurs,  9.
 
-Ahmed  Ibn  Idris,  savant  de  Bougie,  I, Introd.  Lxxii.
+Ahmed  Ibn  Idris,  savant  de  Bougie,  I,
+Introd.  Lxxii.
 
 Ahmed  le  Sicilien  ,  commandant  de  la floile  almohadc,  II,  43.
 
 Ahmeh  (Beni'l-).  Leur  empire  en  Espagne ,
 1,  318,339.
 
-Ahmer  (Ibn  el-),  Mohammed  I,  souverain de  Grenade,  I ,  Introd.  xiv,  xv.  — Mohammed  V,  XLii ,  XLiii,  338.
+Ahmer  (Ibn  el-),  Mohammed  I,  souverain de  Grenade,  I ,  Introd.  xiv,  xv.  —
+Mohammed  V,  XLii ,  XLiii,  338.
 
 Ahouas  (El-),  le  poète,  III,  390,  note.
 
 Ahsa  (El-),  pays,  i,  i33.
 
-AÏCACH.  Ce  mot  désigne  une  certaine  classification des  lettres  de  l'alphabet  arabe , I,  a42,  a43.
+AÏCACH.  Ce  mot  désigne  une  certaine  classification des  lettres  de  l'alphabet  arabe ,
+I,  a42,  a43.
 
-Aïcha,  femme  de  Mohammed.  —  Kenscignement  transmis  par  elle,  I,  i  r>. — Anecdote  racontée  d'elle  etd'Abou  Bekr,
+Aïcha,  femme  de  Mohammed.  —  Kenscignement  transmis  par  elle,  I,  i  r>. —
+Anecdote  racontée  d'elle  etd'Abou  Bekr,
 228. —  Ce  qu'elle  disait  des  versets  mo-
 techaleh,  III,   67.
 
@@ -10292,13 +10605,15 @@ Air.  Son  influence,  I,  174  et  suiv.  — Ce qui  nuit  à  sa  pureté,  I
 
 Aisance.  L'aisance  d'un  peuple  ajoute d'abord  à  la  force  de  l'empire,  1,  355 el  suiv.  —  Elle  dépend  du  bas  prix  des grains,  II,  353.
 
-Ait  el-Cacem,  nom  par  lequel  les  Béni Zîan,  souverains  de  Tlemcen,  désignaient leur  famille,  I,  278.
+Ait  el-Cacem,  nom  par  lequel  les  Béni
+Zîan,  souverains  de  Tlemcen,  désignaient leur  famille,  I,  278.
 
 Aïïach  (Abod),  traditionnisie,  11,    188,
 
 •89.
 
-Aïïach  ("Abou  Bekr  Ibn),  tradiiionniste, II,  166,  note.
+Aïïach  ("Abou  Bekr  Ibn),  tradiiionniste,
+II,  166,  note.
 
 Akfani  (Ibn  el-),  jurisconsulte  de  Baghdad,  1,44.
 
@@ -10318,7 +10633,8 @@ Alains  (Les),  I,  161.
 
 Alaki  (El-),  montagne,  1 ,  119.
 
-Alama,  parafe  impérial,  I,  Introd.  xxvi, XXX,  XXXI,  XLVi,  note;  II,  63,64.
+Alama,  parafe  impérial,  I,  Introd.  xxvi,
+XXX,  XXXI,  XLVi,  note;  II,  63,64.
 
 Alaïa  (El-),  ville,  I,  i43.
 
@@ -10347,7 +10663,8 @@ Alchimie.  Chapitre  sur  cet  art,  111,  207.
 
 Alchimistes.  Leurs  occupations,  111,  254-
 
-—  Leurs  deux  théories,  254,  255.  — U  y  en  a  parmi  eux  qui  cherchent  à frauder  le  public,  a 53.
+—  Leurs  deux  théories,  254,  255.  —
+U  y  en  a  parmi  eux  qui  cherchent  à frauder  le  public,  a 53.
 
 486
 
@@ -10359,7 +10676,8 @@ AlEXANDHE  d'ApHRODISÉE,  m,    125.
 
 Alexandre  le  Grand.  Fable  racontée  à  son sujet  par  Masoudi  ,1,73,  yA-  —  La  barrière qu'il  fit  construire,  I,  i63,  i64-
 
-Alexandrie,  I,  i3o. —  Prise  de  celte  ville par  les  Fatenaides,  II,  i36,  note.  — On  l'appelait /rt  Frontière,  2 5a.
+Alexandrie,  I,  i3o. —  Prise  de  celte  ville par  les  Fatenaides,  II,  i36,  note.  —
+On  l'appelait /rt  Frontière,  2 5a.
 
 Alfadh  (JjliJI),  titre  d'un  lexique  ou  vo-- cabulaire  arabe  ,  III,  32o.
 
@@ -10383,14 +10701,16 @@ Ali  Ibn  Mocça.  Le  khalife  El-Mamoun  le désigna  comme  son  successeur, 
 
 Ali  Ibn  Omar,  chef  des  Béni  Amer,  Iribu maghrébine,  III,  42 1.
 
-Ali  Ibn  Zîad  el-Yemami.  traditionniste, II.  18a.
+Ali  Ibn  Zîad  el-Yemami.  traditionniste,
+II.  18a.
 
 Ali  Zeïn  el-Abedîn,  I,  4o3  ;  II,  26a, note.
 
 Alicante,  I,  i4o.
 
 Alides.  Leurs  fréquentes  révoltes,  I,  43.
-—  Leurs  partis,  4oo  et  suiv.  —  Les Alides  du  Hidjaz,  II ,  200.
+—  Leurs  partis,  4oo  et  suiv.  —  Les
+Alides  du  Hidjaz,  II ,  200.
 
 Aliments.  On  peut  s' habituer  à  s'en  pa.sser,
 1,  181,  182.
@@ -10409,7 +10729,8 @@ Almeria,  ville,  I,  139.
 
 Almilend  (amiral),  II,  37.
 
-Almoiiades.  Celle  dynastie  avait  pour  ennemis les  docteurs  de  la  loi,  I,  54-  —  Les peuples  almohades,  63,  note.  — Chute de  leur  empire  à  Maroc,  H,  442.  — Origine  de  leur  nom,  I,  467.
+Almoiiades.  Celle  dynastie  avait  pour  ennemis les  docteurs  de  la  loi,  I,  54-  —  Les peuples  almohades,  63,  note.  — Chute de  leur  empire  à  Maroc,  H,  442.  —
+Origine  de  leur  nom,  I,  467.
 
 Almohades  (Cheikh  des),  II,  1 4-
 
@@ -10427,9 +10748,11 @@ Amaïenne.  Voyez  Présences.
 
 Amana  (le  symbole  de  Nicée),  I,  476.
 
-Ame  humaine.  Sa  nature,  I,  198.  —  Elle louche  d'un  côté  à  la  catégorie  des .Tuges  et  de  l'autre  à  celle  des  corps , et  peut  se  dépouiller  de  la  nature  humaine, ibid.  —  Elle  tend  à  devenir  une intelligence  pure,  200.  —  Lésâmes  humaines se  partagent  en  trois  classes, 200  et  suiv.  —  Certaines  âmes  peuvent acquérir  la  nature  angélique  pendant un  seul  instant  de  temps,  202.  —  En quoi  consiste  la  forme  qui  rend  complet l'existence  de  l'âme,  219.  — Selon Mohammed,  toutes  les  âmes  naissent avec  la  même  disposition  naturelle,  259.
+Ame  humaine.  Sa  nature,  I,  198.  —  Elle louche  d'un  côté  à  la  catégorie  des .Tuges  et  de  l'autre  à  celle  des  corps , et  peut  se  dépouiller  de  la  nature  humaine, ibid.  —  Elle  tend  à  devenir  une intelligence  pure,  200.  —  Lésâmes  humaines se  partagent  en  trois  classes, 200  et  suiv.  —  Certaines  âmes  peuvent acquérir  la  nature  angélique  pendant un  seul  instant  de  temps,  202.  —  En quoi  consiste  la  forme  qui  rend  complet l'existence  de  l'âme,  219.  — Selon
+Mohammed,  toutes  les  âmes  naissent avec  la  même  disposition  naturelle,  259.
 
-—  L'âme  croît  avec  le  corps,  III,  84.  — Son  existence  et  ses  facultés,  selon  les philosophes,  23o.  —  Il  est  impossible d'en  connaître  la  nature,  a34. —  Selon les  philosophes,  l'homme  a  le  pouvoir de  corriger  son  âme  et  de  l'épurer,  a 38.
+—  L'âme  croît  avec  le  corps,  III,  84.  —
+Son  existence  et  ses  facultés,  selon  les philosophes,  23o.  —  Il  est  impossible d'en  connaître  la  nature,  a34. —  Selon les  philosophes,  l'homme  a  le  pouvoir de  corriger  son  âme  et  de  l'épurer,  a 38.
 
 —  C'est  en  recueillant  des  perceptions
 
@@ -10487,7 +10810,8 @@ par  Ei-Molacein,  356.
 Amr  Ibn  el-Aci.  Sa  description  de  la  mer,
 
 II,  39.
-Amr  Ibn  Djabeh  el-Hadrami,  traditionnisle, II,  179,  i85.
+Amr  Ibn  Djabeh  el-Hadrami,  tradition-
+nisle, II,  179,  i85.
 Amr  Ibn  ez-Zobbir.  U  reçut  de  Moaouia
 
 un  mandai  pour  une  somme  d'argent
@@ -10524,7 +10848,8 @@ Ancien  (éternel  aparté ante),  III,  73.
 
 Andalos,  pays.l,  139.
 
-Andalousie  (L')  occidentale  et  orientale, I,  Introd.  XIV,  noie.
+Andalousie  (L')  occidentale  et  orientale,
+I,  Introd.  XIV,  noie.
 
 Ane  (L'homme  à),  II,  316,  note.
 
@@ -10609,10 +10934,15 @@ Aqueduc  de  Carthage,  I,  36o;  ll,a44.
 
 •Aqdilée,  I,  i52,  160.
 
-Arabes.  Les  Arabes  d'ibn  Khaldoun  sont les  Arabes  nomades,  I,  255,  note. — Ils étaient  habitués  aux  privations,  l^lb. —  Leur  ignorance  grossière  lors  de  la conquête  de  la  Perse,  35i.  —  Us  ne peuvent  établir  leur  domination  que dans  les  plaines ,  Sog.  — Tout  pays  conquis par  eux  est  bientôt  ruiné,  3io.  — Ils  sont  incapables  d'organiser  un  gouvernement régulier,  3ii  et  suiv. — C'est  seulement  sous  l'influence  d'une doctrine  religieuse  qu'ils  parviennent  à fonder  un  empire,  3i3.  —  Ils  sont  le peuple  le  moins  capable  de  gouverner un  empire,  3i4.  —  Ils  ont  peu  de  disposition pour  l'exercice  des  arts,  III,  365  ,
+Arabes.  Les  Arabes  d'ibn  Khaldoun  sont les  Arabes  nomades,  I,  255,  note. — Ils étaient  habitués  aux  privations,  l^lb. —  Leur  ignorance  grossière  lors  de  la conquête  de  la  Perse,  35i.  —  Us  ne peuvent  établir  leur  domination  que dans  les  plaines ,  Sog.  — Tout  pays  conquis par  eux  est  bientôt  ruiné,  3io.  —
+Ils  sont  incapables  d'organiser  un  gouvernement régulier,  3ii  et  suiv. —
+C'est  seulement  sous  l'influence  d'une doctrine  religieuse  qu'ils  parviennent  à fonder  un  empire,  3i3.  —  Ils  sont  le peuple  le  moins  capable  de  gouverner un  empire,  3i4.  —  Ils  ont  peu  de  disposition pour  l'exercice  des  arts,  III,  365  ,
 366.  —  Etendue  de  leur  empire,  1,334-
 
-—  Leurs  occupations  à  la  suite  de  la conquête,  III,  3oo.  —  Dans  les  temps anciens  ils  avaient  envahi,  dit -on,  la Mauritanie,  l'irac  el  l'Inde,  I,  3o3. — Entrée  des  Arabes  nomades  dans  la Mauritanie,  III,  407,  note. —  Les  Arabes de  la  Mauritanie  composent  encore
+—  Leurs  occupations  à  la  suite  de  la conquête,  III,  3oo.  —  Dans  les  temps anciens  ils  avaient  envahi,  dit -on,  la
+Mauritanie,  l'irac  el  l'Inde,  I,  3o3. —
+Entrée  des  Arabes  nomades  dans  la
+Mauritanie,  III,  407,  note. —  Les  Arabes de  la  Mauritanie  composent  encore
 >  des  vers  et  y  montrent  un  certain  talent,
 III,  4o4.  —  La  poésie  des  Arabes  modernes est  dédaignée  par  les  hommes instruits,  III,  4o5;  bien  qu'elle  aitbeaucoup  de  mérite,  4o6.  —  Voyez  Langue arabe.
 
@@ -10685,7 +11015,8 @@ Arkoch,  lieu,  I,  337.
 
 Armée.  —  Les  armées  des  premiers  musulmans se  composaient  de  plusieurs tribus  dont  chacune  campait  à  part,  II,
 69. —  Force  de  l'armée  musulmane  sous
-Mohammed,  I,  355;  et  sous  le  khalife El-Molacem,  356.  —  Voyez  Tabiïa.
+Mohammed,  I,  355;  et  sous  le  khalife
+El-Molacem,  356.  —  Voyez  Tabiïa.
 
 Arménie,  I,  i^a,  i46,  i55,  i56.
 
@@ -10720,7 +11051,8 @@ AsATÎL.  Signification  de  ce  mol,  II,  37, note.  ,
 
 AsB,  espèce  d'étoffe,  II,  366,  note.
 
-AsBAGH  Ibn  el-Ferrdj,  docteur  delà  loi, III,  19,  note.
+AsBAGH  Ibn  el-Ferrdj,  docteur  delà  loi,
+III,  19,  note.
 
 Asbagh.  Voyez  Semh  (Ibn  es-).
 
@@ -10776,7 +11108,8 @@ Astres  (  Les  volumes  des  sept) ,  trailé  astro-
 
 Astrologie.  Sa  vanité  démontrée,  III,  2/io.
 
-—  Mauvais  effets  de  son  étude,  245. — On  devrait  en  défendre  la  pratique,  ibid.
+—  Mauvais  effets  de  son  étude,  245. —
+On  devrait  en  défendre  la  pratique,  ibid.
 
 —  Difficultés  dont  son  élude  est  en tourée,  246.
 
@@ -10796,7 +11129,8 @@ Atiya  (Ibn),  docteur  de  Cordoue,  II ,  462, note;  III,  457.
 
 Ati  YA  (  Abd  EL  -  H  Acc  Ibn  ) ,  docteur  de  Grenade ,  II ,  61,  note.
 
-Atlas  (montagne).  Ce  nom  était  connu  des Arabes ,  1,91.
+Atlas  (montagne).  Ce  nom  était  connu  des
+Arabes ,  1,91.
 
 Atmosphère.  Son  influence  sur  les  hommes, I,  168  et  suiv.  174  et  suiv.
 
@@ -10812,7 +11146,8 @@ Attendu,  I,  4o5.  — Voyez  aussi  Imam  attendu.
 
 Attributs  essentiels.  Il  y  en  a  quatre, m,  56.
 
-Attributs  divins.  Les  termes  qui  les  expriment doivent  être  regardé.s  comme motachabeh  (de  signification  incertaine) , III ,  69. —  Différences  d'opinion  au  sujet des  attributs,  ibid.  70.  —  Il  y  en  a  qui pourraient  conduire  à  la  doctrine  d'anthropomorphisme, III,  73.
+Attributs  divins.  Les  termes  qui  les  expriment doivent  être  regardé.s  comme motachabeh  (de  signification  incertaine) ,
+III ,  69. —  Différences  d'opinion  au  sujet des  attributs,  ibid.  70.  —  Il  y  en  a  qui pourraient  conduire  à  la  doctrine  d'anthropomorphisme, III,  73.
 
 Augures,  I,  222  et  suiv.
 
@@ -10844,11 +11179,13 @@ d'Arislole  el  en  fil  des  abrégés,  i5^,
 sique d'Aristote,  167.
 AvicENNE  (Ibn  Sina).  On  lui  attribue  une melhema,  II,  aSa.  —  Son  opinion  sur la  permanence  des  espèces,  38^  el  suiv.
 
-—  Sou  opinion  sur  le  prophélisme, III,  8a.  —  Selon  lui ,  il  ne  peut  y  avoir dans  le  monde  deux  cotbs  à  la  fois,  loli.
+—  Sou  opinion  sur  le  prophélisme,
+III,  8a.  —  Selon  lui ,  il  ne  peut  y  avoir dans  le  monde  deux  cotbs  à  la  fois,  loli.
 
 —  Il  se  distingua  dans  l'étude  de  la  philosophie, 127.  —  11  composa  un  trailé sur  les  mathématiques,  i3i,  i4i;elun abrégé  de  l'Almagesle,  iltj.  —  Il  composa des  commentaires  sur  les  livres
 
-d'Aristote,  i54;  el  des  ouvrages  sur  la médecine,  i63.  —  lia  donné  un  précis de  la  Métaphysique  d'Aristote,  167. — Il  suivit  les  errements  d'Aristote,  a3i, a33.  —  Ses  ouvrages,  a36. —  Sa  doctrine relativement  à  la  transmutation des  métaux,  a55.  —  Son  opinion  sur  la nature  des  métaux,  a54,  a55.  —  A quelle  cause  il  attribue  la  rareté  de l'or  et  de  l'argent,  260.  —  Bien  qu'il fût  riche,  il  s'occupa  de  l'alchimie, a63.
+d'Aristote,  i54;  el  des  ouvrages  sur  la médecine,  i63.  —  lia  donné  un  précis de  la  Métaphysique  d'Aristote,  167. —
+Il  suivit  les  errements  d'Aristote,  a3i, a33.  —  Ses  ouvrages,  a36. —  Sa  doctrine relativement  à  la  transmutation des  métaux,  a55.  —  Son  opinion  sur  la nature  des  métaux,  a54,  a55.  —  A quelle  cause  il  attribue  la  rareté  de l'or  et  de  l'argent,  260.  —  Bien  qu'il fût  riche,  il  s'occupa  de  l'alchimie, a63.
 
 AzEFi  (El-),  I,  Intjvd.  xv.
 
@@ -10896,11 +11233,14 @@ Badjerîkita  (Les) ,  II,  336.
 
 Badji  (Abodl'l-Ouelîdel-),  III,  10, note.
 
-Bauji  (Les),  famille  arabe  de  Séville,  I, Introd.  XIV,  xv.
+Bauji  (Les),  famille  arabe  de  Séville,  I,
+Introd.  XIV,  xv.
 
-Baghdad,  I,  i45.  —  Prise  de  celle  ville par  les  Tartares  ,  II ,  137.  —  Destruction des  livres  à  Baghdad  par  les  Tartares, aa5.  —  Sa  grandeur  au  temps  d'El-Mamoun  ,239.  —  Un  poète  paraît  avoir désigné  la  Mecque  par  ce  nom ,  III ,  A 1  o.
+Baghdad,  I,  i45.  —  Prise  de  celle  ville par  les  Tartares  ,  II ,  137.  —  Destruction des  livres  à  Baghdad  par  les  Tartares, aa5.  —  Sa  grandeur  au  temps  d'El-
+Mamoun  ,239.  —  Un  poète  paraît  avoir désigné  la  Mecque  par  ce  nom ,  III ,  A 1  o.
 
-B.^ghli  ,  espèce  de  dirheni ,  II ,  56 ,  67.  — Son  poids,  Sg.
+B.^ghli  ,  espèce  de  dirheni ,  II ,  56 ,  67.  —
+Son  poids,  Sg.
 
 Bague,  servant  de  cachet,  II,  63.  —  C  est un  des  insignes  de  la  souveraineté,  66.
 
@@ -10925,7 +11265,9 @@ Bakht-Ichouê  el  sa  famille,  F,  34-
 
 Bakht-Nasar,  I,  i5.
 
-Baki  (Ibn),  poêle,  III,  425,  note,  426.  — Voy.  Dict  biogr.  d'Ibn-Rhallikan ,  trad. vol.  IV,  p.  88.
+Baki  (Ibn),  poêle,  III,  425,  note,  426.  —
+Voy.  Dict  biogr.  d'Ibn-Rhallikan ,  trad.
+vol.  IV,  p.  88.
 
 Bakillani  (Le  cadi  Abod  Bekr  el-),  I, 42 ,  note.  —  Son  opinion  relativement  à l'imamat,  3q6.  —  Ses  doctrines  scolastiques,  III,  69.  —  Son  opinion  relativement aux  arguments  inverses ,  1 58.
 
@@ -10957,9 +11299,13 @@ Barcouc,  I,  Inlrod.  rxxii,  lxxxiii.  — Sa mort,  Lxxxiv,  369.
 
 Barma,  montagne,  I,  i46,  i55.
 
-Barmekides.  Cause  prétendue  de  leur chute,  I,  26.  —  La  véritable  cause  de cette  catastrophe,  27  etsuiv. —  Ilyavait (in  grand  nombre  de  hauts  dignitaires barmekides  à  la  cour  de  Haroun  er-Rechîd,  28;  leur  influence,  ibid.  29. — Quelle  était  la  nature  de  leur  noblesse, 284,  a85.
+Barmekides.  Cause  prétendue  de  leur chute,  I,  26.  —  La  véritable  cause  de cette  catastrophe,  27  etsuiv. —  Ilyavait
+(in  grand  nombre  de  hauts  dignitaires barmekides  à  la  cour  de  Haroun  er-
+Rechîd,  28;  leur  influence,  ibid.  29. —
+Quelle  était  la  nature  de  leur  noblesse, 284,  a85.
 
-Bases  de  la  jurisprudence  ,  III,  26 ,  3 1 .  — Ce  fut  Abou  Zeïd  ed-Debouci  qui ,  chez les  Hanefites,  acheva  le  développement de  celle  science.  Sa.
+Bases  de  la  jurisprudence  ,  III,  26 ,  3 1 .  —
+Ce  fut  Abou  Zeïd  ed-Debouci  qui ,  chez les  Hanefites,  acheva  le  développement de  celle  science.  Sa.
 
 BAsnA(EL-),  ville,  I,  182.
 
@@ -10990,7 +11336,8 @@ Bat'ha,  ville  africaine,  I,  Inlrod.  xxxin.
 
 Bat' nous,  pays,  I,  i54.
 
-B.ÀTiR  (L'art  de).  II,  369  el  suiv.  — Diverses branches  de  cet  art,  372, 373.  — Ses  procédés ,  ibid.  —  Voy.  Habitations.
+B.ÀTiR  (L'art  de).  II,  369  el  suiv.  — Diverses branches  de  cet  art,  372, 373.  —
+Ses  procédés ,  ibid.  —  Voy.  Habitations.
 
 Batn  Nemra,  localilé  près  de  Taïf,  II,
 261.
@@ -11078,7 +11425,8 @@ les  compagnons  le  reconnurent   pour
 khalife,  I,  43i.
 Bekr  (Abod)  Mohammed  Ibn  Khaldoun  ,
 
-I,  InlTod.  XVI, Bekr  (Abou).  Voyez  Yahya  Abou  Bekr
+I,  InlTod.  XVI,
+Bekr  (Abou).  Voyez  Yahya  Abou  Bekr
 
 (Abou).
 Bekri  (Abou  Obeïd  el-),  géographe,  I,
@@ -11217,7 +11565,8 @@ BoLOGGUÏN  Ibn  Zîbi,  I,  69;  II,  42.
 
 BÔNE,  ville,  I,  I  28.
 
-Bonheur  suprême.  En  quoi  il  consiste,  selon les  philosophes,  III,  329,  23o.  — L'âme,  disent-ils,  n'a  pas  besoin  de  la révélation  pour  l'atteindre,  23o.  —  Réfutation de  cette  doctrine,  a 34,  235, a36.  —  Parole  d'un  philosophe  au  sujet du  bonheur  suprême,  236.  —  Ce  que les  philosophes  enseignent  à  cet  égard ,
+Bonheur  suprême.  En  quoi  il  consiste,  selon les  philosophes,  III,  329,  23o.  —
+L'âme,  disent-ils,  n'a  pas  besoin  de  la révélation  pour  l'atteindre,  23o.  —  Réfutation de  cette  doctrine,  a 34,  235, a36.  —  Parole  d'un  philosophe  au  sujet du  bonheur  suprême,  236.  —  Ce  que les  philosophes  enseignent  à  cet  égard ,
 237.
 
 Bonne  foi.  Elle  est  rare  chez  les  traliquants,
@@ -11236,7 +11585,8 @@ Borda  (Nîar  Abou).  Histoire  de  son  chevreau, I,  a6a,  noie.
 
 Bordjan,  peuple,  I,  161.
 
-BoRDJi  (El),  ministre  du  sultan  mérinide Abou  Eïnan,  I,  Introd.  xxxiv,  lxxiii.
+BoRDJi  (El),  ministre  du  sultan  mérinide
+Abou  Eïnan,  I,  Introd.  xxxiv,  lxxiii.
 
 Borghouna,  pays,  I,  i5i..
 
@@ -11279,7 +11629,9 @@ BoULODNiYA,  pajs,  I,  160.
 
 BouNi  (El,-),  auteur  qui  a  écrit  sur  les  talismans, etc.  III,  18g,  note.  Voyez  Anmat.
 
-BouHAN,  fille  d'El-Hacen  Ibn  Sehel.  — Son  aventure  avec  El  -  Mamoun ,  I,  38. —  Son  mariage  avec  ce  khalife,  I,  35a.
+BouHAN,  fille  d'El-Hacen  Ibn  Sehel.  —
+Son  aventure  avec  El  -  Mamoun ,  I,  38.
+—  Son  mariage  avec  ce  khalife,  I,  35a.
 
 Bourges,  I,  i5i.
 
@@ -11309,7 +11661,8 @@ Bubgos,  ville,  I,  i5o.
 
 Butin.  Dons  quelques  expéditions  faites par  les  premiers  musulmans ,  chaque  cavalier reçut,  pour  sa  part  du  butin, trente  mille  pièces  d'or,  1,  4iô-
 
-Buzurdjmihr.  Sa  réponse  à  Nouchrewan , qui  lui  avait  demandé  comment  l'empire des  Perses  passerait  aux  Arabes, II,  aaa.
+Buzurdjmihr.  Sa  réponse  à  Nouchrewan , qui  lui  avait  demandé  comment  l'empire des  Perses  passerait  aux  Arabes,
+II,  aaa.
 
 Caaba  (La).  Elle  fut  construite  par  Abraham et  Ismaîl,  11,  255.  —  Sa  reconstruction, 257.  —  Signification  de  ce nom,  261.
 
@@ -11336,11 +11689,13 @@ Cacem  (El)  er-Ressi,  l'Alide,  l,  212, note.
 
 Cacem  (Ibn  el)  el-Otaki,  docteur  malekite,I,  Introd.  &xii,  note;  III,  11,  note.
 
-Cacem  Ibn  Mera  ,  réformateur  des  mœurs , II,  ao4,  ao5.
+Cacem  Ibn  Mera  ,  réformateur  des  mœurs ,
+II,  ao4,  ao5.
 
 Cachan,  ville,  I,  i34,  »46.
 
-Cachet.  Gomment  se  prend  l'empreinte d'un  cachet,  II,  63,  64.  —  Le  cachet lie  Mohammed,  61,  6a.  —  Diverses  manières de  cacheter  les  dépêches,  65.  — Voyez  Sceau.
+Cachet.  Gomment  se  prend  l'empreinte d'un  cachet,  II,  63,  64.  —  Le  cachet lie  Mohammed,  61,  6a.  —  Diverses  manières de  cacheter  les  dépêches,  65.  —
+Voyez  Sceau.
 
 Cacheter  (Terre  à),  II,  65.
 
@@ -11443,7 +11798,8 @@ Calhat,  ville,  I,  124.
 
 Cali  (Abou  Ali'l-),I1I,  33o,  noie.
 
-Camhiya  (El-),  nom  d'un  collège  au  Caire, I,  Introd.  Lxxili.
+Camhiya  (El-),  nom  d'un  collège  au  Caire,
+I,  Introd.  Lxxili.
 
 Camnouriya,  pays,  I,  lai,  note.
 
@@ -11455,7 +11811,8 @@ Canabi  (El),  docteur  malekile,  II,  469, note.
 
 Candahar,  pays,  I,  124.
 
-Cannes  à  sucre.  Manière  d'en  produire, III,  a  56.
+Cannes  à  sucre.  Manière  d'en  produire,
+III,  a  56.
 
 Canoun,  instrument  de  musique,  II,  4i3, note.
 
@@ -11520,7 +11877,8 @@ XXI.
 
 Gassar  (Ibn  el-),  docteur  malekite,lll, i5.
 
-Gassi  (Ibn),  prince  espagnol,  I,  327.  — II,  19a.
+Gassi  (Ibn),  prince  espagnol,  I,  327.  —
+II,  19a.
 
 Gastalli  (El-),  savant  et  poète  espagnol , 111,356,  noie.
 
@@ -11528,7 +11886,8 @@ Gastila  [Estella),  ville,  I,  i5o.
 
 Gastille,  I,  i5o.
 
-Gasualité.  Ce  principe,  nié  par  les  Achariles,  est  admis  par  les  philosophes d'entre  les  musulmans,  c'est-à-dire  par les  Motazelites,  I,  192,  noie.  —  Voyez Gauses.
+Gasualité.  Ce  principe,  nié  par  les  Achariles,  est  admis  par  les  philosophes d'entre  les  musulmans,  c'est-à-dire  par les  Motazelites,  I,  192,  noie.  —  Voyez
+Gauses.
 
 Catada  ,  traditionniste,  II,  169.
 
@@ -11547,11 +11906,13 @@ Gaccase.  Voyez  Coucaia.
 
 Gauses  et  effets.  Ils  forment  une  série,
 
-II,  4a8,  439,  43o;  lll,  /io  et  suiv.  — L'investigation  des  causes  est  interdite, m,  43  ,  43.  —  On  peut  supposer que  la  puissance  divine  est  le  lien  qui attache  les  causes  aux  effets,  III,  a44.
+II,  4a8,  439,  43o;  lll,  /io  et  suiv.  —
+L'investigation  des  causes  est  interdite, m,  43  ,  43.  —  On  peut  supposer que  la  puissance  divine  est  le  lien  qui attache  les  causes  aux  effets,  III,  a44.
 
 Ga VERNE  (Gens  dela),I,  4o5,  note.
 Gazodîn,  ville,  1,  147,  i56.
-Gazouîni  (Djelal  ed-Dîn  Mohammed  el-), auteur  d'un  ouvrage  sur  la  rhétorique,
+Gazouîni  (Djelal  ed-Dîn  Mohammed  el-),
+auteur  d'un  ouvrage  sur  la  rhétorique,
 
 III,  3a6,  note.
 Geuta,  ville,  I,  127,  i38.
@@ -11569,7 +11930,8 @@ Ghadan,  astrologue  (?),  II,  220.
 
 Ghadrouan  (Es-).  Une  partie  de  la  Gaaba est  ainsi  nommée.  II,  259,  note.
 
-Ghafeï  (Es-),  l'imam,  II,  189,  noie.  —  Il étudia  sous  les  disciples  d'Abou  Hanifa avant  de  fonder  une  école  particulière , III,  8.  —  Indication  des  pays  où  sa doctrine  est  reçue,  10.  —  Parole  de  cet imam  au  sujet  des  Motazelites,  7a.
+Ghafeï  (Es-),  l'imam,  II,  189,  noie.  —  Il étudia  sous  les  disciples  d'Abou  Hanifa avant  de  fonder  une  école  particulière ,
+III,  8.  —  Indication  des  pays  où  sa doctrine  est  reçue,  10.  —  Parole  de  cet imam  au  sujet  des  Motazelites,  7a.
 
 Chahdjan,  ville,  I,  i33.
 
@@ -11579,7 +11941,8 @@ Chaker  (Bem),  mathématiciens  et  ingénieurs, III,  i43,  note.
 
 Ghalamanca,  ville,  I,  i5o.
 
-Chaleur  (La)  et  le  froid.  Leurs  causes, I,  io3,  io4.
+Chaleur  (La)  et  le  froid.  Leurs  causes,
+I,  io3,  io4.
 
 63
 
@@ -11587,7 +11950,8 @@ Chaleur  (La)  et  le  froid.  Leurs  causes, I,  io3,  io4.
 
 PROLEGOMENES
 
-CnAM.  La  nature  de  la  malédiction  que Noé  prononça  contre  lui,  I,  170.
+CnAM.  La  nature  de  la  malédiction  que
+Noé  prononça  contre  lui,  I,  170.
 
 Chambellan.  Voyez  IIadjeb.
 
@@ -11612,7 +11976,8 @@ Chabat,  montagne  dans  le  sud  de  la  Syrie, I,  iSa.  —  Chaîne  de  mon
 
 Chabges  publiques.  Charges  qui  existent sous  la  royauté,  II,  5,  et  sous  le  khalifat,8.
 
-Chabh  Chaouaued  elMoghni.  Explication des  exemples  cités  dans  le  Moghiii  7- Lehîb,  III,  3i3,  note.
+Chabh  Chaouaued  elMoghni.  Explication des  exemples  cités  dans  le  Moghiii  7-
+Lehîb,  III,  3i3,  note.
 
 Chabme  qui  amène  une  vision,!,  217.
 
@@ -11644,7 +12009,8 @@ cessaire, I,  89,  291  et  suiv.  3/|i,  3/i3,
 
 Chefs  de  tribu.  Qualités  par  lesquelles ils  doivent  se  distinguer,  I,  3o2.
 
-Chefa.  Titre  d'un  ouvrage  d'Avicenne, III,  i3i,  note,  161.
+Chefa.  Titre  d'un  ouvrage  d'Avicenne,
+III,  i3i,  note,  161.
 
 Chegoubiïa,  ville, _I,  100.
 
@@ -11770,7 +12136,8 @@ Choses  (Les)   divines  (  les  êtres  méluphy-
 siqu.es),  III,  234.
 CiiosROÏSME,  genre  de  vie  qui  fut  blâmé
 
-par  le  khalife  Qmar,  I,  4i3,  4i4- Chouach  (Ibn  es-),  instituteur,  I,  Introd.
+par  le  khalife  Qmar,  I,  4i3,  4i4-
+Chouach  (Ibn  es-),  instituteur,  I,  Introd.
 
 XXI.
 
@@ -11876,7 +12243,9 @@ CoMOR,  montagne,  I,  97,  i  i4i  116,117,
 
 Compagnie  (La)  sublime,  ou  hiérarchie céleste,  I,  200,  note,  2o3.
 
-Compagnons  (Les)  de  Mohammed,  I,i. — Ils  s'enrichirent  sous  le  khalifat  d'Olliman,  I,  4i6,  417-  — Justification  de leur  conduite  pendant  la  guerre  civile, 433  et  suiv.  44 1-  —  Pourquoi  on cherche  à  les  disculper,  489,  note.  — Ils  n'étaient  pas  tous  capables  de  ré-
+Compagnons  (Les)  de  Mohammed,  I,i. —
+Ils  s'enrichirent  sous  le  khalifat  d'Olliman,  I,  4i6,  417-  — Justification  de leur  conduite  pendant  la  guerre  civile, 433  et  suiv.  44 1-  —  Pourquoi  on cherche  à  les  disculper,  489,  note.  —
+Ils  n'étaient  pas  tous  capables  de  ré-
 
 D'IBN  RHALDOUN.
 
@@ -11899,7 +12268,8 @@ Comptes  (Livre  des).  Ibn  Khaldoun  en  a vu  un  qui  renfermait  les  compt
 
 Concepts,  I,  201,  note;  III,  i5o,  i5i.
 
-Concision  de  la  langue  arabe  et  parole  de Mohammed  à  ce  sujet,  III,  3og.
+Concision  de  la  langue  arabe  et  parole  de
+Mohammed  à  ce  sujet,  III,  3og.
 
 Conditions  (Les)  de  l'heure,  II,  65.
 
@@ -11930,7 +12300,8 @@ et  suiv.  —  Celles  des  hommes  et  celles
 des  anges,  433  et  suiv.
 Connaissances  (Les)  scientifiques.  Elles  se
 
-multiplient  sous  l'influence  de  la  civilisation et  de  la  vie  sédentaire ,  II ,  448 , et  suiv.  —  Comment  on  les  acquiert, III,  281  et  suiv.  293.  —  Leur  progrès chez  les  mu&ulmans,  III,  3o4.
+multiplient  sous  l'influence  de  la  civilisation et  de  la  vie  sédentaire ,  II ,  448 , et  suiv.  —  Comment  on  les  acquiert,
+III,  281  et  suiv.  293.  —  Leur  progrès chez  les  mu&ulmans,  III,  3o4.
 
 Connaissants  (Le  chef  des),  III,  io5.
 
@@ -11956,10 +12327,15 @@ Continue  (Quantité),  III,  122.
 
 Controverse  (La),  III,  2  5  et  suiv.
 
-Coran  (Le).  Il  est  le  plus  grand  des  miracles de  Mohammed,  I,  194.  —  Le lexte  de  ce  livre  lui  fut  communiqué par  la  voie  de  l'audition,  194  ,  i  95.  — L'orthographe  du  Coran,  II,  454  el suiv.  Voyez  Interprétation.  —  La  doctrine hétérodoxe  de  la  création  du  Coran fut  soutenue  par  le  khalife  abbacide  el-Mamoun,  III,  11,  note.  — Doctrine  de  la  création  du  Coran,  5;. —  Ce  que  le  mot  coran  signifie ,  selon les  Acharilcs,  73.  —  L'étude  du  Coran ne  sert  pas  à  former  le  style,  288.  — Elégance  inimitable  du  style  du  Coran ,
+Coran  (Le).  Il  est  le  plus  grand  des  miracles de  Mohammed,  I,  194.  —  Le lexte  de  ce  livre  lui  fut  communiqué par  la  voie  de  l'audition,  194  ,  i  95.  —
+L'orthographe  du  Coran,  II,  454  el suiv.  Voyez  Interprétation.  —  La  doctrine hétérodoxe  de  la  création  du  Coran fut  soutenue  par  le  khalife  abbacide  el-Mamoun,  III,  11,  note.  —
+Doctrine  de  la  création  du  Coran,  5;.
+—  Ce  que  le  mot  coran  signifie ,  selon les  Acharilcs,  73.  —  L'étude  du  Coran ne  sert  pas  à  former  le  style,  288.  —
+Elégance  inimitable  du  style  du  Coran ,
 327.  —  On  ne  peut  pas  dire  que  le
 texte  de  ce  livre  soit  en  prose  rimée.
-36o.  —  Impression  produite  sur  le.'* Arabes  par  le  slyle  du  Coran,  4oi.
+36o.  —  Impression  produite  sur  le.'*
+Arabes  par  le  slyle  du  Coran,  4oi.
 
 502
 
@@ -11980,7 +12356,8 @@ Corps  (Le)  de  Dieu,  III,  55.
 
 Corps  (Le)  humain;  phases  de  son  développement, III,  267.
 
-CoRRA  Ibn  Ayas,  un  des  compagnons  de Mohammed,  II,  186,  note.
+CoRRA  Ibn  Ayas,  un  des  compagnons  de
+Mohammed,  II,  186,  note.
 
 CoRRESPONDAxcE  (Burcau  de  la),  II,  a6  et suiv.
 
@@ -12027,7 +12404,8 @@ Cuivre.  Rivière  dont  le  fond  est  parqueté avec  des  lames  de  cuivre, 
 
 Cultivateurs.  Les  peuples  agricoles  subissent l'autorité  des  habitants  des villes,  I,  316,317.
 
-Cyrénaïque  (La).  Sa  prospérité  sous  les Fatemides  et  les  Zîrides,  II,  289,  290.
+Cyrénaïque  (La).  Sa  prospérité  sous  les
+Fatemides  et  les  Zîrides,  II,  289,  290.
 
 D
 
@@ -12038,7 +12416,8 @@ Dahhak  Ibn  Caïs  es-Cheibani  ,  II ,  8  i  ,  note.
 
 Dahhak  Ibn  Caïs  el-Fihri,  II,  81,  noie.
 
-Dakhel  (Ed-),  sobriquet  donné  au  premier souverain  omeïade  de  l'Espagne, II,  117,  note.
+Dakhel  (Ed-),  sobriquet  donné  au  premier souverain  omeïade  de  l'Espagne,
+II,  117,  note.
 
 Dakîk  el-.\ïd  (Ibn),  docteur  chafite,  III, 1 3 ,  note.
 
@@ -12081,11 +12460,13 @@ DIBN  KHALDOUN.
 
 Davvoud  Ibn  Ali,  fondateur  de  la  secle dfs  Dhaheriles,  III,  4-
 
-Dawodd  Ibn  EL-MonAiibER,  Iraditionniste, '  II,  187.
+Dawodd  Ibn  EL-MonAiibER,  Iraditionniste,
+'  II,  187.
 
 Dawodd  (Ibn  Abi),  le  cadi,  I,  451.
 
-Dawoud  (Anou)  Soi.eiman  es-Sijistani, II,  /iv'i  note,  169,  noie.
+Dawoud  (Anou)  Soi.eiman  es-Sijistani,
+II,  /iv'i  note,  169,  noie.
 
 Debbadj  (Abou  'l-Hacen  ed-),  savant  espagnol, III,  432,  note.
 
@@ -12095,9 +12476,11 @@ Debouci  (AsorZEÏD  ed-),  III,  Sa.
 
 Debods  (Ibn  Abi),  I,  Introd.  xxix.
 
-DÉCADENCE  des  grandcs  villes.  II,  807  et suiv.  —  Exemples,  3og.  —  Quand  la décadence  commence ,  rien  ne  peut  l'arrêter, II,  120,  121.  —  C'est  l'absence de  la  cour  qui  en  est  la  cause ,  ibid.  — Comment  elle  commence,  121  et  suiv.
+DÉCADENCE  des  grandcs  villes.  II,  807  et suiv.  —  Exemples,  3og.  —  Quand  la décadence  commence ,  rien  ne  peut  l'arrêter, II,  120,  121.  —  C'est  l'absence de  la  cour  qui  en  est  la  cause ,  ibid.  —
+Comment  elle  commence,  121  et  suiv.
 
-—  Décadence  des  empires,  I,  343, 344-  —  Ce  qui  l'amène,  II,  i34.  — Exemples,  i36,  137.  —  Quelle  en  est la  première  cause,  128;  et  la  seconde,
+—  Décadence  des  empires,  I,  343, 344-  —  Ce  qui  l'amène,  II,  i34.  —
+Exemples,  i36,  137.  —  Quelle  en  est la  première  cause,  128;  et  la  seconde,
 129.  —  Décadence  de  l'empire  fondé
 par  les  musulmans,  i3o,  i3i.  —  Décadence des  arts,  364-
 
@@ -12199,7 +12582,8 @@ Dh.^far,  pays,  I,  121.
 
 Dhaher  [l'externe j  le  sens  littéral),  Ul,  io5.
 
-Dhahekites.  Ils  condamnaient  la  déduction analogique  et  s'en  tenaient  à  la  signification littérale  des  textes  sacrés, III,  3.  — Leur  doclrine  a  disparu,  5.
+Dhahekites.  Ils  condamnaient  la  déduction analogique  et  s'en  tenaient  à  la  signification littérale  des  textes  sacrés,
+III,  3.  — Leur  doclrine  a  disparu,  5.
 
 Dhat  el-Abouab,  ville  fabuleuse,  I,  76.
 
@@ -12218,7 +12602,8 @@ Dhou  'l-Djeddein,  chef  d'une  ancienne famille  arabe,  I,  129.
 
 Dhou  'b-Romma,  poêle,  III,  376,  note.
 
-Dhou  's-Soueïcateïn  ,  personnage  qui ,  scion Mohammed,  devait  détruire  la Caaba,  II,  474-
+Dhou  's-Soueïcateïn  ,  personnage  qui ,  scion Mohammed,  devait  détruire  la
+Caaba,  II,  474-
 
 Dhou  'l-Wizaretein,  litre,  II,  i4.
 
@@ -12269,7 +12654,10 @@ Discours.  Il  a  deux  formes,  la  poé.sie  et la  prose,  111,  36o  et  sui
 
 Discours  (Le)  naturel,  ill,  SgS.
 
-Discours  (Le)  orné.  En  quoi  il  consiste, III,  395.  —  Exemples  offerls  par  le Coran,  396.  —  Il  s'en  trouve  aussi dans  les  poèmes  de  Zoheïr,  ibid.  —
+Discours  (Le)  orné.  En  quoi  il  consiste,
+III,  395.  —  Exemples  offerls  par  le
+Coran,  396.  —  Il  s'en  trouve  aussi
+dans  les  poèmes  de  Zoheïr,  ibid.  —
 Noms  de  ceux  qui  l'ont  cultivé,   ibid.
 
 —  Voyez  Style.
@@ -12308,7 +12696,8 @@ DiYAN  (Beni),  I,  ago.
 
 Djaber  (La  science  de),  III,  ao8.
 
-Djaber  Ibn  Abd  Allah,  compagnon  de Mohammed  et  Iradtlionniste,  11,  161, note,  172 ,  note.
+Djaber  Ibn  Abd  Allah,  compagnon  de
+Mohammed  et  Iradtlionniste,  11,  161, note,  172 ,  note.
 
 Djaber  Irn  IIaiïan,  III,  128,  note,  172,
 197.  —  Ses  écrits  sur  l'alchimie,  ao8,
@@ -12402,7 +12791,8 @@ Prolégomènes.  —  ly.
 
 U
 
-50ti Djenadil  (El-)
+50ti
+Djenadil  (El-)
 
 PROLEGOMENES
 
@@ -12424,7 +12814,8 @@ Djerouel,  poète,  III,  Sgo,  note.
 Djethoci.iya,  pays,I,  iGo,  )6).
 Djecheri  (El.-),  lexicographe,  III,  317,
 
-note.  —  L'ordre  suivi  dans  son  dictionnaire, ibid.
+note.  —  L'ordre  suivi  dans  son  dic-
+tionnaire, ibid.
 Djezaîr  (El-),  ville,  I,  127.
 Djezîra  (El-)  ,  pays,  I,  98,  note,   i42,
 
@@ -12462,13 +12853,15 @@ Djoguis  (Les),  I,  226.
 Djomel  (El-),  traité  de  logique,  III,  i56,
 390.
 
-Djond  (Les),  I,  Introd.  ix,  noie,  273.  — Ceux  de  l'Espagne,  I,  Introd.  x.
+Djond  (Les),  I,  Introd.  ix,  noie,  273.  —
+Ceux  de  l'Espagne,  I,  Introd.  x.
 
 Djondi  (Mohammed  Ibn  Khaled  el-),  traditionniste,  II,  188,  189.
 
 Djondi-Sabour,  ville,  I,  i33.
 
-Djoneid  (El-),  soufi  et  ascète,  II,  191, note.  —  Ce  qu'il  dit  des  scoiasliques , III,  63, noie.
+Djoneid  (El-),  soufi  et  ascète,  II,  191, note.  —  Ce  qu'il  dit  des  scoiasliques ,
+III,  63, noie.
 
 Djobdj an,  ville,  I,  98,  noie,  147.
 
@@ -12537,11 +12930,13 @@ DoutM  (Abou  Ishac  ED-),  III,  4i8.
 
 DouMET  el-Djendel,  I,  iSa.
 
-DoUB,  terme  technique  employé  dans l'art  de  travailler  sur  la  zaïrdja  d'Es-Sibli,  I,  248,  noie.  —  Dour  sain,  III,
+DoUB,  terme  technique  employé  dans l'art  de  travailler  sur  la  zaïrdja  d'Es-
+Sibli,  I,  248,  noie.  —  Dour  sain,  III,
 
 201,    203.
 
-Drapeaux,  Leur  utilité,  II,  ^8,  i(j.  — Nouer  le  drapeau ,  5o.  —  Leur  nombre chez  les  Almohades,  les  Mcrînidcs  et les  Turcs  niamlouks,  b^.  —  La  tradition des  drapeaux,  177,  178.
+Drapeaux,  Leur  utilité,  II,  ^8,  i(j.  —
+Nouer  le  drapeau ,  5o.  —  Leur  nombre chez  les  Almohades,  les  Mcrînidcs  et les  Turcs  niamlouks,  b^.  —  La  tradition des  drapeaux,  177,  178.
 
 Droit  (Maximes  de).  Elles  sont  fournies
 
@@ -12554,12 +12949,14 @@ D00DÉCIMAINS,  secte  chîïte,  I,  /|o5,  409,
 
 Dorée  des  dynasties,  II,  212.
 
-DoBÉE  des  empibes.  Chapitre  sur  ce  sujet, I,  347  et  suiv.
+DoBÉE  des  empibes.  Chapitre  sur  ce  sujet,
+I,  347  et  suiv.
 
 Durée  du  monde,  II,  210.
 
 Dynasties.  Causes  de  leur  chute,  I,  3oi.
-—  Comment  la  souveraineté  passe d'une  djnaslie  à  une  autre,  3o5.  — Une  dynastie  bien  établie  ne  s'appuie plus  sur  le  parti  qui  l'a  portée  au  pouvoir, 319.  —  Son  déclin  et  sa  chute, 320,  32  1.  —  L'étendue  de  ses  états  ne saurait  dépasser  une  certaine,  limite, 332  et  suiv.  —  Voyez  Empire.
+—  Comment  la  souveraineté  passe d'une  djnaslie  à  une  autre,  3o5.  —
+Une  dynastie  bien  établie  ne  s'appuie plus  sur  le  parti  qui  l'a  portée  au  pouvoir, 319.  —  Son  déclin  et  sa  chute, 320,  32  1.  —  L'étendue  de  ses  états  ne saurait  dépasser  une  certaine,  limite, 332  et  suiv.  —  Voyez  Empire.
 
 E
 
@@ -12571,7 +12968,8 @@ Ecidja,  ville,  I,  iSg.
 
 Eci.iptique  (L'),  I,  100.
 
-Ecoles  de  jurisprudence.  Leur  origine  , III,  6  et  suiv.  —  Il  était  défendu  d'abandonner une  de  ce»  écoles  pour  s'attacher à  une  autre,  9.
+Ecoles  de  jurisprudence.  Leur  origine  ,
+III,  6  et  suiv.  —  Il  était  défendu  d'abandonner une  de  ce»  écoles  pour  s'attacher à  une  autre,  9.
 
 Écoles  grammaticales.  Celles  de  Koufa  , de  Basra  et  de  l'Espagne  offrent  plusieurs points  de  dissemblance ,  III ,  3i  2.
 
@@ -12585,9 +12983,11 @@ Omar,  I,  78,  III,  ia5.  —  Les  Arabes doivent  à  El-Mamoun  la  connais
 Écriture.  Sous  leklialifdt  d'Omar  un  trèspetit  nombre  des  Coreïchides  savaient écrire, II,  21. — Chapitre  sur  l'écriture, 391  et  suiv. —  Enseignement  de  l'écriture dans  les  grandes  villes,  392.  —
 Écriture    bimyerile,   392,  SgS,   SgG.
 
-—  Progrès  de  l'écriture  à  Koufa  et  à Basra,  3gg.  —  Écriture  de  Baghdad, ibid.  —  Celles  de  l'Ifrîkiya  et  de  l'Espagne, 4oo.  —  Celles  de  l'Egypte,  de l'Espagne  et  de  Tunis,  /ioi.  —  L'ancienne écriture  de  l'Ifrîkiya,  lioi,  4oa.
+—  Progrès  de  l'écriture  à  Koufa  et  à
+Basra,  3gg.  —  Écriture  de  Baghdad, ibid.  —  Celles  de  l'Ifrîkiya  et  de  l'Espagne, 4oo.  —  Celles  de  l'Egypte,  de l'Espagne  et  de  Tunis,  /ioi.  —  L'ancienne écriture  de  l'Ifrîkiya,  lioi,  4oa.
 
-—  Poème  sur  l'écriture,  4o3,  4o4.  — Caractère  d'une  bonne  écriture,  Ao4-
+—  Poème  sur  l'écriture,  4o3,  4o4.  —
+Caractère  d'une  bonne  écriture,  Ao4-
 
 64.
 
@@ -12605,7 +13005,9 @@ Edessa,  I,  143.
 
 Édifices.  Les  grands  édifices  ne  peuvent pas  être  élevés  par  un  seul  souverain,
 
-II,  245.  —  Les  grands  édifices  construits par  les  musulmans  sont  bien  inférieurs à  ceux  qui  ont  été  élevés  par les  peuples  précédents,  278  et  suiv. — La  plupart  des  édifices  bâtis  par  les Arabes  tombent  prompteincnt  en  ruine, 274  et  suiv.  —  Leur  grandeur  est  en rapport  direct  avec  la  puissance  de  la dynastie  qui  les  a  fondés ,  I ,  Sôg ,  36r).
+II,  245.  —  Les  grands  édifices  construits par  les  musulmans  sont  bien  inférieurs à  ceux  qui  ont  été  élevés  par les  peuples  précédents,  278  et  suiv. —
+La  plupart  des  édifices  bâtis  par  les
+Arabes  tombent  prompteincnt  en  ruine, 274  et  suiv.  —  Leur  grandeur  est  en rapport  direct  avec  la  puissance  de  la dynastie  qui  les  a  fondés ,  I ,  Sôg ,  36r).
 
 Éducation  dk  la  jednesse.  Système  d'enseignement proposé  par  Ibn  el-Arcbi,
 
@@ -12631,7 +13033,8 @@ note.
 Eïça  Ibn  Zeïd,  prince  alide,  I,  4o8.
 Eïça  Ibn  ez-Zeïïat,  III,  106.
 EïçABA  (banderole).  II,  Sa,  noie.
-EïçAOOA.  Cet  ordre  de  derviches  est  probablement très-ancien  en  Algérie,  III,
+EïçAOOA.  Cet  ordre  de  derviches  est  pro-
+bablement très-ancien  en  Algérie,  III,
 
 4i  ',  noie.
 
@@ -12764,16 +13167,19 @@ certaine  étendue,  332  et  suiv.  —  La
 
 509
 
-grandeur  d'un  empire  et  sa  durée  sont en  rapport  direct  avec  le  nombre  des troupes  qui  l'ont  fondé,  334  et  suiv.  — Etendue  prise  par  l'empire  arabe,  334-
+grandeur  d'un  empire  et  sa  durée  sont en  rapport  direct  avec  le  nombre  des troupes  qui  l'ont  fondé,  334  et  suiv.  —
+Etendue  prise  par  l'empire  arabe,  334-
 
 —  On  établit  dilTiciieinent  un  empire dans  un  pays  occupé  par  de  nombreuses tribus,  336.  —  A  quelle  époque  commence la  décadence  d'un  empire,  343, 344-  —  Les  empires ,  comme  les hommes,  ont  leur  vie  propre,  347  ^' suiv.  —  Dans  tous  les  empires,  les  habitudes de  la  vie  sédentaire  finissent par  remplacer  celles  de  la  vie  nomade, 35o  et  suiv.  —  Phases  par  lesquelles chaque  empire  doit  passer,  356  et  suiv.
 
-—  Comment  un  empire  se  partage en  deux  états  séparés,  n6  et  suiv.  — Pour  fonder  un  empire  il  faut  avoir l'appui  d'un  fort  parti,  199.  —  Rien ne  peut  arrêter  la  décadence  d'un  empire, 120,  121.  —  Tout  empire  jette  un dernier  éclat  au  moment  de  succomber tout  à  fait ,  12  1.  —  Ce  qui  caractérise  la dernière  période  de  l'existence  d'un  empire, i38.  —  Un  empire  en  décadence peut  durer  très-longtemps,  124,  12 5.
+—  Comment  un  empire  se  partage en  deux  états  séparés,  n6  et  suiv.  —
+Pour  fonder  un  empire  il  faut  avoir l'appui  d'un  fort  parti,  199.  —  Rien ne  peut  arrêter  la  décadence  d'un  empire, 120,  121.  —  Tout  empire  jette  un dernier  éclat  au  moment  de  succomber tout  à  fait ,  12  1.  —  Ce  qui  caractérise  la dernière  période  de  l'existence  d'un  empire, i38.  —  Un  empire  en  décadence peut  durer  très-longtemps,  124,  12 5.
 
 —  Les  empires  s'appuient   sur  deux>
 bases ,  la  force  armée  et  l'argent ,  121.
 
-—  Les  empires  prennent,  dans  les  preihiers  temps  de  leur  existence,  toute l'étendue  qu'ils  sont  capables  de  recevoir, 127. —  Comment  ils  se  forment, 1 3 1 , 1 32 . —  Comment  une  dynastie  parvient à  en  remplacer  une  autre ,  1 33.  — Fondation  de  l'empire  Abbacide,  i36.
+—  Les  empires  prennent,  dans  les  preihiers  temps  de  leur  existence,  toute l'étendue  qu'ils  sont  capables  de  recevoir, 127. —  Comment  ils  se  forment, 1 3 1 , 1 32 . —  Comment  une  dynastie  parvient à  en  remplacer  une  autre ,  1 33.  —
+Fondation  de  l'empire  Abbacide,  i36.
 
 —  La  fondation  de  l'empire  musulman est  un  fait  en  dehors  des  événements  ordinaires, 137.  —  L'établissement  des empires  (ou  dynasties)  précède  la  fondation des  villes ,  238  et  suiv.  —  C'est  le souverain  qui  fonde  le  siège  de  l'empire ,
 238.  —  Le  peuple  qui  fonde  un  empire
@@ -12786,7 +13192,13 @@ est  porté  à  s'établir  dans  des  villes,  a^o et  suiv.
 
 l"j«jAMBEMENT  (  L' ) ,  en  poésie ,  n'est  pas permis,  III,  3G6,  375.  —  On  en  trouve cependant  des  exemples,  375,  note.
 
-Enseignement.  Son  caractère  sous  les Omeïadcs  et  les  Abbacides,  I,  60,61. —  Dans  les  ])remiers  temps  de  l'islamisme, ce  furent  les  bommes  de  haute naissance  et  les  cbefs  de  tribus  qui  enseignaient le  peuple,  ibid.  —  Enseignement de  l'écriture  dans  les  grandes villes,  II,  3ga.  —  L'enseignement  fait partie  des  arts,  ^Sg.  —  La  bonne  tradition de  l'enseignement  a  presque  disparu du  Maghreb,  4^1  et  suiv.  — Mais  elle  n'a  pas  été  interrompue  en Orient,  àltb,  AAg-  —  L'enseignement traditionnel  des  arts,  446.  —  De  la  direction qu'il  faudrait  imprimer  à  l'enseignement, III,  275  et  suiv.  aSg.  — L'enseignement  est  devenu  un  métier chez  les  musulmans  ,  3o4.  —  Voyez Instroction  primaire.
+Enseignement.  Son  caractère  sous  les
+Omeïadcs  et  les  Abbacides,  I,  60,61.
+—  Dans  les  ])remiers  temps  de  l'islamisme, ce  furent  les  bommes  de  haute naissance  et  les  cbefs  de  tribus  qui  enseignaient le  peuple,  ibid.  —  Enseignement de  l'écriture  dans  les  grandes villes,  II,  3ga.  —  L'enseignement  fait partie  des  arts,  ^Sg.  —  La  bonne  tradition de  l'enseignement  a  presque  disparu du  Maghreb,  4^1  et  suiv.  —
+Mais  elle  n'a  pas  été  interrompue  en
+Orient,  àltb,  AAg-  —  L'enseignement traditionnel  des  arts,  446.  —  De  la  direction qu'il  faudrait  imprimer  à  l'enseignement, III,  275  et  suiv.  aSg.  —
+L'enseignement  est  devenu  un  métier chez  les  musulmans  ,  3o4.  —  Voyez
+Instroction  primaire.
 
 Ètn-eA^;^e(a,  III,  4o.
 
@@ -12817,7 +13229,10 @@ sophes espagnols,  l'extinction  des  espèces ne  peut  pas  avoir  lieu,  II, 
 
 Espèces  (Les)  supérieures,  III,  239.
 
-Esprit  de  corps  et  de  tribu  (  i^«ic  ).  Les Arabes  de  l'Espagne  l'ont  totalement perdu,  I,  63.  — Conditions  de  son  existence, «70.  —  C'est  l'esprit  de  corps qui  mène  à  la  souveraineté ,  291  et  suiv. —  C'est  par  lui  que  se  fondent  les  empires, 3 18.  —  Un  membre  d'une  famille souveraine  peut  fonder  un  empire sans  l'appui  de  son  propre  peuple ,  322, SaS.  —  L'esprit  de  corps,  étant  bien dirigé,  est  louable  aux  yeux  de  Dieu, 4i2,  4i3.  —  Son  influence  sur  les peuples  nomades  qui  vivent  dans  la  misère ,  417.  —  Dans  les  premiers  temps de  l'islamisme  il  n'eut  pas  d'influence, 43 1 ,  432.  —  Mais  il  en  reprit  plus  tard, 44o.  —  Il  peut  exister  dans  les  villes, II,  3i3  et  suiv.
+Esprit  de  corps  et  de  tribu  (  i^«ic  ).  Les
+Arabes  de  l'Espagne  l'ont  totalement perdu,  I,  63.  — Conditions  de  son  existence, «70.  —  C'est  l'esprit  de  corps qui  mène  à  la  souveraineté ,  291  et  suiv. —  C'est  par  lui  que  se  fondent  les  empires, 3 18.  —  Un  membre  d'une  famille souveraine  peut  fonder  un  empire sans  l'appui  de  son  propre  peuple ,  322,
+SaS.  —  L'esprit  de  corps,  étant  bien dirigé,  est  louable  aux  yeux  de  Dieu, 4i2,  4i3.  —  Son  influence  sur  les peuples  nomades  qui  vivent  dans  la  misère ,  417.  —  Dans  les  premiers  temps de  l'islamisme  il  n'eut  pas  d'influence, 43 1 ,  432.  —  Mais  il  en  reprit  plus  tard, 44o.  —  Il  peut  exister  dans  les  villes,
+II,  3i3  et  suiv.
 
 EsTELi-A,  ville,  i.')o.
 
@@ -12855,9 +13270,12 @@ Etres.  Tous  les  êtres  de  l'univer»  forment
 une  seule  suite  ou  série  régulière,  I,
 196,  197.
 
-Études.  Leur  durée  dans  le  Maghreb,  II, UUh-  —  Les  éludes  en  Espagne,  IxUk, M5.  —  Meilleure  méthode  d'étudier une  science,  III,  a^ft,  276.  —  Il  ne faut  pas  étudier  deux  branches  de science  à  la  fois,  378.  — Il  faut  travailler sous  un  maître,  3o3.  —  Celui  qui travaille  sans  maître  n'acquiert  que  des connaissances  imparfaites,  So."^,  3o/i.
+Études.  Leur  durée  dans  le  Maghreb,  II,
+UUh-  —  Les  éludes  en  Espagne,  IxUk,
+M5.  —  Meilleure  méthode  d'étudier une  science,  III,  a^ft,  276.  —  Il  ne faut  pas  étudier  deux  branches  de science  à  la  fois,  378.  — Il  faut  travailler sous  un  maître,  3o3.  —  Celui  qui travaille  sans  maître  n'acquiert  que  des connaissances  imparfaites,  So."^,  3o/i.
 
-EticLiDK.  Selon  les  auteurs  arabes,  il  était charpentier,  II,  378.  —  Ses  éléments, III,  126,  ili\-
+EticLiDK.  Selon  les  auteurs  arabes,  il  était charpentier,  II,  378.  —  Ses  éléments,
+III,  126,  ili\-
 
 EuPHRATE  (L'),  I,  98,  ilxlx.
 
@@ -12877,7 +13295,8 @@ Exemption  (Ajyj),  terme  de  théologie dogmatique,  III,  5i,  53,  55,  56.
 
 Exercices  spirituels,  I,   217.   —  Em-
 
-ployés pour  amener  une  mort  factice (léthargie),  I,  326.
+ployés pour  amener  une  mort  factice
+(léthargie),  I,  326.
 Existence.   C'est   une   réalité  à  laquelle
 tous  les  êlres  participent ,  II ,  4 1 4 ,  note  .
 
@@ -12953,7 +13372,8 @@ désignent  par  ce  nom,  III,  176.
 Farab,  pays,  1,  Mq.
 Farabi  (El),  philosophe,  II,  4i8,  note.
 
-—  Il  s'occupa  des  sciences  des  Grecs , III,  137,  a3i.  —  Il  commenta  l'Organon  d'Arislole,  i5/i.  — Sa  doctrine  sur la  transmutation  des  métaux,  355.  —  Il élait  très-pauvre,  aG3.
+—  Il  s'occupa  des  sciences  des  Grecs ,
+III,  137,  a3i.  —  Il  commenta  l'Organon  d'Arislole,  i5/i.  — Sa  doctrine  sur la  transmutation  des  métaux,  355.  —  Il élait  très-pauvre,  aG3.
 
 Faradi  (Ibn  EL-),  biographe,  II,  394.
 
@@ -12984,7 +13404,10 @@ Fass  (Kitab  EL-),  l'Organon  d'Arislote, m,  i5i,a36.
 
 Fatemide  (Le),  attendu,  I,  io5,  33o;II, i58  et  suiv. —  Les  chiites  et  lessoufis ont  beaucoup  parlé  de  lui,  191.
 
-Fatemides  (Les).  Ils  descendaient  bien certainement  d'Ali,  I,  l^o  et  suiv.  — Durée  de  leur  dynastie,  4i,  As.  — Déclaration  dressée  contre  eux  à  Baghdad,  44.  —  Leurs  richesses,  367.  — Etablissement  de  leur  empire,  II ,  117,
+Fatemides  (Les).  Ils  descendaient  bien certainement  d'Ali,  I,  l^o  et  suiv.  —
+Durée  de  leur  dynastie,  4i,  As.  —
+Déclaration  dressée  contre  eux  à  Baghdad,  44.  —  Leurs  richesses,  367.  —
+Etablissement  de  leur  empire,  II ,  117,
 118.
 
 Fatemides  prétendus.  Il  en  a  paru  plusieurs dans  le  Maghreb,  II,  202.
@@ -13002,7 +13425,8 @@ Fem  es-Selh,  lieu,  I,  353,  noie.
 
 Feraça.  Signification  de  ce  terme  chez  les soufis,  I,  227.
 
-Feraïd  (Les) ,  partage  des  successions,  III , 21  et  suiv.  i38  el  suiv.  —  Selon  quelques docteurs,  les  feraïd  formaient  le tiers  de  la  science,  III,  24,  139.  — Voyez  Successions.
+Feraïd  (Les) ,  partage  des  successions,  III , 21  et  suiv.  i38  el  suiv.  —  Selon  quelques docteurs,  les  feraïd  formaient  le tiers  de  la  science,  III,  24,  139.  —
+Voyez  Successions.
 
 Ferahidi  (El-).  Voyez  Khalil  Ibn  Ahmed.
 
@@ -13020,7 +13444,8 @@ Ferezdec  (El-),  poêle,  III,  890,  note.
 
 Fergiiana,  pays,  I,  i36,  i48,  lAg-
 
-Ferghana  (La  rivière  de),  I,  99.  — Voyez  Chach.
+Ferghana  (La  rivière  de),  I,  99.  —
+Voyez  Chach.
 
 Ferghani  (El-)  Ahmed  Ibn  Kethir,  astronome, III,  147,  note.
 
@@ -13089,13 +13514,15 @@ Flotte.  La  flotte  et  son  commandement,
 II,  37  et  suiv.   —  Nombre  des  bâti-
 ments dont  se  composait  la  flolle  du
 
-souverain  omeïade  Abd  er-Rahman  en-Prol(?gomènes.  —  m.
+souverain  omeïade  Abd  er-Rahman  en-
+Prol(?gomènes.  —  m.
 
 Nacer,  4o.  —  La  flotte  du  roi  Roger, 4a.  —  Voyez  Puissance  maritime.
 
 Fodeïl  Ibn  Eïyad,  soufi  ,  I,  3i,  note.
 
-Fodeïl  (Mohammed  Ibn),  traditionniste, II,  177,  note.
+Fodeïl  (Mohammed  Ibn),  traditionniste,
+II,  177,  note.
 
 Foi  (La).  Elle  est  de  plusieurs  degrés,  III,
 49.  —  En  quoi  elle  consiste,  5i,  Sa.
@@ -13106,7 +13533,8 @@ FoLOUMYA,  pays,  1,  i65.
 
 FoLOUs,  monnaie,  1,  25a.
 
-Fonctionnaires  dd  gouvernement.  Leurs diverses  classes,  II,  a,  3.  —  Leurs  devoirs, 4-  — Leur  petit  nombre  sous  les Fatemides  et  les  Alraohades,  12.  — Ce qui  leur  arrive  quand  ils  se  réfugient dans  un  autre  pays  avec  leurs  richesses, loa,  io3.
+Fonctionnaires  dd  gouvernement.  Leurs diverses  classes,  II,  a,  3.  —  Leurs  devoirs, 4-  — Leur  petit  nombre  sous  les
+Fatemides  et  les  Alraohades,  12.  — Ce qui  leur  arrive  quand  ils  se  réfugient dans  un  autre  pays  avec  leurs  richesses, loa,  io3.
 
 Fondateur  (Le)  d'UN  empire.  Qualités  par lesquelles  il  doit  se  distinguer,  I,  3oo.
 
@@ -13150,7 +13578,8 @@ Fraudes.  Pourquoi  la  loi  tolère  certaines
 
 PROLÉGOMÈNES
 
-Iraudesdansla  vente  des  marchandises , II,  325. — Fraudes  pratiquées  par  des individus  qui  prétendent  avoir  le  secret de  trouver  des  trésors  cachés,  II,  333,
+Iraudesdansla  vente  des  marchandises ,
+II,  325. — Fraudes  pratiquées  par  des individus  qui  prétendent  avoir  le  secret de  trouver  des  trésors  cachés,  II,  333,
 334.
 Fbi.se  (La),  I,  i6o.
 
@@ -13170,13 +13599,15 @@ Gafsa,  ville,  XXXI.
 
 Gai:\  (  i)^).  Signification  de  ce  terme,  II, 3a3.
 
-Gain  {o..«ii).  Signification  de  ce  terme, II,  Sig;  III,  a^g-  —  Sur  les  moyens de  gagner  sa  vie,  II,  3a3  et  suiv.  III, a63.
+Gain  {o..«ii).  Signification  de  ce  terme,
+II,  Sig;  III,  a^g-  —  Sur  les  moyens de  gagner  sa  vie,  II,  3a3  et  suiv.  III, a63.
 
 Galgai. ,  lieu  de  la  Terre  Sainte,  II,  264.
 
 Galice  (La),  I,  i5o;  II,  45.
 
-Galiciens  (Les).  Il  y  en  avait  au  service des  gouvernements  musulmans  de  l'Espagne, I,  309.  —  Leurs  conquêtes  en Espagne,  II,  45.  —  Leurs  drapeaux  et leur  musique  militaire,  53.
+Galiciens  (Les).  Il  y  en  avait  au  service des  gouvernements  musulmans  de  l'Espagne, I,  309.  —  Leurs  conquêtes  en
+Espagne,  II,  45.  —  Leurs  drapeaux  et leur  musique  militaire,  53.
 
 Galiën,  III,  i63.
 
@@ -13184,7 +13615,8 @@ Garde.  Celle  des  khalifes  s'empara  du pouvoir,  I,  48.
 
 Gascognk,  I,  i4i,  i5i.
 
-Gazelles  d'or  (Les),  trouvées  par  Abd  el-Mottalib,  II,  a56,  a6a.
+Gazelles  d'or  (Les),  trouvées  par  Abd  el-
+Mottalib,  II,  a56,  a6a.
 
 GÉANTS.  Fausses  idées  au  sujet  de  la  taille des  peuples  anciens,  I,  36o,  36 1;  11, a43.
 
@@ -13205,9 +13637,11 @@ Gênes,  I,  i5i.  —  Attaquée  par  la  flotte  fatemide,  II,  4i .
 
 Géomancie.  Un  de  ses  procédés,  I,  '«Sa.
 
-—  Un  autre,  a33,  234-  —  L'invention de  cet  art  fut  attribuée  à  Daniel,  a35.  — Tradition  relative  à  un  prophète  qui traçait  des  lignes  sur  le  sable,  i,  335, 237,  a38.  —  (^onmaent  les  géomanciens  opèrent,  a36,  237,  a38,  239.
+—  Un  autre,  a33,  234-  —  L'invention de  cet  art  fut  attribuée  à  Daniel,  a35.  —
+Tradition  relative  à  un  prophète  qui traçait  des  lignes  sur  le  sable,  i,  335, 237,  a38.  —  (^onmaent  les  géomanciens  opèrent,  a36,  237,  a38,  239.
 
-Géométrie  (La).  Son  objet,  III,  laa.  — Les  sciences  géométriques ,  1 4o  et  suiv.
+Géométrie  (La).  Son  objet,  III,  laa.  —
+Les  sciences  géométriques ,  1 4o  et  suiv.
 
 —  La  géométrie  des  ligures  sphériques et  des  ligures  coniques,  i42.  —  La géométrie  pratique,  i43.
 
@@ -13252,7 +13686,8 @@ Ghazna,  ville,  I,  i3/i.
 
 G11AZZAL  (El.-).  Voyez  OuACia  Ibn  Ata.
 
-GiiAZZALi  (El-),  llicologien -pliilosophe, III,  32,  note.  —  I!  appliqua  la  logique à  l<i  scolastique,  61.  —  Ce  qu'il  dit  de l'état  de  l'âme  lorsqu'elle  a  quitté  le corps,  84-  —  Il  déclara  que  la  logique n'était  pas  contraire  aux  dogmes  de  la religion  musulmane,  i56,  160.  —  Il réfuta  les  doctrines  des  philosophes,
+GiiAZZALi  (El-),  llicologien -pliilosophe,
+III,  32,  note.  —  I!  appliqua  la  logique à  l<i  scolastique,  61.  —  Ce  qu'il  dit  de l'état  de  l'âme  lorsqu'elle  a  quitté  le corps,  84-  —  Il  déclara  que  la  logique n'était  pas  contraire  aux  dogmes  de  la religion  musulmane,  i56,  160.  —  Il réfuta  les  doctrines  des  philosophes,
 167.  —  Il  a  écrit  un  poème  sur  la
 zamlja,  igg,  note.  —  On  lui  attribue de»  traités  sur  l'alchimie,  209.
 
@@ -13285,11 +13720,13 @@ Gogo,  ville,  I,  116,  note
 
 Gourara.  Voyez  Tîgodrarin.
 
-Ghodrghan.  Signification  de  ce  titre.  1, Introd.  1.XXXV1 ,  note.
+Ghodrghan.  Signification  de  ce  titre.  1,
+Introd.  1.XXXV1 ,  note.
 
 Goût.  Ce  terme  est  employé  chez  les  soufis,  m,  87,  88,  1 10,  111,  el  chez  les rhétoriciens,  345,  349  ^*  suiv.
 
-GouvKRNKMKNT  (sîdçaj.  La  société  ne  saurait exister  sans  être  gouvernée ,  II ,  1 4o el  suiv.  —  Lettre  adres.=iée  par  Taher Ibn  el-Hosein  à  son  fils  Abd  Allah,  sur le  gouvernement  d'une  province,  i42 et  suiv.
+GouvKRNKMKNT  (sîdçaj.  La  société  ne  saurait exister  sans  être  gouvernée ,  II ,  1 4o el  suiv.  —  Lettre  adres.=iée  par  Taher
+Ibn  el-Hosein  à  son  fils  Abd  Allah,  sur le  gouvernement  d'une  province,  i42 et  suiv.
 
 GozMA»  (Iun),  poète  espagnol,  III,  436,
 437,  438.
@@ -13298,9 +13735,12 @@ Gozzo ,  île ,  1 ,  1 4 1 .
 
 Grains.  Le  bon  marché  des  grains  est  ce qu'il  y  a  de  plus  à  désirer,  II,  353.
 
-Grammairk  Les  premiers  maîtres  dans  cet art,  III ,  299.  —  Elle  tient  la  première place  parmi  les  sciences  qui  se  rapportent à  la  langue  arabe,  307,  3o8.  —  Son ulilité,  3o8.  —  Formation  du  système de  la  grammaire  arabe,  3io,  387.  — Écoles  deBasra  cldeKoufa,  3i  1. —  Les divers  systèmes  de  grammaire,  3i  2.  — Définition  de  cet  art,  345.  —  La  connaissance théorique  de  la  grammaire ne  suffit  pas  pour  procurer  la  faculté de  parler  avec  élégance,  346,  347,  2^'^-
+Grammairk  Les  premiers  maîtres  dans  cet art,  III ,  299.  —  Elle  tient  la  première place  parmi  les  sciences  qui  se  rapportent à  la  langue  arabe,  307,  3o8.  —  Son ulilité,  3o8.  —  Formation  du  système de  la  grammaire  arabe,  3io,  387.  —
+Écoles  deBasra  cldeKoufa,  3i  1. —  Les divers  systèmes  de  grammaire,  3i  2.  —
+Définition  de  cet  art,  345.  —  La  connaissance théorique  de  la  grammaire ne  suffit  pas  pour  procurer  la  faculté de  parler  avec  élégance,  346,  347,  2^'^-
 
-Grand  oeuvre  (Le),  III,  210,  note. — Doctrines  des  alchimistes  à  ce  sujet, 254  et  suiv. —  S'occuper  à  fabriquer  le grand  œuvre,  c'est  pratiquer  une  espèce de  magie,  263.
+Grand  oeuvre  (Le),  III,  210,  note. —
+Doctrines  des  alchimistes  à  ce  sujet, 254  et  suiv. —  S'occuper  à  fabriquer  le grand  œuvre,  c'est  pratiquer  une  espèce de  magie,  263.
 
 Gras  et  maigres.  Signification  de  cette expression  en  arabe,  I,  i3,  note.
 
@@ -13323,9 +13763,13 @@ Gderre  (La).  Usages  militaires  des  divers peuples,  II,  7')  et  suiv.  �
 
 PROLÉGOMÈNES
 
-—  La  guerre  sainte,  76.  —  Il  y  a  deux ordres  de  bataille,  ibid.  —  Divisions dont  se  compose  l'armée,  77,  78.  — Système  de  charge  et  de  retraite,  79.  — Point  de  ralliement,  ibid.  80,  81.  — La  charge  à  fond  fut  employée  par  les premiers  musulmans,  80.  —  Ordre  de bataille  par  divisions,  81.  —  Troupes européennes  au  service  des  gouvernements musulmans,  I,  Soy;  U,  82.  —
+—  La  guerre  sainte,  76.  —  Il  y  a  deux ordres  de  bataille,  ibid.  —  Divisions dont  se  compose  l'armée,  77,  78.  —
+Système  de  charge  et  de  retraite,  79.  —
+Point  de  ralliement,  ibid.  80,  81.  —
+La  charge  à  fond  fut  employée  par  les premiers  musulmans,  80.  —  Ordre  de bataille  par  divisions,  81.  —  Troupes européennes  au  service  des  gouvernements musulmans,  I,  Soy;  U,  82.  —
 
-Manière  de  combattre  employée  par  les Turcs,  II,  €3. —  Ce  que  Mohammed disait  de  la  guerre,  88,  89,  i33,  i4A-—  Les  guerres  civiles  des  premiers  musulmans, I,  A33,  434-
+Manière  de  combattre  employée  par  les
+Turcs,  II,  €3. —  Ce  que  Mohammed disait  de  la  guerre,  88,  89,  i33,  i4A-—  Les  guerres  civiles  des  premiers  musulmans, I,  A33,  434-
 
 GuEREE  SAINTE  (La).  Au  temps d'Ibn  Khaldoun,  le  bureau  ou  administration  de la  guerre  sainte  n'existait  plus,  1,  46 1.
 
@@ -13361,7 +13805,8 @@ Hacen  (Abou'l-),  Iraditionniste,  H,  167.
 
 Hacen  (El-)  el-Basri,  soufi.  II,  188, note.
 
-Hacen  (El-)  Ibn  Ali,  l'Alide,  frère  de Zeïd,  I,  4o8.
+Hacen  (El-)  Ibn  Ali,  l'Alide,  frère  de
+Zeïd,  I,  4o8.
 
 Hackn  (El-)  Ibn  el-(Jacem,  II,  234,  235.
 
@@ -13398,13 +13843,15 @@ Haddjadj  (El-)  Ibn  Youçof.  On  disaitque son  père  avait  été  maîlre 
 61.  —  Reproche  adresse  par  lui  à  Sel-
 ma  Ibn  el-Akoua,  260,  261,  263.  —  Ce qu'un  Arabe  bédouin  disait  de  lui ,  3 1 2 .
 
-—  Anecdote  du  festin  qu'il  voulait  donner, 353.  —  Il  ordonne  à  son  secrétaire de  mettre  en  arabe  le  cadastre  de  l'Irac , H,  22.  —  Il  lit  frapper  des  dirhems, 55;  et  des  dinars,  56.  —  H  brûla  la
+—  Anecdote  du  festin  qu'il  voulait  donner, 353.  —  Il  ordonne  à  son  secrétaire de  mettre  en  arabe  le  cadastre  de  l'Irac ,
+H,  22.  —  Il  lit  frapper  des  dirhems, 55;  et  des  dinars,  56.  —  H  brûla  la
 
 D'IBN  KHALDOUN.
 
 517
 
-lente  de  Rouh  Ibn  Zinbâa,  Gg.  — Preuve  du  haut  rang  qu'il  tenait  parmi les  Arabes,  70.  —  Il  rebâtit  le  temple de  la  Mecque,  258.
+lente  de  Rouh  Ibn  Zinbâa,  Gg.  —
+Preuve  du  haut  rang  qu'il  tenait  parmi les  Arabes,  70.  —  Il  rebâtit  le  temple de  la  Mecque,  258.
 
 Haddjadj  (El-)  Ibn  Yooçof,  traducteur d'Euclide,  111,  i4i,note.
 
@@ -13425,15 +13872,21 @@ II,  317,  3i8.
 
 Haditha  (El-),  ville,  I,  i45.
 
-Hadjeb  (cbambellan).  Les  fondions  de cet  office.  Il ,  5.  —  Il  n'existait  pas  chez les  premiers  musulmans,  mais  il  fut établi  quand  les  khalifes  adoptèrent  les usages  de  la  royauté,  7.  —  Consigne donnée  par  Abd  el-Melik  Ibn  Meroiian à  son  hadjeb,  ibid.  eti,  ià"].  —  Sous  les Omeiades  espagnols,  ce  fonctionnaire fut  le  viiir  en  chef,  II ,  11.  —  Sous  les Almohades,  le  hadjeb  était  premier  ministre, la.  — Letiirede  Aa(Z/ei  fut  porté en  Espagne  par  El-Mansour  Ibn  Abi Amer  et  par  les  rois  des  provinces,  i3.
+Hadjeb  (cbambellan).  Les  fondions  de cet  office.  Il ,  5.  —  Il  n'existait  pas  chez les  premiers  musulmans,  mais  il  fut établi  quand  les  khalifes  adoptèrent  les usages  de  la  royauté,  7.  —  Consigne donnée  par  Abd  el-Melik  Ibn  Meroiian à  son  hadjeb,  ibid.  eti,  ià"].  —  Sous  les
+Omeiades  espagnols,  ce  fonctionnaire fut  le  viiir  en  chef,  II ,  11.  —  Sous  les
+Almohades,  le  hadjeb  était  premier  ministre, la.  — Letiirede  Aa(Z/ei  fut  porté en  Espagne  par  El-Mansour  Ibn  Abi
+Amer  et  par  les  rois  des  provinces,  i3.
 
 —  En  Egypte,  du  temps  de  l'auteur,  le hadjeb  était  subordonné  au  naïb,  ibid.
 18.  —  Ce  titre  ne  fut  pas  connu  d'abord
 sous  les  dynasties  africaines  ,ilx.  —  Il  n'y eut  pas  de  hadjeb  chez  les  Mérinides  ,16.
 
-—  Les  Hafsides  donnaient  le  titre  de hadjeb  à  l'intendant  du  palais,  i5.  — Puis  on  institua  un  grand  chambellan qu'on  appelait  le  hadjeb,  i5,  16.  —  Il y  en  a  plusieurs  à  la  cour  des  Turcs mamiouks  de  l'Egypte,  1  7.  —  Chez  les Béni  Abd  el-Ouad,  l'intendant  du  palais portait  le  titre  de  hadjeb,  17.  —  Sous
+—  Les  Hafsides  donnaient  le  titre  de hadjeb  à  l'intendant  du  palais,  i5.  —
+Puis  on  institua  un  grand  chambellan qu'on  appelait  le  hadjeb,  i5,  16.  —  Il y  en  a  plusieurs  à  la  cour  des  Turcs mamiouks  de  l'Egypte,  1  7.  —  Chez  les
+Béni  Abd  el-Ouad,  l'intendant  du  palais portait  le  titre  de  hadjeb,  17.  —  Sous
 
-les  Hafsides,  l'office  de  hwijeb  acquit une  grande  importance,  ibid.  —  Comment l'office  de  hadjeb  s'établit,  1 14  et suiv.  —  Il  existait  déjà  du  temps  d'el-Moaouîa,  1 15.
+les  Hafsides,  l'office  de  hwijeb  acquit une  grande  importance,  ibid.  —  Comment l'office  de  hadjeb  s'établit,  1 14  et suiv.  —  Il  existait  déjà  du  temps  d'el-
+Moaouîa,  1 15.
 
 Hadjeb  Ibn  ZoRAR A,  chef  arabe,  1,289.
 
@@ -13463,18 +13916,22 @@ Haiyan  (Ibn),  historien  espagnol,  I,  7, note;  III,  356.
 
 Haiïoun  (Ibn),  poète  espagnol ,  III,  43o.
 
-IIakeu  (Le) ,  atlribulians  de  ce  magistral, Introd.  lxxvi,  note. —  Il  faisait  exécuter les  jugements  des  tribunaux,  II,
+IIakeu  (Le) ,  atlribulians  de  ce  magistral,
+Introd.  lxxvi,  note. —  Il  faisait  exécuter les  jugements  des  tribunaux,  II,
 17.  —  Le  chef  de  la  chorta  portait  le
 titre  de  hakem,  35.  —  Comment  cet  offi-
 cier constatait  et  punissait  les  crimes,
 35,36.
 
-Hakem  (Le),  titre  par  lequel  on  désignait le  docteur  et  traditionniste  Abou  Abd Allah  Mohammed  en-Neïsapouri ,  surnommé Ibn  el-Beï  (  »-vJ  '  ) ,  1 , 1 88 ,  note  ;
+Hakem  (Le),  titre  par  lequel  on  désignait le  docteur  et  traditionniste  Abou  Abd
+Allah  Mohammed  en-Neïsapouri ,  surnommé Ibn  el-Beï  (  »-vJ  '  ) ,  1 , 1 88 ,  note  ;
 
 II,  i63,  1G8,  468.
 
-Hakîm  (Ibn  el-),  général  hafside,  1,  Introd. Xmi.  —  Ses  trésors,  I,  368.
-Heli  Ibn  Yakocb,  ville,  I,  119- Halladj  (El-),  III,  ii3,  note.
+Hakîm  (Ibn  el-),  général  hafside,  1,  In-
+trod. Xmi.  —  Ses  trésors,  I,  368.
+Heli  Ibn  Yakocb,  ville,  I,  119-
+Halladj  (El-),  III,  ii3,  note.
 
 518
 
@@ -13507,7 +13964,8 @@ II,  226.
 
 Hamza  Ibn  Ali,  chef  arabe,  I,/n(rod.  nx.
 
-Hanbel  (Ahmed  Ibn),  I,  36  note;  II,i63, note  ;  III ,  8.  —  Son  opinion  sur  Yaliya IbnAkthem,  37. —  Il  évitait  d'employer le  terme  nouveau[on  créé)  pour  désigner le  texte  du  Coran,  soit  écrit,  soit  parlé,
+Hanbel  (Ahmed  Ibn),  I,  36  note;  II,i63, note  ;  III ,  8.  —  Son  opinion  sur  Yaliya
+IbnAkthem,  37. —  Il  évitait  d'employer le  terme  nouveau[on  créé)  pour  désigner le  texte  du  Coran,  soit  écrit,  soit  parlé,
 
 III,  73.
 
@@ -13525,15 +13983,18 @@ Hanifa  (Abou),  III,  6,  noie.  —  Indication des  pays  où  sa  doctrine  
 
 Haoufi  (Abou  'l-Cacem  el-),  arithméticien, III,  a3,  note.  —  Il  a  écrit  un  ouvrage sur  les  yèra^,  i4o.
 
-Haram  (Le)  DE  LA  Mecque,  II,  a6o.  — Ses  privilèges  et  ses  limites,  260,  261,
+Haram  (Le)  DE  LA  Mecque,  II,  a6o.  —
+Ses  privilèges  et  ses  limites,  260,  261,
 
 Harb,  fils  d'Omeïa,  II,  SgS,  895.
 
 Hareth  (El-)  Ibn  Aced,  III,  72.
 
-Hareth  (El-)  Ibn  Hicham,  compagnon  de Mohammed,  I,  2o3,  20^.
+Hareth  (El-)  Ibn  Hicham,  compagnon  de
+Mohammed,  I,  2o3,  20^.
 
-Hareth  (El-)  Ibn  Ri leda,  médecin  arabe, [II,  1 64,  note.
+Hareth  (El-)  Ibn  Ri leda,  médecin  arabe,
+[II,  1 64,  note.
 
 Hahoun  (Ason)  el-Abdi,  II,  17^.
 
@@ -13546,7 +14007,8 @@ Haboun  Ibn  Said  el-Eïdjli,  chef  de  la secte  des  Zeïdija,  II,  2i4,  a
 
 Haroun  (Ibn),  docteur  tunisien,  III,  21.
 
-ilAROiix  (Ibn)  et-Taï,  docteur  malekite, I,  introd.  xxiii.
+ilAROiix  (Ibn)  et-Taï,  docteur  malekite,
+I,  introd.  xxiii.
 
 Harouriya  (Les),  secte  kharedjite,  II, 170,  note.
 
@@ -13587,7 +14049,8 @@ Hauban  (Le),  pays,  I,  i3a.
 
 Haubaniya,  poèmes  ainsi  nommés,  III, 4o4,i4o5.
 
-Hazm  (Ibn)  ed-Dhahebi,  I,  Inlrod.  vu.  — Il  écrivil  un  traité  sur  les  religions  et  les sectes ,  4 1  o  ;  II ,  6 1 ,  note.  —  Il  embrassa la  doctrine  des  Dhaheriles,  III,  5;  et la  vente  de  ses  écrits  fut  défendue,  6.
+Hazm  (Ibn)  ed-Dhahebi,  I,  Inlrod.  vu.  —
+Il  écrivil  un  traité  sur  les  religions  et  les sectes ,  4 1  o  ;  II ,  6 1 ,  note.  —  Il  embrassa la  doctrine  des  Dhaheriles,  III,  5;  et la  vente  de  ses  écrits  fut  défendue,  6.
 
 Hazmoun  (Ibn),  poète  espagnol,  III,  /i3i.
 
@@ -13647,7 +14110,8 @@ HiciiAM  Ibnâbder-Rahman,  I,  Introd.  xi.
 
 MicHAM  Ibn  Oroua  Ibn  ez  Zobeïr,  traditionniste,  I,  25,  note;  II,  169,  note.
 
-HiDj  aba,  l'oflice  de  hadjeb ,  1 1 , 1 3 .  —  Voyez Hadjeb.
+HiDj  aba,  l'oflice  de  hadjeb ,  1 1 , 1 3 .  —  Voyez
+Hadjeb.
 
 HiDJARi  (El-),  liistorien ,  I,  Introd.  x, note.
 
@@ -13701,9 +14165,11 @@ doun,  I,  Introd.  xcvii  et  suiv.   1,  lo.
 
 —  Nombre  de  volumes  dont  se  compose cet  ouvrage  et  liste  des  chapitres contenus  dans  les  cinq  derniers  volumes, xcvi  et  suiv.  —  Les  renseignements historiques  offrent  des  contiadictions,  III,  266,
 
-Histoire  des  Berbebs  d'Ibn  Khaldod*, I,  Introd.  Lxx,  xcvi ,  cil,  9.
+Histoire  des  Berbebs  d'Ibn  Khaldod*,
+I,  Introd.  Lxx,  xcvi ,  cil,  9.
 
-Historiens.  La  plupart  d'entre  eux  furent dos  gens  sans  critique  et  peu  véridiques , l,  à-  —  Les  historiens  qui  ont  écrit des  ouvrages  détaillés,  5.  — Des  méprises et  des  erreurs  dans  lesquelles tombent  les  historiens,  i3  et  suiv. — Connaissances  qu'un  historien  doit  posséder, 56,  57.  —  Erreur  de  ceux  qui jugent  du  passé  d'après  le  présent,  58.
+Historiens.  La  plupart  d'entre  eux  furent dos  gens  sans  critique  et  peu  véridiques , l,  à-  —  Les  historiens  qui  ont  écrit des  ouvrages  détaillés,  5.  — Des  méprises et  des  erreurs  dans  lesquelles tombent  les  historiens,  i3  et  suiv. —
+Connaissances  qu'un  historien  doit  posséder, 56,  57.  —  Erreur  de  ceux  qui jugent  du  passé  d'après  le  présent,  58.
 
 —  Comment  ils  traitent  l'histoire  d'un prince  ou  d'une  dynastie  pariiculière,
 64.  —  Tout  historien  doit  d'abord  four-
@@ -13730,7 +14196,8 @@ Hoceïn  (Ibn  Abi  't,-),  vizir  hafside;  fit  un
 abrégé    du   Sahâh  d'El-Djeuheri ,  III,
 
 317,  note.
-H0CEÏN1  (Abou 'l-Abbas  EL-),  cherifet  natif de  Ceula,  I,  Introd.  xliii.
+H0CEÏN1  (Abou 'l-Abbas  EL-),  cherifet  na-
+tif de  Ceula,  I,  Introd.  xliii.
 HoDEiDJ    (MoAwiA  Ibn).  Son  expédition
 
 contre  la  Sicile,  II,  4o,  note.
@@ -13751,7 +14218,8 @@ Holouan,  ville,  I,  i45.
 Homère,  le  poëte.  Il  est  loué  par  Arislote,
 III,  402.
 
-Homme  (  L').  Ce  qui  le  distingue  des  autres animaux,  I,  8/t.  —  Il  est  citadin  par sa  nature,  86,  II,  43o.  —  Sans  la  société il  ne  saurait  exister,  I,  86  et  suiv. —  Il  est  ignorant  par  nature;  ce  qu'il sait  consiste  en  connaissances  acquises , II,  438  et  suiv.
+Homme  (  L').  Ce  qui  le  distingue  des  autres animaux,  I,  8/t.  —  Il  est  citadin  par sa  nature,  86,  II,  43o.  —  Sans  la  société il  ne  saurait  exister,  I,  86  et  suiv. —  Il  est  ignorant  par  nature;  ce  qu'il sait  consiste  en  connaissances  acquises ,
+II,  438  et  suiv.
 
 Homme  (L')  à  l'âne,  II,  216,  note.
 
@@ -13761,7 +14229,8 @@ HoNEÏN  Ibn  Ishac,  III,  i4i,  note.
 
 Hongrie  (La),  l,  160.
 
-Hoouara  (Les),  liibu  maghrébine,  I, Introd.  XXXI,  128.
+Hoouara  (Les),  liibu  maghrébine,  I,
+Introd.  XXXI,  128.
 
 Hoouara  (Plaine  des),  I,  Inliyd.  xxxi.
 
@@ -13777,7 +14246,8 @@ HoRMCZD  Aferid.  Sa  prédiction  relative-
 ment à  la  dynastie  sassanide,  II,  221,
 222.
 
-HosEÏN  (Les)(^^^;v.<i.i!),  tribu  maghrébine, I,  Introd.  LUI,  LViii.
+HosEÏN  (Les)(^^^;v.<i.i!),  tribu  maghrébine,
+I,  Introd.  LUI,  LViii.
 
 Hotaïya  (El),  poêle,  III,  Sgo,  note.
 
@@ -13858,20 +14328,25 @@ Idlei.ten  (Béni),  liibu,  I,  37g,  note.
 
 Idrici  (EL-),I,g3,  gg,  112,  note.  —  Les caries  géographiques  renfermées  dans son  ouvrage,  106,  note,  112,  note.
 
-Idricides  (Les).  Leur  généalogie  est  authentique, I,  46  et  suiv.  —  Pourquoi on  attaque  celte  généalogie,  5i. — Noms  des  familles  idricides  qui  habitent encore  la  ville  de  Fez,  53.  —  Quelques Zeidiya  les  regardaient  comme  imams, 4o8.
+Idricides  (Les).  Leur  généalogie  est  authentique, I,  46  et  suiv.  —  Pourquoi on  attaque  celte  généalogie,  5i. —
+Noms  des  familles  idricides  qui  habitent encore  la  ville  de  Fez,  53.  —  Quelques
+Zeidiya  les  regardaient  comme  imams, 4o8.
 
 Idri.s,  le  palriarclie,  II,  325,  note,  38i;
 
 II,  203.
 
-Idris  I",  Ibn  Abd  Allah,  I,  46  clsniv.  — Son  épée  est  encore  suspendue  au  sommet du  grand  minaret  à  Fez,  5i.  — Il  fonde  une  dynastie  dans  le  Maghreb,
+Idris  I",  Ibn  Abd  Allah,  I,  46  clsniv.  —
+Son  épée  est  encore  suspendue  au  sommet du  grand  minaret  à  Fez,  5i.  —
+Il  fonde  une  dynastie  dans  le  Maghreb,
 4o8;  II,   117.   •
 
 Idris  II,  I,  46,  5o.
 
 Idrîs  (Abou)  el-Khaulam,  I,  45i.
 
-Ifelloucen  (Ibn  Abi),  prince  mérinide, I,  Introd.  LXiii.
+Ifelloucen  (Ibn  Abi),  prince  mérinide,
+I,  Introd.  LXiii.
 
 Ifrança,  pays, I,  160.
 
@@ -13920,11 +14395,13 @@ Illustration  personnelle.  Elle  ne  se transmet  pas  en  héritage,  II,  342
 
 Imagination.  Son  siège,  I,  199.
 
-Imam.  Observations  sur  celle  dignité,  I, 384  et  suiv.  387.  —  11  peut  y  avoir deux  imams  à  la  fois,  Sgi.  —  Qualités requises  dans  un  imam,  892 ,  SgS.  — Les  imams  zeidiens,  407. —  Les  fonctions d'un  imam ,  426. —  Il  peut  léguer son  autorité,  42 7.  —  Les  imams  cachés,
+Imam.  Observations  sur  celle  dignité,  I, 384  et  suiv.  387.  —  11  peut  y  avoir deux  imams  à  la  fois,  Sgi.  —  Qualités requises  dans  un  imam,  892 ,  SgS.  —
+Les  imams  zeidiens,  407. —  Les  fonctions d'un  imam ,  426. —  Il  peut  léguer son  autorité,  42 7.  —  Les  imams  cachés,
 409.  —  Les  quatre  imams  de  la  juris-
 prudence, III,  35,  note.
 
-Imam  (L'),  titre  donné  au  philosophe Fakhr  ed-Din  er-Razi.
+Imam  (L'),  titre  donné  au  philosophe
+Fakhr  ed-Din  er-Razi.
 
 Imam  (L')  attendu,  I,  4o5,  II,  i58  et suiv.  Voyez  Mehdi.
 
@@ -13949,13 +14426,15 @@ Immeubles.  Pourquoi  certains  habitants de  villes  possèdent  beaucoup  d'im
 
 Impeccabilité,  III,  5o.
 
-Imperator.  Signification  de  ce  mol,  selon Ibn  Rhaldoun,  I,  477-
+Imperator.  Signification  de  ce  mol,  selon
+Ibn  Rhaldoun,  I,  477-
 
 Impôts.  Chez  les  premiers  musulmans  il n'y  avait  pas  un  oITicier  particulier chargé  de  percevoir  les  impôts,  II,  6.
 
 —  Ceux  qui  sont  autorisés  par  la  loi divine,  92.  —  Dans  un  empire  qui vient  de  se  fonder,  les  impôts  sont  légers, et  vice  versa,  92,  gS.  —  Ce  qui fait  accroître  le  nombre  des  impôts,
 126.  —  Recommandations  l.iiles  par
-Taher  Ibn  el-Hosein  au  sujel  de  l'impôt , i52.  —  L'aigenI  tiré  de  l'inipôl  profile ordinairenienl  au  peuple,  299,300. — On  mit  un  impôt  sur  les  chercheurs  de trésors  cachés,  336.  —  Une  tribu  s'avilit qui  consent  à  payer  l'impôt,  I,  297.
+Taher  Ibn  el-Hosein  au  sujel  de  l'impôt , i52.  —  L'aigenI  tiré  de  l'inipôl  profile ordinairenienl  au  peuple,  299,300. —
+On  mit  un  impôt  sur  les  chercheurs  de trésors  cachés,  336.  —  Une  tribu  s'avilit qui  consent  à  payer  l'impôt,  I,  297.
 
 —  Voyez  Redevances.
 Improbation,  terme  de  droit,  I,  Inlrod.
@@ -13996,7 +14475,10 @@ Institdtedrs  (Le  premier  des),  III,  ia6,
 
 I  37,  a3  I.
 
-Instruction  primaire.  Divers  systèmes d'enseignement  se  Irouvenl  dans  les pays  musulmans,  III,  a85  et  suiv.  — L'enseignement  dans  le  Maghreb,  a86, 387,  a88;  en  Ifrîkiya,  387,  a88;  en Orient,  ibid.  —  L'enseignement  du  Coran dans  ces  pays ,  a88.  —  Système d'enseignement  proposé  par  Abou  Bekr Ibn  el-Arebi,  389,  290.  —  Pourquoi l'enseignement  commence  par  le  Coran, 390.  —  Trop  de  sévérité  dans l'enseignement  nuit  au  progrès  de  l'élève, 290  et  suiv.  —  Voyez  Enseignement.
+Instruction  primaire.  Divers  systèmes d'enseignement  se  Irouvenl  dans  les pays  musulmans,  III,  a85  et  suiv.  —
+L'enseignement  dans  le  Maghreb,  a86, 387,  a88;  en  Ifrîkiya,  387,  a88;  en
+Orient,  ibid.  —  L'enseignement  du  Coran dans  ces  pays ,  a88.  —  Système d'enseignement  proposé  par  Abou  Bekr
+Ibn  el-Arebi,  389,  290.  —  Pourquoi l'enseignement  commence  par  le  Coran, 390.  —  Trop  de  sévérité  dans l'enseignement  nuit  au  progrès  de  l'élève, 290  et  suiv.  —  Voyez  Enseignement.
 
 Instructions  politiques  adressées  par
 Taher  Ibn  el-Hocein  à  son  fils  Abd
@@ -14131,7 +14613,8 @@ Jabn,  ville,  I,  iSg.
 
 Jaunes  et  blanches,  pièces  d'or  et  pièces d'argent,  I,  4 16.
 
-Jérusalem,  I,  iSa.  —  Prise  de  celte  ville par  Nabuchodonosor,  II,  265,  cl  par Titus,  266: — Sa  prise  par  les  Francs  et ensuite  par  Saladin,  268.  —  Le  temple de  celle  ville,  267  et  suiv.
+Jérusalem,  I,  iSa.  —  Prise  de  celte  ville par  Nabuchodonosor,  II,  265,  cl  par
+Titus,  266: — Sa  prise  par  les  Francs  et ensuite  par  Saladin,  268.  —  Le  temple de  celle  ville,  267  et  suiv.
 
 Jérusalem  et  la  Mecque.  Laquelle  de
 ces  villes  est  la  plus  ancienne?  II,  268,
@@ -14166,9 +14649,11 @@ D'IBN  KHALDOUN.
 
 JoRiscoNsoLTEs.Cesont  les  jurisconsultes qui  fixent  les  limites  que  le  souverain ne  saurait  dépasser  dans  l'application de  la  loi  et  dans  l'emploi  des  deniers publics.  H,  3.
 
-Jdrisprudence.  Chapitre  sur  celle  science, III,  1.  —  Elle  se  partagea  en  deux voies,  celle  de  la  déduction  analogique et  celle  de  la  tradition,  3  elsuiv.  —  Ce
+Jdrisprudence.  Chapitre  sur  celle  science,
+III,  1.  —  Elle  se  partagea  en  deux voies,  celle  de  la  déduction  analogique et  celle  de  la  tradition,  3  elsuiv.  —  Ce
 
-qu'on  entend  par  cette  science,  i5.  — Cliapitre  sur  les  bases  de  la  jurisprudence, 2  5,  27.
+qu'on  entend  par  cette  science,  i5.  —
+Cliapitre  sur  les  bases  de  la  jurisprudence, 2  5,  27.
 
 Justice.  Abus  commis  au  Caire  dans  l'administration de  la  justice,  I,  Inlrod.
 Lxxvi  et  suiv.
@@ -14289,11 +14774,20 @@ Khalat,  ville,  I,  i55.
 
 Khaldoun  (Les).  Histoire  de  cette  famille, I,  Introd.  VI  et  suiv.  —  Observations sur  ce  nom,  vu,  note.
 
-Khaldoon  (Ibn)  Abou  Zeïd  Abd  er-Rah-MAN.  Son  autobiographie,  I,  Introd.  vi et  suiv.  —  Histoire  de  sa  famille,  ibid. —  Ses  aïeux  en  Espagne,  ix.  —  Ses aïeux  en  Ifrîkiya ,  xiii.  —  Son  éducation ,  XIX  et  suiv.  —  Ses  frères ,  xxii , note.  —  II  est  nommé  écrivain  de  Yalama  à  Tunis,  et  devient  ensuite  secrétaire du  sultan  mérinide  Abou  Einan , XXX.  —  Il  est  disgracié ,  xxxv.  —  Il  entre au  service  du  sultan  mérinide  Abou Salem,  comme  secrétaire  d'état  et  directeur de  la  chancellerie,  xxxvi.  —  Il  se rend  en  Espagne,  xliii.  —  Il  débarque à  Bougie  et  devient  premier  ministre d'Abou  Abd  Allah  Mohammed  le  Hafside,  \Lvi.  —  Il  entre  au  service  d'Abou  Hammou,  sultan  de  Tlemcen, XLix.  —  Il  embrasse  le  parti  d'Abd  el-Azîz,  sultan  mérinide,  lvi.  —  Il  rentre
+Khaldoon  (Ibn)  Abou  Zeïd  Abd  er-Rah-
+MAN.  Son  autobiographie,  I,  Introd.  vi et  suiv.  —  Histoire  de  sa  famille,  ibid. —  Ses  aïeux  en  Espagne,  ix.  —  Ses aïeux  en  Ifrîkiya ,  xiii.  —  Son  éducation ,  XIX  et  suiv.  —  Ses  frères ,  xxii , note.  —  II  est  nommé  écrivain  de  Yalama  à  Tunis,  et  devient  ensuite  secrétaire du  sultan  mérinide  Abou  Einan ,
+XXX.  —  Il  est  disgracié ,  xxxv.  —  Il  entre au  service  du  sultan  mérinide  Abou
+Salem,  comme  secrétaire  d'état  et  directeur de  la  chancellerie,  xxxvi.  —  Il  se rend  en  Espagne,  xliii.  —  Il  débarque à  Bougie  et  devient  premier  ministre d'Abou  Abd  Allah  Mohammed  le  Hafside,  \Lvi.  —  Il  entre  au  service  d'Abou  Hammou,  sultan  de  Tlemcen,
+XLix.  —  Il  embrasse  le  parti  d'Abd  el-
+Azîz,  sultan  mérinide,  lvi.  —  Il  rentre
 
-dans  le  Maghreb  el-Acsa,  lxi.  —  Il  fait un  second  voyage  en  Espagne,  retourne à  Tlemcen  et  va  ensuite  demeurer parmi  les  Aoulad  Arîf,  lxv.  —  Il  rentre à  Tunis  et  s'y  fixe,  lxvii.  —  11  .se  rend en  Orient  et  devient  grand  cadi  malekite  du  Caire,  lxxii.  —  Il  fait  le  pèlerinage, Lxxxi.  —  11  est  destitué  de  la place  de  cadi  et  renommé  à  cette  place, Lxxxii  et  suiv.  —  Il  se  rend  à  Damas avec  le  sultan  d'Egypte  El-Melek  en-Nacer  Feredj,  lxxxiv  et  suiv.  —  Son entrevue  avec  Tamerlan  (Timour) ,  lxxxv et  suiv.  —  Il  rentre  an  Caire,  est  nommé cadi,  est  destitué  à  plusieurs  reprises  et meurt  dans  cette  ville,  xcii  et  suiv.  — Son  caraclère,  xciii. —  Liste  de  ses  premiers ouvrages,  xciv. —  Notice  de  son histoire  universelle  et  de  ses  prolégomènes, xcv  et  suiv.  —  Additions  qu'il  a faites  à  son  ouvrage ,  1 ,  11.  —  Il  eut  d'abord l'intention  de  se  borner  à  l'histoire du  Maghreb,  I,  67.  —  Son  mépris  pour les  gens  de  loi ,  1 48 ,  note.
+dans  le  Maghreb  el-Acsa,  lxi.  —  Il  fait un  second  voyage  en  Espagne,  retourne à  Tlemcen  et  va  ensuite  demeurer parmi  les  Aoulad  Arîf,  lxv.  —  Il  rentre à  Tunis  et  s'y  fixe,  lxvii.  —  11  .se  rend en  Orient  et  devient  grand  cadi  malekite  du  Caire,  lxxii.  —  Il  fait  le  pèlerinage, Lxxxi.  —  11  est  destitué  de  la place  de  cadi  et  renommé  à  cette  place,
+Lxxxii  et  suiv.  —  Il  se  rend  à  Damas avec  le  sultan  d'Egypte  El-Melek  en-
+Nacer  Feredj,  lxxxiv  et  suiv.  —  Son entrevue  avec  Tamerlan  (Timour) ,  lxxxv et  suiv.  —  Il  rentre  an  Caire,  est  nommé cadi,  est  destitué  à  plusieurs  reprises  et meurt  dans  cette  ville,  xcii  et  suiv.  —
+Son  caraclère,  xciii. —  Liste  de  ses  premiers ouvrages,  xciv. —  Notice  de  son histoire  universelle  et  de  ses  prolégomènes, xcv  et  suiv.  —  Additions  qu'il  a faites  à  son  ouvrage ,  1 ,  11.  —  Il  eut  d'abord l'intention  de  se  borner  à  l'histoire du  Maghreb,  I,  67.  —  Son  mépris  pour les  gens  de  loi ,  1 48 ,  note.
 
-Khaldoon  (  El-Hacen  Ibn  Mohammed  Ibn  ), I,  Introd.  XV.
+Khaldoon  (  El-Hacen  Ibn  Mohammed  Ibn  ),
+I,  Introd.  XV.
 
 Khaldoun  (Khaled  Ibn),  I,  Introd.  ix  et suiv.
 
@@ -14362,7 +14856,8 @@ Khalil  Ibn  Ahmed.  Ses  travaujc  sur  la grammaire  et  la  lexicographie ,  
 
 Khalil  (Abod),  tradilionniste.  II,  168, note.
 
-Khallal  (Aboo  Selma  el-),  partisan  des Abbacides,  I,  407.
+Khallal  (Aboo  Selma  el-),  partisan  des
+Abbacides,  I,  407.
 
 Kha.mr.  Signification  de  ce  terme,  III,  39 , 320,  Sa I.
 
@@ -14398,7 +14893,11 @@ Khatîb  (Le),  historien  de  Baghdad,  II, 339,  note
 Khatîb  (Ibn  el-).  Voyez  Fakhr  ed-Dîn erHazi.
 
 Khatîb  (Ibn  el-),  le  vizir  es|)agnol ,  1,  In-
-trod.  XLiii.  —  Il  devient  jaloux  d'ibn Khaldoun,  xlv.  —  Il  abandonne  son poste  et  passe  en  Afrique,  lxiii.  —  Sa mort,  Lxvi,  note.  —  Sa  biographie  par El-Maccari,  xciv,  note.  —  Son  talent comme  écrivain,  III,  358.  —  Conversalion  d'Ibn  Kliaidoun  avec  lui,  089.  — Poème  de  sa  composition ,  433  et  suiv. —  Son  mérite  comme  prosateur  et comme  poète,  44o.
+trod.  XLiii.  —  Il  devient  jaloux  d'ibn
+Khaldoun,  xlv.  —  Il  abandonne  son poste  et  passe  en  Afrique,  lxiii.  —  Sa mort,  Lxvi,  note.  —  Sa  biographie  par
+El-Maccari,  xciv,  note.  —  Son  talent comme  écrivain,  III,  358.  —  Conversalion  d'Ibn  Kliaidoun  avec  lui,  089.  —
+Poème  de  sa  composition ,  433  et  suiv.
+—  Son  mérite  comme  prosateur  et comme  poète,  44o.
 
 Khatt  (El-),  pays,  I,  i33.
 
@@ -14408,7 +14907,8 @@ Khauw.vz  (Ibn), III, docteur malekile,  i5.
 
 KuAZEN  (  El  ) ,  malhémalicien  et  astronome, I,  111.
 
-Khazen-dar,  trésorier  privé  du  sultan  des Turcs  mamlouks,  II,  35.
+Khazen-dar,  trésorier  privé  du  sultan  des
+Turcs  mamlouks,  II,  35.
 
 528
 
@@ -14429,7 +14929,8 @@ Khazeb    (Béni),   famille   zénalienne,   I,
 293,  note.
 Khazer  (Ibn),  poète  de  Bougie,  III,  433.
 Khazrodn,  ville,  I,  147.
-KnAZROtiN  (Béni),  famille  de  Tripoli  d'Afrique, II,  42.
+KnAZROtiN  (Béni),  famille  de  Tripoli  d'A-
+frique, II,  42.
 Khefchakh,  peuple,  I,  i63.
 Kheïthema  (Ibn  Abi),  traditionniste,  II,
 
@@ -14521,7 +15022,8 @@ KiBRiYA  (Ibn  el-)  ,  II,  232.
 RiPTCHAC  (Les),  peuple,  I,  i63,  167.
 RiTAB  (El-),  la  grammaire  de  Sibaouaïh,
 
-III,  272  ,  3i  1,  347- RiTAB  el-Aghani,  III,  33o.  —  Éloge  de
+III,  272  ,  3i  1,  347-
+RiTAB  el-Aghani,  III,  33o.  —  Éloge  de
 
 ce  livre,  33 1.  —  Observations  sur  ce
 
@@ -14576,11 +15078,13 @@ Koufa,  II,  273.  —  Ecole  de  Koiifa,  III.
 KoumsTAN  (Le),pay8, 1,  i3^.
 Ksoun,  bourgades  du  désert  africain,  I,
 
-1 15,  noie, Kurdes  (Les),  I,  i33.
+1 15,  noie,
+Kurdes  (Les),  I,  i33.
 
 Ladekiïa  (El-),  ville,  I,  iZi2.
 
-Laojîn  (Le  cheikh),  oQîcier  mamlouk,  I, Introd.  Lxxxv.
+Laojîn  (Le  cheikh),  oQîcier  mamlouk,  I,
+Introd.  Lxxxv.
 
 Lahîah  (Ibn),  cadi  el  Iraditionniste,  II, 179,  note,  180,  i85.
 
@@ -14594,17 +15098,23 @@ Lamta  (Les),  peuple,  I,  112.
 
 Langage.  La  lacullé  du  langage  s'acquiert comme  celle  des  arts,  III,  33 1  et  suiv.
 
-Langue  arabe  (La).  Elle  s'altéra  di'  plus en  plus  pendant  le  dtclin  du  khalifat, II,  10.  —  Elle  .se  corrompl  dans  les villes ,  3 1 7,  3 1 8.  —  Les  quatre  science.'; fondamentales  de  celte  langue,  III,
+Langue  arabe  (La).  Elle  s'altéra  di'  plus en  plus  pendant  le  dtclin  du  khalifat,
+II,  10.  —  Elle  .se  corrompl  dans  les villes ,  3 1 7,  3 1 8.  —  Les  quatre  science.'; fondamentales  de  celte  langue,  III,
 307.  —  Les  qualités  et  la  prééminence
-de  la  langue  arabe,  3o8.  —  Elle  s'altéra quand  les  Arabes  se  mêlèrent  aux Prolt'.gomènes.  —  m.
+de  la  langue  arabe,  3o8.  —  Elle  s'altéra quand  les  Arabes  se  mêlèrent  aux
+Prolt'.gomènes.  —  m.
 
 peuples  étrangers ,  Sog.  —  Sa  concision ;  parole  de  Mohammed  à  ce  sujet ,
 309.  —  Elle  s'est  altérée  chez  les  tri-
-bus arabes,  333.  —  Indication  des Iribus  qui  la  parlent  le  mietix,  ibid.  — La  langue  actuelle  des  Arabes  bédouins forme  un  idiome  spécial,  334  et  suiv. —  Caractère  distinctif  de  la  langue arabe,  32/i,  334  et  suiv.  —  A  quoi elle  doit  sa  concision,  335.  —  La  langue arabe  actuelle  a  remplacé  l'emploi  des désinences  grammaticales  par  d'autres procédés,  336.  —  Celle  des  Arabes  domiciliés est  un  idiome  sui  generis,  3^2  , 343 .  —  Comment  cet  idiome  s'est  formé, ibid.  —  Comment  il  faut  apprendre  l'arabe, 343  et  suiv.  349,  35o.  —  Les  habitants de  l'Espagne  acquièrent  très-facilement la  faculté  de  biçn  écrire  en arabe,  356.  —  La  faculté  de  le  bien parler  se  conserva  en  Orient  jusqu'à  la 6-T
+bus arabes,  333.  —  Indication  des
+Iribus  qui  la  parlent  le  mietix,  ibid.  —
+La  langue  actuelle  des  Arabes  bédouins forme  un  idiome  spécial,  334  et  suiv. —  Caractère  distinctif  de  la  langue arabe,  32/i,  334  et  suiv.  —  A  quoi elle  doit  sa  concision,  335.  —  La  langue arabe  actuelle  a  remplacé  l'emploi  des désinences  grammaticales  par  d'autres procédés,  336.  —  Celle  des  Arabes  domiciliés est  un  idiome  sui  generis,  3^2  , 343 .  —  Comment  cet  idiome  s'est  formé, ibid.  —  Comment  il  faut  apprendre  l'arabe, 343  et  suiv.  349,  35o.  —  Les  habitants de  l'Espagne  acquièrent  très-facilement la  faculté  de  biçn  écrire  en arabe,  356.  —  La  faculté  de  le  bien parler  se  conserva  en  Orient  jusqu'à  la 6-T
 
 5;io
 
-cliule  (lu  kholifat,  358,  Sôg.  —  Celle langue  est  très-corrompue  dans  la  Maurilonie,  358.  —  Elle  s'alléra  beaucoup en  Orient  sous  les  Deïlemileset  les  Seldjoukides,  359-  —  Comment  il  faut  s'y jirendre  pour  acquérir  le  langage  de Moder  et  pour  s'en  servir  avec  élégance , 343,  384.  —  Le  langage  des  Arabes musulmans  est  supérieur  à  celui  des Arabes  antéislamites ,  390 ,  Sg  1 .  —  L'arabe élait,  pour  les  souverains  qui  remplacèrent les  Abbacides,  comme  une langue  étrangère,  4o3.  —  Peuples  chez lesquels  la  langue  arabe  a  subi  des  altérations, 4o3.
+cliule  (lu  kholifat,  358,  Sôg.  —  Celle langue  est  très-corrompue  dans  la  Maurilonie,  358.  —  Elle  s'alléra  beaucoup en  Orient  sous  les  Deïlemileset  les  Seldjoukides,  359-  —  Comment  il  faut  s'y jirendre  pour  acquérir  le  langage  de
+Moder  et  pour  s'en  servir  avec  élégance , 343,  384.  —  Le  langage  des  Arabes musulmans  est  supérieur  à  celui  des
+Arabes  antéislamites ,  390 ,  Sg  1 .  —  L'arabe élait,  pour  les  souverains  qui  remplacèrent les  Abbacides,  comme  une langue  étrangère,  4o3.  —  Peuples  chez lesquels  la  langue  arabe  a  subi  des  altérations, 4o3.
 
 Langue  arabe  vulgaire  (La).  Plusieurs formes  de  cet  idiome  se  trouvent  employées dans  des  poèmes  du  v*  siècle, m,  A06,  4i3,  noie.
 
@@ -14687,20 +15197,25 @@ III,  1.57.
 
 LiECTENANCE.  Signilication  de  ce  ternie coranique,  II,  4a9-
 
-LiHYANi  (Ibn  EL-),  souverain  liafside,  I, Introd.  XVII.  —  Ce  qui  lui  arriva  quand il  se  réfugia  en  Egyple,  II,  io4.  — Prédiction  dans  laquelle  il  est  désigné ,
+LiHYANi  (Ibn  EL-),  souverain  liafside,  I,
+Introd.  XVII.  —  Ce  qui  lui  arriva  quand il  se  réfugia  en  Egyple,  II,  io4.  —
+Prédiction  dans  laquelle  il  est  désigné ,
 229.
 
 Littérature,  III,  328  et  suiv.
 
 Livre  de  Roger,  I,  98,  99.
 
-Livres.  Destruction  des  livres  à  Baghdad par  les  Taitars,  II.  225.  —  Incorrection des  livres  transcrits  dans  la  Mauritanie, 4o2 ,  409.  —  Manière  de  rétablir  le texte  d'un  livre,  407,  4o8,  409.  —  Livres persans  détruits  par  l'ordre  d'Omar, III,  125.  —  Livres  grecs  traduits  par l'ordre  d'El-Mansour,  1 26.
+Livres.  Destruction  des  livres  à  Baghdad par  les  Taitars,  II.  225.  —  Incorrection des  livres  transcrits  dans  la  Mauritanie, 4o2 ,  409.  —  Manière  de  rétablir  le texte  d'un  livre,  407,  4o8,  409.  —  Livres persans  détruits  par  l'ordre  d'Omar,
+III,  125.  —  Livres  grecs  traduits  par l'ordre  d'El-Mansour,  1 26.
 
 Livres  de  l'empire.  Ce  qu'ils  étaient,  II,
 
 225.
 
-Livres  saints.  Aucun  peuple  n'a  altéré le  texte  de  ses  livres  saints,  I,  18.  — Tous  les  livres  saints,  à  l'exception  du Coran,  furent  communiqués  aux  prophètes, sous  la  forme  d'idées,  I,  195.
+Livres  saints.  Aucun  peuple  n'a  altéré le  texte  de  ses  livres  saints,  I,  18.  —
+Tous  les  livres  saints,  à  l'exception  du
+Coran,  furent  communiqués  aux  prophètes, sous  la  forme  d'idées,  I,  195.
 
 Livres  scientifiques.  Ceux  des  peuples étrangers  périrent  chez  les  Arabes , faute  de  soins,  III,  3o4,  3o5.  —  Les livres  scienlifiques  de  la  Perse  furent détruits  par  l'ordre  du  khalife  Oraar,
 
@@ -14709,7 +15224,11 @@ LoCMAN,  III,    125.
 
 LoGHA  (*«i),  la  lexicologie, III, 3o8,  3i3 et  suiv
 
-Logique  (La).  Introduction  de  cet  art chez  les  musulmans,  III,  60.  —  Le système  moderne  de  la  logique,  61.  — Utilité  delà  logique,  122.  —  Chapitre sur  la  logique,  149  et  suiv.  —  Opinions des  scolasliques  modernes  relativement à  la  logique,  i56.  —  Son  étude  fut condamnée  par  les  anciens  musulmans  , et  autorisée  ensuite  par  l'exemple  d'Kl-Ghazzali  et  de  l'imam  Ibn  el-Khatîb. 1 56 ,  1 60.  —  Les  théologiens  .scolastiques  ayant  un  système  à  eux,  i56, ib-j,  modulèrent  l'ancien  système  d«  la logique,  i58  et  suiv.  —  Ce  fut  Aristote qui  construisit  ce  système,  23 1.  —  La logique  représente  la  marche  de  la  faculté réfléchissante,  279.  —  Comme elle  est  une  production  artificielle,  on peut  ordinairement  s'en  passer,  280.  — Elle  n'est  pas  infaillible,  296.
+Logique  (La).  Introduction  de  cet  art chez  les  musulmans,  III,  60.  —  Le système  moderne  de  la  logique,  61.  —
+Utilité  delà  logique,  122.  —  Chapitre sur  la  logique,  149  et  suiv.  —  Opinions des  scolasliques  modernes  relativement à  la  logique,  i56.  —  Son  étude  fut condamnée  par  les  anciens  musulmans  , et  autorisée  ensuite  par  l'exemple  d'Kl-
+Ghazzali  et  de  l'imam  Ibn  el-Khatîb.
+1 56 ,  1 60.  —  Les  théologiens  .scolastiques  ayant  un  système  à  eux,  i56, ib-j,  modulèrent  l'ancien  système  d«  la logique,  i58  et  suiv.  —  Ce  fut  Aristote qui  construisit  ce  système,  23 1.  —  La logique  représente  la  marche  de  la  faculté réfléchissante,  279.  —  Comme elle  est  une  production  artificielle,  on peut  ordinairement  s'en  passer,  280.  —
+Elle  n'est  pas  infaillible,  296.
 
 LoHRENKA,  pays,  I,  160.
 
@@ -14767,12 +15286,14 @@ Mabed,  musicien,  II,  420,  note.
 
 Mabed  el-Djohexi,  Motazelite ,  III,  71.
 
-Macam  ,  endroit  dans  ie  temple  de  )a Mecque,  II,  1  68.
+Macam  ,  endroit  dans  ie  temple  de  )a
+Mecque,  II,  1  68.
 
 Maçaï  (Mesaoud  Ibn),  vizir,  1,  lulrod.
 XXXVII,  note,  lxiv.
 
-Macahat,  ouvrage  d'EI-Heroui  le  soufi , III,  io3.
+Macahat,  ouvrage  d'EI-Heroui  le  soufi ,
+III,  io3.
 
 Macadcas  (El),  II,  54-
 
@@ -14786,7 +15307,8 @@ Mâcher  (Abou),  astronome,  II,  220, note.
 
 Machines.  Leur  emploi  dans  l'arcliilecture,  II,  242.  375,  376.
 
-Macrîzi  (El-).  Ce  qu'il  dit  au  sujet  des dépêches  expédiées  par  le  khalife  de Baglidad  aux  émirs  de  l'Afrique  relativement aux  Falemides ,  1 ,  45,  note.
+Macrîzi  (El-).  Ce  qu'il  dit  au  sujet  des dépêches  expédiées  par  le  khalife  de
+Baglidad  aux  émirs  de  l'Afrique  relativement aux  Falemides ,  1 ,  45,  note.
 
 Macsoura  (La),  place  qu'occupe  le  khalife dans  la  mosquée,  II,  71  et  suiv.
 
@@ -14796,7 +15318,8 @@ Madi-Kereb,  I,  363,  note.
 
 Madja  (Ibn)  ,  Iradilionniste,  II,  lôg, noie.
 
-Madjichoun  (Ibn  el-),  docteur  malekite, III,  18,  note.
+Madjichoun  (Ibn  el-),  docteur  malekite,
+III,  18,  note.
 
 Madjouci  (El-)  ,  médecin,  III,  i63.
 
@@ -14822,19 +15345,22 @@ Maghrebi,  espèce  de  dirhem,  II,  57.
 
 Magiciens  (Les).  Ceux  de  Pharaon,  III, 1 84.  —  Le  magicien ,  le  saint  et  le  prophète ont  chacun  une  manière  particulière d'opérer  leurs  prodiges,  196, 197  et  suiv.
 
-Magie  (La).  Comment  les  philosophes  distinguent un  miracle  d'un  acte  de  magie, I,  193-,  111,  182,  186.  —  Chapitre sur  la  magie ,  171.  —  La  magie  el la  confection  des  talismans  sont  condamnées par  les  lois  de  divers  peuples, 1  7 1 ,  et  par  la  loi  divine ,  1 85 .  —  Il  y  a trois  sortes  de  magie,  174,  175.  — Preuve  de  sa  réalité,  176. —  La  pra-
+Magie  (La).  Comment  les  philosophes  distinguent un  miracle  d'un  acte  de  magie, I,  193-,  111,  182,  186.  —  Chapitre sur  la  magie ,  171.  —  La  magie  el la  confection  des  talismans  sont  condamnées par  les  lois  de  divers  peuples, 1  7 1 ,  et  par  la  loi  divine ,  1 85 .  —  Il  y  a trois  sortes  de  magie,  174,  175.  —
+Preuve  de  sa  réalité,  176. —  La  pra-
 
 D'IBN  KHALDOUN.
 
 533
 
-tique  de  la  magie ,  177,  17-8.  —  Les  philosophes metlent  une  distinction  entre elle  et  l'art 'talismanique,  18a,  i83. — Comment  on  peut  distinguer  entre  les prodiges  opérés  par  un  magicien  et  les miracles  faits  par  un  prophète,  i83,
+tique  de  la  magie ,  177,  17-8.  —  Les  philosophes metlent  une  distinction  entre elle  et  l'art 'talismanique,  18a,  i83. —
+Comment  on  peut  distinguer  entre  les prodiges  opérés  par  un  magicien  et  les miracles  faits  par  un  prophète,  i83,
 186.  —  Aucun  effet  de  la  magie  ne  peut
 résister  à  un  miracle,  184.  —  La  faculté de  la  magie  est  innée ,  mais  elle  ne  passe de  la  puissance  à  l'acte  qu'au  moyiin d'exercices  préparatoires,  197.  —  Puissance de  la  magie,  aaG.
 
 Magistrats  du  Caire.  Leurs  prévarications, 1,  Introd.  Lxxiv.  et  suiv.
 
-Magog  (Le  pays  des),  I,  i63,  j64.  — Voyez  Yadjoddj.
+Magog  (Le  pays  des),  I,  i63,  j64.  —
+Voyez  Yadjoddj.
 
 Mahan  (Ibn).  Voyez  Ibhahim  el-Mauceli.
 
@@ -14884,9 +15410,12 @@ Malaga,  ville,  I ,  i3g.
 
 Malatiya,  ville,  I,  i/i3.
 
-Malek  Ibn  Anes, l'imam,  1, 32,  note.  —  Il fut  maltraité  à  cause  de  son  opinion  au sujet  du  serment  d'allégeance,  4s5.  — Date  de  sa  mort ,  II ,  1 6 1 ,  note.  —  Source de  sa  doctrine,  III,  6.  —  Indication  des pays  où  cette  doctrine  a  été  reçue ,  1 3 ,
+Malek  Ibn  Anes, l'imam,  1, 32,  note.  —  Il fut  maltraité  à  cause  de  son  opinion  au sujet  du  serment  d'allégeance,  4s5.  —
+Date  de  sa  mort ,  II ,  1 6 1 ,  note.  —  Source de  sa  doctrine,  III,  6.  —  Indication  des pays  où  cette  doctrine  a  été  reçue ,  1 3 ,
 14.  —  Pourquoi  sa  doctrine  fut  acceptée
-dans  le  Maghreb  et  en  Espagne,  i^.  — Ses  disciples  en  Irac,  1 5.  —  Dans  le  rite de  cet  imam  il  y  a  trois  écoles,  t8.  — Son  opinion  au  sujet  du  terme  >e  poser, en  parlant  de  Dieu,  76.
+dans  le  Maghreb  et  en  Espagne,  i^.  —
+Ses  disciples  en  Irac,  1 5.  —  Dans  le  rite de  cet  imam  il  y  a  trois  écoles,  t8.  —
+Son  opinion  au  sujet  du  terme  >e  poser, en  parlant  de  Dieu,  76.
 
 Malek  Ibn  Woheib  ,  1 ,  247,  note.  —  Dans cette  note  il  y  a  une  grave  erreur,  III, /»67.
 
@@ -14910,7 +15439,8 @@ Mamoun  (El-),  le  khalife  abbacide.  Son aventure  avec  Bouran,  I,  38.  �
 
 PROLÉGOMÈNES
 
-Htiques  adressées  par  Talier  Ibn  el-Hosein  à  son  fils,  II,  167.  —  Il  persécuta les  docteurs  qui  regardaient  le  Coran comme  incréé,  III,  11,  note.  —  Il professa  la  doctrine  de  la  création  du Coran ,  67,  note.  —  Il  fit  traduire  les  livres scientifiques  des  Grecs,  la-.
+Htiques  adressées  par  Talier  Ibn  el-Hosein  à  son  fils,  II,  167.  —  Il  persécuta les  docteurs  qui  regardaient  le  Coran comme  incréé,  III,  11,  note.  —  Il professa  la  doctrine  de  la  création  du
+Coran ,  67,  note.  —  Il  fit  traduire  les  livres scientifiques  des  Grecs,  la-.
 
 Manbedj,  ville,  I,  i43.
 
@@ -14926,13 +15456,15 @@ Mansour,  souverain  de  Bougie,  II,  58.
 
 Mansodr  (El-),  le  klialife  abbacide.  Son savoir  et  sa  piété,  I,  Sa.  —  Sa  lésinerie
 33.  —  Son  opinion  des  souverains
-omeîadcs,  4a '•  —  H  fit  demander  au roi  des  Grecs  les  ouvrages  qui  traitent (les  mathématiques,  III,  126.
+omeîadcs,  4a '•  —  H  fit  demander  au roi  des  Grecs  les  ouvrages  qui  traitent
+(les  mathématiques,  III,  126.
 
 Mansocr  (El-).  Voyez  Amer  (Ibn-Abi).
 
 Mansour  en-Nomeïri,  poète,  III,  897, note.
 
-Mansour  Ibn  Soleïhan,  prince  mérinide, I,  Inlrod.  XXXVI,  note.
+Mansour  Ibn  Soleïhan,  prince  mérinide,
+I,  Inlrod.  XXXVI,  note.
 
 Mansour  (Yacoub  el-),  souverain  almoliade.  II,  44.45.
 
@@ -14943,7 +15475,8 @@ universelle,  I,  Inlrod.  cm  et  suiv.    .
 
 Maouerdi  (El-),  I,  446,  note;  II,  4-
 
-Maouwaz  (Ibn  el-),  docteur  malekite, III,  11,  note.
+Maouwaz  (Ibn  el-),  docteur  malekite,
+III,  11,  note.
 
 Marc,  l'évangéliste,  I,  474-
 
@@ -14988,9 +15521,11 @@ Maucel  (El-),  ville,  I,  i45.
 
 Mauceli  (El-).  Voyez  Ibrahim.
 
-Mauceli  (Abou  Yala  el-),  traditionniste, II,  47  a  ,  note.
+Mauceli  (Abou  Yala  el-),  traditionniste,
+II,  47  a  ,  note.
 
-Mauritanie.  Ce  pays  fut  envahi,  dit-on, par  les  arabes  de  l'Yémen,  I,  3o3.  — Voyez  Maghreb.
+Mauritanie.  Ce  pays  fut  envahi,  dit-on, par  les  arabes  de  l'Yémen,  I,  3o3.  —
+Voyez  Maghreb.
 
 D'IBN  KHALDOUN.
 
@@ -15035,13 +15570,15 @@ Mboina  ten-Nahhas.  ville  fabuleu.se,  I,
 
 Mkdina  Salem,  I,  iSg,  i4o.
 
-Médine,  1.  ia3. —  Leleniple  de  celte  ville, II,  269  et  suiv.  —  La  coutume  de  Médine (en  jurisprudence),  III,  6,  i4.
+Médine,  1.  ia3. —  Leleniple  de  celte  ville,
+II,  269  et  suiv.  —  La  coutume  de  Médine (en  jurisprudence),  III,  6,  i4.
 
 Medîni  (Ali  Ibn  el),  Iraditionnisle ,  H, 181,  note.
 
 Méditerranée  (La).  Sa  longueur,  1,  93.
 
-—  Indication  des  peuples  qui  avaient été  maîtres  de  cette  mer,  II,  38.  — Les  musulmans  y  établirent  leur  domination ,  42.  —  Les  chrétiens  ensuite s'en  rendirent  maîtres  et  s'emparèrent des  côtes  de  la  Sjrie,  ihid.  —  La  flotte du  roi  Roger  s'empara  de  Tripoli  el d'autres  villes  de  l'Afrique,  ibid..
+—  Indication  des  peuples  qui  avaient été  maîtres  de  cette  mer,  II,  38.  —
+Les  musulmans  y  établirent  leur  domination ,  42.  —  Les  chrétiens  ensuite s'en  rendirent  maîtres  et  s'emparèrent des  côtes  de  la  Sjrie,  ihid.  —  La  flotte du  roi  Roger  s'empara  de  Tripoli  el d'autres  villes  de  l'Afrique,  ibid..
 
 Medjbouda.  Signiiicalicii  de  ce  ternie,
 11,80.
@@ -15054,7 +15591,9 @@ Mehdi  ^El-)  Obeïd Allah,  le  F'ateniide,  I, 409;  II,  a  16.
 
 Mehdi  (Mohammed  el-),  11,  194
 
-Mehdi  (Le),  I,  4o5,  407,  4io. —  Examen des  traditions  qui  se  rapportent  au Mehdi,  II,  i58  el  suiv.  —  H  y  «  de.". docteurs  qui  croient  qu'il  n'y  aura  pas de  Mehdi,  188.  —  Opinions  des  souiis au  sujet  tlu  Mehdi ,  1 90.  —  Voyez  Fatemide  attendu.
+Mehdi  (Le),  I,  4o5,  407,  4io. —  Examen des  traditions  qui  se  rapportent  au
+Mehdi,  II,  i58  el  suiv.  —  H  y  «  de.".
+docteurs  qui  croient  qu'il  n'y  aura  pas de  Mehdi,  188.  —  Opinions  des  souiis au  sujet  tlu  Mehdi ,  1 90.  —  Voyez  Fatemide  attendu.
 
 Mehdi  (Le)  des  Almohades.  Réfutation des  calomnies  dirigées  contre  lui ,  1 ,  53  , et  suiv.  — Son  origine,  55,  56,  280:
 II,  67;  111,  43a,  note.
@@ -15101,12 +15640,14 @@ LXXXIV  et  suiv.
 
 PROLEGOMENES
 
-Melili  (Abou  'l-Hacen  el-),  cadi  de  Fez, Il,35i.
+Melili  (Abou  'l-Hacen  el-),  cadi  de  Fez,
+Il,35i.
 
 Melli  ,  pays ,  1 ,  1 1 4 ,  noie.  —  Epoque  de ia  conversion  des  habitants  de  Melli  à
 l'islamisme,  I,   169.
 
-MÉMOiBE  (La).  Nature  de  celte  faculté, I,  199,  200. —  Son  siège,  200.
+MÉMOiBE  (La).  Nature  de  celte  faculté,
+I,  199,  200. —  Son  siège,  200.
 
 Menazil  es-Saïrin,  traité  de  soufisme, m,  io3,  note.
 
@@ -15119,13 +15660,16 @@ MÉNÉLADS,  mathématicien  grec,  II,  878;
 
 Menn  ,  poids  ,  I,  352.
 
-Mensonges  DANS  l'histoire.  Leurs  causes, I,  71  et  suiv.
+Mensonges  DANS  l'histoire.  Leurs  causes,
+I,  71  et  suiv.
 
 Menuiserie  ornementale,  11,  377.
 
 Meqoinez,  I,  126.
 
-Mer  (La)  Abyssinienne,!,  96;  —  de  Chine, 96;  —  de  Colzom,  96;  —  de  Djordjan,  97;  —  Environnante,  91,  93, i/io,  lAg,  159  ;  —  de  Fars,  96,  I24, i33;  —  de  l'Inde,  96,  118,  119, 1 20  ;  —  Romaine,  gS,  i38,  i53,  et  II, 38;  —  Syrienne,  I,  g3,  i38;  —  de Taberistan  ,97,165;  —  de  Nîtoch,  1 94 (voyez  Nîtoch);  —  de  Venise,  g/i.
+Mer  (La)  Abyssinienne,!,  96;  —  de  Chine, 96;  —  de  Colzom,  96;  —  de  Djordjan,  97;  —  Environnante,  91,  93, i/io,  lAg,  159  ;  —  de  Fars,  96,  I24, i33;  —  de  l'Inde,  96,  118,  119, 1 20  ;  —  Romaine,  gS,  i38,  i53,  et  II, 38;  —  Syrienne,  I,  g3,  i38;  —  de
+Taberistan  ,97,165;  —  de  Nîtoch,  1 94
+(voyez  Nîtoch);  —  de  Venise,  g/i.
 
 Merach,  ville,  I,  i43.
 
@@ -15153,14 +15697,16 @@ Merida,  I,  139.
 
 MÉRÎNIDES  (\.eb),l,liilrod.  xxvii.—  Leurs
 
-trésors ,  368.  —  Les  hautes  charges  administratives chez  ce  peuple,  II,  16.  — Ils  reconnurent  ia  suprématie  du  khalife hafside,  74,  76.
+trésors ,  368.  —  Les  hautes  charges  administratives chez  ce  peuple,  II,  16.  —
+Ils  reconnurent  ia  suprématie  du  khalife hafside,  74,  76.
 Mermadjenna,  ville,  I,  Introd.  xvii ,  note,
 
 XXXI.
 
 Merouan  Ibn   el-Hakem.  Sa  conduite  ne
 
-saurait  lui  être  reprochée,  1,  419- Merodan  (Mohammed  Ibn)  ,  iraditionniste,
+saurait  lui  être  reprochée,  1,  419-
+Merodan  (Mohammed  Ibn)  ,  iraditionniste,
 
 II,  i85.
 Merobani   (Abd  Allah   el-),   III,   423,
@@ -15181,7 +15727,8 @@ maghrébin,  I,  Introd.  xxxvi,  note,  et
 
 .suiv.  XL  et  suiv.
 Mesaoud  Ibn  Maçaï.  Voyez  Maçaï.
-Mesdjîd  (El-)  el-Acsa,  le  temple  de  Jérusalem, II,  263  et  suiv.
+Mesdjîd  (El-)  el-Acsa,  le  temple  de  Jé-
+rusalem, II,  263  et  suiv.
 Mesdjîd  (El-)  el-Haram,  la  mosquée  de
 
 Medine,  II,  2  53  et  suiv.
@@ -15258,14 +15805,17 @@ font  les  richesses  d'un  pays,  II,  288,
 Minhadj  (El-),  traité  sur  les  bases  de  la
 
 jurisprudence,  III,  34.
-Minhadj  (El-),  recueil  de  tables  astronomiques, III ,  149.
-Ministre.  Le  ministre  qui  tient  .son  sou-'  verain  en  tutelle  ne  prend  jamais  pour
+Minhadj  (El-),  recueil  de  tables  astrono-
+miques, III ,  149.
+Ministre.  Le  ministre  qui  tient  .son  sou-
+'  verain  en  tutelle  ne  prend  jamais  pour
 
 lui-même  les  attributs  et  insignes  de  la
 
 royauté,  I,  379  et  suiv.  —  Les  devoirs
 
-d'un  ministre,  II,  a,  3.  —  Comment Prolégomènes.  —  m.
+d'un  ministre,  II,  a,  3.  —  Comment
+Prolégomènes.  —  m.
 
 un  ministre  devient  tout-puissant,  1 15,
 116.  —  Les  ministres  d'une  religion
@@ -15274,7 +15824,8 @@ parviennent  rarement  à  s'enrichir,  il, 346  et  suiv.
 MiNORCA,  île,I,  i38.
 
 Miracles.  Leur  caractère,  I,  189  et  suiv.
-192,  1 93.  —  Selon  les  philosophes ,  ils se  font  par  les  prophètes  sans  le  concours de  Dieu,  192.  —  Le  plus  grand des  miracles,  194.  —  Signes  qui  les distinguent  des  prodiges,  III,  111.  — Voyez  Tahaddi.
+192,  1 93.  —  Selon  les  philosophes ,  ils se  font  par  les  prophètes  sans  le  concours de  Dieu,  192.  —  Le  plus  grand des  miracles,  194.  —  Signes  qui  les distinguent  des  prodiges,  III,  111.  —
+Voyez  Tahaddi.
 
 MisBAH,  traité  de  rhétorique,  III,  3a6.
 
@@ -15286,11 +15837,13 @@ MiZAN  EL-HiKMA,  traité  d'hydrostatique, f ,  111,  note.
 
 MizMAR  {Jldte),  II,  4 II,  note
 
-MizoLAR  (El-),  Mohammed  el-Kordi,  I, Introd.  XVIII.
+MizoLAR  (El-),  Mohammed  el-Kordi,  I,
+Introd.  XVIII.
 
 MizouAR,  titre  donné  au  chambellan  chez les  Mérinides,  II,  16.
 
-MoAFAou  MoAFER  (Ibn),  poëte  espagnol, III,  423,  note.
+MoAFAou  MoAFER  (Ibn),  poëte  espagnol,
+III,  423,  note.
 
 MoALLACAS.  Leur  nombre,  III ,  4oo,note.
 
@@ -15346,7 +15899,8 @@ III,  17.    —   Ses   défauts,  269,    370,
 
 Modellis  (jjJtX-»).  SigniBcation  de  ce terme,  II,  169,  note,  483.
 
-MoDER  (  Idiome  de),  III,  336  et  suiv.  — Comment  l'apprendre,  329,  343  et suiv.  384-  —  La  faculté  de  parler  la langue  de  Moder  ne  doit  pas  être  confondue avecla  grammaire,  345  et  suiv. —  Les  liabitants  des  villes  ne  possèdent pas  bien  cette  faculté,  354,  355.
+MoDER  (  Idiome  de),  III,  336  et  suiv.  —
+Comment  l'apprendre,  329,  343  et suiv.  384-  —  La  faculté  de  parler  la langue  de  Moder  ne  doit  pas  être  confondue avecla  grammaire,  345  et  suiv. —  Les  liabitants  des  villes  ne  possèdent pas  bien  cette  faculté,  354,  355.
 
 Modérateur.  Voyez  Chef  suprême.
 
@@ -15397,7 +15951,9 @@ Moharebi  (El-),  auteur  soufi,  III,  72, 90,  note.
 
 MoHADJER.  Signification  de  ce  terme,  I, 436,  note.
 
-Mohammed.  Comment  la  révélation  lui arrivait,  I,  i85  et  suiv.  — Son  état  en recevant  des  révélations ,  i85,  186. — Son  abstinence,  187.  —  H  assistii  à  la reconstruction  de  la  Cnaba,  186.  — Un  ange  lui  ordonna  de  lire,  267,  note.
+Mohammed.  Comment  la  révélation  lui arrivait,  I,  i85  et  suiv.  — Son  état  en recevant  des  révélations ,  i85,  186. —
+Son  abstinence,  187.  —  H  assistii  à  la reconstruction  de  la  Cnaba,  186.  —
+Un  ange  lui  ordonna  de  lire,  267,  note.
 
 —  11  ne  savait  ni  lire  ni  écrire,  II,
 398.  —  Il  fut  ensorcelé,  III,  176.  —
@@ -15451,7 +16007,8 @@ Fatemide,  II,  a  16.
 Mohammed  Ibn  el-Hacen  ,  docteur  male-
 
 kite,  II,  ^69,  note.
-Mohammed  Ibn  Ibrahim  es-Saheli,  jurisconsulte, I,  Introd.  lxxxii.  note.
+Mohammed  Ibn  Ibrahim  es-Saheli,  juris-
+consulte, I,  Introd.  lxxxii.  note.
 Mohammed  Ibn  Ishac,  I,  Introd.  xxiii,  5,
 
 note;  II,   187.
@@ -15473,13 +16030,16 @@ EL-).
 
 Mohammed  Ibn  Saad,  traditionniste,  II, i6i,  note.
 
-Mohammedien.  Un  certain  jour  est  qualifié par  cet  adjectif,  II,  igi,  ainsi qu'une  certaine  vérité,  III,  99.  — Avicenne  l'emploie  en  parlant  de  la  loi  de Mohammed,  289.
+Mohammedien.  Un  certain  jour  est  qualifié par  cet  adjectif,  II,  igi,  ainsi qu'une  certaine  vérité,  III,  99.  — Avicenne  l'emploie  en  parlant  de  la  loi  de
+Mohammed,  289.
 
-Mohassen  (Ibn  el-),  mathématicien,  I, III,  note.
+Mohassen  (Ibn  el-),  mathématicien,  I,
+III,  note.
 
 Mohebber  (Ibn  el-).  Voyei  Dawoud.
 
-MoHELHBL  (Les),  tribii  m&ghrébint-,  I, Introd.  xxvii;  III,  4 16.
+MoHELHBL  (Les),  tribii  m&ghrébint-,  I,
+Introd.  xxvii;  III,  4 16.
 
 MoHELLRB  (Ibn  el-j,  auteur  d'un  commentaire sur  Bokliari,  II,  476.
 
@@ -15497,7 +16057,8 @@ MoHREZ  (Ibn),  docteur  malekite,  III,  17.
 
 Mohteceb  (agoranome).  Fonctions  de  cet officier,  I,  /io,  note,  458  et  suiv.
 
-Mohteceb  (Ibn  el),  un  des  aïeux  d'ibn Khaldoun,  I,  Inlrod.  xiv.
+Mohteceb  (Ibn  el),  un  des  aïeux  d'ibn
+Khaldoun,  I,  Inlrod.  xiv.
 
 Moïse.  Sa  généalogie,  I,  16.
 
@@ -15583,9 +16144,12 @@ III,  100.
 
 Monde  (Le)  de  la  vision,  III,  79
 
-Monde  invisible  (Le).  Comment  on  obtient des  connaissances  du  monde  invisible, I,  1 8/1  et  suiv.  220  et  suiv. — Erreur  d'El - MasQudi  à  ce  sujet,  aaS. —  Comment  on  peut  reconnaître  les personnes  qui  aperçoivent  les  choses du  monde  invisible,  a^o.  —  Le  raisonnement ne  saurait  atteindre  aux  choses du  monde  invisible,  III,  a33.
+Monde  invisible  (Le).  Comment  on  obtient des  connaissances  du  monde  invisible, I,  1 8/1  et  suiv.  220  et  suiv. —
+Erreur  d'El - MasQudi  à  ce  sujet,  aaS.
+—  Comment  on  peut  reconnaître  les personnes  qui  aperçoivent  les  choses du  monde  invisible,  a^o.  —  Le  raisonnement ne  saurait  atteindre  aux  choses du  monde  invisible,  III,  a33.
 
-MoNDJED  (El-),  titre  d'un  lexique  arabe, III,  3i8.
+MoNDJED  (El-),  titre  d'un  lexique  arabe,
+III,  3i8.
 
 MoNEBBEH  (Ibn).  Voyez Ooehb.
 
@@ -15595,17 +16159,20 @@ MoNEKKEB  (El-),  ville,  I,  i39-
 
 MoNEMMER  (Ibn  EL-),  arithméticien,  III, a3,  note,  i4o.
 
-Mon  RED  (Ibn).  Sa  mission  à  la  cour  des Almohades  par  Saladin,  II,  l^/^.
+Mon  RED  (Ibn).  Sa  mission  à  la  cour  des
+Almohades  par  Saladin,  II,  l^/^.
 
 Monkeder  (Ibn  el-),  traditionnisle,  II, 161,  note.
 
 Monnaie  (Fabrication  de  fausse),  III, aSa,  253.
 
-Monnaies  musulmanes.  Voyez  Dirhem, Dinar  et  Mithcal.
+Monnaies  musulmanes.  Voyez  Dirhem,
+Dinar  et  Mithcal.
 
 Monnaies  perses,  II,  55.
 
-Monopole.  Le  monopole  pratiqué  par  le souverain  nuit  à  la  prospérité  de  l'Etat , II,  95  et  suiv.
+Monopole.  Le  monopole  pratiqué  par  le souverain  nuit  à  la  prospérité  de  l'Etat ,
+II,  95  et  suiv.
 
 Mont-Djoun  (ou  Djour,  le  Jura),  I,  i5i.
 
@@ -15643,7 +16210,8 @@ MosAB  Ibn  ez-Zobeïr,  II,  56,  note.
 
 Moseddja.  Signification  de  ce  terme,  III, 36o.
 
-Moslem  Ibn  el-Haddjadj,  traditionnisle, I,  Introd.  XXI,  note,  agi.  —  Caractère de  son  Sahîh,  II,  470,  475.
+Moslem  Ibn  el-Haddjadj,  traditionnisle,
+I,  Introd.  XXI,  note,  agi.  —  Caractère de  son  Sahîh,  II,  470,  475.
 
 Moslem  Ibn  el-Odelîd,  poète,  III,  396,
 
@@ -15663,7 +16231,8 @@ Leur  administration,  ibid.  —  Les  mosquées et  temples  les  plus  illust
 
 MosTANCER  (El-),  le  Hafsidie.  Date  de  sa mort,  1,  InlTod.  xvi.
 
-MosTANCEHiYA  (El-),  nom  d'un  collège  à Baghdad,  III,  ao.
+MosTANCEHiYA  (El-),  nom  d'un  collège  à
+Baghdad,  III,  ao.
 
 MoscL,  I,  i45,
 
@@ -15691,7 +16260,8 @@ opinion  relativement  à  la  possibililéd'un
 
 prodige  opéré  par  un  saint,  I,  191,193.
 
-—  Leur  doctrine,  III,  56,  58  noie. — Leur  opinion  au  sujet  des  attributs  divins, 70.
+—  Leur  doctrine,  III,  56,  58  noie. —
+Leur  opinion  au  sujet  des  attributs  divins, 70.
 
 MoTECHABEH  ('vl-*»).Parce  terme  on  désigne les  mois  el  les  versets  du  Coran dont  le  sens  est  obscur,  III ,  a  ,  53 ,  note.
 
@@ -15714,11 +16284,13 @@ MoTHENNA.  Voyez  Sabbah  (Ibn  el-).
 
 MoTi  (Ibn  ) ,  grammairien ,  III ,  3 1  a  ,  note.
 
-Mots.  Les  vertus  secrètes  des  mots,  III, 191,  19a,  193.  —  Nécessité  de  connaître la  signification  des  mois,  a8o, 3o3  el  suiv.  —  Les  mots  peuvent  s'exprimer de  deux  manières,  a8o.  —  Les mots  primitifs  et  secondaires,  3iy.  — La  signification  des  mots  ne  peut  pas s'obtenir  par  la  déduction  analogique, 3ao.
+Mots.  Les  vertus  secrètes  des  mots,  III, 191,  19a,  193.  —  Nécessité  de  connaître la  signification  des  mois,  a8o, 3o3  el  suiv.  —  Les  mots  peuvent  s'exprimer de  deux  manières,  a8o.  —  Les mots  primitifs  et  secondaires,  3iy.  —
+La  signification  des  mots  ne  peut  pas s'obtenir  par  la  déduction  analogique, 3ao.
 
 Moubedan  (Le),  I,  80,  note.  —  Son songe,  aa4.  —  Fable  qu'il  raconte  au roi  des  Perses,  II ,  107.  —  Les  conseils qu'il  lui  donna,  107,  io8.
 
-MouçA  Ibn  Abi  'l-Afià  ,  émir  des  Miknaça , I,  293,  note.
+MouçA  Ibn  Abi  'l-Afià  ,  émir  des  Miknaça ,
+I,  293,  note.
 
 MouçA  Ibn  Chaker,  m,  1 43,  noie.
 
@@ -15734,7 +16306,8 @@ MouHEL  (Ibn),  poêle  espagnol,  III,  4a8.
 
 Mowahhedîn.  Origine  de  cette  dénomination, I,  467.
 
-MowAiED  (El-)  ,  khalife omeïade espagnol , I,38o.
+MowAiED  (El-)  ,  khalife omeïade espagnol ,
+I,38o.
 
 Mowalled.  Les  deux  significations  de  ce mot,  III,  3oo,  noie,  et  344,  note.
 
@@ -15896,7 +16469,8 @@ Neisabour,  ville,  I,  147.
 
 Newader  (En-)  ,  curiosités  de  la  jurisprudence ,  par  Ibn  Abi  Zeid ,  III ,  1 8.
 
-Newader  (En-),  traité  pbilologique  par Abou  Ali'lCali.IIl,  33o.
+Newader  (En-),  traité  pbilologique  par
+Abou  Ali'lCali.IIl,  33o.
 
 Newaoui  (Mohi  ed-Uîn  en-),  docteur  rliafeïte,  1,39a, note; II, 468;  III,  t3.  ao.
 
@@ -16013,7 +16587,8 @@ Oeuvre  (Le  Grand),  307  et  suiv.  s  10,
 
 311.
 
-Og,  lilsd'Knak,  I,  36o,  36i  ;  II,  244- OïouN  el-Adilla,  traité  sur  les  questions
+Og,  lilsd'Knak,  I,  36o,  36i  ;  II,  244-
+OïouN  el-Adilla,  traité  sur  les  questions
 
 de  jurisprudence  qui  ont  donné  lieu  à
 
@@ -16036,7 +16611,9 @@ Oman,  pays,  I,  124.
 
 Omar  (Le  khalife).  Il  ordonna  la  destruction des  livres  trouvé.";  chez  les  Perses, 1,  78. —  Il  eut  une  inspiration  divine,
 228.  —  Il  défend  à  Saad  (Ibn  Abi
-Ouekkas)  de  maltraiter  ses  subordonnés, 265.  —  Sa  harangue  aux  musulmans qui  partaient  pour  envahir  l'Irac', 3o3.  —  Ce  qu'il  disait  derifrîkiya,337. —  Il  rapiéçait  lui-même  son  vieux  manteau, 4i5  —  Letire  d'instructions  qu'il adressa  à  un  cadi,  449,  ^^°-  —  ^•'^ conseils  à  Abou  Obeïd,  II,  87.  — Ce  qu'il  disait  de  la  reconstruction  de Koufa,  273.  —  Mohammed  lui  défendit de  lire  le  Penlaleuque ,  453.  ; —  Son  opi-
+Ouekkas)  de  maltraiter  ses  subordonnés, 265.  —  Sa  harangue  aux  musulmans qui  partaient  pour  envahir  l'Irac', 3o3.  —  Ce  qu'il  disait  derifrîkiya,337. —  Il  rapiéçait  lui-même  son  vieux  manteau, 4i5  —  Letire  d'instructions  qu'il adressa  à  un  cadi,  449,  ^^°-  —  ^•'^ conseils  à  Abou  Obeïd,  II,  87.  —
+Ce  qu'il  disait  de  la  reconstruction  de
+Koufa,  273.  —  Mohammed  lui  défendit de  lire  le  Penlaleuque ,  453.  ; —  Son  opi-
 
 D'IBN  KHALDOUN.
 
@@ -16058,9 +16635,11 @@ Omar  (Abod  Hafs),  sultan  hafside,  I,  latrod.  XXVII.  —  Sa  mort,  xxvi
 
 Omar  (Ibn)  ,  écrivain  de  ïalama  à  la  cour des  Hafsides,  1,  Introd.  xxxi.
 
-Omar  (Abd  Allah  Ibn),  I,  33,  noie.  — Il  s'absenle  (jiiand  Moawîa  fait  reconnaître Yezîd  comme  successeur  au  khalifat,  4a8.  —  Tradition  provenant  de lui,  II,  187,  note.  —  Sa  mort  eut  lieu entre  les  années  55  et  73.
+Omar  (Abd  Allah  Ibn),  I,  33,  noie.  —
+Il  s'absenle  (jiiand  Moawîa  fait  reconnaître Yezîd  comme  successeur  au  khalifat,  4a8.  —  Tradition  provenant  de lui,  II,  187,  note.  —  Sa  mort  eut  lieu entre  les  années  55  et  73.
 
-Omara  (Ibx  Abi),  prétendu  hafside,  I, Introd.  XVI.
+Omara  (Ibx  Abi),  prétendu  hafside,  I,
+Introd.  XVI.
 
 Omari  (Abd  Allah  Ibn  Omar  el-),  traditionnisle,  II,  188.
 
@@ -16069,7 +16648,8 @@ Omabi  (Obeîd  Allah  el-),  pelit-fils  du khalife  Omar.  1 .  3 1 ,  noie.
 Omda  (El-),  traité  de  l'art  de  la  poésie,
 II,  ^19,  note;   III.  337,  378,   38o.
 
-O.MEÏA  Ibn  .Abd  el-Ghafer,  gouverneur de  Sévilie  sous  les  Omeîades  espagnols , Introd.  l ,  X.
+O.MEÏA  Ibn  .Abd  el-Ghafer,  gouverneur de  Sévilie  sous  les  Omeîades  espagnols ,
+Introd.  l ,  X.
 
 Omeîades  espagnols;  leurs  richesses,  I,
 366.
@@ -16081,7 +16661,8 @@ Omeîades  espagnols;  leurs  richesses,  I,
 0mm  el-Koha  ,  un  des  noms  de  la  Mecque ,
 11,261.
 
-0mm  Selma  .  une  ties  femmes  de  Moham-ProU'gomèiits.  —  ut.
+0mm  Selma  .  une  ties  femmes  de  Moham-
+ProU'gomèiits.  —  ut.
 
 med  et  fille  d'Abou  Sofyan,  II,   168,
 note.
@@ -16098,7 +16679,8 @@ III,  97,  103.
 
 Opinion  (Gens  de  1'  ) ,  III ,  3.  —  Ils  suivent  " la  doctrine  d'Abou  Haiiîfa,  6.
 
-Oppression.  Un  gouvernement  oppressif amène  la  ruine  de  la  prospérité  publique ,  1 06  et  suiv.  —  Ses  divers  genres , II,  109,  111,113.  —  Pourquoi  le  législateur inspiré  l'a  défendue,  109,  110.
+Oppression.  Un  gouvernement  oppressif amène  la  ruine  de  la  prospérité  publique ,  1 06  et  suiv.  —  Ses  divers  genres ,
+II,  109,  111,113.  —  Pourquoi  le  législateur inspiré  l'a  défendue,  109,  110.
 
 -  —  Les  peuples  soumis  à  un  régime  op-
 pressif tombent  dans  la  dégradation, m,  291.
@@ -16109,7 +16691,8 @@ Opulence.  A  quelle  époque  le  souverain et  ses  officiers  commencent  à 
 
 II,  99  et  suiv.
 
-Or.  El-Motazz  fut  le  premier  khalife  qui se  servit  de  garnitures  en  or,  I,  5b.  — Formation  de  ce  mêlai  par  la  nature,
+Or.  El-Motazz  fut  le  premier  khalife  qui se  servit  de  garnitures  en  or,  I,  5b.  —
+Formation  de  ce  mêlai  par  la  nature,
 
 III,  207,  note.  —  Sa    formation    par
 l'art,  207  et  suiv.  257,  208.
@@ -16144,7 +16727,8 @@ PROLEGOMENES
 
 Ohkhan,   souverain  des  Turcs,  I,   i43,
 
-Ormeouï  (Ciradj  ed-Dîn  el-),  théologien III,  33, note.
+Ormeouï  (Ciradj  ed-Dîn  el-),  théologien
+III,  33, note.
 
 Ohmeouî  (Tadj  EDDÎNEL),lII,33,note.
 
@@ -16185,7 +16769,8 @@ Othman,  le  khalife.  Ses  richesses,  I,  /ji6.
 
 Othman  Ibn  Khaled  et-Taouîi.  ,  Motazelile,  III,  71.
 
-Othman  Ibn  Yodçof,  chef  arabe  maghrébin, I,  lalrod.  LUI.
+Othman  Ibn  Yodçof,  chef  arabe  maghré-
+bin, I,  lalrod.  LUI.
 Othman  (Obkhan,  lils  d'),  1,   i43,  i54-
 Otrantb,  ville,  I,  i4i.
 OcAC-OuAC  (La  contrée  des),  I,  96,  120.
@@ -16205,7 +16790,8 @@ OuADAÏYA(«^'i>j).  Signification  dece  terme,
 I,  Iiitrod.  XXV,  note,  III,  3i3,  note.
 OoADEii,  gouverneur  d'Alexandrie   pour
 
-Haroun  er-Rechîd,  I,  47- OuADEHA  (El-),  traité  de  droit  malekite,
+Haroun  er-Rechîd,  I,  47-
+OuADEHA  (El-),  traité  de  droit  malekite,
 
 III,  16,  17.
 OuADi  'l-Cora  ,  contrée ,  1 ,  4 1 6 ,  note.
@@ -16265,13 +16851,15 @@ OiEHB  (Ibn),  vizir  abbacide.  II,  a3/i, a35.
 
 Odehb  Ibn  Monebbeh,  II,ao8,note,46i, note.
 
-OuEKiÂ  IfliN  el-Djebrah,  traditionnisle, II,  178,  note.
+OuEKiÂ  IfliN  el-Djebrah,  traditionnisle,
+II,  178,  note.
 
 OcEKÎL.  Au  temps  de  l'auteur,  on  donnait ce  titre  au  minislre  des  finances  et  de la  cupptabililé  privée  du  sultan  de  Grenade, II,  17.
 
 OiiÉLi.  Ce  mot  signifie  ce  qui  est  proche de  Dieu ,  ascète ,  1 ,  Introd.  xix.  —  Il  s'emploie aussi  avec  le  sens  de  client,  376. —  Actes  surnaturels  dont  les  ouélis  sont capables,  1 ,  190,  192.
 
-OuELÎD  (El-)  Ibn  Ocba,  gouverneur  de Koufa  sous  le  khalife  Othman  ;  fut  accuse d'avoir  bu  du  vin,  I,  437.
+OuELÎD  (El-)  Ibn  Ocba,  gouverneur  de
+Koufa  sous  le  khalife  Othman  ;  fut  accuse d'avoir  bu  du  vin,  I,  437.
 
 OuENZEMMAR  Ibn  Abîf,  Introd.  i.\,  lvi,
 
@@ -16297,7 +16885,8 @@ Ouvrages  littéraires.  Sujets  qu'on  peut
 traiter  dans  un  ouvrage ,  III ,  a6/|  et  suiv.
 —  La  multiplicité  d'ouvrages  nuit  à  l'acquisition des  connaissances ,  tant  celles du  droit  que  celles  de  la  grammaire, 271  et  suiv.
 
-Owaïf  ei.-Caouafi ,  chef  arabe  et  poète, I,  289,  note.
+Owaïf  ei.-Caouafi ,  chef  arabe  et  poète,
+I,  289,  note.
 
 Ozeîr,  le  nom  donné  par  les  musulmans à  Esdras,  II,  266.
 
@@ -16316,7 +16905,8 @@ Pabafe,  II,  27.  —  Voyez  âlama.
 Parchemin.  Dans  le  premier  siècle  du  khalifat ,  il  fut  universellement  employé pour  les  écrits  de  toute  nature,  II,  607.
 
 Parole  (La  science  de  la)  (|.iWfic).
-Pourquoi  la  théologie  scolastique  fut nommée  ainsi ,  III ,  69 ,  note ,  71.  — Véritable  signification  de  ce  mot  selon les  Acharites,  7a.
+Pourquoi  la  théologie  scolastique  fut nommée  ainsi ,  III ,  69 ,  note ,  71.  —
+Véritable  signification  de  ce  mot  selon les  Acharites,  7a.
 
 PaBOLE  (La)  MENTALE,  III,   73.
 
@@ -16353,7 +16943,8 @@ PÉLOPONNÈSE  (Le),I,  i38,  i4i-  ^
 
 Pensées  (j>^)  (La  sciences  des),  III, 393,  39/i.
 
-Pentatedque  (Le).  Le  texte  de  ce  livre  n'a pu  être  altéré  par  les  Juifs,  I,  18.  — 11  en  existait  une  traduction  arabe  faite '  sur  le  texte  de  la  Vulgate,  I,  288,  289, note.  —  Omar  tenait  dans  sa  main  une feuille  du  Pentateuque  quand  Mohammed lui  défendit  de  le  lire,  II,  453.
+Pentatedque  (Le).  Le  texte  de  ce  livre  n'a pu  être  altéré  par  les  Juifs,  I,  18.  — 11  en  existait  une  traduction  arabe  faite
+'  sur  le  texte  de  la  Vulgate,  I,  288,  289, note.  —  Omar  tenait  dans  sa  main  une feuille  du  Pentateuque  quand  Mohammed lui  défendit  de  le  lire,  II,  453.
 
 Pentateuque  (Les  gens  du),  II,  IfCn.
 
@@ -16373,7 +16964,8 @@ métaux.  Son   impossibilité,  III,   a49-
 
 —  Théories  de  la  transmutation,  254,
 255.  —  Doctrine  d'Avicenne  à  ce  su-
-jet, ibid.  —  Doctrine  d'El-Farabi  et d'Ei-Toghrai ,  255.  —  Opinion  d'Ibn Khaldoun,  256  et  suiv.
+jet, ibid.  —  Doctrine  d'El-Farabi  et d'Ei-Toghrai ,  255.  —  Opinion  d'Ibn
+Khaldoun,  256  et  suiv.
 
 Peste  (La  grande),  I,  Introd.  xix,  note,
 
@@ -16388,9 +16980,11 @@ Phases.  Indication  des  phases  par  lesquelles passe  la  nature  humaine,  I
 
 Philosophes.  Opinion  des  philosophes musulmans  au  sujet  des  miracles,  1, 192 et  suiv.  —  Réfutation  des  philosophes grecs,  III,  232  et  suiv.
 
-Philosophie  (La) ,  III,  122.  —  Elle  a  pour base  sept  sciences ,  i23,  —  Les  sources des  sciences  philosophiques  sont  identiques chez  tous  les  peuples,  266.  — Vanité  de  la  philosophie  grecque,  227 et  suiv.
+Philosophie  (La) ,  III,  122.  —  Elle  a  pour base  sept  sciences ,  i23,  —  Les  sources des  sciences  philosophiques  sont  identiques chez  tous  les  peuples,  266.  —
+Vanité  de  la  philosophie  grecque,  227 et  suiv.
 
-Physiook  (La).  Son  objet,  III,  122.  — Chapitre  sur  la  physique  ,161.  —  Celle des  anciens  philosophes  ne  renferme rien  de  certain,  232.  —  Son  étude  est défendue,  233.
+Physiook  (La).  Son  objet,  III,  122.  —
+Chapitre  sur  la  physique  ,161.  —  Celle des  anciens  philosophes  ne  renferme rien  de  certain,  232.  —  Son  étude  est défendue,  233.
 
 Pierre  philosophale  (La) ,  III,  210  et suiv.  —  Elle  ne  saurait  exister,  249. —  Voyez  Alchimie.
 
@@ -16416,7 +17010,8 @@ Platon.  Inscription  qu'il  avait  fait  mettre
 
 sur  sa  porte,  III,  i42.  —  Son  opinion
 
-au  sujet  des  êtres  métaphysiques,  234- Plomb.  Ce  que  les  alchimistes  désignent
+au  sujet  des  êtres  métaphysiques,  234-
+Plomb.  Ce  que  les  alchimistes  désignent
 
 par  ce  mot,  III,  225.
 Poëme  sur  l'art  des  vers,  attribué  à  Ibn
@@ -16433,7 +17028,8 @@ le  même  sujet,  attribué  à  EnNachi , 38a.  —  Poëine  bédouin  du  Ha
 
 Poésie.  Sur  cet  art  et  la  manière  de  l'apprendre, III,  365  et  suiv.  —  La  poésie existe  dans  toutes  les  langues,  36.T, 4oa,  4o3.  —  Comment  composer  un poème  en  arabe,  366,  367. — En  arabe, la  poésie  a  une  allure  particulière, 365,  366.  —  Les  anciens  Arabes  la regardaient  comme  la  forme  la  plus noble  du  discours,  367  ;  et  leurs  poèmes servaient  de  dépôts  à  toutes  leurs  connaissances, ihid.  —  Les  modernes  acquièrent dilTicilement  la  faculté  de  composer en  vers ,  ibid.  —  Dans  la  poésie , les  mêmes  pensées  peuvent  s'exprimer de  plusieurs  manières,  371.  —  Délini tion  formelle  de  la  poésie,  375.  —  Les termes  de  cette  définition  discutés,  375,
 376.  —  Poëme  sur  la  poésie,  38i.  —
-Pour  acquérir  la  faculté  de  composer des  poèmes,  il  faut  apprendre  par cœur  beaucoup  de  bons  vers,  385  et suiv.  —  La  culture  de  la  poésie  est maintenant  dédaignée  par  les  grands, 4oo  et  suiv. — Dans  les  premiers  temps de  l'empire  musulman ,  les  Arabes  composaient des  poèmes  en  l'honneur  des khalifes,  4oi.  —  Ils  obligeaient  leurs enfants  à  apprendre  des  poèmes  par cœur,  ibid.  —  La  poésie  fut  encouragée par  les  Omeïades  et  les  Abbacides , 4o2.  —  La  poésie  contemporaine  chez .  les  nomades  et  chez  les  habitants  des villes,  4oa  et  suiv.  —  Poèmes  des Arabes  nomades  de  la  Mauritanie,  407 et  suiv.  note.
+Pour  acquérir  la  faculté  de  composer des  poèmes,  il  faut  apprendre  par cœur  beaucoup  de  bons  vers,  385  et suiv.  —  La  culture  de  la  poésie  est maintenant  dédaignée  par  les  grands, 4oo  et  suiv. — Dans  les  premiers  temps de  l'empire  musulman ,  les  Arabes  composaient des  poèmes  en  l'honneur  des khalifes,  4oi.  —  Ils  obligeaient  leurs enfants  à  apprendre  des  poèmes  par cœur,  ibid.  —  La  poésie  fut  encouragée par  les  Omeïades  et  les  Abbacides , 4o2.  —  La  poésie  contemporaine  chez .  les  nomades  et  chez  les  habitants  des villes,  4oa  et  suiv.  —  Poèmes  des
+Arabes  nomades  de  la  Mauritanie,  407 et  suiv.  note.
 
 Poésie  zedjélienne,  II,  237  et  note;  III,
 468,  44 1.
@@ -16460,7 +17056,9 @@ Poste  (Le  maître  de).  Ses  devoirs  .«ous  le gouvernement  des  Turcs  ma
 
 Poulets.  Deux  recettes  pour  en  faire éclore  de  très-gros,  I,  i84.
 
-Pouvoir.  Ce  qui  s'entend  par  ce  terme en  parlant  d'un  oppresseur,  II ,  1 1 1 .  — Ce  qu'on  entend  en  mathématiques  par une  quantité  qui  peut  une  quantité, III,  i4i,  note.
+Pouvoir.  Ce  qui  s'entend  par  ce  terme en  parlant  d'un  oppresseur,  II ,  1 1 1 .  —
+Ce  qu'on  entend  en  mathématiques  par une  quantité  qui  peut  une  quantité,
+III,  i4i,  note.
 
 Précepteur.  Voyez  Enseignement.
 
@@ -16468,7 +17066,8 @@ Prédestination  (La).  Sa  définition,  III, 57,  note.
 
 Prédë.stinés  (Les  dix)  au  Paradis,  I, 426,  noie.
 
-Prédictions.  Voyez  Melahim.  —  Prédiction relative  à  la  ville  du  Caire ,  23 1 .  — Les  prédictions  qui  concernent  les  dynasties, 2o5  et  suiv.  —  Changement opéré  par  un  copiste  dans  un  livre  de prédictions,  226. —  Prédictions  forgées à  Bagbdarl ,  234,  235.
+Prédictions.  Voyez  Melahim.  —  Prédiction relative  à  la  ville  du  Caire ,  23 1 .  —
+Les  prédictions  qui  concernent  les  dynasties, 2o5  et  suiv.  —  Changement opéré  par  un  copiste  dans  un  livre  de prédictions,  226. —  Prédictions  forgées à  Bagbdarl ,  234,  235.
 
 Préférable.  Une  maxime  porte  qu'il  faut se  détourner  du  préférable  pour  prendre le  préféré,  I,  4o2,  427.
 
@@ -16497,12 +17096,16 @@ Privation  (iji-»).  Signification  de  ce terme,  III,  53,  54-
 
 Prix.  Sur  le  prix  des  denrées  et  des  marchandises dans  les  ville?,  II,  282  et suiv.
 
-Prodiges  opérés  par  des  saints.  Voyez Kerama.  —  Opinion  des  Motazelites  à ce  sujet,  I,  191,  192.
+Prodiges  opérés  par  des  saints.  Voyez
+Kerama.  —  Opinion  des  Motazelites  à ce  sujet,  I,  191,  192.
 
 Prodiges  opérés  par  des  soufis,  III,
 111,  184.
 
-Prolégomènes  d'Ibn  Rhaldoun.  Lieu  où l'auteur  les  acheva,  I,  Introd.  lxvu.  — Indication  des  manuscrits  dont  on  s'est servi  pour  reconstituer  le  texte  des Prolégomènes ,  cv  et  suiv.  —  Ils  se  divisent en  six  sections ,  ex ,  85.  — Edition de  Boulac,  cvii.  —  Ils  forment  la  première partie  de  l'Histoire  universelle , ex.  —  Traduits  parllelleroent  en  turc par  Péri  Zadé ,  cxiii ,  et  achevés  par Djevdet  Efendi,  cxv.  —  Extraits  qu'on avait  déjà  publiés,  cxv  et  suiv.  —  Ils forment  une  introduction  à  la  science de  l'histoire,  10.  —  But  de  l'auteur,
+Prolégomènes  d'Ibn  Rhaldoun.  Lieu  où l'auteur  les  acheva,  I,  Introd.  lxvu.  —
+Indication  des  manuscrits  dont  on  s'est servi  pour  reconstituer  le  texte  des
+Prolégomènes ,  cv  et  suiv.  —  Ils  se  divisent en  six  sections ,  ex ,  85.  — Edition de  Boulac,  cvii.  —  Ils  forment  la  première partie  de  l'Histoire  universelle , ex.  —  Traduits  parllelleroent  en  turc par  Péri  Zadé ,  cxiii ,  et  achevés  par
+Djevdet  Efendi,  cxv.  —  Extraits  qu'on avait  déjà  publiés,  cxv  et  suiv.  —  Ils forment  une  introduction  à  la  science de  l'histoire,  10.  —  But  de  l'auteur,
 77.  —  Indication  des  six  sections  dont
 les  Prolégomènes   se  composent,  85.
 
@@ -16537,7 +17140,8 @@ D'IBN  KHALDOUN.
 
 551
 
-a  88.  —  Celle  de  l'Ifrîkiya  et  de  la  Cyrénaïque  sous  les  Fatemides  et  les  Zîrides,  290.  — Elle  a  décliné  dans  le Maghreb,  290.
+a  88.  —  Celle  de  l'Ifrîkiya  et  de  la  Cyrénaïque  sous  les  Fatemides  et  les  Zîrides,  290.  — Elle  a  décliné  dans  le
+Maghreb,  290.
 
 Provinces  de  l'emfihk  musulman;  leurs redevances,  1,  364  et  suiv.
 
@@ -16547,7 +17151,9 @@ Psalmodie  (La),  II,  iib.
 
 Ptolémée.  Il  partagea  la  terre  habitable en  climats,  I,  ga.  —  Selon  lui,  la  région australe  du  globe  est  habitée ,  1  o5. —  8a  doctrine  relativement  à  l'influence des  astres,  III,  24 1.
 
-Puissance  maritime.  Celle  de  la  Syrie  et de  l'Egyj)te  demeura  anéantie  à  partir du  v"  siècle  de  l'hégire,  II,  Iti.  — Celle  des  chrétiens  espagnols,  45-  — Affaiblissement  de  celle  des  Mérinides, ibid.
+Puissance  maritime.  Celle  de  la  Syrie  et de  l'Egyj)te  demeura  anéantie  à  partir du  v"  siècle  de  l'hégire,  II,  Iti.  —
+Celle  des  chrétiens  espagnols,  45-  —
+Affaiblissement  de  celle  des  Mérinides, ibid.
 
 Pureté  de  race.  Elle  ne  se  trouve  que  chez les  peuples  nomades,  I,  271  et  suiv. —  In  lication  nominative  des  tribus arabes  chez  lesquelles  elle  s'est  conservée, 27a.  —  Tribus  qui  l'ont  perdue, ibid.
 
@@ -16625,7 +17231,8 @@ Rebab  (Aoulad),  tribu,  I,  277.
 
 Rebah  Ibn  Adjla,  devin,  I,  226.
 
-Rebîa  Ibn  Zîad,  général  au  service  des Omeïade  de  l'Orient,  1 ,  Inirod.  x ,  note.
+Rebîa  Ibn  Zîad,  général  au  service  des
+Omeïade  de  l'Orient,  1 ,  Inirod.  x ,  note.
 
 Rebiàh  Ibn  Nasr,  roi  del'Yémen,!,  22/1;
 
@@ -16654,7 +17261,8 @@ Rechîk  (Ibn),  littérateur,  1,8,  note;  II,
 419,  note;  111,  827,  878,  38o.
 Rechîk  (Ibn),  docteur malekile,  III,  note,
 
-'9- Récit.  Ce  qui  indique  qu'uin  récit  n'est
+'9-
+Récit.  Ce  qui  indique  qu'uin  récit  n'est
 
 pas  authentique,  I,  76.  —  Règle  pour
 
@@ -16678,7 +17286,8 @@ Réflexion  (La).  Siège  de  cette  faculté,  1 ,
 200.  —  Chapitre  sur  la  réflexion,  II,
 426  et  suiv. —  Sans  elle  l'intellect  ne pourrait  embrasser  toute  la  catégorie des  choses,  4^8  et  suiv. —  Observation sur  la  faculté  de  la  réflexion,  III,  279.
 
-Réforjiateurs.  Ce  qui  leur  arrive,  I,  828, Sag.  —  Sort  de  ceux  qui  ont  paru dans  le  Maghreb,  II,  2o3  et  suiv.
+Réforjiateurs.  Ce  qui  leur  arrive,  I,  828,
+Sag.  —  Sort  de  ceux  qui  ont  paru dans  le  Maghreb,  II,  2o3  et  suiv.
 
 Reï  (Er-),  ville,  I,  147.
 
@@ -16705,7 +17314,8 @@ Représentation,  terme  de  soulisme,  III,
 
 99-
 
-République.  A  une  époque,  la  ville  de Seville  eut  un  gouvernement  républicain, I ,  Introd.  XIV,  note.
+République.  A  une  époque,  la  ville  de
+Seville  eut  un  gouvernement  républicain, I ,  Introd.  XIV,  note.
 
 Ressi  (Er),  prince  alide,  1,   121,  note.
 
@@ -16721,7 +17331,8 @@ D'IBN  KHALDOUN.
 
 553
 
-RÉVÉLATION  (La).  Description  de  l'état d'un  propliète  au  moment  où  il  reçoit une  révélation,  1,  i85.  — Comment elle  se  présente  aux  prophètes,  i8â. 186,  2o3.  —  Ce  que  Mohammed  en a  dit,  i85.  —  Elle  est  instantanée, 302,  ao3.  —  Souffrances  qu'elle  fait éprouver  aux  prophètes,  2o4,  2o5.  — Elle  se  communique  aux  prophètes  de plusieurs  manières  ,  2o3 ,  2o4.
+RÉVÉLATION  (La).  Description  de  l'état d'un  propliète  au  moment  où  il  reçoit une  révélation,  1,  i85.  — Comment elle  se  présente  aux  prophètes,  i8â. 186,  2o3.  —  Ce  que  Mohammed  en a  dit,  i85.  —  Elle  est  instantanée, 302,  ao3.  —  Souffrances  qu'elle  fait éprouver  aux  prophètes,  2o4,  2o5.  —
+Elle  se  communique  aux  prophètes  de plusieurs  manières  ,  2o3 ,  2o4.
 
 Revenu.  Celui  de  l'empire  musulman,  I,
 364.  —  Ce  qui  fait  augmenter  ou  di-
@@ -16729,11 +17340,13 @@ minuer le  revenu  d'un  empire,  II,  91 et  suiv.
 
 Rhases.  Voyez  Fakhr  ed-Dîn  er-Ra/.i.
 
-Rhétorique  (La).  Voyez  Exposition  et Réalisation.
+Rhétorique  (La).  Voyez  Exposition  et
+Réalisation.
 
 Rîada  {exercices  spirituels),  I,  217,  note.
 
-RÏAH  (Les),  tribu  arabe  de  la  Mauritanie, I,  Introd.  LV,  lvii.
+RÏAH  (Les),  tribu  arabe  de  la  Mauritanie,
+I,  Introd.  LV,  lvii.
 
 Ri  BAT,  vulg.  Rabat  ou  Robot  {poste  militaire), I,  125,  notp;  II,  201,  noie.
 
@@ -16745,7 +17358,8 @@ RiçALA ,  ouvrage  sur  le  soufisme  ,1,455, 456,  note;  III,  90.
 
 Riches  (Les).  Dans  les  grandes  villes,  ils ont  besoin  de  prolecteurs.  11,  2g3.
 
-Richesse.  La  richesse  d'un  peuple  ajoute d'abord  à  la  force  du  gouvernement, I,  355  et  suiv.  —  Amasser  des  richesses est  réprouvé  par  la  loi,  41". —  En  quoi  elles  consistent,  II,  32  1,
+Richesse.  La  richesse  d'un  peuple  ajoute d'abord  à  la  force  du  gouvernement,
+I,  355  et  suiv.  —  Amasser  des  richesses est  réprouvé  par  la  loi,  41". —  En  quoi  elles  consistent,  II,  32  1,
 
 322.
 
@@ -16834,7 +17448,8 @@ Russie  (La) ,  I,  160,  i65,  166.
 
 Sa  AD  Ibn  Abada,  un  des  Ansars,  I,  ^gà.
 
-iJAAD  Ibn  Abd  el-Hamîd,  Iraditionniste , IJ,  182.
+iJAAD  Ibn  Abd  el-Hamîd,  Iraditionniste ,
+IJ,  182.
 
 Saad  Ibn  Abi  Ouekkas,  général  du  khalife Omar,  I,  a 65.  —  Il  fait  faire  le  dénombremenl  du  peuple  qui  habitait  audelà  d'El-Medaîn,  3o8.  —  Ses  richesses el  les  édifices  qu'il  lit  construire,  4 17, note.
 
@@ -16846,7 +17461,8 @@ Saba,  pays,  I,  i  23.
 
 Saba  Ibn  Yachdjob,  Himyerite,  II,  a45,
 
-Sabbah  (El-Hacen  Ibn  es-),  Ismaélien, I,  4io.
+Sabbah  (El-Hacen  Ibn  es-),  Ismaélien,
+I,  4io.
 
 Sabbah  (El  Mothemna  Ibn  es-),  Iraditionniste, II,  188,  note.
 
@@ -16866,10 +17482,12 @@ Sabour,  ville,  I,  i33.
 Saca  (L'arrière-garde  d'une  armée),  II,  52.
 Son  utilité  ,69,78.  —  Elle  est  employée comme  point  de  ralliement,  80.
 
-Sachants  [devins),  1,  196,  note,  a  18. — Comment  ils  essayaient  d'obtenir  des
+Sachants  [devins),  1,  196,  note,  a  18. —
+Comment  ils  essayaient  d'obtenir  des
 
 perceptions  du  monde  spirituel,  aaS.
-—  Il  y  en  avait  chez  les  anciens  Arabes , 224,  aa5;  II,  307. —  Le  Sachant  de l'Yémama,  I,  235.  —  Le  Sachant  du Nedjd ,  ibid.
+—  Il  y  en  avait  chez  les  anciens  Arabes , 224,  aa5;  II,  307. —  Le  Sachant  de l'Yémama,  I,  235.  —  Le  Sachant  du
+Nedjd ,  ibid.
 
 Sàda,  ville,  I,  lao,  131,  note.
 
@@ -16888,7 +17506,8 @@ Safiha,  montagne,  I,  Introd.  xxxvi.
 
 Saiiàii  (Le) ,  dictionnaire  arabe,  III,  317.
 
-Saueb  el-Achghal,  ministre  des  finances, II,  i4,  i5,33.
+Saueb  el-Achghal,  ministre  des  finances,
+II,  i4,  i5,33.
 
 Saheb  es-Chorta,  commandant  de  la  police armée.  II,  35.  —  Ses  attributions, ibtd.  36.  —  Sa  juridiction  sous  les  Almuhades  hafsides  ,  ibid.  —  Ses  attributions sous  les  Turcs  mauilouks,  37.
 
@@ -16909,7 +17528,9 @@ D'IBN  KHALDOUN.
 
 555
 
-ce  titre,  II,  iSg,  noie.  —  Les  deux Sahihs,  160.  —  Caractère  du  Sahîh d'El-Bokhari ,  ^70,  iyS ,  à^à  ,  479-  — Caractère  de  celui  de  Mpsiem,  470, 475,  476-  —  On  doit  accepter  avec confiance  tout  ce  qui  est  contenu  dans les  deux  Sahîhs,  479.
+ce  titre,  II,  iSg,  noie.  —  Les  deux
+Sahihs,  160.  —  Caractère  du  Sahîh d'El-Bokhari ,  ^70,  iyS ,  à^à  ,  479-  —
+Caractère  de  celui  de  Mpsiem,  470, 475,  476-  —  On  doit  accepter  avec confiance  tout  ce  qui  est  contenu  dans les  deux  Sahîhs,  479.
 
 Saïb  Khather,  musicien,  II,  420,  note.
 
@@ -16943,7 +17564,8 @@ Sainte-Marie  des  Algarves,  I,    iSg.
 
 Saïyad  (Ibn),  devin,  I,  208,  211.
 
-Sakura  (La)  de  la  mosquée  d'Omar  à  Jérusalem, II,  263,  note,  267.  —  Les Francs  érigèrent  une  église  sur  la  Sakhra,  268.  —  Celle  église  fut  abattue par  Saladin ,  qui  reconstruisit  la  mosquée en  sa  forme  actuelle,  ibid.  —  On dit  que  les  Sabéens  avaient  érigé  sur celte  roche  un  temple  qu'ils  dédièrent à  Venus,  269.
+Sakura  (La)  de  la  mosquée  d'Omar  à  Jérusalem, II,  263,  note,  267.  —  Les
+Francs  érigèrent  une  église  sur  la  Sakhra,  268.  —  Celle  église  fut  abattue par  Saladin ,  qui  reconstruisit  la  mosquée en  sa  forme  actuelle,  ibid.  —  On dit  que  les  Sabéens  avaient  érigé  sur celte  roche  un  temple  qu'ils  dédièrent à  Venus,  269.
 
 Saladîn  (Salâh  erf-Dfn).  Il  lit  demander au  gouvernement  almohade  le  secours
 
@@ -16975,7 +17597,8 @@ critique,  III,   121,  note.
 
 Salomon.  Sa  généalogie,  I,  16. — Nombre d'hommes  dont  se  composait  sa  garde,
 17.  —  Son  exemple  et  celui  de  David
-montrent  que  la  royauté  n'est  pas  défendue par  la  loi  divine,  4i3,  4' 9-  — Son  temple,  II,  264,  265.
+montrent  que  la  royauté  n'est  pas  défendue par  la  loi  divine,  4i3,  4' 9-  —
+Son  temple,  II,  264,  265.
 
 Salt  (Ibn  es-),  mathématicien,  III,  i4i, note,  147.
 
@@ -17027,7 +17650,8 @@ Savants.  Liste  des  savants  qui  accompagnèrent le  sultan  mérinicle  Abou
 
 Saxe  (La),  I,  160.
 
-Sceau  (Le)  du  caillou,  111,  179. —  Celai du  lion,  179. — Celui  des  prophètes, II,  193,  194- —  Celui  des  saints,  193,
+Sceau  (Le)  du  caillou,  111,  179. —  Celai du  lion,  179. — Celui  des  prophètes,
+II,  193,  194- —  Celui  des  saints,  193,
 194.
 
 Sceau  impérial,  II,  61  et  suiv.  —  Le mot  sceau  désigne  aussi  le  vizirat,  64-
@@ -17035,14 +17659,18 @@ Sceau  impérial,  II,  61  et  suiv.  —  Le mot  sceau  désigne  aussi  le  
 —  Le  sceau  de  Mohammed,  61.
 Science.  Les  trois  conditions  que  toute
 
-science  doit  remplir,  1,  77,  note.  — Chapitre  sur  la  science.  Il ,  448.  —  Les sciences  cultivées  dans  les  pays  musulmans à  l'époque  où  Ibn  Khnldoun  écrivait, 45o  et  suiv.  —  Elles  forment  deux classes  :  les  sciences  qui  dérivent  de  la réflexion  (ou  raison),  et  celles  qui  dérivent de  la  tradition  (ou  foi),  ibid.  — Les  sciences  traditionnelles  sont  trèsnombreuses,  45 1,  et  très -encouragées
+science  doit  remplir,  1,  77,  note.  —
+Chapitre  sur  la  science.  Il ,  448.  —  Les sciences  cultivées  dans  les  pays  musulmans à  l'époque  où  Ibn  Khnldoun  écrivait, 45o  et  suiv.  —  Elles  forment  deux classes  :  les  sciences  qui  dérivent  de  la réflexion  (ou  raison),  et  celles  qui  dérivent de  la  tradition  (ou  foi),  ibid.  —
+Les  sciences  traditionnelles  sont  trèsnombreuses,  45 1,  et  très -encouragées
 chez    les    musulmans ,    453.   —  Les
 
-sciences  coraniques,  454  et  suiv.  — Celles  qui  se  rapportent  aux  traditions  ,• 463  et  suiv.  —  Les  diverses  classes des  scienciBs  inteliec(uetles  ou  philosophiques, III,  12  1.  —  Il  y  en  a  sept,
+sciences  coraniques,  454  et  suiv.  —
+Celles  qui  se  rapportent  aux  traditions  ,• 463  et  suiv.  —  Les  diverses  classes des  scienciBs  inteliec(uetles  ou  philosophiques, III,  12  1.  —  Il  y  en  a  sept,
 123.  —  Elles  furent  cultivées  en  Perse
 et  en  Grèce,  i23,  et  chez  les  Chaldéens  et  Assyriens ,  1 24  ;  ainsi  que  chez les  Coptes ,  ibid.  —  Elle  tlorissent  dans l'irac,  dans  la  Transoxiane  et  dans  le pays  des  Francs,  138,  129.  —  11  faut beaucoup  de  temps  pour  apprendre même  une  seule  science,  272,  273. —  11  y  en  a  qu'on  étudie  pour  ellesmêmes,  et  d'autres  qui  servent  uniquement à  l'acquisition  de  celles-là,
 283.  —  Celles  de  la  première  classe
-méritent  d'être  développées  longuement, ibid.;  mais  celles  de  la  seconde classe  ne  doivent  pas  être  étudiées  dans toutes  leurs  ramifications,  284.  — L'étude  des  sciences  religieuses  rend nécessaire  l'acquisition  d'autres  connaissances ,  298.  — Sciences  à  facultés,
+méritent  d'être  développées  longuement, ibid.;  mais  celles  de  la  seconde classe  ne  doivent  pas  être  étudiées  dans toutes  leurs  ramifications,  284.  —
+L'étude  des  sciences  religieuses  rend nécessaire  l'acquisition  d'autres  connaissances ,  298.  — Sciences  à  facultés,
 
 299,  note. — La  culture,  des  sciences  fut méprisée  par  les  premiers  musulmane ,
 
@@ -17051,7 +17679,8 @@ religieuses  furent  maltraités  par  les gouvernements  cjui  remplacèrent  l
 
 Science  divine  (La).  Voyez  Métaphysique.
 
-Science  nouvelle  (La),  ou  la  Philosophie DE  l'histoire  et  DE  LA  CIVILISA-TION. —  C'est  celle  dont  on  voit  l'ap-
+Science  nouvelle  (La),  ou  la  Philosophie DE  l'histoire  et  DE  LA  CIVILISA-
+TION. —  C'est  celle  dont  on  voit  l'ap-
 plication dans   les  Prolégomènes  d'Ibn
 
 DIBN  KHALDOUN.
@@ -17068,7 +17697,8 @@ Science  première  (La),  I,  382,  noie.
 
 S<".(E!(CES  (Les  sept),  111,  ia3.
 
-ScoLASTiQUE  (La  théologie).  Ses  prin cipes  et  l'hisloire  de  son  progrès  chez les  musulmans,  III,  Ao  et  suiv.  —  Application de  la  logique  à  la  scolastique.  60.  —  On  a  confondu  la  scolastique  avec  la  philosophie,  61,  6a.  — Cette  science  n'est  plus  nécessaire,  63.
+ScoLASTiQUE  (La  théologie).  Ses  prin cipes  et  l'hisloire  de  son  progrès  chez les  musulmans,  III,  Ao  et  suiv.  —  Application de  la  logique  à  la  scolastique.  60.  —  On  a  confondu  la  scolastique  avec  la  philosophie,  61,  6a.  —
+Cette  science  n'est  plus  nécessaire,  63.
 
 —  Principes  de  la  scolaslique  musulmane, 157. —  La  différence  entre  elle et  la  philosophie,  169,  170.
 
@@ -17082,7 +17712,8 @@ ScocciYA,  pays,  1,  j65,  noie.
 
 Seada,  réformateur  des  mœurs,  qui  parut dans  le  Maghreb,  II,  2o5.
 
-Seua  (Aoui.ad),  tribu  maghrébine,  I,  In-Irod.  Lvii.
+Seua  (Aoui.ad),  tribu  maghrébine,  I,  In-
+Irod.  Lvii.
 
 Skmaïn  (Ibx),  philosophe  mystique,  II, 19a,  note;  III,  io3.
 
@@ -17094,9 +17725,11 @@ II,  6,
 
 Le  secrétaire  d'Étal  chez
 
-les  Hafsides,  i5.  —  Cet  emploi  fut  trèshonorable  chez  les  Abbacides,  a6.  — Qualités  requises  dans  un  secrétaire , a8.  —  Épître  d'Abd  el-Hamîd  à  ce  sujet, 29  et  suiv.
+les  Hafsides,  i5.  —  Cet  emploi  fut  trèshonorable  chez  les  Abbacides,  a6.  —
+Qualités  requises  dans  un  secrétaire , a8.  —  Épître  d'Abd  el-Hamîd  à  ce  sujet, 29  et  suiv.
 
-Sectes  orthodoxes  (Les  quatre).  Voyez Ecoles  de  jdrisprudence.
+Sectes  orthodoxes  (Les  quatre).  Voyez
+Ecoles  de  jdrisprudence.
 
 Sectedr.  Signification  de  ce  terme  astrologique, II,  221  ,  note.
 
@@ -17121,7 +17754,8 @@ SÉGOVIE,  I,   i5o.
 Segura,  I,  i4o.
 Srhel.  Voyez  Sehl.
 Sehl  Iiîn  Abd Allah,  I,  260.
-Seul  Ibn  Haroun,  bibliothécaire  du  khalife El-Mamoun,  m,  386,  note.
+Seul  Ibn  Haroun,  bibliothécaire  du  kha-
+life El-Mamoun,  m,  386,  note.
 Seul   Idn   Malek,   littérateur    espagnol,
 
 III, /ia8,  note,  /i3i,  44o.
@@ -17176,7 +17810,8 @@ Selar,   émir  mamlouk.   Ses  trésors,   I,
 367.
 Selemiïa,  ville,  I,  Ma.
 Seleucie,  I,  ili-i,  i43.
-Semt,  personnage  contemporain  du  khalife Omar,  II,  87.
+Semt,  personnage  contemporain  du  kha-
+life Omar,  II,  87.
 Selma  Ibn  el-Abrech  ,  Iraditionniste ,  II ,
 
 187,  note.
@@ -17222,7 +17857,8 @@ Serata  (Abou),  chef  alide,  I,  121,  note, et  III ,  467  ;  II ,  263 ,  n
 
 Sebendîb,  île,  I,  120.
 
-Skrhocn,  secrétaire  du  khalife  omeîade Abd  el-Melek,  II,  22.
+Skrhocn,  secrétaire  du  khalife  omeîade
+Abd  el-Melek,  II,  22.
 
 Série  des  êtres  (La),  II,  436.
 
@@ -17267,7 +17903,8 @@ SiBTi  (Abod  'l-Cackm  ks-),  cVieïkli  et  cherîf,  111,  399,  noie.
 
 iiiiXA,  le  contrôle  et  la  fabricalion  des monnaies,  1,  /i6o  et  suiv.  II,  54i  55.
 
-Sicile  (La),  1,  i38,  i4i. —  Première  invasion de  cette  île  par  les  musulmans, II,  4o.  —  Sa  conquête  par  les  chrétiens, Al.
+Sicile  (La),  1,  i38,  i4i. —  Première  invasion de  cette  île  par  les  musulmans,
+II,  4o.  —  Sa  conquête  par  les  chrétiens, Al.
 
 Siddîk(Aboo  's-)  en-Nadji,  traditionniste.
 
@@ -17304,7 +17941,8 @@ SiHAN  (Le),  fleuve,  1,  1^3,  i5/i-
 SlKlLIYA,  île,  1,  i4i-
 SiKKA.  Voyez  SiccA.
 
-SiKKÎT  (Ibn  es-),  philologue  el  grammairien, III ,  320,  note.
+SiKKÎT  (Ibn  es-),  philologue  el  grammai-
+rien, III ,  320,  note.
 SÎLA,  îles,  I,  120,  note.
 Si I.CELA,  montagne,  I,  1^2.
 Silence  du  Prophète  en  jurisprudence,
@@ -17431,14 +18069,17 @@ Songes  (L'interprétation  dos),  III,  ii4.
 
 Songes  ou  visions.  En  quoi  ils  consistent, 1,21 1. — Le  genre  de  songes  qui  est  par-
 
-ticulier aux  prophètes,  212. —  Ce  que Mohammed  a  dit  des  songes,  210.  — 11  y  en  a  trois  espèces  ,216.  —  L'interprétation des  songes ,  III ,  1 1 4  et  suiv. — Théorie  des  songes,  1 15.  —  Ils  forment une  partie  du  prophétisme,  ibid. —  Ils font  obtenir  des  perceptions  du  monde invisible,  11 5.  —  H  y  a  deux  classes  , de  songes ,  117.  —  Marques  qui  font  reconnaître les  songes  vrais ,  ibid.
+ticulier aux  prophètes,  212. —  Ce  que
+Mohammed  a  dit  des  songes,  210.  — 11  y  en  a  trois  espèces  ,216.  —  L'interprétation des  songes ,  III ,  1 1 4  et  suiv. —
+Théorie  des  songes,  1 15.  —  Ils  forment une  partie  du  prophétisme,  ibid. —  Ils font  obtenir  des  perceptions  du  monde invisible,  11 5.  —  H  y  a  deux  classes  , de  songes ,  117.  —  Marques  qui  font  reconnaître les  songes  vrais ,  ibid.
 Songes  confus,  I,  ai 5,  216;  III,   117,
 
 !l8.
 
 Sonna  (La).  Les  gens  de  la  Sonna,  I,  436, note.  —  Tentatives  faites  dans  le  Maghreb pour  assurer  l'exécution  des  prescriptions imposées  par  la  Sonna,  II, 2o3,  2o4. — Ecoles  sonniles,  III,  6  et suiv.  —  Importance  de  la  Sonna,  a6.
 
-—  Le  style  des  doctrines  qui  composent la  Sonna  est  inimitable,  391. —  Voyez Tbaditions.
+—  Le  style  des  doctrines  qui  composent la  Sonna  est  inimitable,  391. —  Voyez
+Tbaditions.
 
 Sonna  (Gens  de  la),  III,  7.
 
@@ -17488,7 +18129,8 @@ SouL,  ville  du  Caucase,  I,   i5G.
 
 SoDR,  ville,  I,  i3i.
 
-Sourate.  La  dernière  qui  fut  révélée  à Mohammed,  I,  206.
+Sourate.  La  dernière  qui  fut  révélée  à
+Mohammed,  I,  206.
 
 Sourates  préservatrices  (Les),  III,
 176.
@@ -17508,9 +18150,12 @@ S0CVEHAINETÉ   (La).  Son  origine,  I,  89
 —  Quand  elle  échappe  à  une  famille elle  passe  ordinairement  à  une  autre famille  de  la  même  race,  So/J  et  suiv
 
 —  Cette  institution   n'est  pas  défen
-due  par  la  loi  divine,  Stjo.  —  Voyez Royauté.
+due  par  la  loi  divine,  Stjo.  —  Voyez
+Royauté.
 
-Souverains.  Les  souverains  sont  naturellement portés  à  s'emparer  de  toute l'autorité,  I.  34o  et  suiv.  —  Progrès de  leur  dominalion,  357  et  suiv.  — Quand  ils  s'engagent  dans  une  lutte avec  leur  propre  tribu  (ou  peuple), ils  se  font  appuyer  par  leurs  clients  et leurs  afl'ranchis,  372,  373.  —  Ce  qui arrive  quand  un  souverain  est  tenu  en Prolégomënes.  —  [ii.
+Souverains.  Les  souverains  sont  naturellement portés  à  s'emparer  de  toute l'autorité,  I.  34o  et  suiv.  —  Progrès de  leur  dominalion,  357  et  suiv.  —
+Quand  ils  s'engagent  dans  une  lutte avec  leur  propre  tribu  (ou  peuple), ils  se  font  appuyer  par  leurs  clients  et leurs  afl'ranchis,  372,  373.  —  Ce  qui arrive  quand  un  souverain  est  tenu  en
+Prolégomënes.  —  [ii.
 
 tutelle,  377.  —  Les  devoirs  d'un  souverain ,  383.
 
@@ -17537,7 +18182,8 @@ Station  de  l'union,  III,  io3.
 
 Style.  Comment  on  acquiert  un  beau style,  111,  329,  343  et  suiv.  —  Le style  naturel  et  le  style  orné,  3^2  et suiv.
 
-Style  épistolaire.  Comment  il  se  gâta, III,  399,  4oo.
+Style  épistolaire.  Comment  il  se  gâta,
+III,  399,  4oo.
 
 Style  naturel.  Ce  que  les  rhétoiiciens entendent  par  ce  terme,  III,  396.
 
@@ -17560,7 +18206,8 @@ Successions  (Le  partage  des),  111,  21 et  suiv.  i38  et  suiv.
 
 Suez,  I,  i23,  i3o.
 
-Suite  (La)  des  dynasties  musulmanes, I,3o5.
+Suite  (La)  des  dynasties  musulmanes,
+I,3o5.
 
 7>
 
@@ -17571,7 +18218,8 @@ PROLÉGOMÈNES
 SojETs  qu'on  peut  traiteh  dans  un  ouvrage, m,  264  et  suiv.
 
 Sultan.  Signification  de  ce  titre,  I,  882.
-—  On  le  donnait  quelquefois  aux  khalifes, 387.  —  Les  devoirs  d'un  sultan, II,  2,3.  —  Il  fera  bien  de  se  faire  assister par  un  de  ses  parents  ou  par  un des  clients  de  sa  famille,  2.  —  Ce  titre fut  donné  à  Djafer  Ibn  Yaliya  le  Barmekide  ,  parce  qu'il  avait  l'entière  administration de  l'empire ,  9. —  Les  princes qui  avaient  enlevé  aux  kbalifes  le  pouvoir temporel  prirent  le  titre  de  sultan,
+—  On  le  donnait  quelquefois  aux  khalifes, 387.  —  Les  devoirs  d'un  sultan,
+II,  2,3.  —  Il  fera  bien  de  se  faire  assister par  un  de  ses  parents  ou  par  un des  clients  de  sa  famille,  2.  —  Ce  titre fut  donné  à  Djafer  Ibn  Yaliya  le  Barmekide  ,  parce  qu'il  avait  l'entière  administration de  l'empire ,  9. —  Les  princes qui  avaient  enlevé  aux  kbalifes  le  pouvoir temporel  prirent  le  titre  de  sultan,
 10. —  Progrès  et  déclin  de  l'autorité
 d'un  sultan,  99,  100.  —  Ce  titre  fut porlé  par  les  souverains  de  l'Orient  et de  l'Occident,  III,  465.
 
@@ -17678,7 +18326,8 @@ Tahebiya  ,  contrée,  1/18,  note.
 
 Tahmîd.  Signification  de  ce  mot,  II,  57, note.
 
-Tahyaten  Ibn  Omar,  chef  inérinide,  I, Inlrod.  xxxiii.
+Tahyaten  Ibn  Omar,  chef  inérinide,  I,
+Inlrod.  xxxiii.
 
 Taïf,  ville,  II,  393,  note.
 
@@ -17700,7 +18349,8 @@ m,  121.
 
 Talecan,  ville,  1,  i34.
 
-Talha  Ibn  Obeîd  Allah,  compagnon  de Mohammed  ;  ses  richesses,  I,  /i  16,  4 17, note.
+Talha  Ibn  Obeîd  Allah,  compagnon  de
+Mohammed  ;  ses  richesses,  I,  /i  16,  4 17, note.
 
 Tàlicat,  titre  d'un  traité  sur  la  jurisprudence, m,  37.
 
@@ -17714,7 +18364,8 @@ III,  37.
 
 Talout  (Saul).  Anecdote  racontée  de  lui dans  le  Coran,  II,  180,  note.
 
-Tambours.  Leur  utilité,  II,  48,  5o.  — Leur  nomlire  chezles  Almohades  et  chez les  Mérinides,  52.
+Tambours.  Leur  utilité,  II,  48,  5o.  —
+Leur  nomlire  chezles  Almohades  et  chez les  Mérinides,  52.
 
 Tamerlan,  I,  Introd.  lxxxiv  et  suiv.
 
@@ -17726,9 +18377,12 @@ Taoualê  en-Anouar,  traité  de  théologie scolasti([uc,  III,  62.
 
 Taoughzout,  château,  I,  Inlrod.  iv,  lxvii, note.
 
-Taochîd  eu  Tauhîd,  terme  de  soufisme, III,  87,  note,  96,  note.  —  Signification de  ce  terme  chez  les  Motazeliles ,  III ,  70.
+Taochîd  eu  Tauhîd,  terme  de  soufisme,
+III,  87,  note,  96,  note.  —  Signification de  ce  terme  chez  les  Motazeliles ,  III ,  70.
 
-Taoukîa  (^y).  Explication  de  ce  terme, I,  Inlrod.  XXXIV,  note,  xxxv;  II,  27.  — Celles  de  Djafer  le  Barmckide  étaient très-recherchées  à  cause  de  l'élégance de  leur  style,  27.
+Taoukîa  (^y).  Explication  de  ce  terme,
+I,  Inlrod.  XXXIV,  note,  xxxv;  II,  27.  —
+Celles  de  Djafer  le  Barmckide  étaient très-recherchées  à  cause  de  l'élégance de  leur  style,  27.
 
 Tarablos,  ville,  I,  i3i.
 
@@ -17805,7 +18459,8 @@ Teïma,  ville,  I,  i3a.
 
 Teintures  (Les),  terme  d'alchimie,  III, ai8.
 
-Tekmila,  diclioiinaire  biographique,  II, Sgd,  note.
+Tekmila,  diclioiinaire  biographique,  II,
+Sgd,  note.
 
 Tekrît,  ville,  I,  1^5.
 
@@ -17818,17 +18473,20 @@ Tei.hîn,  air  de  musique,  III,  42'J,  A27.
 Tell  (Le),  au  pluriel  Toloul,  I,  Introd.
 Lxviii,  177,  256,  note.  —  Les  gardes du  Tell,  177.
 
-Telmîd  Ibn  Zeïdoun,  professeur  tunisien  , I,  Introd.  XXV.
+Telmîd  Ibn  Zeïdoun,  professeur  tunisien  ,
+I,  Introd.  XXV.
 
 Temiiîd,  traité  de  droit,  I,  Introd.  xx , noie,  XXII.
 
-Temîmi  (Abou 'l- Abbas),  jurisconsulte, III,  1/48,  note.
+Temîmi  (Abou 'l- Abbas),  jurisconsulte,
+III,  1/48,  note.
 
 Temmam  (Aboc),  poète,  III,  376,  note.
 
 Tempérament.  En  quoi  il  consiste,  I, 34 1 . — Pourqu'un  tempérament  existe, il  faul  qu'un  des  quatre  éléments  prédomine sur  les  autres,  III,  267.
 
-Temple  de  Jébiisalkm  (Le).  Bâti  par  Salomon,  II,  264.  — Rebâti  par  les  Juifs après  leur  retour  de  la  captivité,  365, aG6.  —  Rebâti  encore  parHérode,  266. —  Détruit  par  Titus,  ibul.  —  Rebâti  par Omar  et  ensuite  par  El-Ouelîd ,  267,
+Temple  de  Jébiisalkm  (Le).  Bâti  par  Salomon,  II,  264.  — Rebâti  par  les  Juifs après  leur  retour  de  la  captivité,  365, aG6.  —  Rebâti  encore  parHérode,  266. —  Détruit  par  Titus,  ibul.  —  Rebâti  par
+Omar  et  ensuite  par  El-Ouelîd ,  267,
 268. — Les  Francs  y  construisirent  une
 église  que  Saladtn  fit  abattre  afin  d'y reconstruire  la  mosquée  dans  sa  forme actuelle,  2G8.
 
@@ -17860,9 +18518,11 @@ D'IBN  KHALDOUN.
 
 Terkech  (Les),  peuple,  1,  :G3.
 
-Terme  (Le)  d'une  planète,  en  astrologie, II,  22  1,  note.
+Terme  (Le)  d'une  planète,  en  astrologie,
+II,  22  1,  note.
 
-Termes  TECHNIQUES.  Leur  emploi  dans  les sciences  et  dans  les  arts,  II,  4^0.  — Ceux  des  maîtres  anciens  difFéraient  de ceux  des  modernes,  ibid.  —  Ceux  qui sont  employés  dans  la  science  des  tradilions,  ^67,  48 1  et  suiv.  —  Divers systèmes  de  termes  techniques  nuisent à  l'acquisition  de  connaissances  scientifiques, III,  271.  —  Les  termes  techniques varient  selon  les  écoles,  298.
+Termes  TECHNIQUES.  Leur  emploi  dans  les sciences  et  dans  les  arts,  II,  4^0.  —
+Ceux  des  maîtres  anciens  difFéraient  de ceux  des  modernes,  ibid.  —  Ceux  qui sont  employés  dans  la  science  des  tradilions,  ^67,  48 1  et  suiv.  —  Divers systèmes  de  termes  techniques  nuisent à  l'acquisition  de  connaissances  scientifiques, III,  271.  —  Les  termes  techniques varient  selon  les  écoles,  298.
 
 TrRMiD,  ville,  i36.
 
@@ -17870,7 +18530,8 @@ Termidi  (Et-),  tradilionniste,  I,  87,  note.
 
 Tebnodt,  ville,  I,  i3o,  note.
 
-Teroumît  (Ibn),  chefd'une  trihu  herbère, I ,  Inirod.  XXV.
+Teroumît  (Ibn),  chefd'une  trihu  herbère,
+I ,  Inirod.  XXV.
 
 Terre  (La).  Description  de  sa  partie  habitée ,  1 ,  90  et  suiv.  —  Le  quart  septentrional de  la  terre  a  une  population plus  forte  que  le  quart  méridional ,  99 et  suiv.  —  Limites  de  la  partie  habitable de  la  terre,  101  et  sniv.  107.
 
@@ -17965,7 +18626,8 @@ Titres  d'honneuk,  I,  465,  tiGd.  —  Origine de  leur  emploi ,  ibid.
 
 Titus.  Il  prend  Jérusalem,  II,  266.
 
-Tlemcen,  I,  127.  —  Siège  de  cette  ville par  le  sultan  mérinide  Abou  '1-Hacen, I,  Introd.  XXIV,  note  ;  "et  parle  sultan mérinide  Youçof  Ibn  Yacoub,  II ,  2o3, note.
+Tlemcen,  I,  127.  —  Siège  de  cette  ville par  le  sultan  mérinide  Abou  '1-Hacen,
+I,  Introd.  XXIV,  note  ;  "et  parle  sultan mérinide  Youçof  Ibn  Yacoub,  II ,  2o3, note.
 
 ToBBÂ.  Fables  racontées  de  ces  princes,
 
@@ -18055,23 +18717,29 @@ Trabezonda,  ville,  I,  i56,
 
 Trablos,  ville,  I,  i42.
 
-Tradition  (Gens  de  la).  Les  disciples  de Malek,III,6.
+Tradition  (Gens  de  la).  Les  disciples  de
+Malek,III,6.
 
 Tradition  des  drapeaux,  II,  176,  177.
 
 Tradition  de  Yacîn,  II,  178.
 
-Traditions.  Les  six  recueils  de  traditions, I,  Inlrod.  XXIII  et  note.  —  Traditions concernant  le  Fatemide  attendu  et  leur peu  de  valeur,  II ,  1 58  et  suiv.  —  Note
+Traditions.  Les  six  recueils  de  traditions,
+I,  Inlrod.  XXIII  et  note.  —  Traditions concernant  le  Fatemide  attendu  et  leur peu  de  valeur,  II ,  1 58  et  suiv.  —  Note
 
 D'IBN  KHALDOUN.
 
 567
 
-sur  les  recueils  de  traditions,  i5g.  — Classification  des  traditions,  476. — Nombre  tics  Iradilions  quo  les  quatre grands  imams  ont  transmises,  477,
+sur  les  recueils  de  traditions,  i5g.  —
+Classification  des  traditions,  476. —
+Nombre  tics  Iradilions  quo  les  quatre
+grands  imams  ont  transmises,  477,
 478.  —  Règles  qui  ont  présidé  à  la
 classification  des  traditions  dans  les recueils,  ^78,  48o.  — Les  traditions abrogeantes  et  abrogées,  III,  a8.
 
-Traditionnistes.  Indication  de  plusieurs qui  furent  compagnons  de  Mohammed, II,  159.  —  La  plupart  des  tradition-' nistes  étaient  de  race  persane,  III,  299.
+Traditionnistes.  Indication  de  plusieurs qui  furent  compagnons  de  Mohammed,
+II,  159.  —  La  plupart  des  tradition-' nistes  étaient  de  race  persane,  III,  299.
 
 Traitements.  Leur  diminution  amène une  diminution  dans  le  revenu.  II, io5  et  suiv.
 
@@ -18093,7 +18761,8 @@ Trébizonde,.!,  i56.
 
 Trésor.  Celui  qui  était  renfermé  dans  le temple  de  la  Mecque,  II,  262.
 
-Trésors  cachés.  Chapitre  sur  la  recherche des  trésors,  II,  828  et  suiv.  —  Ce  qui porte  à  les  chercher,  33o. —  C'est  une folie  que  de  les  chercher,  334-  —  Km Egypie,  il  y  en  avait  dans  les  anciens tombeaux,  335.
+Trésors  cachés.  Chapitre  sur  la  recherche des  trésors,  II,  828  et  suiv.  —  Ce  qui porte  à  les  chercher,  33o. —  C'est  une folie  que  de  les  chercher,  334-  —  Km
+Egypie,  il  y  en  avait  dans  les  anciens tombeaux,  335.
 
 Tribus.  Voyez  Arabes.
 
@@ -18109,7 +18778,10 @@ Tripoli  d'Afrique,  I,  128.
 
 Trompettes;  leur  utilité,  II,  48,  5o.
 
-Trône  (Le) ,  II ,  53.  —  Maoïiîa ,  fils  d'Aboii Sofyan,  fut  le  premier  souverain  qui' en  lit  usage  dans  l'islamisme,  53.  — Celui  d'El-Macaucas,  54.
+Trône  (Le) ,  II ,  53.  —  Maoïiîa ,  fils  d'Aboii
+Sofyan,  fut  le  premier  souverain  qui'
+en  lit  usage  dans  l'islamisme,  53.  —
+Celui  d'El-Macaucas,  54.
 
 Troupes  étrangères.  Motifs  de  leur  emploi, I,  346;  II,  82,83.
 
@@ -18121,7 +18793,8 @@ Tunis,  I,  128.  —  Élat  des  arts  dans  cette ville,  11,362.
 
 TuRCOMANS  (Les),  I,  i43.
 
-Turcs  (Le  pays  des),  I,  i35,  iS^.  —  Il faut  regarder  comme  une  fable  l'histoire de  la  conquête  de  ce  pays  par  les Himyerites,  22 ,  aS.
+Turcs  (Le  pays  des),  I,  i35,  iS^.  —  Il faut  regarder  comme  une  fable  l'histoire de  la  conquête  de  ce  pays  par  les
+Himyerites,  22 ,  aS.
 
 Tutelle.  Ce  qui  arrive  dans  un  empire quand  le  sultan  est  tenu  en  tutelle,  I, 377  et  suiv.
 
@@ -18156,7 +18829,8 @@ Universel  (L')  xaturel  du  dehors  (les nniversaux  objeclifs),  III,  i58.
 
 Usages.  Les  musulmans  de  l'Espagne  ont adopté  les  usages  des  cliiéliens,  1,
 307.  —  Les  khalifes  et  leurs  lieute-
-nants adoptèrent  les  usages  des  Perses, II,  5o.  —  Quelques  usages  de  la  civilisation se  retrouvent  encore  aujourda.ns  la  Transoxiane,  I,  3o2.
+nants adoptèrent  les  usages  des  Perses,
+II,  5o.  —  Quelques  usages  de  la  civilisation se  retrouvent  encore  aujourda.ns  la  Transoxiane,  I,  3o2.
 
 Usurpateurs.  Conduite  ordinaire  d'un chef  qui  usurpe  le  pouvoir  dans  une ville,  II,  3i4,3i5.
 
@@ -18170,7 +18844,8 @@ Venise  (Le  golfe  ou  canal  de),  I,  94, i38,  i53.
 
 Vénitiens;  leur  pays,  I,  i4i.
 
-Vers.  Chaque  vers,  en  arabe,  se  compose de  deux  hémistiches  et  doit  offrir  un .sens  complet,  III,  ?66,  367.  —  Voyez Enjambement. —  Comment  on  apprend à  composer  en  vers,  376  et  suiv.  379.
+Vers.  Chaque  vers,  en  arabe,  se  compose de  deux  hémistiches  et  doit  offrir  un .sens  complet,  III,  ?66,  367.  —  Voyez
+Enjambement. —  Comment  on  apprend à  composer  en  vers,  376  et  suiv.  379.
 
 —  Pour  bien  composer  des  vers,  il faut  vivre  dans  la  retraite,  au  milieu d'un  beau  jardin,  et  entendre  des  sons agréables,  378.  —  Ibn  Recb.ik  est  le premier  auteur  qui  ait  écrit  sur  l'art  de faire  des  vers,  ibid.
 
@@ -18213,13 +18888,17 @@ de  trop  d'aisance  pour  être  braves,  I, »  '  a63. — La  prospérité  
 
 —  Pourquoi  certaines  capitales  se  soutiennent après  la  chute  de  l'empire, a 39.  —  Les  grandes  villes  et  les  gros édifices  ne  peuvent  être  construits  que par  des  souverains  très-puissants,  3/ii et  8uiv.  —  Le  meilleur  emplacement pour  une  ville  ,  2A7  et  suiv.  —  L'emplacement qui  convient  le  mieux,  à  une ville  maritime,  a5i,  a 62.  —  Pourquoi les  villes  sont  peu  nombreuses  en  Ifrîkiya  et  dans  le  Maghreb,  271  et  suiv. — Comment  les  villes  tombent  en  ruine , 276  et  suiv.  —  La  prospérité  de  certaines villes  tient  à  la  grandeur  de  leur population,  277  et  suiv.  —  Une  ville qui  surpasse  une  autre  en  population la  surpasse  aussi  en  richesses,  279,
 280.  — ^La  prospérité  des  grandes  villes
-dépend  de  la  durée  des  dynasties  qui  y ont  régné,  29A.  —  Les  villes  tombent en  ruine  lors  de  la  chute  des  empires dont  elles  furent  les  capitales,  307  et suiv.  —  Causes  de  leur  ruine,  ibid.  — Exemples,  Sog.  —  Certaines  villes  se distinguent  par  la  culture  de  certains arts,  3 12.  —  Les  dialectes  des  villes, 3 1 6  et  suiv.  —  Les  habitants  des  villes ne  parlent  pas  l'arabe  correctement,  III , 354- —  Voyez  Langue  arabe.
+dépend  de  la  durée  des  dynasties  qui  y ont  régné,  29A.  —  Les  villes  tombent en  ruine  lors  de  la  chute  des  empires dont  elles  furent  les  capitales,  307  et suiv.  —  Causes  de  leur  ruine,  ibid.  —
+Exemples,  Sog.  —  Certaines  villes  se distinguent  par  la  culture  de  certains arts,  3 12.  —  Les  dialectes  des  villes, 3 1 6  et  suiv.  —  Les  habitants  des  villes ne  parlent  pas  l'arabe  correctement,  III , 354- —  Voyez  Langue  arabe.
 Vision  (La  phase  de  la),  en  soufisme, III,
 79, 80,81.
 
 Vision  spirituelle.  Voyez  Songes.
 
-Vizir.  Signification  de  ce  mot  et  sa  dérivation, II,  4-  —  Les  fonctions  du  viziral  dans  les  temps  anciens,  4,  5.  — Les  Arabes  païens  désignaient  Abou Bekr  par  le  titre  de  vizir,  6.  —  Omar servait  de  vizir  à  Abou  Bekr,  et  Ali  à Omar,  ibid.  —  Les  devoirs  d'un  vizir sous  les  Omeïades  et  les  Ahbacides,  8,
+Vizir.  Signification  de  ce  mot  et  sa  dérivation, II,  4-  —  Les  fonctions  du  viziral  dans  les  temps  anciens,  4,  5.  —
+Les  Arabes  païens  désignaient  Abou
+Bekr  par  le  titre  de  vizir,  6.  —  Omar servait  de  vizir  à  Abou  Bekr,  et  Ali  à
+Omar,  ibid.  —  Les  devoirs  d'un  vizir sous  les  Omeïades  et  les  Ahbacides,  8,
 9.  —  Sous  les  Turcs  mamlouks ,  ce  titre
 fut  porté  par  le  directeur  des  contributions, 11.  —  Les  attributions  du  vizir .sous  les  Turcs  mamlouks,  11,  18,  24, a 5.  —  Sous  les  Omeïades  d'Espagne, les  attributions  du  vizir  furent  partagées en  plusieurs  classes,  ayant  chacune  un vizir  spécial  ,11.
 
@@ -18227,7 +18906,8 @@ ViZIBAT  DE  DÉLÉGATION,  II,  9.
 
 ViziRAT  d'exécution,  II,  g.
 
-Voie.  Signification  de  ce  mot  chez  les  soufis  et  les  derviches,  II,  191,  note.  — Chez  les  tradilionnistes  il  signifiait  la filière  par  laquelle  une  tradition  leur était  parvenue,  II,  469;  III,  28.
+Voie.  Signification  de  ce  mot  chez  les  soufis  et  les  derviches,  II,  191,  note.  —
+Chez  les  tradilionnistes  il  signifiait  la filière  par  laquelle  une  tradition  leur était  parvenue,  II,  469;  III,  28.
 
 Voilés  (Les  peuples),  I,  ii5,  laa.
 
@@ -18252,7 +18932,8 @@ PROLÉGOMÈNES
 Xativa,  ville,  I,  lAo.
 Xeml,  rivière,  III,  AAt-
 
-XÉRÈS,  I,  iSg Xdcab,  ville,  I,  i4o.
+XÉRÈS,  I,  iSg
+Xdcab,  ville,  I,  i4o.
 
 YaCER   (AbOd),  II,   311,212.
 
@@ -18260,11 +18941,13 @@ Yachbek,  émir  turc,  I,  Introd.  lxxxv.
 
 Yacîn  EL-EiDJLi,  tradilionniste.  II,  178.
 
-Yacoub  Ibn  Ali,  chef  arabe  maghrébin, I,  Introd.  XLix,  Lin,  LVi.
+Yacoub  Ibn  Ali,  chef  arabe  maghrébin,
+I,  Introd.  XLix,  Lin,  LVi.
 
 Yacodb  Ibn  Cheïba,  auteur  d'une  collection de  traditions,  II,  182,  note.
 
-Yacoub  el-Hadrami,  lecteur  coranique, I ,  Introd.  XX ,  note.
+Yacoub  el-Hadrami,  lecteur  coranique,
+I ,  Introd.  XX ,  note.
 
 Yacoub  Ibn  Sofyan,  traditionniste ,  II, 164,  note.
 
@@ -18285,11 +18968,14 @@ Y.AGHMORACEN  Ibn  Zîan.  Ce  prince  ne  parlai! que  berber,  I,  379. —  C
 
 Yahya.  Voyez  Younos  (Ibn).
 
-Yahya,  frère d 'Ibn  Khatdoun.  Voyez Khal-DOON  (Yahta).
+Yahya,  frère d 'Ibn  Khatdoun.  Voyez Khal-
+DOON  (Yahta).
 
-Yahya  el-Khazradjt  ,  lillérateur  espagnol , III,  43i.
+Yahya  el-Khazradjt  ,  lillérateur  espagnol ,
+III,  43i.
 
-Yahya  el-Mamoun.  Voyez  Dhî  'n-Noun (Ibn).
+Yahya  el-Mamoun.  Voyez  Dhî  'n-Noun
+(Ibn).
 
 Yahya  el-Mamocn  Ibn  Dhi  'n-Noun, prince espagnol  et  souverain  de  Tolède,  I, 353,  note;  m,  Ziî^.
 
@@ -18355,7 +19041,8 @@ Yebmouk  (Bataille  de),  I,  3a5.
 
 Yestasb,  roi  des  Perses,  I,  20,  22.
 
-Yezîd,  fils  de  Moaouîa.  Motifs  qui  portèrent son  père  Moaouîa  à  lui  léguer son  autorité,  I,  4191  427.  —  Il  aimait la  musique,  iSo.  —  Appréciation  de Sa  conduite  envers  El-Hoceïn,  ^Sg  et suiv.
+Yezîd,  fils  de  Moaouîa.  Motifs  qui  portèrent son  père  Moaouîa  à  lui  léguer son  autorité,  I,  4191  427.  —  Il  aimait la  musique,  iSo.  —  Appréciation  de
+Sa  conduite  envers  El-Hoceïn,  ^Sg  et suiv.
 
 Yezîd  Ibn  Abi  Zîad,  traditionniste,  II,
 176,  177,  178.
@@ -18468,7 +19155,8 @@ Zeïdiïa.  Voyez  Zeïdites.
 
 Zeï.n  el-Abedîn,  I,  4o3;  II,  263,  note.
 
-Zeïtoun  (Ibn),  cadi  marocain  et  élève  de Fakhr  ed-Dîn  er-Razi,  II,  44a.
+Zeïtoun  (Ibn),  cadi  marocain  et  élève  de
+Fakhr  ed-Dîn  er-Razi,  II,  44a.
 
 Zeïvat  (Abou  Mehdi  Eïça  Ibn  ez-),  oaéli espagnol,  III,  106.
 
@@ -18492,9 +19180,11 @@ Zenati  (Ez-),\auteur  d'un  traité  sur  la géomancie,  I;  a34,  note.
 
 Zendj  (Les),  I,  119. —  Ce  qu'Avicenne u  dit  de  leur  couleur,  172.  —  Peuples qu'on  désigne  par  ce  nom,  171,  172.
 
-Zebâa  (Abou),  surnom  d'Asin  Ibn  Dja-BER,  traditionniste,  II,  179,  i85.
+Zebâa  (Abou),  surnom  d'Asin  Ibn  Dja-
+BER,  traditionniste,  II,  179,  i85.
 
-Zeràa  (Abou  Abd  er-Rahman  ed-Di-MACHKi),  traditionniste,  II,  i64,  note.
+Zeràa  (Abou  Abd  er-Rahman  ed-Di-
+MACHKi),  traditionniste,  II,  i64,  note.
 
 Zerâa  (Abou).  Voyez  Rouh  Ibn  Zinbàa.
 
@@ -18504,7 +19194,8 @@ Zercala  (Ez-).  Voyez  Arzachel.
 
 Zerkech,  espèce  de  brocart,  II,  68.
 
-Zerzali  (Ez-),  professeur  tunisien,  1, Introd.  XXI.
+Zerzali  (Ez-),  professeur  tunisien,  1,
+Introd.  XXI.
 
 Zerzeb  (Ibn),  médecin  et  astronome  espagnol, I,  Introd.  XLiv.
 
@@ -18529,7 +19220,8 @@ ZiRR  Ibn  Hobeïch,  traditionniste ,  II, 162  ,  noie.
 
 ZiRVAB,  musicien,  II,  421,  422.
 
-ZoBEÎDi  (Abd  Allah  ez-),  traditionniste, II,  184 ,  note.
+ZoBEÎDi  (Abd  Allah  ez-),  traditionniste,
+II,  184 ,  note.
 
 Zobeïdi  (Abou  Abd  Allah  ez),  m«/ii  tunisien ,  I ,  Introd.  XIX.
 
@@ -18537,11 +19229,13 @@ ZoBEÎDi  (AbouBekb  ez-),  lexicographe  et littérateur,  III,  3i6,  noie.
 
 Zobeïr  (Ez-)  ,  émir  de  Cordoue,  III,  426, note.
 
-ZoBEÏR  (Ez  )  Ibn  el-Aouwam,  un  des Compagnons.  Ses  richesses,  I,  4 16.
+ZoBEÏR  (Ez  )  Ibn  el-Aouwam,  un  des
+Compagnons.  Ses  richesses,  I,  4 16.
 
 ZoBEÏR  (Abd  Allah  Ibn  ez-).  Sa  conduite examinée,  l,  442,  443.  — Il  rebâtit  le temple  de  la  Mecque,  II,  257,  258.
 
-Zobeïr  (Ibn  ez-).  Voyez  Hicham  Ibn OnouA.
+Zobeïr  (Ibn  ez-).  Voyez  Hicham  Ibn
+OnouA.
 
 Zocac  (Ez-),  le  détroit  de  Gibraltar,  I,
 
@@ -18559,7 +19253,8 @@ ZoiiEÎR  (  Abou  Bekk  Ibn  ) ,  espagnol ,  III ,
 
 ZoHEL  (La  planète),  I,  a,  note.
 
-ZoHÉRiENs  (Les),  classe  de  géomanciens, I,  a4o.
+ZoHÉRiENs  (Les),  classe  de  géomanciens,
+I,  a4o.
 
 ZoHR  (Abou  Bekr  Ibn),  III,  ^37,  note,
 429.
@@ -18570,7 +19265,8 @@ Zohb  (Abou  'l-Rhattab  Ibn),  poêle  espagnol, III,  426,  note,  ^27.
 
 ZoHRi  (Ibn  Chihab  ez  ) .  tradilionnisle, 1 ,  1 5 ,  noie.
 
-ZoLAMi  (ftntt«6ow),II,  Aii-ZoMMOUM  (Ez-),  pays,  I,  i3.S,  note.
+ZoLAMi  (ftntt«6ow),II,  Aii-
+ZoMMOUM  (Ez-),  pays,  I,  i3.S,  note.
 
 ZoNEÏM  (Ibn).  Voyez  Sarïa.
 
@@ -18580,7 +19276,8 @@ Zou'l-Carneïn.  Voyez  Dhou 'l-Carneïn.
 
 ZoCAODA  (Le  pays  des),  II,  443,  noie.
 
-Z0UAODÎ  (Abou  'l-Abbas  ez-),  lecteur  du Coran,  l,  Introd.  xxiv.
+Z0UAODÎ  (Abou  'l-Abbas  ez-),  lecteur  du
+Coran,  l,  Introd.  xxiv.
 
 ZouAOUï  (Abou  Ali  Nacer  ed-Dîn  ez-), savant  de  Bougie  ,  III ,  21.
 
@@ -18592,6 +19289,8 @@ FIN   DE   L'INDEX  GENERAL  ET  DE   L'OUVRAGE.
 
 BINDINGLIST    MAV  15  19.54
 
-University  of  Toronto Library
+University  of  Toronto
+Library
 
-Adue  Libraiy  Gard  Pocket LOWE-MARTIN  CO.  Limited
+Adue  Libraiy  Gard  Pocket
+LOWE-MARTIN  CO.  Limited

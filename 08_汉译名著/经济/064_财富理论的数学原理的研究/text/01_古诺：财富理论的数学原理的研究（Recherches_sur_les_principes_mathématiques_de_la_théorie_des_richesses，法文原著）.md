@@ -99,7 +99,8 @@ RECTEUR DE L’ACADÉMIE ET PROFESSEUR A LA FACULTÉ DES SCIENCES
 
 . DE GRENOBLE.
 
-Àvrau.c'êEGÔai ■mxvTa dwiavrov , «Gîrep XpUffoü xprîp.aTa y.at y^uooç.
+Àvrau.c'êEGÔai ■mxvTa dwiavrov , «Gîrep
+XpUffoü xprîp.aTa y.at y^uooç.
 
 Ptorf. de eî ap. Delph. s.
 
@@ -115,7 +116,8 @@ RUE PIERRE— SÀRRAZIN, N° 12 .
 
 1838
 
-La science à laquelle ôn donne le nom d'Èconomie politique , et, qui a si fort occupé les esprits depuis un siècle , est âujourd ? hui plus répandue que jamais. Elle est entrée avec la / politique proprement dite en partage de ces grands journaux qui sont le plus puissant ins tru-! ment de publicité ; mais ôn a tant été fatigué de / .théories et de systèmes , que maintenant on veut, 1, comme on dit , du positif , c'est-à-dire dans I cette matière , des relevés de douane , dés docuj. ments statistiques , des renseignements administratifs, propres a éclairer par l'expérience ces \ questions importantes qui s'agitent devant Je pays , et auxquelles toutes les classes de la société sont si directement intéressées .
+La science à laquelle ôn donne le nom d'Èconomie politique , et, qui a si fort occupé les esprits depuis un siècle , est âujourd ? hui plus répandue que jamais. Elle est entrée avec la / politique proprement dite en partage de ces grands journaux qui sont le plus puissant ins tru-! ment de publicité ; mais ôn a tant été fatigué de / .théories et de systèmes , que maintenant on veut, 1, comme on dit , du positif , c'est-à-dire dans
+I cette matière , des relevés de douane , dés docuj. ments statistiques , des renseignements administratifs, propres a éclairer par l'expérience ces \ questions importantes qui s'agitent devant Je pays , et auxquelles toutes les classes de la société sont si directement intéressées .
 
 Je n'ai rien à objecter à cette disposition des , esprits^ : elle est bonne ^ elle est conforme aux lois qui dirigent le développement de toutes les
 
@@ -123,9 +125,12 @@ Je n'ai rien à objecter à cette disposition des , esprits^ : elle est bonne ^ 
 
 VI
 
-branches des sciences. Je ferai seulement observer que la théorie ne doit pas être confondue avec les systèmes, quoique nécessairement, dans Tenfance des sciences , l’esprit de système se charge d’ébaucher les théories. J ajouterai que la théorie doit toujours avoir sa part, si petite qu’ôn veuille la lui faire , et qu’il doit être permis à un homme de ma profession, plus qu à tout autre, d’envisager exclusivement sous le point de vue théorique un sujet d’intérêt général , qui "a tant de faces diverses.
+branches des sciences. Je ferai seulement observer que la théorie ne doit pas être confondue avec les systèmes, quoique nécessairement, dans
+Tenfance des sciences , l’esprit de système se charge d’ébaucher les théories. J ajouterai que la théorie doit toujours avoir sa part, si petite qu’ôn veuille la lui faire , et qu’il doit être permis à un homme de ma profession, plus qu à tout autre, d’envisager exclusivement sous le point de vue théorique un sujet d’intérêt général , qui
+"a tant de faces diverses.
 
-Mais le titré de cét ouvrage n’annonce pas seulement dés recherches théoriques , il indiqué àussi qué j’ai rintention d’y appliquer les formes ( êt les symboles de l’analyse mathématique : or ’ceîst-là , je le confesse , un plan qui* doit m’attirer tout d’ abord la réprobation dés théoricien s aci 'crédites. Téùs se sont élevés comme dé concert r contre ï’èmploides formés mathématiques , et il j "Serait Sans douté difficile aujourd’hui de vaincre ! fin préjugé que de bons ësprits , tels que Smith ét d’ attirés ëcfivainsplus modernes , ont côn-
+Mais le titré de cét ouvrage n’annonce pas seulement dés recherches théoriques , il indiqué àussi qué j’ai rintention d’y appliquer les formes
+( êt les symboles de l’analyse mathématique : or ’ceîst-là , je le confesse , un plan qui* doit m’attirer tout d’ abord la réprobation dés théoricien s aci 'crédites. Téùs se sont élevés comme dé concert r contre ï’èmploides formés mathématiques , et il j "Serait Sans douté difficile aujourd’hui de vaincre ! fin préjugé que de bons ësprits , tels que Smith ét d’ attirés ëcfivainsplus modernes , ont côn-
 
 ' ^ ( I - ^ - * ..r.
 
@@ -167,7 +172,8 @@ tières semblent d'ailleurs s'être fait une idée
 
 v- - - ‘ - . i ^ . . - 2. s .* '» . ; J ~ ■ o <_■ f- "C- ■-* i
 
-fausse de la nature des applications de l'analyse mathématique à la théorie des richesses. On s’est figuré que l'emploi des signes çt des formules ne pouvait avoir d'autre but que celui de conduire à des calculs numériques ; et comme On sentait bien que le suiet répugne à cette dé-
+fausse de la nature des applications de l'analyse mathématique à la théorie des richesses. On s’est figuré que l'emploi des signes çt des formules ne pouvait avoir d'autre but que celui de conduire à des calculs numériques ; et comme
+On sentait bien que le suiet répugne à cette dé-
 
 <. ■ ' . l ï ^ T. / ‘ A J ï ' . JT, . . O j k c- ^ = ; . '
 
@@ -177,7 +183,9 @@ c. ^ j - ' - v ' t v - 4 j , * 7 j. ^ - J
 
 formules était* sinon susceptible d'induire en erreur , au moins oiseux et pëdantesque. Mais
 
-les personnes versées dans Y analyse mathématique savent qu’elle n’a pas seulement pour objet de calculer des nombres ; qu’elle est aussi employée à trouver des relations entre des gran-I deurs que Von ne peut évaluer numériquement , entre des fonctions dont la loi n’es.t pas suscepi tible de s’exprimer par des symboles algébriques - C’est ainsi que la théorie des probabilités fournit la démonstration de propositions très importantes , quoiqu’on ne puisse évaluer numéri-
+les personnes versées dans Y analyse mathématique savent qu’elle n’a pas seulement pour objet de calculer des nombres ; qu’elle est aussi employée à trouver des relations entre des gran-
+I deurs que Von ne peut évaluer numériquement , entre des fonctions dont la loi n’es.t pas suscepi tible de s’exprimer par des symboles algébriques -
+C’est ainsi que la théorie des probabilités fournit la démonstration de propositions très importantes , quoiqu’on ne puisse évaluer numéri-
 - quement , sans le secours de F expérience, les
 * probabilités des événements contingents , si ce
 n’est dans des questions de pure curiosité, comme celles qui se rapportent à certains jeux de hasard.
@@ -199,7 +207,8 @@ les rebuter v parce qu’ils ne sont pas également
 
 familiers à tous les lecteurs et qu’on s’en est quelquefois servi à faux. •
 
-Il ÿ_ a des auteurs , tels que Smith et Say, qui ont : écrit sur . l’économie politique en conservant à leur style tous les agréments de la forme purement littéraire ; mais il y en a d’autres , comme Ricardo, qui, abordant des questions plus abstraites ou recherchant une plus grande précision^ n’oiit pu éviter l’algèbre, et n’ont fait que la déguiser sous des calculs arithmétiques d’une prolixité fatigantes Quiconque connaît là notation algébrique, lit d’un clin-d’ œil dans une équation le résultat auquel oh parvient péniblement par des règles dé fausse position , dans l’arithmétique de Banque. '
+Il ÿ_ a des auteurs , tels que Smith et Say, qui ont : écrit sur . l’économie politique en conservant à leur style tous les agréments de la forme purement littéraire ; mais il y en a d’autres , comme
+Ricardo, qui, abordant des questions plus abstraites ou recherchant une plus grande précision^ n’oiit pu éviter l’algèbre, et n’ont fait que la déguiser sous des calculs arithmétiques d’une prolixité fatigantes Quiconque connaît là notation algébrique, lit d’un clin-d’ œil dans une équation le résultat auquel oh parvient péniblement par des règles dé fausse position , dans l’arithmétique de Banque. '
 
 Je me prépose d’établir dans cet essai que la solution des questions générales auxquelles donne lieu la théorie des richesses , dépend essentiellement, non pas de l’algèbre élémentaire-, mais j de cette branche de l’analyse qui a pour objet des
 | fonctions arbitraires, assujetties seulement à sa-
@@ -307,7 +316,8 @@ I
 
 ■i
 
-qui suppose que les objets auxquels on attribue une telle valeur sont da?is le commerce $ c’est-à-dire qu’on peut toujours trouver à les échanger contre des objets de valeur égale. Or, les choses auxquelles Tétât des relations commerciales et les institutions
+qui suppose que les objets auxquels on attribue une telle valeur sont da?is le commerce $ c’est-à-dire qu’on peut toujours trouver à les échanger contre des objets de valeur égale. Or, les choses auxquelles
+Tétât des relations commerciales et les institutions
 
 i 1
 
@@ -317,7 +327,8 @@ T __ r
 
 avec celui que présentent ces autres mots valeurs échangeables .
 
-L’idée de richesse, ainsi conçue, n’a sans doute qu’une existence abstraite ; car , à la rigueur , de toutes les choses que nous apprécions , ou auxquelles nous attribuons une valeur d’échange , il n’y en a point que nous puissions à notre gré , et aussitôt qu’il nous plaît , échanger contre toute autre , chose de même prix ou valeur. Dans l’acte de i’éi change, comme dans la transmission du mouvement ipar les machines , il y a des frottements à vaincre , [des pertes à subir, des limites que l’on est assujetti à ne poinL dépasser. Le propriétaire d’une grande forêt n’est riche qu’à condition d’aménager ses coupes avec prudence , et de ne pas encombrer le marché de ses bois ; le possesseur d’une précieuse ga-
+L’idée de richesse, ainsi conçue, n’a sans doute qu’une existence abstraite ; car , à la rigueur , de toutes les choses que nous apprécions , ou auxquelles nous attribuons une valeur d’échange , il n’y en a point que nous puissions à notre gré , et aussitôt qu’il nous plaît , échanger contre toute autre , chose de même prix ou valeur. Dans l’acte de i’éi change, comme dans la transmission du mouvement ipar les machines , il y a des frottements à vaincre ,
+[des pertes à subir, des limites que l’on est assujetti à ne poinL dépasser. Le propriétaire d’une grande forêt n’est riche qu’à condition d’aménager ses coupes avec prudence , et de ne pas encombrer le marché de ses bois ; le possesseur d’une précieuse ga-
 
 , H
 
@@ -354,7 +365,8 @@ J
 
 parce qu’il n’y a pas de mesure fixe de l’utilité des choses
 
-11 est arrivé quelquefois qu’un libraire ayant en magasin un ouvrage de fonds , ouvrage utile et recherché des connaisseurs , mais tiré originairement à trop grand nombre^ eu égard à la classe de lecLeurs à laquelle il s’adresse , â sacrifié et fait mettre au pilon les deux tiers des exemplaires , persuadé qu’il tirerait un meilleur parti des exemplaires épargnés que de l'édit ion totale 2 - Nul doute en effet qu’il ■ n’y ait tel ouvrage dont on placera plutôt mille exemplaires à GO francs que trois mille exemplaires a 20 francs. C’est par suite du même calcul que la Compagnie hollandaise faisait, dit-on, détruire dans les îles de la Sonde une partie des précieuses épiceries
+11 est arrivé quelquefois qu’un libraire ayant en magasin un ouvrage de fonds , ouvrage utile et recherché des connaisseurs , mais tiré originairement à trop grand nombre^ eu égard à la classe de lecLeurs à laquelle il s’adresse , â sacrifié et fait mettre au pilon les deux tiers des exemplaires , persuadé qu’il tirerait un meilleur parti des exemplaires épargnés que de l'édit ion totale 2 - Nul doute en effet qu’il ■ n’y ait tel ouvrage dont on placera plutôt mille exemplaires à GO francs que trois mille exemplaires a 20 francs. C’est par suite du même calcul que la
+Compagnie hollandaise faisait, dit-on, détruire dans les îles de la Sonde une partie des précieuses épiceries
 
 dont die avait le monopole. Voilà une destruction matérielle d’objets auxquels on donne le nom de richesses , et parce qu’ils sont recherchés , et parce qu’on ne se les procure pas gratuitement. Voilà un acte de cupidité, d’égoïsme , évidemment contraire à l’intérêt dé la société ; et pourtant il n’est pas moins, évident que cet acte illibéral, cette destruction maté-
 
@@ -493,7 +505,8 @@ La théorie des richesses, selon là notion que nous essayons d’en donner, ne 
 
 i -
 
-absolu auquel nous nous sommes «levés par voie d’abstraction . En pareille matière tout devient de plus en plus évaluable, et par conséquent mesurable. Les démarches pour parvenir à l’échange se résolvent en frais de courtage , les délais en frais d’escompte, les chances de pertes en frais d’assurance , et ainsi de Suite. Les progrès de l’esprit d’association et des institutions qui s’y rattachent , les modifications survenues dans les institutions civiles , tout conspire à cette mobilisation dont nous ne voulons être ici ni l’apologiste, ni le détracteur, mais qui est le fondement de l’application de la théorie aux faits sociaux.
+absolu auquel nous nous sommes «levés par voie d’abstraction . En pareille matière tout devient de plus en plus évaluable, et par conséquent mesurable. Les démarches pour parvenir à l’échange se résolvent en frais de courtage , les délais en frais d’escompte, les chances de pertes en frais d’assurance , et ainsi de
+Suite. Les progrès de l’esprit d’association et des institutions qui s’y rattachent , les modifications survenues dans les institutions civiles , tout conspire à cette mobilisation dont nous ne voulons être ici ni l’apologiste, ni le détracteur, mais qui est le fondement de l’application de la théorie aux faits sociaux.
 
 V
 
@@ -650,7 +663,8 @@ qui ont fait varier les valeurs n’auraient qu’un faible intérêt. Ge qui im
 
 ©u en d’autres termes là théorie des richesses. Cette théorie seule permettra de démontrer à quelles variations absolues sont dues fes variations relatives qui tombent dans le domaine de l’observation ; de même
 
-( s’il est permis de comparer à la plus parfaite de toutes les sciences celle qui est encore le plus près de son berceau Y de même que la théorie des lois du mouvement, commencée par Galilée, complétée par Newton , a seule permis de démontrer à quels mouvements réels et absolus sont dus les mouvements
+( s’il est permis de comparer à la plus parfaite de toutes les sciences celle qui est encore le plus près de son berceau Y de même que la théorie des lois du mouvement, commencée par Galilée, complétée par
+Newton , a seule permis de démontrer à quels mouvements réels et absolus sont dus les mouvements
 
 +
 
@@ -698,7 +712,8 @@ ment les transactions civiles. Dans un pays où la valeur absolue du signe moné
 
 assez long période de temps, ces perturbations se compensent, et la valeur moyenne se rapproche des conditions de fixité, plus encore peut-être que celle des métaux monétaires. Cela n’empêche pas que Ja valeur moyenne ainsi déterminée ne puisse éprouver et n’éprouve en effet, sur une échelle de durée plus grande encore, des variations absolues. Ici, comme en astronomie, il faut reconnaître des variations séculaires, indépendamment des variations périodiques.
 
-Quant au salaire des travailleurs de dernier ordre, de ceux que l’on ne salarie en quelque sorte que ' comme agents mécaniques ; cet élément, que l’on a souvent proposé de prendre pour étalon des valeurs,' est sujet comme le blé à des variations absolues tant t périodiques que séculaires : et si les oscillations périodiques ont en général moins d’amplitude pour cet élément que pour le blé, en revanche nous pouvons dès à présent soupçonner que les modifications progressives de l’état social lui font subir des variations séculaires beaucoup plus rapides.
+Quant au salaire des travailleurs de dernier ordre, de ceux que l’on ne salarie en quelque sorte que
+' comme agents mécaniques ; cet élément, que l’on a souvent proposé de prendre pour étalon des valeurs,' est sujet comme le blé à des variations absolues tant t périodiques que séculaires : et si les oscillations périodiques ont en général moins d’amplitude pour cet élément que pour le blé, en revanche nous pouvons dès à présent soupçonner que les modifications progressives de l’état social lui font subir des variations séculaires beaucoup plus rapides.
 
 Mais si aucune denrée ne se trouve sous les conditions requises pour la parfaite, fixité , nous pouvons , nous devons en imaginer une qui n’aura sans doute qu’une existence abstraite 1 , mais aussi qui ne figurera que comme un terme auxiliaire de comparaison destiné a faciliter I intelligence de la théorie, sauf a disparaître des applications finales.
 
@@ -773,7 +788,8 @@ qui peut se résumer dans une table que l’on trouve partout, ne doit pas arrê
 Pour tou ver les équ ations du change , nous admettrons d’abord que les frais de change sont inférieurs aux frais de transport, ou que le change s’opère sans qu’il y ait un transport réel d’argent, sans que i la répartition des métaux précieux entre les places de change cesse d’être la même.
 
 14. Ne supposons en premier lieu que ' deux
-places de change: désignons par la totalité des sommés dont la place (1) est annuellement débitrice envers la place (2); par m 2>i la totalité des sommes dont la place (2) est annuellement débitrice envers la place (1) ; par c 1>2 le change de la place (1) à la place (2), ou ce que l’on donne d’argent sur la place (2). en échange d’un poids d’argent exprime par 1 , et livrable sur la place (1).
+places de change: désignons par la totalité des sommés dont la place (1) est annuellement débitrice envers la place (2); par m 2>i la totalité des sommes dont la place (2) est annuellement débitrice envers la place (1) ; par c 1>2 le change de la place (1) à la place
+(2), ou ce que l’on donne d’argent sur la place (2). en échange d’un poids d’argent exprime par 1 , et livrable sur la place (1).
 
 30
 
@@ -859,7 +875,8 @@ k 5
 
 v
 
-celui qui- aurait à faire passer de l’argent de (À*) en (z), au lieu de prendre une remise de (Æ) sur (z) , trouverait meilleur compte a en prendre une de (Æ) sur ( /), qu J ii échangerait contre une autre de (/) sur (i). Par la même raison, on ne peut pas avoir non plus
+celui qui- aurait à faire passer de l’argent de (À*) en (z), au lieu de prendre une remise de (Æ) sur (z) , trouverait meilleur compte a en prendre une de (Æ) sur ( /), qu J ii échangerait contre une autre de (/) sur
+(i). Par la même raison, on ne peut pas avoir non plus
 
 Ai ^ A* • c
 
@@ -877,7 +894,8 @@ ou
 
 Ai ^ Ak * Ai 9
 
-ce qui vient d’être démontré impossible , quelles que soient les lettres V, k,L Ainsi l’on a généralement
+ce qui vient d’être démontré impossible , quelles que soient les lettres V, k,L
+Ainsi l’on a généralement
 
 ou du moins, si celle relation cesse momentanément
 
@@ -889,7 +907,9 @@ d’être satisfaite , les négociations de banque tendent sans cesse à la rét
 
 du commerce font sans cesse osciller les valeurs déchange.
 
-On peut représenter géométriquement la relation (<7), en imaginant une série de points (z), ( fc ) 9 (*)*••«• tellement placés que la dislance entre les deux points (/), (A*) soit mesurée par le logarithme du nombre c itk . Au moyen de celte convention , la relation (à) exprime que les points (7)5 (A*), (/), et en général tous les points de la série, en nombre égal h celui des places de change , doivent être situés sur une même ligne droite.
+On peut représenter géométriquement la relation
+(<7), en imaginant une série de points (z), ( fc ) 9 (*)*••«• tellement placés que la dislance entre les deux points
+(/), (A*) soit mesurée par le logarithme du nombre c itk . Au moyen de celte convention , la relation (à) exprime que les points (7)5 (A*), (/), et en général tous les points de la série, en nombre égal h celui des places de change , doivent être situés sur une même ligne droite.
 
 De cela même il résulte qu’il suffit de connaître les coefficients du change de l’une des places à toutes les
 
@@ -1261,7 +1281,8 @@ L 1
 
 _l J
 
-comme cette équation signifierait qu’il en coûte précisément autant pour voiturer directement une somme d’argent de (Æ) en (7) que pour la voiturer d’abord de ( h ) en (/) .et ensuite de (/) en (z), il n’y aurait plus moyen, d’après les données de la question, de déterminer complètement quelles sont les spmmes transportées de l’une de ces places à l’autre ; et aussi l’on aurait dans ce cas plus d’inconnues que d’équations.
+comme cette équation signifierait qu’il en coûte précisément autant pour voiturer directement une somme d’argent de (Æ) en (7) que pour la voiturer d’abord de
+( h ) en (/) .et ensuite de (/) en (z), il n’y aurait plus moyen, d’après les données de la question, de déterminer complètement quelles sont les spmmes transportées de l’une de ces places à l’autre ; et aussi l’on aurait dans ce cas plus d’inconnues que d’équations.
 On voit donc que toutes les conséquences de cette analyse se -lient, parfaitement entre elles.
 
 19 . Toutes les nations commerçantes emploient simultanément l’or et l’argent comme métaux monétaires *, et de là résultent certaines relations entre les
@@ -1300,7 +1321,8 @@ H h I - . ' '
 
 t
 
-Tant que cette inégalité sera satisfaite, il y aura lieu à un écoulement d’or de (i) en (Je) ; For devenant plus rare en (f) sera plus recherché ; le rapport de la valeur de l’or à celle de l’argent s’élèvera sur la place (i), et, par la même raison, ce rapport s’abaissera sur la place (Je) jusqu’à ce que l’on ait
+Tant que cette inégalité sera satisfaite, il y aura lieu à un écoulement d’or de (i) en (Je) ; For devenant plus rare en (f) sera plus recherché ; le rapport de la valeur de l’or à celle de l’argent s’élèvera sur la place
+(i), et, par la même raison, ce rapport s’abaissera sur la place (Je) jusqu’à ce que l’on ait
 
 Pi
 
@@ -1356,7 +1378,8 @@ r
 
 T /
 
-la définition du nombre e kji se déduisant d’ailleurs, par la permutation des indices, de celle du nombre .• Plus les nombres i approchent de l’unité,
+la définition du nombre e kji se déduisant d’ailleurs, par la permutation des indices, de celle du nombre .•
+Plus les nombres i approchent de l’unité,
 
 plus sont étroites les limites entre lesquelles se trouvent resserrées la valeur du coefficient c hk , quand le
 
@@ -1372,7 +1395,8 @@ change c s>k . Si ces nombres diffèrent très-peu deTu-
 
 nilé, ce qui doit arriver communément , à cause de la facilité d’exporter l’or à peu de frais et d’éluder au besoin les lois prohibitives , on aura sensiblement
 
-Dans ce cas , il suffira de donner le prix de l’or sur une place et les coefficients du change , pour en déduire le prix de l’or sur toutes les autres places avec lesquelles la première a des rapports de banque. Ce sera en vain que les gouvernements , en constituant leur système monétaire, fixeront un rapport légal entre la valeur de l’ôr et celle de l’argent (comme en France, où la loi assigne à ce rapport la valeur 15,5); si la valeur de l’or, telle qu’elle résulte des conditions données ci-dessus , est plus considérable , la monnaie d’or obtiendra une prime chez les changeurs , ët recouvrera ainsi sa vraie valeur commerciale.
+Dans ce cas , il suffira de donner le prix de l’or sur une place et les coefficients du change , pour en déduire le prix de l’or sur toutes les autres places avec lesquelles la première a des rapports de banque. Ce sera en vain que les gouvernements , en constituant leur système monétaire, fixeront un rapport légal entre la valeur de l’ôr et celle de l’argent (comme en
+France, où la loi assigne à ce rapport la valeur 15,5); si la valeur de l’or, telle qu’elle résulte des conditions données ci-dessus , est plus considérable , la monnaie d’or obtiendra une prime chez les changeurs , ët recouvrera ainsi sa vraie valeur commerciale.
 
 11 n’y aurait d’ailleurs rien à changer aux raisonnements qui précèdent , dans le cas où l’on suppose-
 
@@ -1462,7 +1486,8 @@ Elle dépend évidemment du mode d’utilité de là chose , de la nature des se
 
 Puisque tant de causes morales, et qu’on ne peut énumérer ni mesurer, influent sur la loi de la demande, il est clair qu’on ne doit pas s’attendre à ce que celle loi puisse être exprimée par une formule algébrique , pas plus que la loi de mortalité et que toutes celles dont la déterminatiun rentre dans le domaine de la statistique, de ce qu’on appelle également l’arithmétique sociale. Ce serait donc à l’observation à fournir les moyens de dresser entre des limites convenables une table des valeurs correspondantes de D et dep; après quoi l’on construirait, parles méthodes connues d’interpolation ou par les procédés graphiques, une formule empirique ou une courbe propres à représenter la fonction dont il s’agit ; et l’on pourrait pousser la solution des problèmes jusqu’aux applications numériques.
 
-Mais lors même que l’on n’atteindrait jamais ce 'but (a cause de la difficulté de se procurer des observations assez nombreuses et assez exactes , et aussi à cause des variations progressives que doit éprouver la loi de la demande , dans un pays qui n’est point
+Mais lors même que l’on n’atteindrait jamais ce
+'but (a cause de la difficulté de se procurer des observations assez nombreuses et assez exactes , et aussi à cause des variations progressives que doit éprouver la loi de la demande , dans un pays qui n’est point
 
 encore arrivé à un état sensiblement stationnaire), il
 
@@ -1574,7 +1599,8 @@ F / désignant, suivant la notation de Lagrange, le coefficient différentiel de
 
 Si l’on trace la courbe anb (fig. 1) dont les abs- ' cisses oq et les ordonnées qn représentent les variables p et D , la racine de l’équation (1) sera l’abscisse du points pour lequel le triangle ont y formé par la tangente nt et par le rayon vecteur on^ eslisoscèle, de sorte qu’on a oq } =± qt>
 
-Or, en admettant qu 7 il soit impossible de déterminer empiriquement pour chaque denrée là fonction F (/?), il s’en faut bien que les mêmes obstacles s’opposent à la détermination approximative de la valeur de p qui satisfait à l’équation (1) ou qui rend le produit p F (p ) un maximum. La construction d’une table où l’on trouverait ces valeurs serait le travail le plus propre à préparer la solution pratique et rigoureuse des questions qui se rattachent à la théorie dés richesses.
+Or, en admettant qu 7 il soit impossible de déterminer empiriquement pour chaque denrée là fonction
+F (/?), il s’en faut bien que les mêmes obstacles s’opposent à la détermination approximative de la valeur de p qui satisfait à l’équation (1) ou qui rend le produit p F (p ) un maximum. La construction d’une table où l’on trouverait ces valeurs serait le travail le plus propre à préparer la solution pratique et rigoureuse des questions qui se rattachent à la théorie dés richesses.
 
 B *
 
@@ -1588,7 +1614,8 @@ documents statistiques la valeur de /? propre à rendre le produit pV [p) un max
 
 de cette valeur. Supposons que le prix étant devenu-
 p -|- A p , la consommation annuelle , accusée
-par des documents statistiques tels que les registres des douanes , soit devenue D — • A D , selon que Von aura
+par des documents statistiques tels que les registres des douanes , soit devenue D — • A D , selon que
+Von aura
 
 AD_ D
 
@@ -1606,7 +1633,8 @@ H
 
 l'accroissement de prix A p fera augmenter ou diminuer le produit pF(p); et Ton saura conséquemment si les deux valeurs p ^ p A -\-p{\ p étant censé une petite fraction de p ) tombent en*deçà ou au-delà de la valeur qui porte au maximum le produit en question.
 
-On devra donc demander d'abord à la statistique commerciale de distribuer les denrées d’uné haute importance économique en deux catégories , selon que leurs prix courants restent inférieurs ou supérieurs à la valeur productrice du maximum de p F (p). Nous verrons que beaucoup de problèmes économiques comportent des solutions différentes , selon que la denrée dont il s’agit appartient à l’une ou à l’autre de Ces deux catégories.
+On devra donc demander d'abord à la statistique commerciale de distribuer les denrées d’uné haute importance économique en deux catégories , selon que leurs prix courants restent inférieurs ou supérieurs à la valeur productrice du maximum de p F (p). Nous verrons que beaucoup de problèmes économiques comportent des solutions différentes , selon que la denrée dont il s’agit appartient à l’une ou à l’autre de
+Ces deux catégories.
 
 25 . On sait , par la théorie des maxima et minima, que l’équation (1) convient aux valeurs de p qui rendent p F (p) un minimum , comme à celles qui rendent ce produit un maximum. Le raisonnement « employé au commencement de l’article précédent montre bien que la fonction p F (p) a nécessairement un maximum, mais elle pourrait en avoir plusieurs et passer dans l’intervalle par des valeurs minima. La racine de l’équation (1) correspond à un maximum pu à un minimum selon que l’on a
 
@@ -1727,7 +1755,8 @@ qu’on admette, dans ce cas, une limitation des forcés productives , par suite
 
 i
 
-Mais , dans une foule d’autres cas , une limitation semblable peuL avoir lieu , et si A exprime la limite que la production ou la demande ne peuvent pas dépasser , le prix sera déterminé par la relation F {p) = A , comme s’il n’y avait pas de frais de production. Ces frais ne sont alors nullement supportés par les consommateurs ; ils diminuent seulement le revenu du producteur. Ils pèsent, non pas précisément sur le propriétaire (qui, à moins d’ètre inventeur au premier occupant , ce qui rentre dans les circonstances initiales dont la théorie n’a point à s’occupper, a acquis , par lui ou par ses auteurs , la propriété en raison du revenu) , mais sur la propriété
+Mais , dans une foule d’autres cas , une limitation semblable peuL avoir lieu , et si A exprime la limite que la production ou la demande ne peuvent pas dépasser , le prix sera déterminé par la relation
+F {p) = A , comme s’il n’y avait pas de frais de production. Ces frais ne sont alors nullement supportés par les consommateurs ; ils diminuent seulement le revenu du producteur. Ils pèsent, non pas précisément sur le propriétaire (qui, à moins d’ètre inventeur au premier occupant , ce qui rentre dans les circonstances initiales dont la théorie n’a point à s’occupper, a acquis , par lui ou par ses auteurs , la propriété en raison du revenu) , mais sur la propriété
 
 même. Une diminution dans les frais ne tournera qu’au profit du producteur , tant qu’il n’en résultera pas pour lui la faculté de produire davantage.
 
@@ -1790,7 +1819,8 @@ _ i
 
 ‘ "Quand il s’agit de -l'exploitation des terres arables, des mines , des carrières , de la richesse éminemment foncière, la fonction <j/ (D) est croissante avec D ; et c’est , comme nous ne tarderons pas à le f voir , en raison de cetté seule circonstance , que les terres , lés minés , les carrières donnent un revenu net a leurs propriétaires, bien avant qu’on n’ait tiré du sol tout ce qu’il peut physiquement produire, et nonobstant la grande division dé cés propriétés , qui
 
-établit entre lés producteurs une concurrencé que Ton peut regarder comme indéfinie. Au contraire, lés fonds productifs, placés dans dés circonstances telles que , D croissant , f (D) décroisse , ne peuvent donner un revenu net ou un fermage que dans le cas d’un monopole proprément dit, ou d’uné concurrence assez bornée pour que les effets d’un monopole exercé collectivement soient encore sensibles.
+établit entre lés producteurs une concurrencé que
+Ton peut regarder comme indéfinie. Au contraire, lés fonds productifs, placés dans dés circonstances telles que , D croissant , f (D) décroisse , ne peuvent donner un revenu net ou un fermage que dans le cas d’un monopole proprément dit, ou d’uné concurrence assez bornée pour que les effets d’un monopole exercé collectivement soient encore sensibles.
 
 30 . Entré les deux cas ou la fonction /(D) est croissante et décroissante, vient naturellement se placer celui où celte fonction se réduit à une constante, lés frais étant constamment proportionnels à la production , et l’équation (2) prenant la forme
 
@@ -1818,14 +1848,16 @@ que soit l'affluence des spectateurs; Pour le péage
 i ' ' K '
 
 d’ün pont , qui est un autre fonds productif fen monopole , D exprime le nombre des passagers^; el les frais d’entretien , de garde, de comptabilité resteront les mêmes , que le passage soit plus ou moins fréquenté.
-En pareil cas , la constante g s’évanouit , l’équation (2) se confond avec l’équation (1) , et le prix/? est déterminé de la même manière que si les (rais n’existaiëni pas. .
+En pareil cas , la constante g s’évanouit , l’équation
+(2) se confond avec l’équation (1) , et le prix/? est déterminé de la même manière que si les (rais n’existaiëni pas. .
 
 k r
 
 *
 
 31. 11 est fort lïàiurël di’admèttrë quë, quand les
-frais de production s’accroissent , le prix fixé par lé monopoleur , en cddséquënce de l'équation (2)* s’accroît pareillement : cependant, èh ÿ réfléchissant, on verra qu’une proposition si importaïilë a.besoiri d’êü é appuyée d’une démonstration raisonnée ; et, de plus, celle démonstration nous conduira à une reriaarquë également importante , que le calcul seul peut établir, 'id’iihe manière incontestable.
+frais de production s’accroissent , le prix fixé par lé monopoleur , en cddséquënce de l'équation (2)* s’accroît pareillement : cependant, èh ÿ réfléchissant, on verra qu’une proposition si importaïilë a.besoiri d’êü é appuyée d’une démonstration raisonnée ; et, de plus, celle démonstration nous conduira à une reriaarquë également importante , que le calcul seul peut établir,
+'id’iihe manière incontestable.
 
 Soit donc p 0 îârâëine deTëquàtidn (2) , que nous théltrons sous [a formé
 
@@ -1859,7 +1891,8 @@ H
 
 le coefficient de È dans cette relation étant la dérivée par rapport à p du premier membre de l’équation (3), dans laquelle dérivée on a donné à p la valeur p Q .
 
-Or, ce coefficient de £ est nécessairement négatif, d’après la théorie connue des maxima et minima, puisque, s’il était positif s la racine^ de l’équation (3) correspondrait au minimum de la fonction F (/?) — y (D) , et non pas, comme cela doit être, au maxi-
+Or, ce coefficient de £ est nécessairement négatif, d’après la théorie connue des maxima et minima, puisque, s’il était positif s la racine^ de l’équation
+(3) correspondrait au minimum de la fonction F (/?) — y (D) , et non pas, comme cela doit être, au maxi-
 
 r *■ ,
 
@@ -2229,13 +2262,15 @@ on a nécessairement
 
 p. F (/».)-? [F (ft) ] > j p'F(p') - Ç >[F(p')] ,
 
-et la perte supportée par le monopoleur excède à elle seule le profit brut du fisc. La perte supportée par les consommateurs reste donc sans compensation aucune; et nui doute que la doctrine de la secte de Quesnay ne s’applique avec justesse aux productions en monopole ; qu’il ne vaille mieux asseoir directement un impôt sur le revenu net du monopoleur que de frapper la denrée d’une taxe fixe.
+et la perte supportée par le monopoleur excède à elle seule le profit brut du fisc. La perte supportée par les consommateurs reste donc sans compensation aucune; et nui doute que la doctrine de la secte de
+Quesnay ne s’applique avec justesse aux productions en monopole ; qu’il ne vaille mieux asseoir directement un impôt sur le revenu net du monopoleur que de frapper la denrée d’une taxe fixe.
 
 La valeur appliquée avant l’impôt à la consommation de la denrée était p 0 F (^ 0 ) ; elle devient après l’impôt p' F (pf ) , et l’on a nécessairement
 
 P° F (#,) > P F (p) .
 
-Cela résulte de l'inégalité précédemment démontrée F» F (p.) — ? [F (p c ) ] >/>'F(p)- f [F(//)] ,
+Cela résulte de l'inégalité précédemment démontrée
+F» F (p.) — ? [F (p c ) ] >/>'F(p)- f [F(//)] ,
 
 et de celte autre inégalité
 
@@ -2310,7 +2345,8 @@ de p 0 constituerait donc le producteur en perle, et par conséquent ne pourrait
 
 p ; on aura , suivant les circonstances, p 0 — p 1 ^ /*.
 
-Le sacrifice du trésor public sera i F Q v') ; le bénéfice des consommateurs qui achetaient avant la prime sera ( p 0 — p f ) F Qp 0 ) , et n’aura aucune relation nécessaire avec ? F [p'). Quant aux consommateurs qui n’achètent qu’après la baisse de prix résultant de la prime, on ne peut pas dire que la prime les gratifie pécuniai-
+Le sacrifice du trésor public sera i F Q v') ; le bénéfice des consommateurs qui achetaient avant la prime sera
+( p 0 — p f ) F Qp 0 ) , et n’aura aucune relation nécessaire avec ? F [p'). Quant aux consommateurs qui n’achètent qu’après la baisse de prix résultant de la prime, on ne peut pas dire que la prime les gratifie pécuniai-
 
 rem.enl ; elfe pourrie seulement Jeur argent d’un emploi pour ra^pjiaiier à l’emploi favorisé.
 
@@ -2425,7 +2461,8 @@ de sorte qu'un Ael impôt élèvera ou abaissera le prix de la denrée, selon qu
 
 Supposons ensuite le prélèvement proportionnel au produit brut, et étant à ce produit brut dans le rapport de n : 1 . La fonction que le producteur aura intérêt de rendre un maximum 5 sera
 
-et l’équation (3) sera remplacée par F (?)+ [? — C 1 — n ) ?' [fz^]] F (p) == o .
+et l’équation (3) sera remplacée par
+F (?)+ [? — C 1 — n ) ?' [fz^]] F (p) == o .
 
 %
 
@@ -2492,7 +2529,8 @@ ceux qu’on a obtenus en traitant du monopole.
 
 P
 
-Au lieu de poser, comme précédemment , D ==> F(p) , il nous ser*a commode d’employer ici la notation inverse p =f{ D) ; et alors, les bénéfices des propriétaires (1) , (2) seront exprimés respectivement par
+Au lieu de poser, comme précédemment , D ==>
+F(p) , il nous ser*a commode d’employer ici la notation inverse p =f{ D) ; et alors, les bénéfices des propriétaires (1) , (2) seront exprimés respectivement par
 
 ■ f(Pi + E 2 ) , D 2 . /(D, + DJ ,
 
@@ -2526,7 +2564,8 @@ d’où il Suit que Les valeurs définitives de D 4 , D 2 » par conséquent D e
 
 ‘(2) /(Di + D 2 )+ D 2 /(D 1 + D 2 ) = o.
 
-En effet , supposons que les variables D 4 , D 2 étant représentées par des coordonnées rectangulaires, la courbe m t ?i ± ( 6g. 2) soit le tracé de J’équation (1) , et la courbe m 2 n 2 le tracé de l’équation (2). Si le propriétaire (1) adoptait pour D 4 une valeur représentée par ox , le propriétaire (2) adopterait pour D 2 la valeur oy / , laquelle , pour la valeur supposée de D 4 , lui donne le plus grand bénéfice.
+En effet , supposons que les variables D 4 , D 2 étant représentées par des coordonnées rectangulaires, la courbe m t ?i ± ( 6g. 2) soit le tracé de J’équation (1) , et la courbe m 2 n 2 le tracé de l’équation
+(2). Si le propriétaire (1) adoptait pour D 4 une valeur représentée par ox , le propriétaire (2) adopterait pour D 2 la valeur oy / , laquelle , pour la valeur supposée de D 4 , lui donne le plus grand bénéfice.
 
 ' 1 a. _ .
 
@@ -2741,7 +2780,8 @@ J
 
 Si nous comparons celle équation avec celle
 
-qui déterminerait la valeur de p dans le cas' où tous les fonds productifs dépendraient d’un, monopoleur, nons reconnaîtrons d’une part que la substitution du terme n p au terme p tend à diminuer la valeur de p mais d’autre part que la substitution du terme S ( D n ) au terme a/ ( D ) tend à l’accroître, par la raison quon a toujours
+qui déterminerait la valeur de p dans le cas' où tous les fonds productifs dépendraient d’un, monopoleur, nons reconnaîtrons d’une part que la substitution du terme n p au terme p tend à diminuer la valeur de p mais d’autre part que la substitution du terme
+S ( D n ) au terme a/ ( D ) tend à l’accroître, par la raison quon a toujours
 
 s - Q>' n (D D )> cj/ (D) ;
 
@@ -2759,7 +2799,8 @@ A
 
 II s’agit maintenant de prouver que la valèur de p , qu’on tirerait de l’équation (8) , surpasse toujours la valeur de p tirée de l’équation (7).
 
-Pour cela, nous remarquerons d’abord que si l’on substitue dans cp' (D ) la valeur D == F (p) , on changera ( D ) en une fonction ^ [p ) ; et chacun des termes qui entrent dans l’expression sommatoire S . a/ n (D n ) pourra aussi être regardé comme une fonction implicite de p , en vertu de la relation
+Pour cela, nous remarquerons d’abord que si l’on substitue dans cp' (D ) la valeur D == F (p) , on changera ( D ) en une fonction ^ [p ) ; et chacun des termes qui entrent dans l’expression sommatoire
+S . a/ n (D n ) pourra aussi être regardé comme une fonction implicite de p , en vertu de la relation
 D = F (/?) et du système des équations |( 6) . En
 conséquence, la racine de l’équation (7) sera l’abscisse du point d’intersection delà courbe
 
@@ -2848,7 +2889,8 @@ ce qui déterminerait D* en fonction âep. Les équations (6) restantes , combin
 
 détermineront toutes les autres inconnues du problème.
 
-50 . Les effets de la concurrence ont atteint leur limite , lorsque chacune des productions partielles D k est insensible, non seulement par rapport a la production totale D = F(p); mais aussi par rapport à la dérivée F (/?) , en sorte que la production par^ lieile D k pourrait être retranchée de D , sans qu’il en résultât de, variation appréciable dans le prix de là denrée. Cetté hypothèse est celle qui se réalise dans l'économie sociale pour une foule de productions, 1 et pour les productions les plus importantes. Elle introduit dans les calculs une grande simplification , et ç’èst à en développer les conséquences que ce chapitre est destiné.
+50 . Les effets de la concurrence ont atteint leur limite , lorsque chacune des productions partielles
+D k est insensible, non seulement par rapport a la production totale D = F(p); mais aussi par rapport à la dérivée F (/?) , en sorte que la production par^ lieile D k pourrait être retranchée de D , sans qu’il en résultât de, variation appréciable dans le prix de là denrée. Cetté hypothèse est celle qui se réalise dans l'économie sociale pour une foule de productions, 1 et pour les productions les plus importantes. Elle introduit dans les calculs une grande simplification , et ç’èst à en développer les conséquences que ce chapitre est destiné.
 
 En vertu de l’hypothèse , on pourra, dans l’équation . ■ . - "
 
@@ -2946,9 +2988,11 @@ I
 
 y — Si (p—u) ,
 
-laquelle est liée à la courbe P Q par la condition que toutes lés portions de parallèles à l’axe des abscisses, interceptées entre les deux courbes , comme V S' , soient égales à u . Les abscisses O T , OT' désigneront respectivement les racines des équations (3) et (4) , racines que nous pouvons aussi exprimer par p 0 , p r . Or, il est visible, d’après la forme de la courbe M N , qu’on aura toujours OT' > O T , où p' > p 0 , et qu’ainsi un accroissement dans les frais de production sera toujours suivi d’une hausse dans le prix de la denrée. Il est visible pareillement, d’après la forme des courbes P Q , P' Q r , qu’on aura toujours T T < V S' , ou p f —p 0 < u , c’està-dire que la hausse du prix sera , dans tous les cas , moindre quel’ accroissement des frais.
+laquelle est liée à la courbe P Q par la condition que toutes lés portions de parallèles à l’axe des abscisses, interceptées entre les deux courbes , comme V S' , soient égales à u . Les abscisses O T , OT' désigneront respectivement les racines des équations (3) et
+(4) , racines que nous pouvons aussi exprimer par p 0 , p r . Or, il est visible, d’après la forme de la courbe M N , qu’on aura toujours OT' > O T , où p' > p 0 , et qu’ainsi un accroissement dans les frais de production sera toujours suivi d’une hausse dans le prix de la denrée. Il est visible pareillement, d’après la forme des courbes P Q , P' Q r , qu’on aura toujours T T < V S' , ou p f —p 0 < u , c’està-dire que la hausse du prix sera , dans tous les cas , moindre quel’ accroissement des frais.
 
-Sur la figure, on a supposé que les courbes PQ » P 7 Q' 5 tournaient leur convexité du côté de l’axe des y , mais le résultat de la construction serait le même , si les courbes tournaient leur concavité du côté de cet axe.
+Sur la figure, on a supposé que les courbes
+PQ » P 7 Q' 5 tournaient leur convexité du côté de l’axe des y , mais le résultat de la construction serait le même , si les courbes tournaient leur concavité du côté de cet axe.
 
 On peut donner à la démonstration du théorème dont il s’agit , un tour analytique , mais alors la commodité de la démonstration exige que l’on considère d’abord l’accroissement u et la différence p’ — p 6 = d
 
@@ -3035,7 +3079,8 @@ I
 
 (P° — />' + «) [D k ] ;
 
-2° Le bénéfice net qui lui revenait sur la quantité [D k ] 0 — [D k ] f , dont l’accroissement de frais diminue sa production , ou . ,
+2° Le bénéfice net qui lui revenait sur la quantité
+[D k ] 0 — [D k ] f , dont l’accroissement de frais diminue sa production , ou . ,
 
 La perte totale qu’il éprouve est donc
 
@@ -3114,7 +3159,8 @@ J9— <j' k (D k ) — np — n D v ou plus simplement
 
 attendu que, dans l’hypothèse d’une concurrence indéfinie , D k étant une fraction insensible de la
 
-production totale D , est une quantité pareillement insensible et négligeable. Au lieu de réquation (3) on aura donc
+production totale D , est une quantité pareillement insensible et négligeable. Au lieu de réquation
+(3) on aura donc
 
 ( 6 ) a
 
@@ -3186,7 +3232,8 @@ d D k ’
 
 h
 
-condition qui ne peut être satisfaite, attendu que la fonction <j/ k , par sa nature , croît constamment avec D k . Donc l’expression (9) ne comporte pas de valeur minimum ; et puisqu’elle commence évidemment par
+condition qui ne peut être satisfaite, attendu que la fonction <j/ k , par sa nature , croît constamment avec
+D k . Donc l’expression (9) ne comporte pas de valeur minimum ; et puisqu’elle commence évidemment par
 
 J ”
 
@@ -3293,9 +3340,11 @@ J
 
 1 1
 
-coordonnées du point d’intersection r(ou les racines des équations (l), (2) ) sont les seules valeurs de P± } p 2 5 compatibles avec un équilibre stable.
+coordonnées du point d’intersection r(ou les racines des équations (l), (2) ) sont les seules valeurs de
+P± } p 2 5 compatibles avec un équilibre stable.
 
-Or j remarquons que , quand p 2 est nul , p± a une valeur finie O , à savoir celle qui rend le produit F (t? Pl) un maximum. Lorsqu’ensuite p 2 va en augmentant, la valeur de qui procure au producteur (1) le plus grand bénéfice , peut aller , ou en augmentant (ce qui est le cas de la figure 7) , ou eh diminuant (ce qui est le cas de la figure 8), mais sans pouvoir j dans cette dernière hypothèse , devenir jamais rigoureusement nulle. L’un ou l’autre cas se présentera, suivant la forme de la fonction F , et suivant qu’on aura
+Or j remarquons que , quand p 2 est nul , p± a une valeur finie O , à savoir celle qui rend le produit
+F (t? Pl) un maximum. Lorsqu’ensuite p 2 va en augmentant, la valeur de qui procure au producteur (1) le plus grand bénéfice , peut aller , ou en augmentant (ce qui est le cas de la figure 7) , ou eh diminuant (ce qui est le cas de la figure 8), mais sans pouvoir j dans cette dernière hypothèse , devenir jamais rigoureusement nulle. L’un ou l’autre cas se présentera, suivant la forme de la fonction F , et suivant qu’on aura
 
 [F' (P)] 2 - F (?) . F" (p)
 
@@ -3356,7 +3405,8 @@ marquable, que la racine de l’équation (c) l’emportera toujours sur celle d
 
 H '
 
-D’ailleurs , la supériorité de la racine de l’équation (c) sur celle de l’équation (c ) , se démontre par la même construction graphique qui nous a servi a établir le résultat inverse , au chapitre où nous traitions de la concurrence*
+D’ailleurs , la supériorité de la racine de l’équation
+(c) sur celle de l’équation (c ) , se démontre par la même construction graphique qui nous a servi a établir le résultat inverse , au chapitre où nous traitions de la concurrence*
 
 Si nous avions supposé n denrées concourantes , au lieu de deux seulement, l’équation (c) aurait été manifestement remplacée par ^
 
@@ -3392,7 +3442,8 @@ b + 2 Pi — m i Vi = ° >
 
 ' ' . r ' + h <■
 
-et représenteraient deux hyperboles conjuguées (fig. 9), dont les arcs m L n 1 , m 2 n 2 ont une asymptote commune, et ne peuvent se rencontrer. Il suffît de remarquer ces singularités d’analyse qui ne peuvent avoir aucune application aux phénomènes réels.
+et représenteraient deux hyperboles conjuguées
+(fig. 9), dont les arcs m L n 1 , m 2 n 2 ont une asymptote commune, et ne peuvent se rencontrer. Il suffît de remarquer ces singularités d’analyse qui ne peuvent avoir aucune application aux phénomènes réels.
 
 Une autre singularité du même genre se présenterait, si Ton supposait que les racines des équations
 
@@ -3432,7 +3483,8 @@ toutes les conditions d*un système économique, il n’y
 
 ■■ %
 
-a pas de denrée dont le prix ne soit complètement ' déterminé.
+a pas de denrée dont le prix ne soit complètement
+' déterminé.
 
 N ous allons maintenant faire entrer en consi-
 
@@ -3526,7 +3578,8 @@ de sorte que si l’on a , par exemple ,
 
 le bénéfice net du producteur (1) Remportera sur celui du producteur (2).
 
-On déduit encore de l’équation (a) et des équations («i ) et [e 2 ) ; .
+On déduit encore de l’équation (a) et des équations
+(«i ) et [e 2 ) ; .
 
 1 ,
 
@@ -3542,7 +3595,8 @@ O
 
 121
 
-m l Pl = jj[ P + m l Ù (I>l) — «2 <f' 2 (D 2 )] , W 2/ , 2=5[/’ — ™l<î'l (D 1 ) + ™ 2 tf' 2 (D ? )] .
+m l Pl = jj[ P + m l Ù (I>l) — «2 <f' 2 (D 2 )] ,
+W 2/ , 2=5[/’ — ™l<î'l (D 1 ) + ™ 2 tf' 2 (D ? )] .
 
 H
 
@@ -3887,7 +3941,8 @@ Si la taxe u pèse sur la denrée (1), les prix anciens Pi,~p 2 9 varieront tous
 
 T ri "
 
-tions ( 5 ) et (6) s’appliqueront à ce cas, en remplaçant dans la . seconde de ces équations la fonction Ù 2 (p 2 + £ 2 ) par la constante A 2 , ce qui revient à supposer nulle la dérivée 0!% dans les formules qui s’en déduisent. On aura ainsi , pour l’hypothèse où les variations u , , $ 2 pourraient être traitées
+tions ( 5 ) et (6) s’appliqueront à ce cas, en remplaçant dans la . seconde de ces équations la fonction
+Ù 2 (p 2 + £ 2 ) par la constante A 2 , ce qui revient à supposer nulle la dérivée 0!% dans les formules qui s’en déduisent. On aura ainsi , pour l’hypothèse où les variations u , , $ 2 pourraient être traitées
 
 comme des quantités très petites :
 
@@ -3946,7 +4001,8 @@ Delà communication des marchés.
 66. Le perfectionnement du commerce et des
 moyens de transport, l’abolition des lois prohibitives ou des taxés restrictives peuvent mettre en commu-
 
-nication des marchés qui étaient auparavant isolés Puh.de l’autre, ou d’une manière complète, bü seulement a l’égard de certaines denrées : l’objet de ce chapitre est d’étudier les principales conséquences que peut entraîner l’établissement d’une semblable
+nication des marchés qui étaient auparavant isolés
+Puh.de l’autre, ou d’une manière complète, bü seulement a l’égard de certaines denrées : l’objet de ce chapitre est d’étudier les principales conséquences que peut entraîner l’établissement d’une semblable
 
 communication.
 
@@ -3956,7 +4012,8 @@ Par le coût du transport il faut entendre, non seulement le prix des fourniture
 
 Pour comparer les valeurs de la denrée sur les deux marchés, il faut avoir égard, non seulement aux prix monétaires de celte denrée, mais au cours du
 
-change entre les marchés , ou , pour employer le langage technique, entre les deux places , qui peuvent être regardées respectivement comme les métropoles commerciales des marchés dont il s’agit. En prenant, par exemple , pour unité de valeur la valeur du gramme d’argent sur le marché À , il faudra multiplier la valeur de la denrée en grammes d’argent sur le marché B , par le coefficient du change de A en B , (chap. 3); et si cette valeur réduite, ajoutée aux frais du transport, donne une somme moindre que la valeur en grammes d’argent de la denrée sur le marché A , alors seulement le transport de la denrée
+change entre les marchés , ou , pour employer le langage technique, entre les deux places , qui peuvent être regardées respectivement comme les métropoles commerciales des marchés dont il s’agit. En prenant, par exemple , pour unité de valeur la valeur du gramme d’argent sur le marché À , il faudra multiplier la valeur de la denrée en grammes d’argent sur le marché B , par le coefficient du change de A en
+B , (chap. 3); et si cette valeur réduite, ajoutée aux frais du transport, donne une somme moindre que la valeur en grammes d’argent de la denrée sur le marché A , alors seulement le transport de la denrée
 
 devra s’effectuer de B en A.
 
@@ -4090,7 +4147,8 @@ dénominateur est négatif ,
 
 ( 5 ) F k (pi) . ù’, {pi ) — F', {pi) . ü’ b (p b ) < o .
 
-11 est clair que cette dernière inégalité , et par conséquent l’inégalilé (3) , peuvent être ou non satis> faites , selon les relations numériques des fonctions F, O' .
+11 est clair que cette dernière inégalité , et par conséquent l’inégalilé (3) , peuvent être ou non satis> faites , selon les relations numériques des fonctions
+F, O' .
 
 Donc il n’y a aucune contradiction à admettre que la communication des marchés diminue la production totale.
 
@@ -4338,7 +4396,8 @@ I
 Du revenu social.
 
 74. Nous avons examiné jusqu’ici comment la
-loi de la demande , pour 4 chaque denrée en particulier , combinée avec les circonstances de la production de cette denrée, en déterminait le prix et réglait les revenus des producteurs : nous regardions comme des quantités données et invariables les ; prix des autres denrées elles revenus des autres producteurs; mais , en réalité, le système économique est un ensemble dont toutes les parties se tiennent et réagis^ ‘ sent les unes sur les autres. L’accroissement de revenu des producteurs de la denrée A influera sur la demande des denrées B* C, etc., sur les revenus des producteurs de ces denrées , ce qui entraînera par contre-coup un changement dans la demande de la denrée À. Il semble donc que dans la solution complète et rigoureuse des problèmes relatifs à quelques parties du système économique , on ne puisse se dispenser d’embrasser le système tout entier. Or ceci surpasserait les forces de l’analyse mathématique et de nos méthodes pratiques de calcul, quand même toutes les valeurs des constantes pourraient être numériquement assignées. L’objet de ce chapitre et du suivant est de montrer jusqu’à quel point on peut, en se tenant dans un certain ordre
+loi de la demande , pour 4 chaque denrée en particulier , combinée avec les circonstances de la production de cette denrée, en déterminait le prix et réglait les revenus des producteurs : nous regardions comme des quantités données et invariables les ; prix des autres denrées elles revenus des autres producteurs; mais , en réalité, le système économique est un ensemble dont toutes les parties se tiennent et réagis^
+‘ sent les unes sur les autres. L’accroissement de revenu des producteurs de la denrée A influera sur la demande des denrées B* C, etc., sur les revenus des producteurs de ces denrées , ce qui entraînera par contre-coup un changement dans la demande de la denrée À. Il semble donc que dans la solution complète et rigoureuse des problèmes relatifs à quelques parties du système économique , on ne puisse se dispenser d’embrasser le système tout entier. Or ceci surpasserait les forces de l’analyse mathématique et de nos méthodes pratiques de calcul, quand même toutes les valeurs des constantes pourraient être numériquement assignées. L’objet de ce chapitre et du suivant est de montrer jusqu’à quel point on peut, en se tenant dans un certain ordre
 
 1 47
 
@@ -4348,7 +4407,8 @@ H
 
 encore avec le secours, des signes mathématiques une analyse utile des. questions les plus:. générales que ce sujet fait naître.
 
-Nous entendrons par revenu social la somme , non-seulement des revenus proprement dits , . qui appartiennent aux membres de la société en leur •qualité de propriétaires fonciers ou de capitalistes , mais encore des salaires et des profits annuels qui leur, reviennent , en leur qualité de travailleurs et d’agents industrieux. Nous y comprendrons également la somme annuelle des salaires au moyen desquels les particuliers ou l’Etat entretiennent ces classes d’hommes que les écrivains économistes ont qualifiées Ü improductive s , parce que le produit, de Jeur travail n’est pas quelque chose, de matériel ni de commerçable. L’usage permettrait sans doute de prendre les tmêmes mots dans une acception différente; mais nous croyons qué la définition qui vient d’être donnée est plus propre que toute autre à, diriger le raisonnement dans la voie des déductions précises et des conséquences applicables.
+Nous entendrons par revenu social la somme , non-seulement des revenus proprement dits , . qui appartiennent aux membres de la société en leur •qualité de propriétaires fonciers ou de capitalistes , mais encore des salaires et des profits annuels qui leur, reviennent , en leur qualité de travailleurs et d’agents industrieux. Nous y comprendrons également la somme annuelle des salaires au moyen desquels les particuliers ou l’Etat entretiennent ces classes d’hommes que les écrivains économistes ont qualifiées Ü improductive s , parce que le produit, de
+Jeur travail n’est pas quelque chose, de matériel ni de commerçable. L’usage permettrait sans doute de prendre les tmêmes mots dans une acception différente; mais nous croyons qué la définition qui vient d’être donnée est plus propre que toute autre à, diriger le raisonnement dans la voie des déductions précises et des conséquences applicables.
 
 Lorsqu’une denrée est livrée à la consommation , on doit retrouver dans le prix pour lequel elle, est vendue,, les, parts afférentes aux rentes des propriétaires et des capitalistes qui ont fourni les matières premières et les instruments pour les mettre en œuvre, les profils et les salaires des divers, agents industrieux qui ont concouru à la produire et à l’ap-
 
@@ -4409,7 +4469,8 @@ i
 
 _ 15Q
 
-rées. On conçoit dès-lors la possibilité que ce fonds se répartisse de manière à ce que la demande pour chacune de ces denrées soit précisément la même qu’auparavant; de manière, par conséquent, a ce qu’il ne survienne aucune variation dans le système des prix (moins le prix de la denrée renchérie) , ni dans Je système des revenus (moins les revenus dès producteurs qui concourent par la prestation de leurs fonds productifs ou par leur industrie personnelle à la production de la denrée renchérie).
+rées. On conçoit dès-lors la possibilité que ce fonds se répartisse de manière à ce que la demande pour chacune de ces denrées soit précisément la même qu’auparavant; de manière, par conséquent, a ce qu’il ne survienne aucune variation dans le système des prix (moins le prix de la denrée renchérie) , ni dans
+Je système des revenus (moins les revenus dès producteurs qui concourent par la prestation de leurs fonds productifs ou par leur industrie personnelle à la production de la denrée renchérie).
 
 -m - * J*
 
@@ -4518,7 +4579,8 @@ leurs à des frais de production , est en monopole , on peut être certain que t
 
 P* D. — <f( D o) >A d i— <? (Pi) .
 
-et puisque © (D 0 ) est plus grand que ? (D 4 ) , à cause que D 0 est plus grand que , on a à fortiori P* Do > Pi Di •
+et puisque © (D 0 ) est plus grand que ? (D 4 ) , à cause que D 0 est plus grand que , on a à fortiori
+P* Do > Pi Di •
 
 Mais quand une denrée, soumise à des frais de production, est en même temps libre de monopole, une hausse de prix , due à un accroissement de frais de production, en diminuant toujours la valeur réelle du revenu social , en pourra augmenter ou diminuer la valeur nominale, selon que la valeur initiale p 0 Lombait au-dessous ou au-dessus de la valeur 7T qui rend un maximum le produit p D, et qui serait en effet le prix de la denrée, s'il n’y avait, point de frais de production , et si la denrée était en monopole. L’affranchissement du monopole tend à
 
@@ -4526,7 +4588,8 @@ Mais quand une denrée, soumise à des frais de production, est en même temps l
 
 rendre p 0 plus petit que 7 r ; mais d’un autre côté les frais de production tendent à élever p 0 au-dessus de 77. On conçoit que , selon les cas , l’une ou l’autre de ces causes qui agissent en sens contraires peut l’emporter, de sorte que ces deux hypothèses
 
-P* i p Q < rc sont à priori également admissibles (art. 24).
+P* i p Q < rc sont à priori également admissibles
+(art. 24).
 
 80 . On voit par ce qui précède comment il est possible qu’une taxe sur les consommations accroisse nominalement le revenu social , tout en en diminuant la valeur réelle. Lorsque l’établissement d’une taxe i rend posit ive la quantité p 4 D 4 • — p 0 D 0 , qui exprime alors l’accroissement nominal de revenu , le fisc pèrçoit sur la valeur produite p L une part i D 4 ; mais cette part, qui ne s’accumule plus de nos jours dans les coffres du fisc, soit qu’elle serve à acquitter les intérêts de la dette publique , soit qu’elle se dépense en salaires ou en. largesses, soit qu’on l’emploie à l’achat des matières consommées pour les services publics , va créer des revenus à plusieurs classes de consommateurs. À l’égard des impôts prélevés directement sur le revenu, le fisc, en supposant qu’il n’ait point de tributs à payer à l’étranger , n’agit que comme une machine intermédiaire , destinée à changer (à la vérité d’une manière souvent dommageable et injuste) la répartition du revenu social, sans en altérer immédiatement la valeur totale. En fait de taxes sur la consommation, le fisc remplit cet office de machine intermédiaire pour la portion i D 4 de la var
 
@@ -4666,7 +4729,8 @@ Les acheteurs de cette denrée détournent donc de la
 
 demande des autres denrées À, B , G, etc., une somme K prélevée sur leurs revenus ; mais cette somme, est restituée par les producteurs de la denrée N à la masse des demandes pour les autres denrées À , B , G , etc. 11 n’y a donc pas de raison pour que le système économique ancien, pris dans son ensemble , éprouve des perturbations ; c’est , pour ainsi dire, une simple juxta-position qui s'opère : le revenu social est accru, nominalement et réellement, de la somme h qui forme le revenu des producteurs de la denrée nouvelle.
 
-Il faut bien remarquer sous quelles conditions un semblable résultat a lieu , car on pourrait imaginer ‘ telle hypothèse qui conduirait à des résultats différents. Admettons , par exemple , qu’il s’opère un échange entre les producteurs N et M , de manière que les premiers , mis en jouissance d’un revenu h , par l’achat que font les seconds de la denrée nouvelle , emploient précisément ce revenu à acheter la denrée M , et déterminent un surcroît de production de cette denrée j usqu’à concurrence de la valeur h : tous les autres éléments du système économique auront pu n’éprouver aucun changement; mais le revenu social se sera accru, tant en valeur nominale
+Il faut bien remarquer sous quelles conditions un semblable résultat a lieu , car on pourrait imaginer
+‘ telle hypothèse qui conduirait à des résultats différents. Admettons , par exemple , qu’il s’opère un échange entre les producteurs N et M , de manière que les premiers , mis en jouissance d’un revenu h , par l’achat que font les seconds de la denrée nouvelle , emploient précisément ce revenu à acheter la denrée M , et déterminent un surcroît de production de cette denrée j usqu’à concurrence de la valeur h : tous les autres éléments du système économique auront pu n’éprouver aucun changement; mais le revenu social se sera accru, tant en valeur nominale
 
 \
 
@@ -4705,7 +4769,8 @@ de vüe qui intéresse la science économique quoique le moraliste et l’homme 
 On a pu dire avec non moins de vérité que le luxe amène la ruine d’une nation , non-seulement dans le sens moral et politique, mais encore dans l’acception commerciale' du mot, lorsque la production des denrées de luxe ne peut avoir lieu qu’au détriment de la production d’autres denrées, qui sont elles-mêmes les instruments médiats ou immédiats de productions ultérieures.
 
 C’est ici que devrait se placer la distinction des consommations improductives et des consommations reproductives , si cette distinction n’avâil pas été établie par Smith, et surtout par J. -B. Say, avec toute la lucidité et tous les développements désirables.
-L’homme qui économise ou qui capitalise une portion h de son revenu , détourne là somme h de la demande des denrées A , B , C, etc., qui ne lui offriraient que la jouissance d’une consommation improductive, pour l’appliquer à la demande des denrées L, M, N, etc. qui vont se transformer en instruments de production* Le résultat de cette nouvelle direction imprimée à la demande sera d’encourager cer-
+L’homme qui économise ou qui capitalise une portion h de son revenu , détourne là somme h de la demande des denrées A , B , C, etc., qui ne lui offriraient que la jouissance d’une consommation improductive, pour l’appliquer à la demande des denrées
+L, M, N, etc. qui vont se transformer en instruments de production* Le résultat de cette nouvelle direction imprimée à la demande sera d’encourager cer-
 
 — 1G8 —
 
@@ -4727,13 +4792,16 @@ ment gratifiés en quantité supérieure à nos besoins, devenaient rares ou exi
 
 1
 
-naient susceptibles d’appropriation et qu’il en fallût payer le loyer au propriétaire. Mais ce qu’il y a de paradoxal dans cet énoncé disparaît- lorsque l’on a égard à la distinction que nous avons faite dans i ce chapitre entre la valeur réelle et la valeur nominale* Il n’est pas nécessaire que nous entrions dans plus de développements pour résoudre une objection purement spéculative , et en quelque sorte scholastique.
+naient susceptibles d’appropriation et qu’il en fallût payer le loyer au propriétaire. Mais ce qu’il y a de paradoxal dans cet énoncé disparaît- lorsque l’on a égard à la distinction que nous avons faite dans i ce chapitre entre la valeur réelle et la valeur nominale*
+Il n’est pas nécessaire que nous entrions dans plus de développements pour résoudre une objection purement spéculative , et en quelque sorte scholastique.
 
 86. Nous' avons à répondre à une objection
 
 J ► - ■ j ' ■■
 
-beaucoup plus spécieuse et qui s’applique a tout ce qui précède. On dira que lorsque là production d’une denrée A vient à décroître, et’ descend , par exemple de 0 o à Ü l , la valeur de la quantité D 0 — D* n’est pas pour cela soustraite .intégralement à la circulation ; que les matières premières qui entraient dans sa fabrication trouvent un autre emploi, sauf à baisser de prix pour trouver Cet autre emploi-, que les ouvriers ; dont la maind’œuvre était affectée à cette occupation louent leurs bras à d’autres producteurs , sauf à baisser d’une quantité plus ou moins notable le taux de leur -e ; que les capitaux enfin engagés dans i’ex-
+beaucoup plus spécieuse et qui s’applique a tout ce qui précède. On dira que lorsque là production d’une denrée A vient à décroître, et’ descend , par exemple de 0 o à Ü l , la valeur de la quantité
+D 0 — D* n’est pas pour cela soustraite .intégralement à la circulation ; que les matières premières qui entraient dans sa fabrication trouvent un autre emploi, sauf à baisser de prix pour trouver
+Cet autre emploi-, que les ouvriers ; dont la maind’œuvre était affectée à cette occupation louent leurs bras à d’autres producteurs , sauf à baisser d’une quantité plus ou moins notable le taux de leur -e ; que les capitaux enfin engagés dans i’ex-
 
 12
 
@@ -4747,11 +4815,13 @@ I
 
 >
 
-diminution de débit pour la confection de là denreé composée Â; mais rien n’empêche dé substituer par la , pensée , et pour la commodité du raisonnement, à ce producteur M deux producteurs ÎM 4 , M 2 , dont l’un fournit exclusivement la matière première M pour la confection de la denrée A , et l’autre pour la confection dè la. denrée B , de sorte queJVL compte uniquement parmi les producteurs A, et M 9 parmi les producteurs B. Or, nous avons tenu
+diminution de débit pour la confection de là denreé composée Â; mais rien n’empêche dé substituer par la , pensée , et pour la commodité du raisonnement, à ce producteur M deux producteurs ÎM 4 , M 2 , dont l’un fournit exclusivement la matière première
+M pour la confection de la denrée A , et l’autre pour la confection dè la. denrée B , de sorte queJVL compte uniquement parmi les producteurs A, et M 9 parmi les producteurs B. Or, nous avons tenu
 
 i
 
-compté, dans dévaluation des résultats moyens , du report des fonds retirés de la demande dé la denrée A> sur la demande des denrées B , ;C , etc. ; nous •avons .donc implicitement tenu compté de la .circonstance essentielle dont l’oubli motiverait l’objection que nous voulons réfuter dans cet article^
+compté, dans dévaluation des résultats moyens , du report des fonds retirés de la demande dé la denrée
+A> sur la demande des denrées B , ;C , etc. ; nous •avons .donc implicitement tenu compté de la .circonstance essentielle dont l’oubli motiverait l’objection que nous voulons réfuter dans cet article^
 
 La remarque qui vient d’être faite j au sujet des denrées proprement dites qui jouent le rôle de matières premières s’applique également aux salaires des travailleurs , aux loyers des capitaux qui com courent à la formation des denrées composées^
 
@@ -4828,7 +4898,8 @@ On voit que nous abordons ici la question en vue de laquelle Ont été pour ains
 
 — Î74 —
 
-puis deux siècles est agitée par les écrivains spéculatifs et par les hommes d’Etat. Nous n’avons pas la témérité de Taborder sous le point de vue de l’homme d’Etat; mais, en revanche, nous croyons que la ques-' tion traitée par son coLe spéculatif peut se réduire à des termes très-simples , dont la seule exposition, en faisant tomber de vains systèmes, facilite les voies à la science pratique, à celle qui intéresse essentiellement le sort des peuples. C’est sous ce rapport que les considérations dont nous nous occupons ici ne nous semblent pas de purs jeux d’esprit, des abstractions chimériques.
+puis deux siècles est agitée par les écrivains spéculatifs et par les hommes d’Etat. Nous n’avons pas la témérité de Taborder sous le point de vue de l’homme d’Etat; mais, en revanche, nous croyons que la ques-
+' tion traitée par son coLe spéculatif peut se réduire à des termes très-simples , dont la seule exposition, en faisant tomber de vains systèmes, facilite les voies à la science pratique, à celle qui intéresse essentiellement le sort des peuples. C’est sous ce rapport que les considérations dont nous nous occupons ici ne nous semblent pas de purs jeux d’esprit, des abstractions chimériques.
 
 Il y aurait toujours de l’avantage à éclaircir en quelques lignes, à la faveur de signes précis , et d'une méthode d’argumentation plus rigoureuse , les difficultés soulevées par des volumes de controversé.
 
@@ -4838,7 +4909,8 @@ que D f n = A -|- E.
 
 175 —
 
-Les producteurs A obtiennent un accroissement de revenus égal a p & D' a — p a D a . On doit, supposer P a > P*, D a > D a , et à fortiori, p & D\ > p R D a .
+Les producteurs A obtiennent un accroissement de revenus égal a p & D' a — p a D a . On doit, supposer
+P a > P*, D a > D a , et à fortiori, p & D\ > p R D a .
 En effet., le cas où, pat* suite d’un monopole, la communication des marchés peut faire baisser le prix , meme sur le marché d’exportation, est un cas trop particulier pour que nous nous y arrêtions ; et d’ailleurs rien ne serait plus facile que de modifier convenablement , pour cette hypothèse exceptionnelle , les raisonnements qui vont suivre.
 
 Les consommateurs du marché A, qui continuent d’acheter la denrée M , distraient de la portion do leurs revenus , qui été consacrée auparavant à la démande des autres denrées N, P, Q, etc., une valeur égale à. . . . . (p' a -^p a ) A ,
@@ -4863,7 +4935,8 @@ P\ E,
 
 va former le revenu de producteurs étrangers. Or, si l’on.ajoute les quantités (!) et (3), et qu’on retranche de la somme la quantité (2), on aura pour rés U liai p , D , — />. D, (à cause de la relation
 D a = A -|- E) , c’est-à-dire une valeur précisément
-égale à celle dont le revenu des producteurs de la denrée M a augmenté. Donc, la totalité du fonds disponible pour la demande des denrées N, P,Q, etc., rua pas varié. Donc, on peut admettre, à la faveur de l’hypothèse de simplification qui a été suffisamment expliquée , que le revenu national en A , ou la totalité des revenus des producteurs A, a précisément augmenté , ensuite de l’exportation de la denrée M , d’une valeur égale à p a D', — p R D, .
+égale à celle dont le revenu des producteurs de la denrée M a augmenté. Donc, la totalité du fonds disponible pour la demande des denrées N, P,Q, etc., rua pas varié. Donc, on peut admettre, à la faveur de l’hypothèse de simplification qui a été suffisamment expliquée , que le revenu national en A , ou la totalité des revenus des producteurs A, a précisément augmenté , ensuite de l’exportation de la denrée
+M , d’une valeur égale à p a D', — p R D, .
 
 Mais ce n’est la qu’un accroissement nominal de
 * revenu : les consomma-
@@ -4878,7 +4951,8 @@ somme de la première, on a pour reste. . ... . .
 
 *
 
-et conséquemment, selon nos principes, cette expression sera celle de l’augmentation réelle du retenu national. On a p\ ]> p a , et d’un autre côté E ]> D a -^- À : donc celte augmentation est toujours positive, et ne peut pas se changer en diminution réelle.
+et conséquemment, selon nos principes, cette expression sera celle de l’augmentation réelle du retenu national. On a p\ ]> p a , et d’un autre côté
+E ]> D a -^- À : donc celte augmentation est toujours positive, et ne peut pas se changer en diminution réelle.
 
 *
 
@@ -4911,7 +4985,8 @@ On peut d’ailleurs retrouver , par une considération directe et très-simple 
 
 réel du revenu national, dû à 1 exportation de la denrée M.
 
-Cette exportation a mis le marché À en jouissance de denrées de provenance étrangère et dont la valeur est p\ È ; elle l’a dessaisi pour cela de la quantité D a À de la denrée M, dont la valeur était
+Cette exportation a mis le marché À en jouissance de denrées de provenance étrangère et dont la valeur est p\ È ; elle l’a dessaisi pour cela de la quantité
+D a À de la denrée M, dont la valeur était
 
 H j _
 
@@ -4996,7 +5071,8 @@ Oh retombe d’ailleurs, par une considération direète, sur l’expression (8)
 
 I n
 
-tional B, par suite de l’importation de là denrée M-En effet , le marché B entre en jouissance de la valeur de la denrée importée, valeur qui est p\ E , mais il se dessaisit pour cela d’une valeur indigène précisément égale. La quantité D b qui était produite et con-
+tional B, par suite de l’importation de là denrée M-
+En effet , le marché B entre en jouissance de la valeur de la denrée importée, valeur qui est p\ E , mais il se dessaisit pour cela d’une valeur indigène précisément égale. La quantité D b qui était produite et con-
 
 — 181 — -
 
@@ -5023,7 +5099,8 @@ nent les salaires des agents employés aux opérations que le transport matérie
 1 _ j- L ^ I ^ ^
 
 aux marchés A et B , et avec des capitaux étrangers.
-La totalité des frais ou des bénéfices du transport, égale k^p'b ' — p\) E j est alors une source de revenus pour une nation étrangère , et se distribue entre les agents et les capitalistes qui ont concouru à l’opération du transport. Si l’opération était faite par les agents industriels de la nation A , avec les capitaux de cette nation , il faudrait ajouter là quantité [Pb — à là valeur /? a D a — /> a D a qui exprime l’accroissement nominal delà richesse nationale provenant du fait seul de l’exportation , et à l’expression (4) qui est celle dé l'accroissement réel. Cette dernière expression deviendrait alors
+La totalité des frais ou des bénéfices du transport, égale k^p'b ' — p\) E j est alors une source de revenus pour une nation étrangère , et se distribue entre les agents et les capitalistes qui ont concouru à l’opération du transport. Si l’opération était faite par les agents industriels de la nation A , avec les capitaux de cette nation , il faudrait ajouter là quantité
+[Pb — à là valeur /? a D a — /> a D a qui exprime l’accroissement nominal delà richesse nationale provenant du fait seul de l’exportation , et à l’expression (4) qui est celle dé l'accroissement réel. Cette dernière expression deviendrait alors
 
 P t
 
@@ -5159,7 +5236,8 @@ L
 
 drait considérer chacune des nations A et B comme jouant à la fois le rôle de nation importatrice et celui de nation exportatrice , ce qui compliquerait beaucoup le problème et conduirait à un résultat composé.
 
-Telle n’est pas l'hypothèse que nous avons discutée jusqu’ici : on suppose qu’il n’y a rien de changé à la facilité des communications entre les marchés A etB, si ce n’est par rapport à la denrée JVL C’était, si l’on Veut, la seule denrée dont l ? èxpor talion fût prohibée, et la prohibition vient à être levée : quel sera l’effet de celle chiite de barrières qui n’affecte qu’une seule denrée?
+Telle n’est pas l'hypothèse que nous avons discutée jusqu’ici : on suppose qu’il n’y a rien de changé à la facilité des communications entre les marchés A etB, si ce n’est par rapport à la denrée JVL C’était, si l’on
+Veut, la seule denrée dont l ? èxpor talion fût prohibée, et la prohibition vient à être levée : quel sera l’effet de celle chiite de barrières qui n’affecte qu’une seule denrée?
 
 * n i
 
@@ -5328,7 +5406,8 @@ Une force supérieure pousse les nations dans telle ou telle voie , et quand un 
 i
 
 comparer Finfluence des théories économiques sur la société à celle des grammairiens sur le langage.
-Les langues se forment sans le concours des grammairiens et se corrompent malgré eux; mais leurs travaux jettent du jour sur les lois de la formation et de la décadence des langues : leurs règles hâtent J’époquç où une langue atteint sa perfection, et retardent un peu l’invasion de la barbarie et du mau-
+Les langues se forment sans le concours des grammairiens et se corrompent malgré eux; mais leurs travaux jettent du jour sur les lois de la formation et de la décadence des langues : leurs règles hâtent
+J’époquç où une langue atteint sa perfection, et retardent un peu l’invasion de la barbarie et du mau-
 
 «usa»®
 

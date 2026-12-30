@@ -164,7 +164,8 @@ After Burhān’s instructions and departure from Qonya to Qaysariyya, where he 
 
 When Jelāl found that he required assistance in conducting all the various duties that fell on him, he selected first for that office his former fellow-student-, Sheykh Salāhu-’d-Dīn Ferīdūn, surnamed Zer-Kūb (the Goldbeater), from his business. He assisted Jelāl for about ten years, and died in A.D. 1258.
 
-Jelāl now took as his assistant his own favourite pupil, Hasan Husāmu-’d-Dīn, surnamed the son of Akhī-Turk, through his being descended from some man of celebrity of the name or designation of Akhī-Turk. There appears to have been a large family of very influential men residing at Qonya and other towns of Asia Minor, all calling themselves Akhī, and distinguished as Akhī Ahmed, Akhī Eshref, &c. The word “Akhī” is Arabic, and signifies “my brother.” It may also mean “one related to a brother,” as a servant, slave, client, &c., of some prince, &c.; or of some dervish “brother” of some religious order.
+Jelāl now took as his assistant his own favourite pupil, Hasan
+Husāmu-’d-Dīn, surnamed the son of Akhī-Turk, through his being descended from some man of celebrity of the name or designation of Akhī-Turk. There appears to have been a large family of very influential men residing at Qonya and other towns of Asia Minor, all calling themselves Akhī, and distinguished as Akhī Ahmed, Akhī Eshref, &c. The word “Akhī” is Arabic, and signifies “my brother.” It may also mean “one related to a brother,” as a servant, slave, client, &c., of some prince, &c.; or of some dervish “brother” of some religious order.
 Indeed, these very numerous individuals named Akhī, may have been each a “brother” of such a fraternity or fraternities, or even of some industrial guild.
 
 Ten years after Husām was taken as his assistant by Jelāl, this latter was called to his rest in December A.D. 1273; and was buried in his father’s mausoleum, leaving Husām as his successor. But meanwhile, at Husām’s suggestion, and with himself as the first amanuensis thereof, the Mesnevī had been composed, in six volumes, books, or parts, by Jelāl. The second volume was commenced in A.D. 1263. There had been an interval of two years between the completion of the first and this, caused by Husām’s grief at the death of his wife. The whole work is stated to contain twenty-six thousand six hundred and sixty couplets. A seventh volume or book has been also attributed to the Mesnevī, to make up the number to that of the “seven planets;” some say it was composed or collected by Sultān Veled. The anecdotes of Eflākī make mention of many hundreds of odes composed also by Jelāl.
@@ -261,7 +262,9 @@ In A.H. 605 (A.D. 1208) he, Bahā’u-’d-Dīn Veled, began to preach against t
 
 He accordingly quitted Balkh, with a suite of about forty souls, after delivering a public address in the great mosque before the king and people. In this address he foretold the advent of the Moguls to overturn the kingdom, possess the country, destroy Balkh, and drive out the king, who would then flee to the Roman land, and there at length be killed.
 
-So he left Balkh, as the prophet (Muhammed) had fled from Mekka to Medīna. His son Jelālu-’d-Dīn was then five, and the elder brother, ‘Alā’u-’d-Dīn, seven years old.
+So he left Balkh, as the prophet (Muhammed) had fled from Mekka to
+Medīna. His son Jelālu-’d-Dīn was then five, and the elder brother,
+‘Alā’u-’d-Dīn, seven years old.
 
 The people everywhere on his road, hearing of his approach or forewarned in dreams of his coming, flocked to meet him and do him honour. Thus he drew near to Bagdād. Here he was met by the great Sheykh Shahābu-’d-Dīn, ‘Umer, Suherverdī, the most eminent man of the place, deputed by the Caliph Musta’zim to do him honour. He became the guest of the Sheykh.
 
@@ -372,7 +375,8 @@ Jelāl complied with all the Seyyid pressed upon him. He took the Seyyid to his 
 
 Husāmu-’d-Dīn told us that Jelāl had informed him of the following occurrence:—
 
-The Seyyid once arrived at a certain city in Khurāsān named Sāmānek. The chief people went forth to meet him and show him honour, all excepting the Sheykhu-’l-Islām of the place (the local vice-chancellor). Nevertheless the Seyyid went to pay his respects to the legal functionary. The latter went barefoot to the door of the house to meet the Seyyid, whose hand he kissed, and to whom he offered excuses for his seeming lack of courtesy.
+The Seyyid once arrived at a certain city in Khurāsān named
+Sāmānek. The chief people went forth to meet him and show him honour, all excepting the Sheykhu-’l-Islām of the place (the local vice-chancellor). Nevertheless the Seyyid went to pay his respects to the legal functionary. The latter went barefoot to the door of the house to meet the Seyyid, whose hand he kissed, and to whom he offered excuses for his seeming lack of courtesy.
 
 In reply, the Seyyid said to him: “I am come to inform you that, on the 10th day of next month, Ramazān, you will have occasion to go forth to a hot-bath. On your way thither you will be assassinated by the emissaries of the _Old Man of the Mountain_. This I communicate to thee, that thou mayest set thy affairs in order, and repent thee of thy sins.”
 
@@ -446,7 +450,8 @@ At that age, he was used not to break his fast more often than once in three or 
 
 A different witness, a disciple of Jelāl’s father, related that Bahā Veled frequently affirmed publicly that his Lord, Jelāl, was of exalted descent, being of the lineage of a king, and also of an hereditary saint.
 
-His maternal grandmother was a daughter of the great Imām Es-Sarakhsī[11] (died at Damascus A.H. 571, A.D. 1175), who was of the lineage of the Prophet. The mother of Es-Sarakhsī was descended from the Caliph ‘Alī; and Jelāl’s paternal grandmother was a daughter of the King of Kh’ārezm, who resided at Balkh.
+His maternal grandmother was a daughter of the great Imām
+Es-Sarakhsī[11] (died at Damascus A.H. 571, A.D. 1175), who was of the lineage of the Prophet. The mother of Es-Sarakhsī was descended from the Caliph ‘Alī; and Jelāl’s paternal grandmother was a daughter of the King of Kh’ārezm, who resided at Balkh.
 
 Jelāl’s paternal great-great-grandmother, also, the mother of Ahmed, El-Khatībī, grandfather of Jelāl’s father, was a daughter of a king of Balkh. These particulars establish that Jelāl was well descended on both sides, in a mundane and in a spiritual sense. The well-known proverb--
 
@@ -569,7 +574,8 @@ Another disciple, after Jelāl had been consulted, and had told them to do as th
 
 Jelāl expressed his admiration for this apposite and sublime doctrine, which, he said, was not to be found written in any then extant book.
 
-The name of the disciple who made this beautiful remark was Kerīmu-’d-Dīn, son of Begh-Tīmūr.
+The name of the disciple who made this beautiful remark was
+Kerīmu-’d-Dīn, son of Begh-Tīmūr.
 
 13.
 
@@ -733,7 +739,8 @@ It is said that these words were spoken a short time before Jelāl’s death. Wh
 
 During one of his expositions, Jelāl said: “Thou seest naught, save that thou seest God therein.”
 
-A dervish came forward and raised the objection that the term “therein” indicated a receptacle, whereas it could not be predicated of God that He is comprehensible by any receptacle, as this would imply a contradiction in terms. Jelāl answered him as follows:—
+A dervish came forward and raised the objection that the term
+“therein” indicated a receptacle, whereas it could not be predicated of God that He is comprehensible by any receptacle, as this would imply a contradiction in terms. Jelāl answered him as follows:—
 
 “Had not that unimpeachable proposition been true, we had not proffered it. There is therein, forsooth, a contradiction in terms; but it is a contradiction in time, so that the receptacle and the recepted may differ,--may be two distinct things; even as the universe of God’s qualities is the receptacle of the universe of God’s essence. But, these two universes are really one. The first of them is not He; the second of them is not other than He. Those, apparently, two things are in truth one and the same. How, then, is a contradiction in terms implied? God comprises the exterior and the interior. If we cannot say He is the interior, He will not include the interior. But He comprises all, and in Him all things have their being. He is, then, the receptacle also, comprising all existences, as the Qur’ān (xli. 54) says: ‘He comprises all things.’”
 
@@ -741,7 +748,8 @@ The dervish was convinced, bowed, and declared himself a disciple.
 
 22.
 
-Jelāl was one day seated in the shop of his great disciple the Goldbeater, Salāhu-’d-Dīn; and was surrounded by a circle of other disciples, listening to his discourse; when an old man came rushing in, beating his breast, and uttering loud lamentations. He entreated Jelāl to help him in his endeavours to recover his little son, a child seven years old, lost for several days past, in spite of every effort made to find him.
+Jelāl was one day seated in the shop of his great disciple the
+Goldbeater, Salāhu-’d-Dīn; and was surrounded by a circle of other disciples, listening to his discourse; when an old man came rushing in, beating his breast, and uttering loud lamentations. He entreated Jelāl to help him in his endeavours to recover his little son, a child seven years old, lost for several days past, in spite of every effort made to find him.
 
 Jelāl expressed his disapprobation at the extreme importance the old man appeared to attach to his loss; and said: “Mankind in general have lost their God. Still, one does not hear that they go about in quest of Him, beating their breasts and making a great noise. What, then, has happened to thee so very particular, that thou makest all this fuss, and degradest thyself, an elder, by these symptoms of grief for the loss of a little child? Why seekest thou not for a time the Lord of the whole world, begging assistance of Him, that peradventure thy lost Joseph may be found, and thou be comforted, as was Jacob on the recovery of his child?”
 
@@ -1235,7 +1243,8 @@ Three days later, the dervish was met by a gang of reprobates, who attacked and 
 
 61.
 
-In the days of Jelāl there was in Qonya a lady-saint, named Fakhru-’n-Nisā (the Glory of Women). She was known to all the holy men of the time, who were all aware of her sanctity. Miracles were wrought by her in countless numbers. She constantly attended the meetings at Jelāl’s home, and he occasionally paid her a visit at her house.
+In the days of Jelāl there was in Qonya a lady-saint, named
+Fakhru-’n-Nisā (the Glory of Women). She was known to all the holy men of the time, who were all aware of her sanctity. Miracles were wrought by her in countless numbers. She constantly attended the meetings at Jelāl’s home, and he occasionally paid her a visit at her house.
 
 Her friends suggested to her that she ought to go and perform the pilgrimage at Mekka; but she would not undertake this duty unless she should first consult with Jelāl about it. Accordingly she went to see him. As she entered his presence, before she spoke, he called out to her: “Oh, most happy idea! May thy journey be prosperous! God willing, we shall be together.” She bowed, but said nothing. The disciples present were puzzled.
 
@@ -1473,7 +1482,8 @@ The monk replied to them: “What do you know of him, as to who or what he was? 
 
 The reason why the Mesnevī was written is related to have been the following:—
 
-Husāmu-’d-Dīn learnt that several of the followers of Jelāl were fond of studying the Ilāhī-nāma of Sanā’ī, the Hakīm, and the Mantiqu-’t-Tayr of ‘Attār, as also the Nasīb-nāma of the latter.
+Husāmu-’d-Dīn learnt that several of the followers of Jelāl were fond of studying the Ilāhī-nāma of Sanā’ī, the Hakīm, and the
+Mantiqu-’t-Tayr of ‘Attār, as also the Nasīb-nāma of the latter.
 
 He therefore sought and found an opportunity to propose that Jelāl should indite something in the style of the Ilāhī-nāma, but in the metre of the Mantiqu-’t-Tayr; saying that the circle of friends would then willingly give up all other poetry, and study that alone.
 
@@ -1669,7 +1679,8 @@ At Damascus it was, where he was then studying, that he first saw Jelālu-’d-D
 Ultimately, he was led to Qonya in Jelāl’s traces, and first arrived there at dawn, on Saturday, the twenty-sixth of Jumāda-’l-ākhir, A.H. 642 (28th November, A.D. 1244), Jelāl being then professor at four colleges there. They met as is related in a former chapter (chap. iii.
 Nos. 8, 9).
 
-At the end of three months’ seclusion together, passed in religious, scientific, and spiritual disquisitions and investigations, Shemsu-’d-Dīn became satisfied that he had never met Jelāl’s equal.
+At the end of three months’ seclusion together, passed in religious, scientific, and spiritual disquisitions and investigations,
+Shemsu-’d-Dīn became satisfied that he had never met Jelāl’s equal.
 
 2.
 
@@ -1687,7 +1698,8 @@ To this act of renunciation Shemsu-’d-Dīn replied: “She is my most esteemed
 
 Jelāl now took a pitcher, went himself to the Jews’ ward of the city, and returned with it full of wine, which he set before Shems.
 
-“I now saw,” continued Sultan Veled in his recital, “that Shemsu-’d-Dīn, uttering an intense cry, rent his garment, bowed down to Jelāl’s feet, lost in wondering admiration at this implicit compliance with the behests of a teacher, and then said: ‘By the truth of the First, who had no beginning, the Last, who will have no end, there never has been, from the commencement of creation, and there never, until the end of time, will be, in the universe of substance, a lord and master, heart-captivating and Muhammed-like, as thou art.’”
+“I now saw,” continued Sultan Veled in his recital, “that
+Shemsu-’d-Dīn, uttering an intense cry, rent his garment, bowed down to Jelāl’s feet, lost in wondering admiration at this implicit compliance with the behests of a teacher, and then said: ‘By the truth of the First, who had no beginning, the Last, who will have no end, there never has been, from the commencement of creation, and there never, until the end of time, will be, in the universe of substance, a lord and master, heart-captivating and Muhammed-like, as thou art.’”
 
 He now bowed down again, declared himself a disciple to Jelāl, and added: “I have tested and tried to the utmost the patient long-suffering of our Lord; and I have found his greatness of heart to be totally unlimited by any bounds.”
 
@@ -1835,7 +1847,8 @@ Forty days after the disappearance of Shemsu-’d-Dīn, Jelāl, wishing to appea
 
 The Sultan and the nobles grew impatient at this long absence, and wrote him an urgent petition, begging him to return to Qonya. With this request he complied.
 
-Naturally, he had failed to find Shemsu-’d-Dīn in the flesh at Damascus; but he had found within himself what was still greater. He went to the lodging of Shems, and wrote on the door, with red ink:
+Naturally, he had failed to find Shemsu-’d-Dīn in the flesh at
+Damascus; but he had found within himself what was still greater. He went to the lodging of Shems, and wrote on the door, with red ink:
 “This is the station of the beloved one of Elias, on whom be peace!”
 
 It is said that the body of Shemsu-’d-Dīn disappeared, and that he was buried by the side of Jelāl’s father, Sultan Bahā Veled the Elder.
@@ -2219,7 +2232,8 @@ At the same time that the mysteries were thus being gradually transmitted to Jel
 
 PREFACE.
 
-This is the book of the Rhymed Couplets (Mathnawī, Mesnevī). It contains the roots of the roots of the roots of the (one true) Religion (of Islām); and treats of the discovery of the mysteries of reunion and sure knowledge. It is the Grand Jurisprudence of God, the most glorious Law of the Deity, the most manifest Evidence of the Divine Being. The refulgence thereof “is like that of a lantern in which is a lamp”[37] that scatters beams more bright than the morn. It is the paradise of the heart, with springs and foliage. One of those springs is “the fount named Salsabīl”[38] by the brethren of this religious order (of mystical devotees known as the _Mevlevī_ or _Dancing Dervishes_); but, by saints and the miraculously endowed, it is called “the Good Station”[39] and “the Best Resting-place.”[40] The just shall eat and drink therein, and the righteous shall rejoice and be glad thereof. Like the Egyptian Nile, it is a beverage for the patient, but a delusion to the people of Pharaoh and to blasphemers; even as God, whose name be glorified, hath said: “He misleads therewith many, and He guides therewith many; but He misleads not therewith (any), save the wicked.”[41] It is a comfort to men’s breasts, an expeller of cares. It is an exposition of the Qur’ān, an amplification of spiritual aliments, and a dulcifier of the disposition; written “by the hands of honorable scribes,”[42] who inscribe thereon the prohibition: “Let none touch it save the purified.”[43] It is (a revelation) “sent down (from on high) by the Lord of (all) the worlds,[44] which vanity approacheth not from before, nor from behind,”[45] which God watches over and observes, He being “the best as a Preserver,”[46] and “the Most Compassionate of the merciful ones,”[47] unto whom pertain (many) titles, His utmost title being God, whose name be exalted.
+This is the book of the Rhymed Couplets (Mathnawī, Mesnevī). It contains the roots of the roots of the roots of the (one true) Religion (of Islām); and treats of the discovery of the mysteries of reunion and sure knowledge. It is the Grand Jurisprudence of God, the most glorious Law of the Deity, the most manifest Evidence of the Divine Being. The refulgence thereof “is like that of a lantern in which is a lamp”[37] that scatters beams more bright than the morn. It is the paradise of the heart, with springs and foliage. One of those springs is “the fount named Salsabīl”[38] by the brethren of this religious order (of mystical devotees known as the _Mevlevī_ or _Dancing
+Dervishes_); but, by saints and the miraculously endowed, it is called “the Good Station”[39] and “the Best Resting-place.”[40] The just shall eat and drink therein, and the righteous shall rejoice and be glad thereof. Like the Egyptian Nile, it is a beverage for the patient, but a delusion to the people of Pharaoh and to blasphemers; even as God, whose name be glorified, hath said: “He misleads therewith many, and He guides therewith many; but He misleads not therewith (any), save the wicked.”[41] It is a comfort to men’s breasts, an expeller of cares. It is an exposition of the Qur’ān, an amplification of spiritual aliments, and a dulcifier of the disposition; written “by the hands of honorable scribes,”[42] who inscribe thereon the prohibition: “Let none touch it save the purified.”[43] It is (a revelation) “sent down (from on high) by the Lord of (all) the worlds,[44] which vanity approacheth not from before, nor from behind,”[45] which God watches over and observes, He being “the best as a Preserver,”[46] and “the Most Compassionate of the merciful ones,”[47] unto whom pertain (many) titles, His utmost title being God, whose name be exalted.
 
 We have been brief in (stating) this little; for a little is an index to much, and a mouthful may point out a pond, as a handful may serve as a sample for a whole threshing-floor, however large.
 
@@ -11391,7 +11405,8 @@ They often have followed, and do follow, all kinds of trades.
 
 [48] Balkh, to the south of the west part of the Upper Oxus, is in latitude 36°, 48′ N., longitude 67°, 4′ E. from Greenwich. It represents the ancient _Bactra_, otherwise called _Zariaspa_.
 
-[49] Husāmu-’l-Haqqi-wa-’d-Dīn, his full title of honour. (See Anecdotes, chap. vi.)
+[49] Husāmu-’l-Haqqi-wa-’d-Dīn, his full title of honour. (See
+Anecdotes, chap. vi.)
 
 [50] Bāyezīd or Abū-Yazīd, of Bestām, in Khurāsān, Persia, latitude 36°, 25´ N., longitude 55°, 0´ E., a celebrated teacher and saint among the mystics of Islām, died A.H. 261, A.D. 874 (though A.H. 234, A.D. 848, has also been mentioned by some). His name was Tayfūr, son of ‘Isà, son of Ādam, son of Surūshān, a Zoroastrian who embraced Islām.
 
@@ -11429,7 +11444,9 @@ They often have followed, and do follow, all kinds of trades.
 
 [67] The story is in Qur’ān xviii. 73. The angel was disguised as a servant to Moses. The passage says: “And they two proceeded until they met a boy; and he slew him.”
 
-[68] With Muslims, Ishmaël was to have been sacrificed; not Isaac. The Qur’ān xxxvii. 98-111, relates the story, but gives no name to the “boy.” Commentators supply it, by tradition.
+[68] With Muslims, Ishmaël was to have been sacrificed; not Isaac. The
+Qur’ān xxxvii. 98-111, relates the story, but gives no name to the
+“boy.” Commentators supply it, by tradition.
 
 [69] A continuation of the story from Qur’ān xviii. 70. Some commentators make Elias the servant of Moses on the occasion. There is a tale in one of the essayists of last century,--the “Spectator,” if I rightly remember,--that gives these two adventures and others; the angel at last explaining to his companion the secret causes of all his actions.
 
@@ -11470,7 +11487,8 @@ Wahshi lived long after these events, in Syria. He used to say that, as a pagan,
 
 [86] In visions.
 
-[87] The original word, _conversant_, like our “Adept” and “_Illuminato_,” is applied by the mystics to themselves. It is a trace of the old Gnosticism.
+[87] The original word, _conversant_, like our “Adept” and
+“_Illuminato_,” is applied by the mystics to themselves. It is a trace of the old Gnosticism.
 
 [88] Being given in Persian, I cannot quote chapter and verse for the original Arabic.
 
@@ -11511,7 +11529,8 @@ Hence, the poet suggests ablution to cleanse from such;--mental ablution.
 
 [105] The original here uses the simile of a certain “_cunning bird_,” known also as the “_Truth-calling bird_,” that hangs by a claw and calls all night: _haqq! haqq!_ (Truth! Truth!).
 
-[106] Such is an eastern myth. Poets call the planet Venus the “_Harpist of the Spheres_.”
+[106] Such is an eastern myth. Poets call the planet Venus the
+“_Harpist of the Spheres_.”
 
 [107] In Qur’ān ii. 32, God commands the angels to fall down in adoration to Adam, when first created. Iblīs, Satan, alone refused, through pride and envy.
 
@@ -11527,7 +11546,8 @@ Hence, the poet suggests ablution to cleanse from such;--mental ablution.
 
 [113] The Roman conquest of Greece, Asia Minor, and Syria completely effaced from the Eastern mind all recollection of previous actors on those scenes. Even “Alexander the Great” is to them “_Alexander the Roman_,” like our Jelālu-’d-Dīn, “_Er-Rūmī_.“
 
-[114] An allusion to the contests of the bishops of Rome, Constantinople, Alexandria, Antioch, Jerusalem, &c., &c.
+[114] An allusion to the contests of the bishops of Rome,
+Constantinople, Alexandria, Antioch, Jerusalem, &c., &c.
 
 [115] The mystics of Islām call God and the spirit _the sense_, of which material existences are the outward expression; as we say: ”_The letter and the spirit_.“ The constant play of the original on these words is lost in the version.
 
@@ -11631,7 +11651,8 @@ Muslims have existed under every dispensation.
 
 [162] Not in Freytag’s “_Proverbia_.“
 
-[163] See note in the Author’s Preface, and Chapter vi. in the Anecdotes.
+[163] See note in the Author’s Preface, and Chapter vi. in the
+Anecdotes.
 
 [164] The commentators on Qur’ān xxi. 69, mention Nimrod’s gnat.
 

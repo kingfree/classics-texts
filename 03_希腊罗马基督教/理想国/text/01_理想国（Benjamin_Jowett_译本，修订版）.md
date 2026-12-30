@@ -15,7 +15,8 @@ src_sha256: "e4fdc7512b3017441f8fe181d5b6ba918a41b83c39895ef7b427d4de2c6745be"
 
 # 理想国（Benjamin Jowett 译本，修订版）
 
-THE REPUBLIC OF PLATO
+THE
+REPUBLIC OF PLATO
 
 _JOWETT_
 
@@ -23,13 +24,16 @@ London
 
 HENRY FROWDE
 
-OXFORD UNIVERSITY PRESS WAREHOUSE AMEN CORNER, E. C.
+OXFORD UNIVERSITY PRESS WAREHOUSE
+AMEN CORNER, E. C.
 
-THE REPUBLIC OF PLATO
+THE
+REPUBLIC OF PLATO
 
 TRANSLATED INTO ENGLISH
 
-WITH _INTRODUCTION, ANALYSIS MARGINAL ANALYSIS, AND INDEX_
+WITH _INTRODUCTION, ANALYSIS
+MARGINAL ANALYSIS, AND INDEX_
 
 BY
 
@@ -1139,7 +1143,8 @@ Furthermore, they were never yet able to find out the second intentions; insomuc
 
 The 'New Atlantis' is only a fragment, and far inferior in merit to the 'Utopia.' The work is full of ingenuity, but wanting in creative fancy, and by no means impresses the reader with a sense of credibility. In some places Lord Bacon is characteristically different from Sir Thomas More, as, for example, in the external state which he attributes to the governor of Solomon's House, whose dress he minutely describes, while to Sir Thomas More such trappings appear simple ridiculous. Yet, after this programme of dress, Bacon adds the beautiful trait, 'that he had a look as though he pitied men.' Several things are borrowed by him from the Timaeus; but he has injured the unity of style by adding thoughts and passages which are taken from the Hebrew Scriptures.
 
-The 'City of the Sun' written by Campanella (1568-1639), a Dominican friar, several years after the 'New Atlantis' of Bacon, has many resemblances to the Republic of Plato. The citizens have wives and children in common; their marriages are of the same temporary sort, and are arranged by the magistrates from time to time. They do not, however, adopt his system of lots, but bring together the best natures, male and female, 'according to philosophical rules.' The infants until two years of age are brought up by their mothers in public temples; and since individuals for the most part educate their children badly, at the beginning of their third year they are committed to the care of the State, and are taught at first, not out of books, but from paintings of all kinds, which are emblazoned on the walls of the city. The city has six interior circuits of walls, and an outer wall which is the seventh. On this outer wall are painted the figures of legislators and philosophers, and {ccxxvii} on each of the interior walls the symbols or forms of some one of the sciences are delineated. The women are, for the most part, trained, like the men, in warlike and other exercises; but they have two special occupations of their own. After a battle, they and the boys soothe and relieve the wounded warriors; also they encourage them with embraces and pleasant words (cp. Plato, Rep. v. 468). Some elements of the Christian or Catholic religion are preserved among them. The life of the Apostles is greatly admired by this people because they had all things in common; and the short prayer which Jesus Christ taught men is used in their worship. It is a duty of the chief magistrates to pardon sins, and therefore the whole people make secret confession of them to the magistrates, and they to their chief, who is a sort of Rector Metaphysicus; and by this means he is well informed of all that is going on in the minds of men. After confession, absolution is granted to the citizens collectively, but no one is mentioned by name. There also exists among them a practice of perpetual prayer, performed by a succession of priests, who change every hour. Their religion is a worship of God in Trinity, that is of Wisdom, Love and Power, but without any distinction of persons. They behold in the sun the reflection of His glory; mere graven images they reject, refusing to fall under the 'tyranny' of idolatry.
+The 'City of the Sun' written by Campanella (1568-1639), a Dominican friar, several years after the 'New Atlantis' of Bacon, has many resemblances to the Republic of Plato. The citizens have wives and children in common; their marriages are of the same temporary sort, and are arranged by the magistrates from time to time. They do not, however, adopt his system of lots, but bring together the best natures, male and female, 'according to philosophical rules.' The infants until two years of age are brought up by their mothers in public temples; and since individuals for the most part educate their children badly, at the beginning of their third year they are committed to the care of the State, and are taught at first, not out of books, but from paintings of all kinds, which are emblazoned on the walls of the city. The city has six interior circuits of walls, and an outer wall which is the seventh. On this outer wall are painted the figures of legislators and philosophers, and {ccxxvii} on each of the interior walls the symbols or forms of some one of the sciences are delineated. The women are, for the most part, trained, like the men, in warlike and other exercises; but they have two special occupations of their own. After a battle, they and the boys soothe and relieve the wounded warriors; also they encourage them with embraces and pleasant words (cp. Plato, Rep. v. 468). Some elements of the Christian or Catholic religion are preserved among them. The life of the Apostles is greatly admired by this people because they had all things in common; and the short prayer which Jesus Christ taught men is used in their worship. It is a duty of the chief magistrates to pardon sins, and therefore the whole people make secret confession of them to the magistrates, and they to their chief, who is a sort of Rector
+Metaphysicus; and by this means he is well informed of all that is going on in the minds of men. After confession, absolution is granted to the citizens collectively, but no one is mentioned by name. There also exists among them a practice of perpetual prayer, performed by a succession of priests, who change every hour. Their religion is a worship of God in Trinity, that is of Wisdom, Love and Power, but without any distinction of persons. They behold in the sun the reflection of His glory; mere graven images they reject, refusing to fall under the 'tyranny' of idolatry.
 
 Many details are given about their customs of eating and drinking, about their mode of dressing, their employments, their wars. Campanella looks forward to a new mode of education, which is to be a study of nature, and not of Aristotle. He would not have his citizens waste their time in the consideration of what he calls 'the dead signs of things.' He remarks that he who knows one science only, does not really know that one any more than the rest, and insists strongly on the necessity of a variety of knowledge.
 More scholars are turned out in the City of the Sun in one year than by contemporary methods in ten or fifteen. He evidently believes, like Bacon, that henceforward natural science will play a great part in education, a hope which seems hardly to have been realized, either in our own or in any former age; at any rate the fulfilment of it has been long deferred.
@@ -1223,7 +1228,8 @@ Very good, I replied.
 
 [Sidenote: The gathering of friends at the house of Cephalus.]
 
-Accordingly we went with Polemarchus to his house; and there we found his brothers Lysias and Euthydemus, and with them Thrasymachus the Chalcedonian, Charmantides the Paeanian, and Cleitophon the son of Aristonymus. There too was Cephalus the father of Polemarchus, whom I had not seen for a long time, and I thought him very much aged. *328C* He was seated on a cushioned chair, and had a garland on his head, for he had been sacrificing in the court; and there were some other chairs in the room arranged in a semicircle, {3} upon which we sat down by him. He saluted me eagerly, and then he said:--
+Accordingly we went with Polemarchus to his house; and there we found his brothers Lysias and Euthydemus, and with them Thrasymachus the
+Chalcedonian, Charmantides the Paeanian, and Cleitophon the son of Aristonymus. There too was Cephalus the father of Polemarchus, whom I had not seen for a long time, and I thought him very much aged. *328C* He was seated on a cushioned chair, and had a garland on his head, for he had been sacrificing in the court; and there were some other chairs in the room arranged in a semicircle, {3} upon which we sat down by him. He saluted me eagerly, and then he said:--
 
 [Sidenote: Cephalus, Socrates.]
 
@@ -2166,7 +2172,8 @@ But if they abstained from injuring one another, then they might act together be
 
 Yes.
 
-And this is because injustice creates divisions and hatreds and fighting, and justice imparts harmony and friendship; is not that true, Thrasymachus?
+And this is because injustice creates divisions and hatreds and fighting, and justice imparts harmony and friendship; is not that true,
+Thrasymachus?
 
 [Sidenote: Perfect injustice, whether in state or individuals, is destructive to them.]
 
@@ -5616,7 +5623,8 @@ I said, You know not what you are doing in thus assailing me: What an argument a
 
 [Sidenote: The good-humour of Thrasymachus.]
 
-For what purpose do you conceive that we have come here, said Thrasymachus,--to look for gold, or to hear discourse?
+For what purpose do you conceive that we have come here, said
+Thrasymachus,--to look for gold, or to hear discourse?
 
 Yes, but discourse should have a limit.
 
@@ -11690,7 +11698,8 @@ Adrasteia, prayed to, 5. 451 A.
 
 Adultery, 5. 461 A.
 
-Aeschylus, quoted:-- S. c. T. 451, 8. 550 C;
+Aeschylus, quoted:--
+S. c. T. 451, 8. 550 C;
 "     592, 2. 361 B, E;
 "     593 _ib._ 362 A;
 Niobe, fr. 146, 3. 391 E;
@@ -11771,7 +11780,8 @@ Argument, the longer and the shorter method of, 4. 435; 6. 504; misleading natur
 
 Arion, 5. 453 E.
 
-Aristocracy (i.e. the ideal state or government of the best), 4. 445 C (_cp._ 8. 544 E, 545 D, _and see_ State); mode of its decline, 8. 546; --the aristocratical man, 7. 541 B; 8. 544 E (_see_ Guardians, Philosopher, Ruler):--(in the ordinary sense of the word), 1. 338 D. Cp.
+Aristocracy (i.e. the ideal state or government of the best), 4. 445 C (_cp._ 8. 544 E, 545 D, _and see_ State); mode of its decline, 8. 546; --the aristocratical man, 7. 541 B; 8. 544 E (_see_ Guardians,
+Philosopher, Ruler):--(in the ordinary sense of the word), 1. 338 D. Cp.
 Constitution.
 
 Ariston, father of Glaucon, 1. 327 A (_cp._ 2. 368 A).
@@ -12015,7 +12025,9 @@ Cowardice in war, to be punished, 5. 468 A; not found in the philosopher,
 
 Creophylus, 'the child of flesh,' companion of Homer, 10. 600 B.
 
-Crete, government of, generally applauded, 8. 544 C; a timocracy, _ib._ 545 B;--Cretans, naked exercises among, 5. 452 C; call their country 'mother-land,' 9. 575 E;--Cretic rhythm, 3. 400 B.
+Crete, government of, generally applauded, 8. 544 C; a timocracy, _ib._
+545 B;--Cretans, naked exercises among, 5. 452 C; call their country
+'mother-land,' 9. 575 E;--Cretic rhythm, 3. 400 B.
 
 Crimes, great and small, differently estimated by mankind, 1. 344 (cp. 348 D); causes of, 6. 491 E, 495 B; 8. 552 D; 9. 575 A.
 
@@ -12391,7 +12403,9 @@ Heroes, not to lament, 3. 387, 388; 10. 603-606; to be rewarded, 5. 468; after d
 
 Heroic rhythm, 3. 400 C.
 
-Hesiod, his rewards of justice, 2. 363 B; 10. 612 A; his stories improper for youth, 2. 377 D; his classification of the races, 8. 547 A; a wandering rhapsode, 10. 600 D:-- Quoted:-- Theogony,
+Hesiod, his rewards of justice, 2. 363 B; 10. 612 A; his stories improper for youth, 2. 377 D; his classification of the races, 8. 547 A; a wandering rhapsode, 10. 600 D:--
+Quoted:--
+ Theogony,
   l. 154, 459, 2. 377 E.
  Works and Days,
   l. 40, 5. 466 B.
@@ -12414,16 +12428,19 @@ Homer, supports the theory that justice is a thief, 1. 334 B; his rewards of jus
  Iliad ii.
   l. 623, 6. 501 C.
  Iliad iii.
-  l. 8, 3. 389 E. {355} Iliad iv.
+  l. 8, 3. 389 E. {355}
+ Iliad iv.
   l. 69 foll., 2. 379 E.
   l. 218, 3. 408 A.
   l. 412, _ib._ 389 E.
-  l. 431, _ibid._ Iliad v.
+  l. 431, _ibid._
+ Iliad v.
   l. 845, 10. 612 B.
  Iliad vii.
   l. 321, 5. 468 D.
  Iliad viii.
-  l. 162, _ibid._ Iliad ix.
+  l. 162, _ibid._
+ Iliad ix.
   l. 497 foll., 2. 364 D.
   l. 513 foll., 3. 390 E.
  Iliad xi.
@@ -12457,7 +12474,8 @@ Homer, supports the theory that justice is a thief, 1. 334 B; his rewards of jus
   l. 100 foll., _ib._ 387 A.
   l. 103 foll., _ib._ 386 D.
   l. 151 _ib._ 391 B.
-  l. 175 _ibid._ Iliad xxiv.
+  l. 175 _ibid._
+ Iliad xxiv.
   l. 10 foll., _ib._ 388 A.
   l. 527, 2. 379 D.
  Odyssey i.
@@ -12521,7 +12539,8 @@ abstract ideas, 7. 523; nature of, 10. 596; singleness of, _ib._ 597 [_cp._ Tim.
 
 Idea. [_The Idea of Good is an abstraction, which, under that name at least, does not elsewhere occur in Plato's writings. But it is probably not essentially different from another abstraction, 'the true being of things,' which is mentioned in many of his Dialogues_ [_cp. passages cited s. v. Being_]. _He has nowhere given an explanation of his meaning, not because he was 'regardless whether we understood him or not,' but rather, perhaps, because he was himself unable to state in precise terms the ideal which floated before his mind. He belonged to an age in which men felt too strongly the first pleasure of metaphysical speculation to be able to estimate the true value of the ideas which they conceived_ (_cp. his own picture of the effect of dialectic on the youthful mind,_ 7. 539). _To him, as to the Schoolmen of the Middle Ages, an abstraction seemed truer than a fact: he was impatient to shake off the shackles of sense and rise into the purer atmosphere of ideas. Yet in the allegory of the cave_ (_Book VII_), _whose inhabitants must go up to the light of perfect knowledge but descend again into the obscurity of opinion, he has shown that he was not unaware of the necessity of finding a firm starting-point for these flights of metaphysical imagination_ (_cp._ 6. 510). _A passage in the Philebus_ (65 A) _gives perhaps the best insight into his meaning: 'If we are not able to hunt the good with one idea only, with three we may take our prey,--Beauty, Symmetry, Truth.' The three were inseparable to the Greek mind, and no conception of perfection could be formed in which they did not unite._ (Cp. Introduction, pp. lxix, xcvii).]
 
-Ideal state, is it possible? 5. 471, 473; 6. 499; 7. 540 (cp. 7. 520, _and_ Laws 4. 711 E; 5. 739); how to be commenced, 6. 501; 7. 540: --ideals, value of, 5. 472. For the ideal state, _see_ City, Constitution, Education, Guardians, Rulers, etc.
+Ideal state, is it possible? 5. 471, 473; 6. 499; 7. 540 (cp. 7. 520, _and_ Laws 4. 711 E; 5. 739); how to be commenced, 6. 501; 7. 540: --ideals, value of, 5. 472. For the ideal state, _see_ City,
+Constitution, Education, Guardians, Rulers, etc.
 
 Ignorance, nature of, 5. 477, 478; an inanition ([Greek: ke/nôsis]) of the soul, 9. 585.
 
@@ -13018,7 +13037,8 @@ Pittacus of Mitylene, a sage, 1. 335 E.
 Plays of children should be made a means of instruction, 4. 425 A;
 7. 537 A [_cp._ Laws 1. 643 B].
 
-Pleasure, not akin to virtue, 3. 402, 403; pleasure and love, _ibid._; defined as knowledge or good, 6. 505 B, 509 B; the highest, 9. 583; caused by the cessation of pain, _ib._ D [_cp._ Phaedo 60 A; Phil. 51]; a motion of the soul, _ib._ E;--real pleasure unknown to the tyrant, _ib._ 587; --pleasure of learning, 6. 486 C (cp. 9. 581, 586, _and_ Laws 2. 667); --sensual pleasure, 7. 519; 9. 586; a solvent of the soul, 4. 430 A [_cp._ Laws 1. 633 E]; not desired by the philosopher, 6. 485 E:--Pleasures, division of, into necessary and unnecessary, 8. 558, 559, 561 A; 9. 572, 581 E; honourable and dishonourable, 8. 561 C; three classes of, 9. 581; criterion of, _ib._ 582; classification of, _ib._ 583;--pleasures of smell, _ib._ 584 B;--pleasures of the many, 585; of the passionate, _ib._ 586; of the philosopher, _ib._ 586, 587.
+Pleasure, not akin to virtue, 3. 402, 403; pleasure and love, _ibid._; defined as knowledge or good, 6. 505 B, 509 B; the highest, 9. 583; caused by the cessation of pain, _ib._ D [_cp._ Phaedo 60 A; Phil. 51]; a motion of the soul, _ib._ E;--real pleasure unknown to the tyrant, _ib._ 587; --pleasure of learning, 6. 486 C (cp. 9. 581, 586, _and_ Laws 2. 667); --sensual pleasure, 7. 519; 9. 586; a solvent of the soul, 4. 430 A [_cp._ Laws 1. 633 E]; not desired by the philosopher, 6. 485
+E:--Pleasures, division of, into necessary and unnecessary, 8. 558, 559, 561 A; 9. 572, 581 E; honourable and dishonourable, 8. 561 C; three classes of, 9. 581; criterion of, _ib._ 582; classification of, _ib._ 583;--pleasures of smell, _ib._ 584 B;--pleasures of the many, 585; of the passionate, _ib._ 586; of the philosopher, _ib._ 586, 587.
 
 Pluto, 8. 554 B.
 

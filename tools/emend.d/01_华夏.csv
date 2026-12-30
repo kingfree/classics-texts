@@ -1,0 +1,2 @@
+id,scope,pattern,replacement,reason,evidence,confidence,status
+"rz-jinteng-01","01_华夏/日知录/text/01_日知錄（維基文庫點校本）","/《書·金\uFFFD》/g","《書·金縢》","《尚書·金縢》篇名在點校本中脫一字","傳世本《尚書·金縢》首句「既克商二年，王有疾，弗豫」，與本處下文引文一致；見 https://www.chinanews.com.cn/cul/2012/09-17/4188811.shtml","high","approved"

@@ -27,7 +27,8 @@ TRANSLATED, WITH NOTES, BY
 
 F. P. B. OSMASTON, B.A.
 
-AUTHOR OF "THE ART AND GENIUS OF TINTORET," "AN ESSAY ON THE FUTURE OF POETRY," AND OTHER WORKS
+AUTHOR OF "THE ART AND GENIUS OF TINTORET," "AN ESSAY
+ON THE FUTURE OF POETRY," AND OTHER WORKS
 
 VOL. I
 
@@ -105,7 +106,8 @@ in 1820. This formed the basis of further lectures in 1823, 1826, and
 
 [Footnote 9: An almost inevitable defect of such a translation is that criticism may be offered without supplying the material necessary for any satisfactory verdict upon its sufficiency. Thus M. Bénard cites with approval an adverse criticism passed upon what is called Hegel's inadequate treatment of the Idea of Beauty as a partial manifestation of the absolute Idea, but barely includes any of the passages which refer to this in his translation (note, p. 36). Such can lead to no conclusion whatever, though it obviously may entirely mislead his readers.]
 
-[Footnote 10: "History of Aesthetik," by Bernard Bosanquet (Sonnenschein, 1892). See in particular pp. 333-362. With regard to the comparative value of the work of Schelling and Hegel on this subject the author says (p. 334): "It may be said that while we prefer Hegel to Schelling this is partly because Schelling is best represented in Hegel." I can claim but a very limited firsthand knowledge of modern German works on Aesthetik. But I may observe that the section of Lötze's history of German works on the subject devoted to Hegel's "Philosophy of Fine Art" appears to me by no means equal in ability to other portions of the work. The aim of the author appears rather that of proving that his own researches occupy a ground wholly unoccupied by Hegel than of defining with any completeness the ground actually appropriated by Hegel.]
+[Footnote 10: "History of Aesthetik," by Bernard Bosanquet
+(Sonnenschein, 1892). See in particular pp. 333-362. With regard to the comparative value of the work of Schelling and Hegel on this subject the author says (p. 334): "It may be said that while we prefer Hegel to Schelling this is partly because Schelling is best represented in Hegel." I can claim but a very limited firsthand knowledge of modern German works on Aesthetik. But I may observe that the section of Lötze's history of German works on the subject devoted to Hegel's "Philosophy of Fine Art" appears to me by no means equal in ability to other portions of the work. The aim of the author appears rather that of proving that his own researches occupy a ground wholly unoccupied by Hegel than of defining with any completeness the ground actually appropriated by Hegel.]
 
 [Footnote 11: "Life of Hegel," p. 110.]
 
@@ -162,7 +164,8 @@ Observations upon the ordinary ideas about Art
 
 [(_a_) Is it imitation of Nature?
 
-(_b_)  Is the end or content identical with the dictum, "Humani nihil a me alienum," etc.
+(_b_)  Is the end or content identical with the dictum,
+"Humani nihil a me alienum," etc.
 
 (_c_)  How far it is a mitigation or purification of the passions
 
@@ -260,7 +263,8 @@ A. The Beauty of Nature as such
 
 1. The Idea as Life
 
-[(_a_) The first mode under which the notion is in Nature asserted as objectivity is that of physical matter, the ideal unity whereof is not found as ideality
+[(_a_) The first mode under which the notion is in
+Nature asserted as objectivity is that of physical matter, the ideal unity whereof is not found as ideality
 
 (_b_)  A further step is the integration of natural objects under a unified system, as the solar system
 
@@ -282,7 +286,10 @@ A. The Beauty of Nature as such
 
 (_c_) Self-conscious life the culminating mode]
 
-B. The external Beauty of abstract Form viewed as Uniformity, Symmetry, Conformity to Rule, and Harmony. Also Beauty regarded generally as abstract unity of the Sensuous Material
+B. The external Beauty of abstract Form viewed as
+Uniformity, Symmetry, Conformity to Rule, and
+Harmony. Also Beauty regarded generally as
+abstract unity of the Sensuous Material
 
 C. The Defective Aspects of the Beauty of Nature
 
@@ -362,7 +369,8 @@ II.  The Action
 
 (_α_) The self-subsistency of such a condition as a necessary _prius_ of the embodiment of the Ideal
 
-(_β_) The nature of the reality adapted to artistic treatment as contrasted with what is not so adapted. The fixed order of the State as contrasted with conditions most favourable to free individuality
+(_β_) The nature of the reality adapted to artistic treatment as contrasted with what is not so adapted. The fixed order of the
+State as contrasted with conditions most favourable to free individuality
 
 (_γ_) Further examination of contrast in relation to judicial functions and the ideas of punishment or revenge as we find it in the heroic age. The reappearance of an analogous condition in the Middle Ages
 
@@ -418,7 +426,8 @@ III.  The External Determination of the Ideal.
 
 1. The abstract Externality as such.
 
-[(_a_) Spatiality, Uniformity, Figure, Time, and Colour.
+[(_a_) Spatiality, Uniformity, Figure, Time, and
+Colour.
 
 (_α_) How far such contribute to artistic production
 
@@ -866,7 +875,8 @@ Hence, on account of the incompatibility of the two sides of ideality and object
 
 These features constitute in general terms the character of the primitive artistic pantheism of the East, which, on the one hand, charges the meanest objects with the significance of the absolute Idea, or, on the other, compels natural form, by doing violence to its structure, to express its world-ideas. And, in consequence, it becomes bizarre, grotesque, and deficient in taste, or turns the infinite but abstract freedom of the substantive Idea contemptuously against all phenomenal existence as alike nugatory and evanescent. By such means the significance cannot be completely presented in the expression, and despite all straining and endeavour the final inadequacy of plastic configuration to Idea remains insuperable. Such may be accepted as the first type of art--symbolic art with its yearning, its fermentation, its mystery, and sublimity.
 
-(_b_) In the _second_ type of art, which we propose to call "_Classical_," the twofold defect of symbolic art is annulled. Now the symbolic configuration is imperfect, because, first, the Idea here only enters into consciousness in _abstract_ determinacy or indeterminateness: and, secondly, by reason of the fact that the coalescence of import with embodiment can only throughout remain defective, and in its turn also wholly abstract. The classical art-type solves both these difficulties. It is, in fact, the free and adequate embodiment of the Idea in the shape which, according to its notional concept, is uniquely appropriate to the Idea itself. The Idea is consequently able to unite in free and completely assonant concord with it. For this reason the classical type of art is the first to present us with the creation and vision of the complete Ideal, and to establish the same as realized fact.
+(_b_) In the _second_ type of art, which we propose to call
+"_Classical_," the twofold defect of symbolic art is annulled. Now the symbolic configuration is imperfect, because, first, the Idea here only enters into consciousness in _abstract_ determinacy or indeterminateness: and, secondly, by reason of the fact that the coalescence of import with embodiment can only throughout remain defective, and in its turn also wholly abstract. The classical art-type solves both these difficulties. It is, in fact, the free and adequate embodiment of the Idea in the shape which, according to its notional concept, is uniquely appropriate to the Idea itself. The Idea is consequently able to unite in free and completely assonant concord with it. For this reason the classical type of art is the first to present us with the creation and vision of the complete Ideal, and to establish the same as realized fact.
 
 The conformability, however, of notion and reality in the classical type ought not to be taken in the purely _formal_ sense of the coalescence of a content with its external form, any more than this was possible in the case of the Ideal. Otherwise every copy from Nature, and every kind of portrait, every landscape, flower, scene, and so forth, which form the aim of the presentment, would at once become classical in virtue of the fact of the agreement it offers between such content and form. In classical art, on the contrary, the characteristic feature of the content consists in this, that it is itself concrete Idea, and as such the concrete spiritual; for it is only that which pertains to Spirit which is veritable ideality[142]. To secure such a content we must find out that in Nature which on its own account is that which is essentially and explicitly appropriate to the spiritual.
 It must be the _original_ notion itself[143], which has invented the form for concrete spirituality, and now the _subjective_ notion--in the present case the spirit of art--has merely _discovered_ it, and made it, as an existence possessed of natural shape, concordant with free and individual spirituality. Such a configuration, which the Idea essentially possesses as spiritual, and indeed as individually determinate spirituality, when it must perforce appear as a temporal phenomenon, is the _human form._ Personification and anthropomorphism have frequently been abused as a degradation of the spiritual. But art, in so far as its function is to bring to vision the spiritual in sensuous guise, must advance to such anthropomorphism, inasmuch as Spirit is only adequately presented to perception in its bodily presence. The transmigration of souls in this respect an abstract conception[144], and physiology ought to make it one of its fundamental principles, that life has necessarily, in the course of its evolution, to proceed to the human form, for the reason that it is alone the visible phenomenon adequate to the expression of intelligence.
@@ -902,7 +912,8 @@ For this reason the sensuous element on its own account admits of no expression 
 
 Assuming, then, that the art of architecture has executed its temple, and the hand of sculpture has placed therein the image of the god, we have in the _third_ place to assume the _community_ of the faithful as confronting the god thus presented to vision in the wide chambers of his dwelling-place. Now this community is the spiritual reflection into its own world of that sensuous presence, the subjective and inward animating life of soul, in its union with which, both for the artistic content and the external material which manifests it, the determining principle may be identified with particularization in varied shapes and qualities, individualization and the life of soul[158] which they imply. The downright and solid fact of unity the god possesses in sculpture breaks up into the multiplicity of a world of particular souls[159], whose union is no longer sensuous but wholly ideal.
 
-Here for the first time God Himself is revealed as veritably Spirit--viz., the Spirit revealed in His community. Here at last He is seen apprehended as this moving to-and-fro, as this alternation between His own essential unity and His realization in the knowledge of individual persons and that separation which it involves, as also in the universal spiritual, being[160] and union of the many. In such a community God is disengaged from the abstraction of His unfolded self-seclusion and self-identity, no less than from the immediate absorption in bodily shape, in which He is presented by sculpture. He is, in a word, lifted into the actual sphere of spiritual existence and knowledge, into the reflected appearance, whose manifestation is essentially inward and the life of heart and soul. Thereby the higher content is now the nature of Spirit, and that in its ultimate or absolute shape. But at the same time the separation to which we have alluded displays this as _particular_ spiritual being, a specific emotional life. Moreover, for the reason that the main thing here is not the untroubled repose of the God in himself[161], but his manifestation simply, the Being which is _for another_, self-revealment in fact, it follows that, on the plane we have now reached, all the varied content of human subjectivity in its vital movement and activity, whether viewed as passion, action, or event, or more generally the wide realm of human feeling, volition and its discontinuance, become one and all for their own sake objects of artistic representation.
+Here for the first time God Himself is revealed as veritably
+Spirit--viz., the Spirit revealed in His community. Here at last He is seen apprehended as this moving to-and-fro, as this alternation between His own essential unity and His realization in the knowledge of individual persons and that separation which it involves, as also in the universal spiritual, being[160] and union of the many. In such a community God is disengaged from the abstraction of His unfolded self-seclusion and self-identity, no less than from the immediate absorption in bodily shape, in which He is presented by sculpture. He is, in a word, lifted into the actual sphere of spiritual existence and knowledge, into the reflected appearance, whose manifestation is essentially inward and the life of heart and soul. Thereby the higher content is now the nature of Spirit, and that in its ultimate or absolute shape. But at the same time the separation to which we have alluded displays this as _particular_ spiritual being, a specific emotional life. Moreover, for the reason that the main thing here is not the untroubled repose of the God in himself[161], but his manifestation simply, the Being which is _for another_, self-revealment in fact, it follows that, on the plane we have now reached, all the varied content of human subjectivity in its vital movement and activity, whether viewed as passion, action, or event, or more generally the wide realm of human feeling, volition and its discontinuance, become one and all for their own sake objects of artistic representation.
 
 Agreeably with such a content the sensuous element of art has likewise to show itself potentially adapted to such particularization and the display of such an inward content of heart and mind. Media of this description are supplied by colour, musical tones, and finally in sound as mere sign for ideal perceptions and conceptions; and we further obtain the means of realizing with the use of such media a content of this kind in the arts of painting, music, and poetry. Throughout this sphere the sensuous medium is found to be essentially disparate in itself and throughout posited[162] as ideal. In this way it responds in the highest degree to the fundamentally spiritual content of art, and the coalescence of spiritual significance and sensuous material attains a more intimate union than was possible either in architecture or sculpture. At the same time such a union is necessarily more near to soul-life, leaning exclusively to the subjective side of human experience; one which, in so far as form and content are thus constrained to particularization and to posit their result as ideal, can only be actually effected at the expense of the objective universality of the content as also of the fusion with the immediately sensuous medium[163].
 
@@ -1014,7 +1025,8 @@ After that he does in a qualified degree discuss the profounder import of the Id
 
 [Footnote 38: That is, in the first Part of the entire treatise.]
 
-[Footnote 39: What Hegel means by the _die letzte einleitende Betrachtung_ I am not quite sure. I presume he means the introduction to the first Part. The whole of this paragraph is not very clear.]
+[Footnote 39: What Hegel means by the _die letzte einleitende
+Betrachtung_ I am not quite sure. I presume he means the introduction to the first Part. The whole of this paragraph is not very clear.]
 
 [Footnote 40: By man's sensitive life in its widest sense is, I think, intended.]
 
@@ -1207,7 +1219,8 @@ Professor Bosanquet apparently limits it to a perplexity personal to Schiller. I
 
 [Footnote 129: Like the "vaulting ambition" of Shakespeare which falls on the other side, is _über sich selbst._]
 
-[Footnote 130: _Haltung._ Professor Bosanquet translates this "conduct." I rather think it refers to "bearing, demeanour." They are, as we say, "featureless, flaccid figures."]
+[Footnote 130: _Haltung._ Professor Bosanquet translates this
+"conduct." I rather think it refers to "bearing, demeanour." They are, as we say, "featureless, flaccid figures."]
 
 [Footnote 131: _Läppische._ I am not quite sure what is exactly meant. Professor Bosanquet translates it "grotesque." But the word is a provincial form of _Schlaff_ apparently--loose, flaccid and so childish, trifling.]
 
@@ -1746,7 +1759,8 @@ We have thus seen that it is the defects of immediate reality which drive us for
 
 [Footnote 203: _Ein besonderes Moment._ See note [191] on p. 152. I think what Hegel means here is that every body as a vehicle of light reflects the mode in which the identity of the notion as system in the different parts asserts itself.]
 
-[Footnote 204: In other words what should be phasal elements (_Momente_) of a whole integrated within that unity remain independent units. They are not Momente in the full sense.]
+[Footnote 204: In other words what should be phasal elements
+(_Momente_) of a whole integrated within that unity remain independent units. They are not Momente in the full sense.]
 
 [Footnote 205: _Als bloss real unterschiedener._ The meaning is that the distinction is only in the totality, not as in the former case in a body which though part of a system, could be viewed as an independent body like the sun.]
 
@@ -1868,7 +1882,8 @@ Professor Bosanquet points out in his criticism of the passage ("Hist, of Aesthe
 
 [Footnote 262: _Das Insichseyn_, _i.e._, the incipient singularity of a feeling subject.]
 
-[Footnote 263: I have translated the words _bleibt nur die innre Macht_ "merely a _reflex_ of the inherent energy," etc. I do not pretend thereby to clear up all the difficulties of this paragraph. I would rather remind the general reader that in this entire discussion of the principle of individuality and its modes of real existence we are face to face with one the fundamental difficulties of the Hegelian philosophy, the passage of the Idea to Nature. Readers who wish to see difficulties more fully developed on this aspect of Hegel's thought should read Professor Seth's interesting and on the whole moderately worded criticism contained in his little book "Hegelianism and Personality" (Blackwood and Sons; see particularly Lecture IV, Thought and Reality).]
+[Footnote 263: I have translated the words _bleibt nur die innre Macht_ "merely a _reflex_ of the inherent energy," etc. I do not pretend thereby to clear up all the difficulties of this paragraph. I would rather remind the general reader that in this entire discussion of the principle of individuality and its modes of real existence we are face to face with one the fundamental difficulties of the Hegelian philosophy, the passage of the Idea to Nature. Readers who wish to see difficulties more fully developed on this aspect of Hegel's thought should read Professor Seth's interesting and on the whole moderately worded criticism contained in his little book "Hegelianism and
+Personality" (Blackwood and Sons; see particularly Lecture IV, Thought and Reality).]
 
 [Footnote 264: _Aus Anderem_, _e.g._, the not-self of experience.]
 
@@ -2814,7 +2829,8 @@ We find much the same association of irrelevant matter in the same poet's "Wahlv
 
 [Footnote 277: _Diese Festigkeit_, _e.g._, such a religiously austere mode of treatment, rather this than "rigorously true," is I think the sense.]
 
-[Footnote 278: Compare that wonderful poem of G. Meredith, "Theodolinda."]
+[Footnote 278: Compare that wonderful poem of G. Meredith,
+"Theodolinda."]
 
 [Footnote 279: _Schönthuerei._]
 

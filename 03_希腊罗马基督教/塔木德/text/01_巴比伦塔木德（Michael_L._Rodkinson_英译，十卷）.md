@@ -39,19 +39,25 @@ Volumes 1-10
 
 Table of Contents
 
-Volume 1 Volume 6
+Volume 1
+Volume 6
 
-Volume 2 Volume 7
+Volume 2
+Volume 7
 
-Volume 3 Volume 8
+Volume 3
+Volume 8
 
-Volume 4 Volume 9
+Volume 4
+Volume 9
 
-Volume 5 Volume 10
+Volume 5
+Volume 10
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 1 (Vols. I and II)
 
@@ -201,7 +207,8 @@ THOSE IN BEHALF OF THE
 
 EDUCATIONAL ALLIANCE
 
-THIS VOLUME IS MOST RESPECTFULLY DEDICATED BY THE EDITOR AND TRANSLATOR
+THIS VOLUME IS MOST RESPECTFULLY DEDICATED BY THE EDITOR AND
+TRANSLATOR
 
 MICHAEL L. RODKINSON.
 
@@ -1840,7 +1847,8 @@ Index Previous Next
 
 CHAPTER IV.
 
-REGULATIONS CONCERNING VICTUALS, WHERE THEY MAY OR MAY NOT BE DEPOSITED TO RETAIN THEIR HEAT FOR THE SABBATH.
+REGULATIONS CONCERNING VICTUALS, WHERE THEY MAY OR MAY NOT BE
+DEPOSITED TO RETAIN THEIR HEAT FOR THE SABBATH.
 
 MISHNA I.: Wherein may hot vessels be deposited (to retain the heat) and wherein may they not? Depositing in Gepheth (olive waste), dung, salt, lime, and sand, either wet or dry, is not allowed. In straw, grape-skins, wool-flocks, or grass it is permitted, provided they are dry, but not when they are still wet.
 
@@ -4145,7 +4153,8 @@ Index Previous Next
 
 CHAPTER XVI.
 
-REGULATIONS CONCERNING ARTICLES WHICH MAY BE SAVED FROM A CONFLAGRATION ON SABBATH.
+REGULATIONS CONCERNING ARTICLES WHICH MAY BE SAVED FROM A
+CONFLAGRATION ON SABBATH.
 
 MISHNA: All sacred scriptures may be saved from a conflagration (on the Sabbath); be such scriptures allowed or not allowed to be read on Sabbath. The Scriptures written in any language whatsoever must be considered sacred, and brought to a safe place, even on a week-day. Why are some (sacred scriptures) not allowed to be read (on Sabbath)? In order that one might not miss the sermons at the school-house. One may save the case of the book with the book, the case of the Tephillin with the Tephillin, even if money is contained therein. Where must such things be taken (for safety)? In a closed space surrounded by walks. Ben Bathyra says: "Even in a space that has one side open."
 
@@ -5875,7 +5884,8 @@ Next: The Prayer at the Conclusion of a Tract
 
 Index Previous Next
 
-THE PRAYER AT THE CONCLUSION OF A TRACT.
+THE PRAYER AT THE CONCLUSION OF A
+TRACT.
 
 "Abayi said: "May it be reckoned to me (for my reward in the world to come), that whenever I noticed a young scholar (of my college) had finished a tract of the Talmud, I gave a feast to all the sages of the day." (Pages 250 and 251 of this tract.)
 
@@ -6070,7 +6080,8 @@ page 333: 'previousy'->'previously'
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 6 (Vols. XI. and XII.)
 
@@ -6107,7 +6118,8 @@ Chapter VI.
 Chapter VII
 Chapter VIII.
 
-Chapter IX Chapter X
+Chapter IX
+Chapter X
 
 Index Next
 
@@ -8396,7 +8408,8 @@ EXEMPLAR
 
 LEONARD LEWISOHN, ESQ.
 
-THIS TRACT--BABA METZIA (VOLS. XI. AND XII.)--WHICH TREATS OF ZEDAKAH (JUSTICE-CHARITY) AND MISHPOT (JUDGMENT), IS MOST RESPECTFULLY DEDICATED
+THIS TRACT--BABA METZIA (VOLS. XI. AND XII.)--WHICH TREATS OF ZEDAKAH (JUSTICE-CHARITY) AND MISHPOT (JUDGMENT), IS MOST
+RESPECTFULLY DEDICATED
 
 BY THE EDITOR AND TRANSLATOR
 
@@ -10376,7 +10389,8 @@ Footnotes
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 2 (Vols. III and IV)
 
@@ -11184,7 +11198,8 @@ Index Previous Next
 
 CHAPTER II.
 
-REGULATIONS CONCERNING THE USE OF A WELL AND A GARDEN ON THE SABBATH.
+REGULATIONS CONCERNING THE USE OF A WELL AND A GARDEN
+ON THE SABBATH.
 
 MISHNA: Enclosures (partitions) must be made around wells. They must be made of four boards, placed at an angle (of forty-five degrees) at the corners of the well, so that the four boards appear like eight (see illustration). Such is the dictum of R. Jehudah; but R. Meir saith:
 Eight boards must be used which will appear as twelve, namely, four boards placed at an angle at the corners which appear as eight, and four boards placed between the corner boards. The height of the boards must be ten spans, the width six spans, and the thickness whatever it may be. The space between the two corner boards on the same side must not be wider than to permit of the passing through of two teams of cattle, each team of three animals abreast. Such is the decree of R. Meir. R. Jehudah, however, maintains, that each team may be of four animals abreast, meaning of cattle yoked together in a team, but not walking unyoked, so that one enters as the other passes out.
@@ -12128,7 +12143,8 @@ Index Previous Next
 
 CHAPTER V.
 
-REGULATIONS CONCERNING THE BOUNDARIES OF A TOWN AND THE MEASUREMENTS OF THE LEGAL LIMITS.
+REGULATIONS CONCERNING THE BOUNDARIES OF A TOWN AND THE
+MEASUREMENTS OF THE LEGAL LIMITS.
 
 MISHNA: How can the boundaries of a town be extended? If one house recede from the city wall and another project, or if a ruin recede or project, or if fragments of a wall ten spans high lie beyond the walls, or if there be any bridges or cemeteries, with dwelling-houses thereon, the measurement of a town is commenced on a level with them; and the whole is formed into a (quasi) square, in order to gain the angles.
 
@@ -13764,7 +13780,9 @@ Footnotes
 
 238:1 This passage is transferred to this place from page 8a in the original, as it is more pertinent to this discussion.
 
-241:1 The Hebrew term which we render "poultry-dealers" is Patmim. Rashi translates it "butchers." The Aruch and the Alphasi, however, interpret the term "poultry-dealers." In Tract Beitza, 296, Rashi explains the word Patam "one who feeds poultry."
+241:1 The Hebrew term which we render "poultry-dealers" is Patmim. Rashi translates it
+"butchers." The Aruch and the Alphasi, however, interpret the term "poultry-dealers." In Tract
+Beitza, 296, Rashi explains the word Patam "one who feeds poultry."
 
 248:1 The Hebrew term for "sendeth forth" is "hokir," and the term for "cold well" is "Bor hak'ar," whence R. Na'hman adduces that as a well which sendeth forth waters must necessarily be a spring, so this well called Bor Hakar was also a spring: a deduction by analogy.
 
@@ -14648,7 +14666,8 @@ Index Previous Next
 
 p. xix
 
-INTRODUCTION TO TRACT ROSH HASHANA (NEW YEAR'S DAY).
+INTRODUCTION TO TRACT ROSH HASHANA
+(NEW YEAR'S DAY).
 
 NOTWITHSTANDING the fact that in the history of every nation, especially such as has ever attained to an established form of government, the calendar is a matter of great importance, the Scriptures do not in any manner treat of the Jewish calendar. There cannot even be found a fixed time whence the commencement of the year should be reckoned, although there is this passage in Exodus (xii. 2): "This month shall be unto you the chief of months: the first shall it be unto you of the months of the year." Doubtless this may be assumed to point to the month of Nissan (about April), as not only the most important month, but also as the beginning of the year.
 
@@ -15240,7 +15259,8 @@ Index Previous Next
 
 CHAPTER II.
 
-ORDINANCES ABOUT THE WITNESSES CONCERNING THE NEW MOON, THE HOISTING OF THE FLAGS AND HOW IT WAS CONSECRATED BY THE BETH DIN.
+ORDINANCES ABOUT THE WITNESSES CONCERNING THE NEW MOON, THE
+HOISTING OF THE FLAGS AND HOW IT WAS CONSECRATED BY THE BETH DIN.
 
 MISHNA: If the witness was unknown another was sent with him to testify to his character. In former times they would receive evidence (about the appearance of the moon) from any one; but when the Boëthusians commenced to corrupt the witnesses the rule was made, that evidence would only be received from those who were known (to be reputable).
 
@@ -15646,7 +15666,8 @@ Footnotes
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 7 (Vols. XIII. and XIV.)
 
@@ -20268,7 +20289,8 @@ page 381: 'Acording'->'According'
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Section Moed (Festivals)
 
@@ -20304,7 +20326,8 @@ Appendix B
 
 Tract Yomah (Day of Atonement)
 
-Title Page Explanatory Remarks
+Title Page
+Explanatory Remarks
 
 Dedications
 Contents
@@ -21700,7 +21723,8 @@ Index Previous Next
 
 CHAPTER IV.
 
-REGULATIONS CONCERNING WORK WHICH MAY AND SUCH AS MUST NOT BE PERFORMED ON THE DAY PRECEDING THE FESTIVAL OF PASSOVER.
+REGULATIONS CONCERNING WORK WHICH MAY AND SUCH AS MUST NOT BE
+PERFORMED ON THE DAY PRECEDING THE FESTIVAL OF PASSOVER.
 
 MISHNA: In places where it is customary to work till noon on the day preceding the Passover, work may be done; but not in places where it is not customary to work on that day. If a person should go from a place where the said custom prevails to another place where it does not, or the reverse, he is subject to the rigor of the custom, either of the place he came from or of that to which he went. Thus it is always proper not to act differently from the established customs of a place, on account of the disputes to which such conduct may lead.
 
@@ -22635,7 +22659,9 @@ Therefore we must say, that the sinews of the neck are meant. If that be the cas
 "If that day (the 16th) should fall on a Sabbath," etc. Why should this be so? Why should not the positive commandment (to burn the remainder) supersede the negative commandment (not to violate the Sabbath)? Said Hezkiyah, and so also the disciples of Hezkiyah: It is written [Exod. xii. x]: "And ye shall not let anything of it remain until morning; and that which remaineth of it until morning ye shall burn with fire." Why is "until morning" mentioned a second time? In order to afford a man a second morning on which to burn the remainder (i.e., if the 16th fell on a Sabbath, to give the man until the 17th).
 
 Abayi, however, said: (It may be inferred from another passage.) It is written [Num. xxviii. 10]:
-"This is the burnt-offering of the Sabbath on every 'Sabbath,'" i.e., that only an offering of Sabbath may be burned on Sabbath, but not an offering of a week-day should be burnt on a Sabbath or on a festival day.
+"This is the burnt-offering of the Sabbath on every 'Sabbath,'" i.e., that only an offering of
+Sabbath may be burned on Sabbath, but not an offering of a week-day should be burnt on a
+Sabbath or on a festival day.
 
 Rabha said: (It may be inferred from the following passage)
 
@@ -23200,7 +23226,8 @@ Index Previous Next
 
 CHAPTER X.
 
-REGULATIONS CONCERNING THE MEAL ON THE EVE OF PASSOVER AND THE FOUR CUPS OF WINE TO BE DRUNK WITH THE MEAL.
+REGULATIONS CONCERNING THE MEAL ON THE EVE OF PASSOVER AND THE
+FOUR CUPS OF WINE TO BE DRUNK WITH THE MEAL.
 
 MISHNA: On the eve of any Passover it is not lawful for a person to eat anything from the time of Min'hah (afternoon prayer) until after dusk. Even the meanest in Israel shall not eat until they have arranged themselves in proper order at ease round the able; nor shall a person have less than four cups of wine, even if they must be given him from the funds devoted to the charitable support of the very poor.
 
@@ -23996,7 +24023,8 @@ I also extend my thanks to all my subscribers, far and near, for their kindness 
 
 The list of patrons is arranged alphabetically. The asterisk indicates that the volumes already delivered and paid for are NOT included. Asterisk and dagger indicate also the subscription for two sets. The list of names on page ix shows those added during the last two months of the past year.
 
-Cowen, Newman 20 Volumes.
+Cowen, Newman
+20 Volumes.
 
 Hirsch, Baroness Clara de
 30
@@ -24168,7 +24196,8 @@ Index Previous Next
 
 p. xiii
 
-INTRODUCTION TO TRACT YOMAH, OR THE DAY OF ATONEMENT.
+INTRODUCTION TO TRACT YOMAH, OR THE
+DAY OF ATONEMENT.
 
 THE first seven chapters treat of the manner in which the Day of Atonement was celebrated in the second Temple: the different sacrifices brought on that day, the preparation of the high-priest for his ministry, and the order of service as he performed it, entering fully into minute details of every circumstance connected therewith. Although all this has an historical value only, we cannot refrain from giving an introduction to this tract, on account of that day being so different from all the holidays of Israel.
 
@@ -26277,7 +26306,8 @@ Index Previous Next
 
 CHAPTER II.
 
-REGULATIONS CONCERNING PUBLIC LECTURES WHICH ARE AND WHICH ARE NOT ALLOWED.
+REGULATIONS CONCERNING PUBLIC LECTURES WHICH ARE AND WHICH ARE
+NOT ALLOWED.
 
 MISHNA: One should not discuss illegal unions unless there were three besides him, nor the creation unless there were two besides him, nor the divine chariot with one individual, unless he was a wise man and had much knowledge of his own. Every one who tries to know the following four things, it were better for him if he had never come into the world, viz.: What is above and what is beneath, what was before creation, and what will be after all will be destroyed. And every one who does not revere the glory of his Creator, it were better for him he had not come into the world.
 
@@ -26550,7 +26580,8 @@ Index Previous
 
 CHAPTER III.
 
-REGULATIONS REGARDING IN WHAT CASES SACRED THINGS ARE MORE RIGOROUS THAN HEAVE-OFFERINGS, AND VICE VERSA.
+REGULATIONS REGARDING IN WHAT CASES SACRED THINGS ARE MORE
+RIGOROUS THAN HEAVE-OFFERINGS, AND VICE VERSA.
 
 MISHNA: More rigorous rules hold in sacred things than in a heave-offering, for we may dip vessels in the midst of vessels for a heave-offering, but not for sacred things. The outside and the inside and the place for laying hold are reckoned as distinct in the heave-offering, but not in the sacred things. One who takes up that which has been made unclean by pressure, may offer the heave-offering, but not the sacred things. The garments of those that eat the heave-offering are unclean through pressure in regard to sacred things. The manner of the heave-offering is not as the manner of the sacred things. For in the case of sacred things, one loosens a knot and wipes and dips and afterwards ties up again, but in the case of a heave-offering he ties up and afterwards dips.
 
@@ -26678,7 +26709,8 @@ Footnotes
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 8 Section Jurisprudence (Damages)
 
@@ -26753,7 +26785,8 @@ the foregoing sentence or word. Square parentheses contain commentaries by autho
 
 p. iii
 
-TO HIM WHO RANKS AMONG THE FIRST PHILANTHROPISTS OF OUR CO-RELIGIONISTS
+TO HIM WHO RANKS AMONG THE FIRST PHILANTHROPISTS OF OUR CO-
+RELIGIONISTS
 
 ABRAHAM ABRAHAM, ESQ.
 
@@ -31370,7 +31403,8 @@ of us. And he showed him the reflection of the moon on the water, which he misto
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Section Moed (Festivals)
 
@@ -31505,9 +31539,11 @@ necessary to mark them in the English edition, this being only a translation fro
 5. Words or passages enclosed in round parentheses ( ) denote the explanation rendered by
 Rashi to the foregoing sentence or word. Square parentheses [ ] contain commentaries by authorities of the last period of construction of the Gemara.
 
-COPYRIGHT, 1903. BY MICHAEL L. RODKINSON.
+COPYRIGHT, 1903. BY
+MICHAEL L. RODKINSON.
 
-COPYRIGHT 1916, BY NEW TALMUD PUBLISHING SOCIETY
+COPYRIGHT 1916, BY
+NEW TALMUD PUBLISHING SOCIETY
 
 Next: Dedication
 
@@ -32003,7 +32039,8 @@ Index Previous Next
 
 CHAPTER II.
 
-REGULATIONS CONCERNING THE COMBINING OF COOKERY ON A FESTIVAL PRECEDING A SABBATH.
+REGULATIONS CONCERNING THE COMBINING OF COOKERY ON A FESTIVAL
+PRECEDING A SABBATH.
 
 MISHNA: When the festival falls on Friday, it is unlawful to prepare thereon, on purpose, any food for the Sabbath, but for the festival alone, and whatever remains may be used for the Sabbath; and one may prepare on the eve of the festival one dish for the Sabbath especially, and then he may continue cooking on the festival for the Sabbath. Beth Shammai, however, say:
 Two dishes are necessary; Beth Hillel say: One is sufficient. Both, however, agree that fish and egg upon it may be considered as two dishes. If the dish thus prepared has been eaten or lost, nothing more may be cooked in addition to it; but if any small portion whatever is left, it suffices.
@@ -34472,9 +34509,11 @@ The child was named Hanin after his father. When R. Johanan died, R. Itz'hak b. 
 
 spoke [Amos, viii. 9] 'And it shall come to pass in that day that I will cause the sun to go down at noon,'" which R. Johanan explained to have reference to the day of the death of the King Josiah. When R. Johanan departed, R. Ami observed both the seven and the thirty days (of mourning). Said R. Abba the son of R. Hyya bar Abba: "R. Ami stands alone in his action, for so said my father in the name of R. Johanan: 'Even over an instructor in science one need not mourn more than one day.'" When R. Zera departed, the funeral orator delivered the following oration:
 
-In Babylon this noble sage was born, In Palestine he was admired and cherished;
+In Babylon this noble sage was born,
+In Palestine he was admired and cherished;
 
-"Woe unto me!" doth Reketh 1 sadly mourn, "For my most precious jewel now has perished."
+"Woe unto me!" doth Reketh 1 sadly mourn,
+"For my most precious jewel now has perished."
 
 When R. Abuhu died, the pillars of Kisri shed tears; when R. Jose died, the gutters of Sepphoris were overrun with blood; when R. Jacob died, the stars were seen in the day-time; when R. Assi, all the trees were rooted out; when R. Hyya, fire-balls fell from heaven; when R. Mena'ham (ben R. Simai), all the images became obliterated and as smooth as if passed upon with a roller; when R. Tan'hum bar Hyya died, all the impressions upon the images were effaced; when R. Eliashib, seventy burglaries were committed in Nehardea; when R. Hamnuna, hailstones fell from heaven; when Rabba and R. Joseph died, the bridge-arches of Euphrates collapsed; when Abayi and Rabha, the bridge-arches of Hiddekel collapsed; when R. Mesharshia died, the trees were laden with thorns (instead of fruit). 2
 
@@ -34579,9 +34618,11 @@ necessary to mark them in the English edition, this being only a translation fro
 5. Words or passages enclosed in round parentheses ( ) denote the explanation rendered by
 Rashi to the foregoing sentence or word. Square parentheses [ ] contain commentaries by authorities of the last period of construction of the Gemara.
 
-COPYRIGHT, 1903. BY MICHAEL L. RODKINSON.
+COPYRIGHT, 1903. BY
+MICHAEL L. RODKINSON.
 
-COPYRIGHT 1916, BY NEW TALMUD PUBLISHING SOCIETY
+COPYRIGHT 1916, BY
+NEW TALMUD PUBLISHING SOCIETY
 
 Next: A Word to the Public
 
@@ -36400,7 +36441,8 @@ The rabbis taught: Forty-eight prophets and seven prophetesses preached to Israe
 
 Palestine. R. Na'hman, however, said: The reading of the Megilla, that is the same as Hallel.
 Rabha said: There, when they went out of Egypt, it was right to say Hallel, because it is said:
-"Praise, O ye servants of the Lord," and not Pharaoh's; but now, how could they say so on Purim, since they continued to be slaves of Ahasuerus?
+"Praise, O ye servants of the Lord," and not Pharaoh's; but now, how could they say so on
+Purim, since they continued to be slaves of Ahasuerus?
 
 Who were the seven prophetesses? Sarah, Miriam, Deborah, Hannah, Abigail, Huldah, Esther.
 
@@ -37247,7 +37289,8 @@ Next: Chapter I
 
 Index Previous Next
 
-EBEL RABBATHI (GREAT MOURNING), OR SEMA'HOTH (JOYS).
+EBEL RABBATHI (GREAT MOURNING), OR
+SEMA'HOTH (JOYS).
 
 CHAPTER I. 1
 
@@ -38352,7 +38395,8 @@ burial, and it was near the grave, and there was also a place where the lamenter
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 9 (Vols. XVII. and XVIII.)
 
@@ -38482,9 +38526,11 @@ necessary to mark them in the English edition, this being only a translation fro
 5. Words or passages enclosed in round parentheses denote the explanation rendered by Rashi to
 the foregoing sentence or word. Square parentheses [ ] contain commentaries by authorities of the last period of construction of the Gemara.
 
-COPYRIGHT, 1903, BY MICHAEL L. RODKINSON.
+COPYRIGHT, 1903, BY
+MICHAEL L. RODKINSON.
 
-COPYRIGHT 1916, BY NEW TALMUD PUBLISHING SOCIETY
+COPYRIGHT 1916,
+BY NEW TALMUD PUBLISHING SOCIETY
 
 Next: Dedication
 
@@ -38504,7 +38550,9 @@ THIS VOLUME IS RESPECTFULLY DEDICATED BY THE EDITOR AND TRANSLATOR
 
 MICHAEL L. RODKINSON
 
-New York ROSH CHODESH SIVAN, 5663 (MAY 27, 1903)
+New York
+ROSH CHODESH SIVAN, 5663
+(MAY 27, 1903)
 
 Next: Concluding Words To The Completion Of Sections Festival And Jurisprudence
 
@@ -40956,9 +41004,11 @@ necessary to mark them in the English edition, this being only a translation fro
 5. Words or passages enclosed in round parentheses denote the explanation rendered by Rashi to
 the foregoing sentence or word. Square parentheses [ ] contain commentaries by authorities of the last period of construction of the Gemara.
 
-COPYRIGHT, 1903, BY MICHAEL L. RODKINSON.
+COPYRIGHT, 1903, BY
+MICHAEL L. RODKINSON.
 
-COPYRIGHT 1916, BY NEW TALMUD PUBLISHING SOCIETY
+COPYRIGHT 1916,
+BY NEW TALMUD PUBLISHING SOCIETY
 
 Next: Contents
 
@@ -43084,7 +43134,8 @@ Footnotes
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 5 (Vols. IX and X)
 
@@ -43222,11 +43273,13 @@ THE WELL-KNOWN PHILANTHROPIST, WHO WARMLY ESPOUSES THE CAUSE OF JUDAISM AND ITS 
 
 BARON EDMUND DE ROTHSCHILD
 
-THIS VOLUME IS MOST RESPECTFULLY INSCRIBED BY THE EDITOR AND TRANSLATOR
+THIS VOLUME IS MOST RESPECTFULLY INSCRIBED BY THE EDITOR AND
+TRANSLATOR
 
 MICHAEL L. RODKINSON
 
-New York, Purim, 5660 March 15th, 1900
+New York, Purim, 5660
+March 15th, 1900
 
 Next: Introduction to Section Jurisprudence
 
@@ -43234,7 +43287,8 @@ Index Previous Next
 
 p. v
 
-INTRODUCTION TO SECTION JURISPRUDENCE.
+INTRODUCTION TO SECTION
+JURISPRUDENCE.
 
 WITH the present volume we begin the Section "Damages," also called "Jurisprudence," from the occurrence of discussions on criminal law. This section forms the fourth in the old edition, and comprises the following treatises: "First Gate," "Middle Gate," "Last Gate," "Sanhedrin," "Stripes," "Oaths," "Testimonies," "Idolatry," "Fathers" (or "Ethics of the Fathers of the Synagogue"), and "Decisions."
 
@@ -43308,7 +43362,8 @@ SYNOPSIS OF SUBJECTS
 
 OF
 
-TRACT ABOTH (FATHERS OF THE SYNAGOGUE).
+TRACT ABOTH (FATHERS OF THE
+SYNAGOGUE).
 
 [Several requests have been received by the translator that an index should be made to the volumes of the Talmud, as is customary with all modern works. It would be an utter impossibility to give a complete index of everything contained in the Talmud. Were it like other scientific works, which treat each subject separately, this could easily be done; but with the Talmud it is different. On one page many different subjects may be discussed, and again a single subject may occupy several pages. The Talmud, therefore, has never had an index.
 
@@ -44559,7 +44614,8 @@ MISHNA T. He used to say: "Better is one hour of repentance and good deeds in th
 MISHNA U. R. Simeon b. Elazar said: "Do not seek to appease thy friend in the hour of his passion, and do not seek to console him in the hour when his dead is laid out before him; and do not interrogate him in the hour of his vow, and strive not to see him in the hour of his disgrace."
 
 MISHNA V. Samuel the Little used always to repeat the following passage [Prov. xxiv. 17, 18]:
-"At the fall of thy enemy do not rejoice, and at his stumbling let not thy heart be glad, lest the Lord see it, and it be
+"At the fall of thy enemy do not rejoice, and at his stumbling let not thy heart be glad, lest the
+Lord see it, and it be
 
 displeasing in his eyes, and he turn away from him his wrath.'"
 
@@ -45411,7 +45467,8 @@ SYNOPSIS OF SUBJECTS 1
 
 OF
 
-TRACT DERECH ERETZ-RABBA AND ZUTA RABBA.
+TRACT DERECH ERETZ-RABBA AND ZUTA
+RABBA.
 
 CHAPTER II.
 
@@ -45470,7 +45527,8 @@ Next: Chapter II.
 
 Index Previous Next
 
-TRACT DERECH ERETZ--RABBA. (WORLDLY AFFAIRS.)
+TRACT DERECH ERETZ--RABBA. (WORLDLY
+AFFAIRS.)
 
 CHAPTER II. 1
 
@@ -45973,7 +46031,8 @@ Index Previous Next
 
 p. v
 
-INTRODUCTION TO THE THREE GATES OF SECTION JURISPRUDENCE.
+INTRODUCTION TO THE THREE GATES OF
+SECTION JURISPRUDENCE.
 
 THE three tracts Baba Kama, Metzia, and Bathra (the First, Second, and Third Gates) are unique in the whole Talmud in this respect, that they bear no name indicating the contents, as is the case with all other tracts of the Talmud, and we do not find in any commentary any explanation or discussion of the fact. It may be because the reason is very simple, namely, that these three tracts are the only ones which treat purely of civil law, for even in cases of larceny only the civil side (as the actual damage, and the fine for causing it) is treated of (if there is here and there mentioned some criminal liability, it is only incidentally as a citation in course of the discussion); and as the cases are very numerous and varying in character, no appropriate title could be found to indicate the contents of each tract. Indeed, so numerous are they that we may safely say there is no civil case which can possibly arise between man and man that is not treated of in these tracts. The other tracts of this section, which are enumerated in our introduction to Volume I. (IX.), treat each of a separate and distinct subject and not of purely civil law.
 
@@ -46916,7 +46975,9 @@ Index Previous Next
 
 CHAPTER IV.
 
-RULES IN REGARD TO OXEN REPEATEDLY GORING OTHER OXEN AND HUMAN BEINGS. OXEN OF ORPHANS AND GUARDIANS AND WHAT IS CONSIDERED "GUARDED."
+RULES IN REGARD TO OXEN REPEATEDLY GORING OTHER OXEN AND HUMAN
+BEINGS. OXEN OF ORPHANS AND GUARDIANS AND WHAT IS CONSIDERED
+"GUARDED."
 
 MISHNA I.: An ox that gores four or five oxen one after another, the last of them must be paid from the body of the goring ox (if he was yet considered non-vicious., e.g., when the goring was not in succession 1), and from the balance of the half body the last but one must be paid, and if there was still a balance left the last but two must be paid, so that the later the more privileged.
 Such is the dictum of R. Meir. R. Simeon, however, says that if an ox of the value of two hundred zuz gores an ox of the same value, and the carcass is worth nothing, each one takes one hundred; if he again gores another of the value of two hundred, the last one takes one hundred zuz, and the former takes fifty, and fifty zuz remain for the owner of the goring ox; if he again gores a third one of the same value, the last one takes one hundred, the last but one takes fifty zuz, and the first as well as the owner takes each a golden dinar (twenty-five silver dinars).
@@ -48182,7 +48243,8 @@ Johanan's saying mentioned above seems to us to be very simple: It must be inves
 
 The Babylonian Talmud
 
-Translated by MICHAEL L. RODKINSON
+Translated by
+MICHAEL L. RODKINSON
 
 Book 10 (Vols. I and II)
 
@@ -48282,9 +48344,11 @@ NEW TALMUD PUBLISHING
 
 p. iii
 
-TO HIM WHO IS A LIBERAL DONOR TO ALL PHILANTHROPIC INSTITUTIONS
+TO HIM
+WHO IS A LIBERAL DONOR TO ALL PHILANTHROPIC INSTITUTIONS
 
-A FRIEND OF ISRAEL'S PUREST IDEALS, LITERATURE AND RELIGION
+A FRIEND OF ISRAEL'S PUREST IDEALS, LITERATURE
+AND RELIGION
 
 ADOLPH LEWISOHN, ESQ.
 
@@ -48371,7 +48435,8 @@ THE MISHNA IN THE BEGINNING OF THE THIRD CENTURY
 
 CHAPTER IV.
 
-THE THIRD CENTURY. THE ARRANGEMENT OF THE MISHNAS. THE TALMUDIC COLLEGES OF PALESTINE AND BABYLONIA.
+THE THIRD CENTURY. THE ARRANGEMENT OF THE MISHNAS. THE
+TALMUDIC COLLEGES OF PALESTINE AND BABYLONIA.
 
 13
 
@@ -48420,13 +48485,15 @@ DIFFUSION OF TALMUDIC STUDY
 
 CHAPTER X.
 
-THE SPANISH WRITERS. A BRIEF SURVEY OF THEIR WRITINGS RELATING TO THE TALMUD
+THE SPANISH WRITERS. A BRIEF SURVEY OF THEIR WRITINGS
+RELATING TO THE TALMUD
 
 43
 
 CHAPTER XI.
 
-THE SCHOLARS OF GERMANY AND OF NORTHERN FRANCE, AND WHAT THEY CONTRIBUTED TO THE STUDIES OF THE TALMUD
+THE SCHOLARS OF GERMANY AND OF NORTHERN FRANCE, AND
+WHAT THEY CONTRIBUTED TO THE STUDIES OF THE TALMUD
 
 50
 
@@ -48442,13 +48509,15 @@ RELIGIOUS DISPUTES OF ALL PERIODS
 
 CHAPTER XIV.
 
-REUCHLIN, PFEFFERKORN, AND THE TALMUD IN THE SIXTEENTH AND SEVENTEENTH CENTURIES
+REUCHLIN, PFEFFERKORN, AND THE TALMUD IN THE SIXTEENTH
+AND SEVENTEENTH CENTURIES
 
 76
 
 CHAPTER XV.
 
-POLEMICS WITH MUSSULMANS AND THE DISPUTES WITH THE FRANKISTS
+POLEMICS WITH MUSSULMANS AND THE DISPUTES WITH THE
+FRANKISTS
 
 99
 
@@ -48457,13 +48526,15 @@ p. ix
 CHAPTER XVI.
 PAGE
 
-THE PERSECUTIONS OF THE SEVENTEENTH CENTURY, THE HEAD OF WHOM WAS JOHANN ANDREAS EISENMENGER
+THE PERSECUTIONS OF THE SEVENTEENTH CENTURY, THE HEAD
+OF WHOM WAS JOHANN ANDREAS EISENMENGER
 
 104
 
 CHAPTER XVII.
 
-THE POLEMICS AND THE ATTACKS UPON THE TALMUD IN THE NINETEENTH CENTURY
+THE POLEMICS AND THE ATTACKS UPON THE TALMUD IN THE
+NINETEENTH CENTURY
 
 106
 
@@ -48474,17 +48545,20 @@ THE AFFAIR OF RHOLING-BLOCK
 
 CHAPTER XIX.
 
-EXILARCHS; THE TALMUD AT THE STAKE AND ITS DEVELOPMENT AT THE PRESENT TIME
+EXILARCHS; THE TALMUD AT THE STAKE AND ITS DEVELOPMENT
+AT THE PRESENT TIME
 
 115
 
 APPENDIX A.
 
-NOS. 1 TO 18 CONTAINS EIGHTEEN EXPLANATORY NOTES TO THE TEXT
+NOS. 1 TO 18 CONTAINS EIGHTEEN EXPLANATORY NOTES TO THE
+TEXT
 
 121
 
-NO. 19 CONTAINS AN EXTRACT OF THE CONCLUSION OF OUR REVIEW TO DR. KOPF'S BOOK, MENTIONED IN TEXT
+NO. 19 CONTAINS AN EXTRACT OF THE CONCLUSION OF OUR
+REVIEW TO DR. KOPF'S BOOK, MENTIONED IN TEXT
 
 NO. 20 CONTAINS A TRANSLATION OF A FEW PAGES OF OUR
 BOOK, "DER SCHULCHAN ARUCH UND SEINE BEZIEHUNGEN ZU
@@ -48543,7 +48617,8 @@ THE HISTORY OF THE TALMUD.
 
 CHAPTER I.
 
-THE ORIGIN OF THE NAME "TALMUD"--THE SAMARITANS--ANTIOCHUS EPIPHANES--THE SADDUCEES.
+THE ORIGIN OF THE NAME "TALMUD"--THE SAMARITANS--ANTIOCHUS
+EPIPHANES--THE SADDUCEES.
 
 The name "written law" was given to the Pentateuch, Prophets and Hagiographa, and that of "oral law" to all the teachings of the "sages" consisting of comments on the text of the Bible.
 The word Torah alone was applied to the entire Bible, the term "Talmud" was reserved for the oral law, though the meaning of these two words is identical; namely, "teaching" or "study."
@@ -49003,7 +49078,8 @@ Previous Next
 
 CHAPTER XI.
 
-THE SCHOLARS OF GERMANY AND OF NORTHERN FRANCE, AND WHAT THEY CONTRIBUTED TO THE STUDIES OF THE TALMUD.
+THE SCHOLARS OF GERMANY AND OF NORTHERN FRANCE, AND WHAT THEY
+CONTRIBUTED TO THE STUDIES OF THE TALMUD.
 
 At the time, when Talmudic study flourished in Spain, and made progress, and diffused itself in all corners of the earth, shone "the luminary of the exile" in Germany, who constructed a strong fortress around the Talmud, in his great wisdom--which was accepted in all places of the exiled as though canonical, and which not only contributed to strengthen the Talmud, but also to prevent all its adherents from perishing. Like Rabban Johanan b. Zakkai formerly, when he saw that
 
@@ -49212,7 +49288,8 @@ Previous Next
 
 CHAPTER XIV.
 
-REUCHLIN, PFEFFERKORN, AND THE TALMUD IN THE SIXTEENTH AND SEVENTEENTH CENTURIES.
+REUCHLIN, PFEFFERKORN, AND THE TALMUD IN THE SIXTEENTH AND
+SEVENTEENTH CENTURIES.
 
 Joseph or John Pfefferkorn was a German Jew, who lived in the beginning of the sixteenth century. He was ignorant of worldly knowledge, and had but a very limited acquaintance with Jewish literature. He became a Roman Catholic to escape the penalty for a theft. The Dominican monks of Cologne, subordinate to Hochsträter, the judge of the Inquisition, received him into their community with great honor. Hochsträter was a great fanatic and the enemy of every one who bore the name of Jew. His colleagues were Arnold Tangersky and Arthurin Gracia. This latter had committed to a Jewish apostate, Victor Karbensky (1504 A.C.), the task of writing a pamphlet against Judaism. In this pamphlet the author brings various accusations against the Jewish people, the responsibility for which he places on the Talmud. He recounts fabulous
 
@@ -49451,7 +49528,8 @@ Previous Next
 
 CHAPTER XVII.
 
-THE POLEMICS AND THE ATTACKS UPON THE TALMUD IN THE NINETEENTH CENTURY.
+THE POLEMICS AND THE ATTACKS UPON THE TALMUD IN THE NINETEENTH
+CENTURY.
 
 The nineteenth century was the jubilee of the Talmud's 2,000 years since its beginning, and the twelfth century since its conclusion, in which it overcome all attacks directed against it and remained safe, not only bodily but spiritually. This did not prevent the anti-Semites from renewing the persecutions and the accusations of it with increased energy.
 
@@ -50202,7 +50280,8 @@ TOSEPHTA, MECHILTA, SIPHRA AND SIPHRE
 
 CHAPTER II.
 
-THE FIVE GENERATIONS OF THE TANAIM, WITH THEIR CHARACTERISTICS AND BIOGRAPHICAL SKETCHES
+THE FIVE GENERATIONS OF THE TANAIM, WITH THEIR
+CHARACTERISTICS AND BIOGRAPHICAL SKETCHES
 
 6
 
@@ -50280,7 +50359,8 @@ SCHOLARS. REASONS WRY THE TALMUD SHOULD BE STUDIED
 
 CHAPTER X.
 
-OPINIONS ON THE VALUE OF THE TALMUD BY GENTILES AND MODERN JEWISH SCHOLARS
+OPINIONS ON THE VALUE OF THE TALMUD BY GENTILES AND
+MODERN JEWISH SCHOLARS
 
 75
 
@@ -50288,7 +50368,8 @@ PART II.
 
 CHAPTER I.
 
-ETHICS. INTRODUCTION. THE PARALLELS BETWEEN THE TALMUDIC AND THE EVANGELUM REGARDING HUMAN LOVE
+ETHICS. INTRODUCTION. THE PARALLELS BETWEEN THE
+TALMUDIC AND THE EVANGELUM REGARDING HUMAN LOVE
 
 80
 
@@ -50310,13 +50391,15 @@ PART III.
 
 PAGE
 
-OUR METHOD OF THE TRANSLATION OF THE NEW EDITION OF THE BABYLONIAN TALMUD
+OUR METHOD OF THE TRANSLATION OF THE NEW EDITION OF
+THE BABYLONIAN TALMUD
 
 94
 
 PART IV.
 
-CRITICISM. SOME REMARKS ABOUT CIRCUMCISION IN GENERAL AND TO OUR NEW EDITION ESPECIALLY
+CRITICISM. SOME REMARKS ABOUT CIRCUMCISION IN
+GENERAL AND TO OUR NEW EDITION ESPECIALLY
 
 APPENDIX TO CHAPTER II. THE SUGGESTION THAT JESUS IS
 MENTIONED IN THE TALMUD AS AN AUTHOR OF A LAW WHICH
@@ -50334,7 +50417,8 @@ TWO SECTIONS, MOED AND NEZIKIN
 
 PART VI.
 
-INDORSEMENTS AND SOME PRESS COMMENTS (14 pages)
+INDORSEMENTS AND SOME PRESS COMMENTS
+(14 pages)
 
 Next: Part I: Chapter I: The Combination of the Gemara, The Sophrim and the Eshcalath
 
@@ -50342,7 +50426,8 @@ Previous Next
 
 PART I.
 
-HISTORICAL AND LITERARY INTRODUCTION TO THE NEW EDITION OF THE TALMUD.
+HISTORICAL AND LITERARY INTRODUCTION TO THE
+NEW EDITION OF THE TALMUD.
 
 CHAPTER I.
 
@@ -51580,7 +51665,8 @@ Previous Next
 
 CHAPTER VIII.
 
-BIBLIOGRAPHY OF MODERN WORKS AND MONOGRAPHS ON TALMUDIC SUBJECTS.
+BIBLIOGRAPHY OF MODERN WORKS AND MONOGRAPHS ON TALMUDIC
+SUBJECTS.
 
 (Arranged with reference to subjects and in alphabetical order of authors).
 

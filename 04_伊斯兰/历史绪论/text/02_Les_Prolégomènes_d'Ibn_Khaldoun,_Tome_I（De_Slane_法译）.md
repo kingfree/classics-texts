@@ -98,7 +98,8 @@ Il  naquit  à  Tunis,  l'an  i332 ,  et,  à  l'âge  de  vingt  ans,  il  fut 
 ,v  PROLÉGOMÈNES
 
 cour,  et,  en  l'an  i362,  il  passa  en  Espagne,  où  Ibn  el-Ahmer, roi  de  Grenade,  auquel  il  avait  rendu  des  services,  lui  fit  l'accueil le  plus  flatteur.  L'année  suivante,  ce  prince  l'envoya  en ambassade  à  Séviile,  auprès  de  Pierre  le  Cruel,  roi  de  Castille.
-Rentré  à  Grenade,  il  y  fit  un  court  séjour,  et,  dans  un  des  premiers mois  de  l'an  i365,  il  se  rendit  à  Bougie,  et  devint  premier ministre  du  prince  hafside  Abou  Abd-Allah.  Environ  une  année plus  tard,  un  autre  prince  hafside,  le  célèbre  Abou  '1-Abbas, seigneur  de  Constantine,  s'empara  dé  Bougie,  après  avoir  tué Abou  Abd-Allah  sur  le  champ  de  bataille.  Ibn  Khaldoun  quitta la  ville  et,  dans  le  mois  de  mars  i368,  il  fut  nommé  premier ministre  d'Abou  Hammou,  l'Abd  el-Ouadite,  souverain  de Tlemcen.  L'an  1370,  il  partit  de  Tlemcen  pour  remplir  une mission  auprès  du  sultan  de  Grenade;  mais,  au  moment  de s'embarquer,  il  fut  arrêté  par  l'ordre  du  sultan  mérinide  Abd el-Azîz.  Dans  le  mois  d'août  de  la  même  année,  il  entra  au  service du  gouvernement  mérinide.  Quatre  années  plus  tard,  il obtint  la  permission  de  se  retirer  en  Espagne.  Renvoyé  de  ce pays  par  ordre  du  sultan  Ibn  el-Ahmer,  il  rentra  en  Afrique et  alla  se  fixer  dans  la  Cala  d'Ibn  Selama,  château  appelé  maintenant Taoughzout,  et  dont  les  ruines  se  voient  sur  la  rive  gauche de  la  haute  Mina,  à  neuf  lieues  sud-ouest  de  Tîaret,  dans  la province  d'Oran.  Ibn  Khaldoun  y  demeura  quatre  ans,  et  ce fut  dans  cette  retraite  qu'il  composa  ses  Prolégomènes  et  fit  le brouillon  de  son  Histoire  universelle.  Voulant  alors  retoucher son  travail  et  consulter  plusieurs  ouvrages  qu'il  ne  possédait pas,  il  se  rendit  à  Tunis,  vers  la  fin  de  l'an  1378.  Desservi  par ses  ennemis,  qui  voyaient  avec  jalousie  la  faveur  que  le  sultan hafside  Abou  '1-Abbas,  lui  témoignait,  il  s'embarqua  pour Alexandrie  au  mois  d'octobre  i382,  et  alla  se  fixer  au  Caire.
+Rentré  à  Grenade,  il  y  fit  un  court  séjour,  et,  dans  un  des  premiers mois  de  l'an  i365,  il  se  rendit  à  Bougie,  et  devint  premier ministre  du  prince  hafside  Abou  Abd-Allah.  Environ  une  année plus  tard,  un  autre  prince  hafside,  le  célèbre  Abou  '1-Abbas, seigneur  de  Constantine,  s'empara  dé  Bougie,  après  avoir  tué Abou  Abd-Allah  sur  le  champ  de  bataille.  Ibn  Khaldoun  quitta la  ville  et,  dans  le  mois  de  mars  i368,  il  fut  nommé  premier ministre  d'Abou  Hammou,  l'Abd  el-Ouadite,  souverain  de
+Tlemcen.  L'an  1370,  il  partit  de  Tlemcen  pour  remplir  une mission  auprès  du  sultan  de  Grenade;  mais,  au  moment  de s'embarquer,  il  fut  arrêté  par  l'ordre  du  sultan  mérinide  Abd el-Azîz.  Dans  le  mois  d'août  de  la  même  année,  il  entra  au  service du  gouvernement  mérinide.  Quatre  années  plus  tard,  il obtint  la  permission  de  se  retirer  en  Espagne.  Renvoyé  de  ce pays  par  ordre  du  sultan  Ibn  el-Ahmer,  il  rentra  en  Afrique et  alla  se  fixer  dans  la  Cala  d'Ibn  Selama,  château  appelé  maintenant Taoughzout,  et  dont  les  ruines  se  voient  sur  la  rive  gauche de  la  haute  Mina,  à  neuf  lieues  sud-ouest  de  Tîaret,  dans  la province  d'Oran.  Ibn  Khaldoun  y  demeura  quatre  ans,  et  ce fut  dans  cette  retraite  qu'il  composa  ses  Prolégomènes  et  fit  le brouillon  de  son  Histoire  universelle.  Voulant  alors  retoucher son  travail  et  consulter  plusieurs  ouvrages  qu'il  ne  possédait pas,  il  se  rendit  à  Tunis,  vers  la  fin  de  l'an  1378.  Desservi  par ses  ennemis,  qui  voyaient  avec  jalousie  la  faveur  que  le  sultan hafside  Abou  '1-Abbas,  lui  témoignait,  il  s'embarqua  pour Alexandrie  au  mois  d'octobre  i382,  et  alla  se  fixer  au  Caire.
 Deux  années  plus  tard,  il  fut  nommé  grand  cadi  malélcite  de
 
 D  IBN  KHALDOUN.  v
@@ -128,7 +129,8 @@ tion  qui  eut  lieu  après  la  prise  de  Sévilie  par  Ibn  Adfonch,  roi  
 Nous  lirons  notre  origine  de  Hadramaout,  tribu  arabe  du  Yémen, et  nous  nous  rattachons  à  ce  peuple  dans  la  personne  de  Ouaïl  Ibn Hodjr,  chef  arabe  qui  fut  un  des  Compagnons  du  Prophète.  Abou Mohammed  Ibn  Hazm  dit  dans  son  Djemhera''  :  «  Ouaïl  était  fils  de Hodjr,  fils  de  Saad,  fils  de  Mesrouc,  fils  de  Ouaïl,  fils  d'En-Nôman, fils  de  Rebïah,  fils  d'El-Hareth,  fils  de  Malek,  fils  de  Ghorahbîl,  fils d'El-Hareth,  fils  de  Malek,  fils  de  Morra,  fils  de  Homeïdi  [var.  Ila-
 mîri,   Himyeri),  fils  de  Rend  [var.   Zeïd),  fils  d'El-Hadremi,  fils
 
-'  Ferdinand  III,  fils  d'Alplionse  IX  et souverain  des  royaumes  de  Léon  et  de Castille,  acheva  la  conquête  de  Sévilie  en novembre  12^8.  A  la  suite  de  cet  événement, un  grand  nombre  de  musulmans espagnols  éniigrèrent  en  Afrique.
+'  Ferdinand  III,  fils  d'Alplionse  IX  et souverain  des  royaumes  de  Léon  et  de
+Castille,  acheva  la  conquête  de  Sévilie  en novembre  12^8.  A  la  suite  de  cet  événement, un  grand  nombre  de  musulmans espagnols  éniigrèrent  en  Afrique.
 
 *  En  Mauritanie  et  en  Espagne,  les
 grandes  familles  d'origine  arabe  se  distinguaient par  dos  noms  particuliers  choisis dans  leurs  listes  généalogiques.  On adoptait  le  nom  le  moins  usité,  et  par  conséquent le  plus  remarquable.  Si  la  liste des  ancêtres  se  composait  de  noms  d'un emploi  général,  on  y  prenait  un  composé de  trois  consonnes  et  on  y  ajoutait  la  syllabe oun.  Ainsi  se  formèrent  les  noms  de
@@ -138,7 +140,8 @@ Hafsoun,  Bedroun,  Abdoun,  Zeldoun,  Khaldoan,  Azzoun.  Selon  M.  Dozy  (Bai
 '  Voyez  ci-après,  p.  35o.
 
 *  Abou  Mohammed  Ali  Ibn  Hazm  ed-
-Dhaheri ,  traditionniste  et  historien ,  naquit à  Cordoue  l'an  384  (994  de  J.  C),  et mourut  près  de  Niebla  en  456  (io64)- Son  ouvrage,  le  Djemhera-t-eî-ansab,  est, comme  son  titre  le  donne  à  entendre,  un grand  recueil  de  notices  généalogiques.
+Dhaheri ,  traditionniste  et  historien ,  naquit à  Cordoue  l'an  384  (994  de  J.  C),  et mourut  près  de  Niebla  en  456  (io64)-
+Son  ouvrage,  le  Djemhera-t-eî-ansab,  est, comme  son  titre  le  donne  à  entendre,  un grand  recueil  de  notices  généalogiques.
 
 vni  PROLÉGOMÈNES
 
@@ -168,7 +171,8 @@ De  mes  aïeux  en  Espagne.
 
 Notre  ancêtre,  étant  arrivé  en  Espagne,  s'établit  à  Carmouna  avec une  fraction  de  sa  tribu,  les  Hadramaout.  Sa  lignée  se  propagea dans  cette  ville;  puis  elle  se  transporta  à  Séville.  Cette  famille  appartenait au  djond  du  Yémen  ^.  Koreïb  et  son  frère  Khaled,  descen-
 
-'  Abou  Moslem  Omar  Ibn  Ahmed  Ibn Khaldoun,  géomètre,  astronome  et  médecin, était  natif  de  Séville.  Il  mourut dans  celte  ville  l'an  449  ('O^V  ^^  J-  C.).
+'  Abou  Moslem  Omar  Ibn  Ahmed  Ibn
+Khaldoun,  géomètre,  astronome  et  médecin, était  natif  de  Séville.  Il  mourut dans  celte  ville  l'an  449  ('O^V  ^^  J-  C.).
 
 °  Voyez  ci-après,  p.  217,  note  4-
 
@@ -176,9 +180,14 @@ Notre  ancêtre,  étant  arrivé  en  Espagne,  s'établit  à  Carmouna  avec 
 
 '  Il  est  impossible  de  concilier  celte  généalogie avec  la  précédente.
 
-'  C'est-à-dire ,  la  colonie  militaire  formée de  troupes  yéméniles.  Après  la  conquête de  la  Syrie  et  de  l'Irac,  les  klialifes Proiégomënes.
+'  C'est-à-dire ,  la  colonie  militaire  formée de  troupes  yéméniles.  Après  la  conquête de  la  Syrie  et  de  l'Irac,  les  klialifes
+Proiégomënes.
 
-envoyèrent  dans  ces  pays  plusieurs  tribus arabes,  tant  modérites  que  yéménites,  et les  y  établirent  comme  colonies  militaires (djond).  En  Syrie,  il  y  avait  cinq  djonds; celui  de  Kinnisrîn,  près  d'Alep;  celui  de Hems  (Émesse),  celui  de  Damas,  celui d'El-Ordonn  (le  territoire  du  Jourdain)  et celui  deFilistin  (Palestine).  L'Irac  en  avait au  moins  deux  :  celui  de  Koufa  et  celui  de Basra.  Une  grande  partie  des  troupes  dont se  composaient  les  armées  des  khalifes était  tirée  des  djonds.  En  l'an  5i  de  l'hégire ,  les  deux  djonds  réunis  de  Koufa  et
+envoyèrent  dans  ces  pays  plusieurs  tribus arabes,  tant  modérites  que  yéménites,  et les  y  établirent  comme  colonies  militaires
+(djond).  En  Syrie,  il  y  avait  cinq  djonds;
+celui  de  Kinnisrîn,  près  d'Alep;  celui  de
+Hems  (Émesse),  celui  de  Damas,  celui d'El-Ordonn  (le  territoire  du  Jourdain)  et celui  deFilistin  (Palestine).  L'Irac  en  avait au  moins  deux  :  celui  de  Koufa  et  celui  de
+Basra.  Une  grande  partie  des  troupes  dont se  composaient  les  armées  des  khalifes était  tirée  des  djonds.  En  l'an  5i  de  l'hégire ,  les  deux  djonds  réunis  de  Koufa  et
 
 X  PROLÉGOMÈNES
 
@@ -368,20 +377,26 @@ PROLÉGOMÈNES
 
 Betrani,  savant  lecteur,  qui  avait  étudié  sous  des  maîtres  d'une  autorité reconnue.  Après  avoir  appris  par  cœur  ie  texte  du  Coran,  je  le lus  selon  les  sept  leçons,  sous  Ibn  Boral,  en  prenant  d'abord  chaque leçon  séparément  et  ensuite  les  réunissant  toutes.  Pendant  ce  travail, je  repassai  le  Coran  vingt  et  une  fois;  puis  je  le  relus  encore  une  fois en  rapportant  toutes  les  leçons.  Je  le  lus  une  autre  fois  selon  les  deux leçons  enseignées  par  Yacoub  \  Deux  ouvrages  que  j'étudiai  aussi sous  mon  maître,  en  profitant  de  ses  observations,  furent  le  poëme d'Es-Chatebi  sur  les  leçons  coraniques,  intitulé  Lamiya,  et  un  autre poëme  du  même  auteur  sur  l'orthographe  du  Coran,  et  intitulé Raiya"^.  Il  me  donna,  à  ce  sujet,  les  mêmes  renseignements  didactiques qu'il  avait  lui-même  reçus  d'El-Betrani  et  d'autres  maîtres.  Je lus  aussi  sous  sa  direction  le  Tefassi  [^^iaj^^^ù\),  ouvrage  qu'Ibn  Abd el-Berr  composa  sur  les  traditions  rapportées  dans  le  Mowatta  ^,  et dans  lequel  il  suivit  le  plan  de  son  autre  ouvrage  sur  le  même  sujet, le  Temhid,  mais  en  se  bornant  uniquement  aux  traditions  *.  J'étudiai encore  sous  lui  un  grand  nombre  de  livres ,  entre  autres  le  Teshîl d'Ibn  Malek^  et  le  Mokhtacer,  ou  abrégé  de  jurisprudence,  d'Ibn el-Hadjeb";  je  n'ai  cependant  appris  par  cœur  le  texte  entier  ni  de l'un  ni  de  l'autre.  Pendant  le  même  temps,  je  cultivai  l'art  de  la  gram-
 
-'  Yacoub  Ibn  Ishac  el-Hadremi ,  lecteur coranique,  mourut  l'an  ao5  (Sao-Sai  de J.  C).
+'  Yacoub  Ibn  Ishac  el-Hadremi ,  lecteur coranique,  mourut  l'an  ao5  (Sao-Sai  de
+J.  C).
 
 *  M.  de  Sacy  a  donné  une  analyse  de
 ce  poëme  dans  les  Notices  el  extraits , t.  VIII,  p.  333  etsuiv.
 
-'  Recueil  de  traditions  fait  par  Malek Ibn  Anes,  et  servant  de  base  au  système de  jurisprudence  établi  par  cet  imam.
+'  Recueil  de  traditions  fait  par  Malek
+Ibn  Anes,  et  servant  de  base  au  système de  jurisprudence  établi  par  cet  imam.
 
 '  Le  Temhid  traitait  non-seulement  de l'autbenticité  des  traditions,  mais  encore des  principes  de  droit  qui  en  dérivent.
 
 ^  Djemel  ed-Dîn  Abou  Abd-AUah  Mohammed Ibn  Malek ,  grammairien  célèbre et  auteur  de  ]'AlJiya  et  du  Teshîl  (voyez
 
-le  Dictionnaire  bibliographique  de  Haddji Kbalifa,  t.  11,  p.  ago),  mourut  en  67a (1373-1374  de  J.  C).  Son  Teshîl  fournit des  éclaircissements  sur  toutes  les  questions auxquelles  chaque  règle  de  la  grammaire peut  donner  lieu  ;  il  a  eu  un  grand  nombre de  commentateurs.  Son  Alfiya  a  élé  publié par  M.  de  Sacy,
+le  Dictionnaire  bibliographique  de  Haddji
+Kbalifa,  t.  11,  p.  ago),  mourut  en  67a
+(1373-1374  de  J.  C).  Son  Teshîl  fournit des  éclaircissements  sur  toutes  les  questions auxquelles  chaque  règle  de  la  grammaire peut  donner  lieu  ;  il  a  eu  un  grand  nombre de  commentateurs.  Son  Alfiya  a  élé  publié par  M.  de  Sacy,
 
-'  Djemal  ed-Dîn  Abou  Amr  Othman, natif  de  Jaën,  en  Espagne,  et  surnommé Ibn  el-Hadjeb,  était  légiste  du  rite  de  Malek. Son  Mokhtacer  et  son  Kafya ,  petit traité  de  grammaire  bien  connu  ,  ont  eu beaucoup  de  commentateurs.  11  mourut  en 646  (laAgdeJ.  C).
+'  Djemal  ed-Dîn  Abou  Amr  Othman, natif  de  Jaën,  en  Espagne,  et  surnommé
+Ibn  el-Hadjeb,  était  légiste  du  rite  de  Malek. Son  Mokhtacer  et  son  Kafya ,  petit traité  de  grammaire  bien  connu  ,  ont  eu beaucoup  de  commentateurs.  11  mourut  en
+646  (laAgdeJ.  C).
 
 D'IBN  RHALDOUN.
 
@@ -404,16 +419,21 @@ D'après  ses  conseils,  j'appris  par  cœur  les  six  poêles  ^^  le  Hama�
 
 ^  Il  faut  lire,  dans  l'original  arabe,  Iv^
 
-'  Le  recueil  qui  porte  ce  titre  renferme les  ouvrages  de  six  anciens  poêles  arabes , savoir  :  Amro  '1-Caïs,  Nabeglia ,  Alcama , Zohaïr,  Tarafa  et  Antara.  (Voyez  mon  édition du  Dhvan  d'Amro  'Icaîs,  préface ,  p.  x.)
+'  Le  recueil  qui  porte  ce  titre  renferme les  ouvrages  de  six  anciens  poêles  arabes , savoir  :  Amro  '1-Caïs,  Nabeglia ,  Alcama ,
+Zohaïr,  Tarafa  et  Antara.  (Voyez  mon  édition du  Dhvan  d'Amro  'Icaîs,  préface ,  p.  x.)
 
 *  Tous  ces  ouvrages  sont  si  bien  con-
 nus que  je  n'en  parle  pas  ici.
 
 '  Abou  '1-Hoceïn  Moslem  Ibn  el-Haddjad  ,  auteur  d'un  des  six  recueils  de  tra-
 
-ditions authentiques  relatives  aux  opinions et  habitudes  de  Mohammed,  mourut  en 261  (874-875  de  J.  C).
+ditions authentiques  relatives  aux  opinions et  habitudes  de  Mohammed,  mourut  en
+261  (874-875  de  J.  C).
 
-°  iji^  cj\^3\  [matres qu.inque).V!irm\ les  livres  expliqués  dans  les  écoles  primaires de  l'Orient  et  de  l'Occident,  cinq petils  traités  de  grammaire  tenaient  une place  importante;  ces  mères  ou  sources  des connaissances  grammaticales  étaient  ;  le Miët  aamel  «  cent  régissants,  »  de  Djordjani  ; le  commentaire  [charh)  du  même  ouvrage; le  Misbah  d'El-Motarrezi  ;  le  Hidaïet  en-Na-
+°  iji^  cj\^3\  [matres qu.inque).V!irm\ les  livres  expliqués  dans  les  écoles  primaires de  l'Orient  et  de  l'Occident,  cinq petils  traités  de  grammaire  tenaient  une place  importante;  ces  mères  ou  sources  des connaissances  grammaticales  étaient  ;  le
+Miët  aamel  «  cent  régissants,  »  de  Djordjani  ;
+le  commentaire  [charh)  du  même  ouvrage;
+le  Misbah  d'El-Motarrezi  ;  le  Hidaïet  en-Na-
 
 xxn
 
@@ -428,14 +448,17 @@ hou  «  guide  de  la  grammaire,  »  et  le  K-afia d'Ibn  el-Hadjeb.  Le  ca
 '  L'idjaza,  ou  licence,  est  un  certificat de  capacité  que  le  professeur  donne  à  l'élève, l'autorisant  à  enseigner  les  ouvrages qu'il  lui  a  expliqués.
 
 *  Cadi  de  la  communauté  [cudi  l-àje-
-mâa) ,  titre  qu'on  donnait  au  chef  des  cadis dans  les  royaumes  africains  et  espagnols, est  l'équivalent  de  caÂi  'l-codat  «  cadi  des cadis  »  titre  généralement  employé  en Orient.
+mâa) ,  titre  qu'on  donnait  au  chef  des  cadis dans  les  royaumes  africains  et  espagnols, est  l'équivalent  de  caÂi  'l-codat  «  cadi  des cadis  »  titre  généralement  employé  en
+Orient.
 
 '  Le  Moaaouena ,  ou  Meçail  modaouena «  questions  de  droit  enregistrées ,  digesle ,  » renferme  les  décisions  de  Malec  et  forme la  principale  base  du  système  de  jurispru-
 
-dence enseigné  par  cet  imam.  Le  rédacteur, Abd  er-Rahman  Ibn  el-Cacem,  mourut  au vieux  Caire,  l'an  191  (806  de  J.  C).
+dence enseigné  par  cet  imam.  Le  rédacteur,
+Abd  er-Rahman  Ibn  el-Cacem,  mourut  au vieux  Caire,  l'an  191  (806  de  J.  C).
 
 *  Notre  auteur  avait  deux  frères  ,  Mo-
-hammed et  Yaliya.  Le  premier  paraît  être mort  jeune;  le  second  partagea  pendant quelques  années  la  fortune  de  son  frère Abou  Zeïd,  et,  comme  lui,  il  composa  un ouvrage  historique  ayant  pour  sujet  la  ville de  Tlemcen  et  la  dynastie  abd  el-ouadite; comme  lui ,  il  prit  une  part  assez  active dans  les  mouvements  politiques  de  l'Afrique septentrionale  et  il  remplissait  les fonctions  de  secrétaire  d'état  à  Tlemcen lorsqu'il  fut  assassiné  par  l'ordre  du  prince royal  Abou  Tachefin.  (Hist.  des  Berbers, t.  III,  p.  47/i  et  suiv.)
+hammed et  Yaliya.  Le  premier  paraît  être mort  jeune;  le  second  partagea  pendant quelques  années  la  fortune  de  son  frère
+Abou  Zeïd,  et,  comme  lui,  il  composa  un ouvrage  historique  ayant  pour  sujet  la  ville de  Tlemcen  et  la  dynastie  abd  el-ouadite; comme  lui ,  il  prit  une  part  assez  active dans  les  mouvements  politiques  de  l'Afrique septentrionale  et  il  remplissait  les fonctions  de  secrétaire  d'état  à  Tlemcen lorsqu'il  fut  assassiné  par  l'ordre  du  prince royal  Abou  Tachefin.  (Hist.  des  Berbers, t.  III,  p.  47/i  et  suiv.)
 
 D'IBN  KHALDOUN.  xxm
 
@@ -453,11 +476,14 @@ En  l'an  748  (i347  deJ.  C),  Abou  '1-Hacen,  souverain  du  Maroc, s'empara
 
 '  Es-Siiti  ((jPoj')  signifie  membre  de  la tribu  berbère  de  Silla,  branche  de  celle d'Aiireba.
 
-'  Les  auteurs  de  ces  recueils  élaient El-Bokhari,  Moslem,  Abou  Dawoud,  El-Termidi,  En-Neçaï  et  Ibn  Madja.  Quelques écrivains  remplacent  ce  dernier  nom  par celui  de  Malek.  A  la  suite  de  celte  liste ,  on cite  le  nom  d'Ed-Daracotni  el  ceux  des
+'  Les  auteurs  de  ces  recueils  élaient
+El-Bokhari,  Moslem,  Abou  Dawoud,  El-
+Termidi,  En-Neçaï  et  Ibn  Madja.  Quelques écrivains  remplacent  ce  dernier  nom  par celui  de  Malek.  A  la  suite  de  celte  liste ,  on cite  le  nom  d'Ed-Daracotni  el  ceux  des
 
 auteurs  des  divers  mosnad  «  corps  de  traditions,» menlionnés  dans  le  Dict.  bibliographique de  Hadji  Khalifa  (t.  II,  p.  55o; t.  III,  p.  37,  et  t.  V,  p.  532  et  suiv.).
 
-'  Cet  ouvrage,  renfermant  une  masse de  traditions  relatives  aux  expéditions  militaires des  premiers  musulmans,  jouissait d'une  grande  autorité.  Ibn  Hicham,  l'auteur de  l'Histoire  de  Mohammed  intitulée Sîret  er-Rasoul,  y  a  puisé  à  pleines  mains.
+'  Cet  ouvrage,  renfermant  une  masse de  traditions  relatives  aux  expéditions  militaires des  premiers  musulmans,  jouissait d'une  grande  autorité.  Ibn  Hicham,  l'auteur de  l'Histoire  de  Mohammed  intitulée
+Sîret  er-Rasoul,  y  a  puisé  à  pleines  mains.
 
 xxjv
 
@@ -495,7 +521,8 @@ ceux  de  la  jurisprudence  canonique  sous  le  cheïkh  Abou  Mouça  Eïça 
 
 '  Voy.  Histoire  des  Berlers,  t.  III ,  p.  386 et  suiv.  4i2;  t.  IV,  p.  aaS.
 
-'  Selon  les  docteurs  musulmans  l'hcmme dérive  ses  connaissances  de  deux  sources  : la  raison  et  la  foi.  Donc  les  sciences  forment deux  classes  :  les  rationnelles  (acaliya)  et les  imposées  ou  positives  {ouadaïya).  On désigne  aussi  celles-ci  par  le  terme  nacaliya «  fournies  par  la  tradition.  » Prolégomènes.
+'  Selon  les  docteurs  musulmans  l'hcmme dérive  ses  connaissances  de  deux  sources  : la  raison  et  la  foi.  Donc  les  sciences  forment deux  classes  :  les  rationnelles  (acaliya)  et les  imposées  ou  positives  {ouadaïya).  On désigne  aussi  celles-ci  par  le  terme  nacaliya «  fournies  par  la  tradition.  »
+Prolégomènes.
 
 '  Les  Heskoura  se  tenaient  dans  l'Atlas, à  l'est  de  la  ville  de  Maroc.  (Voyez  Hist. des  Berbers,  t.  II,  p.  ii6,  117-)
 
@@ -955,7 +982,8 @@ impériale  :
 
 ^_CsL^»l  Lg-A-Lc  cvU*-ii  ;j-"v^  ^v"  *i*j
 
-^f  jjl  »U^f'  eMI  ^^  -^W  ii^ Ji_t  Lc>iLl)L  Li^LiLi^  LoLaXi^l.  U«  L y»
+^f  jjl  »U^f'  eMI  ^^  -^W  ii^
+Ji_t  Lc>iLl)L  Li^LiLi^  LoLaXi^l.  U«  L y»
 
 Jx  f^l.«*U  I^La^Ij  ^Uii-ol  l^  j»^L.«tNSj
 
@@ -1000,7 +1028,8 @@ Nous  prîmes  position  à  El-Guetfa  ^,  au  midi  de  Tîteri ,  et  le  sul
 
 Pendant  que  nous  occupions  la  position  qu'Abou  Hammou  nous avait  assignée,  ses  adversaires  de  la  tribu  de  Zoghba,  savoir  :  Khaled Ibn  Amer,  chef  des  Beni-Amer,  et  les  Aoulad  Arif,  chefs  de  la  tribu de  Soueïd,  marchaient  sur  El-Guetla,  avec  l'intention  de  nous  attaquer. A  cette  nouvelle  les  Douaouïda  prirent  la  fuite  et  nous  mirent dans  la  nécessité  de  reculer  jusqu'à  El-Mecîla  et  de  là  dans  la  province du  Zab.  Les  Zoghba,  s'étant  portés  en  avant  jusqu'à  Tîteri,
 
-'  Le  pays  des  Hoseïn  se  coraposail  de toute  la  province  de  Titteri ,  depuis  le Hamza  jusqu'à  Miliana,  et.  de  là  jusqu'au désert.
+'  Le  pays  des  Hoseïn  se  coraposail  de toute  la  province  de  Titteri ,  depuis  le
+Hamza  jusqu'à  Miliana,  et.  de  là  jusqu'au désert.
 
 '  Appelée  maintenant /e  Kef  el-Akhdar.
 (Voyez,  sur  la  position  de  cette  montagne, l'Histoire  des  Berbers ,  t.  II ,  p.  ^90 .  49 1  ■  )
@@ -1010,7 +1039,8 @@ Pendant  que  nous  occupions  la  position  qu'Abou  Hammou  nous avait  assign
 quelques  cartes,  ce  nom  est  incorrectement écrit  Guelfa.
 
 *  Le  défilé  d'El-Cassab  est  situé  en
-amont  de  la  rivière  qui  passe  auprès  d'El-Mecîla  et  qui,  en  quittant  cette  ville,  va  se perdre  dans  les  sables  du  Hodna.  11  commence à  quatre  lieues  nord  d'El-Mecîla ,  et s'étend  sur  une  longueur  de  cinq  lieues, en  se  dirigeant  vers  le  Medjana.
+amont  de  la  rivière  qui  passe  auprès  d'El-
+Mecîla  et  qui,  en  quittant  cette  ville,  va  se perdre  dans  les  sables  du  Hodna.  11  commence à  quatre  lieues  nord  d'El-Mecîla ,  et s'étend  sur  une  longueur  de  cinq  lieues, en  se  dirigeant  vers  le  Medjana.
 
 Mv  PROLEGOMENES
 
@@ -1113,7 +1143,8 @@ Les  troubles  qui  régnaient  dans  le  Maghreb  central  m'empêchèrent d'al
 
 '  Ibn  Khaldoun  était  encore  à  Biskera quand  il  apprit  qu'Ibn  el-Khatîb  avait  abandonné le  service  du  sultan  de  Grenade  et s'était  réfugié  auprès  du  sultan  Abd  el-.4zîz,  à  Tiemcen.  (Voyez  Histoire  des  Berbers, t.  IV,  p.  390.)  Au  moment  de  quitter l'Espagne  ,  ce  vizir  adressa  une  longue lettre  à  son  souverain,  dans  laquelle  il  lui exposa  les  motifs  de  sa  conduite.  Cette pièce  est  rapportée  par  Ibn  Khaldoun comme  un  document  de  la  plus  haute  importance par  les  renseignements  politiques qui  s'y  trouvent.  Elle  est  trop  longue  pour
 
-être  reproduite  ici  et  tiendrait  mieux  sa place  dans  une  notice  spéciale  sur  Ibn el-Rhatîb.  Notre  auteur  donne  aussi  la copie  d'une  lettre  qu'il  écrivit  à  Ibn  el-Rhatîb,  en  réponse  à  une  autre  qu'il  avait reçue  de  lui.
+être  reproduite  ici  et  tiendrait  mieux  sa place  dans  une  notice  spéciale  sur  Ibn el-Rhatîb.  Notre  auteur  donne  aussi  la copie  d'une  lettre  qu'il  écrivit  à  Ibn  el-
+Rhatîb,  en  réponse  à  une  autre  qu'il  avait reçue  de  lui.
 
 '  Agaemmoan  ((jj«jt)i  et  au  féminin taguemmount  (cjjj-sJ'^J")'  signifie  «  colline  » en  langue  berbère.  Ibn  Khaldoun  ne  connaissant le  berber  que  très-imparfaitement , écrit  toujours  Tadjhammoumt  (o-»}-^*-*-') ou  Taijuehammoumt.  La  localité  dont  il  est question  ici  est  une  montagne  située  dans le  Dahra  (  ty^  ) ,  au  nord  du  Chélif  et  à moitié  chemin  d'Orléansville  à  Ténès.  Elle s'éiève  à  la  distance  de  six  kilomètres  ouest de  la  roule  stratégique  qui  réunit  ces  deux villes.
 
@@ -1208,10 +1239,12 @@ Ils  firent  même  inviter  le  souverain  espagnol  à  me  livrer  entre  leu
 
 J'ai  déjà  raconté  comment  j'avais  poussé  les  Arabes  de  la  province de  Zab  à  combattre  Abou  Hammou,  sultan  de  Tlemcen;  aussi  ce prince  vit  de  très-mauvais  œil  ma  présence  dans  une  ville  de  ses Etats.  Il  consentit  cependant  à  m' appeler  dans  sa  capitale,  grâce  à  l'intervention de  Mohammed  Ibn  Arîf,  qui  était  venu  remplir  une  mis-
 
-'  Quand  Ibn  el-Rhatîb  abandonna  le service  d'Ibn  el-Ahmer  pour  passer  en Afrique,  on  fit  accroire  à  ce  prince  que son  ancien  vizir  s'y  était  rendu  dans  l'intention de  pousser  le  sultan  mérinide  Abd el-Azjz  à  entreprendre  une  expédition  contre le  royaume  de  Grenade.  Plus  tard,  le sultan  Abou  '1-Abbas  ordonna  l'arrestation d'Ibn  el-Khatîb,  sur  la  demande  du monarque  espagnol,  et  Ibn  Zemrek,  vizir de  celui-ci,  se  rendit  à  Fez  pour  exiger  la
+'  Quand  Ibn  el-Rhatîb  abandonna  le service  d'Ibn  el-Ahmer  pour  passer  en
+Afrique,  on  fit  accroire  à  ce  prince  que son  ancien  vizir  s'y  était  rendu  dans  l'intention de  pousser  le  sultan  mérinide  Abd el-Azjz  à  entreprendre  une  expédition  contre le  royaume  de  Grenade.  Plus  tard,  le sultan  Abou  '1-Abbas  ordonna  l'arrestation d'Ibn  el-Khatîb,  sur  la  demande  du monarque  espagnol,  et  Ibn  Zemrek,  vizir de  celui-ci,  se  rendit  à  Fez  pour  exiger  la
 punition  du  transfuge.   A  cet  effet,  une
 
-commission  fut  nommée  et  Ibn  el-Khatîb dut  comparaître  devant  elle.  Pour  colorer l'irrégularité  de  la  procédure,  on  accusa  le prisonnier  d'avoir  inséré  dans  ses  écrits des  propositions  malsonnantes  ;  on  tâcha alors,  par  l'emploi  de  la  torture,  de  lui arracher  l'aveu  du  crime  dont  on  l'accusait; puis  on  le  renvoya  en  prison,  où  Soleïman  Ibn  Dawoud ,  vizir  du  sultan  de  Fez , le  fit  assassiner.  (On  peut  voir  les  détails de  cette  triste  affaire  dans  YHistoire  des Berbers,  t.  IV,  p.  Ai  i-)
+commission  fut  nommée  et  Ibn  el-Khatîb dut  comparaître  devant  elle.  Pour  colorer l'irrégularité  de  la  procédure,  on  accusa  le prisonnier  d'avoir  inséré  dans  ses  écrits des  propositions  malsonnantes  ;  on  tâcha alors,  par  l'emploi  de  la  torture,  de  lui arracher  l'aveu  du  crime  dont  on  l'accusait; puis  on  le  renvoya  en  prison,  où  Soleïman  Ibn  Dawoud ,  vizir  du  sultan  de  Fez , le  fit  assassiner.  (On  peut  voir  les  détails de  cette  triste  affaire  dans  YHistoire  des
+Berbers,  t.  IV,  p.  Ai  i-)
 
 D'IBN  KHALDOUN.  lxvii
 
@@ -1332,10 +1365,14 @@ Telle  était  encore  ma  position  quand  le  sultan,  dans  un  moment de  m�
 '  Selon  Abou  '1-Meliacen ,  dans  son  Dictionnaire biographique,  intitulé  El-Minhel es-Safi,  manuscrit  de  la  Bibliothèque  impériale, ce  fut  à  l'émir  Ala  ed-Dîn  Tambogha  el-Djeubani  qu'lbn  Khaldoun  dut sa  présentation  au  sultan.
 
 *  Le  collège  appelé  El-Medresat  el-Cam-
-hiya  «  le  collège  à  blé  »  fut  fondé,  l'an  566 (1171  de  J.  C),  par  le  sultan  Saladin , Prolégomènes.
+hiya  «  le  collège  à  blé  »  fut  fondé,  l'an  566
+(1171  de  J.  C),  par  le  sultan  Saladin ,
+Prolégomènes.
 
-pour  l'enseignement  du  droit  malékite.  Il installa  quatre  professeurs  dans  ce  collège, qui  devint  le  principal  séminaire  des  malékites.  Cet  èlablissement  possédait  une  terre dans  le  Feïyoum,  dont  les  récolles  en  blé [camh]  furent  régulièrement  distribuées aux  élèves.  De  là  vient  le  nom  de  Camhiya.
-En  l'an  8a5(i42a),  le  sultan  El-Mélekel-Achref  Bersebaï  s'empara  d'une  partie  des biens  [ouakf]  appartenant  à  cette  institution et  les  concéda  à  deux  de  ses  mamlouks.  (El-Macrîzi,  dans  son  Khitat,  t.  II, p.  i*"ii=,  de  l'édition  de  Boulac.)
+pour  l'enseignement  du  droit  malékite.  Il installa  quatre  professeurs  dans  ce  collège, qui  devint  le  principal  séminaire  des  malékites.  Cet  èlablissement  possédait  une  terre dans  le  Feïyoum,  dont  les  récolles  en  blé
+[camh]  furent  régulièrement  distribuées aux  élèves.  De  là  vient  le  nom  de  Camhiya.
+En  l'an  8a5(i42a),  le  sultan  El-Mélekel-
+Achref  Bersebaï  s'empara  d'une  partie  des biens  [ouakf]  appartenant  à  cette  institution et  les  concéda  à  deux  de  ses  mamlouks.  (El-Macrîzi,  dans  son  Khitat,  t.  II, p.  i*"ii=,  de  l'édition  de  Boulac.)
 
 LXXIV
 
@@ -1413,7 +1450,8 @@ j  <Uyi-u  ^^yt  j^j  ciUvi  (^ixi^j  i^
 
 j^.5uj  y  ,*^^  o'  J*  *^  o^oj"'  lit
 
-J^  ^^Ij  L^JjU  îjjlc  lif  ïybLkfî  _jj«JI LjJL».  ëtx-^I  ^Lkcl  VI  Ajj^eUi  j
+J^  ^^Ij  L^JjU  îjjlc  lif  ïybLkfî  _jj«JI
+LjJL».  ëtx-^I  ^Lkcl  VI  Ajj^eUi  j
 
 LXXVI
 
@@ -1501,12 +1539,14 @@ Après  avoir  accompli  les  devoirs  du  pèlerinage,  je  m'en  retournai (le
 ^  Le  mahmil  est  une  espèce  de  boîte  pyramidale ,  couverte  d'ornements  et  d'inscriptions, et  portée  à  dos  de  chameau.  Le souverain  d'Egypte  l'envoyait  à  la  Mecque tous  les  ans  ,  avec  la  caravane  des  pèlerins.
 On  a  supposé  que  le  mahmil  renfermele  drap qui  doit  servir  de  couverture  à  la  Càba ,  et qu'on  renouvelle  tous  les  ans;  mais  celte opinion  est  erronée  :  le  mahmil  est  toujours vide  et  sert  seulement  à  constater  la  suprématie du  prince  qui  l'envoie.
 
-'  Ici  encore  l'auteur  fait  une  erreur  du même  genre  que  la  précédente;  il  a  écrit (_js-iJI ,  «  l'orientale.  »
+'  Ici  encore  l'auteur  fait  une  erreur  du même  genre  que  la  précédente;  il  a  écrit
+(_js-iJI ,  «  l'orientale.  »
 
 *  Ibn  Kaldoun  parle  maintenant  de  la
 rencontre  qu'il  avait  faite,  à  Yenbo,  du
 
-jurisconsulte  Abou  '1-Cacem  Mohammed, lils  d'Ibrahim  es-Saheli  et  petit-fils  d'Et-Toueïdjen.  (Voyez  Journal  asiatique  de  mars 1843,  p.  266,  note.)  Ce  docteur  y  était venu  aussi  pour  faire  le  pèlerinage  et, comme  il  se  trouvait  chargé  d'une  lettre pour  notre  auteur,  de  la  part  d'Ibn  Zemrek-,  vizir  et  secrétaire  particulier  d'Ibu el-Alimer,  roi  de  Grenade,  il  s'empressa de  la  lui  remettre.  Dans  cet  écrit,  qui  est partie  en  vers ,  partie  en  prose ,  le  vizir  rappelle à  Ibn  Khaldoun  leur  ancienne  amitié et  le  prie  de  présenter  au  sultan  Barcouc un  poëme  qu'il  avait  composé  en  l'honneur de  ce  prince  et  qui  se  trouvait  joint  à  la lettre.  Comme  les  extraits  qu'Ibn  Khaldoun nous  donne  de  cette  lettre  n'offrent  rien d'important ,  je  passe  à  la  suite  de  son  récit.
+jurisconsulte  Abou  '1-Cacem  Mohammed, lils  d'Ibrahim  es-Saheli  et  petit-fils  d'Et-
+Toueïdjen.  (Voyez  Journal  asiatique  de  mars 1843,  p.  266,  note.)  Ce  docteur  y  était venu  aussi  pour  faire  le  pèlerinage  et, comme  il  se  trouvait  chargé  d'une  lettre pour  notre  auteur,  de  la  part  d'Ibn  Zemrek-,  vizir  et  secrétaire  particulier  d'Ibu el-Alimer,  roi  de  Grenade,  il  s'empressa de  la  lui  remettre.  Dans  cet  écrit,  qui  est partie  en  vers ,  partie  en  prose ,  le  vizir  rappelle à  Ibn  Khaldoun  leur  ancienne  amitié et  le  prie  de  présenter  au  sultan  Barcouc un  poëme  qu'il  avait  composé  en  l'honneur de  ce  prince  et  qui  se  trouvait  joint  à  la lettre.  Comme  les  extraits  qu'Ibn  Khaldoun nous  donne  de  cette  lettre  n'offrent  rien d'important ,  je  passe  à  la  suite  de  son  récit.
 
 D'IBN  KHALDOUN.  lxxxih
 
@@ -1618,11 +1658,14 @@ Quand  celui-ci  eut  renoncé  à  son  entreprise,  Ibn  Khaldoun  ne  s'en ap
 
 «  Ils  le  mirent  à  leur  tète,  parfaitement  disposés  à  consentir  aux  conditions, avantageuses  ou  non,  qu'il  pourrait  obtenir  par  ses  paroles et  ses  démarches.  Ayant  paru  en  présence  de  Tîmour,  ils  se  tinrent debout,  remplis  de  frayeur  et  d'appréhension,  jusqu'à  ce  que  ce  prince daignât  calmer  leurs  inquiétudes  en  leur  permettant  de  s'asseoir.  Alors il  s'approcha  d'eux  avec  empressement,  et  passa  de  l'un  à  f autre  en souriant;  puis  il  commença  à  les  examiner  attentivement,  en  observant leur  conduite  et  en  étudiant  leurs  paroles.  Frappé  de  l'aspect d'Ibn  Khaldoun,  dont  Thabillement  différait  de  celui  de  ses  collègues *,  il  dit  :  «  Cet  homme-là  n'est  pas  de  ce  pays.  »  Ceci  amena  une conversation,  dont  nous  raconterons  les  détails  plus  loin.  L'entretien fini,  on  leur  servit  des  plats  chargés  de  viande  bouillie,  et  l'on  plaça
 
-'  Par  l'expression  malékite  d'aspect,  Ibn Arab-chah  veut  probablement  dire  qu'il avait  l'air  aussi  grave  cl  aussi  imposant  que Malek ,  l'ange  préposé  à  la  garde  de  l'enfer. Celte  expression  peut  encore  se  rendre par  les  mots  «  beau  comme  un  ange.  »
+'  Par  l'expression  malékite  d'aspect,  Ibn
+Arab-chah  veut  probablement  dire  qu'il avait  l'air  aussi  grave  cl  aussi  imposant  que
+Malek ,  l'ange  préposé  à  la  garde  de  l'enfer. Celte  expression  peut  encore  se  rendre par  les  mots  «  beau  comme  un  ange.  »
 
 ^  Asmaï  était  un  philologue  et  un  littérateur célèbre.
 
-'  L'ouvrage  d'Ibn  Arab-chah  est  écrit Prolégomènes.
+'  L'ouvrage  d'Ibn  Arab-chah  est  écrit
+Prolégomènes.
 
 en  prose  rimée  et  rempli  d'archaïsmes, de  néologismes,  de  jeux  de  mots,  d'allusions plus  ou  moins  obscures  et  d'idées souvent  Irès-bizarres.
 
@@ -1730,7 +1773,9 @@ Au  lieu  de  suivre  d'un  seul  trait  l'ordre  chronologique  des événement
 
 cari,  forme  deux  gros  volumes  in-fol.  La plus  grande  partie  de  l'ouvrage  consiste en  poëmes,  lettres  et  autres  pièces  composées par  le  vizir,  et  en  plusieurs  notices biographiques,  dans  lesquelles  l'auteur fournil  des  renseignement»  sur  les  aïeux d'Ibn  el-Khalîb,  sur  ses  amis  et  sur  ses contemporains  les  plus  distingués.  Un exemplaire  de  cet  ouvrage  se  trouve  à la  Bibliothèque  impériale,  ancien  fonds, n°*  768,  769.  L'flistoire  littéraire  et  poli-
 
-tique de  l'Espagne,  dont  M.  de  Gayangos nous  a  donné  une  traduction  abrégée,  et dont  le  texte  entier,  remplissant  plus  de 1600  pages  in-4°,  vient  d'être  publié  par les  soins  de  MM.  Dozy,  Wright,  Dugat  et Krehl ,  avait  été  composée  pour  servir  d'introduction à  la  biographie  de  Liçan  ed-Dîn.  Le  passage  relatif  à  Ibn  Khaldoun  et cité  par  El-Maccari  se  trouve  dans  le  manuscrit n°  759,  fol.  9  r°. '  Voyez  ci-après,  p.  9.
+tique de  l'Espagne,  dont  M.  de  Gayangos nous  a  donné  une  traduction  abrégée,  et dont  le  texte  entier,  remplissant  plus  de 1600  pages  in-4°,  vient  d'être  publié  par les  soins  de  MM.  Dozy,  Wright,  Dugat  et
+Krehl ,  avait  été  composée  pour  servir  d'introduction à  la  biographie  de  Liçan  ed-
+Dîn.  Le  passage  relatif  à  Ibn  Khaldoun  et cité  par  El-Maccari  se  trouve  dans  le  manuscrit n°  759,  fol.  9  r°. '  Voyez  ci-après,  p.  9.
 
 xcvi  PROLÉGOMÈNES
 
@@ -2193,7 +2238,9 @@ Ici  se  présente  une  difficulté  chronologique  :  l'émir  des croyants  (
 
 •XjftUssJi  ^^jMiJl  yUaJuJl  Ui|^  jjoi  ^]j^\  xî^  dit  yUaLJi  Lji)^  (jj\  <y^\
 
-^1  (j«JI  j!  ^jXMj\.\  jju<>\  ^jOiil,  c'est-à-dire,  «  l'émir  des  croyants, Abou  Farès  Abd  el-Azîz,  fils  de  notre  seigneur  le  sultan  Abou '1  Abbas  Ahmed,  fils  de  notre  seigneur  le  sultan  Abou  Salem
+^1  (j«JI  j!  ^jXMj\.\  jju<>\  ^jOiil,  c'est-à-dire,  «  l'émir  des  croyants,
+Abou  Farès  Abd  el-Azîz,  fils  de  notre  seigneur  le  sultan  Abou
+'1  Abbas  Ahmed,  fils  de  notre  seigneur  le  sultan  Abou  Salem
 
 D'IBN  RHALDOUN.  cix
 
@@ -2222,7 +2269,8 @@ En  composant  les  Prolégomènes,  l'auteur  avait  pour  but principal  de  t
 
 cxn  PROLÉGOMÈNES
 
-Pour  donner  une  idée  plus  satisfaisante  du  contenu  des Prolégomènes,  j'aurais  pu  reproduire  ici  l'analyse  que  M.  Silvestre  de  Sacy  en  a  publiée  dans  la  Biographie  universelle,  t.  XXI, p.  i54  et  suiv.  mais  je  puis  m'en  dispenser,  parce  que  j'ajoute à  la  lin  de  chaque  partie  de  cette  traduction  une  liste  de  chapitres avec  l'indication  des  matières  dont  les  chapitres  les  plus longs  se  composent.
+Pour  donner  une  idée  plus  satisfaisante  du  contenu  des
+Prolégomènes,  j'aurais  pu  reproduire  ici  l'analyse  que  M.  Silvestre  de  Sacy  en  a  publiée  dans  la  Biographie  universelle,  t.  XXI, p.  i54  et  suiv.  mais  je  puis  m'en  dispenser,  parce  que  j'ajoute à  la  lin  de  chaque  partie  de  cette  traduction  une  liste  de  chapitres avec  l'indication  des  matières  dont  les  chapitres  les  plus longs  se  composent.
 
 Le  style  d'Ibn  Khaldoun,  dans  les  Prolégomènes  et  dans plusieurs  chapitres  de  l'Histoire  universelle,  est  très-irrégulier, et  n'est  pas  toujours  facile  à  entendre.  Pour  dire  les  choses  les plus  simples,  l'auteur  emploie  volontiers  des  phrases  surchargées de  termes  abstraits,  entrecoupées  de  parenthèses  et  de répétitions,  et  rendues  encore  plus  obscures  par  la  difficulté qu'il  éprouvait  à  exprimer  nettement  ses  idées,  et  par  l'emploi de  pronoms  relatifs  dont  on  ne  distingue  pas  toujours  les  antécédents, à  moins  de  connaître  les  détails  du  sujet  dont  il s'occupe  ou  de  l'événement  dont  il  fait  le  récit.  Le  chapitre sur  les  rois  chrétiens  de  l'Espagne ,  si  habilement  débrouillé et  traduit  par  M.  Dozy  \  offre  un  exemple  frappant  de  cette incorrection  de  style.  Ajoutons  à  cela  que,  dans  les  phrases d'Ibn  Khaldoun,  les  règles  de  la  construction  grammaticale ne  sont  pas  toujours  observées.  Ces  derniers  défauts  paraissent former  le  caractère  distinctif  de  tous  les  ouvrages  historiques et  scientifiques  composés  par  des  natifs  de  la  Mauritanie;  ils ne  se  retrouvent  pas  aussi  souvent  chez  les  écrivains  de  l'Orient ni  chez  les  auteurs  espagnols  :  les  phrases  d'Ibn  Haiyan,  de Tortouchi  et  d'Averroès  sont  toujours  claires  et  correctes.  En dernier  lieu  j'indiquerai  la  tournure,  souvent  peu  logique,  des raisonnements  employés  par  notre  auteur.  Ses  arguments  sont diffus  et  embrouillés;  au  lieu  d'aller  directement  au  but,  ils
 
@@ -2271,10 +2319,13 @@ Voici  ce  que  dit  Abd  er-Rahman  Ibn  Mohammed  Ibn  Khaldoun ei-Hadraroi  ^
 
 Louanges  à  Dieu,  qui  possède  la  gloire  et  la  puissance,  qui  tient en  sa  main  l'empire  du  ciel  et  de  la  terre ,  qui  porte  les  noms  et  les attributs  les  plus  beaux!  (Louanges)  à  l'Etre  qui  sait  tout,  auquel  rien n'échappe  de  ce  que  manifeste  la  parole  et  de  ce  que  cache  le  si-
 
-Les  docteurs  de  la  loi  musulmane  délinissent  ainsi  le  mot  Saheb  (Compagnon)  : «Le  titre  de  Salieb  se  donne  à  tous  ceux qui ,  croyant  déjà  à  la  mission  du  Prophète , l'ont  rencontré  et  sont  morts  dans  l'islamisnae.  •  Dans  celte  définition,  011  a  préféré employer  le  verbe  qui  signifie  rencontrer, plutôt  que  celui  qui  signifie  voir,  pour  ne pas  exclure  de  la  catégorie  des  Compagnons quelques  aveugles ,  tels  que  Abou Horeîra,  Ibn  0mm  Mektoum  et  autres.
-Tout  musulman  orthodoxe  est  tenu  de Prolégomènes.
+Les  docteurs  de  la  loi  musulmane  délinissent  ainsi  le  mot  Saheb  (Compagnon)  : «Le  titre  de  Salieb  se  donne  à  tous  ceux qui ,  croyant  déjà  à  la  mission  du  Prophète , l'ont  rencontré  et  sont  morts  dans  l'islamisnae.  •  Dans  celte  définition,  011  a  préféré employer  le  verbe  qui  signifie  rencontrer, plutôt  que  celui  qui  signifie  voir,  pour  ne pas  exclure  de  la  catégorie  des  Compagnons quelques  aveugles ,  tels  que  Abou
+Horeîra,  Ibn  0mm  Mektoum  et  autres.
+Tout  musulman  orthodoxe  est  tenu  de
+Prolégomènes.
 
-montrer  une  profonde  vénération  pour  les Compagnons.  Lors  de  la  mort  de  Mohammed ,  leur  nombre  dépassait  cent  quatorze mille.  On  conserve  encore  les  notices  biographiques des  plus  illustres  d'entre  eux.
+montrer  une  profonde  vénération  pour  les
+Compagnons.  Lors  de  la  mort  de  Mohammed ,  leur  nombre  dépassait  cent  quatorze mille.  On  conserve  encore  les  notices  biographiques des  plus  illustres  d'entre  eux.
 Le  Talkîk  d'Ibn  el-Djouzi,  manuscrit  de la  Bibliothèque  impériale ,  ancien  fonds , n°  63 1 ,  renferme  une  liste  alphabétique des  principaux  Compagnons.
 
 ^  L'adjectif  ethnique  El-Hadrami  signifie membre  de  la  tribu  de  Hadramaout.
@@ -2287,7 +2338,11 @@ lence!  (Louanges)  à  l'Etre  tout-puissant  auquel  rien  ne  résiste,  rien
 Salut  et  bénédiction  sur  notre  seigneur  Mohammed,  le  prophète arabe ,  dont  le  nom  est  écrit  dans  le  Pentateuque  et  indiqué  dans  l'Evangile M  Salut  à  celui  pour  l'enfantement  duquel  l'univers  était  en travail^  avant  que  commençât  la  succession  des  samedis  et  des  dimanches, avant  l'existence  de  l'espace  qui  sépare  Zohel  de  Béhé-
 mout^!   Salut  à  celui  dont  la  véracité  a  été  attestée  par  l'araignée
 
-'  Voici  les  versels  de  la  Bible  par  lesquels, selon  les  musulmans,  est  prédite  la venue  de  Mohammed  :  «Et  ail  (Moyses)  : «  Dominus  de  Sinaï  venit,  et  de  Seir  ortus «estnobis  :  apparuit  de  monte  Pliaran.  b [Deut.  xxxiM  ,2.)  Seir,  la  chaîne  de  montagnes qui  s'élend  de  la  mer  Morte  à  la  mer Rouge,  est,  disent-ils,  la  montagne  où Jésus  reçut  du  ciel  le  saint  Evangile  ;  Pharan ,  c'est  la  Mecque  avec  les  montagnes des  alentours.  Ou  pourrait  répondre  que Pharan  est  le  désert  qui  s'étend  depuis  le mont  Sinaï  jusqu'à  la  limite  méridionale de  la  Palestine,  celle  où  les  Israélites  passèrent trente -huit  ans.  Le  second  verset est  celui-ci  :  «  Ex  Sion  species  decoris  ejus.  » {Ps.  XLix,  2.)  Selon  la  version  syriaque, le  texte  hébreu  signifie:  «  Ex  Sion  coronam ogloriosam  Deus  ostendet.  »  Or,  disentils,  la  couronne,  c'est  le  royaume  de  l'islamisme ,  et  ghriostis  est  l'équivalent  de
+'  Voici  les  versels  de  la  Bible  par  lesquels, selon  les  musulmans,  est  prédite  la venue  de  Mohammed  :  «Et  ail  (Moyses)  : «  Dominus  de  Sinaï  venit,  et  de  Seir  ortus «estnobis  :  apparuit  de  monte  Pliaran.  b
+[Deut.  xxxiM  ,2.)  Seir,  la  chaîne  de  montagnes qui  s'élend  de  la  mer  Morte  à  la  mer
+Rouge,  est,  disent-ils,  la  montagne  où
+Jésus  reçut  du  ciel  le  saint  Evangile  ;  Pharan ,  c'est  la  Mecque  avec  les  montagnes des  alentours.  Ou  pourrait  répondre  que
+Pharan  est  le  désert  qui  s'étend  depuis  le mont  Sinaï  jusqu'à  la  limite  méridionale de  la  Palestine,  celle  où  les  Israélites  passèrent trente -huit  ans.  Le  second  verset est  celui-ci  :  «  Ex  Sion  species  decoris  ejus.  » {Ps.  XLix,  2.)  Selon  la  version  syriaque, le  texte  hébreu  signifie:  «  Ex  Sion  coronam ogloriosam  Deus  ostendet.  »  Or,  disentils,  la  couronne,  c'est  le  royaume  de  l'islamisme ,  et  ghriostis  est  l'équivalent  de
 
 Mohammed  (laudatus).  Nous  lisons  dans i'Évanfjile  de  saint  Jean  (xvi,  7)  :  «  Si  enim «  non  abiero ,  Paraclelus  non  veniet  ad a  vos.  1  Les  musulmans  prétendent  que  les chrétiens  ont  altéré  le  texte  de  leurs  livres sacrés  et  que,  voulant  en  faire  disparaître tout  ce  qui  annonçait  la  mission  de  Mohammed, ils  ont  substitué  le  mot  tgapâxAj/Tos  à  •aspmXvrôs  [inclytus,  celebris) , mot  qui  est  l'équivalent  d'Ahmed  [laudedignior)  ;  or  le  Coran ,  sourate  lxi  ,  verset  6, donne  le  nom  d'Ahmed  à  Mohammed.
 
@@ -2307,7 +2362,8 @@ Passons  à  notre  sujet  :  l'histoire  est  une  de  ces  branches  de  conna
 Envisageons  l'histoire  dans  sa  forme  extérieure  :  elle  sert  à  retracer les  événements  qui  ont  marqué  le  cours  des  siècles  et  des  dynasties, et  qui  ont  eu  pour  témoins  les  générations  passées.  C'est pour  elle  que  l'on  a  cultivé  le  style  orné  et  employé  les  expressions figurées  ;  c'est  elle  qui  fait  le  charme  des  assemblées  littéraires ,  où
 
 son,  o^  (ou  oy)'  appelé  béhémout;  le poisson  est  soutenu  par  l'eau;  l'eau  par l'air;  l'air  par  les  ténèbres.  Aucun  être créé  ne  sait  ce  qui  soutient  les  ténèbres.
-Cette  indication ,  prise  dans  la  vingt-troisième section  du  Mesalek  el-Ahsar,  ouvrage composé  parChihab  ed-Dîn  Ibn  Fadl-Allah ,  a  été  reproduit  par  Damîri  dans  son Dictionnaire  zoologique,  le  (jly;^  '''^¥^1 sous  l'article  j»J'.  Il  y  revient  encore sous  l'article  (jy.  Ibn  el-Ouerdi  en  parle aussi  dans  son  Traité  de  géographie  ;  il  dit  : 0  Les  sept  terres  et  leurs  mers  sont  portées par  le  nun,  yy,  c'est-à-dire  le  haoat, caj^  (poisson),  dont  le  nom  est  béhémout.
+Cette  indication ,  prise  dans  la  vingt-troisième section  du  Mesalek  el-Ahsar,  ouvrage composé  parChihab  ed-Dîn  Ibn  Fadl-Allah ,  a  été  reproduit  par  Damîri  dans  son
+Dictionnaire  zoologique,  le  (jly;^  '''^¥^1 sous  l'article  j»J'.  Il  y  revient  encore sous  l'article  (jy.  Ibn  el-Ouerdi  en  parle aussi  dans  son  Traité  de  géographie  ;  il  dit  : 0  Les  sept  terres  et  leurs  mers  sont  portées par  le  nun,  yy,  c'est-à-dire  le  haoat, caj^  (poisson),  dont  le  nom  est  béhémout.
 Au-deïsous  du  poisson  est  placé  le  vent;
 au-dessous  du  vent,  sont  placées  les  ténèbres; au-dessous  des  ténèbres,  l'humi-
 
@@ -2334,18 +2390,24 @@ Plusieurs  écrivains  ont  rédigé  des  chroniques  très-détaillées,  ayan
 Le  nombre  de  ces  bons  auteurs  dépasse  à  peine  celui  des  doigts  de la  main,  ou  des  (trois)  voyelles  finales  qui  indiquent  l'influence  des régissants  grammaticaux.  Tels  sont  Ibn  Ishac\  Taberi^,  El-Kelbi', Mohammed  ibn  Omar  el-Ouakedi*,  Seïf  Ibn  Omar  el-Acedi^,  Mas-
 oudi'',   et  d'autres  hommes  célèbres  qui  se  sont  élevés  au-dessus  de
 
-'  Mohammed  Ibn  Ishac,  auteur  d'un recueil  de  traditions  relatives  à  Mohammed et  à  ses  expéditions  militaires  [Kitab  el-Meghazi),  mourut  à  Baghdad  vers  l'an i5o  de  l'hégire  (767deJ.  C).  Ce  fut  d'après ces  documents  qu'Ibn  Hicham  rédigea son  Siret  er-Rasoal,  ouvrage  très-important, dont  M.  Wùslenfeld  a  publié dernièrement  le  texte  entier.
+'  Mohammed  Ibn  Ishac,  auteur  d'un recueil  de  traditions  relatives  à  Mohammed et  à  ses  expéditions  militaires  [Kitab  el-
+Meghazi),  mourut  à  Baghdad  vers  l'an i5o  de  l'hégire  (767deJ.  C).  Ce  fut  d'après ces  documents  qu'Ibn  Hicham  rédigea son  Siret  er-Rasoal,  ouvrage  très-important, dont  M.  Wùslenfeld  a  publié dernièrement  le  texte  entier.
 
 '  Moliammed  Ibn  Djeiîr  et-Taberi, commentateur  du  Coran  et  auteur  d'une histoire  très-célèbre,  naquit  à  Amol  dans le  Taberistan  et  mourut  à  Baghdad,  en l'an  3io  (923  de  J.  C).
 
 ^  Abou  '1-Monder  Hicham  Ibn  Mohammed el-Kelbi,  généalogiste  et  historien des  anciens  Arabes  du  désert,  était  natif de  BLoufa.  Il  composa  un  grand  nombre de  traités  dont  nous  ne  connaissons  que les  titres.  Son  Djemhera,  ou  collection complète  de  généalogies ,  était  un  ouvrage très-eslimé.  11  mourut  vers  l'an  2o4  (819 de  J.  C).
 
 *  Mohammed  Ibn  Omar  el-Ouaked
-composa  un  grand  nombre  d'ouvrages dont  les  plus  importants  traitaient  des  ex péditions  et  conquêtes  faites  par  les  mu sulmans  après  l'établissement  du  klialifat, Né  en  l'an  i3o  (7^7  de  J.  C),  il  passa  de Médine  à  Baghdad ,  remplit  les  fonctions de  cadi  dans  cette  ville,  et  mourut  en  l'an 307  (822-23  de  J.  C).
+composa  un  grand  nombre  d'ouvrages dont  les  plus  importants  traitaient  des  ex péditions  et  conquêtes  faites  par  les  mu sulmans  après  l'établissement  du  klialifat,
+Né  en  l'an  i3o  (7^7  de  J.  C),  il  passa  de
+Médine  à  Baghdad ,  remplit  les  fonctions de  cadi  dans  cette  ville,  et  mourut  en  l'an
+307  (822-23  de  J.  C).
 
-'  Seïf  Ibn  Omar  el-Acedi  et-Temîmi composa  un  grand  ouvrage  sur  les  conquêtes des  premiers  musulmans ,  une  histoire des  révoltes  et  apostasies  des  tribus arabes ,  et  une  histoire  de  la  bataille  du Chameau.  Taberi  reproduit  très -souvent les  récits  de  cet  historien  dans  sa  grande chronique.
+'  Seïf  Ibn  Omar  el-Acedi  et-Temîmi composa  un  grand  ouvrage  sur  les  conquêtes des  premiers  musulmans ,  une  histoire des  révoltes  et  apostasies  des  tribus arabes ,  et  une  histoire  de  la  bataille  du
+Chameau.  Taberi  reproduit  très -souvent les  récits  de  cet  historien  dans  sa  grande chronique.
 
-'  Abou  '1-Hacen  Ali  el-Masoudi ,  auteur des  Prairies  d'or  [Moroudj  ed-deheb),  du Teubih  et  de  plusieurs  autres  ouvrages, mourut  en  l'an  345  (956  de  J.  C).  Les travaux  de  M.  de  Sacy,  de  M.  Qualremère,  de  M.  Reinaud ,  de  M.  Sprenger  et
+'  Abou  '1-Hacen  Ali  el-Masoudi ,  auteur des  Prairies  d'or  [Moroudj  ed-deheb),  du
+Teubih  et  de  plusieurs  autres  ouvrages, mourut  en  l'an  345  (956  de  J.  C).  Les travaux  de  M.  de  Sacy,  de  M.  Qualremère,  de  M.  Reinaud ,  de  M.  Sprenger  et
 
 6  PROLÉGOMÈNES
 
@@ -2368,11 +2430,16 @@ Ceux  qui  ont  écrit  après  eux  ne  furent  que  de  simples  imitateurs, �
 Ces  hommes  ont  tiré  de  l'histoire  des  dynasties  et  des  siècles  passés une  suite  de  récits  que  l'on  peut  regarder  comme  de  vains  simulacres dépourvus  de  substance,  comme  des  fourreaux  d'épée  auxquels on  aurait  enlevé  les  lames;  récits  dont  le  lecteur  est  en  droit de  se  méfier,  parce  qu'il  ne  peut  pas  savoir  s'ils  sont  anciens  (et authentiques)  ou  modernes  (et  controuvés).  Ce  qu'ils  rapportent,  ce
 
 '  Pour  (jU:*  »j|  1^1,  lisez  oVç^  ^^l.
-Abou-Merouan  Haiyaii  Ibn  Rhalef,  nalif de  Cordoue  et  généralement  connu  sous le  nom  d'Ibn  Haiyan,  composa  deux grands  ouvrages  sur  l'histoire  de  l'Espagne musulmane,  le  Moctabès,  en  dix volumes,  et  le  Matin,  en  soixante.  On  ne possède  en  Europe  qu'un  seul  volume  du Moctabès;  le  Matin  est  resté  inconnu.  Cet historien  mérite  bien  la  haute  réputation dont  il  a  toujours  joui.  Né  en  l'an  677 (987-88  de  J.  C),  il  mourut  en  /jGg
+Abou-Merouan  Haiyaii  Ibn  Rhalef,  nalif de  Cordoue  et  généralement  connu  sous le  nom  d'Ibn  Haiyan,  composa  deux grands  ouvrages  sur  l'histoire  de  l'Espagne musulmane,  le  Moctabès,  en  dix volumes,  et  le  Matin,  en  soixante.  On  ne possède  en  Europe  qu'un  seul  volume  du
+Moctabès;  le  Matin  est  resté  inconnu.  Cet historien  mérite  bien  la  haute  réputation dont  il  a  toujours  joui.  Né  en  l'an  677
+(987-88  de  J.  C),  il  mourut  en  /jGg
 (.076).
 
-'  Chez  les  historiens  arabes ,  le  mot Ifrtkiya  désigne  la  Mauritanie  orientale.
-La  régence  actuelle  de  Tunis ,  celle  de Tripoli  et  la  province  de  Constantine, formaient  le  royaume  de  l'Ifrîkiya ,  pendant que  le  reste  de  l'Algérie  et  les  États marocains  composaient  le  Maghreb.  — Abou-Ishac  Ibn  er-Rekîk  composa  aussi une  notice  généalogique  des  tribus  berbères. Il  mourut  postérieurement  à  l'an 34o  (952  de  J.  C).  (Voyez  le  Journal  asiatique de  septembre  i844.)
+'  Chez  les  historiens  arabes ,  le  mot
+Ifrtkiya  désigne  la  Mauritanie  orientale.
+La  régence  actuelle  de  Tunis ,  celle  de
+Tripoli  et  la  province  de  Constantine, formaient  le  royaume  de  l'Ifrîkiya ,  pendant que  le  reste  de  l'Algérie  et  les  États marocains  composaient  le  Maghreb.  —
+Abou-Ishac  Ibn  er-Rekîk  composa  aussi une  notice  généalogique  des  tribus  berbères. Il  mourut  postérieurement  à  l'an 34o  (952  de  J.  C).  (Voyez  le  Journal  asiatique de  septembre  i844.)
 
 8  PROLÉGOMÈNES
 
@@ -2521,7 +2588,9 @@ De  plus,  si  le  nombre  des  Israélites  avait  atteint  ce  chiffre,  leur 
 
 ^  La  veuve  de  Mohammed.
 
-'  Ibn-Chiliab  ez-Zohri ,  de  la  tribu  de Coreïch,  célèbre  tradilionniste  et  légiste, mourut  en  l'an  la/j  de  l'hégire  (7^2  de J.  C).  Il  comj)tait  au  nombre  des  Tubis, ayant  connu  et  fréquenté  plusieurs  des compagnons  de  Mohammed.
+'  Ibn-Chiliab  ez-Zohri ,  de  la  tribu  de
+Coreïch,  célèbre  tradilionniste  et  légiste, mourut  en  l'an  la/j  de  l'hégire  (7^2  de
+J.  C).  Il  comj)tait  au  nombre  des  Tubis, ayant  connu  et  fréquenté  plusieurs  des compagnons  de  Mohammed.
 
 '   Taberist.  Ann.  loco  laudato
 
@@ -2657,10 +2726,13 @@ de  haute  dévotion,  ou  par  des  magiciens.  On  peut  regarder  toutes ces 
 Les  interprètes  ont  adopté  ce  conte  afin  de  pouvoir  rendre  raison  de la  construction  grammaticale  suivant  laquelle  les  mots  dhat  el-eïmad servent  de  qualificatif  au  mot  Irem,  et,  comme  ils  attribuent  au  terme eïmad  le  sens  de  colonnes,  il  s'ensuivait  qu'/rem  était  un  édifice.  Cette explication  leur  fut  inspirée  par  la  leçon  qu'adopta  Ibn  ez-Zobeïr  \  et suivant  laquelle  on  prononce  Aadi  Irem,  où  l'antécédent  gouverne son  complément  au  génitif  et  ne  porte  plus  le  tenouîn  ^.  Ce  fut  alors qu'ils  adoptèrent  ces  histoires  qui  ressemblent  à  des  contes  faits à  plaisir,  à  ces  explications  attribuées  à  Sîfawaih  ^  et  que  l'on  a  mises au  nombre  des  anecdotes  divertissantes.  Du  reste,  eïmad  désigne  les poteaux  de  tentes;  si  l'on  veut  entendre,  par  ce  mot,  des  colonnes, cela  ne  serait  pas  invraisemblable,  vu  que  les  Aadites,  en  général, avaient  la  réputation  d'éleveu  beaucoup  d'édifices  et  de  colonnes,  et d'être  doués  d'une  force  prodigieuse.  Il  ne  faut  pas  supposer  que, dans  la  phrase  déjà  citée,  ce  terme  soit  employé  comme  le  nom propre  d'un  certain  édifice  situé  dans  telle  ou  telle  ville.  Si  l'on admet  que  le  premier  des  deux  noms  régit  l'autre  au  génitif,  ainsi que  cela  se  trouve  dans  la  leçon  d'Ibn  ez-Zobeïr,  il  faut  y  voir  le même  genre  de  rapport  d'annexion  qui  a  lieu  entre  le  nom  d'une  tribu et  celui  d'une  de  ses  branches,  comme  par  exemple  :  Coreïch-Kinana ,
 Elias-Moder,  Rebiah-Nizar".  Alors  on  n'a  pas   besoin  de   faire  une
 
-'  Hicham  Ibn  Oroua  Ibn  ez-Zobeïr,  célèbre traditionniste,  mourut  en  Van  iA5 (762-763  de  J.  C),  ou  en  i46.
+'  Hicham  Ibn  Oroua  Ibn  ez-Zobeïr,  célèbre traditionniste,  mourut  en  Van  iA5
+(762-763  de  J.  C),  ou  en  i46.
 
-'  Le  tenouîn  est  un  signe  qui  s'ajoute à  la  lin  des  noms  qui  ne  sont  pas  déterminés par  l'arlicle  ou  par  un  complément régi  au  génitif.  Dans  le  texte  du  Coran, on  a  adopté  la  prononciation  Aadin Iréma  avec  le  tenouîn,  et  le  sens  en  est  :
-Aad,  le  même  qu'Irem.  —  Aadi  Iréma,  la leçon  d'Ibn  ez-Zobeïr,  signifie  VAad  d'Irem.  Les  commentateurs  ne  s'accordent Prolégomènes.
+'  Le  tenouîn  est  un  signe  qui  s'ajoute à  la  lin  des  noms  qui  ne  sont  pas  déterminés par  l'arlicle  ou  par  un  complément régi  au  génitif.  Dans  le  texte  du  Coran, on  a  adopté  la  prononciation  Aadin
+Iréma  avec  le  tenouîn,  et  le  sens  en  est  :
+Aad,  le  même  qu'Irem.  —  Aadi  Iréma,  la leçon  d'Ibn  ez-Zobeïr,  signifie  VAad  d'Irem.  Les  commentateurs  ne  s'accordent
+Prolégomènes.
 
 pas  sur  la  manière  d'expliquer  le  verset.
 
@@ -2735,10 +2807,14 @@ la  cour,  en  s'emparant  de  tout  le  pouvoir  administratif.   Une  chose
 
 '  Il  faut  remplacer  Uo^  par  Le^  dans le  texte  arabe.
 
-'  Pour  *»î  Ooc,  lisez  luj  o^.  — Abou  Omar  Ahmed  Ibn  Abd  Rabbihi, (le  fils  du  serviteur  de  son  seigneur)  ou, comme  on  prononce  vulgairement,  Ibn Abd  Rabbou,  était  natif  de  Cordoue.
+'  Pour  *»î  Ooc,  lisez  luj  o^.  —
+Abou  Omar  Ahmed  Ibn  Abd  Rabbihi,
+(le  fils  du  serviteur  de  son  seigneur)  ou, comme  on  prononce  vulgairement,  Ibn
+Abd  Rabbou,  était  natif  de  Cordoue.
 Comme  philologue  et  comme  poète,  il  a oui  d'une  grande  célébrité.  Son  ouvrage
 
-le  plus  vanté  porte  le  titre  d'Icd  (Collier), et  se  compose  de  trente  chapitres,  dont chacun  traite  un  sujet  différent.  Cet  auteur mourut  en  l'an  828  (989 -gAo  de J.  C).
+le  plus  vanté  porte  le  titre  d'Icd  (Collier), et  se  compose  de  trente  chapitres,  dont chacun  traite  un  sujet  différent.  Cet  auteur mourut  en  l'an  828  (989 -gAo  de
+J.  C).
 
 '  Abou  Saîd  Abd  el-Melek  ibn  Coraïb el-Asmaï ,  célèbre  philologue  arabe  et  narrateur d'anecdotes  historiques,  mourut vers  l'an  216  (83i-832  de  J.  C).
 
@@ -2889,11 +2965,14 @@ D'IBN  KHALDOUN.
 
 l'ont  cité  avec  éloge,  et  TermidiS  dans  son  recueil  intitulé  El-Djamé,  a  rapporté  des  traditions  sur  son  autorité.  Le  hafedh^  El-Mozeni'  assure  qu'El-Bokhari,  dans  un  autre  ouvrage  que  son  recueil de  traditions,  a  cité  Yahya  parmi  ses  garants.  Or  attaquer  le  caractère de  Yahya,  c'est  attaquer  l'autorité  de  tous  ces  personnages.  Les hommes  de  mauvaises  mœurs  lui  attribuent  un  penchant  dépravé pour  les  jeunes  gens;  mais  c'est  là  un  mensonge  prononcé  à  la face  de  Dieu,  une  calomnie  dirigée  contre  les  savants*.  On  s'appuie, pour  justifier  ces  allégations,  sur  quelques  récits  apocryphes; quelques  anecdotes  invraisemblables  qui,  peut-être,  ne  sont  que  des inventions  de  ses  ennemis;  car  son  mérite  éminent  et  l'amitié  que  le khalife  lui  témoignait  l'avaient  rendu  un  objet  d'envie.  Mais  le  rang qu'il  tient  dans  la  science  et  dans  la  religion  doit  le  mettre  au-dessus de  pareilles  inculpations.  Ibn  Hanbel,  ayant  entendu  parler  des soupçons  dont  Yahya  était  l'objet,  s'écria  :  «  Grand  Dieu!  grand  Dieu! qui  a  pu  dire  cela?  »  Puis  il  y  opposa  un  démenti  formel  et  s'étendit en  éloges  sur  Yahya.  Le  cadi  IsmaïP,  à  qui  l'on  rapporta  des  propos qui  se  tenaient  relativement  au  même  personnage,  s'exprima  ainsi  : «  A  Dieu  ne  plaise  que  l'honneur  d'un  pareil  homme  soit  flétri  par les  mensonges  d'un  scélérat  ou  d'un  envieux!  »  Puis  il  ajouta''  : «  Yahya  Ibn  Akthem  était  trop  pur  devant  Dieu  pour  être  coupable de  ces  penchants  infâmes  dont  on  l'accuse.  Je  connaissais  ses  senti-
 
-'  Abou  Eïça  Mohammed  et-Termidi, auteur  d'un  des  six  grands  recueils  de  traditions, mourut  en  l'an  379  (892-893  de J.  C).
+'  Abou  Eïça  Mohammed  et-Termidi, auteur  d'un  des  six  grands  recueils  de  traditions, mourut  en  l'an  379  (892-893  de
+J.  C).
 
 '  Hafedh  signifie  gardien,  qui  retient  en sa  mémoire.  On  donnait  ce  titre  aux  docteurs qui  savaient  par  cœur  un  grand nombre  de  traditions ,  et  qui  pouvaient désigner  nominativement  tous  les  individus de  la  série  par  laquelle  chaque  tradition avait  passé  avant  d'arriver  jusqu'à eux.  Celui  qui  savait  le  Coran  par  cœur recevait  aussi  le  titre  de  hafedh.
 
-'  Ismaîl  el-Mozeni ,  disciple  de  l'imam Es-Chafeï,  et  auteur  de  plusieurs  ouvrages relatifs  à  la  jurisprudence  et  aux  traditions, mourut  en  l'an  264  (877-878  de J.  C).
+'  Ismaîl  el-Mozeni ,  disciple  de  l'imam
+Es-Chafeï,  et  auteur  de  plusieurs  ouvrages relatifs  à  la  jurisprudence  et  aux  traditions, mourut  en  l'an  264  (877-878  de
+J.  C).
 
 *  En  arabe  les  aîéma.  Chez  les  musul-
 mans la  science  par  excellence  est  celle  de la  religion.
@@ -3057,7 +3136,8 @@ D'IBN  KHALDOUN.
 
 (chef  jurisconsulte)  des  Chiites  de  Baghdad ,  et  plusieurs  autres  notables de  cette  ville.  Cela  eut  lieu  en  séance  solennelle,  l'an  4o2  (loi  i de  J.  C),  sous  le  règne  d'El-Cader.  Leur  déposition  n'était  basée que  sur  des  ouï-dire  et  sur  l'opinion  publique  qui  régnait  dans  cette ville,  opinion  dont  les  soutiens  les  plus  nombreux  étaient  les  serviteurs de  la  dynastie  abbacide,  tous  intéressés  à  repousser  cette  généalogie. Les  historiens  rapportèrent  cette  déclaration  telle  qu'ils  l'avaient entendue  ou  apprise ,  sans  se  douter  qu'elle  était  tout  à  fait  contraire à  la  vérité.  Les  dépêches  concernant  Obeïd-Allah ,  que  le  khalife  El-Motadhed  adressa  à  l'émir  aghlebide  qui  commandait  à  Cairouan  et au  prince  midraride  qui  régnait  à  Sidjilmessa,  sont  un  témoignage  P.  34. irrécusable,  une  preuve  manifeste  que  la  généalogie  des  Obeïdites était  parfaitement  authentique  ^  Au  reste,  El-Motadhed  s'était  toujours montré  plus  empressé  que  personne  à  rabaisser  les  prétentions de  ceux  qui  se  donnaient  pour  descendants  du  Prophète.  D'ailleurs l'empire  et  le  sultanat  sont  comme  un  marché  public,  où  tout  le monde  apporte  ses  denrées  en  fait  de  sciences  et  d'arts;  on  s'y  rend dans  l'espoir  de  ramasser  quelques  faveurs  du  pouvoir;  on  y  apporte de  toute  part  des  anecdotes  et  des  histoires^,  car  ce  qui  est  bien  reçu à  la  cour  est  bien  reçu  par  le  public.  Si  le  gouvernement  voulait  agir avec  franchise,  éviter  la  partialité,  renoncer  à  ia  corruption  et  à  la
 
-'  El-Macrîzi  a  copié  el  remanié,  dans sa  Description  toporjraphiqae  du  Caire,  le texte  de  la  défense  des  Fatemides  rédigée par  Ibn  Khaldoun.  Voici  de  quelle  manière il  explique  la  pensée  de  notre  auteur, au  sujet  des  dépèches  expédiées  par  le khalife  de  Baghdad  à  l'émir  aghlebide  qui gouvernait  l'Ifrîkiya  et  au  prince  midraride qui  commandait  à  Sidjilmessa.  «  Si Motadhed  avait  cru  qu'Obeïd-Ailah  ne  fût point  de  la  race  d'Ali,  il  n'aurait  point écrit  aux  deux  personnages  que  je  viens de  nommer  pour  le  faire  arrêter;  car  dans ces  temps- là  les  hommes  ne  s'attachaient
+'  El-Macrîzi  a  copié  el  remanié,  dans sa  Description  toporjraphiqae  du  Caire,  le texte  de  la  défense  des  Fatemides  rédigée par  Ibn  Khaldoun.  Voici  de  quelle  manière il  explique  la  pensée  de  notre  auteur, au  sujet  des  dépèches  expédiées  par  le khalife  de  Baghdad  à  l'émir  aghlebide  qui gouvernait  l'Ifrîkiya  et  au  prince  midraride qui  commandait  à  Sidjilmessa.  «  Si
+Motadhed  avait  cru  qu'Obeïd-Ailah  ne  fût point  de  la  race  d'Ali,  il  n'aurait  point écrit  aux  deux  personnages  que  je  viens de  nommer  pour  le  faire  arrêter;  car  dans ces  temps- là  les  hommes  ne  s'attachaient
 
 point  au  parti  d'un  imposteur;  ils  ne  lui prêtaient  aucunement  obéissance,  et  ils  ne suivaient  que  des  personnages  vraiment descendants  d'Ali.  Or  Motadhed  conçut des  craintes  au  sujet  d'Obeïd-Allah;  et certes ,  s'il  l'eût  regardé  comme  un  imposteur, il  n'aurait  fait  aucune  attention  à lui.  »  {Chrestom.  ar.  de  M.  deSacy,  a'  éd. t.  II,  p.  91.)  El-Macrîzi  ne  s'est  pas  aperçu de  l'anachronisme  commis  par  Ibn  Khaldoun. (Voyez  ci-devant,  p.  4o,  note  4.) ^  Littéral.  «  on  y  cherche  les  épaves  du gouvernement;  on  y  pousse  des  caravanes d'histoires  el  d'anecdotes.  »
 
@@ -3395,7 +3475,8 @@ PROLÉGOMÈNES
 
 kaf,  puis  j'y  ajoute  en  bas  le  point  distinctif  du  djîm,  ou  bien,  j'y mets  en  haut  le  point,  soit  seul,  soit  double,  qui  sert  à  faire  reconnaître le  ca/ guttural  (ci  (^y.  De  cette  manière,  j'indique  que  la  lettre en  question  tient  le  milieu  entre  le  kafei  le  djim,  ou  bien  entre  le  kaf et  le  caf.  Le  gaf  se  rencontre  très-fréquemment  dans  la  langue  berbère^. Quant  aux  autres  lettres  du  même  genre,  je  suis  une  marche analogue  :  pour  représenter  celle  qui  tient  le  milieu  entre  deux  lettres de  notre  langue,  je  combine  ces  deux  lettres  ensemble,  et,  de  cette manière,  je  fais  entendre  au  lecteur  qu'il  doit  adopter,  dans  la  prononciation, un  son  intermédiaire.  Voilà  ce  que  j'ai  voulu  indiquer.  Si  je m'étais  borné  à  désigner  chaque  son  étranger  par  l'une  ou  par  l'autre des  deux  lettres  qui,  dans  notre  langue,  s'en  rapprochent  le  plus', j'en  aurais  changé  la  prononciation  en  celle  d'une  lettre  propre  à  notre langue,  et  altéré,  de  cette  manière,  le  son  étranger.  Le  lecteur  voudra bien  faire  attention  à  nos  observations.
 
-dynastie  des  Zîrides.  On  trouve  une  notice détaillée  de  cette  famille  dans  l'Histoire  des Berbers,  t.  H  de  la  traduction.
+dynastie  des  Zîrides.  On  trouve  une  notice détaillée  de  cette  famille  dans  l'Histoire  des
+Berbers,  t.  H  de  la  traduction.
 
 '  En  Orient  et  en  Egypte,  le  eo/" guttural porte  deux  points;  en  Mauritanie, il  n'en porte  qu'un  seul.
 
@@ -3433,7 +3514,8 @@ La  quatrième  cause  des  erreurs ,  c'est  la  facilité  de  l'esprit  humai
 Comme  cinquième  cause,  nous  pouvons  indiquer  l'ignorance  des rapports  qui  existent  entre  les  événements  et  les  circonstances  qui les  accompagnent.  Cela  se  remarque  chez  les  historiens,  lorsque  les détails  d'un  récit  ont  subi  des  remaniements  et  des  altérations.  Ils racontent  les  événements  tels  qu'ils  les  ont  compris,  mais  leurs  renseignements ont  éprouvé  des  modifications  qui  en  altèrent  fexactitude.
 
 '  Pour  remplir  les  fondions  de  témoin , on  doit  être  d'une  intégrité  bien  reconnue et  s'acquitter  fidèlement  des  devoirs  de  la religion.  Dans  le  cas  où  le  cadi  soupçonne la  moralité  de  l'individu  qui  vient  servir de  témoin  ou  déposer  en  justice,  il  fait prendre  secrètement  les  renseignements dont  il  a  besoin  pour  éclaircir  ses  doutes.
-Si  le  résultat  de  cette  espèce  d'enquête  est favorable,  le  cadi  déclare  que  le  témoin est  intègre  :  le  terme  arabe  est  tâdtl  {justi-Jîcatio)  ;  dans  le  cas  contraire,  il  refuse d'admettre  le  témoignage  de  cette  per-
+Si  le  résultat  de  cette  espèce  d'enquête  est favorable,  le  cadi  déclare  que  le  témoin est  intègre  :  le  terme  arabe  est  tâdtl  {justi-
+Jîcatio)  ;  dans  le  cas  contraire,  il  refuse d'admettre  le  témoignage  de  cette  per-
 sonne, à  laquelle   il  imprime  ainsi   une
 
 sorte  de  flétrissure,  en  arabe  ledjrtk  {improbatio).  Ce  dernier  terme  signifie  plus exactement  blesser,  puis,  dans  le  sens figuré,  blesser  un  homme  dans  sa  répatation.
@@ -3573,7 +3655,8 @@ P.  66.  Le  cadi  Tortouchi^  a  tourné  autour  de  ce  sujet  dans  le  Sira
 Mais  le  gibier  auquel  il  visait  lui  échappa,  il  ne  l'atteignit  pas  au flanc  ;  et  les  questions  restèrent  sans  preuves  et  sans  éclaircissements.
 Il  se  contenta  de  consacrer  à  chaque  question  un  chapitre  particulier, puis  il  y  entassa  beaucoup  d'anecdotes  et  d'histoires,  rapporta  diverses paroles  attribuées  aux  sages  de  la  Perse,  tels  queBuzurdjmiher et  le  Moubedan,  ainsi  qu'aux  philosophes  de  l'Inde,  et  ajouta  plusieurs maximes  attribuées  à  Daniel,  à  Hermès  et  à  d'autres  grands hommes.  Mais  il  ne  parvint  pas  à  lever  le  voile  qui  couvrait  la  vérité , ni  à  dissiper,  par  des  arguments  puisés  dans  la  nature  des  choses,  les
 
-'  Abd  Allah  Ibn  el-Mocaffà ,  Tauteur  de la  traduction  arabe  des  fables  de  Bidpaï , fut  employé  dans  les  bureaux  du  gouvernement abbacidc  comme  secrétaire  rédac teur.  Il  fut  mis  à  mort,  vers  l'an  iSg (756-767  de  J.  C),  par  l'ordre  du  khalife El-Mansonr.
+'  Abd  Allah  Ibn  el-Mocaffà ,  Tauteur  de la  traduction  arabe  des  fables  de  Bidpaï , fut  employé  dans  les  bureaux  du  gouvernement abbacidc  comme  secrétaire  rédac teur.  Il  fut  mis  à  mort,  vers  l'an  iSg
+(756-767  de  J.  C),  par  l'ordre  du  khalife El-Mansonr.
 
 *  A  bon  Bekr  Mohammed  el-Tortouchi
 naquit  à  Torlose  en  Espagne ,  vers  l'an 45 1  (  loSg  de  J.  C).  Il  voyagea  en  Orient, fit  le  pèlerinage  et  mourut  à  Alexandrie, en  5ao  (  1 136  de  J.  C).  Son  ouvrage,  le
@@ -3593,7 +3676,8 @@ Nous  allons  maintenant  exposer  dans  ce  premier  livre  tout  ce  qui arriv
 
 '  L'auteur  a  dû  écrire  :   o  Jo  |V_«,  U^c
 
-ojA^  J^-^i^^  ^-^■^^'^)  "  Qui  nous  apprit  l'âge de  son  chameau  et  qui  nous  lit  le  Djoheïna  de  son  histoire.  »  La  première  de ces  expressions  esl  expliquée  dans  le  commentaire des  Séances  de  Hartri,  édition  de M.  de  Sacy,  page  Af.  Par  la  seconde, l'auteur  veut  rappeler  le  proverbe  :  tX^c ^^AftJf  yji  JUA^  «les  nouvelles  certaines
+ojA^  J^-^i^^  ^-^■^^'^)  "  Qui  nous  apprit  l'âge de  son  chameau  et  qui  nous  lit  le  Djoheïna  de  son  histoire.  »  La  première  de ces  expressions  esl  expliquée  dans  le  commentaire des  Séances  de  Hartri,  édition  de
+M.  de  Sacy,  page  Af.  Par  la  seconde, l'auteur  veut  rappeler  le  proverbe  :  tX^c ^^AftJf  yji  JUA^  «les  nouvelles  certaines
 
 se  trouvent  chez  Djolieïna.  «  Dans  les  manuscrits des  Piolégomènes,  les  mots  ,j-w aS!)  ont  été  altérés  de  toutes  les  manières par  les  copistes.  Dans  l'édition  de  Bbulac, le  mot  ^^  est  remplacé  par  le  mot  ^^ , ce  qui  n'offre  aucun  sens.
 
@@ -3799,7 +3883,8 @@ têtes  humaines  et  qui  poussaient  des  cri* de  ouMC-ouac.  On  croit  pouv
 
 '  £Z-^ Ma/" signifie,  en  arabe,  les  collines de  sable.  Ce  mot  désigne  ici  le  vaste désert  qui  occupe  la  partie  sud-est  de  la presqu'île  arabique.
 
-'  M.  Quatremère  a  démontré  que  les Bedja  étaient  le  même  peuple  que  les  anciens Blemmyes.  (Voyez  ses  Mémoires  sur l'Egypte,  t.  Il,  p.  127.)
+'  M.  Quatremère  a  démontré  que  les
+Bedja  étaient  le  même  peuple  que  les  anciens Blemmyes.  (Voyez  ses  Mémoires  sur l'Egypte,  t.  Il,  p.  127.)
 
 96  PROLÉGOMÈNES
 
@@ -3903,14 +3988,16 @@ A  mesure  que  le  pôle^  du  nord  s'élève,  le  signe  septentrional  qui 
 
 Lorsque  l'élévation  du  pôle  dépasse  vingt-quatre  degrés,  le  soleil (étant  dans  le  signe  du  Capricorne)  s'éloigne  encore  plus  du  zénith;
 
-'  L'auteur  emploie  ici  le  terme  J>-*l OAJU-tf,  c'est-à-dire,  les  gens  qui  dressent les  calendriers  servant  à  indiquer  les heures  de  la  prière.
+'  L'auteur  emploie  ici  le  terme  J>-*l
+OAJU-tf,  c'est-à-dire,  les  gens  qui  dressent les  calendriers  servant  à  indiquer  les heures  de  la  prière.
 
 *  Quand  les  signes  septentrionaux  sont
 au-dessus  de  l'horizon  ,  les  signes  méridionaux sont  au-dessou.s ;  aussi,  à  mesure que  le  commencement  du  Cancer  s'approche du  zénith ,  le  commencement  du
 
 Capricorne  s'éloigne  de  l'horizon  vers  le nadir.
 
-'  Tous  les  manuscrits  portent  ^j— »Vl Il  l'horizon.  »  Cette  leçon  ne  vaut  rien  ;  il faut  lire  i_>JaJiJl.
+'  Tous  les  manuscrits  portent  ^j— »Vl
+Il  l'horizon.  »  Cette  leçon  ne  vaut  rien  ;  il faut  lire  i_>JaJiJl.
 
 '  Les  derniers  mots  de  cette  phrase  sont tout  à  fait  inutiles  ;  que  l'équateur  soif  perpendiculaire à  l'horizon  ou  non,  la  déclinaison du  signe  reste  invariable.
 
@@ -3957,10 +4044,13 @@ DESCRIPTION  DÉTAILLÉE  DU  PLANISPHÈRE  TERRESTRE'.
 '  L'auteur  a  remanié  ce  chapitre  en  y faisant  des  additions  et  des  changements.
 La  première  rédaction  nous  est  offerte  par les  manuscrits  de  la  Bibliothèque  impériale, suppl.  n"  7^2^61  n°  742^  L'édition de  Boulac  reproduit  la  seconde  rédaction; celle  de  Paris  fournit  la  troisième ,  qui  est beaucoup  plus  détaillée  que  les  précédentes ,  mais  elle  offre  plusieurs  fautes graves  dont  on  peut  attribuer  les  unes  à l'auteur  lui-même,  et  les  autres  à  son  copiste. Nous  avons  mis  entre  des  crochets  [  ] les  paragraphes  additionnels  qui  appartiennent à  la  troisième  rédaction.  Nous  en ferons  de  même  pour  tous  les  autres  chapitres qui  ont  reçu  des  additions.
 
-^  Dans  les  sept  chapitres  qui  vont  suivre , Ibn  Khaldoun  ne  fait  que  reproduire  des indications  fournies  par  l'ouvrage  d'Idrîci.
-On  sait  que  ce  géographe  partagea  le  quart habitable  de  la  terre  en  sept  climats ,  et chaque  climat  en  dix  sections.  Un  exemplaire de  sa  Géographie ,  conservé  dans  la Bibliothèque  impériale  (suppl.  ar.  n°  892) , renferme  soixante-neuf  cartes  représentant chacune  une  section  de  climat.  Chaque carte  forme  un  parallélogramme  d'environ trente-deux  centimètres  de  long  sur  dix-
+^  Dans  les  sept  chapitres  qui  vont  suivre ,
+Ibn  Khaldoun  ne  fait  que  reproduire  des indications  fournies  par  l'ouvrage  d'Idrîci.
+On  sait  que  ce  géographe  partagea  le  quart habitable  de  la  terre  en  sept  climats ,  et chaque  climat  en  dix  sections.  Un  exemplaire de  sa  Géographie ,  conservé  dans  la
+Bibliothèque  impériale  (suppl.  ar.  n°  892) , renferme  soixante-neuf  cartes  représentant chacune  une  section  de  climat.  Chaque carte  forme  un  parallélogramme  d'environ trente-deux  centimètres  de  long  sur  dix-
 
-huit  de  large.  Le  sud  se  trouve  en  haut, le  nord  en  bas,  l'orient  à  gauche  et  l'occident à  droite  ;  aussi  en  décrivant  ces  caries on  peut  désigner  les  localités  situées  au sud  comme  supérieures,  et  celles  qui  sont au  nord  comme  inférieures.  C'est  ce  qu'a fait  Ibn  Khaldoun,  qui  s'est  borné,  en général,  à  décrire  chaque  carte  ou  section de  climat.  Ses  notices  sont  incomplètes et  peu  claires;  pour  les  bien  comprendre, il  faudrait  avoir  ces  cartes  sous les  yeux.  M.  Jomard  en  a  fait  tirer  des copies  elles  a  rassemblées  sur  une  grande feuille,  dont  la  publication  est  très-désirée.  On  posséderait  alors  un  secours  indispensable pour  l'intelligence  de  la  description des  sept  climats  donnée  par  Ibn Khaldoun.  Sur  ces  cartes ,  les  contours  des côtes  sont  étrangement  défigurés,  et  leur orientation ,  ainsi  que  les  positions  relatives des  lieux,  est  rarement  exacte.  L'Espagne est  placée  presque  à  l'ouest  de  la  France  ; les  Pyrénées  se  dirigent  du  nord  au  sud, depuis  Bayonne  jusqu'au  midi  de  Barcelone; l'Italie  s'étend  de  l'ouest  à  l'est, ayant  au  nord  les  côtes  de  la  Dalmalie.
+huit  de  large.  Le  sud  se  trouve  en  haut, le  nord  en  bas,  l'orient  à  gauche  et  l'occident à  droite  ;  aussi  en  décrivant  ces  caries on  peut  désigner  les  localités  situées  au sud  comme  supérieures,  et  celles  qui  sont au  nord  comme  inférieures.  C'est  ce  qu'a fait  Ibn  Khaldoun,  qui  s'est  borné,  en général,  à  décrire  chaque  carte  ou  section de  climat.  Ses  notices  sont  incomplètes et  peu  claires;  pour  les  bien  comprendre, il  faudrait  avoir  ces  cartes  sous les  yeux.  M.  Jomard  en  a  fait  tirer  des copies  elles  a  rassemblées  sur  une  grande feuille,  dont  la  publication  est  très-désirée.  On  posséderait  alors  un  secours  indispensable pour  l'intelligence  de  la  description des  sept  climats  donnée  par  Ibn
+Khaldoun.  Sur  ces  cartes ,  les  contours  des côtes  sont  étrangement  défigurés,  et  leur orientation ,  ainsi  que  les  positions  relatives des  lieux,  est  rarement  exacte.  L'Espagne est  placée  presque  à  l'ouest  de  la  France  ; les  Pyrénées  se  dirigent  du  nord  au  sud, depuis  Bayonne  jusqu'au  midi  de  Barcelone; l'Italie  s'étend  de  l'ouest  à  l'est, ayant  au  nord  les  côtes  de  la  Dalmalie.
 Les  autres  pays  sont  également  mal  représentés.
 
 D'IBN  KHALDOUN.  107
@@ -4037,10 +4127,19 @@ Selon  Abou-Djâfer  el-Khazeni\  un  des  plus  grands  maîti-es  dans cette  
 
 Voilà  ce  que  j'ai    pu  recueillir  touchant   les   opinions  diverses
 
-'  Abou-Djâfer  el-Kl»zeni,  appelé  aussi El-Khazen,  était  d'origine  persane.  Il  se distingua  comme  arithméticien,  ingénieur, mathématicien  et  astronome.  Parmi  les ouvrages  qu'il  composa ,  on  cite  un traité  d'algèbre,  un  autre  sur  certains instruments  astronomiques,  cyVVl  >_>;o iyiVciJf  iAAjJl,des  tables  astronomiques intitulées  ^Lo  .a  ff  ^;,  un  traité  sur  des problèmes  numériques,  et  un  autre  sur l'application  des  sections  coniques  à  la  solution du  problème  posé  par  Archimède dans  la  quatrième  proposition  du  second livre  de  son  traité  de  la  sphère  et  du  cylindre. [V o-jQzY Algèbre  d'Omar  Alkhayyami , traduite  par  M.  Wœpcke,  pages  2  et  3.)
+'  Abou-Djâfer  el-Kl»zeni,  appelé  aussi
+El-Khazen,  était  d'origine  persane.  Il  se distingua  comme  arithméticien,  ingénieur, mathématicien  et  astronome.  Parmi  les ouvrages  qu'il  composa ,  on  cite  un traité  d'algèbre,  un  autre  sur  certains instruments  astronomiques,  cyVVl  >_>;o iyiVciJf  iAAjJl,des  tables  astronomiques intitulées  ^Lo  .a  ff  ^;,  un  traité  sur  des problèmes  numériques,  et  un  autre  sur l'application  des  sections  coniques  à  la  solution du  problème  posé  par  Archimède dans  la  quatrième  proposition  du  second livre  de  son  traité  de  la  sphère  et  du  cylindre. [V o-jQzY Algèbre  d'Omar  Alkhayyami , traduite  par  M.  Wœpcke,  pages  2  et  3.)
 On  connaît  de  lui  un  ouvrage  Irès-remarquable ,  intitulé  Mizan  el-Hikma  (  Balance philosophique) ,  dans  lequel  il  décrit  une balance  hydrostatique  qu'il  avait  inventée pour  déterminer  la  gravité  spécifique  de
 
-toutes  les  substances.  Il  nous  apprend  qu'il composa  le  Mizan  en  l'an  5 1  .^  (  1 1 2 1  de J.  C.) ,  afin  d'en  faire  hommage  au  sultan seldjoukide  Sendjar  Ibn  Malek-Chah  Ibn Alp-Arslan.  M.  le  chevalier  Rhanikoff, consul  général  de  Russie  à  Tebrîz,  en Perse,  vient  de  faire  publier,  dans  le sixième  volume  d\i  Journal  of  the  American Oriental  Society,  une  analyse  et  de  nombreux extraits  du  Mizan  d'El-Khazen.  Il ne  faut  pas  confondre  El-Khazen  avec  Alhazen ,  auteur  d'un  traité  d'optique  dont la  traduction  fut  publiée  à  Bàle  en  1  672  , I  vol.  in-fol.  Celui-ci  se  nommait  El-Hacen Ibn  el-Mohassen  Ibn  el-Heithem,  ou,  d'après le  système  de  transcription  suivi  par le  traducteur,  Alhazen,  films  Alltuyzen (lis.  Alhayzem).  L'auteur  du  Tabecat  el-Hokema  nous  apprend  qu'il  écrivit  un de  ses  ouvrages  en  l'an  ZjSa  (loio-io/ii de  J.  C).
+toutes  les  substances.  Il  nous  apprend  qu'il composa  le  Mizan  en  l'an  5 1  .^  (  1 1 2 1  de
+J.  C.) ,  afin  d'en  faire  hommage  au  sultan seldjoukide  Sendjar  Ibn  Malek-Chah  Ibn
+Alp-Arslan.  M.  le  chevalier  Rhanikoff, consul  général  de  Russie  à  Tebrîz,  en
+Perse,  vient  de  faire  publier,  dans  le sixième  volume  d\i  Journal  of  the  American
+Oriental  Society,  une  analyse  et  de  nombreux extraits  du  Mizan  d'El-Khazen.  Il ne  faut  pas  confondre  El-Khazen  avec  Alhazen ,  auteur  d'un  traité  d'optique  dont la  traduction  fut  publiée  à  Bàle  en  1  672  ,
+I  vol.  in-fol.  Celui-ci  se  nommait  El-Hacen
+Ibn  el-Mohassen  Ibn  el-Heithem,  ou,  d'après le  système  de  transcription  suivi  par le  traducteur,  Alhazen,  films  Alltuyzen
+(lis.  Alhayzem).  L'auteur  du  Tabecat  el-
+Hokema  nous  apprend  qu'il  écrivit  un de  ses  ouvrages  en  l'an  ZjSa  (loio-io/ii de  J.  C).
 
 112  PROLÉGOMÈNES
 
@@ -4052,7 +4151,8 @@ LE  PREMIER  CLIMAT.
 
 Ce  climat  a,  du  côté  de  l'occident,  les  îles  Éternelles  (Fortunées)'',
 
-'  Le  géographe  Idrîci  descendait  des Idricides  de  la  famille  de  Hammoud,  qui régnèrent  en  Espagne  après  les  Omeïades.
+'  Le  géographe  Idrîci  descendait  des
+Idricides  de  la  famille  de  Hammoud,  qui régnèrent  en  Espagne  après  les  Omeïades.
 
 '  Idrîci  termina  son  travail  dans  le mois  de  choual  5A8  ,  ce  qui  correspond  au commencement  de  janvier  11 54  de  J.  C.
 
@@ -4060,11 +4160,13 @@ Ce  climat  a,  du  côté  de  l'occident,  les  îles  Éternelles  (Fortunée
 
 '  Abou'l-Cacem  Mohammed  Ibn  Haucal,  appelé  aussi  El-Haucali,  célèbre  géo-
 
-graphe ,  mourut  postérieurement  à  l'année 366  (976  de  J.  C).  (Voy.  la  traduction de  la  Géographie  d'Abou'lféda,  par  M.  Reinaud,  introduction,  p.  Lxxxii  et  suiv.)
+graphe ,  mourut  postérieurement  à  l'année
+366  (976  de  J.  C).  (Voy.  la  traduction de  la  Géographie  d'Abou'lféda,  par  M.  Reinaud,  introduction,  p.  Lxxxii  et  suiv.)
 
 '  Jusqu'à  présent  on  n'a  aucun  renseignement sur  ce  géographe.  Son  ouvrage est  cité  par  Idrîci  et  Cazouîni.
 
-°  C'est  probablement  l'Ishac  Ibn  el-Hacen  el-Kh»zeni  dont  il  est  question  cidevant,  page  107.  (Voy.  la  Géographie  d' Idrîci, traduction  française,  1. 1,  p.  xix.}
+°  C'est  probablement  l'Ishac  Ibn  el-
+Hacen  el-Kh»zeni  dont  il  est  question  cidevant,  page  107.  (Voy.  la  Géographie  d' Idrîci, traduction  française,  1. 1,  p.  xix.}
 
 '  Ibn  Khaldoun  s'accorde  avec  les  géo-
 
@@ -4076,7 +4178,8 @@ adoptées  par  Ptolémée  comme  point  de  départ  d'où  il  compte  les lo
 
 C'est  par  hasard  seulement  qu'on  arrive  aux  îles  Eternelles,  car on  ne  s'y  rend  jamais  exprès.  En  effet,  les  vaisseaux  qui  naviguent sur  la  mer  ne  peuvent  marcher  qu'à  l'aide  des  vents,  et  les  marins ont  besoin  de  connaître  les  points  d'où  chaque  vent  souffle  et  de savoir  en  quel  pays  on  peut  arriver  lorsqu'on  suit  directement  le cours  de  ce  vent.  Si  le  vent  est  variable,  et  si  l'on  sait  où  l'on  doit arriver  en  suivant  la  ligne  droite,  on  oiiente  les  voiles  selon  chaque courant  d'air,  leur  donnant  l'inclinaison  nécessaire  pour  faire  marcher
 
-graphes  El-Bekri  et  Ibn  Saîd ,  en  écrivant c^jLJUI  ^  fyii ,  au  lieu  de  tatoJUI  _^  1^, orthographe  d'Abou'lféda  et  d'autres  géographes arabes.  Le  premier  nom,  traduit à  la  letlre,  signifie  «les  îles  les  femmes immortelles,  »  ce  qui  n'offre  aucun  sens; le  second  peut  se  rendre  par  «  les  îles  des femmes  immorlelles.  »  Pour  dire  «  les  îles Prolégomënes.
+graphes  El-Bekri  et  Ibn  Saîd ,  en  écrivant c^jLJUI  ^  fyii ,  au  lieu  de  tatoJUI  _^  1^, orthographe  d'Abou'lféda  et  d'autres  géographes arabes.  Le  premier  nom,  traduit à  la  letlre,  signifie  «les  îles  les  femmes immortelles,  »  ce  qui  n'offre  aucun  sens; le  second  peut  se  rendre  par  «  les  îles  des femmes  immorlelles.  »  Pour  dire  «  les  îles
+Prolégomënes.
 
 éternelles ,  »  il  faudrait  employer  la  forme
 
@@ -4108,7 +4211,8 @@ est  la  contrée  des  Lemtouna  et  de  tous  les  autres  peuples  qui  ont  
 
 On  dit  qu'il  y  avait  à  Ghana  un  empire  dont  les  souverains  appartenaient à  la  famille  d'Ali  (gendre  de  Mohammed)  et  formaient  la dynastie  des  enfants  de  Saleh.  Selon  Idrîci^,  Saleh  était  fds  d'Abd-
 
-'  Les  Touaregs  et  tous  les  autres  peuples berbers  qui  habitent  le  grand  désert portent  encore  aujourd'hui  un  voile  noir sur  la  figure  et  ne  le  quittent  jamais.  El-Bekri  en  parle  dans  sa  Description  de l'Afrique,  p.  873  du  tirage  à  part  de  la traduction  française,  et  les  voyageur»  modernes donnent  de  nombreux  détails  sur cette  habitude.
+'  Les  Touaregs  et  tous  les  autres  peuples berbers  qui  habitent  le  grand  désert portent  encore  aujourd'hui  un  voile  noir sur  la  figure  et  ne  le  quittent  jamais.  El-
+Bekri  en  parle  dans  sa  Description  de l'Afrique,  p.  873  du  tirage  à  part  de  la traduction  française,  et  les  voyageur»  modernes donnent  de  nombreux  détails  sur cette  habitude.
 
 '  Voy.  le  Negroland  de  Cooley,  p.  1 1 4 , et  le  Voyage  du  docteur  Barlh.
 
@@ -4116,7 +4220,8 @@ On  dit  qu'il  y  avait  à  Ghana  un  empire  dont  les  souverains  apparten
 
 ceints  de  murs  et  entourés  de  plantations de  palmiers  ;  ils  se  trouvent  dans  la  partie du  grand  désert  qui  avoisine  la  frontière méridionale  de  l'Algérie.
 
-'  Ttgourarîn  est  le  pluriel  berber  de Tlgourart,  diminutif  de  Gourura.  Cette bourgade  est  située  dans  la  partie  nordest  de  l'oasis  de  Touat.
+'  Ttgourarîn  est  le  pluriel  berber  de
+Tlgourart,  diminutif  de  Gourura.  Cette bourgade  est  située  dans  la  partie  nordest  de  l'oasis  de  Touat.
 
 '  L'auteur  a  écrit  Ouergîan.  Ce  mot  est le  pluriel  berber  de  Ouergla,  nom  que  l'on prononce  aussi  Ourgla.
 
@@ -4132,7 +4237,8 @@ Allah,  fils  de  Hacen,  fils  d'El-Hacen  (fils  d'Ali);  mais  on  ne  conna�
 
 A  forient  de  cette  contrée ,  et  dans  la  troisième  section  du  premier climat,  est  la  ville  de  Gogo^,  située  sur  un  fleuve  qui  prend  sa  source dans  une  des  montagnes  de  ce  pays,  et  qui  coule  vers  foccident,  où il  se  perd  dans  les  sables  de  la  seconde  section  de  ce  climat*.  Le  roi de  Gogo  était  d'abord  un  souverain  indépendant;  ensuite  ses  Etats tombèrent  au  pouvoir  du  sultan  de  Melii ,  qui  les  incorpora  dans  son royaume;  maintenant  ils  sont  dépeuplés  par  suite  des  guerres  qui affligèrent  ce  pays,  et  dont  nous  parlerons  dans  la  partie  de  l'histoire des  Berbers  qui  renferme  la  notice  du  royaume  de  Melli  *.  Au  sud de  la  contrée  de  Gogo  se  trouve  celle  des  Kanem'',  peuple  appartenant à  la  race  nègre.  Ensuite  vient  le  pays  de  Ouangara*^,  situé  sur  la  rive septentrionale  du  Nil.  A  forient  de  Ouangera  et  de  Kanem  sont  le pays  des  Zagaoua^  et  celui  de  Tadjoua^,  qui  touche  à  la  Nubie,  dans la  quatrième  section  de  ce  climat.  La  Nubie  est  traversée  par  le  Nil d'Egypte ,  qui  prend  sa  source  près  de  f  équateur,  et  coule  vers  le  nord' jusqu'à  la  mer  Romaine.  Ce  fleuve  sort  de  la  montagne  d'El-Comr, située  à  seize  degrés  au  delà  de  f  équateur.  On  n'est  pas  d'accord  sur P.  97.  la  vraie  prononciation  de  ce  nom.  Les  uns  disent  El-Camar  et  supposent que  la  montagne  a  reçu  ce  nom ,  qui  signifie  îa  lune,  parce
 
-'  Voy.  ma  traduction  de  VHisloire  des Berbers  d'Ibn  Khaldoun,  t.  II,  p.  110  et suiv.
+'  Voy.  ma  traduction  de  VHisloire  des
+Berbers  d'Ibn  Khaldoun,  t.  II,  p.  110  et suiv.
 
 ^  Voy.  les  diverses  prononciations  de ce  nom  dans  le  Voyage  du.  docteur  Barth, volume  IV,  page  280  de  l'édition  anglaise.
 
@@ -4141,7 +4247,8 @@ A  forient  de  cette  contrée ,  et  dans  la  troisième  section  du  premie
 *  Voy.  {'Histoire  des  Berbers,  t.  H  ,
 p.  111  et  suiv.
 
-^  Les  Kanem  demeurent  au  nord  du lac  Tsad ,  qui  est  à  1 5°  E.  de  Gogo.
+^  Les  Kanem  demeurent  au  nord  du
+lac  Tsad ,  qui  est  à  1 5°  E.  de  Gogo.
 "  Probablement  l'Ouadaï.
 '  Les  habitants  du  Darfour.
 
@@ -4222,7 +4329,8 @@ résidence  des  imams  zeïdiens  ''.  Ce   dernier  endroit  est  assez  loin
 
 '  Cette  fausse  orientation  est  une  conséquence de  la  théorie  indiquée  dans  la note  3  ,  p.  1 18.
 
-^  Abou'Iféda  place  cette  île  auprès  du Zanguebar.  Idrîci  et  son  copiste  Ibn  Kiialdoun  la  reculent  beaucoup  plus  à  l'est.
+^  Abou'Iféda  place  cette  île  auprès  du
+Zanguebar.  Idrîci  et  son  copiste  Ibn  Kiialdoun  la  reculent  beaucoup  plus  à  l'est.
 C'est  probablement  une  des  grandes  îles de  l'archipel  indien.
 
 '  J'ai  déjà  fait  observer  que,  dans  la partie  géographique  de  cet  ouvrage,  l'auteur emploie  le  terme  supérieur  pour  méridional et  inférieur  pour  septentrional.
@@ -4288,9 +4396,11 @@ partie  du  grand  désert  qui  a  pour  limite  , du  côté  de  l'occident, 
 
 '    Pour  ^i/»,  lisez  Lau.
 
-'  A  la  place  de  oy^^ ,  les  manuscrits portent  y^.  Dans  les  manuscrits  de  la géographie  d'Idrîci,  on  lit  y^' ,  Ttcer; y^ ,  Nîcer;  et  y^ ,  Nectr.  Abou'lfeda  écrit yJt ,  mot  qui  peut  se  prononcer  Yecer, Yoser  ou  Jsser.  Le  désert  qu'on  désignait par  ce  nom  était  situé  au  nord  de  Tenboktou ,  sur  la  route  du  Maroc.
+'  A  la  place  de  oy^^ ,  les  manuscrits portent  y^.  Dans  les  manuscrits  de  la géographie  d'Idrîci,  on  lit  y^' ,  Ttcer; y^ ,  Nîcer;  et  y^ ,  Nectr.  Abou'lfeda  écrit yJt ,  mot  qui  peut  se  prononcer  Yecer,
+Yoser  ou  Jsser.  Le  désert  qu'on  désignait par  ce  nom  était  situé  au  nord  de  Tenboktou ,  sur  la  route  du  Maroc.
 
-"  Variantes  :  *J-J jjj  >  Oulrtlu  ;  a^Uj  , Ounzîga;  «Jjyjj,  Oatzîla.  (Voy.  l'Histoire des  Berhers,  t.  II,  p.  64,  io4)
+"  Variantes  :  *J-J jjj  >  Oulrtlu  ;  a^Uj  ,
+Ounzîga;  «Jjyjj,  Oatzîla.  (Voy.  l'Histoire des  Berhers,  t.  II,  p.  64,  io4)
 
 *  Les  Berbers  Azga  r  forment  une  branche
 de  la  grande  tribu  des  Touaregs.  lis  se tiennent  aux  environs  deGhat,  à  l'ouest du  Fezzan.
@@ -4300,7 +4410,8 @@ tenant par  les  Tibbou.
 
 '  Cette  indication  se  trouve  dans  le texte  de  l'auteur.
 
-'  Senteriya,  nommée  aussi  l'oasis  de Sîouek,  était  autrefois  célèbre  par  son temple,  dédié  à  Jupiter  Ammon.
+'  Senteriya,  nommée  aussi  l'oasis  de
+Sîouek,  était  autrefois  célèbre  par  son temple,  dédié  à  Jupiter  Ammon.
 
 *  L'auteur  confond  ici  deux  localités
 tout  à  fait  distinctes.  (Voy.  la  Description de  l'Afrique  d'El-Békri ,  p.  Sg  du  tirage  à part  de  ma  traduction.)
@@ -4364,13 +4475,16 @@ P.  io5.
 
 '  Pour  (jjj-yi,,  Khîfoan,  il  faut  lire yyUà. ,  Khanfoun  ou  »*à^  ,  Khanfou.  (  Voy . ci-devant,  p.  121,  note  1.)
 
-'  Le  mot  Deren  est  une  altération  du mot  idraren,  pluriel  berber  d'arfrar  (montagne) .  Il  se  retrouve  dans  Strabon  et  dans Pline  sous  la  forme  Dyrin.  (Voy.  Hist.  des Berb.  t.  IV,  p.  679.)
+'  Le  mot  Deren  est  une  altération  du mot  idraren,  pluriel  berber  d'arfrar  (montagne) .  Il  se  retrouve  dans  Strabon  et  dans
+Pline  sous  la  forme  Dyrin.  (Voy.  Hist.  des
+Berb.  t.  IV,  p.  679.)
 
 ■'  C'est-à-dire  dans  son  Histoire  des  Berbers.  (Voy.  la  traduction  de  cet  ouvrage,
 
 t.  II ,  p.  1 58  et  suiv.  )  —  'Le  mot  ribat signifie  un  poste  militaire  sur  la  frontière d'un  pays.  Dans  la  prononciation  vulgaire de  l'Afrique  septentrionale,  on  dit rabat.
 
-'  Massa  ou  Masset,  le  Masatat  de  Pline, est  situé  sur  une  rivière  qui  porte  le  même nom  et  dont  l'embouchure  est  à  une  journée de  marche  au  sud  de  celui  du  Ouad-Sous.
+'  Massa  ou  Masset,  le  Masatat  de  Pline, est  situé  sur  une  rivière  qui  porte  le  même nom  et  dont  l'embouchure  est  à  une  journée de  marche  au  sud  de  celui  du  Ouad-
+Sous.
 
 126
 
@@ -4385,7 +4499,8 @@ La  partie  occidentale  de  cette  chaîne  offre  peu  de  cols  et  de  passa
 Dans  la  partie  occidentale  de  cette  section,  la  montagne  de  Deren domine  les  pays  du  Maghreb  el-Acsa,  qui  la  touchent  du  côté  du nord.  Dans  le  sud  de  cette  contrée  sont  les  villes  du  Maroc ,  d'Aghmat  et  de  Tedla.  Le  Ribat  d'Asfi  et  la  ville  de  Sla  [Salé]  sont  situés sur  la  mer  Environnante  et  appartiennent  aussi  au  Magreb  el-Acsa.
 A  l'est''  de  la  province  de  Maroc,  on  trouve  les  villes  de  Fez,  de Miknaça  (Mequinez),  de  Taza  [Tèza)  et  de  Casr-Kotama*.  Tout  cela
 
-'  Les  géographes  et  les  historiens  arabes écrivent  tous  ce  mot  avec  la  lettre l.  Ce  sont  les  Européens  qui  écrivent Noun.
+'  Les  géographes  et  les  historiens  arabes écrivent  tous  ce  mot  avec  la  lettre l.  Ce  sont  les  Européens  qui  écrivent
+Noun.
 
 ^  L'auteur  veut  dire  dans  la  partie  occidentale.
 
@@ -4401,7 +4516,8 @@ occupaient  le  vaste  territoire  qui  est  situé entre  Bougie,  Bone,  Const
 
 '  Lisez  au.  nord.  —  On  sait  que ,  dans les  caries  arabes,  l'orientation  des  provinces marocaines  est  fausse.
 
-'  Casr  Kolama ,  appelé  aussi  El-Casr'l-Kebir,  l'El-Cassar  des  Européens ,  est  une ville  forte  située  sur  la  route  de  Tanger  à
+'  Casr  Kolama ,  appelé  aussi  El-Casr'l-
+Kebir,  l'El-Cassar  des  Européens ,  est  une ville  forte  située  sur  la  route  de  Tanger  à
 
 D'IBN  KHALDOUN.
 
@@ -4411,9 +4527,11 @@ forme  le  pays  que  ies  habitants  appellent  le  Maghreb  el-Acsa  (l'extrê
 
 Fez.  (Voy.  Y  Histoire  des  Berbers,  1. 1,  à  la lable  géographique.)
 
-'  Tous  les  manuscrits  portent  *-Ly.o  I , Asîla,  et  c'est  la  bonne  leçon.  La  forme >A^^f,  Arzîla,  ne  se  trouve  dans  aucun ouvrage  arabe.  Il  est  vrai  que  les  Européens écrivent  Arzille,  mais  ce  n'est  pas là  le  nom  de  la  ville,  tel  que  les  indigènes le  prononcent  et  l'écrivent.
+'  Tous  les  manuscrits  portent  *-Ly.o  I ,
+Asîla,  et  c'est  la  bonne  leçon.  La  forme >A^^f,  Arzîla,  ne  se  trouve  dans  aucun ouvrage  arabe.  Il  est  vrai  que  les  Européens écrivent  Arzille,  mais  ce  n'est  pas là  le  nom  de  la  ville,  tel  que  les  indigènes le  prononcent  et  l'écrivent.
 
-^  Honeïn  était  bâtie  sur  le  cap  auquel nos  cartes  donnent  les  noms  d'Onai,  Noè, Hone,  etc.  et  qui  est  situé  entre  l'embou-
+^  Honeïn  était  bâtie  sur  le  cap  auquel nos  cartes  donnent  les  noms  d'Onai,  Noè,
+Hone,  etc.  et  qui  est  situé  entre  l'embou-
 chure de  la  Tafna   et  Djamâ  Ghazouat,
 
 ville  nommée  par  les  Français  Nemours.
@@ -4426,7 +4544,8 @@ ville  nommée  par  les  Français  Nemours.
 
 °   Pour  vv.a,  lisez  yyûf.
 
-'  Les  traces  de  la  ville  d'Achir  se  voient encore  sur  le  Kef  el-Akhdar,  montagne située  entre  la  province  de  Titeri  et  le désert.  (Voy.  Bckri,  p.  iliti,  et  l'Hist.  des Berbers,  t.  Il,  p.  490.)
+'  Les  traces  de  la  ville  d'Achir  se  voient encore  sur  le  Kef  el-Akhdar,  montagne située  entre  la  province  de  Titeri  et  le désert.  (Voy.  Bckri,  p.  iliti,  et  l'Hist.  des
+Berbers,  t.  Il,  p.  490.)
 
 128  PROLEGOMENES
 
@@ -5275,11 +5394,15 @@ Un  autre  signe  consiste  dans  des  manifestations  surnaturelles  qui vienne
 
 Il  existe  une  divergence  d'opinion  au  sujet  de  la  manière  dont  les miracles  ont  lieu,  et  de  la  nature  de  la  preuve  qu'ils  fournissent  en faveur  de  la  véracité  des  prophètes.  Les  théologiens  dogmatiques  \ s'appuyant  sur  la  doctrine  qu'il  n'y  a  qu'un  seul  agent  libre-,  enseignent qu'ils  s'opèrent  par  la  puissance  de  Dieu,  et  que  le  pro-
 
-'  En  arabe  El-Motekaîlemtn ,  terme  qui s'emploie  pour  désigner  les  scolastiques de  l'islamisme.  Ils  appartenaient  ordinairement à  l'école  d'El-Achàri  et  professaient la  prédestination  absolue,  tout  en  reconnaissant aux  hommes  le  libre  arbitre (ikhttar).  Ils  enseignaient  aussi  l'existence des  attributs  de  Dieu,  distincts  de  son essence,  et  reconnaissaient  l'éternité  du Coran,  quant  au  sens  (mâna)  de  ce  livre, mab  non  pas  quant  aux.  termes  qui  en expriment  le  sens  [eïbarat).  (Voy.  le  MewaÂT!/"  d'ElIdji ,  p.  fF  de  l'édition  de  la cinquième  et  de  la  sixième  section  de  cet ouvrage,  publiée  à  Leipzig  par  M.  Soerensen,  en  18A8.)
+'  En  arabe  El-Motekaîlemtn ,  terme  qui s'emploie  pour  désigner  les  scolastiques de  l'islamisme.  Ils  appartenaient  ordinairement à  l'école  d'El-Achàri  et  professaient la  prédestination  absolue,  tout  en  reconnaissant aux  hommes  le  libre  arbitre
+(ikhttar).  Ils  enseignaient  aussi  l'existence des  attributs  de  Dieu,  distincts  de  son essence,  et  reconnaissaient  l'éternité  du
+Coran,  quant  au  sens  (mâna)  de  ce  livre, mab  non  pas  quant  aux.  termes  qui  en expriment  le  sens  [eïbarat).  (Voy.  le  MewaÂT!/"  d'ElIdji ,  p.  fF  de  l'édition  de  la cinquième  et  de  la  sixième  section  de  cet ouvrage,  publiée  à  Leipzig  par  M.  Soerensen,  en  18A8.)
 
-'  Selon  les  théologiens  dogmatiques, les  actions  de  l'homme  sont  ikhitariya (c'est-à-dire  elles  dépendent  de  son  libre arbitre),  mais  s'opèrent  par  la  puissance de  Dieu;  celle  de  l'homme  n'ayant aucune  influence  dans  leur  exécution. {Mewa/iif,  page  l-e.)  Quant  aux  miracles ,  ce  sont  des  actions  de  l'agent  qui  a le  libre  arbitre  [El-jâÛ  el-mokhlar) ;  il  les manifeste  par  l'entremise  (à  la  lettre,  par
+'  Selon  les  théologiens  dogmatiques, les  actions  de  l'homme  sont  ikhitariya
+(c'est-à-dire  elles  dépendent  de  son  libre arbitre),  mais  s'opèrent  par  la  puissance de  Dieu;  celle  de  l'homme  n'ayant aucune  influence  dans  leur  exécution. {Mewa/iif,  page  l-e.)  Quant  aux  miracles ,  ce  sont  des  actions  de  l'agent  qui  a le  libre  arbitre  [El-jâÛ  el-mokhlar) ;  il  les manifeste  par  l'entremise  (à  la  lettre,  par
 
-la  main)  du  prophète  dont  il  veut  démontrer la  véracité,  et  pour  se  conformer au  désir  de  ce  prophète.  (Meivakif, p.  I  Vf.)  —  Quant  aux  actions  de  l'homme , ces  docteurs  enseignent  que  Dieu  a  pour habitude  de  faire  exister  dans  l'homme  une puissance  et  un  libre  arbitre;  puis,  s'il n'y  a  pas  d'empêchement  (insurmontable, comme  le  serait  une  impossibilité  physique ou  morale),  il  produit  dans  l'homme l'acte  déjà  prédestiné ,  en  l'associant  à  cette puissance  et  à  ce  libre  arbitre  qui  se trouvent  dans  l'homme.  De  cette  manière , les  actions  des  hommes  sont  créées  par Dieu  et  leur  sont  imputables  [meksoub].
+la  main)  du  prophète  dont  il  veut  démontrer la  véracité,  et  pour  se  conformer au  désir  de  ce  prophète.  (Meivakif, p.  I  Vf.)  —  Quant  aux  actions  de  l'homme , ces  docteurs  enseignent  que  Dieu  a  pour habitude  de  faire  exister  dans  l'homme  une puissance  et  un  libre  arbitre;  puis,  s'il n'y  a  pas  d'empêchement  (insurmontable, comme  le  serait  une  impossibilité  physique ou  morale),  il  produit  dans  l'homme l'acte  déjà  prédestiné ,  en  l'associant  à  cette puissance  et  à  ce  libre  arbitre  qui  se trouvent  dans  l'homme.  De  cette  manière , les  actions  des  hommes  sont  créées  par
+Dieu  et  leur  sont  imputables  [meksoub].
 [Mewakif,  p.  l-<5.)  —  L'expression  Dieu  a pour  habitude  (ou  à  la  lettre,  il  fuit  courir l'habitude)  est  employée  par  les  docteurs orthodoxes  afin  de  faire  entendre  que  la volonté  de  Dieu  est  libre  et  qu'elle  n'est régie  par  aucune  loi.  Si  l'on  admettait que  Dieu  agit  toujours  d'après  des  lois invariables,  on  serait  obligé  de  convenir que  sa  volonté  est  bornée  et  qu'il  n'a pas  le  libre  arbitre.  Dieu  est  donc  l'agent libre.
 
 ]90
@@ -5292,7 +5415,8 @@ Voici  en  quoi  consiste  le  tahaddi^  :  le  prophète  déclare  qu'un  mira
 
 '  Les  Molazélites  niaient  l'existence d'attributs  divins  distincts  de  l'essence de  Dieu;  ils  regardaient  le  Coran  comme créé,  et  enseignaient  que  l'homme  possède le  libre  arbitre  et  qu'il  est  l'auteur  de ses  propres  actions.
 
-'  L'édition  de  Boulac  porte  y-i\~^ (jyJsial  (les  autres  théologiens  dogmatiques).
+'  L'édition  de  Boulac  porte  y-i\~^
+(jyJsial  (les  autres  théologiens  dogmatiques).
 
 '  M.  deSacy,  dans  son  Anthologie  grammaticale,  fournit  trois  passages  dans  lesquels oe  mot  signifie  défi  ou  sommation  de faire  une  chose  surnaturelle.  D'après la  manière  dont  ce  terme  est  employé dans  les  ouvrages  théologiques ,  nous  devons admettre  qu'il  a  non-seulement cette  signification,  mais  aussi  celle  de l'annonce  préalable  d'un  miracle,  jointe
 
@@ -5304,7 +5428,9 @@ verbialement; il  est  à  l'accusatif,  comme équivalent  de  «jy^  ^J.
 '  Littéral.  «  car  elle  en  est  la  réalité de  l'essentiel  (3ti3JI  (^5^^^)-»
 
 *  Les  docteurs  musulmans  désignent
-par  le  mot  kerama  (jUfy  marque  défaveur) les  choses  surnaturelles  faites  par  un  oaéli (homme  saint,  favori  de  Dieu).  Pour  désigner celles  qui  sont  faites  par  un  prophète, ils  emploient  le  terme  modjiza (iijjA.0,  qui  surpasse  le  pouvoir  de  l'homme).
+par  le  mot  kerama  (jUfy  marque  défaveur) les  choses  surnaturelles  faites  par  un  oaéli
+(homme  saint,  favori  de  Dieu).  Pour  désigner celles  qui  sont  faites  par  un  prophète, ils  emploient  le  terme  modjiza
+(iijjA.0,  qui  surpasse  le  pouvoir  de  l'homme).
 Dans  cette  traduction ,  le  mot  kerama  est toujours  rendu  par  prodige  et  le  mot  modjiza,  par  miracle.
 
 D'IBN  KHALDOUN.
@@ -5443,7 +5569,8 @@ du  père,  la  voracité  da  loup.   La  mémoire  sert  à  contenir  toutes 
 
 '  iiUjLÀjl  ^jJoJ].  C'est  le  Xoyix-^  ^û;^»7 des  philosophes  grecs.  Nous  rendrons  ce terme  par  âme  raisonnable.
 
-'  A  la  lettre,  le  sens  qui  participe  aux perceptions  dés  sens  extérieurs  ;  c'est  Vala-Orjffts  xotvrj  d'Arislote,  le  sens  comman  ou général  qui  réunit  les  sensations  reçues  par les  sens  extérieurs.
+'  A  la  lettre,  le  sens  qui  participe  aux perceptions  dés  sens  extérieurs  ;  c'est  Vala-
+Orjffts  xotvrj  d'Arislote,  le  sens  comman  ou général  qui  réunit  les  sensations  reçues  par les  sens  extérieurs.
 
 ^  Littéral.  «  du  sens  externe.  »
 
@@ -5477,7 +5604,8 @@ Les  âmes  de  la  seconde  classe  se  laissent  porter  parle  mouvement réf
 '   Pour  i^y\,  lisez  x^J\^.
 
 ■'  En  arabe  i;Ju o-a-J ' j  «jsj-ovJI  aJjJI.
-Selon  les  logiciens,  toutes  nos  connaissances peuvent  se  ranger  en  deux  classes, dont  l'une  se  compose  de  simples  appréhensions ou  concepts,  et  l'autre,  d'alfirmations  ou  jugements.  Le  concept,  c'est, par  exemple,  Dieu,  l'homme,  élernel;  l'al-Proli^Komènes.
+Selon  les  logiciens,  toutes  nos  connaissances peuvent  se  ranger  en  deux  classes, dont  l'une  se  compose  de  simples  appréhensions ou  concepts,  et  l'autre,  d'alfirmations  ou  jugements.  Le  concept,  c'est, par  exemple,  Dieu,  l'homme,  élernel;  l'al-
+Proli^Komènes.
 
 iinnation,  c'est  Dieu  est  éternel,  l'homme n'est  pus  éternel.  «Le  concept,  disent-ils, c'est  l'exislence  de  l'iaiage  d'une  chose dans  l'entendement,  et  l'affirmation,  c'est un  concept  joint  à  un  jugement.  »  ^y^xil
 
@@ -5699,7 +5827,8 @@ D'IBiN  KHALDOUN.
 recherchée.  Dans  le  Kitab  el-Ghaïa^  et  d'autres  livres  composés par  des  gens  qui  s'adonnaient  aux  exercices  spirituels  -,  on  trouve certains  noms  qui,  étant  prononcés* par  un  homme  au  moment  de s'endormir,  amènent  une  vision  par  laquelle  il  apprend  ce  qu'il  désirait savoir.  Les  adeptes  appellent  ce  charme  haloama^.  Maslema* indique  un  de  ces  charmes  dans  le  Kitab  el-Ghaïa  et  le  nomme  le haloama  de  la  nature  parfaite.  Lorsqu'on  est  sur  le  point  de  s'endormir, après  avoir  terminé  ses  réflexions  secrètes  et  donné  à  son  esprit une  direction  convenable,  on  prononce  ces  paroles  barbares:
 Temaghis  bâdan  yeswaad  ouaghdas  noufena  ghadis  ;  puis  on  énonce ce  qu'on  désire  savoir.  Le  sommeil  étant  survenu,  le  voile  disparaît et  laisse  apercevoir  ce  secret.  On  raconte  qu'un  homme  employa  P- 19'- ce  moyen  après  avoir  macéré  son  corps  par  un  jeûne  de  plusieurs
 
-'  Le  Ghaïa-t-el-hakîm  [Scopus  sapientis) est  un  des  recueils  arabes  les  plus  complets sur  la  magie ,  les  sorliléges ,  la  pierre philosophale,  etc.  Dans  le  Dictionnaire bibliographique  de  Haddji  Khalifa,  cet ouvrage  est  attribué  à  Moslim,  iu^,  el-Madjrîti;  mais  c'est  Maslema,  tj-u^,  qu'il faut  lire.  (Voy.  ci-après,  note  li.)
+'  Le  Ghaïa-t-el-hakîm  [Scopus  sapientis) est  un  des  recueils  arabes  les  plus  complets sur  la  magie ,  les  sorliléges ,  la  pierre philosophale,  etc.  Dans  le  Dictionnaire bibliographique  de  Haddji  Khalifa,  cet ouvrage  est  attribué  à  Moslim,  iu^,  el-
+Madjrîti;  mais  c'est  Maslema,  tj-u^,  qu'il faut  lire.  (Voy.  ci-après,  note  li.)
 
 '  Le  terme  rendu  ici  par  exercices  spirituels est  rtada,  nom  d'action  d'un  verbe qui  signifie  dompter  par  l'exercice,  par  la discipline;  dompter  ses  passions.  Selon  l'auteur du  Kholaçat  es-Solouk,  la  riada  consiste à  s'appliquer  à  la  prière  et  au  jeûne; à  se  garder,  toutes  les  heures  du  jour  et de  la  nuit,  contre  ce  qui  entraîne  dans  le péché  et  mérite  le  blâme;  à  fermer  la porte  au  sommeil  et  à  éviter  la  fréquentation dumonde(litt.la  société  du  peuple)  :
 
@@ -5715,7 +5844,10 @@ ProlégMni'nes.
 
 '  Ce  mol  signifie  da  lait  caillé.
 
-"  Abou  'ICacem  Maslema  Ibn  Mohammed el-Andeloci  el-Madjrîti  (natif  de  Madrid en  Espagne)  était  astronome,  mathématicien, astrologue  et  devin.  Il  composa  sur les  opérations  de  la  magie  et  sur  les  sortilèges un  ouvrage  célèbre,  dont  nous  venons de  parler  dans  la  note  1 .  Il  laissa  aussi  un traité  sur  les  nombres,  plusieurs  ouvrages sur  l'astronomie,  dans  un  desquels  il  calcule le  lieu  moyen  de  chaque  planète  pour le  premier  jour  de  l'hégire.  Il  mourut  l'an 398  {1007-1008  de  J.  C),  ou  selon  Haddji Khalifa,  en  Sgô.  On  trouvera  une  notice sur  Maslema  et  la  liste  de  ses  ouvrages dans  le  Geschichie  der  arahischen  Aertze  de Wùslenfeld,  p.  61.  Il  ne  faut  pas  confondre ce  Maslema  avec  l'auteur  du  Retbat  el-Haktm  [Gradus  sapientis).  Celui-ci  se  nommait Abou  '1-Cacem  Maslema  Ibn  Ahmed el-Cortobi  el-Madjrîti.  Dans  son  iJefia^  qui  traite de  la  pierre  philosophale ,  il  dit  avoir  commencé la  composition  de  son  ouvrage  en l'an  439  (10A7  de  J.  C).  (Ms.  delà  Bibl. imp.  supp'  n°  1078.)
+"  Abou  'ICacem  Maslema  Ibn  Mohammed el-Andeloci  el-Madjrîti  (natif  de  Madrid en  Espagne)  était  astronome,  mathématicien, astrologue  et  devin.  Il  composa  sur les  opérations  de  la  magie  et  sur  les  sortilèges un  ouvrage  célèbre,  dont  nous  venons de  parler  dans  la  note  1 .  Il  laissa  aussi  un traité  sur  les  nombres,  plusieurs  ouvrages sur  l'astronomie,  dans  un  desquels  il  calcule le  lieu  moyen  de  chaque  planète  pour le  premier  jour  de  l'hégire.  Il  mourut  l'an 398  {1007-1008  de  J.  C),  ou  selon  Haddji
+Khalifa,  en  Sgô.  On  trouvera  une  notice sur  Maslema  et  la  liste  de  ses  ouvrages dans  le  Geschichie  der  arahischen  Aertze  de
+Wùslenfeld,  p.  61.  Il  ne  faut  pas  confondre ce  Maslema  avec  l'auteur  du  Retbat  el-Haktm  [Gradus  sapientis).  Celui-ci  se  nommait
+Abou  '1-Cacem  Maslema  Ibn  Ahmed el-Cortobi  el-Madjrîti.  Dans  son  iJefia^  qui  traite de  la  pierre  philosophale ,  il  dit  avoir  commencé la  composition  de  son  ouvrage  en l'an  439  (10A7  de  J.  C).  (Ms.  delà  Bibl. imp.  supp'  n°  1078.)
 
 28
 
@@ -5867,7 +5999,8 @@ remarque  :  «  Les  héritiers,  ce  sont   ton  frère  et  tes  deux  sœurs
 
 '  Voy.  ci-devanl,  p.  igi.
 
-'  En  arabe,  otv^,  mohaddelh.  «  Le mohaddeih,  dil  Mohammed,  est  celui  dont les  visions  et  les  suppositions  sont  toujours justifiées  par  l'événement.»  (Voyez Harîri  de  M.  de  Sacy,  page  l-i.)
+'  En  arabe,  otv^,  mohaddelh.  «  Le mohaddeih,  dil  Mohammed,  est  celui  dont les  visions  et  les  suppositions  sont  toujours justifiées  par  l'événement.»  (Voyez
+Harîri  de  M.  de  Sacy,  page  l-i.)
 
 ^  Il  faut  peut-être  lire  «SyS  à  la  place de  ^j9.
 
@@ -6198,7 +6331,9 @@ On  se  sert  toujours  de  ce  vers  lorsqu'on  emploie  la  zaïrdja  de cette
 Ja  troisième  partie  de  l'édition  arabe  des
 Prolégomènes,  p.  i/iy  et  suiv.
 
-»  Abou  Abd-Al!ah  Malek  Ibn  Woheïb, théologien,  soufi,  cabalisie  et  astrologue, se  trouvait  à  la  cour  du  souverain  almoravide Ali  Ibn  Youçof,  quand  le  mehdi  des Almohades  s'y  présenta  pour  soutenir  une discussion  avec  les  légistes  de  la  ville  de Maroc.  Ceci  eut  lieu  vers  l'an  5 1 5  (1121- 1122  de  J.  C.  ).  Voy.  [Histoire  des  Berhers , t.  II,  p.  169.)  Il  naquit  à  Ceuta  et  mourut à  Maroc  en  odeur  de  sainteté,  après  avoir distribué  tous  ses  biens  aux  pauvres.  On  a
+»  Abou  Abd-Al!ah  Malek  Ibn  Woheïb, théologien,  soufi,  cabalisie  et  astrologue, se  trouvait  à  la  cour  du  souverain  almoravide Ali  Ibn  Youçof,  quand  le  mehdi  des
+Almohades  s'y  présenta  pour  soutenir  une discussion  avec  les  légistes  de  la  ville  de
+Maroc.  Ceci  eut  lieu  vers  l'an  5 1 5  (1121- 1122  de  J.  C.  ).  Voy.  [Histoire  des  Berhers , t.  II,  p.  169.)  Il  naquit  à  Ceuta  et  mourut à  Maroc  en  odeur  de  sainteté,  après  avoir distribué  tous  ses  biens  aux  pauvres.  On  a
 de  lui  un  ouvrage  intitulé  :    j  (jyixfl
 
 Oj-aajI  J^^>  Coup  d' œil  sur  les  princi-
@@ -6207,7 +6342,8 @@ paux soufis.  —  (Traduction  turque  de  la 6' section  de  Prolégomènes , 
 
 '        lil  J^  éi-y^  ^  fi^   ^}\y*
 
-L'édition  de  Paris  porte  (ji! ,  à  la  place de  !il;  dans  la  IIP  partie,  elle  offre  la  leçon liî,  qui  est  aussi  celle  des  manuscrits C  et  D  et  de  l'édition  de  Boulac.  Dans  l'édition de  Paris,  le  mot  <_>J>c  doit  être  supprimé; sa  présence  nuit  à  la  mesure  du vers ,  et  n'a  pas  un  seul  manuscrit  pour  la justifier.  Au  reste,  ce  vers  ne  sert  qu'à aider  la  mémoire  en  indiquant  certaines lettres  qui  doivent  s'employer  dans  celte opération  cabalistique,  et  à  montrer  l'ordre dans  lequel  on  doit  les  prendre.
+L'édition  de  Paris  porte  (ji! ,  à  la  place de  !il;  dans  la  IIP  partie,  elle  offre  la  leçon liî,  qui  est  aussi  celle  des  manuscrits
+C  et  D  et  de  l'édition  de  Boulac.  Dans  l'édition de  Paris,  le  mot  <_>J>c  doit  être  supprimé; sa  présence  nuit  à  la  mesure  du vers ,  et  n'a  pas  un  seul  manuscrit  pour  la justifier.  Au  reste,  ce  vers  ne  sert  qu'à aider  la  mémoire  en  indiquant  certaines lettres  qui  doivent  s'employer  dans  celte opération  cabalistique,  et  à  montrer  l'ordre dans  lequel  on  doit  les  prendre.
 
 248  PROLÉGOMÈNES
 
@@ -6440,11 +6576,22 @@ PROLÉGOMÈNES
 
 '  Pour  constater  un  fait  devant  la  justice musulmane,  il  faut  la  déposition  de  deux témoins.  Mohammed ,  dans  une  affaire qui  le  concernait ,  déclara  que  le  témoignage de  Khozeïma  Ibn  Thabet  suffisait. »  La  seule  déposition  de  Khozeïma ,  dit-il , soit  pour,  soit  contre,  est  suffisante.» «amJI  «^j£  0"*^-»  jl  *</-='  '-'  i>-A-i  ,j-».  Ce fut  pour  cette  raison  que  Khozeïma  reçut le  surnom  de  ;jy'.iL*-iJi  j^  «  l'homme  au double  témoignage.  »  (Sieres-Se/e/",  manuscrit de  la  Bibliothèque  impériale,  supplément arabe,  n°  698,  fol.  70).
 
-'  Nous  lisons  dans  le  Mowalta  (  voy.  cidevant,  p.  32  ,  note  5)  ce  qui  suit  :  «  Malek  (donne  la  tradition  suivante)  d'après Yahy  a ,  qui  la  tenait  de  Bechîr  :  Abou  Borda sacrifia  sa  victime  (au  jour  de  la  fête,  le 10  de  Dou'l-Hiddja) ,  avant  que  le  Prophète eût  sacrifié  la  sienne ,  et  le  Prophète lui  ordonna  de  sacrifier  de  nouveau. «Je  ne  trouve  rien  pour  sacrifier,  »  lui  dit Abou  Borda,  «excepté  un  chevreau.»  — «S'il  n'y  a  qu'un  chevreau,  répondit  le «Prophète,  sacrifie-le.»  (Mss.  de  la  Bibl. imp.  supp',  n"  388,  fol.  91  v°.)  El-Bokhari  rapporte  les  traditions  suivantes  :  >  Le Prophète  dit  :  «Aujourd'hui  nous  com-«  mencerons  par  faire  la  prière,  puis  nous «  nous  en  retournerons  pour  faire  le  sacri-«  fice.  Celui  qui  agit  ainsi  se  conforme  au
+'  Nous  lisons  dans  le  Mowalta  (  voy.  cidevant,  p.  32  ,  note  5)  ce  qui  suit  :  «  Malek  (donne  la  tradition  suivante)  d'après
+Yahy  a ,  qui  la  tenait  de  Bechîr  :  Abou  Borda sacrifia  sa  victime  (au  jour  de  la  fête,  le 10  de  Dou'l-Hiddja) ,  avant  que  le  Prophète eût  sacrifié  la  sienne ,  et  le  Prophète lui  ordonna  de  sacrifier  de  nouveau. «Je  ne  trouve  rien  pour  sacrifier,  »  lui  dit
+Abou  Borda,  «excepté  un  chevreau.»  — «S'il  n'y  a  qu'un  chevreau,  répondit  le «Prophète,  sacrifie-le.»  (Mss.  de  la  Bibl. imp.  supp',  n"  388,  fol.  91  v°.)  El-Bokhari  rapporte  les  traditions  suivantes  :  >  Le
+Prophète  dit  :  «Aujourd'hui  nous  com-«  mencerons  par  faire  la  prière,  puis  nous «  nous  en  retournerons  pour  faire  le  sacri-«  fice.  Celui  qui  agit  ainsi  se  conforme  au
 
 «  rite  que  nous  avons  prescrit  Ujcà-.  oUsI  ;
-«celui  qui  sacrifie  avant  (la  prière]  a  fait «  une  offrande  dont  la  chair  est  pour  sa «propre  famille,  mais  qui  ne  fait  nulle-«  ment  partie  du  rite.  »  Abou  Borda  Ibn Niar,  qui  avait  déjà  sacrifié,  lui  dit  :  «J'ai (1  ici  un  chevreau.  »  —  «  Immole-le  ,  lui «  répondit  le  Prophète,  mais,  dorénavant, «  une  pareille  chose  ne  sera  permise  à  per-1  sonne  <j) i}ju  i>2».l  ^  cii-f-'  O"^}- " — "^^ Prophète  a  dit  :  «  Celui  qui  sacrifie  avant «  la  prière  sacrifie  pour  lui-même  ;  celui «  qui  sacrifie  après  la  prière  a  rempli  son «  devoir  religieux  et  s'est  conformé  au  rite «des  musulmans.»  (Voy.  le  Sahîli,  ms.  de la  Bibl.  imp.  supp',  au  chapitre  intitulé  :
-JUisVi  ïXm,  <_>L>  ^^LiVI  <_)Ui  .)  De  ces traditions  on  peut  tirer  deux  conclusions: 1°  que,  par  un  cas  exceptionel,  Abou Borda ,  ayant  sacrifié  avant  la  prière ,  eut la  permission  de  réparer  son  erreur  par un  sacrifice  fait  après  la  prière;  a°  qu'il fut  autorisé  (par  une  grâce  spéciale)  à remplacer  la  victime  ordinaire  par  un chevreau.  Ajoutons  que  deux  des  compagnons de  Mohammed  portaient  le  surnom d'Abou  Borda.  Celui  dont  nous  parlons est  Abou  Borda  Nîar  »Lj  ;  l'autre,  Abou Borda  Amer  j-»U ,  fils  d'Abou  Mouça  Abd Allah ,  remplit  les  fonctions  de  cadi  à Koufa  et  mourut  l'an  io3  (721-722  de J.  C).
+«celui  qui  sacrifie  avant  (la  prière]  a  fait «  une  offrande  dont  la  chair  est  pour  sa «propre  famille,  mais  qui  ne  fait  nulle-«  ment  partie  du  rite.  »  Abou  Borda  Ibn
+Niar,  qui  avait  déjà  sacrifié,  lui  dit  :  «J'ai
+(1  ici  un  chevreau.  »  —  «  Immole-le  ,  lui «  répondit  le  Prophète,  mais,  dorénavant, «  une  pareille  chose  ne  sera  permise  à  per-1  sonne  <j) i}ju  i>2».l  ^  cii-f-'  O"^}- " — "^^
+Prophète  a  dit  :  «  Celui  qui  sacrifie  avant «  la  prière  sacrifie  pour  lui-même  ;  celui «  qui  sacrifie  après  la  prière  a  rempli  son «  devoir  religieux  et  s'est  conformé  au  rite «des  musulmans.»  (Voy.  le  Sahîli,  ms.  de la  Bibl.  imp.  supp',  au  chapitre  intitulé  :
+JUisVi  ïXm,  <_>L>  ^^LiVI  <_)Ui  .)  De  ces traditions  on  peut  tirer  deux  conclusions: 1°  que,  par  un  cas  exceptionel,  Abou
+Borda ,  ayant  sacrifié  avant  la  prière ,  eut la  permission  de  réparer  son  erreur  par un  sacrifice  fait  après  la  prière;  a°  qu'il fut  autorisé  (par  une  grâce  spéciale)  à remplacer  la  victime  ordinaire  par  un chevreau.  Ajoutons  que  deux  des  compagnons de  Mohammed  portaient  le  surnom d'Abou  Borda.  Celui  dont  nous  parlons est  Abou  Borda  Nîar  »Lj  ;  l'autre,  Abou
+Borda  Amer  j-»U ,  fils  d'Abou  Mouça  Abd
+Allah ,  remplit  les  fonctions  de  cadi  à
+Koufa  et  mourut  l'an  io3  (721-722  de
+J.  C).
 
 D'IBN  KHALDOUN.  263
 
@@ -6505,9 +6652,12 @@ Ainsi  se  perdit  l'esprit  d'indépendance;  il  céda,  comme  on  le  voit, 
 
 '  t)si*^[i  t;sij^t^«''-^f-  L'ouvrage dont  Ibn  Khaldoun  donne  ici  le  titre  ne se  trouve  pas  indiqué  dans  le  Dictionnaire bibliographique  de  Haddji  Khalifa.
 
-'  Abou  Oméiya  Choréih  el-Kindi ,  un des  tabts  (disciples  des  Compagnons  de Mohammed),  fui  nommé  cadi  de  Koufa par  le  khalife  Omar.  Il  mourut  l'an  87 (706  de  J.  C.  ).
+'  Abou  Oméiya  Choréih  el-Kindi ,  un des  tabts  (disciples  des  Compagnons  de
+Mohammed),  fui  nommé  cadi  de  Koufa par  le  khalife  Omar.  Il  mourut  l'an  87
+(706  de  J.  C.  ).
 
-'  Nous  lisons  dans  le  Sahîh  d'El-Bokhari ,  au  commencement  de  l'ouvrage  :  «  Le Prophète  raconta  qu'étant  dans  la  grotte
+'  Nous  lisons  dans  le  Sahîh  d'El-Bokhari ,  au  commencement  de  l'ouvrage  :  «  Le
+Prophète  raconta  qu'étant  dans  la  grotte
 
 du  mont  Hira,  il  vit  approcher  un  ange qui  lui  ordonna  de  lire.  Sur  sa  réponse qu'il  ne  savait  pas  lire,  l'ange  le  saisit à  la  gorge  et  la  lui  serra  presque  au  point de  l'élouffer.  Trois  fois  l'ange  lui  adressa le  même  ordre,  trois  fois  le  Prophète  fil la  même  réponse,  et  trois  fois  l'ange lui  serra  le  cou.  Alors  le  messager  céleste lui  dit  :  «Lis,  au  nom  de  ton  Sei-«  gneur,  qui  a  créé  tout;  il  a  créé  l'homme «  d'un  caillot  de  sang.  »  —  Ces  paroles font  partie  du  Coran  (voyez  sour.  xcvi),
 et,   selon    les    musulmans,   elles    furent
@@ -6615,7 +6765,8 @@ Chaque  tribu,  chaque  branche  de  tribu,  ne  forme  qu'un  seul  corps, parc
 Tels  sont  les  proches  parents,  les  familles  individuelles  et  les  frères  nés du  même  père.  Cette  parenté  intime  rend  leur  attachement  mutuel  plus fort  que  celui  des  cousins  germains  et  des  cousins  issus  de  germains.
 Unis  à  tous  les  autres  membres  de  la  tribu  par  la  communauté  d'origine, ils  peuvent  toujours  compter  sur  leur  protection  ainsi  que  sur
 
-'  Ce  chapitre  manque  dans  l'édition  et dans  les  manuscrits  de  Paris,  mais  il  se trouve  dans  l'édition  de  Boulac.  Nasr  el-Hourini ,  le  cheikh  qui  dirigea  la  publication de  celte  édition,  nous  apprend,  par une  noie  marginale,  qu'il  le  trouva  dans un  manuscrit  venu  de  Tunis.  11  fait  observer, et  avec  raison,  que  ce  chapitre cadre  parfaitement  avec  le  commencement du  chapitre  qui  suit.  J'ajoule  que  les  raisonnements et  le  style  du  chapitre  suffisent pour  démontrer  qu'Ibn  Khaldoun  en est  l'auteur.  En  voici  le  texte  :
+'  Ce  chapitre  manque  dans  l'édition  et dans  les  manuscrits  de  Paris,  mais  il  se trouve  dans  l'édition  de  Boulac.  Nasr  el-
+Hourini ,  le  cheikh  qui  dirigea  la  publication de  celte  édition,  nous  apprend,  par une  noie  marginale,  qu'il  le  trouva  dans un  manuscrit  venu  de  Tunis.  11  fait  observer, et  avec  raison,  que  ce  chapitre cadre  parfaitement  avec  le  commencement du  chapitre  qui  suit.  J'ajoule  que  les  raisonnements et  le  style  du  chapitre  suffisent pour  démontrer  qu'Ibn  Khaldoun  en est  l'auteur.  En  voici  le  texte  :
 
 La.j|  i^Ài  «Util  Ay>kÀJ  '(>(>^U  iJ^-'^Ati  Lie
 
@@ -6955,7 +7106,10 @@ Nous  avons  dit  que  la  souveraineté  est  pour  l'homme  une  institution n
 '  Dans  l'histoire  du  règne  d'Omar,  le second  khalife,  notre  auteur  dit  quelques mots  de  la  conquête  d'El-Bab  (Derbend).
 Le  nom  du  prince  qui  gouvernait  celte forteresse  y  est  écrit  Chehrbar.  Dans  le dictionnaire  géographique  de  Yacout,  à l'article  <_jUJf,  on  lit  Chehryar.  Selon  Ibn
 
-el-Athîr,  dans  ses  Annales,  la  ville  d'El-Bab  capitula  l'an  22  de  l'hégire  (643  de J.  C).  Yacout  donne  l'an  19  comme  la date  de  cet  événement.  Abd-er-Rahman Ibn  Rebîah  commandait  alors  l'avantgÉtrde de  l'armée  musulmane  ;  Soraca  Ibn  Amr en  était  le  général  eu  chef.
+el-Athîr,  dans  ses  Annales,  la  ville  d'El-
+Bab  capitula  l'an  22  de  l'hégire  (643  de
+J.  C).  Yacout  donne  l'an  19  comme  la date  de  cet  événement.  Abd-er-Rahman
+Ibn  Rebîah  commandait  alors  l'avantgÉtrde de  l'armée  musulmane  ;  Soraca  Ibn  Amr en  était  le  général  eu  chef.
 
 *  Pour  t^jà^j ,  lisez  (Jy^y
 
@@ -7307,7 +7461,8 @@ el  suiv.
 '  Tous  le»  manuscrits  et  les  deux  éditions imprimées  portent  ijvJajfsI!  [Al-Morabetln),  c'est-à-dire,  marabouts,  Almoravides; singulier  nom  pour  désigner  un  parti qui  combaltait  l'autorité  des  Almoravides.
 Plus  loin  ce  même  noiii  se  retrouve;  mais dans  un  de  nos  manuscrits  il  est  écrit ^,i)^i\jd\ ,  mol  altéré  par  le  copiste  et qu'il  faut  sans  doute  lire  ijjjj^i  [El-
 
-Morîdtn,  c'est-à-dire,  les  aspirants.)  On  lit dans  les  Notices  sur  quelques  manuscrits arabes,  par  M.  l\.  Dozy ,  p.  199,  qu'Abou'lCacem  Ahmed  Ibn  el-Hoceiii  Ibn Cassi  élait  un  des  premiers  chefs  qui profilèrent  delà  chute  imminente  de  l'empire almoravide  pour  prendre  les  armes et  se  déclarer  indépendants.  11  donna  à  ses partisans  le  nom  d'El-Morîdtu  ^^o-Jvlt.
+Morîdtn,  c'est-à-dire,  les  aspirants.)  On  lit dans  les  Notices  sur  quelques  manuscrits arabes,  par  M.  l\.  Dozy ,  p.  199,  qu'Abou'lCacem  Ahmed  Ibn  el-Hoceiii  Ibn
+Cassi  élait  un  des  premiers  chefs  qui profilèrent  delà  chute  imminente  de  l'empire almoravide  pour  prendre  les  armes et  se  déclarer  indépendants.  11  donna  à  ses partisans  le  nom  d'El-Morîdtu  ^^o-Jvlt.
 Ces  indications  se  trouvent  dans  la  biographie d'Ibn  Cassi,  extraite  de  l'ouvrage d'Ibn  el-Abbar  intitulé  El-Hollet  es-Siyara. ■'  l'our  v>'^ .  Jisez  t;;sa..
 Je  lis  encore  ^tSJ^t  à  la  place de  /•>«>-kjl%.il.
 
@@ -7326,7 +7481,8 @@ le  bonheur  des  vrais  croyants.  C'est  là  une  vérité  dont  aucun  musu
 
 Le  premier  mouvement  de  ce  genre  qui  eut  lieu  dans  l'empire musulman  se  fit  à  Baghdad,  lors  de  la  guerre  civile  dans  laquelle Taher  tua  El-Amîn.  El-Mamoun,  qui  se  trouvait  alors  dans  le  Khoraçan,  tardait  beaucoup  à  se  rendre  en  Irac;  puis  il  désigna  comme son  successeur  dans  le  khalif;it  AH  Ibn  Mouça  er-Rida,  un  descendant d'EI-Hoceïn  (petit-iils  de  Mohammed).  Les  autres  membres  de  la  famille abbacide  condamnèrent  hautement  ce  choix  et,  s' étant  décidés à  prendre  les  armes,  ils  répudièrent  fautorité  d'El-Mamoun  et  le remplacèrent  sur  le  trône  par  Ibrahim,  fils  d'El-Mehdi.  Pendant que  Baghdad  se  trouvait  ainsi  en  proie  à  la  sédition,  la  populace, les  brigands  et  la  soldatesque  se  jetèrent  sur  les  bons  citoyens,  les hommes  paisibles;  ils  dévalisaient  les  voyageurs  et  vendaient  ostensiblement dans  les  marchés  les  fruits  de  leurs  rapines.  Comme  les magistrats  ne  pouvaient  empêcher  ce  scandale  ni  intervenir  en  faveur des  personnes  qui  se  plaignaient  d'être  volées,  tous  les  hommes pieux  et  les  gens  de  bien  se  concertèrent  afin  de  mettre  un  terme aux  brigandages.  Un  derviche  nommé  Khaled  parut  alors  dans  Baghdad et  somma  le  peuple  de  l'aider  à  ramener  Tordre.  Beaucoup  de monde  répondit  à  son  appel;  il  combattit  les  bandits,  les  vainquit  et les  châtia  avec  la  dernière  sévérité.  Peu  de  temps  après,  un  homme de  la  populace  de  Baghdad,  nommé  Abou-Hatcm  Sehl  Ibn  Salama  el-Ansari,  se  montra  avec  un  Coran  suspendu  à  son  cou  et  somma  le peuple  de  mettre  fin  aux  abus  \  de  rétablir  Tordre  et  d'agir  selon les  prescriptions  du  livre  de  Dieu  et  l'exemple  du  Prophète.  Soutenu par  les  Hachemides  (les  Abbacides  et  les  Alides)  de  tout  rang  P.  aSg. et  de  toute  classe,  il  s'installa  dans  l'hôtel  de  Taher,  y  organisa  des bureaux  de  recrutement  et,  s'étant  mis  à  parcourir  la  ville,  il  châtia les  malfaiteurs  qui  dévalisaient  les  passants  et  défendit  à  qui  que ce  fût  de  payer  aux  brigands  un  droit  de  sauf-conduit.  Khaled le  derviche  ayant  dit  qu'il  ne  reprochait  nullement  au  sultan  les
 
-'  Pour  t/uJf,  lisez  c^'j-Prolégomènes.  4i
+'  Pour  t/uJf,  lisez  c^'j-
+Prolégomènes.  4i
 
 330  PROLÉGOMÈNES
 
@@ -7787,9 +7943,11 @@ tation  '  il  fit  commencer  le  travail;  il  n'eut  cependant  pas  assez  d
 
 '  Ibn  Kbaldoun  raconte  cette  anecdote dans  le  quatrième  chapitre  de  la  quatrième section  de  cet  ouvrage.  (  Voyez  la  seconde partie,  p.  208  du  texte  arabe.)
 
-'  Peut-être  une  des  nefs  (i'-^  belat) dont  se  composait  la  grande  mosquée  de Damas,  bâtie  par  le  khalife  Oméiade  £1-
+'  Peut-être  une  des  nefs  (i'-^  belat) dont  se  composait  la  grande  mosquée  de
+Damas,  bâtie  par  le  khalife  Oméiade  £1-
 
-Ouélîd.  Selon  noire  auteur,  les  Arabes (bédouins)  désignaient  cette  mosquée  par le  nom  de  Belat  el-Ouélîd.  (Voyez  la  seconde partie,  p.  226  du  texte  arabe.)
+Ouélîd.  Selon  noire  auteur,  les  Arabes
+(bédouins)  désignaient  cette  mosquée  par le  nom  de  Belat  el-Ouélîd.  (Voyez  la  seconde partie,  p.  226  du  texte  arabe.)
 
 '  Pour  &Uv:>Ljj,  lisez  s-U^lj.
 
@@ -7848,17 +8006,21 @@ Holouan,  4, 800, 000  dirhems^.
 
 Ahouaz,  25,000  dirhems**;  3o,ooo  livres  de  sucre.
 
-'  Pour  itNôj,  je  lis  li>iV.  L'édition  de Boulac  et  les  manuscrits  C  et  D  portent
+'  Pour  itNôj,  je  lis  li>iV.  L'édition  de
+Boulac  et  les  manuscrits  C  et  D  portent
 
-'  Dans  le  Livre  de  l'impôt,  composé par  Codama ,  le  mot  J>«fi  porte  la  signification que  je  lui  attribue  ici. '  Littéral.  :  «  Sac  à  provisions.  » '  En  arabe,  pour  désigner  un  million, on  écrit  «jJl  jjJl  [mille  mille);  pour  dé-
+'  Dans  le  Livre  de  l'impôt,  composé par  Codama ,  le  mot  J>«fi  porte  la  signification que  je  lui  attribue  ici. '  Littéral.  :  «  Sac  à  provisions.  »
+'  En  arabe,  pour  désigner  un  million, on  écrit  «jJl  jjJl  [mille  mille);  pour  dé-
 signer mille  millions,  on  écrirait  i^\  (_>f|
 <_jJ  I.  Pour  empêcher  le  copiste  de  se  tromper, soit  en  ajoutant,  soit  en  supprimant un  4^1,  on  écrit,  s'il  s'agit  de  mille,  le mot  ïy»  (c'est-à-dire  une  fois);  s'il  s'agit d'un  million,  on  ajoute,  après  les  deux
 
 4_>Ji,  le  mot  (jSJ'y'.  ou  (jUàj',  ou  bien encore  (jOV^  ^)y-^  t)*^^  (c'est-à-dire, double,  répété  deux  fois).  Après  les  trois t^\,  on  met  les  mots  cyL'»  o>^  (trois fois).
 
-'  Cet  article  est  omis  dans  l'édition  de Paris ,  mais  il  se  trouve  dans  celle  de  Boulac et  dans  les  manuscrits  C  et  D.  En voici  le  texte:  tjJt  çj^l  «-»Jj'  (o[y*=^)
+'  Cet  article  est  omis  dans  l'édition  de
+Paris ,  mais  il  se  trouve  dans  celle  de  Boulac et  dans  les  manuscrits  C  et  D.  En voici  le  texte:  tjJt  çj^l  «-»Jj'  (o[y*=^)
 
-f)^  (_^t  'S?'^  o'^>  U^y  f)^ '  Le  mot  ïj*  indique  qu'il  n'y  a  ici qu'un  seul  (_^lt;  il  faut  donc  supprimer le  second,  qui,  du  reste,  ne  se  trouve  ni dans  l'édition  de  Boulac ,  ni  dans  les  manuscrits G  et  D.
+f)^  (_^t  'S?'^  o'^>  U^y  f)^
+'  Le  mot  ïj*  indique  qu'il  n'y  a  ici qu'un  seul  (_^lt;  il  faut  donc  supprimer le  second,  qui,  du  reste,  ne  se  trouve  ni dans  l'édition  de  Boulac ,  ni  dans  les  manuscrits G  et  D.
 
 D'IBN  KHALDOUN.  365
 
@@ -8039,7 +8201,8 @@ Sous  le  règne  du  sultan  mérinide  Abou  Eïnan  S  un  membre  du P.  328
 
 '  A  la  place  de  ce  passage,  un  des manuscrits  et  l'édition  de  Boulac  portent:
 
-i.î  aJ  (jLij  »»=>,  c'est-à-dire,  «  la  capitale du  souverain  de  l'Inde,  du  sultan  Mohammed Chah,  et  il  fut  présenté  au  roi, Fîrouz  Djouh,  qui  l'accueillit,  etc.  0  Cette variante  est  inadmissible  ;  je  ne  trouve  rien qui  puisse  la  justifier.  (Voyez  les  Voyages d'Ibn Batoutah,  par  MM.  Defrémery  et  Sanguinetti,  vol.  III.)
+i.î  aJ  (jLij  »»=>,  c'est-à-dire,  «  la  capitale du  souverain  de  l'Inde,  du  sultan  Mohammed Chah,  et  il  fut  présenté  au  roi,
+Fîrouz  Djouh,  qui  l'accueillit,  etc.  0  Cette variante  est  inadmissible  ;  je  ne  trouve  rien qui  puisse  la  justifier.  (Voyez  les  Voyages d'Ibn Batoutah,  par  MM.  Defrémery  et  Sanguinetti,  vol.  III.)
 
 )3r^
 
@@ -8447,13 +8610,18 @@ D'autres  Chîïtes  font  passer  l'imamat  d'Ali  à  l'un  ou  à  l'autre  d
 '  Littéral,  n  la  connaissance  de  l'imam  -,  » ce  qui  me  paraît  signifier  que  le  vrai  croyant doit  savoir  qui  est  son  imam.  En  professant cette  doctrine,  ils  voulaient  sans  doute  se distinguer  des  partisans  de  l'imam  caché.
 (Voyez  ci-après,  p.  4o4,  4o5.)
 
-"  Le  mot  JoA.",  sibt,  signifie  «  petit-iils né  de  la  fille ,  »  de  même  que  le  mot  tN^à^ , hafîd,  désigne  le  «petit-fils  né  du  fils,  n El-Hacen  et  El-Hoceïn  étaient  les  sibt  de
+"  Le  mot  JoA.",  sibt,  signifie  «  petit-iils né  de  la  fille ,  »  de  même  que  le  mot  tN^à^ , hafîd,  désigne  le  «petit-fils  né  du  fils,  n
+El-Hacen  et  El-Hoceïn  étaient  les  sibt  de
 
 Mohammed,  puisqu'ils  étaient  fils  de  sa fille  Fatema.  Les  Chîïtes  paraissent  avoir employé  le  mot  sibt  dans  le  sens  d'imam.
 
-'  Pour  o>Jj ,  lisez  ^;. —  Ali,  fils  d'El-Hoceïn,  fils  d'Ali,  gendre  de  Mohammed, mourut  l'an  9A  de  l'hégire  (712-713  de J.  C).
+'  Pour  o>Jj ,  lisez  ^;. —  Ali,  fils  d'El-
+Hoceïn,  fils  d'Ali,  gendre  de  Mohammed,
+mourut  l'an  9A  de  l'hégire  (712-713  de
+J.  C).
 
-'  Fondateur  de  la  secte  hérétique  des Motazelites.  Il  mourut  en  i3i  (748-7^9 deJ.  C).
+'  Fondateur  de  la  secte  hérétique  des
+Motazelites.  Il  mourut  en  i3i  (748-7^9 deJ.  C).
 
 5i.
 
@@ -8645,7 +8813,8 @@ Salomon  a  dit  :  «  Seigneur!  donne-moi  un  empire  qui  ne  conviendra à
 
 '  Les  manuscrits  et  les  deux  éditions imprimées  portent  ^..aëjJI.  Le  traducteur turc  paraît  avoir  lu  vXijJI  ^y>  ^^J  (jL^, car  il  rend  la  phrase  ainsi:  aAj.^^  cj-L^j^jJ cjjaI.I  .J.i>a-«  y^J^Uo  c.Li3.l, c'est-à-dire, «cette  chose  hlàmable  ne  devant  pas  être comptée  au  nombre  des  actions  des hommes  inlelligents  ».  Dans  le  texte  d'Ibn
 
-Khaldoun,  il  faut  donc  insérer  le  mot  ^j^ après  yL^ ,  ou  bien  remplacer  j'.ilajJI  «  les intelligents  n  par  j> jliuJI  «  les  insouciants.  » "  C'est-à-dire ,  que  personne  après  moi ne  SQra  capable  de  gouverner,  ou  bien , dont  personne  après  moi  n'aura  jamais  le pareil.  (Voy.  Coran,  sour.  xxxviii,  v.  .54, et  le  Commentaire  d'El-Beïdaoui.)
+Khaldoun,  il  faut  donc  insérer  le  mot  ^j^ après  yL^ ,  ou  bien  remplacer  j'.ilajJI  «  les intelligents  n  par  j> jliuJI  «  les  insouciants.  »
+"  C'est-à-dire ,  que  personne  après  moi ne  SQra  capable  de  gouverner,  ou  bien , dont  personne  après  moi  n'aura  jamais  le pareil.  (Voy.  Coran,  sour.  xxxviii,  v.  .54, et  le  Commentaire  d'El-Beïdaoui.)
 
 414  PROLEGOMENES
 
@@ -9195,7 +9364,10 @@ et  Abou  Mouça  '1-Achâri  ^  pour  rendre  la  justice  à  Koufa.  Ce  fut 
 Ecoute  les  plaideurs  avec  attention,  car  à  quoi  bon  réclamer  ses droits  si  cela  ne  produit  point  d'effet.  Dans  tes  regards,  dans  ton tribunal  et  dans  ta  justice ,  qu'il  y  ait  pour  tous  égalité  parfaite ,  afin que  l'homme  puissant  ne  compte  pas  sur  ta  partialité  et  que  l'homme faible  ne  désespère  pas  de  ta  justice.  C'est  au  demandeur  à  fournir la  preuve  et  au  défendeur  à  se  purger  par  serment.  Entre  musul-  P.  898. mans,  la  transaction  est  permise,  tant  qu'elle  n'autorise  pas  ce  qui est  défendu  et  tant  qu'elle  ne  défend  pas  ce  qui  est  autorisé.  Si  tu as  prononcé  un  jugement  la  veille,  et  qu'en  y  réfléchissant^  le  lendemain tu  sois  conduit  à  rectifier  ton  opinion,  n'hésite  pas  à  revenir à  la  vérité,  car  la  vérité  est  éternelle;  mieux  vaut  y  revenir que  persister  dans  l'erreur.  Pèse  bien  *  les  opinions  qui  te  passeront par  la  tête,  et  qui  n'auront  ni  Coran  ni  Sonna  pour  les  justifier. Familiarise-toi  avec  les  ressemblances  des  choses  et  leurs  similitudes, afin  de  pouvoir  juger  de  chaque  chose  d'après  celles  qui lui  sont  analogues.  Si  un  plaideur  déclare  qu'il  n'a  pas  avec  lui  le titre  ou  la  preuve  dont  il  veut  se  servir,  remets  la  cause  à  un  autre
 
 '  Voyez  ci-devant,  page  Ai 6,  note  1.
-En  rédigeant  celte  note,  j'aurais  dû  ajouter qu'en  l'an  aS  de  l'hégire  (643-644  de J.  C.)  Abou-Mouça  '1-Achâri  commanda  le corps  de  troupes  qui  s'empara  de  la  province d'El-Ahouaz  et  soumit  la  ville  d'Ispahan.  Dans  la  conférence  qui  eut  lieu  à Doumet-el-Djendel  entre  les  arbitres  nommés à  l'effet  d'amener  un  arrangement entre  Ali  et  Moaouîa ,  la  conduite  tenue  par Abou-Mouça,  qui  était  chargé,  en  cette occasion ,  de  défendre  les  intérêts  d'Ali,  fut très-maladroite  et  contribua  beaucoup  à ruiner  l'influence  de  ce  khalife.
+En  rédigeant  celte  note,  j'aurais  dû  ajouter qu'en  l'an  aS  de  l'hégire  (643-644  de
+J.  C.)  Abou-Mouça  '1-Achâri  commanda  le corps  de  troupes  qui  s'empara  de  la  province d'El-Ahouaz  et  soumit  la  ville  d'Ispahan.  Dans  la  conférence  qui  eut  lieu  à
+Doumet-el-Djendel  entre  les  arbitres  nommés à  l'effet  d'amener  un  arrangement entre  Ali  et  Moaouîa ,  la  conduite  tenue  par
+Abou-Mouça,  qui  était  chargé,  en  cette occasion ,  de  défendre  les  intérêts  d'Ali,  fut très-maladroite  et  contribua  beaucoup  à ruiner  l'influence  de  ce  khalife.
 Prolégomènes.
 
 '  Avant  les  mots   (>_«_j  L«I,  insérez
@@ -9204,7 +9376,8 @@ Prolégomènes.
 
 *  Lisez  14*1  f  1*^*-"-  Telle  est  la  leçon
 du  manuscrit  D  et  de  l'édition  de  Boulac.
-M.  de  Sacy  a  donné,  dans  sa  Grammaire arabe,  2° édition,  tome  II,  page  4 60,  plusieurs exemples  de  la  répétition  du  complément quand  le  verbe  qui  le  régit  est sous-entendu.  Aux  expressions  de  ce  genre qu'il  signale  on  peut  ajouter  celle  qui  se trouve  dans  la  lettre  d'Omar  et  la  formule bien  connue  SJIf  «JII ,  «j'invoque Dieu.  •
+M.  de  Sacy  a  donné,  dans  sa  Grammaire arabe,  2° édition,  tome  II,  page  4 60,  plusieurs exemples  de  la  répétition  du  complément quand  le  verbe  qui  le  régit  est sous-entendu.  Aux  expressions  de  ce  genre qu'il  signale  on  peut  ajouter  celle  qui  se trouve  dans  la  lettre  d'Omar  et  la  formule bien  connue  SJIf  «JII ,  «j'invoque
+Dieu.  •
 
 57
 
@@ -9350,7 +9523,8 @@ Des  charges  nommées  hisba  et  sicca*.  La  hisba  (police  municipale)  est
 
 '  Dans  l'édition  de  Boulac  et  dans  le manuscrit  D,  le  mot  (jy^  est  remplacé par  j>xj'.  Cette  dernière  leçon  est  évidemment la  bonne.
 
-"  Djarh  oua  adala  est  l'équivalent  de Tedjrth  oua  tadîl.  (Voir  ci-devant,  p.  72.)
+"  Djarh  oua  adala  est  l'équivalent  de
+Tedjrth  oua  tadîl.  (Voir  ci-devant,  p.  72.)
 
 '  C'esl-à-dire ,  il  y  a  des  hommes  probes qui  sont  greffiers  ;  il  y  en  a  aussi  qui  ne  le sont  pas,  et  il  y  a  des  greffiers  qui  ne  sont
 
@@ -9999,6 +10173,8 @@ Le  royaume  des  Juifs. —  Le  Messie.  —  Liste  des  livres  dont  se  co
 
 Bir>IUllN\a  uioi      ivj/^    10  '5^4
 
-Universify  of  Toron Library
+Universify  of  Toron
+Library
 
-Acme  Library  Gard  Pocke LOWE-MARTIN  CO.  LiMn
+Acme  Library  Gard  Pocke
+LOWE-MARTIN  CO.  LiMn

@@ -17,7 +17,8 @@ src_sha256: "be77830b2ff31f5941aaa8898ce4cb6c4cb42d559ad325961c3b30418069fcb8"
 
 '-.V-  «-  -»».
 
-UNIVERSITY  OF  ILLINOIS LIBRARY
+UNIVERSITY  OF  ILLINOIS
+LIBRARY
 
 Volume
 
@@ -31,7 +32,8 @@ The  person  charging  this  material  is  responsible  for  its  renewal  or  i
 
 Theft,  mutilation,  and  underlininQ  of  books  are  reasons for  discipllnary  action  and  may  resuit  in  dismissal  from the  University.
 
-TO  RENEW  CALL  TELEPHONE  CENTER,  333-8400 UNIVERSITY  OF  ILLINOIS  LIBRARY  AT  URBANA  CHAMPAIGN
+TO  RENEW  CALL  TELEPHONE  CENTER,  333-8400
+UNIVERSITY  OF  ILLINOIS  LIBRARY  AT  URBANA  CHAMPAIGN
 
 WV2419W
 
@@ -265,7 +267,8 @@ O  Z
 
 INTRODUCTION
 
-En  examinant  la  constitution  des  Etats  qui composaient  l’Europe,  j’ai  vu  que  les  uns  étaient trop  grands  pour  pouvoir  être  bien  gouvernés,  les autres  trop  petits  pour  pouvoir  se  maintenir  dans l'indépendance.  Les  abus  infinis  qui  régnent  dans tous  m’ont  paru  difficiles  à  prévenir  mais  impos¬ sibles  à  corriger,  parce  que  la  plupart  de  ces  abus sont  fondés  sur  l’intérêt  même  des  seuls  qui  les pourraient  abolir.  J’ai  trouvé  que  les  liaisons  qui subsistent  entre  toutes  les  puissances  ne  laisse¬ raient  jamais  à  aucune  d’elles  le  temps  et  la  sûreté nécessaires  pour  refondre  sa  constitution.  Enfin les  préjugés  sont  tellement  contraires  à  toute  es¬ pèce  de  changement,  qu’à  moins  d’avoir  la  force en  main,  il  faut  être  aussi  simple  que  l’abbé  de Saint-Pierre  pour  proposer  la  moindre  innovation dans  quelque  gouvernement  que  ce  soit.
+En  examinant  la  constitution  des  Etats  qui composaient  l’Europe,  j’ai  vu  que  les  uns  étaient trop  grands  pour  pouvoir  être  bien  gouvernés,  les autres  trop  petits  pour  pouvoir  se  maintenir  dans l'indépendance.  Les  abus  infinis  qui  régnent  dans tous  m’ont  paru  difficiles  à  prévenir  mais  impos¬ sibles  à  corriger,  parce  que  la  plupart  de  ces  abus sont  fondés  sur  l’intérêt  même  des  seuls  qui  les pourraient  abolir.  J’ai  trouvé  que  les  liaisons  qui subsistent  entre  toutes  les  puissances  ne  laisse¬ raient  jamais  à  aucune  d’elles  le  temps  et  la  sûreté nécessaires  pour  refondre  sa  constitution.  Enfin les  préjugés  sont  tellement  contraires  à  toute  es¬ pèce  de  changement,  qu’à  moins  d’avoir  la  force en  main,  il  faut  être  aussi  simple  que  l’abbé  de
+Saint-Pierre  pour  proposer  la  moindre  innovation dans  quelque  gouvernement  que  ce  soit.
 
 Rousseau.  Manuscrit  de  la  bibliothèque  de  Neu¬ châtel  (n*  7840  du  catalogue).
 
@@ -873,7 +876,8 @@ J. -J.  ROUSSEAU
 
 CITOYEN  DE  GENEVE
 
-Fœderis  æquas Dicamus  leges.
+Fœderis  æquas
+Dicamus  leges.
 
 Virg.,  Æneid.,  XL
 
@@ -1036,7 +1040,8 @@ OU
 
 PRINCIPES  DU  DROIT  POLITIQUE
 
-Fœderis  æquas Dicamus  leges.
+Fœderis  æquas
+Dicamus  leges.
 
 Virg.,  Æneid.,  XI.
 
@@ -1379,7 +1384,8 @@ Aussi  la  guerre  est-elle  encore  en  quelque  sorte  un  moyen  naturel  d�
 
 DU  CONTRAT  SOCIAL.
 
-des  actes  qui  ne  constituent  point  un  état;  et  à  l’égard  des guerres  privées,  autorisées  par  les  Etablissements  de Louis  IX,  roi  de  France,  et  suspendues  par  la  paix  de Dieu,  ce  sont  des  abus  du  gouvernement  féodal,  système absurde  s’il  en  fut  jamais,  contraire  aux  principes  du  droit naturel  et  à  toute  bonne  politie.
+des  actes  qui  ne  constituent  point  un  état;  et  à  l’égard  des guerres  privées,  autorisées  par  les  Etablissements  de
+Louis  IX,  roi  de  France,  et  suspendues  par  la  paix  de Dieu,  ce  sont  des  abus  du  gouvernement  féodal,  système absurde  s’il  en  fut  jamais,  contraire  aux  principes  du  droit naturel  et  à  toute  bonne  politie.
 
 La  guerre  n’est  donc  point  une  relation  d’homme  à
 
@@ -1811,7 +1817,8 @@ Locke,  Gouvernement  civil,  liv.  I,  chap.  iv.  De  la  Propriété  des  ch
 
 DU  CONTRAT  SOCIAL.
 
-sable,  puisqu’elle  ôte  au  reste  des  hommes  le  séjour  et  les aliments  que  la  nature  leur  donne  en  commun?  Quand Nunez  Balbao  prenait,  sur  le  rivage,  possession  de  la  mer du  Sud  et  de  toute  l’Amérique  méridionale  au  nom  de  la couronne  de  Castille,  était-ce  assez  pour  en  déposséder  tous les  habitants  et  en  exclure  tous  les  princes  du  monde?  Sur ce  pied-là,  ces  cérémonies  se  multipliaient  assez  vainement; et  le  roi  catholique  n’avait  tout  d’un  coup  qu’à  prendre  de son  cabinet  possession  de  tout  l’univers,  sauf  à  retrancher ensuite  de  son  empire  ce  qui  était  auparavant  possédé  par les  autres  princes.
+sable,  puisqu’elle  ôte  au  reste  des  hommes  le  séjour  et  les aliments  que  la  nature  leur  donne  en  commun?  Quand
+Nunez  Balbao  prenait,  sur  le  rivage,  possession  de  la  mer du  Sud  et  de  toute  l’Amérique  méridionale  au  nom  de  la couronne  de  Castille,  était-ce  assez  pour  en  déposséder  tous les  habitants  et  en  exclure  tous  les  princes  du  monde?  Sur ce  pied-là,  ces  cérémonies  se  multipliaient  assez  vainement; et  le  roi  catholique  n’avait  tout  d’un  coup  qu’à  prendre  de son  cabinet  possession  de  tout  l’univers,  sauf  à  retrancher ensuite  de  son  empire  ce  qui  était  auparavant  possédé  par les  autres  princes.
 
 On  conçoit  comment  les  terres  des  particuliers  réunies et  contiguës  deviennent  le  territoire  public,  et  comment  le droit  de  souveraineté,  s’étendant  des  sujets  au  terrain  qu’ils occupent,  devient  à  la  fois  réel  et  personnel;  ce  qui  met les  possesseurs  dans  une  plus  grande  dépendance,  et  fait de  leurs  forces  mêmes  les  garants  de  leur  fidélité;  avantage
 
@@ -2547,7 +2554,8 @@ DU  CONTRAT  SOCIAL.
 
 CHAPITRE  IX
 
-DU  PEUPLE (Suite.)
+DU  PEUPLE
+(Suite.)
 
 Comme  la  nature  a  donné  des  termes  à  la  stature  d’un homme  bien  conformé,  passé  lesquels  elle  ne  fait  plus  que des  géants  ou  des  nains,  il  y  a  de  même,  eu  égard  à  la  meilleure  constitution  d’un  Etat,  des  bornes  à  l’étendue  qu’il peut  avoir,  afin  qu’il  ne  soit  ni  trop  grand  pour  pouvoir  être bien  gouverné,  ni  trop  petit  pour  pouvoir  se  maintenir  par lui-même.  Il  y  a  dans  tout  corps  politique  un  maximum  de force  qu’il  ne  saurait  passer,  et  duquel  souvent  il  s’éloigne  à force  de  s’agrandir.  Plus  le  lien  social  s’étend,  plus  il  se relâche;  et,  en  général,  un  petit  Etat  est  proportionnelle¬ ment  plus  fort  qu’un  grand.
 
@@ -2619,7 +2627,8 @@ Au  reste,  on  a  vu  des  États  tellement  constitués,  que  la nécessité
 
 CHAPITRE  X
 
-DU  PEUPLE (Suite.)
+DU  PEUPLE
+(Suite.)
 
 On  peut  mesurer  un  corps  politique  de  deux  manières  :
 savoir,  par  l’étendue  du  territoire,  et  par  le  nombre  du  peuple  ; et  il  y  a,  entre  l’une  et  l’autre  de  ces  mesures,  un  rapport convenable  pour  donner  à  l’État  sa  véritable  grandeur  (2).
@@ -4166,7 +4175,8 @@ vénient  opposé,  et,  quand  le  gouvernement  est  trop  lâche, ériger  de
 
 CHAPITRE  VIII
 
-QUE  TOUTE  FORME  DE  GOUVERNEMENT  n’eST  PAS PROPRE  A  TOUT  PAYS  (2)
+QUE  TOUTE  FORME  DE  GOUVERNEMENT  n’eST  PAS
+PROPRE  A  TOUT  PAYS  (2)
 
 La  liberté,  n’étant  pas  un  fruit  de  tous  les  climats  (3), n’est  pas  à  la  portée  de  tous  les  peuples.  Plus  on  médite  ce
 
@@ -4966,7 +4976,8 @@ Tel  est  l’avantage  propre  au  gouvernement  démocra¬ tique,  de  pouvoir
 
 CHAPITRE  XVIII
 
-MOYEN  DE  PRÉVENIR  LES  USURPATIONS DU  GOUVERNEMENT
+MOYEN  DE  PRÉVENIR  LES  USURPATIONS
+DU  GOUVERNEMENT
 
 De  ces  éclaircissements  il  résulte,  en  confirmation  du chapitre  xvi,  que  l’acte  qui  institue  le  gouvernement  n’est point  un  contrat,  mais  une  loi;  que  les  dépositaires  de  la puissance  exécutive  ne  sont  point  les  maîtres  du  peuple, mais  ses  officiers  ;  qu’il  peut  les  établir  et  les  destituer  quand il  lui  plaît;  qu’il  n’est  point  question  pour  eux  de  contracter, mais  d’obéir;  et  qu’en  se  chargeant  des  fonctions  que  l’État leur  impose  ils  ne  font  que  remplir  leur  devoir  de  citoyens, sans  avoir  en  aucune  sorte  le  droit  de  disputer  sur  les  con¬ ditions.
 
@@ -5549,7 +5560,8 @@ CHAP.  V.
 
 205
 
-téger  le  souverain  contre  le  gouvernement,  comme  faisaient à  Rome  les  tribuns  du  peuple;  quelquefois  à  soutenir  le gouvernement  contre  le  peuple,  comme  fait  maintenant  à Venise  le  conseil  des  Dix  ;  et  quelquefois  à  maintenir  l’équi¬ libre  de  part  et  d’autre,  comme  faisaient  les  éphores  à  Sparte.
+téger  le  souverain  contre  le  gouvernement,  comme  faisaient à  Rome  les  tribuns  du  peuple;  quelquefois  à  soutenir  le gouvernement  contre  le  peuple,  comme  fait  maintenant  à
+Venise  le  conseil  des  Dix  ;  et  quelquefois  à  maintenir  l’équi¬ libre  de  part  et  d’autre,  comme  faisaient  les  éphores  à  Sparte.
 
 Le  tribunat  n’est  point  une  partie  constitutive  de  la cité,  et  ne  doit  avoir  aucune  portion  de  la  puissance  législa¬ tive  ni  de  l’exécutive  :  mais  c’est  en  cela  même  que  la  sienne est  plus  grande  ;  car,  ne  pouvant  rien  faire,  il  peut  tout empêcher.  Il  est  plus  sacré  et  plus  révéré,  comme  défen¬ seur  des  lois,  que  le  prince  qui  les  exécute,  et  que  le  sou¬ verain  qui  les  donne.  C’est  ce  qu’on  vit  bien  clairement  à Rome,  quand  ces  fiers  patriciens,  qui  méprisèrent  toujours le  peuple  entier,  furent  forcés  de  fléchir  devant  un  simple officier  du  peuple,  qui  n’avait  ni  auspices  ni  juridiction.
 
@@ -5568,7 +5580,8 @@ Il  est  vrai  que  César  se  servit  d’eux  comme  Sylla  s’était  servi
 DU  CONTRAT  SOCIAL.
 
 exécutive,  dont  il  n’est  que  le  modérateur,  et  qu’il  veut  dis¬ penser  les  lois,  qu’il  ne  doit  que  protéger.  L’énorme  pou¬ voir  des  éphores,  qui  fut  sans  danger  tant  que  Sparte conserva  ses  mœurs,  en  accéléra  la  corruption  commencée.
-Le  sang  d’Agis,  égorgé  par  ces  tyrans,  fut  vengé  par  son successeur;  le  crime  et  le  châtiment  des  éphores  hâtèrent également  la  perte  de  la  république;  et  après  Cléomène Sparte  ne  fut  plus  rien.  Rome  périt  encore  par  la  même voie;  et  le  pouvoir  excessif  des  tribuns,  usurpé  par  degrés, servit  enfin,  à  l’aide  des  lois  faites  pour  la  liberté,  de  sauve¬ garde  aux  empereurs  qui  la  détruisirent.  Quant  au  conseil des  Dix  à  Venise,  c’est  un  tribunal  de  sang,  horrible  égale¬ ment  aux  patriciens  et  au  peuple,  et  qui,  loin  de  protéger hautement  les  lois,  ne  sert  plus,  après  leur  avilissement, qu’à  porter  dans  les  ténèbres  des  coups  qu’on  n’ose  aper¬ cevoir.
+Le  sang  d’Agis,  égorgé  par  ces  tyrans,  fut  vengé  par  son successeur;  le  crime  et  le  châtiment  des  éphores  hâtèrent également  la  perte  de  la  république;  et  après  Cléomène
+Sparte  ne  fut  plus  rien.  Rome  périt  encore  par  la  même voie;  et  le  pouvoir  excessif  des  tribuns,  usurpé  par  degrés, servit  enfin,  à  l’aide  des  lois  faites  pour  la  liberté,  de  sauve¬ garde  aux  empereurs  qui  la  détruisirent.  Quant  au  conseil des  Dix  à  Venise,  c’est  un  tribunal  de  sang,  horrible  égale¬ ment  aux  patriciens  et  au  peuple,  et  qui,  loin  de  protéger hautement  les  lois,  ne  sert  plus,  après  leur  avilissement, qu’à  porter  dans  les  ténèbres  des  coups  qu’on  n’ose  aper¬ cevoir.
 
 Le  tribunat  s’affaiblit,  comme  le  gouvernement,  par  la multiplication  de  ses  membres.  Quand  les  tribuns  du peuple  romain,  d’abord  au  nombre  de  deux,  puis  de  cinq, voulurent  doubler  ce  nombre,  le  sénat  les  laissa  faire,  bien sûr  de  contenir  les  uns  par  les  autres;  ce  qui  ne  manqua pas  d’arriver.
 
@@ -5779,7 +5792,9 @@ DU  CONTRAT  SOCIAL.
 
 comme  une  rébellion  contre  le  vainqueur,  leur  attira  les persécutions  qu’on  lit  dans  leur  histoire,  et  dont  on  ne  voit aucun  autre  exemple  avant  le  christianisme  [a).
 
-Chaque  religion  étant  donc  uniquement  attachée  aux lois  de  l’État  qui  la  prescrivait,  il  n’y  avait  point  d’autre manière  de  convertir  un  peuple  que  de  l’asservir,  ni  d’au¬ tres  missionnaires  que  les  conquérants;  et  l’obligation  de changer  de  culte  étant  la  loi  des  vaincus,  il  fallait  com¬ mencer  par  vaincre  avant  d’en  parler.  Loin  que  les  hommes combattissent  pour  les  dieux,  c’étaient,  comme  dans Homère,  les  dieux  qui  combattaient  pour  les  hommes; chacun  demandait  au  sien  la  victoire,  et  la  payait  par  de nouveaux  autels.  Les  Romains,  avant  de  prendre  une  place, sommaient  ses  dieux  de  l’abandonner;  et  quand  ils  lais¬ saient  aux  Tarentins  leurs  dieux  irrités,  c’est  qu’ils  regar¬ daient  alors  ces  dieux  comme  soumis  aux  leurs  et  forcés  de leur  faire  hommage.  Ils  laissaient  aux  vaincus  leurs  dieux comme  ils  leur  laissaient  leur  lois.  Une  couronne  au  Ju¬ piter  du  Capitole  était  souvent  le  seul  tribut  qu’ils  impo¬ saient  (1).
+Chaque  religion  étant  donc  uniquement  attachée  aux lois  de  l’État  qui  la  prescrivait,  il  n’y  avait  point  d’autre manière  de  convertir  un  peuple  que  de  l’asservir,  ni  d’au¬ tres  missionnaires  que  les  conquérants;  et  l’obligation  de changer  de  culte  étant  la  loi  des  vaincus,  il  fallait  com¬ mencer  par  vaincre  avant  d’en  parler.  Loin  que  les  hommes combattissent  pour  les  dieux,  c’étaient,  comme  dans
+Homère,  les  dieux  qui  combattaient  pour  les  hommes;
+chacun  demandait  au  sien  la  victoire,  et  la  payait  par  de nouveaux  autels.  Les  Romains,  avant  de  prendre  une  place, sommaient  ses  dieux  de  l’abandonner;  et  quand  ils  lais¬ saient  aux  Tarentins  leurs  dieux  irrités,  c’est  qu’ils  regar¬ daient  alors  ces  dieux  comme  soumis  aux  leurs  et  forcés  de leur  faire  hommage.  Ils  laissaient  aux  vaincus  leurs  dieux comme  ils  leur  laissaient  leur  lois.  Une  couronne  au  Ju¬ piter  du  Capitole  était  souvent  le  seul  tribut  qu’ils  impo¬ saient  (1).
 
 Enfin  les  Romains  ayant  étendu  avec  leur  empire  leur culte  et  leurs  dieux,  et  ayant  souvent  eux-mêmes  adopté ceux  des  vaincus,  en  accordant  aux  uns  et  aux  autres  le droit  de  cité,  les  peuples  de  ce  vaste  empire  se  trouvèrent insensiblement  avoir  des  multitudes  de  dieux  et  de  cultes, à  peu  près  les  mêmes  partout  :  et  voilà  comment  le  paga¬ nisme  ne  fut  enfin  dans  le  monde  connu  qu’une  seule  et même  religion.
 
@@ -6399,7 +6414,8 @@ Chap.  i.  Ce  que  c’est  que  le  gouverne¬ ment  d’un  Etat.
 
 ÉDITION  DU  CONTRAT  SOCIAL
 
-LIVRE  II Introduction.
+LIVRE  II
+Introduction.
 
 Chap.  i.  Sujet  de  ce  premier  livre.
 
@@ -6489,7 +6505,8 @@ Chap.  V .
 
 Chap.  VI .
 
-LIVRE  III Chap.  I .
+LIVRE  III
+Chap.  I .
 
 ÉDITION  DU  CONTRAT  SOCIAL
 
@@ -7851,7 +7868,8 @@ j  A.r^|  h  i,  i
 
 ?  t4l  ikflï  ]
 
-'  i  M  3  * 3  AI  J  3  '  j
+'  i  M  3  *
+3  AI  J  3  '  j
 
 '  i-
 
@@ -8579,7 +8597,8 @@ Passage  écrit  au  crayon.  —  Plusieurs  sans  doute  aimeraient mieux  n�
 
 III
 
-RENSEIGNEMENTS  FOURNIS  PAR  ROUSSEAU SUR  LA  COMPOSITION  DU  CONTRAT  SOCIAL
+RENSEIGNEMENTS  FOURNIS  PAR  ROUSSEAU
+SUR  LA  COMPOSITION  DU  CONTRAT  SOCIAL
 
 CONFESSIONS  (1749)
 
@@ -9011,7 +9030,8 @@ Si  jamais  j’ai  le  malheur  de  m’occuper  derechef  de  cette  folle  id
 
 IV
 
-DISCOURS  SUR  L’ORIGINE  ET  LES  FONDEMENTS DE  L’INÉGALITÉ  PARMI  LES  HOMMES
+DISCOURS  SUR  L’ORIGINE  ET  LES  FONDEMENTS
+DE  L’INÉGALITÉ  PARMI  LES  HOMMES
 
 Extraits
 
@@ -9140,7 +9160,8 @@ Cette  même  étude  de  l’homme  originel,  de  ses  vrais  besoins,  et des
 En  considérant  la  société  humaine  d’un  regard  tranquille  et  dés¬ intéressé,  elle  ne  semble  montrer  d’abord  que  la  violence  des  hom¬ mes  puissants  et  l’oppression  des  faibles  :  l’esprit  se  révolte  contre la  dureté  des  uns,  on  est  porté  à  déplorer  l’aveuglement  des  autres; et  comme  rien  n’est  moins  stable  parmi  les  hommes  que  ces  rela¬ tions  extérieures  que  le  hasard  produit  plus  souvent  que  la  sagesse, et  que  l’on  appelle  faiblesse  ou  puissance,  richesse  ou  pauvreté,  les établissements  humains  paraissent,  au  premier  coup  d’œil,  fondés sur  des  monceaux  de  sable  mouvant  :  ce  n’est  qu’en  les  examinant de  près,  ce  n’est  qu’après  avoir  écarté  la  poussière  et  le  sable  qui  en¬ vironnent  l’édifice,  qu’on  aperçoit  la  base  inébranlable  sur  laquelle il  est  élevé,  et  qu’on  apprend  à  en  respecter  les  fondements.  Or,  sans l’étude  sérieuse  de  l’homme,  de  ses  facultés  naturelles  et  de  leurs développements  successifs,  on  ne  viendra  jamais  à  bout  de  faire  ces distinctions  et  de  séparer,  dans  l’actuelle  constitution  des  choses,  ce qu’a  fait  la  volonté  divine  d’avec  ce  que  l’art  humain  a  prétendu  faire.
 Les  recherches  politiques  et  morales  auxquelles  donne  lieu  l’impor¬ tante  question  que  j’examine  sont  donc  utiles  de  toutes  manières,  et l’histoire  hypothétique  des  gouvernements  est  pour  l’homme  une leçon  instructive  à  tous  les  égards.  En  considérant  ce  que  nous  se¬ rions  devenus,  abandonné  à  nous-mêmes,  nous  devons  apprendre  à bénir  celui  dont  la  main  bienfaisante,  corrigeant  nos  institutions  et leur  donnant  une  assiette  inébranlable,  a  prévenu  les  désordres  qui devaient  en  résulter,  et  fait  naître  notre  bonheur  des  moyens  qui semblaient  devoir  combler  notre  misère.
 
-DISCOURS  SUR  l’origine  ET  LES  FONDEMENTS DE  L’INÉGALITÉ  PARMI  LES  HOMMES  (i)
+DISCOURS  SUR  l’origine  ET  LES  FONDEMENTS
+DE  L’INÉGALITÉ  PARMI  LES  HOMMES  (i)
 
 C’est  de  l’homme  que  j’ai  à  parler;  et  la  question  que  j’examine m’apprend  que  je  vais  parler  à  des  hommes  ;  car  on  n’en  propose
 

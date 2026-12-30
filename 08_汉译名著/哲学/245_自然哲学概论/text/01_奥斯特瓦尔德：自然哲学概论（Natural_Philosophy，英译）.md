@@ -868,7 +868,8 @@ Another form in which to present these relations is to make a distinction betwee
 
 Both these forms of energy, like those discussed above, are connected in the main with ponderable "matter," but in a much slighter and less regular measure. While it is not possible as yet to render any given body free of heat (although lately the absolute zero point has been considerably approximated), freedom from electrical and magnetic energy is the normal condition of most bodies. This is connected with the peculiarity that electrical and magnetic properties are decidedly bi-symmetrical or _polar_. This property is not found in any other form of energy, and can serve as the special scientific characteristic of electricity and magnetism. This peculiarity shows itself in the concepts of positive and negative magnetism, and positive and negative electricity, and is due to the fact that two equal opposite quantities of electricity or magnetism, when added together, do not produce double their value, but nullify each other.[G]
 
-[G] For the sake of the layman it must be observed that those "quantities" are not energy magnitudes but factors of the electrical and magnetic energies. Energy itself in its various forms is an _exclusively positive magnitude_, and the result of the additions of their various amounts is always the sum, never the difference, of their numerical values. By the negative sign is understood the energy _expended_ in contradistinction to the energy _received_. It is therefore nothing more than the indication of a mathematical operation.
+[G] For the sake of the layman it must be observed that those
+"quantities" are not energy magnitudes but factors of the electrical and magnetic energies. Energy itself in its various forms is an _exclusively positive magnitude_, and the result of the additions of their various amounts is always the sum, never the difference, of their numerical values. By the negative sign is understood the energy _expended_ in contradistinction to the energy _received_. It is therefore nothing more than the indication of a mathematical operation.
 
 The fact that electrical and magnetic energies generally exist only in a transitory state (with the notable exception of the magnetic condition of the earth) is probably the cause of our not having developed a sense organ for them, especially since their phenomena as they occur in nature have only occasionally and in very rare instances (thunderstorms) an influence upon us. On the other hand, the modern development of electrotechnics is based upon that property of electrical energy by virtue of which large quantities of it can be conducted along a thin wire over great distances without any considerable loss, and at the point desired can be easily changed into any other forms of energy. But since the collection and conservation of large quantities of electrical energy is hardly possible technically, the electrical apparatus must be so constructed that the quantities each time required should be produced at the moment they are used. The chief source of electricity is the chemical energy of coal, which is first transformed into heat, then into mechanical energy, and finally into electrical energy. This extremely roundabout process is necessary because a method technically practicable of transforming the chemical energy of coal directly into electrical energy has not yet been invented. On the other hand, mechanical energy can be easily and completely changed into electrical energy. Upon this is based the exploitation of much "water power," the energy of which could not be utilized but for the great capacity for change of the electrical form.
 
@@ -1783,7 +1784,8 @@ RALPH CURTIS RINGWALT
 
 IMMIGRATION: And Its Effects Upon the United States
 
-By PRESCOTT F. HALL, A.B., LL.B., Secretary of the Immigration Restriction League. 393 pp. $1.50 net. By mail, $1.65.
+By PRESCOTT F. HALL, A.B., LL.B., Secretary of the Immigration
+Restriction League. 393 pp. $1.50 net. By mail, $1.65.
 
 "Should prove interesting to everyone. Very readable, forceful and convincing. Mr. Hall considers every possible phase of this great question and does it in a masterly way that shows not only that he thoroughly understands it, but that he is deeply interested in it and has studied everything bearing upon it."--_Boston Transcript._
 
@@ -1841,7 +1843,8 @@ W. F. JOHNSON'S FOUR CENTURIES OF THE PANAMA CANAL
 
 With 16 illustrations and 6 colored maps. $3.00 net; by mail, $3.27.
 
- "The most thorough and comprehensive book on the Panama Canal."--_Nation._
+ "The most thorough and comprehensive book on the Panama
+Canal."--_Nation._
 
 JOHN L. GIVENS' MAKING A NEWSPAPER
 
@@ -1914,7 +1917,8 @@ CONTENTS:
 THE THEORY OF THE THEATRE.--What is a Play?--The Psychology of Theatre Audiences.--The Actor and the Dramatist.--Stage Conventions in Modern Times.--Economy of Attention in Theatrical Performances.--Emphasis in the Drama.--The Four Leading Types of Drama: Tragedy and Melodrama;
 Comedy and Farce.--The Modern Social Drama.
 
-OTHER PRINCIPLES OF DRAMATIC CRITICISM.--The Public and the Dramatist.--Dramatic Art and the Theatre Business.--The Happy Endings in the Theatre.--The Boundaries of Approbation.--Imitation and Suggestion in the Drama.--Holding the Mirror up to Nature.--Blank Verse on the Contemporary Stage.--Dramatic Literature and Theatric Journalism.--The Intention of Performance.--The Quality of New Endeavor.--The Effect of Plays upon the Public.--Pleasant and Unpleasant Plays.--Themes in the Theatre.--The Function of Imagination.
+OTHER PRINCIPLES OF DRAMATIC CRITICISM.--The Public and the
+Dramatist.--Dramatic Art and the Theatre Business.--The Happy Endings in the Theatre.--The Boundaries of Approbation.--Imitation and Suggestion in the Drama.--Holding the Mirror up to Nature.--Blank Verse on the Contemporary Stage.--Dramatic Literature and Theatric Journalism.--The Intention of Performance.--The Quality of New Endeavor.--The Effect of Plays upon the Public.--Pleasant and Unpleasant Plays.--Themes in the Theatre.--The Function of Imagination.
 
 DRAMATISTS OF TO-DAY
 

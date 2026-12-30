@@ -55,13 +55,15 @@ ROBBINS LIBRARY
 
 DEPARTMENT OF PHILOSOPHY
 
-niK QtFl OT REGINALD CHAUNCEV ROBBINS
+niK QtFl OT
+REGINALD CHAUNCEV ROBBINS
 
 TRANSFERRED
 
 TO
 
-HARVARD COLLEGE LIBRARY
+HARVARD COLLEGE
+LIBRARY
 
 «r -* - w*
 
@@ -81,7 +83,8 @@ Digitized by
 
 Google
 
-BENEDICTI DE SPINOZA ETHICA
+BENEDICTI DE SPINOZA
+ETHICA
 
 r J
 
@@ -95,7 +98,8 @@ Digitized by
 
 Google
 
-BENEDICTI DE SPINOZA ETHICA
+BENEDICTI DE SPINOZA
+ETHICA
 
 ORDINE GEOMETRICO DEMONSTRATA
 
@@ -119,7 +123,8 @@ Google
 
 PJiU 3 3**7- "36.31
 
-Harvard Universitj, Philos. Dept.
+Harvard Universitj,
+Philos. Dept.
 ^obbiaa Gift.
 
 •A»VA*# CdU«f Dtftftff
@@ -328,7 +333,8 @@ SOHOLIUM L
 
 Cum finitum esse revera sit ex parte negatio, et infinitum absoluta affirmatio existenti» alicujus naturse, sequitur ergo ex sola 7. Prop., omnem substantiam debere esse infinitam.
 
-scholium IL Non dubito quin omnibus, qui de rebus confuse judicant, nec res per primas suas causas noscere consueverunt, difficile sit, demonstrationem 7. Prop. concipere; nimirum quia non distinguunt inter modificationes substantiarum et ipsas substantias, neque sciunt, quomodo res producuntur. XJnde fit, ut principium, quod res naturaJes habere vident, substantiis affingant; qui enim veras rerum causas ignorant, omnia confundunt, et sine ulla mentis repugnantia tam arbores quam homines loquentes fingunt, et homines tam ex lapidibus quam ex semine formari, et quascunque formas in alias quascunque mutari imaginantur. Sic etiam, qui naturam divinam cum humana confundunt, facile Deo affectus humanos tribuunt, prsesertim quamdiu etiam ignorant, quomodo affectus in mente producuntur. Si autem homines ad naturam substantise attenderent, minime de veritate 7. Prop. dubitarent ; imo hsec Frop. omnibus axioma esset, et inter notiones communes numeraretur. Nam per substantiam intelligerent id, quod in se est et per se concipitur, hoc est id, cujus cognitio non indiget cognitione alterius rei. Per modificationes autem id, quod in alio est, et quarum conceptus a conceptu rei, in qua sunt, formatur: quocirca modificationum non existentium veras ideas possumus habere; quandoquidem, quamvis non existant actu extra inteilectum, earum tamen essentia ita in alio comprehenditur, ut per idem concipi possint Verum substantiarum veritas extra intellectum non est, nisi in se ipsis, quia per se concipiuntur. Si quis ergo diceret, se claram et distinctam, hoc est veram ideam substantise habere, et nihilominus dubitare, num talis substantia existat, idem hercle esset, ac si diceret, se veram habere ideam, et nihilominus dubitare, num falsa sit (ut satis attendenti fit manifestum); vel, si quis statuat, substantiam creari, simul statuit, ideam falsam factam esse veram, quo sane nihii absurdius concipi potest; adeoque fatendum necessario est, substantiae existentiam, sicut ejus essentiam, setemam esse veritatem. Atque hinc alio modo concludere possumus, non dari nisi unicam ejusdem naturse, quod hic ostendere operse pretium esse duxi. Ut autem hoc ordine faciam, notandum est L, veram uniuscujusque rei definitionem nihil involvere neque exprimere praeter rei definitse naturam. Ex quo sequitur hoc IL, nempe nullam definitionem certum aliquem numerum individuo-
+scholium IL
+Non dubito quin omnibus, qui de rebus confuse judicant, nec res per primas suas causas noscere consueverunt, difficile sit, demonstrationem 7. Prop. concipere; nimirum quia non distinguunt inter modificationes substantiarum et ipsas substantias, neque sciunt, quomodo res producuntur. XJnde fit, ut principium, quod res naturaJes habere vident, substantiis affingant; qui enim veras rerum causas ignorant, omnia confundunt, et sine ulla mentis repugnantia tam arbores quam homines loquentes fingunt, et homines tam ex lapidibus quam ex semine formari, et quascunque formas in alias quascunque mutari imaginantur. Sic etiam, qui naturam divinam cum humana confundunt, facile Deo affectus humanos tribuunt, prsesertim quamdiu etiam ignorant, quomodo affectus in mente producuntur. Si autem homines ad naturam substantise attenderent, minime de veritate 7. Prop. dubitarent ; imo hsec Frop. omnibus axioma esset, et inter notiones communes numeraretur. Nam per substantiam intelligerent id, quod in se est et per se concipitur, hoc est id, cujus cognitio non indiget cognitione alterius rei. Per modificationes autem id, quod in alio est, et quarum conceptus a conceptu rei, in qua sunt, formatur: quocirca modificationum non existentium veras ideas possumus habere; quandoquidem, quamvis non existant actu extra inteilectum, earum tamen essentia ita in alio comprehenditur, ut per idem concipi possint Verum substantiarum veritas extra intellectum non est, nisi in se ipsis, quia per se concipiuntur. Si quis ergo diceret, se claram et distinctam, hoc est veram ideam substantise habere, et nihilominus dubitare, num talis substantia existat, idem hercle esset, ac si diceret, se veram habere ideam, et nihilominus dubitare, num falsa sit (ut satis attendenti fit manifestum); vel, si quis statuat, substantiam creari, simul statuit, ideam falsam factam esse veram, quo sane nihii absurdius concipi potest; adeoque fatendum necessario est, substantiae existentiam, sicut ejus essentiam, setemam esse veritatem. Atque hinc alio modo concludere possumus, non dari nisi unicam ejusdem naturse, quod hic ostendere operse pretium esse duxi. Ut autem hoc ordine faciam, notandum est L, veram uniuscujusque rei definitionem nihil involvere neque exprimere praeter rei definitse naturam. Ex quo sequitur hoc IL, nempe nullam definitionem certum aliquem numerum individuo-
 
 1) Fortasse : vel finitam vel infinitam.
 
@@ -530,7 +536,8 @@ COBOLLABIUM IEL
 
 Sequitur III ., Deum esse absolute causam primam.
 
-PKOPOSITIO XVIL Deus ex solis suce naturce legibus, et a nemine coactus agit.
+PKOPOSITIO XVIL
+Deus ex solis suce naturce legibus, et a nemine coactus agit.
 
 DEMONSTBATIO.
 
@@ -572,7 +579,8 @@ Deus est omnium rerum causa immanens, non vero transiens.
 
 DEMONSTRATIO.
 
-Omnia, quae sunt, in Deo sunt et per Deum concipi debent (per Prop. 15.); adeoque (per Coroll. 1. Prop. 16. hujus) Deus rerum, qusB in ipso sunt, est causa; quod est primum. Deinde extra Deum nulla potest dari substantia {per Prop. 14), hoc est (per Defin. 3.) res, quae extra Deum in se sit; quod erat secundum. Deus ergo est omnium rerum causa immanens, non vero transiens. Q. E. D.
+Omnia, quae sunt, in Deo sunt et per Deum concipi debent (per
+Prop. 15.); adeoque (per Coroll. 1. Prop. 16. hujus) Deus rerum, qusB in ipso sunt, est causa; quod est primum. Deinde extra Deum nulla potest dari substantia {per Prop. 14), hoc est (per Defin. 3.) res, quae extra Deum in se sit; quod erat secundum. Deus ergo est omnium rerum causa immanens, non vero transiens. Q. E. D.
 
 PROPOSITIO XIX.
 Deus, sive omnia Dei attributa sunt ceterna.
@@ -808,7 +816,8 @@ SCHOLIUM L
 Quoniam his luce meridiana clarius ostendi, nihil absolute in rebus dari, propter quod contingentes dicantur, explicare jam paucis volo, quid nobis per Gontingens erit intelligendum ; sed prius, quid per Necessarium, et Impossibile. Res aliqua necessaria dicitur, vel ratione suse essentise, vel ratione causse. Rei enim alicujus existentia vel ex ipsius essentia et definitione, vel ex data causa efficiente necessario sequitur. Deinde bis etiam de causis res aliqua impossibilis dicitur; nimirum quia vel ipsius essentia seu definitio contradictionem involvit, vel quia nulla causa externa datur, ad talem rem producendam determinata. At res aliqua nullft ali& de causa contingens dicitur, nisi respectu defectus nostre cognitionis. Ees enim, cujus essentiam contradictionem involvere ignoramus, vel de qua probe scimus, eandem nullam contradictionem involvere et tamen de ipsius existentia nihil certo affirmare possumus, propterea quod ordo causarum nos latet; ea nunquam, nec ut necessaria, nec ut impossibilis videri nobis potest, ideoque eandem vel contingentem, vel possibilem vocamus.
 
 soholitjm n.
-Ex precedentibus clare sequitur, res summa perfectione a Deo fuisse productas: quandoquidem ex data perfectissima natura necessario secutaB sunt. Neque hoc Deum ullius arguit imperfectionis ; ipsius enim perfectio hoc nos affirmare coegit. Imo ex hujus contrario clare sequeretur (ut modo ostendi), Deum non esse summe perfectum ; nimirum quia, si res alio modo fuissent producto, Deo alia natura esset tribuenda, diversa ab ea, quam ex consideratione Entis perfectissimi coacti sumus ei tribuere. Yerum non dubito, quin multi hanc sententiam ut absurdam explodant, nec animum ad eandem perpendendam instituere velint; idque nulla alia de causa, quam quia Deo aliam libertatem assueti sunt tribuere, longe diversam ab illa, qu» a nobis (Defin. 7. f ) tradita est; videlicet absolutam voluntatem. Yerum neque etiam dubito, si rem meditari vellent, nostrarumque demonstrationum seriem recte secum perpendere, quin tandem talem libertatem, qualem jam Deo tribuunt, non tantum ut nugatoriam, sed ut magnum scientise obstaculum, plane rejiciant Nec opus est, ut ea, quse in Scholio Fropositionis 17. dicta sunt, hic repetam. Attamen in eorum gratiam adhuc ostendam, quod, quamvis concedatur, voluntatem ad Dei essentiam pertinere, ex ejus perfectione nihilominus sequatur, res nullo alio* potuisse modo neque ordine a Deo creari; quod facile erit ostendere, si prius consideremus id, quod ipsimet concedunt, videlicet ex solo Dei decreto et voluntate pendere, ut unaquseque res id, quod est, sii Nam alias Deus omnium rerum causa non esset. Deinde quod omnia Dei decreta ab seterno ab ipso Deo sancita fuerunt. Nam alias imper-
+Ex precedentibus clare sequitur, res summa perfectione a Deo fuisse productas: quandoquidem ex data perfectissima natura necessario secutaB sunt. Neque hoc Deum ullius arguit imperfectionis ; ipsius enim perfectio hoc nos affirmare coegit. Imo ex hujus contrario clare sequeretur (ut modo ostendi), Deum non esse summe perfectum ; nimirum quia, si res alio modo fuissent producto, Deo alia natura esset tribuenda, diversa ab ea, quam ex consideratione Entis perfectissimi coacti sumus ei tribuere. Yerum non dubito, quin multi hanc sententiam ut absurdam explodant, nec animum ad eandem perpendendam instituere velint; idque nulla alia de causa, quam quia Deo aliam libertatem assueti sunt tribuere, longe diversam ab illa, qu» a nobis (Defin. 7. f ) tradita est; videlicet absolutam voluntatem. Yerum neque etiam dubito, si rem meditari vellent, nostrarumque demonstrationum seriem recte secum perpendere, quin tandem talem libertatem, qualem jam Deo tribuunt, non tantum ut nugatoriam, sed ut magnum scientise obstaculum, plane rejiciant Nec opus est, ut ea, quse in Scholio Fropositionis 17. dicta sunt, hic repetam. Attamen in eorum gratiam adhuc ostendam, quod, quamvis concedatur, voluntatem ad Dei essentiam pertinere, ex ejus perfectione nihilominus sequatur, res nullo alio* potuisse modo neque ordine a Deo creari; quod facile erit ostendere, si prius consideremus id, quod ipsimet concedunt, videlicet ex solo Dei decreto et voluntate pendere, ut unaquseque res id, quod est, sii Nam alias Deus omnium rerum causa non esset. Deinde quod omnia
+Dei decreta ab seterno ab ipso Deo sancita fuerunt. Nam alias imper-
 
 1) Sigwart. — Ed. Pr. : Defin. 6.
 
@@ -818,7 +827,8 @@ Google
 
 22 ETHIGES PABS L
 
-fectionis et inconstantise argueretur. At cum in seterno non detur quando, ante, nec post: hinc, ex sola scilicet Dei perfectione, sequitur, Deum aliud decernere nunquam posse, nec unquam potuisse; sive Deum ante sua decreta non fuisse, nec sine ipsis esse posse. At dicunt, quod, quamvis supponeretur, quod Deus aliam rerum naturam fecisset, vel quod ab «terno aliud de Natura ejusque ordine decrevisset, nulla inde in Deo sequeretur imperfectio. Verum si hoc dicant, concedent simul, Deum posse sua mutare decreta. Nam si Deus de Natura ejusque ordine aliud, quam decrevit, decrevisset ; hoc est, ut aliud de Natura volui&et et concepisset; alium necessario, quam jam habet intellectum, et aliam, quam jam habet voluntatem, habuisset Et si Deo alium intellectum aliamque voluntatem tribuere licet, absque ulla ejus essentise ejusque perfectionis mutatione ; quid causse est, cur jam non possit sua de rebus creatis decreta mutare, et nihilominus seque perfectus manere? Ejus enim intellectus et voluntas circa res creatas et earum ordinem, in respectu su® essentice et perfectionis, perinde est quomodocunque concipiatur. Deinde omnes, quos vidi, Philosophi concedunt, nullum in Deo dari intellectum potentiS, sed tantum actu; cum autem et ejus intellectus et ejus voluntas ab ejusdem essentia non distinguantur, ut etiam omnes concedunt, sequitur ergo hinc etiam, quod, si Deus alium intellectum actu habuisset, et aliam voluntatem, ejus etiam essentia alia necessario esset; ac proinde (ut a principio conclusi), si aliter res, quam jam sunt, a Deo product» essent, Dei intellectus ejusque voluntas, hoc est (ut conceditur) ejus essentia, alia esse deberet, quod est absurdum.
+fectionis et inconstantise argueretur. At cum in seterno non detur quando, ante, nec post: hinc, ex sola scilicet Dei perfectione, sequitur, Deum aliud decernere nunquam posse, nec unquam potuisse; sive
+Deum ante sua decreta non fuisse, nec sine ipsis esse posse. At dicunt, quod, quamvis supponeretur, quod Deus aliam rerum naturam fecisset, vel quod ab «terno aliud de Natura ejusque ordine decrevisset, nulla inde in Deo sequeretur imperfectio. Verum si hoc dicant, concedent simul, Deum posse sua mutare decreta. Nam si Deus de Natura ejusque ordine aliud, quam decrevit, decrevisset ; hoc est, ut aliud de Natura volui&et et concepisset; alium necessario, quam jam habet intellectum, et aliam, quam jam habet voluntatem, habuisset Et si Deo alium intellectum aliamque voluntatem tribuere licet, absque ulla ejus essentise ejusque perfectionis mutatione ; quid causse est, cur jam non possit sua de rebus creatis decreta mutare, et nihilominus seque perfectus manere? Ejus enim intellectus et voluntas circa res creatas et earum ordinem, in respectu su® essentice et perfectionis, perinde est quomodocunque concipiatur. Deinde omnes, quos vidi, Philosophi concedunt, nullum in Deo dari intellectum potentiS, sed tantum actu; cum autem et ejus intellectus et ejus voluntas ab ejusdem essentia non distinguantur, ut etiam omnes concedunt, sequitur ergo hinc etiam, quod, si Deus alium intellectum actu habuisset, et aliam voluntatem, ejus etiam essentia alia necessario esset; ac proinde (ut a principio conclusi), si aliter res, quam jam sunt, a Deo product» essent, Dei intellectus ejusque voluntas, hoc est (ut conceditur) ejus essentia, alia esse deberet, quod est absurdum.
 
 Oum itaque res nullo alio modo nec ordine a Deo produci potuerint; et, hoc verum esse, ex summa Dei perfectione sequatur; nulla profecto sana ratio persuadere nobis potest, ut credamus, quod Deus noluerit omnia, qu® in suo intellectu sunt, eadem illa perfectione, qua ipsa intelligit, creare. At dicent, in rebus nullam esse perfectionem neque imperfectionem ; sed id, quod in ipsis est, propter quod perfecte sunt aut imperfectfiB, et ftonse aut malse dicuntur, a Dei tantum voluntate pendere; atque adeo si Deus voluisset, potuisset efficere, ut id, quod jam perfectio est, summa esset imperfectio, et contra. Yerum quid hoc aliud esset, quam aperte affirmare, quod Deus, qui id, quod vult, necessario intelligit, sua voluntate efficere potest, ut res alio modo, quam intelligit, intelligat; quod (ut modo ostendi) magnum est absurdum. Quare argumentum in ipsos retorquere possum, hoc modo.
 Omnia a Dei potestate pendent. XJt res itaque aliter se habere possint, Dei necessario voluntas aliter se habere etiam deberet; atqui Dei voluntas aliter se habere nequit (ut modo ex Dei perfectione evidentissime ostendimus). Ergo neque res aliter se habere possunt. Fateor, hanc opinionem, quse omnia indifferenti cuidam Dei voluntati subjicit, et ab ipsius beneplacito omnia pendere statuit, minus a vero aberrare, quam illorum, qui statuunt, Deum omnia sub ratione boni agere.
@@ -985,7 +995,8 @@ Y. Nullas res singulares, preter corpora et cogitandi modos, sentimus nec percip
 
 Postxdata vide post 13. Propositionem.
 
-PROPOSITIO L Cogitatio aUributum Dei est, sive Deus est res cogitans.
+PROPOSITIO L
+Cogitatio aUributum Dei est, sive Deus est res cogitans.
 
 DEMONSTBATIO.
 
@@ -1046,7 +1057,8 @@ Google
 
 DEMONSTRATIO.
 
-patet quidem ex Fropositione 3. hujus. Ibi enim concludebamus, Deum ideam su® essenti», et omnium, qu» ex ea necessario sequuntur, formare posse ex hoc solo, nempe quod Deus est res cogitans, et non ex eo, quod sit suce idece objectum. Quare esse formale idearum Deum, quatenus est res cogitans, pro causa agnoscit Sed aliter hoc modo demonstratur. Esse formale idearum modus est cogitandi (tU per se notum), hoc est (per Corott. Prop. 25. p. 1.) modus, quiDei naturam quatenus est res cogitans certo modo exprimit, adeoque (per Prop. 10. p. 1.) nullius alterius attributi Dei conceptum involvit, et consequenter (per Axiom. 4. p. 1.) nullius alterius attributi nisi cogitationis est effectus: adeoque esse formale idearum Deum, quatenus tantum ut res cogitans consideratur, etc. Q. E. D.
+patet quidem ex Fropositione 3. hujus. Ibi enim concludebamus,
+Deum ideam su® essenti», et omnium, qu» ex ea necessario sequuntur, formare posse ex hoc solo, nempe quod Deus est res cogitans, et non ex eo, quod sit suce idece objectum. Quare esse formale idearum Deum, quatenus est res cogitans, pro causa agnoscit Sed aliter hoc modo demonstratur. Esse formale idearum modus est cogitandi (tU per se notum), hoc est (per Corott. Prop. 25. p. 1.) modus, quiDei naturam quatenus est res cogitans certo modo exprimit, adeoque (per Prop. 10. p. 1.) nullius alterius attributi Dei conceptum involvit, et consequenter (per Axiom. 4. p. 1.) nullius alterius attributi nisi cogitationis est effectus: adeoque esse formale idearum Deum, quatenus tantum ut res cogitans consideratur, etc. Q. E. D.
 
 PROPOSITIO VI.
 
@@ -1054,14 +1066,16 @@ Cujuscunque attributi modi Deum, quatenus tantum sub ilio attributo, eujus modi 
 
 DEMONSTRATIO.
 
-Unumquodque enim attributum per se absque alio concipitur (per Prop. 10. p. 1). Quare uniuscujusque attributi modi conceptum sui attributi, non autem alterius involvunt; adeoque (per Axiom. 4. p. 1).
+Unumquodque enim attributum per se absque alio concipitur (per
+Prop. 10. p. 1). Quare uniuscujusque attributi modi conceptum sui attributi, non autem alterius involvunt; adeoque (per Axiom. 4. p. 1).
 Deum, quatenus tantum sub illo attributo, cujus modi sunt, et non quatenus sub ullo alio consideratur, pro causa habent. Q. E. D.
 
 COROLLARIUM.
 
 Hinc sequitur, quod esse formale rerum, qu» modi non sunt cogitandi, non sequitur ideo ex divina natura, quia res prius cognovit; sed eodem modo eademque necessitate res ideatae ex suis attributis consequuntur et concluduntur, ac ideas ex attributo Gogitationis consequi ostendimus.
 
-PROPOSITIO VIL Ordo et connexio idearum idem est, ae ordo et connexio rerum.
+PROPOSITIO VIL
+Ordo et connexio idearum idem est, ae ordo et connexio rerum.
 
 DBMONSTRATIO.
 
@@ -1170,7 +1184,8 @@ Essentia hominis (per Corott. prceced. Frop.) a certis Dei attributorum modis co
 
 COBOLLIRIUM,
 
-Hinc sequitur, Mentem humanam partem esse infiniti intellectus Dei; ac proinde cum dicimus, Mentem humanam hoc vel illud percipere, niMl aliud dicimus, quam quod Deus, non quatenus infinitus est, sed quatenus per naturam humanse Mentis explicatur, sive quatenus humanse Mentis essentiam constituit, hanc vel illam habet ideam ; et cum dicimus Deum hanc vel illam ideam habere, non tantum quatenus naturam humanse Mentis constituit, sed quatenus simul cum Mente humana alterius rei etiam habet ideam, tum dicimus Mentem humanam rem ex parte, sive inadaequate percipere.
+Hinc sequitur, Mentem humanam partem esse infiniti intellectus
+Dei; ac proinde cum dicimus, Mentem humanam hoc vel illud percipere, niMl aliud dicimus, quam quod Deus, non quatenus infinitus est, sed quatenus per naturam humanse Mentis explicatur, sive quatenus humanse Mentis essentiam constituit, hanc vel illam habet ideam ; et cum dicimus Deum hanc vel illam ideam habere, non tantum quatenus naturam humanse Mentis constituit, sed quatenus simul cum Mente humana alterius rei etiam habet ideam, tum dicimus Mentem humanam rem ex parte, sive inadaequate percipere.
 
 SCHOLIUM.
 
@@ -1215,7 +1230,8 @@ Hinc sequitur, hominem Mente et Corpore constare, et Corpus humanum, prout ipsum
 
 SCHOLIUM.
 
-Ex his non tantum intelligimus, Mentem humanam unitam esse Corpori, sed etiam, quid per Mentis et Corporis unionem intelligendum sit. Yerum ipsam adsequate, sive distincte, intelligere nemo poterit, nisi prius nostri Corporis naturam adaequate cognoscat. Nam ea, quse hucusque ostendimus, admodum communia sunt, nec magis ad homines quam ad reliqua Individua pertinent, quse omnia, quamvis diversis gradibus, animata tamen sunt. Nam cujuscunque rei datur necessario in Deo idea, cujus Deus est causa, eodem modo achumani Corporis ide©: atque adeo, quicquid de idea humani Corporis diximus, id de cujuscunque rei idea necessario dicendum est. Attamen nec etiam negare possumus, ideas inter se, ut ipsa objecta, differre, unamque alia prsestantiorem esse, plusque realitatis continere, prout objectum unius objecto alterius prsestantius est, plusque realitatis continet; ac propterea ad determinandum, quid Mens humana reliquis intersit, quidque reliquis prsestet, necesse nobis est, ejus objecti, ut diximus, hoc est, Corporis humani naturam cognoscere. Eam autem hic explicare nec possum, nec id ad ea, quae demonstrare volo, necesse est.
+Ex his non tantum intelligimus, Mentem humanam unitam esse
+Corpori, sed etiam, quid per Mentis et Corporis unionem intelligendum sit. Yerum ipsam adsequate, sive distincte, intelligere nemo poterit, nisi prius nostri Corporis naturam adaequate cognoscat. Nam ea, quse hucusque ostendimus, admodum communia sunt, nec magis ad homines quam ad reliqua Individua pertinent, quse omnia, quamvis diversis gradibus, animata tamen sunt. Nam cujuscunque rei datur necessario in Deo idea, cujus Deus est causa, eodem modo achumani Corporis ide©: atque adeo, quicquid de idea humani Corporis diximus, id de cujuscunque rei idea necessario dicendum est. Attamen nec etiam negare possumus, ideas inter se, ut ipsa objecta, differre, unamque alia prsestantiorem esse, plusque realitatis continere, prout objectum unius objecto alterius prsestantius est, plusque realitatis continet; ac propterea ad determinandum, quid Mens humana reliquis intersit, quidque reliquis prsestet, necesse nobis est, ejus objecti, ut diximus, hoc est, Corporis humani naturam cognoscere. Eam autem hic explicare nec possum, nec id ad ea, quae demonstrare volo, necesse est.
 Hoc tamen in genere dico, quo Corpus aliquod reliquis aptius est ad plura simul agendum vel patiendum, eo ejus Mens reliquis aptior est ad plura simul percipiendum ; et quo unius corporis actiones magis
 
 Digitized by
@@ -1226,7 +1242,8 @@ Google
 
 ab ipso solo pendent, et quo minus alia corpora cum eodem in agendo concurrunt, eo ejus mens aptior est ad distincte intelligendum. Atque ex bis prsestantiam unius mentis pree aliis cognoscere possumus: deinde causam etiam videre, cur nostri Corporis non nisi admodum confusam habeamus cognitionem, et alia plura, quse in sequentibus ex his deducam. Qua de causa operse pretium esse duxi, haec ipsa accuratius explicare et* demonstrare, ad quod necesse est, pauca de natura corporum premittere.
 
-AXIOMA L Omnia corpora vel moventur vel quiescunt.
+AXIOMA L
+Omnia corpora vel moventur vel quiescunt.
 
 AXIOMA n.
 Unumquodque corpus jam tardius jam celerius movetur.
@@ -1247,7 +1264,8 @@ DEMONSTBATIO.
 
 In his enim omnia corpora conveniunt, quod unius ejusdemque attributi conceptum involvunt (per Defin. 1. hujus). Deinde, quod jam tardius jam celerius, et absolute jam moveri jam quiescere possunt.
 
-LEMMA IIL Corpus motum vd quiescens ad motum vd quietem determinari debuit ab alio corpore, quod etiam ad motum vel quietem determinatum fuit ab alio, et iUud iterum ab alio, et sic in infinitum.
+LEMMA IIL
+Corpus motum vd quiescens ad motum vd quietem determinari debuit ab alio corpore, quod etiam ad motum vel quietem determinatum fuit ab alio, et iUud iterum ab alio, et sic in infinitum.
 
 DEMONSTRATIO.
 
@@ -1395,7 +1413,8 @@ Si humanum Corpus affectum est modo, qui naturam Corporis alicujus extemi inwlvi
 
 DEMONSTRATIO
 
-patet. Nam quamdiu Corpus humanum sic affectum est, tamdiu Mens humana (per Prop. 12. hujus) hanc corporis affectionem contemplabitur; hoc est (per Prop. prceced.) ideam habebit modi actu existentis, quse naturam corporis externi involvit; hoc est ideam, quce existentiam vel prsesentiam naturae corporis externi non secludit, sed ponit; adeoque Mens (per Coroll. 1. prceced.) corpus externum ut actu existens, vel ut prrasens contemplabitur, donec afficiatur etc. Q. E. D.
+patet. Nam quamdiu Corpus humanum sic affectum est, tamdiu
+Mens humana (per Prop. 12. hujus) hanc corporis affectionem contemplabitur; hoc est (per Prop. prceced.) ideam habebit modi actu existentis, quse naturam corporis externi involvit; hoc est ideam, quce existentiam vel prsesentiam naturae corporis externi non secludit, sed ponit; adeoque Mens (per Coroll. 1. prceced.) corpus externum ut actu existens, vel ut prrasens contemplabitur, donec afficiatur etc. Q. E. D.
 
 COROLLARIUM.
 
@@ -1445,7 +1464,8 @@ Mens humana ipsum humanum Corpus non cognoscit, nec ipsum existere scit, nisi pe
 
 DEMONSTRATIO.
 
-Mens enim humana est ipsa idea sive cognitio Corporis humani (per Prop. 13. htejm), quse (per Prop. 9. hujus) in Deo quidem est, quatenus ali& rei singularis ideS affectus consideratur; vel, quia (per Post. 4.) Corpus humanum plurimus corporibus indiget, a quibus continuo quasi regeneratur; et ordo et connexio idearum idem est (per Prop. 7. hujus) ac ordo et connexio causarum; erit hsec idea in Deo, quatenus plurimarum rerum singularium ideis affectus consideratur. Deus itaque ideam Corporis humani habet, sive Corpus humanum cognoscit quatenus plurimis aliis ideis affectus est, et non quatenus naturam humanae Mentis constituit, hoc est (per Corott. Prop.
+Mens enim humana est ipsa idea sive cognitio Corporis humani
+(per Prop. 13. htejm), quse (per Prop. 9. hujus) in Deo quidem est, quatenus ali& rei singularis ideS affectus consideratur; vel, quia (per Post. 4.) Corpus humanum plurimus corporibus indiget, a quibus continuo quasi regeneratur; et ordo et connexio idearum idem est (per Prop. 7. hujus) ac ordo et connexio causarum; erit hsec idea in Deo, quatenus plurimarum rerum singularium ideis affectus consideratur. Deus itaque ideam Corporis humani habet, sive Corpus humanum cognoscit quatenus plurimis aliis ideis affectus est, et non quatenus naturam humanae Mentis constituit, hoc est (per Corott. Prop.
 11. hujus), Mens humana Corpus humanum non cognoscit. At idese
 affectionum Corporis in Deo sunt, quatenus humanse Mentis naturam
 
@@ -1496,7 +1516,8 @@ Google
 46 ETHICBS PAB8 n.
 
 Deum eodem modo referuntur, ac ipsse affectionum ideae ; quod eodem modo demonstratur ac Propositio 20 hujus. At idese affectionum Corporis in Mente humana sunt (per Prap. 12. hujus), hoc est (perCardtt.
-Prap. 11. hujus) in Deo, quatenus humanse Mentis essentiam constituit; ergo harum idearum idese in Deo erunt, quatenus humanse Mentis cognitionem sive ideam habet, hoc est (per Prap. 21. hujus) in ipsa Mente humana, quae propterea non tantum Gorporis affectiones, sed earum etiam ideas percipit Q. E. D.
+Prap. 11. hujus) in Deo, quatenus humanse Mentis essentiam constituit; ergo harum idearum idese in Deo erunt, quatenus humanse
+Mentis cognitionem sive ideam habet, hoc est (per Prap. 21. hujus) in ipsa Mente humana, quae propterea non tantum Gorporis affectiones, sed earum etiam ideas percipit Q. E. D.
 
 PROPOSITIO xxm.
 
@@ -1611,7 +1632,8 @@ Nos de duratione nostri Corporis nullam nisi admodum inadcequatam cognitionem hd
 
 DEMONSTRATIO.
 
-Nostri corporis duratio ab ejus essentia non dependet (per Ax. 1. hujus), nec etiam ab absoluta Dei natura (per Prop. 21. p. 1.). Sed (per Prop. 28. p. 1.) ad existendum et operandum determinatur atalibus causis, quse etiam ab aliis determinatae sunt ad existendum et operandum certa ac determinata ratione, et hra iterum ab aliis, et sic in infinitum. Nostri igitur Corporis duratio a communi Naturse ordine et rerum constitutione pendet. Qua autem ratione res constitutse sint, ejus rei adsequata cognitio datur in Deo, quatenus earum omnium ideas, et non quatenus tantum humani Corporis ideam habet (per Cordtt. Prop. 9. hujus)\ quare cognitio durationis nostri Corporis est in Deo admodum inadaequata, quatenus tantum naturam Mentis humanae constituere consideratur ; hoc est (per CoroU. Prop. 11. hujus\ hsec cognitio est in nostra Mente admodum inadeequata. Q. E. D.
+Nostri corporis duratio ab ejus essentia non dependet (per Ax. 1. hujus), nec etiam ab absoluta Dei natura (per Prop. 21. p. 1.). Sed (per Prop. 28. p. 1.) ad existendum et operandum determinatur atalibus causis, quse etiam ab aliis determinatae sunt ad existendum et operandum certa ac determinata ratione, et hra iterum ab aliis, et sic in infinitum. Nostri igitur Corporis duratio a communi Naturse ordine et rerum constitutione pendet. Qua autem ratione res constitutse sint, ejus rei adsequata cognitio datur in Deo, quatenus earum omnium ideas, et non quatenus tantum humani Corporis ideam habet (per
+Cordtt. Prop. 9. hujus)\ quare cognitio durationis nostri Corporis est in Deo admodum inadaequata, quatenus tantum naturam Mentis humanae constituere consideratur ; hoc est (per CoroU. Prop. 11. hujus\ hsec cognitio est in nostra Mente admodum inadeequata. Q. E. D.
 
 PROPOSITIO XXXL
 
@@ -1793,8 +1815,10 @@ Qui veram habet ideam, simul scit se veram habere ideam, nec de rei veritate pot
 
 DBMONSTRATIO.
 
-Idea vera in nobis est illa, quaB in Deo, quatenus per naturam Mentis humanae explicatur, est adsBquata (per CoroU. Prqp. 11. hujus).
-Ponamus itaque, dari in Deo, quatenus per naturam Mentis humanse explicatur, ideam adsequatam A. Hujus idese debet necessario dari etiam in Deo idea, quse ad Deum eodem modo refertur ac idea A (per Prop. 20. hujus, cujus Demonstratio universalis esf). At idea A ad Deum referri supponitur, quatenus per naturam Mentis humansB explicatur; ergo etiam idea idese A ad Deum eodem modo debet referri; hoc est (per idem Cordl. Prop. 11. hujus), hsec adsequata idea idese A erit in ipsa Mente, quse ideam adsequatam A habet; adeoque qui adsequatam habet ideam, sive (per Prop. 34. hujus) qui vere rem cognoscit, debet simul suae cognitionis adsequatam habere ideam, sive veram cognitionem; hoc est (ut per se manifestum\ debet simul esse certus. Q. E. D.
+Idea vera in nobis est illa, quaB in Deo, quatenus per naturam
+Mentis humanae explicatur, est adsBquata (per CoroU. Prqp. 11. hujus).
+Ponamus itaque, dari in Deo, quatenus per naturam Mentis humanse explicatur, ideam adsequatam A. Hujus idese debet necessario dari etiam in Deo idea, quse ad Deum eodem modo refertur ac idea A
+(per Prop. 20. hujus, cujus Demonstratio universalis esf). At idea A ad Deum referri supponitur, quatenus per naturam Mentis humansB explicatur; ergo etiam idea idese A ad Deum eodem modo debet referri; hoc est (per idem Cordl. Prop. 11. hujus), hsec adsequata idea idese A erit in ipsa Mente, quse ideam adsequatam A habet; adeoque qui adsequatam habet ideam, sive (per Prop. 34. hujus) qui vere rem cognoscit, debet simul suae cognitionis adsequatam habere ideam, sive veram cognitionem; hoc est (ut per se manifestum\ debet simul esse certus. Q. E. D.
 
 SCHOLIUM.
 
@@ -1821,7 +1845,8 @@ Hinc sequitur, a sola imaginatione pendere, quod res, tam respectu prateriti qua
 
 SCHOLITTM.
 
-Qua autem ratione hoc fiat, paucis explicabo. Ostendimus supra (Prop. 17. hujus cum ejus Coroll), Mentem, quamvis res non existant, eas tamen semper ut sibi prsesentes imaginari, nisi eausse occurrant, quee earum prsesentem existentiam secludant Deinde (Prqp. 18. hujus) ostendimus, quod, si Gorpus humanum semel a duobus corporibus externis simul affectum fuit, ubi Mens postea eorum alterutrum imaginabitur, statim et alterius recordabitur, hoc est, ambo ut sibi prsBsentia contemplabitur, nisi causae occurrant, quse eorum prsesentem existentiam secludant. Praeterea nemo dubitat, quin etiam tempusimaginemur, nempe ex eo, quod corpora alia aliis tardius, vel celerius, vel seque celeriter moveri imaginemur. Ponamus itaque puerum, qui heri prima vice hora matutina viderit Petrum, meridiana autem Paulum, et vespertina Simeonem, atque hodie iterum matutina hora Petrum. Ex Propositione 18. hujus patet, quod simulac matutinam lucem videt, illico solem eandem coeli, quam die prsecedenti, viderit, partem percurrentem, sive diem integrum, et simul cum tempore matutino Petrum, cum meridiano autem Paulum, et cum vespertino Simeonem imaginabitur, hoc est, Pauli et Simeonis existentiam cum relatione ad futurum tempus imaginabitur ; et contra, si hora vespertina Simeonem videat, Paulum et Petrum ad tempus praeteritum referet, eosdem scilicet simul cum tempore praeterito imaginando; atque haee eoconstantius, quo seepius eos eodem hoc ordine viderit. Quod si aliquando contingat, ut alia quadam vespera loco Simeonis Jacobum videat, tum sequenti mane cum tempore vespertino jam Simeonem, jam Jacobum, non vero ambos simul imaginabitur. Nam alterutrum tantum, non autem ambos simul tempore vespertino vidisse supponitur. Fluctuabi-
+Qua autem ratione hoc fiat, paucis explicabo. Ostendimus supra
+(Prop. 17. hujus cum ejus Coroll), Mentem, quamvis res non existant, eas tamen semper ut sibi prsesentes imaginari, nisi eausse occurrant, quee earum prsesentem existentiam secludant Deinde (Prqp. 18. hujus) ostendimus, quod, si Gorpus humanum semel a duobus corporibus externis simul affectum fuit, ubi Mens postea eorum alterutrum imaginabitur, statim et alterius recordabitur, hoc est, ambo ut sibi prsBsentia contemplabitur, nisi causae occurrant, quse eorum prsesentem existentiam secludant. Praeterea nemo dubitat, quin etiam tempusimaginemur, nempe ex eo, quod corpora alia aliis tardius, vel celerius, vel seque celeriter moveri imaginemur. Ponamus itaque puerum, qui heri prima vice hora matutina viderit Petrum, meridiana autem Paulum, et vespertina Simeonem, atque hodie iterum matutina hora Petrum. Ex Propositione 18. hujus patet, quod simulac matutinam lucem videt, illico solem eandem coeli, quam die prsecedenti, viderit, partem percurrentem, sive diem integrum, et simul cum tempore matutino Petrum, cum meridiano autem Paulum, et cum vespertino Simeonem imaginabitur, hoc est, Pauli et Simeonis existentiam cum relatione ad futurum tempus imaginabitur ; et contra, si hora vespertina Simeonem videat, Paulum et Petrum ad tempus praeteritum referet, eosdem scilicet simul cum tempore praeterito imaginando; atque haee eoconstantius, quo seepius eos eodem hoc ordine viderit. Quod si aliquando contingat, ut alia quadam vespera loco Simeonis Jacobum videat, tum sequenti mane cum tempore vespertino jam Simeonem, jam Jacobum, non vero ambos simul imaginabitur. Nam alterutrum tantum, non autem ambos simul tempore vespertino vidisse supponitur. Fluctuabi-
 
 Digitized by
 
@@ -1874,7 +1899,8 @@ Mens humana adwquatam habet cognitionem ceternce et infinitce essentice Dei.
 
 DEMONSTBATIO.
 
-Mens humana ideas habet (per Prop. 22. hujus), ex quibus (per Prop. 23. hujus) se suumque Corpus (per Prop. 19. hujus) et (per CordU. 1. ! ) Prop. 16. et per Prop. 17. hujus) corpora externa, ut actu existentia, percipit; adeoque (per Prop. 45. et 46. hujus) cognitionem seternse et infinitae essentise Dei habet adsequatam. Q. E. D.
+Mens humana ideas habet (per Prop. 22. hujus), ex quibus (per
+Prop. 23. hujus) se suumque Corpus (per Prop. 19. hujus) et (per CordU. 1. ! ) Prop. 16. et per Prop. 17. hujus) corpora externa, ut actu existentia, percipit; adeoque (per Prop. 45. et 46. hujus) cognitionem seternse et infinitae essentise Dei habet adsequatam. Q. E. D.
 
 SCHOLIUM.
 
@@ -2074,7 +2100,8 @@ Google
 
 DB AFFECTIBUS. 69
 
-nihil minus in potestate habere quam linguam, nec minus posse quam appetitus moderari suos; unde factum, ut plerique credant, nos ea tantum libere agere, quae leviter petimus, quia earum rerum appetitus facile contrahi potest memoriS alterius rei, ctyus frequenter recordamur; sed illa minime, quse magno cum affectu petimus, et qui alterius rei memoriS sedari nequit Verumenimvero nisi experti essent, nos plura agere, quorum postea pcenitet, nosque ssepe, quando sc. contrariis affectibus conflictamur, meliora videre et deteriora sequi, nihil impediret, quo minus crederent, nos omnia libere agere. Sic infans se lac libere appetere credit, puer autem iratus vindictam velle, et timidus fugam. Ebrius deinde credit, se ex libero Mentis decreto ea loqui, quae postea sobrius vellet tacuisse: sic delirans, garrula, puer, et hujus farinse plurimi, ex libero Mentis decreto credunt loqui, cum tamen loquendi impetum, quem habent, continere nequeant; ita ut ipsa experientia non minus clare quam Ratio doceat, quod homines ea sola de causa liberos se esse credant, quia suarum actionum sunt conscii, et causarum, a quibus determinantur, ignari; et preeterea, quod Mentis decreta nihil sint praeter ipsos appetitus, quse propterea varia sunt pro varia Corporis dispositione. Nam unusquisque ex suo affectu omnia moderatur, et qui praeterea contrariis affectibus conflictantur, quid velint, nesciunt; qui autem nullo, facili momento huc atque illuc pelluntur. Qu» omnia profecto clare ostendunt, Mentis tam decretum, quam appetitum et Gorporis determinationem, simul esse naturfi, vel potius unam eandemque rem, quam, quando sub Gogitationis attributo consideratur et per ipsum explicatur, Decretum appellamus, et quando sub Extensionis attributo consideratur, et ex legibus motus et quietis deducitur, Determinationem vocamus; quod adhuc clarius ex jam dicendis patebit. Nam aliud est, quod hic apprime notari vellem, nempe qudd nos nihil ex Mentis decreto agere possumu8, nisi ejus recordemur. Ex. gr. non possumus verbum loqui, nisi ejusdem recordemur. Deinde in libera Mentis potestate non est, rei alicujus recordari vel ejusdem oblivisci. Quare hoc tantum in Mentis potestate esse creditur, qudd rem, cujus recordamur, vel tacere vel loqui ex solo Mentis decreto possumus. Yerum cum nos loqui somniamus, credimus nos ex libero Mentis decreto loqui, nec tamen loquimur, vel, si loquimur, id ex Corporis spontaneo motu fit Somniamus deinde, nos quaedam homines celare, idque eodem Mentis decreto, quo, dum vigilamus, ea, quae scimus, tacemus. Somniamus denique, nos ex Mentis decreto queedam agere, quee, dum vigilamus, non audemus. Atque adeo pervelim scire, an in Mente duo decretorum genera dentur, Phantasticorum unum, et Liberorum alterum? Quod si eo usque insanire non libet, necessario concedendum est, hoc Mentis decretum, quod liberum esse creditur, ab ipsa imaginatione sive memoria non distingui, nec aliud esse prseter illam affirmationem, quam idea, quatenus idea est, necessario involvit (vide Pr. 49. p. 2.). Atque adeo hsec Mentis decreta e&dem necessitate in Mente oriuntur, ac ideae rerum actu existentium. Qui igitur credunt, se ex libero Mentis decreto loqui, vel tacere, vel quicquam agere, oculis apertis somniant
+nihil minus in potestate habere quam linguam, nec minus posse quam appetitus moderari suos; unde factum, ut plerique credant, nos ea tantum libere agere, quae leviter petimus, quia earum rerum appetitus facile contrahi potest memoriS alterius rei, ctyus frequenter recordamur; sed illa minime, quse magno cum affectu petimus, et qui alterius rei memoriS sedari nequit Verumenimvero nisi experti essent, nos plura agere, quorum postea pcenitet, nosque ssepe, quando sc. contrariis affectibus conflictamur, meliora videre et deteriora sequi, nihil impediret, quo minus crederent, nos omnia libere agere. Sic infans se lac libere appetere credit, puer autem iratus vindictam velle, et timidus fugam. Ebrius deinde credit, se ex libero Mentis decreto ea loqui, quae postea sobrius vellet tacuisse: sic delirans, garrula, puer, et hujus farinse plurimi, ex libero Mentis decreto credunt loqui, cum tamen loquendi impetum, quem habent, continere nequeant; ita ut ipsa experientia non minus clare quam Ratio doceat, quod homines ea sola de causa liberos se esse credant, quia suarum actionum sunt conscii, et causarum, a quibus determinantur, ignari; et preeterea, quod Mentis decreta nihil sint praeter ipsos appetitus, quse propterea varia sunt pro varia Corporis dispositione. Nam unusquisque ex suo affectu omnia moderatur, et qui praeterea contrariis affectibus conflictantur, quid velint, nesciunt; qui autem nullo, facili momento huc atque illuc pelluntur. Qu» omnia profecto clare ostendunt, Mentis tam decretum, quam appetitum et Gorporis determinationem, simul esse naturfi, vel potius unam eandemque rem, quam, quando sub
+Gogitationis attributo consideratur et per ipsum explicatur, Decretum appellamus, et quando sub Extensionis attributo consideratur, et ex legibus motus et quietis deducitur, Determinationem vocamus; quod adhuc clarius ex jam dicendis patebit. Nam aliud est, quod hic apprime notari vellem, nempe qudd nos nihil ex Mentis decreto agere possumu8, nisi ejus recordemur. Ex. gr. non possumus verbum loqui, nisi ejusdem recordemur. Deinde in libera Mentis potestate non est, rei alicujus recordari vel ejusdem oblivisci. Quare hoc tantum in Mentis potestate esse creditur, qudd rem, cujus recordamur, vel tacere vel loqui ex solo Mentis decreto possumus. Yerum cum nos loqui somniamus, credimus nos ex libero Mentis decreto loqui, nec tamen loquimur, vel, si loquimur, id ex Corporis spontaneo motu fit Somniamus deinde, nos quaedam homines celare, idque eodem Mentis decreto, quo, dum vigilamus, ea, quae scimus, tacemus. Somniamus denique, nos ex Mentis decreto queedam agere, quee, dum vigilamus, non audemus. Atque adeo pervelim scire, an in Mente duo decretorum genera dentur, Phantasticorum unum, et Liberorum alterum? Quod si eo usque insanire non libet, necessario concedendum est, hoc Mentis decretum, quod liberum esse creditur, ab ipsa imaginatione sive memoria non distingui, nec aliud esse prseter illam affirmationem, quam idea, quatenus idea est, necessario involvit (vide Pr. 49. p. 2.). Atque adeo hsec Mentis decreta e&dem necessitate in Mente oriuntur, ac ideae rerum actu existentium. Qui igitur credunt, se ex libero Mentis decreto loqui, vel tacere, vel quicquam agere, oculis apertis somniant
 
 Digitized by
 
@@ -2108,7 +2135,8 @@ DBMONSTEATIO.
 
 Si enim inter se convenire, vel in eodem subjecto simul esse possent, posset ergo in eodem subjecto aliquid dari, quod ipsum posset destruere, quod (per Prop. prceced.) est absurdum. Ergo res etc. Q. E. D.
 
-PROPOSITIO YL Unaquceque res, quantum in se est, in suo esse perseverare conatur.
+PROPOSITIO YL
+Unaquceque res, quantum in se est, in suo esse perseverare conatur.
 
 DEMONSTBATIO.
 
@@ -2128,7 +2156,8 @@ Conatus, quo unaquceque res in suo esse perseverare conatur, nihU est prceter ip
 
 DEMONSTBATIO.
 
-Ex data cujuscunque rei essentia qusedam necessario sequuntur (per Prop. 36. p. i.), nec res aliud possunt, quam id, quod ex determinata earum natura necessario sequitur (per Prop. 29. p. l.)\ quare ctguscunque rei potentia sive conatus, quo ipsa vel sola vel cum aliis quidquam agit vel agere conatur, hoc est (per Prop. 6. hujus) potentia sive conatus, quo in suo esse perseverare conatur, nihil est proter ipsius rei datam sive actualem essentiam. Q. E. D.
+Ex data cujuscunque rei essentia qusedam necessario sequuntur
+(per Prop. 36. p. i.), nec res aliud possunt, quam id, quod ex determinata earum natura necessario sequitur (per Prop. 29. p. l.)\ quare ctguscunque rei potentia sive conatus, quo ipsa vel sola vel cum aliis quidquam agit vel agere conatur, hoc est (per Prop. 6. hujus) potentia sive conatus, quo in suo esse perseverare conatur, nihil est proter ipsius rei datam sive actualem essentiam. Q. E. D.
 
 propositio vm.
 
@@ -2164,7 +2193,8 @@ Idea, quce Corporis nostri existentiam sedudit, in nostra Mente dari nequity sed
 
 DEMONSTRATIO.
 
-Quicquid Gorpus nostrum potest destruere, in eodem dari nequit (per Prop. 5. hujus), adeoque neque ejus rei idea potest in Deo dari, quatenus nostri Corporis ideam habet (per CoroU. Prop. 9. p. 2.) ; hoc est (per Prop. 11. et 13. p. £.), ejus rei idea in nostra Mente dari nequit; sed contra, quoniam (per Prop. 11. et 13. p. 2.) primum, quod Mentis essentiam constituit, est idea corporis actu existentis, primum et prsecipuum nostr» Mentis conatus est (per Prop. 7. hujus), Corporis nostri existentiam affirmare; atque adeo idea, qu® Corporis nostri existentiam negat, nostr» Menti est contraria. Q. E. 2>.
+Quicquid Gorpus nostrum potest destruere, in eodem dari nequit
+(per Prop. 5. hujus), adeoque neque ejus rei idea potest in Deo dari, quatenus nostri Corporis ideam habet (per CoroU. Prop. 9. p. 2.) ; hoc est (per Prop. 11. et 13. p. £.), ejus rei idea in nostra Mente dari nequit; sed contra, quoniam (per Prop. 11. et 13. p. 2.) primum, quod Mentis essentiam constituit, est idea corporis actu existentis, primum et prsecipuum nostr» Mentis conatus est (per Prop. 7. hujus), Corporis nostri existentiam affirmare; atque adeo idea, qu® Corporis nostri existentiam negat, nostr» Menti est contraria. Q. E. 2>.
 
 PROPOSITIO XL
 
@@ -2188,7 +2218,9 @@ DE APPECTIBtrS. 73
 
 Fartis explicare, ut clarius intelligatur, qua ratione idea idese sit contraria.
 
-In Scholio Propositionis 17. Partis 2. ostendimus, ideam, quse Mentis essentiam constituit, Corporis existentiam tamdiu involvere, quamdiu ipsum Gorpus existit. Deinde ex iis, quse in Coroll. Prop. 8 Part. 2. et in ejusdem SchoL ostendimus, sequitur, prsesentem nostrse Mentis existentiam ab hoc solo pendere, quod sc. Mens actualem Corporis existentiam involvit. Denique Mentis potentiam, qua ipsa res imaginatur earuraque recordatur, ab hoc etiam pendere ostendimus (vid. Prop. 17. et 18. p. 2. cum ejus Scholio), quod ipsa actualem Corporis existentiam involvit. Ex quibus sequitur, Mentis prsesentem existentiam ejusque imaginandi potentiam tolli, simulatque Mens prsesentem Corporis existentiam affirmare desinit At causa, cur Mens hanc Corporis existentiam affirmare desinit, non potest esse ipsaMens (per Prop. 4. hujus), nec etiam, quod Corpus esse desinit. Nam (per Prop. 6. p. 2.) causa, cur Mens Corporis existentiam affirmat, non est, quia Corpus existere incepit: quare, per eandem rationem, nec ipsius Corporis existentiam affirmare desinit, quia Corpus esse desinit ; sed (per Prop. 17. l ) p. 2.) hoc ab alia idea oritur, quse nostri Corporis, et consequenter nostrse Mentis, prsesentem existentiam secludit, quseque adeo idese, quse nostrse Mentis essentiam constituit, est contraria.
+In Scholio Propositionis 17. Partis 2. ostendimus, ideam, quse
+Mentis essentiam constituit, Corporis existentiam tamdiu involvere, quamdiu ipsum Gorpus existit. Deinde ex iis, quse in Coroll. Prop. 8 Part. 2. et in ejusdem SchoL ostendimus, sequitur, prsesentem nostrse Mentis existentiam ab hoc solo pendere, quod sc. Mens actualem
+Corporis existentiam involvit. Denique Mentis potentiam, qua ipsa res imaginatur earuraque recordatur, ab hoc etiam pendere ostendimus (vid. Prop. 17. et 18. p. 2. cum ejus Scholio), quod ipsa actualem Corporis existentiam involvit. Ex quibus sequitur, Mentis prsesentem existentiam ejusque imaginandi potentiam tolli, simulatque Mens prsesentem Corporis existentiam affirmare desinit At causa, cur Mens hanc Corporis existentiam affirmare desinit, non potest esse ipsaMens (per Prop. 4. hujus), nec etiam, quod Corpus esse desinit. Nam (per Prop. 6. p. 2.) causa, cur Mens Corporis existentiam affirmat, non est, quia Corpus existere incepit: quare, per eandem rationem, nec ipsius Corporis existentiam affirmare desinit, quia Corpus esse desinit ; sed (per Prop. 17. l ) p. 2.) hoc ab alia idea oritur, quse nostri Corporis, et consequenter nostrse Mentis, prsesentem existentiam secludit, quseque adeo idese, quse nostrse Mentis essentiam constituit, est contraria.
 
 PROPOSITIO xn.
 Mens } quantum potest, ea imaginari conatur, quce Corporis agendi potentiam augent vel juvant.
@@ -2198,7 +2230,8 @@ DEMONSTRATIO.
 Quamdiu humanum Corpus affectum est modo, qui naturam corporis alicujus externi involvit, tamdiu Mens humana idem corpus ut prsesens contemplabitur (per Prop. 17. p. 2.), et consequenter (per Prop. 7. p. 2.), quamdiu Mens humana aliquod externum corpus ut prsesens contemplatur, hoc est (per ejusdem Prop. 17. *) Schol.) imaginatur, tamdiu humanum Corpus affectum est modo, qui naturam ejusdem corporis externi involvit; atque adeo, quamdiu Mens ea imaginatur, quse Corporis nostri agendi potentiam augent veljuvant,tamdiu Corpus affectum est modis, qui ejusdem agendi potentiam augent vel juvant (vid. Post. 1. hujus); et consequenter (per Prop. 11. hujus) tamdiu Mentis cogitandi potentia augetur vel juvatur; acproinde(par Prop. 6. vd 9. hujus) Mens, quantum potest, eadem imaginari conatur.
 Q. R D.
 
-PROPOSITIO XHL Cum Mens ea imaginatur, quce Corporis agendi potentiam minuunt vd coercent, conatur y quantum potest, rerum recordari, quce horum existentiam sedudunt.
+PROPOSITIO XHL
+Cum Mens ea imaginatur, quce Corporis agendi potentiam minuunt vd coercent, conatur y quantum potest, rerum recordari, quce horum existentiam sedudunt.
 
 1) Ed. Pr.: per Prop. 8. ». 2.
 
@@ -2216,11 +2249,13 @@ Quamdiu Mens quicquam tale imaginatur, tamdiu Mentis et Corporis potentia minuit
 
 COBOLLABITJM.
 
-Hinc sequitur, quod Mens ea imaginari aversatur, qu» ipsius et Corporis potentiam minuunt vel coercent.
+Hinc sequitur, quod Mens ea imaginari aversatur, qu» ipsius et
+Corporis potentiam minuunt vel coercent.
 
 SCHOLITTH.
 
-Ex his clare intelligimus, quid Amor, quidque Odium sit. Nempe Amor nihil aliud est y quam Lcetitia concomitante idea causce externce-, et Odium nihil aliud, quam Tristitia concomitante idea causce externce.
+Ex his clare intelligimus, quid Amor, quidque Odium sit. Nempe
+Amor nihil aliud est y quam Lcetitia concomitante idea causce externce-, et Odium nihil aliud, quam Tristitia concomitante idea causce externce.
 Yidemus deinde, quod ille, qui amat, necessario conatur rem, quam amat, prosentem habere et conservare; et contra, qui odit, rem, quam odio habet, amovere et destruere conatur. Sed de his omnibus in seqq. prolixius.
 
 PROPOSITIO XIV.
@@ -2297,7 +2332,8 @@ DEMONSTBATIO.
 Quamdiu homo rei alicujus imagine affectus est, rem ut prsesentem, tametsi non existat, contemplabitur (per Prop. 17. p. 2. cum ejusdem CoroU.\ nec ipsam ut praeteritam aut futuram imaginatur, nisi quatenus ejus imago juncta est imagini temporis prceteriti aut futuri (vid.
 Schol. Prop. 44. p. 2.). Quare rei imago, in se solS considerata, eadem est, sive ad tempus futurum vel prseteritum, siveadprsesensreferatur; hoc est (per CoroU. 2. Prop. 16. p. 2), Corporis constitutio seu affectus idem est, sive imago sit rei prseteritse vel futurae, sive praesentis; atque adeo affectus Lsetitifle et Tristitise idem est, sive imago sit rei praeterite aut futurse, sive prsesentis. Q. E. D.
 
-scholium L Bem eatenus prateritam aut futuram hic voco, quatenus ab eadem affecti fuimus aut afficiemur. Ex. gr. quatenus ipsam vidimus aut videbimus, nos refecit, aut reficiet, nos lsesit aut leedet, etc. Quatenus enim eandem sic imaginamur, eatenus ejus existentiam affirmamus; hoc est, Corpus nullo affectu afficitur, qui rei existentiam secludat, atque adeo (per Prop. 17. p. 2.) Corpus ejusdem rei imagine eodem modo afficitur, ac si res ipsa prcesens adesset. Verum enim vero, quia plerumque fit, ut ii, qui plura sunt experti, fluctuent, quamdiu rem ut futuram vel praeteritam contemplantur, deque rei eventu ut pluri-
+scholium L
+Bem eatenus prateritam aut futuram hic voco, quatenus ab eadem affecti fuimus aut afficiemur. Ex. gr. quatenus ipsam vidimus aut videbimus, nos refecit, aut reficiet, nos lsesit aut leedet, etc. Quatenus enim eandem sic imaginamur, eatenus ejus existentiam affirmamus; hoc est, Corpus nullo affectu afficitur, qui rei existentiam secludat, atque adeo (per Prop. 17. p. 2.) Corpus ejusdem rei imagine eodem modo afficitur, ac si res ipsa prcesens adesset. Verum enim vero, quia plerumque fit, ut ii, qui plura sunt experti, fluctuent, quamdiu rem ut futuram vel praeteritam contemplantur, deque rei eventu ut pluri-
 
 Digitized by
 
@@ -2368,7 +2404,8 @@ Propositio 21. nobis explicat, quid sit Commiseratio, quam definire possumus, qu
 21. ostendimus): Sed etiam ejus, quam antea nullo affectu prosecuti
 sumus, modo eam nobis simUem judicemus (ut infraostendam); Atque adeo ei etiam favere, qui simUi bene fecit, et contra in eum indignari, qui simUi damnum intuUt.
 
-PROPOSITIO XXHL Qui id, quod odio habet, TristUia affectum imaginatur, lcetabUur; $i contra idem Lcetitia affectum esse imaginetur, contristabUur ; et uterque hic affectus major aut minor erit, prout ejus contrarius major aut minor est in eo, quod odio habet.
+PROPOSITIO XXHL
+Qui id, quod odio habet, TristUia affectum imaginatur, lcetabUur; $i contra idem Lcetitia affectum esse imaginetur, contristabUur ; et uterque hic affectus major aut minor erit, prout ejus contrarius major aut minor est in eo, quod odio habet.
 
 DBMONSTBATIO.
 
@@ -2389,7 +2426,8 @@ Nam (ut statim in Propositione 27. hqjus ostendam) quatenus rem sibi similem Tri
 
 PROPOSITIO XXIV.
 
-Si aliquem imaginamur LcetUia afficere rem, quam odio habemus, Odio etiam erga eum afficiemur. Si contra eundem imaginamur Tristitia eandem rem afficere, Amore ergo ipsum afficiemur.
+Si aliquem imaginamur LcetUia afficere rem, quam odio habemus,
+Odio etiam erga eum afficiemur. Si contra eundem imaginamur Tristitia eandem rem afficere, Amore ergo ipsum afficiemur.
 
 DEMONSTBATIO.
 
@@ -2445,7 +2483,8 @@ Si aliquem, quem nullo affectu prosecuti sumus, imaginamur Lsetitia afficere rem
 
 DEMONSTBATIO.
 
-Heec eodem modo ex Propositione prsecedente demonstratur, ac Propositio 22. hujus ex Propositione 21.
+Heec eodem modo ex Propositione prsecedente demonstratur, ac
+Propositio 22. hujus ex Propositione 21.
 
 Digitized by
 
@@ -2660,7 +2699,8 @@ Si quis rem amatam odio habere incepertt, tta ut Amor plane ahdeatur, eandem maj
 
 DEMONSTBATIO.
 
-Nam si quis rem, quam amat, odio habere incipit, plures ejus appetitus coercentur, quam si eandem non amavisset. Amor namque Laetitia est (per Schol. Prop. 13. hujus) quam homo, quantum potest (per Prop. 28. hujus), conservare conatur; idque (per idem Schol.) rem amatam ut prsesentem contemplando, eandemque (per Prop. 21. hujus) Lsetitia, quantum potest, afficiendo; qui quidem conatus (per Prop. prcec.) eo est major quo amor major est, ut et conatus efficiendi, ut res amata ipsum contra amet (vid. Prop. 33. hujus). At hi conatus odio erga rem amatam coercentur (per GoroU. Prop. 13. et per Prop.
+Nam si quis rem, quam amat, odio habere incipit, plures ejus appetitus coercentur, quam si eandem non amavisset. Amor namque
+Laetitia est (per Schol. Prop. 13. hujus) quam homo, quantum potest (per Prop. 28. hujus), conservare conatur; idque (per idem Schol.) rem amatam ut prsesentem contemplando, eandemque (per Prop. 21. hujus) Lsetitia, quantum potest, afficiendo; qui quidem conatus (per Prop. prcec.) eo est major quo amor major est, ut et conatus efficiendi, ut res amata ipsum contra amet (vid. Prop. 33. hujus). At hi conatus odio erga rem amatam coercentur (per GoroU. Prop. 13. et per Prop.
 23. hujus)] ergo amans (per Schol. Prop. 11. hujus) hac etiam de
 causa Tristitia afficietur, et eo majori, quo Amor major fuerat; hoc est, praeter Tristitiam, quae Odii fuit causa, alia ex eo oritur, quod rem amavit, et consequenter mqjore Tristitiae affectu rem amatam
 
@@ -2683,7 +2723,8 @@ Secundee partis demonstratio eodem modo procedit. Ergo qui aliquem odio habet, e
 
 SCHOLIUM.
 
-Per bonum hic intelligo omne genus Lsetitise, et quicquid porro ad eandem conducit, et praecipue id, quod desiderio, qualecunque illud sit, 8atisfacit Per maium autem omne Tristitise genus, et prsecipue id, quod desiderium frustratur. Supra enim (in Schol. Prop. 9. hujus) ostendimus, nos nihil cupere, quia id bonumessejudicamus, sedcontra id bonum vocamus, quod cupimus; et consequenter id, quod aversamur, malum appellamus ; quare unusquisque ex suo affectu judicat seu eestimat, quid bonum, quid malum, quid melius, quid pejus, et quid denique optimum, quidve pessimum sit. Sic Avarus argenti copiam optimum, ejus autem inopiam pessimum judicat Ambitiosus autem nihil seque ac Gloriam cupit, et contra nihil seque ac Pudorum reformidat. Invido deinde nihil jucundius quam alterius infelicitas, et nihil molestius quam aliena feflcitas; ac sic unusquisque ex suo affectu rem aliquam bonam aut malam, utilem aut inutilem esse judicat Gaeterum hic affectus, quo homo ita disponitur, ut id, quod vult, nolit, vel ut id, quod non vult, velit, Timor vocatur, qui proinde nihil aliud est, quam metus, qudtenus homo ab eodem disponttur ad malum, quod futurum judieat, minore vttandum (Vid. Prop. 28. hujus). Sed si malum, quod timet, Pudor sit, tum Timor appellatur Verecundia. Denique si Cupiditas malum futurum vitandi coercetur Timore alterius mali, ita ut quid potius velit, nesciat, tum Metus vocatur Consternatio, praecipue si utrumque malum, quod t\metur, ex maximis sit
+Per bonum hic intelligo omne genus Lsetitise, et quicquid porro ad eandem conducit, et praecipue id, quod desiderio, qualecunque illud sit, 8atisfacit Per maium autem omne Tristitise genus, et prsecipue id, quod desiderium frustratur. Supra enim (in Schol. Prop. 9. hujus) ostendimus, nos nihil cupere, quia id bonumessejudicamus, sedcontra id bonum vocamus, quod cupimus; et consequenter id, quod aversamur, malum appellamus ; quare unusquisque ex suo affectu judicat seu eestimat, quid bonum, quid malum, quid melius, quid pejus, et quid denique optimum, quidve pessimum sit. Sic Avarus argenti copiam optimum, ejus autem inopiam pessimum judicat Ambitiosus autem nihil seque ac Gloriam cupit, et contra nihil seque ac Pudorum reformidat. Invido deinde nihil jucundius quam alterius infelicitas, et nihil molestius quam aliena feflcitas; ac sic unusquisque ex suo affectu rem aliquam bonam aut malam, utilem aut inutilem esse judicat
+Gaeterum hic affectus, quo homo ita disponitur, ut id, quod vult, nolit, vel ut id, quod non vult, velit, Timor vocatur, qui proinde nihil aliud est, quam metus, qudtenus homo ab eodem disponttur ad malum, quod futurum judieat, minore vttandum (Vid. Prop. 28. hujus). Sed si malum, quod timet, Pudor sit, tum Timor appellatur Verecundia. Denique si Cupiditas malum futurum vitandi coercetur Timore alterius mali, ita ut quid potius velit, nesciat, tum Metus vocatur Consternatio, praecipue si utrumque malum, quod t\metur, ex maximis sit
 
 PROPOSITIO XL.
 
@@ -2701,11 +2742,13 @@ Qui aliquem odio affectum imaginatur, eo ipso etiam odio afficietur (per Prop. 2
 
 SCHOLIUM.
 
-Quod si se justam Odii causam prsebuisse imaginatur, tum (per Prop. 30. hujus et ejusdem Schol.) Pudore afficietur. Sed hoc (per Prop. 25. hujus) raro contingit Praeterea heec Odii reciprocatio oriri etiam potest ex eo, quod Odium sequatur conatus malum inferendi ei, qui odio habetur (per Prop. 39. hujus). Qui igitur se odio haberi ab aliquo imaginatur, eundem alicujus mali sive Tristitise causam imaginabitur; atque adeo Tristitift afficietur, seu Metu, concomitante idea ejus, qui ipsum odio habet, tanquam causa, hoc est, odio contra afficietur, ut supra.
+Quod si se justam Odii causam prsebuisse imaginatur, tum (per
+Prop. 30. hujus et ejusdem Schol.) Pudore afficietur. Sed hoc (per Prop. 25. hujus) raro contingit Praeterea heec Odii reciprocatio oriri etiam potest ex eo, quod Odium sequatur conatus malum inferendi ei, qui odio habetur (per Prop. 39. hujus). Qui igitur se odio haberi ab aliquo imaginatur, eundem alicujus mali sive Tristitise causam imaginabitur; atque adeo Tristitift afficietur, seu Metu, concomitante idea ejus, qui ipsum odio habet, tanquam causa, hoc est, odio contra afficietur, ut supra.
 
 COBOLLABIUM I.
 
-Qui, quem amat, odio erga se affectum imaginatur, Odio et Amore simul conflictabitur. Nam quatenus imaginatur, ab eodem se odio haberi, determinatur (per Prop. prceced.) ad eundemcontra odiohabendum. At (per hypothesin) ipsum nihilominus amat: ergo Odio et Amore simul confUctabitur.
+Qui, quem amat, odio erga se affectum imaginatur, Odio et Amore simul conflictabitur. Nam quatenus imaginatur, ab eodem se odio haberi, determinatur (per Prop. prceced.) ad eundemcontra odiohabendum. At (per hypothesin) ipsum nihilominus amat: ergo Odio et
+Amore simul confUctabitur.
 
 COBOLLABIUM £L
 
@@ -2713,7 +2756,8 @@ Si aliquis imaginatur, ab aliquo, quem antea nullo affectu prosecutus est, malum
 
 DEMONSTBATIO.
 
-Qui aliquem Odio erga se affectum esse imaginatur, eum contra (per prceced. Prop.) odio habebit, et (per Prop. 26. hujus) id omne commini8ci conabitur, quod eundem possit Tristitia afficere, atque id eidem (per Prop. 39. hujus) inferre studebit. At (per hypothesin) primum, quod hujusmodi imaginatur, est malum sibi illatum; ergoidem statim eidem inferre conabitur. Q. E. D.
+Qui aliquem Odio erga se affectum esse imaginatur, eum contra
+(per prceced. Prop.) odio habebit, et (per Prop. 26. hujus) id omne commini8ci conabitur, quod eundem possit Tristitia afficere, atque id eidem (per Prop. 39. hujus) inferre studebit. At (per hypothesin) primum, quod hujusmodi imaginatur, est malum sibi illatum; ergoidem statim eidem inferre conabitur. Q. E. D.
 
 SCHOLIUM.
 
@@ -2753,7 +2797,8 @@ DBMONSTBATIO.
 
 Qui rem aliquam sibi similem amat, conatur, quantum potest, efficere, ut ab ipsa contra ametur (per Prop. 33. hujus), Qui igitur prse amore in aliquem beneficium contulit, id facit desiderio, quo tenetur, ut contra ametur, hoc est (per Prop. 34. hujus) spe Gloriae sive (per Schol. Prop. 30. hujus) Lsetitise; adeoque (per Prop. 12. hujus) hanc Gloriae causam, quantum potest, imaginari, sive ut actu existentem contemplari conabitur. At (per hypothesin) aliud imaginatur, quod ejusdem causse existentiam secludit: ergo (per Prop. 19. hujus) eo ipso contristabitur. Q. E. D.
 
-PROPOSITIO XLIIL Odium reciproco odio augetur, et Amore contra deleri potest.
+PROPOSITIO XLIIL
+Odium reciproco odio augetur, et Amore contra deleri potest.
 
 DEMONSTBATIO.
 
@@ -2861,7 +2906,8 @@ Hsec Propositio eadem via demonstratur, qua Propositio 15. hujus, quam vide una 
 
 SCHOLIUM.
 
-Bes, quse per accidens Spei aut Metus sunt causse; bona aut mala omina vocantur. Deinde quatenus haec eadem omina sunt Spei aut Metus causa, eatenus (per Defin. Spei et Metus, quam vide in Schdl.
+Bes, quse per accidens Spei aut Metus sunt causse; bona aut mala omina vocantur. Deinde quatenus haec eadem omina sunt Spei aut
+Metus causa, eatenus (per Defin. Spei et Metus, quam vide in Schdl.
 2. Prop. 18. hujus) Lsetitise aut Tristitifle sunt causa, et consequenter
 (per CoroU. Prop. 15. hujus) eatenus eadem amamus vel odio habemus, et (per Prop. 28. hujus) tanquam media ad ea, quse speramus, adhibere, vel tanquam obstacula aut Metus causas amovere conamur.
 Prseterea ex Propositione 25. hujus sequitur, nos natura ita esse constitutos, ut ea, quse speramus, facile, quse autem timemus, difficile credamus, et ut de iis plus minusve justo sentiamus. Atque ex his ortse sunt Superstitiones, quibus homines ubique conflictantur. Cseterum non puto operre esse pretium, animi hic ostendere fiuctuationes, quse ex Spe et Metu oriuntur; quandoquidem ex sola horum affectuum definitione sequitur, non dari Spem sine Metu, neque Metum sine Spe (ut fusius suo loco explicabimus) ; et pneterea quandoquidem, quatenus aliquid speramus aut metuimus, eatenus idem amamus vel odio habemus; atque adeo quicquid de Amore et Odio diximus, facile unusquisque Spei et Metui applicare poterit.
@@ -2877,7 +2923,8 @@ DB AFPECTIBUS. 93
 
 DEHONSTBATIO.
 
-Corpus humanum (per Post. 3. p. 2.) a corporibus externis plurimis modis afficitur. Possunt igitur eodem tempore duo homines diversimode esse affecti; atque adeo (per Axiom. 1., quod est poslLemma 3., quod vide post Prop. 13. p. 2.) ab uno eodemque objecto possunt diversimode affici. Deinde (per idem Posttd.) Corpus humanum potest jam hoc jam alio modo esse affectum; et consequenter (per idem Axiom.) ab uno eodemque objecto diversis temporibus diversimode affici. Q. E. D.
+Corpus humanum (per Post. 3. p. 2.) a corporibus externis plurimis modis afficitur. Possunt igitur eodem tempore duo homines diversimode esse affecti; atque adeo (per Axiom. 1., quod est poslLemma 3., quod vide post Prop. 13. p. 2.) ab uno eodemque objecto possunt diversimode affici. Deinde (per idem Posttd.) Corpus humanum potest jam hoc jam alio modo esse affectum; et consequenter (per idem
+Axiom.) ab uno eodemque objecto diversis temporibus diversimode affici. Q. E. D.
 
 SCHOLITJM.
 
@@ -2908,7 +2955,9 @@ Q. E. D.
 
 SCHOLITJM.
 
-Hsec Mentis affectio, sive rei singularis imaginatio, quatenus sola in Mente versatur, vocatur Admiratio; quse si ab objecto, quod timemus, moveatur, Constermtio dicitur, quia mali Admiratio hominem suspensum in sola sui contemplatione ita tenet, ut de aliis cogitare non valeat, quibus iUud malum vitare posset. Sed si id, quod admiramur, sit hominis alicujus prudentia, industria, vel aliquid hujusmodi, quia eo ipso hominem nobis longe antecellere contemplamur, tum Admiratio vocatur Veneratio] alias Horror, si hominis iram, invidiam, etc. admiramur. Deinde, si hominis, quem amamus, prudentiam, industriam, etc. admiramur, Amor eo ipso (per Prop. 12. hujus) major erit, et hunc Amorem Admirationi sive Venerationi junctum Devotionem vocamus. Et ad hunc modum concipere etiam possumus Odium, Spem, Securitatem, et alios Affectus Admirationi junctos; atque adeo plures Affectus deducere poterimus, quam qui receptis vocabulis indicari solent Unde apparet, Affectuum nomina inventa esse magis ex eorum vulgari usu, quam ex eorundem accurata cognitione.
+Hsec Mentis affectio, sive rei singularis imaginatio, quatenus sola in Mente versatur, vocatur Admiratio; quse si ab objecto, quod timemus, moveatur, Constermtio dicitur, quia mali Admiratio hominem suspensum in sola sui contemplatione ita tenet, ut de aliis cogitare non valeat, quibus iUud malum vitare posset. Sed si id, quod admiramur, sit hominis alicujus prudentia, industria, vel aliquid hujusmodi, quia eo ipso hominem nobis longe antecellere contemplamur, tum
+Admiratio vocatur Veneratio] alias Horror, si hominis iram, invidiam, etc. admiramur. Deinde, si hominis, quem amamus, prudentiam, industriam, etc. admiramur, Amor eo ipso (per Prop. 12. hujus) major erit, et hunc Amorem Admirationi sive Venerationi junctum Devotionem vocamus. Et ad hunc modum concipere etiam possumus Odium,
+Spem, Securitatem, et alios Affectus Admirationi junctos; atque adeo plures Affectus deducere poterimus, quam qui receptis vocabulis indicari solent Unde apparet, Affectuum nomina inventa esse magis ex eorum vulgari usu, quam ex eorundem accurata cognitione.
 
 Admirationi opponitur Contemptus, cujus tamen causa hsec plerumque est, quod sc. ex eo, quod aliquem rem aliquam admirari, amare, metuere, etc, videmus, vel ex eo, quod res aliqua primo aspectu apparet similis rebus, quas admiramur, amamus, metuimus, etc. (per Prop. 15. cum ejus Coroll. et Prop. 27. hujus), determinamur ad eandem rem admirandum, amandum, metuendem etc. Sed si ex ipsius rei prsesentia, vel accuratiore contemplatione, id omne de eadem negare cogamur, quod causa Admirationis, Amoris, Metus etc. esse potest, tum Mens ex ipsa rei prsesentia magis ad ea cogitandum, quse in objecto non sunt, quam quse in ipso sunt, determinata manet; cum tamen contra ex objecti prosentia id prsecipue cogitare soleat, quod in objecto est. Porro sicut Devotio ex rei, quam amamus, Admiratione, sic Irrisio ex rei, quam odimus vel metuimus, Contemptu oritur, et Dedignatio ex stultitise Contemptu, sicuti Veneratio ex Admiratione prudentise. Possumus denique Amorem, Spem, Gloriam, et alios Affectus junctos Contemptui concipere, atque inde alios prseterea Affectus deducere, quos etiam nullo singulari vocabulo ab aliis distinguere solemus.
 
@@ -3018,7 +3067,8 @@ H»c Propositio patet ex Axiom. 1., quod vide post Lem. 3. Schol.
 Prop. 13. p. 2. At nihilominus eandem ex trium primitivorum affectum definitionibus demonstrabimus.
 
 Omnes affectus ad Gupiditatem, Lretitiam, vel Tristitiam referuntur, ut eorum quas dedimus definitiones ostendunt At Gupiditas est ipsa uniuscujusque natura seu essentia (vide ejus Defin. in Schd. Prop. 9. hujus); ergo uniuscujusque individui Gupiditas a Gupiditate alterius tantum discrepat, quantum natura seu essentia unius ab essentia alterius differt Lsetitia deinde et Tristitia passiones sunt, quibus uniuscujusque potentia seu conatus in suo esse perseverandi augetur vel minuitur, juvatur vel coercetur (per Prap. 11. hujus et ejus Schd.).
-At per conatum in suo esse perseverandi, quatenus ad Mentem et Gorpus simul refertur, Appetitum et Cupiditatem intelligimus (vide Schol. Prap. 9. hujus)\ ergo Lsetitia et Tristitia est ipsa Gupiditas sive Appetitus, quatenus a causis externis augetur vel minuitur, juvatur vel coercetur, hoc est (per idem Schol), est ipsa cujusque natura; atque adeo uniuscujusque Lsetitia vel Tristitia a Lretitia vel Tristitia alterius tantum etiam discrepat, quantum natura seu essentia unius ab essentia alterius differt; et consequenter quilibet uniuscujusque individui affectus ab affectu alterius tantum discrepat, ietc. Q. E. D.
+At per conatum in suo esse perseverandi, quatenus ad Mentem et
+Gorpus simul refertur, Appetitum et Cupiditatem intelligimus (vide Schol. Prap. 9. hujus)\ ergo Lsetitia et Tristitia est ipsa Gupiditas sive Appetitus, quatenus a causis externis augetur vel minuitur, juvatur vel coercetur, hoc est (per idem Schol), est ipsa cujusque natura; atque adeo uniuscujusque Lsetitia vel Tristitia a Lretitia vel Tristitia alterius tantum etiam discrepat, quantum natura seu essentia unius ab essentia alterius differt; et consequenter quilibet uniuscujusque individui affectus ab affectu alterius tantum discrepat, ietc. Q. E. D.
 
 SCHOLITJM.
 
@@ -3040,7 +3090,8 @@ Prceter Lcetitiam et Cupiditatem, quce passiones sunt, alii Lcetitice et Cupidit
 
 DEMONSTBATIO.
 
-Gum Mens se ipsam suamque agendi potentiam concipit, laetatur (per Prop. 53. hujus): Mens autem se ipsam necessario contemplatur, quando veram sive adsequatam ideam concipit (per Prop. 43. p. 2.).
+Gum Mens se ipsam suamque agendi potentiam concipit, laetatur
+(per Prop. 53. hujus): Mens autem se ipsam necessario contemplatur, quando veram sive adsequatam ideam concipit (per Prop. 43. p. 2.).
 At Mens quasdam ideas adsequatas concipit (per Schol. 2. Prop. 40. p. 2.). Ergo eatenus etiam laetatur, quatenus ideas adsequatas concipit, hoc est (per Prop. 1. hujus) quatenus agit. Deinde Mens tam quatenus claras et distinctas, quam quatenus confusas habet ideas, in suo esse perseverare conatur (per Prop. 9. hujus). At per conatum Cupiditatem intelligimus (per ejusdem Schol.)\ ergo Cupiditas ad nos refertur, etiam quatenus intelligimus, sive (per Prop. 1. hujus) quatenus agimus. Q. E. D.
 
 PROPOSITIO LEL
@@ -3300,7 +3351,8 @@ Superbia est de se prse Amore sui plus justo sentire.
 EXPLICATIO.
 
 Differt igitur Superbia ab Existimatione, quod hsec ad objectum externum, Superbia autem ad ipsum hominem, de se plus justo sentientem, referatur. Cseterum, ut Existimatio Amoris, sic Superbia Philautise effectus vel proprietas est, quae propterea etiam definiri potest, quod sit Amor *ta, sive Acquiescentia in se ipso, quatenus hominem Ua afficit, ut de se plus justo sentiat (vid. Schol. Prop. 26. hujus).
-Huic affectui non datur contrarius. Nam nemo de se, prse Odio sui, minus justo sentit; imo nemo de se minus justo sentit, quatenus imaginatur, se hoc vel illud non posse. Nam quicquid homo imaginatur se non posse, id necessario imaginatur, et hac imaginatione ita disponitur, ut id agere revera non possit, quod se non posse imaginatur. Quamdiu enim imaginatur se hoc vel illud non posse, tamdiu ad agendum non est determinatus, et consequenter tamdiu impossibile ei est, ut id agat. Yerumenimvero si ad illa attendamus, quse a sola opinione pendent, concipere poterimus fieri posse, ut homo de se minus justo sentiat; fieri enim potest, ut aliquis, dum tristis imbecillitatem contemplatur suam, imaginetur, se ab omnibus contemni, idque dum reliqui nihil minus cogitant, quam ipsum contemnere. Potest praterea homo de se minus justo sentire, si aliquid de se in prsesenti neget cum relatione ad futurum tempus, cujus est incertus; ut quod neget, se nihil certi posse concipere, nihilque nisi prava vel turpia posse cupere vel agere, etc. Possumus deinde dicere, aliquem de se minus justo sentire, cum videmus, ipsum ex nimio pudoris metu ea non audere, quse alii ipsi sequales audent. Hunc igitur affectum possumus Superbise opponere, quem Abjectionem vocabo; nam ut ex Acquiescentia in se ipso Superbia, sic ex Humilitate Abjectio oritur, quse proinde a nobis sic definitur.
+Huic affectui non datur contrarius. Nam nemo de se, prse Odio sui, minus justo sentit; imo nemo de se minus justo sentit, quatenus imaginatur, se hoc vel illud non posse. Nam quicquid homo imaginatur se non posse, id necessario imaginatur, et hac imaginatione ita disponitur, ut id agere revera non possit, quod se non posse imaginatur. Quamdiu enim imaginatur se hoc vel illud non posse, tamdiu ad agendum non est determinatus, et consequenter tamdiu impossibile ei est, ut id agat. Yerumenimvero si ad illa attendamus, quse a sola opinione pendent, concipere poterimus fieri posse, ut homo de se minus justo sentiat; fieri enim potest, ut aliquis, dum tristis imbecillitatem contemplatur suam, imaginetur, se ab omnibus contemni, idque dum reliqui nihil minus cogitant, quam ipsum contemnere. Potest praterea homo de se minus justo sentire, si aliquid de se in prsesenti neget cum relatione ad futurum tempus, cujus est incertus; ut quod neget, se nihil certi posse concipere, nihilque nisi prava vel turpia posse cupere vel agere, etc. Possumus deinde dicere, aliquem de se minus justo sentire, cum videmus, ipsum ex nimio pudoris metu ea non audere, quse alii ipsi sequales audent. Hunc igitur affectum possumus Superbise opponere, quem Abjectionem vocabo; nam ut ex
+Acquiescentia in se ipso Superbia, sic ex Humilitate Abjectio oritur, quse proinde a nobis sic definitur.
 
 XXIX.
 
@@ -3379,7 +3431,8 @@ EXPLICATIO.
 
 Grudelitati opponitur Glementia, quse passio non est, sed animi potentia, quo homo iram et vindictam moderatur.
 
-Timar est Gupiditas majus, quod metuimus, malum minore vitandi Vide Schd. Prop. 39. hujus.
+Timar est Gupiditas majus, quod metuimus, malum minore vitandi
+Vide Schd. Prop. 39. hujus.
 
 Digitized by LjOOQIC
 
@@ -3821,7 +3874,8 @@ Google
 DE SERVITUTE HUMANA. 123
 
 homines Rationis prsecepta non servent, explicui. Superest jam, ut ostendam, quid id sit, quod Ratio nobis prsescribit, et quinam affectus cum Bationis humanse regulis conveniant, quinam contra iisdem contrarii sint. Sed antequam hsec prolixo nostro Geometrico ordine demonstrare incipiam, lubet ipsa Bationis dictamina hic prius breviter ostendere, ut ea, quse sentio, facilius ab unoquoque percipiantur. Cum Ratio nihil contra Naturam postulet, postulat ergo ipsa, ut unusquisque seipsum amet, suum utile, quod revera utile est, quserat, et id omne, quod hominem ad majorem perfectionem revera ducit, appetat, et absolute, ut unusquisque suum esse, quantum in se est, conservare conetur. Quid quidem tam necessario verum est, quam quod totum sit sua parte majus (Vide Frop. 4. p. 3.). Deinde, quandoquidem virtus (per Defin. 8. hujus) nihil aliud est, quam ex legibus propri» naturse agere, et nemo suum esse {per Prop. 7. p. 3.) conservare conetur, nisi ex proprise suse naturae legibus; hinc sequitur primo % virtutis fundamentum esse ipsum conatum proprium esse conservandi, et felicitatem in eo consistere, quod homo suum esse conservare potest Secundo sequitur, virtutem propter se esse appetendam, nec quicquam, quod ipsS prsestabilius aut quod utilius nobis sit, dari, cujus causS, deberet appeti. Tertio denique sequitur, eos, qui se interficiunt, animo esse impotentes, eosque a causis externis, suse naturse repugnantibus, prorsus vincL Porro ex Postulato 4. partis 2. sequitur, nos efficere nunquam posse, ut nihil extra nos indigeamus ad nostrum esse conservandum, et ut ita vivamus, ut nullum commercium cum rebus, quse extra nos sunt, habeamus ; et, si praeterea nostram Mentem spectemus, sane noster intellectus imperfectior esset, si Mens sola esset, nec quicquam prseter se ipsam intelligeret. Multa igitur extra nos dantur, quse nobis utilia, quseque propterea appetenda sunt. Ex his nulla prsestantiora excogitari possunt, quam ea, quse cum nostra natura prorsus conveniunt. Si eninj duo ex. gr. ejusdem prorsus naturae individua invicem junguntur, individuum componunt singulo duplo potentius.
-Homini igitur nihil homine utilius; nihil, inquam, homines prsestantius ad suum esse conservandum optare possunt, quam quod omnes in omnibus ita conveniant, ut omnium Mentes et Gorpora unam quasi Mentem unumque Gorpus componant, et omnes simul, quantum possunt, suum esse conservare conentur, omnesque simul omnium commune utile sibi quserant; ex quibus sequitur, homines, qui Ratione gubernantur, hoc est homines, qui ex ductu Rationis suum utile quserunt, nihil sibi appetere, quod reliquis hominibus non cupiant, atque adeo eosdem justos, fidos, atque honestos esse.
+Homini igitur nihil homine utilius; nihil, inquam, homines prsestantius ad suum esse conservandum optare possunt, quam quod omnes in omnibus ita conveniant, ut omnium Mentes et Gorpora unam quasi
+Mentem unumque Gorpus componant, et omnes simul, quantum possunt, suum esse conservare conentur, omnesque simul omnium commune utile sibi quserant; ex quibus sequitur, homines, qui Ratione gubernantur, hoc est homines, qui ex ductu Rationis suum utile quserunt, nihil sibi appetere, quod reliquis hominibus non cupiant, atque adeo eosdem justos, fidos, atque honestos esse.
 
 Hsec illa Rationis dictamina sunt, quse hic paucis ostendere proposueram, antequam eadem prolixiori ordine demonstrare inciperem; quod ea de causa feci, ut, si fieri posset, eorum attentionem mihi conciliarem, qui credunt, hoc principium, qudd scilicet unusquisque suum utile quserere tenetur, impietatis, non autem virtutis et pietatis esse fundamentum. Postquam igitur rem sese contra habere breviter ostenderim, pergo ad eandem eadem via, qua huc usque progressi sumus, demonstrandum.
 
@@ -3932,7 +3986,8 @@ Mens, quatenus ratiocinatur, nihil aliud appetit quam intelligere, nec aliud sib
 
 PROPOSITIO xxvni.
 
-Summum Mentis bonum est Dei cognitio, et Summa Meniis virtus Deum cognoscere.
+Summum Mentis bonum est Dei cognitio, et Summa Meniis virtus
+Deum cognoscere.
 
 Digitized by
 
@@ -4075,7 +4130,8 @@ SCHOLITJM.
 Si quis autem roget, quid si summum bonum eorum, qui virtutem sectantur, non esset omnibus commune? an non inde, ut supra (vide Prop. 34. hujus\ sequeretur, quod homines, qui ex ductu Rationis vivunt, h6c est (per Prop. 35. hujus) homines, quatenus natura conveniunt, essent invicem contrarii? Is hoc sibi responsum habeat, non ex accidenti, sed ex ipsa natura Rationis oriri, ut hominis summum bonum omnibus sit commune, nimirum quia ex ipsa humana essentia, quatenus Ratione definitur, deducitur; et quia homo nec esse nec concipi posset, si potestatem non haberet gaudendi hoc summo bono.
 Pertinet namque (per Prop. 47. p. 2.) ad Mentis humanse essentiam, adaequatam habere cognitionem aeternae et infinito essentiae Dei.
 
-PROPOSITIO XXXVII Bonum, quod unusquisque, qui sectatur virtutem, sibi appetit, reliquis hominibus etiam cupiet, et eo magis, quo tnajorem Bei habuerit cognitionem.
+PROPOSITIO XXXVII
+Bonum, quod unusquisque, qui sectatur virtutem, sibi appetit, reliquis hominibus etiam cupiet, et eo magis, quo tnajorem Bei habuerit cognitionem.
 
 DEMONSTRATIO.
 
@@ -4097,7 +4153,8 @@ Bonum, quod homo sibi appetit et amat, constantius amabit, si viderit, aUos idem
 SCHOLITJM L
 
 Qui ex solo affectu conatur, ut reliqui ament, quod ipse amat, et ut reliqui ex ipsius ingenio vivant, solo impetu agit, et ideo odiosus est, prsecipue iis, quibus alia placent, quique propterea etiam student, et eodem impetu conantur, ut reliqui contra ex ipsorum ingenio vivant.
-Deinde quoniam summum, quod homines ex affectu appetunt, bonum ssepe tale est, ut unus tantum ejus possit esse compos, hinc fit, ut qui amant, mente sibi non constent, et dum laudes rei, quam amant, narrare gaudent, timeant credi At qui reliquos conatur Ratione ducere, non impetu, sed humaniter et benigne agit, et sibi mente maxime constat. Porro quicquid cupimus et agimus, cujus causa ') sumus, quatenus Dei habemus ideam, sive quatenus Deum cognoscimus, ad Beligionem refero. Gupiditatem autem bene faciendi, qure ex eo ingeneratur, quod ex Bationis ductu vivimus, Pietatem voco. Gupiditatem deinde, qua homo, qui ex ductu Rationis vivit, tenetur, ut reliquos sibi amicitia jungat, Honestatem voco, et id honestum, quod homines, qui ex ductu Rationis vivunt, laudant, et id contra turpe, quod conciliandae amicitiae repugnat. Praeter haec, civitatis etiam qusenam sint fundamenta ostendi. Differentia deinde inter veram virtutem et impotentiam facile ex supra dictis percipitur; nempe quod vera virtus nihil aliud sit, quam ex solo Rationis ductu vivere; atque adeo impotentia in hoc solo consistit, quod homo a rebus, quae extra ipsum sunt, duci se patiatur, et ab iis ad ea agendum determinetur, quse rerum externarum communis constitutio, non autem ea, quse ipsa ipsius natura, in se soia considerata, postulat. Atque heec illa sunt, quae in Scholio Propositionis 18. hujus Partis demonstrare promisi, ex quibus apparet, legem illam de non mactandis brutis magis vana superstitione et muliebri misericordia, quam sana Ratione fundatam esse. Docet quidem ratio nostrum utile quserendi 9 ), necessitudinem 3 ) cum hominibus
+Deinde quoniam summum, quod homines ex affectu appetunt, bonum ssepe tale est, ut unus tantum ejus possit esse compos, hinc fit, ut qui amant, mente sibi non constent, et dum laudes rei, quam amant, narrare gaudent, timeant credi At qui reliquos conatur Ratione ducere, non impetu, sed humaniter et benigne agit, et sibi mente maxime constat. Porro quicquid cupimus et agimus, cujus causa ') sumus, quatenus Dei habemus ideam, sive quatenus Deum cognoscimus, ad
+Beligionem refero. Gupiditatem autem bene faciendi, qure ex eo ingeneratur, quod ex Bationis ductu vivimus, Pietatem voco. Gupiditatem deinde, qua homo, qui ex ductu Rationis vivit, tenetur, ut reliquos sibi amicitia jungat, Honestatem voco, et id honestum, quod homines, qui ex ductu Rationis vivunt, laudant, et id contra turpe, quod conciliandae amicitiae repugnat. Praeter haec, civitatis etiam qusenam sint fundamenta ostendi. Differentia deinde inter veram virtutem et impotentiam facile ex supra dictis percipitur; nempe quod vera virtus nihil aliud sit, quam ex solo Rationis ductu vivere; atque adeo impotentia in hoc solo consistit, quod homo a rebus, quae extra ipsum sunt, duci se patiatur, et ab iis ad ea agendum determinetur, quse rerum externarum communis constitutio, non autem ea, quse ipsa ipsius natura, in se soia considerata, postulat. Atque heec illa sunt, quae in Scholio Propositionis 18. hujus Partis demonstrare promisi, ex quibus apparet, legem illam de non mactandis brutis magis vana superstitione et muliebri misericordia, quam sana Ratione fundatam esse. Docet quidem ratio nostrum utile quserendi 9 ), necessitudinem 3 ) cum hominibus
 
 1) Ed. Pr.: cujus causd.
 
@@ -4118,7 +4175,8 @@ scholium II.
 
 In Appendice Fartis prim» explicare promisi, quid laus et vituperium, quid meritum et peccatum, quid justum et injustum sit. Laudem et vituperium quod attinet, in Scholio Propositionis 29 partis 3. explicui; de reliquis autem hic jam erit dicendi locus. Sed prius pauca de statu hominis naturdli et civUi dicenda sunt.
 
-Existit unusquisque summo Naturse jure, et consequenter summo Naturse jure unusquisque ea agit, quee ex suse naturse necessitate sequuntur; atque adeo summo Naturse jure unusquisque judicat, quid bonum, quid malum sit, sueeque utilitati ex suo ingenio consulit (vide Prop. 19. et 20. hujus), seseque vindicat (vide CoroU. 2. Prop. 40. p. 3.), et id, quod amat, conservare, et id, quod odio habet, destruere conatur (vide Prop. 28. p. 3.). Quod si homines ex ductu Ratipnis viverent, potiretur unusquisque (per CoroU. 1. Prop. 35. hujus) hoc suo jure absque ullo alterius damno. Sed quia affectibus sunt obnoxii (per CoroU. Prop. 4. hujus), qui potentiam seu virtutem humanam longe superant (per Prop. 6. hujus), ideo saepe diversi trahuntur (per Prop.
+Existit unusquisque summo Naturse jure, et consequenter summo
+Naturse jure unusquisque ea agit, quee ex suse naturse necessitate sequuntur; atque adeo summo Naturse jure unusquisque judicat, quid bonum, quid malum sit, sueeque utilitati ex suo ingenio consulit (vide Prop. 19. et 20. hujus), seseque vindicat (vide CoroU. 2. Prop. 40. p. 3.), et id, quod amat, conservare, et id, quod odio habet, destruere conatur (vide Prop. 28. p. 3.). Quod si homines ex ductu Ratipnis viverent, potiretur unusquisque (per CoroU. 1. Prop. 35. hujus) hoc suo jure absque ullo alterius damno. Sed quia affectibus sunt obnoxii (per CoroU. Prop. 4. hujus), qui potentiam seu virtutem humanam longe superant (per Prop. 6. hujus), ideo saepe diversi trahuntur (per Prop.
 33. hujus), atque sibi invicem sunt contrarii (per Prop. 34. hujus\
 mutuo dum auxilio indigent (per Sehol. Prqp. 35. hujus). Ut igitur homines concorditer vivere et sibi auxilio esse possint, necesse est, ut jure suo naturali cedant, et se invicem securos reddant, se nihil acturos, quod possit in alterius damnum cedere. Qua autem ratione hoc fieri possit, ut scilicet homines, qui affectibus necessario sunt obnoxii (per CoroU. Prop. 4. hujus), atque inconstantes et varii (per Prop. 33. hujus), possint se invicem securos reddere, et fidem invicem habere, patet ex Propositione 7. hujus partis et Propositione 39. partis 3.
 Nempe quod nullus affectus coerceri potest, nisi affectu fortiore et contrario affectui coercendo, et quod unusquisque ab inferendo damno abstinet timore majoris damni. Hac igitur lege Societas firmari poterit, si modo ipsa sibi vindicet *) jus, quod unusquisque habet, sese vindicandi, et de bono et malo judicandi; quseque adeo potestatem habeat communem vivendi rationem praescribendi, legesque ferendi, easque non Ratione, quae affectus coercere nequit (per Schol. Prop.l7.hujus\ sed minis firmandi. Haec autem Societas, legibus et potestate sese
@@ -4277,7 +4335,8 @@ SCHOLIUM.
 
 Qui injurias reciproco Odio vindicare vult, misere profecto vivit. At qui contra studet Odium Amore expugnare, ille sane tetus et secure pugnat, seque facile uni homini ac pluribus resistit, et fortunse auxilio quam minime indiget. Quos vero vincit, ii Iseti cedunt, non quidem ex defectu, sed ex incremento virium; quse omnia adeo clare ex solis Amoris et Intellectus definitionibus sequuntur, ut opus non sit eadem sigillatim demonstrare.
 
-PBOPOSITIO XLVIL Spei et Metus affectus non possunt esse per se boni.
+PBOPOSITIO XLVIL
+Spei et Metus affectus non possunt esse per se boni.
 
 DEMONSTRATIO.
 
@@ -4352,7 +4411,8 @@ Qui ex ductu Rationis TiTit, bonam, qaod sibi appetit, alteri etiam capit (per P
 
 Indignatio, proat ipsa a nobis definitar (vide 20. Affect. Defin.), est necessario mala (per Prop. 45. hujus); sed notandum, quod, quando summa potestas desiderio, quo tenetur, tutandae pacis civem punit, qui alteri injuriam fecit, eandem civi indignari non dico, quia non Odio percita ad perdendum civem, sed pietate mota euudem punit
 
-PROPOSITIO LIL Acquiescentia in $e ipso ex Batione oriri potest, et ea sola acquiescentia, qum ex Batione oritur, summa est, quce potest dari.
+PROPOSITIO LIL
+Acquiescentia in $e ipso ex Batione oriri potest, et ea sola acquiescentia, qum ex Batione oritur, summa est, quce potest dari.
 
 DEMONSTBATIO.
 
@@ -4510,7 +4570,8 @@ SCHOLIUM.
 Abjectio tamen facilius corrigi potest quam superbia ; quandoquidem hsec Laetitise, illa autem Tiistiti» est affectus, atque adeo (per Prop.
 18. huju8) hsec ill&*) fortior est
 
-PROPOSITIO LVH Superbus parasitorum seu adukUorum prcesentiam amat, generosorum autem odit.
+PROPOSITIO LVH
+Superbus parasitorum seu adukUorum prcesentiam amat, generosorum autem odit.
 
 DEMONSTBATIO.
 
@@ -4712,7 +4773,8 @@ Q. E. D.
 
 COROLLARIUM.
 
-Malum prosens minus, quod est causa majoris futuri boni, ex Rationis ductu appetemus; et bonum preesens minus, quod causa est majoris futuri mali, negligemus. Hoc Coroll. se habet ad prseced.
+Malum prosens minus, quod est causa majoris futuri boni, ex
+Rationis ductu appetemus; et bonum preesens minus, quod causa est majoris futuri mali, negligemus. Hoc Coroll. se habet ad prseced.
 Prop. ut Coroll. Prop. 65. ad ipsam Prop. 65.
 
 SCHOLITJM.
@@ -4839,7 +4901,8 @@ Google
 
 DEHONSTRATIO.
 
-Homo, qui Ratione ducitur, non ducitur Metu ad obtemperandum (per Prop. 63. hujus); sed, quatenus suum esse ex Rationis dictamine conservare conatur, hoc est {per Schol. Prop. 66. hujus) quatenus libere vivere conatur, communis vite et utilitatis rationem tenere (per Prap. 37. hujus), et consequenter (ut in Schol 2. Prcp. 37. hujus ostendimus) ex communi Givitatis decreto vivere cupit. Gupit ergo homo, qui Batione ducitur, ut liberius vivat, communia Givitatis jura tenere. Q. E. D.
+Homo, qui Ratione ducitur, non ducitur Metu ad obtemperandum
+(per Prop. 63. hujus); sed, quatenus suum esse ex Rationis dictamine conservare conatur, hoc est {per Schol. Prop. 66. hujus) quatenus libere vivere conatur, communis vite et utilitatis rationem tenere (per Prap. 37. hujus), et consequenter (ut in Schol 2. Prcp. 37. hujus ostendimus) ex communi Givitatis decreto vivere cupit. Gupit ergo homo, qui Batione ducitur, ut liberius vivat, communia Givitatis jura tenere. Q. E. D.
 
 SCHOLIUM.
 
@@ -5125,7 +5188,8 @@ NuUa est Corporis affectio, cujus aiiquetn darum et distinctum non possumus form
 
 DEMONSTRATIO.
 
-Quse omnibus communia sunt, non possunt concipi nisi adsBquate (per Prop. 38. p. 2.)\ adeoque (per Prop. 12. et Lemma 2., quodhabetur post Schol. Prop. 13. p. 2.) nulla est Oorporis affectio, cujus aliquem clarum et distinctum non possumus formare conceptum. Q. E. D.
+Quse omnibus communia sunt, non possunt concipi nisi adsBquate
+(per Prop. 38. p. 2.)\ adeoque (per Prop. 12. et Lemma 2., quodhabetur post Schol. Prop. 13. p. 2.) nulla est Oorporis affectio, cujus aliquem clarum et distinctum non possumus formare conceptum. Q. E. D.
 
 COROLLARIUM.
 
@@ -5133,7 +5197,8 @@ Hinc sequitur, nullum esse affectum, cujus non possumus aliquem clarum et distin
 
 SCHOLIUM.
 
-Quandoquidem nihil datur, ex quo aliquis effectus non sequatur (per Prop. 36. p. 1.), et quicquid ex idea, quse in nobis est ad&quata, sequitur, id omne clare et distincte intelligimus (per Prop. 40. p. 2.)\ hinc sequitur, unumquemque potestatem habere, se suosque affectus, si non absolute, ex parte saltem clare et distincte intelligendi, et consequenter efficiendi, ut ab iisdem minus patiatur. Huic igitur rei prsecipue danda est opera, ut unumquemque affectum, quantum fieri potest, clare et distincte cognoscamus; ut sic Mens ex affectu ad illa cogitandum determinetur, quse clare et distincte percipit, et in quibus plane acquiescit; atque adeo, ut ipse affectus a cogitatione causse externse separetur, et veris jungatur cogitationibus ; ex quo fiet, ut non tantum Amor, Odium, etc. destruantur (per Prop. 2. Tmjus), sed ut etiam appetitus seu Cupiditates, quse ex tali affectu oriri solent,
+Quandoquidem nihil datur, ex quo aliquis effectus non sequatur
+(per Prop. 36. p. 1.), et quicquid ex idea, quse in nobis est ad&quata, sequitur, id omne clare et distincte intelligimus (per Prop. 40. p. 2.)\ hinc sequitur, unumquemque potestatem habere, se suosque affectus, si non absolute, ex parte saltem clare et distincte intelligendi, et consequenter efficiendi, ut ab iisdem minus patiatur. Huic igitur rei prsecipue danda est opera, ut unumquemque affectum, quantum fieri potest, clare et distincte cognoscamus; ut sic Mens ex affectu ad illa cogitandum determinetur, quse clare et distincte percipit, et in quibus plane acquiescit; atque adeo, ut ipse affectus a cogitatione causse externse separetur, et veris jungatur cogitationibus ; ex quo fiet, ut non tantum Amor, Odium, etc. destruantur (per Prop. 2. Tmjus), sed ut etiam appetitus seu Cupiditates, quse ex tali affectu oriri solent,
 
 4) Schmidt, Bruder. — Ed. Pr. :
 
@@ -5160,7 +5225,8 @@ Quatenus Mens res omnes ut necessarias intettigit, eatenus majorem in affectus p
 
 DEMONSTBATIO.
 
-Mens res omnes necessarias esse intelligit (per Prop. 29. p. 1.), et infinito causarum nexu determinari ad existendum et operandum (per Prop. 28. p. l.)\ adeoque (per Prop. prcec.) eatenus efficit, ut ab affectibus, qui ex iis oriuntur, minus patiatur, et (per Prop. 48. p. 3.) minus erga ipsas afficiatur. Q. E. D.
+Mens res omnes necessarias esse intelligit (per Prop. 29. p. 1.), et infinito causarum nexu determinari ad existendum et operandum
+(per Prop. 28. p. l.)\ adeoque (per Prop. prcec.) eatenus efficit, ut ab affectibus, qui ex iis oriuntur, minus patiatur, et (per Prop. 48. p. 3.) minus erga ipsas afficiatur. Q. E. D.
 
 1) Schmidt, Bruder. — Ed. Pr. : 62.
 
@@ -5192,7 +5258,8 @@ Quo affectus aliquis a pluribus causis simul cancurrenttbus excitatur, eo major 
 
 DEMONSTBATIO.
 
-Plures causse simul plus possunt quam si pauciores essent (per Prop. 7. p. 3.): adeoque (per Prop. 5. p. 4.\ quo affectus aliquis a pluribus causis simul excitatur, eo fortior est. Q. E. D.
+Plures causse simul plus possunt quam si pauciores essent (per
+Prop. 7. p. 3.): adeoque (per Prop. 5. p. 4.\ quo affectus aliquis a pluribus causis simul excitatur, eo fortior est. Q. E. D.
 
 SCHOLIUM.
 
@@ -5300,11 +5367,13 @@ Google
 
 168 ETHICES PABS V.
 
-PROPOSITIO XVL Eic erga Deum Amor Mentem maxitne occupare debet.
+PROPOSITIO XVL
+Eic erga Deum Amor Mentem maxitne occupare debet.
 
 DEMONSTRATIO.
 
-Est enim hic Amor junctus omnibus Gorporis affectionibus (per Prop. 14. hujus), quibus omnibus fovetur (per Prop. 15. hujus)] atque adeo (per Prop. 11. hujus) Mentem maxime occupare debet. Q. E. D.
+Est enim hic Amor junctus omnibus Gorporis affectionibus (per
+Prop. 14. hujus), quibus omnibus fovetur (per Prop. 15. hujus)] atque adeo (per Prop. 11. hujus) Mentem maxime occupare debet. Q. E. D.
 
 PROPOSITIO xvn.
 
@@ -5359,7 +5428,8 @@ Hk erga Deum Atnor, neque Invidice neque Zdotypice affectu inquinari potest; sed
 
 DBMONSTRITIO.
 
-Hic erga Deum Amor summum bonum est, quod ex dictamine Rationis appetere possumus (per Prop. 28. p. 4.\ et omnibus hominibus cummune est (per Prop. 36. p. £), et, omnes ut eodem gaudeant, cupimus (per Prop. 37. p. 4.)\ atque adeo (per 23. Affect. Defin.)
+Hic erga Deum Amor summum bonum est, quod ex dictamine
+Rationis appetere possumus (per Prop. 28. p. 4.\ et omnibus hominibus cummune est (per Prop. 36. p. £), et, omnes ut eodem gaudeant, cupimus (per Prop. 37. p. 4.)\ atque adeo (per 23. Affect. Defin.)
 Invidi® affectu maculari nequit, neque etiam (per Prop. 18. hujus, et defin. Zelotypice, quam vide in Schol. Prop. 35. p. 3.) Zelotypi» affectu ; sed contra (per Prop. 31. p. 3.) eo magis foveri debet, quo plures homines eodem gaudere imaginamur. Q. E. D.
 
 SCHOLITTM.
@@ -5383,7 +5453,8 @@ Google
 seu passio a sola cognitionis privatione, hoc est ab eo, per quodideae dicuntur inadsequatae, sestimatur; ex quo sequitur, Mentem iliam maxime pati, cujus maximam partem idese inadsequatse constituunt, ita ut, magis per id, quod patitur, quam per id, quod agit, dignoscatur; et illam contra maxime agere, cujus maximam partem idese adaequatae constituunt, ita ut, quamvis huic tot inadsequat® idese quam illi insint, magis tamen per illas, quee humana virtuti tribuuntur, quam per has, qu» humanam impotentiam arguunt, dignoscatur. Deinde notandum, animi aegritudines et infortunia potissimum originem trahere ex nimio Amore erga rem, quse multis variationibus est obnoxia, et cujus nunquam compotes esse possumus. Nam nemo de re ulia, nisi quam amat, sollicitus anxiusve est; neque injurise, suspiciones, inimicitise, etc. oriuntur, nisi ex Amore erga res, quarum nemo potest revera esse compos. Ex his itaque facile concipimus, quid clara et distincta cognitio, et prsecipue tertium illud cognitionis genus (de quo vide Schol.
 Prop. 47. p. 2.), cujus fundamentum est ipsa Dei cognitio, in affectus potest ; quos jiempe, quatenus passiones sunt, si non absoiute toilit (vide Prop. 3. cum Schol. Prop. 4. hujus), saltem efficit, ut minimam Mentis partem constituant (vide Prop. 14. hujus). Deinde Amorem gignit erga rem immutabilem et seternam (vide Prop. 15. hujus), et cujus revera sumus compotes (vide Prop. 45. p. 2.); et propterea nullis vitiis, quse in communi Amore insunt, inquinari, sed qui semper major ac major esse potest (per Prop. 15. hujus\ et Mentis maximam partem occupare (per Prop. 16. hujus), lateque afficere. Atque his omnia, quse prsesentem hanc vitam spectant, absolvi. Nam quod in hujus Scholii principio dixi, me his paucis omnia aftectuum remedia amplexum esse, facile poterit unusquisque videre, qui ad hsec, quse in hoc Scholio diximus, et simul ad Mentis ejusque affectuum definitiones, et denique ad Propositiones 1. et 3. Partis 3. attenderit. Tempus igitur jam est, ut ad ilia transeam, quse ad Mentis durationem sine relatione ad Corpus pertinent.
 
-PKOPOSITIO XXL Mens nihil imaginari potest, neque rerum prceteritarum recordariy nisi durante Corpore.
+PKOPOSITIO XXL
+Mens nihil imaginari potest, neque rerum prceteritarum recordariy nisi durante Corpore.
 
 DEMONSTBATIO.
 
@@ -5653,7 +5724,8 @@ Google
 
 178 ETHICE8 PABS Y.
 
-multum sui et Dei et rerum sit conscia. In hac vita igitur apprime conamur, ut Gorpus infantise in aliud, quantum ejus natura patitur, eique conducit, mutetur, quod ad plurima aptum sit, quodque ad Mentem referatur, qu» sui et Dei et rerum plurimum sit conscia; atque ita ut id omne, quod ad ipsius memoriam vel imaginationem refertur, in respectu ad intellectum vix alicujus sit momenti, ut in Schol. Prop. proced. jam dixi.
+multum sui et Dei et rerum sit conscia. In hac vita igitur apprime conamur, ut Gorpus infantise in aliud, quantum ejus natura patitur, eique conducit, mutetur, quod ad plurima aptum sit, quodque ad
+Mentem referatur, qu» sui et Dei et rerum plurimum sit conscia; atque ita ut id omne, quod ad ipsius memoriam vel imaginationem refertur, in respectu ad intellectum vix alicujus sit momenti, ut in Schol. Prop. proced. jam dixi.
 
 PKOPOSITIO XL.
 
@@ -5674,7 +5746,8 @@ Prop. 21. hujus), per quam solam dicimur pati (per Prop. 3. p. 3. et gen. Affect
 
 Hffic sunt, quffi de Mente, quatenus sine relatione ad Oorporis existentiam consideratur, ostendere constitueram : ex quibus, et simul ex Prop. 21. p. 1. et aliis, apparet, quod Mens nostra, quatenus intelligit, seternus cogitandi modus sit, qui alio seterno cogitandi modo determinatur, et hic iterum ab alio, et sic in infinitum; ita ut omnes simul Dei seternum et infinitum inteliectum constituant
 
-PROPOSITIO XLL Quamvis nesciremus, Mentem nostram ceternam esse, Pietatem tamen y et Religionem, et absolute omnia, quce ad Animositatem et Oenerositatem referri ostendimus in quarta Parte, prima haberemus.
+PROPOSITIO XLL
+Quamvis nesciremus, Mentem nostram ceternam esse, Pietatem tamen y et Religionem, et absolute omnia, quce ad Animositatem et Oenerositatem referri ostendimus in quarta Parte, prima haberemus.
 
 DEM0N8TBATI0.
 
@@ -5703,7 +5776,8 @@ DBMONSTRATIO.
 
 Beatitudo in Amore erga Deum consistit (per Prop. 36. hujus, et ejus Schol) y qui quidem Amor ex tertio cognitionis genere oritur (per Coroli. Prop. 32. hujus)\ atque adeo hic Amor (per Prop. 59. et 3. p. 3.) ad Mentem, quatenus agit, referri debet; ac proinde (per Defin.
 8. p. 4) ipsa virtus est; Quod erat primum. Deinde quo Mens hoc
-Amore divino seu beatitudine magis gaudet, eo plus intelligit (per Prop. 32. hujus), hoc est (per Corott. Prop. 3. hujus), eo majorem in affectus habet potentiam, et (per Prop. 38. hujus) eo minus ab affectibus, qui mali sunt, patitur; atque adeo ex eo, quod Mens hoc Amore divino seu Beatitudine gaudet, potestatem habet libidines coercendi. Et quia humana potentia ad coercendos affectus in solo intellectu consistit, ergo nemo beatitudine gaudet, quia affectus coercuit, sed contra potestas libidines coercendi ex ipsa beatitudine oritur.
+Amore divino seu beatitudine magis gaudet, eo plus intelligit (per Prop. 32. hujus), hoc est (per Corott. Prop. 3. hujus), eo majorem in affectus habet potentiam, et (per Prop. 38. hujus) eo minus ab affectibus, qui mali sunt, patitur; atque adeo ex eo, quod Mens hoc
+Amore divino seu Beatitudine gaudet, potestatem habet libidines coercendi. Et quia humana potentia ad coercendos affectus in solo intellectu consistit, ergo nemo beatitudine gaudet, quia affectus coercuit, sed contra potestas libidines coercendi ex ipsa beatitudine oritur.
 Q. E. D.
 
 SCHOLIUM.
@@ -5746,7 +5820,8 @@ Digitized by
 
 Google
 
-This book should bc returned to thc Library on or before thc last datc stampcd bclow.
+This book should bc returned to thc
+Library on or before thc last datc stampcd bclow.
 
 A fine of five cents a day is incurred by retaining it bcyond the spcrined timc.
 

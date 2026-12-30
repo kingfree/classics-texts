@@ -21,24 +21,31 @@ SUMMA THEOLOGICA
 
 PART II-II ("Secunda Secundae")
 
-Translated by Fathers of the English Dominican Province
+Translated by
+Fathers of the English Dominican Province
 
-BENZIGER BROTHERS NEW YORK ________________________
+BENZIGER BROTHERS
+NEW YORK ________________________
 
 DEDICATION
 
-To the Blessed Virgin Mary Immaculate Seat of Wisdom ________________________
+To the Blessed Virgin
+Mary Immaculate
+Seat of Wisdom
+________________________
 
 NOTE TO THIS ELECTRONIC EDITION
 
-The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents, Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
+The text of this electronic edition was originally produced by Sandra K. Perry, Perrysburg, Ohio, and made available through the Christian Classics Ethereal Library <http://www.ccel.org>. I have eliminated unnecessary formatting in the text, corrected some errors in transcription, and added the dedication, tables of contents,
+Prologue, and the numbers of the questions and articles, as they appeared in the printed translation published by Benziger Brothers.
 Each article is now designated by part, question number, and article number in brackets, like this:
 
 > SECOND ARTICLE [I, Q. 49, Art. 2]
 
 > Whether the Supreme Good, God, Is the Cause of Evil?
 
-In a few places, where obvious errors appeared in the Benziger Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
+In a few places, where obvious errors appeared in the Benziger
+Brothers edition, I have corrected them by reference to a Latin text of the _Summa._ These corrections are indicated by English text in brackets. For example, in Part I, Question 45, Article 2, the first sentence in the Benziger Brothers edition begins: "Not only is it impossible that anything should be created by God...." By reference to the Latin, "non solum _non_ est impossibile a Deo aliquid creari" (emphasis added), this has been corrected to "Not only is it [not] impossible that anything should be created by God...."
 
 This electronic edition also differs from the Benziger Brothers edition in the following details (as well as the obvious lack of the original page numbers and headers):
 
@@ -278,7 +285,8 @@ _______________________
 
 SUMMA THEOLOGICA
 
-SECOND PART OF THE SECOND PART ["II-II," "Secunda Secundae"] _______________________
+SECOND PART OF THE SECOND PART
+["II-II," "Secunda Secundae"] _______________________
 
 TREATISE ON THE THEOLOGICAL VIRTUES (QQ. 1-46) _______________________
 
@@ -341,7 +349,8 @@ Reply Obj. 3: Charity also loves our neighbor on account of God, so that its obj
 
 SECOND ARTICLE [II-II, Q. 1, Art. 2]
 
-Whether the Object of Faith Is Something Complex, by Way of a Proposition?
+Whether the Object of Faith Is Something Complex, by Way of a
+Proposition?
 
 Objection 1: It would seem that the object of faith is not something complex by way of a proposition. For the object of faith is the First Truth, as stated above (A. 1). Now the First Truth is something simple. Therefore the object of faith is not something complex.
 
@@ -378,7 +387,8 @@ Obj. 3: Further, the ancients believed in the future birth of Christ, and many c
 
 Obj. 4: Further, it is a matter of faith, that one should believe that the true Body of Christ is contained in the Sacrament of the altar. But it might happen that the bread was not rightly consecrated, and that there was not Christ's true Body there, but only bread. Therefore something false can come under faith.
 
-_On the contrary,_ No virtue that perfects the intellect is related to the false, considered as the evil of the intellect, as the Philosopher declares (Ethic. vi, 2). Now faith is a virtue that perfects the intellect, as we shall show further on (Q. 4, AA. 2, 5).
+_On the contrary,_ No virtue that perfects the intellect is related to the false, considered as the evil of the intellect, as the
+Philosopher declares (Ethic. vi, 2). Now faith is a virtue that perfects the intellect, as we shall show further on (Q. 4, AA. 2, 5).
 Therefore nothing false can come under it.
 
 _I answer that,_ Nothing comes under any power, habit or act, except by means of the formal aspect of the object: thus color cannot be seen except by means of light, and a conclusion cannot be known save through the mean of demonstration. Now it has been stated (A. 1) that the formal aspect of the object of faith is the First Truth; so that nothing can come under faith, save in so far as it stands under the First Truth, under which nothing false can stand, as neither can non-being stand under being, nor evil under goodness. It follows therefore that nothing false can come under faith.
@@ -472,7 +482,8 @@ _I answer that,_ the word "article" is apparently derived from the Greek; for th
 Hence matters of Christian faith are said to contain distinct articles, in so far as they are divided into parts, and fit together.
 Now the object of faith is something unseen in connection with God, as stated above (A. 4). Consequently any matter that, for a special reason, is unseen, is a special article; whereas when several matters are known or not known, under the same aspect, we are not to distinguish various articles. Thus one encounters one difficulty in seeing that God suffered, and another in seeing that He rose again from the dead, wherefore the article of the Resurrection is distinct from the article of the Passion. But that He suffered, died and was buried, present the same difficulty, so that if one be accepted, it is not difficult to accept the others; wherefore all these belong to one article.
 
-Reply Obj. 1: Some things are proposed to our belief are in themselves of faith, while others are of faith, not in themselves but only in relation to others: even as in sciences certain propositions are put forward on their own account, while others are put forward in order to manifest others. Now, since the chief object of faith consists in those things which we hope to see, according to Heb. 11:2: "Faith is the substance of things to be hoped for," it follows that those things are in themselves of faith, which order us directly to eternal life. Such are the Trinity of Persons in Almighty God [*The Leonine Edition reads: The Three Persons, the omnipotence of God, etc.], the mystery of Christ's Incarnation, and the like: and these are distinct articles of faith. On the other hand certain things in Holy Writ are proposed to our belief, not chiefly on their own account, but for the manifestation of those mentioned above: for instance, that Abraham had two sons, that a dead man rose again at the touch of Eliseus' bones, and the like, which are related in Holy Writ for the purpose of manifesting the Divine mystery or the Incarnation of Christ: and such things should not form distinct articles.
+Reply Obj. 1: Some things are proposed to our belief are in themselves of faith, while others are of faith, not in themselves but only in relation to others: even as in sciences certain propositions are put forward on their own account, while others are put forward in order to manifest others. Now, since the chief object of faith consists in those things which we hope to see, according to Heb. 11:2: "Faith is the substance of things to be hoped for," it follows that those things are in themselves of faith, which order us directly to eternal life. Such are the Trinity of Persons in Almighty God [*The Leonine Edition reads: The Three Persons, the omnipotence of God, etc.], the mystery of Christ's Incarnation, and the like: and these are distinct articles of faith. On the other hand certain things in Holy Writ are proposed to our belief, not chiefly on their own account, but for the manifestation of those mentioned above: for instance, that Abraham had two sons, that a dead man rose again at the touch of Eliseus' bones, and the like, which are related in Holy Writ for the purpose of manifesting the Divine mystery or the
+Incarnation of Christ: and such things should not form distinct articles.
 
 Reply Obj. 2: The formal aspect of the object of faith can be taken in two ways: first, on the part of the thing believed, and thus there is one formal aspect of all matters of faith, viz. the First Truth: and from this point of view there is no distinction of articles.
 Secondly, the formal aspect of matters of faith, can be considered from our point of view; and thus the formal aspect of a matter of faith is that it is something unseen; and from this point of view there are various distinct articles of faith, as we saw above.
@@ -494,7 +505,8 @@ Obj. 4: Further, just as the faith of Christ was delivered to us through the apo
 
 _On the contrary,_ Gregory says (Hom. xvi in Ezech.) that "the knowledge of the holy fathers increased as time went on . . . and the nearer they were to Our Savior's coming, the more fully did they receive the mysteries of salvation."
 
-_I answer that,_ The articles of faith stand in the same relation to the doctrine of faith, as self-evident principles to a teaching based on natural reason. Among these principles there is a certain order, so that some are contained implicitly in others; thus all principles are reduced, as to their first principle, to this one: "The same thing cannot be affirmed and denied at the same time," as the Philosopher states (Metaph. iv, text. 9). In like manner all the articles are contained implicitly in certain primary matters of faith, such as God's existence, and His providence over the salvation of man, according to Heb. 11: "He that cometh to God, must believe that He is, and is a rewarder to them that seek Him." For the existence of God includes all that we believe to exist in God eternally, and in these our happiness consists; while belief in His providence includes all those things which God dispenses in time, for man's salvation, and which are the way to that happiness: and in this way, again, some of those articles which follow from these are contained in others: thus faith in the Redemption of mankind includes belief in the Incarnation of Christ, His Passion and so forth.
+_I answer that,_ The articles of faith stand in the same relation to the doctrine of faith, as self-evident principles to a teaching based on natural reason. Among these principles there is a certain order, so that some are contained implicitly in others; thus all principles are reduced, as to their first principle, to this one: "The same thing cannot be affirmed and denied at the same time," as the
+Philosopher states (Metaph. iv, text. 9). In like manner all the articles are contained implicitly in certain primary matters of faith, such as God's existence, and His providence over the salvation of man, according to Heb. 11: "He that cometh to God, must believe that He is, and is a rewarder to them that seek Him." For the existence of God includes all that we believe to exist in God eternally, and in these our happiness consists; while belief in His providence includes all those things which God dispenses in time, for man's salvation, and which are the way to that happiness: and in this way, again, some of those articles which follow from these are contained in others: thus faith in the Redemption of mankind includes belief in the Incarnation of Christ, His Passion and so forth.
 
 Accordingly we must conclude that, as regards the substance of the articles of faith, they have not received any increase as time went on: since whatever those who lived later have believed, was contained, albeit implicitly, in the faith of those Fathers who preceded them. But there was an increase in the number of articles believed explicitly, since to those who lived in later times some were known explicitly which were not known explicitly by those who lived before them. Hence the Lord said to Moses (Ex. 6:2, 3): "I am the God of Abraham, the God of Isaac, the God of Jacob [*Vulg.: 'I am the Lord that appeared to Abraham, to Isaac, and to Jacob'] . . . and My name Adonai I did not show them": David also said (Ps. 118:100):
 "I have had understanding above ancients": and the Apostle says (Eph. 3:5) that the mystery of Christ, "in other generations was not known, as it is now revealed to His holy apostles and prophets."
@@ -519,7 +531,8 @@ Obj. 2: Further, just as it is necessary to faith that we should believe God to 
 
 Obj. 3: Further, to know the Father is the same things as to know the Son, according to John 14:9: "He that seeth Me, seeth the Father also." Therefore there ought to be but one article about the Father and Son, and, for the same reason, about the Holy Ghost.
 
-Obj. 4: Further, the Person of the Father is no less than the Person of the Son, and of the Holy Ghost. Now there are several articles about the Person of the Holy Ghost, and likewise about the Person of the Son. Therefore there should be several articles about the Person of the Father.
+Obj. 4: Further, the Person of the Father is no less than the
+Person of the Son, and of the Holy Ghost. Now there are several articles about the Person of the Holy Ghost, and likewise about the Person of the Son. Therefore there should be several articles about the Person of the Father.
 
 Obj. 5: Further, just as certain things are said by appropriation, of the Person of the Father and of the Person of the Holy Ghost, so too is something appropriated to the Person of the Son, in respect of His Godhead. Now, among the articles of faith, a place is given to a work appropriated to the Father, viz. the creation, and likewise, a work appropriated to the Holy Ghost, viz. that "He spoke by the prophets."
 Therefore the articles of faith should contain some work appropriated to the Son in respect of His Godhead.
@@ -542,7 +555,8 @@ Reply Obj. 1: By faith we hold many truths about God, which the philosophers wer
 Reply Obj. 2: The very name of the Godhead implies a kind of watching over things, as stated in the First Part (Q. 13, A. 8). Now in beings having an intellect, power does not work save by the will and knowledge. Hence God's omnipotence includes, in a way, universal knowledge and providence. For He would not be able to do all He wills in things here below, unless He knew them, and exercised His providence over them.
 
 Reply Obj. 3: We have but one knowledge of the Father, Son, and Holy Ghost, as to the unity of the Essence, to which the first article refers: but, as to the distinction of the Persons, which is by the relations of origin, knowledge of the Father does indeed, in a way, include knowledge of the Son, for He would not be Father, had He not a Son; the bond whereof being the Holy Ghost. From this point of view, there was a sufficient motive for those who referred one article to the three Persons. Since, however, with regard to each Person, certain points have to be observed, about which some happen to fall into error, looking at it in this way, we may distinguish three articles about the three Persons. For Arius believed in the omnipotence and eternity of the Father, but did not believe the Son to be co-equal and consubstantial with the Father; hence the need for an article about the Person of the Son in order to settle this point.
-In like manner it was necessary to appoint a third article about the Person of the Holy Ghost, against Macedonius. In the same way Christ's conception and birth, just as the resurrection and life everlasting, can from one point of view be united together in one article, in so far as they are ordained to one end; while, from another point of view, they can be distinct articles, in as much as each one separately presents a special difficulty.
+In like manner it was necessary to appoint a third article about the Person of the Holy Ghost, against Macedonius. In the same way
+Christ's conception and birth, just as the resurrection and life everlasting, can from one point of view be united together in one article, in so far as they are ordained to one end; while, from another point of view, they can be distinct articles, in as much as each one separately presents a special difficulty.
 
 Reply Obj. 4: It belongs to the Son and Holy Ghost to be sent to sanctify the creature; and about this several things have to be believed. Hence it is that there are more articles about the Persons of the Son and Holy Ghost than about the Person of the Father, Who is never sent, as we stated in the First Part (Q. 43, A. 4).
 
@@ -582,7 +596,8 @@ Reply Obj. 2: The same doctrine of faith is taught in all the symbols. Neverthel
 
 Reply Obj. 3: The confession of faith is drawn up in a symbol in the person, as it were, of the whole Church, which is united together by faith. Now the faith of the Church is living faith; since such is the faith to be found in all those who are of the Church not only outwardly but also by merit. Hence the confession of faith is expressed in a symbol, in a manner that is in keeping with living faith, so that even if some of the faithful lack living faith, they should endeavor to acquire it.
 
-Reply Obj. 4: No error about the descent into hell had arisen among heretics, so that there was no need to be more explicit on that point. For this reason it is not repeated in the symbol of the Fathers, but is supposed as already settled in the symbol of the Apostles. For a subsequent symbol does not cancel a preceding one; rather does it expound it, as stated above (ad 2).
+Reply Obj. 4: No error about the descent into hell had arisen among heretics, so that there was no need to be more explicit on that point. For this reason it is not repeated in the symbol of the
+Fathers, but is supposed as already settled in the symbol of the Apostles. For a subsequent symbol does not cancel a preceding one; rather does it expound it, as stated above (ad 2).
 
 Reply Obj. 5: If we say: "'In' the holy Catholic Church," this must be taken as verified in so far as our faith is directed to the Holy Ghost, Who sanctifies the Church; so that the sense is: "I believe in the Holy Ghost sanctifying the Church." But it is better and more in keeping with the common use, to omit the 'in,' and say simply, "the holy Catholic Church," as Pope Leo [*Rufinus, Comm. in Sym. Apost.] observes.
 
@@ -602,7 +617,8 @@ _On the contrary,_ The symbol was drawn up by a general council. Now such a coun
 
 _I answer that,_ As stated above (Obj. 1), a new edition of the symbol becomes necessary in order to set aside the errors that may arise. Consequently to publish a new edition of the symbol belongs to that authority which is empowered to decide matters of faith finally, so that they may be held by all with unshaken faith. Now this belongs to the authority of the Sovereign Pontiff, "to whom the more important and more difficult questions that arise in the Church are referred," as stated in the Decretals [*Dist. xvii, Can. 5]. Hence our Lord said to Peter whom he made Sovereign Pontiff (Luke 22:32):
 "I have prayed for thee," Peter, "that thy faith fail not, and thou, being once converted, confirm thy brethren." The reason of this is that there should be but one faith of the whole Church, according to 1 Cor. 1:10: "That you all speak the same thing, and that there be no schisms among you": and this could not be secured unless any question of faith that may arise be decided by him who presides over the whole Church, so that the whole Church may hold firmly to his decision.
-Consequently it belongs to the sole authority of the Sovereign Pontiff to publish a new edition of the symbol, as do all other matters which concern the whole Church, such as to convoke a general council and so forth.
+Consequently it belongs to the sole authority of the Sovereign
+Pontiff to publish a new edition of the symbol, as do all other matters which concern the whole Church, such as to convoke a general council and so forth.
 
 Reply Obj. 1: The truth of faith is sufficiently explicit in the teaching of Christ and the apostles. But since, according to 2 Pet. 3:16, some men are so evil-minded as to pervert the apostolic teaching and other doctrines and Scriptures to their own destruction, it was necessary as time went on to express the faith more explicitly against the errors which arose.
 
@@ -612,7 +628,8 @@ Reply Obj. 3: Athanasius drew up a declaration of faith, not under the form of a
 
 QUESTION 2
 
-OF THE ACT OF FAITH (In Ten Articles)
+OF THE ACT OF FAITH
+(In Ten Articles)
 
 We must now consider the act of faith, and (1) the internal act;
 (2) the external act.
@@ -644,7 +661,8 @@ FIRST ARTICLE [II-II, Q. 2, Art. 1]
 
 Whether to Believe Is to Think with Assent?
 
-Objection 1: It would seem that to believe is not to think with assent. Because the Latin word "cogitatio" [thought] implies a research, for "cogitare" [to think] seems to be equivalent to "coagitare," i.e. "to discuss together." Now Damascene says (De Fide Orth. iv) that faith is "an assent without research." Therefore thinking has no place in the act of faith.
+Objection 1: It would seem that to believe is not to think with assent. Because the Latin word "cogitatio" [thought] implies a research, for "cogitare" [to think] seems to be equivalent to
+"coagitare," i.e. "to discuss together." Now Damascene says (De Fide Orth. iv) that faith is "an assent without research." Therefore thinking has no place in the act of faith.
 
 Obj. 2: Further, faith resides in the reason, as we shall show further on (Q. 4, A. 2). Now to think is an act of the cogitative power, which belongs to the sensitive faculty, as stated in the First Part (Q. 78, A. 4). Therefore thought has nothing to do with faith.
 
@@ -687,7 +705,8 @@ Reply Obj. 1: These three do not denote different acts of faith, but one and the
 
 This suffices for the Reply to the Second Objection.
 
-Reply Obj. 3: Unbelievers cannot be said "to believe in a God" as we understand it in relation to the act of faith. For they do not believe that God exists under the conditions that faith determines; hence they do not truly imply believe in a God, since, as the Philosopher observes (Metaph. ix, text. 22) "to know simple things defectively is not to know them at all."
+Reply Obj. 3: Unbelievers cannot be said "to believe in a God" as we understand it in relation to the act of faith. For they do not believe that God exists under the conditions that faith determines; hence they do not truly imply believe in a God, since, as the
+Philosopher observes (Metaph. ix, text. 22) "to know simple things defectively is not to know them at all."
 
 Reply Obj. 4: As stated above (I-II, Q. 9, A. 1) the will moves the intellect and the other powers of the soul to the end: and in this respect an act of faith is "to believe in God." _______________________
 
@@ -708,7 +727,8 @@ _I answer that,_ Wherever one nature is subordinate to another, we find that two
 Thus water by its proper movement moves towards the centre (of the earth), while according to the movement of the moon, it moves round the centre by ebb and flow. In like manner the planets have their proper movements from west to east, while in accordance with the movement of the first heaven, they have a movement from east to west.
 Now the created rational nature alone is immediately subordinate to God, since other creatures do not attain to the universal, but only to something particular, while they partake of the Divine goodness either in _being_ only, as inanimate things, or also in _living,_ and in _knowing singulars,_ as plants and animals; whereas the rational nature, in as much as it apprehends the universal notion of good and being, is immediately related to the universal principle of being.
 
-Consequently the perfection of the rational creature consists not only in what belongs to it in respect of its nature, but also in that which it acquires through a supernatural participation of Divine goodness. Hence it was said above (I-II, Q. 3, A. 8) that man's ultimate happiness consists in a supernatural vision of God: to which vision man cannot attain unless he be taught by God, according to John 6:45: "Every one that hath heard of the Father and hath learned cometh to Me." Now man acquires a share of this learning, not indeed all at once, but by little and little, according to the mode of his nature: and every one who learns thus must needs believe, in order that he may acquire science in a perfect degree; thus also the Philosopher remarks (De Soph. Elench. i, 2) that "it behooves a learner to believe."
+Consequently the perfection of the rational creature consists not only in what belongs to it in respect of its nature, but also in that which it acquires through a supernatural participation of Divine goodness. Hence it was said above (I-II, Q. 3, A. 8) that man's ultimate happiness consists in a supernatural vision of God: to which vision man cannot attain unless he be taught by God, according to John 6:45: "Every one that hath heard of the Father and hath learned cometh to Me." Now man acquires a share of this learning, not indeed all at once, but by little and little, according to the mode of his nature: and every one who learns thus must needs believe, in order that he may acquire science in a perfect degree; thus also the
+Philosopher remarks (De Soph. Elench. i, 2) that "it behooves a learner to believe."
 
 Hence in order that a man arrive at the perfect vision of heavenly happiness, he must first of all believe God, as a disciple believes the master who is teaching him.
 
@@ -755,9 +775,11 @@ _On the contrary,_ It is written (Heb. 11:6): "He that cometh to God, must belie
 
 _I answer that,_ The precepts of the Law, which man is bound to fulfil, concern acts of virtue which are the means of attaining salvation. Now an act of virtue, as stated above (I-II, Q. 60, A. 5) depends on the relation of the habit to its object. Again two things may be considered in the object of any virtue; namely, that which is the proper and direct object of that virtue, and that which is accidental and consequent to the object properly so called. Thus it belongs properly and directly to the object of fortitude, to face the dangers of death, and to charge at the foe with danger to oneself, for the sake of the common good: yet that, in a just war, a man be armed, or strike another with his sword, and so forth, is reduced to the object of fortitude, but indirectly.
 
-Accordingly, just as a virtuous act is required for the fulfilment of a precept, so is it necessary that the virtuous act should terminate in its proper and direct object: but, on the other hand, the fulfilment of the precept does not require that a virtuous act should terminate in those things which have an accidental or secondary relation to the proper and direct object of that virtue, except in certain places and at certain times. We must, therefore, say that the direct object of faith is that whereby man is made one of the Blessed, as stated above (Q. 1, A. 8): while the indirect and secondary object comprises all things delivered by God to us in Holy Writ, for instance that Abraham had two sons, that David was the son of Jesse, and so forth.
+Accordingly, just as a virtuous act is required for the fulfilment of a precept, so is it necessary that the virtuous act should terminate in its proper and direct object: but, on the other hand, the fulfilment of the precept does not require that a virtuous act should terminate in those things which have an accidental or secondary relation to the proper and direct object of that virtue, except in certain places and at certain times. We must, therefore, say that the direct object of faith is that whereby man is made one of the
+Blessed, as stated above (Q. 1, A. 8): while the indirect and secondary object comprises all things delivered by God to us in Holy Writ, for instance that Abraham had two sons, that David was the son of Jesse, and so forth.
 
-Therefore, as regards the primary points or articles of faith, man is bound to believe them, just as he is bound to have faith; but as to other points of faith, man is not bound to believe them explicitly, but only implicitly, or to be ready to believe them, in so far as he is prepared to believe whatever is contained in the Divine Scriptures. Then alone is he bound to believe such things explicitly, when it is clear to him that they are contained in the doctrine of faith.
+Therefore, as regards the primary points or articles of faith, man is bound to believe them, just as he is bound to have faith; but as to other points of faith, man is not bound to believe them explicitly, but only implicitly, or to be ready to believe them, in so far as he is prepared to believe whatever is contained in the Divine
+Scriptures. Then alone is he bound to believe such things explicitly, when it is clear to him that they are contained in the doctrine of faith.
 
 Reply Obj. 1: If we understand those things alone to be in a man's power, which we can do without the help of grace, then we are bound to do many things which we cannot do without the aid of healing grace, such as to love God and our neighbor, and likewise to believe the articles of faith. But with the help of grace we can do this, for this help "to whomsoever it is given from above it is mercifully given; and from whom it is withheld it is justly withheld, as a punishment of a previous, or at least of original, sin," as Augustine states (De Corr. et Grat. v, vi [*Cf. Ep. cxc; De Praed. Sanct. viii.]).
 
@@ -801,7 +823,8 @@ Obj. 3: Further, many gentiles obtained salvation through the ministry of the an
 _On the contrary,_ Augustine says (De Corr. et Gratia vii; Ep. cxc):
 "Our faith is sound if we believe that no man, old or young is delivered from the contagion of death and the bonds of sin, except by the one Mediator of God and men, Jesus Christ."
 
-_I answer that,_ As stated above (A. 5; Q. 1, A. 8), the object of faith includes, properly and directly, that thing through which man obtains beatitude. Now the mystery of Christ's Incarnation and Passion is the way by which men obtain beatitude; for it is written (Acts 4:12): "There is no other name under heaven given to men, whereby we must be saved." Therefore belief of some kind in the mystery of Christ's Incarnation was necessary at all times and for all persons, but this belief differed according to differences of times and persons. The reason of this is that before the state of sin, man believed, explicitly in Christ's Incarnation, in so far as it was intended for the consummation of glory, but not as it was intended to deliver man from sin by the Passion and Resurrection, since man had no foreknowledge of his future sin. He does, however, seem to have had foreknowledge of the Incarnation of Christ, from the fact that he said (Gen. 2:24): "Wherefore a man shall leave father and mother, and shall cleave to his wife," of which the Apostle says (Eph. 5:32) that "this is a great sacrament . . . in Christ and the Church," and it is incredible that the first man was ignorant about this sacrament.
+_I answer that,_ As stated above (A. 5; Q. 1, A. 8), the object of faith includes, properly and directly, that thing through which man obtains beatitude. Now the mystery of Christ's Incarnation and
+Passion is the way by which men obtain beatitude; for it is written (Acts 4:12): "There is no other name under heaven given to men, whereby we must be saved." Therefore belief of some kind in the mystery of Christ's Incarnation was necessary at all times and for all persons, but this belief differed according to differences of times and persons. The reason of this is that before the state of sin, man believed, explicitly in Christ's Incarnation, in so far as it was intended for the consummation of glory, but not as it was intended to deliver man from sin by the Passion and Resurrection, since man had no foreknowledge of his future sin. He does, however, seem to have had foreknowledge of the Incarnation of Christ, from the fact that he said (Gen. 2:24): "Wherefore a man shall leave father and mother, and shall cleave to his wife," of which the Apostle says (Eph. 5:32) that "this is a great sacrament . . . in Christ and the Church," and it is incredible that the first man was ignorant about this sacrament.
 
 But after sin, man believed explicitly in Christ, not only as to the Incarnation, but also as to the Passion and Resurrection, whereby the human race is delivered from sin and death: for they would not, else, have foreshadowed Christ's Passion by certain sacrifices both before and after the Law, the meaning of which sacrifices was known by the learned explicitly, while the simple folk, under the veil of those sacrifices, believed them to be ordained by God in reference to Christ's coming, and thus their knowledge was covered with a veil, so to speak. And, as stated above (Q. 1, A. 7), the nearer they were to Christ, the more distinct was their knowledge of Christ's mysteries.
 
@@ -809,7 +832,8 @@ After grace had been revealed, both learned and simple folk are bound to explici
 
 Reply Obj. 1: The mystery of the Kingdom of God was not entirely hidden from the angels, as Augustine observes (Gen. ad lit. v, 19), yet certain aspects thereof were better known to them when Christ revealed them to them.
 
-Reply Obj. 2: It was not through ignorance that John the Baptist inquired of Christ's advent in the flesh, since he had clearly professed his belief therein, saying: "I saw, and I gave testimony, that this is the Son of God" (John 1:34). Hence he did not say: "Art Thou He that hast come?" but "Art Thou He that art to come?" thus saying about the future, not about the past. Likewise it is not to be believed that he was ignorant of Christ's future Passion, for he had already said (John 1:39): "Behold the Lamb of God, behold Him who taketh away the sins [Vulg.: 'sin'] of the world," thus foretelling His future immolation; and since other prophets had foretold it, as may be seen especially in Isaias 53. We may therefore say with Gregory (Hom. xxvi in Evang.) that he asked this question, being in ignorance as to whether Christ would descend into hell in His own Person. But he did not ignore the fact that the power of Christ's Passion would be extended to those who were detained in Limbo, according to Zech. 9:11: "Thou also, by the blood of Thy testament hast sent forth Thy prisoners out of the pit, wherein there is no water"; nor was he bound to believe explicitly, before its fulfilment, that Christ was to descend thither Himself.
+Reply Obj. 2: It was not through ignorance that John the Baptist inquired of Christ's advent in the flesh, since he had clearly professed his belief therein, saying: "I saw, and I gave testimony, that this is the Son of God" (John 1:34). Hence he did not say: "Art Thou He that hast come?" but "Art Thou He that art to come?" thus saying about the future, not about the past. Likewise it is not to be believed that he was ignorant of Christ's future Passion, for he had already said (John 1:39): "Behold the Lamb of God, behold Him who taketh away the sins [Vulg.: 'sin'] of the world," thus foretelling His future immolation; and since other prophets had foretold it, as may be seen especially in Isaias 53. We may therefore say with
+Gregory (Hom. xxvi in Evang.) that he asked this question, being in ignorance as to whether Christ would descend into hell in His own Person. But he did not ignore the fact that the power of Christ's Passion would be extended to those who were detained in Limbo, according to Zech. 9:11: "Thou also, by the blood of Thy testament hast sent forth Thy prisoners out of the pit, wherein there is no water"; nor was he bound to believe explicitly, before its fulfilment, that Christ was to descend thither Himself.
 
 It may also be replied that, as Ambrose observes in his commentary on Luke 7:19, he made this inquiry, not from doubt or ignorance but from devotion: or again, with Chrysostom (Hom. xxxvi in Matth.), that he inquired, not as though ignorant himself, but because he wished his disciples to be satisfied on that point, through Christ: hence the latter framed His answer so as to instruct the disciples, by pointing to the signs of His works.
 
@@ -836,7 +860,8 @@ Reply Obj. 1: Explicit faith in those two things was necessary at all times and 
 
 Reply Obj. 2: Before Christ's coming, faith in the Trinity lay hidden in the faith of the learned, but through Christ and the apostles it was shown to the world.
 
-Reply Obj. 3: God's sovereign goodness as we understand it now through its effects, can be understood without the Trinity of Persons: but as understood in itself, and as seen by the Blessed, it cannot be understood without the Trinity of Persons. Moreover the mission of the Divine Persons brings us to heavenly happiness. _______________________
+Reply Obj. 3: God's sovereign goodness as we understand it now through its effects, can be understood without the Trinity of
+Persons: but as understood in itself, and as seen by the Blessed, it cannot be understood without the Trinity of Persons. Moreover the mission of the Divine Persons brings us to heavenly happiness. _______________________
 
 NINTH ARTICLE [II-II, Q. 2, Art. 9]
 
@@ -844,7 +869,8 @@ Whether to Believe Is Meritorious?
 
 Objection 1: It would seem that to believe is not meritorious. For the principle of all merit is charity, as stated above (I-II, Q. 114, A. 4). Now faith, like nature, is a preamble to charity. Therefore, just as an act of nature is not meritorious, since we do not merit by our natural gifts, so neither is an act of faith.
 
-Obj. 2: Further, belief is a mean between opinion and scientific knowledge or the consideration of things scientifically known [*Science is a certain knowledge of a demonstrated conclusion through its demonstration.]. Now the considerations of science are not meritorious, nor on the other hand is opinion. Therefore belief is not meritorious.
+Obj. 2: Further, belief is a mean between opinion and scientific knowledge or the consideration of things scientifically known
+[*Science is a certain knowledge of a demonstrated conclusion through its demonstration.]. Now the considerations of science are not meritorious, nor on the other hand is opinion. Therefore belief is not meritorious.
 
 Obj. 3: Further, he who assents to a point of faith, either has a sufficient motive for believing, or he has not. If he has a sufficient motive for his belief, this does not seem to imply any merit on his part, since he is no longer free to believe or not to believe: whereas if he has not a sufficient motive for believing, this is a mark of levity, according to Ecclus. 19:4: "He that is hasty to give credit, is light of heart," so that, seemingly, he gains no merit thereby. Therefore to believe is by no means meritorious.
 
@@ -886,7 +912,8 @@ Reply Obj. 3: Whatever is in opposition to faith, whether it consist in a man's 
 
 QUESTION 3
 
-OF THE OUTWARD ACT OF FAITH (In Two Articles)
+OF THE OUTWARD ACT OF FAITH
+(In Two Articles)
 
 We must now consider the outward act, viz. the confession of faith: under which head there are two points of inquiry:
 
@@ -946,7 +973,8 @@ Reply Obj. 3: There is nothing commendable in making a public confession of one'
 
 QUESTION 4
 
-OF THE VIRTUE ITSELF OF FAITH (In Eight Articles)
+OF THE VIRTUE ITSELF OF FAITH
+(In Eight Articles)
 
 We must now consider the virtue itself of faith, and, in the first place, faith itself; secondly, those who have faith; thirdly, the cause of faith; fourthly, its effects.
 
@@ -993,7 +1021,8 @@ _I answer that,_ Though some say that the above words of the Apostle are not a d
 In order to make this clear, we must observe that since habits are known by their acts, and acts by their objects, faith, being a habit, should be defined by its proper act in relation to its proper object.
 Now the act of faith is to believe, as stated above (Q. 2, AA. 2, 3), which is an act of the intellect determinate to one object of the will's command. Hence an act of faith is related both to the object of the will, i.e. to the good and the end, and to the object of the intellect, i.e. to the true. And since faith, through being a theological virtue, as stated above (I-II, Q. 62, A. 2), has one same thing for object and end, its object and end must, of necessity, be in proportion to one another. Now it has been already stated (Q. 1, AA. 1, 4) that the object of faith is the First Truth, as unseen, and whatever we hold on account thereof: so that it must needs be under the aspect of something unseen that the First Truth is the end of the act of faith, which aspect is that of a thing hoped for, according to the Apostle (Rom. 8:25): "We hope for that which we see not": because to see the truth is to possess it. Now one hopes not for what one has already, but for what one has not, as stated above (I-II, Q. 67, A. 4). Accordingly the relation of the act of faith to its end which is the object of the will, is indicated by the words: "Faith is the substance of things to be hoped for." For we are wont to call by the name of substance, the first beginning of a thing, especially when the whole subsequent thing is virtually contained in the first beginning; for instance, we might say that the first self-evident principles are the substance of science, because, to wit, these principles are in us the first beginnings of science, the whole of which is itself contained in them virtually. In this way then faith is said to be the "substance of things to be hoped for," for the reason that in us the first beginning of things to be hoped for is brought about by the assent of faith, which contains virtually all things to be hoped for. Because we hope to be made happy through seeing the unveiled truth to which our faith cleaves, as was made evident when we were speaking of happiness (I-II, Q. 3, A. 8; I-II, Q. 4, A. 3).
 
-The relationship of the act of faith to the object of the intellect, considered as the object of faith, is indicated by the words, "evidence of things that appear not," where "evidence" is taken for the result of evidence. For evidence induces the intellect to adhere to a truth, wherefore the firm adhesion of the intellect to the non-apparent truth of faith is called "evidence" here. Hence another reading has "conviction," because to wit, the intellect of the believer is convinced by Divine authority, so as to assent to what it sees not. Accordingly if anyone would reduce the foregoing words to the form of a definition, he may say that "faith is a habit of the mind, whereby eternal life is begun in us, making the intellect assent to what is non-apparent."
+The relationship of the act of faith to the object of the intellect, considered as the object of faith, is indicated by the words,
+"evidence of things that appear not," where "evidence" is taken for the result of evidence. For evidence induces the intellect to adhere to a truth, wherefore the firm adhesion of the intellect to the non-apparent truth of faith is called "evidence" here. Hence another reading has "conviction," because to wit, the intellect of the believer is convinced by Divine authority, so as to assent to what it sees not. Accordingly if anyone would reduce the foregoing words to the form of a definition, he may say that "faith is a habit of the mind, whereby eternal life is begun in us, making the intellect assent to what is non-apparent."
 
 In this way faith is distinguished from all other things pertaining to the intellect. For when we describe it as "evidence," we distinguish it from opinion, suspicion, and doubt, which do not make the intellect adhere to anything firmly; when we go on to say, "of things that appear not," we distinguish it from science and understanding, the object of which is something apparent; and when we say that it is "the substance of things to be hoped for," we distinguish the virtue of faith from faith commonly so called, which has no reference to the beatitude we hope for.
 
@@ -1196,7 +1225,8 @@ Reply Obj. 3: The gifts of understanding and knowledge are more perfect than the
 
 QUESTION 5
 
-OF THOSE WHO HAVE FAITH (In Four Articles)
+OF THOSE WHO HAVE FAITH
+(In Four Articles)
 
 We must now consider those who have faith: under which head there are four points of inquiry:
 
@@ -1247,7 +1277,8 @@ SECOND ARTICLE [II-II, Q. 5, Art. 2]
 
 Whether in the Demons There Is Faith?
 
-Objection 1: It would seem that the demons have no faith. For Augustine says (De Praedest. Sanct. v) that "faith depends on the believer's will": and this is a good will, since by it man wishes to believe in God. Since then no deliberate will of the demons is good, as stated above (I, Q. 64, A. 2, ad 5), it seems that in the demons there is no faith.
+Objection 1: It would seem that the demons have no faith. For
+Augustine says (De Praedest. Sanct. v) that "faith depends on the believer's will": and this is a good will, since by it man wishes to believe in God. Since then no deliberate will of the demons is good, as stated above (I, Q. 64, A. 2, ad 5), it seems that in the demons there is no faith.
 
 Obj. 2: Further, faith is a gift of Divine grace, according to Eph. 2:8: "By grace you are saved through faith . . . for it is the gift of God." Now, according to a gloss on Osee 3:1, "They look to strange gods, and love the husks of the grapes," the demons lost their gifts of grace by sinning. Therefore faith did not remain in the demons after they sinned.
 
@@ -1318,7 +1349,8 @@ Nevertheless the truth of principles is more known to one than to another, accor
 
 QUESTION 6
 
-OF THE CAUSE OF FAITH (In Two Articles)
+OF THE CAUSE OF FAITH
+(In Two Articles)
 
 We must now consider the cause of faith, under which head there are two points of inquiry:
 
@@ -1383,7 +1415,8 @@ Reply Obj. 3: He who receives faith from God without charity, is healed from unb
 
 QUESTION 7
 
-OF THE EFFECTS OF FAITH (In Two Articles)
+OF THE EFFECTS OF FAITH
+(In Two Articles)
 
 We must now consider the effects of faith: under which head there are two points of inquiry:
 
@@ -1439,7 +1472,8 @@ Reply Obj. 3: The obscurity of faith does not pertain to the impurity of sin, bu
 
 QUESTION 8
 
-OF THE GIFT OF UNDERSTANDING (In Eight Articles)
+OF THE GIFT OF UNDERSTANDING
+(In Eight Articles)
 
 We must now consider the gifts of understanding and knowledge, which respond to the virtue of faith. With regard to the gift of understanding there are eight points of inquiry:
 
@@ -1614,7 +1648,8 @@ Obj. 3: Further, the gifts of the Holy Ghost perfect man in the present state of
 
 _On the contrary,_ Augustine says (De Serm. Dom. in Monte i, 4): "The sixth work of the Holy Ghost which is understanding, is applicable to the clean of heart, whose eye being purified, they can see what eye hath not seen."
 
-_I answer that,_ Two things are contained in the sixth beatitude, as also in the others, one by way of merit, viz. cleanness of heart; the other by way of reward, viz. the sight of God, as stated above (I-II, Q. 69, AA. 2, 4), and each of these, in some way, responds to the gift of understanding.
+_I answer that,_ Two things are contained in the sixth beatitude, as also in the others, one by way of merit, viz. cleanness of heart; the other by way of reward, viz. the sight of God, as stated above
+(I-II, Q. 69, AA. 2, 4), and each of these, in some way, responds to the gift of understanding.
 
 For cleanness is twofold. One is a preamble and a disposition to seeing God, and consists in the heart being cleansed of inordinate affections: and this cleanness of heart is effected by the virtues and gifts belonging to the appetitive power. The other cleanness of heart is a kind of complement to the sight of God; such is the cleanness of the mind that is purged of phantasms and errors, so as to receive the truths which are proposed to it about God, no longer by way of corporeal phantasms, nor infected with heretical misrepresentations: and this cleanness is the result of the gift of understanding.
 
@@ -1624,7 +1659,8 @@ This suffices for the Replies to the Objections: for the first two arguments ref
 
 EIGHTH ARTICLE [II-II, Q. 8, Art. 8]
 
-Whether Faith, Among the Fruits, Responds to the Gift of Understanding?
+Whether Faith, Among the Fruits, Responds to the Gift of
+Understanding?
 
 Objection 1: It would seem that, among the fruits, faith does not respond to the gift of understanding. For understanding is the fruit of faith, since it is written (Isa. 7:9) according to another reading [*The Septuagint]: "If you will not believe you shall not understand," where our version has: "If you will not believe, you shall not continue." Therefore fruit is not the fruit of understanding.
 
@@ -1651,7 +1687,8 @@ The reason why there are several fruits pertaining to the appetitive faculty, is
 
 QUESTION 9
 
-OF THE GIFT OF KNOWLEDGE (In Four Articles)
+OF THE GIFT OF KNOWLEDGE
+(In Four Articles)
 
 We must now consider the gift of knowledge, under which head there are four points of inquiry:
 
@@ -1668,9 +1705,11 @@ FIRST ARTICLE [II-II, Q. 9, Art. 1]
 
 Whether Knowledge Is a Gift?
 
-Objection 1: It would seem that knowledge is not a gift. For the gifts of the Holy Ghost surpass the natural faculty. But knowledge implies an effect of natural reason: for the Philosopher says (Poster. i, 2) that a "demonstration is a syllogism which produces knowledge." Therefore knowledge is not a gift of the Holy Ghost.
+Objection 1: It would seem that knowledge is not a gift. For the gifts of the Holy Ghost surpass the natural faculty. But knowledge implies an effect of natural reason: for the Philosopher says
+(Poster. i, 2) that a "demonstration is a syllogism which produces knowledge." Therefore knowledge is not a gift of the Holy Ghost.
 
-Obj. 2: Further, the gifts of the Holy Ghost are common to all holy persons, as stated above (Q. 8, A. 4; I-II, Q. 68, A. 5). Now Augustine says (De Trin. xiv, 1) that "many of the faithful lack knowledge though they have faith." Therefore knowledge is not a gift.
+Obj. 2: Further, the gifts of the Holy Ghost are common to all holy persons, as stated above (Q. 8, A. 4; I-II, Q. 68, A. 5). Now
+Augustine says (De Trin. xiv, 1) that "many of the faithful lack knowledge though they have faith." Therefore knowledge is not a gift.
 
 Obj. 3: Further, the gifts are more perfect than the virtues, as stated above (I-II, Q. 68, A. 8). Therefore one gift suffices for the perfection of one virtue. Now the gift of understanding responds to the virtue of faith, as stated above (Q. 8, A. 2). Therefore the gift of knowledge does not respond to that virtue, nor does it appear to which other virtue it can respond. Since, then, the gifts are perfections of virtues, as stated above (I-II, Q. 68, AA. 1, 2), it seems that knowledge is not a gift.
 
@@ -1765,7 +1804,8 @@ Reply Obj. 3: No beatitude corresponds to knowledge, in so far as it consists in
 
 QUESTION 10
 
-OF UNBELIEF IN GENERAL (In Twelve Articles)
+OF UNBELIEF IN GENERAL
+(In Twelve Articles)
 
 In due sequence we must consider the contrary vices: first, unbelief, which is contrary to faith; secondly, blasphemy, which is opposed to confession of faith; thirdly, ignorance and dulness of mind, which are contrary to knowledge and understanding.
 
@@ -1864,7 +1904,8 @@ _I answer that,_ Every sin consists formally in aversion from God, as stated abo
 Nor is it possible for one who has a false opinion of God, to know Him in any way at all, because the object of his opinion is not God.
 Therefore it is clear that the sin of unbelief is greater than any sin that occurs in the perversion of morals. This does not apply to the sins that are opposed to the theological virtues, as we shall state further on (Q. 20, A. 3; Q. 34, A. 2, ad 2; Q. 39, A. 2, ad 3).
 
-Reply Obj. 1: Nothing hinders a sin that is more grave in its genus from being less grave in respect of some circumstances. Hence Augustine hesitated to decide between a bad Catholic, and a heretic not sinning otherwise, because although the heretic's sin is more grave generically, it can be lessened by a circumstance, and conversely the sin of the Catholic can, by some circumstance, be aggravated.
+Reply Obj. 1: Nothing hinders a sin that is more grave in its genus from being less grave in respect of some circumstances. Hence
+Augustine hesitated to decide between a bad Catholic, and a heretic not sinning otherwise, because although the heretic's sin is more grave generically, it can be lessened by a circumstance, and conversely the sin of the Catholic can, by some circumstance, be aggravated.
 
 Reply Obj. 2: Unbelief includes both ignorance, as an accessory thereto, and resistance to matters of faith, and in the latter respect it is a most grave sin. In respect, however, of this ignorance, it has a certain reason for excuse, especially when a man sins not from malice, as was the case with the Apostle.
 
@@ -1971,7 +2012,8 @@ Whether Unbelievers Ought to Be Compelled to the Faith?
 
 Objection 1: It would seem that unbelievers ought by no means to be compelled to the faith. For it is written (Matt. 13:28) that the servants of the householder, in whose field cockle had been sown, asked him: "Wilt thou that we go and gather it up?" and that he answered: "No, lest perhaps gathering up the cockle, you root up the wheat also together with it": on which passage Chrysostom says (Hom. xlvi in Matth.): "Our Lord says this so as to forbid the slaying of men. For it is not right to slay heretics, because if you do you will necessarily slay many innocent persons." Therefore it seems that for the same reason unbelievers ought not to be compelled to the faith.
 
-Obj. 2: Further, we read in the Decretals (Dist. xlv can., De Judaeis): "The holy synod prescribes, with regard to the Jews, that for the future, none are to be compelled to believe." Therefore, in like manner, neither should unbelievers be compelled to the faith.
+Obj. 2: Further, we read in the Decretals (Dist. xlv can., De
+Judaeis): "The holy synod prescribes, with regard to the Jews, that for the future, none are to be compelled to believe." Therefore, in like manner, neither should unbelievers be compelled to the faith.
 
 Obj. 3: Further, Augustine says (Tract. xxvi in Joan.) that "it is possible for a man to do other things against his will, but he cannot believe unless he is willing." Therefore it seems that unbelievers ought not to be compelled to the faith.
 
@@ -2071,7 +2113,8 @@ _______________________
 
 TWELFTH ARTICLE [II-II, Q. 10, Art. 12]
 
-Whether the Children of Jews and Other Unbelievers Ought to Be Baptized Against Their Parents' Will?
+Whether the Children of Jews and Other Unbelievers Ought to Be
+Baptized Against Their Parents' Will?
 
 Objection 1: It would seem that the children of Jews and of other unbelievers ought to be baptized against their parents' will. For the bond of marriage is stronger than the right of parental authority over children, since the right of parental authority can be made to cease, when a son is set at liberty; whereas the marriage bond cannot be severed by man, according to Matt. 19:6: "What . . . God hath joined together let no man put asunder." And yet the marriage bond is broken on account of unbelief: for the Apostle says (1 Cor. 7:15):
 "If the unbeliever depart, let him depart. For a brother or sister is not under servitude in such cases": and a canon [*Can. Uxor legitima, and Idololatria, qu. i] says that "if the unbelieving partner is unwilling to abide with the other, without insult to their Creator, then the other partner is not bound to cohabitation." Much more, therefore, does unbelief abrogate the right of unbelieving parents' authority over their children: and consequently their children may be baptized against their parents' will.
@@ -2108,7 +2151,8 @@ Hence it had already been said (Ezech. 3:17): "I have made thee a watchman to th
 
 QUESTION 11
 
-OF HERESY (In Four Articles)
+OF HERESY
+(In Four Articles)
 
 We must now consider heresy: under which head there are four points of inquiry:
 
@@ -2220,7 +2264,8 @@ _I answer that,_ In obedience to Our Lord's institution, the Church extends her 
 The other good is that which charity considers secondarily, viz. temporal good, such as life of the body, worldly possessions, good repute, ecclesiastical or secular dignity, for we are not bound by charity to wish others this good, except in relation to the eternal salvation of them and of others. Hence if the presence of one of these goods in one individual might be an obstacle to eternal salvation in many, we are not bound out of charity to wish such a good to that person, rather should we desire him to be without it, both because eternal salvation takes precedence of temporal good, and because the good of the many is to be preferred to the good of one.
 Now if heretics were always received on their return, in order to save their lives and other temporal goods, this might be prejudicial to the salvation of others, both because they would infect others if they relapsed again, and because, if they escaped without punishment, others would feel more assured in lapsing into heresy. For it is written (Eccles. 8:11): "For because sentence is not speedily pronounced against the evil, the children of men commit evils without any fear."
 
-For this reason the Church not only admits to Penance those who return from heresy for the first time, but also safeguards their lives, and sometimes by dispensation, restores them to the ecclesiastical dignities which they may have had before, should their conversion appear to be sincere: we read of this as having frequently been done for the good of peace. But when they fall again, after having been received, this seems to prove them to be inconstant in faith, wherefore when they return again, they are admitted to Penance, but are not delivered from the pain of death.
+For this reason the Church not only admits to Penance those who return from heresy for the first time, but also safeguards their lives, and sometimes by dispensation, restores them to the ecclesiastical dignities which they may have had before, should their conversion appear to be sincere: we read of this as having frequently been done for the good of peace. But when they fall again, after having been received, this seems to prove them to be inconstant in faith, wherefore when they return again, they are admitted to
+Penance, but are not delivered from the pain of death.
 
 Reply Obj. 1: In God's tribunal, those who return are always received, because God is a searcher of hearts, and knows those who return in sincerity. But the Church cannot imitate God in this, for she presumes that those who relapse after being once received, are not sincere in their return; hence she does not debar them from the way of salvation, but neither does she protect them from the sentence of death.
 
@@ -2230,7 +2275,8 @@ Reply Obj. 3: When other unbelievers, who have never received the faith are conv
 
 QUESTION 12
 
-OF APOSTASY (In Two Articles)
+OF APOSTASY
+(In Two Articles)
 
 We must now consider apostasy: about which there are two points of inquiry:
 
@@ -2246,7 +2292,8 @@ Objection 1: It would seem that apostasy does not pertain to unbelief. For that 
 
 Obj. 2: Further, unbelief is an act of the understanding: whereas apostasy seems rather to consist in some outward deed or utterance, or even in some inward act of the will, for it is written (Prov. 6:12-14): "A man that is an apostate, an unprofitable man walketh with a perverse mouth. He winketh with the eyes, presseth with the foot, speaketh with the finger. With a wicked heart he deviseth evil, and at all times he soweth discord." Moreover if anyone were to have himself circumcised, or to worship at the tomb of Mahomet, he would be deemed an apostate. Therefore apostasy does not pertain to unbelief.
 
-Obj. 3: Further, heresy, since it pertains to unbelief, is a determinate species of unbelief. If then, apostasy pertained to unbelief, it would follow that it is a determinate species of unbelief, which does not seem to agree with what has been said (Q. 10, A. 5). Therefore apostasy does not pertain to unbelief.
+Obj. 3: Further, heresy, since it pertains to unbelief, is a determinate species of unbelief. If then, apostasy pertained to unbelief, it would follow that it is a determinate species of unbelief, which does not seem to agree with what has been said
+(Q. 10, A. 5). Therefore apostasy does not pertain to unbelief.
 
 _On the contrary,_ It is written (John 6:67): "Many of his disciples went back," i.e. apostatized, of whom Our Lord had said previously (John 6:65): "There are some of you that believe not." Therefore apostasy pertains to unbelief.
 
@@ -2286,7 +2333,8 @@ Reply Obj. 3: Apostasy from the faith severs man from God altogether, as stated 
 
 QUESTION 13
 
-OF THE SIN OF BLASPHEMY, IN GENERAL (In Four Articles)
+OF THE SIN OF BLASPHEMY, IN GENERAL
+(In Four Articles)
 
 We must now consider the sin of blasphemy, which is opposed to the confession of faith; and (1) blasphemy in general, (2) that blasphemy which is called the sin against the Holy Ghost.
 
@@ -2394,7 +2442,8 @@ Reply Obj. 3: Whoever dies in mortal sin, bears with him a will that detests the
 
 QUESTION 14
 
-OF BLASPHEMY AGAINST THE HOLY GHOST (In Four Articles)
+OF BLASPHEMY AGAINST THE HOLY GHOST
+(In Four Articles)
 
 We must now consider in particular blasphemy against the Holy Ghost: under which head there are four points of inquiry:
 
@@ -2408,7 +2457,8 @@ We must now consider in particular blasphemy against the Holy Ghost: under which
 
 FIRST ARTICLE [II-II, Q. 14, Art. 1]
 
-Whether the Sin Against the Holy Ghost Is the Same As the Sin Committed Through Certain Malice?
+Whether the Sin Against the Holy Ghost Is the Same As the Sin
+Committed Through Certain Malice?
 
 Objection 1: It would seem that the sin against the Holy Ghost is not the same as the sin committed through certain malice. Because the sin against the Holy Ghost is the sin of blasphemy, according to Matt. 12:32. But not every sin committed through certain malice is a sin of blasphemy: since many other kinds of sin may be committed through certain malice. Therefore the sin against the Holy Ghost is not the same as the sin committed through certain malice.
 
@@ -2516,7 +2566,8 @@ Reply Obj. 3: If by impenitence we understand with Augustine (De Verb. Dom., Ser
 
 QUESTION 15
 
-OF THE VICES OPPOSED TO KNOWLEDGE AND UNDERSTANDING (In Three Articles)
+OF THE VICES OPPOSED TO KNOWLEDGE AND UNDERSTANDING
+(In Three Articles)
 
 We must now consider the vices opposed to knowledge and understanding. Since, however, we have treated of ignorance which is opposed to knowledge, when we were discussing the causes of sins (I-II, Q. 76), we must now inquire about blindness of mind and dulness of sense, which are opposed to the gift of understanding; and under this head there are three points of inquiry:
 
@@ -2602,7 +2653,8 @@ Reply Obj. 3: It is owing to the fact that the carnal vices are further removed 
 
 QUESTION 16
 
-OF THE PRECEPTS OF FAITH, KNOWLEDGE AND UNDERSTANDING (In Two Articles)
+OF THE PRECEPTS OF FAITH, KNOWLEDGE AND UNDERSTANDING
+(In Two Articles)
 
 We must now consider the precepts pertaining to the aforesaid, and under this head there are two points of inquiry:
 
@@ -2676,7 +2728,8 @@ Reply Obj. 4: That precept of the Law does not mean that man should meditate on 
 
 QUESTION 17
 
-OF HOPE, CONSIDERED IN ITSELF (In Eight Articles)
+OF HOPE, CONSIDERED IN ITSELF
+(In Eight Articles)
 
 After treating of faith, we must consider hope and (1) hope itself;
 (2) the gift of fear; (3) the contrary vices; (4) the corresponding precepts. The first of these points gives rise to a twofold consideration: (1) hope, considered in itself; (2) its subject.
@@ -2713,7 +2766,8 @@ Therefore hope is not a virtue.
 
 _On the contrary,_ Gregory says (Moral. i, 33) that the three daughters of Job signify these three virtues, faith, hope and charity. Therefore hope is a virtue.
 
-_I answer that,_ According to the Philosopher (Ethic. ii, 6) "the virtue of a thing is that which makes its subject good, and its work good likewise." Consequently wherever we find a good human act, it must correspond to some human virtue. Now in all things measured and ruled, the good is that which attains its proper rule: thus we say that a coat is good if it neither exceeds nor falls short of its proper measurement. But, as we stated above (Q. 8, A. 3, ad 3) human acts have a twofold measure; one is proximate and homogeneous, viz. the reason, while the other is remote and excelling, viz. God: wherefore every human act is good, which attains reason or God Himself. Now the act of hope, whereof we speak now, attains God. For, as we have already stated (I-II, Q. 40, A. 1), when we were treating of the passion of hope, the object of hope is a future good, difficult but possible to obtain. Now a thing is possible to us in two ways: first, by ourselves; secondly, by means of others, as stated in _Ethic._ iii. Wherefore, in so far as we hope for anything as being possible to us by means of the Divine assistance, our hope attains God Himself, on Whose help it leans. It is therefore evident that hope is a virtue, since it causes a human act to be good and to attain its due rule.
+_I answer that,_ According to the Philosopher (Ethic. ii, 6) "the virtue of a thing is that which makes its subject good, and its work good likewise." Consequently wherever we find a good human act, it must correspond to some human virtue. Now in all things measured and ruled, the good is that which attains its proper rule: thus we say that a coat is good if it neither exceeds nor falls short of its proper measurement. But, as we stated above (Q. 8, A. 3, ad 3) human acts have a twofold measure; one is proximate and homogeneous, viz. the reason, while the other is remote and excelling, viz. God: wherefore every human act is good, which attains reason or God
+Himself. Now the act of hope, whereof we speak now, attains God. For, as we have already stated (I-II, Q. 40, A. 1), when we were treating of the passion of hope, the object of hope is a future good, difficult but possible to obtain. Now a thing is possible to us in two ways: first, by ourselves; secondly, by means of others, as stated in _Ethic._ iii. Wherefore, in so far as we hope for anything as being possible to us by means of the Divine assistance, our hope attains God Himself, on Whose help it leans. It is therefore evident that hope is a virtue, since it causes a human act to be good and to attain its due rule.
 
 Reply Obj. 1: In the passions, the mean of virtue depends on right reason being attained, wherein also consists the essence of virtue.
 Wherefore in hope too, the good of virtue depends on a man's attaining, by hoping, the due rule, viz. God. Consequently man cannot make ill use of hope which attains God, as neither can he make ill use of moral virtue which attains the reason, because to attain thus is to make good use of virtue. Nevertheless, the hope of which we speak now, is not a passion but a habit of the mind, as we shall show further on (A. 5; Q. 18, A. 1).
@@ -2880,7 +2934,8 @@ Reply Obj. 3: The Master is speaking of living hope, which is naturally preceded
 
 QUESTION 18
 
-OF THE SUBJECT OF HOPE (In Four Articles)
+OF THE SUBJECT OF HOPE
+(In Four Articles)
 
 We must now consider the subject of hope, under which head there are four points of inquiry:
 
@@ -2958,7 +3013,8 @@ But lifeless faith can be in the devils and the damned, according to James 2:19:
 
 Obj. 3: Further, after death there accrues to man no merit or demerit that he had not before, according to Eccles. 11:3, "If the tree fall to the south, or to the north, in what place soever it shall fall, there shall it be." Now many who are damned, in this life hoped and never despaired. Therefore they will hope in the future life also.
 
-_On the contrary,_ Hope causes joy, according to Rom. 12:12, "Rejoicing in hope." Now the damned have no joy, but sorrow and grief, according to Isa. 65:14, "My servants shall praise for joyfulness of heart, and you shall cry for sorrow of heart, and shall howl for grief of spirit." Therefore no hope is in the damned.
+_On the contrary,_ Hope causes joy, according to Rom. 12:12,
+"Rejoicing in hope." Now the damned have no joy, but sorrow and grief, according to Isa. 65:14, "My servants shall praise for joyfulness of heart, and you shall cry for sorrow of heart, and shall howl for grief of spirit." Therefore no hope is in the damned.
 
 _I answer that,_ Just as it is a condition of happiness that the will should find rest therein, so is it a condition of punishment, that what is inflicted in punishment, should go against the will. Now that which is not known can neither be restful nor repugnant to the will: wherefore Augustine says (Gen. ad lit. xi, 17) that the angels could not be perfectly happy in their first state before their confirmation, or unhappy before their fall, since they had no foreknowledge of what would happen to them. For perfect and true happiness requires that one should be certain of being happy for ever, else the will would not rest.
 
@@ -2994,7 +3050,8 @@ Reply Obj. 3: That some who have hope fail to obtain happiness, is due to a faul
 
 QUESTION 19
 
-OF THE GIFT OF FEAR (In Twelve Articles)
+OF THE GIFT OF FEAR
+(In Twelve Articles)
 
 We must now consider the gift of fear, about which there are twelve points of inquiry:
 
@@ -3062,7 +3119,8 @@ Obj. 3: Further, the relation of son to father differs from that of wife to husb
 
 Obj. 4: Further, even as servile fear fears punishment, so do initial and worldly fear. Therefore no distinction should be made between them.
 
-Obj. 5: Further, even as concupiscence is about some good, so is fear about some evil. Now "concupiscence of the eyes," which is the desire for things of this world, is distinct from "concupiscence of the flesh," which is the desire for one's own pleasure. Therefore "worldly fear," whereby one fears to lose external goods, is distinct from "human fear," whereby one fears harm to one's own person.
+Obj. 5: Further, even as concupiscence is about some good, so is fear about some evil. Now "concupiscence of the eyes," which is the desire for things of this world, is distinct from "concupiscence of the flesh," which is the desire for one's own pleasure. Therefore
+"worldly fear," whereby one fears to lose external goods, is distinct from "human fear," whereby one fears harm to one's own person.
 
 On the contrary stands the authority of the Master (Sent. iii, D, 34).
 
@@ -3311,7 +3369,8 @@ Objection 1: It would seem that poverty of spirit is not the beatitude correspon
 
 Obj. 2: Further, it is written (Ps. 118:120): "Pierce Thou my flesh with Thy fear," whence it seems to follow that it belongs to fear to restrain the flesh. But the curbing of the flesh seems to belong rather to the beatitude of mourning. Therefore the beatitude of mourning corresponds to the gift of fear, rather than the beatitude of poverty.
 
-Obj. 3: Further, the gift of fear corresponds to the virtue of hope, as stated above (A. 9, ad 1). Now the last beatitude which is, "Blessed are the peacemakers, for they shall be called the children of God," seems above all to correspond to hope, because according to Rom. 5:2, "we . . . glory in the hope of the glory of the sons of God." Therefore that beatitude corresponds to the gift of fear, rather than poverty of spirit.
+Obj. 3: Further, the gift of fear corresponds to the virtue of hope, as stated above (A. 9, ad 1). Now the last beatitude which is,
+"Blessed are the peacemakers, for they shall be called the children of God," seems above all to correspond to hope, because according to Rom. 5:2, "we . . . glory in the hope of the glory of the sons of God." Therefore that beatitude corresponds to the gift of fear, rather than poverty of spirit.
 
 Obj. 4: Further, it was stated above (I-II, Q. 70, A. 2) that the fruits correspond to the beatitudes. Now none of the fruits correspond to the gift of fear. Neither, therefore, does any of the beatitudes.
 
@@ -3331,7 +3390,8 @@ Reply Obj. 4: As regards the fruits, it seems that those things correspond to th
 
 QUESTION 20
 
-OF DESPAIR (In Four Articles)
+OF DESPAIR
+(In Four Articles)
 
 We must now consider the contrary vices; (1) despair; (2) presumption.
 Under the first head there are four points of inquiry:
@@ -3361,7 +3421,8 @@ _I answer that,_ According to the Philosopher (Ethic. vi, 2) affirmation and neg
 
 Reply Obj. 1: In every mortal sin there is, in some way, aversion from the immutable good, and conversion to a mutable good, but not always in the same way. Because, since the theological virtues have God for their object, the sins which are contrary to them, such as hatred of God, despair and unbelief, consist principally in aversion from the immutable good; but, consequently, they imply conversion to a mutable good, in so far as the soul that is a deserter from God, must necessarily turn to other things. Other sins, however, consist principally in conversion to a mutable good, and, consequently, in aversion from the immutable good: because the fornicator intends, not to depart from God, but to enjoy carnal pleasure, the result of which is that he departs from God.
 
-Reply Obj. 2: A thing may grow from a virtuous root in two ways: first, directly and on the part of the virtue itself; even as an act proceeds from a habit: and in this way no sin can grow from a virtuous root, for in this sense Augustine declared (De Lib. Arb. ii, 18, 19) that "no man makes evil use of virtue." Secondly, a thing proceeds from a virtue indirectly, or is occasioned by a virtue, and in this way nothing hinders a sin proceeding from a virtue: thus sometimes men pride themselves of their virtues, according to Augustine (Ep. ccxi): "Pride lies in wait for good works that they may die." In this way fear of God or horror of one's own sins may lead to despair, in so far as man makes evil use of those good things, by allowing them to be an occasion of despair.
+Reply Obj. 2: A thing may grow from a virtuous root in two ways: first, directly and on the part of the virtue itself; even as an act proceeds from a habit: and in this way no sin can grow from a virtuous root, for in this sense Augustine declared (De Lib. Arb. ii, 18, 19) that "no man makes evil use of virtue." Secondly, a thing proceeds from a virtue indirectly, or is occasioned by a virtue, and in this way nothing hinders a sin proceeding from a virtue: thus sometimes men pride themselves of their virtues, according to
+Augustine (Ep. ccxi): "Pride lies in wait for good works that they may die." In this way fear of God or horror of one's own sins may lead to despair, in so far as man makes evil use of those good things, by allowing them to be an occasion of despair.
 
 Reply Obj. 3: The damned are outside the pale of hope on account of the impossibility of returning to happiness: hence it is not imputed to them that they hope not, but it is a part of their damnation. Even so, it would be no sin for a wayfarer to despair of obtaining that which he had no natural capacity for obtaining, or which was not due to be obtained by him; for instance, if a physician were to despair of healing some sick man, or if anyone were to despair of ever becoming rich. _______________________
 
@@ -3438,7 +3499,8 @@ Reply Obj. 3: This very neglect to consider the Divine favors arises from sloth.
 
 QUESTION 21
 
-OF PRESUMPTION (In Four Articles)
+OF PRESUMPTION
+(In Four Articles)
 
 We must now consider presumption, under which head there are four points of inquiry:
 
@@ -3545,7 +3607,8 @@ _______________________
 
 QUESTION 22
 
-OF THE PRECEPTS RELATING TO HOPE AND FEAR (In Two Articles)
+OF THE PRECEPTS RELATING TO HOPE AND FEAR
+(In Two Articles)
 
 We must now consider the precepts relating to hope and fear: under which head there are two points of inquiry:
 
@@ -3611,7 +3674,8 @@ Reply Obj. 3: Inducement to fear suffices to exclude presumption, even as induce
 
 QUESTION 23
 
-OF CHARITY, CONSIDERED IN ITSELF (In Eight Articles)
+OF CHARITY, CONSIDERED IN ITSELF
+(In Eight Articles)
 
 In proper sequence, we must consider charity; and (1) charity itself;
 (2) the corresponding gift of wisdom. The first consideration will be fivefold: (1) Charity itself; (2) The object of charity; (3) Its acts; (4) The opposite vices; (5) The precepts relating thereto.
@@ -3641,7 +3705,8 @@ Whether Charity Is Friendship?
 
 Objection 1: It would seem that charity is not friendship. For nothing is so appropriate to friendship as to dwell with one's friend, according to the Philosopher (Ethic. viii, 5). Now charity is of man towards God and the angels, "whose dwelling [Douay: 'conversation'] is not with men" (Dan. 2:11). Therefore charity is not friendship.
 
-Obj. 2: Further, there is no friendship without return of love (Ethic. viii, 2). But charity extends even to one's enemies, according to Matt. 5:44: "Love your enemies." Therefore charity is not friendship.
+Obj. 2: Further, there is no friendship without return of love
+(Ethic. viii, 2). But charity extends even to one's enemies, according to Matt. 5:44: "Love your enemies." Therefore charity is not friendship.
 
 Obj. 3: Further, according to the Philosopher (Ethic. viii, 3) there are three kinds of friendship, directed respectively towards the delightful, the useful, or the virtuous. Now charity is not the friendship for the useful or delightful; for Jerome says in his letter to Paulinus which is to be found at the beginning of the Bible: "True friendship cemented by Christ, is where men are drawn together, not by household interests, not by mere bodily presence, not by crafty and cajoling flattery, but by the fear of God, and the study of the Divine Scriptures." No more is it friendship for the virtuous, since by charity we love even sinners, whereas friendship based on the virtuous is only for virtuous men (Ethic. viii).
 Therefore charity is not friendship.
@@ -3679,10 +3744,12 @@ But if we consider the matter aright, this would be, on the contrary, detrimenta
 
 Likewise, neither can it be said that the Holy Ghost moves the will in such a way to the act of loving, as though the will were an instrument, for an instrument, though it be a principle of action, nevertheless has not the power to act or not to act, for then again the act would cease to be voluntary and meritorious, whereas it has been stated above (I-II, Q. 114, A. 4) that the love of charity is the root of merit: and, given that the will is moved by the Holy Ghost to the act of love, it is necessary that the will also should be the efficient cause of that act.
 
-Now no act is perfectly produced by an active power, unless it be connatural to that power by reason of some form which is the principle of that action. Wherefore God, Who moves all things to their due ends, bestowed on each thing the form whereby it is inclined to the end appointed to it by Him; and in this way He "ordereth all things sweetly" (Wis. 8:1). But it is evident that the act of charity surpasses the nature of the power of the will, so that, therefore, unless some form be superadded to the natural power, inclining it to the act of love, this same act would be less perfect than the natural acts and the acts of the other powers; nor would it be easy and pleasurable to perform. And this is evidently untrue, since no virtue has such a strong inclination to its act as charity has, nor does any virtue perform its act with so great pleasure.
+Now no act is perfectly produced by an active power, unless it be connatural to that power by reason of some form which is the principle of that action. Wherefore God, Who moves all things to their due ends, bestowed on each thing the form whereby it is inclined to the end appointed to it by Him; and in this way He
+"ordereth all things sweetly" (Wis. 8:1). But it is evident that the act of charity surpasses the nature of the power of the will, so that, therefore, unless some form be superadded to the natural power, inclining it to the act of love, this same act would be less perfect than the natural acts and the acts of the other powers; nor would it be easy and pleasurable to perform. And this is evidently untrue, since no virtue has such a strong inclination to its act as charity has, nor does any virtue perform its act with so great pleasure.
 Therefore it is most necessary that, for us to perform the act of charity, there should be in us some habitual form superadded to the natural power, inclining that power to the act of charity, and causing it to act with ease and pleasure.
 
-Reply Obj. 1: The Divine Essence Itself is charity, even as It is wisdom and goodness. Wherefore just as we are said to be good with the goodness which is God, and wise with the wisdom which is God (since the goodness whereby we are formally good is a participation of Divine goodness, and the wisdom whereby we are formally wise, is a share of Divine wisdom), so too, the charity whereby formally we love our neighbor is a participation of Divine charity. For this manner of speaking is common among the Platonists, with whose doctrines Augustine was imbued; and the lack of adverting to this has been to some an occasion of error.
+Reply Obj. 1: The Divine Essence Itself is charity, even as It is wisdom and goodness. Wherefore just as we are said to be good with the goodness which is God, and wise with the wisdom which is God (since the goodness whereby we are formally good is a participation of Divine goodness, and the wisdom whereby we are formally wise, is a share of Divine wisdom), so too, the charity whereby formally we love our neighbor is a participation of Divine charity. For this manner of speaking is common among the Platonists, with whose doctrines
+Augustine was imbued; and the lack of adverting to this has been to some an occasion of error.
 
 Reply Obj. 2: God is effectively the life both of the soul by charity, and of the body by the soul: but formally charity is the life of the soul, even as the soul is the life of the body.
 Consequently we may conclude from this that just as the soul is immediately united to the body, so is charity to the soul.
@@ -3747,7 +3814,8 @@ Obj. 3: Further, charity comprises friendship for our neighbor. But the Philosop
 
 _On the contrary,_ Just as God is the object of faith, so is He the object of charity. Now faith is one virtue by reason of the unity of the Divine truth, according to Eph. 4:5: "One faith." Therefore charity also is one virtue by reason of the unity of the Divine goodness.
 
-_I answer that,_ Charity, as stated above (A. 1) is a kind of friendship of man for God. Now the different species of friendship are differentiated, first of all, in respect of a diversity of end, and in this way there are three species of friendship, namely friendship for the useful, for the delightful, and for the virtuous; secondly, in respect of the different kinds of communion on which friendships are based; thus there is one species of friendship between kinsmen, and another between fellow citizens or fellow travellers, the former being based on natural communion, the latter on civil communion or on the comradeship of the road, as the Philosopher explains (Ethic. viii, 12).
+_I answer that,_ Charity, as stated above (A. 1) is a kind of friendship of man for God. Now the different species of friendship are differentiated, first of all, in respect of a diversity of end, and in this way there are three species of friendship, namely friendship for the useful, for the delightful, and for the virtuous; secondly, in respect of the different kinds of communion on which friendships are based; thus there is one species of friendship between kinsmen, and another between fellow citizens or fellow travellers, the former being based on natural communion, the latter on civil communion or on the comradeship of the road, as the
+Philosopher explains (Ethic. viii, 12).
 
 Now charity cannot be differentiated in either of these ways: for its end is one, namely, the goodness of God; and the fellowship of everlasting happiness, on which this friendship is based, is also one. Hence it follows that charity is simply one virtue, and not divided into several species.
 
@@ -3794,7 +3862,8 @@ _On the contrary,_ The Apostle says (1 Cor. 13:3): "If I should distribute all m
 
 _I answer that,_ Virtue is ordered to the good, as stated above (I-II, Q. 55, A. 4). Now the good is chiefly an end, for things directed to the end are not said to be good except in relation to the end. Accordingly, just as the end is twofold, the last end, and the proximate end, so also, is good twofold, one, the ultimate and universal good, the other proximate and particular. The ultimate and principal good of man is the enjoyment of God, according to Ps. 72:28: "It is good for me to adhere to God," and to this good man is ordered by charity. Man's secondary and, as it were, particular good may be twofold: one is truly good, because, considered in itself, it can be directed to the principal good, which is the last end; while the other is good apparently and not truly, because it leads us away from the final good. Accordingly it is evident that simply true virtue is that which is directed to man's principal good; thus also the Philosopher says (Phys. vii, text. 17) that "virtue is the disposition of a perfect thing to that which is best": and in this way no true virtue is possible without charity.
 
-If, however, we take virtue as being ordered to some particular end, then we speak of virtue being where there is no charity, in so far as it is directed to some particular good. But if this particular good is not a true, but an apparent good, it is not a true virtue that is ordered to such a good, but a counterfeit virtue. Even so, as Augustine says (Contra Julian. iv, 3), "the prudence of the miser, whereby he devises various roads to gain, is no true virtue; nor the miser's justice, whereby he scorns the property of another through fear of severe punishment; nor the miser's temperance, whereby he curbs his desire for expensive pleasures; nor the miser's fortitude, whereby as Horace, says, 'he braves the sea, he crosses mountains, he goes through fire, in order to avoid poverty'" (Epis. lib, 1; Ep. i, 45). If, on the other hand, this particular good be a true good, for instance the welfare of the state, or the like, it will indeed be a true virtue, imperfect, however, unless it be referred to the final and perfect good. Accordingly no strictly true virtue is possible without charity.
+If, however, we take virtue as being ordered to some particular end, then we speak of virtue being where there is no charity, in so far as it is directed to some particular good. But if this particular good is not a true, but an apparent good, it is not a true virtue that is ordered to such a good, but a counterfeit virtue. Even so, as
+Augustine says (Contra Julian. iv, 3), "the prudence of the miser, whereby he devises various roads to gain, is no true virtue; nor the miser's justice, whereby he scorns the property of another through fear of severe punishment; nor the miser's temperance, whereby he curbs his desire for expensive pleasures; nor the miser's fortitude, whereby as Horace, says, 'he braves the sea, he crosses mountains, he goes through fire, in order to avoid poverty'" (Epis. lib, 1; Ep. i, 45). If, on the other hand, this particular good be a true good, for instance the welfare of the state, or the like, it will indeed be a true virtue, imperfect, however, unless it be referred to the final and perfect good. Accordingly no strictly true virtue is possible without charity.
 
 Reply Obj. 1: The act of one lacking charity may be of two kinds; one is in accordance with his lack of charity, as when he does something that is referred to that whereby he lacks charity. Such an act is always evil: thus Augustine says (Contra Julian. iv, 3) that the actions which an unbeliever performs as an unbeliever, are always sinful, even when he clothes the naked, or does any like thing, and directs it to his unbelief as end.
 
@@ -3828,7 +3897,8 @@ Reply Obj. 3: Charity is said to be the end of other virtues, because it directs
 
 QUESTION 24
 
-OF THE SUBJECT OF CHARITY (In Twelve Articles)
+OF THE SUBJECT OF CHARITY
+(In Twelve Articles)
 
 We must now consider charity in relation to its subject, under which head there are twelve points of inquiry:
 
@@ -3861,7 +3931,9 @@ FIRST ARTICLE [II-II, Q. 24, Art. 1]
 
 Whether the Will Is the Subject of Charity?
 
-Objection 1: It would seem that the will is not the subject of charity. For charity is a kind of love. Now, according to the Philosopher (Topic. ii, 3) love is in the concupiscible part.
+Objection 1: It would seem that the will is not the subject of
+charity. For charity is a kind of love. Now, according to the
+Philosopher (Topic. ii, 3) love is in the concupiscible part.
 Therefore charity is also in the concupiscible and not in the will.
 
 Obj. 2: Further, charity is the foremost of the virtues, as stated above (Q. 23, A. 6). But the reason is the subject of virtue.
@@ -4051,7 +4123,8 @@ Reply Obj. 3: The perfection of the way is not perfection simply, wherefore it c
 
 NINTH ARTICLE [II-II, Q. 24, Art. 9]
 
-Whether Charity Is Rightly Distinguished into Three Degrees, Beginning,  Progress, and Perfection?
+Whether Charity Is Rightly Distinguished into Three Degrees,
+Beginning,  Progress, and Perfection?
 
 Objection 1: It would seem unfitting to distinguish three degrees of charity, beginning, progress, and perfection. For there are many degrees between the beginning of charity and its ultimate perfection.
 Therefore it is not right to put only one.
@@ -4485,7 +4558,8 @@ Reply Obj. 3: That the demons are useful to us is due not to their intention but
 
 TWELFTH ARTICLE [II-II, Q. 25, Art. 12]
 
-Whether Four Things Are Rightly Reckoned As to Be Loved Out of Charity, Viz. God, Our Neighbor, Our Body and Ourselves?
+Whether Four Things Are Rightly Reckoned As to Be Loved Out of
+Charity, Viz. God, Our Neighbor, Our Body and Ourselves?
 
 Objection 1: It would seem that these four things are not rightly reckoned as to be loved out of charity, to wit: God, our neighbor, our body, and ourselves. For, as Augustine states (Tract. super Joan. lxxxiii), "he that loveth not God, loveth not himself." Hence love of oneself is included in the love of God. Therefore love of oneself is not distinct from the love of God.
 
@@ -4508,7 +4582,8 @@ Reply Obj. 3: Man loves his neighbor, both as to his soul and as to his body, by
 
 QUESTION 26
 
-OF THE ORDER OF CHARITY (In Thirteen Articles)
+OF THE ORDER OF CHARITY
+(In Thirteen Articles)
 
 We must now consider the order of charity, under which head there are thirteen points of inquiry:
 
@@ -4824,7 +4899,8 @@ Obj. 2: Further, the more grievously we sin by ceasing to love a man or by worki
 Obj. 3: Further, of all things lovable, God is to be loved most, and then one's father, as Jerome says [*Comment. in Ezechiel xliv, 25].
 Now these are our greatest benefactors. Therefore a benefactor should be loved above all others.
 
-_On the contrary,_ The Philosopher says (Ethic. ix, 7), that "benefactors seem to love recipients of their benefactions, rather than vice versa."
+_On the contrary,_ The Philosopher says (Ethic. ix, 7), that
+"benefactors seem to love recipients of their benefactions, rather than vice versa."
 
 _I answer that,_ As stated above (AA. 9, 11), a thing is loved more in two ways: first because it has the character of a more excellent good, secondly by reason of a closer connection. In the first way we ought to love our benefactor most, because, since he is a principle of good to the man he has benefited, he has the character of a more excellent good, as stated above with regard to one's father (A. 9).
 
@@ -4862,7 +4938,8 @@ Reply Obj. 3: God will be to each one the entire reason of his love, for God is 
 
 QUESTION 27
 
-OF THE PRINCIPAL ACT OF CHARITY, WHICH IS TO LOVE (In Eight Articles)
+OF THE PRINCIPAL ACT OF CHARITY, WHICH IS TO LOVE
+(In Eight Articles)
 
 We must now consider the act of charity, and (1) the principal act of charity, which is to love, (2) the other acts or effects which follow from that act.
 
@@ -4910,7 +4987,8 @@ Reply Obj. 3: Some love on account of being loved, not so that to be loved is th
 
 SECOND ARTICLE [II-II, Q. 27, Art. 2]
 
-Whether to Love Considered As an Act of Charity Is the Same As Goodwill?
+Whether to Love Considered As an Act of Charity Is the Same As
+Goodwill?
 
 Objection 1: It would seem that to love, considered as an act of charity, is nothing else than goodwill. For the Philosopher says (Rhet. ii, 4) that "to love is to wish a person well"; and this is goodwill. Therefore the act of charity is nothing but goodwill.
 
@@ -4986,7 +5064,8 @@ Objection 1: It would seem that God cannot be loved wholly. For love follows kno
 Obj. 2: Further, love is a kind of union, as Dionysius shows (Div.
 Nom. iv). But the heart of man cannot be wholly united to God, because "God is greater than our heart" (1 John 3:20). Therefore God cannot be loved wholly.
 
-Obj. 3: Further, God loves Himself wholly. If therefore He be loved wholly by another, this one will love Him as much as God loves Himself. But this is unreasonable. Therefore God cannot be wholly loved by a creature.
+Obj. 3: Further, God loves Himself wholly. If therefore He be loved wholly by another, this one will love Him as much as God loves
+Himself. But this is unreasonable. Therefore God cannot be wholly loved by a creature.
 
 _On the contrary,_ It is written (Deut. 6:5): "Thou shalt love the Lord thy God with thy whole heart."
 
@@ -5073,7 +5152,8 @@ Reply Obj. 3: The _good_ has, more than the _difficult,_ to do with the reason o
 
 QUESTION 28
 
-OF JOY (In Four Articles)
+OF JOY
+(In Four Articles)
 
 We must now consider the effects which result from the principal act of charity which is love, and (1) the interior effects, (2) the exterior effects. As to the first, three things have to be considered:
 (1) Joy, (2) Peace, (3) Mercy.
@@ -5107,7 +5187,8 @@ But joy is caused in us by the Holy Ghost according to Rom. 14:17:
 
 _I answer that,_ As stated above (I-II, Q. 25, AA. 1, 2, 3), when we were treating of the passions, joy and sorrow proceed from love, but in contrary ways. For joy is caused by love, either through the presence of the thing loved, or because the proper good of the thing loved exists and endures in it; and the latter is the case chiefly in the love of benevolence, whereby a man rejoices in the well-being of his friend, though he be absent. On the other hand sorrow arises from love, either through the absence of the thing loved, or because the loved object to which we wish well, is deprived of its good or afflicted with some evil. Now charity is love of God, Whose good is unchangeable, since He is His goodness, and from the very fact that He is loved, He is in those who love Him by His most excellent effect, according to 1 John 4:16: "He that abideth in charity, abideth in God, and God in him." Therefore spiritual joy, which is about God, is caused by charity.
 
-Reply Obj. 1: So long as we are in the body, we are said to be "absent from the Lord," in comparison with that presence whereby He is present to some by the vision of "sight"; wherefore the Apostle goes on to say (2 Cor. 5:6): "For we walk by faith and not by sight."
+Reply Obj. 1: So long as we are in the body, we are said to be
+"absent from the Lord," in comparison with that presence whereby He is present to some by the vision of "sight"; wherefore the Apostle goes on to say (2 Cor. 5:6): "For we walk by faith and not by sight."
 Nevertheless, even in this life, He is present to those who love Him, by the indwelling of His grace.
 
 Reply Obj. 2: The mourning that merits happiness, is about those things that are contrary to happiness. Wherefore it amounts to the same that charity causes this mourning, and this spiritual joy about God, since to rejoice in a certain good amounts to the same as to grieve for things that are contrary to it.
@@ -5122,7 +5203,8 @@ Whether the Spiritual Joy, Which Results from Charity, Is Compatible with an Adm
 
 Objection 1: It would seem that the spiritual joy that results from charity is compatible with an admixture of sorrow. For it belongs to charity to rejoice in our neighbor's good, according to 1 Cor. 13:4, 6: "Charity . . . rejoiceth not in iniquity, but rejoiceth with the truth." But this joy is compatible with an admixture of sorrow, according to Rom. 12:15: "Rejoice with them that rejoice, weep with them that weep." Therefore the spiritual joy of charity is compatible with an admixture of sorrow.
 
-Obj. 2: Further, according to Gregory (Hom. in Evang. xxxiv), "penance consists in deploring past sins, and in not committing again those we have deplored." But there is no true penance without charity. Therefore the joy of charity has an admixture of sorrow.
+Obj. 2: Further, according to Gregory (Hom. in Evang. xxxiv),
+"penance consists in deploring past sins, and in not committing again those we have deplored." But there is no true penance without charity. Therefore the joy of charity has an admixture of sorrow.
 
 Obj. 3: Further, it is through charity that man desires to be with Christ according to Phil. 1:23: "Having a desire to be dissolved and to be with Christ." Now this desire gives rise, in man, to a certain sadness, according to Ps. 119:5: "Woe is me that my sojourning is prolonged!" Therefore the joy of charity admits of a seasoning of sorrow.
 
@@ -5154,7 +5236,8 @@ Obj. 3: Further, comprehension seems to be nothing else than the fulness of know
 _On the contrary,_ Our Lord said to His disciples (John 15:11): "That My joy may be in you, and your joy may be filled."
 
 _I answer that,_ Fulness of joy can be understood in two ways; first, on the part of the thing rejoiced in, so that one rejoice in it as much as it is meet that one should rejoice in it, and thus God's joy alone in Himself is filled, because it is infinite; and this is condignly due to the infinite goodness of God: but the joy of any creature must needs be finite. Secondly, fulness of joy may be understood on the part of the one who rejoices. Now joy is compared to desire, as rest to movement, as stated above (I-II, Q. 25, AA. 1, 2), when we were treating of the passions: and rest is full when there is no more movement. Hence joy is full, when there remains nothing to be desired. But as long as we are in this world, the movement of desire does not cease in us, because it still remains possible for us to approach nearer to God by grace, as was shown above (Q. 24, AA. 4, 7). When once, however, perfect happiness has been attained, nothing will remain to be desired, because then there will be full enjoyment of God, wherein man will obtain whatever he had desired, even with regard to other goods, according to Ps. 102:5:
-"Who satisfieth thy desire with good things." Hence desire will be at rest, not only our desire for God, but all our desires: so that the joy of the blessed is full to perfection--indeed over-full, since they will obtain more than they were capable of desiring: for "neither hath it entered into the heart of man, what things God hath prepared for them that love Him" (1 Cor. 2:9). This is what is meant by the words of Luke 6:38: "Good measure and pressed down, and shaken together, and running over shall they give into your bosom." Yet, since no creature is capable of the joy condignly due to God, it follows that this perfectly full joy is not taken into man, but, on the contrary, man enters into it, according to Matt. 25:21: "Enter into the joy of thy Lord."
+"Who satisfieth thy desire with good things." Hence desire will be at rest, not only our desire for God, but all our desires: so that the joy of the blessed is full to perfection--indeed over-full, since they will obtain more than they were capable of desiring: for
+"neither hath it entered into the heart of man, what things God hath prepared for them that love Him" (1 Cor. 2:9). This is what is meant by the words of Luke 6:38: "Good measure and pressed down, and shaken together, and running over shall they give into your bosom." Yet, since no creature is capable of the joy condignly due to God, it follows that this perfectly full joy is not taken into man, but, on the contrary, man enters into it, according to Matt. 25:21: "Enter into the joy of thy Lord."
 
 Reply Obj. 1: This argument takes the fulness of joy in reference to the thing in which we rejoice.
 
@@ -5240,7 +5323,8 @@ _On the contrary,_ Augustine says (De Civ. Dei xix, 12, 14) that "all things des
 
 _I answer that,_ From the very fact that a man desires a certain thing it follows that he desires to obtain what he desires, and, in consequence, to remove whatever may be an obstacle to his obtaining it. Now a man may be hindered from obtaining the good he desires, by a contrary desire either of his own or of some other, and both are removed by peace, as stated above. Hence it follows of necessity that whoever desires anything desires peace, in so far as he who desires anything, desires to attain, with tranquillity and without hindrance, to that which he desires: and this is what is meant by peace which Augustine defines (De Civ. Dei xix, 13) "the tranquillity of order."
 
-Reply Obj. 1: Peace denotes union not only of the intellective or rational appetite, or of the animal appetite, in both of which consent may be found, but also of the natural appetite. Hence Dionysius says that "peace is the cause of consent and of connaturalness," where "consent" denotes the union of appetites proceeding from knowledge, and "connaturalness," the union of natural appetites.
+Reply Obj. 1: Peace denotes union not only of the intellective or rational appetite, or of the animal appetite, in both of which consent may be found, but also of the natural appetite. Hence
+Dionysius says that "peace is the cause of consent and of connaturalness," where "consent" denotes the union of appetites proceeding from knowledge, and "connaturalness," the union of natural appetites.
 
 Reply Obj. 2: Even those who seek war and dissension, desire nothing but peace, which they deem themselves not to have. For as we stated above, there is no peace when a man concords with another man counter to what he would prefer. Consequently men seek by means of war to break this concord, because it is a defective peace, in order that they may obtain peace, where nothing is contrary to their will. Hence all wars are waged that men may find a more perfect peace than that which they had heretofore.
 
@@ -5329,7 +5413,8 @@ Now unhappiness is opposed to happiness: and it is essential to beatitude or hap
 
 Now a man wishes a thing in three ways: first, by his natural appetite; thus all men naturally wish to be and to live: secondly, a man wishes a thing from deliberate choice: thirdly, a man wishes a thing, not in itself, but in its cause, thus, if a man wishes to eat what is bad for him, we say that, in a way, he wishes to be ill.
 
-Accordingly the motive of _mercy,_ being something pertaining to _misery,_ is, in the first way, anything contrary to the will's natural appetite, namely corruptive or distressing evils, the contrary of which man desires naturally, wherefore the Philosopher says (Rhet. ii, 8) that "pity is sorrow for a visible evil, whether corruptive or distressing." Secondly, such like evils are yet more provocative of pity if they are contrary to deliberate choice, wherefore the Philosopher says (Rhet. ii, 8) that evil excites our pity "when it is the result of an accident, as when something turns out ill, whereas we hoped well of it." Thirdly, they cause yet greater pity, if they are entirely contrary to the will, as when evil befalls a man who has always striven to do well: wherefore the Philosopher says (Rhet. ii, 8) that "we pity most the distress of one who suffers undeservedly."
+Accordingly the motive of _mercy,_ being something pertaining to _misery,_ is, in the first way, anything contrary to the will's natural appetite, namely corruptive or distressing evils, the contrary of which man desires naturally, wherefore the Philosopher says (Rhet. ii, 8) that "pity is sorrow for a visible evil, whether corruptive or distressing." Secondly, such like evils are yet more provocative of pity if they are contrary to deliberate choice, wherefore the Philosopher says (Rhet. ii, 8) that evil excites our pity "when it is the result of an accident, as when something turns out ill, whereas we hoped well of it." Thirdly, they cause yet greater pity, if they are entirely contrary to the will, as when evil befalls a man who has always striven to do well: wherefore the
+Philosopher says (Rhet. ii, 8) that "we pity most the distress of one who suffers undeservedly."
 
 Reply Obj. 1: It is essential to fault that it be voluntary; and in this respect it deserves punishment rather than mercy. Since, however, fault may be, in a way, a punishment, through having something connected with it that is against the sinner's will, it may, in this respect, call for mercy. It is in this sense that we pity and commiserate sinners. Thus Gregory says in a homily (Hom. in Evang. xxxiv) that "true godliness is not disdainful but compassionate," and again it is written (Matt. 9:36) that Jesus "seeing the multitudes, had compassion on them: because they were distressed, and lying like sheep that have no shepherd."
 
@@ -5354,9 +5439,11 @@ Therefore the reason why one takes pity is a defect in oneself.
 
 _I answer that,_ Since pity is grief for another's distress, as stated above (A. 1), from the very fact that a person takes pity on anyone, it follows that another's distress grieves him. And since sorrow or grief is about one's own ills, one grieves or sorrows for another's distress, in so far as one looks upon another's distress as one's own.
 
-Now this happens in two ways: first, through union of the affections, which is the effect of love. For, since he who loves another looks upon his friend as another self, he counts his friend's hurt as his own, so that he grieves for his friend's hurt as though he were hurt himself. Hence the Philosopher (Ethic. ix, 4) reckons "grieving with one's friend" as being one of the signs of friendship, and the Apostle says (Rom. 12:15): "Rejoice with them that rejoice, weep with them that weep."
+Now this happens in two ways: first, through union of the affections, which is the effect of love. For, since he who loves another looks upon his friend as another self, he counts his friend's hurt as his own, so that he grieves for his friend's hurt as though he were hurt himself. Hence the Philosopher (Ethic. ix, 4) reckons "grieving with one's friend" as being one of the signs of friendship, and the
+Apostle says (Rom. 12:15): "Rejoice with them that rejoice, weep with them that weep."
 
-Secondly, it happens through real union, for instance when another's evil comes near to us, so as to pass to us from him. Hence the Philosopher says (Rhet. ii, 8) that men pity such as are akin to them, and the like, because it makes them realize that the same may happen to themselves. This also explains why the old and the wise who consider that they may fall upon evil times, as also feeble and timorous persons, are more inclined to pity: whereas those who deem themselves happy, and so far powerful as to think themselves in no danger of suffering any hurt, are not so inclined to pity.
+Secondly, it happens through real union, for instance when another's evil comes near to us, so as to pass to us from him. Hence the
+Philosopher says (Rhet. ii, 8) that men pity such as are akin to them, and the like, because it makes them realize that the same may happen to themselves. This also explains why the old and the wise who consider that they may fall upon evil times, as also feeble and timorous persons, are more inclined to pity: whereas those who deem themselves happy, and so far powerful as to think themselves in no danger of suffering any hurt, are not so inclined to pity.
 
 Accordingly a defect is always the reason for taking pity, either because one looks upon another's defect as one's own, through being united to him by love, or on account of the possibility of suffering in the same way.
 
@@ -5371,7 +5458,8 @@ THIRD ARTICLE [II-II, Q. 30, Art. 3]
 Whether Mercy Is a Virtue?
 
 Objection 1: It would seem that mercy is not a virtue. For the chief part of virtue is choice as the Philosopher states (Ethic. ii, 5).
-Now choice is "the desire of what has been already counselled" (Ethic. iii, 2). Therefore whatever hinders counsel cannot be called a virtue. But mercy hinders counsel, according to the saying of Sallust (Catilin.): "All those that take counsel about matters of doubt, should be free from . . . anger . . . and mercy, because the mind does not easily see aright, when these things stand in the way."
+Now choice is "the desire of what has been already counselled"
+(Ethic. iii, 2). Therefore whatever hinders counsel cannot be called a virtue. But mercy hinders counsel, according to the saying of Sallust (Catilin.): "All those that take counsel about matters of doubt, should be free from . . . anger . . . and mercy, because the mind does not easily see aright, when these things stand in the way."
 Therefore mercy is not a virtue.
 
 Obj. 2: Further, nothing contrary to virtue is praiseworthy. But nemesis is contrary to mercy, as the Philosopher states (Rhet. ii, 9), and yet it is a praiseworthy passion (Rhet. ii, 9). Therefore mercy is not a virtue.
@@ -5422,9 +5510,11 @@ Reply Obj. 3: Charity likens us to God by uniting us to Him in the bond of love:
 
 QUESTION 31
 
-OF BENEFICENCE (In Four Articles)
+OF BENEFICENCE
+(In Four Articles)
 
-We must now consider the outward acts or effects of charity, (1) Beneficence, (2) Almsdeeds, which are a part of beneficence, (3) Fraternal correction, which is a kind of alms.
+We must now consider the outward acts or effects of charity,
+(1) Beneficence, (2) Almsdeeds, which are a part of beneficence, (3) Fraternal correction, which is a kind of alms.
 
 Under the first head there are four points of inquiry:
 
@@ -5533,7 +5623,8 @@ _______________________
 
 QUESTION 32
 
-OF ALMSDEEDS (In Ten Articles)
+OF ALMSDEEDS
+(In Ten Articles)
 
 We must now consider almsdeeds, under which head there are ten points of inquiry:
 
@@ -5636,7 +5727,8 @@ _On the contrary,_ Augustine says (De Serm. Dom. in Monte i, 20) on the words, "
 _I answer that,_ There are two ways of comparing these almsdeeds.
 First, simply; and in this respect, spiritual almsdeeds hold the first place, for three reasons. First, because the offering is more excellent, since it is a spiritual gift, which surpasses a corporal gift, according to Prov. 4:2: "I will give you a good gift, forsake not My Law." Secondly, on account of the object succored, because the spirit is more excellent than the body, wherefore, even as a man in looking after himself, ought to look to his soul more than to his body, so ought he in looking after his neighbor, whom he ought to love as himself. Thirdly, as regards the acts themselves by which our neighbor is succored, because spiritual acts are more excellent than corporal acts, which are, in a fashion, servile.
 
-Secondly, we may compare them with regard to some particular case, when some corporal alms excels some spiritual alms: for instance, a man in hunger is to be fed rather than instructed, and as the Philosopher observes (Topic. iii, 2), for a needy man "money is better than philosophy," although the latter is better simply.
+Secondly, we may compare them with regard to some particular case, when some corporal alms excels some spiritual alms: for instance, a man in hunger is to be fed rather than instructed, and as the
+Philosopher observes (Topic. iii, 2), for a needy man "money is better than philosophy," although the latter is better simply.
 
 Reply Obj. 1: It is better to give to one who is in greater want, other things being equal, but if he who is less needy is better, and is in want of better things, it is better to give to him: and it is thus in the case in point.
 
@@ -5687,7 +5779,8 @@ _On the contrary,_ No man is punished eternally for omitting to do what is not a
 
 _I answer that,_ As love of our neighbor is a matter of precept, whatever is a necessary condition to the love of our neighbor is a matter of precept also. Now the love of our neighbor requires that not only should we be our neighbor's well-wishers, but also his well-doers, according to 1 John 3:18: "Let us not love in word, nor in tongue, but in deed, and in truth." And in order to be a person's well-wisher and well-doer, we ought to succor his needs: this is done by almsgiving. Therefore almsgiving is a matter of precept.
 
-Since, however, precepts are about acts of virtue, it follows that all almsgiving must be a matter of precept, in so far as it is necessary to virtue, namely, in so far as it is demanded by right reason. Now right reason demands that we should take into consideration something on the part of the giver, and something on the part of the recipient. On the part of the giver, it must be noted that he should give of his surplus, according to Luke 11:41: "That which remaineth, give alms." This surplus is to be taken in reference not only to himself, so as to denote what is unnecessary to the individual, but also in reference to those of whom he has charge (in which case we have the expression "necessary to the person" [*The official necessities of a person in position] taking the word "person" as expressive of dignity). Because each one must first of all look after himself and then after those over whom he has charge, and afterwards with what remains relieve the needs of others. Thus nature first, by its nutritive power, takes what it requires for the upkeep of one's own body, and afterwards yields the residue for the formation of another by the power of generation.
+Since, however, precepts are about acts of virtue, it follows that all almsgiving must be a matter of precept, in so far as it is necessary to virtue, namely, in so far as it is demanded by right reason. Now right reason demands that we should take into consideration something on the part of the giver, and something on the part of the recipient. On the part of the giver, it must be noted that he should give of his surplus, according to Luke 11:41: "That which remaineth, give alms." This surplus is to be taken in reference not only to himself, so as to denote what is unnecessary to the individual, but also in reference to those of whom he has charge (in which case we have the expression "necessary to the person" [*The official necessities of a person in position] taking the word
+"person" as expressive of dignity). Because each one must first of all look after himself and then after those over whom he has charge, and afterwards with what remains relieve the needs of others. Thus nature first, by its nutritive power, takes what it requires for the upkeep of one's own body, and afterwards yields the residue for the formation of another by the power of generation.
 
 On the part of the recipient it is requisite that he should be in need, else there would be no reason for giving him alms: yet since it is not possible for one individual to relieve the needs of all, we are not bound to relieve all who are in need, but only those who could not be succored if we not did succor them. For in such cases the words of Ambrose apply, "Feed him that dies of hunger: if thou hast not fed him, thou hast slain him" [*Cf. Canon _Pasce,_ dist. lxxxvi, whence the words, as quoted, are taken]. Accordingly we are bound to give alms of our surplus, as also to give alms to one whose need is extreme: otherwise almsgiving, like any other greater good, is a matter of counsel.
 
@@ -5828,7 +5921,8 @@ With regard to the words that follow, "and you burdened," they refer to abundanc
 
 QUESTION 33
 
-OF FRATERNAL CORRECTION (In Eight Articles)
+OF FRATERNAL CORRECTION
+(In Eight Articles)
 
 We must now consider Fraternal Correction, under which head there are eight points of inquiry:
 
@@ -5921,7 +6015,8 @@ Obj. 2: Further, fraternal correction is a spiritual alms. Now corporal almsgivi
 
 Obj. 3: Further, when one man reproves another he moves him by his rebuke to something better. Now in the physical order the inferior is moved by the superior. Therefore in the order of virtue also, which follows the order of nature, it belongs to prelates alone to correct inferiors.
 
-_On the contrary,_ It is written (Dist. xxiv, qu. 3, Can. Tam Sacerdotes): "Both priests and all the rest of the faithful should be most solicitous for those who perish, so that their reproof may either correct their sinful ways, or, if they be incorrigible, cut them off from the Church."
+_On the contrary,_ It is written (Dist. xxiv, qu. 3, Can. Tam
+Sacerdotes): "Both priests and all the rest of the faithful should be most solicitous for those who perish, so that their reproof may either correct their sinful ways, or, if they be incorrigible, cut them off from the Church."
 
 _I answer that,_ As stated above (A. 1), correction is twofold. One is an act of charity, which seeks in a special way the recovery of an erring brother by means of a simple warning: such like correction belongs to anyone who has charity, be he subject or prelate.
 
@@ -6011,7 +6106,8 @@ Therefore it seems that there is no need for a private admonition to precede den
 Obj. 2: Further, according to Augustine (De Mendacio xv), we learn from the deeds of holy men how we ought to understand the commandments of Holy Writ. Now among the deeds of holy men we find that a hidden sin is publicly denounced, without any previous admonition in private. Thus we read (Gen. 37:2) that "Joseph accused his brethren to his father of a most wicked crime": and (Acts 5:4, 9) that Peter publicly denounced Ananias and Saphira who had secretly "by fraud kept back the price of the land," without beforehand admonishing them in private: nor do we read that Our Lord admonished Judas in secret before denouncing him. Therefore the precept does not require that secret admonition should precede public denunciation.
 
 Obj. 3: Further, it is a graver matter to accuse than to denounce.
-Now one may go to the length of accusing a person publicly, without previously admonishing him in secret: for it is decided in the Decretal (Cap. Qualiter, xiv, De Accusationibus) that "nothing else need precede accusation except inscription." [*The accuser was bound by Roman Law to endorse (se inscribere) the writ of accusation. The effect of this endorsement or inscription was that the accuser bound himself, if he failed to prove the accusation, to suffer the same punishment as the accused would have to suffer if proved guilty.]
+Now one may go to the length of accusing a person publicly, without previously admonishing him in secret: for it is decided in the
+Decretal (Cap. Qualiter, xiv, De Accusationibus) that "nothing else need precede accusation except inscription." [*The accuser was bound by Roman Law to endorse (se inscribere) the writ of accusation. The effect of this endorsement or inscription was that the accuser bound himself, if he failed to prove the accusation, to suffer the same punishment as the accused would have to suffer if proved guilty.]
 Therefore it seems that the precept does not require that a secret admonition should precede public denunciation.
 
 Obj. 4: Further, it does not seem probable that the customs observed by religious in general are contrary to the precepts of Christ. Now it is customary among religious orders to proclaim this or that one for a fault, without any previous secret admonition. Therefore it seems that this admonition is not required by the precept.
@@ -6066,7 +6162,8 @@ Reply Obj. 4: Augustine means that the matter ought to be made known to the prel
 
 QUESTION 34
 
-OF HATRED (In Six Articles)
+OF HATRED
+(In Six Articles)
 
 We must now consider the vices opposed to charity: (1) hatred, which is opposed to love; (2) sloth and envy, which are opposed to the joy of charity; (3) discord and schism, which are contrary to peace; (4) offense and scandal, which are contrary to beneficence and fraternal correction.
 
@@ -6220,7 +6317,8 @@ Reply Obj. 3: Nothing prevents a thing arising from various causes in various re
 
 QUESTION 35
 
-OF SLOTH (In Four Articles)
+OF SLOTH
+(In Four Articles)
 
 We must now consider the vices opposed to the joy of charity. This joy is either about the Divine good, and then its contrary is sloth, or about our neighbor's good, and then its contrary is envy. Wherefore we must consider (1) Sloth and (2) Envy.
 
@@ -6239,7 +6337,8 @@ FIRST ARTICLE [II-II, Q. 35, Art. 1]
 
 Whether Sloth Is a Sin?
 
-Objection 1: It would seem that sloth is not a sin. For we are neither praised nor blamed for our passions, according to the Philosopher (Ethic. ii, 5). Now sloth is a passion, since it is a kind of sorrow, according to Damascene (De Fide Orth. ii, 14), and as we stated above (I-II, Q. 35, A. 8). Therefore sloth is not a sin.
+Objection 1: It would seem that sloth is not a sin. For we are neither praised nor blamed for our passions, according to the
+Philosopher (Ethic. ii, 5). Now sloth is a passion, since it is a kind of sorrow, according to Damascene (De Fide Orth. ii, 14), and as we stated above (I-II, Q. 35, A. 8). Therefore sloth is not a sin.
 
 Obj. 2: Further, no bodily failing that occurs at fixed times is a sin. But sloth is like this, for Cassian says (De Instit. Monast. x, [*De Institutione Caenobiorum]): "The monk is troubled with sloth chiefly about the sixth hour: it is like an intermittent fever, and inflicts the soul of the one it lays low with burning fires at regular and fixed intervals." Therefore sloth is not a sin.
 
@@ -6295,7 +6394,8 @@ Obj. 2: Further, in the same genus, a sin of deed is no less grievous than a sin
 Obj. 3: Further, no mortal sin is to be found in a perfect man. But sloth is to be found in a perfect man: for Cassian says (De Instit.
 Caenob. x, l) that "sloth is well known to the solitary, and is a most vexatious and persistent foe to the hermit." Therefore sloth is not always a mortal sin.
 
-_On the contrary,_ It is written (2 Cor. 7:20): "The sorrow of the world worketh death." But such is sloth; for it is not sorrow "according to God," which is contrasted with sorrow of the world.
+_On the contrary,_ It is written (2 Cor. 7:20): "The sorrow of the world worketh death." But such is sloth; for it is not sorrow
+"according to God," which is contrasted with sorrow of the world.
 Therefore it is a mortal sin.
 
 _I answer that,_ As stated above (I-II, Q. 88, AA. 1, 2), mortal sin is so called because it destroys the spiritual life which is the effect of charity, whereby God dwells in us. Wherefore any sin which by its very nature is contrary to charity is a mortal sin by reason of its genus. And such is sloth, because the proper effect of charity is joy in God, as stated above (Q. 28, A. 1), while sloth is sorrow about spiritual good in as much as it is a Divine good. Therefore sloth is a mortal sin in respect of its genus. But it must be observed with regard to all sins that are mortal in respect of their genus, that they are not mortal, save when they attain to their perfection. Because the consummation of sin is in the consent of reason: for we are speaking now of human sins consisting in human acts, the principle of which is the reason. Wherefore if the sin be a mere beginning of sin in the sensuality alone, without attaining to the consent of reason, it is a venial sin on account of the imperfection of the act. Thus in the genus of adultery, the concupiscence that goes no further than the sensuality is a venial sin, whereas if it reach to the consent of reason, it is a mortal sin. So too, the movement of sloth is sometimes in the sensuality alone, by reason of the opposition of the flesh to the spirit, and then it is a venial sin; whereas sometimes it reaches to the reason, which consents in the dislike, horror and detestation of the Divine good, on account of the flesh utterly prevailing over the spirit. In this case it is evident that sloth is a mortal sin.
@@ -6324,7 +6424,9 @@ Reply Obj. 1: Sloth by weighing on the mind, hinders us from doing things that c
 
 Reply Obj. 2: Gregory fittingly assigns the daughters of sloth. For since, according to the Philosopher (Ethic. viii, 5, 6) "no man can be a long time in company with what is painful and unpleasant," it follows that something arises from sorrow in two ways: first, that man shuns whatever causes sorrow; secondly, that he passes to other things that give him pleasure: thus those who find no joy in spiritual pleasures, have recourse to pleasures of the body, according to the Philosopher (Ethic. x, 6). Now in the avoidance of sorrow the order observed is that man at first flies from unpleasant objects, and secondly he even struggles against such things as cause sorrow. Now spiritual goods which are the object of the sorrow of sloth, are both end and means. Avoidance of the end is the result of "despair," while avoidance of those goods which are the means to the end, in matters of difficulty which come under the counsels, is the effect of "faint-heartedness," and in matters of common righteousness, is the effect of "sluggishness about the commandments." The struggle against spiritual goods that cause sorrow is sometimes with men who lead others to spiritual goods, and this is called "spite"; and sometimes it extends to the spiritual goods themselves, when a man goes so far as to detest them, and this is properly called "malice." In so far as a man has recourse to eternal objects of pleasure, the daughter of sloth is called "wandering after unlawful things." From this it is clear how to reply to the objections against each of the daughters: for "malice" does not denote here that which is generic to all vices, but must be understood as explained. Nor is "spite" taken as synonymous with hatred, but for a kind of indignation, as stated above: and the same applies to the others.
 
-Reply Obj. 3: This distinction between sorrow and sloth is also given by Cassian (De Instit. Caenob. x, 1). But Gregory more fittingly (Moral. xxxi, 45) calls sloth a kind of sorrow, because, as stated above (A. 2), sorrow is not a distinct vice, in so far as a man shirks a distasteful and burdensome work, or sorrows on account of any other cause whatever, but only in so far as he is sorry on account of the Divine good, which sorrow belongs essentially to sloth; since sloth seeks undue rest in so far as it spurns the Divine good. Moreover the things which Isidore reckons to arise from sloth and sorrow, are reduced to those mentioned by Gregory: for "bitterness" which Isidore states to be the result of sorrow, is an effect of "spite." "Idleness" and "drowsiness" are reduced to "sluggishness about the precepts": for some are idle and omit them altogether, while others are drowsy and fulfil them with negligence.
+Reply Obj. 3: This distinction between sorrow and sloth is also given by Cassian (De Instit. Caenob. x, 1). But Gregory more fittingly (Moral. xxxi, 45) calls sloth a kind of sorrow, because, as stated above (A. 2), sorrow is not a distinct vice, in so far as a man shirks a distasteful and burdensome work, or sorrows on account of any other cause whatever, but only in so far as he is sorry on account of the Divine good, which sorrow belongs essentially to sloth; since sloth seeks undue rest in so far as it spurns the Divine good. Moreover the things which Isidore reckons to arise from sloth and sorrow, are reduced to those mentioned by Gregory: for
+"bitterness" which Isidore states to be the result of sorrow, is an effect of "spite." "Idleness" and "drowsiness" are reduced to
+"sluggishness about the precepts": for some are idle and omit them altogether, while others are drowsy and fulfil them with negligence.
 All the other five which he reckons as effects of sloth, belong to the "wandering of the mind after unlawful things." This tendency to wander, if it reside in the mind itself that is desirous of rushing after various things without rhyme or reason, is called "uneasiness of the mind," but if it pertains to the imaginative power, it is called "curiosity"; if it affect the speech it is called "loquacity"; and in so far as it affects a body that changes place, it is called "restlessness of the body," when, to wit, a man shows the unsteadiness of his mind, by the inordinate movements of members of his body; while if it causes the body to move from one place to another, it is called "instability"; or "instability" may denote changeableness of purpose. _______________________
 
 QUESTION 36
@@ -6373,7 +6475,8 @@ Whether Envy Is a Sin?
 
 Objection 1: It would seem that envy is not a sin. For Jerome says to Laeta about the education of her daughter (Ep. cvii): "Let her have companions, so that she may learn together with them, envy them, and be nettled when they are praised." But no one should be advised to commit a sin. Therefore envy is not a sin.
 
-Objection 2: Further, "Envy is sorrow for another's good," as Damascene says (De Fide Orth. ii, 14). But this is sometimes praiseworthy: for it is written (Prov. 29:2): "When the wicked shall bear rule, the people shall mourn." Therefore envy is not always a sin.
+Objection 2: Further, "Envy is sorrow for another's good," as
+Damascene says (De Fide Orth. ii, 14). But this is sometimes praiseworthy: for it is written (Prov. 29:2): "When the wicked shall bear rule, the people shall mourn." Therefore envy is not always a sin.
 
 Obj. 3: Further, envy denotes a kind of zeal. But there is a good zeal, according to Ps. 68:10: "The zeal of Thy house hath eaten me up." Therefore envy is not always a sin.
 
@@ -6383,7 +6486,8 @@ _On the contrary,_ It is written (Gal. 5:26): "Let us not be made desirous of va
 
 _I answer that,_ As stated above (A. 1), envy is sorrow for another's good. Now this sorrow may come about in four ways. First, when a man grieves for another's good, through fear that it may cause harm either to himself, or to some other goods. This sorrow is not envy, as stated above (A. 1), and may be void of sin. Hence Gregory says (Moral. xxii, 11): "It very often happens that without charity being lost, both the destruction of an enemy rejoices us, and again his glory, without any sin of envy, saddens us, since, when he falls, we believe that some are deservedly set up, and when he prospers, we dread lest many suffer unjustly."
 
-Secondly, we may grieve over another's good, not because he has it, but because the good which he has, we have not: and this, properly speaking, is zeal, as the Philosopher says (Rhet. ii, 9). And if this zeal be about virtuous goods, it is praiseworthy, according to 1 Cor. 14:1: "Be zealous for spiritual gifts": while, if it be about temporal goods, it may be either sinful or sinless. Thirdly, one may grieve over another's good, because he who happens to have that good is unworthy of it. Such sorrow as this cannot be occasioned by virtuous goods, which make a man righteous, but, as the Philosopher states, is about riches, and those things which can accrue to the worthy and the unworthy; and he calls this sorrow _nemesis_ [*The nearest equivalent is "indignation." The use of the word "nemesis" to signify "revenge" does not represent the original Greek.], saying that it belongs to good morals. But he says this because he considered temporal goods in themselves, in so far as they may seem great to those who look not to eternal goods: whereas, according to the teaching of faith, temporal goods that accrue to those who are unworthy, are so disposed according to God's just ordinance, either for the correction of those men, or for their condemnation, and such goods are as nothing in comparison with the goods to come, which are prepared for good men. Wherefore sorrow of this kind is forbidden in Holy Writ, according to Ps. 36:1: "Be not emulous of evil doers, nor envy them that work iniquity," and elsewhere (Ps. 72:2, 3): "My steps had well nigh slipped, for I was envious of the wicked, when I saw the prosperity of sinners [*Douay: 'because I had a zeal on occasion of the wicked, seeing the prosperity of sinners']." Fourthly, we grieve over a man's good, in so far as his good surpasses ours; this is envy properly speaking, and is always sinful, as also the Philosopher states (Rhet. ii, 10), because to do so is to grieve over what should make us rejoice, viz. over our neighbor's good.
+Secondly, we may grieve over another's good, not because he has it, but because the good which he has, we have not: and this, properly speaking, is zeal, as the Philosopher says (Rhet. ii, 9). And if this zeal be about virtuous goods, it is praiseworthy, according to 1 Cor. 14:1: "Be zealous for spiritual gifts": while, if it be about temporal goods, it may be either sinful or sinless. Thirdly, one may grieve over another's good, because he who happens to have that good is unworthy of it. Such sorrow as this cannot be occasioned by virtuous goods, which make a man righteous, but, as the Philosopher states, is about riches, and those things which can accrue to the worthy and the unworthy; and he calls this sorrow _nemesis_ [*The nearest equivalent is "indignation." The use of the word "nemesis" to signify "revenge" does not represent the original Greek.], saying that it belongs to good morals. But he says this because he considered temporal goods in themselves, in so far as they may seem great to those who look not to eternal goods: whereas, according to the teaching of faith, temporal goods that accrue to those who are unworthy, are so disposed according to God's just ordinance, either for the correction of those men, or for their condemnation, and such goods are as nothing in comparison with the goods to come, which are prepared for good men. Wherefore sorrow of this kind is forbidden in Holy Writ, according to Ps. 36:1: "Be not emulous of evil doers, nor envy them that work iniquity," and elsewhere (Ps. 72:2, 3): "My steps had well nigh slipped, for I was envious of the wicked, when I saw the prosperity of sinners [*Douay: 'because I had a zeal on occasion of the wicked, seeing the prosperity of sinners']." Fourthly, we grieve over a man's good, in so far as his good surpasses ours; this is envy properly speaking, and is always sinful, as also the
+Philosopher states (Rhet. ii, 10), because to do so is to grieve over what should make us rejoice, viz. over our neighbor's good.
 
 Reply Obj. 1: Envy there denotes the zeal with which we ought to strive to progress with those who are better than we are.
 
@@ -6442,7 +6546,8 @@ Grief at another's prosperity is in one way the very same as envy, when, to Wit,
 
 QUESTION 37
 
-OF DISCORD, WHICH IS CONTRARY TO PEACE (In Two Articles)
+OF DISCORD, WHICH IS CONTRARY TO PEACE
+(In Two Articles)
 
 We must now consider the sins contrary to peace, and first we shall consider discord which is in the heart, secondly contention, which is on the lips, thirdly, those things which consist in deeds, viz. schism, quarrelling, war, and sedition. Under the first head there are two points of inquiry:
 
@@ -6458,7 +6563,8 @@ Whether Discord Is a Sin?
 Objection 1: It would seem that discord is not a sin. For to disaccord with man is to sever oneself from another's will. But this does not seem to be a sin, because God's will alone, and not our neighbor's, is the rule of our own will. Therefore discord is not a sin.
 
 Obj. 2: Further, whoever induces another to sin, sins also himself.
-But it appears not to be a sin to incite others to discord, for it is written (Acts 23:6) that Paul, knowing that the one part were Sadducees, and the other Pharisees, cried out in the council: "Men brethren, I am a Pharisee, the son of Pharisees, concerning the hope and resurrection of the dead I am called in question. And when he had so said, there arose a dissension between the Pharisees and the Sadducees." Therefore discord is not a sin.
+But it appears not to be a sin to incite others to discord, for it is written (Acts 23:6) that Paul, knowing that the one part were
+Sadducees, and the other Pharisees, cried out in the council: "Men brethren, I am a Pharisee, the son of Pharisees, concerning the hope and resurrection of the dead I am called in question. And when he had so said, there arose a dissension between the Pharisees and the Sadducees." Therefore discord is not a sin.
 
 Obj. 3: Further, sin, especially mortal sin, is not to be found in a holy man. But discord is to be found even among holy men, for it is written (Acts 15:39): "There arose a dissension" between Paul and Barnabas, "so that they departed one from another." Therefore discord is not a sin, and least of all a mortal sin.
 
@@ -6495,13 +6601,15 @@ _I answer that,_ Discord denotes a certain disunion of wills, in so far, to wit,
 
 Reply Obj. 1: Strife is not the same as discord, for strife consists in external deeds, wherefore it is becoming that it should arise from anger, which incites the mind to hurt one's neighbor; whereas discord consists in a divergence in the movements of wills, which arises from pride or vainglory, for the reason given above.
 
-Reply Obj. 2: In discord we may consider that which is the term _wherefrom,_ i.e. another's will from which we recede, and in this respect it arises from envy; and again we may consider that which is the term _whither,_ i.e. something of our own to which we cling, and in this respect it is caused by vainglory. And since in every moment the term _whither_ is more important than the term _wherefrom_ (because the end is of more account than the beginning), discord is accounted a daughter of vainglory rather than of envy, though it may arise from both for different reasons, as stated.
+Reply Obj. 2: In discord we may consider that which is the term _wherefrom,_ i.e. another's will from which we recede, and in this respect it arises from envy; and again we may consider that which is the term _whither,_ i.e. something of our own to which we cling, and in this respect it is caused by vainglory. And since in every moment the term _whither_ is more important than the term _wherefrom_
+(because the end is of more account than the beginning), discord is accounted a daughter of vainglory rather than of envy, though it may arise from both for different reasons, as stated.
 
 Reply Obj. 3: The reason why concord makes small things thrive, while discord brings the greatest to ruin, is because "the more united a force is, the stronger it is, while the more disunited it is the weaker it becomes" (De Causis xvii). Hence it is evident that this is part of the proper effect of discord which is a disunion of wills, and in no way indicates that other vices arise from discord, as though it were a capital vice. _______________________
 
 QUESTION 38
 
-OF CONTENTION (In Two Articles)
+OF CONTENTION
+(In Two Articles)
 
 We must now consider contention, in respect of which there are two points of inquiry:
 
@@ -6564,7 +6672,8 @@ Reply Obj. 3: Pride and vainglory are occasioned chiefly by goods even those tha
 
 QUESTION 39
 
-OF SCHISM (In Four Articles)
+OF SCHISM
+(In Four Articles)
 
 We must now consider the vices contrary to peace, which belong to deeds: such are schism, strife, sedition, and war. In the first place, then, about schism, there are four points of inquiry:
 
@@ -6620,7 +6729,8 @@ _On the contrary,_ That which results from an addition to something else surpass
 
 _I answer that,_ The gravity of a sin can be considered in two ways: first, according to the species of that sin, secondly, according to its circumstances. And since particular circumstances are infinite in number, so too they can be varied in an infinite number of ways: wherefore if one were to ask in general which of two sins is the graver, the question must be understood to refer to the gravity derived from the sin's genus. Now the genus or species of a sin is taken from its object, as shown above (I-II, Q. 72, A. 1; I-II, Q. 73, A. 3). Wherefore the sin which is opposed to the greater good is, in respect of its genus, more grievous, for instance a sin committed against God is graver than a sin committed against one's neighbor.
 
-Now it is evident that unbelief is a sin committed against God Himself, according as He is Himself the First Truth, on which faith is founded; whereas schism is opposed to ecclesiastical unity, which is a participated good, and a lesser good than God Himself. Wherefore it is manifest that the sin of unbelief is generically more grievous than the sin of schism, although it may happen that a particular schismatic sins more grievously than a particular unbeliever, either because his contempt is greater, or because his sin is a source of greater danger, or for some similar reason.
+Now it is evident that unbelief is a sin committed against God
+Himself, according as He is Himself the First Truth, on which faith is founded; whereas schism is opposed to ecclesiastical unity, which is a participated good, and a lesser good than God Himself. Wherefore it is manifest that the sin of unbelief is generically more grievous than the sin of schism, although it may happen that a particular schismatic sins more grievously than a particular unbeliever, either because his contempt is greater, or because his sin is a source of greater danger, or for some similar reason.
 
 Reply Obj. 1: It had already been declared to that people by the law which they had received that there was one God, and that no other God was to be worshipped by them; and the same had been confirmed among them by many kinds of signs. Consequently there was no need for those who sinned against this faith by falling into idolatry, to be punished in an unwonted manner: it was enough that they should be punished in the usual way. On the other hand, it was not so well known among them that Moses was always to be their ruler, and so it behooved those who rebelled against his authority to be punished in a miraculous and unwonted manner.
 
@@ -6655,7 +6765,8 @@ _______________________
 
 FOURTH ARTICLE [II-II, Q. 39, Art. 4]
 
-Whether It Is Right That Schismatics Should Be Punished with Excommunication?
+Whether It Is Right That Schismatics Should Be Punished with
+Excommunication?
 
 Objection 1: It would seem that schismatics are not rightly punished with excommunication. For excommunication deprives a man chiefly of a share in the sacraments. But Augustine says (Contra Donat. vi, 5) that "Baptism can be received from a schismatic." Therefore it seems that excommunication is not a fitting punishment for schismatics.
 
@@ -6675,7 +6786,8 @@ Reply Obj. 3: The punishments of the present life are medicinal, and therefore w
 
 QUESTION 40
 
-OF WAR (In Four Articles)
+OF WAR
+(In Four Articles)
 
 We must now consider war, under which head there are four points of inquiry:
 
@@ -6718,12 +6830,14 @@ Reply Obj. 1: As Augustine says (Contra Faust. xxii, 70): "To take the sword is 
 On the other hand, to have recourse to the sword (as a private person) by the authority of the sovereign or judge, or (as a public person) through zeal for justice, and by the authority, so to speak, of God, is not to "take the sword," but to use it as commissioned by another, wherefore it does not deserve punishment. And yet even those who make sinful use of the sword are not always slain with the sword, yet they always perish with their own sword, because, unless they repent, they are punished eternally for their sinful use of the sword.
 
 Reply Obj. 2: Such like precepts, as Augustine observes (De Serm.
-Dom. in Monte i, 19), should always be borne in readiness of mind, so that we be ready to obey them, and, if necessary, to refrain from resistance or self-defense. Nevertheless it is necessary sometimes for a man to act otherwise for the common good, or for the good of those with whom he is fighting. Hence Augustine says (Ep. ad Marcellin. cxxxviii): "Those whom we have to punish with a kindly severity, it is necessary to handle in many ways against their will.
+Dom. in Monte i, 19), should always be borne in readiness of mind, so that we be ready to obey them, and, if necessary, to refrain from resistance or self-defense. Nevertheless it is necessary sometimes for a man to act otherwise for the common good, or for the good of those with whom he is fighting. Hence Augustine says (Ep. ad
+Marcellin. cxxxviii): "Those whom we have to punish with a kindly severity, it is necessary to handle in many ways against their will.
 For when we are stripping a man of the lawlessness of sin, it is good for him to be vanquished, since nothing is more hopeless than the happiness of sinners, whence arises a guilty impunity, and an evil will, like an internal enemy."
 
 Reply Obj. 3: Those who wage war justly aim at peace, and so they are not opposed to peace, except to the evil peace, which Our Lord "came not to send upon earth" (Matt. 10:34). Hence Augustine says (Ep. ad Bonif. clxxxix): "We do not seek peace in order to be at war, but we go to war that we may have peace. Be peaceful, therefore, in warring, so that you may vanquish those whom you war against, and bring them to the prosperity of peace."
 
-Reply Obj. 4: Manly exercises in warlike feats of arms are not all forbidden, but those which are inordinate and perilous, and end in slaying or plundering. In olden times warlike exercises presented no such danger, and hence they were called "exercises of arms" or "bloodless wars," as Jerome states in an epistle [*Reference incorrect: cf. Veget., De Re Milit. i]. _______________________
+Reply Obj. 4: Manly exercises in warlike feats of arms are not all forbidden, but those which are inordinate and perilous, and end in slaying or plundering. In olden times warlike exercises presented no such danger, and hence they were called "exercises of arms" or
+"bloodless wars," as Jerome states in an epistle [*Reference incorrect: cf. Veget., De Re Milit. i]. _______________________
 
 SECOND ARTICLE [II-II, Q. 40, Art. 2]
 
@@ -6794,13 +6908,16 @@ _On the contrary,_ It is written (1 Mac. 2:41): The Jews rightly determined . . 
 _I answer that,_ The observance of holy days is no hindrance to those things which are ordained to man's safety, even that of his body.
 Hence Our Lord argued with the Jews, saying (John 7:23): "Are you angry at Me because I have healed the whole man on the Sabbath-day?"
 Hence physicians may lawfully attend to their patients on holy days.
-Now there is much more reason for safeguarding the common weal (whereby many are saved from being slain, and innumerable evils both temporal and spiritual prevented), than the bodily safety of an individual. Therefore, for the purpose of safeguarding the common weal of the faithful, it is lawful to carry on a war on holy days, provided there be need for doing so: because it would be to tempt God, if notwithstanding such a need, one were to choose to refrain from fighting.
+Now there is much more reason for safeguarding the common weal
+(whereby many are saved from being slain, and innumerable evils both temporal and spiritual prevented), than the bodily safety of an individual. Therefore, for the purpose of safeguarding the common weal of the faithful, it is lawful to carry on a war on holy days, provided there be need for doing so: because it would be to tempt God, if notwithstanding such a need, one were to choose to refrain from fighting.
 
 However, as soon as the need ceases, it is no longer lawful to fight on a holy day, for the reasons given: wherefore this suffices for the Replies to the Objections. _______________________
 
 QUESTION 41
 
-OF STRIFE (In Two Articles) [*Strife here denotes fighting between individuals]
+OF STRIFE
+(In Two Articles)
+[*Strife here denotes fighting between individuals]
 
 We must now consider strife, under which head there are two points of inquiry:
 
@@ -6865,7 +6982,8 @@ Reply Obj. 5: Strifes give rise to hatred and discord in the hearts of those who
 
 QUESTION 42
 
-OF SEDITION (In Two Articles)
+OF SEDITION
+(In Two Articles)
 
 We must now consider sedition, under which head there are two points of inquiry:
 
@@ -6923,7 +7041,8 @@ Consequently there is no sedition in disturbing a government of this kind, unles
 
 QUESTION 43
 
-OF SCANDAL (In Eight Articles)
+OF SCANDAL
+(In Eight Articles)
 
 It remains for us to consider the vices which are opposed to beneficence, among which some come under the head of injustice, those, to wit, whereby one harms one's neighbor unjustly. But scandal seems to be specially opposed to charity. Accordingly we must here consider scandal, under which head there are eight points of inquiry:
 
@@ -6975,7 +7094,8 @@ Reply Obj. 3: As stated above (I-II, Q. 75, AA. 2, 3; I-II, Q. 80, A. 1), nothin
 
 Reply Obj. 4: Another's words or deed may be the cause of another's sin in two ways, directly and accidentally. Directly, when a man either intends, by his evil word or deed, to lead another man into sin, or, if he does not so intend, when his deed is of such a nature as to lead another into sin: for instance, when a man publicly commits a sin or does something that has an appearance of sin. In this case he that does such an act does, properly speaking, afford an occasion of another's spiritual downfall, wherefore his act is called "active scandal." One man's word or deed is the accidental cause of another's sin, when he neither intends to lead him into sin, nor does what is of a nature to lead him into sin, and yet this other one, through being ill-disposed, is led into sin, for instance, into envy of another's good, and then he who does this righteous act, does not, so far as he is concerned, afford an occasion of the other's downfall, but it is this other one who takes the occasion according to Rom. 7:8: "Sin taking occasion by the commandment wrought in me all manner of concupiscence." Wherefore this is "passive," without "active scandal," since he that acts rightly does not, for his own part, afford the occasion of the other's downfall. Sometimes therefore it happens that there is active scandal in the one together with passive scandal in the other, as when one commits a sin being induced thereto by another; sometimes there is active without passive scandal, for instance when one, by word or deed, provokes another to sin, and the latter does not consent; and sometimes there is passive without active scandal, as we have already said.
 
-Reply Obj. 5: "Weakness" denotes proneness to scandal; while "offense" signifies resentment against the person who commits a sin, which resentment may be sometimes without spiritual downfall; and "scandal" is the stumbling that results in downfall. _______________________
+Reply Obj. 5: "Weakness" denotes proneness to scandal; while
+"offense" signifies resentment against the person who commits a sin, which resentment may be sometimes without spiritual downfall; and "scandal" is the stumbling that results in downfall. _______________________
 
 SECOND ARTICLE [II-II, Q. 43, Art. 2]
 
@@ -7063,7 +7183,9 @@ Obj. 3: Further, even perfect men are liable to venial sins, according to 1 John
 _On the contrary,_ Jerome, in commenting on Matt. 18:6, "He that shall scandalize one of these little ones," says: "Observe that it is the little one that is scandalized, for the elders do not take scandal."
 
 _I answer that,_ Passive scandal implies that the mind of the person who takes scandal is unsettled in its adherence to good. Now no man can be unsettled, who adheres firmly to something immovable. The elders, i.e. the perfect, adhere to God alone, Whose goodness is unchangeable, for though they adhere to their superiors, they do so only in so far as these adhere to Christ, according to 1 Cor. 4:16:
-"Be ye followers of me, as I also am of Christ." Wherefore, however much others may appear to them to conduct themselves ill in word or deed, they themselves do not stray from their righteousness, according to Ps. 124:1: "They that trust in the Lord shall be as Mount Sion: he shall not be moved for ever that dwelleth in Jerusalem." Therefore scandal is not found in those who adhere to God perfectly by love, according to Ps. 118:165: "Much peace have they that love Thy law, and to them there is no stumbling-block (_scandalum_)."
+"Be ye followers of me, as I also am of Christ." Wherefore, however much others may appear to them to conduct themselves ill in word or deed, they themselves do not stray from their righteousness, according to Ps. 124:1: "They that trust in the Lord shall be as Mount Sion: he shall not be moved for ever that dwelleth in
+Jerusalem." Therefore scandal is not found in those who adhere to God perfectly by love, according to Ps. 118:165: "Much peace have they that love Thy law, and to them there is no stumbling-block
+(_scandalum_)."
 
 Reply Obj. 1: As stated above (A. 2, ad 2), in this passage, scandal is used in a broad sense, to denote any kind of hindrance. Hence Our Lord said to Peter: "Thou art a scandal to Me," because he was endeavoring to weaken Our Lord's purpose of undergoing His Passion.
 
@@ -7155,7 +7277,8 @@ Reply Obj. 5: The scandal which the Apostle avoided, arose from an error of the 
 
 QUESTION 44
 
-OF THE PRECEPTS OF CHARITY (In Eight Articles)
+OF THE PRECEPTS OF CHARITY
+(In Eight Articles)
 
 We must now consider the Precepts of Charity, under which there are eight points of inquiry:
 
@@ -7284,7 +7407,8 @@ _I answer that,_ This precept is differently worded in various places: for, as w
 Accordingly these four have to be explained, since the fact that one of them is omitted here or there is due to one implying another. We must therefore observe that love is an act of the will which is here denoted by the "heart," because just as the bodily heart is the principle of all the movements of the body, so too the will, especially as regards the intention of the last end which is the object of charity, is the principle of all the movements of the soul.
 Now there are three principles of action that are moved by the will, namely, the intellect which is signified by "the mind," the lower appetitive power, signified by "the soul"; and the exterior executive power signified by "strength," "force" or "might." Accordingly we are commanded to direct our whole intention to God, and this is signified by the words "with thy whole heart"; to submit our intellect to God, and this is expressed in the words "with thy whole mind"; to regulate our appetite according to God, in the words "with thy whole soul"; and to obey God in our external actions, and this is to love God with our whole "strength," "force" or "might."
 
-Chrysostom [*The quotation is from an anonymous author's unfinished work (Opus imperf. Hom. xlii, in Matth.) which is included in Chrysostom's works], on the other hand, takes "heart" and "soul" in the contrary sense; and Augustine (De Doctr. Christ. i, 22) refers "heart" to the thought, "soul" to the manner of life, and "mind" to the intellect. Again some explain "with thy whole heart" as denoting the intellect, "with thy whole soul" as signifying the will, "with thy mind" as pointing to the memory. And again, according to Gregory of Nyssa (De Hom. Opif. viii), "heart" signifies the vegetative soul, "soul" the sensitive, and "mind" the intellective soul, because our nourishment, sensation, and understanding ought all to be referred by us to God.
+Chrysostom [*The quotation is from an anonymous author's unfinished work (Opus imperf. Hom. xlii, in Matth.) which is included in
+Chrysostom's works], on the other hand, takes "heart" and "soul" in the contrary sense; and Augustine (De Doctr. Christ. i, 22) refers "heart" to the thought, "soul" to the manner of life, and "mind" to the intellect. Again some explain "with thy whole heart" as denoting the intellect, "with thy whole soul" as signifying the will, "with thy mind" as pointing to the memory. And again, according to Gregory of Nyssa (De Hom. Opif. viii), "heart" signifies the vegetative soul, "soul" the sensitive, and "mind" the intellective soul, because our nourishment, sensation, and understanding ought all to be referred by us to God.
 
 This suffices for the Replies to the Objections.
 _______________________
@@ -7355,7 +7479,8 @@ Reply Obj. 3: It follows from the very words, "Thou shalt love thy neighbor" tha
 
 QUESTION 45
 
-OF THE GIFT OF WISDOM (In Six Articles)
+OF THE GIFT OF WISDOM
+(In Six Articles)
 
 We must now consider the gift of wisdom which corresponds to charity; and firstly, wisdom itself, secondly, the opposite vice. Under the first head there are six points of inquiry:
 
@@ -7390,7 +7515,9 @@ Now man obtains this judgment through the Holy Ghost, according to 1 Cor. 2:15: 
 
 Reply Obj. 1: A thing is said to be good in two senses: first in the sense that it is truly good and simply perfect, secondly, by a kind of likeness, being perfect in wickedness; thus we speak of a good or a perfect thief, as the Philosopher observes (Metaph. v, text. 21).
 And just as with regard to those things which are truly good, we find a highest cause, namely the sovereign good which is the last end, by knowing which, man is said to be truly wise, so too in evil things something is to be found to which all others are to be referred as to a last end, by knowing which, man is said to be wise unto evil doing, according to Jer. 4:22: "They are wise to do evils, but to do good they have no knowledge." Now whoever turns away from his due end, must needs fix on some undue end, since every agent acts for an end.
-Wherefore, if he fixes his end in external earthly things, his "wisdom" is called "earthly," if in the goods of the body, it is called "sensual wisdom," if in some excellence, it is called "devilish wisdom" because it imitates the devil's pride, of which it is written (Job 41:25): "He is king over all the children of pride."
+Wherefore, if he fixes his end in external earthly things, his
+"wisdom" is called "earthly," if in the goods of the body, it is called "sensual wisdom," if in some excellence, it is called
+"devilish wisdom" because it imitates the devil's pride, of which it is written (Job 41:25): "He is king over all the children of pride."
 
 Reply Obj. 2: The wisdom which is called a gift of the Holy Ghost, differs from that which is an acquired intellectual virtue, for the latter is attained by human effort, whereas the latter is "descending from above" (James 3:15). In like manner it differs from faith, since faith assents to the Divine truth in itself, whereas it belongs to the gift of wisdom to judge according to the Divine truth. Hence the gift of wisdom presupposes faith, because "a man judges well what he knows" (Ethic. i, 3).
 
@@ -7414,7 +7541,8 @@ Accordingly it belongs to the wisdom that is an intellectual virtue to pronounce
 
 Now this sympathy or connaturality for Divine things is the result of charity, which unites us to God, according to 1 Cor. 6:17: "He who is joined to the Lord, is one spirit." Consequently wisdom which is a gift, has its cause in the will, which cause is charity, but it has its essence in the intellect, whose act is to judge aright, as stated above (I-II, Q. 14, A. 1).
 
-Reply Obj. 1: Augustine is speaking of wisdom as to its cause, whence also wisdom (_sapientia_) takes its name, in so far as it denotes a certain sweetness (_saporem_). Hence the Reply to the Second Objection is evident, that is if this be the true meaning of the text quoted. For, apparently this is not the case, because such an exposition of the text would only fit the Latin word for wisdom, whereas it does not apply to the Greek and perhaps not in other languages. Hence it would seem that in the text quoted wisdom stands for the renown of doctrine, for which it is praised by all.
+Reply Obj. 1: Augustine is speaking of wisdom as to its cause, whence also wisdom (_sapientia_) takes its name, in so far as it denotes a certain sweetness (_saporem_). Hence the Reply to the Second
+Objection is evident, that is if this be the true meaning of the text quoted. For, apparently this is not the case, because such an exposition of the text would only fit the Latin word for wisdom, whereas it does not apply to the Greek and perhaps not in other languages. Hence it would seem that in the text quoted wisdom stands for the renown of doctrine, for which it is praised by all.
 
 Reply Obj. 3: The intellect exercises a twofold act, perception and judgment. The gift of understanding regards the former; the gift of wisdom regards the latter according to the Divine ideas, the gift of knowledge, according to human ideas. _______________________
 
@@ -7470,7 +7598,8 @@ Whether Wisdom Is in All Who Have Grace?
 Objection 1: It would seem that wisdom is not in all who have grace.
 For it is more to have wisdom than to hear wisdom. Now it is only for the perfect to hear wisdom, according to 1 Cor. 2:6: "We speak wisdom among the perfect." Since then not all who have grace are perfect, it seems that much less all who have grace have wisdom.
 
-Obj. 2: Further, "The wise man sets things in order," as the Philosopher states (Metaph. i, 2): and it is written (James 3:17) that the wise man "judges without dissimulation [*Vulg.: 'The wisdom that is from above . . . is . . . without judging, without dissimulation']". Now it is not for all that have grace, to judge, or put others in order, but only for those in authority. Therefore wisdom is not in all that have grace.
+Obj. 2: Further, "The wise man sets things in order," as the
+Philosopher states (Metaph. i, 2): and it is written (James 3:17) that the wise man "judges without dissimulation [*Vulg.: 'The wisdom that is from above . . . is . . . without judging, without dissimulation']". Now it is not for all that have grace, to judge, or put others in order, but only for those in authority. Therefore wisdom is not in all that have grace.
 
 Obj. 3: Further, "Wisdom is a remedy against folly," as Gregory says (Moral. ii, 49). Now many that have grace are naturally foolish, for instance madmen who are baptized or those who without being guilty of mortal sin have become insane. Therefore wisdom is not in all that have grace.
 
@@ -7500,7 +7629,8 @@ Obj. 3: Further, it is written (James 3:17): "The wisdom, that is from above, fi
 
 _On the contrary,_ Augustine says (De Serm. Dom. in Monte i, 4) that "wisdom is becoming to peacemakers, in whom there is no movement of rebellion, but only obedience to reason."
 
-_I answer that,_ The seventh beatitude is fittingly ascribed to the gift of wisdom, both as to the merit and as to the reward. The merit is denoted in the words, "Blessed are the peacemakers." Now a peacemaker is one who makes peace, either in himself, or in others: and in both cases this is the result of setting in due order those things in which peace is established, for "peace is the tranquillity of order," according to Augustine (De Civ. Dei xix, 13). Now it belongs to wisdom to set things in order, as the Philosopher declares (Metaph. i, 2), wherefore peaceableness is fittingly ascribed to wisdom. The reward is expressed in the words, "they shall be called the children of God." Now men are called the children of God in so far as they participate in the likeness of the only-begotten and natural Son of God, according to Rom. 8:29, "Whom He foreknew . . . to be made conformable to the image of His Son," Who is Wisdom Begotten. Hence by participating in the gift of wisdom, man attains to the sonship of God.
+_I answer that,_ The seventh beatitude is fittingly ascribed to the gift of wisdom, both as to the merit and as to the reward. The merit is denoted in the words, "Blessed are the peacemakers." Now a peacemaker is one who makes peace, either in himself, or in others: and in both cases this is the result of setting in due order those things in which peace is established, for "peace is the tranquillity of order," according to Augustine (De Civ. Dei xix, 13). Now it belongs to wisdom to set things in order, as the Philosopher declares (Metaph. i, 2), wherefore peaceableness is fittingly ascribed to wisdom. The reward is expressed in the words, "they shall be called the children of God." Now men are called the children of God in so far as they participate in the likeness of the only-begotten and natural Son of God, according to Rom. 8:29, "Whom He foreknew . . . to be made conformable to the image of His Son," Who is Wisdom
+Begotten. Hence by participating in the gift of wisdom, man attains to the sonship of God.
 
 Reply Obj. 1: It belongs to charity to be at peace, but it belongs to wisdom to make peace by setting things in order. Likewise the Holy Ghost is called the "Spirit of adoption" in so far as we receive from Him the likeness of the natural Son, Who is the Begotten Wisdom.
 
@@ -7510,7 +7640,8 @@ Reply Obj. 3: As stated above (A. 3) it belongs to wisdom, as a gift, not only t
 
 QUESTION 46
 
-OF FOLLY WHICH IS OPPOSED TO WISDOM (In Three Articles)
+OF FOLLY WHICH IS OPPOSED TO WISDOM
+(In Three Articles)
 
 We must now consider folly which is opposed to wisdom; and under this head there are three points of inquiry:
 
@@ -7589,13 +7720,15 @@ Reply Obj. 1: It is part of folly that a man should have a distaste for God and 
 
 Reply Obj. 2: These words of the Apostle are to be understood, not causally but essentially, because, to wit, worldly wisdom itself is folly with God. Hence it does not follow that whatever belongs to worldly wisdom, is a cause of this folly.
 
-Reply Obj. 3: Anger by reason of its keenness, as stated above (I-II, Q. 48, AA. 2, 3, 4), produces a great change in the nature of the body, wherefore it conduces very much to the folly which results from a bodily impediment. On the other hand the folly which is caused by a spiritual impediment, viz. by the mind being plunged into earthly things, arises chiefly from lust, as stated above. _______________________
+Reply Obj. 3: Anger by reason of its keenness, as stated above
+(I-II, Q. 48, AA. 2, 3, 4), produces a great change in the nature of the body, wherefore it conduces very much to the folly which results from a bodily impediment. On the other hand the folly which is caused by a spiritual impediment, viz. by the mind being plunged into earthly things, arises chiefly from lust, as stated above. _______________________
 
 TREATISE ON THE CARDINAL VIRTUES (QQ. 47-170) _______________________
 
 QUESTION 47
 
-OF PRUDENCE, CONSIDERED IN ITSELF (In Sixteen Articles)
+OF PRUDENCE, CONSIDERED IN ITSELF
+(In Sixteen Articles)
 
 After treating of the theological virtues, we must in due sequence consider the cardinal virtues. In the first place we shall consider prudence in itself; secondly, its parts; thirdly, the corresponding gift; fourthly, the contrary vices; fifthly, the precepts concerning prudence.
 
@@ -7672,7 +7805,8 @@ _On the contrary,_ The Philosopher says (Ethic. vi, 5) that prudence is right re
 
 _I answer that,_ According to the Philosopher (Ethic. vi, 5) "a prudent man is one who is capable of taking good counsel." Now counsel is about things that we have to do in relation to some end: and the reason that deals with things to be done for an end is the practical reason. Hence it is evident that prudence resides only in the practical reason.
 
-Reply Obj. 1: As stated above (Q. 45, AA. 1, 3), wisdom considers the absolutely highest cause: so that the consideration of the highest cause in any particular genus belongs to wisdom in that genus. Now in the genus of human acts the highest cause is the common end of all human life, and it is this end that prudence intends. For the Philosopher says (Ethic. vi, 5) that just as he who reasons well for the realization of a particular end, such as victory, is said to be prudent, not absolutely, but in a particular genus, namely warfare, so he that reasons well with regard to right conduct as a whole, is said to be prudent absolutely. Wherefore it is clear that prudence is wisdom about human affairs: but not wisdom absolutely, because it is not about the absolutely highest cause, for it is about human good, and this is not the best thing of all. And so it is stated significantly that "prudence is wisdom for man," but not wisdom absolutely.
+Reply Obj. 1: As stated above (Q. 45, AA. 1, 3), wisdom considers the absolutely highest cause: so that the consideration of the highest cause in any particular genus belongs to wisdom in that genus. Now in the genus of human acts the highest cause is the common end of all human life, and it is this end that prudence intends. For the
+Philosopher says (Ethic. vi, 5) that just as he who reasons well for the realization of a particular end, such as victory, is said to be prudent, not absolutely, but in a particular genus, namely warfare, so he that reasons well with regard to right conduct as a whole, is said to be prudent absolutely. Wherefore it is clear that prudence is wisdom about human affairs: but not wisdom absolutely, because it is not about the absolutely highest cause, for it is about human good, and this is not the best thing of all. And so it is stated significantly that "prudence is wisdom for man," but not wisdom absolutely.
 
 Reply Obj. 2: Ambrose, and Tully also (De Invent. ii, 53) take the word prudence in a broad sense for any human knowledge, whether speculative or practical. And yet it may also be replied that the act itself of the speculative reason, in so far as it is voluntary, is a matter of choice and counsel as to its exercise; and consequently comes under the direction of prudence. On the other hand, as regards its specification in relation to its object which is the "necessary true," it comes under neither counsel nor prudence.
 
@@ -7704,7 +7838,8 @@ FOURTH ARTICLE [II-II, Q. 47, Art. 4]
 
 Whether Prudence Is a Virtue?
 
-Objection 1: It would seem that prudence is not a virtue. For Augustine says (De Lib. Arb. i, 13) that "prudence is the science of what to desire and what to avoid." Now science is condivided with virtue, as appears in the _Predicaments_ (vi). Therefore prudence is not a virtue.
+Objection 1: It would seem that prudence is not a virtue. For
+Augustine says (De Lib. Arb. i, 13) that "prudence is the science of what to desire and what to avoid." Now science is condivided with virtue, as appears in the _Predicaments_ (vi). Therefore prudence is not a virtue.
 
 Obj. 2: Further, there is no virtue of a virtue: but "there is a virtue of art," as the Philosopher states (Ethic. vi, 5): wherefore art is not a virtue. Now there is prudence in art, for it is written (2 Paralip. ii, 14) concerning Hiram, that he knew "to grave all sort of graving, and to devise ingeniously (_prudenter_) all that there may be need of in the work." Therefore prudence is not a virtue.
 
@@ -7779,7 +7914,8 @@ Obj. 2: Further, that which of itself has being, would seem to have no cause, bu
 
 Obj. 3: Further, prudence works after the manner of reason. But moral virtue tends to the mean after the manner of nature, because, as Tully states (De Invent. Rhet. ii, 53), "virtue is a habit like a second nature in accord with reason." Therefore prudence does not appoint the mean to moral virtues.
 
-_On the contrary,_ In the foregoing definition of moral virtue (A. 5, Obj. 1) it is stated that it "follows a mean appointed by reason . . . even as a wise man decides."
+_On the contrary,_ In the foregoing definition of moral virtue
+(A. 5, Obj. 1) it is stated that it "follows a mean appointed by reason . . . even as a wise man decides."
 
 _I answer that,_ The proper end of each moral virtue consists precisely in conformity with right reason. For temperance intends that man should not stray from reason for the sake of his concupiscences; fortitude, that he should not stray from the right judgment of reason through fear or daring. Moreover this end is appointed to man according to natural reason, since natural reason dictates to each one that he should act according to reason.
 
@@ -7801,7 +7937,8 @@ Obj. 2: Further, the Philosopher says (Ethic. vi, 5) that "the prudent man takes
 
 Obj. 3: Further, it seems to belong to the will to command and to rule, since the will has the end for its object, and moves the other powers of the soul. Now prudence is not in the will, but in the reason. Therefore command is not an act of prudence.
 
-_On the contrary,_ The Philosopher says (Ethic. vi, 10) that "prudence commands."
+_On the contrary,_ The Philosopher says (Ethic. vi, 10) that
+"prudence commands."
 
 _I answer that,_ Prudence is "right reason applied to action," as stated above (A. 2). Hence that which is the chief act of reason in regard to action must needs be the chief act of prudence. Now there are three such acts. The first is _to take counsel,_ which belongs to discovery, for counsel is an act of inquiry, as stated above (I-II, Q. 14, A. 1). The second act is _to judge of what one has discovered,_ and this is an act of the speculative reason. But the practical reason, which is directed to action, goes further, and its third act is _to command,_ which act consists in applying to action the things counselled and judged. And since this act approaches nearer to the end of the practical reason, it follows that it is the chief act of the practical reason, and consequently of prudence.
 
@@ -7863,16 +8000,19 @@ ELEVENTH ARTICLE [II-II, Q. 47, Art. 11]
 
 Whether Prudence About One's Own Good Is Specifically the Same As That Which Extends to the Common Good?
 
-Objection 1: It seems that prudence about one's own good is the same specifically as that which extends to the common good. For the Philosopher says (Ethic. vi, 8) that "political prudence, and prudence are the same habit, yet their essence is not the same."
+Objection 1: It seems that prudence about one's own good is the same specifically as that which extends to the common good. For the
+Philosopher says (Ethic. vi, 8) that "political prudence, and prudence are the same habit, yet their essence is not the same."
 
 Obj. 2: Further, the Philosopher says (Polit. iii, 2) that "virtue is the same in a good man and in a good ruler." Now political prudence is chiefly in the ruler, in whom it is architectonic, as it were.
 Since then prudence is a virtue of a good man, it seems that prudence and political prudence are the same habit.
 
 Obj. 3: Further, a habit is not diversified in species or essence by things which are subordinate to one another. But the particular good, which belongs to prudence simply so called, is subordinate to the common good, which belongs to political prudence. Therefore prudence and political prudence differ neither specifically nor essentially.
 
-_On the contrary,_ "Political prudence," which is directed to the common good of the state, "domestic economy" which is of such things as relate to the common good of the household or family, and "monastic economy" which is concerned with things affecting the good of one person, are all distinct sciences. Therefore in like manner there are different kinds of prudence, corresponding to the above differences of matter.
+_On the contrary,_ "Political prudence," which is directed to the common good of the state, "domestic economy" which is of such things as relate to the common good of the household or family, and
+"monastic economy" which is concerned with things affecting the good of one person, are all distinct sciences. Therefore in like manner there are different kinds of prudence, corresponding to the above differences of matter.
 
-_I answer that,_ As stated above (A. 5; Q. 54, A. 2, ad 1), the species of habits differ according to the difference of object considered in its formal aspect. Now the formal aspect of all things directed to the end, is taken from the end itself, as shown above (I-II, Prolog.; Q. 102, A. 1), wherefore the species of habits differ by their relation to different ends. Again the individual good, the good of the family, and the good of the city and kingdom are different ends. Wherefore there must needs be different species of prudence corresponding to these different ends, so that one is "prudence" simply so called, which is directed to one's own good; another, "domestic prudence" which is directed to the common good of the home; and a third, "political prudence," which is directed to the common good of the state or kingdom.
+_I answer that,_ As stated above (A. 5; Q. 54, A. 2, ad 1), the species of habits differ according to the difference of object considered in its formal aspect. Now the formal aspect of all things directed to the end, is taken from the end itself, as shown above (I-II, Prolog.; Q. 102, A. 1), wherefore the species of habits differ by their relation to different ends. Again the individual good, the good of the family, and the good of the city and kingdom are different ends. Wherefore there must needs be different species of prudence corresponding to these different ends, so that one is
+"prudence" simply so called, which is directed to one's own good; another, "domestic prudence" which is directed to the common good of the home; and a third, "political prudence," which is directed to the common good of the state or kingdom.
 
 Reply Obj. 1: The Philosopher means, not that political prudence is substantially the same habit as any kind of prudence, but that it is the same as the prudence which is directed to the common good. This is called "prudence" in respect of the common notion of prudence, i.e. as being right reason applied to action, while it is called "political," as being directed to the common good.
 
@@ -7884,7 +8024,8 @@ TWELFTH ARTICLE [II-II, Q. 47, Art. 12]
 
 Whether Prudence Is in Subjects, or Only in Their Rulers?
 
-Objection 1: It would seem that prudence is not in subjects but only in their rulers. For the Philosopher says (Polit. iii, 2) that "prudence alone is the virtue proper to a ruler, while other virtues are common to subjects and rulers, and the prudence of the subject is not a virtue but a true opinion."
+Objection 1: It would seem that prudence is not in subjects but only in their rulers. For the Philosopher says (Polit. iii, 2) that
+"prudence alone is the virtue proper to a ruler, while other virtues are common to subjects and rulers, and the prudence of the subject is not a virtue but a true opinion."
 
 Obj. 2: Further, it is stated in _Polit._ i, 5 that "a slave is not competent to take counsel." But prudence makes a man take good counsel (Ethic. vi, 5). Therefore prudence is not befitting slaves or subjects.
 
@@ -7962,7 +8103,8 @@ Obj. 2: Further, the changes of age are according to nature. Now prudence result
 
 Obj. 3: Further, prudence is more consistent with human nature than with that of dumb animals. Now there are instances of a certain natural prudence in dumb animals, according to the Philosopher (De Hist. Anim. viii, 1). Therefore prudence is natural.
 
-_On the contrary,_ The Philosopher says (Ethic. ii, 1) that "intellectual virtue is both originated and fostered by teaching; it therefore demands experience and time." Now prudence is an intellectual virtue, as stated above (A. 4). Therefore prudence is in us, not by nature, but by teaching and experience.
+_On the contrary,_ The Philosopher says (Ethic. ii, 1) that
+"intellectual virtue is both originated and fostered by teaching; it therefore demands experience and time." Now prudence is an intellectual virtue, as stated above (A. 4). Therefore prudence is in us, not by nature, but by teaching and experience.
 
 _I answer that,_ As shown above (A. 3), prudence includes knowledge both of universals, and of the singular matters of action to which prudence applies the universal principles. Accordingly, as regards the knowledge of universals, the same is to be said of prudence as of speculative science, because the primary universal principles of either are known naturally, as shown above (A. 6): except that the common principles of prudence are more connatural to man; for as the Philosopher remarks (Ethic. x, 7) "the life which is according to the speculative reason is better than that which is according to man": whereas the secondary universal principles, whether of the speculative or of the practical reason, are not inherited from nature, but are acquired by discovery through experience, or through teaching.
 
@@ -7986,7 +8128,8 @@ Obj. 2: Further, as the Philosopher says (Ethic. ii, 3) "the same things, but by
 
 Obj. 3: Further, there is no prudence without knowledge of universals. But knowledge of universals can be lost through forgetfulness. Therefore prudence can also.
 
-_On the contrary,_ The Philosopher says (Ethic. vi, 5) that "forgetfulness is possible to art but not to prudence."
+_On the contrary,_ The Philosopher says (Ethic. vi, 5) that
+"forgetfulness is possible to art but not to prudence."
 
 _I answer that,_ Forgetfulness regards knowledge only, wherefore one can forget art and science, so as to lose them altogether, because they belong to the reason. But prudence consists not in knowledge alone, but also in an act of the appetite, because as stated above (A. 8), its principal act is one of command, whereby a man applies the knowledge he has, to the purpose of appetition and operation.
 Hence prudence is not taken away directly by forgetfulness, but rather is corrupted by the passions. For the Philosopher says (Ethic. vi, 5) that "pleasure and sorrow pervert the estimate of prudence": wherefore it is written (Dan. 13:56): "Beauty hath deceived thee, and lust hath subverted thy heart," and (Ex. 23:8): "Neither shalt thou take bribes which blind even the prudent [Douay: 'wise']."
@@ -8002,7 +8145,8 @@ Wherefore forgetting the knowledge of universals does not destroy the principal 
 
 QUESTION 48
 
-OF THE PARTS OF PRUDENCE (In One Article)
+OF THE PARTS OF PRUDENCE
+(In One Article)
 
 We must now consider the parts of prudence, under which head there are four points of inquiry:
 
@@ -8020,7 +8164,8 @@ ARTICLE [II-II, Q. 48, Art.]
 Whether Three Parts of Prudence Are Fittingly Assigned?
 
 Objection 1: It would seem that the parts of prudence are assigned unfittingly. Tully (De Invent. Rhet. ii, 53) assigns three parts of prudence, namely, "memory," "understanding" and "foresight."
-Macrobius (In Somn. Scip. i) following the opinion of Plotinus ascribes to prudence six parts, namely, "reasoning," "understanding," "circumspection," "foresight," "docility" and "caution." Aristotle says (Ethic. vi, 9, 10, 11) that "good counsel," "synesis" and "gnome" belong to prudence. Again under the head of prudence he mentions "conjecture," "shrewdness," "sense" and "understanding." And another Greek philosopher [*Andronicus; Cf. Q. 80, Obj. 4] says that ten things are connected with prudence, namely, "good counsel," "shrewdness," "foresight," "regnative [*Regnativa]," "military," "political" and "domestic prudence," "dialectics," "rhetoric" and "physics." Therefore it seems that one or the other enumeration is either excessive or deficient.
+Macrobius (In Somn. Scip. i) following the opinion of Plotinus ascribes to prudence six parts, namely, "reasoning," "understanding," "circumspection," "foresight," "docility" and "caution." Aristotle says (Ethic. vi, 9, 10, 11) that "good counsel," "synesis" and
+"gnome" belong to prudence. Again under the head of prudence he mentions "conjecture," "shrewdness," "sense" and "understanding." And another Greek philosopher [*Andronicus; Cf. Q. 80, Obj. 4] says that ten things are connected with prudence, namely, "good counsel," "shrewdness," "foresight," "regnative [*Regnativa]," "military," "political" and "domestic prudence," "dialectics," "rhetoric" and "physics." Therefore it seems that one or the other enumeration is either excessive or deficient.
 
 Obj. 2: Further, prudence is specifically distinct from science. But politics, economics, logic, rhetoric, physics are sciences. Therefore they are not parts of prudence.
 
@@ -8053,7 +8198,8 @@ _______________________
 
 QUESTION 49
 
-OF EACH QUASI-INTEGRAL PART OF PRUDENCE (In Eight Articles)
+OF EACH QUASI-INTEGRAL PART OF PRUDENCE
+(In Eight Articles)
 
 We must now consider each quasi-integral part of prudence, and under this head there are eight points of inquiry:
 
@@ -8108,7 +8254,8 @@ Obj. 2: Further, understanding is numbered among the gifts of the Holy Ghost, an
 
 Obj. 3: Further, prudence is about singular matters of action (Ethic. vi, 7): whereas understanding takes cognizance of universal and immaterial objects (De Anima iii, 4). Therefore understanding is not a part of prudence.
 
-_On the contrary,_ Tully [*De Invent. Rhet. ii, 53] accounts "intelligence" a part of prudence, and Macrobius [*In Somn. Scip. i, 8] mentions "understanding," which comes to the same.
+_On the contrary,_ Tully [*De Invent. Rhet. ii, 53] accounts
+"intelligence" a part of prudence, and Macrobius [*In Somn. Scip. i, 8] mentions "understanding," which comes to the same.
 
 _I answer that,_ Understanding denotes here, not the intellectual power, but the right estimate about some final principle, which is taken as self-evident: thus we are said to understand the first principles of demonstrations. Now every deduction of reason proceeds from certain statements which are taken as primary: wherefore every process of reasoning must needs proceed from some understanding.
 Therefore since prudence is right reason applied to action, the whole process of prudence must needs have its source in understanding.
@@ -8150,7 +8297,8 @@ Objection 1: It would seem that shrewdness is not a part of prudence.
 For shrewdness consists in easily finding the middle term for demonstrations, as stated in _Poster._ i, 34. Now the reasoning of prudence is not a demonstration since it deals with contingencies.
 Therefore shrewdness does not pertain to prudence.
 
-Obj. 2: Further, good counsel pertains to prudence according to _Ethic._ vi, 5, 7, 9. Now there is no place in good counsel for shrewdness [*Ethic. vi, 9; Poster. i, 34] which is a kind of _eustochia_, i.e. "a happy conjecture": for the latter is "unreasoning and rapid," whereas counsel needs to be slow, as stated in _Ethic._ vi, 9. Therefore shrewdness should not be accounted a part of prudence.
+Obj. 2: Further, good counsel pertains to prudence according to _Ethic._ vi, 5, 7, 9. Now there is no place in good counsel for shrewdness [*Ethic. vi, 9; Poster. i, 34] which is a kind of _eustochia_, i.e. "a happy conjecture": for the latter is
+"unreasoning and rapid," whereas counsel needs to be slow, as stated in _Ethic._ vi, 9. Therefore shrewdness should not be accounted a part of prudence.
 
 Obj. 3: Further, shrewdness as stated above (Q. 48) is a "happy conjecture." Now it belongs to rhetoricians to make use of conjectures. Therefore shrewdness belongs to rhetoric rather than to prudence.
 
@@ -8257,7 +8405,8 @@ Reply Obj. 3: Of the evils which man has to avoid, some are of frequent occurren
 
 QUESTION 50
 
-OF THE SUBJECTIVE PARTS OF PRUDENCE (In Four Articles)
+OF THE SUBJECTIVE PARTS OF PRUDENCE
+(In Four Articles)
 
 We must, in due sequence, consider the subjective parts of prudence.
 And since we have already spoken of the prudence with which a man rules himself (Q. 47, seqq.), it remains for us to discuss the species of prudence whereby a multitude is governed. Under this head there are four points of inquiry:
@@ -8275,11 +8424,13 @@ Whether a Species of Prudence Is Regnative?
 
 Objection 1: It would seem that regnative should not be reckoned a species of prudence. For regnative prudence is directed to the preservation of justice, since according to _Ethic._ v, 6 the prince is the guardian of justice. Therefore regnative prudence belongs to justice rather than to prudence.
 
-Obj. 2: Further, according to the Philosopher (Polit. iii, 5) a kingdom (_regnum_) is one of six species of government. But no species of prudence is ascribed to the other five forms of government, which are "aristocracy," "polity," also called "timocracy" [*Cf. _Ethic._ viii, 10], "tyranny," "oligarchy" and "democracy." Therefore neither should a regnative species be ascribed to a kingdom.
+Obj. 2: Further, according to the Philosopher (Polit. iii, 5) a kingdom (_regnum_) is one of six species of government. But no species of prudence is ascribed to the other five forms of government, which are "aristocracy," "polity," also called
+"timocracy" [*Cf. _Ethic._ viii, 10], "tyranny," "oligarchy" and "democracy." Therefore neither should a regnative species be ascribed to a kingdom.
 
 Obj. 3: Further, lawgiving belongs not only to kings, but also to certain others placed in authority, and even to the people, according to Isidore (Etym. v). Now the Philosopher (Ethic. vi, 8) reckons a part of prudence to be "legislative." Therefore it is not becoming to substitute regnative prudence in its place.
 
-_On the contrary,_ The Philosopher says (Polit. iii, 11) that "prudence is a virtue which is proper to the prince." Therefore a special kind of prudence is regnative.
+_On the contrary,_ The Philosopher says (Polit. iii, 11) that
+"prudence is a virtue which is proper to the prince." Therefore a special kind of prudence is regnative.
 
 _I answer that,_ As stated above (Q. 47, AA. 8, 10), it belongs to prudence to govern and command, so that wherever in human acts we find a special kind of governance and command, there must be a special kind of prudence. Now it is evident that there is a special and perfect kind of governance in one who has to govern not only himself but also the perfect community of a city or kingdom; because a government is the more perfect according as it is more universal, extends to more matters, and attains a higher end. Hence prudence in its special and most perfect sense, belongs to a king who is charged with the government of a city or kingdom: for which reason a species of prudence is reckoned to be regnative.
 
@@ -8324,7 +8475,8 @@ _On the contrary,_ The Philosopher states (Ethic. vi, 8) that there are various 
 
 _I answer that,_ Different aspects of an object, in respect of universality and particularity, or of totality and partiality, diversify arts and virtues; and in respect of such diversity one act of virtue is principal as compared with another. Now it is evident that a household is a mean between the individual and the city or kingdom, since just as the individual is part of the household, so is the household part of the city or kingdom. And therefore, just as prudence commonly so called which governs the individual, is distinct from political prudence, so must domestic prudence be distinct from both.
 
-Reply Obj. 1: Riches are compared to domestic prudence, not as its last end, but as its instrument, as stated in _Polit. i, 3. On the other hand, the end of political prudence is "a good life in general" as regards the conduct of the household. In _Ethic._ i, 1 the Philosopher speaks of riches as the end of political prudence, by way of example and in accordance with the opinion of many.
+Reply Obj. 1: Riches are compared to domestic prudence, not as its last end, but as its instrument, as stated in _Polit. i, 3. On the other hand, the end of political prudence is "a good life in general" as regards the conduct of the household. In _Ethic._ i, 1 the
+Philosopher speaks of riches as the end of political prudence, by way of example and in accordance with the opinion of many.
 
 Reply Obj. 2: Some sinners may be provident in certain matters of detail concerning the disposition of their household, but not in regard to "a good life in general" as regards the conduct of the household, for which above all a virtuous life is required.
 
@@ -8342,7 +8494,8 @@ Obj. 2: Further, just as military business is contained under political affairs,
 Obj. 3: Further, the soldiers' bravery counts for a great deal in warfare. Therefore military prudence pertains to fortitude rather than to prudence.
 
 _On the contrary,_ It is written (Prov. 24:6): "War is managed by due ordering, and there shall be safety where there are many counsels."
-Now it belongs to prudence to take counsel. Therefore there is great need in warfare for that species of prudence which is called "military."
+Now it belongs to prudence to take counsel. Therefore there is great need in warfare for that species of prudence which is called
+"military."
 
 _I answer that,_ Whatever things are done according to art or reason, should be made to conform to those which are in accordance with nature, and are established by the Divine Reason. Now nature has a twofold tendency: first, to govern each thing in itself, secondly, to withstand outward assailants and corruptives: and for this reason she has provided animals not only with the concupiscible faculty, whereby they are moved to that which is conducive to their well-being, but also with the irascible power, whereby the animal withstands an assailant. Therefore in those things also which are in accordance with reason, there should be not only "political" prudence, which disposes in a suitable manner such things as belong to the common good, but also a "military" prudence, whereby hostile attacks are repelled.
 
@@ -8354,7 +8507,8 @@ Reply Obj. 3: The execution of military service belongs to fortitude, but the di
 
 QUESTION 51
 
-OF THE VIRTUES WHICH ARE CONNECTED WITH PRUDENCE (In Four Articles)
+OF THE VIRTUES WHICH ARE CONNECTED WITH PRUDENCE
+(In Four Articles)
 
 In due sequence, we must consider the virtues that are connected with prudence, and which are its quasi-potential parts. Under this head there are four points of inquiry:
 
@@ -8366,7 +8520,9 @@ In due sequence, we must consider the virtues that are connected with prudence, 
 
 (4) Whether _gnome_ is a special virtue?
 
-[*These three Greek words may be rendered as the faculties of deliberating well (_euboulia_), of judging well according to common law (_synesis_), and of judging well according to general law (_gnome_), respectively.] _______________________
+[*These three Greek words may be rendered as the faculties of deliberating well (_euboulia_), of judging well according to common law (_synesis_), and of judging well according to general law
+(_gnome_), respectively.]
+_______________________
 
 FIRST ARTICLE [II-II, Q. 51, Art. 1]
 
@@ -8466,7 +8622,8 @@ Reply Obj. 3: It belongs to Divine Providence alone to consider all things that 
 
 QUESTION 52
 
-OF THE GIFT OF COUNSEL (In Four Articles)
+OF THE GIFT OF COUNSEL
+(In Four Articles)
 
 We must now consider the gift of counsel which corresponds to prudence. Under this head there are four points of inquiry:
 
@@ -8571,7 +8728,8 @@ Reply Obj. 3: Fruit denotes something ultimate. Now the ultimate in practical ma
 
 QUESTION 53
 
-OF IMPRUDENCE (In Six Articles)
+OF IMPRUDENCE
+(In Six Articles)
 
 We must now consider the vices opposed to prudence. For Augustine says (Contra Julian. iv, 3): "There are vices opposed to every virtue, not only vices that are in manifest opposition to virtue, as temerity is opposed to prudence, but also vices which have a kind of kinship and not a true but a spurious likeness to virtue; thus in opposition to prudence we have craftiness."
 
@@ -8633,7 +8791,8 @@ _On the contrary,_ Imprudence is opposed to prudence, as stated above (A. 1). No
 _I answer that,_ A vice or sin may be styled general in two ways; first, absolutely, because, to wit, it is general in respect of all sins; secondly, because it is general in respect of certain vices, which are its species. In the first way, a vice may be said to be general on two counts: first, essentially, because it is predicated of all sins: and in this way imprudence is not a general sin, as neither is prudence a general virtue: since it is concerned with special acts, namely the very acts of reason: secondly, by participation; and in this way imprudence is a general sin: for, just as all the virtues have a share of prudence, in so far as it directs them, so have all vices and sins a share of imprudence, because no sin can occur, without some defect in an act of the directing reason, which defect belongs to imprudence.
 
 If, on the other hand, a sin be called general, not simply but in some particular genus, that is, as containing several species of sin, then imprudence is a general sin. For it contains various species in three ways. First, by opposition to the various subjective parts of prudence, for just as we distinguish the prudence that guides the individual, from other kinds that govern communities, as stated above (Q. 48; Q. 50, A. 7), so also we distinguish various kinds of imprudence. Secondly, in respect of the quasi-potential parts of prudence, which are virtues connected with it, and correspond to the several acts of reason. Thus, by defect of "counsel" to which _euboulia_ corresponds, "precipitation" or "temerity" is a species of imprudence; by defect of "judgment," to which _synesis_ (judging well according to common law) and _gnome_ (judging well according to general law) refer, there is "thoughtlessness"; while "inconstancy" and "negligence" correspond to the "command" which is the proper act of prudence. Thirdly, this may be taken by opposition to those things which are requisite for prudence, which are the quasi-integral parts of prudence. Since however all these things are intended for the direction of the aforesaid three acts of reason, it follows that all the opposite defects are reducible to the four parts mentioned above.
-Thus incautiousness and incircumspection are included in "thoughtlessness"; lack of docility, memory, or reason is referable to "precipitation"; improvidence, lack of intelligence and of shrewdness, belong to "negligence" and "inconstancy."
+Thus incautiousness and incircumspection are included in
+"thoughtlessness"; lack of docility, memory, or reason is referable to "precipitation"; improvidence, lack of intelligence and of shrewdness, belong to "negligence" and "inconstancy."
 
 Reply Obj. 1: This argument considers generality by participation.
 
@@ -8691,7 +8850,9 @@ Objection 1: It would seem that inconstancy is not a vice contained under imprud
 
 Obj. 2: Further, it is written (James 3:16): "Where jealousy [Douay: 'envy'] and contention are, there are inconstancy and every evil work." But jealousy pertains to envy. Therefore inconstancy pertains not to imprudence but to envy.
 
-Obj. 3: Further, a man would seem to be inconstant who fails to persevere in what he has proposed to do. Now this is a mark of "incontinency" in pleasurable matters, and of "effeminacy" or "squeamishness" in unpleasant matters, according to _Ethic._ vii, 1.
+Obj. 3: Further, a man would seem to be inconstant who fails to persevere in what he has proposed to do. Now this is a mark of
+"incontinency" in pleasurable matters, and of "effeminacy" or
+"squeamishness" in unpleasant matters, according to _Ethic._ vii, 1.
 Therefore inconstancy does not pertain to imprudence.
 
 _On the contrary,_ It belongs to prudence to prefer the greater good to the lesser. Therefore to forsake the greater good belongs to imprudence. Now this is inconstancy. Therefore inconstancy belongs to imprudence.
@@ -8728,7 +8889,8 @@ Reply Obj. 3: Carnal vices destroy the judgment of reason so much the more as th
 
 QUESTION 54
 
-OF NEGLIGENCE (In Three Articles)
+OF NEGLIGENCE
+(In Three Articles)
 
 We must now consider negligence, under which head there are three points of inquiry:
 
@@ -8811,7 +8973,8 @@ Reply Obj. 3: When negligence consists in the omission of that which is necessar
 
 QUESTION 55
 
-OF VICES OPPOSED TO PRUDENCE BY WAY OF RESEMBLANCE (In Eight Articles)
+OF VICES OPPOSED TO PRUDENCE BY WAY OF RESEMBLANCE
+(In Eight Articles)
 
 We must now consider those vices opposed to prudence, which have a resemblance thereto. Under this head there are eight points of inquiry:
 
@@ -8848,7 +9011,8 @@ _On the contrary,_ No man is an enemy to God save for wickedness according to Wi
 _I answer that,_ As stated above (Q. 47, A. 13), prudence regards things which are directed to the end of life as a whole. Hence prudence of the flesh signifies properly the prudence of a man who looks upon carnal goods as the last end of his life. Now it is evident that this is a sin, because it involves a disorder in man with respect to his last end, which does not consist in the goods of the body, as stated above (I-II, Q. 2, A. 5). Therefore prudence of the flesh is a sin.
 
 Reply Obj. 1: Justice and temperance include in their very nature that which ranks them among the virtues, viz. equality and the curbing of concupiscence; hence they are never taken in a bad sense.
-On the other hand prudence is so called from foreseeing (_providendo_), as stated above (Q. 47, A. 1; Q. 49, A. 6), which can extend to evil things also. Therefore, although prudence is taken simply in a good sense, yet, if something be added, it may be taken in a bad sense: and it is thus that prudence of the flesh is said to be a sin.
+On the other hand prudence is so called from foreseeing
+(_providendo_), as stated above (Q. 47, A. 1; Q. 49, A. 6), which can extend to evil things also. Therefore, although prudence is taken simply in a good sense, yet, if something be added, it may be taken in a bad sense: and it is thus that prudence of the flesh is said to be a sin.
 
 Reply Obj. 2: The flesh is on account of the soul, as matter is on account of the form, and the instrument on account of the principal agent. Hence the flesh is loved lawfully, if it be directed to the good of the soul as its end. If, however, a man place his last end in a good of the flesh, his love will be inordinate and unlawful, and it is thus that the prudence of the flesh is directed to the love of the flesh.
 
@@ -8938,7 +9102,8 @@ Obj. 2: Further, fraud seems to consist in unlawfully taking or receiving extern
 
 Obj. 3: Further, no man employs craftiness against himself. But the frauds of some are against themselves, for it is written (Prov. 1:18) concerning some "that they practice frauds [Douay: 'deceits'] against their own souls." Therefore fraud does not belong to craftiness.
 
-_On the contrary,_ The object of fraud is to deceive, according to Job 13:9, "Shall he be deceived as a man, with your fraudulent [Douay: 'deceitful'] dealings?" Now craftiness is directed to the same object. Therefore fraud pertains to craftiness.
+_On the contrary,_ The object of fraud is to deceive, according to Job 13:9, "Shall he be deceived as a man, with your fraudulent
+[Douay: 'deceitful'] dealings?" Now craftiness is directed to the same object. Therefore fraud pertains to craftiness.
 
 _I answer that,_ Just as _guile_ consists in the execution of craftiness, so also does _fraud._ But they seem to differ in the fact that _guile_ belongs in general to the execution of craftiness, whether this be effected by words, or by deeds, whereas _fraud_ belongs more properly to the execution of craftiness by deeds.
 
@@ -9017,7 +9182,8 @@ Reply Obj. 3: Anger's movement is sudden, hence it acts with precipitation, and 
 
 QUESTION 56
 
-OF THE PRECEPTS RELATING TO PRUDENCE (In Two Articles)
+OF THE PRECEPTS RELATING TO PRUDENCE
+(In Two Articles)
 
 We must now consider the precepts relating to prudence, under which head there are two points of inquiry:
 
@@ -9070,7 +9236,8 @@ Reply Obj. 3: All the precepts of the Law that relate to acts of justice pertain
 
 QUESTION 57
 
-OF RIGHT (In Four Articles)
+OF RIGHT
+(In Four Articles)
 
 After considering prudence we must in due sequence consider justice, the consideration of which will be fourfold:
 
@@ -9103,7 +9270,8 @@ For the jurist Celsus says [*Digest. i, 1; De Just. et Jure 1] that "right is th
 
 Obj. 2: Further, "Law," according to Isidore (Etym. v, 3), "is a kind of right." Now law is the object not of justice but of prudence, wherefore the Philosopher [*Ethic. vi, 8] reckons "legislative" as one of the parts of prudence. Therefore right is not the object of justice.
 
-Obj. 3: Further, justice, before all, subjects man to God: for Augustine says (De Moribus Eccl. xv) that "justice is love serving God alone, and consequently governing aright all things subject to man." Now right (_jus_) does not pertain to Divine things, but only to human affairs, for Isidore says (Etym. v, 2) that "_fas_ is the Divine law, and _jus,_ the human law." Therefore right is not the object of justice.
+Obj. 3: Further, justice, before all, subjects man to God: for
+Augustine says (De Moribus Eccl. xv) that "justice is love serving God alone, and consequently governing aright all things subject to man." Now right (_jus_) does not pertain to Divine things, but only to human affairs, for Isidore says (Etym. v, 2) that "_fas_ is the Divine law, and _jus,_ the human law." Therefore right is not the object of justice.
 
 _On the contrary,_ Isidore says (Etym. v, 2) that "_jus_ (right) is so called because it is just." Now the _just_ is the object of justice, for the Philosopher declares (Ethic. v, 1) that "all are agreed in giving the name of justice to the habit which makes men capable of doing just actions."
 
@@ -9175,7 +9343,8 @@ Obj. 3: Further, there are many other differences of degrees among men, for inst
 _On the contrary,_ The Philosopher (Ethic. v, 6) distinguishes right of dominion, paternal right and so on as species distinct from civil right.
 
 _I answer that,_ Right or just depends on commensuration with another person. Now "another" has a twofold signification. First, it may denote something that is other simply, as that which is altogether distinct; as, for example, two men neither of whom is subject to the other, and both of whom are subjects of the ruler of the state; and between these according to the Philosopher (Ethic. v, 6) there is the "just" simply. Secondly a thing is said to be other from something else, not simply, but as belonging in some way to that something else: and in this way, as regards human affairs, a son belongs to his father, since he is part of him somewhat, as stated in _Ethic._ viii, 12, and a slave belongs to his master, because he is his instrument, as stated in _Polit._ i, 2 [*Cf. _Ethic._ viii, 11]. Hence a father is not compared to his son as to another simply, and so between them there is not the just simply, but a kind of just, called "paternal."
-In like manner neither is there the just simply, between master and servant, but that which is called "dominative." A wife, though she is something belonging to the husband, since she stands related to him as to her own body, as the Apostle declares (Eph. 5:28), is nevertheless more distinct from her husband, than a son from his father, or a slave from his master: for she is received into a kind of social life, that of matrimony, wherefore according to the Philosopher (Ethic. v, 6) there is more scope for justice between husband and wife than between father and son, or master and slave, because, as husband and wife have an immediate relation to the community of the household, as stated in _Polit._ i, 2, 5, it follows that between them there is "domestic justice" rather than "civic."
+In like manner neither is there the just simply, between master and servant, but that which is called "dominative." A wife, though she is something belonging to the husband, since she stands related to him as to her own body, as the Apostle declares (Eph. 5:28), is nevertheless more distinct from her husband, than a son from his father, or a slave from his master: for she is received into a kind of social life, that of matrimony, wherefore according to the
+Philosopher (Ethic. v, 6) there is more scope for justice between husband and wife than between father and son, or master and slave, because, as husband and wife have an immediate relation to the community of the household, as stated in _Polit._ i, 2, 5, it follows that between them there is "domestic justice" rather than "civic."
 
 Reply Obj. 1: It belongs to justice to render to each one his right, the distinction between individuals being presupposed: for if a man gives himself his due, this is not strictly called "just." And since what belongs to the son is his father's, and what belongs to the slave is his master's, it follows that properly speaking there is not justice of father to son, or of master to slave.
 
@@ -9185,7 +9354,8 @@ Reply Obj. 3: All other differences between one person and another in a state, h
 
 QUESTION 58
 
-OF JUSTICE (In Twelve Articles)
+OF JUSTICE
+(In Twelve Articles)
 
 We must now consider justice. Under this head there are twelve points of inquiry:
 
@@ -9233,12 +9403,14 @@ Obj. 6: Further, Augustine says (De Moribus Eccl. xv) that "justice is love serv
 _I answer that,_ The aforesaid definition of justice is fitting if understood aright. For since every virtue is a habit that is the principle of a good act, a virtue must needs be defined by means of the good act bearing on the matter proper to that virtue. Now the proper matter of justice consists of those things that belong to our intercourse with other men, as shall be shown further on (A. 2).
 Hence the act of justice in relation to its proper matter and object is indicated in the words, "Rendering to each one his right," since, as Isidore says (Etym. x), "a man is said to be just because he respects the rights (_jus_) of others."
 
-Now in order that an act bearing upon any matter whatever be virtuous, it requires to be voluntary, stable, and firm, because the Philosopher says (Ethic. ii, 4) that in order for an act to be virtuous it needs first of all to be done "knowingly," secondly to be done "by choice," and "for a due end," thirdly to be done "immovably." Now the first of these is included in the second, since "what is done through ignorance is involuntary" (Ethic. iii, 1).
+Now in order that an act bearing upon any matter whatever be virtuous, it requires to be voluntary, stable, and firm, because the Philosopher says (Ethic. ii, 4) that in order for an act to be virtuous it needs first of all to be done "knowingly," secondly to be done "by choice," and "for a due end," thirdly to be done
+"immovably." Now the first of these is included in the second, since "what is done through ignorance is involuntary" (Ethic. iii, 1).
 Hence the definition of justice mentions first the "will," in order to show that the act of justice must be voluntary; and mention is made afterwards of its "constancy" and "perpetuity" in order to indicate the firmness of the act.
 
 Accordingly, this is a complete definition of justice; save that the act is mentioned instead of the habit, which takes its species from that act, because habit implies relation to act. And if anyone would reduce it to the proper form of a definition, he might say that "justice is a habit whereby a man renders to each one his due by a constant and perpetual will": and this is about the same definition as that given by the Philosopher (Ethic. v, 5) who says that "justice is a habit whereby a man is said to be capable of doing just actions in accordance with his choice."
 
-Reply Obj. 1: Will here denotes the act, not the power: and it is customary among writers to define habits by their acts: thus Augustine says (Tract. in Joan. xl) that "faith is to believe what one sees not."
+Reply Obj. 1: Will here denotes the act, not the power: and it is customary among writers to define habits by their acts: thus
+Augustine says (Tract. in Joan. xl) that "faith is to believe what one sees not."
 
 Reply Obj. 2: Justice is the same as rectitude, not essentially but causally; for it is a habit which rectifies the deed and the will.
 
@@ -9265,7 +9437,8 @@ Obj. 4: Further, man's dealings with himself need to be rectified no less than h
 _On the contrary,_ Tully says (De Officiis i, 7) that "the object of justice is to keep men together in society and mutual intercourse."
 Now this implies relationship of one man to another. Therefore justice is concerned only about our dealings with others.
 
-_I answer that,_ As stated above (Q. 57, A. 1) since justice by its name implies equality, it denotes essentially relation to another, for a thing is equal, not to itself, but to another. And forasmuch as it belongs to justice to rectify human acts, as stated above (Q. 57, A. 1; I-II, Q. 113, A. 1) this otherness which justice demands must needs be between beings capable of action. Now actions belong to supposits [*Cf. I, Q. 29, A. 2] and wholes and, properly speaking, not to parts and forms or powers, for we do not say properly that the hand strikes, but a man with his hand, nor that heat makes a thing hot, but fire by heat, although such expressions may be employed metaphorically. Hence, justice properly speaking demands a distinction of supposits, and consequently is only in one man towards another. Nevertheless in one and the same man we may speak metaphorically of his various principles of action such as the reason, the irascible, and the concupiscible, as though they were so many agents: so that metaphorically in one and the same man there is said to be justice in so far as the reason commands the irascible and concupiscible, and these obey reason; and in general in so far as to each part of man is ascribed what is becoming to it. Hence the Philosopher (Ethic. v, 11) calls this "metaphorical justice."
+_I answer that,_ As stated above (Q. 57, A. 1) since justice by its name implies equality, it denotes essentially relation to another, for a thing is equal, not to itself, but to another. And forasmuch as it belongs to justice to rectify human acts, as stated above (Q. 57, A. 1; I-II, Q. 113, A. 1) this otherness which justice demands must needs be between beings capable of action. Now actions belong to supposits [*Cf. I, Q. 29, A. 2] and wholes and, properly speaking, not to parts and forms or powers, for we do not say properly that the hand strikes, but a man with his hand, nor that heat makes a thing hot, but fire by heat, although such expressions may be employed metaphorically. Hence, justice properly speaking demands a distinction of supposits, and consequently is only in one man towards another. Nevertheless in one and the same man we may speak metaphorically of his various principles of action such as the reason, the irascible, and the concupiscible, as though they were so many agents: so that metaphorically in one and the same man there is said to be justice in so far as the reason commands the irascible and concupiscible, and these obey reason; and in general in so far as to each part of man is ascribed what is becoming to it. Hence the
+Philosopher (Ethic. v, 11) calls this "metaphorical justice."
 
 Reply Obj. 1: The justice which faith works in us, is that whereby the ungodly is justified: it consists in the due coordination of the parts of the soul, as stated above (I-II, Q. 113, A. 1) where we were treating of the justification of the ungodly. Now this belongs to metaphorical justice, which may be found even in a man who lives all by himself.
 
@@ -9382,13 +9555,15 @@ Therefore there is not another species of justice directing one man to another i
 
 Obj. 3: Further, between the individual and the general public stands the household community. Consequently, if in addition to general justice there is a particular justice corresponding to the individual, for the same reason there should be a domestic justice directing man to the common good of a household: and yet this is not the case. Therefore neither should there be a particular besides a legal justice.
 
-_On the contrary,_ Chrysostom in his commentary on Matt. 5:6, "Blessed are they that hunger and thirst after justice," says (Hom. xv in Matth.): "By justice He signifies either the general virtue, or the particular virtue which is opposed to covetousness."
+_On the contrary,_ Chrysostom in his commentary on Matt. 5:6,
+"Blessed are they that hunger and thirst after justice," says (Hom. xv in Matth.): "By justice He signifies either the general virtue, or the particular virtue which is opposed to covetousness."
 
 _I answer that,_ As stated above (A. 6), legal justice is not essentially the same as every virtue, and besides legal justice which directs man immediately to the common good, there is a need for other virtues to direct him immediately in matters relating to particular goods: and these virtues may be relative to himself or to another individual person. Accordingly, just as in addition to legal justice there is a need for particular virtues to direct man in relation to himself, such as temperance and fortitude, so too besides legal justice there is need for particular justice to direct man in his relations to other individuals.
 
 Reply Obj. 1: Legal justice does indeed direct man sufficiently in his relations towards others. As regards the common good it does so immediately, but as to the good of the individual, it does so mediately. Wherefore there is need for particular justice to direct a man immediately to the good of another individual.
 
-Reply Obj. 2: The common good of the realm and the particular good of the individual differ not only in respect of the _many_ and the _few,_ but also under a formal aspect. For the aspect of the _common_ good differs from the aspect of the _individual_ good, even as the aspect of _whole_ differs from that of _part._ Wherefore the Philosopher says (Polit. i, 1) that "they are wrong who maintain that the State and the home and the like differ only as many and few and not specifically."
+Reply Obj. 2: The common good of the realm and the particular good of the individual differ not only in respect of the _many_ and the _few,_ but also under a formal aspect. For the aspect of the _common_ good differs from the aspect of the _individual_ good, even as the aspect of _whole_ differs from that of _part._ Wherefore the
+Philosopher says (Polit. i, 1) that "they are wrong who maintain that the State and the home and the like differ only as many and few and not specifically."
 
 Reply Obj. 3: The household community, according to the Philosopher (Polit. i, 2), differs in respect of a threefold fellowship; namely "of husband and wife, father and son, master and slave," in each of which one person is, as it were, part of the other. Wherefore between such persons there is not justice simply, but a species of justice, viz. _domestic_ justice, as stated in _Ethic._ v, 6. _______________________
 
@@ -9396,7 +9571,8 @@ EIGHTH ARTICLE [II-II, Q. 58, Art. 8]
 
 Whether Particular Justice Has a Special Matter?
 
-Objection 1: It would seem that particular justice has no special matter. Because a gloss on Gen. 2:14, "The fourth river is Euphrates," says: "Euphrates signifies 'fruitful'; nor is it stated through what country it flows, because justice pertains to all the parts of the soul." Now this would not be the case, if justice had a special matter, since every special matter belongs to a special power. Therefore particular justice has no special matter.
+Objection 1: It would seem that particular justice has no special matter. Because a gloss on Gen. 2:14, "The fourth river is
+Euphrates," says: "Euphrates signifies 'fruitful'; nor is it stated through what country it flows, because justice pertains to all the parts of the soul." Now this would not be the case, if justice had a special matter, since every special matter belongs to a special power. Therefore particular justice has no special matter.
 
 Obj. 2: Further, Augustine says (QQ. lxxxiii, qu. 61) that "the soul has four virtues whereby, in this life, it lives spiritually, viz. temperance, prudence, fortitude and justice;" and he says that "the fourth is justice, which pervades all the virtues." Therefore particular justice, which is one of the four cardinal virtues, has no special matter.
 
@@ -9485,7 +9661,8 @@ Objection 1: It would seem that justice does not stand foremost among all the mo
 
 Obj. 2: Further, nothing is adorned by a less excellent thing than itself. Now magnanimity is the ornament both of justice and of all the virtues, according to _Ethic._ iv, 3. Therefore magnanimity is more excellent than justice.
 
-Obj. 3: Further, virtue is about that which is "difficult" and "good," as stated in _Ethic._ ii, 3. But fortitude is about more difficult things than justice is, since it is about dangers of death, according to _Ethic._ iii, 6. Therefore fortitude is more excellent than justice.
+Obj. 3: Further, virtue is about that which is "difficult" and
+"good," as stated in _Ethic._ ii, 3. But fortitude is about more difficult things than justice is, since it is about dangers of death, according to _Ethic._ iii, 6. Therefore fortitude is more excellent than justice.
 
 _On the contrary,_ Tully says (De Offic. i, 7): "Justice is the most resplendent of the virtues, and gives its name to a good man."
 
@@ -9499,7 +9676,8 @@ Reply Obj. 3: Although fortitude is about the most difficult things, it is not a
 
 QUESTION 59
 
-OF INJUSTICE (In Four Articles)
+OF INJUSTICE
+(In Four Articles)
 
 We must now consider injustice, under which head there are four points of inquiry:
 
@@ -9593,7 +9771,8 @@ _On the contrary,_ Whatever is contrary to the law of God is a mortal sin. Now w
 
 _I answer that,_ As stated above (I-II, Q. 12, A. 5), when we were treating of the distinction of sins, a mortal sin is one that is contrary to charity which gives life to the soul. Now every injury inflicted on another person is of itself contrary to charity, which moves us to will the good of another. And so since injustice always consists in an injury inflicted on another person, it is evident that to do an injustice is a mortal sin according to its genus.
 
-Reply Obj. 1: This saying of the Philosopher is to be understood as referring to ignorance of fact, which he calls "ignorance of particular circumstances" [*Ethic. iii, 1], and which deserves pardon, and not to ignorance of the law which does not excuse: and he who does an injustice through ignorance, does no injustice except accidentally, as stated above (A. 2)
+Reply Obj. 1: This saying of the Philosopher is to be understood as referring to ignorance of fact, which he calls
+"ignorance of particular circumstances" [*Ethic. iii, 1], and which deserves pardon, and not to ignorance of the law which does not excuse: and he who does an injustice through ignorance, does no injustice except accidentally, as stated above (A. 2)
 
 Reply Obj. 2: He who does an injustice in small matters falls short of the perfection of an unjust deed, in so far as what he does may be deemed not altogether contrary to the will of the person who suffers therefrom: for instance, if a man take an apple or some such thing from another man, in which case it is probable that the latter is not hurt or displeased.
 
@@ -9601,7 +9780,8 @@ Reply Obj. 3: The sins which are contrary to the other virtues are not always hu
 
 QUESTION 60
 
-OF JUDGMENT (In Six Articles)
+OF JUDGMENT
+(In Six Articles)
 
 In due sequence we must consider judgment, under which head there are six points of inquiry:
 
@@ -9634,7 +9814,8 @@ Obj. 4: Further, judgment would seem to belong only to judges. But the act of ju
 
 _On the contrary,_ It is written (Ps. 93:15): "Until justice be turned into judgment."
 
-_I answer that,_ Judgment properly denotes the act of a judge as such. Now a judge (_judex_) is so called because he asserts the right (_jus dicens_) and right is the object of justice, as stated above (Q. 57, A. 1). Consequently the original meaning of the word "judgment" is a statement or decision of the just or right. Now to decide rightly about virtuous deeds proceeds, properly speaking, from the virtuous habit; thus a chaste person decides rightly about matters relating to chastity. Therefore judgment, which denotes a right decision about what is just, belongs properly to justice. For this reason the Philosopher says (Ethic. v, 4) that "men have recourse to a judge as to one who is the personification of justice."
+_I answer that,_ Judgment properly denotes the act of a judge as such. Now a judge (_judex_) is so called because he asserts the right (_jus dicens_) and right is the object of justice, as stated above (Q. 57, A. 1). Consequently the original meaning of the word
+"judgment" is a statement or decision of the just or right. Now to decide rightly about virtuous deeds proceeds, properly speaking, from the virtuous habit; thus a chaste person decides rightly about matters relating to chastity. Therefore judgment, which denotes a right decision about what is just, belongs properly to justice. For this reason the Philosopher says (Ethic. v, 4) that "men have recourse to a judge as to one who is the personification of justice."
 
 Reply Obj. 1: The word "judgment," from its original meaning of a right decision about what is just, has been extended to signify a right decision in any matter whether speculative or practical. Now a right judgment in any matter requires two things. The first is the virtue itself that pronounces judgment: and in this way, judgment is an act of reason, because it belongs to the reason to pronounce or define. The other is the disposition of the one who judges, on which depends his aptness for judging aright. In this way, in matters of justice, judgment proceeds from justice, even as in matters of fortitude, it proceeds from fortitude. Accordingly judgment is an act of justice in so far as justice inclines one to judge aright, and of prudence in so far as prudence pronounces judgment: wherefore _synesis_ which belongs to prudence is said to "judge rightly," as stated above (Q. 51, A. 3).
 
@@ -9767,7 +9948,8 @@ Reply Obj. 4: The habits of knowledge and justice are perfections of the individ
 
 QUESTION 61
 
-OF THE PARTS OF JUSTICE (In Four Articles)
+OF THE PARTS OF JUSTICE
+(In Four Articles)
 
 We must now consider the parts of justice; (1) the subjective parts, which are the species of justice, i.e. distributive and commutative justice; (2) the quasi-integral parts; (3) the quasi-potential parts, i.e. the virtues connected with justice. The first consideration will be twofold: (1) The parts of justice; (2) their opposite vices. And since restitution would seem to be an act of commutative justice, we must consider (1) the distinction between commutative and distributive justice; (2) restitution.
 
@@ -9881,7 +10063,8 @@ Reply Obj. 3: When the injurious action is voluntary, the injury is aggravated a
 
 QUESTION 62
 
-OF RESTITUTION (In Eight Articles)
+OF RESTITUTION
+(In Eight Articles)
 
 We must now consider restitution, under which head there are eight points of inquiry:
 
@@ -10105,7 +10288,8 @@ Reply Obj. 3: Whenever the omission of a circumstance is contrary to virtue that
 
 QUESTION 63
 
-OF RESPECT OF PERSONS (In Four Articles)
+OF RESPECT OF PERSONS
+(In Four Articles)
 
 We must now consider the vices opposed to the aforesaid parts of justice. First we shall consider respect of persons which is opposed to distributive justice; secondly we shall consider the vices opposed to commutative justice.
 
@@ -10145,7 +10329,8 @@ Reply Obj. 3: There is a twofold giving. One belongs to justice, and occurs when
 
 SECOND ARTICLE [II-II, Q. 63, Art. 2]
 
-Whether Respect of Persons Takes Place in the Dispensation of Spiritual Goods?
+Whether Respect of Persons Takes Place in the Dispensation of
+Spiritual Goods?
 
 Objection 1: It would seem that respect of persons does not take place in the dispensation of spiritual goods. For it would seem to savor of respect of persons if a man confers ecclesiastical dignity or benefice on account of consanguinity, since consanguinity is not a cause whereby a man is rendered worthy of an ecclesiastical benefice.
 Yet this apparently is not a sin, for ecclesiastical prelates are wont to do so. Therefore the sin of respect of persons does not take place in the conferring of spiritual goods.
@@ -10193,7 +10378,8 @@ _______________________
 
 FOURTH ARTICLE [II-II, Q. 63, Art. 4]
 
-Whether the Sin of Respect of Persons Takes Place in Judicial Sentences?
+Whether the Sin of Respect of Persons Takes Place in Judicial
+Sentences?
 
 Objection 1: It would seem that the sin of respect of persons does not take place in judicial sentences. For respect of persons is opposed to distributive justice, as stated above (A. 1): whereas judicial sentences seem to pertain chiefly to commutative justice.
 Therefore respect of persons does not take place in judicial sentences.
@@ -10215,7 +10401,8 @@ Reply Obj. 3: In pronouncing judgment one ought to succor the needy as far as po
 
 QUESTION 64
 
-OF MURDER (In Eight Articles)
+OF MURDER
+(In Eight Articles)
 
 In due sequence we must consider the vices opposed to commutative justice. We must consider (1) those sins that are committed in relation to involuntary commutations; (2) those that are committed with regard to voluntary commutations. Sins are committed in relation to involuntary commutations by doing an injury to one's neighbor against his will: and this can be done in two ways, namely by deed or by word. By deed when one's neighbor is injured either in his own person, or in a person connected with him, or in his possessions.
 
@@ -10434,7 +10621,8 @@ Reply Obj. 3: According to the canons a penalty is inflicted on those who cause 
 
 QUESTION 65
 
-OF OTHER INJURIES COMMITTED ON THE PERSON (In Four Articles)
+OF OTHER INJURIES COMMITTED ON THE PERSON
+(In Four Articles)
 
 We must now consider other sinful injuries committed on the person.
 Under this head there are four points of inquiry:
@@ -10472,7 +10660,8 @@ Hence Chrysostom, in his exposition on Matt. 19:12 (Hom. lxii in Matth.), "There
 
 SECOND ARTICLE [II-II, Q. 65, Art. 2]
 
-Whether It Is Lawful for Parents to Strike Their Children, or Masters Their Slaves?
+Whether It Is Lawful for Parents to Strike Their Children, or
+Masters Their Slaves?
 
 Objection 1: It would seem unlawful for parents to strike their children, or masters their slaves. For the Apostle says (Eph. 6:4):
 "You, fathers, provoke not your children to anger"; and further on (Eph. 9:6): "And you, masters, do the same thing to your slaves [Vulg.: 'to them'] forbearing threatenings." Now some are provoked to anger by blows, and become more troublesome when threatened.
@@ -10540,7 +10729,8 @@ Reply Obj. 3: The fact that the wife voluntarily consents to the adultery, lesse
 
 QUESTION 66
 
-OF THEFT AND ROBBERY (In Nine Articles)
+OF THEFT AND ROBBERY
+(In Nine Articles)
 
 We must now consider the sins opposed to justice, whereby a man injures his neighbor in his belongings; namely theft and robbery.
 
@@ -10580,9 +10770,11 @@ _On the contrary,_ It is written (Ps. 8:8): "Thou hast subjected all things unde
 
 _I answer that,_ External things can be considered in two ways.
 First, as regards their nature, and this is not subject to the power of man, but only to the power of God Whose mere will all things obey.
-Secondly, as regards their use, and in this way, man has a natural dominion over external things, because, by his reason and will, he is able to use them for his own profit, as they were made on his account: for the imperfect is always for the sake of the perfect, as stated above (Q. 64, A. 1). It is by this argument that the Philosopher proves (Polit. i, 3) that the possession of external things is natural to man. Moreover, this natural dominion of man over other creatures, which is competent to man in respect of his reason wherein God's image resides, is shown forth in man's creation (Gen. 1:26) by the words: "Let us make man to our image and likeness: and let him have dominion over the fishes of the sea," etc.
+Secondly, as regards their use, and in this way, man has a natural dominion over external things, because, by his reason and will, he is able to use them for his own profit, as they were made on his account: for the imperfect is always for the sake of the perfect, as stated above (Q. 64, A. 1). It is by this argument that the
+Philosopher proves (Polit. i, 3) that the possession of external things is natural to man. Moreover, this natural dominion of man over other creatures, which is competent to man in respect of his reason wherein God's image resides, is shown forth in man's creation (Gen. 1:26) by the words: "Let us make man to our image and likeness: and let him have dominion over the fishes of the sea," etc.
 
-Reply Obj. 1: God has sovereign dominion over all things: and He, according to His providence, directed certain things to the sustenance of man's body. For this reason man has a natural dominion over things, as regards the power to make use of them.
+Reply Obj. 1: God has sovereign dominion over all things: and
+He, according to His providence, directed certain things to the sustenance of man's body. For this reason man has a natural dominion over things, as regards the power to make use of them.
 
 Reply Obj. 2: The rich man is reproved for deeming external things to belong to him principally, as though he had not received them from another, namely from God.
 
@@ -10599,7 +10791,8 @@ Obj. 2: Further, Basil in expounding the words of the rich man quoted above (A. 
 
 Obj. 3: Further, Ambrose says [*Serm. lxiv, de temp.], and his words are quoted in the Decretals [*Dist. xlvii., Can. Sicut hi.]: "Let no man call his own that which is common property": and by "common" he means external things, as is clear from the context. Therefore it seems unlawful for a man to appropriate an external thing to himself.
 
-_On the contrary,_ Augustine says (De Haeres., haer. 40): "The 'Apostolici' are those who with extreme arrogance have given themselves that name, because they do not admit into their communion persons who are married or possess anything of their own, such as both monks and clerics who in considerable number are to be found in the Catholic Church." Now the reason why these people are heretics was because severing themselves from the Church, they think that those who enjoy the use of the above things, which they themselves lack, have no hope of salvation. Therefore it is erroneous to maintain that it is unlawful for a man to possess property.
+_On the contrary,_ Augustine says (De Haeres., haer. 40): "The
+'Apostolici' are those who with extreme arrogance have given themselves that name, because they do not admit into their communion persons who are married or possess anything of their own, such as both monks and clerics who in considerable number are to be found in the Catholic Church." Now the reason why these people are heretics was because severing themselves from the Church, they think that those who enjoy the use of the above things, which they themselves lack, have no hope of salvation. Therefore it is erroneous to maintain that it is unlawful for a man to possess property.
 
 _I answer that,_ Two things are competent to man in respect of exterior things. One is the power to procure and dispense them, and in this regard it is lawful for man to possess property. Moreover this is necessary to human life for three reasons. First because every man is more careful to procure what is for himself alone than that which is common to many or to all: since each one would shirk the labor and leave to another that which concerns the community, as happens where there is a great number of servants. Secondly, because human affairs are conducted in more orderly fashion if each man is charged with taking care of some particular thing himself, whereas there would be confusion if everyone had to look after any one thing indeterminately. Thirdly, because a more peaceful state is ensured to man if each one is contented with his own. Hence it is to be observed that quarrels arise more frequently where there is no division of the things possessed.
 
@@ -10671,7 +10864,8 @@ _On the contrary,_ It is written (Ex. 20:15): "Thou shalt not steal."
 
 _I answer that,_ If anyone consider what is meant by theft, he will find that it is sinful on two counts. First, because of its opposition to justice, which gives to each one what is his, so that for this reason theft is contrary to justice, through being a taking of what belongs to another. Secondly, because of the guile or fraud committed by the thief, by laying hands on another's property secretly and cunningly. Wherefore it is evident that every theft is a sin.
 
-Reply Obj. 1: It is no theft for a man to take another's property either secretly or openly by order of a judge who has commanded him to do so, because it becomes his due by the very fact that it is adjudicated to him by the sentence of the court. Hence still less was it a theft for the Israelites to take away the spoils of the Egyptians at the command of the Lord, Who ordered this to be done on account of the ill-treatment accorded to them by the Egyptians without any cause: wherefore it is written significantly (Wis. 10:19): "The just took the spoils of the wicked."
+Reply Obj. 1: It is no theft for a man to take another's property either secretly or openly by order of a judge who has commanded him to do so, because it becomes his due by the very fact that it is adjudicated to him by the sentence of the court. Hence still less was it a theft for the Israelites to take away the spoils of the
+Egyptians at the command of the Lord, Who ordered this to be done on account of the ill-treatment accorded to them by the Egyptians without any cause: wherefore it is written significantly (Wis. 10:19): "The just took the spoils of the wicked."
 
 Reply Obj. 2: With regard to treasure-trove a distinction must be made. For some there are that were never in anyone's possession, for instance precious stones and jewels, found on the seashore, and such the finder is allowed to keep [*Dig. I, viii, De divis. rerum: Inst.
 II, i, De rerum divis.]. The same applies to treasure hidden underground long since and belonging to no man, except that according to civil law the finder is bound to give half to the owner of the land, if the treasure trove be in the land of another person [*Inst.
@@ -10772,9 +10966,11 @@ Reply Obj. 3: Although more persons may be injured by theft than by robbery, yet
 
 QUESTION 67
 
-OF THE INJUSTICE OF A JUDGE, IN JUDGING (In Four Articles)
+OF THE INJUSTICE OF A JUDGE, IN JUDGING
+(In Four Articles)
 
-We must now consider those vices opposed to commutative justice, that consist in words injurious to our neighbors. We shall consider (1) those which are connected with judicial proceedings, and (2) injurious words uttered extra-judicially.
+We must now consider those vices opposed to commutative justice, that consist in words injurious to our neighbors. We shall consider (1) those which are connected with judicial proceedings, and
+(2) injurious words uttered extra-judicially.
 
 Under the first head five points occur for our consideration: (1) The injustice of a judge in judging; (2) The injustice of the prosecutor in accusing; (3) The injustice of the defendant in defending himself;
 (4) The injustice of the witnesses in giving evidence; (5) The injustice of the advocate in defending.
@@ -10792,7 +10988,8 @@ _______________________
 
 FIRST ARTICLE [II-II, Q. 67, Art. 1]
 
-Whether a Man Can Justly Judge One Who Is Not Subject to His Jurisdiction?
+Whether a Man Can Justly Judge One Who Is Not Subject to His
+Jurisdiction?
 
 Objection 1: It would seem that a man can justly judge one who is not subject to his jurisdiction. For it is stated (Dan. 13) that Daniel sentenced the ancients who were convicted of bearing false witness.
 But these ancients were not subject to Daniel; indeed they were judges of the people. Therefore a man may lawfully judge one that is not subject to his jurisdiction.
@@ -10887,7 +11084,8 @@ Reply Obj. 3: If the judge were to remit punishment inordinately, he would infli
 
 QUESTION 68
 
-OF MATTERS CONCERNING UNJUST ACCUSATION (In Four Articles)
+OF MATTERS CONCERNING UNJUST ACCUSATION
+(In Four Articles)
 
 We must now consider matters pertaining to unjust accusation. Under this head there are four points of inquiry:
 
@@ -10987,7 +11185,8 @@ Reply Obj. 3: The accuser deserves the punishment of retaliation in compensation
 
 QUESTION 69
 
-OF SINS COMMITTED AGAINST JUSTICE ON THE PART OF THE DEFENDANT (In Four Articles)
+OF SINS COMMITTED AGAINST JUSTICE ON THE PART OF THE DEFENDANT
+(In Four Articles)
 
 We must now consider those sins which are committed against justice on the part of the defendant. Under this head there are four points of inquiry:
 
@@ -11024,7 +11223,8 @@ Reply Obj. 3: He who lies in court by denying his guilt, acts both against the l
 
 SECOND ARTICLE [II-II, Q. 69, Art. 2]
 
-Whether It Is Lawful for the Accused to Defend Himself with Calumnies?
+Whether It Is Lawful for the Accused to Defend Himself with
+Calumnies?
 
 Objection 1: It would seem lawful for the accused to defend himself with calumnies. Because, according to civil law (Cod. II, iv, De transact. 18), when a man is on trial for his life it is lawful for him to bribe his adversary. Now this is done chiefly by defending oneself with calumnies. Therefore the accused who is on trial for his life does not sin if he defend himself with calumnies.
 
@@ -11091,7 +11291,8 @@ Reply Obj. 3: This saying of the wise man does not direct that one should delive
 
 QUESTION 70
 
-OF INJUSTICE WITH REGARD TO THE PERSON OF THE WITNESS (In Four Articles)
+OF INJUSTICE WITH REGARD TO THE PERSON OF THE WITNESS
+(In Four Articles)
 
 We must now consider injustice with regard to the person of the witness. Under this head there are four points of inquiry:
 
@@ -11128,7 +11329,8 @@ Sometimes they are of such a nature that one is bound to make them known as soon
 Against such a duty a man cannot be obliged to act on the plea that the matter is committed to him under secrecy, for he would break the faith he owes to another. On the other hand sometimes they are such as one is not bound to make known, so that one may be under obligation not to do so on account of their being committed to one under secrecy.
 In such a case one is by no means bound to make them known, even if the superior should command; because to keep faith is of natural right, and a man cannot be commanded to do what is contrary to natural right.
 
-Reply Obj. 3: It is unbecoming for ministers of the altar to slay a man or to cooperate in his slaying, as stated above (Q. 64, A. 4); hence according to the order of justice they cannot be compelled to give evidence when a man is on trial for his life. _______________________
+Reply Obj. 3: It is unbecoming for ministers of the altar to slay a man or to cooperate in his slaying, as stated above
+(Q. 64, A. 4); hence according to the order of justice they cannot be compelled to give evidence when a man is on trial for his life. _______________________
 
 SECOND ARTICLE [II-II, Q. 70, Art. 2]
 
@@ -11204,7 +11406,8 @@ Reply Obj. 3: Men abhor chiefly those sins that are against God, as being most g
 
 QUESTION 71
 
-OF INJUSTICE IN JUDGMENT ON THE PART OF COUNSEL (In Four Articles)
+OF INJUSTICE IN JUDGMENT ON THE PART OF COUNSEL
+(In Four Articles)
 
 We must now consider the injustice which takes place in judgment on the part of counsel, and under this head there are four points of inquiry:
 
@@ -11304,7 +11507,8 @@ Reply Obj. 3: The judge and witnesses are common to either party, since the judg
 
 QUESTION 72
 
-OF REVILING (In Four Articles)
+OF REVILING
+(In Four Articles)
 
 We must now consider injuries inflicted by words uttered extrajudicially. We shall consider (1) reviling, (2) backbiting, (3) tale bearing, (4) derision, (5) cursing.
 
@@ -11334,7 +11538,8 @@ Therefore reviling does not consist in words.
 _On the contrary,_ Nothing, save words, is perceived by the hearing.
 Now reviling is perceived by the hearing according to Jer. 20:10, "I heard reviling [Douay: 'contumelies'] on every side." Therefore reviling consists in words.
 
-_I answer that,_ Reviling denotes the dishonoring of a person, and this happens in two ways: for since honor results from excellence, one person dishonors another, first, by depriving him of the excellence for which he is honored. This is done by sins of deed, whereof we have spoken above (Q. 64, seqq.). Secondly, when a man publishes something against another's honor, thus bringing it to the knowledge of the latter and of other men. This reviling properly so called, and is done by some kind of signs. Now, according to Augustine (De Doctr. Christ. ii, 3), "compared with words all other signs are very few, for words have obtained the chief place among men for the purpose of expressing whatever the mind conceives." Hence reviling, properly speaking, consists in words: wherefore, Isidore says (Etym. x) that a reviler (_contumeliosus_) "is hasty and bursts out (_tumet_) in injurious words." Since, however, things are also signified by deeds, which on this account have the same significance as words, it follows that reviling in a wider sense extends also to deeds. Wherefore a gloss on Rom. 1:30, "contumelious, proud," says:
+_I answer that,_ Reviling denotes the dishonoring of a person, and this happens in two ways: for since honor results from excellence, one person dishonors another, first, by depriving him of the excellence for which he is honored. This is done by sins of deed, whereof we have spoken above (Q. 64, seqq.). Secondly, when a man publishes something against another's honor, thus bringing it to the knowledge of the latter and of other men. This reviling properly so called, and is done by some kind of signs. Now, according to
+Augustine (De Doctr. Christ. ii, 3), "compared with words all other signs are very few, for words have obtained the chief place among men for the purpose of expressing whatever the mind conceives." Hence reviling, properly speaking, consists in words: wherefore, Isidore says (Etym. x) that a reviler (_contumeliosus_) "is hasty and bursts out (_tumet_) in injurious words." Since, however, things are also signified by deeds, which on this account have the same significance as words, it follows that reviling in a wider sense extends also to deeds. Wherefore a gloss on Rom. 1:30, "contumelious, proud," says:
 "The contumelious are those who by word or deed revile and shame others."
 
 Reply Obj. 1: Our words, if we consider them in their essence, i.e. as audible sounds, injure no man, except perhaps by jarring of the ear, as when a person speaks too loud. But, considered as signs conveying something to the knowledge of others, they may do many kinds of harm. Such is the harm done to a man to the detriment of his honor, or of the respect due to him from others. Hence the reviling is greater if one man reproach another in the presence of many: and yet there may still be reviling if he reproach him by himself, in so far as the speaker acts unjustly against the respect due to the hearer.
@@ -11376,7 +11581,8 @@ Objection 1: It would seem that one ought not to suffer oneself to be reviled. F
 Obj. 2: Further, one ought to love oneself more than another. Now one ought not to suffer another to be reviled, wherefore it is written (Prov. 26:10): "He that putteth a fool to silence appeaseth anger."
 Therefore neither should one suffer oneself to be reviled.
 
-Obj. 3: Further, a man is not allowed to revenge himself, for it is said: "Vengeance belongeth to Me, I will repay" [*Heb. 10:30]. Now by submitting to be reviled a man revenges himself, according to Chrysostom (Hom. xxii, in Ep. ad Rom.): "If thou wilt be revenged, be silent; thou hast dealt him a fatal blow." Therefore one ought not by silence to submit to reviling words, but rather answer back.
+Obj. 3: Further, a man is not allowed to revenge himself, for it is said: "Vengeance belongeth to Me, I will repay" [*Heb. 10:30]. Now by submitting to be reviled a man revenges himself, according to
+Chrysostom (Hom. xxii, in Ep. ad Rom.): "If thou wilt be revenged, be silent; thou hast dealt him a fatal blow." Therefore one ought not by silence to submit to reviling words, but rather answer back.
 
 _On the contrary,_ It is written (Ps. 37:13): "They that sought evils to me spoke vain things," and afterwards (Ps. 37:14) he says: "But I as a deaf man, heard not; and as a dumb man not opening his mouth."
 
@@ -11408,13 +11614,15 @@ _I answer that,_ While one sin may arise from various causes, it is nevertheless
 Reply Obj. 1: Reviling is not directed to the end of pride which is excellency. Hence reviling does not arise directly from pride.
 Nevertheless pride disposes a man to revile, in so far as those who think themselves to excel, are more prone to despise others and inflict injuries on them, because they are more easily angered, through deeming it an affront to themselves whenever anything is done against their will.
 
-Reply Obj. 2: According to the Philosopher (Ethic. vii, 6) "anger listens imperfectly to reason": wherefore an angry man suffers a defect of reason, and in this he is like the foolish man. Hence reviling arises from folly on account of the latter's kinship with anger.
+Reply Obj. 2: According to the Philosopher (Ethic. vii, 6)
+"anger listens imperfectly to reason": wherefore an angry man suffers a defect of reason, and in this he is like the foolish man. Hence reviling arises from folly on account of the latter's kinship with anger.
 
 Reply Obj. 3: According to the Philosopher (Rhet. ii, 4) "an angry man seeks an open offense, but he who hates does not worry about this." Hence reviling which denotes a manifest injury belongs to anger rather than to hatred. _______________________
 
 QUESTION 73
 
-OF BACKBITING [*Or detraction] (In Four Articles)
+OF BACKBITING [*Or detraction]
+(In Four Articles)
 
 We must now consider backbiting, under which head there are four points of inquiry:
 
@@ -11534,7 +11742,9 @@ Reply Obj. 3: The profit one derives from being backbitten is due, not to the in
 
 QUESTION 74
 
-OF TALE-BEARING [*_Susurratio,_ i.e. whispering] (In Two Articles)
+OF TALE-BEARING
+[*_Susurratio,_ i.e. whispering]
+(In Two Articles)
 
 We must now consider tale-bearing: under which head there are two points of inquiry:
 
@@ -11577,7 +11787,9 @@ Obj. 3: Further, it is written (James 4:11): "He that backbiteth [Douay: 'detrac
 _On the contrary,_ It is written (Ecclus. 5:17): "An evil mark of disgrace is upon the double-tongued; but to the tale-bearer [Douay: 'whisperer'] hatred, and enmity, and reproach."
 
 _I answer that,_ As stated above (Q. 73, A. 3; I-II, Q. 73, A. 8), sins against one's neighbor are the more grievous, according as they inflict a greater injury on him: and an injury is so much the greater, according to the greatness of the good which it takes away.
-Now of all one's external goods a friend takes the first place, since "no man can live without friends," as the Philosopher declares (Ethic. viii, 1). Hence it is written (Ecclus. 6:15): "Nothing can be compared to a faithful friend." Again, a man's good name whereof backbiting deprives him, is most necessary to him that he may be fitted for friendship. Therefore tale-bearing is a greater sin than backbiting or even reviling, because a friend is better than honor, and to be loved is better than to be honored, according to the Philosopher (Ethic. viii).
+Now of all one's external goods a friend takes the first place, since "no man can live without friends," as the Philosopher declares
+(Ethic. viii, 1). Hence it is written (Ecclus. 6:15): "Nothing can be compared to a faithful friend." Again, a man's good name whereof backbiting deprives him, is most necessary to him that he may be fitted for friendship. Therefore tale-bearing is a greater sin than backbiting or even reviling, because a friend is better than honor, and to be loved is better than to be honored, according to the
+Philosopher (Ethic. viii).
 
 Reply Obj. 1: The species and gravity of a sin depend on the end rather than on the material object, wherefore, by reason of its end, tale-bearing is worse than backbiting, although sometimes the backbiter says worse things.
 
@@ -11587,7 +11799,9 @@ Reply Obj. 3: He that backbites his brother, seems to detract the law, in so far
 
 QUESTION 75
 
-OF DERISION [*Or mockery] (In Two Articles)
+OF DERISION
+[*Or mockery]
+(In Two Articles)
 
 We must now speak of derision, under which head there are two points of inquiry:
 
@@ -11598,7 +11812,8 @@ _______________________
 
 FIRST ARTICLE [II-II, Q. 75, Art. 1]
 
-Whether Derision Is a Special Sin Distinct from Those Already Mentioned?
+Whether Derision Is a Special Sin Distinct from Those Already
+Mentioned?
 
 Objection 1: It would seem that derision is not a special sin distinct from those mentioned above. For laughing to scorn is apparently the same as derision. But laughing to scorn pertains to reviling. Therefore derision would seem not to differ from reviling.
 
@@ -11645,7 +11860,8 @@ Sometimes however it includes greater contempt than reviling does, as stated abo
 
 QUESTION 76
 
-OF CURSING (In Four Articles)
+OF CURSING
+(In Four Articles)
 
 We must now consider cursing. Under this head there are four points of inquiry:
 
@@ -11755,7 +11971,8 @@ Reply Obj. 3: This argument considers cursing by way of command. _______________
 
 QUESTION 77
 
-OF CHEATING, WHICH IS COMMITTED IN BUYING AND SELLING (In Four Articles)
+OF CHEATING, WHICH IS COMMITTED IN BUYING AND SELLING
+(In Four Articles)
 
 We must now consider those sins which relate to voluntary commutations. First, we shall consider cheating, which is committed in buying and selling: secondly, we shall consider usury, which occurs in loans. In connection with the other voluntary commutations no special kind of sin is to be found distinct from rapine and theft.
 
@@ -11773,11 +11990,13 @@ FIRST ARTICLE [II-II, Q. 77, Art. 1]
 
 Whether It Is Lawful to Sell a Thing for More Than Its Worth?
 
-Objection 1: It would seem that it is lawful to sell a thing for more than its worth. In the commutations of human life, civil laws determine that which is just. Now according to these laws it is just for buyer and seller to deceive one another (Cod. IV, xliv, De Rescind. Vend. 8, 15): and this occurs by the seller selling a thing for more than its worth, and the buyer buying a thing for less than its worth. Therefore it is lawful to sell a thing for more than its worth.
+Objection 1: It would seem that it is lawful to sell a thing for more than its worth. In the commutations of human life, civil laws determine that which is just. Now according to these laws it is just for buyer and seller to deceive one another (Cod. IV, xliv, De
+Rescind. Vend. 8, 15): and this occurs by the seller selling a thing for more than its worth, and the buyer buying a thing for less than its worth. Therefore it is lawful to sell a thing for more than its worth.
 
 Obj. 2: Further, that which is common to all would seem to be natural and not sinful. Now Augustine relates that the saying of a certain jester was accepted by all, "You wish to buy for a song and to sell at a premium," which agrees with the saying of Prov. 20:14, "It is naught, it is naught, saith every buyer: and when he is gone away, then he will boast." Therefore it is lawful to sell a thing for more than its worth.
 
-Obj. 3: Further, it does not seem unlawful if that which honesty demands be done by mutual agreement. Now, according to the Philosopher (Ethic. viii, 13), in the friendship which is based on utility, the amount of the recompense for a favor received should depend on the utility accruing to the receiver: and this utility sometimes is worth more than the thing given, for instance if the receiver be in great need of that thing, whether for the purpose of avoiding a danger, or of deriving some particular benefit. Therefore, in contracts of buying and selling, it is lawful to give a thing in return for more than its worth.
+Obj. 3: Further, it does not seem unlawful if that which honesty demands be done by mutual agreement. Now, according to the
+Philosopher (Ethic. viii, 13), in the friendship which is based on utility, the amount of the recompense for a favor received should depend on the utility accruing to the receiver: and this utility sometimes is worth more than the thing given, for instance if the receiver be in great need of that thing, whether for the purpose of avoiding a danger, or of deriving some particular benefit. Therefore, in contracts of buying and selling, it is lawful to give a thing in return for more than its worth.
 
 _On the contrary,_ It is written (Matt. 7:12): "All things . . . whatsoever you would that men should do to you, do you also to them."
 But no man wishes to buy a thing for more than its worth. Therefore no man should sell a thing to another man for more than its worth.
@@ -11861,7 +12080,8 @@ FOURTH ARTICLE [II-II, Q. 77, Art. 4]
 
 Whether, in Trading, It Is Lawful to Sell a Thing at a Higher Price Than What Was Paid for It?
 
-Objection 1: It would seem that it is not lawful, in trading, to sell a thing for a higher price than we paid for it. For Chrysostom [*Hom. xxxviii in the Opus Imperfectum, falsely ascribed to St. John Chrysostom] says on Matt. 21:12: "He that buys a thing in order that he may sell it, entire and unchanged, at a profit, is the trader who is cast out of God's temple." Cassiodorus speaks in the same sense in his commentary on Ps. 70:15, "Because I have not known learning, or trading" according to another version [*The Septuagint]: "What is trade," says he, "but buying at a cheap price with the purpose of retailing at a higher price?" and he adds: "Such were the tradesmen whom Our Lord cast out of the temple." Now no man is cast out of the temple except for a sin. Therefore such like trading is sinful.
+Objection 1: It would seem that it is not lawful, in trading, to sell a thing for a higher price than we paid for it. For Chrysostom [*Hom. xxxviii in the Opus Imperfectum, falsely ascribed to St. John
+Chrysostom] says on Matt. 21:12: "He that buys a thing in order that he may sell it, entire and unchanged, at a profit, is the trader who is cast out of God's temple." Cassiodorus speaks in the same sense in his commentary on Ps. 70:15, "Because I have not known learning, or trading" according to another version [*The Septuagint]: "What is trade," says he, "but buying at a cheap price with the purpose of retailing at a higher price?" and he adds: "Such were the tradesmen whom Our Lord cast out of the temple." Now no man is cast out of the temple except for a sin. Therefore such like trading is sinful.
 
 Obj. 2: Further, it is contrary to justice to sell goods at a higher price than their worth, or to buy them for less than their value, as shown above (A. 1). Now if you sell a thing for a higher price than you paid for it, you must either have bought it for less than its value, or sell it for more than its value. Therefore this cannot be done without sin.
 
@@ -11883,7 +12103,8 @@ Nevertheless it is lawful for clerics to engage in the first mentioned kind of e
 
 QUESTION 78
 
-OF THE SIN OF USURY (In Four Articles)
+OF THE SIN OF USURY
+(In Four Articles)
 
 We must now consider the sin of usury, which is committed in loans: and under this head there are four points of inquiry:
 
@@ -11930,7 +12151,8 @@ Reply Obj. 2: The Jews were forbidden to take usury from their brethren, i.e. fr
 Where we find it promised to them as a reward, "Thou shalt fenerate to many nations," etc., fenerating is to be taken in a broad sense for lending, as in Ecclus. 29:10, where we read: "Many have refused to fenerate, not out of wickedness," i.e. they would not lend.
 Accordingly the Jews are promised in reward an abundance of wealth, so that they would be able to lend to others.
 
-Reply Obj. 3: Human laws leave certain things unpunished, on account of the condition of those who are imperfect, and who would be deprived of many advantages, if all sins were strictly forbidden and punishments appointed for them. Wherefore human law has permitted usury, not that it looks upon usury as harmonizing with justice, but lest the advantage of many should be hindered. Hence it is that in civil law [*Inst. II, iv, de Usufructu] it is stated that "those things according to natural reason and civil law which are consumed by being used, do not admit of usufruct," and that "the senate did not (nor could it) appoint a usufruct to such things, but established a quasi-usufruct," namely by permitting usury. Moreover the Philosopher, led by natural reason, says (Polit. i, 3) that "to make money by usury is exceedingly unnatural."
+Reply Obj. 3: Human laws leave certain things unpunished, on account of the condition of those who are imperfect, and who would be deprived of many advantages, if all sins were strictly forbidden and punishments appointed for them. Wherefore human law has permitted usury, not that it looks upon usury as harmonizing with justice, but lest the advantage of many should be hindered. Hence it is that in civil law [*Inst. II, iv, de Usufructu] it is stated that "those things according to natural reason and civil law which are consumed by being used, do not admit of usufruct," and that "the senate did not (nor could it) appoint a usufruct to such things, but established a quasi-usufruct," namely by permitting usury. Moreover the
+Philosopher, led by natural reason, says (Polit. i, 3) that "to make money by usury is exceedingly unnatural."
 
 Reply Obj. 4: A man is not always bound to lend, and for this reason it is placed among the counsels. Yet it is a matter of precept not to seek profit by lending: although it may be called a matter of counsel in comparison with the maxims of the Pharisees, who deemed some kinds of usury to be lawful, just as love of one's enemies is a matter of counsel. Or again, He speaks here not of the hope of usurious gain, but of the hope which is put in man. For we ought not to lend or do any good deed through hope in man, but only through hope in God.
 
@@ -12032,7 +12254,8 @@ Reply Obj. 3: If one were to entrust one's money to a usurer lacking other means
 
 QUESTION 79
 
-OF THE QUASI-INTEGRAL PARTS OF JUSTICE (In Four Articles)
+OF THE QUASI-INTEGRAL PARTS OF JUSTICE
+(In Four Articles)
 
 We must now consider the quasi-integral parts of justice, which are _to do good,_ and _to decline from evil,_ and the opposite vices.
 Under this head there are four points of inquiry:
@@ -12065,7 +12288,8 @@ Now these two are said to be quasi-integral parts of general or of special justi
 
 Reply Obj. 1: Good and evil are here considered under a special aspect, by which they are appropriated to justice. The reason why these two are reckoned parts of justice under a special aspect of good and evil, while they are not reckoned parts of any other moral virtue, is that the other moral virtues are concerned with the passions wherein to do good is to observe the mean, which is the same as to avoid the extremes as evils: so that doing good and avoiding evil come to the same, with regard to the other virtues. On the other hand justice is concerned with operations and external things, wherein to establish equality is one thing, and not to disturb the equality established is another.
 
-Reply Obj. 2: To decline from evil, considered as a part of justice, does not denote a pure negation, viz. "not to do evil"; for this does not deserve the palm, but only avoids the punishment. But it implies a movement of the will in repudiating evil, as the very term "decline" shows. This is meritorious; especially when a person resists against an instigation to do evil.
+Reply Obj. 2: To decline from evil, considered as a part of justice, does not denote a pure negation, viz. "not to do evil"; for this does not deserve the palm, but only avoids the punishment. But it implies a movement of the will in repudiating evil, as the very term
+"decline" shows. This is meritorious; especially when a person resists against an instigation to do evil.
 
 Reply Obj. 3: Doing good is the completive act of justice, and the principal part, so to speak, thereof. Declining from evil is a more imperfect act, and a secondary part of that virtue. Hence it is a material part, so to speak, thereof, and a necessary condition of the formal and completive part. _______________________
 
@@ -12076,7 +12300,8 @@ Whether Transgression Is a Special Sin?
 Objection 1: It would seem that transgression is not a special sin.
 For no species is included in the definition of its genus. Now transgression is included in the definition of sin; because Ambrose says (De Parad. viii) that sin is "a transgression of the Divine law." Therefore transgression is not a species of sin.
 
-Obj. 2: Further, no species is more comprehensive than its genus. But transgression is more comprehensive than sin, because sin is a "word, deed or desire against the law of God," according to Augustine (Contra Faust. xxii, 27), while transgression is also against nature, or custom. Therefore transgression is not a species of sin.
+Obj. 2: Further, no species is more comprehensive than its genus. But transgression is more comprehensive than sin, because sin is a "word, deed or desire against the law of God," according to Augustine
+(Contra Faust. xxii, 27), while transgression is also against nature, or custom. Therefore transgression is not a species of sin.
 
 Obj. 3: Further, no species contains all the parts into which its genus is divided. Now the sin of transgression extends to all the capital vices, as well as to sins of thought, word and deed.
 Therefore transgression is not a special sin.
@@ -12124,7 +12349,8 @@ Nom. iv]. Wherefore the merit of justice requires an act, whereas an omission do
 
 FOURTH ARTICLE [II-II, Q. 79, Art. 4]
 
-Whether a Sin of Omission Is More Grievous Than a Sin of Transgression?
+Whether a Sin of Omission Is More Grievous Than a Sin of
+Transgression?
 
 Objection 1: It would seem that a sin of omission is more grievous than a sin of transgression. For _delictum_ would seem to signify the same as _derelictum_ [*Augustine, QQ. in Levit., qu. xx], and therefore is seemingly the same as an omission. But _delictum_ denotes a more grievous offence than transgression, because it deserves more expiation as appears from Lev. 5. Therefore the sin of omission is more grievous than the sin of transgression.
 
@@ -12148,7 +12374,8 @@ Reply Obj. 4: To the sin of transgression there correspond both the pain of loss
 
 QUESTION 80
 
-OF THE POTENTIAL PARTS OF JUSTICE (In One Article)
+OF THE POTENTIAL PARTS OF JUSTICE
+(In One Article)
 
 We must now consider the potential parts of justice, namely the virtues annexed thereto; under which head there are two points of consideration:
 
@@ -12168,7 +12395,8 @@ Therefore it should not be reckoned among the virtues annexed to justice.
 Obj. 2: Further, Macrobius (Super Somn. Scip. i, 8) reckons seven, viz. "innocence, friendship, concord, piety, religion, affection, humanity," several of which are omitted by Tully. Therefore the virtues annexed to justice would seem to be insufficiently enumerated.
 
 Obj. 3: Further, others reckon five parts of justice, viz.
-"obedience" in respect of one's superiors, "discipline" with regard to inferiors, "equity" as regards equals, "fidelity" and "truthfulness" towards all; and of these "truthfulness" alone is mentioned by Tully. Therefore he would seem to have enumerated insufficiently the virtues annexed to justice.
+"obedience" in respect of one's superiors, "discipline" with regard to inferiors, "equity" as regards equals, "fidelity" and
+"truthfulness" towards all; and of these "truthfulness" alone is mentioned by Tully. Therefore he would seem to have enumerated insufficiently the virtues annexed to justice.
 
 Obj. 4: Further, the peripatetic Andronicus [*De Affectibus] reckons nine parts annexed to justice viz. "liberality, kindliness, revenge, commonsense, [*_eugnomosyne_] piety, gratitude, holiness, just exchange" and "just lawgiving"; and of all these it is evident that Tully mentions none but "revenge." Therefore he would appear to have made an incomplete enumeration.
 
@@ -12190,7 +12418,8 @@ Reply Obj. 1: The revenge taken by authority of a public power, in accordance wi
 
 Reply Obj. 2: Macrobius appears to have considered the two integral parts of justice, namely, _declining from evil,_ to which _innocence_ belongs, and _doing good,_ to which the six others belong. Of these, two would seem to regard relations between equals, namely, _friendship_ in the external conduct and _concord_ internally; two regard our relations toward superiors, namely, _piety_ to parents, and _religion_ to God; while two regard our relations towards inferiors, namely, _condescension,_ in so far as their good pleases us, and _humanity,_ whereby we help them in their needs. For Isidore says (Etym. x) that a man is said to be "humane, through having a feeling of love and pity towards men: this gives its name to humanity whereby we uphold one another." In this sense _friendship_ is understood as directing our external conduct towards others, from which point of view the Philosopher treats of it in _Ethic._ iv, 6. _Friendship_ may also be taken as regarding properly the affections, and as the Philosopher describes it in _Ethic._ viii and ix. In this sense three things pertain to friendship, namely, _benevolence_ which is here called _affection_; _concord,_ and _beneficence_ which is here called _humanity._ These three, however, are omitted by Tully, because, as stated above, they have little of the nature of a due.
 
-Reply Obj. 3: _Obedience_ is included in observance, which Tully mentions, because both reverential honor and obedience are due to persons who excel. "Faithfulness whereby a man's acts agree with his words" [*Cicero, De Repub. iv, De Offic. i, 7], is contained in _truthfulness_ as to the observance of one's promises: yet _truthfulness_ covers a wider ground, as we shall state further on (Q. 109, AA. 1, 3). _Discipline_ is not due as a necessary duty, because one is under no obligation to an inferior as such, although a superior may be under an obligation to watch over his inferiors, according to Matt. 24:45, "A faithful and wise servant, whom his lord hath appointed over his family": and for this reason it is omitted by Tully. It may, however, be included in humanity mentioned by Macrobius; and equity under _epieikeia_ or under _friendship._
+Reply Obj. 3: _Obedience_ is included in observance, which Tully mentions, because both reverential honor and obedience are due to persons who excel. "Faithfulness whereby a man's acts agree with his words" [*Cicero, De Repub. iv, De Offic. i, 7], is contained in _truthfulness_ as to the observance of one's promises: yet _truthfulness_ covers a wider ground, as we shall state further on (Q. 109, AA. 1, 3). _Discipline_ is not due as a necessary duty, because one is under no obligation to an inferior as such, although a superior may be under an obligation to watch over his inferiors, according to Matt. 24:45, "A faithful and wise servant, whom his lord hath appointed over his family": and for this reason it is omitted by Tully. It may, however, be included in humanity mentioned by
+Macrobius; and equity under _epieikeia_ or under _friendship._
 
 Reply Obj. 4: This enumeration contains some belonging to true justice. To particular justice belongs _justice of exchange,_ which he describes as "the habit of observing equality in commutations." To legal justice, as regards things to be observed by all, he ascribes _legislative justice,_ which he describes as "the science of political commutations relating to the community." As regards things which have to be done in particular cases beside the general laws, he mentions _common sense_ or _good judgment,_* which is our guide in such like matters, as stated above (Q. 51, A. 4) in the treatise on prudence: wherefore he says that it is a "voluntary justification," because by his own free will man observes what is just according to his judgment and not according to the written law. [*St. Thomas indicates the Greek derivation: _eugnomosyne_ quasi 'bona _gnome_.']
 These two are ascribed to prudence as their director, and to justice as their executor. _Eusebeia_ (piety) means _good worship_ and consequently is the same as religion, wherefore he says that it is the science of "the service of God" (he speaks after the manner of Socrates who said that 'all the virtues are sciences') [*Aristotle, _Ethic._ vi, 13]: and _holiness_ comes to the same, as we shall state further on (Q. 81, A. 8). _Eucharistia_ (gratitude) means "good thanksgiving," and is mentioned by Macrobius: wherefore Isidore says (Etym. x) that "a kind man is one who is ready of his own accord to do good, and is of gentle speech": and Andronicus too says that "kindliness is a habit of voluntary beneficence." _Liberality_ would seem to pertain to _humanity._
@@ -12199,7 +12428,8 @@ Reply Obj. 5: _Epieikeia_ is annexed, not to particular but to legal justice, an
 
 QUESTION 81
 
-OF RELIGION (In Eight Articles)
+OF RELIGION
+(In Eight Articles)
 
 We must now consider each of the foregoing virtues, in so far as our present scope demands. We shall consider (1) religion, (2) piety, (3) observance, (4) gratitude, (5) revenge, (6) truth, (7) friendship, (8) liberality, (9) _epieikeia_. Of the other virtues that have been mentioned we have spoken partly in the treatise on charity, viz. of concord and the like, and partly in this treatise on justice, for instance, of right commutations and of innocence. Of legislative justice we spoke in the treatise on prudence.
 
@@ -12233,7 +12463,8 @@ Now "to visit the fatherless and widows" indicates an order between oneself and 
 
 Obj. 2: Further, Augustine says (De Civ. Dei x, 1) that "since in speaking Latin not only unlettered but even most cultured persons ere wont to speak of religion as being exhibited, to our human kindred and relations as also to those who are linked with us by any kind of tie, that term does not escape ambiguity when it is a question of Divine worship, so that we be able to say without hesitation that religion is nothing else but the worship of God." Therefore religion signifies a relation not only to God but also to our kindred.
 
-Obj. 3: Further, seemingly _latria_ pertains to religion. Now "_latria_ signifies servitude," as Augustine states (De Civ. Dei x, 1). And we are bound to serve not only God, but also our neighbor, according to Gal. 5:13, "By charity of the spirit serve one another."
+Obj. 3: Further, seemingly _latria_ pertains to religion. Now
+"_latria_ signifies servitude," as Augustine states (De Civ. Dei x, 1). And we are bound to serve not only God, but also our neighbor, according to Gal. 5:13, "By charity of the spirit serve one another."
 Therefore religion includes a relation to one's neighbor also.
 
 Obj. 4: Further, worship belongs to religion. Now man is said to worship not only God, but also his neighbor, according to the saying of Cato [*Dionysius Cato, Breves Sententiae], "Worship thy parents."
@@ -12288,7 +12519,8 @@ Obj. 2: Further, of one virtue there is seemingly one act, since habits are dist
 Obj. 3: Further, adoration belongs to religion. Now adoration is paid to images under one aspect, and under another aspect to God Himself.
 Since, then, a difference of aspect distinguishes virtues, it would seem that religion is not one virtue.
 
-_On the contrary,_ It is written (Eph. 4:5): "One God [Vulg.: 'Lord'], one faith." Now true religion professes faith in one God.
+_On the contrary,_ It is written (Eph. 4:5): "One God [Vulg.:
+'Lord'], one faith." Now true religion professes faith in one God.
 Therefore religion is one virtue.
 
 _I answer that,_ As stated above (I-II, Q. 54, A. 2, ad 1), habits are differentiated according to a different aspect of the object. Now it belongs to religion to show reverence to one God under one aspect, namely, as the first principle of the creation and government of things. Wherefore He Himself says (Malach. 1:6): "If . . . I be a father, where is My honor?" For it belongs to a father to beget and to govern. Therefore it is evident that religion is one virtue.
@@ -12414,7 +12646,8 @@ Reply Obj. 3: Sanctity differs from religion as explained above, not really but 
 
 QUESTION 82
 
-OF DEVOTION (In Four Articles)
+OF DEVOTION
+(In Four Articles)
 
 We must now consider the acts of religion. First, we shall consider the interior acts, which, as stated above, are its principal acts; secondly, we shall consider its exterior acts, which are secondary.
 The interior acts of religion are seemingly devotion and prayer.
@@ -12459,7 +12692,8 @@ SECOND ARTICLE [II-II, Q. 82, Art. 2]
 Whether Devotion Is an Act of Religion?
 
 Objection 1: It would seem that devotion is not an act of religion.
-Devotion, as stated above (A. 1), consists in giving oneself up to God. But this is done chiefly by charity, since according to Dionysius (Div. Nom. iv) "the Divine love produces ecstasy, for it takes the lover away from himself and gives him to the beloved."
+Devotion, as stated above (A. 1), consists in giving oneself up to God. But this is done chiefly by charity, since according to
+Dionysius (Div. Nom. iv) "the Divine love produces ecstasy, for it takes the lover away from himself and gives him to the beloved."
 Therefore devotion is an act of charity rather than of religion.
 
 Obj. 2: Further, charity precedes religion; and devotion seems to precede charity; since, in the Scriptures, charity is represented by fire, while devotion is signified by fatness which is the material of fire [*Cant. 8:6; Ps. 52:6]. Therefore devotion is not an act of religion.
@@ -12581,7 +12815,8 @@ is evident that prayer, as we speak of it now, is an act of reason.
 
 Reply Obj. 1: The Lord is said to hear the desire of the poor, either because desire is the cause of their petition, since a petition is like the interpreter of a desire, or in order to show how speedily they are heard, since no sooner do the poor desire something than God hears them before they put up a prayer, according to the saying of Isa. 65:24, "And it shall come to pass, that before they call, I will hear."
 
-Reply Obj. 2: As stated above (I, Q. 82, A. 4; I-II, Q. 9, A. 1, ad 3), the will moves the reason to its end: wherefore nothing hinders the act of reason, under the motion of the will, from tending to an end such as charity which is union with God. Now prayer tends to God through being moved by the will of charity, as it were, and this in two ways. First, on the part of the object of our petition, because when we pray we ought principally to ask to be united to God, according to Ps. 26:4, "One thing I have asked of the Lord, this will I seek after, that I may dwell in the house of the Lord all the days of my life." Secondly, on the part of the petitioner, who ought to approach the person whom he petitions, either locally, as when he petitions a man, or mentally, as when he petitions God. Hence Dionysius says (Div. Nom. iii) that "when we call upon God in our prayers, we unveil our mind in His presence": and in the same sense Damascene says (De Fide Orth. iii, 24) that "prayer is the raising up of the mind to God."
+Reply Obj. 2: As stated above (I, Q. 82, A. 4; I-II, Q. 9, A. 1, ad 3), the will moves the reason to its end: wherefore nothing hinders the act of reason, under the motion of the will, from tending to an end such as charity which is union with God. Now prayer tends to God through being moved by the will of charity, as it were, and this in two ways. First, on the part of the object of our petition, because when we pray we ought principally to ask to be united to God, according to Ps. 26:4, "One thing I have asked of the Lord, this will I seek after, that I may dwell in the house of the Lord all the days of my life." Secondly, on the part of the petitioner, who ought to approach the person whom he petitions, either locally, as when he petitions a man, or mentally, as when he petitions God. Hence
+Dionysius says (Div. Nom. iii) that "when we call upon God in our prayers, we unveil our mind in His presence": and in the same sense Damascene says (De Fide Orth. iii, 24) that "prayer is the raising up of the mind to God."
 
 Reply Obj. 3: These three acts belong to the speculative reason, but to the practical reason it belongs in addition to cause something by way of command or of petition, as stated above. _______________________
 
@@ -12609,7 +12844,8 @@ Reply Obj. 1: We need to pray to God, not in order to make known to Him our need
 
 Reply Obj. 2: As stated above, our motive in praying is, not that we may change the Divine disposition, but that, by our prayers, we may obtain what God has appointed.
 
-Reply Obj. 3: God bestows many things on us out of His liberality, even without our asking for them: but that He wishes to bestow certain things on us at our asking, is for the sake of our good, namely, that we may acquire confidence in having recourse to God, and that we may recognize in Him the Author of our goods. Hence Chrysostom says [*Implicitly (Hom. ii, de Orat.; Hom. xxx in Genes.;
+Reply Obj. 3: God bestows many things on us out of His liberality, even without our asking for them: but that He wishes to bestow certain things on us at our asking, is for the sake of our good, namely, that we may acquire confidence in having recourse to God, and that we may recognize in Him the Author of our goods. Hence
+Chrysostom says [*Implicitly (Hom. ii, de Orat.; Hom. xxx in Genes.;
 Cf. Caten. Aur. on Luke 18)]: "Think what happiness is granted thee, what honor bestowed on thee, when thou conversest with God in prayer, when thou talkest with Christ, when thou askest what thou wilt, whatever thou desirest." _______________________
 
 THIRD ARTICLE [II-II, Q. 83, Art. 3]
@@ -12695,7 +12931,8 @@ Therefore we should not ask God for them in our prayers.
 _On the contrary,_ It is written (Prov. 30:8): "Give me only the necessaries of life."
 
 _I answer that,_ As Augustine says (ad Probam, de orando Deum, Ep. cxxx, 12): "It is lawful to pray for what it is lawful to desire."
-Now it is lawful to desire temporal things, not indeed principally, by placing our end therein, but as helps whereby we are assisted in tending towards beatitude, in so far, to wit, as they are the means of supporting the life of the body, and are of service to us as instruments in performing acts of virtue, as also the Philosopher states (Ethic. i, 8). Augustine too says the same to Proba (ad Probam, de orando Deum, Ep. cxxx, 6, 7) when he states that "it is not unbecoming for anyone to desire enough for a livelihood, and no more; for this sufficiency is desired, not for its own sake, but for the welfare of the body, or that we should desire to be clothed in a way befitting one's station, so as not to be out of keeping with those among whom we have to live. Accordingly we ought to pray that we may keep these things if we have them, and if we have them not, that we may gain possession of them."
+Now it is lawful to desire temporal things, not indeed principally, by placing our end therein, but as helps whereby we are assisted in tending towards beatitude, in so far, to wit, as they are the means of supporting the life of the body, and are of service to us as instruments in performing acts of virtue, as also the Philosopher states (Ethic. i, 8). Augustine too says the same to Proba (ad
+Probam, de orando Deum, Ep. cxxx, 6, 7) when he states that "it is not unbecoming for anyone to desire enough for a livelihood, and no more; for this sufficiency is desired, not for its own sake, but for the welfare of the body, or that we should desire to be clothed in a way befitting one's station, so as not to be out of keeping with those among whom we have to live. Accordingly we ought to pray that we may keep these things if we have them, and if we have them not, that we may gain possession of them."
 
 Reply Obj. 1: We should seek temporal things not in the first but in the second place. Hence Augustine says (De Serm. Dom. in Monte ii, 16): "When He says that this" (i.e. the kingdom of God) "is to be sought first, He implies that the other" (i.e. temporal goods) "is to be sought afterwards, not in time but in importance, this as being our good, the other as our need."
 
@@ -12718,7 +12955,8 @@ Obj. 3: Further, we are forbidden to pray for others, if they are wicked, accord
 _On the contrary,_ It is written (James 5:16): "Pray one for another, that you may be saved."
 
 _I answer that,_ As stated above (A. 6), when we pray we ought to ask for what we ought to desire. Now we ought to desire good things not only for ourselves, but also for others: for this is essential to the love which we owe to our neighbor, as stated above (Q. 25, AA. 1, 12;
-Q. 27, A. 2; Q. 31, A. 1). Therefore charity requires us to pray for others. Hence Chrysostom says (Hom. xiv in Matth.) [*Opus Imperfectum, falsely ascribed to St. John Chrysostom]: "Necessity binds us to pray for ourselves, fraternal charity urges us to pray for others: and the prayer that fraternal charity proffers is sweeter to God than that which is the outcome of necessity."
+Q. 27, A. 2; Q. 31, A. 1). Therefore charity requires us to pray for others. Hence Chrysostom says (Hom. xiv in Matth.) [*Opus
+Imperfectum, falsely ascribed to St. John Chrysostom]: "Necessity binds us to pray for ourselves, fraternal charity urges us to pray for others: and the prayer that fraternal charity proffers is sweeter to God than that which is the outcome of necessity."
 
 Reply Obj. 1: As Cyprian says (De orat. Dom.), "We say 'Our Father' and not 'My Father,' 'Give us' and not 'Give me,' because the Master of unity did not wish us to pray privately, that is for ourselves alone, for He wished each one to pray for all, even as He Himself bore all in one."
 
@@ -12757,7 +12995,8 @@ Reply Obj. 3: It is lawful to attack one's enemies, that they may be restrained 
 
 NINTH ARTICLE [II-II, Q. 83, Art. 9]
 
-Whether the Seven Petitions of the Lord's Prayer Are Fittingly Assigned?
+Whether the Seven Petitions of the Lord's Prayer Are Fittingly
+Assigned?
 
 Objection 1: It would seem that the seven petitions of the Lord's Prayer are not fittingly assigned. It is useless to ask for that to be hallowed which is always holy. But the name of God is always holy, according to Luke 1:49, "Holy is His name." Again, His kingdom is everlasting, according to Ps. 144:13, "Thy kingdom is a kingdom of all ages." Again, God's will is always fulfilled, according to Isa 46:10, "All My will shall be done." Therefore it is useless to ask for "the name of God to be hallowed," for "His kingdom to come," and for "His will to be done."
 
@@ -12878,7 +13117,8 @@ Whether Attention Is a Necessary Condition of Prayer?
 
 Objection 1: It would seem that attention is a necessary condition of prayer. It is written (John 4:24): "God is a spirit, and they that adore Him must adore Him in spirit and in truth." But prayer is not in spirit unless it be attentive. Therefore attention is a necessary condition of prayer.
 
-Obj. 2: Further, prayer is "the ascent of the mind to God" [*Damascene, De Fide Orth. iii, 24]. But the mind does not ascend to God if the prayer is inattentive. Therefore attention is a necessary condition of prayer.
+Obj. 2: Further, prayer is "the ascent of the mind to God"
+[*Damascene, De Fide Orth. iii, 24]. But the mind does not ascend to God if the prayer is inattentive. Therefore attention is a necessary condition of prayer.
 
 Obj. 3: Further, it is a necessary condition of prayer that it should be altogether sinless. Now if a man allows his mind to wander while praying he is not free of sin, for he seems to make light of God; even as if he were to speak to another man without attending to what he was saying. Hence Basil says [*De Constit. Monach. i] that the "Divine assistance is to be implored, not lightly, nor with a mind wandering hither and thither: because he that prays thus not only will not obtain what he asks, nay rather will he provoke God to anger." Therefore it would seem a necessary condition of prayer that it should be attentive.
 
@@ -12967,7 +13207,8 @@ Reply Obj. 1: As Augustine states (Tract. xliv super Joan.), these words were sp
 
 Reply Obj. 2: There can be no godliness in the sinner's prayer as though his prayer were quickened by a habit of virtue: and yet his prayer may be godly in so far as he asks for something pertaining to godliness. Even so a man who has not the habit of justice is able to will something just, as stated above (Q. 59, A. 2). And though his prayer is not meritorious, it can be impetrative, because merit depends on justice, whereas impetration rests on grace.
 
-Reply Obj. 3: As stated above (A. 7, ad 1) the Lord's Prayer is pronounced in the common person of the whole Church: and so if anyone say the Lord's Prayer while unwilling to forgive his neighbor's trespasses, he lies not, although his words do not apply to him personally: for they are true as referred to the person of the Church, from which he is excluded by merit, and consequently he is deprived of the fruit of his prayer. Sometimes, however, a sinner is prepared to forgive those who have trespassed against him, wherefore his prayers are heard, according to Ecclus. 28:2, "Forgive thy neighbor if he hath hurt thee, and then shall thy sins be forgiven to thee when thou prayest." _______________________
+Reply Obj. 3: As stated above (A. 7, ad 1) the Lord's Prayer is pronounced in the common person of the whole Church: and so if anyone say the Lord's Prayer while unwilling to forgive his neighbor's trespasses, he lies not, although his words do not apply to him personally: for they are true as referred to the person of the
+Church, from which he is excluded by merit, and consequently he is deprived of the fruit of his prayer. Sometimes, however, a sinner is prepared to forgive those who have trespassed against him, wherefore his prayers are heard, according to Ecclus. 28:2, "Forgive thy neighbor if he hath hurt thee, and then shall thy sins be forgiven to thee when thou prayest." _______________________
 
 SEVENTEENTH ARTICLE [II-II, Q. 83, Art. 17]
 
@@ -12982,7 +13223,8 @@ Obj. 3: Further, thanksgivings regard the past, while the others regard the futu
 
 _On the contrary,_ suffices the authority of the Apostle (1 Tim. 2:1).
 
-_I answer that,_ Three conditions are requisite for prayer. First, that the person who prays should approach God Whom he prays: this is signified in the word "prayer," because prayer is "the raising up of one's mind to God." The second is that there should be a petition, and this is signified in the word "intercession." In this case sometimes one asks for something definite, and then some say it is "intercession" properly so called, or we may ask for some thing indefinitely, for instance to be helped by God, or we may simply indicate a fact, as in John 11:3, "Behold, he whom Thou lovest is sick," and then they call it "insinuation." The third condition is the reason for impetrating what we ask for: and this either on the part of God, or on the part of the person who asks. The reason of impetration on the part of God is His sanctity, on account of which we ask to be heard, according to Dan. 9:17, 18, "For Thy own sake, incline, O God, Thy ear"; and to this pertains "supplication" (_obsecratio_) which means a pleading through sacred things, as when we say, "Through Thy nativity, deliver us, O Lord." The reason for impetration on the part of the person who asks is "thanksgiving"; since "through giving thanks for benefits received we merit to receive yet greater benefits," as we say in the collect [*Ember Friday in September and Postcommunion of the common of a Confessor Bishop]. Hence a gloss on 1 Tim. 2:1 says that "in the Mass, the consecration is preceded by supplication," in which certain sacred things are called to mind; that "prayers are in the consecration itself," in which especially the mind should be raised up to God; and that "intercessions are in the petitions that follow, and thanksgivings at the end."
+_I answer that,_ Three conditions are requisite for prayer. First, that the person who prays should approach God Whom he prays: this is signified in the word "prayer," because prayer is "the raising up of one's mind to God." The second is that there should be a petition, and this is signified in the word "intercession." In this case sometimes one asks for something definite, and then some say it is "intercession" properly so called, or we may ask for some thing indefinitely, for instance to be helped by God, or we may simply indicate a fact, as in John 11:3, "Behold, he whom Thou lovest is sick," and then they call it "insinuation." The third condition is the reason for impetrating what we ask for: and this either on the part of God, or on the part of the person who asks. The reason of impetration on the part of God is His sanctity, on account of which we ask to be heard, according to Dan. 9:17, 18, "For Thy own sake, incline, O God, Thy ear"; and to this pertains "supplication"
+(_obsecratio_) which means a pleading through sacred things, as when we say, "Through Thy nativity, deliver us, O Lord." The reason for impetration on the part of the person who asks is "thanksgiving"; since "through giving thanks for benefits received we merit to receive yet greater benefits," as we say in the collect [*Ember Friday in September and Postcommunion of the common of a Confessor Bishop]. Hence a gloss on 1 Tim. 2:1 says that "in the Mass, the consecration is preceded by supplication," in which certain sacred things are called to mind; that "prayers are in the consecration itself," in which especially the mind should be raised up to God; and that "intercessions are in the petitions that follow, and thanksgivings at the end."
 
 We may notice these four things in several of the Church's collects.
 Thus in the collect of Trinity Sunday the words, "Almighty eternal God" belong to the offering up of prayer to God; the words, "Who hast given to Thy servants," etc. belong to thanksgiving; the words, "grant, we beseech Thee," belong to intercession; and the words at the end, "Through Our Lord," etc. belong to supplication.
@@ -13031,7 +13273,10 @@ Again with the reverence due to an excellent creature Abraham adored the angels,
 
 Reply Obj. 2: Every Divine excellency is included in His majesty: to which it pertains that we should be made happy in Him as in the sovereign good.
 
-Reply Obj. 3: Since there is one excellence of the three Divine Persons, one honor and reverence is due to them and consequently one adoration. It is to represent this that where it is related (Gen. 18:2) that three men appeared to Abraham, we are told that he addressed one, saying: "Lord, if I have found favor in thy sight," etc. The triple genuflection represents the Trinity of Persons, not a difference of adoration. _______________________
+Reply Obj. 3: Since there is one excellence of the three
+Divine Persons, one honor and reverence is due to them and consequently one adoration. It is to represent this that where it is related (Gen. 18:2) that three men appeared to Abraham, we are told that he addressed one, saying: "Lord, if I have found favor in thy sight," etc. The triple genuflection represents the Trinity of
+Persons, not a difference of adoration.
+_______________________
 
 SECOND ARTICLE [II-II, Q. 84, Art. 2]
 
@@ -13078,7 +13323,8 @@ Reply Obj. 3: There is a certain fittingness in adoring towards the east. First,
 
 QUESTION 85
 
-OF SACRIFICE (In Four Articles)
+OF SACRIFICE
+(In Four Articles)
 
 In due sequence we must consider those acts whereby external things are offered to God. These give rise to a twofold consideration:
 (1) Of things given to God by the faithful; (2) Of vows, whereby something is promised to Him.
@@ -13102,7 +13348,8 @@ Objection 1: It would seem that offering a sacrifice to God is not of the natura
 
 Obj. 2: Further, things that are of the natural law were observed by all just men. Yet we do not read that Isaac offered sacrifice; nor that Adam did so, of whom nevertheless it is written (Wis. 10:2) that wisdom "brought him out of his sin." Therefore the offering of sacrifice is not of the natural law.
 
-Obj. 3: Further, Augustine says (De Civ. Dei x, 5, 19) that sacrifices are offered in signification of something. Now words which are chief among signs, as he again says (De Doctr. Christ. ii, 3), "signify, not by nature but by convention," according to the Philosopher (Peri Herm. i, 2). Therefore sacrifices are not of the natural law.
+Obj. 3: Further, Augustine says (De Civ. Dei x, 5, 19) that sacrifices are offered in signification of something. Now words which are chief among signs, as he again says (De Doctr. Christ. ii, 3), "signify, not by nature but by convention," according to the
+Philosopher (Peri Herm. i, 2). Therefore sacrifices are not of the natural law.
 
 _On the contrary,_ At all times and among all nations there has always been the offering of sacrifices. Now that which is observed by all is seemingly natural. Therefore the offering of sacrifices is of the natural law.
 
@@ -13184,7 +13431,8 @@ Reply Obj. 3: The priests offer those sacrifices which are specially directed to
 
 QUESTION 86
 
-OF OBLATIONS AND FIRST-FRUITS (In Four Articles)
+OF OBLATIONS AND FIRST-FRUITS
+(In Four Articles)
 
 We must next consider oblations and first-fruits. Under this head there are four points of inquiry:
 
@@ -13210,7 +13458,8 @@ Obj. 3: Further, if anyone is bound to give a certain thing to the Church, and f
 
 _On the contrary,_ Gregory says [*Gregory VII; Concil. Roman. v, can. xii]: "Let every Christian take care that he offer something to God at the celebration of Mass."
 
-_I answer that,_ As stated above (Q. 85, A. 3, ad 3), the term "oblation" is common to all things offered for the Divine worship, so that if a thing be offered to be destroyed in worship of God, as though it were being made into something holy, it is both an oblation and a sacrifice. Wherefore it is written (Ex. 29:18): "Thou shalt offer the whole ram for a burnt-offering upon the altar; it is an oblation to the Lord, a most sweet savor of the victim of the Lord"; and (Lev. 2:1): "When anyone shall offer an oblation of sacrifice to the Lord, his offering shall be of fine flour." If, on the other hand, it be offered with a view to its remaining entire and being deputed to the worship of God or to the use of His ministers, it will be an oblation and not a sacrifice. Accordingly it is essential to oblations of this kind that they be offered voluntarily, according to Ex. 25:2, of "every man that offereth of his own accord you shall take them." Nevertheless it may happen in four ways that one is bound to make oblations. First, on account of a previous agreement: as when a person is granted a portion of Church land, that he may make certain oblations at fixed times, although this has the character of rent. Secondly, by reason of a previous assignment or promise; as when a man offers a gift among the living, or by will bequeaths to the Church something whether movable or immovable to be delivered at some future time. Thirdly, on account of the need of the Church, for instance if her ministers were without means of support. Fourthly, on account of custom; for the faithful are bound at certain solemn feasts to make certain customary oblations. In the last two cases, however, the oblation remains voluntary, as regards, to wit, the quantity or kind of the thing offered.
+_I answer that,_ As stated above (Q. 85, A. 3, ad 3), the term
+"oblation" is common to all things offered for the Divine worship, so that if a thing be offered to be destroyed in worship of God, as though it were being made into something holy, it is both an oblation and a sacrifice. Wherefore it is written (Ex. 29:18): "Thou shalt offer the whole ram for a burnt-offering upon the altar; it is an oblation to the Lord, a most sweet savor of the victim of the Lord"; and (Lev. 2:1): "When anyone shall offer an oblation of sacrifice to the Lord, his offering shall be of fine flour." If, on the other hand, it be offered with a view to its remaining entire and being deputed to the worship of God or to the use of His ministers, it will be an oblation and not a sacrifice. Accordingly it is essential to oblations of this kind that they be offered voluntarily, according to Ex. 25:2, of "every man that offereth of his own accord you shall take them." Nevertheless it may happen in four ways that one is bound to make oblations. First, on account of a previous agreement: as when a person is granted a portion of Church land, that he may make certain oblations at fixed times, although this has the character of rent. Secondly, by reason of a previous assignment or promise; as when a man offers a gift among the living, or by will bequeaths to the Church something whether movable or immovable to be delivered at some future time. Thirdly, on account of the need of the Church, for instance if her ministers were without means of support. Fourthly, on account of custom; for the faithful are bound at certain solemn feasts to make certain customary oblations. In the last two cases, however, the oblation remains voluntary, as regards, to wit, the quantity or kind of the thing offered.
 
 Reply Obj. 1: Under the New Law men are not bound to make oblations on account of legal solemnities, as stated in Exodus, but on account of certain other reasons, as stated above.
 
@@ -13275,7 +13524,8 @@ But neither in the New Law nor in the Old do we find mention of a definite amoun
 _On the contrary,_ It is laid down (16, qu. vii, can. Decimas): "We confirm the right of priests to tithes and first-fruits, and everybody must pay them."
 
 _I answer that,_ First-fruits are a kind of oblation, because they are offered to God with a certain profession (Deut. 26); where the same passage continues: "The priest taking the basket containing the first-fruits from the hand of him that bringeth the first-fruits, shall set it before the altar of the Lord thy God," and further on (Deut. 26:10) he is commanded to say: "Therefore now I offer the first-fruits of the land, which the Lord hath given me." Now the first-fruits were offered for a special reason, namely, in recognition of the divine favor, as though man acknowledged that he had received the fruits of the earth from God, and that he ought to offer something to God in return, according to 1 Paral 29:14, "We have given Thee what we received of Thy hand." And since what we offer God ought to be something special, hence it is that man was commanded to offer God his first-fruits, as being a special part of the fruits of the earth: and since a priest is "ordained for the people in the things that appertain to God" (Heb. 5:1), the first-fruits offered by the people were granted to the priest's use.
-Wherefore it is written (Num. 18:8): "The Lord said to Aaron: Behold I have given thee the charge of My first-fruits." Now it is a point of natural law that man should make an offering in God's honor out of the things he has received from God, but that the offering should be made to any particular person, or out of his first-fruits, or in such or such a quantity, was indeed determined in the Old Law by divine command; but in the New Law it is fixed by the declaration of the Church, in virtue of which men are bound to pay first-fruits according to the custom of their country and the needs of the Church's ministers.
+Wherefore it is written (Num. 18:8): "The Lord said to Aaron: Behold I have given thee the charge of My first-fruits." Now it is a point of natural law that man should make an offering in God's honor out of the things he has received from God, but that the offering should be made to any particular person, or out of his first-fruits, or in such or such a quantity, was indeed determined in the Old Law by divine command; but in the New Law it is fixed by the declaration of the Church, in virtue of which men are bound to pay first-fruits according to the custom of their country and the needs of the
+Church's ministers.
 
 Reply Obj. 1: The ceremonial observances were properly speaking signs of the future, and consequently they ceased when the foreshadowed truth was actually present. But the offering of first-fruits was for a sign of a past favor, whence arises the duty of acknowledgment in accordance with the dictate of natural reason. Hence taken in a general sense this obligation remains.
 
@@ -13287,7 +13537,8 @@ And it was reasonable that the amount of first-fruits should not be fixed by law
 
 QUESTION 87
 
-OF TITHES (In Four Articles)
+OF TITHES
+(In Four Articles)
 
 Next we must consider tithes, under which head there are four points of inquiry:
 
@@ -13420,7 +13671,8 @@ Reply Obj. 4: Tithes should be employed for the assistance of the poor, through 
 
 QUESTION 88
 
-OF VOWS (In Twelve Articles)
+OF VOWS
+(In Twelve Articles)
 
 We must now consider vows, whereby something is promised to God.
 Under this head there are twelve points of inquiry:
@@ -13513,7 +13765,8 @@ Obj. 3: Further, if a man is bound to pay something, he must do so at once. But 
 
 _On the contrary,_ It is written (Eccles. 5:3, 4): "Whatsoever thou hast vowed, pay it; and it is much better not to vow, than after a vow not to perform the things promised."
 
-_I answer that,_ For one to be accounted faithful one must keep one's promises. Wherefore, according to Augustine [*Ep. xxxii, 2: De Mendac. xx] faith takes its name "from a man's deed agreeing with his word" [*_Fides . . . fiunt dicta._ Cicero gives the same etymology (De Offic. i, 7)]. Now man ought to be faithful to God above all, both on account of God's sovereignty, and on account of the favors he has received from God. Hence man is obliged before all to fulfill the vows he has made to God, since this is part of the fidelity he owes to God. On the other hand, the breaking of a vow is a kind of infidelity. Wherefore Solomon gives the reason why vows should be paid to God, because "an unfaithful . . . promise displeaseth Him" [*Eccles. 5:3].
+_I answer that,_ For one to be accounted faithful one must keep one's promises. Wherefore, according to Augustine [*Ep. xxxii, 2: De
+Mendac. xx] faith takes its name "from a man's deed agreeing with his word" [*_Fides . . . fiunt dicta._ Cicero gives the same etymology (De Offic. i, 7)]. Now man ought to be faithful to God above all, both on account of God's sovereignty, and on account of the favors he has received from God. Hence man is obliged before all to fulfill the vows he has made to God, since this is part of the fidelity he owes to God. On the other hand, the breaking of a vow is a kind of infidelity. Wherefore Solomon gives the reason why vows should be paid to God, because "an unfaithful . . . promise displeaseth Him" [*Eccles. 5:3].
 
 Reply Obj. 1: Honesty demands that a man should keep any promise he makes to another man, and this obligation is based on the natural law. But for a man to be under a civil obligation through a promise he has made, other conditions are requisite. And although God needs not our goods, we are under a very great obligation to Him: so that a vow made to Him is most binding.
 
@@ -13535,7 +13788,8 @@ _On the contrary,_ It is written (Ps. 75:12): "Vow ye and pay to the Lord your G
 
 _I answer that,_ As stated above (AA. 1, 2), a vow is a promise made to God. Now one makes a promise to a man under one aspect, and to God under another. Because we promise something to a man for his own profit; since it profits him that we should be of service to him, and that we should at first assure him of the future fulfilment of that service: whereas we make promises to God not for His but for our own profit. Hence Augustine says (Ep. cxxvii, ad Arment. et Paulin.): "He is a kind and not a needy exactor, for he does not grow rich on our payments, but makes those who pay Him grow rich in Him." And just as what we give God is useful not to Him but to us, since "what is given Him is added to the giver," as Augustine says (Ep. cxxvii, ad Arment. et Paulin.), so also a promise whereby we vow something to God, does not conduce to His profit, nor does He need to be assured by us, but it conduces to our profit, in so far as by vowing we fix our wills immovably on that which it is expedient to do. Hence it is expedient to take vows.
 
-Reply Obj. 1: Even as one's liberty is not lessened by one being unable to sin, so, too, the necessity resulting from a will firmly fixed to good does not lessen the liberty, as instanced in God and the blessed. Such is the necessity implied by a vow, bearing a certain resemblance to the confirmation of the blessed. Hence, Augustine says (Ep. cxxvii, ad Arment. et Paulin.) that "happy is the necessity that compels us to do the better things."
+Reply Obj. 1: Even as one's liberty is not lessened by one being unable to sin, so, too, the necessity resulting from a will firmly fixed to good does not lessen the liberty, as instanced in God and the blessed. Such is the necessity implied by a vow, bearing a certain resemblance to the confirmation of the blessed. Hence,
+Augustine says (Ep. cxxvii, ad Arment. et Paulin.) that "happy is the necessity that compels us to do the better things."
 
 Reply Obj. 2: When danger arises from the deed itself, this deed is not expedient, for instance that one cross a river by a tottering bridge: but if the danger arise through man's failure in the deed, the latter does not cease to be expedient: thus it is expedient to mount on horseback, though there be the danger of a fall from the horse: else it would behoove one to desist from all good things, that may become dangerous accidentally. Wherefore it is written (Eccles. 11:4): "He that observeth the wind shall not sow, and he that considereth the clouds shall never reap." Now a man incurs danger, not from the vow itself, but from his fault, when he changes his mind by breaking his vow. Hence, Augustine says (Ep. cxxvii, ad Arment. et Paulin.): "Repent not of thy vow: thou shouldst rather rejoice that thou canst no longer do what thou mightest lawfully have done to thy detriment."
 
@@ -13662,7 +13916,8 @@ Obj. 3: Further, according to the rule of Blessed Benedict [*Ch. 58] and a statu
 
 _On the contrary,_ That which is not done aright is invalid without being annulled by anyone. But the vow pronounced by a maiden, even before attaining the age of puberty, is valid, unless it be annulled by her parents within a year (20, qu. ii, cap. Puella). Therefore even before attaining to puberty children can lawfully and validly be bound by a vow to enter religion.
 
-_I answer that,_ As may be gathered from what has been said above (A. 7), vows are of two kinds, simple and solemn. And since, as stated in the same article, the solemnization of a vow consists in a spiritual blessing and consecration bestowed through the ministry of the Church, it follows that it comes under the Church's dispensation. Now a simple vow takes its efficacy from the deliberation of the mind, whereby one intends to put oneself under an obligation. That such an obligation be of no force may happen in two ways. First, through defect of reason, as in madmen and imbeciles, who cannot bind themselves by vow so long as they remain in a state of madness or imbecility. Secondly, through the maker of a vow being subject to another's power, as stated above (A. 8). Now these two circumstances concur in children before the age of puberty, because in most instances they are lacking in reason, and besides are naturally under the care of their parents, or guardians in place of their parents: wherefore in both events their vows are without force. It happens, however, through a natural disposition which is not subject to human laws, that the use of reason is accelerated in some, albeit few, who on this account are said to be capable of guile: and yet they are not, for this reason, exempt in any way from the care of their parents; for this care is subject to human law, which takes into account that which is of most frequent occurrence.
+_I answer that,_ As may be gathered from what has been said above (A. 7), vows are of two kinds, simple and solemn. And since, as stated in the same article, the solemnization of a vow consists in a spiritual blessing and consecration bestowed through the ministry of the
+Church, it follows that it comes under the Church's dispensation. Now a simple vow takes its efficacy from the deliberation of the mind, whereby one intends to put oneself under an obligation. That such an obligation be of no force may happen in two ways. First, through defect of reason, as in madmen and imbeciles, who cannot bind themselves by vow so long as they remain in a state of madness or imbecility. Secondly, through the maker of a vow being subject to another's power, as stated above (A. 8). Now these two circumstances concur in children before the age of puberty, because in most instances they are lacking in reason, and besides are naturally under the care of their parents, or guardians in place of their parents: wherefore in both events their vows are without force. It happens, however, through a natural disposition which is not subject to human laws, that the use of reason is accelerated in some, albeit few, who on this account are said to be capable of guile: and yet they are not, for this reason, exempt in any way from the care of their parents; for this care is subject to human law, which takes into account that which is of most frequent occurrence.
 
 Accordingly we must say that boys or girls who have not reached the years of puberty and have not attained the use of reason can nowise bind themselves to anything by vow. If, however, they attain the use of reason, before reaching the years of puberty, they can for their own part, bind themselves by vow; but their vows can be annulled by their parents, under whose care they are still subject.
 
@@ -13702,7 +13957,8 @@ Reply Obj. 3: The fidelity we owe to God does not require that we fulfil that wh
 
 ELEVENTH ARTICLE [II-II, Q. 88, Art. 11]
 
-Whether It Is Possible to Be Dispensed from a Solemn Vow of Continency?
+Whether It Is Possible to Be Dispensed from a Solemn Vow of
+Continency?
 
 Objection 1: It would seem that it is possible to be dispensed from a solemn vow of continency. As stated above, one reason for granting a dispensation from a vow is if it be an obstacle to a greater good.
 But a vow of continency, even though it be solemn, may be an obstacle to a greater good, since the common good is more God-like than the good of an individual. Now one man's continency may be an obstacle to the good of the whole community, for instance, in the case where, if certain persons who have vowed continency were to marry, the peace of their country might be procured. Therefore it seems that it is possible to be dispensed even from a solemn vow of continency.
@@ -13842,7 +14098,8 @@ Moreover, he does not expose himself to danger, if God be unwilling to bear witn
 
 THIRD ARTICLE [II-II, Q. 89, Art. 3]
 
-Whether Three Accompanying Conditions of an Oath Are Suitably Assigned, Namely, Justice, Judgment, and Truth?
+Whether Three Accompanying Conditions of an Oath Are Suitably
+Assigned, Namely, Justice, Judgment, and Truth?
 
 Objection 1: It would seem that justice, judgment and truth are unsuitably assigned as the conditions accompanying an oath. Things should not be enumerated as diverse, if one of them includes the other. Now of these three, one includes another, since truth is a part of justice, according to Tully (De Invent. Rhet. ii, 53): and judgment is an act of justice, as stated above (Q. 60, A. 1).
 Therefore the three accompanying conditions of an oath are unsuitably assigned.
@@ -13909,7 +14166,8 @@ SIXTH ARTICLE [II-II, Q. 89, Art. 6]
 
 Whether It Is Lawful to Swear by Creatures?
 
-Objection 1: It would seem that it is not lawful to swear by creatures. It is written (Matt. 5:34-36): "I say to you not to swear at all, neither by heaven . . . nor by the earth . . . nor by Jerusalem . . . nor by thy head": and Jerome, expounding these words, says: "Observe that the Saviour does not forbid swearing by God, but by heaven and earth," etc.
+Objection 1: It would seem that it is not lawful to swear by creatures. It is written (Matt. 5:34-36): "I say to you not to swear at all, neither by heaven . . . nor by the earth . . . nor by
+Jerusalem . . . nor by thy head": and Jerome, expounding these words, says: "Observe that the Saviour does not forbid swearing by God, but by heaven and earth," etc.
 
 Obj. 2: Further, punishment is not due save for a fault. Now a punishment is appointed for one who swears by creatures: for it is written (22, qu. i, can. Clericum): "If a cleric swears by creatures he must be very severely rebuked: and if he shall persist in this vicious habit we wish that he be excommunicated." Therefore it is unlawful to swear by creatures.
 
@@ -14019,7 +14277,8 @@ Whether an Oath Is Voided by a Condition of Person or Time?
 
 Objection 1: It would seem that an oath is not voided by a condition of person or time. An oath, according to the Apostle (Heb. 6:16), is employed for the purpose of confirmation. Now it is competent to anyone to confirm his assertion, and at any time. Therefore it would seem that an oath is not voided by a condition of person or time.
 
-Obj. 2: Further, to swear by God is more than to swear by the Gospels: wherefore Chrysostom [*Hom. xliv in the Opus Imperfectum falsely ascribed to St. John Chrysostom] says: "If there is a reason for swearing, it seems a small thing to swear by God, but a great thing to swear by the Gospels. To those who think thus, it must be said: Nonsense! the Scriptures were made for God's sake, not God for the sake of the Scriptures." Now men of all conditions and at all times are wont to swear by God. Much more, therefore, is it lawful to swear by the Gospels.
+Obj. 2: Further, to swear by God is more than to swear by the
+Gospels: wherefore Chrysostom [*Hom. xliv in the Opus Imperfectum falsely ascribed to St. John Chrysostom] says: "If there is a reason for swearing, it seems a small thing to swear by God, but a great thing to swear by the Gospels. To those who think thus, it must be said: Nonsense! the Scriptures were made for God's sake, not God for the sake of the Scriptures." Now men of all conditions and at all times are wont to swear by God. Much more, therefore, is it lawful to swear by the Gospels.
 
 Obj. 3: Further, the same effect does not proceed from contrary causes, since contrary causes produce contrary effects. Now some are debarred from swearing on account of some personal defect; children, for instance, before the age of fourteen, and persons who have already committed perjury. Therefore it would seem that a person ought not to be debarred from swearing either on account of his dignity, as clerics, or on account of the solemnity of the time.
 
@@ -14039,11 +14298,13 @@ Reply Obj. 2: The greater the thing sworn by, the holier and the more binding is
 
 Reply Obj. 3: Nothing prevents the same thing from arising out of contrary causes, by way of superabundance and defect. It is in this way that some are debarred from swearing, through being of so great authority that it is unbecoming for them to swear; while others are of such little authority that their oaths have no standing.
 
-Reply Obj. 4: The angel's oath is adduced not on account of any defect in the angel, as though one ought not to credit his mere word, but in order to show that the statement made issues from God's infallible disposition. Thus too God is sometimes spoken of by Scripture as swearing, in order to express the immutability of His word, as the Apostle declares (Heb. 6:17). _______________________
+Reply Obj. 4: The angel's oath is adduced not on account of any defect in the angel, as though one ought not to credit his mere word, but in order to show that the statement made issues from God's infallible disposition. Thus too God is sometimes spoken of by
+Scripture as swearing, in order to express the immutability of His word, as the Apostle declares (Heb. 6:17). _______________________
 
 QUESTION 90
 
-OF THE TAKING OF GOD'S NAME BY WAY OF ADJURATION (In Three Articles)
+OF THE TAKING OF GOD'S NAME BY WAY OF ADJURATION
+(In Three Articles)
 
 We must now consider the taking of God's name by way of adjuration: under which head there are three points of inquiry:
 
@@ -14131,7 +14392,8 @@ _______________________
 
 QUESTION 91
 
-OF TAKING THE DIVINE NAME FOR THE PURPOSE OF INVOKING IT BY MEANS OF PRAISE (In Two Articles)
+OF TAKING THE DIVINE NAME FOR THE PURPOSE OF INVOKING IT BY MEANS OF PRAISE
+(In Two Articles)
 
 We must now consider the taking of the Divine name for the purpose of invoking it by prayer or praise. Of prayer we have already spoken (Q. 83). Wherefore we must speak now of praise. Under this head there are two points of inquiry:
 
@@ -14157,7 +14419,8 @@ _I answer that,_ We use words, in speaking to God, for one reason, and in speaki
 Consequently we need to praise God with our lips, not indeed for His sake, but for our own sake; since by praising Him our devotion is aroused towards Him, according to Ps. 49:23: "The sacrifice of praise shall glorify Me, and there is the way by which I will show him the salvation of God." And forasmuch as man, by praising God, ascends in his affections to God, by so much is he withdrawn from things opposed to God, according to Isa. 48:9, "For My praise I will bridle thee lest thou shouldst perish." The praise of the lips is also profitable to others by inciting their affections towards God, wherefore it is written (Ps. 33:2): "His praise shall always be in my mouth," and farther on: "Let the meek hear and rejoice. O magnify the Lord with me."
 
 Reply Obj. 1: We may speak of God in two ways. First, with regard to His essence; and thus, since He is incomprehensible and ineffable, He is above all praise. In this respect we owe Him reverence and the honor of latria; wherefore Ps. 64:2 is rendered by Jerome in his Psalter [*Translated from the Hebrew]: "Praise to Thee is speechless, O God," as regards the first, and as to the second, "A vow shall be paid to Thee." Secondly, we may speak of God as to His effects which are ordained for our good. In this respect we owe Him praise; wherefore it is written (Isa. 63:7): "I will remember the tender mercies of the Lord, the praise of the Lord for all the things that the Lord hath bestowed upon us." Again, Dionysius says (Div. Nom. 1):
-"Thou wilt find that all the sacred hymns," i.e. divine praises "of the sacred writers, are directed respectively to the Blessed Processions of the Thearchy," i.e. of the Godhead, "showing forth and praising the names of God."
+"Thou wilt find that all the sacred hymns," i.e. divine praises "of the sacred writers, are directed respectively to the Blessed
+Processions of the Thearchy," i.e. of the Godhead, "showing forth and praising the names of God."
 
 Reply Obj. 2: It profits one nothing to praise with the lips if one praise not with the heart. For the heart speaks God's praises when it fervently recalls "the glorious things of His works" [*Cf. Ecclus. 17:7, 8]. Yet the outward praise of the lips avails to arouse the inward fervor of those who praise, and to incite others to praise God, as stated above.
 
@@ -14181,7 +14444,8 @@ Obj. 5: Further, the praise of the heart is more important than the praise of th
 
 _On the contrary,_ Blessed Ambrose established singing in the Church of Milan, as Augustine relates (Confess. ix).
 
-_I answer that,_ As stated above (A. 1), the praise of the voice is necessary in order to arouse man's devotion towards God. Wherefore whatever is useful in conducing to this result is becomingly adopted in the divine praises. Now it is evident that the human soul is moved in various ways according to various melodies of sound, as the Philosopher state (Polit. viii, 5), and also Boethius (De Musica, prologue). Hence the use of music in the divine praises is a salutary institution, that the souls of the faint-hearted may be the more incited to devotion. Wherefore Augustine say (Confess. x, 33): "I am inclined to approve of the usage of singing in the church, that so by the delight of the ears the faint-hearted may rise to the feeling of devotion": and he says of himself (Confess. ix, 6): "I wept in Thy hymns and canticles, touched to the quick by the voices of Thy sweet-attuned Church."
+_I answer that,_ As stated above (A. 1), the praise of the voice is necessary in order to arouse man's devotion towards God. Wherefore whatever is useful in conducing to this result is becomingly adopted in the divine praises. Now it is evident that the human soul is moved in various ways according to various melodies of sound, as the
+Philosopher state (Polit. viii, 5), and also Boethius (De Musica, prologue). Hence the use of music in the divine praises is a salutary institution, that the souls of the faint-hearted may be the more incited to devotion. Wherefore Augustine say (Confess. x, 33): "I am inclined to approve of the usage of singing in the church, that so by the delight of the ears the faint-hearted may rise to the feeling of devotion": and he says of himself (Confess. ix, 6): "I wept in Thy hymns and canticles, touched to the quick by the voices of Thy sweet-attuned Church."
 
 Reply Obj. 1: The name of spiritual canticle may be given not only to those that are sung inwardly in spirit, but also to those that are sung outwardly with the lips, inasmuch as such like canticles arouse spiritual devotion.
 
@@ -14192,7 +14456,8 @@ Reply Obj. 3: To arouse men to devotion by teaching and preaching is a more exce
 Reply Obj. 4: As the Philosopher says (Polit. viii, 6), "Teaching should not be accompanied with a flute or any artificial instrument such as the harp or anything else of this kind: but only with such things as make good hearers." For such like musical instruments move the soul to pleasure rather than create a good disposition within it.
 In the Old Testament instruments of this description were employed, both because the people were more coarse and carnal--so that they needed to be aroused by such instruments as also by earthly promises--and because these material instruments were figures of something else.
 
-Reply Obj. 5: The soul is distracted from that which is sung by a chant that is employed for the purpose of giving pleasure. But if the singer chant for the sake of devotion, he pays more attention to what he says, both because he lingers more thereon, and because, as Augustine remarks (Confess. x, 33), "each affection of our spirit, according to its variety, has its own appropriate measure in the voice, and singing, by some hidden correspondence wherewith it is stirred." The same applies to the hearers, for even if some of them understand not what is sung, yet they understand why it is sung, namely, for God's glory: and this is enough to arouse their devotion. _______________________
+Reply Obj. 5: The soul is distracted from that which is sung by a chant that is employed for the purpose of giving pleasure. But if the singer chant for the sake of devotion, he pays more attention to what he says, both because he lingers more thereon, and because, as
+Augustine remarks (Confess. x, 33), "each affection of our spirit, according to its variety, has its own appropriate measure in the voice, and singing, by some hidden correspondence wherewith it is stirred." The same applies to the hearers, for even if some of them understand not what is sung, yet they understand why it is sung, namely, for God's glory: and this is enough to arouse their devotion. _______________________
 
 QUESTION 92
 
@@ -14252,11 +14517,13 @@ Reply Obj. 1: As Dionysius says (Div. Nom. iv), "good results from a cause that 
 
 Reply Obj. 2: Divinations and certain observances come under the head of superstition, in so far as they depend on certain actions of the demons: and thus they pertain to compacts made with them.
 
-Reply Obj. 3: Hypocritical religion is taken here for "religion as applied to human observances," as the gloss goes on to explain. Wherefore this hypocritical religion is nothing else than worship given to God in an undue mode: as, for instance, if a man were, in the time of grace, to wish to worship God according to the rite of the Old Law. It is of religion taken in this sense that the gloss speaks literally. _______________________
+Reply Obj. 3: Hypocritical religion is taken here for
+"religion as applied to human observances," as the gloss goes on to explain. Wherefore this hypocritical religion is nothing else than worship given to God in an undue mode: as, for instance, if a man were, in the time of grace, to wish to worship God according to the rite of the Old Law. It is of religion taken in this sense that the gloss speaks literally. _______________________
 
 QUESTION 93
 
-OF SUPERSTITION CONSISTING IN UNDUE WORSHIP OF THE TRUE GOD (In Two Articles)
+OF SUPERSTITION CONSISTING IN UNDUE WORSHIP OF THE TRUE GOD
+(In Two Articles)
 
 We must now consider the species of superstition. We shall treat (1) Of the superstition which consists in giving undue worship to the true God; (2) Of the superstition of idolatry; (3) of divinatory superstition; (4) of the superstition of observances.
 
@@ -14296,7 +14563,8 @@ Whether There Can Be Any Excess in the Worship of God?
 
 Objection 1: It would seem that there cannot be excess in the worship of God. It is written (Ecclus. 43:32): "Glorify the Lord as much as ever you can, for He will yet far exceed." Now the divine worship is directed to the glorification of God. Therefore there can be no excess in it.
 
-Obj. 2: Further, outward worship is a profession of inward worship, "whereby God is worshiped with faith, hope, and charity," as Augustine says (Enchiridion iii). Now there can be no excess in faith, hope, and charity. Neither, therefore, can there be in the worship of God.
+Obj. 2: Further, outward worship is a profession of inward worship, "whereby God is worshiped with faith, hope, and charity," as
+Augustine says (Enchiridion iii). Now there can be no excess in faith, hope, and charity. Neither, therefore, can there be in the worship of God.
 
 Obj. 3: Further, to worship God consists in offering to Him what we have received from Him. But we have received all our goods from God.
 Therefore if we do all that we possibly can for God's honor, there will be no excess in the divine worship.
@@ -14305,7 +14573,8 @@ _On the contrary,_ Augustine says (De Doctr. Christ. ii, 18) "that the good and 
 
 _I answer that,_ A thing is said to be in excess in two ways. First, with regard to absolute quantity, and in this way there cannot be excess in the worship of God, because whatever man does is less than he owes God. Secondly, a thing is in excess with regard to quantity of proportion, through not being proportionate to its end. Now the end of divine worship is that man may give glory to God, and submit to Him in mind and body. Consequently, whatever a man may do conducing to God's glory, and subjecting his mind to God, and his body, too, by a moderate curbing of the concupiscences, is not excessive in the divine worship, provided it be in accordance with the commandments of God and of the Church, and in keeping with the customs of those among whom he lives.
 
-On the other hand if that which is done be, in itself, not conducive to God's glory, nor raise man's mind to God, nor curb inordinate concupiscence, or again if it be not in accordance with the commandments of God and of the Church, or if it be contrary to the general custom--which, according to Augustine [*Ad Casulan. Ep. xxxvi], "has the force of law"--all this must be reckoned excessive and superstitious, because consisting, as it does, of mere externals, it has no connection with the internal worship of God. Hence Augustine (De Vera Relig. iii) quotes the words of Luke 17:21, "The kingdom of God is within you," against the "superstitious," those, to wit, who pay more attention to externals.
+On the other hand if that which is done be, in itself, not conducive to God's glory, nor raise man's mind to God, nor curb inordinate concupiscence, or again if it be not in accordance with the commandments of God and of the Church, or if it be contrary to the general custom--which, according to Augustine [*Ad Casulan. Ep. xxxvi], "has the force of law"--all this must be reckoned excessive and superstitious, because consisting, as it does, of mere externals, it has no connection with the internal worship of God. Hence
+Augustine (De Vera Relig. iii) quotes the words of Luke 17:21, "The kingdom of God is within you," against the "superstitious," those, to wit, who pay more attention to externals.
 
 Reply Obj. 1: The glorification of God implies that what is done is done for God's glory: and this excludes the excess denoted by superstition.
 
@@ -14315,7 +14584,8 @@ Reply Obj. 3: This argument considers excess by way of absolute quantity. ______
 
 QUESTION 94
 
-OF IDOLATRY (In Four Articles)
+OF IDOLATRY
+(In Four Articles)
 
 We must now consider idolatry: under which head there are four points of inquiry:
 
@@ -14367,7 +14637,8 @@ SECOND ARTICLE [II-II, Q. 94, Art. 2]
 
 Whether Idolatry Is a Sin?
 
-Objection 1: It would seem that idolatry is not a sin. Nothing is a sin that the true faith employs in worshipping God. Now the true faith employs images for the divine worship: since both in the Tabernacle were there images of the cherubim, as related in Ex. 25, and in the Church are images set up which the faithful worship.
+Objection 1: It would seem that idolatry is not a sin. Nothing is a sin that the true faith employs in worshipping God. Now the true faith employs images for the divine worship: since both in the
+Tabernacle were there images of the cherubim, as related in Ex. 25, and in the Church are images set up which the faithful worship.
 Therefore idolatry, whereby idols are worshipped, is not a sin.
 
 Obj. 2: Further, reverence should be paid to every superior. But the angels and the souls of the blessed are our superiors. Therefore it will be no sin to pay them reverence by worship, of sacrifices or the like.
@@ -14382,7 +14653,8 @@ _I answer that,_ There has been a twofold error in this matter. For some [*The S
 Nor can it be said, as some have maintained, that "these visible sacrifices are fitting with regard to other gods, and that to the most high God, as being better than those others, better sacrifices, namely, the service of a pure mind, should be offered" [*Augustine, as quoted below]. The reason is that, as Augustine says (De Civ. Dei x, 19), "external sacrifices are signs of internal, just as audible words are signs of things. Wherefore, just as by prayer and praise we utter significant words to Him, and offer to Him in our hearts the things they signify, so too in our sacrifices we ought to realize that we should offer a visible sacrifice to no other than to Him Whose invisible sacrifice we ourselves should be in our hearts."
 
 Others held that the outward worship of latria should be given to idols, not as though it were something good or fitting in itself, but as being in harmony with the general custom. Thus Augustine (De Civ.
-Dei vi, 10) quotes Seneca as saying: "We shall adore," says he, "in such a way as to remember that our worship is in accordance with custom rather than with the reality": and (De Vera Relig. v) Augustine says that "we must not seek religion from the philosophers, who accepted the same things for sacred, as did the people; and gave utterance in the schools to various and contrary opinions about the nature of their gods, and the sovereign good." This error was embraced also by certain heretics [*The Helcesaitae], who affirmed that it is not wrong for one who is seized in time of persecution to worship idols outwardly so long as he keeps the faith in his heart.
+Dei vi, 10) quotes Seneca as saying: "We shall adore," says he, "in such a way as to remember that our worship is in accordance with custom rather than with the reality": and (De Vera Relig. v)
+Augustine says that "we must not seek religion from the philosophers, who accepted the same things for sacred, as did the people; and gave utterance in the schools to various and contrary opinions about the nature of their gods, and the sovereign good." This error was embraced also by certain heretics [*The Helcesaitae], who affirmed that it is not wrong for one who is seized in time of persecution to worship idols outwardly so long as he keeps the faith in his heart.
 
 But this is evidently false. For since outward worship is a sign of the inward worship, just as it is a wicked lie to affirm the contrary of what one holds inwardly of the true faith so too is it a wicked falsehood to pay outward worship to anything counter to the sentiments of one's heart. Wherefore Augustine condemns Seneca (De Civ. Dei vi, 10) in that "his worship of idols was so much the more infamous forasmuch as the things he did dishonestly were so done by him that the people believed him to act honestly."
 
@@ -14450,7 +14722,8 @@ Reply Obj. 3: This argument considers the consummative cause of idolatry. ______
 
 QUESTION 95
 
-OF SUPERSTITION IN DIVINATIONS (In Eight Articles)
+OF SUPERSTITION IN DIVINATIONS
+(In Eight Articles)
 
 We must now consider superstition in divinations, under which head there are eight points of inquiry:
 
@@ -14528,10 +14801,12 @@ Obj. 3: Further, signs do not vary the species of a sin, for whether one detract
 
 _On the contrary,_ Isidore enumerates various species of divination (Etym. viii, 9).
 
-_I answer that,_ As stated above (A. 2), all divinations seek to acquire foreknowledge of future events, by means of some counsel and help of a demon, who is either expressly called upon to give his help, or else thrusts himself in secretly, in order to foretell certain future things unknown to men, but known to him in such manners as have been explained in the First Part (Q. 57, A. 3). When demons are expressly invoked, they are wont to foretell the future in many ways. Sometimes they offer themselves to human sight and hearing by mock apparitions in order to foretell the future: and this species is called "prestigiation" because man's eyes are blindfolded (_praestringuntur_). Sometimes they make use of dreams, and this is called "divination by dreams": sometimes they employ apparitions or utterances of the dead, and this species is called "necromancy," for as Isidore observes (Etym. viii) in Greek, "_nekron_ means dead, and _manteia_ divination, because after certain incantations and the sprinkling of blood, the dead seem to come to life, to divine and to answer questions." Sometimes they foretell the future through living men, as in the case of those who are possessed: this is divination by "pythons," of whom Isidore says that "pythons are so called from Pythius Apollo, who was said to be the inventor of divination."
+_I answer that,_ As stated above (A. 2), all divinations seek to acquire foreknowledge of future events, by means of some counsel and help of a demon, who is either expressly called upon to give his help, or else thrusts himself in secretly, in order to foretell certain future things unknown to men, but known to him in such manners as have been explained in the First Part (Q. 57, A. 3). When demons are expressly invoked, they are wont to foretell the future in many ways. Sometimes they offer themselves to human sight and hearing by mock apparitions in order to foretell the future: and this species is called "prestigiation" because man's eyes are blindfolded
+(_praestringuntur_). Sometimes they make use of dreams, and this is called "divination by dreams": sometimes they employ apparitions or utterances of the dead, and this species is called "necromancy," for as Isidore observes (Etym. viii) in Greek, "_nekron_ means dead, and _manteia_ divination, because after certain incantations and the sprinkling of blood, the dead seem to come to life, to divine and to answer questions." Sometimes they foretell the future through living men, as in the case of those who are possessed: this is divination by "pythons," of whom Isidore says that "pythons are so called from Pythius Apollo, who was said to be the inventor of divination."
 Sometimes they foretell the future by means of shapes or signs which appear in inanimate beings. If these signs appear in some earthly body such as wood, iron or polished stone, it is called "geomancy," if in water "hydromancy," if in the air "aeromancy," if in fire "pyromancy," if in the entrails of animals sacrificed on the altars of demons, "aruspicy."
 
-The divination which is practiced without express invocation of the demons is of two kinds. The first is when, with a view to obtain knowledge of the future, we take observations in the disposition of certain things. If one endeavor to know the future by observing the position and movements of the stars, this belongs to "astrologers," who are also called "genethliacs," because they take note of the days on which people are born. If one observe the movements and cries of birds or of any animals, or the sneezing of men, or the sudden movements of limbs, this belongs in general to "augury," which is so called from the chattering of birds (_avium garritu_), just as "auspice" is derived from watching birds (_avium inspectione_). These are chiefly wont to be observed in birds, the former by the ear, the latter by the eye. If, however, these observations have for their object men's words uttered unintentionally, which someone twist so as to apply to the future that he wishes to foreknow, then it is called an "omen": and as Valerius Maximus [*De Dict. Fact. Memor. i, 5] remarks, "the observing of omens has a touch of religion mingled with it, for it is believed to be founded not on a chance movement, but on divine providence. It was thus that when the Romans were deliberating whether they would change their position, a centurion happened to exclaim at the time: 'Standard-bearer, fix the banner, we had best stand here': and on hearing these words they took them as an omen, and abandoned their intention of advancing further." If, however, the observation regards the dispositions, that occur to the eye, of figures in certain bodies, there will be another species of divination: for the divination that is taken from observing the lines of the hand is called "chiromancy," i.e. divination of the hand (because _cheir_ is the Greek for hand): while the divination which is taken from signs appearing in the shoulder-blades of an animal is called "spatulamancy."
+The divination which is practiced without express invocation of the demons is of two kinds. The first is when, with a view to obtain knowledge of the future, we take observations in the disposition of certain things. If one endeavor to know the future by observing the position and movements of the stars, this belongs to "astrologers," who are also called "genethliacs," because they take note of the days on which people are born. If one observe the movements and cries of birds or of any animals, or the sneezing of men, or the sudden movements of limbs, this belongs in general to "augury," which is so called from the chattering of birds (_avium garritu_), just as
+"auspice" is derived from watching birds (_avium inspectione_). These are chiefly wont to be observed in birds, the former by the ear, the latter by the eye. If, however, these observations have for their object men's words uttered unintentionally, which someone twist so as to apply to the future that he wishes to foreknow, then it is called an "omen": and as Valerius Maximus [*De Dict. Fact. Memor. i, 5] remarks, "the observing of omens has a touch of religion mingled with it, for it is believed to be founded not on a chance movement, but on divine providence. It was thus that when the Romans were deliberating whether they would change their position, a centurion happened to exclaim at the time: 'Standard-bearer, fix the banner, we had best stand here': and on hearing these words they took them as an omen, and abandoned their intention of advancing further." If, however, the observation regards the dispositions, that occur to the eye, of figures in certain bodies, there will be another species of divination: for the divination that is taken from observing the lines of the hand is called "chiromancy," i.e. divination of the hand (because _cheir_ is the Greek for hand): while the divination which is taken from signs appearing in the shoulder-blades of an animal is called "spatulamancy."
 
 To this second species of divination, which is without express invocation of the demons, belongs that which is practiced by observing certain things done seriously by men in the research of the occult, whether by drawing lots, which is called "geomancy"; or by observing the shapes resulting from molten lead poured into water; or by observing which of several sheets of paper, with or without writing upon them, a person may happen to draw; or by holding out several unequal sticks and noting who takes the greater or the lesser, or by throwing dice, and observing who throws the highest score; or by observing what catches the eye when one opens a book, all of which are named "sortilege."
 
@@ -14628,7 +14903,8 @@ SEVENTH ARTICLE [II-II, Q. 95, Art. 7]
 
 Whether Divination by Auguries, Omens, and by Like Observations of External Things Is Unlawful?
 
-Objection 1: It would seem that divination by auguries, omens, and by like observations of external things is not unlawful. If it were unlawful holy men would not make use thereof. Now we read of Joseph that he paid attention to auguries, for it is related (Gen. 44:5) that Joseph's steward said: "The cup which you have stolen is that in which my lord drinketh and in which he is wont to divine (_augurari_)": and he himself afterwards said to his brethren (Gen. 44:15): "Know you not that there is no one like me in the science of divining?" Therefore it is not unlawful to make use of this kind of divination.
+Objection 1: It would seem that divination by auguries, omens, and by like observations of external things is not unlawful. If it were unlawful holy men would not make use thereof. Now we read of Joseph that he paid attention to auguries, for it is related (Gen. 44:5) that Joseph's steward said: "The cup which you have stolen is that in which my lord drinketh and in which he is wont to divine
+(_augurari_)": and he himself afterwards said to his brethren (Gen. 44:15): "Know you not that there is no one like me in the science of divining?" Therefore it is not unlawful to make use of this kind of divination.
 
 Obj. 2: Further, birds naturally know certain things regarding future occurrences of the seasons, according to Jer. 8:7, "The kite in the air hath known her time; the turtle, the swallow, and the stork have observed the time of their coming." Now natural knowledge is infallible and comes from God. Therefore it seems not unlawful to make use of the birds' knowledge in order to know the future, and this is divination by augury.
 
@@ -14685,7 +14961,8 @@ Reply Obj. 3: The trial by hot iron or boiling water is directed to the investig
 
 QUESTION 96
 
-OF SUPERSTITION IN OBSERVANCES (In Four Articles)
+OF SUPERSTITION IN OBSERVANCES
+(In Four Articles)
 
 We must now consider superstition in observances, under which head there are four points of inquiry:
 
@@ -14792,7 +15069,8 @@ Reply Obj. 4: Chrysostom is speaking of the case in which more attention is paid
 
 QUESTION 97
 
-OF THE TEMPTATION OF GOD (In Four Articles)
+OF THE TEMPTATION OF GOD
+(In Four Articles)
 
 We must now consider the vices that are opposed to religion, through lack of religion, and which are manifestly contrary thereto, so that they come under the head of irreligion. Such are the vices which pertain to contempt or irreverence for God and holy things.
 Accordingly we shall consider: (1) Vices pertaining directly to irreverence for God; (2) Vices pertaining to irreverence for holy things. With regard to the first we shall consider the temptation whereby God is tempted, and perjury, whereby God's name is taken with irreverence. Under the first head there are four points of inquiry:
@@ -14909,7 +15187,8 @@ Reply Obj. 3: It belongs essentially to the divine excellence that it is singula
 
 QUESTION 98
 
-OF PERJURY (In Four Articles)
+OF PERJURY
+(In Four Articles)
 
 We must now consider perjury: under which head there are four points of inquiry:
 
@@ -14984,7 +15263,8 @@ Obj. 3: Further, according to the Law a man incurs infamy through committing per
 _On the contrary,_ Every sin that is contrary to a divine precept is a mortal sin. Now perjury is contrary to a divine precept, for it is written (Lev. 19:12): "Thou shalt not swear falsely by My name."
 Therefore it is a mortal sin.
 
-_I answer that,_ According to the teaching of the Philosopher (Poster. i, 2), "that which causes a thing to be such is yet more so." Now we know that an action which is, by reason of its very nature, a venial sin, or even a good action, is a mortal sin if it be done out of contempt of God. Wherefore any action that of its nature, implies contempt of God is a mortal sin. Now perjury, of its very nature implies contempt of God, since, as stated above (A. 2), the reason why it is sinful is because it is an act of irreverence towards God. Therefore it is manifest that perjury, of its very nature, is a mortal sin.
+_I answer that,_ According to the teaching of the Philosopher
+(Poster. i, 2), "that which causes a thing to be such is yet more so." Now we know that an action which is, by reason of its very nature, a venial sin, or even a good action, is a mortal sin if it be done out of contempt of God. Wherefore any action that of its nature, implies contempt of God is a mortal sin. Now perjury, of its very nature implies contempt of God, since, as stated above (A. 2), the reason why it is sinful is because it is an act of irreverence towards God. Therefore it is manifest that perjury, of its very nature, is a mortal sin.
 
 Reply Obj. 1: As stated above (Q. 89, A. 7, ad 3), coercion does not deprive a promissory oath of its binding force, as regards that which can be done lawfully. Wherefore he who fails to fulfil an oath which he took under coercion is guilty of perjury and sins mortally.
 Nevertheless the Sovereign Pontiff can, by his authority, absolve a man from an obligation even of an oath, especially if the latter should have been coerced into taking the oath through such fear as may overcome a high-principled man.
@@ -15007,7 +15287,8 @@ Obj. 2: Further, to receive an oath from a person is less than to impose an oath
 
 Obj. 3: Further, it is written (Lev. 5:1): "If anyone sin, and hear the voice of one swearing falsely [*'Falsely' is not in the Vulgate], and is a witness either because he himself hath seen, or is privy to it: if he do not utter it, he shall bear his iniquity." Hence it would seem that when a man knows another to be swearing falsely, he is bound to denounce him. Therefore it is not lawful to demand an oath of such a man.
 
-Obj. 4: On the other hand, Just as it is a sin to swear falsely so is it to swear by false gods. Yet it is lawful to take advantage of an oath of one who has sworn by false gods, as Augustine says (ad Public. Ep. xlvii). Therefore it is lawful to demand an oath from one who swears falsely.
+Obj. 4: On the other hand, Just as it is a sin to swear falsely so is it to swear by false gods. Yet it is lawful to take advantage of an oath of one who has sworn by false gods, as Augustine says (ad
+Public. Ep. xlvii). Therefore it is lawful to demand an oath from one who swears falsely.
 
 _I answer that,_ As regards a person who demands an oath from another, a distinction would seem to be necessary. For either he demands the oath on his own account and of his own accord, or he demands it on account of the exigencies of a duty imposed on him. If a man demands an oath on his own account as a private individual, we must make a distinction, as does Augustine (de Perjuriis. serm. clxxx): "For if he knows not that the man will swear falsely, and says to him accordingly: 'Swear to me' in order that he may be credited, there is no sin: yet it is a human temptation" (because, to wit, it proceeds from his weakness in doubting whether the man will speak the truth). "This is the evil whereof Our Lord says (Matt. 5:37): That which is over and above these, is of evil. But if he knows the man to have done so," i.e. the contrary of what he swears to, "and yet forces him to swear, he is a murderer: for the other destroys himself by his perjury, but it is he who urged the hand of the slayer."
 
@@ -15025,7 +15306,8 @@ Hence when a man swears falsely by the true God his oath seems to lack any good 
 
 QUESTION 99
 
-OF SACRILEGE (In Four Articles)
+OF SACRILEGE
+(In Four Articles)
 
 We must now consider the vices which pertain to irreligion, whereby sacred things are treated with irreverence. We shall consider (1) Sacrilege; (2) Simony.
 
@@ -15142,7 +15424,8 @@ Reply Obj. 3: If money were exacted without a reasonable cause, this would seem 
 
 QUESTION 100
 
-ON SIMONY (In Six Articles)
+ON SIMONY
+(In Six Articles)
 
 We must now consider simony, under which head there are six points of inquiry:
 
@@ -15161,7 +15444,8 @@ _______________________
 
 FIRST ARTICLE [II-II, Q. 100, Art. 1]
 
-Whether Simony Is an Intentional Will to Buy or Sell Something Spiritual or Connected with a Spiritual Thing?
+Whether Simony Is an Intentional Will to Buy or Sell Something
+Spiritual or Connected with a Spiritual Thing?
 
 Objection 1: It would seem that simony is not "an express will to buy or sell something spiritual or connected with a spiritual thing."
 Simony is heresy, since it is written (I, qu. i [*Can. Eos qui per pecunias]): "The impious heresy of Macedonius and of those who with him impugned the Holy Ghost, is more endurable than that of those who are guilty of simony: since the former in their ravings maintained that the Holy Spirit of Father and Son is a creature and the slave of God, whereas the latter make the same Holy Spirit to be their own slave. For every master sells what he has just as he wills, whether it be his slave or any other of his possessions." But unbelief, like faith, is an act not of the will but of the intellect, as shown above (Q. 10, A. 2). Therefore simony should not be defined as an act of the will.
@@ -15380,7 +15664,8 @@ Reply Obj. 7: The Pope alone can grant a dispensation to one who has knowingly r
 
 QUESTION 101
 
-OF PIETY (In Four Articles)
+OF PIETY
+(In Four Articles)
 
 After religion we must consider piety, the consideration of which will render the opposite vices manifest. Accordingly four points of inquiry arise with regard to piety:
 
@@ -15400,7 +15685,8 @@ Objection 1: It seems that piety does not extend to particular human individuals
 
 Obj. 2: Further, Gregory says (Moral. i): "Piety, on her day, provides a banquet, because she fills the inmost recesses of the heart with works of mercy." Now the works of mercy are to be done to all, according to Augustine (De Doctr. Christ. i). Therefore piety does not extend definitely to certain special persons.
 
-Obj. 3: Further, in human affairs there are many other mutual relations besides those of kindred and citizenship, as the Philosopher states (Ethic. viii, 11, 12), and on each of them is founded a kind of friendship, which would seem to be the virtue of piety, according to a gloss on 2 Tim. 3:5, "Having an appearance indeed of piety [Douay: 'godliness']." Therefore piety extends not only to one's kindred and fellow-citizens.
+Obj. 3: Further, in human affairs there are many other mutual relations besides those of kindred and citizenship, as the
+Philosopher states (Ethic. viii, 11, 12), and on each of them is founded a kind of friendship, which would seem to be the virtue of piety, according to a gloss on 2 Tim. 3:5, "Having an appearance indeed of piety [Douay: 'godliness']." Therefore piety extends not only to one's kindred and fellow-citizens.
 
 _On the contrary,_ Tully says (De Invent. Rhet. ii) that "it is by piety that we do our duty towards our kindred and well-wishers of our country and render them faithful service."
 
@@ -15428,7 +15714,8 @@ But one is not bound to support all one's kindred and fellow-citizens. Therefore
 
 _On the contrary,_ our Lord (Matt. 15:3-6) reproved the Pharisees for hindering children from supporting their parents.
 
-_I answer that,_ We owe something to our parents in two ways: that is to say, both essentially, and accidentally. We owe them essentially that which is due to a father as such: and since he is his son's superior through being the principle of his being, the latter owes him reverence and service. Accidentally, that is due to a father, which it befits him to receive in respect of something accidental to him, for instance, if he be ill, it is fitting that his children should visit him and see to his cure; if he be poor, it is fitting that they should support him; and so on in like instance, all of which come under the head of service due. Hence Tully says (De Invent. Rhet. ii) that "piety gives both duty and homage": "duty" referring to service, and "homage" to reverence or honor, because, as Augustine says (De Civ. Dei x), "we are said to give homage to those whose memory or presence we honor."
+_I answer that,_ We owe something to our parents in two ways: that is to say, both essentially, and accidentally. We owe them essentially that which is due to a father as such: and since he is his son's superior through being the principle of his being, the latter owes him reverence and service. Accidentally, that is due to a father, which it befits him to receive in respect of something accidental to him, for instance, if he be ill, it is fitting that his children should visit him and see to his cure; if he be poor, it is fitting that they should support him; and so on in like instance, all of which come under the head of service due. Hence Tully says (De
+Invent. Rhet. ii) that "piety gives both duty and homage": "duty" referring to service, and "homage" to reverence or honor, because, as Augustine says (De Civ. Dei x), "we are said to give homage to those whose memory or presence we honor."
 
 Reply Obj. 1: According to our Lord's interpretation (Matt. 15:3-6) the honor due to our parents includes whatever support we owe them; and the reason for this is that support is given to one's father because it is due to him as to one greater.
 
@@ -15444,7 +15731,8 @@ Objection 1: It seems that piety is not a special virtue distinct from other vir
 
 Obj. 2: Further, it is proper to religion to give worship to God. But piety also gives worship to God, according to Augustine (De Civ. Dei x). Therefore piety is not distinct from religion.
 
-Obj. 3: Further, piety, whereby we give our country worship and duty, seems to be the same as legal justice, which looks to the common good. But legal justice is a general virtue, according to the Philosopher (Ethic. v, 1, 2). Therefore piety is not a special virtue.
+Obj. 3: Further, piety, whereby we give our country worship and duty, seems to be the same as legal justice, which looks to the common good. But legal justice is a general virtue, according to the
+Philosopher (Ethic. v, 1, 2). Therefore piety is not a special virtue.
 
 _On the contrary,_ It is accounted by Tully (De Invent. Rhet. ii) as a part of justice.
 
@@ -15470,7 +15758,8 @@ Obj. 4: Further, religious are bound by a vow which they may not break to fulfil
 
 _On the contrary,_ Our Lord reproved the Pharisees (Matt. 15:3-6) who taught that for the sake of religion one ought to refrain from paying one's parents the honor we owe them.
 
-_I answer that,_ Religion and piety are two virtues. Now no virtue is opposed to another virtue, since according to the Philosopher, in his book on the Categories (Cap. De oppos.), "good is not opposed to good." Therefore it is impossible that religion and piety mutually hinder one another, so that the act of one be excluded by the act of the other. Now, as stated above (I-II, Q. 7, A. 2; Q. 18, A. 3), the act of every virtue is limited by the circumstances due thereto, and if it overstep them it will be an act no longer of virtue but of vice. Hence it belongs to piety to pay duty and homage to one's parents according to the due mode. But it is not the due mode that man should tend to worship his father rather than God, but, as Ambrose says on Luke 12:52, "the piety of divine religion takes precedence of the claims of kindred."
+_I answer that,_ Religion and piety are two virtues. Now no virtue is opposed to another virtue, since according to the Philosopher, in his book on the Categories (Cap. De oppos.), "good is not opposed to good." Therefore it is impossible that religion and piety mutually hinder one another, so that the act of one be excluded by the act of the other. Now, as stated above (I-II, Q. 7, A. 2; Q. 18, A. 3), the act of every virtue is limited by the circumstances due thereto, and if it overstep them it will be an act no longer of virtue but of vice. Hence it belongs to piety to pay duty and homage to one's parents according to the due mode. But it is not the due mode that man should tend to worship his father rather than God, but, as
+Ambrose says on Luke 12:52, "the piety of divine religion takes precedence of the claims of kindred."
 
 Accordingly, if the worship of one's parents take one away from the worship of God it would no longer be an act of piety to pay worship to one's parents to the prejudice of God. Hence Jerome says (Ep. ad Heliod.): "Though thou trample upon thy father, though thou spurn thy mother, turn not aside, but with dry eyes hasten to the standard of the cross; it is the highest degree of piety to be cruel in this matter." Therefore in such a case the duties of piety towards one's parents should be omitted for the sake of the worship religion gives to God. If, however, by paying the services due to our parents, we are not withdrawn from the service of God, then will it be an act of piety, and there will be no need to set piety aside for the sake of religion.
 
@@ -15485,7 +15774,8 @@ Reply Obj. 4: We must speak differently of one who is yet in the world, and of o
 
 QUESTION 102
 
-OF OBSERVANCE, CONSIDERED IN ITSELF, AND OF ITS PARTS (In Three Articles)
+OF OBSERVANCE, CONSIDERED IN ITSELF, AND OF ITS PARTS
+(In Three Articles)
 
 We must now consider observance and its parts, the considerations of which will manifest the contrary vices.
 
@@ -15574,7 +15864,8 @@ Reply Obj. 3: The rendering of honor or worship should be proportionate to the p
 
 QUESTION 103
 
-OF DULIA (In Four Articles)
+OF DULIA
+(In Four Articles)
 
 We must now consider the parts of observance. We shall consider (1) dulia, whereby we pay honor and other things pertaining thereto to those who are in a higher position; (2) obedience, whereby we obey their commands.
 
@@ -15642,7 +15933,9 @@ Reply Obj. 2: A wicked superior is honored for the excellence, not of his virtue
 
 Reply Obj. 3: In every man is to be found something that makes it possible to deem him better than ourselves, according to Phil. 2:3, "In humility, let each esteem others better than themselves," and thus, too, we should all be on the alert to do honor to one another.
 
-Reply Obj. 4: Private individuals are sometimes honored by kings, not that they are above them in the order of dignity but on account of some excellence of their virtue: and in this way Tobias and Mardochaeus were honored by kings. _______________________
+Reply Obj. 4: Private individuals are sometimes honored by kings, not that they are above them in the order of dignity but on account of some excellence of their virtue: and in this way Tobias and
+Mardochaeus were honored by kings.
+_______________________
 
 THIRD ARTICLE [II-II, Q. 103, Art. 3]
 
@@ -15686,11 +15979,14 @@ Reply Obj. 1: This argument takes dulia in a wide sense.
 
 Reply Obj. 2: Hyperdulia is the highest species of dulia taken in a wide sense, since the greatest reverence is that which is due to a man by reason of his having an affinity to God.
 
-Reply Obj. 3: Man owes neither subjection nor honor to an irrational creature considered in itself, indeed all such creatures are naturally subject to man. As to the Cross of Christ, the honor we pay to it is the same as that which we pay to Christ, just as the king's robe receives the same honor as the king himself, according to Damascene (De Fide Orth. iv). _______________________
+Reply Obj. 3: Man owes neither subjection nor honor to an irrational creature considered in itself, indeed all such creatures are naturally subject to man. As to the Cross of Christ, the honor we pay to it is the same as that which we pay to Christ, just as the king's robe receives the same honor as the king himself, according to
+Damascene (De Fide Orth. iv).
+_______________________
 
 QUESTION 104
 
-OF OBEDIENCE (In Six Articles)
+OF OBEDIENCE
+(In Six Articles)
 
 We must now consider obedience, under which head there are six points of inquiry:
 
@@ -15776,7 +16072,8 @@ Among the moral virtues, the greater the thing which a man contemns that he may 
 Hence Gregory says (Moral. xxxv) that "obedience is rightly preferred to sacrifices, because by sacrifices another's body is slain whereas by obedience we slay our own will." Wherefore even any other acts of virtue are meritorious before God through being performed out of obedience to God's will. For were one to suffer even martyrdom, or to give all one's goods to the poor, unless one directed these things to the fulfilment of the divine will, which pertains directly to obedience, they could not be meritorious: as neither would they be if they were done without charity, which cannot exist apart from obedience. For it is written (1 John 2:4, 5): "He who saith that he knoweth God, and keepeth not His commandments, is a liar . . . but he that keepeth His word, in him in very deed the charity of God is perfected": and this because friends have the same likes and dislikes.
 
 Reply Obj. 1: Obedience proceeds from reverence, which pays worship and honor to a superior, and in this respect it is contained under different virtues, although considered in itself, as regarding the aspect of precept, it is one special virtue. Accordingly, in so far as it proceeds from reverence for a superior, it is contained, in a way, under observance; while in so far as it proceeds from reverence for one's parents, it is contained under piety; and in so far as it proceeds from reverence for God, it comes under religion, and pertains to devotion, which is the principal act of religion.
-Wherefore from this point of view it is more praiseworthy to obey God than to offer sacrifice, as well as because, "in a sacrifice we slay another's body, whereas by obedience we slay our own will," as Gregory says (Moral. xxxv). As to the special case in which Samuel spoke, it would have been better for Saul to obey God than to offer in sacrifice the fat animals of the Amalekites against the commandment of God.
+Wherefore from this point of view it is more praiseworthy to obey God than to offer sacrifice, as well as because, "in a sacrifice we slay another's body, whereas by obedience we slay our own will," as
+Gregory says (Moral. xxxv). As to the special case in which Samuel spoke, it would have been better for Saul to obey God than to offer in sacrifice the fat animals of the Amalekites against the commandment of God.
 
 Reply Obj. 2: All acts of virtue, in so far as they come under a precept, belong to obedience. Wherefore according as acts of virtue act causally or dispositively towards their generation and preservation, obedience is said to ingraft and protect all virtues.
 And yet it does not follow that obedience takes precedence of all virtues absolutely, for two reasons. First, because though an act of virtue come under a precept, one may nevertheless perform that act of virtue without considering the aspect of precept. Consequently, if there be any virtue, whose object is naturally prior to the precept, that virtue is said to be naturally prior to obedience. Such a virtue is faith, whereby we come to know the sublime nature of divine authority, by reason of which the power to command is competent to God. Secondly, because infusion of grace and virtues may precede, even in point of time, all virtuous acts: and in this way obedience is not prior to all virtues, neither in point of time nor by nature.
@@ -15845,7 +16142,8 @@ Obj. 3: Further, men are not bound to obey robbers, who oppress them with violen
 
 _On the contrary,_ It is written (Titus 3:1): "Admonish them to be subject to princes and powers," and (1 Pet. 2:13, 14): "Be ye subject . . . to every human creature for God's sake: whether it be to the king as excelling, or to governors as sent by him."
 
-_I answer that,_ Faith in Christ is the origin and cause of justice, according to Rom. 3:22, "The justice of God by faith of Jesus Christ:" wherefore faith in Christ does not void the order of justice, but strengthens it. Now the order of justice requires that subjects obey their superiors, else the stability of human affairs would cease. Hence faith in Christ does not excuse the faithful from the obligation of obeying secular princes.
+_I answer that,_ Faith in Christ is the origin and cause of justice, according to Rom. 3:22, "The justice of God by faith of Jesus
+Christ:" wherefore faith in Christ does not void the order of justice, but strengthens it. Now the order of justice requires that subjects obey their superiors, else the stability of human affairs would cease. Hence faith in Christ does not excuse the faithful from the obligation of obeying secular princes.
 
 Reply Obj. 1: As stated above (A. 5), subjection whereby one man is bound to another regards the body; not the soul, which retains its liberty. Now, in this state of life we are freed by the grace of Christ from defects of the soul, but not from defects of the body, as the Apostle declares by saying of himself (Rom. 7:23) that in his mind he served the law of God, but in his flesh the law of sin.
 Wherefore those that are made children of God by grace are free from the spiritual bondage of sin, but not from the bodily bondage, whereby they are held bound to earthly masters, as a gloss observes on 1 Tim. 6:1, "Whosoever are servants under the yoke," etc.
@@ -15856,7 +16154,8 @@ Reply Obj. 3: Man is bound to obey secular princes in so far as this is required
 
 QUESTION 105
 
-OF DISOBEDIENCE (In Two Articles)
+OF DISOBEDIENCE
+(In Two Articles)
 
 We must now consider disobedience, under which head there are two points of inquiry:
 
@@ -15919,7 +16218,8 @@ Reply Obj. 3: The first sin of our first parent, from which sin was transmitted 
 
 QUESTION 106
 
-OF THANKFULNESS OR GRATITUDE (In Six Articles)
+OF THANKFULNESS OR GRATITUDE
+(In Six Articles)
 
 We must now consider thankfulness or gratitude, and ingratitude.
 Concerning thankfulness there are six points of inquiry:
@@ -15938,7 +16238,8 @@ Concerning thankfulness there are six points of inquiry:
 
 FIRST ARTICLE [II-II, Q. 106, Art. 1]
 
-Whether Thankfulness Is a Special Virtue, Distinct from Other Virtues?
+Whether Thankfulness Is a Special Virtue, Distinct from Other
+Virtues?
 
 Objection 1: It seems that thankfulness is not a special virtue, distinct from other virtues. For we have received the greatest benefits from God, and from our parents. Now the honor which we pay to God in return belongs to the virtue of religion, and the honor with which we repay our parents belongs to the virtue of piety.
 Therefore thankfulness or gratitude is not distinct from the other virtues.
@@ -16037,7 +16338,8 @@ Reply Obj. 3: Favors also should be conferred at a convenient time and one shoul
 
 FIFTH ARTICLE [II-II, Q. 106, Art. 5]
 
-Whether in Giving Thanks We Should Look at the Benefactor's Disposition or at the Deed?
+Whether in Giving Thanks We Should Look at the Benefactor's
+Disposition or at the Deed?
 
 Objection 1: It seems that in repaying favors we should not look at the benefactor's disposition but at the deed. For repayment is due to beneficence, and beneficence consists in deeds, as the word itself denotes. Therefore in repaying favors we should look at the deed.
 
@@ -16081,7 +16383,8 @@ Reply Obj. 3: As in injustice, which is a cardinal virtue, we consider equality 
 
 QUESTION 107
 
-OF INGRATITUDE (In Four Articles)
+OF INGRATITUDE
+(In Four Articles)
 
 We must now consider ingratitude, under which head there are four points of inquiry:
 
@@ -16188,7 +16491,8 @@ Reply Obj. 3: He that bestows a favor must not at once act the part of a punishe
 
 QUESTION 108
 
-OF VENGEANCE (In Four Articles)
+OF VENGEANCE
+(In Four Articles)
 
 We must now consider vengeance, under which head there are four points of inquiry:
 
@@ -16272,7 +16576,8 @@ Obj. 3: Further, to punish a man publicly for his sin seems to publish his sin: 
 _On the contrary,_ These punishments are fixed by the divine law as appears from what we have said above (I-II, Q. 105, A. 2).
 
 _I answer that,_ Vengeance is lawful and virtuous so far as it tends to the prevention of evil. Now some who are not influenced by motive of virtue are prevented from committing sin, through fear of losing those things which they love more than those they obtain by sinning, else fear would be no restraint to sin. Consequently vengeance for sin should be taken by depriving a man of what he loves most. Now the things which man loves most are life, bodily safety, his own freedom, and external goods such as riches, his country and his good name.
-Wherefore, according to Augustine's reckoning (De Civ. Dei xxi), "Tully writes that the laws recognize eight kinds of punishment": namely, "death," whereby man is deprived of life; "stripes," "retaliation," or the loss of eye for eye, whereby man forfeits his bodily safety; "slavery," and "imprisonment," whereby he is deprived of freedom; "exile" whereby he is banished from his country; "fines," whereby he is mulcted in his riches; "ignominy," whereby he loses his good name.
+Wherefore, according to Augustine's reckoning (De Civ. Dei xxi), "Tully writes that the laws recognize eight kinds of punishment": namely, "death," whereby man is deprived of life; "stripes,"
+"retaliation," or the loss of eye for eye, whereby man forfeits his bodily safety; "slavery," and "imprisonment," whereby he is deprived of freedom; "exile" whereby he is banished from his country; "fines," whereby he is mulcted in his riches; "ignominy," whereby he loses his good name.
 
 Reply Obj. 1: Our Lord forbids the uprooting of the cockle, when there is fear lest the wheat be uprooted together with it. But sometimes the wicked can be uprooted by death, not only without danger, but even with great profit, to the good. Wherefore in such a case the punishment of death may be inflicted on sinners.
 
@@ -16282,7 +16587,8 @@ Reply Obj. 3: The very fact that the punishment, whether of death or of any kind
 
 FOURTH ARTICLE [II-II, Q. 108, Art. 4]
 
-Whether Vengeance Should Be Taken on Those Who Have Sinned Involuntarily?
+Whether Vengeance Should Be Taken on Those Who Have Sinned
+Involuntarily?
 
 Objection 1: It seems that vengeance should be taken on those who have sinned involuntarily. For the will of one man does not follow from the will of another. Yet one man is punished for another, according to Ex. 20:5, "I am . . . God . . . jealous, visiting the iniquity of the fathers upon the children, unto the third and fourth generation." Thus for the sin of Cham, his son Chanaan was cursed (Gen. 9:25) and for the sin of Giezi, his descendants were struck with leprosy (4 Kings 5). Again the blood of Christ lays the descendants of the Jews under the ban of punishment, for they said (Matt. 27:25): "His blood be upon us and upon our children." Moreover we read (Josue 7) that the people of Israel were delivered into the hands of their enemies for the sin of Achan, and that the same people were overthrown by the Philistines on account of the sin of the sons of Heli (1 Kings 4). Therefore a person is to be punished without having deserved it voluntarily.
 
@@ -16322,7 +16628,8 @@ Reply Obj. 5: The other apostles were distressed about the sin of Judas, in the 
 
 QUESTION 109
 
-OF TRUTH (In Four Articles)
+OF TRUTH
+(In Four Articles)
 
 We must now consider truth and the vices opposed thereto. Concerning truth there are four points of inquiry:
 
@@ -16431,7 +16738,8 @@ _______________________
 
 QUESTION 110
 
-OF THE VICES OPPOSED TO TRUTH, AND FIRST OF LYING (In Four Articles)
+OF THE VICES OPPOSED TO TRUTH, AND FIRST OF LYING
+(In Four Articles)
 
 We must now consider the vices opposed to truth, and (1) lying:
 (2) dissimulation or hypocrisy: (3) boasting and the opposite vice.
@@ -16455,7 +16763,8 @@ Objection 1: It seems that lying is not always opposed to truth. For opposites a
 Obj. 2: Further, the virtue of truth applies not only to words but also to deeds, since according to the Philosopher (Ethic. iv, 7) by this virtue one tells the truth both in one's speech and in one's life. But lying applies only to words, for Augustine says (Contra Mend. xii) that "a lie is a false signification by words."
 Accordingly, it seems that lying is not directly opposed to the virtue of truth.
 
-Obj. 3: Further, Augustine says (Lib. De Mendac. iii) that the "liar's sin is the desire to deceive." But this is not opposed to truth, but rather to benevolence or justice. Therefore lying is not opposed to truth.
+Obj. 3: Further, Augustine says (Lib. De Mendac. iii) that the
+"liar's sin is the desire to deceive." But this is not opposed to truth, but rather to benevolence or justice. Therefore lying is not opposed to truth.
 
 _On the contrary,_ Augustine says (Contra Mend. x): "Let no one doubt that it is a lie to tell a falsehood in order to deceive. Wherefore a false statement uttered with intent to deceive is a manifest lie."
 But this is opposed to truth. Therefore lying is opposed to truth.
@@ -16482,7 +16791,8 @@ SECOND ARTICLE [II-II, Q. 110, Art. 2]
 Whether Lies Are Sufficiently Divided into Officious, Jocose, and Mischievous Lies?
 
 Objection 1: It seems that lies are not sufficiently divided into "officious," "jocose" and "mischievous" lies. For a division should be made according to that which pertains to a thing by reason of its nature, as the Philosopher states (Metaph. vii, text. 43; De Part.
-Animal i, 3). But seemingly the intention of the effect resulting from a moral act is something beside and accidental to the species of that act, so that an indefinite number of effects can result from one act. Now this division is made according to the intention of the effect: for a "jocose" lie is told in order to make fun, an "officious" lie for some useful purpose, and a "mischievous" lie in order to injure someone. Therefore lies are unfittingly divided in this way.
+Animal i, 3). But seemingly the intention of the effect resulting from a moral act is something beside and accidental to the species of that act, so that an indefinite number of effects can result from one act. Now this division is made according to the intention of the effect: for a "jocose" lie is told in order to make fun, an
+"officious" lie for some useful purpose, and a "mischievous" lie in order to injure someone. Therefore lies are unfittingly divided in this way.
 
 Obj. 2: Further, Augustine (Contra Mendac. xiv) gives eight kinds of lies. The first is "in religious doctrine"; the second is "a lie that profits no one and injures someone"; the third "profits one party so as to injure another"; the fourth is "told out of mere lust of lying and deceiving"; the fifth is "told out of the desire to please"; the sixth "injures no one, and profits someone in saving his money"; the seventh "injures no one and profits someone in saving him from death"; the eighth "injures no one, and profits someone in saving him from defilement of the body." Therefore it seems that the first division of lies is insufficient.
 
@@ -16536,7 +16846,8 @@ Reply Obj. 2: The midwives were rewarded, not for their lie, but for their fear 
 
 Reply Obj. 3: In Holy Writ, as Augustine observes (Lib. De Mend. v), the deeds of certain persons are related as examples of perfect virtue: and we must not believe that such persons were liars. If, however, any of their statements appear to be untruthful, we must understand such statements to have been figurative and prophetic.
 Hence Augustine says (Lib. De Mend. v): "We must believe that whatever is related of those who, in prophetical times, are mentioned as being worthy of credit, was done and said by them prophetically."
-As to Abraham "when he said that Sara was his sister, he wished to hide the truth, not to tell a lie, for she is called his sister since she was the daughter of his father," Augustine says (QQ. Super. Gen. xxvi; Contra Mend. x; Contra Faust. xxii). Wherefore Abraham himself said (Gen. 20:12): "She is truly my sister, the daughter of my father, and not the daughter of my mother," being related to him on his father's side. Jacob's assertion that he was Esau, Isaac's first-born, was spoken in a mystical sense, because, to wit, the latter's birthright was due to him by right: and he made use of this mode of speech being moved by the spirit of prophecy, in order to signify a mystery, namely, that the younger people, i.e. the Gentiles, should supplant the first-born, i.e. the Jews.
+As to Abraham "when he said that Sara was his sister, he wished to hide the truth, not to tell a lie, for she is called his sister since she was the daughter of his father," Augustine says (QQ. Super. Gen. xxvi; Contra Mend. x; Contra Faust. xxii). Wherefore Abraham himself said (Gen. 20:12): "She is truly my sister, the daughter of my father, and not the daughter of my mother," being related to him on his father's side. Jacob's assertion that he was Esau, Isaac's first-born, was spoken in a mystical sense, because, to wit, the latter's birthright was due to him by right: and he made use of this mode of speech being moved by the spirit of prophecy, in order to signify a mystery, namely, that the younger people, i.e. the
+Gentiles, should supplant the first-born, i.e. the Jews.
 
 Some, however, are commended in the Scriptures, not on account of perfect virtue, but for a certain virtuous disposition, seeing that it was owing to some praiseworthy sentiment that they were moved to do certain undue things. It is thus that Judith is praised, not for lying to Holofernes, but for her desire to save the people, to which end she exposed herself to danger. And yet one might also say that her words contain truth in some mystical sense.
 
@@ -16584,7 +16895,8 @@ Reply Obj. 5: Some say that for the perfect every lie is a mortal sin. But this 
 
 QUESTION 111
 
-OF DISSIMULATION AND HYPOCRISY (In Four Articles)
+OF DISSIMULATION AND HYPOCRISY
+(In Four Articles)
 
 In due sequence we must consider dissimulation and hypocrisy. Under this head there are four points of inquiry:
 
@@ -16601,7 +16913,8 @@ FIRST ARTICLE [II-II, Q. 111, Art. 1]
 
 Whether All Dissimulation Is a Sin?
 
-Objection 1: It seems that not all dissimulation is a sin. For it is written (Luke 24:28) that our Lord "pretended [Douay: 'made as though'] he would go farther"; and Ambrose in his book on the Patriarchs (De Abraham i) says of Abraham that he "spoke craftily to his servants, when he said" (Gen. 22:5): "I and the boy will go with speed as far as yonder, and after we have worshipped, will return to you." Now to pretend and to speak craftily savor of dissimulation: and yet it is not to be said that there was sin in Christ or Abraham.
+Objection 1: It seems that not all dissimulation is a sin. For it is written (Luke 24:28) that our Lord "pretended [Douay: 'made as though'] he would go farther"; and Ambrose in his book on the
+Patriarchs (De Abraham i) says of Abraham that he "spoke craftily to his servants, when he said" (Gen. 22:5): "I and the boy will go with speed as far as yonder, and after we have worshipped, will return to you." Now to pretend and to speak craftily savor of dissimulation: and yet it is not to be said that there was sin in Christ or Abraham.
 Therefore not all dissimulation is a sin.
 
 Obj. 2: Further, no sin is profitable. But according to Jerome, in his commentary on Gal. 2:11, "When Peter [Vulg.: 'Cephas'] was come to Antioch:--The example of Jehu, king of Israel, who slew the priest of Baal, pretending that he desired to worship idols, should teach us that dissimulation is useful and sometimes to be employed"; and David "changed his countenance before" Achis, king of Geth (1 Kings 21:13).
@@ -16617,7 +16930,8 @@ _On the contrary,_ A gloss on Isa. 16:14, "In three years," etc., says: "Of the 
 _I answer that,_ As stated above (Q. 109, A. 3; Q. 110, A. 1), it belongs to the virtue of truth to show oneself outwardly by outward signs to be such as one is. Now outward signs are not only words, but also deeds. Accordingly just as it is contrary to truth to signify by words something different from that which is in one's mind, so also is it contrary to truth to employ signs of deeds or things to signify the contrary of what is in oneself, and this is what is properly denoted by dissimulation. Consequently dissimulation is properly a lie told by the signs of outward deeds. Now it matters not whether one lie in word or in any other way, as stated above (Q. 110, A. 1, Obj. 2). Wherefore, since every lie is a sin, as stated above (Q. 110, A. 3), it follows that also all dissimulation is a sin.
 
 Reply Obj. 1: As Augustine says (De QQ. Evang. ii), "To pretend is not always a lie: but only when the pretense has no signification, then it is a lie. When, however, our pretense refers to some signification, there is no lie, but a representation of the truth."
-And he cites figures of speech as an example, where a thing is "pretended," for we do not mean it to be taken literally but as a figure of something else that we wish to say. In this way our Lord "pretended He would go farther," because He acted as if wishing to go farther; in order to signify something figuratively either because He was far from their faith, according to Gregory (Hom. xxiii in Ev.); or, as Augustine says (De QQ. Evang. ii), because, "as He was about to go farther away from them by ascending into heaven, He was, so to speak, held back on earth by their hospitality."
+And he cites figures of speech as an example, where a thing is
+"pretended," for we do not mean it to be taken literally but as a figure of something else that we wish to say. In this way our Lord "pretended He would go farther," because He acted as if wishing to go farther; in order to signify something figuratively either because He was far from their faith, according to Gregory (Hom. xxiii in Ev.); or, as Augustine says (De QQ. Evang. ii), because, "as He was about to go farther away from them by ascending into heaven, He was, so to speak, held back on earth by their hospitality."
 
 Abraham also spoke figuratively. Wherefore Ambrose (De Abraham i) says that Abraham "foretold what he knew not": for he intended to return alone after sacrificing his son: but by his mouth the Lord expressed what He was about to do. It is evident therefore that neither dissembled.
 
@@ -16679,7 +16993,8 @@ FOURTH ARTICLE [II-II, Q. 111, Art. 4]
 
 Whether Hypocrisy Is Always a Mortal Sin?
 
-Objection 1: It seems that hypocrisy is always a mortal sin. For Jerome says on Isa. 16:14: "Of the two evils it is less to sin openly than to simulate holiness": and a gloss on Job 1:21 [*St. Augustine, on Ps. 63:7], "As it hath pleased the Lord," etc., says that "pretended justice is no justice, but a twofold sin": and again a gloss on Lam. 4:6, "The iniquity . . . of my people is made greater than the sin of Sodom," says: "He deplores the sins of the soul that falls into hypocrisy, which is a greater iniquity than the sin of Sodom." Now the sins of Sodom are mortal sin. Therefore hypocrisy is always a mortal sin.
+Objection 1: It seems that hypocrisy is always a mortal sin. For Jerome says on Isa. 16:14: "Of the two evils it is less to sin openly than to simulate holiness": and a gloss on Job 1:21 [*St. Augustine, on Ps. 63:7], "As it hath pleased the Lord," etc., says that
+"pretended justice is no justice, but a twofold sin": and again a gloss on Lam. 4:6, "The iniquity . . . of my people is made greater than the sin of Sodom," says: "He deplores the sins of the soul that falls into hypocrisy, which is a greater iniquity than the sin of Sodom." Now the sins of Sodom are mortal sin. Therefore hypocrisy is always a mortal sin.
 
 Obj. 2: Further, Gregory says (Moral. xxxi, 8) that hypocrites sin out of malice. But this is most grievous, for it pertains to the sin against the Holy Ghost. Therefore a hypocrite always sins mortally.
 
@@ -16701,7 +17016,8 @@ _______________________
 
 QUESTION 112
 
-OF BOASTING (In Two Articles)
+OF BOASTING
+(In Two Articles)
 
 We must now consider boasting and irony, which are parts of lying according to the Philosopher (Ethic. iv, 7). Under the first head, namely, boasting, there are two points of inquiry:
 
@@ -16723,7 +17039,8 @@ Obj. 3: Further, boasting seems to be occasioned by riches; wherefore it is writ
 
 _On the contrary,_ The Philosopher says (Ethic. ii, 7; iv, 7), that boasting is opposed to truth.
 
-_I answer that,_ _Jactantia_ (boasting) seems properly to denote the uplifting of self by words: since if a man wishes to throw (_jactare_) a thing far away, he lifts it up high. And to uplift oneself, properly speaking, is to talk of oneself above oneself [*Or 'tall-talking' as we should say in English]. This happens in two ways. For sometimes a man speaks of himself, not above what he is in himself, but above that which he is esteemed by men to be: and this the Apostle declines to do when he says (2 Cor. 12:6): "I forbear lest any man should think of me above that which he seeth in me, or anything he heareth of me." In another way a man uplifts himself in words, by speaking of himself above that which he is in reality. And since we should judge of things as they are in themselves, rather than as others deem them to be, it follows that boasting denotes more properly the uplifting of self above what one is in oneself, than the uplifting of self above what others think of one: although in either case it may be called boasting. Hence boasting properly so called is opposed to truth by way of excess.
+_I answer that,_ _Jactantia_ (boasting) seems properly to denote the uplifting of self by words: since if a man wishes to throw
+(_jactare_) a thing far away, he lifts it up high. And to uplift oneself, properly speaking, is to talk of oneself above oneself [*Or 'tall-talking' as we should say in English]. This happens in two ways. For sometimes a man speaks of himself, not above what he is in himself, but above that which he is esteemed by men to be: and this the Apostle declines to do when he says (2 Cor. 12:6): "I forbear lest any man should think of me above that which he seeth in me, or anything he heareth of me." In another way a man uplifts himself in words, by speaking of himself above that which he is in reality. And since we should judge of things as they are in themselves, rather than as others deem them to be, it follows that boasting denotes more properly the uplifting of self above what one is in oneself, than the uplifting of self above what others think of one: although in either case it may be called boasting. Hence boasting properly so called is opposed to truth by way of excess.
 
 Reply Obj. 1: This argument takes boasting as exceeding men's opinion.
 
@@ -16761,7 +17078,9 @@ To boast for the sake of glory or gain seems to involve an officious lie: provid
 
 QUESTION 113
 
-IRONY* (In Two Articles) [*Irony here must be given the signification of the Greek _eironia_, whence it is derived: dissimulation of one's own good points.]
+IRONY*
+(In Two Articles)
+[*Irony here must be given the signification of the Greek _eironia_, whence it is derived: dissimulation of one's own good points.]
 
 We must now consider irony, under which head there are two points of inquiry:
 
@@ -16779,7 +17098,8 @@ Objection 1: It seems that irony, which consists in belittling oneself, is not a
 
 Obj. 2: Further, Gregory says in a letter to Augustine, bishop of the English (Regist. xii): "It is the mark of a well-disposed mind to acknowledge one's fault when one is not guilty." But all sin is inconsistent with a well-disposed mind. Therefore irony is not a sin.
 
-Obj. 3: Further, it is not a sin to shun pride. But "some belittle themselves in words, so as to avoid pride," according to the Philosopher (Ethic. iv, 7). Therefore irony is not a sin.
+Obj. 3: Further, it is not a sin to shun pride. But "some belittle themselves in words, so as to avoid pride," according to the
+Philosopher (Ethic. iv, 7). Therefore irony is not a sin.
 
 _On the contrary,_ Augustine says (De Verb. Apost., Serm. xxix): "If thou liest on account of humility, if thou wert not a sinner before lying, thou hast become one by lying."
 
@@ -16823,7 +17143,8 @@ Reply Obj. 3: According to the words of Ecclus. 19:23, "There is one that humble
 
 QUESTION 114
 
-OF THE FRIENDLINESS WHICH IS CALLED AFFABILITY (In Two Articles)
+OF THE FRIENDLINESS WHICH IS CALLED AFFABILITY
+(In Two Articles)
 
 We must now consider the friendliness which is called affability, and the opposite vices which are flattery and quarreling. Concerning friendliness or affability, there are two points of inquiry:
 
@@ -16881,7 +17202,8 @@ This likeness consists in this, that we ought to behave towards all in a fitting
 
 QUESTION 115
 
-OF FLATTERY (In Two Articles)
+OF FLATTERY
+(In Two Articles)
 
 We must now consider the vices opposed to the aforesaid virtue:
 (1) Flattery, and (2) Quarreling. Concerning flattery there are two points of inquiry:
@@ -16899,14 +17221,16 @@ Objection 1: It seems that flattery is not a sin. For flattery consists in words
 
 Obj. 2: Further, evil is contrary to good, and blame to praise. But it is not a sin to blame evil. Neither, then, is it a sin to praise good, which seems to belong to flattery. Therefore flattery is not a sin.
 
-Obj. 3: Further, detraction is contrary to flattery. Wherefore Gregory says (Moral. xxii, 5) that detraction is a remedy against flattery. "It must be observed," says he, "that by the wonderful moderation of our Ruler, we are often allowed to be rent by detractions but are uplifted by immoderate praise, so that whom the voice of the flatterer upraises, the tongue of the detractor may humble." But detraction is an evil, as stated above (Q. 73, AA. 2, 3). Therefore flattery is a good.
+Obj. 3: Further, detraction is contrary to flattery. Wherefore
+Gregory says (Moral. xxii, 5) that detraction is a remedy against flattery. "It must be observed," says he, "that by the wonderful moderation of our Ruler, we are often allowed to be rent by detractions but are uplifted by immoderate praise, so that whom the voice of the flatterer upraises, the tongue of the detractor may humble." But detraction is an evil, as stated above (Q. 73, AA. 2, 3). Therefore flattery is a good.
 
 _On the contrary,_ A gloss on Ezech. 13:18, "Woe to them that sew cushions under every elbow," says, "that is to say, sweet flattery."
 Therefore flattery is a sin.
 
 _I answer that,_ As stated above (Q. 114, A. 1, ad 3), although the friendship of which we have been speaking, or affability, intends chiefly the pleasure of those among whom one lives, yet it does not fear to displease when it is a question of obtaining a certain good, or of avoiding a certain evil. Accordingly, if a man were to wish always to speak pleasantly to others, he would exceed the mode of pleasing, and would therefore sin by excess. If he do this with the mere intention of pleasing he is said to be "complaisant," according to the Philosopher (Ethic. iv, 6): whereas if he do it with the intention of making some gain out of it, he is called a "flatterer" or "adulator." As a rule, however, the term "flattery" is wont to be applied to all who wish to exceed the mode of virtue in pleasing others by words or deeds in their ordinary behavior towards their fellows.
 
-Reply Obj. 1: One may praise a person both well and ill, according as one observes or omits the due circumstances. For if while observing other due circumstances one were to wish to please a person by praising him, in order thereby to console him, or that he may strive to make progress in good, this will belong to the aforesaid virtue of friendship. But it would belong to flattery, if one wished to praise a person for things in which he ought not to be praised; since perhaps they are evil, according to Ps. 9:24, "The sinner is praised in the desires of his soul"; or they may be uncertain, according to Ecclus. 27:8, "Praise not a man before he speaketh," and again (Ecclus. 11:2), "Praise not a man for his beauty"; or because there may be fear lest human praise should incite him to vainglory, wherefore it is written, (Ecclus. 11:30), "Praise not any man before death." Again, in like manner it is right to wish to please a man in order to foster charity, so that he may make spiritual progress therein. But it would be sinful to wish to please men for the sake of vainglory or gain, or to please them in something evil, according to Ps. 52:6, "God hath scattered the bones of them that please men," and according to the words of the Apostle (Gal. 1:10), "If I yet pleased men, I should not be the servant of Christ."
+Reply Obj. 1: One may praise a person both well and ill, according as one observes or omits the due circumstances. For if while observing other due circumstances one were to wish to please a person by praising him, in order thereby to console him, or that he may strive to make progress in good, this will belong to the aforesaid virtue of friendship. But it would belong to flattery, if one wished to praise a person for things in which he ought not to be praised; since perhaps they are evil, according to Ps. 9:24, "The sinner is praised in the desires of his soul"; or they may be uncertain, according to Ecclus. 27:8, "Praise not a man before he speaketh," and again
+(Ecclus. 11:2), "Praise not a man for his beauty"; or because there may be fear lest human praise should incite him to vainglory, wherefore it is written, (Ecclus. 11:30), "Praise not any man before death." Again, in like manner it is right to wish to please a man in order to foster charity, so that he may make spiritual progress therein. But it would be sinful to wish to please men for the sake of vainglory or gain, or to please them in something evil, according to Ps. 52:6, "God hath scattered the bones of them that please men," and according to the words of the Apostle (Gal. 1:10), "If I yet pleased men, I should not be the servant of Christ."
 
 Reply Obj. 2: Even to blame evil is sinful, if due circumstances be not observed; and so too is it to praise good.
 
@@ -16924,7 +17248,8 @@ Obj. 2: Further, whoever does harm by words, harms himself no less than others: 
 Obj. 3: Further, it is written in the Decretals (D. XLVI, Cap. 3):
 "The cleric who shall be found to spend his time in flattery and treachery shall be degraded from his office." Now such a punishment as this is not inflicted save for mortal sin. Therefore flattery is a mortal sin.
 
-_On the contrary,_ Augustine in a sermon on Purgatory (xli, de Sanctis) reckons among slight sins, "if one desire to flatter any person of higher standing, whether of one's own choice, or out of necessity."
+_On the contrary,_ Augustine in a sermon on Purgatory (xli, de
+Sanctis) reckons among slight sins, "if one desire to flatter any person of higher standing, whether of one's own choice, or out of necessity."
 
 _I answer that,_ As stated above (Q. 112, A. 2), a mortal sin is one that is contrary to charity. Now flattery is sometimes contrary to charity and sometimes not. It is contrary to charity in three ways.
 First, by reason of the very matter, as when one man praises another's sin: for this is contrary to the love of God, against Whose justice he speaks, and contrary to the love of his neighbor, whom he encourages to sin. Wherefore this is a mortal sin, according to Isa. 5:20. "Woe to you that call evil good." Secondly, by reason of the intention, as when one man flatters another, so that by deceiving him he may injure him in body or in soul; this is also a mortal sin, and of this it is written (Prov. 27:6): "Better are the wounds of a friend than the deceitful kisses of an enemy." Thirdly, by way of occasion, as when the praise of a flatterer, even without his intending it, becomes to another an occasion of sin. In this case it is necessary to consider, whether the occasion were given or taken, and how grievous the consequent downfall, as may be understood from what has been said above concerning scandal (Q. 43, AA. 3, 4). If, however, one man flatters another from the mere craving to please others, or again in order to avoid some evil, or to acquire something in a case of necessity, this is not contrary to charity. Consequently it is not a mortal but a venial sin.
@@ -16937,7 +17262,8 @@ Reply Obj. 3: The passage quoted refers to the man who flatters another treacher
 
 QUESTION 116
 
-OF QUARRELING (In Two Articles)
+OF QUARRELING
+(In Two Articles)
 
 We must now consider quarreling; concerning which there are two points of inquiry:
 
@@ -16948,7 +17274,8 @@ _______________________
 
 FIRST ARTICLE [II-II, Q. 116, Art. 1]
 
-Whether Quarreling Is Opposed to the Virtue of Friendship or Affability?
+Whether Quarreling Is Opposed to the Virtue of Friendship or
+Affability?
 
 Objection 1: It seems that quarreling is not opposed to the virtue of friendship or affability. For quarreling seems to pertain to discord, just as contention does. But discord is opposed to charity, as stated above (Q. 37, A. 1). Therefore quarreling is also.
 
@@ -16991,7 +17318,8 @@ Reply Obj. 3: As stated in the objection, shame regards the vileness of a sin; w
 
 QUESTION 117
 
-OF LIBERALITY (In Six Articles)
+OF LIBERALITY
+(In Six Articles)
 
 We must now consider liberality and the opposite vices, namely, covetousness and prodigality.
 
@@ -17049,7 +17377,8 @@ Obj. 2: Further, it belongs to a liberal man to make use of any kind of wealth. 
 
 Obj. 3: Further, different virtues have different matter, since habits are distinguished by their objects. But external things are the matter of distributive and commutative justice. Therefore they are not the matter of liberality.
 
-_On the contrary,_ The Philosopher says (Ethic. iv, 1) that "liberality seems to be a mean in the matter of money."
+_On the contrary,_ The Philosopher says (Ethic. iv, 1) that
+"liberality seems to be a mean in the matter of money."
 
 _I answer that,_ According to the Philosopher (Ethic. iv, 1) it belongs to the liberal man to part with things. Hence liberality is also called open-handedness (_largitas_), because that which is open does not withhold things but parts with them. The term "liberality" seems also to allude to this, since when a man quits hold of a thing he frees it (_liberat_), so to speak, from his keeping and ownership, and shows his mind to be free of attachment thereto. Now those things which are the subject of a man's free-handedness towards others are the goods he possesses, which are denoted by the term "money."
 Therefore the proper matter of liberality is money.
@@ -17065,7 +17394,8 @@ THIRD ARTICLE [II-II, Q. 117, Art. 3]
 Whether Using Money Is the Act of Liberality?
 
 Objection 1: It seems that using money is not the act of liberality.
-For different virtues have different acts. But using money is becoming to other virtues, such as justice and magnificence.
+For different virtues have different acts. But using money is
+becoming to other virtues, such as justice and magnificence.
 Therefore it is not the proper act of liberality.
 
 Obj. 2: Further, it belongs to a liberal man, not only to give but also to receive and keep. But receiving and keeping do not seem to be connected with the use of money. Therefore using money seems to be unsuitably assigned as the proper act of liberality.
@@ -17098,7 +17428,8 @@ Obj. 4: Further, man is bound to look after himself rather than others. But by s
 
 _On the contrary,_ The Philosopher says (Ethic. iv, 1) that "it belongs to a liberal man to surpass in giving."
 
-_I answer that,_ It is proper to a liberal man to use money. Now the use of money consists in parting with it. For the acquisition of money is like generation rather than use: while the keeping of money, in so far as it is directed to facilitate the use of money, is like a habit. Now in parting with a thing--for instance, when we throw something--the farther we put it away the greater the force (_virtus_) employed. Hence parting with money by giving it to others proceeds from a greater virtue than when we spend it on ourselves.
+_I answer that,_ It is proper to a liberal man to use money. Now the use of money consists in parting with it. For the acquisition of money is like generation rather than use: while the keeping of money, in so far as it is directed to facilitate the use of money, is like a habit. Now in parting with a thing--for instance, when we throw something--the farther we put it away the greater the force
+(_virtus_) employed. Hence parting with money by giving it to others proceeds from a greater virtue than when we spend it on ourselves.
 But it is proper to a virtue as such to tend to what is more perfect, since "virtue is a kind of perfection" (Phys. vii, text. 17, 18).
 Therefore a liberal man is praised chiefly for giving.
 
@@ -17159,9 +17490,12 @@ Reply Obj. 3: The friendship whereby a liberal man is beloved is not that which 
 
 QUESTION 118
 
-OF THE VICES OPPOSED TO LIBERALITY, AND IN THE FIRST PLACE, OF COVETOUSNESS (In Eight Articles)
+OF THE VICES OPPOSED TO LIBERALITY, AND IN THE FIRST PLACE, OF
+COVETOUSNESS
+(In Eight Articles)
 
-We must now consider the vices opposed to liberality: and (1) covetousness; (2) prodigality.
+We must now consider the vices opposed to liberality: and
+(1) covetousness; (2) prodigality.
 
 Under the first head there are eight points of inquiry:
 
@@ -17211,7 +17545,8 @@ Whether Covetousness Is a Special Sin?
 
 Objection 1: It seems that covetousness is not a special sin. For Augustine says (De Lib. Arb. iii): "Covetousness, which in Greek is called _philargyria_, applies not only to silver or money, but also to anything that is desired immoderately." Now in every sin there is immoderate desire of something, because sin consists in turning away from the immutable good, and adhering to mutable goods, as stated above (I-II, Q. 71, A. 6, Obj. 3). Therefore covetousness is a general sin.
 
-Obj. 2: Further, according to Isidore (Etym. x), "the covetous (_avarus_) man" is so called because he is "greedy for brass (_avidus aeris_)," i.e. money: wherefore in Greek covetousness is called _philargyria_, i.e. "love of silver." Now silver, which stands for money, signifies all external goods the value of which can be measured by money, as stated above (Q. 117, A. 2, ad 2). Therefore covetousness is a desire for any external thing: and consequently seems to be a general sin.
+Obj. 2: Further, according to Isidore (Etym. x), "the covetous
+(_avarus_) man" is so called because he is "greedy for brass (_avidus aeris_)," i.e. money: wherefore in Greek covetousness is called _philargyria_, i.e. "love of silver." Now silver, which stands for money, signifies all external goods the value of which can be measured by money, as stated above (Q. 117, A. 2, ad 2). Therefore covetousness is a desire for any external thing: and consequently seems to be a general sin.
 
 Obj. 3: Further, a gloss on Rom. 7:7, "For I had not known concupiscence," says: "The law is good, since by forbidding concupiscence, it forbids all evil." Now the law seems to forbid especially the concupiscence of covetousness: hence it is written (Ex. 20:17): "Thou shalt not covet thy neighbor's goods." Therefore the concupiscence of covetousness is all evil, and so covetousness is a general sin.
 
@@ -17220,7 +17555,10 @@ _On the contrary,_ Covetousness is numbered together with other special sins (Ro
 _I answer that,_ Sins take their species from their objects, as stated above (I-II, Q. 72, A. 1). Now the object of a sin is the good towards which an inordinate appetite tends. Hence where there is a special aspect of good inordinately desired, there is a special kind of sin. Now the useful good differs in aspect from the delightful good. And riches, as such, come under the head of useful good, since they are desired under the aspect of being useful to man.
 Consequently covetousness is a special sin, forasmuch as it is an immoderate love of having possessions, which are comprised under the name of money, whence covetousness (_avaritia_) is denominated.
 
-Since, however, the verb "to have," which seems to have been originally employed in connection with possessions whereof we are absolute masters, is applied to many other things (thus a man is said to have health, a wife, clothes, and so forth, as stated in _De Praedicamentis_), consequently the term "covetousness" has been amplified to denote all immoderate desire for having anything whatever. Thus Gregory says in a homily (xvi in Ev.) that "covetousness is a desire not only for money, but also for knowledge and high places, when prominence is immoderately sought after." In this way covetousness is not a special sin: and in this sense Augustine speaks of covetousness in the passage quoted in the First Objection. Wherefore this suffices for the Reply to the First Objection.
+Since, however, the verb "to have," which seems to have been originally employed in connection with possessions whereof we are absolute masters, is applied to many other things (thus a man is said to have health, a wife, clothes, and so forth, as stated in _De Praedicamentis_), consequently the term "covetousness" has been amplified to denote all immoderate desire for having anything whatever. Thus Gregory says in a homily (xvi in Ev.) that
+"covetousness is a desire not only for money, but also for knowledge and high places, when prominence is immoderately sought after." In this way covetousness is not a special sin: and in this sense
+Augustine speaks of covetousness in the passage quoted in the First Objection. Wherefore this suffices for the Reply to the First
+Objection.
 
 Reply Obj. 2: All those external things that are subject to the uses of human life are comprised under the term "money," inasmuch as they have the aspect of useful good. But there are certain external goods that can be obtained by money, such as pleasures, honors, and so forth, which are desirable under another aspect. Wherefore the desire for such things is not properly called covetousness, in so far as it is a special vice.
 
@@ -17372,13 +17710,15 @@ Reply Obj. 2: These three are distinguished as stated in the Article.
 
 Reply Obj. 3: These nine are reducible to the seven aforesaid. For lying and false witnessing are comprised under falsehood, since false witnessing is a special kind of lie, just as theft is a special kind of fraud, wherefore it is comprised under fraud; and greed of filthy lucre belongs to restlessness; rapacity is comprised under violence, since it is a species thereof; and inhumanity is the same as insensibility to mercy.
 
-Reply Obj. 4: The vices mentioned by Aristotle are species rather than daughters of illiberality or covetousness. For a man may be said to be illiberal or covetous through a defect in giving. If he gives but little he is said to be "sparing"; if nothing, he is "tightfisted": if he gives with great reluctance, he is said to be _kyminopristes_ ("skinflint"), a cumin-seller, as it were, because he makes a great fuss about things of little value. Sometimes a man is said to be illiberal or covetous, through an excess in receiving, and this in two ways. In one way, through making money by disgraceful means, whether in performing shameful and servile works by means of illiberal practices, or by acquiring more through sinful deeds, such as whoredom or the like, or by making a profit where one ought to have given gratis, as in the case of usury, or by laboring much to make little profit. In another way, in making money by unjust means, whether by using violence on the living, as robbers do, or by despoiling the dead, or by preying on one's friends, as gamblers do.
+Reply Obj. 4: The vices mentioned by Aristotle are species rather than daughters of illiberality or covetousness. For a man may be said to be illiberal or covetous through a defect in giving. If he gives but little he is said to be "sparing"; if nothing, he is
+"tightfisted": if he gives with great reluctance, he is said to be _kyminopristes_ ("skinflint"), a cumin-seller, as it were, because he makes a great fuss about things of little value. Sometimes a man is said to be illiberal or covetous, through an excess in receiving, and this in two ways. In one way, through making money by disgraceful means, whether in performing shameful and servile works by means of illiberal practices, or by acquiring more through sinful deeds, such as whoredom or the like, or by making a profit where one ought to have given gratis, as in the case of usury, or by laboring much to make little profit. In another way, in making money by unjust means, whether by using violence on the living, as robbers do, or by despoiling the dead, or by preying on one's friends, as gamblers do.
 
 Reply Obj. 5: Just as liberality is about moderate sums of money, so is illiberality. Wherefore tyrants who take great things by violence, are said to be, not illiberal, but unjust. _______________________
 
 QUESTION 119
 
-OF PRODIGALITY (In Three Articles)
+OF PRODIGALITY
+(In Three Articles)
 
 We must now consider prodigality, under which head there are three points of inquiry:
 
@@ -17455,7 +17795,8 @@ Reply Obj. 3: All vices are opposed to prudence, even as all virtues are directe
 
 QUESTION 120
 
-OF "EPIKEIA" OR EQUITY (In Two Articles)
+OF "EPIKEIA" OR EQUITY
+(In Two Articles)
 
 We must now consider "epikeia," under which head there are two points of inquiry:
 
@@ -17512,7 +17853,8 @@ Reply Obj. 3: It belongs to _epikeia_ to moderate something, namely, the observa
 
 QUESTION 121
 
-OF PIETY (In Two Articles)
+OF PIETY
+(In Two Articles)
 
 We must now consider the gift that corresponds to justice; namely, piety. Under this head there are two points of inquiry:
 
@@ -17567,7 +17909,8 @@ Reply Obj. 3: In the fruits goodness and benignity may be directly ascribed to p
 
 QUESTION 122
 
-OF THE PRECEPTS OF JUSTICE (In Six Articles)
+OF THE PRECEPTS OF JUSTICE
+(In Six Articles)
 
 We must now consider the precepts of justice, under which head there are six points of inquiry:
 
@@ -17672,7 +18015,8 @@ FOURTH ARTICLE [II-II, Q. 122, Art. 4]
 Whether the Third Precept of the Decalogue, Concerning the Hallowing of the Sabbath, Is Fittingly Expressed?
 
 Objection 1: It seems that the third precept of the decalogue, concerning the hallowing of the Sabbath, is unfittingly expressed.
-For this, understood spiritually, is a general precept: since Bede in commenting on Luke 13:14, "The ruler of the synagogue being angry that He had healed on the Sabbath," says (Comment. iv): "The Law forbids, not to heal man on the Sabbath, but to do servile works," i.e. "to burden oneself with sin." Taken literally it is a ceremonial precept, for it is written (Ex. 31:13): "See that you keep My Sabbath: because it is a sign between Me and you in your generations." Now the precepts of the decalogue are both spiritual and moral. Therefore it is unfittingly placed among the precepts of the decalogue.
+For this, understood spiritually, is a general precept: since Bede in commenting on Luke 13:14, "The ruler of the synagogue being angry that He had healed on the Sabbath," says (Comment. iv): "The Law forbids, not to heal man on the Sabbath, but to do servile works," i.e. "to burden oneself with sin." Taken literally it is a ceremonial precept, for it is written (Ex. 31:13): "See that you keep My
+Sabbath: because it is a sign between Me and you in your generations." Now the precepts of the decalogue are both spiritual and moral. Therefore it is unfittingly placed among the precepts of the decalogue.
 
 Obj. 2: Further, the ceremonial precepts of the Law contain "sacred things, sacrifices, sacraments and observances," as stated above (I-II, Q. 101, A. 4). Now sacred things comprised not only sacred days, but also sacred places and sacred vessels, and so on. Moreover, there were many sacred days other than the Sabbath. Therefore it was unfitting to omit all other ceremonial observances and to mention only that of the Sabbath.
 
@@ -17684,7 +18028,8 @@ _On the contrary,_ stands the authority of Scripture.
 
 _I answer that,_ The obstacles to true religion being removed by the first and second precepts of the decalogue, as stated above (AA. 2, 3), it remained for the third precept to be given whereby man is established in true religion. Now it belongs to religion to give worship to God: and just as the Divine scriptures teach the interior worship under the guise of certain corporal similitudes, so is external worship given to God under the guise of sensible signs. And since for the most part man is induced to pay interior worship, consisting in prayer and devotion, by the interior prompting of the Holy Ghost, a precept of the Law as necessary respecting the exterior worship that consists in sensible signs. Now the precepts of the decalogue are, so to speak, first and common principles of the Law, and consequently the third precept of the decalogue describes the exterior worship of God as the sign of a universal boon that concerns all. This universal boon was the work of the Creation of the world, from which work God is stated to have rested on the seventh day: and sign of this we are commanded to keep holy seventh day--that is, to set it aside as a day to be given to God. Hence after the precept about the hallowing of the Sabbath the reason for it is given: "For in six days the Lord made heaven and earth . . . and rested on the seventh day."
 
-Reply Obj. 1: The precept about hallowing the Sabbath, understood literally, is partly moral and partly ceremonial. It is a moral precept in the point of commanding man to aside a certain time to be given to Divine things. For there is in man a natural inclination to set aside a certain time for each necessary thing, such as refreshment of the body, sleep, and so forth. Hence according to the dictate of reason, man sets aside a certain time for spiritual refreshment, by which man's mind is refreshed in God. And thus to have a certain time set aside for occupying oneself with Divine things is the matter of a moral precept. But, in so far as this precept specializes the time as a sign representing the Creation of the world, it is a ceremonial precept. Again, it is a ceremonial precept in its allegorical signification, as representative of Christ's rest in the tomb on the seventh day: also in its moral signification, as representing cessation from all sinful acts, and the mind's rest in God, in which sense, too, it is a general precept.
+Reply Obj. 1: The precept about hallowing the Sabbath, understood literally, is partly moral and partly ceremonial. It is a moral precept in the point of commanding man to aside a certain time to be given to Divine things. For there is in man a natural inclination to set aside a certain time for each necessary thing, such as refreshment of the body, sleep, and so forth. Hence according to the dictate of reason, man sets aside a certain time for spiritual refreshment, by which man's mind is refreshed in God. And thus to have a certain time set aside for occupying oneself with Divine things is the matter of a moral precept. But, in so far as this precept specializes the time as a sign representing the Creation of the world, it is a ceremonial precept. Again, it is a ceremonial precept in its allegorical signification, as representative of
+Christ's rest in the tomb on the seventh day: also in its moral signification, as representing cessation from all sinful acts, and the mind's rest in God, in which sense, too, it is a general precept.
 Again, it is a ceremonial precept in its analogical signification, as foreshadowing the enjoyment of God in heaven. Hence the precept about hallowing the Sabbath is placed among the precepts of the decalogue, as a moral, but not as a ceremonial precept.
 
 Reply Obj. 2: The other ceremonies of the Law are signs of certain particular Divine works: but the observance of the Sabbath is representative of a general boon, namely, the production of all creatures. Hence it was fitting that it should be placed among the general precepts of the decalogue, rather than any other ceremonial precept of the Law.
@@ -17694,11 +18039,13 @@ Reply Obj. 3: Two things are to be observed in the hallowing of the Sabbath. One
 Again, corporal works, not pertaining to the spiritual worship of God, are said to be servile in so far as they belong properly to servants; while they are not said to be servile, in so far as they are common to those who serve and those who are free. Moreover, everyone, be he servant or free, is bound to provide necessaries both for himself and for his neighbor, chiefly in respect of things pertaining to the well-being of the body, according to Prov. 24:11, "Deliver them that are led to death": secondarily as regards avoiding damage to one's property, according to Deut. 22:1, "Thou shalt not pass by if thou seest thy brother's ox or his sheep go astray, but thou shalt bring them back to thy brother." Hence a corporal work pertaining to the preservation of one's own bodily well-being does not profane the Sabbath: for it is not against the observance of the Sabbath to eat and do such things as preserve the health of the body.
 For this reason the Machabees did not profane the Sabbath when they fought in self-defense on the Sabbath day (1 Macc. 2), nor Elias when he fled from the face of Jezabel on the Sabbath. For this same reason our Lord (Matt. 12:3) excused His disciples for plucking the ears of corn on account of the need which they suffered. In like manner a bodily work that is directed to the bodily well-being of another is not contrary to the observance of the Sabbath: wherefore it is written (John 7:23): "Are you angry at Me because I have healed the whole man on the Sabbath day?" And again, a bodily work that is done to avoid an imminent damage to some external thing does not profane the Sabbath, wherefore our Lord says (Matt. 12:11): "What man shall there be among you, that hath one sheep, and if the same fall into a pit on the Sabbath day, will he not take hold on it and lift it up?"
 
-Reply Obj. 4: In the New Law the observance of the Lord's day took the place of the observance of the Sabbath, not by virtue of the precept but by the institution of the Church and the custom of Christian people. For this observance is not figurative, as was the observance of the Sabbath in the Old Law. Hence the prohibition to work on the Lord's day is not so strict as on the Sabbath: and certain works are permitted on the Lord's day which were forbidden on the Sabbath, such as the cooking of food and so forth. And again in the New Law, dispensation is more easily granted than in the Old, in the matter of certain forbidden works, on account of their necessity, because the figure pertains to the protestation of truth, which it is unlawful to omit even in small things; while works, considered in themselves, are changeable in point of place and time. _______________________
+Reply Obj. 4: In the New Law the observance of the Lord's day took the place of the observance of the Sabbath, not by virtue of the precept but by the institution of the Church and the custom of
+Christian people. For this observance is not figurative, as was the observance of the Sabbath in the Old Law. Hence the prohibition to work on the Lord's day is not so strict as on the Sabbath: and certain works are permitted on the Lord's day which were forbidden on the Sabbath, such as the cooking of food and so forth. And again in the New Law, dispensation is more easily granted than in the Old, in the matter of certain forbidden works, on account of their necessity, because the figure pertains to the protestation of truth, which it is unlawful to omit even in small things; while works, considered in themselves, are changeable in point of place and time. _______________________
 
 FIFTH ARTICLE [II-II, Q. 122, Art. 5]
 
-Whether the Fourth Precept, About Honoring One's Parents, Is Fittingly Expressed?
+Whether the Fourth Precept, About Honoring One's Parents, Is
+Fittingly Expressed?
 
 Objection 1: It seems that the fourth precept, about honoring one's parents, is unfittingly expressed. For this is the precept pertaining to piety. Now, just as piety is a part of justice, so are observance, gratitude, and others of which we have spoken (QQ. 101, 102, seq.).
 Therefore it seems that there should not have been given a special precept of piety, as none is given regarding the others.
@@ -17727,13 +18074,15 @@ Because the man who is grateful for a favor deserves, with a certain congruity, 
 
 SIXTH ARTICLE [II-II, Q. 122, Art. 6]
 
-Whether the Other Six Precepts of the Decalogue Are Fittingly Expressed?
+Whether the Other Six Precepts of the Decalogue Are Fittingly
+Expressed?
 
 Objection 1: It seems that the other six precepts of the decalogue are unfittingly expressed. For it is not sufficient for salvation that one refrain from injuring one's neighbor; but it is required that one pay one's debts, according to Rom. 13:7, "Render . . . to all men their dues." Now the last six precepts merely forbid one to injure one's neighbor. Therefore these precepts are unfittingly expressed.
 
 Obj. 2: Further, these precepts forbid murder, adultery, stealing and bearing false witness. But many other injuries can be inflicted on one's neighbor, as appears from those which have been specified above (QQ. 72, seq.). Therefore it seems that the aforesaid precepts are unfittingly expressed.
 
-Obj. 3: Further, concupiscence may be taken in two ways. First as denoting an act of the will, as in Wis. 6:21, "The desire (_concupiscentia_) of wisdom bringeth to the everlasting kingdom": secondly, as denoting an act of the sensuality, as in James 4:1, "From whence are wars and contentions among you? Are they not . . . from your concupiscences which war in your members?" Now the concupiscence of the sensuality is not forbidden by a precept of the decalogue, otherwise first movements would be mortal sins, as they would be against a precept of the decalogue. Nor is the concupiscence of the will forbidden, since it is included in every sin. Therefore it is unfitting for the precepts of the decalogue to include some that forbid concupiscence.
+Obj. 3: Further, concupiscence may be taken in two ways. First as denoting an act of the will, as in Wis. 6:21, "The desire
+(_concupiscentia_) of wisdom bringeth to the everlasting kingdom": secondly, as denoting an act of the sensuality, as in James 4:1, "From whence are wars and contentions among you? Are they not . . . from your concupiscences which war in your members?" Now the concupiscence of the sensuality is not forbidden by a precept of the decalogue, otherwise first movements would be mortal sins, as they would be against a precept of the decalogue. Nor is the concupiscence of the will forbidden, since it is included in every sin. Therefore it is unfitting for the precepts of the decalogue to include some that forbid concupiscence.
 
 Obj. 4: Further, murder is a more grievous sin than adultery or theft. But there is no precept forbidding the desire of murder.
 Therefore neither was it fitting to have precepts forbidding the desire of theft and of adultery.
@@ -17755,7 +18104,8 @@ TREATISE ON FORTITUDE AND TEMPERANCE (QQ. 123-170) _______________________
 
 QUESTION 123
 
-OF FORTITUDE (In Twelve Articles)
+OF FORTITUDE
+(In Twelve Articles)
 
 After considering justice we must in due sequence consider fortitude.
 We must (1) consider the virtue itself of fortitude; (2) its parts;
@@ -17920,7 +18270,8 @@ Obj. 3: Further, one contrary is more distant from the other than its mere negat
 
 _On the contrary,_ The Philosopher says (Ethic. iii, 9) that "certain persons are" said to be brave chiefly because they endure affliction.
 
-_I answer that,_ As stated above (A. 3), and according to the Philosopher (Ethic. iii, 9), "fortitude is more concerned to allay fear, than to moderate daring." For it is more difficult to allay fear than to moderate daring, since the danger which is the object of daring and fear, tends by its very nature to check daring, but to increase fear. Now to attack belongs to fortitude in so far as the latter moderates daring, whereas to endure follows the repression of fear. Therefore the principal act of fortitude is endurance, that is to stand immovable in the midst of dangers rather than to attack them.
+_I answer that,_ As stated above (A. 3), and according to the
+Philosopher (Ethic. iii, 9), "fortitude is more concerned to allay fear, than to moderate daring." For it is more difficult to allay fear than to moderate daring, since the danger which is the object of daring and fear, tends by its very nature to check daring, but to increase fear. Now to attack belongs to fortitude in so far as the latter moderates daring, whereas to endure follows the repression of fear. Therefore the principal act of fortitude is endurance, that is to stand immovable in the midst of dangers rather than to attack them.
 
 Reply Obj. 1: Endurance is more difficult than aggression, for three reasons. First, because endurance seemingly implies that one is being attacked by a stronger person, whereas aggression denotes that one is attacking as though one were the stronger party; and it is more difficult to contend with a stronger than with a weaker. Secondly, because he that endures already feels the presence of danger, whereas the aggressor looks upon danger as something to come; and it is more difficult to be unmoved by the present than by the future. Thirdly, because endurance implies length of time, whereas aggression is consistent with sudden movements; and it is more difficult to remain unmoved for a long time, than to be moved suddenly to something arduous. Hence the Philosopher says (Ethic. iii, 8) that "some hurry to meet danger, yet fly when the danger is present; this is not the behavior of a brave man."
 
@@ -17942,7 +18293,8 @@ _On the contrary,_ The Philosopher says (Ethic. iii, 7) that "to the brave man f
 
 _I answer that,_ An end is twofold: proximate and ultimate. Now the proximate end of every agent is to introduce a likeness of that agent's form into something else: thus the end of fire in heating is to introduce the likeness of its heat into some passive matter, and the end of the builder is to introduce into matter the likeness of his art. Whatever good ensues from this, if it be intended, may be called the remote end of the agent. Now just as in things made, external matter is fashioned by art, so in things done, human deeds are fashioned by prudence. Accordingly we must conclude that the brave man intends as his proximate end to reproduce in action a likeness of his habit, for he intends to act in accordance with his habit: but his remote end is happiness or God.
 
-This suffices for the Replies to the Objections: for the First Objection proceeds as though the very essence of a habit were its end, instead of the likeness of the habit in act, as stated. The other two objections consider the ultimate end. _______________________
+This suffices for the Replies to the Objections: for the First
+Objection proceeds as though the very essence of a habit were its end, instead of the likeness of the habit in act, as stated. The other two objections consider the ultimate end. _______________________
 
 EIGHTH ARTICLE [II-II, Q. 123, Art. 8]
 
@@ -17961,7 +18313,8 @@ Now the principal act of fortitude is to endure, not only certain things that ar
 
 Now the sensible pain of the body makes one insensible to the spiritual delight of virtue, without the copious assistance of God's grace, which has more strength to raise the soul to the Divine things in which it delights, than bodily pains have to afflict it. Thus the Blessed Tiburtius, while walking barefoot on the burning coal, said that he felt as though he were walking on roses.
 
-Yet the virtue of fortitude prevents the reason from being entirely overcome by bodily pain. And the delight of virtue overcomes spiritual sorrow, inasmuch as a man prefers the good of virtue to the life of the body and to whatever appertains thereto. Hence the Philosopher says (Ethic. ii, 3; iii, 9) that "it is not necessary for a brave man to delight so as to perceive his delight, but it suffices for him not to be sad."
+Yet the virtue of fortitude prevents the reason from being entirely overcome by bodily pain. And the delight of virtue overcomes spiritual sorrow, inasmuch as a man prefers the good of virtue to the life of the body and to whatever appertains thereto. Hence the
+Philosopher says (Ethic. ii, 3; iii, 9) that "it is not necessary for a brave man to delight so as to perceive his delight, but it suffices for him not to be sad."
 
 Reply Obj. 1: The vehemence of the action or passion of one power hinders the action of another power: wherefore the pain in his senses hinders the mind of the brave man from feeling delight in its proper operation.
 
@@ -17973,14 +18326,16 @@ NINTH ARTICLE [II-II, Q. 123, Art. 9]
 
 Whether Fortitude Deals Chiefly with Sudden Occurrences?
 
-Objection 1: It seems that fortitude does not deal chiefly with sudden occurrences. For it would seem that things occur suddenly when they are unforeseen. But Tully says (De Invent. Rhet. ii) that "fortitude is the deliberate facing of danger, and bearing of toil."
+Objection 1: It seems that fortitude does not deal chiefly with sudden occurrences. For it would seem that things occur suddenly when they are unforeseen. But Tully says (De Invent. Rhet. ii) that
+"fortitude is the deliberate facing of danger, and bearing of toil."
 Therefore fortitude does not deal chiefly with sudden happenings.
 
 Obj. 2: Further, Ambrose says (De Offic. i): "The brave man is not unmindful of what may be likely to happen; he takes measures beforehand, and looks out as from the conning-tower of his mind, so as to encounter the future by his forethought, lest he should say afterwards: This befell me because I did not think it could possibly happen." But it is not possible to be prepared for the future in the case of sudden occurrences. Therefore the operation of fortitude is not concerned with sudden happenings.
 
 Obj. 3: Further, the Philosopher says (Ethic. iii, 8) that the "brave man is of good hope." But hope looks forward to the future, which is inconsistent with sudden occurrences. Therefore the operation of fortitude is not concerned with sudden happenings.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 8) that "fortitude is chiefly about sudden dangers of death."
+_On the contrary,_ The Philosopher says (Ethic. iii, 8) that
+"fortitude is chiefly about sudden dangers of death."
 
 _I answer that,_ Two things must be considered in the operation of fortitude. One is in regard to its choice: and thus fortitude is not about sudden occurrences: because the brave man chooses to think beforehand of the dangers that may arise, in order to be able to withstand them, or to bear them more easily: since according to Gregory (Hom. xxv in Evang.), "the blow that is foreseen strikes with less force, and we are able more easily to bear earthly wrongs, if we are forearmed with the shield of foreknowledge." The other thing to be considered in the operation of fortitude regards the display of the virtuous habit: and in this way fortitude is chiefly about sudden occurrences, because according to the Philosopher (Ethic. iii, 8) the habit of fortitude is displayed chiefly in sudden dangers: since a habit works by way of nature. Wherefore if a person without forethought does that which pertains to virtue, when necessity urges on account of some sudden danger, this is a very strong proof that habitual fortitude is firmly seated in his mind.
 
@@ -18060,7 +18415,8 @@ Reply Obj. 5: Liberality is useful in conferring certain particular favors: wher
 
 QUESTION 124
 
-OF MARTYRDOM (In Five Articles)
+OF MARTYRDOM
+(In Five Articles)
 
 We must now consider martyrdom, under which head there are five points of inquiry:
 
@@ -18079,7 +18435,8 @@ FIRST ARTICLE [II-II, Q. 124, Art. 1]
 
 Whether Martyrdom Is an Act of Virtue?
 
-Objection 1: It seems that martyrdom is not an act of virtue. For all acts of virtue are voluntary. But martyrdom is sometimes not voluntary, as in the case of the Innocents who were slain for Christ's sake, and of whom Hilary says (Super Matth. i) that "they attained the ripe age of eternity through the glory of martyrdom."
+Objection 1: It seems that martyrdom is not an act of virtue. For all acts of virtue are voluntary. But martyrdom is sometimes not voluntary, as in the case of the Innocents who were slain for
+Christ's sake, and of whom Hilary says (Super Matth. i) that "they attained the ripe age of eternity through the glory of martyrdom."
 Therefore martyrdom is not an act of virtue.
 
 Obj. 2: Further, nothing unlawful is an act of virtue. Now it is unlawful to kill oneself, as stated above (Q. 64, A. 5), and yet martyrdom is achieved by so doing: for Augustine says (De Civ. Dei i) that "during persecution certain holy women, in order to escape from those who threatened their chastity, threw themselves into a river, and so ended their lives, and their martyrdom is honored in the Catholic Church with most solemn veneration." Therefore martyrdom is not an act of virtue.
@@ -18091,7 +18448,8 @@ _On the contrary,_ The reward of beatitude is not due save to acts of virtue. No
 
 _I answer that,_ As stated above (Q. 123, AA. 1, 3), it belongs to virtue to safeguard man in the good of reason. Now the good of reason consists in the truth as its proper object, and in justice as its proper effect, as shown above (Q. 109, AA. 1, 2; Q. 123, A. 12). And martyrdom consists essentially in standing firmly to truth and justice against the assaults of persecution. Hence it is evident that martyrdom is an act of virtue.
 
-Reply Obj. 1: Some have said that in the case of the Innocents the use of their free will was miraculously accelerated, so that they suffered martyrdom even voluntarily. Since, however, Scripture contains no proof of this, it is better to say that these babes in being slain obtained by God's grace the glory of martyrdom which others acquire by their own will. For the shedding of one's blood for Christ's sake takes the place of Baptism. Wherefore just as in the case of baptized children the merit of Christ is conducive to the acquisition of glory through the baptismal grace, so in those who were slain for Christ's sake the merit of Christ's martyrdom is conducive to the acquisition of the martyr's palm. Hence Augustine says in a sermon on the Epiphany (De Diversis lxvi), as though he were addressing them: "A man that does not believe that children are benefited by the baptism of Christ will doubt of your being crowned in suffering for Christ. You were not old enough to believe in Christ's future sufferings, but you had a body wherein you could endure suffering of Christ Who was to suffer."
+Reply Obj. 1: Some have said that in the case of the Innocents the use of their free will was miraculously accelerated, so that they suffered martyrdom even voluntarily. Since, however, Scripture contains no proof of this, it is better to say that these babes in being slain obtained by God's grace the glory of martyrdom which others acquire by their own will. For the shedding of one's blood for Christ's sake takes the place of Baptism. Wherefore just as in the case of baptized children the merit of Christ is conducive to the acquisition of glory through the baptismal grace, so in those who were slain for Christ's sake the merit of Christ's martyrdom is conducive to the acquisition of the martyr's palm. Hence Augustine says in a sermon on the Epiphany (De Diversis lxvi), as though he were addressing them: "A man that does not believe that children are benefited by the baptism of Christ will doubt of your being crowned in suffering for Christ. You were not old enough to believe in
+Christ's future sufferings, but you had a body wherein you could endure suffering of Christ Who was to suffer."
 
 Reply Obj. 2: Augustine says (De Civ. Dei i) that "possibly the Church was induced by certain credible witnesses of Divine authority thus to honor the memory of those holy women [*Cf. Q. 64, A. 1, ad 2]."
 
@@ -18130,7 +18488,8 @@ Objection 1: It seems that martyrdom is not an act of the greatest perfection. F
 Obj. 2: Further, it seems to point to greater perfection that a man give his soul to God, which is done by obedience, than that he give God his body, which is done by martyrdom: wherefore Gregory says (Moral. xxxv) that "obedience is preferable to all sacrifices."
 Therefore martyrdom is not an act of the greatest perfection.
 
-Obj. 3: Further, it would seem better to do good to others than to maintain oneself in good, since the "good of the nation is better than the good of the individual," according to the Philosopher (Ethic. i, 2). Now he that suffers martyrdom profits himself alone, whereas he that teaches does good to many. Therefore the act of teaching and guiding subjects is more perfect than the act of martyrdom.
+Obj. 3: Further, it would seem better to do good to others than to maintain oneself in good, since the "good of the nation is better than the good of the individual," according to the Philosopher
+(Ethic. i, 2). Now he that suffers martyrdom profits himself alone, whereas he that teaches does good to many. Therefore the act of teaching and guiding subjects is more perfect than the act of martyrdom.
 
 _On the contrary,_ Augustine (De Sanct. Virgin. xlvi) prefers martyrdom to virginity which pertains to perfection. Therefore martyrdom seems to belong to perfection in the highest degree.
 
@@ -18148,11 +18507,13 @@ FOURTH ARTICLE [II-II, Q. 124, Art. 4]
 
 Whether Death Is Essential to Martyrdom?
 
-Objection 1: It seems that death is not essential to martyrdom. For Jerome says in a sermon on the Assumption (Epist. ad Paul. et Eustoch.): "I should say rightly that the Mother of God was both virgin and martyr, although she ended her days in peace": and Gregory says (Hom. iii in Evang.): "Although persecution has ceased to offer the opportunity, yet the peace we enjoy is not without its martyrdom, since even if we no longer yield the life of the body to the sword, yet do we slay fleshly desires in the soul with the sword of the spirit." Therefore there can be martyrdom without suffering death.
+Objection 1: It seems that death is not essential to martyrdom. For Jerome says in a sermon on the Assumption (Epist. ad Paul. et
+Eustoch.): "I should say rightly that the Mother of God was both virgin and martyr, although she ended her days in peace": and Gregory says (Hom. iii in Evang.): "Although persecution has ceased to offer the opportunity, yet the peace we enjoy is not without its martyrdom, since even if we no longer yield the life of the body to the sword, yet do we slay fleshly desires in the soul with the sword of the spirit." Therefore there can be martyrdom without suffering death.
 
 Obj. 2: Further, we read of certain women as commended for despising life for the sake of safeguarding the integrity of the flesh: wherefore seemingly the integrity of chastity is preferable to the life of the body. Now sometimes the integrity of the flesh has been forfeited or has been threatened in confession of the Christian faith, as in the case of Agnes and Lucy. Therefore it seems that the name of martyr should be accorded to a woman who forfeits the integrity of the flesh for the sake of Christ's faith, rather than if she were to forfeit even the life of the body: wherefore also Lucy said: "If thou causest me to be violated against my will, my chastity will gain me a twofold crown."
 
-Obj. 3: Further, martyrdom is an act of fortitude. But it belongs to fortitude to brave not only death but also other hardships, as Augustine declares (Music. vi). Now there are many other hardships besides death, which one may suffer for Christ's faith, namely imprisonment, exile, being stripped of one's goods, as mentioned in Heb. 10:34, for which reason we celebrate the martyrdom of Pope Saint Marcellus, notwithstanding that he died in prison. Therefore it is not essential to martyrdom that one suffer the pain of death.
+Obj. 3: Further, martyrdom is an act of fortitude. But it belongs to fortitude to brave not only death but also other hardships, as
+Augustine declares (Music. vi). Now there are many other hardships besides death, which one may suffer for Christ's faith, namely imprisonment, exile, being stripped of one's goods, as mentioned in Heb. 10:34, for which reason we celebrate the martyrdom of Pope Saint Marcellus, notwithstanding that he died in prison. Therefore it is not essential to martyrdom that one suffer the pain of death.
 
 Obj. 4: Further, martyrdom is a meritorious act, as stated above (A. 2, ad 1; A. 3). Now it cannot be a meritorious act after death.
 Therefore it is before death; and consequently death is not essential to martyrdom.
@@ -18189,7 +18550,8 @@ _I answer that,_ As stated above (A. 4), martyrs are so called as being witnesse
 
 But the truth of faith includes not only inward belief, but also outward profession, which is expressed not only by words, whereby one confesses the faith, but also by deeds, whereby a person shows that he has faith, according to James 2:18, "I will show thee, by works, my faith." Hence it is written of certain people (Titus 1:16): "They profess that they know God but in their works they deny Him." Thus all virtuous deeds, inasmuch as they are referred to God, are professions of the faith whereby we come to know that God requires these works of us, and rewards us for them: and in this way they can be the cause of martyrdom. For this reason the Church celebrates the martyrdom of Blessed John the Baptist, who suffered death, not for refusing to deny the faith, but for reproving adultery.
 
-Reply Obj. 1: A Christian is one who is Christ's. Now a person is said to be Christ's, not only through having faith in Christ, but also because he is actuated to virtuous deeds by the Spirit of Christ, according to Rom. 8:9, "If any man have not the Spirit of Christ, he is none of His"; and again because in imitation of Christ he is dead to sins, according to Gal. 5:24, "They that are Christ's have crucified their flesh with the vices and concupiscences." Hence to suffer as a Christian is not only to suffer in confession of the faith, which is done by words, but also to suffer for doing any good work, or for avoiding any sin, for Christ's sake, because this all comes under the head of witnessing to the faith.
+Reply Obj. 1: A Christian is one who is Christ's. Now a person is said to be Christ's, not only through having faith in Christ, but also because he is actuated to virtuous deeds by the Spirit of
+Christ, according to Rom. 8:9, "If any man have not the Spirit of Christ, he is none of His"; and again because in imitation of Christ he is dead to sins, according to Gal. 5:24, "They that are Christ's have crucified their flesh with the vices and concupiscences." Hence to suffer as a Christian is not only to suffer in confession of the faith, which is done by words, but also to suffer for doing any good work, or for avoiding any sin, for Christ's sake, because this all comes under the head of witnessing to the faith.
 
 Reply Obj. 2: The truth of other sciences has no connection with the worship of the Godhead: hence it is not called truth according to godliness, and consequently the confession thereof cannot be said to be the direct cause of martyrdom. Yet, since every lie is a sin, as stated above (Q. 110, AA. 3, 4), avoidance of a lie, to whatever truth it may be contrary, may be the cause of martyrdom inasmuch as a lie is a sin against the Divine Law.
 
@@ -18197,7 +18559,9 @@ Reply Obj. 3: The good of one's country is paramount among human goods: yet the 
 
 QUESTION 125
 
-OF FEAR* (In Four Articles) [* St. Thomas calls this vice indifferently 'fear' or 'timidity.' The translation requires one to adhere to these terms on account of the connection with the passion of fear. Otherwise 'cowardice' would be a better rendering.]
+OF FEAR*
+(In Four Articles)
+[* St. Thomas calls this vice indifferently 'fear' or 'timidity.' The translation requires one to adhere to these terms on account of the connection with the passion of fear. Otherwise 'cowardice' would be a better rendering.]
 
 We must now consider the vices opposed to fortitude: (1) Fear; (2) Fearlessness; (3) Daring.
 
@@ -18305,7 +18669,8 @@ Reply Obj. 3: According to the opinion of Stoics, who held temporal goods not to
 
 QUESTION 126
 
-OF FEARLESSNESS (In Two Articles)
+OF FEARLESSNESS
+(In Two Articles)
 
 We must now consider the vice of fearlessness: under which head there are two points of inquiry:
 
@@ -18360,7 +18725,9 @@ Reply Obj. 3: The vice of daring is opposed to fortitude by excess of daring, an
 
 QUESTION 127
 
-OF DARING* [*Excessive daring or foolhardiness] (In Two Articles)
+OF DARING*
+[*Excessive daring or foolhardiness]
+(In Two Articles)
 
 We must now consider daring; and under this head there are two points of inquiry:
 
@@ -18460,7 +18827,8 @@ But Macrobius is more specific in his enumeration. Because confidence denotes a 
 A still better reply is that confidence pertains to the certitude of hope; while magnanimity refers to the magnitude of the thing hoped for. Now hope has no firmness unless its contrary be removed, for sometimes one, for one's own part, would hope for something, but hope is avoided on account of the obstacle of fear, since fear is somewhat contrary to hope, as stated above, (I-II, Q. 40, A. 4, ad 1). Hence Macrobius adds security, which banishes fear. He adds a third, namely constancy, which may be comprised under magnificence. For in performing deeds of magnificence one needs to have a constant mind.
 For this reason Tully says that magnificence consists not only in accomplishing great things, but also in discussing them generously in the mind. Constancy may also pertain to perseverance, so that one may be called persevering through not desisting on account of delays, and constant through not desisting on account of any other obstacles.
 
-Those that are mentioned by Andronicus seem to amount to the same as the above. For with Tully and Macrobius he mentions _perseverance_ and _magnificence,_ and with Macrobius, _magnanimity. Strength of will_ is the same as patience or forbearance, for he says that "strength of will is a habit that makes one ready to attempt what ought to be attempted, and to endure what reason says should be endured"--i.e. good courage seems to be the same as assurance, for he defines it as "strength of soul in the accomplishment of its purpose." Manliness is apparently the same as confidence, for he says that "manliness is a habit of self-sufficiency in matters of virtue."
+Those that are mentioned by Andronicus seem to amount to the same as the above. For with Tully and Macrobius he mentions _perseverance_ and _magnificence,_ and with Macrobius, _magnanimity. Strength of will_ is the same as patience or forbearance, for he says that
+"strength of will is a habit that makes one ready to attempt what ought to be attempted, and to endure what reason says should be endured"--i.e. good courage seems to be the same as assurance, for he defines it as "strength of soul in the accomplishment of its purpose." Manliness is apparently the same as confidence, for he says that "manliness is a habit of self-sufficiency in matters of virtue."
 Besides magnificence he mentions _andragathia_, i.e. manly goodness which we may render "strenuousness." For magnificence consists not only in being constant in the accomplishment of great deeds, which belongs to constancy, but also in bringing a certain manly prudence and solicitude to that accomplishment, and this belongs to _andragathia_, strenuousness: wherefore he says that _andragathia_ is the virtue of a man, whereby he thinks out profitable works.
 
 Accordingly it is evident that all these parts may be reduced to the four principal parts mentioned by Tully.
@@ -18469,9 +18837,11 @@ Reply Obj. 7: The five mentioned by Aristotle fall short of the true notion of v
 
 QUESTION 129
 
-OF MAGNANIMITY* [*Not in the ordinary restricted sense but as explained by the author] (In Eight Articles)
+OF MAGNANIMITY*
+[*Not in the ordinary restricted sense but as explained by the author] (In Eight Articles)
 
-We must now consider each of the parts of fortitude, including, however, the other parts under those mentioned by Tully, with the exception of confidence, for which we shall substitute magnanimity, of which Aristotle treats. Accordingly we shall consider (1) Magnanimity; (2) Magnificence; (3) Patience; (4) Perseverance.
+We must now consider each of the parts of fortitude, including, however, the other parts under those mentioned by Tully, with the exception of confidence, for which we shall substitute magnanimity, of which Aristotle treats. Accordingly we shall consider
+(1) Magnanimity; (2) Magnificence; (3) Patience; (4) Perseverance.
 As regards the first we shall treat (1) of magnanimity; (2) of its contrary vices. Under the first head there are eight points of inquiry:
 
 (1) Whether magnanimity is about honors?
@@ -18501,7 +18871,8 @@ Obj. 2: Further, since magnanimity is a moral virtue, it must needs be about eit
 
 Obj. 3: Further, the nature of magnanimity seems to regard pursuit rather than avoidance, for a man is said to be magnanimous because he tends to great things. But the virtuous are praised not for desiring honors, but for shunning them. Therefore magnanimity is not about honors.
 
-_On the contrary,_ The Philosopher says (Ethic. iv, 3) that "magnanimity is about honor and dishonor."
+_On the contrary,_ The Philosopher says (Ethic. iv, 3) that
+"magnanimity is about honor and dishonor."
 
 _I answer that,_ Magnanimity by its very name denotes stretching forth of the mind to great things. Now virtue bears a relationship to two things, first to the matter about which is the field of its activity, secondly to its proper act, which consists in the right use of such matter. And since a virtuous habit is denominated chiefly from its act, a man is said to be magnanimous chiefly because he is minded to do some great act. Now an act may be called great in two ways: in one way proportionately, in another absolutely. An act may be called great proportionately, even if it consist in the use of some small or ordinary thing, if, for instance, one make a very good use of it: but an act is simply and absolutely great when it consists in the best use of the greatest thing.
 
@@ -18530,7 +18901,8 @@ _I answer that,_ According to the Philosopher (Phys. vii, 17, 18), virtue is a p
 Now the difficult and the good (which amount to the same) in an act of virtue may be considered from two points of view. First, from the point of view of reason, in so far as it is difficult to find and establish the rational means in some particular matter: and this difficulty is found only in the act of intellectual virtues, and also of justice. The other difficulty is on the part of the matter, which may involve a certain opposition to the moderation of reason, which moderation has to be applied thereto: and this difficulty regards chiefly the other moral virtues, which are about the passions, because the passions resist reason as Dionysius states (Div. Nom. iv,
 4).
 
-Now as regards the passions it is to be observed that the greatness of this power of resistance to reason arises chiefly in some cases from the passions themselves, and in others from the things that are the objects of the passions. The passions themselves have no great power of resistance, unless they be violent, because the sensitive appetite, which is the seat of the passions, is naturally subject to reason. Hence the resisting virtues that are about these passions regard only that which is great in such passions: thus fortitude is about very great fear and daring; temperance about the concupiscence of the greatest pleasures, and likewise meekness about the greatest anger. On the other hand, some passions have great power of resistance to reason arising from the external things themselves that are the objects of those passions: such are the love or desire of money or of honor. And for these it is necessary to have a virtue not only regarding that which is greatest in those passions, but also about that which is ordinary or little: because things external, though they be little, are very desirable, as being necessary for human life. Hence with regard to the desire of money there are two virtues, one about ordinary or little sums of money, namely liberality, and another about large sums of money, namely "magnificence."
+Now as regards the passions it is to be observed that the greatness of this power of resistance to reason arises chiefly in some cases from the passions themselves, and in others from the things that are the objects of the passions. The passions themselves have no great power of resistance, unless they be violent, because the sensitive appetite, which is the seat of the passions, is naturally subject to reason. Hence the resisting virtues that are about these passions regard only that which is great in such passions: thus fortitude is about very great fear and daring; temperance about the concupiscence of the greatest pleasures, and likewise meekness about the greatest anger. On the other hand, some passions have great power of resistance to reason arising from the external things themselves that are the objects of those passions: such are the love or desire of money or of honor. And for these it is necessary to have a virtue not only regarding that which is greatest in those passions, but also about that which is ordinary or little: because things external, though they be little, are very desirable, as being necessary for human life. Hence with regard to the desire of money there are two virtues, one about ordinary or little sums of money, namely liberality, and another about large sums of money, namely
+"magnificence."
 
 In like manner there are two virtues about honors, one about ordinary honors. This virtue has no name, but is denominated by its extremes, which are _philotimia_, i.e. love of honor, and _aphilotimia_, i.e. without love of honor: for sometimes a man is commended for loving honor, and sometimes for not caring about it, in so far, to wit, as both these things may be done in moderation. But with regard to great honors there is _magnanimity._ Wherefore we must conclude that the proper matter of magnanimity is great honor, and that a magnanimous man tends to such things as are deserving of honor.
 
@@ -18546,7 +18918,8 @@ Whether Magnanimity Is a Virtue?
 
 Objection 1: It seems that magnanimity is not a virtue. For every moral virtue observes the mean. But magnanimity observes not the mean but the greater extreme: because the "magnanimous man deems himself worthy of the greatest things" (Ethic. iv, 3). Therefore magnanimity is not a virtue.
 
-Obj. 2: Further, he that has one virtue has them all, as stated above (I-II, Q. 65, A. 1). But one may have a virtue without having magnanimity: since the Philosopher says (Ethic. iv, 3) that "whosoever is worthy of little things and deems himself worthy of them, is temperate, but he is not magnanimous." Therefore magnanimity is not a virtue.
+Obj. 2: Further, he that has one virtue has them all, as stated above (I-II, Q. 65, A. 1). But one may have a virtue without having magnanimity: since the Philosopher says (Ethic. iv, 3) that
+"whosoever is worthy of little things and deems himself worthy of them, is temperate, but he is not magnanimous." Therefore magnanimity is not a virtue.
 
 Obj. 3: Further, "Virtue is a good quality of the mind," as stated above (I-II, Q. 55, A. 4). But magnanimity implies certain dispositions of the body: for the Philosopher says (Ethic. iv, 3) of "a magnanimous man that his gait is slow, his voice deep, and his utterance calm." Therefore magnanimity is not a virtue.
 
@@ -18611,7 +18984,8 @@ _I answer that,_ As stated above (I-II, Q. 61, A. 3), a principal virtue is one 
 
 Now it is more difficult to stand firm in dangers of death, wherein fortitude confirms the mind, than in hoping for or obtaining the greatest goods, wherein the mind is confirmed by magnanimity, for, as man loves his life above all things, so does he fly from dangers of death more than any others. Accordingly it is clear that magnanimity agrees with fortitude in confirming the mind about some difficult matter; but it falls short thereof, in that it confirms the mind about a matter wherein it is easier to stand firm. Hence magnanimity is reckoned a part of fortitude, because it is annexed thereto as secondary to principal.
 
-Reply Obj. 1: As the Philosopher says (Ethic. v, 1, 3), "to lack evil is looked upon as a good," wherefore not to be overcome by a grievous evil, such as the danger of death, is looked upon as though it were the obtaining of a great good, the former belonging to fortitude, and the latter to magnanimity: in this sense fortitude and magnanimity may be considered as identical. Since, however, there is a difference as regards the difficulty on the part of either of the aforesaid, it follows that properly speaking magnanimity, according to the Philosopher (Ethic. ii, 7), is a distinct virtue from fortitude.
+Reply Obj. 1: As the Philosopher says (Ethic. v, 1, 3), "to lack evil is looked upon as a good," wherefore not to be overcome by a grievous evil, such as the danger of death, is looked upon as though it were the obtaining of a great good, the former belonging to fortitude, and the latter to magnanimity: in this sense fortitude and magnanimity may be considered as identical. Since, however, there is a difference as regards the difficulty on the part of either of the aforesaid, it follows that properly speaking magnanimity, according to the
+Philosopher (Ethic. ii, 7), is a distinct virtue from fortitude.
 
 Reply Obj. 2: A man is said to love danger when he exposes himself to all kinds of dangers, which seems to be the mark of one who thinks "many" the same as "great." This is contrary to the nature of a magnanimous man, for no one seemingly exposes himself to danger for the sake of a thing that he does not deem great. But for things that are truly great, a magnanimous man is most ready to expose himself to danger, since he does something great in the act of fortitude, even as in the acts of the other virtues. Hence the Philosopher says (Ethic. ii, 7) that the magnanimous man is not _mikrokindynos_, i.e. endangering himself for small things, but _megalokindynos_, i.e. endangering himself for great things. And Seneca says (De Quat.
 Virtut.): "Thou wilt be magnanimous if thou neither seekest dangers like a rash man, nor fearest them like a coward. For nothing makes the soul a coward save the consciousness of a wicked life."
@@ -18698,7 +19072,8 @@ Wherefore, since the magnanimous man does not think much of external goods, that
 
 QUESTION 130
 
-OF PRESUMPTION (In Two Articles)
+OF PRESUMPTION
+(In Two Articles)
 
 We must now consider the vices opposed to magnanimity; and in the first place, those that are opposed thereto by excess. These are three, namely, presumption, ambition, and vainglory. Secondly, we shall consider pusillanimity which is opposed to it by way of deficiency. Under the first head there are two points of inquiry:
 
@@ -18754,7 +19129,8 @@ Again, the thing to which a man sometimes tends in excess of his ability, is som
 
 QUESTION 131
 
-OF AMBITION (In Two Articles)
+OF AMBITION
+(In Two Articles)
 
 We must now consider ambition: and under this head there are two points of inquiry:
 
@@ -18809,7 +19185,8 @@ Reply Obj. 3: The very solemnity of outward worship is a kind of honor, wherefor
 
 QUESTION 132
 
-OF VAINGLORY (In Five Articles)
+OF VAINGLORY
+(In Five Articles)
 
 We must now consider vainglory: under which head there are five points of inquiry:
 
@@ -18836,7 +19213,9 @@ Obj. 3: Further, Tully says (De Invent. Rhet. ii) that glory is "consistent good
 
 _On the contrary,_ Augustine says (De Civ. Dei v): "He is better advised who acknowledges that even the love of praise is sinful."
 
-_I answer that,_ Glory signifies a certain clarity, wherefore Augustine says (Tract. lxxxii, c, cxiv in Joan.) that to be "glorified is the same as to be clarified." Now clarity and comeliness imply a certain display: wherefore the word glory properly denotes the display of something as regards its seeming comely in the sight of men, whether it be a bodily or a spiritual good. Since, however, that which is clear simply can be seen by many, and by those who are far away, it follows that the word glory properly denotes that somebody's good is known and approved by many, according to the saying of Sallust (Catilin.) [*The quotation is from Livy: Hist., Lib. XXII C, 39]: "I must not boast while I am addressing one man."
+_I answer that,_ Glory signifies a certain clarity, wherefore
+Augustine says (Tract. lxxxii, c, cxiv in Joan.) that to be
+"glorified is the same as to be clarified." Now clarity and comeliness imply a certain display: wherefore the word glory properly denotes the display of something as regards its seeming comely in the sight of men, whether it be a bodily or a spiritual good. Since, however, that which is clear simply can be seen by many, and by those who are far away, it follows that the word glory properly denotes that somebody's good is known and approved by many, according to the saying of Sallust (Catilin.) [*The quotation is from Livy: Hist., Lib. XXII C, 39]: "I must not boast while I am addressing one man."
 
 But if we take the word glory in a broader sense, it not only consists in the knowledge of many, but also in the knowledge of few, or of one, or of oneself alone, as when one considers one's own good as being worthy of praise. Now it is not a sin to know and approve one's own good: for it is written (1 Cor. 2:12): "Now we have received not the spirit of this world, but the Spirit that is of God that we may know the things that are given us from God." Likewise it is not a sin to be willing to approve one's own good works: for it is written (Matt. 5:16): "Let your light shine before men." Hence the desire for glory does not, of itself, denote a sin: but the desire for empty or vain glory denotes a sin: for it is sinful to desire anything vain, according to Ps. 4:3, "Why do you love vanity, and seek after lying?"
 
@@ -18862,7 +19241,8 @@ Therefore vainglory is not opposed to magnanimity.
 
 Obj. 3: Further, a gloss on Phil. 2:3, "Let nothing be done through contention, neither by vainglory," says: "Some among them were given to dissension and restlessness, contending with one another for the sake of vainglory." But contention [*Cf. Q. 38] is not opposed to magnanimity. Neither therefore is vainglory.
 
-_On the contrary,_ Tully says (De Offic. i) under the heading, "Magnanimity consists in two things": "We should beware of the desire for glory, since it enslaves the mind, which a magnanimous man should ever strive to keep untrammeled." Therefore it is opposed to magnanimity.
+_On the contrary,_ Tully says (De Offic. i) under the heading,
+"Magnanimity consists in two things": "We should beware of the desire for glory, since it enslaves the mind, which a magnanimous man should ever strive to keep untrammeled." Therefore it is opposed to magnanimity.
 
 _I answer that,_ As stated above (Q. 103, A. 1, ad 3), glory is an effect of honor and praise: because from the fact that a man is praised, or shown any kind of reverence, he acquires charity in the knowledge of others. And since magnanimity is about honor, as stated above (Q. 129, AA. 1, 2), it follows that it also is about glory: seeing that as a man uses honor moderately, so too does he use glory in moderation. Wherefore inordinate desire of glory is directly opposed to magnanimity.
 
@@ -18885,7 +19265,8 @@ Obj. 2: Further, whoever appropriates to himself that which is proper to God, si
 Obj. 3: Further, apparently a sin is mortal if it be most dangerous and harmful. Now vainglory is a sin of this kind, because a gloss of Augustine on 1 Thess. 2:4, "God, Who proveth our hearts," says:
 "Unless a man war against the love of human glory he does not perceive its baneful power, for though it be easy for anyone not to desire praise as long as one does not get it, it is difficult not to take pleasure in it, when it is given." Chrysostom also says (Hom. xix in Matth.) that "vainglory enters secretly, and robs us insensibly of all our inward possessions." Therefore vainglory is a mortal sin.
 
-_On the contrary,_ Chrysostom says [*Hom. xiii in the Opus Imperfectum falsely ascribed to St. John Chrysostom] that "while other vices find their abode in the servants of the devil, vainglory finds a place even in the servants of Christ." Yet in the latter there is no mortal sin. Therefore vainglory is not a mortal sin.
+_On the contrary,_ Chrysostom says [*Hom. xiii in the Opus
+Imperfectum falsely ascribed to St. John Chrysostom] that "while other vices find their abode in the servants of the devil, vainglory finds a place even in the servants of Christ." Yet in the latter there is no mortal sin. Therefore vainglory is not a mortal sin.
 
 _I answer that,_ As stated above (Q. 24, A. 12; Q. 110, A. 4; Q. 112, A. 2), a sin is mortal through being contrary to charity. Now the sin of vainglory, considered in itself, does not seem to be contrary to charity as regards the love of one's neighbor: yet as regards the love of God it may be contrary to charity in two ways. In one way, by reason of the matter about which one glories: for instance when one glories in something false that is opposed to the reverence we owe God, according to Ezech. 28:2, "Thy heart is lifted up, and Thou hast said: I am God," and 1 Cor. 4:7, "What hast thou that thou hast not received? And if thou hast received, why dost thou glory, as if thou hadst not received it?" Or again when a man prefers to God the temporal good in which he glories: for this is forbidden (Jer. 9:23, 24): "Let not the wise man glory in his wisdom, and let not the strong man glory in his strength, and let not the rich man glory in his riches. But let him that glorieth glory in this, that he understandeth and knoweth Me." Or again when a man prefers the testimony of man to God's; thus it is written in reproval of certain people (John 12:43): "For they loved the glory of men more than the glory of God."
 
@@ -18947,7 +19328,8 @@ Reply Obj. 3: Vainglory is reproved in connection with almsdeeds on account of t
 
 QUESTION 133
 
-OF PUSILLANIMITY (In Two Articles)
+OF PUSILLANIMITY
+(In Two Articles)
 
 We must now consider pusillanimity. Under this head there are two points of inquiry:
 
@@ -18963,7 +19345,8 @@ Whether Pusillanimity Is a Sin?
 Objection 1: It seems that pusillanimity is not a sin. For every sin makes a man evil, just as every virtue makes a man good. But a fainthearted man is not evil, as the Philosopher says (Ethic. iv, 3).
 Therefore pusillanimity is not a sin.
 
-Obj. 2: Further, the Philosopher says (Ethic. iv, 3) that "a fainthearted man is especially one who is worthy of great goods, yet does not deem himself worthy of them." Now no one is worthy of great goods except the virtuous, since as the Philosopher again says (Ethic. iv, 3), "none but the virtuous are truly worthy of honor."
+Obj. 2: Further, the Philosopher says (Ethic. iv, 3) that "a fainthearted man is especially one who is worthy of great goods, yet does not deem himself worthy of them." Now no one is worthy of great goods except the virtuous, since as the Philosopher again says
+(Ethic. iv, 3), "none but the virtuous are truly worthy of honor."
 Therefore the fainthearted are virtuous: and consequently pusillanimity is not a sin.
 
 Obj. 3: Further, "Pride is the beginning of all sin" (Ecclus. 10:15).
@@ -19016,7 +19399,8 @@ Presumption, however, is stated to be "wicked" on account of pride whence it pro
 
 QUESTION 134
 
-OF MAGNIFICENCE (In Four Articles)
+OF MAGNIFICENCE
+(In Four Articles)
 
 We must now consider magnificence and the vices opposed to it. With regard to magnificence there are four points of inquiry:
 
@@ -19099,7 +19483,8 @@ Obj. 3: Further, it belongs to magnificence to produce an external work. But not
 
 Obj. 4: Further, only the rich are capable of great expenditure. But the poor are able to possess all the virtues, since "the virtues do not necessarily require external fortune, but are sufficient for themselves," as Seneca says (De Ira i: De vita beata xvi). Therefore magnificence is not about great expenditure.
 
-_On the contrary,_ The Philosopher says (Ethic. iv, 2) that "magnificence does not extend, like liberality, to all transactions in money, but only to expensive ones, wherein it exceeds liberality in scale." Therefore it is only about great expenditure.
+_On the contrary,_ The Philosopher says (Ethic. iv, 2) that
+"magnificence does not extend, like liberality, to all transactions in money, but only to expensive ones, wherein it exceeds liberality in scale." Therefore it is only about great expenditure.
 
 _I answer that,_ As stated above (A. 2), it belongs to magnificence to intend doing some great work. Now for the doing of a great work, proportionate expenditure is necessary, for great works cannot be produced without great expenditure. Hence it belongs to magnificence to spend much in order that some great work may be accomplished in becoming manner. Wherefore the Philosopher says (Ethic. iv, 2) that "a magnificent man will produce a more magnificent work with equal," i.e. proportionate, "expenditure." Now expenditure is the outlay of a sum of money; and a man may be hindered from making that outlay if he love money too much. Hence the matter of magnificence may be said to be both this expenditure itself, which the magnificent man uses to produce a great work, and also the very money which he employs in going to great expense, and as well as the love of money, which love the magnificent man moderates, lest he be hindered from spending much.
 
@@ -19138,7 +19523,9 @@ This is especially necessary on account of the greatness of both those things, s
 
 QUESTION 135
 
-OF MEANNESS* (In Two Articles) [*"Parvificentia," or doing mean things, just as "magnificentia" is doing great things.]
+OF MEANNESS*
+(In Two Articles)
+[*"Parvificentia," or doing mean things, just as "magnificentia" is doing great things.]
 
 We must now consider the vices opposed to magnificence: under which head there are two points of inquiry:
 
@@ -19159,7 +19546,8 @@ Obj. 3: Further, the Philosopher says (Ethic. iv, 2) that "a mean man is loth to
 
 _On the contrary,_ The Philosopher (Ethic. ii) accounts meanness a special vice opposed to magnificence.
 
-_I answer that,_ As stated above (I-II, Q. 1, A. 3; Q. 18, A. 6), moral acts take their species from their end, wherefore in many cases they are denominated from that end. Accordingly a man is said to be mean (_parvificus_) because he intends to do something little (_parvum_). Now according to the Philosopher (De Praedic. Cap. Ad aliquid.) great and little are relative terms: and when we say that a mean man intends to do something little, this must be understood in relation to the kind of work he does. This may be little or great in two ways: in one way as regards the work itself to be done, in another as regards the expense. Accordingly the magnificent man intends principally the greatness of his work, and secondarily he intends the greatness of the expense, which he does not shirk, so that he may produce a great work. Wherefore the Philosopher says (Ethic. iv, 4) that "the magnificent man with equal expenditure will produce a more magnificent result." On the other hand, the mean man intends principally to spend little, wherefore the Philosopher says (Ethic. iv, 2) that "he seeks how he may spend least." As a result of this he intends to produce a little work, that is, he does not shrink from producing a little work, so long as he spends little. Wherefore the Philosopher says that "the mean man after going to great expense forfeits the good" of the magnificent work, "for the trifle" that he is unwilling to spend. Therefore it is evident that the mean man fails to observe the proportion that reason demands between expenditure and work. Now the essence of vice is that it consists in failing to do what is in accordance with reason. Hence it is manifest that meanness is a vice.
+_I answer that,_ As stated above (I-II, Q. 1, A. 3; Q. 18, A. 6), moral acts take their species from their end, wherefore in many cases they are denominated from that end. Accordingly a man is said to be mean (_parvificus_) because he intends to do something little
+(_parvum_). Now according to the Philosopher (De Praedic. Cap. Ad aliquid.) great and little are relative terms: and when we say that a mean man intends to do something little, this must be understood in relation to the kind of work he does. This may be little or great in two ways: in one way as regards the work itself to be done, in another as regards the expense. Accordingly the magnificent man intends principally the greatness of his work, and secondarily he intends the greatness of the expense, which he does not shirk, so that he may produce a great work. Wherefore the Philosopher says (Ethic. iv, 4) that "the magnificent man with equal expenditure will produce a more magnificent result." On the other hand, the mean man intends principally to spend little, wherefore the Philosopher says (Ethic. iv, 2) that "he seeks how he may spend least." As a result of this he intends to produce a little work, that is, he does not shrink from producing a little work, so long as he spends little. Wherefore the Philosopher says that "the mean man after going to great expense forfeits the good" of the magnificent work, "for the trifle" that he is unwilling to spend. Therefore it is evident that the mean man fails to observe the proportion that reason demands between expenditure and work. Now the essence of vice is that it consists in failing to do what is in accordance with reason. Hence it is manifest that meanness is a vice.
 
 Reply Obj. 1: Virtue moderates little things, according to the rule of reason: from which rule the mean man declines, as stated in the Article. For he is called mean, not for moderating little things, but for declining from the rule of reason in moderating great or little things: hence meanness is a vice.
 
@@ -19177,7 +19565,8 @@ Obj. 2: Further, since meanness is a vice by deficiency, as stated above (A. 1),
 
 Obj. 3: Further, moral acts take their species from their end, as stated above (A. 1). Now those who spend excessively, do so in order to make a show of their wealth, as stated in _Ethic._ iv, 2. But this belongs to vainglory, which is opposed to magnanimity, as stated above (Q. 131, A. 2). Therefore no vice is opposed to meanness.
 
-_On the contrary,_ stands the authority of the Philosopher who (Ethic. ii, 8; iv, 2) places magnificence as a mean between two opposite vices.
+_On the contrary,_ stands the authority of the Philosopher who
+(Ethic. ii, 8; iv, 2) places magnificence as a mean between two opposite vices.
 
 _I answer that,_ Great is opposed to little. Also little and great are relative terms, as stated above (A. 1). Now just as expenditure may be little in comparison with the work, so may it be great in comparison with the work in that it exceeds the proportion which reason requires to exist between expenditure and work. Hence it is manifest that the vice of meanness, whereby a man intends to spend less than his work is worth, and thus fails to observe due proportion between his expenditure and his work, has a vice opposed to it, whereby a man exceeds this same proportion, by spending more than is proportionate to his work. This vice is called in Greek _banausia_, so called from the Greek _baunos_, because, like the fire in the furnace, it consumes everything. It is also called _apyrokalia_, i.e. lacking good fire, since like fire it consumes all, but not for a good purpose. Hence in Latin it may be called _consumptio_ (waste).
 
@@ -19189,7 +19578,8 @@ Reply Obj. 3: Wastefulness is opposed to meanness by the very species of its act
 
 QUESTION 136
 
-OF PATIENCE (In Five Articles)
+OF PATIENCE
+(In Five Articles)
 
 We must now consider patience. Under this head there are five points of inquiry:
 
@@ -19220,7 +19610,8 @@ _I answer that,_ As stated above (Q. 123, A. 1), the moral virtues are directed 
 Wherefore Augustine says (De Patientia ii): "A man's patience it is whereby he bears evil with an equal mind," i.e. without being disturbed by sorrow, "lest he abandon with an unequal mind the goods whereby he may advance to better things." It is therefore evident that patience is a virtue.
 
 Reply Obj. 1: The moral virtues do not remain in heaven as regards the same act that they have on the way, in relation, namely, to the goods of the present life, which will not remain in heaven: but they will remain in their relation to the end, which will be in heaven.
-Thus justice will not be in heaven in relation to buying and selling and other matters pertaining to the present life, but it will remain in the point of being subject to God. In like manner the act of patience, in heaven, will not consist in bearing things, but in enjoying the goods to which we had aspired by suffering. Hence Augustine says (De Civ. Dei xiv) that "patience itself will not be in heaven, since there is no need for it except where evils have to be borne: yet that which we shall obtain by patience will be eternal."
+Thus justice will not be in heaven in relation to buying and selling and other matters pertaining to the present life, but it will remain in the point of being subject to God. In like manner the act of patience, in heaven, will not consist in bearing things, but in enjoying the goods to which we had aspired by suffering. Hence
+Augustine says (De Civ. Dei xiv) that "patience itself will not be in heaven, since there is no need for it except where evils have to be borne: yet that which we shall obtain by patience will be eternal."
 
 Reply Obj. 2: As Augustine says (De Patientia ii; v) "properly speaking those are patient who would rather bear evils without inflicting them, than inflict them without bearing them. As for those who bear evils that they may inflict evil, their patience is neither marvelous nor praiseworthy, for it is no patience at all: we may marvel at their hardness of heart, but we must refuse to call them patient."
 
@@ -19231,7 +19622,8 @@ SECOND ARTICLE [II-II, Q. 136, Art. 2]
 Whether Patience Is the Greatest of the Virtues?
 
 Objection 1: It seems that patience is the greatest of the virtues.
-For in every genus that which is perfect is the greatest. Now "patience hath a perfect work" (James 1:4). Therefore patience is the greatest of the virtues.
+For in every genus that which is perfect is the greatest. Now
+"patience hath a perfect work" (James 1:4). Therefore patience is the greatest of the virtues.
 
 Obj. 2: Further, all the virtues are directed to the good of the soul. Now this seems to belong chiefly to patience; for it is written (Luke 21:19): "In your patience you shall possess your souls."
 Therefore patience is the greatest of the virtues.
@@ -19317,7 +19709,8 @@ _I answer that,_ Just as by magnanimity a man has a mind to tend to great things
 
 Nevertheless it may have something in common with patience, for two reasons. First, because patience, like fortitude, endures certain evils for the sake of good, and if this good is awaited shortly, endurance is easier: whereas if it be delayed a long time, it is more difficult. Secondly, because the very delay of the good we hope for, is of a nature to cause sorrow, according to Prov. 13:12, "Hope that is deferred afflicteth the soul." Hence there may be patience in bearing this trial, as in enduring any other sorrows. Accordingly longanimity and constancy are both comprised under patience, in so far as both the delay of the hoped for good (which regards longanimity) and the toil which man endures in persistently accomplishing a good work (which regards constancy) may be considered under the one aspect of grievous evil.
 
-For this reason Tully (De Invent. Rhet. ii) in defining patience, says that "patience is the voluntary and prolonged endurance of arduous and difficult things for the sake of virtue or profit." By saying "arduous" he refers to constancy in good; when he says "difficult" he refers to the grievousness of evil, which is the proper object of patience; and by adding "continued" or "long lasting," he refers to longanimity, in so far as it has something in common with patience.
+For this reason Tully (De Invent. Rhet. ii) in defining patience, says that "patience is the voluntary and prolonged endurance of arduous and difficult things for the sake of virtue or profit." By saying "arduous" he refers to constancy in good; when he says
+"difficult" he refers to the grievousness of evil, which is the proper object of patience; and by adding "continued" or "long lasting," he refers to longanimity, in so far as it has something in common with patience.
 
 This suffices for the Replies to the First and Second Objections.
 
@@ -19328,7 +19721,8 @@ We grant the fourth argument. We must observe, however, that the reason for the 
 
 QUESTION 137
 
-OF PERSEVERANCE (In Four Articles)
+OF PERSEVERANCE
+(In Four Articles)
 
 We must now consider perseverance and the vices opposed to it. Under the head of perseverance there are four points of inquiry:
 
@@ -19347,7 +19741,8 @@ Whether Perseverance Is a Virtue?
 
 Objection 1: It seems that perseverance is not a virtue. For, according to the Philosopher (Ethic. vii, 7), continency is greater than perseverance. But continency is not a virtue, as stated in _Ethic._ iv, 9. Therefore perseverance is not a virtue.
 
-Obj. 2: Further, "by virtue man lives aright," according to Augustine (De Lib. Arb. ii, 19). Now according to the same authority (De Persever. i), no one can be said to have perseverance while living, unless he persevere until death. Therefore perseverance is not a virtue.
+Obj. 2: Further, "by virtue man lives aright," according to Augustine (De Lib. Arb. ii, 19). Now according to the same authority (De
+Persever. i), no one can be said to have perseverance while living, unless he persevere until death. Therefore perseverance is not a virtue.
 
 Obj. 3: Further, it is requisite of every virtue that one should persist unchangeably in the work of that virtue, as stated in _Ethic._ ii, 4. But this is what we understand by perseverance: for Tully says (De Invent. Rhet. ii) that "perseverance is the fixed and continued persistence in a well-considered purpose." Therefore perseverance is not a special virtue, but a condition of every virtue.
 
@@ -19385,7 +19780,8 @@ _I answer that,_ As stated above (Q. 123, A. 2; I-II, Q. 61, AA. 3, 4), a princi
 Reply Obj. 1: The annexing of secondary to principal virtues depends not only on the matter [*Cf. Q. 136, A. 4, ad 2], but also on the mode, because in everything form is of more account than matter.
 Wherefore although, as to matter, perseverance seems to have more in common with temperance than with fortitude, yet, in mode, it has more in common with fortitude, in the point of standing firm against the difficulty arising from length of time.
 
-Reply Obj. 2: The perseverance of which the Philosopher speaks (Ethic. vii, 4, 7) does not moderate any passions, but consists merely in a certain firmness of reason and will. But perseverance, considered as a virtue, moderates certain passions, namely fear of weariness or failure on account of the delay. Hence this virtue, like fortitude, is in the irascible.
+Reply Obj. 2: The perseverance of which the Philosopher speaks
+(Ethic. vii, 4, 7) does not moderate any passions, but consists merely in a certain firmness of reason and will. But perseverance, considered as a virtue, moderates certain passions, namely fear of weariness or failure on account of the delay. Hence this virtue, like fortitude, is in the irascible.
 
 Reply Obj. 3: Augustine speaks there of perseverance, as denoting, not a virtuous habit, but a virtuous act sustained to the end, according to Matt. 24:13, "He that shall persevere to the end, he shall be saved." Hence it is incompatible with such like perseverance for it to be lost, since it would no longer endure to the end. _______________________
 
@@ -19433,7 +19829,8 @@ Reply Obj. 3: Man is able by himself to fall into sin, but he cannot by himself 
 
 QUESTION 138
 
-OF THE VICES OPPOSED TO PERSEVERANCE (In Two Articles)
+OF THE VICES OPPOSED TO PERSEVERANCE
+(In Two Articles)
 
 We must now consider the vices opposed to perseverance; under which head there are two points of inquiry:
 
@@ -19490,7 +19887,8 @@ Reply Obj. 3: Although the other virtues persist against the onslaught of the pa
 
 QUESTION 139
 
-OF THE GIFT OF FORTITUDE (In Two Articles)
+OF THE GIFT OF FORTITUDE
+(In Two Articles)
 
 We must next consider the gift corresponding to fortitude, and this is the gift of fortitude. Under this head there are two points of inquiry:
 
@@ -19547,7 +19945,8 @@ Reply Obj. 3: There are two of the fruits which correspond sufficiently to the g
 
 QUESTION 140
 
-OF THE PRECEPTS OF FORTITUDE (In Two Articles)
+OF THE PRECEPTS OF FORTITUDE
+(In Two Articles)
 
 We must next consider the precepts of fortitude:
 
@@ -19605,7 +20004,8 @@ Reply Obj. 3: Fortitude, as distinct from patience and perseverance, is about th
 
 QUESTION 141
 
-OF TEMPERANCE (In Eight Articles)
+OF TEMPERANCE
+(In Eight Articles)
 
 In the next place we must consider temperance: (1) Temperance itself;
 (2) its parts; (3) its precepts. With regard to temperance we must consider (1) temperance itself; (2) the contrary vices.
@@ -19664,7 +20064,8 @@ Therefore temperance is not a special virtue.
 
 _On the contrary,_ The Philosopher (Ethic. ii, 7; iii, 10) reckons it a special virtue.
 
-_I answer that,_ It is customary in human speech to employ a common term in a restricted sense in order to designate the principal things to which that common term is applicable: thus the word "city" is used antonomastically* to designate Rome. [*Antonomasia is the figure of speech whereby we substitute the general for the individual term; e.g. The Philosopher for Aristotle]. Accordingly the word "temperance" has a twofold acceptation. First, in accordance with its common signification: and thus temperance is not a special but a general virtue, because the word "temperance" signifies a certain temperateness or moderation, which reason appoints to human operations and passions: and this is common to every moral virtue.
+_I answer that,_ It is customary in human speech to employ a common term in a restricted sense in order to designate the principal things to which that common term is applicable: thus the word "city" is used antonomastically* to designate Rome. [*Antonomasia is the figure of speech whereby we substitute the general for the individual term; e.g. The Philosopher for Aristotle]. Accordingly the word
+"temperance" has a twofold acceptation. First, in accordance with its common signification: and thus temperance is not a special but a general virtue, because the word "temperance" signifies a certain temperateness or moderation, which reason appoints to human operations and passions: and this is common to every moral virtue.
 Yet there is a logical difference between temperance and fortitude, even if we take them both as general virtues: since temperance withdraws man from things which seduce the appetite from obeying reason, while fortitude incites him to endure or withstand those things on account of which he forsakes the good of reason.
 
 On the other hand, if we take temperance antonomastically, as withholding the appetite from those things which are most seductive to man, it is a special virtue, for thus it has, like fortitude, a special matter.
@@ -19681,9 +20082,11 @@ THIRD ARTICLE [II-II, Q. 141, Art. 3]
 
 Whether Temperance Is Only About Desires and Pleasures?
 
-Objection 1: It would seem that temperance is not only about desires and pleasures. For Tully says (De Invent. Rhet. ii, 54) that "temperance is reason's firm and moderate mastery of lust and other wanton emotions of the mind." Now all the passions of the soul are called emotions of the mind. Therefore it seems that temperance is not only about desires and pleasures.
+Objection 1: It would seem that temperance is not only about desires and pleasures. For Tully says (De Invent. Rhet. ii, 54) that
+"temperance is reason's firm and moderate mastery of lust and other wanton emotions of the mind." Now all the passions of the soul are called emotions of the mind. Therefore it seems that temperance is not only about desires and pleasures.
 
-Obj. 2: Further, "Virtue is about the difficult and the good" [*Ethic. ii, 3]. Now it seems more difficult to temper fear, especially with regard to dangers of death, than to moderate desires and pleasures, which are despised on account of deadly pains and dangers, according to Augustine (QQ. 83, qu. 36). Therefore it seems that the virtue of temperance is not chiefly about desires and pleasures.
+Obj. 2: Further, "Virtue is about the difficult and the good"
+[*Ethic. ii, 3]. Now it seems more difficult to temper fear, especially with regard to dangers of death, than to moderate desires and pleasures, which are despised on account of deadly pains and dangers, according to Augustine (QQ. 83, qu. 36). Therefore it seems that the virtue of temperance is not chiefly about desires and pleasures.
 
 Obj. 3: Further, according to Ambrose (De Offic. i, 43) "the grace of moderation belongs to temperance": and Tully says (De Offic. ii, 27) that "it is the concern of temperance to calm all disturbances of the mind and to enforce moderation." Now moderation is needed, not only in desires and pleasures, but also in external acts and whatever pertains to the exterior. Therefore temperance is not only about desires and pleasures.
 
@@ -19719,7 +20122,8 @@ Obj. 4: Further, spiritual pleasures are greater than the pleasures of the body,
 
 Obj. 5: Further, if pleasures of touch were the proper matter of temperance, it would follow that temperance is about all pleasures of touch. But it is not about all, for instance, about those which occur in games. Therefore pleasures of touch are not the proper matter of temperance.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 10) that "temperance is properly about desires of pleasures of touch."
+_On the contrary,_ The Philosopher says (Ethic. iii, 10) that
+"temperance is properly about desires of pleasures of touch."
 
 _I answer that,_ As stated above (A. 3), temperance is about desires and pleasures in the same way as fortitude is about fear and daring.
 Now fortitude is about fear and daring with respect to the greatest evils whereby nature itself is dissolved; and such are dangers of death. Wherefore in like manner temperance must needs be about desires for the greatest pleasures. And since pleasure results from a natural operation, it is so much the greater according as it results from a more natural operation. Now to animals the most natural operations are those which preserve the nature of the individual by means of meat and drink, and the nature of the species by the union of the sexes. Hence temperance is properly about pleasures of meat and drink and sexual pleasures. Now these pleasures result from the sense of touch. Wherefore it follows that temperance is about pleasures of touch.
@@ -19745,7 +20149,8 @@ Obj. 2: Further, temperance is about the passions rather than about things thems
 
 Obj. 3: Further, according to _Ethic._ vii, 4, 7: "temperance and intemperance are about the same things, and so are continence and incontinence, perseverance, and effeminacy," to which delicacy pertains. Now delicacy seems to regard the delight taken in savors which are the object of the taste. Therefore temperance is about pleasures proper to the taste.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 10) that "seemingly temperance and intemperance have little if anything to do with the taste."
+_On the contrary,_ The Philosopher says (Ethic. iii, 10) that
+"seemingly temperance and intemperance have little if anything to do with the taste."
 
 _I answer that,_ As stated above (A. 4), temperance is about the greatest pleasures, which chiefly regard the preservation of human life either in the species or in the individual. In these matters certain things are to be considered as principal and others as secondary. The principal thing is the use itself of the necessary means, of the woman who is necessary for the preservation of the species, or of food and drink which are necessary for the preservation of the individual: while the very use of these necessary things has a certain essential pleasure annexed thereto.
 
@@ -19777,7 +20182,8 @@ Reply Obj. 2: The need of human life may be taken in two ways. First, it may be 
 
 Reply Obj. 3: As stated (ad 2), temperance regards need according to the requirements of life, and this depends not only on the requirements of the body, but also on the requirements of external things, such as riches and station, and more still on the requirements of good conduct. Hence the Philosopher adds (Ethic. iii,
 11) that "the temperate man makes use of pleasant things provided
-that not only they be not prejudicial to health and a sound bodily condition, but also that they be not inconsistent with good," i.e. good conduct, nor "beyond his substance," i.e. his means. And Augustine says (De Morib. Eccl. xxi) that the "temperate man considers the need" not only "of this life" but also "of his station." _______________________
+that not only they be not prejudicial to health and a sound bodily condition, but also that they be not inconsistent with good," i.e. good conduct, nor "beyond his substance," i.e. his means. And
+Augustine says (De Morib. Eccl. xxi) that the "temperate man considers the need" not only "of this life" but also "of his station." _______________________
 
 SEVENTH ARTICLE [II-II, Q. 141, Art. 7]
 
@@ -19814,7 +20220,8 @@ Now it is more difficult to control desires and pleasures of touch than to regul
 
 Obj. 3: Further, seemingly the more general a thing is, the more necessary and the better it is. Now fortitude is about dangers of death which occur less frequently than pleasures of touch, for these occur every day; so that temperance is in more general use than fortitude. Therefore temperance is a more excellent virtue than fortitude.
 
-_On the contrary,_ The Philosopher says (Rhet. i, 9) that the "greatest virtues are those which are most profitable to others, for which reason we give the greatest honor to the brave and the just."
+_On the contrary,_ The Philosopher says (Rhet. i, 9) that the
+"greatest virtues are those which are most profitable to others, for which reason we give the greatest honor to the brave and the just."
 
 _I answer that,_ As the Philosopher declares (Ethic. i, 2) "the good of the many is more of the godlike than the good of the individual," wherefore the more a virtue regards the good of the many, the better it is. Now justice and fortitude regard the good of the many more than temperance does, since justice regards the relations between one man and another, while fortitude regards dangers of battle which are endured for the common weal: whereas temperance moderates only the desires and pleasures which affect man himself. Hence it is evident that justice and fortitude are more excellent virtues than temperance: while prudence and the theological virtues are more excellent still.
 
@@ -19826,7 +20233,8 @@ Reply Obj. 3: That which is general because it regards the many conduces more to
 
 QUESTION 142
 
-OF THE VICES OPPOSED TO TEMPERANCE (In Four Articles)
+OF THE VICES OPPOSED TO TEMPERANCE
+(In Four Articles)
 
 We must now consider the vices opposed to temperance. Under this head there are four points of inquiry:
 
@@ -19869,7 +20277,8 @@ For Jerome in commenting on Matt. 18:3, "Unless you be converted, and become as 
 
 Obj. 2: Further, children have none but natural desires. Now "in respect of natural desires few sin by intemperance," according to the Philosopher (Ethic. iii, 11). Therefore intemperance is not a childish sin.
 
-Obj. 3: Further, children should be fostered and nourished: whereas concupiscence and pleasure, about which intemperance is concerned, are always to be thwarted and uprooted, according to Col. 3:5, "Mortify . . . your members upon the earth, which are . . . concupiscence" [*Vulg.: 'your members which are upon the earth, fornication . . concupiscence'], etc. Therefore intemperance is not a childish sin.
+Obj. 3: Further, children should be fostered and nourished: whereas concupiscence and pleasure, about which intemperance is concerned, are always to be thwarted and uprooted, according to Col. 3:5,
+"Mortify . . . your members upon the earth, which are . . . concupiscence" [*Vulg.: 'your members which are upon the earth, fornication . . concupiscence'], etc. Therefore intemperance is not a childish sin.
 
 _On the contrary,_ The Philosopher says (Ethic. iii, 12) that "we apply the term intemperance* to childish faults." [*_Akolasia_ which Aristotle refers to _kolazo_ to punish, so that its original sense would be 'impunity' or 'unrestraint.']
 
@@ -19899,7 +20308,8 @@ Now seemingly it is more difficult to control pleasures than other passions; hen
 
 Obj. 3: Further, it is essential to sin that it be voluntary. Now cowardice is more voluntary than intemperance, since no man desires to be intemperate, whereas some desire to avoid dangers of death, which pertains to cowardice. Therefore cowardice is a more grievous sin than intemperance.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 12) that "intemperance seems more akin to voluntary action than cowardice."
+_On the contrary,_ The Philosopher says (Ethic. iii, 12) that
+"intemperance seems more akin to voluntary action than cowardice."
 Therefore it is more sinful.
 
 _I answer that,_ one may be compared with another in two ways. First, with regard to the matter or object; secondly, on the part of the man who sins: and in both ways intemperance is a more grievous sin than cowardice.
@@ -19928,7 +20338,8 @@ Therefore sins of intemperance do not seem to be most disgraceful.
 
 Obj. 3: Further, the Philosopher says (Ethic. vii, 6) temperance and intemperance are about human desires and pleasures. Now certain desires and pleasures are more shameful than human desires and pleasures; such are brutal pleasures and those caused by disease as the Philosopher states (Ethic. vii, 5). Therefore intemperance is not the most disgraceful of sins.
 
-_On the contrary,_ The Philosopher says (Ethic. iii, 10) that "intemperance is justly more deserving of reproach than other vices."
+_On the contrary,_ The Philosopher says (Ethic. iii, 10) that
+"intemperance is justly more deserving of reproach than other vices."
 
 _I answer that,_ Disgrace is seemingly opposed to honor and glory.
 Now honor is due to excellence, as stated above (Q. 103, A. 1), and glory denotes clarity (Q. 103, A. 1, ad 3). Accordingly intemperance is most disgraceful for two reasons. First, because it is most repugnant to human excellence, since it is about pleasures common to us and the lower animals, as stated above (Q. 141, AA. 2, 3).
@@ -19981,7 +20392,8 @@ Reply Obj. 4: Under modesty Tully includes whatever pertains to the moderation o
 
 QUESTION 144
 
-OF SHAMEFACEDNESS (In Four Articles)
+OF SHAMEFACEDNESS
+(In Four Articles)
 
 We must now consider the parts of temperance in particular: and in the first place the integral parts, which are shamefacedness and honesty. With regard to shamefacedness there are four points of inquiry:
 
@@ -20046,7 +20458,8 @@ _I answer that,_ As stated above (I-II, Q. 41, A. 2; Q. 42, A. 3), when we were 
 
 The other kind of disgrace is penal so to speak, and it consists in the reproach that attaches to a person, just as the clarity of glory consists in a person being honored. And since this reproach has the character of an arduous evil, just as honor has the character of an arduous good, shamefacedness, which is fear of disgrace, regards first and foremost reproach or ignominy. And since reproach is properly due to vice, as honor is due to virtue, it follows that shamefacedness regards also the disgrace inherent to vice. Hence the Philosopher says (Rhet. ii, 5) that "a man is less ashamed of those defects which are not the result of any fault of his own."
 
-Now shamefacedness regards fault in two ways. In one way a man refrains from vicious acts through fear of reproach: in another way a man while doing a disgraceful deed avoids the public eye through fear of reproach. In the former case, according to Gregory of Nyssa (Nemesius, De Nat. Hom. xx), we speak of a person "blushing," in the latter we say that he is "ashamed." Hence he says that "the man who is ashamed acts in secret, but he who blushes fears to be disgraced."
+Now shamefacedness regards fault in two ways. In one way a man refrains from vicious acts through fear of reproach: in another way a man while doing a disgraceful deed avoids the public eye through fear of reproach. In the former case, according to Gregory of Nyssa
+(Nemesius, De Nat. Hom. xx), we speak of a person "blushing," in the latter we say that he is "ashamed." Hence he says that "the man who is ashamed acts in secret, but he who blushes fears to be disgraced."
 
 Reply Obj. 1: Shamefacedness properly regards disgrace as due to sin which is a voluntary defect. Hence the Philosopher says (Rhet. ii, 6) that "a man is more ashamed of those things of which he is the cause." Now the virtuous man despises the disgrace to which he is subject on account of virtue, because he does not deserve it; as the Philosopher says of the magnanimous (Ethic. iv, 3). Thus we find it said of the apostles (Acts 5:41) that "they (the apostles) went from the presence of the council, rejoicing that they were accounted worthy to suffer reproach for the name of Jesus." It is owing to imperfection of virtue that a man is sometimes ashamed of the reproaches which he suffers on account of virtue, since the more virtuous a man is, the more he despises external things, whether good or evil. Wherefore it is written (Isa. 51:7): "Fear ye not the reproach of men."
 
@@ -20059,7 +20472,8 @@ Reply Obj. 4: Sometimes more grievous sins are less shameful, either because the
 
 THIRD ARTICLE [II-II, Q. 144, Art. 3]
 
-Whether Man Is More Shamefaced of Those Who Are More Closely Connected with Him?
+Whether Man Is More Shamefaced of Those Who Are More Closely
+Connected with Him?
 
 Objection 1: It would seem that man is not more shamefaced of those who are more closely connected with him. For it is stated in _Rhet._ ii, 6 that "men are more shamefaced of those from whom they desire approbation." Now men desire this especially from people of the better sort who are sometimes not connected with them. Therefore man is not more shamefaced of those who are more closely connected with him.
 
@@ -20096,7 +20510,8 @@ Therefore a virtuous man can be ashamed.
 
 Obj. 4: Further, shamefacedness is a part of temperance, as stated above (Q. 143). Now a part is not separated from its whole. Since then temperance is in a virtuous man, it means that shamefacedness is also.
 
-_On the contrary,_ The Philosopher says (Ethic. iv, 9) that a "virtuous man is not shamefaced."
+_On the contrary,_ The Philosopher says (Ethic. iv, 9) that a
+"virtuous man is not shamefaced."
 
 _I answer that,_ As stated above (AA. 1, 2) shamefacedness is fear of some disgrace. Now it may happen in two ways that an evil is not feared: first, because it is not reckoned an evil; secondly because one reckons it impossible with regard to oneself, or as not difficult to avoid.
 
@@ -20104,7 +20519,8 @@ Accordingly shame may be lacking in a person in two ways. First, because the thi
 
 Reply Obj. 1: Lack of shame occurs in the best and in the worst men through different causes, as stated in the Article. In the average men it is found, in so far as they have a certain love of good, and yet are not altogether free from evil.
 
-Reply Obj. 2: It belongs to the virtuous man to avoid not only vice, but also whatever has the semblance of vice, according to 1 Thess. 5:22, "From all appearance of evil refrain yourselves." The Philosopher, too, says (Ethic. iv, 9) that the virtuous man should avoid "not only what is really evil, but also those things that are regarded as evil."
+Reply Obj. 2: It belongs to the virtuous man to avoid not only vice, but also whatever has the semblance of vice, according to 1 Thess. 5:22, "From all appearance of evil refrain yourselves." The
+Philosopher, too, says (Ethic. iv, 9) that the virtuous man should avoid "not only what is really evil, but also those things that are regarded as evil."
 
 Reply Obj. 3: As stated above (A. 1, ad 1) the virtuous man despises ignominy and reproach, as being things he does not deserve, wherefore he is not much ashamed of them. Nevertheless, to a certain extent, shame, like the other passions, may forestall reason.
 
@@ -20112,7 +20528,9 @@ Reply Obj. 4: Shamefacedness is a part of temperance, not as though it entered i
 
 QUESTION 145
 
-OF HONESTY* (In Four Articles) [*Honesty must be taken here in its broad sense as synonymous with moral goodness, from the point of view of decorum.]
+OF HONESTY*
+(In Four Articles)
+[*Honesty must be taken here in its broad sense as synonymous with moral goodness, from the point of view of decorum.]
 
 We must now consider honesty, under which head there are four points of inquiry:
 
@@ -20168,7 +20586,8 @@ Obj. 3: Further, honesty is the same as virtue, as stated above (A. 1). But a ce
 _On the contrary,_ The Apostle says (1 Cor. 12:23, 24): "Those that are our uncomely (_inhonesta_) parts, have more abundant comeliness (_honestatem_), but our comely (_honesta_) parts have no need." Now by uncomely parts he means the baser members, and by comely parts the beautiful members. Therefore the honest and the beautiful are apparently the same.
 
 _I answer that,_ As may be gathered from the words of Dionysius (Div.
-Nom. iv), beauty or comeliness results from the concurrence of clarity and due proportion. For he states that God is said to be beautiful, as being "the cause of the harmony and clarity of the universe." Hence the beauty of the body consists in a man having his bodily limbs well proportioned, together with a certain clarity of color. In like manner spiritual beauty consists in a man's conduct or actions being well proportioned in respect of the spiritual clarity of reason. Now this is what is meant by honesty, which we have stated (A. 1) to be the same as virtue; and it is virtue that moderates according to reason all that is connected with man. Wherefore "honesty is the same as spiritual beauty." Hence Augustine says (QQ. 83, qu. 30): "By honesty I mean intelligible beauty, which we properly designate as spiritual," and further on he adds that "many things are beautiful to the eye, which it would be hardly proper to call honest."
+Nom. iv), beauty or comeliness results from the concurrence of clarity and due proportion. For he states that God is said to be beautiful, as being "the cause of the harmony and clarity of the universe." Hence the beauty of the body consists in a man having his bodily limbs well proportioned, together with a certain clarity of color. In like manner spiritual beauty consists in a man's conduct or actions being well proportioned in respect of the spiritual clarity of reason. Now this is what is meant by honesty, which we have stated (A. 1) to be the same as virtue; and it is virtue that moderates according to reason all that is connected with man. Wherefore
+"honesty is the same as spiritual beauty." Hence Augustine says (QQ. 83, qu. 30): "By honesty I mean intelligible beauty, which we properly designate as spiritual," and further on he adds that "many things are beautiful to the eye, which it would be hardly proper to call honest."
 
 Reply Obj. 1: The object that moves the appetite is an apprehended good. Now if a thing is perceived to be beautiful as soon as it is apprehended, it is taken to be something becoming and good. Hence Dionysius says (Div. Nom. iv) that "the beautiful and the good are beloved by all." Wherefore the honest, inasmuch as it implies spiritual beauty, is an object of desire, and for this reason Tully says (De Offic. i, 5): "Thou perceivest the form and the features, so to speak, of honesty; and were it to be seen with the eye, would, as Plato declares, arouse a wondrous love of wisdom."
 
@@ -20224,7 +20643,8 @@ Reply Obj. 3: Greater honor is due to justice and fortitude than to temperance, 
 
 QUESTION 146
 
-OF ABSTINENCE (In Two Articles)
+OF ABSTINENCE
+(In Two Articles)
 
 We must now consider the subjective parts of temperance: first, those which are about pleasures of food; secondly, those which are about pleasures of sex. The first consideration will include abstinence, which is about meat and drink, and sobriety, which is specifically about drink.
 
@@ -20240,13 +20660,16 @@ FIRST ARTICLE [II-II, Q. 146, Art. 1]
 
 Whether Abstinence Is a Virtue?
 
-Objection 1: It seems that abstinence is not a virtue. For the Apostle says (1 Cor. 4:20): "The kingdom of God is not in speech but in power (_virtute_)." Now the kingdom of God does not consist in abstinence, for the Apostle says (Rom. 14:17): "The kingdom of God is not meat and drink," where a gloss [*Cf. St. Augustine, QQ. Evang. ii, qu. 11] observes that "justice consists neither in abstaining nor in eating." Therefore abstinence is not a virtue.
+Objection 1: It seems that abstinence is not a virtue. For the
+Apostle says (1 Cor. 4:20): "The kingdom of God is not in speech but in power (_virtute_)." Now the kingdom of God does not consist in abstinence, for the Apostle says (Rom. 14:17): "The kingdom of God is not meat and drink," where a gloss [*Cf. St. Augustine, QQ. Evang. ii, qu. 11] observes that "justice consists neither in abstaining nor in eating." Therefore abstinence is not a virtue.
 
 Obj. 2: Further, Augustine says (Confess. x, 11) addressing himself to God: "This hast Thou taught me, that I should set myself to take food as physic." Now it belongs not to virtue, but to the medical art to regulate medicine. Therefore, in like manner, to regulate one's food, which belongs to abstinence, is an act not of virtue but of art.
 
 Obj. 3: Further, every virtue "observes the mean," as stated in _Ethic._ ii, 6, 7. But abstinence seemingly inclines not to the mean but to deficiency, since it denotes retrenchment. Therefore abstinence is not a virtue.
 
-Obj. 4: Further, no virtue excludes another virtue. But abstinence excludes patience: for Gregory says (Pastor. iii, 19) that "impatience not unfrequently dislodges the abstainer's mind from its peaceful seclusion." Likewise he says (Pastor. iii, 19) that "sometimes the sin of pride pierces the thoughts of the abstainer," so that abstinence excludes humility. Therefore abstinence is not a virtue.
+Obj. 4: Further, no virtue excludes another virtue. But abstinence excludes patience: for Gregory says (Pastor. iii, 19) that
+"impatience not unfrequently dislodges the abstainer's mind from its peaceful seclusion." Likewise he says (Pastor. iii, 19) that
+"sometimes the sin of pride pierces the thoughts of the abstainer," so that abstinence excludes humility. Therefore abstinence is not a virtue.
 
 _On the contrary,_ It is written (2 Pet. 1:5, 6): "Join with your faith virtue, and with virtue knowledge, and with knowledge abstinence"; where abstinence is numbered among other virtues.
 Therefore abstinence is a virtue.
@@ -20285,7 +20708,8 @@ Reply Obj. 3: The use of clothing was devised by art, whereas the use of food is
 
 QUESTION 147
 
-OF FASTING (In Eight Articles)
+OF FASTING
+(In Eight Articles)
 
 We must now consider fasting: under which head there are eight points of inquiry:
 
@@ -20319,14 +20743,18 @@ Obj. 3: Further, that which is competent to all, both good and evil, is not an a
 
 _On the contrary,_ It is reckoned together with other virtuous acts (2 Cor. 6:5, 6) where the Apostle says: "In fasting, in knowledge, in chastity, etc. [Vulg.: 'in chastity, in knowledge']."
 
-_I answer that,_ An act is virtuous through being directed by reason to some virtuous (_honestum_) [*Cf. Q. 145, A. 1] good. Now this is consistent with fasting, because fasting is practiced for a threefold purpose. First, in order to bridle the lusts of the flesh, wherefore the Apostle says (2 Cor. 6:5, 6): "In fasting, in chastity," since fasting is the guardian of chastity. For, according to Jerome [*Contra Jov. ii.] "Venus is cold when Ceres and Bacchus are not there," that is to say, lust is cooled by abstinence in meat and drink. Secondly, we have recourse to fasting in order that the mind may arise more freely to the contemplation of heavenly things: hence it is related (Dan. 10) of Daniel that he received a revelation from God after fasting for three weeks. Thirdly, in order to satisfy for sins: wherefore it is written (Joel 2:12): "Be converted to Me with all your heart, in fasting and in weeping and in mourning." The same is declared by Augustine in a sermon (De orat. et Jejun. [*Serm. lxxii] (ccxxx, de Tempore)): "Fasting cleanses the soul, raises the mind, subjects one's flesh to the spirit, renders the heart contrite and humble, scatters the clouds of concupiscence, quenches the fire of lust, kindles the true light of chastity."
+_I answer that,_ An act is virtuous through being directed by reason to some virtuous (_honestum_) [*Cf. Q. 145, A. 1] good. Now this is consistent with fasting, because fasting is practiced for a threefold purpose. First, in order to bridle the lusts of the flesh, wherefore the Apostle says (2 Cor. 6:5, 6): "In fasting, in chastity," since fasting is the guardian of chastity. For, according to Jerome
+[*Contra Jov. ii.] "Venus is cold when Ceres and Bacchus are not there," that is to say, lust is cooled by abstinence in meat and drink. Secondly, we have recourse to fasting in order that the mind may arise more freely to the contemplation of heavenly things: hence it is related (Dan. 10) of Daniel that he received a revelation from God after fasting for three weeks. Thirdly, in order to satisfy for sins: wherefore it is written (Joel 2:12): "Be converted to Me with all your heart, in fasting and in weeping and in mourning." The same is declared by Augustine in a sermon (De orat. et Jejun. [*Serm. lxxii] (ccxxx, de Tempore)): "Fasting cleanses the soul, raises the mind, subjects one's flesh to the spirit, renders the heart contrite and humble, scatters the clouds of concupiscence, quenches the fire of lust, kindles the true light of chastity."
 
-Reply Obj. 1: An act that is virtuous generically may be rendered vicious by its connection with certain circumstances. Hence the text goes on to say: "Behold in the day of your fast your own will is founded," and a little further on (Isa. 58:4): "You fast for debates and strife and strike with the fist wickedly." These words are expounded by Gregory (Pastor. iii, 19) as follows: "The will indicates joy and the fist anger. In vain then is the flesh restrained if the mind allowed to drift to inordinate movements be wrecked by vice." And Augustine says (in the same sermon) that "fasting loves not many words, deems wealth superfluous, scorns pride, commends humility, helps man to perceive what is frail and paltry."
+Reply Obj. 1: An act that is virtuous generically may be rendered vicious by its connection with certain circumstances. Hence the text goes on to say: "Behold in the day of your fast your own will is founded," and a little further on (Isa. 58:4): "You fast for debates and strife and strike with the fist wickedly." These words are expounded by Gregory (Pastor. iii, 19) as follows: "The will indicates joy and the fist anger. In vain then is the flesh restrained if the mind allowed to drift to inordinate movements be wrecked by vice." And Augustine says (in the same sermon) that
+"fasting loves not many words, deems wealth superfluous, scorns pride, commends humility, helps man to perceive what is frail and paltry."
 
 Reply Obj. 2: The mean of virtue is measured not according to quantity but according to right reason, as stated in _Ethic._ ii, 6.
-Now reason judges it expedient, on account of some special motive, for a man to take less food than would be becoming to him under ordinary circumstances, for instance in order to avoid sickness, or in order to perform certain bodily works with greater ease: and much more does reason direct this to the avoidance of spiritual evils and the pursuit of spiritual goods. Yet reason does not retrench so much from one's food as to refuse nature its necessary support: thus Jerome says:* "It matters not whether thou art a long or a short time in destroying thyself, since to afflict the body immoderately, whether by excessive lack of nourishment, or by eating or sleeping too little, is to offer a sacrifice of stolen goods." [*The quotation is from the Corpus of Canon Law (Cap. Non mediocriter, De Consecrationibus, dist. 5). Gratian there ascribes the quotation to St. Jerome, but it is not to be found in the saint's works.] In like manner right reason does not retrench so much from a man's food as to render him incapable of fulfilling his duty. Hence Jerome says (in the same reference) "Rational man forfeits his dignity, if he sets fasting before chastity, or night-watchings before the well-being of his senses."
+Now reason judges it expedient, on account of some special motive, for a man to take less food than would be becoming to him under ordinary circumstances, for instance in order to avoid sickness, or in order to perform certain bodily works with greater ease: and much more does reason direct this to the avoidance of spiritual evils and the pursuit of spiritual goods. Yet reason does not retrench so much from one's food as to refuse nature its necessary support: thus Jerome says:* "It matters not whether thou art a long or a short time in destroying thyself, since to afflict the body immoderately, whether by excessive lack of nourishment, or by eating or sleeping too little, is to offer a sacrifice of stolen goods." [*The quotation is from the Corpus of Canon Law (Cap. Non mediocriter, De
+Consecrationibus, dist. 5). Gratian there ascribes the quotation to St. Jerome, but it is not to be found in the saint's works.] In like manner right reason does not retrench so much from a man's food as to render him incapable of fulfilling his duty. Hence Jerome says (in the same reference) "Rational man forfeits his dignity, if he sets fasting before chastity, or night-watchings before the well-being of his senses."
 
-Reply Obj. 3: The fasting of nature, in respect of which a man is said to be fasting until he partakes of food, consists in a pure negation, wherefore it cannot be reckoned a virtuous act. Such is only the fasting of one who abstains in some measure from food for a reasonable purpose. Hence the former is called natural fasting (_jejunium jejunii_) [*Literally the 'fast of fasting']: while the latter is called the faster's fast, because he fasts for a purpose. _______________________
+Reply Obj. 3: The fasting of nature, in respect of which a man is said to be fasting until he partakes of food, consists in a pure negation, wherefore it cannot be reckoned a virtuous act. Such is only the fasting of one who abstains in some measure from food for a reasonable purpose. Hence the former is called natural fasting
+(_jejunium jejunii_) [*Literally the 'fast of fasting']: while the latter is called the faster's fast, because he fasts for a purpose. _______________________
 
 SECOND ARTICLE [II-II, Q. 147, Art. 2]
 
@@ -20362,7 +20790,8 @@ For precepts are not given about works of supererogation which are a matter of c
 Obj. 2: Further, whoever infringes a precept commits a mortal sin.
 Therefore if fasting were a matter of precept, all who do not fast would sin mortally, and a widespreading snare would be laid for men.
 
-Obj. 3: Further, Augustine says (De Vera Relig. 17) that "the Wisdom of God having taken human nature, and called us to a state of freedom, instituted a few most salutary sacraments whereby the community of the Christian people, that is, of the free multitude, should be bound together in subjection to one God." Now the liberty of the Christian people seems to be hindered by a great number of observances no less than by a great number of sacraments. For Augustine says (Ad inquis. Januar., Ep. lv) that "whereas God in His mercy wished our religion to be distinguished by its freedom and the evidence and small number of its solemn sacraments, some people render it oppressive with slavish burdens." Therefore it seems that the Church should not have made fasting a matter of precept.
+Obj. 3: Further, Augustine says (De Vera Relig. 17) that "the Wisdom of God having taken human nature, and called us to a state of freedom, instituted a few most salutary sacraments whereby the community of the Christian people, that is, of the free multitude, should be bound together in subjection to one God." Now the liberty of the Christian people seems to be hindered by a great number of observances no less than by a great number of sacraments. For
+Augustine says (Ad inquis. Januar., Ep. lv) that "whereas God in His mercy wished our religion to be distinguished by its freedom and the evidence and small number of its solemn sacraments, some people render it oppressive with slavish burdens." Therefore it seems that the Church should not have made fasting a matter of precept.
 
 _On the contrary,_ Jerome (Ad Lucin., Ep. lxxi) speaking of fasting says: "Let each province keep to its own practice, and look upon the commands of the elders as though they were laws of the apostles."
 Therefore fasting is a matter of precept.
@@ -20414,7 +20843,8 @@ FIFTH ARTICLE [II-II, Q. 147, Art. 5]
 
 Whether the Times for the Church Fast Are Fittingly Ascribed?
 
-Objection 1: It would seem that the times for the Church fast are unfittingly appointed. For we read (Matt. 4) that Christ began to fast immediately after being baptized. Now we ought to imitate Christ, according to 1 Cor. 4:16, "Be ye followers of me, as I also am of Christ." Therefore we ought to fast immediately after the Epiphany when Christ's baptism is celebrated.
+Objection 1: It would seem that the times for the Church fast are unfittingly appointed. For we read (Matt. 4) that Christ began to fast immediately after being baptized. Now we ought to imitate
+Christ, according to 1 Cor. 4:16, "Be ye followers of me, as I also am of Christ." Therefore we ought to fast immediately after the Epiphany when Christ's baptism is celebrated.
 
 Obj. 2: Further, it is unlawful in the New Law to observe the ceremonies of the Old Law. Now it belongs to the solemnities of the Old Law to fast in certain particular months: for it is written (Zech. 8:19): "The fast of the fourth month and the fast of the fifth, and the fast of the seventh, and the fast of the tenth shall be to the house of Judah, joy and gladness and great solemnities."
 Therefore the fast of certain months, which are called Ember days, are unfittingly kept in the Church.
@@ -20423,7 +20853,8 @@ Obj. 3: Further, according to Augustine (De Consensu Evang. ii, 27), just as the
 
 _On the contrary,_ stands the general custom of the Church.
 
-_I answer that,_ As stated above (AA. 1, 3), fasting is directed to two things, the deletion of sin, and the raising of the mind to heavenly things. Wherefore fasting ought to be appointed specially for those times, when it behooves man to be cleansed from sin, and the minds of the faithful to be raised to God by devotion: and these things are particularly requisite before the feast of Easter, when sins are loosed by baptism, which is solemnly conferred on Easter-eve, on which day our Lord's burial is commemorated, because "we are buried together with Christ by baptism unto death" (Rom. 6:4). Moreover at the Easter festival the mind of man ought to be devoutly raised to the glory of eternity, which Christ restored by rising from the dead, and so the Church ordered a fast to be observed immediately before the Paschal feast; and for the same reason, on the eve of the chief festivals, because it is then that one ought to make ready to keep the coming feast devoutly. Again it is the custom in the Church for Holy Orders to be conferred every quarter of the year (in sign whereof our Lord fed four thousand men with seven loaves, which signify the New Testament year as Jerome says [*Comment. in Marc. viii]): and then both the ordainer, and the candidates for ordination, and even the whole people, for whose good they are ordained, need to fast in order to make themselves ready for the ordination. Hence it is related (Luke 6:12) that before choosing His disciples our Lord "went out into a mountain to pray": and Ambrose [*Exposit. in Luc.] commenting on these words says: "What shouldst thou do, when thou desirest to undertake some pious work, since Christ prayed before sending His apostles?"
+_I answer that,_ As stated above (AA. 1, 3), fasting is directed to two things, the deletion of sin, and the raising of the mind to heavenly things. Wherefore fasting ought to be appointed specially for those times, when it behooves man to be cleansed from sin, and the minds of the faithful to be raised to God by devotion: and these things are particularly requisite before the feast of Easter, when sins are loosed by baptism, which is solemnly conferred on
+Easter-eve, on which day our Lord's burial is commemorated, because "we are buried together with Christ by baptism unto death" (Rom. 6:4). Moreover at the Easter festival the mind of man ought to be devoutly raised to the glory of eternity, which Christ restored by rising from the dead, and so the Church ordered a fast to be observed immediately before the Paschal feast; and for the same reason, on the eve of the chief festivals, because it is then that one ought to make ready to keep the coming feast devoutly. Again it is the custom in the Church for Holy Orders to be conferred every quarter of the year (in sign whereof our Lord fed four thousand men with seven loaves, which signify the New Testament year as Jerome says [*Comment. in Marc. viii]): and then both the ordainer, and the candidates for ordination, and even the whole people, for whose good they are ordained, need to fast in order to make themselves ready for the ordination. Hence it is related (Luke 6:12) that before choosing His disciples our Lord "went out into a mountain to pray": and Ambrose [*Exposit. in Luc.] commenting on these words says: "What shouldst thou do, when thou desirest to undertake some pious work, since Christ prayed before sending His apostles?"
 
 With regard to the forty day's fast, according to Gregory (Hom. xvi in Evang.) there are three reasons for the number. First, "because the power of the Decalogue is accomplished in the four books of the Holy Gospels: since forty is the product of ten multiplied by four."
 Or "because we are composed of four elements in this mortal body through whose lusts we transgress the Lord's commandments which are delivered to us in the Decalogue. Wherefore it is fitting we should punish that same body forty times. Or, because, just as under the Law it was commanded that tithes should be paid of things, so we strive to pay God a tithe of days, for since a year is composed of three hundred and sixty-six days, by punishing ourselves for thirty-six days" (namely, the fasting days during the six weeks of Lent) "we pay God a tithe of our year." According to Augustine (De Doctr. Christ. ii, 16) a fourth reason may be added. For the Creator is the _Trinity,_ Father, Son, and Holy Ghost: while the number _three_ refers to the invisible creature, since we are commanded to love God, with our whole heart, with our whole soul, and with our whole mind: and the number _four_ refers to the visible creature, by reason of heat, cold, wet and dry. Thus the number _ten_ [*Ten is the sum of three, three, and four] signifies all things, and if this be multiplied by four which refers to the body whereby we make use of things, we have the number forty.
@@ -20505,7 +20936,8 @@ Reply Obj. 3: Eggs and milk foods are forbidden to those who fast, for as much a
 
 QUESTION 148
 
-OF GLUTTONY (In Six Articles)
+OF GLUTTONY
+(In Six Articles)
 
 We must now consider gluttony. Under this head there are six points of inquiry:
 
@@ -20528,7 +20960,8 @@ Whether Gluttony Is a Sin?
 
 Objection 1: It would seem that gluttony is not a sin. For our Lord said (Matt. 15:11): "Not that which goeth into the mouth defileth a man." Now gluttony regards food which goes into a man. Therefore, since every sin defiles a man, it seems that gluttony is not a sin.
 
-Obj. 2: Further, "No man sins in what he cannot avoid" [*Ep. lxxi, ad Lucin.]. Now gluttony is immoderation in food; and man cannot avoid this, for Gregory says (Moral. xxx, 18): "Since in eating pleasure and necessity go together, we fail to discern between the call of necessity and the seduction of pleasure," and Augustine says (Confess. x, 31): "Who is it, Lord, that does not eat a little more than necessary?" Therefore gluttony is not a sin.
+Obj. 2: Further, "No man sins in what he cannot avoid" [*Ep. lxxi, ad Lucin.]. Now gluttony is immoderation in food; and man cannot avoid this, for Gregory says (Moral. xxx, 18): "Since in eating pleasure and necessity go together, we fail to discern between the call of necessity and the seduction of pleasure," and Augustine says
+(Confess. x, 31): "Who is it, Lord, that does not eat a little more than necessary?" Therefore gluttony is not a sin.
 
 Obj. 3: Further, in every kind of sin the first movement is a sin.
 But the first movement in taking food is not a sin, else hunger and thirst would be sinful. Therefore gluttony is not a sin.
@@ -20634,7 +21067,8 @@ _On the contrary,_ Gregory (Moral. xxxi, 45) reckons gluttony among the capital 
 
 _I answer that,_ As stated above (I-II, Q. 84, A. 3), a capital vice denotes one from which, considered as final cause, i.e. as having a most desirable end, other vices originate: wherefore through desiring that end men are incited to sin in many ways. Now an end is rendered most desirable through having one of the conditions of happiness which is desirable by its very nature: and pleasure is essential to happiness, according to _Ethic._ i, 8; x, 3, 7, 8. Therefore the vice of gluttony, being about pleasures of touch which stand foremost among other pleasures, is fittingly reckoned among the capital vices.
 
-Reply Obj. 1: It is true that food itself is directed to something as its end: but since that end, namely the sustaining of life, is most desirable and whereas life cannot be sustained without food, it follows that food too is most desirable: indeed, nearly all the toil of man's life is directed thereto, according to Eccles. 6:7, "All the labor of man is for his mouth." Yet gluttony seems to be about pleasures of food rather than about food itself; wherefore, as Augustine says (De Vera Relig. liii), "with such food as is good for the worthless body, men desire to be fed," wherein namely the pleasure consists, "rather than to be filled: since the whole end of that desire is this--not to thirst and not to hunger."
+Reply Obj. 1: It is true that food itself is directed to something as its end: but since that end, namely the sustaining of life, is most desirable and whereas life cannot be sustained without food, it follows that food too is most desirable: indeed, nearly all the toil of man's life is directed thereto, according to Eccles. 6:7, "All the labor of man is for his mouth." Yet gluttony seems to be about pleasures of food rather than about food itself; wherefore, as
+Augustine says (De Vera Relig. liii), "with such food as is good for the worthless body, men desire to be fed," wherein namely the pleasure consists, "rather than to be filled: since the whole end of that desire is this--not to thirst and not to hunger."
 
 Reply Obj. 2: In sin the end is ascertained with respect to the conversion, while the gravity of sin is determined with regard to the aversion. Wherefore it does not follow that the capital sin which has the most desirable end surpasses the others in gravity.
 
@@ -20668,7 +21102,8 @@ Reply Obj. 3: Scurrility proceeds from the act of gluttony, and not from the lus
 
 QUESTION 149
 
-OF SOBRIETY (In Four Articles)
+OF SOBRIETY
+(In Four Articles)
 
 We must now consider sobriety and the contrary vice, namely drunkenness. As regards sobriety there are four points of inquiry:
 
@@ -20769,7 +21204,8 @@ _______________________
 
 QUESTION 150
 
-OF DRUNKENNESS (In Four Articles)
+OF DRUNKENNESS
+(In Four Articles)
 
 We must now consider drunkenness. Under this head there are four points of inquiry:
 
@@ -20879,7 +21315,8 @@ Reply Obj. 3: Concupiscence does not altogether fetter the reason, as drunkennes
 
 QUESTION 151
 
-OF CHASTITY (In Four Articles)
+OF CHASTITY
+(In Four Articles)
 
 We must next consider chastity: (1) The virtue itself of chastity:
 (2) virginity, which is a part of chastity: (3) lust, which is the contrary vice. Under the first head there are four points of inquiry:
@@ -20989,7 +21426,8 @@ Reply Obj. 3: Among the vices of intemperance, venereal sins are most deserving 
 
 QUESTION 152
 
-OF VIRGINITY (In Five Articles)
+OF VIRGINITY
+(In Five Articles)
 
 We must now consider virginity: and under this head there are five points of inquiry:
 
@@ -21013,7 +21451,8 @@ Obj. 2: Further, virginity denotes a kind of purity. Now Augustine says (De Civ.
 
 Obj. 3: Further, the integrity of the flesh would seem to consist in the seal of virginal purity. Yet sometimes the seal is broken without loss of virginity. For Augustine says (De Civ. Dei i, 18) that "those organs may be injured through being wounded by mischance. Physicians, too, sometimes do for the sake of health that which makes one shudder to see: and a midwife has been known to destroy by touch the proof of virginity that she sought." And he adds: "Nobody, I think, would be so foolish as to deem this maiden to have forfeited even bodily sanctity, though she lost the integrity of that organ." Therefore virginity does not consist in incorruption of the flesh.
 
-Obj. 4: Further, corruption of the flesh consists chiefly in resolution of the semen: and this may take place without copulation, whether one be asleep or awake. Yet seemingly virginity is not lost without copulation: for Augustine says (De Virgin. xiii) that "virginal integrity and holy continency that refrains from all sexual intercourse is the portion of angels." Therefore virginity does not consist in incorruption of the flesh.
+Obj. 4: Further, corruption of the flesh consists chiefly in resolution of the semen: and this may take place without copulation, whether one be asleep or awake. Yet seemingly virginity is not lost without copulation: for Augustine says (De Virgin. xiii) that
+"virginal integrity and holy continency that refrains from all sexual intercourse is the portion of angels." Therefore virginity does not consist in incorruption of the flesh.
 
 _On the contrary,_ Augustine says (De Virgin. viii) that "virginity is continence whereby integrity of the flesh is vowed, consecrated and observed in honor of the Creator of both soul and flesh."
 
@@ -21038,7 +21477,9 @@ Therefore just as it would be a sin to abstain from all food, as this would be t
 
 Obj. 2: Further, whatever declines from the mean of virtue is apparently sinful. Now virginity declines from the mean of virtue, since it abstains from all venereal pleasures: for the Philosopher says (Ethic. ii, 2), that "he who revels in every pleasure, and abstains from not even one, is intemperate: but he who refrains from all is loutish and insensible." Therefore virginity is something sinful.
 
-Obj. 3: Further, punishment is not due save for a vice. Now in olden times those were punished who led a celibate life, as Valerius Maximus asserts [*Dict. Fact. Mem. ii, 9]. Hence according to Augustine (De Vera Relig. iii) Plato "is said to have sacrificed to nature, in order that he might atone for his perpetual continency as though it were a sin." Therefore virginity is a sin.
+Obj. 3: Further, punishment is not due save for a vice. Now in olden times those were punished who led a celibate life, as Valerius
+Maximus asserts [*Dict. Fact. Mem. ii, 9]. Hence according to
+Augustine (De Vera Relig. iii) Plato "is said to have sacrificed to nature, in order that he might atone for his perpetual continency as though it were a sin." Therefore virginity is a sin.
 
 _On the contrary,_ No sin is a matter of direct counsel. But virginity is a matter of direct counsel: for it is written (1 Cor. 7:25): "Concerning virgins I have no commandment of the Lord: but I give counsel." Therefore virginity is not an unlawful thing.
 
@@ -21073,7 +21514,8 @@ _On the contrary,_ Ambrose says (De Virgin. i, 3): "Love of virginity moves us t
 _I answer that,_ As stated above (A. 1), the formal and completive element in virginity is the purpose of abstaining from venereal pleasure, which purpose is rendered praiseworthy by its end, in so far, to wit, as this is done in order to have leisure for Divine things: while the material element in virginity is integrity of the flesh free of all experience of venereal pleasure. Now it is manifest that where a good action has a special matter through having a special excellence, there is a special kind of virtue: for example, magnificence which is about great expenditure is for this reason a special virtue distinct from liberality, which is about all uses of money in general. Now to keep oneself free from the experience of venereal pleasure has an excellence of its own deserving of greater praise than keeping oneself free from inordinate venereal pleasure.
 Wherefore virginity is a special virtue being related to chastity as magnificence to liberality.
 
-Reply Obj. 1: Men have from their birth that which is material in virginity, namely integrity of the flesh and freedom from venereal experience. But they have not that which is formal in virginity, namely the purpose of safeguarding this integrity for God's sake, which purpose gives virginity its character of virtue. Hence Augustine says (De Virgin. xi): "Nor do we praise virgins for being virgins, but, because their virginity is consecrated to God by holy continency."
+Reply Obj. 1: Men have from their birth that which is material in virginity, namely integrity of the flesh and freedom from venereal experience. But they have not that which is formal in virginity, namely the purpose of safeguarding this integrity for God's sake, which purpose gives virginity its character of virtue. Hence
+Augustine says (De Virgin. xi): "Nor do we praise virgins for being virgins, but, because their virginity is consecrated to God by holy continency."
 
 Reply Obj. 2: Virtues are connected together by reason of that which is formal in them, namely charity, or by reason of prudence, as stated above (Q. 129, A. 3, ad 2), but not by reason of that which is material in them. For nothing hinders a virtuous man from providing the matter of one virtue, and not the matter of another virtue: thus a poor man has the matter of temperance, but not that of magnificence. It is in this way that one who has the other virtues lacks the matter of virginity, namely the aforesaid integrity of the flesh: nevertheless he can have that which is formal in virginity, his mind being so prepared that he has the purpose of safeguarding this same integrity of the flesh, should it be fitting for him to do so: even as a poor man may be so prepared in mind as to have the purpose of being magnificent in his expenditure, were he in a position to do so: or again as a prosperous man is so prepared in mind as to purpose bearing misfortune with equanimity: without which preparedness of the mind no man can be virtuous.
 
@@ -21099,9 +21541,11 @@ _On the contrary,_ Augustine says (De Virgin. xix): "Both solid reason and the a
 
 _I answer that,_ According to Jerome (Contra Jovin. i) the error of Jovinian consisted in holding virginity not to be preferable to marriage. This error is refuted above all by the example of Christ Who both chose a virgin for His mother, and remained Himself a virgin, and by the teaching of the Apostle who (1 Cor. 7) counsels virginity as the greater good. It is also refuted by reason, both because a Divine good takes precedence of a human good, and because the good of the soul is preferable to the good of the body, and again because the good of the contemplative life is better than that of the active life. Now virginity is directed to the good of the soul in respect of the contemplative life, which consists in thinking "on the things of God" [Vulg.: 'the Lord'], whereas marriage is directed to the good of the body, namely the bodily increase of the human race, and belongs to the active life, since the man and woman who embrace the married life have to think "on the things of the world," as the Apostle says (1 Cor. 7:34). Without doubt therefore virginity is preferable to conjugal continence.
 
-Reply Obj. 1: Merit is measured not only by the kind of action, but still more by the mind of the agent. Now Abraham had a mind so disposed, that he was prepared to observe virginity, if it were in keeping with the times for him to do so. Wherefore in him conjugal continence was equally meritorious with the virginal continence of John, as regards the essential reward, but not as regards the accidental reward. Hence Augustine says (De Bono Conjug. xxi) that both "the celibacy of John and the marriage of Abraham fought Christ's battle in keeping with the difference of the times: but John was continent even in deed, whereas Abraham was continent only in habit."
+Reply Obj. 1: Merit is measured not only by the kind of action, but still more by the mind of the agent. Now Abraham had a mind so disposed, that he was prepared to observe virginity, if it were in keeping with the times for him to do so. Wherefore in him conjugal continence was equally meritorious with the virginal continence of John, as regards the essential reward, but not as regards the accidental reward. Hence Augustine says (De Bono Conjug. xxi) that both "the celibacy of John and the marriage of Abraham fought
+Christ's battle in keeping with the difference of the times: but John was continent even in deed, whereas Abraham was continent only in habit."
 
-Reply Obj. 2: Though virginity is better than conjugal continence, a married person may be better than a virgin for two reasons. First, on the part of chastity itself; if to wit, the married person is more prepared in mind to observe virginity, if it should be expedient, than the one who is actually a virgin. Hence Augustine (De Bono Conjug. xxii) charges the virgin to say: "I am no better than Abraham, although the chastity of celibacy is better than the chastity of marriage." Further on he gives the reason for this: "For what I do now, he would have done better, if it were fitting for him to do it then; and what they did I would even do now if it behooved me now to do it." Secondly, because perhaps the person who is not a virgin has some more excellent virtue. Wherefore Augustine says (De Virgin. xliv): "Whence does a virgin know the things that belong to the Lord, however solicitous she be about them, if perchance on account of some mental fault she be not yet ripe for martyrdom, whereas this woman to whom she delighted in preferring herself is already able to drink the chalice of the Lord?"
+Reply Obj. 2: Though virginity is better than conjugal continence, a married person may be better than a virgin for two reasons. First, on the part of chastity itself; if to wit, the married person is more prepared in mind to observe virginity, if it should be expedient, than the one who is actually a virgin. Hence Augustine (De Bono Conjug. xxii) charges the virgin to say: "I am no better than
+Abraham, although the chastity of celibacy is better than the chastity of marriage." Further on he gives the reason for this: "For what I do now, he would have done better, if it were fitting for him to do it then; and what they did I would even do now if it behooved me now to do it." Secondly, because perhaps the person who is not a virgin has some more excellent virtue. Wherefore Augustine says (De Virgin. xliv): "Whence does a virgin know the things that belong to the Lord, however solicitous she be about them, if perchance on account of some mental fault she be not yet ripe for martyrdom, whereas this woman to whom she delighted in preferring herself is already able to drink the chalice of the Lord?"
 
 Reply Obj. 3: The common good takes precedence of the private good, if it be of the same genus: but it may be that the private good is better generically. It is thus that the virginity that is consecrated to God is preferable to carnal fruitfulness. Hence Augustine says (De Virgin. ix): "It must be confessed that the fruitfulness of the flesh, even of those women who in these times seek naught else from marriage but children in order to make them servants of Christ, cannot compensate for lost virginity." _______________________
 
@@ -21130,7 +21574,8 @@ Reply Obj. 3: Virgins "follow the Lamb whithersoever He goeth," because they imi
 
 QUESTION 153
 
-OF LUST (In Five Articles)
+OF LUST
+(In Five Articles)
 
 We must next consider the vice of lust which is opposed to chastity:
 (1) Lust in general; (2) its species. Under the first head there are five points of inquiry:
@@ -21273,7 +21718,8 @@ Thirdly, on account of the end: for since the lustful man seeks pleasure, he dir
 
 QUESTION 154
 
-OF THE PARTS OF LUST (In Twelve Articles)
+OF THE PARTS OF LUST
+(In Twelve Articles)
 
 We must now consider the parts of lust, under which head there are twelve points of inquiry:
 
@@ -21356,7 +21802,8 @@ Obj. 3: Further, no mortal sin is mentioned in Holy Writ without disapprobation.
 
 Obj. 4: Further, every mortal sin is contrary to charity. But simple fornication is not contrary to charity, neither as regards the love of God, since it is not a sin directly against God, nor as regards the love of our neighbor, since thereby no one is injured. Therefore simple fornication is not a mortal sin.
 
-Obj. 5: Further, every mortal sin leads to eternal perdition. But simple fornication has not this result: because a gloss of Ambrose [*The quotation is from the Gloss of Peter Lombard, who refers it to St. Ambrose: whereas it is from Hilary the deacon] on 1 Tim. 4:8, "Godliness is profitable to all things," says: "The whole of Christian teaching is summed up in mercy and godliness: if a man conforms to this, even though he gives way to the inconstancy of the flesh, doubtless he will be punished, but he will not perish."
+Obj. 5: Further, every mortal sin leads to eternal perdition. But simple fornication has not this result: because a gloss of Ambrose [*The quotation is from the Gloss of Peter Lombard, who refers it to St. Ambrose: whereas it is from Hilary the deacon] on 1 Tim. 4:8, "Godliness is profitable to all things," says: "The whole of
+Christian teaching is summed up in mercy and godliness: if a man conforms to this, even though he gives way to the inconstancy of the flesh, doubtless he will be punished, but he will not perish."
 Therefore simple fornication is not a mortal sin.
 
 Obj. 6: Further, Augustine says (De Bono Conjug. xvi) that "what food is to the well-being of the body, such is sexual intercourse to the welfare of the human race." But inordinate use of food is not always a mortal sin. Therefore neither is all inordinate sexual intercourse; and this would seem to apply especially to simple fornication, which is the least grievous of the aforesaid species.
@@ -21462,7 +21909,8 @@ A second cause of nocturnal pollution is on the part of the soul and the inner m
 The third cause is spiritual and external; for instance when by the work of a devil the sleeper's phantasms are disturbed so as to induce the aforesaid result. Sometimes this is associated with a previous sin, namely the neglect to guard against the wiles of the devil.
 Hence the words of the hymn at even: "Our enemy repress, that so our bodies no uncleanness know" [*Translation W. K. Blount].
 
-On the other hand, this may occur without any fault on man's part, and through the wickedness of the devil alone. Thus we read in the _Collationes Patrum_ (Coll. xxii, 6) of a man who was ever wont to suffer from nocturnal pollution on festivals, and that the devil brought this about in order to prevent him from receiving Holy Communion. Hence it is manifest that nocturnal pollution is never a sin, but is sometimes the result of a previous sin.
+On the other hand, this may occur without any fault on man's part, and through the wickedness of the devil alone. Thus we read in the _Collationes Patrum_ (Coll. xxii, 6) of a man who was ever wont to suffer from nocturnal pollution on festivals, and that the devil brought this about in order to prevent him from receiving Holy
+Communion. Hence it is manifest that nocturnal pollution is never a sin, but is sometimes the result of a previous sin.
 
 Reply Obj. 1: Solomon did not merit to receive wisdom from God while he was asleep. He received it in token of his previous desire. It is for this reason that his petition is stated to have been pleasing to God (3 Kings 3:10), as Augustine observes (Gen. ad lit. xii, 15).
 
@@ -21498,7 +21946,8 @@ SEVENTH ARTICLE [II-II, Q. 154, Art. 7]
 
 Whether Rape Is a Species of Lust, Distinct from Seduction?
 
-Objection 1: It would seem that rape is not a species of lust, distinct from seduction. For Isidore says (Etym. v, 26) that "seduction (_stuprum_), or rape, properly speaking, is unlawful intercourse, and takes its name from its causing corruption: wherefore he that is guilty of rape is a seducer." Therefore it seems that rape should not be reckoned a species of lust distinct from seduction.
+Objection 1: It would seem that rape is not a species of lust, distinct from seduction. For Isidore says (Etym. v, 26) that
+"seduction (_stuprum_), or rape, properly speaking, is unlawful intercourse, and takes its name from its causing corruption: wherefore he that is guilty of rape is a seducer." Therefore it seems that rape should not be reckoned a species of lust distinct from seduction.
 
 Obj. 2: Further, rape, apparently, implies violence. For it is stated in the Decretals (XXXVI, qu. 1 [*Append. Grat. ad can. Lex illa]) that "rape is committed when a maid is taken away by force from her father's house that after being violated she may be taken to wife."
 But the employment of force is accidental to lust, for this essentially regards the pleasure of intercourse. Therefore it seems that rape should not be reckoned a determinate species of lust.
@@ -21511,7 +21960,8 @@ _On the contrary,_ Rape is unlawful sexual intercourse, as Isidore states (Etym.
 
 _I answer that,_ Rape, in the sense in which we speak of it now, is a species of lust: and sometimes it coincides with seduction; sometimes there is rape without seduction, and sometimes seduction without rape.
 
-They coincide when a man employs force in order unlawfully to violate a virgin. This force is employed sometimes both towards the virgin and towards her father; and sometimes towards the father and not to the virgin, for instance if she allows herself to be taken away by force from her father's house. Again, the force employed in rape differs in another way, because sometimes a maid is taken away by force from her parents' house, and is forcibly violated: while sometimes, though taken away by force, she is not forcibly violated, but of her own consent, whether by act of fornication or by the act of marriage: for the conditions of rape remain no matter how force is employed. There is rape without seduction if a man abduct a widow or one who is not a virgin. Hence Pope Symmachus says [*Ep. v ad Caesarium; Cf. can. Raptores xxxvi, qu. 2], "We abhor abductors whether of widows or of virgins on account of the heinousness of their crime."
+They coincide when a man employs force in order unlawfully to violate a virgin. This force is employed sometimes both towards the virgin and towards her father; and sometimes towards the father and not to the virgin, for instance if she allows herself to be taken away by force from her father's house. Again, the force employed in rape differs in another way, because sometimes a maid is taken away by force from her parents' house, and is forcibly violated: while sometimes, though taken away by force, she is not forcibly violated, but of her own consent, whether by act of fornication or by the act of marriage: for the conditions of rape remain no matter how force is employed. There is rape without seduction if a man abduct a widow or one who is not a virgin. Hence Pope Symmachus says [*Ep. v ad
+Caesarium; Cf. can. Raptores xxxvi, qu. 2], "We abhor abductors whether of widows or of virgins on account of the heinousness of their crime."
 
 There is seduction without rape when a man, without employing force, violates a virgin unlawfully.
 
@@ -21533,7 +21983,8 @@ Whether Adultery Is Determinate Species of Lust, Distinct from the Other Species
 
 Objection 1: It would seem that adultery is not a determinate species of lust, distinct from the other species. For adultery takes its name from a man having intercourse "with a woman who is not his own [ad alteram]," according to a gloss [*St. Augustine: Serm. li, 13 de Divers. lxiii] on Ex. 20:14. Now a woman who is not one's own may be of various conditions, namely either a virgin, or under her father's care, or a harlot, or of any other description. Therefore it seems that adultery is not a species of lust distinct from the others.
 
-Obj. 2: Further, Jerome says [*Contra Jovin. i]: "It matters not for what reason a man behaves as one demented. Hence Sixtus the Pythagorean says in his Maxims: He that is insatiable of his wife is an adulterer," and in like manner one who is over enamored of any woman. Now every kind of lust includes a too ardent love. Therefore adultery is in every kind of lust: and consequently it should not be reckoned a species of lust.
+Obj. 2: Further, Jerome says [*Contra Jovin. i]: "It matters not for what reason a man behaves as one demented. Hence Sixtus the
+Pythagorean says in his Maxims: He that is insatiable of his wife is an adulterer," and in like manner one who is over enamored of any woman. Now every kind of lust includes a too ardent love. Therefore adultery is in every kind of lust: and consequently it should not be reckoned a species of lust.
 
 Obj. 3: Further, where there is the same kind of deformity, there would seem to be the same species of sin. Now, apparently, there is the same kind of deformity in seduction and adultery: since in either case a woman is violated who is under another person's authority.
 Therefore adultery is not a determinate species of lust, distinct from the others.
@@ -21617,7 +22068,8 @@ Obj. 3: Further, lust regards acts directed to human generation, as stated above
 
 _On the contrary,_ It is reckoned together with the other species of lust (2 Cor. 12:21) where we read: "And have not done penance for the uncleanness, and fornication, and lasciviousness," where a gloss says: "Lasciviousness, i.e., unnatural lust."
 
-_I answer that,_ As stated above (AA. 6, 9) wherever there occurs a special kind of deformity whereby the venereal act is rendered unbecoming, there is a determinate species of lust. This may occur in two ways: First, through being contrary to right reason, and this is common to all lustful vices; secondly, because, in addition, it is contrary to the natural order of the venereal act as becoming to the human race: and this is called "the unnatural vice." This may happen in several ways. First, by procuring pollution, without any copulation, for the sake of venereal pleasure: this pertains to the sin of "uncleanness" which some call "effeminacy." Secondly, by copulation with a thing of undue species, and this is called "bestiality." Thirdly, by copulation with an undue sex, male with male, or female with female, as the Apostle states (Rom. 1:27): and this is called the "vice of sodomy." Fourthly, by not observing the natural manner of copulation, either as to undue means, or as to other monstrous and bestial manners of copulation.
+_I answer that,_ As stated above (AA. 6, 9) wherever there occurs a special kind of deformity whereby the venereal act is rendered unbecoming, there is a determinate species of lust. This may occur in two ways: First, through being contrary to right reason, and this is common to all lustful vices; secondly, because, in addition, it is contrary to the natural order of the venereal act as becoming to the human race: and this is called "the unnatural vice." This may happen in several ways. First, by procuring pollution, without any copulation, for the sake of venereal pleasure: this pertains to the sin of "uncleanness" which some call "effeminacy." Secondly, by copulation with a thing of undue species, and this is called
+"bestiality." Thirdly, by copulation with an undue sex, male with male, or female with female, as the Apostle states (Rom. 1:27): and this is called the "vice of sodomy." Fourthly, by not observing the natural manner of copulation, either as to undue means, or as to other monstrous and bestial manners of copulation.
 
 Reply Obj. 1: There we enumerated the species of lust that are not contrary to human nature: wherefore the unnatural vice was omitted.
 
@@ -21637,7 +22089,8 @@ Obj. 3: Further, seemingly, a sin is all the more grievous according as we owe a
 
 Obj. 4: Further, if the unnatural vice is most grievous, the more it is against nature the graver it would seem to be. Now the sin of uncleanness or effeminacy would seem to be most contrary to nature, since it would seem especially in accord with nature that agent and patient should be distinct from one another. Hence it would follow that uncleanness is the gravest of unnatural vices. But this is not true. Therefore unnatural vices are not the most grievous among sins of lust.
 
-_On the contrary,_ Augustine says (De adult. conjug. [*The quotation is from Cap. Adulterii xxxii, qu. 7. Cf. Augustine, De Bono Conjugali, viii.]) that "of all these," namely the sins belonging to lust, "that which is against nature is the worst."
+_On the contrary,_ Augustine says (De adult. conjug. [*The quotation is from Cap. Adulterii xxxii, qu. 7. Cf. Augustine, De Bono
+Conjugali, viii.]) that "of all these," namely the sins belonging to lust, "that which is against nature is the worst."
 
 _I answer that,_ In every genus, worst of all is the corruption of the principle on which the rest depend. Now the principles of reason are those things that are according to nature, because reason presupposes things as determined by nature, before disposing of other things according as it is fitting. This may be observed both in speculative and in practical matters. Wherefore just as in speculative matters the most grievous and shameful error is that which is about things the knowledge of which is naturally bestowed on man, so in matters of action it is most grave and shameful to act against things as determined by nature. Therefore, since by the unnatural vices man transgresses that which has been determined by nature with regard to the use of venereal actions, it follows that in this matter this sin is gravest of all. After it comes incest, which, as stated above (A. 9), is contrary to the natural respect which we owe persons related to us.
 
@@ -21653,7 +22106,8 @@ Reply Obj. 4: Gravity of a sin depends more on the abuse of a thing than on the 
 
 QUESTION 155
 
-OF CONTINENCE (In Four Articles)
+OF CONTINENCE
+(In Four Articles)
 
 We must next consider the potential parts of temperance:
 (1) continence; (2) clemency; (3) modesty. Under the first head we must consider continence and incontinence. With regard to continence there are four points of inquiry:
@@ -21672,7 +22126,8 @@ FIRST ARTICLE [II-II, Q. 155, Art. 1]
 Whether Continence Is a Virtue?
 
 Objection 1: It would seem that continence is not a virtue. For species and genus are not co-ordinate members of the same division.
-But continence is co-ordinated with virtue, according to the Philosopher (Ethic. vii, 1, 9). Therefore continence is not a virtue.
+But continence is co-ordinated with virtue, according to the
+Philosopher (Ethic. vii, 1, 9). Therefore continence is not a virtue.
 
 Obj. 2: Further, no one sins by using a virtue, since, according to Augustine (De Lib. Arb. ii, 18, 19), "a virtue is a thing that no one makes ill use of." Yet one may sin by containing oneself: for instance, if one desire to do a good, and contain oneself from doing it. Therefore continence is not a virtue.
 
@@ -21680,7 +22135,8 @@ Obj. 3: Further, no virtue withdraws man from that which is lawful, but only fro
 
 _On the contrary,_ Every praiseworthy habit would seem to be a virtue. Now such is continence, for Andronicus says [*De Affectibus] that "continence is a habit unconquered by pleasure." Therefore continence is a virtue.
 
-_I answer that,_ The word "continence" is taken by various people in two ways. For some understand continence to denote abstention from all venereal pleasure: thus the Apostle joins continence to chastity (Gal. 5:23). In this sense perfect continence is virginity in the first place, and widowhood in the second. Wherefore the same applies to continence understood thus, as to virginity which we have stated above (Q. 152, A. 3) to be a virtue. Others, however, understand continence as signifying that whereby a man resists evil desires, which in him are vehement. In this sense the Philosopher takes continence (Ethic. vii, 7), and thus also it is used in the Conferences of the Fathers (Collat. xii, 10, 11). In this way continence has something of the nature of a virtue, in so far, to wit, as the reason stands firm in opposition to the passions, lest it be led astray by them: yet it does not attain to the perfect nature of a moral virtue, by which even the sensitive appetite is subject to reason so that vehement passions contrary to reason do not arise in the sensitive appetite. Hence the Philosopher says (Ethic. iv, 9) that "continence is not a virtue but a mixture," inasmuch as it has something of virtue, and somewhat falls short of virtue.
+_I answer that,_ The word "continence" is taken by various people in two ways. For some understand continence to denote abstention from all venereal pleasure: thus the Apostle joins continence to chastity (Gal. 5:23). In this sense perfect continence is virginity in the first place, and widowhood in the second. Wherefore the same applies to continence understood thus, as to virginity which we have stated above (Q. 152, A. 3) to be a virtue. Others, however, understand continence as signifying that whereby a man resists evil desires, which in him are vehement. In this sense the Philosopher takes continence (Ethic. vii, 7), and thus also it is used in the
+Conferences of the Fathers (Collat. xii, 10, 11). In this way continence has something of the nature of a virtue, in so far, to wit, as the reason stands firm in opposition to the passions, lest it be led astray by them: yet it does not attain to the perfect nature of a moral virtue, by which even the sensitive appetite is subject to reason so that vehement passions contrary to reason do not arise in the sensitive appetite. Hence the Philosopher says (Ethic. iv, 9) that "continence is not a virtue but a mixture," inasmuch as it has something of virtue, and somewhat falls short of virtue.
 
 If, however, we take virtue in a broad sense, for any principle of commendable actions, we may say that continence is a virtue.
 
@@ -21708,7 +22164,8 @@ Obj. 4: Further, there are pleasures of touch not only in venereal matters but a
 
 Obj. 5: Further, among pleasures of touch some are not human but bestial, both as regards food--for instance, the pleasure of eating human flesh; and as regards venereal matters--for instance the abuse of animals or boys. But continence is not about such like things, as stated in _Ethic._ vii, 5. Therefore desires for pleasures of touch are not the proper matter of continence.
 
-_On the contrary,_ The Philosopher says (Ethic. vii, 4) that "continence and incontinence are about the same things as temperance and intemperance." Now temperance and intemperance are about the desires for pleasures of touch, as stated above (Q. 141, A. 4).
+_On the contrary,_ The Philosopher says (Ethic. vii, 4) that
+"continence and incontinence are about the same things as temperance and intemperance." Now temperance and intemperance are about the desires for pleasures of touch, as stated above (Q. 141, A. 4).
 Therefore continence and incontinence are also about that same matter.
 
 _I answer that,_ Continence denotes, by its very name, a certain curbing, in so far as a man contains himself from following his passions. Hence continence is properly said in reference to those passions which urge a man towards the pursuit of something, wherein it is praiseworthy that reason should withhold man from pursuing: whereas it is not properly about those passions, such as fear and the like, which denote some kind of withdrawal: since in these it is praiseworthy to remain firm in pursuing what reason dictates, as stated above (Q. 123, AA. 3, 4). Now it is to be observed that natural inclinations are the principles of all supervening inclinations, as stated above (I, Q. 60, A. 2). Wherefore the more they follow the inclination of nature, the more strongly do the passions urge to the pursuance of an object. Now nature inclines chiefly to those things that are necessary to it, whether for the maintenance of the individual, such as food, or for the maintenance of the species, such as venereal acts, the pleasures of which pertain to the touch. Therefore continence and incontinence refer properly to desires for pleasures of touch.
@@ -21729,7 +22186,8 @@ Whether the Subject of Continence Is the Concupiscible Power?
 
 Objection 1: It would seem that the subject of continence is the concupiscible power. For the subject of a virtue should be proportionate to the virtue's matter. Now the matter of continence, as stated (A. 2), is desires for the pleasures of touch, which pertain to the concupiscible power. Therefore continence is in the concupiscible power.
 
-Obj. 2: Further, "Opposites are referred to one same thing" [*Categ. viii]. But incontinence is in the concupiscible, whose passions overcome reason, for Andronicus says [*De Affectibus] that "incontinence is the evil inclination of the concupiscible, by following which it chooses wicked pleasures in disobedience to reason." Therefore continence is likewise in the concupiscible.
+Obj. 2: Further, "Opposites are referred to one same thing" [*Categ. viii]. But incontinence is in the concupiscible, whose passions overcome reason, for Andronicus says [*De Affectibus] that
+"incontinence is the evil inclination of the concupiscible, by following which it chooses wicked pleasures in disobedience to reason." Therefore continence is likewise in the concupiscible.
 
 Obj. 3: Further, the subject of a human virtue is either the reason, or the appetitive power, which is divided into the will, the concupiscible and the irascible. Now continence is not in the reason, for then it would be an intellectual virtue; nor is it in the will, since continence is about the passions which are not in the will; nor again is it in the irascible, because it is not properly about the passions of the irascible, as stated above (A. 2, ad 2). Therefore it follows that it is in the concupiscible.
 
@@ -21769,7 +22227,8 @@ Reply Obj. 3: The will is more akin to the reason than the concupiscible power i
 
 QUESTION 156
 
-OF INCONTINENCE (In Four Articles)
+OF INCONTINENCE
+(In Four Articles)
 
 We must now consider incontinence: and under this head there are four points of inquiry:
 
@@ -21810,7 +22269,8 @@ Objection 1: It would seem that incontinence is not a sin. For as Augustine says
 
 Obj. 2: Further, apparently every sin originates in the reason. But the judgment of reason is overcome in the incontinent man. Therefore incontinence is not a sin.
 
-Obj. 3: Further, no one sins in loving God vehemently. Now a man becomes incontinent through the vehemence of divine love: for Dionysius says (Div. Nom. iv) that "Paul, through incontinence of divine love, exclaimed: I live, now not I" (Gal. 2:20). Therefore incontinence is not a sin.
+Obj. 3: Further, no one sins in loving God vehemently. Now a man becomes incontinent through the vehemence of divine love: for
+Dionysius says (Div. Nom. iv) that "Paul, through incontinence of divine love, exclaimed: I live, now not I" (Gal. 2:20). Therefore incontinence is not a sin.
 
 _On the contrary,_ It is numbered together with other sins (2 Tim. 3:3) where it is written: "Slanderers, incontinent, unmerciful," etc.
 Therefore incontinence is a sin.
@@ -21838,7 +22298,8 @@ Obj. 2: Further, apparently, the graver a sin is, the more incurable it is: wher
 
 Obj. 3: Further, the more eagerly man sins, the more grievous his sin. Now the incontinent sins more eagerly than the intemperate, since the incontinent man has vehement passions and desires, which the intemperate man does not always have. Therefore the incontinent man sins more gravely than the intemperate.
 
-_On the contrary,_ Impenitence aggravates every sin: wherefore Augustine says (De Verb. Dom. serm. xi, 12, 13) that "impenitence is a sin against the Holy Ghost." Now according to the Philosopher (Ethic. vii, 8) "the intemperate man is not inclined to be penitent, for he holds on to his choice: but every incontinent man is inclined to repentance." Therefore the intemperate man sins more gravely than the incontinent.
+_On the contrary,_ Impenitence aggravates every sin: wherefore
+Augustine says (De Verb. Dom. serm. xi, 12, 13) that "impenitence is a sin against the Holy Ghost." Now according to the Philosopher (Ethic. vii, 8) "the intemperate man is not inclined to be penitent, for he holds on to his choice: but every incontinent man is inclined to repentance." Therefore the intemperate man sins more gravely than the incontinent.
 
 _I answer that,_ According to Augustine [*De Duab. Anim. x, xi] sin is chiefly an act of the will, because "by the will we sin and live aright" [*Retract. i, 9]. Consequently where there is a greater inclination of the will to sin, there is a graver sin. Now in the intemperate man, the will is inclined to sin in virtue of its own choice, which proceeds from a habit acquired through custom: whereas in the incontinent man, the will is inclined to sin through a passion. And since passion soon passes, whereas a habit is "a disposition difficult to remove," the result is that the incontinent man repents at once, as soon as the passion has passed; but not so the intemperate man; in fact he rejoices in having sinned, because the sinful act has become connatural to him by reason of his habit.
 Wherefore in reference to such persons it is written (Prov. 2:14) that "they are glad when they have done evil, and rejoice in most wicked things." Hence it follows that "the intemperate man is much worse than the incontinent," as also the Philosopher declares (Ethic. vii, 7).
@@ -21864,7 +22325,8 @@ Obj. 3: Further, the more dangerous a sin the more grievous it is.
 Now incontinence of anger would seem to be more dangerous, since it leads a man to a greater sin, namely murder, for this is a more grievous sin than adultery, to which incontinence of desire leads.
 Therefore incontinence of anger is graver than incontinence of desire.
 
-_On the contrary,_ The Philosopher says (Ethic. vii, 6) that "incontinence of anger is less disgraceful than incontinence of desire."
+_On the contrary,_ The Philosopher says (Ethic. vii, 6) that
+"incontinence of anger is less disgraceful than incontinence of desire."
 
 _I answer that,_ The sin of incontinence may be considered in two ways. First, on the part of the passion which occasions the downfall of reason. In this way incontinence of desire is worse than incontinence of anger, because the movement of desire is more inordinate than the movement of anger. There are four reasons for this, and the Philosopher indicates them, _Ethic._ vii, 6: First, because the movement of anger partakes somewhat of reason, since the angry man tends to avenge the injury done to him, and reason dictates this in a certain degree. Yet he does not tend thereto perfectly, because he does not intend the due mode of vengeance. On the other hand, the movement of desire is altogether in accord with sense and nowise in accord with reason. Secondly, because the movement of anger results more from the bodily temperament owing to the quickness of the movement of the bile which tends to anger. Hence one who by bodily temperament is disposed to anger is more readily angry than one who is disposed to concupiscence is liable to be concupiscent: wherefore also it happens more often that the children of those who are disposed to anger are themselves disposed to anger, than that the children of those who are disposed to concupiscence are also disposed to concupiscence. Now that which results from the natural disposition of the body is deemed more deserving of pardon. Thirdly, because anger seeks to work openly, whereas concupiscence is fain to disguise itself and creeps in by stealth. Fourthly, because he who is subject to concupiscence works with pleasure, whereas the angry man works as though forced by a certain previous displeasure.
 
@@ -21878,7 +22340,8 @@ Reply Obj. 3: This argument considers incontinence with regard to its result. __
 
 QUESTION 157
 
-OF CLEMENCY AND MEEKNESS (In Four Articles)
+OF CLEMENCY AND MEEKNESS
+(In Four Articles)
 
 We must next consider clemency and meekness, and the contrary vices.
 Concerning the virtues themselves there are four points of inquiry:
@@ -21935,7 +22398,8 @@ Wherefore it is manifest that both clemency and meekness are virtues.
 Reply Obj. 1: Meekness is not directly opposed to severity; for meekness is about anger. On the other hand, severity regards the external infliction of punishment, so that accordingly it would seem rather to be opposed to clemency, which also regards external punishing, as stated above (A. 1). Yet they are not really opposed to one another, since they are both according to right reason. For severity is inflexible in the infliction of punishment when right reason requires it; while clemency mitigates punishment also according to right reason, when and where this is requisite.
 Wherefore they are not opposed to one another as they are not about the same thing.
 
-Reply Obj. 2: According to the Philosopher (Ethic. iv, 5), "the habit that observes the mean in anger is unnamed; so that the virtue is denominated from the diminution of anger, and is designated by the name of meekness." For the virtue is more akin to diminution than to excess, because it is more natural to man to desire vengeance for injuries done to him, than to be lacking in that desire, since "scarcely anyone belittles an injury done to himself," as Sallust observes [*Cf. Q. 120]. As to clemency, it mitigates punishment, not in respect of that which is according to right reason, but as regards that which is according to common law, which is the object of legal justice: yet on account of some particular consideration, it mitigates the punishment, deciding, as it were, that a man is not to be punished any further. Hence Seneca says (De Clementia ii, 1):
+Reply Obj. 2: According to the Philosopher (Ethic. iv, 5), "the habit that observes the mean in anger is unnamed; so that the virtue is denominated from the diminution of anger, and is designated by the name of meekness." For the virtue is more akin to diminution than to excess, because it is more natural to man to desire vengeance for injuries done to him, than to be lacking in that desire, since
+"scarcely anyone belittles an injury done to himself," as Sallust observes [*Cf. Q. 120]. As to clemency, it mitigates punishment, not in respect of that which is according to right reason, but as regards that which is according to common law, which is the object of legal justice: yet on account of some particular consideration, it mitigates the punishment, deciding, as it were, that a man is not to be punished any further. Hence Seneca says (De Clementia ii, 1):
 "Clemency grants this, in the first place, that those whom she sets free are declared immune from all further punishment; and remission of punishment due amounts to a pardon." Wherefore it is clear that clemency is related to severity as equity [the Greek _epieikeia_ [*Cf. Q. 120]] to legal justice, whereof severity is a part, as regards the infliction of punishment in accordance with the law. Yet clemency differs from equity, as we shall state further on (A. 3, ad
 1).
 
@@ -21969,7 +22433,8 @@ Whether Clemency and Meekness Are the Greatest Virtues?
 Objection 1: It would seem that clemency and meekness are the greatest virtues. For virtue is deserving of praise chiefly because it directs man to happiness that consists in the knowledge of God.
 Now meekness above all directs man to the knowledge of God: for it is written (James 1:21): "With meekness receive the ingrafted word," and (Ecclus. 5:13): "Be meek to hear the word" of God. Again, Dionysius says (Ep. viii ad Demophil.) that "Moses was deemed worthy of the Divine apparition on account of his great meekness." Therefore meekness is the greatest of virtues.
 
-Obj. 2: Further, seemingly a virtue is all the greater according as it is more acceptable to God and men. Now meekness would appear to be most acceptable to God. For it is written (Ecclus. 1:34, 35): "That which is agreeable" to God is "faith and meekness"; wherefore Christ expressly invites us to be meek like unto Himself (Matt. 11:29), where He says: "Learn of Me, because I am meek and humble of heart"; and Hilary declares [*Comment. in Matth. iv, 3] that "Christ dwells in us by our meekness of soul." Again, it is most acceptable to men; wherefore it is written (Ecclus. 3:19): "My son, do thy works in meekness, and thou shalt be beloved above the glory of men": for which reason it is also declared (Prov. 20:28) that the King's "throne is strengthened by clemency." Therefore meekness and clemency are the greatest of virtues.
+Obj. 2: Further, seemingly a virtue is all the greater according as it is more acceptable to God and men. Now meekness would appear to be most acceptable to God. For it is written (Ecclus. 1:34, 35): "That which is agreeable" to God is "faith and meekness"; wherefore Christ expressly invites us to be meek like unto Himself (Matt. 11:29), where He says: "Learn of Me, because I am meek and humble of heart"; and Hilary declares [*Comment. in Matth. iv, 3] that "Christ dwells in us by our meekness of soul." Again, it is most acceptable to men; wherefore it is written (Ecclus. 3:19): "My son, do thy works in meekness, and thou shalt be beloved above the glory of men": for which reason it is also declared (Prov. 20:28) that the King's
+"throne is strengthened by clemency." Therefore meekness and clemency are the greatest of virtues.
 
 Obj. 3: Further, Augustine says (De Serm. Dom. in Monte i, 2) that "the meek are they who yield to reproaches, and resist not evil, but overcome evil by good." Now this seems to pertain to mercy or piety which would seem to be the greatest of virtues: because a gloss of Ambrose [*Hilary the deacon] on 1 Tim. 4:8, "Piety [Douay: 'Godliness'] is profitable to all things," observes that "piety is the sum total of the Christian religion." Therefore meekness and clemency are the greatest virtues.
 
@@ -21988,7 +22453,8 @@ Reply Obj. 3: Mercy and piety agree indeed with meekness and clemency by concurr
 
 QUESTION 158
 
-OF ANGER (In Eight Articles)
+OF ANGER
+(In Eight Articles)
 
 We must next consider the contrary vices: (1) Anger that is opposed to meekness; (2) Cruelty that is opposed to clemency. Concerning anger there are eight points of inquiry:
 
@@ -22057,7 +22523,8 @@ Reply Obj. 1: Since passion may be either regulated or not regulated by reason, 
 
 Reply Obj. 2: The angry man desires the evil of another, not for its own sake but for the sake of revenge, towards which his appetite turns as to a mutable good.
 
-Reply Obj. 3: Man is master of his actions through the judgment of his reason, wherefore as to the movements that forestall that judgment, it is not in man's power to prevent them as a whole, i.e. so that none of them arise, although his reason is able to check each one, if it arise. Accordingly it is stated that the movement of anger is not in man's power, to the extent namely that no such movement arise. Yet since this movement is somewhat in his power, it is not entirely sinless if it be inordinate. The statement of the Philosopher that "the angry man acts with displeasure," means that he is displeased, not with his being angry, but with the injury which he deems done to himself: and through this displeasure he is moved to seek vengeance.
+Reply Obj. 3: Man is master of his actions through the judgment of his reason, wherefore as to the movements that forestall that judgment, it is not in man's power to prevent them as a whole, i.e. so that none of them arise, although his reason is able to check each one, if it arise. Accordingly it is stated that the movement of anger is not in man's power, to the extent namely that no such movement arise. Yet since this movement is somewhat in his power, it is not entirely sinless if it be inordinate. The statement of the
+Philosopher that "the angry man acts with displeasure," means that he is displeased, not with his being angry, but with the injury which he deems done to himself: and through this displeasure he is moved to seek vengeance.
 
 Reply Obj. 4: The irascible power in man is naturally subject to his reason, wherefore its act is natural to man, in so far as it is in accord with reason, and in so far as it is against reason, it is contrary to man's nature. _______________________
 
@@ -22112,7 +22579,8 @@ Whether the Philosopher Suitably Assigns the Species of Anger?
 
 Objection 1: It would seem that the species of anger are unsuitably assigned by the Philosopher (Ethic. iv, 5) where he says that some angry persons are "choleric," some "sullen," and some "ill-tempered" or "stern." According to him, a person is said to be "sullen" whose anger "is appeased with difficulty and endures a long time." But this apparently pertains to the circumstance of time. Therefore it seems that anger can be differentiated specifically in respect also of the other circumstances.
 
-Obj. 2: Further, he says (Ethic. iv, 5) that "ill-tempered" or "stern" persons "are those whose anger is not appeased without revenge, or punishment." Now this also pertains to the unquenchableness of anger. Therefore seemingly the ill-tempered is the same as bitterness.
+Obj. 2: Further, he says (Ethic. iv, 5) that "ill-tempered" or
+"stern" persons "are those whose anger is not appeased without revenge, or punishment." Now this also pertains to the unquenchableness of anger. Therefore seemingly the ill-tempered is the same as bitterness.
 
 Obj. 3: Further, our Lord mentions three degrees of anger, when He says (Matt. 5:22): "Whosoever is angry with his brother, shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council, and whosoever shall say" to his brother, "Thou fool." But these degrees are not referable to the aforesaid species. Therefore it seems that the above division of anger is not fitting.
 
@@ -22128,7 +22596,10 @@ Reply Obj. 1: It is not time, but a man's propensity to anger, or his pertinacit
 
 Reply Obj. 2: Both "sullen" and "ill-tempered" people have a long-lasting anger, but for different reasons. For a "sullen" person has an abiding anger on account of an abiding displeasure, which he holds locked in his breast; and as he does not break forth into the outward signs of anger, others cannot reason him out of it, nor does he of his own accord lay aside his anger, except his displeasure wear away with time and thus his anger cease. On the other hand, the anger of "ill-tempered" persons is long-lasting on account of their intense desire for revenge, so that it does not wear out with time, and can be quelled only by revenge.
 
-Reply Obj. 3: The degrees of anger mentioned by our Lord do not refer to the different species of anger, but correspond to the course of the human act [*Cf. I-II, Q. 46, A. 8, Obj. 3]. For the first degree is an inward conception, and in reference to this He says: "Whosoever is angry with his brother." The second degree is when the anger is manifested by outward signs, even before it breaks out into effect; and in reference to this He says: "Whosoever shall say to his brother, Raca!" which is an angry exclamation. The third degree is when the sin conceived inwardly breaks out into effect. Now the effect of anger is another's hurt under the aspect of revenge; and the least of hurts is that which is done by a mere word; wherefore in reference to this He says: "Whosoever shall say to his brother Thou fool!" Consequently it is clear that the second adds to the first, and the third to both the others; so that, if the first is a mortal sin, in the case referred to by our Lord, as stated above (A. 3, ad 2), much more so are the others. Wherefore some kind of condemnation is assigned as corresponding to each one of them. In the first case "judgment" is assigned, and this is the least severe, for as Augustine says [*Serm. Dom. in Monte i, 9], "where judgment is to be delivered, there is an opportunity for defense": in the second case "council" is assigned, "whereby the judges deliberate together on the punishment to be inflicted": to the third case is assigned "hell-fire," i.e. "decisive condemnation." _______________________
+Reply Obj. 3: The degrees of anger mentioned by our Lord do not refer to the different species of anger, but correspond to the course of the human act [*Cf. I-II, Q. 46, A. 8, Obj. 3]. For the first degree is an inward conception, and in reference to this He says: "Whosoever is angry with his brother." The second degree is when the anger is manifested by outward signs, even before it breaks out into effect; and in reference to this He says: "Whosoever shall say to his brother, Raca!" which is an angry exclamation. The third degree is when the sin conceived inwardly breaks out into effect. Now the effect of anger is another's hurt under the aspect of revenge; and the least of hurts is that which is done by a mere word; wherefore in reference to this He says: "Whosoever shall say to his brother Thou fool!" Consequently it is clear that the second adds to the first, and the third to both the others; so that, if the first is a mortal sin, in the case referred to by our Lord, as stated above (A. 3, ad 2), much more so are the others. Wherefore some kind of condemnation is assigned as corresponding to each one of them. In the first case "judgment" is assigned, and this is the least severe, for as
+Augustine says [*Serm. Dom. in Monte i, 9], "where judgment is to be delivered, there is an opportunity for defense": in the second case "council" is assigned, "whereby the judges deliberate together on the punishment to be inflicted": to the third case is assigned
+"hell-fire," i.e. "decisive condemnation."
+_______________________
 
 SIXTH ARTICLE [II-II, Q. 158, Art. 6]
 
@@ -22189,9 +22660,11 @@ But the movement of anger is useful for no purpose, as Seneca proves in the book
 
 Obj. 3: Further, according to Dionysius (Div. Nom. iv), "man's evil is to be without reason." Now the judgment of reason remains unimpaired, if all movement of anger be done away. Therefore no lack of anger amounts to a vice.
 
-_On the contrary,_ Chrysostom [*Hom. xi in Matth. in the Opus Imperfectum, falsely ascribed to St. John Chrysostom] says: "He who is not angry, whereas he has cause to be, sins. For unreasonable patience is the hotbed of many vices, it fosters negligence, and incites not only the wicked but even the good to do wrong."
+_On the contrary,_ Chrysostom [*Hom. xi in Matth. in the Opus
+Imperfectum, falsely ascribed to St. John Chrysostom] says: "He who is not angry, whereas he has cause to be, sins. For unreasonable patience is the hotbed of many vices, it fosters negligence, and incites not only the wicked but even the good to do wrong."
 
-_I answer that,_ Anger may be understood in two ways. In one way, as a simple movement of the will, whereby one inflicts punishment, not through passion, but in virtue of a judgment of the reason: and thus without doubt lack of anger is a sin. This is the sense in which anger is taken in the saying of Chrysostom, for he says (Hom. xi in Matth., in the Opus Imperfectum, falsely ascribed to St. John Chrysostom): "Anger, when it has a cause, is not anger but judgment.
+_I answer that,_ Anger may be understood in two ways. In one way, as a simple movement of the will, whereby one inflicts punishment, not through passion, but in virtue of a judgment of the reason: and thus without doubt lack of anger is a sin. This is the sense in which anger is taken in the saying of Chrysostom, for he says (Hom. xi in Matth., in the Opus Imperfectum, falsely ascribed to St. John
+Chrysostom): "Anger, when it has a cause, is not anger but judgment.
 For anger, properly speaking, denotes a movement of passion": and when a man is angry with reason, his anger is no longer from passion: wherefore he is said to judge, not to be angry. In another way anger is taken for a movement of the sensitive appetite, which is with passion resulting from a bodily transmutation. This movement is a necessary sequel, in man, to the movement of his will, since the lower appetite necessarily follows the movement of the higher appetite, unless there be an obstacle. Hence the movement of anger in the sensitive appetite cannot be lacking altogether, unless the movement of the will be altogether lacking or weak. Consequently lack of the passion of anger is also a vice, even as the lack of movement in the will directed to punishment by the judgment of reason.
 
 Reply Obj. 1: He that is entirely without anger when he ought to be angry, imitates God as to lack of passion, but not as to God's punishing by judgment.
@@ -22202,7 +22675,8 @@ Reply Obj. 3: When a man acts inordinately, the judgment of his reason is cause 
 
 QUESTION 159
 
-OF CRUELTY (In Two Articles)
+OF CRUELTY
+(In Two Articles)
 
 We must now consider cruelty, under which head there are two points of inquiry:
 
@@ -22255,7 +22729,8 @@ Reply Obj. 3: Remission of punishment is not a vice, except it disregard the ord
 
 QUESTION 160
 
-OF MODESTY (In Two Articles)
+OF MODESTY
+(In Two Articles)
 
 We must now consider modesty: and (1) Modesty in general; (2) Each of its species. Under the first head there are two points of inquiry:
 
@@ -22314,9 +22789,11 @@ Wherefore the Reply to the Third Objection also is clear. ______________________
 
 QUESTION 161
 
-OF HUMILITY (In Six Articles)
+OF HUMILITY
+(In Six Articles)
 
-We must consider next the species of modesty: (1) Humility, and pride which is opposed to it; (2) Studiousness, and its opposite, Curiosity; (3) Modesty as affecting words or deeds; (4) Modesty as affecting outward attire.
+We must consider next the species of modesty: (1) Humility, and pride which is opposed to it; (2) Studiousness, and its opposite,
+Curiosity; (3) Modesty as affecting words or deeds; (4) Modesty as affecting outward attire.
 
 Concerning humility there are six points of inquiry:
 
@@ -22352,7 +22829,8 @@ _On the contrary,_ Origen commenting on Luke 1:48, "He hath regarded the humilit
 _I answer that,_ As stated above (I-II, Q. 23, A. 2) when we were treating of the passions, the difficult good has something attractive to the appetite, namely the aspect of good, and likewise something repulsive to the appetite, namely the difficulty of obtaining it. In respect of the former there arises the movement of hope, and in respect of the latter, the movement of despair. Now it has been stated above (I-II, Q. 61, A. 2) that for those appetitive movements which are a kind of impulse towards an object, there is need of a moderating and restraining moral virtue, while for those which are a kind of recoil, there is need, on the part of the appetite, of a moral virtue to strengthen it and urge it on. Wherefore a twofold virtue is necessary with regard to the difficult good: one, to temper and restrain the mind, lest it tend to high things immoderately; and this belongs to the virtue of humility: and another to strengthen the mind against despair, and urge it on to the pursuit of great things according to right reason; and this is magnanimity. Therefore it is evident that humility is a virtue.
 
 Reply Obj. 1: As Isidore observes (Etym. x), "a humble man is so called because he is, as it were, _humo acclinis"_ [*Literally, "bent to the ground"], i.e. inclined to the lowest place. This may happen in two ways. First, through an extrinsic principle, for instance when one is cast down by another, and thus humility is a punishment.
-Secondly, through an intrinsic principle: and this may be done sometimes well, for instance when a man, considering his own failings, assumes the lowest place according to his mode: thus Abraham said to the Lord (Gen. 18:27), "I will speak to my Lord, whereas I am dust and ashes." In this way humility is a virtue.
+Secondly, through an intrinsic principle: and this may be done sometimes well, for instance when a man, considering his own failings, assumes the lowest place according to his mode: thus
+Abraham said to the Lord (Gen. 18:27), "I will speak to my Lord, whereas I am dust and ashes." In this way humility is a virtue.
 Sometimes, however, this may be ill-done, for instance when man, "not understanding his honor, compares himself to senseless beasts, and becomes like to them" (Ps. 48:13).
 
 Reply Obj. 2: As stated (ad 1), humility, in so far as it is a virtue, conveys the notion of a praiseworthy self-abasement to the lowest place. Now this is sometimes done merely as to outward signs and pretense: wherefore this is "false humility," of which Augustine says in a letter (Ep. cxlix) that it is "grievous pride," since to wit, it would seem to aim at excellence of glory. Sometimes, however, this is done by an inward movement of the soul, and in this way, properly speaking, humility is reckoned a virtue, because virtue does not consist in externals, but chiefly in the inward choice of the mind, as the Philosopher states (Ethic. ii, 5).
@@ -22446,7 +22924,8 @@ Therefore apparently it is greater than the other virtues.
 
 Obj. 3: Further, the greater virtue deserves the greater reward. Now the greatest reward is due to humility, since "he that humbleth himself shall be exalted" (Luke 14:11). Therefore humility is the greatest of virtues.
 
-Obj. 4: Further, according to Augustine (De Vera Relig. 16), "Christ's whole life on earth was a lesson in moral conduct through the human nature which He assumed." Now He especially proposed His humility for our example, saying (Matt. 11:29): "Learn of Me, because I am meek and humble of heart." Moreover, Gregory says (Pastor. iii,
+Obj. 4: Further, according to Augustine (De Vera Relig. 16),
+"Christ's whole life on earth was a lesson in moral conduct through the human nature which He assumed." Now He especially proposed His humility for our example, saying (Matt. 11:29): "Learn of Me, because I am meek and humble of heart." Moreover, Gregory says (Pastor. iii,
 1) that the "lesson proposed to us in the mystery of our redemption
 is the humility of God." Therefore humility would seem to be the greatest of virtues.
 
@@ -22500,7 +22979,8 @@ Reply Obj. 5: This argument also considers the degrees of humility not according
 
 QUESTION 162
 
-OF PRIDE (In Eight Articles)
+OF PRIDE
+(In Eight Articles)
 
 We must next consider pride, and (1) pride in general; (2) the first man's sin, which we hold to have been pride. Under the first head there are eight points of inquiry:
 
@@ -22569,7 +23049,8 @@ _I answer that,_ The sin of pride may be considered in two ways.
 First with regard to its proper species, which it has under the aspect of its proper object. In this way pride is a special sin, because it has a special object: for it is inordinate desire of one's own excellence, as stated (A. 1, ad 2). Secondly, it may be considered as having a certain influence towards other sins. In this way it has somewhat of a generic character, inasmuch as all sins may arise from pride, in two ways. First directly, through other sins being directed to the end of pride which is one's own excellence, to which may be directed anything that is inordinately desired.
 Secondly, indirectly and accidentally as it were, that is by removing an obstacle, since pride makes a man despise the Divine law which hinders him from sinning, according to Jer. 2:20, "Thou hast broken My yoke, thou hast burst My bands, and thou saidst: I will not serve."
 
-It must, however, be observed that this generic character of pride admits of the possibility of all vices arising from pride sometimes, but it does not imply that all vices originate from pride always. For though one may break the commandments of the Law by any kind of sin, through contempt which pertains to pride, yet one does not always break the Divine commandments through contempt, but sometimes through ignorance, and sometimes through weakness: and for this reason Augustine says (De Nat. et Grat. xxix) that "many things are done amiss which are not done through pride."
+It must, however, be observed that this generic character of pride admits of the possibility of all vices arising from pride sometimes, but it does not imply that all vices originate from pride always. For though one may break the commandments of the Law by any kind of sin, through contempt which pertains to pride, yet one does not always break the Divine commandments through contempt, but sometimes through ignorance, and sometimes through weakness: and for this reason
+Augustine says (De Nat. et Grat. xxix) that "many things are done amiss which are not done through pride."
 
 Reply Obj. 1: These words are introduced by Augustine into his book _De Nat. et Grat.,_ not as being his own, but as those of someone with whom he is arguing. Hence he subsequently disproves the assertion, and shows that not all sins are committed through pride.
 We might, however, reply that these authorities must be understood as referring to the outward effect of pride, namely the breaking of the commandments, which applies to every sin, and not to the inward act of pride, namely contempt of the commandment. For sin is committed, not always through contempt, but sometimes through ignorance, sometimes through weakness, as stated above.
@@ -22623,7 +23104,8 @@ Obj. 2: Further, the same thing should not be reckoned a species of different ge
 
 Obj. 3: Further, some other things apparently pertain to pride, which are not mentioned here. For Jerome [*Reference unknown] says that "nothing is so indicative of pride as to show oneself ungrateful": and Augustine says (De Civ. Dei xiv, 14) that "it belongs to pride to excuse oneself of a sin one has committed." Again, presumption whereby one aims at having what is above one, would seem to have much to do with pride. Therefore the aforesaid division does not sufficiently account for the different species of pride.
 
-Obj. 4: Further, we find other divisions of pride. For Anselm [*Eadmer, De Similit. xxii, seqq.] divides the uplifting of pride, saying that there is "pride of will, pride of speech, end pride of deed." Bernard [*De Grad. Humil. et Superb. x, seqq.] also reckons twelve degrees of pride, namely "curiosity, frivolity of mind, senseless mirth, boasting, singularity, arrogance, presumption, defense of one's sins, deceitful confession, rebelliousness, license, sinful habit." Now these apparently are not comprised under the species mentioned by Gregory. Therefore the latter would seem to be assigned unfittingly.
+Obj. 4: Further, we find other divisions of pride. For Anselm
+[*Eadmer, De Similit. xxii, seqq.] divides the uplifting of pride, saying that there is "pride of will, pride of speech, end pride of deed." Bernard [*De Grad. Humil. et Superb. x, seqq.] also reckons twelve degrees of pride, namely "curiosity, frivolity of mind, senseless mirth, boasting, singularity, arrogance, presumption, defense of one's sins, deceitful confession, rebelliousness, license, sinful habit." Now these apparently are not comprised under the species mentioned by Gregory. Therefore the latter would seem to be assigned unfittingly.
 
 _On the contrary,_ The authority of Gregory suffices.
 
@@ -22689,7 +23171,8 @@ Wherefore aversion from God and His commandments, which is a consequence as it w
 
 Reply Obj. 1: A sin is difficult to avoid in two ways. First, on account of the violence of its onslaught; thus anger is violent in its onslaught on account of its impetuosity; and "still more difficult is it to resist concupiscence, on account of its connaturality," as stated in _Ethic._ ii, 3, 9. A difficulty of this kind in avoiding sin diminishes the gravity of the sin; because a man sins the more grievously, according as he yields to a less impetuous temptation, as Augustine says (De Civ. Dei xiv, 12, 15).
 
-Secondly, it is difficult to avoid a sin, on account of its being hidden. In this way it is difficult to avoid pride, since it takes occasion even from good deeds, as stated (A. 5, ad 3). Hence Augustine says pointedly that it "lies in wait for good deeds"; and it is written (Ps. 141:4): "In the way wherein I walked, the proud [*Cf. Ps. 139:6, 'The proud have hidden a net for me.'] [Vulg.: 'they'] have hidden a snare for me." Hence no very great gravity attaches to the movement of pride while creeping in secretly, and before it is discovered by the judgment of reason: but once discovered by reason, it is easily avoided, both by considering one's own infirmity, according to Ecclus. 10:9, "Why is earth and ashes proud?" and by considering God's greatness, according to Job 15:13, "Why doth thy spirit swell against God?" as well as by considering the imperfection of the goods on which man prides himself, according to Isa. 40:6, "All flesh is grass, and all the glory thereof as the flower of the field"; and farther on (Isa. 64:6), "all our justices" are become "like the rag of a menstruous woman."
+Secondly, it is difficult to avoid a sin, on account of its being hidden. In this way it is difficult to avoid pride, since it takes occasion even from good deeds, as stated (A. 5, ad 3). Hence
+Augustine says pointedly that it "lies in wait for good deeds"; and it is written (Ps. 141:4): "In the way wherein I walked, the proud [*Cf. Ps. 139:6, 'The proud have hidden a net for me.'] [Vulg.: 'they'] have hidden a snare for me." Hence no very great gravity attaches to the movement of pride while creeping in secretly, and before it is discovered by the judgment of reason: but once discovered by reason, it is easily avoided, both by considering one's own infirmity, according to Ecclus. 10:9, "Why is earth and ashes proud?" and by considering God's greatness, according to Job 15:13, "Why doth thy spirit swell against God?" as well as by considering the imperfection of the goods on which man prides himself, according to Isa. 40:6, "All flesh is grass, and all the glory thereof as the flower of the field"; and farther on (Isa. 64:6), "all our justices" are become "like the rag of a menstruous woman."
 
 Reply Obj. 2: Opposition between a vice and a virtue is inferred from the object, which is considered on the part of conversion. In this way pride has no claim to be the greatest of sins, as neither has humility to be the greatest of virtues. But it is the greatest on the part of aversion, since it brings greatness upon other sins. For unbelief, by the very fact of its arising out of proud contempt, is rendered more grievous than if it be the outcome of ignorance or weakness. The same applies to despair and the like.
 
@@ -22751,7 +23234,8 @@ Reply Obj. 3: The fact that envy, which is a capital vice, arises from pride, do
 
 QUESTION 163
 
-OF THE FIRST MAN'S SIN (In Four Articles)
+OF THE FIRST MAN'S SIN
+(In Four Articles)
 
 We must now consider the first man's sin which was pride: and (1) his sin; (2) its punishment; (3) the temptation whereby he was led to sin.
 
@@ -22861,7 +23345,8 @@ Objection 1: It would seem that Adam's sin was more grievous than Eve's. For it 
 Obj. 2: Further, Augustine says (De Decem Chordis 3 [*Serm. ix; xcvi de Temp.]): "If the man is the head, he should live better, and give an example of good deeds to his wife, that she may imitate him." Now he who ought to do better, sins more grievously, if he commit a sin.
 Therefore Adam sinned more grievously than Eve.
 
-Obj. 3: Further, the sin against the Holy Ghost would seem to be the most grievous. Now Adam, apparently, sinned against the Holy Ghost, because while sinning he relied on God's mercy [*Cf. Q. 21, A. 2, Obj. 3. St. Thomas is evidently alluding to the words of Peter Lombard quoted there], and this pertains to the sin of presumption.
+Obj. 3: Further, the sin against the Holy Ghost would seem to be the most grievous. Now Adam, apparently, sinned against the Holy Ghost, because while sinning he relied on God's mercy [*Cf. Q. 21, A. 2, Obj. 3. St. Thomas is evidently alluding to the words of Peter
+Lombard quoted there], and this pertains to the sin of presumption.
 Therefore it seems that Adam sinned more grievously than Eve.
 
 _On the contrary,_ Punishment corresponds to guilt. Now the woman was more grievously punished than the man, as appears from Gen. 3.
@@ -22884,7 +23369,8 @@ Reply Obj. 3: The man's reliance on God's mercy did not reach to contempt of God
 
 QUESTION 164
 
-OF THE PUNISHMENTS OF THE FIRST MAN'S SIN (In Two Articles)
+OF THE PUNISHMENTS OF THE FIRST MAN'S SIN
+(In Two Articles)
 
 We must now consider the punishments of the first sin; and under this head there are two points of inquiry: (1) Death, which is the common punishment; (2) the other particular punishments mentioned in Genesis. _______________________
 
@@ -22928,7 +23414,8 @@ Reply Obj. 3: Our first parents were made by God not only as particular individu
 Reply Obj. 4: A twofold defect arises from sin. One is by way of a punishment appointed by a judge: and such a defect should be equal in those to whom the sin pertains equally. The other defect is that which results accidentally from this punishment; for instance, that one who has been deprived of his sight for a sin he has committed, should fall down in the road. Such a defect is not proportionate to the sin, nor does a human judge take it into account, since he cannot foresee chance happenings. Accordingly, the punishment appointed for the first sin and proportionately corresponding thereto, was the withdrawal of the Divine favor whereby the rectitude and integrity of human nature was maintained. But the defects resulting from this withdrawal are death and other penalties of the present life.
 Wherefore these punishments need not be equal in those to whom the first sin equally appertains. Nevertheless, since God foreknows all future events, Divine providence has so disposed that these penalties are apportioned in different ways to various people. This is not on account of any merits or demerits previous to this life, as Origen held [*Peri Archon ii, 9]: for this is contrary to the words of Rom. 9:11, "When they . . . had not done any good or evil"; and also contrary to statements made in the First Part (Q. 90, A. 4; Q. 118, A. 3), namely that the soul is not created before the body: but either in punishment of their parents' sins, inasmuch as the child is something belonging to the father, wherefore parents are often punished in their children; or again it is for a remedy intended for the spiritual welfare of the person who suffers these penalties, to wit that he may thus be turned away from his sins, or lest he take pride in his virtues, and that he may be crowned for his patience.
 
-Reply Obj. 5: Death may be considered in two ways. First, as an evil of human nature, and thus it is not of God, but is a defect befalling man through his fault. Secondly, as having an aspect of good, namely as being a just punishment, and thus it is from God. Wherefore Augustine says (Retract. i, 21) that God is not the author of death, except in so far as it is a punishment.
+Reply Obj. 5: Death may be considered in two ways. First, as an evil of human nature, and thus it is not of God, but is a defect befalling man through his fault. Secondly, as having an aspect of good, namely as being a just punishment, and thus it is from God. Wherefore
+Augustine says (Retract. i, 21) that God is not the author of death, except in so far as it is a punishment.
 
 Reply Obj. 6: As Augustine says (De Civ. Dei xiii, 5), "just as the wicked abuse not only evil but also good things, so do the righteous make good use not only of good but also of evil things. Hence it is that both evil men make evil use of the law, though the law is good, while good men die well, although death is an evil." Wherefore inasmuch as holy men make good use of death, their death is to them meritorious.
 
@@ -22997,7 +23484,8 @@ Reply Obj. 9: As Augustine says (Gen. ad lit. xi, 31), "We must not imagine that
 
 QUESTION 165
 
-OF OUR FIRST PARENTS' TEMPTATION (In Two Articles)
+OF OUR FIRST PARENTS' TEMPTATION
+(In Two Articles)
 
 We must now consider our first parents' temptation, concerning which there are two points of inquiry:
 
@@ -23059,7 +23547,8 @@ Moreover, as again Augustine says (Super Gen. contra Manich. ii, 17, 18), "his, 
 
 QUESTION 166
 
-OF STUDIOUSNESS (In Two Articles)
+OF STUDIOUSNESS
+(In Two Articles)
 
 We must next consider studiousness and its opposite, curiosity.
 Concerning studiousness there are two points of inquiry:
@@ -23121,7 +23610,8 @@ Reply Obj. 3: As the Philosopher says (Ethic. ii, 93) in order to be virtuous we
 
 QUESTION 167
 
-OF CURIOSITY (In Two Articles)
+OF CURIOSITY
+(In Two Articles)
 
 We must next consider curiosity, under which head there are two points of inquiry:
 
@@ -23158,7 +23648,8 @@ Reply Obj. 1: Man's good consists in the knowledge of truth; yet man's sovereign
 
 Reply Obj. 2: Although this argument shows that the knowledge of truth is good in itself, this does not prevent a man from misusing the knowledge of truth for an evil purpose, or from desiring the knowledge of truth inordinately, since even the desire for good should be regulated in due manner.
 
-Reply Obj. 3: The study of philosophy is in itself lawful and commendable, on account of the truth which the philosophers acquired through God revealing it to them, as stated in Rom. 1:19. Since, however, certain philosophers misuse the truth in order to assail the faith, the Apostle says (Col. 2:8): "Beware lest any man cheat you by philosophy and vain deceit, according to the tradition of men . . . and not according to Christ": and Dionysius says (Ep. vii ad Polycarp.) of certain philosophers that "they make an unholy use of divine things against that which is divine, and by divine wisdom strive to destroy the worship of God." _______________________
+Reply Obj. 3: The study of philosophy is in itself lawful and commendable, on account of the truth which the philosophers acquired through God revealing it to them, as stated in Rom. 1:19. Since, however, certain philosophers misuse the truth in order to assail the faith, the Apostle says (Col. 2:8): "Beware lest any man cheat you by philosophy and vain deceit, according to the tradition of men . . . and not according to Christ": and Dionysius says (Ep. vii ad
+Polycarp.) of certain philosophers that "they make an unholy use of divine things against that which is divine, and by divine wisdom strive to destroy the worship of God." _______________________
 
 SECOND ARTICLE [II-II, Q. 167, Art. 2]
 
@@ -23170,7 +23661,8 @@ Obj. 2: Further, curiosity would seem to refer to watching games; wherefore Augu
 
 Obj. 3: Further, it would seem to pertain to curiosity to inquire into our neighbor's actions, as Bede observes [*Comment. in 1 John 2:16]. Now, seemingly, it is not a sin to inquire into the actions of others, because according to Ecclus. 17:12, God "gave to every one of them commandment concerning his neighbor." Therefore the vice of curiosity does not regard the knowledge of such like particular sensible objects.
 
-_On the contrary,_ Augustine says (De Vera Relig. 38) that "concupiscence of the eyes makes men curious." Now according to Bede (Comment. in 1 John 2:16) "concupiscence of the eyes refers not only to the learning of magic arts, but also to sight-seeing, and to the discovery and dispraise of our neighbor's faults," and all these are particular objects of sense. Therefore since concupiscence of the eves is a sin, even as concupiscence of the flesh and pride of life, which are members of the same division (1 John 2:16), it seems that the vice of curiosity is about the knowledge of sensible things.
+_On the contrary,_ Augustine says (De Vera Relig. 38) that
+"concupiscence of the eyes makes men curious." Now according to Bede (Comment. in 1 John 2:16) "concupiscence of the eyes refers not only to the learning of magic arts, but also to sight-seeing, and to the discovery and dispraise of our neighbor's faults," and all these are particular objects of sense. Therefore since concupiscence of the eves is a sin, even as concupiscence of the flesh and pride of life, which are members of the same division (1 John 2:16), it seems that the vice of curiosity is about the knowledge of sensible things.
 
 _I answer that,_ The knowledge of sensible things is directed to two things. For in the first place, both in man and in other animals, it is directed to the upkeep of the body, because by knowledge of this kind, man and other animals avoid what is harmful to them, and seek those things that are necessary for the body's sustenance. In the second place, it is directed in a manner special to man, to intellective knowledge, whether speculative or practical. Accordingly to employ study for the purpose of knowing sensible things may be sinful in two ways. First, when the sensitive knowledge is not directed to something useful, but turns man away from some useful consideration. Hence Augustine says (Confess. x, 35), "I go no more to see a dog coursing a hare in the circus; but in the open country, if I happen to be passing, that coursing haply will distract me from some weighty thought, and draw me after it . . . and unless Thou, having made me see my weakness, didst speedily admonish me, I become foolishly dull." Secondly, when the knowledge of sensible things is directed to something harmful, as looking on a woman is directed to lust: even so the busy inquiry into other people's actions is directed to detraction. On the other hand, if one be ordinately intent on the knowledge of sensible things by reason of the necessity of sustaining nature, or for the sake of the study of intelligible truth, this studiousness about the knowledge of sensible things is virtuous.
 
@@ -23178,11 +23670,13 @@ Reply Obj. 1: Lust and gluttony are about pleasures arising from the use of obje
 
 Reply Obj. 2: Sight-seeing becomes sinful, when it renders a man prone to the vices of lust and cruelty on account of things he sees represented. Hence Chrysostom says [*Hom. vi in Matth.] that such sights make men adulterers and shameless.
 
-Reply Obj. 3: One may watch other people's actions or inquire into them, with a good intent, either for one's own good--that is in order to be encouraged to better deeds by the deeds of our neighbor--or for our neighbor's good--that is in order to correct him, if he do anything wrong, according to the rule of charity and the duty of one's position. This is praiseworthy, according to Heb. 10:24, "Consider one another to provoke unto charity and to good works." But to observe our neighbor's faults with the intention of looking down upon them, or of detracting them, or even with no further purpose than that of disturbing them, is sinful: hence it is written (Prov. 24:15), "Lie not in wait, nor seek after wickedness in the house of the just, nor spoil his rest." _______________________
+Reply Obj. 3: One may watch other people's actions or inquire into them, with a good intent, either for one's own good--that is in order to be encouraged to better deeds by the deeds of our neighbor--or for our neighbor's good--that is in order to correct him, if he do anything wrong, according to the rule of charity and the duty of one's position. This is praiseworthy, according to Heb. 10:24,
+"Consider one another to provoke unto charity and to good works." But to observe our neighbor's faults with the intention of looking down upon them, or of detracting them, or even with no further purpose than that of disturbing them, is sinful: hence it is written (Prov. 24:15), "Lie not in wait, nor seek after wickedness in the house of the just, nor spoil his rest." _______________________
 
 QUESTION 168
 
-OF MODESTY AS CONSISTING IN THE OUTWARD MOVEMENTS OF THE BODY (In Four Articles)
+OF MODESTY AS CONSISTING IN THE OUTWARD MOVEMENTS OF THE BODY
+(In Four Articles)
 
 We must next consider modesty as consisting in the outward movements of the body, and under this head there are four points of inquiry:
 
@@ -23201,11 +23695,13 @@ Whether Any Virtue Regards the Outward Movements of the Body?
 
 Objection 1: It would seem that no virtue regards the outward movements of the body. For every virtue pertains to the spiritual beauty of the soul, according to Ps. 44:14, "All the glory of the king's daughter is within," and a gloss adds, "namely, in the conscience." Now the movements of the body are not within, but without. Therefore there can be no virtue about them.
 
-Obj. 2: Further, "Virtues are not in us by nature," as the Philosopher states (Ethic. ii, 1). But outward bodily movements are in man by nature, since it is by nature that some are quick, and some slow of movement, and the same applies to other differences of outward movements. Therefore there is no virtue about movements of this kind.
+Obj. 2: Further, "Virtues are not in us by nature," as the
+Philosopher states (Ethic. ii, 1). But outward bodily movements are in man by nature, since it is by nature that some are quick, and some slow of movement, and the same applies to other differences of outward movements. Therefore there is no virtue about movements of this kind.
 
 Obj. 3: Further, every moral virtue is either about actions directed to another person, as justice, or about passions, as temperance and fortitude. Now outward bodily movements are not directed to another person, nor are they passions. Therefore no virtue is connected with them.
 
-Obj. 4: Further, study should be applied to all works of virtue, as stated above (Q. 166, A. 1, Obj. 1; A. 2, ad 1). Now it is censurable to apply study to the ordering of one's outward movements: for Ambrose says (De Offic. i, 18): "A becoming gait is one that reflects the carriage of authority, has the tread of gravity, and the foot-print of tranquillity: yet so that there be neither study nor affectation, but natural and artless movement." Therefore seemingly there is no virtue about the style of outward movements.
+Obj. 4: Further, study should be applied to all works of virtue, as stated above (Q. 166, A. 1, Obj. 1; A. 2, ad 1). Now it is censurable to apply study to the ordering of one's outward movements: for
+Ambrose says (De Offic. i, 18): "A becoming gait is one that reflects the carriage of authority, has the tread of gravity, and the foot-print of tranquillity: yet so that there be neither study nor affectation, but natural and artless movement." Therefore seemingly there is no virtue about the style of outward movements.
 
 _On the contrary,_ The beauty of honesty [*Cf. Q. 145, A. 1] pertains to virtue. Now the style of outward movements pertains to the beauty of honesty. For Ambrose says (De Offic. i, 18): "The sound of the voice and the gesture of the body are distasteful to me, whether they be unduly soft and nerveless, or coarse and boorish. Let nature be our model; her reflection is gracefulness of conduct and beauty of honesty." Therefore there is a virtue about the style of outward movement.
 
@@ -23269,7 +23765,8 @@ Obj. 3: Further, comedians especially would seem to exceed in play, since they d
 _On the contrary,_ A gloss on Prov. 14:13, "Laughter shall be mingled with sorrow and mourning taketh hold of the end of joy," remarks: "A mourning that will last for ever." Now there is inordinate laughter and inordinate joy in excessive play. Therefore there is mortal sin therein, since mortal sin alone is deserving of everlasting mourning.
 
 _I answer that,_ In all things dirigible according to reason, the excessive is that which goes beyond, and the deficient is that which falls short of the rule of reason. Now it has been stated (A. 2) that playful or jesting words or deeds are dirigible according to reason.
-Wherefore excessive play is that which goes beyond the rule of reason: and this happens in two ways. First, on account of the very species of the acts employed for the purpose of fun, and this kind of jesting, according to Tully (De Offic. i, 29), is stated to be "discourteous, insolent, scandalous, and obscene," when to wit a man, for the purpose of jesting, employs indecent words or deeds, or such as are injurious to his neighbor, these being of themselves mortal sins. And thus it is evident that excessive play is a mortal sin.
+Wherefore excessive play is that which goes beyond the rule of reason: and this happens in two ways. First, on account of the very species of the acts employed for the purpose of fun, and this kind of jesting, according to Tully (De Offic. i, 29), is stated to be
+"discourteous, insolent, scandalous, and obscene," when to wit a man, for the purpose of jesting, employs indecent words or deeds, or such as are injurious to his neighbor, these being of themselves mortal sins. And thus it is evident that excessive play is a mortal sin.
 
 Secondly, there may be excess in play, through lack of due circumstances: for instance when people make use of fun at undue times or places, or out of keeping with the matter in hand, or persons. This may be sometimes a mortal sin on account of the strong attachment to play, when a man prefers the pleasure he derives therefrom to the love of God, so as to be willing to disobey a commandment of God or of the Church rather than forego, such like amusements. Sometimes, however, it is a venial sin, for instance where a man is not so attached to amusement as to be willing for its sake to do anything in disobedience to God.
 
@@ -23308,7 +23805,8 @@ Nevertheless he names and defines it thus in respect of its agreement with tempe
 
 QUESTION 169
 
-OF MODESTY IN THE OUTWARD APPAREL (In Two Articles)
+OF MODESTY IN THE OUTWARD APPAREL
+(In Two Articles)
 
 We must now consider modesty as connected with the outward apparel, and under this head there are two points of inquiry:
 
@@ -23386,7 +23884,8 @@ Reply Obj. 4: In the case of an art directed to the production of goods which me
 
 QUESTION 170
 
-OF THE PRECEPTS OF TEMPERANCE (In Two Articles)
+OF THE PRECEPTS OF TEMPERANCE
+(In Two Articles)
 
 We must next consider the precepts of temperance:
 
@@ -23419,14 +23918,16 @@ Reply Obj. 3: As stated above (Q. 122, AA. 1, 4) the precepts of the decalogue a
 
 SECOND ARTICLE [II-II, Q. 170, Art. 2]
 
-Whether the Precepts of the Virtues Annexed to Temperance Are Suitably Given in the Divine Law?
+Whether the Precepts of the Virtues Annexed to Temperance Are
+Suitably Given in the Divine Law?
 
 Objection 1: It would seem that the precepts of the virtues annexed to temperance are unsuitably given in the Divine law. For the precepts of the Decalogue, as stated above (A. 1, ad 3), are certain universal principles of the whole Divine law. Now "pride is the beginning of all sin," according to Ecclus. 10:15. Therefore among the precepts of the Decalogue there should have been one forbidding pride.
 
 Obj. 2: Further, a place before all should have been given in the decalogue to those precepts by which men are especially induced to fulfil the Law, because these would seem to be the most important.
 Now since humility subjects man to God, it would seem most of all to dispose man to the fulfilment of the Divine law; wherefore obedience is accounted one of the degrees of humility, as stated above (Q. 161, A. 6); and the same apparently applies to meekness, the effect of which is that a man does not contradict the Divine Scriptures, as Augustine observes (De Doctr. Christ. ii, 7). Therefore it seems that the Decalogue should have contained precepts of humility and meekness.
 
-Obj. 3: Further, it was stated in the foregoing Article that adultery is forbidden in the decalogue, because it is contrary to the love of our neighbor. But inordinateness of outward movements, which is contrary to modesty, is opposed to neighborly love: wherefore Augustine says in his Rule (Ep. ccxii): "In all your movements let nothing be done to offend the eye of any person whatever." Therefore it seems that this kind of inordinateness should also have been forbidden by a precept of the Decalogue.
+Obj. 3: Further, it was stated in the foregoing Article that adultery is forbidden in the decalogue, because it is contrary to the love of our neighbor. But inordinateness of outward movements, which is contrary to modesty, is opposed to neighborly love: wherefore
+Augustine says in his Rule (Ep. ccxii): "In all your movements let nothing be done to offend the eye of any person whatever." Therefore it seems that this kind of inordinateness should also have been forbidden by a precept of the Decalogue.
 
 _On the contrary,_ suffices the authority of Scripture.
 
@@ -23444,7 +23945,8 @@ TREATISE ON GRATUITOUS GRACES (QQ. 171-182) _______________________
 
 QUESTION 171
 
-OF PROPHECY (In Six Articles)
+OF PROPHECY
+(In Six Articles)
 
 After treating individually of all the virtues and vices that pertain to men of all conditions and estates, we must now consider those things which pertain especially to certain men. Now there is a triple difference between men as regards things connected with the soul's habits and acts. First, in reference to the various gratuitous graces, according to 1 Cor. 12:4, 7: "There are diversities of graces . . . and to one . . . by the Spirit is given the word of wisdom, to another the word of knowledge," etc. Another difference arises from the diversities of life, namely the active and the contemplative life, which correspond to diverse purposes of operation, wherefore it is stated (1 Cor. 12:4, 7) that "there are diversities of operations." For the purpose of operation in Martha, who "was busy about much serving," which pertains to the active life, differed from the purpose of operation in Mary, "who sitting . . . at the Lord's feet, heard His word" (Luke 10:39, 40), which pertains to the contemplative life. A third difference corresponds to the various duties and states of life, as expressed in Eph. 4:11, "And He gave some apostles; and some prophets; and other some evangelists; and other some pastors and doctors": and this pertains to diversity of ministries, of which it is written (1 Cor. 12:5): "There are diversities of ministries."
 
@@ -23477,7 +23979,8 @@ Obj. 2: Further, it is written (1 Cor. 14:3): "He that prophesieth, speaketh to 
 
 Obj. 3: Further, every cognitive perfection excludes folly and madness. Yet both of these are consistent with prophecy; for it is written (Osee 9:7): "Know ye, O Israel, that the prophet was foolish and mad [*Vulg.: 'the spiritual man was mad']." Therefore prophecy is not a cognitive perfection.
 
-Obj. 4: Further, just as revelation regards the intellect, so inspiration regards, apparently, the affections, since it denotes a kind of motion. Now prophecy is described as "inspiration" or "revelation," according to Cassiodorus [*Prolog. super Psalt. i].
+Obj. 4: Further, just as revelation regards the intellect, so inspiration regards, apparently, the affections, since it denotes a kind of motion. Now prophecy is described as "inspiration" or
+"revelation," according to Cassiodorus [*Prolog. super Psalt. i].
 Therefore it would seem that prophecy does not pertain to the intellect more than to the affections.
 
 _On the contrary,_ It is written (1 Kings 9:9): "For he that is now called a prophet, in time past was called a seer." Now sight pertains to knowledge. Therefore prophecy pertains to knowledge.
@@ -23487,7 +23990,8 @@ Wherefore, as Isidore states (Etym. vii, 8), "in the Old Testament, they were ca
 mentis_),"    [*The Latin _vates_ is from the Greek _phates_, and may
 be rendered "soothsayer"] (ibid. viii, 7).
 
-Since, however, it is written (1 Cor. 12:7): "The manifestation of the Spirit is given to every man unto profit," and further on (1 Cor. 14:12): "Seek to abound unto the edification of the Church," it follows that prophecy consists secondarily in speech, in so far as the prophets declare for the instruction of others, the things they know through being taught of God, according to the saying of Isa. 21:10, "That which I have heard of the Lord of hosts, the God of Israel, I have declared unto you." Accordingly, as Isidore says (Etym. viii, 7), "prophets" may be described as _praefatores_ (foretellers), "because they tell from afar (_porro fantur_)," that is, speak from a distance, "and foretell the truth about things to come."
+Since, however, it is written (1 Cor. 12:7): "The manifestation of the Spirit is given to every man unto profit," and further on (1 Cor. 14:12): "Seek to abound unto the edification of the Church," it follows that prophecy consists secondarily in speech, in so far as the prophets declare for the instruction of others, the things they know through being taught of God, according to the saying of Isa. 21:10, "That which I have heard of the Lord of hosts, the God of Israel, I have declared unto you." Accordingly, as Isidore says (Etym. viii, 7), "prophets" may be described as _praefatores_
+(foretellers), "because they tell from afar (_porro fantur_)," that is, speak from a distance, "and foretell the truth about things to come."
 
 Now those things above human ken which are revealed by God cannot be confirmed by human reason, which they surpass as regards the operation of the Divine power, according to Mk. 16:20, "They . . . preached everywhere, the Lord working withal and confirming the word with signs that followed." Hence, thirdly, prophecy is concerned with the working of miracles, as a kind of confirmation of the prophetic utterances. Wherefore it is written (Deut. 34:10, 11): "There arose no more a prophet in Israel like unto Moses, whom the Lord knew face to face, in all the signs and wonders."
 
@@ -23522,7 +24026,8 @@ But a habit is an abiding form. Wherefore it is evident that, properly speaking,
 
 Reply Obj. 1: This division of the Philosopher's does not comprise absolutely all that is in the soul, but only such as can be principles of moral actions, which are done sometimes from passion, sometimes from habit, sometimes from mere power, as in the case of those who perform an action from the judgment of their reason before having the habit of that action.
 
-However, prophecy may be reduced to a passion, provided we understand passion to denote any kind of receiving, in which sense the Philosopher says (De Anima iii, 4) that "to understand is, in a way, to be passive." For just as, in natural knowledge, the possible intellect is passive to the light of the active intellect, so too in prophetic knowledge the human intellect is passive to the enlightening of the Divine light.
+However, prophecy may be reduced to a passion, provided we understand passion to denote any kind of receiving, in which sense the
+Philosopher says (De Anima iii, 4) that "to understand is, in a way, to be passive." For just as, in natural knowledge, the possible intellect is passive to the light of the active intellect, so too in prophetic knowledge the human intellect is passive to the enlightening of the Divine light.
 
 Reply Obj. 2: Just as in corporeal things, when a passion ceases, there remains a certain aptitude to a repetition of the passion--thus wood once ignited is more easily ignited again, so too in the prophet's intellect, after the actual enlightenment has ceased, there remains an aptitude to be enlightened anew--thus when the mind has once been aroused to devotion, it is more easily recalled to its former devotion. Hence Augustine says (De orando Deum. Ep. cxxx, 9) that our prayers need to be frequent, "lest devotion be extinguished as soon as it is kindled."
 
@@ -23587,7 +24092,8 @@ Whether the Prophet Always Distinguishes What He Says by His Own Spirit from Wha
 Objection 1: It would seem that the prophet always distinguishes what he says by his own spirit from what he says by the prophetic spirit.
 For Augustine states (Confess. vi, 13) that his mother said "she could, through a certain feeling, which in words she could not express, discern betwixt Divine revelations, and the dreams of her own soul." Now prophecy is a Divine revelation, as stated above (A. 3). Therefore the prophet always distinguishes what he says by the spirit of prophecy, from what he says by his own spirit.
 
-Obj. 2: Further, God commands nothing impossible, as Jerome [*Pelagius. Ep. xvi, among the supposititious works of St. Jerome] says. Now the prophets were commanded (Jer. 23:28): "The prophet that hath a dream, let him tell a dream; and he that hath My word, let him speak My word with truth." Therefore the prophet can distinguish what he has through the spirit of prophecy from what he sees otherwise.
+Obj. 2: Further, God commands nothing impossible, as Jerome
+[*Pelagius. Ep. xvi, among the supposititious works of St. Jerome] says. Now the prophets were commanded (Jer. 23:28): "The prophet that hath a dream, let him tell a dream; and he that hath My word, let him speak My word with truth." Therefore the prophet can distinguish what he has through the spirit of prophecy from what he sees otherwise.
 
 Obj. 3: Further, the certitude resulting from a Divine light is greater than that which results from the light of natural reason. Now he that has science, by the light of natural reason knows for certain that he has it. Therefore he that has prophecy by a Divine light is much more certain that he has it.
 
@@ -23609,11 +24115,13 @@ Obj. 2: Further, Isaias prophesied to Ezechias saying (Isa. 38:1):
 "Take order with thy house, for thou shalt surely die, and shalt not live," and yet fifteen years were added to his life (4 Kings 20:6).
 Again the Lord said (Jer. 18:7, 8): "I will suddenly speak against a nation and against a kingdom, to root out and to pull down and to destroy it. If that nation against which I have spoken shall repent of their evil, I also will repent of the evil that I have thought to do them." This is instanced in the example of the Ninevites, according to John 3:10: "The Lord [Vulg.: 'God'] had mercy with regard to the evil which He had said that He would do to them, and He did it not." Therefore the matter of prophecy can be false.
 
-Obj. 3: Further, in a conditional proposition, whenever the antecedent is absolutely necessary, the consequent is absolutely necessary, because the consequent of a conditional proposition stands in the same relation to the antecedent, as the conclusion to the premises in a syllogism, and a syllogism whose premises are necessary always leads to a necessary conclusion, as we find proved in I Poster. 6. But if the matter of a prophecy cannot be false, the following conditional proposition must needs be true: "If a thing has been prophesied, it will be." Now the antecedent of this conditional proposition is absolutely necessary, since it is about the past.
+Obj. 3: Further, in a conditional proposition, whenever the antecedent is absolutely necessary, the consequent is absolutely necessary, because the consequent of a conditional proposition stands in the same relation to the antecedent, as the conclusion to the premises in a syllogism, and a syllogism whose premises are necessary always leads to a necessary conclusion, as we find proved in I
+Poster. 6. But if the matter of a prophecy cannot be false, the following conditional proposition must needs be true: "If a thing has been prophesied, it will be." Now the antecedent of this conditional proposition is absolutely necessary, since it is about the past.
 Therefore the consequent is also necessary absolutely; yet this is unfitting, for then prophecy would not be about contingencies.
 Therefore it is untrue that the matter of prophecy cannot be false.
 
-_On the contrary,_ Cassiodorus says [*Prol. in Psalt. i] that "prophecy is a Divine inspiration or revelation, announcing the issue of things with invariable truth." Now the truth of prophecy would not be invariable, if its matter could be false. Therefore nothing false can come under prophecy.
+_On the contrary,_ Cassiodorus says [*Prol. in Psalt. i] that
+"prophecy is a Divine inspiration or revelation, announcing the issue of things with invariable truth." Now the truth of prophecy would not be invariable, if its matter could be false. Therefore nothing false can come under prophecy.
 
 _I answer that,_ As may be gathered from what has been said (AA. 1, 3, 5), prophecy is a kind of knowledge impressed under the form of teaching on the prophet's intellect, by Divine revelation. Now the truth of knowledge is the same in disciple and teacher since the knowledge of the disciple is a likeness of the knowledge of the teacher, even as in natural things the form of the thing generated is a likeness of the form of the generator. Jerome speaks in this sense when he says [*Comment. in Daniel ii, 10] that "prophecy is the seal of the Divine foreknowledge." Consequently the same truth must needs be in prophetic knowledge and utterances, as in the Divine knowledge, under which nothing false can possibly come, as stated in the First Part (Q. 16, A. 8). Therefore nothing false can come under prophecy.
 
@@ -23625,7 +24133,8 @@ Reply Obj. 3: Since the same truth of prophecy is the same as the truth of Divin
 
 QUESTION 172
 
-OF THE CAUSE OF PROPHECY (In Six Articles)
+OF THE CAUSE OF PROPHECY
+(In Six Articles)
 
 We must now consider the cause of prophecy. Under this head there are six points of inquiry:
 
@@ -23661,7 +24170,8 @@ _On the contrary,_ It is written (2 Pet. 1:21): "For prophecy came not by the wi
 _I answer that,_ As stated above (Q. 171, A. 6, ad 2) prophetic foreknowledge may regard future things in two ways: in one way, as they are in themselves; in another way, as they are in their causes.
 Now, to foreknow future things, as they are in themselves, is proper to the Divine intellect, to Whose eternity all things are present, as stated in the First Part (Q. 14, A. 13). Wherefore such like foreknowledge of the future cannot come from nature, but from Divine revelation alone. On the other hand, future things can be foreknown in their causes with a natural knowledge even by man: thus a physician foreknows future health or death in certain causes, through previous experimental knowledge of the order of those causes to such effects. Such like knowledge of the future may be understood to be in a man by nature in two ways. In one way that the soul, from that which it holds, is able to foreknow the future, and thus Augustine says (Gen. ad lit. xii, 13): "Some have deemed the human soul to contain a certain power of divination." This seems to be in accord with the opinion of Plato [*Phaed. xxvii; Civit. vi], who held that our souls have knowledge of all things by participating in the ideas; but that this knowledge is obscured in them by union with the body; yet in some more, in others less, according to a difference in bodily purity. According to this it might be said that men, whose souls are not much obscured through union with the body, are able to foreknow such like future things by their own knowledge. Against this opinion Augustine says (Gen. ad lit. xii, 13): "How is it that the soul cannot always have this power of divination, since it always wishes to have it?"
 
-Since, however, it seems truer, according to the opinion of Aristotle, that the soul acquires knowledge from sensibles, as stated in the First Part (Q. 84, A. 6), it is better to have recourse to another explanation, and to hold that men have no such foreknowledge of the future, but that they can acquire it by means of experience, wherein they are helped by their natural disposition, which depends on the perfection of a man's imaginative power, and the clarity of his understanding.
+Since, however, it seems truer, according to the opinion of
+Aristotle, that the soul acquires knowledge from sensibles, as stated in the First Part (Q. 84, A. 6), it is better to have recourse to another explanation, and to hold that men have no such foreknowledge of the future, but that they can acquire it by means of experience, wherein they are helped by their natural disposition, which depends on the perfection of a man's imaginative power, and the clarity of his understanding.
 
 Nevertheless this latter foreknowledge of the future differs in two ways from the former, which comes through Divine revelation. First, because the former can be about any events whatever, and this infallibly; whereas the latter foreknowledge, which can be had naturally, is about certain effects, to which human experience may extend. Secondly, because the former prophecy is "according to the unchangeable truth" [*Q. 171, A. 3, Obj. 1], while the latter is not, and can cover a falsehood. Now the former foreknowledge, and not the latter, properly belongs to prophecy, because, as stated above (Q. 171, A. 3), prophetic knowledge is of things which naturally surpass human knowledge. Consequently we must say that prophecy strictly so called cannot be from nature, but only from Divine revelation.
 
@@ -23689,7 +24199,8 @@ Obj. 3: Further, Cassiodorus [*Prol. in Psalt. i] says that prophecy is a "Divin
 
 _On the contrary,_ Dionysius says (Coel. Hier. iv): "Our glorious fathers received Divine visions by means of the heavenly powers"; and he is speaking there of prophetic visions. Therefore prophetic revelation is conveyed by means of the angels.
 
-_I answer that,_ As the Apostle says (Rom. 13:1), "Things that are of God are well ordered [*Vulg.: 'Those that are, are ordained of God.']." Now the Divine ordering, according to Dionysius [*Coel.
+_I answer that,_ As the Apostle says (Rom. 13:1), "Things that are of God are well ordered [*Vulg.: 'Those that are, are ordained of
+God.']." Now the Divine ordering, according to Dionysius [*Coel.
 Hier. iv; Eccl. Hier. v], is such that the lowest things are directed by middle things. Now the angels hold a middle position between God and men, in that they have a greater share in the perfection of the Divine goodness than men have. Wherefore the Divine enlightenments and revelations are conveyed from God to men by the angels. Now prophetic knowledge is bestowed by Divine enlightenment and revelation. Therefore it is evident that it is conveyed by the angels.
 
 Reply Obj. 1: Charity which makes man a friend of God, is a perfection of the will, in which God alone can form an impression; whereas prophecy is a perfection of the intellect, in which an angel also can form an impression, as stated in the First Part (Q. 111, A. 1), wherefore the comparison fails between the two.
@@ -23724,7 +24235,8 @@ FOURTH ARTICLE [II-II, Q. 172, Art. 4]
 
 Whether a Good Life Is Requisite for Prophecy?
 
-Objection 1: It would seem that a good life is requisite for prophecy. For it is written (Wis. 7:27) that the wisdom of God "through nations conveyeth herself into holy souls," and "maketh the friends of God, and prophets." Now there can be no holiness without a good life and sanctifying grace. Therefore prophecy cannot be without a good life and sanctifying grace.
+Objection 1: It would seem that a good life is requisite for prophecy. For it is written (Wis. 7:27) that the wisdom of God
+"through nations conveyeth herself into holy souls," and "maketh the friends of God, and prophets." Now there can be no holiness without a good life and sanctifying grace. Therefore prophecy cannot be without a good life and sanctifying grace.
 
 Obj. 2: Further, secrets are not revealed save to a friend, according to John 15:15, "But I have called you friends, because all things whatsoever I have heard of My Father, I have made known to you." Now God reveals His secrets to the prophets (Amos 3:7). Therefore it would seem that the prophets are the friends of God; which is impossible without charity. Therefore seemingly prophecy cannot be without charity; and charity is impossible without sanctifying grace.
 
@@ -23735,7 +24247,8 @@ Obj. 4: Further, the Philosopher says (De Somn. et Vigil. [*Cf. De Divinat. per 
 _On the contrary,_ To those who had said, "Lord, have we not prophesied in Thy name?" this reply is made: "I never knew you" (Matt. 7:22, 23). Now "the Lord knoweth who are His" (2 Tim. 2:19).
 Therefore prophecy can be in those who are not God's by grace.
 
-_I answer that,_ A good life may be considered from two points of view. First, with regard to its inward root, which is sanctifying grace. Secondly, with regard to the inward passions of the soul and the outward actions. Now sanctifying grace is given chiefly in order that man's soul may be united to God by charity. Wherefore Augustine says (De Trin. xv, 18): "A man is not transferred from the left side to the right, unless he receive the Holy Ghost, by Whom he is made a lover of God and of his neighbor." Hence whatever can be without charity can be without sanctifying grace, and consequently without goodness of life. Now prophecy can be without charity; and this is clear on two counts. First, on account of their respective acts: for prophecy pertains to the intellect, whose act precedes the act of the will, which power is perfected by charity. For this reason the Apostle (1 Cor. 13) reckons prophecy with other things pertinent to the intellect, that can be had without charity. Secondly, on account of their respective ends. For prophecy like other gratuitous graces is given for the good of the Church, according to 1 Cor. 12:7, "The manifestation of the Spirit is given to every man unto profit"; and is not directly intended to unite man's affections to God, which is the purpose of charity. Therefore prophecy can be without a good life, as regards the first root of this goodness.
+_I answer that,_ A good life may be considered from two points of view. First, with regard to its inward root, which is sanctifying grace. Secondly, with regard to the inward passions of the soul and the outward actions. Now sanctifying grace is given chiefly in order that man's soul may be united to God by charity. Wherefore Augustine says (De Trin. xv, 18): "A man is not transferred from the left side to the right, unless he receive the Holy Ghost, by Whom he is made a lover of God and of his neighbor." Hence whatever can be without charity can be without sanctifying grace, and consequently without goodness of life. Now prophecy can be without charity; and this is clear on two counts. First, on account of their respective acts: for prophecy pertains to the intellect, whose act precedes the act of the will, which power is perfected by charity. For this reason the
+Apostle (1 Cor. 13) reckons prophecy with other things pertinent to the intellect, that can be had without charity. Secondly, on account of their respective ends. For prophecy like other gratuitous graces is given for the good of the Church, according to 1 Cor. 12:7, "The manifestation of the Spirit is given to every man unto profit"; and is not directly intended to unite man's affections to God, which is the purpose of charity. Therefore prophecy can be without a good life, as regards the first root of this goodness.
 
 If, however, we consider a good life, with regard to the passions of the soul, and external actions, from this point of view an evil life is an obstacle to prophecy. For prophecy requires the mind to be raised very high in order to contemplate spiritual things, and this is hindered by strong passions, and the inordinate pursuit of external things. Hence we read of the sons of the prophets (4 Kings 4:38) that they "dwelt together with [Vulg.: 'before']" Eliseus, leading a solitary life, as it were, lest worldly employment should be a hindrance to the gift of prophecy.
 
@@ -23753,14 +24266,16 @@ FIFTH ARTICLE [II-II, Q. 172, Art. 5]
 Whether Any Prophecy Comes from the Demons?
 
 Objection 1: It would seem that no prophecy comes from the demons.
-For prophecy is "a Divine revelation," according to Cassiodorus [*Prol. in Psalt. i]. But that which is done by a demon is not Divine. Therefore no prophecy can be from a demon.
+For prophecy is "a Divine revelation," according to Cassiodorus [*Prol. in Psalt. i]. But that which is done by a demon is not
+Divine. Therefore no prophecy can be from a demon.
 
 Obj. 2: Further, some kind of enlightenment is requisite for prophetic knowledge, as stated above (Q. 171, AA. 2, 3). Now the demons do not enlighten the human intellect, as stated above in the First Part (Q. 119, A. 3). Therefore no prophecy can come from the demons.
 
 Obj. 3: Further, a sign is worthless if it betokens contraries. Now prophecy is a sign in confirmation of faith; wherefore a gloss on Rom. 12:6, "Either prophecy to be used according to the rule of faith," says: "Observe that in reckoning the graces, he begins with prophecy, which is the first proof of the reasonableness of our faith; since believers, after receiving the Spirit, prophesied."
 Therefore prophecy cannot be bestowed by the demons.
 
-_On the contrary,_ It is written (3 Kings 18:19): "Gather unto me all Israel unto mount Carmel, and the prophets of Baal four hundred and fifty, and the prophets of the grove four hundred, who eat at Jezebel's table." Now these were worshippers of demons. Therefore it would seem that there is also a prophecy from the demons.
+_On the contrary,_ It is written (3 Kings 18:19): "Gather unto me all Israel unto mount Carmel, and the prophets of Baal four hundred and fifty, and the prophets of the grove four hundred, who eat at
+Jezebel's table." Now these were worshippers of demons. Therefore it would seem that there is also a prophecy from the demons.
 
 _I answer that,_ As stated above (Q. 171, A. 1), prophecy denotes knowledge far removed from human knowledge. Now it is evident that an intellect of a higher order can know some things that are far removed from the knowledge of an inferior intellect. Again, above the human intellect there is not only the Divine intellect, but also the intellects of good and bad angels according to the order of nature.
 Hence the demons, even by their natural knowledge, know certain things remote from men's knowledge, which they can reveal to men: although those things which God alone knows are remote simply and most of all.
@@ -23800,7 +24315,8 @@ Reply Obj. 3: Those things are called the demons' own, which they have of themse
 
 QUESTION 173
 
-OF THE MANNER IN WHICH PROPHETIC KNOWLEDGE IS CONVEYED (In Four Articles)
+OF THE MANNER IN WHICH PROPHETIC KNOWLEDGE IS CONVEYED
+(In Four Articles)
 
 We must now consider the manner in which prophetic knowledge is conveyed, and under this head there are four points of inquiry:
 
@@ -23857,7 +24373,8 @@ As to the judgment formed by the human mind, it depends on the power of the inte
 
 Now the gift of prophecy confers on the human mind something which surpasses the natural faculty in both these respects, namely as to the judgment which depends on the inflow of intellectual light, and as to the acceptance or representation of things, which is effected by means of certain species. Human teaching may be likened to prophetic revelation in the second of these respects, but not in the first. For a man represents certain things to his disciple by signs of speech, but he cannot enlighten him inwardly as God does.
 
-But it is the first of these two that holds the chief place in prophecy, since judgment is the complement of knowledge. Wherefore if certain things are divinely represented to any man by means of imaginary likenesses, as happened to Pharaoh (Gen. 41:1-7) and to Nabuchodonosor (Dan. 4:1-2), or even by bodily likenesses, as happened to Balthasar (Dan. 5:5), such a man is not to be considered a prophet, unless his mind be enlightened for the purpose of judgment; and such an apparition is something imperfect in the genus of prophecy. Wherefore some [*Rabbi Moyses, Doct. Perplex. II, xxxvi] have called this "prophetic ecstasy," and such is divination by dreams. And yet a man will be a prophet, if his intellect be enlightened merely for the purpose of judging of things seen in imagination by others, as in the case of Joseph who interpreted Pharaoh's dream. But, as Augustine says (Gen. ad lit. xii, 9), "especially is he a prophet who excels in both respects, so," to wit, "as to see in spirit likenesses significant of things corporeal, and understand them by the quickness of his intellect."
+But it is the first of these two that holds the chief place in prophecy, since judgment is the complement of knowledge. Wherefore if certain things are divinely represented to any man by means of imaginary likenesses, as happened to Pharaoh (Gen. 41:1-7) and to Nabuchodonosor (Dan. 4:1-2), or even by bodily likenesses, as happened to Balthasar (Dan. 5:5), such a man is not to be considered a prophet, unless his mind be enlightened for the purpose of judgment; and such an apparition is something imperfect in the genus of prophecy. Wherefore some [*Rabbi Moyses, Doct. Perplex. II, xxxvi] have called this "prophetic ecstasy," and such is divination by dreams. And yet a man will be a prophet, if his intellect be enlightened merely for the purpose of judging of things seen in imagination by others, as in the case of Joseph who interpreted Pharaoh's dream. But, as Augustine says (Gen. ad lit. xii, 9),
+"especially is he a prophet who excels in both respects, so," to wit, "as to see in spirit likenesses significant of things corporeal, and understand them by the quickness of his intellect."
 
 Now sensible forms are divinely presented to the prophet's mind, sometimes externally by means of the senses--thus Daniel saw the writing on the wall (Dan. 5:25)--sometimes by means of imaginary forms, either of exclusively Divine origin and not received through the senses (for instance, if images of colors were imprinted on the imagination of one blind from birth), or divinely coordinated from those derived from the senses--thus Jeremiah saw the "boiling caldron . . . from the face of the north" (Jer. 1:13)--or by the direct impression of intelligible species on the mind, as in the case of those who receive infused scientific knowledge or wisdom, such as Solomon or the apostles.
 
@@ -23892,7 +24409,8 @@ When, however, prophetic revelation is conveyed by images in the imagination, ab
 Yet this abstraction from the senses is sometimes complete, so that a man perceives nothing with his senses; and sometimes it is incomplete, so that he perceives something with his senses, yet does not fully discern the things he perceives outwardly from those he sees in imagination. Hence Augustine says (Gen. ad lit. xii, 12):
 "Those images of bodies which are formed in the soul are seen just as bodily things themselves are seen by the body, so that we see with our eyes one who is present, and at the same time we see with the soul one who is absent, as though we saw him with our eyes."
 
-Yet this abstraction from the senses takes place in the prophets without subverting the order of nature, as is the case with those who are possessed or out of their senses; but is due to some well-ordered cause. This cause may be natural--for instance, sleep--or spiritual--for instance, the intenseness of the prophets' contemplation; thus we read of Peter (Acts 10:9) that while he was praying in the supper-room [*Vulg.: 'the house-top' or 'upper-chamber'] "he fell into an ecstasy"--or he may be carried away by the Divine power, according to the saying of Ezechiel 1:3: "The hand of the Lord was upon him."
+Yet this abstraction from the senses takes place in the prophets without subverting the order of nature, as is the case with those who are possessed or out of their senses; but is due to some well-ordered cause. This cause may be natural--for instance, sleep--or spiritual--for instance, the intenseness of the prophets' contemplation; thus we read of Peter (Acts 10:9) that while he was praying in the supper-room [*Vulg.: 'the house-top' or
+'upper-chamber'] "he fell into an ecstasy"--or he may be carried away by the Divine power, according to the saying of Ezechiel 1:3: "The hand of the Lord was upon him."
 
 Reply Obj. 1: The passage quoted refers to prophets in whom imaginary pictures were formed or coordinated, either while asleep, which is denoted by the word "dream," or while awake, which is signified by the word "vision."
 
@@ -23912,7 +24430,8 @@ Obj. 2: Further, the light of prophecy surpasses the light of natural reason. No
 
 Obj. 3: Further, prophecy is directed for man's enlightenment; wherefore it is written (2 Pet. 1:19): "We have the more firm prophetical word, whereunto you do well to attend, as to a light that shineth in a dark place." Now nothing can enlighten others unless it be lightsome in itself. Therefore it would seem that the prophet is first enlightened so as to know what he declares to others.
 
-_On the contrary,_ It is written (John 11:51): "And this he" (Caiphas) "spoke, not of himself, but being the High Priest of that year, he prophesied that Jesus should die for the nation," etc. Now Caiphas knew this not. Therefore not every prophet knows what he prophesies.
+_On the contrary,_ It is written (John 11:51): "And this he"
+(Caiphas) "spoke, not of himself, but being the High Priest of that year, he prophesied that Jesus should die for the nation," etc. Now Caiphas knew this not. Therefore not every prophet knows what he prophesies.
 
 _I answer that,_ In prophetic revelation the prophet's mind is moved by the Holy Ghost, as an instrument that is deficient in regard to the principal agent. Now the prophet's mind is moved not only to apprehend something, but also to speak or to do something; sometimes indeed to all these three together, sometimes to two, sometimes to one only, and in each case there may be a defect in the prophet's knowledge. For when the prophet's mind is moved to think or apprehend a thing, sometimes he is led merely to apprehend that thing, and sometimes he is further led to know that it is divinely revealed to him.
 
@@ -23964,18 +24483,21 @@ Reply Obj. 1: Foreknowledge, properly speaking, denotes precognition of future e
 Reply Obj. 2: The prophecy of promise is included in the prophecy of denunciation, because the aspect of truth is the same in both. But it is denominated in preference from denunciation, because God is more inclined to remit punishment than to withdraw promised blessings.
 
 Reply Obj. 3: Isidore divides prophecy according to the manner of prophesying. Now we may distinguish the manner of prophesying--either according to man's cognitive powers, which are sense, imagination, and intellect, and then we have the three kinds of vision mentioned both by him and by Augustine (Gen. ad lit. xii, 6, 7)--or according to the different ways in which the prophetic current is received.
-Thus as regards the enlightening of the intellect there is the "fullness of the Holy Ghost" which he mentions in the seventh place.
+Thus as regards the enlightening of the intellect there is the
+"fullness of the Holy Ghost" which he mentions in the seventh place.
 As to the imprinting of pictures on the imagination he mentions three, namely "dreams," to which he gives the third place; "vision," which occurs to the prophet while awake and regards any kind of ordinary object, and this he puts in the second place; and "ecstasy," which results from the mind being uplifted to certain lofty things, and to this he assigns the first place. As regards sensible signs he reckons three kinds of prophecy, because a sensible sign is--either a corporeal thing offered externally to the sight, such as "a cloud," which he mentions in the fourth place--or a "voice" sounding from without and conveyed to man's hearing--this he puts in the fifth place--or a voice proceeding from a man, conveying something under a similitude, and this pertains to the "parable" to which he assigns the sixth place. _______________________
 
 SECOND ARTICLE [II-II, Q. 174, Art. 2]
 
-Whether the Prophecy Which Is Accompanied by Intellective and Imaginative Vision Is More Excellent Than That Which Is Accompanied by Intellective Vision Alone?
+Whether the Prophecy Which Is Accompanied by Intellective and
+Imaginative Vision Is More Excellent Than That Which Is Accompanied by Intellective Vision Alone?
 
 Objection 1: It would seem that the prophecy which has intellective and imaginative vision is more excellent than that which is accompanied by intellective vision alone. For Augustine says (Gen. ad lit. xii, 9): "He is less a prophet, who sees in spirit nothing but the signs representative of things, by means of the images of things corporeal: he is more a prophet, who is merely endowed with the understanding of these signs; but most of all is he a prophet, who excels in both ways," and this refers to the prophet who has intellective together with imaginative vision. Therefore this kind of prophecy is more excellent.
 
 Obj. 2: Further, the greater a thing's power is, the greater the distance to which it extends. Now the prophetic light pertains chiefly to the mind, as stated above (Q. 173, A. 2). Therefore apparently the prophecy that extends to the imagination is greater than that which is confined to the intellect.
 
-Obj. 3: Further, Jerome (Prol. in Lib. Reg.) distinguishes the "prophets" from the "sacred writers." Now all those whom he calls prophets (such as Isaias, Jeremias, and the like) had intellective together with imaginative vision: but not those whom he calls sacred writers, as writing by the inspiration of the Holy Ghost (such as Job, David, Solomon, and the like). Therefore it would seem more proper to call prophets those who had intellective together with imaginative vision, than those who had intellective vision alone.
+Obj. 3: Further, Jerome (Prol. in Lib. Reg.) distinguishes the
+"prophets" from the "sacred writers." Now all those whom he calls prophets (such as Isaias, Jeremias, and the like) had intellective together with imaginative vision: but not those whom he calls sacred writers, as writing by the inspiration of the Holy Ghost (such as Job, David, Solomon, and the like). Therefore it would seem more proper to call prophets those who had intellective together with imaginative vision, than those who had intellective vision alone.
 
 Obj. 4: Further, Dionysius says (Coel. Hier. i) that "it is impossible for the Divine ray to shine on us, except as screened round about by the many-colored sacred veils." Now the prophetic revelation is conveyed by the infusion of the divine ray. Therefore it seems that it cannot be without the veils of phantasms.
 
@@ -24103,7 +24625,8 @@ Reply Obj. 3: The prophets who foretold the coming of Christ could not continue 
 
 QUESTION 175
 
-OF RAPTURE (In Six Articles)
+OF RAPTURE
+(In Six Articles)
 
 We must now consider rapture. Under this head there are six points of inquiry:
 
@@ -24149,7 +24672,8 @@ Reply Obj. 3: The saying of Damascene refers to those things which a man does by
 
 SECOND ARTICLE [II-II, Q. 175, Art. 2]
 
-Whether Rapture Pertains to the Cognitive Rather Than to the Appetitive Power?
+Whether Rapture Pertains to the Cognitive Rather Than to the
+Appetitive Power?
 
 Objection 1: It would seem that rapture pertains to the appetitive rather than to the cognitive power. For Dionysius says (Div. Nom. iv): "The Divine love causes ecstasy." Now love pertains to the appetitive power. Therefore so does ecstasy or rapture.
 
@@ -24189,14 +24713,16 @@ Obj. 2: Further, the vision of God is beatific. But Paul, in his rapture, was no
 
 Obj. 3: Further, according to 1 Cor. 13:10-12, faith and hope are incompatible with the vision of the Divine essence. But Paul when in this state had faith and hope. Therefore he saw not the essence of God.
 
-Obj. 4: Further, as Augustine states (Gen. ad lit. xii, 6, 7), "pictures of bodies are seen in the imaginary vision." Now Paul is stated (2 Cor. 12:2, 4) to have seen certain pictures in his rapture, for instance of the "third heaven" and of "paradise." Therefore he would seem to have been rapt to an imaginary vision rather than to the vision of the Divine essence.
+Obj. 4: Further, as Augustine states (Gen. ad lit. xii, 6, 7),
+"pictures of bodies are seen in the imaginary vision." Now Paul is stated (2 Cor. 12:2, 4) to have seen certain pictures in his rapture, for instance of the "third heaven" and of "paradise." Therefore he would seem to have been rapt to an imaginary vision rather than to the vision of the Divine essence.
 
 _On the contrary,_ Augustine (Ep. CXLVII, 13; ad Paulin., de videndo Deum) concludes that "possibly God's very substance was seen by some while yet in this life: for instance by Moses, and by Paul who in rapture heard unspeakable words, which it is not granted unto man to utter."
 
 _I answer that,_ Some have said that Paul, when in rapture, saw "not the very essence of God, but a certain reflection of His clarity."
 But Augustine clearly comes to an opposite decision, not only in his book (De videndo Deum), but also in Gen. ad lit. xii, 28 (quoted in a gloss on 2 Cor. 12:2). Indeed the words themselves of the Apostle indicate this. For he says that "he heard secret words, which it is not granted unto man to utter": and such would seem to be words pertaining to the vision of the blessed, which transcends the state of the wayfarer, according to Isa. 64:4, "Eye hath not seen, O God, besides Thee, what things Thou hast prepared for them that love [Vulg.: 'wait for'] Thee" [*1 Cor. 2:9]. Therefore it is more becoming to hold that he saw God in His essence.
 
-Reply Obj. 1: Man's mind is rapt by God to the contemplation of divine truth in three ways. First, so that he contemplates it through certain imaginary pictures, and such was the ecstasy that came upon Peter. Secondly, so that he contemplates the divine truth through its intelligible effects; such was the ecstasy of David, who said (Ps. 115:11): "I said in my excess: Every man is a liar." Thirdly, so that he contemplates it in its essence. Such was the rapture of Paul, as also of Moses [*Cf. Q. 174, A. 4]; and not without reason, since as Moses was the first Teacher of the Jews, so was Paul the first "Teacher of the gentiles" [*Cf. I, Q. 68, A. 4].
+Reply Obj. 1: Man's mind is rapt by God to the contemplation of divine truth in three ways. First, so that he contemplates it through certain imaginary pictures, and such was the ecstasy that came upon Peter. Secondly, so that he contemplates the divine truth through its intelligible effects; such was the ecstasy of David, who said (Ps. 115:11): "I said in my excess: Every man is a liar." Thirdly, so that he contemplates it in its essence. Such was the rapture of Paul, as also of Moses [*Cf. Q. 174, A. 4]; and not without reason, since as Moses was the first Teacher of the Jews, so was Paul the first
+"Teacher of the gentiles" [*Cf. I, Q. 68, A. 4].
 
 Reply Obj. 2: The Divine essence cannot be seen by a created intellect save through the light of glory, of which it is written (Ps. 35:10): "In Thy light we shall see light." But this light can be shared in two ways. First by way of an abiding form, and thus it beatifies the saints in heaven. Secondly, by way of a transitory passion, as stated above (Q. 171, A. 2) of the light of prophecy; and in this way that light was in Paul when he was in rapture. Hence this vision did not beatify him simply, so as to overflow into his body, but only in a restricted sense. Consequently this rapture pertains somewhat to prophecy.
 
@@ -24267,12 +24793,15 @@ Obj. 3: Further, Augustine says (Gen. ad lit. xii, 28) that "when in rapture, he
 
 _On the contrary,_ It is written (2 Cor. 12:3): "Whether in the body, or out of the body, I know not, God knoweth."
 
-_I answer that,_ The true answer to this question must be gathered from the Apostle's very words, whereby he says he knew something, namely that he was "rapt even to the third heaven," and that something he knew not, namely "whether" he were "in the body or out of the body." This may be understood in two ways. First, the words "whether in the body or out of the body" may refer not to the very being of the man who was rapt (as though he knew not whether his soul were in his body or not), but to the mode of rapture, so that he ignored whether his body besides his soul, or, on the other hand, his soul alone, were rapt to the third heaven. Thus Ezechiel is stated (Ezech. 8:3) to have been "brought in the vision of God into Jerusalem." This was the explanation of a certain Jew according to Jerome (Prolog. super Daniel.), where he says that "lastly our Apostle" (thus said the Jew) "durst not assert that he was rapt in his body, but said: 'Whether in the body or out of the body, I know not.'"
+_I answer that,_ The true answer to this question must be gathered from the Apostle's very words, whereby he says he knew something, namely that he was "rapt even to the third heaven," and that something he knew not, namely "whether" he were "in the body or out of the body." This may be understood in two ways. First, the words "whether in the body or out of the body" may refer not to the very being of the man who was rapt (as though he knew not whether his soul were in his body or not), but to the mode of rapture, so that he ignored whether his body besides his soul, or, on the other hand, his soul alone, were rapt to the third heaven. Thus Ezechiel is stated (Ezech. 8:3) to have been "brought in the vision of God into
+Jerusalem." This was the explanation of a certain Jew according to Jerome (Prolog. super Daniel.), where he says that "lastly our
+Apostle" (thus said the Jew) "durst not assert that he was rapt in his body, but said: 'Whether in the body or out of the body, I know not.'"
 
 Augustine, however, disapproves of this explanation (Gen. ad lit. xii, 3 seqq.) for this reason that the Apostle states that he knew he was rapt even to the third heaven. Wherefore he knew it to be really the third heaven to which he was rapt, and not an imaginary likeness of the third heaven: otherwise if he gave the name of third heaven to an imaginary third heaven, in the same way he might state that he was rapt in the body, meaning, by body, an image of his body, such as appears in one's dreams. Now if he knew it to be really the third heaven, it follows that either he knew it to be something spiritual and incorporeal, and then his body could not be rapt thither; or he knew it to be something corporeal, and then his soul could not be rapt thither without his body, unless it were separated from his body. Consequently we must explain the matter otherwise, by saying that the Apostle knew himself to be rapt both in soul and body, but that he ignored how his soul stood in relation to his body, to wit, whether it were accompanied by his body or not.
 
 Here we find a diversity of opinions. For some say that the Apostle knew his soul to be united to his body as its form, but ignored whether it were abstracted from its senses, or again whether it were abstracted from the operations of the vegetative soul. But he could not but know that it was abstracted from the senses, seeing that he knew himself to be rapt; and as to his being abstracted from the operation of the vegetative soul, this was not of such importance as to require him to be so careful in mentioning it. It follows, then, that the Apostle ignored whether his soul were united to his body as its form, or separated from it by death. Some, however, granting this say that the Apostle did not consider the matter while he was in rapture, because he was wholly intent upon God, but that afterwards he questioned the point, when taking cognizance of what he had seen.
-But this also is contrary to the Apostle's words, for he there distinguishes between the past and what happened subsequently, since he states that at the present time he knows that he was rapt "fourteen years ago," and that at the present time he knows not "whether he was in the body or out of the body."
+But this also is contrary to the Apostle's words, for he there distinguishes between the past and what happened subsequently, since he states that at the present time he knows that he was rapt
+"fourteen years ago," and that at the present time he knows not "whether he was in the body or out of the body."
 
 Consequently we must assert that both before and after he ignored whether his soul were separated from his body. Wherefore Augustine (Gen. ad lit. xii, 5), after discussing the question at length, concludes: "Perhaps then we must infer that he ignored whether, when he was rapt to the third heaven, his soul was in his body (in the same way as the soul is in the body, when we speak of a living body either of a waking or of a sleeping man, or of one that is withdrawn from his bodily senses during ecstasy), or whether his soul went out of his body altogether, so that his body lay dead."
 
@@ -24285,7 +24814,8 @@ Reply Obj. 3: Paul's vision, while he was in rapture, was like the vision of the
 
 QUESTION 176
 
-OF THE GRACE OF TONGUES (In Two Articles)
+OF THE GRACE OF TONGUES
+(In Two Articles)
 
 We must now consider those gratuitous graces that pertain to speech, and (1) the grace of tongues; (2) the grace of the word of wisdom and knowledge. Under the first head there are two points of inquiry:
 
@@ -24295,7 +24825,8 @@ We must now consider those gratuitous graces that pertain to speech, and (1) the
 
 FIRST ARTICLE [II-II, Q. 176, Art. 1]
 
-Whether Those Who Received the Gift of Tongues Spoke in Every Language?
+Whether Those Who Received the Gift of Tongues Spoke in Every
+Language?
 
 Objection 1: It seems that those who received the gift of tongues did not speak in every language. For that which is granted to certain persons by the divine power is the best of its kind: thus our Lord turned the water into good wine, as stated in John 2:10. Now those who had the gift of tongues spoke better in their own language; since a gloss on Heb. 1, says that "it is not surprising that the epistle to the Hebrews is more graceful in style than the other epistles, since it is natural for a man to have more command over his own than over a strange language. For the Apostle wrote the other epistles in a foreign, namely the Greek, idiom; whereas he wrote this in the Hebrew tongue." Therefore the apostles did not receive the knowledge of all languages by a gratuitous grace.
 
@@ -24345,7 +24876,8 @@ Reply Obj. 4: The interpretation of speeches is reducible to the gift of prophec
 
 QUESTION 177
 
-OF THE GRATUITOUS GRACE CONSISTING IN WORDS (In Two Articles)
+OF THE GRATUITOUS GRACE CONSISTING IN WORDS
+(In Two Articles)
 
 We must now consider the gratuitous grace that attaches to words; of which the Apostle says (1 Cor. 12:8): "To one . . . by the Spirit is given the word of wisdom, and to another the word of knowledge." Under this head there are two points of inquiry:
 
@@ -24358,7 +24890,8 @@ FIRST ARTICLE [II-II, Q. 177, Art. 1]
 
 Whether Any Gratuitous Grace Attaches to Words?
 
-Objection 1: It would seem that a gratuitous grace does not attach to words. For grace is given for that which surpasses the faculty of nature. But natural reason has devised the art of rhetoric whereby a man is able to speak so as to teach, please, and persuade, as Augustine says (De Doctr. Christ. iv, 12). Now this belongs to the grace of words. Therefore it would seem that the grace of words is not a gratuitous grace.
+Objection 1: It would seem that a gratuitous grace does not attach to words. For grace is given for that which surpasses the faculty of nature. But natural reason has devised the art of rhetoric whereby a man is able to speak so as to teach, please, and persuade, as
+Augustine says (De Doctr. Christ. iv, 12). Now this belongs to the grace of words. Therefore it would seem that the grace of words is not a gratuitous grace.
 
 Obj. 2: Further, all grace pertains to the kingdom of God. But the Apostle says (1 Cor. 4:20): "The kingdom of God is not in speech, but in power." Therefore there is no gratuitous grace connected with words.
 
@@ -24406,7 +24939,8 @@ Reply Obj. 3: The recipients of a divinely conferred grace administer it in diff
 
 QUESTION 178
 
-OF THE GRACE OF MIRACLES (In Two Articles)
+OF THE GRACE OF MIRACLES
+(In Two Articles)
 
 We must next consider the grace of miracles, under which head there are two points of inquiry:
 
@@ -24425,7 +24959,8 @@ And when it had touched the bones of Eliseus, the man came to life, and stood up
 Obj. 2: Further, the gratuitous graces are from the Holy Ghost, according to 1 Cor. 12:4, "There are diversities of graces, but the same Spirit." Now the working of miracles is effected even by the unclean spirit, according to Matt. 24:24, "There shall arise false Christs and false prophets, and shall show great signs and wonders."
 Therefore it would seem that the working of miracles does not belong to a gratuitous grace.
 
-Obj. 3: Further, miracles are divided into "signs," "wonders" or "portents," and "virtues." [*Cf. 2 Thess. 2:9, where the Douay version renders _virtus_ by "power." The use of the word "virtue" in the sense of a miracle is now obsolete, and the generic term "miracle" is elsewhere used in its stead: Cf. 1 Cor. 12:10, 28; Heb. 2:4; Acts 2:22]. Therefore it is unreasonable to reckon the "working of miracles" a gratuitous grace, any more than the "working of signs" and "wonders."
+Obj. 3: Further, miracles are divided into "signs," "wonders" or "portents," and "virtues." [*Cf. 2 Thess. 2:9, where the Douay version renders _virtus_ by "power." The use of the word "virtue" in the sense of a miracle is now obsolete, and the generic term
+"miracle" is elsewhere used in its stead: Cf. 1 Cor. 12:10, 28; Heb. 2:4; Acts 2:22]. Therefore it is unreasonable to reckon the "working of miracles" a gratuitous grace, any more than the "working of signs" and "wonders."
 
 Obj. 4: Further, the miraculous restoring to health is done by the power of God. Therefore the grace of healing should not be distinguished from the working of miracles.
 
@@ -24440,7 +24975,8 @@ Reply Obj. 1: Just as prophecy extends to whatever can be known supernaturally, 
 
 Reply Obj. 2: Our Lord is speaking there of the miracles to be wrought at the time of Antichrist, of which the Apostle says (2 Thess. 2:9) that the coming of Antichrist will be "according to the working of Satan, in all power, and signs, and lying wonders." To quote the words of Augustine (De Civ. Dei xx, 19), "it is a matter of debate whether they are called signs and lying wonders, because he will deceive the senses of mortals by imaginary visions, in that he will seem to do what he does not, or because, though they be real wonders, they will seduce into falsehood them that believe." They are said to be real, because the things themselves will be real, just as Pharaoh's magicians made real frogs and real serpents; but they will not be real miracles, because they will be done by the power of natural causes, as stated in the First Part (Q. 114, A. 4); whereas the working of miracles which is ascribed to a gratuitous grace, is done by God's power for man's profit.
 
-Reply Obj. 3: Two things may be considered in miracles. One is that which is done: this is something surpassing the faculty of nature, and in this respect miracles are called "virtues." The other thing is the purpose for which miracles are wrought, namely the manifestation of something supernatural, and in this respect they are commonly called "signs": but on account of some excellence they receive the name of "wonder" or "prodigy," as showing something from afar (_procul_).
+Reply Obj. 3: Two things may be considered in miracles. One is that which is done: this is something surpassing the faculty of nature, and in this respect miracles are called "virtues." The other thing is the purpose for which miracles are wrought, namely the manifestation of something supernatural, and in this respect they are commonly called "signs": but on account of some excellence they receive the name of "wonder" or "prodigy," as showing something from afar
+(_procul_).
 
 Reply Obj. 4: The "grace of healing" is mentioned separately, because by its means a benefit, namely bodily health, is conferred on man in addition to the common benefit bestowed in all miracles, namely the bringing of men to the knowledge of God.
 
@@ -24482,7 +25018,8 @@ Reply Obj. 4: As Augustine says (QQ. lxxxiii, qu. 79), "the reason why these are
 
 QUESTION 179
 
-OF THE DIVISION OF LIFE INTO ACTIVE AND CONTEMPLATIVE (In Two Articles)
+OF THE DIVISION OF LIFE INTO ACTIVE AND CONTEMPLATIVE
+(In Two Articles)
 
 We must next consider active and contemplative life. This consideration will be fourfold: (1) Of the division of life into active and contemplative; (2) Of the contemplative life; (3) Of the active life; (4) Of the comparison between the active and the contemplative life.
 
@@ -24541,7 +25078,8 @@ Those human occupations that are directed to the consideration of truth belong t
 
 QUESTION 180
 
-OF THE CONTEMPLATIVE LIFE (In Eight Articles)
+OF THE CONTEMPLATIVE LIFE
+(In Eight Articles)
 
 We must now consider the contemplative life, under which head there are eight points of inquiry:
 
@@ -24598,7 +25136,8 @@ Obj. 3: Further, Gregory says (Hom. xiv in Ezech.) that "the contemplative life 
 
 _On the contrary,_ The moral virtues are directed to external actions. Now Gregory says (Moral. vi [*Hom. xiv in Ezech.; Cf. A. 1, Obj. 3]) that it belongs to the contemplative life "to rest from external action." Therefore the moral virtues do not pertain to the contemplative life.
 
-_I answer that,_ A thing may belong to the contemplative life in two ways, essentially or dispositively. The moral virtues do not belong to the contemplative life essentially, because the end of the contemplative life is the consideration of truth: and as the Philosopher states (Ethic. ii, 4), "knowledge," which pertains to the consideration of truth, "has little influence on the moral virtues": wherefore he declares (Ethic. x, 8) that the moral virtues pertain to active but not to contemplative happiness.
+_I answer that,_ A thing may belong to the contemplative life in two ways, essentially or dispositively. The moral virtues do not belong to the contemplative life essentially, because the end of the contemplative life is the consideration of truth: and as the
+Philosopher states (Ethic. ii, 4), "knowledge," which pertains to the consideration of truth, "has little influence on the moral virtues": wherefore he declares (Ethic. x, 8) that the moral virtues pertain to active but not to contemplative happiness.
 
 On the other hand, the moral virtues belong to the contemplative life dispositively. For the act of contemplation, wherein the contemplative life essentially consists, is hindered both by the impetuosity of the passions which withdraw the soul's intention from intelligible to sensible things, and by outward disturbances. Now the moral virtues curb the impetuosity of the passions, and quell the disturbance of outward occupations. Hence moral virtues belong dispositively to the contemplative life.
 
@@ -24634,8 +25173,11 @@ _On the contrary,_ Life signifies here the operation on which a man is chiefly i
 _I answer that,_ We are now speaking of the contemplative life as applicable to man. Now according to Dionysius (Div. Nom. vii) between man and angel there is this difference, that an angel perceives the truth by simple apprehension, whereas man arrives at the perception of a simple truth by a process from several premises. Accordingly, then, the contemplative life has one act wherein it is finally completed, namely the contemplation of truth, and from this act it derives its unity. Yet it has many acts whereby it arrives at this final act. Some of these pertain to the reception of principles, from which it proceeds to the contemplation of truth; others are concerned with deducing from the principles, the truth, the knowledge of which is sought; and the last and crowning act is the contemplation itself of the truth.
 
 Reply Obj. 1: According to Richard of St. Victor "cogitation" would seem to regard the consideration of the many things from which a person intends to gather one simple truth. Hence cogitation may comprise not only the perceptions of the senses in taking cognizance of certain effects, but also the imaginations. And again the reason's discussion of the various signs or of anything that conduces to the truth in view: although, according to Augustine (De Trin. xiv, 7), cogitation may signify any actual operation of the intellect.
-"Meditation" would seem to be the process of reason from certain principles that lead to the contemplation of some truth: and "consideration" has the same meaning, according to Bernard (De Consid. ii, 2), although, according to the Philosopher (De Anima ii, 1), every operation of the intellect may be called "consideration."
-But "contemplation" regards the simple act of gazing on the truth; wherefore Richard says again (De Grat. Contempl. i, 4) that "contemplation is the soul's clear and free dwelling upon the object of its gaze; meditation is the survey of the mind while occupied in searching for the truth: and cogitation is the mind's glance which is prone to wander."
+"Meditation" would seem to be the process of reason from certain principles that lead to the contemplation of some truth: and
+"consideration" has the same meaning, according to Bernard (De
+Consid. ii, 2), although, according to the Philosopher (De Anima ii, 1), every operation of the intellect may be called "consideration."
+But "contemplation" regards the simple act of gazing on the truth; wherefore Richard says again (De Grat. Contempl. i, 4) that
+"contemplation is the soul's clear and free dwelling upon the object of its gaze; meditation is the survey of the mind while occupied in searching for the truth: and cogitation is the mind's glance which is prone to wander."
 
 Reply Obj. 2: According to a gloss [*Cf. De Trin. xv, 8] of Augustine on this passage, "beholding" (_speculatio_) denotes "seeing in a mirror (_speculo_), not from a watch-tower (_specula_)." Now to see a thing in a mirror is to see a cause in its effect wherein its likeness is reflected. Hence "beholding" would seem to be reducible to meditation.
 
@@ -24702,7 +25244,8 @@ SIXTH ARTICLE [II-II, Q. 180, Art. 6]
 
 Whether the Operation of Contemplation Is Fittingly Divided into a Threefold Movement, Circular, Straight and Oblique?
 
-Objection 1: It would seem that the operation of contemplation is unfittingly divided into a threefold movement, "circular," "straight," and "oblique" (Div. Nom. iv). For contemplation pertains exclusively to rest, according to Wis. 8:16, "When I go into my house, I shall repose myself with her." Now movement is opposed to rest. Therefore the operations of the contemplative life should not be described as movements.
+Objection 1: It would seem that the operation of contemplation is unfittingly divided into a threefold movement, "circular,"
+"straight," and "oblique" (Div. Nom. iv). For contemplation pertains exclusively to rest, according to Wis. 8:16, "When I go into my house, I shall repose myself with her." Now movement is opposed to rest. Therefore the operations of the contemplative life should not be described as movements.
 
 Obj. 2: Further, the action of the contemplative life pertains to the intellect, whereby man is like the angels. Now Dionysius describes these movements as being different in the angels from what they are in the soul. For he says (Div. Nom. iv) that the "circular" movement in the angel is "according to his enlightenment by the beautiful and the good." On the other hand, he assigns the circular movement of the soul to several things: the first of which is the "withdrawal of the soul into itself from externals"; the second is "a certain concentration of its powers, whereby it is rendered free of error and of outward occupation"; and the third is "union with those things that are above it." Again, he describes differently their respective straight movements. For he says that the straight movement of the angel is that by which he proceeds to the care of those things that are beneath him. On the other hand, he describes the straight movement of the soul as being twofold: first, "its progress towards things that are near it"; secondly, "its uplifting from external things to simple contemplation." Further, he assigns a different oblique movement to each. For he assigns the oblique movement of the angels to the fact that "while providing for those who have less they remain unchanged in relation to God": whereas he assigns the oblique movement of the soul to the fact that "the soul is enlightened in Divine knowledge by reasoning and discoursing." Therefore it would seem that the operations of contemplation are unfittingly assigned according to the ways mentioned above.
 
@@ -24757,7 +25300,8 @@ Wherefore Gregory say (Hom. xiv in Ezech.): "When God is once known by desire an
 Reply Obj. 3: The contemplation of God in this life is imperfect in comparison with the contemplation in heaven; and in like manner the delight of the wayfarer's contemplation is imperfect as compared with the delight of contemplation in heaven, of which it is written (Ps. 35:9): "Thou shalt make them drink of the torrent of Thy pleasure."
 Yet, though the contemplation of Divine things which is to be had by wayfarers is imperfect, it is more delightful than all other contemplation however perfect, on account of the excellence of that which is contemplated. Hence the Philosopher says (De Part. Animal. i, 5): "We may happen to have our own little theories about those sublime beings and godlike substances, and though we grasp them but feebly, nevertheless so elevating is the knowledge that they give us more delight than any of those things that are round about us": and Gregory says in the same sense (Hom. xiv in Ezech.): "The contemplative life is sweetness exceedingly lovable; for it carries the soul away above itself, it opens heaven and discovers the spiritual world to the eyes of the mind."
 
-Reply Obj. 4: After contemplation Jacob halted with one foot, "because we need to grow weak in the love of the world ere we wax strong in the love of God," as Gregory says (Hom. xiv in Ezech.).
+Reply Obj. 4: After contemplation Jacob halted with one foot,
+"because we need to grow weak in the love of the world ere we wax strong in the love of God," as Gregory says (Hom. xiv in Ezech.).
 "Thus when we have known the sweetness of God, we have one foot sound while the other halts; since every one who halts on one foot leans only on that foot which is sound." _______________________
 
 EIGHTH ARTICLE [II-II, Q. 180, Art. 8]
@@ -24766,7 +25310,8 @@ Whether the Contemplative Life Is Continuous?
 
 Objection 1: It would seem that the contemplative life is not continuous. For the contemplative life consists essentially in things pertaining to the intellect. Now all the intellectual perfections of this life will be made void, according to 1 Cor. 13:8, "Whether prophecies shall be made void, or tongues shall cease, or knowledge shall be destroyed." Therefore the contemplative life is made void.
 
-Obj. 2: Further, a man tastes the sweetness of contemplation by snatches and for a short time only: wherefore Augustine says (Confess. x, 40), "Thou admittest me to a most unwonted affection in my inmost soul, to a strange sweetness . . . yet through my grievous weight I sink down again." Again, Gregory commenting on the words of Job 4:15, "When a spirit passed before me," says (Moral. v, 33): "The mind does not remain long at rest in the sweetness of inward contemplation, for it is recalled to itself and beaten back by the very immensity of the light." Therefore the contemplative life is not continuous.
+Obj. 2: Further, a man tastes the sweetness of contemplation by snatches and for a short time only: wherefore Augustine says
+(Confess. x, 40), "Thou admittest me to a most unwonted affection in my inmost soul, to a strange sweetness . . . yet through my grievous weight I sink down again." Again, Gregory commenting on the words of Job 4:15, "When a spirit passed before me," says (Moral. v, 33): "The mind does not remain long at rest in the sweetness of inward contemplation, for it is recalled to itself and beaten back by the very immensity of the light." Therefore the contemplative life is not continuous.
 
 Obj. 3: Further, that which is not connatural to man cannot be continuous. Now the contemplative life, according to the Philosopher (Ethic. x, 7), "is better than the life which is according to man."
 Therefore seemingly the contemplative life is not continuous.
@@ -24783,7 +25328,8 @@ Reply Obj. 3: The Philosopher declares the contemplative life to be above man, b
 
 QUESTION 181
 
-OF THE ACTIVE LIFE (In Four Articles)
+OF THE ACTIVE LIFE
+(In Four Articles)
 
 We must now consider the active life, under which head there are four points of inquiry:
 
@@ -24812,7 +25358,8 @@ _On the contrary,_ Isidore says (De Summo Bono iii, 15): "In the active life all
 
 _I answer that,_ As stated above (Q. 179, A. 1) the active and the contemplative life differ according to the different occupations of men intent on different ends: one of which occupations is the consideration of the truth; and this is the end of the contemplative life, while the other is external work to which the active life is directed.
 
-Now it is evident that the moral virtues are directed chiefly, not to the contemplation of truth but to operation. Wherefore the Philosopher says (Ethic. ii, 4) that "for virtue knowledge is of little or no avail." Hence it is clear that the moral virtues belong essentially to the active life; for which reason the Philosopher (Ethic. x, 8) subordinates the moral virtues to active happiness.
+Now it is evident that the moral virtues are directed chiefly, not to the contemplation of truth but to operation. Wherefore the
+Philosopher says (Ethic. ii, 4) that "for virtue knowledge is of little or no avail." Hence it is clear that the moral virtues belong essentially to the active life; for which reason the Philosopher (Ethic. x, 8) subordinates the moral virtues to active happiness.
 
 Reply Obj. 1: The chief of the moral virtues is justice by which one man is directed in his relations towards another, as the Philosopher proves (Ethic. v, 1). Hence the active life is described with reference to our relations with other people, because it consists in these things, not exclusively, but principally.
 
@@ -24898,7 +25445,8 @@ Reply Obj. 3: That the durability of the active life in the present state surpas
 
 QUESTION 182
 
-OF THE ACTIVE LIFE IN COMPARISON WITH THE CONTEMPLATIVE LIFE (In Four Articles)
+OF THE ACTIVE LIFE IN COMPARISON WITH THE CONTEMPLATIVE LIFE
+(In Four Articles)
 
 We must now consider the active life in comparison with the contemplative life, under which head there are four points of inquiry:
 
@@ -25006,11 +25554,13 @@ From this it is also evident that the active precedes the contemplative life, as
 Reply Obj. 2: Progress from the active to the contemplative life is according to the order of generation; whereas the return from the contemplative life to the active is according to the order of direction, in so far as the active life is directed by the contemplative. Even thus habit is acquired by acts, and by the acquired habit one acts yet more perfectly, as stated in _Ethic._ ii,
 7.
 
-Reply Obj. 3: He that is prone to yield to his passions on account of his impulse to action is simply more apt for the active life by reason of his restless spirit. Hence Gregory says (Moral. vi, 37) that "there be some so restless that when they are free from labor they labor all the more, because the more leisure they have for thought, the worse interior turmoil they have to bear." Others, on the contrary, have the mind naturally pure and restful, so that they are apt for contemplation, and if they were to apply themselves wholly to action, this would be detrimental to them. Wherefore Gregory says (Moral. vi, 37) that "some are so slothful of mind that if they chance to have any hard work to do they give way at the very outset." Yet, as he adds further on, "often . . . love stimulates slothful souls to work, and fear restrains souls that are disturbed in contemplation." Consequently those who are more adapted to the active life can prepare themselves for the contemplative by the practice of the active life; while none the less, those who are more adapted to the contemplative life can take upon themselves the works of the active life, so as to become yet more apt for contemplation. _______________________
+Reply Obj. 3: He that is prone to yield to his passions on account of his impulse to action is simply more apt for the active life by reason of his restless spirit. Hence Gregory says (Moral. vi, 37) that "there be some so restless that when they are free from labor they labor all the more, because the more leisure they have for thought, the worse interior turmoil they have to bear." Others, on the contrary, have the mind naturally pure and restful, so that they are apt for contemplation, and if they were to apply themselves wholly to action, this would be detrimental to them. Wherefore
+Gregory says (Moral. vi, 37) that "some are so slothful of mind that if they chance to have any hard work to do they give way at the very outset." Yet, as he adds further on, "often . . . love stimulates slothful souls to work, and fear restrains souls that are disturbed in contemplation." Consequently those who are more adapted to the active life can prepare themselves for the contemplative by the practice of the active life; while none the less, those who are more adapted to the contemplative life can take upon themselves the works of the active life, so as to become yet more apt for contemplation. _______________________
 
 TREATISE ON THE STATES OF LIFE (QQ. 183-189) _______________________
 
-OF MAN'S VARIOUS DUTIES AND STATES IN GENERAL (In Four Articles)
+OF MAN'S VARIOUS DUTIES AND STATES IN GENERAL
+(In Four Articles)
 
 We must next consider man's various states and duties. We shall consider (1) man's duties and states in general; (2) the state of the perfect in particular.
 
@@ -25099,7 +25649,8 @@ FOURTH ARTICLE [II-II, Q. 183, Art. 4]
 
 Whether the Difference of States Applies to Those Who Are Beginning, Progressing, or Perfect?
 
-Objection 1: It would seem that the difference of states does not apply to those who are beginning, progressing, or perfect. For "diverse genera have diverse species and differences" [*Aristotle, Categ. ii]. Now this difference of beginning, progress, and perfection is applied to the degrees of charity, as stated above (Q. 24, A. 9), where we were treating of charity. Therefore it would seem that the differences of states should not be assigned in this manner.
+Objection 1: It would seem that the difference of states does not apply to those who are beginning, progressing, or perfect. For
+"diverse genera have diverse species and differences" [*Aristotle, Categ. ii]. Now this difference of beginning, progress, and perfection is applied to the degrees of charity, as stated above (Q. 24, A. 9), where we were treating of charity. Therefore it would seem that the differences of states should not be assigned in this manner.
 
 Obj. 2: Further, as stated above (A. 1), state regards a condition of servitude or freedom, which apparently has no connection with the aforesaid difference of beginning, progress, and perfection.
 Therefore it is unfitting to divide state in this way.
@@ -25120,7 +25671,8 @@ Reply Obj. 3: As already observed (A. 3, ad 3), nothing hinders grade and state 
 
 QUESTION 184
 
-OF THE STATE OF PERFECTION IN GENERAL (In Eight Articles)
+OF THE STATE OF PERFECTION IN GENERAL
+(In Eight Articles)
 
 We must now consider those things that pertain to the state of perfection whereto the other states are directed. For the consideration of offices in relation to other acts belongs to the legislator; and in relation to the sacred ministry it comes under the consideration of orders of which we shall treat in the Third Part [*Suppl., Q. 34].
 
@@ -25162,7 +25714,8 @@ Reply Obj. 1: The perfection of the human senses would seem to consist chiefly i
 
 Reply Obj. 2: A man may be said to be perfect in two ways. First, simply: and this perfection regards that which belongs to a thing's nature, for instance an animal may be said to be perfect when it lacks nothing in the disposition of its members and in such things as are necessary for an animal's life. Secondly, a thing is said to be perfect relatively: and this perfection regards something connected with the thing externally, such as whiteness or blackness or something of the kind. Now the Christian life consists chiefly in charity whereby the soul is united to God; wherefore it is written (1 John 3:14): "He that loveth not abideth in death." Hence the perfection of the Christian life consists simply in charity, but in the other virtues relatively. And since that which is simply, is paramount and greatest in comparison with other things, it follows that the perfection of charity is paramount in relation to the perfection that regards the other virtues.
 
-Reply Obj. 3: Patience is stated to have a perfect work in relation to charity, in so far as it is an effect of the abundance of charity that a man bears hardships patiently, according to Rom. 8:35, "Who . . . shall separate us from the love of Christ? Shall tribulation? Or distress?" etc. _______________________
+Reply Obj. 3: Patience is stated to have a perfect work in relation to charity, in so far as it is an effect of the abundance of charity that a man bears hardships patiently, according to Rom. 8:35,
+"Who . . . shall separate us from the love of Christ? Shall tribulation? Or distress?" etc. _______________________
 
 SECOND ARTICLE [II-II, Q. 184, Art. 2]
 
@@ -25178,7 +25731,8 @@ Obj. 3: Further, the perfection of the Christian life, as stated (A. 1), relates
 _On the contrary,_ The Divine law does not prescribe the impossible.
 Yet it prescribes perfection according to Matt. 5:48, "Be you . . . perfect, as also your heavenly Father is perfect." Therefore seemingly one can be perfect in this life.
 
-_I answer that,_ As stated above (A. 1), the perfection of the Christian life consists in charity. Now perfection implies a certain universality because according to _Phys._ iii, 6, "the perfect is that which lacks nothing." Hence we may consider a threefold perfection. One is absolute, and answers to a totality not only on the part of the lover, but also on the part of the object loved, so that God be loved as much as He is lovable. Such perfection as this is not possible to any creature, but is competent to God alone, in Whom good is wholly and essentially.
+_I answer that,_ As stated above (A. 1), the perfection of the
+Christian life consists in charity. Now perfection implies a certain universality because according to _Phys._ iii, 6, "the perfect is that which lacks nothing." Hence we may consider a threefold perfection. One is absolute, and answers to a totality not only on the part of the lover, but also on the part of the object loved, so that God be loved as much as He is lovable. Such perfection as this is not possible to any creature, but is competent to God alone, in Whom good is wholly and essentially.
 
 Another perfection answers to an absolute totality on the part of the lover, so that the affective faculty always actually tends to God as much as it possibly can; and such perfection as this is not possible so long as we are on the way, but we shall have it in heaven.
 
@@ -25187,7 +25741,8 @@ Secondly, by the removal from man's affections not only of whatever is contrary 
 
 Reply Obj. 1: The Apostle is speaking there of heavenly perfection which is not possible to those who are on the way.
 
-Reply Obj. 2: Those who are perfect in this life are said to "offend in many things" with regard to venial sins, which result from the weakness of the present life: and in this respect they have an "imperfect being" in comparison with the perfection of heaven.
+Reply Obj. 2: Those who are perfect in this life are said to "offend in many things" with regard to venial sins, which result from the weakness of the present life: and in this respect they have an
+"imperfect being" in comparison with the perfection of heaven.
 
 Reply Obj. 3: As the conditions of the present life do not allow of a man always tending actually to God, so neither does it allow of his tending actually to each individual neighbor; but it suffices for him to tend to all in common and collectively, and to each individual habitually and according to the preparedness of his mind. Now in the love of our neighbor, as in the love of God we may observe a twofold perfection: one without which charity is impossible, and consisting in one's having in one's affections nothing that is contrary to the love of one's neighbor; and another without which it is possible to have charity. The latter perfection may be considered in three ways.
 First, as to the extent of love, through a man loving not only his friends and acquaintances but also strangers and even his enemies, for as Augustine says (Enchiridion lxxiii) this is a mark of the perfect children of God. Secondly, as to the intensity of love, which is shown by the things which man despises for his neighbor's sake, through his despising not only external goods for the sake of his neighbor, but also bodily hardships and even death, according to John 15:13, "Greater love than this no man hath, that a man lay down his life for his friends." Thirdly, as to the effect of love, so that a man will surrender not only temporal but also spiritual goods and even himself, for his neighbor's sake, according to the words of the Apostle (2 Cor. 12:15), "But I most gladly will spend and be spent myself for your souls." _______________________
@@ -25196,7 +25751,8 @@ THIRD ARTICLE [II-II, Q. 184, Art. 3]
 
 Whether, in This Life, Perfection Consists in the Observance of the Commandments or of the Counsels?
 
-Objection 1: It would seem that, in this life, perfection consists in the observance not of the commandments but of the counsels. For our Lord said (Matt. 19:21): "If thou wilt be perfect, go sell all [Vulg.: 'what'] thou hast, and give to the poor . . . and come, follow Me." Now this is a counsel. Therefore perfection regards the counsels and not the precepts.
+Objection 1: It would seem that, in this life, perfection consists in the observance not of the commandments but of the counsels. For our Lord said (Matt. 19:21): "If thou wilt be perfect, go sell all
+[Vulg.: 'what'] thou hast, and give to the poor . . . and come, follow Me." Now this is a counsel. Therefore perfection regards the counsels and not the precepts.
 
 Obj. 2: Further, all are bound to the observance of the commandments, since this is necessary for salvation. Therefore, if the perfection of the Christian life consists in observing the commandments, it follows that perfection is necessary for salvation, and that all are bound thereto; and this is evidently false.
 
@@ -25205,13 +25761,15 @@ Joan. Tract. ix). But the beginning of charity cannot precede the observance of 
 
 _On the contrary,_ It is written (Deut. 6:5): "Thou shalt love the Lord thy God with thy whole heart," and (Lev. 19:18): "Thou shalt love thy neighbor [Vulg.: 'friend'] as thyself"; and these are the commandments of which our Lord said (Matt. 22:40): "On these two commandments dependeth the whole law and the prophets." Now the perfection of charity, in respect of which the Christian life is said to be perfect, consists in our loving God with our whole heart, and our neighbor as ourselves. Therefore it would seem that perfection consists in the observance of the precepts.
 
-_I answer that,_ Perfection is said to consist in a thing in two ways: in one way, primarily and essentially; in another, secondarily and accidentally. Primarily and essentially the perfection of the Christian life consists in charity, principally as to the love of God, secondarily as to the love of our neighbor, both of which are the matter of the chief commandments of the Divine law, as stated above. Now the love of God and of our neighbor is not commanded according to a measure, so that what is in excess of the measure be a matter of counsel. This is evident from the very form of the commandment, pointing, as it does, to perfection--for instance in the words, "Thou shalt love the Lord thy God with thy whole heart": since "the whole" is the same as "the perfect," according to the Philosopher (Phys. iii, 6), and in the words, "Thou shalt love thy neighbor as thyself," since every one loves himself most. The reason of this is that "the end of the commandment is charity," according to the Apostle (1 Tim. 1:5); and the end is not subject to a measure, but only such things as are directed to the end, as the Philosopher observes (Polit. i, 3); thus a physician does not measure the amount of his healing, but how much medicine or diet he shall employ for the purpose of healing. Consequently it is evident that perfection consists essentially in the observance of the commandments; wherefore Augustine says (De Perf. Justit. viii): "Why then should not this perfection be prescribed to man, although no man has it in this life?"
+_I answer that,_ Perfection is said to consist in a thing in two ways: in one way, primarily and essentially; in another, secondarily and accidentally. Primarily and essentially the perfection of the Christian life consists in charity, principally as to the love of God, secondarily as to the love of our neighbor, both of which are the matter of the chief commandments of the Divine law, as stated above. Now the love of God and of our neighbor is not commanded according to a measure, so that what is in excess of the measure be a matter of counsel. This is evident from the very form of the commandment, pointing, as it does, to perfection--for instance in the words, "Thou shalt love the Lord thy God with thy whole heart": since "the whole" is the same as "the perfect," according to the
+Philosopher (Phys. iii, 6), and in the words, "Thou shalt love thy neighbor as thyself," since every one loves himself most. The reason of this is that "the end of the commandment is charity," according to the Apostle (1 Tim. 1:5); and the end is not subject to a measure, but only such things as are directed to the end, as the Philosopher observes (Polit. i, 3); thus a physician does not measure the amount of his healing, but how much medicine or diet he shall employ for the purpose of healing. Consequently it is evident that perfection consists essentially in the observance of the commandments; wherefore Augustine says (De Perf. Justit. viii): "Why then should not this perfection be prescribed to man, although no man has it in this life?"
 
 Secondarily and instrumentally, however, perfection consists in the observance of the counsels, all of which, like the commandments, are directed to charity; yet not in the same way. For the commandments, other than the precepts of charity, are directed to the removal of things contrary to charity, with which, namely, charity is incompatible, whereas the counsels are directed to the removal of things that hinder the act of charity, and yet are not contrary to charity, such as marriage, the occupation of worldly business, and so forth. Hence Augustine says (Enchiridion cxxi): "Whatever things God commands, for instance, 'Thou shalt not commit adultery,' and whatever are not commanded, yet suggested by a special counsel, for instance, 'It is good for a man not to touch a woman,' are then done aright when they are referred to the love of God, and of our neighbor for God's sake, both in this world and in the world to come." Hence it is that in the Conferences of the Fathers (Coll. i, cap. vii) the abbot Moses says: "Fastings, watchings, meditating on the Scriptures, penury and loss of all one's wealth, these are not perfection but means to perfection, since not in them does the school of perfection find its end, but through them it achieves its end," and he had already said that "we endeavor to ascend by these steps to the perfection of charity."
 
 Reply Obj. 1: In this saying of our Lord something is indicated as being the way to perfection by the words, "Go, sell all thou hast, and give to the poor"; and something else is added wherein perfection consists, when He said, "And follow Me." Hence Jerome in his commentary on Matt. 19:27, says that "since it is not enough merely to leave, Peter added that which is perfect: 'And have followed Thee'"; and Ambrose, commenting on Luke 5:27, "Follow Me," says: "He commands him to follow, not with steps of the body, but with devotion of the soul, which is the effect of charity." Wherefore it is evident from the very way of speaking that the counsels are means of attaining to perfection, since it is thus expressed: "If thou wilt be perfect, go, sell," etc., as though He said: "By so doing thou shalt accomplish this end."
 
-Reply Obj. 2: As Augustine says (De Perf. Justit. viii) "the perfection of charity is prescribed to man in this life, because one runs not right unless one knows whither to run. And how shall we know this if no commandment declares it to us?" And since that which is a matter of precept can be fulfilled variously, one does not break a commandment through not fulfilling it in the best way, but it is enough to fulfil it in any way whatever. Now the perfection of Divine love is a matter of precept for all without exception, so that even the perfection of heaven is not excepted from this precept, as Augustine says (De Perf. Justit. viii [*Cf. De Spir. et Lit. XXXVI]), and one escapes transgressing the precept, in whatever measure one attains to the perfection of Divine love. The lowest degree of Divine love is to love nothing more than God, or contrary to God, or equally with God, and whoever fails from this degree of perfection nowise fulfils the precept. There is another degree of the Divine love, which cannot be fulfilled so long as we are on the way, as stated above (A. 2), and it is evident that to fail from this is not to be a transgressor of the precept; and in like manner one does not transgress the precept, if one does not attain to the intermediate degrees of perfection, provided one attain to the lowest.
+Reply Obj. 2: As Augustine says (De Perf. Justit. viii) "the perfection of charity is prescribed to man in this life, because one runs not right unless one knows whither to run. And how shall we know this if no commandment declares it to us?" And since that which is a matter of precept can be fulfilled variously, one does not break a commandment through not fulfilling it in the best way, but it is enough to fulfil it in any way whatever. Now the perfection of Divine love is a matter of precept for all without exception, so that even the perfection of heaven is not excepted from this precept, as
+Augustine says (De Perf. Justit. viii [*Cf. De Spir. et Lit. XXXVI]), and one escapes transgressing the precept, in whatever measure one attains to the perfection of Divine love. The lowest degree of Divine love is to love nothing more than God, or contrary to God, or equally with God, and whoever fails from this degree of perfection nowise fulfils the precept. There is another degree of the Divine love, which cannot be fulfilled so long as we are on the way, as stated above (A. 2), and it is evident that to fail from this is not to be a transgressor of the precept; and in like manner one does not transgress the precept, if one does not attain to the intermediate degrees of perfection, provided one attain to the lowest.
 
 Reply Obj. 3: Just as man has a certain perfection of his nature as soon as he is born, which perfection belongs to the very essence of his species, while there is another perfection which he acquires by growth, so again there is a perfection of charity which belongs to the very essence of charity, namely that man love God above all things, and love nothing contrary to God, while there is another perfection of charity even in this life, whereto a man attains by a kind of spiritual growth, for instance when a man refrains even from lawful things, in order more freely to give himself to the service of God. _______________________
 
@@ -25269,7 +25827,8 @@ SIXTH ARTICLE [II-II, Q. 184, Art. 6]
 
 Whether All Ecclesiastical Prelates Are in the State of Perfection?
 
-Objection 1: It would seem that all ecclesiastical prelates are in a state of perfection. For Jerome commenting on Titus 1:5, "Ordain . . . in every city," etc. says: "Formerly priest was the same as bishop," and afterwards he adds: "Just as priests know that by the custom of the Church they are subject to the one who is placed over them, so too, bishops should recognize that, by custom rather than by the very ordinance of our Lord, they are above the priests, and are together the rightful governors of the Church." Now bishops are in the state of perfection. Therefore those priests also are who have the cure of souls.
+Objection 1: It would seem that all ecclesiastical prelates are in a state of perfection. For Jerome commenting on Titus 1:5,
+"Ordain . . . in every city," etc. says: "Formerly priest was the same as bishop," and afterwards he adds: "Just as priests know that by the custom of the Church they are subject to the one who is placed over them, so too, bishops should recognize that, by custom rather than by the very ordinance of our Lord, they are above the priests, and are together the rightful governors of the Church." Now bishops are in the state of perfection. Therefore those priests also are who have the cure of souls.
 
 Obj. 2: Further, just as bishops together with their consecration receive the cure of souls, so also do parish priests and archdeacons, of whom a gloss on Acts 6:3, "Brethren, look ye out . . . seven men of good reputation," says: "The apostles decided here to appoint throughout the Church seven deacons, who were to be of a higher degree, and as it were the supports of that which is nearest to the altar." Therefore it would seem that these also are in the state of perfection.
 
@@ -25287,7 +25846,8 @@ Reply Obj. 1: We may speak of priest and bishop in two ways. First, with regard 
 
 But as regards the thing signified by these terms, there was always a difference between them, even at the time of the apostles. This is clear on the authority of Dionysius (Eccl. Hier. v), and of a gloss on Luke 10:1, "After these things the Lord appointed," etc. which says: "Just as the apostles were made bishops, so the seventy-two disciples were made priests of the second order." Subsequently, however, in order to avoid schism, it became necessary to distinguish even the terms, by calling the higher ones bishops and the lower ones priests. But to assert that priests nowise differ from bishops is reckoned by Augustine among heretical doctrines (De Heres. liii), where he says that the Arians maintained that "no distinction existed between a priest and a bishop."
 
-Reply Obj. 2: Bishops have the chief cure of the sheep of their diocese, while parish priests and archdeacons exercise an inferior ministry under the bishops. Hence a gloss on 1 Cor. 12:28, "to one, helps, to another, governments [*Vulg.: 'God hath set some in the church . . . helps, governments,' etc.]," says: "Helps, namely assistants to those who are in authority," as Titus was to the Apostle, or as archdeacons to the bishop; "governments, namely persons of lesser authority, such as priests who have to instruct the people": and Dionysius says (Eccl. Hier. v) that "just as we see the whole hierarchy culminating in Jesus, so each office culminates in its respective godlike hierarch or bishop." Also it is said (XVI, qu. i, can. Cunctis): "Priests and deacons must all take care not to do anything without their bishop's permission." Wherefore it is evident that they stand in relation to their bishop as wardens or mayors to the king; and for this reason, just as in earthly governments the king alone receives a solemn blessing, while others are appointed by simple commission, so too in the Church the episcopal cure is conferred with the solemnity of consecration, while the archdeacon or parish priest receives his cure by simple appointment; although they are consecrated by receiving orders before having a cure.
+Reply Obj. 2: Bishops have the chief cure of the sheep of their diocese, while parish priests and archdeacons exercise an inferior ministry under the bishops. Hence a gloss on 1 Cor. 12:28, "to one, helps, to another, governments [*Vulg.: 'God hath set some in the church . . . helps, governments,' etc.]," says: "Helps, namely assistants to those who are in authority," as Titus was to the
+Apostle, or as archdeacons to the bishop; "governments, namely persons of lesser authority, such as priests who have to instruct the people": and Dionysius says (Eccl. Hier. v) that "just as we see the whole hierarchy culminating in Jesus, so each office culminates in its respective godlike hierarch or bishop." Also it is said (XVI, qu. i, can. Cunctis): "Priests and deacons must all take care not to do anything without their bishop's permission." Wherefore it is evident that they stand in relation to their bishop as wardens or mayors to the king; and for this reason, just as in earthly governments the king alone receives a solemn blessing, while others are appointed by simple commission, so too in the Church the episcopal cure is conferred with the solemnity of consecration, while the archdeacon or parish priest receives his cure by simple appointment; although they are consecrated by receiving orders before having a cure.
 
 Reply Obj. 3: As parish priests and archdeacons have not the chief cure, but a certain ministry as committed to them by the bishop, so the pastoral office does not belong to them in chief, nor are they bound to lay down their life for the sheep, except in so far as they have a share in their cure. Hence we should say that they have an office pertaining to perfection rather than that they attain the state of perfection. _______________________
 
@@ -25298,7 +25858,8 @@ Whether the Religious State Is More Perfect Than That of Prelates?
 Objection 1: It would seem that the religious state is more perfect than that of prelates. For our Lord said (Matt. 19:21): "If thou wilt be perfect, go" and "sell" all [Vulg.: 'what'] "thou hast, and give to the poor"; and religious do this. But bishops are not bound to do so; for it is said (XII, qu. i, can. Episcopi de rebus): "Bishops, if they wish, may bequeath to their heirs their personal or acquired property, and whatever belongs to them personally." Therefore religious are in a more perfect state than bishops.
 
 Obj. 2: Further, perfection consists more especially in the love of God than in the love of our neighbor. Now the religious state is directly ordered to the love of God, wherefore it takes its name from "service and homage to God," as Dionysius says (Eccl. Hier. vi);
-[*Quoted above A. 5] whereas the bishop's state would seem to be ordered to the love of our neighbor, of whose cure he is the "warden," and from this he takes his name, as Augustine observes (De Civ. Dei. xix, 19). Therefore it would seem that the religious state is more perfect than that of bishops.
+[*Quoted above A. 5] whereas the bishop's state would seem to be ordered to the love of our neighbor, of whose cure he is the
+"warden," and from this he takes his name, as Augustine observes (De Civ. Dei. xix, 19). Therefore it would seem that the religious state is more perfect than that of bishops.
 
 Obj. 3: Further, the religious state is directed to the contemplative life, which is more excellent than the active life to which the episcopal state is directed. For Gregory says (Pastor. i, 7) that "Isaias wishing to be of profit to his neighbor by means of the active life desired the office of preaching, whereas Jeremias, who was fain to hold fast to the love of his Creator, exclaimed against being sent to preach." Therefore it would seem that the religious state is more perfect than the episcopal state.
 
@@ -25316,11 +25877,13 @@ Hence Gregory applies (Hom. v in Ezech.) the words of Ps. 144:7, "They shall pub
 
 EIGHTH ARTICLE [II-II, Q. 184, Art. 8]
 
-Whether Parish Priests and Archdeacons Are More Perfect Than Religious?
+Whether Parish Priests and Archdeacons Are More Perfect Than
+Religious?
 
 Objection 1: It would seem that also parish priests and archdeacons are more perfect than religious. For Chrysostom says in his Dialogue (De Sacerdot. vi): "Take for example a monk, such as Elias, if I may exaggerate somewhat, he is not to be compared with one who, cast among the people and compelled to carry the sins of many, remains firm and strong." A little further on he says: "If I were given the choice, where would I prefer to please, in the priestly office, or in the monastic solitude, without hesitation I should choose the former." Again in the same book (ch. 5) he says: "If you compare the toils of this project, namely of the monastic life, with a well-employed priesthood, you will find them as far distant from one another as a common citizen is from a king." Therefore it would seem that priests who have the cure of souls are more perfect than religious.
 
-Obj. 2: Further, Augustine says (ad Valerium, Ep. xxi): "Let thy religious prudence observe that in this life, and especially at these times, there is nothing so difficult, so onerous, so perilous as the office of bishop, priest, or deacon; while in God's sight there is no greater blessing, if one engage in the fight as ordered by our Commander-in-chief." Therefore religious are not more perfect than priests or deacons.
+Obj. 2: Further, Augustine says (ad Valerium, Ep. xxi): "Let thy religious prudence observe that in this life, and especially at these times, there is nothing so difficult, so onerous, so perilous as the office of bishop, priest, or deacon; while in God's sight there is no greater blessing, if one engage in the fight as ordered by our
+Commander-in-chief." Therefore religious are not more perfect than priests or deacons.
 
 Obj. 3: Further, Augustine says (Ep. lx, ad Aurel.): "It would be most regrettable, were we to exalt monks to such a disastrous degree of pride, and deem the clergy deserving of such a grievous insult," as to assert that "'a bad monk is a good clerk,' since sometimes even a good monk makes a bad clerk." And a little before this he says that "God's servants," i.e. monks, "must not be allowed to think that they may easily be chosen for something better," namely the clerical state, "if they should become worse thereby," namely by leaving the monastic state. Therefore it would seem that those who are in the clerical state are more perfect than religious.
 
@@ -25345,7 +25908,8 @@ This comparison, however, must be considered as regarding the genus of the deed;
 On the other hand, if we consider the difficulty of leading a good life in religion, and in the office of one having the cure of souls, in this way it is more difficult to lead a good life together with the exercise of the cure of souls, on account of outward dangers: although the religious life is more difficult as regards the genus of the deed, by reason of the strictness of religious observance. If, however, the religious is also without orders, as in the case of religious lay brethren, then it is evident that the pre-eminence of order excels in the point of dignity, since by holy orders a man is appointed to the most august ministry of serving Christ Himself in the sacrament of the altar. For this requires a greater inward holiness than that which is requisite for the religious state, since as Dionysius says (Eccl. Hier. vi) the monastic order must follow the priestly orders, and ascend to Divine things in imitation of them.
 Hence, other things being equal, a cleric who is in holy orders, sins more grievously if he do something contrary to holiness than a religious who is not in holy orders: although a religious who is not in orders is bound to regular observance to which persons in holy orders are not bound.
 
-Reply Obj. 1: We might answer briefly these quotations from Chrysostom by saying that he speaks not of a priest of lesser order who has the cure of souls, but of a bishop, who is called a high-priest; and this agrees with the purpose of that book wherein he consoles himself and Basil in that they were chosen to be bishops. We may, however, pass this over and reply that he speaks in view of the difficulty. For he had already said: "When the pilot is surrounded by the stormy sea and is able to bring the ship safely out of the tempest, then he deserves to be acknowledged by all as a perfect pilot"; and afterwards he concludes, as quoted, with regard to the monk, "who is not to be compared with one who, cast among the people . . . remains firm"; and he gives the reason why, because "both in the calm and in the storm he piloted himself to safety." This proves nothing more than that the state of one who has the cure of souls is fraught with more danger than the monastic state; and to keep oneself innocent in face of a greater peril is proof of greater virtue. on the other hand, it also indicates greatness of virtue if a man avoid dangers by entering religion; hence he does not say that "he would prefer the priestly office to the monastic solitude," but that "he would rather please" in the former than in the latter, since this is a proof of greater virtue.
+Reply Obj. 1: We might answer briefly these quotations from
+Chrysostom by saying that he speaks not of a priest of lesser order who has the cure of souls, but of a bishop, who is called a high-priest; and this agrees with the purpose of that book wherein he consoles himself and Basil in that they were chosen to be bishops. We may, however, pass this over and reply that he speaks in view of the difficulty. For he had already said: "When the pilot is surrounded by the stormy sea and is able to bring the ship safely out of the tempest, then he deserves to be acknowledged by all as a perfect pilot"; and afterwards he concludes, as quoted, with regard to the monk, "who is not to be compared with one who, cast among the people . . . remains firm"; and he gives the reason why, because "both in the calm and in the storm he piloted himself to safety." This proves nothing more than that the state of one who has the cure of souls is fraught with more danger than the monastic state; and to keep oneself innocent in face of a greater peril is proof of greater virtue. on the other hand, it also indicates greatness of virtue if a man avoid dangers by entering religion; hence he does not say that "he would prefer the priestly office to the monastic solitude," but that "he would rather please" in the former than in the latter, since this is a proof of greater virtue.
 
 Reply Obj. 2: This passage quoted from Augustine also clearly refers to the question of difficulty which proves the greatness of virtue in those who lead a good life, as stated above (ad 1).
 
@@ -25361,7 +25925,8 @@ Reply Obj. 6: The difficulty that arises from the arduousness of the deed adds t
 
 QUESTION 185
 
-OF THINGS PERTAINING TO THE EPISCOPAL STATE (In Eight Articles)
+OF THINGS PERTAINING TO THE EPISCOPAL STATE
+(In Eight Articles)
 
 We must now consider things pertaining to the episcopal state. Under this head there are eight points of inquiry:
 
@@ -25529,7 +26094,8 @@ Whether It Is Lawful for a Bishop to Have Property of His Own?
 
 Objection 1: It would seem that it is not lawful for a bishop to have property of his own. For our Lord said (Matt. 19:21): "If thou wilt be perfect, go sell all [Vulg.: 'what'] thou hast, and give to the poor . . . and come, follow Me"; whence it would seem to follow that voluntary poverty is requisite for perfection. Now bishops are in the state of perfection. Therefore it would seem unlawful for them to possess anything as their own.
 
-Obj. 2: Further, bishops take the place of the apostles in the Church, according to a gloss on Luke 10:1. Now our Lord commanded the apostles to possess nothing of their own, according to Matt. 10:9, "Do not possess gold, nor silver, nor money in your purses"; wherefore Peter said for himself and the other apostles (Matt. 19:27): "Behold we have left all things and have followed Thee."
+Obj. 2: Further, bishops take the place of the apostles in the
+Church, according to a gloss on Luke 10:1. Now our Lord commanded the apostles to possess nothing of their own, according to Matt. 10:9, "Do not possess gold, nor silver, nor money in your purses"; wherefore Peter said for himself and the other apostles (Matt. 19:27): "Behold we have left all things and have followed Thee."
 Therefore it would seem that bishops are bound to keep this command, and to possess nothing of their own.
 
 Obj. 3: Further, Jerome says (Ep. lii ad Nepotian.): "The Greek _kleros_ denotes the Latin _sors._ Hence clerics are so called either because they are of the Lord's estate, or because the Lord Himself is the estate, i.e. portion of clerics. Now he that possesses the Lord, can have nothing besides God; and if he have gold and silver, possessions, and chattels of all kinds, with such a portion the Lord does not vouchsafe to be his portion also." Therefore it would seem that not only bishops but even clerics should have nothing of their own.
@@ -25612,7 +26178,8 @@ Nor can he make any testament at all, because he is entrusted with the sole admi
 
 QUESTION 186
 
-OF THOSE THINGS IN WHICH THE RELIGIOUS STATE PROPERLY CONSISTS (In Ten Articles)
+OF THOSE THINGS IN WHICH THE RELIGIOUS STATE PROPERLY CONSISTS
+(In Ten Articles)
 
 We must now consider things pertaining to the religious state: which consideration will be fourfold. In the first place we shall consider those things in which the religious state consists chiefly; secondly, those things which are lawfully befitting to religious; thirdly, the different kinds of religious orders; fourthly, the entrance into the religious state.
 
@@ -25642,7 +26209,8 @@ FIRST ARTICLE [II-II, Q. 186, Art. 1]
 
 Whether Religion Implies a State of Perfection?
 
-Objection 1: It would seem that religion does not imply a state of perfection. For that which is necessary for salvation does not seemingly pertain to perfection. But religion is necessary for salvation, whether because "thereby we are bound (_religamur_) to the one almighty God," as Augustine says (De Vera Relig. 55), or because it takes its name from "our returning (_religimus_) to God Whom we had lost by neglecting Him" [*Cf. Q. 81, A. 1], according to Augustine (De Civ. Dei x, 3). Therefore it would seem that religion does not denote the state of perfection.
+Objection 1: It would seem that religion does not imply a state of perfection. For that which is necessary for salvation does not seemingly pertain to perfection. But religion is necessary for salvation, whether because "thereby we are bound (_religamur_) to the one almighty God," as Augustine says (De Vera Relig. 55), or because it takes its name from "our returning (_religimus_) to God Whom we had lost by neglecting Him" [*Cf. Q. 81, A. 1], according to
+Augustine (De Civ. Dei x, 3). Therefore it would seem that religion does not denote the state of perfection.
 
 Obj. 2: Further, religion according to Tully (De Invent. Rhet. ii,
 53) is that "which offers worship and ceremony to the Divine nature."
@@ -25656,7 +26224,8 @@ _On the contrary,_ In the Conferences of the Fathers (Collat. i, 7) abbot Moses 
 
 Moreover Dionysius says (Eccl. Hier. vi) that those who are called servants of God, by reason of their rendering pure service and subjection to God, are united to the perfection beloved of Him.
 
-_I answer that,_ As stated above (Q. 141, A. 2) that which is applicable to many things in common is ascribed antonomastically to that to which it is applicable by way of excellence. Thus the name of "fortitude" is claimed by the virtue which preserves the firmness of the mind in regard to most difficult things, and the name of "temperance," by that virtue which tempers the greatest pleasures.
+_I answer that,_ As stated above (Q. 141, A. 2) that which is applicable to many things in common is ascribed antonomastically to that to which it is applicable by way of excellence. Thus the name of "fortitude" is claimed by the virtue which preserves the firmness of the mind in regard to most difficult things, and the name of
+"temperance," by that virtue which tempers the greatest pleasures.
 Now religion as stated above (Q. 81, A. 2; A. 3, ad 2) is a virtue whereby a man offers something to the service and worship of God.
 Wherefore those are called religious antonomastically, who give themselves up entirely to the divine service, as offering a holocaust to God. Hence Gregory says (Hom. xx in Ezech.): "Some there are who keep nothing for themselves, but sacrifice to almighty God their tongue, their senses, their life, and the property they possess." Now the perfection of man consists in adhering wholly to God, as stated above (Q. 184, A. 2), and in this sense religion denotes the state of perfection.
 
@@ -25708,7 +26277,8 @@ Obj. 2: Further, whosoever exposes himself to danger sins. But he who renounces 
 
 Obj. 3: Further, "Virtue observes the mean," as stated in _Ethic._ ii, 6. But he who renounces all by voluntary poverty seems to go to the extreme rather than to observe the mean. Therefore he does not act virtuously: and so this does not pertain to the perfection of life.
 
-Obj. 4: Further, the ultimate perfection of man consists in happiness. Now riches conduce to happiness; for it is written (Ecclus. 31:8): "Blessed is the rich man that is found without blemish," and the Philosopher says (Ethic. i, 8) that "riches contribute instrumentally to happiness." Therefore voluntary poverty is not requisite for religious perfection.
+Obj. 4: Further, the ultimate perfection of man consists in happiness. Now riches conduce to happiness; for it is written
+(Ecclus. 31:8): "Blessed is the rich man that is found without blemish," and the Philosopher says (Ethic. i, 8) that "riches contribute instrumentally to happiness." Therefore voluntary poverty is not requisite for religious perfection.
 
 Obj. 5: Further, the episcopal state is more perfect than the religious state. But bishops may have property, as stated above (Q. 185, A. 6). Therefore religious may also.
 
@@ -25730,7 +26300,8 @@ Reply Obj. 2: He who renounces all his possessions for Christ's sake exposes him
 Reply Obj. 3: According to the Philosopher (Ethic. ii, 6), the mean of virtue is taken according to right reason, not according to the quantity of a thing. Consequently whatever may be done in accordance with right reason is not rendered sinful by the greatness of the quantity, but all the more virtuous. It would, however, be against right reason to throw away all one's possessions through intemperance, or without any useful purpose; whereas it is in accordance with right reason to renounce wealth in order to devote oneself to the contemplation of wisdom. Even certain philosophers are said to have done this; for Jerome says (Ep. xlviii ad Paulin.): "The famous Theban, Crates, once a very wealthy man, when he was going to Athens to study philosophy, cast away a large amount of gold; for he considered that he could not possess both gold and virtue at the same time." Much more therefore is it according to right reason for a man to renounce all he has, in order perfectly to follow Christ.
 Wherefore Jerome says (Ep. cxxv ad Rust. Monach.): "Poor thyself, follow Christ poor."
 
-Reply Obj. 4: Happiness or felicity is twofold. One is perfect, to which we look forward in the life to come; the other is imperfect, in respect of which some are said to be happy in this life. The happiness of this life is twofold, one is according to the active life, the other according to the contemplative life, as the Philosopher asserts (Ethic. x, 7, 8). Now wealth conduces instrumentally to the happiness of the active life which consists in external actions, because as the Philosopher says (Ethic. i, 8) "we do many things by friends, by riches, by political influence, as it were by instruments." On the other hand, it does not conduce to the happiness of the contemplative life, rather is it an obstacle thereto, inasmuch as the anxiety it involves disturbs the quiet of the soul, which is most necessary to one who contemplates. Hence it is that the Philosopher asserts (Ethic. x, 8) that "for actions many things are needed, but the contemplative man needs no such things," namely external goods, "for his operation; in fact they are obstacles to his contemplation."
+Reply Obj. 4: Happiness or felicity is twofold. One is perfect, to which we look forward in the life to come; the other is imperfect, in respect of which some are said to be happy in this life. The happiness of this life is twofold, one is according to the active life, the other according to the contemplative life, as the
+Philosopher asserts (Ethic. x, 7, 8). Now wealth conduces instrumentally to the happiness of the active life which consists in external actions, because as the Philosopher says (Ethic. i, 8) "we do many things by friends, by riches, by political influence, as it were by instruments." On the other hand, it does not conduce to the happiness of the contemplative life, rather is it an obstacle thereto, inasmuch as the anxiety it involves disturbs the quiet of the soul, which is most necessary to one who contemplates. Hence it is that the Philosopher asserts (Ethic. x, 8) that "for actions many things are needed, but the contemplative man needs no such things," namely external goods, "for his operation; in fact they are obstacles to his contemplation."
 
 Man is directed to future happiness by charity; and since voluntary poverty is an efficient exercise for the attaining of perfect charity, it follows that it is of great avail in acquiring the happiness of heaven. Wherefore our Lord said (Matt. 19:21): "Go, sell all [Vulg.: 'what'] thou hast, and give to the poor, and thou shalt have treasure in heaven." Now riches once they are possessed are in themselves of a nature to hinder the perfection of charity, especially by enticing and distracting the mind. Hence it is written (Matt. 13:22) that "the care of this world and the deceitfulness of riches choketh up the word" of God, for as Gregory says (Hom. xv in Ev.) by "preventing the good desire from entering into the heart, they destroy life at its very outset." Consequently it is difficult to safeguard charity amidst riches: wherefore our Lord said (Matt. 19:23) that "a rich man shall hardly enter into the kingdom of heaven," which we must understand as referring to one who actually has wealth, since He says that this is impossible for him who places his affection in riches, according to the explanation of Chrysostom (Hom. lxiii in Matth.), for He adds (Matt. 19:24): "It is easier for a camel to pass through the eye of a needle, than for a rich man to enter into the kingdom of heaven." Hence it is not said simply that the "rich man" is blessed, but "the rich man that is found without blemish, and that hath not gone after gold," and this because he has done a difficult thing, wherefore the text continues (Matt. 19:9):
 "Who is he? and we will praise him; for he hath done wonderful things in his life," namely by not loving riches though placed in the midst of them.
@@ -25788,7 +26359,8 @@ Reply Obj. 1: To obey one's superiors in matters that are essential to virtue is
 Reply Obj. 2: As the Philosopher says (Ethic. ii, 1, 2), by performing actions we contract certain habits, and when we have acquired the habit we are best able to perform the actions.
 Accordingly those who have not attained to perfection, acquire perfection by obeying, while those who have already acquired perfection are most ready to obey, not as though they need to be directed to the acquisition of perfection, but as maintaining themselves by this means in that which belongs to perfection.
 
-Reply Obj. 3: The subjection of religious is chiefly in reference to bishops, who are compared to them as perfecters to perfected, as Dionysius states (Eccl. Hier. vi), where he also says that the "monastic order is subjected to the perfecting virtues of the bishops, and is taught by their godlike enlightenment." Hence neither hermits nor religious superiors are exempt from obedience to bishops; and if they be wholly or partly exempt from obedience to the bishop of the diocese, they are nevertheless bound to obey the Sovereign Pontiff, not only in matters affecting all in common, but also in those which pertain specially to religious discipline.
+Reply Obj. 3: The subjection of religious is chiefly in reference to bishops, who are compared to them as perfecters to perfected, as Dionysius states (Eccl. Hier. vi), where he also says that the
+"monastic order is subjected to the perfecting virtues of the bishops, and is taught by their godlike enlightenment." Hence neither hermits nor religious superiors are exempt from obedience to bishops; and if they be wholly or partly exempt from obedience to the bishop of the diocese, they are nevertheless bound to obey the Sovereign Pontiff, not only in matters affecting all in common, but also in those which pertain specially to religious discipline.
 
 Reply Obj. 4: The vow of obedience taken by religious, extends to the disposition of a man's whole life, and in this way it has a certain universality, although it does not extend to all individual acts. For some of these do not belong to religion, through not being of those things that concern the love of God and of our neighbor, such as rubbing one's beard, lifting a stick from the ground and so forth, which do not come under a vow nor under obedience; and some are contrary to religion. Nor is there any comparison with continence whereby acts are excluded which are altogether contrary to religion.
 
@@ -25796,7 +26368,8 @@ Reply Obj. 5: The necessity of coercion makes an act involuntary and consequentl
 
 SIXTH ARTICLE [II-II, Q. 186, Art. 6]
 
-Whether It Is Requisite for Religious Perfection That Poverty, Continence, and Obedience Should Come Under a Vow?
+Whether It Is Requisite for Religious Perfection That Poverty,
+Continence, and Obedience Should Come Under a Vow?
 
 Objection 1: It would seem that it is not requisite for religious perfection that the three aforesaid, namely poverty, continence, and obedience, should come under a vow. For the school of perfection is founded on the principles laid down by our Lord. Now our Lord in formulating perfection (Matt. 19:21) said: "If thou wilt be perfect, go, sell all [Vulg.: 'what'] thou hast, and give to the poor," without any mention of a vow. Therefore it would seem that a vow is not necessary for the school of religion.
 
@@ -25811,7 +26384,8 @@ _I answer that,_ It belongs to religious to be in the state of perfection, as sh
 "When a man vows to God all his possessions, all his life, all his knowledge, it is a holocaust"; and afterwards he says that this refers to those who renounce the present world.
 
 Reply Obj. 1: Our Lord declared that it belongs to the perfection of life that a man follow Him, not anyhow, but in such a way as not to turn back. Wherefore He says again (Luke 9:62): "No man putting his hand to the plough, and looking back, is fit for the kingdom of God."
-And though some of His disciples went back, yet when our Lord asked (John 6:68, 69), "Will you also go away?" Peter answered for the others: "Lord, to whom shall we go?" Hence Augustine says (De Consensu Ev. ii, 17) that "as Matthew and Mark relate, Peter and Andrew followed Him after drawing their boats on to the beach, not as though they purposed to return, but as following Him at His command."
+And though some of His disciples went back, yet when our Lord asked (John 6:68, 69), "Will you also go away?" Peter answered for the others: "Lord, to whom shall we go?" Hence Augustine says (De
+Consensu Ev. ii, 17) that "as Matthew and Mark relate, Peter and Andrew followed Him after drawing their boats on to the beach, not as though they purposed to return, but as following Him at His command."
 Now this unwavering following of Christ is made fast by a vow: wherefore a vow is requisite for religious perfection.
 
 Reply Obj. 2: As Gregory says (Moral. ii) religious perfection requires that a man give "his whole life" to God. But a man cannot actually give God his whole life, because that life taken as a whole is not simultaneous but successive. Hence a man cannot give his whole life to God otherwise than by the obligation of a vow.
@@ -25931,7 +26505,8 @@ Reply Obj. 3: The just sin not easily out of contempt; but sometimes they fall i
 
 QUESTION 187
 
-OF THOSE THINGS THAT ARE COMPETENT TO RELIGIOUS (In Six Articles)
+OF THOSE THINGS THAT ARE COMPETENT TO RELIGIOUS
+(In Six Articles)
 
 We must now consider the things that are competent to religious; and under this head there are six points of inquiry:
 
@@ -26038,7 +26613,8 @@ Reply Obj. 3: A man may devote himself in two ways to all the spiritual works me
 
 On the other hand, those who devote themselves to such works not publicly but privately as it were, ought not on that account to be exempt from manual labor, nor have they a claim to be supported by the offerings of the faithful, and it is of these that Augustine is speaking. For when he says: "They can sing hymns to God even while working with their hands; like the craftsmen who give tongue to fable telling without withdrawing their hands from their work," it is clear that he cannot refer to those who sing the canonical hours in the church, but to those who tell psalms or hymns as private prayers.
 Likewise what he says of reading and prayer is to be referred to the private prayer and reading which even lay people do at times, and not to those who perform public prayers in the church, or give public lectures in the schools. Hence he does not say: "Those who say they are occupied in teaching and instructing," but: "Those who say they are occupied in reading." Again he speaks of that preaching which is addressed, not publicly to the people, but to one or a few in particular by way of private admonishment. Hence he says expressly:
-"If one has to speak." For according to a gloss on 1 Cor. 2:4, "Speech is addressed privately, preaching to many."
+"If one has to speak." For according to a gloss on 1 Cor. 2:4,
+"Speech is addressed privately, preaching to many."
 
 Reply Obj. 4: Those who despise all for God's sake are bound to work with their hands, when they have no other means of livelihood, or of almsgiving (should the case occur where almsgiving were a matter of precept), but not otherwise, as stated in the Article. It is in this sense that the gloss quoted is to be understood.
 
@@ -26062,7 +26638,8 @@ Therefore they should not live on alms, but rather should they give alms of thei
 Obj. 4: Further, it belongs to religious to avoid obstacles to virtue and occasions of sin. Now the receiving of alms offers an occasion of sin, and hinders an act of virtue; hence a gloss on 2 Thess. 3:9, "That we might give ourselves a pattern unto you," says: "He who through idleness eats often at another's table, must needs flatter the one who feeds him." It is also written (Ex. 23:8): "Neither shalt thou take bribes which . . . blind the wise, and pervert the words of the just," and (Prov. 22:7): "The borrower is servant to him that lendeth." This is contrary to religion, wherefore a gloss on 2 Thess. 3:9, "That we might give ourselves a pattern," etc., says, "our religion calls men to liberty." Therefore it would seem that religious should not live on alms.
 
 Obj. 5: Further, religious especially are bound to imitate the perfection of the apostles; wherefore the Apostle says (Phil. 3:15):
-"Let us . . . as many as are perfect, be thus minded." But the Apostle was unwilling to live at the expense of the faithful, either in order to cut off the occasion from the false apostles as he himself says (2 Cor. 11:12), or to avoid giving scandal to the weak, as appears from 1 Cor. 9:12. It would seem therefore that religious ought for the same reasons to refrain from living on alms. Hence Augustine says (De oper. Monach. 28): "Cut off the occasion of disgraceful marketing whereby you lower yourselves in the esteem of others, and give scandal to the weak: and show men that you seek not an easy livelihood in idleness, but the kingdom of God by the narrow and strait way."
+"Let us . . . as many as are perfect, be thus minded." But the
+Apostle was unwilling to live at the expense of the faithful, either in order to cut off the occasion from the false apostles as he himself says (2 Cor. 11:12), or to avoid giving scandal to the weak, as appears from 1 Cor. 9:12. It would seem therefore that religious ought for the same reasons to refrain from living on alms. Hence Augustine says (De oper. Monach. 28): "Cut off the occasion of disgraceful marketing whereby you lower yourselves in the esteem of others, and give scandal to the weak: and show men that you seek not an easy livelihood in idleness, but the kingdom of God by the narrow and strait way."
 
 _On the contrary,_ Gregory says (Dial. ii, 1): The Blessed Benedict after leaving his home and parents dwelt for three years in a cave, and while there lived on the food brought to him by a monk from Rome.
 Nevertheless, although he was able-bodied, we do not read that he sought to live by the labor of his hands. Therefore religious may lawfully live on alms.
@@ -26094,7 +26671,8 @@ FIFTH ARTICLE [II-II, Q. 187, Art. 5]
 
 Whether It Is Lawful for Religious to Beg?
 
-Objection 1: It would seem unlawful for religious to beg. For Augustine says (De oper. Monach. xxviii): "The most cunning foe has scattered on all sides a great number of hypocrites wearing the monastic habit, who go wandering about the country," and afterwards he adds: "They all ask, they all demand to be supported in their profitable penury, or to be paid for a pretended holiness." Therefore it would seem that the life of mendicant religious is to be condemned.
+Objection 1: It would seem unlawful for religious to beg. For
+Augustine says (De oper. Monach. xxviii): "The most cunning foe has scattered on all sides a great number of hypocrites wearing the monastic habit, who go wandering about the country," and afterwards he adds: "They all ask, they all demand to be supported in their profitable penury, or to be paid for a pretended holiness." Therefore it would seem that the life of mendicant religious is to be condemned.
 
 Obj. 2: Further, it is written (1 Thess. 4:11): "That you . . . work with your own hands as we commanded you, and that you walk honestly towards them that are without: and that you want nothing of any man's": and a gloss on this passage says: "You must work and not be idle, because work is both honorable and a light to the unbeliever: and you must not covet that which belongs to another and much less beg or take anything." Again a gloss [*St. Augustine, (De oper.
 Monach. iii)] on 2 Thess. 3:10, "If any man will not work," etc. says: "He wishes the servants of God to work with the body, so as to gain a livelihood, and not be compelled by want to ask for necessaries." Now this is to beg. Therefore it would seem unlawful to beg while omitting to work with one's hands.
@@ -26150,11 +26728,13 @@ Reply Obj. 1: Coarseness of attire has not of itself the appearance of evil, ind
 
 Reply Obj. 2: Jerome is speaking there of the coarse attire that is worn on account of human glory.
 
-Reply Obj. 3: According to our Lord's teaching men should do no deeds of holiness for the sake of show: and this is especially the case when one does something strange. Hence Chrysostom [*Hom. xiii in Matth. in the Opus Imperfectum, falsely ascribed to St. John Chrysostom] says: "While praying a man should do nothing strange, so as to draw the gaze of others, either by shouting or striking his breast, or casting up his hands," because the very strangeness draws people's attention to him. Yet blame does not attach to all strange behavior that draws people's attention, for it may be done well or ill. Hence Augustine says (De Serm. Dom. in Monte ii, 12) that "in the practice of the Christian religion when a man draws attention to himself by unwonted squalor and shabbiness, since he acts thus voluntarily and not of necessity, we can gather from his other deeds whether his behavior is motivated by contempt of excessive dress or by affectation." Religious, however, would especially seem not to act thus from affectation, since they wear a coarse habit as a sign of their profession whereby they profess contempt of the world. _______________________
+Reply Obj. 3: According to our Lord's teaching men should do no deeds of holiness for the sake of show: and this is especially the case when one does something strange. Hence Chrysostom [*Hom. xiii in Matth. in the Opus Imperfectum, falsely ascribed to St. John
+Chrysostom] says: "While praying a man should do nothing strange, so as to draw the gaze of others, either by shouting or striking his breast, or casting up his hands," because the very strangeness draws people's attention to him. Yet blame does not attach to all strange behavior that draws people's attention, for it may be done well or ill. Hence Augustine says (De Serm. Dom. in Monte ii, 12) that "in the practice of the Christian religion when a man draws attention to himself by unwonted squalor and shabbiness, since he acts thus voluntarily and not of necessity, we can gather from his other deeds whether his behavior is motivated by contempt of excessive dress or by affectation." Religious, however, would especially seem not to act thus from affectation, since they wear a coarse habit as a sign of their profession whereby they profess contempt of the world. _______________________
 
 QUESTION 188
 
-OF THE DIFFERENT KINDS OF RELIGIOUS LIFE (In Eight Articles)
+OF THE DIFFERENT KINDS OF RELIGIOUS LIFE
+(In Eight Articles)
 
 We must now consider the different kinds of religious life, and under this head there are eight points of inquiry:
 
@@ -26223,7 +26803,8 @@ _I answer that,_ As stated above (A. 1), the religious state is directed to the 
 Reply Obj. 1: Service and subjection rendered to God are not precluded by the works of the active life, whereby a man serves his neighbor for God's sake, as stated in the Article. Nor do these works preclude singularity of life; not that they involve man's living apart from his fellow-men, but in the sense that each man individually devotes himself to things pertaining to the service of God; and since religious occupy themselves with the works of the active life for God's sake, it follows that their action results from their contemplation of divine things. Hence they are not entirely deprived of the fruit of the contemplative life.
 
 Reply Obj. 2: The same judgment applies to monks and to all other religious, as regards things common to all religious orders: for instance as regards their devoting themselves wholly to the divine service, their observance of the essential vows of religion, and their refraining from worldly business. But it does not follow that this likeness extends to other things that are proper to the monastic profession, and are directed especially to the contemplative life.
-Hence in the aforesaid Decretal, De Postulando, it is not simply stated that "the same judgment applies to canons regular" as "to monks," but that it applies "in matters already mentioned," namely that "they are not to act as advocates in lawsuits." Again the Decretal quoted, De Statu Monach., after the statement that "canons regular are not considered to be separated from the fellowship of monks," goes on to say: "Nevertheless they obey an easier rule."
+Hence in the aforesaid Decretal, De Postulando, it is not simply stated that "the same judgment applies to canons regular" as "to monks," but that it applies "in matters already mentioned," namely that "they are not to act as advocates in lawsuits." Again the
+Decretal quoted, De Statu Monach., after the statement that "canons regular are not considered to be separated from the fellowship of monks," goes on to say: "Nevertheless they obey an easier rule."
 Hence it is evident that they are not bound to all that monks are bound.
 
 Reply Obj. 3: A man may be in the world in two ways: in one way by his bodily presence, in another way by the bent of his mind. Hence our Lord said to His disciples (John 15:19): "I have chosen you out of the world," and yet speaking of them to His Father He said (John 17:11): "These are in the world, and I come to Thee." Although, then, religious who are occupied with the works of the active life are in the world as to the presence of the body, they are not in the world as regards their bent of mind, because they are occupied with external things, not as seeking anything of the world, but merely for the sake of serving God: for "they . . . use this world, as if they used it not," to quote 1 Cor. 7:31. Hence (James 1:27) after it is stated that "religion clean and undefiled . . . is . . . to visit the fatherless and widows in their tribulation," it is added, "and to keep one's self unspotted from this world," namely to avoid being attached to worldly things. _______________________
@@ -26308,8 +26889,10 @@ Secondly, the study of letters is necessary in those religious orders that are f
 Thirdly, the study of letters is becoming to religious as regards that which is common to all religious orders. For it helps us to avoid the lusts of the flesh; wherefore Jerome says (Ep. cxxv ad Rust. Monach.): "Love the science of the Scriptures and thou shalt have no love for carnal vice." For it turns the mind away from lustful thoughts, and tames the flesh on account of the toil that study entails according to Ecclus. 31:1, "Watching for riches* consumeth the flesh." [*_Vigilia honestatis._ St. Thomas would seem to have taken _honestas_ in the sense of virtue]. It also helps to remove the desire of riches, wherefore it is written (Wis. 7:8):
 "I . . . esteemed riches nothing in comparison with her," and (1 Macc. 12:9): "We needed none of these things," namely assistance from without, "having for our comfort the holy books that are in our hands." It also helps to teach obedience, wherefore Augustine says (De oper. Monach. xvii): "What sort of perverseness is this, to wish to read, but not to obey what one reads?" Hence it is clearly fitting that a religious order be established for the study of letters.
 
-Reply Obj. 1: This commentary of the gloss is an exposition of the Old Law of which the Apostle says (2 Cor. 3:6): "The letter killeth."
-Hence not to know letters is to disapprove of the circumcision of the "letter" and other carnal observances.
+Reply Obj. 1: This commentary of the gloss is an exposition of the
+Old Law of which the Apostle says (2 Cor. 3:6): "The letter killeth."
+Hence not to know letters is to disapprove of the circumcision of the
+"letter" and other carnal observances.
 
 Reply Obj. 2: Study is directed to knowledge which, without charity, "puffeth up," and consequently leads to dissent, according to Prov. 13:10, "Among the proud there are always dissensions": whereas, with charity, it "edifieth and begets concord." Hence the Apostle after saying (1 Cor. 1:5): "You are made rich . . . in all utterance and in all knowledge," adds (1 Cor. 1:10): "That you all speak the same thing, and that there be no schisms among you." But Jerome is not speaking here of the study of letters, but of the study of dissensions which heretics and schismatics have brought into the Christian religion.
 
@@ -26367,7 +26950,8 @@ Now the privation of one's possessions, or poverty, is a means of perfection, in
 Accordingly the first of these three cannot be altogether separated from riches whether great or small. For man must needs take a certain amount of care in acquiring or keeping external things. But so long as external things are sought or possessed only in a small quantity, and as much as is required for a mere livelihood, such like care does not hinder one much; and consequently is not inconsistent with the perfection of Christian life. For our Lord did not forbid all care, but only such as is excessive and hurtful; wherefore Augustine, commenting on Matt. 6:25, "Be not solicitous for your life, what you shall eat," says (De Serm. in Monte [*The words quoted are from De Operibus Monach. xxvi]): "In saying this He does not forbid them to procure these things in so far as they needed them, but to be intent on them, and for their sake to do whatever they are bidden to do in preaching the Gospel." Yet the possession of much wealth increases the weight of care, which is a great distraction to man's mind and hinders him from giving himself wholly to God's service. The other two, however, namely the love of riches and taking pride or glorying in riches, result only from an abundance of wealth.
 
 Nevertheless it makes a difference in this matter if riches, whether abundant or moderate, be possessed in private or in common. For the care that one takes of one's own wealth, pertains to love of self, whereby a man loves himself in temporal matters; whereas the care that is given to things held in common pertains to the love of charity which "seeketh not her own," but looks to the common good.
-And since religion is directed to the perfection of charity, and charity is perfected in "the love of God extending to contempt of self" [*Augustine, De Civ. Dei xiv, 28,] it is contrary to religious perfection to possess anything in private. But the care that is given to common goods may pertain to charity, although it may prove an obstacle to some higher act of charity, such as divine contemplation or the instructing of one's neighbor. Hence it is evident that to have excessive riches in common, whether in movable or in immovable property, is an obstacle to perfection, though not absolutely incompatible with it; while it is not an obstacle to religious perfection to have enough external things, whether movables or immovables, as suffice for a livelihood, if we consider poverty in relation to the common end of religious orders, which is to devote oneself to the service of God. But if we consider poverty in relation to the special end of any religious order, then this end being presupposed, a greater or lesser degree of poverty is adapted to that religious order; and each religious order will be the more perfect in respect of poverty, according as it professes a poverty more adapted to its end. For it is evident that for the purpose of the outward and bodily works of the active life a man needs the assistance of outward things, whereas few are required for contemplation. Hence the Philosopher says (Ethic. x, 8) that "many things are needed for action, and the more so, the greater and nobler the actions are. But the contemplative man requires no such things for the exercise of his act: he needs only the necessaries; other things are an obstacle to his contemplation." Accordingly it is clear that a religious order directed to the bodily actions of the active life, such as soldiering or the lodging of guests, would be imperfect if it lacked common riches; whereas those religious orders which are directed to the contemplative life are the more perfect, according as the poverty they profess burdens them with less care for temporal things. And the care of temporal things is so much a greater obstacle to religious life as the religious life requires a greater care of spiritual things.
+And since religion is directed to the perfection of charity, and charity is perfected in "the love of God extending to contempt of self" [*Augustine, De Civ. Dei xiv, 28,] it is contrary to religious perfection to possess anything in private. But the care that is given to common goods may pertain to charity, although it may prove an obstacle to some higher act of charity, such as divine contemplation or the instructing of one's neighbor. Hence it is evident that to have excessive riches in common, whether in movable or in immovable property, is an obstacle to perfection, though not absolutely incompatible with it; while it is not an obstacle to religious perfection to have enough external things, whether movables or immovables, as suffice for a livelihood, if we consider poverty in relation to the common end of religious orders, which is to devote oneself to the service of God. But if we consider poverty in relation to the special end of any religious order, then this end being presupposed, a greater or lesser degree of poverty is adapted to that religious order; and each religious order will be the more perfect in respect of poverty, according as it professes a poverty more adapted to its end. For it is evident that for the purpose of the outward and bodily works of the active life a man needs the assistance of outward things, whereas few are required for contemplation. Hence the
+Philosopher says (Ethic. x, 8) that "many things are needed for action, and the more so, the greater and nobler the actions are. But the contemplative man requires no such things for the exercise of his act: he needs only the necessaries; other things are an obstacle to his contemplation." Accordingly it is clear that a religious order directed to the bodily actions of the active life, such as soldiering or the lodging of guests, would be imperfect if it lacked common riches; whereas those religious orders which are directed to the contemplative life are the more perfect, according as the poverty they profess burdens them with less care for temporal things. And the care of temporal things is so much a greater obstacle to religious life as the religious life requires a greater care of spiritual things.
 
 Now it is manifest that a religious order established for the purpose of contemplating and of giving to others the fruits of one's contemplation by teaching and preaching, requires greater care of spiritual things than one that is established for contemplation only.
 Wherefore it becomes a religious order of this kind to embrace a poverty that burdens one with the least amount of care. Again it is clear that to keep what one has acquired at a fitting time for one's necessary use involves the least burden of care. Wherefore a threefold degree of poverty corresponds to the three aforesaid degrees of religious life. For it is fitting that a religious order which is directed to the bodily actions of the active life should have an abundance of riches in common; that the common possession of a religious order directed to contemplation should be more moderate, unless the said religious be bound, either themselves or through others, to give hospitality or to assist the poor; and that those who aim at giving the fruits of their contemplation to others should have their life most exempt from external cares; this being accomplished by their laying up the necessaries of life procured at a fitting time. This, our Lord, the Founder of poverty, taught by His example.
@@ -26380,7 +26964,8 @@ disciples held a foremost place, and the money in Christ's purse was spent chief
 
 Reply Obj. 1: As stated above (Q. 184, A. 3, ad 1), this saying of our Lord does not mean that poverty itself is perfection, but that it is the means of perfection. Indeed, as shown above (Q. 186, A. 8), it is the least of the three chief means of perfection; since the vow of continence excels the vow of poverty, and the vow of obedience excels them both. Since, however, the means are sought not for their own sake, but for the sake of the end, a thing is better, not for being a greater instrument, but for being more adapted to the end. Thus a physician does not heal the more the more medicine he gives, but the more the medicine is adapted to the disease. Accordingly it does not follow that a religious order is the more perfect, according as the poverty it professes is more perfect, but according as its poverty is more adapted to the end both common and special. Granted even that the religious order which exceeds others in poverty be more perfect in so far as it is poorer, this would not make it more perfect simply. For possibly some other religious order might surpass it in matters relating to continence, or obedience, and thus be more perfect simply, since to excel in better things is to be better simply.
 
-Reply Obj. 2: Our Lord's words (Matt. 6:34), "Be not solicitous for tomorrow," do not mean that we are to keep nothing for the morrow; for the Blessed Antony shows the danger of so doing, in the Conferences of the Fathers (Coll. ii, 2), where he says: "It has been our experience that those who have attempted to practice the privation of all means of livelihood, so as not to have the wherewithal to procure themselves food for one day, have been deceived so unawares that they were unable to finish properly the work they had undertaken." And, as Augustine says (De oper. Monach. xxiii), "if this saying of our Lord, 'Be not solicitous for tomorrow,' means that we are to lay nothing by for the morrow, those who shut themselves up for many days from the sight of men, and apply their whole mind to a life of prayer, will be unable to provide themselves with these things." Again he adds afterwards: "Are we to suppose that the more holy they are, the less do they resemble the birds?" And further on (De oper. Monach. xxiv): "For if it be argued from the Gospel that they should lay nothing by, they answer rightly:
+Reply Obj. 2: Our Lord's words (Matt. 6:34), "Be not solicitous for tomorrow," do not mean that we are to keep nothing for the morrow; for the Blessed Antony shows the danger of so doing, in the
+Conferences of the Fathers (Coll. ii, 2), where he says: "It has been our experience that those who have attempted to practice the privation of all means of livelihood, so as not to have the wherewithal to procure themselves food for one day, have been deceived so unawares that they were unable to finish properly the work they had undertaken." And, as Augustine says (De oper. Monach. xxiii), "if this saying of our Lord, 'Be not solicitous for tomorrow,' means that we are to lay nothing by for the morrow, those who shut themselves up for many days from the sight of men, and apply their whole mind to a life of prayer, will be unable to provide themselves with these things." Again he adds afterwards: "Are we to suppose that the more holy they are, the less do they resemble the birds?" And further on (De oper. Monach. xxiv): "For if it be argued from the Gospel that they should lay nothing by, they answer rightly:
 Why then did our Lord have a purse, wherein He kept the money that was collected? Why, in days long gone by, when famine was imminent, was grain sent to the holy fathers? Why did the apostles thus provide for the needs of the saints?"
 
 Accordingly the saying: "Be not solicitous for tomorrow," according to Jerome (Super Matth.) is to be rendered thus: "It is enough that we think of the present; the future being uncertain, let us leave it to God": according to Chrysostom [*Hom. xvi in the Opus Imperfectum, falsely ascribed to St. John Chrysostom], "It is enough to endure the toil for necessary things, labor not in excess for unnecessary things": according to Augustine (De Serm. Dom. in Monte ii, 17):
@@ -26414,7 +26999,8 @@ _On the contrary,_ Augustine says (De oper. Monach. xxiii) that "those are holie
 
 _I answer that,_ Solitude, like poverty, is not the essence of perfection, but a means thereto. Hence in the Conferences of the Fathers (Coll. i, 7) the Abbot Moses says that "solitude," even as fasting and other like things, is "a sure means of acquiring purity of heart." Now it is evident that solitude is a means adapted not to action but to contemplation, according to Osee 2:14, "I . . . will lead her into solitude [Douay: 'the wilderness']; and I will speak to her heart." Wherefore it is not suitable to those religious orders that are directed to the works whether corporal or spiritual of the active life; except perhaps for a time, after the example of Christ, Who as Luke relates (6:12), "went out into a mountain to pray; and He passed the whole night in the prayer of God." On the other hand, it is suitable to those religious orders that are directed to contemplation.
 
-It must, however, be observed that what is solitary should be self-sufficing by itself. Now such a thing is one "that lacks nothing," and this belongs to the idea of a perfect thing [*Aristotle, _Phys._ iii, 6]. Wherefore solitude befits the contemplative who has already attained to perfection. This happens in two ways: in one way by the gift only of God, as in the case of John the Baptist, who was "filled with the Holy Ghost even from his mother's womb" (Luke 1:11), so that he was in the desert even as a boy; in another way by the practice of virtuous action, according to Heb. 5:14: "Strong meat is for the perfect; for them who by custom have their senses exercised to the discerning of good and evil."
+It must, however, be observed that what is solitary should be self-sufficing by itself. Now such a thing is one "that lacks nothing," and this belongs to the idea of a perfect thing
+[*Aristotle, _Phys._ iii, 6]. Wherefore solitude befits the contemplative who has already attained to perfection. This happens in two ways: in one way by the gift only of God, as in the case of John the Baptist, who was "filled with the Holy Ghost even from his mother's womb" (Luke 1:11), so that he was in the desert even as a boy; in another way by the practice of virtuous action, according to Heb. 5:14: "Strong meat is for the perfect; for them who by custom have their senses exercised to the discerning of good and evil."
 
 Now man is assisted in this practice by the fellowship of others in two ways. First, as regards his intellect, to the effect of his being instructed in that which he has to contemplate; wherefore Jerome says (ad Rustic. Monach., Ep. cxxv): "It pleases me that you have the fellowship of holy men, and teach not yourself." Secondly, as regards the affections, seeing that man's noisome affections are restrained by the example and reproof which he receives from others; for as Gregory says (Moral. xxx, 23), commenting on the words, "To whom I have given a house in the wilderness" (Job 39:6), "What profits solitude of the body, if solitude of the heart be lacking?" Hence a social life is necessary for the practice of perfection. Now solitude befits those who are already perfect; wherefore Jerome says (ad Rustic. Monach., Ep. cxxv): "Far from condemning the solitary life, we have often commended it. But we wish the soldiers who pass from the monastic school to be such as not to be deterred by the hard noviciate of the desert, and such as have given proof of their conduct for a considerable time."
 
@@ -26433,7 +27019,8 @@ Reply Obj. 5: A man may lead a solitary life for two motives. One is because he 
 
 QUESTION 189
 
-OF THE ENTRANCE INTO RELIGIOUS LIFE (In Ten Articles)
+OF THE ENTRANCE INTO RELIGIOUS LIFE
+(In Ten Articles)
 
 We must now consider the entrance into religious life. Under this head there are ten points of inquiry:
 
@@ -26474,7 +27061,8 @@ Obj. 4: Further, a gloss on Ps. 130:2, "As a child that is weaned is towards his
 Obj. 5: Further, one should proceed from that which precedes to that which follows after. Now the commandments precede the counsels, because they are more universal, for "the implication of the one by the other is not convertible" [*Categor. ix], since whoever keeps the counsels keeps the commandments, but the converse does not hold.
 Seeing then that the right order requires one to pass from that which comes first to that which comes after, it follows that one ought not to pass to the observance of the counsels in religion, without being first of all practiced in the observance of the commandments.
 
-_On the contrary,_ Matthew the publican who was not practiced in the observance of the commandments was called by our Lord to the observance of the counsels. For it is stated (Luke 5:28) that "leaving all things he . . . followed Him." Therefore it is not necessary for a person to be practiced in the observance of the commandments before passing to the perfection of the counsels.
+_On the contrary,_ Matthew the publican who was not practiced in the observance of the commandments was called by our Lord to the observance of the counsels. For it is stated (Luke 5:28) that
+"leaving all things he . . . followed Him." Therefore it is not necessary for a person to be practiced in the observance of the commandments before passing to the perfection of the counsels.
 
 _I answer that,_ As shown above (Q. 188, A. 1), the religious state is a spiritual schooling for the attainment of the perfection of charity. This is accomplished through the removal of the obstacles to perfect charity by religious observances; and these obstacles are those things which attach man's affections to earthly things. Now the attachment of man's affections to earthly things is not only an obstacle to the perfection of charity, but sometimes leads to the loss of charity, when through turning inordinately to temporal goods man turns away from the immutable good by sinning mortally. Hence it is evident that the observances of the religious state, while removing the obstacles to perfect charity, remove also the occasions of sin: for instance, it is clear that fasting, watching, obedience, and the like withdraw man from sins of gluttony and lust and all other manner of sins.
 
@@ -26486,7 +27074,8 @@ Reply Obj. 2: The highest and the lowest place can be taken in three ways. First
 
 Reply Obj. 3: As stated above (Q. 184, A. 6) the holy orders prerequire holiness, whereas the religious state is a school for the attainment of holiness. Hence the burden of orders should be laid on the walls when these are already seasoned with holiness, whereas the burden of religion seasons the walls, i.e. men, by drawing out the damp of vice.
 
-Reply Obj. 4: It is manifest from the words of this gloss that it is chiefly a question of the order of doctrine, in so far as one has to pass from easy matter to that which is more difficult. Hence it is clear from what follows that the statement that certain "heretics" and "schismatics have perverted this order" refers to the order of doctrine. For it continues thus: "But he says that he has kept these things, namely the aforesaid order, binding himself by an oath [*Referring to the last words of the verse, and taking _retributio,_ which Douay renders _reward,_ as meaning 'punishment']. Thus I was humble not only in other things but also in knowledge, for 'I was humbly minded'; because I was first of all fed with milk, which is the Word made flesh, so that I grew up to partake of the bread of angels, namely the Word that is in the beginning with God." The example which is given in proof, of the newly baptized not being commanded to fast until Pentecost, shows that no difficult things are to be laid on them as an obligation before the Holy Ghost inspires them inwardly to take upon themselves difficult things of their own choice. Hence after Pentecost and the receiving of the Holy Ghost the Church observes a fast. Now the Holy Ghost, according to Ambrose (Super Luc. 1:15), "is not confined to any particular age; He ceases not when men die, He is not excluded from the maternal womb." Gregory also in a homily for Pentecost (xxx in Ev.) says: "He fills the boy harpist and makes him a psalmist: He fills the boy abstainer and makes him a wise judge [*Dan. 1:8-17]," and afterwards he adds: "No time is needed to learn whatsoever He will, for He teaches the mind by the merest touch." Again it is written (Eccles. 8:8), "It is not in man's power to stop the Spirit," and the Apostle admonishes us (1 Thess. 5:19): "Extinguish not the Spirit," and (Acts 7:51) it is said against certain persons: "You always resist the Holy Ghost."
+Reply Obj. 4: It is manifest from the words of this gloss that it is chiefly a question of the order of doctrine, in so far as one has to pass from easy matter to that which is more difficult. Hence it is clear from what follows that the statement that certain "heretics" and "schismatics have perverted this order" refers to the order of doctrine. For it continues thus: "But he says that he has kept these things, namely the aforesaid order, binding himself by an oath
+[*Referring to the last words of the verse, and taking _retributio,_ which Douay renders _reward,_ as meaning 'punishment']. Thus I was humble not only in other things but also in knowledge, for 'I was humbly minded'; because I was first of all fed with milk, which is the Word made flesh, so that I grew up to partake of the bread of angels, namely the Word that is in the beginning with God." The example which is given in proof, of the newly baptized not being commanded to fast until Pentecost, shows that no difficult things are to be laid on them as an obligation before the Holy Ghost inspires them inwardly to take upon themselves difficult things of their own choice. Hence after Pentecost and the receiving of the Holy Ghost the Church observes a fast. Now the Holy Ghost, according to Ambrose (Super Luc. 1:15), "is not confined to any particular age; He ceases not when men die, He is not excluded from the maternal womb." Gregory also in a homily for Pentecost (xxx in Ev.) says: "He fills the boy harpist and makes him a psalmist: He fills the boy abstainer and makes him a wise judge [*Dan. 1:8-17]," and afterwards he adds: "No time is needed to learn whatsoever He will, for He teaches the mind by the merest touch." Again it is written (Eccles. 8:8), "It is not in man's power to stop the Spirit," and the Apostle admonishes us (1 Thess. 5:19): "Extinguish not the Spirit," and (Acts 7:51) it is said against certain persons: "You always resist the Holy Ghost."
 
 Reply Obj. 5: There are certain chief precepts which are the ends, so to say, of the commandments and counsels. These are the precepts of charity, and the counsels are directed to them, not that these precepts cannot be observed without keeping the counsels, but that the keeping of the counsels conduces to the better observance of the precepts. The other precepts are secondary and are directed to the precepts of charity; in such a way that unless one observe them it is altogether impossible to keep the precepts of charity. Accordingly in the intention the perfect observance of the precepts of charity precedes the counsels, and yet sometimes it follows them in point of time. For such is the order of the end in relation to things directed to the end. But the observance in a general way of the precepts of charity together with the other precepts, is compared to the counsels as the common to the proper, because one can observe the precepts without observing the counsels, but not vice versa. Hence the common observance of the precepts precedes the counsels in the order of nature; but it does not follow that it precedes them in point of time, for a thing is not in the genus before being in one of the species. But the observance of the precepts apart from the counsels is directed to the observance of the precepts together with the counsels; as an imperfect to a perfect species, even as the irrational to the rational animal. Now the perfect is naturally prior to the imperfect, since "nature," as Boethius says (De Consol. iii, 10), "begins with perfect things." And yet it is not necessary for the precepts first of all to be observed without the counsels, and afterwards with the counsels, just as it is not necessary for one to be an ass before being a man, or married before being a virgin. In like manner it is not necessary for a person first of all to keep the commandments in the world before entering religion; especially as the worldly life does not dispose one to religious perfection, but is more an obstacle thereto. _______________________
 
@@ -26508,7 +27097,8 @@ _I answer that,_ As stated above (Q. 88, A. 6), when we were treating of vows, o
 Reply Obj. 1: The religious vow is twofold. One is the solemn vow which makes a man a monk or a brother in some other religious order.
 This is called the profession, and such a vow should be preceded by a year's probation, as the objection proves. The other is the simple vow which does not make a man a monk or a religious, but only binds him to enter religion, and such a vow need not be preceded by a year's probation.
 
-Reply Obj. 2: The words quoted from Gregory must be understood as referring to absolute violence. But the compulsion arising from the obligation of a vow is not absolute necessity, but a necessity of end, because after such a vow one cannot attain to the end of salvation unless one fulfil that vow. Such a necessity is not to be avoided; indeed, as Augustine says (Ep. cxxvii ad Armentar. et Paulin.), "happy is the necessity that compels us to better things."
+Reply Obj. 2: The words quoted from Gregory must be understood as referring to absolute violence. But the compulsion arising from the obligation of a vow is not absolute necessity, but a necessity of end, because after such a vow one cannot attain to the end of salvation unless one fulfil that vow. Such a necessity is not to be avoided; indeed, as Augustine says (Ep. cxxvii ad Armentar. et
+Paulin.), "happy is the necessity that compels us to better things."
 
 Reply Obj. 3: The vow to enter religion is a strengthening of the will for better things, and consequently, considered in itself, instead of giving a man an occasion of falling, withdraws him from it. But if one who breaks a vow falls more grievously, this does not derogate from the goodness of the vow, as neither does it derogate from the goodness of Baptism that some sin more grievously after being baptized. _______________________
 
@@ -26585,7 +27175,8 @@ Accordingly if before reaching the age of puberty a child makes a simple vow, no
 The other is the solemn vow which makes a man a monk or a religious.
 Such a vow is subject to the ordinance of the Church, on account of the solemnity attached to it. And since the Church considers what happens in the majority of cases, a profession made before the age of puberty, however much the person who makes profession may have the use of reason, or be capable of guile, does not take effect so as to make him a religious (Extra, De Regular., etc. cap. Significatum est.).
 
-Nevertheless, although they cannot be professed before the age of puberty, they can, with the consent of their parents, be received into religion to be educated there: thus it is related of John the Baptist (Luke 1:80) that "the child grew and was strengthened in spirit, and was in the deserts." Hence, as Gregory states (Dial. ii, 3), "the Roman nobles began to give their sons to the blessed Benedict to be nurtured for Almighty God"; and this is most fitting, according to Lam. 3:27, "It is good for a man when he has borne the yoke from his youth." It is for this reason that by common custom children are made to apply themselves to those duties or arts with which they are to pass their lives.
+Nevertheless, although they cannot be professed before the age of puberty, they can, with the consent of their parents, be received into religion to be educated there: thus it is related of John the Baptist (Luke 1:80) that "the child grew and was strengthened in spirit, and was in the deserts." Hence, as Gregory states (Dial. ii, 3), "the Roman nobles began to give their sons to the blessed
+Benedict to be nurtured for Almighty God"; and this is most fitting, according to Lam. 3:27, "It is good for a man when he has borne the yoke from his youth." It is for this reason that by common custom children are made to apply themselves to those duties or arts with which they are to pass their lives.
 
 Reply Obj. 1: The legal age for receiving the tonsure and taking the solemn vow of religion is the age of puberty, when a man is able to make use of his own will; but before the age of puberty it is possible to have reached the lawful age to receive the tonsure and be educated in a religious house.
 

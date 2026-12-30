@@ -18325,7 +18325,8 @@ With the King’s connivance many corsairs launch from this port to plunder merc
 
                   CONCERNING THE KINGDOM OF CAMBAET.
 
-Cambaet is a great kingdom lying further west. The people are Idolaters, and have a language of their own, and a king of their own, and are tributary to nobody.{1}
+Cambaet is a great kingdom lying further west. The people are
+Idolaters, and have a language of their own, and a king of their own, and are tributary to nobody.{1}
 
 The North Star is here still more clearly visible; and henceforward the further you go west the higher you see it.
 
@@ -21409,7 +21410,8 @@ Kiacatu continued to rule, and all obeyed him except such as were along with Cas
 
      HOW BAIDU SEIZED THE SOVEREIGNTY AFTER THE DEATH OF KIACATU.
 
-When Kiacatu was dead, BAIDU, who was his uncle, and was a Christian, seized the throne.{1} This was in the year 1294 of Christ’s Incarnation. So Baidu held the government, and all obeyed him, except only those who were with Casan.
+When Kiacatu was dead, BAIDU, who was his uncle, and was a Christian, seized the throne.{1} This was in the year 1294 of Christ’s
+Incarnation. So Baidu held the government, and all obeyed him, except only those who were with Casan.
 
 And when Casan heard that Kiacatu was dead, and Baidu had seized the throne, he was in great vexation, especially as he had not been able to take his vengeance on Kiacatu. As for Baidu, Casan swore that he would take such vengeance on him that all the world should speak thereof; and he said to himself that he would tarry no longer, but would go at once against Baidu and make an end of him. So he addressed all his people, and then set out to get possession of his throne.
 
@@ -25414,7 +25416,8 @@ The wood-cut is not to be found in the copy of the British Museum, G bbb 8.
       l’ordine suo ‖ vero nel dire. ‖ [fleuron] In Venetia, M DCII. ‖
       Appresso Paolo Vgolino, small 8vo pp. 104; no cut.
 
-Page 104: _Finito è lo Libro di Marco Polo da Venetia delle ‖ Marauigliose cose del Mondo_.
+Page 104: _Finito è lo Libro di Marco Polo da Venetia delle ‖
+Marauigliose cose del Mondo_.
 
 This edition differs from the following bearing the same date:
 
@@ -25821,7 +25824,8 @@ Extrait de la _Nouvelle Biographie générale_, publiée par MM. Firmin Didot fr
 
 We read on the verso of the title-page: “Photolithographie par l’Institut lithographique de l’Etat-Major—Typographie par l’Imprimerie centrale—Stockholm, 1882.”—We learn from the preface by the celebrated A. E. Nordenskiöld, that 200 copies, two of which on parchment have been printed. In the preface is printed a letter, Paris, 22nd Nov. 1881, written by M. Léopold Delisle, which shows that the Stockholm MS. belonged to the library of the King of France, Charles V. (who had five copies of Polo’s Book) and had No. 317 in the Inventory of 1411; it belonged to the Louvre, to Solier of Honfleur, to Paul Petau when it was purchased by King Christina.
 
-—Le “Livre de Marco Polo.” Facsimile d’un manuscrit du XIVᵉ siècle conservé à la Bibliothèque royale de Stockholm. Stockholm, 1882, in-4 (Signed: LÉOPOLD DELISLE)—Nogent-le-Rotrou, imp. de Daupeley-Gouverneur. [1882], pp. 8vo.
+—Le “Livre de Marco Polo.” Facsimile d’un manuscrit du XIVᵉ siècle conservé à la Bibliothèque royale de Stockholm. Stockholm, 1882, in-4 (Signed: LÉOPOLD DELISLE)—Nogent-le-Rotrou, imp. de
+Daupeley-Gouverneur. [1882], pp. 8vo.
 
 Extrait de la _Bibliothèque de l’École des Chartes_. t. xliii. 1882.—
 
@@ -27197,7 +27201,8 @@ In _Kalhaṇa’s Rājataraṅgiṇī, A Chronicle of the Kings of Kásmīr tran
 
                    3.—PAONANO PAO. (Vol. i. p. 173.)
 
-In his paper on _Zoroastrian Deities on Indo-Scythians’ Coins_ (_Babylonian and Oriental Record_, August, 1887, pp. 155–166; rep. in the _Indian Antiquary_, 1888), Dr. M. A. Stein has demonstrated that the legend PAONANO PAO on the coins of the Yue-Chi or Indo-Scythian Kings (Kanishka, Huvishka, Vasudeva), is the exact transcription of the old Iranian title _Shāhanān Shāh_ (Persian _Shāhan-shāh_), “King of Kings”; the letter P, formerly read as P(_r_), has since been generally recognised, in accordance with his interpretation as a distinct character expressing the sound _sh_.
+In his paper on _Zoroastrian Deities on Indo-Scythians’ Coins_
+(_Babylonian and Oriental Record_, August, 1887, pp. 155–166; rep. in the _Indian Antiquary_, 1888), Dr. M. A. Stein has demonstrated that the legend PAONANO PAO on the coins of the Yue-Chi or Indo-Scythian Kings (Kanishka, Huvishka, Vasudeva), is the exact transcription of the old Iranian title _Shāhanān Shāh_ (Persian _Shāhan-shāh_), “King of Kings”; the letter P, formerly read as P(_r_), has since been generally recognised, in accordance with his interpretation as a distinct character expressing the sound _sh_.
 
                    4.—PAMIR. (Vol. i. pp. 174–175.)
 
@@ -27231,7 +27236,8 @@ Thickness ⅛ inch (nearly).—A brass or bronze object, cast. Probably portion 
 
                     7.—FIRE-ARMS. (Vol. i. p. 342.)
 
-From a paper on _Siam’s Intercourse with China_, published by Lieutenant-Colonel Gerini in the _Asiatic Quarterly Review_ for October, 1902, it would appear that fire-arms were mentioned for the first time in Siamese Records during the Lāu invasion and the siege of Swankhalôk (from 1085 to 1097 A.D.); it is too early a date for the introduction of fire-arms, though it would look “much more like an anachronism were the advent of these implements of warfare [were] placed, in blind reliance upon the _Northern Chronicles_, still a few centuries back. The most curious of it all is, however, the statement as to the weapons in question having been introduced into the country from China.” Following W. F. Mayers in his valuable contributions to the _Jour. North-China B. R. A. S._, 1869–1870, Colonel Gerini, who, of course, did not know of Dr. Schlegel’s paper, adds: “It was not until the reign of the Emperor Yung Lê, and on occasion of the invasion of Tonkin in A.D. 1407, that the Chinese acquired the knowledge of the propulsive effect of gunpowder, from their vanquished enemies.”
+From a paper on _Siam’s Intercourse with China_, published by
+Lieutenant-Colonel Gerini in the _Asiatic Quarterly Review_ for October, 1902, it would appear that fire-arms were mentioned for the first time in Siamese Records during the Lāu invasion and the siege of Swankhalôk (from 1085 to 1097 A.D.); it is too early a date for the introduction of fire-arms, though it would look “much more like an anachronism were the advent of these implements of warfare [were] placed, in blind reliance upon the _Northern Chronicles_, still a few centuries back. The most curious of it all is, however, the statement as to the weapons in question having been introduced into the country from China.” Following W. F. Mayers in his valuable contributions to the _Jour. North-China B. R. A. S._, 1869–1870, Colonel Gerini, who, of course, did not know of Dr. Schlegel’s paper, adds: “It was not until the reign of the Emperor Yung Lê, and on occasion of the invasion of Tonkin in A.D. 1407, that the Chinese acquired the knowledge of the propulsive effect of gunpowder, from their vanquished enemies.”
 
                    8.—LA COUVADE. (Vol. ii. p. 91.)
 
@@ -27325,7 +27331,8 @@ Vogels,[35] M. Léopold Delisle, Herr A. Bovenschen,[36] and last, not least, Dr
 
 In a repertory of _La Librairie de la Collégiale de Saint Paul à Liège au XVᵉ. Siècle_, published by Dr. Stanislas Bormans, in the _Bibliophile Belge_, Brussels, 1866, p. 236, is catalogued under No. 240: _Legenda de Joseph et Asseneth ejus uxore, in papiro. In eodem itinerarium Johannis de Mandevilla militis, apud guilhelmitanos Leodienses sepulti_.
 
-Dr. S. Bormans has added the following note: “Jean Mandeville, ou Manduith, théologien et mathématicien, était né à St. Alban en Angleterre d’une famille noble. On le surnomma pour un motif inconnu, _ad Barbam_ et _magnovillanus_. En 1322, il traversa la France pour aller en Asie, servit quelque temps dans les troupes du Sultan d’Egypte et revint seulement en 1355 en Angleterre. Il mourut à Liège chez les Guilhemins, le 17th Novembre, 1372. Il laissa au dit monastère plusieurs MSS. de ses œuvres fort vantés, tant de ses voyages que de la médecine, écrits de sa main; il y avait encore en ladite maison plusieurs meubles qu’il leur laissa pour mémoire. Il a laissé quelques livres de médecine qui n’ont jamais été imprimés, des _tabulae astronomicae_, de _chorda recta et umbra, de doctrina theologica_. La relation de son voyage est en latin, français et anglais; il raconte, en y mêlant beaucoup de fables, ce qu’il a vu de curieux en Egypte, en Arabie et en Perse.”
+Dr. S. Bormans has added the following note: “Jean Mandeville, ou Manduith, théologien et mathématicien, était né à St. Alban en
+Angleterre d’une famille noble. On le surnomma pour un motif inconnu, _ad Barbam_ et _magnovillanus_. En 1322, il traversa la France pour aller en Asie, servit quelque temps dans les troupes du Sultan d’Egypte et revint seulement en 1355 en Angleterre. Il mourut à Liège chez les Guilhemins, le 17th Novembre, 1372. Il laissa au dit monastère plusieurs MSS. de ses œuvres fort vantés, tant de ses voyages que de la médecine, écrits de sa main; il y avait encore en ladite maison plusieurs meubles qu’il leur laissa pour mémoire. Il a laissé quelques livres de médecine qui n’ont jamais été imprimés, des _tabulae astronomicae_, de _chorda recta et umbra, de doctrina theologica_. La relation de son voyage est en latin, français et anglais; il raconte, en y mêlant beaucoup de fables, ce qu’il a vu de curieux en Egypte, en Arabie et en Perse.”
 
 Then is inserted, an abstract from Lefort, _Liège Herald_, at the end of the 17th century, from _Jean d’Outremeuse_, which we quote from another publication of Dr. Bormans’ as it contains the final sentence:
 “Mort enfin, etc.” not to be found in the paper of the _Bibliophile Belge_.
@@ -34262,7 +34269,8 @@ by H. MASPERO, p. 8, of _Bul. Ecole franç. Ext. Orient_, XII., No. 1,
 
 XV., p. 28 n. Of the Khitán but one inscription was known and no key.
 
-Prof. Pelliot remarks, _Bul. Ecole franç. Ext. Orient_, IV., July-Sept., 1904: “In fact a Chinese work has preserved but five k’i-tan characters, however with the Chinese translation.” He writes to me that we do not know _any_ k’itan inscription, but half a dozen characters reproduced in a work of the second half of the fourteenth century. The Uíghúr alphabet is of Aramean origin through Sogdian; from this point of view, it is not necessary to call for Estranghelo, nor Nestorian propaganda. On the other hand we have to-day documents in Uíghúr writing older than the _Kudatku Bilik_.
+Prof. Pelliot remarks, _Bul. Ecole franç. Ext. Orient_, IV.,
+July-Sept., 1904: “In fact a Chinese work has preserved but five k’i-tan characters, however with the Chinese translation.” He writes to me that we do not know _any_ k’itan inscription, but half a dozen characters reproduced in a work of the second half of the fourteenth century. The Uíghúr alphabet is of Aramean origin through Sogdian; from this point of view, it is not necessary to call for Estranghelo, nor Nestorian propaganda. On the other hand we have to-day documents in Uíghúr writing older than the _Kudatku Bilik_.
 
                               BOOK FIRST.
 
@@ -34273,7 +34281,8 @@ ACCOUNT OF REGIONS VISITED OR HEARD OF ON THE JOURNEY FROM THE LESSER
 
 VI., p. 63. “There is also on the river, as you go from Baudas to Kisi, a great city called Bastra, surrounded by woods, in which grow the best dates in the world.”
 
-“The products of the country are camels, sheep and dates.” (At Pi-ssï-lo, Basra. CHAU JU-KWA, p. 137.)
+“The products of the country are camels, sheep and dates.” (At
+Pi-ssï-lo, Basra. CHAU JU-KWA, p. 137.)
 
 VI., pp. 63, 65. “In Baudas they weave many different kinds of silk stuffs and gold brocades, such as _nasich_, and _nac_, and _cramoisy_, and many other beautiful tissue richly wrought with figures of beasts and birds.”
 
@@ -34312,7 +34321,8 @@ XVII., p. 90. “There are also plenty of veins of steel and _Ondanique_.”
 
 “The _ondanique_ which Marco Polo mentions in his 42nd chapter is almost certainly the _pin t’ieh_ or ‘pin iron’ of the Chinese, who frequently mention it as coming from Arabia, Persia, Cophene, Hami, Ouigour-land and other High Asia States.” (E. H. PARKER, _Journ. North China Br. Roy. Asiatic Soc._, XXXVIII., 1907, p. 225.)
 
-XVIII., pp. 97, 100. “The province that we now enter is called REOBARLES.... The beasts also are peculiar.... Then there are sheep here as big as asses; and their tails are so large and fat, that one tail shall weight some 30 lbs. They are fine fat beasts, and afford capital mutton.”
+XVIII., pp. 97, 100. “The province that we now enter is called
+REOBARLES.... The beasts also are peculiar.... Then there are sheep here as big as asses; and their tails are so large and fat, that one tail shall weight some 30 lbs. They are fine fat beasts, and afford capital mutton.”
 
 Prof. E. H. PARKER writes in the _Journ. of the North China Branch of the Royal Asiatic Soc._, XXXVII., 1906, p. 196: “Touching the fat-tailed sheep of Persia, the _Shan-haï-king_ says the Yuëh-chï or Indo-Scythy had a ‘big-tailed sheep,’ the correct name for which is _hien-yang_. The Sung History mentions sheep at Hami with tails so heavy that they could not walk. In the year 1010 some were sent as tribute to China by the King of Kuché.”
 
@@ -34413,7 +34423,8 @@ XXII., p. 128 n.
 
                               TUN-O-KAIN.
 
-Major Sykes had adopted Sir Henry Yule’s theory of the route from Kuh-benan to Tun. He has since altered his opinion in the _Geographical Journal_, October, 1905, p. 465: “I was under the impression that a route ran direct from Kubunán to Tabas, but when visiting this latter town a few months ago I made careful inquiries on the subject, which elicited the fact that this was not the case, and that the route invariably followed by Kubunán-Tabas caravans joined the Kermán-Rávar-Naiband route at Cháh-Kuru, 12 miles south of Darbana.
+Major Sykes had adopted Sir Henry Yule’s theory of the route from Kuh-benan to Tun. He has since altered his opinion in the _Geographical Journal_, October, 1905, p. 465: “I was under the impression that a route ran direct from Kubunán to Tabas, but when visiting this latter town a few months ago I made careful inquiries on the subject, which elicited the fact that this was not the case, and that the route invariably followed by Kubunán-Tabas caravans joined the
+Kermán-Rávar-Naiband route at Cháh-Kuru, 12 miles south of Darbana.
 It follows this track as far as Naiband, whence the route to Tabas branches off; but the main caravan route runs _viâ_ Zenagan and Duhuk to Tun. This new information, I would urge, makes it almost certain that Ser Marco travelled to Tun, as Tabas falls to the west of the main route. Another point is that the district of Tabas only grows four months’ supplies, and is, in consequence, generally avoided by caravans owing to its dearness.
 
 “In 1893 I travelled from Tun to the south across the Lut as far as Cháh Kuru by this very route, and can testify to the general accuracy of Ser Marco’s description,[1] although there are now villages at various points on the way. Finally, as our traveller especially mentions Tonocain, or Tun va Kain, one is inclined to accept this as evidence of first-rate importance, especially as it is now corroborated by the information I gained at Tabas. The whole question, once again, furnishes an example of how very difficult it is to make satisfactory inquiries, except on the spot.”
@@ -34480,7 +34491,8 @@ XXII., p. 126.
 
                                 TUTIA.
 
-“It seems that the word is ‘the Arabicized word _dúdhá_, being Persian for “smokes.”’ There can be little doubt that we have direct confirmation of this in the Chinese words _t’ou-t’ieh_ (still, I think, in use) and _t’ou-shih_, meaning ‘_tou_-iron’ and ‘_t’ou_-ore.’
+“It seems that the word is ‘the Arabicized word _dúdhá_, being
+Persian for “smokes.”’ There can be little doubt that we have direct confirmation of this in the Chinese words _t’ou-t’ieh_ (still, I think, in use) and _t’ou-shih_, meaning ‘_tou_-iron’ and ‘_t’ou_-ore.’
 The character _T’ou_ 鍮 does not appear in the old dictionaries; its first appearance is in the History of the Toba (Tungusic) Dynasty of North China. This History first mentions the name ‘Persia’ in A.D. 455 and the existence there of this metal, which, a little later on, is also said to come from a State in the Cashmeer region. K’ang-hi’s seventeenth-century dictionary is more explicit: it states that Termed produces this ore, but that ‘the true sort comes from Persia, and looks like gold, but on being heated it turns carnation, and _not_ black.’
 As the Toba Emperors added 1000 new characters to the Chinese stock, we may assume this one to have been invented, for the specific purpose indicated.’” (E. H. PARKER, _Asiatic Quart. Rev._, Jan., 1904, pp. 135–6.) Prof. Parker adds the following note, _l.c._, p. 149: “Since writing the above, I have come across a passage in the ‘History of the Sung Dynasty’ (chap. 490, p. 17) stating that an Arab junk-master brought to Canton in A.D. 990, and sent on thence to the Chinese Emperor in Ho Nan, ‘one vitreous bottle of _tutia_.’ The two words mean ‘metropolis-father,’ and are therefore without any signification, except as a foreign word. According to Yule’s notes (I., p. 126), _tútiá_, or _dudhá_, in one of its forms was used as an eye-ointment or collyrium.”
 
@@ -34651,7 +34663,8 @@ XXXVII., p. 191, n. 1.
 
 XXXVII., p. 192.
 
-I have embodied, in Vol. II., p. 595, of Marco Polo, some of the remarks of Sir Aurel Stein regarding Pein and Uzun Tati. In _Ancient Khotan_, I., pp. 462–3, he has given further evidence of the identity of Uzun Tati and P’i mo, and he has discussed the position of Ulūg-Ziārat, probably the Han mo of Sung Yun.
+I have embodied, in Vol. II., p. 595, of Marco Polo, some of the remarks of Sir Aurel Stein regarding Pein and Uzun Tati. In _Ancient Khotan_, I., pp. 462–3, he has given further evidence of the identity of Uzun Tati and P’i mo, and he has discussed the position of
+Ulūg-Ziārat, probably the Han mo of Sung Yun.
 
 XXXVII., p. 191; II., p. 595.
 
@@ -34693,7 +34706,9 @@ Stein remarks, _Ruins of Desert Cathay_, I., p. 343: “Broad geographical facts
 In his third journey (1913–1916), Stein left Charchan on New Year’s Eve, 1914, and arrived at Charkhlik on January 8, saying: “It was from this modest little oasis, the only settlement of any importance in the Lop region, representing Marco Polo’s ‘City of Lop,’ that I had to raise the whole of the supplies, labour, and extra camels needed by the several parties for the explorations I had carefully planned during the next three months in the desert between Lop-nor and Tunhuang.”
 
 “The name of LOB appears under the form _Lo pou_ in the _Yuan-shi_, _s.a._ 1282 and 1286. In 1286, it is mentioned as a postal station near those of K’ie-t’ai, Che-ch’an and Wo-tuan. Wo-tuan is Khotan.
-Che-ch’an, the name of which reappears in other paragraphs, is Charchan. As to K’ie-t’ai, a postal station between those of Lob and Charchan, it seems probable that it is the Kätäk of the _Tarikh-i-Rashidi_.” (PELLIOT.)
+Che-ch’an, the name of which reappears in other paragraphs, is
+Charchan. As to K’ie-t’ai, a postal station between those of
+Lob and Charchan, it seems probable that it is the Kätäk of the _Tarikh-i-Rashidi_.” (PELLIOT.)
 
 See in the _Journ. Asiatique_, Jan.–Feb., 1916, pp. 117–119, Pelliot’s remarks on _Lob, Navapa_, etc.
 
@@ -34832,7 +34847,8 @@ XLVI., p. 232.
                             KARACATHAYANS.
 
 “There seems to be no doubt that Kerman in South Persia is the city to which the Kara-Cathayan refugee fled from China in 1124; for Major Sykes, in his recent excellent work on Persia, actually mentions [p. 194] the Kuba Sabz, or ‘Green Dome,’ as having been (until destroyed in 1886 by an earthquake) the most conspicuous building, and as having also been the tomb of the Kara-Khitai Dynasty. The late Dr.
-Bretschneider (_N. China B. R. As. Soc. Journal_, Vol. X., p. 101) had imagined the Kara-Cathayan capital to be Kerminé, lying between Samarcand and Bokhara (see _Asiatic Quart. Rev._ for Dec., 1900, ‘The Cathayans’). Colonel Yule does not appear to be quite correct when he states (p. 232) that ‘the Gurkhan himself is not described to have extended his conquests into Persia,’ for the Chinese history of the Cathayan or Liao Dynasties distinctly states that at Samarcand, where the Cathayan remained for ninety days, the ‘King of the Mohammedans’ brought tribute to the emigrant, _who then went West as far as K’i-r-man_, where he was proclaimed Emperor by his officers. This was on the fifth day of the second moon in 1124, in the thirty-eighth year of his age, and he then assumed the title of _Koh-r-han_” (E. H.
+Bretschneider (_N. China B. R. As. Soc. Journal_, Vol. X., p. 101) had imagined the Kara-Cathayan capital to be Kerminé, lying between Samarcand and Bokhara (see _Asiatic Quart. Rev._ for Dec., 1900, ‘The Cathayans’). Colonel Yule does not appear to be quite correct when he states (p. 232) that ‘the Gurkhan himself is not described to have extended his conquests into Persia,’ for the Chinese history of the Cathayan or Liao Dynasties distinctly states that at Samarcand, where the Cathayan remained for ninety days, the ‘King of the Mohammedans’ brought tribute to the emigrant, _who then went West as far as
+K’i-r-man_, where he was proclaimed Emperor by his officers. This was on the fifth day of the second moon in 1124, in the thirty-eighth year of his age, and he then assumed the title of _Koh-r-han_” (E. H.
 Parker, _Asiatic Quart. Rev._, Jan., 1904, pp. 134–5.)
 
 XLVI., p. 236.
@@ -34905,7 +34921,9 @@ LV., p. 268, n. 2. In the _Yuan Shi_, XX. 7, and other Chinese Texts of the Mong
 
 LVI., p. 269. “The people there are called MESCRIPT; they are a very wild race, and live by their cattle, the most of which are stags, and these stags, I assure you, they used to ride upon.”
 
-B. Laufer, in the _Memoirs of the American Anthropological Association_, Vol. IV., No. 2, 1917 (_The Reindeer and its Domestication_), p. 107, has the following remarks: “Certainly this is the reindeer. Yule is inclined to think that Marco embraces under this tribal name in question characteristics belonging to tribes extending far beyond the Mekrit, and which in fact are appropriate to the Tungus; and continues that Rashid-eddin seems to describe the latter under the name of Uriangkut of the Woods, a people dwelling beyond the frontier of Barguchin, and in connection with whom he speaks of their reindeer obscurely, as well as of their tents of birchbark, and their hunting on snowshoes. As W. Radloff [_Die Jakutische Sprache, Mém. Ac. Sc.
+B. Laufer, in the _Memoirs of the American Anthropological
+Association_, Vol. IV., No. 2, 1917 (_The Reindeer and its
+Domestication_), p. 107, has the following remarks: “Certainly this is the reindeer. Yule is inclined to think that Marco embraces under this tribal name in question characteristics belonging to tribes extending far beyond the Mekrit, and which in fact are appropriate to the Tungus; and continues that Rashid-eddin seems to describe the latter under the name of Uriangkut of the Woods, a people dwelling beyond the frontier of Barguchin, and in connection with whom he speaks of their reindeer obscurely, as well as of their tents of birchbark, and their hunting on snowshoes. As W. Radloff [_Die Jakutische Sprache, Mém. Ac. Sc.
 Pet._, 1908, pp. 54–56] has endeavoured to show, the Wooland Uryangkit, in this form mentioned by Rashid-eddin, should be looked upon as the forefathers of the present Yakut. Rashid-eddin, further, speaks of other Uryangkit, who are genuine Mongols, and live close together in the Territory Barguchin Tukum, where the clans Khori, Bargut, and Tumat, are settled. This region is east of Lake Baikal, which receives the river Barguchin flowing out of Lake Bargu in an easterly direction.
 The tribal name Bargut (_–t_ being the termination of the plural) is surely connected with the name of the said river.”
 
@@ -35162,7 +35180,8 @@ The slab _King kiao pei_, bearing the inscription, was found, according to Fathe
 
 In 1907, a Danish gentleman, Mr. Frits V. Holm, took a photograph of the tablet as it stood outside the west gate of Si-ngan, south of the road to Kan Su; it was one of five slabs on the same spot; it was removed without the stone pedestal (a tortoise) into the city on the 2nd October 1907, and it is now kept in the museum known as the _Pei lin_ (Forest of Tablets). Holm says it is ten feet high, the weight being two tons; he tried to purchase the original, and failing this he had an exact replica made by Chinese workmen; this replica was deposited in the Metropolitan Museum of Art in the City of New York, as a loan, on the 16th of June, 1908. Since, this replica was purchased by Mrs. George Leary, of 1053, Fifth Avenue, New York, and presented by this lady, through Frits Holm, to the Vatican. See the November number (1916) of the _Boll. della R. Soc. Geog. Italiana_. “The Original Nestorian Tablet of A.D. 781, as well as my replica, made in 1907,” Holm writes, “are both carved from the stone quarries of Fu Ping Hien; the material is a black, sub-granular limestone with small oolithes scattered through it” (Frits V. Holm, _The Nestorian Monument_, Chicago, 1900). In this pamphlet there is a photograph of the tablet as it stands in the Pei lin.
 
-Prof. Ed. Chavannes, who also visited Si-ngan in 1907, saw the Nestorian Monument; in the album of his _Mission archéologique dans la Chine Septentrionale_, Paris, 1909, he has given (Plate 445) photographs of the five tablets, the tablet itself, the western gate of the western suburb of Si-ngan, and the entrance of the temple _Kin Sheng Sze_.
+Prof. Ed. Chavannes, who also visited Si-ngan in 1907, saw the
+Nestorian Monument; in the album of his _Mission archéologique dans la Chine Septentrionale_, Paris, 1909, he has given (Plate 445) photographs of the five tablets, the tablet itself, the western gate of the western suburb of Si-ngan, and the entrance of the temple _Kin Sheng Sze_.
 
 Cf. Notes, pp. 105–113 of Vol. I. of the second edition of _Cathay and the Way thither_.
 
@@ -35701,7 +35720,8 @@ IX., p. 289.
 
                                SUMATRA.
 
-In 1017, an embassy was sent to the Court of China by Haji Sumutrabhūmi, “the king of the land of Sumutra” (Sumatra). The envoys had a letter in golden characters and tribute in the shape of pearls, ivory, Sanscrit, books folded between boards, and slaves; by an imperial edict they were permitted to see the emperor and to visit some of the imperial buildings. When they went back an edict was issued addressed to their king, accompanied by various presents, calculated to please them. (GROENEVELDT, _Notes on the Malay Archipelago_, p. 65.)
+In 1017, an embassy was sent to the Court of China by Haji
+Sumutrabhūmi, “the king of the land of Sumutra” (Sumatra). The envoys had a letter in golden characters and tribute in the shape of pearls, ivory, Sanscrit, books folded between boards, and slaves; by an imperial edict they were permitted to see the emperor and to visit some of the imperial buildings. When they went back an edict was issued addressed to their king, accompanied by various presents, calculated to please them. (GROENEVELDT, _Notes on the Malay Archipelago_, p. 65.)
 G. Ferrand writes (_J. As._, Mars–Avril, 1917, p. 335) that according to the texts quoted by him in his article the island of Sumatra was known to the Chinese under the name _Sumuṭa = Sumutra_, during the first years of the eleventh century, nearly 300 years before Marco Polo’s voyage; and under the name of _Šumuṭra_, by the Arab sailors, previously to the first voyage of the Portuguese in Indonesia.
 
 IX., p. 287.
@@ -35714,7 +35734,8 @@ XI., pp. 304–5.
 
                               SAGO TREE.
 
-Sago Palm = _Sagus Rumphianus_ and _S. Lævis_ (DENNYS).—“From Malay _sāgū_. The farinaceous pith taken out of the stem of several species of a particular genus of palm, especially _Metroxylon laeve_, Mart., and _M. Rumphii_, Willd., found in every part of the Indian Archipelago, including the Philippines, wherever there is proper soil.”
+Sago Palm = _Sagus Rumphianus_ and _S. Lævis_ (DENNYS).—“From Malay _sāgū_. The farinaceous pith taken out of the stem of several species of a particular genus of palm, especially _Metroxylon laeve_,
+Mart., and _M. Rumphii_, Willd., found in every part of the Indian Archipelago, including the Philippines, wherever there is proper soil.”
 (_Hobson-Jobson_.)
 
 XII., p. 306. “In this island [Necuveran] they have no king nor chief, but live like beasts. And I tell you they go all naked, both men and women, and do not use the slightest covering of any kind.”
@@ -35809,7 +35830,8 @@ Sir Walter ELLIOT, K.C.S.I., to whom Yule refers for the information given about
 
 “The Chief Engineer, who meanwhile had himself examined the edifice, and had directed the District Engineer to prepare a small estimate for its repair, reported that the first only of the above reasons had any weight, and that it would be met if Colonel O’Connell’s estimate, prepared under his own orders, received the sanction of Government. He therefore recommended that this should be given, and the tower allowed to stand....
 
-“The Chief Engineer’s proposal did not meet with approval, and on the 28th August 1867, the following order was made on the Jesuits’ petition: ‘The Governor in Council is pleased to sanction the removal of the old tower at Negapatam by the officers of St. Joseph’s College, at their own expense, and the appropriation of the available material to such school-building purposes as they appear to have in contemplation.
+“The Chief Engineer’s proposal did not meet with approval, and on the 28th August 1867, the following order was made on the Jesuits’ petition: ‘The Governor in Council is pleased to sanction the removal of the old tower at Negapatam by the officers of St. Joseph’s
+College, at their own expense, and the appropriation of the available material to such school-building purposes as they appear to have in contemplation.
 
 “The Fathers were not slow in availing themselves of this permission.
 The venerable building was speedily levelled, and the site cleared.”
@@ -36090,7 +36112,8 @@ consuetudinibus orientalium.
 
 II., p. 534.
 
-PARIS, see No. 18—Bibliothèque Nationale Département des Manuscrits—Livre des Merveilles, Odoric de Pordenone, Mandeville, Hayton, etc.—Reproduction des 265 miniatures du Manuscrit français 2810 de la Bibliothèque Nationale. Paris, Imprimerie Berthaud frères, 31, rue de Bellefond, 2 vol. in–8.
+PARIS, see No. 18—Bibliothèque Nationale Département des
+Manuscrits—Livre des Merveilles, Odoric de Pordenone, Mandeville, Hayton, etc.—Reproduction des 265 miniatures du Manuscrit français 2810 de la Bibliothèque Nationale. Paris, Imprimerie Berthaud frères, 31, rue de Bellefond, 2 vol. in–8.
 
 Marco Polo, Planches, 1–84.
 

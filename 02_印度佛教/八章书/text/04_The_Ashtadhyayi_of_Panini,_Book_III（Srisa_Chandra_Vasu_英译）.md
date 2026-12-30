@@ -57,13 +57,15 @@ w>o->
 
 JlUithubiti:
 
-Published by Satyajnan Chaterji, ‘ at the Panini Office,
+Published by Satyajnan Chaterji,
+‘ at the Panini Office,
 
 1SD4.
 
 - APC'
 
-GSNTKAL archaeological LIBRARY. NEW iJELHl.
+GSNTKAL archaeological
+LIBRARY. NEW iJELHl.
 
 DaU.1 ^ . .7-;. ^7. .
 
@@ -146,7 +148,8 @@ This is an aphorism intended solely to regulate the sense of others.
 From this place forward up to the end of the Fifth Book, whatsoever we shall treat of,will get the name of ‘Pratyaya' or an affix, except the 'prakriti* or base (such as Rn^, in III. r. 5 arc bases, the affi.x being «*(), the ‘upapada’ or dependent word (such as in III. 2. 24 arc upapadas), the ‘upadhi*
 
 pr attribute, the special cause that occasions changes (such as 7^ in III. 2. 25 is an upddhi); in the sutra. III. 2. 25, the word is a prakriti, ffir and ’trti are upapadas, tjj is an upAdhi, the affix being the substitute and the augment.
-Such as the affixes ustrq;, »nfrar^ taught in III, r. 96, as ‘to be done'.
+Such as the affixes ustrq;, »nfrar^ taught in III, r. 96, as
+‘to be done'.
 
 II ^ n il ) II
 
@@ -429,7 +432,8 @@ THW:, Ii
 II ;sr3r?t»-?rv grew q ? 7r ^ r »TTfn 11
 
 13. The alBx ^rnsr in the sense of becoming
-■what the thing previously was not, is employed after the words srtffw, &c. and after those that end with the affix zrt (T. 4.57), when these words do not take the aflSlx (T. 4. 60).
+■what the thing previously was not, is employed after the words srtffw, &c. and after those that end with the affix zrt (T. 4.57), when these words do not take the aflSlx
+(T. 4. 60).
 
 Thus ^tTfwrarS or ‘he becomes red’; tj hjm # or ‘he
 
@@ -515,7 +519,8 @@ w II II ^r«T-
 
 vi»j ^*1
 
-»f%: II <iw:i,i«^iTjiMv.i5^«^ gFCHur 55 *t# jfWRilr *nrRi 11 II <? 5 Tr«^!n 11
+»f%: II <iw:i,i«^iTjiMv.i5^«^ gFCHur 55 *t# jfWRilr *nrRi 11
+II <? 5 Tr«^!n 11
 
 16. The affix spot is employed in the sense
 of ejecting, after the words 5rr«r ‘vapour’ and 3 ^ ‘heat' as the object of the action.
@@ -536,7 +541,8 @@ II «^ 5 T 5 f?!wtfTf>*rvRT ar?T»s«pr II
 
 17. The affix ^*r^, in the sense of making,
 
-comes after these words, as the object of the action, viz :—‘sound’, ^ ‘hostility’, ^5if ‘strife’, sw ‘cloud’, ‘sin’ and ‘cloud’.
+comes after these words, as the object of the action, viz :—‘sound’, ^ ‘hostility’, ^5if ‘strife’, sw ‘cloud’,
+‘sin’ and ‘cloud’.
 
 Thus, ‘he makes a noise’. So also $rnrff, as^r-
 
@@ -640,7 +646,8 @@ II gtiT f*iv ^«T5y stto nn f5T sj!T»r ftr^jRjprt
 II
 
 21. The affix iu the sense of making,
-comes after these 'words as the object of the action viz: gtrt ‘shaving’, Ptm ‘mixture’, ‘soft’, ‘salt’, wn ‘vow’, ^ ‘dress’, ‘plough’, ^ ‘strife’, ‘done’, and mm ‘matted hair’.
+comes after these 'words as the object of the action viz: gtrt ‘shaving’, Ptm ‘mixture’, ‘soft’, ‘salt’, wn
+‘vow’, ^ ‘dress’, ‘plough’, ^ ‘strife’, ‘done’, and mm ‘matted hair’.
 
 Thxis 5«i*rRl ‘he shaves’; Prv^iRr ‘he mixes’; ‘he softens or
 
@@ -1039,7 +1046,8 @@ II fMl »r$, sTsirrm^, war'llf iFRumfl;, Rrtf?
 qtTt: wmpnr^ iSTrf^T >wfii 11 11
 
 39. srnt. is optionally affixed, when follows?
-after these verbs ’ft ‘to fear’, iff ‘to be ashamed’, ^ ‘to nou¬ rish’, I *to sacrifice’; and when hpi i.s affixed, the effect is as if there were ^ elision and the roots belonged to HvMi class.
+after these verbs ’ft ‘to fear’, iff ‘to be ashamed’, ^ ‘to nou¬ rish’, I *to sacrifice’; and when hpi i.s affixed, the effect is as if there were ^ elision and the roots belonged to
+HvMi class.
 
 The efiFect of is to cause redui>lication by rule VI. l. lo. As f%Hflii.«*K or fitirm. or Brfm, f«r*irr 5 ^^(T or arniT, or
 
@@ -1333,13 +1341,15 @@ Thus ‘he painted or wrote’ ; 'he sprinkled’; and
 
 'he called or challenged’.
 
-II 11 T < Tf^ II anBT ^ t c^q , STT, f^fq, ) II
+II 11 T < Tf^ II anBT ^ t c^q ,
+STT, f^fq, ) II
 
 u RiTf^%Rf 9irf«r#T?5 «ir<T: 5T??rfir«rr*t.>i
 
 54. After the verbs and i. w is op¬
 
-tionally the substitute of r-e^r, when the affizes ^of the Atmauepada follow.
+tionally the substitute of r-e^r, when the affizes ^of the
+Atmauepada follow.
 
 Thus Mfsrm or 'he painted’; srf^n or srlk^ff ‘he sprinkled’; •irps or 'he challenged’.
 
@@ -1389,7 +1399,8 @@ II
 
 II
 
-68 . And, optionally siy^is the substitute of ^ 5 ? after the verbs w‘to grow old’, 5^i»viJto stiffen’ wnand * 5 ^ ‘to go', y,''! and ‘to steal, ‘to go’ and ‘to grow’, when the terminations of the Parasmaipada are em¬ ployed.
+68 . And, optionally siy^is the substitute of ^ 5 ? after the verbs w‘to grow old’, 5^i»viJto stiffen’ wnand * 5 ^
+‘to go', y,''! and ‘to steal, ‘to go’ and ‘to grow’, when the terminations of the Parasmaipada are em¬ ployed.
 
 Thus anrm^ or 'he grew old’; or »T??^ft?^_'he stififen-
 
@@ -1435,7 +1446,9 @@ fw t II ip II II tr^:, ( ir :) ii
 60. f^is the substitute of after the verb
 79 ‘to go’, when the affix n follows.
 
-The affix here means the third person singular tense-affix of the Atmanepada; as ‘he went’; but not sO in the dual'and plural; as ‘they two went’; 'they went'; *n^-f T=*mf^
+The affix here means the third person singular tense-affix of the
+Atmanepada; as ‘he went’; but not sO in the dual'and plural; as
+‘they two went’; 'they went'; *n^-f T=*mf^
 
 (the affix n being elided by rule VI. 4. 104).
 
@@ -1699,13 +1712,15 @@ This debars The indicatory of the affix shows that the
 
 affix ^ is to be placed after the last vowel of the root; see Sfltra L i. 47. As
 
-^+’'r+^+fir=» ‘he obstructs’. So also fSlsT^ ‘he splits’. The indicatory is for the sake of sfitra VI. 4. 23.
+^+’'r+^+fir=» ‘he obstructs’. So also fSlsT^
+‘he splits’. The indicatory is for the sake of sfitra VI. 4. 23.
 
 ^ : u ac « II ^-3rrf%-fr5i ^ ;, ii
 
 n a^>pi htRi ii
 
-Y9. The affix 3 comes after the roots of the Tanadi class and after the verh ‘to make’ when a s&rvadh&tuka affix follows, signifying the agent.
+Y9. The affix 3 comes after the roots of the
+Tanadi class and after the verh ‘to make’ when a s&rvadh&tuka affix follows, signifying the agent.
 
 This debars 5ji^. As n^+ 3 +fn=®?pftfiT ‘he expands’; fr+s+fir s= ‘he makes’. Though the root fi is included in the list of the Tan 4 di verbs, for which see Dh&tup&tha, yet its separate enunciation in the present sdtra is for the sake of making a restrictive rule with regard to this verb; that is to say, the root qj is a Tanftdi root only for the purposes of taking the affix 7 ; all the other operations of Tan&di verbs are not to be performed upon it. Thus the rule II. 4. 79. does not apply to s^. Thus and Mfifirr: ; the elision being compulsory and not optional.
 
@@ -1879,7 +1894,8 @@ H »r n
 ^TMgfrU II fcjvf»T*r^»^*?Ri^T?rgfir'f ^rxsjrjq*!isnr 11
 
 89. The affix *niv (III. 1. 67) aud P^q (III. 1. 62)
-are not employed in the reflexive voice of the verbs ‘to milk’, 'to fall in drops’ aud str ‘to bow’.
+are not employed in the reflexive voice of the verbs
+‘to milk’, 'to fall in drops’ aud str ‘to bow’.
 
 The affixes 79^ and Prci are used in forming the reflexive verbs, when the action affecting the agent is similar to the action which affects the object. With regard to, the root the affix is only prohibited by the present sfltra ; the ftq being optionally employed by rule III. i. 63, as Mjrvr or Hftff *ff: ‘the cow flows or flowed of itself or qrwY*?
 
@@ -1941,14 +1957,16 @@ ferring to verbal roots, the word implied in a term exhi¬ bited in the locative
 
 Thus in sfitra HI. 2. the word is exhibited in the 7th
 
-case ; therefore the word implied by the word ^ 4 rnj, namely, the word having the accusative case, will be called 3TT4. Thus ‘a potter’; here the word is an upapada.
+case ; therefore the word implied by the word ^ 4 rnj, namely, the word having the accusative case, will be called 3TT4. Thus
+‘a potter’; here the word is an upapada.
 
 U II Ff, ) li
 
 9 f%r: II 8?(%R?vntTRninf jinri; fiW5 T^ htRt 11
 
 93. In this portion of the S&tras in which
-there is a reference to verbal roots, any affix except (tense-affixe.s), is called fw.
+there is a reference to verbal roots, any affix except
+(tense-affixe.s), is called fw.
 
 Thus the affixes &c. are • All affixes up to the end of this Book belong to this class. These are affixes by which substantives are form¬ ed from verbal roots ; and they have, therefore, most aptly been termed primary affixes. Words formed by these affixes will be Pr&tipadikas or crude forms or nominal bases ( I. 2. 46). Thus y + Why do •
 
@@ -2132,7 +2150,8 @@ vfti; II 'nr^i «rat pan f¥rmi?n n«f qfi!m«n •Tfn^t>f a m<ronn II
 
 101 . The woi'de «T<»a and na? are irregularly foimed, having the sense of ‘condemnable’, ‘saleable’ and ‘unobstructable’ respectively.
 
-Thus, •TPDi Tni 'censurable sin’.* Another and regular form is This is formed by adding the affix to the’ root by III. i. io6. So also «r>a; aK*n5T: 'saleable blanket’ ; T'»nT; ifl: 'saleable cow’. The other and regular form is formed by the addition of "nif.. So also jjnn nv? 'unobstructed
+Thus, •TPDi Tni 'censurable sin’.* Another and regular form is
+This is formed by adding the affix to the’ root by III. i. io6. So also «r>a; aK*n5T: 'saleable blanket’ ; T'»nT; ifl: 'saleable cow’. The other and regular form is formed by the addition of "nif.. So also jjnn nv? 'unobstructed
 
 by hundred’; Vfnin 'unobstructed by thousand’. The other and regular form is nrnr from the root \ ‘to choose’, nv? means a girl choosing her own husband and is non-obstructable by any body. The word nnf in the sfitra is in the feminine gender, and it is in this gender only that the word is so form¬ ed. In the masculine gender, the word is regularly formed ; thus puf
 
@@ -2265,7 +2284,8 @@ murder’. So also ‘killing a horse’.
 
 When not in construction with a noun, the form is *rr?i: ‘a blow’ (fs^-f-This verb does not take the affix «»im.in denoting condition, there being no example of such formation.
 
-Why do we say ‘when not taking a preposition’ ? Observe Jmnt ‘there is a combat’.
+Why do we say ‘when not taking a preposition’ ? Observe Jmnt
+‘there is a combat’.
 
 ^f^r^3]|<:'^2q; wq^ U ^0<5 II q^r f^ II ^TTfl-
 
@@ -2435,7 +2455,8 @@ Thus ‘the Pushya asterism’. It is so called because ob¬
 
 jects are nourished under the influences of this asterism. ftr^-l-app^ <= ‘the asterism Siddhya’ another name of Pushya, so-called because things are accom¬ plished under the influence of this star.
 
-When not the names of asterisms, the forms are ‘nourishing’, ‘accomplishing’. .
+When not the names of asterisms, the forms are ‘nourishing’,
+‘accomplishing’. .
 
 BK. III. Ch. I. § 117-119.]
 
@@ -2582,7 +2603,8 @@ tR (God) -f (to sacrifice)= faRrs’Rr; always used as feminine, an+7^05 (to ask
 
 only when the word g» follows : and when the sense is that of ‘gold’. When it does not mean ‘gold’, the form is rr'^rt^r i
 
-II II q^Rf II qr-f^:, qq?T ll II wqtRfnnt 11
+II II q^Rf II qr-f^:, qq?T ll
+II wqtRfnnt 11
 
 124. The affix 'nw comes after a verb that
 ends in w (long or shoii;), or in a consonant.
@@ -2812,13 +2834,15 @@ The following arc q^ff words :—q^, ?r^, qq-, qq, wq, qq q??, qq?, qH ntt KTr. 
 
 The e in qq^ &c., shows that the feminine of these is formed by long f (IV. I. IS). The qqr^ class is an srrfrfqqcr: 1 sifqqfV. qaq^ n q^qq: t
 
-•TOT qrqqraqq eqm Rn.qRq ^qqqrqq: 11 In fact the affix comes after all verbs, and is not exclusively con¬ fined to the verbs above enumerated. The affix srq, therefore, debars vor and may be taken to be the universal affix, and by its help the forms like &c. may be explained.
+•TOT qrqqraqq eqm Rn.qRq ^qqqrqq: 11
+In fact the affix comes after all verbs, and is not exclusively con¬ fined to the verbs above enumerated. The affix srq, therefore, debars vor and may be taken to be the universal affix, and by its help the forms like &c. may be explained.
 
 U •
 
 qf^: II qqqq»^ iTtq.'^: iTcrm: fqr^rqv qjqrq^t qqJq II
 
-135, After a verb ending in a consonant but preceded by q. q or qc dong or short), au<.l after the verbs HT ‘to know’, ^ ‘to please’, and « ‘to scatter’, comes the aflSx
+135, After a verb ending in a consonant but preceded by q. q or qc dong or short), au<.l after the verbs
+HT ‘to know’, ^ ‘to please’, and « ‘to scatter’, comes the aflSx
 
 *q(H).
 
@@ -2855,7 +2879,8 @@ II «
 I) e?rra' srfHtvft ?rTK5«i: n
 
 137. The ajffix (»t) is employed after the roots
-«rr‘to dv' ,Tr’, ‘to smell’, **Hr‘to blow’, ^snek’, and lu ‘to see’ .ylien there is a preposition along with these roots.
+«rr‘to dv' ,Tr’, ‘to smell’, **Hr‘to blow’, ^snek’, and lu
+‘to see’ .ylien there is a preposition along with these roots.
 
 Thus TH.+'Tf+tf = 3 ?r + ^ 4 ->T (VII. 3. 78)=3j«t^ nom. sing, ^fwir: ; so also f^f^rw-; afenr: and firfsTsj.: 1 3 W+«Tr + 3 T = TH;+' 4 *f 4 -»T= (VII. 3. 78);
 
@@ -2878,7 +2903,8 @@ The affix na. ‘ Bk. III. Ch. I. § 138-140.
 
 ’ffrRr-wfVwr;, ^ (trO 11
 
-^Rt: II arym^*^ fw«Tr^s'!r; ^rsiwjft n^ftr 11 II sfy ^t T^ w II
+^Rt: II arym^*^ fw«Tr^s'!r; ^rsiwjft n^ftr 11
+II sfy ^t T^ w II
 
 uh I fts# wirrsTP^ II
 
@@ -2970,7 +2996,8 @@ The APnx shvun.
 
 Thus j+i!r = 4> + H (VII. 2. iiS) = Tr«r: (VI. I. 78) ‘burning’. So also ;ft+i!r = *ft+»T='Tm: ‘leading’.
 
-Why do we say 'when used without a preposition’ ? Observe 'burning’; ‘friendship’.
+Why do we say 'when used without a preposition’ ? Observe
+'burning’; ‘friendship’.
 
 II fintw 11
 
@@ -3053,7 +3080,8 @@ II II TT^rf^ II If;, if,
 ww: II siiarar nafn aiir^ ^ 11
 
 148. After the verb ft, also the affix is
-employed when the agent so expressed denotes ‘rice’ and ‘time’.
+employed when the agent so expressed denotes ‘rice’ and
+‘time’.
 
 The verb ct denotes two verbs ‘to abandon’ and fniF ‘to go’ both belonging to the Third Conjugation, forming and as 3'rd per. sing.
 Thus eT.+«^T..=fW 5 T: ‘a kind of rice’ (that which jdAdti ‘leaves off all water) ‘a year* (that which///;/* ‘goes through' all conditions.)
@@ -3405,7 +3433,8 @@ The affix ta.
 
 vRS: II »Wf« II
 
-frFif^»Iii «n^f^^ jpiPT»Tii II f4»^gri5^*n II . II ^Ripn^^ 11
+frFif^»Iii «n^f^^ jpiPT»Tii
+II f4»^gri5^*n II . II ^Ripn^^ 11
 
 n f*T^ II
 
@@ -3454,7 +3483,8 @@ The affix ta.
 II fSrwT sirrr*! htRi 11
 
 17. TJie affix ? is employed after tlie verb ^
-‘to go’, wheu the words in composition with it are r»i?Tr ‘alms', «S*Tf ‘army’ and »W 2 r ‘having taken’.
+‘to go’, wheu the words in composition with it are r»i?Tr
+‘alms', «S*Tf ‘army’ and »W 2 r ‘having taken’.
 
 The of the words ‘in the locative case’ does not extend to
 
@@ -3469,7 +3499,8 @@ with an army ; •rr^rii^; ‘one who goes after having taken’.
 II jrw H1THH HIT HTflT II
 
 18. The affix s comes after the verb « ‘to move’
-when the words in composition with it, are ^r.-, wb: and HIT, all meaning ‘in front of or before’.
+when the words in composition with it, are ^r.-, wb: and
+HIT, all meaning ‘in front of or before’.
 
 As qr: erm = 5r;er: ‘who goes in front, a harbinger’. So also Him-Hr; and htoc ‘going in front, a leader’.
 
@@ -3522,10 +3553,15 @@ vfvT: II u
 «rtFrf II II
 
 21. The affix e comes after the verb fr ‘to m ake
-■when the following words are in composition with it:— ‘by day’, fT»?T ‘light’, HnErr ‘night’, >nir ‘splendour’, »it: ‘light’,.
-JBir ‘work’, ^ ‘end’, ‘endless’, wff ‘beginning’, ^ ‘many’, Hifft 'benediction', ‘what’, ‘writing’,
+■when the following words are in composition with it:—
+‘by day’, fT»?T ‘light’, HnErr ‘night’, >nir ‘splendour’, »it: ‘light’,.
+JBir ‘work’, ^ ‘end’, ‘endless’, wff ‘beginning’, ^
+‘many’, Hifft 'benediction', ‘what’, ‘writing’,
 
-‘writing’, .<rfw ‘oblation’,»»% ‘devotion’, ^ ‘agent’, f-n^ ‘paint¬ ing’, ‘field’, words denoting numerals, wyr ‘thigh’, w ‘hand’, •rr ‘day’, ‘what’, ww ‘that’, ‘bow’ and ‘wound’.
+‘writing’, .<rfw ‘oblation’,»»% ‘devotion’, ^ ‘agent’, f-n^ ‘paint¬
+ing’, ‘field’, words denoting numerals, wyr ‘thigh’, w
+‘hand’, •rr ‘day’, ‘what’, ww ‘that’, ‘bow’ and
+‘wound’.
 
 Both the words 'harma and 'sup* are understood in this aphorism; that is to say, sometimes these upapadas stand as accusative case and sometimes they have other cases, as the construction may require. This affix z comes when the sense is not that of cause &c., as it was in the last sdtra.
 
@@ -3575,9 +3611,12 @@ w II II
 ^PH: II avcWEwvifr n >inf?r 11
 
 23. The affix ? does not come after the verb
-fi 'to make’, when the following words are in composi¬ tion with it:—‘sound’, ‘verse’, Tiraif ‘quarrel’, *imr ‘praise’, ^‘enmity’, ^i 2 ‘flattery’, ^,5 ‘thi-ead’, »i^ ‘hymns.’ and 4^ ‘word’.
+fi 'to make’, when the following words are in composi¬ tion with it:—‘sound’, ‘verse’, Tiraif ‘quarrel’, *imr
+‘praise’, ^‘enmity’, ^i 2 ‘flattery’, ^,5 ‘thi-ead’, »i^ ‘hymns.’ and 4^ ‘word’.
 
-This prohibition relates even when the sense Is that of cause, habit && The affix ar being prohibited, the general affix hc^ takes its place. As ‘sounding, sonorous’; ^ 5 ?t<«^lT: ‘a verse-maker’ ; ‘one who foments
+This prohibition relates even when the sense Is that of cause, habit &&
+The affix ar being prohibited, the general affix hc^ takes its place. As
+‘sounding, sonorous’; ^ 5 ?t<«^lT: ‘a verse-maker’ ; ‘one who foments
 
 quarrels’; riniraiTr: ‘a writer of G&this or prakritee verses’; vraHTC: ‘an enemy'*;
 
@@ -3755,7 +3794,8 @@ Thus «l^T5^qTfn«q^5F»T: 'breaking down banks’(such as a chariot, river, ele
 II FF W FT^HflFFTF^: CHUHimr HfRi II
 
 32. The affix <3?i. comes after the verb flrj ‘to
-lick’ when the object in composition with it, is the word Ff ‘the shoulder of an ox’ or sr* ‘a cloud'.
+lick’ when the object in composition with it, is the word
+Ff ‘the shoulder of an ox’ or sr* ‘a cloud'.
 
 As »ff:‘the shoulder-licking cow*; qi^:‘the cloud-licking
 
@@ -3835,7 +3875,8 @@ in drinking an epithet of Agni, a flash of lightning’. So qTfi!J«r«IT: <Tvup
 
 II »Tt: 11
 
-^^11 Prf ^ II ii fwr 11 II ^ ^ fa?m«t Ptirt??! ii
+^^11 Prf ^ II ii fwr 11
+II ^ ^ fa?m«t Ptirt??! ii
 
 BK III. Ch. II. § 38, 39]
 
@@ -3941,7 +3982,8 @@ II ^ ^Ri >Tar Jl»zr^ II
 II ^TTff%vT|- H?rrf^'>t fTT 5 =ar^f^ j?*fi^fff 11
 
 43. The affix comes after the verh f; ‘to
-make’ when the words ‘cloud', ^rf*i 'misfortune’ and *nr ‘fear’ are in composition as objects.
+make’ when the words ‘cloud', ^rf*i 'misfortune’ and *nr
+‘fear’ are in composition as objects.
 
 As ‘producing clouds' ; ‘giving pain’; ‘frightful’.
 
@@ -3955,7 +3997,8 @@ II iw II 11 grur,
 ^1%; II WH Rth hi Hr d n u n _.<« T 4 l 'HHrruH 11
 
 44. And the affix sror^as well as comes after
-the verb fr ‘to make’ when the words «?h ‘happiness’, ‘pleasant’ and hi ‘joy’ are in composition as objects.
+the verb fr ‘to make’ when the words «?h ‘happiness’,
+‘pleasant’ and hi ‘joy’ are in composition as objects.
 
 The word ‘and’ denotes that the affix is also to be included.
 
@@ -4037,11 +4080,14 @@ Bk. III. Ch. II. § 48 ] The affix da.
 II CT^ 11
 
 48. The affix » comes after the verb ^ ‘to
-go’ when in composition with the following words as its objects :—‘end’, ‘excessive’, ‘road’, ‘far’,, trr ‘across’, ‘all’ and hstfet ‘endless’.
+go’ when in composition with the following words as its objects :—‘end’, ‘excessive’, ‘road’, ‘far’,, trr
+‘across’, ‘all’ and hstfet ‘endless’.
 
 The anuvritti of the word does not extend to this. As STPfirr:
 
-‘having gone to the end, thoroughly conversant’; Wflsem: ‘going too fast’.; ‘a way-farcr’ ; ‘going to a distant place’ ; ‘completely familiar’; ‘going everywhere, the Supreme Being’; ‘going to infinity, moving
+‘having gone to the end, thoroughly conversant’; Wflsem: ‘going too fast’.;
+‘a way-farcr’ ; ‘going to a distant place’ ; ‘completely familiar’;
+‘going everywhere, the Supreme Being’; ‘going to infinity, moving
 
 -for ever’.
 
@@ -4115,7 +4161,8 @@ II \o II II.
 ) II
 
 50. The affix » comes after the verb ^ ‘to kill’
-when it is compounded with the preposition »iT, when the object in composition with it, is the word^ ‘pain’ or ‘darkness’.
+when it is compounded with the preposition »iT, when the object in composition with it, is the word^
+‘pain’ or ‘darkness’.
 
 As, : 2<r:‘the pain-allayer/. e. the son’; ‘the dark-
 
@@ -4224,7 +4271,8 @@ The affix khyuh.
 H^[n II
 
 56. The affix when the sense of the word
-to be formed is that of an instrumental agent, comes after the verb ff ‘to make’, when the following words are in composition with it as objects;—ww ‘i*ich’, ‘fortunate’, ‘grey’, ‘TV ‘naked’, H!V ‘blind’ and firr lileasant’, provided that these words have the sense of the words formed by the affix though not actually ending in the affix
+to be formed is that of an instrumental agent, comes after the verb ff ‘to make’, when the following words are in composition with it as objects;—ww ‘i*ich’, ‘fortunate’,
+‘grey’, ‘TV ‘naked’, H!V ‘blind’ and firr lileasant’, provided that these words have the sense of the words formed by the affix though not actually ending in the affix
 
 The affix fee (V. 4. 50 ) is added to a noun when it is in composi¬ tion with the verbs »^‘to become’, J»i ‘to make’ and ‘to be’ ; its force being that a thing attains to a condition in which it previously was not. The frr being an optional affix, its sense is two-fold ; namely, words ending in and words not ending in Both may have the force of f^T- !In the present sCitra, however, the words that actually end in have been excluded, while words which do not take the affix Psr, but have the force of are included in the present sQtra.
 
@@ -4238,7 +4286,8 @@ Why do we say ‘when the force is that of the affix f^’ ? Otherwise wnw’ *.
 
 is joined with what it previously was not joined, namely with oil, yet as the radical word is not prominent here, the sense is not that of and hence this counter-example.
 
-Why do we say ‘when not ending in the affix ? Observe smd)' ‘they nuke rich by this’. Here the affix is not employed.
+Why do we say ‘when not ending in the affix ? Observe smd)'
+‘they nuke rich by this’. Here the affix is not employed.
 
 It might be objected ; ‘well if is not used, then the affix must be used (III. 3. 117) as there is no difference between and F^?^;both •having the efficient portion w ; what is then the use of prohibiting ? We reply, ‘because there is this prohibition, when the affi.x rjwis not employed the affix will also be not employed. Thus by implication the affix is also prohibited. The prohibition of f<T in this sftlra is for the sake of the ap¬ horisms that follow’.
 
@@ -4471,7 +4520,8 @@ The affix vit.
 
 437
 
-the verb ^ when it is in composition with the words ‘oblation of food to deceased ancestors’, jifru ‘faeces’ and
+the verb ^ when it is in composition with the words
+‘oblation of food to deceased ancestors’, jifru ‘faeces’ and
 
 ‘water’.
 
@@ -4649,7 +4699,8 @@ The w is indicatory and is useful in including the affix in the larger group cal
 
 Why has this sfttra been made, since the affix fir-q would have been valid even by aphorism 7 S ^ The shtra has been separately made to show that it is a restrictive rule here. The form is found in the Chhandas only', and not in the ordinary literature.
 
-ii 11 ii amr:, KiistTr-tsOrti:, % 11
+ii 11 ii amr:,
+KiistTr-tsOrti:, % 11
 
 efsf: II »Tf9PTn^«it Vj|?l»-?i: Ppra ^rsTT.
 
@@ -4744,7 +4795,10 @@ Thus ^+5il+R!TfH = 1 st sing, ‘who eats his meal
 
 hot’. So also &c.
 
-Why do we say ‘when it does not mean a genus’ ? Witness HTfrcjrJTr-,^^j^-.the inviter of Brihmanas’. We cannot form BTW*yiii^<fi-Why do we. say‘when habit is to be expressed’? Witness ‘he sometimes eats hot’.
+Why do we say ‘when it does not mean a genus’ ? Witness HTfrcjrJTr-
+,^^j^-.the inviter of Brihmanas’. We cannot form BTW*yiii^<fi-
+Why do we. say‘when habit is to be expressed’? Witness
+‘he sometimes eats hot’.
 
 "Though the anuvritti of the word ‘supi’was understood in this a^ horism its repetition here declares that upasargas are not included. This is contested by the author of the SiddhAnta Kaumudi. According to him this affix
 
@@ -4764,7 +4818,8 @@ H H u«if^ II II
 
 II aaara aaa^ 11
 
-79 . The affix ferfa comes after a verb when it is in composition with a word denoting an object of comparispn, exi>ressiug the agent, the sense of the affix being ‘doing something like that’, that is to say, when the
+79 . The affix ferfa comes after a verb when it is in composition with a word denoting an object of comparispn, exi>ressiug the agent, the sense of the affix being
+‘doing something like that’, that is to say, when the
 
 Bk. III. Ch. II. § 8o, 8i.]
 
@@ -4912,7 +4967,8 @@ II STBTf^ SKRiryitq iTTfs iWl II
 
 The affix kvip. [Bk. Ill, Ch. II. § 88, 89,
 
-kill’with the sense of past time, when the following words in the accusative case are in comi)osition; *rw‘a Brdhmana’, ‘a foetus’ and ‘V^ntra’.
+kill’with the sense of past time, when the following words in the accusative case are in comi)osition; *rw‘a
+Brdhmana’, ‘a foetus’ and ‘V^ntra’.
 
 As TOf 5 T^, 1st. sing. ‘who has killed a Brahmana’; ‘who
 
@@ -4949,7 +5005,8 @@ Diversely we find also and f^ravnu. i
 11 ii
 
 89. The affix fiprr comes after the verb ft ‘to
-make’ with the sense of past time, when the following words in the accusative case are in composition:— ^ ‘we)r, ^ ‘action’, tw ‘sin’, »iw ‘hymn’ and 5 ’’*! ‘virtue’.
+make’ with the sense of past time, when the following words in the accusative case are in composition:— ^
+‘we)r, ^ ‘action’, tw ‘sin’, »iw ‘hymn’ and 5 ’’*! ‘virtue’.
 
 Bk. III. Ch. II. § 90-92.] The affix kvip.
 
@@ -5328,7 +5385,8 @@ Vart, —The above rule applies only in connection with waking after regular sle
 
 II 11 II II
 
-II h Ri ii II TCtiJ ^ 5 n^f%irr^ ii
+II h Ri ii
+II TCtiJ ^ 5 n^f%irr^ ii
 
 111, Tho affix conies after a verbal root employed in the sense of past before the commencement of the current day.
 
@@ -5340,9 +5398,11 @@ Why have we explained anadyatana as a Bahuvrihi compound ? Be¬ cause when there
 
 to-day or yesterday’. In such a case the affix is 55?;,
 
-Vart The affix is also employed in signifying what is not wit¬ nessed by the narrator, when it relates to a well-known public event which can form the object of perception by the narrator. Thus in speaking of a recent public occurrence we may say:—frr^FF'the Yavanas have besieged SAketa’; ‘the Yavanas have besieged MAdhyamika’.
+Vart The affix is also employed in signifying what is not wit¬ nessed by the narrator, when it relates to a well-known public event which can form the object of perception by the narrator. Thus in speaking of a recent public occurrence we may say:—frr^FF'the Yavanas have besieged
+SAketa’; ‘the Yavanas have besieged MAdhyamika’.
 
-Why do we say ‘not witnessed by the speaker’? Observe 5 T»Tr?t ‘the sun arose*. Why do we say ‘a popular public event’ ? Observe
+Why do we say ‘not witnessed by the speaker’? Observe 5 T»Tr?t
+‘the sun arose*. Why do we say ‘a popular public event’ ? Observe
 
 ‘Devadatta has made the maf. Why do we say ‘which is the object of perception by the speaker’ ? Observe sitinT flF^ ‘VAsudeva killed
 
@@ -5416,7 +5476,8 @@ In the above examples, the verb ‘to go’ is the sign, and the ‘eating or
 115. The affix comes after a verb lu the
 sense of the past before the commencement of the cur¬ rent day and unperceived by the nai-rator.
 
-The word qfrtT ‘unperceived’ qualifies the words ‘past’ and ‘non-current day* understood in this aphorism.
+The word qfrtT ‘unperceived’ qualifies the words ‘past’ and
+‘non-current day* understood in this aphorism.
 
 ‘Well, are not the senses of verbs aU unperceived, since they are mere words, and words cannot be perceived? Exactly so; but in popular phraseology, ■the perception is imagined to attach to the agent with regard to certain verbs; this rule relates to cases where such perception does not take place. As, n?(rTt 'he did’; srfrr ‘he took’.
 
@@ -5756,7 +5817,8 @@ distils liquor’.
 
 As arf Hni/J^ii<Drr 4 ., ‘thou art worthy of this knowledge here’; >T<fSTiinf ‘thou art worthy of honor in this place’.
 
-Why do we say ‘when meaning to praise’ ? Witness Hlih ’qVfr ‘the thief deserves death’.
+Why do we say ‘when meaning to praise’ ? Witness Hlih ’qVfr
+‘the thief deserves death’.
 
 3TT II II IISTf,
 
@@ -5838,7 +5900,9 @@ verbs in the seu.se of the 'ageuts having such a habit &c';
 
 ‘to adorn’, ‘to expel’, ^ ‘to be born’,
 
-‘to be lipe’, ‘to fly’, 'to be mad’, ‘to shine’, »mrT ‘to be ashamed’, 'to be’; ^ ‘to grow’, «« ‘to bear’ and ‘to walk’.
+‘to be lipe’, ‘to fly’, 'to be mad’, ‘to shine’, »mrT
+‘to be ashamed’, 'to be’; ^ ‘to grow’, «« ‘to bear’ and
+‘to walk’.
 
 Bk. III. Ch. II. § 137-139.] The affix ksnu.
 
@@ -5859,7 +5923,8 @@ Vart :—The affix debares by anticipation the affix ^ of III. 2.
 137. The affix in the sense of ‘the agent
 having such a habit &c’, comes in the Chhandas after a verb that ends in the causative %.
 
-The Causatives take this affix in the Vedic literature. As ‘who hold the stones’ ; I
+The Causatives take this affix in the Vedic literature. As
+‘who hold the stones’ ; I
 
 II 11 II 'w,
 
@@ -5959,7 +6024,10 @@ Thus af^+fqr 5 c^=>ei 5 f+rT.,{VII. 2.52)= awifi^^ist. sing, awr^‘mix¬ ture�
 
 qfNrrff ‘reviling’; «rfwi^ ‘burning*; ‘beguiling’; ‘guilty’; Wf ‘hat¬
 
-ing’; ‘quarrelling’; ‘milking*; ‘uniting or concentrating*; •rrefl^ ‘playing’; Pitatfl ‘discriminating’; nrnft ‘renouncing’; enft 'yearning after*; *rr*fr ‘sharing*; arfa^nifl’ ‘transgressing’; arq'^rnfl’ ‘offending’; •ri'iWt ‘a thief; »f«rnTRff ‘attacking*. (VII. 3. 52 and 54).
+ing’; ‘quarrelling’; ‘milking*; ‘uniting or concentrating*; •rrefl^
+‘playing’; Pitatfl ‘discriminating’; nrnft ‘renouncing’; enft 'yearning after*; *rr*fr
+‘sharing*; arfa^nifl’ ‘transgressing’; arq'^rnfl’ ‘offending’; •ri'iWt ‘a thief; »f«rnTRff
+‘attacking*. (VII. 3. 52 and 54).
 
 The indicatory v of the affix shows that the final palatal is changed into a corresponding guttural before this affix.
 
@@ -5971,7 +6039,8 @@ cT^wrf^^) II
 
 143. The affix comes after the verbs
 
-‘to injure’, 5i?( ‘to embrace and sport’, ‘to praise’ and ‘to believe’, when these are in composition with the
+‘to injure’, 5i?( ‘to embrace and sport’, ‘to praise’ and
+‘to believe’, when these are in composition with the
 
 preposition i
 
@@ -6265,7 +6334,8 @@ yari .—The affix comes after the verb 'to kill’; and tliere is vocalisation 
 
 Tfn: II ftn 5 iiT m >T«rra n
 
-1G3. The affix comes, in the sense of ‘the agent having such a habit &c’, after the verbs f ‘to go’, =m ‘to destroy’, fti ‘to conquer’, and 5 ‘to flow’.
+1G3. The affix comes, in the sense of ‘the agent having such a habit &c’, after the verbs f ‘to go’, =m
+‘to destroy’, fti ‘to conquer’, and 5 ‘to flow’.
 
 The «r is indicatory in order to introduce the augment between the verb and the affix (VI. i. 71). Thus f-h«rT = f + «+^ = ?t^r:,fem. fwft ‘a tra¬ veller’; JT^C:, fern. snsO ‘transitory’; firm:, fern, ‘victorious’;
 
@@ -6480,7 +6550,8 @@ II \S9 II II
 
 11 «Tsnrf*4t vn^^Jiervgrsnf?^ •>
 
-1T7. The affix flw comes, in the sense of the agent having such a habit &c.’ after the verbs wist ‘to shine’ ‘to shine’, ‘to injure’, 'S^Jto shine’, anS ‘to be strong’, t 'to fill', w ‘to move rapidly’ and w 'to praise’, when it is preceded by the word »inni ‘a stone’.
+1T7. The affix flw comes, in the sense of the agent having such a habit &c.’ after the verbs wist ‘to shine’
+‘to shine’, ‘to injure’, 'S^Jto shine’, anS ‘to be strong’, t 'to fill', w ‘to move rapidly’ and w 'to praise’, when it is preceded by the word »inni ‘a stone’.
 
 Thus, tst sing, fipw ‘splendid’; hi?!, ist. sing, ht: ‘light’;
 
@@ -6656,7 +6727,8 @@ purify’ ill the sense of ‘the agent or the instrument* when it is respective
 
 That is to say, when applied to a Rishi the force is that of an in¬ strument, and when applied to a Devoid the force is that of an agent. As , ‘this sage is sacred’ithrough whose instrumentality one is sanctified) •Tfir: *Tf4*f jsrrn ‘the God Agni is sacred' (one that purifies), ‘let him purify me'. So also, x^i <rf^ # Hr I
 
-•fRr: 'W: II ^C3 II tx^tRt II Rt-TW:, II II jftnl HTfff II
+•fRr: 'W: II ^C3 II tx^tRt II Rt-TW:, II
+II jftnl HTfff II
 
 187. The verbal roots, marked with an indica¬
 tory {^, take the affix in denoting the present time.
@@ -6755,7 +6827,8 @@ as a rule); ‘skin’ (that which is lived in); so also ‘ashes’
 
 n ^ n 11 »rf%- 3 TT^:ii
 
-II Hfqvnfit sflW «l*^IV«i: fr«fT: nDTrl Hffiqr II II MfertH ii
+II Hfqvnfit sflW «l*^IV«i: fr«fT: nDTrl Hffiqr II
+II MfertH ii
 
 3. The words ‘garni’, &c. are valid forms, hav¬
 ing the ^ sense of the future time.
@@ -7036,7 +7109,8 @@ as ‘disease’ or ‘warmth’. The word meaning ‘touch’ is formed by addi
 
 II 11
 
-lY. The affix ‘ghafi’ comes after the verb ‘syi* (to move) when the agent is permanently fixed.
+lY. The affix ‘ghafi’ comes after the verb ‘syi*
+(to move) when the agent is permanently fixed.
 
 The word fwrt means an object remaining steady throughout any period of time. That which thus remaining permanent moves through any interval of time, will apply to the agent of the verb. Thus, g+ur»T=s?nr: 'an • essence’; as ‘the essence of sandal', »jtf4r?rrr: 'the essence of catechu’.
 
@@ -7078,12 +7152,14 @@ when the sense is that of an appellative, the word being related to the verb fro
 
 Thus imt; (». e. tl»^) *a dart, lit. that which men throw'; (i. e.
 
-n»l) ‘a sack, lit. that which men stitch together'; sir^rr; (/. e. aTffrfer ‘food, lit. that from which men take out the juice to nourish themselves'.
+n»l) ‘a sack, lit. that which men stitch together'; sir^rr; (/. e. aTffrfer
+‘food, lit. that from which men take out the juice to nourish themselves'.
 As flia-r^rsTifir; i
 
 Why do we say ‘not related as an agent'? Observe ‘a sheep, lit. that which looks helplessly'. Here the word is related to the verb Rmfw as agent, and the affix is consequently not v*l.
 
-Why do we say ‘when denoting an appellative? Observe ‘the mat must be made'.
+Why do we say ‘when denoting an appellative? Observe
+‘the mat must be made'.
 
 The force of in the sfitra is to indicate that trsr may be applied irre¬ gularly in cases where appellative is not meant: as 41^ tH; ‘what gift
 
@@ -7364,7 +7440,8 @@ II *wrw5*i ^ni fcm >T<rf?f,
 q^:, cmrSqiJr: II
 
 37. The affix ‘ghah’ comes after the roots ‘ni’
-(to lead), and ‘i’ (to go), when the prepositions ‘pari’ and ‘ni’ are respectively in composition with them, 'and when the words so formed respectively mean ‘a game’ and ‘propriety or arrangement or law’.
+(to lead), and ‘i’ (to go), when the prepositions ‘pari’ and
+‘ni’ are respectively in composition with them, 'and when the words so formed respectively mean ‘a game’ and ‘propriety or arrangement or law’.
 
 Here again we take help of I. 3. lo in interpreting this sfitra. The vcrlM + and rq-ff, take vH when respectively meaning 'gambling’ and •Htncss’. As qfhjjni^T ^irrrsi, 'he kills (or takes) many pieces by moving a chessman.’ Here qfct!Tr«r=?rHvqT«ra means 'the moving of chess-pieces from every side, and so winning the game*. So also fw+fo'-f *1=151
 
@@ -7421,7 +7498,8 @@ arftfa ‘he gathers with the stick the fruits hanging on the top of the tree’
 
 Why do we say ‘when not meaning to steal’ ? Observe js'uraavraoi 'the gathering of flowers by theft’.
 
-Vart .—Prohibition must be stated in the case of the word ‘gathering’; as ‘gathering of flowers by hand’.
+Vart .—Prohibition must be stated in the case of the word
+‘gathering’; as ‘gathering of flowers by hand’.
 
 118^11 II f^r-
 
@@ -7430,7 +7508,8 @@ WTO-farfw-^r6T-^inT»mrr^, arr^:, u
 II Pifn ^nctr a‘Ttr»iPTPr, ^«Tuf^ ftRT^sT..inaal Hafa vrratrrtv arafK arr^jat nafa n
 
 41. The affix ‘ghah’, comes after the root‘chi'
-(to gather), and ‘k’ is the substitute of the initial ‘ch’ in these senses viz.—*a dwelling’, ‘a fire on the funeral pile’, ‘the body’ and ‘collection.
+(to gather), and ‘k’ is the substitute of the initial ‘ch’ in these senses viz.—*a dwelling’, ‘a fire on the funeral pile’,
+‘the body’ and ‘collection.
 
 That in which people dwell (fSrwRr) is called Rrirtr: or ‘dwellingf’.
 That which is gathered together is called or 'funeral pile'. ^Rffr
@@ -7644,7 +7723,8 @@ Both the words ^a/i and vibh&shA are understood here. By ‘relation to commerce
 
 whether he be a trader or not.
 
-Why do we say ‘when belonging to commerce’ ? Observe ‘the whip of Devadatta*.
+Why do we say ‘when belonging to commerce’ ? Observe
+‘the whip of Devadatta*.
 
 ^ 11 11 II (?if;,farHnT,5,Tr5i) h
 
@@ -7734,7 +7814,8 @@ II >T3r?T II
 
 II 3rf%vTsf wrCTnTTsaif>i?f5r5wiu*t^ it
 
-68 . The affix ‘ap’ comes after the verbs ‘grah’, ‘VTi’» ‘d;*i’, ‘ni6chi’ and ‘gam’.
+68 . The affix ‘ap’ comes after the verbs ‘grah’,
+‘VTi’» ‘d;*i’, ‘ni6chi’ and ‘gam’.
 
 This debars vsf; and in the case of the affix is debarred. As iTf: 'a planet’; 'a boon’; 'tearing, a cave’; fsnj^r: 'certainty’; *m: 'march*.
 
@@ -7801,7 +7882,8 @@ Thus or ‘sound’; fq: or ‘laughter’. But with upasargas, we have only one
 U qq. Tq fq fq Mqvrqqt qqfq tl
 
 63. And the affix ‘ap’ comes optionally after
-the verb ‘yam’, when the upasargas ‘sam’, ‘upa’, ‘ni’ and ‘vi’ are in coriiposition; or even when it is upasarga-less.
+the verb ‘yam’, when the upasargas ‘sam’, ‘upa’, ‘ni’ and
+‘vi’ are in coriiposition; or even when it is upasarga-less.
 
 This debars vsT^. As qram: or amr: ‘restraint’; qq q pT: or qqjnr; ‘mar¬ riage’; fqqfq: or Prqq: 'restrictive rule"; or Rrerq: ‘check, distress’; qrq: or qq: i
 
@@ -7816,7 +7898,8 @@ Bk. hi. Ch. III. § 64-67.] The affix ap.
 It srrr? *TT «T? <TS FT 5 T II
 
 64. The affix 'ap’ comes optionally after the
-verbs ‘gad’ (to speak), ‘nad’ (to sound), ‘path’ (to read), ‘svan’ (to sound), 'when the upasarga ‘ni’ is in compo.sition with them.
+verbs ‘gad’ (to speak), ‘nad’ (to sound), ‘path’ (to read),
+‘svan’ (to sound), 'when the upasarga ‘ni’ is in compo.sition with them.
 
 This debars Thus fsrnf; or Pnrrf: 'recitation’; fspT^: or fipTff: ‘noise’; f^TS: or 'reading'; or ffre^r«T: ‘a noise’.
 
@@ -7829,7 +7912,8 @@ aT^nT^n, ar?) ii
 It ^cjr*jt ^ »TTqf*niY II
 
 65. The affix ‘ap’ comes optionally after the
-verb ‘kvai.i’(to jingle), when ‘ni’ is in composition with it, as well a.s when it is without any upasarga, or when ‘flute’ is meant.
+verb ‘kvai.i’(to jingle), when ‘ni’ is in composition with it, as well a.s when it is without any upasarga, or when
+‘flute’ is meant.
 
 This debars the affix tt^. Thus fsntilj: or firtmir; ‘a musical tone’, ^fcj: or ■frcT. 'sound’. When it refers to 'flute', it must have some upasarga not necessarily Pr; as i»>»-*iiiyij*iaTt ^ftor.
 
@@ -7880,7 +7964,8 @@ Instead of saying ‘the verb mad preceded by pra and sam takes the affix ap' wh
 
 ^9^^- ^^99 •l^'Sll 11 3T3T:, (aTR^) It
 
-G9. The affix ‘ajp’ comes after the verb ‘aj’ (to go), when theprepo-sitions ‘sam’ and ‘ut’ are in compo¬ sition, and the word so formed refers to beasts.
+G9. The affix ‘ajp’ comes after the verb ‘aj’
+(to go), when theprepo-sitions ‘sam’ and ‘ut’ are in compo¬ sition, and the word so formed refers to beasts.
 
 This debars The root wni ‘means to go, to throw’. When preced¬ ed by RiT, it means ‘a collection’; and preceded by un it means ‘driving’.
 As <T3wrI ‘a herd of cattle’; 'driving forth of cattle’.
@@ -7911,7 +7996,8 @@ II 3^ W tr^f^ U PrsT?^, (gri?) u
 II HIT*! II
 
 71. The affix ‘ap’ comes after the verb ‘sri’
-(to flow), ill the sense of impregnating (the covering of COW.S &c).
+(to flow), ill the sense of impregnating (the covering of
+COW.S &c).
 
 This debars The word inpi means ‘the first covering of a cow by a bull’. As rnryrar; ‘impregnation of cows’; q^in’THC: 'impregnation of cattle’.
 
@@ -7938,7 +8024,8 @@ qf%; II f?Ri#: 5 h?l:« 7 XTn:» 37 'ri irniqtqqRf 11
 73. The affix ‘ap’ comes after the verb ‘hve’
 when the word in composition is the upasarga ‘ah’, and the semi-vowel of the root is changed into its correspondmg vowel, when the word so formed means battle.
 
-As ‘battle’ (where they challenge each other). But otherwise Hfflq; ‘calling’.
+As ‘battle’ (where they challenge each other). But otherwise
+Hfflq; ‘calling’.
 
 fi H4 T * |XTTfT a ; II 3a II XT^fw II f^xrTTTI^, 3TTfT^;, (3TTiT,
 31X7^) II
@@ -7979,7 +8066,8 @@ m, 3TtiJ II
 »Rt.- II fFt^hftr^'mrf >irt ^ 1
 
 76. The affix ‘ap’ comes after the root ‘han’’
-when npasarga-less, in the sense of mere action, an I ‘vadha’ is the substitute of ‘han’ before this affix.
+when npasarga-less, in the sense of mere action, an I
+‘vadha’ is the substitute of ‘han’ before this affix.
 
 Thus fvr has udStta accent on its final. The affix which is anuddtta generally (III. i. 4) thus becomes ud&tta.
 
@@ -8283,7 +8371,8 @@ How do we get forms like M^?ur and mmit ? Plnini himself, in his sfltras, has us
 It »l't fir'W II
 
 96. Ill Mantra literature, ‘ktin’ acutely accent¬
-ed comes aftar the following roots, forming words in the feminine gender, denoting a mere action: —‘vrish’ (to rain), ‘ish’(to wish), ‘pach’(to cook),‘man’ (to think), ‘vid’(to know), ‘bhCl’(to be), ‘vi’ (to go, to consume) and ‘r&’ (to give).
+ed comes aftar the following roots, forming words in the feminine gender, denoting a mere action: —‘vrish’ (to rain),
+‘ish’(to wish), ‘pach’(to cook),‘man’ (to think), ‘vid’(to know), ‘bhCl’(to be), ‘vi’ (to go, to consume) and ‘r&’ (to give).
 
 The construction of this sCitra is anomalous. Instead of the bases be¬ ing put in the ablative case, they are put in the nominative case. Thus «fr: ‘raining’; ffe: ‘wishing’; tTmt: ‘cooking’; iifii: ‘thinking’; ‘knowing’;
 
@@ -8388,7 +8477,8 @@ Bk. III. Ch. III. g 102-104.) The affix an.
 
 * S19
 
-—The following words are .also irregularly formed ‘perambulation’; ‘attendance, service’; ‘hunting’; ‘the habit
+—The following words are .also irregularly formed
+‘perambulation’; ‘attendance, service’; ‘hunting’; ‘the habit
 
 of roaming about as a religious mendicant’.
 
@@ -8483,7 +8573,8 @@ II 11
 
 ^rf^asH II «T?^f II
 
-lOY. After verbs ending in ‘hi’, and after ‘4s’ (to sit) and ‘^ranth’ (to loose), there is the affix ‘yuch’ when the word to be formed is feminine.
+lOY. After verbs ending in ‘hi’, and after ‘4s’
+(to sit) and ‘^ranth’ (to loose), there is the affix ‘yuch’ when the word to be formed is feminine.
 
 This excludes the affix M (III. i. 102). Thus fr-}-fnj^=i»nfr; ^rR:+^=» wnirr (the 5 is elided by VI. 4- 51) ‘the causing to do’; graui ‘the causing to
 
@@ -8633,7 +8724,8 @@ The word means to curse. This supersedes the affixes &c. Thus
 
 he be disappointed’.
 
-Why do we say ‘when meaning to curse’? Observe sT^Ri??pear ‘the non-making of his mat’.
+Why do we say ‘when meaning to curse’? Observe sT^Ri??pear
+‘the non-making of his mat’.
 
 Why do we say ‘when sni is In composition’? Observe gfit^
 
@@ -8855,7 +8947,8 @@ ti ffh »
 123. Tlie word ‘udailka* is anomalous, wnon
 the sense of the root refers to subjects other than ‘water*.
 
-.L !s a-us ronn«J: ^+«,+.n 5 -«r Would not the affix have come by stltra III. 3 - 121, why then this aphorism ? This is made a separate aphorism in order to prohibit the applica¬ tion of the affix, where the word to be formed means 'water'.
+.L !s a-us ronn«J: ^+«,+.n 5 -«r
+Would not the affix have come by stltra III. 3 - 121, why then this aphorism ? This is made a separate aphorism in order to prohibit the applica¬ tion of the affix, where the word to be formed means 'water'.
 
 Thus ‘a leathern vessel for oil’.
 
@@ -8936,7 +9029,8 @@ II
 The affix yuch. [Bk. HI. Ch. III. § 127-130.
 
 127. The affix 'khar comes after the verbs
-‘bhh’ and ‘kri’, when the upapadas in composition with them are ‘agent’ and ‘object’ respectively, preceded by the words ‘ishad’ &c. in combination with them, meaning ‘hard or light’.
+‘bhh’ and ‘kri’, when the upapadas in composition with them are ‘agent’ and ‘object’ respectively, preceded by the words ‘ishad’ &c. in combination with them, meaning
+‘hard or light’.
 
 Thus HT ‘being enriched easily ’; JCl^l »w»j’‘to be enriched with
 
@@ -8963,7 +9057,8 @@ II iTT*rii«it «rainiV
 II
 
 129. The affix ‘yuch’ comes in the Chhandas,
-after roots having the sense of ‘to go’, when the word ‘ishad’ &c. meaning ‘lightly’ or ‘with difficulty’ are in com¬ position with such verbs.
+after roots having the sense of ‘to go’, when the word
+‘ishad’ &c. meaning ‘lightly’ or ‘with difficulty’ are in com¬ position with such verbs.
 
 This debars the affix Thus I I See T.S.
 
@@ -8982,7 +9077,8 @@ Bk. III. Ch, III. § 131.] Present tense affixes.
 
 531
 
-Thus STTH fnnr\ jtwiS nf; so also stpt wnd' nr u (Rig-Veda. X. r 12. 8).
+Thus STTH fnnr\ jtwiS nf; so also stpt wnd' nr u (Rig-
+Veda. X. r 12. 8).
 
 yar/.—In the modern Sanskrit, the affix lyuc/i' comes after the verbs wr«, ^3T. w, and as f ‘DuhsAsana’; jifpTT; ‘Duryodhana’;
 
@@ -9106,7 +9202,8 @@ a near Past or Future is meant, the Past and Future are not denoted as taught in
 
 Prohibition of second future. [Bk. III. Ch. III. § 136.
 
-the Imperfect and the. Second Future, but through the Aorist and the First Future.
+the Imperfect and the. Second Future, but through the
+Aorist and the First Future.
 
 The affixes (Imperfect Past) and 55^ (First Future), have been or¬ dained to come, when past time not belonging to the current day, and future time not belonging to the current day, are respectively indicated. The present shtra prohibits these two affixes. The word fnwnnrsni: means ‘performing an action wifh continuity’; and means ‘not remoteness of time, immediate¬ ness, without the intervention of anything of the same genus’. Thus lUTSsfN w^r»TW»r?nf (not 'h® food throughout his Ufe’; or JjtPuir 'he will
 
@@ -9128,7 +9225,9 @@ The double negative a arsninw ‘not non-today’ implies the proper cor¬ respo
 ’ni^rsr^, (^r^iipr^rT) 11
 
 136. The Futurity is not exi^ressed, as taught
-in III. 3. 15, through the Second Future, but through the First Future, when a statement is made of a limit on this (avara) side of another place.
+in III. 3. 15, through the Second Future, but through the
+First Future, when a statement is made of a limit on this
+(avara) side of another place.
 
 The phrase is valid in this sfltra also. The two conditions
 
@@ -9197,7 +9296,8 @@ II II xirf^ww^, (m-
 
 snnfirnrnirR) 11
 
-II *RT5T*ra?TTft^it Hf^fn wrw ttRhw uf^nn? ftr>innj»rpfWT»t^ Hffii, *r uRthut.' u
+II *RT5T*ra?TTft^it Hf^fn wrw ttRhw uf^nn? ftr>innj»rpfWT»t^
+Hffii, *r uRthut.' u
 
 138. Optionally so, when a decla ration is made
 with regard to that side of a limit of time.
@@ -9275,7 +9375,8 @@ by the rules of conjunction. The particle Kr in this aphorism has the force of l
 
 . II «ii?raf »r**r«nr»n^ tt
 
-142, The affix ‘Laf is ^^mployed after a root, whe^u it has in composition with it the words ‘api’ or jatu’, the sense im^flied by the sentence being that of ‘censure’.
+142, The affix ‘Laf is ^^mployed after a root, whe^u it has in composition with it the words ‘api’ or jatu’, the sense im^flied by the sentence being that of
+‘censure’.
 
 The word »T#r means ‘censure, ‘blame’. The affix stt lias been enjoined to come with a present signification, and would not have come to denote time in general, which, however, it does here, for here the Present tense is employed in preference to the tense required by the time of the action, which is totally . excluded. Hence the present sOtra.
 
@@ -9487,7 +9588,9 @@ u u rr^rf^ ii (-RnrNiT^) u
 ^rn: II 11
 
 151. In all other cases, -when wonder is impli¬
-ed by other words than ‘yachcha’ and ‘yatra’, the affix ‘Lpif is employed after a root, except when the word ‘yadi’ is used.
+ed by other words than ‘yachcha’ and ‘yatra’, the affix
+‘Lpif is employed after a root, except when the word
+‘yadi’ is used.
 
 In all other cases, that is to say, in cases where the words or mi are not employed, as well as where the word is not used, the First Future is used in preference to the Potential.
 
@@ -9562,7 +9665,8 @@ when the expectation (of a person or thing being able or comi^etent to do or suf
 The word fsiy is understood here. The word means supposi¬
 
 tion and expectation in the power or ability of another to perform any action.
-This word is here qualified by the sense of the word srst. The word 5T»t means 'adequate’; so that the above-mentioned must be completed, full and
+This word is here qualified by the sense of the word srst. The word 5T»t means
+'adequate’; so that the above-mentioned must be completed, full and
 
 true i, /. realised. The phrase qualifies st5t, and means if the non-
 
@@ -9593,7 +9697,8 @@ fiiMm II II 11
 \TT^, fw) II
 
 155. The affix ‘Lih’ is optionally employed
-after a verb when it has another verb which expresses ‘expectation’, in construction with it, but not so when the word ‘yat’ is used.
+after a verb when it has another verb which expresses
+‘expectation’, in construction with it, but not so when the word ‘yat’ is used.
 
 The whole of the last sfltra qualifies this sCitra; the ‘expectation’ indi¬ cated here being of the kind mentioned in the last sdtra and governed by the conditions laid down in that aphorism. The word by which an ‘expectation’ is expressed such as 5r>ir^ srfr, or is called This sOtra
 
@@ -9641,7 +9746,8 @@ U ^^3 II II V^^T-3T^, f^-
 u II
 
 157. The affixes ‘Lih’ and ‘hot’ are employed
-after a root, when another verb having the sense of ‘wishing, is in construction with it.
+after a root, when another verb having the sense of
+‘wishing, is in construction with it.
 
 This supersedes all other tense-affixes. When words expressing ‘wish’, such as Riu &c,are used, the Potential or Imperative is used; thus napf*t
 
@@ -9953,7 +10059,8 @@ is diflFerent from the conjugation of the ordinary which we have called the Pote
 
 long’!
 
-Why do we say ‘when denoting benediction*. Observe sflTfs ‘Devadatta lives long’.
+Why do we say ‘when denoting benediction*. Observe sflTfs
+‘Devadatta lives long’.
 
 ^ wnrR n ^38 11 11 % ^?rT-
 
@@ -9992,9 +10099,11 @@ The affix lan.
 
 »f?i: II RT^^’TT? u?*nfr h^Ri ^ ii
 
-1Y6. Wheii the word ‘m4fi’ is followed by ‘sma’, the affix ‘Lah’ as well as ‘Luh’ may be employed after a verbal root.
+1Y6. Wheii the word ‘m4fi’ is followed by
+‘sma’, the affix ‘Lah’ as well as ‘Luh’ may be employed after a verbal root.
 
-By 'BT we introduce gy into the aphorism. Thus >irw BRrtn^ or ‘let him not make’; iiRiTfr«^or ?r4hi^‘let him not take’.
+By 'BT we introduce gy into the aphorism. Thus >irw BRrtn^ or
+‘let him not make’; iiRiTfr«^or ?r4hi^‘let him not take’.
 
 BOOK THIRD.
 
@@ -10152,7 +10261,8 @@ II
 
 II fTT^ > 7 r 3 ?r»?^ 154 ^ 44 f^ ii
 
-6.* In the Vedas., the Aorist, Imperfect and Perfect are optionally employed in all tenses, in relation to verbs.
+6.* In the Vedas., the Aorist, Imperfect and
+Perfect are optionally employed in all tenses, in relation to verbs.
 
 The words and are understood here also. By
 
@@ -10182,7 +10292,8 @@ the Yedas, •wherever the Potential can be used.
 Thus in the sense of ‘command’ &c., ^5 may be employed instead of
 
 This is called the Vedic Subjunctive and is peculiar to the Vedas only.
-Thus srtRiv^ (Rig. II. 35- i) ‘may he make us beautiful’, nrfritn (Rig. I. 25. 12) 'may he increase’. (miRl Rrc?f (Rig. VII. 25. i) ‘may the thunder-bolt fall’.
+Thus srtRiv^ (Rig. II. 35- i) ‘may he make us beautiful’, nrfritn (Rig. I. 25. 12)
+'may he increase’. (miRl Rrc?f (Rig. VII. 25. i) ‘may the thunder-bolt fall’.
 
 (Rig. V. 37. S) ‘may he become’. So also ^?rr, fTf%<r?r, 5 ffiT ««iTTJirRii
 
@@ -10225,7 +10336,8 @@ The affixes kai and ishyai.
 
 [Bk. III. .Ch. IV. § 10.
 
-after roots with the force of the affix ‘tumun’, viz:— ‘se’, ‘sen’, ‘ase’, ‘asen’, ‘kse’, ‘kasen’, ‘adhyai’, ‘adhyain’, ‘kadhyai’, ‘kadhyaiu’, ‘6adhyai', 6adhyain’, ‘tavai’, ‘taveh’ and ‘taven’.
+after roots with the force of the affix ‘tumun’, viz:—
+‘se’, ‘sen’, ‘ase’, ‘asen’, ‘kse’, ‘kasen’, ‘adhyai’, ‘adhyain’, ‘kadhyai’, ‘kadhyaiu’, ‘6adhyai', 6adhyain’, ‘tavai’, ‘taveh’ and ‘taven’.
 
 In the Vedic literature the Infinitive is formed by the above 15 aflBxes. • These, when stripped of their indicatory letters, will be found to consist of the following five affixes :—(i) and ^ ii ( 2 )»Tt = 8 id. »re»iand II
 
@@ -10246,7 +10358,8 @@ Thus no special meaning having been attached to it will convey the mean¬ ing of
 
 (9) BKv^—T55r»»ft (Rig. VI. 60. 13). (10) I (II and 12)
 
-(Rig. rv. 27. 5); the accent however is on Pn (Rig. VI. 60. 13). (13) wl—fttnfftvsnr 1 (14) nfts;—« « nii
+(Rig. rv. 27. 5); the accent however is on Pn
+(Rig. VI. 60. 13). (13) wl—fttnfftvsnr 1 (14) nfts;—« « nii
 
 (Rig. X. 184. 3). (is) (Rig. I. 4 ®- 7 ); (i^ig- 1 - ^ 5 - 9 )i «
 
@@ -10332,7 +10445,8 @@ II fjTTrraii n
 15. The word ‘avachakshe’ie an anomalous
 IDassive participle in the Vedas.
 
-Thus f^err (Rig. IV. 58.5)=sTrTO*xmsxr^j sT?r-h ^=»?t^»?i I hc sdtra II. 4. 54 is not applied here.
+Thus f^err (Rig. IV. 58.5)=sTrTO*xmsxr^j sT?r-h ^=»?t^»?i
+I hc sdtra II. 4. 54 is not applied here.
 
 Hra-^ww,wr-Txg-F5i-^-^-f
 
@@ -10376,7 +10490,8 @@ Bk. III. Ch. IV. § 18. I9-] The affix ktva.
 5«5
 
 18. According to the opinion of the Eastern
-Grammarians^ the affix ‘ktv4’ comes after a verh, when there are in combination with it, the words ‘alam’ and ‘khalu’, expressing the sense of prohibition.
+Grammarians^ the affix ‘ktv4’ comes after a verh, when there are in combination with it, the words ‘alam’ and
+‘khalu’, expressing the sense of prohibition.
 
 The anuvritti of the words ‘in the Vedas &c’ does not extend further.
 Thus Hwi ‘do not make’; ‘do not drink’; ‘do not
@@ -10396,7 +10511,10 @@ IfT^, H
 II »Tnrt wsmnTrat u
 
 19. According to the opinion of the Northerii
-Grammarians, the affix ‘ktvd’is added to the root‘meh’ (to exchange), when the sense is that of interchange, (though the action denoted by the former word is not IDi’ior to the action denoted by the latter word).
+Grammarians, the affix ‘ktvd’is added to the root‘meh’
+(to exchange), when the sense is that of interchange,
+(though the action denoted by the former word is not
+IDi’ior to the action denoted by the latter word).
 
 Thus srrfHW ^^r^ ‘having offered an exchange, he asks’ H 74 -S+^^ = M7+»Tr+F^iir = ®TT + {% + 5^+n (VI. I. 45 and 7i)=*si4+fHm (VII. 4, 40).
 This is an optional rule, as the phrase ‘according'to the northern’ indicates.
@@ -10415,10 +10533,12 @@ The affix ktva. [Bk. III. Ch. IV. § 20, 21.
 
 SiU:
 
-^ U ^ U tT^rf^r II xit-37Z(T-^, % (^3?IT) II II <r?cr iT*«niT# swm ^ vinrl; h^Ri ir
+^ U ^ U tT^rf^r II xit-37Z(T-^, % (^3?IT) II
+II <r?cr iT*«niT# swm ^ vinrl; h^Ri ir
 
 20. The affix ‘ktv&’ is added to a root, to
-denote what is situate on that (para) side or on this (avara) side of something.
+denote what is situate on that (para) side or on this
+(avara) side of something.
 
 The situation on the qr ‘the other’ side and mr ‘this’ side, is called » Thus Mqrc?r srth^qlfi; Ruti; ‘the mountain is situate without having reached the river /'. e. on this side of the river, the river being on the other side.
 Here the word is qualified by the word srff which is the point from which the situation is taken; and which in this case, is on the other side of die mountain. Similarly q#u qft ‘the river is situate on the
@@ -10606,7 +10726,8 @@ head I will eat' ?
 II RrH«n5«rT? Rnidt hrIw 11
 
 29. When the object is compounded with it,
-the verb ‘dri6’ (to see), or ‘vid’ (to know), takes the affix ‘namul’, to denote the total number of such objects.
+the verb ‘dri6’ (to see), or ‘vid’ (to know), takes the affix
+‘namul’, to denote the total number of such objects.
 
 Thus RtTTfw 'he woos every girl that he sees /. g. all the girls
 
@@ -10701,7 +10822,8 @@ II
 ^rrt; II vwKxf^ ^ 4 ^ 11
 
 35. The affix ‘namul’ comes after the verb
-‘pish’ (to grind), when the words ‘Lushka’ (dry), ‘chhnra’ (powder), and ‘rhksha’ (dry), in the accusative case are compounded with it.
+‘pish’ (to grind), when the words ‘Lushka’ (dry), ‘chhnra’
+(powder), and ‘rhksha’ (dry), in the accusative case are compounded with it.
 
 Thus f 44 % = 144 % ‘he grinds it dry’; fir’rfe’ ‘he grinds
 
@@ -10817,7 +10939,8 @@ All the above, kraunch a-band/tan &c. are names of various sorts of 'bonds or kn
 II II TF^rf^ II
 
 43. The affix ‘namul’ comes after the roots
-‘iia6' (to perish) and ‘vah’ (to carry), when the words ‘jiva’ (life) and ‘imrusha’ (person) expressing the agent of these verbs, are respectively in construction with them.
+‘iia6' (to perish) and ‘vah’ (to carry), when the words ‘jiva’
+(life) and ‘imrusha’ (person) expressing the agent of these verbs, are respectively in construction with them.
 
 Thus ‘perishes, so that his life perishes i. e.
 
@@ -10966,7 +11089,8 @@ va
 
 a noun in the Instrumental or Locative case is in compo- . sitioii with it, and when measure of length is intended.
 
-The word iT MUgw means ‘length or extension’. Thus (ffTf*T^ or ‘he cuts pieces of tlie length of
+The word iT MUgw means ‘length or extension’. Thus
+(ffTf*T^ or ‘he cuts pieces of tlie length of
 
 two fingers'. Seell. 2. 21.
 
@@ -11046,7 +11170,8 @@ II C755T *Rir^
 
 »iT^ II
 
-5G. The affix ‘ijamul’ comes after the verbs ‘vi6’ (to enter), ‘pat’ (to fail), ‘pad’ (to go) and ‘skaiid’ (to leap), when a word in the Accusative case is in composi¬ tion, and when the sense denoted is that of complete pervasion and total absorption.
+5G. The affix ‘ijamul’ comes after the verbs
+‘vi6’ (to enter), ‘pat’ (to fail), ‘pad’ (to go) and ‘skaiid’ (to leap), when a word in the Accusative case is in composi¬ tion, and when the sense denoted is that of complete pervasion and total absorption.
 
 The word s^rrfiT (or s qi e^ iHi^) means, the full and complete pervasion of the substances with the actions (denoted by the verbs Rr^r, &c). . The word 5 Ti^ means ‘assiduous performance of any action, or absorption into it’. In other words, ‘frequency’ of an action is l The wordnnfn therefore refers
 
@@ -11155,7 +11280,8 @@ The word means ‘completing or finishing'. Thus
 
 or *m: - ^rmear nw; ‘having completed, he went away’.
 
-Why do we say ‘when meaning completion’ ? Observe Rr^sir ITU: 'having placed Ae wood obliquely, he went away’. Here cj^h is not employed. Sm II. 2. 22 for compounding. The word Rnifn is the locative of the word-form and not of the word 1 Other examples are:
+Why do we say ‘when meaning completion’ ? Observe Rr^sir
+ITU: 'having placed Ae wood obliquely, he went away’. Here cj^h is not employed. Sm II. 2. 22 for compounding. The word Rnifn is the locative of the word-form and not of the word 1 Other examples are:
 
 (V. 3. 5); imr (I. I. 12), ♦
 
@@ -11196,7 +11322,8 @@ U i?. W q <^ T f >T U
 »i WTrcwwV Jirinfy »m: u
 
 62. The affixes ‘ktv4’ and ‘i3.amur are added to
-the roots ‘kyi’ and ‘bhfi’, when a word ending in the affix ‘na’ (V. 2. 27) or in an affix having the force of ‘dh&’ (V. 3. 42), or having the sense of the affix ‘chvi' (to make or to become something what it had not been before, Y. 4. 60), is in composition.
+the roots ‘kyi’ and ‘bhfi’, when a word ending in the affix
+‘na’ (V. 2. 27) or in an affix having the force of ‘dh&’ (V. 3. 42), or having the sense of the affix ‘chvi' (to make or to become something what it had not been before, Y. 4. 60), is in composition.
 
 Two words, ‘various' and f%^r‘without’are formed by the affix •rr (V. 2. 27); affixes having the force of >fr are i^r, vr«T and (V. 3. 42 to
 46) which are added to numerals in 'the sense of ‘part’ or ‘fold’ &c. The
@@ -11251,7 +11378,8 @@ Why do we say 'when meaning friendly’ ? Observe fire-fn
 tFVt; II vnw»n^« 55^r*mt >wRt 11
 
 65. The affix ‘tnmun’ is added to every verb,
-when another verb having the sense of'4ak’ (to be able), ‘dhyish’ (to make bold), ‘jM’ (to know), ‘glai’ (to be wearied), ‘ghat’ (to strive), ‘rabh’ (to begin), ‘la-bh’ (to get), ‘ki’am’ (to set about), ‘sah’ (to bear), ‘arh’ (to be pleased or to condescend), and ‘as’ (to be), is in construction.
+when another verb having the sense of'4ak’ (to be able),
+‘dhyish’ (to make bold), ‘jM’ (to know), ‘glai’ (to be wearied), ‘ghat’ (to strive), ‘rabh’ (to begin), ‘la-bh’ (to get), ‘ki’am’ (to set about), ‘sah’ (to bear), ‘arh’ (to be pleased or to condescend), and ‘as’ (to be), is in construction.
 
 The use of the Infinitive in ^5^ formed by this rule, differs from that given in sGtra III. 3. 10. In that sfltra the Infinitive had the force of ‘purpose’ and here there is no such force. Moreover in this case there is an upapada in construction, though that upapada is a verb; in rule III. 3. 10, there was no such upapada.
 
@@ -11372,9 +11500,12 @@ H .
 11 11
 
 70. The affixes called ‘kpitya’ and the affix
-‘kta’ and those that have the sense of ‘khal’, have only these last two senses, namely, an action and an object, (bh&va and karma).
+‘kta’ and those that have the sense of ‘khal’, have only these last two senses, namely, an action and an object,
+(bh&va and karma).
 
-The word ‘of those two’ refers to hut 'an Impersonal act’, and ‘object’. The word jtt ‘only’ is used in the sCltra to exclude the word ‘agent’ from it. Thus ^ 'the mat must be made by you’;
+The word ‘of those two’ refers to hut 'an Impersonal act’, and
+‘object’. The word jtt ‘only’ is used in the sCltra to exclude the word
+‘agent’ from it. Thus ^ 'the mat must be made by you’;
 
 *fr^ >TTnr ‘the rice must be eaten by you’. Here the affix has the force of denoting the object; we may, therefore, call it the Potential Passive Participle affix. So also HT5n ‘thou must eat’; ‘thou must lie down’.
 
@@ -11458,7 +11589,8 @@ II 3^ II II n..
 ^fVr; II f*rTr?iI?l 11
 
 73. The words ‘d&6a’ and ‘goghna’ are irrogu-
-lai’ly formed, and the aflSix in these denotes the idea of the Dative or Kecipient.
+lai’ly formed, and the aflSix in these denotes the idea of the
+Dative or Kecipient.
 
 The word 4TV comes from the root vn] ‘to give’ by adding the affix under rule III. l. 134. This being a word would have other¬
 
@@ -11493,7 +11625,8 @@ II 70714<T: ^miWII^IH'JI4l7tl74l'n^I*7^’7 II
 
 Y6. The words fonnedhy ‘iri.iddi’ affixes denote other ideas than these two, i. e., recepient and ablation.
 
-' The Unidi affixes being a subdivision of krit affixes, would have, by rule III. 4. 67, denoted the agent. By the present sdtra they are made to de¬ note the object, the instrument and the location also. The word hmiI has been used in the siltra in order to include the word, samprad&na also. For, had the sfttra been »isu7TnTnR:, only the Ap&dAna kdraka would have been excluded, as being the nearest; but'not so the Samprad&na k&raka. Thus (Un. IV. 120) ‘agriculture i e. what is ploughed’ (object); (Un.
+' The Unidi affixes being a subdivision of krit affixes, would have, by rule III. 4. 67, denoted the agent. By the present sdtra they are made to de¬ note the object, the instrument and the location also. The word hmiI has been used in the siltra in order to include the word, samprad&na also. For, had the sfttra been »isu7TnTnR:, only the Ap&dAna kdraka would have been excluded, as being the nearest; but'not so the Samprad&na k&raka. Thus
+(Un. IV. 120) ‘agriculture i e. what is ploughed’ (object); (Un.
 
 1. 69)'a thread /. e. what is drawn out’; 7?^ (Un. IV. 145) ‘a way i. e.
 
@@ -11565,7 +11698,8 @@ III. I. 33, &c. Others will be mentioned hereafter. It is only in the present te
 
 The T in Rr^, and is for the sake of accent (HI.i. 4); the e in je for distinguishing it in the sfltra fltrH (III. 4. 106); and the r in for form¬ ing the Pratydhdra which is the general name of the above 18 conjugational or personal affixes. Stripped off their indicatory letters, the following table shows the conjugational aflLxes as added under various tenses :—
 
-. Present Tense.—51? 1 Parasmaipada, Atmanepada.
+. Present Tense.—51? 1
+Parasmaipada, Atmanepada.
 
 Sing.
 
@@ -12306,7 +12440,8 @@ f^Tcir %?T: II«CII' VO II %?T:, (WW, t^tv:)ll
 II fHni 9 <is[THi sfHt 11
 
 99. There is always elision of the ‘s’ of the
-first person of the affixes that come in the room of that ‘la’ which has an indicatory ‘h’.
+first person of the affixes that come in the room of that
+‘la’ which has an indicatory ‘h’.
 
 The tense-affixes having indicatory are four, namely, sir, and 1 In their case, the elision of is not optional as was the case in the last sOtra, but compulsory. See the table already given. In other words, in the Imperfect, Potential, Aorist and Conditional, the is elided in the ist person.
 Thus aivinr, s ii ^ w 1 The word ftiui ‘always* is used in order to stop the anuvritti of the word ‘optionally*.
@@ -12330,7 +12465,8 @@ m-7r-7f-3TTV;, (%?T;) II
 II fsw 5 i>rcavgf 5 «rTt nvrercaf wnufir airt^Tr 11
 
 101. The affixes ‘t&m’, ‘tarn’, ‘ta’ and ‘&m’ are
-the substitutes of the four affixes ‘tas’, ‘thas’, ‘tha’ and ‘mip’ respectively, of any ‘la’ which has an indicatory ‘A’.
+the substitutes of the four affixes ‘tas’, ‘thas’, ‘tha’ and
+‘mip’ respectively, of any ‘la’ which has an indicatory ‘A’.
 
 This we have shown in the above table. Thus •TT^, HTmm, »rTT^»r, »m^, 1
 
@@ -12430,7 +12566,8 @@ combination of letters capable of expressing a meaning denotes, whenever it is e
 
 57 fW: U ^03 II TT^rf^ II (%?:) H
 
-107, The augment ‘sut’ is added to the affixes ‘tA’- aud .‘tha’ w'hen part of the affixes of the Potential and Benedictive..
+107, The augment ‘sut’ is added to the affixes
+‘tA’- aud .‘tha’ w'hen part of the affixes of the Potential and Benedictive..
 
 The letters and ur are the objects to which the augment is to be 4dded; provided that the if and^tf are the initial of the affixes employed in Rw 1 ^ 7ke augment is applied to as such; in other words, is
 
@@ -12508,7 +12645,8 @@ II ^^^11 11 »S^)ll
 II Fct: »RFn ithit u
 
 112. In the opinion of SakatS,yana only, ‘jus’ is
-the substitute of ‘jhi’, in the Imperfect after the verb ‘dvish’(to hate).
+the substitute of ‘jhi’, in the Imperfect after the verb
+‘dvish’(to hate).
 
 Thus I But according to others, sifCTJ^l
 
@@ -12617,7 +12755,8 @@ iiW ‘ ■
 
 **A booh ^<zt is shut is bui a btaeV\
 
--i GOVT. OF IND^ DcpaitiDcnt of Archaeology
+-i GOVT. OF IND^
+DcpaitiDcnt of Archaeology
 
 . NEWDELHL
 

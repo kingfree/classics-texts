@@ -15,7 +15,8 @@ src_sha256: "33d2cf91d96f14cf88e9cb7b986ff402368ea0c6a896fbd2004c5eecfa9adecc"
 
 # 拉瓦锡：化学基础论（Elements of Chemistry）
 
-Produced by Mark C. Orton, Josephine Paolucci and the Online Distributed Proofreading Team at https://www.pgdp.net
+Produced by Mark C. Orton, Josephine Paolucci and the
+Online Distributed Proofreading Team at https://www.pgdp.net
 
 ELEMENTS
 
@@ -55,7 +56,8 @@ MDCCXC.
 ADVERTISEMENT OF THE TRANSLATOR.
 
 The very high character of Mr Lavoisier as a chemical philosopher, and the great revolution which, in the opinion of many excellent chemists, he has effected in the theory of chemistry, has long made it much desired to have a connected account of his discoveries, and of the new theory he has founded upon the modern experiments written by himself.
-This is now accomplished by the publication of his Elements of Chemistry; therefore no excuse can be at all necessary for giving the following work to the public in an English dress; and the only hesitation of the Translator is with regard to his own abilities for the task. He is most ready to confess, that his knowledge of the composition of language fit for publication is far inferior to his attachment to the subject, and to his desire of appearing decently before the judgment of the world.
+This is now accomplished by the publication of his Elements of
+Chemistry; therefore no excuse can be at all necessary for giving the following work to the public in an English dress; and the only hesitation of the Translator is with regard to his own abilities for the task. He is most ready to confess, that his knowledge of the composition of language fit for publication is far inferior to his attachment to the subject, and to his desire of appearing decently before the judgment of the world.
 
 He has earnestly endeavoured to give the meaning of the Author with the most scrupulous fidelity, having paid infinitely greater attention to accuracy of translation than to elegance of stile. This last indeed, had he even, by proper labour, been capable of attaining, he has been obliged, for very obvious reasons, to neglect, far more than accorded with his wishes. The French copy did not reach his hands before the middle of September; and it was judged necessary by the Publisher that the Translation should be ready by the commencement of the University Session at the end of October.
 
@@ -176,7 +178,8 @@ CONTENTS.
 
 PART FIRST.
 
-Of the Formation and Decomposition of Aeriform Fluids,--of the Combustion of Simple Bodies, and the Formation
+Of the Formation and Decomposition of
+Aeriform Fluids,--of the Combustion of Simple Bodies, and the Formation
 of Acids,                                                      Page 1
 
 CHAP. I.--Of the Combinations of Caloric, and the Formation of Elastic Aeriform Fluids or
@@ -192,7 +195,8 @@ Respiration, the other incapable of being respired,                32
 CHAP. IV.--Nomenclature of the several constituent
 Parts of Atmospheric Air,                                          48
 
-CHAP. V.--Of the Decomposition of Oxygen Gas by Sulphur, Phosphorus, and Charcoal, and
+CHAP. V.--Of the Decomposition of Oxygen
+Gas by Sulphur, Phosphorus, and Charcoal, and
 of the Formation of Acids in general,                              54
 
 CHAP. VI.--Of the Nomenclature of Acids in general, and particularly of those drawn from
@@ -254,7 +258,8 @@ of Neutral Salts,                                                 161
 
 PART II.
 
-Of the Combinations of Acids with Salifiable Bases, and of the Formation
+Of the Combinations of Acids with Salifiable
+Bases, and of the Formation
 of Neutral Salts,                                                 175
 
 INTRODUCTION,                                                   ibid.
@@ -340,7 +345,8 @@ and its Combinations with Salifiable Bases,                       223
 TABLE of the Combinations of Phosphorous and
 Phosphoric Acids,                                                 225
 
-SECT. XVI.--Observations upon Phosphorous and Phosphoric Acids, and their Combinations
+SECT. XVI.--Observations upon Phosphorous and
+Phosphoric Acids, and their Combinations
 with Salifiable Bases,                                            226
 
 TABLE of the Combinations of Carbonic Acid,                       228
@@ -353,7 +359,8 @@ TABLE of the Combinations of Muriatic Acid,                       231
 TABLE of the Combinations of Oxygenated Muriatic
 Acid,                                                             232
 
-SECT. XVIII.--Observations upon Muriatic and Oxygenated Muriatic Acid, and their Combinations
+SECT. XVIII.--Observations upon Muriatic and
+Oxygenated Muriatic Acid, and their Combinations
 with Salifiable Bases,                                            233
 
 TABLE of the Combinations of Nitro-Muriatic Acid,                 236
@@ -536,7 +543,8 @@ SECT. V.--Of Simple Distillation,                                 384
 
 SECT. VI.--Of Sublimation,                                        388
 
-CHAP. VI.--Of Pneumato-chemical Distillations, Metallic Dissolutions, and some other operations
+CHAP. VI.--Of Pneumato-chemical Distillations,
+Metallic Dissolutions, and some other operations
 which require very complicated instruments,                       390
 
 SECT. I.--Of Compound and Pneumato-chemical
@@ -608,19 +616,25 @@ No. V.--ADDITIONAL.--RULES for Converting
 French Weights and Measures into correspondent
 English Denominations,                                            485
 
-No. VI.--TABLE of the Weights of the different Gasses, at 28 French inches, or 29.84 English inches barometrical pressure, and at 10 deg. (54.5 deg.) of temperature, expressed in English measure
+No. VI.--TABLE of the Weights of the different
+Gasses, at 28 French inches, or 29.84 English inches barometrical pressure, and at 10 deg. (54.5 deg.) of temperature, expressed in English measure
 and English Troy weight,                                          490
 
 No. VII.--TABLES of the Specific Gravities of
 different bodies,                                                 491
 
-No. VIII.--ADDITIONAL.--RULES for Calculating the Absolute Gravity in English Troy Weight of a Cubic Foot and Inch, English Measure, of any Substance whose Specific Gravity
+No. VIII.--ADDITIONAL.--RULES for Calculating the Absolute Gravity in English Troy
+Weight of a Cubic Foot and Inch, English
+Measure, of any Substance whose Specific Gravity
 is known,                                                         505
 
-No. IX.--TABLES for Converting Ounces, Drams, and Grains, Troy, into Decimals of the Troy Pound of 12 Ounces, and for Converting Decimals
+No. IX.--TABLES for Converting Ounces, Drams, and Grains, Troy, into Decimals of the Troy
+Pound of 12 Ounces, and for Converting Decimals
 of the Pound Troy into Ounces, &c.                                508
 
-No. X.--TABLE of the English Cubical Inches and Decimals corresponding to a determinate Troy Weight of Distilled Water at the Temperature
+No. X.--TABLE of the English Cubical Inches and
+Decimals corresponding to a determinate Troy
+Weight of Distilled Water at the Temperature
 of 55 deg., calculated from Everard's experiment,                     511
 
 ELEMENTS
@@ -2738,7 +2752,8 @@ Oxyd of
 
 _Note._--Most of these combinations, especially those with the earths and alkalies, have been little examined, and we are yet to learn whether they form a mixed salt in which the compound radical remains combined, or if the two acids separate, to form two distinct neutral salts.--A.
 
-SECT. XX.--_Observations upon the Nitro-Muriatic Acid, and its Combinations._
+SECT. XX.--_Observations upon the Nitro-Muriatic Acid, and its
+Combinations._
 
 The nitro-muriatic acid, formerly called _aqua regia_, is formed by a mixture of nitric and muriatic acids; the radicals of these two acids combine together, and form a compound base, from which an acid is produced, having properties peculiar to itself, and distinct from those of all other acids, especially the property of dissolving gold and platina.
 
@@ -2992,7 +3007,8 @@ Argill                              argill.
 
 [Note A: The above affinities were determined by Messrs de Morveau and EloI Boursier de Clervaux. These combinations were entirely unknown till lately.--A.]
 
-SECT. XXIX.--_Observations upon Pyro-lignous Acid, and its Combinations._
+SECT. XXIX.--_Observations upon Pyro-lignous Acid, and its
+Combinations._
 
 The ancient chemists observed that most of the woods, especially the more heavy and compact ones, gave out a particular acid spirit, by distillation, in a naked fire; but, before Mr Goetling, who gives an account of his experiments upon this subject in Crell's Chemical Journal for 1779, no one had ever made any inquiry into its nature and properties. This acid appears to be the same, whatever be the wood it is procured from. When first distilled, it is of a brown colour, and considerably impregnated with charcoal and oil; it is purified from these by a second distillation. The pyro-lignous radical is chiefly composed of hydrogen and charcoal.
 
@@ -3841,7 +3857,8 @@ _Of Evaporation._
 
 This operation is used for separating two substances from each other, of which one at least must be fluid, and whose degrees of volatility are considerably different. By this means we obtain a salt, which has been dissolved in water, in its concrete form; the water, by heating, becomes combined with caloric, which renders it volatile, while the particles of the salt being brought nearer to each other, and within the sphere of their mutual attraction, unite into the solid state.
 
-As it was long thought that the air had great influence upon the quantity of fluid evaporated, it will be proper to point out the errors which this opinion has produced. There certainly is a constant slow evaporation from fluids exposed to the free air; and, though this species of evaporation may be considered in some degree as a solution in air, yet caloric has considerable influence in producing it, as is evident from the refrigeration which always accompanies this process; hence we may consider this gradual evaporation as a compound solution made partly in air, and partly in caloric. But the evaporation which takes place from a fluid kept continually boiling, is quite different in its nature, and in it the evaporation produced by the action of the air is exceedingly inconsiderable in comparison with that which is occasioned by caloric. This latter species may be termed _vaporization_ rather than _evaporation_. This process is not accelerated in proportion to the extent of evaporating surface, but in proportion to the quantities of caloric which combine with the fluid. Too free a current of cold air is often hurtful to this process, as it tends to carry off caloric from the water, and consequently retards its conversion into vapour. Hence there is no inconvenience produced by covering, in a certain degree, the vessels in which liquids are evaporated by continual boiling, provided the covering body be of such a nature as does not strongly draw off the caloric, or, to use an expression of Dr Franklin's, provided it be a bad conductor of heat. In this case, the vapours escape through such opening as is left, and at least as much is evaporated, frequently more than when free access is allowed to the external air.
+As it was long thought that the air had great influence upon the quantity of fluid evaporated, it will be proper to point out the errors which this opinion has produced. There certainly is a constant slow evaporation from fluids exposed to the free air; and, though this species of evaporation may be considered in some degree as a solution in air, yet caloric has considerable influence in producing it, as is evident from the refrigeration which always accompanies this process; hence we may consider this gradual evaporation as a compound solution made partly in air, and partly in caloric. But the evaporation which takes place from a fluid kept continually boiling, is quite different in its nature, and in it the evaporation produced by the action of the air is exceedingly inconsiderable in comparison with that which is occasioned by caloric. This latter species may be termed _vaporization_ rather than _evaporation_. This process is not accelerated in proportion to the extent of evaporating surface, but in proportion to the quantities of caloric which combine with the fluid. Too free a current of cold air is often hurtful to this process, as it tends to carry off caloric from the water, and consequently retards its conversion into vapour. Hence there is no inconvenience produced by covering, in a certain degree, the vessels in which liquids are evaporated by continual boiling, provided the covering body be of such a nature as does not strongly draw off the caloric, or, to use an expression of Dr
+Franklin's, provided it be a bad conductor of heat. In this case, the vapours escape through such opening as is left, and at least as much is evaporated, frequently more than when free access is allowed to the external air.
 
 As during evaporation the fluid carried off by caloric is entirely lost, being sacrificed for the sake of the fixed substances with which it was combined, this process is only employed where the fluid is of small value, as water, for instance. But, when the fluid is of more consequence, we have recourse to distillation, in which process we preserve both the fixed substance and the volatile fluid. The vessels employed for evaporation are basons or pans of copper, silver, or lead, Pl. II. Fig. 13. and 15. or capsules of glass, porcellain, or stone ware, Pl. II. A, Fig. 1. and 2. Pl. III. Fig. 3 and 4. The best utensils for this purpose are made of the bottoms of glass retorts and matrasses, as their equal thinness renders them more fit than any other kind of glass vessel for bearing a brisk fire and sudden alterations of heat and cold without breaking.
 

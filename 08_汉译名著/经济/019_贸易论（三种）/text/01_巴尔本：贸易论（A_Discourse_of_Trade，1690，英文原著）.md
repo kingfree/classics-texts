@@ -33,7 +33,8 @@ Edited  by
 
 JACOB  H.  HOLLANDER,  Ph.  D.
 
-Professor  of  Political  Economy Johns  Hopkins  University
+Professor  of  Political  Economy
+Johns  Hopkins  University
 
 Nicholas  Barbon
 
@@ -48,11 +49,13 @@ I  SI
 
 :i-K>,
 
-Copyrighted  1905,  by THE  JOHNS  HOPKINS  PRESS
+Copyrighted  1905,  by
+THE  JOHNS  HOPKINS  PRESS
 
 Z^t  Bovi  (§attxmott  {pvtee
 
-THE  FEIEDENWALD  COMPANY BALTIMORE,  MD.,  U.  8.  A.
+THE  FEIEDENWALD  COMPANY
+BALTIMORE,  MD.,  U.  8.  A.
 
 INTEODUCTION
 
@@ -100,7 +103,9 @@ THE
 
 PREFACE.
 
-TEe  Greatness  and  Riches  of  the  United  Provinces,  and States  of  Venice,  Consider  d,  with  the  little  Tract of  Ground  that  belongs  to  either  of  their  Territo-EiES,  sufficiently  Demonstrate  the  great  Advantage  and  Profit that  Trade  brings  to  a  Nation.
+TEe  Greatness  and  Riches  of  the  United  Provinces,  and
+States  of  Venice,  Consider  d,  with  the  little  Tract of  Ground  that  belongs  to  either  of  their  Territo-
+EiES,  sufficiently  Demonstrate  the  great  Advantage  and  Profit that  Trade  brings  to  a  Nation.
 
 And  since  the  Old  Ammunition  and  Artillery  of .  the
 Grecians  and  Eomans  are  grown  out  ||  of  Use;  such  as
@@ -109,12 +114,14 @@ And  the  Invention  of  Gunpowder  hath  introduced  another sort  of  Ammuniti
 
 And  notwithstanding  the  great  Influence,  that  Trade  now hath  in  the  Support  and  Welfare  of  \\  States  and  Kingdoms, yet  there  is  nothing  more  unknown,  or  that  Men  differ  more in  their  Sentiments,  than  about  the  True  Causes  that  raise and  promote  Trade,
 
-LivY,  and  those  Antient  Writers,  whose  elevated  Genius set  them  upon  the  Inquiries  into  the  Causes  of  the  Rise  and Fall  of  Governments,  have  been  very  exact  in  describing  the several  Forms  of  Military  Discipline,  but  take  no  Notice  of Trade;  and  Machiavel  a  Modern  Writer,  and  the  best, though  he  lived  in  a  Government,  where  the  Family  of Medicis  had  advanced  themselves  to  the  Soveraignty  by  their Riches,  acquired  by  Merchandizing,  doth  not  mention  Trade,
+LivY,  and  those  Antient  Writers,  whose  elevated  Genius set  them  upon  the  Inquiries  into  the  Causes  of  the  Rise  and Fall  of  Governments,  have  been  very  exact  in  describing  the several  Forms  of  Military  Discipline,  but  take  no  Notice  of Trade;  and  Machiavel  a  Modern  Writer,  and  the  best, though  he  lived  in  a  Government,  where  the  Family  of
+Medicis  had  advanced  themselves  to  the  Soveraignty  by  their Riches,  acquired  by  Merchandizing,  doth  not  mention  Trade,
 as  any  way  ||  interested  in  the  Affairs  of  State;    for  until
 
 6  Preface
 
-Trade  became  necessary  to  provide  Weapons  of  War,  it  was always  thought  Prejudicial  to  the  Growth  of  Empire,  as  too miich  softening  the  People  by  Ease  and  Luxury,  which  made their  Bodies  unfit  to  Endure  the  Labour  and  Hardships  of War.  And  therefore  the  Eomans  who  made  War,  {the  only Way  to  Raise  &  Enlarge  their  Dominion)  did  in  the  almost Infancy  of  their  State,  Conquer  that  Rich  and  Trading  City of  Carthage,  though  Defended  by  Hanibal  their  General, one  of  the  greatest  Captains  in  the  World:  so  that,  since Trade  was  not  in  those  days  useful  to  provide  Magazines  for
+Trade  became  necessary  to  provide  Weapons  of  War,  it  was always  thought  Prejudicial  to  the  Growth  of  Empire,  as  too miich  softening  the  People  by  Ease  and  Luxury,  which  made their  Bodies  unfit  to  Endure  the  Labour  and  Hardships  of War.  And  therefore  the  Eomans  who  made  War,  {the  only
+Way  to  Raise  &  Enlarge  their  Dominion)  did  in  the  almost Infancy  of  their  State,  Conquer  that  Rich  and  Trading  City of  Carthage,  though  Defended  by  Hanibal  their  General, one  of  the  greatest  Captains  in  the  World:  so  that,  since Trade  was  not  in  those  days  useful  to  provide  Magazines  for
 Wars,  an  Account  of  it  ||  is  not  to  be  expected  from  those
 Writers.  The  Merchant,  and  other  Traders  who  should  understand the  true  Interest  of  Trade,  do  either  not  understand it,  or  else,  lest  it  might  hinder  their  private  Gain,  will not  Discover  it.  Mr.  Munn  a  Merchant,  in  his  Treatise  of Trade," doth  better  set  forth  the  Rule  to  make  an  Accomplished Merchant,  than  how  it  may  be  most  Profitable  to  the  Nation; and  those  Arguments  every  day  met  with  from  the  Traders, seem  byassed  with  Private  Interest,  and  run  contrary  to  one another,  as  their  Interest  are  opposite.
 
@@ -123,15 +130,18 @@ Company,  the  Woollen-Draper  against  the  Mercers,  and the  Upholster  again
 the  next  Generation  of  Men  to  be  Em  ||  ploy'd  in,  a  much
 fewer  sorts  of  Goods  to  make,  and  not  a  Corner  of  the  World to  Trade  to,  unless  they  purchase  a  License  from  them.
 
-And  how  fair  and  convincing  soever  their  Premises  may appear  for  the  Inlarging  and  Advancement  of  Trade,  the Conclusions  of  their  Arguments,  which  are  for  Limiting  and
+And  how  fair  and  convincing  soever  their  Premises  may appear  for  the  Inlarging  and  Advancement  of  Trade,  the
+Conclusions  of  their  Arguments,  which  are  for  Limiting  and
 
 Preface  7
 
 Confining  of  it  to  Number,  Persons  and  Places,  are  directly opposite  to  the  Inlarging  of  it.
 
-The  Reasons  why  many  Men  have  not  a  true  Idea  of  Trade, is.  Because  they  Apply  their  Thoughts  to  particular  Parts  of Trade,  wherein  they  are  chiefly  concerned  in  Interest;  and having  \\  found  out  the  best  Rules  and  Laws  for  forming  that particular  Part,  they  govern  their  Thoughts  by  the  same NOTIONS  in  forming  the  Oreat  BODY  of  Trade,  and  not Reflecting  on  the  different  Rules  of  Proportions  betwixt  the Body  and  Parts,  have  a  very  disagreeable  Conception;  and like  those,  who  having  learnt  to  Draw  well  an  Eye,  Ear,  Hand, and  other  Parts  of  the  Body,  {being  UnsJcilful  in  the  Laws  of Symmetry)  when  they  joyn  them  together,  make  a  very  Deformed Body.
+The  Reasons  why  many  Men  have  not  a  true  Idea  of  Trade, is.  Because  they  Apply  their  Thoughts  to  particular  Parts  of Trade,  wherein  they  are  chiefly  concerned  in  Interest;  and having  \\  found  out  the  best  Rules  and  Laws  for  forming  that particular  Part,  they  govern  their  Thoughts  by  the  same NOTIONS  in  forming  the  Oreat  BODY  of  Trade,  and  not
+Reflecting  on  the  different  Rules  of  Proportions  betwixt  the Body  and  Parts,  have  a  very  disagreeable  Conception;  and like  those,  who  having  learnt  to  Draw  well  an  Eye,  Ear,  Hand, and  other  Parts  of  the  Body,  {being  UnsJcilful  in  the  Laws  of Symmetry)  when  they  joyn  them  together,  make  a  very  Deformed Body.
 
-Therefore,  whoever  will  make  a  true  Representation  of Trade,  must  Draw  a  rough  Sketch  of  the  Body  and  Parts
+Therefore,  whoever  will  make  a  true  Representation  of
+Trade,  must  Draw  a  rough  Sketch  of  the  Body  and  Parts
 together,  which  ||  though  it  will  not  entertain  with  so  much
 Pleasure  as  a  well-finish't  Piece,  yet  the  Agreeableness  of  the Parts  may  be  as  well  discern' d,  and  thereby  such  Measures taken,  as  may  best  suit  the  Shape  of  the  Body.
 
@@ -158,11 +168,13 @@ TRADE.
 
 Of  Trade  and  the  Stock,  or  Wares  of  Trade.
 
-TEADE  is  the  Making,  and  Selling  of  one  sort  of Goods  for  another ;  The  making  is  called  Handy-
+TEADE  is  the  Making,  and  Selling  of  one  sort  of
+Goods  for  another ;  The  making  is  called  Handy-
 Craft  Trade,  and  the  ma  ||  ker  an  Artificer;  The 3
 Selling  is  called  Merchandizing,  and  the  Seller a  Merchant :  The  Artificer  is  called  by  several  Names  from  the sort  of  Goods  he  makes.  As  a  Clothier,  Silk-weaver,  Shoomaker,  or  Hatter,  &c.  from  Making  of  Cloth,  Silk,  Shooes,  or Hats;  And  the  Merchant  is  distinguished  by  the  Names  of the  Countrey  he  deals  to,  and  is  called,  Dutchj  French,  Spa/nish or  Turkey  Merchant,
 
-The  chief  End  or  Business  of  Trade,  is  to  make  a  profitable Bargain:  In  making  of  a  Bargain  there  are  these  things  to be  considered;  The  Wares  to  be  Sold,  the  Quantity  and Quality  of  those  Wares,  the  Value  or  Price  of  them,  the Money  or  Credit,  by  which  the  Wares  are  bought,  the  Interest that  relates  to  the  time  of  performing  the  Bargain.
+The  chief  End  or  Business  of  Trade,  is  to  make  a  profitable Bargain:  In  making  of  a  Bargain  there  are  these  things  to be  considered;  The  Wares  to  be  Sold,  the  Quantity  and
+Quality  of  those  Wares,  the  Value  or  Price  of  them,  the Money  or  Credit,  by  which  the  Wares  are  bought,  the  Interest that  relates  to  the  time  of  performing  the  Bargain.
 
 The  Stock  and  Wares  of  all  ||  Trade  are  the  Animals,  Vegi-s
 tables,  and  Minerals  of  the  whole  Universe,  whatsoever  the
@@ -188,7 +200,8 @@ modity, which  a  Country  acquires  by  the  sole  Trade  to  a Forreign  Place
 From  the  Stock,  or  Wares  of  Trade,  these  Three  Things are  Observable:
 
 1.  The  Native  Staple  of  each  Country  is  the  Eiches  of  the
-Country,  and  is  perpetual,  and  never  to  be  consumed ;  Beasts of  the  Earth,  Fowls  of  the  Air,  and  Fishes  of  the  Sea,  Naturally Increase:  There  is  Every  Year  a  New  Spring  and Autumn,  which  produceth  a  New  Stock  of  Plants  and  Fruits.
+Country,  and  is  perpetual,  and  never  to  be  consumed ;  Beasts of  the  Earth,  Fowls  of  the  Air,  and  Fishes  of  the  Sea,  Naturally Increase:  There  is  Every  Year  a  New  Spring  and
+Autumn,  which  produceth  a  New  Stock  of  Plants  and  Fruits.
 And  the  Minerals  of  the  Earth  are  Unexhaustable ;  and  if  the Natural  Stock  be  Infinite,  the  Artificial  Stock  that  is  made  of
 
 A  Discourse  of  Trade  11
@@ -197,7 +210,8 @@ the  Natural,  must  be  Infinite,  as  Woollen  and  Linnen  ||  Cloth,  6
 Calicoes,  and  wrought  Silk,  which  are  made  of  Flax,  Wool,
 Cotton,  and  Raw  Silks.
 
-This  sheweth  a  Mistake  of  Mr.  Munn,  in  his  Discourse  of Trade,  who  commends  Parsimony,  Frugality,  and  Sumptuary Laws,  as  the  means  to  make  a  Nation  Rich;  and  uses  an Argument,  from  a  Simile,  supposing  a  Man  to  have  1000  I. per  Annum,  and  2000  I.  in  a  Chest,  and  spends  Yearly  1500  I. per  Annum,  he  will  in  four  Years  time  Waste  his  2000 1."  This is  true,  of  a  Person,  but  not  of  a  Nation ;  because  his  Estate is  Finite,  but  the  Stock  of  a  Nation  Infinite,  and  can  never be  consumed;  For  what  is  Infinite,  can  neither  receive  Addition by  Parsimony,  nor  suffer  Diminution,  by  Prodigality.
+This  sheweth  a  Mistake  of  Mr.  Munn,  in  his  Discourse  of Trade,  who  commends  Parsimony,  Frugality,  and  Sumptuary
+Laws,  as  the  means  to  make  a  Nation  Rich;  and  uses  an Argument,  from  a  Simile,  supposing  a  Man  to  have  1000  I. per  Annum,  and  2000  I.  in  a  Chest,  and  spends  Yearly  1500  I. per  Annum,  he  will  in  four  Years  time  Waste  his  2000 1."  This is  true,  of  a  Person,  but  not  of  a  Nation ;  because  his  Estate is  Finite,  but  the  Stock  of  a  Nation  Infinite,  and  can  never be  consumed;  For  what  is  Infinite,  can  neither  receive  Addition by  Parsimony,  nor  suffer  Diminution,  by  Prodigality.
 
 2.  The  Native  Staple  of  Each  Country,  is  the  Foundation
 of  it's  Forreign  Trade:  And  no  Na  ||  tion  have  any  ForreignT
@@ -282,7 +296,9 @@ them,  as  the  Bed  was  the  Colour  most  in  Esteem  amongst  the Ancient  B
 
 And  the  most  Ancient  and  best  of  Histories,  the  Bible, shews.  That  amongst  the  Civilized  People  of  the  World,  Ear-Eings,  Bracelets,  Hoods  and  Vails,  with  Changeable  Suits  of Apparel,  were  then  worn:  And  the  same  Ornaments  for  the Body  are  still,  and  ever  since  have  been  Worn,  only  differing in  Shapes  and  Fashions,  according  to  the  Custom  of  the Country,
 
-The  Shapes  of  Habits  are  much  in  use,  to  denote  the Qualities  of  several  men;  but  things  rare  and  difficult  to  be obtained,  are  General  Badges  of  Honour:  From  this  Use, Pearls,  Diamonds,  and  Precious  Stones,  have  their  Value:
+The  Shapes  of  Habits  are  much  in  use,  to  denote  the
+Qualities  of  several  men;  but  things  rare  and  difficult  to  be obtained,  are  General  Badges  of  Honour:  From  this  Use,
+Pearls,  Diamonds,  and  Precious  Stones,  have  their  Value:
 Things  Bare  are  proper  Ensigns  of  Honour,  because  it  is  ||  18
 Honourable  to  acquire  Things  Difficult.
 
@@ -372,7 +388,8 @@ Why  he  should  be  more  afraid  of  Losing  his  Mony,  than  his Land  or  G
 
 Interest  is  the  Eent  of  Stock,  and  is  the  same  as  the  Pent of  Land :  The  First,  is  the  Eent  of  the  Wrought  or  Artificial Stock ;  the  Latter,  of  the  Unwrought,  or  Natural  Stock.
 
-Interest  is  commonly  reckoned  for  Mony;  because  the Mony  Borrowed  at  Interest,  is  to  be  repayed  in  Mony;  but
+Interest  is  commonly  reckoned  for  Mony;  because  the
+Mony  Borrowed  at  Interest,  is  to  be  repayed  in  Mony;  but
 
 82  this  is  a  mistake;  For  the  Interest  is  ||  paid  for  Stock:  for
 the  Mony  borrowed,  is  laid  out  to  buy  Goods,  or  pay  for  them before  bought:  No  Man  takes  up  Mony  at  Interest,  to  lay  it by  him,  and  lose  the  Interest  of  it.
@@ -392,7 +409,8 @@ chant  to  make  up  his  Account,  nor  the  Gentleman,  to  Sell  his Land  By
 Of  the  Use  and  Benefit  of  Trade.
 
 THe  Use  of  Trade  is  to  make,  and  provide  things  Necessary :
-Or  useful  for  the  Support,  Defence,  Ease,  Pleasure,  and Pomp  of  Life :  Thus  the  Brewers,  Bakers,  Butchers,  Poulterers, and  Cooks,  with  the  Apothecaries,  Surgeons,  and  their Dependencies  provide  Food,  and  Medicine  for  the  support  of Life:  The  Cutlers,  Gun-smiths,  Powder-makers,  with  their Company  of  Traders,  make  things  for  Defence;  The  Shoe-
+Or  useful  for  the  Support,  Defence,  Ease,  Pleasure,  and Pomp  of  Life :  Thus  the  Brewers,  Bakers,  Butchers,  Poulterers, and  Cooks,  with  the  Apothecaries,  Surgeons,  and  their Dependencies  provide  Food,  and  Medicine  for  the  support  of Life:  The  Cutlers,  Gun-smiths,  Powder-makers,  with  their
+Company  of  Traders,  make  things  for  Defence;  The  Shoe-
 makers Sadlers,  Couch,  and  Chair-makers,  ||  with  abundance  35
 more  for  the  Ease  of  Life :  The  Perfumers,  Fidlers,  Painters, and  Booksellers,  and  all  those  Trades  that  make  things  to gratifie  the  Sense,  or  delight  the  Mind,  promote  Pleasure:
 But  those  Trades  that  are  implo/d  to  express  the  Pomp  of Life,  are  Infinite;  for,  besides  those  that  adorn  Mans  Body, as  the  Glover,  Hosier,  Hatter,  Semstriss,  Taylor,  and  many
@@ -405,7 +423,8 @@ Clothier,  Silk-Weaver,  Lace-Maker,  Eibbon-Weaver,  with  their Assistance  of
 Thus  Busie  Man  is  imployed,  and  it  is  for  his  own  Benefit ;
 
 36  For  by  Trade,  the  Natural  Stock  of  ||  the  Country  is  improved,
-the  Wool  and  Flax,  are  made  into  Cloth;  the  Skins,  into Leather;  and  the  Wood,  Lead,  Iron  and  Tin,  wrought  into Thousand  useful  Things:  The  Over-plus  of  these  Wares  not useful,  are  transported  by  the  Merchants,  and  Exchanged  for the  Wines,  Oyls,  Spices,  and  every  Thing  that  is  good  of Forreign  Countries:  The  Trader  hath  One  Share  for  his Pains,  and  the  Land-Lord  the  Other  for  his  Eent:  So,  that by  Trade,  the  Inhabitants  in  general,  are  not  only  well  Fed, Clothed  and  Lodged;  but  the  Eicher  sort  are  Furnished  with all  things  to  promote  the  Ease,  Pleasure,  &  Pomp  of  Life:
+the  Wool  and  Flax,  are  made  into  Cloth;  the  Skins,  into Leather;  and  the  Wood,  Lead,  Iron  and  Tin,  wrought  into Thousand  useful  Things:  The  Over-plus  of  these  Wares  not useful,  are  transported  by  the  Merchants,  and  Exchanged  for the  Wines,  Oyls,  Spices,  and  every  Thing  that  is  good  of Forreign  Countries:  The  Trader  hath  One  Share  for  his
+Pains,  and  the  Land-Lord  the  Other  for  his  Eent:  So,  that by  Trade,  the  Inhabitants  in  general,  are  not  only  well  Fed, Clothed  and  Lodged;  but  the  Eicher  sort  are  Furnished  with all  things  to  promote  the  Ease,  Pleasure,  &  Pomp  of  Life:
 Whereas,  in  the  same  Country,  where  there's  no  Trade,  the Land-Lords  would  have  but  Coarse  Diet,  Coarser  Clothes^  and worse  Lodgings ;  and  nothing  for  the  Eent  of  their  Lands,  but
 
 37  the  II  Homage  and  Attendance  of  their  Poor  Bare-footed Tenants,  for  they  have  nothing  else  to  give.
@@ -421,7 +440,8 @@ quer the  Inhabitants  of  the  Warmer  Climates  to  make  Eoom for  themselves
 
 A  Discourse  of  Trade  23
 
-Land  by  their  Industry,  is  made  more  Fertile;  and  by  the Exchange  of  the  Nations  Stock,  for  Wines  and  Spices,  of Hotter  Climates,  those  Countries  become  most  Habitable ;  and the  Inhabitants  having  Warmer  Food,  Clothes,  and  Lodgings, are  better  able  to  endure  the  Extreamitys  of  their  Cold  Seasons: This  seems  to  be  the  Season,  That  for  these  Seven  or Eight  Hundred  Years  last  past,  there  has  been  no  such  Invasions from  the  Northern  part  of  the  World,  as  used  to  destroy the  Inhabitants  of  the  Warmer  Countries:  Besides, Trade  Allows  a  better  Price  for  Labourers,  than  is  paid  for
+Land  by  their  Industry,  is  made  more  Fertile;  and  by  the Exchange  of  the  Nations  Stock,  for  Wines  and  Spices,  of Hotter  Climates,  those  Countries  become  most  Habitable ;  and the  Inhabitants  having  Warmer  Food,  Clothes,  and  Lodgings, are  better  able  to  endure  the  Extreamitys  of  their  Cold  Seasons: This  seems  to  be  the  Season,  That  for  these  Seven  or Eight  Hundred  Years  last  past,  there  has  been  no  such  Invasions from  the  Northern  part  of  the  World,  as  used  to  destroy the  Inhabitants  of  the  Warmer  Countries:  Besides,
+Trade  Allows  a  better  Price  for  Labourers,  than  is  paid  for
 Fighting:  So  it  is  become  ||  more  the  Interest  of  Mankind  to 89
 live  at  home  in  Peace,  than  to  seek  their  fortunes  abroad  by Wars.
 
@@ -442,7 +462,8 @@ The  last  Benefit  is.  That  Trade  may  be  Assistant  to  the
 Inlarging  of  Empire;  and  if  an  Universal  Empire,  or  Do-
 
 41  minion  of  very  Large  Extent,  can  again  be  rais  ||  ed  in  the
-World,  It  seems  more  probable  to  be  done  by  the  Help  of Trade;  By  the  Increase  of  Ships  at  Sea,  than  by  Arms  at Land :  This  is  too  large  a  Subject  to  be  here  Treated  of ;  but the  French  King's  seeming  Attempt  to  Eaise  Empire  in Europe,  being  that  Common  Theam  of  Mens  Discourse,  has caused  some  short  Eeflections,  which  will  appear  by  Comparing the  Difficulty  of  the  one,  with  the  Probability  of  the  other.
+World,  It  seems  more  probable  to  be  done  by  the  Help  of Trade;  By  the  Increase  of  Ships  at  Sea,  than  by  Arms  at Land :  This  is  too  large  a  Subject  to  be  here  Treated  of ;  but the  French  King's  seeming  Attempt  to  Eaise  Empire  in
+Europe,  being  that  Common  Theam  of  Mens  Discourse,  has caused  some  short  Eeflections,  which  will  appear  by  Comparing the  Difficulty  of  the  one,  with  the  Probability  of  the  other.
 
 The  Difficulties  of  Kaising  a  Dominion  of  very  Large  Extent; especially  in  Europe,  are  Many.
 
@@ -456,7 +477,8 @@ Dye,  which  first  Peopled  the  World  ?
 
 Or,  Whether,  since  the  Inhabitants  of  Europe  being  Addicted to  Trade,  the  ground  is  made  more  Fertile,  and  yields greater  Plenty  of  Food;  which  hath  prevented  famine,  that formerly  destroy'd  great  Numbers  of  Mankind:  So  that  no great  Famines,  has  been  taken  Notice  of  by  Historians,  in these  Last  Three  Hundred  Years?
 
-Whether  by  Dreining  Great  Bogs,  Lakes,  and  Fens,  and Cutting  down  vast  Woods,  to  make  Room  for  the  Increase  of Mankind,  the  Air  is  Grown  more  Healthy;  So  that  Plagues, and  other  Epidemical  Diseases,  are  not  so  destructive  as  for-
+Whether  by  Dreining  Great  Bogs,  Lakes,  and  Fens,  and
+Cutting  down  vast  Woods,  to  make  Room  for  the  Increase  of Mankind,  the  Air  is  Grown  more  Healthy;  So  that  Plagues, and  other  Epidemical  Diseases,  are  not  so  destructive  as  for-
 merly ?   none  so  violent,  as  Procopius  *  and  WallsingJiam '  Ee-
 
 43  port,  which  de  ||  stroyed  such  Vast  Numbers  in  Italy,  that
@@ -487,11 +509,13 @@ Families  and  Colonies  of  Men;  so  that,  when  ever  any  Government arrive
 
 47  thin  Peopled.  ||
 
-These  great  Armies  might  at  first  sight,  seem  to  infer, That  the  World  was  more  Populous  than  now;  because  the Armies  of  the  greatest  Princes,  seldom  "now  exceed  the  Number of  Fifty,  or  Sixty  Thousand  Men ;  But  the  Eeason  of  those great  Numbers,  was.  They  were  not  so  well  Skilled  in  Military Arts,  and  shew  that  the  World  was  in  the  Infancy  of  its Knowledge,  rather  than  Populous;  for  all  that  were  able  to bear  Arms,  went  to  the  Wars :  And  if  that  were  now  the  Custom, there  might  be  an  Army  in  England  of  above  Three Million,  allowing  the  Inhabitants  to  be  Seven  Millions;  and by  the  same  Proportion,  the  King  of  France's  Country,  (being four  Times  bigger)  might  raise  Twelve  Millions;  such  a  Num-
+These  great  Armies  might  at  first  sight,  seem  to  infer, That  the  World  was  more  Populous  than  now;  because  the Armies  of  the  greatest  Princes,  seldom  "now  exceed  the  Number of  Fifty,  or  Sixty  Thousand  Men ;  But  the  Eeason  of  those great  Numbers,  was.  They  were  not  so  well  Skilled  in  Military Arts,  and  shew  that  the  World  was  in  the  Infancy  of  its Knowledge,  rather  than  Populous;  for  all  that  were  able  to bear  Arms,  went  to  the  Wars :  And  if  that  were  now  the  Custom, there  might  be  an  Army  in  England  of  above  Three
+Million,  allowing  the  Inhabitants  to  be  Seven  Millions;  and by  the  same  Proportion,  the  King  of  France's  Country,  (being four  Times  bigger)  might  raise  Twelve  Millions;  such  a  Num-
 
 48  ber  was  never  heard  of  in  this  World.  ||
 
-The  next  Difficulty  against  the  inlarging  of  Empire  by Arms,  is.  That  since  Printing,  and  the  Use  of  the  Needle  hath been  discovered.  Navigation  is  better  known,  and  thence  is  a Greater  Commerce  amongst  Men,  the  Countries  and  Languages are  more  understood.  Knowledge  more  dispersed,  and the  Arts  of  War  in  all  Places  known ;  so  that.  Men  fight  more upon  equal  Terms  than  formerly ;  and  like  two  Skilful  Fencers, fight  a  long  Time,  before  either  gets  Advantage.
+The  next  Difficulty  against  the  inlarging  of  Empire  by
+Arms,  is.  That  since  Printing,  and  the  Use  of  the  Needle  hath been  discovered.  Navigation  is  better  known,  and  thence  is  a Greater  Commerce  amongst  Men,  the  Countries  and  Languages are  more  understood.  Knowledge  more  dispersed,  and the  Arts  of  War  in  all  Places  known ;  so  that.  Men  fight  more upon  equal  Terms  than  formerly ;  and  like  two  Skilful  Fencers, fight  a  long  Time,  before  either  gets  Advantage.
 
 The  Assyrians  &  Persians  Conquered  more  by  the  Number of  Souldiers,  than  Discipline;  the  Grecians  and  Romans,  more by  Discipline  than  Number ;  as  the  World  grew  older,  it  grew wiser:  Learning  first  flourished  among  the  Grecians,  afterwards among  the  Romans;  and  as  the  Latter  succeeded  in
 
@@ -525,7 +549,8 @@ The  Gothich  Government  being  a  well  fixed  Form,  and  the
 68  People  so  free  under  it,  is  great  hinde-  |1  drance  to  the  En-
 larging of  Dominion;  for  a  People  under  a  good  Government do  more  Vigorously  Defend  it:  A  free  People  have  more  to lose  than  Slaves,  and  their  Success  is  better  Rewarded  than by  any  Mercenary  Pay,  and  therefore,  make  a  better  Resistance :  It  was  the  Freedom  of  the  Grecians  and  Romans  that raised  their  Courage,  and  had  an  equal  Share  in  raising  their Empires,  with  their  Millitary  Discipline:  The  free  City  of Tyre  put  Alexander  to  more  Trouble  to  Conquer,  than  all  the Citys  of  Asia.
 
-The  People  of  Asia,  living  under  a  Dispotick  Power,  made little  Resistance;  Alexander  subdued  Libia,  Phoenicia,  Pamphilia,  without  much  Opposition  in  his  Journey  to  meet Darius;  Egypt  came  under  Subjection  without  Fighting,  and
+The  People  of  Asia,  living  under  a  Dispotick  Power,  made little  Resistance;  Alexander  subdued  Libia,  Phoenicia,  Pamphilia,  without  much  Opposition  in  his  Journey  to  meet
+Darius;  Egypt  came  under  Subjection  without  Fighting,  and
 
 54  so  did  many  Countries,  ||  being  willing  to  Change  the  Persian
 Yoak:  Besides,  he  Fought  but  two  Battles  for  the  whole Persian  Empire;  and  the  Resistance  of  those  slavish  People was  so  weak,  that  he  did  not  lose  500  Grecians  in  either  of  the Battles,  tho'  Darius  Number  far  exceeded  his;  the  one  being above  260000,  and  the  other  not  Forty;  And  there  was  as great  Disproportion  in  the  Slaughter;  for  at  the  Battle  in
@@ -538,7 +563,8 @@ For  the  same  Eeasons,  That  the  ||  World  is  grown  more  55
 Populous,  That  the  Arts  of  War  are  more  known.  That  the People  of  Europe  live  under  a  Free  Government.  It  is  as difficult  to  keep  a  Country  in  Subjection,  as  to  Conquer  it.
 The  People  are  too  Numerous  to  be  kept  in  Obedience:  To destroy  the  greatest  Part,  were  too  Bloody,  and  Inhuman ;  To Burn  the  Towns,  and  Villages,  and  so  force  the  People  to remove.  Is  to  lose  the  greatest  share  in  Conquest;  for  the People  are  the  Eiches  and  the  Strength  of  the  Country,  And  it is  not  much  more  Advantage  to  a  Prince,  to  have  a  Title  to Lands,  in  Terra  Incognita,  As  to  Countries  without  People.
 
-Besides,  Countries  and  Languages  being  more  known ;  And Mankind  more  acquainted  than  formerly:  The  Oppressed
+Besides,  Countries  and  Languages  being  more  known ;  And
+Mankind  more  acquainted  than  formerly:  The  Oppressed
 People  remove  into  the  next  Country  they  ||  can  find  Shelter  56
 in,  &  become  the  Subjects  of  other  Governments.  By  such Addition  of  Subjects,  those  Governments  growing  stronger, are  better  able  to  Eesist  the  Incroaches  of  Empire :  So  that, every  Conquest  makes  the  next  more  difficult,  from  the  Assistance of  those  People  before  Conquered;  To  Transplant  the Conquered  into  a  Eemote  Country,  as  formerly,  Is  not  t-o  be Practised;  There  is  now  no  Eoom,  the  World  is  so  full  of People.
 
@@ -564,19 +590,23 @@ A  Discourse  of  Trade  31
 themselves,  they  might,  in  a  short  Time,  Contend  for  the Soveraignity  of  the  Seats.
 
 But  England  seems  the  Properer  ||  Seat  for  such  an  Empire :  60
-It  is  an  Island,  therefore  requires  no  Military  Force  to  defend it.  Besides,  Merchants  and  Souldiers  never  thrive  in the  same  Place;  It  hath  many  large  Harbours  fitting  for  a large  Dominion:  The  Inhabitants  are  naturally  Couragious, as  appears  from  the  Effects  of  the  Climate,  in  the  Game  Cocks, and  Mastiff  Dogs,  being  no  where  else  so  stout:  The  Monarchy is  both  fitted  for  Trade  and  Empire.  And  were  there an  Act  for  a  General  jSTaturalization,  that  all  Forreigners, purchasing  Land  in  England,  might  Enjoy  the  Freedom  of Englishmen,  It  might  within  much  less  Compass  of  Time, than  any  Government  by  Arms  at  Land,  arrive  to  such  a Dominion:  For  since,  in  some  Parts  of  Europe,  Mankind  is harrassed  and  disturbed  with  Wars;  Since,  some  Governours
+It  is  an  Island,  therefore  requires  no  Military  Force  to  defend it.  Besides,  Merchants  and  Souldiers  never  thrive  in the  same  Place;  It  hath  many  large  Harbours  fitting  for  a large  Dominion:  The  Inhabitants  are  naturally  Couragious, as  appears  from  the  Effects  of  the  Climate,  in  the  Game  Cocks, and  Mastiff  Dogs,  being  no  where  else  so  stout:  The  Monarchy is  both  fitted  for  Trade  and  Empire.  And  were  there an  Act  for  a  General  jSTaturalization,  that  all  Forreigners, purchasing  Land  in  England,  might  Enjoy  the  Freedom  of
+Englishmen,  It  might  within  much  less  Compass  of  Time, than  any  Government  by  Arms  at  Land,  arrive  to  such  a Dominion:  For  since,  in  some  Parts  of  Europe,  Mankind  is harrassed  and  disturbed  with  Wars;  Since,  some  Governours
 have  incroached  upon  the  Eights  of  their  j|  Subjects,  and  in- 61
-slaved  them;  Since  the  People  of  England  enjoy  the  Largest Freedoms,  and  Best  Government  in  the  World;  and  since  by I^avigation  and  Letters,  there  is  a  great  Commerce,  and  a General  Acquaintance  among  Mankind,  by  which  the  Laws and  the  Liberties  of  all  Nations,  are  known;  those  that  are oppressed  and  inslaved,  may  probably  Eemove,  and  become the  Subjects  of  England:  And  if  the  Subjects  increase,  the Ships,  Excise  and  Customs,  which  are  the  Strength  and Eevenue  of  the  Kingdom,  will  in  Proportion  increase,  which may  be  so  Great  in  a  short  TIME,  not  only  to  preserve  its Antient  Soveraignty  over  the  Narrow  Seas,  but  to  extend  its Dominion  over  all  the  Great  Ocean:  An  Empire,  not  less Glorious,  &  of  a  much  larger  Extent,  than  either  Alexander's or  Ceasar's.  \\  63
+slaved  them;  Since  the  People  of  England  enjoy  the  Largest Freedoms,  and  Best  Government  in  the  World;  and  since  by I^avigation  and  Letters,  there  is  a  great  Commerce,  and  a General  Acquaintance  among  Mankind,  by  which  the  Laws and  the  Liberties  of  all  Nations,  are  known;  those  that  are oppressed  and  inslaved,  may  probably  Eemove,  and  become the  Subjects  of  England:  And  if  the  Subjects  increase,  the Ships,  Excise  and  Customs,  which  are  the  Strength  and
+Eevenue  of  the  Kingdom,  will  in  Proportion  increase,  which may  be  so  Great  in  a  short  TIME,  not  only  to  preserve  its Antient  Soveraignty  over  the  Narrow  Seas,  but  to  extend  its Dominion  over  all  the  Great  Ocean:  An  Empire,  not  less Glorious,  &  of  a  much  larger  Extent,  than  either  Alexander's or  Ceasar's.  \\  63
 
 Of  the  Chief  Causes  that  Promote  Trade.
 
-THE  Chief  Causes  that  Promote  Trade,  (not  to  mention Good  Government,  Peace,  and  Scituation,  with  other  Advantages) are  Industry  in  the  Poor,  and  Liberality  in  the  Eich :
+THE  Chief  Causes  that  Promote  Trade,  (not  to  mention
+Good  Government,  Peace,  and  Scituation,  with  other  Advantages) are  Industry  in  the  Poor,  and  Liberality  in  the  Eich :
 
 32  Nicholas  Barbon
 
 Liberality,  is  the  free  Usage  of  all  those  things  that  are made  by  the  Industry  of  the  Poor,  for  the  Use  of  the  Body and  Mind;  It  Relates  chiefly  to  Man's  self,  but  doth  not hinder  him  from  being  Liberal  to  others.
 
-The  Two  Extreams  to  this  Vertue,  are  Prodigality  and Covetousness :  Prodigality  is  a  Vice  that  is  prejudicial  to  the Man,  but  not  to  Trade;  It  is  living  a  pace,  and  spending  that
+The  Two  Extreams  to  this  Vertue,  are  Prodigality  and
+Covetousness :  Prodigality  is  a  Vice  that  is  prejudicial  to  the Man,  but  not  to  Trade;  It  is  living  a  pace,  and  spending  that
 68 in  a  Year,  that  should  last  all  his  ||  Life:  Covetousness  is  a
 Vice,  prejudicial  both  to  Man  &  Trade;  It  starves  the  Man, and  breaks  the  Trader;  and  by  the  same  way  the  Covetous Man  thinks  he  grows  rich,  he  grows  poor;  for  by  not  consuming the  Groods  that  are  provided  for  Man's  Use,  there ariseth  a  dead  Stock,  called  Plenty,  and  the  Value  of  those Goods  fall,  and  the  Covetous  Man's  Estates,  whether  in  Land, or  Mony,  become  less  worth:  And  a  Conspiracy  of  the  Eich Men  to  be  Covetous,  and  not  spend,  would  be  as  dangerous  to a  Trading  State,  as  a  Forreign  War;  for  though  they  themselves get  nothing  by  their  Covetousness,  nor  grow  the  Eicher, yet  they  would  make  the  Nation  poor,  and  the  Government great  Losers  in  the  Customs  and  Excises  that  ariseth  from
 
@@ -607,7 +637,8 @@ Majesty  of  the  Person  that  lives  in  it,  and  is  the  most  lasting
 
 68  and  II  truest  History  of  the  Greatness  of  his  Person.
 
-Building  is  the  chiefest  Promoter  of  Trade;  it  Imploys  a greater  Number  of  Trades  and  People,  than  Feeding  or Cloathing:  The  Artificers  that  belong  to  Building,  such  as Bricklayers,  Carpenters,  Plaisterers,  &c.  imploy  many  Hands ;
+Building  is  the  chiefest  Promoter  of  Trade;  it  Imploys  a greater  Number  of  Trades  and  People,  than  Feeding  or
+Cloathing:  The  Artificers  that  belong  to  Building,  such  as Bricklayers,  Carpenters,  Plaisterers,  &c.  imploy  many  Hands ;
 Those  that  make  the  Materials  for  Building,  such  as  Bricks, Lyme,  Tyle,  &c.  imploy  more;  and  with  those  that  Furnish the  Houses,  such  as  UpJiolsterers,  Pewterers,  &e.  they  are almost  Innumerable.
 
 In  Holland,  where  Trade  hath  made  the  Inhabitants  very
@@ -619,7 +650,8 @@ Streets   are   made.      And   at   Amsterdam,   they   have   three
 City,  and  Dreined  the  Boggs,  to  make  Eoom  for  the  Builder :
 For  Houses  are  the  Places  where  the  Artificers  make  their Goods,  and  Merchants  Sell  them;  and  without  New  Houses, the  Trades  and  Inhabitants  could  not  Increase.
 
-Beside,  There  is  another  great  Advantage  to  Trade,  by Enlarging  of  Cities;  the  Two  Beneficial  Expences  of  Cloathing and  Lodging,  are  Increased ;  Man  being  Naturally  Ambitious, the  Living  together,  occasion  Emulation,  which  is  seen by  Out- Vying  one  another  in  Apparel,  Equipage,  and  Furniture of  the  House;  whereas,  if  a  Man  lived  Solitary  alone, his  chiefest  Expence,  would  be  Food.  It  is  from  this  very Custom;  If  the  Gentry  of  France  Living  in  Cities,  with  the Invention  of  Fashion;  That  France,  tho'  a  Country  no  way
+Beside,  There  is  another  great  Advantage  to  Trade,  by
+Enlarging  of  Cities;  the  Two  Beneficial  Expences  of  Cloathing and  Lodging,  are  Increased ;  Man  being  Naturally  Ambitious, the  Living  together,  occasion  Emulation,  which  is  seen by  Out- Vying  one  another  in  Apparel,  Equipage,  and  Furniture of  the  House;  whereas,  if  a  Man  lived  Solitary  alone, his  chiefest  Expence,  would  be  Food.  It  is  from  this  very Custom;  If  the  Gentry  of  France  Living  in  Cities,  with  the Invention  of  Fashion;  That  France,  tho'  a  Country  no  way
 70 fitted  for  Trade,  has  so  great  a  share  ||  of  it:  It  is  from  Fash-
 ion in  Cloaths,  and  Living  in  Cities,  That  the  King  of  France's Eevenues  is  so  great,  by  which  he  is  become  troublesome  to his  Neighbours,  and  will  always  be  so,  while  he  can  preserve Peace  within  his  own  Country;  by  which,  those  Fountains  of Eiches,  may  run  Interrupted  into  his  Exchequer.
 
@@ -627,7 +659,8 @@ ion in  Cloaths,  and  Living  in  Cities,  That  the  King  of  France's Eevenu
 
 A  DiscouKSE  OF  Trade  35
 
-Of  the  Chief  Causes  of  the  Decay  of  Trade  in England,  and  Fall  of  the  Rents  of  Land.
+Of  the  Chief  Causes  of  the  Decay  of  Trade  in
+England,  and  Fall  of  the  Rents  of  Land.
 
 THE  Two  Chief  Causes  of  the  Decay  of  Trade,  are  the many  Prohibitions  and  high  Interest.
 
@@ -635,7 +668,8 @@ The  Prohibition  of  Trade,  is  the  Cause  of  its  Decay;  for all  Forreign
 for  want  of  such  Ex  ||  portation.  Falls  in  Value,  and  the  73
 Eent  of  the  Land  must  Fall  with  the  Value  of  the  Stock.
 
-The  common  Argument  for  the  Prohibiting  Foreign  Commodities, is,  That  the  Bringing  in,  and  Consuming  such  Foreign Wares,  hinders  the  Making  and  Consuming  the  like  sort of  Goods  of  our  own  Native  Make  and  Growth;  therefore Flanders-Lace,  FrencJi-TLats,  Gloves,  Silks,  Westphalia-Bacon, &c.  are  Prohibited,  because  it  is  supposed,  they  hinder  the Consumption  of  English-'Lace,  Gloves,  Hats,  Silk,  Bacon,  &c.
+The  common  Argument  for  the  Prohibiting  Foreign  Commodities, is,  That  the  Bringing  in,  and  Consuming  such  Foreign Wares,  hinders  the  Making  and  Consuming  the  like  sort of  Goods  of  our  own  Native  Make  and  Growth;  therefore
+Flanders-Lace,  FrencJi-TLats,  Gloves,  Silks,  Westphalia-Bacon, &c.  are  Prohibited,  because  it  is  supposed,  they  hinder  the Consumption  of  English-'Lace,  Gloves,  Hats,  Silk,  Bacon,  &c.
 But  this  is  a  mistaken  Eeason,  and  ariseth  by  not  considering what  it  is  that  Occasions  Trade.  It  is  not  Necessity  that causeth  the  Consumption,  Nature  may  be  Satisfied  with  little ; but  it  is  the  wants  of  the  Mind,  Fashion,  and  desire  of  Novel-
 ties, and  Things  scarce,  that  causeth  ||  Trade.  A  Person  may  73
 have  English-hace,  Gloves,  or  Silk,  as  much  as  he  wants,  and will  Buy  no  more  such ;  and  yet,  lay  out  his  Mony  on  a  Point of  Venice,  Jessimine-Qloves,  or  i<^renc^-Silks ;  he  may  desire to  Eat  Westphalior-Bacon,  when  he  will  not  English;  so  that, the  Prohibition  of  Forreign  Wares,  does  not  necessarily  cause a  greater  Consumption  of  the  like  sort  of  English.
@@ -649,8 +683,10 @@ Native  maice;  so  that,  tho'  the  Wearing  or  Consuming  of Forreign  Thing
 74  and  if  the  same  Quantity  be  made,  it  ||  will  be  a  greater  Ad-
 vantage to  the  Nation,  if  they  are  Consumed  in  Foreign  Countries, than  at  Home;  because  the  Charge,  and  Imploy  of  the Freight,  is  Gained  by  it,  which  in  bulky  Goods,  may  be  a Fourth  Part  of  the  whole  Value.
 
-The  particular  Trades  that  expect  an  Advantage  by  such Prohibition,  are  often  mistaken;  For  if  the  Use  of  most Commodities  depending  upon  Fashion,  which  often  alters;
-The  Use  of  those  Goods  cease.  As  to  Instance,  Suppose  a Law  to  Prohibit  Cane-Chairs;  It  would  not  necessarily  follow. That  those  that  make  Turkey-Work  Chairs,  would  have a  better  Trade.  For  the  Fashion  may  Introduce,  Wooden, Leather,  or  Silk  Chairs,  (which  are  already  in  Use  amongst the  Gentry,  The  Cane-Chairs  being  grown  too  Cheap  and
+The  particular  Trades  that  expect  an  Advantage  by  such
+Prohibition,  are  often  mistaken;  For  if  the  Use  of  most Commodities  depending  upon  Fashion,  which  often  alters;
+The  Use  of  those  Goods  cease.  As  to  Instance,  Suppose  a Law  to  Prohibit  Cane-Chairs;  It  would  not  necessarily  follow. That  those  that  make  Turkey-Work  Chairs,  would  have a  better  Trade.  For  the  Fashion  may  Introduce,  Wooden,
+Leather,  or  Silk  Chairs,  (which  are  already  in  Use  amongst the  Gentry,  The  Cane-Chairs  being  grown  too  Cheap  and
 
 75  Common)  [|  or  else,  they  may  lay  aside  the  Use  of  all  Chairs,
 Introducing  the  Custom  of  Lying  upon  Carpets ;  the  Ancient Roman  Fashion;  still  in  Use  amongst  the  Turks,  Persians, and  all  the  Eastern  Princes.
@@ -658,7 +694,8 @@ Introducing  the  Custom  of  Lying  upon  Carpets ;  the  Ancient Roman  Fashio
 Lastly,  If  the  Suppressing  or  Prohibiting  of  some  sorts  of Goods,  should  prove  an  Advantage  to  the  Trader,  and  Increase the  Consumption  of  the  same  sort  of  our  Native  Commodity :
 Yet  it  may  prove  a  Loss  to  the  Nation.  For  the  Advantage to  the  Nation  from  Trade,  is,  from  the  Customs,  and  from those  Goods  that  Imploy s  most  Hands.  So  that,  tho'  the Prohibition  may  Increase,  as  the  Consumption  of  the  like sort  of  the  Native ;  yet  if  it  should  Obstruct  the  Transporting of  other  Goods  which  were  Exchanged  for  them,  that  Paid
 76 more  Custom,  Freight,  or  Imployed  more  Hands  in  ||  making;
-The  Nation  will  be  a  loser  by  the  Prohibition :  As  to  Instance, If  Tobacco  or  Woollen- Cloth  were  used  to  Exchange  for Westphaly-Bsucon,  The  Nation  loseth  by  the  Prohibition,  tho* it  should  Increase  the  Consumption  of  English-Bajcon;  because the  First,  Pays  more  Freight,  and  Custom;  and  the
+The  Nation  will  be  a  loser  by  the  Prohibition :  As  to  Instance, If  Tobacco  or  Woollen- Cloth  were  used  to  Exchange  for
+Westphaly-Bsucon,  The  Nation  loseth  by  the  Prohibition,  tho* it  should  Increase  the  Consumption  of  English-Bajcon;  because the  First,  Pays  more  Freight,  and  Custom;  and  the
 Latter,  Imploys  more  Hands.     By  this  Eule  it  appears.  That
 
 A  Discourse  of  Trade  37
@@ -669,7 +706,8 @@ It  doth  not  alter  the  Case,  If  the  Ballance  of  the  Account, or  all  
 For  II  Silver  and  Gold,  are  Foreign  Commodities;  Pay  but 77 little  Freight,  and  Imploy  but  few  Hands  in  the  Working;
 And  are  at  First  brought  into  England,  by  the  Exchange  of some  Native  Goods,  and  having  Paid  for  their  coming  hither, must  Pay  for  the  Carriage  out.  It  is  true.  That  if  our  Serge, Stuffs,  or  Cloth,  are  Exchanged  for  Unmanufactured  Goods, it  would  be  a  greater  Advantage  to  the  Nation,  because  of  the difference  in  Number  of  Hands  in  the  making  of  the  First, and  the  Later.
 
-But  all  Trading  Countries  Study  their  Advantage  of  Trade, and  Know  the  difference  of  the  Profit  by  the  Exchange  of wrought  Goods,  for  unwrought:  And  therefore,  for  any Nation  to  make  a  Law  to  Prohibit  all  Foreign  Goods,  but  such
+But  all  Trading  Countries  Study  their  Advantage  of  Trade, and  Know  the  difference  of  the  Profit  by  the  Exchange  of wrought  Goods,  for  unwrought:  And  therefore,  for  any
+Nation  to  make  a  Law  to  Prohibit  all  Foreign  Goods,  but  such
 only  as  are  most  Advantageous;  Is  to  put  other  ||  Nations 78
 upon  making  the  same  Laws;  and  the  Consequence  will  be to  Euine  all  Foreign  Trade.  For  the  Foundation  of  all  Forreign  Trade,  is,  from  the  Exchange  of  the  Native  Commodities of  each  Country,  for  one  another.
 
@@ -682,9 +720,11 @@ the  Liberty  of  every  Government,  To  Lay  what  Duty  or  Imposition they  
 
 The  next  Cause  of  the  Decay  of  TEADE  in  England,  and  the Fall  of  Rents,  is.  That  Interest  is  higher  in  England,  than  in Holland,  and  other  places  of  great  Trade:  It  is  at  Six  per  Cent. in  England,  and  at  Three  in  Holland;  For  all  Merchants 80  that  II  Trade  in  the  same  sort  of  Goods,  to  the  same  Ports, should  Trade  by  the  same  Interest.
 
-Interest  is  the  Rule  of  Buying  and  Selling :  And  being  higher in  England,  than  in  Holland;  The  English  Merchant  Trades with  a  Disadvantage,  because  he  cannot  Sell  the  same  sort  of Goods  in  the  same  Port,  for  the  same  Value  as  the  Dutch Merchant.  The  Dutch  Merchant  can  Sell  100  I.  worth  of Goods,  for  103  I.  And  the  English  Merchant  must  Sell  the same  sort,  for  106  I.  to  make  the  same  Account  of  Principal and  Interest.
+Interest  is  the  Rule  of  Buying  and  Selling :  And  being  higher in  England,  than  in  Holland;  The  English  Merchant  Trades with  a  Disadvantage,  because  he  cannot  Sell  the  same  sort  of Goods  in  the  same  Port,  for  the  same  Value  as  the  Dutch Merchant.  The  Dutch  Merchant  can  Sell  100  I.  worth  of
+Goods,  for  103  I.  And  the  English  Merchant  must  Sell  the same  sort,  for  106  I.  to  make  the  same  Account  of  Principal and  Interest.
 
-When  Sir  Thomas  Gresham  had  almost  the  sole  Trade  of Spain,  and  the  jTwrA^^-Company  the  sole  Selling  of  Cloth  into Turhy,  and  several  other  places;  The  Difference  of  Interest was  then,  no  prejudice  to  Trade,  tho'  Interest  was  then  in
+When  Sir  Thomas  Gresham  had  almost  the  sole  Trade  of
+Spain,  and  the  jTwrA^^-Company  the  sole  Selling  of  Cloth  into Turhy,  and  several  other  places;  The  Difference  of  Interest was  then,  no  prejudice  to  Trade,  tho'  Interest  was  then  in
 ^1  England,  at  Eight  ||  per  Cent.  Because,  whoe're  has  the  sole
 Trade  to  a  place,  may  set  what  Price  he  pleaseth  upon  his Goods :  But  now.  Trade  is  dispersed,  the  same  sort  of  Manufacture, is  made  in  several  Countries.  The  Dutch  and  English Merchants,  Trade  in  the  same  sort  of  Goods,  to  the  same  Forreign  Parts,  and  therefore  they  ought  to  Deal  by  the  same Interest,  which  is  the  Measure  of  Trade.
 
@@ -786,7 +826,8 @@ NOTES
 ^(page  42)  "  Th.  Campenella  de  Monarchia  Hispania."  Editio novissima,  aucta  et  emendata  ut  praefatio  ad  lectorem  indicat
 (Amsterodami,  1653);   see  chap.  XXIV  (De  Gallia),  p.  187.
 
-PLEASE  DO  NOT  REMOVE CARDS  OR  SLIPS  FROM  THIS  POCKET
+PLEASE  DO  NOT  REMOVE
+CARDS  OR  SLIPS  FROM  THIS  POCKET
 
 UNIVERSITY  OF  TORONTO  LIBRARY
 

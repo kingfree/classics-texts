@@ -135,7 +135,8 @@ Ainsi donc, de nos jours, on n'aperçoit point aux États-Unis de grands partis 
 
 Ceci fait, on introduit la nouvelle puissance dans le monde politique.
 
-Pour un étranger, presque toutes les querelles domestiques des Américains paraissent, au premier abord, incompréhensibles ou puériles, et l'on ne sait si l'on doit prendre en pitié un peuple qui s'occupe sérieusement de semblables misères, ou lui envier le bonheur de pouvoir s'en occuper.
+Pour un étranger, presque toutes les querelles domestiques des
+Américains paraissent, au premier abord, incompréhensibles ou puériles, et l'on ne sait si l'on doit prendre en pitié un peuple qui s'occupe sérieusement de semblables misères, ou lui envier le bonheur de pouvoir s'en occuper.
 
 Mais lorsqu'on vient à étudier avec soin les instincts secrets qui, en Amérique, gouvernent les factions, on découvre aisément que la plupart d'entre elles se rattachent plus ou moins à l'un ou à l'autre des deux grands partis qui divisent les hommes, depuis qu'il y a des sociétés libres. À mesure qu'on pénètre plus profondément dans la pensée intime de ces partis, on s'aperçoit que les uns travaillent à resserrer l'usage de la puissance publique, les autres à l'étendre.
 
@@ -185,7 +186,8 @@ DE LA LIBERTÉ DE LA PRESSE AUX ÉTATS-UNIS.
     moins puissante aux États-Unis qu'en France.
 
 La liberté de la presse ne fait pas seulement sentir son pouvoir sur les opinions politiques, mais encore sur toutes les opinions des hommes.
-Elle ne modifie pas seulement les lois, mais les moeurs. Dans une autre partie de cet ouvrage, je chercherai à déterminer le degré d'influence qu'a exercée la liberté de la presse sur la société civile aux États-Unis; je tâcherai de discerner la direction qu'elle a donnée aux idées, les habitudes qu'elle a fait prendre à l'esprit et aux sentiments des Américains. En ce moment, je ne veux examiner que les effets produits par la liberté de la presse dans le monde politique.
+Elle ne modifie pas seulement les lois, mais les moeurs. Dans une autre partie de cet ouvrage, je chercherai à déterminer le degré d'influence qu'a exercée la liberté de la presse sur la société civile aux
+États-Unis; je tâcherai de discerner la direction qu'elle a donnée aux idées, les habitudes qu'elle a fait prendre à l'esprit et aux sentiments des Américains. En ce moment, je ne veux examiner que les effets produits par la liberté de la presse dans le monde politique.
 
 J'avoue que je ne porte point à la liberté de la presse cet amour complet et instantané qu'on accorde aux choses souverainement bonnes de leur nature. Je l'aime par la considération des maux qu'elle empêche bien plus que pour les biens qu'elle fait.
 
@@ -237,7 +239,8 @@ En matière de presse, il n'y a donc réellement pas de milieu entre la servitud
 
 Le peu de puissance des journaux en Amérique tient à plusieurs causes, dont voici les principales:
 
-La liberté d'écrire, comme toutes les autres, est d'autant plus redoutable qu'elle est plus nouvelle; un peuple qui n'a jamais entendu traiter devant lui les affaires de l'État, croit le premier tribun qui se présente. Parmi les Anglo-Américains, cette liberté est aussi ancienne que la fondation des colonies; la presse d'ailleurs, qui sait si bien enflammer les passions humaines, ne peut cependant les créer à elle toute seule. Or, en Amérique, la vie politique est active, variée, agitée même, mais elle est rarement troublée par des passions profondes; il est rare que celles-ci se soulèvent quand les intérêts matériels ne sont pas compromis, et aux États-Unis ces intérêts prospèrent. Pour juger de la différence qui existe sur ce point entre les Anglo-Américains et nous, je n'ai qu'à jeter les yeux sur les journaux des deux peuples. En France, les annonces commerciales ne tiennent qu'un espace fort restreint, les nouvelles mêmes sont peu nombreuses; la partie vitale d'un journal, c'est celle où se trouvent les discussions politiques. En Amérique, les trois quarts de l'immense journal qui est placé sous vos yeux sont remplis par des annonces, le reste est occupé le plus souvent par des nouvelles politiques ou de simples anecdotes; de loin en loin seulement, on aperçoit dans un coin ignoré l'une de ces discussions brûlantes qui sont parmi nous la pâture journalière des lecteurs.
+La liberté d'écrire, comme toutes les autres, est d'autant plus redoutable qu'elle est plus nouvelle; un peuple qui n'a jamais entendu traiter devant lui les affaires de l'État, croit le premier tribun qui se présente. Parmi les Anglo-Américains, cette liberté est aussi ancienne que la fondation des colonies; la presse d'ailleurs, qui sait si bien enflammer les passions humaines, ne peut cependant les créer à elle toute seule. Or, en Amérique, la vie politique est active, variée, agitée même, mais elle est rarement troublée par des passions profondes; il est rare que celles-ci se soulèvent quand les intérêts matériels ne sont pas compromis, et aux États-Unis ces intérêts prospèrent. Pour juger de la différence qui existe sur ce point entre les
+Anglo-Américains et nous, je n'ai qu'à jeter les yeux sur les journaux des deux peuples. En France, les annonces commerciales ne tiennent qu'un espace fort restreint, les nouvelles mêmes sont peu nombreuses; la partie vitale d'un journal, c'est celle où se trouvent les discussions politiques. En Amérique, les trois quarts de l'immense journal qui est placé sous vos yeux sont remplis par des annonces, le reste est occupé le plus souvent par des nouvelles politiques ou de simples anecdotes; de loin en loin seulement, on aperçoit dans un coin ignoré l'une de ces discussions brûlantes qui sont parmi nous la pâture journalière des lecteurs.
 
 Toute puissance augmente l'action de ses forces à mesure qu'elle en centralise la direction; c'est là une loi générale de la nature que l'examen démontre à l'observateur, et qu'un instinct plus sûr encore a toujours fait connaître aux moindres despotes.
 
@@ -477,7 +480,8 @@ C'est cette pensée qui est fort naïvement exprimée par le chancelier Kent. L'
 
 Il m'est démontré que ceux qui regardent le vote universel comme une garantie de la bonté des choix, se font une illusion complète. Le vote universel a d'autres avantages, mais non celui-là.
 
-DES CAUSES QUI PEUVENT CORRIGER EN PARTIE CES INSTINCTS DE LA DÉMOCRATIE.
+DES CAUSES QUI PEUVENT CORRIGER EN PARTIE CES INSTINCTS DE LA
+DÉMOCRATIE.
 
     Effets contraires produits sur les peuples comme sur les hommes
     par les grands périls. -- Pourquoi l'Amérique a vu tant d'hommes
@@ -516,7 +520,8 @@ Il est facile d'apercevoir dans l'avenir un moment où les républiques américa
 
 Je ne ferai pas difficulté de l'avouer; je vois dans le double degré électoral le seul moyen de mettre l'usage de la liberté politique à la portée de toutes les classes du peuple. Ceux qui espèrent faire de ce moyen l'arme exclusive d'un parti, et ceux qui le craignent, me paraissent tomber dans une égale erreur.
 
-INFLUENCE QU'A EXERCÉE LA DÉMOCRATIE AMÉRICAINE SUR LES LOIS ÉLECTORALES.
+INFLUENCE QU'A EXERCÉE LA DÉMOCRATIE AMÉRICAINE SUR LES LOIS
+ÉLECTORALES.
 
      La rareté des élections expose l'État à de grandes crises. -- Leur
      fréquence l'entretient dans une agitation fébrile. -- Les
@@ -538,7 +543,8 @@ Beaucoup d'Américains considèrent l'instabilité de leurs lois comme la consé
 
 Hamilton, après avoir démontré l'utilité d'un pouvoir qui pût empêcher ou du moins retarder la promulgation des mauvaises lois, ajoute: «On me répondra peut-être que le pouvoir de prévenir de mauvaises lois implique le pouvoir de prévenir les bonnes. Cette objection ne saurait satisfaire ceux qui ont été à même d'examiner tous les maux qui découlent pour nous de l'inconstance et de la mutabilité de la loi. L'instabilité législative est la plus grande tache qu'on puisse signaler dans nos institutions.» _Form the greatest blemish in the character and genius of our government._ (Federalist., n. 73.)
 
-«La facilité qu'on trouve à changer les lois, dit Madisson, et l'excès qu'on peut faire du pouvoir législatif, me paraissent les maladies les plus dangereuses auxquelles notre gouvernement soit exposé.» (_Federalist._, n. 62.)
+«La facilité qu'on trouve à changer les lois, dit Madisson, et l'excès qu'on peut faire du pouvoir législatif, me paraissent les maladies les plus dangereuses auxquelles notre gouvernement soit exposé.»
+(_Federalist._, n. 62.)
 
 Jefferson lui-même, le plus grand démocrate qui soit encore sorti du sein de la démocratie américaine, a signalé les mêmes périls.
 
@@ -1255,7 +1261,8 @@ Les sympathies du peuple en faveur de la France se déclarèrent cependant avec 
          fonds, qu'elle était insensible aux affronts que l'honneur et
          l'intérêt de la nation commandaient également de repousser.»]
 
-Si la constitution et la faveur publique n'eussent pas donné à Washington la direction des affaires extérieures de l'État, il est certain que la nation aurait précisément fait alors ce qu'elle condamne aujourd'hui.
+Si la constitution et la faveur publique n'eussent pas donné à
+Washington la direction des affaires extérieures de l'État, il est certain que la nation aurait précisément fait alors ce qu'elle condamne aujourd'hui.
 
 Presque tous les peuples qui ont agi fortement sur le monde, ceux qui ont conçu, suivi et exécuté de grands desseins, depuis les Romains jusqu'aux Anglais, étaient dirigés par une aristocratie, et comment s'en étonner?
 
@@ -1374,7 +1381,8 @@ D'où vient qu'aux États-Unis, où les habitants sont arrivés d'hier sur le so
 
 L'homme du peuple, aux États-Unis, a compris l'influence qu'exerce la prospérité générale sur son bonheur, idée si simple et cependant si peu connue du peuple. De plus, il s'est accoutumé à regarder cette prospérité comme son ouvrage. Il voit donc dans la fortune publique la sienne propre, et il travaille au bien de l'État, non seulement par devoir ou par orgueil, mais j'oserais presque dire par cupidité.
 
-On n'a pas besoin d'étudier les institutions et l'histoire des Américains pour connaître la vérité de ce qui précède, les moeurs vous en avertissent assez. L'Américain prenant part à tout ce qui se fait dans son pays, se croit intéressé à défendre tout ce qu'on y critique; car ce n'est pas seulement son pays qu'on attaque alors, c'est lui-même: aussi voit-on son orgueil national recourir à tous les artifices et descendre à toutes les puérilités de la vanité individuelle.
+On n'a pas besoin d'étudier les institutions et l'histoire des
+Américains pour connaître la vérité de ce qui précède, les moeurs vous en avertissent assez. L'Américain prenant part à tout ce qui se fait dans son pays, se croit intéressé à défendre tout ce qu'on y critique; car ce n'est pas seulement son pays qu'on attaque alors, c'est lui-même: aussi voit-on son orgueil national recourir à tous les artifices et descendre à toutes les puérilités de la vanité individuelle.
 
 Il n'y a rien de plus gênant dans l'habitude de la vie que ce patriotisme irritable des Américains. L'étranger consentirait bien à louer beaucoup dans leur pays; mais il voudrait qu'on lui permît de blâmer quelque chose, et c'est ce qu'on lui refuse absolument.
 
@@ -1716,7 +1724,8 @@ Supposez, au contraire, un corps législatif composé de telle manière qu'il re
 
 Je ne dis pas que dans le temps actuel on fasse en Amérique un fréquent usage de la tyrannie, je dis qu'on n'y découvre point de garantie contre elle, et qu'il faut y chercher les causes de la douceur du gouvernement dans les circonstances et dans les moeurs, plutôt que dans les lois.
 
-EFFETS DE L'OMNIPOTENCE DE LA MAJORITÉ SUR L'ARBITRAIRE DES FONCTIONNAIRES PUBLICS AMÉRICAINS.
+EFFETS DE L'OMNIPOTENCE DE LA MAJORITÉ SUR L'ARBITRAIRE DES
+FONCTIONNAIRES PUBLICS AMÉRICAINS.
 
      Liberté que laisse la loi américaine aux fonctionnaires dans le
      cercle qu'elle a tracé. -- Leur puissance.
@@ -1806,7 +1815,8 @@ Comment les flatteurs de Louis XIV pouvaient-ils mieux faire?
 
 Pour moi, je crois que dans tous les gouvernements, quels qu'ils soient, la bassesse s'attachera à la force, et la flatterie au pouvoir. Et je ne connais qu'un moyen d'empêcher que les hommes ne se dégradent: c'est de n'accorder à personne, avec la toute-puissance, le souverain pouvoir de les avilir.
 
-QUE LE PLUS GRAND DANGER DES RÉPUBLIQUES AMÉRICAINES VIENT DE L'OMNIPOTENCE DE LA MAJORITÉ.
+QUE LE PLUS GRAND DANGER DES RÉPUBLIQUES AMÉRICAINES VIENT DE
+L'OMNIPOTENCE DE LA MAJORITÉ.
 
      C'est par le mauvais emploi de leur puissance, et non par
      impuissance, que les républiques démocratiques sont exposées à
@@ -2179,7 +2189,8 @@ Ainsi le jury, qui est le moyen le plus énergique de faire régner le peuple, e
 
 CHAPITRE IX.
 
-DES CAUSES PRINCIPALES QUI TENDENT À MAINTENIR LA RÉPUBLIQUE DÉMOCRATIQUE AUX ÉTATS-UNIS.
+DES CAUSES PRINCIPALES QUI TENDENT À MAINTENIR LA RÉPUBLIQUE
+DÉMOCRATIQUE AUX ÉTATS-UNIS.
 
 La république démocratique subsiste aux États-Unis. Le but principal de ce livre a été de faire comprendre les causes de ce phénomène.
 
@@ -2292,7 +2303,8 @@ Au Massachusetts cependant il est déjà rare qu'on divise les petits domaines: 
 
 La loi a aboli le droit d'aînesse; mais on peut dire que la Providence l'a rétabli sans que personne ait à se plaindre, et cette fois du moins il ne blesse pas la justice.
 
-On jugera par un seul fait du nombre prodigieux d'individus qui quittent ainsi la Nouvelle-Angleterre pour aller transporter leurs foyers au désert. On nous a assuré qu'en 1830, parmi les membres du congrès, il s'en trouvait trente-six qui étaient nés dans le petit État du Connecticut. La population du Connecticut, qui ne forme que la quarante-troisième partie de celle des États-Unis, fournissait donc le huitième de leurs représentants.
+On jugera par un seul fait du nombre prodigieux d'individus qui quittent ainsi la Nouvelle-Angleterre pour aller transporter leurs foyers au désert. On nous a assuré qu'en 1830, parmi les membres du congrès, il s'en trouvait trente-six qui étaient nés dans le petit État du
+Connecticut. La population du Connecticut, qui ne forme que la quarante-troisième partie de celle des États-Unis, fournissait donc le huitième de leurs représentants.
 
 L'État de Connecticut n'envoie cependant lui-même que cinq députés au congrès: les trente-un autres y paraissent comme les représentants des nouveaux États de l'Ouest. Si ces trente-un individus étaient demeurés dans le Connecticut, il est probable qu'au lieu d'être de riches propriétaires, ils seraient restés de petits laboureurs, qu'ils auraient vécu dans l'obscurité sans pouvoir s'ouvrir la carrière politique, et que, loin de devenir des législateurs utiles, ils auraient été de dangereux citoyens.
 
@@ -2469,7 +2481,8 @@ Pendant que j'étais en Amérique, un témoin se présenta aux assises du comté
 
 Les Américains confondent si complétement dans leur esprit le christianisme et la liberté, qu'il est presque impossible de leur faire concevoir l'un sans l'autre; et ce n'est point chez eux une de ces croyances stériles que le passé lègue au présent, et qui semble moins vivre que végéter au fond de l'âme.
 
-J'ai vu des Américains s'associer pour envoyer des prêtres dans les nouveaux États de l'Ouest, et pour y fonder des écoles et des églises; ils craignent que la religion ne vienne à se perdre au milieu des bois, et que le peuple qui s'élève ne puisse être aussi libre que celui dont il est sorti. J'ai rencontré des habitants riches de la Nouvelle-Angleterre qui abandonnaient le pays de leur naissance dans le but d'aller jeter, sur les bords du Missouri ou dans les prairies des Illinois, les fondements du christianisme et de la liberté. C'est ainsi qu'aux États-Unis le zèle religieux s'échauffe sans cesse au foyer du patriotisme. Vous pensez que ces hommes agissent uniquement dans la considération de l'autre vie, mais vous vous trompez: l'éternité n'est qu'un de leurs soins. Si vous interrogez ces missionnaires de la civilisation chrétienne, vous serez tout surpris de les entendre parler si souvent des biens de ce monde, et de trouver des politiques où vous croyez ne voir que des religieux. «Toutes les républiques américaines sont solidaires les unes des autres, vous diront-ils; si les républiques de l'Ouest tombaient dans l'anarchie ou subissaient le joug du despotisme, les institutions républicaines qui fleurissent sur les bords de l'océan Atlantique seraient en grand péril; nous avons donc intérêt à ce que les nouveaux États soient religieux, afin qu'ils nous permettent de rester libres.»
+J'ai vu des Américains s'associer pour envoyer des prêtres dans les nouveaux États de l'Ouest, et pour y fonder des écoles et des églises; ils craignent que la religion ne vienne à se perdre au milieu des bois, et que le peuple qui s'élève ne puisse être aussi libre que celui dont il est sorti. J'ai rencontré des habitants riches de la
+Nouvelle-Angleterre qui abandonnaient le pays de leur naissance dans le but d'aller jeter, sur les bords du Missouri ou dans les prairies des Illinois, les fondements du christianisme et de la liberté. C'est ainsi qu'aux États-Unis le zèle religieux s'échauffe sans cesse au foyer du patriotisme. Vous pensez que ces hommes agissent uniquement dans la considération de l'autre vie, mais vous vous trompez: l'éternité n'est qu'un de leurs soins. Si vous interrogez ces missionnaires de la civilisation chrétienne, vous serez tout surpris de les entendre parler si souvent des biens de ce monde, et de trouver des politiques où vous croyez ne voir que des religieux. «Toutes les républiques américaines sont solidaires les unes des autres, vous diront-ils; si les républiques de l'Ouest tombaient dans l'anarchie ou subissaient le joug du despotisme, les institutions républicaines qui fleurissent sur les bords de l'océan Atlantique seraient en grand péril; nous avons donc intérêt à ce que les nouveaux États soient religieux, afin qu'ils nous permettent de rester libres.»
 
 Telles sont les opinions des Américains; mais leur erreur est manifeste: car chaque jour on me prouve fort doctement que tout est bien en Amérique, excepté précisément cet esprit religieux que j'admire; et j'apprends qu'il ne manque à la liberté et au bonheur de l'espèce humaine, de l'autre côté de l'Océan, que de croire avec Spinosa à l'éternité du monde, et de soutenir avec Cabanis que le cerveau sécrète la pensée. À cela je n'ai rien à répondre, en vérité, sinon que ceux qui tiennent ce langage n'ont pas été en Amérique, et n'ont pas plus vu de peuples religieux que de peuples libres. Je les attends donc au retour.
 
@@ -2640,7 +2653,8 @@ Il en est de même pour les arts mécaniques.
 
 En Amérique, on applique avec sagacité les inventions de l'Europe, et après les avoir perfectionnées, on les adapte merveilleusement aux besoins du pays. Les hommes y sont industrieux, mais ils n'y cultivent pas la science de l'industrie. On y trouve de bons ouvriers et peu d'inventeurs. Fulton colporta long-temps son génie chez les peuples étrangers avant de pouvoir le consacrer à son pays.
 
-Celui qui veut juger quel est l'état des lumières parmi les Anglo-Américains, est donc exposé à voir le même objet sous deux différents aspects. S'il ne fait attention qu'aux savants, il s'étonnera de leur petit nombre; et s'il compte les ignorants, le peuple américain lui semblera le plus éclairé de la terre.
+Celui qui veut juger quel est l'état des lumières parmi les
+Anglo-Américains, est donc exposé à voir le même objet sous deux différents aspects. S'il ne fait attention qu'aux savants, il s'étonnera de leur petit nombre; et s'il compte les ignorants, le peuple américain lui semblera le plus éclairé de la terre.
 
 La population tout entière se trouve placée entre ces deux extrêmes: je l'ai déjà dit ailleurs.
 
@@ -2736,7 +2750,8 @@ Il est vrai que les Anglo-Américains ont apporté dans le Nouveau-Monde l'égal
 
 Mais ce fait n'est point particulier aux États-Unis; presque toutes les colonies d'Amérique ont été fondées par des hommes égaux entre eux ou qui le sont devenus en les habitant. Il n'y a pas une seule partie du Nouveau-Monde où les Européens aient pu créer une aristocratie.
 
-Cependant les institutions démocratiques ne prospèrent qu'aux États-Unis.
+Cependant les institutions démocratiques ne prospèrent qu'aux
+États-Unis.
 
 L'Union américaine n'a point d'ennemis à combattre. Elle est seule au milieu des déserts comme une île au sein de l'Océan.
 
@@ -2753,7 +2768,8 @@ Les causes physiques n'influent donc pas autant qu'on le suppose sur la destiné
 
 J'ai rencontré des hommes de la Nouvelle-Angleterre prêts à abandonner une patrie où ils auraient pu trouver l'aisance, pour aller chercher la fortune au désert. Près de là, j'ai vu la population française du Canada se presser dans un espace trop étroit pour elle, lorsque le même désert était proche; et tandis que l'émigrant des États-Unis acquérait avec le prix de quelques journées de travail un grand domaine, le Canadien payait la terre aussi cher que s'il eût encore habité la France.
 
-Ainsi la nature, en livrant aux Européens les solitudes du Nouveau-Monde, leur offre des biens dont ils ne savent pas toujours se servir.
+Ainsi la nature, en livrant aux Européens les solitudes du
+Nouveau-Monde, leur offre des biens dont ils ne savent pas toujours se servir.
 
 J'aperçois chez d'autres peuples de l'Amérique les mêmes conditions de prospérité que chez les Anglo-Américains, moins leurs lois et leurs moeurs; et ces peuples sont misérables. Les lois et les moeurs des Anglo-Américains forment donc la raison spéciale de leur grandeur et la cause prédominante que je cherche.
 
@@ -2812,7 +2828,8 @@ J'ai dit que le succès des institutions démocratiques aux États-Unis tenait a
 
 Mais s'ensuit-il que ces mêmes causes transportées ailleurs eussent seules la même puissance, et si le pays ne peut pas tenir lieu des lois et des moeurs, les lois et les moeurs, à leur tour, peuvent-elles tenir lieu du pays?
 
-Ici l'on concevra sans peine que les éléments de preuves nous manquent: on rencontre dans le Nouveau-Monde d'autres peuples que les Anglo-Américains, et ces peuples étant soumis aux mêmes causes matérielles que ceux-ci, j'ai pu les comparer entre eux.
+Ici l'on concevra sans peine que les éléments de preuves nous manquent: on rencontre dans le Nouveau-Monde d'autres peuples que les
+Anglo-Américains, et ces peuples étant soumis aux mêmes causes matérielles que ceux-ci, j'ai pu les comparer entre eux.
 
 Mais hors de l'Amérique il n'y a point de nations qui, privées des mêmes avantages physiques que les Anglo-Américains, aient cependant adopté leurs lois et leurs moeurs.
 
@@ -3094,7 +3111,9 @@ Les Européens ont introduit parmi les indigènes de l'Amérique du Nord les arm
          dont les coupables faisaient partie, jusqu'à ce que ceux-ci
          lui eussent été livrés: ce qui eut lieu.]
 
-Pendant que les besoins des indigènes s'accroissaient ainsi, leurs ressources ne cessaient de décroître. Du jour où un établissement européen se forme dans le voisinage du territoire occupé par les Indiens, le gibier prend aussitôt l'alarme[48]. Des milliers de sauvages, errants dans les forêts, sans demeures fixes, ne l'effrayaient point; mais à l'instant où les bruits continus de l'industrie européenne se font entendre en quelque endroit, il commence à fuir et à se retirer vers l'ouest, où son instinct lui apprend qu'il rencontrera des déserts encore sans bornes. «Les troupeaux de bisons se retirent sans cesse, disent MM. Cass et Clark dans leur rapport au congrès, 4 février 1829; il y a quelques années, ils s'approchaient encore du pied des Alléghanys; dans quelques années, il sera peut-être difficile d'en voir sur les plaines immenses qui s'étendent le long des montagnes Rocheuses.» On m'a assuré que cet effet de l'approche des blancs se faisait souvent sentir à deux cents lieues de leur frontière. Leur influence s'exerce ainsi sur des tribus dont ils savent à peine le nom, et qui souffrent les maux de l'usurpation long-temps avant d'en connaître les auteurs[49].
+Pendant que les besoins des indigènes s'accroissaient ainsi, leurs ressources ne cessaient de décroître. Du jour où un établissement européen se forme dans le voisinage du territoire occupé par les Indiens, le gibier prend aussitôt l'alarme[48]. Des milliers de sauvages, errants dans les forêts, sans demeures fixes, ne l'effrayaient point; mais à l'instant où les bruits continus de l'industrie européenne se font entendre en quelque endroit, il commence à fuir et à se retirer vers l'ouest, où son instinct lui apprend qu'il rencontrera des déserts encore sans bornes. «Les troupeaux de bisons se retirent sans cesse, disent MM. Cass et Clark dans leur rapport au congrès, 4 février 1829; il y a quelques années, ils s'approchaient encore du pied des
+Alléghanys; dans quelques années, il sera peut-être difficile d'en voir sur les plaines immenses qui s'étendent le long des montagnes
+Rocheuses.» On m'a assuré que cet effet de l'approche des blancs se faisait souvent sentir à deux cents lieues de leur frontière. Leur influence s'exerce ainsi sur des tribus dont ils savent à peine le nom, et qui souffrent les maux de l'usurpation long-temps avant d'en connaître les auteurs[49].
 
          [Note 48: «Il y a cinq ans, dit Volney dans son _Tableau des
          États-Unis_, p. 370, en allant de Vincennes à Kaskaskias,
@@ -3133,7 +3152,8 @@ On ne saurait se figurer les maux affreux qui accompagnent ces émigrations forc
 
 Je ne voudrais pas que le lecteur pût croire que je charge ici mes tableaux. J'ai vu de mes propres yeux plusieurs des misères que je viens de décrire; j'ai contemplé des maux qu'il me serait impossible de retracer.
 
-À la fin de l'année 1831, je me trouvais sur la rive gauche du Mississipi, à un lieu nommé par les Européens Memphis. Pendant que j'étais en cet endroit, il y vint une troupe nombreuse de Choctaws (les Français de la Louisiane les nomment Chactas); ces sauvages quittaient leur pays et cherchaient à passer sur la rive droite du Mississipi, où ils se flattaient de trouver un asile que le gouvernement américain leur promettait. On était alors au coeur de l'hiver, et le froid sévissait cette année-là avec une violence inaccoutumée; la neige avait durci sur la terre, et le fleuve charriait d'énormes glaçons. Les Indiens menaient avec eux leurs familles; ils traînaient à leur suite des blessés, des malades, des enfants qui venaient de naître, et des vieillards qui allaient mourir. Ils n'avaient ni tentes ni chariots, mais seulement quelques provisions et des armes. Je les vis s'embarquer pour traverser le grand fleuve, et ce spectacle solennel ne sortira jamais de ma mémoire. On n'entendait parmi cette foule assemblée ni sanglots ni plaintes; ils se taisaient. Leurs malheurs étaient anciens, et ils les sentaient irrémédiables. Les Indiens étaient déjà tous entrés dans le vaisseau qui devait les porter; leurs chiens restaient encore sur le rivage; lorsque ces animaux virent enfin qu'on allait s'éloigner pour toujours, ils poussèrent ensemble d'affreux hurlements, et s'élançant à la fois dans les eaux glacées du Mississipi, ils suivirent leurs maîtres à la nage.
+À la fin de l'année 1831, je me trouvais sur la rive gauche du
+Mississipi, à un lieu nommé par les Européens Memphis. Pendant que j'étais en cet endroit, il y vint une troupe nombreuse de Choctaws (les Français de la Louisiane les nomment Chactas); ces sauvages quittaient leur pays et cherchaient à passer sur la rive droite du Mississipi, où ils se flattaient de trouver un asile que le gouvernement américain leur promettait. On était alors au coeur de l'hiver, et le froid sévissait cette année-là avec une violence inaccoutumée; la neige avait durci sur la terre, et le fleuve charriait d'énormes glaçons. Les Indiens menaient avec eux leurs familles; ils traînaient à leur suite des blessés, des malades, des enfants qui venaient de naître, et des vieillards qui allaient mourir. Ils n'avaient ni tentes ni chariots, mais seulement quelques provisions et des armes. Je les vis s'embarquer pour traverser le grand fleuve, et ce spectacle solennel ne sortira jamais de ma mémoire. On n'entendait parmi cette foule assemblée ni sanglots ni plaintes; ils se taisaient. Leurs malheurs étaient anciens, et ils les sentaient irrémédiables. Les Indiens étaient déjà tous entrés dans le vaisseau qui devait les porter; leurs chiens restaient encore sur le rivage; lorsque ces animaux virent enfin qu'on allait s'éloigner pour toujours, ils poussèrent ensemble d'affreux hurlements, et s'élançant à la fois dans les eaux glacées du Mississipi, ils suivirent leurs maîtres à la nage.
 
 La dépossession des Indiens s'opère souvent de nos jours d'une manière régulière et pour ainsi dire toute légale.
 
@@ -4933,7 +4953,8 @@ Le démembrement de l'Union, en introduisant la guerre au sein des États aujour
 
 Il ne faut pas confondre cependant l'avenir de la république et celui de l'Union.
 
-L'Union est un accident qui ne durera qu'autant que les circonstances le favoriseront, mais la république me semble l'état naturel des Américains; et il n'y a que l'action continue de causes contraires et agissant toujours dans le même sens, qui pût lui substituer la monarchie.
+L'Union est un accident qui ne durera qu'autant que les circonstances le favoriseront, mais la république me semble l'état naturel des
+Américains; et il n'y a que l'action continue de causes contraires et agissant toujours dans le même sens, qui pût lui substituer la monarchie.
 
 L'Union existe principalement dans la loi qui l'a créée. Une seule révolution, un changement dans l'opinion publique peut la briser pour jamais. La république a des racines plus profondes.
 
@@ -5274,7 +5295,8 @@ NOTES.
 
 (_A_) PAGE 25.
 
-C'est en avril 1704 que parut le premier journal américain. Il fut publié à Boston. Voyez _Collection de la société historique de Massachusetts_, vol. 6, p. 66.
+C'est en avril 1704 que parut le premier journal américain. Il fut publié à Boston. Voyez _Collection de la société historique de
+Massachusetts_, vol. 6, p. 66.
 
 On aurait tort de croire que la presse périodique ait toujours été entièrement libre en Amérique; on a tenté d'y établir quelque chose d'analogue à la censure préalable et au cautionnement.
 

@@ -1,5 +1,5 @@
 {
-  "_说明": "按书关闭某些清洗操作。match 为输出相对路径的子串；disable 可选值见 tools/lib/ops.mjs 的 ORDER（另有 emend）。",
+  "_说明": "按书关闭某些清洗操作。match 为输出相对路径的子串；disable 可选值见 tools/lib/ops.mjs 的 ORDER（另有 emend）。force 用于撤销引擎的保守保护（目前仅 reflow 的 IAST 门），必须写明实测依据。",
   "defaults": { "disable": [] },
   "books": [
     {

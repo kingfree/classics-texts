@@ -86,7 +86,8 @@ Chapter XLII: State Of The Barbaric World.—Part III.
 
 Chapter XLII: State Of The Barbaric World.—Part IV.
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part I.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part I.
 
 Rebellions Of Africa.—Restoration Of The Gothic Kingdom By Totila.—Loss
 And Recovery Of Rome.—Final Conquest Of Italy By Narses.—Extinction Of
@@ -94,11 +95,14 @@ The Ostrogoths.—Defeat Of The Franks And Alemanni.—Last Victory,
 Disgrace, And Death Of Belisarius.—Death And Character Of
 Justinian.—Comet, Earthquakes, And Plague.
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death OF Justinian.—Part II.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death OF
+Justinian.—Part II.
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part III.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part III.
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part IV.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part IV.
 
 Chapter XLIV: Idea Of The Roman Jurisprudence.—Part I.
 
@@ -11283,7 +11287,8 @@ Chapter XLII: State Of The Barbaric World.—Part IV.
       of the Arabian authorities to the Abyssinian kingdoms in
       Homeritis.—M.]
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part I.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part I.
 
 Rebellions Of Africa.—Restoration Of The Gothic Kingdom By Totila.—Loss
 And Recovery Of Rome.—Final Conquest Of Italy By Narses.—Extinction Of
@@ -11431,7 +11436,8 @@ Reddam, improba, pœnas Quas merui. Furiis socius Catilina cruentis Exagitatus a
       1002 (return) [ This murder was prompted to the Armenian
       (according to Corippus) by Athanasius, (then præfect of Africa.)
 
-Hunc placidus canâ gravitate coegit Inumitera mactare virum.—Corripus, vol. iv. p. 237—M.]
+Hunc placidus canâ gravitate coegit
+Inumitera mactare virum.—Corripus, vol. iv. p. 237—M.]
 
       2 (return) [ Yet I must not refuse him the merit of painting, in
       lively colors, the murder of Gontharis. One of the assassins
@@ -11835,7 +11841,8 @@ Hunc placidus canâ gravitate coegit Inumitera mactare virum.—Corripus, vol. i
       of Belisaire has inflicted on the oppressor of Rome is more
       agreeable to justice than to history.]
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death OF Justinian.—Part II.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death OF
+Justinian.—Part II.
 
       The foresight of Totila had raised obstacles worthy of such an
       antagonist. Ninety furlongs below the city, in the narrowest part
@@ -12429,7 +12436,8 @@ Chapter XLIII: Last Victory And Death Of Belisarius, Death OF Justinian.—Part 
       Aevi. tom. i. dissert xxi. p. 253, 254,) from Vitruvius, Strabo,
       Herodian, old charters, and local knowledge.]
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part III.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part III.
 
       The prudence of Narses impelled him to speedy and decisive
       action. His powers were the last effort of the state; the cost of
@@ -13100,7 +13108,8 @@ Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part 
       of Agathias. (l. 5, p. 154-174,) and the dry Chronicle of
       Theophanes, (p. 197 198.)]
 
-Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part IV.
+Chapter XLIII: Last Victory And Death Of Belisarius, Death Of
+Justinian.—Part IV.
 
       About two years after the last victory of Belisarius, the emperor
       returned from a Thracian journey of health, or business, or
@@ -14918,7 +14927,8 @@ Chapter XLIV: Idea Of The Roman Jurisprudence.—Part III.
       information. Horace often alludes to the morning labors of the
       civilians, (Serm. I. i. 10, Epist. II. i. 103, &c)
 
-Agricolam laudat juris legumque peritus Sub galli cantum, consultor ubi ostia pulsat.
+Agricolam laudat juris legumque peritus
+Sub galli cantum, consultor ubi ostia pulsat.
      ——————
      Romæ dulce diu fuit et solemne, reclusâ
      Mane domo vigilare, clienti promere jura.

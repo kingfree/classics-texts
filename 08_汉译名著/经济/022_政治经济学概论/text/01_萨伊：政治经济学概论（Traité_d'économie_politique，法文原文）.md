@@ -39,7 +39,8 @@ ET  SE  CONSOMMENT  LES  RICHESSES;
 
 TROISIÈME  ÉDITION,
 
-A LAQÜELLB  SE  TROUVE  JOINT  UN  ^PXTOME  DES  PRINCIPES FONDAMENTAUX  DE  l’eCONOUIE  POLITIQUE  :
+A LAQÜELLB  SE  TROUVE  JOINT  UN  ^PXTOME  DES  PRINCIPES
+FONDAMENTAUX  DE  l’eCONOUIE  POLITIQUE  :
 
 «
 
@@ -67,7 +68,8 @@ OU
 
 'simple  exposition
 
-DE  LÀ.  MANIERE  DONT  SE  FORMENT,  SE  DISTRMÜENT ET  SE  CONSOaiMENT  LES  RICHESSE:
+DE  LÀ.  MANIERE  DONT  SE  FORMENT,  SE  DISTRMÜENT
+ET  SE  CONSOaiMENT  LES  RICHESSE:
 
 LIVRE  SECOND.\-
 
@@ -93,11 +95,13 @@ Digilized  by  Google
 
 Nous  nous  sommes  élevés  J’espère,  à cette  considération impoirtante  que  la  richesse  consiste,  non dans  le  produit  en  lui-même,  puisqu’il  n’est  pas  une richesse  s’il  n’a  pas  une  valeur,  mais  dans  sa  valeur.
 
-Avant  de  montrer  comment  et  dans  quelles  j^oportions  s’opère , entre  les  membres  de  la  société , la  distribution de  la  chose  produite,  c’est-à-dire , de  la VALEUR  des  produits  , il  faut  connaître  les  bases  sur lesquelles  se  fixe  cette  valeur.  Je  ferai  remarquer ensuite  par  quel  mécanisme  et  dans  quelles  propor* tions  elle  se  répand  chez  les  différens  membres  de  la société , pou,r  former  leur  revenu.
+Avant  de  montrer  comment  et  dans  quelles  j^oportions  s’opère , entre  les  membres  de  la  société , la  distribution de  la  chose  produite,  c’est-à-dire , de  la
+VALEUR  des  produits  , il  faut  connaître  les  bases  sur lesquelles  se  fixe  cette  valeur.  Je  ferai  remarquer ensuite  par  quel  mécanisme  et  dans  quelles  propor* tions  elle  se  répand  chez  les  différens  membres  de  la société , pou,r  former  leur  revenu.
 
 Nous  atone  vu , au  commencement  de  cet  ctuvrage, que  le  premier  fondement  de  la  valeur  d’une  chose  , est  l’utilité  que  les  hommes  y trouvent.  Cette  utilité
 * tient  à la  nature  physique  et  morale  de  l’homme , au
-climat  qu’il  habite , aux  mœurs , à la  législation  de  la société  dont  il' fait  partie.  Une  peau  d’ours  et  un renne  sont  des  choses  de  première  nécessité  pour  un Lapon  ; tandis  que  le  nom  même  en  est  inconnu  m lazzarone  de  Naples , qui  peut  se  passer  de  tout  au ^ monde  j pourvu  qu’il  ait  du  macaroni.  De  même,  les cours  de  judicature  en  Europe  sont  considérées comme  un  des  plus  forts  liens  du  corps  social;  tandisque  les  habitans  indigènes  de  l’Amérique,  les  Tartàres , les  Arabes  s’en  passent  fort  bien.  Nous  ne considérons  ici  ce.s  besoins  que  cotnme  des  quantités données , sans  en  rechercher  les  causes.
+climat  qu’il  habite , aux  mœurs , à la  législation  de  la société  dont  il' fait  partie.  Une  peau  d’ours  et  un renne  sont  des  choses  de  première  nécessité  pour  un
+Lapon  ; tandis  que  le  nom  même  en  est  inconnu  m lazzarone  de  Naples , qui  peut  se  passer  de  tout  au ^ monde  j pourvu  qu’il  ait  du  macaroni.  De  même,  les cours  de  judicature  en  Europe  sont  considérées comme  un  des  plus  forts  liens  du  corps  social;  tandisque  les  habitans  indigènes  de  l’Amérique,  les  Tartàres , les  Arabes  s’en  passent  fort  bien.  Nous  ne considérons  ici  ce.s  besoins  que  cotnme  des  quantités données , sans  en  rechercher  les  causes.
 
 4
 
@@ -219,7 +223,8 @@ Digitized  by  Google
 
 DE  LA  DISTninUTION  DES  RICHESSES.  H
 
-Laisse,  il  devient  à la  portée  de  quelques  personnes de  plus  ; s'il  hausse , il  se  trouve  à la  portée  de  quelques personnes  de  moins.  Qu’une  circonstance  heureuse , un  mécanisme  ingénieux  dans  leur  fabrication ou  une  suppression  d’impôt,  par  exemple,  permette de  les  donner  pour  [\o  francs , la  classe  des  demandeurs s’augmentera  de  tous  ceux  qui  ne  pouvaient excéder  cette  somme  ; mais  si  leur  prix  s’élève  à Co  francs , la  classe  des  demandeurs  diminuera  de tous  ceux  qui  pouvaient  y mettre  5o  francs , et  non davantage.  >
+Laisse,  il  devient  à la  portée  de  quelques  personnes de  plus  ; s'il  hausse , il  se  trouve  à la  portée  de  quelques personnes  de  moins.  Qu’une  circonstance  heureuse , un  mécanisme  ingénieux  dans  leur  fabrication ou  une  suppression  d’impôt,  par  exemple,  permette de  les  donner  pour  [\o  francs , la  classe  des  demandeurs s’augmentera  de  tous  ceux  qui  ne  pouvaient excéder  cette  somme  ; mais  si  leur  prix  s’élève  à
+Co  francs , la  classe  des  demandeurs  diminuera  de tous  ceux  qui  pouvaient  y mettre  5o  francs , et  non davantage.  >
 
 Or , ce  qui  se  passe  à l’égard  des  manteaux  a lieu dans  tous  les  cas  où  il  y a vente  et  achat.  C’est  toujours le  même  effet  plus  ou  moins  compliqué  par  des circonstances  accessoires.  Par  exemple , la  denrée  peut ne  pas  former  un  tout  indivisible.  Si  c’est  du  café , le conscftnmateur  qui  en  trouve  le  prix  trop  élevé , peut n’être  pas  forcé  de  renoncer  entièrement  aux  douceurs de  cette  boisson  ';  l’augmentation  du  prix  sera  cause qu’il  n’en  prendra  qu’une  partie  de  sa  provision  accoutumée; alors  il  faut  le  considérer  comme’  formant deux  individus  : l’un  disposé  à payer  le  prix  demandé, l’autre  se  désistant  de  sa  demande.
 
@@ -271,7 +276,8 @@ Ce  qu’il  y a d’important  pour  la  conclusion  du marché , pour  la  fix
 
 Ainsi  toutes  les  denrées  qni  garnissent  les  magasins de  vente  et  les  boutiques , sont  dans  la  circulation.
 
-Ainsi , quand  on  parle  de  terres,  de  rentes,  de  maisons qui  sont  dans  la  circulation , cette  expression n’a  rien  qui  doive  surprendre.  Une  certaine  industrie même  peut  être  dans  la  cirôulation , et  telle  antre n’y  être  pas,  ainsi  qu’on  le  verra  plus  tard,  quand Tune  cherche  son  emploi  et  que  l’autre  l’a  trouvé.
+Ainsi , quand  on  parle  de  terres,  de  rentes,  de  maisons qui  sont  dans  la  circulation , cette  expression n’a  rien  qui  doive  surprendre.  Une  certaine  industrie même  peut  être  dans  la  cirôulation , et  telle  antre n’y  être  pas,  ainsi  qu’on  le  verra  plus  tard,  quand
+Tune  cherche  son  emploi  et  que  l’autre  l’a  trouvé.
 
 Parla  même  raison  une  chose  sort  de  la  circulation du  moment  qu'elle  est  placée , soit  pour  être  consommée , soit  pour  être  emportée  autre  part , soit  enfin lorsqu’elle  est  détruite  par  accident.  Elle  en  sort  de
 
@@ -454,7 +460,8 @@ Mais  l’argent  est  plus  demandé  que  Tor;  il  est  employé par  bien  p
 
 ^ Une  partie  de  la  demande  des  métau!l:  préc'ieux  est encore  occasionnée  par  la  déperdition  de  matière qu’entraîne  leur  usage  ; car  bien  qu’ils  soient  au nombre  des  denrées  qui  s’usent  le  moins , cependant ils  s’usent;  et  quand  on  considère  le  nombre  prodigieux de  morceaux  d’or  et  d’argent  dont  on  se  sert presque  partout  et  à chaque  instant,  soit  comme monnaies,  soit  comme  cuillers , gobelets , fourchettes , plats  et  orfèvreries  de  toutes  sortes , on  ne  peut  douter que  l’usure , quoique  lente , ne  soit  an  total  considérable. Ce  qui  s’emploie  en  dorures  et  argentures  ne
 
-(i)  Huinboldt , Etsai polit,  tur  la  Nouvelle-Espagne , Tome  IV,  page  223.
+(i)  Huinboldt , Etsai polit,  tur  la  Nouvelle-Espagne ,
+Tome  IV,  page  223.
 
 \
 
@@ -559,7 +566,8 @@ iHàmteifâQt  par  six  (SSsè  ^
 '^a  ’|»fteùve  que*^  Wblïl^de  îa^rIie''iâS  lé^lfe  '^tà^
 fècüeillif  les  pftifrfs  de  findu^He  et'des  jbapr^a£4H! ceux  qui  le  <nïftftSi*nt  ,"*168  pi^t?  dtf
 |ll¥pàraient-^t^*'®Klliit;  les  profils  ënfiti  de  |l!t^r-
-SlWmc^lïî  %fîcôtÉit'il!^  bas',  yéfe^fliftr' m coUI^ “totale  à ‘ïhf*!rartcSJîiîK?*tbaque  paii*l  3e  bak  .
+SlWmc^lïî  %fîcôtÉit'il!^  bas',  yéfe^fliftr' m coUI^
+“totale  à ‘ïhf*!rartcSJîiîK?*tbaque  paii*l  3e  bak  .
 
 On  invente Ife  : dès-l5tÿ  je  suppose
 
@@ -567,13 +575,15 @@ On  invente Ife  : dès-l5tÿ  je  suppose
 li^  dVnç.  'Co'fhmé'l^'^ojdtKÿW  fait  bainèr « 'cOUraiff  aü  de  pro$^ion,  ce  "jrtijd
 
 ' 'es|  une  indicatioff  <|Slb*|cs  frais  causd^ar  Remploi  du'
-Ibnds,  dés  capâîi^^et  de  rindiAp-ie,^kécesa)itl^  pq^ feire  deux  paires  de^bas,  nS^sÉnt- encore  que  de  siii^ A'^ffecs.  'Avec  les  liébies  rtioyÜSlde  pyoduction  ^int  a
+Ibnds,  dés  capâîi^^et  de  rindiAp-ie,^kécesa)itl^  pq^ feire  deux  paires  de^bas,  nS^sÉnt- encore  que  de  siii^
+A'^ffecs.  'Avec  les  liébies  rtioyÜSlde  pyoduction  ^int  a
 ^opç  obtenu  deux  eKosës  au  lien4’ui|é.i^^^îîc
 ^ El  ce^uî  üfêÜaôntre  que  cette'^balise  e^t  veéÜe,
 ^è^qu^topt  hompie , quelle  que  j^it'^  profel|^‘j  ^
 peut^'achetir*  une  paiiWdliL'bas  en  donnant  !n^tié  ' moins  denses  service^'  prOTÜctife.  efiet , un-caq^Üilo  *
 
-liste  qui  avait  un  capital  placé  à cinq  pour  cent,  était obligé,  lorsqu’il  voulait  acheter  une  paire  de  bas,  de 'donnérle  revenu  de  120  francs  : il  n’est  plus  obligé  . de  donner  que  le  revenu  de  60  francs.  Un  coiuincr-
+liste  qui  avait  un  capital  placé  à cinq  pour  cent,  était obligé,  lorsqu’il  voulait  acheter  une  paire  de  bas,  de
+'donnérle  revenu  de  120  francs  : il  n’est  plus  obligé  . de  donner  que  le  revenu  de  60  francs.  Un  coiuincr-
 
 I>E  LA  niSTBITlUTION  UES  RICIlF.SSe$.  37
 
@@ -581,7 +591,8 @@ I>E  LA  niSTBITlUTION  UES  RICIlF.SSe$.  37
 
 Jusqu’à  présent  c’est  ce  seul  produit  qui , dans  notre hjqjotlièse , a baissé.  Fesqns  une  supposition  pareille pour  le  sucre.  Ou  perfectionne  les  relations  commerciales, et  une  hvre  de  sucre  ne  coûte  plus  qu’un  franc au  lieu  de  deux.  Je  dis  que  tous  les  acheteurs  de sucre , en  y comprenant  même  le  fabricant  de,  bas dont  les  produits  ont  baissé  aussi,  ne  seront  plus  obUgés  de  consacrer  à l’achat  d’une  livre  de  sucre  que  la moitié  des  services  productifs  du  produit  desquels  ils achetaient  le  sucre  auparavant.
 
-Il  est  aisé  de  s’en  convaincre.  Lorsque  le  sucre  était à,  deux  û'aii.cs  la  livre  et  les  bas  à six  francs , le  fabricant de  bas  était  obligé  de  vendre  une  paire  de  bas pour  acheter  trois  livres  de  sucre  ; et  comme  les  frais de  production  de  cette  paire  de  bas  avaient  une  valeur de  six  francs,  il  achetait  donc  en  réalité  trois  livres de  sucre  au  prix  de  six  lianes  de  services  productifs; tout  comme  le  négociant  achetait  une  paire  de bas  au  prix  de  trois  livres  de  sucre,  c’est-à-dire  de six  francs  de  services  productifs  également.  Mais ([uand  l’une  et  l’autre  denrée  ont  baissé  de  moitié,  il n’a  plus  fallu  qu’une  paire,  c’est-à-dire  une  dépense en  frais  de'  production  égalé  à trois  francs,  pour
+Il  est  aisé  de  s’en  convaincre.  Lorsque  le  sucre  était à,  deux  û'aii.cs  la  livre  et  les  bas  à six  francs , le  fabricant de  bas  était  obligé  de  vendre  une  paire  de  bas pour  acheter  trois  livres  de  sucre  ; et  comme  les  frais de  production  de  cette  paire  de  bas  avaient  une  valeur de  six  francs,  il  achetait  donc  en  réalité  trois  livres de  sucre  au  prix  de  six  lianes  de  services  productifs; tout  comme  le  négociant  achetait  une  paire  de bas  au  prix  de  trois  livres  de  sucre,  c’est-à-dire  de six  francs  de  services  productifs  également.  Mais
+([uand  l’une  et  l’autre  denrée  ont  baissé  de  moitié,  il n’a  plus  fallu  qu’une  paire,  c’est-à-dire  une  dépense en  frais  de'  production  égalé  à trois  francs,  pour
 
 38  ' ■ «ivuE  II , cHxmBE  4-  •
 
@@ -991,7 +1002,8 @@ genre  de  culture  pour  les  produits  de  laquelle  il  y a
 
 beaucoup  de  demandeurs.
 
-Il  est  impossible- de  suivre  les  variations  des  profits dans  tous  les  cas  particuliers  ; ils  peuvent  subir des  variations  extrêmes  en  raison-  d’une  de'couvcrte ' importante , d’une  invasion , d’un  siège.  L’influence de  ces  circonstances  particulières  se  combine  avec l’influence  des  causes  générales mais  ne  la  détruit pas.  Un  traité,  quelque  volumineux  qu’on  le  suppose , ne  saurait  prévoir  tous  les  cas  particuliers  qui peuvent  influer  sur  les  valeurs  des  choses  ; mais  il peut  assigner  les  causes  générales  et  celle  dont  l’action est  constante  ; chacun  peut  ensuite , selon  les  cas qui  se  présentent , apprécier  les  modifications  qui  sont résultées  ou  qui  doivent  résulter  des  circonstances.
+Il  est  impossible- de  suivre  les  variations  des  profits dans  tous  les  cas  particuliers  ; ils  peuvent  subir des  variations  extrêmes  en  raison-  d’une  de'couvcrte
+' importante , d’une  invasion , d’un  siège.  L’influence de  ces  circonstances  particulières  se  combine  avec l’influence  des  causes  générales mais  ne  la  détruit pas.  Un  traité,  quelque  volumineux  qu’on  le  suppose , ne  saurait  prévoir  tous  les  cas  particuliers  qui peuvent  influer  sur  les  valeurs  des  choses  ; mais  il peut  assigner  les  causes  générales  et  celle  dont  l’action est  constante  ; chacun  peut  ensuite , selon  les  cas qui  se  présentent , apprécier  les  modifications  qui  sont résultées  ou  qui  doivent  résulter  des  circonstances.
 
 Cela  pourra  paraître  extraordinaire'  au  premier abord,  mais  on  trouvera  généralement  vrai  à l’examen, que  les  meilleurs  profits  ne  se  font  pas  sur  les denrées  les  plus  chères  et  sur  celles  dont  on  peut  le mieux  se  passer,  mais  bien  plutôt  sur  les  plus  communes et  les  plus  indispensables?  En  eflèt,  la  demande de  celles-ci  se  soutient  nécessairement  ; elle  est  commandée par  le  besoin  ; elle  s’étend  même  a mesure que  les'  moyens  de  ^production  s’étendent  ; car  c’est s'urtout  la  production  des  denrées  de  première  nécessité qui  favorise  la  population.  Lai  demande  au  contraire des  superfluités  ne  s’élève  pas  à mesure  que s’étendent  les  moyens  de  production  de  ces  mêmes superfluités  ; si  une  vogue  extraordinaire  (qui  ne  sau-
 
@@ -1004,7 +1016,8 @@ Je  dis  en  général,  car  dans  une  grande  capitale , où  les'  besoins  
 68
 
 iivnr.  lï , cnAPixnE  6.
-d’eutreprises  qui  produisent  des  superfluités,  fout  le« profits  les  plus  médiocres , et  que  leurs  ouvriers  sont les  plus  médiocrement  payés.  En  Normandie  et  en Flandre  , les  plus  belles  dentelles  sont  travaillée^  par des  gens  très-misérables , et  les  ouvriers  qui  fabriquent à Lyon  des  brocarts  d’or  sont  couverts  de  guenilles. Ce  n’est  pas  que  souvent  on  ne  fasse  sur  de  tels objets  des  bénéfices  ti-cs-considérablcs  : on  a vu  des manufacturiers  s’enrichir  en  fesant  des  chapeaux  de fantaisie  ; mais  si  l’on  met  ensemble  tous  les  profits faits  6ur  des  superfluités , si  l’on  en^  déduit  la  valeur des  marchandises  qui  ne  se  vendent  pas , et  celle  des marchandises  qui,  s’étant  bien  vendues,  ont  été  mal payées,  on  trouvera  que  ce  genre  de  produits  est  celui qui  donne  au  total  les  profits  les  plus  mesquins.  Les modistes  les  plus  en  vogue  ont  souvent  fait  banqueroute. '
+d’eutreprises  qui  produisent  des  superfluités,  fout  le« profits  les  plus  médiocres , et  que  leurs  ouvriers  sont les  plus  médiocrement  payés.  En  Normandie  et  en
+Flandre  , les  plus  belles  dentelles  sont  travaillée^  par des  gens  très-misérables , et  les  ouvriers  qui  fabriquent à Lyon  des  brocarts  d’or  sont  couverts  de  guenilles. Ce  n’est  pas  que  souvent  on  ne  fasse  sur  de  tels objets  des  bénéfices  ti-cs-considérablcs  : on  a vu  des manufacturiers  s’enrichir  en  fesant  des  chapeaux  de fantaisie  ; mais  si  l’on  met  ensemble  tous  les  profits faits  6ur  des  superfluités , si  l’on  en^  déduit  la  valeur des  marchandises  qui  ne  se  vendent  pas , et  celle  des marchandises  qui,  s’étant  bien  vendues,  ont  été  mal payées,  on  trouvera  que  ce  genre  de  produits  est  celui qui  donne  au  total  les  profits  les  plus  mesquins.  Les modistes  les  plus  en  vogue  ont  souvent  fait  banqueroute. '
 
 Les  marchandises  d’un  usage  général  conviennent à un  plus  grand  nombre  de  personnes , et  onf  cours dans  la  plupart  des  situations  de  la  société.  .Un  lüstre ne  peut  trouver  sa  place 'que  dans  de  grandes  maisons ; tandis  qu’il  n’est  si  chétif  ménage  où  l’on  ne trouve  des  chandeliers  ; aussi  la  demande  des  chandeliers est-elle  toujours  ouverte,  toujours  plus  active que  celle  des  lustres,  et  même  dans  le  pays  le  pim» opulent , il  existe  pour  une  valeur  bien  plus  grande de  chandeliers  que  fle  lustres.
 
@@ -1015,7 +1028,8 @@ Digitized  by  Googl
 ‘ DE  LA.  mSTRlBL'TION  DES  RICHESSES.  69
 
 - fortes  pour  en  agir  autrement , préfèrent  de  se  livrer
-à la  production  de  ce  que  les  marchands  appellent les  articles  courans.  M.  Eden , qui  négocia  pour  l’Angleterre, en  178G)  le  tiaité  de  commerce  conclu  par M.  de  Vergennes , se  dirigea  d’après  ce  principe,  lorsqu’il demanda  la  libre  introduction  en  France  de  la faïence  commune  d’Angleterre.  « Quelques  misérables .»  douzaines  d’as.siettes  que  nous  vous  vendrons,  disait » l’agent  anglais , seront  un  faible  dédommagement » pour  les  magnifiques  services  de  porcelaine  de » Sèvres  que  vous  vendrez  chez  nous  ».  La  vanité des  ministres  français  y consent.  Bientôt  on  vil  arriver les  faïences  anglaises  : elles  étaient  légères , à bon compte,  d’une  forme  agréable  et  simple;ies  plus  petits ménages  s’en  procurèrent;  il  en  vint  pour  plusieurs millions,  et  cette  importation  s’est  répétée, augmentée  chaque  année  jusquèi  la  guerre.  Les  envois de  porcelaines  de  Sèvres  ont  été  peu  de  chose auprès  de  cela.
+à la  production  de  ce  que  les  marchands  appellent les  articles  courans.  M.  Eden , qui  négocia  pour  l’Angleterre, en  178G)  le  tiaité  de  commerce  conclu  par
+M.  de  Vergennes , se  dirigea  d’après  ce  principe,  lorsqu’il demanda  la  libre  introduction  en  France  de  la faïence  commune  d’Angleterre.  « Quelques  misérables .»  douzaines  d’as.siettes  que  nous  vous  vendrons,  disait » l’agent  anglais , seront  un  faible  dédommagement » pour  les  magnifiques  services  de  porcelaine  de » Sèvres  que  vous  vendrez  chez  nous  ».  La  vanité des  ministres  français  y consent.  Bientôt  on  vil  arriver les  faïences  anglaises  : elles  étaient  légères , à bon compte,  d’une  forme  agréable  et  simple;ies  plus  petits ménages  s’en  procurèrent;  il  en  vint  pour  plusieurs millions,  et  cette  importation  s’est  répétée, augmentée  chaque  année  jusquèi  la  guerre.  Les  envois de  porcelaines  de  Sèvres  ont  été  peu  de  chose auprès  de  cela.
 
 Le  débit  des  articles  courans  est  non  seulement  le plus  considérable , il  est  encore  le  plus  assuré.  Jamais marchand  n’a  été  long-temps  embarrassé  d’une  provision de  toiles  à faire  des  chemises.
 
@@ -1028,7 +1042,8 @@ DI
 
 de  commerce  bien  borné  auprès  des  simples  coto»- nades  de  Rouen.  !#>•»  jï-v
 
-C'est  donc  un  mauvais  calcul  pour  une  nation  de se  &ire  marchande  d’objets  de  luxe,  et  de  recevoir en  retour  des  choses  d’une  utilité  commune.  La  France envoie  en  Allemagne  des  modes,  des  colifichets,  qui sont  à l’usage  de  peu  de  personnes,  et  l’Allemagne lui  fournit  des  rubans  de  fil  et  d’autres  merceries, des  limes , des  faux,  des  pelles  et  pincettes , et  d’autres quincailleries  d’un  usage  général  ; aussi,  sans  les  vins , sans  les  huiles  de  France , sans  les  produits  toujotirs renaissans  d’un  sol  favorisé  de  la  nature , et  quelques autres  objets  d’une  industrie  mieux  entendue,  hi France  ferilit  avec  l’Allemagne  moins  de  profits  que l’Allemagne  n’e»€ait  avec  elle.  On  en  peut  dire  autant du  commerce  français  dans  le  Nord.
+C'est  donc  un  mauvais  calcul  pour  une  nation  de se  &ire  marchande  d’objets  de  luxe,  et  de  recevoir en  retour  des  choses  d’une  utilité  commune.  La  France envoie  en  Allemagne  des  modes,  des  colifichets,  qui sont  à l’usage  de  peu  de  personnes,  et  l’Allemagne lui  fournit  des  rubans  de  fil  et  d’autres  merceries, des  limes , des  faux,  des  pelles  et  pincettes , et  d’autres quincailleries  d’un  usage  général  ; aussi,  sans  les  vins , sans  les  huiles  de  France , sans  les  produits  toujotirs renaissans  d’un  sol  favorisé  de  la  nature , et  quelques autres  objets  d’une  industrie  mieux  entendue,  hi
+France  ferilit  avec  l’Allemagne  moins  de  profits  que l’Allemagne  n’e»€ait  avec  elle.  On  en  peut  dire  autant du  commerce  français  dans  le  Nord.
 
 . ■ ■*  ' or-'  ’»  ' ■
 
@@ -1059,7 +1074,8 @@ V
 Nous  avons  vu  (Liv.  I,  Chap.  i5)  les  motifs  qui  favorisent la  demande  des  produit^  en  gépér4-  Quand  les produits,  quels  qu’ils  soient,  sont  vivement  demandes, les  services  productifs,  seuls  moyens  par  lesquels on  puisse  les  obtenir,  sont  vivement  demande's  aqs/»i, et  cette  demande  active  en  élève  nécessairement  le jaux  \ ceci  l'égide!®®  Servieps  productifs  pris  en  masse.
 L’industrie,  les  capitaux  et  les  terres  rapportent  en général  de  plus  gros  profits , toutes  choses  d’ailleurs égales , quand  la  demande  des  produits  est  plus  vive , quand  l’aisance  est  plus  grande , quand  lesjirofits  sont plus  multipliés,  la  production  plus  active.
 
-Nous  qvons  vu,  dans  le  Chapitre  précédent,  que  la demande  de  certains  produits  est  toujours  plus  soutenue , plus  vive  .que  celle  de  certains  autres.  Nous en  avons  conclu  que  les  services  qui  se  consacrent  à ces  genres  de  production,  .toutes  choses  d’ailleurs égales,. eont  mieux  récompensés  que  les  autres.  > Continuât  toujours  à particulariser  davantage, nous  examinerons, dans  ce  Chapitre-ci  et  dans  les  sui-
+Nous  qvons  vu,  dans  le  Chapitre  précédent,  que  la demande  de  certains  produits  est  toujours  plus  soutenue , plus  vive  .que  celle  de  certains  autres.  Nous en  avons  conclu  que  les  services  qui  se  consacrent  à ces  genres  de  production,  .toutes  choses  d’ailleurs égales,. eont  mieux  récompensés  que  les  autres.  >
+Continuât  toujours  à particulariser  davantage, nous  examinerons, dans  ce  Chapitre-ci  et  dans  les  sui-
 
 t
 
@@ -1071,7 +1087,8 @@ vans,  les  cas  où4es profits  deJüiMlustiiie  sont  pku  o'u
 moins  forts  rel^tiv|B|eq|^^  ceux  des  capitaiis,  ott  des
 terres,  et  r^cij)r(^uemetil.;  et  tes  wsdos'tfuiificpBt  ^pie les  profits  de  tel  emplqi  de  ripdu^trie  ou  bÎMi,den  capitaux, ou  bien  des  terres,  sont  plus  ou^motns  fiacts que  les  profits  de  tel  autre  ei^ploi.  ■ -f,,.
 
-Et  d’abord  comparant  les  profits  de  l’industrie  Mree ceux  des  capitaux  et  des  terres,  nou^tcpuwsGUAP  j^’Hs sont  plus  forts  là  où  des  capitaux  abondans  < iréeieiP ment  tlhî  grande  quantité  de.quaiUt^  làdflstiseHes, comme  c’t^ait  le  cas  ea’HoUànde  avant  la  ,rénNy.itftaa^- Les  services  Industriels  y. étaient  trèsrdMfeoMUitiisydH ils  le  sont  encore  dans  les.  pays,  coauB»  lee^Êtats^ Unis,  où  la  population,' et  par  ooi^pq^énl Jil' agens de  l’industrie,  malgré  leur  ràpideantfifi^ieàftMii^4^ tent  en  arrière  de  .çc  que  réclaRBèst  des  Genres  su» bornes  et  des  capitaux  jourqellemeift  glk>ssâ.phi‘  tâii épargne  facile.  •S'  4,/'  U.îtr;'»  < ^ ’ï'*-
+Et  d’abord  comparant  les  profits  de  l’industrie  Mree ceux  des  capitaux  et  des  terres,  nou^tcpuwsGUAP  j^’Hs sont  plus  forts  là  où  des  capitaux  abondans  < iréeieiP ment  tlhî  grande  quantité  de.quaiUt^  làdflstiseHes, comme  c’t^ait  le  cas  ea’HoUànde  avant  la  ,rénNy.itftaa^- Les  services  Industriels  y. étaient  trèsrdMfeoMUitiisydH ils  le  sont  encore  dans  les.  pays,  coauB»  lee^Êtats^
+Unis,  où  la  population,' et  par  ooi^pq^énl Jil' agens de  l’industrie,  malgré  leur  ràpideantfifi^ieàftMii^4^ tent  en  arrière  de  .çc  que  réclaRBèst  des  Genres  su» bornes  et  des  capitaux  jourqellemeift  glk>ssâ.phi‘  tâii épargne  facile.  •S'  4,/'  U.îtr;'»  < ^ ’ï'*-
 
 La  situation  de  ces  pays  est  en'général  celle  lii^  1» coindition  de  l’botpiue  est  la  meilleure,  parpe  que  hgi personnes  qui  Vivent  des  profits  d^  leurs  0à[Htaux  et
 de  leurs  terre^,  peuvent. mieux  )|upporteV  le  raodicili^
@@ -1081,11 +1098,14 @@ leinent,  les  premiers,  ^u£re^  NfisOtirce leur  fonds,  ont  q*4qder profits
 
 triels  à leurs  autrqx'reveiidli,  tMidiu  qu’il  ne  dépend pas  d'un  homme  industrieux,  qui  n’est  que -cela  j de joindre  à son  revenu  industriel  celui  des  capitaux  et des  terres  qu’il  n’a  pas.  ' - - - >
 
-lA  DISTIIIBÜTION  DF»  RICHFSSES.  7 3 Venant  ensuite  à comparer  entre  eux  les  services (le  l’industrie,  nous  trouverons  que  les  causes  qui  bornent la  quantité  mise  en  circulation  de  chaque  genre des  services  industriels  peuvent  se  ranger  dans  une de  ces  trois  catégories  r .
+lA  DISTIIIBÜTION  DF»  RICHFSSES.  7 3
+Venant  ensuite  à comparer  entre  eux  les  services
+(le  l’industrie,  nous  trouverons  que  les  causes  qui  bornent la  quantité  mise  en  circulation  de  chaque  genre des  services  industriels  peuvent  se  ranger  dans  une de  ces  trois  catégories  r .
 
 I®.  Ou  les  travaux  de  cette  industrie  entraînent  des dangers,  ou  simplement  des  désagrcmens;
 
-2°.  Ou  bien  ils  ne  fournissent  pas  une  occupation (xtnstantc  ; . ,
+2°.  Ou  bien  ils  ne  fournissent  pas  une  occupation
+(xtnstantc  ; . ,
 
 3°.  Ou  bien  ils  exigent  un  talent,  une  habileté,  cpii ne  sont  pas  communs.
 
@@ -1095,7 +1115,9 @@ Il  n’y  a pas  une  de  ces  causes  qui  ne  tende  à diminuer la  quantit�
 
 r/j  LIVRE  II,  CHAPITRE  '
 
-» parait  absurde  au  premier  aspect,  ajoute  Siuilli , » que  l’on  dédaigne  leur  personne  et  qu’on  récoin-» pense  leurs  talens  souvent  avec  la  plus  somptueuse » libéralité.  L’un  n’est  pourtant  que  la  conséquence » nécessaire  de  l’autre.  Si  l’opinion  ou  le  préjugé  du » public  venait  à changer  touchant  ces  occupations, » leur  traitement  pécuniaire  tomberait  k l'instant. » Plus  de  gens  s’appliqueraient  k ce  genre  d’industrie, » et  leur  concurrence  en  ferait  baisser  le  prix.  De M tels  talens  poussés  k un  certain  point , sans  être V communs,  ne  sont  pas  si  rares  qu’on  l’imagine  : » bien  des  gens  les  possèdent,  qui  regardent  comme » au-dessous  d’eux  d'en  faire  un  objet  de  lucre  ; et » un  bien  plus  grand  nombre  seraient  capables  de  les » acquérir,  s’ils  procuraient  autant  d’estime  que  d’ar-» gent  (i)  ».
+» parait  absurde  au  premier  aspect,  ajoute  Siuilli , » que  l’on  dédaigne  leur  personne  et  qu’on  récoin-» pense  leurs  talens  souvent  avec  la  plus  somptueuse » libéralité.  L’un  n’est  pourtant  que  la  conséquence » nécessaire  de  l’autre.  Si  l’opinion  ou  le  préjugé  du » public  venait  à changer  touchant  ces  occupations, » leur  traitement  pécuniaire  tomberait  k l'instant. » Plus  de  gens  s’appliqueraient  k ce  genre  d’industrie, » et  leur  concurrence  en  ferait  baisser  le  prix.  De
+M tels  talens  poussés  k un  certain  point , sans  être
+V communs,  ne  sont  pas  si  rares  qu’on  l’imagine  : » bien  des  gens  les  possèdent,  qui  regardent  comme » au-dessous  d’eux  d'en  faire  un  objet  de  lucre  ; et » un  bien  plus  grand  nombre  seraient  capables  de  les » acquérir,  s’ils  procuraient  autant  d’estime  que  d’ar-» gent  (i)  ».
 
 Que  si  l’opinion  attache  de  la  honte  k certains  travaux neanmoins  très-utiles , et  dont  il  serait  k désirer que  le  prix  baissât,  alors  il  faut  tâcher  de  diminuer la  honte;  car  c’est  une  difficulté  qui  se  paie  sans  rien ajouter  au  mérite  du  résidtat.
 
@@ -1105,7 +1127,8 @@ Tout  emploi  qui  n’est  pas  constant  est  mieux  payé, car  il  faut  qu�
 
 JIB  LA.  HISTRrBLTION  IU.S  niCHI-SSES.  7;»
 
-capital  qu'il  emploie  ; c’est  parce  qail  faut  que  les Jours  où  il  travaille  paient  pour  ceux  où  il  ne  travaille pas.  Il  .ne  pourrait  demander  un  autre  prix sans  se  ruiner.  Le  loyer  des  travestissemens  est  fort cher  par  la  même  raison  : le  carnaval  paie  pour  toute l’année.  ' > ' • . ’ ' ‘
+capital  qu'il  emploie  ; c’est  parce  qail  faut  que  les
+Jours  où  il  travaille  paient  pour  ceux  où  il  ne  travaille pas.  Il  .ne  pourrait  demander  un  autre  prix sans  se  ruiner.  Le  loyer  des  travestissemens  est  fort cher  par  la  même  raison  : le  carnaval  paie  pour  toute l’année.  ' > ' • . ’ ' ‘
 
 On  paie  fort  cher  un  mauvais  dîner  en  voyageant sur  une  route  de  traverse,  parce  qu’il  faut  que  l’àu*^ bergiste  gagne  pour  la  veille  et  pour  le  lendemain.  ■ /
 
@@ -1219,7 +1242,9 @@ dustrie  des  profits  de  son  capital.  11  les  confond  sous  le  nom de  pr
 
 Digiliied  by  Google
 
-DK  LA  DISTRIBUTION  DKS  RICHKSSF.S.  83 Notre  tâche,  en  ce  moment,  e&t  de  demêler  la portion  de  revenu  que  l’entrepreneur  touchc  comme 'èhtrepi’eneùr.  Nous  chercherons  plus  tard  ce  que  le ■même, «U  un  autre,  touche  comme  capitaliste.
+DK  LA  DISTRIBUTION  DKS  RICHKSSF.S.  83
+Notre  tâche,  en  ce  moment,  e&t  de  demêler  la portion  de  revenu  que  l’entrepreneur  touchc  comme
+'èhtrepi’eneùr.  Nous  chercherons  plus  tard  ce  que  le ■même, «U  un  autre,  touche  comme  capitaliste.
 
 ’On  peut  se  rappeler  que  l’emploi  d’un  entrepreneur d'industrie  a rjqjport  à la  seconde  des  opérations  que nous  avons  reconnues  être  nécessaires  pour  l’exercice de  toute  industrie  quelconque  j opératibn  qui  consiste à.  faire  l’application  des  connaissances  acquises,  à la créatioA  d’up  produit  à Aotrc  «sage  ( i).  On  se  rappelle •quq  ,çette  applicat^en  est  nécessaire  dans  l’industrie ag^ricole , comme  dans  l’industrie  manufacturière  , comme  dans  l’industrie  commerciale,;  et  que  c'est  en cela  que  consiste  le  jtravaü  du  fermier  ou  cullwaleur, du  manufacturier,  et  du  négoààrü.  C’est  donc  la nature  des  profits  de  ces  trois  classes  d’hommes  que nous  voulons  examiner.  ,
 
@@ -1263,7 +1288,8 @@ luardianditiRS'  en  ftifft^reos  lieux  du,  mondes  ' Bouri  ce: faire,  une  
 
 salaire  en  comparaison  de  ceux  du  second.
 
-Ce  n’est  pas  à dive  que  l’indiist^le . commeroiale, dans  toutes  scs  branches,  exige  des  quaj^ésiplus rares  que  l’industrie  agricole.  Il  y a tel  inarcbaAd.eni detail  qui  suit  par  routine , cqmme  la-tplopart  des* fermiers , une  marche  fort  simple-  daiis  l’exercice  do  ' sa  profession  ; taudis  qu’il  y a tel  genre  de  oultueeE qui  demande  un  soin,  unç  sagacité  peu  oommuacH C’est  au  lecteur  à faire  les  applications.  Je  «perche  à poser  des  principes  solides  ; on  eu.  peut  eusuitc  tirer* une  foule  de  conséquences  plus  ou  moigs  modifléeai par  des  circonstances,. qui  sont  eltes-piêmes  les  conséquences d’autres  principes  .établis  dans  * d!autres parties  de  cet  ouvrage.  De  même , en  astronomie , on
+Ce  n’est  pas  à dive  que  l’indiist^le . commeroiale, dans  toutes  scs  branches,  exige  des  quaj^ésiplus rares  que  l’industrie  agricole.  Il  y a tel  inarcbaAd.eni detail  qui  suit  par  routine , cqmme  la-tplopart  des* fermiers , une  marche  fort  simple-  daiis  l’exercice  do  ' sa  profession  ; taudis  qu’il  y a tel  genre  de  oultueeE qui  demande  un  soin,  unç  sagacité  peu  oommuacH
+C’est  au  lecteur  à faire  les  applications.  Je  «perche  à poser  des  principes  solides  ; on  eu.  peut  eusuitc  tirer* une  foule  de  conséquences  plus  ou  moigs  modifléeai par  des  circonstances,. qui  sont  eltes-piêmes  les  conséquences d’autres  principes  .établis  dans  * d!autres parties  de  cet  ouvrage.  De  même , en  astronomie , on
 
 Digitized  by  Googte
 
@@ -1271,9 +1297,11 @@ DE  LA  raSTl’.IBUTlON  UES  niCHESSES.  07
 
 1/  *
 
-VOUS  dit  que  toutes  les  planètes  décrivent  des  aires égales  dans  un  même  espace  de  temps;  mais  c’est, sauf  les  perturbations  qu’elles  reçoivent  du  voisinago (les  autres  planètes  dont  les  forces  attractives  dérivent d’uno  autre  loi  de  pliysique  générale.  C'est  h la  personne qui  veut  faire  l'appiication  des  lois  générales  à un  cas  déterminé,  à tenir  compte  de  l'influence  do chacune  de  celles  dont  l’existence  est  reconnue.
+VOUS  dit  que  toutes  les  planètes  décrivent  des  aires égales  dans  un  même  espace  de  temps;  mais  c’est, sauf  les  perturbations  qu’elles  reçoivent  du  voisinago
+(les  autres  planètes  dont  les  forces  attractives  dérivent d’uno  autre  loi  de  pliysique  générale.  C'est  h la  personne qui  veut  faire  l'appiication  des  lois  générales  à un  cas  déterminé,  à tenir  compte  de  l'influence  do chacune  de  celles  dont  l’existence  est  reconnue.
 
-Nous  verrons,  en  p'arlant  des  profits  de  l’ouvrier, (piel  avantage  donne  sur  lui  au  chef  d’ontreprise  la position  de  l'un  et  de  l'autre  ; mais  il  est  bon  de  remarquer les  autres  avantages  dont  un  chef  d'entreprise, s’il  est  liabile,  peut  tirer  p.artl.  Il  est  l’inteimédiaire entre  le  capitaliste  et  le  propriétaire  foncier , entre, le  savant  et  l'ouvrier ^ entre  toutes  les  classes  de  pro* ducteors,  et  entre  ceux-ci  et  le  consommateur.  Il administre  l’oeuvre  de  la  production  ; -il  est  le  centre de  plusieurs  rapports  ; il  profite  de  ce  que.  les  autres savent  et  de  ce  qu’ils  ignorent,  et  de  tous  les  avantages accidentels  de  la  produtÿion.  C’est  aussi  dans celte  classe  de  producteurs,  quand  les  évéaemens aacondent  ileur  habilèté,  que  s’acqnièrent  prescpie toutes  les  grandes  fortunes.  ‘ , '
+Nous  verrons,  en  p'arlant  des  profits  de  l’ouvrier,
+(piel  avantage  donne  sur  lui  au  chef  d’ontreprise  la position  de  l'un  et  de  l'autre  ; mais  il  est  bon  de  remarquer les  autres  avantages  dont  un  chef  d'entreprise, s’il  est  liabile,  peut  tirer  p.artl.  Il  est  l’inteimédiaire entre  le  capitaliste  et  le  propriétaire  foncier , entre, le  savant  et  l'ouvrier ^ entre  toutes  les  classes  de  pro* ducteors,  et  entre  ceux-ci  et  le  consommateur.  Il administre  l’oeuvre  de  la  production  ; -il  est  le  centre de  plusieurs  rapports  ; il  profite  de  ce  que.  les  autres savent  et  de  ce  qu’ils  ignorent,  et  de  tous  les  avantages accidentels  de  la  produtÿion.  C’est  aussi  dans celte  classe  de  producteurs,  quand  les  évéaemens aacondent  ileur  habilèté,  que  s’acqnièrent  prescpie toutes  les  grandes  fortunes.  ‘ , '
 
 . . s .
 
@@ -1337,7 +1365,8 @@ Ceci  peut  s'appliquer  à tous  les  ouvrages  de» femmes.  En  général,  i
 
 01  LIVBE  11,  CBAPITBE  'J,
 
-induârie  courante , les  ouvriers  dans  le  même' genre , qui  ont  une  famille. à soutenir,  ne. pourraient  point donner  leur  ouvrage  à si  bas  prix,  sans  périr 'de Itesoin.  . ^ "
+induârie  courante , les  ouvriers  dans  le  même' genre , qui  ont  une  famille. à soutenir,  ne. pourraient  point donner  leur  ouvrage  à si  bas  prix,  sans  périr 'de
+Itesoin.  . ^ "
 
 Les  moindres  variations  dans  le  prix  de  la  main*_ d'œuvre , la  plus  commune  ont  de  tout  temps  été regardées  avec  raison  comme  de  très-grands  malheurs.
 En  effet,  dans  un  rang  un  peu  supérieur  en  richesse et  en  talens  (qui  sont  une  espèce  de  richesse) , une baisse  dans  le  taux  des»  profits  oblige  à des  retrancheroens  dans  les  dépenses,  oü  tout  au  plus  entraîne  la dissipation  d’une  partie  des  capitaux  que  ces  classes ont  ordinairement  à leur  disposition.  Mais  dan»  la classe  dont  le  revenu  est  de  niveau  avec  le  rigoureux nécessaire,  une. diminution  de  revenu  est  un  atrét  de mort , sinon  pour  l’ouvrier  même , au  moins  pour  use partie  de  sa  famiUe.
@@ -1399,7 +1428,8 @@ Digitized  by  Coogle
 
 V
 
-RE  LA  RISTHIBUTrOÎI  DES  RICHESSES.  97 (lu  philantliÉope , il  doit  paraître  affreux  que  cela  ne soit  pas  toujours  ainsi  ; il  g(*mit  que  l’ouvrier , nonseulement  ne  prfivoie  pas  la  vieillesse , niais  qu’il  nfc pr(îvoie  pas  même  les  accidens , la  maladie , les  infirmités. Là  se  trouvent  des  motifs  d’approuver , d’encourager ces  associations  de  prévoyance  où  les  ouvriers déposent  chaque  jour  une  très-petite  épargne pour  s’assurer  une  somme  au  moment  où  l’àge , ou bien  des  infirmités  inattendues,  viendront  les  priver des  ressources  de  leur  travail  (i).  Mais  il  faut,  pour que  de  telles  associations  réussissent , que  l’ouvrier considère  cette  précaution  comme  d’dbsolue  nécessité  ; qu’il  regarde  l’obligation  de  porter  ses  épargnes  à la
+RE  LA  RISTHIBUTrOÎI  DES  RICHESSES.  97
+(lu  philantliÉope , il  doit  paraître  affreux  que  cela  ne soit  pas  toujours  ainsi  ; il  g(*mit  que  l’ouvrier , nonseulement  ne  prfivoie  pas  la  vieillesse , niais  qu’il  nfc pr(îvoie  pas  même  les  accidens , la  maladie , les  infirmités. Là  se  trouvent  des  motifs  d’approuver , d’encourager ces  associations  de  prévoyance  où  les  ouvriers déposent  chaque  jour  une  très-petite  épargne pour  s’assurer  une  somme  au  moment  où  l’àge , ou bien  des  infirmités  inattendues,  viendront  les  priver des  ressources  de  leur  travail  (i).  Mais  il  faut,  pour que  de  telles  associations  réussissent , que  l’ouvrier considère  cette  précaution  comme  d’dbsolue  nécessité  ; qu’il  regarde  l’obligation  de  porter  ses  épargnes  à la
 
 (i)  Les  caisses  de  prévoyance  ou  d’épargnes  oht  réussi dans  plusieurs  cantons  d'Angleterre , de  Hollande  et  d’Allemagne ; là  surtout  où  le  gouvernement  a été  assez  sage  pour ne  s’én  pas  mêler , et  où  les  associations  sc  sont  formées , non par  entreprises , mais  au  sein  de  chaque  profession.  Ici  ce  sont tous  les  garçons  serruriers , là  tous  les  garçons  tailleurs , etc. , qui  nomment  entre  eux , parmi  les  plus  sages , des  syndics chargés  de  recevoir  les  épargnes  et  de  les  placer  à intérêt.  Il résulte  un  autre  avantage  de  coutumes  1 semblables  : c’est qu’elles  augmentent  la  masse  des  capitaux  productifs  , et , par suite , les  moyens  d’alimenter  une  industrie  plus  étendue  ; de sorte  que  les  ouvriers,  qui  n’y  voient  que  des  ressources pour  l’àge  avancé  , y trouvent,  sans  qu'ils  s’en  doutent,  une demande  plus  considérable  de  leurs  facultés  industrielles , et une  plus  grande  abondance  de  produits.  Aussi  remarquet-on  , dans  les  lieux  dont-  je  parle  , les  indices  d’une  prospérité réelle  et  solide.  ..  . ( '
 
@@ -1412,7 +1442,8 @@ J)8  UVr.E  H,  CHA.PITRE  7.
 caisse  de  l’association , comme  aussi  indispensable que  le  paiement  de  son  loyer  ou  de  ses  impositions; ce  qui  ne  peut  guère  arriver  dans  les  pays  où  les mœurs  et  le  gouvernement  excitent  à l’envi  l’ouvrier à porter  dans  les  tavernes,  non-seulement  ce  qu'il pourrait  épargner,  mais  souvent  même  la  plus  pure substance  de  sa  famille,  au  sein  de  laquelle  il  devrait trouver  tous  ses  plaisirs.  Les  vains  et  dispendieux amusemens  des  riches  ne  peuvent  pas  toujours  se justifier  aux  yeux  de  la  raison  ; mais  combien  ne  sont pas  plus  désastreuses  les  folles  dissipations  du  pauvre  ?
 La  joie  des  indigens  est  toujours  assaisonnée  de larmes  ; et  les  orgies  de  la  popidace  s<mt  des  jours  de deuil  pour  le  philosophe.  . .
 
-Indépendamment  des  raisons  exposées  au  paragraphe précédent  et  dans  celui-ci , 6t  qui  expliquent pourquoi  les  gains  d'un  entrepreneur  d’industrie ( même  de  celui  qui  ne  fait  aucun  profit  comme  capitaliste) s’élèvent  en  général  plus  haut  que  ceux  d’un simple  ouvrier , il  en  est  encore  d’autres , moins  légitimes sans  doute  dans  leur  fondement,  mais  dont  il li’est  pas  permis  de  méconnaître  l’influence.  ' '
+Indépendamment  des  raisons  exposées  au  paragraphe précédent  et  dans  celui-ci , 6t  qui  expliquent pourquoi  les  gains  d'un  entrepreneur  d’industrie
+( même  de  celui  qui  ne  fait  aucun  profit  comme  capitaliste) s’élèvent  en  général  plus  haut  que  ceux  d’un simple  ouvrier , il  en  est  encore  d’autres , moins  légitimes sans  doute  dans  leur  fondement,  mais  dont  il li’est  pas  permis  de  méconnaître  l’influence.  ' '
 
 Les  salaires  de  l’ouvrier  se  règlent  contradictoii-ement  par  une  convention  faite  entre  l’ouvriêr  et  le chef  d’industrie  ; le  premier  cherche  à recevoir  le plus , le  second  à donner  le  moins  qu’il  est  possible  ; mais  dans  cette  espèce  de  débat,  il  y a du  côté  du maître  un  avantage  indépendant  de  ceux  qu’il  tient déjà  de  la  nature  de  ses  fonctions.  Le  maître  et  l’ou-
 
@@ -1423,13 +1454,15 @@ T)r  LA  UISTnJBUTION  UES  RICHESSES.  ()Q
 ▼fier  ont  bien  également  besoin  l’un  de  l’aütre , puis-<IHC  l’un  ne  peut  faire  aucun  profit  sans  le  secours  d* l’autre  ; mais  le  besoin  du  maître  est  moins  imme'didt , moins  pressant.  H en  est  peu  qui  ne  pussent  vivre plusieurs  mots-,  plusieurs  anne'es  mfiné , sans  faire travailler' uh  seul  ouvrier;  tàndis  qu’il  est  peu  d’ouvrier.s  qui -pussent,  sans  ^tre  réduits  aux  dernièreà extn'mités,  passer  plusieurs  semaines  sttns  ouvrage.
 U est  bien  difficile  que  cette  différence  de  position n’influe  pas  sur  le  règlement  des  salaires.
 
--Ajoutez  qu’il  est  bien  plus  facile  aux  maîtres  dè s’entendre  pour  tenir  les  salaires  bas , qu’aux  ouvriers pour  les  faire  augmenter.  Les  premiers  sont  moins nombreux  , et  leurs  communications  plus  faciles.  Les Ouvriers,  ad  contraire,  ne  peuvent  guère  s’entendre «ans  que  leurs  ligues  aient  l’air  d’une  révolte  que  la police  s’empresse  toujours  d’étotiffer.  Le  système  qui fonde  les  principaux  gains  d’uiie  nation  sur  l’exportation de  ses  produits,  est  même  parvenu  à faire  considérer lés  ligues  des  ouvriers  ^ûmme  fune.sles  à la prospérité  de  l’état,  en  ce  quelles  entraînent  une hausse  dans  le  prix  dés  marcliamlises  d’exportation, laquelle  nuit  à la  préférence  qu'on  Veut  obtenir  dans les  marché.s  de  l’étranger.  Mais,  quelle  prospérité  que celle  qui  consiste  à tenir  misérable  une  classe  nombreuse dans  letat,  afin  d approvisionner  à meilleur marshé  des  étrangers  qui  profitent  des  privations  que vous  vous  êtes  imposées  ! Pourquoi  ne  pas  laisser  les intérêts  des  hommes  chercher  librement  leur  niveau  ?
+-Ajoutez  qu’il  est  bien  plus  facile  aux  maîtres  dè s’entendre  pour  tenir  les  salaires  bas , qu’aux  ouvriers pour  les  faire  augmenter.  Les  premiers  sont  moins nombreux  , et  leurs  communications  plus  faciles.  Les
+Ouvriers,  ad  contraire,  ne  peuvent  guère  s’entendre «ans  que  leurs  ligues  aient  l’air  d’une  révolte  que  la police  s’empresse  toujours  d’étotiffer.  Le  système  qui fonde  les  principaux  gains  d’uiie  nation  sur  l’exportation de  ses  produits,  est  même  parvenu  à faire  considérer lés  ligues  des  ouvriers  ^ûmme  fune.sles  à la prospérité  de  l’état,  en  ce  quelles  entraînent  une hausse  dans  le  prix  dés  marcliamlises  d’exportation, laquelle  nuit  à la  préférence  qu'on  Veut  obtenir  dans les  marché.s  de  l’étranger.  Mais,  quelle  prospérité  que celle  qui  consiste  à tenir  misérable  une  classe  nombreuse dans  letat,  afin  d approvisionner  à meilleur marshé  des  étrangers  qui  profitent  des  privations  que vous  vous  êtes  imposées  ! Pourquoi  ne  pas  laisser  les intérêts  des  hommes  chercher  librement  leur  niveau  ?
 
 100  LlVllE  II,  CUAPITRE
 
 On  rencontre  des  chefs  d’industrie  qui , toujours prêts  à justifier  par  des  argumens  les  œuvres  de  leur cupidité , soutiennent  que  l’ouvrier  mieux  payé  travaillerait moins,  et  qu’il  est  bon  qu’il  soit  stimulé  par le  besoin.  Smith,  qui  avait  beaucoup  vu  et  parfaitement bien  observé , n’est  pas  de  leur  avis.  Je  le  laisserai s’expliquer  lui-même.  . , , . , ,
 
-« Une  récompense  libérale  du  travail,  dit  cet  au-» teur , en  même  temps  qu’elle  favorise  la  propaga-» tion  de  la  classe  laborieuse , augmente  son  indus-» trie , qui , semblable  à toutes  les  qualités  humaines , » s’accroît  par  la  valeun  des  encouragemens  qu’elle n reçoit.  Une  nourriture  abondante  fortifie  le  corps M de  l’homme  qui  travaille;  la  possibilité  d’étendre » son  bien-être  et  de  se  ménager  un  sort  pour  l’ave-» nir  en  éveille  le  désir,  et  ce  désir  l’excite  aux  plus » vigoureux  efforts.  Partout^où  les  salaires  sont  éle^
+« Une  récompense  libérale  du  travail,  dit  cet  au-» teur , en  même  temps  qu’elle  favorise  la  propaga-» tion  de  la  classe  laborieuse , augmente  son  indus-» trie , qui , semblable  à toutes  les  qualités  humaines , » s’accroît  par  la  valeun  des  encouragemens  qu’elle n reçoit.  Une  nourriture  abondante  fortifie  le  corps
+M de  l’homme  qui  travaille;  la  possibilité  d’étendre » son  bien-être  et  de  se  ménager  un  sort  pour  l’ave-» nir  en  éveille  le  désir,  et  ce  désir  l’excite  aux  plus » vigoureux  efforts.  Partout^où  les  salaires  sont  éle^
 5)  vés , nous  voyons  les  ouvriers  plus  intelligens  ,et
 » plus  expéditifs  : ils  le  sont  plus  en  Angleterre  qu’en » Écosse , plus  dans  le  voisinage  des  grandes  villes » que  dans  les  villages  éloignés.  Quelques  ouvriers , » à la  vérité , quand  ils  gagnent  en  quatre  jours  de })  quoi  vivre  pendant  toute  la  semaine,  restent  oisifs » les  trois  autres  jours  ; mais  cette  inconduite  n’est » point  générale  ; il  est  plus  commun  de  ^voir  ceux » qui  sont  bien  payés  à la  pièce  ruiner  , leur  santé  en » peu  d’années  par  un  excès  de  travail  (r)  ,
 
@@ -1496,7 +1529,8 @@ L’intérêt  des  capitaux  prêtés , mal  à propos  nommé intérêt  de  V
 
 m '
 
-Avant  que  l’on  connût  les  fonctions  et  l’utilité  d’un capital,  peut-être  regardait-on  la  redevance  imposée par  le  prêteur  à l’emprunteur,  comme  un  abus  introduit en  faveur  du  plus  riche  au  préjudice  du  plus pauvre.  Il  se  peut  encore  que  l'épargne,  seul  moyen d’amasser  des  capitaux,  fût  considérée  comme  une lésine  nuisible  au  public,qui  regardait  comme  perdues pour  lui  les  revenus  que  les  grands  propriétaires  ne dépensçilent  pas.  On  ignorait  que  l’argent  épargné pour  lé  faire  valoir  est  dépensé  tout  de  même  ^ puisque, si  on  l’enfouissait,  on  ne  le  ferait  pas  valoir), qu’il  est  dépensé  d’une  manière  cent  fois  plus  pro-Htable  à l’indigence  (i),  et  qu’un  homme  laborieux n’est  jamais  assuré  de  pouvoir  gagner  sa  subsistance
+Avant  que  l’on  connût  les  fonctions  et  l’utilité  d’un capital,  peut-être  regardait-on  la  redevance  imposée par  le  prêteur  à l’emprunteur,  comme  un  abus  introduit en  faveur  du  plus  riche  au  préjudice  du  plus pauvre.  Il  se  peut  encore  que  l'épargne,  seul  moyen d’amasser  des  capitaux,  fût  considérée  comme  une lésine  nuisible  au  public,qui  regardait  comme  perdues pour  lui  les  revenus  que  les  grands  propriétaires  ne dépensçilent  pas.  On  ignorait  que  l’argent  épargné pour  lé  faire  valoir  est  dépensé  tout  de  même  ^ puisque, si  on  l’enfouissait,  on  ne  le  ferait  pas  valoir), qu’il  est  dépensé  d’une  manière  cent  fois  plus  pro-
+Htable  à l’indigence  (i),  et  qu’un  homme  laborieux n’est  jamais  assuré  de  pouvoir  gagner  sa  subsistance
 
 (i)  Voyez,  au  Livre  III,  ce  qui  a rapport  à la  consommation reproductive.
 
@@ -1504,17 +1538,20 @@ lüG  LlVllE  II  , CHAPITRE  8.
 
 que  là  où  il  se  trouve  un  capital  mis  en  réserve  pour l’occuper.  Ce  prcjugé  contre  les  riches  qui  uè  dépensent pas  tout  leur  revenu , est  encore  dans  beaucoup de  têtes;  mais  autrefois  il  était  général;  il  était partagé  même  par  les  prêteurs,  qu’on  voyait,  honteux du  rôle  qu’ils  jouaient,  employer,  pour  toucher un  prolit  très-juste  et  très-utile  à la  société,  le  ministère des  gens  les  plus  décriés.  *'
 
-Il  ne  faut  donc  pas  s’étonner  que  les  lois  ecclésiastiques, et  à plusieurs  époques  les  lois  civiles  ellesmêmes,  aient  proscrit  le  prêt  à intérêt;  et  que  durant tout  le  moyen  âge , dans  les  grands  états  de  l’Europe, ce  trafic  réputé  infâme  ait  été  abandonné  aux Juifs.  Le  peu  d’industrie  de  ces  temps-là  s'alimentait des  maigres  capitaux  des  marchands  et  artisans  euxmêmes  ; l’industrie  agricole , celle  qui  se  suivait  avec plus  de  succès,  marchait  au  moyen  des  avances  des seigneurs  et  des  grands  propriétaires  qui  fesaient  travailler des  serfs  ou  des  métayers.  On  empruntait , moins  pour  trafiquer  avantageusement , que  pour  satisfaire à un  besoin  pressant  ; exiger  alors  un  intérêt n’était  autre  chose  qu’asseoir  un  proHt  sur  la  détresse de  son  prochain;  et  l’on  conçoit  que  les  principes d’une  religion  toute  fraternelle  dans  son  origine, comme  était  la  religion  chrétienne,  devaient  réprouver un  tel  calcul  qui,  maintenant  encore,  est  inconnu des  âmes  généreuses,  et  condamné  par  les.maximes de  la  morale  la  plus  ordinaire.  Montesquieu  ( i J attri-
+Il  ne  faut  donc  pas  s’étonner  que  les  lois  ecclésiastiques, et  à plusieurs  époques  les  lois  civiles  ellesmêmes,  aient  proscrit  le  prêt  à intérêt;  et  que  durant tout  le  moyen  âge , dans  les  grands  états  de  l’Europe, ce  trafic  réputé  infâme  ait  été  abandonné  aux
+Juifs.  Le  peu  d’industrie  de  ces  temps-là  s'alimentait des  maigres  capitaux  des  marchands  et  artisans  euxmêmes  ; l’industrie  agricole , celle  qui  se  suivait  avec plus  de  succès,  marchait  au  moyen  des  avances  des seigneurs  et  des  grands  propriétaires  qui  fesaient  travailler des  serfs  ou  des  métayers.  On  empruntait , moins  pour  trafiquer  avantageusement , que  pour  satisfaire à un  besoin  pressant  ; exiger  alors  un  intérêt n’était  autre  chose  qu’asseoir  un  proHt  sur  la  détresse de  son  prochain;  et  l’on  conçoit  que  les  principes d’une  religion  toute  fraternelle  dans  son  origine, comme  était  la  religion  chrétienne,  devaient  réprouver un  tel  calcul  qui,  maintenant  encore,  est  inconnu des  âmes  généreuses,  et  condamné  par  les.maximes de  la  morale  la  plus  ordinaire.  Montesquieu  ( i J attri-
 
 (i)  Espr.  det  Lois^  Lir.  XXI,  chap.  ao.
 
-1>E  LA  NSTDIBUTlOir  DES  RICHESSES.  TO7 Lue  k ceUe  proscription  du  prêt  k intérêt  la  de'cadence du  coinuierce  : cVsl  une  des  raisons  de  sa  décadence  ; mais  il  y en  avait  beaucoup  d’autres.
+1>E  LA  NSTDIBUTlOir  DES  RICHESSES.  TO7
+Lue  k ceUe  proscription  du  prêt  k intérêt  la  de'cadence du  coinuierce  : cVsl  une  des  raisons  de  sa  décadence  ; mais  il  y en  avait  beaucoup  d’autres.
 
 Les  progrès  de  l'industrie  ont  fait  considérer  un capital  prêté,  soua  un  tout  autre  jour.  Ce  u'est  plus maintenant,  dans  les  cas  ordinaires,  un  secours  dont on  a besoin;  c'est  un  agent,  un  outil  dont  celui  qui l’emploie  peut  se  servir  très-utilement  pour  la  société, et  avec  un  grand  bénéCccpour  lui-même.  Dès-lors  il n’y  a pas  plus  d’avarice, ni  d’immoralité, k en  tirer  un loyer  qu'a  tirer  un  fermage  de  sa  terre,  un  salaire  de son  industrie  ; c’est  une  compensation  équitable,  fondée sur  une  convenance  réciproque;  et  la  convention entre  l'emprunteur  et  le  prêteur, par  laquelle  ce  loyer est  fixé,  est  du  même  genre  que  toutes  les  conventions.
 
 niais  dans  l'écbange  ordinaire,  tout  est  terminé quand  l’écliange  est  consommé;  tandis  que  dans  le prêt,  il  s’agit  encore  dévaluer  le  risque  que  court  la prêteur,  de  ne  pas  rentrer  en  possession  de  la  totalité ou  d’une  partie  de  son  capital.  Ce  risque  est  apprécié et  payé  au  moyen  d’une  autre  portion  d’intérêt  ajou-* tée  k la  première,  et  qui  forme  une  véritable  prime d’assurance.
 
-Toutes  les  fois  qu’il  est  question  d’intérêt  de  fonds, U faut  soigneusement  distinguer  ces  deux  parties  dont il  se  compose,  sous  peine  d’en  raisonner  tout  de  travers, et  souvent  de  faire,  soit  comme  particulier, soit  comme  agent  de  l'autorité  publique,  des  opérations inutiles  ou  fâcheuses.
+Toutes  les  fois  qu’il  est  question  d’intérêt  de  fonds,
+U faut  soigneusement  distinguer  ces  deux  parties  dont il  se  compose,  sous  peine  d’en  raisonner  tout  de  travers, et  souvent  de  faire,  soit  comme  particulier, soit  comme  agent  de  l'autorité  publique,  des  opérations inutiles  ou  fâcheuses.
 
 io8  ' tivRtlI,  cnAPirnr  8.  '
 
@@ -1522,7 +1559,8 @@ C’est  ainsi  qu’on  a constamment  réveillé  l’usure, quand  on  a voul
 
 m-  LA  DlSTRIBtmOX  DKS  RICHESSES.  î OQ byon's'eus,  fit  secrètement  diminuer  la  quantité  du métal  fin  contenues  dans  les. monnaies;  de  manière que  les  prêteup#  ne  .reçurent  plus  en  remboursement une  valeur  égâle  à celle  qu’ils  avaient  prêtée.
 
-Gela  suffit  pour  expliquer  et  pour  justifier  le  gros intérêt  qü’ilsexigeàient.  Sans  compter  qn’à  une  époque où  l’on  empruntait  non  pas  tant  pour  former  des  en* Reprises  industrielles , que  pour  soutenir  des  guerres et  fournir  à des  dissipations  ou  à des  projets  hasar>« deux  ^ ùrtme  ép6qu»  où  les  lots.étaient  sans  force  et  les préteurs  Lors  d^état  d’exercer  avec  succès  une 'action contre  leurs  débiteurs,  il  leur  fallait  une  grosse  assurance pour  couvrir  l'incertitude  du  remboursemenfe.
+Gela  suffit  pour  expliquer  et  pour  justifier  le  gros intérêt  qü’ilsexigeàient.  Sans  compter  qn’à  une  époque où  l’on  empruntait  non  pas  tant  pour  former  des  en*
+Reprises  industrielles , que  pour  soutenir  des  guerres et  fournir  à des  dissipations  ou  à des  projets  hasar>« deux  ^ ùrtme  ép6qu»  où  les  lots.étaient  sans  force  et  les préteurs  Lors  d^état  d’exercer  avec  succès  une 'action contre  leurs  débiteurs,  il  leur  fallait  une  grosse  assurance pour  couvrir  l'incertitude  du  remboursemenfe.
 La  prime  d'assurance  formait  la  majeuré  partié  de  de qui  portait  le  nom  à' intérêt  ou  à usure;  et  l’intérêt véritable,  le  loyer  pour  l’usage  du' capital  ; se  réduisail à fort  peu  de  chose.,Je  dis. à Jbrt peu  de  chose.  Car, quoique  leè  capitaux  fussent  rares,  je  soupçonne  qoe les  emplois  productifs  étaient  plus  rares  encore.  iSudt les  86  poür  cent  d’intérêt  payés  sous.le  roi  Jean,  il n’y  avait  peut-être  pas  plus  de  3 à 4 pour  cent  qui représentassent  le  service  productif  des  capitaux  prêtés; car  tous  les  services  productifs  sont  mieux  payés de  nos  jours  qu’ils  ne  l’-étaient  alors , et  le  service  productif'des  capitaux  ne. peut  guère  actuellement iêtre évalué  à pluÿde^5  pmir  cent;  ce  qui.  excède  ce  taux représetjte4a-pvhbe- d'assurance  accordée  au  prêteur.
 
 . .Ainsi  la  baisse- ded’assucance,  qui  iopiae^ouvent  la plus  forte  partie  de  l’intérêt'',  dépend  de  la  sû^té
@@ -1531,7 +1569,8 @@ f(0  LITRE  n,  CHAIfTRB  8.
 
 dont  jouit  le  prêtear;  cette  sûreté,  à son  tour,  dépend principalement  de  trois  circonstances;  saToir,  i*.  de la  sûreté  de  l’emploi  ; 3*.  des  iàcultés , du  Caractère personnel  de  l'emprunteur;  et  3”.  de  la  bonne  admi* oistration  do  pays  où  il  réside.  ' >
 
-Nous  venons  de  voir  que  l'emploi  hasardé  de  l’ar> gent  emprunté,  dans  le  moyen 'âge,  entrait  pour beaucoup  dans  la  forte  prime  d'assurance  payée  OÉ préteur.  Il  en  est  de  même,  quotqna  un  moiodro degré,  pour  tous  les  emplois  hasardés.  Les  AthéniCtU distinguaient  jadis  l’intérêt  mctrüitne  do  rinténét’/e/*' resire i le  premier  allait  à 3o  pour  cent,  plus  oti moins,  par  voyage,  soit  an  Pont-£uxin , soit  dans  uA des  ports  de  la  Méditerranée (i).  On  pouvait  bien  tairfe deux  de  ces  vi^ges  par  ah  ; Ce  qui  lésait  revenir Tintérét  annuel  à 6o  pour  cent  environ  ; tandis  que l’intérct  terrestre  ordinaiiT  était  de  i2  pOui'Cent.'  Si l’on  suppose  que , dans  les  13  pour  cent  dè’i’intér& terrestre,  il  y en  avait  ia  moitié  pour  couvrir  le risque  du  préteur , on  trouvera  que  le  seul  usage  annuel de  l'argent  à Athènes  valait  (rpour  cttit , estirOation  que  je  crois  encore  au-dessas  de  la  vérité  ; trtéis en  la  supposant  bonne , il  y ava't  donc  dans  llntérit maritime  54  pourcent  payés  pour  l’assurance  thi  pré^ leur  ! iHkut  attribuer  cet  énorme  mr(ue , d’une  part, aux  meeum  encore  barbares  des  nations  avec  lesquelles pn  tronquait  ; I les  -peuples  étaient 'bien  plds
+Nous  venons  de  voir  que  l'emploi  hasardé  de  l’ar> gent  emprunté,  dans  le  moyen 'âge,  entrait  pour beaucoup  dans  la  forte  prime  d'assurance  payée  OÉ préteur.  Il  en  est  de  même,  quotqna  un  moiodro degré,  pour  tous  les  emplois  hasardés.  Les  AthéniCtU distinguaient  jadis  l’intérêt  mctrüitne  do  rinténét’/e/*' resire i le  premier  allait  à 3o  pour  cent,  plus  oti moins,  par  voyage,  soit  an  Pont-£uxin , soit  dans  uA des  ports  de  la  Méditerranée (i).  On  pouvait  bien  tairfe deux  de  ces  vi^ges  par  ah  ; Ce  qui  lésait  revenir
+Tintérét  annuel  à 6o  pour  cent  environ  ; tandis  que l’intérct  terrestre  ordinaiiT  était  de  i2  pOui'Cent.'  Si l’on  suppose  que , dans  les  13  pour  cent  dè’i’intér& terrestre,  il  y en  avait  ia  moitié  pour  couvrir  le risque  du  préteur , on  trouvera  que  le  seul  usage  annuel de  l'argent  à Athènes  valait  (rpour  cttit , estirOation  que  je  crois  encore  au-dessas  de  la  vérité  ; trtéis en  la  supposant  bonne , il  y ava't  donc  dans  llntérit maritime  54  pourcent  payés  pour  l’assurance  thi  pré^ leur  ! iHkut  attribuer  cet  énorme  mr(ue , d’une  part, aux  meeum  encore  barbares  des  nations  avec  lesquelles pn  tronquait  ; I les  -peuples  étaient 'bien  plds
 - - - - - - » -
 
 ^i)  <l'.^nacA.  Tocoe  lY,  ]>arf«  Syi .
@@ -1661,7 +1700,8 @@ I
 
 dans  leurs  emprunU  ua  intérêt' supéri«ur  à l’intérêt légal.  • ‘
 
-U convient  que  la  loi  £xe  intérêt,  mais  e’est poar  les, cas  seulement  où  il  est  dû  sans  qu'il  y ait  eu de  convention  préalable , comme  lorsqu'un  jugemetlt ordonne  la  restitution  d’une  sonm>e  avec  les  mlérêts-Il  me  semble  que  ce  taux  doit  être  fixé  p«r  la  kû  au niveau  des  plus  bas  intérêts  payés  dans  In  société  , parce  que'  le  taux  le  plus  bas  est  celüi  des  emplois  les plus  sûrs.  Or  la  justice peutliien  vôuloir.que  le  détenteur d’un  capital  le  rende,  et  même  avec  les  intérêts  ; mais -pour 'qu'il  le  reade,  il  faut  quelle  le  suppose encore  entre  ses  mains  ; et  elle  ne  peut  le  supposer entre  ses  mains  qu’autant  qu'il  l’a  fait  valoir  de  la manière  la  moins  hasardeuse,  et  par  conséqueni  qa’it en ‘a  retiré  le  plus  bas  de  tous  les  intérêts.
+U convient  que  la  loi  £xe  intérêt,  mais  e’est poar  les, cas  seulement  où  il  est  dû  sans  qu'il  y ait  eu de  convention  préalable , comme  lorsqu'un  jugemetlt ordonne  la  restitution  d’une  sonm>e  avec  les  mlérêts-
+Il  me  semble  que  ce  taux  doit  être  fixé  p«r  la  kû  au niveau  des  plus  bas  intérêts  payés  dans  In  société  , parce  que'  le  taux  le  plus  bas  est  celüi  des  emplois  les plus  sûrs.  Or  la  justice peutliien  vôuloir.que  le  détenteur d’un  capital  le  rende,  et  même  avec  les  intérêts  ; mais -pour 'qu'il  le  reade,  il  faut  quelle  le  suppose encore  entre  ses  mains  ; et  elle  ne  peut  le  supposer entre  ses  mains  qu’autant  qu'il  l’a  fait  valoir  de  la manière  la  moins  hasardeuse,  et  par  conséqueni  qa’it en ‘a  retiré  le  plus  bas  de  tous  les  intérêts.
 
 Mais  ce  taux > ne  devrait  pas  porter  le  nom  Sintétù, légai,  par  la  raison  qu’il  ne  doit  point  y avoir  Ôl  intérêt illégal f ^^6  plus  qu'il  n’y  a un  cours  des  changes illi'galrun  prix  illégal» pour  le  vin,  la  toile  et  les autres  denrées.
 
@@ -1699,7 +1739,8 @@ de  l’intérét  qu’on  avait  ajoutéau  prix  en  lui  vendant  les  mar-
 
 chandises.  Lorsqu’un  négociant  de  province  fait  une  remise  à un  banquier  de  Paris , et  plus  tard  fait  une  traite  sur  ce  banquier, il  lui  prête  pendant  le  temps  qui  s'écoule  entre  l'échéance de  sa  remise  et  le  paiement  de  sa  traite.  L’intérêt  de  cette avance  est  payé  par  te  compte  d'intérêt  que  le  banquier  joint an  compte  courant  du  négociant.  '
 
-■ ; On  Ut  dans  l’excelieut  Cours  ^icoKomti  poüUfue  que M.  MwHrjr  Storeb  a fait  pour  l’usage  des  grand»  daCi  ^ etiqui
+■ ; On  Ut  dans  l’excelieut  Cours  ^icoKomti  poüUfue  que
+M.  MwHrjr  Storeb  a fait  pour  l’usage  des  grand»  daCi  ^ etiqui
 
 Digitized  by  Google
 
@@ -1715,7 +1756,8 @@ Les  Anglais  retrouvent  bien , je  présume , les  loyers  de leuBs  capitaux 
 
 t'i6  MvuF,  II,  cnAPimr  8.
 
-C'est  done  bleu  à tort  qu’on  sc  sert  du  mot  iruétvf  ' de  (argents  et  c’est  probablement  9 cette  expression fautive  qu’on  doit  d’avoir  regardé  l'abondance  ,ou  la rareté  de  l’argent  comme  pouvant  influer  sur  le  taux de  l’iatécêt  (i).  Law,  Montesquieu,,  et  le  judicieux Locke  lui-même,  dans  un  écrit  dont  le  but  était  de chercher  les  moyens  de  faire  baisser  [intè/vl  de  rangent, s’y  spnt  trompés.  Faut-jl  être  surpris  qtied’autres s’y  soient  trompés  après  eux?  La  théorie  de  l’intérêt est  demeurée  couverte  d’un  voije  épais  jusqu’à  Hume et  Smith  (2)  qui  l’ont  levé.  Cette  matière  ne  sera
+C'est  done  bleu  à tort  qu’on  sc  sert  du  mot  iruétvf  ' de  (argents  et  c’est  probablement  9 cette  expression fautive  qu’on  doit  d’avoir  regardé  l'abondance  ,ou  la rareté  de  l’argent  comme  pouvant  influer  sur  le  taux de  l’iatécêt  (i).  Law,  Montesquieu,,  et  le  judicieux
+Locke  lui-même,  dans  un  écrit  dont  le  but  était  de chercher  les  moyens  de  faire  baisser  [intè/vl  de  rangent, s’y  spnt  trompés.  Faut-jl  être  surpris  qtied’autres s’y  soient  trompés  après  eux?  La  théorie  de  l’intérêt est  demeurée  couverte  d’un  voije  épais  jusqu’à  Hume et  Smith  (2)  qui  l’ont  levé.  Cette  matière  ne  sera
 
 circuler  les  valeur^  d'uijc  main  dans  l'autre,  .Si  leux  quantité s’accroît  au-delà  de  ce  besqln.  Us  vont  dans  d’autres  lieux où  .leur  prix  se  soutient  mieux  ; si  Jeur  abondance  les  fait baisser  de  prix  partout , la  somme  de  leur  valeur  n’au^enie pas  :pn  donne  plus  de.  monnaie  en  échange  de  la  même  marcbandUe.  , . ,
 
@@ -1804,11 +1846,13 @@ l3q  XiVRF.  Il,  ClIAPITRÇ  8.
 
 C«|a  explique  aussi  pourquoi  les  proHls  ''
 
-forts  dans  une  iiuWstrie  neuve  que  dans  ufio  iiuiUistrie couunuuiÇ  et  courqjite,  où  la  producti<Na  et  la  consommation sont  connues  depuis  nondxre  d’annéfs^ Les  concqrrens,  dans  le  premier  cas,  sont  écattes par  l'incertitude  du  succès,  ^ secolul,
+forts  dans  une  iiuWstrie  neuve  que  dans  ufio  iiuiUistrie couunuuiÇ  et  courqjite,  où  la  producti<Na  et  la  consommation sont  connues  depuis  nondxre  d’annéfs^
+Les  concqrrens,  dans  le  premier  cas,  sont  écattes par  l'incertitude  du  succès,  ^ secolul,
 
 sont  attire's  par  la  surets  de  l'emploi,  , , *•
 
-Du  reste  ici,,,  cojume  partout  pu,,  les  iotésê^^des Itpmmes  sont  en  oppositioq , le  tau,x  est  réglé  par  la quantité  réclamée,  et  par  la  quantité  pQos{e  ,f)Our chaque  emploi.  ^ . .
+Du  reste  ici,,,  cojume  partout  pu,,  les  iotésê^^des
+Itpmmes  sont  en  oppositioq , le  tau,x  est  réglé  par  la quantité  réclamée,  et  par  la  quantité  pQos{e  ,f)Our chaque  emploi.  ^ . .
 
 Quels  sont  lès  Emplois  des  capitaux  tes  phisctvantageitx pour  la  société.  ^ ' i ’
 
@@ -1850,7 +1894,8 @@ l’étraqger  à l’étranger.  ^ ^ '■fî*  ^
 
 Quand  une  nation  a de  vastes  capitaux,  U est>^n qu’eUe  en  applique  à toutes  ces  branches  d’industriav puisque  toutes  sont  lucratives,  à pea^près  au  même point  pour  les  capitalistes,  quoique  des. degrés  fort différens  pour  la  nation.  Qu*’importe  aux  terres  hollandaises qui  sont  dans  un  état  brillant  d'^ttretieu  et de  réparation , qui  ne  manquent  ni  de  clôtures , ni  de
 débouchés  ; qu’importe  uMx  nations  qui  n’ont  pre%|ue
-point  de  territoire,  comme  naguère  étaient  V^be, Gênes  et  Hambourg , qu’un  grand  nombre  de  capitaux soient  engagés  dans  le  commerce  de  transport  Mis  ne se  dirigent  vers  cet  emploi  que  parce.que  d’aiitresme les  réclament  plus^  Mais  le  même  commerce,  et  en général  tout  commerce  extérieur,  ne  saurait  convenir à ane  nation  qui  manque, de  capitaux  dont  l'agriculture et  les  fabriques  languissent  faute  de  capitaux.
+point  de  territoire,  comme  naguère  étaient  V^be,
+Gênes  et  Hambourg , qu’un  grand  nombre  de  capitaux soient  engagés  dans  le  commerce  de  transport  Mis  ne se  dirigent  vers  cet  emploi  que  parce.que  d’aiitresme les  réclament  plus^  Mais  le  même  commerce,  et  en général  tout  commerce  extérieur,  ne  saurait  convenir à ane  nation  qui  manque, de  capitaux  dont  l'agriculture et  les  fabriques  languissent  faute  de  capitaux.
 Le  gouvernement  d’une  telle  nation  ferait  une  l^ute sottise  en  encouMgeant,  avant  le  temps,  ces  branches extérieures  d’industrie  ; ce  serait  détourner  les,  capitaux des  emplois  des  plus  ptopaes  à grossir  1^  revenu
 
 Digitized  by  Googli
@@ -1913,7 +1958,8 @@ l3G  LIVRE  U,  CIIAPITRE  ,9.  .
 
 les  capitaux  ont  recueillis  en  s’appliquant  à sa  culture. . ,
 
-Ces  profits  des  fonds  de  terre  et  leurs  causes  sont examinés  ici , abstraction  faite  de  celui  qui  cultive  la terre , qu’il  en  soit  propriétaire  ou  fermier,  ' Des  terres  très-fertiles , telles  qu’on  en  voit  beaucoup en  Afrique,  en  Amérique,  et  même  en  Europe, ne  rapportent  rien  à leur  possesseur  , par  la  raison que  le  service  que  peuvent  rendre  ces  terres  n’est pas  assez  demandé  pour  être  payé.  Les  causes  qui empêchent  leur  service  d’être  recherché , sont  les circonstances  sociales  de  ces  pays  qui  n’offrent  aucun débouché,  c’est-à-dire,  aucune  production  avec  quoi l’on  puisse  payer  les  produits  de  leur  agriculture  (i).
+Ces  profits  des  fonds  de  terre  et  leurs  causes  sont examinés  ici , abstraction  faite  de  celui  qui  cultive  la terre , qu’il  en  soit  propriétaire  ou  fermier,  '
+Des  terres  très-fertiles , telles  qu’on  en  voit  beaucoup en  Afrique,  en  Amérique,  et  même  en  Europe, ne  rapportent  rien  à leur  possesseur  , par  la  raison que  le  service  que  peuvent  rendre  ces  terres  n’est pas  assez  demandé  pour  être  payé.  Les  causes  qui empêchent  leur  service  d’être  recherché , sont  les circonstances  sociales  de  ces  pays  qui  n’offrent  aucun débouché,  c’est-à-dire,  aucune  production  avec  quoi l’on  puisse  payer  les  produits  de  leur  agriculture  (i).
 
 Du  moment  que  le  pays  fournit  assez  d’autres  produits pour  pouvoir  payer  ceux  de  la  terre,  la  demande de  ceux-ci  s’établit , s’étend , et  forme  une  des  bases de  la  valeur  du  service  productif  de  la  terre.  L’étendue des  terres  et  leurs  diverses  qualités  forment l’autre  base , c’est-à-dire , la  quantité  du  service  foncier offert  pour  chaque  emploi.
 
@@ -1987,7 +2033,8 @@ Quand  un  fermier  prend  à bail  une  terré , il  paie au  propriétaire  le
 
 Le  précédent  paragraphe  a montré  sur  quoi  Se  fondent les  profits  du  fonds  de  terre  ; lé  fermage  se  règle en  général  'au  niveau  du  taux  le  pkis  élevé  ' de ‘ces profit».  En  voici  la Taison.  ' ‘ ' '
 
-Les  entreprises'  agricoles  sont  celles  qui  exigent , toutesiproportrons  gardées , les  moins  gros  capitaux ( en  ne^considérant  pas  la  terre  , ni  ses  améliorations , comme  fesantpattie  du  caj^tal);  il'doit  donc  y avoir plus  de  personnes  en-état^  par-lettrs  fàcôltés  pécu-■iaires , de  s’appliquer  à cette  iifdustcie  qu’li'toute
+Les  entreprises'  agricoles  sont  celles  qui  exigent , toutesiproportrons  gardées , les  moins  gros  capitaux
+( en  ne^considérant  pas  la  terre  , ni  ses  améliorations , comme  fesantpattie  du  caj^tal);  il'doit  donc  y avoir plus  de  personnes  en-état^  par-lettrs  fàcôltés  pécu-■iaires , de  s’appliquer  à cette  iifdustcie  qu’li'toute
 
 Digitized  by  Coogle
 
@@ -2015,9 +2062,11 @@ l44  livïeII,  CHVPITUE  g.
 
 (le  faire  que  les  aauiiioratioiis  dont  l’effet  ne  doit  durer qu’autant  que  son  bail,  à moins  ([ue  la  longueur  du, bail  ne  soit  telle,  que  les  profits  résuUans  de  l’amélioration aient  le  temps  de  rembourser  les  avances  qu’elle a octMsionnées , avec  l’intérêt  de  ces  avances.
 
-De  là  l’avantage  des  longs  baux  pour  l’amélioration du  produit  des  terres , et  l’avantage  encore  plus  grand de  la  culture  des  terres  par  la  main  de  leurs  propriétaires; car  le  propriétaire  a,  moins  encore  que  le  fermier, la  crainte  de  perdre  le  fruit  de  ses  avances; toute  amélioration  bien  entendue  lui  procure  un  profit durable  dont  le  fonds  est  fort  bien  remboursé  quand  la terre  se  vend.  La  certitude  que  le  fermier  a de  jouir jusqu’à  la  lin  de  son  bail,  n’est  pas  moins  utile  que  les  . longs  baux  à l’amélioration  des  fonds  de  terre.  Les lois  et  les  coutumes  qui  admettent  la  résiliation  des baux  dans  certains  cas,  comme  dans  celui  de  la  vente, sont  au  contraire  préjudiciables  à l’agriculture  ; le  fermier n’ose  tenter  aucune  amélioration  importante lorsqu’il  risque  perpétuellement  de  voir  un  successeur profiter  de  son  imagination,  de  ses  travaux  et  de  ses frais;  ses  améliorations  mêmes  augmentent  ce  risque, (»r  une  terre  en  bon  état  de  réj>aration  se  vend  toujours plus  facilement  ([u’une  autre.
+De  là  l’avantage  des  longs  baux  pour  l’amélioration du  produit  des  terres , et  l’avantage  encore  plus  grand de  la  culture  des  terres  par  la  main  de  leurs  propriétaires; car  le  propriétaire  a,  moins  encore  que  le  fermier, la  crainte  de  perdre  le  fruit  de  ses  avances; toute  amélioration  bien  entendue  lui  procure  un  profit durable  dont  le  fonds  est  fort  bien  remboursé  quand  la terre  se  vend.  La  certitude  que  le  fermier  a de  jouir jusqu’à  la  lin  de  son  bail,  n’est  pas  moins  utile  que  les  . longs  baux  à l’amélioration  des  fonds  de  terre.  Les lois  et  les  coutumes  qui  admettent  la  résiliation  des baux  dans  certains  cas,  comme  dans  celui  de  la  vente, sont  au  contraire  préjudiciables  à l’agriculture  ; le  fermier n’ose  tenter  aucune  amélioration  importante lorsqu’il  risque  perpétuellement  de  voir  un  successeur profiter  de  son  imagination,  de  ses  travaux  et  de  ses frais;  ses  améliorations  mêmes  augmentent  ce  risque,
+(»r  une  terre  en  bon  état  de  réj>aration  se  vend  toujours plus  facilement  ([u’une  autre.
 
-Nulle  part  les  baux  ne  sont  plus  respectés  qu’en Angleterre  ; et  en  donnant  aux  fermiers  qui  ont  un bail  de  4o  shillings  (environ  5o  francs),  le  droit  de voter  dans  les  élections,  ou  a rétabli,  jusqu’à  un  certain point,  l’égalité  d’infiucrtce  qui  n’existe  point
+Nulle  part  les  baux  ne  sont  plus  respectés  qu’en
+Angleterre  ; et  en  donnant  aux  fermiers  qui  ont  un bail  de  4o  shillings  (environ  5o  francs),  le  droit  de voter  dans  les  élections,  ou  a rétabli,  jusqu’à  un  certain point,  l’égalité  d’infiucrtce  qui  n’existe  point
 
 Digilized  by  Googk
 
@@ -2031,7 +2080,8 @@ Digiti^ed  by  Google
 
 , /jG  uvbeU,  CIIAPITUE  g.
 
-suite  nombreuse.  Le  peu  d’importance  du  commerce et  des  manufactures,  joint  à l’état  précaire  desajgrlcuU leurs,  explique  pourquoi  le  gros  de  la  nation  était ■misérable,  et  pourquoi  la  nation  en  corps  était  peu puissante,  indépendamment  de  toute  cause  politique* Cinq  de  nos  départemens  seraient  maintenant  en  étot de  soutenir  des  entreprises  qui  écrasaient  la  ¥ram» entière  à cette  époque  ; mais  les  autres  étatàd’l^^pe n’étaient  pas  mieux.
+suite  nombreuse.  Le  peu  d’importance  du  commerce et  des  manufactures,  joint  à l’état  précaire  desajgrlcuU leurs,  explique  pourquoi  le  gros  de  la  nation  était ■misérable,  et  pourquoi  la  nation  en  corps  était  peu puissante,  indépendamment  de  toute  cause  politique*
+Cinq  de  nos  départemens  seraient  maintenant  en  étot de  soutenir  des  entreprises  qui  écrasaient  la  ¥ram» entière  à cette  époque  ; mais  les  autres  étatàd’l^^pe n’étaient  pas  mieux.
 
 Digitized  by  Coogic
 
@@ -2043,7 +2093,8 @@ CHAPITRE  X.
 
 *■  -.')  '-U  «
 
-Quels  sont  les  effets  des  Revenus  perçus  d’une '•*  nation  dans  t autre.
+Quels  sont  les  effets  des  Revenus  perçus  d’une
+'•*  nation  dans  t autre.
 
 i ,
 
@@ -2057,9 +2108,12 @@ Digitized  by  Google
 
 1,48  LIVRE  II,  CHAPITRE  lO.
 
-kitlons;  c’est  pour  elle  une  acquisition  de  population, une  acquisition  de  profits  industriels,  et  une  acquisition de  capitaux.  Cet  homme  ramène  un  citoyen  et en-<nême  temps  de  quoi  faire  vivre  un  citoyen.  Si l’expatrié  ne  rapporte  que  son  industrie , ce  soat  toujours des  profits  industriels  qui  rentrent.  Il  est  vrai qu’il  rentre  en  même  temps  des  moyens  de  consom-' mation;  mais  en  supposant  ces  derniers  égaux,  aux profits,  il  n’y  a point  de  perte  de  revenu,  et  il  y a pour  le  pays  augmentation  de  force  morale  et  politique.
+kitlons;  c’est  pour  elle  une  acquisition  de  population, une  acquisition  de  profits  industriels,  et  une  acquisition de  capitaux.  Cet  homme  ramène  un  citoyen  et en-<nême  temps  de  quoi  faire  vivre  un  citoyen.  Si l’expatrié  ne  rapporte  que  son  industrie , ce  soat  toujours des  profits  industriels  qui  rentrent.  Il  est  vrai qu’il  rentre  en  même  temps  des  moyens  de  consom-
+' mation;  mais  en  supposant  ces  derniers  égaux,  aux profits,  il  n’y  a point  de  perte  de  revenu,  et  il  y a pour  le  pays  augmentation  de  force  morale  et  politique.
 
-A l’égard  des  capitaux  prêtés  d'un  pays  à un  autre , il  n’en  résulte  d’autre  effet  relativement  à leur  richesse respective  que  l’effet  qui  résulte  pour  deux  particuliers d’un  prêt  et  d’un  emprunt  qu’ils  se  font.  Si  la France  emprunte  à la  Hollande  des  fonds  et  qu’elle  les consacre  à des  usages  productifs,  elle  gagne  les  profits industriels  et  territoriaux  qu’elle  fait  au  moyen  de  ces fonds  ; elle  gagne,  même  en  payant  des  intérêts  ; tout comme  un  négociant,  un  manufacturier,  qui  emprunte pour  faire  aller  son  entreprise , et  à qui  il Teste  des  bénéfices , même  après  avoir  payé  l’intérêt de  sort  emprunt.  ' ’ ' ’
+A l’égard  des  capitaux  prêtés  d'un  pays  à un  autre , il  n’en  résulte  d’autre  effet  relativement  à leur  richesse respective  que  l’effet  qui  résulte  pour  deux  particuliers d’un  prêt  et  d’un  emprunt  qu’ils  se  font.  Si  la
+France  emprunte  à la  Hollande  des  fonds  et  qu’elle  les consacre  à des  usages  productifs,  elle  gagne  les  profits industriels  et  territoriaux  qu’elle  fait  au  moyen  de  ces fonds  ; elle  gagne,  même  en  payant  des  intérêts  ; tout comme  un  négociant,  un  manufacturier,  qui  emprunte pour  faire  aller  son  entreprise , et  à qui  il
+Teste  des  bénéfices , même  après  avoir  payé  l’intérêt de  sort  emprunt.  ' ’ ' ’
 
 Mais  si  un  état  emprunte  à un  autre,  non  pour  des usages  productifs,  mais  pour  dépenser,  alors  le  capi-,tal  qu'il  a emprunté  ne  lui  rapporte  rien,  et  son  re> venu  demeure  grevé  des  intérêts  qu’il  paie  à l’étranger. C’est  la  situation  où  s'est  trouvée  laFranee  quand elle  a-  emprunté  aux  Génois , aux  Hollandais , aux
 
@@ -2084,11 +2138,13 @@ On  ne  doit  donc  nullement  craindre  les  acquisitions de  biens-fonds  fait
 
 Quant  à la  nature  des  valeurs  qu’un  pays  tire  d'un autre  pour  en  tirer  son  revenu,  soit  qu’on  retire  ces valeurs  en  espèces  monnayées  , en  lingots  ou  en  toute autre  marchandise,  la  forme  n’est  d’aucune  importance ni  pour  un  pays  ni  pour  un  autre , ou  plutôt  il leur  est  important  de  laisser  les  particuliers  retirer ces  valeurs  sous  la  forme  quideur  convient  le  mieux, parce  que  c’est  indubitablement  celle  qui  convient  le mieux  aux  deux  nations;  de  inêtne  que  dans  leur commerce  réciproque , la  marchandise  que  les  particuliers préfèrent  exporter  ou  importer,  est  aussi celle  qui  convient  le  mieux  à leurs  nations  respectives. ,
 
-' Les  agens  de  la  compagnie  anglaise  > dans  l’Inde retirent  de  ce  vaste  pays,  soit  des  revenus  annuels, soit  une  fortune  faite  dont  ils  reviennent  jouir  en Angleterre  ; ils  se  gardent  bien  de  retirer  cette  fortune en  or  ou  en  argent;  car  les  métaux  précieux valent  bien  plus  en  Asie  qu’en  Europe  ; ils  la  conver-
+' Les  agens  de  la  compagnie  anglaise  > dans  l’Inde retirent  de  ce  vaste  pays,  soit  des  revenus  annuels, soit  une  fortune  faite  dont  ils  reviennent  jouir  en
+Angleterre  ; ils  se  gardent  bien  de  retirer  cette  fortune en  or  ou  en  argent;  car  les  métaux  précieux valent  bien  plus  en  Asie  qu’en  Europe  ; ils  la  conver-
 
 T)E  LA  DISTniDUTION  DKS  RICHESSES.  l5l
 
-tissent  en  marchandises  de  l’Inde  sur  lesquelles  ils font  encore  un  profit  lorsqu’elles  sont  arrivees^en Europe  ; ce  qui  fait  qu’une  somme  d’un  million  qu’ils emportent  leur  vaut  peut-être  douze  cent  mille  francs «t  plus , lorsqu’ils  sont  rendus  à leur  destination.  L’Europe acquiert  par  cette  opération  douze  cent  mille francs,  et  l’Inde  ne  perd  qu’un  million.  Si  les  déprédateurs de  l’Inde  voulaient  que  ces  douze  cent  mille francs  fussent  apportés  en  espèces,  ils  seraient  obligés d’emporter  hors  de  l’Indoustan  quinze  cent  mille francs , peut-être , qui , rendu^  en  Angleterre  , n’en vaudraient  plus  que- douze  cent  mille.  On  a'béâu percevoir  une  somme  en  espèces,  on  ne  la  transporte que  changée  en  la  marchandise'  qui  convient  le mieux  pour  la  transporter  (i).  Tant  qu’il  est  permis
+tissent  en  marchandises  de  l’Inde  sur  lesquelles  ils font  encore  un  profit  lorsqu’elles  sont  arrivees^en
+Europe  ; ce  qui  fait  qu’une  somme  d’un  million  qu’ils emportent  leur  vaut  peut-être  douze  cent  mille  francs «t  plus , lorsqu’ils  sont  rendus  à leur  destination.  L’Europe acquiert  par  cette  opération  douze  cent  mille francs,  et  l’Inde  ne  perd  qu’un  million.  Si  les  déprédateurs de  l’Inde  voulaient  que  ces  douze  cent  mille francs  fussent  apportés  en  espèces,  ils  seraient  obligés d’emporter  hors  de  l’Indoustan  quinze  cent  mille francs , peut-être , qui , rendu^  en  Angleterre  , n’en vaudraient  plus  que- douze  cent  mille.  On  a'béâu percevoir  une  somme  en  espèces,  on  ne  la  transporte que  changée  en  la  marchandise'  qui  convient  le mieux  pour  la  transporter  (i).  Tant  qu’il  est  permis
 
 (i)  Raynal  dit  que  la  compagnie  anglaise  tirant  des  revenus du  Bengale  , et  venant  les  consommer  en  Europe , finira par  épuiser  le  pays  de  numéraire  , parce  qu’elle  seule  y fait le  commerce,  et  qu'elle  n’y  en  porte  point.  Raynal  se  trompe.
 En  premier  lieu  , les  négocians  portent  aux  Indes  des  métaux précieux , parce  qu’ils  y valent  plus  qu’en  Europe  ; et,  par cette  raison  même  , il  ne  convient  point  aux  employés  de  la compagnie  , qui  font  principalement  des  fortunes  en  Asie  , d’en  rapporter  du  numéraire.'
@@ -2115,7 +2171,8 @@ CHAPITRE  XI.
 
 . \
 
-De  la  Population  dans  ses  rapports  avec V Économie  politique.
+De  la  Population  dans  ses  rapports  avec
+V Économie  politique.
 
 • V ^
 
@@ -2134,11 +2191,13 @@ pour  que  l'espèce  se  perpetue.  Et  si  les  accidens , les  destructions ,
 
 L'homme  partage  avec  tous  les  autres  êtres  organisés cette  faculté  ; et , quoique  son  intelligence  supérieure multiplie  pour  lui  les  moyens  d’exister,  il 6nit  toujours,  comme  les  autres,  par  en  atteindre  la limite.
 
-. Les  moyens  d’exister  pour  l’homme  sont  ce  que nous  avons  nomioé  les  produits  de  son  industrie , et par  ce  mot  nous  ne  devons  pas  entendre  seulement les  produits  alimentaires,  mais  tous  les  autres  produits ; nous  devons  les  supposer  tous  plus  ou  moins nécessaires  à son  existence  sociale , puisque  dans  la société  on  y met  toujours  un  prix  quelconque,  et qu’il  est  rare  qu’on  ne  puisse  obtenir  une  certaine quantité  de  denrées  nutritives  en  échange  de  tout auti;e  produit  qui  ne  l’est  pas.  La  Hollande  se  procure du  blé  avec  ses  épiceries  et  ses  toiles.  L’Amérique septentrionale  obtient  du  sucre  «t  du  café  en  échange des  maisons  de  bois  qu’elle  envoie  toutes  faites  aux Antilles.  Il  ii’y  a pas  jusqu’aux  produits  immattériels qui,  bien  qu’ils  ne  .soient  pas  transportables',  procurent à une  nation  des  denrées  alimentaires.  L’argent payé  par  un  étranger  pour  voir  un  artiste  éminent, ou  pour  consiüter  un  praticien  célèbre,  peut  être  ren-
+. Les  moyens  d’exister  pour  l’homme  sont  ce  que nous  avons  nomioé  les  produits  de  son  industrie , et par  ce  mot  nous  ne  devons  pas  entendre  seulement les  produits  alimentaires,  mais  tous  les  autres  produits ; nous  devons  les  supposer  tous  plus  ou  moins nécessaires  à son  existence  sociale , puisque  dans  la société  on  y met  toujours  un  prix  quelconque,  et qu’il  est  rare  qu’on  ne  puisse  obtenir  une  certaine quantité  de  denrées  nutritives  en  échange  de  tout auti;e  produit  qui  ne  l’est  pas.  La  Hollande  se  procure du  blé  avec  ses  épiceries  et  ses  toiles.  L’Amérique septentrionale  obtient  du  sucre  «t  du  café  en  échange des  maisons  de  bois  qu’elle  envoie  toutes  faites  aux
+Antilles.  Il  ii’y  a pas  jusqu’aux  produits  immattériels qui,  bien  qu’ils  ne  .soient  pas  transportables',  procurent à une  nation  des  denrées  alimentaires.  L’argent payé  par  un  étranger  pour  voir  un  artiste  éminent, ou  pour  consiüter  un  praticien  célèbre,  peut  être  ren-
 
 nr.  LA  nisTniETjTrox  des  mciiESSFJ.  i55 voyé  dans  l’-éti-anger  pour  y acheter  des  denrées  plus substantielles  (i).
 
-Les  échanges  et  le  commerce  approprient , comme on  voit,  les  produits  a la  nature  des  besoins  généraux. Les  denrées,  quelles  qu’elles  soient,  pour 'la ' nourriture , ou  pour  le  vêtement , ou  pour  le  logement, dont  le  besoin  sc  fait  le  plus  sentir,  sont  le plus  demandées.  Chaque  famille  satisfait  d’autant  plus de  besoins,  qu’elle  peut  acheter  davantage  de  ces denrées.  Elle  peut  en  acheter  d’autant  plus,  que  sa propre  production  est  plus  grande^  ou,  en  termes vulgaires , ses  revenus  plus  considérables.  Ainsi,  en résultat  définitif,  les  familles , et  la  nation  , qui  se  compose de  toutes  les  familles,  ne  subsistent  que  de  leurs
+Les  échanges  et  le  commerce  approprient , comme on  voit,  les  produits  a la  nature  des  besoins  généraux. Les  denrées,  quelles  qu’elles  soient,  pour 'la
+' nourriture , ou  pour  le  vêtement , ou  pour  le  logement, dont  le  besoin  sc  fait  le  plus  sentir,  sont  le plus  demandées.  Chaque  famille  satisfait  d’autant  plus de  besoins,  qu’elle  peut  acheter  davantage  de  ces denrées.  Elle  peut  en  acheter  d’autant  plus,  que  sa propre  production  est  plus  grande^  ou,  en  termes vulgaires , ses  revenus  plus  considérables.  Ainsi,  en résultat  définitif,  les  familles , et  la  nation  , qui  se  compose de  toutes  les  familles,  ne  subsistent  que  de  leurs
 
 (i)  Quoique  tons  les  produits  soient  nécessaires  à l'existenre  sociale  de  rLomme , le  besoin  de  nourriture  étant  le plus  impérieux  de  tous , le  plus  constant  et  celui  qui  se  renouvelle le  plus  promptement , on  n'en  doit  pas  moins  mettre au  premier  rang  des  moyens  d'existence  les  denrées  alimentaires. Mais  les  denrées  alimentaires  né  sont  pas  toutes  de* produits  du  sol  ; on  se  tes  procure  par  Id  commerce  aussibien  que'  par  l'agriculture , et  il  y a phisieurs  contrées  qui nourrissent  bien  plus  d'babitams  que  s'en  peuvent  alimenter les  produits  de  leurs  terres.  L'importation  même  de  telle  denrée qui  n’est  pas  alimentaire , équivaut  à une  importation d’alimens.  Envoyer  du  vin  et  des  eaux-de-vie  dans  le  Nordv c’est  presque  y envoyer  du  pain  , car  le  vin  et  l’eau  de-vie  y remplacent  en  partie  la  bière  et  les  eaux  de-vie  de  groin  , et ^permettent  par  conséquent  de  réserver  pour  la  nourriture les  grains  qui  awaient  servi  à faire  une  boisson.  ''  •
 
@@ -2188,7 +2247,8 @@ BuiTon  , édit,  de  Bernard  , Tome  IV,  pag.  266.  Forbonnais  j Principes 
 146.  Condillac,  Le  Commerce  et  le  Gouvernement,  Par-
 tie I , chap.  »4  26.  Le  comte  de  Vert»,  Réflexions  sur  l’Éco-
 
-nomie politique  , chap.  ai.  Mirabeau,  jtmi  des  Hommes, Tomel,  page  4o.  Raynal,  Histoire  de  t Établissement , etc. jiv.  XI , §.  a3.  Chastellux , De  la  Félicité  publique.  Tome  II ,. page  ao5.  Necker,  Administration  des  Financés  de  France, chap.  9,  et  ses  Notes  sur  t Éloge  de  Colbert.  Condorcet,  Notes sur  Voltaire,  édition  de  Kell , Tome  XLV,  page  60.  Smith  , Richesse  des  Nations,  Liv.  I,  chap.  8 et  1 1.  Garnier  , Abrégé élémentaire.  Partie  I , chap.  3 , et  dans  la  préface  de  sa  traduction de  Smith.  Canard,  Principes  d Economie,  politique , page  i35.  Godwin,  De  la  Justice  politique,  Liv,  VIII,  ch.  3.
+nomie politique  , chap.  ai.  Mirabeau,  jtmi  des  Hommes,
+Tomel,  page  4o.  Raynal,  Histoire  de  t Établissement , etc. jiv.  XI , §.  a3.  Chastellux , De  la  Félicité  publique.  Tome  II ,. page  ao5.  Necker,  Administration  des  Financés  de  France, chap.  9,  et  ses  Notes  sur  t Éloge  de  Colbert.  Condorcet,  Notes sur  Voltaire,  édition  de  Kell , Tome  XLV,  page  60.  Smith  , Richesse  des  Nations,  Liv.  I,  chap.  8 et  1 1.  Garnier  , Abrégé élémentaire.  Partie  I , chap.  3 , et  dans  la  préface  de  sa  traduction de  Smith.  Canard,  Principes  d Economie,  politique , page  i35.  Godwin,  De  la  Justice  politique,  Liv,  VIII,  ch.  3.
 Clavière , De  la  France  et  des  Etats-Unis , 2'  édit.  pag.  60 et  3i  5.  Browne-Dignan  , JEssai  sur  les  principes  de  V Économie publique , page  97.  Londres,  1776.  Beccaria,  Eléments di  Economia  pubblica.  Parle  prima  , cap,  2 et  3,  Goraiii , Recherches  sur  la  Science  du  Gouvernement , Tome  II,  dj.  7.
 
 Voyez  surtout  X'F^sai  sur  la  Population  de  Malthus  , ouvrage rempli  de  recherches  et  de  raisonncmeiis  judicieux  ,
@@ -2214,7 +2274,9 @@ On  repète  tous  les  jours  que  le  Nouveau-Monde  a epeuple  lEspagne  : ce
 
 ^ Ce  qui  encourage  véritablement  la  population c est  une  industrie  active  qui  donne  beaucoup  de  pro’ duits.  Elle  pullule  dans  tous  les  cantons  industrieux  • et  quand  un  sol  vierge  conspire  avec  l’activité  d’une’ nation  entière  qui  n’admet  point  de  désœuvrés,  ses progrès  sont  étonnans,  comme  aux  États-Unis’  où elle  double  tous  les  vingt  ans.  *
 
-Par  la  même  raison,  les  fléaux  passagers  qui  détruisent beaucoup  d hommes  sans  attaquer  les  sources  de la  reproduction,  sont  plus  affligeans  pour  l’humanité que  funestes  a la  population.  Elle  remonte  en  trèspeu  de  temps  au  point  où  la  retient  la  quotité  des productions  annuelles.  Des  calculs  très-curieux  de Messance  prouvent  qu’après  les  ravages  causés  par  la fameuse  peste  de  Marseille  en  17.0,  les  mariages urent  en  Provence  plus  féconds  qu’auparavant.  L’abbé Expilly  a trouvé  les  mêmes  résultats.  Le  même  effet avait  eu  heu  en  Prusse  après  la  peste  de  1710.  Quoique ce  fléau  eût  moissonné  le  tiers  de  la  population on  voit  par  les  Tables  de  Sussmilch  (a)  que  le  nombre’
+Par  la  même  raison,  les  fléaux  passagers  qui  détruisent beaucoup  d hommes  sans  attaquer  les  sources  de la  reproduction,  sont  plus  affligeans  pour  l’humanité que  funestes  a la  population.  Elle  remonte  en  trèspeu  de  temps  au  point  où  la  retient  la  quotité  des productions  annuelles.  Des  calculs  très-curieux  de
+Messance  prouvent  qu’après  les  ravages  causés  par  la fameuse  peste  de  Marseille  en  17.0,  les  mariages urent  en  Provence  plus  féconds  qu’auparavant.  L’abbé
+Expilly  a trouvé  les  mêmes  résultats.  Le  même  effet avait  eu  heu  en  Prusse  après  la  peste  de  1710.  Quoique ce  fléau  eût  moissonné  le  tiers  de  la  population on  voit  par  les  Tables  de  Sussmilch  (a)  que  le  nombre’
 
 (i)  Usunz  remarquait  que  les  provinces  d’Espagne  oui envoyaient  le  plus  de  monde  aux  Indes,  étaient  les  plus peuplées.  ^
 
@@ -2284,7 +2346,8 @@ Si  les  habitaus  d’un' pays  s’élèvent  naturellement
 
 JIE  LA  BISXRIBIITION  DES  RICHF^ES.  1G7
 
-au  nombre  que  le  pays  peut  eiitieteuir,  que  clevien-' ncnt-ils  daus  les  années  de  disette  ?
+au  nombre  que  le  pays  peut  eiitieteuir,  que  clevien-
+' ncnt-ils  daus  les  années  de  disette  ?
 
 Steuart  répond  ( i ) :
 
@@ -2302,7 +2365,8 @@ Dkji:;  - " .
 jG8  ' LIVRE  II,  CUAPITHE  11.
 saire  : ils  meurent  par  milliers.  Tous  les  rapports  attestent que  les  famines,  par  cette  raison,  sont  trèsfrequentes  et  très-meurtrières  à la  Chine  et  dans  plusieurs contrées  de  ITnde.
 
-Le  commerce,  et  surtout  le  commerce  maritime, facilitant  les  e'changes,et  même  les  échanges  lointains, permet  de.se  procurer  des  denrées  alimentaires  en retour  de  beaucoup  d’autres  produits  ; mais  lorsqu’on dépend  trop  de  cette  ressource , on  est  .exposé  à tous les  accidens  naturels  et  politiques  qui  peuvent  rompre ou  seulement  suspendre  les  relations  qu’on  entretient avec  l’étranger.  Dès-lors  on  cherche  à conserver  cos relations,  soit  clandestinement,  soit  à force  ouverte; on  écarte  la  concurrence  par  toutes  sortes  de  voies,  imême  les  plus  illégitimes;  on  impose  à une  province, à un  allié  faible,  l’obligation  d’acheter,  comme  on Imposerait  un  tribut;  on  fait  une  guerre  pour  une branche  de  commerce  : c’est  une  position  nécessaire-  !• ment  précaire.
+Le  commerce,  et  surtout  le  commerce  maritime, facilitant  les  e'changes,et  même  les  échanges  lointains, permet  de.se  procurer  des  denrées  alimentaires  en retour  de  beaucoup  d’autres  produits  ; mais  lorsqu’on dépend  trop  de  cette  ressource , on  est  .exposé  à tous les  accidens  naturels  et  politiques  qui  peuvent  rompre ou  seulement  suspendre  les  relations  qu’on  entretient avec  l’étranger.  Dès-lors  on  cherche  à conserver  cos relations,  soit  clandestinement,  soit  à force  ouverte; on  écarte  la  concurrence  par  toutes  sortes  de  voies,  imême  les  plus  illégitimes;  on  impose  à une  province, à un  allié  faible,  l’obligation  d’acheter,  comme  on
+Imposerait  un  tribut;  on  fait  une  guerre  pour  une branche  de  commerce  : c’est  une  position  nécessaire-  !• ment  précaire.
 
 Les  produits  de  l’Angleterre  en  denrées  alimentaires ont  incontestablement  beaucoup  augmenté  vers  la  fin du  1 8*  siècle , mais  ses  produits  en  denrées  propres au  vêtement  et  à l’ameublement , ont  probablement augmenté  dans  une  proportion  plus  rapide  encore  ; il en  est  résulté  cette  masse  énorme  de  production  qui permet  à ce  peuple  de  se  multiplier  au-delà  du  nombre que  le  sol  peut  nourrir  (i),  et  de  supporter , sans  en
 
@@ -2349,7 +2413,8 @@ En  second  lieu , la  consommation  se  fait  mal , et d’une  manière  peu  
 le  bien-être.  J’en  citerai  pour  exemple  le  calorique qui  est  une  denrée  précieuse  dans  les  cantons  ôù  le bois  et  la  houille  ne  sont  pas  abondans.  Il  s’en  perd cependant  une  prodigieuse  quantité  dans  les  chaumières des  paysans,  où  l’on  n'a  souvent  du  jour  qu’en laissant  la  porte  ouverte,  et  où  l’on  reçoit,  pendant qu'on  se  chauITe , la  pluie  par  le  tuyau  de  la  cheminée.
 Les  mauvaises  boissons,  les  mauvais  alimens,  les plaisirs  du  cabaret  nuisent  aux  consommations  mieux entenllucs.
 
-Enfin  les  bourgs  et  les  villes  seraient  plus  nombreux , et  auraient  un  air  de  plus  d’aisance , si  leurs habitans  étaient  généralement  plus  actifs , plus  in-'dustrieux.  Ils  vivent  trop  souvent , dans  l’oisiveté , do produit  net  d’un  petit  fonds  de  terre  , oü  dans  l’exercice de  quelque  inutile  emploi,  d’un  petit  honoraire levé  aux  dépens  du  pays.  Un  bourgeois  qui  a mille ou  deux  mille  francs  à dépenser  par  an  , végète  avec ce  revenu , qu’il  pourrait  doubler,  tripler,  s’il  y joignait un  travail  industriel.  Ceux  mêmes  qui  ont  une occupation  industrielle , ne  lui  donnent  pas  toute  l’extension dont  elle  serait  susceptible  , en  y mettant  pluR d’activité  et  plus  de  connaissances.  L’esprit  inquisitif, l’esprit  d’amélioration  y est  trop  rare  ; peut-être  au reste , parce  qu’on  y est  découragé  par  le  spectacle  de plusieurs  tentatives  infructueuses  ; et  elles  ont  été  infructueuses, parce  qu’elles  ont  été  entreptis^  avec trop  peu  de  jugement,  de  persévérance  ou  d’économie.
+Enfin  les  bourgs  et  les  villes  seraient  plus  nombreux , et  auraient  un  air  de  plus  d’aisance , si  leurs habitans  étaient  généralement  plus  actifs , plus  in-
+'dustrieux.  Ils  vivent  trop  souvent , dans  l’oisiveté , do produit  net  d’un  petit  fonds  de  terre  , oü  dans  l’exercice de  quelque  inutile  emploi,  d’un  petit  honoraire levé  aux  dépens  du  pays.  Un  bourgeois  qui  a mille ou  deux  mille  francs  à dépenser  par  an  , végète  avec ce  revenu , qu’il  pourrait  doubler,  tripler,  s’il  y joignait un  travail  industriel.  Ceux  mêmes  qui  ont  une occupation  industrielle , ne  lui  donnent  pas  toute  l’extension dont  elle  serait  susceptible  , en  y mettant  pluR d’activité  et  plus  de  connaissances.  L’esprit  inquisitif, l’esprit  d’amélioration  y est  trop  rare  ; peut-être  au reste , parce  qu’on  y est  découragé  par  le  spectacle  de plusieurs  tentatives  infructueuses  ; et  elles  ont  été  infructueuses, parce  qu’elles  ont  été  entreptis^  avec trop  peu  de  jugement,  de  persévérance  ou  d’économie.
 
 Digitized  by
 
@@ -2365,7 +2430,8 @@ f
 
 Comment  la  nature  de  la  production  influe  sur  la distribution  des  habitons.
 
-Pour  cultiver  la  terre,  il  faut  que  les  hommes  soient ' répandus  sur  toute  la  surface  du  sol  ; pour  cultiver les  arts  industriels  et  le  commerce,  il  leur  convient de  se  réunir  aux  lieux  où  l’on  peut  les  exercer  avec plus  d’avantage , c’est-à-dire, aux  lieux  qui  admettent
+Pour  cultiver  la  terre,  il  faut  que  les  hommes  soient
+' répandus  sur  toute  la  surface  du  sol  ; pour  cultiver les  arts  industriels  et  le  commerce,  il  leur  convient de  se  réunir  aux  lieux  où  l’on  peut  les  exercer  avec plus  d’avantage , c’est-à-dire, aux  lieux  qui  admettent
 
 Digitized  by  Googte
 
@@ -2410,7 +2476,8 @@ Depuis  l'invasion  des  barbares  dans  l’empire  ro-? main  jusqu’au  ly®
 
 rait  au-delà  de  6o  millions',  si  les  productions  de  son  industrie égalaient  celles  de  la  Grande-Bretagne.  v - - '
 
-Les  voyageurs  remarquent  que  les  grandes  routes , en France,  ne  sont  pas  aussi  fréquentées  que  l’on  devrait  l’attendre d’un  pays  si  favorisé  de  la  nature.  Cela  tient  évidemment au  petit  nombre  et  au  peu  d’étendue  de  ses  villes.  Ce sont  les  communications  de  ville  à ville  qui  peuplent  les grandes  routes , et  non  les  habitans  des  campagnes , qui  ne circulent  guère  que  de  leurs  chaumières  à leurs  champs.
+Les  voyageurs  remarquent  que  les  grandes  routes , en
+France,  ne  sont  pas  aussi  fréquentées  que  l’on  devrait  l’attendre d’un  pays  si  favorisé  de  la  nature.  Cela  tient  évidemment au  petit  nombre  et  au  peu  d’étendue  de  ses  villes.  Ce sont  les  communications  de  ville  à ville  qui  peuplent  les grandes  routes , et  non  les  habitans  des  campagnes , qui  ne circulent  guère  que  de  leurs  chaumières  à leurs  champs.
 
 DigilizfJ  by
 
@@ -2431,7 +2498,8 @@ Digilized  by  Googic
 
 irt  circulation  des  voitures  , des  animaux'  et  'de' ia foule,  qui  attestent  leur  population  et  leur  opulence, actuelles.
 
-L’agricnlture  d’un  pays  ne  produit  tout  ce  qu’elle doit  produire,  que  lorsque  des  villes  multipliées  sont re'pandues  sur  toute  l’étendue  de  son  territoire.  Elles sont  nécessaires  au  déploiement  de'  la  plupart  des manufactures,  et  les  manufactures  sont  nécessaires ' pour  procurer  des  objets  d’échange  à l’agriculteur.
+L’agricnlture  d’un  pays  ne  produit  tout  ce  qu’elle doit  produire,  que  lorsque  des  villes  multipliées  sont re'pandues  sur  toute  l’étendue  de  son  territoire.  Elles sont  nécessaires  au  déploiement  de'  la  plupart  des manufactures,  et  les  manufactures  sont  nécessaires
+' pour  procurer  des  objets  d’échange  à l’agriculteur.
 Un  canton  où  l’agriculture  n’a  point  de  débouchés, ne  nourrit  que  la  moindre  partie  des  habitans  qu’il pourrait  nourrir  ; et  encore  ces  habitans  ne  jouissentils  que  d’une  existence  grossière,  dépourvue  de  tout agrément , de  toute  recherche  ; ils  ne  sont  qu’à  moitié oivilisés.  Qu’une  colonie  industrieuse  vienne  s’établir dans  ce  canton,  et  y forme  peu  à peu  une  ville  dont  les* 'habitans  égaleront  bientôt  en  nombre  les  cultivateurs -qui  l’exploitent,  cette  ville  pourra  subsister  des  produits agricoles  du  canton,  et  les  cultivateurs  s’enrichiront des  produits  industriels  de  la  viHe.  '
 
 La  ville  même  est  un  excellent  moyen  de  répandre au  loin  les  valeui-s  agricoles  de  sa  province.  Les  produits bruts  de  l’agriculture  sont  d’un  transport  difficile, les  frais^  excédant  promptement  le  prix  de  la marchandise  transportée.  Les  produits  des  manufactures sont  d’un  transport  beaucoup  moins  dispendieux; leur  travail  fixe  une  valeur  souvent  très-con-
@@ -2448,7 +2516,8 @@ RE  I.A.  DISTRIBUTION  DES  RICHESSES.  I79
 
 poids  léger.  Par  le  moyen  des  lianufactures , les  produits bruts  d'une  province  se  transforment  donc  ea produits  manufhfcturés  d’une  bien  plus  bàtite  valeur • qui  voyagent  au  loin , et  envoient  en  retour  les  pToduits  que  réclament  les  besoins  de  là  province  ( i ).
 
-Il  ne  manque  à plusieurs  de  nos  provinces  de France,  maintenant  très-misérables,  que  des  villes pour  être  bien  cultivées.
+Il  ne  manque  à plusieurs  de  nos  provinces  de
+France,  maintenant  très-misérables,  que  des  villes pour  être  bien  cultivées.
 
 Ces  provinces  resteraient  éternellement  misérables et  dépeuplées,  si  l’on  suivait  le  système  des  économistes qui' voulaient  qu’on  fît  faire  au-dehors  les  objets de  fabrique,  et  qu’on  payât  les  marchandises  manufacturées avec  les  produits  bruts  de  l’agriculture.
 
@@ -2755,9 +2824,11 @@ UOO  LIVRE  III  , CHAPITRE  3.  <
 
 l’imlustrie,  des  capitaux  et  des  terres,  est  une  e'paTgne aussi  reelle  qu'une  épargne  faite  sur  i’empioi  de  la matière  première.  On  épargne  sur  les  services  productifs de  l’industrie , des  capitaux  et  des  terres,  soit en  tirant  plus  de  service  des  mêmes  moyens  de  production , soit  en  absorbant  moins  de  moyens  de  production pour  obtenir  les  mêmes  produits.
 
-Toutes  ocs  épargnes,  au  bout  de  peu  de  temps, tournent  en  général  au  profit  de  la  société  ; elles  drminuent  les  frais  de  production;  et  la  concurrence  des producteurs  fait  ensuite  baisser,  aii  niveau  de  ces  frais , le  prix  des  produits  à mesure  que  les  économies  deviennent plus  connues  , et  d’un  usage  plus  générât Mais  aussi,  et  par  cette  raison  même,  ceux  qui  ne savent  pas  user  aussi  économiquement  que  les  autres^ des  moyens  de  production  , perdent  où  les  autres gagnent.  Que  de  manufacturiers  se  sont  ruinés , parce qu’ils  ne  savaient  travailler  qu’à  grands  fias  dans  des bâtimens  fastueux , et  avec  des  outils  trop  multipliés ou  trop  chers , et  par  conséquent  avec  des  capitaux trop  considérables  ! '
+Toutes  ocs  épargnes,  au  bout  de  peu  de  temps, tournent  en  général  au  profit  de  la  société  ; elles  drminuent  les  frais  de  production;  et  la  concurrence  des producteurs  fait  ensuite  baisser,  aii  niveau  de  ces  frais , le  prix  des  produits  à mesure  que  les  économies  deviennent plus  connues  , et  d’un  usage  plus  générât
+Mais  aussi,  et  par  cette  raison  même,  ceux  qui  ne savent  pas  user  aussi  économiquement  que  les  autres^ des  moyens  de  production  , perdent  où  les  autres gagnent.  Que  de  manufacturiers  se  sont  ruinés , parce qu’ils  ne  savaient  travailler  qu’à  grands  fias  dans  des bâtimens  fastueux , et  avec  des  outils  trop  multipliés ou  trop  chers , et  par  conséquent  avec  des  capitaux trop  considérables  ! '
 
-Heureusement  que  l’intérêt  personnel  esti,  dans  la ' plupart  des  cas,  le  premier  et  le  plus  vivement  affecté de  ces  pertes.  C’est  ainsi  que  la  douleur  avertit  not membres  des  lésions  dont  il  faut  qu’ils  se  garantissent.
+Heureusement  que  l’intérêt  personnel  esti,  dans  la
+' plupart  des  cas,  le  premier  et  le  plus  vivement  affecté de  ces  pertes.  C’est  ainsi  que  la  douleur  avertit  not membres  des  lésions  dont  il  faut  qu’ils  se  garantissent.
 Si  le  producteur  maladroit  n’était  pas  le  premier  puni des  pertes  dont  il  est  l’auteur,  nous  verrions  bien  plus souvent  encore  risquer  de  fausses  spéculations:  Uà mauvais  spéculateur  est  aussi  fatal  à la  prospérité.gé-
 
 lillZf
@@ -2840,7 +2911,8 @@ ao6  tlVRE  HI  , CttAPltRE
 
 Ration , les  établissemens  publics  auront  peu  dé  iàste et  beaucoup  d’utilitc?;  les  indigens  n’y  verront  paS des  hôpitaux  somptueux,  mais  ils  y trouveront  des secours  âssür^s  ; les  roules  ne  seront  pas  deux  fois trop  larges,  mais  les  auberges  seront  bien  ^einiés  i les  villes  n’offriront  peut-être  pas  dé  si  beàui  ‘palais , mais  on'  y marchérk  en  sûreté  sur  des'  trottoirs. ■ ' • .
 
-Le  luxe  d’ostentation  ne  procure  qü'uhe'sntisfactloh creuse;  le  luxe  de  commodité,  si  je  peux  m‘ciprimér’ ainsi , procure  une  satisfaction  réelle.  Ce  démrer  'est moins  cher , et  par  conséquent  il  eonsothilie  VhoinsL L’autre  ne  connaît  point  de'  bornes  ; il  s’aedroît  cliez un  particulier  sans  autre  motif,  sinon  qu’il  s’accroît chez  tan  autre;  il  peut  aller  ainsi  progressivement  a l’infini.  « L’orgueil , a dit  Franklin , est  Uti’méndaant » qui  crie  aussi  haut  que  Vé  besoin , mai's  qui  est  infî-
+Le  luxe  d’ostentation  ne  procure  qü'uhe'sntisfactloh creuse;  le  luxe  de  commodité,  si  je  peux  m‘ciprimér’ ainsi , procure  une  satisfaction  réelle.  Ce  démrer  'est moins  cher , et  par  conséquent  il  eonsothilie  VhoinsL
+L’autre  ne  connaît  point  de'  bornes  ; il  s’aedroît  cliez un  particulier  sans  autre  motif,  sinon  qu’il  s’accroît chez  tan  autre;  il  peut  aller  ainsi  progressivement  a l’infini.  « L’orgueil , a dit  Franklin , est  Uti’méndaant » qui  crie  aussi  haut  que  Vé  besoin , mai's  qui  est  infî-
 3)  niment  plus  insatiable  ».  * ' '
 
 Satisfaction  pour  satisfaction , la  soCiéttT  considérée en  masse  trouve  mieuk  son  compte  à celle  qui^pourvoil  à des  besoins  réels  , qu’à  celle  qui  contente  des besoins  factices.  Que  lés  besoins  d’un  riche  fassent produire  et  consommer  des  parfums  exquis’,*  et  què les  besoins  d*un  pauvre  fassent  produire  ' un  Habit chaud  dans  une'saisoh  rigoureuse':  dans  l’un  et  l’autre' cas,  les  richesses  sociales  sont  diminuées  de  la  v’aleùr de  l’une  ou  de  l’auti’e  de  ces  consommations  qu’on peut  supposer  égales  ; mais  dans  le  premier  cas  , la société  aura  obtenu  en  échange  un  plaisir  futile  ,
@@ -2927,7 +2999,8 @@ CHAPITRE  V.
 
 Des  Consommations  privées  y de  leurs  motifs et  de  leurs  résultats.  *
 
-Les  .consommations  privées,  par  opposition  aux  con-' sommations  publiques , sont  celles  qui  se  font  pour satisfaire  aux  besoins  des  particuliers  et  des  familles.
+Les  .consommations  privées,  par  opposition  aux  con-
+' sommations  publiques , sont  celles  qui  se  font  pour satisfaire  aux  besoins  des  particuliers  et  des  familles.
 Ces  besoins  ont  principalement  rapport  à leur  nourriture, à leur  vêtement,  à leur  logement,  à leurs plaisirs.  Les  revenus  de  chacun  , .soit  qu’ils  viennent de  ses  talens  industriels,  ou  de  ses  capitaux  , ou  de ses  terres , pourvaient  aux  diverses  consommations qu’exige  la  satisfaction  de  ces  besoins.  La  famille  accroît ses  richesses,  ou  les  perd,  ou  reste  stationnaire  , suivant  que  ses  consommations  restent  en  arrière  de ses  revenus,  ou  les  surpassent,  ou  les  égalent.  La somme  de  toutes  les  consommations  privées,  jointe  à celles  que  fait  le  gouvernement  pour  le  service  de
 * l’e'tat , forme  la  consommation  générale  de  la  nation.
 
@@ -2946,7 +3019,8 @@ Les  consommations  des  particuliers  sont  perpétuel* lement  en  rapport  av
 
 lions  differentes,  ce  sont  tantôt  les  unes,  tantôt* autres  qui  prédominent  et  qui  dirigent  les  hommes^' dans  l’usage  qu’ils  font  des  richesses.  La  ligne  ti-ac^e'^ par  la  sagesse  est  ici,  comme  dans  tout  le  reste  j l4  * plus  difficile  à suivre.  Leur  faiblesse  dévie  tantôt  d’un  { côté,  tantôt  d’un  autre,  et  manque  rarement  de  tom*^^ ber  dans  les  excès  (r).  ■ • v-i,;  *
 
-Relativement  à la  consommation , les  excès  sont prodigalité  et  l’avarice.  L’une  et  l’autre  se  privent  dés’ avantages  que  procurent  les  richesses  :ria  prodigalité  ■ en  épuisant  ses  moyens,  l’avarice  en  se  défendant/* d’y  toucher.  La  prodigalité  est  plus  aimable  et  s’alKe  ^ à plusieurs  qualités  sociales.  Elle  obtient  grâce  plus aisément,  parce  qu’elle  invite  à>partager  ses  plaisrt’S^'^*^ toutefois  elle  est , plus  que  l’avarice , fatale  à la  société  t elle  dissipe , elle  ôte  à l’industrie  les  capitaux  qm  îti‘r maintiennent:  en  détruisant  un  des  gratids  agens'de la  production  , elle  tue  l’autre.  Ceux  qui  disent  qoé l’argent  n’est  bon  qu’à  être  dépensé , et  que  les  prd4’^ duits  sont  faits  pour  être  consommés,  se . trompent beaucoup, s’ils, entendent  seulement  la  dépense consommation  consacrées  à nous  procurer  dés  plaisirSJ L’argent  est  bon  encore  à être  occupé  reproductivèî"^ ment  : il  ne  l’est  jamais  sans  qu’il  en  résulte  un  trèsa,^»''- grand  bien;  et  toutes  les  fois  qu’un  fonds  placé
+Relativement  à la  consommation , les  excès  sont prodigalité  et  l’avarice.  L’une  et  l’autre  se  privent  dés’ avantages  que  procurent  les  richesses  :ria  prodigalité  ■ en  épuisant  ses  moyens,  l’avarice  en  se  défendant/* d’y  toucher.  La  prodigalité  est  plus  aimable  et  s’alKe  ^ à plusieurs  qualités  sociales.  Elle  obtient  grâce  plus aisément,  parce  qu’elle  invite  à>partager  ses  plaisrt’S^'^*^ toutefois  elle  est , plus  que  l’avarice , fatale  à la  société  t elle  dissipe , elle  ôte  à l’industrie  les  capitaux  qm  îti‘r maintiennent:  en  détruisant  un  des  gratids  agens'de la  production  , elle  tue  l’autre.  Ceux  qui  disent  qoé l’argent  n’est  bon  qu’à  être  dépensé , et  que  les  prd4’^ duits  sont  faits  pour  être  consommés,  se . trompent beaucoup, s’ils, entendent  seulement  la  dépense consommation  consacrées  à nous  procurer  dés  plaisirSJ
+L’argent  est  bon  encore  à être  occupé  reproductivèî"^ ment  : il  ne  l’est  jamais  sans  qu’il  en  résulte  un  trèsa,^»''- grand  bien;  et  toutes  les  fois  qu’un  fonds  placé
 
 - , f I ) Si  les  femmes  sont  plus  sujettes  à donner  dans  les  excès ,
 'si  elles  sont  plus  fréquemment  prodigues  on  avares i c’est qu’elles  sont  plus  faibles.  ‘ ^
@@ -3032,7 +3106,8 @@ Sous  ce  point  de  vue,  le  luxe  a principalement pour  but  d’exciter  l�
 
 DK  Li  CONSOMMATION  DKS  RICHFSSES.  335
 
-Quoique  ce  que  nous  entendons  par  luxe  ait  principalement l’ostentation  pour  motif,  néanmoins  les recherches  d’une  sensualité  extrême  peuvent  lui  être assimilées  ; elles  ne  peuvent  pas  se  mieux  justifier,  et l’effet  en  est  exactement  le  même  ; c’est  une  consommation considérable  , propre  à satisfaire  de  grands besoins , et  consacréè  à de  vaines  jouissances.  Mais  je ne  saurais  nommer  objet  de  luxe  ce  qu’un  homme éclaire  et  sage,  habitant  d’un  pays  policé,  désirerait pour  sa  table , s’il  n’avait  aucun  convive , pour  sa  maison et  son  vêtement , s’il  n’était  forcé  à.aucune  représentation. C’est  un  agrément,  c’est  une  commodité bien  entendue  «t  convenable  à sa  fortune;  mais  ce 'ii’est  pas  du  luxe.  i
+Quoique  ce  que  nous  entendons  par  luxe  ait  principalement l’ostentation  pour  motif,  néanmoins  les recherches  d’une  sensualité  extrême  peuvent  lui  être assimilées  ; elles  ne  peuvent  pas  se  mieux  justifier,  et l’effet  en  est  exactement  le  même  ; c’est  une  consommation considérable  , propre  à satisfaire  de  grands besoins , et  consacréè  à de  vaines  jouissances.  Mais  je ne  saurais  nommer  objet  de  luxe  ce  qu’un  homme éclaire  et  sage,  habitant  d’un  pays  policé,  désirerait pour  sa  table , s’il  n’avait  aucun  convive , pour  sa  maison et  son  vêtement , s’il  n’était  forcé  à.aucune  représentation. C’est  un  agrément,  c’est  une  commodité bien  entendue  «t  convenable  à sa  fortune;  mais  ce
+'ii’est  pas  du  luxe.  i
 
 > L'idée  du  luxe  ainsi  déterminée , on  peut  dès  à pré-
 sent découvrir  quels  sont  ses  effets  sur  l’économie des  nations.
@@ -3062,7 +3137,8 @@ Dans  quelle  erreur  ne  sont  donc  pas  tombés  ceux ^ qui,  voyant  en  gro
 
 la  consommation  (car  il  faut  bien  que  ce  qui  se  consomme ait  été  produit) , ont  pris  l’effet  pour  la  cause , ont  posé  en  principe  que  consommer  fesait  produire, que  l’épargne  était  directement  contraire  k la  prospérité publique  f et  que  le  plus  utile  citoyen  était  celui qui  dépensait  le  plus!
 
-Les  partisans  de  deux  systèmes  opposés , celui  des Économistes  et  celui  du  commerce  exclusif  ou  de  la balance  du  commerce , ont  fait  de  cette  maxime  un
+Les  partisans  de  deux  systèmes  opposés , celui  des
+Économistes  et  celui  du  commerce  exclusif  ou  de  la balance  du  commerce , ont  fait  de  cette  maxime  un
 * article  fondamental  de  leur  foi.  Les  manufacturiers ,
 
 ' les  marchands , qui  n'ont  en  vue  que  la  vente  actuelle
@@ -3095,7 +3171,8 @@ Plus  les  sciences  se  répandent , plus  les  littérateurs  sont  obligés d
 
 .De  gens. qui  ne  dépensent  rien:  ...
 
-^ Je  ne  sais  d'homme  uéeessatre Qae  celui  dont  le  luxe  épand  heanconp  de  hien.
+^ Je  ne  sais  d'homme  uéeessatre
+Qae  celui  dont  le  luxe  épand  heanconp  de  hien.
 
 ■'*  La  Va-xtuat-  r Apantttge  ^ la'Science.
 
@@ -3147,8 +3224,10 @@ Les  personnes  qui , par  un  grand  pouvoir  ou  de grands  talens , cherchent
 
 taux  ne  peuvent  s’accroître  (jue  par  l’épargne , eï quelle  épargne  pent*on  attendre  de  ceux  qui  ne  sont excités  à produire  que  par  l’envie  de  jouir?
 
-D’ailleurs , quand  l’amour  du  faste  inspire  le  désir de  gagner,  les  ressources  lentes  et  bornées  de  la  production véritable  sufiiscnt-elles  à l'avidité  de  ses  besoins ? Ne  coinpte-t-il  pas  plutôt  sur  les  profits  rapides et  honteux  de  l’intrigue , industrie  ruineuse  poulies nations,  en  ce  qu’elle  ne  prodnit  pas,  mais  seulement entre  en  partage  des  produits  des  autres?  Dès lors  le  fripon  développe  toutes  les  ressources  de  son méprisable  génie  ; le  chicaneur  spécule  sur  l’obscurité des  lois;  I bomme  en  pouvoir  vend  à la  sottise  et  à l’improbité  la  protection  qu’il  doit  gratuitement  au mérite  et  au  bon  droit.  J’ai  vu  dans  un  souper,  dit Pline , Pauliua  couverte  d'un  tissu  de  perles  et  d’émeraudes qui  valait  quarante  millions  de  sesterces;  ce qu’elle  pouvait  prouver,  disait-elle,  par  ses  registres.
-Elle  le  devait  aux  rapines  de  ses  ancêtres  : c’était , ajoute  l’auteur  romain,  pour  que  sa  petite-fille  parût dans  un  festin  chargée  de  pierreries,  que  Lollius  con-, sentit  à répandre  la  désolation  dans  plusieurs  provinces, 'a  être  diffamé  dans  tout  l’Orient,  à perdre Vamitié  du  fils  d’Auguste , et  finalement  à mourir  par le  poison.
+D’ailleurs , quand  l’amour  du  faste  inspire  le  désir de  gagner,  les  ressources  lentes  et  bornées  de  la  production véritable  sufiiscnt-elles  à l'avidité  de  ses  besoins ? Ne  coinpte-t-il  pas  plutôt  sur  les  profits  rapides et  honteux  de  l’intrigue , industrie  ruineuse  poulies nations,  en  ce  qu’elle  ne  prodnit  pas,  mais  seulement entre  en  partage  des  produits  des  autres?  Dès lors  le  fripon  développe  toutes  les  ressources  de  son méprisable  génie  ; le  chicaneur  spécule  sur  l’obscurité des  lois;  I bomme  en  pouvoir  vend  à la  sottise  et  à l’improbité  la  protection  qu’il  doit  gratuitement  au mérite  et  au  bon  droit.  J’ai  vu  dans  un  souper,  dit
+Pline , Pauliua  couverte  d'un  tissu  de  perles  et  d’émeraudes qui  valait  quarante  millions  de  sesterces;  ce qu’elle  pouvait  prouver,  disait-elle,  par  ses  registres.
+Elle  le  devait  aux  rapines  de  ses  ancêtres  : c’était , ajoute  l’auteur  romain,  pour  que  sa  petite-fille  parût dans  un  festin  chargée  de  pierreries,  que  Lollius  con-, sentit  à répandre  la  désolation  dans  plusieurs  provinces, 'a  être  diffamé  dans  tout  l’Orient,  à perdre
+Vamitié  du  fils  d’Auguste , et  finalement  à mourir  par le  poison.
 
 Telle  est  l’industrie  qu’inspire  le  goût  du  faste.
 
@@ -3296,7 +3375,8 @@ Digitized  by  Coogle
 
 T>E  L.V  CONSOMMATION  DES  RICHESSES.  345
 
-Les  saines  idées  d’économie  étaient  encore  tellement étrangères  aux  meilleures  têtes,  même  dans  le XVIII'  siècle  , que  le  roi  do  Prusse,  Frédéric  II, homme  si  avide  de  la  vérité,  si  capable  de  la  sentir, si  digne  de  la  protéger , écrivait  à Dalembert  pour justifier  ses  guerres  ; « Mes  nombreuses  armées  font » circuler  les  espèces  et  répandent  dans  les  provinces, » avec  une  distribution  égale,  les  subsides  que  les » peuples  fournissent  au  gouvernement  ».  Non,  encore une  fois  les  subsides  fournis,  au  gouvernement par  les  provinces,  n’y  retournent  pas.  Soit  que  les subsides  soient  payés  en  argent  ou  en  nati^L  ils  sont changés  en  munitions  de  guerre  ou  de  bouclm,  o^sous cette  forme , consommés , détruits  , par  des  gens  qui ne  les  remplacent  pas,  parce  qu’ils  ne  produisent  aucune valeur  (i).'Il  fut  heureux  pour  la  Prusse  que  les
+Les  saines  idées  d’économie  étaient  encore  tellement étrangères  aux  meilleures  têtes,  même  dans  le
+XVIII'  siècle  , que  le  roi  do  Prusse,  Frédéric  II, homme  si  avide  de  la  vérité,  si  capable  de  la  sentir, si  digne  de  la  protéger , écrivait  à Dalembert  pour justifier  ses  guerres  ; « Mes  nombreuses  armées  font » circuler  les  espèces  et  répandent  dans  les  provinces, » avec  une  distribution  égale,  les  subsides  que  les » peuples  fournissent  au  gouvernement  ».  Non,  encore une  fois  les  subsides  fournis,  au  gouvernement par  les  provinces,  n’y  retournent  pas.  Soit  que  les subsides  soient  payés  en  argent  ou  en  nati^L  ils  sont changés  en  munitions  de  guerre  ou  de  bouclm,  o^sous cette  forme , consommés , détruits  , par  des  gens  qui ne  les  remplacent  pas,  parce  qu’ils  ne  produisent  aucune valeur  (i).'Il  fut  heureux  pour  la  Prusse  que  les
 
 de  ses  biens  nationaux , parce  qu’ils  avaieiU  passé  tous  entre les  mains  des  Français  ; mais  les  capitaux  payés  à l’état  pour le  prix  de  cette  acquisition  sont  sortis  des  mains  des  acquéreurs : où  sont- ils  maintenant  ? Ils  sont  consommés  , ils  sont perdus.
 
@@ -3369,7 +3449,9 @@ Le  prince  Eugène , cpi’on  aurait  tort  de  ne  considérer que  comme  un
 
 Le  grand  duc  de  Toscane  Léopold  a montré,  vers la  fin  du  1 siècle , ce  que  peut  un  prince , même  dans un  état  borné,  lorsqu’il  introduit  dans  l'administra* tion  la  sévère  économie  des  particuliers.  Il  avait  en peu  d'années  rendu  la  Toscane  an  des  pays  les  plus prospères  de  l’Europe.
 
-Les  ministr'^s  qui  ont  gouverné  les  finances  de France  avec  le  plus  de  succès,  Suger , abbé  de  Saint-Denis  , le  cardinal  d’Amboise , Sully , Colbert , Necker, ont  tous  été  guidés  par  le  métne  principe.  Tous  ont trouvé  dans  l’économie  exacte  d’un  simple  particulier les  moyens  de  soutenir  de  grandes  résolutions.  L’abbé de  Saint-Denis  subvint  aux  frais  de  la  seconde  croisade (entreprise  que  je  suis  loin  d’approuver,  mais  qui exigeait  de  puissantes  ressources);  d’Amboise  prépara là  conquête  du  Milanais  par  Louis  Xll;  Sully  l’abaissement de  la  maison  d’Autriche  ; Colbert  les  succès brillans  de  Louis  XIV  ; Necker  a fourni  les  moyens  de
+Les  ministr'^s  qui  ont  gouverné  les  finances  de
+France  avec  le  plus  de  succès,  Suger , abbé  de  Saint-
+Denis  , le  cardinal  d’Amboise , Sully , Colbert , Necker, ont  tous  été  guidés  par  le  métne  principe.  Tous  ont trouvé  dans  l’économie  exacte  d’un  simple  particulier les  moyens  de  soutenir  de  grandes  résolutions.  L’abbé de  Saint-Denis  subvint  aux  frais  de  la  seconde  croisade (entreprise  que  je  suis  loin  d’approuver,  mais  qui exigeait  de  puissantes  ressources);  d’Amboise  prépara là  conquête  du  Milanais  par  Louis  Xll;  Sully  l’abaissement de  la  maison  d’Autriche  ; Colbert  les  succès brillans  de  Louis  XIV  ; Necker  a fourni  les  moyens  de
 
 (i)  f'ojrez  ses  Mémoires,  page  187.  On  les  lui  a contestés, comme  on  a contesté  au  cardinal  de  Richelieu  son  Testament politique.  Si  ces  hommes  n’aTaienl  pas  fait  ces  écrits , qui  aufait  pu  les  faire  ? des  homtnes  aussi  capables  qu’eux  ; supposition encore  plus  invraisemblable.
 
@@ -3427,7 +3509,8 @@ a56  LIVRE  III,  C1IA.PITHE  6.
 
 Les  services  personnels  sont  ceux  de  tous  les  fonctionnaires publics  civils,  judiciaires,  militaires,  religieux. Les  services  rendus  par  les  choses , sont  ceux des  fonds  de  terre  ou  des  capitaux.  I^a  navigation  des rivières  et  des  mers,  l’usage  des  routes,  des  terrains communaux,  sont  des  services  rendus  par  des  fonds de  terre  qui  sont  une  proprie'té  du  public,  ou  dont  il  a seulement  la  jouissance.  Lorsqu’il  s’y  trouve  des  valeurs capitales  ajoutées,  comme  des  édifices,  des ponts , des  ports , des  chaussées , des  digues , des  canaux , alors  le  public  consomme , outre  le  service  ou la  rente  du  fonds,  le  service  ou  l’intérêt  d’un  capital.
 
-Quelquefois  le  public  possède  des  établissemens industriels  productifs,  comme  en  France  la  manufacture de  porcelaine  de  Sèvres , celle  de  tapisseries  des Gobelins , les  salines  de  la  Lorraine  et  du  Jura , etc.
+Quelquefois  le  public  possède  des  établissemens industriels  productifs,  comme  en  France  la  manufacture de  porcelaine  de  Sèvres , celle  de  tapisseries  des
+Gobelins , les  salines  de  la  Lorraine  et  du  Jura , etc.
 Lorsque  cès  établissemens  rapportent  plus  qu’ils  ne coûtent,  ce  qui  est  fort  rare,  alors  ils  fournissent  une
 
 (i)  Cette  règle  n’est  point  générale.  Les  distributions  de
@@ -3498,7 +3581,8 @@ et  qui , sons  le  gouyernement  impérial , payait  trente  mût* francs  par 
 
 Digitized  by  Googic
 
-lir  LA  CONSOMMATION  DES  RICHESSES.  ^îGt (lecin,  ou  un  bon  agiicuUeui',  ou  un  bon  négociant; et  ces  diffe'rentes  occupationyire'sentent  des  emplois plus  ou  moins  avantageux  au  me'rite.  Si  la  carrière* de  l’administration  ne  lui  offre  qu’un  sort  chétif, une  autre  lui  pre'sentera  facilement  un  sort  meilleur qu’il  pre'ferera.
+lir  LA  CONSOMMATION  DES  RICHESSES.  ^îGt
+(lecin,  ou  un  bon  agiicuUeui',  ou  un  bon  négociant; et  ces  diffe'rentes  occupationyire'sentent  des  emplois plus  ou  moins  avantageux  au  me'rite.  Si  la  carrière* de  l’administration  ne  lui  offre  qu’un  sort  chétif, une  autre  lui  pre'sentera  facilement  un  sort  meilleur qu’il  pre'ferera.
 
 Il  en  est  de  la  probité  comme  du  talent.  Oh  n’a des  gens  intègres  qu’en  les  payant.  Rien  d’étonnant  à cela  : ils  n’ont  pas  à leur  disposition  les  commodes supplémens  "que  s’assure  l’improbité  ( i ).
 
@@ -3526,7 +3610,8 @@ Sous  l’ancien  régime , en  France , le  gouvernement, pressé  par  le  bes
 
 On  a souvent  confié  des  fonctions  civiles,  telles  que l’expédition  des  actes  de  naissance,  de  mariage  et  de décès,  à des  prêtres  qui , payés  pour  d’autres  fonctions, pouvaient  exercer  gratuitement  celle-là.  D’abord  elle n’est  pas  gratuite  si  le  prêtre  reçoit  une  rétribution sous  une  forme  quelconque  ; n’y  a-t-il  pas  ensuite quelque  imprudence  à l’autorité  civile  à confier  une pai'tie  de  ses  fonctions  à des  hommes  qui  se  disent ministres  d’une  autorité  supérieure  à la  sienne  (i)?
 
-Malgré  toutes  les  précautions  qu’on  peut  prendre , le  public  ni  le  prince  ne  peuvent  jamais  être  ni  si bien  servis,  ni  à si  bon  marché  que  les  particuliers-Les  agens  de  l’administration  ne  sauraient  être  surveillés par  leurs  supérieurs  avec  le  même  soin  que  les
+Malgré  toutes  les  précautions  qu’on  peut  prendre , le  public  ni  le  prince  ne  peuvent  jamais  être  ni  si bien  servis,  ni  à si  bon  marché  que  les  particuliers-
+Les  agens  de  l’administration  ne  sauraient  être  surveillés par  leurs  supérieurs  avec  le  même  soin  que  les
 
 (i)  A plusieurs  époques  du  siècle  dernier,  malgré  le  gouvernement , les  prêtres  molinistes  refusèrent  les  fonctions  de • leur  ministère  aux  jansénistes  , sous  prétexte  qu'il  valait mieux  obéir  à Dieu , qui  s'exprimait  par  l'orgaue  du  pape  , qu  au  roi,  {
 
@@ -3579,7 +3664,8 @@ Digitized  by  Google
 aflS  LIVRE  III,  CHAPITRE  G.
 
 tous  les  autres  arts  aux  progrès  qui  résultent  de  la division  du  travail  ; elle  met  à contribution  toutes les  connaissances  humaines.  On  ne  peut  y exceller  , soit  comme  général , soit  comme  ingénieur , soit comme  oHicier , soit  même  comme  soldat , sans  une instruction  quelquefois  fort  longue  et  sans  un  exercice constant.  Toute  nation  qui  suivrait  un  différent système  , éprouverait  le  désavantage  d’un  art  imparfait , mis  en  opposition  avec  un  art  per/ectionné.
-C’est  ce  qu’on  a vu  dans  toutes  lés  occasions  ou  des  ^ armées , qui  n’avaient  pour  elles  que  la  bravoure , ont été  opposées  à des  troupes  expérimentées  ; celles-ci ont  presque  toujours  eu  la  prépondérance  (i).  Les Turcs,  malgré  leur  mépris  pour  les  arts  des  Chrétiens , sont  obligés  d’être  leurs  écoliers  dans  l’art  de la  guerre,  sous  peine  d’être  exterminés.-  Toutes  les armées  de  l’Europe  ont  été  force'es  d’imiter  la  tactique  ^ des  Prussiens;  et  lorsque  le  mouvement  imprimé  aux esprits  par  la  révolution  française  a perfectionné , dans les  armées  de  la  république , l’application  des  sciences
+C’est  ce  qu’on  a vu  dans  toutes  lés  occasions  ou  des  ^ armées , qui  n’avaient  pour  elles  que  la  bravoure , ont été  opposées  à des  troupes  expérimentées  ; celles-ci ont  presque  toujours  eu  la  prépondérance  (i).  Les
+Turcs,  malgré  leur  mépris  pour  les  arts  des  Chrétiens , sont  obligés  d’être  leurs  écoliers  dans  l’art  de la  guerre,  sous  peine  d’être  exterminés.-  Toutes  les armées  de  l’Europe  ont  été  force'es  d’imiter  la  tactique  ^ des  Prussiens;  et  lorsque  le  mouvement  imprimé  aux esprits  par  la  révolution  française  a perfectionné , dans les  armées  de  la  république , l’application  des  sciences
 
 •çr  *
 
@@ -3603,7 +3689,8 @@ champHe  bataille  le  globe  entier  (i).
 
 Il  en  est  résulté  que  la  richesse  est  devenue  aussi indispensable  pour  faire  la  guerre  que  la  bravoure , et qu’une  nation  pauvre  ne  peut  plus  résister  à une  nation richfc.  Or , comme  Ja  richesse  ne  s’acquiert  que par  l’industrie  et  l’épargne , on  peut  prévoir  que  toute nation  qui  ruinera , par  de  mauvaises  lois  ou  par  des impôts  trop  pesans,  son  agriculture,  ses  manufactures et  son  commerce , sera  nécessairement  subjuguée par  d’autres  nations  plus  prévoyantes.  Il  en  résulte aussi  que  la  force  sera  probablement  à l’avenir  du  côté de  la  civilisation  et  des  lumières;  car  les  nations  civilisées sont  les  seules  qui  puissent  avoir  assez  de  produits pour  entretenir  des  forces  militail*es  imposantes  ; ce  qui  éloigne  pour  l’avenir  la  probabilité  de  ces grands  bouleversemens  dont  l’histoire  est  pleine , et où  les  peuples  civilisés  sont  devenus  victimes  des peuples  barbares.
 
-La  guerre  coûte  plus  que  ses  frais;  elle  coûte ce  qu’elle  empêche  de  gagner.  Lorsqu’on  i6ya  , Louis  XIV , dominé  par  son  ressentiment , résolut  (Te châtier  îa  Hollande  pour  l’indiscrétion  de  ses  gazetiers  , Boreel , amba.ssadeur  des  Provinces-Unies , lui
+La  guerre  coûte  plus  que  ses  frais;  elle  coûte ce  qu’elle  empêche  de  gagner.  Lorsqu’on  i6ya  ,
+Louis  XIV , dominé  par  son  ressentiment , résolut  (Te châtier  îa  Hollande  pour  l’indiscrétion  de  ses  gazetiers  , Boreel , amba.ssadeur  des  Provinces-Unies , lui
 
 (i)  On  a calculé  en  Angleterre  que  chacun  des  combattans que  réiat  entretient  en  Amérique , lui  coûte  le  double  de  ce que  coûterait  le  même  soldat  en  Europe.  La  même  propor-* tion  se  retrouve  Bans  toutes  les  dépenses  d’une  expédition lointaine.  * ' ’
 
@@ -3638,7 +3725,8 @@ Lorsqu’on  laisse  au  pays  conquis  son  administration propre',  le  pays  
 Lors  donc  qu’une  nation  a accru  ptar  des  conquêtes, son  territoire,  sa  population,  ses  impôts  d’unjcinqufeme  , il  ne  faut  pas  croire  qu’elle  ait  accru  sa  puissance dans  la  même  proportion;  car  ses  charges  sont en  même  temps  plus  fortes  ; et  si  l’on  considère  que plus  un  pays  est  vaste,  moins  il  peut  être  bien  administré ; si  l’on  considère  qu'il  est  plus  difficile  à défendre contre  les  entreprises  du  dehors  et  contre celles  du  dedans,  et  qu’il  engendre  tous  les  abus  dans son  sein  en  même  temps  qu'il  éveille  toutes  les  jalousies au-dehors , on  né  sera  plus  surpris  que  les  états s’affaiblissent  en  s’agrandissant  ; vérité  qui  aurait  l'air d’un  paradoxe , si  elle  n’était  pas  un  fait.  . .
 
 - Telle  est  la  guerre  sous  le  rapport  de  l’économie
-politique.  Je  laisse  au  moraliste  le  soin  d’apprécier ce  quelle  coûte  à la  morale  et  à l’humanité;  de  peindre les  regrets  qu’un  fils  coûte  à sou  père , un  ami  à son ami;  de  montrer  un  père , l'appui  de  sa  famille,  l’amour de  ses  enfans , expirant  dans  tous  les  genres  de  souf-II.  i8
+politique.  Je  laisse  au  moraliste  le  soin  d’apprécier ce  quelle  coûte  à la  morale  et  à l’humanité;  de  peindre les  regrets  qu’un  fils  coûte  à sou  père , un  ami  à son ami;  de  montrer  un  père , l'appui  de  sa  famille,  l’amour de  ses  enfans , expirant  dans  tous  les  genres  de  souf-
+II.  i8
 
 \
 
@@ -3922,11 +4010,13 @@ nécessaires.  Plusieurs  des  routes  qui  partent  de  Paris ont  J 8o  pieds 
 
 de  les  entretenir  unies  , propres  et  soignées  ; à l'exemple  de  ces  seigneurs  italiens  qui  ont  pour  maisons des  palais  qu’on  ne  balaie  point.
 
-Quoi  qu’il  en  soit , il  y a le  long  des  routes  dont  je parle  1 20  pieds  qu’on  pourrait  rendre  à la  culture , ce qui  fait  pour  chaque  lieue  commune  5o  arpens.  Maintenant qu’on  mette  ensemble  le  fermage  de  ces  arpens, l’intérêt  des  frais  de  confection,  et  les  frais annuels  d’entretien  de  la  largeur  inutile  (qui  coûte quoique  mal  entretenue) , et  l’on  saura  à quel  prix  la France  jouit  de  l’honneur,  qui  n’en  est  pas  un,  d’avoir des  routes  deux  ou  trois  fois  trop  larges,  pour  arriver à une  ville  dont  les  rues  sont  quatre  fois  trop étroites  (i).
+Quoi  qu’il  en  soit , il  y a le  long  des  routes  dont  je parle  1 20  pieds  qu’on  pourrait  rendre  à la  culture , ce qui  fait  pour  chaque  lieue  commune  5o  arpens.  Maintenant qu’on  mette  ensemble  le  fermage  de  ces  arpens, l’intérêt  des  frais  de  confection,  et  les  frais annuels  d’entretien  de  la  largeur  inutile  (qui  coûte quoique  mal  entretenue) , et  l’on  saura  à quel  prix  la
+France  jouit  de  l’honneur,  qui  n’en  est  pas  un,  d’avoir des  routes  deux  ou  trois  fois  trop  larges,  pour  arriver à une  ville  dont  les  rues  sont  quatre  fois  trop étroites  (i).
 
 Les  routes  et  les  canaux  sont  des  établissemens publics  très-dispendieux , même  dans  les  pays  où  ils sont  établis  judicieusement  et  avec  économie.  Néanmoins il  est  probable  que  le  service  qu’en  lire  la société,  excède  , dans  la  plupart  des  cas,  de  beaucoup la  dépense  annuelle  qu'ils  lui  causent.  Pour  s’en  convaincre, il  faut  se  reporter  à ce  que  j'ai  dit  de  la production  de  valeur  due  uniquement  à l’industrie commerciale,  au  transport  opéré  d’un  lieu  dans  un
 
-(1)  Sur  cette  largeur  perdue  dans  plusieurs  routes  de France  , le  voyageur  à pied  ne  trouve  nulle  part  un  trottoir  . ferre , praticable  eu  tout  temps  ; point  de  bancs  de  pierre pour  se  reposer , ]>oint  d'abris  pour  laisser  passer  un  orage  , point  de  fontaines  pour  te  désaltérer  : avantages  qu’on  poui'- rait  se  procurer  à peu  de  frais.  • .
+(1)  Sur  cette  largeur  perdue  dans  plusieurs  routes  de
+France  , le  voyageur  à pied  ne  trouve  nulle  part  un  trottoir  . ferre , praticable  eu  tout  temps  ; point  de  bancs  de  pierre pour  se  reposer , ]>oint  d'abris  pour  laisser  passer  un  orage  , point  de  fontaines  pour  te  désaltérer  : avantages  qu’on  poui'- rait  se  procurer  à peu  de  frais.  • .
 
 DkjM'Xl  by  Gcogli
 
@@ -3948,7 +4038,8 @@ Les  canaux  procurent  un  gain  encore  plus  considérable , parce  qu’il  
 
 Digitized  tiy  Google
 
-T)E  LA  CONSOMMATIOIT  DES  lUCHESSES.  297 Quant  aux  édifices  publics  sans  utilité , comme  les palais,  les  arcs  de  triomphe,  les  colonnes  monumentales , c’est  le  luxe  des  nations.  Il  n’est  pas  plus  excusable que  celui  des  particuliers.  La  satisfaction  creuse qu’en  relire  la  vanité  d’un  peuple  ou  d’un  prince , ne balance  pas  les  frais , et  trop  souvent  les  larmes  qu’ils ont  coûtés.
+T)E  LA  CONSOMMATIOIT  DES  lUCHESSES.  297
+Quant  aux  édifices  publics  sans  utilité , comme  les palais,  les  arcs  de  triomphe,  les  colonnes  monumentales , c’est  le  luxe  des  nations.  Il  n’est  pas  plus  excusable que  celui  des  particuliers.  La  satisfaction  creuse qu’en  relire  la  vanité  d’un  peuple  ou  d’un  prince , ne balance  pas  les  frais , et  trop  souvent  les  larmes  qu’ils ont  coûtés.
 
 chandises.  Ces  vastes  entreprises  se  font  dans  les  pays  où  de grands  capitaux  permettent  de  se  livrer  à des  avances  considérables, et  où  l’administration  inspire  assez  de  confiance  pour que  les  ontrepreueurj  ne  redoutent  pas  d’en  perdre  le  fruit*
 
@@ -3982,7 +4073,8 @@ Chez  la  plupart  des  nations  modernes,  le  public est  propriétaire  , soi
 
 Mais  la  majeure  partie  de  ces  consommations  spnt payées  avec  le  produit  des  contributions  fournies  par les  citoyens  ou  sujets.  Ils  contribuent  tantôt  comme membres  de  tout  l’état , et  leur  contribution  se  verse dans  le  trésor  public  où  se  puisent  les  dépenses  qui regardent  l’état  tout  entier  ; tantôt  comme  membres d’une  province  ou  d’une  commune;  cl  leur  contribution se  verse  dans  la  caisse  provinciale  ou  communale , où  se  puisent  les  dépenses  qui  ne  regardent  que la  province  ou  la  commune.
 
-Si  l’équité  commande  que  les  consommations  soient payées  par  ceux  qui  en  jouissent,  les  pays  les  mieux 'administrés  sous  ce  rapport , sont  ceux  où  cliaque classe  de  citoyens  supporte  les  frais  des  consommations publiques,  proportionnellement  à l'avautago qu'elle  en  retire.
+Si  l’équité  commande  que  les  consommations  soient payées  par  ceux  qui  en  jouissent,  les  pays  les  mieux
+'administrés  sous  ce  rapport , sont  ceux  où  cliaque classe  de  citoyens  supporte  les  frais  des  consommations publiques,  proportionnellement  à l'avautago qu'elle  en  retire.
 
 Digitized  by  Google
 
@@ -4093,7 +4185,8 @@ qui  chcichcnt  à iairc  leur  cour  au  priuce  en  lui » fournissanL  sans  
 
 D’autres  enfin  apportent  des  plans  de  finance , et proposent  des  moyens  de  remplir  les  coffres  du  prince sans  charger  les  sujets.  Mais  à moins  qu’un  plan  de finance  ne  soit  un  projet  d’entreprise  industrielle,  il ne  peut  donner  au  gouvernement  que  ce  qu’il  ôte  au particulier,  ou  ce  qu’il  ote  au  gouvernement  luimême  sous  une  autre  forme.  On  ne  fait  jamais  d'un coup  de  baguette  quelque  chose  de  rien.  De  quelque tléguiscment  qu’on  enveloppe  une  opération,  quelques détours  qu’on  fasse  prendre  aux  valeurs,  quelques métamorphoses  qu'on  leur  fasse  subir,  on  n’a une  valeur  qu’en  la  créant  ou  en  la  prenant.  Le  meilleur de  tous  les  plans  de  finance  est  de  dépenser  peu, et  le  meilleur  de  tous  les  iuipûts  est  le  plus  petit.
 
-Si  l’impôt  est  une  portion  des  propriétés  particu-Lères  (i^,  levée  pour  le  service  du  public  ; si  l’impôt
+Si  l’impôt  est  une  portion  des  propriétés  particu-
+Lères  (i^,  levée  pour  le  service  du  public  ; si  l’impôt
 
 (l)  Il  ne  m’a  pas  semblé  nécessaire  de  combattre  l'opitilon que  beaucoup  de  princes , qui  ne  sont  pas  de  notre  siècle  , s« sont  formée  des  propriétés  dos  peuples.  Louis  XIV  écrivait  en propres  termes  à son  fils  , pour  son  instruction  : « Les  rois «sont  seij;neurs absolus,  et  pnt  naturellement  la  disposition « pleine  et  libre  de  toqs  les  biens  qui  sont  possédés  anssi-bieu
 
@@ -4114,7 +4207,8 @@ Quelque  évidente  que  paraisse  l’utilité  de  ces  règles, j’ajouterai
 
 I °..Les  plus  modétés  quant  à leur  quotité.
 
-En  effet , l’ÎBipôt  ravissant  au  contribuable  un  produit qui  estou  on  moyeu  de  jouissance,  ou  un  moyen de  reproduction,  lui  ravit  d’autant  moins  de  jouissances ou  de  profits  qu’il  est  moins  considérable.  * Lorsqu’il  est  poussé  trop  loin,  il  produit  ce  dtiplorafile  effet  de  priver  le  contribuable  de  sa  richesse
+En  effet , l’ÎBipôt  ravissant  au  contribuable  un  produit qui  estou  on  moyeu  de  jouissance,  ou  un  moyen de  reproduction,  lui  ravit  d’autant  moins  de  jouissances ou  de  profits  qu’il  est  moins  considérable.  *
+Lorsqu’il  est  poussé  trop  loin,  il  produit  ce  dtiplorafile  effet  de  priver  le  contribuable  de  sa  richesse
 
 » par  les  gens  d’église  que  par  les  séculiers  , pour  en  user  en » tout  temps  comme  de  sjiges  économes  et  suivant  le  besoin » général  de  leur  élat  ».  (Emres  de  Louis  XIV  fltlàmcirçs hisutrîques , année  i666.  .
 
@@ -4158,7 +4252,8 @@ Digitized  by  Google
 
 m:  LA.  COSrSOMMATION  BES  RTCHESSES.  3l5
 
-On  lit  dans  l’Essai  politique  sur  la  Noiivelle-Espagne  (i)  de  M.  de  Huinboldt,  ouvrage  plein  de  documens  précieux , que  pendant  les  treize  année.s  qui  suivirent 1778,  époque  où  le  gouvernement  espagnol adopta  un  système  un  peu  plus  libéral  pour  l’administration de  ses  colonies,  son  revenu  brut  augmenta, pour  les  treize  années , au  Mexique  seul , de  plus  de 102  millions  de  piastres  (56o  millions  de  francs),  et que  la  quantité  de  numéraire  qu’il  retire  de  ce  même pays,  frais  d’administration  déduits,  augmenta  dans la  même  période  de  if\  millions  et  demi  de  piastres ( 80  millions  de  francs  ).  Il  est  naturel  de  supposer que  les  profits  des  particuliers,  qui  sont  la  matière imposable,  furent  bien  plus  considérables  encore  pendant les  mêmes  florissantes  années.
+On  lit  dans  l’Essai  politique  sur  la  Noiivelle-Espagne  (i)  de  M.  de  Huinboldt,  ouvrage  plein  de  documens  précieux , que  pendant  les  treize  année.s  qui  suivirent 1778,  époque  où  le  gouvernement  espagnol adopta  un  système  un  peu  plus  libéral  pour  l’administration de  ses  colonies,  son  revenu  brut  augmenta, pour  les  treize  années , au  Mexique  seul , de  plus  de 102  millions  de  piastres  (56o  millions  de  francs),  et que  la  quantité  de  numéraire  qu’il  retire  de  ce  même pays,  frais  d’administration  déduits,  augmenta  dans la  même  période  de  if\  millions  et  demi  de  piastres
+( 80  millions  de  francs  ).  Il  est  naturel  de  supposer que  les  profits  des  particuliers,  qui  sont  la  matière imposable,  furent  bien  plus  considérables  encore  pendant les  mêmes  florissantes  années.
 
 Partout  les  mêmes  procédés  ont  été  accompagnés des  mêmes  effets  (2)  ; et  l’écrivain  honnête  homme
 
@@ -4217,7 +4312,8 @@ Les  jours  oii  le  repos  est  imposé,  soit  par  les  lois, soit'même  par
 
 3®.  Ceux  dont  le  fardeau  est  réparti  équitablement.
 
-^ L’impôt  est  un  fardeau;  l’un  des  moyens  pour  qu’il pèse  le  moins  possible  sur  chacun , c’est  qu’il  porte sur  tous..  L’impôt  n’est  pas  seulement  une  surcharge directe  pour  l’individu , ou  la  brandie  d’industrie  qui eq  porte  plus  que'sa  part,  il  est  encore  pour  eux  une surcharge  indirecte  : Une  leur  permet  pas  de  soutenir  ’ avec  un  avantage  égal , , la  côncurreuce  des  autres producteurs.  On  a vu  en  maiûte  occasion  tomber  plusieurs manufactures  par  unè  exemption  accordée  k une  seule  d’entre  elles.  Une  fàveür  particulière  est '''presque  toujours  une  injustice  générale.  '
+^ L’impôt  est  un  fardeau;  l’un  des  moyens  pour  qu’il pèse  le  moins  possible  sur  chacun , c’est  qu’il  porte sur  tous..  L’impôt  n’est  pas  seulement  une  surcharge directe  pour  l’individu , ou  la  brandie  d’industrie  qui eq  porte  plus  que'sa  part,  il  est  encore  pour  eux  une surcharge  indirecte  : Une  leur  permet  pas  de  soutenir  ’ avec  un  avantage  égal , , la  côncurreuce  des  autres producteurs.  On  a vu  en  maiûte  occasion  tomber  plusieurs manufactures  par  unè  exemption  accordée  k une  seule  d’entre  elles.  Une  fàveür  particulière  est
+'''presque  toujours  une  injustice  générale.  '
 
 Les  vices  de  répartition  ne  sont  pat  moins  préjudiciables au  fisc  qu’ils  ne  sont  injustes  à l’égard  des  paiv
 
@@ -4229,7 +4325,8 @@ ticuliers.  Le  contribuable  qui  est  trop  peu  imposé  ne réclame  pas  po
 
 Est-il  équitable  que  l'impôt  soit  levé  sur  cette  portion des  revenus  que  l’on  consacre  aux  superfluités plutôt  que  sur  celle  qu’on  emploie  à l’achat  des  choses nécessaires?  La  raison  le  conseille;  car  les  dépenses superflues  ne  sont  jamais  reproductives,  tandis  que  les dépenses  nécessaires,  outre  la  satisfaction  d’un  besoin qu’elles  procurent,  sont  fréquemment  accompagnées d’une  reproduction.  L’humanité  n’exige  pas  moins  que l'économie  politique  qu’on  fasse  de  préférence  porter l’impôt  sur  les  superfluités,  car  il  vaut  mieux  nuire  à une  jouissance  dont  on  peut  se  passer  qu’à  la  satisfaction d’un  besoin  impérieux.  ’
 
-Mais  chaque  fois  qu’on  veut  marquer  la  limite  qui ‘ sépare  le  nécessaire  du  superflu  , on  est  embarrassé  ; et  comment  ne  le  serait-on  pas?  de  même  que  les  couleurs de  l’arc-en-ciel,  ils  se  fondent  l’un  dans  l’autre par  des  nuances  inappréciables.  L’idée  du  nécessan  e et  celle  du  superflu  ne  sont  point  absolues  f elles  sont . relatives  aux  temps,  aux  lieux,  à l’âge,  à l’état  des" personnes , et  si  l’on  voulait  n’asseoir  l’impôt  que  sur le  superflu , on  ne  viendrait  pas  à bout  de  désigner  le point  où  il  devrait  s’arrêter.  Tout  ce  qu’on  sait,  c’est que  les  revenus  d’un  homme  ou  d’vâe  iàmille  peuvent être  modiques  au  point  de  ne  pas  suffire  à leur  existence , et  que  depuis  ce  point  jusqu'à  celui  où  ils
+Mais  chaque  fois  qu’on  veut  marquer  la  limite  qui
+‘ sépare  le  nécessaire  du  superflu  , on  est  embarrassé  ; et  comment  ne  le  serait-on  pas?  de  même  que  les  couleurs de  l’arc-en-ciel,  ils  se  fondent  l’un  dans  l’autre par  des  nuances  inappréciables.  L’idée  du  nécessan  e et  celle  du  superflu  ne  sont  point  absolues  f elles  sont . relatives  aux  temps,  aux  lieux,  à l’âge,  à l’état  des" personnes , et  si  l’on  voulait  n’asseoir  l’impôt  que  sur le  superflu , on  ne  viendrait  pas  à bout  de  désigner  le point  où  il  devrait  s’arrêter.  Tout  ce  qu’on  sait,  c’est que  les  revenus  d’un  homme  ou  d’vâe  iàmille  peuvent être  modiques  au  point  de  ne  pas  suffire  à leur  existence , et  que  depuis  ce  point  jusqu'à  celui  où  ils
 
 Digitized  by  Google
 
@@ -4262,19 +4359,22 @@ nE  LA  CbîfSORIMATIOIir  DES  EtClIESSÏS.  321 successions.  Un  hoiilier  qu
 Il  en  est  de  même  de  tous  les  droits  de  mutation.
 Un  propriétaire  vend  Jine  terre  de  cent  mille  francs: si  l’acquéreup  est  tenu  de  payer  un  droit  de  cinq  pour cent,  il  ne  donnera  que  g5  mille  francs  de  cette  propriété. Le  vendeur  n’aura  que  cette  somme  à placer au  lieu  de  cent  mille  francs  que  valait  la  terre  : la masse  du  capital  de  la  société  est  donc  diminuée  de finq  mille  francs.
 
-Si  l’acquéreur  calcule  assez  mal  pour  payer  , outre l’impôt , la  terre  selon  son  entière  valeur,  il  fait  le  sacrifice d’un  capital  de  io5  mille  francs  pour  acquérir luic  valeur  de  loo  mille  ; la  perte  de  cette  portion  da c*jntal  est!  toujours  la  même  pour  la  société  1 màii ' p’est  alûrsilui  qui  la  supporte.!  . - ‘ ^ ■ ■ >
+Si  l’acquéreur  calcule  assez  mal  pour  payer  , outre l’impôt , la  terre  selon  son  entière  valeur,  il  fait  le  sacrifice d’un  capital  de  io5  mille  francs  pour  acquérir luic  valeur  de  loo  mille  ; la  perte  de  cette  portion  da c*jntal  est!  toujours  la  même  pour  la  société  1 màii
+' p’est  alûrsilui  qui  la  supporte.!  . - ‘ ^ ■ ■ >
 
 Les  impôts  sur  les  mutations , outre  l’inconvénient d’être  assis  sur  les  capitaux,  ont  encore Tlnconvéuient
 
 • - .OT  .'I-  ‘ , T-  ‘ . ' ' . '
 
-^^,mettrç,,un  obstacle  à la, civpu(afipq,dq^  propriétés^ On  demandera  peuLTêtre  quel  ialiérêt  a la  société  à ue pas.gfopr  la  circulation  des  propriétés;  que~lut  importe que  telle  propriété  se  trouve'entre  les  mains
+^^,mettrç,,un  obstacle  à la, civpu(afipq,dq^  propriétés^
+On  demandera  peuLTêtre  quel  ialiérêt  a la  société  à ue pas.gfopr  la  circulation  des  propriétés;  que~lut  importe que  telle  propriété  se  trouve'entre  les  mains
 
 ^ LIVKE  III,  CHAPITRE  8.  '
 
 d’une  personne  ou  d’une  autre,  pourvu  que  la  propriété subsiste?  — Il  lui  importe  toujours  que  les propriétés  aillent  le  plus  facilement  qu’il  est  possible où  elles  veulent  aller,  car  c’est  là  qu’elles  rapportent le  plus.  Pourquoi  cet  honune  veut-il  vendre  sa  tene  ? c’est  parce  qu’il  a en  vue  l’établissement  d’une  industrie dans  laquelle  ses  fonds  lui  rapporteront  davantage. Pourquoi  cet  autre  veut -il  acheter  la  même terre  ? C’est  pour  placer  des  fonds  qui  lui  rapportent trop  peu,  ou  qui  sont  oisifs,  ou  bien  parce  qu'il  la croit  susceptible  d’améliorations.  La  transmutation augmente  le  revenu  général , puisqu’elle  augmente  le revenu  des  deux  contractans.  Si  les  frais  sont  assez considérables  pour  empêcher  l’affaire  de  se  terminer, ils  sont  un  obstacle  à cet  accroissement  du  revenu de  la  société.
 
-Ces  impôts  qui  détrui.sent  une  partie  des  moyen», de  production  de  la  société , qui  par  conséquent  privent d’ouvrage  et  de  profits  une  partie  des  hommes industrieux  qu’elle  contient , ont  cependant  au  plus Jiaut  degré  une  qualité  qu’Arthur  Young , homme  savant en  économie  politique , réclame  dans  un  impôt , celle  d’être  payé  avec  facilité  (i  ).  En  cette  matière  on n’a  que  le  choix  des  inconvéniens.
+Ces  impôts  qui  détrui.sent  une  partie  des  moyen», de  production  de  la  société , qui  par  conséquent  privent d’ouvrage  et  de  profits  une  partie  des  hommes industrieux  qu’elle  contient , ont  cependant  au  plus
+Jiaut  degré  une  qualité  qu’Arthur  Young , homme  savant en  économie  politique , réclame  dans  un  impôt , celle  d’être  payé  avec  facilité  (i  ).  En  cette  matière  on n’a  que  le  choix  des  inconvéniens.
 
 (l)  C’est  par  celte  raison  que  le  droit  d'enregistrement « pu  être  porté  si  Laut  en  France.  Peut-être  que,  s’il  était baissé , il  rapporterait  au  lise  la  même  somme  ; et  la  nation , outre  que  ses  capitaux  seraient  moins  entamés  , y gagnerait une  plus  libre  circulation  des  propriétés.
 
@@ -4426,9 +4526,11 @@ On  doit  encore  comprendre  dans  les  contributions qu’un  gouvernement  im
 
 33a  ..  ! i LIVRE  III,  cnAPiTRï  8.  i
 
-couipat^iotea.à  leur. retour;  il  s’accroît  même  des aumône^  que  l;i  misère,  enfaatce  par  un  mauvais  régime , arrache  à la  compassion  ou  à la  piété.  En  effet , aucune  (le  ces  valeurs  n'aurait  été  ôtée  aux  citoyens (lU  sujets,.  soUs  .un  régime  différent.  Ces  valeurs  ne sout  pas  entrées  .dans  le  trésor  du  prince, 'mais  les peuples  les  ont  payées , et  leur  montant  a été  aussi complètement  perdu  que  si  elles  avaient  contribué au  bonheur  de  l’espèce.  • • .
+couipat^iotea.à  leur. retour;  il  s’accroît  même  des aumône^  que  l;i  misère,  enfaatce  par  un  mauvais  régime , arrache  à la  compassion  ou  à la  piété.  En  effet , aucune  (le  ces  valeurs  n'aurait  été  ôtée  aux  citoyens
+(lU  sujets,.  soUs  .un  régime  différent.  Ces  valeurs  ne sout  pas  entrées  .dans  le  trésor  du  prince, 'mais  les peuples  les  ont  payées , et  leur  montant  a été  aussi complètement  perdu  que  si  elles  avaient  contribué au  bonheur  de  l’espèce.  • • .
 
-:•  Nous  veiions  de  nous  former  une  idée  de  l'étendue des  sacrifices  des  contribuables;  au^sein  de  quelles valeurs  en  puisent-ils  le  montant  ? ce  ;ne  peut  être que  dans; les  produits  annuels  de  leur  industrie,  de Icurs'capitaux  ou  de  leurs  terres  : c’est-à-dire,  daifs leurs  revenus,  ou  bien  dans  les  valeurs  précédemment épargnées  : c’est-à-dire,  dans  leurs  capitaux.
+:•  Nous  veiions  de  nous  former  une  idée  de  l'étendue des  sacrifices  des  contribuables;  au^sein  de  quelles valeurs  en  puisent-ils  le  montant  ? ce  ;ne  peut  être que  dans; les  produits  annuels  de  leur  industrie,  de
+Icurs'capitaux  ou  de  leurs  terres  : c’est-à-dire,  daifs leurs  revenus,  ou  bien  dans  les  valeurs  précédemment épargnées  : c’est-à-dire,  dans  leurs  capitaux.
 
 Quand  les  contributions  sont  modérées  y non-seulement le  contribuable  peut  les  prendre  ’entiëres'sur ses  revenus,  mais  elles  ne  lui  ôtent  même  pas  toitt moyen  de  faire  des  épargnes;  et  $i  quelques  contribuables sont  obKgés,  pour  les  payer,  d’entamer  ieuis capitaux,  ce  que  la  ma^e  des  capitaux  perd  ainsi , est avautigeusement  remplacé  par  les  épa’rghes  que  per» metjà  d'autres , un  ordre  de  choses  aussi  favorahle.-i : ' Il  u’en  est  pas:de!même  quand  une  autorité  Biilb taire,  y une  autorité*  uwrpée,  fait  payer  deâ  ti*ibiUS eKcessifs.  LUne  .fotïe;  partie  .'de  ces  impôts  est  alors prise  sur  Jes. .valeurséaecumuléés  et  pla(;ées!:*SDt<in
 capitaux  ; -et  si  ee^»iM><ctfitgdegwae'|dasfi«irs  <m>és»
@@ -4517,7 +4619,8 @@ I
 hîens  et  des  avantages  «|uL  lui  sont  j)iopres.  L’impôt
 direct , par  exemple , coûte  moins  de  frais  de  perception , mais  il  s’acquitte  pcnihlement  et  entraîne  des contraintes  odieuses.  Il  frappe  les  revenus  très-inéquitablement. Un  riche  négociant  qui  paie  une  patente de  six  cents  francs  , peut  gagner  cent  mille  francs  par an  ; et  un  petit  boutiquier,  dont  les  gains  ne  peuvent excéder  deux  mille  écus,  paie  une  patente  qui  ne peut  être  moindre  de  cent  francs.  Le  revenu  d’un  pro* priétaire  foncier , déjà  frappé  par  la  contribution  foncière , l’est  une  seconde  fois  par  la  contribution  mobilière ; tandis  que  le  revenu  du  capitaliste , frappé  par cette  dernière  contribution , ne  l’est  qu’une  seule  fois.
 
-Les  contributions  indirectes  ont  le  mérite  d'être acquittées  plus  facilement,  et  de  paraître  moins  vexatoires.  Toute  contribution  se  paie  avec  répugnance, parce  que  le  prix  de  cette  dette,  la  protection  du gouvernement,  est  un  avantage  négatif  dont  on  est peu  touché.  Un  gouvernement  est  précieux  plutôt par  les  maux  dont  il  préserve,  que  par  les  jouissances qu’il  procure.  Mais  en  payant  un  impôt  sur  les  denrées , on  ne  croit  pas  payer  la  protection  du  gouvernement, laquelle  touche  peu;  on  croit  payer  le  prix de  la  denrée  qu’on  désire  beaucoup , quoique  ce  prix Qoit  indépendant  de  l’impôt.  L’attrait  de  la  consommation s’étend  jusqu’à  l’acquittement  de  la  dette  ; et l’on  paie  volontiers  une  valeur  dont  le  sacrifice  est suivi  d’une  jouissance.-  v . •-  *•-  ••
+Les  contributions  indirectes  ont  le  mérite  d'être acquittées  plus  facilement,  et  de  paraître  moins  vexatoires.  Toute  contribution  se  paie  avec  répugnance, parce  que  le  prix  de  cette  dette,  la  protection  du gouvernement,  est  un  avantage  négatif  dont  on  est peu  touché.  Un  gouvernement  est  précieux  plutôt par  les  maux  dont  il  préserve,  que  par  les  jouissances qu’il  procure.  Mais  en  payant  un  impôt  sur  les  denrées , on  ne  croit  pas  payer  la  protection  du  gouvernement, laquelle  touche  peu;  on  croit  payer  le  prix de  la  denrée  qu’on  désire  beaucoup , quoique  ce  prix
+Qoit  indépendant  de  l’impôt.  L’attrait  de  la  consommation s’étend  jusqu’à  l’acquittement  de  la  dette  ; et l’on  paie  volontiers  une  valeur  dont  le  sacrifice  est suivi  d’une  jouissance.-  v . •-  *•-  ••
 
 C’est  ce  qui  a fait  considérer  cet  impôt  comme il.  aa
 
@@ -4599,7 +4702,9 @@ Mais,  si  le  propriétaire  du  fonds  fournit  la  majeure partie  de  la  va
 produits  peuvent  être  consommés  sans  beaucoup  de préparation , alors  le  propriétaire  foncier  supporte presque  entière  cette  part  de  l'impôt  qui  tombe  sur les  producteurs.  Qu’on  mette  un  droit  d’entrée  aux villes  sur  les  volailles  et  les  légumes,  les  cultivateurs en  souffriront  beaucoup.  Qu’on  mette  un  droit  de marque,  meme  très-fort,  sur  les  dentelles,  les  cultivateurs qui  fournissent  le  lin  s’en  apercevront  à peine.
 Mais,  à leur  tour,  les  producteurs,  entre  les  mains  de qui  cette  marchandise  acquiert  sa  principale  valeur, entrepreneurs , ouvriers  et  marchands , eu  seront  violemment affectés.
 
-Quand  la  valeur  a été  donnée  partie  par  des  producteurs étrangers,  partie  par  des  producteurs  nationaux , ceux-ci  supportent  presque  tout  le  fardeau  de l'impôt.  Si  l’on  impose  cliez  nous  les  cotonnades  , la demande  de  ces  produits  devenant  moins  forte , les services  productifs  de  nos  fabricans  seront  moins payés  ; ils  porteront  iine  part  de  cet  impôt  : mais  les services  productifs  de  ceux  qui  cultivent  le  coton  en Amérique,  ne  seront  pas  payés  sensiblement  moins, s’il  n’y  a pas  d’autres  raisons  que  celle-là.  En  effet , cet  impôt, qui  altère  peut-être  la  consommation  de  la France  d’un  dixième , n’altère  la  consommation  de l’Amérique  que  d’un  centième , si  la  France  n'entrait que  pour  un  dixième  dans  le  débouché  que  l’Amérique trouvait  pour  ses  cotons.
+Quand  la  valeur  a été  donnée  partie  par  des  producteurs étrangers,  partie  par  des  producteurs  nationaux , ceux-ci  supportent  presque  tout  le  fardeau  de l'impôt.  Si  l’on  impose  cliez  nous  les  cotonnades  , la demande  de  ces  produits  devenant  moins  forte , les services  productifs  de  nos  fabricans  seront  moins payés  ; ils  porteront  iine  part  de  cet  impôt  : mais  les services  productifs  de  ceux  qui  cultivent  le  coton  en
+Amérique,  ne  seront  pas  payés  sensiblement  moins, s’il  n’y  a pas  d’autres  raisons  que  celle-là.  En  effet , cet  impôt, qui  altère  peut-être  la  consommation  de  la
+France  d’un  dixième , n’altère  la  consommation  de l’Amérique  que  d’un  centième , si  la  France  n'entrait que  pour  un  dixième  dans  le  débouché  que  l’Amérique trouvait  pour  ses  cotons.
 
 Un  impôt  mis  sur  un  objet  de  consommation , lorsqu’il est  de  nécessité  première , affecte  plus  ou  moins
 
@@ -4659,7 +4764,8 @@ défînilivement  sur  les  consommateurs.
 
 hy  Google
 
-Dli  LA  COJfSOMMATIO.'I  HF-S  RICIIKSSES.  349 Pt  que  le  haut  prix  des  loyers  diminue  la  consommation et  la  production  des  maisons  comme  celle  des  étoffés.
+Dli  LA  COJfSOMMATIO.'I  HF-S  RICIIKSSES.  349
+Pt  que  le  haut  prix  des  loyers  diminue  la  consommation et  la  production  des  maisons  comme  celle  des  étoffés.
 Les  bâtisseurs  de  maisons  y trouvant  de  moins  bons profits , en  font  moins , et  les  conso;ninateurs  payant ce  produit  plus  cher;  se  logent  plus  à l’étroit.
 
 On  voit , d’après  ce  qui  précède , combien  il  est téméraire  d'affirmer  comme  un  principe  général,  que tout  impôt  tombe  définitivement  sur  telle  classe  de  la société , ou  sur  telle  autre.  Les  impôts  tombent  sur ceux  qui  ne  peuvent  pas  s’y  soustraire , parce  que c’est  une  charge  onéreuse  que  chacun  éloigne  de  tout son  pouvoir;  mais  les  moyens  de  s’y  soustraire  varient à l’inBni , suivant  les  différentes  formes  de  l’impôt, et  suivant  les  fonctions  qu’on  exerce  dans  la  machine sociale.
@@ -4749,7 +4855,8 @@ Il  est  bon  de  rapprocher  ce  qui  est  dit  ici  des  pria» cipes  établi
 
 3jG  livre  III,  CHAPITRE  8.
 
-envoie  8e  l’argent  dans  l’étranger  pour  acquitter  des subsides  ou  salarier  des  armées , il  ne  consomme  pas de  la  monnaie  : il  reverse  dans  la  société,  par  ses achats,  la  monnaie  qu’il  lève  par  l’impôt,  sans  y reverser la  valeur  de  l’impôt  (i).  Mais  comme  l’impôt paralyse  une  partie  de  la  production,  et  opère  une prompte  destruction  des  produits  qu’il  n’empêche  pas 'de  naître,  les  impôts  excessifs  rendent  les  produits toujours  pliiïVares  par  rapport  à la  monnaie , dont  la quantité  n’est  pas  diminuée  par  le  fait  de  l'impôt.  Or, toutes  les  fois  que  les  marchandises  en  circulation deviennent  plus  rares  par  rapport  à la  quantité  de monnaie  en  circulation , leur  valeur  relative  avec  la monnaie  éprouve  une  hausse  : on  obtient  moins  de produits  pour  la  même  qucmlilé  de  monnaie.
+envoie  8e  l’argent  dans  l’étranger  pour  acquitter  des subsides  ou  salarier  des  armées , il  ne  consomme  pas de  la  monnaie  : il  reverse  dans  la  société,  par  ses achats,  la  monnaie  qu’il  lève  par  l’impôt,  sans  y reverser la  valeur  de  l’impôt  (i).  Mais  comme  l’impôt paralyse  une  partie  de  la  production,  et  opère  une prompte  destruction  des  produits  qu’il  n’empêche  pas
+'de  naître,  les  impôts  excessifs  rendent  les  produits toujours  pliiïVares  par  rapport  à la  monnaie , dont  la quantité  n’est  pas  diminuée  par  le  fait  de  l'impôt.  Or, toutes  les  fois  que  les  marchandises  en  circulation deviennent  plus  rares  par  rapport  à la  quantité  de monnaie  en  circulation , leur  valeur  relative  avec  la monnaie  éprouve  une  hausse  : on  obtient  moins  de produits  pour  la  même  qucmlilé  de  monnaie.
 
 Il  semblerait  que  cette  surabondance  de  monnaie d'or  et  d’argent  devrait  contribuer  à l’aisance  pulilique.  Point  du  tout;  car  l’argent  a beau  être  eu plus  grande  proportion  par  rapport  aux  produits  courans , chacun  ne  peut  l’acquérir  que  par  des  produits de  sa  propre  création  5 et  c est  cette  création  meme qui  est  dispendieuse  et  difGcile.
 
@@ -4789,7 +4896,8 @@ Digitized  by  Google
 
 t
 
-nr.  TA  COKSOMMATIOW  KES  KICHESSKS.  SSq tercssé  que  le  cultivateur  aux  bonnes  re'colles,  et par  conséquent  à favoriser  l’agriculture.  Et  peut-être l'impôt  en  nature,  perçu  à la  Chine,  est-il  l’origine  de cette  protection  spéciale  que  le  gouvernement  de  ce ‘ pays  accorde  au  premier  des  arts  industriels.  Mai.s tous  les  revenus  ne  inéritcnt-ils  pas  la  même  protec-. lion?  Ne  sont-ils  pas  tous  des  sources  où  les  gouvernemens  puisent  leurs  subsides?  Les  gouverncinens  ne sont-ils  pas  également  intéressés  à protéger  d’autres industries  qu'ils  écrasent?
+nr.  TA  COKSOMMATIOW  KES  KICHESSKS.  SSq tercssé  que  le  cultivateur  aux  bonnes  re'colles,  et par  conséquent  à favoriser  l’agriculture.  Et  peut-être l'impôt  en  nature,  perçu  à la  Chine,  est-il  l’origine  de cette  protection  spéciale  que  le  gouvernement  de  ce
+‘ pays  accorde  au  premier  des  arts  industriels.  Mai.s tous  les  revenus  ne  inéritcnt-ils  pas  la  même  protec-. lion?  Ne  sont-ils  pas  tous  des  sources  où  les  gouvernemens  puisent  leurs  subsides?  Les  gouverncinens  ne sont-ils  pas  également  intéressés  à protéger  d’autres industries  qu'ils  écrasent?
 
 Il  a cela  de  bon,  que  sa  perception  n!admet  rien d’arbitraire  ni  d'injuste;  le  particulier,  une  fois  que  sa récolte  est  faite , sait  ce  qu'il  est  tenu  de  payer,  le  fisc ce  qu’il  est  en  droit  de  réclamer.
 
@@ -4821,7 +4929,8 @@ zièiiie  (les  fruits  de  la  terre , ({uels  (ju’ils  soient.  On enlève  
 
 Chacun  en  particulier  n’a  pour  revenu  que  le  profit net  qu'il  a fait  après  que  son  capital,  tel  qu’il  était, s’est  trouvé  rétabli.  Ün  marchand  a-t-il  pour  revenu le  montant  de  toutes  les  ventes  qu’il  fait  dans  une année  ? Non , certes  : il  n’a  de  revenu  que  l’excédant de  ses  rentrées  sur  scs  avances , et  c’est  sur  cet  excédant seul  qu’il  peut  payer  l’impôt  sans  se  ruiner.
 
-La  dime  ecclésiastique , en  France,  n’avait  qu’une partie  de  cet  Inconvénient  : elle  ne  se  levait  ni  sur ' les  prés,  ni  sur  les  bois,  ni  sur  les  jardins  potagers, ni  sur  d’autres  cultures  : elle  se  composait  tantôt  du 18®,  tantôt  du  1 5' , tantôt  du  ao*  du  produit  brut.  Ces inégalités  apparentes  corrigeaient  l’inégalité  réelle.
+La  dime  ecclésiastique , en  France,  n’avait  qu’une partie  de  cet  Inconvénient  : elle  ne  se  levait  ni  sur
+' les  prés,  ni  sur  les  bois,  ni  sur  les  jardins  potagers, ni  sur  d’autres  cultures  : elle  se  composait  tantôt  du 18®,  tantôt  du  1 5' , tantôt  du  ao*  du  produit  brut.  Ces inégalités  apparentes  corrigeaient  l’inégalité  réelle.
 
 Le  maréchal  de  Vauban , dans  sa  Dixme  royale , ouvrage  d un  esprit  juste,  et  qui  mérite  d’être  étudié par  tous  les  administrateurs  de  la  fortune  publique , propose  une  dime  du  ao*  des  fruits  de  la  terre,  qu’un pourrait  à la  rigueur,  et  dans  un  cas  de  nécessité, élever  jusqu’au  jo'.  Mais  Vauban  proposait  cet  impôt inégal  pour  remédier  à une  inégalité  encore  plus grande  : les  biens  en  roture  payaient  tout  l’impôt  ;
 
@@ -4878,7 +4987,9 @@ Sans  doute  ce  serait  un  grand  encouragement donn4  aux'manufactures  et  a
 
 Un  propriétaire , par  ses  soins , son  économie , son inteHigence , augmente  son  revenu  annuel  de  cinq mille  francs.  Si  l’état  lui  demande  un  cinquième  de cette  augmentation  de  revenu,  ne  lui  reste-t-il  pas quatre  mille  francs  d’augmentation  pOur  lui  servir d’encouragement  ?
 
-On  peut  prévoir  telles  circonstances  où  la  fixité  del l’impôt,  ne  se  proportionnant  pas  aux  fecultés  des' contribuables  et  aux  circonstances  du  sol , produimit autant  de  mal  qu’il  a fait  de  bien  dans  d’autres  cas  : il forcerait  à abandonner  la  culture  des  terrains  qui , soit par  une  cause , soit  par  une  autre , ne  pourraient  plus fournir  le  même  revenu.  On  en  a vu  un  exemple  en Toscane.  On  y fit,  en  14969  un  recensement  ou  ca-' dastre,  dans  lequel  on  évalua  peu  les  plaines  et  les  vallons , où  les  inondations  fréquentes  et  les  ravages  des> torrens  ne  permettaient  aucune  culture  profitable; les  coteaux  qui-étaient  seuls  cultivés , y furent  évalués fort  haut:  les  inondations^  les  torrens  ont  été  contenus , et  les  plaines  fertilisées  ; leurs  produits  peu  chargés d'impôts  ont  pu  être  donnés  à meilleur  marché que  ceux  des  coteaux  ; ceux-ci  n’ont  pu  soutenir  la
+On  peut  prévoir  telles  circonstances  où  la  fixité  del l’impôt,  ne  se  proportionnant  pas  aux  fecultés  des' contribuables  et  aux  circonstances  du  sol , produimit autant  de  mal  qu’il  a fait  de  bien  dans  d’autres  cas  : il forcerait  à abandonner  la  culture  des  terrains  qui , soit par  une  cause , soit  par  une  autre , ne  pourraient  plus fournir  le  même  revenu.  On  en  a vu  un  exemple  en
+Toscane.  On  y fit,  en  14969  un  recensement  ou  ca-
+' dastre,  dans  lequel  on  évalua  peu  les  plaines  et  les  vallons , où  les  inondations  fréquentes  et  les  ravages  des> torrens  ne  permettaient  aucune  culture  profitable; les  coteaux  qui-étaient  seuls  cultivés , y furent  évalués fort  haut:  les  inondations^  les  torrens  ont  été  contenus , et  les  plaines  fertilisées  ; leurs  produits  peu  chargés d'impôts  ont  pu  être  donnés  à meilleur  marché que  ceux  des  coteaux  ; ceux-ci  n’ont  pu  soutenir  la
 
 Digitized  by  Googl(
 
@@ -4919,7 +5030,8 @@ Deux  fonds  productifs  , deux  revenus  résultant  de ces  fonds , existaient
 Bien  des  gens  , parce  qu’ils  ne  voient  point  de perte  de  numéraire  à la  suite  des  emprunts  publics , n’y  voient  point  de  perte  de  valeur , et  s’imaginent
 
 qu’il  «o«é«ulte  seulenrat  un  dépUtienent  de  riclMssê).
-Afin  de  rendre  leur  erreur  encore  plus  sensible  yje place  à la  suite  de  ce  chapitre  un  tableau  qui  montre eynoptiquement ce  que  devient  le  fonds  prêté, et  d’où Tient  la  rente  payée  dans  les  emprunts  publics,  (f'oyle.T«d)leau  àla  fin  du  chapitre.)  >1- <
+Afin  de  rendre  leur  erreur  encore  plus  sensible  yje place  à la  suite  de  ce  chapitre  un  tableau  qui  montre eynoptiquement ce  que  devient  le  fonds  prêté, et  d’où
+Tient  la  rente  payée  dans  les  emprunts  publics,  (f'oyle.T«d)leau  àla  fin  du  chapitre.)  >1- <
 
 gouveanement  qui  emprtaite^  promet  ou lue promet  pas  le  remboursement  du  principal  ; dans  <e dentier  caa.,‘il  se  noonaatt  débiteur  euwers  le  pi'êteur d'une  rente  qu’on  nomme  perpétneUe.^  Quant  aux emprunts,  remboursablos,  ils  ont  été  variés  à rinfioâ
 
@@ -5032,13 +5144,15 @@ aucune  prime  d’^Ufance  pour^  couvrir  le  ri^ue  au-
 
 quel  leurs  fonds  sont  exposés:,  et  qu’ils  regardent  ce risque  comme  nul.  Le  crédit  ne  s’élève  à ce  haut  degré que  lorsque  le  gouvernement , par  sa  fonne , ne peut  pas  aisément  violer  ses  promesses,  et  lorsque d’ailleurs  on  lui  connaît  des  ressources  égales  à ses besoins.  C’est  pour  cette  dernière  raison  que  le  crédit public  est  faible  partout  où  les  comptes  financiers  de la  nation  ne  sont  pas  connus  de  tout  le  monde.
 
-lii  où  le  pouvoir  réside  entre  les  mains  d’un  seul homme,  il  est  difficile  que  le  gouvernement  jouisse d'un  grand  crédit.  Il  ne  peut  ofitir  pour  gage  que  la bonne  volonté  du  monarque.  Sous  un  gouvernement ' où  le  pouvoir  législatif  réside  dans  le  peuple  ou  bien dans  ses  représentans , on  a de  plus  pour  garantie  les intérêts  du  peuple  qui  est  créancier,  comme  composé • de  particuliers,  eu  même  temps  qu’il  est  débiteur comme  formant  une  nation , et  qui  ne  saurait  recevoir ce  qui  lui  est  dû  sous  la  première  de  ces  qualités,  à moins  de  le  payer  sous  la  seconde.  Cette  seule  considération peut  faire  présumer  qu’à  une  époque  où  Jes grandes  entreprises  ne  s’achèvent  qu'à  grands  frais , et  où  de  très-grands  frais  ne  peuvent  être  soutenus que  par  des  emprunts , les  gouvernemens  représentatifs prendront  un  ascendant  marqué  dans  le  système politique , à cause  de  leurs  ressources  financières , et indépendamment  de  toute  autre  circonstance.
+lii  où  le  pouvoir  réside  entre  les  mains  d’un  seul homme,  il  est  difficile  que  le  gouvernement  jouisse d'un  grand  crédit.  Il  ne  peut  ofitir  pour  gage  que  la bonne  volonté  du  monarque.  Sous  un  gouvernement
+' où  le  pouvoir  législatif  réside  dans  le  peuple  ou  bien dans  ses  représentans , on  a de  plus  pour  garantie  les intérêts  du  peuple  qui  est  créancier,  comme  composé • de  particuliers,  eu  même  temps  qu’il  est  débiteur comme  formant  une  nation , et  qui  ne  saurait  recevoir ce  qui  lui  est  dû  sous  la  première  de  ces  qualités,  à moins  de  le  payer  sous  la  seconde.  Cette  seule  considération peut  faire  présumer  qu’à  une  époque  où  Jes grandes  entreprises  ne  s’achèvent  qu'à  grands  frais , et  où  de  très-grands  frais  ne  peuvent  être  soutenus que  par  des  emprunts , les  gouvernemens  représentatifs prendront  un  ascendant  marqué  dans  le  système politique , à cause  de  leurs  ressources  financières , et indépendamment  de  toute  autre  circonstance.
 
 A considérer  les  ressources  d’un  gouvernement,  il mérite  plus  de  confiance  qu’un  particulier.  Les  revenus d'un  particulier  peuvent  lui  manquer  tout  à coup,
 
 Digitized  by  Googlç,
 
-DE  lA  COUSOTffUfATION  DES  RICHESSES.  .^77 OU  du  moins  en  si  grande  partie , qu’il  demeure  hors d’état  d'acquitter  ses  engagemens.  Des  faillites  nombreuses dans  le  commerce , des  événemens  majeurs , des  fléaux  , des  procès , des  injustices , peuvent  ruiner un  particulier;  tandis  que  les  revenus  d’un  gouvernement se  fondent  sur  des  tributs  imposés  à un  si grand  nombre  de  contribuables , que  les  malheurs particuliers  de  ceux  - ci  ne  peuvent  compromettre qu’une  faible  portion  du  revenu  public.
+DE  lA  COUSOTffUfATION  DES  RICHESSES.  .^77
+OU  du  moins  en  si  grande  partie , qu’il  demeure  hors d’état  d'acquitter  ses  engagemens.  Des  faillites  nombreuses dans  le  commerce , des  événemens  majeurs , des  fléaux  , des  procès , des  injustices , peuvent  ruiner un  particulier;  tandis  que  les  revenus  d’un  gouvernement se  fondent  sur  des  tributs  imposés  à un  si grand  nombre  de  contribuables , que  les  malheurs particuliers  de  ceux  - ci  ne  peuvent  compromettre qu’une  faible  portion  du  revenu  public.
 
 On  peut  remarquer  eu  outre  que  l’opinion  des  prêteurs , comme  toute  autre  opinion  des  liommes , est beaucoup  plus  influencée  par  les  impressions  présentes que  par  toute  autre  considération  ; on  ne  profite pas  des  expériences  qui  ne  sont  pas  très-récentes , ni  des  prévoyances  qu’il  faut  étendre  trop  loin.  L’éjiorme  abus  de  confiance  que  le  gouvernement  français avait  fait,  en  lyai , à l’occasion  de  son  papiermonnaie  et  des  actions  du  Mississipi,  ne  l’empêcha pas  de  trouver  à emprunter  facilement  200  millions en  1759;  et  les  banqueroutes  de  l’abbé  Terrai  eii 1772,  n’apportèrent  aucun  obstacle  aux  emprunts qu’on  fit  en  1778 , et  toutes  les  années  suivantes.
 
@@ -5179,7 +5293,8 @@ Les  princes  qui , coinnic  les  potentats  de  l’Asie , désespèrent d’av
 
 Un  trésor  est  la  valeur  présente  d’un  revenu  passé, comme  un  emprunt  est  la  valeur  présente  d’un  revenu  t futur.  L’un  et  l’autre  servent  à subvenir  aux  besoins extraordinaires.  - ■
 
-Un  trésor  ne  contribue  pas  toujours  à la  sûreté  du gouvernement  qui  le  possède.  Il  attiie  le  danger.  Il est  rare  qu’il  serve  au  dessein  pour  lequel  il  a été amassé.  Le  trésor  formé  par  Charles  V,  roi  de  France, devint  la  proie  de  son  frère  le  duc  d’Anjou;  celui  que le  pape  Paul  II  destinait  à combattre  les  Turcs  et  à •les  repousser  en  Asie , favorisa  les  débordeinens  de Sixte  IV  et  de  ses  neveux;  celui  que  Henri  IV  réservait à l’abaissement  de  la  maison  d’Autriche,  fut  employé aux  profusions  des  favoris  de  la  reine-mère  ; et plus  récemment  les  épargnes  qui  devaient  consolider la  monarchie  de  Frédéric  II , roi  de  Prusse,  ont  servi à l’ébranler.
+Un  trésor  ne  contribue  pas  toujours  à la  sûreté  du gouvernement  qui  le  possède.  Il  attiie  le  danger.  Il est  rare  qu’il  serve  au  dessein  pour  lequel  il  a été amassé.  Le  trésor  formé  par  Charles  V,  roi  de  France, devint  la  proie  de  son  frère  le  duc  d’Anjou;  celui  que le  pape  Paul  II  destinait  à combattre  les  Turcs  et  à •les  repousser  en  Asie , favorisa  les  débordeinens  de
+Sixte  IV  et  de  ses  neveux;  celui  que  Henri  IV  réservait à l’abaissement  de  la  maison  d’Autriche,  fut  employé aux  profusions  des  favoris  de  la  reine-mère  ; et plus  récemment  les  épargnes  qui  devaient  consolider la  monarchie  de  Frédéric  II , roi  de  Prusse,  ont  servi à l’ébranler.
 
 II.  2j
 
@@ -5197,7 +5312,8 @@ Digitized  by  Google
 
 TABLE  ANALYTIQUE
 
-DES  CHAPITRES  ET  DES  PRINCIPALES  MATIÈRES Contenues  dans  les  Livres  II  et  III  du  Traitjé
+DES  CHAPITRES  ET  DES  PRINCIPALES  MATIÈRES
+Contenues  dans  les  Livres  II  et  III  du  Traitjé
 
 «’ÉCOHOMIE  POLITIQUK.
 
@@ -5297,7 +5413,8 @@ peu  d’effet , et  pourquoi a6
 
 La  demande  de  cette  denrée  n’augmente  pas  en  proportion des  richesses  que  les  nations  acquièrent , et  pourquoi  aS
 
-L’or  est  moins  demandé  à proportion  que  l'argent. . . 3o La  demande  des  métaux  précieux  s’accroît  par  la  déperdition  ibitf-
+L’or  est  moins  demandé  à proportion  que  l'argent. . . 3o
+La  demande  des  métaux  précieux  s’accroît  par  la  déperdition  ibitf-
 
 Des  variations  futures  qu’on  peut  prévoir  dans  leur  valeur  3 1
 
@@ -5634,7 +5751,8 @@ Diyiiizôcl  by  GoOglé
 
 LIVRE  II.
 
-Les  propriélaires  jouissent  d’un  monopole  naturel  par  rapport aux  fermiers  , dont  le  nombre  u'est  pas  nécessairement borné  comme  celui  des  biens  à louer. . . page  14* Par-là  les  citconstanees  favorables  ou  contraires  au  fonds
+Les  propriélaires  jouissent  d’un  monopole  naturel  par  rapport aux  fermiers  , dont  le  nombre  u'est  pas  nécessairement borné  comme  celui  des  biens  à louer. . . page  14*
+Par-là  les  citconstanees  favorables  ou  contraires  au  fonds
 
 de  terre  le  sont  toujours  au  propriétaire l43
 
@@ -5779,7 +5897,8 @@ La  consommation  annuelle  s’entend  de  la  consommation
 
 /joo  TAr.i-E  AWi  Yrrrjri'.
 
-brute,  sans  déduction  des  valeurs  reproduites;  et  par conséquent  elle  comprend  les  exportations...  page  i8G Le  produit  brut  étant , relativement  à une  nation  , la  même chose  que  le  produit  net,  la  consommation  du  produit net  est  dans  le  fait  la  consommation  du  produit  brut.
+brute,  sans  déduction  des  valeurs  reproduites;  et  par conséquent  elle  comprend  les  exportations...  page  i8G
+Le  produit  brut  étant , relativement  à une  nation  , la  même chose  que  le  produit  net,  la  consommation  du  produit net  est  dans  le  fait  la  consommation  du  produit  brut.
 
 ( Note.  ) ibid,
 
@@ -5970,7 +6089,8 @@ t
 
 Le  ppblic  consomme  principalement  des  prodpits  ignnatériels , soit  des  services  rendns  par  des  hommes , des terres  , op  des  capitapx ibid.
 
-Le  ppblic  fait  peu  de  consommations  reproductives. . a56 Des  Dépenses  relatives  à Fadnùnistration  civile  et  judiciaire  257
+Le  ppblic  fait  peu  de  consommations  reproductives. . a56
+Des  Dépenses  relatives  à Fadnùnistration  civile  et  judiciaire  257
 
 C'est  le  peuple  qui  paie  la  représentation  qu'il  exige  dans ses  magistrats ibid.
 
@@ -6334,7 +6454,8 @@ Chap.  9.  De  la  Dette  publique 366
 effets  généraux ibid.
 
 Un  particulier  emprunte  souvent  pour  faire  valoir  ; un gouvernement  emprunte  toujours  pour  consommer,  ibiil.
-Ce  n’est  pas  le  paiement  des  arrérages  qui  appauvrit une  nation  : c’est  la  consommation  du  principal.. . 36y Les  emprunts  publics  sont  remboursables  en  différentes
+Ce  n’est  pas  le  paiement  des  arrérages  qui  appauvrit une  nation  : c’est  la  consommation  du  principal.. . 36y
+Les  emprunts  publics  sont  remboursables  en  différentes
 
 façons,  ou  non-remboursables ibid.
 
@@ -6382,7 +6503,8 @@ FIN  DE  LA  TABLE  AHALYTIQDl.
 
 Oigitized  bv  Hooglc
 
-' portion  de  revenu  estj 'eçue  et  consommée  par
+' portion  de  revenu  estj
+'eçue  et  consommée  par
 
 riétaire  du  fonds  qui  l’a
 Fonds  oéni
@@ -6479,7 +6601,8 @@ jours  le  même  sens , si  les  objets  sont  envisagés sous  toutes  leurs  
 
 Pour  la  commodité  des  lecteurs  qui  voudraient étudier  de  suite  et  méthodiquement  l’Épitome  , voici  l’ordre  dans  lequel  elles  doivent  en  lire  les articles.  On  s’apercevra  que  cet  ordre  leur  présente d’abord  les  notions  relatives  à la  nature  des richesses,  puis  à leur  production , à leur  distribution, et  finalement  à leur  consommation.
 
-ORDar  DANS  LEQUEL  IL  CONVIENT  DF.  LIRE  l’ePITOME  , SI  l’on  veut  le  lire  AlêTHOUIQUEMENT.
+ORDar  DANS  LEQUEL  IL  CONVIENT  DF.  LIRE  l’ePITOME  ,
+SI  l’on  veut  le  lire  AlêTHOUIQUEMENT.
 
 Principes  qui  ont  rapport  à la  nature  et  à la circulation  des  Richesses.
 
@@ -6693,7 +6816,8 @@ Digitized  by  Google
 
 reproduits  pour  être  consommés  de  nouveau.  Les capitaux  accumules  sont  en  general  consommés reproductivement  ; car  un  accumulateur  est  rarement dispose  à sacrifier  les  profits  que  peuvent lui  procurer  ses  épargnes  (i).
 
-Lorsqu’il  les  fait  valoir  lui -même,  il  en  tire ' communément  les  profits , indépendamment  des profits  de  Xindustrie  qu’il  y met.
+Lorsqu’il  les  fait  valoir  lui -même,  il  en  tire
+' communément  les  profits , indépendamment  des profits  de  Xindustrie  qu’il  y met.
 
 Lorsqu’il  place  ses  épargnes , l’emprunteur  lui paie  un  intérêt  qui  est  le  prix  du  service  productif du  capital , et  représente  les  profits  de  ce  capital.
 
@@ -6701,7 +6825,8 @@ Dans  ce  dernier  cas , si  l’emprunteur  ne  fesait pas  travailler  reprodu
 
 Les  produits  immatériels  ne  sont  pas  susceptibles d’accumulation , parce  qu’ils  sont  consommés  en même  temps  qu’ils  sont  produits.
 
-Agens  de  la  PRODUCrroN  (comprenant  les  Agess HATüHELs).  Ce  sotaV industrie , les  capitaux,  les terres  et  autres  agens  naturels , par  le  moyen  desquels on  donne  de  la  valeur  aux  choses , ou  bien l’on  augmente  la  valeur  quelles  ont  déjà.
+Agens  de  la  PRODUCrroN  (comprenant  les  Agess
+HATüHELs).  Ce  sotaV industrie , les  capitaux,  les terres  et  autres  agens  naturels , par  le  moyen  desquels on  donne  de  la  valeur  aux  choses , ou  bien l’on  augmente  la  valeur  quelles  ont  déjà.
 
 (i)  On  voit  que  l’épargne  ne  nuit  point  à la  consommation qui  s'accroît , an  contraire  , de  tous  les  profits  faits  par  l’accumulateur et  par  les  industrieux  qui  ont  fait  valoir  son épargne.
 
@@ -6734,11 +6859,14 @@ Lorsque  la  concurrence  a fait  baisser  le  prix  du produit,  l’augmentati
 
 Agent  de  la  circulation.  Voyez  Monnaie  : c’est une  même  chose.  '
 
-AGniCULTÜRE,  AGRICULTEUR,  etC.  4^7 Agriculture  , ou  Industrie  agricole.  C’est  l’industrie qui  provoque  la  production  des  matières  bfutes , ou  simplement  les  recueille  des  mains  de  la  nature.
+AGniCULTÜRE,  AGRICULTEUR,  etC.  4^7
+Agriculture  , ou  Industrie  agricole.  C’est  l’industrie qui  provoque  la  production  des  matières  bfutes , ou  simplement  les  recueille  des  mains  de  la  nature.
 
 Sous  ce  dernier  rapport,  cette  industrie  embrasse des  Ircuva/ux  fort  étrangers  à la  culture  des champs , comme  la  chasse , la  pêche , le  métier  du mineur,  etc.
 
-Quand  un  agriculteur  façonne  ou  transforme  ses matières  premières , comme  Je  paysan  qui  fait  ses ' fromages , il  est  dans  ce  moment* là  un  vrai  manu-Jacturier.  Lorsqu’il  les  transporte,  il  est  jusqu’à  ce point-là  négociant.
+Quand  un  agriculteur  façonne  ou  transforme  ses matières  premières , comme  Je  paysan  qui  fait  ses
+' fromages , il  est  dans  ce  moment* là  un  vrai  manu-
+Jacturier.  Lorsqu’il  les  transporte,  il  est  jusqu’à  ce point-là  négociant.
 
 Agriculteur  ou  Cultivateur.  Voyez  ce  mot.
 
@@ -7048,11 +7176,14 @@ tCIlAîfGE,
 
 E
 
-ÉcnANGES.  Les  échangés , en  Économie  politique , ne  sont  pas  une  fin , mais  un  moyen.  La  marche essentielle  des  valeurs  est  d’être  produites , distribuées et  consommées.  Si  chacun  créait  tous  les produits  dont  il  a besoin,  et  les  consommait,  il n’y  aurait  poin^  d’échanges.  Ce  qui  les  rend  indispensables , c’est  que  tout  le  monde  ayant  besoin , pour  sa  consommation,  de  beaucoup  de  produits (Jifférens,  et  ne  s’occupant  à en  créer  qu’un  petit nombre,  quelquefois  un  seul  (comme  fait  un  Jà-■ bricant  d’étoffes),  quelquefois  même  une  portion ' d’un  produit  (comme  fait  un  teinturier),  on  est obligé  de  se  défaire  par  l’échange  (par  la  vente) de  ce  qu’on  fait  de  ^trop , et  de  se  procurer  par l’échange  (par  l’achat)  ce  qu’on  ne  lait  pas.
+ÉcnANGES.  Les  échangés , en  Économie  politique , ne  sont  pas  une  fin , mais  un  moyen.  La  marche essentielle  des  valeurs  est  d’être  produites , distribuées et  consommées.  Si  chacun  créait  tous  les produits  dont  il  a besoin,  et  les  consommait,  il n’y  aurait  poin^  d’échanges.  Ce  qui  les  rend  indispensables , c’est  que  tout  le  monde  ayant  besoin , pour  sa  consommation,  de  beaucoup  de  produits
+(Jifférens,  et  ne  s’occupant  à en  créer  qu’un  petit nombre,  quelquefois  un  seul  (comme  fait  un  Jà-■ bricant  d’étoffes),  quelquefois  même  une  portion
+' d’un  produit  (comme  fait  un  teinturier),  on  est obligé  de  se  défaire  par  l’échange  (par  la  vente) de  ce  qu’on  fait  de  ^trop , et  de  se  procurer  par l’échange  (par  l’achat)  ce  qu’on  ne  lait  pas.
 
 La  monnaie  ne  sert  que  d’intermédiaire  : elle n’est  point  un  résultat.  Dans  la  réalité,  on  échange ce  qu’on  vend  contre  ce  qu’on  achète  ; la  vente  et l’achat  terminés , la  monnaie  n’est  pas  restée  , elle est  allée  prêter  son  office  à d’autres  conlractans.
 
-L’échange  qui  se  fait  de  deux  valeurs  égales n’augmente  ni  ne  diminue  la  masse  des  valeurs (des  richesses')  existantes  dans  la  société.  L’échange de  deux  valeurs  inégales  (c’est-à-dire  l’échange ou  l’un  des  échangistes  dupe  l’autre)  ne  change rien  non  plus  à la  somme  des  valeurs  sociales , bien  qu’il  ajoute  à la  fortune  de  l'un  ce  qu’il  ôte
+L’échange  qui  se  fait  de  deux  valeurs  égales n’augmente  ni  ne  diminue  la  masse  des  valeurs
+(des  richesses')  existantes  dans  la  société.  L’échange de  deux  valeurs  inégales  (c’est-à-dire  l’échange ou  l’un  des  échangistes  dupe  l’autre)  ne  change rien  non  plus  à la  somme  des  valeurs  sociales , bien  qu’il  ajoute  à la  fortune  de  l'un  ce  qu’il  ôte
 
 Digilized  by  Google
 
@@ -7083,7 +7214,8 @@ Un  entrepreneur  ^industrie  manufacturière  est un  manufacturier.
 
 Un  entrepreneur  èUndustrie  commerciale  est un  négociant.  ,
 
-Ils  ne  sont  capitalistes  que  lorsque  le  capital  j ou  une  portion  du  capital  dont  ils  se  servent , leur appartient  : ils  sont  alors  à la  fois  capitalistes  et ‘ entrepreneurs.
+Ils  ne  sont  capitalistes  que  lorsque  le  capital  j ou  une  portion  du  capital  dont  ils  se  servent , leur appartient  : ils  sont  alors  à la  fois  capitalistes  et
+‘ entrepreneurs.
 
 Exportation.  C’est  l’action  de  faire  transporter  des marchandises  dans  l’étranger.
 
@@ -7115,7 +7247,8 @@ F
 
 Façons  productives.  C’est  l’action  au  moyen  de  laquelle {'industrie  humaine  crée  ou  augmente  {'utilité d’une  chose,  et  par-là  sa  valeur,
 
-. Les  opérations  du  savant,  de  X entrepreneur , de X ouvrier,  sont  des  façons  productives,  sans  les-
+. Les  opérations  du  savant,  de  X entrepreneur , de
+X ouvrier,  sont  des  façons  productives,  sans  les-
 
 %
 
@@ -7208,7 +7341,8 @@ Quand , pour  les  mêmes  frais  de  production , on obtient  plus  de  produit
 
 , En  étendant  par  la  pensée  cette  supposition  à tous  les  producteurs  et  à tous  les  produits , on trouvera  que  les  pwducteurs  conservant  le  même revenu,  et  les  produits  étant  réellement  moins chers,  tout  le  monde  est,  non  pas  de  nom,  mais de  fait , plus  riche.
 
-En  effet , la productiçn  étant  un  échange  où  l’on donne  les  frais  de  production  pour  recevoir  V utilité produite , il  résulte  que  plus  Xutililè  produite  est ' considérable  par  rapport  aux  frais  de  production,  et plus  l’échange  est  avantageux.
+En  effet , la productiçn  étant  un  échange  où  l’on donne  les  frais  de  production  pour  recevoir  V utilité produite , il  résulte  que  plus  Xutililè  produite  est
+' considérable  par  rapport  aux  frais  de  production,  et plus  l’échange  est  avantageux.
 
 Un  meilleur  emploi  des  agens  naturels  procure plus  a utilité  produite , relativement  aux  frais  de production , et  rend  par  conséquent  plus  avantageux l’échange  où  l’homme  reçoit  les  valeurs  créées contre  des  frais  de  production  (i).  ,
 
@@ -7335,7 +7469,8 @@ Lorsqu’une  marchandise  est  mise  en  vente  pour passer  entre  les  mains 
 
 Marché  : lieu  où  l’on  trouve  à échanger,  ou,  si  l’on veut , à vendre  ses  produits.
 
-En  Économie  politique , ce  n’est  pas  seulement le  lieu  où  l’on  se  rassemble  matériellement  pour vendre  et  acheter  : c’est  le  lieu  quelconque  où  il  se présente  des  acheteurs.  Ainsi  l’ Angleterre  est  un marché  pour  le  thé  de  Chine;  et  l’Asie  est  un marché  pour  les  métaux  précieux  du  Nouveau-Monde  (i).
+En  Économie  politique , ce  n’est  pas  seulement le  lieu  où  l’on  se  rassemble  matériellement  pour vendre  et  acheter  : c’est  le  lieu  quelconque  où  il  se présente  des  acheteurs.  Ainsi  l’ Angleterre  est  un marché  pour  le  thé  de  Chine;  et  l’Asie  est  un marché  pour  les  métaux  précieux  du  Nouveau-
+Monde  (i).
 
 Matière  imposable.  C’est  la  valetHjff^àes  produits parmi  lesquels  se  puise  le  montant  de  \ impôt.  Ainsi
 
@@ -7411,7 +7546,8 @@ Prêt  : acte  par  lequel  on  cède  la  jouissance  temporaire d’une  chose
 
 Dans  le  prêt  à intérêt,  la  jouissance  du  capital est  payée  par  \ intérêt.
 
-La  chose  prêtée , dans  ce  cas , est  la  valeur  de  la marchandise , et  non  pas  la  marchandise  elle-' même  sous  la  forme  de  laquelle  le  prêt  a été  fait.
+La  chose  prêtée , dans  ce  cas , est  la  valeur  de  la marchandise , et  non  pas  la  marchandise  elle-
+' même  sous  la  forme  de  laquelle  le  prêt  a été  fait.
 
 PRIX.
 
@@ -7439,7 +7575,8 @@ Digilized  by  Google
 
 PRÔl^UCTtUR  , PRODUCTIOÏf.  4ôS
 
-par  le  débat  contradictoire  qui  s’dlève  entre  ceux qui  ont  besoin  de  vendre,  et  ceux  qui  ont  besoin d’acheter.  Il  est  toujours  relatij',  mais  tend  constamment à se  rapprocher  du  prix  naturel.  (Voyez Quantité  ojferte , Quantité  demandée.  )
+par  le  débat  contradictoire  qui  s’dlève  entre  ceux qui  ont  besoin  de  vendre,  et  ceux  qui  ont  besoin d’acheter.  Il  est  toujours  relatij',  mais  tend  constamment à se  rapprocher  du  prix  naturel.  (Voyez
+Quantité  ojferte , Quantité  demandée.  )
 
 Producteur  : c’est  le  possesseur  d’un  des  trois  grands agens  de  la  production  : soit  un  possesseur  ùlindustrie , soit  un  possesseur  de  capitaux,  soit  un possesseur  de  fonds  de  terre.
 
@@ -7467,7 +7604,8 @@ Lorsque  la  production  s’augmente,  tandis  que les  frais  de  production  
 
 Oui.
 
-Mais  la  valeur  ainsi  produite  n’est  pas  dans  le produit  : elle  est  dans  le  revenu  qui  achète  le  p'ro^ Huit.  Ce  revenu  achetant  un  produit  où  il  y a plus futilité , sans  pour  cela  le  payer  plus  cher,  est  plus grand  par  rapport  à cet  objet  de  dépense.  La  richesse s’accroît  aussi-bien  de  ce  que  les  produits baissent  en  valeur , que  de  ce  que  les  revenus  des consommateurs  augmentent  ; ou  plutôt  les  revenu.^ croissent  toujours  de  tout  ce  que  les  produits baissent;  ces  deux  valeurs  étant  nécessairement corrélatives.
+Mais  la  valeur  ainsi  produite  n’est  pas  dans  le produit  : elle  est  dans  le  revenu  qui  achète  le  p'ro^
+Huit.  Ce  revenu  achetant  un  produit  où  il  y a plus futilité , sans  pour  cela  le  payer  plus  cher,  est  plus grand  par  rapport  à cet  objet  de  dépense.  La  richesse s’accroît  aussi-bien  de  ce  que  les  produits baissent  en  valeur , que  de  ce  que  les  revenus  des consommateurs  augmentent  ; ou  plutôt  les  revenu.^ croissent  toujours  de  tout  ce  que  les  produits baissent;  ces  deux  valeurs  étant  nécessairement corrélatives.
 
 Tout  ce  qui  se  produit  se  consomme , parce
 
@@ -7568,7 +7706,8 @@ Elle  offre  aux  hommes  le  plus  grand  des  encouragemens  pour  acquérir  
 
 Q
 
-Quantité  demandée.  C’est  l’un  des  fondemens  de  la 'valeur  des  choses.
+Quantité  demandée.  C’est  l’un  des  fondemens  de  la
+'valeur  des  choses.
 
 En  chaque  lieu,  relativement  à chaque  chose, c’est  la  quantité  de  cette  chose  qu’on  est  disposé  à se  procurer  par  l’échange  , lorsqu’à  cette  disposition se  trouvent  joints  les  moyens  de  l’acquérir.
 
@@ -7660,7 +7799,8 @@ REVENU.  477
 
 On  vend  de  cette  manière  le  service  productif de  ses  terres , de  ses  capitaux  ou  de  son  industrie , dont  les  produits  sont  dès-lors  au  compte  de  \entrepreneur.
 
-La  somme  de  toutes  les  portions  de  revenus qu’un  producteur  retire  dans  le  cours  d’une  année (soit  par  la  vente , soit  par  l’usage  qu’il  fait  des  services productifs  de  son  industrie,  de  ses  capitaux ou  de  ses  terres')  forme  son  revenu  annuel.
+La  somme  de  toutes  les  portions  de  revenus qu’un  producteur  retire  dans  le  cours  d’une  année
+(soit  par  la  vente , soit  par  l’usage  qu’il  fait  des  services productifs  de  son  industrie,  de  ses  capitaux ou  de  ses  terres')  forme  son  revenu  annuel.
 
 Les  revenus  de  tous  les  particuliers  dont  se composent  une  nation , forment  le  revenu  de  cette nation.
 

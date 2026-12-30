@@ -60,7 +60,9 @@ CHAPTER II - Of Prophets.
 A mistake to suppose that prophecy can give knowledge of phenomena
 
 Certainty of prophecy based on:
-(1) Vividness of imagination, (2) A Sign, (3) Goodness of the Prophet.
+(1) Vividness of imagination,
+(2) A Sign,
+(3) Goodness of the Prophet.
 
 Variation of prophecy with the temperament and opinions of the individual.
 
@@ -429,7 +431,8 @@ CHAPTER II. - OF PROPHETS.
 
 (138) Lastly, we should say exactly the same of the apostolic signs and reasonings, but there is no need to go further into the subject. (139) If I were to enumerate all the passages of Scripture addressed only to individuals, or to a particular man's understanding, and which cannot, without great danger to philosophy, be defended as Divine doctrines, I should go far beyond the brevity at which I aim. (140) Let it suffice, then, to have indicated a few instances of general application, and let the curious reader consider others by himself. (141) Although the points we have just raised concerning prophets and prophecy are the only ones which have any direct bearing on the end in view, namely, the separation of Philosophy from Theology, still, as I have touched on the general question, I may here inquire whether the gift of prophecy was peculiar to the Hebrews, or whether it was common to all nations. (142) I must then come to a conclusion about the vocation of the Hebrews, all of which I shall do in the ensuing chapter.
 
-CHAPTER III.  OF THE VOCATION OF THE HEBREWS, AND WHETHER THE GIFT OF PROPHECY WAS PECULIAR TO THEM.
+CHAPTER III.  OF THE VOCATION OF THE HEBREWS, AND
+WHETHER THE GIFT OF PROPHECY WAS PECULIAR TO THEM.
 
 (1) Every man's true happiness and blessedness consist solely in the enjoyment of what is good, not in the pride that he alone is enjoying it, to the exclusion of others. (2) He who thinks himself the more blessed because he is enjoying benefits which others are not, or because he is more blessed or more fortunate than his fellows, is ignorant of true happiness and blessedness, and the joy which he feels is either childish or envious and malicious. (3) For instance, a man's true happiness consists only in wisdom, and the knowledge of the truth, not at all in the fact that he is wiser than others, or that others lack such knowledge: such considerations do not increase his wisdom or true happiness.
 

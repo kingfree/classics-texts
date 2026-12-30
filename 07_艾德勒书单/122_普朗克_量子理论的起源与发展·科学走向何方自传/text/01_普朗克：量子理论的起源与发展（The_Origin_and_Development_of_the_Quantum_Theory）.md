@@ -143,7 +143,8 @@ Phys._ 60, p. 577, 1897.
 
 Since
 
-[Illustration: StartFraction 1 Over upper T EndFraction equals StartFraction d upper S Over d upper U EndFraction,]
+[Illustration: StartFraction 1 Over upper T EndFraction equals
+StartFraction d upper S Over d upper U EndFraction,]
 
 where _S_ is the entropy of the resonator, we have for _R_ as used in the text:
 
@@ -172,7 +173,10 @@ StartFraction upper U squared Over c EndFraction,]
 
 then by integration,
 
-[Illustration StartFraction 1 Over upper T EndFraction equals StartFraction d upper S Over d upper U EndFraction equals StartFraction 1 Over b EndFraction log left brace 1 plus StartFraction b c Over upper U EndFraction right brace]
+[Illustration StartFraction 1 Over upper T EndFraction equals
+StartFraction d upper S Over d upper U EndFraction equals StartFraction
+1 Over b EndFraction log left brace 1 plus StartFraction b c Over upper
+U EndFraction right brace]
 
 whence the radiation formula,
 

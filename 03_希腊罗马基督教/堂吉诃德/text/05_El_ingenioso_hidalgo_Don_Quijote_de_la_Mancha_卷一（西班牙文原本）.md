@@ -52,13 +52,15 @@ D,  DOMINGO  ABEJA
 
 TOMO   I
 
-SARRIÁ-BAROELONA Tipografía  y  Librería  Salesianas
+SARRIÁ-BAROELONA
+Tipografía  y  Librería  Salesianas
 
 ES  PROPIEDAD
 
 INTRODUCCIÓN
 
-Al  tratar  del  más  ilustre  de  los  escritores  españoles, toda  pluma,  según  la  expresión  de  Gil de  Zarate,  se  siente  desfallecida;  tanto  se  lia dicho  además  acerca  de  sus  obras,  tan  conocidas son,  tan  estudiadas  están,  que  en  vano  se  buscarían nuevos  encomios,  y  no  hay  para  qué  extenderse demasiado  en  materia  sobre  la  cual  nada queda  por  decir.  En  consecuencia  seremos  breves: Principiaremos  por  bosquejar  su  vida,  siguiendo ora  al  erudito  Don  Martín  Fernández Navarrete,  ora  al  docto  y  diligentísimo  analizador del  Quijote  Don  Juan  Eugenio  Hartzenbusch, y  tras  unas  pocas  observaciones,  autorizadas por  literatos  de  primer  orden,  declararemos en  dos  palabras  el  motivo  que  nos  ha  inducido á  publicar  la  edición  presente.
+Al  tratar  del  más  ilustre  de  los  escritores  españoles, toda  pluma,  según  la  expresión  de  Gil de  Zarate,  se  siente  desfallecida;  tanto  se  lia dicho  además  acerca  de  sus  obras,  tan  conocidas son,  tan  estudiadas  están,  que  en  vano  se  buscarían nuevos  encomios,  y  no  hay  para  qué  extenderse demasiado  en  materia  sobre  la  cual  nada queda  por  decir.  En  consecuencia  seremos  breves: Principiaremos  por  bosquejar  su  vida,  siguiendo ora  al  erudito  Don  Martín  Fernández
+Navarrete,  ora  al  docto  y  diligentísimo  analizador del  Quijote  Don  Juan  Eugenio  Hartzenbusch, y  tras  unas  pocas  observaciones,  autorizadas por  literatos  de  primer  orden,  declararemos en  dos  palabras  el  motivo  que  nos  ha  inducido á  publicar  la  edición  presente.
 
 Nació  Cervantes  en  Alcalá  de  Henares,  y  á  9 de  octubre  de  1547  fué  allí  bautizado  en  la  iglesia de  Santa  María  la  Mayor.  Sus  padres,  don
 
@@ -68,19 +70,25 @@ lio(lri<;o  (le  Cervantes  y  doña  Leonor  de  Cortina, aunque  de  noble  al
 
 hijo.
 
-Estudió  humanidades  con  el  presbítero  D.  Juan Lope  de  Hoyos  que  le  llamaba  su  caro  discípulo, por  sus  grandes  progresos  y  su  temprana  afición á  la  poesía,  en  la  cual,  sin  embargo,  á  pesar  de  su ingenio,  constantes  esfuerzos  y  extremada  afición jamás  pudo  elevarse  á  la  altura  de  los  célebres poetas  que  entonces  florecían  en  España.  Estos son  los  únicos  estudios  que  se  le  conocen;  pues aunque  se  dice  cursó  dos  años  en  Salamanca,  no está  probado;  y  aun  siendo  cierto  hubo  de  dejar las  aulas  de  aquella  famosa  universidad,  sin  duda á  causa  de  los  escasos  bienes  de  fortuna  de  sus padres,  y  de  la  necesidad  de  adoptar  algún  medio de  subsistencia.  No  obstante  conoció  á  fondo  los escritores  latinos;  adquirió  en  sus  viajes,  con  la lectura  y  trato  de  hombres  ilustrados,  gran  copia de  conocimientos,  y  sobre  todo  se  aficionó  extraordinariamente á  nuestros  poetas:  leyó  infinidad de  libros  de  caballería  y  cuantas  obras  de  entretenimiento se  conocían,  y  manifestó  particular  inclinación al  teatro  (lue  se  hallaba  entonces  en mantillas.  Pero  donde  más  aprendió  fué  en  el gran  libro  del  mundo,  y  á  él  debió  aquella  verdad que  reina  en  sus  escritos,  aquel  estilo  puro,  na-
+Estudió  humanidades  con  el  presbítero  D.  Juan
+Lope  de  Hoyos  que  le  llamaba  su  caro  discípulo, por  sus  grandes  progresos  y  su  temprana  afición á  la  poesía,  en  la  cual,  sin  embargo,  á  pesar  de  su ingenio,  constantes  esfuerzos  y  extremada  afición jamás  pudo  elevarse  á  la  altura  de  los  célebres poetas  que  entonces  florecían  en  España.  Estos son  los  únicos  estudios  que  se  le  conocen;  pues aunque  se  dice  cursó  dos  años  en  Salamanca,  no está  probado;  y  aun  siendo  cierto  hubo  de  dejar las  aulas  de  aquella  famosa  universidad,  sin  duda á  causa  de  los  escasos  bienes  de  fortuna  de  sus padres,  y  de  la  necesidad  de  adoptar  algún  medio de  subsistencia.  No  obstante  conoció  á  fondo  los escritores  latinos;  adquirió  en  sus  viajes,  con  la lectura  y  trato  de  hombres  ilustrados,  gran  copia de  conocimientos,  y  sobre  todo  se  aficionó  extraordinariamente á  nuestros  poetas:  leyó  infinidad de  libros  de  caballería  y  cuantas  obras  de  entretenimiento se  conocían,  y  manifestó  particular  inclinación al  teatro  (lue  se  hallaba  entonces  en mantillas.  Pero  donde  más  aprendió  fué  en  el gran  libro  del  mundo,  y  á  él  debió  aquella  verdad que  reina  en  sus  escritos,  aquel  estilo  puro,  na-
 
 INTRODUCCIÓN
 
 tural  y  fácil  á  par  que  pintoresco,  tan  distante de  la  afectación  que  contaminaba  á  los  demás  escritores.
 
-Apenas  había  concluido  Cervantes  sus  primeros estudios,  ansioso  de  correr  tierras,  quiso  probar fortuna,  y  aprovechando  la  ocasión  de  hallarse en  Madrid  el  cardenal  Aquaviva  con  una  misión de.l  Padre  Santo,  logró  entrar  en  su  servidumbre, y  marchó  con  él  á  Roma.  No  hubieron  sin  duda de  alegrarle  las  funciones  casi  domésticas  á  que tendría  que  sujetarse  en  la  casa  de  aquel  prelado; y  llevado  de  su  ardor  marcial,  se  alistó  soldado en  las  banderas  del  general  de  las  armas  del Papa,  Marco  Antonio  Colona,  en  ocasión  que  se estaba  concertando  contra  el  poder  musulmán  la famosa  liga  de  príncipes  cristianos  que  tuvo  feliz término  en  la  gran  batalla  de  Lepanto.  Asistió Cervantes  á  estajornada  en  las  galeras  del  mismo Colona:  hizo  prodigios  de  valor,  recibió  tres  heridas, dos  en  el  pecho  y  una  en  la  mano  izquierda que  le  dejó  manco;  y  mereció  que  Don  Juan  de Austria,  al  visitar  los  heridos,  le  aumentase  tres escudos  más  á  su  paga  ordinaria:  única  recompensa que  recibió  de  su  patria  el  hombre  (¡ue  tanto había  de  ilustrarla.
+Apenas  había  concluido  Cervantes  sus  primeros estudios,  ansioso  de  correr  tierras,  quiso  probar fortuna,  y  aprovechando  la  ocasión  de  hallarse en  Madrid  el  cardenal  Aquaviva  con  una  misión de.l  Padre  Santo,  logró  entrar  en  su  servidumbre, y  marchó  con  él  á  Roma.  No  hubieron  sin  duda de  alegrarle  las  funciones  casi  domésticas  á  que tendría  que  sujetarse  en  la  casa  de  aquel  prelado; y  llevado  de  su  ardor  marcial,  se  alistó  soldado en  las  banderas  del  general  de  las  armas  del
+Papa,  Marco  Antonio  Colona,  en  ocasión  que  se estaba  concertando  contra  el  poder  musulmán  la famosa  liga  de  príncipes  cristianos  que  tuvo  feliz término  en  la  gran  batalla  de  Lepanto.  Asistió
+Cervantes  á  estajornada  en  las  galeras  del  mismo
+Colona:  hizo  prodigios  de  valor,  recibió  tres  heridas, dos  en  el  pecho  y  una  en  la  mano  izquierda que  le  dejó  manco;  y  mereció  que  Don  Juan  de
+Austria,  al  visitar  los  heridos,  le  aumentase  tres escudos  más  á  su  paga  ordinaria:  única  recompensa que  recibió  de  su  patria  el  hombre  (¡ue  tanto había  de  ilustrarla.
 
 Continuó  Cervantes  en  las  mismas  banderas, hallóse  en  las  expediciones  de  Navarino,  Túnez y  la  Goleta;  y  agregado  después  á  las  tropas
 
 INTRODUCCIÓN
 
-españolas  de  la  guarnición  de  Ñapóles,  estuvo  en aquella  capital  hasta  el  año  1575.  Trató  entonces de  volver  á  España  con  el  objeto  de  reclamar  la recompensa  de  sus  servicios,  y  se  embarcó  en  la galera  Sol  con  un  hermano  suyo.  Pero  le  estaban reservados  nuevos  infortunios:  el  26  de  septiembre fué  la  galera  acometida  por  la  escuadra  de Arnaute  Mamí,  y  apresada,  después  de  una  vigorosa resistencia,  por  la  goleta  de  Arráez  Dalí, quedó  Cervantes  esclavo  de  este  caudillo  moro que  le  llevó  á  Argel,  y  haciéndole  cargar  de cadenas,  exigió  de  él  un  crecido  rescate,  por creerle  un  noble  y  rico  caballero,  á  causa  de  unas cartas  de  recomendación  para  el  rey  que  se  le habían  encontrado.
+españolas  de  la  guarnición  de  Ñapóles,  estuvo  en aquella  capital  hasta  el  año  1575.  Trató  entonces de  volver  á  España  con  el  objeto  de  reclamar  la recompensa  de  sus  servicios,  y  se  embarcó  en  la galera  Sol  con  un  hermano  suyo.  Pero  le  estaban reservados  nuevos  infortunios:  el  26  de  septiembre fué  la  galera  acometida  por  la  escuadra  de
+Arnaute  Mamí,  y  apresada,  después  de  una  vigorosa resistencia,  por  la  goleta  de  Arráez  Dalí, quedó  Cervantes  esclavo  de  este  caudillo  moro que  le  llevó  á  Argel,  y  haciéndole  cargar  de cadenas,  exigió  de  él  un  crecido  rescate,  por creerle  un  noble  y  rico  caballero,  á  causa  de  unas cartas  de  recomendación  para  el  rey  que  se  le habían  encontrado.
 
 Cinco  años  y  medio  sufrió  la  cautividad,  haciendo en  todos  ellos  prodigios  de  ingenio  y  valor para  escaparse,  tentativas  que  le  hubieran  costado la  vida,  á  no  ser  por  la  misma  admiración  que causó  en  los  moros  su  arrojo  y  osadía.  En  vano sus  padres  empeñaron  gran  parte  de  sus  bienes para  rescatarle;  sólo  pudo  serlo  su  hermano,  y  él no  consiguió  la  libertad  hasta  1580  en  que  le rescataron  los  religiosos  de  la  Trinidad,  dando al  efecto  en  oro  español  quinientos  escudos.
 
@@ -92,18 +100,21 @@ cimientos  adquiridos  en  sus  viajes  por  Italia;  y aunque  continuó  sirvi
 
 La  primera  obra  que  dio  á  luz  fué  la  Galatea, novela  pastoril,  publicada  en  1584,  año  en  que se  casó,  en  la  villa  de  Esquivas,  con  doña  Catalina de  Palacios  Salazar.
 
-A  los  cuatro  años  (1588)  pasó  Cervantes  á Sevilla  y  fué  nombrado  comisario  proveedor  de víveres  para  las  armadas  y  flotas  de  Indias;  fué después  cobrador  de  alcabalas:  cargos  uno  y  otro de  poco  valor,  de  que  no  sacó  gran  provecho  ni honra.  Llamado  á  principios  de  1603  á  la  Corte, que  era  entonces  Valladolid,  para  satisfacer  á cargos  que  se  le  hacían  por  un  descubierto  de dos  mil  y  pico  de  reales,  que  satisfizo,  allí  residía cuando  salió  á  luz  en  Madrid  la  Primera  Parte de  su  libro  inmortal,  justamente  titulado  Ingenioso, Impreso  en  1605,  la  nación  comprendió  su valor  y  lo  aplaudió  con  entusiasmo.  Publicáronse en  ese  mismo  año  seis  ediciones,  y  á  poco  tiempo su  boga  fué  inmensa,  y  la  fama  del  autor  voló por  todas  partes.
+A  los  cuatro  años  (1588)  pasó  Cervantes  á
+Sevilla  y  fué  nombrado  comisario  proveedor  de víveres  para  las  armadas  y  flotas  de  Indias;  fué después  cobrador  de  alcabalas:  cargos  uno  y  otro de  poco  valor,  de  que  no  sacó  gran  provecho  ni honra.  Llamado  á  principios  de  1603  á  la  Corte, que  era  entonces  Valladolid,  para  satisfacer  á cargos  que  se  le  hacían  por  un  descubierto  de dos  mil  y  pico  de  reales,  que  satisfizo,  allí  residía cuando  salió  á  luz  en  Madrid  la  Primera  Parte de  su  libro  inmortal,  justamente  titulado  Ingenioso, Impreso  en  1605,  la  nación  comprendió  su valor  y  lo  aplaudió  con  entusiasmo.  Publicáronse en  ese  mismo  año  seis  ediciones,  y  á  poco  tiempo su  boga  fué  inmensa,  y  la  fama  del  autor  voló por  todas  partes.
 
 8  INTRODUCCIÓN
 
 Había  censurado  Cervantes  en  el  prólogo  de su  obra  y  en  el  cuerpo  de  ella,  además  de  los vicios  en  que  abundaban  los  libros  de  caballerías, principal  objeto  del  Don  Quijote,  las  impropiedades y  desarreglo  de  muclias  composiciones  dramáticas, y  la  desacertada  mezcla  de  lo  sagrado con  lo  profano  en  novelas.  Resentido  vivamente de  ello  un  escritor,  que  ocultó  su  nombre,  publicó en  Tarragona  el  año  1614  un  segundo  tomo de  Don  Quijote,  cuando  tenía  Cervantes  escritos cincuenta  y  ocho  capítulos  de  su  Segunda  Parte, que  no  pasa  de  setenta  y  cuatro.  Contaba  Cervantes á  la  sazón  sesenta  y  siete  años,  vividos entre  penalidades  y  apuros,  y  hallábase  enfermo.
-Grande  inquietud  hubo  de  producirle  la  publicación de  un  libro,  cuyo  autor  aseguraba  desvergonzadamente en  su  prólogo  (¡ue  le  quitaría  la ganancia,  como  si  fuera  cosa  de  poco  momento privar  de  recursos  á  una  familia  pobre  ^ ;  sea  lo que  fuere,  lo  cierto  es  que  Miguel  de  Cervantes Saavedra,  que,  habiendo  concebido  el  gran  pensa-
+Grande  inquietud  hubo  de  producirle  la  publicación de  un  libro,  cuyo  autor  aseguraba  desvergonzadamente en  su  prólogo  (¡ue  le  quitaría  la ganancia,  como  si  fuera  cosa  de  poco  momento privar  de  recursos  á  una  familia  pobre  ^ ;  sea  lo que  fuere,  lo  cierto  es  que  Miguel  de  Cervantes
+Saavedra,  que,  habiendo  concebido  el  gran  pensa-
 
 '  El  autor  de  esta  produccióu  grosera  ('■  insultante ocultó  su  verdadero  nombre  bajo  el  pseudónimo  de  Alonso Fernández  de  Avellaneda.  El  Quijote  de  Avellaneda, dice  Ticknor  ( HíhI.  de  la  lit.  esp.)  aunque  no  falto  enteramente de  mérito,  es  im  general  insulso  y  pesado,  y de  seguro  estaría  ya  olvidado  completamente  á  no  ser por  BU  enlace  con  la  eterna  fama  del  i^uijute.
 
 INTRODUCCIÓN
 
-miento  del  Quijote,  merecía  cuando  menos  que se  le  dejara  completarlo,  concluyó  sobresaltadamente  su  obra,  la  dio  á  luz  en  1615  después  de noviembre,  y  murió  á  23  de  abril  de  1616  en  la casa  esquina  á  la  calle  de  León,  donde  hoy  ve Madrid  la  medalla  de  mármol,  que  nos  pone delante  su  inolvidable  fisonomía.
+miento  del  Quijote,  merecía  cuando  menos  que se  le  dejara  completarlo,  concluyó  sobresaltadamente  su  obra,  la  dio  á  luz  en  1615  después  de noviembre,  y  murió  á  23  de  abril  de  1616  en  la casa  esquina  á  la  calle  de  León,  donde  hoy  ve
+Madrid  la  medalla  de  mármol,  que  nos  pone delante  su  inolvidable  fisonomía.
 
 La  Segunda  Parte  del  Quijote  contradice  el proverbio  que  en  ella  misma  cita  Cervantes,  de que  nunca  segundas  partes  fueron  huertas.  Si bien  es  verdad  que  la  Primera  ofrece  más  originalidad y  es  más  propia  del  objeto  que  su  autor se  propuso,  la  Segunda  es  más  perfecta:  «hay  en ella,  dice  D.  M.  de  la  Revilla,  más  lozanía  y vigor,  y  si  la  caricatura  llega  casi  á  pasar  el límite  señalado,  la  invención,  los  pensamientos, el  estilo  y  hasta  la  materia  son  más  felices,  y  la ejecución  más  acabada.-
 
@@ -113,7 +124,10 @@ Xo  hay  obra  de  Cervantes,  ni  quizá  de  escritor alguno,  que  haya  alca
 
 10  INTRODUCCIÓN
 
-es  obra  superior  no  sólo  á  todas  las  de  su  época sino  á  las,  de  los  tiempos  modernos;  que  lleva impreso  el  sello  del  carácter  nacional,  y  que  por lo  tanto  ha  gozado  siempre  del  más  alto  favor  y aprecio  á  que  no^ha  podido  llegar  obra  alguna  ^.» Eln  concepto  de  Valera,  í^el  Quijote  es  una  novela (jue  excede  tanto  en  hermosura,  en  grandeza,  en esplendor  y  en  todo  á  cuantas  novelas  antes  y después  se  han  escrito,  como .  el  sol  á  cuantos planetas  y  cometas  van  girando  en  torno  de  él por  el  éter."  ^'Se  me  figura,  añade,  que  en  lo  humano, y  como  libro  de  entretenimiento,  en  prosa, es  el  mejor  que  se  ha  escrito  en  el  mundo  ^.  » Basten  estas  autoridades  para  probar  nuestro aserto;  pues  seríamos  interminables,  si  quisiéramos multiplicarlas.
+es  obra  superior  no  sólo  á  todas  las  de  su  época sino  á  las,  de  los  tiempos  modernos;  que  lleva impreso  el  sello  del  carácter  nacional,  y  que  por lo  tanto  ha  gozado  siempre  del  más  alto  favor  y aprecio  á  que  no^ha  podido  llegar  obra  alguna  ^.»
+Eln  concepto  de  Valera,  í^el  Quijote  es  una  novela
+(jue  excede  tanto  en  hermosura,  en  grandeza,  en esplendor  y  en  todo  á  cuantas  novelas  antes  y después  se  han  escrito,  como .  el  sol  á  cuantos planetas  y  cometas  van  girando  en  torno  de  él por  el  éter."  ^'Se  me  figura,  añade,  que  en  lo  humano, y  como  libro  de  entretenimiento,  en  prosa, es  el  mejor  que  se  ha  escrito  en  el  mundo  ^.  »
+Basten  estas  autoridades  para  probar  nuestro aserto;  pues  seríamos  interminables,  si  quisiéramos multiplicarlas.
 
 La  literatm-a  clásica  española,  con  ser  tan  rica, no  tiene  tampoco  libro  más  apreciable  respecto al  lenguaje  y  al  estilo.  La  claridad,  fluidez, pureza  y  armonía,  la  naturalidad  y  desenfado,  la agradable  variedad,  las  pinturas  frescas,  llenas de  vida  y  colorido  campean  en  todo  él  unidas  á una  originalidad  incomparable;  los  vivos  fulgores y  galas  delicadas  de  la  imaginación  se  hermanan por  modo  sorprendente  con  el  discurso  de  la razón  más  cultivada;  y  dado  «lue  este  libro  es
 
@@ -140,7 +154,8 @@ Don  Quijote  es  un  visionario  continuamente delirante  en  un  mundo  fantá
 
 .'Para  el  alma  noble,  Don  Quijote,  más  que objeto  de  escarnio,  lo  es  de  amor  y  de  compasión respetuosa.  Su  locura  tiene  más  de  sublime  que de  ridículo.
 
-La  sencilla  credulidad  de  Sancho  y  su  natural deseo  de  mejorar  de  fortuna  constituyen  el  elemento cómico  (le  su  carácter.  Pero  un  entendimiento claro  y  elevado  no  es  la  sola  prenda  por donde  los  hombres  se  hacen  amar  y  respetar  de sus  semejantes.  La  bondad,  el  candor  y  la  dulzura, inspiran  amor  y  le  reclaman.  En  este  sentido Sancho  es  amable.  Con  justicia  le  llamaba  D.  (,>uijote,  Sancho  bueno,  Sancho  discreto,  Sancho  cristiano y  sincero.
+La  sencilla  credulidad  de  Sancho  y  su  natural deseo  de  mejorar  de  fortuna  constituyen  el  elemento cómico  (le  su  carácter.  Pero  un  entendimiento claro  y  elevado  no  es  la  sola  prenda  por donde  los  hombres  se  hacen  amar  y  respetar  de sus  semejantes.  La  bondad,  el  candor  y  la  dulzura, inspiran  amor  y  le  reclaman.  En  este  sentido
+Sancho  es  amable.  Con  justicia  le  llamaba  D.  (,>uijote,  Sancho  bueno,  Sancho  discreto,  Sancho  cristiano y  sincero.
 
 '     TiKNOK,  Jlisf.  de  la  lil.  esp.
 
@@ -162,7 +177,9 @@ El  fin  que  se  propuso  Cervantes  en  el  Quijote fué  el  de  exterminar  
 
 veces  una  que  otra  alusión,  no  le  anima  ningún móvil  mezquino,  ni  su  libro  entraña  nada  de simbólico.
 
-Empeñados  algunos  cervantistas  en  descubrir nuevas  trazas  é  invenciones  en  el  Quijote  han dado  en  la  flor  de  imaginarlas  á  toda  costa.  Mas si  Cervantes  hubiera  querido  decir  algo  arcano en  su  Quijote,  y  que  leyéramos  entre  renglones, por  decirlo  así,  su  pensamiento  oculto,  ni  á  él  ni á  nadie  serviría  esto  de  provecho.  Para  Wínkelmann,  por  ejemplo,  nota  Valera,  no  sería  mayor el  mérito  de  Apolo  de  Belvedere,  porque  un alambicador  anticuario  viniese  á  demostrar,  que tal  pie  lo  tiene  la  estatua  en  tal  postura  para significar  tal  cosa;  tal  mano  para  explicar  ó  indicar tal  idea;  que  con  las  orejas  denota  esta  ó aquella  máxima  de  filosofía;  que  con  las  narices simboliza  uno  de  los  misterios  más  hondos  de Samotracia;  que  con  el  pecho,  modelado  de  cierta manera,  da  razón  de  todo  el  saber  de  Orfeo;  y (lue  con  la  espalda  y  los  muslos  pone  en  claro toda  la  aritmosojia  de  Pitágoras  y  todos  los recónditos  y  proféticos  concepto  de  las  sibilas.
+Empeñados  algunos  cervantistas  en  descubrir nuevas  trazas  é  invenciones  en  el  Quijote  han dado  en  la  flor  de  imaginarlas  á  toda  costa.  Mas si  Cervantes  hubiera  querido  decir  algo  arcano en  su  Quijote,  y  que  leyéramos  entre  renglones, por  decirlo  así,  su  pensamiento  oculto,  ni  á  él  ni á  nadie  serviría  esto  de  provecho.  Para  Wínkelmann,  por  ejemplo,  nota  Valera,  no  sería  mayor el  mérito  de  Apolo  de  Belvedere,  porque  un alambicador  anticuario  viniese  á  demostrar,  que tal  pie  lo  tiene  la  estatua  en  tal  postura  para significar  tal  cosa;  tal  mano  para  explicar  ó  indicar tal  idea;  que  con  las  orejas  denota  esta  ó aquella  máxima  de  filosofía;  que  con  las  narices simboliza  uno  de  los  misterios  más  hondos  de
+Samotracia;  que  con  el  pecho,  modelado  de  cierta manera,  da  razón  de  todo  el  saber  de  Orfeo;  y
+(lue  con  la  espalda  y  los  muslos  pone  en  claro toda  la  aritmosojia  de  Pitágoras  y  todos  los recónditos  y  proféticos  concepto  de  las  sibilas.
 Wínkelmann  diría  que  todo  esto*uo  valía  nada  en comparación  de  la  belleza  artística  del  Apolo,  y que  el  Apolo  era  admiración  de  los  hombres,  no porque  enseñaba  aquellas  cosas,  sino  porque  realizaba la  hermosura  en  el  grrado  más  sublime  de
 
 INTRODUCCIÓN  15
@@ -211,7 +228,8 @@ DE  LA  PUEBLA  DE  ALCOCER,  SEÑOR  DE  LAS  VILLAS  DE
 
 CAPILLA,  CÜRIEL  Y  BÜRGÜILLOS.
 
-En  Je  del  huen  acogimiento  y  honra  que hace  Vuestra.  Excelencia  ó  toda  suerte  de  lih'os,  como  pHncipe  tan  inclinado  á  favorecer las  luenas  artes,  mayormente  las  que  por  su nolleza  no  se  adaten  al  servicio  y  grang crias del  vulgo,  he  determinado  de  sacar  á  luz  El Ingenioso  Hidalgo  Don  Quijote  de  la  Mancha al  abrigo  del  clarísimo  nomhre  de  Vuestra  Excelencia, á  quien,  con  el  acatamiento  que  délo á  tanta  grandeza,  swplico  le  recila  agradablemente en  su  'protección,  para  que  d  su  sombra, aunque  desnudo  de  aquel  precioso  ornamento de  elegancia  y  erudición  de  que  suelen  andar vestidas  las  obras  que  se  componen  en  las  casas de  los  hombres  que  saben,  ose  parecer  seguramente en  el  juicio  de  algunos,  que  no  conteniéndose en  los  limites  de  su  ignorancia,  suelen condenar  con  más  rigor  y  menos  justicia  los trabajos  ajenos;  que  poniendo  los  ojos  la  prudencia de  Vuestra  Excelencia  en  mi  buen  deseo, fio  que  no  desdeñará  la  cortedad  de  tan humilde  servicio.
+En  Je  del  huen  acogimiento  y  honra  que hace  Vuestra.  Excelencia  ó  toda  suerte  de  lih'os,  como  pHncipe  tan  inclinado  á  favorecer las  luenas  artes,  mayormente  las  que  por  su nolleza  no  se  adaten  al  servicio  y  grang crias del  vulgo,  he  determinado  de  sacar  á  luz  El
+Ingenioso  Hidalgo  Don  Quijote  de  la  Mancha al  abrigo  del  clarísimo  nomhre  de  Vuestra  Excelencia, á  quien,  con  el  acatamiento  que  délo á  tanta  grandeza,  swplico  le  recila  agradablemente en  su  'protección,  para  que  d  su  sombra, aunque  desnudo  de  aquel  precioso  ornamento de  elegancia  y  erudición  de  que  suelen  andar vestidas  las  obras  que  se  componen  en  las  casas de  los  hombres  que  saben,  ose  parecer  seguramente en  el  juicio  de  algunos,  que  no  conteniéndose en  los  limites  de  su  ignorancia,  suelen condenar  con  más  rigor  y  menos  justicia  los trabajos  ajenos;  que  poniendo  los  ojos  la  prudencia de  Vuestra  Excelencia  en  mi  buen  deseo, fio  que  no  desdeñará  la  cortedad  de  tan humilde  servicio.
 
 yVilGUEL     DE     pERVANTES     ^AAYEDKA.
 
@@ -223,7 +241,8 @@ Desocupado  lector:  Sin  juramento  me  podrás creer  que  quisiera  que  este
 
 (liie  le  colmen  de  maravilla  y  de  contento.  Acontece tener  un  padre  un  hijo  feo  y  sin  gracia  alguna; y  el  amor  que  le  tiene  le  pone  una  venda en  los  ojos,  para  que  no  vea  sus  faltas;  antes  las juzga  por  discreciones  y  lindezas,  y  las  cuenta  á
 sus  amigos  por  agudezas  y  donaires.   Pero  yo.
-que  auníiue  parezco  padre,  soy  padrastro  de  Don Quijote,  no  quiero  irme  con  la  corriente  del  uso, ni  suplicarte  casi  con  las  lágrimas  en  los  ojos, como  otros  hacen,  lector  carísimo,  que  perdones ó  disimules  las  faltas  que  en  este  mi  hijo  vieres; porque  ni  eres  su  pariente  ni  su  amigo,  y  tienes tu  alma  en  tu  cuerpo  y  tu  libre  albedrío  como  el más  pintado,  y  estás  en  tu  casa,  donde  eres  señor de  ella,  como  el  rey  de  sus  alcabalas,  y  sabes  lo que  comúnmente  se  dice,  que  debajo  de  mi  manto al  rey  mato  (todo  lo  cual  te  exenta  y  hace  libre
+que  auníiue  parezco  padre,  soy  padrastro  de  Don
+Quijote,  no  quiero  irme  con  la  corriente  del  uso, ni  suplicarte  casi  con  las  lágrimas  en  los  ojos, como  otros  hacen,  lector  carísimo,  que  perdones ó  disimules  las  faltas  que  en  este  mi  hijo  vieres; porque  ni  eres  su  pariente  ni  su  amigo,  y  tienes tu  alma  en  tu  cuerpo  y  tu  libre  albedrío  como  el más  pintado,  y  estás  en  tu  casa,  donde  eres  señor de  ella,  como  el  rey  de  sus  alcabalas,  y  sabes  lo que  comúnmente  se  dice,  que  debajo  de  mi  manto al  rey  mato  (todo  lo  cual  te  exenta  y  hace  libre
 de  todo  respeto   y   obligación),    y   así,  puedes
 decir  de  la  historia  todo  aquello  que  te  pareciere, sin  temor  que  te  calumnien  por  el  mal  ni  te premien  por  el  bien  (lue  dijeres  de  ella.
 
@@ -237,7 +256,9 @@ Porque,  ¿cómo  queréis  vos  que  no  me  tenga confuso  el  qué  dirá  el
 
 24  PRÓLOGO
 
-míos  santos  Tomases  y  otros  doctores  de  la  Iglesia; guardando  en  esto  un  decoro  tan  ingenioso, que  en  un  renglón  han  pintado  un  enamorado distraído,  y  en  otro  hacen  un  sermoncico  cristiano, que  es  un  contento  y  un  regalo  oirle  ó  leerle.  De todo,  esto  ha  de  carecer  mi  libro,  porque  ni  tengo qué  acotar  en  el  margen,  ni  qué  anotar  en  el  fin, ni  menos  sé  qué  autores  sigo  en  él,  para  ponerlos al  principio,  como  hacen  todos,  por  las  letras  del ABC,  comenzando  en  Aristóteles  y  acabando  en Xenofonte,  y  en  Zoilo  ó  Zeuxis,  aunque  fué  maldiciente el  uno,  y  pintor  el  otro.  También  ha  de carecer  mi  libro  de  sonetos  al  principio,  á  lo menos  de  sonetos  cuyos  autores  sean  duques, marqueses,  condes,  obispos,  damas  ó  poetas  celebérrimos; aunque,  si  yo  los  pidiese  á  dos  ó  tres oficiales  amigos,  yo  sé  que  me  los  darían,  y  tales, que  no  los  igualasen  los  de  aquellos  que  tienen más  nombre  en  nuestra  España.
+míos  santos  Tomases  y  otros  doctores  de  la  Iglesia; guardando  en  esto  un  decoro  tan  ingenioso, que  en  un  renglón  han  pintado  un  enamorado distraído,  y  en  otro  hacen  un  sermoncico  cristiano, que  es  un  contento  y  un  regalo  oirle  ó  leerle.  De todo,  esto  ha  de  carecer  mi  libro,  porque  ni  tengo qué  acotar  en  el  margen,  ni  qué  anotar  en  el  fin, ni  menos  sé  qué  autores  sigo  en  él,  para  ponerlos al  principio,  como  hacen  todos,  por  las  letras  del
+ABC,  comenzando  en  Aristóteles  y  acabando  en
+Xenofonte,  y  en  Zoilo  ó  Zeuxis,  aunque  fué  maldiciente el  uno,  y  pintor  el  otro.  También  ha  de carecer  mi  libro  de  sonetos  al  principio,  á  lo menos  de  sonetos  cuyos  autores  sean  duques, marqueses,  condes,  obispos,  damas  ó  poetas  celebérrimos; aunque,  si  yo  los  pidiese  á  dos  ó  tres oficiales  amigos,  yo  sé  que  me  los  darían,  y  tales, que  no  los  igualasen  los  de  aquellos  que  tienen más  nombre  en  nuestra  España.
 
 En  fin,  señor  y  amigo  mío,  proseguí,  yo  determino que  el  señor  Don  Quijote  se  quede  sepultado en  sus  archivos  en  la  Mancha,  hasta  que  el cielo  depare  quién  le  adorne  de  tantas  cosas  como le  faltan,  porque  yo  me  hallo  incapaz  de  remediarlas por  mi  insuficiencia  y  pocas  letras,  y porque  naturalmente  soy  poltrón  y  perezoso  de andarme  buscando  autores,  que  digan  lo  que  yo me  sé  decir  sin  ellos.  De  aquí  nace  la  suspensión
 
@@ -266,13 +287,17 @@ PROLOGO  27
 
 Si  trataréis  del  poder  de  la  muerte,  acudid luego  con:
 
-Pallida  mors  <Bquo  pulsat  'pede Paupemm  tahernas,  Regnmque  turres.
+Pallida  mors  <Bquo  pulsat  'pede
+Paupemm  tahernas,  Regnmque  turres.
 
-Si  de  la  amistad  y  amor  que  Dios  manda  que  se tenga  al  enemigo,  entraos  luego  al  punto  por  la Escritura  divina,  que  lo  podéis  hacer  con  tantico de  curiosidad,  y  decir  las  palabras,  por  lo  menos, del  mismo  Dios:  E(io  autem  dico  vohis:  DiUgite ínimicos  vestros.
+Si  de  la  amistad  y  amor  que  Dios  manda  que  se tenga  al  enemigo,  entraos  luego  al  punto  por  la
+Escritura  divina,  que  lo  podéis  hacer  con  tantico de  curiosidad,  y  decir  las  palabras,  por  lo  menos, del  mismo  Dios:  E(io  autem  dico  vohis:  DiUgite ínimicos  vestros.
 
-Si  trataréis  de  malos  pensamientos,  acudid  con el  Evangelio:  Be  carde  exeunt  cogitationes  ma-1(S.  Si  de  la  instabilidad  de  los  amigos,^  ahí  está Catón  que  os  dai'á  su  dístico  ^ :
+Si  trataréis  de  malos  pensamientos,  acudid  con el  Evangelio:  Be  carde  exeunt  cogitationes  ma-1(S.  Si  de  la  instabilidad  de  los  amigos,^  ahí  está
+Catón  que  os  dai'á  su  dístico  ^ :
 
-Doñee  eris  Jelix,  vmltos  numcraMs  amicos Tem/pora  sífuerint  nulnlci.  solus  eris.
+Doñee  eris  Jelix,  vmltos  numcraMs  amicos
+Tem/pora  sífuerint  nulnlci.  solus  eris.
 
 Y  con  esos  latinicos,  y  otros  tales,  os  tendrán  siquiera por  gramático;  que  el  serlo  no  es  de  poca honra  y  provecho  el  día  de  hoy.
 
@@ -280,7 +305,9 @@ Y  con  esos  latinicos,  y  otros  tales,  os  tendrán  siquiera por  gramáti
 
 28  PROLOG»)
 
-En  lo  (lue  toca  al  poner  anotaciones  al  fin  del libro,  seguramente  lo  podéis  hacer  de  esta  manera. Si  nombráis  algún  gigante  en  vuestro  libro, hacedle  que  sea  el  gigante  Golías;  y  con  sólo  esto, que  os  costará  casi  nada,  tenéis  una  grande  anotación, pues  podéis  poner:  El  gigante  Golías  ó Goliat  fiu'  un  filisteo,  á  quien  el  ])astor  David mató  de  una  gran  pedrada  en  el  valle  de  Tere-Unto,  según  se  cuenta  en  el  libro  de  los  Reyes. . . en  el  capítulo  que  vos  hallaréis  que  se  escribe.
+En  lo  (lue  toca  al  poner  anotaciones  al  fin  del libro,  seguramente  lo  podéis  hacer  de  esta  manera. Si  nombráis  algún  gigante  en  vuestro  libro, hacedle  que  sea  el  gigante  Golías;  y  con  sólo  esto, que  os  costará  casi  nada,  tenéis  una  grande  anotación, pues  podéis  poner:  El  gigante  Golías  ó
+Goliat  fiu'  un  filisteo,  á  quien  el  ])astor  David mató  de  una  gran  pedrada  en  el  valle  de  Tere-
+Unto,  según  se  cuenta  en  el  libro  de  los  Reyes. . . en  el  capítulo  que  vos  hallaréis  que  se  escribe.
 
 Tras  esto,  para  mostraros  hombre  erudito  en letras  liumanas  y  cosmógrafo,  haced  de  modo como  en  vuestra  historia  se  nombre  el  río  Tajo, y  veréisos  luego  con  otra  famosa  anotación,  poniendo: Fl  rio  Tajo  Jiir  asi  dicho  por  un  rey  de las  Españas:  tiene  su  nacimiento  en  tal  lugar, y  muere  en  el  mar  Océano  hesando  los  mtiros de  la  famosa  ciudad  de  Lisljoa,  y  es  opinión  que tiene  las  arenas  de  oro^  etc.
 
@@ -302,7 +329,10 @@ FBÓLOGO  31
 
 grave  no  la  desprecie,  ni  el  prudente  deje  de alabarla.  En  efecto,  lleva  la  mira  puesta  á  derribar la  máquina  mal  fundada  de  estos  caballerescos libros,  aborrecidos  de  tantos  y  alabados  de muchos  más;  que  si  esto  alcanzaseis,  no  habíais, alcanzado  poco.
 
-Con  silencio  grave  estuve  escuchando  lo  que mi  amigo  me  decía;  y  de  tal  manera  se  imprimieron en  mí  sus  razones,  que  sin  ponerlas  en disputa,  las  aprobé  por  buenas,  y  de  ellas  mismas quise  hacer  este  Prólogo,  en  el  cual  verás,  lector suave,  la  discreción  de  mi  amigo,  la  buena  ventura mía  en  hallar  en  tiempo  tan  necesitado  tal consejero,  y  el  alivio  tuyo  en  hallar  tan  sincera y  tan  sin  revueltas  la  historia  del  famoso  Don Quijote  de  la  Mancha,  de  quien  hay  opinión  por todos  los  habitadores  del  distrito  del  campó  de Montiel,  que  fué  el  más  valiente  caballero  que  de muchos  años  á  esta  parte  se  vio  en  aquellos  contornos. Yo  no  quiero  encarecerte  el  servicio  que te  hago  en  darte  á  conocer  tan  notable  y  tan honrado  caballero;  pero  quiero  queme  agradezcas el  conocimiento  que  tendrás  del  famoso  Sancho Panza,  su  escudero,  en  quien,  á  mi  parecer,  te doy  cifradas  todas  las  gracias  escuderiles  que  en la  caterva  de  los  libros  vanos  de  caballerías están  esparcidas.  Y  con  esto,  Dios  te  dé  salud,
+Con  silencio  grave  estuve  escuchando  lo  que mi  amigo  me  decía;  y  de  tal  manera  se  imprimieron en  mí  sus  razones,  que  sin  ponerlas  en disputa,  las  aprobé  por  buenas,  y  de  ellas  mismas quise  hacer  este  Prólogo,  en  el  cual  verás,  lector suave,  la  discreción  de  mi  amigo,  la  buena  ventura mía  en  hallar  en  tiempo  tan  necesitado  tal consejero,  y  el  alivio  tuyo  en  hallar  tan  sincera y  tan  sin  revueltas  la  historia  del  famoso  Don
+Quijote  de  la  Mancha,  de  quien  hay  opinión  por todos  los  habitadores  del  distrito  del  campó  de
+Montiel,  que  fué  el  más  valiente  caballero  que  de muchos  años  á  esta  parte  se  vio  en  aquellos  contornos. Yo  no  quiero  encarecerte  el  servicio  que te  hago  en  darte  á  conocer  tan  notable  y  tan honrado  caballero;  pero  quiero  queme  agradezcas el  conocimiento  que  tendrás  del  famoso  Sancho
+Panza,  su  escudero,  en  quien,  á  mi  parecer,  te doy  cifradas  todas  las  gracias  escuderiles  que  en la  caterva  de  los  libros  vanos  de  caballerías están  esparcidas.  Y  con  esto,  Dios  te  dé  salud,
 y  á  mí  no  olvide.    Vale.
 
 DON  OÜIJOTE  DE  LAIANCHA
@@ -370,7 +400,8 @@ PARTE  I. — CAPITULO  I.  35
 eaza,  y  aun  la  administración  de  su  hacienda;  y  llegó ;i  tonto  su  curiosidad  y  desatino  en  esto;  que  vendió uiuchas  hanegas  de  tierra  de  sembradura  para  comprar libros  de  caballerías  que  leer:  y  así  llevó  á  su  casa  todos cuantos  pudo  haber  de  ellos;  y  de  todos,  ningunos  le  parecían tan  bi«'n  como  los  que  compuso  el  famoso  Feliciano de  Silva  ',  porque  la  claridad  de  su  prosa  y  aquellas entricadas  -  razones  suyas  le  parecían  de  perlas;  y más  cuando  llegaba  á  leer  aquellos  requiebros  y  cartas de  desvarios,  donde  en  muchas  partes  hallaba  escrito:
 La  razón  ííe  la  sinrazón  que  á  mi  razón  se  Jiaee,  de  tal manera  mi  razón  enflaquece,  que  con  razón  me  quejo  de la  vuestra  fermosura.  Y  también  cuando  leía:  Los  altos ci^Jos  que  de  vuestra  divinidad  divinamente  con  las  estrellas os  fortifican,  os  hacen  merecedora  del  merecimiento qtie  merece  vuestra  grandeza.
 
-Con  estas  razones  perdía  el  pobre  caballero  el  juicio, y  desvelábase  por  entenderlas  y  desentrañarles  el  sentido, que  no  se  lo  sacara  ni  las  entendiera  el  mismo Aristóteles,  si  resucitara  para  sólo  ello.  No  estaba  muy bien  con  las  heridas  que  don  ^elianís  daba  y  recibía, porque  se  imaginaba  que,  por  grandes  maestros  ^  que le  hubiesen  curado,  no  dejaría  de  tener  el  rostro  y  todo el  cuerpo  lleno  de  cicatrices  y  señales;  pero  con  todo, alababa  en  su  autor  aquel  acabar  su  libro  con  la  prome-
+Con  estas  razones  perdía  el  pobre  caballero  el  juicio, y  desvelábase  por  entenderlas  y  desentrañarles  el  sentido, que  no  se  lo  sacara  ni  las  entendiera  el  mismo
+Aristóteles,  si  resucitara  para  sólo  ello.  No  estaba  muy bien  con  las  heridas  que  don  ^elianís  daba  y  recibía, porque  se  imaginaba  que,  por  grandes  maestros  ^  que le  hubiesen  curado,  no  dejaría  de  tener  el  rostro  y  todo el  cuerpo  lleno  de  cicatrices  y  señales;  pero  con  todo, alababa  en  su  autor  aquel  acabar  su  libro  con  la  prome-
 ?
 
 1  Los  libros  qae  tan  bien  parecían  á  Don  Quijote  se  intitulan:
@@ -384,7 +415,8 @@ La  crónica  de  loa  muy  valientes  caballeros  don  Florisel  de  Niquea  y 
 
 sa  de  aquella  inacaUiJiljle  aventura;  y  much;;s  \ev<\s  le viuo  d(;seo  de  tomar  la  pluma,  y  darle  Hn,  al  pie  de la  letra,  como  allí  se  promete)  y  siu  duda  alguna  lo  hiciera, y  aun  saliera  con  ello,  sí  otros  mayores  y  continuos pensamientos  no  se  lo  estorbaran.
 
-Tuvo  muchas  veces  competencia  con  el  Cui'a  de  su lugar  (que  era  hombre  docto,  graduado  en  Sigüenza),  sobre cuál  había  sido  mejor  caballero,  Palmerín  de  Ingalaterra  ó  Amadís  de  Gaula;  mas  Maese  Nicolás,  barbero del  mismo  pueblo,  decía  que  ninguno  llegaba  al Caballero  del  Febo,  y  que  si  alguno  se  le  podía  comparar, era  don  Galaor,  hermano  de  Amadís  de  Gaula,  porque tenía  muy  acomodada  condición  para  todo;  que  no era  caballero  melindroso,  ni  tan  llorón  como  su  hermano, y  que  en  lo  de  la  A' alentía  no  le  iba  en  zaga.
+Tuvo  muchas  veces  competencia  con  el  Cui'a  de  su lugar  (que  era  hombre  docto,  graduado  en  Sigüenza),  sobre cuál  había  sido  mejor  caballero,  Palmerín  de  Ingalaterra  ó  Amadís  de  Gaula;  mas  Maese  Nicolás,  barbero del  mismo  pueblo,  decía  que  ninguno  llegaba  al
+Caballero  del  Febo,  y  que  si  alguno  se  le  podía  comparar, era  don  Galaor,  hermano  de  Amadís  de  Gaula,  porque tenía  muy  acomodada  condición  para  todo;  que  no era  caballero  melindroso,  ni  tan  llorón  como  su  hermano, y  que  en  lo  de  la  A' alentía  no  le  iba  en  zaga.
 
 En  resolución,  él  se  enfrascó  tanto  en  su  lectura, que  se  le  pasaban  las  noches  leyendo  de  claro  en  claro, y  los  días  de  turbio  en  turbio  ';  y  así  del  poco  dormir  y del  mucho  leer  se  le  secó  el  cerebro,  de  manera  que  vino á  perder  el  juicio.
 
@@ -432,7 +464,8 @@ i  Opinan  algunos  con  bastante  fundamento,  que  Cen'anles haciéndolo  natu
 
 40  DON  QUIJOTE   DE  LA  MANCHA
 
-puesto  nombre  á  su  rocín,  y  confirmándose  á  sí  mismo, se  dio  á  entender  que  no  le  faltaba  otra  cosa  sino  buscar una  dama.  Decíase  él:  «Si  yo,  por  malos  de  mis  pecados ó  por  mi  buena  suerte,  me  encuentro  por  ahí  con algún  gigante,  como  de  ordinario  les  acontece  á  los caballeros  andantes,  y  le  derribo  de  un  encuentro,  ó  le parto  por  mitad  del  cuerpo,  6  finalmente  le  venzo  y  le lindo,  ¿no  será  bien  tener  á  quien  enviarle  presentado y  que  entre  y  se  hinque  de  rodillas  ante  mi  señora,  y <liga  con  voz  humilde,  rendido:  Yo,  señora,  soy  el  gigante Caraculiambro,  señor  de  la  ínsula  Malindrania, ;i  quien  venció  en  singular  batalla  el  jamás  como  se debe  alabado  caballero  Don  Quijote  de  la  Mancha,  el cual  mandó  que  me  presentase  ante  vuestra  merced, para  que  la  vuestra  grandeza  disponga  de  mí  á  su  talante?» ¡Oh,  cómo  se  holgó  nuestro  buen  caballero  cuan-<lo  hubo  hecho  este  discurso,  y  más  cuando  halló  á  quien dar  nombre  de  su  dama!  Y  fué,  á  lo  que  se  cree,  que  en un  lugar,  cerca  del  suyo  ',  había  una  labradora  de  muy buen  parecer/  Llamábase  Aldonza  Lorenzo,  y  á  ésta le  pareció  ser  bien  darle  título  de  señora ;  y  buscándole nombre  que  no  desdijese  mucho  del  suyo,  y  que  tirase y  se  encaminase  al  "de  princesa  y  gran  señora,  vino  á llamarla  Dulcinea  del  Toboso,  porque  era  natural  del Toboso:  nombre,  á  su  parecer,  músico  y  peregrino  '  y significativo,  como  todos  los  demás  que  á  él  y  á  sus  cosas había  puesto.  ~
+puesto  nombre  á  su  rocín,  y  confirmándose  á  sí  mismo, se  dio  á  entender  que  no  le  faltaba  otra  cosa  sino  buscar una  dama.  Decíase  él:  «Si  yo,  por  malos  de  mis  pecados ó  por  mi  buena  suerte,  me  encuentro  por  ahí  con algún  gigante,  como  de  ordinario  les  acontece  á  los caballeros  andantes,  y  le  derribo  de  un  encuentro,  ó  le parto  por  mitad  del  cuerpo,  6  finalmente  le  venzo  y  le lindo,  ¿no  será  bien  tener  á  quien  enviarle  presentado y  que  entre  y  se  hinque  de  rodillas  ante  mi  señora,  y <liga  con  voz  humilde,  rendido:  Yo,  señora,  soy  el  gigante Caraculiambro,  señor  de  la  ínsula  Malindrania, ;i  quien  venció  en  singular  batalla  el  jamás  como  se debe  alabado  caballero  Don  Quijote  de  la  Mancha,  el cual  mandó  que  me  presentase  ante  vuestra  merced, para  que  la  vuestra  grandeza  disponga  de  mí  á  su  talante?» ¡Oh,  cómo  se  holgó  nuestro  buen  caballero  cuan-<lo  hubo  hecho  este  discurso,  y  más  cuando  halló  á  quien dar  nombre  de  su  dama!  Y  fué,  á  lo  que  se  cree,  que  en un  lugar,  cerca  del  suyo  ',  había  una  labradora  de  muy buen  parecer/  Llamábase  Aldonza  Lorenzo,  y  á  ésta le  pareció  ser  bien  darle  título  de  señora ;  y  buscándole nombre  que  no  desdijese  mucho  del  suyo,  y  que  tirase y  se  encaminase  al  "de  princesa  y  gran  señora,  vino  á llamarla  Dulcinea  del  Toboso,  porque  era  natural  del
+Toboso:  nombre,  á  su  parecer,  músico  y  peregrino  '  y significativo,  como  todos  los  demás  que  á  él  y  á  sus  cosas había  puesto.  ~
 
 1  Ariíciiiiasüln  de  Alha  dista  del  Tolloso  más  de  sielo  letiuas, conforme  nota  llart/.eiibusch.
 
@@ -452,7 +485,8 @@ I    Voz  ant.  Injurias.
 42  DON  QUIJOTE  DE  LA   MANCHA
 
 Estos  pensamientos  le  hicieron  titubear  en  su  proi)ósitoj  mas  pudiendo  más  su  lociira  que  otra  razón  alguna, propuso  de  '  hacerse  armar  caballero  del  primero  que topase,  á  imitación  de  otros  muchos  que  así  lo  hicieron, según  él  había  leído  en  los  libros  que  tal  le  tenían.
-En  lo  de  las  armas  blancas,  pensaba  limpiarlas  de  manera, en  teniendo  lugar,  que  lo  fuesen  más  que  un armiñoj  y  con  esto  se  quietó  y  prosiguió  su  camino,  sin llevar  otro  que  aquel  que  su  caballo  quería,  creyendo que  en  aquello  consistía  la  fuerza  de  las  aventuraa^ Yendo,  pues,  caminando  nuestro  flamante  aventurero, iba  hablando  consigo  mismo,  y  diciendo:  «¿Quién  duda sino  que  en  los  venideros  tiempos,  cuando  salga  á  luz la  verdadera  historia  de  mis  famosos  hechos,  que  el sabio  que  los  escribiere,  no  ponga,  cuando  llegue  á  contar esta  mi  primera  salida  tan  de  mañana,  de  esta manera  -  ?  Apenas  ^  había  el  rabicundo  Apolo  tendido por  la  faz  de  la  ancha  y  espaciosa  tierra  las  doradas  hebras de  sus  hermosos  cabellos,  y  apenas  los  pequeños y  pintados  pajarillos  con  sus  arpadas  lenguas  habían saludado  con  dulce  y  meliflua  armonía  la  venida  de  la rosada  aurora  (que  dejando  la  blanda  cama  del  celoso marido,  por  las  puertas  y  balcones  del  manchego  horizonte á  los  mortales  se  mostraba),  cuando  el  famoso caballero  Don  Quijote  de  la  Mancha,  dejando  las  ociosas
+En  lo  de  las  armas  blancas,  pensaba  limpiarlas  de  manera, en  teniendo  lugar,  que  lo  fuesen  más  que  un armiñoj  y  con  esto  se  quietó  y  prosiguió  su  camino,  sin llevar  otro  que  aquel  que  su  caballo  quería,  creyendo que  en  aquello  consistía  la  fuerza  de  las  aventuraa^
+Yendo,  pues,  caminando  nuestro  flamante  aventurero, iba  hablando  consigo  mismo,  y  diciendo:  «¿Quién  duda sino  que  en  los  venideros  tiempos,  cuando  salga  á  luz la  verdadera  historia  de  mis  famosos  hechos,  que  el sabio  que  los  escribiere,  no  ponga,  cuando  llegue  á  contar esta  mi  primera  salida  tan  de  mañana,  de  esta manera  -  ?  Apenas  ^  había  el  rabicundo  Apolo  tendido por  la  faz  de  la  ancha  y  espaciosa  tierra  las  doradas  hebras de  sus  hermosos  cabellos,  y  apenas  los  pequeños y  pintados  pajarillos  con  sus  arpadas  lenguas  habían saludado  con  dulce  y  meliflua  armonía  la  venida  de  la rosada  aurora  (que  dejando  la  blanda  cama  del  celoso marido,  por  las  puertas  y  balcones  del  manchego  horizonte á  los  mortales  se  mostraba),  cuando  el  famoso caballero  Don  Quijote  de  la  Mancha,  dejando  las  ociosas
 
 1  En  nuestros  clásicos  se  halla  con  frecuencia  la  preposición de  tras  de  verbos  que  hoy  no  requieren  ninguna;  v.  gr.  determinó de  irse;  resolvió  de  buscailo;  ahorraréis  del  trabajo;  tenía  de costumbre.  Salva.
 
@@ -521,7 +555,8 @@ CAPITULO   U.  47
 
 wir,  siempre  velar  ' ,  y  siendo  así,  bien  se  puede  apear con  seguridad  de  hallar  en  esta  choza  ocasión  y  ocasiones para  no  dormir  en  todo  un  año,  cuanto  más  tni  nua. noche.»  Y  diciendo  esto,  fué  á  tener  del  estribo  á  Doo Quijote,  el  cual  se  apeó  con  mucha  dificultad  y  trabajo, como  aquel  que  en  todo  aquel  día  no  se  había  desayunado -.  Dijo  luego  al  huésped  que  le  tuviese  mucho cuidado  de  su  caballo,  porque  era  la  mejor  pieza  que comía  pan  en  el  mundo.
 
-Miróle  el  ventero,  y  no  le  pareció  tan  bueno  como Don  Quijote  decía,  ni  aún  la  mitad;  y  acomodándole  en la  caballeriza,  volvió  á  ver  lo  que  su  huésped  mandaba, al  cual  estaban  desarmando  las  doncellas  (que  ya  se habían  reconciliado  con  él),  las  cuales,  aunque  le  habían quitado  el  peto  y  el  espaldar,  jamás  supieron  ni pudieron  desencajarle  la  gola  ni  quitarle  la  contrahecha celada,  que  traía  atada  con  unas  cintas  verdes,  y  era menester  cortarlas,  por  no  poderse  quitar  los  ñudos  *; mas  él  no  lo  quiso  consentir  en  ninguna  manera;  y  así  se quedó  toda  aquella  noche  con  la  celada  puesta,  que  era la  más  graciosa  y  extraña  figura  que  se  pudiera  pensar; y  al  desarmarle,  como  él  se  imaginaba  que  aquellas  que le  desarmaban,  eran  algunas  principales  señoras  y  damas de  aquel  castillo,  les  dijo  con  mucho  donaire:4-
+Miróle  el  ventero,  y  no  le  pareció  tan  bueno  como
+Don  Quijote  decía,  ni  aún  la  mitad;  y  acomodándole  en la  caballeriza,  volvió  á  ver  lo  que  su  huésped  mandaba, al  cual  estaban  desarmando  las  doncellas  (que  ya  se habían  reconciliado  con  él),  las  cuales,  aunque  le  habían quitado  el  peto  y  el  espaldar,  jamás  supieron  ni pudieron  desencajarle  la  gola  ni  quitarle  la  contrahecha celada,  que  traía  atada  con  unas  cintas  verdes,  y  era menester  cortarlas,  por  no  poderse  quitar  los  ñudos  *; mas  él  no  lo  quiso  consentir  en  ninguna  manera;  y  así  se quedó  toda  aquella  noche  con  la  celada  puesta,  que  era la  más  graciosa  y  extraña  figura  que  se  pudiera  pensar; y  al  desarmarle,  como  él  se  imaginaba  que  aquellas  que le  desarmaban,  eran  algunas  principales  señoras  y  damas de  aquel  castillo,  les  dijo  con  mucho  donaire:4-
 
 « Nunca  fuera  caballero
 De  damas  tan  bien  servido,
@@ -763,7 +798,8 @@ Siguióle  el  labrador  con  los  ojos,  y  cuando  vio  que había  ti-aspuest
 
 Y  asiéndole  del  brazo,  le  tornó  á  atar  á  la  encina,  donde le  dio  tantos  azotes,  que  le  dejó  por  muerto.
 
-«Llamad,  señor  Andrés,  aliora,  decía  el  labrador,  al desfacedor  de  agravios;  veréis  cómo  no  desface  aqueste; aunque  creo  que  no  está  acabado  de  hacer,  porque me  viene  gana  de  desollaros  vivo,  como  vos  temíais.» Pero  al  fin  le  desató,  y  le  dio  licencia  que  fuese  á buscar  á  su  juez,  para  que  ejecutase  la  pronunciada
+«Llamad,  señor  Andrés,  aliora,  decía  el  labrador,  al desfacedor  de  agravios;  veréis  cómo  no  desface  aqueste; aunque  creo  que  no  está  acabado  de  hacer,  porque me  viene  gana  de  desollaros  vivo,  como  vos  temíais.»
+Pero  al  fin  le  desató,  y  le  dio  licencia  que  fuese  á buscar  á  su  juez,  para  que  ejecutase  la  pronunciada
 
 sentencia.
 
@@ -777,7 +813,8 @@ I     Este  verbo  no  se  usa  ya  como  retlejo.
 
 punto  por  punto  lo  que  había  pasado,  y.que  se  lo  había de  pagar  con  las  setenas  ';  pero,  con  todo  esto,  el se  partió  llorando,  y  su  amo  se  quedó  riendo.
 
-Y  de  esta  manera  deshizo  el  agravio  el  valeroso  Don Quijote,  el  cual  contentísimo  de  lo  sucedido,  pareciéndole  que  había  dado  felicísimo  y  alto  principio  á sus  caballerías,  con  gran  satisfacción  de  sí  mismo  iba caminando  hacia  su  aldea,  diciendo  á  media  voz:  «Bien te  puedes  llamar  dichosa  sobre  cuantas  hoy  viven  en la  tierra,  ¡oh  Dulcinea  del  Toboso!  pues  te  cupo  en suerte  tener  sujeto  y  rendido  á  toda  tu  voluntad  y talante  á  un  tan  valiente  y  tan  nombrado  caballero como  lo  es  y  será  Don  Quijote  de^la  Mancha,  el  cual, como  todo  el  mundo  sabe,  ayer  recibió  la  Orden  de caballería,  y  hoy  ha  ^esfecho  el  mayor  tuerto  y  agravio que  formó  la  sinrazón  y  cometió  la  crueldad:  hoy quitó  el  látigo  de  la  mano  á  q,qu(Bl  desapiadado  enemigo, que  tan  sin  ocasión  vaptóa'ba  á  aquel  delicado infante. »
+Y  de  esta  manera  deshizo  el  agravio  el  valeroso  Don
+Quijote,  el  cual  contentísimo  de  lo  sucedido,  pareciéndole  que  había  dado  felicísimo  y  alto  principio  á sus  caballerías,  con  gran  satisfacción  de  sí  mismo  iba caminando  hacia  su  aldea,  diciendo  á  media  voz:  «Bien te  puedes  llamar  dichosa  sobre  cuantas  hoy  viven  en la  tierra,  ¡oh  Dulcinea  del  Toboso!  pues  te  cupo  en suerte  tener  sujeto  y  rendido  á  toda  tu  voluntad  y talante  á  un  tan  valiente  y  tan  nombrado  caballero como  lo  es  y  será  Don  Quijote  de^la  Mancha,  el  cual, como  todo  el  mundo  sabe,  ayer  recibió  la  Orden  de caballería,  y  hoy  ha  ^esfecho  el  mayor  tuerto  y  agravio que  formó  la  sinrazón  y  cometió  la  crueldad:  hoy quitó  el  látigo  de  la  mano  á  q,qu(Bl  desapiadado  enemigo, que  tan  sin  ocasión  vaptóa'ba  á  aquel  delicado infante. »
 
 En  esto  llegó  á  un  camino  que  en  cuatro  se  dividía, y  luego  se  le  vino  á  la  imaginación  las  encrucijadas donde  los  caballeros  andantes  se  ponían  á  pensar  cuál camino  de  aquellos  tomarían;  y  por  imitarlos  estuvo un  rato  quedo,  y  al  cabo  de  haberlo  muy  bien  pensado soltó  la  rienda  á  Rocinante,  dejando  á  la  voluntad del  rocín  la  suya;  el  cual  siguió  su  primer  intento,  que fué  el  irse  camino  de  su  caballeriza  '.  Y  habiendo  andado como  dos  millas,  descubrió  Don  Quijote  un  grande
 
@@ -793,7 +830,8 @@ Apenas  los  divisó  Don  Quijote,  cuando  se  imaginó ser  cosa  de  nueva  
 
 Paráronse  los  mercaderes  al  son  de  estas  razones,  y al  ver  la  extraña  figura  del  que  las  decía,  y  por  la  figura y  por  ellas,  luego  echaron  de  ver  la  locura  de  su dueño;  mas  quisieron  ver  despacio  en  qué  paraba  aquella confesión  que  se  les  pedía;  y  uno  de  ellos,  que  era un  poco  burlón  y  muy  mucho  discreto,  le  dijo:  «Señor caballero,  nosotros  no  conocemos  quién  sea  esa  buena señora  que  decís:  mostrádnqsla;  que  si  ella  fuere  como significáis,  de  buena  gana  y  sin  apremio  alguno  confesaremos la  verdad  que  por  parte  vuestra  nos  es  pedida.
 
-— Si  os  la  mostrara,  replicó  Don  Quijote,  ¿qué  hiciérades  vosotros  en  confesar  una  verdad  tan  notoria!  la importancia  está  en  que  sin  verla  lo  habéis  de  crer,  confesar, afirmar,  jurar,y  defender;  donde  no,  conmigo  sois Tomo  I.  5
+— Si  os  la  mostrara,  replicó  Don  Quijote,  ¿qué  hiciérades  vosotros  en  confesar  una  verdad  tan  notoria!  la importancia  está  en  que  sin  verla  lo  habéis  de  crer,  confesar, afirmar,  jurar,y  defender;  donde  no,  conmigo  sois
+Tomo  I.  5
 
 rJ
 
@@ -863,7 +901,8 @@ ponía  en  el  cielo,  de  modo  que  de  nuevo  obligó  á  que el  labrador 
 
 Al  cabo  de  la  cual  dijo:  «Sepa  vuestra  merced,  señor don  Rodrigo  de  Narváez,  que  esta  Jarifa,  que  he  dicho, es  ahora  la  señora  Dulcinea  del  Toboso,  por  quien yo  he  hecho,  hago  y  haré  los  más  famosos  hechos  de  caballería que  se  han  visto,  vean  ni  verán  en  el  mundo.»
 
-A  esto  respondió  el  labrador:  «Mire  vuestra  merced, señor,  ¡pecador  de  raí!  que  yo  no  soy  don  Rodrigo  de Narváe?-,  ni  el  marqués  de  Mantua,  sino  Pedro  Alonso, su  vecino;  ni  \Tie8tra  merced  es  Baldovinos  ni  Al)ind!irráez,  sino  el  honrado  hidalgo  del  señor  Quijano.
+A  esto  respondió  el  labrador:  «Mire  vuestra  merced, señor,  ¡pecador  de  raí!  que  yo  no  soy  don  Rodrigo  de
+Narváe?-,  ni  el  marqués  de  Mantua,  sino  Pedro  Alonso, su  vecino;  ni  \Tie8tra  merced  es  Baldovinos  ni  Al)ind!irráez,  sino  el  honrado  hidalgo  del  señor  Quijano.
 
 — Yo  sé  quién  soy,  respondió  Don  Quijote,  y  sé  que puedo  ser,  no  sólo  los  que  he  dicho,  sino  todos  los  doce Pares  '  de  Francia,  y  aun  todos  los  nueve  de  la  Fama,
 
@@ -891,7 +930,8 @@ Mas  yo  me  tengo  la  culpa  de  todo,  que  no  avisé  á  vuest.ras  merced
 — Esto  digo  yo  también  ,  dijo  el  Cura,  y  á  fe  que no  se  pase  el  día  de  mañana-  sin  que  de  ellos  no  se haga  auto  público,  y  sean  condenados  al  fuego,  porque no  den  ocasión,  á  quien  los  leyere,  de  hacer  lo  que  mi
 buen  amigo  debe  de  haber  hecho.»  ^  .   fj^^_ ,
 
-Todo  esto  estaba  oyendo  el  labrador,  con  que  acabó de  entender  la  enfermedad  de  su  vecino;  y  así, comenzó  á  decir  á  voces:  «Abran  vuestras  mercedes  al señor  Baldovinos  y  al  señor  marqués  de  Mantua,  que viene  mal  herido,  y  al  señor  moro  Abindarráez,  que  trae cautivo  al  valeroso  Rodrigo  de  Narváez,  alcaide  de Antequera. »
+Todo  esto  estaba  oyendo  el  labrador,  con  que  acabó de  entender  la  enfermedad  de  su  vecino;  y  así, comenzó  á  decir  á  voces:  «Abran  vuestras  mercedes  al señor  Baldovinos  y  al  señor  marqués  de  Mantua,  que viene  mal  herido,  y  al  señor  moro  Abindarráez,  que  trae cautivo  al  valeroso  Rodrigo  de  Narváez,  alcaide  de
+Antequera. »
 
 •  A  estas  voces  salieron  todos;  y  como  conocieron  los unos  á  su  amigo,  las  otras  á  su  amo  y  tío,  que  aun  no se  había  apeado  del  jumento  porque  no  podía,  corrieron á  abrazarle.  Él  dijo:  «Ténganse  todos;  que  vengo  mal ferido  por  la  culpa  de  mi  caballo:  llévenme  á  mi  lecho, y  llámese,  si  fuere  posible,  á  la  sabia  Urganda,  que cure  y  cate  mis  feridas.
 
@@ -937,7 +977,9 @@ día  ser  hallar  algunos  que  no  mereciesen  castigo  de fuego.
 
 «No,  dijo  la  Sobrina:  no  hay  para  qué  perdonar  á ninguno,  porque  todos  han  sido  los  dañadores:  mejor será  arrojarlos  por  las  ventanas  al  patio,  y  hacer  un rimero  de  ellos  y  pegarlos  fuego,  y  si  no,  llevarlos al  corral,  y  allí  se  hará  la  hoguera,  y  no  ofenderá  el humo.»
 
-Lo  mismo  dijo  el  Ama:  tal  era  la  gana  que  las  dos tenían  de  la  muerte  de  aquellos  inocentes:  mas  el Cura  no  vino  en  ello  sin  primero  leer  siquiera  los  títulos. Y  el  primero  que  Maese  Nicolás  le  dio  en  las manos  fué  los  cuatro  de  Amadís  de  Qaula,  y  dijo  el Cura:  «Parece  cosa  de  misterio  esta:  porque,  segiin he  oído  decir,  este  libro  fué  el  primero  de  caballerías que  se  imprimió  en  España,  y  todos  los  demás  han tomado  prin(;ipio  y  origen  de  éste;  y  así,  me  parece que,  como  á  dogmatizador  de  una  secta  tan  mala,  le  debemos sin  excusa  alguna  condenar  al  fuego.
+Lo  mismo  dijo  el  Ama:  tal  era  la  gana  que  las  dos tenían  de  la  muerte  de  aquellos  inocentes:  mas  el
+Cura  no  vino  en  ello  sin  primero  leer  siquiera  los  títulos. Y  el  primero  que  Maese  Nicolás  le  dio  en  las manos  fué  los  cuatro  de  Amadís  de  Qaula,  y  dijo  el
+Cura:  «Parece  cosa  de  misterio  esta:  porque,  segiin he  oído  decir,  este  libro  fué  el  primero  de  caballerías que  se  imprimió  en  España,  y  todos  los  demás  han tomado  prin(;ipio  y  origen  de  éste;  y  así,  me  parece que,  como  á  dogmatizador  de  una  secta  tan  mala,  le  debemos sin  excusa  alguna  condenar  al  fuego.
 
 — No,  señor,  dijo  el  Barbero;  que  también  he  oído  decir que  es  el  mejor  de  todos  los  libros  que  de  este  género se  han  compuesto;  y  así,  como  á  línico  en  sii  arte, se  debe  perdonar.
 
@@ -971,7 +1013,8 @@ Diéronselos,  que  eran  muchos,  y  ella  ahorró  lü  escalera, y  dio  con 
 
 «¿Quién  es  ese  toneH  dijo  el  Cura.
 
-— Este  es,  respondió  el  Barbero,  Don  Olivimte  de Laura.
+— Este  es,  respondió  el  Barbero,  Don  Olivimte  de
+Laura.
 
 —El  autor  de  ese  libro,  dijo  el  Cura,  fu  >:1  uii-^mo que  compuso  á  Jardín  de  Flores;  y  en  verdad  que  no sepa  determinar  cuál  de  los  dos  libros  es  más  verdadero, ó  por  decir  mejor,  menos  mentiroso;  sóio  sé  dwiv que  este  irá  al  corral  por  disparatado  y  arroí^anto.
 
@@ -1011,7 +1054,8 @@ Tomando  el  Barbero  otro  libro,  dijo:  «Este  es  espejo de  Caballerías.
 
 que  le  quitó  luuelio  de  su  natural  valor,  y  lo  mismo haráu  todos  aquellos  que  los  libros  de  verso  quisieren volver  en  otra  lengiia;  que  por  mucho  cuidado  que pongan  y  habilidad  que  muestren,  jamás  llegarán  al punto  que  ellos  tienen  cm  su  primer  nacimiento.  Digo, en  efecto,  que  este  libro  y  todos  los  que  se  hallaren que  tratan  de  estas  cosas  de  Francia,  se  echen  y  depositen en  un  pozo  seco,  hasta  que  con  más  acuerdo  se vea  lo  que  se  ha  de  hacer  de  ellos,  exceptuando  á  un Bernardo  del  Carpió  ',  que  anda  por  ahí,  y  á  otro  llamado Roncesvalles  -';  que  éstos,  en  llegando  á  mis  manos, han  de  estar  en  las  del  Ama,  y  de  ellas  en  las  del  fuego, sin  remisión  alguna.»
 
-Todo  lo  confirmó  el  Barbero,  y  lo  tuvo  por  bien  y por  cosa  muy  acertada,  por  entender  que  era  el  Cura tan  amigo  de  la  verdad,  que  no  diría  otra  cosa  por  todas las  del  mundo.  Y  abriendo  otro  libro,  vio  que  era Pahnerín  de  Oliva,  y  junto  á  él  estaba  otro  que  se  llamaba Palmerin  de  Ingalaterra;  lo  cual  visto  por  el  Licenciado, dijo:
+Todo  lo  confirmó  el  Barbero,  y  lo  tuvo  por  bien  y por  cosa  muy  acertada,  por  entender  que  era  el  Cura tan  amigo  de  la  verdad,  que  no  diría  otra  cosa  por  todas las  del  mundo.  Y  abriendo  otro  libro,  vio  que  era
+Pahnerín  de  Oliva,  y  junto  á  él  estaba  otro  que  se  llamaba Palmerin  de  Ingalaterra;  lo  cual  visto  por  el  Licenciado, dijo:
 
 «Esa  OUva  se  haga  luego  rajas  y  se  queme,  que  aun
 
@@ -1023,12 +1067,14 @@ por  la  pluma.  Fu('  taiiibión  gobernador  de  la  Pulla  en  el  reino  de 
 
 PABTE  1, —  CAPITULO  VI.  T9
 
-lo  queden  de  ellas  las  cenizas;  y  esa  Palma  de  Tngalaerra  se  guarde  y  se  conserve  como  ú  cosa  iinica,  y  ee laga  para  ella  otra  caja  como  la  que  halló  Alejandro  en •08  despojos  de  Darío,  que  la  diputó  para  guardar  en lia  las  obras  del  poeta  Homero.  Este  libro,  señor  coml-adre,  tiene  autoridad  por  dos  cosas:  la  una,  porque  él í'Or  sí  es  muy  bueno,  y  la  otra,  porque  es  fama  que  le compuso  un  discreto  rey  de  Portugal.  Todas  las  aventuras del  castillo  de  Miraguarda  son  ])onísimas  y  de "Tande  artificio,  las  razones  cortesanas  y  claras,  que lardan  '  y  miran  el  decoro  delque  habla,  con  mucha ,  ropiedad  y  entendimiento.  Digo,  pues,  salvo  vuestro liuen  parecer,  señor  Maese  Nicolás,  que  éste  y  Amadis de  Gaula  queden  libres  del  fuego,  y  todos  los  demás
+lo  queden  de  ellas  las  cenizas;  y  esa  Palma  de  Tngalaerra  se  guarde  y  se  conserve  como  ú  cosa  iinica,  y  ee laga  para  ella  otra  caja  como  la  que  halló  Alejandro  en •08  despojos  de  Darío,  que  la  diputó  para  guardar  en lia  las  obras  del  poeta  Homero.  Este  libro,  señor  coml-adre,  tiene  autoridad  por  dos  cosas:  la  una,  porque  él í'Or  sí  es  muy  bueno,  y  la  otra,  porque  es  fama  que  le compuso  un  discreto  rey  de  Portugal.  Todas  las  aventuras del  castillo  de  Miraguarda  son  ])onísimas  y  de
+"Tande  artificio,  las  razones  cortesanas  y  claras,  que lardan  '  y  miran  el  decoro  delque  habla,  con  mucha ,  ropiedad  y  entendimiento.  Digo,  pues,  salvo  vuestro liuen  parecer,  señor  Maese  Nicolás,  que  éste  y  Amadis de  Gaula  queden  libres  del  fuego,  y  todos  los  demás
 sin  hacer  más  cala  y  cata,  perezcan.      ^^  c.<  /
 
 —No.  señor  compadre,  replicó  el  Barbero;  que  este .  le  aquí  tengo  es  el  afamado  Don  BeUanis.
 
-— Pues  ese,  replicó  el  Cura,  con  la  segunda,  tercera y  cuarta  parte,  tienen  nece.sidad  de  un  poco  de  ruibar-'o  para  purgar  la  demasiada  cólera  suya,  y  es  menester quitarles  todo  aquello  del  castillo  de  la  Fama,  y otras  impertinencias  de  más  importancia,  para  lo  cual se  les  da  término  ultramarino  á:  y  como  se  enmendaren, así  se  usará  con  ellos  de  misericordia  ó  de  justicia;  y  en tanto  tenedlos  vos,  compadre,  en  vuestra  casa;  mas  no los  dejéis  leer  á  ninguno. — Que  me  place,  respondió  el  Barbero.» Y  sin  querer  cansarse  más  en  leer  libros  de  caballerías, mandó  al  Ama  que  tomase  todos  los  grandes  y diese  con  ellos  en  el  corral.
+— Pues  ese,  replicó  el  Cura,  con  la  segunda,  tercera y  cuarta  parte,  tienen  nece.sidad  de  un  poco  de  ruibar-'o  para  purgar  la  demasiada  cólera  suya,  y  es  menester quitarles  todo  aquello  del  castillo  de  la  Fama,  y otras  impertinencias  de  más  importancia,  para  lo  cual se  les  da  término  ultramarino  á:  y  como  se  enmendaren, así  se  usará  con  ellos  de  misericordia  ó  de  justicia;  y  en tanto  tenedlos  vos,  compadre,  en  vuestra  casa;  mas  no los  dejéis  leer  á  ninguno. — Que  me  place,  respondió  el  Barbero.»
+Y  sin  querer  cansarse  más  en  leer  libros  de  caballerías, mandó  al  Ama  que  tomase  todos  los  grandes  y diese  con  ellos  en  el  corral.
 
 1  Aiit.  Atender.
 
@@ -1040,7 +1086,8 @@ No  86  dijo  ni  á  tonta  ni  á  sorda,  sino  á  quien  tenía más  gana 
 
 Por  tomar  muchos  juntos,  se  le  cayó  uno  álos  pies  del Barbero,  y  le  tomó  gana  de  ver  de  quién  era,  y  vio  que decía:  Historiu,  del  famoso  caballero  Tirante  el  Blanco.
 
-«¡^'álame  Dios!  dijo  el  Cura,  dando  una  gran  voz: ¿qué  aquí  esté  Tirante  el  Blanco!  Dádmele  acá,  compadre; que  hago  cuenta  que  he  hallado  en  él  un  tesoro de  contento  y  una  miña  de  pasatiempos.  Aquí  está  don Quirieleison  de  Montalbán,  valeroso  caballero,  y  su heiTuano  Tomás  de  Montalbán  y  el  caballero  Fonseca, con  la  batalla  que  el  valiente  de  Tirante  hizo  con  el
+«¡^'álame  Dios!  dijo  el  Cura,  dando  una  gran  voz: ¿qué  aquí  esté  Tirante  el  Blanco!  Dádmele  acá,  compadre; que  hago  cuenta  que  he  hallado  en  él  un  tesoro de  contento  y  una  miña  de  pasatiempos.  Aquí  está  don
+Quirieleison  de  Montalbán,  valeroso  caballero,  y  su heiTuano  Tomás  de  Montalbán  y  el  caballero  Fonseca, con  la  batalla  que  el  valiente  de  Tirante  hizo  con  el
 alano.    ^^  ■•■  •<  t- M
 
 Dígoos  en  verdad,  señor  compadre,  que  por  su  estilo es  este  el  mejor  libro  del  mundo:  aquí  comen  los  caballeros, y  duermen,  y  mueren  en  sus  camas,  y  hacen testamento  antes  de  su  muerte,  con  otras  cosas  de  que todos  los  demás  libros  de  este  género  carecen.  Con  todo eso,  os  digo  que  merecía  el  que  lo  compuso,  pues  no  hizo ciertas  necedades  sino  de  industria,  que  le  echaran  á galeras  por  todos  los  días  de  su  vida.  Llevadle  á  casa  y leedle,  y  veréis  que  es  verdad  cuanto  de  él  os  he  dicho.
@@ -1057,7 +1104,8 @@ Verdad  dice  esta  "doncella,  dijo  el  Cura,  y  será  bien quitarle  á  nu
 
 — Este  que  se  sigue,  dijo  el  Barbero,  es  La  Diana, llamada  Segunda  del  Salmantino;  y  este  otro,  que  tiene el  mismo  nombre,  cuyo  autor  es  Gil  Polo.
 
-Pues  la  del  Salmantino,  respondió  el  Cura,  acompañe y  acreciente  el  número  de  los  condenados  al  corral, y  la  de  Gil  Polo  se  guarde  como  si  fuera  del  mismo Apolo:  y  pase  adelante,  señor  compadre,  y  démonos priesa:  que  se  va  haciendo  tarde.
+Pues  la  del  Salmantino,  respondió  el  Cura,  acompañe y  acreciente  el  número  de  los  condenados  al  corral, y  la  de  Gil  Polo  se  guarde  como  si  fuera  del  mismo
+Apolo:  y  pase  adelante,  señor  compadre,  y  démonos priesa:  que  se  va  haciendo  tarde.
 
 Este  libro  es,  dijo  el  Barbero,  abriendo  otro,  Los  diez libros  de  Fortuna,  compuestos  por  Antonio  de  Lofrasso,  poeta  sardo.
 
@@ -1097,9 +1145,11 @@ La  Austriada  ',  de  Juan  Rufo,  jurado  de  Córdoba,  y  el Monserrate  ', 
 
 — Todos  estos  tres  libros,  dijo  el  Cura,  son  los  mejores que  en  verso  heroico  en  lengua  cas  tellaua  están  escritos, y  pueden  competir  con  los  más  famosos  de  Italia. Guárdense  con  las  más  ricas  prendas  de  poesía  que tiene  España.  .
 
-Cansóse  el  Ciira  de  ver  más  libros,  y  así,  á  carga  cerrada quiso  que  todos  los  demás  se  quemasen;  pero ya  tenía  abierto  uno  el  Barbero,  que  se  llamaba  Las Lágrimas  de  Angélica  '.
+Cansóse  el  Ciira  de  ver  más  libros,  y  así,  á  carga  cerrada quiso  que  todos  los  demás  se  quemasen;  pero ya  tenía  abierto  uno  el  Barbero,  que  se  llamaba  Las
+Lágrimas  de  Angélica  '.
 
-«Lloráralas  yo,  dijo  el  Cura  en  oyendo  el  nombre,  si tal  libro  hubiera  mandado  quemar,  porque  su  autor fué  uno  de  los  famosos  poetas  del  mundo,  no  sólo  de España,  y  fué  felicísimo  en  la  traducción  de  algunas fábulas  de  Ovidio.»
+«Lloráralas  yo,  dijo  el  Cura  en  oyendo  el  nombre,  si tal  libro  hubiera  mandado  quemar,  porque  su  autor fué  uno  de  los  famosos  poetas  del  mundo,  no  sólo  de
+España,  y  fué  felicísimo  en  la  traducción  de  algunas fábulas  de  Ovidio.»
 
 1  Esla  primera  producción  del  inmortal  Cervantes  y  á  pesar  de las  muchas  ediciones  que  de  esla  novelita  se  han  hecho,  la muerte  no  le  dejo  publicar  la  segunda  parte  que  aquí  ven  el  prólogo de  Pérsiles  promete.
 
@@ -1115,7 +1165,8 @@ Cansóse  el  Ciira  de  ver  más  libros,  y  así,  á  carga  cerrada quiso 
 
 CAPITULO    Vil
 
-De  la  segunda  salida  de  nuestro  buen  caballero Don  Qiuijote  de  la  Mancha.
+De  la  segunda  salida  de  nuestro  buen  caballero
+Don  Qiuijote  de  la  Mancha.
 
 Estando  en  esto,  comenzó  á  dar  voces  Don  Quijote, diciendo:  «¡Aquí,  aquí,,  valerosos  caballeros!  ¡aquí  es menester  mostiar  l;i  ftierza  de  vuestros  valerosos  brazos, que  los  cortesanos  llevan  lo  mejor  del  torneo  i  !»  Por acudir  á  este  ruido  y  estruendo,  no  se  pasó  adelante con  el  escrutinio  de  los  demás  libros  que  quedaban;  y así,  se  cree  que  fueron  al  fiíego,  sin  ser  vistos  ni  oídos La  Carolea  -  y  León  de  España,  con  los  hechos  del emperador,  compuestos  por  don  Luís  Zapata,  que  sin duda  debían  de  estar  enti'e  los  que  quedaban;  y  quizá, si  el  Cura  los  viera,  no  pasaran  por  tan  rigurosa  sentencia.
 
@@ -1133,7 +1184,8 @@ doce  Pares,  dejar  tau  sin  más  ni  más  llevar  la  victoria de  este  to
 
 Calle  vuestra  merced,  señor  compadre,  dijo  el  Cura; que  Dios  será  servido  que  la  suerte  se  mude,  y  que  lo que  hoy  se  pierde  se  gane  mañana;  y  atienda  vuestra merced  á  su  salud  por  ahora;  que  me  parece  que  debe de  estar  demasiadamente  cansado,  si  ya  no  es  que  está mal  herido.
 
-Herido  no,  dijo  Don  Quijote,  pero  molido  y  quebrantado, no  hay  duda  en  ello;  porque  aquel  bastardo  de don  Boldán  me  ha  molido  á  palos  con  el  tronco  de  una encina,  y  todo  de  envidia,  porque  ve  que  yo  solo  soy el  opuesto  de  sus  valentías;  mas  no  me  llamaría  yo Reinaldo  de  Montalbán,  si  en  levantándome  de  este lecho,  no  me  lo  pagare  á  pesar  de  todos  sus  encantamentos; y  por  ahora  tráiganme  de  yantar  %  que  sé  que es  lo  que  más  me  hará  al  caso,  y  quédese  lo  del  vengarme á  mi  cargo.»
+Herido  no,  dijo  Don  Quijote,  pero  molido  y  quebrantado, no  hay  duda  en  ello;  porque  aquel  bastardo  de don  Boldán  me  ha  molido  á  palos  con  el  tronco  de  una encina,  y  todo  de  envidia,  porque  ve  que  yo  solo  soy el  opuesto  de  sus  valentías;  mas  no  me  llamaría  yo
+Reinaldo  de  Montalbán,  si  en  levantándome  de  este lecho,  no  me  lo  pagare  á  pesar  de  todos  sus  encantamentos; y  por  ahora  tráiganme  de  yantar  %  que  sé  que es  lo  que  más  me  hará  al  caso,  y  quédese  lo  del  vengarme á  mi  cargo.»
 
 Hiciéronlo  así:  diéronle  de  comer,  y  quedóse  otra  vez dormido,  y  ellos  admirados  de  su  locura.
 
@@ -1165,7 +1217,8 @@ salió  volando  por  el  tejado,  y  dejó  la  casa  llena  de humo;  r  cuand
 
 Frestón,  diría,  dijo  Don  Quijote.
 
-No  sé,  respondió  el  Ama,  si  se  llamaba  Frestón  ó Fritón;  sólo  sé  que  acabó  en  ton  su  nombre.
+No  sé,  respondió  el  Ama,  si  se  llamaba  Frestón  ó
+Fritón;  sólo  sé  que  acabó  en  ton  su  nombre.
 
 Así  es,  dijo  Don  Quiiote:  que  ese  es  un  sabio  encantador, grande  enemigo  mío,  que  me  tiene  ojeriza,  porque  sabe,  por  sus  artes  y  letras,  qne  tengo  de  venir, andando  los  tiempos,  á  pelear  en  singular  batalla  con un  caballero  á  quien  él  favorece,  y  le  t^engo  de  vencer, sin  que  él  lo  pueda  estorbar;  y  por  esto  procura  hacerme todos  los  sjiisabores  que  puede;  y  mandóle  yo  que  mal podrá  él  contradecir  ni  evitar  lo  que  por  el  cielo  está ordenado.
 
@@ -1210,7 +1263,8 @@ ser  la  hora  de  la  mañana  y  herirles  á  soslayo  los  rayos del  sol,  
 
 Dijo  en  esto  Sancho  Panza  á  su  amo:  «Mire  vuestra merced,  señor  caballero  andante,  que  no  se  le  olvide  lo que  de  la  ínsula  me  tiene  prometido;  que  yo  la  sabré «jobernar  por  grande  (pie  sea.»
 
-A  lo  cual  respondió  Don  Quijote:  «Has  de  saber,  amigo Sancho  Panza,  que  fué  costumbre  muy  usada  de  los caballeros  andantes  antiguos,  hacer  gobernadores  á  sus escuderos  de  las  ínsulas  ó  reinos  que  ganaban,  y  yo tengo  determinado  de  que  por  mí  no  falte  tan  agradecida usanza;  antes  pienso  aventajarme  en  ella;  porque ellos,  algunas  veces,  y  quizá  las  más,  esperaban  á  qiie sus  escuderos  fuesen  viejos;  y  ya  después  de  hartos  de servir  y  de  llevar  malos  días  y  peores  noches,  les  daban algiín  título  de  conde,  ó  por  lo  menos  de  marqués  de algún  valle  ó  provincia  de  poco  más  ó  menos;  pero  si tú  vives  y  yo  vivo,  bien  podría  ser  que  antes  de  seis días  ganase  yo  tal  reino,  que  tuviese  otros  á  él  adherentes  que  viniesen  de  molde  para  coronarte  por  rey  de uno  de  ellos.  Y  no  lo  tengas  á  milagro;  que  cosas  y  casos acontecen  á  los  tales  caballeros,  por  modos  tan  nunca vistos  ni  pensados,  que  con  facilidad  te  podría  dar  aún más  de  lo  que  te  prometo.
+A  lo  cual  respondió  Don  Quijote:  «Has  de  saber,  amigo
+Sancho  Panza,  que  fué  costumbre  muy  usada  de  los caballeros  andantes  antiguos,  hacer  gobernadores  á  sus escuderos  de  las  ínsulas  ó  reinos  que  ganaban,  y  yo tengo  determinado  de  que  por  mí  no  falte  tan  agradecida usanza;  antes  pienso  aventajarme  en  ella;  porque ellos,  algunas  veces,  y  quizá  las  más,  esperaban  á  qiie sus  escuderos  fuesen  viejos;  y  ya  después  de  hartos  de servir  y  de  llevar  malos  días  y  peores  noches,  les  daban algiín  título  de  conde,  ó  por  lo  menos  de  marqués  de algún  valle  ó  provincia  de  poco  más  ó  menos;  pero  si tú  vives  y  yo  vivo,  bien  podría  ser  que  antes  de  seis días  ganase  yo  tal  reino,  que  tuviese  otros  á  él  adherentes  que  viniesen  de  molde  para  coronarte  por  rey  de uno  de  ellos.  Y  no  lo  tengas  á  milagro;  que  cosas  y  casos acontecen  á  los  tales  caballeros,  por  modos  tan  nunca vistos  ni  pensados,  que  con  facilidad  te  podría  dar  aún más  de  lo  que  te  prometo.
 
 De  esa  manera,  respondió  Sancho  Panza,  si  yo  fuese rey  por  algún  milagro  de  los  que  vuestra  merced  dice, por  lo  menos  Teresa,  mi  oíslo  ',  vendría  á  ser  reina  y mis  hijos  infantes.
 
@@ -1246,7 +1300,8 @@ PARTS   I. — CAPITULO  VUI.  93
 
 Y  diciendo  esto,  dio  de  espuelas  á  su  caballo  Rocinante, sin  atender  á  las  voces  que  su  escudero  Sancho le  daba,  advirtiéndole  que  sin  duda  alguna  eran  molinos de  viento,  y  no  gigantes,  aquellos  que  iba  á  acometer. Pero  él  iba  tan  puesto  en  que  eran  gigantes,  que  ni oía  las  voces  de  su  escudero  Sancho,  ni  echaba  de  ver, aunque  estaba  ya  bien  cerca,  lo  que  eran;  antes  iba  diciendo en  voces  altas:  «No  fiíyades  ',  cobardes  ¡  viles criaturas,  que  un  solo  caballero  es  el  que  os  acomete.»
 
-Levantóse  en  esto  un  poco  de  viento,  y  las  grandes aspas  comenzaron  á  moverse,  lo  cual  visto  por  Dou Quijote,  dijo:  «Pues  aunque  mováis  más  brazos  que los  del  gigante  Briareo,  me  lo  habéis  de  pagar.»
+Levantóse  en  esto  un  poco  de  viento,  y  las  grandes aspas  comenzaron  á  moverse,  lo  cual  visto  por  Dou
+Quijote,  dijo:  «Pues  aunque  mováis  más  brazos  que los  del  gigante  Briareo,  me  lo  habéis  de  pagar.»
 
 Y  en  diciendo  esto,  y  encomendándose  de  todo  corazón á  su  señora  Dulcinea,  pidiéndole  que  en  tal  trance le  socorriese,  bien  cubierto  de  su  rodela  con  la  lanza  en el  listre  -,  arremetióá  todo  el  galope  de  Rocinante,  y  embistió con  el  primer  molino  que  estaba  delante;  y  dándole una  lanzada  en  el  aspa,  la  volvió  el  viento  con  tant.a furia,  que  hizo  la  lanza  pedazos,  llevándose  tras  sí  al caballo  y  al  caballero,  que  ftié  rodando  muy  jualtrecho por  el  campo.  Acudió  Sancho  Panza  á  socorrerle  á  todo el  correr  de  su  asno,  y  cuando  llegó,  halló  que  no  se podía  menear:  tal  fué  el  goljie  que  dio  con  él  Rocinante.
 
@@ -1280,19 +1335,23 @@ con  él  tales  hazañas,  que  tú  te  tengas  por  bien  afortunado de  habe
 
 — Así  es  la  verdad,  respondió  Don  Quijote;  y  si  no  me quejo  del  dolor,  es  porque  no  es  dado  á  los  caballeros andantes  quejarse  de  herida  alguna,  aunque  se  salgan las  tripas  por  ella.
 
-— i5Í  eso  es  así,  no  tengo  yo  que  replicar,  respondió Sancho;  pero  sabe  Dios  si  yo  me  holgara  que  vuestra merced  se  quejara  cuando  alguna  cosa  le  doliera.  De  mí sé  decir  que  me  he  de  quejar  del  más  pequeño  dolor  que tenga,  si  ya  no  se  entiende  también  con  los  escuderos de  los  caballeros  andantes  eso  del  no  quejarse.»
+— i5Í  eso  es  así,  no  tengo  yo  que  replicar,  respondió
+Sancho;  pero  sabe  Dios  si  yo  me  holgara  que  vuestra merced  se  quejara  cuando  alguna  cosa  le  doliera.  De  mí sé  decir  que  me  he  de  quejar  del  más  pequeño  dolor  que tenga,  si  ya  no  se  entiende  también  con  los  escuderos de  los  caballeros  andantes  eso  del  no  quejarse.»
 
-No  se  dejó  de  reir  Don  Quijote  de  la  simplicidad  de 8u  escudero,  y  así  le  declaró  que  podía  muy  bien  quejarse cómo  y  cuando  quisiese,  sin  gana  ó  con  ella;  que hasta  entonces  no  había  leído  cosa  en  contrario  de  la Orden  de  caballería.  Díjole  Sancho  que  mirase  que  era hora  de  comer.  Kespondióle  su  amo  que  por  entonces no  le  hacía  menester;  que  comiese  él  cuando  se  le  antojase. Con  esta  licencia  se  acomodó  Sancho  lo  mejor que  pudo  sobre  su  jumento;  y  sacando  de  las  alforjas  lo que  en  ellas  había  puesto,  iba  caminando  y  comiendo detrás  de  su  amo  muy  de  su  espacio,  y  de  cuando  en cuando  ejnpinaba  la  bota  ct»n  tanto  gusto,  que  le  pudie-
+No  se  dejó  de  reir  Don  Quijote  de  la  simplicidad  de 8u  escudero,  y  así  le  declaró  que  podía  muy  bien  quejarse cómo  y  cuando  quisiese,  sin  gana  ó  con  ella;  que hasta  entonces  no  había  leído  cosa  en  contrario  de  la
+Orden  de  caballería.  Díjole  Sancho  que  mirase  que  era hora  de  comer.  Kespondióle  su  amo  que  por  entonces no  le  hacía  menester;  que  comiese  él  cuando  se  le  antojase. Con  esta  licencia  se  acomodó  Sancho  lo  mejor que  pudo  sobre  su  jumento;  y  sacando  de  las  alforjas  lo que  en  ellas  había  puesto,  iba  caminando  y  comiendo detrás  de  su  amo  muy  de  su  espacio,  y  de  cuando  en cuando  ejnpinaba  la  bota  ct»n  tanto  gusto,  que  le  pudie-
 
 I  Frase  proverbial  de  quien  después  de  haberlo  meditado  se resuelve  a  hacer  alguna  cosa  entregándose  á  la  dirección  de  la divina  Providencia  en  lo  que  va  a  ejecutar.
 
 96  l>ON   QUIJOTff  DE  LA   MANÍ  II A
 
-ra  envidiar  el  más  regalado  bodegonero  de  Málaga»  Y en  tanto  que  él  iba  de  aquella  manera  menudeando  tr^igos,  no  se  le  acordaba  de  ninguna  promesa  que  su  amo le  hubiese  hecho,  ni  tenía  por  ningún  trabajo,  sino  por mucho  descanso,  andar  buscando  las  aventuras,  por peligrosas  que  fuesen.  En  resolución,  aquella  noche  la pasaron  entre  unos  árboles,  y  del  uno  de  ellos  desgajó Don  Quijote  un  ramo  seco,  que  casi  le  podía  servir  de lanza,  y  puso  en  él  el  hierro  que  quitó  de  la  que  se  le había  quebrado.  Toda  aquella  noche  no  durmió  Don Quijote,  por  acomodarse  á  lo  que  había  leído  en  sus  libros, cuando  los  caballeros  pasaban  sin  dormir  muchas noches  en  las  florestas  y  despoblados.
+ra  envidiar  el  más  regalado  bodegonero  de  Málaga»  Y en  tanto  que  él  iba  de  aquella  manera  menudeando  tr^igos,  no  se  le  acordaba  de  ninguna  promesa  que  su  amo le  hubiese  hecho,  ni  tenía  por  ningún  trabajo,  sino  por mucho  descanso,  andar  buscando  las  aventuras,  por peligrosas  que  fuesen.  En  resolución,  aquella  noche  la pasaron  entre  unos  árboles,  y  del  uno  de  ellos  desgajó Don  Quijote  un  ramo  seco,  que  casi  le  podía  servir  de lanza,  y  puso  en  él  el  hierro  que  quitó  de  la  que  se  le había  quebrado.  Toda  aquella  noche  no  durmió  Don
+Quijote,  por  acomodarse  á  lo  que  había  leído  en  sus  libros, cuando  los  caballeros  pasaban  sin  dormir  muchas noches  en  las  florestas  y  despoblados.
 
 No  la  pasó  así  Sancho  Panza;  que  como  tenía  el  estómago lleno,  y  no  de  agua  de  chicoria,  de  un  sueño  se  la llevó  toda,  y  no  fueran  parte  para  despertarle,  si  su  amo no  le  llamara,  los  rayos  del  sol,  que  le  daban  en  el  rostro, ni  el  canto  de  las  aves,  que  muchas  y  muy  regocijadamente la  venida  del  nuevo  día  saludaban.  Al  levantarse, dio  un  tiento  á  la  bota,  y  hallóla  algo  más  flaca que  la  noche  antes,  y  afligiósele  el  corazón,  por  parecerle  que  no  llevaban  camino  de  remediar  tan  presto su  falta.  No  quiso  desayunarse  Don  Quijote,  porque, dio  en  sustentarse  de  sabrosas  memorias.
 
-Tornaron  á  su  comenzado  camino  del  Puerto  Lapice, y  á  obra  '  de  las  tres  del  día  le  descubrieron.  «Aquí  dijo en  viéndole  Don  Quijote,  podemos,  hermano  Sancho Panza,  meter  las  manos  hasta  los  codos  en  esto  que  llaman aventuras;  mas  advierte,  que  aunque  me  veas  en los  mayores  peligros  del  mundo,  no  has  de  poner  mano
+Tornaron  á  su  comenzado  camino  del  Puerto  Lapice, y  á  obra  '  de  las  tres  del  día  le  descubrieron.  «Aquí  dijo en  viéndole  Don  Quijote,  podemos,  hermano  Sancho
+Panza,  meter  las  manos  hasta  los  codos  en  esto  que  llaman aventuras;  mas  advierte,  que  aunque  me  veas  en los  mayores  peligros  del  mundo,  no  has  de  poner  mano
 
 1  LnciK'ion  adviTbial  fiiuivalcnlea  rota  lif  y  sirve  para  determinar lina  ranlidad  sobrtj  más  o  ukmios,  cuando  no  se  puede señalar  a  punto  lijo.
 
@@ -1335,7 +1394,8 @@ PAKTE   I. — CAPITULO  VUI.  ^9
 
 baja,  arremetió  contra  el  primero  fraile  con  tauta  furia y  denuedo,  que  si  el  fraile  no  se  dejara  caer  de  la  muía, él  le  hiciera  venir  al  suelo  mal  de  su  grado,  j  auu  mal ferido,  ai  no  cayera  muerto.  El  segundo  religioso,  que vio  del  modo  que  trataban  á  su  compañero,  puso  piej-í ñas  al  castillo  de  su  buena  muía  ',  y  comenzó  á  co-^' rrer  por  aquella  campaña,  más  ligero  que  el  mismo viento.
 
-Sancho  Panza,  que  vio  en  el  suelo  al  fraile,  apeándose ligeramente  de  su  asno,  arremetió  á  él  y  le  comenzó  á  /V-<-^~ quitar  los  hábitos.  Llegaron  en  esto  dos  mozos  de  los frailes,  y  preguntáronle  que  por  qué  le  desnudaba.  Respondióles Sancho  que  aquello  le  tocaba  á  él  legítimamente, como  despojos  de  la  batalla  que  su  señor  Don Quijote  había  ganado.  Los  mozos,  que  no  sabían  de  burlas, ni  entendían  aquello  de  despojos  ni  batallas,  vien-
+Sancho  Panza,  que  vio  en  el  suelo  al  fraile,  apeándose ligeramente  de  su  asno,  arremetió  á  él  y  le  comenzó  á  /V-<-^~ quitar  los  hábitos.  Llegaron  en  esto  dos  mozos  de  los frailes,  y  preguntáronle  que  por  qué  le  desnudaba.  Respondióles Sancho  que  aquello  le  tocaba  á  él  legítimamente, como  despojos  de  la  batalla  que  su  señor  Don
+Quijote  había  ganado.  Los  mozos,  que  no  sabían  de  burlas, ni  entendían  aquello  de  despojos  ni  batallas,  vien-
 do que  ya  Don  Quijote  estaba  desviado  de  allí,  hablan-       ^^
 do  con  las  que  en  el  coche  venían  arremetíeion  con  c-.<Z2^< Sancho  y  dieron  con  él  en  el  suelo,  y  sin  dejarle  pelo  en las  barbas,  le  molieron  á  coces  y  le  dejaron  tendido  en el  suelo  sin  aliento  ni  sentido.  Y  sin  detenerse  un  punto, tornó  á  subir  el  fraile  todo  temeroso  y  acobardado y  sin  color  en  el  rostro;  y  cuando  se  vio  á  caballo,  picó tras  su  compañero,  que  un  buen  espacio  de  allí  le  esta-
 ba aguardando  y  esperando  en  qué  paraba  aquel  sobre-   - '   v'
@@ -1375,7 +1435,8 @@ encima  de  un  hombro,  por  encima  de  la  adarga  que,  á
 
 dársela  sin  defensa,  le  abriera  hasta  la  cintura.
 
-Don  Quijote,  que  sintió  la  pesadumbre  de  aquel  desaforado golpe,  dio  una  gran  voz,  diciendo:  «¡Oh  señora Dulcinea,  socorred  á  este  vuestro  caballero,  que,  por satisfacer  á  la  vuestra  mucha  bondad,  en  este  riguroso trance  se  halla.»  El  decir  esto,  y  el  apretar  la  espada, y el  cubrirse  bien  de  su  adarga,  y  el  arremeter  al  vizcaí-
+Don  Quijote,  que  sintió  la  pesadumbre  de  aquel  desaforado golpe,  dio  una  gran  voz,  diciendo:  «¡Oh  señora
+Dulcinea,  socorred  á  este  vuestro  caballero,  que,  por satisfacer  á  la  vuestra  mucha  bondad,  en  este  riguroso trance  se  halla.»  El  decir  esto,  y  el  apretar  la  espada, y el  cubrirse  bien  de  su  adarga,  y  el  arremeter  al  vizcaí-
 
 I  Expresión  que  con  frecuencia  decía  Agrages,  príncipe  de Escocia,  hijo  del  rey  Languines.  y  muy  amigo  de  Amadísde  Gaula.  Don  Quijote  la  usa  para  imitarle.
 
@@ -1480,7 +1541,8 @@ I  En  la  edad  media  se  usaban  unas  espadas  muy  pesadas  y largas,  que 
 
 lio  DOK  QUIJOTE  DE  LA  MANCHA
 
-touceB  con  gran  desmayo  habían  mirado  la  pendencia, no  fueran  adonde  estaba,  y  le  pidieran  con  mucho  encarecimiento le  hiciese  tan  grande  merced  y  favor  de perdonar  la  vida  á  aquel  su  escudero.  A  lo  cual  Don Quijote  respondió  con  mucho  entono  y  gravedad:  «  Por <'ierto  señoras,  yo  soy  muy  contento  de  hacer  lo  que me  pedís;  mas  ha  de  ser  con  una  condición  y  concierto, y  es  que  este  caballero  me  ha  de  prometer  de  ir  al lugar  del  Toboso  y  presentarse  de  mi  parte  ante  la  sin par  doña  Dulcinea,  para  que  ella  haga  de  él  lo  que  más fuere  de  su  voluntad.»
+touceB  con  gran  desmayo  habían  mirado  la  pendencia, no  fueran  adonde  estaba,  y  le  pidieran  con  mucho  encarecimiento le  hiciese  tan  grande  merced  y  favor  de perdonar  la  vida  á  aquel  su  escudero.  A  lo  cual  Don
+Quijote  respondió  con  mucho  entono  y  gravedad:  «  Por <'ierto  señoras,  yo  soy  muy  contento  de  hacer  lo  que me  pedís;  mas  ha  de  ser  con  una  condición  y  concierto, y  es  que  este  caballero  me  ha  de  prometer  de  ir  al lugar  del  Toboso  y  presentarse  de  mi  parte  ante  la  sin par  doña  Dulcinea,  para  que  ella  haga  de  él  lo  que  más fuere  de  su  voluntad.»
 
 Las  temerosas  y  desconsoladas  señoras,  sin  entrar en  cuenta  de  lo  que  Don  Quijote  pedía,  y  sin  preguntar quién  Dulcinea  fuese,  le  prometieron  que  el  escudero haría  todo  aquello  que  de  su  parte  le  fuese mandado.
 
@@ -1490,11 +1552,13 @@ PARTE  I. — CAPITULO  X.  111
 
 CAPÍTULO  X
 
-De  los  graciosos  razonamientos  que  pasaron  entre Don  Quijote  y  Sancho  Panza  su  escudero.
+De  los  graciosos  razonamientos  que  pasaron  entre
+Don  Quijote  y  Sancho  Panza  su  escudero.
 
 Ya  en  este  tiempo  se  había  levantado  Sancho  Paaza algo  maltratado  de  los  mozos  de  los  frailes,  y  había estado  atento  á  la  batalla  de  su  señor  Don  Quijote,  y rogaba  á  Dios  en  su  corazón  fuese  servido  de  darle victoria,  y  que  en  ella  ganase  alguna  ínsula  de  donde le  hiciese  gobernador  como  se  lo  había  prometido.
 Viendo  pues  ya  acabada  la  pendencia,  y  que  su  amo volvía  á  subir  sobre  Rocinante,  llegó  á  tenerle  el  estribo, y  antes  que  subiese  se  hincó  de  rodillas  delante  de él,  y  asiéndole  de  la  mano,  se  la  besó  y  le  dijo:  Sea vuestra  merced  servido,  señor  Don  Quijote  mío,  de darme  el  gobierno  de  la  ínsula  que  en  esta  rigurosa pendencia  se  ha  ganado,  que  por  grande  que  sea,  yo me  siento  con  fuerza  de  saberla  gobernar  tal  y  tan  bien como  otro  que  haya  gobernado  ínsulas  en  el  mundo.
-A  lo  cual  respondió  Don  Quijote:  Advertid,  hermano Sancho,  que  esta  aventura  y  las  á  ésta  semejantes  no son  aventuras  de  ínsulas,  sino  de  encrucijadas,  en  las cuales  no  se  gana  otra  cosa  que  sacrar  rota  la  cabeza  ó una  oreja  menos:  tened  paciencia,  que  aventuras  se ofrecerán,  donde  no  solamente  os  pueda  hacer  gobernador, sino  más  adelante.  Agradecióselo  mucho  Sancho, y  besándole  otra  vez  la  mano  y  la  falda  de  la  loriga ',  le  ayudó  á  subir  sobre  Rocinante,  y  él  subió
+A  lo  cual  respondió  Don  Quijote:  Advertid,  hermano
+Sancho,  que  esta  aventura  y  las  á  ésta  semejantes  no son  aventuras  de  ínsulas,  sino  de  encrucijadas,  en  las cuales  no  se  gana  otra  cosa  que  sacrar  rota  la  cabeza  ó una  oreja  menos:  tened  paciencia,  que  aventuras  se ofrecerán,  donde  no  solamente  os  pueda  hacer  gobernador, sino  más  adelante.  Agradecióselo  mucho  Sancho, y  besándole  otra  vez  la  mano  y  la  falda  de  la  loriga ',  le  ayudó  á  subir  sobre  Rocinante,  y  él  subió
 
 1  Esta  era  una  armadura  antigua  á  manera  de  coraza  6  cota de  malla,  que  cubría  el  pecho  y  laa  espaldas.  Hiciéronse  prime-
 
@@ -1589,7 +1653,8 @@ CAPITULO   XI
 De  lo  que  le  sucedió  áDon  Quijote  con  unos  cabreros.
 
 Fué  recogido  de  los  cabreros  con  buen  ánimo,  j  habiendo Sancho  lo  mejor  que  pudo  acomodado  á  Rocinante y  á  su  jiimento,  se  fué  tras  el  olor  que  despedían de  sí  ciertos  tasajos  de  cabra  que  hirviendo  al  fuego en  un  caldero  estaban.  Y  aunque  él  quisiera  en  aquel mismo  punto  ver  si  estaban  en  sazón  de  trasladarlos del  caldero  al  estómago,  lo  dejó  de  hacer  porque  los cabreros  los  quitaron  del  fuego,  y  tendiendo  por  el suelo  unas  pieles  de  ovejas,  aderezaron  con  mucha priesa  su  rústica  mesa,  y  convidaron  á  los  dos  con muestras  de  muy  buena  voluntad  con  lo  que  tenían.
-Sentáronse  á  la  redonda  de  las  pieles  cinco  de  ellos, de  seis  que  eran  los  que  en  la  majada  había,  habiendo primero  con  groseras  ceremonias  rogado  á  Don  Quijote que  se  sentase  sobre  un  dornajo  que  vuelto  del revés  le  pusieron.  Sentóse  Don  Quijote,  y  quedábase Sancho  en  pie  para  servirle  la  copa,  que  era  hecha  de cuerno.  Viéndole  en  pie  su  amo,  le  dijo:
+Sentáronse  á  la  redonda  de  las  pieles  cinco  de  ellos, de  seis  que  eran  los  que  en  la  majada  había,  habiendo primero  con  groseras  ceremonias  rogado  á  Don  Quijote que  se  sentase  sobre  un  dornajo  que  vuelto  del revés  le  pusieron.  Sentóse  Don  Quijote,  y  quedábase
+Sancho  en  pie  para  servirle  la  copa,  que  era  hecha  de cuerno.  Viéndole  en  pie  su  amo,  le  dijo:
 
 — Porque  veas,  Sancho,  el  bien  que  en  sí  encierra  la andante  caballería,  y  cuan  á  pique  están  los  que  en cualquiera  ministerio  de  ella  se  ejercitan,  de  venir brevemente  á  ser  honrados  y  estimados  del  mundo, quiero  que  aquí  á  mi  lado  y  en  compañía  de  esta  buena gente  te  sientes,  y  que  seas  una  misma  cosa  conmigo que  soy  tu  amo  y  natural  señor,  que  comas  en mi  plato  y  bebas  por  donde  yo  bebiere,  porque  de  la
 
@@ -1645,7 +1710,10 @@ Apenas  había  el  cabrero  acabado  de  decir  esto,  cuando Uej^ó  á  sus  
 
 — Que  me  place,  respondió  el  mozo;  y  sin  hacerse más  derogar,  se  sentó  en  el  tronco  de  una  desmochada encina,  y  templando  su  rabel,  de  allí  apoco  con  muy buena  gracia  comenzó  á  cantar.
 
-Cuando  dio  el  cabrero  fin  á  su  canto,  aunque  Don Quijote  le  rogó  que  algo  más  cantase,  no  lo  consintió Sancho  Panza,  porque  estaba  más  para  dormir  que  para oir  canciones.  Y  así  dijo  á  su  amo:
+Cuando  dio  el  cabrero  fin  á  su  canto,  aunque  Don
+Quijote  le  rogó  que  algo  más  cantase,  no  lo  consintió
+Sancho  Panza,  porque  estaba  más  para  dormir  que  pa-
+ra oir  canciones.  Y  así  dijo  á  su  amo:
 
 — Bien  puede  vuestra  merced  acomodarse  desde  luego adonde  ha  de  posar  esta  noche,  que  el  trabajo  que estos  buenos  hombres  tienen  todo  el  día,  no  permite que  pasen  las  noches  cantando.
 
@@ -1655,9 +1723,11 @@ Cuando  dio  el  cabrero  fin  á  su  canto,  aunque  Don Quijote  le  rogó  q
 
 PARTE  I. — CAPITULO  XI.  125
 
-— A  todos  nos  sabe  bien,  bendito  sea  Dios,  respondió Sancho.
+— A  todos  nos  sabe  bien,  bendito  sea  Dios,  respondió
+Sancho.
 
-— No  lo  niego,  replicó  Don  Quijote,  pero  acomódate tú  donde  quisieres,  que  los  de  mi  profesión  mejor parecen  velando  que  durmiendo;  pero  con  todo  eso  sería bien,  Sancho,  que  me  vuelvas  á  curar  esta  oreja, que  me  va  doliendo  más  de  lo  que  es  menester.  Hizo Sancho  lo  que  se  le  mandaba;  y  viendo  uno  de  los  cabreros la  herida,  le  dijo  que  no  tuviese  pena,  que  él pondría  remedio  con  que  fácilmente  se  sanase;  y  tomando algunas  hojas  de  romero,  de  mucho  que  por  allí había,  las  mascó  y  las  mezcló  con  un  poco  de  sal,  y aplicándoselas  á  la  oreja  se  la  vendó  muy  bien,  asegurándole que  no  había  menester  otra  medicina,  y  así  fué 1»  verdad.
+— No  lo  niego,  replicó  Don  Quijote,  pero  acomódate tú  donde  quisieres,  que  los  de  mi  profesión  mejor parecen  velando  que  durmiendo;  pero  con  todo  eso  sería bien,  Sancho,  que  me  vuelvas  á  curar  esta  oreja, que  me  va  doliendo  más  de  lo  que  es  menester.  Hizo
+Sancho  lo  que  se  le  mandaba;  y  viendo  uno  de  los  cabreros la  herida,  le  dijo  que  no  tuviese  pena,  que  él pondría  remedio  con  que  fácilmente  se  sanase;  y  tomando algunas  hojas  de  romero,  de  mucho  que  por  allí había,  las  mascó  y  las  mezcló  con  un  poco  de  sal,  y aplicándoselas  á  la  oreja  se  la  vendó  muy  bien,  asegurándole que  no  había  menester  otra  medicina,  y  así  fué 1»  verdad.
 
 126  DON  QUIJOTE  DE   LA   MANCHA
 
@@ -1665,7 +1735,8 @@ CAPITULO     XII
 
 Donde  se  cuenta  la  desgraciada  aventura  que  se topó  Don  Quijote  en  topar  con  unos  desalmados yangüeses.
 
-Cuentu  el  sabio  Cido  Hamete  Benengeli,  que  así  como Dou  .Quijote  se  despidió  de  sus  huéspedes,  él  y  su escudero  se  entraron  por  un  bosque  y  vinieron  á  parar á  un  prado  llene»  de  fresca  yerba,  junto  del  cual  coma un  arroyo  apacible  y  fresco,  tanto  que  convidó  y  forzó á  pasar  allí  las  horas  de  la  siesta,  que  rigurosamente comenzaba  ya  á  entrar.  Apeáronse  Don  Quijote  y  Sancho, y  dejando  el  jumento  y  á  Rocinante  á  sus  anchuras pacer  de  la  mucha  yerba  que  allí  había,  dieron  saco á  las  alforjas,  y  sin  ceremonia  alguna  en  buena  paz  y compañía  amo  y  mozo  comieron  lo  que  en  ellas  hallaron. No  se  había  curado  Sancho  de  echar  sueltas  á Rocinante,  seguro  de  que  le  conocía  por  tan  manso  y tan  poco  rijoso  ',  que  nada  le  hiciera  tomar  mal siniestro.  Ordenó,  pues,  la  suerte  y  el  diablo,  que  muy pocas  veces  duerme,  que  andaban  por  aquel  valle  paciendo una  manada  de  hacas  galicianas  de  unos  amero^  yangüeses  ',  de  los  cuales  es  costumbre  sestear  con su  recua  en  lugares  y  sitios  de  yerba  y  agua,  y  aquel donde  acertó  á  liallarse  Don  Quijote  era  muy  á  propósito de  los  yangüeses.
+Cuentu  el  sabio  Cido  Hamete  Benengeli,  que  así  como Dou  .Quijote  se  despidió  de  sus  huéspedes,  él  y  su escudero  se  entraron  por  un  bosque  y  vinieron  á  parar á  un  prado  llene»  de  fresca  yerba,  junto  del  cual  coma un  arroyo  apacible  y  fresco,  tanto  que  convidó  y  forzó á  pasar  allí  las  horas  de  la  siesta,  que  rigurosamente comenzaba  ya  á  entrar.  Apeáronse  Don  Quijote  y  Sancho, y  dejando  el  jumento  y  á  Rocinante  á  sus  anchuras pacer  de  la  mucha  yerba  que  allí  había,  dieron  saco á  las  alforjas,  y  sin  ceremonia  alguna  en  buena  paz  y compañía  amo  y  mozo  comieron  lo  que  en  ellas  hallaron. No  se  había  curado  Sancho  de  echar  sueltas  á
+Rocinante,  seguro  de  que  le  conocía  por  tan  manso  y tan  poco  rijoso  ',  que  nada  le  hiciera  tomar  mal siniestro.  Ordenó,  pues,  la  suerte  y  el  diablo,  que  muy pocas  veces  duerme,  que  andaban  por  aquel  valle  paciendo una  manada  de  hacas  galicianas  de  unos  amero^  yangüeses  ',  de  los  cuales  es  costumbre  sestear  con su  recua  en  lugares  y  sitios  de  yerba  y  agua,  y  aquel donde  acertó  á  liallarse  Don  Quijote  era  muy  á  propósito de  los  yangüeses.
 
 1  Como  dorivado  de  la  palalira  latina  rixa,  debe  sisniflcar pendenciero.
 
@@ -1675,7 +1746,8 @@ PARTE   I. — CAPITULO   XII.  127
 
 Sucedió,  pues,  que  Rocinante,  sin  pedir  licencia  á su  dueño,  tomó  un  trotillo  algo  picadillo,  y  se  fué  con ellas:  mas  ellas  recibiéronle  con  las  herraduras  y  con los  dientes,  de  tal  manera  que  á  poco  espacio  se  le rompieron  las  cinchas,  y  quedó  sin  silla;  pero  lo  que él  debió  más  de  sentir  ñié  que  los  anieros  acudieron con  estacas,  y  tantos  palos  le  dieron,  que  le  derribaron en  el  suelo  mal  parado.
 
-Ya  en  esto  Don  Quijote  y  Sancho,  que  la  paliza  habían visto,  llegaban  hijadeando,  y  dijo  Don  Quijote  á Sancho:
+Ya  en  esto  Don  Quijote  y  Sancho,  que  la  paliza  habían visto,  llegaban  hijadeando,  y  dijo  Don  Quijote  á
+Sancho:
 
 — A  lo  que  yo  veo,  amigo  Sancho,  estos  no  son  caballeros, sino  gente  soez  y  de  baja  ralea;  dígolo,  porque bien  me  puedes  ayudar  á  tomar  la  debida  venganza del  agravio  que  delante  de  nuestros  ojos  se  le ha  hecho  á  Rocinante.
 
@@ -1699,7 +1771,8 @@ Sancho.
 — Querría,  si  fuese  posible,  respondió  Sancho  Panza, que  vuestra  merced  me  diese  dos  tragos  de  a<iuella bebida  del  feo  Blas,  si  es  que  la  tiene  vuestra  merced ahí  á  mano;  quizá  será  de  provecho  para  los  (juebraii-
 tamientos  de  huesos  como  lo  es   para  las  heridas.
 
-— Pues  á  tenerla  yo  aquí,  desgraciado  yo,  ¿qué  uoh faltaba?  respondió  Don  Quijote;  mas  á  fe  de  caballero andante,  que  antes  que  pasen  dos  días,  si  la  fortuna no  ordena  otra  cosa,  la  tengo  que  tener  en  mi  poder, ('»  mal  me  han  de  andar  las  manos.
+— Pues  á  tenerla  yo  aquí,  desgraciado  yo,  ¿qué  uoh faltaba?  respondió  Don  Quijote;  mas  á  fe  de  caballero andante,  que  antes  que  pasen  dos  días,  si  la  fortuna no  ordena  otra  cosa,  la  tengo  que  tener  en  mi  poder,
+('»  mal  me  han  de  andar  las  manos.
 
 — ¿Pues  en  cuántos  le  parece  á  vuestra  merced  <juc podremos  mover  los  pies?  replicó  Sancho  Panza.
 
@@ -1707,17 +1780,20 @@ tamientos  de  huesos  como  lo  es   para  las  heridas.
 
 PARTE   I. — CAPITULO   XII.  129
 
-tido  en  esto  que  ahora  te  diré,  porque  importa  mucho á  la  salud  de  entrambos;  y  es  que  cuando  veas  que semejante  canalla  nos  hace  algiín  agravio,  no  aguardes á  que  yo  ponga  mano  a  la  espada  para  ellos, porque  no  lo  haré  en  ninguna  manera,  sino  pon  tu mano  á  tu  espada  y  castígalos  muy  á  tu  sabor,  que si  en  su  ayuda  y  defensa  acudieren  caballeros,  yo  te sabré  defender  y  ofenderlos  con  todo  mi  poder,  que  ya habrás  visto  por  mil  señales  y  experiencias  hasta  dónde se  extiende  el  valor  de  este  mi  fuerte  brazo:  tal quedó  de  arrogante  el  pobre  señor  con  el  vencimiento del  valiente  vizcaíno.  Mas  no  le  pareció  tan  bien  á Sancho  Panza  el  aviso  de  su  amo,  que  dejase  de  responder diciendo:
+tido  en  esto  que  ahora  te  diré,  porque  importa  mucho á  la  salud  de  entrambos;  y  es  que  cuando  veas  que semejante  canalla  nos  hace  algiín  agravio,  no  aguardes á  que  yo  ponga  mano  a  la  espada  para  ellos, porque  no  lo  haré  en  ninguna  manera,  sino  pon  tu mano  á  tu  espada  y  castígalos  muy  á  tu  sabor,  que si  en  su  ayuda  y  defensa  acudieren  caballeros,  yo  te sabré  defender  y  ofenderlos  con  todo  mi  poder,  que  ya habrás  visto  por  mil  señales  y  experiencias  hasta  dónde se  extiende  el  valor  de  este  mi  fuerte  brazo:  tal quedó  de  arrogante  el  pobre  señor  con  el  vencimiento del  valiente  vizcaíno.  Mas  no  le  pareció  tan  bien  á
+Sancho  Panza  el  aviso  de  su  amo,  que  dejase  de  responder diciendo:
 
 — Señor,  yo  soy  hombre  pacífico,  maíiso,  sosegado, y  sé  disimular  cualquiera  injuria,  porque  tengo  mujer y  hijos  que  sustentar  y  criar:  así  que  séale  á  vuestra merced  también  aviso,  pues  no  puede  ser  mandato, que  en  ninguna  manera  pondré  mano  á  la  espada  ni contra  villano  ni  contra  caballero,  y  que  desde  aquí para  delante  de  Dios  perdono  cuantos  agravios  me han  hecho  y  han  de  hacer,  ora  me  los  haya  hecho  ó haga  ó  haya  de  hacer  persona  alta  ó  baja,  rico  ó  pobre, hidalgo  ó  pechero,  sin  eceptuar  estado  ni  condición alguna.  Lo  cual  oído  por  su  amo,  le  respondió:
 
-— Quisiera  tener  aliento  para  poder  hablar  un  poco descansado,  y  que  el  dolor  que  tengo  en  esta  costilla se  aplacara  tanto  cuanto,  para  darte  á  entender,  Panza, el  error  en  que  estás.  Ven  acá,  pecador:  si  el  viento de  la  fortuna,  hasta  ahora  tan  contrario,  en  nuestro favoT  se  vuelve,  llenándonos  las  velas  del  deseo  para que  seguramente  y  sin  contraste  alguno  tomemos  puerto en  alguna  de  las  ínsulas  que  te  tengo  prometida, Tomo  L  •  9
+— Quisiera  tener  aliento  para  poder  hablar  un  poco descansado,  y  que  el  dolor  que  tengo  en  esta  costilla se  aplacara  tanto  cuanto,  para  darte  á  entender,  Panza, el  error  en  que  estás.  Ven  acá,  pecador:  si  el  viento de  la  fortuna,  hasta  ahora  tan  contrario,  en  nuestro favoT  se  vuelve,  llenándonos  las  velas  del  deseo  para que  seguramente  y  sin  contraste  alguno  tomemos  puerto en  alguna  de  las  ínsulas  que  te  tengo  prometida,
+Tomo  L  •  9
 
 180  DON  QUIJOTE  DE  LA  MANCHA
 
 ¿qué  ««'ría  de  ti,  8i  imanándola  yo  te  hiciese  señor  de ella,  pues  lo  vendrás  ¡i  imposibilitar  por  no  ser  caballero, ni  quererlo  ser,  ni  tener  valor  ni  intención  de vengar  tus  injurias  y  defender  tu  señorío?  Porque  has de  saber  que  en  los  reinos  y  provincias  nuevamente conquistados  nunca  están  tan  quietos  los  ánimos  de sus  naturales,  ni  tan  de  parte  del  nuevo  señor,  que no  se  tenga  temor  de  que  han  de  hacer  alguna  novedad para  alterar  de  nuevo  las  cosas,  y  volver  como dicen,  á  probar  ventura;  y  así  es  menester  que  el  nuevo posesor  tenga  entendimiento  para  saberse  gobernar, y  valor  para  ofender  y  defenderse  en  cualquier acontecimiento.
 
-— En  este  que  ahora  nos  ha  acontecido,  respondió Sancho,  quisiera  yo  tener  este  entendimiento  y  ese valor  que  vuesti'a  merced  dice;  mas,  á  fe  de  pobre hombre,  que  más  estoy  para  bizmas  '  que  para  pláticas. Mire  vuestra  merced  si  se  puede  levantar,  y ayudaremos  á  Rocinante,  aunque  no  lo  merece,  porque él  ftié  la  causa  principal  de  todo  este  moliuiiento. jamás  tal  creí  de  Rocinante,  que  le  tenía  por  persona tan  pacífica  como  yo.  En  fin,  bien  dicen,  que  es  menester mucho  tiempo  para  venir  á  conocer  las  personas, y  que  no  hay  cosa  segui'a  en  esta  vida.  ¿Quién dijera  que  tras  de  aquellas  tan  grandes  cuchilladas como  vuestra  merced  dio  á  aquel  desdichado  andante, había  de  venir  por  la  i>osta  y  en  seguimiento  suyo esta  tan  grande  tempestad  de  palos  que  ha  descargado sobre  vuestras  espaldas?
+— En  este  que  ahora  nos  ha  acontecido,  respondió
+Sancho,  quisiera  yo  tener  este  entendimiento  y  ese valor  que  vuesti'a  merced  dice;  mas,  á  fe  de  pobre hombre,  que  más  estoy  para  bizmas  '  que  para  pláticas. Mire  vuestra  merced  si  se  puede  levantar,  y ayudaremos  á  Rocinante,  aunque  no  lo  merece,  porque él  ftié  la  causa  principal  de  todo  este  moliuiiento. jamás  tal  creí  de  Rocinante,  que  le  tenía  por  persona tan  pacífica  como  yo.  En  fin,  bien  dicen,  que  es  menester mucho  tiempo  para  venir  á  conocer  las  personas, y  que  no  hay  cosa  segui'a  en  esta  vida.  ¿Quién dijera  que  tras  de  aquellas  tan  grandes  cuchilladas como  vuestra  merced  dio  á  aquel  desdichado  andante, había  de  venir  por  la  i>osta  y  en  seguimiento  suyo esta  tan  grande  tempestad  de  palos  que  ha  descargado sobre  vuestras  espaldas?
 
 — Aun  las  tuyas,  Sancho,  replicó  Don  Quijote,  de-
 
@@ -1768,7 +1844,8 @@ ayo  y  pedagogo  del  alegre  dios  de  la  risa,  cuando  entró en  la  ciuda
 
 — Las  feridas  que  se  reciben  en  las  batallas,  antes dan  honra  que  la  quitan;  así  que,  Panza  amigo,  no me  repliques  más,  sino  como  ya  te  he  dicho,  levántate lo  mejor  que  pudieres,  y  ponme  de  la  manera  que  má« te  agradare  encima  de  tu  jumento,  y  vamos  de  aquí antes  que  la  noche  venga,  y  nos  saltee  en  este  despoblado.
 
-— Pues  yo  he  oído  decir  á  vuestra  merced,  dijo Panza,  que  es  muy  de  caballeros  andantes  el  dormir en  los  páramos  y  desiertos  lo  más  del  año,  y  que  lo tienen  á  mucha  ventura.  Eso  es,  dijo  Don  Quijote, cuando  no  pueden  más,  y  es  tan  verdad  esto,  que  ha habido  caballero  que  se  ha  estado  sobre  una  peña  al sol  y  á  la  sombra  y  á  las  inclemencias  del  cielo  dos años,  y  uno  de  éstos  fué  Amadís,  cuando  llamándose
+— Pues  yo  he  oído  decir  á  vuestra  merced,  dijo
+Panza,  que  es  muy  de  caballeros  andantes  el  dormir en  los  páramos  y  desiertos  lo  más  del  año,  y  que  lo tienen  á  mucha  ventura.  Eso  es,  dijo  Don  Quijote, cuando  no  pueden  más,  y  es  tan  verdad  esto,  que  ha habido  caballero  que  se  ha  estado  sobre  una  peña  al sol  y  á  la  sombra  y  á  las  inclemencias  del  cielo  dos años,  y  uno  de  éstos  fué  Amadís,  cuando  llamándose
 
 le  acompañó  por  todas  partes  en  sus  conquistas  montado  en  un asno.  Como  tenía  por  costumbre  embriagaise  todos  los  días  hacía reír  con  sus  ocurrencias  á  cuantos  le  miraban.  Bastús.
 
@@ -1777,7 +1854,8 @@ quí^  damos  todavía  í\  la    corte  del    emperador  de  los  turcos.  In
 
 PARTE   I. —  CAPITULO  Xn.  135
 
-Belt^nebros  se  alojó  en  la  Peña  Pobre,  ni  sé  si  ocho años  ó  ocho  meses,  que  no  estoy  muy  bien  en  la  cuenta; basta  que  él  estuvo  allí  haciendo  penitencia  por no  sé  qué  sinsabor  que  le  hizo  la  señora  Oriana:  pero dejemos  ya  esto,  Sancho,  y  acaba  antes  que  suceda otra  desgracia  al  jumento  como  á  Rocinante.  Despidiendo treinta  ayes  y  sesenta  suspiros,  y  ciento  y  veinte pésetes  y  reniegos  de, quien  alK  le  había  traído,  se  levantó Sancho  quedándose  agobiado  en  la  mitad  del  camino como  arco  turquesco  sin  poder  acabar  de  enderezarse: y  con  todo  este  trabajo  aparejó  su  asno;  levantó luego  ú  Rocinante,  el  cual  si  tuviera  lengua  con  que quejarse,  á  buen  seguro  que  Sancho  ni  su  amo  no  le fueran  en  zaga.  En  resolución,  Sancho  acomodó  á  Don Quijote  sobre  el  asno  y  puso  de  reata  á  Rocinante,  y llevando  al  asno  del  cabestro,  se  encaminó  poco  más  ó menos  hacia  donde  le  pareció  que  podía  estar  el  camino real;  y  la  suerte  que  sus  cosas  de  bien  en  mejor  iba guiando,  aun  no  hubo  andado  una  pequeña  legua, cuando  le  deparó  el  camino,  en  el  cual  descubrió  una venta,  que  á  pesar  suyo  y  gusto  de  Don  Quijote  había de  ser  castillo.  Porfiaba  Sancho  que  era  venta,  y  su amo  que  no,  sino  castillo,  y  tanto  duró  la  porfía,  que tuvieron  lugar  sin  acabarla  de  llegar  á  ella,  en  la  cual Sancho  se  entró  sin  más  averiguación  con  toda  su  recua.
+Belt^nebros  se  alojó  en  la  Peña  Pobre,  ni  sé  si  ocho años  ó  ocho  meses,  que  no  estoy  muy  bien  en  la  cuenta; basta  que  él  estuvo  allí  haciendo  penitencia  por no  sé  qué  sinsabor  que  le  hizo  la  señora  Oriana:  pero dejemos  ya  esto,  Sancho,  y  acaba  antes  que  suceda otra  desgracia  al  jumento  como  á  Rocinante.  Despidiendo treinta  ayes  y  sesenta  suspiros,  y  ciento  y  veinte pésetes  y  reniegos  de, quien  alK  le  había  traído,  se  levantó Sancho  quedándose  agobiado  en  la  mitad  del  camino como  arco  turquesco  sin  poder  acabar  de  enderezarse: y  con  todo  este  trabajo  aparejó  su  asno;  levantó luego  ú  Rocinante,  el  cual  si  tuviera  lengua  con  que quejarse,  á  buen  seguro  que  Sancho  ni  su  amo  no  le fueran  en  zaga.  En  resolución,  Sancho  acomodó  á  Don
+Quijote  sobre  el  asno  y  puso  de  reata  á  Rocinante,  y llevando  al  asno  del  cabestro,  se  encaminó  poco  más  ó menos  hacia  donde  le  pareció  que  podía  estar  el  camino real;  y  la  suerte  que  sus  cosas  de  bien  en  mejor  iba guiando,  aun  no  hubo  andado  una  pequeña  legua, cuando  le  deparó  el  camino,  en  el  cual  descubrió  una venta,  que  á  pesar  suyo  y  gusto  de  Don  Quijote  había de  ser  castillo.  Porfiaba  Sancho  que  era  venta,  y  su amo  que  no,  sino  castillo,  y  tanto  duró  la  porfía,  que tuvieron  lugar  sin  acabarla  de  llegar  á  ella,  en  la  cual Sancho  se  entró  sin  más  averiguación  con  toda  su  recua.
 
 136  DON   QUIJOTE  DK   LA  MANCHA
 
@@ -1785,7 +1863,8 @@ CAPITULO    XIII
 
 De  como  fué  curado  el  ingenioso  hidalg-o  en  la venta  que  él  imaginaba  ser  castillo.
 
-El  ventero,  que  vio  á  Don  Quijote  atravesado  en  el asno,  preguntó  á  Sancho  qué  mal  traía.  Sancho  le  res-Ijondió  que  no  era  nada,  sino  que  había  dado  una  caída de  una  peña  abajo,  y  que  venía  algo  abnimadas  las costillas.  Tenía  el  ventero  por  mii,ier  á  una  que  naturalmente era  caritativa,  y  se  dolía  de  las  calamidades de  sus  prójimos:  y  así  acudió  hiego  á  curar  á  Don  Quijote, y  hizo  que  una  hija  suya  doncella  la  ayudase  á curar  á  su  huésped.  Servía  en  la  venta  asimismo  una moza  asturiana,  ancha  de  cara,  llana  de  cogote  ',  de nariz  roma,  del  un  ojo  tuerta,  y  del  otro  no  muy  sana: verdad  es  que  la  gallardía  del  cuerpo  suplía  las  demás faltas:  no  tenía  siete  palmos  de  los  pies  á  la  cabeza,  y las  espaldas,  que  algún  tanto  le  cargaban,  la  hacían mirar  al  suelo  más  de  lo  que  ella  quisiera.  Ésta  ayudó á  la  doncella,  y  las  dos  hicieron  una  muy  mala  cama á  Don  Quijote  en  un  camaranchón  que,  en  otros  tiempos, daba  manifiestos  indicios  que  había  servido  de pajar  muchos  años,  en  el  cual  también  alojaba  un arriero,  que  tenía  su  cama  hecha  un  poco  más  allá de  la  de  nuestro  Don  Quijote,  y  aunque  era  de  las,  enjalmas y  mantas  de  sus  machos,  hacía  mucha  ven-
+El  ventero,  que  vio  á  Don  Quijote  atravesado  en  el asno,  preguntó  á  Sancho  qué  mal  traía.  Sancho  le  res-
+Ijondió  que  no  era  nada,  sino  que  había  dado  una  caída de  una  peña  abajo,  y  que  venía  algo  abnimadas  las costillas.  Tenía  el  ventero  por  mii,ier  á  una  que  naturalmente era  caritativa,  y  se  dolía  de  las  calamidades de  sus  prójimos:  y  así  acudió  hiego  á  curar  á  Don  Quijote, y  hizo  que  una  hija  suya  doncella  la  ayudase  á curar  á  su  huésped.  Servía  en  la  venta  asimismo  una moza  asturiana,  ancha  de  cara,  llana  de  cogote  ',  de nariz  roma,  del  un  ojo  tuerta,  y  del  otro  no  muy  sana: verdad  es  que  la  gallardía  del  cuerpo  suplía  las  demás faltas:  no  tenía  siete  palmos  de  los  pies  á  la  cabeza,  y las  espaldas,  que  algún  tanto  le  cargaban,  la  hacían mirar  al  suelo  más  de  lo  que  ella  quisiera.  Ésta  ayudó á  la  doncella,  y  las  dos  hicieron  una  muy  mala  cama á  Don  Quijote  en  un  camaranchón  que,  en  otros  tiempos, daba  manifiestos  indicios  que  había  servido  de pajar  muchos  años,  en  el  cual  también  alojaba  un arriero,  que  tenía  su  cama  hecha  un  poco  más  allá de  la  de  nuestro  Don  Quijote,  y  aunque  era  de  las,  enjalmas y  mantas  de  sus  machos,  hacía  mucha  ven-
 
 I     Descugotada.
 
@@ -1837,11 +1916,13 @@ Bhadford.
 
 CAPITULO  XIV
 
-Donde  se  prosiguen  los  innumerables  trabajos  que  el bravo  Don  Quijote  y  su  buen  escuelero  Sancho Panza  pasaron  en  la  venta,  que  por  su  mal  pensó que  era  castillo.
+Donde  se  prosiguen  los  innumerables  trabajos  que  el bravo  Don  Quijote  y  su  buen  escuelero  Sancho
+Panza  pasaron  en  la  venta,  que  por  su  mal  pensó que  era  castillo.
 
 No  bien  hubo  amanecido  el  día,  cuando  dijo  á  Sancho Don  Quijote:
 
-— Levántate,  Sancho,  si  puedes,  y  llama  al  alcaide de  esta  fortaleza,  y  procura  que  se  me  dé  un  poco  de aceite,  vino,  sal  y  romero,  para  hacer  el  salutífero  bálsamo, que  en  verdad  que  creo  que  lo  he  bien  menester ahora.  Levantóse  Sancho  con  harto  dolor  de  sus  huesos, y  fué  á  oscuras  '  donde  estaba  el  ventero,  el  cual  le proveyó  de  cuanto  quiso,  y  Sancho  se  lo  llevó  á  Don Quijote,  que  estaba  con  las  manos  en  la  cabeza  quejándose del  dolor.  En  resolución,  él  tomó  sus  simples,  de  los cuales  hizo  un  compuesto  mezclándolos  todos  y  cociéndolos un  buen  espacio  hasta  que  le  pareció  que  estaban en  su  punto.  Pidió  luego  alguna  redoma  para  echarlo, y  como  no  la  hubo  en  la  venta,  se  resolvió  de  ponerlo en  una  alcuza  ó  aceitera  de  hoja  de  lata,  de  quien  el ventero  le  hizo  grata  donación.
+— Levántate,  Sancho,  si  puedes,  y  llama  al  alcaide de  esta  fortaleza,  y  procura  que  se  me  dé  un  poco  de aceite,  vino,  sal  y  romero,  para  hacer  el  salutífero  bálsamo, que  en  verdad  que  creo  que  lo  he  bien  menester ahora.  Levantóse  Sancho  con  harto  dolor  de  sus  huesos, y  fué  á  oscuras  '  donde  estaba  el  ventero,  el  cual  le proveyó  de  cuanto  quiso,  y  Sancho  se  lo  llevó  á  Don
+Quijote,  que  estaba  con  las  manos  en  la  cabeza  quejándose del  dolor.  En  resolución,  él  tomó  sus  simples,  de  los cuales  hizo  un  compuesto  mezclándolos  todos  y  cociéndolos un  buen  espacio  hasta  que  le  pareció  que  estaban en  su  punto.  Pidió  luego  alguna  redoma  para  echarlo, y  como  no  la  hubo  en  la  venta,  se  resolvió  de  ponerlo en  una  alcuza  ó  aceitera  de  hoja  de  lata,  de  quien  el ventero  le  hizo  grata  donación.
 
 Hecho  esto,  quiso  él  mismo  hacer  luego  la  experiencia de  la  virtud  de  aquel  precioso  bálsamo  que  él  se imaginaba,  y  así  se  bebió,  de  lo  que  no  pudo  caber  en la  alcuza  y  quedaba  en  la  olla  donde  se  había  cocido,
 
@@ -1878,11 +1959,13 @@ vuestra  merced  me  vengue  ningún  agravio,  porque  yo  sé tomax  la  venga
 
 —  Y  muy  honrada,  respondió  el  ventero.
 
-—  Engañado  he  vivido  hasta  aquí,  respondió  Don Quijote,  que  en  verdad  que  pensé  que  era  castillo,  y  no malo;  pero  pues  es  así  que  no  es  castillo  sino  venta,  lo que  se  podrá  hacer  por  ahora  es  que  perdonéis  por  la paga,  que  yo  no  puedo  contravenir  á  la  Orden  de  caballeros andantes,  de  los  cuales  sé  cierto  («iu  que  hasta ahora  haya  leído  cosa  en  contrario)  que  jamás  pagaron posada  ni  otra  cosa  en  venta  donde  estuviesen,  porque se  les  debe  de  fuero  y  de  derecho  cualquier  buen  acogimiento que  se  les  hiciere,  en  pago  del  insufrible  trabajo que  padecen  buscando  las  aventuras  de  noche  y  de  día, en  invierno  y  en  verano,  á  pie  y  á  caballo,  con  sed  y  con hambre,  con  calor  y  con  Mo,  sujetos  á  todas  las  inclemencias del  cielo  y  á  todos  los  incómodos  de  la  tierra.
+—  Engañado  he  vivido  hasta  aquí,  respondió  Don
+Quijote,  que  en  verdad  que  pensé  que  era  castillo,  y  no malo;  pero  pues  es  así  que  no  es  castillo  sino  venta,  lo que  se  podrá  hacer  por  ahora  es  que  perdonéis  por  la paga,  que  yo  no  puedo  contravenir  á  la  Orden  de  caballeros andantes,  de  los  cuales  sé  cierto  («iu  que  hasta ahora  haya  leído  cosa  en  contrario)  que  jamás  pagaron posada  ni  otra  cosa  en  venta  donde  estuviesen,  porque se  les  debe  de  fuero  y  de  derecho  cualquier  buen  acogimiento que  se  les  hiciere,  en  pago  del  insufrible  trabajo que  padecen  buscando  las  aventuras  de  noche  y  de  día, en  invierno  y  en  verano,  á  pie  y  á  caballo,  con  sed  y  con hambre,  con  calor  y  con  Mo,  sujetos  á  todas  las  inclemencias del  cielo  y  á  todos  los  incómodos  de  la  tierra.
 
 —  Poco  tengo  yo  que  ver  en  eso,  respondió  el  ventero, pagúeseme  lo  que  se  me  debe,  y  dejémonos  de  cuentos ni  de  caballerías,  que  yo  no  tengo  cuenta  con  oti'a cosa  que  con  cobrar  mi  hacienda.
 
-—  Vos  sois  un  sandio  y  mal  hostalero,  respondió Don  Quijote;  y  poniendo  piernas  á  Rocinante  y  terciando su  ti-ancón  ó  lanzón,  se  salió  de  la  venta  sin  que nadie  le  detuviese;  y  él  sin  mirar  si  le  seguía  su  escudero, se  alongó  '  un  buen  trecho.  El  ventero,  que  le  vio
+—  Vos  sois  un  sandio  y  mal  hostalero,  respondió
+Don  Quijote;  y  poniendo  piernas  á  Rocinante  y  terciando su  ti-ancón  ó  lanzón,  se  salió  de  la  venta  sin  que nadie  le  detuviese;  y  él  sin  mirar  si  le  seguía  su  escudero, se  alongó  '  un  buen  trecho.  El  ventero,  que  le  vio
 
 I     Lu  mismo  que  se  alejó.  Es  voz  autieuuda  y  derivada  del
 adverbio  lalino  lonye,  lejos.
@@ -1919,7 +2002,9 @@ tan  fatigado,  le  pareció  bien  socorrerle  con  un  jarro  de agua,  y  jis
 
 A  estas  voces  volvió  Sancho  los  ojos  como  de  través, y  dijo  con  otras  mayores:
 
-— ¿  Por  dicha  lulsele  olvidado  á  vuestra  merced  como yo  no  soy  caballero,  ó  quiere  que  acabe  de  vomitar líis  entrañas  que  me  quedaron  de  antes?  Guárdese su  licor  y  déjeme  á  mí.  Y  el  acabar  de  decir  esto  y el  comenzar  á  beber  todo  fué  uno:  mas  como  al  primer trago  vio  qxie  era  agua,  no  quiso  pasar  íidelante,  y  rogó á  la  asturiana  (jue  se  lo  trajese  de  vino,  y  así  lo  hizo ella  de  muy  buena  voluntad,  y  lo  pa.gó  de  su  mismo dinero,  porque  en  efecto  se  dice  de  ella,  que  tenía  unas sombras  y  lejos  de  cristiana.  Así  como  bebió  Sancho, (lió  de  los  caréanos  á  su  asno,  y  abriéndole  la  puerta  de la  venta  de  par  en  par,  se  salió  de  ella  muy  content/ti de  no  haber  pagado  nada  y  de  haber  salido  con  su  intención, aunque  había  sido  á  costa  de  sus  acostumbrados fiadores,  que  eran  sus  espaldas.  Verdad  es,  que  el ventero  se  quedó  con  sus  alforjas  en  pago  de  lo  que  se le  debía,  mas  Sancho  no  las  echó  menos  según  salió turbado.  Quiso  el  ventero  atrancar  bien  la  puerta  así como  le  vio  fuera,  mas  no  lo  consintieron  los  manteadores,  que  era  gente  que  aunque  Don  Quijote  fuera verdaderamente  de  los  caballeros  andantes  de  la  Tabla Redonda  no  le  estiniaran  en  dos  ardides.
+— ¿  Por  dicha  lulsele  olvidado  á  vuestra  merced  como yo  no  soy  caballero,  ó  quiere  que  acabe  de  vomitar líis  entrañas  que  me  quedaron  de  antes?  Guárdese su  licor  y  déjeme  á  mí.  Y  el  acabar  de  decir  esto  y el  comenzar  á  beber  todo  fué  uno:  mas  como  al  primer trago  vio  qxie  era  agua,  no  quiso  pasar  íidelante,  y  rogó á  la  asturiana  (jue  se  lo  trajese  de  vino,  y  así  lo  hizo ella  de  muy  buena  voluntad,  y  lo  pa.gó  de  su  mismo dinero,  porque  en  efecto  se  dice  de  ella,  que  tenía  unas sombras  y  lejos  de  cristiana.  Así  como  bebió  Sancho,
+(lió  de  los  caréanos  á  su  asno,  y  abriéndole  la  puerta  de la  venta  de  par  en  par,  se  salió  de  ella  muy  content/ti de  no  haber  pagado  nada  y  de  haber  salido  con  su  intención, aunque  había  sido  á  costa  de  sus  acostumbrados fiadores,  que  eran  sus  espaldas.  Verdad  es,  que  el ventero  se  quedó  con  sus  alforjas  en  pago  de  lo  que  se le  debía,  mas  Sancho  no  las  echó  menos  según  salió turbado.  Quiso  el  ventero  atrancar  bien  la  puerta  así como  le  vio  fuera,  mas  no  lo  consintieron  los  manteadores,  que  era  gente  que  aunque  Don  Quijote  fuera verdaderamente  de  los  caballeros  andantes  de  la  Tabla
+Redonda  no  le  estiniaran  en  dos  ardides.
 
 l'AItTli  I. — CAIUTULO   XV.  147
 
@@ -1927,7 +2012,8 @@ CAPITULO  XV
 
 Donde  se  cuentan  las  razones  que  pasó  Sancho  Panza con  su  señor  Don  Quijote  con  otras  aventuras  dignas de  ser  contadas.
 
-Llegó  Sancho  .á  su  amo  marchito  y  desmayado,  tanto que  no  podía  arrear  <á  su  jumento.  Cuando  así  le  vio Don  Quijiote,  le  dijo:
+Llegó  Sancho  .á  su  amo  marchito  y  desmayado,  tanto que  no  podía  arrear  <á  su  jumento.  Cuando  así  le  vio
+Don  Quijiote,  le  dijo:
 
 — Ahora  acabo  de  creer,  Sancho  bueno,  que  aquel castillo  ó  venta  es  encantado  sin  duda;  porque  aquellos que  tan  atrozmente  tomaron  pasatiempo  contigo,  ¿  qué podían  ser  sino  fantasmas  y  gente  del  otro  mundo?  Y confirmo  esto  por  haber  visto  que  cuando  estaba  por las  bardas  del  corral  mirando  los  actos  de  tu  triste  tragedia, no  me  fué  posible  subir  por  ellas,  ni  menos  pude apearme  de  Rocinante,  porque  me  debían  de  tener  encantado; que  si  pudiera  subir  ó  apearme,  yo  te  hiciera vengado  de  manera  que  aquellos  follones  y  malandrines se  acordaran  de  la  burla  para  siempre,  aunque  en ello  supiera  contravenir  á  las  leyes  de  caballería,  que como  ya  muchas  veces  te  he  dicho,  no  consienten  que caballero  ponga  mano  contra  quien  no  lo  sea,  si  no faere  en  defensa  de  su  propia  vida  y  persona,  en  caso de  urgente  y  gran  necesidad.
 
@@ -1974,7 +2060,8 @@ rables gentes  por  allí  viene  marchando.    .
 
 PARTK   1. CAPITUtO   XV.  151
 
-éüt^e  que  víptip  por  nnestra  frente  le  conduce  y  guía  el gTíinde  emperador  Alifanfarón,  señor  de  la  grande  isla Trapobana  '  :  est-e  otro  que  á  mis  espaldas  uiarcLa,  es el  de  8u  enemigo  el  rey  de  los  Garamantas  - ,  Pentapolín  del  arremangado  brazo,  porque  siempre  entra  en las  batallas  con  el  brazo  derecho  desnudo.
+éüt^e  que  víptip  por  nnestra  frente  le  conduce  y  guía  el gTíinde  emperador  Alifanfarón,  señor  de  la  grande  isla
+Trapobana  '  :  est-e  otro  que  á  mis  espaldas  uiarcLa,  es el  de  8u  enemigo  el  rey  de  los  Garamantas  - ,  Pentapolín  del  arremangado  brazo,  porque  siempre  entra  en las  batallas  con  el  brazo  derecho  desnudo.
 
 — ¿Pues  por  qué  se  quieren  tan  711  al  estos  dos  señores? preguntó  Sancho.
 
@@ -2004,7 +2091,8 @@ I     Df  L'uloi'  aiiiarillu.  o  tioradü.
 
 PARTE   1. — CAPITULO  XV.  153
 
-ñoT  de  las  tres  Arabias,  que  viene  armado  de  aquel cuero  de  serpiente,  y  tiene  por  escudo  una  puerta,  que según  es  fama,  es  una  de  las  del  templo  que  derribó Sansón,  cuando  con  su  muerte  se  vengó  de  sus  enemigos. Pero  vuelve  los  ojos  á  estotra  parte,  y  verás delante  y  en  la  frente  de  estotro  ejército  al  siempre vencedor  y  jamás  vencido  Timonel  de  Carcajona,  príncipe de  la  nueva  Vizcaya,  que  viene  armado  con  las armas  partidas  á  cuarteles,  azules,  verdes,  blancas  y amarillas,  y  trae  en  el  escudo  un  gato  de  oro  en  campo leonado.  El  otro  que  carga  y  oprime  los  lomos  de aquella  poderosa  alfana  ' ,  que  trae  las  armas  como  nieve blancas,  y  el  escudo  blanco  y  sin  empresa  alguna, es  un  caballero  novel,  de  nación  francés,  llamado  Fierres Papín,  señor  de  las  baronías  de  Utrique.  El  otro que  bate  las  ijadas  con  los  herrados  caréanos  á  aquella pintada  y  ligera  cebra,  y  trae  las  arma«  de  los  veros azules,  es  el  poderoso  duque  de  Nerbia,  Esparraguilardo  del  Bosque,  que  trae  por  empresa  en  el  escudo  una esparraguera,  con  una  letra  en  castellano,  que  dice  así:
+ñoT  de  las  tres  Arabias,  que  viene  armado  de  aquel cuero  de  serpiente,  y  tiene  por  escudo  una  puerta,  que según  es  fama,  es  una  de  las  del  templo  que  derribó
+Sansón,  cuando  con  su  muerte  se  vengó  de  sus  enemigos. Pero  vuelve  los  ojos  á  estotra  parte,  y  verás delante  y  en  la  frente  de  estotro  ejército  al  siempre vencedor  y  jamás  vencido  Timonel  de  Carcajona,  príncipe de  la  nueva  Vizcaya,  que  viene  armado  con  las armas  partidas  á  cuarteles,  azules,  verdes,  blancas  y amarillas,  y  trae  en  el  escudo  un  gato  de  oro  en  campo leonado.  El  otro  que  carga  y  oprime  los  lomos  de aquella  poderosa  alfana  ' ,  que  trae  las  armas  como  nieve blancas,  y  el  escudo  blanco  y  sin  empresa  alguna, es  un  caballero  novel,  de  nación  francés,  llamado  Fierres Papín,  señor  de  las  baronías  de  Utrique.  El  otro que  bate  las  ijadas  con  los  herrados  caréanos  á  aquella pintada  y  ligera  cebra,  y  trae  las  arma«  de  los  veros azules,  es  el  poderoso  duque  de  Nerbia,  Esparraguilardo  del  Bosque,  que  trae  por  empresa  en  el  escudo  una esparraguera,  con  una  letra  en  castellano,  que  dice  así:
 Rastrea  mi  suerte.
 
 Y  de  esta  manera  fué  nombrando  muchos  caballeros y  gigantes  del  uno  y  del  otro  escuadrón  que  él  se  imaginaba, y  á  todos  les  dio  sus  armas,  colores,  empresas y  motes  de  improviso,  llevado  de  la  imaginación  de su  nunca  vista  locura.  Y  sin  parar  prosiguió  diciendo:
@@ -2077,7 +2165,8 @@ todo  esto:  á  lo  menos  yo  no  les  veo,  quizá  todo  debe ser  encantame
 
 — No  oigo  otra  cosa,  respondió  Sancho,  sino  muchos balidos  de  ovejas  y  carneros;  y  así  era  la  verdad,  porque ya  llegaban  cerca  los  dos  rebaños.
 
-— El  miedo  que  tienes,  dijo  Don  Quijote,  te  hace, Sancho,  que  ni  veas  ni  oigas  á  derechas,  porque  uno de  los  efectos  del  miedo  es  turbar  los  sentidos,  y  hacer que  las  cosas  no  parezcan  lo  que  son;  y  si  es  que  tanto temes,  retírate  á  una  parte,  y  déjame  solo,  que  solo basto  á  dar  victoria  á  la  parte  á  quien  yo  diere  mi ayuda;  y  diciendo  esto  puso  las  espuelas  á  Rociuante, y  puesta  la  lanza  en  el  ristre,  bajó  de  la  costezuela como  un  rayo.  Dióle  voces  Sancho,  diciéndole:  vuélvase vuestra  merced,  señor  Don  Quijote,  que  son  carneros y  ovejas  las  que  va  á  embestir,  vuélvase.  Mire que  no  hay  gigante,  ni  caballero  alguno,  ni  gatos,  ni armas,  ni  escudos  partidos  ni  enteros,  ni  veros  azules ni  entreverados.  ¿Qué  es  lo  que  hace!  ¡Pecador  soy  yo á  Dios!
+— El  miedo  que  tienes,  dijo  Don  Quijote,  te  hace,
+Sancho,  que  ni  veas  ni  oigas  á  derechas,  porque  uno de  los  efectos  del  miedo  es  turbar  los  sentidos,  y  hacer que  las  cosas  no  parezcan  lo  que  son;  y  si  es  que  tanto temes,  retírate  á  una  parte,  y  déjame  solo,  que  solo basto  á  dar  victoria  á  la  parte  á  quien  yo  diere  mi ayuda;  y  diciendo  esto  puso  las  espuelas  á  Rociuante, y  puesta  la  lanza  en  el  ristre,  bajó  de  la  costezuela como  un  rayo.  Dióle  voces  Sancho,  diciéndole:  vuélvase vuestra  merced,  señor  Don  Quijote,  que  son  carneros y  ovejas  las  que  va  á  embestir,  vuélvase.  Mire que  no  hay  gigante,  ni  caballero  alguno,  ni  gatos,  ni armas,  ni  escudos  partidos  ni  enteros,  ni  veros  azules ni  entreverados.  ¿Qué  es  lo  que  hace!  ¡Pecador  soy  yo á  Dios!
 
 Ni  por  esas  volvió  Don  Quijote,  antes  en  altas  voces iba  diciendo:
 
@@ -2089,7 +2178,8 @@ Esto  diciendo,  se  entró  por  medio  del  escuadrón  de las  ovejas,  y  co
 
 enemigos.  Los  pastores  y  ganaderos  que  con  la  manada venían,  dábanle  voces  que  no  hiciese  aquello; pero  viendo  que  no  aprovechaban,  desciñéronse  las hondas  y  comenzaron  á  saludarle  los  oídos  con  piedras como  el  puño.
 
-Don  Quijote  no  se  curaba  de  las  piedras,  antes  discurriendo á  todas  partes,  decía.  ¿Adonde  estás,  soberbio Alifanfarón?  Vente  á  mí,  que  un  caballero  solo soy,  que  desea  de  solo  á  solo  probar  tus  fuerzas,  y quitarte  la  vida  en  pena  de  la  que  das  al  valeroso P(mtapolíu  Garamanta.
+Don  Quijote  no  se  curaba  de  las  piedras,  antes  discurriendo á  todas  partes,  decía.  ¿Adonde  estás,  soberbio Alifanfarón?  Vente  á  mí,  que  un  caballero  solo soy,  que  desea  de  solo  á  solo  probar  tus  fuerzas,  y quitarte  la  vida  en  pena  de  la  que  das  al  valeroso
+P(mtapolíu  Garamanta.
 
 Llegó  en  esto  una  peladilla  de  arroyo,  y  dándole  en un  lado,  le  sepultó  dos  costillas  en  el  cuerpo.  Viéndose tan  mal  trecho,  creyó  sin  duda  que  estaba  muerto ó  mal  ferido,  y  acordándose  de  su  licor  sacó  su  alcuza, y  púsosela  á  la  boca,  y  comenzó  á  echar  licor en  el  estómago;  mas  antes  que  acabase  de  envasar  lo que  á  él  le  parecía  que  era  bastante,  llegó  otra  almendra, y  dióle  en  la  mano  y  eu  la  alcuza  tan  do  lleno que  se  la  hizo  pedazos,  llevándole  de  camino  tres ó  cuatro  dientes  y  muelas  de  la  boca,  y  machacándole malamente  los  dedos  de  la  mano.
 
@@ -2114,7 +2204,8 @@ IHU  1>0N   QUIJOTE    DE   LA   MANCHA
 
 alcuza  que  ól  le  había  visto  beber;  y  fué  tanto  el  asco que  toraó,  que  revolviéndosele  el  estómago,  vomitó  las tripas  sobre  su  mismo  señor,  y  quedaron  entrambos  como de  perlas.  Acudió  Sancho  á  su  asno  para  sacar  de  las alforjas  con  que  limpiarse,  y  con  que  curar  á  su  amo,  y como  no  las  halló,  estuvo  á  punto  de  perder  el  juicio; y  propuso  en  su  corazón  de  dejar  á  su  amo  y  volverse á  su  tierra,  aunque  perdiese  el  salario  de  lo  servido  y las  esperanzas  del  gobierno  de  la  prometida  ínsula.
 
-Levantóse  en  esto  Don  Quijote,  y  puesta  la  mano izquierda  en  la  boca  porque  no  se  le  acabasen  de  salir los  dientes,  asió  con  la  otra  las  riendas  de  Rocinante, que  nunca  se  había  movido  de  junto  :í  su  amo (tal  era  de  leal  y  bien  acondicionado),  y  fuese  á  donde su  escudero  estaba  de  pechos  sobre  su  asno  con  la mano  en  la  mejilla  en  guisa  de  hombre  pensativo  ad(!- más.  Y  viéndole  Don  Quijote  de  aquella  manera  con muestras  de  tanta  tristeza,  le  dijo:
+Levantóse  en  esto  Don  Quijote,  y  puesta  la  mano izquierda  en  la  boca  porque  no  se  le  acabasen  de  salir los  dientes,  asió  con  la  otra  las  riendas  de  Rocinante, que  nunca  se  había  movido  de  junto  :í  su  amo
+(tal  era  de  leal  y  bien  acondicionado),  y  fuese  á  donde su  escudero  estaba  de  pechos  sobre  su  asno  con  la mano  en  la  mejilla  en  guisa  de  hombre  pensativo  ad(!- más.  Y  viéndole  Don  Quijote  de  aquella  manera  con muestras  de  tanta  tristeza,  le  dijo:
 
 — Sábete,  Sancho,  que  no  es  un  hombre  más  que otro,  si  no  hace  más  que  otro:  todas  estas  borrascas que  nos  suceden  son  señales  de  que  presto  ha  de  serenar el  tiempo,  y  han  de  sucedemos  bien  las  cosas, porque  no  es  posible  que  el  mal  ni  el  bien  sean  durables, y  de  aquí  se  sigue,  que  habiendo  durado  mucho el  malj  el  bien  está  ya  cerca:  así  que,  no  debes congojarte  por  las  desgracias  que  á  raí  me  suceden, pues  á  ti  no  te  cabe  parte  de  ellas.
 
@@ -2126,7 +2217,8 @@ PAKTB  I. — CAPITULO  XV.  161
 
 — Sí,  que  me  faltan,  respondió  Sancho.
 
-— De  ese  modo  no  tenemos  que  comer  hoy,  replicó Don  Quijote.
+— De  ese  modo  no  tenemos  que  comer  hoy,  replicó
+Don  Quijote.
 
 — Eso  fuera,  respondió  Sancho,  cuando  faltaran  por estos  prados  las  yerbas  que  vuestra  merced  dice  que conoce,  con  que  suelen  suplir  semejantes  faltas  los  malaTenturados  caballeros  andantes,  como  vuestra  merced es.
 
@@ -2218,7 +2310,8 @@ dará  á  entender  el   que  yo  tengo.
 
 — Sí  tendré,  si  á  Dios  place,  respondió  Sancho;  y apartándose  los  dos  á  un  lado  del  camino,  tornaron  á mirar  atentamente  lo  que  aquello  de  aquellas  lumbres que  caminaban  podía  ser;  y  de  allí  á  muy  poco  vieron lo  que  era  porque  descubrieron  hasta  veinte  encamisados, todos  á  caballo,  con  sus  hachas  encendidas  en las  manos,  cuya  temerosa  visión  de  todo  punto  remató el  ánimo  de  Sancho  Panza,  el  cual  comenzó  á  dar diente  con  diente  como  quien  tiene  frío  de  cuartana; y  creció  más  el  batir  y  dentellear,  cuando  distintamente descubrieron  que  detrás  de  los  encamisados  venía una  litera  cubierta  de  luto,  á  la  cual  seguían  otros seis  de  á  caballo,  enlutados  hasta  los  pies  de  las  mulas,  que  bien  advirtieron  que  no  eran  caballos  en  el sosiego  con  que  caminaban.  Iban  los  encamisados murmurando  entre  sí  con  una  voz  baja  y  compasiva.
 
-Esta  extraña  visión  á  tales  horas  y  en  tal  despoblado bien  bastaba  para  poner  miedo  en  el  corazón  de Sancho,  y  aun  en  el  de  su  fimo;  y  así  fuera  en  cuanto á  Don  Quijote,  que  ya  Sancho  había  dado  al  través con  todo  su  esfuerzo:  lo  contrario  le  avino  á  su
+Esta  extraña  visión  á  tales  horas  y  en  tal  despoblado bien  bastaba  para  poner  miedo  en  el  corazón  de
+Sancho,  y  aun  en  el  de  su  fimo;  y  así  fuera  en  cuanto á  Don  Quijote,  que  ya  Sancho  había  dado  al  través con  todo  su  esfuerzo:  lo  contrario  le  avino  á  su
 
 PAKTE    I. — CAPITULO   XVI.  167
 
@@ -2243,7 +2336,8 @@ encolerizado  sin  esperar  más,  enristrando  su  lanzón arremetió  al  mozo
 
 Todo  lo  miraba  Sancho  admirado  del  ardimiento  de su  señor,  y  decía  entre  sí:  Sin  duda  este  mi  amo  es tan  valiente  y  esforzado  como  él  dice.
 
-Estaba  una  hacha  ardiendo  en  el  suelo  junto  al primero  que  derribó  la  muía,  á  cuya  luz  le  pudo  ver Don  Quijote,  y  llegándose  á  él  le  puso  la  punta  del lanzón  en  el  rostro  diciéndole  que  se  rindiese,  si  no que  le  mataría.  A  lo  cual  respondió  el  caído:
+Estaba  una  hacha  ardiendo  en  el  suelo  junto  al primero  que  derribó  la  muía,  á  cuya  luz  le  pudo  ver
+Don  Quijote,  y  llegándose  á  él  le  puso  la  punta  del lanzón  en  el  rostro  diciéndole  que  se  rindiese,  si  no que  le  mataría.  A  lo  cual  respondió  el  caído:
 
 — Harto  rendido  estoy,  pues  no  me  puedo  mover,  que tengo  una  pierna  quebrada:  suplico  á  vuestra  merced, si  es  caballero  cristiano,  que  no  me  mate,  que  come-
 
@@ -2292,7 +2386,8 @@ hasta  cuándo  aguardábades  á  decirme  vuestro  afán?
 
 Dio  luego  voces  á  Sandio  Panza  que  viniese;  pero él  no  se  cxiió  de  venir,  porque  andaba  ocupado  desbalijando  una  acémila  de  repuesto  que  traían  aquellos buenos  señores  bien  bastecida  de  cosas  de  comer.
 
-Halló  Sanho  un  talego  ó  .costal  en  la  acémila,  y recogiendo  todo  lo  que  pudo  y  cupo  en  él,  cargó  su. jumento, y  luego  acudió  á  las  voces  de  su  amo,  y  ayudó á  sacar  al  señor  Bachiller  de  la  opresión  de  la  muía, y  poniéndole  encima  de  ella,  le  dio  la  hachaj  y  Don Quijote  le  dijo  que  siguiese  la  derrota  ^  de  sus  compañeros, á  quien  de  su  parte  pidiese  perdón  del  agravio, que  no  habla  sido  en  su  mano  dejar  de  haberle  he-
+Halló  Sanho  un  talego  ó  .costal  en  la  acémila,  y recogiendo  todo  lo  que  pudo  y  cupo  en  él,  cargó  su. jumento, y  luego  acudió  á  las  voces  de  su  amo,  y  ayudó á  sacar  al  señor  Bachiller  de  la  opresión  de  la  muía, y  poniéndole  encima  de  ella,  le  dio  la  hachaj  y  Don
+Quijote  le  dijo  que  siguiese  la  derrota  ^  de  sus  compañeros, á  quien  de  su  parte  pidiese  perdón  del  agravio, que  no  habla  sido  en  su  mano  dejar  de  haberle  he-
 cho. Díjole  también   Sancho:
 
 — Si  acaso  quisieran  saber  esos  señores  quién  ha  sido el  valeroso  que  tales  los  puso,  diráles  vuestra  merced que  es  el  famoso  Don  Quijote  de  la  Mancha,  que  por otro  nombre  se  llama  el  Caballero  de  la  Triste  Figura.
@@ -2313,7 +2408,8 @@ En  oyendo  esto  el  Bachiller,  se  fué,  como  queda dicho,  sin  replicarle
 
 — Yo  se  lo  diré,  respondió  Sancho,  porque  le  he  estado mirando  un  rato  á  la  luz  de  aquella  hacha  que lleva  aquel  mal  andante,  y  verdaderamente  tiene vuestra  merced  la  más  mala  figura  de  poco  acá  quejamás  he  visto:  y  débelo  haber  causado  ó  ya  el  cansancio de  este  combate,  ó  ya  la  falta  de  las  muelas  y dientes.
 
-— No  es  eso,  respondió  Don  Quijote,  sino  que  el  sabio á  cuyo  cargo  debe  de  estar  el  escribir  la  historia de  mis  hazañas,  le  habrá  parecido  que  será  bien  que yo  tome  algún  nombre  apelativo,  como  lo  tomaban todos  los  caballeros  pasados,  cuál  se  llamaba  el  de  la Ardiente  Espada,  cuál  el  del  Unicornio,  aqueste  el  del Ave  Fénix,  el  otro  el  Caballero  del  G-rifo,  estotro  el  de  la Muerte,  y  por  estos  nombres  é  insignias  eran  conocidos por  toda  la  redondez  de  la  tierra;  y  así  digo,  que el  sabio  ya  dicho  te  habrá  puesto  en  la  lengua,  y  en el  pensamiento  ahora,  que  me  llamases  él  Caballero de  la  Triste  Figura,  como  pienso  llamarme  desde  hoy en  adelante:  y  para  que  mejor  me  cuadre  tal  nombre, determino  de  hacer  pintar,  cuando  haya  lugar,  en  mi
+— No  es  eso,  respondió  Don  Quijote,  sino  que  el  sabio á  cuyo  cargo  debe  de  estar  el  escribir  la  historia de  mis  hazañas,  le  habrá  parecido  que  será  bien  que yo  tome  algún  nombre  apelativo,  como  lo  tomaban todos  los  caballeros  pasados,  cuál  se  llamaba  el  de  la Ardiente  Espada,  cuál  el  del  Unicornio,  aqueste  el  del
+Ave  Fénix,  el  otro  el  Caballero  del  G-rifo,  estotro  el  de  la Muerte,  y  por  estos  nombres  é  insignias  eran  conocidos por  toda  la  redondez  de  la  tierra;  y  así  digo,  que el  sabio  ya  dicho  te  habrá  puesto  en  la  lengua,  y  en el  pensamiento  ahora,  que  me  llamases  él  Caballero de  la  Triste  Figura,  como  pienso  llamarme  desde  hoy en  adelante:  y  para  que  mejor  me  cuadre  tal  nombre, determino  de  hacer  pintar,  cuando  haya  lugar,  en  mi
 escudo  una  triste   figura.
 
 — No  hay  para  qué  gastar  tiempo  y  dineros  en  hacer esa  figura,  dijo  Sancho,  sino  lo  que  se  ha  de  hacer  es, que  vuestra  merced  descubra  la  suya,  y  dé  rostro  á los  que  le  miraren,  que  sin  más  ni  más,  y  sin  otra imagen  ni  escudo,  le  llamarán  el  de  la  Triste  Figura:
@@ -2324,7 +2420,8 @@ y  créame  que  le  digo  verdad,  porque  le  prometo  '  á vuestra  merced, 
 
 Rióse  Don  Quijote  del  donaire  de  Sancho;  pero con  todo  propuso  de  llamarse  de  aquel  nombre  en  pudiendo  pintar  su  escudo  ó  rodela,  como  había  imaginado.
 
-Quisiera  Don  Quijote  mirar  si  el  cuerpo  que  venía en  la  litera  eran  huesos  ó  no,  pero  no  lo  consintió Sancho,  diciéndole:  Señor,  vuestra  merced  ha  acabado .  esta  peligrosa  aventura  lo  más  á  su  salvo  de  todas  las que  yo  he  visto:  esta  gente,  aunque  vencida  y  desbaratada, podría  ser  que  cayese  en  la  cuenta  de  que  los venció  sola  una  persona,  y  corridos  y  avergonzados de  esto  volviesen  á  rehacerse  y  á  buscarnos,  y  nos diesen  muy  bien  en  qué  entender.  El  jumento  está como  conviene,  la  montaña  cerca,  la  hambre  carga; no  hay  que  hacer  sino  retirarnos  con  gentil  compás de  pies,  y  como  dicen,  vayase  el  muerto  á  la  sepultura y  el  vivo  á  la  hogaza;  -  y  antecogiendo  *  su  asno, rogó  á  su  señor  que  le  siguiese,  el  cual,  pareciéndole que  Sancho  tenía  razón,  sin  volverle  á  replicar  le  8i-
+Quisiera  Don  Quijote  mirar  si  el  cuerpo  que  venía en  la  litera  eran  huesos  ó  no,  pero  no  lo  consintió
+Sancho,  diciéndole:  Señor,  vuestra  merced  ha  acabado .  esta  peligrosa  aventura  lo  más  á  su  salvo  de  todas  las que  yo  he  visto:  esta  gente,  aunque  vencida  y  desbaratada, podría  ser  que  cayese  en  la  cuenta  de  que  los venció  sola  una  persona,  y  corridos  y  avergonzados de  esto  volviesen  á  rehacerse  y  á  buscarnos,  y  nos diesen  muy  bien  en  qué  entender.  El  jumento  está como  conviene,  la  montaña  cerca,  la  hambre  carga; no  hay  que  hacer  sino  retirarnos  con  gentil  compás de  pies,  y  como  dicen,  vayase  el  muerto  á  la  sepultura y  el  vivo  á  la  hogaza;  -  y  antecogiendo  *  su  asno, rogó  á  su  señor  que  le  siguiese,  el  cual,  pareciéndole que  Sancho  tenía  razón,  sin  volverle  á  replicar  le  8i-
 
 1  Aseguro.
 
@@ -2405,9 +2502,11 @@ Pues  así  es,  Sancho,  que  Rocinante  no  puede  moverse yo  soy  contento  
 — No  hay  que  llorar,  respondió  Sancho,  que  yo  entretendré á  vuestra  merced  contando  cuentos  desde aquí  al  día,  si  ya  no  es  que  se  quiere  apear,  y  echarse á  dormir  un  poco  sobre  la  verde  yerba  á  uso  de  caballeros andantes,  para  hallarse  más  descansado  cuando llegue  el  día  y  punto  de  acometer  esta  tan  dese-
 mejable   aventiira  que  le  espera.
 
-— ¿A  qué  llamas  apear,  ó  á  qué  dormir?  dijo  Don Quijote.  ¿Soy  yo  por  ventura  de  aquellos  caballeros que  toman  reposo  en  los  peligros?  Duerme  tú  que  naciste para  dormir,  ó  haz  lo  que  quisieres,  que  yo  haré lo  que  viere  que  más  viene  con  mi  pretensión.
+— ¿A  qué  llamas  apear,  ó  á  qué  dormir?  dijo  Don
+Quijote.  ¿Soy  yo  por  ventura  de  aquellos  caballeros que  toman  reposo  en  los  peligros?  Duerme  tú  que  naciste para  dormir,  ó  haz  lo  que  quisieres,  que  yo  haré lo  que  viere  que  más  viene  con  mi  pretensión.
 
-— No  se  enoje  vuestra  merced,  señor  mío,  respondió Sancho,  que  no  lo  dije  por  tanto;  y  llegándose  á  él, puso  la  una  mano  en  el  arzón  delantero,  y  la  otra  en
+— No  se  enoje  vuestra  merced,  señor  mío,  respondió
+Sancho,  que  no  lo  dije  por  tanto;  y  llegándose  á  él, puso  la  una  mano  en  el  arzón  delantero,  y  la  otra  en
 
 PARTE   T. CAPITULO   XVH.  181
 
@@ -2427,11 +2526,14 @@ que  dice:  y  él  mal  para  quien  le  fuera  á  buscar,  que viene  aquí  
 
 — Sigue  tu  cuento,  Sancho,  dijo  Don  Quijote,  y  del camino  que  hemos  de  seguir  déjame  á  mí  el  cuidado.
 
-— Digo  pues,  prosiguió  Sancho,  que  en  un  lugar  de Extremadura  había  un  pastor,  cabrerizo,  quiero  decir, que  guardaba  cabras,  el  cual  pastor  ó  cabrerizo,  como digo  de  mi  cuento,  se  llamaba  Lope  Ruíz,  y  este  Lope Ruíz  quería  casarse  con  una  pastora  que  se  llamaba Torralva,  la  cual  pastora  llamada  Torralva,  era hija  de  un  granadero  rico,  y  este  granadero  rico...
+— Digo  pues,  prosiguió  Sancho,  que  en  un  lugar  de
+Extremadura  había  un  pastor,  cabrerizo,  quiero  decir, que  guardaba  cabras,  el  cual  pastor  ó  cabrerizo,  como digo  de  mi  cuento,  se  llamaba  Lope  Ruíz,  y  este  Lope Ruíz  quería  casarse  con  una  pastora  que  se  llamaba Torralva,  la  cual  pastora  llamada  Torralva,  era hija  de  un  granadero  rico,  y  este  granadero  rico...
 
-— Si  de  esta  manera  cuentas  tu  cuento,  Sancho,  dijo Don  Quijote,  repitiendo  dos  veces  lo  que  vas  diciendo, no  acabarás  en  dos  días:  dilo  seguidamente,  y  cuéntalo como  hombre  de  entendimiento;  y  si  no,  no  digas  nada.
+— Si  de  esta  manera  cuentas  tu  cuento,  Sancho,  dijo
+Don  Quijote,  repitiendo  dos  veces  lo  que  vas  diciendo, no  acabarás  en  dos  días:  dilo  seguidamente,  y  cuéntalo como  hombre  de  entendimiento;  y  si  no,  no  digas  nada.
 
-— De  la  misma  manera  que  yo  lo  cuento,  respondió Sancho,  se  cuentan  en  mi  tierra  todas  las  consejas,  y yo  no  sé  contarlo  de  otra,  ni  es  bien  que  vuestra  merced me  pida  que  haga  usos  nuevos.
+— De  la  misma  manera  que  yo  lo  cuento,  respondió
+Sancho,  se  cuentan  en  mi  tierra  todas  las  consejas,  y yo  no  sé  contarlo  de  otra,  ni  es  bien  que  vuestra  merced me  pida  que  haga  usos  nuevos.
 
 — Di  como  quisieres,  respondió  Don  Quijote,  que pues  la  suerte  quiere  que  no  pueda  dejar  de  escucharte, prosigue.
 
@@ -2501,7 +2603,8 @@ Dyole  que  en  lo  que  tocaba  á  la  paga  de  sus  servicios no  tuviese  p
 
 De  nuevo  tornó  á  llorar  Sancho,  oyendo  de  nuevo  las lastimeras  razones  de  su  buen  señor,  y  determinó  de  no dejarle  hasta  último  tránsito  y  fin  de  aquel  negocio.
 
-De  estas  lágrimas  y  determinación  tan  honrada  de Sancho  Panza  saca  el  autor  de  esta  historia  que  había de  ser  bien  nacido,  y  por  lo  menos  cristiano  viejo.  Cuyo sentimiento  enterneció  algo  á  su  amo,  pero  no  tanto que  mostrase  flaqueza  alguna,  antes,  disimulando  lo mejor  que  pudo,  comenzó  á  caminar  hacia  la  parte  por donde  le  pareció  que  el  ruido  del  agua  y  del  golpear venía.
+De  estas  lágrimas  y  determinación  tan  honrada  de
+Sancho  Panza  saca  el  autor  de  esta  historia  que  había de  ser  bien  nacido,  y  por  lo  menos  cristiano  viejo.  Cuyo sentimiento  enterneció  algo  á  su  amo,  pero  no  tanto que  mostrase  flaqueza  alguna,  antes,  disimulando  lo mejor  que  pudo,  comenzó  á  caminar  hacia  la  parte  por donde  le  pareció  que  el  ruido  del  agua  y  del  golpear venía.
 
 Seguíale  Sancho  á  pie,  llevando,  como  tenía  de  costumbre, del  cabestro  á  su  jumento,  perpetuo  compañero de  sus  prósperas  y  adversas  fortunas;  y  habiendo
 
@@ -2511,7 +2614,8 @@ FABTK   I. —  CAPITULO   XVII.  187
 
 andado  una  buena  pieza  por  entre  aquellos  castaños  v árboles  sombríos,  dieron  en  un  pradecillo,  que  al  pié de  unas  altas  peñas  se  hacía,  de  las  cuales  se  precipitaba un  grandísimo  golpe  de  agua.  Al  pie  de  las  peñas estaban  unas  casas  mal  hechas,  que  más  parecían  ruinas de  edificios  que  casas,  de  entre  las  cuales  advirtieron que  salía  el  ruido  y  estruendo  de  aquel  golpear, que  aun  no  cesaba.  Alborotóse  Rocinante  con  el  estruendo del  agua  y  de  los  golpes,  y  sosegándole  Don  Quijote, se  fué  llegando  poco  á  poco  á  las  casas  y  se  encomendaba á  Dios  que  no  le  olvidase.  No  se  le  quitaba  Sancho del  lado,  el  cual  alargaba  cuanto  podía  el  cuello  y  la vista  por  enti'e  las  piernas  de  Rocinante,  por  ver  si veía  lo  que  tan  suspenso  y  medroso  le  tenía.
 
-Otros  cien  pasos  serían  los  que  anduvieron,  cuando al  doblar  de  una  punta  pareció  descubierta  y  patente la  misma  causa,  sin  que  pudiese  ser  otra,  de  aquel  horrísono y  para  ellos  espantable  ruido,  que  tan  suspensos  y medrosos  toda  la  dicha  noche  los  había  tenido;  y  eran (si  no  los  has,  oh  lector,  por  pesadumbre  y  enojo)  seis mazos  de  batán  que  con  sus  alternativos  golpes  aquel estruendo  formaban.  /
+Otros  cien  pasos  serían  los  que  anduvieron,  cuando al  doblar  de  una  punta  pareció  descubierta  y  patente la  misma  causa,  sin  que  pudiese  ser  otra,  de  aquel  horrísono y  para  ellos  espantable  ruido,  que  tan  suspensos  y medrosos  toda  la  dicha  noche  los  había  tenido;  y  eran
+(si  no  los  has,  oh  lector,  por  pesadumbre  y  enojo)  seis mazos  de  batán  que  con  sus  alternativos  golpes  aquel estruendo  formaban.  /
 
 Cuando  Don  Quijote  vio  lo  que  era,  enmudeció  y  '-*«  '^^ pasmóse  de  arriba  abajo.  Miróle  Sancho,  y  vio  que  te-  y^^^y  *-*■
 nía  la  cabeza  inclinada  sobre  el  pecho  con  muestras  de        '
@@ -2534,7 +2638,8 @@ Viendo  Sancho  que  sacaba  tan  malas  veras  de  sus burlas,  con  temor  de 
 
 — Sosiégúese  vuestra  merced,  que  ro  vean  mis  ojos que  me  burlo.
 
-— Pues  por  qué  os  burláis,  no  me  burlo  yo,  respondió Don  Quijote.  Venid  acá,  señor  alegre:  ¿pareceos  á  vos que  si  como  estos  fueron  mazos  de  batán  fueran  otra peligrosa  aventura,  no  había  yo  mostrado  el  ánimo  que convenía  para  emprenderla  y  acabarla?  ¿Estoy  yo  obligado á  dicha  '  siendo  como  soy  caballero,  á  conocer  y distinguir  los  sones,  y  saber  cuales  son  de  batanes  ó no?  Y  más  que  podría  ser,  como  es  verdad  que  no  los he  visto  en  mi  vida,  como  vos  los  habéis  visto,  como villano  ruin  que  sois,  criado  y  nacido  entre  ellos.  Si  no, haced  vos  que  estos  seis  mazos  se  vuelvan  en  jayanes,
+— Pues  por  qué  os  burláis,  no  me  burlo  yo,  respondió
+Don  Quijote.  Venid  acá,  señor  alegre:  ¿pareceos  á  vos que  si  como  estos  fueron  mazos  de  batán  fueran  otra peligrosa  aventura,  no  había  yo  mostrado  el  ánimo  que convenía  para  emprenderla  y  acabarla?  ¿Estoy  yo  obligado á  dicha  '  siendo  como  soy  caballero,  á  conocer  y distinguir  los  sones,  y  saber  cuales  son  de  batanes  ó no?  Y  más  que  podría  ser,  como  es  verdad  que  no  los he  visto  en  mi  vida,  como  vos  los  habéis  visto,  como villano  ruin  que  sois,  criado  y  nacido  entre  ellos.  Si  no, haced  vos  que  estos  seis  mazos  se  vuelvan  en  jayanes,
 
 ■I     Es  lo  mismo  que  por  ventura,  por  dicha.
 
@@ -2542,7 +2647,8 @@ PARTE  I. CAPITULO  XVII.  18i)
 
 T  echádmelos  á  las  barbas  uno  á  uno,  ó  todos  jimtos,  j cuando  yo  no  diere  con  todos  patas  arriba,  haced  de  mí la  burla  que  quisiéredes.
 
-— No  hay  más,  señor  mío,  replicó  Sancho,  que  yo confieso  que  he  andado  algo  risueño  en  demasía:  pero dígame  vuestra  merced  ahora  que  estamos  en  paz,  así Dios  le  saque  de  todas  las  aventuras  que  le  sucedieren tan  sano  y  salvo  como  le  ha  sacado  de  esta,  ¿no  ha  sido cosa  de  reir  y  lo  es  de  contar,  el  gran  miedo  que  hemos tenido?  Á  lo  menos  el  que  yo  tuve,  que  de  vuestra  merced ya  yo  sé  que  no  le  conoce,  ni  sabe  que  es  temor  ni espanto.
+— No  hay  más,  señor  mío,  replicó  Sancho,  que  yo confieso  que  he  andado  algo  risueño  en  demasía:  pero dígame  vuestra  merced  ahora  que  estamos  en  paz,  así
+Dios  le  saque  de  todas  las  aventuras  que  le  sucedieren tan  sano  y  salvo  como  le  ha  sacado  de  esta,  ¿no  ha  sido cosa  de  reir  y  lo  es  de  contar,  el  gran  miedo  que  hemos tenido?  Á  lo  menos  el  que  yo  tuve,  que  de  vuestra  merced ya  yo  sé  que  no  le  conoce,  ni  sabe  que  es  temor  ni espanto.
 
 — No  niego  yo,  respondió  Don  Quijote,  que  lo  que  nos ha  sucedido  no  sea  cosa  digna  de  risa;  pero  no  es  digna de  contarse,  que  no  son  todas  las  personas  tan  dis-
 cretas que  sepan  poner  en  su  punto  las  cosas.     .  ^^*";.'  "^
@@ -2553,7 +2659,8 @@ cretas que  sepan  poner  en  su  punto  las  cosas.     .  ^^*";.'  "^
 
 190  DON   QUIJOTE   DE   LA   MANCHA
 
-que  en  cuantos  libros  de  caballerías  he  leído,  que  son infinitos,  jamás  he  hallado  que  ningún  escudero  hablase tanto  con  su  señor  como  tú  con  el  tuyo;  y  en  verdad que  lo  tengo  á  gran  falta  tuya  y  mía;  tuya  en  que  me estimas  en  poco:  mía  en  que  no  me  dejo  estimar  en más.  Sí,  que  Gandalín,  escudero  de  Amadís  de  Gaula. conde  fué  de  la  ínsula  Firme,  y  se  lee  de  él  que  siem-  . pre  hablaba  á  su  señor  con  la  gorra  en  la  mano,  incli-  '4 nada  la  cabeza  y  doblando  el  cner^po  more  turquesco  \ Pues  ¿qué  diremos  de  Gasabal,  escudero  de  don  Galaor, que  fué  tan  callado,  que  para  declararnos  la  excelencia de  su  maravilloso  silencio,  sólo  una  vez  se  nombra  su nombre  en  toda  aquella  tan  grande  como  verdadera historia!  De  todo  lo  que  he  dicho  has  de  inferir,  Sancho, que  es  menester  hacer  diferencia  de  amo  y  mozo,  de señor  á  criado,  y  de  caballero  á  escudero;  así  que,  desde hoy  en  adelante  nos  hemos  de  tratar  con  más  respeto, sin  darnos  cordelejo  %  porque  de  cualquiera  manera que  yo  me  enoje  con  vos,  ha  de  ser  mal  para  el  canta-  k>i^ ro  ^  Las  mercedes  y  beneficios  que  yo  os  he  prometido llegarán  á  su  tiempo;  y  si  no  llegasen,  el  salario  á  lo menos  no  se  ha  de  perder,  como  yo  os  he  dicho.
+que  en  cuantos  libros  de  caballerías  he  leído,  que  son infinitos,  jamás  he  hallado  que  ningún  escudero  hablase tanto  con  su  señor  como  tú  con  el  tuyo;  y  en  verdad que  lo  tengo  á  gran  falta  tuya  y  mía;  tuya  en  que  me estimas  en  poco:  mía  en  que  no  me  dejo  estimar  en más.  Sí,  que  Gandalín,  escudero  de  Amadís  de  Gaula. conde  fué  de  la  ínsula  Firme,  y  se  lee  de  él  que  siem-  . pre  hablaba  á  su  señor  con  la  gorra  en  la  mano,  incli-  '4 nada  la  cabeza  y  doblando  el  cner^po  more  turquesco  \
+Pues  ¿qué  diremos  de  Gasabal,  escudero  de  don  Galaor, que  fué  tan  callado,  que  para  declararnos  la  excelencia de  su  maravilloso  silencio,  sólo  una  vez  se  nombra  su nombre  en  toda  aquella  tan  grande  como  verdadera historia!  De  todo  lo  que  he  dicho  has  de  inferir,  Sancho, que  es  menester  hacer  diferencia  de  amo  y  mozo,  de señor  á  criado,  y  de  caballero  á  escudero;  así  que,  desde hoy  en  adelante  nos  hemos  de  tratar  con  más  respeto, sin  darnos  cordelejo  %  porque  de  cualquiera  manera que  yo  me  enoje  con  vos,  ha  de  ser  mal  para  el  canta-  k>i^ ro  ^  Las  mercedes  y  beneficios  que  yo  os  he  prometido llegarán  á  su  tiempo;  y  si  no  llegasen,  el  salario  á  lo menos  no  se  ha  de  perder,  como  yo  os  he  dicho.
 
 1  More  turquesro  se  reflei'e,  como  lo  nota  Bradford,  á  la  inclinación de  la  cabeza  y  del  cuerpo,  no  á  lo  de  lo  gorra.  Cervantes, continúa  el  Sr.  Bradford,  que  había  vivido  algunos  años  en  Argel, no  podía  ignorar  que,  entre  los  mahometanos,  el  descubrir la  cabeza  no  es  muestra  sino  falla  de  respeto.  En  sus  visitas  y  on las  mezquitas  mismas  tienen  los  turbantes  puestos:  en  cambio se  dejan  a  la  puerta  los  zapatos;  y  en  tiempo  de  lodos  es  costumbre muy  loable  y  grata  para  el  dueño  de  la  casa.
 
@@ -2582,7 +2689,8 @@ En  esto  comenzó  á  llover  un  poco,  y  quisiera  Sancho que  86  entraran
 
 De  allí  á  poco  descubrió  Don  Quijote  un  hombre  á  caballo, que  traía  en  la  cabeza  una  cosa  que  relumbraba como  si  fuera  de  oro:  y  apenas  le  hubo  visto,  cuando se  volvió  á  Sancho  y  le  dijo:
 
-— Paréceme,  Sancho,  que  no  hay  refrán  que  no  sea verdadero,  porque  todas  son  sentencias  sacadas  de  la misma  experiencia,  madre  de  las  ciencias  todas,  especialmente aquel  que  dice:  donde  una  puerta  se  cierra, otra  se  abre.  Dígolo  porque  si  anoche  nos  cerró  la  ventura la  puerta  de  la  que  buscábamos,  engañándonos  con los  batanes,  ahora  nos  abre  de  par  en  par  otra  para otra  mejor  y  más  cierta  aventura,  que  si  yo  no  acertare entrar  por  ella,  mía  será  la  culpa,  sin  que  la  pueda  dar á  la  poca  noticia  de  batanes  ni  á  la  escuridad  de  la  noche. Digo  esto,  porque  si  no  me  engaño,  hacia  nosotros viene  uno  que  trae  en  su  cabeza  puesto  el  yelmo  de Mambrino  '  ,  sobre  que  yo  hice  el  juramento  que  sabes.
+— Paréceme,  Sancho,  que  no  hay  refrán  que  no  sea verdadero,  porque  todas  son  sentencias  sacadas  de  la misma  experiencia,  madre  de  las  ciencias  todas,  especialmente aquel  que  dice:  donde  una  puerta  se  cierra, otra  se  abre.  Dígolo  porque  si  anoche  nos  cerró  la  ventura la  puerta  de  la  que  buscábamos,  engañándonos  con los  batanes,  ahora  nos  abre  de  par  en  par  otra  para otra  mejor  y  más  cierta  aventura,  que  si  yo  no  acertare entrar  por  ella,  mía  será  la  culpa,  sin  que  la  pueda  dar á  la  poca  noticia  de  batanes  ni  á  la  escuridad  de  la  noche. Digo  esto,  porque  si  no  me  engaño,  hacia  nosotros viene  uno  que  trae  en  su  cabeza  puesto  el  yelmo  de
+Mambrino  '  ,  sobre  que  yo  hice  el  juramento  que  sabes.
 
 1  El  yelmo  era  una  parle  de  la  armadura  antigua,  que  en  el día  solo  sirve  de  ornato  en  los  escudos  de  armas.  Constaba  di>
 
@@ -2692,7 +2800,8 @@ ni  aun  le  llegue  la  que  bizo  y  forjó  el  dios  de  las  herrerías par
 
 hay  que  hacer  otra  cosa  sino  encoger  los  hombros,  de-^^^ tener  el  aliento,  cerrar  los  ojos  y  dejarse  ir  por  donde la  suerte  y  la  manta  nos  llevare.
 
-— Mal  cristiano  eres,  Sancho,  dijo  oyendo  esto  Don Quijote,  porque  nunca  olvidas  la  injuria  que  una  vez  te han  hecho:  pues  sábete  que  es  de  pechos  nobles  y  generosos no  hacer  caso  de  niñerías.  ¿Qué  pie  sacaste  cojo,' qué  costilla  quebrada,  qué  cabeza  rota,  para  que  no  se te  olvide  aquella  burla?  Que  bien  apurada  la  cosa,  burla fué  y  pasatiempo,  que  á  no  entenderlo  yo  así,  ya  yo hubiera  vuelto  allá,  y  hubiera  hecho  en  tu  venganza más  daño  que  el  que  hicieron  los  griegos  por  la  robada  y Elena '.  Y  dijo  Sancho:
+— Mal  cristiano  eres,  Sancho,  dijo  oyendo  esto  Don
+Quijote,  porque  nunca  olvidas  la  injuria  que  una  vez  te han  hecho:  pues  sábete  que  es  de  pechos  nobles  y  generosos no  hacer  caso  de  niñerías.  ¿Qué  pie  sacaste  cojo,' qué  costilla  quebrada,  qué  cabeza  rota,  para  que  no  se te  olvide  aquella  burla?  Que  bien  apurada  la  cosa,  burla fué  y  pasatiempo,  que  á  no  entenderlo  yo  así,  ya  yo hubiera  vuelto  allá,  y  hubiera  hecho  en  tu  venganza más  daño  que  el  que  hicieron  los  griegos  por  la  robada  y Elena '.  Y  dijo  Sancho:
 
 — Pase  por  burlas,  pues  la  venganza  no  puede  pasar en  veras:  pero  yo  sé  de  qué  calidad  fueron  las  veras  y las  burlas,  y  sé  también  que  no  se  me  caerán  de  la  memoria, como  nunca  se  quitarán  de  las  espaldas  los  estacazos de  los  yangüeses.  Pero  dejando  esto  aparte,  dígame vuestra  merced  qué  haremos  de  este  caballo  rodado, que  parece  asno  pardo,  que  dejó  aquí  desamparado aquel  Martino  que  vuestra  merced  derribó;  que  segiín'  •«/« él  puso  los  pies  en  polvorosa  y  cogió  las  de  Villadiego', no  lleva  pergenio  ^  de  volver  por  él  jamás;  ¡par^  mis  ■ barbas  que  si  no  es  bueno  el  rucio!
 
@@ -2856,7 +2965,8 @@ Una  de  las  guardas  de  á  caballo  respondió  que  eran galeotes,  gente  
 
 — Con  todo  eso,  replicó  Don  Quijote,  querría  saber de  cada  uno  de  ellos  en  particular  la  causa  de  su  desgracia.
 
-Añadió  á  estas  otras  tales  y  tan  comedidas  razones I)ara  moverlos  á  que  le  dijesen  lo  que  deseaba,  que  la otra  guarda  de  á  caballo  le  dijo:
+Añadió  á  estas  otras  tales  y  tan  comedidas  razones
+I)ara  moverlos  á  que  le  dijesen  lo  que  deseaba,  que  la otra  guarda  de  á  caballo  le  dijo:
 
 — Aunque  llevamos  aquí  el  registro  y  la  fe  de  las sentencias  de  cada  uno  de  estos  malaventurados,  no es  tiempo  este  de  detenernos  á  sacarlas  ni  á  leerlas: vuestra  merced  llegue,  y  se  lo  pregunte  á  ellos  mismos, que  ellos  lo  dirán  si  quisieren,  que  sí  querrán,  porque es  gente  qne  recibe  gusto  de  hacer  y  decir  bellaquerías.
 
@@ -2909,7 +3019,8 @@ Tono  L  44
 
 210  I>OK  QÜIJOTS  DE  LA  MAHCHA
 
-y  no  en  este  camino  atrillado  como  galgo;  i)ero  Dios es  grande,  paciencia,  y  basta-Tras  todos  estos  venía  un  hombre  de  muy  buen  parecer, de  edad  de  treinta  años,  sino  que  al  mirar  metía el  un  ojo  en  el  otro  un  poco.  Venía  diferentemente atado  que  los  demás,  porque  traía  una  cadena  al  pie, tan  grande,  que  se  le  liaba  por  todo  el  cuerpo,  y  dos argollas  á  la  garganta,  la  una  en  la  cadena,  y  la  otra de  las  que  llaman  guarda-amigo  ó  pie  de  amigo,  de  la cual  descendían  dos  hierros  que  llegaban  á  la  cintura, en  las  cuales  se  asían  dos  esposas,  donde  llevaba  las manos  cerradas  con  un  grueso  candado,  de  manera  que ni  con  las  manos  podía  llegar  á  la  boca,  ni  podía  bajar la  cabeza  á  llegar  á  las  manos.
+y  no  en  este  camino  atrillado  como  galgo;  i)ero  Dios es  grande,  paciencia,  y  basta-
+Tras  todos  estos  venía  un  hombre  de  muy  buen  parecer, de  edad  de  treinta  años,  sino  que  al  mirar  metía el  un  ojo  en  el  otro  un  poco.  Venía  diferentemente atado  que  los  demás,  porque  traía  una  cadena  al  pie, tan  grande,  que  se  le  liaba  por  todo  el  cuerpo,  y  dos argollas  á  la  garganta,  la  una  en  la  cadena,  y  la  otra de  las  que  llaman  guarda-amigo  ó  pie  de  amigo,  de  la cual  descendían  dos  hierros  que  llegaban  á  la  cintura, en  las  cuales  se  asían  dos  esposas,  donde  llevaba  las manos  cerradas  con  un  grueso  candado,  de  manera  que ni  con  las  manos  podía  llegar  á  la  boca,  ni  podía  bajar la  cabeza  á  llegar  á  las  manos.
 
 Preguntó  Don  Quijote,  que  cómo  iba  aquel  hombre con  tantas  prisiones  más  que  los  otros.  Respondióle  la guarda:
 
@@ -2935,7 +3046,8 @@ PABTB  I.— CAPITULO  XIX.  211
 
 — ¿Tan  bueno  es?  dijo  Don  Quijote.
 
-— Es  tan  bueno  respondió  Ginés,  que  mal  año  para Lazarillo  de  Tormes  ^,  y  para  todos  cuantos  de  aquel género  se  han  escrito  ó  escribieren:  lo  que  le  sé  decir  á voacé,  es  que  trata  verdades,  y  que  son  verdades  tan lindas  y  tan  donosas,  que  no  puede  haber  mentiras que  se  le  igualen.
+— Es  tan  bueno  respondió  Ginés,  que  mal  año  para
+Lazarillo  de  Tormes  ^,  y  para  todos  cuantos  de  aquel género  se  han  escrito  ó  escribieren:  lo  que  le  sé  decir  á voacé,  es  que  trata  verdades,  y  que  son  verdades  tan lindas  y  tan  donosas,  que  no  puede  haber  mentiras que  se  le  igualen.
 
 — Y  ¿cómo  se  intitula  el  libro?  preguntó  Don  Quijote.
 
@@ -2951,9 +3063,11 @@ PABTB  I.— CAPITULO  XIX.  211
 
 — ¿Cómo  puede  estar  acabado,  respondió  él,  si  aun no  está  acabada  mi  vida?  Lo  que  está  escrito  es  desde mi  nacimiento  hasta  el  punto  que  esta  última  vez  me han  echado  en  galeras.
 
-— Liiego  ¿otra  vez  habéis  estado  en  ellas?  dijo  Don Quijote.
+— Liiego  ¿otra  vez  habéis  estado  en  ellas?  dijo  Don
+Quijote.
 
-— Para  servir  á  Dios  y  al  rey,  otra  vez  he  estado cuatro  años,  y  ya  sé  á  qué  sabe  el  bizcocho  y  el  corbacho', respondió  Ginés,  y  no  me  pesa  mucho  de  ir  á ellas,  porqué  allí  tendré  lugar  de  acabar  mi  libro,  que me  quedan  muchas  cosas  que  decir  y  en  las  galeras  de España  hay  más  sosiego  de  aquel  que  sería  menester, aunque  no  es  menester  mucho  para  lo  que  yo  tengo  de escribir,  porque  me  lo  sé  de  coro.
+— Para  servir  á  Dios  y  al  rey,  otra  vez  he  estado cuatro  años,  y  ya  sé  á  qué  sabe  el  bizcocho  y  el  corbacho', respondió  Ginés,  y  no  me  pesa  mucho  de  ir  á ellas,  porqué  allí  tendré  lugar  de  acabar  mi  libro,  que me  quedan  muchas  cosas  que  decir  y  en  las  galeras  de
+España  hay  más  sosiego  de  aquel  que  sería  menester, aunque  no  es  menester  mucho  para  lo  que  yo  tengo  de escribir,  porque  me  lo  sé  de  coro.
 
 — Hábil  pareces,  dijo  Don  Quijote.
 
@@ -2970,7 +3084,8 @@ PARTE   I.— CAPITUI.O  XIX.  213
 Alzó  la  vara  en  alto  el  comisario  para  dar  á  Pasamonte  en  respuesta  de  sus  amenazas;  mas  Don  Quijojote  se  puso  en  medio  y  le  rogó  que  no  le  maltratase, pues  no  era  mucho  que  quien  llevaba  tan  atadas  las manos,  tuviese  algún  tanto  suelta  la  lengua.  Y  volviéndose á  todos  los  de  cadena,  dijo:
 
 — De  todo  cuanto  me  habéis  dicho,  hermanos  carísimos, he  sacado  en  limpio,  que  aunque  os  han  castigado por  vuestras  culpas,  las  penas  que  vais  á  padecer no  os  dan  mucho  gusto,  y  que  vais  á  ellas  muy  de  mala gana  y  muy  contra  vuestra  voluntad,  y  que  podría ser  que  el  poco  ánimo  que  aquel  tuvo  en  el  tormento, la  falta  de  dineros  de  este,  el  poco  favor  del  otro,  y finalmente  el  torcido  juicio  del  juez  hubiese  sido  causa de  vuestra  perdición,  y  de  no  haber  salido  con  la  justicia que  de  vuestra  parte  teníais:  todo  lo  cual  se  me  representa á  mí  ahora  en  la  memoria,  de  manera  que  me está  diciendo,  persuadiendo  y  aun  forzando  que  muestre con  vosotros  el  efecto  para  que  el  cielo  me  arrojó al  mundo,  y  me  hizo  profesar  en  él  la  Orden  de  caballería que  profeso,  y  el  voto  que  en  ella  hice  de  favorecer á  los  menesterosos  y  opresos  de  los  mayores.
-Pero  porque  sé  que  una  de  las  partes  de  la  prudencia es,  que  lo  que  se  puede  hacer  por  bien  no  se  haga  por mal,  quiero  rogar  á  esos  señores  guardianes  y  comisario sean  servidos  de  desataros  y  dejaros  ir  en  paz,  que  no faltarán  otros  que  sirvan  al  rey  en  mejores  ocasiones, porque  me  parece  duro  caso  hacer  esclavos  á  los  que Dios  y  naturaleza  hizo  libres:  cuanto  más,  señores guardas,  añadió  Don  Quijote,  que  estos  pobres  no  han cometido  nada  contra  vosotros;  allá  se  lo  haya  cada uno  con  su  pecado.  Dios  hay  en  el  cielo  que  no  se  descuida de  castigar  al  malo,  ni  de  premiar  al  bueno,  y
+Pero  porque  sé  que  una  de  las  partes  de  la  prudencia es,  que  lo  que  se  puede  hacer  por  bien  no  se  haga  por mal,  quiero  rogar  á  esos  señores  guardianes  y  comisario sean  servidos  de  desataros  y  dejaros  ir  en  paz,  que  no faltarán  otros  que  sirvan  al  rey  en  mejores  ocasiones, porque  me  parece  duro  caso  hacer  esclavos  á  los  que
+Dios  y  naturaleza  hizo  libres:  cuanto  más,  señores guardas,  añadió  Don  Quijote,  que  estos  pobres  no  han cometido  nada  contra  vosotros;  allá  se  lo  haya  cada uno  con  su  pecado.  Dios  hay  en  el  cielo  que  no  se  descuida de  castigar  al  malo,  ni  de  premiar  al  bueno,  y
 
 214  1H)N   (¿UIJOTK   DB   LA   MANCHA
 
@@ -2978,7 +3093,8 @@ no  es  bueno  que  los  hombres  honrados  sean  verdugos de  los  otros  hombr
 
 — ¡Donosa  majadería,  respondió  el  comisario:  bueno está  el  donaire  con  que  ha  salido  á  cabo  de  rato:  los forzados  del  rey  quiere  que  le  dejemos,  como  si  tuviéramos autoridad  para  soltarlos,  ó  él  la  tuviera  para mandárnoslo.  Vayase  vuestra  merced,  señor,  norabuena su  camino  adelante,  y  enderécese  ese  bacín  que trae  en  la  cabeza,  y  no  ande  buscando  tres  pies  al gato».
 
-— Vos  sois  el  gato  y  el  rato  y  el  bellaco,  respondió Don  Quijote;  y  diciendo  y  haciendo,  arremetió  con  él tan  presto,  que  sin  que  tuviese  lugar  de  ponerse  en  defensa, dio  con  él  en  suelo  mal  herido  de  una  lanzada;  y avínole  bien,  que  esta  era  el  de  la  escopeta.  Las  demás guardas  quedaron  atónitas  y  suspensas  del  no  esperado acontecimiento;  pero  volviendo  sobre  sí,  pusieron manos  á  sus  espadas  los  de  á  caballo,  y  los  de  á  pié  á sus  dardos,  y  arremetieron  á  Don  Quijote,  que  con mucho  sosiego  los  aguardaba,  y  sin  duda  lo  pasara mal,  si  los  galeotes,  viendo  la  ocasión  que  s©  les  ofrecía de  alcanzar  libertad,  no  la  procuraran,  procurando romper  la  cadena  donde  venían  ensartados.
+— Vos  sois  el  gato  y  el  rato  y  el  bellaco,  respondió
+Don  Quijote;  y  diciendo  y  haciendo,  arremetió  con  él tan  presto,  que  sin  que  tuviese  lugar  de  ponerse  en  defensa, dio  con  él  en  suelo  mal  herido  de  una  lanzada;  y avínole  bien,  que  esta  era  el  de  la  escopeta.  Las  demás guardas  quedaron  atónitas  y  suspensas  del  no  esperado acontecimiento;  pero  volviendo  sobre  sí,  pusieron manos  á  sus  espadas  los  de  á  caballo,  y  los  de  á  pié  á sus  dardos,  y  arremetieron  á  Don  Quijote,  que  con mucho  sosiego  los  aguardaba,  y  sin  duda  lo  pasara mal,  si  los  galeotes,  viendo  la  ocasión  que  s©  les  ofrecía de  alcanzar  libertad,  no  la  procuraran,  procurando romper  la  cadena  donde  venían  ensartados.
 
 Fué  la  revuelta  de  manera,  que  las  guardas,  ya  por acudir  á  los  galeotes  que  se  desataban,  ya  por  acometer á  Don  Quijote  que  los  aguardaba,  no  hicieron  cosa
 
@@ -3012,7 +3128,8 @@ PAR-ra  I. — CAPITULO  XLX.  217
 
 que  habéis  de  ir  vos  solo,  rabo  entre  piernas,  con  toda la  cadena  á  cuestas.
 
-Pasamente,  que  no  era  nada  sufrido,  (estando  ya  enterado que  Don  Quijote  no  era  muy  cuerdo,  pues  tal disparate  había  cometido,  como  el  de  querer  darles libertad),  viéndose  tratar  mal  y  de  aquella  manera, hizo  del  ojo  '  á  los  compañeros,  y  apartándose  aparte, comenzaron  á  llover  tantas  piedras  sobre  Don  Quijote, que  no  se  daba  manos  á  cubrirse  con  la  rodela,  y  el pobre  Rocinante  no  hacía  más  caso  de  la  espuela  que si  fuera  hecho  de  bronce.  Sancho  se  puso  tras  su  asno, y  con  él  se  defendía  de  la  nube  y  pinlrisco  que  sobre entrambos  llovía.  No  se  pudo  escudar  tan  bien  Don Quijote,  que  no  le  acertasen  no  sé  cuantos  guijarros  en el  cuerpo,  con  tanta  fuerza,  que  dieron  con  él  en  el suelo;  y  apenas  hubo  caído,  cuando  uno  de  los  de  la chusma  fué  sobre  él,  y  le  quitó  la  bacía  de  la  cabeza,  y dióle  con  ella  tres  ó  cuatro  golpes  en  las  espaldas,  y otros  tantos  en  la  tierra,  con  que  la  hizo  casi  pedazos: quitáronle  una  ropilla  -  que  traía  sobre  las  armas,  y  las medias  calzas  le  querían  quitar,  si  las  grebas  ■  no  le estorbaran.  Á  Sancho  le  quitaron  el  gabán,  y  dejándo-
+Pasamente,  que  no  era  nada  sufrido,  (estando  ya  enterado que  Don  Quijote  no  era  muy  cuerdo,  pues  tal disparate  había  cometido,  como  el  de  querer  darles libertad),  viéndose  tratar  mal  y  de  aquella  manera, hizo  del  ojo  '  á  los  compañeros,  y  apartándose  aparte, comenzaron  á  llover  tantas  piedras  sobre  Don  Quijote, que  no  se  daba  manos  á  cubrirse  con  la  rodela,  y  el pobre  Rocinante  no  hacía  más  caso  de  la  espuela  que si  fuera  hecho  de  bronce.  Sancho  se  puso  tras  su  asno, y  con  él  se  defendía  de  la  nube  y  pinlrisco  que  sobre entrambos  llovía.  No  se  pudo  escudar  tan  bien  Don
+Quijote,  que  no  le  acertasen  no  sé  cuantos  guijarros  en el  cuerpo,  con  tanta  fuerza,  que  dieron  con  él  en  el suelo;  y  apenas  hubo  caído,  cuando  uno  de  los  de  la chusma  fué  sobre  él,  y  le  quitó  la  bacía  de  la  cabeza,  y dióle  con  ella  tres  ó  cuatro  golpes  en  las  espaldas,  y otros  tantos  en  la  tierra,  con  que  la  hizo  casi  pedazos: quitáronle  una  ropilla  -  que  traía  sobre  las  armas,  y  las medias  calzas  le  querían  quitar,  si  las  grebas  ■  no  le estorbaran.  Á  Sancho  le  quitaron  el  gabán,  y  dejándo-
 
 1  Hacer  señas  con  los  ojos  ó  guiñar,  regularmente  con  el fin  de  ponerse  de  acuerdo  para  algún  objeto.  También  suele decirse  metafóricamente  hacerse  del  ojo,  para  significar  en  general que  dos  ó  más  personas  convienen  ó  se  conciertan  en  una misma  cosa.
 
@@ -3029,7 +3146,8 @@ PABTK  I.— CAPITULO  XX.  219
 
 CAPITULO  XX
 
-De  lo  que  sucedió  al  famoso  Don  Quijote  en  Sierra Morena,  que  fué  una  de  las  más  famosas  aventuras que  en  esta  verdadera  historia  se  cuentan.
+De  lo  que  sucedió  al  famoso  Don  Quijote  en  Sierra
+Morena,  que  fué  una  de  las  más  famosas  aventuras que  en  esta  verdadera  historia  se  cuentan.
 
 Viéndose  tan  malparado  Don  Quijote,  dijo  á  su  escudero:
 
@@ -3085,7 +3203,10 @@ Yendo,  pues,  con  este  pensamiento,  vio  que  por  cima de  una  montañuela
 
 224  DON  Quijote  de  la  mancha
 
-y  rebultados,  los  pies  descalzos  y  las  piernas  sin  cosa alguna;  los  miislos  le  cubrían  unos  calzones,  al  parecer de  terciopelo  leonado,  más  tiin  hechos  pedazos,  que  por muchas  partes  se  le  descubrían  las  carnes.  Traía  la cabeza  descubierta;  y  aunque  pasó  con  la  lijereza  que se  ha  dicho,  todas  estas  menudencias  miró  y  notó  el Caballero  de  la  Triste  Figura:  y  aunque  lo  procuró,  no pudo  seguirle,  porque  no  era  dado  á  la  debilidad  de Rocinante  andar  por  aquellas  asperezas,  y  más  siendo él  de  suyo  pasicorto  y  flemático.  Luego  imaginó  Don Quijote  que  aquel  era  el  dueño  del  cojín  y  de  la  maleta, y  propuso  en  sí  de  buscarle,  aunque  supiese  andar  un año  por  aquellas  montañas,  hasta  hallarle;  y  así  mandó á  Sancho  que  se  apease  del  asno,  y  atajase  por  la  una parte  de  la  montaña,  que  €'1  iría  por  la  otra,  y  podiia ser  que  topasen  con  esta  diligencia  con  aquel  hombre que  con  tanta  priesa  se  les  había  quitado  de  delante.
+y  rebultados,  los  pies  descalzos  y  las  piernas  sin  cosa alguna;  los  miislos  le  cubrían  unos  calzones,  al  parecer de  terciopelo  leonado,  más  tiin  hechos  pedazos,  que  por muchas  partes  se  le  descubrían  las  carnes.  Traía  la cabeza  descubierta;  y  aunque  pasó  con  la  lijereza  que se  ha  dicho,  todas  estas  menudencias  miró  y  notó  el
+Caballero  de  la  Triste  Figura:  y  aunque  lo  procuró,  no pudo  seguirle,  porque  no  era  dado  á  la  debilidad  de
+Rocinante  andar  por  aquellas  asperezas,  y  más  siendo él  de  suyo  pasicorto  y  flemático.  Luego  imaginó  Don
+Quijote  que  aquel  era  el  dueño  del  cojín  y  de  la  maleta, y  propuso  en  sí  de  buscarle,  aunque  supiese  andar  un año  por  aquellas  montañas,  hasta  hallarle;  y  así  mandó á  Sancho  que  se  apease  del  asno,  y  atajase  por  la  una parte  de  la  montaña,  que  €'1  iría  por  la  otra,  y  podiia ser  que  topasen  con  esta  diligencia  con  aquel  hombre que  con  tanta  priesa  se  les  había  quitado  de  delante.
 
 — No  podré  hacer  eso,  respondió  Sancho,  porque  en apartándome  de  vuestra  Inerced,  luego  es  conmigo  el miedo,  que  me  asalta  con  mil  géneros  de  sobresaltos  y visiones;  y  sírvale  esto  que  digo  de  aviso,  para  que  de aquí  adelante  no  me  aparte  un  dedo  de  su  presencia.
 
@@ -3125,7 +3246,8 @@ I  Esto  es,  no  quiero  cosas,  quo,  aunque  buenas  y  ventajosas, tiMon  co
 
 PARTE   I.— CAPITDLO   XX.  227
 
-mine.  Digo,  pues,  que  en  oyendo  nuestra  respuesta  el mancebo,  volvió  las  riendas  y  encaminó  hacia  el  lugar donde  le  señalamos,  dejándonos  á  todos  contentos  de su  buen  tulle,  y  admirados  de  su  demanda  y  de  la priesa  con  que  le  veíamos  caminar  y  volverse  hacia  la Sierra;  y  desde  entonces  nunca  más  le  vimos,  hasta que  desde  allí  á  algunos  días  salió  al  camino  á  uno  de nuestros  pastores,  y  sin  decirle  nada  se  allegó  á  él,  y  le dio  muchas  puñadas  y  coces,  y  luego  se  fué  á  la  borrica del  hato,  y  le  quitó  cuanto  pan  y  queso  en  ella  traía,  y con  extraña  lijereza,  hecho  esto,  se  volvió  á  entrar  en la  Sierra.  Como  esto  supimos  algunos  cabreros,  le  anduvimos á  buscar  casi  dos  días  por  lo  más  cerrado  de esta  sierra,  al  cabo  de  los  cuales  le  hallamos  metido  en el  hueco  de  un  grueso  y  valiente  alcornoque.  Salió  á nosotros  con  mucha  mansedumbre,  ya  roto  el  vestido, y  el  rostro  desfigurado  y  tostado  del  sol,  de  tal  suerte que  apenas  le  conocimos,  sino  que  los  vestidos,  aunque rotos,  con  la  noticia  que  de  ellos  teníamos,  nos  dieron á  entender  que  era  el  que  buscábamos.  Saludónos  cortésmente,  y  en  pocas  y  muy  buenas  razones  nos  dijo que  no  noff  maravillásemos  de  verle  andar  de  aquella suerte,  porque  así  le  convenía  para  cumplir  cierta  penitencia que  por  sus  muchos  pecados  le  había  sido  impuesta. Rogémosle  que  nos  dijese  quién  era;  mas  nunca  lo pudimos  acabar  con  él.  Pedírnosle  también,  que  cuando hubiese  menester  el  sustento,  sin  el  cual  no  podía pasar,  nos  dijese  dónde  le  hallaríamos,  por  que  con mucho  amor  y  cuidado  se  lo  llevaríamos;  y  que  si  esto tampoco  fuese  de  su  gusto,  que  á  lo  menos  saliese  á pedirlo  y  no  á  quitarlo  á  los  pastores.  Agradeció  nuestro ofrecimiento,  pidió  perdón  del  asalto  pasado,  y ofreció  de  pedirlo  de  allí  adelante  por  amor  de  Dios,
+mine.  Digo,  pues,  que  en  oyendo  nuestra  respuesta  el mancebo,  volvió  las  riendas  y  encaminó  hacia  el  lugar donde  le  señalamos,  dejándonos  á  todos  contentos  de su  buen  tulle,  y  admirados  de  su  demanda  y  de  la priesa  con  que  le  veíamos  caminar  y  volverse  hacia  la
+Sierra;  y  desde  entonces  nunca  más  le  vimos,  hasta que  desde  allí  á  algunos  días  salió  al  camino  á  uno  de nuestros  pastores,  y  sin  decirle  nada  se  allegó  á  él,  y  le dio  muchas  puñadas  y  coces,  y  luego  se  fué  á  la  borrica del  hato,  y  le  quitó  cuanto  pan  y  queso  en  ella  traía,  y con  extraña  lijereza,  hecho  esto,  se  volvió  á  entrar  en la  Sierra.  Como  esto  supimos  algunos  cabreros,  le  anduvimos á  buscar  casi  dos  días  por  lo  más  cerrado  de esta  sierra,  al  cabo  de  los  cuales  le  hallamos  metido  en el  hueco  de  un  grueso  y  valiente  alcornoque.  Salió  á nosotros  con  mucha  mansedumbre,  ya  roto  el  vestido, y  el  rostro  desfigurado  y  tostado  del  sol,  de  tal  suerte que  apenas  le  conocimos,  sino  que  los  vestidos,  aunque rotos,  con  la  noticia  que  de  ellos  teníamos,  nos  dieron á  entender  que  era  el  que  buscábamos.  Saludónos  cortésmente,  y  en  pocas  y  muy  buenas  razones  nos  dijo que  no  noff  maravillásemos  de  verle  andar  de  aquella suerte,  porque  así  le  convenía  para  cumplir  cierta  penitencia que  por  sus  muchos  pecados  le  había  sido  impuesta. Rogémosle  que  nos  dijese  quién  era;  mas  nunca  lo pudimos  acabar  con  él.  Pedírnosle  también,  que  cuando hubiese  menester  el  sustento,  sin  el  cual  no  podía pasar,  nos  dijese  dónde  le  hallaríamos,  por  que  con mucho  amor  y  cuidado  se  lo  llevaríamos;  y  que  si  esto tampoco  fuese  de  su  gusto,  que  á  lo  menos  saliese  á pedirlo  y  no  á  quitarlo  á  los  pastores.  Agradeció  nuestro ofrecimiento,  pidió  perdón  del  asalto  pasado,  y ofreció  de  pedirlo  de  allí  adelante  por  amor  de  Dios,
 
 228  DON  QDLIOTE   DE  LA  MANCHA
 
@@ -3155,11 +3277,13 @@ buscando  aventuras  toda  la  vida,  y  no  hallar  sino  coces y  manteamiento
 — Ya  te  entiendo,  Sancho,  respondió  Don  Quijote;  tú    ^  ,      ,
 mueres  porque  te  alce  el  entredicho  que  te  tengo  pues-  t-uXt"^ to  en  la  lengua:  dale  por  alzado,  y  di  lo  que  quisieres, con  condición  que  no  ha  de  durar  este  alzamiento  más de  en  cuanto  anduviéremos  por  estas  sierras.
 
-— Sea  así,  dijo  Sancho,  hable  yo  ahora,  que  después Dios  sabe  lo  que  será;  y  comenzando  á  gozar  de  ese  salvoconducto, digo,  señor,  ¿es  buena  regla  de  caballería, que  andemos  perdidos  por  estas  montañas  sin  senda  ni camino?
+— Sea  así,  dijo  Sancho,  hable  yo  ahora,  que  después
+Dios  sabe  lo  que  será;  y  comenzando  á  gozar  de  ese  salvoconducto, digo,  señor,  ¿es  buena  regla  de  caballería, que  andemos  perdidos  por  estas  montañas  sin  senda  ni camino?
 
 — Calla,  Sancho,  dijo  Don  Quijote,  porque  te  hago saber  que  tengo  de  hacer  en  ellas  una  hazaña  con  que he  de  ganar  perpetuo  nombre  y  fama  en  todo  lo  descubierto de  la  tierra,  y  será  tal,  que  he  de  echar  con  ella el  sello  á  todo  aquello  que  puede  hacer  perfecto  y  famoso á  un  andante  caballero.
 
-— ¿Y  es  de  muy  gran  peligro  esa  hazaña?  preguntó Sancho  Panza.
+— ¿Y  es  de  muy  gran  peligro  esa  hazaña?  preguntó
+Sancho  Panza.
 
 — No,  respondió  el  de  la  Triste  Figura,  puesto  que  de tal  manera  podía  correr  el  dado,  que  echásemos  azar en  lugar  de  encuentro  ',  pero  todo  ha  de  estar  en  tu diligencia.
 
@@ -3172,7 +3296,9 @@ janza. Azar  es  el  lance  que  pierde,  y  encuentro,  es  el  que  gana.
 
 232  DON   QUIJOTE    DE    LA    MANCHA
 
-tenga  más  suspenso,  esperando  en  lo  que  han  de  parar mis  razones,  quiero,  Sancho,  que  sepas  que  el  famoso Amadís  de  Gaula  fué  uno  de  los  más  perfectos  caballeros andantes.  No  he  dicho  bien  fué  uno,  fué  el  solo,  el primero,  el  único,  el  señor  de  todos  cuantos  hubo  en  su tiempo  en  el  mundo.  Mal  año  y  mal  mes  '  para  don llelianís  y  para  todos  aquellos  que  dijeren  que  se  le igualó  en  algo,  porque  se  engañan.  Digo  asimismo,  que cuando  algún  pintor  quiere  salir  famoso  en  su  arte, procura  imitar  los  originales  de  los  más  únicos  pintores que  sabe,  y  esta  misma  regla  corre  por  todos  los  más oficios  y  ejercicios  de  cuenta,  que  sirven  para  adorno de  las  repiíblicas;  y  así  lo  ha  de  hacer  y  hace  el  que quisiere  alcanzar  nombre  de  prudente  y  sufrido,  jmitnndo  á  Ulises,  en  cuya  persona  y  trabajos  nos  pinta Homero  un  retrato  vivo  de  prudencia  y  de  sufrimiento, couio  también  nos  mostró  Virgilio  en  persona  de  Eneas el  valor  de  un  hijo  piadoso  y  la  sagacidad  de  un  valiente y  entendido  capitán,  no  pintándolos  y  describiéndolos como  ellos  fueron,  sino  como  habían  de  ser,  para dejar  ejemplo  á  los  venideros  hombres  de  sus  virtudes.
+tenga  más  suspenso,  esperando  en  lo  que  han  de  parar mis  razones,  quiero,  Sancho,  que  sepas  que  el  famoso
+Amadís  de  Gaula  fué  uno  de  los  más  perfectos  caballeros andantes.  No  he  dicho  bien  fué  uno,  fué  el  solo,  el primero,  el  único,  el  señor  de  todos  cuantos  hubo  en  su tiempo  en  el  mundo.  Mal  año  y  mal  mes  '  para  don llelianís  y  para  todos  aquellos  que  dijeren  que  se  le igualó  en  algo,  porque  se  engañan.  Digo  asimismo,  que cuando  algún  pintor  quiere  salir  famoso  en  su  arte, procura  imitar  los  originales  de  los  más  únicos  pintores que  sabe,  y  esta  misma  regla  corre  por  todos  los  más oficios  y  ejercicios  de  cuenta,  que  sirven  para  adorno de  las  repiíblicas;  y  así  lo  ha  de  hacer  y  hace  el  que quisiere  alcanzar  nombre  de  prudente  y  sufrido,  jmitnndo  á  Ulises,  en  cuya  persona  y  trabajos  nos  pinta
+Homero  un  retrato  vivo  de  prudencia  y  de  sufrimiento, couio  también  nos  mostró  Virgilio  en  persona  de  Eneas el  valor  de  un  hijo  piadoso  y  la  sagacidad  de  un  valiente y  entendido  capitán,  no  pintándolos  y  describiéndolos como  ellos  fueron,  sino  como  habían  de  ser,  para dejar  ejemplo  á  los  venideros  hombres  de  sus  virtudes.
 De  esta  misma  suerte  Amadís  fué  el  norte,  el  lucero,  el sol  de  los  valientes  caballeros,  á  quien  debemos  imitar todos  aquellos  que  debajo  de  la  bandera  de  la  caballería militamos.  Siendo,  pues,  esto  así  como  lo  es,  hallo yo,  Sancho  amico,  que  el  caballero  andante  que  más le  imitare,  estará  más  cerca  de  alcanzar  la  perfección de  la  caballería:  y  una  de  las  cosas  en  que  más  este caballero  mostró  su  prudencia,  valor,  valentía,  sufri-
 miento, firmeza  y  amor,  fué  cuando  se  retiró   á  hacer
 
@@ -3200,7 +3326,8 @@ dJzt
 
 para  hacer  esas  necedades  y  penitencias;  pero  vuestra merced  ¿qué  causa  tiene  para  volverse  loco?
 
-— Ahí  está  el  punto,  respondió  Don  Quijote,  y  esa  es la  fineza  de  mi  negocio,  que  volverse  loco  un  caballero andante  con  causa,  ni  grado  ni  gracias  ,'  el  toque  está en  desatinar  sin  ocasión  y  dar  á  entender  que  si  en  seco hago  esto,  ¿qué  hiciera  en  mojado?  Así  que,  Sancho amigo,  no  gastes  tiempo  en  aconsejarme  que  deje  tan rara,  tan  felice  y  tan  no  vista  imitación.  Loco  soy,  loco he  de  ser  hasta  tanto  que  tú  vuelvas  con  la  respuesta de  una  carta  que  contigo  pienso  enviar  á  mi  señora Dulcinea;  y  si  fuere  tal,  cual  á  mi  fe  se  le  debe,  acabarse ha  mi  sandez  y  mi  penitencia;  y  si  fuese  al  contrario, seré  loco  de  veras,  y  siéndolo  no  sentiré  nada;  así que  de  cualquier  manera  que  responda,  saldré  del  conflicto y  trabajo  en  que  me  dejares,  gozando  el  bien  que me  trajeres  por  cuerdo,  no  sintiendo  el  mal  qxie  me aportares  por  loco.  Pero  dime,  Sancho,  ¿traes  bien  guardado el  yelmo  de  Mambrino?  que  ya  vi  que  le  alzaste del  suelo,  cuando  aquel  desgraciado  le  quiso  hacer  pedazos; pero  no  pudo,  donde  se  puede  echar  de  ver  la fineza  de  su  temple.  Á  lo  cual  respondió  Sancho:
+— Ahí  está  el  punto,  respondió  Don  Quijote,  y  esa  es la  fineza  de  mi  negocio,  que  volverse  loco  un  caballero andante  con  causa,  ni  grado  ni  gracias  ,'  el  toque  está en  desatinar  sin  ocasión  y  dar  á  entender  que  si  en  seco hago  esto,  ¿qué  hiciera  en  mojado?  Así  que,  Sancho amigo,  no  gastes  tiempo  en  aconsejarme  que  deje  tan rara,  tan  felice  y  tan  no  vista  imitación.  Loco  soy,  loco he  de  ser  hasta  tanto  que  tú  vuelvas  con  la  respuesta de  una  carta  que  contigo  pienso  enviar  á  mi  señora
+Dulcinea;  y  si  fuere  tal,  cual  á  mi  fe  se  le  debe,  acabarse ha  mi  sandez  y  mi  penitencia;  y  si  fuese  al  contrario, seré  loco  de  veras,  y  siéndolo  no  sentiré  nada;  así que  de  cualquier  manera  que  responda,  saldré  del  conflicto y  trabajo  en  que  me  dejares,  gozando  el  bien  que me  trajeres  por  cuerdo,  no  sintiendo  el  mal  qxie  me aportares  por  loco.  Pero  dime,  Sancho,  ¿traes  bien  guardado el  yelmo  de  Mambrino?  que  ya  vi  que  le  alzaste del  suelo,  cuando  aquel  desgraciado  le  quiso  hacer  pedazos; pero  no  pudo,  donde  se  puede  echar  de  ver  la fineza  de  su  temple.  Á  lo  cual  respondió  Sancho:
 
 — Con  ciento  de  á  caballo,  señor  Caballero  de  la  Triste Figura,  que  no  puedo  sufrir  ni  llevar  en  paciencia algunas  cosas  qne  vuestra  merced  dice,  y  que  por  ella vengo  á  imaginar  que  todo  cuanto  me  dice  de  Caballerías, y  de  alcanzar  reinos  é  imperios,  de  dar  ínsulas,  de hacer  otras  mercedes  y  grandezas,  como  es  uso  de caballeros  andantes,  que  todo  debe  de  ser  cosa  de  viento y  mentira,  y  todo  pastraña  ó  patraña,  como  lo  11a-
 
@@ -3221,13 +3348,15 @@ Y  fué  rara  providencia  del  sabio  que  es  de  mi  parte, hacer  que  pare
 Aquella  noche  llegaron  á  la  mitad  de  las  entrañas  <\i-Sierra-Morena,  adonde  le  pareció  á  Sancho  pasar  aquella noche  y  ann  otros  algunos  días,  ¡I  lo  menos  todos aquellos  que  durase  el  matalotaje  que  llevaba,  y  así  hicieron noche  entre  dos  peñas  y  entre  muchos  alcornoques. Pero  su  suerte  fatal,  que  segÚH  opinión  de  los  que lio  tienen  lumbre  de  la  verdera  fe,  todo  lo  guía,  guisa  y compone  á  su  modo,  ordenó  que  Giués  de  Pasamonte,  el famoso  embustero  y  ladrón  (ine  de  la  cadena  por  virtud y  locura  de  Don  Quijote  se  había  escapado,  llevado  del miedo  de  la  Santa  Hermandad,  de  quien  con  justa  ríizón temía,  acordó  de  esconderse  en  aquellas  montañas,  y llevóle  su  suerte  y  su  miedo  á  la  misma  parte  donde  había llevado  á  Don  Quijote  Sancho  Panza,  á  hora  y  tiempo que  los  pudo  conocer,  y  á  punto  que  los  dejó  dormir: y  como  siempre  los  malos  son  desgraciados,  y  la  necesidad sea  ocasión  de  acudir  á  lo  que  no  se  debe,  y  el  rem<'dio  presente  venza  á  lo  porvenir;  írinós,  qne  no  era agradecido  ni  bien  intencionado,  acordó  de  hurtar  el  asno de  Sancho  Panza,  no  curándose  de  Rocinante  jjor  ser prenda  tan  mala  para  empeñada  como  para  vendida.
 Dormía  Sancho  Panza,  hurtóle  su  jumento,  y  antes  que amaneciese,  se  halló  bien  lejos  de  poder  ser  hallado.
 
-Salió  el  aurora  alegrando  la  tierra  y  entristeciendo  á Sancho  Panza,  porque  halló  menos  su  rucio;  el  cuál viéndose  sin  ól,  comenzó  á  hacer  el  más  triste  y  doloroso llanto  del  niundo,  y  fué  de  manera  que  Don  Quijote despertó  á,  las  voces,  y  oyó  que  en  ellas  decía:
+Salió  el  aurora  alegrando  la  tierra  y  entristeciendo  á
+Sancho  Panza,  porque  halló  menos  su  rucio;  el  cuál viéndose  sin  ól,  comenzó  á  hacer  el  más  triste  y  doloroso llanto  del  niundo,  y  fué  de  manera  que  Don  Quijote despertó  á,  las  voces,  y  oyó  que  en  ellas  decía:
 
 — ¡Oh  hijo  de  mis  entrañas,  nacido  en  mi  mesmacasa, brinco  de  mis  hijos,  regalo  de  mi  mujer,  envidia  de  mis Vecinos,  alivio  de  mis  cargas,  y  finahnente  sustentador de  la  mitad  de  mi  persona,  porque  con  veinte  y  seis  maravedís qne  ganabas  cada  día,  mediaba  yo  mi  despensa!
 
 FAUTE   I. — CAPITULO   XXJ.  237
 
-Don  Quijote  que  vio  el  llanto  y  supo  la  causa,  consoló á  Sancho  con  las  mejores  razones  que  pudo,  y  le rogó  que  tuviese  paciencia,  prometiéndole  de  darle  una cédula  de  asnos,  para  que  le  diesen  tres  en  su  casa,  de cinco  que  había  dejado  en  ella.  Consolóse  Sancho  con esto,  y  limpió  sus  lágrimas,  templó  sus  sollozos,  y  agradeció á  Don  Quijote  la  merced  que  le  hacía;  y  cargando con  todo  aquello  que  había  de  llevar  el  Rucio,  merced á  Ginesillo  de  Pasamonte,  siguió  á  su  amo  por  donde Rocinante  le  llevaba,  hasta  que  en  diversas  pláticas  llegaron al  pie  de  una  montaña,  que  casi  como  peñón  tajado estaba  sola  entre  otras  muchas  que  la  rodeaban.
+Don  Quijote  que  vio  el  llanto  y  supo  la  causa,  consoló á  Sancho  con  las  mejores  razones  que  pudo,  y  le rogó  que  tuviese  paciencia,  prometiéndole  de  darle  una cédula  de  asnos,  para  que  le  diesen  tres  en  su  casa,  de cinco  que  había  dejado  en  ella.  Consolóse  Sancho  con esto,  y  limpió  sus  lágrimas,  templó  sus  sollozos,  y  agradeció á  Don  Quijote  la  merced  que  le  hacía;  y  cargando con  todo  aquello  que  había  de  llevar  el  Rucio,  merced á  Ginesillo  de  Pasamonte,  siguió  á  su  amo  por  donde
+Rocinante  le  llevaba,  hasta  que  en  diversas  pláticas  llegaron al  pie  de  una  montaña,  que  casi  como  peñón  tajado estaba  sola  entre  otras  muchas  que  la  rodeaban.
 Corría  por  su  falda  un  manso  arroyuelo,  y  hacíase  por toda  su  redondez  un  prado  tan  verde  y  vicioso,  que  daba contento  á  los  ojos  que  le  miraban;  había  por  allí muchos  árboles  silvestres,  y  algunas  plantas  y  flores que  hacían  el  lugar  apacible.
 
 Este  sitio  escogió  el  Caballero  de  la  Triste  Figura para  hacer  su  penitencia,  y  así  en  viéndole,  comenzó  á decir  en  alta  voz,  como  si  estuviera  sin  juicio:
@@ -3253,7 +3382,8 @@ Viendo  esto  Sancho,  dijo:
 ¡Dulcen  e:ruvin',  dum  fata  dengue  sinebaiit!
 y  la  copia  Garcilasoen  los  versos
 
-¡Oh  dulces  prendas  por  mi  mal  halladas, Dulces  y  alegres  cuando  Dios  quería!
+¡Oh  dulces  prendas  por  mi  mal  halladas,
+Dulces  y  alegres  cuando  Dios  quería!
 
 PAUTE   I. — CAPITULO   XXI.  289
 
@@ -3279,7 +3409,8 @@ muy  de  veras,  porque  de  otra  niaoera  sería  contrax'enir  á  las  órde
 
 — Quien  há  infierno,  respondió  Sancho,  nulaest  retendo,  según  he  oído  decir.
 
-— No  entiendo  que  quiere  decir  retencio,  dijo  Don Quijote.
+— No  entiendo  que  quiere  decir  retencio,  dijo  Don
+Quijote.
 
 — Betencio  es,  respondió  Sancho,  que  quien  está  en el  infierno  nunca  sale  de  él  ni  puede,  lo  cual  será  al revés  en  vuestra  merced,  ó  á  mí  me  andarán  mal  los
 
@@ -3305,13 +3436,15 @@ Uaráe  eso  ahora  como  el  papel.  Mas  ya  me  ha  venido  á la  memoria  d
 
 — Pues  ¿qué  se  ha  de  hacer  de  la  firmaí  dijo  Sancho.
 
-— Nunca  las  cartas  de  Amadis,  se  firmaron,  respondió Don  Quijote.
+— Nunca  las  cartas  de  Amadis,  se  firmaron,  respondió
+Don  Quijote.
 
 — Está  bien,  respondió  Sancho;  pero  la  libranza  forzosamente se  ha  de  firmar;  y  esa  si  se  traslada  dirán que  la  firma  es  falsa,  y  quedaréme  sin  poUinos.
 
 — La  libranza  irá  en  el  mismo  librillo  firmada,  que en  viéndola  mi  sobrina  no  pondrá  dificultad  en  cumplirla; y  en  lo  que  toca  á  la  carta,  pondrás  por  firma:
 Vuestro  hasta  la  muerte  el  Caballero  de  la  Triste  Figura.
-Y  liará  poco  al  caso  que  vaya  de  mano  ajena,  porque  á lo  que  yo  me  sé  acordar,  Dulcinea  no  sabe  escribir  ni leer,  y  en  toda  su  vida  ha  visto  letra  mía  ni  carta  mía, porque  en  doce  años,  no  la  he  visto  cuatro  veces;  tal  es el  recato  y  encerramiento  con  que  sus  padres  Lorenzo Corchuelo  y  su  madre  Aldonza  Nogales  la  han  criado,
+Y  liará  poco  al  caso  que  vaya  de  mano  ajena,  porque  á lo  que  yo  me  sé  acordar,  Dulcinea  no  sabe  escribir  ni leer,  y  en  toda  su  vida  ha  visto  letra  mía  ni  carta  mía, porque  en  doce  años,  no  la  he  visto  cuatro  veces;  tal  es el  recato  y  encerramiento  con  que  sus  padres  Lorenzo
+Corchuelo  y  su  madre  Aldonza  Nogales  la  han  criado,
 
 — Ta,  ta,  dijo  Sancho,  ¿qué  la  hija  de  Lorenzo  Corchuelo es  la  señora  Dulcinea  del  Toboso,  llamada  por otro  nombre  Aldonza  Lorenzo?
 
@@ -3333,9 +3466,11 @@ PAKTE  I. — CAPITULO  XXI.  243
 
 244  DON  QUIJOTE  DE  LA  MANCHA
 
-según  deben  de  ser  muchas  las  victorias  que  vuestra merced  ha  ganado  y  ganó  en  el  tiempo  que  yo  aun  no era  su  escudero;  pero  bien  considerado,  ¿qué  se  le  ha de  dar  á  la  señora  Aldonza  Lorenzo,  digo  á  la  señora Dulcinea  del  Toboso,  de  que  se  lo  v.iyan  á  hincar  de rodillas  delante  de  ella  los  vencidos  que  vuestra  merced envía  y  ha  de  euviar?  Porque  podría  ser  que  al tiempo  que  ellos  llegasen  estuviese  ella  rastrillando lino,  ó  trillando  en  las  eras,  y  ellos  se  corriesen  de verla,  y  ella  se  riese  y  enfadase  del  presente.
+según  deben  de  ser  muchas  las  victorias  que  vuestra merced  ha  ganado  y  ganó  en  el  tiempo  que  yo  aun  no era  su  escudero;  pero  bien  considerado,  ¿qué  se  le  ha de  dar  á  la  señora  Aldonza  Lorenzo,  digo  á  la  señora
+Dulcinea  del  Toboso,  de  que  se  lo  v.iyan  á  hincar  de rodillas  delante  de  ella  los  vencidos  que  vuestra  merced envía  y  ha  de  euviar?  Porque  podría  ser  que  al tiempo  que  ellos  llegasen  estuviese  ella  rastrillando lino,  ó  trillando  en  las  eras,  y  ellos  se  corriesen  de verla,  y  ella  se  riese  y  enfadase  del  presente.
 
-— Ya  te  tengo  dicho  antes  de  ahora  muchas  veces^ Sancho,  dijo  D.  Quijote,  que  eres  muy  grande  hablador, y  que  aunque  de  ingenio  boto,  muchas  veces  despuntas de  agudo;  mas  para  que  veas  cuan  necio  eres  tú  y cuón  discreto  soy  yo,  quiero,  Sancho,  que  sepas  que por  lo  que  yo  quiero  á  Dulcinea  del  Toboso,  tanto  vale como  la  más  alta  princesa  de  la  tierra.  Sí,  que  no  todos los  poetas  que  alaban  damas  debajo  de  un  nombre  que ellos  á  su  albedrío  les  ponen,  es  verdad  que  las  tienen. ¿Piensas  tú  que  las  Amarilis,  las  Filis,  las  Silvias,  las Dianas,  las  Galateas,  las  Fílidas,  y  otras  tales  de  que  los libros,  los  romances,  las  tiendas  de  los  barberos,  los  teatros de  las  comedias  están  llenos,  fueron  verdaderamente damas  de  carne  y  hueso,  y  de  aquellos  que  las  celebran y  celebraron?  No  por  cierto,  sino  que  las  inás  se  las  fingen por  dar  sugeto  á  sus  versos,  y  porque  los  tengan por  hombres  de  valor;  y  así  bástame  á  mí  pensar  y  creer que  la  buena  de  Aldonza  Lorenzo  es  hermosa  y  honesta; y  lo  del  linaje  importa  poco,  que  no  han  de  ir  á  hacer la  información  de  él  para  darle  algún  hábito  ',
+— Ya  te  tengo  dicho  antes  de  ahora  muchas  veces^
+Sancho,  dijo  D.  Quijote,  que  eres  muy  grande  hablador, y  que  aunque  de  ingenio  boto,  muchas  veces  despuntas de  agudo;  mas  para  que  veas  cuan  necio  eres  tú  y cuón  discreto  soy  yo,  quiero,  Sancho,  que  sepas  que por  lo  que  yo  quiero  á  Dulcinea  del  Toboso,  tanto  vale como  la  más  alta  princesa  de  la  tierra.  Sí,  que  no  todos los  poetas  que  alaban  damas  debajo  de  un  nombre  que ellos  á  su  albedrío  les  ponen,  es  verdad  que  las  tienen. ¿Piensas  tú  que  las  Amarilis,  las  Filis,  las  Silvias,  las Dianas,  las  Galateas,  las  Fílidas,  y  otras  tales  de  que  los libros,  los  romances,  las  tiendas  de  los  barberos,  los  teatros de  las  comedias  están  llenos,  fueron  verdaderamente damas  de  carne  y  hueso,  y  de  aquellos  que  las  celebran y  celebraron?  No  por  cierto,  sino  que  las  inás  se  las  fingen por  dar  sugeto  á  sus  versos,  y  porque  los  tengan por  hombres  de  valor;  y  así  bástame  á  mí  pensar  y  creer que  la  buena  de  Aldonza  Lorenzo  es  hermosa  y  honesta; y  lo  del  linaje  importa  poco,  que  no  han  de  ir  á  hacer la  información  de  él  para  darle  algún  hábito  ',
 
 1  Esto  es,  para  darle  el  liábilo  de  las  órdenes  disliiiguidas  en las  cuales  no  puede  entrarse  sin  haber  hecho  antes  información ■de  nobleza.
 
@@ -3368,7 +3503,8 @@ Soberana  y  alta  señora:
 
 Diferido  de  punta  de  ausencia,  y  el  llagado  de  las telas  del  corazón,  te  envía  la  salud  que  él  no  tiene.  Si  tu bondad  me  desprecia,  si  tu  valor  no  es  en  mi  pro,  si  tus desdenes  son  en  mi  afincamiento,  maguer  '  que  yo  sea  asas de  sufrido  %  mal  podré  sostenerme  en  esta  cuita  %  que además  de  ser  fuerte  es  muy  duradera.  Mi  buen  escudero Sancho  te  dará  entera  relación,  del  modo  que  por  tu  causa quedo:  si  gustares  de  acorrerme,  tuyo  soy,  y  si  no,  haz  lo que  te  veniere  en  gusto,  que  con  acabar  mi  vida  habré  satisfecho á  tu  crueldad  y  á  mi  deseo.
 
-Tuyo  hasta  la  muerte, El  Caballero  de  la  Triste  Figura,
+Tuyo  hasta  la  muerte,
+El  Caballero  de  la  Triste  Figura,
 
 1  Conjunción  anl.  aunque.
 
@@ -3415,7 +3551,8 @@ PARTE   I. — CAPITULO   XXI.  249
 
 — Xo  estoy  tan  loco,  respondió  Sancho,  mas  estoy más  colérico.  Pero  dejando  esto  aparte,  ¿qué  es  lo <jue  ha  de  comer  vuestra  merced  en  tanto  que  yo vuelvo?
 
-— No  te  dé  pena  ese  cuidado,  respondió  D.  Quijote, porque  aunque  tuviera  no  comiera  otra  cosa  que  las yerbas  y  frutos  que  este  prado  y  estos  árboles  me dieren,  que  la  fineza  de  mi  negocio  está  en  no  comer y  en  hacer  otras  asperezas  equivalentes.  Á  esto  dijo Sancho:
+— No  te  dé  pena  ese  cuidado,  respondió  D.  Quijote, porque  aunque  tuviera  no  comiera  otra  cosa  que  las yerbas  y  frutos  que  este  prado  y  estos  árboles  me dieren,  que  la  fineza  de  mi  negocio  está  en  no  comer y  en  hacer  otras  asperezas  equivalentes.  Á  esto  dijo
+Sancho:
 
 — ¿Sabe  vuestra  merced  lo  qué  temo?  que  no  tengo de  acertar  á  volver*  á  este  lugar  donde  ahora  le  dejo, según  está  escondido.
 
@@ -3431,7 +3568,8 @@ dó  mucho,  y  que  mirase  por  él  como  por  su  propia persona,  se  puso 
 
 — Digo,  señor,  que  vuestra  merced  ha  dicho  muy bien  que  para  qne  pueda  afirmar  sin  cargo  de  conciencia que  le  he  visto  hacer  locuras,  será  bien  que  vea  siquiera una,  aunque  bien  grande  la  he  visto  en  la  quedada de  vuestra  merced.
 
-—  ¿No  te  lo  decía  yo?  dijo  Don  Quijote.  Espérate, Sancho,  que  en  un  credo  las  haré:  y  luego  sin  más  ni más  dio  dos  zapatetas  en  el  aire,  y  dos  tumbos  la  cabeza abajo  y  los  pies  en  alto.  Volvió  Sancho  la  rienda  á Rocinante,  y  se  dio  por  contento  y  satisfecho  de  que podía  jurar  que  su  amo  quedaba  loco.  Y  así  le  dejaremos ir  su  camino  hasta  la  vuelta,  que  fué  breve.
+—  ¿No  te  lo  decía  yo?  dijo  Don  Quijote.  Espérate,
+Sancho,  que  en  un  credo  las  haré:  y  luego  sin  más  ni más  dio  dos  zapatetas  en  el  aire,  y  dos  tumbos  la  cabeza abajo  y  los  pies  en  alto.  Volvió  Sancho  la  rienda  á Rocinante,  y  se  dio  por  contento  y  satisfecho  de  que podía  jurar  que  su  amo  quedaba  loco.  Y  así  le  dejaremos ir  su  camino  hasta  la  vuelta,  que  fué  breve.
 
 PARTE    I. — CAl'nL\LO    XXII.  251
 
@@ -3439,7 +3577,8 @@ CAPITULO  XXII
 
 Donde  se  prosiguen  las  finezas  que  hizo  D.  Quijote en  Sierra  Morena.
 
-Y  volviendo  á  contar  lo  que  hizo  el  do  la  Triste  Figura después  que  se  vio  solo,  dice  la  historia,  que  así como  Don  Quijote  acabó  de  dar  las  tumbas  ó  vueltas, y  que  vio  que  Sancho  se  había  ido  sin  querer  aguardar á  ver  más  sandeces,  se  subió  sobre  una  punta  de  un alta  peña,  y  allí  tornó  á  pensar  lo  que  otras  muchas veces  había  pensado,  sin  haberse  jamás  resuelto  en  ello, y  era  que  cuál  sería  mejor  y  le  estaría  más  á  cuento, imitar  á  Roldan  en  las  locuras  desaforadas  que  hizo,  ó á  Amadís  en  las  melancólicas^  y  hablando  entre  sí  mismo decía:  Si  Roldan  fué  tan  buen  caballero  y  tan  valiente como  todos  dicen,  qué  maravilla,  pues  al  ñn  era encantado,  y  no  le  podía  matar  nadie,  sino  era  metiéndole un  alfiler  de  á  blanca  '  por  la  planta  del  pie,  y  él traía  siempre  los  zapatos  con  siete  suelas  de  hierro: '  aunque  no  le  valieron  tretas  con  Bernardo  del  Carpió, que  se  las  entendió ,  y  le  ahogó  entre  los  brazos  en Roncesvalles.  Pero  dejando  en  él  lo  do  la  valentía  á una  parte,  vengamos  á  lo  de  perder  el  juicio,  que  es cierto  que  le  perdió  por  las  señales  que  halló  en  la  fontana -,  y  por  las  nuevas  que  le  dio  el  pastor  de  que  su
+Y  volviendo  á  contar  lo  que  hizo  el  do  la  Triste  Figura después  que  se  vio  solo,  dice  la  historia,  que  así como  Don  Quijote  acabó  de  dar  las  tumbas  ó  vueltas, y  que  vio  que  Sancho  se  había  ido  sin  querer  aguardar á  ver  más  sandeces,  se  subió  sobre  una  punta  de  un alta  peña,  y  allí  tornó  á  pensar  lo  que  otras  muchas veces  había  pensado,  sin  haberse  jamás  resuelto  en  ello, y  era  que  cuál  sería  mejor  y  le  estaría  más  á  cuento, imitar  á  Roldan  en  las  locuras  desaforadas  que  hizo,  ó á  Amadís  en  las  melancólicas^  y  hablando  entre  sí  mismo decía:  Si  Roldan  fué  tan  buen  caballero  y  tan  valiente como  todos  dicen,  qué  maravilla,  pues  al  ñn  era encantado,  y  no  le  podía  matar  nadie,  sino  era  metiéndole un  alfiler  de  á  blanca  '  por  la  planta  del  pie,  y  él traía  siempre  los  zapatos  con  siete  suelas  de  hierro: '  aunque  no  le  valieron  tretas  con  Bernardo  del  Carpió, que  se  las  entendió ,  y  le  ahogó  entre  los  brazos  en
+Roncesvalles.  Pero  dejando  en  él  lo  do  la  valentía  á una  parte,  vengamos  á  lo  de  perder  el  juicio,  que  es cierto  que  le  perdió  por  las  señales  que  halló  en  la  fontana -,  y  por  las  nuevas  que  le  dio  el  pastor  de  que  su
 
 1  Alfiler  gordo,  de  á  cuarto;  blanca  era  una  moneda  que  val;:i medio  maravedí.
 
@@ -3447,7 +3586,8 @@ Y  volviendo  á  contar  lo  que  hizo  el  do  la  Triste  Figura después  qu
 
 '¿Ó'¿  DON   QUJJOTE   Dl£  LA  MAKCUA
 
-(lama  le  había  cometido  desaguisado;  pero  yo,  ¿cómo puedo  imitarte  en  las  locuras,  si  no  le  imito  en  la  ocasión de  ellas?  Por  otra  parte  veo  que  Amadís  de  Gaula, sin  perder  el  juicio  y  sin  hacer  locuras,  alcanzó  tanta fama  como  el  que  más;  se  retiró  á  la  Peña  Pobre  en compañía  de  un  ermitaño,  y  allí  se  hartó  de  llorar  hasta que  el  cielo  le  acorrió  en  medio  de  su  mayor  cuita  y necesidad.  Y  si  esto  es  verdad,  como  lo  es,  ¿para  qué quiero  yo  dar  pesadumbre  á  estos  árboles,  que  no  me han  hecho  mal  alguno,  ni  para  qué  tengo  de  enturbiar el  agua  clara  de  estos  arroyos,  los  cuales  me  han  de dar  de  beber  cuando  tenga  gana?  Viva  la  memoria  de Amadís,  y  sea  imitado  de  Don  Quijote  de  la  Mancha en  todo  lo  que  pudiere:  del  cual  se  dirá  lo  que  del  otro se  dijo,  que  si  no  acabó  gi-andes  cosas  murió  por  ím>ometerlas.  Ea,  pues,  manos  á  la  obra,  venid  á  mi  memoria, cosas  de  Amadís,  y  enseñadme  por  donde  tengo  de comenzar  á  imitaros.  Mas  ya  sé  que  lo  más  que  él  hizo fué  rezar,  y  encomendarse  á  Dios;  pero  ¿de  qué  haré rosario?  que  no  le  tengo.  En  esto  le  vino  al  pensamiento cómo  le  haría,  y  fué  unas  agallas  grandes  de  un  alcornoque, que  ensartó,  de  que  hizo  un  diez,  y  esto  le sirvió  de  rosario  el  tiempo  que  allí  estuvo,  donde  rezó un  millar  de  avemarias.  Y  lo  que  le  fatigaba  mucho  era, no  hallar  por  allí  otro  ermitaño  que  le  confesase  y  con quien  consolarse;  y  así  se  entretenía  paseándose  por  el pradecillo,  escribiendo  y  grabando  por  las  cortezas  de los  árboles  y  por  la  menuda  arena  muchos  versos,  todos acomodados  á  su  tristeza.
+(lama  le  había  cometido  desaguisado;  pero  yo,  ¿cómo puedo  imitarte  en  las  locuras,  si  no  le  imito  en  la  ocasión de  ellas?  Por  otra  parte  veo  que  Amadís  de  Gaula, sin  perder  el  juicio  y  sin  hacer  locuras,  alcanzó  tanta fama  como  el  que  más;  se  retiró  á  la  Peña  Pobre  en compañía  de  un  ermitaño,  y  allí  se  hartó  de  llorar  hasta que  el  cielo  le  acorrió  en  medio  de  su  mayor  cuita  y necesidad.  Y  si  esto  es  verdad,  como  lo  es,  ¿para  qué quiero  yo  dar  pesadumbre  á  estos  árboles,  que  no  me han  hecho  mal  alguno,  ni  para  qué  tengo  de  enturbiar el  agua  clara  de  estos  arroyos,  los  cuales  me  han  de dar  de  beber  cuando  tenga  gana?  Viva  la  memoria  de
+Amadís,  y  sea  imitado  de  Don  Quijote  de  la  Mancha en  todo  lo  que  pudiere:  del  cual  se  dirá  lo  que  del  otro se  dijo,  que  si  no  acabó  gi-andes  cosas  murió  por  ím>ometerlas.  Ea,  pues,  manos  á  la  obra,  venid  á  mi  memoria, cosas  de  Amadís,  y  enseñadme  por  donde  tengo  de comenzar  á  imitaros.  Mas  ya  sé  que  lo  más  que  él  hizo fué  rezar,  y  encomendarse  á  Dios;  pero  ¿de  qué  haré rosario?  que  no  le  tengo.  En  esto  le  vino  al  pensamiento cómo  le  haría,  y  fué  unas  agallas  grandes  de  un  alcornoque, que  ensartó,  de  que  hizo  un  diez,  y  esto  le sirvió  de  rosario  el  tiempo  que  allí  estuvo,  donde  rezó un  millar  de  avemarias.  Y  lo  que  le  fatigaba  mucho  era, no  hallar  por  allí  otro  ermitaño  que  le  confesase  y  con quien  consolarse;  y  así  se  entretenía  paseándose  por  el pradecillo,  escribiendo  y  grabando  por  las  cortezas  de los  árboles  y  por  la  menuda  arena  muchos  versos,  todos acomodados  á  su  tristeza.
 
 En  esto  y  en  suspirar,  y  en  llamar  á  los  faunos  y  silvanos '  de  aquellos  bosques,  á  las  ninfas  de  los  ríos,  á
 
@@ -3455,7 +3595,8 @@ I     l)i\  iniílades  rústicas,  de  inferior  orden  entre  otras  de  la  g
 
 PARTE   I. —  CAPITULO   XXII.  253
 
-la  dolorosa  y  htimeda  Eco  ',  que  le  respondiesen,  consolasen y  escuchasen,  se  entretenía  en  buscar  algunas yerbas  con  que  sustentarse  en  tanto  que  Sancho  volvía; que  si,  como  tardó  dos  días,  tardara  dos  semanas,  el Caballero  de  la  Triste  Figura  quedara  tan  desfigurado, que  nadie  lo  conociera.  Y  será  bien  dejarle  envuelto entre  sus  suspiros  y  versos,  por  contar  lo  que  le  avino á  Sancho  Panza  en  su  mandadería;  y  fué  que  en  saliendo al  camino  real,  se  puso  en  busca  del  Toboso,  y  otro día  llegó  á  la  venta  donde  le  había  sucedido  la  desgracia de  la  manta;  y  no  la  hubo  bien  visto,  cuando  le pareció  que  otra  vez  andaba  en  los  aires,  y  no  quiso entrar  dentro,  aunque  llegó  á  hora  que  lo  pudiera  y debiera  hacer  j»or  ser  la  del  comer,  y  llevar  en  deseo  de gustar  algo  caliente,  que  había  grandes  días  que  todo era  íiambre.
+la  dolorosa  y  htimeda  Eco  ',  que  le  respondiesen,  consolasen y  escuchasen,  se  entretenía  en  buscar  algunas yerbas  con  que  sustentarse  en  tanto  que  Sancho  volvía; que  si,  como  tardó  dos  días,  tardara  dos  semanas,  el
+Caballero  de  la  Triste  Figura  quedara  tan  desfigurado, que  nadie  lo  conociera.  Y  será  bien  dejarle  envuelto entre  sus  suspiros  y  versos,  por  contar  lo  que  le  avino á  Sancho  Panza  en  su  mandadería;  y  fué  que  en  saliendo al  camino  real,  se  puso  en  busca  del  Toboso,  y  otro día  llegó  á  la  venta  donde  le  había  sucedido  la  desgracia de  la  manta;  y  no  la  hubo  bien  visto,  cuando  le pareció  que  otra  vez  andaba  en  los  aires,  y  no  quiso entrar  dentro,  aunque  llegó  á  hora  que  lo  pudiera  y debiera  hacer  j»or  ser  la  del  comer,  y  llevar  en  deseo  de gustar  algo  caliente,  que  había  grandes  días  que  todo era  íiambre.
 
 Esta  necesidad  le  forzó  á  que  llegase  junto  á  la  venta, todavía  dudoso  si  entraría  ó  no,  y  estando  en  esto,  salieron de  la  venta  dos  personas,  que  luego  le  conocieron, y  dijo  el  uno  al  otro:
 
@@ -3469,7 +3610,8 @@ tilidad.  Los  faunos  presidían  á  los  campos  y  heredades  y  los  silvan
 
 254  I>ON  QUIJOTE   DE  LA  MANCHA
 
-los  libros;  los  cuales,  así  como  acabaron  de  conocer  á Sancho  Panza  y  á  Rocinante,  deseosos  de  saber  de  Don Quij<>te,  se  fueron  á  él,  y  el  Cura  le  llamó  por  nombre, diciéndole:
+los  libros;  los  cuales,  así  como  acabaron  de  conocer  á Sancho  Panza  y  á  Rocinante,  deseosos  de  saber  de  Don
+Quij<>te,  se  fueron  á  él,  y  el  Cura  le  llamó  por  nombre, diciéndole:
 
 — Amigo  Sancho  Panza,  ¿adonde  queda  vuestro  amo?
 Conociólos  luego  Sancho  Panza,  y  determinó  de  encubrir el  lugar  y  suerte  dónde  y  cómo  su  amo  quedaba ocupado  en  cierta  parte  y  en  cierta  cosa  que  le  era  de mucha  importancia,  la  cual  él  no  podía  descubrir  por los  ojos  que  en  la  cara  tenía.
@@ -3480,13 +3622,16 @@ Conociólos  luego  Sancho  Panza,  y  determinó  de  encubrir el  lugar  y  su
 
 Y  luego  de  corrida  sin  parar  les  contó  de  la  suerte que  quedaba,  las  primeras  aventuras  que  le  habían  con él  sucedido,  y  cómo  llevaba  la  carta  á  la  señora  Dulcinea del  Toboso,  que  era  la  hija  de  Lorenzo  Corchuelo.
 
-Quedaron  admirados  los  dos  de  lo  que  Sancho  Panza les  contaba;  y  aunque  ya  sabían  la  locura  de  D.  Quijote, y  el  género  de  ella,  siempre  que  la  oían  se  admiraban de  nuevo.  Pidiéronle  á  Sancho  Panza  que  les  enseñase la  carta  que  llevaba  á  la  señora  Dulcinea  del Toboso.  Él  dijo  que  iba  escrita  en  un  libro  de  memoria,
+Quedaron  admirados  los  dos  de  lo  que  Sancho  Panza les  contaba;  y  aunque  ya  sabían  la  locura  de  D.  Quijote, y  el  género  de  ella,  siempre  que  la  oían  se  admiraban de  nuevo.  Pidiéronle  á  Sancho  Panza  que  les  enseñase la  carta  que  llevaba  á  la  señora  Dulcinea  del
+Toboso.  Él  dijo  que  iba  escrita  en  un  libro  de  memoria,
 
 1  Expresión  proverbial  que  envuelve  amenaza  de  averiguación y  litigio  mayor.  Morena  parece  ser  abreviatura  de  marimure-(jia  que  significa  riña  o  pendencia.
 
 PARTE   I. — CAPITULO   XXII.  255
 
-y  que  era  orden  de  su  señor  que  la  hiciese  trasladar  en papel  en  el  primer  lugar  que  llegase:  á  lo  cual  dijo  el Cura  que  se  la  mostrase,  que  él  la  trasladaría  de  muy buena  letra.  Metió  la  mano  en  el  seno  Sancho  Panza "buscando  el  librillo,  pero  no  le  halló,  ni  lo  podía  hallar si  le  buscara  hasta  ahora,  porque  se  había  quedado Don  Quijote  con  él,  y  no  se  le  había  dado,  ni  á  él  se  le acordó  de  pedírsele.  Cuando  Sancho  vio  que  no  hallaba el  libro,  fuésele  parando  mortal  el  rostro,  y  tornándose á  tentar  t(3do  el  cuerpo  muy  apriesa,  tornó  á  echar  de ver  que  no  le  hallaba,  y  sin  más  ni  más  se  echó  entrambos puños  á  las  barbas,  y  se  arrancó  la  mitad  de ellas,  y  luego  apriesa  y  sin  cesar  se  dio  media  docena de  puñadas  en  el  rostro  y  en  las  narices,  que  se  las bañó  todas  en  sangre.  Visto  lo  cual  por  el  Cura  y  el Barbero,  le  dijeron  que  qué  le  había  sucedido,  que  tan mal  se  paraba.
+y  que  era  orden  de  su  señor  que  la  hiciese  trasladar  en papel  en  el  primer  lugar  que  llegase:  á  lo  cual  dijo  el Cura  que  se  la  mostrase,  que  él  la  trasladaría  de  muy buena  letra.  Metió  la  mano  en  el  seno  Sancho  Panza
+"buscando  el  librillo,  pero  no  le  halló,  ni  lo  podía  hallar si  le  buscara  hasta  ahora,  porque  se  había  quedado
+Don  Quijote  con  él,  y  no  se  le  había  dado,  ni  á  él  se  le acordó  de  pedírsele.  Cuando  Sancho  vio  que  no  hallaba el  libro,  fuésele  parando  mortal  el  rostro,  y  tornándose á  tentar  t(3do  el  cuerpo  muy  apriesa,  tornó  á  echar  de ver  que  no  le  hallaba,  y  sin  más  ni  más  se  echó  entrambos puños  á  las  barbas,  y  se  arrancó  la  mitad  de ellas,  y  luego  apriesa  y  sin  cesar  se  dio  media  docena de  puñadas  en  el  rostro  y  en  las  narices,  que  se  las bañó  todas  en  sangre.  Visto  lo  cual  por  el  Cura  y  el Barbero,  le  dijeron  que  qué  le  había  sucedido,  que  tan mal  se  paraba.
 
 — ¿Qué  me  ha  de  suceder,  respondió  Sancho,  sino  el haber  perdido  de  una  mano  á  otra,  en  un  instante,  tres pollinos,  que  cada  uno  era  como  un  castillo?
 
@@ -3544,7 +3689,9 @@ emperador,  como  es  uso  y  costumbre  de  los  caballeros andantes?
 — Vos  lo  decís  como  discreto,  dijo  el  Cura,  y  lo  haréis como  buen  cristiano^  mas  lo  que  ahora  se  ha  de hacer,  es  dar  orden  cómo  sacar  á  vuestro  amo  de  aquella invítil  penitencia  que  decís  que  queda  haciendo;  y para  pensar  el  modo  que  hemos  de  tener,  y  para  comer, que  ya  es  hora,  será  bien  nos  entremos  en  esta  venta.
 Sancho  dijo  que  entrasen  ellos,  que  él  esperaría  allí fuera,  y  que  después  les  diría  la  causa  porque  no  entraba ni  le  convenía  entrar  en  ella;  mas  que  les  rogaba  que le  sacasen  allí  algo  de  comer,  que  fuese  cosa  caliente,  y asimismo  cebada  para  Rocinante.  Ellos  se  entraron  y  le dejaron,  y  de  allí  á  poco  el  Barbero  le  sacó  de  comer.
 
-Después,  habiendo  bien  pensado  éntrelos  dos  el  modo que  tendrían  para  conseguir  lo  que  deseaban,  dio  el Cura  en  un  pensamiento  muy  acomodado  al  gusto  de Don  Quijote,  y  para  lo  que  ellos  querían;  y  fué  que  dijo al  Barbero  que  lo  que  había  pensado  era  que  se  vistiera en  hábito  de  doncella  andante,  y  que  él  procuraría  ponerse lo  mejor  que  pudiese  como  escudero;  y  que  así irían  adonde  Don  Quijote  estaba,  fingiendo  ser  ella  una doncella  afligida  y  menesterosa,  y  le  pediría  un  don.
+Después,  habiendo  bien  pensado  éntrelos  dos  el  modo que  tendrían  para  conseguir  lo  que  deseaban,  dio  el
+Cura  en  un  pensamiento  muy  acomodado  al  gusto  de
+Don  Quijote,  y  para  lo  que  ellos  querían;  y  fué  que  dijo al  Barbero  que  lo  que  había  pensado  era  que  se  vistiera en  hábito  de  doncella  andante,  y  que  él  procuraría  ponerse lo  mejor  que  pudiese  como  escudero;  y  que  así irían  adonde  Don  Quijote  estaba,  fingiendo  ser  ella  una doncella  afligida  y  menesterosa,  y  le  pediría  un  don.
 
 PARTE   I. — GAPITULO    XXI I.  259
 
@@ -3559,7 +3706,9 @@ CAPITULO  XXIII
 
 De  cómo  salieron  con  su  intención  el  Cura  y  el  barbero y  del  gracioso  artificio  y  orden  que  se  tuvo en  sacar  á  nuestro  caballero  de  la  asperísima  penitencia en  que  se  había  puesto.
 
-No  le  pareció  mal  al  Barbero  la  invención  del  Cura, sino  tan  bien  que  luego  la  pusieron  por  obra.  Pidiéronle á  la  ventera  unas  sayas  y  unas  tocas.  El  barbero  hizo una  gran  barba  de  una  cola  rucia  ó  roja  de  buey,  donde el  ventero  tenía  colgado  el  peine.  Preguntóles  la  ventera que  para  qué  le  pedían  aquellas  cosas.  El  Cura le  contó  en  breves  razones  la  locura  de  Don  Quijote,  y cómo  convenía  aquel  disfraz  para  sacarle  de  la  montaña donde  á  la  sazón  estaba.  Cayeron  luego  el  ventero  y la  ventera  en  que  el  loco  era  su  huésped  el  del  bálsamo y  el  amo  del  manteado  escudero,  y  contaron  al  Cura  todo lo  que  con  él  les  había  pasado,  sin  callar  lo  que  tanto callaba  Sancho.  Despidiéronse  de  todos  y  yendo  á Sancho  se  pusieron  con  él  en  camino  hacia  la  Sierra Morena.
+No  le  pareció  mal  al  Barbero  la  invención  del  Cura, sino  tan  bien  que  luego  la  pusieron  por  obra.  Pidiéronle á  la  ventera  unas  sayas  y  unas  tocas.  El  barbero  hizo una  gran  barba  de  una  cola  rucia  ó  roja  de  buey,  donde el  ventero  tenía  colgado  el  peine.  Preguntóles  la  ventera que  para  qué  le  pedían  aquellas  cosas.  El  Cura le  contó  en  breves  razones  la  locura  de  Don  Quijote,  y cómo  convenía  aquel  disfraz  para  sacarle  de  la  montaña donde  á  la  sazón  estaba.  Cayeron  luego  el  ventero  y la  ventera  en  que  el  loco  era  su  huésped  el  del  bálsamo y  el  amo  del  manteado  escudero,  y  contaron  al  Cura  todo lo  que  con  él  les  había  pasado,  sin  callar  lo  que  tanto callaba  Sancho.  Despidiéronse  de  todos  y  yendo  á
+Sancho  se  pusieron  con  él  en  camino  hacia  la  Sierra
+Morena.
 
 El  Cura  fué  informando  al  Barbero  el  modo  que  había de  tener,  y  las  palabras  que  había  de  decir  á  Don Quijote  para  moverle  y  forzarle  á  que  con  él  se  viniese, y  dejase  la  querencia  del  lugar  que  había  escogido  para su  vana  penitencia.  El  Barbero  respondió,  que  sin  que le  diese  lición,  ello  pondría  bien  en  su  punto.  No  quiso vestirse  por  entonces  hasta  que  estuviesen  junto  de donde  Don  Quijote  estaba,  y  así  dobló  sus  vestidos.
 
@@ -3607,13 +3756,16 @@ Pero  una  cosa  quiero  suplicar  á  vuestra  merced  entre otras,  señor  Li
 
 — Llámase,  respondió  el  Cura,  la  princesa  Micomicoua;  porque,  llamándose  su  reino  Micomicón,  claro  está que  ella  se  ha  de  llamar  así.
 
-— No  hay  duda  en  eso,  respondió  Sancho,  que  yo  he visto  á  muchos  tomar  el  apellido  y  alcurnia  del  lugar donde  nacieron,  llamándose  Pedro  de  Alcalá,  Juan  de Ubeda  y  Diego  de  Valladolid,  y  esto  mismo  se  debe de  usar  allá  en  Guinea,  tomar  las  reinas  los  nombres  de sus  reinos.
+— No  hay  duda  en  eso,  respondió  Sancho,  que  yo  he visto  á  muchos  tomar  el  apellido  y  alcurnia  del  lugar donde  nacieron,  llamándose  Pedro  de  Alcalá,  Juan  de
+Ubeda  y  Diego  de  Valladolid,  y  esto  mismo  se  debe de  usar  allá  en  Guinea,  tomar  las  reinas  los  nombres  de sus  reinos.
 
 PAETE  I.— K3APITULO  XXIIl.  265
 
 — Así  debe  de  ser,  dijo  el  Cura,  y  en  lo  del  casarse vuestro  amo,  yo  haré  en  ello  todos  mis  poderíos:  con  lo que  quedó  tan  contento  Sancho,  cuanto  el  Cura  admirado de  su  simplicidad,  y  de  ver  cuan  encajados  tenía en  la  fantasía  los  mismos  disparates  que  su  amo,  pues sin  alguna  duda  se  daba  á  entender  que  había  de  venir á  ser  emperador.
 
-Ya  en  esto  se  había  puesto  Dorotea  sobre  la  muía  del Cura,  y  el  Barbero  se  había  acomodado  al  rostro  la  barba de  la  cola  de  buey,  y  dijeron  á  Sancho  que  los  guiase adonde  Don  Quijote  estaba;  al  cual  advirtieron  que no  dijese  que  conocía  al  Licenciado  ni  al  Barbero;  porque en  no  conocerlos  consistía  todo  el  toque  de  venir á  ser  emperador  su  amo,  puesto  que  ni  el  Cura  ni Cárdenlo  (que  conocía  también  á  Don  Quijote),  quisieron ir  con  ellos,  porque  no  era  menester  por  entonces su  presencia,  y  así  los  dejaron  ir  adelante,  y  ellos  los fueron  siguiendo  á  pie  poco  á  poco.
+Ya  en  esto  se  había  puesto  Dorotea  sobre  la  muía  del
+Cura,  y  el  Barbero  se  había  acomodado  al  rostro  la  barba de  la  cola  de  buey,  y  dijeron  á  Sancho  que  los  guiase adonde  Don  Quijote  estaba;  al  cual  advirtieron  que no  dijese  que  conocía  al  Licenciado  ni  al  Barbero;  porque en  no  conocerlos  consistía  todo  el  toque  de  venir á  ser  emperador  su  amo,  puesto  que  ni  el  Cura  ni
+Cárdenlo  (que  conocía  también  á  Don  Quijote),  quisieron ir  con  ellos,  porque  no  era  menester  por  entonces su  presencia,  y  así  los  dejaron  ir  adelante,  y  ellos  los fueron  siguiendo  á  pie  poco  á  poco.
 
 No  dejó  de  avisar  el  Cura  lo  que  había  de  hacer  Dorotea: á  lo  que  ella  dijo  que  descuidasen,  que  todo  se haría  sin  faltar  punto  como  lo  pedían  y  pintaban  los libros  de  caballerías.
 
@@ -3627,7 +3779,8 @@ naba  por  levantarla,  ella  sin  levantarse  le  habló  en  esta guisa  ' :
 
 — De  aquí  no  me  levantaré,  oh  valeroso  y  esforzado caballero,  hasta  que  la  vuestra  bondad  y  cortesía  me otorgue  un  don,  el  cual  redundará  en  honra  y  prez  de vuestra  persona,  y  en  pro  de  la  más  desconsolada  y agraviada  doncella  que  el  sol  ha  visto:  y  si  es  que  el valor  de  vuestro  fuerte  brazo  corresponde  á  la  voz  de vuestra  inmortal  fama,  obligado  estáis  á  favorecer  á  la sin  venttira  que  de  tan  lueñes  tierras  viene  al  olor  de vuestro  famoso  nombre,  buscándoos  para  remedio  de sus  desdichas.
 
-— No  08  responderé  palabra,  gran  señora,  respondió Don  Quijote,  ni  oiré  más  cosa  de  vuestra  facienda,  fasta que  08  levantéis  de  tierra.
+— No  08  responderé  palabra,  gran  señora,  respondió
+Don  Quijote,  ni  oiré  más  cosa  de  vuestra  facienda,  fasta que  08  levantéis  de  tierra.
 
 — No  me  levantaré,  señor,  respondió  la  afligida  doncella, si  primero  por  la  vuesti-a  cortesía  no  me  es  otorgado el  don  que  pido.
 
@@ -3655,7 +3808,9 @@ La  menesterosa  doncella  pugnó  con  mucha  porfía por  besarle  las  manos:
 
 268  DON    QUIJOTE   DE    LA   MANCHA
 
-ya  el  don  estaba  concedido,  y  con  la  diligencia  que  ^ Don  Quijote  se  alistaba  para  ir  á  cumplirle,  se  levantó y  tomó  de  la  otra  mano  á  su  señora,  y  entre  los  dos  la subieron  en  la  muía.  Luego  subió  Don  Qui,iote  sobre Rocinante,  y  el  Barbero  se  acomodó  en  su  cabalgadura, quedándose  Sancho  á  pie,  donde  de  nuevo  se  le  renovó la  pc'rdida  del  rucio  cou  la  falta  que  entonces  le  hacía; mas  todo  lo  llevaba  con  gusto,  por  parecerle  que  ya  su señor  estaba  puesto  en  camino  y  muy  á  pique  de  ser emperador,  ó  por  lo  menos  rey  de  Micomicón.  Sólo  le daba  pesadumbre  el  pensar  que  aquel  reino  era  en  tierra de  negros,  y  (jue  la  gente  que  por  sus  vasallos  le diesen,  habían  de  ser  todos  negros;  á  lo  cual  halló  luego en  su  imaginación  un  buen  remedio,  y  díjose  á  sí mismo:  ¿Qxié  se  me  dá  á  mí  que  mis  vasallos  senn  negros? ¿Habrá  más  que  cargar  con  ellos  y  traerlos  á España,  donde  los  podré  vender,  y  adonde  me  los  pagarán de  contado,  de  cuyo  dinero  podré  comprar  algún titulo  ó  algún  oficio  con  que  vivir  descansado  todos  los días  de  mi  vida?  No  sino  dormios,  y  no  tengáis  ingenio ni  habilidad  para  disponer  de  las  cosas,  y  para  vender tres,  seis  ó  diez  mil  vasallos  en  dácame  esas  pajas  ':  por Dios  que  los  he  de  volar  chico  con  grande,  ó  como  pudiere, y  que  por  negros  que  sean  los  he  volver  blancos ó  amarillos  •'.  Con  esto  anda.ba  tan  solícito  y  tan  contento, que  se  le  olvidaba  la  pesadumbre  de  caminar  á  pie.
+ya  el  don  estaba  concedido,  y  con  la  diligencia  que  ^ Don  Quijote  se  alistaba  para  ir  á  cumplirle,  se  levantó y  tomó  de  la  otra  mano  á  su  señora,  y  entre  los  dos  la subieron  en  la  muía.  Luego  subió  Don  Qui,iote  sobre
+Rocinante,  y  el  Barbero  se  acomodó  en  su  cabalgadura, quedándose  Sancho  á  pie,  donde  de  nuevo  se  le  renovó la  pc'rdida  del  rucio  cou  la  falta  que  entonces  le  hacía; mas  todo  lo  llevaba  con  gusto,  por  parecerle  que  ya  su señor  estaba  puesto  en  camino  y  muy  á  pique  de  ser emperador,  ó  por  lo  menos  rey  de  Micomicón.  Sólo  le daba  pesadumbre  el  pensar  que  aquel  reino  era  en  tierra de  negros,  y  (jue  la  gente  que  por  sus  vasallos  le diesen,  habían  de  ser  todos  negros;  á  lo  cual  halló  luego en  su  imaginación  un  buen  remedio,  y  díjose  á  sí mismo:  ¿Qxié  se  me  dá  á  mí  que  mis  vasallos  senn  negros? ¿Habrá  más  que  cargar  con  ellos  y  traerlos  á
+España,  donde  los  podré  vender,  y  adonde  me  los  pagarán de  contado,  de  cuyo  dinero  podré  comprar  algún titulo  ó  algún  oficio  con  que  vivir  descansado  todos  los días  de  mi  vida?  No  sino  dormios,  y  no  tengáis  ingenio ni  habilidad  para  disponer  de  las  cosas,  y  para  vender tres,  seis  ó  diez  mil  vasallos  en  dácame  esas  pajas  ':  por Dios  que  los  he  de  volar  chico  con  grande,  ó  como  pudiere, y  que  por  negros  que  sean  los  he  volver  blancos ó  amarillos  •'.  Con  esto  anda.ba  tan  solícito  y  tan  contento, que  se  le  olvidaba  la  pesadumbre  de  caminar  á  pie.
 
 1  Y  la  dilifícncia  con  quo  ele.
 
@@ -3665,7 +3820,8 @@ ya  el  don  estaba  concedido,  y  con  la  diligencia  que  ^ Don  Quijote  se
 
 PAKTE  I. — CAPITULO    XXHI.  269
 
-Todo  esto  miraban  desde  unas  breñas  Cárdenlo  y  el Cura,  y  no  sabían  qué  hacerse  para  juntarse  con  ellosj pero  el  Cura,  que  era  gran  tracista,  imaginó  luego  lo que  harían  para  conseguir  lo  que  deseaban,  y  fué,  que con  unas  tijeras,  que  traía  en  un  estuche,  quitó  con mucha  presteza  la  barba  á  Cárdenlo,  y  vistióle  un  capotillo pardo  que  el  traía,  y  dióle  un  herreruelo  '  negro y  él  se  quedó  en  calzas  y  en  jubón  ',  y  quedó  tan  otro de  lo  que  antes  parecía  Cárdenlo,  que  él  mismo  no  se conociera  aunque  á  un  espejo  se  mirara.
+Todo  esto  miraban  desde  unas  breñas  Cárdenlo  y  el
+Cura,  y  no  sabían  qué  hacerse  para  juntarse  con  ellosj pero  el  Cura,  que  era  gran  tracista,  imaginó  luego  lo que  harían  para  conseguir  lo  que  deseaban,  y  fué,  que con  unas  tijeras,  que  traía  en  un  estuche,  quitó  con mucha  presteza  la  barba  á  Cárdenlo,  y  vistióle  un  capotillo pardo  que  el  traía,  y  dióle  un  herreruelo  '  negro y  él  se  quedó  en  calzas  y  en  jubón  ',  y  quedó  tan  otro de  lo  que  antes  parecía  Cárdenlo,  que  él  mismo  no  se conociera  aunque  á  un  espejo  se  mirara.
 
 Hecho  esto,  puesto  ya  que  los  otros  habían  pasado adelante  en  tanto  que  ellos  se  difrazaron,  con  facilidad salieron  al  camino  real  antes  que  ellos,  porque  las malezas  y  malos  pasos  de  aquellos  lugares  no  concedían que  anduviesen  tanto  los  de  á  caballo  como  los  de á  pie.  En  efecto,  ellos  se  pusieron  en  el  llano  á  la  salida de  la  Sierra;  y  así  como  salió  de  ella  Don  Quijote  y sus  camaradas,  el  Cuva  se  le  puso  á  mirar  muy  despacio dando  señales  de  que  le  iba  reconociendo,  y  al  cabo  de haberle  una  buena  pieza  estado  mirando,  se  fué  á  él abiertos  los  brazos  y  diciendo  á  voces:
 
@@ -3741,7 +3897,9 @@ Tomo  L  S
 
 der  la  vida;  y  así  dejando  esto  para  su  tiempo,  ruego  al señor  Licenciado  me  diga,  qué  es  la  causa  que  le  ha traído  por  estas  partes  tan  solo,  tan  sin  criados,  tan  á la  ligera,  que  me  pone  espanto.
 
-— Á  eso  yo  responderé  con  brevedad,  respondió  el Cura,  porque  sabrá  vuestra  merced,  señor  Don  Quijote, que  yo  y  Maese  Nicolás,  nuestro  amigo  y  nuestro  barbero, íbamos  á  Sevilla  á  cobrar  ciertos  dineros  que  un pariente  mío,  que  há  muchos  años  que  pasó  á  Indias, me  había  enviado,  y  no  tan  pocos  que  no  pasen  de  sesenta mil  pesos  ensayados,  que  es  otro  que  tal;  y  pasando ayer  por  estos  lugares,  nos  salieron  al  encuentro cuatro  salteadores,  y  nos  quitaron  hasta  las  barbas  y de  modo  nos  las  quitaron,  que  le  convino  al  Barbero ponérselas  postizas,  y  aun  á  este  mancebo  que  aquí  va, señalando  á  Cárdenlo,  le  pusieron  como  de  nuevo.  Y  es lo  bueno  que  es  pública  fama  por  todos  estos  contornos, que  los  que  nos  saltearon  son  de  unos  galeotes,  que  dicen que  los  libertó  casi  en  este  mismo  sitio  un  hombre tan  valiente,  que  á  pesar  del  comisario  y  de  las  guardas los  soltó  á  todos;  y  sin  duda  alguna  él  debía  de estar  fuera  de  juicio,  ó  debe  de  ser  tan  grande  bellaco como  ellos,  ó  algún  hombre  sin  alma  y  sin  conciencia, pues  quiso  soltar  al  lobo  entre  las  ovejas,  á  la  raposa entre  las  gallinas,  al  oso  entre  la  miel:  quiso  defraudar la  justicia,  ir  contra  su  rey  y  señor  natural,  pues  fué contra  sus  justos  mandamientos:  quiso,  digo,  quitar  á las  galeras  sus  pies,  poner  en  alboroto  la  Santa  Hermandad, que  había  muchos  años  que  reposaba:  quiso finalmente  hacer  un  hecho  por  donde  se  pierda  su  alma y  no  se  gane  su  cuerpo.  Habíales  contado  Sancho  al Cura  y  al  Barbero  la  aventura  de  los  galeotes,  que  acabó BU  amo  con  tanta  gloria  suya,  y  por  esto  cargaba  la
+— Á  eso  yo  responderé  con  brevedad,  respondió  el
+Cura,  porque  sabrá  vuestra  merced,  señor  Don  Quijote, que  yo  y  Maese  Nicolás,  nuestro  amigo  y  nuestro  barbero, íbamos  á  Sevilla  á  cobrar  ciertos  dineros  que  un pariente  mío,  que  há  muchos  años  que  pasó  á  Indias, me  había  enviado,  y  no  tan  pocos  que  no  pasen  de  sesenta mil  pesos  ensayados,  que  es  otro  que  tal;  y  pasando ayer  por  estos  lugares,  nos  salieron  al  encuentro cuatro  salteadores,  y  nos  quitaron  hasta  las  barbas  y de  modo  nos  las  quitaron,  que  le  convino  al  Barbero ponérselas  postizas,  y  aun  á  este  mancebo  que  aquí  va, señalando  á  Cárdenlo,  le  pusieron  como  de  nuevo.  Y  es lo  bueno  que  es  pública  fama  por  todos  estos  contornos, que  los  que  nos  saltearon  son  de  unos  galeotes,  que  dicen que  los  libertó  casi  en  este  mismo  sitio  un  hombre tan  valiente,  que  á  pesar  del  comisario  y  de  las  guardas los  soltó  á  todos;  y  sin  duda  alguna  él  debía  de estar  fuera  de  juicio,  ó  debe  de  ser  tan  grande  bellaco como  ellos,  ó  algún  hombre  sin  alma  y  sin  conciencia, pues  quiso  soltar  al  lobo  entre  las  ovejas,  á  la  raposa entre  las  gallinas,  al  oso  entre  la  miel:  quiso  defraudar la  justicia,  ir  contra  su  rey  y  señor  natural,  pues  fué contra  sus  justos  mandamientos:  quiso,  digo,  quitar  á las  galeras  sus  pies,  poner  en  alboroto  la  Santa  Hermandad, que  había  muchos  años  que  reposaba:  quiso finalmente  hacer  un  hecho  por  donde  se  pierda  su  alma y  no  se  gane  su  cuerpo.  Habíales  contado  Sancho  al
+Cura  y  al  Barbero  la  aventura  de  los  galeotes,  que  acabó BU  amo  con  tanta  gloria  suya,  y  por  esto  cargaba  la
 
 PAKTK  I. — CAPITULO  XXUI.  275
 
@@ -3759,7 +3917,8 @@ No  hubo  bien  acabado  el  Cura,  cuando  Sancho  dijo:
 
 — Majadero,  dijo  á  esta  sazón  Don  Quijote,  á  los  caballeros andantes  no  les  toca  ni  atañe  averiguar  si  los afligidos,  encadenados  y  opresos  que  encuentran  por  los caminos,  van  de  aquella  manera  ó  están  en  aquella angustia  por  sus  colpas  ó  por  sus  gracias;  sólo  les  toca ayudarles  como  á  menesterosos,  poniendo  los  ojos  en sus  penas  y  no  en  sus  bellaquerías.  Yo  topé  un  rosario y  sarta  de  gente  mohína  y  desdichada,  y  hice  con  ellos lo  que  mi  religión  me  pide,  y  lo  demás  allá  se  avenga: y  á  quien  mal  le  ha  parecido,  salvo  la  santa  dignidad del  señor  Licenciado  y  su  honrada  persona,  digo  que sabe  poco  de  achaque  de  caballería,  y  que  miente  y esto  le  haré  conocer  con  mi  espada,  donde  más  largamente se  contiene:  y  esto  dijo  afirmándose  en  los  estribos y  calándose  el  morrión,  poique  la  bacía  de  barbero que  á  su  cuenta  era  el  yelmo  de  Mambrino,  llevaba  colgada del  arzón  delantero  hasta  adobarla  del  mal  tratamiento que  la  hicieron  los  galeotes.
 
-Dorotea,  que  era  discreta  y  de  gran  donaire,  como (juien  ya  sabía  el  menguado  humor  de  Don  Quijote,  y
+Dorotea,  que  era  discreta  y  de  gran  donaire,  como
+(juien  ya  sabía  el  menguado  humor  de  Don  Quijote,  y
 
 l'AKTK   I. — CAllTULO   XXIV
 
@@ -3794,7 +3953,8 @@ PARTE   I. — CAPITULO  XXIV.  279
 
 8u  lugar  y  derechos,  siempre  mira  al  revés  como  si  fuese vizco,  y  esto  lo  hace  él  de  maligno,  y  por  poner miedo  y  espanto  á  los  que  mira),  digo  que  supo  que este  gigante,  en  sabiendo  mi  horfandad,  había  de  pasar con  gran  poderío  sobre  mi  reino,  y  me  lo  había  de quitar  todo  sin  dejarme  una  pequeña  aldea  donde  me recogiese;  pero  que  podía  excusar  toda  esta  ruina  y  desgracia si  yo  me  quisiese  casar  con  él:  mas  á  lo  que  él entendía,  jamás  pensaba  que  me  vendría  á  mí  en  voluntad de  hacer  tan  desigual  casamiento;  y  dijo  en  esto la  pura  verdad;  porque  jamás  me  ha  pasado  por  el pensamiento  casarme  con  aquel  gigante,  pero  ni  con otro  alguno  por  grande  y  desaforado  que  fuese.  Dijo también  mi  padre,  que  después  que  él  fuese  muerto,  y viese  yo  que  Pandafilando  comenzaba  á  pasar  sobre  mi reino,  que  no  aguardase  á  ponerme  en  defensa,  porque sería  destruirme,  sino  que  libremente  le  dejase  desembarazado el  reino,  si  quería  excusar  la  muerte  y  total destrucción  de  mis  buenos  y  leales  vasallos,  porque  no había  de  ser  posible  defenderme  de  la  fuerza  del  gigante; sino  que  luego  con  fjgunos  de  los  míos  me  pusiese en  camino  de  las  Españas,  donde  hallaría  el  remedio de  mis  males,  hallando  á  un  caballero  andante,  cuya fama  en  este  tiempo  se  extendería  por  todo  este  reino, el  cual  se  había  de  llamar,  si  mal  no  me  acuerdo,  don Azote  ó  don  Jigote.
 
-— Don  Quijote  diría,  señora,  dijo  á  esta  sazón  Sancho Panza,  ó  por  otro  nombre  el  Caballero  de  la  Triste  Figura.
+— Don  Quijote  diría,  señora,  dijo  á  esta  sazón  Sancho
+Panza,  ó  por  otro  nombre  el  Caballero  de  la  Triste  Figura.
 
 — Así  es  la  verdad,  dijo  Dorotea:  dijo  más,  que  había de  ser  alto  de  cuerpo,  seco  de  rostro,  y  que  en  el  lado derecho  debajo  del  hombro  izquierdo  ó  por  allí  junto, había  de  tener  un  lunar  pardo  con  ciertos  cabellos  á
 
@@ -3802,7 +3962,8 @@ PARTE   I. — CAPITULO  XXIV.  279
 
 luaiieni  da  cerdas.  En  oyendo  esto  Don  Quijote,  dijo  á su  üscudoro:
 
-— 'i.'on  aquí,  Sancho  hijo,  ayúdame  á  desnudar,  (jue (¡uicK)  ver  si  soy  el  caballero  que  aquel  sabio  rey  d«'j('> ]n-ji'c  tizado.
+— 'i.'on  aquí,  Sancho  hijo,  ayúdame  á  desnudar,  (jue
+(¡uicK)  ver  si  soy  el  caballero  que  aquel  sabio  rey  d«'j('> ]n-ji'c  tizado.
 
 — ¿Pues  para  qué  quiere  vuestra  merced  desnudarse? dijt>  Dorotea.
 
@@ -3824,10 +3985,12 @@ PARTE   I. CAPITULO   XXIV.  281
 
 — No  hay  que  proseguir,  respondió  Dorotea,  sino  que finalmente  mi  suerte  ha  sido  tan  buena  en  hallar  al  señor Don  Quijote,  que  ya  me  cuento  y  tengo  por  reina  y señora  de  todo  mi  reino,  pues  él  por  su  cortesía  y  magnificencia me  ha  prometido  el  don  de  irse  conmigo  donde quiera  que  yo  le  llevare,  que  no  será  á  otra  parte  que á  ponerle  delante  de  Pandafilando  de  la  Fosca  Vista, para  que  le  mate,  y  me  restituya  lo  que  tan  contra  razón me  tiene  usui'pado:  que  todo  esto  ha  de  suceder  á pedir  de  boca,  pues  así  lo  dejó  profetizado  Tinacrio  el Sabidor,  mi  buen  padre.  El  cual  también  dejó  dicho  y escrito  en  letras  caldeas  ó  griegas,  que  yo  no  las  sé leer,  que  si  este  caballero  de  la  profecía,  después  de haber  degollado  al  gigante,  quisiese  casarse  conmigo, que  yo  me  otorgase  luego  sin  réplica  alguna  por  su  legítima esposa,  y  le  diese  la  posesión  de  mi  reino  junto con  la  de  mi  persona.
 
-— ¿Qué  te  parece,  Sancho  amigo?  dijo  á  este  punto Don  Quijote,  ¿no  oyes  lo  que  pasa?  ¿No  te  lo  dije  yo?
+— ¿Qué  te  parece,  Sancho  amigo?  dijo  á  este  punto
+Don  Quijote,  ¿no  oyes  lo  que  pasa?  ¿No  te  lo  dije  yo?
 Mira  si  tenemos  ya  reino  que  mandar  y  reina  con  quien casar.
 
-— No  hay  duda,  dijo  Sancho;  y  diciendo  esto,  dio  dos zapatetas  en  el  aire  con  muesti-as  de  grandísimo  contento, y  luego  fué  á  tomar  las  riendas  de  la  muía  de Dorotea,  y  haciéndola  detener,  se  hincó  de  rodillas  ante ella,  suplicándole  le  diese  las  manos  para  besárselas en  señal  que  la  recibía  por  su  reina  y  señora.  ¿Quién  no había  de  reir  de  los  circunstantes  viendo  la  locura  del amo  y  la  simplicidad  del  criado?  En  efecto,  Dorotea, 86  las  dio,  y  le  prometió  de  hacerle  gran  señor  en  su reino,  cuando  el  cielo  le  hiciese  tanto  bien  que  se  lo  de-
+— No  hay  duda,  dijo  Sancho;  y  diciendo  esto,  dio  dos zapatetas  en  el  aire  con  muesti-as  de  grandísimo  contento, y  luego  fué  á  tomar  las  riendas  de  la  muía  de
+Dorotea,  y  haciéndola  detener,  se  hincó  de  rodillas  ante ella,  suplicándole  le  diese  las  manos  para  besárselas en  señal  que  la  recibía  por  su  reina  y  señora.  ¿Quién  no había  de  reir  de  los  circunstantes  viendo  la  locura  del amo  y  la  simplicidad  del  criado?  En  efecto,  Dorotea, 86  las  dio,  y  le  prometió  de  hacerle  gran  señor  en  su reino,  cuando  el  cielo  le  hiciese  tanto  bien  que  se  lo  de-
 
 282  nON  QUIJOTE   DE   LA   MANCHA
 
@@ -3844,7 +4007,8 @@ PARTE   I. — CAPITULO  XXIV.  288
 
 que  líltiniamente  su  amo  dijo  acerca  de  no  querer  casarse, que  con  grande  enojo  alzando  la  voz  dijo:
 
-— Voto  vá,  que  no  tiene  vuestra  merced,  señor  Don Quijote,  cabal  iuicio:  pues  cómo,  ¿es  posible  que  pone vuestra  merced  en  duda  el  casarse  con  tan  alta  princesa como  aquesta?  ¿Piensa  que  le  ha  de  ofrecer  la  fortuna tras  cada  cantillo  semejante  ventura  como  la  que ahora  se  le  ofrece?  ¿Es  por  dicha  más  gentil  mi  señora Dulcinea?  No  por  cierto,  ni  aun  con  la  mitad,  y  aun estoy  por  decir  que  no  llega  á  su  zapato  de  la  que  está delante.  Así  noramala  alcanzaré  yo  el  condado  que espero,  si  vuestra  merced  se  anda  á  pedir  cotufas  en  el golfo  ',  cásese,  cásese  luego,  y  tome  ese  reino  que  se le  viene  á  las  manos  de  bobis  bobis  -',  y  en  siendo  rey hágame  marqués  ó  adelantado,  y  no  digo  más.
+— Voto  vá,  que  no  tiene  vuestra  merced,  señor  Don
+Quijote,  cabal  iuicio:  pues  cómo,  ¿es  posible  que  pone vuestra  merced  en  duda  el  casarse  con  tan  alta  princesa como  aquesta?  ¿Piensa  que  le  ha  de  ofrecer  la  fortuna tras  cada  cantillo  semejante  ventura  como  la  que ahora  se  le  ofrece?  ¿Es  por  dicha  más  gentil  mi  señora Dulcinea?  No  por  cierto,  ni  aun  con  la  mitad,  y  aun estoy  por  decir  que  no  llega  á  su  zapato  de  la  que  está delante.  Así  noramala  alcanzaré  yo  el  condado  que espero,  si  vuestra  merced  se  anda  á  pedir  cotufas  en  el golfo  ',  cásese,  cásese  luego,  y  tome  ese  reino  que  se le  viene  á  las  manos  de  bobis  bobis  -',  y  en  siendo  rey hágame  marqués  ó  adelantado,  y  no  digo  más.
 
 Don  Quijote,  que  tales  cosas  oyó  decir  no  lo  pudo  sufrir, y  alzando  el  lanzón,  sin  hablarle  palabra  á  Sancho y  sin  decirle  esta  boca  es  mía,  le  dio  tales  dos  palos, que  dio  con  él  en  tiera;  y  si  no  ftiera  porque  Dorotea  le dio  á  voces  que  no  le  diera  más,  sin  duda  le  quitara  allí la  vida.
 
@@ -3868,7 +4032,8 @@ u^a<l«'<'.ido,  (juc  ()8  v(''Í8  levauüulodcl  polvo  «le  l:i  tierra á 
 
 — No  haya  más,  dijo  Doroteaj  corred,  Sancho,  y  besad la  mano  á  vuestro  señor,  y  pedidle  perdón,  y  de  aquí  adelante andad  más  atento  en  vuestras  palabras,  y  tened confianza  en  Dios,  que  no  os  ha  de  faltar  un  estado  donde viváis  como  un  príncipe.  Fué  Sancho  cabizbajo,  y  pidió la  mano  á  su  señor,  y  él  se  la  dio  con  reposado  continente, y  después  que  se  la  hubo  besado,  le  echó  la  bendición.
 
-Mientras  esto  pasaba,  vieron  venir  por  el  camino  dónde ellos  iban  aun  hombre,  caballero  sobre  un  jumento, y  cuando  llegó  cerca  les  pareció  que  era  jitano;  pero Sancho  Panza,  que  do  quiera  que  vía  asnos  se  le  iban los  ojos  y  el  alma,  apenas  hubo  visto  al  hombre,  cuando conoció  que  era  Ginés  de  Pasamonte,  y  por  el  hilo del  jitano  sacó  el  ovillo  de  su  asno,  como  era  la  verdad, pues  era  el  Rucio  sobre  que  Pasamonte  veníaj  el  cual por  no  ser  conocido,  y  por  vender  el  asno,  se  había puesto  en  traje  de  jitano,  cuya  lengua  y  otras  muchas sabía  muy  bien  hablar  como  si  fueran  natui'ales  suyas.
+Mientras  esto  pasaba,  vieron  venir  por  el  camino  dónde ellos  iban  aun  hombre,  caballero  sobre  un  jumento, y  cuando  llegó  cerca  les  pareció  que  era  jitano;  pero
+Sancho  Panza,  que  do  quiera  que  vía  asnos  se  le  iban los  ojos  y  el  alma,  apenas  hubo  visto  al  hombre,  cuando conoció  que  era  Ginés  de  Pasamonte,  y  por  el  hilo del  jitano  sacó  el  ovillo  de  su  asno,  como  era  la  verdad, pues  era  el  Rucio  sobre  que  Pasamonte  veníaj  el  cual por  no  ser  conocido,  y  por  vender  el  asno,  se  había puesto  en  traje  de  jitano,  cuya  lengua  y  otras  muchas sabía  muy  bien  hablar  como  si  fueran  natui'ales  suyas.
 
 Viole  Sancho  y  conocióle,  y  apenas  le  hubo  visto  y conocido,  cuando  á  grandes  voces  le  dijo:
 
@@ -3902,7 +4067,8 @@ PARTE  I. — CAPITULO  XXIV.  287
 
 dijo  que  en  todos  los  días  de  su  vida,  aunque  había  leído muchas  cartas  no  había  visto  ni  leído  tan  linda  carta como  aquella.
 
-— ¿Y  tiénesla  todavía  en  la  memoria,  Sancho?  dijo Don  Quijote.
+— ¿Y  tiénesla  todavía  en  la  memoria,  Sancho?  dijo
+Don  Quijote.
 
 —No,  señor,  respondió  Sancho,  porque  después  que la  dije,  como  vi  que  no  había  de  ser  de  más  provecho, di  en  olvidarla:  si  algo  se  me  acuerda,  es  aquello  del Sobajada,  digo  del  Soberana  señora,  y  lo  último:  Vuestro hasta  la  muerte,  El  Caballero  de  la  Triste  Figura.
 
@@ -3910,7 +4076,8 @@ dijo  que  en  todos  los  días  de  su  vida,  aunque  había  leído muchas  
 
 CAPITULO  XXV
 
-De  los  sabrosos  razonamientos  que  pasaron  entre Don  Q,uijote  y  Sancho  Panza  su  escudero,  con  otros sucesos.
+De  los  sabrosos  razonamientos  que  pasaron  entre
+Don  Q,uijote  y  Sancho  Panza  su  escudero,  con  otros sucesos.
 
 — Todo  eso  no  me  descontenta,  prosigue  adelante, dijo  Don  Quijote.  Llegaste:  y  ¿qué  hacía  aquella  reina? Á  buen  seguro  que  la  hallaste  ensartando  perlas,  ó  bordando alguna  empresa  con  oro  de  canutillo  '  para  este su  cautivo  caballero.
 
@@ -3928,7 +4095,8 @@ l'ARTE  I. — CAPITULO  XXV.  289
 
 — ElJa  no  me  preguntó  nada,  dijo  Sancho;  mas  jo  le dije  de  la  manera  que  vuestra  merced  por  su  servicio quedaba  haciendo  penitencia  metido  entre  sierras  como si  fuera  salvaje,  durmiendo  en  el  suelo,  sin  comer  pan á  manteles,  y  sin  peinarse  la  barba,  llorando  y  maldiciendo su  fortuna.
 
-— En  decir  que  maldecía  mi  fortuna  dijiste  mal,  dijo Don  Quijote,  porque  antes  la  bendigo  y  bendiciré  todos los  días  de  mi  vida,  por  haberme  hecho  digno  de tan  alta  señora  como  Dulcinea  del  Toboso.
+— En  decir  que  maldecía  mi  fortuna  dijiste  mal,  dijo
+Don  Quijote,  porque  antes  la  bendigo  y  bendiciré  todos los  días  de  mi  vida,  por  haberme  hecho  digno  de tan  alta  señora  como  Dulcinea  del  Toboso.
 
 — Tan  alta  es,  respondió  Sancho,  que  á  buena  fe  que me  lleva  á  mí  más  de  un  coto.
 
@@ -4039,7 +4207,8 @@ mejor  que  otro  alguno,  que  sosegase  el  pecho  hasta  la vuelta  de  su  r
 
 — ¿Pues  qué  parte  os  alcanza  á  vos?  preguntó  Andrés.
 
-— Esta  parte  de  queso  y  pan  que  os  doy,  respondió Sancho,  que  Dios  sabe  si  me  ha  de  hacer  falta  ó  no; porque  os  hago  saber,  amigo,  que  los  escuderos  de  los caballeros  andantes  estamos  sujetos  á  mucha  hambre  y á  mala  ventura,  y  aun  á  otras  cosas  que  se  sienten mejor  que  se  dicen.
+— Esta  parte  de  queso  y  pan  que  os  doy,  respondió
+Sancho,  que  Dios  sabe  si  me  ha  de  hacer  falta  ó  no; porque  os  hago  saber,  amigo,  que  los  escuderos  de  los caballeros  andantes  estamos  sujetos  á  mucha  hambre  y á  mala  ventura,  y  aun  á  otras  cosas  que  se  sienten mejor  que  se  dicen.
 
 Andrés  asió  de  su  pan  y  queso,  y  viendo  que  nadie le  daba  otra  cosa,  abajó  su  cabeza,  y  tomó  el  camino en  las  manos  como  suele  decirse.  Bien  es  verdad  que al  partirse  dijo  á  Don  Quijote:
 
@@ -4073,15 +4242,18 @@ No  se  la  quería  dar  el  Barbero,  aunque  ella  más  tiraba, hasta  que  
 
 yendo;  y  que  si  pregimtase  por  el  escudero  de  la  princesa, le  dirían  que  ella  le  había  enviado  adelante  á  dar aviso  á  los  de  su  reino,  como  ella  iba  y  llevaba  consigo el  libertador  de  todos.
 
-Con  esto  dio  de  buena  gana  la  cola  á  la  ventera  el Barbero,  y  asimismo  le  volvieron  todos  los  adherentes que  había  prestado  para  la  libertad  de  Don  Quijote.
+Con  esto  dio  de  buena  gana  la  cola  á  la  ventera  el
+Barbero,  y  asimismo  le  volvieron  todos  los  adherentes que  había  prestado  para  la  libertad  de  Don  Quijote.
 
 Hizo  el  Cura  que  les  aderezasen  de  comer  de  lo  que en  la  venta  hubiese,  y  el  huésped,  con  esperanza  de mejor  paga,  con  diligencia  les  aderezó  una  razonable comida.
 
 Y  á  todo  esto  dormía  Don  Quijote,  y  fueron  de  parecer de  no  despertarle,  porque  más  provecho  le  haría por  entonces  el  dormir  que  el  comer.
 
-Trataron  sobre  comida  de  la  extraña  locura  de Don  Quijote  y  del  modo  que  le  habían  hallado.
+Trataron  sobre  comida  de  la  extraña  locura  de
+Don  Quijote  y  del  modo  que  le  habían  hallado.
 
-La  huéspeda  les  contó  lo  que  con  él  y  con  el  arriero les  había  acontecido,  mirando  si  acaso  estaba  allí Sancho:  como  no  le  viese,  contó  todo  lo  de  su  manteamiento, de  que  no  poco  gusto  recibieron.
+La  huéspeda  les  contó  lo  que  con  él  y  con  el  arriero les  había  acontecido,  mirando  si  acaso  estaba  allí
+Sancho:  como  no  le  viese,  contó  todo  lo  de  su  manteamiento, de  que  no  poco  gusto  recibieron.
 
 Y  como  el  Cura  dijese  que  los  libros  de  caballerías que  Don  Quijote  había  leído,  le  habían  vuelto  el  juicio, dijo  el  ventero:
 
@@ -4095,7 +4267,9 @@ de  mí  sé  decir  que  cuando  oigo  decir  aquellos  furibundos y  terribles
 
 — Ahora  bien,  dijo  el  Cura,  traedme,  señor  huésped, aquellos  libros,  que  los  quiero  ver.
 
-— Que  me  place,  respondió  él:  y  enta-ando  en  su aposento,  sacó  de  él  una  maletilla  vieja  cerrada  con una  cadenilla,  y  abriéndola,  halló  en  ella  tres  libros grandes  y  unos  papeles  de  muy  buena  letra,  escritos de  mano.  El  primer  libro  qne  abrió  vio  que  era  Don Cirongilio  de  Tracia,  y  el  otro  Félixmarte  de  Hircania,  y  el  otro  la  Historia  del  Ch-an  Capitán  Gonzalo Hernández  de  Córdoba  con  la  vida  de  Diego  García de  Paredes.  Así  como  el  Cura  leyó  los  dos  títulos  primeros, volvió  el  rostro  al  Barbero  y  dijo:
+— Que  me  place,  respondió  él:  y  enta-ando  en  su aposento,  sacó  de  él  una  maletilla  vieja  cerrada  con una  cadenilla,  y  abriéndola,  halló  en  ella  tres  libros grandes  y  unos  papeles  de  muy  buena  letra,  escritos de  mano.  El  primer  libro  qne  abrió  vio  que  era  Don
+Cirongilio  de  Tracia,  y  el  otro  Félixmarte  de  Hircania,  y  el  otro  la  Historia  del  Ch-an  Capitán  Gonzalo
+Hernández  de  Córdoba  con  la  vida  de  Diego  García de  Paredes.  Así  como  el  Cura  leyó  los  dos  títulos  primeros, volvió  el  rostro  al  Barbero  y  dijo:
 
 Falta  nos  hacen  aquí  ahora  el  ama  de  mi  amigo  y su  sobrina.
 
@@ -4111,9 +4285,12 @@ Falta  nos  hacen  aquí  ahora  el  ama  de  mi  amigo  y su  sobrina.
 
 3U2  UON   QUIJOTE   DE   LA   MANCHA
 
-quemar,  sea  ese  del  Gran  Capitán  y  de  ese  Diego García,  que  antes  dejaré  quemar  un  hijo  que  dejar quemar  ninguno  de  esotros.
+quemar,  sea  ese  del  Gran  Capitán  y  de  ese  Diego
+García,  que  antes  dejaré  quemar  un  hijo  que  dejar quemar  ninguno  de  esotros.
 
-— Hermano  mío,  dijo  el  Cura,  estos  dos  libros  son mentirosos,  j  están  llenos  de  disparates  y  devaneos; y  este  del  Gran  Capitán  es  historia  verdadera,  y  tiene los  hechos  de  Gonzalo  Hernández  de  Córdoba,  el cual  por  por  sus  muchas  y  grandes  hazañas  mereció ser  llamado  de  todo  el  mundo  el  Gran  Capitán,  renombre fiímoso  y  claro,  y  de  él  solo  merecido:  y  este Diego  García  de  Paredes  fué  un  principal  caballero, natural  de  la  ciudad  de  Trujillo,  en  Extremadura, valentísimo  soldado,  y  de  tantas  fuerzas  naturales, que  detenía  con  un  dedo  una  rueda  de  molino  en  la mitad  de  su  furia,  y  puesto  con  un  montante  en  la entrada  de  un  puente,  detuvo  á  todo  un  innumerable ejército  que  no  pasase  por  ella,  y  hizo  otras  tales cosas,  que  si  como  él  las  cuenta  y  las  escribe  él  de sí  mismo  con  la  modestia  de  caballero  y  de  colonista propio,  las  escribiera  otro  libre  y  desapasionado, pusieran  en  olvido  las  de  los  Héctores,  Aquiles  y Roldanes.
+— Hermano  mío,  dijo  el  Cura,  estos  dos  libros  son mentirosos,  j  están  llenos  de  disparates  y  devaneos; y  este  del  Gran  Capitán  es  historia  verdadera,  y  tiene los  hechos  de  Gonzalo  Hernández  de  Córdoba,  el cual  por  por  sus  muchas  y  grandes  hazañas  mereció ser  llamado  de  todo  el  mundo  el  Gran  Capitán,  renombre fiímoso  y  claro,  y  de  él  solo  merecido:  y  este
+Diego  García  de  Paredes  fué  un  principal  caballero, natural  de  la  ciudad  de  Trujillo,  en  Extremadura, valentísimo  soldado,  y  de  tantas  fuerzas  naturales, que  detenía  con  un  dedo  una  rueda  de  molino  en  la mitad  de  su  furia,  y  puesto  con  un  montante  en  la entrada  de  un  puente,  detuvo  á  todo  un  innumerable ejército  que  no  pasase  por  ella,  y  hizo  otras  tales cosas,  que  si  como  él  las  cuenta  y  las  escribe  él  de sí  mismo  con  la  modestia  de  caballero  y  de  colonista propio,  las  escribiera  otro  libre  y  desapasionado, pusieran  en  olvido  las  de  los  Héctores,  Aquiles  y
+Roldanes.
 
 — ¡Tomaos  con  mi  padre!  dijo  el  dicho  ventero: ¡mirad  de  que  se  espanta!  de  detener  una  rueda  de molino.  Ahora  había  vuestra  merced  de  leer  lo  que hizo  Félixmarte  de  Hircania,  que  de  un  revés  solo partió  cinco  gigantes  por  la  cintura,  como  si  fueran hechos  de  habas  como  los  frailecicos  que  hacen  los niños;  y  otra  vez  arremetió  con  un  grandísimo  y  poderosísimo ejército  donde  iban  más  de  un  millón  y seiscientos  mil  soldados,  todos  armados  desde  el  pié hasta  la  cabeza,  y  los  desbarató  á  todos,  como  si  fueran manadas  de  ovejas.  ¿Pues  qué  me  dirán  del  bue-
 
@@ -4146,7 +4323,8 @@ creed,  señor  ventero,  lo  que  os   he   dicho,   y   tomad
 
 PARTE   I. CAPITULO   XXVI.  305
 
-vuestros  libros,  y  allá  os  avenid  con  sus  verdades  ó mentiras,  v  buen  provecho  os  hagan,  y  quiera  Dios que  no  cojeéis  del  pie  que  cojea  vuestro  huésped Don  Quijote.
+vuestros  libros,  y  allá  os  avenid  con  sus  verdades  ó mentiras,  v  buen  provecho  os  hagan,  y  quiera  Dios que  no  cojeéis  del  pie  que  cojea  vuestro  huésped
+Don  Quijote.
 
 —Eso  no,  respondió  el  ventero,  que  no  seré  yo  tan loco  que  me  haga  caballero  andante,  que  bien  veo que  ahora  no  se  usa  lo  que  se  usaba  en  aquel  tiempo, cuando  se  dice  que  andaban  por  el  mundo  estos famosos  caballeros.
 
@@ -4158,15 +4336,18 @@ TOMü  I.
 
 CAPITULO  XXVII
 
-Q,ue  trata  de  la  brava  y  descomunal  batalla  que  Don Quijote  tuvo  con  unos  cueros  de  vino  tinto.
+Q,ue  trata  de  la  brava  y  descomunal  batalla  que  Don
+Quijote  tuvo  con  unos  cueros  de  vino  tinto.
 
 No  hacía  mucho  que  habían  terminado  esta  plática, cuando  del  camaranchón  donde  reposaba  Don  Quijote salió  Sancho  Panza  todo  alborotado  diciendo  á  voces:
 
 — Acudid,  señores,  presto,  y  socorred  á  mi  señor,  que anda  envuelto  en  la  más  reñida  y  trabada  batalla  que mis  ojos  han  visto;  que  ha  dado  una  cuchillada  al  gigante enemigo  de  la  señora  princesa  Micoinicona,  que le  hatajado  la  cabeza  cercén  á  cercén,  como  si  fuera  un nabo.
 
-— ¿Qué  dices,  hermano?  dijo  el  Cura.  ¿Estáis  en  vos, Sancho?  ¿Cómo  puede  ser  eso  que  decís,  estando  el  gigante dos  mil  leguas  de  aquí?
+— ¿Qué  dices,  hermano?  dijo  el  Cura.  ¿Estáis  en  vos,
+Sancho?  ¿Cómo  puede  ser  eso  que  decís,  estando  el  gigante dos  mil  leguas  de  aquí?
 
-En  esto  oyeron  un  gran  ruido  en  el  aposento,  y  que Don  Quijote  decía  á  voces:
+En  esto  oyeron  un  gran  ruido  en  el  aposento,  y  que
+Don  Quijote  decía  á  voces:
 
 — Tente,  ladrón  malandrín,  follón  ',  que  aquí  te  tengo y  no  te  ha  de  valer  tu  cimitarra  -.  Y  parecía  que  da-
 
@@ -4259,7 +4440,8 @@ eso  no  es  tanta,  que   no   coma  aunque  sea  un  poco
 
 '1-t  í'Vti    t^VUOTE    DE   LA    MANCHA
 
-máa  tarde  de  lo  que  se  usa,  aunque  sea  de  las  sobras de  los  ricos ,  que  es  la  mayor  miseria  del  estudiante esto  que  entre  ellos  llaman  andar  á  la  sopa,  y  no  les falta  algún  ajeno  brasero  ó  chimenea,  que  si  no  calienta, á  lo  menos  entibie  su  frío,  y  en  ün  la  noche duermen  muy  bien  debajo  de  cubierta.  No  quiero  lle-¿jar  á  otras  menudencias ,  conviene  á  saber ,  de  la falta  de  camisas  y  no  sobra  de  zapatos,  la  raridad  y poco  pelo  del  vestido,  ni  aquel  ahitarse  con  tanto g"U8to,  cuando  la  buena  suerte  les  depara  algún  banquete. Por  este  camino  que  he  pintado,  áspero  y  diticultoso  ,  tropezando  aíjuí ,  cayendo  allí ,  levantándose acullá ,  tornando  á  caer  acá,  llegan  al  grado  que desean  .  el  cual  alcanzado,  á  muchos  hemos  visto  que habiendo  pasado  por  estas  sirtes  y  por  estas  Sellas  y Caribdis  ',  como  llevados  en  vuelo  de  la  favorable fortuna,  digo  que  los  hemos  visto  mandar  y  gobernar el  mundo  desde  una  silla,  trocada,  su  hambre  en  hartura, su  frío  en  refrigerio ,  su  desnudez  en  galas ,  y 8u  dormir  en  una  estera  en  reposar  en  holandas  y damascos,  premio  justamente  merecido  de  su  virtud, pero  contrapuestos  a'  comparados  sus  trabajos  con  los del  milite  guerrero,  se  (juedan  muy  ati'ás  en  todo, como  ahora  diré.
+máa  tarde  de  lo  que  se  usa,  aunque  sea  de  las  sobras de  los  ricos ,  que  es  la  mayor  miseria  del  estudiante esto  que  entre  ellos  llaman  andar  á  la  sopa,  y  no  les falta  algún  ajeno  brasero  ó  chimenea,  que  si  no  calienta, á  lo  menos  entibie  su  frío,  y  en  ün  la  noche duermen  muy  bien  debajo  de  cubierta.  No  quiero  lle-¿jar  á  otras  menudencias ,  conviene  á  saber ,  de  la falta  de  camisas  y  no  sobra  de  zapatos,  la  raridad  y poco  pelo  del  vestido,  ni  aquel  ahitarse  con  tanto g"U8to,  cuando  la  buena  suerte  les  depara  algún  banquete. Por  este  camino  que  he  pintado,  áspero  y  diticultoso  ,  tropezando  aíjuí ,  cayendo  allí ,  levantándose acullá ,  tornando  á  caer  acá,  llegan  al  grado  que desean  .  el  cual  alcanzado,  á  muchos  hemos  visto  que habiendo  pasado  por  estas  sirtes  y  por  estas  Sellas  y
+Caribdis  ',  como  llevados  en  vuelo  de  la  favorable fortuna,  digo  que  los  hemos  visto  mandar  y  gobernar el  mundo  desde  una  silla,  trocada,  su  hambre  en  hartura, su  frío  en  refrigerio ,  su  desnudez  en  galas ,  y 8u  dormir  en  una  estera  en  reposar  en  holandas  y damascos,  premio  justamente  merecido  de  su  virtud, pero  contrapuestos  a'  comparados  sus  trabajos  con  los del  milite  guerrero,  se  (juedan  muy  ati'ás  en  todo, como  ahora  diré.
 
 1  El  nombrp  sír/ex  era  pomún  á  dos  grandes  bancos  de  arena y  á  los  dos  golfos  en  que  están  situados  en  las  costas  de  África en  el  mar  Mediterráneo,  el  uno  llamado  por  los  antiguos  Syrtis major,  golfo  de  Sidra  entre  Leptis  y  drene,  el  otro  St/rlis  minor, golfo  de  Gahes  entre  los  promontorios  Aspis  y  el  de  Cartago.  Como estos  bancos  cambian  de  lugar  y  no  siempre  tenían  igual profundidad,  eran  tenidos  como  unos  escollos  muy  peligrosos  y muchas  naves  naufragaban  en  ellos,  por  cu\a  razón  se  dio  el nombre  de  nirtex  a  todos  los  puntos  de  navegación  peligrosa.
 
@@ -4357,7 +4539,8 @@ La  princesa  se  la  dio  de  buen  talante,  y  él  luego, embrazando  su  da
 
 Esto  pasaba  en  la  puerta  de  la  venta,  y  en  ella  andaban las  puñadas  y  mojicones  muy  en  su  punto,  todo en  daño  del  ventero  y  en  rabia  de  la  asturiana,  la  ventera y  su  hija,  que  se  desesperaban  de  ver  la  cobardía de  Don  Quijote,  y  de  lo  mal  que  lo  pasaba  su  marido, señor  y  padre.
 
-Pusiéronse  por  fin  en  paz  los  huéspedes  con  el  ventero, pues  por  persuasión  y  buenas  razones  de  D.  Quijote, más  que  por  amenazas,  le  pagaron  todo  lo  que  él  quiso; mas  el  demonio,  que  no  duerme,  ordenó  que  en  aquel mismo  punto  entrase  en  la  venta  el  barbero  á  quien Don  Quijote  qiaitó  el  yelmo  de  Mambrino,  y  Sancho
+Pusiéronse  por  fin  en  paz  los  huéspedes  con  el  ventero, pues  por  persuasión  y  buenas  razones  de  D.  Quijote, más  que  por  amenazas,  le  pagaron  todo  lo  que  él  quiso; mas  el  demonio,  que  no  duerme,  ordenó  que  en  aquel mismo  punto  entrase  en  la  venta  el  barbero  á  quien
+Don  Quijote  qiaitó  el  yelmo  de  Mambrino,  y  Sancho
 
 FARTE   I. —  CAPITULO  XXVIII.  323
 
@@ -4367,7 +4550,8 @@ Panza  los  aparejos  del  asno  que  trocó  con  los  del  suyo; el  cual  bar
 
 —  Aquí  del  rey  y  de  la  justicia  ',  que  sobre  cobrar  mi hacienda,  me  quiere  matar  este  ladrón  salteador  de caminos.
 
-— Mentís,  respondió  Sancho,  que  yo  no  soy  salteador de  caminos,  que  en  buena  guerra  ganó  mi  señor  Don Quijote  estos  despojos.  Ya  estaba  Don  Quijote  delante con  mucho  contento  de  ver  cuan  bien  se  defendía  y ofendía  su  escudero,  y  túvole  desde  allí  adelante  por hombre  de  pro,  y  propuso  en  su  corazón  de  armarle caballero  en  la  primera  ocasión  que  se  le  ofreciese,  por parecerle  que  sería  en  él  bien  empleada  la  Orden  de caballería.
+— Mentís,  respondió  Sancho,  que  yo  no  soy  salteador de  caminos,  que  en  buena  guerra  ganó  mi  señor  Don
+Quijote  estos  despojos.  Ya  estaba  Don  Quijote  delante con  mucho  contento  de  ver  cuan  bien  se  defendía  y ofendía  su  escudero,  y  túvole  desde  allí  adelante  por hombre  de  pro,  y  propuso  en  su  corazón  de  armarle caballero  en  la  primera  ocasión  que  se  le  ofreciese,  por parecerle  que  sería  en  él  bien  empleada  la  Orden  de caballería.
 
 Entre  otras  cosas  que  el  barbero  decía  en  el  discurso de  la  pendencia,  vino  á  decir:
 
@@ -4399,7 +4583,8 @@ M^  DON    QUI.ÍOTE   DE    LA    -MANCHA
 
 CAPITULO  XXIX
 
-Donde  se  acaba  de  averiguar  la  duda  del  yelmo  de Mambrino  y  de  la  albarda  y  otras  aventuras  sucedidas con  toda  verdad.
+Donde  se  acaba  de  averiguar  la  duda  del  yelmo  de
+Mambrino  y  de  la  albarda  y  otras  aventuras  sucedidas con  toda  verdad.
 
 — ¿Qué  les  parece  á  vuestras  mercedes,  señores,  dijo el  barbero,  de  lo  que  afirman  estos  gentileshombres, pues  aun  porfían  que  esta  no  es  bacía,  sino  yelmo?
 
@@ -4463,8 +4648,10 @@ No  menos  causaban  risa  las  necedades  que  decía  el barbero,  que  los  d
 
 ;;;■>(.;  don  <jui.joti<;  de  i.a  mancha
 
-— Mentís  como  bellaco  villano,  respondió  Don  Quijote, y  alzando  el  lanzón,  que  nunca  le  dejaba  de  las  manos, le  iba  á  de8car<rar  tal  golpe  sobre  la  cabeza,  que  á no  desviarse  el  cuadrillero,  le  dejara  allí  tendido.  El lanzón  se  hizo  pedazos  en  el  suelo,  los  demás  cuadrilleros que  vieron  tratar  mal  á  su  compañero,  alzaron  la voz  pidiendo  favor  á  la  Santa  Hermandad.  El  ventero, (¡ue  era  de  la  cuadrilla,  entró  al  punto  por  su  varilla y  por  su  espada,  y  se  puso  al  lado  de  sus  compañeros.
-El  barbero,  viendo  la  casa  revuelta,  tornó  á  asir  de  su albarda,  y  lo  mismo  liizo  Sanclio.  Don  Quijote  puso  mano á  su  espada  y  arremetió  á  los  cuadrilleros.  El  barbero aporreaba  á  Sancho,  Sancho  molía  al  barbero, otro  tenía  debajo  de  sus  pies  á  un  cuadrillero  midiéndole el  cuerpo  con  ellos  muy  á  su  sabor^  el  ventero  tornó á  reforzar  la  voz,  pidiendo  favor  á  la  Santa  Hermandad; de  modo  que  toda  la  venta  era  llanto,  vocesj  gritos,  confusiones, temores,  sobresaltos,  desgracias,  cuchilladas, mojicones,  palos,  coces  y  efusión  de  sangre;  y  en  la mitad  de  este  caos,  máquina  y  laberinto  de  cosas,  se le  representó  en  la  memoria  á  Don  Quijote  que  se A'eía  metido  de  hoz  y  de  coz  '  en  la  discordia  del  campo de  Agramante,  y  así  dijo  con  voz  que  atronaba  la venta:
+— Mentís  como  bellaco  villano,  respondió  Don  Quijote, y  alzando  el  lanzón,  que  nunca  le  dejaba  de  las  manos, le  iba  á  de8car<rar  tal  golpe  sobre  la  cabeza,  que  á no  desviarse  el  cuadrillero,  le  dejara  allí  tendido.  El lanzón  se  hizo  pedazos  en  el  suelo,  los  demás  cuadrilleros que  vieron  tratar  mal  á  su  compañero,  alzaron  la voz  pidiendo  favor  á  la  Santa  Hermandad.  El  ventero,
+(¡ue  era  de  la  cuadrilla,  entró  al  punto  por  su  varilla y  por  su  espada,  y  se  puso  al  lado  de  sus  compañeros.
+El  barbero,  viendo  la  casa  revuelta,  tornó  á  asir  de  su albarda,  y  lo  mismo  liizo  Sanclio.  Don  Quijote  puso  mano á  su  espada  y  arremetió  á  los  cuadrilleros.  El  barbero aporreaba  á  Sancho,  Sancho  molía  al  barbero, otro  tenía  debajo  de  sus  pies  á  un  cuadrillero  midiéndole el  cuerpo  con  ellos  muy  á  su  sabor^  el  ventero  tornó á  reforzar  la  voz,  pidiendo  favor  á  la  Santa  Hermandad; de  modo  que  toda  la  venta  era  llanto,  vocesj  gritos,  confusiones, temores,  sobresaltos,  desgracias,  cuchilladas, mojicones,  palos,  coces  y  efusión  de  sangre;  y  en  la mitad  de  este  caos,  máquina  y  laberinto  de  cosas,  se le  representó  en  la  memoria  á  Don  Quijote  que  se
+A'eía  metido  de  hoz  y  de  coz  '  en  la  discordia  del  campo de  Agramante,  y  así  dijo  con  voz  que  atronaba  la venta:
 
 — Ténganse  todos,  todos  envainen;  todos  se  sosieguen: óiganme  todos,  si  todos  qiiieren  quedar  con  vida. Á  cuya  gi-an  voz  todos  se  pararon,  y  él  prosiguió  diciendo: ¿No  os  dije  yo,  señores,  que  este  castillo  era  encan-
 
@@ -4480,7 +4667,8 @@ I    Es  decir,  la  frase,  que  es  como  ahora  se  dice.
 
 '¿'ó'¿  DON    QUIJOTE    DE  LA   MANCHA
 
-cando  del  seno  un  pergamino,  topó  con  el  que  buscaba, y  poniéndose  á  leer  despacio,  porque  no  era  buen  lector, á  cada  palabra  que  leía  ponía  los  ojos  en  Don  Quijote y  iba  cotizando  las  señas  del  mandamiento  con  el rostro  de  Don  Quijote,  y  halló  que  sin  duda  alguna  era (íl  que  el  mandamiento  rezaba  ',  y  apenas  se  hubo  certificado, cuando  recogiendo  sii  pergamino,  en  la  izquierda tomó  el  mandamiento  y  con  la  derecha  asió  á  Don Quijote  del  cuello  fuertemente,  que  no  le  dejaba  alentar, y  á  grandes  voces  decía:
+cando  del  seno  un  pergamino,  topó  con  el  que  buscaba, y  poniéndose  á  leer  despacio,  porque  no  era  buen  lector, á  cada  palabra  que  leía  ponía  los  ojos  en  Don  Quijote y  iba  cotizando  las  señas  del  mandamiento  con  el rostro  de  Don  Quijote,  y  halló  que  sin  duda  alguna  era (íl  que  el  mandamiento  rezaba  ',  y  apenas  se  hubo  certificado, cuando  recogiendo  sii  pergamino,  en  la  izquierda tomó  el  mandamiento  y  con  la  derecha  asió  á  Don
+Quijote  del  cuello  fuertemente,  que  no  le  dejaba  alentar, y  á  grandes  voces  decía:
 
 — Favor  á  la  Santa  Hermandad;  y  para  que  se  vea qne  lo  pido  de  veras  léase  este  mandamiento,  donde  se contiene  que  se  prenda  á  este  salteador  de  caminos.
 Tomó  el  mandamiento  el  Cura,  y  vio  cómo  era  verdad cuanto  el  cuadrillero  decía  y  cómo  convenía  con  las  señas de  Don  Quijote,  el  cual,  viéndose  tratar  mal  de aquel  villano  malandrín,  puesta  la  cólera  en  su  punto y  crugiéndole  los  huesos  de  su  cuerpo,  como  mejor  pudo, asió  al  cuadrillero  con  entrambas  manos  de  la  garganta, que  á  no  ser  socorrido  de  sus  compañeros,  allí dejara  la  vida  antes  que  Don  Quijote  la  presa.  El  ventero, que  por  fuerza  había  de  favorecer  á  los  de  su  oficio, acudió  luego  á  darle  favor.  La  ventera,  que  vio  de  nuevo á  su  marido  en  pendencias,  de  nuevo  alzó  la  voz  cuyo tenor  le  llevaron  luego  la  asturiana  y  su  hija,  pidiendo favor  al  cielo  y  á  los  que  allí  estaban.  Sancho  dijo  viendo lo  que  pasaba:
@@ -4519,7 +4707,8 @@ PARTE  1. CAPITULO   XXX.  335
 
 CAPITULO  XXX
 
-De  la  gran  ferocidad  de  nuestro  buen  caballero  Don Quijote  y  del  extraño  modo  con  que  fué  encantado.
+De  la  gran  ferocidad  de  nuestro  buen  caballero  Don
+Quijote  y  del  extraño  modo  con  que  fué  encantado.
 
 En  tanto  que  Don  Quijote  esto  decía,  estaba  persuadiendo el  Cura  á  los  cuadrilleros  cómo  Don  Quijote  era falto  de  juicio,  como  lo  veían  por  sus  obras  y  por  sus palabras,  y  que  no  tenían  para  qué  llevar  aquel  negocio adelante,  pues  aunque  le  prendiesen  y  llevasen,  luego le  babían  de  dejar  por  loco:  á  lo  que  respondió  el del  mandamiento,  que  á  él  no  le  tocaba  juzgar  de  la  locura de  Don  Quijote,  sino  hacer  lo  que  por  su  mayor  le era  mandado,  y  que  una  vez  preso,  siquiera  le  soltasen trescientas.
 
@@ -4542,9 +4731,11 @@ que  se  expresa  una  paz  solemne  y  universal.    Bastís.
 
 PARTE    I. — CAPITULO   XXX.  337
 
-madre  de  la  buena  ventura,  j  en  muchas  y  graves  cosas ha  mostrado  la  experiencia  que  la  solicitud  del  negociante trae  á  buen  fin  el  pleito  dudoso;  pero  en  ningunas cosas  se  muestra  más  esta  verdad  que  en  las  de  la guerra,  á  donde  la  celeridad  y  presteza  previene  los discursos  del  enemigo  y  alcanza  la  victoria  antes  que el  contrario  se  ponga  en  defensa.  Todo  esto  digo,  alta señora,  porque  me  parece  que  la  estada  nuestra  en  este castillo  ya  es  sin  provecho,  y  podría  sernos  de  tanto daño,  que  lo  echásemos  de  ver  algún  día;  porque  ¿quién sabe  si,  por  ocultas  espías  y  diligentes,  habrá  sabido ya  vuestro  enemigo  el  gigante  de  que  yo  voy  á  destruirle, y  dándole  lugar,  le  tendrá  de  fortificarse  en  algún inexpugnable  castillo  ó  fortaleza,  conti-a  quien  valiesen poco  mis  diligencias,  y  la  fuerza  de  mi  incansable  brazo! Así  que,  señora  mía,  prevengamos,  como  tengo  dicho, con  nuestra  diligencia  sus  designios,  y  partámonos luego  á  la  buena  ventura;  que  no  está  más  de  tenerla vuestra  grandeza  como  desea,  de  cnanto  yo  tarde  de verme  con  vuestro  contrario.  Calló,  y  no  dijo  más  Don Quijote,  y  esperó  con  mucho  sosiego  la  respuesta  de  la infanta,  la  cual,  con  ademán  señoril  y  acomodado  al  estilo de  Don  Quijote,  le  respondió  de  esta  manera:
+madre  de  la  buena  ventura,  j  en  muchas  y  graves  cosas ha  mostrado  la  experiencia  que  la  solicitud  del  negociante trae  á  buen  fin  el  pleito  dudoso;  pero  en  ningunas cosas  se  muestra  más  esta  verdad  que  en  las  de  la guerra,  á  donde  la  celeridad  y  presteza  previene  los discursos  del  enemigo  y  alcanza  la  victoria  antes  que el  contrario  se  ponga  en  defensa.  Todo  esto  digo,  alta señora,  porque  me  parece  que  la  estada  nuestra  en  este castillo  ya  es  sin  provecho,  y  podría  sernos  de  tanto daño,  que  lo  echásemos  de  ver  algún  día;  porque  ¿quién sabe  si,  por  ocultas  espías  y  diligentes,  habrá  sabido ya  vuestro  enemigo  el  gigante  de  que  yo  voy  á  destruirle, y  dándole  lugar,  le  tendrá  de  fortificarse  en  algún inexpugnable  castillo  ó  fortaleza,  conti-a  quien  valiesen poco  mis  diligencias,  y  la  fuerza  de  mi  incansable  brazo! Así  que,  señora  mía,  prevengamos,  como  tengo  dicho, con  nuestra  diligencia  sus  designios,  y  partámonos luego  á  la  buena  ventura;  que  no  está  más  de  tenerla vuestra  grandeza  como  desea,  de  cnanto  yo  tarde  de verme  con  vuestro  contrario.  Calló,  y  no  dijo  más  Don
+Quijote,  y  esperó  con  mucho  sosiego  la  respuesta  de  la infanta,  la  cual,  con  ademán  señoril  y  acomodado  al  estilo de  Don  Quijote,  le  respondió  de  esta  manera:
 
-— Yo  os  agradezco,  señor  caballero,  el  deseo  que  mostráis tener  de  favorecerme  en  mi  gran  cuita,  bien  así como  caballero  á  quien  es  anejo  y  concerniente  el  favorecer los  huérfanos  y  menesterosos;  y  quiera  el  cielo que  el  vuestro  y  mi  deseo  se  cumpla,  para  que  veáis  que hay  agradecidas  mujeres  en  el  mundo;  y  en  lo  de  mi partida,  sea  luego,  que  yo  no  tengo  más  voluntad  que la  vuestra.  Disponed  vos  de  mí  á  toda  vuestra  guisa  y talante,  que  la  que  una  vez  os  entregó  la  defensa  de  su persona  y  puso  en  vuestras  manos  la  restauración  de Tomo  1.  22
+— Yo  os  agradezco,  señor  caballero,  el  deseo  que  mostráis tener  de  favorecerme  en  mi  gran  cuita,  bien  así como  caballero  á  quien  es  anejo  y  concerniente  el  favorecer los  huérfanos  y  menesterosos;  y  quiera  el  cielo que  el  vuestro  y  mi  deseo  se  cumpla,  para  que  veáis  que hay  agradecidas  mujeres  en  el  mundo;  y  en  lo  de  mi partida,  sea  luego,  que  yo  no  tengo  más  voluntad  que la  vuestra.  Disponed  vos  de  mí  á  toda  vuestra  guisa  y talante,  que  la  que  una  vez  os  entregó  la  defensa  de  su persona  y  puso  en  vuestras  manos  la  restauración  de
+Tomo  1.  22
 
 338  DON   QUIJOTE   D£   LA   MANCHA
 
@@ -4580,7 +4771,8 @@ tenía  ya  el  humor  de  Don  Quijote,  dijo  para  templarle la  ira:
 
 — No  08  despechéis,  señor  Caballero  de  la  Triste  Figura, de  las  sandeces  que  vuestro  buen  escudero  ha  dicho, porque  quizá  no  las  debe  de  decir  sin  ocasión,  ni de  su  buen  entendimiento  y  cristiana  conciencia  se  puede sospechar  que  levante  testimonio  á  nadie.  Y  así  se ha  de  creer,  sin  poner  duda  en  ello,  que  corao  en  este castillo,  según  vos,  señor  caballero,  decís,  todas  las  cosas van  y  suceden  por  modo  de  encantamento,  podría ser,  digo,  que  Sancho  hubiese  visto  por  esta  diabólica vía  lo  que  él  ahora  piensa.
 
-— Vuestra  grandeza  ha  dado  en  el  punto,  dijo  Don Quijote  y  alguna  mala  visión  se  le  puso  delante  á  este pecador  de  Sancho,  que  le  hizo  ver  lo  que  fuera  imposible verse  de  otro  modo  que  por  el  de  encantos  no  fuera, que  sé  yo  bien  de  la  bondad  é  inocencia  de  este  desdichado, que  no  sabe  levantar  testimonios  á  nadie.
+— Vuestra  grandeza  ha  dado  en  el  punto,  dijo  Don
+Quijote  y  alguna  mala  visión  se  le  puso  delante  á  este pecador  de  Sancho,  que  le  hizo  ver  lo  que  fuera  imposible verse  de  otro  modo  que  por  el  de  encantos  no  fuera, que  sé  yo  bien  de  la  bondad  é  inocencia  de  este  desdichado, que  no  sabe  levantar  testimonios  á  nadie.
 
 — Así  es  y  así  será,  dijo  uno  de  los  pasajeros;  por  la cual  debe  vuestra  merced,  señor  Don  Quijote,  perdonarle y  reducirle  al  gremio  de  su  gracia  antes  que  la& tales  visiones  le  sacasen  de  juicio.
 
@@ -4606,7 +4798,8 @@ PABTE   I.— CAPITULO    XXXI.  343
 
 CAPITULO  XXXI
 
-Del  estraño  modo  con  que  fué  conducido  encantado Don  Quijote  de  la  Mancha,  con  otros  famosos  sucesos.
+Del  estraño  modo  con  que  fué  conducido  encantado
+Don  Quijote  de  la  Mancha,  con  otros  famosos  sucesos.
 
 Cuando  Don  Quijote  se  vio  de  aquella  manera  enjaulado y  encima  del  carro,  dijo:
 
@@ -4622,7 +4815,8 @@ estas  visiones  que  por  aquí  andan,  que  no  son  del  todo católicas'.
 
 — Por  Dios,  señor,  replicó  Sancho,  ya  yo  los  he  tocado: y  este  diablo  que  aquí  anda  tan  solícito  es  rollizo  de carnes,  y  tiene  otra  propiedad  muy  diferente  de  la  que he  oído  decir  que  tienen  los  demonios;  porque,  según se  dice,  todos  huelen  á  piedra  azufre  y  á  otros  malos olores,  pero  este  huele  á  ámbar  de  media  legua.  Decía esto  Sancho  por  cierto  señor  que  debía  de  oler  á  lo  que Sancho  decía.
 
-— No  te  maravilles  de  eso,  Sancho  amigo,  respondió Don  Quijote;  porque  te  hago  saber  que  los  diablos  saben mucho,  y  puesto  que  traigan  olores  consigo,  ellos no  huelen  nada;  porque  son  espíritus,  y  si  huelen  no pueden  oler  cosas  buenas,  sino  malas  y  hediondas;  y  la razón  es  que  como  ellos,  donde  quiera,  que  están,  traen el  infierno  consigo  y  no  pueden  recibir  género  de  alivio alguno  en  sus  tormentos,  y  el  buen  olor  sea  cosa  que deleita  y  contenta,  no  es  posible  que  ellos  huelan  cosa buena:  y  si  á  tí  te  parece  que  ese  demonio  que  dices huele  á  ámbar,  ó  tú  te  engañas,  ó  él  quiere  engañarte con  hacer  que  no  le  tengas  por  demonio.
+— No  te  maravilles  de  eso,  Sancho  amigo,  respondió
+Don  Quijote;  porque  te  hago  saber  que  los  diablos  saben mucho,  y  puesto  que  traigan  olores  consigo,  ellos no  huelen  nada;  porque  son  espíritus,  y  si  huelen  no pueden  oler  cosas  buenas,  sino  malas  y  hediondas;  y  la razón  es  que  como  ellos,  donde  quiera,  que  están,  traen el  infierno  consigo  y  no  pueden  recibir  género  de  alivio alguno  en  sus  tormentos,  y  el  buen  olor  sea  cosa  que deleita  y  contenta,  no  es  posible  que  ellos  huelan  cosa buena:  y  si  á  tí  te  parece  que  ese  demonio  que  dices huele  á  ámbar,  ó  tú  te  engañas,  ó  él  quiere  engañarte con  hacer  que  no  le  tengas  por  demonio.
 
 Todos  estos  coloquios,  pasaron  entre  amo  y  criado;  y temiendo  Cárdenlo  que  Sancho  no  viniese  á  caer  del  to-
 
@@ -4631,7 +4825,9 @@ lica.
 
 PARTE  I. — CAPITULO  XXXI.  845
 
-do  en  la  cuenta  de  su  invención,  á  quien  andaba  ya  muy en  los  alcances,  determinó  de  abreviar  con  la  partida, y  llamando  aparte  al  ventero,  le  ordenó  que  ensillase á  Rocinante  y  enalbardase  el  jumento  de  Sancho,  el cual  lo  hizo  con  mucha  presteza:  ya  en  esto  el  Cura  se había  concertado  con  los  cuadrilleros  que  le  acompañasen hasta  su  lugar,  dándoles  un  tanto  cada  día.  Colgó Cardenio  del  arzón  de  la  silla  de  Rocinante,  del  un  cabo la  adarga,  y  del  otro  la  bacía,  y  por  señas  mandó  á  Sancho que  subiese  en  su  asno  y  tomase  de  las  riendas  á Rocinante,  y  puso  á  los  dos  lados  del  carro,  á  los  dos cuadrilleros  con  sus  ballestas.  Pero  antes  que  se  moviese el  carro,  salió  la  ventera,  su  hija  y  la  asturiana  á  despedirse de  Don  Quijote,  fingiendo  que  lloraban  de  dolor de  su  desgracia,  á  quien  Don  Quijote  dijo:
+do  en  la  cuenta  de  su  invención,  á  quien  andaba  ya  muy en  los  alcances,  determinó  de  abreviar  con  la  partida, y  llamando  aparte  al  ventero,  le  ordenó  que  ensillase á  Rocinante  y  enalbardase  el  jumento  de  Sancho,  el cual  lo  hizo  con  mucha  presteza:  ya  en  esto  el  Cura  se había  concertado  con  los  cuadrilleros  que  le  acompañasen hasta  su  lugar,  dándoles  un  tanto  cada  día.  Colgó
+Cardenio  del  arzón  de  la  silla  de  Rocinante,  del  un  cabo la  adarga,  y  del  otro  la  bacía,  y  por  señas  mandó  á  Sancho que  subiese  en  su  asno  y  tomase  de  las  riendas  á
+Rocinante,  y  puso  á  los  dos  lados  del  carro,  á  los  dos cuadrilleros  con  sus  ballestas.  Pero  antes  que  se  moviese el  carro,  salió  la  ventera,  su  hija  y  la  asturiana  á  despedirse de  Don  Quijote,  fingiendo  que  lloraban  de  dolor de  su  desgracia,  á  quien  Don  Quijote  dijo:
 
 — No  lloréis,  mis  buenas  señoras,  que  todas  estas  desdichas son  anejas  á  los  que  profesan  lo  que  yo  profeso; y  si  estas  calamidades  no  me  acontecieran,  no  me  tuviera yo  por  famoso  caballero  andante,  porque  á  los  caballeros de  poco  nombre  y  fama  nunca  les  suceden  semejantes casos,  porque  no  hay  en  el  mundo  quien  se acuerde  de  ellos;  á  los  valerosos  sí,  que  tienen  envidiosos de  su  virtud  y  valentía  á  muchos  príncipes  y  á  muchos otros  caballeros  que  procuran  por  malas  vías  destruir á  los  buenos.  Pero  con  todo  eso,  la  virtud  es  tan poderosa,  que  por  sí  sola,  á  pesar  de  toda  la  nigromancia '  que  supo  su  primer  inventor  Zoroastes  %  saldrá
 
@@ -4643,7 +4839,8 @@ do  en  la  cuenta  de  su  invención,  á  quien  andaba  ya  muy en  los  alc
 
 vencedora  de  todo  trance,  y  dará  de  sí  luz  en  el  mundo, como  la  da  el  sol  en  el  cielo.  Perdonadme,  ilustres  damas, si  algún  desaguisado  por  descuido  mío  os  he  fecho, que  de  voluntad  y  á  sabiendas  jamás  le  hice  á  nadie;  y rogad  á  Dios  me  saque  de  estas  prisiones,  donde  algún mal  intencionado  encantador  me  ha  puesto,  que  si  de ellas  me  veo  libre,  no  se  me  caerán  de  la  memoria  las mercedes  que  en  este  castillo  me  habéis  fecho,  para gratificarlas,  servirlas  y  recompensarlas  como  ellas  merecen.
 
-En  tanto  que  las  damas  del  castillo  esto  pasaban  con Don  Quijote,  el  Cura  y  el  Barbero  se  despidieron  de  sus cam aradas,  y  todas  aquellas  contentas  señoras,  especialmente Dorotea.
+En  tanto  que  las  damas  del  castillo  esto  pasaban  con
+Don  Quijote,  el  Cura  y  el  Barbero  se  despidieron  de  sus cam aradas,  y  todas  aquellas  contentas  señoras,  especialmente Dorotea.
 
 Todos  se  abrazaron  y  quedaron  de  darse  noticia  de sus  sucesos.  El  Cura  ofreció  de  hacer  cuanto  se  le  mandaba con  toda  puntualidad.  Tomaron  á  abrazarse  otra vez,  y  otra  vez  tornaron  á  nuevos  ofrecimientos.
 
@@ -4701,7 +4898,8 @@ En  esto,  Sancho  Panza,  que  se  había  acercado  á  oir  la plática,  par
 
 PARTE   I. — CAPITULO   XXXI.  351
 
-infanta  Micomicona,  y  yo  fuera  conde  por  lo  menos; pues  no  se  podía  esperar  otra  cosa,  así  de  la  bondad  de mi  señor  el  de  la  Triste  Figura,  como  de  la  grandeza de  mis  servicios.  Pero  ya  veo  que  es  verdad  lo  que  se dice  por  ahí,  que  la  rueda  de  la  fortuna  anda  más  lista que  un  molino,  y  que  los  que  ayer  estaban  en  pinganitos ',  hoy  están  por  el  suelo.  De  mis  hijos  y  de  mi  mujer me  pesa  -,  pues  cuando  podían  y  debían  esperar  ver entrar  á  su  padre  por  sus  puertas  hecho  gobernador  ó visorey  *  de  alguna  ínsula  ó  reino,  le  verán  entrar  hecho mozo  de  caballos.  Todo  esto  que  he  dicho,  señor Cura,  no  es  más  de  por  encarecer  á  su  paternidad  haga conciencia  del  mal  tratamiento  que  á  mi  señor  le  hace, y  mire  bien  no  le  pida  Dios  en  la  otra  vida  esta  prisión de  mi  amo,  y  se  le  haga  cargo  de  todos  aquellos  socorros y  bienes  que  mi  señor  Don  Quijote  deja  de  hacer en  este  tiempo  que  está  preso. — Adobadme  esos  candiles  ',  dijo  á  este  punto  el
+infanta  Micomicona,  y  yo  fuera  conde  por  lo  menos; pues  no  se  podía  esperar  otra  cosa,  así  de  la  bondad  de mi  señor  el  de  la  Triste  Figura,  como  de  la  grandeza de  mis  servicios.  Pero  ya  veo  que  es  verdad  lo  que  se dice  por  ahí,  que  la  rueda  de  la  fortuna  anda  más  lista que  un  molino,  y  que  los  que  ayer  estaban  en  pinganitos ',  hoy  están  por  el  suelo.  De  mis  hijos  y  de  mi  mujer me  pesa  -,  pues  cuando  podían  y  debían  esperar  ver entrar  á  su  padre  por  sus  puertas  hecho  gobernador  ó visorey  *  de  alguna  ínsula  ó  reino,  le  verán  entrar  hecho mozo  de  caballos.  Todo  esto  que  he  dicho,  señor
+Cura,  no  es  más  de  por  encarecer  á  su  paternidad  haga conciencia  del  mal  tratamiento  que  á  mi  señor  le  hace, y  mire  bien  no  le  pida  Dios  en  la  otra  vida  esta  prisión de  mi  amo,  y  se  le  haga  cargo  de  todos  aquellos  socorros y  bienes  que  mi  señor  Don  Quijote  deja  de  hacer en  este  tiempo  que  está  preso. — Adobadme  esos  candiles  ',  dijo  á  este  punto  el
 
 1  Nombre  plural  que  sólo  se  usa  en  la  frase  esíar  ó  hallarse  en pinganitos,  que  equivale  á  estar  en  elevación  o  en  alta  fortuna,  sin que  se  pueda  señalar  el  origen  de  la  expresión  ó  de  la  voz.  Alguna otra  palabra  hay  en  castellano,  que,  á  la  manera  de  pinganitos, nunca  se  emplea  sola  ni  fuera  de  una  cierta  y  determinada  combinación. Así  sucede  con  la  voz  ampo,  que  nunca  se  usa  sino  para decir  el  ampo  de  la  nieve.
 
@@ -4721,7 +4919,8 @@ Dígolo,  porque  todos  nos  conocemos  y  á  mí  no  se  me ha  de  echar  d
 
 No  quiso  responder  el  Barbero  á  Sancho,  porque  no descubriese  con  sus  simplicidades  lo  que  él  y  el  Cura tanto  procuraban  encubrir,  y  por  este  mismo  temor  había el  Cura  dicho  al  canónigo  que  caminase  un  poco delante,  que  él  le  diría  el  misterio  del  enjaulado,  con otras  cosas  que  le  diesen  gusto.
 
-Hízolo  así  el  Canónigo,  y  adelantándose  con  sus  criados y  con  él,  estuvo  atento  á  todo  aquello  que  decirle quiso  de  la  condición,  vida,  locura  y  costumbres  de Don  Quijote,  contándole  brevemente  el  principio  y causa  de  su  desvarío  y  todo  el  progreso  de  sus  sucesos, hasta  haberlo  puesto  en  aquella  jaula,  y  el  designio que  llevaban  de  llevarle  á  su  tierra  para  ver  si  por  algún medio  hallaban  remedio  á  su  locura.  Admiráronse
+Hízolo  así  el  Canónigo,  y  adelantándose  con  sus  criados y  con  él,  estuvo  atento  á  todo  aquello  que  decirle quiso  de  la  condición,  vida,  locura  y  costumbres  de
+Don  Quijote,  contándole  brevemente  el  principio  y causa  de  su  desvarío  y  todo  el  progreso  de  sus  sucesos, hasta  haberlo  puesto  en  aquella  jaula,  y  el  designio que  llevaban  de  llevarle  á  su  tierra  para  ver  si  por  algún medio  hallaban  remedio  á  su  locura.  Admiráronse
 
 PARTE   I. — CAPITULO   XXXI.  353
 
@@ -4763,7 +4962,9 @@ como  el  Etna  y  ol  Vesubio  arrojjtba  llamas.  Como  en  los  alredodores  
 
 PARTB   I. — CAPITULO  XXXI.  357
 
-y  comedido;  acullá  un  desaforado  bárbaro,  fanfarrón; a^á  un  príncipe  cortés,  valeroso  y  bien  mirado,  representando bondad  y  lealtad  de  vasallos,  grandezas  y mercedes  de  señores;  ya  puede  mostrarse  astrólogo,  ya cosmógrafo  excelente,  ya  miisico,  ya  inteligente  en  las materias  de  estado;  y  tal  vez  le  vendrá  ocasión  de  mostrarse nigromante  si  se  quisiere;  puede  mostrar  las astucias  de  Ulises,  la  piedad  de  Eneas,  la  valentía  de Aquiles,  las  desgracias  de  Héctor,  las  traiciones  de Sinón,  la  amistad  de  Enríalo,  la  liberalidad  de  Alejandro, el  valor  de  César,  la  clemencia  y  verdad  de Trajano,  la  fidelidad  de  Zópiro,  la  prudencia  de  Catón; y  finalmente,  todas  aquellas  acciones  que  pueden  bacer perfecto  á  un  varón  ilustre,  ahora  poniéndolas  en  uno solo,  ahora  dividiéndolas  en  muchos;  y  siendo  esto  hecho con  apacibilidad  de  estilo  y  con  ingeniosa  invención que  tire  lo  que  más  fuere  posible  á  la  verdad,  sin duda  compondrá  una  tela  de  varios  y  hermosos  lazos tejida,  que  después  de  acabada,  tal  perfección  y  hermosura muestre  que  consiga  el  fin  mejor  que  se  pretende en  los  escritos,  que  es  enseñar  y  deleitar  juntamente, como  ya  tengo  dicho;  porque  la  escritura  desatada  de estos  libros  da  lugar  á  que  el  autor  pueda  mostrarse épico,  lírico,  ti'ágico,  cómico,  con  todas  aquellas  partes que  encierran  en  sí  las  dulcísimas  y  agradables  ciencias de  la  poesía  y  de  la  oratoria;  que  la  épica  tan  bien puede  escribirse  en  prosa  como  en  verso.
+y  comedido;  acullá  un  desaforado  bárbaro,  fanfarrón; a^á  un  príncipe  cortés,  valeroso  y  bien  mirado,  representando bondad  y  lealtad  de  vasallos,  grandezas  y mercedes  de  señores;  ya  puede  mostrarse  astrólogo,  ya cosmógrafo  excelente,  ya  miisico,  ya  inteligente  en  las materias  de  estado;  y  tal  vez  le  vendrá  ocasión  de  mostrarse nigromante  si  se  quisiere;  puede  mostrar  las astucias  de  Ulises,  la  piedad  de  Eneas,  la  valentía  de Aquiles,  las  desgracias  de  Héctor,  las  traiciones  de
+Sinón,  la  amistad  de  Enríalo,  la  liberalidad  de  Alejandro, el  valor  de  César,  la  clemencia  y  verdad  de
+Trajano,  la  fidelidad  de  Zópiro,  la  prudencia  de  Catón; y  finalmente,  todas  aquellas  acciones  que  pueden  bacer perfecto  á  un  varón  ilustre,  ahora  poniéndolas  en  uno solo,  ahora  dividiéndolas  en  muchos;  y  siendo  esto  hecho con  apacibilidad  de  estilo  y  con  ingeniosa  invención que  tire  lo  que  más  fuere  posible  á  la  verdad,  sin duda  compondrá  una  tela  de  varios  y  hermosos  lazos tejida,  que  después  de  acabada,  tal  perfección  y  hermosura muestre  que  consiga  el  fin  mejor  que  se  pretende en  los  escritos,  que  es  enseñar  y  deleitar  juntamente, como  ya  tengo  dicho;  porque  la  escritura  desatada  de estos  libros  da  lugar  á  que  el  autor  pueda  mostrarse épico,  lírico,  ti'ágico,  cómico,  con  todas  aquellas  partes que  encierran  en  sí  las  dulcísimas  y  agradables  ciencias de  la  poesía  y  de  la  oratoria;  que  la  épica  tan  bien puede  escribirse  en  prosa  como  en  verso.
 
 358  DON  QUIJOTE  DE  LA   MANCHA
 
@@ -4779,7 +4980,9 @@ Donde  prosigue  el  Canónigo  la  materia  de  los  libro& de  caballerías,  
 
 PAUTE   I. — CAPITULO   XXXll.  359
 
-go,  á  quien  por  la  mayor  parte  toca  leer  seraejantee Kbros.  Pero  lo  que  más  me  le  quitó  de  las  manos,  y  aun del  pensamiento  el  de  acabarle,  fué  un  argumento  que hice  conmigo  mismo,  sacado  de  las  comedias  que  ahora se  representan,  diciendo:  si  estas  que  ahora  se  usan, así  las  imaginadas  como  las  de  historias,  todas  ó  las más  son  conocidos  disparates,  y  cosas  que  no  llevan pies  ni  cabeza,  y  con  todo  eso  el  vulgo  las  oye  con gusto  y  las  tiene  y  las  aprueba  por  buenas,  estando  tan lejos  de  serlo;  y  los  autores  que  las  componen  y  los  actores que  las  representan  dicen  qiie  así  han  de  ser, porque  así  las  quiere  el  vulgo  y  no  de  otra  manera,  y que  las  que  llevan  traza  y  siguen  la  fábula  como  el  arte pide,  no  sirven  sino  para  cuatro  discretos  que  las  entienden, todos  los  demás  se  quedan  ayunos  de  entender su  artificio,  y  que  á  ellos  les  está  mejor  ganar  de  comer con  los  muchos  que  no  opinión  con  los  pocos;  esto  mismo vendrá  á  ser  de  mi  libro,  al  cabo  de  haberme  quemado las  cejas  por  guardar  los  preceptos  referidos,  y vendré  á  ser  el  sastre  del  cantillo  ',  y  aunque  algunas veces  he  procurado  persuadir  á  los  actores  que  se  engañan en  tener  la  opinión  que  tienen,  y  que  más  gente atraerán  y  más  fama  cobrarán  representando  comedias que  sigan  el  arte,  que  no  con  las  disparatadas,  ya  están tan  asidos  é  incorporados  en  su  parecer,  que  no  hay razón  ni  evidencia  que  de  él  los  saque.  Acuerdóme  que un  día  dije  á  uno  de  estos  pertinaces:  decidme,  ¿no  os acordáis  que  há  pocos  años  que  se  representaron  en España  tres  tragedias,  que  compuso  un  famoso  poeta  de estos  reinos,  las  cuales  fueron  tales  que  admiraron,
+go,  á  quien  por  la  mayor  parte  toca  leer  seraejantee
+Kbros.  Pero  lo  que  más  me  le  quitó  de  las  manos,  y  aun del  pensamiento  el  de  acabarle,  fué  un  argumento  que hice  conmigo  mismo,  sacado  de  las  comedias  que  ahora se  representan,  diciendo:  si  estas  que  ahora  se  usan, así  las  imaginadas  como  las  de  historias,  todas  ó  las más  son  conocidos  disparates,  y  cosas  que  no  llevan pies  ni  cabeza,  y  con  todo  eso  el  vulgo  las  oye  con gusto  y  las  tiene  y  las  aprueba  por  buenas,  estando  tan lejos  de  serlo;  y  los  autores  que  las  componen  y  los  actores que  las  representan  dicen  qiie  así  han  de  ser, porque  así  las  quiere  el  vulgo  y  no  de  otra  manera,  y que  las  que  llevan  traza  y  siguen  la  fábula  como  el  arte pide,  no  sirven  sino  para  cuatro  discretos  que  las  entienden, todos  los  demás  se  quedan  ayunos  de  entender su  artificio,  y  que  á  ellos  les  está  mejor  ganar  de  comer con  los  muchos  que  no  opinión  con  los  pocos;  esto  mismo vendrá  á  ser  de  mi  libro,  al  cabo  de  haberme  quemado las  cejas  por  guardar  los  preceptos  referidos,  y vendré  á  ser  el  sastre  del  cantillo  ',  y  aunque  algunas veces  he  procurado  persuadir  á  los  actores  que  se  engañan en  tener  la  opinión  que  tienen,  y  que  más  gente atraerán  y  más  fama  cobrarán  representando  comedias que  sigan  el  arte,  que  no  con  las  disparatadas,  ya  están tan  asidos  é  incorporados  en  su  parecer,  que  no  hay razón  ni  evidencia  que  de  él  los  saque.  Acuerdóme  que un  día  dije  á  uno  de  estos  pertinaces:  decidme,  ¿no  os acordáis  que  há  pocos  años  que  se  representaron  en
+España  tres  tragedias,  que  compuso  un  famoso  poeta  de estos  reinos,  las  cuales  fueron  tales  que  admiraron,
 
 1    Refrán  muy  antiguo  que  se  usa  para  denotar  á  los  que,  ade-
 más de  hacer  favor,  ponen,  para  hacerlo,  su  traba  u  i)  dinero.
@@ -4839,11 +5042,15 @@ Saco  á  Terencio  y  l'lauto  de  mi  estudio.
 
 l'AKTE   I. — CAPITUI.O   XXXII.  365
 
-representado  cosas  en  perjuicio  de  algunos  reyes  y  en deslionra  de  algunos  linajes;  y  todos  estos  inconvenientes cesarían,  y  aun  otros  muchos  más  que  no  digo,  con que  hubiese  en  la  corte  una  persona  inteligente  y  discreta que  examinase  todas  las  comedias  antes  qxie  se representasen;  no  sólo  aquellas  que  se  hiciesen  en  la corte,  sino  todas  las  que  se  quisiesen  representar  en España,  sin  la  cual  aprobación,  sello,  y  firma,  ninguna justicia  en  su  lugar  dejase  representar  comedia  algunaj y  de  esta  manera  los  comediantes  tendrían  cuidado  de enviar  las  comedias  á  la  corte,  y  con  seguridad  podrían representarlas:  y  aquellos  que  las  componen  mirarían con  más  cuidado  y  estudio  lo  que  hacían,  temorosos  de haber  de  pasar  sus  obras  pt>r  el  riguroso  examen  de quien  lo  entiende,  y  de  esta  manera  se  harían  buenas comedias  y  se  conseguiría  felicísimamente  lo  que  en ellas  se  pretende,  así  el  entretenimiento  del  pueblo  como la  opinión  de  los  ingenios  de  España,  el  interés y  seguridad  de  los  recitantes,  y  el  ahorro  del  cuidado de  castigarlos  ' :  y  si  se  diese  cargo  á  otro,  ó  á  este mismo,  que  examinase  los  libros  de  caballerías  que de  nuevo  se  compusiesen,  sin  duda  podrían  salir  algu-
+representado  cosas  en  perjuicio  de  algunos  reyes  y  en deslionra  de  algunos  linajes;  y  todos  estos  inconvenientes cesarían,  y  aun  otros  muchos  más  que  no  digo,  con que  hubiese  en  la  corte  una  persona  inteligente  y  discreta que  examinase  todas  las  comedias  antes  qxie  se representasen;  no  sólo  aquellas  que  se  hiciesen  en  la corte,  sino  todas  las  que  se  quisiesen  representar  en
+España,  sin  la  cual  aprobación,  sello,  y  firma,  ninguna justicia  en  su  lugar  dejase  representar  comedia  algunaj y  de  esta  manera  los  comediantes  tendrían  cuidado  de enviar  las  comedias  á  la  corte,  y  con  seguridad  podrían representarlas:  y  aquellos  que  las  componen  mirarían con  más  cuidado  y  estudio  lo  que  hacían,  temorosos  de haber  de  pasar  sus  obras  pt>r  el  riguroso  examen  de quien  lo  entiende,  y  de  esta  manera  se  harían  buenas comedias  y  se  conseguiría  felicísimamente  lo  que  en ellas  se  pretende,  así  el  entretenimiento  del  pueblo  como la  opinión  de  los  ingenios  de  España,  el  interés y  seguridad  de  los  recitantes,  y  el  ahorro  del  cuidado de  castigarlos  ' :  y  si  se  diese  cargo  á  otro,  ó  á  este mismo,  que  examinase  los  libros  de  caballerías  que de  nuevo  se  compusiesen,  sin  duda  podrían  salir  algu-
 
-Para  que  voces  no  me  den  que  suele Dar  gritos  la  verdad  en  libros  mudos;
-Y  escribo  por  el  arte  que  inventaron Los  que  el  vulgar  aplauso  pretendieron;
-Porque  como  las  paga  el  vulgo,  es  justo Hablarle  en  necio  para  darle  gusto.
+Para  que  voces  no  me  den  que  suele
+Dar  gritos  la  verdad  en  libros  mudos;
+Y  escribo  por  el  arte  que  inventaron
+Los  que  el  vulgar  aplauso  pretendieron;
+Porque  como  las  paga  el  vulgo,  es  justo
+Hablarle  en  necio  para  darle  gusto.
 1    Cervantes  deseaba  que  se  estableciera  la  previa  censura  de
 las  comedias  que  hubiesen  de  representarse  en  el  reino,  como  se hizo  después,  á  fin  de  impedir  la  representación  de  piezas  indecorosas, y  prevenir  los  inconvenientes  que  podían  resultarles  á los  mismos  actores.  ¡Cuantos  desórdenes  y  escándalos  se  evitarían si  todas  las  comedias  que  se  representan  hoy  pasaran  antes por  la  censura  de  personas  competentes
 
@@ -4861,7 +5068,8 @@ PARTE   I. — CAPITULO   XXXII.  367
 
 decir  lo  que  pasa  acerca  de  su  encantamento,  y  es  que aquestos  dos  que  vienen  aquí  encubiertos  los  rostros. son  el  Cura  de  nuestro  lugar  y  el  Barbero,  é  imagino han  dado  esta  traza  de  llevarle  de  esta  manera  de  pura envidia  que  tienen,  como  vuestra  merced  se  les  adelanta en  hacer  famosos  hechos.  Presupuesta,  pues,  esta  verdad, sigúese  que  no  va  encantado,  sino  embaído  y tonto  '.  Para  prueba  de  lo  cual  le  quiero  preguntar  una cosa,  y  si  me  responde,  como  creo  que  me  ha  de  responder, tocará  con  la  mano  este  engaño  y  verá  cómo  no va  encantado,  sino  trastornado  el  juicio.
 
-— Pregunta  lo  que  quisieres,  hijo  Sancho,  respondió Don  Quijote,  que  yo  te  satisfaré  y  responderé  á  toda  tu voluntad.  Y  en  lo  que  dices,  que  aquellos  que  allí  van y  vienen  con  nosotros  son  el  Cura  y  el  Barbero,  nuestros compatriotas  y  conocidos,  bien  podrá  ser  que  parezca que  son  ellos  mismos;  pero  que  sean  realmente  y  en efecto,  eso  no  lo  creas  en  ninguna  manera;  lo  que  has de  creer  y  entender  es  que  si  ellos  se  les  parecen,  como ilices,  debe  de  ser  que  los  que  me  han  encantado habrán  tomado  esa  apariencia  y  semejanza;  porque  es fácil  á  los  encantadores  tomar  la  figura  que  se  les  antoja, habrán  tomado  las  de  estos  nuestros  amigos  para darte  á  tí  ocasión  de  que  pienses  lo  que  piensas,  y  ponerte en  un  laberinto  de  imaginaciones  que  no  aciertes á  salir  de  él  aunque  tuvieses  la  soga  de  Teseo;  y  también lo  habrán  hecho  para  que  yo  vacile  en  mi  entendimiento, y  no  sepa  atinar  de  donde  me  viene  este  daño; porque  si  por  una  parte  tú  me  dices  que  me  acompañan el  Barbero  y  el  Cura  de  nuestro  pueblo,  y  por  otra  yo me  veo  enjaulado,  y  sé  de  mí  que  fuerzas  humanas,
+— Pregunta  lo  que  quisieres,  hijo  Sancho,  respondió
+Don  Quijote,  que  yo  te  satisfaré  y  responderé  á  toda  tu voluntad.  Y  en  lo  que  dices,  que  aquellos  que  allí  van y  vienen  con  nosotros  son  el  Cura  y  el  Barbero,  nuestros compatriotas  y  conocidos,  bien  podrá  ser  que  parezca que  son  ellos  mismos;  pero  que  sean  realmente  y  en efecto,  eso  no  lo  creas  en  ninguna  manera;  lo  que  has de  creer  y  entender  es  que  si  ellos  se  les  parecen,  como ilices,  debe  de  ser  que  los  que  me  han  encantado habrán  tomado  esa  apariencia  y  semejanza;  porque  es fácil  á  los  encantadores  tomar  la  figura  que  se  les  antoja, habrán  tomado  las  de  estos  nuestros  amigos  para darte  á  tí  ocasión  de  que  pienses  lo  que  piensas,  y  ponerte en  un  laberinto  de  imaginaciones  que  no  aciertes á  salir  de  él  aunque  tuvieses  la  soga  de  Teseo;  y  también lo  habrán  hecho  para  que  yo  vacile  en  mi  entendimiento, y  no  sepa  atinar  de  donde  me  viene  este  daño; porque  si  por  una  parte  tú  me  dices  que  me  acompañan el  Barbero  y  el  Cura  de  nuestro  pueblo,  y  por  otra  yo me  veo  enjaulado,  y  sé  de  mí  que  fuerzas  humanas,
 
 1    Engañado  y  alelado.
 
@@ -4910,7 +5118,9 @@ PARTE   I. —  CAPITULO   XXXIII.  371
 
 ■dría  dar  á  muchos  menesterosos  y  necesitados,  qixe de  mi  ayuda  y  amparo  deben  tener  á  la  hora  de  ahora precisa  y  extrema  necesidad.
 
-— Pues  con  todo  eso,  replicó  Sancho,  digo  que  para mayor  abundancia  y  satisfacción  sería  bien  que  vuestra merced  probase  á  salir  de  esta  cárcel,  que  yo  me obligo  con  todo  mi  poder  á  facilitarlo,  y  aun  sacarle de  ella,  y  probase  de  nuevo  á  subir  sobre  su  buen Rocinante,  que  también  parece  que  va  encantado según  va  de  melancólico  y  triste:  y  hecho  esto,  pro-"básemos  otra  vez  la  suerte  de  buscar  más  aventuras; y  si  no  nos  sucediese  bien,  tiempo  nos  queda  para volvernos  á  la  jaula,  en  la  cual  prometo,  á  la  ley  de un  buen  leal  escudero,  de  encerrarme  juntamente con  vuesti'a  merced,  si  acaso  fuere  vuesa  merced  tan desdichado,  y  yo  tan  simple,  que  no  acierte  á  salir con  lo  que  digo.
+— Pues  con  todo  eso,  replicó  Sancho,  digo  que  para mayor  abundancia  y  satisfacción  sería  bien  que  vuestra merced  probase  á  salir  de  esta  cárcel,  que  yo  me obligo  con  todo  mi  poder  á  facilitarlo,  y  aun  sacarle de  ella,  y  probase  de  nuevo  á  subir  sobre  su  buen
+Rocinante,  que  también  parece  que  va  encantado según  va  de  melancólico  y  triste:  y  hecho  esto,  pro-
+"básemos  otra  vez  la  suerte  de  buscar  más  aventuras; y  si  no  nos  sucediese  bien,  tiempo  nos  queda  para volvernos  á  la  jaula,  en  la  cual  prometo,  á  la  ley  de un  buen  leal  escudero,  de  encerrarme  juntamente con  vuesti'a  merced,  si  acaso  fuere  vuesa  merced  tan desdichado,  y  yo  tan  simple,  que  no  acierte  á  salir con  lo  que  digo.
 
 — Yo  soy  contento  de  hacer  lo  que  dices,  Sancho hermano,  replicó  Don  Quijote,  y  cuando  tú  veas  coyuntura de  poner  en  obra  mi  libertad,  yo  te  obedeceré en  todo  y  por  todo;  pero  tú,  Sancho,  verás  como te  engañas  en  el  conocimiento  de  mi  desgracia.
 
@@ -4942,7 +5152,10 @@ De  mí  sé  decir  que  cuando  los  leo,  en  tanto  que  no  pongo la  imagi
 
 374  DON  QUIJOTE  DB  LA  MANCHA
 
-taB  y  de  nuevo  modo  de  vida,  como  á  quien  da  ocasión que  el  vulgo  ignorante  venga  á  creer  y  tener  por  verdaderas tantas  necedades  como  contienen:  y  aun  tienen tanto  atrevimiento  que  se  atreven  á  turbar  los  ingenios de  los  discretos  y  bien  nacidos  hidalgos,  como  se  echa bien  de  ver  por  lo  que  con  vuestra  merced  han  hecho, pues  le  han  traído  á  términos  que  sea  forzoso  encerrarle en  una  jaula  y  traerle  sobre  un  carro  de  bueyes,  como quien  trae  ó  lleva  algún  león  ó  algún  tigre  de  lugar  en lugar  para  ganar  con  él,  dejando  que  le  vean.  Ea,  señor Don  Quijote,  duélase  de  sí  mismo  y  redúzcase  al  gremio de  la  discreción,  y  sepa  usar  de  la  mucha  que  el  cielo fué  servido  de  darle,  empleando  el  felicísimo  talento  de su  ingenio  en  otra  lectura  que  redunde  en  aprovechamiento de  su  conciencia  y  en  aumento  de  su  honra;  y si  todavía,  llevado  de  su  natural  inclinación,  quisiese leer  libros  de  hazañas  y  de  caballerías,  lea  en  la  Sacra Escritura  el  de  los  Jueces,  que  allí  hallará  verdades grandiosas  y  hechos  tan  verdaderos  como  valientes.  Un Viriato  tuvo  Lusitania,  un  César  Roma,  un  Aníbal  Cartago,  un  Alejandro  Grecia,  un  Conde  Fernán  González Castilla  ',  un  Cid  Valencia  -,  un  Gonzalo  Fernández Andalucía  ■',  un  Diego  García  de  Paredes  Estremadura,  un  Garci  Pérez  de  Vargas  Jerez  *,  un  Garcilaso  To-
+taB  y  de  nuevo  modo  de  vida,  como  á  quien  da  ocasión que  el  vulgo  ignorante  venga  á  creer  y  tener  por  verdaderas tantas  necedades  como  contienen:  y  aun  tienen tanto  atrevimiento  que  se  atreven  á  turbar  los  ingenios de  los  discretos  y  bien  nacidos  hidalgos,  como  se  echa bien  de  ver  por  lo  que  con  vuestra  merced  han  hecho, pues  le  han  traído  á  términos  que  sea  forzoso  encerrarle en  una  jaula  y  traerle  sobre  un  carro  de  bueyes,  como quien  trae  ó  lleva  algún  león  ó  algún  tigre  de  lugar  en lugar  para  ganar  con  él,  dejando  que  le  vean.  Ea,  señor Don  Quijote,  duélase  de  sí  mismo  y  redúzcase  al  gremio de  la  discreción,  y  sepa  usar  de  la  mucha  que  el  cielo fué  servido  de  darle,  empleando  el  felicísimo  talento  de su  ingenio  en  otra  lectura  que  redunde  en  aprovechamiento de  su  conciencia  y  en  aumento  de  su  honra;  y si  todavía,  llevado  de  su  natural  inclinación,  quisiese leer  libros  de  hazañas  y  de  caballerías,  lea  en  la  Sacra Escritura  el  de  los  Jueces,  que  allí  hallará  verdades grandiosas  y  hechos  tan  verdaderos  como  valientes.  Un
+Viriato  tuvo  Lusitania,  un  César  Roma,  un  Aníbal  Cartago,  un  Alejandro  Grecia,  un  Conde  Fernán  González
+Castilla  ',  un  Cid  Valencia  -,  un  Gonzalo  Fernández
+Andalucía  ■',  un  Diego  García  de  Paredes  Estremadura,  un  Garci  Pérez  de  Vargas  Jerez  *,  un  Garcilaso  To-
 
 1  Es  considerado  como  ol  que  puso  los  primeros  cimientos  de la  independencia  castellana  en  el  siglo  X.
 
@@ -4978,15 +5191,21 @@ gándonie  que  no  ha  habido  en  el  mundo  Amadiseg,  ni de  Gaula,  ni  de 
 
 PAETE  I. —  CAPITULO  XXXIII.  377
 
-mentirosa  la  historia  de  Guarino  Mezquino,  demanda del  Santo  Grial,  y  que  son  apócrifos  los  hechos  de  Don Tristán  y  la  reina  Iseo,  como  los  de  Ginebra  y  Lanzarote,  habiendo  personas  que  casi  se  acuerdan  de  haber visto  á  la  dueña  Quintañona,  que  fué  la  mejor  escanciadora de  vino  que  tuvo  la  Gran  Bretaña,  y  es  esto  tan así  que  me  acuerdo  yo  que  me  decía  una  mi  abuela  de parte  de  mi  padre  cuando  veía  alguna  dueña  con  tocas reverendas:  Aquella,  nieto,  se  parece  á  la  dueña  Quintañona; de  donde  arguyo  yo  que  la  debió  de  conocer  ella ó  por  lo  menos  debió  de  alcanzar  á  ver  algún  retrato suyo.  ¿Pues  quién  jwdrá  negar  no  ser  verdadera  la historia  de  Fierres  y  la  Magalona,  pues  aun  hasta  hoy áe  vé  en  la  arraería  de  los  reyes  la  clavija  con  que volvía  el  caballo  de  madera,  sobre  quien  iba  el  valiente Fierres  por  los  aires,  que  es  un  poco  mayor  que  un timón  de  carreta?  Y  junto  á  la  clavija  está  la  silla  de Babieca,  y  en  Roncesvalles  está  el  cuerno  de  Boldán tamaño  como  una  gran  viga:  de  donde  se  infiere  que hubo  doce  Pares,  que  hubo  Fierres,  que  hubo  Cid  y Bernardo  del  Carpió  y  otros  caballeros  semejantes  de  estos que  dicen  las  gentes  que  á  sus  aventuras  van.  Si  no, dígame  también  que  no  es  verdad  que  fué  caballero  andante el  valiente  lusitano  Juan  de  Merlo,  que  fué  á  Borgoña,  y  se  combatió  en  la  ciudad  de  Ras  con  el  famoso  señor de  Chamy,  llamado  mosén  Fierres,  y  después  en  la ciudad  de  Basilea  con  mosén  Enrique  de  Remestán,  saliendo de  entrambas  empresas  vencedor  y  lleno  de  honrosa fama,  y  las  aventuras  y  desafíos  que  tan  bien  acabaron en  Borgoña  los  valientes  españoles  Pedro  Barba,  y Gutierre  Quijada,  venciendo  á  los  hijos  del  conde  de  San Polo.  Niegúenme  asimismo  que  no  fué  á  buscar  las  aventuras á  Alemania  Don  Fernando  de  Guevara,  donde  se
+mentirosa  la  historia  de  Guarino  Mezquino,  demanda del  Santo  Grial,  y  que  son  apócrifos  los  hechos  de  Don Tristán  y  la  reina  Iseo,  como  los  de  Ginebra  y  Lanzarote,  habiendo  personas  que  casi  se  acuerdan  de  haber visto  á  la  dueña  Quintañona,  que  fué  la  mejor  escanciadora de  vino  que  tuvo  la  Gran  Bretaña,  y  es  esto  tan así  que  me  acuerdo  yo  que  me  decía  una  mi  abuela  de parte  de  mi  padre  cuando  veía  alguna  dueña  con  tocas reverendas:  Aquella,  nieto,  se  parece  á  la  dueña  Quintañona; de  donde  arguyo  yo  que  la  debió  de  conocer  ella ó  por  lo  menos  debió  de  alcanzar  á  ver  algún  retrato suyo.  ¿Pues  quién  jwdrá  negar  no  ser  verdadera  la historia  de  Fierres  y  la  Magalona,  pues  aun  hasta  hoy áe  vé  en  la  arraería  de  los  reyes  la  clavija  con  que volvía  el  caballo  de  madera,  sobre  quien  iba  el  valiente Fierres  por  los  aires,  que  es  un  poco  mayor  que  un timón  de  carreta?  Y  junto  á  la  clavija  está  la  silla  de Babieca,  y  en  Roncesvalles  está  el  cuerno  de  Boldán tamaño  como  una  gran  viga:  de  donde  se  infiere  que hubo  doce  Pares,  que  hubo  Fierres,  que  hubo  Cid  y
+Bernardo  del  Carpió  y  otros  caballeros  semejantes  de  estos que  dicen  las  gentes  que  á  sus  aventuras  van.  Si  no, dígame  también  que  no  es  verdad  que  fué  caballero  andante el  valiente  lusitano  Juan  de  Merlo,  que  fué  á  Borgoña,  y  se  combatió  en  la  ciudad  de  Ras  con  el  famoso  señor de  Chamy,  llamado  mosén  Fierres,  y  después  en  la ciudad  de  Basilea  con  mosén  Enrique  de  Remestán,  saliendo de  entrambas  empresas  vencedor  y  lleno  de  honrosa fama,  y  las  aventuras  y  desafíos  que  tan  bien  acabaron en  Borgoña  los  valientes  españoles  Pedro  Barba,  y
+Gutierre  Quijada,  venciendo  á  los  hijos  del  conde  de  San Polo.  Niegúenme  asimismo  que  no  fué  á  buscar  las  aventuras á  Alemania  Don  Fernando  de  Guevara,  donde  se
 
 378  DON  QUIJOTE   DE   LA   MANCHA
 
-combatió  con  micer  Jorge,  caballero  de  la  casa  del  duque de  Austria.  Digan  que  fueron  buria  las  justas  de Suero  de  Quiñones,  del  Paso,  las  empresas  de  mosén Luís  de  Falces  contra  Don  Gonzalo  de  Guzmán,  caballero castellano,  con  otras  muchas  hazañas  hechas  por caballeros  cristianos  de  estos  y  de  los  reinos  extranjeros, tan  auténticas  y  verdaderas,  que  torno  á  decir  que que  el  que  las  negase  carecería  de  toda  razón  y  buen discurso.
+combatió  con  micer  Jorge,  caballero  de  la  casa  del  duque de  Austria.  Digan  que  fueron  buria  las  justas  de
+Suero  de  Quiñones,  del  Paso,  las  empresas  de  mosén
+Luís  de  Falces  contra  Don  Gonzalo  de  Guzmán,  caballero castellano,  con  otras  muchas  hazañas  hechas  por caballeros  cristianos  de  estos  y  de  los  reinos  extranjeros, tan  auténticas  y  verdaderas,  que  torno  á  decir  que que  el  que  las  negase  carecería  de  toda  razón  y  buen discurso.
 
-Admirado  quedó  el  Canónigo  de  oir  la  mezcla  que Don  Quijote  hacía  de  verdades  y  mentiras,  y  de  ver  la noticia  que  tenía  de  todas  aquellas  cosas  tocantes  y  concernientes á  los  hechos  de  su  andante  caballería  y  así le  respondió:
+Admirado  quedó  el  Canónigo  de  oir  la  mezcla  que
+Don  Quijote  hacía  de  verdades  y  mentiras,  y  de  ver  la noticia  que  tenía  de  todas  aquellas  cosas  tocantes  y  concernientes á  los  hechos  de  su  andante  caballería  y  así le  respondió:
 
-— No  puedo  yo  negar,  señor  Don  Quijote,  que  no  sea verdad  algo  de  lo  que  vuestra  merced  ha  dicho  especialmente en  lo  que  toca  á  los  caballeros  andantes  españoles, y  asimismo  quiero  conceder  que  hubo  doce  Pares de  Francia.  Pero  no  quiero  creer  que  hicieron  todas aquellas  cosas  que  el  arzobispo  Turpín  de  ellos  escribe; porque  la  verdad  de  ello  es  que  fueron  caballeros  escogidos por  los  reyes  de  Francia,  á  quien  llamaron  Pares por  ser  iodos  iguales  en  valor,  en  calidad  y  en  valentía á  lo  menos,  si  no  lo  eran,  era  razón  que  lo  fuesen,  y  era como  una  religión  de  las  que  ahora  se  usan  de  Santiago ó  de  Calatrava,  que  se  presupone  que  los  que  la  profesan han  de  ser,  ó  deben  ser  caballeros  valerosos,  valientes y  bien  nacidos,  y  como  ahora  dicen  caballero  de San  Juan  ó  de  Alcántara,  decían  en  aquel  tiempo  caballero de  los  doce  Pares,  porque  fueron  doce  iguales  los que  para  esta  religión  militar  se  escogieron.  En  lo  de que  hubo  Cid,  no  hay  duda,  ni  menos  Bernardo  del Carpió,  pero  de  que  hicieron  las  hazañas  que  dicen,
+— No  puedo  yo  negar,  señor  Don  Quijote,  que  no  sea verdad  algo  de  lo  que  vuestra  merced  ha  dicho  especialmente en  lo  que  toca  á  los  caballeros  andantes  españoles, y  asimismo  quiero  conceder  que  hubo  doce  Pares de  Francia.  Pero  no  quiero  creer  que  hicieron  todas aquellas  cosas  que  el  arzobispo  Turpín  de  ellos  escribe; porque  la  verdad  de  ello  es  que  fueron  caballeros  escogidos por  los  reyes  de  Francia,  á  quien  llamaron  Pares por  ser  iodos  iguales  en  valor,  en  calidad  y  en  valentía á  lo  menos,  si  no  lo  eran,  era  razón  que  lo  fuesen,  y  era como  una  religión  de  las  que  ahora  se  usan  de  Santiago ó  de  Calatrava,  que  se  presupone  que  los  que  la  profesan han  de  ser,  ó  deben  ser  caballeros  valerosos,  valientes y  bien  nacidos,  y  como  ahora  dicen  caballero  de San  Juan  ó  de  Alcántara,  decían  en  aquel  tiempo  caballero de  los  doce  Pares,  porque  fueron  doce  iguales  los que  para  esta  religión  militar  se  escogieron.  En  lo  de que  hubo  Cid,  no  hay  duda,  ni  menos  Bernardo  del
+Carpió,  pero  de  que  hicieron  las  hazañas  que  dicen,
 
 PARTE   I. CAPITULO  XXXIII.
 
@@ -5002,7 +5221,8 @@ creo  que  la  hay  muy  grande.  En  lo  otro  de  la  clavija, que  vuestra  m
 
 CAPITULO  XXXIV
 
-De  las  discretas  altercaciones  que  Don  Q,uijote  y  el Canónigo  tuvieron  con  otros  sucesos.
+De  las  discretas  altercaciones  que  Don  Q,uijote  y  el
+Canónigo  tuvieron  con  otros  sucesos.
 
 — Bueno  está  eso,  respondió  Don  Quijote.  Los  libros que  están  impresos  con  licencia  de  los  reyes,  y  con  aprobación de  aquellos  á  quien  se  remitieron,  y  que  con  gusto general  son  leídos  y  celebrados  de  los  grandes  y  de los  chicos,  de  los  pobres  y  de  los  ricos,  de  los  letrados é  ignorantes,  de  los  plebeyos  y  caballeros,  finalmente, de  todo  género  de  personas  de  cualquier  estado  y  'condición que  sean,  ¿habían  de  ser  mentira,  y  más  llevando tanta  apariencia  de  verdad,  pues  nos  cuentan  el  padre, la  madre,  la  patria,  los  parientes,  la  edad,  el  lugar y  las  hazañas,  punto  por  punto  y  día  por  día,  que  el  tal caballero  hizo,  ó  caballeros  hicieron?  '  Calle  vuestra merced,  no  diga  tal  blasfemia,  créame  que  le  aconsejo en  esto  lo  que  debe  hacer  como  discreto;  si  no,  léalos  y verá  el  gusto  que  recibe  de  su  leyenda.  Si  no,  dígame: ¿hay  mayor  contento  que  ver,  como  si  dijésemos,  que aquí  ahora  se  muestia  delante  de  nosotros  nn  gran  lago de  pez  hirviendo  á  borbollones,  y  que  andan  nadando y  cruzando  por  él  muchas  serpientes,  culebras  y  lagartos y  otros  muchos  géneros  de  animales  feroces  y del  medio  del  lago  sale  una  voz  tristísima,  que  dice: ¿tú  caballero,  quienquiera  que  seas,  que  el  temeroso  lago
 
@@ -5030,7 +5250,8 @@ Sin  embargo  vemos  ya  que  Numa  concedió  el  uso  de  una  silla curul  al
 
 384  DON   QUIJOTE   DB   LA   MANCHA
 
-encantos,  y  aunque  ha  tan  poco  que  me  vi  encerrado en  una  jaula  como  loco,  pienso  por  el  valor  de  mi  brazo, favoreciéndome  el  cielo  y  no  me  siendo  contraria  la  fortuna, en  pocos  días  verme  rey  de  algún  reino,  adonde pueda  mostrar  el  agradecimiento  y  liberalidad  qne  mi pecho  encierra:  que  á  fe  mía,  señor,  el  pobre  está  inhabilitado de  poder  mostrar  la  virtud  de  la  liberalidad  ron ninguno,  aunque  en  sumo  gr;ido  la  posea,  y  el  agradecimiento que  sólo  consiste  en  el  deseo  es  cosa  muerta, como  es  muerta  la  fe  sin  obras.  Por  esto  querría  que  la fortuna  me  ofreciese  presto  alguna  ocasión  donde  me hiciese  emperador,  por  mostrar  mi  pecho,  haciendo  bien á  mis  amigos,  especialmente  á  este  pobre  de  Sancho Panza,  mi  escudero,  que  es  el  mejor  hombre  del  mundo, y  querría  darle  un  condado  que  le  tengo  muchos  días ha  prometido,  sino  que  temo  que  no  ha  de  tener  habilidad para  gobernar  su  estado.
+encantos,  y  aunque  ha  tan  poco  que  me  vi  encerrado en  una  jaula  como  loco,  pienso  por  el  valor  de  mi  brazo, favoreciéndome  el  cielo  y  no  me  siendo  contraria  la  fortuna, en  pocos  días  verme  rey  de  algún  reino,  adonde pueda  mostrar  el  agradecimiento  y  liberalidad  qne  mi pecho  encierra:  que  á  fe  mía,  señor,  el  pobre  está  inhabilitado de  poder  mostrar  la  virtud  de  la  liberalidad  ron ninguno,  aunque  en  sumo  gr;ido  la  posea,  y  el  agradecimiento que  sólo  consiste  en  el  deseo  es  cosa  muerta, como  es  muerta  la  fe  sin  obras.  Por  esto  querría  que  la fortuna  me  ofreciese  presto  alguna  ocasión  donde  me hiciese  emperador,  por  mostrar  mi  pecho,  haciendo  bien á  mis  amigos,  especialmente  á  este  pobre  de  Sancho
+Panza,  mi  escudero,  que  es  el  mejor  hombre  del  mundo, y  querría  darle  un  condado  que  le  tengo  muchos  días ha  prometido,  sino  que  temo  que  no  ha  de  tener  habilidad para  gobernar  su  estado.
 
 Casi  estas  líltimas  palabras  oyó  Sancho  á  su  amo,  á quien  dijo:
 
@@ -5049,15 +5270,19 @@ justicia  ha  de  entender  el  señor  del  estado.  Y  aquí  entra la  habili
 
 —  Pero  con  todo  eso,  respondió  el  Canónigo,  hay  mucho que  decir  sobre  esta  materia  de  condados.  Á  lo  cual replicó  Don  Quijote:
 
-— Yo  no  sé  que  haya  más  que  decir,  sólo  me  guío por  muchos  y  diversos  ejemplos  que  podría  traer  á  este propósito  de  caballeros  de  mi  profesión,  que  correspon-- diendo  á  los  leales  y  señalados  servicios  que  de  sus escuderos  habían  recibido,  les  hicieron  notables  mercedes, haciéndolos  señores  absolutos  de  ciudades  é  ínsulas, y  cual  hubo  que  llegaron  sus  merecimientos  atante, que  tuvo  humos  de  hacerse  rey.  Pero  ¿para  qué gasto  tiempo  en  esto,  ofreciéndome  un  tan  insigne ejemplo  el  grande  y  nunca  bien  alabado  Amadís  de Gaula,  que  hizo  á  su  escudero  conde  de  la  ínsula  Firme? Y  así  puedo  yo  sin  escrúpulo  de  conciencia  hacer Tomo  I.  2o
+— Yo  no  sé  que  haya  más  que  decir,  sólo  me  guío por  muchos  y  diversos  ejemplos  que  podría  traer  á  este propósito  de  caballeros  de  mi  profesión,  que  correspon-- diendo  á  los  leales  y  señalados  servicios  que  de  sus escuderos  habían  recibido,  les  hicieron  notables  mercedes, haciéndolos  señores  absolutos  de  ciudades  é  ínsulas, y  cual  hubo  que  llegaron  sus  merecimientos  atante, que  tuvo  humos  de  hacerse  rey.  Pero  ¿para  qué gasto  tiempo  en  esto,  ofreciéndome  un  tan  insigne ejemplo  el  grande  y  nunca  bien  alabado  Amadís  de
+Gaula,  que  hizo  á  su  escudero  conde  de  la  ínsula  Firme? Y  así  puedo  yo  sin  escrúpulo  de  conciencia  hacer
+Tomo  I.  2o
 
 380  DON   QUIJOTE   DB  LA   MANCHA
 
 conde  á  Sancho  Panza,  que  es  uno  de  los  megores  escuderos que  caballero  andante  ha  tenido.
 
-Admirado  quedó  el  Canónigo  de  los  concertados  disparates (si  disparates  sufren  concierto),  que  Don  Quijote había  dicho,  del  modo  con  que  había  pintado  la  aventura del  caballero  del  lago,  de  la  impresión  que  en  él habían  hecho  las  pensadas  mentiras  de  los  libros  que había  leído,  y  finalmente  le  admiraba  la  necedad  de Sancho,  que  con  tanto  ahinco  deseaba  alcanzar  el  condado que  su  amo  le  había  prometido.
+Admirado  quedó  el  Canónigo  de  los  concertados  disparates (si  disparates  sufren  concierto),  que  Don  Quijote había  dicho,  del  modo  con  que  había  pintado  la  aventura del  caballero  del  lago,  de  la  impresión  que  en  él habían  hecho  las  pensadas  mentiras  de  los  libros  que había  leído,  y  finalmente  le  admiraba  la  necedad  de
+Sancho,  que  con  tanto  ahinco  deseaba  alcanzar  el  condado que  su  amo  le  había  prometido.
 
-Ya  en  esto  volvían'los  criados  del  Canónigo,  que  á  la venta  habían  ido  por  la  acémila  del  repuesto,  y  haciendo mesa  de  una  alfombra  y  de  la  verde  yerba  del  prado, á  la  sombra  de  unos  árboles  se  sentaron  y  comieron allí,  porque  el  boyero  no  perdiese  la  comodidad  vle aquel  sitio,  como  queda  dicho;  y  estando  todos  en  regocijo y  fiesta,  oyeron  el  son  de  una  trompeta  tan  triste que  les  hizo  volver  los  rostros  hacia  donde  les  pareció que  sonaba;  pero  el  que  más  se  alborotó  de  oiría  fué Don  Quijote,  el  cual,  se  puso  en  pie,  volviendo  asimismo el  rostro  adonde  el  son  se  oía,  y  vio  á  deshora  que por  un  recuesto  bajaban  muchos  vestidos  de  blanco  á modo  de  disciplinantes '.
+Ya  en  esto  volvían'los  criados  del  Canónigo,  que  á  la venta  habían  ido  por  la  acémila  del  repuesto,  y  haciendo mesa  de  una  alfombra  y  de  la  verde  yerba  del  prado, á  la  sombra  de  unos  árboles  se  sentaron  y  comieron allí,  porque  el  boyero  no  perdiese  la  comodidad  vle aquel  sitio,  como  queda  dicho;  y  estando  todos  en  regocijo y  fiesta,  oyeron  el  son  de  una  trompeta  tan  triste que  les  hizo  volver  los  rostros  hacia  donde  les  pareció que  sonaba;  pero  el  que  más  se  alborotó  de  oiría  fué
+Don  Quijote,  el  cual,  se  puso  en  pie,  volviendo  asimismo el  rostro  adonde  el  son  se  oía,  y  vio  á  deshora  que por  un  recuesto  bajaban  muchos  vestidos  de  blanco  á modo  de  disciplinantes '.
 
 Era  el  caso  que  aquel  año  habían  las  nubes  negado
 
@@ -5065,7 +5290,9 @@ I  vSe  llamaban  <isí  aquellos  que  iban  á  las  procesiones  do  Semana S
 
 PAltTE   I. CAriTULO  XXXIV.  387
 
-sn  rocío  á  la  tierra,  y  por  todos  los  lugares  de  aquella comarca  se  hacían  procesiones,  rogativas  y  disciplinas, pidiendo  á  Dios  abriese  las  manos  de  su  misericordia  y les  lloviese:  y  para  este  efecto  la  gente  de  una  aldea, que  allí  junto  estaba,  venía  en  procesión  á  una  devota ermita  que  en  un  recuesto  de  aquel  valle  había.  Don Quijote,  que  vio  los  esti'años  trajes  de  los  disciplinantes, sin  pasarle  por  la  memoria  las  muchas  veces  que los  había  de  haber  visto,  se  imaginó  que  era  cosa  de aventura,  y  que  á  él  sólo  tocaba,  como  á  caballero  andante, el  acometerla,  y  confirmóle  más  esta  imaginación pensar  que  una  imagen  que  traían  cubierta  de luto,  fuese  alguna  principal  señora  que  llevaban  por fuerza  aquellos  follones  y  descomedidos  malandrines: y  como  esto  le  cayó  en  las  mientes,  con  gran  ligereza arremetió  á  Rocinante,  que  paciendo  andaba,  quitándole del  arzón  el  freno  y  el  adarga,  y  en  un  punto  le enfrenó;  y  pidiendo  á  Sancho  su  espada,  subió  sobre Rocinante  y  embrazó  su  adarga,  y  dijo  en  alta  voz  á todos  los  que  presentes  estaban:
+sn  rocío  á  la  tierra,  y  por  todos  los  lugares  de  aquella comarca  se  hacían  procesiones,  rogativas  y  disciplinas, pidiendo  á  Dios  abriese  las  manos  de  su  misericordia  y les  lloviese:  y  para  este  efecto  la  gente  de  una  aldea, que  allí  junto  estaba,  venía  en  procesión  á  una  devota ermita  que  en  un  recuesto  de  aquel  valle  había.  Don
+Quijote,  que  vio  los  esti'años  trajes  de  los  disciplinantes, sin  pasarle  por  la  memoria  las  muchas  veces  que los  había  de  haber  visto,  se  imaginó  que  era  cosa  de aventura,  y  que  á  él  sólo  tocaba,  como  á  caballero  andante, el  acometerla,  y  confirmóle  más  esta  imaginación pensar  que  una  imagen  que  traían  cubierta  de luto,  fuese  alguna  principal  señora  que  llevaban  por fuerza  aquellos  follones  y  descomedidos  malandrines: y  como  esto  le  cayó  en  las  mientes,  con  gran  ligereza arremetió  á  Rocinante,  que  paciendo  andaba,  quitándole del  arzón  el  freno  y  el  adarga,  y  en  un  punto  le enfrenó;  y  pidiendo  á  Sancho  su  espada,  subió  sobre
+Rocinante  y  embrazó  su  adarga,  y  dijo  en  alta  voz  á todos  los  que  presentes  estaban:
 
 — Agora,  valerosa  compañía,  veredes  cuanto  importa que  haya  en  el  mundo  caballeros  que  profesen  la  Orden de  la  andante  caballería.  Ahora  digo  que  veredes en  la  libertad  de  aquella  buena  señora,  que  allí  va cautiva,  si  se  han  de  estimar  los  caballeros  andantes; y  en  diciendo  esto,  apretó  los  talones  á  Rocinante,  porque espuelas  no  las  tenía,  y  á  todo  galope  (porque  carrera tirada  no  se  lee  en  toda  esta  verdadera  historia que  jamás  la  diese  Rocinante)  se  fué  á  encontrar  con los  disciplinantes;  bien  que  fueran  el  Cura  y  el  Canónigo y  Barbero  á  detenerle,  mas  no  les  fué  posible,  ni menos  le  detuvieron  las  voces  que  Sancho  le  daba  diciendo:
 
@@ -5085,11 +5312,14 @@ Los  primeros  que  se  detuvieron  fueron  los  que  la  imagen llevaban;  y  u
 
 PAUTE   1. — CAPITULO   XXXIV.  389
 
-En  estas  razones  cayeron  todos  los  que  le  oyeron  que Don  Quijote  debía  de  ser  algún  hombre  loco,  y  tornáronse á  reir  muy  de  gana,  cuya  risa  fué  poner  pólvora á  la  cólera  de  Don  Quijote,  porque  sin  decir  más  palabra, sacando  la  espada,  arremetió  á  las  andas  '.  Uno  de aquellos  que  las  llevaban,  dejando  la  carga  á  sus  compañeros, salió  al  encuentro  de  Don  Quijote,  enarbolando una  horquilla,  ó  bastón  con  que  sustentaba  las  andas en  tanto  que  descansaba;  y  recibiendo  en  ella  una  grau cachillada  que  le  tiró  Don  Quijote,  con  que  se  la  hizo tres  partes,  con  el  último  tercio,  que  le  quedó  en  la mano,  dio  tal  golpe  á  Don  Quijote  encima  de  un  hombro por  el  mismo  lado  de  la  espada,  que  no  pudo  cubrir el  adarga  contra  la  villana  fuerza,  que  el  pobre  Don Quijote  vino  al  suelo  muy  mal  parado.
+En  estas  razones  cayeron  todos  los  que  le  oyeron  que
+Don  Quijote  debía  de  ser  algún  hombre  loco,  y  tornáronse á  reir  muy  de  gana,  cuya  risa  fué  poner  pólvora á  la  cólera  de  Don  Quijote,  porque  sin  decir  más  palabra, sacando  la  espada,  arremetió  á  las  andas  '.  Uno  de aquellos  que  las  llevaban,  dejando  la  carga  á  sus  compañeros, salió  al  encuentro  de  Don  Quijote,  enarbolando una  horquilla,  ó  bastón  con  que  sustentaba  las  andas en  tanto  que  descansaba;  y  recibiendo  en  ella  una  grau cachillada  que  le  tiró  Don  Quijote,  con  que  se  la  hizo tres  partes,  con  el  último  tercio,  que  le  quedó  en  la mano,  dio  tal  golpe  á  Don  Quijote  encima  de  un  hombro por  el  mismo  lado  de  la  espada,  que  no  pudo  cubrir el  adarga  contra  la  villana  fuerza,  que  el  pobre  Don
+Quijote  vino  al  suelo  muy  mal  parado.
 
 Sancho  Panza,  que  jadeando  le  iba  á  los  alcances, viéndole  caído  dio  voces  á  su  moledor  que  no  le  diese otro  palo,  porque  era  un  pobre  caballero  encantado  que no  había  hecho  mal  á  nadie  en  todos  los  días  de  su vida;  mas  lo  que  detuvo  al  villano  no  fueron  las  voces de  Sancho,  sino  el  ver  que  Don  Quijote  no  bullía  pie  ni mano,  y  así,  creyendo  que  le  había  muerto,  con  priesa se  alzó  la  túnica  á  la  cinta  y  dio  á  huir  por  la  campiña como  un  gamo.
 
-Ya  en  esto  llegaron  todos  los  de  la  compañía  de  Don Quijote  adonde  él  estaba;  mas  los  de  la  procesión  que
+Ya  en  esto  llegaron  todos  los  de  la  compañía  de  Don
+Quijote  adonde  él  estaba;  mas  los  de  la  procesión  que
 
 i  Todo  este  pasaje,  opina  el  caballero  Jarvis  en  una  nota  á  su traducción  inglesa,  que  es  una  fina  sátira  contra  la  veneración de  las  imágenes.  Verdaderamente  que  es  preciso  tener  los  aposentos del  celebro  tan  huecos  y  vacíos  como  el  mismo  D.  Quijote para  deducir  semejante  ilación  tan  injuriosa,  por  otra  parte,  á  la piedad  y  catolicismo  de  Miguel  de  Cervantes,  acreditado  en  la cida  y  en  sus  obras.
 
@@ -5109,9 +5339,11 @@ PARTE   I. — CAPITULO   XXXIV.  391
 
 — Bien  dices,  Sancho,  respondió  Don  Quijote,  y  ser.á gran  prudencia  dejar  pasar  el  mal  influjo  de  las  estrellas que  ahora  corre.
 
-El  Canónigo  y  el  Cura  y  el  Barbero  le  dijeron  que haría  muy  bien  en  hacer  lo  que  decía;  y  así  habiendo recibido  gran  de  gustode  las  simplicidades  de  Sancho Panza,  pusieron  á  Don  Quijote  en  el  carro  como  antes venía.
+El  Canónigo  y  el  Cura  y  el  Barbero  le  dijeron  que haría  muy  bien  en  hacer  lo  que  decía;  y  así  habiendo recibido  gran  de  gustode  las  simplicidades  de  Sancho
+Panza,  pusieron  á  Don  Quijote  en  el  carro  como  antes venía.
 
-La  procesión  volvió  á  ordenarse  y  á  proseguir  su  camino; los  cuadrilleros  no  quisieron  pasar  adelante,  y  el Cura  les  pagó  lo  que  se  les  debía,  el  Canónigo  pidió  al Cura  le  avisase  el  suceso  de  Don  Quijote,  si  sanaba  de su  locura  ó  si  proseguía  en  ella,  y  con  esto  tomó  licencia para  seguir  su  viaje.  En  fin,  todos  se  dividieron  y apartaron,  quedando  solos  el  Cura  y  el  Barbero,  Don Quijote  y  Panza,  y  el  bueno  de  Rocinante,  que  á  todo lo  que  había  visto  estaba  con  tanta  paciencia  como  su amo.
+La  procesión  volvió  á  ordenarse  y  á  proseguir  su  camino; los  cuadrilleros  no  quisieron  pasar  adelante,  y  el Cura  les  pagó  lo  que  se  les  debía,  el  Canónigo  pidió  al Cura  le  avisase  el  suceso  de  Don  Quijote,  si  sanaba  de su  locura  ó  si  proseguía  en  ella,  y  con  esto  tomó  licencia para  seguir  su  viaje.  En  fin,  todos  se  dividieron  y apartaron,  quedando  solos  el  Cura  y  el  Barbero,  Don
+Quijote  y  Panza,  y  el  bueno  de  Rocinante,  que  á  todo lo  que  había  visto  estaba  con  tanta  paciencia  como  su amo.
 
 El  boyero  unció  sus  bueyes  y  acomodó  á  Don  Quijote sobre  un  haz  de  heno,  y  con  acostumbrada  flema  siguió el  camino  qne  el  Cura  quiso,  y  á  cabo  de  seis  días  llegaron á  la  aldea  de  Don  Quijote,  á  donde  entraron  en la  mitad  del  día,  que  acertó  á  ser  domingo,  y  la  gente estaba  toda  en  la  plaza,  por  la  mitad  de  la  cual  atra. veso  el  carro  de  Don  Quijote.  Acudieron  todos  á  ver  lo
 
@@ -5120,7 +5352,8 @@ El  boyero  unció  sus  bueyes  y  acomodó  á  Don  Quijote sobre  un  haz  d
 que  en  el  carro  venía,  y  cuando  conocieron  á  su  compatriota quedaron  maravillados,  y  un  muchacho  acudió corriendo  á  dar  las  nuevas  á  su  ama  y  á  su  sobrina,  de que  su  tío  y  su  señor  venía  flaco  y  amarillo,  y  tendido sobre  un  montón  de  heno,  y  sobre  un  carro  de  bueyes.
 Cosa  de  lástima  fué  oir  los  gritos  que  las  ''os  pobres señoras  alzaron,  las  bofetadas  que  se  dieron,  las  laaldiciones  que  de  nuevo  echaron  á  los  malditos  libros  de caballerías,  todo  lo  cual  se  renovó  cuando  vieron  entrar á  Don  Quijote  por  sus  puertas.
 
-Á  las  nuevas  de  esta  venida  de  Don  Quijote  acudió  la miyer  de  Sancho  Panza,  que  ya  había  sabido  que  había ido  con  él  sirviéndole  de  escudero,  y  así  como  vio  á Sancho,  lo  primero  que  le  preguntó  fué  que  si  venía bueno  el  asno.  Sancho  respondió  que  venía  mejor  que su  amo.
+Á  las  nuevas  de  esta  venida  de  Don  Quijote  acudió  la miyer  de  Sancho  Panza,  que  ya  había  sabido  que  había ido  con  él  sirviéndole  de  escudero,  y  así  como  vio  á
+Sancho,  lo  primero  que  le  preguntó  fué  que  si  venía bueno  el  asno.  Sancho  respondió  que  venía  mejor  que su  amo.
 
 — Gracias  sean  dadas  á  Dios,  replicó  ella,  que  tanto bien  me  ha  hecho;  pero  contadme  ahora,  amigo,  ¿qué bien  habéis  sacado  de  vuestras  escuderías?  ¿Qué  saboyana '  me  traéis  á  mí?  ¿Qué  zapatos  á  vuestros  hijos?
 
@@ -5153,7 +5386,8 @@ t  Verbo  anticuado  que  significa  acongojarse,  apurarse,  apesadumbrarse, et
 
 SU  antiguo  lecho.  Mirábalas  él  con  ojos  atravesados,  y no  acababa  de  entender  en  qué  parte  estaba.  El  Cura encargó  á  la  Sobrina  tuviese  gran  cuenta  con  regalar  á su  tío,  y  que  estuviesen  alerta  de  que  otra  vez  no  se les  escapase,  contando  lo  que  había  sido  menester  para traerle  á  su  casa.  Aquí  alzaron  las  dos  de  nuevo  los  gritos al  cielo,  allí  se  renovaron  las  maldiciones  de  los libros  de  caballerías,  allí  pidieron  al  cielo  que  confundiese en  el  centro  del  abismo  á  los  autores  de  tantas mentiras  y  disparates.  Finalmente,  ellas  quedaron  confusas, y  temerosas  de  que  se  habían  de  ver  sin  su  amo y  tío  en  el  mismo  punto  que  tuviese  alguna  mejoría,  y así  fué  como  ellas  se  lo  imaginaron.
 
-Pero  el  autor  de  esta  historia,  puesto  que  con  curiosidad y  diligencia  ha  buscado  los  hechos  que  Don  Quijote hizo  en  su  tercera  salida,  no  ha  podido  hallar  noticias de  ellos,  á  lo  menos  por  escrituras  auténticas;  sólo la  fama  ha  guardado  en  las  memorias  de  la  Mancha que  Don  Quijote  la  tercera  vez  que  salió  de  su  casa  ftié á  Zaragoza,  donde  se  halló  en  unas  famosas  justas  que en  aquella  ciudad  se  hicieron,  y  allí  le  pasaron  cosas dignas  de  su  valor  y  buen  entendimiento.  Ni  de  su  fin y  acabamiento  pudo  alcanzar  cosa  alguna,  ni  la  alcanzara ni  supiera,  si  la  buena  suerte  no  le  deparara  un antiguo  médico ,  que  tenía  en  su  poder  una  caja  de plomo,  que  según  él  dijo,  se  había  hallado  en  los  cimientos desbaratados  de  una  antigua 'ermita  que  se renovaba;  en  la  cual  caja  se  habían  hallado  unos  pergaminos escritos  con  letras  góticas  pero  en  versos castellanos,  que  contenían  muchas  de  sus  hazañas,  y daban  noticia  de  las  prendas  de  Dulcinea  del  Toboso, de  la  figura  de  Rocinante,  de  la  fidelidad  de  Sancho Panza,  y  de  la  sepultura  del  mismo  Don  Quijote^  con diferentes  epitafios  y  elogios  de  su  vida  y  costumbres.
+Pero  el  autor  de  esta  historia,  puesto  que  con  curiosidad y  diligencia  ha  buscado  los  hechos  que  Don  Quijote hizo  en  su  tercera  salida,  no  ha  podido  hallar  noticias de  ellos,  á  lo  menos  por  escrituras  auténticas;  sólo la  fama  ha  guardado  en  las  memorias  de  la  Mancha que  Don  Quijote  la  tercera  vez  que  salió  de  su  casa  ftié á  Zaragoza,  donde  se  halló  en  unas  famosas  justas  que en  aquella  ciudad  se  hicieron,  y  allí  le  pasaron  cosas dignas  de  su  valor  y  buen  entendimiento.  Ni  de  su  fin y  acabamiento  pudo  alcanzar  cosa  alguna,  ni  la  alcanzara ni  supiera,  si  la  buena  suerte  no  le  deparara  un antiguo  médico ,  que  tenía  en  su  poder  una  caja  de plomo,  que  según  él  dijo,  se  había  hallado  en  los  cimientos desbaratados  de  una  antigua 'ermita  que  se renovaba;  en  la  cual  caja  se  habían  hallado  unos  pergaminos escritos  con  letras  góticas  pero  en  versos castellanos,  que  contenían  muchas  de  sus  hazañas,  y daban  noticia  de  las  prendas  de  Dulcinea  del  Toboso, de  la  figura  de  Rocinante,  de  la  fidelidad  de  Sancho
+Panza,  y  de  la  sepultura  del  mismo  Don  Quijote^  con diferentes  epitafios  y  elogios  de  su  vida  y  costumbres.
 
 i:x^i>iOj5>
 
@@ -5163,7 +5397,8 @@ Prólogo «  21
 
 Capítulo  I.  Que  trata  de  la  condición  y  ejercicio del  famoso  hidalgo  Don  Quijote  de la  Mancha «  gg
 
-«  II.  Que  trata  de  la  primera  salida  que de  su  tierra  hizo  el  ingenioso  Don Quijote «  il
+«  II.  Que  trata  de  la  primera  salida  que de  su  tierra  hizo  el  ingenioso  Don
+Quijote «  il
 
 «  III.  Donde  se  cuenta  la  graciosa  manera que  tuvo  Don  Quijote  en  armarse caballero «  50
 
@@ -5177,9 +5412,11 @@ la  desgracia  de  nuestro  caballero.     .      «         68
 «  VI.  Del  donoso  y  grande  escrutinio que  el  Cura  y  el  Barbero  hicieron en  la  librería  de  nuestro  ingenioso
 hidalgo «         74
 
-«  VII.  De  la  segunda  salida  de  nuestro buen  caballero  Don  Quijote  de  la Mancha «  84
+«  VII.  De  la  segunda  salida  de  nuestro buen  caballero  Don  Quijote  de  la
+Mancha «  84
 
-«  VIII.  Del  buen  suceso  que  el  valeroso Don  Quijote  tuvo  en  la  espantable  y jamás  imaginada  aventura  de  los molinos  de  viento,  con  otros  sucesos
+«  VIII.  Del  buen  suceso  que  el  valeroso
+Don  Quijote  tuvo  en  la  espantable  y jamás  imaginada  aventura  de  los molinos  de  viento,  con  otros  sucesos
 dignos  de  felice  recordación.  .     .     .       «  92
 
 <  IX.  Donde  se  concluye  y  da  fin  lí  la  es-
@@ -5204,16 +5441,21 @@ ses «        126
 «  XIII.  De  como  ftié  curado  el  ingenioso hidalgo  en  la  venta  que  el  imagina-
 ba ser  castillo «        136
 
-«  XIV.  Donde  se  prosiguen  los  innumerables trabajos  que  el  bravo  Don Quijote  y  su  buen  escudero  Sancho Panza  pasaron  en  la  venta,  que  por
+«  XIV.  Donde  se  prosiguen  los  innumerables trabajos  que  el  bravo  Don
+Quijote  y  su  buen  escudero  Sancho
+Panza  pasaron  en  la  venta,  que  por
 su  mal  pensó  qae  era  castillo.      .     .       «        140
 
-«  XV.  Donde  se  cuentan  las  razones  que pasó  Sancho  Panza  con  su  señor  Don Quijote  con  otras  aventuras  dignas
+«  XV.  Donde  se  cuentan  las  razones  que pasó  Sancho  Panza  con  su  señor  Don
+Quijote  con  otras  aventuras  dignas
 de  ser  contadas «        147
 
-«  XVI.  De  las  discretas  razones  que Sancho  pasaba  con  su  amo,  y  de  la aventura  que  le  sucedió  con  un  cuerpo muerto,  con  otros  acontecimien-
+«  XVI.  De  las  discretas  razones  que
+Sancho  pasaba  con  su  amo,  y  de  la aventura  que  le  sucedió  con  un  cuerpo muerto,  con  otros  acontecimien-
 tos famosos «        174
 
--^  «  XVII.  De  la  jamás  vista  ni  oída aventura  que  con  más  poco  peligro fué  acabada  del  famoso  caballero  en el  mundo,  como  la  acabó  el  valeroso Don  Quijote  de  la  Mancha.  ...  «  175 ..  «  XVIII.  Que  trata  de  la  aventura  y  rica ganancia  del  yelmo  de  Mambrino, con  otras  cosas  sucedidas  á  nuestro
+-^  «  XVII.  De  la  jamás  vista  ni  oída aventura  que  con  más  poco  peligro fué  acabada  del  famoso  caballero  en el  mundo,  como  la  acabó  el  valeroso
+Don  Quijote  de  la  Mancha.  ...  «  175 ..  «  XVIII.  Que  trata  de  la  aventura  y  rica ganancia  del  yelmo  de  Mambrino, con  otras  cosas  sucedidas  á  nuestro
 invencible  caballero «        192
 
 ÍNDICE  897
@@ -5222,7 +5464,8 @@ Capítulo  XIX.  De  la  libertad  que  dio  Don  Qui-     —
 jote  á  muchos  desdichados  que  mal de  su  grado  los  llevaban  donde  no
 quisieran  ir pág.    206
 
-«  XX.  De  lo  que  sucedió  al  famoso  Don Quijote  en  Sierra  Morena,  que  fué una  de  las  más  famosas  aventuras que  en  esta  verdadera  historia  se
+«  XX.  De  lo  que  sucedió  al  famoso  Don
+Quijote  en  Sierra  Morena,  que  fué una  de  las  más  famosas  aventuras que  en  esta  verdadera  historia  se
 cuentan «        219
 
 «         XXI.  Que  trata  de  las  extrañas  cosas  — -
@@ -5235,10 +5478,12 @@ rena  «        251
 «  XXIII.  De  como  salieron  con  sii  intención el  Cura  y  el  Barbero  y  del gracioso  artificio  y  orden  que  se  tuvo en  sacar  á  nuestro  caballero  de la  asperísima  penitencia  en  que  se
 había  puesto «        260
 
-«  XXIV.  Que  trata  de  la  discreción  de Dorotea,  con  otras  cosas  de  mucho
+«  XXIV.  Que  trata  de  la  discreción  de
+Dorotea,  con  otras  cosas  de  mucho
 gusto  y  pasatiempo «        276
 
-«  XXV.  De  los  sabrosos  razonamientos que  pasaron  entre  Don  Quijote  y Sancho  Panza  su  escudero,  con  otros
+«  XXV.  De  los  sabrosos  razonamientos que  pasaron  entre  Don  Quijote  y
+Sancho  Panza  su  escudero,  con  otros
 sucesos «        288
 
 «  XXVI.  Que  trata  de  lo  que  sucedió  en la  venta  á  toda  la  cuadrilla  de  Don
@@ -5274,7 +5519,8 @@ FIN    DEL   ÍNDICE
 
 ÜST    0U\  i^
 
-University  of  Toronto Library
+University  of  Toronto
+Library
 
 I
 
@@ -5292,4 +5538,5 @@ THIS
 
 POCKET
 
-Acmé  Library  Card  Pocket LOWE-MARTIN  CO,  UMITED
+Acmé  Library  Card  Pocket
+LOWE-MARTIN  CO,  UMITED

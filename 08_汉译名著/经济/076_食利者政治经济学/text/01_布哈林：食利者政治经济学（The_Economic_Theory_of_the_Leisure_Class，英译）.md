@@ -15,9 +15,11 @@ src_sha256: "d9e1ecd586e4a9c3398392439eff638f9d0e299117a224f5d35b40ec89509862"
 
 # 布哈林：食利者政治经济学（The Economic Theory of the Leisure Class，英译）
 
-DELHI UNIVERSITY LIBRARY
+DELHI UNIVERSITY
+LIBRARY
 
-THE GIFT OF THE FORD FOUNDATION
+THE GIFT OF
+THE FORD FOUNDATION
 
 I
 
@@ -181,9 +183,15 @@ PREFACE TO THE RUSSIAN EDITION
 
 . This book was completed in the fall of 1914. The Introduction was written in August and September of that year.
 
-I had long been occupied with the plan of formulating a systematic criticism of the theoretical economy of the new bourgeoisie. For this purpose, I went to Vienna after succeeding in making my escape from Siberia; I there attended the lectures of Professor Bohm-Bawerk (1851-1914), of the University of Vienna. In the library of the University of Vienna, I went through the literature of the Austrian theorists. I was not permitted, however, to finish this work in Vienna, since the Austrian Government had me imprisoned in a fortress just before the outbreak of the World War, while its arguses were entrusted with the task of subjecting my manuscript to careful examination. In Switzerland, to which I repaired after my deportation from Austria, I had an opportunity to study the Lausanne School (Walras), as well as the older economists, at the library of the University of Lausanne, and thus to trace the theory of marginal utility to its roots. At Lausanne, I also made an exhaustive study of the Anglo-American economists. Political activities took me to Stockholm, where the Royal Library and the special economic library of the Higher Commercial School (Handelshdgskolan) afforded me an opportunity to continue my study of the later bourgeois political economy. My arrest in Sweden and my deportation to Norway brought me to the library of the Nobel Institute at Christiania; after reaching the United States, I was enabled to study the American economic literature even more thoroughly in the New York Public Library.
+I had long been occupied with the plan of formulating a systematic criticism of the theoretical economy of the new bourgeoisie. For this purpose, I went to Vienna after succeeding in making my escape from Siberia; I there attended the lectures of Professor Bohm-Bawerk (1851-1914), of the University of Vienna. In the library of the University of Vienna,
+I went through the literature of the Austrian theorists. I was not permitted, however, to finish this work in Vienna, since the Austrian Government had me imprisoned in a fortress just before the outbreak of the World War, while its arguses were entrusted with the task of subjecting my manuscript to careful examination. In Switzerland, to which I repaired after my deportation from Austria, I had an opportunity to study the
+Lausanne School (Walras), as well as the older economists, at the library of the University of Lausanne, and thus to trace the theory of marginal utility to its roots. At Lausanne, I also made an exhaustive study of the Anglo-American economists. Political activities took me to Stockholm, where the
+Royal Library and the special economic library of the Higher
+Commercial School (Handelshdgskolan) afforded me an opportunity to continue my study of the later bourgeois political economy. My arrest in Sweden and my deportation to Norway brought me to the library of the Nobel Institute at
+Christiania; after reaching the United States, I was enabled to study the American economic literature even more thoroughly in the New York Public Library.
 
-For a long time the manuscript of this book could not be found- in Christiania (now Oslo) , where I had left it, and it is only due to the most painstaking efforts of my friend, the Npfwegian communist, Arvid C. Hansen, that it was found and brought to Soviet Russia in February, 1919. I have since
+For a long time the manuscript of this book could not be found- in Christiania (now Oslo) , where I had left it, and it is only due to the most painstaking efforts of my friend, the
+Npfwegian communist, Arvid C. Hansen, that it was found and brought to Soviet Russia in February, 1919. I have since
 
 8 PREFACE TO TPIE RUSSIAN EDIllON
 
@@ -204,7 +212,10 @@ i:^abilitY to embrace and explain a number of important phenomena to the advanta
 
 It follows that Marxism must give an exhaustive criticism of the latest theories, which must include not only a methodological criticism, but also a sociological criticism, as well as a criticism of the entire system as pursued to its furthest ramifications. It was thus that Marx formulated the problem presented by bourgeois political economy (in his Theorien uber den Mehrwert, edited by Karl Kautsky, fifth edition, 1923, 3 vols.).
 
-While Marxists have as a rule contented themselves with a sociological and methodological criticism of the Austrian School, the bourgeois opponents of this school have criticised it chiefly from the point of view of the incorrectness of certain specific inferences. Only R. Stolzmann, who stands almost alone in this work, has attempted to furnish a complete criticism of Bdhm-Bawerk. In so far as certain fundamental ideas of this author are in close theoretical agreement with Marxism, our criticism of the Austrians resembles that made by Stolzmann. I have considered it my duty to point out agreements between these two criticisms even in cases in which I had arrived at the same conclusions before I became acquainted with Stolzmann’s worlc. However, in spite of his talents, Stolzmann bases his work on an entirely incorrect conception of society as a “purposeful structure”. It is not without reason that R. Liefmann, a very important adherent of the Austrian School, whose profundity he has enhanced and whose peculiarities he presents in a more emphatic form, defends himself against Stolzmann by the method of attacking the latter’s teleology. This teleological point of view, coupled with his most pronounced apologetic tone, prevents Stolzmann from constructing a suitable theoretical frame for his criticism of the Austrian School. Only Marxists can perform this task; it is to do this that I have written the present book.
+While Marxists have as a rule contented themselves with a sociological and methodological criticism of the Austrian
+School, the bourgeois opponents of this school have criticised it chiefly from the point of view of the incorrectness of certain specific inferences. Only R. Stolzmann, who stands almost alone in this work, has attempted to furnish a complete criticism of Bdhm-Bawerk. In so far as certain fundamental ideas of this author are in close theoretical agreement with Marxism, our criticism of the Austrians resembles that made by Stolzmann. I have considered it my duty to point out agreements between these two criticisms even in cases in which I had arrived at the same conclusions before I became acquainted with Stolzmann’s worlc. However, in spite of his talents,
+Stolzmann bases his work on an entirely incorrect conception of society as a “purposeful structure”. It is not without reason that R. Liefmann, a very important adherent of the
+Austrian School, whose profundity he has enhanced and whose peculiarities he presents in a more emphatic form, defends himself against Stolzmann by the method of attacking the latter’s teleology. This teleological point of view, coupled with his most pronounced apologetic tone, prevents Stolzmann from constructing a suitable theoretical frame for his criticism of the Austrian School. Only Marxists can perform this task; it is to do this that I have written the present book.
 
 Our selection of an opponent for our criticism probably does not fscquire discussion, for it is well known that the most powerful opponent of Marxism is the Austrian School.
 
@@ -215,7 +226,8 @@ It may appear unusual that I should publish this book at a nioment when civil wa
 however, have never accepted any obligation to dispontinjje their theoretical work even at periods of the most violent class strnggle, so long as any physical possibility for the performance of such work was at hand. More serious is the objection that it is at least foolish to refute the capitalist theory at a moment when both the object and subject of this theory are being destroyed by the flames of the communist revolution.
 But even such a contention will not hold water, since a criticism of the capitalist system is of the utmost importance for a proper understanding of the events of the present day. And, in so far as a criticism of the bourgeois theories may smooth the path for such an understanding, such criticism has an abstract theoretical value.
 
-Now for a few words as to the form of presentation. I have aimed at the utmost brevity, which probably is the reason for the comparative difficulty of my exposition. On the other hand, I have made many quotations from the Austrians as well as from the mathematical economists, the Anglo-Americans, etc. There is considerable prejudice against this mode of presentation in our Marxist circles, which consider such treatment to be a mark of a merely “bookish” erudition. Yet I have considered it necessary to present evidence from the literature of the history of the subject, which may introduce the reader to the subject and make it easier for him to find his bearings. It is by no means a superfluous matter to leara to know one’s enemy, the less in our country, where he is so little known. My notes in the Appendix dso provide a sort of parallel systematic criticism of the other ramifications of bourgeois theoretical philosophy.
+Now for a few words as to the form of presentation. I have aimed at the utmost brevity, which probably is the reason for the comparative difficulty of my exposition. On the other hand, I have made many quotations from the Austrians as well as from the mathematical economists, the Anglo-Americans, etc. There is considerable prejudice against this mode of presentation in our Marxist circles, which consider such treatment to be a mark of a merely “bookish” erudition. Yet
+I have considered it necessary to present evidence from the literature of the history of the subject, which may introduce the reader to the subject and make it easier for him to find his bearings. It is by no means a superfluous matter to leara to know one’s enemy, the less in our country, where he is so little known. My notes in the Appendix dso provide a sort of parallel systematic criticism of the other ramifications of bourgeois theoretical philosophy.
 
 At this point I should like to express my gratitude to my friend Yuryi Leonidovich Pyatakov, with whom I have often discussed questions of theoretical political economy and who has given me valuable suggestions.
 
@@ -228,7 +240,8 @@ Moscow, February aS, 1919.
 PREFACE TO THE AMERICAN EDITION
 
 . This book was written many years ago. Had the author had more time he would doubtless have rewritten the book with the aid of the many publications that have since appeared.
-Unfortunately he has not the time. Yet he considers it fortunate that this book is now appearing in the United States, since it is the only Marxist work presenting a systematic criticism of the fundamental tendency of bourgeois theoretical philosophy in the field of economics. From this point of view, the book is by no means out of date, and in our opinion is still perfectly valid from the theoretical standpoint. Thoughtful Marxist readers will find in this book a guide to an understanding of the ideologists of the modem bourgeoisie. It will be a comparatively easy matter to fit the most recent bourgeois writers into the scheme outlined in our treatment.
+Unfortunately he has not the time. Yet he considers it fortunate that this book is now appearing in the United States, since it is the only Marxist work presenting a systematic criticism of the fundamental tendency of bourgeois theoretical philosophy in the field of economics. From this point of view, the book is by no means out of date, and in our opinion is still perfectly valid from the theoretical standpoint. Thoughtful
+Marxist readers will find in this book a guide to an understanding of the ideologists of the modem bourgeoisie. It will be a comparatively easy matter to fit the most recent bourgeois writers into the scheme outlined in our treatment.
 
 Moscow, Spring, 1927.
 
@@ -244,7 +257,8 @@ INTRODUCTION
 acterisation OF THE Historical School; logical characterisation OF THE Historical School.
 
 2. The Austrian School; sociological characterisation op
-THE Austrian School; brief logical characterization of the Austrian School.
+THE Austrian School; brief logical characterization of the
+Austrian School.
 
 3. The Anglo-American School.
 
@@ -259,10 +273,12 @@ IS
 
 16 ECONOMIC THEORY OF LEISURE CLASS
 
-their feet when the tendencies revealed and pronounced by Marx recently developed in so swift a manner anid on so magnificent a scale that only blind men could fail to observe the victorious advance of large-scale industry. Wliile certain good-natured persons considered the stock corporations to be merely an evidence of a “democratisation of capital” and regarded them, in their fond delusion, as a guarantee of social peace and general prosperity (unfortunately such persons were to be found even in the labour movement), the “economic reality” of the present is destroying this petty bourgeois ideal in the rudest manner. Capital in shares has become a tremendous instrument in the hands of a small band of usurpers to suppress ruthlessly the advance of the “Fourth Estate”.
+their feet when the tendencies revealed and pronounced by
+Marx recently developed in so swift a manner anid on so magnificent a scale that only blind men could fail to observe the victorious advance of large-scale industry. Wliile certain good-natured persons considered the stock corporations to be merely an evidence of a “democratisation of capital” and regarded them, in their fond delusion, as a guarantee of social peace and general prosperity (unfortunately such persons were to be found even in the labour movement), the “economic reality” of the present is destroying this petty bourgeois ideal in the rudest manner. Capital in shares has become a tremendous instrument in the hands of a small band of usurpers to suppress ruthlessly the advance of the “Fourth Estate”.
 This alone is sufficient to show how important an instrument of knowledge is the theoretical structure raised by Marx.
 
-But further, even such phenomena in capitalist development as have only now become evident can be grasped only with the aid of the Marxist analysis. (Rudolf Hilferding’s Das Finanzkapital will be found very useful in this connection.) The rise of enormous producing organizations, of syndicates and trusts, the establishment of banking organizations, of liitherto unlmown immensity, the penetration of banking capital into industry, and the hegemony of financial capital in the entire economic and political life of the advanced capitalist countries — all these are merely a combination of the development of the tendencies pointed out by Marx. The domination of financial capital merely accelerates tenfold the tendency toward concentration and transfonns production into social production, already mature for its subjection to social control. To be sure, bourgeois scholars recently declared that the organization of industrial trusts would put an end to the anarchy in production and eliminate crises. But, alas, the capitalist organism continues to be subject to its periodical convulsions, and only very simple people can still believe that capitalism can be cured with the aid of reformist patchwork.
+But further, even such phenomena in capitalist development as have only now become evident can be grasped only with the aid of the Marxist analysis. (Rudolf Hilferding’s
+Das Finanzkapital will be found very useful in this connection.) The rise of enormous producing organizations, of syndicates and trusts, the establishment of banking organizations, of liitherto unlmown immensity, the penetration of banking capital into industry, and the hegemony of financial capital in the entire economic and political life of the advanced capitalist countries — all these are merely a combination of the development of the tendencies pointed out by Marx. The domination of financial capital merely accelerates tenfold the tendency toward concentration and transfonns production into social production, already mature for its subjection to social control. To be sure, bourgeois scholars recently declared that the organization of industrial trusts would put an end to the anarchy in production and eliminate crises. But, alas, the capitalist organism continues to be subject to its periodical convulsions, and only very simple people can still believe that capitalism can be cured with the aid of reformist patchwork.
 
 The historical mission of the bourgeoisie has already been fulfilled all over the world. It is now approaching* its end.
 There is now ensuing a period of great performances of the proletariat, in which the struggle has already gone beyond
@@ -275,13 +291,19 @@ national boundaries of the state, assuming more and more
 the |6rms of a mass pressure on the ruling classes, and already
 in sight of the final goal. The time at which Marx’s prophecy, namely, that the last hour of capitalist property will have struck, will be fulfilled, is no longer far off. And yet, however emphatically the correctness of Marx’s conception is borne out by the facts, its acceptance among official scholars is not only not advancing, but even declining. While formerly, in backward countries — Russia and to a certain extent Italy, for example — even university professors occasionally flirted with Marx, of course always interpolating their own more or less “significant corrections”, the entire social evolution, the sharpening of class contrasts and the consolidation of all the shades of bourgeois ideology are now causing all to take up the struggle against the ideology of the proletariat, by eliminating these “transition t3rpes” (of economic scholars) and substituting for them the “purely European”, “modern” scholar, his theoretical garment patterned according to the latest Prussian, Austrian, or even Anglo-American fashion.''
 
-The bourgeoisie presented two fundamental tendencies in the economic doctrine which it devised to oppose the ironclad Marxian system: the so called Historical School (Wilhelm Roscher, Eduard Hildebrandt, Karl Knies, Gustav Schmoller, Karl Bucher, etc.), and the Austrian School (Karl Menger, Eugen von Bbhm-Bawerk, Friedrich von Wieser) ; the latter has recently found many adherents. Both tendencies, however, merely express the bankruptcy of bourgeois political economy, but they express this bankruptcy in two quite opposite forms. 'While the former tendency of bourgeois theory went to pieces because it denied the validity of any abstract theory at all, the other tendency sought to construct merely an abstract theory and therefore arrived at a number of extremely ingenious meretricious exceptions, which failed to hold water just at the point where Marx’s theory is particularly strong, namely, in questions as to the dynamics of present-day capitalist soofety. The classical school of political economy, as is well known, attempted to formulate the general, i.e., the “abstract” laws of economic life, and its most prominent representative, David Ricardo, affords astonishing examples of
+The bourgeoisie presented two fundamental tendencies in the economic doctrine which it devised to oppose the ironclad
+Marxian system: the so called Historical School (Wilhelm
+Roscher, Eduard Hildebrandt, Karl Knies, Gustav Schmoller,
+Karl Bucher, etc.), and the Austrian School (Karl Menger,
+Eugen von Bbhm-Bawerk, Friedrich von Wieser) ; the latter has recently found many adherents. Both tendencies, however, merely express the bankruptcy of bourgeois political economy, but they express this bankruptcy in two quite opposite forms. 'While the former tendency of bourgeois theory went to pieces because it denied the validity of any abstract theory at all, the other tendency sought to construct merely an abstract theory and therefore arrived at a number of extremely ingenious meretricious exceptions, which failed to hold water just at the point where Marx’s theory is particularly strong, namely, in questions as to the dynamics of present-day capitalist soofety. The classical school of political economy, as is well known, attempted to formulate the general, i.e., the “abstract” laws of economic life, and its most prominent representative, David Ricardo, affords astonishing examples of
 
 18 ECONOMIC THEORY OF LEISURE CLASS
 
-this abstract-deductive mode of study. The Historical Schqol, on the other hand, makes its appearance as a reaction tq,this “cosmopolitanism” and “perpetualism” of the classical economists.'^
+this abstract-deductive mode of study. The Historical Schqol, on the other hand, makes its appearance as a reaction tq,this
+“cosmopolitanism” and “perpetualism” of the classical economists.'^
 
-There are profound social-economic causes for this difference. The classical theory, with its free trade doctrine, was extremely “national” in spite of its “cosmopolitanism”; it was the necessary theoretical product of English industry. England, obtaining exclusive hegemony in the world market by reason of a number of causes, was not afraid of any competitors and had no need of artificial, i.e., legislative, measures, in order to assure it the victory for its competitors. Therefore English industry was not obliged to make reference to specifically English conditions as an argument for the erection of customs barriers of any kind. The theorists of the English bourgeoisie, tlierefore, had no need to turn their attention to the specific peculiarities of English capitalism; although they represented the interests of English capital, they spoke of the general laws of economic evolution. Quite different is the picture presented by the economic development of the European continent and America.'’
+There are profound social-economic causes for this difference. The classical theory, with its free trade doctrine, was extremely “national” in spite of its “cosmopolitanism”; it was the necessary theoretical product of English industry. England, obtaining exclusive hegemony in the world market by reason of a number of causes, was not afraid of any competitors and had no need of artificial, i.e., legislative, measures, in order to assure it the victory for its competitors. Therefore
+English industry was not obliged to make reference to specifically English conditions as an argument for the erection of customs barriers of any kind. The theorists of the English bourgeoisie, tlierefore, had no need to turn their attention to the specific peculiarities of English capitalism; although they represented the interests of English capital, they spoke of the general laws of economic evolution. Quite different is the picture presented by the economic development of the European continent and America.'’
 
 Germany, the cradle of the Historical School, was a backward and — for the most part — an agricultural country as compared with England. The rising German industries suffered perceptibly from English competition, particularly in the metallurgical industry; while the English bourgeoisie did not need to emphasize national peculiarities in any way, the German bourgeoisie was obliged to give exceptional attention to precisely the peculiarities and the independence of the German evolution, in order to use them as a theoretical foundation for proving the necessity of “nursery tariffs”. The theoretical interest was concentrated precisely on making clear the concrete historical situation and the national limitations; the selection and emphasis of precisely these phases of the economic life was made by theory itself. Considered from a sociological point of view, the Historical School was the ideological expression of this process of growth of 'the German bourgeoisie, which was afraid of English competition, which therefore demanded protection for the national indus-
 
@@ -290,9 +312,12 @@ INTRODUCTION
 19
 
 tri^s, an4 consequently emphasised the national and historical pecujiiarities of Germany, later — in a more general form — of other countries also. Considered from a social-genetic standpoint, both the Classical and the Historical School are “national”, since both are the products of an evolution within historical and territorial limitations; viewed from a logical point of view, however, the classical economists are “cosmopolitan”, while the historical economists are “national”.
-Thus, the German protective tariff movement was the cradle of the Historical School. In its further development, this movement produced a number of nuances, the most important of which, headed by Gustav Schmoller (the so called “Younger Historical” or “Historical-Ethical” School), assumed an agrarian-conservative tinge. Idealization of the transition form in production, particularly of the “patriarchal” relations between landholders and farm workers, the fear of the “proletarian pestilence” and the “red peril” are constantly unmasking those “objective professors” and revealing the social roots of their “pure science”.'* This sociological designation of the Historical School also affords us the corresponding logical characterization.
+Thus, the German protective tariff movement was the cradle of the Historical School. In its further development, this movement produced a number of nuances, the most important of which, headed by Gustav Schmoller (the so called “Younger
+Historical” or “Historical-Ethical” School), assumed an agrarian-conservative tinge. Idealization of the transition form in production, particularly of the “patriarchal” relations between landholders and farm workers, the fear of the “proletarian pestilence” and the “red peril” are constantly unmasking those “objective professors” and revealing the social roots of their “pure science”.'* This sociological designation of the
+Historical School also affords us the corresponding logical characterization.
 
-From the logical point of view, the Historical School is characterised particularly by its negative attitude toward abstract theory. All abstract investigations move this School to profound aversion; it doubts, occasionally denies outright, any possibility of undertaking such investigations; the word “abstract”, as used by this School, means “nonsensical”. Many of these scholars even assume a skeptical attitude toward the most important concept of science as a whole, namely, the concept of “law”, recognising at most the so called “empirical laws” established by the aid of historical, economical and statistical investigations.®
+From the logical point of view, the Historical School is characterised particularly by its negative attitude toward abstract theory. All abstract investigations move this School to profound aversion; it doubts, occasionally denies outright, any possibility of undertaking such investigations; the word
+“abstract”, as used by this School, means “nonsensical”. Many of these scholars even assume a skeptical attitude toward the most important concept of science as a whole, namely, the concept of “law”, recognising at most the so called “empirical laws” established by the aid of historical, economical and statistical investigations.®
 
 There resulted a narrow-minded empiricism, which recoiled from any generalisation at all. The extreme representatives of this School rnade it their watchword to collect concrete historical material and postpone indefinitely the work of generalising ’and of theory. Thus, Gustav Schmoller, the recognised head of the Historical School, characterises the “younger generation” as follows: “The difference between the Younger
 
@@ -300,7 +325,8 @@ There resulted a narrow-minded empiricism, which recoiled from any generalisatio
 
 Historical School and him [Roscher. — N.B.] is in |hat tl^^y
 refuse to generalise so swiftly, that they feel a need to advance from a polyhistorical gathering of facts to special investigations of the various epochs, opinions, and economic conditions.
-They demand, in the first place, economic monographs. They would rather explain, to begin with, the history of the individual economic institutions than that of political economy or world economy as a whole. They start witli a severe method of investigation of legal history, but wish to supplement their book knowledge by travel and by means of their own understandings, to which they add the results of philosophical and psychological science.” (Gustav Schmoller; Gnmdriss der Allgemeinen Volkswirtschaftslehre, Leipzig, 1908, p. 119.)
+They demand, in the first place, economic monographs. They would rather explain, to begin with, the history of the individual economic institutions than that of political economy or world economy as a whole. They start witli a severe method of investigation of legal history, but wish to supplement their book knowledge by travel and by means of their own understandings, to which they add the results of philosophical and psychological science.” (Gustav Schmoller; Gnmdriss der
+Allgemeinen Volkswirtschaftslehre, Leipzig, 1908, p. 119.)
 This attitude, opposed in principle to all abstract method, is still dominant in Germany. In 1908, Schmoller again declared: “We are still largely concerned with preparatory work and with the collection of material.” (Schmoller, ibid., p. 123.)
 
 Another peculiarity of the “historical tendency” is also connected with its demand for concrete facts: This School does not separate the social-economic life at all from the other phases of the process of life, particularly from law and custom, in spite of the fact that the purposes of knowledge would be best served by such a division.” This point of view is again a result of their aversion to all abstraction; for, as a matter of fact, the life process of society is a single stream; there is in reality only one history, not a number of histories — a history of law, of economy, of customs, etc. It is only with the aid of the abstractions of science that we can divide this single life into parts, artificially emphasising certain series of phenomena and grouping them according to specific traits. Logically, therefore, he who is opposed to abstraction in general should also be opposed to a division between economy and law and custom. But this standpoint would, of course, be untenable.
@@ -320,7 +346,8 @@ The accumulation of material of many kinds therefore leads rather to obstructing
 
 A number of descriptive historical works have been published as a result of the activity of the Historical School: the histories of prices, of wages, of credit, of money, etc.; yet these works contribute not in the slightest degree toward advancing the theory of price or of value, the theory of wages, of money circulation, etc. But it must be clear to everyone that the two fields are quite distinct. “It is one thing to set up statistics of prices in the Hamburg or London markets during the last thirty years and quite a different thing to construct a general theory of value and price as is contained in the works of Galiani, Condillac, and David Ricardo.” (Luigi
 
-22 ECONOMIC THEORY OF l.EISURE CLASS Cossa; Iniroduzione alio Studio dell’ Economica Politica,
+22 ECONOMIC THEORY OF l.EISURE CLASS
+Cossa; Iniroduzione alio Studio dell’ Economica Politica,
 
 r ^ ^
 
@@ -328,22 +355,29 @@ Milano, 1892, p. 15.)
 
 It is precisely this negation of a “general theory” that would deny the right of political economy to be called an independent theoretical discipline.
 
-Science in general may pursue either one of two, goals; it either describes things actually existing at a certain time and in a certain place, or it attempts to derive the laws of phenomena when such are capable of expression in the formula: if A, B and C are present, D must follow. In the first case, science is idiographic in character; in the second, it is nomographic.®
+Science in general may pursue either one of two, goals; it either describes things actually existing at a certain time and in a certain place, or it attempts to derive the laws of phenomena when such are capable of expression in the formula: if A,
+B and C are present, D must follow. In the first case, science is idiographic in character; in the second, it is nomographic.®
 
 It is clear that the theory of political economy is of the second type of science; its object is chiefly to solve nomographic tasks, but since the Historical School scorns to set up general laws, it practically destroys political economy as a science and replaces it with a “mere description” of idiographic type; in other words, it makes this science identical with economic history and economic statistics, with idiography par excellence. This science was unable to find a place for its only correct idea — evolution — within the framework of theoretical investigation, ahd therefore the science, like the Biblical figtree, has remained unfruitful. Its positive importance is to be found only in the collecting of materials for theoretical treatment, and in this sense the labours of the Historical School are quite valuable. It is sufficient to point out only the important works issued by the Verein jiir Sozialpolitik on the subjects of handicraft, petty trade, and the agricultural proletariat.®
 
-Karl Menger, the father of the Austrian School, has given an excellent characterisation of this School: “The point of departure, as well as the highest achievement of its [the Historical School’s. — evolution, is an external combination of solid historical knowledge and a careful but leaderless eclecticism in the domain of our science.” (Karl Menger: Die Irrtumer des Historismus in der deutschen N ationalokonomie, Vienna, 1884, Vorwort, p. IV.)
+Karl Menger, the father of the Austrian School, has given an excellent characterisation of this School: “The point of departure, as well as the highest achievement of its [the Historical School’s. — evolution, is an external combination of solid historical knowledge and a careful but leaderless eclecticism in the domain of our science.” (Karl Menger: Die
+Irrtumer des Historismus in der deutschen N ationalokonomie,
+Vienna, 1884, Vorwort, p. IV.)
 
-Quite different is the picture presented by the 'Austrian School, which entered the field of science as a pronounced opponent of historicism. In the polemical conflict which was
+Quite different is the picture presented by the 'Austrian
+School, which entered the field of science as a pronounced opponent of historicism. In the polemical conflict which was
 
 INTRODUCTION
 
 23
 
-fought most bitterly between Karl Menger and Gustav Schmoller,' tlib new theorists of the bourgeoisie rather thoroughly unmasked the fundamental errors of their predecessors; they demanded, in turn, a recognition of “typical phenomena”, of “general laws” (in fact, of “exact laws”, according to the terminology of Karl Menger). After carrying off a number of victories over the Historical School, the Austrian School, represented by Bohm-Bawerk, proceeded to demolish Marxism, and announced the complete theoretical fallacy of the latter.
-The Marxian theory is “not alone incorrect, but, when examined as to its theoretical value, must be assigned to one of the last places among all theories of interest.” (Bohm-Bawerk, Kapital und Kapitalzins, p. 517.) Such was the judgment of Bohm-Bawerk.
+fought most bitterly between Karl Menger and Gustav Schmoller,' tlib new theorists of the bourgeoisie rather thoroughly unmasked the fundamental errors of their predecessors; they demanded, in turn, a recognition of “typical phenomena”, of
+“general laws” (in fact, of “exact laws”, according to the terminology of Karl Menger). After carrying off a number of victories over the Historical School, the Austrian School, represented by Bohm-Bawerk, proceeded to demolish Marxism, and announced the complete theoretical fallacy of the latter.
+The Marxian theory is “not alone incorrect, but, when examined as to its theoretical value, must be assigned to one of the last places among all theories of interest.” (Bohm-
+Bawerk, Kapital und Kapitalzins, p. 517.) Such was the judgment of Bohm-Bawerk.
 
-It is no cause for surprise, therefore, that this new effort of bourgeois ideologists should have come into a sharp clash with the ideology of the proletariat. The bitterness of this conflict is a necessary result of the formal similarity between this new attempt at abstract theory and Marxism, in so far as Marxism makes use of abstract method, while in essence the new system is in complete opjsosition to Marxism. This may be explained, furthermore, by tlie fact that the new theory is a child of the bourgeoisie on its last legs — a bourgeoisie whose experience of life, and therefore whose ideology, is far removed from the experience of life of the working class.
+It is no cause for surprise, therefore, that this new effort of bourgeois ideologists should have come into a sharp clash with the ideology of the proletariat. The bitterness of this conflict is a necessary result of the formal similarity between this new attempt at abstract theory and Marxism, in so far as
+Marxism makes use of abstract method, while in essence the new system is in complete opjsosition to Marxism. This may be explained, furthermore, by tlie fact that the new theory is a child of the bourgeoisie on its last legs — a bourgeoisie whose experience of life, and therefore whose ideology, is far removed from the experience of life of the working class.
 
 We shall not dwell at length in this chapter on the logical characterisation of the Austrian School, since we intend to revert to it later. We shall here make only the attempt to present the fundamental outlines of a sociological description of the Austrian School.
 
@@ -368,12 +402,14 @@ income from securities, there are a number of different shades; the^jJctreme typ
 Furthermore, there are persons who have invested their fortunes in real estate and draw permanent and secure incomes from the latter. These categories are not even troubled by the disturbance of the Stock Exchange, while shareholders, being closely connected with the ups and downs of speculation, may, in a single day, either lose everything or become rich men.
 While these persons are thus living the life of the market, beginning in the morning with attendance at the Exchange and ending in the evening with a perusal of the quotations and the commercial supplements, the groups enjoying the income of gilt-edged securities have severed this bond connecting them with the social-economic life and have emerged from the sphere of circulation. Furthermore, the more highly developed the credit system, the more elastic it has become, the greater is the possibility of “growing fat” and becoming “indolent and inactive”. The capitalist mechanism itself takes care of this matter; by making the organisational functioning of a considerable number of entrepreneurs socially superfluous, it simultaneously eliminates these “superfluous elements” from the immediate operations of the economic life. These elements are secreted to the surface of the economic life like the “circles of fat on the surface of the soup” — ^to use Sombart’s apt expression.
 
-And it must be remembered that the owners of gilt-edged securities do not represent a decreasing stream of the bourgeoisie of coupon-cutters, but that, on the contrary, this stream is constantly increasing. “The bourgeoisie is being transformed into rentiers who have about the same relation to the great financial institutions as they have to the State whose obligations they acquire; in both cases, they are paid their interest and have nothing else to worry about. As a result, this tendency of the bourgeoisie to transfer their fortunes to the State obvioysly must now be really increasing . . . since . . . the State presents the admitted advantage of greater security.
+And it must be remembered that the owners of gilt-edged securities do not represent a decreasing stream of the bourgeoisie of coupon-cutters, but that, on the contrary, this stream is constantly increasing. “The bourgeoisie is being transformed into rentiers who have about the same relation to the great financial institutions as they have to the State whose obligations they acquire; in both cases, they are paid their interest and have nothing else to worry about. As a result, this tendency of the bourgeoisie to transfer their fortunes to the State obvioysly must now be really increasing . . . since . . . the
+State presents the admitted advantage of greater security.
 
 26 ECONOMIC THEORY OE LEISURE CLASS
 
 A company shai'e no doubt offers chances of gain not afforded by the State obligations, but also immense possibilities of^ loss.
-It must be borne in mind that tlie bourgeoisie annually produces a considerable surplus of capital; but even in periods of industrial booms only a small part of this surplus capital is absorbed by new issues of shares; by far the greater part is invested in national loans, municipal obligations, mortgages, and other securities affording fixed interest,” (Parvus: Dcr Staat, die Industrie tatd der Sozialismus, Dresden, pp. 103-4.)
+It must be borne in mind that tlie bourgeoisie annually produces a considerable surplus of capital; but even in periods of industrial booms only a small part of this surplus capital is absorbed by new issues of shares; by far the greater part is invested in national loans, municipal obligations, mortgages, and other securities affording fixed interest,” (Parvus: Dcr
+Staat, die Industrie tatd der Sozialismus, Dresden, pp. 103-4.)
 
 This stratum of the bourgeoisie is distinctly parasitical; it develops the same psychological traits as may be found in the decayed nobility at the end of the ancien regime and the heads of the financial aristocracy of the same epoch.“ The most characteristic trait of this stratum, one which sharply distinguishes it both from the proletariat and the other bourgeois types is, as we have already seen, its removal from the economic life. It participates directly neither in the activities of production nor in trade; its representatives often do not even cut their own coupons. The “sphere of activities” of these rentiers may perhaps be most generally termed the sphere of consumption. Consumption is the basis of the entire life of the rentiers and the “psychology of pure consumption” imparts to this life its specific style. The consuming rentier is concerned only with riding mounts, with expensive rugs, fragrant cigars, tlie wine of Tokay. A rentier, if he speaks of work at all means the “work” of picking flowers or calling for a ticket at the box office of the opera.^^ Production, the work necessary for the creation of material commodities, lies beyond his horizon and is therefore an accident in his life.
 There is no mention of genuine active work for him; his whole psychology presents only passive shades ; the philosophy, the Eesthetics of these rentiers, is purely descriptive in character; they completely lack the active element so typical of the ideology of the proletariat. For the proletariat lives in the sphere of production, comes in direct contact with “matter”, from which it is transformed into “material”, into an object of labour. The proletariat is an eye-witness to thb gigantic growth of the production forces of capitalist society, .of the new and more and more complicated machine technology,
@@ -404,19 +440,23 @@ sentence in some theory, to expose its social substructure, this suli)^tructure 
 
 Turning to the Austrian School and to its most prominent representative, Bdhm-Bawerk, we shall find that the psychological traits of the rentiers, as described above, here present their logical equivalents.
 
-In the first place, we here find for the first time a consistent carrying out of the point of view of constmption. The initial stage in the development of bourgeois political economy, which arose during the rule of commercial capital (mercantilism), is characterised by the fact that it considers economic phenomena from the point of view of exchange. “It is quite characteristic of tlie bourgeois horizon, which is entirely bounded by the craze for makmg money,” says Karl Marx, “not to see in the character of the mode of production the basis of the corresponding mode of circulation, but vice versa.”
+In the first place, we here find for the first time a consistent carrying out of the point of view of constmption. The initial stage in the development of bourgeois political economy, which arose during the rule of commercial capital (mercantilism), is characterised by the fact that it considers economic phenomena from the point of view of exchange. “It is quite characteristic of tlie bourgeois horizon, which is entirely bounded by the craze for makmg money,” says Karl Marx,
+“not to see in the character of the mode of production the basis of the corresponding mode of circulation, but vice versa.”
 
-The following stage corresponded to an epoch in which capital had become the organizer of production. The ideological expression of this condition was the Classical School which considered economic problems from the point of view of production (the “labour theories” of Adam Smith and David Ricardo) and placed the emphasis on their theoretical investigation of production. This point of view was taken over from the classics by the proletarian political economy. On the other hand, the bourgeois rentier finds his task in a solution of the problem of consumption. And it is this point of view which constitutes the fundamental, most characteristic, and the newest theoretical position of the Austrian School, as well as of those tendencies related to it. Even though the Austrian theory may merely be a continuation of a theoretical tendency of earlier origin, there is no doubt that the theories which made the consumption and the consumption value of “commodities” the basis of their analysis, never found such ready acceptance in the official strata of the science as did the
+The following stage corresponded to an epoch in which capital had become the organizer of production. The ideological expression of this condition was the Classical School which considered economic problems from the point of view of production (the “labour theories” of Adam Smith and David
+Ricardo) and placed the emphasis on their theoretical investigation of production. This point of view was taken over from the classics by the proletarian political economy. On the other hand, the bourgeois rentier finds his task in a solution of the problem of consumption. And it is this point of view which constitutes the fundamental, most characteristic, and the newest theoretical position of the Austrian School, as well as of those tendencies related to it. Even though the Austrian theory may merely be a continuation of a theoretical tendency of earlier origin, there is no doubt that the theories which made the consumption and the consumption value of “commodities” the basis of their analysis, never found such ready acceptance in the official strata of the science as did the
 
 30 ECONOMIC THEORY OF LEISURE CLASS
 
 Austrian School. It is only the latest stage of evolution that has created, in the rentier psychology of the modern bouji'^eois, a firm foundation for those theories.^^
 
-This crass individualism is likewise neatly parallelled in the “subjectivist-psychological” method of the new tendency. To be sure, the theorists of the bourgeoisie had assumed an individualistic attitude even in earlier periods ; they always enjoy making references to Robinson Crusoe. Even the representatives of the “labour value theories” based their position on individualistic references; their labour value was not, as one might perhaps expect, the social objective law of prices, but the subjective evaluation of the “economic subject” (^the economic man) who evaluates the commodity variously, depending on whether the expenditure of labour has been connected with greater or less inconveniences (for example, Adam Smith).
+This crass individualism is likewise neatly parallelled in the
+“subjectivist-psychological” method of the new tendency. To be sure, the theorists of the bourgeoisie had assumed an individualistic attitude even in earlier periods ; they always enjoy making references to Robinson Crusoe. Even the representatives of the “labour value theories” based their position on individualistic references; their labour value was not, as one might perhaps expect, the social objective law of prices, but the subjective evaluation of the “economic subject” (^the economic man) who evaluates the commodity variously, depending on whether the expenditure of labour has been connected with greater or less inconveniences (for example, Adam Smith).
 It is not until Marx that the labour value assumes the character of a “natural law”, making the exchange of commodities independent of the will of the agents of the modern order of society. Nevertheless, it was only now, and precisely in the doctrine of the Austrian School, that psychologism in political economy, i.e., economic individualism, attained its justification and its completely renewed formulation in political economy.
 (C/. Albert Schatz: L’Individualisme 6 conomique et socialc, 1907, P- S, note.)
 
-Finally, the fear of revolution is expressed in the representatives of the theory of marginal utility in their most pronounced aversion towards everything historical. Their economic categories (according to the opinion of these authors) are declared to be various for all times and epochs ; they never even consider the possibility of an investigation of the laws of evolution of modern capitalist production as a specific historical category, as is the Marxian point of view. On the contrary, such phenomena as profit, interest on capital, etc., are considered eternal attributes of human society. Here we already find the attempt to justify the present conditions. But the weaker the elements of a theoretical knowledge, the louder resounds the voice of the apologist of the capitalist order of Society. “There is nothing in the essence of interest [i.e., of profit. — 'N-B.] that would make it appear unreasonable or
+Finally, the fear of revolution is expressed in the representatives of the theory of marginal utility in their most pronounced aversion towards everything historical. Their economic categories (according to the opinion of these authors) are declared to be various for all times and epochs ; they never even consider the possibility of an investigation of the laws of evolution of modern capitalist production as a specific historical category, as is the Marxian point of view. On the contrary, such phenomena as profit, interest on capital, etc., are considered eternal attributes of human society. Here we already find the attempt to justify the present conditions. But the weaker the elements of a theoretical knowledge, the louder resounds the voice of the apologist of the capitalist order of
+Society. “There is nothing in the essence of interest [i.e., of profit. — 'N-B.] that would make it appear unreasonable or
 
 INTRODUCTION
 
@@ -425,15 +465,18 @@ INTRODUCTION
 unrighteous per se ,” — such is the final conclusion (and, in our option,’ the object) of all of Bbhm-Bawerk’s huge treatise. {Positive Theorie des Kapitals, thii'd edition, vol. i, p. 574.)
 
 We consider the Austrian theory as the ideology of the bourgeois who has already been eliminated from the process of production, the psychology of the declining bourgeois, who has thus immortalized, in his scientifically fruitless theory — as we shall see later — the peculiarities of his failing psychology.
-It is no contradiction of this statement to find that the theory of marginal utility itself, as formulated by the Austrians, is being supplanted at present by the now even more fashionable Anglo-American School, whose most prominent representative is John Bates Clark. The present period of capitalist evolution is an epoch of the utmost exertion of all the forces of the capitalist world. The economic process of the transformation of capital into “finance capital” is again incorporating in the sphere of production a portion of tire bourgeoisie that had held aloof (in so far as banking capital is being absorbed in industry and thus being made an organiser of production) — for instance, the organisers and managers of the trusts, an extremely active type whose political ideology is a militant imperialism and whose philosophy is an active pragmatism.
+It is no contradiction of this statement to find that the theory of marginal utility itself, as formulated by the Austrians, is being supplanted at present by the now even more fashionable
+Anglo-American School, whose most prominent representative is John Bates Clark. The present period of capitalist evolution is an epoch of the utmost exertion of all the forces of the capitalist world. The economic process of the transformation of capital into “finance capital” is again incorporating in the sphere of production a portion of tire bourgeoisie that had held aloof (in so far as banking capital is being absorbed in industry and thus being made an organiser of production) — for instance, the organisers and managers of the trusts, an extremely active type whose political ideology is a militant imperialism and whose philosophy is an active pragmatism.
 This type is very much less individualistic, for it has been trained in organisations of entrepreneurs, which are, after all, a unit in which the personal ambition is to a certain extent relegated to the background. Accordingly, the ideology of this type is somewhat different from that of the rentier; it counts on production; it even applies the “social-organic” method of investigation to the entirety of the social economy.^" The American School is the product of a progressive, and by no means of a declining bourgeoisie; of the two curves now to be observed — that of progressive ascent and that of incipient disintegration — the American School expresses only the former.
-It is not by accident that this School is permeated with tlie American spirit, with the spirit of the land of which Sombart, the minstrel of capitalism, declares; “All that the capitalist spirit can express in the way of consequences has to-day been ' developed to the highest point in the United States.
+It is not by accident that this School is permeated with tlie
+American spirit, with the spirit of the land of which Sombart, the minstrel of capitalism, declares; “All that the capitalist spirit can express in the way of consequences has to-day been ' developed to the highest point in the United States.
 
 32 ECONOMIC THEORY OF LEISURE CLASS
 
 Here its strength is as yet unbroken. Here, for the present, everything is still in a whirlwind of growth.” " X
 
-It is therefore precisely the rentier type which represents the border type of the bourgeoisie, and the theory of marginal utility is the ideology of this border type. From the psychological point of view, this theory is therefore of inte-rest; likewise, from the point of view of logic, since it is obvious, after all, that the American economists view this theory merely as eclectics. For the very reason that the Austrian School is the ideology of the border type of the bourgeoisie, it embodies a complete antithesis to the ideology of the proletariat. The methodological difference between Karl Marx and Bohm-Bawerk may be summarized concisely as follows: objectivism — subjectivism, a historical standpoint — an unhistorical standpoint, the point of view of production — the point of view of consumption. The purpose of this exposition is to provide a logical analysis of this methodological difference, both in the bases of the theory in question, as well as in the entire theoretical work of Bbhm-Bawerk.
+It is therefore precisely the rentier type which represents the border type of the bourgeoisie, and the theory of marginal utility is the ideology of this border type. From the psychological point of view, this theory is therefore of inte-rest; likewise, from the point of view of logic, since it is obvious, after all, that the American economists view this theory merely as eclectics. For the very reason that the Austrian School is the ideology of the border type of the bourgeoisie, it embodies a complete antithesis to the ideology of the proletariat. The methodological difference between Karl Marx and Bohm-
+Bawerk may be summarized concisely as follows: objectivism — subjectivism, a historical standpoint — an unhistorical standpoint, the point of view of production — the point of view of consumption. The purpose of this exposition is to provide a logical analysis of this methodological difference, both in the bases of the theory in question, as well as in the entire theoretical work of Bbhm-Bawerk.
 
 A few words should be said concerning the forerunners of the Austrian School.
 
@@ -442,7 +485,8 @@ This writer comes so close to the modem formulation of the problem as to disting
 
 Similar ideas may be encountered at about the same period in Count Verri, an Italian economist,’^® who also considers value as a resultant of utility and rarity.
 
-In 1831, there appeared a book by Auguste Walras, the father of the famous Leon Walras, entitled De la Nature de la Richesse et de I’Origine de la Valewr, in which the author de-
+In 1831, there appeared a book by Auguste Walras, the father of the famous Leon Walras, entitled De la Nature de la
+Richesse et de I’Origine de la Valewr, in which the author de-
 
 INTRODUCTION
 
@@ -450,20 +494,27 @@ INTRODUCTION
 
 rives yalye from the rarity of useful commodities and seeks to refute those economists who turn their attention only to the utility of the commodities of which “wealth” consists. Owing to the clarity of this fundamental doctrine, the work really is deserving of more attention from the representatives of the new tendency than they have bestowed upon it.
 
-In 1S54, Hermann Gossen ( 1810-1858) presented an exact and lucid defence of the theory of marginal utility, which he formulated mathematically in his work, Entwicklung der Gesetze des menschtichen Verkehrs und der daraus fiiessenden Regain fiir menschliches Handetn. Hermann Gossen was not only seeking “new paths”, but also imparted a carefully devised and finished form to his theory. Many theses ascribed chiefly to the Austrians (Karl Menger) are to be found in Gossen already in perfect formulation, so that we really should regard Gossen as Ae father of the theory of marginal utility.
+In 1S54, Hermann Gossen ( 1810-1858) presented an exact and lucid defence of the theory of marginal utility, which he formulated mathematically in his work, Entwicklung der Gesetze des menschtichen Verkehrs und der daraus fiiessenden
+Regain fiir menschliches Handetn. Hermann Gossen was not only seeking “new paths”, but also imparted a carefully devised and finished form to his theory. Many theses ascribed chiefly to the Austrians (Karl Menger) are to be found in
+Gossen already in perfect formulation, so that we really should regard Gossen as Ae father of the theory of marginal utility.
 Gossen’s work passed entirely unnoticed; the author would have fallen into complete oblivion if he had not been rediscovered in the seventies; the later representatives of the ideas that resemble Gossen’s at once recognized him as the father of the school. Gossen himself had a very high opinion of his work and called himself the Copernicus of political economy.
 
-At approximately the same time, a firm foundation for the new tendency was laid in three countries, England, Switzerland, and Austria, by the labours, respectively, of W. Stanley Jevons, Leon Walras and Karl Menger. It was these men, furthermore, who again called attention to the work of their forgotten predecessor Gossen.®” The importance of Gossen is perhaps best to be judged from the tributes bestowed upon him by Stanley Jevons and Leon Walras. After expounding Gossen’s theories, Jevons adds: “It is apparent from this exposition that Gossen anticipated my work both in his general principles as well as in the method of economic theory. As fas as I can judge, his manner of treating the fundamentals of the theory is actually more general and more profound than mine.”
+At approximately the same time, a firm foundation for the new tendency was laid in three countries, England, Switzerland, and Austria, by the labours, respectively, of W. Stanley Jevons, Leon Walras and Karl Menger. It was these men, furthermore, who again called attention to the work of their forgotten predecessor Gossen.®” The importance of Gossen is perhaps best to be judged from the tributes bestowed upon him by
+Stanley Jevons and Leon Walras. After expounding Gossen’s theories, Jevons adds: “It is apparent from this exposition that Gossen anticipated my work both in his general principles as well as in the method of economic theory. As fas as I can judge, his manner of treating the fundamentals of the theory is actually more general and more profound than mine.”
 
 The opinion of Leon Walras is quite similar: Etudes dl^conofme sociaU, Lausanne and Paris, 1896; particularly the section: “Un Economiste inconnu”, p. 360.) “We are dealing with a man who lived entirely unnoticed and who was one
 
 34) ECONOMIC THEORY OF LEISURE CLASS
 
 of the greatest economists that ever lived.” (Pp^ 354-').)
-Yet Gossen did not succeed in establishing a new sch6(Y of thought. The school did not arise until the activities of the later economists began; only at the beginning of the decade 1870-80 did the theory of marginal utility find a sufficient prop in the “social public opinion” of the ruling- scientific circles and rapidly become commvnis doctorum opinio. The school of Jevons, and more particularly Walras, who laid stress on the mathematical character and the mathematical method in political economy, elaborated a cycle of ideas diverging somewhat from the Austrian theory; so did the American School, headed by Clark. The Austrians, on the other hand, devised a theory of subjectivism (psychologism) on the basis of an analysis of consumption. In this process, Bbhm-Bawerk became the crassest spokesman of the Austrian theory. He published one of the best motivated theories of value, from the point of view of this School, and finally, starting with the theory of marginal utility, set up an almost entirely new theory of distribution. He is the aclcnowlcdged head of the School, which is at bottom not Austrian at all, any more than it ever has been Austrian (as we have already been able to show by a cursory reference to its predecessors), and which has actually become the scientific implement of the international bourgeoisie of rentiers, regardless of their domicile.
-It was only the development of this bourgeoisie that gave the “new tendencies” serious support; up to that time, there had been only learned “individual scholars”. The rapid evolution of capitalism, the shifting of social groupings and the increase in the number of the class of rentiers, all these produced in the last decades of the nineteenth century all the necessary social-psychological presuppositions for bringing these delicate plants to efflorescence.
+Yet Gossen did not succeed in establishing a new sch6(Y of thought. The school did not arise until the activities of the later economists began; only at the beginning of the decade 1870-80 did the theory of marginal utility find a sufficient prop in the “social public opinion” of the ruling- scientific circles and rapidly become commvnis doctorum opinio. The school of Jevons, and more particularly Walras, who laid stress on the mathematical character and the mathematical method in political economy, elaborated a cycle of ideas diverging somewhat from the Austrian theory; so did the American
+School, headed by Clark. The Austrians, on the other hand, devised a theory of subjectivism (psychologism) on the basis of an analysis of consumption. In this process, Bbhm-Bawerk became the crassest spokesman of the Austrian theory. He published one of the best motivated theories of value, from the point of view of this School, and finally, starting with the theory of marginal utility, set up an almost entirely new theory of distribution. He is the aclcnowlcdged head of the
+School, which is at bottom not Austrian at all, any more than it ever has been Austrian (as we have already been able to show by a cursory reference to its predecessors), and which has actually become the scientific implement of the international bourgeoisie of rentiers, regardless of their domicile.
+It was only the development of this bourgeoisie that gave the
+“new tendencies” serious support; up to that time, there had been only learned “individual scholars”. The rapid evolution of capitalism, the shifting of social groupings and the increase in the number of the class of rentiers, all these produced in the last decades of the nineteenth century all the necessary social-psychological presuppositions for bringing these delicate plants to efflorescence.
 
-It was the international rentier who found his learned spokesman in Bohm-Bawerk; in Bohm-Bawerk’s theory, he found a scientific weapon not .so much in the struggle against the elemental forces of capitalist evolution, as against the ever more menacing workers’ movement. We are therefore (delivering a criticism of this new weapon as enihodiod in the petBon of Bohm-Bawerk.
+It was the international rentier who found his learned spokesman in Bohm-Bawerk; in Bohm-Bawerk’s theory, he found a scientific weapon not .so much in the struggle against the elemental forces of capitalist evolution, as against the ever more menacing workers’ movement. We are therefore
+(delivering a criticism of this new weapon as enihodiod in the petBon of Bohm-Bawerk.
 
 CHAPTER I
 
@@ -486,13 +537,17 @@ Political economy is a social science and its presupposition — ^whether the th
 
 36 ECONOMIC THEORY OF LEISURE CLASS
 
-may be enunciated as an orderly system, or they may remain an “indefinite general view” — but they cannot be absent.' ^'he political economy of Karl Marx possesses such a basis in the sociological theory of historical materialism. The Austrian School, however, possesses no well-rounded or even fairly defined sociological basis; it is necessary for us to reconstruct the vestiges of such a basis out of the economic theory of the Austrians. In this process, we repeatedly encounter contradictions between general fundamental thoughts as to the nature of “political economy” and the actual basis of the Austrian economic theory."^ It is the latter, therefore, that will receive our chief attention. The following sociological bases of economic science are characteristic of Marxism: recognition of the priority of society over the individual; recognition of the historical, temporary nature of any social structure; and finally, recognition of the dominant part played by production.
+may be enunciated as an orderly system, or they may remain an “indefinite general view” — but they cannot be absent.' ^'he political economy of Karl Marx possesses such a basis in the sociological theory of historical materialism. The Austrian
+School, however, possesses no well-rounded or even fairly defined sociological basis; it is necessary for us to reconstruct the vestiges of such a basis out of the economic theory of the
+Austrians. In this process, we repeatedly encounter contradictions between general fundamental thoughts as to the nature of “political economy” and the actual basis of the Austrian economic theory."^ It is the latter, therefore, that will receive our chief attention. The following sociological bases of economic science are characteristic of Marxism: recognition of the priority of society over the individual; recognition of the historical, temporary nature of any social structure; and finally, recognition of the dominant part played by production.
 The Austrian School, on the other hand, is characterised by extreme individualism in methodology, by an unhistorical point of view, and by its taking consumption as its point of departure.
-In our Introduction, we have attempted to furnish a socialgenetic explanation for this fundamental difference between Marxism and the Austrian School; this difference, or rather, this opposition, we have characterised as a social psychological contrast. We shall now analyse this contrast from the point of view of logic.
+In our Introduction, we have attempted to furnish a socialgenetic explanation for this fundamental difference between
+Marxism and the Austrian School; this difference, or rather, this opposition, we have characterised as a social psychological contrast. We shall now analyse this contrast from the point of view of logic.
 
 I. Objectivism and Subjectivism in Political Economy.
 
-Werner Sombart, in the well known article in which he reviewed the third volume of Marx’s Capital, after having contrasted the two methods of political economy, the subjective method and the objective method, designates Marx’s system as an outgrowth of “extreme objectivism” ; while the Austrian School, in his opinion, was “the most consistent development in the opposite direction.” We consider this characterisation perfectly accurate. It is true that the study of social phenomena in general and of economic phenomena in particular may be approached in either one of two ways : we may assume that science proceeds from the analysis of society as a whole, which at any given moment determines the manifestations of the in-
+Werner Sombart, in the well known article in which he reviewed the third volume of Marx’s Capital, after having contrasted the two methods of political economy, the subjective method and the objective method, designates Marx’s system as an outgrowth of “extreme objectivism” ; while the Austrian
+School, in his opinion, was “the most consistent development in the opposite direction.” We consider this characterisation perfectly accurate. It is true that the study of social phenomena in general and of economic phenomena in particular may be approached in either one of two ways : we may assume that science proceeds from the analysis of society as a whole, which at any given moment determines the manifestations of the in-
 
 MARGINAL UTILITY AND MARXISM 37
 
@@ -507,7 +562,8 @@ single crisp sentence, we may say that Marx is never concerned with motivating, 
 
 The difference is here beautifully expressed. As a matter of fact, while Marx considers “the social movement as a process of natural history governed by laws not only independent of the human will, consciousness and intelligence, but rather, on the contrary, detemining that will, consciousness, and intelligence”,^’^ the point of departure for Bbhm-Bawerk is an analysis of the individual consciousness of the economic person.
 
-“The social laws,” writes Bohm-Bawerk, “whose investigation is the task of political economy, depend on coinciding transactions of individuals. Such uniformity of action is in turn a consequence of the operation of like motives determining action. Under these circumstances, it is not easy to admit a doubt as to the propriety of explaining social laws by tracing them back to the impelling motives determining the actions of individuals, or, by starting with these motives.” ““ The difference, therefore, between the objective and tire subjective method is nothing more nor less than the contrast between the social and the individualist methods. (R. Stolzmann; Der Zweek in der V olkswirtschajtslehre, Berlin, 1909, p. 59.) Yet the above quoted definition of the two methods needs still to be amplified. We must emphasise above all the unimportance of the will, the consciousness or the intentions of men, of which Marx speaks. In the second place, the “economic individual” must be more clearly defined, since it is the point of departure of the Austrian School, “These determined social relations are as much produced by men as are the cloth, the linen, etc.”
+“The social laws,” writes Bohm-Bawerk, “whose investigation is the task of political economy, depend on coinciding transactions of individuals. Such uniformity of action is in turn a consequence of the operation of like motives determining action. Under these circumstances, it is not easy to admit a doubt as to the propriety of explaining social laws by tracing them back to the impelling motives determining the actions of individuals, or, by starting with these motives.” ““ The difference, therefore, between the objective and tire subjective method is nothing more nor less than the contrast between the social and the individualist methods. (R. Stolzmann; Der
+Zweek in der V olkswirtschajtslehre, Berlin, 1909, p. 59.) Yet the above quoted definition of the two methods needs still to be amplified. We must emphasise above all the unimportance of the will, the consciousness or the intentions of men, of which Marx speaks. In the second place, the “economic individual” must be more clearly defined, since it is the point of departure of the Austrian School, “These determined social relations are as much produced by men as are the cloth, the linen, etc.”
 (Karl Marx: The Poverty of Philosophy, Chicago, Charles H.
 Kerr, p. 119.) It by no means follows, however, that the social consequences, that “social product” of which Marx speaks, is contained within the consciousness of these individuals as a goal or an impelling motive. Modem society, with its anarchic structure (the theory of political economy makes precisely this society the object of its study) ; with its
 
@@ -520,24 +576,35 @@ market forces and their elemental action (competition, lluctuation'^f prices, st
 40 ECONOMIC THEOKY OF LEISURE CLASS
 
 sion of the irrationality of the “elemental” character of the economic process within the frame of the commodities "ecdn/my, which is clearly expressed in the psychology of commodities fetishism, as first exposed and brilliantly analysed by Marx.
-It is precisely in a commodities economy that the process of “objectivism”, of relations between human beings, takes place, in which these “thing-expressions” lead a specific “independent” existence by reason of the elemental character of the evolution, an existence subject to a specific law of its own.
+It is precisely in a commodities economy that the process of
+“objectivism”, of relations between human beings, takes place, in which these “thing-expressions” lead a specific “independent” existence by reason of the elemental character of the evolution, an existence subject to a specific law of its own.
 
 We are thus dealing with various series of individual phenomena and with a number of series of social types; no doubt a certain causal connection obtains both between these two categories (individual and social) and between the various series of the same category, particularly between the various series of social phenomena dependent on each other. Marx’s method consists precisely in ascertaining the causal law of relations between the various social phenomena. In other words, Marx examines the causal nature of the resultants of the various individual wills, without examining the latter in themselves; he investigates the laws underlying social phenomena, paying no attention to their relation with the phenomena of the individual consciousness.®®
 
-Let us now turn to the “economic subjects” of Bbhm-Bawerk.
+Let us now turn to the “economic subjects” of Bbhm-
+Bawerk.
 
-In his article on Karl Menger’s book (Untersuchungen, etc.), Bohm-Bawerk, in agreement with the opponents of the Austrian School and with Menger himself, admits that the “economic subjects” advanced by the representatives of the new School are nothing more nor less than the atoms of society.
+In his article on Karl Menger’s book (Untersuchungen, etc.), Bohm-Bawerk, in agreement with the opponents of the
+Austrian School and with Menger himself, admits that the
+“economic subjects” advanced by the representatives of the new School are nothing more nor less than the atoms of society.
 The task of the new School is “the elimination of the historical and organic methods as the dominant methods of theoretical investigation in the social sciences . . . and . . . the restoration of the precise atomistic tendency.” (Bbhm-Bawerk:
-Zeitschrift fur Privat- md offentUches Recht der Gegenwart, Vienna, 1884, vol. XI, p. 220.)
+Zeitschrift fur Privat- md offentUches Recht der Gegenwart,
+Vienna, 1884, vol. XI, p. 220.)
 
-The starting point of the analysis is evidently not the individual member of a given society, in his social relations with his fellow men, but the isolated “atom”, the economic Robinson Crusoe. The examples chosen by Bdhm-Bawerk in order to
+The starting point of the analysis is evidently not the individual member of a given society, in his social relations with his fellow men, but the isolated “atom”, the economic Robinson
+Crusoe. The examples chosen by Bdhm-Bawerk in order to
 
 MARGINAL UTILITY AND MARXISM 41
 
-clarify his views are also of this type. “A man is seated by a spri^' of ’water which is gushing profusely” — such is Bohm-Bawerk’s introduction to his analysis of the theory of value.
-(Bdhm-Bawerk: “Grundziige der Theorie des wirtschaftlichen Giiterwerts.” Hildebrandt’s Jahriicher filr Nationals konomie wid Staiistik, vol. XIII, p. 9.) He then introduces; a traveller in the desert {ibid., p. 9), a farmer isolated from all the rest of the world {ibid., p. 9), a colonist, “whose log-cabin stands lonely in the primeval forest” {ibid., p. 30), etc. We encounter similar examples in Karl Menger; “the inhabitant of the forest primeval” (Karl Menger: Grmdsatze der Volkswirtschajtslehre, Vienna, 1871, p. 82), “the dwellers in an oasis” {ibid., p. 85), “a nearsighted individual on a lonely island” {ibid., p. 95), “an isolated farmer” {ibid., p. 96), “shipwrecked people” (ibid., p. 104).
+clarify his views are also of this type. “A man is seated by a spri^' of ’water which is gushing profusely” — such is Bohm-
+Bawerk’s introduction to his analysis of the theory of value.
+(Bdhm-Bawerk: “Grundziige der Theorie des wirtschaftlichen
+Giiterwerts.” Hildebrandt’s Jahriicher filr Nationals konomie wid Staiistik, vol. XIII, p. 9.) He then introduces; a traveller in the desert {ibid., p. 9), a farmer isolated from all the rest of the world {ibid., p. 9), a colonist, “whose log-cabin stands lonely in the primeval forest” {ibid., p. 30), etc. We encounter similar examples in Karl Menger; “the inhabitant of the forest primeval” (Karl Menger: Grmdsatze der Volkswirtschajtslehre, Vienna, 1871, p. 82), “the dwellers in an oasis” {ibid., p. 85), “a nearsighted individual on a lonely island” {ibid., p. 95), “an isolated farmer” {ibid., p. 96),
+“shipwrecked people” (ibid., p. 104).
 
-We here find thd standpoint once so neatly formulated by Bastiat, the “sweetest” of all economists. In his Economic Harmonies, Bastiat says; “The economic laws operate in a uniform manner, whether we are dealing with a totality of lonely persons or with only two persons, or with a single individual, obliged by circumstances to live in isolation. If the individual could live for a period in isolation, this individual would simultaneously be a capitalist, an entreprenew, a worker, a producer, and a consumer. The entire economic evolution would be realised in him. By reason of his opportunity to observe every step in this evolution, namely: the need, the effort, the satisfaction of the need, enjoying the free use of profit of labour, he would be able to form an idea of the entire mechanism, even though it might be in its simplest form.” (Frdderic Bastiat, Harmonies economiques, Bruxelles, 1850, p. 213.)
+We here find thd standpoint once so neatly formulated by
+Bastiat, the “sweetest” of all economists. In his Economic
+Harmonies, Bastiat says; “The economic laws operate in a uniform manner, whether we are dealing with a totality of lonely persons or with only two persons, or with a single individual, obliged by circumstances to live in isolation. If the individual could live for a period in isolation, this individual would simultaneously be a capitalist, an entreprenew, a worker, a producer, and a consumer. The entire economic evolution would be realised in him. By reason of his opportunity to observe every step in this evolution, namely: the need, the effort, the satisfaction of the need, enjoying the free use of profit of labour, he would be able to form an idea of the entire mechanism, even though it might be in its simplest form.” (Frdderic Bastiat, Harmonies economiques, Bruxelles, 1850, p. 213.)
 
 Earlier in tire same book, Bastiat says; “I maintain that political economy would attain its goal and fulfill its mission if it had finally proved the following fact: that which is right with regard to one person is also right with regard to society.” {IbM., p. 74.)
 
@@ -553,12 +620,14 @@ MARGINAL UTILITY AND MARXISM 43
 of land deipends on its rent and on the rate of interest, etc.
 No &)ubt, individual motives have their “opposite effects”; but it must be emphasised that these motives from the start are penneated with a social content, and therefore no “social laws” can be derived from the motives of the isolated subject.” But if we do not begin with the isolated individual in our investigation, but consider the social factor in his motives as given, we shall find ourselves involved in a vicious circle: in our attempt to derive the “social”, i.e., the “objective”, from the “individual”, i.e., the “subjective”, we are actually deriving it from the “social”, or doing somewhat worse than robbing Peter to pay Paul.
 
-As we have seen above, the motives of the isolated individual constitute the point of departure for the Austrian School (Bohm-Bawerk). To be sure, the works of the representatives of this School sometimes present quite correct conceptions of the essence of the social structure as a whole.
+As we have seen above, the motives of the isolated individual constitute the point of departure for the Austrian
+School (Bohm-Bawerk). To be sure, the works of the representatives of this School sometimes present quite correct conceptions of the essence of the social structure as a whole.
 But, as a matter of fact, this School begins at once with an analysis of the motives of the economic subjects, disregarding any social connection between them. This point of view is quite characteristic of the latest theorists of the bourgeoisie.
 And it is precisely this point of view that the Austrian School consistently applies in all its development. It follows that the School will be inevitably obliged to smuggle the notion of the “social” into the individual motives of its “social atoms”, as soon as it attempts to derive any social phenomena at all.
 But this situation will force it into an inescapable and monstrous circidus vitiosm.
 
-In fact, this inevitable logical fallacy Is already apparent In the analysis of the Austrian School’s theory of subjective value, that cornerstone of the entire theoretical structure of which its representatives are so proud. Yet this fallacy alone is sufficient to destroy the significance of this scientific economic ideology of the modem bourgeoisie, constructed with so much ingenuity, “for”, as Bdhm-Bawerk himself rightly observes, “it is a mortal sin of method to ignore that which one should explain, in a scientific investigation.”
+In fact, this inevitable logical fallacy Is already apparent
+In the analysis of the Austrian School’s theory of subjective value, that cornerstone of the entire theoretical structure of which its representatives are so proud. Yet this fallacy alone is sufficient to destroy the significance of this scientific economic ideology of the modem bourgeoisie, constructed with so much ingenuity, “for”, as Bdhm-Bawerk himself rightly observes, “it is a mortal sin of method to ignore that which one should explain, in a scientific investigation.”
 
 We thus arrive at the conclusion that the “subjectivism” of the Austrian School, the intentional isolatioir t>f the “eoo
 
@@ -568,8 +637,10 @@ nomic subject”, tlie ignoring of the social relations,^” must inevitably lea
 
 There now arises the question whether it is 'possible to set up a theoretical formulation of the economic life, to determine its causal laws, without involving the causal laws of individual motives; in other words, is the “objectivism” possible which constitutes the basis of the Marxian theory?
 
-Even Bohra-Bawerk admits this possibility: “Not, to be sure, causally conditioned actions without causal motivation, but indeed a recognition of causally conditioned actions without a recognition of the attending motivation! ” But Bohm-Bawerk assumes that “the objectivistic source of knowledge . . . can contribute at best only a very small part, and one especially insufficient for its own purposes, or the total attainable knowledge, since we are concerned in the economic field particularly with conscious, calculated human actions.”
-(Zum Abschluss des Marxschen System, p. 202, translated into English under the title: Marx and the Close of His System , — references are to the German edition) .
+Even Bohra-Bawerk admits this possibility: “Not, to be sure, causally conditioned actions without causal motivation, but indeed a recognition of causally conditioned actions without a recognition of the attending motivation! ” But Bohm-
+Bawerk assumes that “the objectivistic source of knowledge . . . can contribute at best only a very small part, and one especially insufficient for its own purposes, or the total attainable knowledge, since we are concerned in the economic field particularly with conscious, calculated human actions.”
+(Zum Abschluss des Marxschen System, p. 202, translated into
+English under the title: Marx and the Close of His System , — references are to the German edition) .
 
 We have already seen, as opposed to the above, that it is precisely the individualistic psychological abstractions promulgated by the Austrian School that yield so sparse a harvest.®® And we are speaking here not of abstraction as such.
 In fact we have emphasised above that abstraction is a necessary element in any acquisition of knowledge. The fallacy of the Austrians consists in their ignoring precisely the social phenomena which they are studying. This condition is excellently formulated by R. Stolzraann: “The types of economy may be simplified by means of isolation and abstraction as much as you like, but they must be social types; they must be concerned witli a social economy”. (R. Stolzmann, op. dt., p. 63; also his Soziale Kcutegorie, pp. 291, 292 ; c/. also D. Lifschitz; Zur Kritik der Bdhm-Bawerksch&n Werttheorie, Leipzig, 1908, chapter iv, particularly pp. 90, 91,) For it is not possible to proceed from the purely individud to the social; even if there had once existed in reality such an historical proc-
@@ -578,8 +649,10 @@ MARGINAL UTILITY AND MARXISM
 
 4' 5
 
-ess of transition, i.e., even if human beings had actually passed out oi,an is’olated condition into that of “social being”, the only possibility — even in this case — ^would be an historical and a concrete description of this process, a purely ideographic (cinematographic) solution of the problem. Even in this case, it would be impossible to set up a nomographic theory.
-Let us assume, for example, that certain isolated producers enter into relations with each other, are united in an exchange of goods and gradually construct a society of exchange on the modem model. Now let us examine the subjective evaluations made by modern man. These evaluations are based on prices formerly established (as will be shown in detail below) ; these prices would, in turn, be shaped out of the motives of the economic subjects of some former epoch; but those prices also have been dependent on prices established at a still earlier period; these again have been the result of subjective evaluations based on still more ancient prices, etc. We thus finally encounter the evaluations of the individual producers, evaluations which in reality no longer involve any element of price, since all social bonds, all society itself, are lacking in them. But such an analysis of subjective evaluations, beginning with modern man and ending with an hypothetical Robinson Crusoe, would mean nothing more or less than a simple historical description of the process of transformation of the motives of isolated man into the motives of modern man, with the difference that the process proceeded in the opposite direction. Such an analysis is merely a description; it is just as impossible to base a general theory of prices or a theory of exchange on such foundations. Any attempts at such a construction of a theory must inevitably lead to fallacious circles in the s)^tem, for so long as we wish to remain within the framework of a general theory, we must — instead of explaining the social element — begin with it as the given quantity. To advance beyond this quantity would be equivalent, as we have seen, to a transformation of theory into history, i.e., to entering into an entirely different field of scholarly work. There remains for us, therefore, but a single mode of studying, namely, a combination of abstract deduction and objective method; this combination is extremely
+ess of transition, i.e., even if human beings had actually passed out oi,an is’olated condition into that of “social being”, the only possibility — even in this case — ^would be an historical and a concrete description of this process, a purely ideographic
+(cinematographic) solution of the problem. Even in this case, it would be impossible to set up a nomographic theory.
+Let us assume, for example, that certain isolated producers enter into relations with each other, are united in an exchange of goods and gradually construct a society of exchange on the modem model. Now let us examine the subjective evaluations made by modern man. These evaluations are based on prices formerly established (as will be shown in detail below) ; these prices would, in turn, be shaped out of the motives of the economic subjects of some former epoch; but those prices also have been dependent on prices established at a still earlier period; these again have been the result of subjective evaluations based on still more ancient prices, etc. We thus finally encounter the evaluations of the individual producers, evaluations which in reality no longer involve any element of price, since all social bonds, all society itself, are lacking in them. But such an analysis of subjective evaluations, beginning with modern man and ending with an hypothetical
+Robinson Crusoe, would mean nothing more or less than a simple historical description of the process of transformation of the motives of isolated man into the motives of modern man, with the difference that the process proceeded in the opposite direction. Such an analysis is merely a description; it is just as impossible to base a general theory of prices or a theory of exchange on such foundations. Any attempts at such a construction of a theory must inevitably lead to fallacious circles in the s)^tem, for so long as we wish to remain within the framework of a general theory, we must — instead of explaining the social element — begin with it as the given quantity. To advance beyond this quantity would be equivalent, as we have seen, to a transformation of theory into history, i.e., to entering into an entirely different field of scholarly work. There remains for us, therefore, but a single mode of studying, namely, a combination of abstract deduction and objective method; this combination is extremely
 
 46 ECONOMIC THEORY OE LEISURE CLASS
 
@@ -591,7 +664,8 @@ of View.
 Karl Marx, in his Theorien uher den Mehrwert (vol. I, p. 34 said about the Physiocrats; “It was their great achievement to have conceived these forms \i.e., the forms of the capitalist mode of production] as physiological forms of society; as forms emanating from the natural necessity of production itself, and independent of the will, politics, etc. They are material laws; the fallacy of the Physiocrats consists in having conceived the material law of a specific historical stage of society as an abstract law dominating all the forms of society in a uniform manner.”
 
 This is an excellent formulation of the difference between the purely social point of view and the historico-social point of view. It is possible to consider the “social economy as a whole” and yet misunderstand the entire significance of the specific forms of society as they have developed historically.
-Of course, the unhistorical point of view in modern times frequently appears coupled with a lack of understanding for social connections; yet, we must distinguish between these two methodological questions, for the possibility of “objective treatment” alone affords no guarantee that problems are to be put historically. An example' of this is furnished by the Physiocrats. The case recurs, in modern economic literature, in Tugan-Baranovsky, whose “social distribution theory” is applicable to any society built up of classes (and therefore explains nothing at all).®^
+Of course, the unhistorical point of view in modern times frequently appears coupled with a lack of understanding for social connections; yet, we must distinguish between these two methodological questions, for the possibility of “objective treatment” alone affords no guarantee that problems are to be put historically. An example' of this is furnished by the Physiocrats. The case recurs, in modern economic literature, in
+Tugan-Baranovsky, whose “social distribution theory” is applicable to any society built up of classes (and therefore explains nothing at all).®^
 
 Marx strictly emphasises the historical character of his economic theory and the relativity of its laws. “According to his opinion, each historical period has its own laws. . . .
 As soon as life has gone beyond a given period of evolution, has passed from one given stage into another, it also begins to be guided by other laws.” Of course it does not necessarily follow that Marx denied the existence of any general
@@ -601,13 +675,15 @@ MARGINAL UTILITY AND MARXISM
 4,7
 
 laws dominating the course of social life in all its various ev«\lutiohary phases. The materialist theory of history, for example, formulates certain laws intended as explanations of the social evolution at every point. But they do not exclude the specific historical laws of political economy, which, as opposed .to the sociological laws, express the essence of a specific social structure, namely, that of capitalist society.*’^ We shall here anticipate an objection that might be raised; it might be urged that the acceptance of the historical principle would lead directly to an idiographic, purely descriptive type of theory, i.e., precisely the point of view defended by the so called Historical School. But this objection would be equivalent to a confusion of a number of things. Let us take at random any general method of the idiographic sciences par excellence, for example, statistics: we have the “empirical law” of population statistics that there are between 105 and 108 male births to every 100 female births. This “law” is purely descriptive in character; it indicates no causal relation.
-On the other hand, any theoretical law of political economy must be capable of formulation as follows: if A, B, C, are present, D also must ensue; in other words, the presence of certain conditions, “causes”, involves the appearance of certain consequences. It is obvious that these “consequences” may also be of historical character, i.e., they may actually supervene only at the given time. From a purely logical point of view, it is quite immaterial where and when these conditions actually occur, even more immaterial whether they occur at all — in this case “we are dealing with eternal laws”; but, insofar as they occur in reality, they are “historical laws”, for they are connected with “conditions” occurring only at a certain stage in historical development.*^ But once these conditions are present, their consequences are also indicated. Precisely this character of the theoretical economic laws makes possible their application to countries and epochs in which the social evolution has already attained a corresponding level; it was possible, therefore, for the Russian Marxists to prophesy correctly the “destinies of capitalism in Russia”, although the Marxian analysis was actually based on concrete empirical material gathered with reference to England.**
+On the other hand, any theoretical law of political economy must be capable of formulation as follows: if A, B, C, are present, D also must ensue; in other words, the presence of certain conditions, “causes”, involves the appearance of certain consequences. It is obvious that these “consequences” may also be of historical character, i.e., they may actually supervene only at the given time. From a purely logical point of view, it is quite immaterial where and when these conditions actually occur, even more immaterial whether they occur at all — in this case “we are dealing with eternal laws”; but, insofar as they occur in reality, they are “historical laws”, for they are connected with “conditions” occurring only at a certain stage in historical development.*^ But once these conditions are present, their consequences are also indicated. Precisely this character of the theoretical economic laws makes possible their application to countries and epochs in which the social evolution has already attained a corresponding level; it was possible, therefore, for the Russian Marxists to prophesy correctly the “destinies of capitalism in Russia”, although the
+Marxian analysis was actually based on concrete empirical material gathered with reference to England.**
 
 48 ECONOMIC THEORY OP LEISURE CLASS
 
 In other words, the “historical” character of the laws of political economy by no means transforms the latter into a science of the idiographic type. On the other hand, only the historical point of view can be of any scientific value in this field.
 
-Political economy as a science can have as its object only a commodities society, — a capitalist society. If we were dealing with an economy organised in any way at all, for instance, with the oikos economy of Rodbertus, or with the primitive communist society, with feudal landholding or with the organised socialised economy of the socialist “state”, we should not encounter a single problem whose solution could be found in the domain of theoretical political economy. These problems are connected with the commodities economy, particularly with its capitalist form; the problems of value, price, capital, profits, crisis, etc. This is of course no accident; it is just at tliis moment, in view of the more or less pronounced prevalence of the system of “free competition”, that the elemental nature of the economic process obtains particularly striking expressions, the individual will and tlie individual purpose being relegated entirely to the background as opposed to the objectively developing chain of social phenomena. It is only to commodities production as such, and to its highest form, capitalist production, that we may apply the phenomenon described by Marx as the “fetishism of commodities” and analysed by him in Capital. Just at this point the personal relation of human beings themselves in the production process becomes an impersonal relation between things, whereby the latter assume the form of a “social hieroglyphic” of value (Karl Marx: Capital, vol. I, p. 85 ). Thence the “enigmatical” character peculiar to the capitalist mode of production and the characteristic traits of the problems here for the first time subjected to theoretical investigation. The analysis of capitalist society affords particular interest and bestows a special logical form on economic science, which investigates the causal connections in the elemental life of modem society, formulates laws that are independent of the human consciousness, “regulative natural laws”, sinoilar to the law of gravitation “when one’s house comes tumbling down about one’s ears”.
+Political economy as a science can have as its object only a commodities society, — a capitalist society. If we were dealing with an economy organised in any way at all, for instance, with the oikos economy of Rodbertus, or with the primitive communist society, with feudal landholding or with the organised socialised economy of the socialist “state”, we should not encounter a single problem whose solution could be found in the domain of theoretical political economy. These problems are connected with the commodities economy, particularly with its capitalist form; the problems of value, price, capital, profits, crisis, etc. This is of course no accident; it is just at tliis moment, in view of the more or less pronounced prevalence of the system of “free competition”, that the elemental nature of the economic process obtains particularly striking expressions, the individual will and tlie individual purpose being relegated entirely to the background as opposed to the objectively developing chain of social phenomena. It is only to commodities production as such, and to its highest form, capitalist production, that we may apply the phenomenon described by Marx as the “fetishism of commodities” and analysed by him in Capital. Just at this point the personal relation of human beings themselves in the production process becomes an impersonal relation between things, whereby the latter assume the form of a “social hieroglyphic” of value
+(Karl Marx: Capital, vol. I, p. 85 ). Thence the “enigmatical” character peculiar to the capitalist mode of production and the characteristic traits of the problems here for the first time subjected to theoretical investigation. The analysis of capitalist society affords particular interest and bestows a special logical form on economic science, which investigates the causal connections in the elemental life of modem society, formulates laws that are independent of the human consciousness, “regulative natural laws”, sinoilar to the law of gravitation “when one’s house comes tumbling down about one’s ears”.
 
 MARGINAL UTILITY AND MARXISM 49
 
@@ -617,7 +693,10 @@ This rudimentary character, a consequence of extremely complicated conditions, i
 
 60 ECONOMIC THEORY OE LEISURE CLASS
 
-not explain the historically conditioned peculiar evolutionary process of “modern capitalism”. It is precisely in thfeir ability to forget this principle, says Marx, that there “lies the entire wisdom of modern economists, who prove the eternity and harmony of the existing social conditions.” It must also be noted that capitalism is the developed form of commodities production, characterised not by exchange per se, but by capitalist exchange. In this system, labour power appears on the market as a commodity, and the production conditions (“the economic structure of society”) include not only the relations among the producers of commodities, but also those between the capitalist class and the wage-earning class. An analysis of capitalism therefore involves not only an investigation of the general conditions of the commodities economy (this element unmodified would be equivalent to the theory of simple commodities production) but also an investigation of the specific structure of capitalism itself. A truly scientific economic theory cannot be devised unless the questions be formulated as above. Only if the object is to glorify and perpetuate the capitalist conditions, and not investigate them theoretically, may one omit an analysis and emphasis of their typical characteristics. Accordingly, Marx introduces his Capital with the following words: “The wealth of those societies in which the capitalist mode of production prevails presents itself as ‘an immense accumulation of commodities’, its unit being a single commodity. Our investigation must therefore begin with the analysis of a commodity.” {Capital, vol.
+not explain the historically conditioned peculiar evolutionary process of “modern capitalism”. It is precisely in thfeir ability to forget this principle, says Marx, that there “lies the entire wisdom of modern economists, who prove the eternity and harmony of the existing social conditions.” It must also be noted that capitalism is the developed form of commodities production, characterised not by exchange per se, but by capitalist exchange. In this system, labour power appears on the market as a commodity, and the production conditions
+(“the economic structure of society”) include not only the relations among the producers of commodities, but also those between the capitalist class and the wage-earning class. An analysis of capitalism therefore involves not only an investigation of the general conditions of the commodities economy
+(this element unmodified would be equivalent to the theory of simple commodities production) but also an investigation of the specific structure of capitalism itself. A truly scientific economic theory cannot be devised unless the questions be formulated as above. Only if the object is to glorify and perpetuate the capitalist conditions, and not investigate them theoretically, may one omit an analysis and emphasis of their typical characteristics. Accordingly, Marx introduces his
+Capital with the following words: “The wealth of those societies in which the capitalist mode of production prevails presents itself as ‘an immense accumulation of commodities’, its unit being a single commodity. Our investigation must therefore begin with the analysis of a commodity.” {Capital, vol.
 I, p. 4r.)
 
 From the outset, therefore, Marx’s investigation proceeds along the historical path; his subsequent analysis shows that all the fundamental economic concepts are historical In character.** “Every product of labour,” says Marx on the subject of value, “is, in all states of society, a use-value; but it is only at a definite historical epoch in a society’s development that such a product becomes a commodity, viz., at the epoch when the labour spent on the production of a useful article becomes expressed as one of the objective qualities of that article, i.e., as its value,” (^Capitat, voL I, p. 71.)
@@ -634,7 +713,8 @@ It will be interesting to compare with this the definition of capital offered by
 ‘‘Capital as such is the term we assign to a sum total of ■products serving as means for the acquisition of commodities.
 The narrower concept of social capital may be detached from this general conception of capital. We assign the term social capital to a congeries of products serving as a means for the acquisition of social-economic commodities; or, in short, a group of intermediate products.”
 
-It is obvious that these two definitions proceed from entirely different points of departure. While Marx emphasises the historical character of a certain category as its principal trait, Bohm-Bawerk ignores the historical element entirely; while Marx is concerned witlr historically determined relations between men, Bbhm-Bawerk presents universal forms of the relations between men and things. In fact, once one ignores the relations between men, subject as they are to historical change, there remain only the relations between men and nature; in other words, in place of the social-historical categories, we have left only the “natural” categories. Yet it is clear that the “natural” categories cannot in any way explain the social-historical categories, for, as Stolzmann very properly observes, “the natural categories may only afford technical possibilities for the development of economic phenomena.”
+It is obvious that these two definitions proceed from entirely different points of departure. While Marx emphasises the historical character of a certain category as its principal trait, Bohm-Bawerk ignores the historical element entirely; while
+Marx is concerned witlr historically determined relations between men, Bbhm-Bawerk presents universal forms of the relations between men and things. In fact, once one ignores the relations between men, subject as they are to historical change, there remain only the relations between men and nature; in other words, in place of the social-historical categories, we have left only the “natural” categories. Yet it is clear that the “natural” categories cannot in any way explain the social-historical categories, for, as Stolzmann very properly observes, “the natural categories may only afford technical possibilities for the development of economic phenomena.”
 (R. Stolzmann: Der Zweck in der Volkswirtschaftslehre, 1909,
 
 p. 131-)
@@ -643,20 +723,25 @@ And as a matter of fact, the labour process, the process of production and distr
 
 52 ECONOMIC THEORY OF LEISURE CLASS
 
-of view of such men as “Colonel Torrens” and Bohm-Bawerk, who regard the “stone of the savage as the origin of capital” and the savage himself as a capitalist. Only after the means of production resulting on the basis of the commodities production, have been monopolised by a single class as opposed to the only commodity still remaining in the possession of the workers — their labour power — do we have the peculiar phenomenon known as capital; and of course the “profit of the capitalist” begins only at this point. The same is true of rent. The fact of a varying yield of the soil in various parcels of land, or, as the famous formula puts it, “the law of diminishing returns from the soil” should by no means result (even if met with in the form favoured by the most radical Mai thus iairs), in the phenomenon of land rent. Rent begins only after real estate, built up on the foundation of the commodities production, has been monopolised in the form of property by the class of landed proprietors. As for the difference in the yield of the various parcels and for the “law” in question, they are merely technical conditions, since it is they which make possible the social phenomenon of rent.
+of view of such men as “Colonel Torrens” and Bohm-Bawerk, who regard the “stone of the savage as the origin of capital” and the savage himself as a capitalist. Only after the means of production resulting on the basis of the commodities production, have been monopolised by a single class as opposed to the only commodity still remaining in the possession of the workers — their labour power — do we have the peculiar phenomenon known as capital; and of course the “profit of the capitalist” begins only at this point. The same is true of rent. The fact of a varying yield of the soil in various parcels of land, or, as the famous formula puts it, “the law of diminishing returns from the soil” should by no means result (even if met with in the form favoured by the most radical Mai thus iairs), in the phenomenon of land rent. Rent begins only after real estate, built up on the foundation of the commodities production, has been monopolised in the form of property by the class of landed proprietors. As for the difference in the yield of the various parcels and for the
+“law” in question, they are merely technical conditions, since it is they which make possible the social phenomenon of rent.
 Therefore Bohm-Bawerk’s laments over many of his critics, whom he upbraids for failing to distinguish the “essence of the matter” from its “manifestation”, are without foundation.
 The essence of capitalism is not in the fact that it constitutes an “aggregate of intermediate products” (the “essence” of the means of production), but in its constituting a peculiar social relation resulting in a number of economic phenomena entirely unknown to other epochs. It may, of course, be maintained that capital is a manifestation of the means of production in present-day society, but it may not be maintained that modern capital is the universal manifestation of capital and that the latter is identical with the means of production.
 
 Even the phenomenon of value is historical in character.
-Even if we admit the correctness of the individualistic method of the Austrian School, and seek to derive value outright from “subjective value”, i.e., from the individual evaluations of various persons, we must also consider the fact that in modern economy the psyche of the “producer” has an entirely different content from the psyche of the producer in a natural economy
+Even if we admit the correctness of the individualistic method of the Austrian School, and seek to derive value outright from
+“subjective value”, i.e., from the individual evaluations of various persons, we must also consider the fact that in modern economy the psyche of the “producer” has an entirely different content from the psyche of the producer in a natural economy
 
 MARGINAL UTILITY AND MARXISM 53
 
 (particularly, from the psyche of the man “sitting by the brook” or “starving in the desert”). The modem capitalist, regardless of whether he be a representative of industrial or of commercial capital, is not at all interested in the consumption value of products; he “works” with the aid of “hired hands” for profit exclusively; he is interested only in exchange value.
 
-It is obvious that even the fundamental phenomenon of political economy, that of value, cannot be explained on the basis of the circumstance common to all times and peoples, that commodities satisfy some human need; yet this is the “method” of the Austrian School."
+It is obvious that even the fundamental phenomenon of political economy, that of value, cannot be explained on the basis of the circumstance common to all times and peoples, that commodities satisfy some human need; yet this is the
+“method” of the Austrian School."
 
-We therefore reach the conclusion that the Austrian School is pursuing an absolutely erroneous methodological course in ignoring the peculiarities of capitalism. A political economy aiming to explain the social-economic relations, i.e., the relations between men, must be an historical science. “Any one attempting to class the political economy of Tierra del Fuego,” Engels observes with appropriate malice, “under the same laws with those of present-day England, would obviously arrive at nothing but the most trivial commonplaces.” ““ These “commonplaces” may be constructed on a more or less ingenious foundation, but even this cannot explain the peculiarities of the capitalist order of society, once they have been eliminated in advance. And thus the “hypothetical economy”, “constructed” by Bohm-Bawerk, whose “laws” he investigates, is so far removed from our sinful reality that it refuses to yield to any yardstick of reality.
+We therefore reach the conclusion that the Austrian School is pursuing an absolutely erroneous methodological course in ignoring the peculiarities of capitalism. A political economy aiming to explain the social-economic relations, i.e., the relations between men, must be an historical science. “Any one attempting to class the political economy of Tierra del Fuego,” Engels observes with appropriate malice, “under the same laws with those of present-day England, would obviously arrive at nothing but the most trivial commonplaces.” ““ These
+“commonplaces” may be constructed on a more or less ingenious foundation, but even this cannot explain the peculiarities of the capitalist order of society, once they have been eliminated in advance. And thus the “hypothetical economy”,
+“constructed” by Bohm-Bawerk, whose “laws” he investigates, is so far removed from our sinful reality that it refuses to yield to any yardstick of reality.
 
 And the creators of this new tendency are not entirely unconscious of this condition. For example, Bohm-Bawerk, in the latest edition of his book, says; “I should particularly have liked to fill the gap still left in the investigation of the nature and importance of the influences of the so called ‘social category’, of the relations of power and authority flowing from social institutions. . . . This chapter of social economy has not yet been satisfactorily written . . . not even by the theory of marginal utility.” (Preface to the third edition of Kapital md Kafitahins, vol. II, pp. i 6 , 17 .)
 
@@ -677,11 +762,13 @@ of Consumption.
 
 Bdhm-Bawerk and the entire Austrian School take consumption as the point of departure in their analysis.
 
-While Marx considers society above all as a “production organism” and economy as a “production process”, Bdhm-Bawerk relegates production to the background entirely; for him the analysis of consumption, of the needs and desires of the economic man, takes first place.'® We are therefore not surprised to find him taking as his point of departure not the economic commodities considered as products, but a given quantity of such products a priori, a “supply” as to the origin of which one is very uncertain. This also fixes the entire value theory as the central point of the entire theoretical system.
+While Marx considers society above all as a “production organism” and economy as a “production process”, Bdhm-
+Bawerk relegates production to the background entirely; for him the analysis of consumption, of the needs and desires of the economic man, takes first place.'® We are therefore not surprised to find him taking as his point of departure not the economic commodities considered as products, but a given quantity of such products a priori, a “supply” as to the origin of which one is very uncertain. This also fixes the entire value theory as the central point of the entire theoretical system.
 
 MARGINAL UTILITY AND MARXISM 55
 
-Since the factor of production is excluded from the outset, it is obvio'^us that the resulting theory of value must be entirely independent of production. Quite similar is the peculiar application of the method of “isolating abstraction”; for instance, instead of having his Robinson Crusoes — in his analysis of value’ — produce commodities, he has them lose them, “dispense with them”. This causes the possibility of production or reproduction to be regarded not as a phenomenon requiring analysis above all, but as a disturbing factor.®" It is therefore only natural that “utility” should become the fundamental concept of the Austrian School, from which the concept of subjective, later also objective, value, is derived in due course. The concept of utility really implies neither an “expenditure of labour” nor production; it expresses no active relation to things, but a passive relation; no “objective activity” but a certain relation to a uniform given state. It is for this reason that this concept of utility may be so successfully applied in such important situations as those involving as their active agents; castaways, “near-sighted persons on uninhabitated islands”, “starving travellers” and other monstrous constructions of the professorial imagination.
+Since the factor of production is excluded from the outset, it is obvio'^us that the resulting theory of value must be entirely independent of production. Quite similar is the peculiar application of the method of “isolating abstraction”; for instance, instead of having his Robinson Crusoes — in his analysis of value’ — produce commodities, he has them lose them,
+“dispense with them”. This causes the possibility of production or reproduction to be regarded not as a phenomenon requiring analysis above all, but as a disturbing factor.®" It is therefore only natural that “utility” should become the fundamental concept of the Austrian School, from which the concept of subjective, later also objective, value, is derived in due course. The concept of utility really implies neither an “expenditure of labour” nor production; it expresses no active relation to things, but a passive relation; no “objective activity” but a certain relation to a uniform given state. It is for this reason that this concept of utility may be so successfully applied in such important situations as those involving as their active agents; castaways, “near-sighted persons on uninhabitated islands”, “starving travellers” and other monstrous constructions of the professorial imagination.
 
 But it is quite clear that this point of view precludes in advance any possibility of grasping social phenomena or their evolution. The motive force in the latter is the increase in the production forces, in the productivity of social labour, the extension of the productive functions of society. Without consumption there is no production; no one doubts this; needs are always the motive for any economic activity. On the other hand, production also has a very decisive influence on consumption. Marx explains this influence as making itself felt in three ways : first, in that production creates the material for consumption; second, in that it detennines the mode of the latter, f e., its qualitative character; third, in that it creates new needs.®''
 
@@ -704,7 +791,8 @@ Das Wcsen mid der Hauptinhalt der theoretischen Nationalokonomie, Leipzig, 1908,
 
 “It again breaks down in the face of any phenomenon that can ... be understood only from the point of view of evolution. Among these are the problems of the formation of capital, and other problems, particularly that of economic progress and crises.” (Ibid., p. 587.)
 
-It is apparent that the latest theory of the bourgeois scholars fails precisely in the most important fundamental questions of our day. The enormous and speedy accumulation of capital, its concentration and centralisation, the uncommonly rapid progress in technology, and finally, the regular recurrence of industrial crises — this specifically capitalistic phenomenon which shakes the social-economic system to its foundations — all these things are a “book with seven seals”, according to Schumpeter’s admission. And just where the philosophy of the learned bourgeois ceases, the Marxian theory comes into its own, to such an extent, in fact, that mutilated fragments of the Marxian doctrine are accepted as the last word of wisdom even by the bitterest enemies of Marxism.®^
+It is apparent that the latest theory of the bourgeois scholars fails precisely in the most important fundamental questions of our day. The enormous and speedy accumulation of capital, its concentration and centralisation, the uncommonly rapid progress in technology, and finally, the regular recurrence of industrial crises — this specifically capitalistic phenomenon which shakes the social-economic system to its foundations — all these things are a “book with seven seals”, according to
+Schumpeter’s admission. And just where the philosophy of the learned bourgeois ceases, the Marxian theory comes into its own, to such an extent, in fact, that mutilated fragments of the Marxian doctrine are accepted as the last word of wisdom even by the bitterest enemies of Marxism.®^
 
 4. Conclusions
 
@@ -715,9 +803,11 @@ We have investigated the three initial fallacies of the Austrian School: its sub
 ailure necessarily connected with their consumption philosophy.
 But it would be erroneous to assume that all these “rfiotives” operate independently; both their psychic and logical systems are complicated quantities in which various elements are variously united and fused, their effects becoming now stronger, now weaker, depending on the other concomitant, factors.
 
-Therefore every concrete fallacy to be unveiled in the subsequent exhaustive analysis of Bohm-Bawerk’s theory will not be the result merely of a single “thought-motif” of the new theoreticians of the rentiers, but always of several simultaneously, Yet this must not prevent us from selecting out of all the related factors the three fundamental factors constituting in their 'Various composition a source of Bohm-Bawerk’s countless “blunders”. These “blunders” are an evidence of the complete incapacity of the pn de sihcle bourgeoisie for theoretical thinking.
+Therefore every concrete fallacy to be unveiled in the subsequent exhaustive analysis of Bohm-Bawerk’s theory will not be the result merely of a single “thought-motif” of the new theoreticians of the rentiers, but always of several simultaneously, Yet this must not prevent us from selecting out of all the related factors the three fundamental factors constituting in their 'Various composition a source of Bohm-
+Bawerk’s countless “blunders”. These “blunders” are an evidence of the complete incapacity of the pn de sihcle bourgeoisie for theoretical thinking.
 
-CHAPTER II The Theory of Value
+CHAPTER II
+The Theory of Value
 
 1. The importance of the problem of value.
 
@@ -740,9 +830,12 @@ The contract between the capitalist and the worker— tl^ first condititni fbr t
 
 60 ECONOMIC THEORY OF LEISURE CLASS
 
-the form of a picrchase of labour power, i.e., the form of a price relation. Profit, the expression in terms of money-value, but not the natural “expression” of surplus product, is the driving motive of modern society; on this precisely rests the entire process of the accumulation of capital, which destroys the old forms of economy and is distinguished sharply, from them in its evolution as an entirely specific historical phase of the economic evolution, etc. Therefore the problem of value has again and again attracted the attention of economic theorists in far higher measure than any other problem of political economy, Adam Smith, David Ricardo, Karl Marx — all took the analysis of value as the basis of their investigations.®^ The Austrian School also made the theory of value the cornerstone of its system; having undertaken to oppose the classics and Marx and to create their own theoretical system, they necessarily concerned themselves chiefly with the problem of value.
+the form of a picrchase of labour power, i.e., the form of a price relation. Profit, the expression in terms of money-value, but not the natural “expression” of surplus product, is the driving motive of modern society; on this precisely rests the entire process of the accumulation of capital, which destroys the old forms of economy and is distinguished sharply, from them in its evolution as an entirely specific historical phase of the economic evolution, etc. Therefore the problem of value has again and again attracted the attention of economic theorists in far higher measure than any other problem of political economy, Adam Smith, David Ricardo, Karl Marx — all took the analysis of value as the basis of their investigations.®^
+The Austrian School also made the theory of value the cornerstone of its system; having undertaken to oppose the classics and Marx and to create their own theoretical system, they necessarily concerned themselves chiefly with the problem of value.
 
-It follows that the theory of value in reality still occupies the central position in present day theoretical discussions, although John Stuart Mill already considered this question disposed of. (John Stuart Mill, ibid., p. 209.) As opposed to Mill, Bdhm-Bawerk believes that the theory of value has still remained “one of the most unclear, most confused, and most disputed sections of our science”; (Bdhm-Bawerk, Grundzuge, etc., p. 8), yet he hopes that the studies of the Austrian School will put an end to this confused state. “It seems to me that certain labours performed in recent and very recent days,” he says, “have introduced the creative thought into this confused ferment, from a fruitful development of which we may expect complete clearness.” {Ibid., p. 8.)
+It follows that the theory of value in reality still occupies the central position in present day theoretical discussions, although John Stuart Mill already considered this question disposed of. (John Stuart Mill, ibid., p. 209.) As opposed to Mill, Bdhm-Bawerk believes that the theory of value has still remained “one of the most unclear, most confused, and most disputed sections of our science”; (Bdhm-Bawerk,
+Grundzuge, etc., p. 8), yet he hopes that the studies of the
+Austrian School will put an end to this confused state. “It seems to me that certain labours performed in recent and very recent days,” he says, “have introduced the creative thought into this confused ferment, from a fruitful development of which we may expect complete clearness.” {Ibid., p. 8.)
 
 We shall attempt below to subject this “creative thought” to the necessary examination; but let us state at the outset that the critics of the Austrian School often point out that the latter has confused value with use-value; however, that its theory belongs rather to the domain of psychology than to that of political economy, etc. No doubt this objection is fundamentally correct. Yet we do not think our judgment should end here. We must rather proceed from the point of view of the representatives of the Austrian School, we must
 
@@ -750,7 +843,8 @@ THE THEORY OF VALUE
 
 61
 
-grasp the whole system in its internal relations, and only then reveal its contradictions and insufficiencies, the products of its fundamental fallacies. For instance, value has been variously defined. Bohm-Bawerk’s definition wilt necessarily differ from that of Karl Marx. But it is not sufficient to declare simply that Bohm-Bawerk does not touch the essence of the matter, Le., that he does not treat that which should be treated; rather, we must show why his treatment is wrong. Furthermore, it must be shown that the presuppositions from which the theory in question proceeds lead either to contradictory constructions or fail both to include and explain a number of important economic phenomena.
+grasp the whole system in its internal relations, and only then reveal its contradictions and insufficiencies, the products of its fundamental fallacies. For instance, value has been variously defined. Bohm-Bawerk’s definition wilt necessarily differ from that of Karl Marx. But it is not sufficient to declare simply that Bohm-Bawerk does not touch the essence of the matter,
+Le., that he does not treat that which should be treated; rather, we must show why his treatment is wrong. Furthermore, it must be shown that the presuppositions from which the theory in question proceeds lead either to contradictory constructions or fail both to include and explain a number of important economic phenomena.
 
 But where is there any point of departure for criticism in this case? If the conception of value is completely different even in the most varied tendencies, i.e., if, according to Marx, it has no points of contact at all with that of Bohm-Bawerk, how will it be possible to formulate a criticism at all? In this situation, however, we are aided by the following circumstance: great as are the differences between the definitions of value, though they may even contradict each other in places, they nevertheless have something in common, namely, in conceiving vahte as a standard of exchange, in that the conception of value serves to explain price.®^ Of course, the explanation of prices alone is not sufficient, or, more properly, we have no right to limit ourselves to an explanation of prices; yet the theory of value is the direct basis for the theory of price. If the corresponding theory of value solves the question of price without internal contradictions, it is a correct theory; if not, it must be rejected.
 
@@ -762,7 +856,8 @@ We have seen in the preceding section that price is considered by Bohm-Bawerk to
 
 2. Subjective and Objective Value; Definitions.
 
-We already know that according to the views of the subjectivist school, we must seek the basis of social-economic phenomena in the individual psychology of men. In the case of price, this demand requires us to begin our analysis of price with the individual evaluations. Comparing the Bdhm-Bawerk mode of treatment of the question of value with that of Karl Marx, the difference in principle between them at once becomes clear: in Marx the value concept is an expression of the social connection between two social phenomena, between the productivity of labour and price; in capitalist society (as opposed to a simple commodities society) this connection is very complicated.®^
+We already know that according to the views of the subjectivist school, we must seek the basis of social-economic phenomena in the individual psychology of men. In the case of price, this demand requires us to begin our analysis of price with the individual evaluations. Comparing the Bdhm-Bawerk mode of treatment of the question of value with that of Karl
+Marx, the difference in principle between them at once becomes clear: in Marx the value concept is an expression of the social connection between two social phenomena, between the productivity of labour and price; in capitalist society (as opposed to a simple commodities society) this connection is very complicated.®^
 
 In Bohm-Bawerk, the value concept is an expression of the relation between the social phenomenon of price and the individual-psychological phenomenon of the various evaluations.
 
@@ -777,14 +872,16 @@ THE THEORY OP VALUE
 
 63
 
-“weal or woe of the subject”, Bohm-Eawerk also enumerates the values of economic character, such as, “exchange value”, “the yield value”, “production value”, “rent value”, and the like. The greatest importance is assigned to objective exchange value. Bohm-Bawerk defines the latter as follows;
+“weal or woe of the subject”, Bohm-Eawerk also enumerates the values of economic character, such as, “exchange value”,
+“the yield value”, “production value”, “rent value”, and the like. The greatest importance is assigned to objective exchange value. Bohm-Bawerk defines the latter as follows;
 
 " The. objective validity of commodities in exchange, or in other words, the possibility of acquiring in exchange for them a quantity of other economic commodities, viewing this possibility as a function or quality of the former commodities.” This is the definition of objective exchange value.
 The last definition is neither correct in its essence, nor would it be correct if Bdhm-Bawerk had applied his point of view consistently. The exchange value of commodities is here enumerated as “their objective quality” similar to their physical and chemical qualities. In other words, “the utility effect”, in the technical sense of the word, is made identical with the economic concept of exchange value. This evidently is the point of view of crass commodities fetishism so characteristic of the vulgar political economy. As a matter of fact, “the existence of the things quS. commodities, and the value relation between the products of labour which stamps them as commodities, have absolutely no connection with their physical properties and with the material relations arising therefrom.”
 (Karl Marx; Capital, vol I, p. 83.)
 
 Even from the point of view of Bohm-Bawerk, his assertion could not be defended, at bottom. If the objective value is nothing more or less than a resultant of the subjective evaluations, it must not be grouped with the chemical and physical properties of commodities. On the other hand, it differs from them in principle; it contains not an “atom of matter", being descended from and shaped by immaterial factors, namely, the individual evaluations of the various “economic subjects”.
-However peculiar this may sound, we must nevertheless point out that the pure psychologism so characteristic of the Austrian School and of Bohm-Bawerk is perfectly compatible with a vulgar, excessively materialistic fetishism, in other words, with a point of view essentially nafve and uncritical. Bohm-Bawerk of course protests against an understanding of stthjective value, which would ascribe the latter to mmmnriiti'oo
+However peculiar this may sound, we must nevertheless point out that the pure psychologism so characteristic of the Austrian School and of Bohm-Bawerk is perfectly compatible with a vulgar, excessively materialistic fetishism, in other words, with a point of view essentially nafve and uncritical. Bohm-
+Bawerk of course protests against an understanding of stthjective value, which would ascribe the latter to mmmnriiti'oo
 
 64 ECONOMIC THEORY OP LEISURE CLASS
 
@@ -794,10 +891,13 @@ We are therefore dealing with two categories of value; one represents a basic qu
 
 j. Utility and Value {Subjective).
 
-“The central conception (of the Austrian School) ... is utility.” (Werner Sombart; Zur Kritik des okonomischen Systems von Karl Marx, in Braun’s Archiv, vol. VII, p. 592.)
+“The central conception (of the Austrian School) ... is utility.” (Werner Sombart; Zur Kritik des okonomischen
+Systems von Karl Marx, in Braun’s Archiv, vol. VII, p. 592.)
 While with Marx utility is only the condition for the origin of value, without determining the degree of value, Bohm-Bawerk derives value from utility entirely and makes it the direct expression of the latter.'"’
 
-Bohm-Bawerk distinguishes, however (differing, he thinks, with the old terminology, which made utility and consumption value always synonymous), between usefulness in general and value, which is, as it were, of certificated usefulness. “The relation to human welfare,” says Bohm-Bawerk, “expresses itself in two essentially different forms; the lower form is present whenever a commodity in general has the capacity of serving human welfare. The higher form, on the other hand, requires a commodity to be not only an efficient cause but simultaneously an indispensable condition of a resultant wellbeing. . . . The lower stage is termed (by language) mefulness; the higher one, value . Two examples are given by Bohm-Bawerk to clarify this difference: the first example is a “man”, sitting by “a spring that affords an abundant supply of good drinking water”; the second example, “another man, a traveller in the desert”. It is obvious that a cup of water
+Bohm-Bawerk distinguishes, however (differing, he thinks, with the old terminology, which made utility and consumption value always synonymous), between usefulness in general and value, which is, as it were, of certificated usefulness. “The relation to human welfare,” says Bohm-Bawerk, “expresses itself in two essentially different forms; the lower form is present whenever a commodity in general has the capacity of serving human welfare. The higher form, on the other hand, requires a commodity to be not only an efficient cause but simultaneously an indispensable condition of a resultant wellbeing. . . . The lower stage is termed (by language) mefulness; the higher one, value . Two examples are given by
+Bohm-Bawerk to clarify this difference: the first example is a
+“man”, sitting by “a spring that affords an abundant supply of good drinking water”; the second example, “another man, a traveller in the desert”. It is obvious that a cup of water
 
 THE THEORY OF VALUE
 
@@ -822,7 +922,8 @@ But a small number of the products turned out are consumed in the producer’s e
 
 What are the alterations in the motives and in the “practice of life” of the economic subjects, alterations that must parallel the process of evolution described above"?
 
-We may answer this question briefly; the importance of the subjective evaluations based on utility lessens: “One sets up (to retain our present-day terminology) no exchange values as yet (determined in a purely quantitative manner), but merely consumption commodities, in other words, objects with qualitative differences.” {Wexn&c^Qxabaxi, Der Bourgeois, p. ig.) But for the higher stages of evaluation we may set up the rule:
+We may answer this question briefly; the importance of the subjective evaluations based on utility lessens: “One sets up
+(to retain our present-day terminology) no exchange values as yet (determined in a purely quantitative manner), but merely consumption commodities, in other words, objects with qualitative differences.” {Wexn&c^Qxabaxi, Der Bourgeois, p. ig.) But for the higher stages of evaluation we may set up the rule:
 “A good family head should be concerned more with the profit and the durability of objects than with momentary satisfaction or with immediate utility.” {Ibid., p. 150; italics mine. — ^fV.R,]
 
 And indeed, a natural economy presupposes that the commodities produced by it will have use value for this economy.
@@ -832,18 +933,21 @@ THE THEORY OE VALUE
 
 67
 
-affairs is tjius for the seller alone; the buyer’s case is no different. This is particularly manifest in the analysis of evaluation on the part of tradesmen. No business man, from wholesaler down to peddler, ever has the slightest thought of the “utility” or “use-value” of his commodity. In his mind, tlie content so vainly sought by Bohm-Bawerk is simply non-existent. In the case of purchasers who buy the products for their own use, the matter is a little more complicated ; we shall speak below of the purchase of means of production. Here again the path pursued by Bohm-Bawerk leads nowhere. For any “housewife”, in her daily “practice”, begins both with the existing prices and with the sum of money at her disposal.
+affairs is tjius for the seller alone; the buyer’s case is no different. This is particularly manifest in the analysis of evaluation on the part of tradesmen. No business man, from wholesaler down to peddler, ever has the slightest thought of the
+“utility” or “use-value” of his commodity. In his mind, tlie content so vainly sought by Bohm-Bawerk is simply non-existent. In the case of purchasers who buy the products for their own use, the matter is a little more complicated ; we shall speak below of the purchase of means of production. Here again the path pursued by Bohm-Bawerk leads nowhere. For any “housewife”, in her daily “practice”, begins both with the existing prices and with the sum of money at her disposal.
 It is only within these limits that a certain evaluation based on utility can be practiced. If for a certain sum of money, x, we may obtain commodity A, or, for the sum of money y, commodity B, or, for money z, commodity C, each purchaser will prefer the commodity having the greater utility for him. Yet such an evaluation presupposes the existence of market prices. Furthermore, the evaluation of each individual commodity is by no means conditioned by its utility.
 A plain example is that afforded by objects in daily use; no housewife who must shop in the market estimates the value of bread by its immense subjective worth, on the contrary, her evaluation fluctuates about the market prices already established; the same holds good for any other commodity.
 
-Edhm-Bawerk’s isolated man (and it matters very little whether he be seated by a spring or travel over the burning sands) can no longer be compared — from the point of view of “economic motives” — eitlrer with the capitalist bringing his wares to market, or with the merchant acquiring these wares to sell them again, or even with the plain purchaser who lives under the conditions of a money commodities economy, whether he be a capitalist or a trader. It follows that neither the concept of “use-value” (Karl Marx) nor that of “subjective use-value” (Bohm-Bawerk) may be taken as the basis of an analysis of price. Bbhm-Bawerk’s point of view is in sharp contradiction with reality, and yet he had made it his task to explain reality.
+Edhm-Bawerk’s isolated man (and it matters very little whether he be seated by a spring or travel over the burning sands) can no longer be compared — from the point of view of
+“economic motives” — eitlrer with the capitalist bringing his wares to market, or with the merchant acquiring these wares to sell them again, or even with the plain purchaser who lives under the conditions of a money commodities economy, whether he be a capitalist or a trader. It follows that neither the concept of “use-value” (Karl Marx) nor that of “subjective use-value” (Bohm-Bawerk) may be taken as the basis of an analysis of price. Bbhm-Bawerk’s point of view is in sharp contradiction with reality, and yet he had made it his task to explain reality.
 
 The res^t at which we have arrived, namely^ that me-
 
 68 ECONOMIC THEORY OE LEISURE CLASS
 
 value is not a possible basis for an analysis of prices, also applies to that stage of commodities production in which not all of the pi'oduct is brought to market, but only the “surplus of the product”, since we are dealing not with the value of the product consumed in the original establishment but precisely with the value of this surplus part. Prices originate not on the basis of evaluations of products as such, but of commodities; the subjective evaluations of the products consumed in the establishment itself are without effect on the formation of commodities prices. But insofar as the product becomes a commodity, the use-value ceases to play its former role.”
-“The fact that this commodity is useful for others is the necessary condition for its exchangeability; but being useless for me, the use-value of my commodity is not a measure even for my own individual evaluation, not to mention any objective value level.” (R. Hilferding: Bdkm-Bawcrk’s Marx-Kritik, P- 5.)
+“The fact that this commodity is useful for others is the necessary condition for its exchangeability; but being useless for me, the use-value of my commodity is not a measure even for my own individual evaluation, not to mention any objective value level.” (R. Hilferding: Bdkm-Bawcrk’s Marx-Kritik,
+P- 5.)
 
 On the other hand, when exchange conditions have been sufficiently developed, the evaluation of products according to their exchange value extends even to that group of products which covers the needs of the producer himself. As W. Lexis very appropriately observed, “in a money commodities exchange system, all goods are regarded and reckoned as commodities, even though they be intended for the consumption of the producer.” (W. Lexis; Allgemeine Volksmirtschaftslehre, 1910, p. 8.)
 
@@ -857,7 +961,8 @@ THE THEORY OF VALUE 69
 
 literally to Bohm-Bawerk the words Marx uttered on Condillac: “We see in this passage, how Condillac not only confuses use-value with exchange value, but in a really childish manner assumes that in a society, in which the production of commodities is well developed, each producer produces his own means of subsistence, and throws into circulation only the excess over his own requirements.”
 
-Marx is therefore perfectly right in refusing to accept usevalue as the foundation of his analysis of prices. On the other hand, it is a fundamental error of the Austrian School that “the central principle” of their theory has nothing in common with the capitalist reality of the present day.’" As will be seen later, this circumstance inevitably influences the entire structure of the theory.
+Marx is therefore perfectly right in refusing to accept usevalue as the foundation of his analysis of prices. On the other hand, it is a fundamental error of the Austrian School that
+“the central principle” of their theory has nothing in common with the capitalist reality of the present day.’" As will be seen later, this circumstance inevitably influences the entire structure of the theory.
 
 4 . The Measure of Value and the Unit of Value.
 
@@ -866,7 +971,9 @@ In other words; on what does the level of the individual evaluation of “the co
 
 Since the utility of a commodity is its capacity of satisfying some need, it is obviously necessary to analyse these needs.
 According to the doctrine of the Austrian School, we must observe: first, the variety of needs; second, the urgency of the needs for a specific object of a specific t 3 fpe. The various needs may be classified according to the order of their increasing or decreasing importance for the “welfare of the subject”.
-On the other hand, the urgency of the needs of a particular kind is dependent on the degree in which the satisfaction takes place. The more the need has been satisfied, the less “urgent” is the need itself.’" It was on the basis of these considerations that Menger set up his famous “scale of needs”, which appears in some form or other in all the works on value issued by the Austrian School. We reprint this scale in the form in which Bdhm-Bawerk communicates it.
+On the other hand, the urgency of the needs of a particular kind is dependent on the degree in which the satisfaction takes place. The more the need has been satisfied, the less “urgent” is the need itself.’" It was on the basis of these considerations that Menger set up his famous “scale of needs”, which appears in some form or other in all the works on value issued by the
+Austrian School. We reprint this scale in the form in which
+Bdhm-Bawerk communicates it.
 
 70 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -894,7 +1001,8 @@ The table shows, among other things, that the concrete need of an important cate
 
 In order to determine what concrete need is fulfilled by a specific commodity (it is this condition which determines its subjective utility value), we must learn “what need would remain unfulfilled if the conunodity to be evaluated were not available; the need is in this case obviously a dependent variable.” (Bdhm-Bawerk: Grtmdziige, etc., p. 27 .)
 
-On the basis of this method, Bohm-Bawerk arrives at the following result: since all persons prefer to permit less important needs to remain unsatisfied, a commodity will be evaluated in accordance with the least need that it may satisfy, “The value of a commodity is measured by the importance of that concrete requirement or partial requirement which is the least important among the requirements capable of fulfill-
+On the basis of this method, Bohm-Bawerk arrives at the following result: since all persons prefer to permit less important needs to remain unsatisfied, a commodity will be evaluated in accordance with the least need that it may satisfy,
+“The value of a commodity is measured by the importance of that concrete requirement or partial requirement which is the least important among the requirements capable of fulfill-
 
 THE THEORY OF VALUE 71
 
@@ -903,7 +1011,8 @@ This is the famous doctrine of the entire School, from which this theory has rec
 
 The above-indicated method of determining value presupposes a definite measure of value. As a matter of fact, the value figure is a result of measurement; but this presupposes a fixed unit of measure. What is Bdhm-Bawerk’s unit of measure?
 
-It is here that the Austrian School encounters a serious difficulty; one it has not yet surmounted and will never surmount. We must first point out how enormously important is the selection of a unit value from the point of view of Bbhm-Bawerk. “The fact is that our judgment of value may, with regard to one and the same type of commodities, at the same epoch, and under the same conditions, be of varying degree, depending on whether only a few specimens or great quantities of the commodity as a unit bulk are subjected to evaluation.” (Bohm-Bawerk; Grundziige, etc., p. 15.) Not only does the degree of value depend on the selection of the unit of measure, but it may be questioned whether value exist at all. If (to use Bdhm-Bawerk’s example) a farmer consumes ten gallons of water per day and has twenty gallons available, the water has no value for him. But if we choose as our unit a greater bulk than a ten-gallon quantity, the water will have value. Thus, value as such seems to depend on the choice of a unit. Another phenomenon is connected with the above. Let us assume that we possess a number of commodities whose marginal utility declines with the increase in their numbers. Let us assume that this declining value is expressed in the series 6, s, 4, 3, 2, i. If we own six specimens of a certain commodity, the value of each specimen is determined by the marginal utility of this specimen itself, i.e., it will be equivalent to i. If we take as our unit a combination of two of the former units, the marginal utility of these two units will not be 1X2? but 1 + 2, i.e., not 2, but 3;
+It is here that the Austrian School encounters a serious difficulty; one it has not yet surmounted and will never surmount. We must first point out how enormously important is the selection of a unit value from the point of view of
+Bbhm-Bawerk. “The fact is that our judgment of value may, with regard to one and the same type of commodities, at the same epoch, and under the same conditions, be of varying degree, depending on whether only a few specimens or great quantities of the commodity as a unit bulk are subjected to evaluation.” (Bohm-Bawerk; Grundziige, etc., p. 15.) Not only does the degree of value depend on the selection of the unit of measure, but it may be questioned whether value exist at all. If (to use Bdhm-Bawerk’s example) a farmer consumes ten gallons of water per day and has twenty gallons available, the water has no value for him. But if we choose as our unit a greater bulk than a ten-gallon quantity, the water will have value. Thus, value as such seems to depend on the choice of a unit. Another phenomenon is connected with the above. Let us assume that we possess a number of commodities whose marginal utility declines with the increase in their numbers. Let us assume that this declining value is expressed in the series 6, s, 4, 3, 2, i. If we own six specimens of a certain commodity, the value of each specimen is determined by the marginal utility of this specimen itself, i.e., it will be equivalent to i. If we take as our unit a combination of two of the former units, the marginal utility of these two units will not be 1X2? but 1 + 2, i.e., not 2, but 3;
 
 72 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -920,20 +1029,23 @@ THE THEOHY OF VALUE
 73
 
 + 3 + 4, + 5 + 6. This is a perfectly logical conclusion
-from the fundamental assumptions of the theory of marginal utility; yet it is entirely fallacious. The blame lies with the point of departure of the Bohm-Bawerk theory, its ignoring the social-historical character of economic phenomena. As a matter of fact, no one concerned in present-day production and exchange, either as a buyer or a seller, calculates the value of the “supply”, i.e., the aggregate of commodities, according to the Bdhm-Bawerk method. Not only does the theoretical mirror manipulated by the head of the new school distort the “practice of life”, but its image presents no corresponding facts at all. Every seller of n units regards the sum of these units as n times as much as a single unit. The same may be said of the purchaser. “A manufacturer regards the fiftieth spinning machine in his factory as having the same importance and the same value as the first, and the whole value of all
+from the fundamental assumptions of the theory of marginal utility; yet it is entirely fallacious. The blame lies with the point of departure of the Bohm-Bawerk theory, its ignoring the social-historical character of economic phenomena. As a matter of fact, no one concerned in present-day production and exchange, either as a buyer or a seller, calculates the value of the “supply”, i.e., the aggregate of commodities, according to the Bdhm-Bawerk method. Not only does the theoretical mirror manipulated by the head of the new school distort the
+“practice of life”, but its image presents no corresponding facts at all. Every seller of n units regards the sum of these units as n times as much as a single unit. The same may be said of the purchaser. “A manufacturer regards the fiftieth spinning machine in his factory as having the same importance and the same value as the first, and the whole value of all
 fifty is not 50-1-49-1-48 . . . -|- 2 -f- i = 1275; but, quite
 simply, so X so = 2Soo-”'"
 
 This contradiction between Bohm-Bawerk’s “theory” and actual “practice” is so strildng that even Bbhm-Bawerk was unable to ignore the difficulty. He has this to say on the subject: “In our ordinary practical economic life, we do not frequently have occasion to observe the above-described casuistic phenomenon {i.e., the absence of a proportional relation between the value of the sum and that of the unit. — N.B.'\.
 This is due to the fact that under the system of production of division of labour, commercial sales are drawn chiefly [!] from a surplus [ ! ! ] which was originally not intended for the personal needs of the owner. ...” (Bbhm-Bawerk:
-Grundziige, etc., p. 35). This is very well, but the question is precisely this; if this “casuistic phenomenon” cannot be ascertained in the present-day economic life, it is obvious that the theory of marginal utility may be whatever you like, but it cannot be a law of capitalist reality, because precisely this “phenomenon” is a logical consequence of the theory of marginal utility in which it takes its logical birth and with which it falls.
+Grundziige, etc., p. 35). This is very well, but the question is precisely this; if this “casuistic phenomenon” cannot be ascertained in the present-day economic life, it is obvious that the theory of marginal utility may be whatever you like, but it cannot be a law of capitalist reality, because precisely this
+“phenomenon” is a logical consequence of the theory of marginal utility in which it takes its logical birth and with which it falls.
 
 We thus see that the absence of proportion between the value of the sum, and the number of added units is, as far as
 
 74 ECONOMIC THEORY OF LEISURE CLASS
 
 present-day economic conditions are concerned, a pure fiction.
-It is so emphatically in contradiction with reality that Bdhm-Bawerk himself is unable to pursue his own point of view to a logical conclusion. Referring to the great number of indirect evaluations, he states: “But if we are capable of judging that an apple has for us precisely the value of eight plums, while a pear has precisely the value of six plums, we are also capable of judging, after making a conclusion from these two premises, as our third judgment, that an apple is precisely onethird more valuable to us than a pear.” {Ibid., p. 50 .)
+It is so emphatically in contradiction with reality that Bdhm-
+Bawerk himself is unable to pursue his own point of view to a logical conclusion. Referring to the great number of indirect evaluations, he states: “But if we are capable of judging that an apple has for us precisely the value of eight plums, while a pear has precisely the value of six plums, we are also capable of judging, after making a conclusion from these two premises, as our third judgment, that an apple is precisely onethird more valuable to us than a pear.” {Ibid., p. 50 .)
 (Bohm-Eawerk is discussing subjective evaluations.) This observation is essentially quite correct, but it is not a correct application of Bohm-Bawerk’s point of view. For, how do we arrive in this case at the “third judgment” that an apple is one-third “dearer” than a pear? Merely because eight plums are evidently one-third more than six plums. We are here presupposing a proportion to exist between the value of the sum and the number of units; the value of eight plums can only be one-third greater than the value of six plums, if the value of eight plums is eight times the value of one plum, and the value of six plums, six times the value of one plum.
 This example again shows us how slight is the agreement between Bohm-Bawerk’s theory and the economic phenomena of reality. His presentation is perhaps acceptable as an explanation of the psychology of the “wanderer in the desert”, the “colonisf^, the “man” sitting “by the spring”, and in these cases only insofar as these “individuals” have no opportunity to produce. In a modern economy motives like those postulated by Bbhm-Bawerk are psychologically impossible and absurd.
 
@@ -978,25 +1090,31 @@ from me. I cannot immediately substitute another unit of the same type for it, h
 . . . commodities indispensable to us, by their direct utili|,y,
 but almost always by the 'substitution utility’ of other types of commodities.” (Ibid., p. 39; [italics mine. — N.B.].)
 
-This discussion approaches reality more closely than the author’s preceding statements; but they have a great negative “value” for the “welfare” of the entire theory of Bohm-Bawerk and his adherents. For instance, where does Bohm-Bawerk get his “forty florins”, and why forty; why not fifty or one thousand? It is clear that in this case Bohm-Bawerk simply accepts the market prices as given. Assuming purchase and sale, or even only purchase, as a necessary condition, he simultaneously also presupposes the objectively given prioe. (Cf.
+This discussion approaches reality more closely than the author’s preceding statements; but they have a great negative
+“value” for the “welfare” of the entire theory of Bohm-Bawerk and his adherents. For instance, where does Bohm-Bawerk get his “forty florins”, and why forty; why not fifty or one thousand? It is clear that in this case Bohm-Bawerk simply accepts the market prices as given. Assuming purchase and sale, or even only purchase, as a necessary condition, he simultaneously also presupposes the objectively given prioe. (Cf.
 
 THE THEORY OF VALUE 77
 
-R. Stolzmann: Der Zweck in der Volks-wirtchaftslehre, igog, p. 723.) Nor does Bdhm-Bawerk ignore this fact, for he formulates this point of view quite clearly. “Yet I should like to emphasise expressly,” he observes, “that even in the midst of a developed commercial life ... we have not always occasion to apply the latter mode of evaluation [i.e., that by “substitution utility”. — Y.B.]. We apply it only . . . when the prices of commodities and simultaneously the cessation of the various types of needs are so situated that a loss occurring within the specific type itself would cause relatively more important requirements to go unsatisfied, than if the purchase price of a replacing specimen should be taken from the satisfaction of other needs.”
+R. Stolzmann: Der Zweck in der Volks-wirtchaftslehre, igog, p. 723.) Nor does Bdhm-Bawerk ignore this fact, for he formulates this point of view quite clearly. “Yet I should like to emphasise expressly,” he observes, “that even in the midst of a developed commercial life ... we have not always occasion to apply the latter mode of evaluation [i.e., that by
+“substitution utility”. — Y.B.]. We apply it only . . . when the prices of commodities and simultaneously the cessation of the various types of needs are so situated that a loss occurring within the specific type itself would cause relatively more important requirements to go unsatisfied, than if the purchase price of a replacing specimen should be taken from the satisfaction of other needs.”
 
-Bohm-Bawerk therefore admits that in our subjective evaluation (he modestly grants that this means in a majority of cases) an objective real value is assumed. But since his task consists precisely in deriving this value figure from subjective evaluations, it is obvious that the entire doctrine of substitutional utility developed by our author is simply a circidus vitiosus: objective value is traced back to subjective evaluations, which in turn are explained by objective value. And Bohm-Bawerk was guilty of this theoretical outrage at the very moment when he was directly faced with the problem of explaining some hypothetical economy having no point of contact with reality, with an actual real economy, characterised by “a developed exchange system.” It is interesting to note that Bdhm-Bawerk himself recognizes the “serious theoretical difficulty” this point involves for the theory of marginal utility. Yet he attempts to make his escape from this maze of contradictions. Here is his method of saving the face of his theory: the assumption of the winter overcoat at forty florins is based on the “anticipation of a condition which can only be created later on the market.” Therefore, “such subjective evaluations have no other influence on their [men’s] practical actions on the market than would any general expectation of being able to purchase the necessary commodity at a certain price, for example, forty florins. If the article is obtained at this price, very well ; if it is not obtained, one need not go home empty-handed, but may abandon the expectations thus frus-
+Bohm-Bawerk therefore admits that in our subjective evaluation (he modestly grants that this means in a majority of cases) an objective real value is assumed. But since his task consists precisely in deriving this value figure from subjective evaluations, it is obvious that the entire doctrine of substitutional utility developed by our author is simply a circidus vitiosus: objective value is traced back to subjective evaluations, which in turn are explained by objective value. And
+Bohm-Bawerk was guilty of this theoretical outrage at the very moment when he was directly faced with the problem of explaining some hypothetical economy having no point of contact with reality, with an actual real economy, characterised by “a developed exchange system.” It is interesting to note that Bdhm-Bawerk himself recognizes the “serious theoretical difficulty” this point involves for the theory of marginal utility. Yet he attempts to make his escape from this maze of contradictions. Here is his method of saving the face of his theory: the assumption of the winter overcoat at forty florins is based on the “anticipation of a condition which can only be created later on the market.” Therefore, “such subjective evaluations have no other influence on their [men’s] practical actions on the market than would any general expectation of being able to purchase the necessary commodity at a certain price, for example, forty florins. If the article is obtained at this price, very well ; if it is not obtained, one need not go home empty-handed, but may abandon the expectations thus frus-
 
 78 ECONOMIC THEORY OF LEISURE CLASS
 
 trated by reality and consider whether the general state of one’s circumstances will permit one to continue bid(3ing to a higher level.” {Ibid., p. 517.) Bohm-Bawerk makes the decision depend on whether a single market or a number of markets are available to the purchaser. In the former case:
-“If there is no other market, the purchaser will no doubt continue to bid, if necessary up to the full level of the direct marginal utility he expects from the commodity to be secured.” {Ibid., p. 518.) “The purchaser will therefore,” concludes Bbhm-Bawerk (and this is the result which is important for our theory of prices), “contribute to the formation of the price resultant not in accordance with the lower direct marginal utility, constructed on the assumption of a certain market price, but in accordance with the higher indirect marginal utility.” In the second case: “the hypothetical evaluation , . . may at any rate [I] cause the customer to transfer his purchase from one part of the market to another; but it cannot prevent him from applying the full pressure of his evaluation, up to the indirect marginal utility, to some part of the entire market.” {Ibid., p. 518.) There follows the conclusion; “Subjective evaluations, based on the conjecture that it will be possible to purchase the desired commodity at a certain price, constitute a noteworthy psychical step in our attitude in the market in which this conjecture is to be realised but not a final law of conduct. The latter can only be based on a consideration of the degree of indirect marginal utility.” {Ibid., pp. S18, 519.)
+“If there is no other market, the purchaser will no doubt continue to bid, if necessary up to the full level of the direct marginal utility he expects from the commodity to be secured.” {Ibid., p. 518.) “The purchaser will therefore,” concludes
+Bbhm-Bawerk (and this is the result which is important for our theory of prices), “contribute to the formation of the price resultant not in accordance with the lower direct marginal utility, constructed on the assumption of a certain market price, but in accordance with the higher indirect marginal utility.” In the second case: “the hypothetical evaluation , . . may at any rate [I] cause the customer to transfer his purchase from one part of the market to another; but it cannot prevent him from applying the full pressure of his evaluation, up to the indirect marginal utility, to some part of the entire market.” {Ibid., p. 518.) There follows the conclusion; “Subjective evaluations, based on the conjecture that it will be possible to purchase the desired commodity at a certain price, constitute a noteworthy psychical step in our attitude in the market in which this conjecture is to be realised but not a final law of conduct. The latter can only be based on a consideration of the degree of indirect marginal utility.” {Ibid., pp. S18, 519.)
 
 This is Bohni-Bawerk’s method of disposing of the abovementioned “theoretical difficulty”. Yet his explanation is only imaginary and is made of whole cloth. Let us take the crassest example, that of foodstuffs. Their subjective value, based on utility (let us take a unit corresponding to the lowest limit of satisfaction and the highest limit of utility) is boundless. Let us assume, furthermore, that the evaluation based on an anticipation of market conditions is two rubles. When is the decision to be made, which Bohm-Bawerk assumes? In other words, when will our “individual” decide to pay any price at all, to give “all for a piece of bread”? Obviously this condition may occur only in very unusual market situations.
 
 THE THEORY OF VALUE 79
 
 Not even ^abnormal situations, but altogether exceptional states must supervene, i.e., where there is no social production at all, no social economy, etc., in the common sense of the word.
-Such a case may perhaps occur in a “besieged city” (one of Bohm-Bawerk’s favourite examples) or on a ship that has run aground on a deserted island, or to tlie man who wanders in the desert. But no such thing can occur in modern life while the social production and reproduction are engaged in their normal course. The process here is quite different. Between the subjective evaluation according to utility and the presumable figure of the market price (in the present case, therefore, between infinity and two rubles) there is a great series of various possible prices (ignoring, for the moment, a possible descent under two rubles). As a rule, each single concrete transaction will be concluded on a basis very close to the anticipated prices, and in some cases they will completely coincide, as in a one-price shop. But be this as it may, one thing is plain: assuming a normal course of social production, the relation between tire social demand and the social supply is such as to prevent individual evaluations as to utility from playing any dominant part, in fact, they do not even appear on the surface of the social life at all. (Wilhelm Scharling, op. cit., p. 29; also Lewin: Arbeitslohn und soziale Entwickltmg. Appendix.)
+Such a case may perhaps occur in a “besieged city” (one of
+Bohm-Bawerk’s favourite examples) or on a ship that has run aground on a deserted island, or to tlie man who wanders in the desert. But no such thing can occur in modern life while the social production and reproduction are engaged in their normal course. The process here is quite different. Between the subjective evaluation according to utility and the presumable figure of the market price (in the present case, therefore, between infinity and two rubles) there is a great series of various possible prices (ignoring, for the moment, a possible descent under two rubles). As a rule, each single concrete transaction will be concluded on a basis very close to the anticipated prices, and in some cases they will completely coincide, as in a one-price shop. But be this as it may, one thing is plain: assuming a normal course of social production, the relation between tire social demand and the social supply is such as to prevent individual evaluations as to utility from playing any dominant part, in fact, they do not even appear on the surface of the social life at all. (Wilhelm
+Scharling, op. cit., p. 29; also Lewin: Arbeitslohn und soziale Entwickltmg. Appendix.)
 
 Our example is appropriate for both of the cases cited above by Bohm-Bawerk. We have still to analyse another case treated by him, namely, purchase for the purpose of resale, in which “a purchaser estimates the commodity entirely according to its (subjective) exchange value, and not at all by its use value.” In such cases, Bohm-Bawerk represents the condition in the following words; "The market price is first influenced by the (exchange) evaluation of the trader; this is based on the conjectured market price of a second market, and this, in turn, among other things [11] on the evaluation of prospective purchasers in this second market field.” {Ibid., p. 519-) Here the condition is even more complicated. Bohm-Bawerk maintains that the purchaser evaluates the useful article on the basis of the sum of money “one hopes to obtain in another market (allowing also for cost
 
@@ -1009,7 +1127,8 @@ Furthermore, Bohm-Bawerk imagines he has reached the final stage in his explanat
 For again there are new traders who are purchasing the commodity for other markets; on the other hand, even the purchasers for direct use do not evaluate the commodity directly, but also by its “substitution utility”. The presence of middlemen obliges us to set forth for a third market also, and since middlemen may again be found there, we may have to travel to a fourth, a fifth market, etc., ad infinitum.
 Furthermore, we have also seen that a further series of trading prices and evaluations by substitution utility have been smuggled in by Bohm-Bawerk as given. The final fact is that the total phenomenon is really divided into a host of elements of which none can be explained with even a fair degree of satisfaction.
 
-Let us dwell for a moment on a defence offered by Bohm-Bawerk, since it is of general importance; it appears in his attempt to meet the objection that his theory constitutes a circulus vitiosus.
+Let us dwell for a moment on a defence offered by Bohm-
+Bawerk, since it is of general importance; it appears in his attempt to meet the objection that his theory constitutes a circulus vitiosus.
 
 “The essential point in the question of such a circle is always that those subjective evaluations based upon the conjectured formation of a concrete market price are different from the evaluations on which this market price itself is based, and vice versa. The apparent circle is due merely to the 'dialectic similarity of the words used in both cases — ‘subjective evalua-
 
@@ -1021,11 +1140,15 @@ tion’ — ^whereas it should actually be explained and emphasised that the sam
 Kapital und Kapitalzins , vol. II, part I, p. 403, footnote.)
 Bohm-Bawerk attempts to clarify this by the following example; “A parliamentary caucus has adopted the unit rule; its members must vote accorc^ng to the decision of the majority in the caucus meetings. Obviously the decisions of the caucus are to be correctly explained as the result of a vote of the various members of the caucus, and the later votes of the members in the parliament are to be just as correctly explained by the decision of the caucus; yet this explanation involves no circle at all.” (Ibid., p. 403.)
 
-In other words, Bohm-Bawerk seeks to justify himself for having explained one set of subjective evaluations by another set of subjective evaluations. We may add that the “other” set also has a “third”, a “fourth”, etc., set after it. The situation is not saved by the fact that these evaluations are different, for the theory of production costs, so vigorously combated by the representatives of the theory of marginal utility, also proceeds from one cost group to another; from one price group to another, wlrich did not save it from the perpetration of a ckcdus vUiosits. The reason is quite clear; we are not merely tracing phenomena to other phenomena of the same type, but explaining one category of phenomena by a different category of phenomena. In the former case, we are limited only by the boundlessness of time and space, with the result that any evaluation will lead far beyond the bounds of the present time; we should be practically projecting an endless moving picture in the reverse direction, which would be far from constituting a solution of a theoretical problem, but rather an endless retracing of steps. Such a situation is of course not an accident. As has been already stated, Bohm-Bawerk could not help becoming involved in this circle, an inevitable consequence of the individualistic position of the Austrian School. The Austrians do not understand that the individual psychology is conditioned by the social milieu, that the “individual” characteristics of man in society are for the
+In other words, Bohm-Bawerk seeks to justify himself for having explained one set of subjective evaluations by another set of subjective evaluations. We may add that the “other” set also has a “third”, a “fourth”, etc., set after it. The situation is not saved by the fact that these evaluations are different, for the theory of production costs, so vigorously combated by the representatives of the theory of marginal utility, also proceeds from one cost group to another; from one price group to another, wlrich did not save it from the perpetration of a ckcdus vUiosits. The reason is quite clear; we are not merely tracing phenomena to other phenomena of the same type, but explaining one category of phenomena by a different category of phenomena. In the former case, we are limited only by the boundlessness of time and space, with the result that any evaluation will lead far beyond the bounds of the present time; we should be practically projecting an endless moving picture in the reverse direction, which would be far from constituting a solution of a theoretical problem, but rather an endless retracing of steps. Such a situation is of course not an accident. As has been already stated, Bohm-
+Bawerk could not help becoming involved in this circle, an inevitable consequence of the individualistic position of the
+Austrian School. The Austrians do not understand that the individual psychology is conditioned by the social milieu, that the “individual” characteristics of man in society are for the
 
 82 ECONOMIC THEORY OF LEISURE CLASS
 
-greater part a “social characteristic”, that the “social atom” is a figment of the Austrian imagination, similar to Wilhelm Roscher’s “feeble proletarian of the primeval forests.” The matter proceeds quite smoothly as long as the analysis of “motives” and “evaluations” is concerned only with the makebelieve Robinson Crusoe. But as soon as we reach the present day, insurmountable difficulties are met with; we cannot construct a theoretical bridge from the psyche of the “isolated subject” to that of man in an economy of commodities production. But if we proceed from the psychology of the latter, the “objective” elements of the economic phenomena of the commodities economy are already given; consequently they may not be derived exclusively from individual-psychical phenomena without incurring the accusation that one is thus explaining idem per idem.
+greater part a “social characteristic”, that the “social atom” is a figment of the Austrian imagination, similar to Wilhelm
+Roscher’s “feeble proletarian of the primeval forests.” The matter proceeds quite smoothly as long as the analysis of
+“motives” and “evaluations” is concerned only with the makebelieve Robinson Crusoe. But as soon as we reach the present day, insurmountable difficulties are met with; we cannot construct a theoretical bridge from the psyche of the “isolated subject” to that of man in an economy of commodities production. But if we proceed from the psychology of the latter, the “objective” elements of the economic phenomena of the commodities economy are already given; consequently they may not be derived exclusively from individual-psychical phenomena without incurring the accusation that one is thus explaining idem per idem.
 
 In the theory of substitution utility, the incorrectness of the methodological bases of the Austrian School, and their theoretical insufficiency, become quite clear. The fundamental fallacy of Bbhm-Bawerk is his determining of subjective value by objective value, which in turn is derived from subjective value; many solutions of parts of the problem again and again present this same fallacy.®®
 
@@ -1034,24 +1157,34 @@ Commodities.
 
 In investigating the question as to the level of value, we found that Bdhm-Bawerk made it depend on the level of marina! utility. We may now proceed to the further question as to the factors defining this level.
 
-“Here,” says Bdhm-Bawerk, “we must mention the relation between demand and supply.” In his analysis of this relation, Bdhm-Bawerk discovers the following simple “law”, intended as an expression of the relation between “consumption” and “commodities”; “The greater and the more important the needs requiring satisfaction, and the less the quantity of commodities available for the purpose ... the higher ‘must’ therefore be the marginal utility.” (Bdhm-Bawerk; GrundzUge, etc., p. 40.) In other words, tlie level of marginal utility is determined by two factors; a subjective factor (needs, re-
+“Here,” says Bdhm-Bawerk, “we must mention the relation between demand and supply.” In his analysis of this relation,
+Bdhm-Bawerk discovers the following simple “law”, intended as an expression of the relation between “consumption” and
+“commodities”; “The greater and the more important the needs requiring satisfaction, and the less the quantity of commodities available for the purpose ... the higher ‘must’ therefore be the marginal utility.” (Bdhm-Bawerk; GrundzUge, etc., p. 40.) In other words, tlie level of marginal utility is determined by two factors; a subjective factor (needs, re-
 
 THE TtlEORY OF VALUE
 
 83
 
-quirements), and an objective factor (quantity of commodities). But how is this quantity itself detenruned? The theory of the Austrian School has no answer to this question.*" It simply assumes a certain number of products to be present, it presupposes a certain degree of “rarity” to be given for all time. But this point of view is theoretically weak, for the “establishment” whose phenomena are analysed by political economy includes an economic activity and above all the production of economic commodities. The concept of a “supply” of commodities, as A. Schor has quite correctly observed, presupposes a preliminary process of production,"" a phenomenon which in one way or other must have enormous influence on the evaluation of commodities. Production becomes still more important when we proceed from the static to the dynamic.
+quirements), and an objective factor (quantity of commodities). But how is this quantity itself detenruned? The theory of the Austrian School has no answer to this question.*" It simply assumes a certain number of products to be present, it presupposes a certain degree of “rarity” to be given for all time. But this point of view is theoretically weak, for the
+“establishment” whose phenomena are analysed by political economy includes an economic activity and above all the production of economic commodities. The concept of a “supply” of commodities, as A. Schor has quite correctly observed, presupposes a preliminary process of production,"" a phenomenon which in one way or other must have enormous influence on the evaluation of commodities. Production becomes still more important when we proceed from the static to the dynamic.
 It is obvious that the Austrian theory, starting with the given supply of commodities, cannot explain the most elementary phenomena of elementary dynamics, as for example, the movement of prices, not to mention more complicated phenomena.
-Closely related to this fact is the peculiarity that Bohm-Bawerk’s explanation as to the question of the level of value at once calls forth new questions. “Pearls and diamonds happen to exist in such small quantities [ ! ] that the need for tliem can be satisfied only in small measure, and the marginal utility possessed by its satisfaction is relatively high, while fortunately bread and iron, water and air, are as a rule available in such large quantities as to assure the satisfaction of all the more important needs for these substances.” (Bohm-Bawerk; Grundzuge, etc., p. 32.)
+Closely related to this fact is the peculiarity that Bohm-
+Bawerk’s explanation as to the question of the level of value at once calls forth new questions. “Pearls and diamonds happen to exist in such small quantities [ ! ] that the need for tliem can be satisfied only in small measure, and the marginal utility possessed by its satisfaction is relatively high, while fortunately bread and iron, water and air, are as a rule available in such large quantities as to assure the satisfaction of all the more important needs for these substances.” (Bohm-
+Bawerk; Grundzuge, etc., p. 32.)
 
-“Exist,” — “are as a rule available,” — ^what would Bohm-Bawerk say of the so called “price revolutions”, when the increased productivity of labour produces an outright catastrophic fall of prices? We can no longer content ourselves here with the phrase “are as a rule available”. The reader has noted with what partiality Bohm-Bawerk chooses his examples. Instead of offering an explanation for the value of typical products, products constituting a commodity, i.e. products bearing the stamp of factory production, he prefers to speak of water and air. Even “bread” reveals the insufficiency of our professor’s position; we need only recall the sudden
+“Exist,” — “are as a rule available,” — ^what would Bohm-
+Bawerk say of the so called “price revolutions”, when the increased productivity of labour produces an outright catastrophic fall of prices? We can no longer content ourselves here with the phrase “are as a rule available”. The reader has noted with what partiality Bohm-Bawerk chooses his examples. Instead of offering an explanation for the value of typical products, products constituting a commodity, i.e. products bearing the stamp of factory production, he prefers to speak of water and air. Even “bread” reveals the insufficiency of our professor’s position; we need only recall the sudden
 
 84 ECONOMIC THEORY OF LEISURE CLASS
 
-drop in grain prices at the beginning of the agricultural crisis caused in the decade T880-1890 by overseas competition. The “supply of commodities” was altered at once, for the simple reason that new conditions of proditction, never mentioned in a single breath by Bdhm-Bawerk, were here concerned. The process of production, however, is not a “complicated circumstance”, a “modification of the principal case”, as Bohm-Eawerk imagines. On the contrary, production is the basis of the social life in general and of its economic phase in particular. The “rarity” of commodities (except in a few cases which we have a right to ignore) is merely an expression for certain conditions of production, a function of the expenditure of social labour.®^ Therefore an object once “rare” may become very common under altered conditions. “Why . . . are cotton, potatoes and whiskey the fulcra of bourgeois society?
-Because their production requires least labour and their price is consequently lowest.” (Karl Marx: Poverty of Philosophy,) Rut these products do not always play such a rfile. Both cotton and potatoes achieve this importance only on the alteration in the system of social labour, only when the costs of production and reproduction of these products (also of their transportation) have attained a certain level.®®
+drop in grain prices at the beginning of the agricultural crisis caused in the decade T880-1890 by overseas competition. The
+“supply of commodities” was altered at once, for the simple reason that new conditions of proditction, never mentioned in a single breath by Bdhm-Bawerk, were here concerned. The process of production, however, is not a “complicated circumstance”, a “modification of the principal case”, as Bohm-
+Eawerk imagines. On the contrary, production is the basis of the social life in general and of its economic phase in particular. The “rarity” of commodities (except in a few cases which we have a right to ignore) is merely an expression for certain conditions of production, a function of the expenditure of social labour.®^ Therefore an object once “rare” may become very common under altered conditions. “Why . . . are cotton, potatoes and whiskey the fulcra of bourgeois society?
+Because their production requires least labour and their price is consequently lowest.” (Karl Marx: Poverty of Philosophy,)
+Rut these products do not always play such a rfile. Both cotton and potatoes achieve this importance only on the alteration in the system of social labour, only when the costs of production and reproduction of these products (also of their transportation) have attained a certain level.®®
 
-In other words, without offering to answer the question as to how the quantum of commodities is determined, Bohm-Bawerlc cannot also give an exhaustive answer to the second question as to what determines the various levels of marginal utility.
+In other words, without offering to answer the question as to how the quantum of commodities is determined, Bohm-
+Bawerlc cannot also give an exhaustive answer to the second question as to what determines the various levels of marginal utility.
 
 Together with Bohm-Bawerk, we have thus far been considering the question abstractly. Let us now turn to the “modifying influence” of exchange economy. As might have been expected in advance, Bohm-Bawerk’s explanations will here he particularly confused.
 
@@ -1062,7 +1195,9 @@ THE THEORY OF VALUE
 85
 
 lation of demand and supply existing for commodities of the type to be evaluated, throughout the society united by exchange traffic. For this relation (of demand and supply) influences . . . the level of the price to be paid for the desired replacement specimen, and simultaneously the volume of self-denial that must be practiced as to other types of commodities which must suffer for the replacement. In the second place, there is the influence of the relation between demand and supply existing in the evaluating individual himself, as to the types of needs which must be abridged by reason of the replacement.
-For it will depend on this condition whether the abridgment of commodities will affect a low or high level of satisfaction of requirements, in other words, whether it is a small or a large ‘marginal utility’, that must be dispensed with.” (Bdhm-Bawerk: Grundziige, etc., pp. 40, 41.) We find, therefore, that the relation between the social demand and the social supply of goods is a factor determining the level of the individual subjective evaluation (or, the level of the “marginal utility”), for it is this relation that determines the price. The higher the price of a certain new object, the higher the subjective evaluation of the old object.
+For it will depend on this condition whether the abridgment of commodities will affect a low or high level of satisfaction of requirements, in other words, whether it is a small or a large
+‘marginal utility’, that must be dispensed with.” (Bdhm-
+Bawerk: Grundziige, etc., pp. 40, 41.) We find, therefore, that the relation between the social demand and the social supply of goods is a factor determining the level of the individual subjective evaluation (or, the level of the “marginal utility”), for it is this relation that determines the price. The higher the price of a certain new object, the higher the subjective evaluation of the old object.
 
 It is not difficult to observe that this question again involves a number of contradictions. In the first place, all we have already said in our analysis of the theory of substitution utility is again applicable here; the subjective evaluation from which price is to be derived really starts from this price.
 Furthermore, the final circumstance governing price is considered to be the law of demand and supply, which, from the point of view of the Austrians, must be traced back to laws determining the subjective evaluations, in the last analysis to the law of marginal utility. But if price may really be explained satisfactorily by the law of demand and supply, without further elucidation, why have a subjective theory of value at all? Finally, since the law of demand and supply may be explained, even according to the theory of marginal utility, only by those laws which determine the subjective evaluations, the “prices” intended as explanations of the subjective evaluations must be themselves explained by the subjective evaluations. In an exchange commodities system,
@@ -1073,20 +1208,25 @@ however^ even these subjective evaluations are subject to the general law and ar
 
 j. The Fixing of the Value of Commodities in Various Types of Consumption; Subjective Exchange Value; Money.
 
-We have hitherto considered only cases in which the commodity to be evaluated has satisfied only one need; we shall now proceed with Bohm-Bawerk to take up the case in which a single commodity may serve for the satisfaction of several needs. “The answer to this question,” says Bohm-Bawerk, “is quite simple. The highest marginal utility is always the determining one. . . . The true marginal utility of a commodity is identical with the smallest utility in ivhose achievement it may be economically used. Now if various mutually exclusive uses are disputing for an available commodity, it is obvious that a rational economic procedure will assign priority to the most important use. It alone is economically admissible; all less important uses are shut out and can therefore have no influence on the evaluation of the commodity, which is in no case to serve them.” (Bohm-Bawerk; Grundziige, etc., p. 52 .) From this, Bohm-Bawerk derives the following general formula: “in the case of commodities alternately permitting of various applications and capable of bringing about a varying level of marginal utility in these uses, the highest of the alternative marginal utility applications is dominant in fixing the level of its economic value.’’ {Ibid-, pp. S^; 53 ; italics mine. — N.B.)
+We have hitherto considered only cases in which the commodity to be evaluated has satisfied only one need; we shall now proceed with Bohm-Bawerk to take up the case in which a single commodity may serve for the satisfaction of several needs. “The answer to this question,” says Bohm-Bawerk,
+“is quite simple. The highest marginal utility is always the determining one. . . . The true marginal utility of a commodity is identical with the smallest utility in ivhose achievement it may be economically used. Now if various mutually exclusive uses are disputing for an available commodity, it is obvious that a rational economic procedure will assign priority to the most important use. It alone is economically admissible; all less important uses are shut out and can therefore have no influence on the evaluation of the commodity, which is in no case to serve them.” (Bohm-Bawerk; Grundziige, etc., p. 52 .) From this, Bohm-Bawerk derives the following general formula: “in the case of commodities alternately permitting of various applications and capable of bringing about a varying level of marginal utility in these uses, the highest of the alternative marginal utility applications is dominant in fixing the level of its economic value.’’ {Ibid-, pp. S^; 53 ; italics mine. — N.B.)
 
 It is the remarkable terminology that most surprises us.
-“The highest utility of the commodity turns out to be the ‘lowest utility’ in whose achievement it may be economically used.” Why it is just the “smallest” remains completely obscure. But this is not a question touching the essence of the matter. If we apply Bohm-Bawerk’s formula to real economic life, we again encounter the fallacy we have met so often, namely, the circle in which his discussions move. As a matter of fact, let us assume a simple case; we have a com-
+“The highest utility of the commodity turns out to be the
+‘lowest utility’ in whose achievement it may be economically used.” Why it is just the “smallest” remains completely obscure. But this is not a question touching the essence of the matter. If we apply Bohm-Bawerk’s formula to real economic life, we again encounter the fallacy we have met so often, namely, the circle in which his discussions move. As a matter of fact, let us assume a simple case; we have a com-
 
 THE THEORY OF VALUE
 
 87
 
-modity A, with the money obtained from the sale of which we may bliy a number of things, i.e., with money x we can buy commodity B, with money y, commodity C, with money 2, commodity D, etc. It is obvious that the commodity to be purchased, consequently also the application of the commodity, will depend on the existing market prices; we shall buy this commodity or that, depending on their being dear or cheap at the moment. Similarly, if we are concerned with the choice of the “means of application” of means of production, we make our choice in accordance with the prices of the products of the various branches of production; in other words, the question of “modes of application” presupposes the price, as is rightly observed by Gustav Eckstein. (Gustav Eckstein: “Zur Methode der politischen okonomie,” Die Neue Zeit, Vol. XXVIII, part I, p. 371.)
+modity A, with the money obtained from the sale of which we may bliy a number of things, i.e., with money x we can buy commodity B, with money y, commodity C, with money 2, commodity D, etc. It is obvious that the commodity to be purchased, consequently also the application of the commodity, will depend on the existing market prices; we shall buy this commodity or that, depending on their being dear or cheap at the moment. Similarly, if we are concerned with the choice of the “means of application” of means of production, we make our choice in accordance with the prices of the products of the various branches of production; in other words, the question of “modes of application” presupposes the price, as is rightly observed by Gustav Eckstein. (Gustav
+Eckstein: “Zur Methode der politischen okonomie,” Die
+Neue Zeit, Vol. XXVIII, part I, p. 371.)
 
 This fallacy reaches its culmination in the theory of subjective exchange value.
 
-Bbhm-Bawerk distinguishes between two varieties of the “versatility” of commodities, based upon the two varieties of their “application”; namely, the various modes of application are either the result of a “technical versatility” of the commodity or that of its capacity of being exchanged for another commodity. The latter is the more often the case, the more involved are the exchange relations. The division of subjective value into subjective use-value and subjective exchange-value is based on this dual significance of the commodity, on its being directly or indirectly a means of satisfying a need, on the one hand (meaning its use as a means of production), or, on the other hand, a means of exchange.
+Bbhm-Bawerk distinguishes between two varieties of the
+“versatility” of commodities, based upon the two varieties of their “application”; namely, the various modes of application are either the result of a “technical versatility” of the commodity or that of its capacity of being exchanged for another commodity. The latter is the more often the case, the more involved are the exchange relations. The division of subjective value into subjective use-value and subjective exchange-value is based on this dual significance of the commodity, on its being directly or indirectly a means of satisfying a need, on the one hand (meaning its use as a means of production), or, on the other hand, a means of exchange.
 
 “The magnitude of use-value,” says Bbhm-Bawerk, “is measured ... by the level of the marginal utility involved in the commodity to be evaluated, for one’s own use. The magnitude of subjective exchange value must therefore be measured by the marginal utility of the commodities to be exchanged for it.” (Bohm-Bawerk: Grmdziige, etc., pp. 53, 54.) It follows that the magnitude of the subjective exchange value “must depend on two circumstances; first, on the objective exchange power (objective exchange value) of the commodity, for the latter determines whether one
 
@@ -1099,9 +1239,11 @@ Bohm-Bawerk himself tells us that the “measure of the subjective exchange valu
 
 Here the “objective” world of the market is not smuggled in by a side entrance. On the contrary, the collapse of the theory founded on the sands of the individual psychology becomes apparent in the very definition of the standard of subjective exchange value.°“
 
-It is quite natural that the complete untenability of the Austrian theory should reveal itself most crassly in the question of money.
+It is quite natural that the complete untenability of the
+Austrian theory should reveal itself most crassly in the question of money.
 
-“The most versatile commodity,” says Wieser, “is money. . . . No other commodity affords an opportunity of forming so clear a conception of the notion of marginal utility. . . .” (Friedrich von Wieser, Der naturliche Wert, Vienna, 1889, page 13.) This statement by one of the most prominent theoreticians of marginal utility sounds rather ironical when compared witli the results attained by the new school in this field. As is well known, money is distinguished from other commodities in being a universal equivalent of commodities. Precisely this property, by virtue of which money is a universal expression of abstract exchange value, makes it extremely difficult to analyse money from the point of view of marginal utility.®^ In actual fact, the agent of the modern capitalist economic order always regards money, in all exchange transactions, exclusively from the point of view of its “purchasing power”, i.e., its objective exchange value.
+“The most versatile commodity,” says Wieser, “is money. . . . No other commodity affords an opportunity of forming so clear a conception of the notion of marginal utility. . . .” (Friedrich von Wieser, Der naturliche Wert,
+Vienna, 1889, page 13.) This statement by one of the most prominent theoreticians of marginal utility sounds rather ironical when compared witli the results attained by the new school in this field. As is well known, money is distinguished from other commodities in being a universal equivalent of commodities. Precisely this property, by virtue of which money is a universal expression of abstract exchange value, makes it extremely difficult to analyse money from the point of view of marginal utility.®^ In actual fact, the agent of the modern capitalist economic order always regards money, in all exchange transactions, exclusively from the point of view of its “purchasing power”, i.e., its objective exchange value.
 Not a single “economic subject” would ever think of estimating his available cash supply of gold from the point of view of its ability to satisfy the “need for adornment”. In view of the dual use-value of money,®® namely, as a commodity and as money, its evaluation touches only the latter function. If, in an analysis of the value of ordinary commodities, it be pos-
 
 THE THEORY OE VALUE
@@ -1111,11 +1253,15 @@ THE THEORY OE VALUE
 sible to ascertain the presence of social relations, precluding any individualistic interpretation of economic phenomena (see our analysis of the doctrine of substitution utility, above), these social connections find their fullest expression in the case of money. For money is the “commodity” whose subjective evaluation, according to the terminology of the Austrian School, is subjective exchange value. In exposing the contradictoriness and the logical untenability of this conception, we have revealed the fundamental en'or of the entire money theory. Gustav Eckstein ably paraphrases this error:
 “The objective exchange value of money, therefore, results from its subjective use-value; the latter consists in its subjective exchange value, which in turn depends on its objective exchange value. The final result appears to possess the same cogency and the same value as the famous theorem that indigence is a result of poverty. . . . ” In other words, the objective exchange value of money is determined by the objective exchange value of money.
 
-The theory of money and of money circulation may be regarded in a certain sense as a touchstone for any value theory, since money is precisely the most obvious objectivisation of the complicated human relations. Just for this reason, “the enigma of the fetish of gold”, which “blinds by its metallic lustre”, is one of the most difficult problems for political economy. Karl Marx presented a classic example for the analysis of gold (in Capital and in his Contribution to a Critique of Political Economy) and those pages of his work concerned with the analysis of money are the finest things ever done in this field. As opposed to this work of Marx, the “theory” of money advanced by the Austrian School plainly reveals the entire theoretical barrenness of all their constructions — their complete theoretical bankruptcy.^”'’
+The theory of money and of money circulation may be regarded in a certain sense as a touchstone for any value theory, since money is precisely the most obvious objectivisation of the complicated human relations. Just for this reason,
+“the enigma of the fetish of gold”, which “blinds by its metallic lustre”, is one of the most difficult problems for political economy. Karl Marx presented a classic example for the analysis of gold (in Capital and in his Contribution to a
+Critique of Political Economy) and those pages of his work concerned with the analysis of money are the finest things ever done in this field. As opposed to this work of Marx, the “theory” of money advanced by the Austrian School plainly reveals the entire theoretical barrenness of all their constructions — their complete theoretical bankruptcy.^”'’
 
-4, The Value of Complementary Goods. (The Theory of Imputation.) *
+4, The Value of Complementary Goods. (The Theory of
+Imputation.) *
 
-One of the most confusing questions treated by the Austrian School is that of the value of the so-called “complementary
+One of the most confusing questions treated by the Austrian
+School is that of the value of the so-called “complementary
 
 *We are using the word “imputation" as an equivalent for the German “Zurechnung," following Professor William A. Scott’s usage in his English version; Recent Literature on Interest (lSS4~18SQj; a Supplement to Capitol
 
@@ -1123,7 +1269,8 @@ One of the most confusing questions treated by the Austrian School is that of th
 
 goods” (Karl Monger) or the “theory of imputation”, a term introduced by Wieser.
 
-By complementary goods Bdhm-Eawerk understands those goods which mutually complement each other; in this case, “the co-operation of several commodities is required, for the attainment of an economic utility, in such manner . . . that, if one commodity should be missing from the series, the utility could not be attained, or could be attained but imperfectly.”
+By complementary goods Bdhm-Eawerk understands those goods which mutually complement each other; in this case,
+“the co-operation of several commodities is required, for the attainment of an economic utility, in such manner . . . that, if one commodity should be missing from the series, the utility could not be attained, or could be attained but imperfectly.”
 (Bohm-Bawerk: Grundzuge, etc., p. 56.) Examples of such series of commodities, cited by Bdhm-Bawerk, are: paper, pen and ink; needle and thread; the two gloves of a pair, etc. It is obvious that such groups of complementary goods are to be found with particular frequency in production materials, for which the production conditions require the co-operation of a whole series of factors, the omission of even a single factor frequently destroying the total operation and neutralizing the effectiveness of the other factors. In his analysis of the value of complementary goods, Bdhm-Bawerk arrives at a series of special “laws”, “all operative within the frame of the general law of marginal utility.” His point of departure in this analysis is die total value of the entire group, for which he states the following theorem: “The total value of the entire group is determined as a rule by the figure of the marginal utility which they are capable of producing in their combination.” {Ibid; p. 56.) If three commodities. A, B, C, when used conjointly, are capable of attaining a minimum economic utility of one hundred value units, the whole value of the group will be equal to one hundred. But such simple cases, according to Bdhm-Bawerk, are found only “in the general normal case”. We must distinguish the special cases from this “normal” one; in the case of the former, the law of substitution is operative, of which we have spoken above (see the analysis of the theory of substitution utility). For example, if the marginal utility in a joint utilisation is 100, “while the substitution value of the three members of the group may individually be only 20, 30, 40, a total of only
 
 and Interest, by Eugen v. Bohm-Bawerk, New York, 1903. A translation of
@@ -1136,8 +1283,12 @@ THE THEORY OF VALUE
 
 go, the aUainment of their joint utility of lOO is evidently not dependent on all three taken together, while that of the low utility of go is so dependent.” {Ibid., p. 57.) Such “subsidiary matters” (matters quite “normal” in capitalist economy, we may add) are apparently of no interest to Bbhm-Bawerk; he analyses only the principal case “in which the marginal utility tO’ be obtained by a joint application is simultaneously the true ‘value-determining’ marginal utility.” {Ibid., p. 57.)
 
-In otlier words, the value of the entire group is assumed as given. The question is merely to determine the proportions according to w'hich the aggregate value is to be distributed to the individual commodities constituting the group. This is the problem of “economic imputation.” This economic imputation must be distinguished, according to the Austrian School, from all other economic responsibility, for instance, from legal, moral, and physical responsibility. The earlier theorists, according to Wieser, were guilty of the following fallacy: “They attempt to determine which share of the total product, physically considered, has been produced by each factor, or, which share of the effect must be assigned to each physical cause. But it is impossible to determine this.”
-(Friedrich von Wieser: Der naturliche Wert, p. 72; also, Peter Struve, op. cit., vol. II, Moscow, 1916, in Russian ) Bbhm-Bawerk’s attitude is similar; in this matter he agrees thoroughly with Wieser.^*”^ In distributing values to the various shares in the group, there arise various combinations, which depend, according to the terminology of Bbhm-Bawerk, on “the casuistic peculiarity of the case.” Let us examine the three fundamental cases distinguished by Bbhm-Bawerk.
+In otlier words, the value of the entire group is assumed as given. The question is merely to determine the proportions according to w'hich the aggregate value is to be distributed to the individual commodities constituting the group. This is the problem of “economic imputation.” This economic imputation must be distinguished, according to the Austrian
+School, from all other economic responsibility, for instance, from legal, moral, and physical responsibility. The earlier theorists, according to Wieser, were guilty of the following fallacy: “They attempt to determine which share of the total product, physically considered, has been produced by each factor, or, which share of the effect must be assigned to each physical cause. But it is impossible to determine this.”
+(Friedrich von Wieser: Der naturliche Wert, p. 72; also, Peter
+Struve, op. cit., vol. II, Moscow, 1916, in Russian ) Bbhm-
+Bawerk’s attitude is similar; in this matter he agrees thoroughly with Wieser.^*”^ In distributing values to the various shares in the group, there arise various combinations, which depend, according to the terminology of Bbhm-Bawerk, on
+“the casuistic peculiarity of the case.” Let us examine the three fundamental cases distinguished by Bbhm-Bawerk.
 
 I. The given commodities may yield utility only when used together and may not be replaced. In this case each is the bearer of the total value of the entire complementary group.
 
@@ -1147,7 +1298,9 @@ II. The various members of the group may also be put to use elsewhere, outside t
 
 assume that three articles, A, B, C, by their joint effect produce a marginal utility of lOo; let us assume also that oiitside the complementary group (in another “mode of utilization”), their “isolated values” are; A — lo, B == 20, C = 30; in this case the “isolated value” of A is 10. However, the value of ^ as a member of the complementary group (found by assuming A to be eliminated and the group consequently destroyed) is equal to 100 — (20 -j- 30), i.e,, 50.
 
-III. Certain members of the group may be replaced. In this case the law of substitution becomes operative. The general formula covering the case is; “The value of the replaceable members, regardless of their concrete complementary use, is fixed at a specific figure, which determines the degree of their participation when the whole value of the group is distributed to its various members. The distribution is now effected by first assigning their fixed value to the members that can be replaced, to be subtracted from the value of the entire group resulting from its conjoining, and then assigning the remainder — which will vary with the magnitude of the marginal utility — to the non-replaceable members as their individual value,” (Ibid., p. 59.) So much for the theory of “economic responsibility” in its general aspect. No doubt the “ascribing” (imputing) of the value of a product to the various production factors constitutes to a certain extent a psychological process that actually takes place.^'’^ Insofar as we are dealing with individual psychological phenomena, such as systems, etc., an ascribing (imputing) of the value of the product to the various “factors” takes place.^”” Of course, whether the study of these phenomena may lead to a satisfactory solution of the problem is another matter. Suffice it here to examine the most typical case, namely, the case in which the introduction of substitution evaluations is a determining factor. Here the question is above all; “What 'value of the product’ is to be assigned to the complementary group?
+III. Certain members of the group may be replaced. In this case the law of substitution becomes operative. The general formula covering the case is; “The value of the replaceable members, regardless of their concrete complementary use, is fixed at a specific figure, which determines the degree of their participation when the whole value of the group is distributed to its various members. The distribution is now effected by first assigning their fixed value to the members that can be replaced, to be subtracted from the value of the entire group resulting from its conjoining, and then assigning the remainder — which will vary with the magnitude of the marginal utility — to the non-replaceable members as their individual value,” (Ibid., p. 59.) So much for the theory of
+“economic responsibility” in its general aspect. No doubt the
+“ascribing” (imputing) of the value of a product to the various production factors constitutes to a certain extent a psychological process that actually takes place.^'’^ Insofar as we are dealing with individual psychological phenomena, such as systems, etc., an ascribing (imputing) of the value of the product to the various “factors” takes place.^”” Of course, whether the study of these phenomena may lead to a satisfactory solution of the problem is another matter. Suffice it here to examine the most typical case, namely, the case in which the introduction of substitution evaluations is a determining factor. Here the question is above all; “What 'value of the product’ is to be assigned to the complementary group?
 What does it’represent in the eyes of the capitalist?”
 
 We have seen above that even Bohm-Bawerk puts the evaluations of commodities by their capitalist producers at hardly more than zero. In the eyes of the capitalist, there is no marginal utility of goods as a standard for his estimate.
@@ -1157,8 +1310,10 @@ THE THEORY OF VALUE
 03
 
 On the other han'd, it would be absurd to speak of a “social marginal utility” But it is possible in this case for the capitalist to speak (and he does speak) of the price of the product, which he imputes now to one operation, now to another operation, of his production capital. It follows that the introduction of one or another production factor for one or another portion of the complementary group depends above all on the price of the product and by no means on its marginal utility, as is maintained by Bohm-Bawerk. Furthermore, in our typical case, the portions of the complementary group may be replaced, may at any time be obtained in the market. Nor is it by any means a matter of indifference to our capitalist how much he must pay for this machine or that, or what wages he gives his workers, etc. In other words, he is interested in the market price of the instruments of production; on this depends his acquisition of new machinery, his employment of new labour power, his expanding or restricting his production.
-Finally, there is also another category of objectively given economic quantities — the interest rate. For instance, how shall the peasant evaluate his land? According to Bohm-Bawerk, his estimate takes the following form; “In actual practice, the ‘costs’ are first deducted from the total yield.
-The costs are . . . precisely the expenses for the replaceable means of production of given substitution value." (Bohm-Bawerk: Grtmdzuge, etc., p. 6o.) The rest the peasant “ascribes” (imputes) to his land. {Ibid., p. 6o.) This is what we call rent of land, a capitalisation of which will give the price of the land. There is no need to prove that each parcel of real estate is actually evaluated in this manner, by capitalising the ground rent; any practical instance will confirm this fact. But such an evaluation presupposes the interest rate to be given; the result of the capitalisation depends entirely on the latter.
+Finally, there is also another category of objectively given economic quantities — the interest rate. For instance, how shall the peasant evaluate his land? According to Bohm-
+Bawerk, his estimate takes the following form; “In actual practice, the ‘costs’ are first deducted from the total yield.
+The costs are . . . precisely the expenses for the replaceable means of production of given substitution value." (Bohm-
+Bawerk: Grtmdzuge, etc., p. 6o.) The rest the peasant “ascribes” (imputes) to his land. {Ibid., p. 6o.) This is what we call rent of land, a capitalisation of which will give the price of the land. There is no need to prove that each parcel of real estate is actually evaluated in this manner, by capitalising the ground rent; any practical instance will confirm this fact. But such an evaluation presupposes the interest rate to be given; the result of the capitalisation depends entirely on the latter.
 
 We thus find that Bohm-Bawerk wrongly describes even the “fetishistic psychology of the producer” since he excludes the “objective” factors always involved as soon as we assume a commodities production and — still more so — a capitalist commodities production.
 
@@ -1166,38 +1321,48 @@ The theory O'! “economic responsibility” (imputation) constitutes a direct t
 
 94 ECONOMIC THEORY OF LEISURE CLASS
 
-representatives of the Austrian School. We shal4 therefore, ignore, for the present, a number of questions touched upon by Bohm-Bawerk, since we are to take them up in our analysis of his theory of interest.^““
+representatives of the Austrian School. We shal4 therefore, ignore, for the present, a number of questions touched upon by
+Bohm-Bawerk, since we are to take them up in our analysis of his theory of interest.^““
 
 S- The Value of Productive Commodities ; Production Costs.
 
 The classical school of political economy, like Marx, in its analysis of the component elements in the value of consumption commodities, traces this value chiefly to the value of the materials of production that are consumed. Whatever the form of the analysis in a specific case, the underlying idea always was this: the value of the means of production constitutes the determining value factor for commodities that may be reproduced ad libitum. But this is not the case with the Austrian theorists. “Their value is equal to the 'prospective value of tire prospective yield’ in marginal commodities. Just this is the true fundamental idea of the modem system of economy as opposed to the classics. This idea is that, as we proceed from the value of the articles of consumption, we base our theory of the formation of prices on this value, thus creating the value of the productive commodities, a value we need in this procedure, by deriving it from that of the consumption coiiimodities.” (Joseph Schumpeter: Bemerkungen, etc., p. 83; italics mine. — N.B.)
 
-Let us examine this fundamental idea more closely. According to Monger’s, or rather Gossen’s, example, Bbhm-Bawerk divides all commodities into categories, depending on their greater or smaller proximity to the consumption process. We thus obtain: (i) consumption commodities; (2) productive commodities, directly in contact with certain given consumption commodities, or, “productive commodities of the first order” ; etc. These latter commodities are called commodities of the “highest” or “remotest” order. How is the value of these commodities of the “highest” order determined? Bbhm-Bawerk. discusses the matter as follows: each commodity, therefore any commodity of the “highest order”, i.e., any instrument of production, may possess a value only when it directly or indirectly satisfies a requirement. Assuming we are dealing with a consumption commodity A, a result of the
+Let us examine this fundamental idea more closely. According to Monger’s, or rather Gossen’s, example, Bbhm-Bawerk divides all commodities into categories, depending on their greater or smaller proximity to the consumption process. We thus obtain: (i) consumption commodities; (2) productive commodities, directly in contact with certain given consumption commodities, or, “productive commodities of the first order” ; etc. These latter commodities are called commodities of the “highest” or “remotest” order. How is the value of these commodities of the “highest” order determined? Bbhm-
+Bawerk. discusses the matter as follows: each commodity, therefore any commodity of the “highest order”, i.e., any instrument of production, may possess a value only when it directly or indirectly satisfies a requirement. Assuming we are dealing with a consumption commodity A, a result of the
 
 THE THEORY OF VALUE
 
 95
 
-utilisation of the productive commodities G2, G-i, G-i, (the figures 2, 3, i indicating the order of commodities, the degi'ee of their remoteness from the consumption commodity ^4), it is obvious that the marginal utility of commodity A will result from commodity Gi. “The marginal utility of A will depend on group G2, as well as on the final product A itself.” (Bohm-Bawerk; Grundziige, etc., p. 64.) Bohm-Bawerk arrives at the following theorem:
+utilisation of the productive commodities G2, G-i, G-i, (the figures 2, 3, i indicating the order of commodities, the degi'ee of their remoteness from the consumption commodity ^4), it is obvious that the marginal utility of commodity A will result from commodity Gi. “The marginal utility of A will depend on group G2, as well as on the final product A itself.” (Bohm-
+Bawerk; Grundziige, etc., p. 64.) Bohm-Bawerk arrives at the following theorem:
 
 “On all the successive groups of productive commodities of more remote order depends one and the same useful result, namely, the marginal utility of their final product.” (Ibid., p. 64.) It follows that: “The magnitude of the marginal utility will express itself first and directly in the value of the final product. The latter then constitutes the guiding line for the value of the group of commodities from which it proceeds; this in turn, for the value of the group of commodities of the third order; the latter, finally, for the value of the final group, that of the fourth order. At each stage, the name of the decisive factor may change; but the same fact is always present under the various names — the marginal utility of the final product.”
 (Ibid., p. 65.) This condition is found whenever we ignore the circumstances that one and the same means of production may serve, and usually does serve, for the production of variotcs consumption commodities. Let us assume that the productive commodity Gz may be utilised in three different branches of production, resulting in the products A, B, C, having respectively marginal utilities of 100, 120, and 200 value units.
 Bohm-Bawerk resorts to the same reasoning as in the analysis of the value of consumption commodities and infers that the loss of one group of the productive commodities of the category G2 will lead to a diminishing of that branch of production which furnishes the product having least marginal utility.
-There results the theorem: “The value of the unit means of production is determined by the marpnal utility and valiw of that product which among all those commodities for producing which the unit means of production might have economically been used, has least marginal utility.’’ (Ibid., p. 69.) This law, according to Bohm-Bawerk, also serves to explain the “classical” law of production costs, in such manner that
+There results the theorem: “The value of the unit means of production is determined by the marpnal utility and valiw of that product which among all those commodities for producing which the unit means of production might have economically been used, has least marginal utility.’’ (Ibid., p. 69.) This law, according to Bohm-Bawerk, also serves to explain the
+“classical” law of production costs, in such manner that
 
 96 ECONOMIC THEORY OP LEISURE CLASS
 
-the value of those commodities whose marginal utility is not the lowest marginal utility (groups B and C in our example) are not determined by their own marginal utility, but by the value of the means of production (“production costs”), which depends in turn on the value and marginal utility of the “marginal product”, i.e., the product having least marginal utility. In other words, the above-mentioned substitution law becomes operative here. With the exception of the "marginal product”, the production costs are, therefore, the determining factor in all the types of “commodities related in production”, yet this magnitude itself, i.e., the value of the means of production, is determined by the value of the marginal product, by its marginal utility; “ ‘In the last analysis’ the marginal utility appears as the determining quantity, while tire law of production costs appears as a ‘particular’ law, since the costs are not the final, but always only a medial cause of the value of commodities.” {Ibid., p. 71 .) So much for the general form of the value of productive commodities according to the new school. Let us now turn to a criticism of this theory, beginning with its fundamental idea, namely, that of the dependence of the value of the means of production on the value of the product.^”^ The fall in the price of commodities involved in the progress of industry was the most important empirical fact upon which the “older” theory could work, which stated that the production costs constitute a factor determining the value (or price) of the product. The connection between the decrease in the production costs and the drop in the prices of commodities seemed perfectly clear. We must call Bohm-Bawerk’s attention to this phenomenon above all as a touchstone of his own theory. Bohm-Bawerk has the following to say on this subject;
+the value of those commodities whose marginal utility is not the lowest marginal utility (groups B and C in our example) are not determined by their own marginal utility, but by the value of the means of production (“production costs”), which depends in turn on the value and marginal utility of the “marginal product”, i.e., the product having least marginal utility. In other words, the above-mentioned substitution law becomes operative here. With the exception of the "marginal product”, the production costs are, therefore, the determining factor in all the types of “commodities related in production”, yet this magnitude itself, i.e., the value of the means of production, is determined by the value of the marginal product, by its marginal utility; “ ‘In the last analysis’ the marginal utility appears as the determining quantity, while tire law of production costs appears as a ‘particular’ law, since the costs are not the final, but always only a medial cause of the value of commodities.” {Ibid., p. 71 .) So much for the general form of the value of productive commodities according to the new school. Let us now turn to a criticism of this theory, beginning with its fundamental idea, namely, that of the dependence of the value of the means of production on the value of the product.^”^ The fall in the price of commodities involved in the progress of industry was the most important empirical fact upon which the “older” theory could work, which stated that the production costs constitute a factor determining the value
+(or price) of the product. The connection between the decrease in the production costs and the drop in the prices of commodities seemed perfectly clear. We must call Bohm-
+Bawerk’s attention to this phenomenon above all as a touchstone of his own theory. Bohm-Bawerk has the following to say on this subject;
 
-Let us assume, he says, that new deposits of copper have been discovered. This circumstance (unless there should be a great simultaneous increase in the demand for copper) will cause a drop in the value of copper products. The immediate cause of this drop is, therefore, to be found in the field of the productive commodities, which does not mean, as Bbhm-Bawerk continues to say, that the original cause is the fall in the value of copper. He represents the process as follows:
+Let us assume, he says, that new deposits of copper have been discovered. This circumstance (unless there should be a great simultaneous increase in the demand for copper) will cause a drop in the value of copper products. The immediate cause of this drop is, therefore, to be found in the field of the productive commodities, which does not mean, as Bbhm-
+Bawerk continues to say, that the original cause is the fall in the value of copper. He represents the process as follows:
 
 THE TT-IEOIIY OF VALUE 97
 
-the total .supply of copper increases; this brings about an increase in copper articles; this circumstance is accompanied by a decreasing value of these products, which, in turn, results in a decrease in the value of the productive commodity (copper).^°®
+the total .supply of copper increases; this brings about an increase in copper articles; this circumstance is accompanied by a decreasing value of these products, which, in turn, results in a decrease in the value of the productive commodity
+(copper).^°®
 
-Let us examine this thesis. In the first place, it is quite clear that each productive commodity may have value so long (whatever be our definition of value: the Marxian objective value, or the Bohm-Bawerk subjective value) as it truly remains a productive commodity, i.e., a means for the production of any useful object. Only in this sense can we speak of the value of a product as of a “cause” of the value of the productive product.^°° Our assuming the “causal provocation” as precisely the “cause” is quite another matter.
+Let us examine this thesis. In the first place, it is quite clear that each productive commodity may have value so long (whatever be our definition of value: the Marxian objective value, or the Bohm-Bawerk subjective value) as it truly remains a productive commodity, i.e., a means for the production of any useful object. Only in this sense can we speak of the value of a product as of a “cause” of the value of the productive product.^°° Our assuming the “causal provocation” as precisely the
+“cause” is quite another matter.
 
-This “causal provocation” emanates, as we have seen, from the field of the productive commodities. The question now is whether we are here dealing only with the total quantity of the means of production — as assumed by Bohm-Bawerk — or whether a lowering of their value is already involved simultaneously with their increased number, as a result of the latter (which would mean that the value of the product is the magnitude to be determined). No doubt we have no reason to oppose the total quantity of the means of production to their value.^^® It is particularly clear that a drop in the value, i.e., in the long run, the price (see below), of the productive commodities, occurs earlier than the drop in the value of the consumption commodities. Any, commodity appearing on the market not only is present in a certain quantity, but also represents a certain magnitude of value. Raw copper, thrown on the market in excessive quantities, will go down in price long before the copper products become cheaper. Bohm-Bawerk finds it possible to urge an objection even here, pointing out that the value of the commodities of “higher order” is not determined by the value of the commodities of “lower order”, a value they possess at the moment, but by the value which they mil have as a result of an increase in the total quantity of the means of production brought about in the total sphere of production.“^ But the distance between the means of production and the consumption commodities is in general
+This “causal provocation” emanates, as we have seen, from the field of the productive commodities. The question now is whether we are here dealing only with the total quantity of the means of production — as assumed by Bohm-Bawerk — or whether a lowering of their value is already involved simultaneously with their increased number, as a result of the latter (which would mean that the value of the product is the magnitude to be determined). No doubt we have no reason to oppose the total quantity of the means of production to their value.^^® It is particularly clear that a drop in the value, i.e., in the long run, the price (see below), of the productive commodities, occurs earlier than the drop in the value of the consumption commodities. Any, commodity appearing on the market not only is present in a certain quantity, but also represents a certain magnitude of value. Raw copper, thrown on the market in excessive quantities, will go down in price long before the copper products become cheaper. Bohm-
+Bawerk finds it possible to urge an objection even here, pointing out that the value of the commodities of “higher order” is not determined by the value of the commodities of “lower order”, a value they possess at the moment, but by the value which they mil have as a result of an increase in the total quantity of the means of production brought about in the total sphere of production.“^ But the distance between the means of production and the consumption commodities is in general
 
 98 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -1205,14 +1370,16 @@ so great that even the representatives of the marginal utility tlieory themselve
 “When we consider what ... a product of higher, more immediate marginal utility is worth for us, we must confess that it is worth just what the production commodities are worth for us, from which we might at any moment reproduce the product. Continuing in our quest, asking what the means of production themselves are worth, we come to marginal utility.
 But time and time again we tnay spare ourselves this jurther study. Again and again we are thoroughly aware of the value of the cost commodities without being put to the necessity of evolving it from its fotmdations in each case. ...” In a footnote, he adds; “Particularly, the intervention of the division of labour and of the exchange process contributes much too frequently [!] to causing the v^ue of intermediate products to be fixed independently.” (Bohm-Bawerk; Grundzuge, etc., pp. 70, 71, footnote; italics mine. — N.B.)
 
-Unfortunately, Bbhm-Bawerk does not pursue this thought; he does not show why the division of labour and exchange should have such a decisive influence on the formation of tlie “independence” of the value of the productive commodities.
+Unfortunately, Bbhm-Bawerk does not pursue this thought; he does not show why the division of labour and exchange should have such a decisive influence on the formation of tlie
+“independence” of the value of the productive commodities.
 As a matter of fact, the process is as follows; Modern society is not a harmoniously developed whole in which production is planfully adapted to consumption; in the present day, production and consumption are isolated from each other, representing two economically opposite poles in the economic life. This severing of production from consumption expresses itself also in economic upheavals, such as crises. The estimates made for products by the agents of production themselves are by no means made in accordance with the “marginal utility”; this holds true, as we have seen, even for consumption commodities; it is even more trae in the manufacture of means of production. An anarchically constituted society, in which there is no
 
 THE THEOEY OF VALUE
 
 99
 
-planful relation, at all between the various phases of production, in which the relation is regulated in the last instance by the social consumption, will inevitably lead to a condition of affairs that may in a certain sense be designated as “production for production”. This circumstance has its effect, on the one hand, on the psychology of the agents of the capitalist mode of production (an analysis of this psychology is a part of Bohm-Bawerk’s task) in a quite different manner than is assumed by Bdhm-Bawerk. Let us now begin with the estimates of the sellers of the means of production. They are capitalists whose capital is invested in the branches of production which produce means of production. Whereby is the estimate of the resulting means of production determined on the part of the owner of the specific enterprise? He by no means estimates his commodity (“productive commodities”) by the marginal utility of the product manufactured with its aid; rather, he estimates his commodity on the basis of the “price” he can get for it in the market; in Bdhm-Bawerk’s terminology, he values it according to its subjective exchange value Let us now assume that the above-mentioned “producer” introduces a new technique and increases production; he is now in a position to throw a greater number of goods — means of production — on the market. In what direction will the evaluation of the individual unit commodity be altered thereby? It will of course go down. But this decline will not, in his eyes, be effected by the decline in the prices of the products manufactured from his wares, but rather by his own effort to lower prices in order thus to win his competitors’ customers and thus attain higher profits.
+planful relation, at all between the various phases of production, in which the relation is regulated in the last instance by the social consumption, will inevitably lead to a condition of affairs that may in a certain sense be designated as “production for production”. This circumstance has its effect, on the one hand, on the psychology of the agents of the capitalist mode of production (an analysis of this psychology is a part of Bohm-Bawerk’s task) in a quite different manner than is assumed by Bdhm-Bawerk. Let us now begin with the estimates of the sellers of the means of production. They are capitalists whose capital is invested in the branches of production which produce means of production. Whereby is the estimate of the resulting means of production determined on the part of the owner of the specific enterprise? He by no means estimates his commodity (“productive commodities”) by the marginal utility of the product manufactured with its aid; rather, he estimates his commodity on the basis of the
+“price” he can get for it in the market; in Bdhm-Bawerk’s terminology, he values it according to its subjective exchange value Let us now assume that the above-mentioned “producer” introduces a new technique and increases production; he is now in a position to throw a greater number of goods — means of production — on the market. In what direction will the evaluation of the individual unit commodity be altered thereby? It will of course go down. But this decline will not, in his eyes, be effected by the decline in the prices of the products manufactured from his wares, but rather by his own effort to lower prices in order thus to win his competitors’ customers and thus attain higher profits.
 
 Let us now turn to the other party to the transaction, the purchasers, in the present instance, the capitalists of the branch of production, producing articles of consumption with the aid of production commodities purchased from the capitalists of the first category (production of production commodities).
 Their evaluation will of course take into consideration the price at which tlie product is offered; yet this assumed price of the product may at best serve as an upper limit. Actually the estimate of the production commodities is always lower; and the amount by which the estimate of the production com-
@@ -1222,16 +1389,20 @@ Their evaluation will of course take into consideration the price at which tlie 
 modities is lessened by the purchasers is in the present instance nothing more nor less than a certain correction of the price, produced by the larger quantity of production commodities thrown on the market. Such is the true psychology of the agents of commodities production. The value of the means of production is in truth fixed more or less independently, and the alteration in the value of the means of production occurs sooner than the alteration in the value of the articles of consumption. In consequence, the analysis must begin with the alterations in the value in the sphere of the production of means of production.
 
 We must again point out a very grave logical fallacy. We saw above that the value of the means of production, according to Bbhm-Bawerk, is determined by the value of the product: “In the last instance” the marginal utility of the marginal product is the decisive factor. But what determines the amount of this marginal utility? We already know that the amount of the marginal utility is in inverse ratio to the quantity of the product to be evaluated; the more the units that are available of a certain class of commodities, the lower will go the estimate for each unit in the “supply”, and vice versa.
-The question naturally arises, how is this quantity in turn determined? Our professor tells us; “The total quantity of commodities available in a market region (is) in turn determined ... in particularly great measure by the height of the production costs. For, the higher the production costs of a commodity go, the lower remains, relatively, the number of specimens furnished by production to the demand”. {Ibid., p. 521 .) This “explanation” may be paraphrased thus: the value of the productive commodities (production costs) is determined by the value of the product; the value of the product depends on its quantity; the quantity of the product is determined by the costs of production, or, in other words, the costs of production are determined by the costs of production. This is another one of the spurious explanations in which the theory of the Austrians is so prolific. Bohm-Bawerk is thus trapped in the same vicious circle in which he rightly observes that the old theory of production is still involved.^^*
+The question naturally arises, how is this quantity in turn determined? Our professor tells us; “The total quantity of commodities available in a market region (is) in turn determined ... in particularly great measure by the height of the production costs. For, the higher the production costs of a commodity go, the lower remains, relatively, the number of specimens furnished by production to the demand”. {Ibid., p. 521 .) This “explanation” may be paraphrased thus: the value of the productive commodities (production costs) is determined by the value of the product; the value of the product depends on its quantity; the quantity of the product is determined by the costs of production, or, in other words, the costs of production are determined by the costs of production. This is another one of the spurious explanations in which the theory of the Austrians is so prolific. Bohm-
+Bawerk is thus trapped in the same vicious circle in which he rightly observes that the old theory of production is still involved.^^*
 
 THE THEORY OF VALUE 101
 
 In conclusion, let me say a word on Bohm-Bawerk’s general formula for the value of means of production. As we have seen, “the value of the unit means of production ... is determined by the marginal utility and value of that product which, among all those that might have been economcdly used for the production of the unit means of production in question, has the lowest marginal value”. (Bbhm-Bawerk:
-Grvndzilge, etc., p. 69.) Considering, for a moment, the capitalist production, we at once observe that the word “economically”, already presupposes the category of price as given.”® This is again an error “immanent” in the entire Austrian School; it arises, as we have shown, from a misunderstanding of the function of the social relations in the formation of the individual psychology of the modern “economic man”.
+Grvndzilge, etc., p. 69.) Considering, for a moment, the capitalist production, we at once observe that the word
+“economically”, already presupposes the category of price as given.”® This is again an error “immanent” in the entire Austrian School; it arises, as we have shown, from a misunderstanding of the function of the social relations in the formation of the individual psychology of the modern “economic man”.
 
 6 . Concliisions.
 
-We may conclude our investigation of the subjective theory of value by examining also the price theory of the Austrian School, for Bbhm-Bawerk considers price, after a fashion, as a resultant of subjective evaluations colliding in the exchange prices on the market. In deriving this resultant, Bbhm-Bawerk is obliged to enumerate a number of factors participating in its production, and concerned chiefly with the content, i.e., the quantitative definiteness of the subjective evaluations made by purchasers and sellers contending in the market. In our proof of the contradictions and uselessness of Bbhm-Bawerk’s assertions concerning these “factors”, we shall also recapitulate briefly our previous detailed objections.
+We may conclude our investigation of the subjective theory of value by examining also the price theory of the Austrian
+School, for Bbhm-Bawerk considers price, after a fashion, as a resultant of subjective evaluations colliding in the exchange prices on the market. In deriving this resultant, Bbhm-
+Bawerk is obliged to enumerate a number of factors participating in its production, and concerned chiefly with the content, i.e., the quantitative definiteness of the subjective evaluations made by purchasers and sellers contending in the market. In our proof of the contradictions and uselessness of Bbhm-Bawerk’s assertions concerning these “factors”, we shall also recapitulate briefly our previous detailed objections.
 
 Let us first dwell for a moment on Bbhm-Bawerk’s picture of the mechanism of the exchange process. Bbhm-Bawerk considers the exchange process on the basis of its constantly increasing complexity. He recognises four types of the process (i) isolated exchange; (2) one-sided competition between purchasers themselves; (3) one-sided competition between setters themselves; (4) “mutual competition”, i.e., the case in which both buyers and sellers contend together.
 
@@ -1239,9 +1410,11 @@ In the first case (isolated exchange), tire formula is very simple: the isolated
 
 102 ECONOMIC THEORY OF LEISURE CLASS
 
-persons, the price Is fixed within a field whose upper Umit is the subjective evaluation of the product by the purchaser, and whose lower limit is its evahcation by the seller.” (Bohm-Bawerk; Gnendzuge, etc., p. 493.)
+persons, the price Is fixed within a field whose upper Umit is the subjective evaluation of the product by the purchaser, and whose lower limit is its evahcation by the seller.” (Bohm-
+Bawerk; Gnendzuge, etc., p. 493.)
 
-In the second case (competition between buyers) Bohm’ Bawerk sets up the following theorem: “In a one-sided competition between prospective purchasers, the competitor most capable of exchange, i.e., he having the highest estimate of the commodity as compared with the price, will obtain the commodity. The price moves between the evaluation of the obtainer as an upper limit, and that of the most exchange-, capable of Ms excluded competitors as the lower limit, constituting at each moment the purchaser’s own evaluation.”
+In the second case (competition between buyers) Bohm’
+Bawerk sets up the following theorem: “In a one-sided competition between prospective purchasers, the competitor most capable of exchange, i.e., he having the highest estimate of the commodity as compared with the price, will obtain the commodity. The price moves between the evaluation of the obtainer as an upper limit, and that of the most exchange-, capable of Ms excluded competitors as the lower limit, constituting at each moment the purchaser’s own evaluation.”
 (Ibid., p. 494.)
 
 The case in the third type, namely, in that of one-sided competition between sellers, is similar; here the limits within which the price fluctuates are determined by the lowest estimate of the strongest (or, to use Bohm-Bawerk’s term, “the most exchange-capable”) seller and the estimate of the strongest among his defeated competitors.
@@ -1499,24 +1672,29 @@ It
 Let us assume that the buyers begin by offering 130 florins; all of them would be willing to obtain horses at this price, but only two of the sellers (B i and B2 ) would consent to meet their price. This being the case, the exchange obviously cannot be realised since the sellers would doubtless utilise the competition between the buyers to bring about a higher price. Likewise the competition, among the buyers themselves would prevent the two buyers from finishing their transactions at 130 florins per horse. As the price rises, the number of competitors among the purchasers will decrease; for instance, if the price exceeds 150 florins, purchaser Aio also is eliminated, while a price exceeding 170 florins will eliminate purchaser Ap, etc.
 On the other hand, as the number of purchasers decreases, the number of sellers increases, who will be enabled economically to take part in the exchange transaction. At the price of 150 florins, B3 can also sell his horse; at a price of 170 florins, even B4, etc. At a price of 200 florins, there is still competition among the purchasers. But the situation changes if a further increase in price takes place. Let us assume that the price rises above 200 florins. Now supply and demand balance each other. The price cannot rise above 200 florins, for in this case purchaser A5 will be eliminated, with the result that the competition between the sellers would lower the price; in the given case, the price could not even rise to 215 florins, for now there would be six sellers and only five purchasers. The resisting price will be somewhere between sio and 215 florins.
 
-It follows, in the first place: the exchange will be effected "by the most exchange-capable competitors on both sides;
+It follows, in the first place: the exchange will be effected
+"by the most exchange-capable competitors on both sides;
 
 104.. ECONOMIC THEORY OF LEISURE CLASS
 
-namely, the purchasers who estimate the unit highest (Ai to A5) and the sellers who estimate it lowest (Bi to Bs).” {Ibid., p. 499-)
+namely, the purchasers who estimate the unit highest (Ai to
+A5) and the sellers who estimate it lowest (Bi to Bs).” {Ibid., p. 499-)
 
 In the second place, “as many of the competitors on each side will effect an exchange as there are pairs resulting from a juxtaposition of the competitors according to the descending order of their exchange-capacity, within which pairs the prospective purchaser estimates the article at a higher price than the seller.”
 
 In the third place; “In a mutual competition between all parties, the market pice will be fixed between an upper limit constituting the evaluations of the last purchaser available for exchange and that of the most exchange-capable of the exchided pospective sellers, and a lower limit fixed by the evaluations of the least exchange-capable of the sellers who effect an exchange and the most exchange-capable of the prospective buyers excluded from exchange.” {Ibid., p. 501.) Taking these pairs as “limiting pairs” we obtain the following formulation of the price law: “The magnitude of the market pice is limited and fixed by the magnitude of the subjective^ evaluations of the two limiting pairs.” {Ibid., p. 501.)
 
-So much for the mechanism of competition, i.e., the process of price formation considered from the formal aspect. Essentially this is nothing more or less than an amplified formulation of the old law of supply and demand. Therefore this formal aspect of the matter is less interesting than its content, the quantitative determination of the exchange process. But let us insert a third obseiwation. In determining the “general rules” moving those who take part in the exchange, Bohm-Bawerk formulates the following three “rules”; “He [the candidate in the exchange process] will in the first place not exchange at edt unless the exchange brings advantage to him; he will, in the second place, rather exchange with a large advantage than with a small one; and in the third place, he will rather exchange with slight advantage than with none at allT {Ibid., p. 489.) The first of these three rules is fallacious, for there are cases in which the sellers accept an exchange though it may mean a loss, recognising the principle that a small loss is better than a big one. Such is the case, for instance, when
+So much for the mechanism of competition, i.e., the process of price formation considered from the formal aspect. Essentially this is nothing more or less than an amplified formulation of the old law of supply and demand. Therefore this formal aspect of the matter is less interesting than its content, the quantitative determination of the exchange process. But let us insert a third obseiwation. In determining the “general rules” moving those who take part in the exchange, Bohm-
+Bawerk formulates the following three “rules”; “He [the candidate in the exchange process] will in the first place not exchange at edt unless the exchange brings advantage to him; he will, in the second place, rather exchange with a large advantage than with a small one; and in the third place, he will rather exchange with slight advantage than with none at allT {Ibid., p. 489.) The first of these three rules is fallacious, for there are cases in which the sellers accept an exchange though it may mean a loss, recognising the principle that a small loss is better than a big one. Such is the case, for instance, when
 
 THE THEORY OF VALUE 105
 
-capitalists, are obliged by market conditions to sell their goods below cost of production. Bohm-Bawerk himself states, in another passage, that only “a sentimental fool” could under such conditions refuse to sell his goods. In this case the original valuation for which the seller came to market is defeated by the elemental force of the market conditions, which obliged him to accept an exchange involving loss to his business. Let us now touch upon the factors determining the level of prices in accordance with the above formal “price law”. Bohm-Bawerk enumerates six such factors: (i) the number of specific demands for the commodity; (2) the absolute magnitude of the subjective value of the commodity for the prospective purchaser; (3) the absolute magnitude of the subjective value of the price money for the prospective purchaser; (4) the number of specimens of the commodity available; (5) the absolute magnitude of the subjective value of the commodity for the sellers; (6) the absolute magnitude of the subjective value of the purchase money for the sellers. Let us note how Bohm-Bawerk considers each of these factors conditioned.
+capitalists, are obliged by market conditions to sell their goods below cost of production. Bohm-Bawerk himself states, in another passage, that only “a sentimental fool” could under such conditions refuse to sell his goods. In this case the original valuation for which the seller came to market is defeated by the elemental force of the market conditions, which obliged him to accept an exchange involving loss to his business. Let us now touch upon the factors determining the level of prices in accordance with the above formal
+“price law”. Bohm-Bawerk enumerates six such factors: (i) the number of specific demands for the commodity; (2) the absolute magnitude of the subjective value of the commodity for the prospective purchaser; (3) the absolute magnitude of the subjective value of the price money for the prospective purchaser; (4) the number of specimens of the commodity available; (5) the absolute magnitude of the subjective value of the commodity for the sellers; (6) the absolute magnitude of the subjective value of the purchase money for the sellers. Let us note how Bohm-Bawerk considers each of these factors conditioned.
 
 (i) The number of specific demands for the commodity.
-Bohm-Bawerk has the following to say on this point: “Very little that is not self-evident can be said of this factor. It is obviously influenced on the one hand by the extent of the market, and on the other by the character of the need. Furthermore — and this is the sole remark of theoretical interest to be made here — ^not every one who wishes to possess the commodity by virtue of his needs constitutes thereby a prospective purchaser. . . . Countless persons who need a commodity and wish to own it nevertheless voluntarily [ ! ] absent themselves from the market because their evaluation of the purchase money, in view of the peswnable level of prices [Bohm-Bawerk’s italics], so far exceeds their evaluation of the goods as to preclude any economic possibility of their effecting a purchase.” {Ibid., pp. 514, 515.) In other words, the “number of demands” is fixed as die number of possible demands minus the number of demands that are self-precluded from purchase; the latter depends on the market prices, which in turn appear to be determined by the “number of demands”.
+Bohm-Bawerk has the following to say on this point: “Very little that is not self-evident can be said of this factor. It is obviously influenced on the one hand by the extent of the market, and on the other by the character of the need. Furthermore — and this is the sole remark of theoretical interest to be made here — ^not every one who wishes to possess the commodity by virtue of his needs constitutes thereby a prospective purchaser. . . . Countless persons who need a commodity and wish to own it nevertheless voluntarily [ ! ] absent themselves from the market because their evaluation of the purchase money, in view of the peswnable level of prices
+[Bohm-Bawerk’s italics], so far exceeds their evaluation of the goods as to preclude any economic possibility of their effecting a purchase.” {Ibid., pp. 514, 515.) In other words, the “number of demands” is fixed as die number of possible demands minus the number of demands that are self-precluded from purchase; the latter depends on the market prices, which in turn appear to be determined by the “number of demands”.
 
 106 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -1526,7 +1704,10 @@ The corrective which Bohm-Bawerk seeks to introduce in the form of his substitut
 3) The stcbjectivc value of the commodity for the proS'
 pective purchasers. All of Bdhm-Bawerk’s elucidations are concentrated in the following sentence; “In general, therefore, the rich man will put a lower subjective value on the unit of money than the poor man.” {Ibid., p. 520.) In its essence, tlie theory of money consists in the fact that the subjective value of money — for sellers as well as for buyers — is its own subjective exchange value, which is in turn determined by the market prices of the commodities. Thus, this “determination of prices” is explained by the prices themselves,
 
-(4) The number of specimens of the commodity available, The determining factors are (a) purely natural conditions (such as limited available real estate); (b) social and legal conditions (monopolies); (c) “in particularly great extent, however”, the magnitude of the prodmtion costs. But we find no explanation for the latter figure, as pointed out above, in Bohm-Bawerk’s theory, since this quantity is determined on the one hand by the product’s marginal utility and on the other hand by the product itself.
+(4) The number of specimens of the commodity available,
+The determining factors are (a) purely natural conditions
+(such as limited available real estate); (b) social and legal conditions (monopolies); (c) “in particularly great extent, however”, the magnitude of the prodmtion costs. But we find no explanation for the latter figure, as pointed out above, in
+Bohm-Bawerk’s theory, since this quantity is determined on the one hand by the product’s marginal utility and on the other hand by the product itself.
 
 (5) The subjective value of the commodity for the seller.
 Bohm-Bawerk formulates this matter in two ways; The first is that “ . . . the immediate marginal utility and also the subjective consumption value possessed by a single specimen in their [the sellers’] eyes is usually extremely lots/’, {Ibid., p. 521.) This formulation, as has been shown in detail, is not in accordance with fact, since there exists no evaluation of the commodities offered for sale, according to their utility, i.e., this evaluation is mathematically equal to zero. On the other hand, it is obvious that the sellers estimate the value of their commodities and do not put it “extremely low”. Now let us
@@ -1544,9 +1725,13 @@ see Bohm-^awerk’s second formula. “The magnitude of the market price”, he 
 
 108 ECONOMIC THEORY OF LEISURE CLASS
 
-content. Wlienever the Bohm-Bawerk theory, it appears, resorts to individual motives as a basis for the derivation of social phenomena, he is actually smuggling in the social content in a more or less disguised form in advance, so that the entire construction becomes a vicious circle, a continuous logical fallacy, a fallacy that can serve only specious ends, and demonstrating in reality nothing more than the complete barrenness of modern bourgeois theory. Thus, we have seen in our analysis of his theory of prices, that of the six “determining factors” in the formation of price, not a single one is in reality well supported by Bohm-Bawerk. The Bohm-Bawerk theory of value has been unable to explain the phenomenon of prices. The peculiar fetishism of the Austrian School, which provides its adherents with individualistic blinders and thus shuts off from their view the dialectic relation between phenomena — the social threads passing from individual to individual and alone constituting man a “social animal” — this fetishism precludes any possibility of their understanding the structure of modern society. The Marxian School is still the only one capable of offering a solution to this problem.
+content. Wlienever the Bohm-Bawerk theory, it appears, resorts to individual motives as a basis for the derivation of social phenomena, he is actually smuggling in the social content in a more or less disguised form in advance, so that the entire construction becomes a vicious circle, a continuous logical fallacy, a fallacy that can serve only specious ends, and demonstrating in reality nothing more than the complete barrenness of modern bourgeois theory. Thus, we have seen in our analysis of his theory of prices, that of the six “determining factors” in the formation of price, not a single one is in reality well supported by Bohm-Bawerk. The Bohm-
+Bawerk theory of value has been unable to explain the phenomenon of prices. The peculiar fetishism of the Austrian
+School, which provides its adherents with individualistic blinders and thus shuts off from their view the dialectic relation between phenomena — the social threads passing from individual to individual and alone constituting man a “social animal” — this fetishism precludes any possibility of their understanding the structure of modern society. The Marxian
+School is still the only one capable of offering a solution to this problem.
 
-CHAPTER IV The Theory of Profit
+CHAPTER IV
+The Theory of Profit
 
 1. THE IMPOETANCE OP THE PROBLEM OP DISTRIBUTION; FORMU.
 RATION OF THE QUESTION.
@@ -1554,7 +1739,8 @@ RATION OF THE QUESTION.
 2. THE CONCEPT OF CAPITAL. “CAPITAL” AND “PROFIT” IN THE
 “socialist state”.
 
-3 . GENERAL DESCRIPTION OF THE CAPITALIST PRODUCTION PROC-ESS; THE ORIGIN OF PROFIT.
+3 . GENERAL DESCRIPTION OF THE CAPITALIST PRODUCTION PROC-
+ESS; THE ORIGIN OF PROFIT.
 
 I. The Importance of the Problem of Distribution; Formulation of the Question.
 
@@ -1562,24 +1748,30 @@ We may observe in any specific branch of political economy the peculiarity that 
 
 112 ECONOMIC THEORY OF LEISURE CLASS
 
-compared with the rigorous and consistent system of Karl Marx, by isolating the “logical” concept of capital as a category peculiar to all forms of economy; but this is entirely superfluous from the standpoint of terminology (since this concept is well covered by the words “means of production”) and has dangerous possibilities, since it leads not infrequently to the habit of smuggling in a solution of social problems of entirely different type under the cloak of innocent discussions as to the means of production (“capital”).
+compared with the rigorous and consistent system of Karl
+Marx, by isolating the “logical” concept of capital as a category peculiar to all forms of economy; but this is entirely superfluous from the standpoint of terminology (since this concept is well covered by the words “means of production”) and has dangerous possibilities, since it leads not infrequently to the habit of smuggling in a solution of social problems of entirely different type under the cloak of innocent discussions as to the means of production (“capital”).
 
 Once we have set ourselves the task, therefore, of investigating the nature of distribution in modem society, we can attain our object only by keeping sight of the peculiarities of capitalism Marx has briefly and brilliantly formulated this view in the following sentence: “Wage labour and private land, like capital, are historically determined social forms; one a social form of labour, the other, a social form of the monopolized terrestrial globe, and both forms belong to the same economic formation of society corresponding to capital.”
-(Marx: Capital, vol. Ill, p. 949.) In his theory of profit, Bohm-Bawerk, as might be expected after our investigation of his theory of value, proceeds entirely along the path of those economists who consider it appropriate to “derive” profit not from the historical conditions of social production, but from its universal conditions. This fact alone should be sufficient to condemn his “new paths” for we might rightly say of all the economists who regard profit, land rent, and wages for labour, not as historical categories, but as “logical categories”, that they have “gone astray” We have already seen from the preceding treatment whither Bbhm-Bawerk’s unhistorical point of view in his theory of value has led him.
+(Marx: Capital, vol. Ill, p. 949.) In his theory of profit,
+Bohm-Bawerk, as might be expected after our investigation of his theory of value, proceeds entirely along the path of those economists who consider it appropriate to “derive” profit not from the historical conditions of social production, but from its universal conditions. This fact alone should be sufficient to condemn his “new paths” for we might rightly say of all the economists who regard profit, land rent, and wages for labour, not as historical categories, but as “logical categories”, that they have “gone astray” We have already seen from the preceding treatment whither Bbhm-Bawerk’s unhistorical point of view in his theory of value has led him.
 But this same point of view leads him into still greater contradictions and conflicts with reality when he applies it in his theory of distribution, particularly in that of profit.
 
 2. The Concept of Capital; Capital” and ‘^Profit” in the
 “Socialist” State.
 
-Bbhm-Bawerk begins bis analysis of the concept of capital by having his old favourite, the "isolated man”, work both “with his bare hands” as well as with means of production
+Bbhm-Bawerk begins bis analysis of the concept of capital by having his old favourite, the "isolated man”, work both
+“with his bare hands” as well as with means of production
 
 THE THEORY OE PROFIT
 
 113
 
-produced by himself. From this, Bdhm-Bawerk infers that there are two modes of production in general; “Either . . . we evaluate our work immediately before its consummation . . . or we intentionally resort to a roundabout method” (Bbhm-Bawerk; Positive Theorie,^. 15,) f.e., we either proceed directly to the goal or engage in certain preliminary operations (the production of the means of production). Since man, in the latter case, obtains the aid of the forces of nature, “stronger than his bare hands”, it is more efficacious to resort to tlie “roundabout way” than to work with one’s “bare hands” alone.
+produced by himself. From this, Bdhm-Bawerk infers that there are two modes of production in general; “Either . . . we evaluate our work immediately before its consummation . . . or we intentionally resort to a roundabout method” (Bbhm-
+Bawerk; Positive Theorie,^. 15,) f.e., we either proceed directly to the goal or engage in certain preliminary operations (the production of the means of production). Since man, in the latter case, obtains the aid of the forces of nature, “stronger than his bare hands”, it is more efficacious to resort to tlie
+“roundabout way” than to work with one’s “bare hands” alone.
 
-These general statements are a sufficient foundation, in Bbhm-Bawerk’s eyes, for a definition of capital and of the capitalist mode of production.
+These general statements are a sufficient foundation, in
+Bbhm-Bawerk’s eyes, for a definition of capital and of the capitalist mode of production.
 
 “Production, when it resorts to wise detours, is nothing more or less than what political economy terms capitalist production, while production depending on its bare hands alone represents production without capital. But capital is nothing more or less than a general term for all the intermediate prodiccts arising at the various stages of this extended detour,” (Op. cit., p. 21.) In another passage; “Capital is the general term for products serving as a means for the acquisition of goods. From this general concept of capital we may isolate that of social capital as a narrower concept. Social capital is our term for the group of products serving as a means of the social-economic acquisition of commodities; or . . . since a social-economic consumption of commodities can take place only in production ... or, in brief, a general term for intermediate products.”
 
@@ -1590,8 +1782,11 @@ The definitions quoted above are sufficient to characterise the “foundations�
 What are the logical foundations for such a construction?
 Bohm-Bawerk reasons as follows: at all the stages of social evolution, there are “paths of production"; in connection with these there are many phenomena connected with the final residts of production. These phenomena may, depending on the concrete historical conditions (for instance, private property), assume different forms.
 
-But we must here distinguish between the essence and the “form” of the manifestation. Precisely for this reason it is necessary, in a thorough scientific investigation, to undertake an analysis of “capital”, of “profit”, of the “capitalist mode of production”, not in their present formulation, but in the abstract. Such is Bohm-Bawerk’s point of view in generaJ.'^®^ Furthermore this is all that may be said in favour of his point of view, or of other attempts to represent capital and profit as “eternal” economic categories. Even if a distinction between the “essence” and the “form of manifestation” is perfectly proper as such, it is not in place here. In fact, the concept of “capital”, “capitalistic”, etc., is not associated with the idea of social harmony, but with that of class struggle.
-Bohm-Bawerk himself is well aware of this. In his criticism of the economists who include the concept of labour power in the concept of capital, he says: “The learned as well as the laity have long been accustomed to dispose of social problems under the catchword of capital, in which practice they have had in view not a concept also embracingl labour, but a contradiction to labour. Capital and labour, capitalism and socialism, interest on capital, and wage labour, may certainly not be considered as innocent S 5 monyms. They are rather the slogans of the most powerful social and economic conflicts that may be conceived.” This is all very well, but a recognition of the fact should oblige one to proceed consistently and not content onself with the “habits of the laity” and the “learned”, but to place the class contrast in a capitalist commodities economy consciously in the foreground of one’s investigations. This means that the trait of the class monopoly in the means of prodmtion, as practised under the conditions of the commodities economy, must be included in the concept of capital as its most essential constituent determining factor.
+But we must here distinguish between the essence and the
+“form” of the manifestation. Precisely for this reason it is necessary, in a thorough scientific investigation, to undertake an analysis of “capital”, of “profit”, of the “capitalist mode of production”, not in their present formulation, but in the abstract. Such is Bohm-Bawerk’s point of view in generaJ.'^®^
+Furthermore this is all that may be said in favour of his point of view, or of other attempts to represent capital and profit as “eternal” economic categories. Even if a distinction between the “essence” and the “form of manifestation” is perfectly proper as such, it is not in place here. In fact, the concept of “capital”, “capitalistic”, etc., is not associated with the idea of social harmony, but with that of class struggle.
+Bohm-Bawerk himself is well aware of this. In his criticism of the economists who include the concept of labour power in the concept of capital, he says: “The learned as well as the laity have long been accustomed to dispose of social problems under the catchword of capital, in which practice they have had in view not a concept also embracingl labour, but a contradiction to labour. Capital and labour, capitalism and socialism, interest on capital, and wage labour, may certainly not be considered as innocent S 5 monyms. They are rather the slogans of the most powerful social and economic conflicts that may be conceived.” This is all very well, but a recognition of the fact should oblige one to proceed consistently and not content onself with the “habits of the laity” and the
+“learned”, but to place the class contrast in a capitalist commodities economy consciously in the foreground of one’s investigations. This means that the trait of the class monopoly in the means of prodmtion, as practised under the conditions of the commodities economy, must be included in the concept of capital as its most essential constituent determining factor.
 
 THE THEORY OE PROFIT
 
@@ -1600,7 +1795,8 @@ THE THEORY OE PROFIT
 Bohm-Bawerk’s concept of capital retains the old notion of the means of production (cf. his “intermediate products”) whose manifestation in present-day society is “capital”. And, therefore, the means of production monopolised by the capitalists, according to Bbhm-Bawerk, are not indeed the manijestations oj capital peculiar to modern society, but are capital as such; but they are a “manifestation” of the means of production as such, having no relation whatever to any concrete historical structure.
 
 The question may also be approached from another angle.
-If all the “intermediate" products are capital, how may the intermediate products in the modem order of economy be distinguished? Let us assume — ridiculous though this assumption may be at bottom — that profit will exist even in the “socialist state”; this “profit” would now fall into the hands of the entire society, while in the modern order of economy it accrues to a single class. This difference is more than to the point. But Bbhm-Bawerk fails to furnish a word to represent “present-day” profit, although we have seen how vigorously he belabours his opponents, criticising them for being guilty of precisely his own omissions. In his criticism of the application of the concept of capital to the soil, in which he refers to the principle of the “terminological economy,” he says:
+If all the “intermediate" products are capital, how may the intermediate products in the modem order of economy be distinguished? Let us assume — ridiculous though this assumption may be at bottom — that profit will exist even in the
+“socialist state”; this “profit” would now fall into the hands of the entire society, while in the modern order of economy it accrues to a single class. This difference is more than to the point. But Bbhm-Bawerk fails to furnish a word to represent “present-day” profit, although we have seen how vigorously he belabours his opponents, criticising them for being guilty of precisely his own omissions. In his criticism of the application of the concept of capital to the soil, in which he refers to the principle of the “terminological economy,” he says:
 “If we apply the name capital to all physical means of acquisition, then the narrower of the competing concepts, and, together with it, the corresponding branch of income, will remain nameless in spite of its great importance.” {Ibid., p. 87.)
 Yet it is obvious that the difference between “profit” in the socialist state, which presupposes the absence of classes, and the “profit” of the present day, is far greater and more important than the difference between profit and rent. In the former case, we are dealing with the difference between a class society and a classless society; in the latter case, only with the difference between two classes in the same society, belonging, in the last analysis, to merely the same class category, namely, that of proprietors and owners.
 
@@ -1608,10 +1804,15 @@ The absurdity of the Bohm-Bawerk terminology is further increased by the fact th
 
 116 ECONOMIC THEORY OF LEISUHE CLASS
 
-production with “one’s bare bands” is one of Bbhm-Bawerk’s nunaerous make-believes. And, on the other hand, he transforms the savage poking his stick into the ground into a “capitalist” who conducts a “capitalist” economy and even secures “profits”! But if any production (there being no production without means of production) is to be considered as “capitalist”, certain distinctions must really be drawn within the realm of these capitalist productions, for it will continue to be necessary to point out differences between the “capitalist” capitalist mode of production, the “capitalist” socialist mode of production, the “capitalist” primitive communist mode of production, etc. But Bbhra-Bawerk offers us only one term for these three different varieties of “capitalist production.”
+production with “one’s bare bands” is one of Bbhm-Bawerk’s nunaerous make-believes. And, on the other hand, he transforms the savage poking his stick into the ground into a
+“capitalist” who conducts a “capitalist” economy and even secures “profits”! But if any production (there being no production without means of production) is to be considered as “capitalist”, certain distinctions must really be drawn within the realm of these capitalist productions, for it will continue to be necessary to point out differences between the “capitalist” capitalist mode of production, the “capitalist” socialist mode of production, the “capitalist” primitive communist mode of production, etc. But Bbhra-Bawerk offers us only one term for these three different varieties of “capitalist production.”
 
-An excellent illustration of tire confusion which Bbhm-Bawerk introduces into the science is the section entitled “Interest in the Socialist State”. Even in this “State” the principle of profit is to retain full validity, although we recognise tills principle as a consequence of exploitation. Bdhm-Bawerk expounds this “socialist exploitation” as follows:
-“Let us assume the existence of two branches of production: the baking of bread and forestry.” The yield of a day’s labour on the part of the baker is the product in bread, estimated by Bdhm-Bawerk at two florins (Bohm-Bawerk assumes that the florins will also be retained by the “Socialist State”). A day’s labour on the part of the forestry worker will consist of the planting of loo young oak trees, which after the lapse of a century will be transformed into great trees without further labour, with the result that the total value of the forestry worker’s labour will amount to looo florins. This fact, namely, the difference in time in production (our general appreciation of Bohm-Bawerk’s reasoning in this connection will be given below) is precisely the element Bdhm-Bawerk makes responsible for the origin of profit. “But if we pay,” he says, “no more to the forestry workers than to the bakers, namely, two florins per day, we are guilty of the same ‘exploitation’ toward them as is now practiced by capitalist employers.” {Ibid., p.
+An excellent illustration of tire confusion which Bbhm-
+Bawerk introduces into the science is the section entitled
+“Interest in the Socialist State”. Even in this “State” the principle of profit is to retain full validity, although we recognise tills principle as a consequence of exploitation. Bdhm-
+Bawerk expounds this “socialist exploitation” as follows:
+“Let us assume the existence of two branches of production: the baking of bread and forestry.” The yield of a day’s labour on the part of the baker is the product in bread, estimated by
+Bdhm-Bawerk at two florins (Bohm-Bawerk assumes that the florins will also be retained by the “Socialist State”). A day’s labour on the part of the forestry worker will consist of the planting of loo young oak trees, which after the lapse of a century will be transformed into great trees without further labour, with the result that the total value of the forestry worker’s labour will amount to looo florins. This fact, namely, the difference in time in production (our general appreciation of Bohm-Bawerk’s reasoning in this connection will be given below) is precisely the element Bdhm-Bawerk makes responsible for the origin of profit. “But if we pay,” he says, “no more to the forestry workers than to the bakers, namely, two florins per day, we are guilty of the same ‘exploitation’ toward them as is now practiced by capitalist employers.” {Ibid., p.
 
 583-)
 
@@ -1623,7 +1824,8 @@ THE THEORY OE PROFIT
 
 taken away from the workers producing it; in other words, others enjoy the fruit of labour.” “In distribution, it [the interest] accrues to persons in no way connected with those by whose labour and output it was earned ... to other persons precisely as to-day [!], who draw their claim not by the right of labour but from the claims of property, or, share in property.” {Ibid. p. 584.)
 
-This thought is wrong from start to finish. Even in a socialist society there will be no increment of value from the soil.^*^ It will be a matter of indifference to a socialist society whether labour is applied to the direct production of articles of consumption or to some “more remote purpose”, since labour in such a society is performed according to an economic plan drawn up in advance, and the various categories of labour are considered as parts of a general social labour, all of which is necessary for an uninterrupted progress of production, reproduction and consumption. Just as the products of the units of various remoteness are being consumed uninterruptedly and simultaneomly, so the processes of labour, however different their goals, also proceed with the same quality of continuousness and simultaneity. All the parts of the general social labour are fused in a unified indivisible whole, in which only one factor is of importance in determining the share of each member (after deductions going to the fund of means of production), namely, the amowit of labour put in. Even Bbhm-Bawerk’s example will show this; in speaking of bakers, whose labour product is bread, he forgets completely that bread is by no means the labour product of the bakers only, but of all the workers, beginning with those employed in agriculture; the work of the baker is merely the final link in a long chain. When the forestry workers are repaid in products corresponding to their labour, they thus obtain social labour units of varying degrees of remoteness, i.e., their situation with regard to the other members of society is the same as that of any other labour category, for, as we have said, where there is a fixed economic plan, the importance of labour does not depend on “the remoteness of its goal”.”*
+This thought is wrong from start to finish. Even in a socialist society there will be no increment of value from the soil.^*^ It will be a matter of indifference to a socialist society whether labour is applied to the direct production of articles of consumption or to some “more remote purpose”, since labour in such a society is performed according to an economic plan drawn up in advance, and the various categories of labour are considered as parts of a general social labour, all of which is necessary for an uninterrupted progress of production, reproduction and consumption. Just as the products of the units of various remoteness are being consumed uninterruptedly and simultaneomly, so the processes of labour, however different their goals, also proceed with the same quality of continuousness and simultaneity. All the parts of the general social labour are fused in a unified indivisible whole, in which only one factor is of importance in determining the share of each member (after deductions going to the fund of means of production), namely, the amowit of labour put in. Even
+Bbhm-Bawerk’s example will show this; in speaking of bakers, whose labour product is bread, he forgets completely that bread is by no means the labour product of the bakers only, but of all the workers, beginning with those employed in agriculture; the work of the baker is merely the final link in a long chain. When the forestry workers are repaid in products corresponding to their labour, they thus obtain social labour units of varying degrees of remoteness, i.e., their situation with regard to the other members of society is the same as that of any other labour category, for, as we have said, where there is a fixed economic plan, the importance of labour does not depend on “the remoteness of its goal”.”*
 
 But there is another more important phase of this question.
 Let us assume that the socialist society obtains a certain
@@ -1632,7 +1834,9 @@ Let us assume that the socialist society obtains a certain
 
 surplus in “value” in a given production cycle (it is of no importance to us in this case to know why it obtains it and on the basis of which “theory of value” the estimation of the product is to be made). Bohm-Bawerk agrees that this “surplus value” “serves for a general improvement of the wage quota [!] of the people’s workers”. But this obviously removes every foundation for an interpretation of the surplus obtained, as profit. Yet here Bohm-Bawerk raises the following objection: “Profit,” he says, “does not cease to be profit because it is placed in a relation with the purpose of use, for no one will venture to claim that the capitalist and his profit cease to be capitalist and profit because some business man has accumulated a fortune of millions and then disposes of it in public benefaction.” {Ibid., p. 583.)
 
-This “objection” at once reveals the basic fallacy of Bdhm-Bawerk’s position. Why will no one “venture to maintain” that profit ceases to exist merely because capitalists are addicted to charitable donations? The reason obviously is that such cases are isolated, have no influence at aU on the general structure of the social-economic life. They do not destroy the class nature of profit, they do not destroy the category of income, appropriated by the class as a result of its monopoly of the means of production. No doubt the case would be different if the capitalists as a class should renounce their profits and expend them in worlcs of public interest. In this — entirely impossible — case, the category of profits would disappear and the economic structure of society would assume a different aspect from that of capitalist society. The monopolisation of the means of production would entirely lose its meaning from the point of view of the private employer, and capitalists as such would cease to exist. This brings us face to face once more with the class character of capitalism and of its category — profit.’^=° And it requires an incredible daltonism to prevent one from grasping this class character and to enable one to say such things as: “Even the lonely economy of Robinson Crusoe could not be completely lacking in the fundamental trait of interest.” (Bohm-Bawerk: Positive Theorie, p, 507.) How shall we explain this daltonism?
+This “objection” at once reveals the basic fallacy of Bdhm-
+Bawerk’s position. Why will no one “venture to maintain” that profit ceases to exist merely because capitalists are addicted to charitable donations? The reason obviously is that such cases are isolated, have no influence at aU on the general structure of the social-economic life. They do not destroy the class nature of profit, they do not destroy the category of income, appropriated by the class as a result of its monopoly of the means of production. No doubt the case would be different if the capitalists as a class should renounce their profits and expend them in worlcs of public interest. In this — entirely impossible — case, the category of profits would disappear and the economic structure of society would assume a different aspect from that of capitalist society. The monopolisation of the means of production would entirely lose its meaning from the point of view of the private employer, and capitalists as such would cease to exist. This brings us face to face once more with the class character of capitalism and of its category — profit.’^=° And it requires an incredible daltonism to prevent one from grasping this class character and to enable one to say such things as: “Even the lonely economy of Robinson Crusoe could not be completely lacking in the fundamental trait of interest.” (Bohm-Bawerk: Positive
+Theorie, p, 507.) How shall we explain this daltonism?
 Bohm-Bawerk himself affords an excellent explanation. “Even
 
 THE THEORY OF PROFIT
@@ -1652,18 +1856,25 @@ As we have already seen, Bohm-Bawerk defines as capitalist production a producti
 120 ECONOMIC THEORY OE LEISURE CLASS
 
 theorem is one “of the fundamental pillars of the eptire theory of capital.” (Bohm-Bawerk: Positive Theorie, p. 149.)
-[Italics mine. — N.B.'] This embarrassing “difference of time” obliges us to wait: “In the overwhelming majority of cases, we must resort to roundabout paths in production under such technical conditions as oblige us to wait for a time, often a very long time, for the achievement of the final product capable of consumption.” {Ibid., p. 149.) This peculiarity of the “capitalist mode of production”, according to Bohm-Bawerk, is the basis for the economic dependence of the workers on their employers; the workers cannot wait while the “roundabout path” is being taken, until the consumption products are delivered; on the contrary, the capitalist can not only wait, but under certain circumstances may even advance the articles of consumption to the workers — directly or indirectly — in return for the commodity in the possession of the workers, which is labour. The entire process is as follows: the employers acquire commodities of the “more remote order” (raw materials, machines, the use of the soil and real estate, and particularly, labour), and transform them by means of the process of production into commodities of the first order, i.e., into goods ready for consumption. In this process, the capitalists, after deducting payment for their own labour, etc., still retain a certain surplus in value, the magnitude of which usually corresponds to the amount of capital invested in the enterprise. This precisely is the “original interest on capital” or “profits”. {Ibid., p. 502.)
+[Italics mine. — N.B.'] This embarrassing “difference of time” obliges us to wait: “In the overwhelming majority of cases, we must resort to roundabout paths in production under such technical conditions as oblige us to wait for a time, often a very long time, for the achievement of the final product capable of consumption.” {Ibid., p. 149.) This peculiarity of the “capitalist mode of production”, according to Bohm-
+Bawerk, is the basis for the economic dependence of the workers on their employers; the workers cannot wait while the “roundabout path” is being taken, until the consumption products are delivered; on the contrary, the capitalist can not only wait, but under certain circumstances may even advance the articles of consumption to the workers — directly or indirectly — in return for the commodity in the possession of the workers, which is labour. The entire process is as follows: the employers acquire commodities of the “more remote order” (raw materials, machines, the use of the soil and real estate, and particularly, labour), and transform them by means of the process of production into commodities of the first order, i.e., into goods ready for consumption. In this process, the capitalists, after deducting payment for their own labour, etc., still retain a certain surplus in value, the magnitude of which usually corresponds to the amount of capital invested in the enterprise. This precisely is the “original interest on capital” or “profits”. {Ibid., p. 502.)
 
-Now, how shall we explain the origin of profit? Here is Bdhm-Bawerk’s answer: “I must begin my explanation with a reference to an important fact. Goods of the more remote order are, though already present in their ph5rsical state, really future goods as to their economic nature.” {Ibid., p. 503.)
-Let us dwell for a moment on the concept of a “present” and “future” goods, which is one of Bohm-Bawerk’s innovations and plays an extremely important role in his “sj^tem”. The needs which determine the value of commodities may be divided into various epochs; they are either concerned with the present, in which case they are felt directly and with great acuteness (“feelings of the inunediate moment”) or with the future (for
+Now, how shall we explain the origin of profit? Here is
+Bdhm-Bawerk’s answer: “I must begin my explanation with a reference to an important fact. Goods of the more remote order are, though already present in their ph5rsical state, really future goods as to their economic nature.” {Ibid., p. 503.)
+Let us dwell for a moment on the concept of a “present” and
+“future” goods, which is one of Bohm-Bawerk’s innovations and plays an extremely important role in his “sj^tem”. The needs which determine the value of commodities may be divided into various epochs; they are either concerned with the present, in which case they are felt directly and with great acuteness
+(“feelings of the inunediate moment”) or with the future (for
 
 THE THEORY OF PROFIT 121
 
-obvious reasons we omit a discussion of the past). Those goods which satisfy present demands Bohm-Bawerk calls “present goods”, while those which satisfy demands in the future he calls “future goods”. For instance, if I have a certain sum of money at present, with the aid of which I may duly satisfy my current requirements, this sum is accounted by Bohm-Bawerk as a “present possession”. But if I cannot obtain an equivalent sum until a certain time has passed, I may not use it for satisfying my present requirements, since it can only serve to satisfy future requirements; therefore this sum of money is “future goods”. Present and future needs, whether they be distributed over any period whatsoever, must be compared with each other; therefore the value of the present and future goods may also be compared. We arrive at the following law: “Present goods are as a general rule worth more than future goods of the same type and number.” {Ibid., p. 426.)
+obvious reasons we omit a discussion of the past). Those goods which satisfy present demands Bohm-Bawerk calls
+“present goods”, while those which satisfy demands in the future he calls “future goods”. For instance, if I have a certain sum of money at present, with the aid of which I may duly satisfy my current requirements, this sum is accounted by Bohm-Bawerk as a “present possession”. But if I cannot obtain an equivalent sum until a certain time has passed,
+I may not use it for satisfying my present requirements, since it can only serve to satisfy future requirements; therefore this sum of money is “future goods”. Present and future needs, whether they be distributed over any period whatsoever, must be compared with each other; therefore the value of the present and future goods may also be compared. We arrive at the following law: “Present goods are as a general rule worth more than future goods of the same type and number.” {Ibid., p. 426.)
 
 “This theorem,” Bohm-Bawerk goes on to say, “is the nucleus and centre of the theory of interest which I have to expound.” (Ibid., p. 426.) Applying tliis doctrine to the relations between capitalists and workers, we obtain the following condition. Capitalists purchase, among other means of production, also labour. But labour, like any other means of production, is, “in its economic nature”, future goods; its value is therefore less than the goods it — ^labour — ^will produce, Assuming that X units of labour produce Y units of commodity a, whose present value is A, the value of 7 a, in the future, separated from the present by the entire length of the production process, will be less than A ; it is this future value of the product which is equivalent to the present value of the labour.
 
-If the labour, therefore, is purchased now, wherefor its value is expressed in p-esent florins, we shall pay a smaller sum of florins for it than is obtained by the employer himself on the sale of his products, i.e., after the conclusion of the production process. “This and no other is the reason for the ‘cheap’ purchase of the means of production and particularly of labotir, which the socialists rightly designate as the source of profit for capital, but wrongly designate as a fruit of the
+If the labour, therefore, is purchased now, wherefor its value is expressed in p-esent florins, we shall pay a smaller sum of florins for it than is obtained by the employer himself on the sale of his products, i.e., after the conclusion of the production process. “This and no other is the reason for the
+‘cheap’ purchase of the means of production and particularly of labotir, which the socialists rightly designate as the source of profit for capital, but wrongly designate as a fruit of the
 
 122 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -1675,11 +1886,13 @@ future goods that results in profit.^"’ The transaction of exchange itself doe
 505. ) Precisely this increment in value, achieved in the
 process of the transformation of future goods into present goods, of means of production into articles of consumption, is the profit of capital. The main cause for this profit is therefore to be found in the varying estimation of present and future goods, which in turn is a consequence of the “elemental facts of human nature and of the production technique” and not at all of the social relations peculiar to the modern structure of society.
 
-So much for the fundamental outlines of Bohm-Bawerk’s theory of profit. Its essential phase is the justification of the theory of future goods as compared with present goods, which phase has been exhaustively elaborated by Bohm-Bawerk and will be expounded and analysed by us later on.
+So much for the fundamental outlines of Bohm-Bawerk’s theory of profit. Its essential phase is the justification of the theory of future goods as compared with present goods, which phase has been exhaustively elaborated by Bohm-
+Bawerk and will be expounded and analysed by us later on.
 For the present, let us devote a few introductory remarks of a general nature to this subject.
 
 We have already seen that the notion of the necessity of waiting, of postponing the act of consumption, is one of the theorems constituting the “fundamental pillars of the entire theory of capital”, because the “capitalist mode of production” postpones the delivery of the finished product for a comparatively long time. According to Bohm-Bawerk, this conditions the economic dependence of the workers on the capitalists.
-But in reality we need ndlher to “wait” nor postpone consumption, for the simple reason that the social product, whatever may be the section of production we are considering, is present simidtaneously in aU the stages of its manufacture, if we are dealing merely with a social production process. Marx already pointed out that the division of labour replaces the “succession in time” by a “succession in place”. Karl Rod-
+But in reality we need ndlher to “wait” nor postpone consumption, for the simple reason that the social product, whatever may be the section of production we are considering, is present simidtaneously in aU the stages of its manufacture, if we are dealing merely with a social production process. Marx already pointed out that the division of labour replaces the
+“succession in time” by a “succession in place”. Karl Rod-
 
 THE THEORY OE PROFIT
 
@@ -1694,18 +1907,24 @@ The entire process as expounded by Karl Marx is as follows: Let us assume the co
 
 production, cycle simdtmeomly embraces both the production of means of production as well as of articles of consumption; that, furthermore, consumption need not be “postponed” to a later epoch; that the production of means of production has not the character of an introductory operation, but that the processes of production, consumption, and reproduction are constantly going on without interruption. Bohm-Bawerk’s idea of a necessity of “waiting”, which seems to have some relation with the old notions of abstinence, is therefore not tenable.^*®
 
-We have still to consider the bearing of this idea in connection with Bohm-Bawerk’s appreciation of the social nature of profit. We have already seen that Bdhm-Bawerk considers this necessity of waiting as the cause of the economic dependence of workers on employers. “Only because the workers,” he says, “cannot wait until the roundabout path, inaugurated by them in the winning of raw materials and the production of instruments, delivers its mature fruit for consumption, that they become economically dependent on those who already possess these intermediate products in the finished state, on the ‘capitalists’.” But we already know that the workers need not “wait”, in fact, they may sell their intermediate products immediately, without waiting for the “mature fruit for consumption”, and thus evade economic dependence. The essence of the matter is not at all in the fact that the workers must “wait” for their enjoyment of the goods, but in the fact that they have at present no opportunity at all to produce independently, for two reasons. In the first place, a “production without capital” is a technical absurdity in "a capitalist economy. In order to produce so much as a single plough with the aid of one’s bare hands alone, one would need a period of time far exceeding the age of man (for which reason a second Bohm-Bawerk might perhaps conclude that the cause of the economic dependence of the workers and of the origin of profit is the short duration of human life) . In the second place, a' “production for the moment, completely without capital”, as, for example, the collecting of roots for food, or other such work, is likewise impossible, since the soil imder the capitalist society is by no means a res nultkts, but very
+We have still to consider the bearing of this idea in connection with Bohm-Bawerk’s appreciation of the social nature of profit. We have already seen that Bdhm-Bawerk considers this necessity of waiting as the cause of the economic dependence of workers on employers. “Only because the workers,” he says, “cannot wait until the roundabout path, inaugurated by them in the winning of raw materials and the production of instruments, delivers its mature fruit for consumption, that they become economically dependent on those who already possess these intermediate products in the finished state, on the ‘capitalists’.” But we already know that the workers need not “wait”, in fact, they may sell their intermediate products immediately, without waiting for the “mature fruit for consumption”, and thus evade economic dependence. The essence of the matter is not at all in the fact that the workers must “wait” for their enjoyment of the goods, but in the fact that they have at present no opportunity at all to produce independently, for two reasons. In the first place, a
+“production without capital” is a technical absurdity in "a capitalist economy. In order to produce so much as a single plough with the aid of one’s bare hands alone, one would need a period of time far exceeding the age of man (for which reason a second Bohm-Bawerk might perhaps conclude that the cause of the economic dependence of the workers and of the origin of profit is the short duration of human life) . In the second place, a' “production for the moment, completely without capital”, as, for example, the collecting of roots for food, or other such work, is likewise impossible, since the soil imder the capitalist society is by no means a res nultkts, but very
 
 THE THEORY OF PROFIT 123
 
 definitely bound by the fetters of private property. It is, therefore, not the fact of “waiting”, but rather the monopoly in the means of production (including the soil and real estate) by the class of capitalist proprietors, which is the basis for the “economic dependence” and the phenomenon of profit. But the theory of “waiting” cloaks the historical character of modem relations, the class structure of modern society, and the social class character of profit.
 
-Let us now consider another point in this theory. “The essence and nucleus of the theory of interest,” according to Bohm-Bawerk, is to be found in our lower evaluation of future goods as compared with present goods. Wilhelm Reseller’s famous savage will return i8o fish at the end of the month for go lent him at its beginning, and has still a considerable surplus of* 720 fish.^^° And he estimates the “present” go fish as of greater value than the “future” 180. Approximately the same occurs in modern society; only, the value difference, according to Bohm-Bawerk, is not so great. But what determines this difference? Bohm-Bawerk offers the following answer: “They [the value differences. — ^W.B.] are greatest with persons who live from hand to mouth. . . . The diference ... is less . . , with persons who already possess a certain supply of goods.” (Bohm-Bawerk: Positive Theorie, pp. 471, 472.) But since there is “an extraordinarily great number of wage labourers”, since, by reason of their “numerical preponderance”, the price is so constituted as to yield a certain commission as a result of the subjective evaluations, which amounts to profit,““ the following circumstance becomes clear. Even if we assume that the higher evaluation of present goods as compared with future goods is one of the indirect causes for the origin of profit, the difference in economic situation of the various classes remains the nucleus of this “fact”. The difference in the evaluations here also inevitably presupposes the “social difference”. Yet Bohm-Bawerk makes every effort to shut out the idea of the social basis of profit. “Of course,” he says, “there may be causes, besides those causes of apparently cheap purchases [of labour, — N,B.] that have been developed in the text, of an isolated occurrence of other reasons for a tmly abnormally cheap pur-
+Let us now consider another point in this theory. “The essence and nucleus of the theory of interest,” according to
+Bohm-Bawerk, is to be found in our lower evaluation of future goods as compared with present goods. Wilhelm Reseller’s famous savage will return i8o fish at the end of the month for go lent him at its beginning, and has still a considerable surplus of* 720 fish.^^° And he estimates the “present” go fish as of greater value than the “future” 180. Approximately the same occurs in modern society; only, the value difference, according to Bohm-Bawerk, is not so great. But what determines this difference? Bohm-Bawerk offers the following answer: “They [the value differences. — ^W.B.] are greatest with persons who live from hand to mouth. . . . The diference ... is less . . , with persons who already possess a certain supply of goods.” (Bohm-Bawerk: Positive
+Theorie, pp. 471, 472.) But since there is “an extraordinarily great number of wage labourers”, since, by reason of their
+“numerical preponderance”, the price is so constituted as to yield a certain commission as a result of the subjective evaluations, which amounts to profit,““ the following circumstance becomes clear. Even if we assume that the higher evaluation of present goods as compared with future goods is one of the indirect causes for the origin of profit, the difference in economic situation of the various classes remains the nucleus of this “fact”. The difference in the evaluations here also inevitably presupposes the “social difference”. Yet Bohm-
+Bawerk makes every effort to shut out the idea of the social basis of profit. “Of course,” he says, “there may be causes, besides those causes of apparently cheap purchases [of labour, — N,B.] that have been developed in the text, of an isolated occurrence of other reasons for a tmly abnormally cheap pur-
 
 126 ECONOMIC THEORY OF LEISURE CLASS
 
 chase: for examplcj skilful utilisation of a favourable business situation, usurious oppression of the seller, particularly the worker.” (Bbhm-Bawerk: Positive Theorle, p. 505, footnote.) But these cases, Bohm-Bawerk thinks, must be considered abnormal; the profit thus obtained is “an extra profit” — not to be confounded with the category under discussion — based on a different basis and possessing a different social-political significance. Yet, a closer view will show us that the differences involved are not differences of principle.
-In both cases, “profit” or “interest” is the result of the exchange of present goods for future goods, a result of the sale of labour; in both cases the overestimate of the present goods as compared with the future goods plays a part; in both cases this overestimate is conditioned by the social situation of the buyers and sellers; “the skilful utilisation of a favourable situaation” may in this case constitute a new factor as little as the usurious oppression of the seller. For the capitalists are always trying to utilise the situation, which is always “favourable” for them and “unfavourable” for the workers. On the other hand, it is quite unclear what must be considered as “usurious” and what “non-usurious” oppression; we completely lack any motives of economic type; we also cannot see why in one case the purchase of labour should be “apparently” cheap while in the other case it is “truly” cheap. In the case of “usurious oppression”, Bohm-Bawerk’s theory represents the facts precisely as in the case of the “normal” process of formation of profit; the difference is only that in the former case the worker overestimates the present goods by fifteen per cent as compared with the future goods, for example, while in the second case his overestimate extends only to ten or five per cent; Bohm-Bawerk offers no other difference, no difference of principle. If he maintains that the “social category” plays no part in his normal cases, he is exposing only his own inconsistency in dropping this assumption in his explanation of the “abnormal deviations”. But he is constantly guided by a sure instinct: a denial of social oppression, even in the “abnormal cases”, would obviously reduce the whole theory ad absurdum.
+In both cases, “profit” or “interest” is the result of the exchange of present goods for future goods, a result of the sale of labour; in both cases the overestimate of the present goods as compared with the future goods plays a part; in both cases this overestimate is conditioned by the social situation of the buyers and sellers; “the skilful utilisation of a favourable situaation” may in this case constitute a new factor as little as the usurious oppression of the seller. For the capitalists are always trying to utilise the situation, which is always “favourable” for them and “unfavourable” for the workers. On the other hand, it is quite unclear what must be considered as
+“usurious” and what “non-usurious” oppression; we completely lack any motives of economic type; we also cannot see why in one case the purchase of labour should be “apparently” cheap while in the other case it is “truly” cheap. In the case of “usurious oppression”, Bohm-Bawerk’s theory represents the facts precisely as in the case of the “normal” process of formation of profit; the difference is only that in the former case the worker overestimates the present goods by fifteen per cent as compared with the future goods, for example, while in the second case his overestimate extends only to ten or five per cent; Bohm-Bawerk offers no other difference, no difference of principle. If he maintains that the “social category” plays no part in his normal cases, he is exposing only his own inconsistency in dropping this assumption in his explanation of the “abnormal deviations”. But he is constantly guided by a sure instinct: a denial of social oppression, even in the “abnormal cases”, would obviously reduce the whole theory ad absurdum.
 
 We have anal3rsed the general thesis of Bohm-Bawerk’s
 
@@ -1714,11 +1933,13 @@ THE THEORY OP PROFIT
 127
 
 theory of profit and found that he seeks to avoid any contact with the social side of the reality which he is interpreting.
-Onr object has been merely to illuminate the theoretical background on which Bdhm-Bawerk projects his outlines. It may be inferred either that the fundamental presuppositions of his theory are in direct contradiction with reality (the “waiting argument”), or that the social factor is being with difficulty concealed and smuggled in (the evaluation of future goods as dependent on the eco'nomic position of the evaluator). For this reason, as Charasoff says, “labour always has lower value . . . than the present wages. This by no means denies the fact of surplus labour, it is merely equivalent to furnishing the latter with a logically untenable explanation, or rather with the pretence of justification.” (G. Charasoff: Das System des Marxismus, p. XXII,) Parvus also,^®“ indulges in this delicate irony: “Present value and future value: what could not be proved with their aid! If a man takes money from another with the threat of violence, what shall we term this act? Robbery? No, would be Bohm-Bawerk’s reply. It is a legitimate exchange: the robber prefers the present value of the money to the future value of eternal bliss; the robbed prefers the future value of his life retained to the present value of his money!”
+Onr object has been merely to illuminate the theoretical background on which Bdhm-Bawerk projects his outlines. It may be inferred either that the fundamental presuppositions of his theory are in direct contradiction with reality (the “waiting argument”), or that the social factor is being with difficulty concealed and smuggled in (the evaluation of future goods as dependent on the eco'nomic position of the evaluator). For this reason, as Charasoff says, “labour always has lower value . . . than the present wages. This by no means denies the fact of surplus labour, it is merely equivalent to furnishing the latter with a logically untenable explanation, or rather with the pretence of justification.” (G. Charasoff: Das System des
+Marxismus, p. XXII,) Parvus also,^®“ indulges in this delicate irony: “Present value and future value: what could not be proved with their aid! If a man takes money from another with the threat of violence, what shall we term this act? Robbery? No, would be Bohm-Bawerk’s reply. It is a legitimate exchange: the robber prefers the present value of the money to the future value of eternal bliss; the robbed prefers the future value of his life retained to the present value of his money!”
 
 But alas I Even with the aid of the most neatly constructed reasoning concerning present and future values, Bohm-Bawerk has not succeeded in clarifying the problem. If even the fundamental ideas of his structure present elements that are absolutely incompatible with a sciendfic theory of profit and of distribution, these defects will necessarily recur again and again in the questions taken up by him and here analyzed by us; they cannot possibly fail to present themselves.
 
-Let us therefore now devote our attention to the internal (as it were) constitution of Bohm-Bawerk’s theory, particularly to a criticism of his proofs of the predominant weight attached to present goods.
+Let us therefore now devote our attention to the internal
+(as it were) constitution of Bohm-Bawerk’s theory, particularly to a criticism of his proofs of the predominant weight attached to present goods.
 
 CHAPTER V,
 
@@ -1738,7 +1959,8 @@ THE supply; the origin of profit.
 
 1. Two Comes for the OverestMation of Present Goods.
 
-In the preceding section we found that the realisathn of profit is made when the capitalist sells goods; potentially, however, the profit arises when labour is purchased. As a rule, the subjective evaluajtions of present goods exceed those of future goods. But since the subjective evaluations determine the objective exchange value of the price, present goods’ as a rule surpass future goods of the same type not only in their subjective value, but also in price.'^^^ The difference be-' tween the prices paid by the capitalist when purchasing future goods, particularly labour,^’* and those obtained in the sale of the commodity resulting from the production process (the “maturing of future goods into present goods”), constitutes capital’s profit. We must therefore trace the formation of this profit and begin with an analysis of the subjective evaluations from which the objective value — ^in each concrete case, the price — takes its origin.
+In the preceding section we found that the realisathn of profit is made when the capitalist sells goods; potentially, however, the profit arises when labour is purchased. As a rule, the subjective evaluajtions of present goods exceed those of future goods. But since the subjective evaluations determine the objective exchange value of the price, present goods’ as a rule surpass future goods of the same type not only in their subjective value, but also in price.'^^^ The difference be-' tween the prices paid by the capitalist when purchasing future goods, particularly labour,^’* and those obtained in the sale of the commodity resulting from the production process (the
+“maturing of future goods into present goods”), constitutes capital’s profit. We must therefore trace the formation of this profit and begin with an analysis of the subjective evaluations from which the objective value — ^in each concrete case, the price — takes its origin.
 
 Bbhm-Bawerk points out three causes for a higher evaluation of present goods as compared with future goods: (i) the difference in the relation between requirements and the means for their fulfilment at various times; (2) the systematic underestimation of future goods; (3) the technical superiority of present goods. Let us consider each of Bohm-Bawerk’s arguments in order. As to the first “cause”: “The first chief
 
@@ -1749,8 +1971,10 @@ THE THEORY OF PROFIT
 129
 
 cause caltulated to produce a difference in the value of present and future goods is to be found in the difference between the relations of demand and ‘covering’ at various periods.”
-(Bbhm-Bawerk: Positive Theorie, p. 440.) This “cause” for the higher evaluation of present goods is represented as occurring in two typical cases; first, in all the cases in which persons find' themselves in a difficult situation; second, in the evaluations of all persons, who count on a secure position in the future (young physicians, lawyers, et'c,). For both these categories the “present” one hundred florins are far more important than the “future” florins, as the future “I'elation of demand and covering” may involve far more favourable opportunities for both categories. But there are a number of persons for whom precisely the reverse relation exists between demand and “covering”, namely, a comparatively favourable situation at present and a poorer one in the future. In this case, Bohm-Bawerk says, the following must be considered: The present goods, a florin for instance, may be consumed either in the present or in the futurb. This is true particularly of money, whi’ch is capable of easy preservation. The relation between present and future goods may cover only future needs, while the present goods may cover these futtire needs and also such present needs as are situated in a more proximate epoch.
-Again, two cases may be distinguished; (i) the present and more proximate future needs are less important than future needs; in this case, the present goods are set aside to cover the future needs; the value of these goods is determined by the importance of the latter; the present goods will be equivalent to the future goods in value; (2) the present goods are more important; in this case the value of the present goods surpasses that of the future goods, since the latter obtain their value only from the future needs, not at all from the present. It follows that the present goods may be equal to the valtte of the future goods, but may in no case have less than that value. But this equality is further weakened by Bohm-Bawerk with the assertion that the possibility of a relative worsening of the material situation in the near future is always present; this possibility adds to present goods further opportunities of more advantageous use, which cannot apply to
+(Bbhm-Bawerk: Positive Theorie, p. 440.) This “cause” for the higher evaluation of present goods is represented as occurring in two typical cases; first, in all the cases in which persons find' themselves in a difficult situation; second, in the evaluations of all persons, who count on a secure position in the future (young physicians, lawyers, et'c,). For both these categories the “present” one hundred florins are far more important than the “future” florins, as the future “I'elation of demand and covering” may involve far more favourable opportunities for both categories. But there are a number of persons for whom precisely the reverse relation exists between demand and “covering”, namely, a comparatively favourable situation at present and a poorer one in the future. In this case,
+Bohm-Bawerk says, the following must be considered: The present goods, a florin for instance, may be consumed either in the present or in the futurb. This is true particularly of money, whi’ch is capable of easy preservation. The relation between present and future goods may cover only future needs, while the present goods may cover these futtire needs and also such present needs as are situated in a more proximate epoch.
+Again, two cases may be distinguished; (i) the present and more proximate future needs are less important than future needs; in this case, the present goods are set aside to cover the future needs; the value of these goods is determined by the importance of the latter; the present goods will be equivalent to the future goods in value; (2) the present goods are more important; in this case the value of the present goods surpasses that of the future goods, since the latter obtain their value only from the future needs, not at all from the present. It follows that the present goods may be equal to the valtte of the future goods, but may in no case have less than that value. But this equality is further weakened by
+Bohm-Bawerk with the assertion that the possibility of a relative worsening of the material situation in the near future is always present; this possibility adds to present goods further opportunities of more advantageous use, which cannot apply to
 
 130 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -1759,8 +1983,11 @@ We thus obtain three categories of persons; (1) a very great number of persons i
 
 This is Bohm-Bawerk’s “first cause” for the overestiniation of present goods.
 
-We shall now analyse this “cause”, pointing out above all that such a formulation of the question has very definite historical limits, being valid only for an exchange economy, and entirely impossible in all types of economy in kind. Furthermore, this statement applies not only to goods that are difficult to keep, but, as Karl Pearson and Ladislaus von Bortkievitz have pointed out, to other goods also: “A man who should be offered as much coal, wine, etc., as would be needed to supply him throughout the presumable course of his life, would show but little gratitude for such an offer,” is Pearson’s remark in his discussion of Bohm-Bawerk’s theory, although Pearson on the whole accepts this theory, “while tlie case is of course different with money.” (Ladislaus von Bortkievitz:
-“Der Kardinalfehler der Bohm-Bawerkschen Zinstheorie,” Sckmoller’s Jahrbucher, vol. XXX, p. 947.) We have further seen that the overestimation of present goods as compared with future goods depends in great measure, according to Bbhm-Bawerk, on the fact that present goods may also satisfy the
+We shall now analyse this “cause”, pointing out above all that such a formulation of the question has very definite historical limits, being valid only for an exchange economy, and entirely impossible in all types of economy in kind. Furthermore, this statement applies not only to goods that are difficult to keep, but, as Karl Pearson and Ladislaus von Bortkievitz have pointed out, to other goods also: “A man who should be offered as much coal, wine, etc., as would be needed to supply him throughout the presumable course of his life, would show but little gratitude for such an offer,” is Pearson’s remark in his discussion of Bohm-Bawerk’s theory, although
+Pearson on the whole accepts this theory, “while tlie case is of course different with money.” (Ladislaus von Bortkievitz:
+“Der Kardinalfehler der Bohm-Bawerkschen Zinstheorie,”
+Sckmoller’s Jahrbucher, vol. XXX, p. 947.) We have further seen that the overestimation of present goods as compared with future goods depends in great measure, according to Bbhm-
+Bawerk, on the fact that present goods may also satisfy the
 
 THE THEORY OF PROFIT
 
@@ -1768,13 +1995,18 @@ THE THEORY OF PROFIT
 
 more impor,tant future requirements, from which their value is furthermore derived. Let us assume we are dealing with a person whose present is comparatively secure, but whose future offers less security. The ten florins at present in the possession of this person will now satisfy a need of loo units; as this person would in the future be likely to have a smaller sum at his disposal, the value of the ten florins would rise, let us say, to 150 such units. We must infer that the future ten florins would be esteemed more highly by the given person than the present ten florins. But Bbhm-Bawerk draws a different conclusion; he declares that since the present ten florins may be saved and thus applied even in the future, they have even now (at present) the vahie of the future florins. In this manner the future value is projected into the present; but this presupposition — that of a possibility of a transfer of the value of the future possession of the present goods — contradicts Bbhm-Bawerk’s fundamental notion as to the origin of profit. What would be the result, for instance, if we should apply Bohm-Bawerk’s assumption to instruments of production?
 
-Every means of production — ^machinery or labour — may be viewed in two ways; as present goods and as future goods (the former only to the extent that it is possible to realize on its value in the present, and that a physical form of the possession is available, such as machines, etc.). We may realize on the value of a given means of production at present; we may sell it and get for it, let us say, 100 value units; we may apply it in the production process and get 150 value units after the expiration of a certain time; therefore the future value of the given means of production is equal to 150 value units, while its present value is 100 such units. If we now assume, with Bbhm-Bawerk, the possibility of an evaluation of present goods according to their future value, we shall find that this is quite inadmissible, particularly with regard to means of production, for in this case all difference between what the capitalist himself pays and what he later receives would disappear; the commission (the agio) which Bbhm-Bawerk considers the basis of profit would be absent, Bbhm-Bawerk’s fallacy is in his excluding for fitture value the
+Every means of production — ^machinery or labour — may be viewed in two ways; as present goods and as future goods
+(the former only to the extent that it is possible to realize on its value in the present, and that a physical form of the possession is available, such as machines, etc.). We may realize on the value of a given means of production at present; we may sell it and get for it, let us say, 100 value units; we may apply it in the production process and get 150 value units after the expiration of a certain time; therefore the future value of the given means of production is equal to 150 value units, while its present value is 100 such units. If we now assume, with Bbhm-Bawerk, the possibility of an evaluation of present goods according to their future value, we shall find that this is quite inadmissible, particularly with regard to means of production, for in this case all difference between what the capitalist himself pays and what he later receives would disappear; the commission (the agio) which
+Bbhm-Bawerk considers the basis of profit would be absent,
+Bbhm-Bawerk’s fallacy is in his excluding for fitture value the
 
 132 ECONOMIC THEORY OF LEISURE CLASS
 
 possibility of a present application,”® To be sure,, the imaginary future goods cannot realise their value at present. Yet precisely the means of production which are already physically available in the present time cannot be accommodated at all to the category of “imaginary florins”. Either present goods cannot borrow their value from future utility (of course within the limits of the first cause to which we have already devoted our attention), in which case there is no occasion for an overestimation of present goods, for the equality in the estimation of present and future goods disappears ; or, the present goods can derive their value from the future utility, in which case it remains to be explained whence Bohm-Bawerk will derive his profit (of course, again only within the limits of the first cause). In both cases the outcome is not exactly flattering to Bdhm-Bawerk.
 
-Let us consider the subject now from the point of view of the present capitalist reality, i.e., the point of view of capitalists and workers, taking the latter first. The workers sell their commodity, labour, which is purchased by capitalists as a means of production, i.e., a future goods, in exchange for “present” florins. The worker “voluntarily” sells his labour (future goods) at an evaluation lower than that placed upon the product of his labour. Bict this is done not at all for the reason that the worker may coimt on a better relation between demand and covering, but rather as a result of the compara^ tively weak social position of the worker. (Sto-lzmann, op. cit., pp. 306, 307.) He has no hope, furthermore, of “rising in life”, and this constitutes the peculiarity of the proletarian position in all countries. The “first cause” for the overestimation of present goods as compared with future goods is therefore not at all present in the worker’s evaluation motives. Nor is this explanation at all applicable as a reason for the evaluations of the capitalist employers. Bohm-Bawerk himself has the following to say on this point: “If the capitalists would evaluate their entire possessions as present goods, i.e., consume them in present enjoyment, the needs of the present would obviously be superabundantly supplied, while the needs of the future would remain entirely unprovided for. . , . Insofar as we are concerned only with the relations of demand and covering
+Let us consider the subject now from the point of view of the present capitalist reality, i.e., the point of view of capitalists and workers, taking the latter first. The workers sell their commodity, labour, which is purchased by capitalists as a means of production, i.e., a future goods, in exchange for
+“present” florins. The worker “voluntarily” sells his labour
+(future goods) at an evaluation lower than that placed upon the product of his labour. Bict this is done not at all for the reason that the worker may coimt on a better relation between demand and covering, but rather as a result of the compara^ tively weak social position of the worker. (Sto-lzmann, op. cit., pp. 306, 307.) He has no hope, furthermore, of “rising in life”, and this constitutes the peculiarity of the proletarian position in all countries. The “first cause” for the overestimation of present goods as compared with future goods is therefore not at all present in the worker’s evaluation motives. Nor is this explanation at all applicable as a reason for the evaluations of the capitalist employers. Bohm-Bawerk himself has the following to say on this point: “If the capitalists would evaluate their entire possessions as present goods, i.e., consume them in present enjoyment, the needs of the present would obviously be superabundantly supplied, while the needs of the future would remain entirely unprovided for. . , . Insofar as we are concerned only with the relations of demand and covering
 
 THE THEORY OE PROFIT
 
@@ -1782,16 +2014,21 @@ THE THEORY OE PROFIT
 
 in present and future, the opposition of an aggregate holding of present “'goods exceeding the demands of the present is of less value to its possessors (as present goods) than future goods.” {Positive Theorie, p. 510.)
 
-For the capitalist such goods, insofar as they exceed his own needs, are useful in that he consumes them productively , i.e.y in that he transforms them into future goods. This circumstance causes the juture goods, in this case labour, to be evaluated higher than the present goods. We thus see that the “first cause” is completely untenable both from the point of view of demand and that of supply.
+For the capitalist such goods, insofar as they exceed his own needs, are useful in that he consumes them productively , i.e.y in that he transforms them into future goods. This circumstance causes the juture goods, in this case labour, to be evaluated higher than the present goods. We thus see that the
+“first cause” is completely untenable both from the point of view of demand and that of supply.
 
-Turning now to the “second cause”, we find that Bohm-Bawerk conceives it as follows: “We systematically underestimate our future needs and the means serving for their satisfaction.” {Ibid., p. 445.) Bohm-Bawerk has no doubts as to the fact itself but finds that it manifests itself in various degrees, depending on the race, the age, the individual; its crudest manifestation is in children and savages, for which there are three reasons: (i) the incompleteness of the conceptions of future needs; (2) the defective nature of the will, causing one to prefer present satisfaction even though the harmfulness of such preference may be apparent; (3) “the consideration of the brevity and uncertainty of our life.”
+Turning now to the “second cause”, we find that Bohm-
+Bawerk conceives it as follows: “We systematically underestimate our future needs and the means serving for their satisfaction.” {Ibid., p. 445.) Bohm-Bawerk has no doubts as to the fact itself but finds that it manifests itself in various degrees, depending on the race, the age, the individual; its crudest manifestation is in children and savages, for which there are three reasons: (i) the incompleteness of the conceptions of future needs; (2) the defective nature of the will, causing one to prefer present satisfaction even though the harmfulness of such preference may be apparent; (3) “the consideration of the brevity and uncertainty of our life.”
 
 In our opinion, this “second cause” is as incorrect as the first. If we are dealing with an economic establishment, there must exist a definite economic plan, which will consider not only the needs of the present but also those of the future.
 Bohm-Bawerk’s reference to savages and children can hardly be taken as evidence. What can be the influence of a defective quality of our will, of our imperfect “conceptions of the future” or even of “considerations as to the brevity and uncertainty of our life”, on the calculated plans of a modem industrial magnate? Economy has its own logic, and the motives of economic activity, the economic considerations, are as far apart from the motives of children and savages as earth from sky. The accumulation of money, where such is advantageous, the waiting for a favourable business situation, intricate plans for the future— such are the characteristic traits of a capitalist economy; tliough the capitalist may at
 
 134 ECONOmC THEORY OF LEISURE CLASS
 
-times be a “child”, his childishness is operative only in the case of his “pocket money”; in his essential valuations, however, in his purely economic operations, all proceeds in accordance with definite calculation. Friedrich von Wieser rightly observes in this connection: “It appears to me . . . that in civilised conditions every good economist and, for the most part, even every mediocre economist has learned to govern in a certain connection this weakness of human nature [the underestimation of future goods. — N.B.]. . . . The need of care and foresight in this connection is particularly great, and it should not surprise us to find it effective here above all.” Aside from the above, it is undesirable, even from Bohm-Bawerk’s point of view, to resort to the risk connected with the “future” in one’s explanation of the origin of the profit of capital, for, as Ladislaus von Bortkievitz observes, “the Bohm-Bawerk theory is concerned with an explanation of the interest on capital in the proper sense, i.e., with net interest and not with gross interest, which contains, among its other components, the premium on risk, representing a discounting of the factor of uncertainty, and may be disregarded in considering net interest.” (Bortkievitz, op. cit., p. 950.)
+times be a “child”, his childishness is operative only in the case of his “pocket money”; in his essential valuations, however, in his purely economic operations, all proceeds in accordance with definite calculation. Friedrich von Wieser rightly observes in this connection: “It appears to me . . . that in civilised conditions every good economist and, for the most part, even every mediocre economist has learned to govern in a certain connection this weakness of human nature
+[the underestimation of future goods. — N.B.]. . . . The need of care and foresight in this connection is particularly great, and it should not surprise us to find it effective here above all.” Aside from the above, it is undesirable, even from
+Bohm-Bawerk’s point of view, to resort to the risk connected with the “future” in one’s explanation of the origin of the profit of capital, for, as Ladislaus von Bortkievitz observes,
+“the Bohm-Bawerk theory is concerned with an explanation of the interest on capital in the proper sense, i.e., with net interest and not with gross interest, which contains, among its other components, the premium on risk, representing a discounting of the factor of uncertainty, and may be disregarded in considering net interest.” (Bortkievitz, op. cit., p. 950.)
 
 Let us now take up the question of workers and capitalists.
 It appears to Bbhm-Bawerk that the worker himself might appear in the role of a capitalist and obtain the product of his labour in the future; yet he prefers to receive at least a part of it at present, since he systematically “underestimates” future goods. As a matter of fact, the process is quite different from Bohm-Bawerk’s understanding of it. The worker does not sell his labour power because he “underestimates future goods”, but because he lacks completely the means of obtaining any goods at all except by the sale of his labour power.
@@ -1801,7 +2038,8 @@ THE THEOEY OF PROFIT 1 S 5
 
 them to develop such an apology with the zeal displayed by BohmiBawerk. “The industrial worker,” writes Prolessor Wilhelm Lexis, “was now unable to realise on his labour power with his own resources; he needed for this the immense new means of production that were owned by capital, under the conditions dictated by capital. The worker does not conduct his own production establishment; the product of his labour does not belong to him and is a matter of indifference to kirn; economic husbandry for him means the acquisition and expenditure of his wages." [The italics are the author’s.]
 
-Such is the situation from the point of view of the worker; let us now examine the same situation from the point of view of the capitalist. Bdhm-Bawerk himself here admits that capitalists, when acting as such and not as spendthrifts, arc never guilty of any overestimation of present goods. {Positive Theorie, pp. 520, 521.) We thus find that the “second cause” also is not at all valid, either for demand or supply,
+Such is the situation from the point of view of the worker; let us now examine the same situation from the point of view of the capitalist. Bdhm-Bawerk himself here admits that capitalists, when acting as such and not as spendthrifts, arc never guilty of any overestimation of present goods. {Positive
+Theorie, pp. 520, 521.) We thus find that the “second cause” also is not at all valid, either for demand or supply,
 
 “Of the three factors, therefore ... for the capitalists as a mass [we have seen that this is true for the workers also. — N.B.], the former two are not operative. On the other hand, the third factor, with which we are already acquainted, may become effective: the technical superiority of present goods [the italics are the author’s] or what is otherwise termed the 'productivity’ of capital.” {Op. cit., p. 521.) We have therefore still to examine only the third “cause” — the technical superiority of present goods.
 
@@ -1955,7 +2193,8 @@ IQ16
 
 AOO
 
-In order to satisfy needs in the year 1909, says Bohm-Bawerk, a month's labour performed in 1910 or 1911 is of no effect at all. The month’s labour in 1909 will produce 100 production units; in order to satisfy needs in the year 1914, a month’s labour in 1911 will yield 350 units; in 1910, 400; in 1909, 440 units of product.
+In order to satisfy needs in the year 1909, says Bohm-
+Bawerk, a month's labour performed in 1910 or 1911 is of no effect at all. The month’s labour in 1909 will produce 100 production units; in order to satisfy needs in the year 1914, a month’s labour in 1911 will yield 350 units; in 1910, 400; in 1909, 440 units of product.
 
 “Whatever be the epoch taken as a basis in the comparison, the older (present) average of means of production is always technically superior to a younger (future) means of equal mag-
 
@@ -1977,9 +2216,12 @@ But commodities which will not be rendered available until
 
 138 ECONOIvIIC THEORY OE LEISURE CLASS
 
-the days of our great-grandsons and great-great-grandsons have practically no value in our present-day estimation.” {Ibid., p. 460.) Therefore the greatest value sum will belong to that product whose number of units, multiplied by the value per unit, yields a maximum sum, in which connection we must also consider "the relation between demand and covering in the given economic period and . . . the reduction in perspective that becomes operative in the case of future goods” [i.e., the reduction in value. — N.B.}.
+the days of our great-grandsons and great-great-grandsons have practically no value in our present-day estimation.” {Ibid., p. 460.) Therefore the greatest value sum will belong to that product whose number of units, multiplied by the value per unit, yields a maximum sum, in which connection we must also consider "the relation between demand and covering in the given economic period and . . . the reduction in perspective that becomes operative in the case of future goods”
+[i.e., the reduction in value. — N.B.}.
 
-Let us assume the “first reason”, i.e., “progressively improving means of providing”, to be given; let us further assume that the corresponding (decreasing) value of a unit of product, termed the “true value” by Bohm-Bawerk, amounts for the annual product of 1909 to S; of 1910, to 4; of 1911, to 3.3; of rgia, to 2.5; of 1913, to 2.2; of 1914, to 2.1; of 1915, to 2; and of 1916, to 1.5. The corresponding figures, when the second reason is operative, i.e., the reduction in perspective, will be equal respectively to s; 3.8; 3; 2.3; 1.8; i.S; I. We are therefore assuming, together with Bbhm-Bawerk, a reduction in the value of “future goods” as compared with “present goods”, by virtue of the two reasons we have previously investigated. On the basis of this material, Bbhm-Bawerk constructs the following tables:
+Let us assume the “first reason”, i.e., “progressively improving means of providing”, to be given; let us further assume that the corresponding (decreasing) value of a unit of product, termed the “true value” by Bohm-Bawerk, amounts for the annual product of 1909 to S; of 1910, to 4; of 1911, to 3.3; of rgia, to 2.5; of 1913, to 2.2; of 1914, to 2.1; of 1915, to 2; and of 1916, to 1.5. The corresponding figures, when the second reason is operative, i.e., the reduction in perspective, will be equal respectively to s; 3.8; 3; 2.3; 1.8; i.S; I. We are therefore assuming, together with Bbhm-
+Bawerk, a reduction in the value of “future goods” as compared with “present goods”, by virtue of the two reasons we have previously investigated. On the basis of this material,
+Bbhm-Bawerk constructs the following tables:
 
 TABLE II
 
@@ -2332,7 +2574,10 @@ Bohm-Bawerk therefore considers it proved that the present
 
 140 ECONOMIC THEORY OF LEISURE CLASS
 
-productive commodities are not only technically but also economically superior to future productive commodities . Bohm-Bawerk now passes over to a consideration of present goods proper, i e., to present consumption commodities, by way of the following considerations: The possession of a certain supply of present consumption commodities permits one to consume means of production in the most productive processes; if one possesses but scant means of existence, one cannot wait very long for the product to be completed. Furthermore, a certain duration of production is connected with a certain quantity of means of existence, and the earlier the means of production are obtained, the better can they be utilised. If we have a stock of present consumption commodities sufficient for ten years, the present productive commodities may continue to be consumed for the whole period of ten years; but our future goods can stay only a shorter time in the production process, on the other hand, if we are not to obtain the means of production until three years have elapsed; in this case the maximum age of the production process will be ten minus three, i.e., seven years, etc.““ “The state of the case," says Bohm-Bawerk, “is as follows: Our control over an aggregate of present means of consumption covers our subsistence in the current economic period and thus releases our available means of production during this period (labour, utilisation of the soil, premiums on capital) for the technically more profitable service of the future.” (Bohm-Bawerk: Positive Theorie, p. 469.) In other words, since the present productive goods have a higher value tham the future goods, and since the availability of present consumption commodities favours this factor, the latter acquire a certain premium. The increased value of present productive commodities involves an increase in the value of the present consumption commodities.
+productive commodities are not only technically but also economically superior to future productive commodities . Bohm-
+Bawerk now passes over to a consideration of present goods proper, i e., to present consumption commodities, by way of the following considerations: The possession of a certain supply of present consumption commodities permits one to consume means of production in the most productive processes; if one possesses but scant means of existence, one cannot wait very long for the product to be completed. Furthermore, a certain duration of production is connected with a certain quantity of means of existence, and the earlier the means of production are obtained, the better can they be utilised. If we have a stock of present consumption commodities sufficient for ten years, the present productive commodities may continue to be consumed for the whole period of ten years; but our future goods can stay only a shorter time in the production process, on the other hand, if we are not to obtain the means of production until three years have elapsed; in this case the maximum age of the production process will be ten minus three, i.e., seven years, etc.““ “The state of the case," says Bohm-Bawerk, “is as follows: Our control over an aggregate of present means of consumption covers our subsistence in the current economic period and thus releases our available means of production during this period
+(labour, utilisation of the soil, premiums on capital) for the technically more profitable service of the future.” (Bohm-
+Bawerk: Positive Theorie, p. 469.) In other words, since the present productive goods have a higher value tham the future goods, and since the availability of present consumption commodities favours this factor, the latter acquire a certain premium. The increased value of present productive commodities involves an increase in the value of the present consumption commodities.
 
 So much for the “third” cause. Before proceeding to a criticism of this most important and in our opinion most scholastic argument of Bohm-Bawerk, let us once more recapitulate the course of his reasoning:
 
@@ -2351,7 +2596,9 @@ is greater than that of the future means.
 4. Since present articles of consumption make possible the
 utilisation of means of production in the most productive operations, i.e., their immediate pre-emption for a long period of time, present articles of consumption have a higher value than future articles of consumption.
 
-Now for our critical examination of this reasoning. On Point I above; Present productive commodities, we read in Bohm-Bawerk, yield a greater mass of products, in support of which Table I is offered. If Bbhm-Bawerk’s reasoning is to have any meaning at all, we must exclude everything connected with the above-discussed first two “causes” of the overestimation of present goods. The number of products obtained must be taken as independent of when they were obtained. Yet the production series in Bohm-Bawerk’s table terminate at the end of the given year in each case. But if we assume that the period at which the product is completed is of no importance for us, we shall arrive at entirely different results, as does Ladislaus von Bortkievitz.
+Now for our critical examination of this reasoning. On
+Point I above; Present productive commodities, we read in
+Bohm-Bawerk, yield a greater mass of products, in support of which Table I is offered. If Bbhm-Bawerk’s reasoning is to have any meaning at all, we must exclude everything connected with the above-discussed first two “causes” of the overestimation of present goods. The number of products obtained must be taken as independent of when they were obtained. Yet the production series in Bohm-Bawerk’s table terminate at the end of the given year in each case. But if we assume that the period at which the product is completed is of no importance for us, we shall arrive at entirely different results, as does Ladislaus von Bortkievitz.
 
 TABLE I
 
@@ -2584,13 +2831,16 @@ soo
 
 If we assume that the production series of the years 1909, rgio, 1911, and 1912 are of equal duration, the number of products will also be the same as in 1909; there is no difference in the quantity of product. The only difference now will be that this equally great quantity of product is not obtained at the same time, but rather, as a means of production is more remote from the “present” means of production, an equally great result would be attained all the later, depending on its absolute magnitude. While a month’s labour in the year 1909 will yield 500 units of product as early as 1916, a month’s labour in 1910 would not yield these 500 units of product in 1916, but only in 1917, and a month’s labour in 1911 would not yield this quantity until 1918. It follows that if we ignore the varying evaluation of earlier and later products, the total quantity of the product will remain the same.
 
-On Point 2; We now come to the question of the value of the product and the maximum value. We have seen above that a consistent application of the Bohm-Bawerk position would necessarily result in a maximum value if the production process should be materially prolonged, and consequently also if the mass of products should rise to a maximimi. But Bohm-Bawerk denies this, appealing to the fact that products to be turned out in the epoch of our great-grandsons imll have practically no value for us. This presupposition, which is the
+On Point 2; We now come to the question of the value of the product and the maximum value. We have seen above that a consistent application of the Bohm-Bawerk position would necessarily result in a maximum value if the production process should be materially prolonged, and consequently also if the mass of products should rise to a maximimi. But
+Bohm-Bawerk denies this, appealing to the fact that products to be turned out in the epoch of our great-grandsons imll have practically no value for us. This presupposition, which is the
 
 THE THEORY OF PROFIT
 
 143
 
-basis of his calculations, is methodologically inadmissible; if we already discount in advance the effect of the underestimation of the future possessions (“which is conditioned either by the first or the second cause”), we are thus rendering impossible the analysis of the “third cause”, i.e., of precisely the question which now interests us. As a matter of fact, Bbhm-Bawerk surreptitiously introduces the effect of the first and second factor and it is only this circumstance that enables him to arrive at results which he — on the contrary — assigns to the effect of the third factor. Indeed, where does Bbhm-Bawerk obtain his different maximum value for the product of the means of production of various lengths of production periods? Surely only from the fact tlrat he has twice diminished the value of the product as dependent on time:
+basis of his calculations, is methodologically inadmissible; if we already discount in advance the effect of the underestimation of the future possessions (“which is conditioned either by the first or the second cause”), we are thus rendering impossible the analysis of the “third cause”, i.e., of precisely the question which now interests us. As a matter of fact, Bbhm-
+Bawerk surreptitiously introduces the effect of the first and second factor and it is only this circumstance that enables him to arrive at results which he — on the contrary — assigns to the effect of the third factor. Indeed, where does Bbhm-
+Bawerk obtain his different maximum value for the product of the means of production of various lengths of production periods? Surely only from the fact tlrat he has twice diminished the value of the product as dependent on time:
 
 1909— s
 
@@ -2628,7 +2878,8 @@ The first
 
 two columns show the diminution of the value of
 
-the goods under the influence of the “progressively improving conditions of providing”, the other two show the diminution of value under the influence of reflections on the insufficiency of human life, etc., i.e., the influence of the second cause. If this were not the case, we should have the same figure for all the years, namely, 5. If we now set up a table analogous to Table IV, assuming a diminution of value in all the vertical columns as the mass of products increases, we shall have the following results
+the goods under the influence of the “progressively improving conditions of providing”, the other two show the diminution of value under the influence of reflections on the insufficiency of human life, etc., i.e., the influence of the second cause. If this were not the case, we should have the same figure for all the years, namely, 5. If we now set up a table analogous to
+Table IV, assuming a diminution of value in all the vertical columns as the mass of products increases, we shall have the following results
 
 TABLE IV
 
@@ -2859,22 +3110,30 @@ soo
 
 soo
 
-A comparison of Tables IV and IVa will show that the “maximum o? value” in Table IV is different (840, 720, 630, 525), while it is equally great in Table IVa (840). This difference is due only to the fact that the diminution in Table IV is assumed as dependent on time, with the result that the second vertical column begins with a different number (380 instead of 500). The diminution in value in Table IVa, on the other hand, is made dependent only on the quantity of product; the initial figures of all four columns are equal, since the quantities of product also are equald“ It thus becomes clear that the higher results for the economic productivity for the present means of production are obtained only by reason of the fact that both factors alluded to have been included in the calculations. It goes without saying that we shall obtain the same result (but quantitatively somewhat lower) if we permit only one of the two factors to operate, it matters not whether we choose the first or the second. It is clear, at any rate, that the notorious “third cause” simply is non-existent as an independent factor, and this disposes completely of the question as to the value of present and future means of production also (Point 3) .
+A comparison of Tables IV and IVa will show that the
+“maximum o? value” in Table IV is different (840, 720, 630, 525), while it is equally great in Table IVa (840). This difference is due only to the fact that the diminution in Table
+IV is assumed as dependent on time, with the result that the second vertical column begins with a different number (380 instead of 500). The diminution in value in Table IVa, on the other hand, is made dependent only on the quantity of product; the initial figures of all four columns are equal, since the quantities of product also are equald“ It thus becomes clear that the higher results for the economic productivity for the present means of production are obtained only by reason of the fact that both factors alluded to have been included in the calculations. It goes without saying that we shall obtain the same result (but quantitatively somewhat lower) if we permit only one of the two factors to operate, it matters not whether we choose the first or the second. It is clear, at any rate, that the notorious “third cause” simply is non-existent as an independent factor, and this disposes completely of the question as to the value of present and future means of production also (Point 3) .
 
-On Point 4: If we assume that the first three “causes” of the “third cause” are valid, we are by no means able to grant Bdhm-Bawerk his transition from productive commodities
+On Point 4: If we assume that the first three “causes” of the “third cause” are valid, we are by no means able to grant
+Bdhm-Bawerk his transition from productive commodities
 
 THE THEORY OF PROFIT
 
 145
 
-to consumption commodities. Here Bohm-Bawerk indulges in the following considerations; since present production commodities are more valuable than future production commodities, present consumption commodities are also more valuable than future consumption commodities. The consumption commodities are therefore regarded here as a means of production for means of production, in which connection the productive commodities are taken as the determining factor, and the consumption commodities as the factor to be determined. But this theorem contradicts the fundamental view of the entire School, which considers articles of consumption as of primary character and articles of production as goods of a more remote order, as derived quantities, at least as to their value.
-We therefore find that Bohm-Bawerk’s explanation here again moves in a circle.^*'' The value of the product determines the value of the means of production; the value of the means of production determines the value of the product. This alone would constitute a contradiction. But aside from this, the relation between the determination of the value of present goods, as influenced by their marginal utility and by their destination as resulting from the operation of the greater technical and economic productivity of the present means of production, remains unexplained still. Let us assume the marginal utility of a certain supply of present goods to be 500; if the first two causes should not be operative at all, while the effect of the third cause remains in abeyance for the time, the future supply of the given commodities will also have a marginal utility of 500. Let us assume, further, that the result of the most advantageous production period, whose appearance is due to the availability of our assumed supply, yields us 800 units of value, while a postponement of one year (i.e., assuming a shorter production process) will yield us only 700 units of value. According to Bohm-Bawerk, there would result in this case a superiority in favour of the value of the present goods over the future goods. This would be the case (we take the two principal cases) if either the value of the present goods should rise above 500, or that of the future goods should fall below 500. The first case is out of the question, for this would be an obvious violation of the law of marginal
+to consumption commodities. Here Bohm-Bawerk indulges in the following considerations; since present production commodities are more valuable than future production commodities, present consumption commodities are also more valuable than future consumption commodities. The consumption commodities are therefore regarded here as a means of production for means of production, in which connection the productive commodities are taken as the determining factor, and the consumption commodities as the factor to be determined. But this theorem contradicts the fundamental view of the entire
+School, which considers articles of consumption as of primary character and articles of production as goods of a more remote order, as derived quantities, at least as to their value.
+We therefore find that Bohm-Bawerk’s explanation here again moves in a circle.^*'' The value of the product determines the value of the means of production; the value of the means of production determines the value of the product. This alone would constitute a contradiction. But aside from this, the relation between the determination of the value of present goods, as influenced by their marginal utility and by their destination as resulting from the operation of the greater technical and economic productivity of the present means of production, remains unexplained still. Let us assume the marginal utility of a certain supply of present goods to be 500; if the first two causes should not be operative at all, while the effect of the third cause remains in abeyance for the time, the future supply of the given commodities will also have a marginal utility of 500. Let us assume, further, that the result of the most advantageous production period, whose appearance is due to the availability of our assumed supply, yields us 800 units of value, while a postponement of one year
+(i.e., assuming a shorter production process) will yield us only 700 units of value. According to Bohm-Bawerk, there would result in this case a superiority in favour of the value of the present goods over the future goods. This would be the case
+(we take the two principal cases) if either the value of the present goods should rise above 500, or that of the future goods should fall below 500. The first case is out of the question, for this would be an obvious violation of the law of marginal
 
 14<6 ECONOMIC THEORY OF LEISURE CLASS
 
-utility. Nor is the second case possible, for how on earth could commodities lose in value merely because 'something cannot be made of them which is not embraced in the “scale of requirements” at all? This is obvious drivel and the explanation is very simple. The artificial construction of Bohm-Bawerk here assumes that the articles of consumption are dependent for their value on the articles of production; the articles of consumption are considered up to a certain limit as means of production for the manufacture of means of production. Bbhm-Bawerk thus sacrifices completely the seriousness of his jundamental constructions. The basis of the theory depended on the marginal utility of the articles of consumption which constituted the primary foundation of all value. But if the articles of consumption themselves are now to be regarded as means of production, the theory of marginal utility will lose its meaning altogether.
+utility. Nor is the second case possible, for how on earth could commodities lose in value merely because 'something cannot be made of them which is not embraced in the “scale of requirements” at all? This is obvious drivel and the explanation is very simple. The artificial construction of Bohm-
+Bawerk here assumes that the articles of consumption are dependent for their value on the articles of production; the articles of consumption are considered up to a certain limit as means of production for the manufacture of means of production. Bbhm-Bawerk thus sacrifices completely the seriousness of his jundamental constructions. The basis of the theory depended on the marginal utility of the articles of consumption which constituted the primary foundation of all value. But if the articles of consumption themselves are now to be regarded as means of production, the theory of marginal utility will lose its meaning altogether.
 
-Aside from this, Bbhm-Bawerk’s entire reasoning as to the “third cause” is based on the assumption that there are production processes of varying duration; in fact, in this case it is precisely the advantage of a longer production process which results in the deriving of profit. But since Bbhm-Bawerk, as we have already seen, admits the insufficiency of the two former causes, the “technical superiority of present goods” appears in reality as the only foundation for an explanation of profit. Yet there is no doubt at all that if we assume production processes equal also in duration, profit does not yet cease to exist. If (to use the Marxian terminology) the organic composition of capital is equal in all the branches of production, or, to put the matter in different terms, if the organic composition of capital in each specific branch of production is equal to the average social composition of capital, profit will none the less not yet have disappeared. A deviation from “concrete reality” is to be found only in the fact that the average norm of profit is realised directly, without any flowing of capitals from one branch of industry to another. On the other hand, however, the “differential profit”; or surplus profit, arising in a specific enterprise by reason of improved technique, but not yet having become a common possession of all, cannot be taken as an example of profit in
+Aside from this, Bbhm-Bawerk’s entire reasoning as to the
+“third cause” is based on the assumption that there are production processes of varying duration; in fact, in this case it is precisely the advantage of a longer production process which results in the deriving of profit. But since Bbhm-Bawerk, as we have already seen, admits the insufficiency of the two former causes, the “technical superiority of present goods” appears in reality as the only foundation for an explanation of profit. Yet there is no doubt at all that if we assume production processes equal also in duration, profit does not yet cease to exist. If (to use the Marxian terminology) the organic composition of capital is equal in all the branches of production, or, to put the matter in different terms, if the organic composition of capital in each specific branch of production is equal to the average social composition of capital, profit will none the less not yet have disappeared. A deviation from “concrete reality” is to be found only in the fact that the average norm of profit is realised directly, without any flowing of capitals from one branch of industry to another. On the other hand, however, the “differential profit”; or surplus profit, arising in a specific enterprise by reason of improved technique, but not yet having become a common possession of all, cannot be taken as an example of profit in
 
 THE THEORY OF PROFIT
 
@@ -2892,7 +3151,9 @@ Let us assume that we are dealing with looo florins of present money or of futur
 14i8 ECONOMIC THEORY OF LEISURE CLASS
 
 He will, for the simple reason that “money breeds money”.
-His higher evaluation of cash money is based on the possibility of credit operations, in other words, therefore, on the basis of profit. Such a case, which is, furthermore, typical for capitalist society, cannot be adduced in explanation of “income without labour”, since the case presupposes the existence of such income. On the other hand, we may prove in another manner also that the superiority of the value of present goods does not explain the creation of profit. We have seen that Bdhm-Bawerk, in his investigation of the “third cause”, offers as his chief argument in favour of the overestimation of present goods, and of the explanation of the phenomenon of profit, the fact that present goods make possible the application of productive methods, Let us assume for a moment that this advantage of present goods really exists; let us assume, furthermore, that the capitalist has no cash at his disposal but must, on the other hand, obtain money on interest in order to be able to resort to the longterm production processes. It is obvious that his profits cannot be explained by the superiority of the present sum as opposed to the future sura. Even the “third cause” is thus shown to be invalid.
+His higher evaluation of cash money is based on the possibility of credit operations, in other words, therefore, on the basis of profit. Such a case, which is, furthermore, typical for capitalist society, cannot be adduced in explanation of
+“income without labour”, since the case presupposes the existence of such income. On the other hand, we may prove in another manner also that the superiority of the value of present goods does not explain the creation of profit. We have seen that Bdhm-Bawerk, in his investigation of the
+“third cause”, offers as his chief argument in favour of the overestimation of present goods, and of the explanation of the phenomenon of profit, the fact that present goods make possible the application of productive methods, Let us assume for a moment that this advantage of present goods really exists; let us assume, furthermore, that the capitalist has no cash at his disposal but must, on the other hand, obtain money on interest in order to be able to resort to the longterm production processes. It is obvious that his profits cannot be explained by the superiority of the present sum as opposed to the future sura. Even the “third cause” is thus shown to be invalid.
 
 We have examined Bohm-Bawerk’s principal argument in its various aspects, and all our paths have led to the same result. The argument is based on perfectly scholastic presumptions, which are dragged in by the hair, and which either contradict reality (such as the assumption of evaluations by both the worker and the capitalist) or are contradictory within themselves (such as the “tdiird cause”, which is dependent as it were, on the former two causes, defining the value of consumption commodities by the value of the production commoditi^, and vice versa, etc.). In his effort to trace profit back to the different character of the technique in various production branches (longer of shorter duration of production), Bohm-Bawerk evidently conceals the wish to cloak the general causes of profit, which arise from the class position of the bourgeoisie, and the origin of profit cannot be explained but only obscured by appl}dng a peculiar terminology and a scholastic hair-splitting type of argument.
 
@@ -2901,7 +3162,8 @@ THE THEORY OF PROFIT 14<9
 3. The Subsistence Fund; The Demand for Present Goods
 and the Supply of such Goods; The Origin of Profit.
 
-We must now investigate the question of the nature of the “present goods” whose exchange for future goods (labour) is declared to be the cause of the formation of profit. This question is answered by Bohm-Bawerk in his theory of the “subsistence fund”;
+We must now investigate the question of the nature of the “present goods” whose exchange for future goods (labour) is declared to be the cause of the formation of profit. This question is answered by Bohm-Bawerk in his theory of the
+“subsistence fund”;
 
 “ . . . The supply of subsistence advances [Vorschusse'] in any national economy is represented, with an insignificant exception, by the totality of all the resources existing in it, with the exception of the soil. The function of this totality of resources consists in maintaining the population during the interval obtaining between the application of its [the population’s] original productive forces and the attaining of their fruits mature for consumption, in other words, during the average social period of production; and the social period of production may be extended over any desired epoch, depending on the magnitude of the accumulated totality of resources.” {Positive Theorie, p. 525.)
 
@@ -2909,7 +3171,8 @@ We must now investigate the question of the nature of the “present goods” wh
 
 “The totality of resources in a national economy serves as a subsistence fund or advance fund from which society draws its subsistence during the socially customary production period.” {Ibid., p. 528.)
 
-Regardless of the fact that the entire “totality of resources” of society also includes means of production, i.e., material elements of constant capital, which are not suitable for immediate consumption, Bohm-Bawerk nevertheless counts this “totality of resources” as a part of the subsistence fund, since a constant “maturing” of future possessions into present possessions takes place in society.
+Regardless of the fact that the entire “totality of resources” of society also includes means of production, i.e., material elements of constant capital, which are not suitable for immediate consumption, Bohm-Bawerk nevertheless counts this
+“totality of resources” as a part of the subsistence fund, since a constant “maturing” of future possessions into present possessions takes place in society.
 
 We have still to clarify the position of the parties, i.e., the buyers and sellers, who engage in trade with the various pres-
 
@@ -2919,7 +3182,8 @@ ent and future goods. Eohm-Bawerk points out the following with regard to the su
 
 The volume of the supply of means of subsistence is represented by the entire accumulated stock of resources, with the exception of the soil and those portions of the resources which “are consumed, definitively or by way of an installment, on the one hand, by the impoverishing possessors of resources, and on the other hand, by those possessors of resources who are producing independently.” {Ibid., p. 538.)
 
-“The ‘intensity’ of the supply” is of such nature that “the subjective utility value of present goods for the capitalists is not greater than that of future goods. They would therefore be willing, in an extreme case, to pay, for ten florins to be available at the end of two years, or, what amounts to the same thing, for one week of labour which will net them ten florins in two years, practically the entire sum of ten present florins.”
+“The ‘intensity’ of the supply” is of such nature that
+“the subjective utility value of present goods for the capitalists is not greater than that of future goods. They would therefore be willing, in an extreme case, to pay, for ten florins to be available at the end of two years, or, what amounts to the same thing, for one week of labour which will net them ten florins in two years, practically the entire sum of ten present florins.”
 
 The demand for present goods is made by:
 
@@ -2946,14 +3210,21 @@ of tlie richest nations this limit lies far beyond the present condition of reso
 
 Having presented the final conclusion of the Bohm-Bawerk theory of profit, we shall now proceed to an analysis of it.
 
-In the first place, the artificial and contradictory nature of the “subsistence fund” is glaringly apparent. The “subsistence fund”, which is now made to embrace only present goods, includes — ^with the exception of the soil and the articles of consumption of the capitalist — everything, i.e., it embraces all the means of production. Bohm-Bawerk believes he has a right to make this assumption for the reason that the future goods “mature” into present goods, that the means of production are transformed into articles of consumption. But this assumption is only partially correct, since the means of production are transformed not only into means of consumption, but also into means of production. In the process of social reproduction, not only the articles of consumption, but also the means of production mmt be manufactured. Furthermore, with an expanding reproduction, the share which is charged to the expenditures for labour — devoted to the means of production — ^will constantly increase. It is thus entirely inadmissible to eliminate constant capital from the analysis. At bottom, Bbhm-Bawerk is here repeating the old fallacy of Adam Smith, exposed by Karl Marx in the second volume of Capital; Smith divides the value of commodities into v (available capital) and r (surplus value) and completely ignores c (constant capital). “But so much more,” says Marx, “Adam Smith [or Bbhm-Bawerk. — N.B.'\ should have seen that this excludes the value of the means of production serving within the sphere of production, — ^the means of production which
+In the first place, the artificial and contradictory nature of the “subsistence fund” is glaringly apparent. The “subsistence fund”, which is now made to embrace only present goods, includes — ^with the exception of the soil and the articles of consumption of the capitalist — everything, i.e., it embraces all the means of production. Bohm-Bawerk believes he has a right to make this assumption for the reason that the future goods “mature” into present goods, that the means of production are transformed into articles of consumption. But this assumption is only partially correct, since the means of production are transformed not only into means of consumption, but also into means of production. In the process of social reproduction, not only the articles of consumption, but also the means of production mmt be manufactured. Furthermore, with an expanding reproduction, the share which is charged to the expenditures for labour — devoted to the means of production — ^will constantly increase. It is thus entirely inadmissible to eliminate constant capital from the analysis. At bottom, Bbhm-Bawerk is here repeating the old fallacy of
+Adam Smith, exposed by Karl Marx in the second volume of
+Capital; Smith divides the value of commodities into v (available capital) and r (surplus value) and completely ignores c (constant capital). “But so much more,” says Marx, “Adam
+Smith [or Bbhm-Bawerk. — N.B.'\ should have seen that this excludes the value of the means of production serving within the sphere of production, — ^the means of production which
 
 152 ECONOMIC THEORY OF LEISURE CLASS
 
 produce means of production — a portion of value equal to the value of the constant capital employed in this sphere and excluded from the portions of value forming a revenue, not only by the natural form in which it exists, but also by its function as capital.”
 
-Such a conception of the “subsistence fund” becomes even more ridiculous when we deal with an opposition between present and future goods, for does not Bohm-Bawerk’s task consist in elucidating the exchange relation between present goods on the one hand and future goods (labour) on the other? Pi'esent and future goods must here be revealed as opposite poles; from this point of view the subsistence fund can be nothing else than the total miss 0 } present goods offered on the market. (Bohm-Bawerk himself calls his section dealing with this subject: “The General Market for the Means of Subsistence.”) Under these circumstances, Bdhm-Bawerk quite consistently excludes those articles of consumption — the “present goods” — ^which enter into the consumption of individual capitalists, for these goods do not come upon the market as objects of demand on the part of the workers.
-On the other hand, Bohm-Bawerk includes in this fund the means of production, i.e., obviously future goods, whereupon he contrasts them with labour, which is likewise future goods, in spite of the fact that these two categories of commodities have no relation whatever with each other. Furthermore, Bohm-Bawerk includes, in his classification of demands, persons seeking production credit, i.e., persons interested in means of production rather than articles of consumption (while the worker desires to eat, the capitalist desires to “prolong the production processes”). The entire system thus acquires the appearance of an incredible hodge-podge of heterogeneous elements. On the other hand, persons who seek production credits may be placed on the same level with workers only inasmuch as both categories obtain their commodity equivalent in the form of money. It is only from this point of view that we may say: “The loan market and the labour market are two markets on which . . . the same commodity is supplied and demanded, namely, present goods. . , .
+Such a conception of the “subsistence fund” becomes even more ridiculous when we deal with an opposition between present and future goods, for does not Bohm-Bawerk’s task consist in elucidating the exchange relation between present goods on the one hand and future goods (labour) on the other? Pi'esent and future goods must here be revealed as opposite poles; from this point of view the subsistence fund can be nothing else than the total miss 0 } present goods offered on the market. (Bohm-Bawerk himself calls his section dealing with this subject: “The General Market for the
+Means of Subsistence.”) Under these circumstances, Bdhm-
+Bawerk quite consistently excludes those articles of consumption — the “present goods” — ^which enter into the consumption of individual capitalists, for these goods do not come upon the market as objects of demand on the part of the workers.
+On the other hand, Bohm-Bawerk includes in this fund the means of production, i.e., obviously future goods, whereupon he contrasts them with labour, which is likewise future goods, in spite of the fact that these two categories of commodities have no relation whatever with each other. Furthermore,
+Bohm-Bawerk includes, in his classification of demands, persons seeking production credit, i.e., persons interested in means of production rather than articles of consumption
+(while the worker desires to eat, the capitalist desires to “prolong the production processes”). The entire system thus acquires the appearance of an incredible hodge-podge of heterogeneous elements. On the other hand, persons who seek production credits may be placed on the same level with workers only inasmuch as both categories obtain their commodity equivalent in the form of money. It is only from this point of view that we may say: “The loan market and the labour market are two markets on which . . . the same commodity is supplied and demanded, namely, present goods. . , .
 Wage workers and credit seekers thus constitute two branches
 
 THE THEORY OF PROFIT
@@ -2962,13 +3233,16 @@ THE THEORY OF PROFIT
 
 of one and tiie same demand, mutually supporting their effects and together forming the price resultant.” {Positive Tkeorie, p. 524.) We cannot consider these two categories under the same head, except by fixing our eyes on the money element. As soon as tlie demand for “articles of consumption”, in other words, the “market for means of subsistence”, receives the chief attention, all similarity between the worker and the person seeking production credits at once disappears.
 
-Let us now turn our attention to an analysis of the relation between the demand for present goods and the supply of such goods. We may distinguish two principal attitudes on Bohm-Bawerk’s part in this question. On the one hand, his entire theoretical structure is apparently based on the fact of the purchase of labour, in which profit results from the fact that the workers underestimate the value of future goods; on the other hand, it is the demand for present goods on the part of persons seeking production credits which is made the explanation for profit in the last analysis.
+Let us now turn our attention to an analysis of the relation between the demand for present goods and the supply of such goods. We may distinguish two principal attitudes on Bohm-
+Bawerk’s part in this question. On the one hand, his entire theoretical structure is apparently based on the fact of the purchase of labour, in which profit results from the fact that the workers underestimate the value of future goods; on the other hand, it is the demand for present goods on the part of persons seeking production credits which is made the explanation for profit in the last analysis.
 
-In the former case, the decisive part is played by the competition between the workers; in the latter case by that between capitalists. The second point of view^'^° will not bear criticism if only for the reason that it cannot explain the origin of the profit of the capitalist class. The loan market, the payment of interest on loans — all this is merely a redistribution of values between two groups of the same capitalist class; but even this redistribution cannot explain the origin of surplus value. A society is conceivable in which there will be no loan market at all, yet profit will continue to exist in such a society. There remains only the competition between the workers as a basis for the formation of profit. Bohm-Eawerk, as we have already mentioned, presents the facts in the following way: The capitalists advance the means of subsistence to the workers (purchase of labour), the workers meanwhile estimating their labour as less valuable than the future value of its products; there results the commission (the agio) on present goods. The numerical superiority of the workers also moulds prices in such manner as to cause the commission on present goods to be shaped in the market. It might be inferred from this that it is precisely the socially weak position of the working class
+In the former case, the decisive part is played by the competition between the workers; in the latter case by that between capitalists. The second point of view^'^° will not bear criticism if only for the reason that it cannot explain the origin of the profit of the capitalist class. The loan market, the payment of interest on loans — all this is merely a redistribution of values between two groups of the same capitalist class; but even this redistribution cannot explain the origin of surplus value. A society is conceivable in which there will be no loan market at all, yet profit will continue to exist in such a society. There remains only the competition between the workers as a basis for the formation of profit. Bohm-Eawerk, as we have already mentioned, presents the facts in the following way: The capitalists advance the means of subsistence to the workers
+(purchase of labour), the workers meanwhile estimating their labour as less valuable than the future value of its products; there results the commission (the agio) on present goods. The numerical superiority of the workers also moulds prices in such manner as to cause the commission on present goods to be shaped in the market. It might be inferred from this that it is precisely the socially weak position of the working class
 
 104 ECONOMIC THEORY OF LEISURE CLASS
 
-which constitutes the cause of profit. But since the slightest suggestion of such a thought completely disconcerts Professor Bohm-Bawerk, he is untiring in his efforts — regardless of all the resulting contradictions with the most important forms of his own theory — to assure us again and again that all workers are constantly finding work to do, that the demand for labour is by no means smaller than the supply of labour, and that profit may therefore not be explained by the competition between tire workers. Here is an example of such reasoning:
+which constitutes the cause of profit. But since the slightest suggestion of such a thought completely disconcerts Professor
+Bohm-Bawerk, he is untiring in his efforts — regardless of all the resulting contradictions with the most important forms of his own theory — to assure us again and again that all workers are constantly finding work to do, that the demand for labour is by no means smaller than the supply of labour, and that profit may therefore not be explained by the competition between tire workers. Here is an example of such reasoning:
 “No doubt the circumstances unfavourable to the purchasers may be counterbalanced by an active competition between the sellers. Even though there be few sellers, they have all the greater present goods to fructify. . . . Fortunately these cases are tlie regular rule in life.” {Ibid., p. 575 ; italics mine. — N.B.)
 
 But let us ignore these blunders, important though they are in their consequences for Bohm-Bawerk’s theory. Let us assume for the sake of argument that profit arises from the purchase of future goods (labour) and let us consider the transaction between capitalists and workers both as it actually transpires and also in the form in which Bbhm-Bawerk conceives it. We here encounter a thought which completely overthrows all of Bdhm-Bawerk’s discussion; for his theory is based on the assumption that the capitalist grants an advance to the worker; in fact, all his principal notions are based on the gradual maturing of labour which affords profit only after it has attained its mature state; the difference in value between the costs and the yield results precisely from the fact that the compensating of labour takes place before the beginning af the labour process, i.e., in accordance with the value inherent in labour as a “future goods”. But this assumption is precisely the unproved condition, which contradicts reality. In fact, the very opposite is the case; it is not the capitalist who makes an advance of wages to the worker, but the worker who makes an advance of labour power to the capitalist. The payment of wages is made not before the labour process but after it, which is particularly clear in the case of piece work, where wages are paid for the actual number of completed products. “But the money which the
@@ -2978,18 +3252,22 @@ THE THEORY OF PROFIT 165
 labourer receives from the capitalist is not given to him until after he ha& given the capitalist the use of his labour-power, after it has already been realised in the value of the product of labour. The capitalist holds this value in his hands, before he pays for it. . . . Labour power first supplies, in the form of commodities, the equivalent which is to be paid to the labourer, and then only is it paid to the labourer in money.
 In other words, the labourer himself creates the fund out of which the capitalist pays him.” (Karl Marx; Capital, vol. II, p. 439 .) To be sure, cases also exist in which payment is made in advance; but, in the first place, this phenomenon is not at all typical for modem economic life, and in the second place, it would prove nothing against our assertion. For if profit may even result in cases in which wages for labour are paid after the labour process, it is clear that some other phenomenon than the difference between present and future goods must be responsible for the origin of profit.
 
-The phenomenon in question is the social power of capital, based on the fact that the capitalists as a class have monopolised the means of production, thus compelling the worker to surrender a portion of his product. Social inequality — the existence of antagonistic social formations — this is the fundamental fact of modern economic life; precisely these relations between the classes, in the field of economy, the production relations, constitute the “economic structure” characteristic of capital society; any theory which neglects to analyse these conditions is doomed to impotence in advance. Yet the effort to obscure the antagonism between classes is so great that modem bourgeois science prefers to hatch a thousand empty “explanations”, to accumulate one foolish argument after the other, to create entire “systems”, to resuscitate long forgotten theories, and produce mountains of printed matter — all for the simple purpose of proving to us that “there is nothing in the nature of interest . . . nothing that might be considered unreasonable or unjust as such”.
+The phenomenon in question is the social power of capital, based on the fact that the capitalists as a class have monopolised the means of production, thus compelling the worker to surrender a portion of his product. Social inequality — the existence of antagonistic social formations — this is the fundamental fact of modern economic life; precisely these relations between the classes, in the field of economy, the production relations, constitute the “economic structure” characteristic of capital society; any theory which neglects to analyse these conditions is doomed to impotence in advance. Yet the effort to obscure the antagonism between classes is so great that modem bourgeois science prefers to hatch a thousand empty
+“explanations”, to accumulate one foolish argument after the other, to create entire “systems”, to resuscitate long forgotten theories, and produce mountains of printed matter — all for the simple purpose of proving to us that “there is nothing in the nature of interest . . . nothing that might be considered unreasonable or unjust as such”.
 
-CHAPTER VI Conclusion
+CHAPTER VI
+Conclusion
 
-If we consider Bohm-Bawerk’s “system” as a whole and then seek to determine the specific weight of its various parts, it becomes apparent that his theory of value constitutes the basis for his theory of profits. His theory of value is therefore a mere subterfuge; and this is not true only of Bohm-Bawerk. The theory of “assignment” (imputation) in Friedrich von Wieser serves the latter in deriving the share of capital, of labour, and of the soil, from which he thereupon, by a confusion of conceptions, derives the shares of the capitalists, the workers, and the landed proprietors, as if the latter were “natural” quantities, independent of the condition of the social exploitation of the proletariat. We find the same situation again in John Bates Clark, the most prominent representative of the American School. Everywhere we encounter the same motive: the theory of value is used as a theoretical .starting point in order to justify the modem order of society; in this lies the “social value” of the theory of marginal utility for those classes which have an interest in maintaining this social order. The weaker the logical foundations of this theory, the stronger is one’s psychological attachment to it, since one does not wish to desert the narrow mental sphere defined by the static conception of capitalism. But Marxism is characterised particularly by the broad view constituting the basis of its entire structure, namely, the dynamic point of view which considers capitalism as merely a phase of the social evolution.
+If we consider Bohm-Bawerk’s “system” as a whole and then seek to determine the specific weight of its various parts, it becomes apparent that his theory of value constitutes the basis for his theory of profits. His theory of value is therefore a mere subterfuge; and this is not true only of Bohm-
+Bawerk. The theory of “assignment” (imputation) in Friedrich von Wieser serves the latter in deriving the share of capital, of labour, and of the soil, from which he thereupon, by a confusion of conceptions, derives the shares of the capitalists, the workers, and the landed proprietors, as if the latter were “natural” quantities, independent of the condition of the social exploitation of the proletariat. We find the same situation again in John Bates Clark, the most prominent representative of the American School. Everywhere we encounter the same motive: the theory of value is used as a theoretical .starting point in order to justify the modem order of society; in this lies the “social value” of the theory of marginal utility for those classes which have an interest in maintaining this social order. The weaker the logical foundations of this theory, the stronger is one’s psychological attachment to it, since one does not wish to desert the narrow mental sphere defined by the static conception of capitalism. But Marxism is characterised particularly by the broad view constituting the basis of its entire structure, namely, the dynamic point of view which considers capitalism as merely a phase of the social evolution.
 The Marxian political economy makes use even of the law of value as an epistemological aid in the revelation of the laws of motion of the entire capitalist mechanism. The fact that the category of price, for the explanation of which we need particularly a theory of value, constitutes a general category of the commodities universe, is by no means sufficient to make political economy as such a mere science of “chrematistics”;
 
 CONCLUSION
 
 167
 
-on the contrary, the analysis of the exchange relations leads us far beyond the limits of exchange, if the problem is rightly formulated. From the point of view of Marxism, exchange itself is merely one of the historically temporary forms of tlie distribution, of commodities. But since any form of distribution occupies a definite place in the process of reproduction of the production conditions which this form of distribution involves, it is obvious that only the narrow-minded attitude characteristic of all the trends of bourgeois theoretical thought could limit the discussion to the market relations or to the available “supply of commodities” as a basis for study. The functional role of exchange, as a necessary natural law phenomenon, immanent in any society of producers of commodities, cannot be understood either by those who limit their attention to an analysis of the “richesses vdnales" with which the market deals, or by those whose eyes are fixed on the relation between the consumption object given in advance, the “goods”, and the economic individual. Yet it is perfectly clear how the problem may be correctly formulated.
+on the contrary, the analysis of the exchange relations leads us far beyond the limits of exchange, if the problem is rightly formulated. From the point of view of Marxism, exchange itself is merely one of the historically temporary forms of tlie distribution, of commodities. But since any form of distribution occupies a definite place in the process of reproduction of the production conditions which this form of distribution involves, it is obvious that only the narrow-minded attitude characteristic of all the trends of bourgeois theoretical thought could limit the discussion to the market relations or to the available “supply of commodities” as a basis for study. The functional role of exchange, as a necessary natural law phenomenon, immanent in any society of producers of commodities, cannot be understood either by those who limit their attention to an analysis of the “richesses vdnales" with which the market deals, or by those whose eyes are fixed on the relation between the consumption object given in advance, the
+“goods”, and the economic individual. Yet it is perfectly clear how the problem may be correctly formulated.
 
 “In the operation of all the exchange transactions possible in this [i.e., a commodities-producing. — N.B.] society, there must ultimately emerge an element which, in the case of a communist society, consciously regulated, is consciously determined by the social central organ, namely, what is to be produced and how much, where and by whom. In short, the exchange must give to the producers of commodities the same thing which is given to the members of the socialist society by their authorities, consciously regulating production, determining the order of labour, etc. It is the task of theoretical economy to determine the law of the exchange transactions thus determined. From this law, we must likewise derive the regulation of production in the commodities-producing societies; just as we must derive the undisturbed progress of the socialist economy from the laws, ordinances and regulations of socialist authorities. But this law does not directly and consciously prescribe human conduct in production, but rather operates after the fashion of a natural law, with ‘social inevitability’.” (R. Hilferding: Das Finanzkapital, pp. 2, 3.)
 
@@ -3002,7 +3280,8 @@ The question is how is this equilibrium possible under these conditions? The lab
 
 Again, assuming that there is a connection between the fundamental phenomenon, namely, the evolution of the productive forces, and the objectively realised prices, the problem is to find the characteristic traits of this connection. A careful analysis will show that this connection is quite complicated; the entire third volume of Karl Marx’s Capital is devoted to the treatment of this connection. The theory of value here appears as an objective law expressing the connection between various series of social phenomena. There is nothing more ridiculous, therefore, than the attempt to malre Marx’s theory an “ethical” theory. Marx’s theory knows no other natural law than that of cause and effect, and can admit no other such law. The value theory discloses these causal relations, which express not only the logical sequence of the market, but of the entire mechanism of the system.
 
-The case with distribution is similar. The process of distribution proceeds by means of formulations of value, the “social” relation between the capitalist and the worker is expressed in an “economic” formula, for labour power becomes a commodity. But having once become a commodity, and having been drawn into the cycle of the circulation of commodities, it becomes at once subject, if for no other reason,
+The case with distribution is similar. The process of distribution proceeds by means of formulations of value, the
+“social” relation between the capitalist and the worker is expressed in an “economic” formula, for labour power becomes a commodity. But having once become a commodity, and having been drawn into the cycle of the circulation of commodities, it becomes at once subject, if for no other reason,
 
 CONCLUSION
 
@@ -3018,7 +3297,8 @@ But precisely because Marxism goes beyond the limited outlines of the bourgeois 
 
 160 ECONOMIC THEORY OF LEISURE CLASS
 
-and more difficulties are making themselves felt. Bourgeois economics can at present advance only by keeping' within the outlines of a purely descriptive science. Within these limits, it may and does discharge a socially useful work. To be sure, not everything that is done in this field must be accepted without question, for even the “merest” description has a certain point of view behind it: the choice of material, the emphasis of one factor and insufficient attention paid to another, etc. — all these are determined by the so called “general views” of the authors in question. Yet, with a sufficiently critical attitude, it is possible to obtain from such performances abundant material for making one’s own conclusions. As for the actual theoretical work of the bourgeoisie, the example of Bbhm-Bawerk has revealed it to be a barren desert. But it does not follow that Marxists must entirely ignore this field, for the process of evolution of the proletarian ideology is a process of struggle.
+and more difficulties are making themselves felt. Bourgeois economics can at present advance only by keeping' within the outlines of a purely descriptive science. Within these limits, it may and does discharge a socially useful work. To be sure, not everything that is done in this field must be accepted without question, for even the “merest” description has a certain point of view behind it: the choice of material, the emphasis of one factor and insufficient attention paid to another, etc. — all these are determined by the so called “general views” of the authors in question. Yet, with a sufficiently critical attitude, it is possible to obtain from such performances abundant material for making one’s own conclusions. As for the actual theoretical work of the bourgeoisie, the example of Bbhm-Bawerk has revealed it to be a barren desert. But it does not follow that
+Marxists must entirely ignore this field, for the process of evolution of the proletarian ideology is a process of struggle.
 Just as the proletariat advances on the economic and political field by means of countless struggles against hostile elements, so it must be also on the higher levels of ideology. Ideology does not descend from tire sky, a system perfect in all its parts, but is gradually and painfully built up in a hard and toilsome process of evolution. By means of our criticism of hostile views, we not only ward off the enemy’s attacks, but also sharpen our own weapons; a criticism of the systems of our opponents is equivalent to a clarification of our own system.
 
 We have another reason also for devoting attentive study to bourgeois economics. The ideological struggle, like any other direct practical struggle, must make use of the rule: utilise all the oppositions within the ranks of the enemy, all their disagreements between themselves. The fact is that, in spite of the uniformity of their goal — an apology for capitalism — there still exists a considerable difference of views among bourgeois scholars. While a certain unity has been attained in the field of the value theory on the foundations created by the Austrian School, when it comes to distribution almost every theoretician will set up his own theory and justify himself by a “generally valid” theory of value. But this again proves only how difficult — from a purely logical standpoint — is the
@@ -3037,13 +3317,19 @@ The swift evolution which the former “legal Marxists” were obliged to pass t
 
 In the heat of the race, some have already attained the goal and now look back in pride on those who have not yet reached it; others have nearly attained the goal; still others have been left far behind. It is worth while to pay some attention to the individual participants in this noble emulation.
 
-For instance, there is Sergey Bulgakov, the “former Marxist” and a professor of political economy. Give him a cassock, and you have your full-fledged learned dominie. Also, there is another “former Marxist”, Mr. Berdyayiev, likewise a pious Christian, who reasons with great predilection (for who has not his hobby?) concerning both the “earthly and heavenly Aphrodite”. Somewhat apart from them stands the incomparable Peter Struve, the heavy artillery of the Cadet-Octobrist [Liberal-Conservative — Translator'] erudition. All these honourable gentlemen have broken definitely with their past, which they now include among their “youthful indiscretions”. They are advancing unswervingly, these knights-errant of Russian capitalism. Lagging far behind them, but obviously inspired with the ambition to overtake his colleagues, moves Professor Tugan-Baranovsky, the former Marxist and present counsellor
+For instance, there is Sergey Bulgakov, the “former Marxist” and a professor of political economy. Give him a cassock, and you have your full-fledged learned dominie. Also, there is another “former Marxist”, Mr. Berdyayiev, likewise a pious
+Christian, who reasons with great predilection (for who has not his hobby?) concerning both the “earthly and heavenly
+Aphrodite”. Somewhat apart from them stands the incomparable Peter Struve, the heavy artillery of the Cadet-Octobrist
+[Liberal-Conservative — Translator'] erudition. All these honourable gentlemen have broken definitely with their past, which they now include among their “youthful indiscretions”. They are advancing unswervingly, these knights-errant of Russian capitalism. Lagging far behind them, but obviously inspired with the ambition to overtake his colleagues, moves Professor
+Tugan-Baranovsky, the former Marxist and present counsellor
 
 163
 
 164) ECONOMIC THEORY OF LEISURE CLASS
 
-of the industrial magnates. Tugan -Baranovsky’s Christian mumblings began much later than those of the others. He is still flirting with Marxism, wherefore many naive persons still count him among the almost “reds”. In a word, he is an “apostle of conciliation”. He cannot make up his mind to join the camp of the enemies of the proletariat and accept their theory wholeheartedly; he merely prefers, as he says, to “cleanse Marxism from its unscientific elements”. For this reason, he is more misleading than the others; his theoretical activity is the more harmful. He will not “deny” the labour value theory outright, but seeks to reconcile it with the theory of Eohm-Bawerk, this classical representative of bourgeois aspirations. The reader may judge for himself what are the results of these efforts of Tugan-Baranovsky in the field of the principal problem of political economy, namely, the theory of value.
+of the industrial magnates. Tugan -Baranovsky’s Christian mumblings began much later than those of the others. He is still flirting with Marxism, wherefore many naive persons still count him among the almost “reds”. In a word, he is an
+“apostle of conciliation”. He cannot make up his mind to join the camp of the enemies of the proletariat and accept their theory wholeheartedly; he merely prefers, as he says, to
+“cleanse Marxism from its unscientific elements”. For this reason, he is more misleading than the others; his theoretical activity is the more harmful. He will not “deny” the labour value theory outright, but seeks to reconcile it with the theory of Eohm-Bawerk, this classical representative of bourgeois aspirations. The reader may judge for himself what are the results of these efforts of Tugan-Baranovsky in the field of the principal problem of political economy, namely, the theory of value.
 
 I. Tugan-B or mov sky’s jormula.
 
@@ -3056,7 +3342,8 @@ In another passage: “The theory of marginal utility will have remained the fun
 
 “An eternal achievement of economic science" — these are proud words. Unfortunately this “achievement” looks less brave on closer inspection; but for the present let us postpone our objections and examine Tugan-Baranovsky’s “platform of conciliation”.
 
-According to the doctrine of the adherents of the Austrian School, the value of a possession is determined by its marginal utility. This in turn depends on the volume of possessions of
+According to the doctrine of the adherents of the Austrian
+School, the value of a possession is determined by its marginal utility. This in turn depends on the volume of possessions of
 
 APPENDIX
 
@@ -3079,7 +3366,8 @@ He goes on to say that the two theories cannot be spoken of as diametrically opp
 
 2. Mr, Tugan-Baranovsky’s “Logic”.
 
-The above presentation would lead any sensible person to the following conclusion: since value (the subjective value determined by the marginal utility of goods) is proportional to labour value, and since this value, furthermore, constitutes the basis of price, it follows that labour Value is the true basis for price. As a matter of fact, if labour value and marginal utility are connected by any such firm, definite, relation as direct proportion, it is obvious that these magnitudes must in analysis be mutually replaceable. If we assume with Tugan-Baranovsky that “the determining factor is labour value while marginal utility is the factor to be determined” {Ibid., p. 47),
+The above presentation would lead any sensible person to the following conclusion: since value (the subjective value determined by the marginal utility of goods) is proportional to labour value, and since this value, furthermore, constitutes the basis of price, it follows that labour Value is the true basis for price. As a matter of fact, if labour value and marginal utility are connected by any such firm, definite, relation as direct proportion, it is obvious that these magnitudes must in analysis be mutually replaceable. If we assume with Tugan-
+Baranovsky that “the determining factor is labour value while marginal utility is the factor to be determined” {Ibid., p. 47),
 
 APPENDIX
 
@@ -3087,11 +3375,14 @@ APPENDIX
 
 the above point of view assumes compulsory cogency. The succession of phenomena then becomes: price, marginal utility, labour value. The labour costs are here connected with the subjective value and consequently also with the price. This circumstance even makes Tugan-Baranovsky declare that “the labour value theory . . . from a certain point of view is . . . an economic theory of value par excellence, while the theory of marginal utility is a more universal psychological theory of value, and not a specifically economic theory of value.” [Ibid., p. 50; italics mine. — N.B.]
 
-Labour value, therefore, determines marginal utility, which in turn determines price; in other words, labour value is the ultimate basis of price. So far, so good; but only eight pages further on we encounter the following “criticism” of Karl Marx:
+Labour value, therefore, determines marginal utility, which in turn determines price; in other words, labour value is the ultimate basis of price. So far, so good; but only eight pages further on we encounter the following “criticism” of Karl
+Marx:
 
 “In spite of offering a criticism of labour costs, Marx gives us a theory of absolute labour value. ...”
 
-“In his well-known criticism of the third volume of Capital, Sombart attempts to defend Marx’s labour value theory by interpreting it as a theory of labour costs. By labour value he understands ‘the degree of the social power of production of labour’. If this is the case, why should it be necessary todesignate the expenditure in labour as ‘value’ and thus give rise to the notion that the expenditure of labour is the basis of the price, of the exchange relations between commodities {which is obviously not the case), instead of recognising the independent right to existence of both these categories: value and costs.” {Gnmdzitge der Theorie des wirtschaftlichen Giiterwerts, p. 58.)
+“In his well-known criticism of the third volume of Capital,
+Sombart attempts to defend Marx’s labour value theory by interpreting it as a theory of labour costs. By labour value he understands ‘the degree of the social power of production of labour’. If this is the case, why should it be necessary todesignate the expenditure in labour as ‘value’ and thus give rise to the notion that the expenditure of labour is the basis of the price, of the exchange relations between commodities {which is obviously not the case), instead of recognising the independent right to existence of both these categories: value and costs.” {Gnmdzitge der Theorie des wirtschaftlichen
+Giiterwerts, p. 58.)
 
 Mr. Tugan-Baranovsky asks whether it is proper to interpret labour value as social labour costsl^”^ This is quite right, but everything that Tugan-Baranovsky adds is wrong. He is so enamoured of his own criticism, that he cannot grasp that he is criticising not only Marx, but also himself- We have already seen that Tugan-Baranovsky’s principles result in the inference that labour value is the basis of price. We now suddenly find that this is “obviously not the case”. Which of the statements is true? the former or the latter? It is a most peculiar form of mental clarity which Tugan-Baranovsky here offers us,
 
@@ -3103,7 +3394,8 @@ one might almost term it “cast-iron logic”. But perhaps the reader has doubt
 
 “Marx’s fallacy was . . . that of failing to understand the independent significance of this category [i.e., the category of costs. — N.B.] and of attempting to relate it with the theory of price; for this reason he called labour costs, not costs, but value.”
 
-No doubt; and Tugan-Baranovsky has already forgotten that he himself had connected labour costs with value and price, and that he now finds himself engaged in the process of dissolving this criminal alliance. His logic is indeed astonishing! We shall now permit ourselves a question. If the category of costs is so independent of the question that Tugan-Baranovsky has a right to consider it a mortal sin to drag it into this above-mentioned connection, what is left of the economic importance of these categories? To be sure, he assures us that they are of “very great” importance,' yet we find nothing here but “ethical rhetoric”, which we need not take seriously.
+No doubt; and Tugan-Baranovsky has already forgotten that he himself had connected labour costs with value and price, and that he now finds himself engaged in the process of dissolving this criminal alliance. His logic is indeed astonishing! We shall now permit ourselves a question. If the category of costs is so independent of the question that
+Tugan-Baranovsky has a right to consider it a mortal sin to drag it into this above-mentioned connection, what is left of the economic importance of these categories? To be sure, he assures us that they are of “very great” importance,' yet we find nothing here but “ethical rhetoric”, which we need not take seriously.
 
 We may pass on to Tugan-Baranovsky’s “fundamental fallacy”. In spite of his pronounced ability to construct a system cofisisting of the most contradictory principles, it will here be shown that his “formula” is an even more outrageous achievement.
 
@@ -3117,8 +3409,11 @@ Thus far we have been assuming Tugan-Baranovsky’s formula as to the proportion
 
 “What distinguishes the science of economics from the other social sciences, namely, the construction of a system of causal laws for economic phenomena, is precisely the result of the characteristic peculiarities of their present subject of investigation: the condition of a free exchange commodity. . . . We have every reason to recognize political economy as an original science dealing with the causal interrelations of economic phenomena, closely connected with modem economic life. This science arose and grew up together with this economic life; it will disappear from the scene together with it.” {Grmdziige der Theorie des mrtschaftlichen Giiterwerts, p. 17.)
 
-This is a clear statement to the effect that political economy makes the exchange system the object of its investigation, particularly the capitalist exchange system. And it is from this point of view that we shall proceed to an analysis of Tugan-Baranovsky’s formula. As we have already stated, he assumes that a proportional relation exists between marginal utility and labour value. Let us begin our analysis with the latter half of the formula, namely, with labour value. Tugan-Baranovsky assumes that labour value determines the economic plan. Yet the “economic plan” he has in mind is a category of the individual economy and, moreover, of an economy in kind, producing the most “varied goods” for its own use.
-But a glance at the modem individualistic economy, i.e., the capitalist system, will present no “economic plan” at all in Tugan-Baranovsky’s sense, for the simple reason that factory production has become specialised; there is no room here for a distribution of time over various “branches”. For each in-
+This is a clear statement to the effect that political economy makes the exchange system the object of its investigation, particularly the capitalist exchange system. And it is from this point of view that we shall proceed to an analysis of Tugan-
+Baranovsky’s formula. As we have already stated, he assumes that a proportional relation exists between marginal utility and labour value. Let us begin our analysis with the latter half of the formula, namely, with labour value. Tugan-
+Baranovsky assumes that labour value determines the economic plan. Yet the “economic plan” he has in mind is a category of the individual economy and, moreover, of an economy in kind, producing the most “varied goods” for its own use.
+But a glance at the modem individualistic economy, i.e., the capitalist system, will present no “economic plan” at all in
+Tugan-Baranovsky’s sense, for the simple reason that factory production has become specialised; there is no room here for a distribution of time over various “branches”. For each in-
 
 170 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -3137,16 +3432,21 @@ are two quantities having nothing in common, in principle, since they lie in ent
 We thus find that a correct understanding of the labour value theory will lead precisely to the conclusion that it constitutes a diametrical opposite to the theory of marginal utility. There is still to be considered the connection of the nonsensical notion of labour value as the category of an individualistic economy, with the conception of marginal utility.
 Tugan-Baranovsky succeeds in accomplishing even this, which of course does not improve his theory, which collapses completely as soon as an attempt is made to compare it with the capitalist reality. The result is about the same as with the advocates of the Austrian School, whose doctrines work very well as long as we limit ourselves to the sphere of interests of the economic Robinson Crusoe, and — consciously or unconsciously — keep aloof from capitalist relations. But as soon as we study these relations, which constitute the proper subject of political economy (as Tugan-Baranovsky himself maintains), the theory is revealed as the wretched and empty thing it is.
 
-We shall make one more remark before concluding. Tugan-Baranovsky’s entire theory is concerned with enterprises producing commodities. This is an honourable distinction between him and the pure marginal utilitarians who seem to forget that commodities do not descend from the skies but must be produced. And it is precisely in the case of productive economies that Tugan-Baranovsky sets up his “proportional law”. We shall take another passage from the second section of his book:
+We shall make one more remark before concluding. Tugan-
+Baranovsky’s entire theory is concerned with enterprises producing commodities. This is an honourable distinction between him and the pure marginal utilitarians who seem to forget that commodities do not descend from the skies but must be produced. And it is precisely in the case of productive economies that Tugan-Baranovsky sets up his “proportional law”. We shall take another passage from the second section of his book:
 
-“We must stick to the real economic relations,” he says, “under which price is formed in modern capitalist economy.
+“We must stick to the real economic relations,” he says,
+“under which price is formed in modern capitalist economy.
 We must not assume, as does Bohm-Bawerk, for instance, that the seller of a commodity needs the latter for himself and will even be willing, it the price should be too kw, to keep it for himself.” {Ibid,, pp, 2 12 , 2 13,)
 
 172 ECONOMIC THEORY OF LEISURE CLASS
 
-This is true. Furthermore, it is a great advance over the theoreticians of marginal utility of the purest wate'r. Yet how will Mr. Tugan-Baranovsky’s own theory hold water if his producing establishments should not estimate commodities according to their utility {i.e., their marginal utility)? In order that the above-mentioned proportional relation should be applicable, it is surely necessary that the required quantities should be in existence. We have seen above that the principle does not work as far as labour value is concerned. Now Tugan-Baranovsky himself tells us that an evaluation according to the marginal utility is completely nonsensical, as far as sellers are concerned, under the conditions of capitalism (or even of a simple commodities economy).
+This is true. Furthermore, it is a great advance over the theoreticians of marginal utility of the purest wate'r. Yet how will Mr. Tugan-Baranovsky’s own theory hold water if his producing establishments should not estimate commodities according to their utility {i.e., their marginal utility)? In order that the above-mentioned proportional relation should be applicable, it is surely necessary that the required quantities should be in existence. We have seen above that the principle does not work as far as labour value is concerned. Now
+Tugan-Baranovsky himself tells us that an evaluation according to the marginal utility is completely nonsensical, as far as sellers are concerned, under the conditions of capitalism (or even of a simple commodities economy).
 
-We have investigated Tugan-Baranovsky’s theory without dwelling on one of its ingredients, the theory of marginal utility. And our theoretician has failed to substantiate that portion of his theory also. This is a noteworthy fact. In their quest for new weapons, the Russian bourgeois philosophers are very “critically” disposed toward Karl Marx only; but when dealing with the capitalist scientific ideology of Western Europe, they are inspired with an almost religious awe. It is this fact which again reveals the true nature of the “new ideas in political economy” so zealously preached by Messrs. Tugan-Baranovsky, Bulgakov, Struve, e Mti qmnti.
+We have investigated Tugan-Baranovsky’s theory without dwelling on one of its ingredients, the theory of marginal utility. And our theoretician has failed to substantiate that portion of his theory also. This is a noteworthy fact. In their quest for new weapons, the Russian bourgeois philosophers are very “critically” disposed toward Karl Marx only; but when dealing with the capitalist scientific ideology of
+Western Europe, they are inspired with an almost religious awe. It is this fact which again reveals the true nature of the “new ideas in political economy” so zealously preached by
+Messrs. Tugan-Baranovsky, Bulgakov, Struve, e Mti qmnti.
 
 NOTES
 
@@ -3178,7 +3478,8 @@ setz, in Zeitschrijt fiir die gesamte Sozialwissenschajt, edited by Arthur Schaf
 
 p. 442).
 
-6 . Schmoller emphasises three “fundamental thoughts” of the Historical School: “i. Recognition of the principle of evolution. . . .
+6 . Schmoller emphasises three “fundamental thoughts” of the
+Historical School: “i. Recognition of the principle of evolution. . . .
 2. A psychological-moral view. , . . 3. A critical attitude toward an
 individualistic interpretation of nature, as well as toward socialism.”
 (Oj5. cfA, p. 123.)
@@ -3211,14 +3512,16 @@ mercantilists illustrates with particular force the connection between theory an
 
 14. The outline given above may be considered merely as an
 outline, merely as a diagram presenting the types in bold relief and ignoring all subsidiary factors. T. R. Kaulla, who, in his book.
-Die geschichtliche Etitwichlung der modernen Werttheorien (Tubingen, 1906) attempts to present among other things an analysis of the Austrian School, has completely failed to grasp the significance of the phenomenon pointed out above.
+Die geschichtliche Etitwichlung der modernen Werttheorien
+(Tubingen, 1906) attempts to present among other things an analysis of the Austrian School, has completely failed to grasp the significance of the phenomenon pointed out above.
 
 15. We are applying the terminology of Rudolf Hilferding {cj.,
 Hilferding’s Finanzkapital, particularly pp. 282-284).
 
 16. The reader should consult the analysis of the American econo-
 mists, from the point of view of the Austrian School, in Schumpeter:
-“Die neuere Wirtschaftstheorie in den Vereinigten Staaten”, in Jahrbuch fiir Geseizgebung, Verwaltung und V olkswirtschajt im
+“Die neuere Wirtschaftstheorie in den Vereinigten Staaten”, in
+Jahrbuch fiir Geseizgebung, Verwaltung und V olkswirtschajt im
 
 178 ECONOMIC THEORY OF LEISURE CLASS
 
@@ -3238,7 +3541,9 @@ oj Political Economy, London and New York); Karl Menger;
 Grundsdtze der V olksvfirtschajtslehre, in Vienna, in 1871; while that of Walras: Principe d’une theorie mathematique de Vicltange, appeared in the Journal des Economistes in 1874. On the matter of priority, consult the correspondence between Walras and Jevons:
 Correspondence entre M. Jevons et M. Walras, which the latter quotes in his Thiorie mathimatique de la richesse sociale (Lausanne, 1883, pp. 26-30).
 
-a I. In his preface to the first volume of Capital, Karl Marx designates his method as the deductive method of the Classical School. It would be absurd, furthermore, to assume, as is done by the representatives of the Historical School, that every abstract law is entirely out of all relation with concrete reality. “An exact scientific law”, says Emil Sax, one of the representatives of the Austrian School, “is an inductive conclusion of the highest and most general type; as such, and not as an a priori axiom, it becomes the point of departure for deduction.” (Conrad's Jdkrhucher jiir Naiionalokonomie und StatUtik, 1894, third series, vol. VIII, p. n6,) A precise analysis of this question is given by Alfred Ammon in his Objekt und Grundbegriffe der theoretiscken Natiotudokonome, Vienna and Leipjag, iqn-
+a I. In his preface to the first volume of Capital, Karl Marx designates his method as the deductive method of the Classical
+School. It would be absurd, furthermore, to assume, as is done by the representatives of the Historical School, that every abstract law is entirely out of all relation with concrete reality. “An exact scientific law”, says Emil Sax, one of the representatives of the Austrian School, “is an inductive conclusion of the highest and most general type; as such, and not as an a priori axiom, it becomes the point of departure for deduction.” (Conrad's Jdkrhucher jiir Naiionalokonomie und StatUtik, 1894, third series, vol. VIII, p. n6,) A precise analysis of this question is given by Alfred Ammon in his Objekt und Grundbegriffe der theoretiscken Natiotudokonome,
+Vienna and Leipjag, iqn-
 
 22. Cf., for instance, Karl Meaiger: Untersuokmgen Mber die
 Methoden. der Soziaiwissenschaften und der pcddiiscken OJumonue insbesondere (1SS3, p. 259), where fairly correct definitions are presented for a true theoretioal point of departure. The theory of marginal utility reached its highest culmination of self-criticism in Robert Liefmaiui; Tiber Objekt, Wesen und Aujgabe der Wirtschajtswissemchaft, Conrad’s Jahrbikher, vol. XIII, p. 106.
@@ -3249,7 +3554,8 @@ NOTES
 
 179
 
-von Karl Marx”, in Braun’s Archiv jur soziale Gesetzgebung und Statistik, vnl. VII, pp. 591, 592. Cf. also Robert Liefmann, op cit,, p. 5; “The principal methodological problem in the future appears to me to be the contrast between individualistic and social modes of regarding questions, or, in other words, between the profit and the general economic point of view.” We recommend Liefmann’s work to the reader as that in which the individualistic method is most consistently and clearly carried out.
+von Karl Marx”, in Braun’s Archiv jur soziale Gesetzgebung und
+Statistik, vnl. VII, pp. 591, 592. Cf. also Robert Liefmann, op cit,, p. 5; “The principal methodological problem in the future appears to me to be the contrast between individualistic and social modes of regarding questions, or, in other words, between the profit and the general economic point of view.” We recommend Liefmann’s work to the reader as that in which the individualistic method is most consistently and clearly carried out.
 
 24. Cj. for example, Adam Smith; An Inquiry into the Nature
 and Causes of the Wealth of Nations, London, 1895, vol. I, p. 129:
@@ -3325,7 +3631,9 @@ of study scholastic (see the notes on pp. XXV and XXXII of the Russian edition) 
 utility, assumes that the “phenomena of industrial life in all their compass may be explained by the deductive method alone, beginning with a few elementary laws of nature.” {The Object and the Method of Political Economy, quoted from the Russian translation edited by Manuilov, Moscow, 1899, p. 70.)
 
 39. See Tugan-Baranovsky: Grundlagen der N ationalokonomie.
-It must be noted in this connection, however, that while the Physiocrats really had a correct understanding of capitalism, of which they were quite unconscious, Tugan-Baranovsky makes every effort to understand it but sets up only the most meaningless formulas. (C/., N. Bukharin: “Eine Okonomie ohne Wert”, Die Neue Zeit, 1914, pp. 22, 23.)
+It must be noted in this connection, however, that while the
+Physiocrats really had a correct understanding of capitalism, of which they were quite unconscious, Tugan-Baranovsky makes every effort to understand it but sets up only the most meaningless formulas. (C/., N. Bukharin: “Eine Okonomie ohne Wert”, Die
+Neue Zeit, 1914, pp. 22, 23.)
 
 40. The quotation is taken from a review by Kaufmann, cited
 by Marx in the preface to the second edition of Capital (vol. I, pp. 22, 23).
@@ -3358,8 +3666,10 @@ conceptions which do not go to make up any real stage in the history to producti
 I, pp. 54, 55, Peter Struve, who served his apprenticeship in the Marxian school, likewise advocates this extremely superficial point of view: “Pure economic activity,” he writes, “also recognises such categories, as production costs, capital, profits, rents” {op. cit., p. 17); by pure economic activity he means “the economic relation of the economic man to the external world” {op. cit.). A more delicate variant of the same thought may be traced back to Karl Rodbertus, who distinguishes between the logical and the historical conception of capital. In reality this terminology serves as a cloak for the apologetic tones of the bourgeois economists, for in its essence it is completely superfluous, since there exists a term for the “logical categories”, for instance, means of production. Further details under this head will be found below, in the analysis of the theory of profits.
 
 48. “In the first stone which he (the savage) flings at the wild
-animal he pursues, in the stick that he seizes to strike down the fruit which hangs beyond his reach, we see the appropriation of one article for the purpose of aiding in the acquisition of another, and thus discover the origin of capital.” (Sir Robert Richard Torrens: An Essay on the Production of Wealth, pp. 70, 71; cf.
-Karl Marx: Capital, vol. I, p. 205, footnote.) The Bohm-Bawerk definition of capital as a “collective concept of intermediate products” therefore coincides perfectly with the view of Torrens, which Marx ridiculed in the first volume of Capital. {Cf. Bohm-Bawerk:
+animal he pursues, in the stick that he seizes to strike down the fruit which hangs beyond his reach, we see the appropriation of one article for the purpose of aiding in the acquisition of another, and thus discover the origin of capital.” (Sir Robert Richard
+Torrens: An Essay on the Production of Wealth, pp. 70, 71; cf.
+Karl Marx: Capital, vol. I, p. 205, footnote.) The Bohm-Bawerk definition of capital as a “collective concept of intermediate products” therefore coincides perfectly with the view of Torrens, which
+Marx ridiculed in the first volume of Capital. {Cf. Bohm-Bawerk:
 Kapital und Kapitalzins, voL II, part I, p. 587.)
 
 49. Marx’s critics often ignore this point; see for example,
@@ -3384,7 +3694,8 @@ p. 5: “The so called social method of observation . . . which was applied . . 
 
 54. Stolzmann considers it necessary to regard social phenomena
 as social-ethical phenomena. In this connection, he confuses ethics considered as a totality of standards serving as a point of view for a study of the economic reality, with ethics as a fact closely related with the fact of the economic phenomena. To speak of political economy as an ethical science in the former case would mean nothing more nor less than changing this science into precepts; if we should follow Stolzmann 's example in the second case, we might speak with equal right of political economy as a philological science, and the “sufficient reason” for this assumption would be that the phenomena of language likewise bear a relation to the economic life.
-How great is at times the insipidity of the “ethics” of these “critics” may be shown by the following passage; “Wages constitutes a moral quantity” {Der Lohn bedeutet eine moralische Grdsse> p. igS; italics mine. — N.B.). Wages are not determined by custom and law only, “but also by the voice of conscience and an inner compulsion, i.e., by the peculiar imperative of the heart.” (Sotidem rnich durch die Stimme des Gewissens und den Zwang von innen, d.h., durejt dew eigenen Imperativ des Herzens, p, 198.) Similar sweet sentimentality may be encountered in other passages also (c,/. pp. 199, 201, etc.). The “practical understanding” of Mr. Stolzmann induces him to protect men from the embraces of socialism (see p. 17). With this goal in view, he is not indisposed even to resort to demagogy: “Of course,” is Stolzmann’s utterance against the Marxists, “it is by far simpler and less responsible to content oneself with a discrediting of the existing order and, by offering to the starving stones instead of bread, to console them with the prospect of the impending upheaval. . . . Yet the worker will not enjoy waiting so long,” etc. This sad stuff has evidently also been inspired in Privy-Councillor Stolzmann by the “imperative of the heart". Wherever Stolzmann is interesting, it is because of his imderstanding of the Marxian theory and method; but his much inflated ethics can entice only such persons as Bulgakov, Frank, and Tugan-Baranovsky,
+How great is at times the insipidity of the “ethics” of these “critics” may be shown by the following passage; “Wages constitutes a moral quantity” {Der Lohn bedeutet eine moralische Grdsse> p. igS; italics mine. — N.B.). Wages are not determined by custom and law only, “but also by the voice of conscience and an inner compulsion, i.e., by the peculiar imperative of the heart.” (Sotidem rnich durch die Stimme des Gewissens und den Zwang von innen, d.h., durejt dew eigenen Imperativ des Herzens, p, 198.) Similar sweet sentimentality may be encountered in other passages also (c,/. pp. 199, 201, etc.). The “practical understanding” of Mr. Stolzmann induces him to protect men from the embraces of socialism
+(see p. 17). With this goal in view, he is not indisposed even to resort to demagogy: “Of course,” is Stolzmann’s utterance against the Marxists, “it is by far simpler and less responsible to content oneself with a discrediting of the existing order and, by offering to the starving stones instead of bread, to console them with the prospect of the impending upheaval. . . . Yet the worker will not enjoy waiting so long,” etc. This sad stuff has evidently also been inspired in Privy-Councillor Stolzmann by the “imperative of the heart". Wherever Stolzmann is interesting, it is because of his imderstanding of the Marxian theory and method; but his much inflated ethics can entice only such persons as Bulgakov, Frank, and Tugan-Baranovsky,
 
 SS- Jevons also says: “Political economy must be founded upon
 
@@ -3396,7 +3707,8 @@ a full and accurate investigation of the conditions of utility: and, to understa
 
 56. Kautsky is right in his observation that the Austrian School
 even improves on the Robinsonades of the eighteenth century in having Robinson not construct his articles of consumption by his own labour, but receive them as a gift from heaven. (Louis B.
-Boudin, The Theoretical System of Karl Marx, Karl Kautsky’s preface to the German edition; Das Theoretiseke System van Karl Marx, p. X.) The well known exchange equations of Lfion Walras are completely in agreement with the Austrian standpoint (Leon Walras; Principes d’une th&orie math&matique de I’&change, p. 9):
+Boudin, The Theoretical System of Karl Marx, Karl Kautsky’s preface to the German edition; Das Theoretiseke System van Karl Marx, p. X.) The well known exchange equations of Lfion Walras are completely in agreement with the Austrian standpoint (Leon
+Walras; Principes d’une th&orie math&matique de I’&change, p. 9):
 “Given the quantities of merchandise, to formulate the system of equations of which the prices of the merchandise are the roots,” such is his formulation of his task. The reader will note that here again there is no thought of produetbn.
 
 57. “Production thus produces consumption: first, by fumidiing
@@ -3422,7 +3734,9 @@ sidered an “authority” in the field of the theory of crises.
 tem is founded entirely on purchase and sale ... the question of value is fundamental. Almost every speculation reflecting the economical interests of a society thus constituted implies some theory of value: the smallest error on that subject infects with corresponding error all our other conclusions.” (John Stuart Mill: Principles of Political Economy, one-volume edition, London, 1923, p. 436.)
 To be sure, voices have recently been heard, inspired by Mr. Peter Struve, to the effect that the problem of value has no relation with the problem of distribution, while David Ricardo, for instance, considers the problem of value as the fundamental problem of political economy. (David Ricardo: Political Economy.)
 
-The same position is taken by Tugan-Baranovsky, even though the latter’s “theory of distribution” is in every way the most serious argument against this “iimovation.” Struve imparts a clearer logical form to the question, which makes the formulation of a theory of distribution an impossibility. The same remark applies also to Shaposhnikov (see his Theory of Production and Distribution, Moscow, 1912, p. II, in Russian).
+The same position is taken by Tugan-Baranovsky, even though the latter’s “theory of distribution” is in every way the most serious argument against this “iimovation.” Struve imparts a clearer logical form to the question, which makes the formulation of a theory of distribution an impossibility. The same remark applies also to
+Shaposhnikov (see his Theory of Production and Distribution,
+Moscow, 1912, p. II, in Russian).
 
 63. The only exception is Peter Struve’s theory of value, which
 explains value as due to an average price determined by statistical method. Yet this in reality is equivalent to the annihilation of all theory. Bulgakov, in his Philosophy of Economy (in Russian) reproaches Marx for having transferred the problem of labour and its function “from the exalted position of a principle to the mercantile practice of the market” (p. 106) ; Bulgakov considers this to be a point of view informed only with a specious principle: the
@@ -3455,10 +3769,12 @@ Dietzel: Theoretische Sozialbkonomik, pp. 213, 214. It is considered fashionable
 Karl Marx, value is one of the “forms of thought expressing with social validity the conditions and relations of a definite, historically determined mode of production, viz., the production of commodities.” {Capital, vol. I, p. 87.) But “objectively” here does not mean “physically”. It would be just as reasonable to regard language as a physical thing. Cf. Capital, vol. I, p. 85, also R. Stolzmann; Der Zweck in der Volkswirtsckaftslehre, 1909, p. 58.
 
 69. Many eclecticists found in this statement a pretext for as-
-suming that the theory of the classical economists as well as that of Karl Marx were not in “contradiction” with the Austrian School, but merely “complemented” the latter. For example, cf. Heinrich Dietzel: Thcoretische Sozialokonomik, Leipzig, 1895, p. 23. These persons do not even understand that there is not a single thought to be found in Karl Marx that has any analogy whatever with the subjective concept of value of the Austrian School. On this point, consult the excellent pamphlet of R. Hilferding: Bohm-Bawerks Marx-Kritik, Vienna, 1904, pp. 52, 53, et seq. Particularly amusing in this connection is Tugan-Baranovsky, who, in his Foundations of Political Economy (in Russian) finds it possible to apply a law of proportionality between labour value* — which after all has no significance except in relation to the entire society, and which cannot possibly be applied to an isolated science — and the marginal utility, which is “suited”, on the contrary, only to the evaluations of the individual and lacks all meaning with regard to “political science”, even from the point of view of Bohm-Bawerk.
+suming that the theory of the classical economists as well as that of Karl Marx were not in “contradiction” with the Austrian School, but merely “complemented” the latter. For example, cf. Heinrich Dietzel: Thcoretische Sozialokonomik, Leipzig, 1895, p. 23. These persons do not even understand that there is not a single thought to be found in Karl Marx that has any analogy whatever with the subjective concept of value of the Austrian School. On this point, consult the excellent pamphlet of R. Hilferding: Bohm-Bawerks
+Marx-Kritik, Vienna, 1904, pp. 52, 53, et seq. Particularly amusing in this connection is Tugan-Baranovsky, who, in his Foundations of Political Economy (in Russian) finds it possible to apply a law of proportionality between labour value* — which after all has no significance except in relation to the entire society, and which cannot possibly be applied to an isolated science — and the marginal utility, which is “suited”, on the contrary, only to the evaluations of the individual and lacks all meaning with regard to “political science”, even from the point of view of Bohm-Bawerk.
 
 70. Bohm-Bawerk: Grutidzuge, etc., p. 9. This is particularly
-important for the Austrians. “Its [f.e., the marginal utility theory’s. — N .B.] cornerstone is the distinction between usefulness in general and the very specific concrete utility which depends in a given economic situation, on the control exercised over the goods to be evaluated. Bohm-Bawerk: “Der letzte Masstab des GUterwertes”, Zdtsckrift fiir Volkswirtschaft, SozialpoUtik und Verwaltung, vol.
+important for the Austrians. “Its [f.e., the marginal utility theory’s. — N .B.] cornerstone is the distinction between usefulness in general and the very specific concrete utility which depends in a given economic situation, on the control exercised over the goods to be evaluated. Bohm-Bawerk: “Der letzte Masstab des GUterwertes”,
+Zdtsckrift fiir Volkswirtschaft, SozialpoUtik und Verwaltung, vol.
 Ill, p. 187.
 
 71. Bohm-Bawerk: Ibid., p. 13. “All goods have usefulness, but
@@ -3489,8 +3805,10 @@ Yet even this formulation is wrong, for the evaluation by the purchasers is not 
 terized by a total abstraction from use-value.” (Karl Marx: Capital, vol. I, p. 44.)
 
 74. Karl Marx: Capital, vol. I, p. 177. Ferdinand Lassalle also
-brilliantly ridiculed this theory: “Herr Borsig,” says Lasalle, “first proceeds 'to produce machines for his family usa; the surplus machines he then proceeds to sell. The establishments that sell widow’s weeds are in the first place operating judiciously in anticipation of deaths in their own families, and then, since the latter are too infrequent, have a large surplus of mourning styles to exchange with other persons. Herr Wolff, the proprietor of the great telegraph agency in our country (Germany) first has telegrams forwarded to him for his own instruction and amusement; whatever remains after he has sufficiently sated himself in this occupation, he proceeds to exchange with the wolves of the stock exchange and the editorial offices of newspapers, who compensate him with their surplus news items and shares of stock.” (Ferdinand Lassalle: Reden und Schriften, published by Vorwarts, Berlin, 1893, vol. Ill, p. 73.)
-In the precursors of tlie Mathematicians (Leon Walras), the exchange of surpluses is also taken as the point of departure. (“Principes d’une theorie mathematique de I’echange”, Journal des Econoynistes, 1874.)
+brilliantly ridiculed this theory: “Herr Borsig,” says Lasalle, “first proceeds 'to produce machines for his family usa; the surplus machines he then proceeds to sell. The establishments that sell widow’s weeds are in the first place operating judiciously in anticipation of deaths in their own families, and then, since the latter are too infrequent, have a large surplus of mourning styles to exchange with other persons. Herr Wolff, the proprietor of the great telegraph agency in our country (Germany) first has telegrams forwarded to him for his own instruction and amusement; whatever remains after he has sufficiently sated himself in this occupation, he proceeds to exchange with the wolves of the stock exchange and the editorial offices of newspapers, who compensate him with their surplus news items and shares of stock.” (Ferdinand Lassalle: Reden und
+Schriften, published by Vorwarts, Berlin, 1893, vol. Ill, p. 73.)
+In the precursors of tlie Mathematicians (Leon Walras), the exchange of surpluses is also taken as the point of departure. (“Principes d’une theorie mathematique de I’echange”, Journal des
+Econoynistes, 1874.)
 
 75. In his Kapital und Kapitalzins, Bohm-Bawerk says that the
 whole Marxian argumentation on this point is “fallacious”. He considers that Marx has confused an “independence of a circumstance in general, with an independence oj the specific modalities in which this circumstance is manifested” (first edition, 1894, p. 43 S). Hilferding appropriately answers as follows: “If I make an abstraction of the specific modality in which the use-value may appear, in other words, of the use-value in its concreteness, I have, as far as 1 am concerned, made an abstraction of use-value altogether. ... It will be of no avail to declare that use-value consists in the capacity of this commodity to be exchanged against other commodities. For this would mean that the magnitude of the ‘use-value’ was now given by the magnitude of the exchange-
@@ -3641,8 +3959,11 @@ of marginal utility.— N . 5 .], says Tugan-Baranbvsky, “are in most cases so
 
 19C ECONOMIC THEORY OF LEISURE CLASS
 
-objection raised against this theory, namely, to the effect that the magnitude of satisfaction we obtain from economic goods --permits of no quantitative comparison, was already refuted by Immanuel Kant.” (M. J. Tugan-Baranovsky; Foundations oj Political Economy, second edition, St. Petersburg, 1911, p. 56, in Russian.)
-But we by no means consider this objection as one of the “chief objections”, on the contrary it may be considered as one of the least important. It is quite noteworthy, however, that Tugan-Baranovsky entirely ignores the other objections, for instance, those raised by R. Stolzmann, both of whose works must be accessible to Tugan-Baranovsky.
+objection raised against this theory, namely, to the effect that the magnitude of satisfaction we obtain from economic goods --permits of no quantitative comparison, was already refuted by Immanuel
+Kant.” (M. J. Tugan-Baranovsky; Foundations oj Political
+Economy, second edition, St. Petersburg, 1911, p. 56, in Russian.)
+But we by no means consider this objection as one of the “chief objections”, on the contrary it may be considered as one of the least important. It is quite noteworthy, however, that Tugan-
+Baranovsky entirely ignores the other objections, for instance, those raised by R. Stolzmann, both of whose works must be accessible to Tugan-Baranovsky.
 
 8g. “In order to carry out the investigation of the problem of value to its conclusion, it is necessary to attain clarity on . , . how it comes about that certain articles of utility are produced in small quantities while others are produced in large quantities.” (Tugan-Baranovsky, ap. cit., p. 46.) Yet the reader would seek in vain for an answer to this question from the theoreticians of marginal utility.
 
@@ -3655,7 +3976,8 @@ Cj. also R. Stolzmann: Der Zweck in der Volkswirtschaft, p. 701;
 “that men in their economic activity seek to overcome quantitative defects in nature’s gifts by exceptional exertions, thanks to which man’s degree of dependence on the material world becomes more elastic and is being expanded more and more” (Zheleznov: Foundations of Political Economy, Moscow, 1912, p. 380, in Russian.)
 
 92. “Its relative scarcity makes it [the commodity. — ^Y.R.] sub-
-jectively an object of evaluation, while objectively — from the point of view of society — ^its scarcity is a function of the expenditure of labour and finds its objective measure in the magnitude of this expenditure” (Rudolf Hilferding: Bohm-Bawerk' s Marx-kritik, P- 13)-
+jectively an object of evaluation, while objectively — from the point of view of society — ^its scarcity is a function of the expenditure of labour and finds its objective measure in the magnitude of this expenditure” (Rudolf Hilferding: Bohm-Bawerk' s Marx-kritik,
+P- 13)-
 
 NOTES
 
@@ -3669,7 +3991,8 @@ Thomas Nixon Carver by no means contents himself with viewing meteors that have 
 Bawerk previously maintained (in his effort to free himself from tire contradictions of the theory of substitution utility) that price could not constitute a controlling principle, since the price paid by the specific individual has already been shaped with the active participation of this individual in the market; but he seems to have forgotten all this now.
 
 95. With regard to the “direct” and “indirect” satisfaction of
-wants, it should be noted that Bohm-Bawerk here deviates from Karl Monger’s terminology: “The value in the former [Le., in an economy in kind. — N.B.\ and the value in the second case [subjective evaluation of exchange value. — N.B.] arc ... merely two different forms of the same phenomenon of economic life. But what bestows its specific character on the phenomenon of value in each of the two cases is the circumstance that the goods attain the significance which we call their goods value in the eyes of the economic man who has control of them, in the former case by reason of their direct use, and in the second case by reason of their indirect use.
+wants, it should be noted that Bohm-Bawerk here deviates from
+Karl Monger’s terminology: “The value in the former [Le., in an economy in kind. — N.B.\ and the value in the second case [subjective evaluation of exchange value. — N.B.] arc ... merely two different forms of the same phenomenon of economic life. But what bestows its specific character on the phenomenon of value in each of the two cases is the circumstance that the goods attain the significance which we call their goods value in the eyes of the economic man who has control of them, in the former case by reason of their direct use, and in the second case by reason of their indirect use.
 We therefore call the value in the former case use-value, but in the latter case exchange value” (Karl Monger: Grundsatze der Volks-■mirtschaftslehre, Vienna, 1871, pp. 53, 54).
 
 96. “Rightly viewed,” says Wilhelm Scharling, “the subjective
@@ -3699,14 +4022,16 @@ NOTES
 
 199
 
-terials, what is the yield of this parcel of land or that. If he were iRnorant of these facts, if he could only make general and inclusive comparisons of investment and yield of production, he would be left entirely without information if ever the outcome should be found wanting as compared with the outlay” (Friedrich von VVieser, Dcy naturlicha Wert, pp, 70, 71).
+terials, what is the yield of this parcel of land or that. If he were iRnorant of these facts, if he could only make general and inclusive comparisons of investment and yield of production, he would be left entirely without information if ever the outcome should be found wanting as compared with the outlay” (Friedrich von
+VVieser, Dcy naturlicha Wert, pp, 70, 71).
 
 103. With the modification that this is true only insofar as
 we are concerned with the individual psychology of the producer of commodities. The question becomes quite different as soon as we assume a social point of view. Then the entire “economic assignment” (imputation) must refer to social labour alone. These two points of view are sharply distinguished by Karl Marx (c/. for instance, the calculation of profit on the entire invested capital, not only on its variable section). It appears to us that J. H. (Parvus) neglects this fact in his acute criticism of Bohm-Bawerk’s theory of interest. See Parvus: “Okonomische Taschenspielerei”, Die Neue Zeit, vol. X.
 
 104. “Yet there is nothing in the economics of traffic which could
 correspond to such a social marginal utility.” Josef Schumpeter:
-“Bemerkungen fiber das Zurechnungs-problem,” Zeitsckrift fur Volhswirtschajt, Sosialpolilik und Verwaltmg, vol. XVIII, p. 102.
+“Bemerkungen fiber das Zurechnungs-problem,” Zeitsckrift fur
+Volhswirtschajt, Sosialpolilik und Verwaltmg, vol. XVIII, p. 102.
 
 105. The differences of opinion between Friedrich von Wieser
 and Eugen von Bdhm-Bawerk as to this question of imputation are baaed for the most part on their differing attitudes on the question of the totality -value of goods, of which we have already spoken.
@@ -3762,7 +4087,8 @@ means the relation between the goods to be acquired and the goods in one’s own
 
 to give an idea of the confused and stilted language employed at times by Bdhm-Bawerk, we are here appending an English translation of the above quotation; “Generally speaking, therefore, that applicant for exchange will be most capable of effecting the exchange who estimates his own goods, as compared with the goods in another’s possession to be obtained in the exchange, at the lowest value, or, what amounts to the same thing, who estimates the other man’s goods, as compared with the goods to be given in exchange, at the highest value.”
 
-1 17. Peter Struve makes the difficulty of the task an excuse for not attempting it. See his article “A Contribution to the Criticism of the Fundamental Concepts ... of Political Economy” in the Russian periodical Zkizn; see also N. Shaposhnikov, op. cit., Preface.
+1 17. Peter Struve makes the difficulty of the task an excuse for not attempting it. See his article “A Contribution to the Criticism of the Fundamental Concepts ... of Political Economy” in the
+Russian periodical Zkizn; see also N. Shaposhnikov, op. cit., Preface.
 A similar scientific scepticism with regard to the theory of distribution may also be found in Eduard Bernstein: “The distribution of social property has at all times been a question of might and organization”; [is it possible?] or: “the problem of wages is a sociological problem which can never be explained by economics alone”;
 Eduard Bernstein: Theorie und Geschichte des Sozialhmus, 4th edition, pp. 75, 76; cited by Lewin, op. cit., p. 92.
 
@@ -3784,7 +4110,8 @@ confusion thougli iL is of no importance in our present discussion.
 
 122. Bdhm-Bawerk: Positive Theorie, p. 82. A similar formula-
 tion of the question is also to be found in the Americans; cf., J. B.
-Clark: The Distribution of Wealth, New York, 1908; also Thomas Nixon Carver, op. cit. It seems the Americans have reached a different solution of the question of profit.
+Clark: The Distribution of Wealth, New York, 1908; also Thomas
+Nixon Carver, op. cit. It seems the Americans have reached a different solution of the question of profit.
 
 123. In order to avoid misunderstanding, let us explain: Though
 we are here speaking of value in a socialist society, we must understand a specific category by this word, which is different from the concept of value in the commodities economy. In both cases, labour is the determining factor. But while in the socialist society the estimation of labour constitutes a conscious social process, it constitutes in present-day society an elemental basic law of prices, in which the genuine element of (labour) valuation is lacking.
@@ -3797,7 +4124,9 @@ guish between “purely economic” and “historic-legal” conceptions of capi
 
 204) ECONOMIC THEORY OF LEISURE CLASS
 
-different types oj economic structure. Bohm-Bawerk can see in the Marxian point of view only the fact that Maix regards capital as “exploitation capital” (see p. 90).
+different types oj economic structure. Bohm-Bawerk can see in the
+Marxian point of view only the fact that Maix regards capital as
+“exploitation capital” (see p. 90).
 
 126. “Merely for the reason that the workers cannot afford to
 wait until the roundabout course begun by them, in the winning of raw materials and the manufacture of implements, has achieved its final fruition, they become dependent economically on those who possess the above-mentioned intermediate products in the finished state, in other words, on the ‘capitalists’ ” {Ibid., p. 150).
@@ -3837,7 +4166,8 @@ in the purchase of means of production to expenditures for the acquisition and t
 ’ 135. “Then the present goods will also be reserved for the latter [the future goods. — N.B.\ and will derive its value from it, it then happens to be equal in value to a future goods that might serve the same use” {Positive Tkeorie, p. 442).
 
 136. “The future goods which can derive its own [value. — N.B.]
-only from ... a future (the italics are the author’s own) use” (Bbhm-Bawerk: Positive Theorie, p. 442).
+only from ... a future (the italics are the author’s own) use”
+(Bbhm-Bawerk: Positive Theorie, p. 442).
 
 137. Friedrich von Wieser; Der natiirlicks Wert, p. 17, cj. also
 Ladislaus von Bortkievitz; Der Kardinalfekler der Bohm-Bawerkschen Zimtheorie, p. 949, “The fact that cases of the opposite type are by no means rare militates against Bbhm-Bawerk 's assertion that a predisposition to underestimate the value of future goods is of very general occurrence.” The same point is raised by Stolzmann: op. cit., pp. 308, 309.
@@ -3916,7 +4246,8 @@ Marxian Journal Prosvyeschenye (“enlightenment”) ; it contains an analysis o
 pressly that we are for the present not directing our criticism against Tugan-Baranovsky’s terminology, and are using the terms “value” and “labour costs”, in the same sense as they are found in Tugan-Baranovsky.
 
 156. Tugan-Baranovsky refers here to Sombart’s article; “Zur
-Kritik des bkonomischen Systems von Karl Marx,” see Brawn^s ArcMv, voL VII.
+Kritik des bkonomischen Systems von Karl Marx,” see Brawn^s
+ArcMv, voL VII.
 
 157. We are here speaking of the social “costs”; as we shall see
 below, this designation is very important.
@@ -3938,9 +4269,11 @@ N ationalokonomie, Vienna, 1911.
 
 Bastiat, Frederic: Harmonies cconomiques, Brussels, 1850 (Harmonies oj Political Economy, Edinburgh, 1870).
 
-Bernstein, Eduard: Zur Theorie und Geschichte des Sozialismus, Fourth edition, Berlin, 1904.
+Bernstein, Eduard: Zur Theorie und Geschichte des Sozialismus,
+Fourth edition, Berlin, 1904.
 
-Bohm-Bawerk, Eugen: Geschichte und Kritik der Kapitalzins-Theorie, Second edition, Innsbruck, 1900.
+Bohm-Bawerk, Eugen: Geschichte und Kritik der Kapitalzins-
+Theorie, Second edition, Innsbruck, 1900.
 
 — Kapital und Kapitalzins {Capital and Interest, London, 1890),
 
@@ -3949,7 +4282,8 @@ II. Abteilung. Positive Theorie des Kapitals. Innsbruck,
 
 — Grundzuge der Theorie des wirtschaftlichen Guterwerts
 
-{Jahrbiicher fur N ationalokonomie und Statistik), New Series, vol. xiii, Jena, 1886, pp. 1-82, 477-541.
+{Jahrbiicher fur N ationalokonomie und Statistik), New
+Series, vol. xiii, Jena, 1886, pp. 1-82, 477-541.
 
 — Einige strittige Fragen der Kapitaltheorie von Karl Marx,
 
@@ -3963,7 +4297,8 @@ liche Arbeiten. Festgaben fur Karl Knies). Berlin, 1896. {Karl Marx and the Clos
 
 schaft, Sozialpolitik und Verwaltung,” vol. iii. {The Ultimate Standard of Value, Phila., 1894.)
 
-Bortkievitz, Ladislaus von: Der Kardinalfehler der B'dhm-Bawerkschcn Zinstheorie {Schmoller's Jahrbiicher, vol. xxx).
+Bortkievitz, Ladislaus von: Der Kardinalfehler der B'dhm-
+Bawerkschcn Zinstheorie {Schmoller's Jahrbiicher, vol. xxx).
 Boudin, Louis B.: Das theoretiscke System von Karl Marx, Stuttgart, igog. This is a translation of the author’s The Theoretical System of Karl Marx, Chicago, 1910.
 
 Bukharin, Nikolai: Eine Okonomie ohne Wert, {Die Neue Zeit, 1914, Nr. 22, 23, 46).
@@ -3973,9 +4308,11 @@ Bulgakov, Sergey: Philosophy of Economy (In Russian).
 Canard, N. F.: Principes d’Sconomie politique, Paris, 1810.
 
 Carver, Thomas Nixon: The Distribution of Wealth, N. Y., 1904.
-Cassel, Gustav; Die Produktionskostentheorie Ricardos, etc. {Zeitschrift fiir die gesamte Staatswissenschaft, vol. S7).
+Cassel, Gustav; Die Produktionskostentheorie Ricardos, etc. {Zeit-
+schrift fiir die gesamte Staatswissenschaft, vol. S7).
 Charasoff, Georg: Das System des Marxismus, Berlin, 1910.
-Chuprov, A. A,: Contributions to the Theory of Statistics. (In Russian.)
+Chuprov, A. A,: Contributions to the Theory of Statistics. (In
+Russian.)
 
 Clark, John Bates: The Distribution of Wealth, N. Y., igo8.
 
@@ -3991,7 +4328,8 @@ Cossa, Luigi : Introduzione alio studio dell’ economia politica, Milan,
 1892. {Introduction oj the Study of Political Economy,
 London, 1893.)
 
-Diehl, Karl: Sozialwissenschaftliche Erlduterungen zu David Ricardos Grundgesetzen der Volkswirtschajt und Besteuerung, Part II, Leipzig, 1905.
+Diehl, Karl: Sozialwissenschaftliche Erlduterungen zu David Ricardos Grundgesetzen der Volkswirtschajt und Besteuerung,
+Part II, Leipzig, 1905.
 
 Dietzel, Heinrich; Theoretiscke Sozialokonomik.
 
@@ -3999,11 +4337,13 @@ Dietzel, Heinrich; Theoretiscke Sozialokonomik.
 
 Third Series, voL i).
 
-Eckstein, Gustav; Zur Methode der politischen Okonomie {Die Neue Zeit, vol. xxviii, First Half).
+Eckstein, Gustav; Zur Methode der politischen Okonomie {Die
+Neue Zeit, vol. xxviii, First Half).
 
 — Die vierfacke Wiirzel des Satzes vom unzureichenden Grunde
 
-der Grenzmitzentheorie {Die Neue Zeit, vol. xxii. Second Half).
+der Grenzmitzentheorie {Die Neue Zeit, vol. xxii. Second
+Half).
 
 Engels, Friedrich: Ludwig Feuerbach und der Ausgang der klassischen deutschen Philosophic, Stuttgart, 1888. {Feuerbach, the Roots of the Socialist Philosophy, Chicago, 1906).
 
@@ -4019,14 +4359,16 @@ Gossen, Hermann: Entwicklung der Gesetze des menschlichen
 Verkehrs und daraus fiiessender Regeln fur menscfdiches
 Eandeln, 1854.
 
-Hilferding, Rudolph; Das Finanzkapital. Eine Studie iiber die jiingste Entwickhmg des Kapitalismus, Second edition, Vienna, 1920.
+Hilferding, Rudolph; Das Finanzkapital. Eine Studie iiber die jiingste Entwickhmg des Kapitalismus, Second edition,
+Vienna, 1920.
 
 — Bohm-Bawerks Marx-Kritik.
 
 Jevons, W. Stanley; The Theory of Political Economy, London,
 1871.
 
-Kaulla, J. R.: Die gesckichtliche Entimcklung der modernen W erttkeorien, Tubingen, 1906.
+Kaulla, J. R.: Die gesckichtliche Entimcklung der modernen
+W erttkeorien, Tubingen, 1906.
 
 Kautsky, K.: Preface to Louis B. Boudin: Das theoretiscke System von Karl Marx, Stuttgart, 1909.
 
@@ -4036,16 +4378,20 @@ BIBLIOGRAPHY 218
 
 Knles, Karl: Die politische Okonomie vom geschichtUcken Standpunkte, 1883.
 
-Lassalle, Ferdinand; Herr Bastiat-Schulze von Delitzsch, der okonomiscke Julian, oder Kapital und. Arbeit, in Fei'dinand Lassalle’s Reden und Schriften. Neue Gesamt-Ausgabe.
+Lassalle, Ferdinand; Herr Bastiat-Schulze von Delitzsch, der
+okonomiscke Julian, oder Kapital und. Arbeit, in Fei'dinand
+Lassalle’s Reden und Schriften. Neue Gesamt-Ausgabe.
 Herausgegeben von Eduard Bernstein, vol. iii. Berlin, 1913.
 Lewin, David; Der ArbeitsloJm und die soziale Entwicklung.
 
 Lexis, W.; Allge-meine V olkswirtschaftlekre, 1910.
 
-Liefmann, Robert: Uber Objek, Wesen und Aufgabe der Wirtschaftsivissenschajt {lahrbucher jiir N ationalbkonomie tend Statistik, vol. evi; Third Series, vol. li; Jena 1916, pp. 193-
+Liefmann, Robert: Uber Objek, Wesen und Aufgabe der Wirtschaftsivissenschajt {lahrbucher jiir N ationalbkonomie tend
+Statistik, vol. evi; Third Series, vol. li; Jena 1916, pp. 193-
 249).
 
-Lifschitz, F.: Zur Kritik der Bohm-Bawerkseken WerttUeorie, Leipzig, 1908.
+Lifschitz, F.: Zur Kritik der Bohm-Bawerkseken WerttUeorie,
+Leipzig, 1908.
 
 List, Friedrich: Das nationale System der politischen Okonomie,
 1841. {National System oj Political Economy, Phila., 1856.)
@@ -4055,7 +4401,8 @@ Marx, Karl: Theorien iiber den Mehrwert, 4 vols., Berlin, edited by-Karl Kautsky
 
 — Das Kapital, 3 vols. Seventh edition, Otto Meissner’s Ver-
 
-lag, Hamburg, 1914, 1919. (Our quotations are from the Kerr edition, Chicago, 1909-1915.)
+lag, Hamburg, 1914, 1919. (Our quotations are from the
+Kerr edition, Chicago, 1909-1915.)
 
 — La Misbre de la philosophic, Paris, Giard & Bri^re, 1907. {The
 
@@ -4066,7 +4413,8 @@ Poverty of Philosophy, Chicago, 1910,)
 Contribution to the Critique of Political Economy, Chicago,
 I9I3-)
 
-Menger, Karl: Die Irrtumer des Historismus in der deutschen N ationalbkonomie. Vienna, 1884.
+Menger, Karl: Die Irrtumer des Historismus in der deutschen
+N ationalbkonomie. Vienna, 1884.
 
 — Grundsatze der Volkswirtschaftslehre, Vienna, 1871.
 
@@ -4076,7 +4424,8 @@ und der politischen Okonomie insbesondere, 1883.
 Miklashevsky, A.: The History of Political Economy, Dorpat,
 1909. ( In Russian.)
 
-Mill, John Stuart: Foundations of Political Economy. 2 vols., London, 1848; (author quotes Soetbeer’s German translation. Third edition, 1869, vol. ii).
+Mill, John Stuart: Foundations of Political Economy. 2 vols.,
+London, 1848; (author quotes Soetbeer’s German translation. Third edition, 1869, vol. ii).
 
 Mises, Lud-wig: Theorie des Geldes und der Vmlaufsmittet.
 Neumann, F.: Naturgesetz und Wirtsekaftgesetz {Zeitschrift fUr die gesamte Sozialwissenschaft. Edited by Artur SchalBe).
@@ -4101,15 +4450,18 @@ Dresden.
 
 the nom de plume of J. H.).
 
-Pribram, Karl : Die Idee des Gleichgewichtes in der dlteren nationalbkonomischen Theorie (Zeitschrijt jur Volkswirtsckajt, Sozialpolitik und Verwaltung, vol. 17).
+Pribram, Karl : Die Idee des Gleichgewichtes in der dlteren nationalbkonomischen Theorie (Zeitschrijt jur Volkswirtsckajt,
+Sozialpolitik und Verwaltung, vol. 17).
 
 Ricardo, David: Principles of Political Economy and Taxation,
 1817. (Author uses Eduard Baumstark’s German transla-
-tion; Grundgesetze der Volkswirtsckajt und Besteuerung, Leipzig, 1877.)
+tion; Grundgesetze der Volkswirtsckajt und Besteuerung,
+Leipzig, 1877.)
 
 Rodbertus-Jagetzow, Karl: Das Kapital, Vierter sozialer Brief an von Kirchmann. Berlin, 1884.
 
-Sax, Emil: Das Wesen imd die Aufgaben der Nationalokonomie, Vienna, 1884.
+Sax, Emil: Das Wesen imd die Aufgaben der Nationalokonomie,
+Vienna, 1884.
 
 Scharling, Wilhelm: Grenznutzenthcorie- und Grenznutzenlekre.
 
@@ -4139,7 +4491,8 @@ Volkswirtschaft, Sozialpolitik und Verwaltung, 1909,
 
 Smith, Adam: Wealth of Nations, London, 1895.
 
-Sombart, Werner: “Zur Kritik des bkonomischen Systems von Karl Marx” (Arcfnv fur soziale Gesetzgebung und Statistik, vol. vii, Berlin, 1894, pp. sSS-594).
+Sombart, Werner: “Zur Kritik des bkonomischen Systems von
+Karl Marx” (Arcfnv fur soziale Gesetzgebung und Statistik, vol. vii, Berlin, 1894, pp. sSS-594).
 
 BIBLIOGRAPHY
 
@@ -4161,9 +4514,11 @@ Struve, Peter; Economy and Price, Moscow, 1913- (In Russian.)
 Torrens, Robert; An Essay on the Production of Wealth, London,
 1821.
 
-Tugan-Baranovslty; Fundamentals of Political Economy. (In Russian.)
+Tugan-Baranovslty; Fundamentals of Political Economy. (In
+Russian.)
 
-Verri, Comte de; Economic politique ou considerations sur la valeur de I’argent et les moyens (Pen faire baisser les inUrets, etc, Paris.
+Verri, Comte de; Economic politique ou considerations sur la valeur de I’argent et les moyens (Pen faire baisser les inUrets, etc,
+Paris.
 
 Wagner, A.; Grundlegung der poUtischen Okonomie.
 
@@ -4187,11 +4542,25 @@ Zheleznov, V.; Fundamentals of Political Economy, Moscow, 1912.
 
 INDEX
 
-Abstraction, 183 Accumulation, 60 Adler, Kail, 200-201 Aggregates, 42, 52, S^, 86 Agio (commission), 131, 153,
+Abstraction, 183
+Accumulation, 60
+Adler, Kail, 200-201
+Aggregates, 42, 52, S^, 86
+Agio (commission), 131, 153,
 202, 204, 207
-American School, 31, 32 Ammon, Alfred, 178 Austrian School, 9, 10, 23, 29, 32, 34 , 35 , 43 , 52. S 3 , 55 , 56, S 7 , 60, 64, 6s, 70, 7t, 81, 82, et passim
+American School, 31, 32
+Ammon, Alfred, 178
+Austrian School, 9, 10, 23, 29,
+32, 34 , 35 , 43 , 52. S 3 , 55 , 56,
+S 7 , 60, 64, 6s, 70, 7t, 81, 82,
+et passim
 
-Banks, 24 Barrel-staves, 201 Bastiat Frederic, 41, 181 Berdyayev, 163 Bernstein, Eduard, 202 Bdhm-Bawerk, Eugen von, 7, 9,
+Banks, 24
+Barrel-staves, 201
+Bastiat Frederic, 41, 181
+Berdyayev, 163
+Bernstein, Eduard, 202
+Bdhm-Bawerk, Eugen von, 7, 9,
 17, 23, 29, 31, 34 , 38, 40, 41,
 44 , SI, 52, 54 , 57 , 59 , 60, 62, 63, 6s, 67, 68, 70, 71, 73, 75, et passim
 
@@ -4207,7 +4576,8 @@ Bulgakov, Sergey, 163, 184, 186,
 
 Buyers, see Purchasers
 
-Canard, N. F,, 207, 208 Capital, 16, so, SL $2, 112, 114, 13s, 149, i8S, 189, 203
+Canard, N. F,, 207, 208
+Capital, 16, so, SL $2, 112, 114, 13s, 149, i8S, 189, 203
 
 iapitalism, 16, 34, 47, 48, 52,
 114, 159, 207
@@ -4235,7 +4605,8 @@ Clark, John Bates, 31, 34, 156,
 Condillac, L’Abbd de, 21, 32, 69,
 178, 191
 
-Consumption, 29, 55, 120, 122, I S 3
+Consumption, 29, 55, 120, 122,
+I S 3
 
 Copper prices, 96, 97, 200
 Cossa, Luigi, 21,22
@@ -4265,7 +4636,9 @@ East India Company, British,
 Eckstein, Gustav, 87, 89, 198,
 201
 
-Economic laws, no, 185, 186 Elizabeth, Queen, 177 Engels, Friedrich, 53, 180, 184,
+Economic laws, no, 185, 186
+Elizabeth, Queen, 177
+Engels, Friedrich, 53, 180, 184,
 185
 
 England, 18, 23, 47 ) S 3
@@ -4274,18 +4647,36 @@ Exchange value, 69, 86-89,
 
 19s, 197
 
-Fetishism of commodities, 48, 93 Forestry, 116 Fourth Estate, 16 France, 23 Frank, G., 187, 188 Future goods, 120, 122, 125, 127, et passim
+Fetishism of commodities, 48, 93
+Forestry, 116
+Fourth Estate, 16
+France, 23
+Frank, G., 187, 188
+Future goods, 120, 122, 125, 127,
+et passim
 
-Galiani, 21 Germany, 18 Gide, Charles, 177 Goods, future, see Future goods Goods, present, see Present goods
+Galiani, 21
+Germany, 18
+Gide, Charles, 177
+Goods, future, see Future goods
+Goods, present, see Present
+goods
 
 Gossen, Hermann, 33, 34, 193,
 194
 
 Gresham, Sir Thomas, 177
 
-Hanseatic League, 177 Hansen, Arvid C., 7 Hegel, G. W. F,, 182 Helfand, J., 26, 127, 199, 204 Hieroglyphic of value, 48 Hildebrand!, ii, 17, 41 Hilferding, Rudolf, 16, 68, 157,
+Hanseatic League, 177
+Hansen, Arvid C., 7
+Hegel, G. W. F,, 182
+Helfand, J., 26, 127, 199, 204
+Hieroglyphic of value, 48
+Hildebrand!, ii, 17, 41
+Hilferding, Rudolf, 16, 68, 157,
 177, 182, 190, 192, 196, 198
-Historical School, 17, 18, 22, 23, 17s, 178
+Historical School, 17, 18, 22, 23,
+17s, 178
 
 Historical-Ethical School, see
 Younger Historical School
@@ -4330,10 +4721,16 @@ Keynes, John, 183, 185
 
 Knies, Karl, 17, 175
 
-Lassalle, Ferdinand, 192 Lausanne School, 7, 191 Lehr, J., 189 Lewin, D., 79, 206 Lexis, Wilhelm, 68, 205 Liefmann, R., 9, 178, 179, 183,
+Lassalle, Ferdinand, 192
+Lausanne School, 7, 191
+Lehr, J., 189
+Lewin, D., 79, 206
+Lexis, Wilhelm, 68, 205
+Liefmann, R., 9, 178, 179, 183,
 186
 
-Lifschitz, D., 44 List, Friedrich, 175
+Lifschitz, D., 44
+List, Friedrich, 175
 
 Macfarlane, 204
 Macvane, S. N., 204
@@ -4358,7 +4755,8 @@ Marshall, 187
 Marx, Karl, 9, 15, 17, 29, 32,
 35 , 36, 38, 40, 46, 48, 50, 54 ,
 
-SS, 60, 62, 63, 6s, 67, 84, III, 112, 155, 167, 168, et passim Marxism, 8, 23, 36, 44, 57, 156,
+SS, 60, 62, 63, 6s, 67, 84, III, 112, 155, 167, 168, et passim
+Marxism, 8, 23, 36, 44, 57, 156,
 157, 161
 
 Maslov, P. P., 208
@@ -4393,14 +4791,18 @@ Pearls, rarity of, 83
 Pearson, Karl, 130
 Physiocrats, 46, 183
 
-Present goods, 121, 122, 125,, 127, et passim Pribram, Karl, 177 Prices, formation of, 39, 45, 59, 60, 68, 77, 80, loi, 102-10S,
+Present goods, 121, 122, 125,, 127, et passim
+Pribram, Karl, 177
+Prices, formation of, 39, 45, 59, 60, 68, 77, 80, loi, 102-10S,
 187, 189, 191
 
 Production costs, 96, 131, 132, i8s
 
-Production process, iii, 119- 129, 184, i8s, 187 Profit, theory of, 30, 31, 109- 155, i8s, 189
+Production process, iii, 119- 129, 184, i8s, 187
+Profit, theory of, 30, 31, 109- 155, i8s, 189
 
-Psychology substituted for economics, 74, 183, 19s Purchasers, 99, 102, 103, 149,
+Psychology substituted for economics, 74, 183, 19s
+Purchasers, 99, 102, 103, 149,
 150, 201
 
 Pyatakov, Y. L., 10
@@ -4410,17 +4812,23 @@ Quesnay, Frangois, 109
 Rarity of commodities, 83, 193,
 196
 
-Rentiers, 24, 25, 26, 34, 57 Rents, 185
+Rentiers, 24, 25, 26, 34, 57
+Rents, 185
 
-Ricardo, David, 17, 21, 29, 60, 109, 182, 188, 19s Rickert, Heinrich, 176 Robinson Crusoe, 30, 45, SS, 82, 118, 119, i8s, 187 Rodbertus, Karl, iii, 122, 123, i8s, 204, 207
+Ricardo, David, 17, 21, 29, 60, 109, 182, 188, 19s
+Rickert, Heinrich, 176
+Robinson Crusoe, 30, 45, SS, 82, 118, 119, i8s, 187
+Rodbertus, Karl, iii, 122, 123, i8s, 204, 207
 
 Roscher, Wilhelm, 17, 20, 82,
 
 195
 
-Rousseau, Jean Jacques, 18 1 Russia, 17, 47, r8r, 182, 207
+Rousseau, Jean Jacques, 18 1
+Russia, 17, 47, r8r, 182, 207
 
-Saint-Simon, Count Claude Henri, 184
+Saint-Simon, Count Claude
+Henri, 184
 
 Satiation of requirements, 70
 Sax, Emil, 176, 178, 185
@@ -4435,7 +4843,8 @@ INDEX
 Scharling, Wilhelm, 79, 195,
 197, 201
 
-Schatz, Albert, 30 Schmoller, Gustav, 17, 19, 20, 130, 17s, 176. 178
+Schatz, Albert, 30
+Schmoller, Gustav, 17, 19, 20, 130, 17s, 176. 178
 
 Schor, Alexander, 83, 196
 Schumpeter, Josef, 56, 57, 94,
@@ -4451,7 +4860,9 @@ Smart, William, 89, 90, 175
 Smith, Adam, 29, 30, 60, 179,
 182, 207
 
-Socialism, 114, 119, 203 Sociology, 8, 183 Sombart, Werner, 23, 25, 37, 38,
+Socialism, 114, 119, 203
+Sociology, 8, 183
+Sombart, Werner, 23, 25, 37, 38,
 64, 66, 177, 178, 208
 Statistics, an idiographic science,
 47. 49
@@ -4467,9 +4878,15 @@ Struve, Peter, 91, 163, 180, 183,
 
 Subjectivism of Austrian School,
 43, 44, 62, 63, 77, 183
-Subsistence fund, 149-155 Substitution utility, see Utility by substitution Supply and demand, 73, 85 Surplus value, 116, 117
+Subsistence fund, 149-155
+Substitution utility, see Utility
+by substitution
+Supply and demand, 73, 85
+Surplus value, 116, 117
 
-Tierra del Fuego, 53 Torrens, Sir Robert Richard, 52; iSS
+Tierra del Fuego, 53
+Torrens, Sir Robert Richard, 52;
+iSS
 
 Trusts, 31
 
@@ -4485,22 +4902,30 @@ Use-value, 69, 79, 87, 191, 192,
 
 193, 197
 
-Utility, 80, 19 1, 193 Utility by substitution, 80
+Utility, 80, 19 1, 193
+Utility by substitution, 80
 
 Value, theory of, 59, 62, 64, 71, et passim
 
-Verein fiir Sozialpolitik, 22 Verri, Count, 32, 178, 191 Vicious circles, 57, 80, 108, 145,
+Verein fiir Sozialpolitik, 22
+Verri, Count, 32, 178, 191
+Vicious circles, 57, 80, 108, 145,
 207
 
 Vienna, City of, 7
 
-Wages, 186, 202 Wagner, Adolf, 203 Walras, Auguste, 7, 32, 178, 191 Walras, Leon, 7, 32, 33, 34, 176,
+Wages, 186, 202
+Wagner, Adolf, 203
+Walras, Auguste, 7, 32, 178, 191
+Walras, Leon, 7, 32, 33, 34, 176,
 181, 187, 188, 191, 192, 193,
 J95
 
 Wieser, Friedrich von, 17, 88,
 91, 134, 156, 189, 193, 194,
-J95, 199. 205 Windelband, Wilhelm, 176 Wipper, Professor R. J., 179
+J95, 199. 205
+Windelband, Wilhelm, 176
+Wipper, Professor R. J., 179
 
 Tables, 70, 102, 103, 136, 138, Younger Historical School, 19,
 139, 141-143. 144 21

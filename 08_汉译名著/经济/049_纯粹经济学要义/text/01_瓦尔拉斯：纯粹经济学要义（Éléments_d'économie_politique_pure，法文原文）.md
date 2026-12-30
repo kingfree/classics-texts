@@ -102,15 +102,18 @@ En favorisant la recherche et l'accès à un nombre croissant de livres disponib
 
 :oni^ ^i^./
 
-HARVARD COLLEGE LIBRARY
+HARVARD COLLEGE
+LIBRARY
 
-BOUGHT WITH THE INCOME FROM THE BEQUEST OF
+BOUGHT WITH THE INCOME
+FROM THE BEQUEST OF
 
 SIDNEY HOMER
 
 OF BROOKUNE
 
-FOR THE PURCHASE OF WORKS ON POLITICAL ECONOMY"
+FOR THE PURCHASE OF WORKS ON
+POLITICAL ECONOMY"
 
 l
 
@@ -150,7 +153,8 @@ Professeur d'Economie politique à rÂcadémie de Lausanne.
 
 ■o-8^§«8-o
 
-^ LAUSANNE Imprimerie L. CORBAZ & C*% éditeurs
+^ LAUSANNE
+Imprimerie L. CORBAZ & C*% éditeurs
 
 PARIS
 
@@ -158,7 +162,8 @@ GUILLATJMIN & C»®, ÉDITEURS i4, me Richelieu.
 
 BALE
 
-H. GEORG, LIBRAIRE-ÉDITEUR Même maison à Genève.
+H. GEORG, LIBRAIRE-ÉDITEUR
+Même maison à Genève.
 
 I
 
@@ -174,7 +179,8 @@ VI
 
 Ce traité se divisera en trois parties , formant chacune un volume à publier en deux fascicules, et qui seront les suivantes :
 
-1" partie : — Éléments d'égonoboe politique pure, ou Théorie de la richesse sociale.
+1" partie : — Éléments d'égonoboe politique pure, ou
+Théorie de la richesse sociale.
 
 Section I. Objet et divisions de Téconomie politique et sociale. — Section IL Théorie mathématique d^ rechange. — Section III. Du numéraire et de la monnaie;
 
@@ -202,7 +208,8 @@ vil
 
 thématique. Le système de ces notations une fois compris, le système des phénomènes économiques est en quelque sorte compris par cela même.
 
-Ce demi-volume était entièrement rédigé et presque entièrement imprimé, et j'avais communiqué le principe de la théorie qui y est exposée à l'Académie des Sciences morales et politiques, à Paris *, lorsqu'il y a un mois, j'ai eu connaissance d'un ouvrage sur le même sujet, intitulé : € The theory of Political Economy, » publié en 1871 chez Macmillan & C% à Londres, par M. W. Stanley Jevons, professeur d'économie politique à Manchester. Cet auteur applique ainsi que moi l'analyse mathématique à l'économie politique pure , et spécialement à la théorie de l'échange; et, ce qui est vraiment remarquable, il fait reposer toute cette application sur une formule fondamentale qu'il appelle équation (T échange, (et qui est rigoureusement identique à celle qui me sert à moi-même de point de départait que j'appelle condition de satisfaclion maximum.
+Ce demi-volume était entièrement rédigé et presque entièrement imprimé, et j'avais communiqué le principe de la théorie qui y est exposée à l'Académie des Sciences morales et politiques, à Paris *, lorsqu'il y a un mois, j'ai eu connaissance d'un ouvrage sur le même sujet, intitulé : € The theory of Political Economy, » publié en 1871 chez
+Macmillan & C% à Londres, par M. W. Stanley Jevons, professeur d'économie politique à Manchester. Cet auteur applique ainsi que moi l'analyse mathématique à l'économie politique pure , et spécialement à la théorie de l'échange; et, ce qui est vraiment remarquable, il fait reposer toute cette application sur une formule fondamentale qu'il appelle équation (T échange, (et qui est rigoureusement identique à celle qui me sert à moi-même de point de départait que j'appelle condition de satisfaclion maximum.
 
 M. Jevons s'est surtout attaché à faire l'exposition générale et philosophique de la méthode nouvelle, et à poser les bases de son application à la théorie de V échange et à celles du travail, de la rente et du capital. Pour moi, je me suis spécialement efforcé, dans le présent demivolume, d'exposer d'une manière approfondie la théorie mathématique de Véchange, C'est ce qui fait que je puis restituer, comme je le dois, à M. Jevons la priorité de sa formule, en conservant des droits sur quelques déduc-
 
@@ -237,7 +244,8 @@ OBJET ET DIVISIONS DE l'ÉCONOMIE POLITIQUE ET SOCIALE
 
 ■o-ÎS^^^-o-
 
-1" LEÇON Définition cCA. Smith,
+1" LEÇON
+Définition cCA. Smith,
 
 Sommaire : — Double objet assigné à Téconomie politique : 1» Procurer au peuple un revenu ou une subsistance abondante : 9» Fournir à TEtat ou à la communauté un revenu suffisant. Première observation. Deux buts également sérieux, mais dont ni l'un ni l'autre n'est l'objet d'une science proprement dite. Il y a un autre point de vue pour l'économie politique. Deuxième observation. Deux opérations également importantes, mais de caractère différent, l'une d'intérêt, l'autre de justice.
 
@@ -248,13 +256,16 @@ La définition de l'économie politique majnque. De toutes les définitions qui 
 2. Quesnay et ses disciples sont le premier groupe important
 d'économistes. Ils ont une doctrine qui leur est commune, ils forment une école. Ils appelaient eux-mêmes cette doctrine physiocratie, c'est-k-dire gouvernement naturel de la société; c'est pourquoi on les appelle aujourd'hui les physiocrates. Les
 
-principaux sont, outre Quesnay, auteur du Tableau économique (1758), Mercier de la Rivière, Dupont de Nemours, auteurs de deux ouvrages intitulés l'un : IJ ordre naturel et essentiel des sociétés politiques (1767), l'autre : Physiocratie ou constitution naturelle du gouvernement le plus avantageux au genre humain (1767 et 1768) , l'abbé Bandeau , Le Trosne. Turgot a sa place à )Ç part. On voit par les litres même de leurs ouvrages que les physiocrates étendaient plutôt qu'ils ne le restreignaient le domaine de la science. La théorie du gouvernement naturel de la société, c'est moins l'économie politique que la science sociale.
+principaux sont, outre Quesnay, auteur du Tableau économique
+(1758), Mercier de la Rivière, Dupont de Nemours, auteurs de deux ouvrages intitulés l'un : IJ ordre naturel et essentiel des sociétés politiques (1767), l'autre : Physiocratie ou constitution naturelle du gouvernement le plus avantageux au genre humain
+(1767 et 1768) , l'abbé Bandeau , Le Trosne. Turgot a sa place à )Ç part. On voit par les litres même de leurs ouvrages que les physiocrates étendaient plutôt qu'ils ne le restreignaient le domaine de la science. La théorie du gouvernement naturel de la société, c'est moins l'économie politique que la science sociale.
 Le mot de physiocratie serait donc une définition trop vaste.
 
 3. Adam Smith, le premier, dans ses Recherches sur la nature
 et les causes de la richesse des nations , parues en 1776 , a essayé avec un succès remarquable de grouper en un corps d'études les matières de l'économie politique. Ce-n'est toutefois qu'au début de l'introduction au Livre IV de cet ouvrage^ intitulé : Des systèmes d'économie politique ^.(]}i[\ a songé à fournir une définition de la science, et voici celle qu'il a donnée : -p « L'économie
 
-» politique, dit-il, considérée comme une branche des connais- . ^V » sances du législateur et de l'homme d'Etat , sejropose deux^ » objets distincts : le premier, de procurer au peuple un revenu » ou une subsistance abondante, ou, pour mieux dire, de le » mettre en .état, de se procurer lui-môme ce revenu ou cette » subsistance abondante ; le second objet est de fournir à l'Etal j) ou à la communauté un revenu suffisant pour le service public : ^ » ellg^se propose d'enrichir àjiijjais le peuple et le souverain. » Cette définition, donnée par celui qu'on a nommé le père de l'économie politique, non au début mais vers le milieu de son ouvrage, à un moment où il devait avoir la pleine intelligence (!e son sujet, mérite qu'on s'y arrête. Elle me paraît donner lieu à deux observations principales.
+» politique, dit-il, considérée comme une branche des connais- . ^V » sances du législateur et de l'homme d'Etat , sejropose deux^ » objets distincts : le premier, de procurer au peuple un revenu » ou une subsistance abondante, ou, pour mieux dire, de le » mettre en .état, de se procurer lui-môme ce revenu ou cette » subsistance abondante ; le second objet est de fournir à l'Etal j) ou à la communauté un revenu suffisant pour le service public : ^ » ellg^se propose d'enrichir àjiijjais le peuple et le souverain. » Cette définition, donnée par celui qu'on a nommé le père de l'économie politique, non au début mais vers le milieu de son ouvrage, à un moment où il devait avoir la pleine intelligence
+(!e son sujet, mérite qu'on s'y arrête. Elle me paraît donner lieu à deux observations principales.
 
 4. Procurer au peuple un revenu abondant, fournir à l'Etat ./
 un revenu suffisant, c'est là assurément un double but très sérieux, et, si l'économie politique nous le fait atteindre, elle nous rend un service signalé. Mais je ne vois pas cependant qu'il .y
@@ -280,7 +291,8 @@ Cela se fait dans des conditions bonnes ou mauvaises. Mais, selon que ces condit
 
 C'est ainsi qu'on voyait jadis des classes de la société exemptes des charges de l'impôt, lesquelles pesaient exclusivement sur certaines autres classes. Or on trouve aujourd'hui que c'était là une injustice flagrante/ Ainsi, prapurer au peuple un revenu abondant/c'est faire œuvre d'utilité, Jet fournir à l'Etat un revenu suffisant, ^'c'est faire œuvre d'équité^L'utilité et l'équilé, l'intérêt et la justice, sont deux ordres de considérations très différents, et l'on pourrait so uhai ter qu'A. Smith eût mis cette différence en évidence en disant, par exemple, que l'objet de l'économie politique était d'indiquer les conditions d'abord d'une production abondante du revenu social, et ensuite d'une répartition équitable du revenu produit entre les individus et l'Etat. La définition serait meilleure ; mais elle laisserait toujours de côté la partie vraiment scientifique de l'économie politique. v
 
-2« LEÇON Définition de J.-B, Say,
+2« LEÇON
+Définition de J.-B, Say,
 
 SoMMiiRB : — L*économie politique envisagée comme la simple exposition de la manière dont se forment , se distribuent et se consomment les richesses. Point de vue naturaliste , permettant une réfutation facile du socialisme , mais qui est inexact si on l'applique à toute la science. En matière de production et de répartition de la richesse , Thomme est amené à choisir telles ou telles combinaisons non comme plus naturelles , mais comme plus utiles ou comme plus équitables.
 
@@ -329,7 +341,8 @@ V non moins arbitrairement l'un la théorie de la valeur d'échange dans celle d
 9. Le vice de la définition de J.-B. Say a pourtant été entrevu
 par quelques-uns de ses élèves mais qui n'y oat 'pas remédié. — « C'est en Allemagne et en France , a dit Adolphe Blanqui, » qu'on s'est le plus écarté du véritable terrain aujourd'hui ^ généralement assigné à l'économie politique. Quelques écono-» mistes ont voulu en faire la science universelle ; d'autres ont » essayé delà restreindre à des proportions exiguës et vulgaires. » La lutte qui existe en France entre ces deux opinions extrêmes y> consiste à savoir si l'économie politique sera considérée » comme l'exposition de ce qui est ou comme le programme de » ce qui doit être, c'est-à-dire comme une science naturelle ou » comme une science morale. Nous croyons qu'elle participe » des deux natures... » C'est par ce motif, excellent pour la condamner, que Blanqui approuve la définition de J.-B. Say.
 
-« L'économie politique, a dit, après Blanqui, M. Joseph » Garnier , est à la fois une §cience naturelle et une science » morale ; à ces deux points de vue, elle constate ce qui est et » ce qui doit être selon le cours naturel des choses et confor-» mément à l'idée du juste... » En conséquence, M. Garnier propose de modifier par une légère addition la définition de J.-B. Say en disant que : « l'économie politique est la science de la richesse, c'est-à-dire la science qui a pour but de déterminer comment la richesse est et doit être le plus Rationnellement (naturellement, équitablement) produite, échangée, répartie, employée dans l'intérêt des individus comme dans celui de la société tout entière./ M. Garnier fait ici, pour sortir de J' ornière de son école, un effort tout à fait sérieux et vraiment méritoire. Il est siiigulier toutefois qu'il^jfait pas reconnu tout de suite combiên^êpenchevêtrement et^etjfemalgame qu'il nous propose de deux définitions en une seule est une chose bizarre et incohérente. C'est là un curieux exemple du manque de philosophie qui compense et qui dépare , chez les économistes français, tant de qualités de l'esprit dont la clarté et la précision sont les principales. Comment l'économie politique serait-elle à la fois et en même temps une science naturelle et une science morale? Et quelle idée se fait-on d'une science pareille? Il y
+« L'économie politique, a dit, après Blanqui, M. Joseph » Garnier , est à la fois une §cience naturelle et une science » morale ; à ces deux points de vue, elle constate ce qui est et » ce qui doit être selon le cours naturel des choses et confor-» mément à l'idée du juste... » En conséquence, M. Garnier propose de modifier par une légère addition la définition de
+J.-B. Say en disant que : « l'économie politique est la science de la richesse, c'est-à-dire la science qui a pour but de déterminer comment la richesse est et doit être le plus Rationnellement (naturellement, équitablement) produite, échangée, répartie, employée dans l'intérêt des individus comme dans celui de la société tout entière./ M. Garnier fait ici, pour sortir de J' ornière de son école, un effort tout à fait sérieux et vraiment méritoire. Il est siiigulier toutefois qu'il^jfait pas reconnu tout de suite combiên^êpenchevêtrement et^etjfemalgame qu'il nous propose de deux définitions en une seule est une chose bizarre et incohérente. C'est là un curieux exemple du manque de philosophie qui compense et qui dépare , chez les économistes français, tant de qualités de l'esprit dont la clarté et la précision sont les principales. Comment l'économie politique serait-elle à la fois et en même temps une science naturelle et une science morale? Et quelle idée se fait-on d'une science pareille? Il y
 
 aura d'un côté la science morale qui aura pour but de déterminer -comment la richesse doit être le plus équitablement répartie, et de Tautre la science naturelle qui aura pour but de déterminer comment la richesse est le plus naturellement produite. Encore celte dernière serait-elle avantageusement remplacée par un art, celui de produire abondamment la richesse. En somme, de la définition de J.-B. Say nous retombons, comme on voit, sur celle d'A. Smith (5), et, en tout cela, la vraie science naturelle nous échappe toujours.
 
@@ -346,7 +359,8 @@ Autre chose est la distinction entre la science et l'art, autre chose est la dis
 
 10. Il y a une vingtaine d'années, Charles Coquelin , auteur
 d'un assez bon Traité du crédit et des banques , et l'un des collaborateurs les plus actifs et Içs plus estimables du Dictionnaire de l'économie politique y constatait, à V ^t\\ç\q Economie politique ào: ce dictionnaire, que l'économie politique était encore à définir.
-A l'appui de cette assertion, il citait les définitions d'A. Smith, de J.-B. Say, que j'ai fait connaître, celles de Sismondi, de Storch, de Rossi, montrant les différences qui les séparaient les unes des autres, déclarant qu'aucune d'elles n'avait été acceptée avec une préférence décidée, établissant même que leurs auteurs avaient été les premiers, dans leurs propres ouvrages, à ne s'y^ j toint conform er. Ch. Coquelin fait ensuite observer très judicieusement qu avant de définir l'économie politique, il y a lieu de se demander si elle est une science ou un art, et si elle n'est point à la fois l'une et l'autre, et qu'avant tout, il convient de bien distinguer l'art de la science. Les considérations qu'il émet à ce sujet sont d'une justesse frappante, et, puisque la question^..^ en est toujours au même point, il n'y a rieadp mieux à ffiir£ que de les reproduire. .• *" ^
+A l'appui de cette assertion, il citait les définitions d'A. Smith, de J.-B. Say, que j'ai fait connaître, celles de Sismondi, de
+Storch, de Rossi, montrant les différences qui les séparaient les unes des autres, déclarant qu'aucune d'elles n'avait été acceptée avec une préférence décidée, établissant même que leurs auteurs avaient été les premiers, dans leurs propres ouvrages, à ne s'y^ j toint conform er. Ch. Coquelin fait ensuite observer très judicieusement qu avant de définir l'économie politique, il y a lieu de se demander si elle est une science ou un art, et si elle n'est point à la fois l'une et l'autre, et qu'avant tout, il convient de bien distinguer l'art de la science. Les considérations qu'il émet à ce sujet sont d'une justesse frappante, et, puisque la question^..^ en est toujours au même point, il n'y a rieadp mieux à ffiir£ que de les reproduire. .• *" ^
 
 « L'art, dit-il, consiste... dans une série de préceptes ou de » règles à suivre ; la science dans la connaissance de certains » phénomènes ou de certains rapports observés ou révélés... » L'art conseille , prescrit, dirige; la science observe, expose, » explique. Quand un astronome observe et décrit le cours des
 
@@ -414,7 +428,8 @@ Pour nous en convaincre immédiatement, rappelons -nous l'observation de Blanqui
 
 l'intérêt, c'est l'objet de la science appliquée ou de l'art; ce qui doit être au point de vue de la justice, c'est l'objet de la science morale ou de la morale. Il est évident que ce qui préoccupe surtout Blanqui et M. Garnier, c'est ce qui doit être au point de vue de la justice, puisqu'ils parlent de l'économie politique considérée comme science morale, de l'idée du droit et du juste, de la manière dont la richesse doit être le plus équitablement répartie (9). Il est, au contraire, évident que ce point de vue échappe complètement à Coquelin, et qu'en signalant la distinction à faire entre l'art et la science , il oublie complètement de signaler aussi celle à faire entre l'art, la science et la morale. Eh bien ! ne négligeons rien , quant à nous , reprenons la question tout entière, et faisons la distinction d'une manière rationnelle, complète et définitive.
 
-4* LlEÇON Distinction entre la science, Vart et la morale.
+4* LlEÇON
+Distinction entre la science, Vart et la morale.
 
 SoMMiiRE : — Science, étude des faits. Première distinction : faits naturels, ayant leur origine dans le jeu des forces de la nature ; faits humanitaires, prenant leur source dans l'exercice de la volonté de l'homme. Faits naturels, objet û» la science pure. Deuxième distinction : faits industriels, ou de rapport entre* personnes et choses ; faits moraux, ou de rapport de personnes à personnes.
 Faits industriels , objet de la science appliquée ou de Vart. Faits moraux , objet de la science morale ou de la morale.
@@ -525,7 +540,8 @@ fois appropriées acquéraient une valeur d'échange (24). Il n'y a qu'à ouvrir
 Tous tant que nous sommes, nous faisons journellement comme une série d'actes spéciaux , des échanges , c'est-à-dire des ventes et des achats. Certains d'entre nous vendent des terres ou l'usage de la terre ou les fruits de la terre; certains, des maisons ou l'usage des maisons; certains, des produits industriels ou des marchandises qu'ils ont acquises en gros et qu'ils cèdent au détail ; certains, des consultations, des plaidoyers, des œuvres d'art, des journées ou des heures de travail. Tous, en retour, reçoivent de l'argent. Avec l'argent ainsi obtenu, on achète tantôt du pain, de la viande, du vin; tantôt des habits; tantôt l'abri d'un logis ; tantôt des meubles , des bijoux , des chevaux, des voitures; tantôt des matières premières ou de la main-d'œuvre; tantôt des marchandises; tantôt des maisons, des terres; tantôt des actions ou obligations d'entreprises diverses.
 
 Les échanges se font sur le marché. On considère comme marché spécial le lieu où se font certains échanges spéciaux.
-On dit : le marché européen , le marché français, le marché ou la place de Paris. Le Havre est un marché pour les cotons , et Bordeaux est un marché pour les vins ; les halles sont un marché
+On dit : le marché européen , le marché français, le marché ou la place de Paris. Le Havre est un marché pour les cotons , et
+Bordeaux est un marché pour les vins ; les halles sont un marché
 
 pour les fruits et légumes, pour les blés et céréales; la Bourse est un marché pour les valeurs industrielles.
 
@@ -578,7 +594,8 @@ Si l'économie polilique pure , ou la théorie de la valeur d'échange et de l'�
 
 sociale considérée en elle-même, est, comme la mécanique, comme l'hydraulique, une science physico-mathématique, elle ne doit pas craindre d'employer la méthode et le langage des mathématiques.
 
-{ La méthode mathématique n'est pas la méthode expérimen-Ijale, c'est la méthode rationnelle. Les sciences naturelles proprement dites décrivent purement et simplement la nature, elles ne sortent pas de Texpérience. Les sciences physico-mathématiques, comme les sciences mathématiques proprement dites , sortent de l'expérience dès qu'elles lui ont emprunté leurs types. Elles^ , abstraient de ces types réels des types idéaux qu'elles définissent, et^ur la base de ces définitions elles bâtissent a priori {qu\ l' échafaudage de leurs théorèmes ejt^ de leurs démonstrations.
+{ La méthode mathématique n'est pas la méthode expérimen-
+Ijale, c'est la méthode rationnelle. Les sciences naturelles proprement dites décrivent purement et simplement la nature, elles ne sortent pas de Texpérience. Les sciences physico-mathématiques, comme les sciences mathématiques proprement dites , sortent de l'expérience dès qu'elles lui ont emprunté leurs types. Elles^ , abstraient de ces types réels des types idéaux qu'elles définissent, et^ur la base de ces définitions elles bâtissent a priori {qu\ l' échafaudage de leurs théorèmes ejt^ de leurs démonstrations.
 
 •f^ .■>• i-.^i:*' " ■
 
@@ -588,7 +605,8 @@ J Elles rentrent après cela dans l'expérience non pour confirmer, mais pour ap
 
 les plus débattus et les moins éclaircis d'économie politique a ppliquée et d'écpnomi_e_^ Qjliale^
 
-Quant au langage, pourquoi s'obstiner à exprimer très péniblement et très incorrectement, comme Ta fait souvent Ricardo, comme le fait à chaqqe instapt M. John Stuart Mill dans ses Principes d^ Economie politique, en se servant de la langue usuelle, ' ^ 4es choses qui, dans la langue des mathématiques, peuvent \ s'énoncer en bien moins de mots , d'une façon bien plus exacte ei bien plus claire?
+Quant au langage, pourquoi s'obstiner à exprimer très péniblement et très incorrectement, comme Ta fait souvent Ricardo, comme le fait à chaqqe instapt M. John Stuart Mill dans ses
+Principes d^ Economie politique, en se servant de la langue usuelle, ' ^ 4es choses qui, dans la langue des mathématiques, peuvent \ s'énoncer en bien moins de mots , d'une façon bien plus exacte ei bien plus claire?
 
 :j
 
@@ -626,7 +644,8 @@ En effet, la première série d'opérations dont nous venons de parler constitue
 
 quantité illimitée, et en transformant comme il lui conviendrait les utilités indirectes en utilités directes. Chacun de nous serait tour à tour pour lui-même laboureur, filateur, boulanger, tailleur. Notre condition se rapprocherait ainsi de celle des animaux; car l'industrie proprement dite, l'industrie technique, serait peu de chose sans les développements qu'elle emprunte à la division du travail. IToutefois on conçoit à la rigueur que cette, première forme d'industrie pût exister encore jusqu'à un certain point. Ce qui, par exemple, n'existerait à aucun degré, ce serait la production industrielle économique.
 
-Il n'en est pas comme nous venons de le supposer pour un instant. Non-seulement l'homme est apte physiologiquement à la division du travail, mais, comme nous le verrons, cette aptitude est la condition même de son existence et de sa subsistance. Au lieu d'être indépendantes, les desiinées de tous les hommes sont solidaires les unes des autres au point de vue de la satisfaction de leurs besoins. Ce n'est pas encore le moment d'examiner le fait de la division du travail dans sa nature et dans son origine ; nous devons, pour l'instant, nous borner à le constater, comme Inous avons constaté le fait de la liberté et de la personnalité ^Imorale de l'homme. Ce fait existe, et il consiste en ce qu'au lieu de multiplier chacun pour notre compte les choses rares, de transformer chacun pour ce qui nous concerne les utilités indirectes en utilités directes, nous nous partageons cette tâche par occupations spéciales. Les uns sont spécialement laboureurs et rien que laboureurs, les autres sont spécialement filateurs et rien que lllateurs, et ainsi de suite. En cela consiste, disonsnous, le fait de la division du travail. C'est un fait dont l'existence ressort avec évidence du premier coup d œil jeté sur la société. Or ce fait seul engendre celui de la production indus-^Irielle économique.
+Il n'en est pas comme nous venons de le supposer pour un instant. Non-seulement l'homme est apte physiologiquement à la division du travail, mais, comme nous le verrons, cette aptitude est la condition même de son existence et de sa subsistance. Au lieu d'être indépendantes, les desiinées de tous les hommes sont solidaires les unes des autres au point de vue de la satisfaction de leurs besoins. Ce n'est pas encore le moment d'examiner le fait de la division du travail dans sa nature et dans son origine ; nous devons, pour l'instant, nous borner à le constater, comme
+Inous avons constaté le fait de la liberté et de la personnalité ^Imorale de l'homme. Ce fait existe, et il consiste en ce qu'au lieu de multiplier chacun pour notre compte les choses rares, de transformer chacun pour ce qui nous concerne les utilités indirectes en utilités directes, nous nous partageons cette tâche par occupations spéciales. Les uns sont spécialement laboureurs et rien que laboureurs, les autres sont spécialement filateurs et rien que lllateurs, et ainsi de suite. En cela consiste, disonsnous, le fait de la division du travail. C'est un fait dont l'existence ressort avec évidence du premier coup d œil jeté sur la société. Or ce fait seul engendre celui de la production indus-^Irielle économique.
 
 33. Il en résulte, en effet, un double problème.
 
@@ -686,7 +705,8 @@ et, suivant que ces décisions auront été bien ou mal prises, le mode de l'app
 il
 
 ,^ 38. Depuis qu'il y a de la richesse sociale et des hommes en I société , la question de la répartition de la richesse sociale entre \^les hommes en société a été débattue. Elle Ta toujours été sur ce terrain qui est le véritable et sur lequel il faut la maintenir.
-Entre tous les systèmes qui se sont produits, il en est deux qui sont illustres, qui ont eu pour champions les deux plus grands esprits de l'antiquité , Platon et Aristote : ce sont le communisme et l'individualisme. Or que disent-ils? — « Lefe biens, dit le communisme, doivent être appropriés en commun. La nature les a donnés à tous les hommes, et non-seulement à ceux qui existent aujourd'hui, mais encore à ceux qui existeront dans l'avenir. Les partager enire les individus, c'est aliéner le patrimoine de la communauté et des générations futures, c'est exposer les hommes qui naîtront après ce partage à se trouver dépouillés des ressources que la Providence leur avait préparées , c'est entraver la poursuite de leur fin et Taccomplissemenl de leur destinée. » — « Les biens, répond l'individualisme , doivent être appropriés individuellement. La nature a fait les hommes inégaux en vertu, en talent. Forcer ceux qui sont laborieux, qui sont habiles, qui sont économes, à mettre en commun le fruit de leur travail, de leur épargne, c'est les dépouiller au profit de ceux qui sont paresseux, maladroits, dissipateurs, c'est les soustraire tous à la responsabilité de la poursuite bonne ou mauvaise de leur fin , de l'accomplissement moral ou immoral de leur destinée. "» Je m'arrête là. Lequel a raison du communisme oU de l'individualisme? N'ont-ils pas tort et raison tout à la- fois l'un et l'autre? Nous n'avons pas encore à vider ^e différend , et je ne veux rien ajouter , pour le moment, qui soit un jugement, qui soit seulement une exposition nlus développée de ces doctrines. J'ai seulement voulu faire 'comprendre quel était au juste l'objet du problème de la propriété envisagé de la manière la plus large et la plus complète.
+Entre tous les systèmes qui se sont produits, il en est deux qui sont illustres, qui ont eu pour champions les deux plus grands esprits de l'antiquité , Platon et Aristote : ce sont le communisme et l'individualisme. Or que disent-ils? — « Lefe biens, dit le communisme, doivent être appropriés en commun. La nature les a donnés à tous les hommes, et non-seulement à ceux qui existent aujourd'hui, mais encore à ceux qui existeront dans l'avenir. Les partager enire les individus, c'est aliéner le patrimoine de la communauté et des générations futures, c'est exposer les hommes qui naîtront après ce partage à se trouver dépouillés des ressources que la Providence leur avait préparées , c'est entraver la poursuite de leur fin et Taccomplissemenl de leur destinée. » — « Les biens, répond l'individualisme , doivent être appropriés individuellement. La nature a fait les hommes inégaux en vertu, en talent. Forcer ceux qui sont laborieux, qui sont habiles, qui sont économes, à mettre en commun le fruit de leur travail, de leur épargne, c'est les dépouiller au profit de ceux qui sont paresseux, maladroits, dissipateurs, c'est les soustraire tous à la responsabilité de la poursuite bonne ou mauvaise de leur fin , de l'accomplissement moral ou immoral de leur destinée. "» Je m'arrête là. Lequel a raison du communisme oU de l'individualisme? N'ont-ils pas tort et raison tout à la- fois l'un et l'autre? Nous n'avons pas encore à vider ^e différend , et je ne veux rien ajouter , pour le moment, qui soit un jugement, qui soit seulement une exposition nlus développée de ces doctrines. J'ai seulement voulu faire
+'comprendre quel était au juste l'objet du problème de la propriété envisagé de la manière la plus large et la plus complète.
 I Or cet objet est essentiellement de fixer les rapports de person--jnes à personnes à propos de l'appropriation de la richesse sociale .^en vue de la coordination des destinées des personnes entre ^'lelles, conformément à la raison et"T la justice. Le fait de l'ap-
 
 1 ;....-. vK-
@@ -707,7 +727,8 @@ J
 
 — u -
 
-avec réconomie politique agilée notamment entre Proudhon et Basliat vers 1848. Proudhon, dans les Contradictions économiques, [soutenait qu'il y a antinomie entre* la justice et l'intérêt; Bastiat, 1 dans les Harmonies économiques, soutint la thèse opposée. Je pense , quant à moi , qu'ils n'ont effectué leur démonstration ni l'un ni l'autre, ÊJLie reprendrai la thèse de Bastiat pour la défendre d'une aut re manièr e. Quoi qu'il en soit, si la questionexisie, il faut la résoudre, et non pas la supprimer en confondant l'une avec l'autre deux sciences distinctes : la théorie de la propriété qui est une science morale et la théorie de l'industrie qui est une science appliquée.
+avec réconomie politique agilée notamment entre Proudhon et
+Basliat vers 1848. Proudhon, dans les Contradictions économiques, [soutenait qu'il y a antinomie entre* la justice et l'intérêt; Bastiat, 1 dans les Harmonies économiques, soutint la thèse opposée. Je pense , quant à moi , qu'ils n'ont effectué leur démonstration ni l'un ni l'autre, ÊJLie reprendrai la thèse de Bastiat pour la défendre d'une aut re manièr e. Quoi qu'il en soit, si la questionexisie, il faut la résoudre, et non pas la supprimer en confondant l'une avec l'autre deux sciences distinctes : la théorie de la propriété qui est une science morale et la théorie de l'industrie qui est une science appliquée.
 
 SECTION II
 
@@ -737,12 +758,14 @@ f.
 
 Les choses valables et échangeables s'appellent aussi marchandises. Le marché est le lieu où s'échangent les marchandises. Le phénomène de la^valeur d'échange se produit donc sur le marché, et c'est sur le marché qu'il faut aller pour étudier la valeur d'échange.
 
-La valeur d'échange laissée à elle-même se produit naturellement sur le marché sous l'empire de la concurrence. Comme acheteurs, les échangeurs demandent à l'enchère, comme vendeurs, ils offrent au rabais, et leur concours amène ainsi une certaine valeur d'échange des marchandises tantôt ascendante, tantôt descendante et tantôt stationnaire. Selon que celte concurrence fonctionne plus ou moins bien , la valeur d'échange se produit d'une manière plus ou moins rigoureuse, ^es marchés les mieux organisés sous le rapport de la concurrence sont ceux où les ventes et achats se font à la criée, par l'intermédiaire d'agents tels qu'agents de change , courtiers de commerce , crieurs , qui les centralisent , de telle sorte qu'aucun échange n'ait lieu sans que les conditions en soient annoncées et connues, et sans que les vendeurs puissent mettre au rabais et les acheteurs à l'enchère. Ainsi fonctionnent les Bourses de fonds publics , les Bourses de commerce, les marchés aux grains, au poisson, etc.
+La valeur d'échange laissée à elle-même se produit naturellement sur le marché sous l'empire de la concurrence. Comme acheteurs, les échangeurs demandent à l'enchère, comme vendeurs, ils offrent au rabais, et leur concours amène ainsi une certaine valeur d'échange des marchandises tantôt ascendante, tantôt descendante et tantôt stationnaire. Selon que celte concurrence fonctionne plus ou moins bien , la valeur d'échange se produit d'une manière plus ou moins rigoureuse, ^es marchés les mieux organisés sous le rapport de la concurrence sont ceux où les ventes et achats se font à la criée, par l'intermédiaire d'agents tels qu'agents de change , courtiers de commerce , crieurs , qui les centralisent , de telle sorte qu'aucun échange n'ait lieu sans que les conditions en soient annoncées et connues, et sans que les vendeurs puissent mettre au rabais et les acheteurs à l'enchère. Ainsi fonctionnent les Bourses de fonds publics , les
+Bourses de commerce, les marchés aux grains, au poisson, etc.
 A côté de ces marchés , il y en a d'autres où la concurrence, quoique moins bien réglée, fonctionne encore d'une manière assez convenable et satisfaisante : tels sont les marchés aux fruits et légumes, à la volaille. Les rues d'une ville où se trouvent des magasins et des boutiques de boulangers, de bouchers, d'épiciers, de tailleurs, de bottiers, sont des marchés d'une organisation un peu plus défectueuse sous le rapport de la concurrence,
 
 -. 49 —
 
-fnais où cependant elle se fait très suffisamment sentir. C'estl encore la concurrence incontestablement qui préside à la fixation 1 de la valeur des consultations de médecins et d'avocats, des! séances de musiciens et de chanteurs, etc. Enfin, le monde peut être considéré comme un vaste marché général composé de divers marchés spéciaux où la richesse sociale se vend et s'achète, et il s'agit pour nous de reconnaître les lois suivant lesquelles ces ventes et achats tendent d'eux-mêmes à se faire. Pour cela, nous supposerons toujours un marché parfaitement organisé sous Le. rapport, de la concurrence, comme en mécanique pure on suppose d'abord des machines sans frottement.
+fnais où cependant elle se fait très suffisamment sentir. C'estl encore la concurrence incontestablement qui préside à la fixation 1 de la valeur des consultations de médecins et d'avocats, des! séances de musiciens et de chanteurs, etc. Enfin, le monde peut être considéré comme un vaste marché général composé de divers marchés spéciaux où la richesse sociale se vend et s'achète, et il s'agit pour nous de reconnaître les lois suivant lesquelles ces ventes et achats tendent d'eux-mêmes à se faire. Pour cela, nous supposerons toujours un marché parfaitement organisé sous
+Le. rapport, de la concurrence, comme en mécanique pure on suppose d'abord des machines sans frottement.
 
 42. Voyons donc comment s'exerce la concurrence sur un mar-
 ché bien organisé, et, pour cela, entrons à la Bourse des fonds publics d'un grand marché de capitaux tel que Paris ou Londres.
@@ -775,7 +798,8 @@ par variations convenues de fr. 05, fr. 25, i fr. 25, 5 francs, 25 francs sur le
 
 43. Nous allons étudier la valeur d'écliange se produisant
 dans ces conditions de concurrence. Les économistes ont, en général , le tort de la considérer beaucoup trop exclusivement telle qu'elle se produit dans des circonstances exceptionnelles.
-Ils ne nous parlent jamais que de diamants, de tableaux de Raphaël , de soirées données par des ténors et des cantatrices à la mode. Un M. de Quincey, cité par M. John Stuart Mill, suppose deux individus voyageant sur le lac Supérieur, dans un bateau à vapeur. L'un possède une boîte à musique ; l'autre, qui est « en route pour une région inhabitée située à 800 milles de la civilisation, ^ s'aperçoit tout à coup qu'en partant de Londres, il a oublié d'acheter un de ces instruments qui ont « le pouvoir magique de calmer les agitations de son àme; y> et il achète au premier sa boîte à musique, au moment où sonne le dernier coup de cloche, au prix de 60 guinées. Assurément, la théorie") doit rendre compte de tous ces cas particuliers. Les lois gêné- ■ raies du marché doivent s'appliquer au marché des diamants, au marché des tableaux de Raphaël , au marché des ténors et des cantatrices. Elles doivent même s'appliquer à un marché qui, comme celui imaginé par M. de Quincey, se compose d'un seul vendeur, d'un seul acheteur et d'un seul objet marchand, avec une seule minute pour faire l'échange. Mais en bonne lo- ; gique, il faut aller du cas général au cas particulier, et non du cas particulier au cas général, comme un physicien qui, pour observer le soleil, choisirait avec soin un temps couvert au lieu de profiter d'un ciel sans nuage.
+Ils ne nous parlent jamais que de diamants, de tableaux de
+Raphaël , de soirées données par des ténors et des cantatrices à la mode. Un M. de Quincey, cité par M. John Stuart Mill, suppose deux individus voyageant sur le lac Supérieur, dans un bateau à vapeur. L'un possède une boîte à musique ; l'autre, qui est « en route pour une région inhabitée située à 800 milles de la civilisation, ^ s'aperçoit tout à coup qu'en partant de Londres, il a oublié d'acheter un de ces instruments qui ont « le pouvoir magique de calmer les agitations de son àme; y> et il achète au premier sa boîte à musique, au moment où sonne le dernier coup de cloche, au prix de 60 guinées. Assurément, la théorie") doit rendre compte de tous ces cas particuliers. Les lois gêné- ■ raies du marché doivent s'appliquer au marché des diamants, au marché des tableaux de Raphaël , au marché des ténors et des cantatrices. Elles doivent même s'appliquer à un marché qui, comme celui imaginé par M. de Quincey, se compose d'un seul vendeur, d'un seul acheteur et d'un seul objet marchand, avec une seule minute pour faire l'échange. Mais en bonne lo- ; gique, il faut aller du cas général au cas particulier, et non du cas particulier au cas général, comme un physicien qui, pour observer le soleil, choisirait avec soin un temps couvert au lieu de profiter d'un ciel sans nuage.
 
 10* LEÇON
 
@@ -853,7 +877,8 @@ D. = a 0.
 
 nous avons trois hypothèses à faire suivant que nous avons a = 1 , <e > 1, a < 1. Mais, d'abord, énonçons un dernier théorème.
 
-Si nous portons dans l'équation ci-dessus les deux valeurs de D^ et Oa fournies par les équations
+Si nous portons dans l'équation ci-dessus les deux valeurs de
+D^ et Oa fournies par les équations
 
 il vient
 
@@ -894,18 +919,21 @@ marché. Aux prix d'équilibre -— et // , la quantité D. = 0^ de
 
 48. Mais soit a ^ 1, D. ^ 0. , 0^ ^ D^ .
 
-La première idée qui se présente est de reprendre ici purement et simplement le raisonnement que nous avons fait à la Bourse à propos de la rente. Ce serait une très grosse erreur.
+La première idée qui se présente est de reprendre ici purement et simplement le raisonnement que nous avons fait à la
+Bourse à propos de la rente. Ce serait une très grosse erreur.
 Nous avions à la Bourse des acheteurs de rente et des vendeurs de rente, des demandeurs et des offreurs; une hausse dans le prix de la rente ne pouvait que diminuer la demande et augmenter l'offre; une baisse ne pouvait qu'augmenter la demande
 
 et diminuer l'offre. Ici , nous avons des échangeurs, des demandeurs de (A) contre (B) et des demandeurs de (B) contre (A)^ pour qui cette demande est le fait principal, et pour qui l'offre, comme nous l'avons fait remarquer, n'est qu'un fait accessoire.
 Or cette circonstance modifie tout.
 
 Sans doute , il faudra toujours faire la hausse de p^ (ou la baisse de py^ ) si D. est plus grand que 0^ , ou faire au contraire la hausse de p^ (ou la baisse de p^ ) si c'est \ qui est plus grand que Ob . Sans doute aussi, pour ce qui concerne la demande, le raisonnement précédent subsistera. Lorsque le prix augmente^ la demande ne peut pas augmenter, elle ne peut que diminuer.
-Et lorsque le prix diminue , la demande ne peut pas diminuer, elle ne peut qu'augmenter. Ainsi , une hausse de p^ , qui sera une baisse de p^ , ne peut que faire diminuer D^ et faire augmenter Dj, ; au contraire, une hausse de p^ , qui sera une baisse de p^ , ne peut que faire diminuer Dj, et faire augmenter D, . Mais que deviendront 0^ et 0^ ? C'est ce qu'il est impossible de dire. 0, est égal au produit de \ par p^ . Or si l'un des deux facteurs, py^ , diminue ou augmente, l'autre facteur, Dj, , augmente ou diminue par cela seul. De même Oj^ est égal au produit de D, par j»g . Or selon que p^ augmente ou diminue, D^ diminue ou augmente par cela même. Comment savoir, par conséquent, si l'on s'achemine vers l'équilibre ?
+Et lorsque le prix diminue , la demande ne peut pas diminuer, elle ne peut qu'augmenter. Ainsi , une hausse de p^ , qui sera une baisse de p^ , ne peut que faire diminuer D^ et faire augmenter Dj, ; au contraire, une hausse de p^ , qui sera une baisse de p^ , ne peut que faire diminuer Dj, et faire augmenter D, . Mais que deviendront 0^ et 0^ ? C'est ce qu'il est impossible de dire. 0, est égal au produit de \ par p^ . Or si l'un des deux facteurs, py^ , diminue ou augmente, l'autre facteur, Dj, , augmente ou diminue par cela seul. De même Oj^ est égal au produit de
+D, par j»g . Or selon que p^ augmente ou diminue, D^ diminue ou augmente par cela même. Comment savoir, par conséquent, si l'on s'achemine vers l'équilibre ?
 
 i/
 
-IV LEÇON Courbes de demande effective.
+IV LEÇON
+Courbes de demande effective.
 
 Sommaire : — Fait de la diminution de la demande effective en raison de Taugmentation du prix. Courbes ou équations de demande partielle en fonction du prix. Courbes ou équations de demande totale. Les courbes de demande sont en même temps courbes d'offre. Hyperboles de la quantité existante.
 Position intermédiaire des courbes de demande entre les axes de coordonnées et les hyperboles de la quantité existante.
@@ -963,7 +991,8 @@ Si notre homme va lui-même sur le marché , il peut laisser ses dispositions à
 Hais si, par exemple, il était empêché de se rendre en personne sur le marché, ou si, pour une raison ou pour une autre, il devait donner sa commission à un ami ou ses ordres à un agent, il devrait prévoir toutes les valeurs possibles de p^ , depuis zéro jusqu'à l'infini, et déterminer en conséquence toutes les valeurs correspondantes de d^ , en les exprimant d'une manière quelconque. Or toutes les personnes quelque peu habituées au calcul savent qu'il y a un double moyen de fournir cette expression mathématique.
 
 51. Soient deux axes de coordonnées (Fig. 1), un axe despri^
-Op et un axe des demandes Od, Sur Taxe des prix je porte, à partir de l'origine 0, les longueurs Op\ , 0/?"^ ... correspondant aux divers prix possibles de l'avoine en blé ou de (A) en (B)^ Sur Taxe des demandes je porte, à partir de la même origine 0, la longueur Oa^j^ , correspondant à la quantité d'avoine ou de (A) qui sera demandée par notre porteur de blé ou de (B) au prix de zéro ; et, sur des parallèles à cet axe des demandes menées par les points /^'^ ,/>", ... je porte, à partir de ces points, des longueurs />', a\ , jo''^ a^\ ... correspondant aux quantités respectives d'avoine ou de (A) qui seront demandées aux prix respectifs p\ , j»"a ... La longueur Oa^j^ représentera le prix auquel notre porteur de blé ou de (B) ne demandera plus d'avoine ou de (A).
+Op et un axe des demandes Od, Sur Taxe des prix je porte, à partir de l'origine 0, les longueurs Op\ , 0/?"^ ... correspondant aux divers prix possibles de l'avoine en blé ou de (A) en (B)^
+Sur Taxe des demandes je porte, à partir de la même origine 0, la longueur Oa^j^ , correspondant à la quantité d'avoine ou de (A) qui sera demandée par notre porteur de blé ou de (B) au prix de zéro ; et, sur des parallèles à cet axe des demandes menées par les points /^'^ ,/>", ... je porte, à partir de ces points, des longueurs />', a\ , jo''^ a^\ ... correspondant aux quantités respectives d'avoine ou de (A) qui seront demandées aux prix respectifs p\ , j»"a ... La longueur Oa^j^ représentera le prix auquel notre porteur de blé ou de (B) ne demandera plus d'avoine ou de (A).
 
 Cela fait, les dispositions à Tenchère du porteur (1) de (B) sont exprimées soit géométriquement par la courbe a^i Opi menée par les points a^,! » «'i > «"i ••• ^p,i ? soit algébriquement par l'équation
 d^ z=z f^j^ [p,,] Aq cette courbe. La courbe a,, | a^,^ s'obtient par le
@@ -987,7 +1016,9 @@ la forme a^.! ^i «i ^\ ••• %i (Fig- ^)' Il en sera de même de tous les a
 comme sensiblement continue. En effet, lorsqu'il se produira une augmentation très petite du prix, Tun au moins des por* teurs de (B), sur le grand nombre^ arrivant à la limite qui l'oblige à se priver d'un cheval , il se produira aussi une diminution très petite de la demande totale.
 
 53. Dans ces conditions, la courbe Aj Ap donne donc la quan-
-tité effectivement demandée de (A) en fonction du prix de (A)^ Par exemple, pour un prix j»3„,, représenté par l'abscisse 0/?^„ du point A^, la demande effective est Dj^, représentée par l'ordonnée ODg ,n du même point A^ . D'ailleurs lorsque la demande effective de (A) en (B) sera D^^ , au prix p^^ , l'offre effective, de (B) contre (A) sera par cela même 0^,^ = D^.m/'a.m (^5) , représentée par le rectangle Od^^k^p^^ des coordonnées OD,,^^ ^P»,m » 6" sa surface. Ainsi la courbe A^ Ap donne à la fois la demande de (A) et l'offre de (B) en fonction du prix de (A) en (B). De même la courbe B^ Bp donne à la fois la demande de (B) et l'offre de (A) en fonction du prix de (B) en (A).
+tité effectivement demandée de (A) en fonction du prix de (A)^
+Par exemple, pour un prix j»3„,, représenté par l'abscisse 0/?^„ du point A^, la demande effective est Dj^, représentée par l'ordonnée ODg ,n du même point A^ . D'ailleurs lorsque la demande effective de (A) en (B) sera D^^ , au prix p^^ , l'offre effective, de (B) contre (A) sera par cela même 0^,^ = D^.m/'a.m (^5) , représentée par le rectangle Od^^k^p^^ des coordonnées OD,,^^ ^P»,m » 6" sa surface. Ainsi la courbe A^ Ap donne à la fois la demande de (A) et l'offre de (B) en fonction du prix de (A) en (B). De même la courbe B^ Bp donne à la fois la demande de
+(B) et l'offre de (A) en fonction du prix de (B) en (A).
 
 54. Soit Qb la quantité totale de (B) existant sur le marché entre
 les mains des porteurs de celle marchandise, et soit Q'i^ Q^^ Q!\ l'hyperbole équilatère rapportée à ses asymptotes dont l'équation est a?î/ = Qb . Prolongeons la ligne p^^^^k^ jusqu'à la rencontre de cette hyperbole au point Q^, , et menons la parallèle à l'axe des X ou des prix ^% . La surface Q^ du rectangle O/^Q^ p^^^ représente la quantité totale de (B) apportée sur le marché ; la surface \mP^.m du rectangle OD^^^A^p,,^ représente la portion qui serait cédée en échange de (A) au prix jo^ „, ; et par conséquent la surface Y du rectangle D^^^/ÎQ^ A„, soit Qj, — \^p,^^ , représente la portion qui serait remportée du marché et gardée par les porteurs au même prix p^^^ . Or, de toute manière, on aura toujours, entre les quantités Qb ? i^a » I^a ^^ ^ ? ^^ relation
@@ -1003,7 +1034,8 @@ Elles coupent généralement Taxe des demandes. En effet, la quantité d'une mar
 
 Elles coupent généralement l'axe des prix. En effet, on peut généralement supposer un prix assez élevé, mais non infini, auquel une marchandise quelconque n'est plus demandée par personne même en quantité iftfiniment petite. Si, par exemple, l'avoine coûtait 1 milliard en blé , il est à croire qu'à moins de circonstances très exceptionnelles , personne na nourrirait plus de chevaux.
 
-Et toutefois on ne peut, en somme, rien énoncer d'absolu à cet égard. C'est un cas qui peut parfaitement se présenter que celui où la marchandise (B) s'offre à tout prix, soit en totalité soit en partie, et où par conséquent la courbe de demande Aj Ap se confond, soit en totalité soit en partie, avec l'hyperbole Q'b Qb Q"b ^" *^^^ quelque autre hyperbole intérieure. C'est pourquoi, afin de ne rien préjuger, nous considérerons les courbes de demande comme susceptibles de prendre toutes les positions entre les axes de coordonnées et les hyperboles de la quantité existante.
+Et toutefois on ne peut, en somme, rien énoncer d'absolu à cet égard. C'est un cas qui peut parfaitement se présenter que celui où la marchandise (B) s'offre à tout prix, soit en totalité soit en partie, et où par conséquent la courbe de demande
+Aj Ap se confond, soit en totalité soit en partie, avec l'hyperbole Q'b Qb Q"b ^" *^^^ quelque autre hyperbole intérieure. C'est pourquoi, afin de ne rien préjuger, nous considérerons les courbes de demande comme susceptibles de prendre toutes les positions entre les axes de coordonnées et les hyperboles de la quantité existante.
 
 12' LEÇON
 
@@ -1016,7 +1048,8 @@ Solution algébrique. Combinaison des deux solutions par la construction des cou
 56. Nous connaissons à présent complètement le rapport di-
 rect et immédiat qui lie la demande effective d'une marchandise à son prix en une autre marchandise , ou du moins nous connaissons la nature de ce rapport et nous en concevons une expression mathématique.
 
-Ainsi, pour la marchandise (A), ce rapport serait exprimé géométriquement par la courbe. A^ Ap ,ou algébriquement par Téquation de cette courbe
+Ainsi, pour la marchandise (A), ce rapport serait exprimé géométriquement par la courbe. A^ Ap ,ou algébriquement par
+Téquation de cette courbe
 
 D. = F.(/'.)(52).
 
@@ -1076,7 +1109,8 @@ ce seront les courbes KLM, NPQ dont l'intersection avec les pre-
 
 mières, aux points A et B, fournira précisément les rectangles dont il a été parlé ci-dessus.
 
-Il est facile de se rendre compte de ce que sont ces courbes KLM, NPQ , qui sont pointillées sur la flgure , et de la manière dont se fait leur construction.
+Il est facile de se rendre compte de ce que sont ces courbes
+KLM, NPQ , qui sont pointillées sur la flgure , et de la manière dont se fait leur construction.
 
 La première KLM est la courbe d'offre de (A) , non plus confondue avec la courbe de demande de (B) et donnant Toffre de
 
@@ -1092,11 +1126,13 @@ Elle part de zéro pour un prix infiniment grand de (B) en (A) correspondant à 
 
 l'origine pour revenir à zéro pour un prix ON de (B) en (A) inverse du prix OAp de (A) en (B) abscisse du point Ap où la courbe A^ A^^ coupe Taxe des prix.
 
-.11 va sans dire que cette forme particulière des courbes KLM, NPQ est essentiellement relative à la forme particulière des courbes B^ Bp , A^, Ap . Ces dernières étant supposées autres qu'elles ne sont, les premières seraient elles-mêmes entièrement différentes. Quoi qu'il en soit, dans les données qui sont les nô-
+.11 va sans dire que cette forme particulière des courbes KLM,
+NPQ est essentiellement relative à la forme particulière des courbes B^ Bp , A^, Ap . Ces dernières étant supposées autres qu'elles ne sont, les premières seraient elles-mêmes entièrement différentes. Quoi qu'il en soit, dans les données qui sont les nô-
 
 , très, la courbe B^ Bp rencontre en s'abaissant, après avoir passé le^ôint de maximum B„, la courbe pointillée NPQ au moment
 
-' où cette courbe s'élève de zéro à son maximum F; et, par conséquent, la courbe A^ Ap rencontre en s'abaissant elle aussi, avant de passer par le point de maximum A^^, la courbe pointillée KLM au moment où cette courbe s'abaisse de son maximum L à zéro,
+' où cette courbe s'élève de zéro à son maximum F; et, par conséquent, la courbe A^ Ap rencontre en s'abaissant elle aussi, avant de passer par le point de maximum A^^, la courbe pointillée KLM au moment où cette courbe s'abaisse de son maximum
+L à zéro,
 
 60. Or, d'après toutes ces dispositions, il est évident que si
 au point A les deux courbes A^, Ap et KLM se rencontrent, à droite ou à gauche de ce point, au contraire, la courbe A^ A est inférieure ou supérieure à la courbe KLM; et que de même si au point B les deux courbes B^, Bp et NPQ se rencontrent, à droite ou à gauche de ce point, la courbe Bj Bp est, au contraire, ivférieure ou supérieure à la courbe NPQ.
@@ -1145,7 +1181,8 @@ et des courbes
 mais il y a lieu de discuter cette solution.
 
 63. Nous ne la discuterons pas pour tous les cas possibles,
-ce qui serait beaucoup trop long et d'ailleurs prématuré, mais seulement pour le cas général assez simple auquel se rapporte notre figure. Lorsqu'on cherche l'équation empirique d'une courbe par la méthode d'interpolation, on essaye successivement de l'obtenir algébriquement du premier, du second, du troisième degré, et ainsi de suite. Nous avons supposé, dans notre figure, les courbes Aj Ap , B^ Bp algébriques du second degré, par conséquent continues , et n'otîrant aussi qu'un seul maximum pour les rectangles des coordonnées D^ p^^ , D^^ /j^ entre le point pour lequel D, = OA^ , j»a = , et celui pour lequel p^ = OAp , D^ == 0, entre le point pour lequel D^ = OB^, , ;î^ = 0, et celui pour lequel Pi^ = OBp , D^ = . Nous n'avons d'ailleurs à considérer que la partie de ces courbes comprise dans l'angle des coordonnées positives, et, dans cet angle, que la partie comprise entre les points A^ et Ap , entre les points B^j et Bp . Cela ressort très évidemment de la nature même du, fait de l'échange. Dans cette hypothèse , les courbes KLM, NPQ sont des courbes algébriques du troisième degré, continues, et n'offrant qu'un seul maximum pour les ordonnées. Or , même dans ce cas ainsi défini et limité, il y a matière à une discussion intéressante.
+ce qui serait beaucoup trop long et d'ailleurs prématuré, mais seulement pour le cas général assez simple auquel se rapporte notre figure. Lorsqu'on cherche l'équation empirique d'une courbe par la méthode d'interpolation, on essaye successivement de l'obtenir algébriquement du premier, du second, du troisième degré, et ainsi de suite. Nous avons supposé, dans notre figure, les courbes Aj Ap , B^ Bp algébriques du second degré, par conséquent continues , et n'otîrant aussi qu'un seul maximum pour les rectangles des coordonnées D^ p^^ , D^^ /j^ entre le point pour lequel D, = OA^ , j»a = , et celui pour lequel p^ = OAp ,
+D^ == 0, entre le point pour lequel D^ = OB^, , ;î^ = 0, et celui pour lequel Pi^ = OBp , D^ = . Nous n'avons d'ailleurs à considérer que la partie de ces courbes comprise dans l'angle des coordonnées positives, et, dans cet angle, que la partie comprise entre les points A^ et Ap , entre les points B^j et Bp . Cela ressort très évidemment de la nature même du, fait de l'échange. Dans cette hypothèse , les courbes KLM, NPQ sont des courbes algébriques du troisième degré, continues, et n'offrant qu'un seul maximum pour les ordonnées. Or , même dans ce cas ainsi défini et limité, il y a matière à une discussion intéressante.
 
 64. Nous avons raisonné comme si A^, Ap et KLM, d'une part,
 comme si B^ Bp et NPQ, d'autre part, ne se rencontraient qu'en un seul point A et en un seul point B. Mais tout d'abord il convient de remarquer que ces courbes pourraient ne pas se rencontrer du tout. Si, en effet, la courbe B^ Bp aboutissait à l'axe des prix en un point situé en deçà du point N , elle ne rencontrerait pas la courbe NPQ . Dans ce cas-lâ d'ailleurs la courbe KLM quitterait elle-même l'axe des prix en un point situé au delà
@@ -1186,7 +1223,9 @@ demande et les courbes d'offre, qu'un seul point d'intersection, et celui où il
 dans les courbes A^ Ap , B'^ B'p et dont les hauteurs seraient inversement égales à leurs surfaces Mais ces trois solutions ontelles la même valeur?
 
 66. Parmi les trois systèmes, si nous examinons d'abord ceux
-qui se rapportent aux points A' et B', A" et B", nous nous retrouvons dans des conditions identiques à celles du système relatif aux points A et B dans le cas d'une solution unique (60). A droite ou à gauche du point A', où les deux courbes A^ Ap el K'L'M' se rencontrent, la courbe A^ Ap est inférieure ou supérieure à la courbe K'L'M'; et de même, à droite ou à gauche du point B', où les deux courbes B'^ B'p et NPQ se rencontrent, la courbe B'd B' est inférieure ou supérieure à la courbe NPQ. A droite ou à gauche du point A" la courbe A^, A est inférieure ou supérieure à la courbe K'L'M' ; et, de même encore, à droite ou à gauche du point B" la courbe B'^j B'p est inférieure ou supérieure à la courbe NPQ.
+qui se rapportent aux points A' et B', A" et B", nous nous retrouvons dans des conditions identiques à celles du système relatif aux points A et B dans le cas d'une solution unique (60). A droite ou à gauche du point A', où les deux courbes A^ Ap el
+K'L'M' se rencontrent, la courbe A^ Ap est inférieure ou supérieure à la courbe K'L'M'; et de même, à droite ou à gauche du point
+B', où les deux courbes B'^ B'p et NPQ se rencontrent, la courbe B'd B' est inférieure ou supérieure à la courbe NPQ. A droite ou à gauche du point A" la courbe A^, A est inférieure ou supérieure à la courbe K'L'M' ; et, de même encore, à droite ou à gauche du point B" la courbe B'^j B'p est inférieure ou supérieure à la courbe NPQ.
 
 Dans les deux cas, au-delà du point d'équilibre, l'office de la marchandise est supérieure à sa demande, ce qui doit amener une baisse de prix, c'est-à-dire un retour vers le point d'équilibre.
 Dans les deux cas, en deçà du point d'équilibre, la demande de la marchandise est supérieure à son offre , ce qui doit amener une hausse de prix, c'est-à-dire un acheminement vers le point d'équilibre. On peut donc exactement comparer cet équilibre à celui d'un corps dont le point de suspension est au-dessus du centre de gravité sur une ligne verticale , de telle sorte que ce centre de gravité, s'il était éloigné de la verticale, y reviendrait de luimême par la seule force dé la pesanteur. C'est un équilibre stable. •
@@ -1197,18 +1236,21 @@ point A la courbe A^ A est supérieure à la courbe K'L'M' , à gauche elle lui 
 libre, Voffre de la marchandise est supérieure à sa demande^ ce qui doit amener une baisse de prix, c'est-à-dire encore un éioignement du point d'équilibre. Cet équilibre est donc exactement comparable à celui d'un corps dont le point de suspension est au-dessous du centre de gravité sur une ligne verticale, de telle sorte que, si ce centre de gravité vient à quitter la verticale, il s'en éloigne de plus en plus pour n'y revenir de lui-même, et par la seule force de la pesanteur, qu'en se plaçant au-dessous du point de suspension. C'est un équilibre instable,
 
 68. En réalité, les systèmes A', B' et A", B" constituent donc
-seuls deux solutions du problème, et le système A,B ne marque que le point de séparation et la limite du champ respectif de chacune de ces deux solutions. Au delà de p^ le prix de (B) en (A) tend vers le prix d'équilibre p'\ , abscisse du point B" ; endeçà, il tend vers le prix p\ abscisse du point B'. Corrélativement, en deçà de p^ le prix de (A) en (B) tend vers le prix d'équilibre p'\ , abscisse du point A"; au-delà, il tend vers le prix p\ , abscisse du point A'.
+seuls deux solutions du problème, et le système A,B ne marque que le point de séparation et la limite du champ respectif de chacune de ces deux solutions. Au delà de p^ le prix de (B) en
+(A) tend vers le prix d'équilibre p'\ , abscisse du point B" ; endeçà, il tend vers le prix p\ abscisse du point B'. Corrélativement, en deçà de p^ le prix de (A) en (B) tend vers le prix d'équilibre p'\ , abscisse du point A"; au-delà, il tend vers le prix p\ , abscisse du point A'.
 
 Cette éventualité correspond, comme il est facile de le reconnaître, au cas où il se trouve , par la nature des marchandises, qu'une quantité relativement grande de (A) demandée à un prix relativement petit de (A) en (B) peut équivaloir à une quantité relativement petite de (B) demandée à un prix relativement grand de (B) en (A), en même temps qu'une quantité relativement petite de (A) demandée à un prix relativement grand de
 
-(A) en (B) peut aussi équivaloir à une quantité relativement grande de (B) demandée à un prix relativement petit de (B) en (A). Alors, suivant que l'enchère commencera par un prix faible de (A) en (B) et fort de (B) en (A), ou par un prix faible de
+(A) en (B) peut aussi équivaloir à une quantité relativement grande de (B) demandée à un prix relativement petit de (B) en
+(A). Alors, suivant que l'enchère commencera par un prix faible de (A) en (B) et fort de (B) en (A), ou par un prix faible de
 
 (B) en (A) et fort de (A) en (B), elle aboutira au premier ou au second de ces deux équilibres. Théoriquement, nous sommes forcés d'admettre l'éventualité comme possible pour deux marchandises s'échangeant l'une contre l'autre en nature ; nous verrons plus tard si elle l'est encore pour plusieurs marchandises s'échangeant les unes contre les autres avec intervention de monnaie.
 
 69. Jusqu'ici, nous avons supposé,\ dans toute cette discus-
 sion, que les courbes de demande A^ Ap , B^ Bp , B'^ B'p coupaient les deux axes de coordonnées. Sans sortir des données de notre hypothèse générale, il convient d'examiner le cas extrême où les courbes de demande, se confondant avec l'hyperbole de la quantité existante, seraient asymptotes à ces axes.
 
-Si, par exemple, A^ Ap se confondait avec l'hyperbole D, p^ = Qb , la marchandise (B) étant offerte à tout prix, l'équation
+Si, par exemple, A^ Ap se confondait avec l'hyperbole D, p^ =
+Qb , la marchandise (B) étant offerte à tout prix, l'équation
 
 F.(P.) = F,' '
 
@@ -1255,7 +1297,8 @@ Q. ^ = Qb ^b •
 
 Et, en effet, comme on le reconnaît bien aisément, cette égalité des quantités existantes et des quantités échangées représenterait alors l'égalité même de l'offre et de la demande effectives des deux marchandises.
 
-14» LEÇON Courbes d'tdilité ou de besoin.
+14» LEÇON
+Courbes d'tdilité ou de besoin.
 
 Sommaire : — Circonstance déterminante du point de départ des courbes de demande partielle : utilité d'extension. Circonstance déterminante de Tinclinaison et du point d'arrivée : utilité' d'intensité. Influence de la quantité possédée.
 Hypothèse d'une unité de mesure de l'utilité ou du besoin. Construction des courbes d'utilité ou de besoin. Elles sont courbes d'utilité effective et de rareté en fonction de la quantité possédée.
@@ -1301,9 +1344,11 @@ représentée par la longueur q^ p = Op^ . La courbe a^ | «^ 4 serait,
 
 Tout cela posé , l'utilité exlensive et intensive de (A), pour le porteur (1) de (B), étant représentée géométriquement par la
 courbe a, | «^ ^ et algébriquement par Téqualion r, = ç?, ^ ( q^ )
-^e cette courbe; Futilité extensive et intensive de (B), pour ce même porteur, étant exprimée géométriquement par la courbe A.4 i^q,i ®^ algébriquement par l'équation r^ = <p^/^ [qh) ^^ ^^^^^ courbe; d'ailleurs la quantité q^ , représentée par la longueur Oq^ , étant la quantité de (B) possédée par ce porteur (1), voyons si nous pouvons préciser ce que sera sa demande de (À) pour un prix quelconque.
+^e cette courbe; Futilité extensive et intensive de (B), pour ce même porteur, étant exprimée géométriquement par la courbe
+A.4 i^q,i ®^ algébriquement par l'équation r^ = <p^/^ [qh) ^^ ^^^^^ courbe; d'ailleurs la quantité q^ , représentée par la longueur Oq^ , étant la quantité de (B) possédée par ce porteur (1), voyons si nous pouvons préciser ce que sera sa demande de (À) pour un prix quelconque.
 
-15- LEÇON Théorème de la saiisf action maximum.
+15- LEÇON
+Théorème de la saiisf action maximum.
 
 Sommaire : — L*échange s'opère en vue de la satisfaction maximum des4)esoins.
 L'échange d'une quantité Of^ de (B) contre une quantité d^ de (Â), après lequel le rapport de la rareté de (A) à la rareté de (B) est égal au prix p^ , est avantageux.
@@ -1358,7 +1403,8 @@ notre individu a diminué la rareté de (A) et augmenté la rareté de (B). C'es
 
 supérieur au prix p^ est devenu égal à ce prix. Or je dis d'abord que, dans ces conditions, tous les échanges partiels ont été avantageux , quoique de moins en moins avantageux , depuis le premier jusqu'au s'^'"® .
 
-Soient en effet Od\ et j^ y' deux longueurs portées sur Od^ et Çf^ y , l'une au-dessus du point , l'autre au-dessous du point
+Soient en effet Od\ et j^ y' deux longueurs portées sur Od^ et
+Çf^ y , l'une au-dessus du point , l'autre au-dessous du point
 
 d
 q^, , et représentant l'une la quantité — ^ de (A), l'autre la quantité — ^ de (B) échangées dans le premier échange partiel. Ce premier échange fait, le rapport des raretés diminué est encore, par hypothèse, supérieur au prix, et l'on a, en appelant r^ et r^ ces raretés,
@@ -1470,7 +1516,8 @@ C'est précisément l'équation de la courbe «dj^p,! de demande de (A) en (B) p
 thématiquement déterminable si les équations r^ = ^^ | { q„) ^
 Ti, = (p^j^^ ( q^ ) l'étaient elles-mêmes; c'est parce qu'elles ne le sont pas que l'équation d^ = f^^ ( p^ ) est empirique.
 
-16» LEÇON Discussion des courbes de demande.
+16» LEÇON
+Discussion des courbes de demande.
 
 Sommaire : — Demande au prix nul : elle est égale à l'utilité d'extension. Prix auquel la demande de (A) est nulle. Prix auquel l'ofifre de (B) est égale à la quantité possédée. Condition de l'offre égale à la quantité possédée : rencontre de l'hyperbole de la quantité possédée et de la courbe de demande ; l'hyperbole est courbe de demande entre les points d'intersection. Diminution de la quantité possédée. Augmentation.
 
@@ -1515,7 +1562,8 @@ que notre porteur (1) de (B) ne demande pas de (A), voyons à reconnaître celle
 
 (*) VuA ( ^. ) =P. VhA ( ^b - < />a ) y
 
-(2) . duPu = 9h' Elle devient alors
+(2) . duPu = 9h'
+Elle devient alors
 
 (3) ^.,i(^.)=P.^m(0)
 
@@ -1542,7 +1590,8 @@ d, <P..i ( ^a ) = O^b X O^r.i .
 
 Celte équation est une équation de condition qui peut être traduite en ces termes : — Pour que Voffre d'une des deux marchandises puisse être égale à la quantité possédée de cette marchandise, il faut qu*on puisse inscrire dans la courbe de besoin de la marchandise à demander un rectangle égal en surface au rectangle fait ^ur la quantité possédée de la marchandise à offrir pour hauteur et sur l'intensité du besoin maximum de cette marchandise pour base.
 
-Or cette condition n'est pas toujours remplie; elle ne Test pas notamment dans notre exemple. On peut d'ailleurs la remplacer par une autre. L'ensemble des équations (1) et (2) représente, en définitive, l'intersection de Thyperbole de la quantité possédée de (B), rfg /)^ = ^5 , avec la courbe de demande partielle de (A) , d^ = ^ 4 (/?«). Ces deux courbes ne se rencontrent pas toujours : elles ne se rencontrent pas notamment dans le cas de notre porteur.
+Or cette condition n'est pas toujours remplie; elle ne Test pas notamment dans notre exemple. On peut d'ailleurs la remplacer par une autre. L'ensemble des équations (1) et (2) représente, en définitive, l'intersection de Thyperbole de la quantité possédée de (B), rfg /)^ = ^5 , avec la courbe de demande partielle de
+(A) , d^ = ^ 4 (/?«). Ces deux courbes ne se rencontrent pas toujours : elles ne se rencontrent pas notamment dans le cas de notre porteur.
 
 86. Cette observation en amène une autre fort importante.
 Supposons que l'équation de condition pût être satisfaite, et que la courbe de demande rencontrât l'hyperbole de la quantité possédée aux points q\ et q^\ (Fig. 1). L'otîre de (B) serait égale à la quantité possédée q^^ pour les prix représentés par les abscisses des points q\ et q^\ . Elle le serait également pour les prix intermédiaires. Il semble même, d'après la combinaison des équations ou des courbes, que, pour les prix intermédiaires,
@@ -1577,7 +1626,8 @@ Ainsi : — L'utilité des deux marchandises ne variant pas, pour un porteur de 
 
 de la première marchandise et de l'axe des prix s'éloigne de Vorigine des coordonnées. Dès que cette quantité possédée est égale à l'utilité d'extension j la courbe de demande est asymptote à l'axe des prix.
 
-On s'explique parfaitement qu'il en doit être ainsi. On Toit d'ailleurs combien nous avons eu raison de ne rien affirmer prématurément sur la forme des courbes de demande totale (55). Nous pourrions à présent affirmer qu'elles coupent toujours l'axe des demandes, aucune marchandise n'ayant une utilité d'extension totale infinie. Mais quant à l'asymptotisme à l'axe des prix, il doit être considéré comme un fait ordinaire et fréquent puisqu'il a lieu dès que , parmi les porteurs d'une marchandise, il y en a un seul qui possède de cette marchandise une quantité suffisante à la satisfaction de tous ses besoins à discrétion.
+On s'explique parfaitement qu'il en doit être ainsi. On Toit d'ailleurs combien nous avons eu raison de ne rien affirmer prématurément sur la forme des courbes de demande totale
+(55). Nous pourrions à présent affirmer qu'elles coupent toujours l'axe des demandes, aucune marchandise n'ayant une utilité d'extension totale infinie. Mais quant à l'asymptotisme à l'axe des prix, il doit être considéré comme un fait ordinaire et fréquent puisqu'il a lieu dès que , parmi les porteurs d'une marchandise, il y en a un seul qui possède de cette marchandise une quantité suffisante à la satisfaction de tous ses besoins à discrétion.
 
 17\ LEÇON
 
@@ -1649,7 +1699,8 @@ Ph P*r ô~ • E*^® deviendrait ainsi
 
 <P.A ( ?aj —0,)=P, Ç'b.l ( 9bA -»- ^. Pa ) ,
 
-équation qui n'est autre chose que l'équation (2) dans laquelle d^ est remplacé par — o^ . Ainsi, l'équation (2) de demande de (A) est équation d'offre de (A) pour les valeurs négatives de d^ .
+équation qui n'est autre chose que l'équation (2) dans laquelle d^ est remplacé par — o^ . Ainsi, l'équation (2) de demande de
+(A) est équation d'offre de (A) pour les valeurs négatives de d^ .
 On démontrerait de même que l'équation (1) de demande de (B) est équation d'offre de (B) pour les valeurs négatives de rf^ • Or, les prix étant essentiellement positifs, quand d^ est positif, o^ = d^p^ est positif et, par conséquent, d^=^ — o^ est négatif; et quand d^ est négatif, o^ = d^^ p^ est négatif et par conséquent, d^ = — Og est positif. On démontrerait de même que , quand rfg esi positif d^ est négatif, et que, quand d^ est négatifs d^^ est positif.
 
 Ainsi : — Si la demande de l'une des deux marchandises est positive pour un certain prix, la demande de Vautre est négative, c'est-à-dire que son offre est positive , pour le prix correspondante
@@ -1717,7 +1768,8 @@ En ce qui concerne D^ , cette quantité est positive pour p^=0] elle décroît i
 Quant à 0^ , celte quantité est nulle pour p^ = 0, et même pour certaines valeurs positives de p^ ; puis elle croît si p^ croît, mais non pas indéfiniment : elle passe par un maximum au moins, puis décroît si p^ croît toujours; et elle est nulle pour /?g = 00 . Dans ces conditions , et à moins que D^ ne devienne nul avant que 0^ ait cessé de l'être , auquel cas il n'y a pas de solution, il existe au moins une certaine valeur de p^ pour laquelle 0^ et D^, sont égaux. Pour trouver cette valeur, il faut augmenter p^ si on a D^ > 0^ et diminuer p^ si on a D^ < 0, .
 On reconnaît la loi de l'offre et de la demande effectives.
 
-18« LEÇON De la rareté ou de la cause de la valeur d'échange.
+18« LEÇON
+De la rareté ou de la cause de la valeur d'échange.
 
 SouHAiRB : — Définition analytique de l'échange. La rareté est la cause de la valeur d'échange. Valeur d'échange, fait relatif; rareté, fait absolu. 11 n'y a que des raretés individuelles. Variation des prix de deux marchandises l'une en l'autre; quatre causes de variation ; possibilité de vérifier ces causes. Loi de variation des prix d'équilibre.
 
@@ -1741,13 +1793,15 @@ libre, r. ^ , r^ ^ , r^ g , r^^^i , ^,3 , ^b.3 ••• étant les raretés des
 
 —
 
-'•.,4 '•b.î
+'•.,4
+'•b.î
 
 ^.3 ^b,3
 
 ^a ^,1
 
-'•b.î '•a.8
+'•b.î
+'•a.8
 
 :
 
@@ -1773,7 +1827,8 @@ Soit autrement :
 Les valeurs d'échange sont proportionnelles aux raretés,
 
 98. Nous sommes ici parvenus, en ce qui concerne l'échange
-de deux marchandises entre elles, au but que nous nous étions assigné au début de cette théorie mathématique de l'échange (40) et qui était d'arriver à la rareté en partant de la valeur d'échange , au lieu d'arriver à la valeur d'échange en partant de la rareté comme nous l'avions fait dans la première section consacrée à l'objet et aux divisions de l'économie politique et sociale.
+de deux marchandises entre elles, au but que nous nous étions assigné au début de cette théorie mathématique de l'échange
+(40) et qui était d'arriver à la rareté en partant de la valeur d'échange , au lieu d'arriver à la valeur d'échange en partant de la rareté comme nous l'avions fait dans la première section consacrée à l'objet et aux divisions de l'économie politique et sociale.
 En effet, la rareté telle que nous l'avons ici, c'est-à-dire l'intensité du dernier besoin satisfait, se confond rigoureusement avec la rareté telle que nous l'avons définie précédemment (21) par la double condition de l'utilité et de la limitation dans la quantité. Il ne saurait y avoir de dernier besoin satisfait s'il n'y avait pas de besoin, si la marchandise n'avait ni utilité d'extension ni utilité d'intensité , si elle était inutile. Et l'intensité du dernier besoin satisfait serait nulle si la marchandise , ayant d'ailleurs une courbe d'utilité, existait en quantité supérieure à l'utilité d'extension, si elle était illimitée en quantité. Notre rareté actuelle est donc la même que notre rareté antérieure. Il y a ceci de plus seulement qu'elle est conçue comme une grandeur appréciable, et que la valeur d'échange non-seulement la suit et l'accompagne nécessairement, mais se mesure nécessairement sur elle.
 Or s'il est certain que la rareté et la valeur d'échange sont deux phénomènes concomitants et proportionnels , il est certain que la rareté est la cause de la valeur d'échange.
 
@@ -1819,7 +1874,8 @@ Remarquons, avant de passer outre, que, si la variation des prix indique nécess
 
 Si Vutilité et la quantité des deux marchandises à Végard d\in ou plusieurs des échangeurs ou porteurs , varient de telle sorte que les rapports des raretés ne varient pas, les prix des deux marchandises ne varient pas.
 
-19« LEÇON Problème de V échange de plusieurs marchandises entre elles.
+19« LEÇON
+Problème de V échange de plusieurs marchandises entre elles.
 
 Sommaire : — Généralisation des notations relatives au cas de rechange de deux marchandises entre elles. De l'échange de trois marchandises entre elles.
 Equations de demande partielle et de demande totale. Equations d'échange.
@@ -1833,7 +1889,8 @@ Dj, ,^ la demande effective de (B) en (A), jo^.b ^^ P'^^^ ^^ (^) ^^ ^)y
 Ph,A 1® P'*^^ ^® (^) ^" W' N^"^ avons , entre les 4 inconnues
 Da,b y ï^b,a > Pù,h j /'b,a j ^^^ 2 équations de demande effective
 
-Da,b = Fa.b (/^a,b)> Db,a=Fb,a(/'b,a)>
+Da,b = Fa.b (/^a,b)>
+Db,a=Fb,a(/'b,a)>
 
 et les 2 équations d'échange
 
@@ -1914,7 +1971,8 @@ Soit, en définitive, 42 équations entre 42 inconnues qui sont les 6 prix des 3
 405. Soient, à présent, m marchandises (A), (B), (C), (D) ...
 sur un marché , on comprend qu'en vertu de raisonnements exactement pareils à ceux qui ont été faits pour le cas de deux marchandises et pour le cas de trois marchandises , et qu'il est inutile de répéter encore, nous avons d'abord les m — 4 équations de demande effective de (B) , (C) , (D) ... en (A) :
 
-'^b,a= ^b,a (^b,a ) /^c,a J /^d,a •'• ) ) 4^c,a= f'c.a \Pb,Si > Pc,fk > Pd,ii ••• ) > Dd,a= Fd,a (/^b.a » Pc,a > ;'d,a ••• ) J
+'^b,a= ^b,a (^b,a ) /^c,a J /^d,a •'• ) ) 4^c,a= f'c.a \Pb,Si > Pc,fk > Pd,ii ••• ) >
+Dd,a= Fd,a (/^b.a » Pc,a > ;'d,a ••• ) J
 
 - i09 --
 
@@ -1924,7 +1982,8 @@ I^c,b= ^c,b \P»,h > Pc,h ) Pd,h ••• ) J
 
 les m — 1 équations de demande effeclive de (A), (B), (D) . en (C) :
 
-"a,c= ^a,c \Pvi,c > Ph,c > Pd,e ♦•• ) J I'b,c= ^b,c \Pa,e J Pb,c ) Pd,c ••• ) > *^d,c = Pd,c ( 7^8,0 5 /'b,c ) Pd,c • • • ) J
+"a,c= ^a,c \Pvi,c > Ph,c > Pd,e ♦•• ) J
+I'b,c= ^b,c \Pa,e J Pb,c ) Pd,c ••• ) > *^d,c = Pd,c ( 7^8,0 5 /'b,c ) Pd,c • • • ) J
 
 les m — 1 équations de demande effective de (A), (B), (C) .. en (D) :
 
@@ -1979,7 +2038,8 @@ courbes à obtenir au moyen de l'intersection des surfaces par des plans , dans 
 
 Dans le cas général, au contraire, les équations de demande sont des fonctions de m variables qui ne sont pas susceptibles d'une représentation dans l'espace. C'est pourquoi, dans ce cas, le problème lui-même peut être considéré comme susceptible d'être posé et résolu algébriquement, mais non géométriquement. Rappelons-nous, d'ailleurs, qu'il s'agit toujours ici, non pas de poser et de résoudre en réalité le problème en question, dans aucun cas donné, mais qu'il s'agit uniquement de concevoir scientifiquement la nature du problème qui se pose et se résout empiriquement sur le marché.
 
-20« LEÇON Théorème de Véquïlibre général.
+20« LEÇON
+Théorème de Véquïlibre général.
 
 SoMMAiRB : — Equations de condition MQF=NPG, MSH=NRJ, PSK=ORL ...
 
@@ -2006,7 +2066,8 @@ Or, en divisant les équations (2) et (3) par Téquation (1), et l'équation (3)
 
 4'où, par la comparaison avec les équations (4) , (5) et (6), on tire
 
-F_NP_jr^ H _jm _jO_ K _ QR _ ^ G "" 'W^ fJL ' 1 MS "" // ' L "■ PS ~ ;: *
+F_NP_jr^ H _jm _jO_ K _ QR _ ^
+G "" 'W^ fJL ' 1 MS "" // ' L "■ PS ~ ;: *
 
 Ces équations sont des équations de condition dont il importe essentiellement de préciser le sens. Elles signifient que /i , tt et p étant les quantités de (A) qui s'échangent contre 1 de (B) ,
 
@@ -2064,7 +2125,8 @@ F FM
 
 avec — de (B), ils auront — ^ de (A), en vertu de l'équation
 
-(i); et avec — i^-de (A), ils auront -,^==0 de (C), en vertu de l'équation (2). Ils auront ainsi réalisé une économie de F ou de — ^^ ^ de (B) en substituant l'échange indirect à l'échange direct. Cet échange indirect s'appelle un arbitra fje.
+(i); et avec — i^-de (A), ils auront -,^==0 de (C), en vertu de l'équation (2). Ils auront ainsi réalisé une économie de
+F ou de — ^^ ^ de (B) en substituant l'échange indirect à l'échange direct. Cet échange indirect s'appelle un arbitra fje.
 
 Les porteurs de (B) n'hésiteront pas, évidemment, à procéder ainsi , sauf à répartir à leur guise l'économie réalisée. Dès lors, tandis que les porteurs de (C) continueront à offrir une quantité G de (C), en demandant une quantité F de (B), eux, n'offri-
 
@@ -2359,7 +2421,8 @@ Ainsi, dans le cas de y^ = — q^^J^ , par exemple, le système d'équations dev
 
 Pfi,c Pi,d P^,h
 
-<P.,i ( S'a,! + ^1 ) = P^,c 9cA ( ^c,l + 2^1 ) > C'a,! ( %\ + ^1 j = P.A Va,\ ( ^d,l + «^1 ] »
+<P.,i ( S'a,! + ^1 ) = P^,c 9cA ( ^c,l + 2^1 ) >
+C'a,! ( %\ + ^1 j = P.A Va,\ ( ^d,l + «^1 ] »
 
 soit en tout m — 1 équations entre lesquelles on pourrait éliminer m — 2 inconnues telles que z^ , w^ ,,. de manière à n'avoir plus qu'une équation donnant x,^ en fonction de p^^^^ ^a,c 5 /'a.d • • • De môme dans le cas de ^i = — q^^i , de w^ = — 9j 1 ... De même, enfin, on le comprendra sans qu'il faille insister davantage, si l'offre non-seulement d'une seule des marchandises (B) , (C) , (D) . . . mais de deux , trois , quatre ... et généralement de plusieurs quelconques d'entre elles, était égale à la quantité possédée.
 
@@ -2441,7 +2504,8 @@ On voit que, dans le cas général où chaque échangeur est porteur de plusieur
 
 (contenant implicitement, elles aussi, les — ^ ç. — '- équations de réciprocité des prix).
 
-22« LEÇON Loi d^ établissement des prix d'équilibre.
+22« LEÇON
+Loi d^ établissement des prix d'équilibre.
 
 Sommaire : — De l'échange de plusieurs marchandises entre elles sur le marché.
 Prix à crier : prix d'équilibre général. Détermination sans calcul des demandes ou offres partielles conformément à la condition de satisfaction maximum. Inégalité de la demande et de l'offre totales. Variations de la demande et de l'offre totales suivant la variation proportionnelle des prix entre zéro et l'infini. Il faut augmenter proportionnellement les prix quand la demande est supérieure à l'offre, et les diminuer proportionnellement quand l'offre est supérieure à la demande.
@@ -2456,7 +2520,8 @@ Nous avons , relativement à la seconde condition , le système d'équations :
 
 X = F, ( ;?3 b j /^a,c ? Pi^A ... ) = ,
 
-Y = Fb (i^b^a ) Pb,c » A,d ... ) = , Z = Fe (;?c,a J /'c^bJ /^M ... ) = ,
+Y = Fb (i^b^a ) Pb,c » A,d ... ) = ,
+Z = Fe (;?c,a J /'c^bJ /^M ... ) = ,
 
 exprimant l'égalité de l'otïre et de la demande totales de chaque marchandise (12^).
 
@@ -2464,11 +2529,13 @@ Nous avons enfin , relativement à la troisième condition , le système des éq
 
 126. Cela posé, venons sur le marché, et supposons qu'on y
 crie m (m — 1) prix des m marchandises les unes en les autres.
-Ces prix peuvent être criés au hasard ; pour mieux dire , ils ne peuvent être criés qu'au hasard. Et toutefois il est certain qu'on peut faire en sorte qu'il y en ait parmi eux (m — l)(m — 1) = m (m — 1) — (m — 1) qui soient liés aux m — 4 autres par la condition d'équilibre général. A ces prix, ainsi criés, chaque échangeur détermine sa demande ou ofTre de (A), (B), (C), (D) ... Cela se fait après réflexion, sans calcul, mais exactement comme cela se ferait par le calcul en verlu du système des équations d'équivalence des quantités demandées et offertes et de satisfaction maximum complété par la restriction convenue.
+Ces prix peuvent être criés au hasard ; pour mieux dire , ils ne peuvent être criés qu'au hasard. Et toutefois il est certain qu'on peut faire en sorte qu'il y en ait parmi eux (m — l)(m — 1) = m (m — 1) — (m — 1) qui soient liés aux m — 4 autres par la condition d'équilibre général. A ces prix, ainsi criés, chaque échangeur détermine sa demande ou ofTre de (A), (B),
+(C), (D) ... Cela se fait après réflexion, sans calcul, mais exactement comme cela se ferait par le calcul en verlu du système des équations d'équivalence des quantités demandées et offertes et de satisfaction maximum complété par la restriction convenue.
 Il s'agit de fonder sur le fait de cette détermination sans calcul une méthode de résolution par tâtonnement des équations d'égalité de l'offre et de la demande totales. Yoici comment cela peut se faire :
 
 127. a^i , a?2 , a-g ... ^1,^2, 2/3 ... z^ , Zj , z^ ... Wj^ , w^ ,
-«73 ... positifs ou négatifs, étant déterminés, X, Y, Z, W ... le sont par cela même. Si on avait immédiatement X = , Y =0 , Z = 0, W = ... le problème serait résolu; mais générale-
+«73 ... positifs ou négatifs, étant déterminés, X, Y, Z, W ... le sont par cela même. Si on avait immédiatement X = , Y =0 ,
+Z = 0, W = ... le problème serait résolu; mais générale-
 
 ment on aura X^O,Y^O,Z^O,W^O... Rappelons ici qu'on a réquation
 
@@ -2484,7 +2551,8 @@ et remarquons que v^ , v^ , v^ ^ v^ ... étant essentiellement positifs, si, par
 
 Fa ( ;^a,b ) ;?a,c 5 ;^a.d •.•)<; 0»
 
-et réservons-nous de multiplier les prix jo^i,, p,^^, p^^ ... par un même facteur a susceptible de diminuer depuis 1 jusqu'à zéro, ou d'augmenter depuis 1 jusqu'à l'infini , et de faire varier, en conséquence , les prix en question entre zéro et l'infini , mais de telle sorte que leur proportion ne soit pas changée, et qu'ils continuent de satisfaire à la condition d'équilibre général. Nous ne connaissons pas la fonction F^, ; mais de la nature même du Ml de l'échange , tel que nous l'avons étudié , nous pouvons tirer, relativement à la nature de cette fonction , des indications suffisantes pour montrer comment, dans l'opération dont il s'agit, elle doit rencontrer, s'il en existe, une combinaison de variables qui la fasse passer par zéro.
+et réservons-nous de multiplier les prix jo^i,, p,^^, p^^ ... par un même facteur a susceptible de diminuer depuis 1 jusqu'à zéro, ou d'augmenter depuis 1 jusqu'à l'infini , et de faire varier, en conséquence , les prix en question entre zéro et l'infini , mais de telle sorte que leur proportion ne soit pas changée, et qu'ils continuent de satisfaire à la condition d'équilibre général. Nous ne connaissons pas la fonction F^, ; mais de la nature même du
+Ml de l'échange , tel que nous l'avons étudié , nous pouvons tirer, relativement à la nature de cette fonction , des indications suffisantes pour montrer comment, dans l'opération dont il s'agit, elle doit rencontrer, s'il en existe, une combinaison de variables qui la fasse passer par zéro.
 
 129. Cette fonction peut être mise sous la forme
 
@@ -2534,7 +2602,8 @@ Or cela paraîtra certain si Ton considère que la multiplication de tous les pr
 
 Ainsi nous sommes amenés à formuler de la manière suivante la loi d'établissement des prix d'équilibre dans le cas de l'échange de plusieurs marchandises entre elles : — Plusieurs marchandises étant données , pour qu'il y ait équilibre du marché à leur égard , on prix stationnaire de chacune d'elles en toutes les autres, il faut et il suffit qu'à ces prix, supposés d'' équilibre général^ la demande effective de chaque marchandise soit égale à son offre effective. Lorsque cette égalité n'existe pas, il faut, pour arriver aux prix d'équilibre, une hausse proportionnelle des prix des marchandises dont la demande effective est supérieure à l'offre effective, et une baisse proportionnelle des prix de celles dont l'offre effective est supérieure à la demande effective.
 
-23« LEÇON Loi de variation des prix d'équilibre.
+23« LEÇON
+Loi de variation des prix d'équilibre.
 
 SoHUAiRB : — Définition analytique de l'échange de plusieurs marchandises entre elles- Proportionnalité des valeurs d'échange aux raretés. Réserve relative au cas de la demande nulle ou de l'offre égale à la quantité possédée. Réserve relative au cas de discontinuité des courbes de rareté. Termes indéterminés et arbitraires de valeur d'échange. Variation des prix par variation de l'utilité et par variation de la quantité. Persistance des prix avec variation simultanée de l'utilité et de la quantité. De la loi dite de l'offre et de la demande.
 
@@ -2613,7 +2682,8 @@ réunissant à la loi d'établissement des prix d'équilibre (131), on aurait la
 
 de sens ou erronées. Ainsi Ton dit quelquefois : a Le prix des choses est déterminé par le rapport de l'offre et de la demande, » et, ainsi, Ton vise particulièrement rétablissement des prix; et quelquefois : « Le prix des choses varie en raison directe de la demande et en raison inverse de l'offre, » et, ainsi, l'on vise plutôt la variation des prix. Mais , d'abord , pour donner à ces deux expressions, qui n'en font qu'une, une signification quelconque , il faudrait définir l'offre et la demande. Et alors , soit qu'on définisse l'offre ou par l'offre effective , ou par la quantité possédée ou existante, et la demande ou par la demande effective, ou par l'utilité soit d'extension, soit d'intensité, soit d'extension et d'intensité tout ensemble , si l'on entend le mot de rapport dans le sens mathématique de quotient, il est certain que le prix n'est pas plus le rapport de la demande à l'offre que le rapport de l'offre à la demande, et ne varie pas plus en raison directe de la demande et en raison inverse de l'offre qu'en raison directe de l'offre et en raison inverse de la demande. Nous prendrons donc la liberté de constater que, jusqu'à ce jour, la loi fondamentale de Téconomie politique n'a jamais été nonseulement démontrée mais même formulée scientifiquement. A quoi nous nous permettrons d'ajouter que , pour fournir la formule et la démonstration de la loi dont il s'agit ou des deux lois dont elle se compose, il était nécessaire de définir l'offre effective, la demande effective et d'étudier le rapport de l'offre et de la demande effectives avec le prix, de définir la rareté et d'étudier aussi le rapport de la rareté avec le prix, toutes choses qu'il est impossible de faire sans recourir au langage, à la méthode et aux principes mathématiques.
 
-24- LEÇON Théorème des répartitions équivalentes.
+24- LEÇON
+Théorème des répartitions équivalentes.
 
 Sommaire : — Changement de la répartition des marchandises entre les échangeurs.
 Condition d'équivalence des quantités possédées. Condition d'égalité des quantités totales existantes. Demande ou offre partielle conformément à la condition de satisfaction maximum. Les quantités demandées et les quantités offertes par chaque échangeur sont toujours équivalentes, La demande totale et Toffre totale de toutes les marchandises sont toujours égales. Donc les prix courants ne changent pas aux deux conditions d'équivalence des quantités possédées et d'égalité des quantités totales. Nécessité des deux conditions.
@@ -2625,7 +2695,8 @@ pectivement par les échangeurs (1), (2), (3) ... en quantités
 
 existent respectivement en quantités totales
 
-Qa = 7a,i +9a,2 + 3^8,3 + "^ Qb = 7b,i+7b,2 + 9^b,3 + ---
+Qa = 7a,i +9a,2 + 3^8,3 + "^
+Qb = 7b,i+7b,2 + 9^b,3 + ---
 
 Qd = 7d,i +9d,2 + 9d,z + •••
 
@@ -2633,7 +2704,9 @@ Et, dans ces conditions de quantité possédée jointes aux conditions d'utilit�
 
 Ph,d ••• Peu y Pe,hy Pc,d '" Pd.ti , Pd.b^ fd,c ••*
 
-Supposons maintenant que ces mêmes marchandises (A), (B), (C), (D) ... soient réparties entre les mêmes échangeurs (1), (2), (3) ... d'une manière différente, mais de telle sorte pourtant que les sommes des quantités nouvelles possédées par chacun d'eux, 9',^^ , /i,4, q\^^ , ç'd^i ... ^'3,,, q\^^, q\^^, /d.9 ••• î'..3 » î'b 3) 7'c 3 » /d.3 ••• soient équivalentes aux sommes des quantités primitives, c'est-à-dire de telle sorte que l'on ait
+Supposons maintenant que ces mêmes marchandises (A), (B),
+(C), (D) ... soient réparties entre les mêmes échangeurs (1),
+(2), (3) ... d'une manière différente, mais de telle sorte pourtant que les sommes des quantités nouvelles possédées par chacun d'eux, 9',^^ , /i,4, q\^^ , ç'd^i ... ^'3,,, q\^^, q\^^, /d.9 ••• î'..3 » î'b 3) 7'c 3 » /d.3 ••• soient équivalentes aux sommes des quantités primitives, c'est-à-dire de telle sorte que l'on ait
 
 = /a.l ^ + y'b.i «^b + 9'cA % + î'd,l «d + - ^8,3 «'a + ?b,9 ^5 4- ?e,2 % + S'd,3 »d + •••
 
@@ -2671,7 +2744,8 @@ ces prix il obtienne des marchandises (A), (B), (C), (D) ... des quantités resp
 
 cet échangeur obtiendrait ainsi la satisfaction maximum de esbesoins, puisque le système des équations
 
-(^.,1 ( ?'a,i + ^1 ) = /'a,b <PhA ( ^'b,l +y\)y y^.,1 ( /a.i + ^1 ) = ;>a,c ^c,i ( î'ci + ^'l ) , (^.,1 ( /a,l + ^1 ) = P.,d ^d,l ( ?'d,l + O >
+(^.,1 ( ?'a,i + ^1 ) = /'a,b <PhA ( ^'b,l +y\)y y^.,1 ( /a.i + ^1 ) = ;>a,c ^c,i ( î'ci + ^'l ) ,
+(^.,1 ( /a,l + ^1 ) = P.,d ^d,l ( ?'d,l + O >
 
 serait évidemment satisfait.
 
@@ -2706,7 +2780,8 @@ Et, puisqu'on a déjà
 
 ^\ ^ + 2^4 ^b + ^i Vc 4- î<?i t?d 4- ... = , on a donc aussi bien
 
-^\ «0 + 2/'i «^b + ^'1 «c + w^'i «^d + ••• = , On a, d'ailleurs, par la môme raison ,
+^\ «0 + 2/'i «^b + ^'1 «c + w^'i «^d + ••• = ,
+On a, d'ailleurs, par la môme raison ,
 
 ^'2 «'a + y'2 ^b + ^'2 ^c + w^'â Vd + - = » ^'3 Va + y'a ^b + ^'3 ^c + w^'3 Vd + ••• = 0,
 
@@ -2814,7 +2889,8 @@ la somme totale des quantités de (Â), (B), (C), (0) ... possédées par récha
 
 Qa,i = 9.,i + 9b,iPb + g ci Pc + 9dAPù + ...
 
-En vertu du théorème des répartitions équivalentes, nous pou* vous faire varier q^j^ , g^^j^ , q^i^ , q^^ ... Pourvu que les quantités nouvelles satisfassent à Téquation ci-dessus (en même temps qu*à la condition d'égalité des quantités totales de marchandises), elles permettront toujours à Téchangeur (1) d'obtenir sur le marché, aux prix Ae i, p^ j p^ y p^ .., les mêmes quantités de (A), (B), (C), (D) ... lui procurant à ces prix la satisfaction maximum. Qg^, qui représente également toutes ces quantités différentes, et aussi les quantités de satisfaction maximum, est donc la quantité de richesse possédée par Téchangeur (1).
+En vertu du théorème des répartitions équivalentes, nous pou* vous faire varier q^j^ , g^^j^ , q^i^ , q^^ ... Pourvu que les quantités nouvelles satisfassent à Téquation ci-dessus (en même temps qu*à la condition d'égalité des quantités totales de marchandises), elles permettront toujours à Téchangeur (1) d'obtenir sur le marché, aux prix Ae i, p^ j p^ y p^ .., les mêmes quantités de
+(A), (B), (C), (D) ... lui procurant à ces prix la satisfaction maximum. Qg^, qui représente également toutes ces quantités différentes, et aussi les quantités de satisfaction maximum, est donc la quantité de richesse possédée par Téchangeur (1).
 Soient, dans les mêmes conditions.
 
 Qa,2 = 5^3.5 + 9h,2 Pb + 9c,2 Pc + 9d.2 Pd
@@ -2851,7 +2927,8 @@ P^yc — -^ y PzA — y ••• Pc,h "~ "77' ^d,b — -- ••• Th,c — -^
 
 p 7Z p
 
-libre général correspondent, en vertu de la condition de satisfaction maximum, les quantités demandées : N, Q, S... M, P, R... G, J... F, H... L... K... Et, dans l'hypothèse de l'échange direct, cet échange se ferait suivant les équations
+libre général correspondent, en vertu de la condition de satisfaction maximum, les quantités demandées : N, Q, S... M, P,
+R... G, J... F, H... L... K... Et, dans l'hypothèse de l'échange direct, cet échange se ferait suivant les équations
 
 Nvb = Mv. , Qv, = Pt?3 , Svd = Rv^ . . .
 
@@ -2913,14 +2990,16 @@ El soit, d'un autre côté, la marchandise (B) se présentant sur le marché pou
 
 ^ 152 -
 
-Cela posé , soil un porteur de (B), pris entre tous. Si , à un prix p^^ de (B) en (A), correspondant à un prix p^^^ de (A) en (B), ce porteur offre une quantité o^ de (B), il obtiendra en échange une quantité d^ = Oj, jOj, , de (A) ; et, connaissant d'ailleurs les prix de (C), (D) ... en (A), il peut décider en toute connaissance de cause comment il répartira cette quantité de (A) entre (A), (C), (D) ... En d'autres termes, connaissant les prix déterminés 7t,p,..i\ n'ignore que le prix à déterminer jj^^^r"";
+Cela posé , soil un porteur de (B), pris entre tous. Si , à un prix p^^ de (B) en (A), correspondant à un prix p^^^ de (A) en
+(B), ce porteur offre une quantité o^ de (B), il obtiendra en échange une quantité d^ = Oj, jOj, , de (A) ; et, connaissant d'ailleurs les prix de (C), (D) ... en (A), il peut décider en toute connaissance de cause comment il répartira cette quantité de (A) entre (A), (C), (D) ... En d'autres termes, connaissant les prix déterminés 7t,p,..i\ n'ignore que le prix à déterminer jj^^^r"";
 
 mais il peut faire sur ce prix toutes les hypothèses possibles et, pour chacune de ces hypothèses, exprimer ses dispositions à l'enchère soit par une courbe d'off're de (B) en fonction de p^^^ , soit par une courbe a^ a^ de demande de (A) en fonction de p^^.
 (Fig 5.)
 
 C'est ainsi que les choses se passent dans la réalité. Une nouvelle marchandise se présentant sur le marché, les porteurs de cette marchandise règlent leur off're sur son prix, en décidante la fois quelle quantité ils en veulent sacrifier et quelle quantité ils veulent acquérir des autres marchandises.
 
-Soit, d'autre part, un porteur de (A), (C), (D) ... pris entre tous. Si , à un prix p^ ^ de (B) en (A), ce porteur demande une quantité d^ de (B), il devra donner en échange une quantité de (A), (C), (D) ... équivalente à Og = û^b/^b.a> ^^ connaissant d'ailleurs les prix de (C), (D) ... en (A), il peut décider en toute connaissance de cause comment il composera cette quantité de (A) avec (A), (C), (D) ... En d'autres termes, connaissant les prix déterminés n, p ,.A\ n'ignore que le prix à déterminer jSj, ^; mais il peut faire sur ce prix toutes les hypothèses possibles et, pour chacune de ces hypothèses, exprimer ses dispositions à Tenchère par une courbe b^ b^ de demande de (B) en fonction de jo^ ,.
+Soit, d'autre part, un porteur de (A), (C), (D) ... pris entre tous. Si , à un prix p^ ^ de (B) en (A), ce porteur demande une quantité d^ de (B), il devra donner en échange une quantité de
+(A), (C), (D) ... équivalente à Og = û^b/^b.a> ^^ connaissant d'ailleurs les prix de (C), (D) ... en (A), il peut décider en toute connaissance de cause comment il composera cette quantité de (A) avec (A), (C), (D) ... En d'autres termes, connaissant les prix déterminés n, p ,.A\ n'ignore que le prix à déterminer jSj, ^; mais il peut faire sur ce prix toutes les hypothèses possibles et, pour chacune de ces hypothèses, exprimer ses dispositions à Tenchère par une courbe b^ b^ de demande de (B) en fonction de jo^ ,.
 
 Ici aussi les choses se passent bien comme dans la réalité. Une nouvelle marchandise se présentant sur le marché, les porteurs des autres marchandises règlent leur demande de celte marchandise sur son prix , en décidant à la fois quelle quantité ils en veulent acquérir et quelle quantité ils veulent sacrifier des autres marchandises.
 
@@ -2931,7 +3010,8 @@ Les courbes de demande partielle étant ajoutées donneraient les courbes de dem
 La courbe B^, Bp , qui est la courbe de demande de (B) en monnaie, peut être appelée courbe d'achat; et la courbe NP, qui est la courbe d'offre de (B) contre monnaie , peut être appelée courbe de vente. L'intersection de ces deux courbes au point B déterminera le prix jDi„a = i"-
 
 151. Mais cette première détermination sera-t-elle définitive?
-Ici se présente une question qui n'existait pas pour l'échange de deux marchandises entre elles. L'équilibre général existant avant l'apparition de (B) sur le marché, nous avions, entre les prix TCjp.., et les quantités P', Q', R', S' ... K', L' ... les relations
+Ici se présente une question qui n'existait pas pour l'échange de deux marchandises entre elles. L'équilibre général existant avant l'apparition de (B) sur le marché, nous avions, entre les prix
+TCjp.., et les quantités P', Q', R', S' ... K', L' ... les relations
 
 (1) F = Q';r (2) R' = S>... (3) K'7r=L>...
 
@@ -2971,13 +3051,15 @@ Faisons en outre, à cet égard, une remarque intéressante sur un point discut�
 
 27« LEÇON
 
-Exposition et réfutation des doctrines d'A. Smith et de J.'JB. Say sur Vorigine de la valeur d'échange.
+Exposition et réfutation des doctrines d'A. Smith et de
+J.'JB. Say sur Vorigine de la valeur d'échange.
 
 Sommaire: — Trois solutions principales du problème de l'origine de la valeur.
 Doctrine d'A. Smith ou du travail. Cette doctrine se borne à énoncer que le travail seul a de la valeur; mais elle n'explique pas pourquoi le travail a de la valeur, ni, par conséquent, d'où vient généralement la valeur des choses. Doctrine de J.-B. Sav ou de Vutilité. L'utilité est une condition nécessaire, mais non suffisante de la valeur. Doctrine de la rareté.
 
 455. Il y a, dans la science, trois solutions principales du pro-
-blème de Torigine de la valeur. La première est celle d'A. Smith, de Ricardo, de Mac-CuUoch, c'est en quelque sorte la solution anglaise, elle met l'origine de la valeur dans le travaiL Cette solution est trop étroite et elle refuse de la valeur à des choses qui en ont réellement. La seconde est celle de Condillac et de J.-B. Say, c'est en quelque sorte la solution française , elle met l'origine de la valeur dans Vutilité. Celle-ci est trop large, et elle attribue de la valeur à des choses qui, en réalité, n'en ont pas.
+blème de Torigine de la valeur. La première est celle d'A. Smith, de Ricardo, de Mac-CuUoch, c'est en quelque sorte la solution anglaise, elle met l'origine de la valeur dans le travaiL Cette solution est trop étroite et elle refuse de la valeur à des choses qui en ont réellement. La seconde est celle de Condillac et de
+J.-B. Say, c'est en quelque sorte la solution française , elle met l'origine de la valeur dans Vutilité. Celle-ci est trop large, et elle attribue de la valeur à des choses qui, en réalité, n'en ont pas.
 Enfin, la troisième, qui est la bonne, est celle de Burlamaqui et de mon père, A. -A. Walras , elle met l'origine de la valeur dans la rareté.
 
 156. La doctrine d'A. Smith a été formulée par lui en ces
@@ -3021,11 +3103,13 @@ Il est, en effet, évident que si Ton appelle ces actions un sacrifice économiq
 
 I somme d'argent au profit du marchand.
 
-^^^ J.-B. Say s'y est pris d'une autre manière. L'air respirame, la lumière solaire , l'eau des fleuves et rivières sont utiles, selon lui, et, en conséquence, ils ont une valeur. Ils sont même si utiles, si nécessaires, si indispensables, qu'ils ont une valeur considérable, immense, infinie. Et voilà tout justement pourquoi nous les avons pour rien. Nous ne les payons pas, parce que nous ne pourrions jamais les payer à leur prix. L'explication est ingénieuse ; malheureusement, il y a des cas où l'air, la lumière, Teau, se paient, c'est quand, par exception, ils sont rares.
+^^^ J.-B. Say s'y est pris d'une autre manière. L'air respirame, la lumière solaire , l'eau des fleuves et rivières sont utiles, selon lui, et, en conséquence, ils ont une valeur. Ils sont même si utiles, si nécessaires, si indispensables, qu'ils ont une valeur considérable, immense, infinie. Et voilà tout justement pourquoi nous les avons pour rien. Nous ne les payons pas, parce que nous ne pourrions jamais les payer à leur prix. L'explication est ingénieuse ; malheureusement, il y a des cas où l'air, la lumière,
+Teau, se paient, c'est quand, par exception, ils sont rares.
 
 158. Nous avons pu trouver sans trop de peine, dans A. Smith
 et J.-B. Say, deux passages caractéristiques; mais il faut dire qu'en réalité ces auteurs n'ont qu'effleuré la question de l'origine de la valeur d'échange , et que ni l'un ni l'autre ne se sont enfermés dans les théories insuffisantes que nous avons signalées.
-Quelques lignes plus loin que celles que nous avons citées, J.-B. Say verse de la doctrine de l'utilité dans celle du travail; ailleurs il semble se rallier à celle de la rareté. Quant à A. Smith, il s'est heureusement contredit lui-même en admettant la terre comme le travail parmi la richesse sociale. Il n'y a que Bastiat qui ait entrepris de systématiser la théorie anglaise et qui en ait accepté lui-même et voulu faire accepter aux autres les conséquences les plus contraires à la réalité des faits.
+Quelques lignes plus loin que celles que nous avons citées,
+J.-B. Say verse de la doctrine de l'utilité dans celle du travail; ailleurs il semble se rallier à celle de la rareté. Quant à A. Smith, il s'est heureusement contredit lui-même en admettant la terre comme le travail parmi la richesse sociale. Il n'y a que Bastiat qui ait entrepris de systématiser la théorie anglaise et qui en ait accepté lui-même et voulu faire accepter aux autres les conséquences les plus contraires à la réalité des faits.
 
 159. Reste enfin la théorie de la rareté, excellemment énoncée
 par Burlamaqui de la manière suivante :
@@ -3148,7 +3232,8 @@ DU NUMÉRAIRE ET DE LA MONNAIE
 
 r-o-^^^-o
 
-29« LEÇON Conditions du numéruire et de la monnaie.
+29« LEÇON
+Conditions du numéruire et de la monnaie.
 
 Sommaire : — Il y a lieu de réunir en une seule théorie la théorie pure et la théorie d'application de la circulation de la richesse sociale. Conditions du numéraire : fixité de valeur, notoriété universelle. Conditions de la monnaie, déduites de la distinction entre la possession et la consommation : facilité de fractionnement, facilité de conservation. La même marchandise doit être numéraire et monnaie.
 Décomposition de l'échange en vente et achat par l'intervention de la monnaie.
@@ -3288,7 +3373,8 @@ de la courbe de prix de (A) monnaie, on obtient l'équation
 
 qui est celle de la courbe de prix de (A) considérée à la fois comme marchandise et comme monnaie. Cette courbe s'obtien-
 
-dndt graphiquement en ajoutant Tune à l'autre, par l'addition des ordonnées correspondant à une même abscisse, les deux courbes Aq Ap et A*^ : ce serait la courbe résultante de prix passant au point A. La courbe en question ou son équation permet d'obtenir P^ , quand Q. est connu. On obtient ensuite Q'. et Q*', par le moyen des deux courbes composantes ou de leurs équations.
+dndt graphiquement en ajoutant Tune à l'autre, par l'addition des ordonnées correspondant à une même abscisse, les deux courbes
+Aq Ap et A*^ : ce serait la courbe résultante de prix passant au point A. La courbe en question ou son équation permet d'obtenir P^ , quand Q. est connu. On obtient ensuite Q'. et Q*', par le moyen des deux courbes composantes ou de leurs équations.
 Ainsi se trouve résolu le problème de la valeur de la monnaie tel que nous l'avons posé.
 
 3f LEÇON
@@ -3320,7 +3406,8 @@ autres marchandises. Voyons maintenant quelles sont les qualités qui en font un
 1» L'or et l'argent ont une utilité universelle. Ils ont, du reste, cela de commun avec les métaux en général. Il r fen est pas, à beaucoup près, de même de toutes les autres marchandises: l'utilité du plus grand nombre d'entre elles dépend du climat, des mœurs, etc. Quelle est Tulilité des fourrures dans les pays chauds ? Au contraire , la nature des services que rendent les métaux, et particulièrement les métaux précieux , est telle qu'ils sont partout recherchés.
 
 2^ L'or et l'argent ont des qualités uniformes par toute la terre.
-De combien peu de marchandises peut-on en dire autant ! Combien n'y a-t-il pas de variétés ou , pour employer le mot propre, de qualités de blé, de bœuf, de mouton, de cuir, de laine, de drap, de vin! Au contraire, il n'y a partout qu'une seule el même espèce d'or, qu'une seule et même espèce d'argent. L'or de l'Australie est identique à celui de la Californie , et l'argent qui sort de l'Oural est exactement pareil à celui qui vient du Mexique. Il suffit donc de dire « de l'or » et « de l'argent » pour exprimer de quel or, de quel argent on parle, pour définir complètement la marchandise.
+De combien peu de marchandises peut-on en dire autant ! Combien n'y a-t-il pas de variétés ou , pour employer le mot propre, de qualités de blé, de bœuf, de mouton, de cuir, de laine, de drap, de vin! Au contraire, il n'y a partout qu'une seule el même espèce d'or, qu'une seule et même espèce d'argent. L'or de l'Australie est identique à celui de la Californie , et l'argent qui sort de l'Oural est exactement pareil à celui qui vient du
+Mexique. Il suffit donc de dire « de l'or » et « de l'argent » pour exprimer de quel or, de quel argent on parle, pour définir complètement la marchandise.
 
 3^ Ils sont pour ainsi dire indestructibles, et tout au moins ils
 
@@ -3371,7 +3458,8 @@ j 184-. Voilà pour ce qui est de la fixité de valeur. Quant aux
 
 'conditions de notoriété universelle, de divisibilité , .de conservabihté, la manière presque parfaite dont l'or et l'argent y répondent résulte avec évidence des propriétés que nous leur avons reconnues d'être d'une utilité universelle , d'avoir des qualités uniformes par toute la terre , d'être divisibles à l'infini , et enfin \ d'être pour ainsi dire indestructibles.
 
-32- LEÇON Système rationnel de numéraire et de monnaie.
+32- LEÇON
+Système rationnel de numéraire et de monnaie.
 
 Sommaire :— Système de l'étalon unique. Il ne feut qu'un numéraire. Le numéraire doit être monnaie. Le métal le plus précieux doit être numéraire et monnaie. Le métal le moins précieux doit être billon. Système des deux étalons indépendants.
 Système des deux étalons solidaires : erreurs du système monétaire français.
@@ -3437,7 +3525,8 @@ or
 
 mes d'argent au titre de Vio? il fallait —^ = —— grammes d' au titre de 7io- 0*^ piJt donc des pièces d'or à la taille de 155 au kilogramme, au titre de Vio, et l'on inscrivit dessus ces mots: êO francs j soit : WO grammes d'argent au titre de ^f^^.
 
-Celte fixation implicite d'un certain rapport de valeur entre l'or et l'argent fut la seconde erreur du système. L'or valait 10 fois plus que l'argent dans l'antiquité; 14 fois plus au moyenâge. Il valut 10 fois plus après la découverte de l'Amérique; 12, 13, 14, 15, 16 fois plus dans les temps modernes ; 15 fois plus seulement après la découverte et l'exploitation des mines delà Californie et de l'Australie. Il vaut 10 fois plus depuis l'établissement du cours forcé du papier de banque en France et la démonétisation de l'argent en Allemagne. Le rapport de la valeur de Tor à la valeur de l'argent est donc essentiellement variable.
+Celte fixation implicite d'un certain rapport de valeur entre l'or et l'argent fut la seconde erreur du système. L'or valait 10 fois plus que l'argent dans l'antiquité; 14 fois plus au moyenâge. Il valut 10 fois plus après la découverte de l'Amérique; 12, 13, 14, 15, 16 fois plus dans les temps modernes ; 15 fois plus seulement après la découverte et l'exploitation des mines delà
+Californie et de l'Australie. Il vaut 10 fois plus depuis l'établissement du cours forcé du papier de banque en France et la démonétisation de l'argent en Allemagne. Le rapport de la valeur de Tor à la valeur de l'argent est donc essentiellement variable.
 Dès lors, toute personne qui doit à une autre 20 francs, et quia par devers elle 100 grammes d'argent, dans un moment où l'or vaut moins que 15.5 fois autant que l'argent, expédie une partie seulement de ces 100 grammes d'argent sur les marchés de métaux précieux, en fait revenir ^^ grammes d'or et paie avec cet
 
 or en bénéficiant de la différence. Ainsi , dans ce cas , l'argent s*en va et est remplacé par de l'or. Si l'on était dans un moment où Tor valût plus que 15.5 fois autant que l'argent, ce serait Tor qui s'en irait et qui serait remplacé par de l'argent. Et généralement, lorsqu'un rapport légal de valeur a été fixé entre les deux métaux, et que ce rapport vient à n'être plus conforme à la réalité, le métal déprécié chasse l'autre métal de la circulation, et les créanciers reçoivent moins qu'il ne leur est dû, la différence se partageant entre les débiteurs et les banquiers, changeurs, etc.
@@ -3447,7 +3536,8 @@ Cette altération de la monnaie d'argent a été la troisième erreur du systèm
 Comment, d'ailleurs, revenir aujourd'hui sur toutes ces erreurs?
 C'est une question qui occupe beaucoup de personnes et que nous ne traiterons pas ici, parce que ce n'est une question ni d'économie politique pure, ni même d'économie politique appliquée. La science appliquée , ou l'art , déduit , des données de la science pure, des indications théoriques rationnelles d'un caractère absolu et universel. Quant à savoir comment et dans quelle mesure, dans tel ou tel pays , à telle ou telle époque , on doit se rapprocher de ces indications, c'est une question d'économie politique pratique, ou de politique, qui regarde les hommes d'Etal, les financiers, et qu'il convient de leur abandonner.
 
-33* LEÇON De la monnaie fiduciaire.
+33* LEÇON
+De la monnaie fiduciaire.
 
 Sommaire : — Divers moyens de régler les échanges sans intervention de monnaie métallique : Crédits aux livres ; Effets de commerce; Billets de banque; Chiques. Equation de la circulation. Composition du terme F.
 
@@ -3512,19 +3602,23 @@ L'équation de la circulation , telle qu'elle est posée ci-dessus, nous permet 
 
 /^
 
-34- LEÇON Du change.
+34- LEÇON
+Du change.
 
 Sommaire : — Circulation des lettres de change. Cours du change. Change proprement dit. Pair, perte, prime. Paiements effectués par tirage et remise de lettres de change. Détermination du cours du change. Limite à la perte ou prime de change. Equation du change. Equilibre général des changes. Arbitrages. Résultats des arbitrages.
 
 I. - .'
 198. Les billets de banque né circulent guère qife dans Tin-
-térieur des pays d'émission ; la circulation des lettres de change est beaucoup plus étendue. On fournit de tous les points de l'Europe, des Indes orientales, d'Amérique „ des lettres de change sur Paris, sur Londres, et ces traites passent par une infinité de mains, er^ réglant des ventes et achats nombreux et variés, avant de venir se présenter au lieu où elles doivent être payées. Aussi les lettres de change ont-elles une importance exceptionnelle parmi la monnaie fiduciaire. Les grandes places de commerce et de banque : Londres, Paris, Amsterdam, Hambourg, Francfort, Gènes, Trieste, New-York, sont autant de marchés où s'achètent et se vendent les lettres de change. Sur chacune de ces places, on cote journellement les lettres de change payables sur toutes les autres : c'est ce qu'on appelle le cours du change ou le change.
-Ainsi, on cote à Londres le Paris, l'Amsterdam, le Hambourg, le Gênes. On cote à Paris le Londres, l'Amsterdam, le Francfort, le Trieste ; on dira, par exemple : — « Le Londres vaut aujourd'hui à Paris 25.15, l'Amsterdam 208.25, le Francfort 210, le Trieste 195.50, » c'est-à-dire que 1 livre sterling payable à Londres s'achète et se vend à Paris 25 fr. 15, que 100 florins payables à Amsterdam, ou à Francfort, ou à Trieste, s'achètent et se vendent à Paris 208 fr. 25, 210 francs , 195 fr. 50. On voit d'après cela que, pour indiquer un cours de change, il faut deux termes, un terme certain, qui est sous-entendu, c'est 1 livre sterling, 100
+térieur des pays d'émission ; la circulation des lettres de change est beaucoup plus étendue. On fournit de tous les points de l'Europe, des Indes orientales, d'Amérique „ des lettres de change sur Paris, sur Londres, et ces traites passent par une infinité de mains, er^ réglant des ventes et achats nombreux et variés, avant de venir se présenter au lieu où elles doivent être payées. Aussi les lettres de change ont-elles une importance exceptionnelle parmi la monnaie fiduciaire. Les grandes places de commerce et de banque : Londres, Paris, Amsterdam, Hambourg, Francfort,
+Gènes, Trieste, New-York, sont autant de marchés où s'achètent et se vendent les lettres de change. Sur chacune de ces places, on cote journellement les lettres de change payables sur toutes les autres : c'est ce qu'on appelle le cours du change ou le change.
+Ainsi, on cote à Londres le Paris, l'Amsterdam, le Hambourg, le Gênes. On cote à Paris le Londres, l'Amsterdam, le Francfort, le Trieste ; on dira, par exemple : — « Le Londres vaut aujourd'hui à Paris 25.15, l'Amsterdam 208.25, le Francfort 210, le
+Trieste 195.50, » c'est-à-dire que 1 livre sterling payable à Londres s'achète et se vend à Paris 25 fr. 15, que 100 florins payables à Amsterdam, ou à Francfort, ou à Trieste, s'achètent et se vendent à Paris 208 fr. 25, 210 francs , 195 fr. 50. On voit d'après cela que, pour indiquer un cours de change, il faut deux termes, un terme certain, qui est sous-entendu, c'est 1 livre sterling, 100
 
 florins, et un terme incertairiy qui est énoncé, c'est 208 fr. 25, 210 francs, i95fr. 50. Londres, Amsterdam, Francfort, Trieste fournissent le certain et Paris Tincerlain , dans les cours ci-dessus.
 
 199. Dans l'établissement de ces cours, il y a un élément qui
-vient de la différence des monnaies et un élément qui vient du change proprement dit. Ainsi, 1 livre sterling contient autant d'or pur qu'il y en aurait dans une pièce de 25 fr. 20. Si donc le change de Londres à Paris était de 25.20, ce change serait au pair : une somme quelconque d'or vaudrait autant payable à Londres ou payable à Paris. La différence entre le cours de 25.15 et le pair de 25.20 constitue alors le change proprement dit. La chose se simplifie , et le change proprement dit apparaît nettenient, quand les monnaies sont les mêmes. Ainsi, quand on dira que le Bruxelles vaut à Paris 101, le Gênes 95, cela voudra dire que 100 francs payables à Bruxelles s'achètent à Paris 101 francs, que 100 livres italiennes payables à Gênes s'achètent à Paris 95 francs. En ce cas le Bruxelles est au-dessus du pair et h\i prime, le Gênes est au-dessous et fait perte.
+vient de la différence des monnaies et un élément qui vient du change proprement dit. Ainsi, 1 livre sterling contient autant d'or pur qu'il y en aurait dans une pièce de 25 fr. 20. Si donc le change de Londres à Paris était de 25.20, ce change serait au pair : une somme quelconque d'or vaudrait autant payable à
+Londres ou payable à Paris. La différence entre le cours de 25.15 et le pair de 25.20 constitue alors le change proprement dit. La chose se simplifie , et le change proprement dit apparaît nettenient, quand les monnaies sont les mêmes. Ainsi, quand on dira que le Bruxelles vaut à Paris 101, le Gênes 95, cela voudra dire que 100 francs payables à Bruxelles s'achètent à Paris 101 francs, que 100 livres italiennes payables à Gênes s'achètent à Paris 95 francs. En ce cas le Bruxelles est au-dessus du pair et h\i prime, le Gênes est au-dessous et fait perte.
 
 Le change est donc généralement le prix, sur une place, d'une somme payable sur une autre place. Quelles sont les causes qui font que la somme payable sur cette dernière place vaut plus ou moins sur la première? C'est ce que nous avons à rechercher.
 Voyons, pour cela, dans quelles conditions se fait le commerce des lettres de change.
@@ -3535,7 +3629,8 @@ de monnaie métallique, que se font ordinairement les paiements d'une place à l
 achète la lettre de change , X sera payé et W aura payé. Que W remette cette même lettre de change à Z, de Paris ; lorsque Z aura en caiss é la lettre de change chez Y, de Paris, Z sera payé et Y aura payé. Ainsi les deux dettes sergnl éteintes et les deox créances remboursées.
 
 201. Tel est le principe, venons à l'application, et, pour sim-
-plifier, supposons des places ayant la même monnaie; Divers négociants de Bruxelles ont vendu à divers négociants de Paris pour 101,000 francs de marchandises. El, S'aulre part, divers négociants de Paris ont vendu à divers négociants de Bruxelles pour 100,000 francs de marchandises. D'après ce qui vient d'être dit, il est inutile que, de Paris, on envoie 101,000 francs d'or ou d'argent à Bruxelles, pendant que, de Bruxelles, on enverra 100,000 francs d'or ou d'argent à Paris. Que les créanciers de Bruxelles fournissent pour 101,000 francs sur Paris et remettent leurs lettres de change à des banquiers de Bruxelles. Que, d'autre part, les créanciers de Paris fournissent pour 100,000 francs sur Bruxelles et remettent leurs lettres de change à des banquiers de Paris. Les banquiers de Bruxelles auront ainsi 101,000 francs sur les débiteurs de Paris, et les banquiers de Paris 100,000 francs sur les débiteurs de Bruxelles. Il faut alors se représenter ces banquiers de Bruxelles et de Paris comme échangeant leurs créances aux enchères dans les conditions de deux marchandises qui s'offrent l'une contre Taulre à tout prix (70), et comme compensant ainsi les dettes des deux places sans envoi de monnaie métallique. De celle manière, les 101,000 francs de traites sur Paris vaudront à Bruxelles 100,000 francs, et le change de
+plifier, supposons des places ayant la même monnaie; Divers négociants de Bruxelles ont vendu à divers négociants de Paris pour 101,000 francs de marchandises. El, S'aulre part, divers négociants de Paris ont vendu à divers négociants de Bruxelles pour 100,000 francs de marchandises. D'après ce qui vient d'être dit, il est inutile que, de Paris, on envoie 101,000 francs d'or ou d'argent à Bruxelles, pendant que, de Bruxelles, on enverra 100,000 francs d'or ou d'argent à Paris. Que les créanciers de
+Bruxelles fournissent pour 101,000 francs sur Paris et remettent leurs lettres de change à des banquiers de Bruxelles. Que, d'autre part, les créanciers de Paris fournissent pour 100,000 francs sur Bruxelles et remettent leurs lettres de change à des banquiers de Paris. Les banquiers de Bruxelles auront ainsi 101,000 francs sur les débiteurs de Paris, et les banquiers de Paris 100,000 francs sur les débiteurs de Bruxelles. Il faut alors se représenter ces banquiers de Bruxelles et de Paris comme échangeant leurs créances aux enchères dans les conditions de deux marchandises qui s'offrent l'une contre Taulre à tout prix (70), et comme compensant ainsi les dettes des deux places sans envoi de monnaie métallique. De celle manière, les 101,000 francs de traites sur Paris vaudront à Bruxelles 100,000 francs, et le change de
 
 Paris à Bruxelles sera de j-y , s'énonçanl 99.01 ; et les 100,000 francs de traites sur Bruxelles vaudront à Paris 101,000 francs, et le change de Bruxelles à Paris sera de ^, s'énonçant 101 . Bien
 
@@ -3591,7 +3686,8 @@ chiffre des exportations sur celui des importations, ou du chiffre des importati
 change , qui est un résultat pratique d'une importance incalculable , c'est qu'une masse énorme d'échanges et de services internationaux se règlent au moyen du moindre envoi d'or ou d'argent possible. Il n'y a pas fort longtemps que les engagements internationaux et les recouvrements à effectuer de pays à pays provenaient presque entièrement des importations et exportations de marchandises, c'est-à-dire de produits agricoles, industriels et commerciaux. Aujourd'hui, un nombre considérable d'éléments divers entre dans la composition de ces dettes et créances. Les plus importants de ces éléments ont été énumérés par M. George J. Goschen dans sa Théorie des changes étrangers; ce sont les suivants : importation et exportation de titres de crédit, de valeurs publiques et industrielles, paiement et perception des arrérages de ces titres, règlement de profils, commissions et courtages, dépenses faites par des nationaux à l'étranger, etc., etc.
 L'Angleterre, par exemple, ia annuellement un excédant d'importation sur l'exportation des marchandises proprement dites de plusieurs centaines de millions ; elle établit la balance au moyen du fret des transports maritimes qu'elle effectue, des commissions et courtages sur les opérations de commerce et de banque dont
 
-elle se charge, des revenus des capitaux qu'elle possède, sont les affaires que règle le comiperce des lettres de c Paris doit un excédant à Bruxelles, mais il lui est dû un ex
+elle se charge, des revenus des capitaux qu'elle possède, sont les affaires que règle le comiperce des lettres de c
+Paris doit un excédant à Bruxelles, mais il lui est dû un ex
 par Amsterdam ou Frai^fort ; le premier excédant se |
 moyen du second. Ainsi le marché universel des lettres de < est comme un vaste clearing-house où les affaires du mon lier se liquident par de simples paiements de différences, résultat s'obtient par le seul effet du mécanisnie de la libi currence abandonnée à elle-même. €'est la loi de l'offre c demande qui ordonne tojus ces échanges de marchandises, < «'est la loi de la gravitation universelle qui régit tous les i vements des corps célestes. Ici le système du monde écom apparaît déjà dans son étendue et sa complexité, et peut si aussi beau, c*est-à-dire aussi vaste et aussi simple à la foi le système du monde astronomique.
 
@@ -3609,7 +3705,8 @@ DE LA RICHESSE
 
 o— »^5®9—
 
-35» LEÇON Du capital et du revenu.
+35» LEÇON
+Du capital et du revenu.
 
 Sommaire:— Les marchandises considérées comme des prorZuits. Ayant obtenu la loi de l'offre et de la demande , nous cherchons la loi des frais de production ou du prix de revient. Capitaux, espèces de la richesse sociale servant plus d'une fois ; revenus, espèces de la richesse sociale ne servant qu'une seule fois.
 Capitaux et revenus par nature ou par destination , matériels ou immatériels.
@@ -3647,7 +3744,8 @@ Nous allons voir à l'instant comment les capitaux engendrent les revenus; nous 
 Pour les distinguer, nous donnerons à ces revenus consistant dans l'usage même de capitaux le nom de services. Il y en a de deux sortes. Il y a ceux qui sont absorbés tels quels par la consommation soit privée soit publique : tels sont Tabri de la maison, les consultations de Tavocat, du médecin, l'usage des meubles, vêlements. Nous les appellerons services consommables.
 Et il y a ceux qui sont transformés par l'agriculture, l'industrie, le commerce en revenus ou en capitaux , c'est-à-dire en produits : tels sont la fécondité de la terre , le travail de l'ouvrier, l'usage des machines, instruments, outils. Nous les appellerons services producteurs. Cette distinction correspond bien à celle que font la plupart des auteurs entre la consommation improductive et la consommation reproductive. Elle se précisera bientôt tout à fait pour nous. C'est d'ailleurs tout spécialement la transformation des services producteurs en produits qu'il s'agit ici d'étudier.
 
-36^ LEÇON Des trois services producteurs.
+36^ LEÇON
+Des trois services producteurs.
 
 Sommaire : -- Terres et rentes, ou capitaux et services fonciers. Personnes et travaux y ou capitaux et services personnels. Capitaux proprement dits et profitSy ou capitaux et services mobiliers. Revenus. Terres, capitaux existant en quantité à peu près constante. Personnes, capitaux disparaissant et reparaissant en dehors du mouvement de la consommation et de la production industrielles.
 Capitaux proprement dits , capitaux produits. Ayant obtenu les prix des produits, nous cherchons les prix des services producteurs.
@@ -3701,7 +3799,8 @@ du progrès économique. Dans toute celle-ci, la seule circonstance que supposer
 il se fait, dans une société économique soumise au régime de la libre concurrence en matière de production comme en matière d'échange, qu'il y a, pour le service des terres ou pour les rentes, pour le service des facultés personnelles ou pour les travaux, pour le service des capitaux proprement dits ou pour les profits, des prix courants qui sont des quantités mathématiques ; nous avons , à proprement parler, à formuler le système d'équations dont les fermages , les salaires , et les intérêts sont les racines.
 L'importance de cette étude n'apparait-elle pas suffisamment si l'on songe qu'en économie politique il y a actuellement cinq ou ' six théories de la rente, ce qui revient exactement à dire qu'il n'y a pas de théorie de la rente , pas plus qu'il n'y a, du reste, de théories du salaire ou de l'intérêt.
 
-37« LEÇON Éléments de la production.
+37« LEÇON
+Éléments de la production.
 
 Sommaire : — 1», 2« et 3<> Capitaux fonciers , personnels et mobiliers à services consommables ; 4o, 5« et 6» Capitaux fonciers, personnels et mobiliers à services producteurs ; 7o Capitaux mobiliers neufs ; 8» Objets de consommation ; 9» Matières premières; 10» Revenus neufs; 11», 12» et l3o Monnaie de circulation et d'épargne. Abstraction des capitaux mobiliers neufs, des revenus neufs, des approvisionnements en objets de consommation et matières premières, et de la monnaie. Production des revenus et des capitaux mobiliers par les capitaux à services producteurs.
 
@@ -3758,7 +3857,8 @@ trie et le commerce tireront des revenus neufs en remplacement des revenus conso
 de consommation et matières premières qui sont consommés immédiatement, il y a des capitaux proprement dits qui sont consommés à la longue. Les maisons et les édifices se dégradent, les meubles, les vêtements, les objets d'art et de luxe s*usent.
 De même les bâtiments d'exploitation , les machines , instruments et outils. Tous ces capitaux se détruisent plus ou moins rapidement par Tusage; tous aussi sont sujets à périr d'une manière subite et imprévue par accident. Il ne suffit donc pas que les capitaux fonciers , personnels et mobiliers classés sous les 4®, 5^ et 6^ chefs prodtiisent des revenus neufs; il faut aussi qu'ils produisent des capitaux mobiliers neufs en remplacement des capitaux mobiliers usés , des capitaux mobiliers neufs en remplacement des capitaux mobiliers accidentellement disparus, et même , si possible , des capitaux mobiliers neufs en augmentation de la quantité des capitaux mobiliers existants. Et, à cet égard , on peut déjà signaler un des traits du progrès économique. Supposons, en effet, qu'au bout d'un certain temps nous arrêtions encore pour un instant, comme nous l'avons déjà fait, le fonctionnement de la production économique, et que nous retrouvions des capitaux mobiliers en quantité plus considérable, ce serait le signe d'un état progressif. Ainsi , un des traits du progrès économique consiste dans l'augmentation de la quantité des capitaux mobiliers. Comme notre section suivante sera tout spécialement consacrée à l'étude des conditions et conséquences du progrès économique, nous pouvons réserver pour plus tard cette question de la production des capitaux neufs , et nous en tenir pour le moment à celle de la production des revenus neufs : objets de consommation et matières premières.
 
-38« LEÇON Mécanisme de la production.
+38« LEÇON
+Mécanisme de la production.
 
 SoMMAiBB : —Les capitaux sont seuls susceptibles de location. La location du capital est la vente du revenu. Propriétaires fonciers; travailleurs ; capitalistes. Entr^reneurs. Marché des services producteurs : fermages , salaires , intérêts.
 Marché des produits. Les deux marchés, distincts Tun de Tautre, sont reliés Tun à l'autre. L'équilibre de la production suppose l'équilibre de l'échange sur les deux marchés et l'égalité du prix de vente des produits à leur prix de revient, les entrepreneurs ne faisant ni bénéfice ni perte.
@@ -3771,7 +3871,8 @@ Sans aucune exception peut-être, pour produire quoi que ce soit, il faut de la 
 premier service qu'il rend, ne peut que se vendre ou se donner.
 Il ne se loue pas, du moins en nature. Comment louerait-on du pain, de la viande? Le capital, au contraire, par cela seul qu'il survit au premier usage qu'on en fait, peut se louer, soit à titre onéreux, soit à titre gratuit. Ainsi, on peut vendre ou donner.
 
-mais on peut aussi louer, une maison , un meuble. Et quelle est la raison d'être de cette opération ? C'est de procurer au locataire la jouissance du revenu. La location du capital j c'est V aliénation du revenu de ce capital. Définition fondamentale, reposant entièrement sur la distinction entre le capital et le revenu, et sans laquelle la théorie de la production et celle da crédit sont impossibles. La location à titre onéreux du capital est la vente , la location à titre gratuit est la donation du revenu.
+mais on peut aussi louer, une maison , un meuble. Et quelle est la raison d'être de cette opération ? C'est de procurer au locataire la jouissance du revenu. La location du capital j c'est
+V aliénation du revenu de ce capital. Définition fondamentale, reposant entièrement sur la distinction entre le capital et le revenu, et sans laquelle la théorie de la production et celle da crédit sont impossibles. La location à titre onéreux du capital est la vente , la location à titre gratuit est la donation du revenu.
 Eh bien, c'est par la location à titre onéreux que les capitaux fonciers, personnels et mobiliers classés sous les 4«, 5«et6® chefs s'associent pour produire.
 
 227. Appelons propriétaire foncier le détenteur des terres
@@ -3789,7 +3890,8 @@ Le prix courant à forfait, ainsi débattu, de la rente en numéraire s'appeller
 
 Le prix courant à forfait du travail en numéraire s'appellera le salaire.
 
-Le prix courant à forfait du profit en numéraire s'appellera Vintérêt,
+Le prix courant à forfait du profit en numéraire s'appellera
+Vintérêt,
 
 Yoilà comment, grâce à la distinction du capital et du revenu, et à la définition de l'entrepreneur, nous avons tout à la fois des services producteurs, un marché de ces services, sur ce marché, une offre et une demande effectives, et enfin, par suite de celle offre et de cette demande, un prix courant. Nous verrons plus tard les efforts infructueux faits par les économistes français ou anglais pour déterminer le fermage, le salaire et l'intérêt, c'est-à-dire le prix des services producteurs, sans marché de ces services.
 
@@ -3813,7 +3915,8 @@ Cet état d'équilibre de la production est, comme l'état d'équilibre de l'éc
 taine quantité de services producteurs sons le nom de rentes, travaux et profils. On peut même , à cet état , faire abstraction de rintervention de Tentrepreneur et considérer non-seulement les services producteurs comme s'échangeant contre des produits et les produits comme s'échangeant contre des services producteurs, mais considérer même les services producteurs comme s'échangeant en fin de compte les uns contre les autres.
 Ainsi, à l'état d'équilibre de la production , les entrepreneurs «^e font ni bénéfice ni perte. Ils subsistent alors non comme entrepreneurs , mais comme propriétaires fonciers , travailleurs ou capitalistes dans leurs propres entreprises ou dans d'autres. J'estime que , pour tenir une comptabilité rationnelle*, un entrepreneur qui est propriétaire du sol qu'il exploite ou qu'il occupe, qui participe à la direction de son entreprise , qui a des fonds engagés dans l'affaire , doit débiter ses frais généraux et se créditer lui-même d'un fermage , d'un salaire et d'un intérêt calculés au taux du marché des services producteurs et au moyen desquels il subsiste , sans faire à la rigueur, comme entrepreneur, ni bénéfice ni perte. Et, en effet, n'est-il pas évident que s'il relire de ses propres services producteurs , dans son entreprise , un prix supérieur ou inférieur à celui qu'il en retirerait partout ailleurs , il est en bénéfice ou en perte de la différence?
 
-39« LEÇON De V entrepreneur. Comptabilité d'entreprise.
+39« LEÇON
+De V entrepreneur. Comptabilité d'entreprise.
 
 Sommaire : — Les capitaux proprement dits se louent non en nature mais en espèces. Crédit. Capital fixe; capital circulant. Compte Caisse ; débit; crédit; solde. Origine et destination des espèces en caisse. Compte Martin. Compte Frais de premier établissement. Compte Marchandises. Compte Frais génératix. Principe de la comptabilité en partie double. Actif ; passif. Grand-livre; journal.
 
@@ -3846,22 +3949,28 @@ unes au dessous des autres, de l'autre côté de la page, qui sera le côté dro
 !236. Jusqu'ici , nous ne voyons rien qui ressemble à la partie double ; mais voici comment elle se présente.
 
 L'argent qui entre dans ma caisse vient de quelque part, et l'argent qui en sort va quelque part. Eh bien , je suppose que je veuille toujours , en inscrivant au débit du compte Caisse une somme que je verse dans ma caisse, indiquer l'endroit d'où vient cette somme, et que, de même, je veuille toujours, en inscrivant au crédit du compte Caisse une somme que je puise dans ma caisse, indiquer l'endroit où va cette somme. Voyons ce que j'aurai à faire pour cela. Par exemple, le premier argent que je vais verser dans ma caisse est une somme qui m'est prêtée par un mien ami nommé Martin auquel je promets que je la lui rendrai par fractions d'ici à deux ou trois ans. Comment indiquer que celte somme vient de Martin? D'une manière bien simple.
-A la suite de l'inscription de la somme au débit du compte Caisse , j'écris ces mots : A Martin, Mais , pour bien faire les choses, je ne m'arrête pas là. Je prends une autre page blanche de mon registre et j'écris en tête : Martin; après quoi , et aussitôt que j'ai inscrit la somme au débit du compte Caisse , c'està-dire à gauche de la page de ce compte, j'inscris la même somme au crédit du compte Martin, c'est-à-dire à droite de la page de ce compte; et, immédiatement avant l'inscription de cette somme au crédit du compte Martin , j'écris ces mots : Par Caisse. Voilà la chose faite. Il en est une autre qu'on peut pressentir dès à présent , c'est que quand , au contraire , je prendrai de l'argent
+A la suite de l'inscription de la somme au débit du compte
+Caisse , j'écris ces mots : A Martin, Mais , pour bien faire les choses, je ne m'arrête pas là. Je prends une autre page blanche de mon registre et j'écris en tête : Martin; après quoi , et aussitôt que j'ai inscrit la somme au débit du compte Caisse , c'està-dire à gauche de la page de ce compte, j'inscris la même somme au crédit du compte Martin, c'est-à-dire à droite de la page de ce compte; et, immédiatement avant l'inscription de cette somme au crédit du compte Martin , j'écris ces mots : Par Caisse. Voilà la chose faite. Il en est une autre qu'on peut pressentir dès à présent , c'est que quand , au contraire , je prendrai de l'argent
 
-' dans ma caisse pour rembourser partiellement mon ami Martin, en même temps que j'inscrirai la somme au crédit du compte Caisse avec la mention : Par Martin, je l'inscrirai au débit du compte Martin avec la mention: A Caisse; de sorte que, de même que le solde débiteur du compte Caisse me fournit toujours le renseignement de l'argent que j'ai en caisse, de même le solde créditeur du compte Martin me renseignera toujours sur un autre point essentiel à ne pas perdre de vue, c'est à savoir l'argent que je reste devoir à mon ami Martin.
+' dans ma caisse pour rembourser partiellement mon ami Martin, en même temps que j'inscrirai la somme au crédit du compte
+Caisse avec la mention : Par Martin, je l'inscrirai au débit du compte Martin avec la mention: A Caisse; de sorte que, de même que le solde débiteur du compte Caisse me fournit toujours le renseignement de l'argent que j'ai en caisse, de même le solde créditeur du compte Martin me renseignera toujours sur un autre point essentiel à ne pas perdre de vue, c'est à savoir l'argent que je reste devoir à mon ami Martin.
 
 Ainsi également pour les autres sommes que je prends on que je mets dans ma caisse. Si, par exemple, j'y prends de l'argent pour installer dans mon atelier une machine , comme cette machine fait partie de ce que nous avons appelé le fonds de premier établissement, sur l'importance duquel je dois pouvoir à toute heure être fixé rapidement , j'ouvre un compte : Frais de
 
 ' premier établissement, et j'inscris alors la somme au crédit du compte Caisse avec la mention : Par Frais de premier établissement, et au débit du compte Frais de premier établissement avec la mention : A Caisse. Et de même aussi pour les éléments du fonds de roulement. Si je prends de l'argent pour acheter de la matière première ou des marchandises en gros , j'inscrirai la somme au crédit de Caisse et au débit d'un compte Marchandises ; si pour payer mon loyer ou mes ouvriers , et d'une façon générale pour payer des fermages, des salaires ou des intérêts, je l'inscrirai au crédit de Caisse et au débit d'un compte Frais généraux. Et si je mets dans ma caisse de l'argent provenant de la vente de mes produits , j'inscrirai la somme au débit du compte Caisse et au crédit du compte Marchandises.
 
-Telle est la comptabilité en partie double dont le principe est de ne jamais inscrire une valeur aie débit ou au crédit d'un compte sans Vinscrire en même temps au crédit ou au débit d'un autre; d'où il suit que le total des soldes débiteurs, ou Vactif, est toujours égal au total des soldes créditeurs, ou au passif. Le registre qui renferme ainsi les écritures par ordre de comptes, et accessoirement par ordre de dates, s'appelle Grandlivre, Il est accompagné d'un autre registre qui renferme les
+Telle est la comptabilité en partie double dont le principe est de ne jamais inscrire une valeur aie débit ou au crédit d'un compte sans Vinscrire en même temps au crédit ou au débit d'un autre; d'où il suit que le total des soldes débiteurs, ou
+Vactif, est toujours égal au total des soldes créditeurs, ou au passif. Le registre qui renferme ainsi les écritures par ordre de comptes, et accessoirement par ordre de dates, s'appelle Grandlivre, Il est accompagné d'un autre registre qui renferme les
 
 mêmes écritures par ordre de dates, et accessoirement par ordre de comptes, et qui s'appelle Journal,
 
 287. Un compte Caisse tantôt débité tantôt crédité ; autant de
-comptes-courants qu'il y a de capitalistes prêteurs d'espèces; un compte Frais de premier établissement généralement débité; un compte Marchandises tantôt débité tantôt crédité; un compte Frais généraux généralement débité : tels sont les comptes essentiels de [toute entreprise. Le débit du compte Frais de premier établissement représente le capital fixe; le débit des comptes Marchandises et Frais généraux représente le capital circulant non réalisé. On discute beaucoup aujourd'hui la question de savoir si la comptabilité en partie double , telle que nous venons de l'exposer, est ou non susceptible de s'employer dans l'agriculture comme dans l'industrie , dans le commerce ou dans la banque. Cela revient à demander si l'agriculture est ou non une industrie consistant à appliquer de la rente, du travail et du profit à des matières premières pour en tirer des produits. S'il en est ainsi , et il en est ainsi très-certainement , il n'y a pas de doute que la complabililé en partie double ne puisse être employée dans les entreprises agricoles comme dans les entreprises industrielles, commerciales et financières, et que, si on n'a pas encore réussi à effectuer cet emploi, c'est faute d'avoir su ouvrir rationnellement les divers comptes. Nous avons ici un exemple frappant de la manière dont la théorie et la pratique se doivent prêter secours Tune à l'autre ; car il est certain que la pratique industrielle, exprimée par la comptabilité, peut servir avec succès à établir la théorie de la production ; et il est également certain que cette théorie une fois établie peut servir non moins heureusement à exprimer par la comptabilité la pratique agricole.
+comptes-courants qu'il y a de capitalistes prêteurs d'espèces; un compte Frais de premier établissement généralement débité; un compte Marchandises tantôt débité tantôt crédité; un compte
+Frais généraux généralement débité : tels sont les comptes essentiels de [toute entreprise. Le débit du compte Frais de premier établissement représente le capital fixe; le débit des comptes
+Marchandises et Frais généraux représente le capital circulant non réalisé. On discute beaucoup aujourd'hui la question de savoir si la comptabilité en partie double , telle que nous venons de l'exposer, est ou non susceptible de s'employer dans l'agriculture comme dans l'industrie , dans le commerce ou dans la banque. Cela revient à demander si l'agriculture est ou non une industrie consistant à appliquer de la rente, du travail et du profit à des matières premières pour en tirer des produits. S'il en est ainsi , et il en est ainsi très-certainement , il n'y a pas de doute que la complabililé en partie double ne puisse être employée dans les entreprises agricoles comme dans les entreprises industrielles, commerciales et financières, et que, si on n'a pas encore réussi à effectuer cet emploi, c'est faute d'avoir su ouvrir rationnellement les divers comptes. Nous avons ici un exemple frappant de la manière dont la théorie et la pratique se doivent prêter secours Tune à l'autre ; car il est certain que la pratique industrielle, exprimée par la comptabilité, peut servir avec succès à établir la théorie de la production ; et il est également certain que cette théorie une fois établie peut servir non moins heureusement à exprimer par la comptabilité la pratique agricole.
 
-40« LEÇON De V entrepreneur. Inventaire d'entreprise.
+40« LEÇON
+De V entrepreneur. Inventaire d'entreprise.
 
 Sommaire : — Crédit de Commandite ; débit de Frais de premier établisseme n débit de Marchandises ; débit de Frais généraux ; crédit de Marchandises. Solde de Frais généraux par le débit de Marchandises ; solde de Marchandises par le crédit ou le débit de Profits et pertes. Bilan. Complications : l» Détail des écritures; 2» Clients débiteurs ; S» Effets à recevoir; 4» Banque; 6» Fournisseurs créditeurs; 6« Effets à payer; 7» Marchandises à l'inventaire.
 
@@ -3877,7 +3986,8 @@ J'ai ensuite acheté des bois, des étoffes, etc., pour 2000 francs ; et, en con
 Puis j'ai payé 500 francs pour les intérêts de ma commandite, 500 francs pour le loyer de mon terrain et 2000 francs de salaires.
 J'ai crédité de 3000 francs le compte Caisse et débité de 3000 francs le compte Frais généraux.
 
-Mais, toutes ces dépenses faites, j'avais des pièces de menuiserie, des meubles, qui m'avaient été commandés et que j'ai livrés. Je les ai vendus au comptant pour 6000 francs; et, en mettant ces 6000 francs dans ma caisse, j'ai débité de 6000 francs le compte Caisse et crédité de 6000 francs le compte Marchandises.
+Mais, toutes ces dépenses faites, j'avais des pièces de menuiserie, des meubles, qui m'avaient été commandés et que j'ai livrés. Je les ai vendus au comptant pour 6000 francs; et, en mettant ces 6000 francs dans ma caisse, j'ai débité de 6000 francs le compte Caisse et crédité de 6000 francs le compte
+Marchandises.
 
 239. A ce moment, je fais mon inventaire. Et, pour simplifier
 autant que possible, je suppose que je n'ai plus aucune marchandise, ni matière première ni produits, en magasin. Je n'ai plus de marchandises, et cependant mon compte Marchandises n'est pas soldé. Il doit à Caisse 2000 francs, et il a par Caisse 6000 francs. Différence: 4000 francs. D'où vient cela? La chose est bien claire. De ce que j'ai vendu mes marchandises plus cher que je ne les ai achetées. Et, en effet, c'était bien ainsi que je devais faire : j'ai acheté du bois, des étoffes, des matières brutes, et jai vendu des pièces de menuiserie , des meubles , des matières ouvrées. Or il est sûr que, dans le prix des matières ouvrées , je dois retrouver non-seulement le prix des matières brutes, mais aussi tout d'abord le prix de la*main-d'œuvre, ainsi que le montant de mes autres frais généraux, et, en outre, un certain bénéfice. Ainsi , cette différence de 4000 francs couvre mes frais généraux de 3000 francs, et me laisse 1000 francs de bénéfice. C'est pourquoi je solde , en premier lieu , le compte Frais généraux par le débit du compte Marchandises, et, en second lieu, le compte Marchandises , qui doit être soldé puisqu'il n'y a plus de marchandises en magasin, par le crédit d'un compte Profits et Pertes, lequel apparaît au passif, créditeur de 1000 francs. Il figurerait à l'actif, en compte débiteur, si j'étais en perle.
@@ -3964,7 +4074,8 @@ D'après cela, aax articles Caisse et Frais de premier établissement, vieunent 
 242. Yoilà comment un entrepreneur peut, en principe,
 moyennant un inventaire , savoir à tout instant s'il est en état de bénéfice ou de perte. A présent, nos définitions étant établies théoriquement et pratiquement, nous allons supposer nos entrepreneurs ne faisant ni bénéfice ni perte ; nous allons , comme nous Tavons dit (222), faire abstraction du fonds de roulement de ces entrepreneurs en matières premières, capitaux et revenus neufs, monnaie de circulation en caisse, ainsi que des approvisionnements de revenus, de la monnaie de circulation et d'épargne qui se trouvent chez les consommateurs; et nous allons montrer comment les prix courants des produits et des services producteurs sont mathématiquement déterminés à l'état d'équilibre.
 
-41« LEÇON Equations de la production.
+41« LEÇON
+Equations de la production.
 
 Sommaire : — Utilité des produits et des services producteurs; quantités possédées. Equations d'équivalence des quantités offertes de services producteurs et des quantités demandées de produits, de satisfaction maximum, d'offre partielle de services producteurs et de demande partielle de produits. Equations fl) d'offre totale des services producteurs et (2) de demande totale des produits. Coefficients de fabrication. Equations (3) d'égalité de l'offre et de la demande des services producteurs et (4) d'égalité des prix de vente et des prix de revient des produits.
 Fixité des coefficients de fabrication. Matières premières.
@@ -3975,7 +4086,8 @@ classés sous les 6 premiers chefs (221) qui demeurent, après toutes les simpli
 Au moyen des services producteurs ci-dessus définis , on peut fabriquer des produits d'espèces (A), (B), (C), (D) ... Cette fabrication se fait soit directement, soit moyennant fabrication préalable de matières premières, c'est-à-dire soit par combinaison de rentes , travaux et profits entre eux , soit par application de rentes, travaux et profits à des matières premières ; mais nous verrons que le second cas se ramène au premier. Soient les espèces des produits ainsi fabriqués au nombre de m.
 
 244. Les produits ont pour chaque individu une utilité que
-nous savons exprimer par une équation d'utilité ou de besoin (75) de la forme rz=<p (q). Mais les services producteurs euxmêmes ont pour chaque individu une utilité directe. Et non-seulement on peut à volonté soit affermer, soit garder pour soi tout ou partie du service de ses terres , de ses facultés personnelles, de ses capitaux, mais on peut, en outre, acquérir, si Ton veut, de la rente, du travail ou du profit, non à titre d'entrepreneur pour les transformer en produits, mais à titre de consommateur pour en user directement, c'est-à-dire non comme services producteurs, mais comme services consommables. C'est ce que nous avons reconnu en faisant figurer dans une catégorie à part, à côté des services classés sous les 4®, 5® et ^^ chefs, ceux classés sous les 3 premiers chefs (221). Les services producteurs sont donc , eux aussi , des marchandises dont l'utilité pour chaque individu peut s'exprimer par une équation d'utilité ou de besoin de la forme r = <p (q).
+nous savons exprimer par une équation d'utilité ou de besoin
+(75) de la forme rz=<p (q). Mais les services producteurs euxmêmes ont pour chaque individu une utilité directe. Et non-seulement on peut à volonté soit affermer, soit garder pour soi tout ou partie du service de ses terres , de ses facultés personnelles, de ses capitaux, mais on peut, en outre, acquérir, si Ton veut, de la rente, du travail ou du profit, non à titre d'entrepreneur pour les transformer en produits, mais à titre de consommateur pour en user directement, c'est-à-dire non comme services producteurs, mais comme services consommables. C'est ce que nous avons reconnu en faisant figurer dans une catégorie à part, à côté des services classés sous les 4®, 5® et ^^ chefs, ceux classés sous les 3 premiers chefs (221). Les services producteurs sont donc , eux aussi , des marchandises dont l'utilité pour chaque individu peut s'exprimer par une équation d'utilité ou de besoin de la forme r = <p (q).
 
 Cela dit, soit un individu porteur de qt de (T), de q^ de (P), de q^ de (K)... Et soient r = (ft (q), r= (f^ (q), r= ^t (g) ...
 T = C'a (q), r = çjb (q), ^' = ^c (q), >'= c'a (q) ••. les équations d'utilité ou de besoin des services producteurs (T), (P), (K) ... et des produits (A), (B), (C), (D) ... pour cet individu. Soient pt, Pp, l^k ... Pb, Pc V^ ••• les prix courants des services producteurs et des produits en (A). Soient ot, Op, o\ ... les quantités effectivement offertes des services producteurs à ces prix, quantités qui peuvent être positives et qui représentent alors des quantités offertes, mais qui peuvent aussi être négatives et qui représentent alors des quantités demandées. Soient enfin d», db, (ic, cid... les quantités effectivement demandées des produits aux mêmes prix d'équilibre. En faisant abstraction , sauf à en tenir compte ultérieurement, de l'amortissement et de l'assurance des capitaux proprement dits existants , ainsi que de l'épargne en vue de la création de capitaux proprement dits nouveaux, on aura d'abord entre ces quantités et ces prix l'équation
@@ -3984,13 +4096,16 @@ Oipi 4- Op/)p -f Ok/^k + ... = 4 + b + </c;>c + </d/>d + ...
 
 — Ul —
 
-En raison, d'ailleurs, de la condition de satisfaction maximum (80), qui est évidemment la condition déterminante d'offre positive ou négative des services producteurs et de demande des produits, on aura ensuite, entre les mêmes quantités et les mêmes prix, les équations
+En raison, d'ailleurs, de la condition de satisfaction maximum
+(80), qui est évidemment la condition déterminante d'offre positive ou négative des services producteurs et de demande des produits, on aura ensuite, entre les mêmes quantités et les mêmes prix, les équations
 
 <Pt (gt — Ot) = pt Ç^a (4) ,
 
-<Pp (9v — Op) = Vv fa (da) , (Pk (Çk — Ole) = P\i C'a (4) ,
+<Pp (9v — Op) = Vv fa (da) ,
+(Pk (Çk — Ole) = P\i C'a (4) ,
 
-(ph(àh)=Ph fa (4), Ç?c (de) = Pc fa (^a) , <Pà(dà) = Pà.<psi (û^a),
+(ph(àh)=Ph fa (4),
+Ç?c (de) = Pc fa (^a) , <Pà(dà) = Pà.<psi (û^a),
 
 soit n -{- m — 1 équations formant avec la précédente un sys-
 tème de n-|-m équations entre lesquelles on peut éliminer suc-
@@ -4008,9 +4123,11 @@ de = fc ipit Pvy Py ••• /'b, Pci Pà ...)j dà= fà (PtyPpyPk ••• />
 
 La demande de (A) serait fournie par Téquation
 
-!245. On aurait de même les équations d'offre ou demande partielle des services producteurs et les équations de demande partielle des produits par tous les autres porteurs de services producteurs. Et maintenant, en désignant par Ot, Op, 0^ ... les offres totales des services producteurs, par Da, Db, De, Dd ... les demandes totales des produits, par Ft, Fp, Fj^ ... Fb, Fc, Fd ... les sommes des fonctions A> /p» /k •• A? A » A ... on aurait déjà, en vue de la détermination des quantités cherchées, le système suivant de n équations d*offre totale des services producteurs.
+!245. On aurait de même les équations d'offre ou demande partielle des services producteurs et les équations de demande partielle des produits par tous les autres porteurs de services producteurs. Et maintenant, en désignant par Ot, Op, 0^ ... les offres totales des services producteurs, par Da, Db, De, Dd ... les demandes totales des produits, par Ft, Fp, Fj^ ... Fb, Fc,
+Fd ... les sommes des fonctions A> /p» /k •• A? A » A ... on aurait déjà, en vue de la détermination des quantités cherchées, le système suivant de n équations d*offre totale des services producteurs.
 
-Ot = Ft (pt , /îp , Pk . . . jOb , jOc , /?d . . . ) , Op= Fp (j5t, jOp, jOk ...fb, JOc, jOd ...),
+Ot = Ft (pt , /îp , Pk . . . jOb , jOc , /?d . . . ) ,
+Op= Fp (j5t, jOp, jOk ...fb, JOc, jOd ...),
 
 Ok = Fk (/>t, ;?p,pk ... jOb, Pc pà ...),
 
@@ -4027,7 +4144,8 @@ Da= Ot />t 4" Op;>p + OkjOk + ... — (DbjOb + DciOc + Dd/?d +...);
 soit en tout n -f- m équations.
 
 246. Soient, en outre, at, ap, ak ... ht, 6p, 6k ... Ct, Cp,
-Cjj ... dt, dp, dk ... les coefficients de fabrication , c'est-à-dire les quantités respectives de chacun des services producteurs (T), (P), (K) ... qui entrent dans la confection d'une unité de chacun des produits (A), (B), (C), (D) ... on aurait encore, en vue de la détermination des quantités cherchées, les deux autres systèmes d'équations suivants :
+Cjj ... dt, dp, dk ... les coefficients de fabrication , c'est-à-dire les quantités respectives de chacun des services producteurs
+(T), (P), (K) ... qui entrent dans la confection d'une unité de chacun des produits (A), (B), (C), (D) ... on aurait encore, en vue de la détermination des quantités cherchées, les deux autres systèmes d'équations suivants :
 
 at Da f bt Db f ct De -|- rft Dd + ... = Ot,
 
@@ -4070,7 +4188,8 @@ Or, en portant cette valeur de pm dans l'équation précédente, on a
 On voit immédiatement ce qu'il y aurait à faire si la matière première (M) était obtenue non par combinaison de services producteurs entre eux, mais par application de services producteurs à quelque autre matière première.
 
 249. Nous aurons ainsi , en tout, 'im -j- 2n équations. Mais
-ces 2m + 2n équations se réduisent à 2m -f- 2n — 1. En effet, si on multiplie les deux membres des n équations du système (3) respectivement par pi, pp, p^ ... et les deux membres des m équations du système (4) respectivement par Da , Db , De , Dd . • . et qu'on additionne séparément les équations de chaque système, on arrive à deux équations totales dont les premiers membres sont identiques, ce qui donne, entre les seconds membres, l'équation
+ces 2m + 2n équations se réduisent à 2m -f- 2n — 1. En effet, si on multiplie les deux membres des n équations du système
+(3) respectivement par pi, pp, p^ ... et les deux membres des m équations du système (4) respectivement par Da , Db , De , Dd . • . et qu'on additionne séparément les équations de chaque système, on arrive à deux équations totales dont les premiers membres sont identiques, ce qui donne, entre les seconds membres, l'équation
 
 Ot;>t + Op jpp + Ok/?k + . .. = Da + Db /?b + Dc/^c + Dd/)d + . . .
 
@@ -4152,7 +4271,8 @@ de (B), (C), (D) ... feront des bénéfices ou des pertes exprimés [»ar les di
 
 i>b (TTb — p'h) , iic (TTc --- p'c) , iid (tTa p'd) ...
 
-Nous ne connaissons pas les fonctions Fb, Fc, Fd ... mais il résulte cependant de la nature môme du fait de l'échange que ces fonctions sont croissantes ou décroissantes pour des valeurs décroissantes ou croissantes la première depb, la seconde de Pc la troisième de pa ... et ainsi de suite. Ainsi, à supposer, par exemple, que nb soit > p\ on pourrait diminuer TZh en augmentant Hb ; et à supposer, au contraire, que ;rb soit < p\, on pourrait augmenter ;Tb en diminuant iib. De même Kc étant
+Nous ne connaissons pas les fonctions Fb, Fc, Fd ... mais il résulte cependant de la nature môme du fait de l'échange que ces fonctions sont croissantes ou décroissantes pour des valeurs décroissantes ou croissantes la première depb, la seconde de
+Pc la troisième de pa ... et ainsi de suite. Ainsi, à supposer, par exemple, que nb soit > p\ on pourrait diminuer TZh en augmentant Hb ; et à supposer, au contraire, que ;rb soit < p\, on pourrait augmenter ;Tb en diminuant iib. De même Kc étant
 
 ^ P'c, TTd étant ^ p'd ... on pourrait diminuer ou augmenter
 
@@ -4168,7 +4288,8 @@ aux équations
 
 D'b = Fb (/t , p'v ) P'^ ••• /b , jo'c , ;?'d ... ) ,
 
-D'c = Fc (P't, /p, /k ... jo'b, /c, /d ...), D'd = Fd (^t, P'vyP'^ ••• P'^t P'c, p'd ...),
+D'c = Fc (P't, /p, /k ... jo'b, /c, /d ...),
+D'd = Fd (^t, P'vyP'^ ••• P'^t P'c, p'd ...),
 
 Or ce tâtonnement est précisément celui qui se fait de luimême , sur le marché des produits , sous le régime de la libre concurrence, alors que les entrepreneurs affluent vers les entreprises ou s'en détournent suivant qu*on y fait des bénéfices ou des pertes (231).
 
@@ -4303,7 +4424,8 @@ les quantités D"b,D%, D'^d.*.* satisfaisant d'ailleurs aux équations de demand
 D'à p\ = D"t p\ -h D% p% -H D\ /k -h . . .
 - (D\ A-+- D^/c-+- D"d/d -+-... ) .
 
-Or on demande alors une quantité D"a de (A) suivant réquation D\ = 0^ p\ + 0"p p\ + 0"k p\ + ...
+Or on demande alors une quantité D"a de (A) suivant réquation
+D\ = 0^ p\ + 0"p p\ + 0"k p\ + ...
 
 Puisque D^t = 0"t , 0% = 0% , D^ = 0% ... on a donc
 
@@ -4330,7 +4452,8 @@ D'"a = 0'"t ;>'"t + 0'"p j/% + 0'\ f\
 
 et ensuite, durant la seconde phase, sur le marché des services producteurs, à une détermination de D'^a suivant l'équation
 
-et ce qu'il faut établir, c'est que p'^a est plus près de l'unité que ne Tétait p"a. Or cela paraîtra certain si Ton songe que, dans le cas, par exemple, où p^a était > 1 , on a eu p'"b < p"b, p'^'c < p"c, p'"d < p^d ... et, par conséquent, D'"b > D"b, D'"c > D*c, D'"d > D"d ... et, par conséquent aussi, D'"a < D'à .
+et ce qu'il faut établir, c'est que p'^a est plus près de l'unité que ne Tétait p"a. Or cela paraîtra certain si Ton songe que, dans le cas, par exemple, où p^a était > 1 , on a eu p'"b < p"b, p'^'c < p"c, p'"d < p^d ... et, par conséquent, D'"b > D"b,
+D'"c > D*c, D'"d > D"d ... et, par conséquent aussi, D'"a < D'à .
 Ainsi p'"a = i , pour devenir p'^a , a augmenté par l'augmentation de demande de (B), (C), (D) ... et diminué parla diminution de demande de (A). Dans le cas où p"a aurait été < i,p'"a, pour devenir p»Va, aurait diminué par la diminution de demande de (B), (C), (D) ... et augmenté par l'augmentation de la demande de (A). Dans l'un et l'autre cas, ces tendances étant de sens contraire, pa se sera moins éloigné de l'unité, par leurs effets qu'il ne s'en était rapproché par l'effet de la diminution ou de l'augmentation de pt, Pp, Pk .. Et, en continuant suivant la même voie, on l'en rapprochera de plus en plus. Supposons qu'il y soil arrivé , et que Ton ait p^^^ = i , on a aussi D'"a = D'^a , et le problème est entièrement résolu.
 
 261. Or le tâtonnement que nous venons de décrire se fait
@@ -4340,12 +4463,15 @@ D"a = D'à v\ ,
 
 les producteurs de (A) doivent D'à p"a. - S'ils donnent alors la quantité demandée de (A) au prix de 1 , D"a, ils ont coinme bénéfice D'à — D"a = D'à (1 — p"a). Cette différence est bénéfice proprement dit si p'\ est < l et D'» > D"a. Mais alors ils développent leur production , ils font augmenter p'\ , p"p , p\ ... et par conséquent p"a, qui se rapproche de l'unité. La différence serait perte si p"a était > 1 et D'à < D^a. Les producteurs resteraient devoir cette perte D'à — D"a. Mais alors ils restreindraient leur production , ils feraient diminuer 29"t, p"p, p'\ ... et, par conséquent, p"a qui se rapprocherait de l'unité. Il esta remarquer que les entrepreneurs de (A) sont libres d'éviter cette situation en ne produisant pas lorsque le prix de revient de la marchandise numéraire est supérieur à son prix de vente, c'està-dire à l'unité, et les met en perte certaine, et en ne produisant que lorsque le prix de revient est inférieur ou égal à l'unité. Quoi qu'il en soit, et en fin de compte, les entrepreneurs de (A), comme ceux de (B), (C), (D) ... n'ont qu'à développer, comme ils le font, leur production en cas d'excédant du prix de vente sur le prix de revient et à la restreindre en cas d'excédant du prix de revient sur le prix de vente. Dans le premier cas, ils font la hausse du prix des services producteurs, dans le second cas ils en font la baisse, sur le marché de ces services. Dans les deux cas ils tendent à produire l'équilibre.
 
-:262. En réunissant toutes les parties de cette démonstration^, nous sommes amenés à formuler comme suit la loi d'établissement des prix d'équilibre de l'échange et de la production : — Plusieurs services producteurs étant doiDiés j avec lesquels on peut fabriquer divers produits, et dont VécJiange se fait contre ces produits avec interventioyi de numéraire , poyir (fuil y ait équilibre du marché, ou prix stationnaire de tous ces services producteurs et de tous ces produits en numéraire, il faut et il suffit : 1® qu'à ces prix la demande effective de chaque service producteur et de chaque produit soit égale à son offre effective, et 2^ que le prix de vente des produits soit égal à leur prix de revient en services producteurs.
+:262. En réunissant toutes les parties de cette démonstration^, nous sommes amenés à formuler comme suit la loi d'établissement des prix d'équilibre de l'échange et de la production : —
+Plusieurs services producteurs étant doiDiés j avec lesquels on peut fabriquer divers produits, et dont VécJiange se fait contre ces produits avec interventioyi de numéraire , poyir
+(fuil y ait équilibre du marché, ou prix stationnaire de tous ces services producteurs et de tous ces produits en numéraire, il faut et il suffit : 1® qu'à ces prix la demande effective de chaque service producteur et de chaque produit soit égale à son offre effective, et 2^ que le prix de vente des produits soit égal à leur prix de revient en services producteurs.
 Lorsque cette double égalité n'existe pas, il faut, pour ar-
 
 — t2i)5 —
 
-river à la première , 7tne hausiie du prix des services producteurs ou des produits dont la demande effective est supérieure à Voffre effective, et une baisse du prix de ceux dont V offre effective est supérieure à la demande effective; et, pour arriver à la seconde, une augmentation dans la quantité des produits do7it le prix de vente est supérieur au prix de revient, et une dimi^iution dans la quantité de ceux dont le prix de revient est supérieur au prix de vente.
+river à la première , 7tne hausiie du prix des services producteurs ou des produits dont la demande effective est supérieure à Voffre effective, et une baisse du prix de ceux dont
+V offre effective est supérieure à la demande effective; et, pour arriver à la seconde, une augmentation dans la quantité des produits do7it le prix de vente est supérieur au prix de revient, et une dimi^iution dans la quantité de ceux dont le prix de revient est supérieur au prix de vente.
 
 Telle est la loi d^ établissement des prix déquilibre de réchange et de la production ; en y réunissant, comme nous allons le faire , la loi de variation des prix d'équilibre convenablement généralisée, nous aurons la formule scientifique de la double
 
@@ -4399,7 +4525,8 @@ augmente ou diminue pour un ou pour plusieurs des échangeurSy le prix de ce pro
 
 Si, toutes choses restant égales d'ailleurs, la quantité d*un de ces produits ou services augmente ou diminue chez un ou chez plusieurs des porteurs , le prix de ce produit ou service diminue ou augmente,
 
-— Plusieurs produits ou services producteurs étant donnés^ si r utilité et la quantité d*un de ces produits ou services à V égard, d'un ou plusieurs des échangeurs ou porteurs varient de telle sorte que les raretés ne varient pas , le prix de ce produit ou service ne varie pas.
+— Plusieurs produits ou services producteurs étant donnés^ si r utilité et la quantité d*un de ces produits ou services à
+V égard, d'un ou plusieurs des échangeurs ou porteurs varient de telle sorte que les raretés ne varient pas , le prix de ce produit ou service ne varie pas.
 
 Si Vutilité et la quantité de tous les produits ou services à regard d^un ou plusieurs des échangeurs ou porteurs varient de telle sorte que les rapports des raretés ne varient pas , les jyrix de ces produits ou services ne varient pas.
 
@@ -4421,7 +4548,8 @@ SECTION V
 
 CONDITIONS ET CONSÉQUENCES DU PROGRÈS ÉCONOMIQUE
 
-45^ LEÇON Du revenu bnd et du revenu net. Taux du revenu net.
+45^ LEÇON
+Du revenu bnd et du revenu net. Taux du revenu net.
 
 Sommaire : — Les prix des capitaux producteurs dépendent des prix des revenus producteurs. Destruction des capitaux producteurs par l'usage, pnme ^'amortissement. Disparition accidentelle, prime d'assurance. Le revenu 6rttt moins les deux primes est le revenu net. Les prix des capitaux sont proportionnels aux prix des revenus nets. Le rapport commun des prix des revenus nets aux prix des capitaux est le taux du revenu net. Hypothèse de la fabrication et de l'offre de capitaux producteurs neufs. Les prix des capitaux existants sont les mômes que les prix de vente égaux aux prix de revient des capitaux neufs.
 Prêt des épargnes en monnaie, ou crédit, et demande des capitaux producteurs neufs par les entrepreneurs.
@@ -4464,13 +4592,15 @@ Soit i ce rapport; quand nous l'aurons déterminé, nous aurons déterminé par 
 271. Nous n'aurions pas, avec les seules données dont nous
 disposions encore à présent, les élénnenls de celle détermination.
 Nous avons supposé jusqu'ici des terres, des facultés personnelles et des capitaux proprement dits en quantités déterminées, et des propriétaires fonciers , des travailleurs et des capitalistes échangeant les revenus de ces capitaux producteurs , à la seule réserve de la fraction qu'ils en consomment* directement, contre des produits consommables ou des revenus à consomnrïer directement. Dans ces conditions, il ne pourrait y avoir vente et achat de capitaux; car ces capitaux ne pourraient s'échanger que les uns contre les autres en proportion de leurs revenus nets, et celle opération ne fournirait aucun prix en numéraire. Pour —avoir une offre et une demande de capitaux, il faut substituera la conception d'un étal économique stationnaire celle d'un état économique progressif. Il faut supposer des entrepreneurs qui, au lieu de fabriquer des produits consommables, ont fabriqué, pour les vendre, des capitaux producteurs neufs. En regard, il faut supposer des propriétaires fonciers, travailleurs ou capitalistes qui, ayant acheté des produits consommables pour une somme inférieure au montant de leurs revenus producteurs, oui le moyen d'acheter ces capitaux producteurs neufs. Avec ces données nouvelles, nous possédons tous les élémenls de solution (lu problème, si nous songeons que les capitaux producteurs neufs sont des produits soumis à la loi des frais de production. -En effet, à l'état d'équilibre, le prix de vente de ces capitaux producteurs neufs doit être égal à leur prix de revient; et, d'autre part, le prix de vente des capitaux producteurs déjà existants doit être égal au prix de vente de ces capitaux producteurs neufs.
-Si donc nous connaissons le prix de revient des capitaux producteurs neufs, nous connaîtrons le prix de vente des capitaux producteurs neufs ou déjà existants, et, par conséquent, le taux du revenu net. Ici comme ailleurs, nous avons à exprimer inalhématiquement cet état d'équilibre et à montrer comment il se réalise sur le marché. Auparavant, toutefois, nous devons mentionner une circonstance importante que nous avions réservée (:250) pour l'introduire à présent.
+Si donc nous connaissons le prix de revient des capitaux producteurs neufs, nous connaîtrons le prix de vente des capitaux producteurs neufs ou déjà existants, et, par conséquent, le taux du revenu net. Ici comme ailleurs, nous avons à exprimer inalhématiquement cet état d'équilibre et à montrer comment il se réalise sur le marché. Auparavant, toutefois, nous devons mentionner une circonstance importante que nous avions réservée
+(:250) pour l'introduire à présent.
 
 272. En fait, les terres el les facultés personnelles seules se
 louent en nature; les capitaux proprement dits se louent en monnaie sur le marché des services producteurs. Le capitaliste forme son capital par l'épargne en monnaie; il prête cette monnaie à l'entrepreneur qui , à l'expiration du bail , lui rend de la monnaie. C'est là l'opération nommée crédit. Il s'ensuit que ce sont les entrepreneurs de produits, et non pas les capitalistes créateurs d'épargnes, qui demandent les capitaux producteurs neufs. Mais il est évident que, théoriquement, il est indifférent au capitaliste de prêter de la monnaie ou d'acheter un capital quelconque pour le donner à bail, aussi bien qu'à l'entrepreneur de prendre à bail un capital déjà existant ou d'emprunter de la monnaie pour acheter un capital neuf: il n'y a qu'au point de vue pratique que la seconde combinaison est très préférable à la première. Nous montrerons, au surplus, comment le problème de la détermination du taux du revenu net se résout aussi bien dans une hypothèse que dans l'autre , sur le marché , par le mécanisme de la libre concurrence. Remarquons seulement dès à présent qu'il ne faut pas confondre le marché des capitaux, - c'est-à-dire le marché où les capitaux producteurs se vendent et s'achètent, avec le marché du capital, c'est-à-dire avec le marché où se loue le capital monnaie el qui n'est autre que le marché des services producteurs. Nous trouverons ces deux marchés distincts l'un de l'autre dans le cours de notre démonstration.
 Remarquons aussi que, faisant abstraction de la monnaie, nous devons parler dorénavant non du capital monnaie , mais du capital numéraire.
 
-46« LEÇON De Vexcédant du revenu sur la consommation.
+46« LEÇON
+De Vexcédant du revenu sur la consommation.
 
 Sommaire : — Terres , capitaux naturels inconsommables ; leurs quantités sont données. Personnes , capitaux naturels consommables ; leurs quantités sont aussi données. Capitaux proprement dits, capitaux artificiels consommables; leurs quantités sont inconnues. Equations des prix de revient et des prix de vente des capitaux proprement dits neufs. Revenu et consommation. Egalité, excédant positif ou négatif. Excédant positif égal , inférieur ou supérieur au montant de l'amortissement et de l'assurance. Equations d'excédant partiel.
 Equations d'excédant total du revenu sur la consommation et du prix total des capitaux proprement dits neufs.
@@ -4481,7 +4611,8 @@ Il n'y a point, à leur égard, action du prix sur la quantité ei réaction de 
 
 -nous l'aurons déterminé, conformément à l'équation Pt = -A^-
 
-27i. Les facultés personnelles des hommes sont, elles aussi, (les capitaux naturels. Leur quantité dépend non du mouvement de la production industrielle, mais de celui de la population. En revanche, elles sont des capitaux destructibles et périssables dont l'amortissement et l'assurance peuvent être envisagés comme se faisant par la génération reproductive et par l'entretien, l'éducation et Tinstruction des femmes et des enfants des travailleurs. D'où il résulte que les quantités des facultés personnelles demeurent, elles aussi, des données et non des incon-
+27i. Les facultés personnelles des hommes sont, elles aussi,
+(les capitaux naturels. Leur quantité dépend non du mouvement de la production industrielle, mais de celui de la population. En revanche, elles sont des capitaux destructibles et périssables dont l'amortissement et l'assurance peuvent être envisagés comme se faisant par la génération reproductive et par l'entretien, l'éducation et Tinstruction des femmes et des enfants des travailleurs. D'où il résulte que les quantités des facultés personnelles demeurent, elles aussi, des données et non des incon-
 
 -_ 279 —
 
@@ -4599,7 +4730,8 @@ Dk Pk + Dk' Pk' + Dk" Pk" + ... = E.
 déterminer les l quantités produites de capitaux proprement dits neufs, les l prix de ces capitaux, lesquels prix seront tout naturellement aussi ceux des capitaux proprement dits déjà existants, l'excédant total du revenu sur la consommation à capitaliser et le taux du revenu net, soit autant d'équations que d'inconnues.
 Et il ne nous reste plus qu'à introduire convenablement ces équations dans le système des équations de la production pour résoudre le problème de la capitalisation ou de la détermination du taux du revenu net.
 
-47« LEÇON Equations de la capitalisation et du crédit.
+47« LEÇON
+Equations de la capitalisation et du crédit.
 
 Sommaire : — Equation (1} d'excédant total du revenu sur la consommation. Equations d'équivalence des quantités offertes de services producteurs et des quantités demandées de produits et de capitaux neufs , de satisfaction maximum, d'offre partielle de services producteurs, de demande partielle de produits et de capitaux neufs. Equations (•2) d'offre totale des services producteurs et (3) de demande totale des produits. Equations (4) d'égalité de l'offre et de la demande des services producteurs, (5) et (6) d'égalité des prix de vente et des prix de revient des produits et des capitaux neufs. Equation (7) du prix total des capitaux neufs.
 Equations (8) des prix do vente des capitaux existants.
@@ -4622,7 +4754,9 @@ El, la condition de satisfaction maximum (80) étant toujours la condition déte
 
 <PV (qv — Op) ~ Pv ^a (4) ,
 
-(p\ {q\ — Ok) = p\ (f^ (rfa) , (f^' iq^' — OV) = /?k' C'a (rfa) , (fk'' (Çk"— Ok")=pk" <Pa (4) ,
+(p\ {q\ — Ok) = p\ (f^ (rfa) ,
+(f^' iq^' — OV) = /?k' C'a (rfa) ,
+(fk'' (Çk"— Ok")=pk" <Pa (4) ,
 
 ç>h (dh) = Ph (pa, (àsi) ,
 
@@ -4662,7 +4796,8 @@ Op = Fp(jOt ... Pv '" Pky Pk', Pk" ... Ph, Pc, Pà ... i),
 
 (2)
 
-Ok = Fk (pt ...;?p ... JOk, /?k', Pk" ... Ph, Pc Pà ... i), Ok' = Fk'(pt '" Pv' PkyPk', Pk" '.' P\i, Pc Pd ... i ),
+Ok = Fk (pt ...;?p ... JOk, /?k', Pk" ... Ph, Pc Pà ... i),
+Ok' = Fk'(pt '" Pv' PkyPk', Pk" '.' P\i, Pc Pd ... i ),
 
 Ok" = Fk" (pt'"Pv^PkyPk%Pk" .'' PhjPcPà ... i),
 
@@ -4680,7 +4815,8 @@ Da = Ot/>t + ... + OpPp + ... + OkPk + Ok'pk' + Ok"Pk"+ ... — (E + DbjOb + I^c
 
 IC p 9 IC p • • • CE]^ ) i^][ ) C^ ) U]^ . • . K^ y ^k> k *** ^k 9 ^c > ^^ J ^k * * *
 
-fck', /cV, feV ... ak", bk", Ck", dk" ... hiTj fe'k", feV ... éUml les quantités respectives, toujours supposées constantes, de services producteurs (T) ... (P) ... (K), (R'), (K*) ... qui entrent dans la confection d'une unité de chacun des produits (A), (B), (C) , (D) ... et de chacun des capitaux proprement dits neob (K), (K'), (K'') ... on aurait les trois systèmes d'équations suivants :
+fck', /cV, feV ... ak", bk", Ck", dk" ... hiTj fe'k", feV ... éUml les quantités respectives, toujours supposées constantes, de services producteurs (T) ... (P) ... (K), (R'), (K*) ... qui entrent dans la confection d'une unité de chacun des produits (A), (B), (C) , (D) ... et de chacun des capitaux proprement dits neob
+(K), (K'), (K'') ... on aurait les trois systèmes d'équations suivants :
 
 ^tDa -{- ^t Db + ct De + rft Dd + ...
 + /et Dk + k\ Dk' + k\ Dk' + ... = Ot ,
@@ -4772,7 +4908,8 @@ O't = Ft {p\ ... />'p ... A) A' y /k" ••• P'^ y P'o , p'd ... »0»
 
 O'p = Fp (/t ... p'p ..• A ) pV » pV' ••• /b , /c , />'d ... t"),
 
-O'k =Fic (/t.../p.../k,/k',pV"-/b,;>'c,io'd... t'O, OV = Fk' (/t ... p'p ... /k , A' , P\" ..• /''b , /c , />'d ... t'),
+O'k =Fic (/t.../p.../k,/k',pV"-/b,;>'c,io'd... t'O,
+OV = Fk' (/t ... p'p ... /k , A' , P\" ..• /''b , /c , />'d ... t'),
 
 0V= Fk" (p't ... /p ... A» /k , /k" ••• /b, p'c, p'd ... *'),
 
@@ -4869,7 +5006,8 @@ P'y
 
 »' '
 
-et il s'agit d'amener ces inégalités à l'égalité par des tâtonnements à opérer sur les quantités encore déterminées au hasard D\, DV, DV ... i'- Tel est tout spécialement l'objet du problème qui nous occupe.
+et il s'agit d'amener ces inégalités à l'égalité par des tâtonnements à opérer sur les quantités encore déterminées au hasard
+D\, DV, DV ... i'- Tel est tout spécialement l'objet du problème qui nous occupe.
 
 289. Or, aux prix p\^ pV, p\" ... de leurs revenus, les ca-
 pitaux neufs (K) , (K'), (K") ... se vendront à des prix
@@ -4922,7 +5060,8 @@ fe't p't + . . . + fe"p p'v+...-h k\ p\ + k\' p V + k"ic" P\" +■■■
 
 < r '
 
-si on augmente ou diminue la quantité Dk, on augmente ou diminue légèrement, d'une part, les prix de tous les services producteurs qui entrent dans la confection du capital (K), c'est-àdire qu'on augmente ou diminue sensiblement le prix de revient de ce capital exprimé par le premier membre de la première inégalité , tandis qu'on diminue ou augmente sensiblement, d'autre part, le prix du revenu producteur (K) , c'est-à-dire qu'on diminue ou augmente sensiblement le prix de vente du même capital exprimé par le second membre de cette même inégalité. Ainsi le premier membre de l'inégalité est une fonction croissante et le second membre une fonction décroissante de la quantité fabriquée du capital (K). En conséquence, à supposer, par exemple, que P'^^ soit > n^, on pourrait diminuer P\ et augmenter iin en diminuant D'j^; et à supposer, au contraire , que ?\ soit < iij^ , on pourrait augmenter V\ et diminuer u^ en augmentant l}\. De même, PY étant ^ n^', on pourrait diminuer ou augmenter PV et augmenter ou diminuer iik' en diminuant ou augmentant DV . De même, PV étant ^ Rk" ,
+si on augmente ou diminue la quantité Dk, on augmente ou diminue légèrement, d'une part, les prix de tous les services producteurs qui entrent dans la confection du capital (K), c'est-àdire qu'on augmente ou diminue sensiblement le prix de revient de ce capital exprimé par le premier membre de la première inégalité , tandis qu'on diminue ou augmente sensiblement, d'autre part, le prix du revenu producteur (K) , c'est-à-dire qu'on diminue ou augmente sensiblement le prix de vente du même capital exprimé par le second membre de cette même inégalité. Ainsi le premier membre de l'inégalité est une fonction croissante et le second membre une fonction décroissante de la quantité fabriquée du capital (K). En conséquence, à supposer, par exemple, que P'^^ soit > n^, on pourrait diminuer
+P\ et augmenter iin en diminuant D'j^; et à supposer, au contraire , que ?\ soit < iij^ , on pourrait augmenter V\ et diminuer u^ en augmentant l}\. De même, PY étant ^ n^', on pourrait diminuer ou augmenter PV et augmenter ou diminuer iik' en diminuant ou augmentant DV . De même, PV étant ^ Rk" ,
 
 on pourrait diminuer ou augmenter P'/ et augmenter ou diminuer n^" en diminuant ou augmentant DV •-. On reconnaît immédiatement quel tâtonnement serait à faire et comment, en combinant ce tâtonnement avec les précédents, on arriverait à déterminer certaines quantités D\, D'V » D'V ••• telles que l'on eût
 
@@ -4965,10 +5104,12 @@ p. p\ — (/^k + Vk) , p. , V\' — ifl^' + vkO
 
 Le premier membre de cette inégalité représente la demande du capital numéraire par les entrepreneurs de produits qui aiment autant emprunter du capital numéraire que de louer des capitaux existants (K), (K'), (K") ... Il est évidemment une fonction décroissante de i. Quant au second membre , il représente l'offre du capital numéraire par les créateurs de l'excédant du revenu sur la consommation. Bien que nous ne connaissions pas
 
-la fonction Fe , nous savons (279) qu'elle est une fonction croissante de i. Cela étant, on voit immédiatement que , dans le cas où la demande effective du capital numéraire est supérieure à Toffre effective, il faut, pour arrivera l'égalité, une hausse du taux du revenu net, et que, dans le cas où l'offre effective est supérieure à la demande effective , il faut une baisse du taux du revenu net. Et c'est tout justement ce qui se fait sur le marché du capital.
+la fonction Fe , nous savons (279) qu'elle est une fonction croissante de i. Cela étant, on voit immédiatement que , dans le cas où la demande effective du capital numéraire est supérieure à
+Toffre effective, il faut, pour arrivera l'égalité, une hausse du taux du revenu net, et que, dans le cas où l'offre effective est supérieure à la demande effective , il faut une baisse du taux du revenu net. Et c'est tout justement ce qui se fait sur le marché du capital.
 
 293. Ainsi : — Plusieurs services producteurs étant don-
-nés, sur le prix desquels il est possible de prélever un excédant du revenu sur la consommation à transformer en capitaux proprement dits neufs, et dont l'échange se fait contre divers produits consotnmables et contre divers capitaux .neufs avec intervention de numéraire, pour qu'il y ait équilibre du marché des produits et des services producteurs , ou prix stationnaire de tous les capitaux neufs en numéraire^ il faut et il suffit : 1® que le prix de vente de ces capitaiix neufs soit égal à leur prix de revient, et 2» qu'ait taux du reviinu net résidtant de ce prix, la demande effective du capital numéraire soit égale à son offre effective. Lorsque cette double égalité n existe pas , il faut, pour arriver à la première^ une augmentation dans la quantité des capitaux neufs dont le prix de vente excède le prix de revient, et une diminution dans la ciuantité de ceux dont le prix de revient excède le prix de vente, et, pour arriver à la seconde., une Jiausse du taux du revenu net si la demande effective du capital numéraire est supérieure à son offre effective, et une baisse de ce taux si l'offre effective du capital numéraire est supérieure à sa demande effective.
+nés, sur le prix desquels il est possible de prélever un excédant du revenu sur la consommation à transformer en capitaux proprement dits neufs, et dont l'échange se fait contre divers produits consotnmables et contre divers capitaux .neufs avec intervention de numéraire, pour qu'il y ait équilibre du marché des produits et des services producteurs , ou prix stationnaire de tous les capitaux neufs en numéraire^ il faut et il suffit : 1® que le prix de vente de ces capitaiix neufs soit égal à leur prix de revient, et 2» qu'ait taux du reviinu net résidtant de ce prix, la demande effective du capital numéraire soit égale à son offre effective. Lorsque cette double égalité n existe pas , il faut, pour arriver à la première^ une augmentation dans la quantité des capitaux neufs dont le prix de vente excède le prix de revient, et une diminution dans la ciuantité de ceux dont le prix de revient excède le prix de vente, et, pour arriver à la seconde., une
+Jiausse du taux du revenu net si la demande effective du capital numéraire est supérieure à son offre effective, et une baisse de ce taux si l'offre effective du capital numéraire est supérieure à sa demande effective.
 
 Les capitaux proprement dits neufs n'étant autre chose que des produits, et la condition qui les concerne rentrant dans le principe des frais de production (262), il reste, comme résultai principal de cette étude, la détermination du taux du revenu net, sur le marché du capital numéraire , c'est-à-dire sur le marché des services producteurs , conformément à la loi de l'offre et de la demande. Ce taux étant déterminé, reste à déterminer les prix
 
@@ -5022,7 +5163,8 @@ après nous être successivement rendu compte de toutes les complications de la 
 297. Si on augmente indéfiniment le prix P^^, on tend aie
 rendre de plus en plus supérieur au rapport de son revenu net au taux du revenu net ; et , par conséquent , on diminue indéfiniment la demande du capital (K). En même temps, on augmente indéfiniment roffre du même capital , puisque ses propriétaires, en réchangeant contre d'autres capitaux , pourront se procurer un revenu de plus en plus considérable. Les résultats inverses auraient lieu en cas de baisse indéfinie. Voilà donc comment, sur le marché de la Bourse , la hausse ou la baisse du prix fail toujours diminuer ou augmenter la demande et toujours augmenter ou diminuer l'offre , ce qui n'a pas lieu, comme nous l'avons vu (48, 59, 95, 129, 256) sur les marchés des produits et des services producteurs.
 
-50 LEÇON Du marché permanent.
+50 LEÇON
+Du marché permanent.
 
 SoMMAiRB : — Définition analytique de la libre concurrence en matière de capitalisation et de crédit. Expression mathématique du capital circulant : fonds de ro%klement de la consommation ; fonds de roulement de la production. Partage de l'excédant total du revenu sur la consommation en capital fixe et capital circulant. Marché périodique annuel : T = 80 milliards, P = 50 milliards, K = "GO milliards; e = â milliards, p = 5 milliards, ^* =3 milliards ; = 40 milliards, C':=20 milliards. Proportion du capital circulant et de la production annuelle.
 Consommation et reproduction du capital circulant. Marché permanent; oscillations vers l'équilibre ; crises.
@@ -5070,7 +5212,8 @@ liards. Le taux du revenu iiel élanl i = ^, les terres donneront
 
 un revenu foncier annuel de f = 2 milliards ; les personnes un revenu personnel brut de p = 5 milliards, dont 1,250 raillions de revenu net el 3,750 millions de primes d'amortissemenl et d'assurance que les personnes consacreront à l'entretien, à l'éducation , à l'instruction de leurs familles (274); et les capitaux proprement dits un revenu mobilier brut de /c = 3 milliards, dont 1,500 millions de revenu net et 1,500 millions de primes d'amortissement et d'assurance que les capitalistes emploieront en achat de capitaux proprement dits neufs , sans préjudice des capitaux proprement dits neufs qui pourraient être achetés par eux-mêmes aussi bien que par des propriétaires fonciers ou travailleurs ensuite d'épargnes proprement dites.
 
-On peut supposer que , parmi les capitaux fonciers , 32 milliards sont productifs de services consommables, et 48 milliards de services producteurs; que, parmi les capitaux personnels, H milliards sont productifs de services consommables, et 36 milliards de services producteurs; que le capital total se partage en 40 milliards de capitaux fixes et 20 milliards de capitaux circulants; que, parmi les capitaux fixes, 12 milliards sont productifs de services consommables , et 28 milliards de services producteurs; que, parmi les capitaux circulants, 4 milliards sont aux mains des consommateurs, savoir : 2 milliards à titre d'approvisionnement en objets de consommation, el 2 milliards à titre de monnaie de circulation et d'épargne; et que 16 milliards sont aux mains des entrepreneurs, savoir: 4 milliards à titre de capitaux neufs, 4 milliards à titre d'approvisionnement en matières premières, 6 milliards à titre de revenus neufs, et 2 milliards à titre de monnaie de circulation. Nous retrouvons bien ainsi nos 13 chefs d'éléments de la production (221).
+On peut supposer que , parmi les capitaux fonciers , 32 milliards sont productifs de services consommables, et 48 milliards de services producteurs; que, parmi les capitaux personnels,
+H milliards sont productifs de services consommables, et 36 milliards de services producteurs; que le capital total se partage en 40 milliards de capitaux fixes et 20 milliards de capitaux circulants; que, parmi les capitaux fixes, 12 milliards sont productifs de services consommables , et 28 milliards de services producteurs; que, parmi les capitaux circulants, 4 milliards sont aux mains des consommateurs, savoir : 2 milliards à titre d'approvisionnement en objets de consommation, el 2 milliards à titre de monnaie de circulation et d'épargne; et que 16 milliards sont aux mains des entrepreneurs, savoir: 4 milliards à titre de capitaux neufs, 4 milliards à titre d'approvisionnement en matières premières, 6 milliards à titre de revenus neufs, et 2 milliards à titre de monnaie de circulation. Nous retrouvons bien ainsi nos 13 chefs d'éléments de la production (221).
 
 302. On conçoit bien que le chitîre du capital circulant est
 dans un certain rapport avec le chiffre de la production el de la consommation annuelles. Peut-être, pour une production el une consommation annuelles de 10 milliards, faut-il 100 milliards
@@ -5090,7 +5233,8 @@ des choses, nous devons encore passer de Thypothèse d'un marché périodique an
 
 quemment, tantôt que le prix de vente se maintient toujours audessus du pri?r de revient , sans que la multiplication des produits pui^S&e arrêter la hausse, tantôt qu'une baisse succédant à cette hausse vienne tout à coup changer l'infériorité du prix de revient en supériorité , et force les entrepreneurs à rebrousser c bemjp . Par exemple, et de même que le lac est parfois profondément troublé par l'ojrage, de même aussi le marché est parfois violemment agité par des crises. Nous étudierons ces crises , et l'on verra ^'on pourrait d'autant mieux les réprimer ou les prévenir qu'on connaîtrait mieux les conditions de l'équilibre idéal Ab 1 échange et de la production. Mais, au surplus , et quel que soit le résultat de la science à ce point de vue, elle n'en est pas moins fondée à se rendre compte de ces conditions dans l'intérêt de la vérité pure : lui contester ce droit, c'est lui refuser l'existence.
 
-51« LEÇON Be V augmentation dans la quantité des produUa.
+51« LEÇON
+Be V augmentation dans la quantité des produUa.
 
 SoHH.iiRB : — La possibilité de la diminution des coefficients d*eniploi de rente grâce à Taugmentation de ceux d'emploi de proflt permet le progrès indéftoù c'est-à-dire la diminution indéfinie des raretés chez une population indéfiiiiBeiit croissante. Fonction de fabrication : progrès technique par changement de nature de la fonction ; progrès économique par changement de râleur desTarbbles de la fonction. Condition du progrès : augmentation dans la quantité des capitaux proprement dits précédant et surpassant Faugmentation dans la quantité des personnes. Théorie de Ualthus sur la population et les subsistances.
 
@@ -5170,7 +5314,8 @@ Et il en sera ainsi tant que le travail des facultés personnelles n'entrera pas
 Nous ne partirons pas de là , on le verra plus tard , pour aller avec Malihus jusqu'à soutenir que les réformes sociales n'importent guère; mais nous ne saurions non plus lui contester le mérite d'avoir mis en évidence un point capital d'économie politique pure. Feu Jules Duval s'écriait un jour, à côté de nous, à la Société d'économie politique de Paris : « Comment! Vousvous réjouissez de la naissance d'un veau , et vous ne vous réjouissez pas de la naissance d'un homme ! n Ainsi que nous le lui faisions observer alors , il y a, entre les deux cas, la différence d'un plat de plus sur la table ou d'un convive de plus autour de la table.
 Or, toutes réserves faites, encore une fois, quant aux conséquences d'application, il faut pourtant convenir que ce n'est pas tout à fait la même chose.
 
-52« LEÇON Lois de vanation des prix dans une société progressive.
+52« LEÇON
+Lois de vanation des prix dans une société progressive.
 
 Sommaire : — Les prix des produits ne varient pas. Hypothèse d'une société où la quantité des terres n'ayant pas augmenté, où la quantité des personnes ayant doublé, et où la quantité des capitaux proprement dits ayant plus que doublé, la quantité des produits a au moins doublé. L'équilibre troublé se rétablira par hausse des fermages et baisse des intérêts. Donc les salaires ne varient pas , les fermages s'élèvent et les intérêts s'abaissent. Le taux du revenu net s'abaisse.
 Les prix des capitaux ne varient pas , ceux des facultés personnelles et ceux des terres s'élèvent.
@@ -5218,7 +5363,8 @@ Et, enfin, puisque les divers rapports des raretés des produits quelque peu dim
 
 il y a, à peu de chose près, satisfaction maximum quant aux produits, et équilibre, ou peu s'en faut, quant aux prix de ces produits.
 
-Cette démonstration suffit pour permettre d'énoncer que : — Dans une société progressive , le prix du travail ^ ou le salaire, ne variant pas sensiblement^' le prix de la rente, ou le fermage, s'élève sensiblement, et le prix du profit , ou Vinter et, s'abaisse sensiblement.
+Cette démonstration suffit pour permettre d'énoncer que : —
+Dans une société progressive , le prix du travail ^ ou le salaire, ne variant pas sensiblement^' le prix de la rente, ou le fermage, s'élève sensiblement, et le prix du profit , ou Vinter et, s'abaisse sensiblement.
 
 314-. Les capitaux proprement dits sont des produits. Si nous considérons que, par ce motif, leur prix de vente , égal à leur prix de revient, ne varie pas, tandis que le prix du profit, ou l'intérêt, s'abaisse sensiblement, nous voyons que : — Dans une société progressive , le taux du revenu net s'abaisse sensiblement.
 
@@ -5231,12 +5377,15 @@ fermage, du salaire et de l'intérêt qui est implicitement comprise dans la th�
 
 tement consommées. Dans une société très récemment passée du régime de chasse et de pêche ou du régime pastoral au régime agricole, chacun trouve à discrétion de la terre et de la rente, non-seulement pour exercer la culture, mais pour placer son habitation et se faire un jardin d'agrément. Les raretés et, par suite, la valeur de la rente et de la terre sont nulles. Au contraire, dans une société parvenue au régime industriel et commercial, on se loge dans de très hautes maisons et les parcs disparaissent de jour en jour. Les raretés et, par suite, la valeur de la rente et de la terre sont considérables. Les économistes qui, comme MM. Carey et Basliat, ont entrepris de nous persuader que nous ne payons pas de rente en achetant les produits agricoles ou autres devraient nous prouver que nous avons à discrétion du terrain pour nos maisons et nos jardins, là, bien entendu, où nous avons besoin de résider, et non pas dans les solitudes de l'Afrique et de l'Amérique; et cette preuve, ils ne la donnent point ni ne la donneront jamais. Aussi la vérité estelle que l'augmentation de plus en plus considérable de la valeur de la rente et de la terre, se produisant d'ailleurs sans entraîner nécessairement l'augmentation de la valeur des produits, est, avec le développement du capital et de la population , la caractéristique essentielle du progrès économique , et qu'en mettant cette vérité en toute évidence, l'économie politique pure n'éclaire pas moins l'économie sociale qu'elle n'éclaire à d'autres égards l'économie politique appliquée.
 
-53« LEÇON Examen critique de la doctrine des physiocrates.
+53« LEÇON
+Examen critique de la doctrine des physiocrates.
 
 Sommaire : — Le Tableau économique. Classe productive; classe des propriétaires ; classe stérile. La classe industrielle produit tout ce qu'elle consomme ; elle n'est pas improductive ; les physiocrates ont le tort d'identifier les deux idées de richesse et de matérialité. La classe industrielle laisse, comme la classe agricole, un produit net susceptible de nourrir une classe de propriétaires. Elle a, comme la classe agricole, un capital de premier établissement- Le Tableau économique ne contient pas de théorie de la détermination des prix des produits et des services producteurs.
 
 317. Le tableau que nous avons esquissé dans la 50® leçon, à
-l'aide de chiffres concrets, de la vie économique d'un peuple s'appelle un tableau économique. Il y a, du moins, un Tableau économique analogue qui est célèbre dans l'histoire de réconomie politique. C'est celui du D»*Quesnay, imprimé en 1758 dans le palais de Versailles par ordre et sous les yeux du roi Louis XV, et dans lequel était résumée la doctrine physiocratique. Aucun exemplaire de celte publication n'est venu jusqu'à nous; on trouve seulement une A^ialyse du Tableau économique dans le volume de Dupont de Nemours intitulé Physiocratie, publié en 1768, et une Explication du Tableau économique à Af'i^e de ***^ par l'abbé Bandeau, dans les Ephémérides du citoyen de la même année. Cette Explicatioyi a été imprimée à part en 1770. Elle est reproduite, ainsi que V Analyse, dans la Collection des principaux économistes de l'éditeur Guillaumin.
+l'aide de chiffres concrets, de la vie économique d'un peuple s'appelle un tableau économique. Il y a, du moins, un Tableau économique analogue qui est célèbre dans l'histoire de réconomie politique. C'est celui du D»*Quesnay, imprimé en 1758 dans le palais de Versailles par ordre et sous les yeux du roi
+Louis XV, et dans lequel était résumée la doctrine physiocratique. Aucun exemplaire de celte publication n'est venu jusqu'à nous; on trouve seulement une A^ialyse du Tableau économique dans le volume de Dupont de Nemours intitulé Physiocratie, publié en 1768, et une Explication du Tableau économique à Af'i^e de ***^ par l'abbé Bandeau, dans les Ephémérides du citoyen de la même année. Cette Explicatioyi a été imprimée à part en 1770. Elle est reproduite, ainsi que V Analyse, dans la Collection des principaux économistes de l'éditeur
+Guillaumin.
 
 318. V Analyse débute ainsi :
 
@@ -5381,13 +5530,15 @@ Dans le second cas, au contraire, la hausse ou la baisse des services producteur
 
 ^^
 
-55^ LEÇON Exposition de la théorie anglaise du fermage.
+55^ LEÇON
+Exposition de la théorie anglaise du fermage.
 
 Sommaire : — « La rente est égale à la différence de revenu de la terre qui la produit et des plus mauvaises terres cultivées. La rente est aussi la diflTérence de revenu qui existe entre un capital et le capital employé dans les circonstances les plus défavorables. » Expression géométrique de la théorie : surfeces de produit net sur des terres différentes ; surfaces de produit net sur les mêmes terres.
 Caractère infinitésimal : courbes de produit net et de taux du profit. Expression algébrique : fonctions de produit net et de taux du profit.
 
 331. La théorie de la rente ou du fermage de l'école anglaise
-est une théorie produite pour la première fois , paraît-il, à la fiD du siècle dernier par le D^ Anderson , exposée de nouveau au commencement de celui-ci par Sir Edward West el parMalthos, popularisée surtout parRicardo dont elle porte le nom, précisée parlâmes Mill, par Mac-CuUoch , reproduite par John Stuart Mill , et professée actuellement par tous les économistes anglais presque sans exception. Voici dans quels termes Ricardo la présente :
+est une théorie produite pour la première fois , paraît-il, à la fiD du siècle dernier par le D^ Anderson , exposée de nouveau au commencement de celui-ci par Sir Edward West el parMalthos, popularisée surtout parRicardo dont elle porte le nom, précisée parlâmes Mill, par Mac-CuUoch , reproduite par John Stuart
+Mill , et professée actuellement par tous les économistes anglais presque sans exception. Voici dans quels termes Ricardo la présente :
 
 « Supposons, dit-il, que des terrains n»* 1 , 2, 3 rendent, » moyennant un égal emploi de capital , un produit net de 1(X>, » 90 et 80 muids de blé. Dans un pays neuf, où il y a quantité » de terrains fertiles, par rapport à la population, et où par coo-» séquent il suffit de cultiver le n*^ 1 , tout le produit net restera » au cultivateur, et sera le profit du capital qu'il a avancé. Aus-» sitôt que Taugmentalion de population sera telle qu'on soil » obligé de cultiver le n» 2, qui ne rend que 90 muids, les sa-» laires des laboureurs déduits , le fermage commencera pour » les terres n*^ 1 ; car il faut , ou qu'il y ait deux taux de prolil » du capital agricole, ou bien Ton doit distraire 40 muids de blé, » ou leur valeur, du produit du n» 1 pour un autre emploi. Que » ce soit le propriétaire ou une autre personne qui cultive le » terrain n«l, ces 10 muids en constitueront toujours le fermage, » puisque le cultivateur du n^ 2 obtiendrait le même résultat
 
@@ -5407,12 +5558,14 @@ Mill a formulée dans ce théorème : — La rente est égale à la différence 
 
 D tenus par Taddition de 1,000 livres de capital, c'est parce qu'il y> ne saurait en faire un emploi plus profitable. Ce serait là le "d taux courant proportionnel des profits ; et si l'ancien fermier » n'acceptait pas la condition , un autre se présenterait bientôl » prêt à payer au propriétaire l'excédant de fermage proporj> tionné au profit additionnel qu'il pourrait retirer de sa terre. » Dans ce cas, comme dans le précédent, le dernier capital » employé ne paye pas de fermage ; le fermier paye , à la vérité, » 15 muids de fermage, eu égard à l'augmentation du pouvoir ji> productif des premières 1,000 livres; mais pour l'emploi des y> secondes 1,000 livres , il ne paie pas de fermage. S'il venait à » employer sur la même terre un troisième capital de 1,000 li-» vres produisant en retour 75 muids de plus , il payerait alors » un fermage du second capital de 1 ,000 livres, qui serait égal à }> la différence entre le produit des deux capitaux, ou à 10 muids; ^ tandis que le fermage des premières 1,000 livres hausserait de y> 15 à 25 muids ; et les dernières 1,000 livres ne payeraient point » de fermage *. »
 
-Telle est la seconde partie de la démonstration de Ricardo, également formulée par J. S. Mill dans ce second théorème : — La redite est aussi la différence de revenu qui existe entre un capital et le capital employé dans les circonstances les plus défavorables^,
+Telle est la seconde partie de la démonstration de Ricardo, également formulée par J. S. Mill dans ce second théorème : —
+La redite est aussi la différence de revenu qui existe entre un capital et le capital employé dans les circonstances les plus défavorables^,
 
 333. Cette théorie est une théorie mathématique qu'il faut
 exprimer mathématiquement avant de la discuter; car c'est la seule manière de s'en rendre compte.
 
-Soient donc deux axes de coordonnées : un axe horizontal Ox (Fig. 10) et trois axes verticaux Oy. Sur l'axe horizontal, portons, à partir des points , des longueurs Ox\ , Ox\ , Ox', correspondant aux emplois égaux de capital respectivement faits sur les terrains n^s 1 , 2 et 3 , emplois desquels Ricardo ne dit pas expressément, dans la première partie de sa démonstration, de quelle manière ils sont évalués ni quelle est leur valeur, mais
+Soient donc deux axes de coordonnées : un axe horizontal Ox
+(Fig. 10) et trois axes verticaux Oy. Sur l'axe horizontal, portons, à partir des points , des longueurs Ox\ , Ox\ , Ox', correspondant aux emplois égaux de capital respectivement faits sur les terrains n^s 1 , 2 et 3 , emplois desquels Ricardo ne dit pas expressément, dans la première partie de sa démonstration, de quelle manière ils sont évalués ni quelle est leur valeur, mais
 
 1 Ricardo. Des principes de Véconomie politique et de l'impôt, Ch. II.
 
@@ -5432,7 +5585,8 @@ employé de 1,000 livres, un fermage représenté par la différence des deux re
 tique, une chose apparaît immédiatement comme évidente : c'est que ce que dit Ricardo des emplois égaux de capital successivement faits soit sur des terres différentes, soit sur la même terre, doit être dit, vrai ou faux, non-seulement d'emplois de 1,000 livres, mais aussi bien d'emplois de 100 livres, d'emplois de 10 livres, d'emplois de 1 livre ; bref, c'est que, si le taux de production est, pour chaque terre, une fonction décroissante du capital employé, il n'y a aucune raison de ne pas supposer que le capital employé venant à augmenter d'une quantité infiniment petite, le taux de production ne doive diminuer d'une quantité infiniment petite. Bien entendu, il peut aussi en être autrement; mais jusqu'à ce qu'on nous ait montré dans ce dernier cas le cas général ou l'exception, non par des suppositions arbitraires mais par des observations tirées de l'expérience , nous sommes en droit de raisonner théoriquement sur le premier. Ainsi, aux courbes discontinues telles que la courbe t^y\t\y'\t''^y"\ ... il faut subs-
 
 tituer, pour exprimer le fait de la décroissance dont il s'agit, des courbes continues T,T\, TJ',, TjT'a (Fig. il) construites de telle façon que , le capital employé sur les terres n^ i étant représenté par la longueur Ox^ , le produit net le soit, en unités de produit , par l'aire OT^y^x^ ; que , le capital employé sur les terres n® 2 étant représenté par la longueur Ox, , le produit net le soit, en unités de produit, par l'aire OT^y^x^ ; et ainsi de suite.
-Alors , la considération qu'il ne peut y avoir deux taux du profit du capital agricole exigera que les surfaces des rectangles OPî/ii»i , OQi/,Xj ... représentant, en unités de produit, les profits en question sur les terres n^sj, 2 ... soient proportionnelles à leurs bases Oxj, Ox^ ... autrement dit, que les hauteurs de ces rectangles, x^y^ , x^y^ ... représentant, en unités de produit, le taux du profit, soient égales. Et, en conséquence, les portions d'aires VT^y^ , QTji/j ... supérieures à la ligne horizontale PQR exprimeront, en unités de produit, les fermages des terres n»» 4, 2 ... les terres n® 3 ne donnant pas de fermage si, comme notre figure le suppose , la ligne horizontale PQR ne rencontre pas la courbe TaT'j.
+Alors , la considération qu'il ne peut y avoir deux taux du profit du capital agricole exigera que les surfaces des rectangles
+OPî/ii»i , OQi/,Xj ... représentant, en unités de produit, les profits en question sur les terres n^sj, 2 ... soient proportionnelles à leurs bases Oxj, Ox^ ... autrement dit, que les hauteurs de ces rectangles, x^y^ , x^y^ ... représentant, en unités de produit, le taux du profit, soient égales. Et, en conséquence, les portions d'aires VT^y^ , QTji/j ... supérieures à la ligne horizontale PQR exprimeront, en unités de produit, les fermages des terres n»» 4, 2 ... les terres n® 3 ne donnant pas de fermage si, comme notre figure le suppose , la ligne horizontale PQR ne rencontre pas la courbe TaT'j.
 
 336. Algébriquement, soient h^ , h^ , /tg ... les produits nets
 des terres n®» 1 , 2 , 3 ... ou les excédants du nombre total d'unités de produit sur le nombre de ces unités nécessaire au paiement des salaires, x, , x, , x^ ... les capitaux employés, exprimés en numéraire, t le taux de l'intérêt, exprimé en unités de produit; les rentes r, , r,, r, ... exprimées de la même façon , sont fournies, suivant la doctrine anglaise, par les équations
@@ -5461,7 +5615,8 @@ et, alors, t est fourni par Téquation (4) ainsi modifiée
 
 t étant déterminé, x^, x^, x^ ... le sont au moyen des équations (3) modifiées. Les terres pour lesquelles on a ^ (0) < f ne sont pas cultivées ; celles-là seules pour lesquelles on a ç? (0) > t le sont. X, , cTj, 0^3 ... étant déterminés, h^ , /i^, /15 ... le sont au moyen des équations (2). Et alors r^ , i\ , ^3 ... sont déterminés au moyen des équations (1). Ainsi, en dernière analyse, les fermages dépendent du capital et de la population d'un pays , et se déterminent à part, après détermination des salaires et des intérêts ainsi que du prix des produits. Telle est bien Tessence de la théorie anglaise du fermage.
 
-56« LEÇON Béfutation de la théorie anglaise du fermage.
+56« LEÇON
+Béfutation de la théorie anglaise du fermage.
 
 SoMMAiRx : — c Le fermage est Texcédant du produit net sur les intérêts. » Composition du produit net. Composition du capital employé. Correction à la théorie : «Le fermage est l'excédant du produit total sur les salaires et intérêts. > La doctrine anglaise, en énonçant que le produit total est une fonction non-proportionnellement croissante du capital employé en numéraire, suppose gratuitement les prix des services personnels et mobiliers déterminés et constants, hypothèse qui entraîne celle d'une cherté croissante des produits. Elle suppose, en outre, gratuitement Tintervention d'un seul service foncier dans la confection du produit.
 
@@ -5556,7 +5711,8 @@ et en numéraire par l'équation
 
 + ^kPk + V;>ic' + V ?/ + .-)
 
-qu'on peut traduire en ces termes : — Le fermage est égal à Vexcédant du prix des 'produits sur le prix de revient en salaires et intérêts. Bien que l'école anglaise détermine le prix des produits au moyen du prix des services producteurs , il n'y a pas, pour elle, de pétition de principe à déterminer ici le fermage au moyen du prix des produits , à la condition qu'on suppose les salaires, les intérêts et le taux du revenu net en numéraire déterminés d'autre part. Alors , en effet , le taux de production se détermine, comme il a été dit précédemment (336), en raison de la quantité de capital disponible ; et le prix des produits se détermine par le rapport du taux du revenu net au taux de production. En ce sens, Técole anglaise réussirait bien à établir que : — Le fermage ne' fait pas partie des frais de production,
+qu'on peut traduire en ces termes : — Le fermage est égal à
+Vexcédant du prix des 'produits sur le prix de revient en salaires et intérêts. Bien que l'école anglaise détermine le prix des produits au moyen du prix des services producteurs , il n'y a pas, pour elle, de pétition de principe à déterminer ici le fermage au moyen du prix des produits , à la condition qu'on suppose les salaires, les intérêts et le taux du revenu net en numéraire déterminés d'autre part. Alors , en effet , le taux de production se détermine, comme il a été dit précédemment (336), en raison de la quantité de capital disponible ; et le prix des produits se détermine par le rapport du taux du revenu net au taux de production. En ce sens, Técole anglaise réussirait bien à établir que : — Le fermage ne' fait pas partie des frais de production,
 
 n'était une dernière difficulté qu'il nous reste à signaler.
 
@@ -5577,7 +5733,8 @@ bt Pi + «t' Jh! + V pt' + ... +^ Pp + V Pp' + V ft'+ -
 
 et, cela fait, la réunir aux autres équations de la production pour déterminer à la fois, comme nous l'avons fait, les prix des produits et des services producteurs. Les fonctions de fabrication serviront à la détermination des coefficients de fabrication. Les fermages , les salaires , les intérêts , les prix des produits et les coeffîcients de fabrication sont autant d'inconnues d'un même prohlème qui doivent être déterminées toutes ensemble et non pas indépendamment les unes des antres.
 
-57^^ LEÇON Exposition et réfutation de la théorie anglaise du salaire.
+57^^ LEÇON
+Exposition et réfutation de la théorie anglaise du salaire.
 
 Sommairb;— c Acheter le produit n'est pas alimenter le travail.» Equivoque sur le mot alimenter: on veut prouver qu'acheter le produit n'est pas demander le travail, et on prouve qu'acheter le produit n'est pas fournir le fonds de roulement du travail. < Le taux du salaire est déterminé par le rapport du capital à la population.» Taux: taux moyen. Capital: fonds de roulement du travail. Population: nombre des travailleurs salariés.' Donc le salaire moyen est égal au quotient du montant total des salaires par le nombre total des salariés. Nous n'avons que foire du taux moyen ; ni le capital ni la population ne sont déterminés.
 
@@ -5620,7 +5777,8 @@ des dépôts plus considérables dans les banques. Et si les salaires à payer �
 
 Au lieu donc que le taux des salaires se règle sur la quantité du fonds de roulement du travail, c'est plutôt cette quantité même qui se règle sur le taux des salaires. Et qui est-ce qui détermine le taux des salaires, comme celui des fermages et des intérêts? C'est, en dernière analyse, quoi qu'en dise Mill, le prix des objets dans la confection desquels entrent le travail, la rente et le profit, c'est-à-dire le concours des consommateurs sur le marché des produits et non celui des entrepreneurs sur le marché des services producteurs. Il est bien vrai que les services producteurs s'achètent sur le marché de ces services ; mais il ne l'est pas moins que leur prix se détermine sur le marché des produits. Mais nous n'avons pas à refaire ici notre théorie de la détermination du prix des services producteurs, et il suffit que nous ayons montré ce que vaut la théorie anglaise du salaire.
 
-58« LEÇON Exposition et réfutation de la théorie anglaise de Vintérêt,
+58« LEÇON
+Exposition et réfutation de la théorie anglaise de Vintérêt,
 
 Sommaire : — Confusion de Vintérêt du capital et du bénéfice de l'entrepreneur. « La rente ne fait pas partie des frais de production. Le profit est Texcédant de la somme produite sur les frais de production en salaires. » La doctrine anglaise prétend ainsi déterminer deux inconnues avec une seule équation. Définition du salaire, de Vintérêt et du fermage par J.-B. Say. Cercle vicieux de M. Boutron.
 Le système des deux marchés des services producteurs et des produits constitue seul une théorie scientifique de la détermination des prix.
@@ -5678,7 +5836,8 @@ Après quoi, ils déterminent S directement par la théorie du salaire. Puis, en
 
 I = P — S.
 
-Mais il apparaît clairement ici que cette détermination leur échappe; car on ne peut pas, d'une part, déterminer le terme P au moyen du terme I et, d'autre part, déterminer le terme 1 au moyen du terme P. En bonne mathématique, on ne peut faire servir une seule équation à déterminer deux inconnues. Ceci soit
+Mais il apparaît clairement ici que cette détermination leur échappe; car on ne peut pas, d'une part, déterminer le terme
+P au moyen du terme I et, d'autre part, déterminer le terme 1 au moyen du terme P. En bonne mathématique, on ne peut faire servir une seule équation à déterminer deux inconnues. Ceci soit
 
 dit sous toutes réserves quant à la manière dont Técole anglaise élimine le fermage des frais de production et procède à la détermination du salaire.
 
@@ -5738,7 +5897,8 @@ EFFETS NATURELS ET NÉCESSAIRES DES DIVERS MODES d'organisation économique DE L
 
 -o--B3«s?î®S--o-
 
-59^ LEÇON Des tarifs maximums et minimums.
+59^ LEÇON
+Des tarifs maximums et minimums.
 
 Sommaire : — Divers modes d'organisation économique de la société autres que la libre concurrence. Abstraction des effets de second ordre. Courbes d'achat et de vente d'un service producteur. Courbe de prix d'un produit. Maximum sur les services producteurs : les entrepreneurs ne peuvent acheter autant qu'ils voudraient malgré le bénéfice ; minimum : les propriétaires de services producteurs ne peuvent vendre autant qu'ils voudraient. Maximum sur les produits : les entrepreneurs renoncent à produire ; minimum : ils font un bénéfice.
 
@@ -5758,7 +5918,8 @@ vices producteurs (P), (K) ... et les produits (A), (B), (C), (D) ... s'échange
 
 ché pour y figurer dans le mécanisme oe l'échange et de la production.
 
-Théoriquement, l'apparition de (T) nécessiterait rétablissement à nouveau de quatre systèmes d'équations de la production (245, 246) avec introduction de deux inconnues, pt, ot, et de deux équations , l'une de demande de (T>
+Théoriquement, l'apparition de (T) nécessiterait rétablissement à nouveau de quatre systèmes d'équations de la production
+(245, 246) avec introduction de deux inconnues, pt, ot, et de deux équations , l'une de demande de (T>
 
 «t Da + ^t Db + ^t De + rft Dd + . . . = Ot ,
 
@@ -5770,7 +5931,8 @@ qu'on peut , en désignant comme nous l'avons fait (256) par D et u les sommes d
 
 flt Da + ^t Db + ct De + (/t Dd + ... + ti = U.
 
-Mais si nous faisons abstraction des variations des autres prix et des autres demandes et offres effectives , en les considérant comme des constantes, le premier men^bre de cette équation est une fonction décroissante d'une seule variable pt, susceptible d'être représentée géométriquement par une courbe d'achat Td Tp (Fig. 12) , et le second membre est une fonction successivement croissante et décroissante, de zéro à zéro, de la même variable pt, susceptible d'être repr<^sentée par une courbe de vente MN. L'intersection des deux courbes en T détermine le prix pt. Ce raisonnement consiste, on le voit, à faire abstraction de l'intervention des entrepreneurr Jans la production et à considérer les services producteurs comme des marchandises s'échangeant les unes contre les autres. Mais c'est surtout en ce qui concerne les produits que les courbes d'achat et de vente sont utiles à considérer, par la raison qu'elles se ramènent alors à des courbes de prix.
+Mais si nous faisons abstraction des variations des autres prix et des autres demandes et offres effectives , en les considérant comme des constantes, le premier men^bre de cette équation est une fonction décroissante d'une seule variable pt, susceptible d'être représentée géométriquement par une courbe d'achat
+Td Tp (Fig. 12) , et le second membre est une fonction successivement croissante et décroissante, de zéro à zéro, de la même variable pt, susceptible d'être repr<^sentée par une courbe de vente MN. L'intersection des deux courbes en T détermine le prix pt. Ce raisonnement consiste, on le voit, à faire abstraction de l'intervention des entrepreneurr Jans la production et à considérer les services producteurs comme des marchandises s'échangeant les unes contre les autres. Mais c'est surtout en ce qui concerne les produits que les courbes d'achat et de vente sont utiles à considérer, par la raison qu'elles se ramènent alors à des courbes de prix.
 
 355. Soit toujours (A) le numéraire. Et soient, d'un côté, les
 services producteurs (T), (P). (K) ... et les produits (A), (C), (D) ... s'échangeant ou prêts à s'échanger entre eux à des prix déterminés d'équilibre général pt, p^, Pk -" Pc, Pà ... et, d'un
@@ -5824,7 +5986,8 @@ sans que l'aftluence d'entrepreneurs qui devrait résulter de cet excédant du p
 
 représenté par la surface phh"B"p\, Ainsi, si Ton établissait un maximum pour le prix du pain , il ne se fabriquerait plus de pain ; et si Ton établissait un minimum , les boulangers le vendraient avec bénéfice. Dans de telles conditions, le maximum el le minimum n'auraient guère de raison d'être. Il en est autrement si on suppose que l'Etat se fait entrepreneur pour faire, en cas de minimum, un bénéfice qui lui tient lieu d'impôt, et pour faire, en cas de maximum, une perte dont il se couvre par quelque impôt. Ces combinaisons seraient plus ou moins satisfaisantes ; mais il ne faut pas se dispenser de les critiquer en les déclarant impossibles. On conçoit très-bien un pays où l'Etat fabriquerait, par exemple, les objets de première nécessité à perte et les objets de luxe avec bénéfice; et il reste à démontrer, par l'économie politique appliquée et par l'économie sociale, que ce système ne serait conforme ni à l'intérêt général, ni à l'équité sociale.
 
-60« LEÇON Du monopole. Prix de bénéfice maximum.
+60« LEÇON
+Du monopole. Prix de bénéfice maximum.
 
 Sommaire : — Le monopole consiste dans le fait qu'un service producteur ou un produit se trouve dans une seule main. Le prix croissant, la demande, le débit ou la consommation décroît. Le produit brut croît et décroît ; maximum. Frais proportionnels. Le produit net croît et décroît ; maximum. Frais fixes. Les entrepreneurs interviennent, en cas de monopole, pour prélever à leur profit une partie de la richesse échangée. Principe de la théorie analytique du monopole de M. Cournot.
 
@@ -5950,9 +6113,11 @@ mer cas ^ feiilrèpl^iietiil éal éniiii^r^édiàiië^écnàt en peut' finre ab
 cond cas, les entrepreneurs interviennent , non-seulement pour combiner les services producteurs en produits , mais pour prélever à leur profit une certaine portion de la richesse échangée.
 
 364. On pourrait étendre la théorie du prix de bénéfice maxi-
-mum en matière de monopole aux services producteurs comme aux produits. On pourrait aussi lui donner une expression plus abstraite et plus scientifique que nous ne l'avons fait, en parlant avec M. Cournot de l'équation de débit en fonction du prix D = F (p).
+mum en matière de monopole aux services producteurs comme aux produits. On pourrait aussi lui donner une expression plus abstraite et plus scientifique que nous ne l'avons fait, en parlant avec M. Cournot de l'équation de débit en fonction du prix
+D = F (p).
 
-« Puisque , dit-il , la fonction F (p) est continue , la fonction ^ pF(p)y qui exprime la valeur totale de la. quantité débitée » annuellement, le sera aussi. Cette fonction deviendrait nulle si » p était nul, puisque la consommation d'une denrée reste tou-D jours finie, même dans l'hypothèse d'une absolue gratuité; ou, y> en d'autres termes, on peut toujours assigner par la pensée » au nombre p une valeur assez petite pour que le produit »pF(p)soit sensiblement nul. La fonction pF(p) s'évanouit » encore quand p devient infini, ou, en d'autres termes, on peut ^ toujours assigner par la pensée au nombre p une valeur assez
+« Puisque , dit-il , la fonction F (p) est continue , la fonction ^ pF(p)y qui exprime la valeur totale de la. quantité débitée » annuellement, le sera aussi. Cette fonction deviendrait nulle si » p était nul, puisque la consommation d'une denrée reste tou-
+D jours finie, même dans l'hypothèse d'une absolue gratuité; ou, y> en d'autres termes, on peut toujours assigner par la pensée » au nombre p une valeur assez petite pour que le produit »pF(p)soit sensiblement nul. La fonction pF(p) s'évanouit » encore quand p devient infini, ou, en d'autres termes, on peut ^ toujours assigner par la pensée au nombre p une valeur assez
 
 » grande pour que la denrée cesse d'être demandée et produite à » ce prix. Donc, puisque la fonction pF(p) va d'abord en crois-» sant avec p^ puis finalement en décroissant, il y a une valeur y> Ae p qui la rend un maximum et qui est donnée par l'équation
 
@@ -5979,7 +6144,8 @@ Donc Oq = qt.
 
 \
 
-61« LEÇON Du monopole. Prix multiple.
+61« LEÇON
+Du monopole. Prix multiple.
 
 Sommaire : — Vente des diverses fractions de la demande totale aux divers prix qui sont, pour chacune d'elles, les prix maximums. Produits bruts partiels; produit brut total ; maximum. Frais partiels. Produits nets partiels ; produit net total ; maximum. La multiplicité du prix est bien plus focile à maintenir en cas de monopole qu'en cas de libre concurrence. Erreur de la théorie mathématique de Tutilité de M. Dupuit : Futilité n'est pas exprimée par Taire de la courbe de demande.
 
@@ -5988,7 +6154,8 @@ Sommaire : — Vente des diverses fractions de la demande totale aux divers prix
 
 Reprenons l'exemple qui nous a servi, en supposant, pour plus lie simplicité, que chaque consommateur ne consomme qu'une seule unité de la marchandise. 10 unités se vendraient au prix de 50 francs; donc, sur les 50 unités qui seraient vendues au prix de *20 francs , il y en a tout au plus 4-0 pour lesquelles ce prix est un maximum, et qui, dans tous les cas, se vendraient à ce prix. En retranchant ainsi de la quantité totale demandée à un prix quelconque la quantité totale demandée au prix immédiatement supérieur, on a la quantité partielle pour laquelle le premier prix est un maximum, et qui, dans tous les cas, se vendrait à ce prix. Or, on peut supposer pour un instant qu'au lieu d'un seul prix il y en eût plusieurs sur le marché, et qu'à chacun d'eux on vendît la quantité partielle demandée. Dans notre exeni-
 |)le , à la condition de maintenir tous les prix indiqués, et de
-forcer les consommateurs à payer celui de ces prix qui est pour eux le prix maximum , on pourrait vendre unités à 100 francs, U) à 50 francs, 40 à 20 francs, 050 à 5 francs, 1,500 à 3 francs, 2,500 à 2 francs, 7,000 à l franc, 8,000 à fr. 50, et entin 30,0(10 à francs, conformément au tahleau suivant :
+forcer les consommateurs à payer celui de ces prix qui est pour eux le prix maximum , on pourrait vendre unités à 100 francs,
+U) à 50 francs, 40 à 20 francs, 050 à 5 francs, 1,500 à 3 francs, 2,500 à 2 francs, 7,000 à l franc, 8,000 à fr. 50, et entin 30,0(10 à francs, conformément au tahleau suivant :
 
 383 —
 
@@ -6154,7 +6321,8 @@ ait donné la théorie scientifique du fait de la décroissance de la demande av
 369. « Les diverses considérations que nous venons de déve-
 » lopper sur Futilité, dit M. Dupuit, peuvent se représenter géo-D métriquement d'une manière fort simple.
 
-» Si on suppose que, sur une ligne indéfinie OP (Fig. 15), les » longueurs Op, Op\ Op"... représentent le prix d'un objet, les » perpendiculaires pn, p'n', pV.,. le nombre d'objets consom-Hf mes correspondant à ce prix, on formera ainsi une courbe » NnnVP que nous appellerons courbe de consommation. ON » représente la quantité consommée quand le prix est nul , OP s le prix auquel la consommation devient nulle.
+» Si on suppose que, sur une ligne indéfinie OP (Fig. 15), les » longueurs Op, Op\ Op"... représentent le prix d'un objet, les » perpendiculaires pn, p'n', pV.,. le nombre d'objets consom-
+Hf mes correspondant à ce prix, on formera ainsi une courbe » NnnVP que nous appellerons courbe de consommation. ON » représente la quantité consommée quand le prix est nul , OP s le prix auquel la consommation devient nulle.
 
 » pn représentant le nombre d'objets consommés au prix Op, la » surface du rectangle Ornp exprime les frais de production ôesnp T) objets, et, suivant J.-B. Say, leur utilité. Nous croyons avoir dé-» montré que l'utilité de ces np objets est pour tous au moins de j> Op, mais que, pour presque tous, elle est plus grande. En effet, :» en élevant une perpendiculaire en p\ on aura la quantité n'p' j> d'objets pour lesquels l'utilité est au moins de Op' puisqu'on y> les achète à ce prix. Dans les np objets , il n'y a donc que y> np — n'p' = nq pour lesquels Futilité ne soit réellement que » Op (ou plutôt une moyenne entre Op et Op')\ pour les autres, » elle est au moins Op'. Nous voilà amenés à conclure que, pour » nq objets , l'utilité est représentée par la tranche horizontale » rnnV, et que , pour le reste qp ou n'p' elle est plus grande y> que le rectangle r'n'p'O ; en supposant une nouvelle augy» mentation de prix p'p'\ nous démontrerions que , pour » n'p' — n'y ^ n'q' objets , l'utilité est une moyenne entre y> Op' et Op" et a pour mesure la tranche rV nV, etc., etc., y> et nous arriverions à démontrer que l'utilité absolue de ces j> 7ip objets est pour le consommateur le trapèze mixtiligne y> OrnP. Si on veut avoir l'utilité relative , il suffit de défalquer j> les frais de production , le rectangle rnpO , ce qui ne laisse » plus que le triangle npP pour l'utilité qui, suivant nous, reste » aux consommateurs des np objets après qu'ils les ont payés. » On voit que la surface de ce triangle, en avant de la ligne np, y> n'a aucun rapport avec celle du rectangle qui la précède.
 
@@ -6173,7 +6341,8 @@ expression très exacte et très claire de la théorie de M. Dupuit sur l'utilit
 pour le consommateur ; car seloo que celle ulililé augmentera ou diminuera , le sacrifice maximum à faire en échange de vin diminuera ou augmentera. El enfin , ce que M. Dupuit n'a pas vu davantage , c'est que ce même sacrifice pécuniaire maximum dépend aussi en partie de la quantité de richesse évaluée en numéraire que possède le consommateur; car selon que celle quantité sera plus ou moins considérable, le sacrifice qu'il sera prêt à faire pour avoir du vin sera lui-même plus ou moins considérable. En termes techniques , le sacrifice pécuniaire maximum qu'un consommateur est disposé à faire pour se procurer une unité d'un produit est fonction non-seulement de l'utilité de ce produit, mais aussi de l'utilité de tous les autres produits qui sont sur le marché, et aussi enfin des moyens du consommateur.
 Nous avons assez développé l'enchaînement des phénomènes de l'utilité, de la demande et de l'offre effectives et du prix courant pour n'avoir plus à y revenir ici. Disons donc seulement qii'il convient de mettre entièrement de côté, dans les deux mémoires de M. Dupuil, toutes les considérations relatives à la varialion de l'utilité selon les prix et selon les quantités demandées à ces prix. Il est vrai que ces considérations sont l'objet principal du travail ; mais il est vrai aussi qu'elles ne reposent que sur une confusion complète entre la courbe d'utilité ou de besoin et la courbe de demande.
 
-62« LEÇON De Vassiette de l'impôt.
+62« LEÇON
+De Vassiette de l'impôt.
 
 Sommaire : — Rôle de l'Etat. Il faut doter l'Etat par la propriété ou par l'impôt.
 Hypothèse d'un impôt de 1 milliard. L'impôt ne peut porter que sur les revenus ; il peut porter sur tous les revenus. Trois sortes d'impôt direct et une sorte d'impôt indirect. On fait ici abstraction des questions de droit et d'intérêt, et même de possibilité pratique.
@@ -6215,7 +6384,8 @@ d'intérêts; mais comme se composant de 10 milliards de services consommables e
 376. Enfin, il faut observer que nous faisons abstraction du
 droit que l'Etat peut avoir d'établir l'un ou l'autre de ces quatre impôts, aussi bien que de l'intérêt qu'il peut avoir à le faire ou même des facilités ou des difficultés qu'il peut rencontrer dans cette opération , comme nous avons fait abstraction des facilités ou des difficultés d'établissement des tarifs maximums ou minimums. En fait, l'impôt direct sur les fermages est facile à établir quoique non pas sans de grands travaux et de grands frais ; l'impôt direct sur les salaires , à l'exception de celui qui porte sur les traitements des fonctionnaires publics, et l'impôt direct sur les intérêts , à l'exception de celui qui porte sur les loyers des maisons et sur les arrérages de la dette publique, sont au contraire parfaitement impossibles à établir avec exactitude au prix de quelques etYorts et de quelques dépenses que ce soit. L'impôt indirect est facile à établir sur certains produits et difficile à établir sur d'autres. Mais ce sont là des considérations pratiques qu'il faut réserver. En supposant l'Etat investi du pouvoir de faire fonctionner les trois impôts directs et l'impôt indirect, et faisant successivement appel à ces quatre modes, que va-t-il arriver? Voilà proprement le sujet qui nous occupe.
 
-63* LEÇON De V impôt sur les salaires et de l'impôt sur les fermages.
+63* LEÇON
+De V impôt sur les salaires et de l'impôt sur les fermages.
 
 SoMMAiiE : — L'impôt direct sur les salaires atteint les travailleurs dans leur reveoa. L'impôt direct sur les fermages atteint les propriétaires fonciers dans leur capital ; quand toutes les terres ont changé de mains, il n'est plus payé par personne ; sa suppression est alors un don gratuitement fait aux propriétaires fonciers. Ses effets s'atténuent de jour en jour dans une société progressire. 11 vaut mieux pour l'Etat l'asseoir comme co-propriélé proportionnelle que comme rente fixe.
 
@@ -6229,7 +6399,8 @@ qui , à la différence des impôts fonciers qui ont toujours existé jusqu'ici 
 
 (( Pour l'impôt sur le revenu des terres , il est évident que )> c'est celui qui possède la terre au moment où l'on établit la » taxe qui la paie réellement , sans pouvoir la rejeter sur per-» sonne; car elle ne lui donne pas le moyen d'augmenter ses » produits , puisqu'elle n'ajoute rien ni à la demande de la den-
 
-» rée ni à la fertilité de la terre , et qu'elle ne diminoe en rien i> les frais de culture. Tout le monde convient de cette vérité; » mais ce que Ton n'a pas assez remarqué, c'est que le proprié-» taire doit être considéré moins comme étant privé d'une por-» tion de son revenu annuel que comme ayant perdu la partie de » son capital qui produirait cette portion de revenu au taux courant »> de l'intérêt actuel. La preuve en est que si une terre de cinq 9 mille francs de revenu net vaut cent mille francs, le lendemain D du jour où on l'aura chargée d'un impôt perpétuel du cin-» quième, on n'en trouvera, toutes choses égales d'ailleurs , que n quatre-vingt mille francs si on la met en vente, et elle ne sera » de même comptée que pour quatre-vingt mille francs dans » l'actif d'une succession où il se trouvera d'autres valeurs qui » n'auront pas changé. En effet, quand l'Etal a déclaré qu'il j> prend à perpétuité le cinquième du revenu d'une terre, c'est » comme s'il s'était déclaré propriétaire du cinquième du fonds; » car nulle propriété ne vaut que par l'utilité qu'on en peut tirer. n Cela est si vrai que quand, en conséquence du nouvel impôt, A> l'Etal ouvre un emprunt aux intérêts duquel il atfecte le re-» venu dont il s'est emparé , l'opération est consommée. Il a » réellement touché le capital qu'il s'est approprié , et il Ta y> mangé tout d'un coup au lieu d'en dépenser annuellement le •) revenu. C'est comme quand M. Pitt s'est fait livrer tout d'un » coup par les propriétaires le capital de l'impôt territorial dont >> ils étaient chargés. Ils se sont trouvés lihérés , et lui, a mangé » son fonds.
+» rée ni à la fertilité de la terre , et qu'elle ne diminoe en rien i> les frais de culture. Tout le monde convient de cette vérité; » mais ce que Ton n'a pas assez remarqué, c'est que le proprié-» taire doit être considéré moins comme étant privé d'une por-» tion de son revenu annuel que comme ayant perdu la partie de » son capital qui produirait cette portion de revenu au taux courant »> de l'intérêt actuel. La preuve en est que si une terre de cinq 9 mille francs de revenu net vaut cent mille francs, le lendemain D du jour où on l'aura chargée d'un impôt perpétuel du cin-» quième, on n'en trouvera, toutes choses égales d'ailleurs , que n quatre-vingt mille francs si on la met en vente, et elle ne sera » de même comptée que pour quatre-vingt mille francs dans » l'actif d'une succession où il se trouvera d'autres valeurs qui » n'auront pas changé. En effet, quand l'Etal a déclaré qu'il j> prend à perpétuité le cinquième du revenu d'une terre, c'est » comme s'il s'était déclaré propriétaire du cinquième du fonds; » car nulle propriété ne vaut que par l'utilité qu'on en peut tirer. n Cela est si vrai que quand, en conséquence du nouvel impôt,
+A> l'Etal ouvre un emprunt aux intérêts duquel il atfecte le re-» venu dont il s'est emparé , l'opération est consommée. Il a » réellement touché le capital qu'il s'est approprié , et il Ta y> mangé tout d'un coup au lieu d'en dépenser annuellement le •) revenu. C'est comme quand M. Pitt s'est fait livrer tout d'un » coup par les propriétaires le capital de l'impôt territorial dont >> ils étaient chargés. Ils se sont trouvés lihérés , et lui, a mangé » son fonds.
 
 ^) Il suit de là que, quand toutes les terres ont changé de mains » depuis l'établissement de l'impôt, il n'est plus réellement payé » par personne. Les acquéreurs n'ayant acquis que ce qui res-» tait , ils n'ont rien perdu ; les héritiers n'ayant recueilli que » ce qu'ils ont trouvé, le surplus est pour eux comme si leur » prédécesseur l'avait dépensé ou perdu, comme effectivement il » l'a perdu ; et dans les successions délaissées comme mauvaises, » ce sont les créanciers qui ont perdu ce capital prélevé par )) l'Etal sur le gage de leurs créances.
 
@@ -6267,7 +6438,8 @@ Nous retrouverons cette question quand nous traiterons du cadastre.
 
 Telles sont les conclusions de Tétude de Timpôt sur les fermages. Les effets de cet impôt sont les mêmes, au début, que ceux de l'impôt sur les salaires; mais ils se compliquent de plusieurs phénomènes provenant de ces deux faits : d'abord que les terres sont susceptibles d'être vendues et achetées , ce qui n'a pas lieu pour les facultés personnelles dans les sociétés qui repoussent l'esclavage ; et ensuite que la valeur de la terre et de la rente s'élève constamment dans une société progressive , ce qui est encore une circonstance propre à cette espèce de la richesse.
 
-64** LEÇON I)e Vimpôt sur les intérêts et de Vimpôt sur les produits.
+64** LEÇON
+I)e Vimpôt sur les intérêts et de Vimpôt sur les produits.
 
 381. Si , mainlenanl, on impose directement les intérêts des
 capitaux proprement dits, que va-t-il arriver? Les capitalistes seront-ils atteints dans leur capital comme les propriétaires fonciers , et leurs successeurs demeureront-il's exempts de toute fliarge? Ou bien seront-ils frappés à perpétuité dans leur revenu omme les travailleurs? Rien de iout cetâ. On peut énoncer ce irincipe : — L'impôt direct sur les intérêts est un impôt indirect de consommation

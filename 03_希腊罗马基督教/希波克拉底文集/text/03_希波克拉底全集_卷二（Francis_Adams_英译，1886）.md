@@ -52,7 +52,8 @@ PALO mo^ CAUFOHHi^
 
 i^'.=
 
-The PuBUSBXBft' Boos CoMPOunoH axd En.acTHOTTPiMa Co.,
+The PuBUSBXBft'
+Boos CoMPOunoH axd En.acTHOTTPiMa Co.,
 
 IS7 JJtB ISO WlLLUX »T.,
 
@@ -629,7 +630,8 @@ OKNDINB W0SK8 OF HtPPOCEATEB.
 
 SECTION II.
 
-iCISlTION OS THR AlTHKSTirrrV OF Till: IIIPPKRENT TRKATISIW WHICH HAVE nj;i:N ATnUUlTKII TO llll'ltKUATK!*.
+iCISlTION OS THR AlTHKSTirrrV OF Till: IIIPPKRENT TRKATISIW
+WHICH HAVE nj;i:N ATnUUlTKII TO llll'ltKUATK!*.
 
 Three can Bcaroely be a donbt tliat IIippocnit<ia followed the prartioe which we know to have loen adopttHl by itlmoBt all the grcHt writvrs of atitiipiity witli rt'gjinl to the piibliration of llu-ir works, luimely, that of
 piihlisliiii^ thi>iii a'|KLrat«ty, at the tiiiiit they were comiHiscd. We know,
@@ -994,7 +996,8 @@ WORKS 07 HTFPOCtULtm.
 21. Coocffi Pnenotiones.
 2S. De IitflOmnuB.
 
-CIjUSBIB it> L jQEJnmTidQiiL
+CIjUSBIB it>
+L jQEJnmTidQiiL
 3. I'neceptiouQs.
 
 3. De 1.1^.
@@ -1466,7 +1469,8 @@ H Clus IV.— VTHtbi^ «f the Sdwol of Goi.— of ^ OwlMi|W«h» or ^M
 
 PRKLOIINARY DISC0I:KSE. 6f
 
-Class Vll.—Writiiig Wlonging to I^oiihaiU'a On 811 purf notation.
+Class Vll.—Writiiig Wlonging to I^oiihaiU'a
+On 811 purf notation.
 
 Cla8S Vin. — Treatiaee pootf^rior ut Ili})[K)<?rat(«, and composed about the age of Aristotle »iid Pi-axugoras.
 
@@ -1507,7 +1511,8 @@ V. On the Xaturo of the Woman.
 13. Oil (Vitiual Days.
 13. On Purgative Medicinee.
 
-CuiBB X.— Writings now lost, which once formed a part of the Collection:
+CuiBB X.— Writings now lost, which once formed a part of the
+Collection:
 
 1. On dangvroui) Wounds.
 
@@ -1580,7 +1585,9 @@ foiyeriw.
 WorUn lat^rthan
 Hi|ipocrat«s.
 
-Wftrlw nbnut con-(pmpomry with Uippocratvs.
+Wftrlw nbnut con-
+(pmpomry with
+Uippocratvs.
 I
 
 Worlffi whose
@@ -1609,7 +1616,8 @@ ClaaaV.*
 
 the athor.
 
-Works by various autlions, Class VIL*
+Works by various autlions,
+Class VIL*
 
 ' Pneaotiones or Pro^osticu; Aphorismi: Epiclemioi-um, L, liL ; de Diwta Acu* torum; tie A6re, Aqui;*. «*t Lods; U« Capitis Vulneribiui.
 
@@ -1733,7 +1741,8 @@ OENfUfB WORKS OF HIPPOCRATES.
 We hiive thv following translatioufi of the ApboriBim into English.
 
 '* The Apborisms of Uippocrabes, trBiustntecl into English:
-"ByfS. U. Lond. 1610," " By Conrf«l Sprengel. Lond. 1708."
+"ByfS. U. Lond. 1610,"
+" By Conrf«l Sprengel. Lond. 1708."
 "ByT. Coar. Und. 1832."
 " By J. W. Underwood. Iy>n(l. 1828."
 
@@ -2104,7 +2113,8 @@ XVIII. UfiopftTfTixoVf — y/w Second Ikmk of Prorrheiiat.
 
 Tho reception which tliJs work has met with froin the critics, ancient and modem, appears rather singular. Erotian and Galen, who, in gene-
 
-' Ad Hippocrat. de A^re, Aquix, Locjk, ^ 65, ' Da Vulnaribux supurvtlUs allatis. Lip«., 1741.
+' Ad Hippocrat. de A^re, Aquix, Locjk, ^ 65,
+' Da Vulnaribux supurvtlUs allatis. Lip«., 1741.
 
 *Lehre voa dea Augca-kranklivitcn. Wien, 1818.
 
@@ -2227,11 +2237,13 @@ The anthor afterwards attempta an etpknation of tho phenomena of ripors. which, 
 
 ' It may appmr a sin^dnr idea that tlic earth is supportnl on ulr, and yet it wax ver>- generally li^ld by the liearned mea of anticjuity. The post Ltican thoa alludcM to tliiit doirtriiii; :
 
-" Dum terra fr«t>um tHrnLtnque Ipvabit Aer." Phiin«U.,i. 89.
+" Dum terra fr«t>um tHrnLtnque Ipvabit
+Aer." Phiin«U.,i. 89.
 
 And In like mamiur 0^*14 :
 
-"Nee circumfueo iwadebut lu aere lellus PonderibuH libratu »uis." Met, I., 11.
+"Nee circumfueo iwadebut lu aere lellus
+PonderibuH libratu »uis." Met, I., 11.
 
 Bentley remarks, in his note on tbc pussa^ in Lucao, " Omaw potttarum cliorua hoc pncdicat ut et phllotwphorum vet«ritm."
 
@@ -2415,7 +2427,8 @@ Diet," as stated aboro. '
 It would ap]>ear tliat this work, although little regarded now, vns highly esteemed two hmidred yeai-s ago, for we Ond that the celebrated Jnliua Cse&ir Scaliger wrote an elaborate commentary on it* On tho k *' Oncirocritica," sec further Vandcr Linden, " Manudnctio ad Me<lieiam," who refers to this treatise of Hippof.: rates, and also to the works of Scaliger, Ferrer, and Cardanns on tho same subject. The only other ancieiit writors on tliia subjfrct which have come down to us are Art^midorus, Achmet, Astramsychus, and Nicephoruii.' The work of Artemidorus is [ftii elaborate pro<lu(;tion on the interpretation of all enrts of dn^um; and to the sober judgment of tho preeent generation it cannot but be regarded iae a memorable instance of the misapplication of human intellect anil .industrj', The whole subject of tho "Oneirocritica," however, may well deoerve the serious connderation of the most loamed philo8oi)her nn affording a mort strikiiig and lamentable proof how prone men, even of culti-Irated minds, are to view things exactly in the light in which they faucy I them to exist. This truth is most titrikinglv illuHtmtcd by the work of j,ArtemiiioruP, who tirst give* the theory, as it wen>i, of dreiinw, and in the book relates particular instances in confirmation of the principles prerioiulj laid down by him. No one. assuredly, can rise from the pcru»d SQoh a work without being strongly inipressed with Uio great truth lemlMidied in our author's first aphorism, " Experience is fitllacious, and 'division is difficult." The '" Oncirocritica" of Aclmiet is the work of an Arabian, nnd is interesting as containing all the snpcrstitions notions of ! the Orientals, that is to say, of tho Persians, Egyptians, and Indiana, on
 
 ' Zuingvr pointaotit ft»tnkiit)|:nuLrk of theoouiectJoa between it and the work
-On Diet:' op. sup. luiid. p. Mft < Amstcl. [e.'JI4.
+On Diet:' op. sup. luiid. p. Mft
+< Amstcl. [e.'JI4.
 'OnefrDcritico. et& Lut«lla>, lOOS,
 
 70
@@ -2441,7 +2454,8 @@ PRELUUNAKY DISOOtTHSE.
 the diaetue properly, the patient fall a victim to the diBeaae, the physician will then be U) blame Jn treating ilous, wUea a cl)-8ter foils to relievtj the bowels, they ar» to be inflated by means of a bladdur attached to a pipe, and then the pipe is to be rcmorod/ and a clyster immediaU-'Iy injected, in which case, if the bowels aiimit the clvstt-r, thev will he opened, and the patient will n^tivpr, but if (itliL-rwiee, he will dio, espociolly OB tho seventh day. The treatiac further containn some very ^^ interesting romarka on the caiiseB and varieties of dropey. When tho water ^P IB not oUiorviae removed, an Jncisiun in to be made either at the navel, or behind at tho loins. It dcsorvee to be mentioned that, in this treatiw?, there are frequent refereacea to a work of the author's " (hi Medicinoe."
 Whether it vrats the 8»me as the treatiiiu bearing that title which we posseas cannot be determined. In the course of the work, the uiw of the cautery
 
-Pis freely recommended for tho cnre of diwwweR From tho ocoonnt which we have given of this treatifte, and the paucity of evidence in favor of its gennincness, it will readily bo understood that I wo luivc no hesitation in deciding that it is tiot one of the genuine prodactione of Hippocnitcs.
+Pis freely recommended for tho cnre of diwwweR
+From tho ocoonnt which we have given of this treatifte, and the paucity of evidence in favor of its gennincness, it will readily bo understood that I wo luivc no hesitation in deciding that it is tiot one of the genuine prodactione of Hippocnitcs.
 XXIX. Hffii r^v tvr6fnaB(ov—(}n Jtiternai Affeciiom.
 This treatise has bnt little ancient authority in supimrt of it. Erotian has omitted it in hin list of tho works of Hippotmites; l^alladiug does not mention it; and (itilen notices it in a confused numncr under a variety of titloe.' Foes, ISchulze, luul otlicrs, have referred it to the Cuidian eobool; and if this {loint could be made out satisfactorily, it would give the trmtJRC a remarkable degi'ce of intei'eet, as furnishing us with a key to the opinions of one of the oldest sects in medicine. That the reader may be enabled to form his own opinion in this matter, we will now give a brief ^m outline of its contents.
 
@@ -3009,7 +3023,8 @@ ai\d phjsiologial, even at the prosent day. Wo ni-ed have no hentation in pronon
 
 XLVIII. ntpi ^efieow—OH tkt Tniw.
 
-Tha ia manij an excerpt fron the tnatin " On Um Nature o( the Banen"
+Tha ia manij an excerpt fron the tnatin " On Um Nature o( the
+Banen"
 
 F&ELUUNARV DISCOl'BaK
 
@@ -3522,7 +3537,8 @@ Ah uir and Qrv, iw iiirtli anil watirr juiiiml,
 Or »ll four, uorth. air. water, fire •.-xHnbiDedi
 Thus Buag Eiupedootes.
 
-If all things frotn four elements aroae, Antl ara a^in by dcfttli disaotved to Uiote:
+If all things frotn four elements aroae,
+Antl ara a^in by dcfttli disaotved to Uiote:
 
 ' 8e« under ifix^i.
 
@@ -3534,15 +3550,18 @@ If all things frotn four elements aroae, Antl ara a^in by dcfttli disaotved to U
 
 'Ibid.
 
-" Priucipiuni rvnim et euslos natnnt latcotftsB Cutii taiitos slrui-m molve per iaaola musdb • • • •
+" Priucipiuni rvnim et euslos natnnt latcotftsB
+Cutii taiitos slrui-m molve per iaaola musdb • • • •
 
-A^twiuo ot lornu flniunumviiir uodamque natantem Uutua in aliorttum prwherv ftlimonta jiih«n>t."
+A^twiuo ot lornu flniunumviiir uodamque natantem
+Uutua in aliorttum prwherv ftlimonta jiih«n>t."
 
 rR>xtMiN\Ry nBcomsK. 117
 
 Wh&t reason we should nrth«w fimdiy d<«m
 Them jiriiict|>Ies of things than Ihiniot from tb«in?
-fbr thrf aUematriy arr cltanged and fhotr Xaeh otJurafigiav and their natvn too." ■
+fbr thrf aUematriy arr cltanged and fhotr
+Xaeh otJurafigiav and their natvn too." ■
 
 The following passage will show the opinions of Democrttiu, the contemporary aud Irieud of Uippocrates, from whom Kpicurus took his sy*. term of phTOirs.* " He tAUfEht that the atoms ore infinite in mugnitnde and number, that they revolve in all space, and that thus tliey formt*d it/U eompotitid btttiifji firf, teaUr, air, earth; for that even theso are comfrom the atoms, which ore impassive and nncbangeiible owing to their hiirdneas.'*'
 
@@ -4679,7 +4698,8 @@ oonfiti rations.* You will find the greater part of tho ScytbianB, and nil
 "Semper hinmH. (wmper spiranUw frijioni f'niiri.
 Turn Bol pallcntc!> Imiid iinquam iliftciitit umbras;
 
-Tslijt rtyperborco soptem Riibj«eta tfioni Gens ctfrena vin^i Klitphico tuuiUtur Euro."
+Tslijt rtyperborco soptem Riibj«eta tfioni
+Gens ctfrena vin^i Klitphico tuuiUtur Euro."
 It wa« m tliiii re^pon of "i'-'* »"* colil that ttieculebraled racoofthn CimmeriuriH n-vidiil. Sih- Hvrodot. I., 0, vLc.; Hunier, Odytu. x., 14. Tliit nio[it»« Rhiptiiui woitkl iip(>eur to hiLve b««ii tb« CTnil iiKtuuUtiiui whicli supurute Kussia (rum Siberia.
 
 •It is well known now tliat excessive cold Jias a Icndeocy to rctanl thcprowUi of animals. This opinion iKconflrmpd in ncv^ml iiiHtnnr^s by PoUafl {Voy. en.
@@ -4726,8 +4746,12 @@ From thoBo canacs tho Scythian race is aot prolific. Their female eorrants funii
 
 liavc bwn alfraya admir(>d as an example how delicately a great genius can touch upon an indelicate subject:
 
-" lapa uutum nuu-tu tonuant anncntn volcntes, Atquf. ubi concubitus primiiH jam nota voluptas bolhoilAt, rroii(lii>s<iiiP Hi>g«iil, ft Fontihus arcenL Siepe cliam cursu quaLiiint at twk- lali^iint;
-Hot* fticituit niiuio lie hixu obtii^iior itsus Sit ^iMiiluli urvu, L-t tsulcus ublLmcl incrtus:
+" lapa uutum nuu-tu tonuant anncntn volcntes,
+Atquf. ubi concubitus primiiH jam nota voluptas
+bolhoilAt, rroii(lii>s<iiiP Hi>g«iil, ft Fontihus arcenL
+Siepe cliam cursu quaLiiint at twk- lali^iint;
+Hot* fticituit niiuio lie hixu obtii^iior itsus
+Sit ^iMiiluli urvu, L-t tsulcus ublLmcl incrtus:
 Bed ru{iiBt idtieoii venemu, iDteriusque recoiidat."
 
 Oeorg., iii., IM.
@@ -5457,10 +5481,12 @@ TL, 31. I i]«»d Bearc«ly remark tluit txitli thene aperatiotu have bwen raviv
 
 'A purt of what precudcK is taken fi-uni tho Couiw PrwnotionL-&. 143; all that follows, with thf trxwptiuii of a »hort Kenience. is ari;^nal.
 
-on the fifth, but aro reli«Ted on the nintlt li«i Bi tfaoK who begin to luive pains on the fifth <lay, and I MMMd pfopcrly witK them, the (lieoase comes to a cring on ^y. Bat when in sach a fever persons aHoctdd vith of hnving & dark appearance liofore their ejes, have t ft tUod* or fiaafaea of light appear before their eres, anil inKtutul at kbo pit of tb« stomach, they have in their hypochondrium a tflizvlehing either to the right or left side, without either pain or
+on the fifth, but aro reli«Ted on the nintlt li«i Bi tfaoK who begin to luive pains on the fifth <lay, and
+I MMMd pfopcrly witK them, the (lieoase comes to a cring on ^y. Bat when in sach a fever persons aHoctdd vith of hnving & dark appearance liofore their ejes, have t ft tUod* or fiaafaea of light appear before their eres, anil inKtutul at kbo pit of tb« stomach, they have in their hypochondrium a tflizvlehing either to the right or left side, without either pain or
 1. a hmnorrhagt^' frvni the nose iii to he cxpedeil in b'Uch a
 fg|k*r than a romiting. Rut it is in yonng piffsuna ]iarLicuIarIy tliat
-is to be expected, for in pi<reons beyond the age of thirtytan rather to be anticipated. C'onvulHionu occur to chilif H«te fever be present, and the belly be constipated, if they flbvp, are Agitata, and moan, and change color, and become Bry, or mddy. Tlu-se complaints ooctir most readily to children «ter^ ai« Terr yonng np to their seventh j'car; older children and minlta «« aot «tiifttly liable to be seized with conmlidons in fovcrB. nnteas eome «( tke ilraigcet and worst ^rmptoms precede, snch as those which occur in ftvuy. One must judge? of cliildnm aa of others, which will die and vWdl ncover. from the whole of the sTn]])toms, as they have been lipeciiflr described.' Thetw things I say reb-])ecting acute diseases, and the affections which epriiig from them.
+is to be expected, for in pi<reons beyond the age of thirtytan rather to be anticipated. C'onvulHionu occur to chilif H«te fever be present, and the belly be constipated, if they flbvp, are Agitata, and moan, and change color, and become
+Bry, or mddy. Tlu-se complaints ooctir most readily to children «ter^ ai« Terr yonng np to their seventh j'car; older children and minlta «« aot «tiifttly liable to be seized with conmlidons in fovcrB. nnteas eome «( tke ilraigcet and worst ^rmptoms precede, snch as those which occur in ftvuy. One must judge? of cliildnm aa of others, which will die and vWdl ncover. from the whole of the sTn]])toms, as they have been lipeciiflr described.' Thetw things I say reb-])ecting acute diseases, and the affections which epriiig from them.
 
 ■.'5. He who would know correctly beforehand thoeo that will recover, and Ibove tliut will die, and in what c»«es the disease will be protracted for BUinr days, and in wtint cueeB for a shorter time, must Ije able to form ajndgment from having made himself acquainted with all the B^Tnptoms, a&d estimating their powers in comparinon with one another, as has t»eeu dewribeil, with regard to the others, and the nritie Hnd Hjiuta, as when
 the |tttient coiiglw up pus and bile together. One ought also to consider
@@ -6142,7 +6168,8 @@ The author makes Iheariili- ii*mark. that th*- jviiii?ily w .ittemleil wilii wrt
 
 atmrvn: wmcc^ or dippockaibl
 
-And ritfaa^ tte KjK m tW di&nat {rmb Hippaoata, lai Ov nodr of tta^lA Afcant ia ifasx [■wiiwii (or vhieb be ti ■> RvaitiMc^ the tmtiM ■ WB^/mtt6mamiAy m wntk til grast tUSitj, maA egatMV vkiA w hnc x^kk to n^vA w the
+And ritfaa^ tte KjK m tW di&nat {rmb Hippaoata, lai Ov nodr of tta^lA Afcant ia ifasx
+[■wiiwii (or vhieb be ti ■> RvaitiMc^ the tmtiM ■ WB^/mtt6mamiAy m wntk til grast tUSitj, maA egatMV vkiA w hnc x^kk to n^vA w the
 
 rxBHi of hii cspeiiMkot Mui wwirtatiODi on nrntj iMpOTtenS sBbject^ I ■faoU htm Uw«^ H qule aamxaaftiUB, Awrf i un i , to fasv* ngMted cUtpiawfroaa ntamevliieh [voIbhh to ^waSX tbegoaiae wm im
 4tf onr pnt willior. And awnorerr at dir riA, p*"*— |n of bang aet
@@ -7693,7 +7720,10 @@ Tho paasagv is thus rvuil>:rvil by Lucmtiuz: _
 
 " taiiien En nervo« huic morbus et artus
 Ibat L-t ia [Nules (^enitalw oorpuru i|Mas;
-Et graviter partJm netuentee Umina l«thi Vivebant ferro privati parte viriU: £t muiiiliui* sine nunniilli pcdibiiiqiw maaebaot In vita Uuiien et pertlebant huuina purtim." {vL, 190&.)
+Et graviter partJm netuentee Umina l«thi
+Vivebant ferro privati parte viriU:
+£t muiiiliui* sine nunniilli pcdibiiiqiw maaebaot
+In vita Uuiien et pertlebant huuina purtim." {vL, 190&.)
 Lucretius, it will be remarked, underslAods tlio hit^torian to mean tltut th« mor^ tifi«d parta wer« aiiipulat^; and tlits opinion, altbouKb r«3et.-tt^ by nuMl of our non-pnifvMiioiial •^litom of Thiicydiil«», is (lonflrroed by what Qiil<-ri tmyn m his^ Cnmmenlary on this passa^^ namely, that in eryajpelus of the Kenitnl or *' we (meant njr tlie ph^'sirians of his on-n time) are often obliged to exctwa putrid parts. luid apply tlic cautery to them.** I would here further point flat ] itin^nibu' mistake into which Dr. BloomHeld falls in his note on this passage i Tburydid*«; ht says Uiat tlie words of the ori^nnnl {atpar ^^wf mJ ''**«f> **" uiily Hi^ify ll»« onil» of or lowpr juints of l\*f lin^>rK and Itws," No oom wlin in
 au|iiainted with the lan^ua^ of our author A^-ill require to be t<^d Uiat this is ao
 entire niiiuwaocpUML la llie works of Hippocrates Xf^f Isoften put for ttie anniH and x*'P". iffiv arc alwusrs applied to the hands.
@@ -7727,7 +7757,9 @@ Galea, ill Ills Commentary, (;uarUs the render a^iost suppuslaK lliat tlie ferer
 
 atatrtsE. vokcb or HimnuTCs.
 
-t, vttk pKDB: fnngoM gwifFiiew of tbr <n«bd^ wstmatJiT aad ■Btcn»Ilr,aaedfid.vfaichdM«n9adtk*d«hftfl<BHi5pa«aw.* There WW* faagDa* powtiMv in aaftf fl*bar ii t Me w. «■ vleen, afptdaJ} j oa OwMv mhul on thfd genital ar^a^ Thetr «ere muir ■ttaeta «(f ctHbtiacfe (aathimi) tluoi^ Uk aaaiaer, wad other ■JtnrtiiwM,, ^Uefc uc caOed *'lht iMtnfKtiMi'' <«9«); aba hrge ailiyiiMta,* ul krgv (J«r7«to) ia imuij iiirti«e»8.
+t, vttk pKDB: fnngoM gwifFiiew of tbr <n«bd^ wstmatJiT aad ■Btcn»Ilr,aaedfid.vfaichdM«n9adtk*d«hftfl<BHi5pa«aw.* There
+WW* faagDa* powtiMv in aaftf fl*bar ii t Me w. «■ vleen, afptdaJ} j oa OwMv mhul on thfd genital ar^a^ Thetr «ere muir ■ttaeta «(f ctHbtiacfe (aathimi) tluoi^ Uk aaaiaer, wad other ■JtnrtiiwM,, ^Uefc uc caOed *'lht iMtnfKtiMi'' <«9«); aba hrge ailiyiiMta,* ul krgv
+(J«r7«to) ia imuij iiirti«e»8.
 
 8. Aai nuj awl aexioai eoatptuBta attaefcsd bbit fhwbi ia
 rvgion of the belly. In the fini placa, t eit e— aa , aa'cwiMaitrt with paia, Attacked maoT, tmt more eFp«caIl3rchiIdreD.aad all who had hoc atiained U> poberty; and the dmbC of tbeae died. Then were nanj eatm of lum-Urry and of dwntert; tmt tbeat avr» BOt ancndcd with uoch pom.'
@@ -7835,7 +7867,8 @@ attocli^ to t^ end of the subsequent cdu^, und nri^re ti-anAffi-r^l to tlioir |i
 
 cEsnys
 
-fa> » piJBfBl im*v far h« h»A aft ifaif T "Oii Ae Ob th* tmxtktli. «vcatcd sD over;
+fa> » piJBfBl im*v far h« h»A aft ifaif T "Oii Ae
+Ob th* tmxtktli. «vcatcd sD over;
 
 t» Cood, wliiii. Oft tfa*
 
@@ -8108,7 +8141,8 @@ tirwcuK ;i J. HiilU^. Cttxti^tus, etc
 'Comment. ileOssibub.
 23
 
-(Mwrrobiiu in Somn. Sclp-E^juwJemtcxtusi
+(Mwrrobiiu in Somn. Sclp-
+E^juwJemtcxtusi
 
 UVf UKDICAL LIUUBI
 
@@ -8923,7 +8957,8 @@ t
 
 H
 
-LANE MEDICAL LIBRARY Stamford L'srvrisiTv MEoicAt, Ccntek
+LANE MEDICAL LIBRARY
+Stamford L'srvrisiTv MEoicAt, Ccntek
 
 STAVroxn, Calh-ukkia W305
 
@@ -8931,7 +8966,8 @@ STAVroxn, Calh-ukkia W305
 
 JUH-M-^
 
-, ^ 8 1 97 ^ APR 21 1976
+, ^ 8 1 97 ^
+APR 21 1976
 
 DEC 2 196
 

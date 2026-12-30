@@ -50,7 +50,8 @@ DU NOUVEL ÉDITEUR.
 
 Voltaire pensait, dès 1732, à donner l’histoire du _Siècle de Louis XIV_[1]. Ce ne fut toutefois qu’à la fin de 1739 qu’il publia un _Essai sur le Siècle de Louis XIV_. Ce morceau, composé de ce qui forme aujourd’hui à-peu-près les deux premiers chapitres de l’ouvrage, fait partie d’un _Recueil de pièces fugitives en prose et en vers, par M. de V_***, 1740, in-8º. Mais, malgré la date qu’il porte, ce volume avait paru à la fin de 1739, puisqu’un arrêt du conseil, du 4 décembre 1739, en ordonne la suppression. Parmi les variantes que présente l’_Essai_, j’ai conservé et mis en note (pages 267 et 268) deux passages qui m’ont semblé dignes de remarque. Je dirai, à cette occasion, que je n’ai pas trouvé dans l’édition de l’_Essai_ autant de fautes que le croyait l’auteur[2].
 
-Ce ne fut que dix à douze ans après que Voltaire publia enfin tout l’ouvrage. On fixe communément à l’année 1752 la publication du _Siècle de Louis XIV_. Cependant Voltaire lui-même, dans le XIIIᵉ de ses _Fragments sur l’histoire générale_ (voyez tome XLVII), dit que son livre, composé en 1745, fut imprimé en 1750.
+Ce ne fut que dix à douze ans après que Voltaire publia enfin tout l’ouvrage. On fixe communément à l’année 1752 la publication du _Siècle de Louis XIV_. Cependant Voltaire lui-même, dans le
+XIIIᵉ de ses _Fragments sur l’histoire générale_ (voyez tome XLVII), dit que son livre, composé en 1745, fut imprimé en 1750.
 Mais cela est contredit par une lettre à madame Denis, du 20 février 1751: Voltaire écrit qu’il s’amuse à finir le _Siècle de Louis XIV_.
 L’édition était commencée six mois après[3], et dut être achevée la même année. Il existe une édition en deux volumes petit in-12, sous le millésime de 1751. Elle a pour titre: _Le Siècle de Louis XIV, publié par M. de Francheville, conseiller aulique de sa majesté, et membre de l’académie royale des sciences et belles-lettres de Prusse_.
 
@@ -209,7 +210,8 @@ De Françoise-Athénaïs de Rochechouart Mortemar, femme de Louis de Gondrin, ma
 LOUIS-AUGUSTE DE BOURBON, duc du Maine, né le 31 mars 1670, mort en
 1736;
 
-LOUIS-CÉSAR, comte de Vexin, abbé de Saint-Denys et de Saint-Germain-des-Prés, né en 1672, mort en 1683;
+LOUIS-CÉSAR, comte de Vexin, abbé de Saint-Denys et de
+Saint-Germain-des-Prés, né en 1672, mort en 1683;
 
 LOUIS-ALEXANDRE DE BOURBON, comte de Toulouse, né le 6 juin 1678, mort en 1737;
 
@@ -256,7 +258,8 @@ LA BRANCHE DE CONDÉ EUT UN TRÈS GRAND ÉCLAT.
 HENRI, prince de CONDÉ, second du nom, premier prince du sang, jouit d’un crédit solide pendant la régence, et de la réputation d’une probité rare dans ces temps de trouble. Possédant environ deux millions de rente selon la manière de compter d’aujourd’hui, il donna dans sa maison l’exemple d’une économie que le cardinal Mazarin aurait dû imiter dans le gouvernement de l’état, mais qui était trop difficile.
 Sa plus grande gloire fut d’être le père du grand Condé. Mort en 1646.
 
-LE GRAND CONDÉ, LOUIS II du nom, fils du précédent et de Charlotte-Marguerite de Montmorenci, neveu de l’illustre et malheureux duc de Montmorenci, décapité à Toulouse, réunit en sa personne tout ce qui avait caractérisé pendant tant de siècles ces deux maisons de héros. Né le 8 septembre 1621: mort le 11 décembre 1686.
+LE GRAND CONDÉ, LOUIS II du nom, fils du précédent et de
+Charlotte-Marguerite de Montmorenci, neveu de l’illustre et malheureux duc de Montmorenci, décapité à Toulouse, réunit en sa personne tout ce qui avait caractérisé pendant tant de siècles ces deux maisons de héros. Né le 8 septembre 1621: mort le 11 décembre 1686.
 
 Il eut de Clémence de Maillé de Brézé, nièce du cardinal de Richelieu,
 
@@ -745,7 +748,8 @@ Louis BOUCHERAT, chancelier en 1685. Sa devise était un coq sous un soleil, par
 
 Louis PHÉLYPEAUX, comte de Pontchartrain, descendant de plusieurs secrétaires d’état, chancelier en 1699. Se retira à l’institution de l’Oratoire en 1714. Mort en 1727.
 
-Daniel-François VOISIN, mort en 1717, prédécesseur du célèbre D’Aguesseau.
+Daniel-François VOISIN, mort en 1717, prédécesseur du célèbre
+D’Aguesseau.
 
 SURINTENDANTS DES FINANCES[54].
 
@@ -1095,7 +1099,8 @@ Il faut être d’un état et d’un esprit bien abject pour avancer une telle i
 
 CHARPENTIER (François), né à Paris en 1620, académicien utile. On a de lui une traduction de _la Cyropédie_. Il soutint vivement l’opinion que les inscriptions des monuments publics de France doivent être en français. En effet, c’est dégrader une langue qu’on parle dans toute l’Europe, que de ne pas oser s’en servir; c’est aller contre son but, que de parler à tout le public dans une langue que les trois quarts au moins de ce public n’entendent pas. Il y a une espèce de barbarie à latiniser des noms français que la postérité méconnaîtrait, et les noms de Rocroi et de Fontenoi font un plus grand effet que les noms de _Rocrosium_ et _Fonteniacum_. Mort en 1702.
 
-CHASTRE (Edme de La Chastre-Nançay, comte de LA), a laissé des Mémoires. Mort en 1645.
+CHASTRE (Edme de La Chastre-Nançay, comte de LA), a laissé des
+Mémoires. Mort en 1645.
 
 CHAULIEU (Guillaume Anfrye de), né en Normandie en 1639, connu par ses poésies négligées, et par les beautés hardies et voluptueuses qui s’y trouvent. La plupart respirent la liberté, le plaisir, et une philosophie au-dessus des préjugés; tel était son caractère. Il vécut dans les délices, et mourut avec intrépidité en 1720.
 
@@ -1333,7 +1338,8 @@ DURYER (André), gentilhomme ordinaire de la chambre du roi, long-temps employé
 
 DURYER (Pierre), né à Paris en 1605, secrétaire du roi, historiographe de France, pauvre malgré ses charges. Il fit dix-neuf pièces de théâtre, et treize traductions, qui furent toutes bien reçues de son temps: mort en 1658.
 
-ESPRIT (Jacques), né à Béziers en 1611, auteur du livre _de la Fausseté des vertus humaines_, qui n’est qu’un commentaire du duc de La Rochefoucauld. Le chancelier Séguier, qui goûta sa littérature, lui fit avoir un brevet de conseiller d’état. Mort en 1678.
+ESPRIT (Jacques), né à Béziers en 1611, auteur du livre _de la Fausseté des vertus humaines_, qui n’est qu’un commentaire du duc de La
+Rochefoucauld. Le chancelier Séguier, qui goûta sa littérature, lui fit avoir un brevet de conseiller d’état. Mort en 1678.
 
 ESTRADES (Godefroi, maréchal d’). Ses _Lettres_[159] sont aussi estimées que celles du cardinal d’Ossat; et c’est une chose particulière aux Français, que de simples dépêches aient été souvent d’excellents ouvrages. Mort en 1686.
 
@@ -1715,7 +1721,8 @@ Mort en 1728.
 
 LEBŒUF (L’abbé), né en 1687, l’un des plus savants hommes dans les détails de l’histoire de France. Il aurait été employé par un Colbert, mais il vint trop tard. Mort en 1760.
 
-LEBOSSU (Réné), né à Paris, en 1631, chanoine régulier de Sainte-Geneviève. Il voulut concilier Aristote avec Descartes; il ne savait pas qu’il fallait les abandonner l’un et l’autre. Son _Traité sur le poëme épique_ a beaucoup de réputation, mais il ne fera jamais de poëtes. Mort en 1680.
+LEBOSSU (Réné), né à Paris, en 1631, chanoine régulier de
+Sainte-Geneviève. Il voulut concilier Aristote avec Descartes; il ne savait pas qu’il fallait les abandonner l’un et l’autre. Son _Traité sur le poëme épique_ a beaucoup de réputation, mais il ne fera jamais de poëtes. Mort en 1680.
 
 LEBRUN (Pierre), né à Aix, en 1661, de l’Oratoire. Son livre critique _des Pratiques superstitieuses_ a été recherché; mais c’est un médecin qui ne parle que de très peu de maladies, et qui est lui-même malade.
 Mort en 1729.
@@ -1982,7 +1989,8 @@ PERRAULT (Claude), né à Paris en 1613[251]. Il fut médecin, mais il n’exer�
 
 PERRAULT (Charles), né en 1633, frère de Claude. Contrôleur-général des bâtiments sous Colbert, donna la forme aux académies de peinture, de sculpture, et d’architecture. Utile aux gens de lettres, qui le recherchèrent pendant la vie de son protecteur, et qui l’abandonnèrent ensuite. Ou lui a reproché d’avoir trouvé trop de défauts dans les anciens; mais sa grande faute est de les avoir critiqués maladroitement, et de s’être fait des ennemis de ceux même qu’il pouvait opposer aux anciens. Cette dispute a été et sera long-temps une affaire de parti, comme elle l’était du temps d’Horace. Que de gens encore en Italie qui, ne pouvant lire Homère qu’avec dégoût, et lisant tous les jours l’Arioste et le Tasse avec transport, appellent encore Homère incomparable! Mort en 1703.
 
-_N. B._ Il est dit dans les _Anecdotes littéraires_, tome II, page 27, qu’Addison ayant fait présent de ses ouvrages à Despréaux, celui-ci lui répondit qu’il n’aurait jamais écrit contre Perrault, s’il eût vu de si excellentes pièces d’un moderne. Comment peut-on imprimer un tel mensonge? Boileau ne savait pas un mot d’anglais, aucun Français n’étudiait alors cette langue. Ce n’est que vers l’an 1730 qu’on commença à se familiariser avec elle. Et d’ailleurs, quand même Addison, qui s’est moqué de Boileau, aurait été connu de lui, pourquoi Boileau n’aurait-il pas écrit contre Perrault, en faveur des anciens dont Addison fait l’éloge dans tous ses ouvrages? Encore une fois[252], défions-nous de tous ces _ana_, de toutes ces petites anecdotes. Un sûr moyen de dire des sottises est de répéter au hasard ce qu’on a entendu dire.
+_N. B._ Il est dit dans les _Anecdotes littéraires_, tome II, page 27, qu’Addison ayant fait présent de ses ouvrages à Despréaux, celui-ci lui répondit qu’il n’aurait jamais écrit contre Perrault, s’il eût vu de si excellentes pièces d’un moderne. Comment peut-on imprimer un tel mensonge? Boileau ne savait pas un mot d’anglais, aucun
+Français n’étudiait alors cette langue. Ce n’est que vers l’an 1730 qu’on commença à se familiariser avec elle. Et d’ailleurs, quand même Addison, qui s’est moqué de Boileau, aurait été connu de lui, pourquoi Boileau n’aurait-il pas écrit contre Perrault, en faveur des anciens dont Addison fait l’éloge dans tous ses ouvrages? Encore une fois[252], défions-nous de tous ces _ana_, de toutes ces petites anecdotes. Un sûr moyen de dire des sottises est de répéter au hasard ce qu’on a entendu dire.
 
 PERROT D’ABLANCOURT (Nicolas), d’une ancienne famille du parlement de Paris, né à Vitri[253] en 1606, traducteur élégant, et dont on appela chaque traduction _la belle infidèle_: mort pauvre en 1664.
 
@@ -2151,7 +2159,8 @@ Scévole, neveu de Charles, se distingua dans les lettres et dans les affaires. 
 
 Abel de Sainte-Marthe, son fils, cultiva les lettres comme son père, et mourut en 1652. Son fils, nommé Abel comme lui, marcha sur ses traces: mort en 1706.
 
-Scévole et Louis de Sainte-Marthe, frères jumeaux, fils du premier Scévole, enterrés tous deux à Paris, dans le même tombeau, à Saint-Severin, furent illustres par leur savoir. Ils composèrent ensemble le _Gallia christiana_. Scévole, mort en 1650; Louis, mort en
+Scévole et Louis de Sainte-Marthe, frères jumeaux, fils du premier Scévole, enterrés tous deux à Paris, dans le même tombeau, à
+Saint-Severin, furent illustres par leur savoir. Ils composèrent ensemble le _Gallia christiana_. Scévole, mort en 1650; Louis, mort en
 1656.
 
 Denys de Sainte-Marthe[288], leur cousin, acheva cet ouvrage[289]. Mort à Paris, en 1725.
@@ -2309,7 +2318,8 @@ VARILLAS (Antoine), né dans la Marche, en 1624, historien plus agréable qu’e
 VAVASSEUR (François), né dans le Charolais, en 1605, jésuite, grand littérateur. Il fit voir le premier que les Grecs et les Romains n’ont jamais connu le style burlesque, qui n’est qu’un reste de barbarie.
 Mort en 1681.
 
-VAUBAN (Sébastien Le Prestre, maréchal de), né en 1633. La _Dîme royale_ qu’on lui a imputée n’est pas de lui, mais de Boisguillebert[330]. Elle n’a pu être exécutée, et est en effet impraticable. On a de lui plusieurs Mémoires dignes d’un bon citoyen.
+VAUBAN (Sébastien Le Prestre, maréchal de), né en 1633. La _Dîme royale_ qu’on lui a imputée n’est pas de lui, mais de
+Boisguillebert[330]. Elle n’a pu être exécutée, et est en effet impraticable. On a de lui plusieurs Mémoires dignes d’un bon citoyen.
 Il contribua beaucoup par ses conseils à la construction du canal de Languedoc. Observons qu’il était très ignorant, qu’il l’avouait avec franchise, mais qu’il ne s’en vantait pas. Un grand courage, un zèle que rien ne rebutait, un talent naturel pour les sciences de combinaisons, de l’opiniâtreté dans le travail, le coup d’œil dans les occasions, qui ne se trouve pas toujours ni avec les connaissances ni avec le talent; telles furent les qualités auxquelles il dut sa réputation. Il a prouvé, par sa conduite, qu’il pouvait y avoir des citoyens dans un gouvernement absolu. Mort en 1707.
 
 VAUGELAS (Claude Favre de), né à Bourg-en-Bresse, en 1585. C’est un des premiers qui ont épuré et réglé la langue, et de ceux qui pouvaient faire des vers italiens sans en pouvoir faire de français. Il retoucha pendant trente ans sa traduction de Quinte-Curce. Tout homme qui veut bien écrire doit corriger ses ouvrages toute sa vie. Mort en 1650.
@@ -2370,7 +2380,8 @@ Les passions tendres, que Quinault exprimait si bien, étaient, sous sa plume, l
 Ces airs, ces petites chansons, étaient dans le goût de nos _Noëls_; ils ressemblaient aux _barcarolles_ de Venise: c’était tout ce qu’on voulait alors. Plus cette musique était faible, plus on la retenait aisément; mais le récitatif est si beau, que Rameau n’a jamais pu l’égaler. Il me faut des chanteurs, disait-il, et à Lulli des acteurs.
 Rameau a enchanté les oreilles, Lulli enchantait l’ame; c’est un des grands avantages du siècle de Louis XIV, que Lulli ait rencontré un Quinault.
 
-Après Lulli, tous les musiciens, comme Colasse, Campra, Destouches[341] et les autres, ont été ses imitateurs, jusqu’à ce qu’enfin Rameau est venu, qui s’est élevé au-dessus d’eux par la profondeur de son harmonie, et qui a fait de la musique un art nouveau.
+Après Lulli, tous les musiciens, comme Colasse, Campra,
+Destouches[341] et les autres, ont été ses imitateurs, jusqu’à ce qu’enfin Rameau est venu, qui s’est élevé au-dessus d’eux par la profondeur de son harmonie, et qui a fait de la musique un art nouveau.
 
 A l’égard des musiciens de chapelle, quoiqu’il y en ait plusieurs célèbres en France, leurs ouvrages n’ont point encore été exécutés ailleurs.
 
@@ -2439,7 +2450,8 @@ GIRARDON (François), né en 1630, a égalé tout ce que l’antiquité a de plu
 
 Les COISEVOX[355] et les COUSTOU[356], et beaucoup d’autres, se sont très distingués, et sont encore surpassés aujourd’hui par quatre ou cinq de nos sculpteurs modernes.
 
-CHAUVEAU[357], NANTEUIL[358], MELLAN[359], AUDRAN[360], EDELINCK[361], LE CLERC[362], les DREVET[363], POILLY[364], PICART[365], DUCHANGE[366], suivis encore par de meilleurs artistes, ont réussi dans les tailles-douces; et leurs estampes ornent, dans l’Europe, les cabinets de ceux qui ne peuvent avoir des tableaux.
+CHAUVEAU[357], NANTEUIL[358], MELLAN[359], AUDRAN[360], EDELINCK[361], LE CLERC[362], les DREVET[363], POILLY[364], PICART[365],
+DUCHANGE[366], suivis encore par de meilleurs artistes, ont réussi dans les tailles-douces; et leurs estampes ornent, dans l’Europe, les cabinets de ceux qui ne peuvent avoir des tableaux.
 
 De simples orfèvres, tels que Claude BALLIN et Pierre GERMAIN[367], ont mérité d’être mis au rang des plus célèbres artistes, par la beauté de leur dessin et par l’élégance de leur exécution.
 
@@ -2630,7 +2642,8 @@ Les Français avaient donc fait beaucoup de mal aux Espagnols et aux Allemands, 
 
 FORCES DE LA FRANCE APRÈS LA MORT DE LOUIS XIII, ET MŒURS DU TEMPS.
 
-Les guerres avaient produit des généraux illustres, tels qu’un Gustave-Adolphe, un Valstein, un duc de Veimar, Piccolomini, Jean de Vert, le maréchal de Guébriant, les princes d’Orange, le comte d’Harcourt. Des ministres d’état ne s’étaient pas moins signalés.
+Les guerres avaient produit des généraux illustres, tels qu’un
+Gustave-Adolphe, un Valstein, un duc de Veimar, Piccolomini, Jean de Vert, le maréchal de Guébriant, les princes d’Orange, le comte d’Harcourt. Des ministres d’état ne s’étaient pas moins signalés.
 Le chancelier Oxenstiern, le comte duc d’Olivarès, mais surtout le cardinal de Richelieu, avaient attiré sur eux l’attention de l’Europe.
 Il n’y a aucun siècle qui n’ait eu des hommes d’état et de guerre célèbres: la politique et les armes semblent malheureusement être les deux professions les plus naturelles à l’homme: il faut toujours ou négocier ou se battre. Le plus heureux passe pour le plus grand, et le public attribue souvent au mérite tous les succès de la fortune.
 
@@ -2679,7 +2692,8 @@ Le fort de la guerre était du côté de la Flandre; les troupes espagnoles sort
 La mort de Louis XIII, la faiblesse d’une minorité, relevaient leurs espérances; et quand ils virent qu’on ne leur opposait qu’une armée inférieure en nombre, commandée par un jeune homme de vingt-un ans, leur espérance se changea en sécurité.
 
 Ce jeune homme sans expérience, qu’ils méprisaient, était Louis de Bourbon, alors duc d’Enghien, connu depuis sous le nom de grand Condé. La plupart des grands capitaines sont devenus tels par degrés.
-Ce prince était né général; l’art de la guerre semblait en lui un instinct naturel: il n’y avait en Europe que lui et le Suédois Torstenson qui eussent eu à vingt ans ce génie qui peut se passer de l’expérience[396].
+Ce prince était né général; l’art de la guerre semblait en lui un instinct naturel: il n’y avait en Europe que lui et le Suédois
+Torstenson qui eussent eu à vingt ans ce génie qui peut se passer de l’expérience[396].
 
 Le duc d’Enghien avait reçu, avec la nouvelle de la mort de Louis XIII, l’ordre de ne point hasarder de bataille. Le maréchal de L’Hospital, qui lui avait été donné pour le conseiller et pour le conduire, secondait par sa circonspection ces ordres timides. Le prince ne crut ni le maréchal ni la cour; il ne confia son dessein qu’à Gassion, maréchal de camp, digne d’être consulté par lui; ils forcèrent le maréchal à trouver la bataille nécessaire.
 
@@ -2694,13 +2708,15 @@ Cette journée de Rocroi devint l’époque de la gloire française et de celle 
 Le prince de Condé passa à travers le pays ennemi, trompa la vigilance du général Beck, et prit enfin Thionville (8 août 1643). De là il courut mettre le siége devant Syrck, et s’en rendit maître. Il fit repasser le Rhin aux Allemands; il le passa après eux; il courut réparer les pertes et les défaites que les Français avaient essuyées sur ces frontières après la mort du maréchal de Guébriant. Il trouva Fribourg pris, et le général Merci sous ses murs avec une armée supérieure encore à la sienne. Condé avait sous lui deux maréchaux de France, dont l’un était Grammont, et l’autre ce Turenne, fait maréchal depuis peu de mois, après avoir servi heureusement en Piémont contre les Espagnols. Il jetait alors les fondements de la grande réputation qu’il eut depuis. Le prince, avec ces deux généraux, attaqua le camp de Merci, retranché sur deux éminences. (31 août 1644) Le combat recommença trois fois, à trois jours différents[397]. On dit que le duc d’Enghien jeta son bâton de commandement dans les retranchements des ennemis, et marcha pour le reprendre, l’épée à la main, à la tête du régiment de Conti. Il fallait peut-être des actions aussi hardies pour mener les troupes à des attaques si difficiles. Cette bataille de Fribourg, plus meurtrière que décisive, fut la seconde victoire de ce prince. Merci décampa quatre jours après. Philipsbourg et Mayence rendus furent la preuve et le fruit de la victoire.
 
 Le duc d’Enghien retourne à Paris, reçoit les acclamations du peuple, et demande des récompenses à la cour; il laisse son armée au prince maréchal de Turenne. Mais ce général, tout habile qu’il est déjà, est battu à Mariendal. (Avril 1645) Le prince revole à l’armée, reprend le commandement, et joint à la gloire de commander encore Turenne celle de réparer sa défaite. Il attaque Merci dans les plaines de Nordlingen.
-Il y gagne une bataille complète (3 août 1645), le maréchal de Grammont y est pris; mais le général Glen, qui commandait sous Merci, est fait prisonnier, et Merci est au nombre des morts. Ce général regardé comme un des plus grands capitaines, fut enterré près du champ de bataille; et on grava sur sa tombe, STA, VIATOR; HEROEM CALCAS: _Arrête, voyageur; tu foules un héros_. Cette bataille mit le comble à la gloire de Condé, et fit celle de Turenne, qui eut l’honneur d’aider puissamment le prince à remporter une victoire dont il pouvait être humilié. Peut-être ne fut-il jamais si grand qu’en servant ainsi celui dont il fut depuis l’émule et le vainqueur.
+Il y gagne une bataille complète (3 août 1645), le maréchal de
+Grammont y est pris; mais le général Glen, qui commandait sous Merci, est fait prisonnier, et Merci est au nombre des morts. Ce général regardé comme un des plus grands capitaines, fut enterré près du champ de bataille; et on grava sur sa tombe, STA, VIATOR; HEROEM CALCAS: _Arrête, voyageur; tu foules un héros_. Cette bataille mit le comble à la gloire de Condé, et fit celle de Turenne, qui eut l’honneur d’aider puissamment le prince à remporter une victoire dont il pouvait être humilié. Peut-être ne fut-il jamais si grand qu’en servant ainsi celui dont il fut depuis l’émule et le vainqueur.
 
 Le nom du duc d’Enghien éclipsait alors tous les autres noms. (7 octobre 1646) Il assiégea ensuite Dunkerque, à la vue de l’armée espagnole, et il fut le premier qui donna cette place à la France.
 
 Tant de succès et de services, moins récompensés que suspects à la cour, le fesaient craindre du ministère autant que des ennemis. On le tira du théâtre de ses conquêtes et de sa gloire, et on l’envoya en Catalogne avec de mauvaises troupes mal payées; il assiégea Lérida, et fut obligé de lever le siége (1647). On l’accuse, dans quelques livres, de fanfaronnade, pour avoir ouvert la tranchée avec des violons. On ne savait pas que c’était l’usage en Espagne.
 
-Bientôt les affaires chancelantes forcèrent la cour de rappeler Condé[398] en Flandre. L’archiduc Léopold, frère de l’empereur Ferdinand III, assiégeait Lens en Artois. Condé, rendu à ses troupes qui avaient toujours vaincu sous lui, les mena droit à l’archiduc.
+Bientôt les affaires chancelantes forcèrent la cour de rappeler Condé[398] en Flandre. L’archiduc Léopold, frère de l’empereur
+Ferdinand III, assiégeait Lens en Artois. Condé, rendu à ses troupes qui avaient toujours vaincu sous lui, les mena droit à l’archiduc.
 C’était pour la troisième fois qu’il donnait bataille avec le désavantage du nombre. Il dit à ses soldats ces seules paroles: «Amis, souvenez-vous de Rocroi, de Fribourg, et de Nordlingen.»
 
 (10 août 1648) Il dégagea lui-même le maréchal de Grammont, qui pliait avec l’aile gauche; il prit le général Beck. L’archiduc se sauva à peine avec le comte de Fuensaldagne. Les Impériaux et les Espagnols, qui composaient cette armée, furent dissipés; ils perdirent plus de cent drapeaux, et trente-huit pièces de canon, ce qui était alors très considérable. On leur fit cinq mille prisonniers, on leur tua trois mille hommes, le reste déserta, et l’archiduc demeura sans armée.
@@ -2797,7 +2813,8 @@ Leurs confrères, par une petitesse d’esprit dont toute société est suscepti
 La grand’chambre, les enquêtes, les requêtes, la chambre des comptes, la cour des aides, qui avaient tant crié contre des impôts faibles et nécessaires, et surtout contre l’augmentation du tarif, laquelle n’allait qu’à deux cent mille livres, fournirent une somme de près de dix millions de notre monnaie d’aujourd’hui, pour la subversion de la patrie. On rendit un arrêt par lequel il fut ordonné de se saisir de tout l’argent des partisans de la cour. On en prit pour douze cent mille de nos livres. On leva douze mille hommes par arrêt du parlement (15 février 1649): chaque porte cochère fournit un homme et un cheval.
 Cette cavalerie fut appelée _la cavalerie des portes cochères_. Le coadjuteur avait un régiment à lui, qu’on nommait le _régiment de Corinthe_, parceque le coadjuteur était archevêque titulaire de Corinthe.
 
-Sans les noms de roi de France, de grand Condé, de capitale du royaume, cette guerre de la fronde eût été aussi ridicule que celle des Barberins; on ne savait pourquoi on était en armes. Le prince de Condé assiégea cent mille bourgeois avec huit mille soldats. Les Parisiens sortaient en campagne, ornés de plumes et de rubans; leurs évolutions étaient le sujet de plaisanterie des gens du métier. Ils fuyaient dès qu’ils rencontraient deux cents hommes de l’armée royale. Tout se tournait en raillerie; le régiment de Corinthe ayant été battu par un petit parti, on appela cet échec _la première aux Corinthiens_.
+Sans les noms de roi de France, de grand Condé, de capitale du royaume, cette guerre de la fronde eût été aussi ridicule que celle des
+Barberins; on ne savait pourquoi on était en armes. Le prince de Condé assiégea cent mille bourgeois avec huit mille soldats. Les Parisiens sortaient en campagne, ornés de plumes et de rubans; leurs évolutions étaient le sujet de plaisanterie des gens du métier. Ils fuyaient dès qu’ils rencontraient deux cents hommes de l’armée royale. Tout se tournait en raillerie; le régiment de Corinthe ayant été battu par un petit parti, on appela cet échec _la première aux Corinthiens_.
 
 Ces vingt conseillers, qui avaient fourni chacun quinze mille livres, n’eurent d’autre honneur que d’être appelés les _quinze-vingts_[410].
 
@@ -3008,7 +3025,8 @@ Le protecteur se détermina pour la France, mais sans faire de traité particuli
 
 Tandis que Mazarin fesait ce traité, Charles II lui demandait une de ses nièces en mariage. Le mauvais état de ses affaires, qui obligeait ce prince à cette démarche, fut ce qui lui attira un refus. On a même soupçonné le cardinal d’avoir voulu marier au fils de Cromwell celle qu’il refusait au roi d’Angleterre. Ce qui est sûr, c’est que, lorsqu’il vit ensuite le chemin du trône moins fermé à Charles II, il voulut renouer ce mariage; mais il fut refusé à son tour.
 
-La mère de ces deux princes, Henriette de France, fille de Henri-le-Grand, demeurée en France sans secours, fut réduite à conjurer le cardinal d’obtenir au moins de Cromwell qu’on lui payât son douaire.
+La mère de ces deux princes, Henriette de France, fille de
+Henri-le-Grand, demeurée en France sans secours, fut réduite à conjurer le cardinal d’obtenir au moins de Cromwell qu’on lui payât son douaire.
 C’était le comble des humiliations les plus douloureuses, de demander une subsistance à celui qui avait versé le sang de son mari sur un échafaud. Mazarin fit de faibles instances en Angleterre au nom de cette reine, et lui annonça qu’il n’avait rien obtenu. Elle resta à Paris dans la pauvreté, et dans la honte d’avoir imploré la pitié de Cromwell, tandis que ses enfants allaient dans l’armée de Condé et de don Juan d’Autriche apprendre le métier de la guerre contre la France qui les abandonnait.
 
 Les enfants de Charles Iᵉʳ, chassés de France, se réfugièrent en Espagne. Les ministres espagnols éclatèrent dans toutes les cours, et surtout à Rome, de vive voix et par écrit, contre un cardinal qui sacrifiait, disaient-ils, les lois divines et humaines, l’honneur et la religion, au meurtrier d’un roi, et qui chassait de France Charles II et le duc d’York, cousins de Louis XIV, pour plaire au bourreau de leur père. Pour toute réponse aux cris des Espagnols, on produisit les offres qu’ils avaient faites eux-mêmes au protecteur.
@@ -3428,7 +3446,8 @@ Pour mieux affermir encore la discipline militaire, il usa d’une sévérité q
 
 Les soins du roi, le génie de Vauban, la vigilance sévère de Louvois, l’expérience et le grand art de Turenne, l’active intrépidité du prince de Condé; tout cela ne put réparer la faute qu’on avait faite de garder trop de places, d’affaiblir l’armée, et de manquer Amsterdam.
 
-Le prince de Condé voulut en vain percer dans le cœur de la Hollande inondée. Turenne ne put, ni mettre obstacle à la jonction de Montecuculli et du prince d’Orange, ni empêcher le prince d’Orange de prendre Bonn. L’évêque de Munster, qui avait juré la ruine des états-généraux, fut attaqué lui-même par les Hollandais.
+Le prince de Condé voulut en vain percer dans le cœur de la Hollande inondée. Turenne ne put, ni mettre obstacle à la jonction de
+Montecuculli et du prince d’Orange, ni empêcher le prince d’Orange de prendre Bonn. L’évêque de Munster, qui avait juré la ruine des états-généraux, fut attaqué lui-même par les Hollandais.
 
 Le parlement d’Angleterre força son roi d’entrer sérieusement dans des négociations de paix, et de cesser d’être l’instrument mercenaire de la grandeur de la France. Alors il fallut abandonner les trois provinces hollandaises avec autant de promptitude qu’on les avait conquises. Ce ne fut pas sans les avoir rançonnées: l’intendant Robert tira de la seule province d’Utrecht, en un an, seize cent soixante et huit mille florins. On était si pressé d’évacuer un pays conquis avec tant de rapidité, que vingt-huit mille prisonniers hollandais furent rendus pour un écu par soldat. L’arc de triomphe de la porte Saint-Denys, et les autres monuments de la conquête, étaient à peine achevés, que la conquête était déjà abandonnée. Les Hollandais, dans le cours de cette invasion, eurent la gloire de disputer l’empire de la mer, et l’adresse de transporter sur terre le théâtre de la guerre hors de leur pays. Louis XIV passa dans l’Europe pour avoir joui avec trop de précipitation et trop de fierté de l’éclat d’un triomphe passager. Le fruit de cette entreprise fut d’avoir une guerre sanglante à soutenir contre l’Espagne, l’empire, et la Hollande réunis, d’être abandonné de l’Angleterre, et enfin de Munster, de Cologne même, et de laisser dans les pays qu’il avait envahis et quittés plus de haine que d’admiration pour lui.
 
@@ -3494,7 +3513,8 @@ Rien ne ressemblait moins à une troupe guerrière. Tous montés et armés inég
 
 (Août et septembre 1675) Turenne mort, Créqui battu et prisonnier, Trèves prise, Montecuculli fesant contribuer l’Alsace, le roi crut que le prince de Condé pouvait seul ranimer la confiance des troupes, que décourageait la mort de Turenne. Condé laissa le maréchal de Luxembourg soutenir en Flandre la fortune de la France, et alla arrêter les progrès de Montecuculli. Autant il venait de montrer d’impétuosité à Senef, autant il eut alors de patience. Son génie, qui se pliait à tout, déploya le même art que Turenne. Deux seuls campements arrêtèrent les progrès de l’armée allemande, et firent lever à Montecuculli les sieges d’Haguenau et de Saverne. Après cette campagne, moins éclatante que celle de Senef, et plus estimée, ce prince cessa de paraître à la guerre. Il eût voulu que son fils commandât; il offrait de lui servir de conseil; mais le roi ne voulait pour généraux ni de jeunes gens ni de princes; c’était avec quelque peine qu’il s’était servi même du prince de Condé. La jalousie de Louvois contre Turenne avait contribué, autant que le nom de Condé, à le mettre à la tête des armées.
 
-Ce prince se retira à Chantilli, d’où il vint très rarement à Versailles voir sa gloire éclipsée dans un lieu où le courtisan ne considère que la faveur. Il passa le reste de sa vie tourmenté de la goutte, se consolant de ses douleurs et de sa retraite dans la conversation des hommes de génie en tout genre, dont la France était alors remplie. Il était digne de les entendre; et n’était étranger dans aucune des sciences ni des arts où ils brillaient. Il fut admiré encore dans sa retraite: mais enfin ce feu dévorant qui en avait fait dans sa jeunesse un héros impétueux et plein de passions, ayant consumé les forces de son corps, né plus agile que robuste, il éprouva la caducité avant le temps, et son esprit s’affaiblissant avec son corps, il ne resta rien du grand Condé, les deux dernières années de sa vie: il mourut en 1686[477]. Montecuculli se retira du service de l’empereur, en même temps que le prince de Condé cessa de commander les armées de France.
+Ce prince se retira à Chantilli, d’où il vint très rarement à
+Versailles voir sa gloire éclipsée dans un lieu où le courtisan ne considère que la faveur. Il passa le reste de sa vie tourmenté de la goutte, se consolant de ses douleurs et de sa retraite dans la conversation des hommes de génie en tout genre, dont la France était alors remplie. Il était digne de les entendre; et n’était étranger dans aucune des sciences ni des arts où ils brillaient. Il fut admiré encore dans sa retraite: mais enfin ce feu dévorant qui en avait fait dans sa jeunesse un héros impétueux et plein de passions, ayant consumé les forces de son corps, né plus agile que robuste, il éprouva la caducité avant le temps, et son esprit s’affaiblissant avec son corps, il ne resta rien du grand Condé, les deux dernières années de sa vie: il mourut en 1686[477]. Montecuculli se retira du service de l’empereur, en même temps que le prince de Condé cessa de commander les armées de France.
 
 C’est un conte bien répandu et bien méprisable que Montecuculli renonça au commandement des armées après la mort de Turenne, parcequ’il n’avait, disait-il, plus d’émule digne de lui. Il aurait dit une sottise, quand même il ne fût pas resté un Condé. Loin de dire cette sottise dont on lui fait honneur, il combattit contre les Français, et leur fit repasser le Rhin cette année. D’ailleurs, quel général d’armée aurait jamais dit à son maître: «Je ne veux plus vous servir, parceque vos ennemis sont trop faibles, et que j’ai un mérite trop supérieur?»
 
@@ -3538,7 +3558,8 @@ Le maréchal de Créqui racheté de sa prison, et devenu plus prudent par sa dé
 Le prince d’Orange ne fut pas plus heureux en Flandre que le duc de Lorraine en Allemagne: non seulement il fut obligé de lever le siége de Mastricht et de Charleroi; mais, après avoir laissé tomber Condé, Bouchain, et Valenciennes, sous la puissance de Louis XIV, il perdit la bataille de Mont-Cassel contre Monsieur (11 avril 1677), en voulant secourir Saint-Omer. Les maréchaux de Luxembourg et d’Humières commandaient l’armée sous Monsieur. On prétend qu’une faute du prince d’Orange et un mouvement habile de Luxembourg décidèrent du gain de la bataille. Monsieur chargea avec une valeur et une présence d’esprit qu’on n’attendait pas d’un prince efféminé. Jamais on ne vit un plus grand exemple que le courage n’est point incompatible avec la mollesse. Ce prince, qui s’habillait souvent en femme, qui en avait les inclinations, agit en capitaine et en soldat. Le roi, son frère, parut jaloux de sa gloire. Il parla peu à Monsieur de sa victoire. Il n’alla pas même voir le champ de bataille, quoiqu’il se trouvât tout auprès.
 Quelques serviteurs de Monsieur, plus pénétrants que les autres, lui prédirent alors qu’il ne commanderait plus d’armée; et ils ne se trompèrent pas.
 
-Tant de villes prises, tant de combats gagnés en Flandre et en Allemagne, n’étaient pas les seuls succès de Louis XIV dans cette guerre. Le comte de Schomberg et le maréchal de Navailles battaient les Espagnols dans le Lampourdan, au pied des Pyrénées. On les attaquait jusque dans la Sicile.
+Tant de villes prises, tant de combats gagnés en Flandre et en
+Allemagne, n’étaient pas les seuls succès de Louis XIV dans cette guerre. Le comte de Schomberg et le maréchal de Navailles battaient les Espagnols dans le Lampourdan, au pied des Pyrénées. On les attaquait jusque dans la Sicile.
 
 La Sicile, depuis le temps des tyrans de Syracuse, sous lesquels au moins elle avait été comptée pour quelque chose dans le monde, a toujours été subjuguée par des étrangers; asservie successivement aux Romains, aux Vandales, aux Arabes, aux Normands, sous le vasselage des papes, aux Français, aux Allemands, aux Espagnols; haïssant presque toujours ses maîtres, se révoltant contre eux, sans faire de véritables efforts dignes de la liberté, et excitant continuellement des séditions pour changer de chaînes.
 
@@ -3712,7 +3733,8 @@ Les armateurs de Saint-Malo et du nouveau port de Dunkerque s’enrichissaient, 
 Le roi Jacques ne seconda pas en Irlande ces secours de Louis XIV. Il avait avec lui près de six mille Français et quinze mille Irlandais.
 Les trois quarts de ce royaume se déclaraient en sa faveur. Son concurrent Guillaume était absent; cependant il ne profita d’aucun de ses avantages. Sa fortune échoua d’abord devant la petite ville de Londonderry; il la pressa par un siége opiniâtre, mais mal dirigé, pendant quatre mois. Cette ville ne fut défendue que par un prêtre presbytérien, nommé Walker. Ce prédicant s’était mis à la tête de la milice bourgeoise. Il la menait au prêche et au combat. Il fesait braver aux habitants la famine et la mort. Enfin le prêtre contraignit le roi de lever le siége.
 
-Cette première disgrace en Irlande fut bientôt suivie d’un plus grand malheur: Guillaume arriva, et marcha à lui. La rivière de Boyne était entre eux. (11 juillet 1690) Guillaume entreprend de la franchir à la vue de l’ennemi. Elle était à peine guéable en trois endroits. La cavalerie passa à la nage, l’infanterie était dans l’eau jusqu’aux épaules; mais à l’autre bord il fallait encore traverser un marais; ensuite on trouvait un terrain escarpé qui formait un retranchement naturel. Le roi Guillaume fit passer son armée en trois endroits, et engagea la bataille. Les Irlandais, que nous avons vus de si bons soldats en France et en Espagne, ont toujours mal combattu chez eux[503]. Il y a des nations, dont l’une semble faite pour être soumise à l’autre. Les Anglais ont toujours eu sur les Irlandais la supériorité du génie, des richesses, et des armes[504]. Jamais l’Irlande n’a pu secouer le joug de l’Angleterre, depuis qu’un simple seigneur anglais la subjugua. Les Français combattirent à la journée de la Boyne, les Irlandais s’enfuirent. Leur roi Jacques n’ayant paru, dans l’engagement, ni à la tête des Français ni à la tête des Irlandais, se retira le premier[505]. Il avait toujours cependant montré beaucoup de valeur; mais il y a des occasions où l’abattement d’esprit l’emporte sur le courage. Le roi Guillaume, qui avait eu l’épaule effleurée d’un coup de canon avant la bataille, passa pour mort en France. Cette fausse nouvelle fut reçue à Paris avec une joie indécente et honteuse. Quelques magistrats subalternes encouragèrent les bourgeois et le peuple à faire des illuminations. On sonna les cloches. On brûla dans plusieurs quartiers des figures d’osier qui représentaient le prince d’Orange, comme on brûle le pape dans Londres. On tira le canon de la Bastille, non point par ordre du roi, mais par le zèle inconsidéré d’un commandant. On croirait, sur ces marques d’allégresse et sur la foi de tant d’écrivains, que cette joie effrénée, à la mort prétendue d’un ennemi, était l’effet de la crainte extrême qu’il inspirait. Tous ceux qui ont écrit, et Français et étrangers, ont dit que ces réjouissances étaient le plus grand éloge du roi Guillaume. Cependant, si on veut faire attention aux circonstances du temps et à l’esprit qui régnait alors, on verra bien que la crainte ne produisit pas ces transports de joie. Les bourgeois et le peuple ne savent guère craindre un ennemi que quand il menace leur ville.
+Cette première disgrace en Irlande fut bientôt suivie d’un plus grand malheur: Guillaume arriva, et marcha à lui. La rivière de Boyne était entre eux. (11 juillet 1690) Guillaume entreprend de la franchir à la vue de l’ennemi. Elle était à peine guéable en trois endroits. La cavalerie passa à la nage, l’infanterie était dans l’eau jusqu’aux épaules; mais à l’autre bord il fallait encore traverser un marais; ensuite on trouvait un terrain escarpé qui formait un retranchement naturel. Le roi Guillaume fit passer son armée en trois endroits, et engagea la bataille. Les Irlandais, que nous avons vus de si bons soldats en France et en Espagne, ont toujours mal combattu chez eux[503]. Il y a des nations, dont l’une semble faite pour être soumise à l’autre. Les Anglais ont toujours eu sur les Irlandais la supériorité du génie, des richesses, et des armes[504]. Jamais l’Irlande n’a pu secouer le joug de l’Angleterre, depuis qu’un simple seigneur anglais la subjugua. Les Français combattirent à la journée de la Boyne, les Irlandais s’enfuirent. Leur roi Jacques n’ayant paru, dans l’engagement, ni à la tête des Français ni à la tête des Irlandais, se retira le premier[505]. Il avait toujours cependant montré beaucoup de valeur; mais il y a des occasions où l’abattement d’esprit l’emporte sur le courage. Le roi Guillaume, qui avait eu l’épaule effleurée d’un coup de canon avant la bataille, passa pour mort en France. Cette fausse nouvelle fut reçue à Paris avec une joie indécente et honteuse. Quelques magistrats subalternes encouragèrent les bourgeois et le peuple à faire des illuminations. On sonna les cloches. On brûla dans plusieurs quartiers des figures d’osier qui représentaient le prince d’Orange, comme on brûle le pape dans
+Londres. On tira le canon de la Bastille, non point par ordre du roi, mais par le zèle inconsidéré d’un commandant. On croirait, sur ces marques d’allégresse et sur la foi de tant d’écrivains, que cette joie effrénée, à la mort prétendue d’un ennemi, était l’effet de la crainte extrême qu’il inspirait. Tous ceux qui ont écrit, et Français et étrangers, ont dit que ces réjouissances étaient le plus grand éloge du roi Guillaume. Cependant, si on veut faire attention aux circonstances du temps et à l’esprit qui régnait alors, on verra bien que la crainte ne produisit pas ces transports de joie. Les bourgeois et le peuple ne savent guère craindre un ennemi que quand il menace leur ville.
 Loin d’avoir de la terreur au nom de Guillaume, le commun des Français avait alors l’injustice de le mépriser. Il avait presque toujours été battu par les généraux français. Le vulgaire ignorait combien ce prince avait acquis de véritable gloire, même dans ses défaites. Guillaume, vainqueur de Jacques en Irlande, ne paraissait pas encore aux yeux des Français un ennemi digne de Louis XIV. Paris, idolâtre de son roi, le croyait réellement invincible. Les réjouissances ne furent donc point le fruit de la crainte, mais de la haine. La plupart des Parisiens, nés sous le règne de Louis, et façonnés au joug despotique, regardaient alors un roi comme une divinité, et un usurpateur comme un sacrilége.
 Le petit peuple, qui avait vu Jacques aller tous les jours à la messe, détestait Guillaume hérétique. L’image d’un gendre et d’une fille ayant chassé leur père, d’un protestant régnant à la place d’un catholique, enfin d’un ennemi de Louis XIV, transportait les Parisiens d’une espèce de fureur; mais les gens sages pensaient modérément.
 
@@ -3812,7 +3834,8 @@ Le général, en rendant compte au roi de cette bataille mémorable, ne daigna p
 
 Le même général, avec ces mêmes princes et ces mêmes troupes surprises et victorieuses à Steinkerque, alla surprendre, la campagne suivante, le roi Guillaume par une marche de sept lieues, et l’atteignit à Nervinde. Nervinde est un village près de la Guette, à quelques lieues de Bruxelles. Guillaume eut le temps de se retrancher pendant la nuit, et de se mettre en bataille. On l’attaque à la pointe du jour (29 juillet 1693); on le trouve à la tête du régiment de Ruvigni, tout composé de gentilshommes français que la fatale révocation de l’édit de Nantes et les dragonnades avaient forcés de quitter et de haïr leur patrie. Ils se vengeaient sur elle des intrigues du jésuite La Chaise et des cruautés de Louvois. Guillaume, suivi d’une troupe si animée, renversa d’abord les escadrons qui se présentèrent contre lui: mais enfin il fut renversé lui-même sous son cheval tué. Il se releva, et continua le combat avec les efforts les plus obstinés.
 
-Luxembourg entra deux fois l’épée à la main dans le village de Nervinde. Le duc de Villeroi fut le premier qui sauta dans les retranchements des ennemis. Deux fois le village fut emporté et repris.
+Luxembourg entra deux fois l’épée à la main dans le village de
+Nervinde. Le duc de Villeroi fut le premier qui sauta dans les retranchements des ennemis. Deux fois le village fut emporté et repris.
 
 Ce fut encore à Nervinde que ce même Philippe, duc de Chartres, se montra digne petit-fils de Henri IV. Il chargeait pour la troisième fois à la tête d’un escadron. Cette troupe étant repoussée, il se trouva dans un terrain creux, environné de tous côtés d’hommes et de chevaux tués ou blessés. Un escadron ennemi s’avance à lui, lui crie de se rendre; on le saisit, il se défend seul, il blesse l’officier qui le retenait prisonnier, il s’en débarrasse. On revole à lui dans le moment, et on le dégage. Le prince de Condé, qu’on nommait _Monsieur le Duc_, le prince de Conti, son émule, qui s’étaient tant signalés à Steinkerque, combattaient de même à Nervinde pour leur vie comme pour leur gloire, et furent obligés de tuer des ennemis de leur main, ce qui n’arrive aujourd’hui presque jamais aux officiers généraux, depuis que le feu décide de tout dans les batailles.
 
@@ -3857,7 +3880,8 @@ C’est, depuis deux siècles, un des effets de l’industrie et de la fureur de
 Les Français n’avaient de colonies dans les grandes Indes que celle de Pondichéri, formée par les soins de Colbert avec des dépenses immenses, dont le fruit ne pouvait être recueilli qu’au bout de plusieurs années.
 Les Hollandais s’en saisirent aisément, et ruinèrent aux Indes le commerce de la France à peine établi.
 
-(1695) Les Anglais détruisirent les plantations de la France à Saint-Domingue. (1696) Un armateur de Brest ravagea celles qu’ils avaient à Gambie dans l’Afrique. Les armateurs de Saint-Malo portèrent le fer et le feu à Terre-Neuve sur la côte orientale qu’ils possédaient. Leur île de la Jamaïque fut insultée par les escadres françaises, leurs vaisseaux pris et brûlés, leurs côtes saccagées.
+(1695) Les Anglais détruisirent les plantations de la France à
+Saint-Domingue. (1696) Un armateur de Brest ravagea celles qu’ils avaient à Gambie dans l’Afrique. Les armateurs de Saint-Malo portèrent le fer et le feu à Terre-Neuve sur la côte orientale qu’ils possédaient. Leur île de la Jamaïque fut insultée par les escadres françaises, leurs vaisseaux pris et brûlés, leurs côtes saccagées.
 
 Pointis, chef d’escadre, à la tête de plusieurs vaisseaux du roi et de quelques corsaires de l’Amérique, alla surprendre (mai 1697) auprès de la ligne la ville de Carthagène, magasin et entrepôt des trésors que l’Espagne tire du Mexique. Le dommage qu’il y causa fut estimé vingt millions de nos livres, et le gain, dix millions. Il y a toujours quelque chose à rabattre de ces calculs, mais rien des calamités extrêmes que causent ces expéditions glorieuses.
 
@@ -3960,7 +3984,8 @@ Le duc de Berri.
 Mais la maison de l’empereur comptait pour ses droits, premièrement les renonciations authentiques et ratifiées de Louis XIII et de Louis XIV à la couronne d’Espagne, ensuite le nom d’Autriche; le sang de Maximilien, dont Léopold et Charles II descendaient; l’union presque toujours constante des deux branches autrichiennes; la haine encore plus constante de ces deux branches contre les Bourbons; l’aversion que la nation espagnole avait alors pour la nation française; enfin, les ressorts d’une politique en possession de gouverner le conseil d’Espagne.
 
 Rien ne paraissait plus naturel alors que de perpétuer le trône d’Espagne dans la maison d’Autriche. L’Europe entière s’y attendait avant la paix de Rysvick; mais la faiblesse de Charles II avait dérangé dès l’année 1696 cet ordre de succession; et le nom autrichien avait déjà été sacrifié en secret. Le roi d’Espagne avait un petit-neveu, fils de l’électeur de Bavière Maximilien-Emmanuel[530]. La mère du roi, qui vivait encore, était bisaïeule de ce jeune prince de Bavière, âgé alors de quatre ans; et quoique cette reine-mère fût de la maison d’Autriche, étant fille de l’empereur Ferdinand III, elle obtint de son fils que la race impériale fût déshéritée. Elle était piquée contre la cour de Vienne. Elle jeta les yeux sur ce prince bavarois sortant du berceau pour le destiner à la monarchie d’Espagne et du Nouveau-Monde.
-Charles II, alors gouverné par elle[531], fit un testament secret en faveur du prince électoral de Bavière, en 1696. Charles, ayant depuis perdu sa mère, fut gouverné par sa femme, Marie-Anne de Bavière-Neubourg. Cette princesse bavaroise, belle-sœur de l’empereur Léopold, était aussi attachée à la maison d’Autriche que la reine-mère autrichienne avait été affectionnée au sang de Bavière. Ainsi le cours naturel des choses fut toujours interverti dans cette affaire, où il s’agissait de la plus vaste monarchie du monde. Marie-Anne de Bavière fit déchirer le testament qui appelait le jeune Bavarois à la succession, et le roi promit à sa femme qu’il n’aurait jamais d’autre héritier qu’un fils de l’empereur Léopold, et qu’il ne ruinerait pas la maison d’Autriche. Les choses étaient en ces termes à la paix de Rysvick. Les maisons de France et d’Autriche se craignaient et s’observaient, et elles avaient l’Europe à craindre. L’Angleterre, et la Hollande alors puissante, dont l’intérêt était de tenir la balance entre les souverains, ne voulaient point souffrir que la même tête pût porter avec la couronne d’Espagne celle de l’empire, ou celle de France.
+Charles II, alors gouverné par elle[531], fit un testament secret en faveur du prince électoral de Bavière, en 1696. Charles, ayant depuis perdu sa mère, fut gouverné par sa femme, Marie-Anne de
+Bavière-Neubourg. Cette princesse bavaroise, belle-sœur de l’empereur Léopold, était aussi attachée à la maison d’Autriche que la reine-mère autrichienne avait été affectionnée au sang de Bavière. Ainsi le cours naturel des choses fut toujours interverti dans cette affaire, où il s’agissait de la plus vaste monarchie du monde. Marie-Anne de Bavière fit déchirer le testament qui appelait le jeune Bavarois à la succession, et le roi promit à sa femme qu’il n’aurait jamais d’autre héritier qu’un fils de l’empereur Léopold, et qu’il ne ruinerait pas la maison d’Autriche. Les choses étaient en ces termes à la paix de Rysvick. Les maisons de France et d’Autriche se craignaient et s’observaient, et elles avaient l’Europe à craindre. L’Angleterre, et la Hollande alors puissante, dont l’intérêt était de tenir la balance entre les souverains, ne voulaient point souffrir que la même tête pût porter avec la couronne d’Espagne celle de l’empire, ou celle de France.
 
 Ce qu’il y eut de plus étrange, c’est que le roi de Portugal, Pierre II, se mit au rang des prétendants. Cela était absurde; il ne pouvait tirer son droit que d’un Jean Iᵉʳ, fils naturel de Pierre-le-Justicier, au quinzième siècle; mais cette prétention chimérique était soutenue par le comte d’Oropesa de la maison de Bragance; il était membre du conseil. Il osa en parler; il fut disgracié et renvoyé.
 
@@ -4311,7 +4336,8 @@ NOTES:
 [9] Voici ce que contient le volume sous l’un ou l’autre de ses titres:
 1. Trois _Lettres sur la nature de notre ame_ (par Boullier). Ces
 lettres sont celles dont j’ai parlé dans ma _Préface_ des _Lettres philosophiques_, tome XXXVII, page 116. II. _Avis à l’auteur du journal de Gottingue_ (imprimé, dans la présente édition, tome XXXIX, page 514). III. _Mémoire sur l’Avis._ C’est la réponse du journaliste.
-IV. _Défense de milord Bolingbroke_ (voyez tome XXXIX, page 454). V. _Remarques sur la défense de milord Bolingbroke._ Ce sont celles dont j’ai parlé dans ma note, tome XXXIX, page 455. VI. _Lettre de M. de Voltaire à M. T._ (Thieriot). C’est la lettre du 26 mars 1757, qu’on peut voir dans la _Correspondance_. VII. _Réponse à la précédente lettre, par une société de gens de lettres_. VIII. _Lettre écrite de Genève, où l’on examine deux chapitres de l’Essai sur l’histoire générale._ Cette lettre est de Vernet; j’en ai déjà parlé tome XVII, page 272. IX. _Les torts à M. de V. sur son démêlé avec M. V._ (Vernet); pièce de vers à laquelle Voltaire répondit par les stances aussi intitulées: _Les Torts_ (voyez t. XII). X. _Lettre à l’occasion d’un article concernant Saurin._ C’est la lettre de Lervêche. XI. _Réponse de M. de Voltaire._ C’est la _Réfutation d’un écrit anonyme_, etc. XII. _Réponse à la réfutation_; réponse qui n’avait point été imprimée dans le _Journal helvétique_ (voyez ma note, tome XXXIX, page
+IV. _Défense de milord Bolingbroke_ (voyez tome XXXIX, page 454). V. _Remarques sur la défense de milord Bolingbroke._ Ce sont celles dont j’ai parlé dans ma note, tome XXXIX, page 455. VI. _Lettre de M. de Voltaire à M. T._ (Thieriot). C’est la lettre du 26 mars 1757, qu’on peut voir dans la _Correspondance_. VII. _Réponse à la précédente lettre, par une société de gens de lettres_. VIII. _Lettre écrite de Genève, où l’on examine deux chapitres de l’Essai sur l’histoire générale._ Cette lettre est de Vernet; j’en ai déjà parlé tome XVII, page 272. IX. _Les torts à M. de V. sur son démêlé avec M. V._
+(Vernet); pièce de vers à laquelle Voltaire répondit par les stances aussi intitulées: _Les Torts_ (voyez t. XII). X. _Lettre à l’occasion d’un article concernant Saurin._ C’est la lettre de Lervêche. XI. _Réponse de M. de Voltaire._ C’est la _Réfutation d’un écrit anonyme_, etc. XII. _Réponse à la réfutation_; réponse qui n’avait point été imprimée dans le _Journal helvétique_ (voyez ma note, tome XXXIX, page
 617).
 
 [10] Voyez tome XXXIX, page 514; et ci-dessus, ma note 9.
@@ -4375,7 +4401,8 @@ Voltaire s’est trompé (tome XXV, page 85) en disant 1677. B.
 Berwick_, publiés en 1737, deux volumes in-12, sont l’ouvrage de
 Margon. B.
 
-[38] Voyez, tome XXI, le chapitre VII du _Précis du Siècle de Louis XV_. B.
+[38] Voyez, tome XXI, le chapitre VII du _Précis du
+Siècle de Louis XV_. B.
 
 [39] Il est même plus connu sous le nom de marquis de Biron. B.
 
@@ -4383,7 +4410,8 @@ Margon. B.
 
 [41] Au camp devant Dunkerque, et transporté à Calais, où il mourut de sa blessure. CL.
 
-[42] Voyez, tome XXI, le chapitre IV du _Précis du Siècle de Louis XV_. B.
+[42] Voyez, tome XXI, le chapitre IV du _Précis du
+Siècle de Louis XV_. B.
 
 [43] La fin de cet alinéa est posthume. J.-B. de Duras est mort en 1770; son fils Emmanuel-Félicité, créé maréchal le 24 mars 1775, est mort en 1789. B.
 
@@ -4422,7 +4450,8 @@ IV. B.
 
 [60] 1719, trois volumes in-12. B.
 
-[61] Mort en 1777. Il avait porté successivement les noms de Phelippeaux, comte de Saint-Florentin, duc de la Vrillière. On lui fit cette épitaphe:
+[61] Mort en 1777. Il avait porté successivement les noms de
+Phelippeaux, comte de Saint-Florentin, duc de la Vrillière. On lui fit cette épitaphe:
 
     Ci gît un petit homme à l’air assez commun,
     Ayant porté trois noms, et n’en laissant aucun. B.
@@ -4443,7 +4472,8 @@ XXX. B.
 
 [68] Mort à Sainte-Mary-le-bone, aujourd’hui renfermé dans l’enceinte de Londres. B.
 
-[69] Pierre de Guibours, communément appelé le P. Anselme de Sainte-Marie. B.
+[69] Pierre de Guibours, communément appelé le P. Anselme de
+Sainte-Marie. B.
 
 [70] _Le véritable portrait de Guillaume-Henri de Nassau_, imprimé d’abord en 1689, in-4º, in-8º et in-12, fait aujourd’hui partie du tome XXXVI des _Œuvres d’Arnauld_. B.
 
@@ -4487,7 +4517,8 @@ FONTENELLE. B.
 
 [88] C’est le nombre donné dans les tomes II et X (première partie) des _Mémoires de Nicéron_; mais, dans la seconde partie du tome X de ces _Mémoires_, publiée en 1731, on nomme deux ouvrages de plus. La _Biographie universelle_ en énumère quatre-vingt-onze ou quatre-vingt-quinze. B.
 
-[89] Hyacinthe Cordonnier, connu sous le nom de Thémiseuil de Saint-Hyacinthe, né à Orléans le 24 septembre 1684, mort en 1746. Il fut l’un des ennemis de Voltaire, qui, de son côté, ne le ménagea pas: voyez tome XXXVII, page 382; et, dans la _Correspondance_, plusieurs lettres, entre autres celles à Berger, du 16 février 1739, et à Levesque de Pouilly, du 27 février 1739. On trouvera, dans les _Pièces justificatives_, à la suite de la _Vie de Voltaire_ (voyez tome Iᵉʳ), une lettre de Saint-Hyacinthe à M. de Burigny. B.
+[89] Hyacinthe Cordonnier, connu sous le nom de Thémiseuil de
+Saint-Hyacinthe, né à Orléans le 24 septembre 1684, mort en 1746. Il fut l’un des ennemis de Voltaire, qui, de son côté, ne le ménagea pas: voyez tome XXXVII, page 382; et, dans la _Correspondance_, plusieurs lettres, entre autres celles à Berger, du 16 février 1739, et à Levesque de Pouilly, du 27 février 1739. On trouvera, dans les _Pièces justificatives_, à la suite de la _Vie de Voltaire_ (voyez tome Iᵉʳ), une lettre de Saint-Hyacinthe à M. de Burigny. B.
 
 [90] Voyez l’article PELLISSON. B.
 
@@ -4767,7 +4798,8 @@ B.-J. Saurin, fils de Joseph, réclama contre cette version, que Voltaire modifi
 
 [214] A Sarzeau, à quatre lieues de Vannes, le 8 mai 1668. B.
 
-[215] Cette opinion est combattue et détruite par François de Neufchâteau, dans son _Examen de la question de savoir si Le Sage est l’auteur de Gil Blas, ou s’il l’a pris de l’espagnol_. B.
+[215] Cette opinion est combattue et détruite par François de
+Neufchâteau, dans son _Examen de la question de savoir si Le Sage est l’auteur de Gil Blas, ou s’il l’a pris de l’espagnol_. B.
 
 [216] 1710-11, dix tomes reliés en vingt volumes in-12; 1757, sept volumes in-4º. B.
 
@@ -4783,7 +4815,8 @@ B.-J. Saurin, fils de Joseph, réclama contre cette version, que Voltaire modifi
 
 [222] Voyez, dans le tome XLII, la _Lettre à l’auteur des honnêtetés littéraires_ (à la fin de ces _Honnêtetés_). B.
 
-[223] Voyez, tome X, une note du chant X de _la Henriade_. B.
+[223] Voyez, tome X, une note du chant X de _la
+Henriade_. B.
 
 [224] C’est le nombre donné dans le tome XXXII des _Mémoires_ de Nicéron. B.
 
@@ -4811,7 +4844,8 @@ B.-J. Saurin, fils de Joseph, réclama contre cette version, que Voltaire modifi
 
 Il paraît que cette pièce de Maynard circula en 1756, sous le titre de _Compliment à la chèvre_, et qu’on l’attribua à Voltaire: voyez sa lettre à madame de Lutzelbourg, du 13 août 1756. B.
 
-[227] Voltaire cite et traduit ce vers dans le chapitre LVII de son _Histoire du parlement_; voyez tome XXII, page 276. B.
+[227] Voltaire cite et traduit ce vers dans le chapitre
+LVII de son _Histoire du parlement_; voyez tome XXII, page 276. B.
 
 [228] A Ry, ou Rye, près d’Argentan. B.
 
@@ -4846,13 +4880,15 @@ Il paraît que cette pièce de Maynard circula en 1756, sous le titre de _Compli
 [243] Nièce de Jean Bertaut, évêque de Seez; elle signait _Mauteville_.
 CL.
 
-[244] Tout cet article est de 1756. Louis-Jules-Barbon, duc de Nivernais, petit-fils du duc de Nevers, mort le 25 février 1798, a survécu quarante-deux ans à son éloge par Voltaire. B.
+[244] Tout cet article est de 1756. Louis-Jules-Barbon, duc de
+Nivernais, petit-fils du duc de Nevers, mort le 25 février 1798, a survécu quarante-deux ans à son éloge par Voltaire. B.
 
 [245] En 1692. B.
 
 [246] La Chaussée est mort le 14 mai 1754. C’est en 1757 que Voltaire lui donna place dans le _Siècle de Louis XIV_. Voltaire a depuis revu son article. La première pièce de La Chaussée est de 1733. B.
 
-[247] Tacite, _Annales_ XVI, 19. Voltaire revient sur le Pétrone de Nodot, dans le quatorzième chapitre de son _Pyrrhonisme de l’histoire_; voyez tome XLIV. B.
+[247] Tacite, _Annales_ XVI, 19. Voltaire revient sur le
+Pétrone de Nodot, dans le quatorzième chapitre de son _Pyrrhonisme de l’histoire_; voyez tome XLIV. B.
 
 [248] L’ouvrage de Pardies parut à Paris en 1672, in-12, sous le titre de _Discours sur la connaissance des bêtes_. Le petit volume intitulé: _De l’ame des bêtes_, Lyon, 1766, est de A. Dilli, prêtre d’Embrun. CL.
 
@@ -4946,7 +4982,8 @@ Coudray. B.
 
 [290] Né en 1618, il était, non le frère, mais le fils aîné du Scévole mort en 1650. B.
 
-[291] Voyez, page 79, l’article CHARLEVAL. Voltaire parle de Saint-Évremond dans la septième de ses _Lettres à son altesse monseigneur le prince de ***_; voyez tome XLIII. B.
+[291] Voyez, page 79, l’article CHARLEVAL. Voltaire parle de
+Saint-Évremond dans la septième de ses _Lettres à son altesse monseigneur le prince de ***_; voyez tome XLIII. B.
 
 [292] Boileau a fait contre lui une épigramme, et lui a consacré un hémistiche du vers 128 de la satire première. Mais il ne parle que de son irréligion, et nullement de son talent poétique, que Voltaire vante peut-être trop. B.
 
@@ -5257,7 +5294,8 @@ Ces moyens très simples auraient l’avantage de rendre si clair tout ce qui re
 
 [389] Les lettres-patentes sont du 10 février 1638; ce fut le 15 août, jour de la procession, qu’eut lieu la bataille entre le parlement et la cour des comptes: voyez tome XXII, page 252. B.
 
-[390] Il s’appelait Morin: voyez, tome XX, le chapitre XXVI. B.
+[390] Il s’appelait Morin: voyez, tome XX, le chapitre
+XXVI. B.
 
 [391] Voyez, tome L, le paragraphe IX du _Prix de la justice et de l’humanité_. B.
 
@@ -5377,7 +5415,8 @@ Peut-on imaginer que le czar Pierre aille dire, dans un café, qu’un de ses g�
 
 [437] Balthasar Charles, fils de Philippe IV et d’Isabelle, fille de Henri IV, né le 17 octobre 1629, est mort le 9 octobre 1646. B.
 
-[438] La renonciation d’Anne d’Autriche avait été présentée aux états de Castille et d’Aragon, et acceptée par eux. Celle de Marie-Thérèse ne leur fut pas présentée; et c’est une des principales raisons sur lesquelles les casuistes et les jurisconsultes, auxquels Charles II s’adressa, se fondèrent pour décider que les descendants de Marie-Thérèse étaient les héritiers légitimes de la couronne d’Espagne.
+[438] La renonciation d’Anne d’Autriche avait été présentée aux états de Castille et d’Aragon, et acceptée par eux. Celle de Marie-Thérèse ne leur fut pas présentée; et c’est une des principales raisons sur lesquelles les casuistes et les jurisconsultes, auxquels Charles II s’adressa, se fondèrent pour décider que les descendants de
+Marie-Thérèse étaient les héritiers légitimes de la couronne d’Espagne.
 K.
 
 [439] Les compagnies de mousquetaires de la maison du roi ont été supprimées par Saint-Germain, ministre de la guerre, de 1775 à 1777.
@@ -5393,7 +5432,8 @@ Elles ont eu quelques mois d’existence en 1814 et 1815. B.
 
 [444] Voyez ma note, tome XVI, page 35. B.
 
-[445] Jean de Coligni, né à Saligny, le 17 décembre 1617, mort le 16 avril 1686, laissant un fils, Alexandre-Gaspard, qui mourut eu 1694, sans postérité. Jean avait écrit sur les marges d’un missel ses _Mémoires_ ou notes, qui ont été imprimées dans le chapitre VIII des _Contes historiques, par V. D. Musset-Pathay_, Paris, 1826, in-8º. Le prince de Condé, dont il avait été aide-de-camp, y est bien maltraité. B.
+[445] Jean de Coligni, né à Saligny, le 17 décembre 1617, mort le 16 avril 1686, laissant un fils, Alexandre-Gaspard, qui mourut eu 1694, sans postérité. Jean avait écrit sur les marges d’un missel ses _Mémoires_ ou notes, qui ont été imprimées dans le chapitre VIII des _Contes historiques, par V. D. Musset-Pathay_,
+Paris, 1826, in-8º. Le prince de Condé, dont il avait été aide-de-camp, y est bien maltraité. B.
 
 [446] En 1666, le 13 septembre. L’incendie dura quatre jours, et
 consuma treize mille maisons; Voltaire en a parlé tome XVIII, page 334.
@@ -5576,7 +5616,8 @@ K.
 
 [511] On a poussé le ridicule jusqu’à dire que ses reliques avaient guéri un évêque d’Autun de la fistule.
 
-[512] Voyez, tome XXI, les chapitres XXIV et XXV du _Précis du Siècle de Louis XV_. B.
+[512] Voyez, tome XXI, les chapitres XXIV et
+XXV du _Précis du Siècle de Louis XV_. B.
 
 [513] Le 29 octobre. B.
 
@@ -5601,7 +5642,8 @@ B.
 
 [522] Voyez chapitre xiv, page 445. B.
 
-[523] Voyez l’_Ode_ de Boileau, et le _Fragment historique_ de Racine. L’expérience, dit Racine, avait fait connaître au prince d’Orange combien il était inutile de s’opposer à un dessein que le roi conduisait lui-même.
+[523] Voyez l’_Ode_ de Boileau, et le _Fragment historique_ de
+Racine. L’expérience, dit Racine, avait fait connaître au prince d’Orange combien il était inutile de s’opposer à un dessein que le roi conduisait lui-même.
 
 [524] Voyez chapitre XVIII, année 1703. B.
 
